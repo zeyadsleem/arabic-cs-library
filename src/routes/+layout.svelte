@@ -15,6 +15,7 @@
   const navItems = [
     { href: withBasePath('/'), label: 'المكتبة' },
     { href: withBasePath('/path'), label: 'خارطة التعلّم' },
+    { href: withBasePath('/english'), label: 'مدرسة الإنجليزية' },
     { href: withBasePath('/about'), label: 'عن المكتبة' },
   ];
 
@@ -161,6 +162,7 @@
     <nav class="press-footer__links" aria-label="روابط التذييل">
       <a href={withBasePath('/')}>الكتب</a>
       <a href={withBasePath('/path')}>خارطة التعلّم</a>
+      <a href={withBasePath('/english')}>مدرسة الإنجليزية</a>
       <a href={withBasePath('/search')}>البحث</a>
       <a href={withBasePath('/about')}>عن المكتبة</a>
     </nav>

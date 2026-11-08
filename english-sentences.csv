@@ -1,0 +1,362 @@
+english,arabic,level,topic,book
+"A program is a sequence of instructions that a computer follows.","البرنامج تسلسل من التعليمات ينفّذها الحاسوب.",1,أساسيات البرمجة,mit-6100l
+"Programming is the art of telling a computer exactly what to do.","البرمجة هي فن إخبار الحاسوب بما تريده منه بدقة.",1,أساسيات البرمجة,mit-6100l
+"The computer stores data in memory and computes with it.","يخزّن الحاسوب البيانات في الذاكرة ثم يجري عليها العمليات الحسابية.",1,أساسيات البرمجة,mit-6100l
+"A value is a piece of data that a program works with.","القيمة قطعة من البيانات يتعامل معها البرنامج.",1,أساسيات البرمجة,mit-6100l
+"Every value has a type, such as a number or a text string.","لكل قيمة نوع، كأن تكون رقمًا أو سلسلة نصية.",1,أساسيات البرمجة,mit-6100l
+"A variable is a name that refers to a value.","المتغيّر اسم يشير إلى قيمة.",1,أساسيات البرمجة,mit-6100l
+"We bind a name to a value with the assignment operator.","نربط الاسم بقيمة باستخدام معامل الإسناد.",1,أساسيات البرمجة,mit-6100l
+"When you change a variable, only that name changes.","حين تغيّر متغيّرًا، يتغيّر هذا الاسم وحده.",1,أساسيات البرمجة,mit-6100l
+"A function is a block of code with a name.","الدالة كتلة من الشيفرة لها اسم.",1,أساسيات البرمجة,mit-6100l
+"We call a function to run the code inside it.","نستدعي الدالة لتشغيل الشيفرة الموجودة داخلها.",1,أساسيات البرمجة,mit-6100l
+"A function takes arguments and returns a result.","تأخذ الدالة مُدخلات وتعيد نتيجة.",1,أساسيات البرمجة,mit-6100l
+"An algorithm is a step-by-step recipe for solving a problem.","الخوارزمية وصفة خطوة بخطوة لحل مشكلة.",1,أساسيات البرمجة,mit-6100l
+"A bug is an error that stops a program from working correctly.","الخلل خطأ يمنع البرنامج من العمل بصورة صحيحة.",1,أساسيات البرمجة,mit-6100l
+"Comments explain the code to human readers.","التعليقات تشرح الشيفرة للقارئ البشري.",1,أساسيات البرمجة,mit-6100l
+"Good code is easy for people to read, not just for machines.","الشيفرة الجيدة سهلة القراءة للناس، لا للحاسوب وحده.",1,أساسيات البرمجة,mit-6100l
+"Test your code with a small example before you trust it.","جرّب شفرتك على مثال صغير قبل أن تثق بها.",1,أساسيات البرمجة,mit-6100l
+"Learning to program is learning to think in clear steps.","تعلّم البرمجة هو تعلّم التفكير بخطوات واضحة.",1,أساسيات البرمجة,mit-6100l
+"When a new idea appears, try it in code at once.","عند ظهور فكرة جديدة، جرّبها في الشيفرة فورًا.",1,أساسيات البرمجة,mit-6100l
+"A condition is an expression that is either true or false.","الشرط عبارة تكون إما صحيحة أو خاطئة.",2,التفرّع والحلقات والدوال,mit-6100l
+"If the condition is true, the program runs the first branch.","إذا كان الشرط صحيحًا، ينفّذ البرنامج الفرع الأول.",2,التفرّع والحلقات والدوال,mit-6100l
+"Otherwise, the program runs the other branch.","وإلا، ينفّذ البرنامج الفرع الآخر.",2,التفرّع والحلقات والدوال,mit-6100l
+"A loop repeats a block of code until its condition fails.","الحلقة تكرّر كتلة من الشيفرة حتى يفشل شرطها.",2,التفرّع والحلقات والدوال,mit-6100l
+"Each run of the loop body is called an iteration.","كل تنفيذ لجسم الحلقة يسمّى دورة (تكرارًا).",2,التفرّع والحلقات والدوال,mit-6100l
+"A while loop runs as long as its condition is true.","حلقة while تستمر ما دام شرطها صحيحًا.",2,التفرّع والحلقات والدوال,mit-6100l
+"A for loop runs a known number of times.","حلقة for تعمل عددًا معروفًا من المرات.",2,التفرّع والحلقات والدوال,mit-6100l
+"An off-by-one error happens when a loop runs one time too many or too few.","خطأ الفرق الواحد يحدث حين تشتغل الحلقة دورة زائدة أو تنقصها دورة.",2,التفرّع والحلقات والدوال,mit-6100l
+"Recursion is when a function calls itself.","التعاود أن تستدعي الدالة نفسها.",2,التفرّع والحلقات والدوال,mit-6100l
+"Every recursive function needs a base case to stop.","كل دالّة تعاودية تحتاج حالة أساس تقف عندها.",2,التفرّع والحلقات والدوال,mit-6100l
+"Without a base case, the function keeps calling itself forever.","بلا حالة أساس، تظل الدالة تستدعي نفسها إلى ما لا نهاية.",2,التفرّع والحلقات والدوال,mit-6100l
+"Each function call adds a frame to the stack.","كل استدعاء لدالة يضيف إطارًا إلى المكدّس.",2,التفرّع والحلقات والدوال,mit-6100l
+"The stack holds the local variables of each call.","يحفظ المكدّس المتغيّرات المحلية لكل استدعاء.",2,التفرّع والحلقات والدوال,mit-6100l
+"When a function returns, its frame is removed from the stack.","حين تعود الدالة، يُزال إطارها من المكدّس.",2,التفرّع والحلقات والدوال,mit-6100l
+"A function can take another function as an argument.","يمكن أن تتلقى الدالةُ دالةً أخرى مُدخلًا.",2,التفرّع والحلقات والدوال,mit-6100l
+"Higher-order functions treat code like data.","الدوال رتبتها العليا تتعامل مع الشيفرة كأنها بيانات.",2,التفرّع والحلقات والدوال,mit-6100l
+"Debugging is the art of finding out why the program fails.","التنقيح هو فن اكتشاف سبب فشل البرنامج.",2,التفرّع والحلقات والدوال,mit-6100l
+"Read the error message carefully before you change anything.","اقرأ رسالة الخطأ بتمعّن قبل أن تغيّر أي شيء.",2,التفرّع والحلقات والدوال,mit-6100l
+"Print values at each step to see what the program really does.","اطبع القيم في كل خطوة لترى ما يفعله البرنامج فعلًا.",2,التفرّع والحلقات والدوال,mit-6100l
+"An array stores its elements side by side in contiguous memory.","تخزّن المصفوفة عناصرها متجاورة في ذاكرة متتابعة.",3,بنى البيانات,hello-algo
+"Because the elements are contiguous, the computer can jump straight to any index.","لأن العناصر متجاورة، يستطيع الحاسوب القفز مباشرة إلى أي فهرس.",3,بنى البيانات,hello-algo
+"Reading an element by index takes constant time.","قراءة عنصر بفهرسته تأخذ زمنًا ثابتًا.",3,بنى البيانات,hello-algo
+"Inserting an element in the middle requires shifting the rest of the elements.","إدخال عنصر في المنتصف يتطلب إزاحة بقية العناصر.",3,بنى البيانات,hello-algo
+"Adding an element at the end may force the array to grow.","إضافة عنصر في النهاية قد تضطر المصفوفة إلى التوسّع.",3,بنى البيانات,hello-algo
+"A linked list stores each element in its own node.","تُخزّن القائمة المتصلة كل عنصر في عقدة مستقلة.",3,بنى البيانات,hello-algo
+"Each node holds a value and a pointer to the next node.","تحمل كل عقدة قيمة ومؤشّرًا إلى العقدة التالية.",3,بنى البيانات,hello-algo
+"To find an element in the list, walk from the head node.","لإيجاد عنصر في القائمة، امشِ من عقدة الرأس.",3,بنى البيانات,hello-algo
+"The list grows and shrinks freely, but it cannot jump to an index.","تكبر القائمة وتصغر بحرية، لكنها لا تستطيع القفز إلى فهرس.",3,بنى البيانات,hello-algo
+"A stack works on the last-in, first-out principle.","يعمل المكدّس على مبدأ الأخير دخلًا أولَ خروجًا.",3,بنى البيانات,hello-algo
+"A queue works on the first-in, first-out principle.","ويعمل الطابور على مبدأ الأول دخلًا أولَ خروجًا.",3,بنى البيانات,hello-algo
+"A hash table maps keys to values with a hash function.","جدول التقطيع يربط المفاتيح بالقيم عبر دالة تقطيع.",3,بنى البيانات,hello-algo
+"A good hash function spreads the keys evenly across the table.","دالة التقطيع الجيدة توزّع المفاتيح توزيعًا متساويًا على الجدول.",3,بنى البيانات,hello-algo
+"When two keys land in the same bucket, we call it a collision.","حين يهبط مفتاحان في الخانة نفسها، نسمّي ذلك تصادمًا.",3,بنى البيانات,hello-algo
+"A tree has a root, and every node below it is reached through one path.","للشجرة جذر، وكل عقدة تحتها يُبلغ عن طريق مسار واحد.",3,بنى البيانات,hello-algo
+"In a binary tree, each node has at most two children.","في الشجرة الثنائية، لكل عقدة فرعان في أقصى الحال.",3,بنى البيانات,hello-algo
+"In a binary search tree, smaller values stay on the left.","في شجرة البحث الثنائية، تبقى القيم الأصغر يسارًا.",3,بنى البيانات,hello-algo
+"A heap is a complete tree that keeps the largest value on top.","الكومة شجرة مكتملة تحفظ أكبر قيمة في القمة.",3,بنى البيانات,hello-algo
+"A graph is a set of vertices joined by edges.","الرسم البياني مجموعة رؤوس تصل ما بينها حواف.",3,بنى البيانات,hello-algo
+"Breadth-first search explores the graph level by level.","البحث بالعرض أولًا يستكشف الرسم طبقةً تلو الأخرى.",3,بنى البيانات,hello-algo
+"Depth-first search follows one path as deep as it can.","البحث بالعمق أولًا يسلك مسارًا واحدًا لأبعد ما يمكن.",3,بنى البيانات,hello-algo
+"We measure an algorithm by how its running time grows with the input.","نقيس الخوارزمية بكيفية نمو زمن تشغيلها مع حجم المُدخل.",4,الخوارزميات والتعقيد,mit-6100l
+"Big O notation describes the growth in the worst case.","تدوين O الكبير يصف النمو في أسوأ الحالات.",4,الخوارزميات والتعقيد,mit-6100l
+"Constant time means the input size does not matter.","الزمن الثابت يعني أن حجم المُدخل لا يؤثر.",4,الخوارزميات والتعقيد,mit-6100l
+"Linear time means the work grows in step with the input.","الزمن الخطي يعني أن العمل يكبر بقدر المُدخل.",4,الخوارزميات والتعقيد,mit-6100l
+"Binary search halves the search space at every step.","البحث الثنائي يقسم مجال البحث إلى نصفين في كل خطوة.",4,الخوارزميات والتعقيد,mit-6100l
+"That is why binary search runs in logarithmic time.","لهذا يعمل البحث الثنائي بزمن لوغاريتمي.",4,الخوارزميات والتعقيد,mit-6100l
+"A loop inside a loop usually means quadratic time.","حلقة داخل حلقة تعني غالبًا زمنًا تربيعيًا.",4,الخوارزميات والتعقيد,mit-6100l
+"Selection sort always performs the same number of comparisons.","ترتيب الاختيار يجري عدد المقارنات نفسه كل مرة.",4,الخوارزميات والتعقيد,mit-6100l
+"Insertion sort shines when the input is almost sorted.","يلمع ترتيب الإدخال حين يكون المُدخل مرتبًا تقريبًا.",4,الخوارزميات والتعقيد,mit-6100l
+"Merge sort splits the list, sorts each half, then merges them.","ترتيب الدمج يقسّم القائمة، ويرتّب كل نصف، ثم يدمجهما.",4,الخوارزميات والتعقيد,mit-6100l
+"Quicksort picks a pivot and splits the array around it.","يرتّب سريعًا باختيار محور ثم يقسم المصفوفة حوله.",4,الخوارزميات والتعقيد,mit-6100l
+"In the worst case, quicksort slows down to quadratic time.","في أسوأ الحالات، يتباطأ الترتيب السريع إلى زمن تربيعي.",4,الخوارزميات والتعقيد,mit-6100l
+"Counting sort never compares elements; it counts them instead.","ترتيب العدّ لا يقارن العناصر أبدًا؛ بل يعدّها بدلًا من ذلك.",4,الخوارزميات والتعقيد,hello-algo
+"No comparison sort can beat linear-logarithmic time.","لا يستطيع أي ترتيب قائم على المقارنة تجاوز الزمن الخطي-اللوغاريتمي.",4,الخوارزميات والتعقيد,hello-algo
+"Space complexity counts how much memory an algorithm needs.","يقيس التعقيد المكاني حجم الذاكرة التي تحتاجها الخوارزمية.",4,الخوارزميات والتعقيد,mit-6100l
+"A good trade-off spends memory to save time, and the reverse.","المفاضلة الجيدة تدفع من الذاكرة لتوفّر الوقت، والعكس صحيح.",4,الخوارزميات والتعقيد,mit-6100l
+"Put off optimization until you have measured.","أجّل التحسين حتى تقيس أولًا.",4,الخوارزميات والتعقيد,mit-6100l
+"Choose the simple solution, and make it faster only if it must be.","اختر الحل البسيط، ولا تسرّعه إلا إذا اضطردت.",4,الخوارزميات والتعقيد,mit-6100l
+"An operating system turns raw hardware into a usable machine.","يقلب نظام التشغيل العتاد الخام ليصير آلة قابلة للاستخدام.",5,أنظمة وأدوات,ostep
+"The operating system switches between programs on the CPU, so they appear to run at once.","يتبادّل نظام التشغيل بين البرامج على المعالج، فيبدو أنها تعمل في آنٍ واحد.",5,أنظمة وأدوات,ostep
+"Each program runs inside a process with its own address space.","يعمل كل برنامج داخل عملية ذات فضاء عناوين خاص بها.",5,أنظمة وأدوات,ostep
+"The scheduler decides which process takes the CPU next.","يقرّر المخطّط أيَّ عملية تأخذ المعالج بعد الآن.",5,أنظمة وأدوات,ostep
+"Virtual memory gives every process the illusion of private memory.","تمنح الذاكرة الافتراضية كل عملية وهم ذاكرة خاصة بها.",5,أنظمة وأدوات,ostep
+"When memory runs out, the system moves pages to the disk.","عندما تنفد الذاكرة، ينقل النظام الصفحات إلى القرص.",5,أنظمة وأدوات,ostep
+"A page fault occurs when a program touches data that is not in memory.","يقع خطأ الصفحة حين يلمس البرنامج بيانات غير موجودة في الذاكرة.",5,أنظمة وأدوات,ostep
+"The shell is a program that reads your commands and runs them.","الصدفة برنامج يقرأ أوامرك وينفّذها.",5,أنظمة وأدوات,missing-semester
+"Pipes send the output of one command into the input of another.","الأنابيب ترسل مخرج أمرٍ ما إلى مُدخل أمرٍ آخر.",5,أنظمة وأدوات,missing-semester
+"Permissions say who may read, write, or execute a file.","الأذونات تحدد من يملك حق القراءة أو الكتابة أو التنفيذ.",5,أنظمة وأدوات,missing-semester
+"Version control keeps a full history of your project.","يحفظ التحكم في الإصدارات تاريخ مشروعك كاملًا.",5,أنظمة وأدوات,missing-semester
+"A commit is a snapshot of the project at one moment.","الإيداع لقطة للمشروع في لحظة واحدة.",5,أنظمة وأدوات,missing-semester
+"A branch lets you try an idea away from the main line.","يتيح لك الفرع تجربة فكرة بعيدًا عن الخط الرئيسي.",5,أنظمة وأدوات,missing-semester
+"A merge combines the changes from two branches.","الدمج يجمع التغييرات القادمة من فرعَيْن.",5,أنظمة وأدوات,missing-semester
+"When changes conflict, you resolve the conflict by hand.","حين تتعارض التغييرات، تحلّ التعارض يدويًا.",5,أنظمة وأدوات,missing-semester
+"Write your commit messages for the reader of next month.","اكتب رسائل إيداعك لقارئ الشهر القادم.",5,أنظمة وأدوات,missing-semester
+"Underlying every program is a process that evolves as the machine runs it.","يكمن خلف كل برنامج سيرورة تتطور مع تشغيل الآلة للشيفرة.",6,نثر الكتب,sicp
+"Processes manipulate abstract things that we call data.","تتلاعب العمليات بأشياء مجرّدة نسمّيها البيانات.",6,نثر الكتب,sicp
+"A well-designed language builds big ideas from small ones.","اللغة المصمّمة جيدًا تبني الأفكار الكبيرة من الأفكار الصغيرة.",6,نثر الكتب,sicp
+"Abstraction lets us use a thing without knowing how it works inside.","يتيح لنا التجريد أن نستخدم شيئًا دون معرفة كيف يعمل من الداخل.",6,نثر الكتب,sicp
+"The power of a language lies in the ways it lets us combine pieces.","تكمن قوة اللغة في الطرق التي تمكّننا بها من تركيب القطع.",6,نثر الكتب,sicp
+"Every pattern in the book names a problem that returns again and again.","كل نمط في الكتاب مشكلة تعود مرة بعد مرة.",6,نثر الكتب,game-programming-patterns
+"Encapsulation hides an object's details behind a small interface.","التغليف يحجب تفاصيل الكائن خلف واجهة صغيرة.",6,نثر الكتب,game-programming-patterns
+"Inheritance lets a class reuse the behavior of another.","تتيح الوراثة للصنف أن يستعير سلوك صنف آخر.",6,نثر الكتب,game-programming-patterns
+"Composition ties objects together at run time.","يربط التركيب الكائنات بعضها ببعض أثناء التشغيل.",6,نثر الكتب,game-programming-patterns
+"Design is not a recipe; it is a series of choices under pressure.","التصميم ليس وصفة، بل سلسلة من الاختيارات تحت الضغط.",6,نثر الكتب,game-programming-patterns
+"There is no perfect design; every choice trades one problem for another.","لا يوجد تصميم مثالي؛ فكل خيار يستبدل مشكلةً بأخرى.",6,نثر الكتب,game-programming-patterns
+"The simplest thing that solves the real problem is usually the best choice.","في الغالب يكون الحل الأبسط الذي يعالج المشكلة حقًا هو الخيار الأفضل.",6,نثر الكتب,game-programming-patterns
+"A good abstraction hides a lot behind a little.","التجريد الجيد يخفي الكثير خلف القليل.",6,نثر الكتب,game-programming-patterns
+"When in doubt, measure first and guess later.","إذا ساورك الشك، فقِس أولًا واخمّن لاحقًا.",6,نثر الكتب,game-programming-patterns
+"In this section, we will see how the algorithm works in practice.","في هذا القسم، سنرى كيف تعمل الخوارزمية عمليًا.",6,نثر الكتب,sicp
+"As we will see later, this assumption does not always hold.","كما سنرى لاحقًا، لا يصحّ هذا الافتراض دائمًا.",6,نثر الكتب,mit-6100l
+"Note that the same idea applies to any ordered sequence.","لاحظ أن الفكرة نفسها تنطبق على أي تسلسل مرتّب.",6,نثر الكتب,hello-algo
+"The rest of this chapter goes into the details of the implementation.","تتناول بقيّة هذا الفصل تفاصيل التنفيذ.",6,نثر الكتب,ostep
+"In Python, the value of a variable can change while the program runs.","في بايثون، قد تتغيّر قيمة المتغيّر أثناء عمل البرنامج.",2,أساسيات,mooc
+"A list can hold many items in one variable.","تستطيع القائمة أن تحمل أغراضًا عديدة في متغيّر واحد.",2,أساسيات,mooc
+"Functions make it possible to reuse the same code in many places.","الدوال تجعل من الممكن إعادة استخدام الشيفرة نفسها في أماكن عديدة.",2,أساسيات,mooc
+"Dictionaries store values attached to keys.","القواميس تخزّن القيم مربوطةً بمفاتيح.",2,أساسيات,mooc
+"Read the exercise instructions carefully before you start coding.","اقرأ تعليمات التمرين بتمعّن قبل أن تبدأ الكتابة.",2,أساسيات,mooc
+"No formulas are needed to understand the ideas in this book.","لا حاجة إلى صيغ رياضية لفهم أفكار هذا الكتاب.",2,خوارزميات,algorithms-unplugged
+"Many algorithms become clear when told with cards, coins, or mazes.","كثير من الخوارزميات تنجلي حين تُروى بالبطاقات أو القطع المعدنية أو المتاهات.",2,خوارزميات,algorithms-unplugged
+"The needle appears quickly in a haystack that is already sorted.","تظهر الإبرة سريعًا في كومة قش مرتّبة سلفًا.",2,خوارزميات,algorithms-unplugged
+"Some problems look hard until a simple trick breaks them open.","تبدو بعض المشكلات عسيرة حتى يفكّها حيلة بسيطة.",2,خوارزميات,algorithms-unplugged
+"Each short article tells the story of one beautiful algorithm.","كل مقالة قصيرة تحكي حكاية خوارزمية جميلة واحدة.",2,خوارزميات,algorithms-unplugged
+"A proof is a convincing argument that a statement is true.","البرهان حجة مقنعة بأن دعوى ما صحيحة.",3,رياضيات,discrete-math
+"Mathematical induction proves statements about all natural numbers.","الاستقراء الرياضي يبرهن دعاوى تشمل كل الأعداد الطبيعية.",3,رياضيات,discrete-math
+"Counting tells you how many objects exist without listing them.","العدّ يخبرك بكمّ الأغراض دون أن تستعرض كلّها.",3,رياضيات,discrete-math
+"Two sets are equal when they contain exactly the same elements.","تتساوى مجموعتان إذا احتوتا العناصر نفسها تمامًا.",3,رياضيات,discrete-math
+"A graph models objects and the connections between them.","يمثّل الرسم البياني أغراضًا والعلاقات الواصلة بينها.",3,رياضيات,discrete-math
+"Proof by contradiction assumes the opposite of what you want to show.","يبدأ البرهان بالخلف بافتراض نقيض ما تريد إثباته.",3,رياضيات,mathematics-for-cs
+"The pigeonhole principle promises collisions when items outnumber holes.","مبدأ الحمام يعد بالتصادم حين يفوق عدد الأغراض عدد الحفر.",3,رياضيات,mathematics-for-cs
+"A relation maps elements of one set to elements of another.","تربط العلاقة عناصر مجموعة بعناصر مجموعة أخرى.",3,رياضيات,mathematics-for-cs
+"Every nonempty set of natural numbers has a smallest element.","لكل مجموعة طبيعية غير خالية عنصر أصغرها كل العناصر.",3,رياضيات,mathematics-for-cs
+"Counting is the art of measuring size without listing everything.","العدّ فن قياس الحجم دون استعراض كل شيء.",3,رياضيات,mathematics-for-cs
+"A computation is a sequence of simple formal steps.","الحساب تسلسل من خطوات شكلية بسيطة.",5,نظرية الحوسبة,introtcs
+"Some functions exist that no algorithm can compute.","توجد دوالّ لا يقدر أي خوارزمية على حسابها.",5,نظرية الحوسبة,introtcs
+"The halting problem has no algorithmic solution.","مسألة التوقّف لا حل خوارزمي لها.",5,نظرية الحوسبة,introtcs
+"A problem is decidable when some machine answers it for every input.","المسألة قابلة للحسم إذا كانت لكل مُدخل آلة تَجيب عنها.",5,نظرية الحوسبة,introtcs
+"A reduction turns one problem into another.","يحوّل الاختزال مسألةً ما إلى مسألة أخرى.",5,نظرية الحوسبة,introtcs
+"Good data structures are backed by mathematical proofs.","تسنَد بنى البيانات الصالحة إلى براهين رياضية.",3,بنى البيانات,open-data-structures
+"A doubly linked list can move forward and backward.","تستطيع القائمة المزدوجة الاتصال أن تمضي وتتراجع.",3,بنى البيانات,open-data-structures
+"In a red-black tree, the longest path is at most twice the shortest.","في شجرة الأحمر-الأسود، أطول مسار لا يزيد عن ضعف أقصر مسار.",3,بنى البيانات,open-data-structures
+"A skip list uses layers of shortcuts to search quickly.","تستخدم قائمة التخطّي طبقات من المختصرات لتتسارع في البحث.",3,بنى البيانات,open-data-structures
+"Randomization helps a data structure defend against bad inputs.","تُعين العشوائيةُ بنيةَ البيانات على الدفاع عن نفسها ضد المُدخلات السيئة.",3,بنى البيانات,open-data-structures
+"Every digital circuit is built from NAND gates.","كل دائرة رقمية تُبنى من بوابات الناند.",4,بناء الحاسوب,nand2tetris-1
+"A bit is the smallest unit of storage: zero or one.","البِتّ أصغر وحدة تخزين: صفر أو واحد.",4,بناء الحاسوب,nand2tetris-1
+"The ALU computes operations on two binary numbers.","تحسب وحدة الحساب والمنطق عمليات على عددين ثنائيين.",4,بناء الحاسوب,nand2tetris-1
+"An assembler translates symbolic instructions into machine code.","يترجم المجمّع التعليمات الرمزية إلى شيفرة آلة.",4,بناء الحاسوب,nand2tetris-1
+"Hardware and software are two points on the same continuum.","العتاد والبرمجية نقطتان على خط واحد متصل.",4,بناء الحاسوب,nand2tetris-1
+"The virtual machine runs on top of a lower-level language.","تعمل الآلة الافتراضية فوق لغة أدنى منها.",4,بناء الحاسوب,nand2tetris-2
+"The compiler translates a high-level language into the virtual machine language.","يترجم المصرّف لغةً عالية المستوى إلى لغة الآلة الافتراضية.",4,بناء الحاسوب,nand2tetris-2
+"A stack machine evaluates expressions by pushing and popping values.","تُقيّم آلةُ المكدّس التعابيرَ بدفع القيم وسحبها.",4,بناء الحاسوب,nand2tetris-2
+"The operating system supplies basic services like memory and math.","يزوّد نظام التشغيل بالخدمات الأساسية كالذاكرة والحساب.",4,بناء الحاسوب,nand2tetris-2
+"In the end, you have built a complete computer from scratch.","في النهاية، تكون قد بنيتَ حاسوبًا كاملًا من الصفر.",4,بناء الحاسوب,nand2tetris-2
+"The kernel is the part of the operating system that always stays in memory.","النواة هي الجزء من نظام التشغيل الذي يبقى في الذاكرة دائمًا.",5,أنظمة التشغيل,xv6
+"A system call is the door through which programs ask the kernel for services.","نداء النظام هو الباب الذي تطلب منهُ البرامجُ خدمات النواة.",5,أنظمة التشغيل,xv6
+"The fork system call creates a new process that copies its parent.","نداء fork ينشئ عمليةً جديدة تنسخ والِدها.",5,أنظمة التشغيل,xv6
+"Page tables map virtual addresses to physical ones.","تقوم جداول الصفحات بمطابقة العناوين الافتراضية بالعناوين الفعلية.",5,أنظمة التشغيل,xv6
+"The file system keeps a log so it can recover from crashes.","يحفظ نظام الملفات سجلًّا ليستطيع التعافي بعد الانهيار.",5,أنظمة التشغيل,xv6
+"Every C program compiles down to machine instructions.","تُصرَّف كل شيفرة C إلى تعليمات آلة.",5,أنظمة الحاسوب,dive-into-systems
+"Registers are the fastest storage inside the CPU.","السجلات أسرع مخزن داخل المعالج.",5,أنظمة الحاسوب,dive-into-systems
+"The cache holds recently used data close to the processor.","تحفظ الذاكرة المخبّية البيانات المستخدمة حديثًا قريبًا من المعالج.",5,أنظمة الحاسوب,dive-into-systems
+"A pointer is a variable whose value is the address of another value.","المؤشّر متغيّر قيمته عنوان قيمة أخرى.",5,أنظمة الحاسوب,dive-into-systems
+"Programs run faster when their data fits in the cache.","تسري البرامج أسرعَ حين تسع بياناتها في المخبّة.",5,أنظمة الحاسوب,dive-into-systems
+"A network delivers messages between computers that share protocols.","توصِل الشبكة الرسائلَ بين حواسوب تتشارك البروتوكولات نفسها.",4,الشبكات,networks-systems-approach
+"Each packet carries an address so routers can send it forward.","تحمل كل حزمة عنوانًا حتى تستطيع الموجّهات تمريرها إلى الأمام.",4,الشبكات,networks-systems-approach
+"IP makes a best effort but promises nothing.","يقدم IP أفضل جهد، لكنه لا يعد بشيء.",4,الشبكات,networks-systems-approach
+"TCP adds reliability on top of an unreliable channel.","يضيف TCP الموثوقية من فوق قناة غير موثوقة.",4,الشبكات,networks-systems-approach
+"DNS turns human-readable names into numeric addresses.","يحوّل DNS الأسماء المفهومة للبشر إلى عناوين رقمية.",4,الشبكات,networks-systems-approach
+"Latency is the time a message takes to cross the network.","التأخير هو الزمن الذي تأخذه الرسالة لتعبر الشبكة.",4,شبكات المتصفح,hpbn
+"Bandwidth sets how much data can flow per second.","يحدّد عرض النطاق كمَّ البيانات التي تستطيع المرور في الثانية.",4,شبكات المتصفح,hpbn
+"Every HTTPS connection begins with a TLS handshake.","تفتتح كل وصلة HTTPS بمصافحة TLS.",4,شبكات المتصفح,hpbn
+"HTTP/2 multiplexes many requests over one connection.","يجمع HTTP/2 طلباتٍ عديدة على وصلة واحدة.",4,شبكات المتصفح,hpbn
+"The wireless link is usually the slowest part of the trip.","الوصلة اللاسلكية عادةً أبطأ جزء في الرحلة.",4,شبكات المتصفح,hpbn
+"Cryptography hides messages from anyone without the key.","يحجب التشفيرُ الرسائلَ عن كل من لا مفتاح له.",3,التشفير,crypto-101
+"XOR is the simplest operation a cipher can use.","XOR أبسط عملية قد تستعملها الشفرة.",3,التشفير,crypto-101
+"A one-time pad is unbreakable, but its key is as long as the message.","شيفرة الاستعمال الواحد غير قابلة للكسر، لكن مفتاحها يبلغ طول الرسالة.",3,التشفير,crypto-101
+"A good key stops an attacker even if he knows the algorithm.","المفتاح الجيد يُعيق المهاجمَ حتى وإن عرف الخوارزمية.",3,التشفير,crypto-101
+"Hash functions turn any input into a fixed-size fingerprint.","تحوّل دوالّ التقطيع أي مُدخل إلى بصمة بحجم ثابت.",3,التشفير,crypto-101
+"Caesar's cipher shifts every letter by a fixed amount.","تحوّل شيفرة قيصر كل حرف بمقدار ثابت.",3,التشفير,open-workbook-cryptology
+"The Vigenère cipher uses many shifts in a repeating pattern.","تستخدم شيفرة فيجينير تحويلات عديدة في نمط دوري.",3,التشفير,open-workbook-cryptology
+"Frequency analysis breaks simple ciphers by counting letters.","يكسر تحليل التواترات الشيفرات البسيطة بجرد الحروف.",3,التشفير,open-workbook-cryptology
+"A block cipher encrypts fixed-sized chunks of data.","تشفّر شيفرة الكتل مقاطعَ من البيانات بحجم ثابت.",3,التشفير,open-workbook-cryptology
+"Real attacks use statistics, not luck.","تحصل الهجمات الحقيقية على قوّتها من الإحصاء، لا من الحظّ.",3,التشفير,open-workbook-cryptology
+"A firewall filters the traffic that may pass between networks.","يُصفّي جدارُ الحماية إسالةَ البياناتِ بين الشبكات.",4,أمن الشبكات,network-security
+"Authentication proves who you are; authorization decides what you may do.","يثبت التصديق من أنت؛ ويقضي التخويل بما يجوز لك.",4,أمن الشبكات,network-security
+"Exchanging keys securely is harder than encrypting.","تبادل المفاتيح أوعر من التشفير ذاته.",4,أمن الشبكات,network-security
+"Attackers thrive on parts of the system that nobody fully understands.","تزدهر الهجمات على أجزاء النظام التي لا يفهمها أحد فهمًا تامًا.",4,أمن الشبكات,network-security
+"Defense in depth assumes each single layer will eventually fail.","يفترض الدفاعُ في العمق أن كل طبقةٍ ستفشل في نهاية الأمر.",4,أمن الشبكات,network-security
+"You learn cryptography by breaking it.","تتعلّم التشفير بكسره.",4,تحدّيات التشفير,cryptopals
+"A repeated XOR key leaks the structure of the plaintext.","مفتاحُ XOR المتكرّر يسرّب بنيةَ النص الصريح.",4,تحدّيات التشفير,cryptopals
+"If the same ciphertext block appears twice, the cipher leaked information.","إذا ظهرت الكتلة المشفّرة نفسها مرتين، فقد سرّبت الشيفرة معلومة.",4,تحدّيات التشفير,cryptopals
+"Bad randomness makes even strong ciphers weak.","العشوائيةُ الضعيفة تجعل حتى الشيفرات القوية رديئة.",4,تحدّيات التشفير,cryptopals
+"Implementing crypto correctly is harder than inventing it.","تنفيذُ التشفير بشكل صحيح أصعب من ابتكاره.",4,تحدّيات التشفير,cryptopals
+"An entity is a thing the system must remember.","الكيان شيئٌ ينبغي أن يتذكّره النظام.",3,قواعد البيانات,db-design
+"A foreign key ties each row of one table to a row of another.","يربط المفتاح الأجنبي كل صف في جدولٍ ما بصف في جدول آخر.",3,قواعد البيانات,db-design
+"Normalization removes repeated data so updates touch one place only.","يزيل التطبيع البيانات المتكرّرة فلا تمسّ عمليات التحديث إلا مكانًا واحدًا.",3,قواعد البيانات,db-design
+"Many-to-many relationships need a table of their own.","تحتاج علاقات تعدد-إلى-تعدد إلى جدول خاص بها.",3,قواعد البيانات,db-design
+"A primary key identifies each row without mistake.","يميّز المفتاحُ الأساسي كلَّ صف بلا خطأ.",3,قواعد البيانات,db-design
+"At scale, one careless query can slow the whole service.","عند التوسّع، يبطّئ الاستعلامُ المهملُ الخدمةَ كلها.",4,أداء قواعد البيانات,db-performance-at-scale
+"Reading from a replica spreads the load but risks stale data.","تُمَوِّع القراءةُ من نسخةِ مرآةٍ (replica) الحِملَ، لكنها تُخاطر ببياناتٍ قديمة.",4,أداء قواعد البيانات,db-performance-at-scale
+"Caching stores the answer so the database does not answer twice.","يخزّن الكاش الإجابةَ، فلا تُجيب قاعدةُ البيانات مرتين.",4,أداء قواعد البيانات,db-performance-at-scale
+"The slowest query usually hides a missing index.","وراء الاستعلام الأبطأ يختبئ غالبًا فهرسٌ مفقود.",4,أداء قواعد البيانات,db-performance-at-scale
+"Partitioning splits a huge table into smaller pieces.","تُقسّم التجزئة جدولًا عظيمًا إلى أجزاء صُغار.",4,أداء قواعد البيانات,db-performance-at-scale
+"A database organizes data so it can be found again quickly.","تنظّم قاعدةُ البيانات البياناتَ لتُستدعى سريعًا.",3,قواعد البيانات,database-foundations
+"Structured data lives in tables of rows and columns.","تسكن البيانات المنظّمة جداولٍ من صفوف وأعمدة.",3,قواعد البيانات,database-foundations
+"SQL speaks to the database with declarative statements.","يكلّم SQL قاعدة البيانات بعبارات تقريرية.",3,قواعد البيانات,database-foundations
+"A constraint keeps bad data out of the table.","يمنع القيد البيانات الرديئة من دخول الجدول.",3,قواعد البيانات,database-foundations
+"Data modeling decides what the system will remember.","يُقرّر نمذجة البيانات ما سيَتذكّره النظام.",3,قواعد البيانات,database-foundations
+"Inside PostgreSQL, every change is written to a write-ahead log first.","بِداخل PostgreSQL، تُكتب كل تغيير أولًا إلى سجل يسبق الكتابة.",5,أعماق PostgreSQL,postgres-internals
+"MVCC lets readers and writers work without blocking each other.","يترك MVCC القرّاء والكاتبين يعملون بلا حجب بينهم.",5,أعماق PostgreSQL,postgres-internals
+"Vacuum cleans up rows that updates have left behind.","يقوم vacuum بتنظيف الصفوف التي تخلفها التحديثات.",5,أعماق PostgreSQL,postgres-internals
+"The buffer pool keeps hot pages in memory.","يحفظ حوضُ الذاكرة المؤقتة الصفحاتَ النشطة في الذاكرة.",5,أعماق PostgreSQL,postgres-internals
+"A query plan explains exactly how the database will run your query.","يشرح مخطط الاستعلام بالمضبوط كيف ستجري قاعدةُ البيانات استعلامك.",5,أعماق PostgreSQL,postgres-internals
+"The index decides how fast your query runs.","الفهرس هو الذي يحكم سرعة تشغيل استعلامك.",4,أداء الاستعلام,use-the-index-luke
+"An index scan reads only the rows the condition selects.","يقرأ مسحُ الفهرس الصفوفَ التي يختارها الشرط وحدها.",4,أداء الاستعلام,use-the-index-luke
+"A range condition stops the index from walking the whole tree.","يُقصّر شرطُ المدى مسارَ الفهرس في الشجرة.",4,أداء الاستعلام,use-the-index-luke
+"The execution plan is the first place to look when a query is slow.","مخطط التنفيذ هو أول مكان تُلقي إليه النظر حين يتثاقل استعلام.",4,أداء الاستعلام,use-the-index-luke
+"Adding columns to an index can save a trip to the table.","إضافة الأعمدة إلى الفهرس قد تجنّبك رحلة إلى الجدول نفسه.",4,أداء الاستعلام,use-the-index-luke
+"SELECT is the first verb of every question to the database.","SELECT أول فعل تطرح من كل سؤالٍ على قاعدة البيانات.",2,تمارين SQL,pgexercises
+"WHERE keeps only the rows you care about.","يُبقّي WHERE الصفوف التي يهمك أمرها وحدها.",2,تمارين SQL,pgexercises
+"GROUP BY collects rows into buckets before computing totals.","يجمع GROUP BY الصفوف في مجموعات قبل حساب المجاميع.",2,تمارين SQL,pgexercises
+"A join answers questions that span two tables.","يجيب الضمّ (join) عن الأسئلة التي تتعدّى جدولًا واحدًا.",2,تمارين SQL,pgexercises
+"Practice with real queries teaches more than reading definitions.","التمرين باستعلامات حقيقية يعلّم أكثر من تلاوة التعريفات.",2,تمارين SQL,pgexercises
+"Each chapter of this book explores a real dataset with SQL.","يستكشف كل فصل من فصول هذا الكتاب مجموعة بيانات حقيقية بالـSQL.",2,تعلّم SQL عمليًا,select-star-sql
+"Every query asks a question, and the result is the answer.","كل استعلام يطرح سؤالًا، وتكون النتيجة هي الإجابة.",2,تعلّم SQL عمليًا,select-star-sql
+"The data tells a story when you ask it the right questions.","تحكي البياناتُ حكايةً حين تُسأل الأسئلة الصحيحة.",2,تعلّم SQL عمليًا,select-star-sql
+"Aggregation turns thousands of rows into a few honest numbers.","يحوّل التجميع آلاف الصفوف إلى أرقام قليلة صادقة.",2,تعلّم SQL عمليًا,select-star-sql
+"Curiosity, not memory, is the main tool of SQL.","الفضول، لا الحفظ، هو الأداة الأولى للـSQL.",2,تعلّم SQL عمليًا,select-star-sql
+"The case begins with a police report stored in a table.","تبدأ القضية بمحضر شرطة محفوظ في جدول.",2,لغز SQL,sql-mystery
+"Follow the clues from witness to witness, one query at a time.","اتبع الخيوط من شاهد إلى شاهد، استعلامًا بعد استعلام.",2,لغز SQL,sql-mystery
+"The database holds every testimony; SQL reads it all.","يحوي قاعدةُ البيانات كل الشهادات؛ والـSQL يقرأها كلّها.",2,لغز SQL,sql-mystery
+"Filter the witnesses by the details in the report.","صفِّ الشهود بتفاصيل المحضر.",2,لغز SQL,sql-mystery
+"The final query names the killer.","الاستعلام الأخير يسمّي القاتل.",2,لغز SQL,sql-mystery
+"Every example is a short program you can run as it is.","كل مثال برنامجٌ قصير تستطيع تشغيله كما هو.",2,لغة Go,gobyexample-ar
+"Functions can return more than one value.","تستطيع الدوال أن تعيد أكثر من قيمة.",2,لغة Go,gobyexample-ar
+"A goroutine is a lightweight thread managed by the language.","الـgoroutine خيط خفيف تديره اللغة لا نظام التشغيل.",2,لغة Go,gobyexample-ar
+"Channels carry values between goroutines.","تنقل القنوات القيم ما بين الـgoroutines.",2,لغة Go,gobyexample-ar
+"Timers and tickers schedule work for later.","يؤجّل المؤقتات والمربتات العملَ وقتًا لاحقًا.",2,لغة Go,gobyexample-ar
+"Write a failing test before you write the code.","اكتب اختبارًا يفشل قبل أن تكتب الشيفرة.",3,تعلّم Go بالاختبارات,learn-go-with-tests-ar
+"The name of the test explains what the function should do.","اسم الاختبار يشرح ما كان ينبغي للدالة أن تفعله.",3,تعلّم Go بالاختبارات,learn-go-with-tests-ar
+"Refactor with confidence when the tests are green.","أعد كتابة الشيفرة بثقة حين تنجح الاختبارات.",3,تعلّم Go بالاختبارات,learn-go-with-tests-ar
+"Test-driven development turns requirements into examples.","يجعل التطويرُ الموجّه بالاختبارات المتطلباتَ أمثلةً ملموسة.",3,تعلّم Go بالاختبارات,learn-go-with-tests-ar
+"Coverage tells you which code the tests never touch.","يكشف coverage أيَّ شيفرةٍ لم يلمسها الاختبار.",3,تعلّم Go بالاختبارات,learn-go-with-tests-ar
+"In Go, each assignment copies the value.","تنسخ كلُّ عمليةِ إسنادٍ في Go القيمةَ.",4,مرجع Go الشامل,go101-ar
+"A slice is a window over an underlying array.","الشريحة نافذة على مصفوفة تحتها.",4,مرجع Go الشامل,go101-ar
+"Interfaces are satisfied implicitly, with no declaration.","تُحقّق الواجهات ضمِنيًا، بلا تصريح.",4,مرجع Go الشامل,go101-ar
+"Understanding memory layout beats memorizing rules.","فهمُ تخطيط الذاكرة أفضلُ من حفظ القواعد.",4,مرجع Go الشامل,go101-ar
+"Concurrent code is easy to write and hard to reason about.","الشيفرة المتزامنة سهلة الكتابة، وعسيرة التحقّق.",4,مرجع Go الشامل,go101-ar
+"The tour runs in your browser, and each step has an editor to try code.","تجري الجولة في متصفحك، وفي كل خطوة مُحرّر لتجربة الشيفرة.",2,جولة Go,go-tour
+"A slice is a dynamically sized, flexible view into an array.","الشريحة نافذةٌ مرنة متغيّرةُ الحجم على مصفوفة.",2,جولة Go,go-tour
+"A method is a function with a special receiver argument.","الدالة method دالةٌ تستقبل مُعاملًا خاصًا.",2,جولة Go,go-tour
+"An interface type is satisfied by any type that implements its methods.","أيُّ نوع يعرّف دوالّ الواجهة يحقّقها تلقائيًا.",2,جولة Go,go-tour
+"The select statement lets a goroutine wait on several channels.","تُجيز عبارة select للـgoroutine الانتظار على عدّة قنوات معًا.",2,جولة Go,go-tour
+"Effective Go is about writing code that other Go programmers recognize as natural.","يتحدث Effective Go عن شيفرةٍ يراها مبرمجو Go طبيعية.",4,أسلوب Go الفعّال,effective-go
+"Package names are short, lowercase, and free of underscores.","أسماء الحزم قصيرة، بأحرف صغيرة، وخالية من الشرطات السفلية.",4,أسلوب Go الفعّال,effective-go
+"Embedding is composition, not inheritance.","التعشيق تركيبٌ موصول، وليس وراثة.",4,أسلوب Go الفعّال,effective-go
+"Do not communicate by sharing memory; share memory by communicating.","لا تتواصلوا بمشاركة الذاكرة؛ بل شارِكوا الذاكرة بالتواصل.",4,أسلوب Go الفعّال,effective-go
+"Wrap errors with context instead of discarding the cause.","لفّ الأخطاء بسياقٍ إضافي بدلًا من إسقاط سببها.",4,أسلوب Go الفعّال,effective-go
+"Go code lives in modules, and a module has one import path.","تعيش شيفرة Go داخل وحدات، ولكل وحدة مسار استيراد واحد.",2,كتابة شيفرة Go,how-to-write-go-code
+"Run go mod init to start a new module.","اجري go mod init لتفتح وحدةً جديدة.",2,كتابة شيفرة Go,how-to-write-go-code
+"Tests live in the same package and end with _test.go.","تسكن الاختبارات في الحزمة نفسها وتنتهي أسماؤها بـ_test.go.",2,كتابة شيفرة Go,how-to-write-go-code
+"gofmt reads your code and rewrites it in the standard style.","يقرأ gofmt شفرتك ويعيد كتابتها بالأسلوب المعياري.",2,كتابة شيفرة Go,how-to-write-go-code
+"The go tool fetches dependencies from their modules.","يجلب أداة go المعتمدَات من وحداتها.",2,كتابة شيفرة Go,how-to-write-go-code
+"Go was designed for the kind of software Google builds.","صُمّم Go من أجل نوع البرمجيات الذي تبنيه Google.",4,أسئلة Go الشائعة,go-faq
+"The language refuses features that would make programs harder to read.","ترفض اللغة كل ميزة تجعل قراءة البرامج أعسر.",4,أسئلة Go الشائعة,go-faq
+"Generics arrived late and carefully.","وصلت الأنواع المعمّمة متأخرةً وعلى مهل.",4,أسئلة Go الشائعة,go-faq
+"The garbage collector runs on its own; you never free memory by hand.","يجري مُجمِّعُ النفايات على مهله، ولا تُخلّي الذاكرة بيدك أبدًا.",4,أسئلة Go الشائعة,go-faq
+"Go 1 promises that the language will not break your program.","يَعِد عهد Go 1 بأن اللغة لن تكسر برنامجك.",4,أسئلة Go الشائعة,go-faq
+"Style in Go is a set of decisions that the whole team shares.","الأسلوب في Go مجموعة قرارات يتقاسمها الفريق كله.",4,دليل أسلوب Go,go-style
+"Readable code beats clever code.","الشيفرة المقروءة أفضل من الشيفرة الذكية.",4,دليل أسلوب Go,go-style
+"The guide explains not only the rule, but the reason behind it.","يشرح الدليل القاعدةَ والعلةَ خلفها، لا القاعدة وحدها.",4,دليل أسلوب Go,go-style
+"Package boundaries are where complexity is contained.","حدودُ الحزم هي مكان احتواء التعقيد.",4,دليل أسلوب Go,go-style
+"Consistency across files matters more than any single choice.","الاتساق عبر الملفات أهم من أي خيار مفرد.",4,دليل أسلوب Go,go-style
+"OCaml is a language where the compiler is your first reviewer.","OCaml لغةٌ يكون فيها المُصنِّف مراجعك الأول.",4,لغة OCaml,learn-ocaml
+"Pattern matching breaks data into its cases.","يفكك مطابقةُ الأنماط البياناتَ حسب حالاتها.",4,لغة OCaml,learn-ocaml
+"A list is either empty or an element followed by another list.","القائمة إما خالية، أو عنصر يتبعل بقية قائمة.",4,لغة OCaml,learn-ocaml
+"Immutable data makes reasoning about programs easier.","البيانات غير القابلة للتغيير تجعل استدلال البرنامج أسهل.",4,لغة OCaml,learn-ocaml
+"Type errors are caught before the program ever runs.","تُستدرك أخطاءُ الأنواع قبل أن يعمل البرنامج.",4,لغة OCaml,learn-ocaml
+"An algebraic data type defines data by alternatives.","يُعرِّف النوعُ الجبريّ البياناتَ عبر بدائل.",4,برمجة OCaml,ocaml-cs3110
+"Higher-order functions take functions as inputs and return functions.","تتلقى دوالُ الرتبة الأعلى دوالًّا مُدخلةً، وتعيد دوالًّا خرجًا.",4,برمجة OCaml,ocaml-cs3110
+"Property testing generates random inputs and checks invariants.","تولّد اختباراتُ الخصائص مُدخلاتٍ عشوائية وتتحقق من الثوابت.",4,برمجة OCaml,ocaml-cs3110
+"Modularity hides the details of one piece from the next.","تُخفي الوحداتُ تفاصيلَ كل قطعة عن التي تليها.",4,برمجة OCaml,ocaml-cs3110
+"Proofs and tests serve correctness at different costs.","تخدم البراهين والاختبارات الصوابََ بكلفةٍ مختلفة.",4,برمجة OCaml,ocaml-cs3110
+"The manual documents the language precisely enough to build tools with it.","يدوّن الدليل اللغةَ بدقةٍ يكفي لبناء الأدوات على أساسه.",5,دليل OCaml,ocaml-manual
+"Modules in OCaml are structures with types of their own.","الوحدات في OCaml هياكل ذات أنواعٍ خاصة.",5,دليل OCaml,ocaml-manual
+"Functors are functions from modules to modules.","الـfunctors دوالّ من وحدات إلى وحدات.",5,دليل OCaml,ocaml-manual
+"The standard library favors explicitness over magic.","يفضّل المكتبةُ القياسية الوضوحَ على السحر.",5,دليل OCaml,ocaml-manual
+"Treat warnings as part of the language contract.","احتسب التحذيرات من شروط عقد اللغة.",5,دليل OCaml,ocaml-manual
+"This book builds two interpreters: one for learning and one for speed.","يبني هذا الكتاب مفسّرَيْن: أحدهما للتعلّم والآخر للسرعة.",4,صناعة المفسّرات,crafting-interpreters
+"Scanning turns characters into words with meaning.","يحوّل المسح (scanning) الحروفَ إلى كلمات ذات معنى.",4,صناعة المفسّرات,crafting-interpreters
+"The parser turns the token stream into a tree.","يحوّل المحلِّل تدفّقَ الرموز إلى شجرة.",4,صناعة المفسّرات,crafting-interpreters
+"A dynamic language checks types while the program runs.","اللغة الديناميكية تتحقق من الأنواع أثناء تشغيل البرنامج.",4,صناعة المفسّرات,crafting-interpreters
+"The second interpreter compiles Lox to bytecode and runs it on a virtual machine.","يصرّف المفسّر الثاني لغة Lox إلى شيفرة بايت ويشغّلها على آلة افتراضية.",4,صناعة المفسّرات,crafting-interpreters
+"Garbage collection frees you from tracking every object by hand.","يعنِك جمعُ النفايات من تتبّع كل كائنٍ يدويًا.",4,صناعة المفسّرات,crafting-interpreters
+"Each article builds a real system in five hundred lines.","يبني كل مقالة نظامًا حقيقيًّا في خمسمائة سطر.",5,معمارية الأنظمة,500-lines
+"The crawler fetches pages and follows links without getting lost.","يجلب الزاحف الصفحات ويتبع الروابط دون أن يضلّ الطريق.",5,معمارية الأنظمة,500-lines
+"A template engine turns data and text into pages.","يحوّل محرّك القوالب البياناتَ والنص إلى صفحات.",5,معمارية الأنظمة,500-lines
+"The spreadsheet interprets formulas that depend on each other.","يفسّر جداولُ العمل (spreadsheets) المعادلاتَ المتعلّقة بعضها ببعض.",5,معمارية الأنظمة,500-lines
+"A database engine can live in a single readable file.","قد تسكن محرّك قاعدة بياناتٍ في ملف واحد مقروء.",5,معمارية الأنظمة,500-lines
+"Architecture is the set of decisions that are expensive to change.","المعمارية هي مجموعةُ القرارات المكلفة تغييرًا.",6,معمارية الأنظمة,aosabook
+"Real systems teach lessons that toy examples never do.","تُعلّمُ الأنظمةُ الحقيقية ما لا تعلّمه النماذجُ اللعبيّة.",6,معمارية الأنظمة,aosabook
+"Each chapter is a story told by the developers themselves.","كل فصل حكاية يرويها المطوّرون أنفسُهم.",6,معمارية الأنظمة,aosabook
+"There is no single right architecture, only trade-offs you can defend.","لا معمارية حقًّا واحدة؛ بل مفاضلات تستطيع الدفاع عنها.",6,معمارية الأنظمة,aosabook
+"Look for the decisions that spread through the whole system.","ابحث عن القرارات التي تمتدّ آثارُها في النظام كله.",6,معمارية الأنظمة,aosabook
+"Rendering can happen on the server, in the browser, or somewhere in between.","قد يقع التصيير على الخادم، أو في المتصفح، أو بينهما.",4,أنماط الويب,patterns-dev
+"Progressive enhancement makes the basic experience work for everyone.","يجعل التحسينُ التدريجيّ التجربةَ الأساسية تعمل للجميع.",4,أنماط الويب,patterns-dev
+"Islands keep most of the page static and hydrate only the pieces that need JavaScript.","تُبقي الجزر معظمَ الصفحة ساكنًا، وتُنوّه (hydrate) الأجزاء التي تحتاج JavaScript وحدها.",4,أنماط الويب,patterns-dev
+"The singleton pattern guarantees one instance in the whole program.","يضمن نمطُ الواحد (singleton) وجود مثيلٍ واحد في البرنامج كله.",4,أنماط الويب,patterns-dev
+"Rendering is the browser's job from HTML to pixels.","التصيير شغلُ المتصفح من HTML إلى البكسل.",4,أنماط الويب,patterns-dev
+"Astro ships zero JavaScript by default.","ترسل Astro صفرَ شيفرة JavaScript افتراضيًا.",3,مكدس AHA,ahastack
+"Islands make the page mostly HTML with small interactive parts.","تشكل الجزر معظم الصفحة في صورة HTML مع مقاطع تفاعلية قليلة.",3,مكدس AHA,ahastack
+"Alpine adds interactivity with a few attributes in the markup.","يضيف Alpine تفاعلًا بخصائص قليلة في التأشيرة.",3,مكدس AHA,ahastack
+"The server returns fragments, and htmx swaps them into the page.","يرجع الخادم أجزاءً، ويُبدّل htmx هذه الأجزاء في الصفحة.",3,مكدس AHA,ahastack
+"The stack's promise is simple pages that feel fast.","وعدُ هذا المكدس: صفحات بسيطة تشعر بالسرعة.",3,مكدس AHA,ahastack
+"The book teaches programming by building a language of your own near the end.","يعلّم الكتاب البرمجةَ عبر بناء لغةٍ من تأليفك قرب نهايته.",3,JavaScript الفصيح,eloquent-javascript-ar
+"A closure keeps the variables it needs after the outer function has returned.","يحفظ الـclosure المتغيّرات التي يحتاجها بعد أن تعود الدالة الخارجية.",3,JavaScript الفصيح,eloquent-javascript-ar
+"The browser calls your function for each event.","يستدعي المتصفح دالتك لكل حدث.",3,JavaScript الفصيح,eloquent-javascript-ar
+"Promises turn callbacks into chains of asynchronous steps.","تحوّل الوعود (promises) الاستدعاءات العكسية إلى سلاسل من خطوات غير متزامنة.",3,JavaScript الفصيح,eloquent-javascript-ar
+"Programming is more about understanding problems than about writing code.","البرمجة أقرب إلى استيعاب المشكلات منها إلى كتابة الشيفرة.",3,JavaScript الفصيح,eloquent-javascript-ar
+"A single-page application fetches data instead of reloading pages.","يجلب تطبيقُ الصفحة الواحدة البياناتَ بدل إعادة تحميل الصفحات.",3,تطوير الويب الكامل,fullstack-open-ar
+"React describes the interface with components and state.","يصف React الواجهة بمكوّنات وحالة.",3,تطوير الويب الكامل,fullstack-open-ar
+"The server exposes a REST API that the frontend consumes.","يعرض الخادمُ واجهةَ REST API تستهلكها الواجهة الأمامية.",3,تطوير الويب الكامل,fullstack-open-ar
+"JavaScript runs on the browser and the server in one stack.","يجري JavaScript على المتصفح والخادم في مكدس واحد.",3,تطوير الويب الكامل,fullstack-open-ar
+"TypeScript catches mistakes before the code runs.","يكشف TypeScript الأخطاءَ قبل أن تعمل الشيفرة.",3,تطوير الويب الكامل,fullstack-open-ar
+"Frontend architecture is about managing change over time.","معمارية الواجهة الأمامية تدبيرُ التغيّر عبر الزمن.",5,معمارية الواجهة,frontend-architecture
+"State belongs either on the server or on the client; decide which, once.","الحالة إما في الخادم وإما في الزبون؛ بتّ في الموضوع قرارًا واحدًا.",5,معمارية الواجهة,frontend-architecture
+"Component boundaries follow the way data flows.","تتبعُ حدودُ المكوّنات طريقةَ سريانِ البيانات.",5,معمارية الواجهة,frontend-architecture
+"Small focused units age better than one large file.","الوحدات الصغيرة المركّزة تصمد عمرًا أطول من ملف واحد كبير.",5,معمارية الواجهة,frontend-architecture
+"Every abstraction must pay for itself.","كل تجريد ينبغي أن يسدّد ثمنه.",5,معمارية الواجهة,frontend-architecture
+"HTML describes the meaning of the content, not its look.","يصف HTML معنى المحتوى لا شكلَه.",2,تطوير الويب التعليمي,webdev-learn-ar
+"Responsive design adapts one page to every screen.","يُعين التصميم المتجاوب صفحةً واحدة على كل الشاشات.",2,تطوير الويب التعليمي,webdev-learn-ar
+"An accessible site works with keyboards and screen readers, not just with a mouse.","يشتغل الموقع المُيسَّر بلوحاتِ المفاتيح وقارئ الشاشة، لا بالفأرة وحدها.",2,تطوير الويب التعليمي,webdev-learn-ar
+"CSS gives the page its appearance, and each declaration sets one property.","يعطي CSS الصفحة مظهرها، وتضبط كل تعليمة خاصية واحدة.",2,تطوير الويب التعليمي,webdev-learn-ar
+"A form should be easy to fill and hard to get wrong.","ينبغي أن يكون النموذجُ سهل الملء عسير الخطأ.",2,تطوير الويب التعليمي,webdev-learn-ar
+"Lifting state up gives one source of truth to several components.","نقلُ الحالة إلى أعلى يمنح مكوّناتٍ عديدة مصدرَ صدقٍ واحد.",4,دورات ستيف كيني,kinney
+"Generics hold the type through the function from input to output.","تحفظ الأنواع الأعمّمة النوعَ عبر الدالة من المُدخَل إلى الخرج.",4,دورات ستيف كيني,kinney
+"Performance work starts with measurement in the profiler.","يبدأ عمل الأداء بالقياس في أداة التوصيف.",4,دورات ستيف كيني,kinney
+"Utility classes style the element where you read it.","تصمّ أصنافُ المرافق (utility classes) العنصرَ في مكان قراءته.",4,دورات ستيف كيني,kinney
+"Animation runs on the compositor when you only animate transform and opacity.","تُشغَّل الحركة على المُركِّب إذا اقتصر التحريك على transform و opacity.",4,دورات ستيف كيني,kinney
+"Hono is a small web framework that runs on many JavaScript runtimes.","Hono إطارُ ويب صغير يعمل على بيئات JavaScript عديدة.",3,توثيق Hono,hono
+"Routes match the method and the path and hand over a handler.","تُطابِق المسارات الطريقةَ والمسار، ثم تسلّم مُعاملًا (handler).",3,توثيق Hono,hono
+"Middleware wraps the handler to add behavior around it.","يغلّف الوسيط المُعاملَ ليضيف سلوكًا من حوله.",3,توثيق Hono,hono
+"The context object carries the request in and the response out.","يحمل كائنُ السياق الطلبَ بداخله، والجوابَ بخارجه.",3,توثيق Hono,hono
+"The same Hono app runs on Cloudflare Workers, Deno, and Node.","يعمل تطبيق Hono نفسه على Cloudflare Workers و Deno و Node.",3,توثيق Hono,hono
+"An auth framework should not fight the framework you already chose.","ينبغي ألّا يُحارب إطارُ التخويل الإطارَ الذي اخترتَه من قبل.",3,توثيق Better Auth,better-auth
+"A session persists the login across requests without resending the password.","تبقى الجلسة عبر الطلبات بلا إعادة إرسال كلمة السر.",3,توثيق Better Auth,better-auth
+"OAuth lets users sign in through a provider they already trust.","يُجيز OAuth للمستخدمين الدخول بواسطة مزوّد يصدّقونه.",3,توثيق Better Auth,better-auth
+"The plugin system adds features without forking the core.","يضيف نظام الملحقات مزايا دون تغيير أصل النظام.",3,توثيق Better Auth,better-auth
+"Two-factor authentication protects even a stolen password.","يحمي التخويلُ بعاملَين حتى كلمةَ السر المسروقة.",3,توثيق Better Auth,better-auth
+"Type safety follows every navigation from link to loader.","يرافق أمنُ الأنواع كلَّ تنقّل من الرابط إلى اللودَر.",4,موجّه TanStack,tanstack-router
+"Dynamic parameters become typed props in the component.","تتحول الوسائط الديناميكية إلى خصائص ذات نوع في المكوّن.",4,موجّه TanStack,tanstack-router
+"Search params are part of the route's state, not hidden globals.","وسائطُ البحث جزء من حالة المسار، لا متغيّرات محلّية كامنة.",4,موجّه TanStack,tanstack-router
+"Loaders fetch data before the component renders.","يجلب اللودَرُ البيانات قبل أن يُرسم المكوّن.",4,موجّه TanStack,tanstack-router
+"Navigation guards can send the user elsewhere before the route opens.","يمكن للحرَس أن يوجّه المُستخدِم إلى مكانٍ آخر قبل أن يُفتَح المسار.",4,موجّه TanStack,tanstack-router
+"A form is a graph of fields, and each field owns its state.","النموذج رسمٌ من حقول، ولكل حقلٍ حالةٌ يملكها.",3,نموذج TanStack,tanstack-form
+"Validation runs on change, on blur, or when you submit.","يقوم التحقق عند تغيّر، وعند مغادرة الحقل، أو عند الإرسال.",3,نموذج TanStack,tanstack-form
+"The schema is the single place where the form's rules live.","المخطط موقِعٌ وحيد تسكنه قواعد النموذج.",3,نموذج TanStack,tanstack-form
+"Field errors land next to the input that caused them.","تهبط أخطاءُ الحقول بجوار المُدخل الذي سبّبها.",3,نموذج TanStack,tanstack-form
+"Types flow from the schema into every field, so the form is typed end to end.","تتسلسل الأنواع من المخطط إلى كل الحقول، فيكون للنموذج نوع كامل من طرف إلى طرف.",3,نموذج TanStack,tanstack-form
+"DevOps shortens the path from an idea to a running service.","يقصّر DevOps الطريق من فكرة إلى خدمة تعمل.",3,DevOps,devops-roadmap
+"CI runs the tests on every push; CD ships what passes.","يجري CI الاختبارات عند كل دفع؛ ويشحن CD ما نجح.",3,DevOps,devops-roadmap
+"Containers package the application with everything it needs to run.","تُغلّف الحاوياتُ التطبيقَ بكل ما يحتاجه ليعمل.",3,DevOps,devops-roadmap
+"Infrastructure as code stores servers in files you review.","يخزّن البنيةُ التحتية كَشِيفرة (IaC) الخواديمَ في ملفات تَراجعُها.",3,DevOps,devops-roadmap
+"Monitoring keeps watching when everyone has stopped looking.","يظل الرَّقَبُ مراقبةً حين يتوقف الجميع عن النظر.",3,DevOps,devops-roadmap
