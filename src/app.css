@@ -1,9 +1,10 @@
 :root {
-  --display: 'Reem Kufi', 'Noto Kufi Arabic', system-ui, sans-serif;
-  --ui: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
-  --reading: 'Noto Naskh Arabic', 'Amiri', Georgia, serif;
+  --display: 'Reem Kufi', 'Noto Kufi Arabic', 'Noto Sans CJK SC', system-ui, sans-serif;
+  --heading: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, 'Noto Sans CJK SC', sans-serif;
+  --ui: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, 'Noto Sans CJK SC', sans-serif;
+  --reading: 'IBM Plex Sans Arabic', 'Noto Naskh Arabic', 'Noto Serif CJK SC', sans-serif;
   --body: var(--ui);
-  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --mono: 'IBM Plex Mono', ui-monospace, 'Noto Sans Mono CJK SC', monospace;
 
   --ink: #171a1f;
   --ink-soft: #4c525c;
@@ -29,20 +30,44 @@
   --shadow-lift: 0 10px 24px -14px rgba(23, 26, 31, 0.45);
   --header-h: 3.25rem;
   --content-width: 78rem;
-  --reading-width: 44rem;
+  --reading-width: 45rem;
+  --reader-size: 1.125rem;
+  --reader-leading: 1.88;
+}
+
+html[data-reading-font='naskh'] {
+  --reading: 'Noto Naskh Arabic', 'Amiri', 'Noto Serif CJK SC', Georgia, serif;
+  --reader-size: 1.22rem;
+  --reader-leading: 1.95;
+}
+
+html[data-reading-size='sm'] {
+  --reader-size: 1.02rem;
+}
+
+html[data-reading-size='lg'] {
+  --reader-size: 1.26rem;
+}
+
+html[data-reading-font='naskh'][data-reading-size='sm'] {
+  --reader-size: 1.12rem;
+}
+
+html[data-reading-font='naskh'][data-reading-size='lg'] {
+  --reader-size: 1.36rem;
 }
 
 html[data-theme='dark'] {
   --ink: #ece5d6;
-  --ink-soft: #aca79c;
-  --ink-faint: #8a887f;
+  --ink-soft: #b6b0a4;
+  --ink-faint: #928f85;
   --paper: #131519;
   --paper-deep: #1a1d22;
   --surface: #181b20;
   --rule: #2c3037;
   --rule-strong: #454b54;
 
-  --rubric: #dd6a5e;
+  --rubric: #e07266;
   --rubric-wash: #2a1c1b;
   --jade: #6cb2a3;
   --jade-wash: #17231f;
@@ -60,7 +85,7 @@ html[data-theme='dark'] {
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--header-h) + 1.5rem);
+  scroll-padding-top: calc(var(--header-h) + 5rem);
   background: var(--paper);
   caret-color: var(--rubric);
   scrollbar-color: var(--rule-strong) var(--paper);
@@ -104,24 +129,37 @@ a:hover {
 h1,
 h2,
 h3,
-h4 {
-  font-family: var(--display);
-  font-weight: 600;
-  line-height: 1.35;
-  margin: 2.4rem 0 1rem;
+h4,
+h5,
+h6 {
+  font-family: var(--heading);
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 2.2rem 0 0.85rem;
   text-wrap: balance;
+  color: var(--ink);
 }
 
 h1 {
-  font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+  line-height: 1.3;
 }
 
 h2 {
-  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+  font-size: clamp(1.32rem, 2.2vw, 1.7rem);
 }
 
 h3 {
-  font-size: 1.25rem;
+  font-size: 1.2rem;
+}
+
+h4 {
+  font-size: 1.06rem;
+}
+
+strong,
+b {
+  font-weight: 700;
 }
 
 p {
@@ -140,10 +178,11 @@ samp {
   font-family: var(--mono);
   font-size: 0.86em;
   direction: ltr;
-  unicode-bidi: embed;
-  background: color-mix(in srgb, var(--rule) 45%, transparent);
-  padding: 0.08em 0.34em;
-  border-radius: 4px;
+  unicode-bidi: isolate;
+  background: color-mix(in srgb, var(--paper-deep) 82%, transparent);
+  border: 1px solid color-mix(in srgb, var(--rule) 75%, transparent);
+  padding: 0.1em 0.36em;
+  border-radius: 5px;
 }
 
 .katex {
@@ -163,25 +202,34 @@ pre {
   text-align: left;
   background: var(--code-bg);
   color: var(--code-text);
+  border: 1px solid color-mix(in srgb, var(--ink) 14%, transparent);
   border-radius: 10px;
-  padding: 1.1rem 1.25rem;
+  padding: 1.05rem 1.25rem;
   overflow-x: auto;
   font-size: 0.88rem;
-  line-height: 1.75;
-  margin: 1.6rem 0;
+  line-height: 1.72;
+  margin: 1.5rem 0;
   scrollbar-width: thin;
+}
+
+html[data-theme='dark'] pre {
+  border-color: var(--rule);
 }
 
 pre code {
   background: transparent;
+  border: 0;
   padding: 0;
   font-size: 1em;
+  unicode-bidi: normal;
 }
 
 blockquote {
-  margin: 1.8rem 0;
-  padding: 0.35rem 1.3rem 0.35rem 0;
-  border-inline-start: 2px solid var(--rubric);
+  margin: 1.6rem 0;
+  padding: 0.65rem 1.2rem;
+  border-inline-start: 3px solid var(--rubric);
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
   color: var(--ink-soft);
   font-style: normal;
 }
@@ -197,28 +245,34 @@ blockquote p:last-child {
 table {
   border-collapse: collapse;
   width: 100%;
-  margin: 1.8rem 0;
-  font-size: 0.98rem;
+  margin: 1.6rem 0;
+  font-size: 0.96rem;
   font-variant-numeric: tabular-nums;
 }
 
 th,
 td {
   border-bottom: 1px solid var(--rule);
-  padding: 0.6rem 0.7rem;
+  padding: 0.62rem 0.78rem;
   text-align: start;
+  vertical-align: top;
 }
 
 th {
-  font-family: var(--display);
-  font-weight: 600;
+  font-family: var(--heading);
+  font-weight: 700;
+  background: color-mix(in srgb, var(--paper-deep) 65%, transparent);
   border-bottom: 2px solid var(--rule-strong);
+}
+
+tbody tr:hover {
+  background: color-mix(in srgb, var(--paper-deep) 40%, transparent);
 }
 
 hr {
   border: 0;
   border-top: 1px solid var(--rule);
-  margin: 2.4rem 0;
+  margin: 2.2rem 0;
 }
 
 .container {
@@ -258,12 +312,13 @@ hr {
 .button {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.5rem;
-  font-family: var(--display);
-  font-size: 0.98rem;
+  font-family: var(--heading);
+  font-size: 0.96rem;
   font-weight: 600;
-  line-height: 1;
-  padding: 0.85rem 1.5rem;
+  line-height: 1.1;
+  padding: 0.8rem 1.35rem;
   color: var(--paper);
   background: var(--ink);
   border: 1px solid var(--ink);
@@ -272,7 +327,8 @@ hr {
   cursor: pointer;
   transition:
     transform 0.18s ease-out,
-    background-color 0.18s ease-out;
+    background-color 0.18s ease-out,
+    border-color 0.18s ease-out;
 }
 
 .button:hover {

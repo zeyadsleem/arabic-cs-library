@@ -61,6 +61,6 @@
 <style>
   .lab-editor { display: flex; flex: 1 1 60%; flex-direction: column; min-width: 0; min-height: 0; width: 100%; overflow: hidden; }
   .editor-host { flex: 1; min-height: 220px; max-width: 100%; background: #282c34; text-align: left; resize: vertical; overflow: hidden; }
-  textarea { min-height: 400px; width: 100%; font-family: monospace; direction: ltr; }
+  textarea { min-height: 400px; width: 100%; font-family: var(--mono); direction: ltr; }
   @media (max-width: 700px) { .editor-host { height: 380px; } }
 </style>

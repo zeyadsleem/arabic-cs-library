@@ -18,13 +18,15 @@
 
 | الرمز | القيمة | الدور |
 | --- | --- | --- |
-| `--display` | `'Reem Kufi', 'Noto Kufi Arabic', system-ui, sans-serif` | العناوين (h1–h4) وواجهة المطبعة: اسم الموقع، أسماء الأزرار، عناوين البطاقات، أرقام المراحل |
-| `--ui` | `'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif` | واجهة الصفحات: التنقّل، الشرائح، حقول البحث، صناديق التمارين |
-| `--reading` | `'Noto Naskh Arabic', 'Amiri', Georgia, serif` | متن القراءة وحده (`.reader-content`) |
+| `--display` | `'Reem Kufi', 'Noto Kufi Arabic', 'Noto Sans CJK SC', system-ui, sans-serif` | العناوين (h1–h4) وواجهة المطبعة: اسم الموقع، أسماء الأزرار، عناوين البطاقات، أرقام المراحل |
+| `--ui` | `'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, 'Noto Sans CJK SC', sans-serif` | واجهة الصفحات: التنقّل، الشرائح، حقول البحث، صناديق التمارين |
+| `--reading` | `'Noto Naskh Arabic', 'Amiri', 'Noto Serif CJK SC', Georgia, serif` | متن القراءة وحده (`.reader-content`) |
 | `--body` | `var(--ui)` | اسم مستعار لواجهة الصفحة الافتراضية |
-| `--mono` | `'IBM Plex Mono', ui-monospace, monospace` | الشيفرة والأرقام والبيانات الوصفية والإحالات |
+| `--mono` | `'IBM Plex Mono', ui-monospace, 'Noto Sans Mono CJK SC', monospace` | الشيفرة والأرقام والبيانات الوصفية والإحالات |
 
 `app.html` يحمّل من Google Fonts: Reem Kufi بأوزان 500/600، وIBM Plex Sans Arabic بـ400/500/600، وNoto Naskh Arabic بـ400/600، وIBM Plex Mono بـ400/500.
+
+تضيف كل حزمة خطوط بديلاً صريحاً من Noto CJK بعد الخطوط العربية وقبل العائلات العامة (`system-ui`/`sans-serif`/`serif`/`monospace`)، حتى تُعرض النصوص الصينية واليابانية والكورية في المتن والشيفرة بخط Noto عند توفّره على الجهاز بدل الاعتماد على سقوط الخط العام. لا تُحمَّل Noto CJK من الويب لضخامة حجمها؛ هي بديل محلي فقط.
 
 ### الألوان
 
