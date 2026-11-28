@@ -1,0 +1,28 @@
+{
+  "chapters": [
+    {
+      "key": "agents-robots-us",
+      "title": "Agents, robots, and us: Skill partnerships in the age of AI",
+      "titleAr": "الوكلاء والروبوتات ونحن: شراكات المهارات في عصر الذكاء الاصطناعي",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "الوكلاء والروبوتات ونحن",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "gen-z-skills",
+      "title": "Mind the Gap: Gen Z's three must-have skills in the age of AI",
+      "titleAr": "سدّ الفجوة: المهارات الثلاث التي لا غنى عنها لجيل Z",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "سدّ الفجوة: مهارات جيل Z الثلاث",
+          "order": 0
+        }
+      ]
+    }
+  ]
+}

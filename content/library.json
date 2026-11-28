@@ -1223,6 +1223,23 @@
       "pages": 406,
       "completeCourse": false,
       "prerequisites": []
+    },
+    {
+      "id": "mckinsey-ar",
+      "title": "مقالات ماكنزي: العمل في عصر الذكاء الاصطناعي",
+      "titleEn": "McKinsey: Work in the Age of AI",
+      "author": "McKinsey Global Institute / McKinsey & Company",
+      "description": "مقالان مترجمان عن مستقبل العمل والمهارات: تقرير معهد ماكنزي «الوكلاء والروبوتات ونحن» (نوفمبر 2025) عن شراكات المهارات بين البشر والوكلاء والروبوتات، والأثر المحتمل على 57% من ساعات العمل الأمريكية و2.9 تريليون دولار من القيمة الاقتصادية بحلول 2030؛ ومقال «سدّ الفجوة» عن المهارات الثلاث التي لا غنى عنها لجيل Z: التفكير النقدي والفضول الفكري والمرونة.",
+      "sourceUrl": "https://www.mckinsey.com/mgi/our-research/agents-robots-and-us-skill-partnerships-in-the-age-of-ai",
+      "license": "جميع الحقوق محفوظة لـ McKinsey & Company",
+      "licenseUrl": "https://www.mckinsey.com/terms-of-use",
+      "status": "translated",
+      "order": 1,
+      "format": "web",
+      "pages": 2,
+      "completeCourse": false,
+      "note": "ترجمة عربية غير رسمية وغير تجارية لمقالين منشورين على موقع ماكنزي، تُقرأ كمرجع للاطّلاع. حقوق النص الإنجليزي الأصلي محفوظة لماكنزي. صُناديق التقرير الجانبية مختصرة في الترجمة، ومخططات التقرير غير مضمّنة.",
+      "prerequisites": []
     }
   ]
 }
