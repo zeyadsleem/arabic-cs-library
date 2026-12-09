@@ -9,7 +9,7 @@ source: https://www.crypto101.io/
 لا يوجد نظام تشفير عملي يبنى دفعةً واحدة. في هذا القسم نبدأ من لبنات (primitives)
 بسيطة جدًّا، ثم نضيف كلّ لبنة جديدة تدريجيًا مبيّنين الحاجة إليها. وهي:
 
-- [الاو الحصري (XOR)](/book/crypto-101/exclusive-or/index)
+- [الأو الحصري (XOR)](/book/crypto-101/exclusive-or/index)
 - [شيفرات الكتل](/book/crypto-101/block-ciphers/index)
 - [شيفرات التيار](/book/crypto-101/stream-ciphers/index)
 - [تبادل المفاتيح](/book/crypto-101/key-exchange/index)
