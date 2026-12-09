@@ -169,29 +169,29 @@ current_logfiles  pg_hba.conf   pg_replslot    pg_subtrans   postgresql.auto.con
 
 ```bash
 $ cat /usr/local/pgsql/backup/full/backup_manifest
-{ &#34;PostgreSQL-Backup-Manifest-Version&#34;: 2,
-&#34;System-Identifier&#34;: 7426689740139212305,
-&#34;Files&#34;: [
-{ &#34;Path&#34;: &#34;backup_label&#34;, &#34;Size&#34;: 225, &#34;Last-Modified&#34;: &#34;2024-10-17 10:41:48 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;1950abcb&#34; },
-{ &#34;Path&#34;: &#34;postgresql.conf&#34;, &#34;Size&#34;: 30771, &#34;Last-Modified&#34;: &#34;2024-10-17 10:29:00 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;a9c769e0&#34; },
-{ &#34;Path&#34;: &#34;postgresql.auto.conf&#34;, &#34;Size&#34;: 88, &#34;Last-Modified&#34;: &#34;2024-10-17 10:29:12 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;536f950b&#34; },
-{ &#34;Path&#34;: &#34;pg_ident.conf&#34;, &#34;Size&#34;: 2640, &#34;Last-Modified&#34;: &#34;2024-10-17 10:29:12 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;0ce04d87&#34; },
-{ &#34;Path&#34;: &#34;pg_xact/0000&#34;, &#34;Size&#34;: 8192, &#34;Last-Modified&#34;: &#34;2024-10-17 10:41:48 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;4c2ce5fc&#34; },
-{ &#34;Path&#34;: &#34;pg_hba.conf&#34;, &#34;Size&#34;: 5711, &#34;Last-Modified&#34;: &#34;2024-10-17 10:29:12 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;d62da38c&#34; },
-{ &#34;Path&#34;: &#34;PG_VERSION&#34;, &#34;Size&#34;: 3, &#34;Last-Modified&#34;: &#34;2024-10-17 10:29:12 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;64440205&#34; },
-{ &#34;Path&#34;: &#34;base/4/113&#34;, &#34;Size&#34;: 8192, &#34;Last-Modified&#34;: &#34;2024-10-17 10:29:12 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;d1bc40bb&#34; },
-{ &#34;Path&#34;: &#34;base/4/1417&#34;, &#34;Size&#34;: 0, &#34;Last-Modified&#34;: &#34;2024-10-17 10:29:12 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;00000000&#34; },
-{ &#34;Path&#34;: &#34;base/4/2610_fsm&#34;, &#34;Size&#34;: 24576, &#34;Last-Modified&#34;: &#34;2024-10-17 10:29:12 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;b9b5f34f&#34; },
-{ &#34;Path&#34;: &#34;base/4/3542&#34;, &#34;Size&#34;: 16384, &#34;Last-Modified&#34;: &#34;2024-10-17 10:29:12 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;e7f849bf&#34; },
+{ "PostgreSQL-Backup-Manifest-Version": 2,
+"System-Identifier": 7426689740139212305,
+"Files": [
+{ "Path": "backup_label", "Size": 225, "Last-Modified": "2024-10-17 10:41:48 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "1950abcb" },
+{ "Path": "postgresql.conf", "Size": 30771, "Last-Modified": "2024-10-17 10:29:00 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "a9c769e0" },
+{ "Path": "postgresql.auto.conf", "Size": 88, "Last-Modified": "2024-10-17 10:29:12 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "536f950b" },
+{ "Path": "pg_ident.conf", "Size": 2640, "Last-Modified": "2024-10-17 10:29:12 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "0ce04d87" },
+{ "Path": "pg_xact/0000", "Size": 8192, "Last-Modified": "2024-10-17 10:41:48 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "4c2ce5fc" },
+{ "Path": "pg_hba.conf", "Size": 5711, "Last-Modified": "2024-10-17 10:29:12 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "d62da38c" },
+{ "Path": "PG_VERSION", "Size": 3, "Last-Modified": "2024-10-17 10:29:12 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "64440205" },
+{ "Path": "base/4/113", "Size": 8192, "Last-Modified": "2024-10-17 10:29:12 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "d1bc40bb" },
+{ "Path": "base/4/1417", "Size": 0, "Last-Modified": "2024-10-17 10:29:12 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "00000000" },
+{ "Path": "base/4/2610_fsm", "Size": 24576, "Last-Modified": "2024-10-17 10:29:12 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "b9b5f34f" },
+{ "Path": "base/4/3542", "Size": 16384, "Last-Modified": "2024-10-17 10:29:12 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "e7f849bf" },
 
 ... snip ...
 
-{ &#34;Path&#34;: &#34;global/pg_control&#34;, &#34;Size&#34;: 8192, &#34;Last-Modified&#34;: &#34;2024-10-17 10:41:48 GMT&#34;, &#34;Checksum-Algorithm&#34;: &#34;CRC32C&#34;, &#34;Checksum&#34;: &#34;43872087&#34; }
+{ "Path": "global/pg_control", "Size": 8192, "Last-Modified": "2024-10-17 10:41:48 GMT", "Checksum-Algorithm": "CRC32C", "Checksum": "43872087" }
 ],
-&#34;WAL-Ranges&#34;: [
-{ &#34;Timeline&#34;: 1, &#34;Start-LSN&#34;: &#34;0/4000028&#34;, &#34;End-LSN&#34;: &#34;0/4000120&#34; }
+"WAL-Ranges": [
+{ "Timeline": 1, "Start-LSN": "0/4000028", "End-LSN": "0/4000120" }
 ],
-&#34;Manifest-Checksum&#34;: &#34;4c6d8a85379990904f6986f5bfd98db9f4640cfc96f440f8674abe6251cfffb8&#34;}
+"Manifest-Checksum": "4c6d8a85379990904f6986f5bfd98db9f4640cfc96f440f8674abe6251cfffb8"}
 ```
 
 # 10.2. كيفية عمل الاستعادة الزمنية
@@ -213,7 +213,7 @@ $ cat /usr/local/pgsql/backup/full/backup_manifest
 ```
 # Place archive logs under /mnt/server/archivedir directory.
 restore_command = 'cp /mnt/server/archivedir/%f %p'
-recovery_target_time = &#34;2024-1-1 12:05 GMT&#34;
+recovery_target_time = "2024-1-1 12:05 GMT"
 ```
 
 عند تشغيل PostgreSQL، يدخل وضع PITR إذا كان تجمّع قاعدة البيانات يحتوي على ملف **backup_label** وملف **recovery.signal** (أو recovery.conf في الإصدار 11 أو أقدم).
@@ -395,13 +395,13 @@ $ cat /home/postgres/archivelogs/00000002.history
 في الإصدار 9.3 وما بعده:
 
 ```
-timelineId	LSN	&#34;reason&#34;
+timelineId	LSN	"reason"
 ```
 
 حتى الإصدار 9.2:
 
 ```
-timelineId	WAL_segment	&#34;reason&#34;
+timelineId	WAL_segment	"reason"
 ```
 
 # 10.4. الاستعادة الزمنية باستخدام ملف تاريخ الخط الزمني
@@ -412,7 +412,7 @@ timelineId	WAL_segment	&#34;reason&#34;
 
 ```
 restore_command = 'cp /mnt/server/archivedir/%f %p'
-recovery_target_time = &#34;2024-1-1 12:15:00 GMT&#34;
+recovery_target_time = "2024-1-1 12:15:00 GMT"
 recovery_target_timeline = 2
 ```
 
@@ -488,10 +488,10 @@ $ cat /home/postgres/archivelogs/00000003.history
 ويوضّح المثال التالي ملفي النسخة الكاملة والتزايدية للجدول t1:
 
 ```bash
-$ ls -la -h backup/full/base/16425/ | grep &#34;16551$&#34;
+$ ls -la -h backup/full/base/16425/ | grep "16551$"
 -rw------- 1 postgres postgres 32K Oct 17 11:11 16551
 16551
-$ ls -la -h backup/inc01/base/16425/ | grep &#34;16551$&#34;
+$ ls -la -h backup/inc01/base/16425/ | grep "16551$"
 -rw------- 1 postgres postgres 24K Oct 17 11:20 INCREMENTAL.16551
 INCREMENTAL.16551
 ```

@@ -49,7 +49,7 @@ testdb=# SELECT version();
 (1 row)
 
 testdb=# \d tbl
-      Table &#34;public.tbl&#34;
+      Table "public.tbl"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |

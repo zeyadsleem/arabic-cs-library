@@ -155,7 +155,7 @@ source: https://www.interdb.jp/pg/pgsql12/index.html
 
 ```
 testdb=# UPDATE tbl SET data = 'updated_value' WHERE id = 1;
-ERROR:  cannot update table &#34;tbl&#34; because it does not have a replica identity and publishes updates
+ERROR:  cannot update table "tbl" because it does not have a replica identity and publishes updates
 HINT:  To enable updating the table, set REPLICA IDENTITY using ALTER TABLE.
 ```
 
@@ -590,7 +590,7 @@ synced              | f
  * *_INTERNAL_* actions.
  *
  * The INTERNAL_SPEC_INSERT and INTERNAL_SPEC_CONFIRM, and INTERNAL_SPEC_ABORT
- * changes concern &#34;speculative insertions&#34;, their confirmation, and abort
+ * changes concern "speculative insertions", their confirmation, and abort
  * respectively.  They're used by INSERT .. ON CONFLICT .. UPDATE.  Users of
  * logical decoding don't have to care about these.
  */
@@ -1342,11 +1342,11 @@ total 68M
 
 ```json
 [B] lsn=0/1CAA128  ts=2026-03-28T16:55:00  txid=840
-[R] oid=16456  &#34;public&#34;.&#34;tbl_a&#34;  'd'  3cols      [id:int4(key)][name:text][data:int4]
-[I] oid=16456  N      [t&#34;2&#34;][t&#34;Bob&#34;][t&#34;2&#34;]
-[R] oid=16464  &#34;public&#34;.&#34;tbl_b&#34;  'd'  3cols      [id:int4(key)][name:text][data:int4]
-[I] oid=16464  N      [t&#34;11&#34;][t&#34;Luke&#34;][t&#34;110&#34;]
-[D] oid=16464  K      [t&#34;10&#34;][u][u]
+[R] oid=16456  "public"."tbl_a"  'd'  3cols      [id:int4(key)][name:text][data:int4]
+[I] oid=16456  N      [t"2"][t"Bob"][t"2"]
+[R] oid=16464  "public"."tbl_b"  'd'  3cols      [id:int4(key)][name:text][data:int4]
+[I] oid=16464  N      [t"11"][t"Luke"][t"110"]
+[D] oid=16464  K      [t"10"][u][u]
 [C] flags=0  commit=0/1CAA128  end=0/1CAA200  ts=2026-03-28T16:55:10
 ```
 
@@ -1358,10 +1358,10 @@ total 68M
 
 ```json
 [B] lsn=0/1CA9E00  ts=2026-03-28T16:55:05  txid=841
-[R] oid=16456  &#34;public&#34;.&#34;tbl_a&#34;  'd'  3cols      [id:int4(key)][name:text][data:int4]
-[I] oid=16456  N      [t&#34;3&#34;][t&#34;Candy&#34;][t&#34;3&#34;]
-[U] oid=16456  N      [t&#34;1&#34;][t&#34;Alice&#34;][t&#34;2&#34;]
-[U] oid=16456  N      [t&#34;1&#34;][t&#34;Alice&#34;][t&#34;3&#34;]
+[R] oid=16456  "public"."tbl_a"  'd'  3cols      [id:int4(key)][name:text][data:int4]
+[I] oid=16456  N      [t"3"][t"Candy"][t"3"]
+[U] oid=16456  N      [t"1"][t"Alice"][t"2"]
+[U] oid=16456  N      [t"1"][t"Alice"][t"3"]
 [C] flags=0  commit=0/1CA9E00  end=0/1CA9F00  ts=2026-03-28T16:55:15
 ```
 
@@ -1441,11 +1441,11 @@ COMMIT 841
 
 ```json
 [S] txid=842  first_segment=1
-[R] oid=16456  &#34;public&#34;.&#34;tbl_a&#34;  'd'  3cols  [id:int4(key)][name:text][data:int4]
-[I] txid=842  oid=16456  N  [t&#34;1&#34;][t&#34;Data1&#34;][t&#34;100&#34;]
-[I] txid=842  oid=16456  N  [t&#34;2&#34;][t&#34;Data2&#34;][t&#34;200&#34;]
+[R] oid=16456  "public"."tbl_a"  'd'  3cols  [id:int4(key)][name:text][data:int4]
+[I] txid=842  oid=16456  N  [t"1"][t"Data1"][t"100"]
+[I] txid=842  oid=16456  N  [t"2"][t"Data2"][t"200"]
 ... (thousands of INSERTs) ...
-[I] txid=842  oid=16456  N  [t&#34;50000&#34;][t&#34;Data50000&#34;][t&#34;5000000&#34;]
+[I] txid=842  oid=16456  N  [t"50000"][t"Data50000"][t"5000000"]
 [E]
 ```
 
@@ -1455,9 +1455,9 @@ COMMIT 841
 
 ```json
 [S] txid=842  first_segment=0
-[I] txid=842  oid=16456  N  [t&#34;50001&#34;][t&#34;Data50001&#34;][t&#34;5000100&#34;]
+[I] txid=842  oid=16456  N  [t"50001"][t"Data50001"][t"5000100"]
 ... (further INSERTs) ...
-[I] txid=842  oid=16456  N  [t&#34;100000&#34;][t&#34;Data100000&#34;][t&#34;10000000&#34;]
+[I] txid=842  oid=16456  N  [t"100000"][t"Data100000"][t"10000000"]
 [E]
 ```
 
@@ -1508,8 +1508,8 @@ COMMIT 841
 
 ```json
 [B] lsn=0/1CA96C0  ts=2026-03-29T16:55:05  txid=845
-[R] oid=16456  &#34;public&#34;.&#34;tbl_a&#34;  'd'  3cols      [id:int4(key)][name:text][data:int4]
-[I] oid=16456  N      [t&#34;3&#34;][t&#34;Candy&#34;][t&#34;3&#34;]
+[R] oid=16456  "public"."tbl_a"  'd'  3cols      [id:int4(key)][name:text][data:int4]
+[I] oid=16456  N      [t"3"][t"Candy"][t"3"]
 [C] flags=0  commit=0/1CA9E00  end=0/1CA9F00  ts=2026-03-29T16:55:15
 ```
 

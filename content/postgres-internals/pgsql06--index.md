@@ -288,7 +288,7 @@ $$ \begin{align*} 1821 < (150002000 - 150000000) \end{align*} $$
 ```
 testdb=# VACUUM table_1;
 VACUUM
-testdb=# SELECT n.nspname as &#34;Schema&#34;, c.relname as &#34;Name&#34;, c.relfrozenxid
+testdb=# SELECT n.nspname as "Schema", c.relname as "Name", c.relfrozenxid
              FROM pg_catalog.pg_class c
              LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace
              WHERE c.relkind IN ('r','')
@@ -348,7 +348,7 @@ testdb=# SELECT datname, datfrozenxid FROM pg_database WHERE datname = 'testdb';
 فيما يلي المخرجات الفعلية لقيمة pg_database.datfrozenxid وملفات سجل الالتزام:
 
 ```bash
-$ psql testdb -c &#34;SELECT datname, datfrozenxid FROM pg_database&#34;
+$ psql testdb -c "SELECT datname, datfrozenxid FROM pg_database"
   datname  | datfrozenxid
 -----------+--------------
  template1 |      7308883
@@ -359,7 +359,7 @@ $ psql testdb -c &#34;SELECT datname, datfrozenxid FROM pg_database&#34;
 ```
 
 ```bash
-$ ls -la -h data/pg_xact/	# In versions 9.6 or earlier, &#34;ls -la -h data/pg_clog/&#34;
+$ ls -la -h data/pg_xact/	# In versions 9.6 or earlier, "ls -la -h data/pg_clog/"
 total 316K
 drwx------  2 postgres postgres   28 Dec 29 17:15 .
 drwx------ 20 postgres postgres 4.0K Dec 29 17:13 ..
@@ -594,13 +594,13 @@ testdb=# VACUUM tbl;
 
 ```
 testdb=# \d tbl
-                 Table &#34;public.tbl&#34;
+                 Table "public.tbl"
  Column |  Type   | Collation | Nullable | Default
 --------+---------+-----------+----------+---------
  id     | integer |           | not null |
  data   | text    |           |          |
 Indexes:
-    &#34;tbl_pkey&#34; PRIMARY KEY, btree (id)
+    "tbl_pkey" PRIMARY KEY, btree (id)
 ```
 
 في هذا المثال، تكون REPLICA IDENTITY هي المفتاح الأساسي: “tbl_pkey”.

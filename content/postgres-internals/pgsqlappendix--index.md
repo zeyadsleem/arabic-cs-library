@@ -108,7 +108,7 @@ $ cat aio_read.c
 #define BUFFER_SIZE 8
 #define PAGE_SIZE 8
 #define QUEUE_SIZE 4
-#define REL_FILE &#34;rel.data&#34;
+#define REL_FILE "rel.data"
 
 int
 main()
@@ -162,7 +162,7 @@ main()
         /* Output the results */
         blockNum = (int)cqe->user_data;
         buff_id = dest[blockNum];
-        printf(&#34;CQ[%d]: BlockNum_%d -> BufferPool[%d] offset=%3d bytes=%2d: [%s]\n&#34;,
+        printf("CQ[%d]: BlockNum_%d -> BufferPool[%d] offset=%3d bytes=%2d: [%s]\n",
               i+1, blockNum, buff_id, blockNum * PAGE_SIZE, PAGE_SIZE, BufferPool[buff_id]);
     }
 
@@ -183,7 +183,7 @@ CQ[4]: BlockNum_3 -> BufferPool[0] offset= 24 bytes= 8: [D0000011]
 أولًا، يفتح البرنامج الملف ويهيّئ نسخة io_uring.
 
 ```
-#define REL_FILE &#34;rel.data&#34;
+#define REL_FILE "rel.data"
 
 int fd;
 struct io_uring ring;
@@ -236,7 +236,7 @@ for (int i = 0; i < QUEUE_SIZE; i++) {
     /* Output the results */
     blockNum = (int)cqe->user_data;
     buff_id = dest[blockNum];
-    printf(&#34;CQ[%d]: BlockNum_%d -> BufferPool[%d] offset=%3d bytes=%2d: [%s]\n&#34;,
+    printf("CQ[%d]: BlockNum_%d -> BufferPool[%d] offset=%3d bytes=%2d: [%s]\n",
            i+1, blockNum, buff_id, blockNum * PAGE_SIZE, PAGE_SIZE, BufferPool[buff_id]);
 }
 ```
@@ -273,7 +273,7 @@ $ cat aio_readv.c
 #define BUFFER_SIZE 8
 #define PAGE_SIZE 8
 #define QUEUE_SIZE 4
-#define REL_FILE &#34;rel.data&#34;
+#define REL_FILE "rel.data"
 
 int
 main()
@@ -324,10 +324,10 @@ main()
     io_uring_cqe_seen(&ring, cqe);
 
     /* Output the results scattered into the buffer pool */
-    printf(&#34;CQ: readv completed: %d bytes read\n&#34;, cqe->res);
+    printf("CQ: readv completed: %d bytes read\n", cqe->res);
     for (int blockNum = 0; blockNum < QUEUE_SIZE; blockNum++) {
         int buff_id = dest[blockNum];
-        printf(&#34;\tBlockNum_%d -> BufferPool[%d] offset=%3d bytes=%2d: [%s]\n&#34;,
+        printf("\tBlockNum_%d -> BufferPool[%d] offset=%3d bytes=%2d: [%s]\n",
                blockNum, buff_id, blockNum * PAGE_SIZE, PAGE_SIZE, BufferPool[buff_id]);
     }
 
@@ -392,10 +392,10 @@ io_uring_wait_cqe(&ring, &cqe);
 io_uring_cqe_seen(&ring, cqe);
 
 /* Output the results scattered into the buffer pool */
-printf(&#34;CQ: readv completed: %d bytes read\n&#34;, cqe->res);
+printf("CQ: readv completed: %d bytes read\n", cqe->res);
 for (int blockNum = 0; blockNum < QUEUE_SIZE; blockNum++) {
     int buff_id = dest[blockNum];
-    printf(&#34;\tBlockNum_%d -> BufferPool[%d] offset=%3d bytes=%2d: [%s]\n&#34;,
+    printf("\tBlockNum_%d -> BufferPool[%d] offset=%3d bytes=%2d: [%s]\n",
            blockNum, buff_id, blockNum * PAGE_SIZE, PAGE_SIZE, BufferPool[buff_id]);
 }
 ```
