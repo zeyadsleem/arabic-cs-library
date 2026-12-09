@@ -9,23 +9,14 @@ source: https://www.patterns.dev/vue/state-management/
 
 ```javascript
 <template>
-
 <div>
-
 <h2>The numbers are {{ numbers }}!</h2>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 const numbers = ref([1, 2, 3]);
-
-</script>
-```
+</script>```
 
 تُهيّئ الدالة `ref()` المكوّن ليكون *تفاعليًا* (reactive). وإذا تغيّرت قيمة خاصية تفاعلية مستخدَمة في القالب، فإن عرض المكوّن سيُعاد عرضه ليُظهر التغيير.
 
@@ -47,45 +38,27 @@ const numbers = ref([1, 2, 3]);
 
 ```javascript
 <template>
-
 <div>
-
 <ChildComponent :numbers="numbers" />
-
 </div>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 import ChildComponent from "./ChildComponent";
-
 const numbers = ref([1, 2, 3]);
-
-</script>
-```
+</script>```
 
 **ChildComponent**
 
 ```javascript
 <template>
-
 <div>
-
 <h2>{{ numbers }}</h2>
-
 </div>
-
 </template>
-
 <script setup>
-
 const { buttonText } = defineProps(["numbers"]);
-
-</script>
-```
+</script>```
 
 يمرّر المكوّن `ParentComponent` مصفوفة `numbers` كخصائص (props) تحمل الاسم نفسه إلى `ChildComponent`. و`ChildComponent` يربط ببساطة قيمة `numbers` على قالبه.
 
@@ -124,53 +97,31 @@ const numbers = ref([1, 2, 3]);
 
 ```javascript
 <template>
-
 <div>
-
 <h2>{{ numbers }}</h2>
-
 <input v-model="number" type="number" />
-
 <button @click="$emit('number-added', Number(number))">
-
 Add new number
-
 </button>
-
 </div>
-
 </template>
-
 <script setup>
-
 const { numbers } = defineProps(["numbers"]);
-
-</script>
-```
+</script>```
 
 **ParentComponent**
 
 ```javascript
 <template>
-
 <div>
-
 <ChildComponent :numbers="numbers" @number-added="(n) => numbers.push(n)" />
-
 </div>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 import ChildComponent from "./ChildComponent";
-
 const numbers = ref([1, 2, 3]);
-
-</script>
-```
+</script>```
 
 يمتلك المكوّن `ChildComponent` حقل إدخال يلتقط قيمة `number` وزرًّا يُصدر حدثًا مخصّصًا اسمه `number-added` يحمل قيمة `number` الملتقطة.
 
@@ -212,19 +163,12 @@ const numbers = ref([1, 2, 3]);
 
 ```javascript
 import { reactive } from "vue";
-
 export const store = reactive({
-
 numbers: [1, 2, 3],
-
 addNumber(newNumber) {
-
 this.numbers.push(newNumber);
-
 },
-
-});
-```
+});```
 
 يحتوي المخزن على مصفوفة `numbers` وطريقة `addNumber` التي تقبل حمولة (payload) وتُحدّث مباشرةً قيمة `numbers` في المخزن.
 
@@ -236,21 +180,13 @@ this.numbers.push(newNumber);
 
 ```javascript
 <template>
-
 <div>
-
 <h2>{{ store.numbers }}</h2>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { store } from "../store.js";
-
-</script>
-```
+</script>```
 
 ويمكننا الآن أن يكون لدينا مكوّن آخر يُسمّى `NumberSubmit` يسمح للمستخدم بإضافة عدد جديد إلى مصفوفة بياناتنا:
 
@@ -258,27 +194,16 @@ import { store } from "../store.js";
 
 ```javascript
 <template>
-
 <div>
-
 <input v-model="numberInput" type="number" />
-
 <button @click="store.addNumber(numberInput)">Add new number</button>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 import { store } from "../store.js";
-
 const numberInput = ref(0);
-
-</script>
-```
+</script>```
 
 يمتلك المكوّن `NumberSubmit` طريقة `addNumber()` تستدعي تغيير (mutation) المخزن `store.addNumber()` وتمرّر الحمولة المتوقّعة.
 
@@ -321,23 +246,14 @@ export const store = reactive({
 
 ```javascript
 import { ref } from "vue";
-
 import { defineStore } from "pinia";
-
 export const useNumbersStore = defineStore("numbers", () => {
-
 const numbers = ref([1, 2, 3]);
-
 function addNumber(newNumber) {
-
 this.numbers.push(newNumber);
-
 }
-
 return { numbers, addNumber };
-
-});
-```
+});```
 
 في المثال أعلاه، نعرّف مخزنًا يُسمّى `numbers` بحالة أولية تحتوي على خاصية `numbers`. ونعرّف أيضًا إجراءً واحدًا هو `addNumber()` يعدّل حالة `numbers`.
 
@@ -345,71 +261,42 @@ return { numbers, addNumber };
 
 ```javascript
 import { createApp } from "vue";
-
 import { createPinia } from "pinia";
-
 import App from "./App.vue";
-
 import "./styles.css";
-
 const app = createApp(App);
-
 const pinia = createPinia();
-
 app.use(pinia);
-
-app.mount("#app");
-```
+app.mount("#app");```
 
 في هذه اللحظة، يمكننا استخدام المخزن الذي أنشأناه حديثًا في مكوّناتنا. وفي المكوّن `NumberDisplay`، سنستورد الدالة `useNumbersStore()` من ملف المخزن ونستدعيها للحصول على الوصول إلى نسخة المخزن. ويمكننا بعد ذلك الإشارة إلى قيمة `numbers` في المخزن داخل قالب المكوّن.
 
 ```javascript
 <template>
-
 <div>
-
 <h2>{{ store.numbers }}</h2>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { useNumbersStore } from "../store";
-
 const store = useNumbersStore();
-
-</script>
-```
+</script>```
 
 وفي المكوّن `NumberSubmit`، يمكننا فعل الشيء نفسه كما في الأعلى للوصول إلى طريقة المخزن `addNumber()` التي ستُستخدم لتحديث خاصية `numbers` في المخزن.
 
 ```javascript
 <template>
-
 <div>
-
 <input v-model="numberInput" type="number" />
-
 <button @click="store.addNumber(numberInput)">Add new number</button>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 import { useNumbersStore } from "../store";
-
 const store = useNumbersStore();
-
 const numberInput = ref(0);
-
-</script>
-```
+</script>```
 
 مع هذه التغييرات، سيتصرّف تطبيقنا تمامًا كما كان من قبل.
 

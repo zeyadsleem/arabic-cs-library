@@ -49,11 +49,8 @@ React ليس بالطبع مكتبة واجهة المستخدم الوحيدة.
 
 ```javascript
 function Badge(props) {
-
 return <h1>Hello, my name is {props.name}</h1>;
-
-}
-```
+}```
 
 هذه الدالة مكوّن React صالح لأنها تقبل وسيطًا واحدًا من نوع كائن الخصائص (*properties*) يحتوي على البيانات، وتعيد عنصر React. تسمى هذه المكوّنات *مكوّنات دالية* لأنها حرفيًا دوال JavaScript.
 
@@ -63,15 +60,10 @@ return <h1>Hello, my name is {props.name}</h1>;
 
 ```javascript
 class Badge extends React.Component {
-
 render() {
-
 return <h1>Hello, my name is {this.props.name}</h1>;
-
 }
-
-}
-```
+}```
 
 > **ملاحظة (React 18+):** لا تزال المكوّنات الصنفية تعمل، لكن React الحديث (v16.8+، وخاصة React 18+) يوصي باستخدام **المكوّنات الدالية مع الخطافات** في الشيفرة الجديدة. المكوّنات الدالية أبسط، وتتجنب تعقيد `this` وطرق دورة الحياة، وتعمل بسلاسة مع الميزات الجديدة مثل مصرّف React والعرض المتزامن. وتنص [وثائق React](https://react.dev/reference/react/Component) صراحةً على عدم توصية باستخدام المكوّنات الصنفية في الشيفرة الجديدة.
 
@@ -85,47 +77,26 @@ return <h1>Hello, my name is {this.props.name}</h1>;
 
 ```javascript
 function Tweet(props) {
-
 return (
-
 <div className="Tweet">
-
 <div className="User">
-
 <Image
-
 className="Avatar"
-
 src={props.author.avatarUrl}
-
 alt={props.author.name}
-
 />
-
 <div className="User-name">{props.author.name}</div>
-
 </div>
-
 <div className="Tweet-text">{props.text}</div>
-
 <Image
-
 className="Tweet-image"
-
 src={props.image.imageUrl}
-
 alt={props.image.description}
-
 />
-
 <div className="Tweet-date">{formatDate(props.date)}</div>
-
 </div>
-
 );
-
-}
-```
+}```
 
 قد يكون التعامل مع هذا المكوّن صعبًا بعض الشيء بسبب تكدّس محتواه، وقد تكون إعادة استخدام أجزاءه الفردية صعبة أيضًا. لكننا ما زلنا نستطيع استخراج بعض المكوّنات منه.
 
@@ -133,23 +104,14 @@ alt={props.image.description}
 
 ```javascript
 function Avatar(props) {
-
 return (
-
 <Image
-
 className="Avatar"
-
 src={props.user.avatarUrl}
-
 alt={props.user.name}
-
 />
-
 );
-
-}
-```
+}```
 
 لا يحتاج `Avatar` إلى معرفة أنه يُعرض داخل `Comment`. لهذا السبب اخترنا لخصيته اسمًا أكثر عمومية: *user* بدلًا من *author*.
 
@@ -157,91 +119,52 @@ alt={props.user.name}
 
 ```javascript
 function Tweet(props) {
-
 return (
-
 <div className="Tweet">
-
 <div className="User">
-
 <Avatar user={props.author} />
-
 <div className="User-name">{props.author.name}</div>
-
 </div>
-
 <div className="Tweet-text">{props.text}</div>
-
 <Image
-
 className="Tweet-image"
-
 src={props.image.imageUrl}
-
 alt={props.image.description}
-
 />
-
 <div className="Tweet-date">{formatDate(props.date)}</div>
-
 </div>
-
 );
-
-}
-```
+}```
 
 الأمر التالي الذي سنفعله هو إنشاء مكوّن `User` يعرض Avatar بجوار اسم المستخدم:
 
 ```javascript
 function User(props) {
-
 return (
-
 <div className="User">
-
 <Avatar user={props.user} />
-
 <div className="User-name">{props.user.name}</div>
-
 </div>
-
 );
-
-}
-```
+}```
 
 الآن سنبسّط `Tweet` أكثر:
 
 ```javascript
 function Tweet(props) {
-
 return (
-
 <div className="Tweet">
-
 <User user={props.author} />
-
 <div className="Tweet-text">{props.text}</div>
-
 <Image
-
 className="Tweet-image"
-
 src={props.image.imageUrl}
-
 alt={props.image.description}
-
 />
-
 <div className="Tweet-date">{formatDate(props.date)}</div>
-
 </div>
-
 );
-
-}
-```
+}```
 
 يبدو استخراج المكوّنات مهمة مملة، لكن المكوّنات القابلة لإعادة الاستخدام تجعل الأمور أسهل عند البرمجة للتطبيقات الأكبر. ومن المعايير الجيدة التي يمكن وضعها في الحسبان عند تبسيط المكوّنات: إذا استُخدم جزء من واجهة المستخدم عدة مرات (*Button أو Panel أو Avatar*)، أو كان معقدًا بما يكفي في حد ذاته (*App أو FeedStory أو Comment*)، فإنه مرشّح جيد لاستخراجه إلى مكوّن منفصل.
 
@@ -276,69 +199,37 @@ alt={props.image.description}
 
 ```javascript
 const LoginContainer = () => {
-
 const [username, setUsername] = useState("");
-
 const [password, setPassword] = useState("");
-
 const login = async (event) => {
-
 event.preventDefault();
-
 const response = await fetch("/api", {
-
 method: "POST",
-
 body: JSON.stringify({
-
 username,
-
 password,
-
 }),
-
 });
-
 // Here we could check response.status to login or show error
-
 };
-
 return (
-
 <LoginForm onSubmit={login}>
-
 <FormInput
-
 name="username"
-
 title="Username"
-
 onChange={(event) => setUsername(event.currentTarget.value)}
-
 value={username}
-
 />
-
 <FormPasswordInput
-
 name="password"
-
 title="Password"
-
 onChange={(event) => setPassword(event.currentTarget.value)}
-
 value={password}
-
 />
-
 <SubmitButton>Login</SubmitButton>
-
 </LoginForm>
-
 );
-
-};
-```
+};```
 
 لمزيد من الأمثلة مثل ما سبق، راجع [التفكير في React 2020](https://dev.to/lukeshiru/thinking-in-react-the-2020-version-4c18).
 
@@ -401,57 +292,31 @@ value={password}
 
 ```json
 [
-
 {
-
 category: "Entertainment",
-
 retweets: "54",
-
 isLocal: false,
-
 text: "Omg. A tweet.",
-
 },
-
 {
-
 category: "Entertainment",
-
 retweets: "100",
-
 isLocal: false,
-
 text: "Omg. Another.",
-
 },
-
 {
-
 category: "Technology",
-
 retweets: "32",
-
 isLocal: false,
-
 text: "New ECMAScript features!",
-
 },
-
 {
-
 category: "Technology",
-
 retweets: "88",
-
 isLocal: true,
-
 text: "Wow, learning React!",
-
 },
-
-];
-```
+];```
 
 نصيحة: قد تجد أدوات مجانية مثل [Excalidraw](https://excalidraw.com) مفيدة لرسم نموذج أولي عالي المستوى لواجهة المستخدم ومكوّناتك.
 
@@ -483,201 +348,111 @@ text: "Wow, learning React!",
 
 ```javascript
 const TweetSearchResults = ({ tweets }) => {
-
 const [filterText, setFilterText] = useState("");
-
 const [inThisLocation, setInThisLocation] = useState(false);
-
 return (
-
 <div>
-
 <SearchBar
-
 filterText={filterText}
-
 inThisLocation={inThisLocation}
-
 setFilterText={setFilterText}
-
 setInThisLocation={setInThisLocation}
-
 />
-
 <TweetList
-
 tweets={tweets}
-
 filterText={filterText}
-
 inThisLocation={inThisLocation}
-
 />
-
 </div>
-
 );
-
-};
-```
+};```
 
 **ii. SearchBar**
 
 ```javascript
 const SearchBar = ({
-
 filterText,
-
 inThisLocation,
-
 setFilterText,
-
 setInThisLocation,
-
 }) => (
-
 <form>
-
 <input
-
 type="text"
-
 placeholder="Search..."
-
 value={filterText}
-
 onChange={(e) => setFilterText(e.target.value)}
-
 />
-
 <p>
-
 <label>
-
 <input
-
 type="checkbox"
-
 checked={inThisLocation}
-
 onChange={(e) => setInThisLocation(e.target.checked)}
-
 />{" "}
-
 Only show tweets in your current location
-
 </label>
-
 </p>
-
 </form>
-
-);
-```
+);```
 
 **iii. قائمة التغريدات (قائمة التغريدات)**
 
 ```javascript
 const TweetList = ({ tweets, filterText, inThisLocation }) => {
-
 const rows = [];
-
 let lastCategory = null;
-
 tweets.forEach((tweet) => {
-
 if (tweet.text.toLowerCase().indexOf(filterText.toLowerCase()) === -1) {
-
 return;
-
 }
-
 if (inThisLocation && !tweet.isLocal) {
-
 return;
-
 }
-
 if (tweet.category !== lastCategory) {
-
 rows.push(
-
 <TweetCategory category={tweet.category} key={tweet.category} />
-
 );
-
 }
-
 rows.push(<TweetRow tweet={tweet} key={tweet.text} />);
-
 lastCategory = tweet.category;
-
 });
-
 return (
-
 <table>
-
 <thead>
-
 <tr>
-
 <th>Tweet Text</th>
-
 <th>Retweets</th>
-
 </tr>
-
 </thead>
-
 <tbody>{rows}</tbody>
-
 </table>
-
 );
-
-};
-```
+};```
 
 **iv. صف فئة التغريدة**
 
 ```javascript
 const TweetCategory = ({ category }) => (
-
 <tr>
-
 <th colSpan="2">{category}</th>
-
 </tr>
-
-);
-```
+);```
 
 **v. صف التغريدة**
 
 ```javascript
 const TweetRow = ({ tweet }) => {
-
 const color = tweet.isLocal ? "inherit" : "red";
-
 return (
-
 <tr>
-
 <td>
-
 <span style="">{tweet.text}</span>
-
 </td>
-
 <td>{tweet.retweets}</td>
-
 </tr>
-
 );
-
-};
-```
+};```
 
 سيكون التنفيذ النهائي هو كامل الشيفرة السابقة مجتمعة وفق التسلسل الهرمي المذكور:
 

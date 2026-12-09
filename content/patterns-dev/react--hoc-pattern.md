@@ -11,9 +11,7 @@ source: https://www.patterns.dev/react/hoc-pattern/
 
 ```javascript
 // The shape of every HOC
-
-type HOC<P> = (Wrapped: React.ComponentType<P>) => React.ComponentType<P>;
-```
+type HOC<P> = (Wrapped: React.ComponentType<P>) => React.ComponentType<P>;```
 
 لا يحتاج المكوّن الملفوف إلى معرفة أي شيء عن السلوك الذي يضيفه HOC. هذا الفصل هو جوهر الأمر كله: يركّز مكوّن `Page` على العرض، ويتولى `withAnalytics(Page)` التتبّع بهدوء.
 
@@ -29,53 +27,31 @@ type HOC<P> = (Wrapped: React.ComponentType<P>) => React.ComponentType<P>;
 
 ```javascript
 import { useEffect } from "react";
-
 import { track } from "./analytics";
-
 export function withAnalytics<P extends object>(
-
 Wrapped: React.ComponentType<P>,
-
 eventName: string,
-
 ) {
-
 function WithAnalytics(props: P) {
-
 useEffect(() => {
-
 track(eventName, { path: window.location.pathname });
-
 }, []);
-
 return <Wrapped {...props} />;
-
 }
-
 // Helpful in React DevTools
-
 WithAnalytics.displayName = `withAnalytics(${
-
 Wrapped.displayName ?? Wrapped.name ?? "Component"
-
 })`;
-
 return WithAnalytics;
-
-}
-```
+}```
 
 الاستخدام عبارة عن سطر واحد عند التصدير:
 
 ```javascript
 function CheckoutPage(props: CheckoutPageProps) {
-
 return <main>{/* ...checkout UI... */}</main>;
-
 }
-
-export default withAnalytics(CheckoutPage, "checkout_viewed");
-```
+export default withAnalytics(CheckoutPage, "checkout_viewed");```
 
 هناك بعض التفاصيل التي يوضحها المثال أعلاه وستنسخها في كل HOC تكتبه تقريبًا:
 
@@ -89,39 +65,22 @@ export default withAnalytics(CheckoutPage, "checkout_viewed");
 
 ```javascript
 import { useFlag } from "./flagsClient";
-
 export function withFeatureFlag<P extends object>(
-
 flagKey: string,
-
 Treatment: React.ComponentType<P>,
-
 Control: React.ComponentType<P>,
-
 ) {
-
 return function WithFeatureFlag(props: P) {
-
 const enabled = useFlag(flagKey);
-
 return enabled ? <Treatment {...props} /> : <Control {...props} />;
-
 };
-
 }
-
 // At the call site:
-
 export const PricingPage = withFeatureFlag(
-
 "pricing_redesign_2025",
-
 PricingPageNew,
-
 PricingPageLegacy,
-
-);
-```
+);```
 
 لاحظ أن `withFeatureFlag` لا يعرض أي شيء بنفسه. فهو محضّر تبديل (switch). هذا مقبول؛ إذ يمكن أن يكون «السلوك الإضافي» في HOC أثرًا جانبيًا، أو خاصية محقونة، أو عرضًا شرطيًا، أو الثلاثة معًا.
 
@@ -131,55 +90,33 @@ PricingPageLegacy,
 
 ```javascript
 export default withErrorBoundary(
-
 withAuthorization(
-
 withAnalytics(CheckoutPage, "checkout_viewed"),
-
 { requiredRole: "customer" },
-
 ),
-
 { fallback: <SomethingWentWrong /> },
-
-);
-```
+);```
 
 فور بدء تداخل ثلاثة أو أربعة منها، يصبح موضع الاستدعاء صعب القراءة. وفي ما يلي طريقتان شائعتان لتنظيفه:
 
 ```javascript
 // 1. Pipe-style composition with a tiny helper
-
 const compose =
-
 (...hocs) =>
-
 (Component) =>
-
 hocs.reduceRight((acc, hoc) => hoc(acc), Component);
-
 export default compose(
-
 withErrorBoundary({ fallback: <SomethingWentWrong /> }),
-
 withAuthorization({ requiredRole: "customer" }),
-
 withAnalyticsEvent("checkout_viewed"),
-
-)(CheckoutPage);
-```
+)(CheckoutPage);```
 
 ```javascript
 // 2. A decorator-like factory: each HOC takes its config first,
-
 //    returns the actual (Component) => Component function.
-
 const withAnalyticsEvent = (eventName: string) =>
-
 <P extends object>(C: React.ComponentType<P>) =>
-
-withAnalytics(C, eventName);
-```
+withAnalytics(C, eventName);```
 
 شاع هذا الأسلوب عبر المكتبة [`recompose`](https://github.com/acdlite/recompose). ويوصي ملف README الخاص بها الآن باستخدام الخطافات (hooks) للشيفرة الجديدة، وقد توقّفت صيانة الحزمة منذ سنوات، وهي إشارة مفيدة إلى المكان الذي تبوأه مجتمع React.
 
@@ -193,19 +130,12 @@ withAnalytics(C, eventName);
 
 ```javascript
 function withTheme<P extends { theme?: Theme }>(Wrapped: React.ComponentType<P>) {
-
 return (props: Omit<P, "theme">) => {
-
 const theme = useTheme();
-
 // Parent-supplied props win because they are spread last
-
 return <Wrapped theme={theme} {...(props as P)} />;
-
 };
-
-}
-```
+}```
 
 في قاعدة شيفرة صغيرة، هذا مقبول. وفي قاعدة كبيرة، فضّل وضع الخصائص المحقونة تحت خاصية نطاق مثل `analytics={...}` و`auth={...}` حتى تصبح التعارضات مستحيلة.
 
@@ -219,23 +149,14 @@ return <Wrapped theme={theme} {...(props as P)} />;
 
 ```javascript
 <WithRouter>
-
 <WithAuth>
-
 <WithTheme>
-
 <WithAnalytics>
-
 <CheckoutPage />
-
 </WithAnalytics>
-
 </WithTheme>
-
 </WithAuth>
-
-</WithRouter>
-```
+</WithRouter>```
 
 هذا هو أكبر سبب وحيد جعل الخطافات المخصصة تحلّ إلى حد كبير محل HOCs في الشيفرة الجديدة: الخطاف لا يضيف أي عقدة إلى الشجرة.
 
@@ -258,13 +179,9 @@ return <Wrapped theme={theme} {...(props as P)} />;
 
 ```javascript
 function PricingPage(props: PricingPageProps) {
-
 const showRedesign = useFlag("pricing_redesign_2025");
-
 return showRedesign ? <PricingPageNew {...props} /> : <PricingPageLegacy {...props} />;
-
-}
-```
+}```
 
 الفروق لافتة:
 
@@ -286,31 +203,18 @@ return showRedesign ? <PricingPageNew {...props} /> : <PricingPageLegacy {...pro
 
 ```javascript
 function CartSummary({ itemCount, total, checkout }) {
-
 return (
-
 <button onClick={checkout}>
-
 Checkout ({itemCount}) — ${total}
-
 </button>
-
 );
-
 }
-
 const mapState = (state) => ({
-
 itemCount: state.cart.items.length,
-
 total: selectCartTotal(state),
-
 });
-
 const mapDispatch = { checkout: checkoutAction };
-
-export default connect(mapState, mapDispatch)(CartSummary);
-```
+export default connect(mapState, mapDispatch)(CartSummary);```
 
 إن `connect` مصنع HOC؛ فـ`connect(mapState, mapDispatch)` يعيد دالة تلتف مكوّنك. كانت هذه الواجهة المهيمنة في تطبيقات React من نحو 2015 إلى 2019.
 
@@ -318,25 +222,15 @@ export default connect(mapState, mapDispatch)(CartSummary);
 
 ```javascript
 function CartSummary() {
-
 const itemCount = useSelector((state) => state.cart.items.length);
-
 const total = useSelector(selectCartTotal);
-
 const dispatch = useDispatch();
-
 return (
-
 <button onClick={() => dispatch(checkoutAction())}>
-
 Checkout ({itemCount}) — ${total}
-
 </button>
-
 );
-
-}
-```
+}```
 
 لا يزال `connect` يعمل ومن المرجح ألّا يُحذف أبدًا، لأن هناك قدرًا كبيرًا من الشيفرة في العالم الحقيقي، لكن كل مثال في وثائق Redux الحديثة يستخدم صيغة الخطاف. هذا الاتجاه نموذجي: تقدّم مكتبة ناجحة HOC، ثم تطلق نسخة قائمة على الخطافات بعد انتشار الخطافات بوصفها الطريقة المعتادة، ثم توصي بهدوء باستخدام الخطاف في الشيفرة الجديدة.
 

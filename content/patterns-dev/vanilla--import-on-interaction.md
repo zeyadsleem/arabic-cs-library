@@ -70,17 +70,11 @@ source: https://www.patterns.dev/vanilla/import-on-interaction/
 
 ```javascript
 handleScrollToTop() {
-
 import('react-scroll').then(scroll => {
-
 scroll.animateScroll.scrollToTop({
-
 })
-
 })
-
-}
-```
+}```
 
 ![تحميل الموارد عند التفاعل، مع أدوات المطوّر تُظهر جلب المورد](/images/patterns-dev/vanilla-import-on-interaction-6-animation.gif)
 
@@ -92,47 +86,28 @@ scroll.animateScroll.scrollToTop({
 
 ```javascript
 const btn = document.querySelector("button");
-
 btn.addEventListener("click", (e) => {
-
 e.preventDefault();
-
 import("lodash.sortby")
-
 .then((module) => module.default)
-
 .then(sortInput()) // use the imported dependency
-
 .catch((err) => {
-
 console.log(err);
-
 });
-
-});
-```
+});```
 
 قبل الاستيراد الديناميكي، أو في حالات الاستخدام التي لا يناسبها جيدًا، كان خيار آخر حقن السكربتات ديناميكيًا في الصفحة باستخدام محمّل سكربتات قائم على Promise (انظر [هنا التطبيق الكامل](https://glitch.com/edit/#!/tree-fluffy-stop?path=script.js%3A1%3A0) الذي يوضح facade لتسجيل الدخول):
 
 ```javascript
 const loginBtn = document.querySelector("#login");
-
 loginBtn.addEventListener("click", () => {
-
 const loader = new scriptLoader();
-
 loader
-
 .load(["//apis.google.com/js/client:platform.js?onload=showLoginScreen"])
-
 .then(({ length }) => {
-
 console.log(`${length} scripts loaded!`);
-
 });
-
-});
-```
+});```
 
 ## React
 
@@ -140,31 +115,18 @@ console.log(`${length} scripts loaded!`);
 
 ```javascript
 import MessageList from './MessageList';
-
 import MessageInput from './MessageInput';
-
 import EmojiPicker from './EmojiPicker';
-
 const Channel = () => {
-
 ...
-
 return (
-
 <div>
-
 <MessageList />
-
 <MessageInput />
-
 {emojiPickerOpen && <EmojiPicker />}
-
 </div>
-
 );
-
-};
-```
+};```
 
 ![مكوّنات مختلفة تُحمَّل كلٌّ منها على حدة](/images/patterns-dev/vanilla-import-on-interaction-7-image8_pft4f0_c_scale_w_1280.webp)
 
@@ -172,101 +134,55 @@ return (
 
 ```javascript
 import React, { lazy, Suspense } from 'react';
-
 import MessageList from './MessageList';
-
 import MessageInput from './MessageInput';
-
 const EmojiPicker = lazy(
-
 () => import('./EmojiPicker')
-
 );
-
 const Channel = () => {
-
 ...
-
 return (
-
 <div>
-
 <MessageList />
-
 <MessageInput />
-
 {emojiPickerOpen && (
-
 <Suspense fallback={<div>Loading...</div>}>
-
 <EmojiPicker />
-
 </Suspense>
-
 )}
-
 </div>
-
 );
-
-};
-```
+};```
 
 يمكننا توسيع هذه الفكرة لاستيراد شيفرة مكوّن Emoji Picker فقط عندما ينقر المستخدم على أيقونة Emoji في ``، بدلاً من استيرادها بشكل عاجل عندما يحمّل التطبيق أولًا:
 
 ```javascript
 import React, { useState, createElement } from "react";
-
 import MessageList from "./MessageList";
-
 import MessageInput from "./MessageInput";
-
 import ErrorBoundary from "./ErrorBoundary";
-
 const Channel = () => {
-
 const [emojiPickerEl, setEmojiPickerEl] = useState(null);
-
 const openEmojiPicker = () => {
-
 import(/* webpackChunkName: "emoji-picker" */ "./EmojiPicker")
-
 .then((module) => module.default)
-
 .then((emojiPicker) => {
-
 setEmojiPickerEl(createElement(emojiPicker));
-
 });
-
 };
-
 const closeEmojiPickerHandler = () => {
-
 setEmojiPickerEl(null);
-
 };
-
 return (
-
 <ErrorBoundary>
-
 <div>
-
 <MessageList />
-
 <MessageInput onClick={openEmojiPicker} />
-
 {emojiPickerEl}
-
 </div>
-
 </ErrorBoundary>
-
 );
-
-};
-```
+};```
 
 ![تحميل مكوّن الإيموجي كسولاً عند التفاعل](/images/patterns-dev/vanilla-import-on-interaction-8-image9_h0g6sw_c_scale_w_1280.webp)
 
@@ -278,37 +194,21 @@ return (
 
 ```javascript
 <template>
-
 <div>
-
 <button @click="show = true">Load Emoji Picker</button>
-
 <div v-if="show">
-
 <emojipicker></emojipicker>
-
 </div>
-
 </div>
-
 </template>
-
 <script>
-
 export default {
-
 data: () => ({ show: false }),
-
 components: {
-
 Emojipicker: () => import("./Emojipicker"),
-
 },
-
 };
-
-</script>
-```
+</script>```
 
 ينبغي أن يكون نمط الاستيراد عند التفاعل ممكنًا مع معظم الأطر والمكتبات التي تدعم التحميل الديناميكي للمكوّنات، بما في ذلك [Angular](https://johnpapa.net/angular-9-lazy-loading-components/).
 

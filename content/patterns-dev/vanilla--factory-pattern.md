@@ -11,39 +11,22 @@ source: https://www.patterns.dev/vanilla/factory-pattern/
 
 ```javascript
 const createLogger = ({ level = "info", prefix = "" } = {}) => {
-
 const ranks = { debug: 0, info: 1, warn: 2, error: 3 };
-
 const threshold = ranks[level];
-
 const log = (lvl, msg, ...rest) => {
-
 if (ranks[lvl] < threshold) return;
-
 console[lvl](`${prefix}${msg}`, ...rest);
-
 };
-
 return {
-
 debug: (m, ...r) => log("debug", m, ...r),
-
 info:  (m, ...r) => log("info", m, ...r),
-
 warn:  (m, ...r) => log("warn", m, ...r),
-
 error: (m, ...r) => log("error", m, ...r),
-
 };
-
 };
-
 const log = createLogger({ level: "warn", prefix: "[api] " });
-
 log.info("ignored");          // silenced by threshold
-
-log.warn("rate limit hit");   // [api] rate limit hit
-```
+log.warn("rate limit hit");   // [api] rate limit hit```
 
 هناك أمران يجعلان هذا يعمل بوصفه مصنعًا لا مجرد «دالة تعيد كائنًا»:
 
@@ -56,55 +39,30 @@ log.warn("rate limit hit");   // [api] rate limit hit
 
 ```javascript
 const createApiClient = ({ baseUrl, auth, fetch = globalThis.fetch }) => {
-
 const headers = () => ({
-
 "Content-Type": "application/json",
-
 ...(auth?.token && { Authorization: `Bearer ${auth.token}` }),
-
 });
-
 const request = async (method, path, body) => {
-
 const res = await fetch(`${baseUrl}${path}`, {
-
 method,
-
 headers: headers(),
-
 body: body && JSON.stringify(body),
-
 });
-
 if (!res.ok) throw new Error(`${res.status} ${res.statusText}`);
-
 return res.status === 204 ? null : res.json();
-
 };
-
 return {
-
 get:  (p)     => request("GET", p),
-
 post: (p, b)  => request("POST", p, b),
-
 put:  (p, b)  => request("PUT", p, b),
-
 del:  (p)     => request("DELETE", p),
-
 };
-
 };
-
 const api = createApiClient({
-
 baseUrl: "https://api.example.com",
-
 auth: { token: process.env.API_TOKEN },
-
-});
-```
+});```
 
 لاحظ ما *غير* موجود هنا: لا `this` ولا `new` ولا وراثة ولا استدعاءات `bind`. والمُعامل `fetch` مقصود؛ فتمريره يجعل اختبار المصنع سهلًا إلى حد بعيد عبر تمرير نسخة وهمية.
 
@@ -114,27 +72,16 @@ auth: { token: process.env.API_TOKEN },
 
 ```javascript
 const fieldFactories = {
-
 text:     (props) => ({ type: "text",     ...props, validate: nonEmpty }),
-
 email:    (props) => ({ type: "email",    ...props, validate: isEmail }),
-
 number:   (props) => ({ type: "number",   ...props, validate: isFinite }),
-
 checkbox: (props) => ({ type: "checkbox", ...props, validate: () => true }),
-
 };
-
 const createField = ({ type, ...rest }) => {
-
 const make = fieldFactories[type];
-
 if (!make) throw new Error(`Unknown field type: ${type}`);
-
 return make(rest);
-
-};
-```
+};```
 
 إضافة نوع حقل جديد تعني إضافة مفتاح إلى `fieldFactories` — بلا تحرير منطق التوزيع، وبلا تعارضات دمج في كتلة `switch` طويلة، ويمكنك فحص السجل (`Object.keys(fieldFactories)`) إذا احتجت إلى عرض واجهة «أنواع الحقول المدعومة».
 
@@ -158,37 +105,21 @@ return make(rest);
 
 ```javascript
 type FieldSpec =
-
 | { type: "text"; placeholder?: string }
-
 | { type: "number"; min?: number; max?: number }
-
 | { type: "checkbox"; defaultChecked?: boolean };
-
 type Field<T extends FieldSpec["type"]> = Extract<FieldSpec, { type: T }> & {
-
 id: string;
-
 validate(value: unknown): boolean;
-
 };
-
 function createField<T extends FieldSpec["type"]>(
-
 spec: Extract<FieldSpec, { type: T }>
-
 ): Field<T> {
-
 // implementation
-
 return { id: crypto.randomUUID(), validate: () => true, ...spec } as Field<T>;
-
 }
-
 const a = createField({ type: "number", min: 0 }); // typed with `min`/`max`
-
-const b = createField({ type: "text" });           // typed with `placeholder`
-```
+const b = createField({ type: "text" });           // typed with `placeholder````
 
 يضيّق المصرف شكل الإرجاع بناءً على مُميّز الإدخال. وهذا هو الجزء من النمط الذي لا تستطيع الأصناف نسخه بأمان حتى الآن من دون فوضى الأحمال الزائدة.
 
@@ -198,21 +129,13 @@ const b = createField({ type: "text" });           // typed with `placeholder`
 
 ```javascript
 const withRetries = (n) => async (fn) => {
-
 for (let i = 0; i < n; i++) {
-
 try { return await fn(); }
-
 catch (e) { if (i === n - 1) throw e; }
-
 }
-
 };
-
 const retry3 = withRetries(3);
-
-await retry3(() => fetch("/flaky"));
-```
+await retry3(() => fetch("/flaky"));```
 
 `withRetries(3)` استدعاء مصنع يعيد إغلاقًا مُعلمًا بالمُعامل `n`. وعندما يحتوي «الكائن» الذي ستعيده على طريقة واحدة بالضبط، فتجاوز الكائن الحرفي.
 

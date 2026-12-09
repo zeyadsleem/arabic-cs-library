@@ -13,79 +13,46 @@ source: https://www.patterns.dev/vanilla/mixin-pattern/
 
 ```javascript
 class Document {
-
 constructor(title, body) {
-
 this.title = title;
-
 this.body = body;
-
 }
-
-}
-```
+}```
 
 نبدأ بكائن سمة عادي يلتقط سلوك تتبّع التغييرات:
 
 ```javascript
 const dirtyTrackable = {
-
 markDirty() {
-
 this._dirty = true;
-
 this._lastModified = Date.now();
-
 },
-
 markClean() {
-
 this._dirty = false;
-
 },
-
 isDirty() {
-
 return Boolean(this._dirty);
-
 },
-
 lastModified() {
-
 return this._lastModified ?? null;
-
 },
-
-};
-```
+};```
 
 لطبيقه، نثبت السمة على النموذج الأولي باستخدام `Object.assign`. تحصل الآن كل نسخة من `Document` وكل صنف فرعي على الطرق الأربعة مجانًا:
 
 ```javascript
 class Document {
-
 constructor(title, body) {
-
 this.title = title;
-
 this.body = body;
-
 }
-
 }
-
 Object.assign(Document.prototype, dirtyTrackable);
-
 const draft = new Document("Patterns", "Mixins, composition, hooks...");
-
 draft.markDirty();
-
 draft.isDirty(); // true
-
 draft.markClean();
-
-draft.isDirty(); // false
-```
+draft.isDirty(); // false```
 
 هذه أبسط صيغة للنمط: كائن سمة مع استدعاء `Object.assign`. تصلح للاستخدام المنفرد، لكنها تعاني مشكلتين معروفتين. أولًا، تحجب الطرق الجديدة بهدوء أي شيء بالاسم نفسه على النموذج الأولي. ثانيًا، لا يوجد أي سجل على `Document` يثبت تطبيق السمة، فيضطر القرّاء إلى البحث عنها.
 
@@ -95,69 +62,39 @@ draft.isDirty(); // false
 
 ```javascript
 function applyTraits(target, ...traits) {
-
 for (const trait of traits) {
-
 for (const key of Reflect.ownKeys(trait)) {
-
 if (key === "constructor") continue;
-
 if (Object.prototype.hasOwnProperty.call(target.prototype, key)) {
-
 throw new Error(`Trait conflict on "${String(key)}"`);
-
 }
-
 Object.defineProperty(
-
 target.prototype,
-
 key,
-
 Object.getOwnPropertyDescriptor(trait, key)
-
 );
-
 }
-
 }
-
 return target;
-
-}
-```
+}```
 
 يمكننا الآن تراكم عدة سمات على صنف والحصول على خطأ صريح إذا تعارض اثنتان منها بدلًا من أن تفوز إحداهما بصمت:
 
 ```javascript
 const serializable = {
-
 toJSON() {
-
 return { title: this.title, body: this.body };
-
 },
-
 };
-
 const eventEmitting = {
-
 on(event, handler) {
-
 (this._handlers ??= new Map()).set(event, handler);
-
 },
-
 emit(event, payload) {
-
 this._handlers?.get(event)?.(payload);
-
 },
-
 };
-
-applyTraits(Document, dirtyTrackable, serializable, eventEmitting);
-```
+applyTraits(Document, dirtyTrackable, serializable, eventEmitting);```
 
 ## مزيجات مصنع (factory) الأصناف الفرعية
 
@@ -165,55 +102,30 @@ applyTraits(Document, dirtyTrackable, serializable, eventEmitting);
 
 ```javascript
 const Timestamped = (Base) =>
-
 class extends Base {
-
 constructor(...args) {
-
 super(...args);
-
 this.createdAt = new Date();
-
 }
-
 touch() {
-
 this.updatedAt = new Date();
-
 }
-
 };
-
 const Versioned = (Base) =>
-
 class extends Base {
-
 constructor(...args) {
-
 super(...args);
-
 this.version = 1;
-
 }
-
 bump() {
-
 this.version += 1;
-
 }
-
 };
-
 class Note {}
-
 class TrackedNote extends Versioned(Timestamped(Note)) {}
-
 const n = new TrackedNote();
-
 n.touch();
-
-n.bump();
-```
+n.bump();```
 
 هذه الصيغة أكثر تفصيلًا، لكنها تتركب بصورة طبيعية مع `extends`، وتتوافق مع أنواع أصناف المزيج في TypeScript، وتتيح لكل طبقة استدعاء `super`. تستخدم معظم قواعد شيفرة TypeScript التي تحتاج إلى مزيجات هذه الصيغة.
 

@@ -37,45 +37,25 @@ source: https://www.patterns.dev/react/progressive-hydration/
 
 ```javascript
 import { Suspense, lazy } from "react";\n
-
 const ProductReviews = lazy(() => import("./ProductReviews"));
-
 const RelatedProducts = lazy(() => import("./RelatedProducts"));
-
 const Comments = lazy(() => import("./Comments"));\n
-
 export default function ProductPage({ product }) {
-
 return (
-
 <>
-
 <ProductDetails product={product} /> {/* hydrates first */}\n
-
 <Suspense fallback={<ReviewsSkeleton />}>
-
 <ProductReviews productId={product.id} />
-
 </Suspense>\n
-
 <Suspense fallback={<RelatedSkeleton />}>
-
 <RelatedProducts productId={product.id} />
-
 </Suspense>\n
-
 <Suspense fallback={null}>
-
 <Comments productId={product.id} />
-
 </Suspense>
-
 </>
-
 );
-
-}
-```
+}```
 
 النتيجة على الشبكة:
 
@@ -93,71 +73,40 @@ return (
 
 ```javascript
 "use client";
-
 import { useState, useEffect, useRef, Suspense } from "react";\n
-
 export function LazyHydrate({ children, rootMargin = "200px" }) {
-
 const [visible, setVisible] = useState(false);
-
 const ref = useRef(null);\n
-
 useEffect(() => {
-
 if (visible) return;
-
 const node = ref.current;
-
 if (!node) return;\n
-
 const observer = new IntersectionObserver(
-
 ([entry]) => {
-
 if (entry.isIntersecting) {
-
 setVisible(true);
-
 observer.disconnect();
-
 }
-
 },
-
 { rootMargin }
-
 );
-
 observer.observe(node);
-
 return () => observer.disconnect();
-
 }, [visible]);\n
-
 return (
-
 <div ref={ref}>
-
 {visible ? <Suspense fallback={null}>{children}</Suspense> : null}
-
 </div>
-
 );
-
-}
-```
+}```
 
 في Next.js، النسخة الأكثر ملاءمة هي `next/dynamic`:
 
 ```javascript
 import dynamic from "next/dynamic";\n
-
 const HeavyChart = dynamic(() => import("./HeavyChart"), {
-
 loading: () => <ChartSkeleton />,
-
-});
-```
+});```
 
 يظل هذا العنصر معروضًا في الخادم افتراضيًا. استخدم `{ ssr: false }` لتخطي العرض في الخادم لمكونات تقيم في جانب العميل فعليًا، مثل خريطة Mapbox أو محرر شيفرة، مع السماح بتنزيل JavaScript وتنفيذه بعيدًا عن المسار الحرج.
 
@@ -169,37 +118,21 @@ loading: () => <ChartSkeleton />,
 
 ```javascript
 "use client";
-
 import { useState, lazy, Suspense } from "react";\n
-
 const SearchModal = lazy(() => import("./SearchModal"));\n
-
 export function SearchTrigger() {
-
 const [open, setOpen] = useState(false);\n
-
 return (
-
 <>
-
 <button onClick={() => setOpen(true)}>Search</button>
-
 {open && (
-
 <Suspense fallback={<p>Loading search...</p>}>
-
 <SearchModal onClose={() => setOpen(false)} />
-
 </Suspense>
-
 )}
-
 </>
-
 );
-
-}
-```
+}```
 
 يُرطَّب زر بدء التشغيل كجزء من الحزمة الرئيسية لأنه صغير جدًا. أما النافذة المنبثقة — التي تحمل التبعيات الثقيلة، مثل مكتبة البحث الضبابي وحالة سجل البحث الأخير وبيانات القياس — فلا تُرسَل إلى العميل حتى يضغط المستخدم. تكلفة ترطيب أولية معدومة، وزمن استجابة صغير عند أول تفاعل.
 
@@ -213,35 +146,20 @@ return (
 
 ```javascript
 "use client";
-
 import { useActionState } from "react";
-
 import { subscribeAction } from "./actions";\n
-
 export function SubscribeForm() {
-
 const [state, formAction, isPending] = useActionState(subscribeAction, null);\n
-
 return (
-
 <form action={formAction}>
-
 <input type="email" name="email" required />
-
 <button disabled={isPending}>
-
 {isPending ? "Subscribing..." : "Subscribe"}
-
 </button>
-
 {state?.error && <p>{state.error}</p>}
-
 </form>
-
 );
-
-}
-```
+}```
 
 لأن `action` الخاص بالنموذج هو Server Action حقيقي، يظل النموذج قابلًا للإرسال حتى قبل ترطيب هذا المكوّن. ويوفر التحسين التدريجي خط أساس بلا ترطيب، بينما تتيح لك خطافات React 19 الارتقاء إلى تجربة تفاعلية غنية لاحقًا.
 
@@ -251,33 +169,19 @@ return (
 
 ```javascript
 // app/page.tsx  -- Server Component by default
-
 import ClientCounter from "./ClientCounter";\n
-
 export default async function Home() {
-
 const posts = await db.posts.findMany();\n
-
 return (
-
 <main>
-
 <h1>Latest posts</h1>
-
 <ul>
-
 {posts.map((p) => <li key={p.id}>{p.title}</li>)} {/* no client JS */}
-
 </ul>
-
 <ClientCounter /> {/* the only thing that hydrates */}
-
 </main>
-
 );
-
-}
-```
+}```
 
 هذا هو التصور الذي ظل فريق React يدعو إليه: بدلًا من تحسين طريقة عمل الترطيب، ألغِه للأجزاء التي لا تحتاج إليه من الصفحة. اجمع بين RSC للأجزاء الساكنة والمعتمدة على البيانات وجزر `'use client'` للجزاء التفاعلية فعلًا، فتقلل الترطيب إلى جزء ضئيل جدًا من الصفحة.
 

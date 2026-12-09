@@ -9,17 +9,11 @@ source: https://www.patterns.dev/vue/dynamic-components/
 
 ```javascript
 <!-- Home -->
-
 <template><div class="tab">Home component</div></template>
-
 <!-- Feed -->
-
 <template><div class="tab">Feed component</div></template>
-
 <!-- History -->
-
-<template><div class="tab">History component</div></template>
-```
+<template><div class="tab">History component</div></template>```
 
 هدفنا هو بناء واجهة تعرض قائمة من علامات التبويب (tabs) يمكن النقر عليها. وبحسب علامة التبويب التي يتم النقر عليها، نريد عرض مكوّن معيّن ديناميكيًا.
 
@@ -31,29 +25,17 @@ source: https://www.patterns.dev/vue/dynamic-components/
 
 ```javascript
 <script setup>
-
 import { ref } from "vue";
-
 import Home from "./components/Home.vue";
-
 import Feed from "./components/Feed.vue";
-
 import History from "./components/History.vue";
-
 const currentTab = ref("Home");
-
 const tabs = {
-
 Home,
-
 Feed,
-
 History,
-
 };
-
-</script>
-```
+</script>```
 
 لاحظ أن كائن `tabs` لدينا يُشير إلى تعريفات المكوّنات الفعلية وليس إلى أسماء المكوّنات فقط.
 
@@ -61,53 +43,29 @@ History,
 
 ```javascript
 <template>
-
 <div class="demo">
-
 <button
-
 v-for="(_, tab) in tabs"
-
 :key="tab"
-
 :class="['tab-button', { active: currentTab === tab }]"
-
 @click="currentTab = tab"
-
 >
-
 {{ tab }}
-
 </button>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 import Home from "./components/Home.vue";
-
 import Feed from "./components/Feed.vue";
-
 import History from "./components/History.vue";
-
 const currentTab = ref("Home");
-
 const tabs = {
-
 Home,
-
 Feed,
-
 History,
-
 };
-
-</script>
-```
+</script>```
 
 مع هذه التغييرات، ستظهر لنا ثلاثة أزرار تبويب في الوقت الحالي.
 
@@ -117,59 +75,32 @@ History,
 
 ```javascript
 <template>
-
 <div class="demo">
-
 <button
-
 v-for="(_, tab) in tabs"
-
 :key="tab"
-
 :class="['tab-button', { active: currentTab === tab }]"
-
 @click="currentTab = tab"
-
 >
-
 {{ tab }}
-
 </button>
-
 <component :is="tabs[currentTab]" class="tab"></component>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 import Home from "./components/Home.vue";
-
 import Feed from "./components/Feed.vue";
-
 import History from "./components/History.vue";
-
 // eslint-disable-next-line no-unused-vars
-
 const currentTab = ref("Home");
-
 // eslint-disable-next-line no-unused-vars
-
 const tabs = {
-
 Home,
-
 Feed,
-
 History,
-
 };
-
-</script>
-```
+</script>```
 
 مع وضع العنصر الديناميكي `` في قالبنا، سنلاحظ أن المكوّنات الفرعية يتم الآن فكّ تركيبها وتركيبها ديناميكيًا بحسب علامة التبويب التي تمّ اختيارها.
 
@@ -215,27 +146,16 @@ const tabs = {
 
 ```javascript
 <template>
-
 <div class="demo">
-
 <!--  -->
-
 <KeepAlive>
-
 <component :is="tabs[currentTab]" class="tab"></component>
-
 </KeepAlive>
-
 </div>
-
 </template>
-
 <script setup>
-
 // ...
-
-</script>
-```
+</script>```
 
 مع تغليف مكوّن `` للعنصر ``، ستُحفظ حالة المكوّنات الديناميكية عند فكّ تركيبها. وهذا يعني أن أيّ بيانات أو حالة للمكوّن ستبقى محفوظة، وسيحتفظ المكوّن بحالته السابقة عند تركيبه مرة أخرى.
 
@@ -243,37 +163,21 @@ const tabs = {
 
 ```javascript
 <!-- Repeat this counter example for Home, Feed, and History -->
-
 <template>
-
 <div class="tab">
-
 Home component
-
 <p>Counter: {{ counter }}</p>
-
 <button @click="incrementCounter">Increment</button>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 const counter = ref(0);
-
 // eslint-disable-next-line no-unused-vars
-
 const incrementCounter = () => {
-
 counter.value++;
-
 };
-
-</script>
-```
+</script>```
 
 مع هذه التغييرات، سنلاحظ أن حالة العدّاد لكل مكوّن فرعي تبقى محفوظة حتى مع تبديلنا الديناميكي بين المكوّنات.
 

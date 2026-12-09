@@ -11,31 +11,20 @@ source: https://www.patterns.dev/vanilla/proxy-pattern/
 
 ```javascript
 const person = {
-
 name: "John Doe",
-
 age: 42,
-
 nationality: "American",
-
-};
-```
+};```
 
 بدلًا من التفاعل مع هذا الكائن مباشرةً، نريد التفاعل مع كائن وسيط. وفي JavaScript، يمكننا بسهولة إنشاء وسيط جديد عبر إنشاء نسخة جديدة من `Proxy`.
 
 ```javascript
 const person = {
-
 name: "John Doe",
-
 age: 42,
-
 nationality: "American",
-
 };
-
-const personProxy = new Proxy(person, {});
-```
+const personProxy = new Proxy(person, {});```
 
 المُعامل الثاني لـ `Proxy` هو كائن يمثّل *المُعالِج* (handler). وفي كائن المعالج، يمكننا تعريف سلوك محدد بناءً على نوع التفاعل. ورغم أن هناك [طرقًا كثيرة](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) يمكنك إضافيتها إلى معالج Proxy، فإن أكثر طريقتين شيوعًا هما `get` و`set`:
 
@@ -50,23 +39,14 @@ const personProxy = new Proxy(person, {});
 
 ```javascript
 const personProxy = new Proxy(person, {
-
 get: (obj, prop) => {
-
 console.log(`The value of ${prop} is ${obj[prop]}`);
-
 },
-
 set: (obj, prop, value) => {
-
 console.log(`Changed ${prop} from ${obj[prop]} to ${value}`);
-
 obj[prop] = value;
-
 },
-
-});
-```
+});```
 
 ممتاز! لنرَ ما يحدث عندما نحاول تعديل خاصية أو استرجاعها.
 
@@ -104,47 +84,26 @@ personProxy.age = 43;
 
 ```javascript
 const personProxy = new Proxy(person, {
-
 get: (obj, prop) => {
-
 if (!obj[prop]) {
-
 console.log(
-
 `Hmm.. this property doesn't seem to exist on the target object`
-
 );
-
 } else {
-
 console.log(`The value of ${prop} is ${obj[prop]}`);
-
 }
-
 },
-
 set: (obj, prop, value) => {
-
 if (prop === "age" && typeof value !== "number") {
-
 console.log(`Sorry, you can only pass numeric values for age.`);
-
 } else if (prop === "name" && value.length < 2) {
-
 console.log(`You need to provide a valid name.`);
-
 } else {
-
 console.log(`Changed ${prop} from ${obj[prop]} to ${value}.`);
-
 obj[prop] = value;
-
 }
-
 },
-
-});
-```
+});```
 
 لنرَ ما يحدث عندما نحاول تمرير قيم خاطئة!
 
@@ -197,23 +156,14 @@ personProxy.name = "";
 
 ```javascript
 const personProxy = new Proxy(person, {
-
 get: (obj, prop) => {
-
 console.log(`The value of ${prop} is ${Reflect.get(obj, prop)}`);
-
 },
-
 set: (obj, prop, value) => {
-
 console.log(`Changed ${prop} from ${obj[prop]} to ${value}`);
-
 Reflect.set(obj, prop, value);
-
 },
-
-});
-```
+});```
 
 ممتاز! يمكننا الوصول إلى الخصائص على الكائن الهدف وتعديلها بسهولة باستخدام كائن `Reflect`.
 

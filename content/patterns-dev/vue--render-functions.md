@@ -27,33 +27,21 @@ source: https://www.patterns.dev/vue/render-functions/
 
 ```javascript
 <template>
-
 <div class="render-card">
-
 <header class="card-header card-header-title">{{ message }}</header>
-
 </div>
-
 </template>
-
 <script setup>
-
 const { message } = defineProps(["message"]);
-
-</script>
-```
+</script>```
 
 سنعيد إنشاء ترميز المكوّن خطوةً بخطوة بمساعدة دالة العرض — أي الدالة `h()`.
 
 ```javascript
 <script setup>
-
 import { h } from "vue";
-
 const { message } = defineProps(["message"]);
-
-</script>
-```
+</script>```
 
 `h` اختصار لكلمة **hyperscript**، وهي مصطلح يُستخدم كثيرًا في تطبيقات الـ DOM الافتراضي للإشارة إلى صيغة JavaScript التي تُنتج HTML. وبعبارة مبسّطة، الدالة `h()` هي دالة العرض التي تتيح لنا إنشاء التمثيل «الافتراضي» لعقد الـ DOM التي يستخدمها Vue لتتبّعها ثمّ عرضها على الصفحة.
 
@@ -67,41 +55,25 @@ const { message } = defineProps(["message"]);
 
 ```javascript
 <script setup>
-
 import { h } from "vue";
-
 const { message } = defineProps(["message"]);
-
 const render = () => {
-
 return h("div");
-
 };
-
-</script>
-```
+</script>```
 
 سنهتمّ بتطبيق صنف CSS ذا الاسم `.render-card` على عنصر `` الأصل. ولتحقيق ذلك، سنصرّح في الوسيط الثاني من الدالة `h()` بأن كائن البيانات يحتوي على خاصية `class` قيمتها سلسلة نصّية هي `'render-card'`:
 
 ```javascript
 <script setup>
-
 import { h } from "vue";
-
 const { message } = defineProps(["message"]);
-
 const render = () => {
-
 return h("div", {
-
 class: "render-card",
-
 });
-
 };
-
-</script>
-```
+</script>```
 
 > ورغم أننا لن نفعل الكثير في هذا المثال، هناك طرق عديدة ومختلفة لتعريف السمات باستخدام كائن البيانات في الوسيط الثاني. إذا كنت مهتمًا، فبالتأكّد من الاطّلاع على [توثيق Vue](https://vuejs.org/guide/extras/render-function.html#creating-vnodes) للحصول على ملخّص جيّد.
 
@@ -111,187 +83,104 @@ class: "render-card",
 
 ```javascript
 <script setup>
-
 import { h } from "vue";
-
 const { message } = defineProps(["message"]);
-
 const render = () => {
-
 return h(
-
 "div",
-
 {
-
 class: "render-card",
-
 },
-
 [h("header")]
-
 );
-
 };
-
-</script>
-```
+</script>```
 
 العنصر الفرعي `header` ينبغي أن يكون له أصناف خاصة به، لذا سنمرّر كائن سمات في الدالة `h()` المتداخلة تصريحًا بالأصناف التي ينبغي أن يحملها عنصر `header`:
 
 ```javascript
 <script setup>
-
 import { h } from "vue";
-
 const { message } = defineProps(["message"]);
-
 const render = () => {
-
 return h(
-
 "div",
-
 {
-
 class: "render-card",
-
 },
-
 [
-
 h("header", {
-
 class: "card-header card-header-title",
-
 }),
-
 ]
-
 );
-
 };
-
-</script>
-```
+</script>```
 
 العنصر الفرعي `header` ينبغي ألّا يحتوي على أي عناصر فرعية خاصة به، وأن يعرض ببساطة قيمة الخاصية `message`. ولكي يعرض عنصر `header` الخاصية `message` كمحتوى فرعي له، سنصرّح بقيمة `message` في الوسيط الثالث من الدالة `h()` المتداخلة.
 
 ```javascript
 <script setup>
-
 import { h } from "vue";
-
 const { message } = defineProps(["message"]);
-
 const render = () => {
-
 return h(
-
 "div",
-
 {
-
 class: "render-card",
-
 },
-
 [
-
 h(
-
 "header",
-
 {
-
 class: "card-header card-header-title",
-
 },
-
 message
-
 ),
-
 ]
-
 );
-
 };
-
-</script>
-```
+</script>```
 
 وهذا كل شيء! آخر ما تبقى لنا فعله هو وضع عنصر العقدة الافتراضية `render` الذي أنشأناه في قسم القالب داخل المكوّن.
 
 ```javascript
 <template>
-
 <render />
-
 </template>
-
 <script setup>
-
 import { h } from "vue";
-
 /* eslint-disable-next-line no-undef, no-unused-vars */
-
 const { message } = defineProps(["message"]);
-
 /* eslint-disable-next-line no-unused-vars */
-
 const render = () => {
-
 return h(
-
 "div",
-
 {
-
 class: "render-card",
-
 },
-
 [
-
 h(
-
 "header",
-
 {
-
 class: "card-header card-header-title",
-
 },
-
 message
-
 ),
-
 ]
-
 );
-
 };
-
-</script>
-```
+</script>```
 
 يمكنك الآن المضي قدمًا وعرض المكوّن أعلاه في نسخة `App.vue` الأصل وتمرير قيمة `"Hello World!"` إلى الخاصية `message`.
 
 ```javascript
 <template>
-
 <RenderComponent message="Hello world!" />
-
 </template>
-
 <script setup>
-
 import RenderComponent from "./components/RenderComponent.vue";
-
-</script>
-```
+</script>```
 
 عند حفظ هذه التغييرات، سيُعرض لنا في واجهة المستخدم `“Hello World!”` ما يخبرنا أننا قد عرضنا المكوّن الفرعي على النحو المناسب.
 
@@ -345,27 +234,16 @@ const render = () => {
 
 ```javascript
 <template>
-
 <render />
-
 </template>
-
 <script setup lang="jsx">
-
 const { message } = defineProps(["message"]);
-
 const render = (
-
 <div class="render-card">
-
 <header class="card-header card-header-title">{message}</header>
-
 </div>
-
 );
-
-</script>
-```
+</script>```
 
 مع JSX، لا تبدو دالة العرض صعبة البتّة! ومن المهمّ أن ندرك أن JSX هو أداة تطوير تحتاج دائمًا إلى أن تُترجم (transpile) بمساعدة حزمة Babel (مثل [babel-plugin-jsx](https://github.com/vuejs/babel-plugin-jsx)) إلى JavaScript قياسية. ويمتلك كلٌّ من [create-vue](https://github.com/vuejs/create-vue) و[Vue CLI](https://cli.vuejs.org/) خيارات لتوليد مشاريع ذات دعم JSX مُهيّأ مسبقًا.
 
@@ -393,75 +271,44 @@ const render = <div class="render-card"><header class="card-header card-header-t
 
 ```javascript
 function RenderComponent(props, { slots, emit, attrs }) {
-
 // ...
-
 }
-
-export default RenderComponent;
-```
+export default RenderComponent;```
 
 يمكنك استخدام الدالة `h()` لإنشاء قالب مكوّننا كما رأينا سابقًا.
 
 ```javascript
 import { h } from "vue";
-
 function RenderComponent(props) {
-
 return h(
-
 "div",
-
 {
-
 class: "render-card",
-
 },
-
 [
-
 h(
-
 "header",
-
 {
-
 class: "card-header card-header-title",
-
 },
-
 props.message
-
 ),
-
 ]
-
 );
-
 }
-
-export default RenderComponent;
-```
+export default RenderComponent;```
 
 بالإضافة إلى ذلك، يمكننا أيضًا استخدام JSX لعرض قالب المكوّن بطريقة أسهل في القراءة.
 
 ```javascript
 function RenderComponent(props) {
-
 return (
-
 <div class="render-card">
-
 <header class="card-header card-header-title">{props.message}</header>
-
 </div>
-
 );
-
 }
-
-export default RenderComponent;
-```
+export default RenderComponent;```
 
 مع هذا الإعداد للمكوّن الوظيفي، سيعرض مكوّننا نفس العبارة “Hello World!” في واجهة المستخدم.
 

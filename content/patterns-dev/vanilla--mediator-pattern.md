@@ -13,99 +13,52 @@ source: https://www.patterns.dev/vanilla/mediator-pattern/
 
 ```javascript
 class WizardMediator {
-
 #steps = [];
-
 #current = 0;
-
 #data = {};
-
 #listeners = new Set();
-
 registerSteps(steps) {
-
 this.#steps = steps;
-
 }
-
 notify(sender, event, payload) {
-
 switch (event) {
-
 case "submit": {
-
 Object.assign(this.#data, payload);
-
 const nextIndex = this.#computeNext(sender, payload);
-
 if (nextIndex >= this.#steps.length) {
-
 this.#emit({ type: "complete", data: this.#data });
-
 } else {
-
 this.#current = nextIndex;
-
 this.#emit({ type: "advance", step: this.#steps[nextIndex] });
-
 }
-
 break;
-
 }
-
 case "back":
-
 this.#current = Math.max(0, this.#current - 1);
-
 this.#emit({ type: "advance", step: this.#steps[this.#current] });
-
 break;
-
 case "cancel":
-
 this.#data = {};
-
 this.#current = 0;
-
 this.#emit({ type: "reset" });
-
 break;
-
 }
-
 }
-
 // The conditional flow lives here, not in any one step.
-
 #computeNext(sender, payload) {
-
 if (sender === "personal" && payload.accountType === "guest") {
-
 return this.#steps.indexOf("payment"); // skip address-on-file
-
 }
-
 return this.#current + 1;
-
 }
-
 subscribe(fn) {
-
 this.#listeners.add(fn);
-
 return () => this.#listeners.delete(fn);
-
 }
-
 #emit(event) {
-
 for (const fn of this.#listeners) fn(event);
-
 }
-
-}
-```
+}```
 
 لدى كل مكون خطوة عقد صغير مع الوسيط: استدعِ `notify("submit", { ... })` عندما ينقر المستخدم على «التالي». لا تستورد الخطوة أي خطوة أخرى، ولا تعرف أي خطوة تأتي بعدها، ولا تتخذ قرارات بشأن المسار. فالوسيط يملك كل ذلك.
 
@@ -119,75 +72,42 @@ for (const fn of this.#listeners) fn(event);
 
 ```javascript
 function createPipeline(...middleware) {
-
 return function dispatch(ctx) {
-
 let index = -1;
-
 function runFrom(i) {
-
 if (i <= index) throw new Error("next() called multiple times");
-
 index = i;
-
 const fn = middleware[i];
-
 if (!fn) return Promise.resolve();
-
 return Promise.resolve(fn(ctx, () => runFrom(i + 1)));
-
 }
-
 return runFrom(0);
-
 };
-
-}
-```
+}```
 
 المعالج هو `(context, next) => ...`. ويفوض استدعاء `next()` التنفيذ إلى الحلقة التالية في السلسلة، بينما عدم استدعائه يقطع بقية المسار. ولأن كل خطوة تحصل على `ctx` نفسه، تتراكم التعديلات بالطريقة نفسها في Express أو Koa أو Hono.
 
 ```javascript
 const handle = createPipeline(
-
 async (ctx, next) => {
-
 const started = performance.now();
-
 await next();
-
 console.log(`${ctx.path} ${performance.now() - started}ms`);
-
 },
-
 async (ctx, next) => {
-
 const token = ctx.headers.authorization;
-
 if (!token) {
-
 ctx.response = { status: 401, body: "Unauthorized" };
-
 return; // short-circuit
-
 }
-
 ctx.user = await verify(token);
-
 await next();
-
 },
-
 async (ctx) => {
-
 ctx.response = { status: 200, body: `Hello, ${ctx.user.name}` };
-
 }
-
 );
-
-await handle({ path: "/me", headers: { authorization: "Bearer ..." } });
-```
+await handle({ path: "/me", headers: { authorization: "Bearer ..." } });```
 
 الشكل نفسه يشغل **البرمجيات الوسيطة في Redux** (ترى كل برمجية وسيطة الإجراء وتقرر هل تُطلق الإجراء التالي)، و**Apollo Link** (يلتف كل رابط حول عملية)، و**Hono / Koa** (يلتف كل برمجية وسيطة حول الطلب (request)). وحين تتعرف على النمط، فستراه في كل مكان.
 
@@ -199,59 +119,32 @@ await handle({ path: "/me", headers: { authorization: "Bearer ..." } });
 
 ```javascript
 import { setup, createActor } from "xstate";
-
 const uploadMachine = setup({
-
 actions: {
-
 sendBytes: ({ context }) => api.upload(context.file),
-
 cleanup:   ({ context }) => api.abort(context.uploadId),
-
 },
-
 }).createMachine({
-
 id: "upload",
-
 initial: "idle",
-
 context: { file: null, uploadId: null, progress: 0 },
-
 states: {
-
 idle:     { on: { START:  "uploading" } },
-
 uploading: {
-
 entry: "sendBytes",
-
 on: {
-
 PROGRESS: { actions: ({ context, event }) => (context.progress = event.value) },
-
 DONE:    "success",
-
 ERROR:   "failed",
-
 CANCEL:  { target: "idle", actions: "cleanup" },
-
 },
-
 },
-
 success: { type: "final" },
-
 failed:  { on: { RETRY: "uploading" } },
-
 },
-
 });
-
 const upload = createActor(uploadMachine).start();
-
-upload.send({ type: "START" });
-```
+upload.send({ type: "START" });```
 
 تطلق واجهة المستخدم الأحداث. وتقرر الآلة ما هو مسموح — إذ تُتجاهل `PROGRESS` أثناء `idle` بصمت، ولا تعمل `RETRY` إلا من `failed`، وهكذا. ولا يمكن للانتقالات غير القانونية أن تحدث لأنها ليست في المخطط.
 

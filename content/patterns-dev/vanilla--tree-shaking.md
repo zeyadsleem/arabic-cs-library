@@ -23,33 +23,21 @@ source: https://www.patterns.dev/vanilla/tree-shaking/
 
 ```javascript
 export function read(props) {⁣⁣
-
 return props.book⁣⁣
-
 }⁣⁣
-
 ⁣⁣
-
 export function nap(props) {⁣⁣
-
 return props.winks⁣⁣
-
-}⁣⁣
-```
+}⁣⁣```
 
 ثم لدينا ملف index.js التالي:
 
 ```javascript
 import { read } from 'utilities';⁣⁣
-
 ⁣⁣
-
 eventHandler = (e) => {⁣⁣
-
 read({ book: e.target.value })⁣⁣
-
-}⁣⁣
-```
+}⁣⁣```
 
 في هذا المثال، لا تعد `nap()` مهمة، لذلك لن تُضمَّن إلى الحزمة.
 

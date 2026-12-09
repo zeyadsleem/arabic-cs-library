@@ -92,33 +92,19 @@ app.listen(3000);
 
 ```javascript
 // app/dashboard/page.tsx
-
 import { cookies } from "next/headers";\n
-
 export default async function Dashboard() {
-
 const cookieStore = await cookies();
-
 const session = cookieStore.get("session");\n
-
 const user = await fetchUser(session?.value);
-
 const widgets = await fetchWidgets(user.id);\n
-
 return (
-
 <section>
-
 <h1>Welcome back, {user.name}</h1>
-
 <WidgetGrid widgets={widgets} />
-
 </section>
-
 );
-
-}`
-```
+}````
 
 وهناك أمور تغيّرت في Next.js 15 تؤثر على العرض في جانب الخادم تحديدًا:
 

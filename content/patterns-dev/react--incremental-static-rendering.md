@@ -26,47 +26,28 @@ source: https://www.patterns.dev/react/incremental-static-rendering/
 
 ```javascript
 // app/blog/page.tsx
-
 // Re-render at most once every 5 minutes.
-
 export const revalidate = 300;\n
-
 export default async function BlogIndex() {
-
 const posts = await getAllPosts();
-
 return <PostList posts={posts} />;
-
-}
-```
+}```
 
 تمنحك إعادة التحقق لكل عملية جلب تحكمًا أدق؛ إذ يمكن لبيانات مختلفة في الصفحة نفسها أن تمتلك نوافذ حداثة مختلفة:
 
 ```javascript
 // app/dashboard/page.tsx
-
 export default async function Dashboard() {
-
 // Hourly: company-wide stats
-
 const stats = await fetch("/api/stats", {
-
 next: { revalidate: 3600 },
-
 }).then((r) => r.json());\n
-
 // Every 30 seconds: live notifications
-
 const alerts = await fetch("/api/alerts", {
-
 next: { revalidate: 30 },
-
 }).then((r) => r.json());\n
-
 return <DashboardView stats={stats} alerts={alerts} />;
-
-}
-```
+}```
 
 تحدد عملية الجلب ذات نافذة إعادة التحقق الأقصر مدى تكرار إعادة عرض الصفحة نفسها. ولاحظ أن `fetch` في Next.js 15 **لم يعد مخزّنًا مؤقتًا افتراضيًا**؛ فعّل ذلك عبر `next.revalidate` أو `cache: "force-cache"`.
 
@@ -80,27 +61,16 @@ ISR على أساس الوقت مناسب لفهرس مدونة يُسمح له 
 
 ```javascript
 // app/api/revalidate/route.ts
-
 import { revalidatePath } from "next/cache";
-
 import { NextResponse } from "next/server";\n
-
 export async function POST(req: Request) {
-
 const { secret, slug } = await req.json();
-
 if (secret !== process.env.REVALIDATE_SECRET) {
-
 return NextResponse.json({ ok: false }, { status: 401 });
-
 }\n
-
 revalidatePath(`/blog/${slug}`);
-
 return NextResponse.json({ revalidated: true });
-
-}
-```
+}```
 
 اربط CMS ليستدعي نقطة النهاية هذه عند النشر. خلال ثانية أو ثانيتين، سيحصل الطلب التالي إلى `/blog/` على النسخة الحديثة.
 
@@ -108,21 +78,13 @@ return NextResponse.json({ revalidated: true });
 
 ```javascript
 // app/products/[id]/page.tsx
-
 export default async function Product({ params }) {
-
 const { id } = await params;
-
 const product = await fetch(`https://api/products/${id}`, {
-
 next: { tags: [`product:${id}`, "products"] },
-
 }).then((r) => r.json());
-
 return <ProductView product={product} />;
-
-}
-```
+}```
 
 عندما يتغير المنتج، تستدعي `revalidateTag("product:" + id)` فتتحدث صفحات ذلك المنتج وحدها. وعندما تغيّر الأسعار في الكتالوج كله، يبطّل `revalidateTag("products")` كل صفحة استخدمت جلب منتج. وهذه أنظف طريقة لنمذجة إبطال الذاكرة المؤقتة في موقع يدعم CMS؛ إذ تتوافق وسومك مع نموذج التحرير، لا مع بنية عناوين URL.
 
@@ -130,25 +92,15 @@ return <ProductView product={product} />;
 
 ```javascript
 "use server";
-
 import { revalidateTag } from "next/cache";\n
-
 export async function publishPost(formData: FormData) {
-
 const post = await db.posts.create({
-
 title: formData.get("title"),
-
 body: formData.get("body"),
-
 });
-
 revalidateTag("posts");
-
 return post;
-
-}
-```
+}```
 
 ## توليد الصفحات عند الطلب
 
@@ -156,37 +108,21 @@ return post;
 
 ```javascript
 // app/products/[id]/page.tsx\n
-
 // Prerender the top 1,000 most-viewed products at build time.
-
 export async function generateStaticParams() {
-
 const top = await getTopProducts(1000);
-
 return top.map((p) => ({ id: p.id }));
-
 }\n
-
 // Allow other ids to render on demand and be cached afterward.
-
 export const dynamicParams = true;\n
-
 // Re-render any cached entry at most once an hour.
-
 export const revalidate = 3600;\n
-
 export default async function Product({ params }) {
-
 const { id } = await params;
-
 const product = await getProduct(id);
-
 if (!product) notFound();
-
 return <ProductView product={product} />;
-
-}
-```
+}```
 
 يؤدي أول طلب لمنتج غير مخزّن إلى تشغيل العرض على الخادم، ثم تدخل النتيجة ذاكرة CDN المؤقتة لتخدم الجميع. يبقى البناء سريعًا، إذ يضم 1,000 صفحة لا 1,000,000 صفحة، ويظل الذيل الطويل سريع التحميل بعد إحمائه الأول، وتتحدث المدخلات القديمة تلقائيًا في الخلفية.
 

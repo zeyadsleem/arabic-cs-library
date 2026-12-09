@@ -21,41 +21,25 @@ source: https://www.patterns.dev/vue/data-provider/
 
 ```javascript
 # https://official-joke-api.appspot.com/random_joke
-
 {
-
 "type": "general",
-
 "setup": "How good are you at Power Point?",
-
 "punchline": "I Excel at it.",
-
 "id": 129
-
-}
-```
+}```
 
 سننشئ أولًا مكوّن مزوّد للبيانات اسمه `DataProvider` يتولّى مسؤولية جلب النكتة من الواجهة البرمجية. وفي قسم `` من المكوّن، سنستورد الدالتين `ref()` و`reactive()` من مكتبة Vue، ونسنِد قيمة عنوان نقطة النهاية إلى ثابت، ونضبط خصائص `data` و`loading` التفاعليّتين لالتقاط البيانات وحالة التحميل لطلب الواجهة البرمجية.
 
 ```javascript
 <script setup>
-
 import { ref, reactive } from "vue";
-
 const API_ENDPOINT_URL = "https://official-joke-api.appspot.com/random_joke";
-
 const data = reactive({
-
 setup: null,
-
 punchline: null,
-
 });
-
 const loading = ref(false);
-
-</script>
-```
+</script>```
 
 سننشئ بعد ذلك دالة غير متزامنة (async) اسمها `fetchJoke()` مسؤولة عن جلب نكتة من نقطة نهاية الواجهة البرمجية المحدّدة. وستقوم الدالة بما يلي:
 
@@ -69,41 +53,23 @@ const loading = ref(false);
 
 ```javascript
 <script setup>
-
 import { ref, reactive } from "vue";
-
 const API_ENDPOINT_URL = "https://official-joke-api.appspot.com/random_joke";
-
 const data = reactive({
-
 setup: null,
-
 punchline: null,
-
 });
-
 const loading = ref(false);
-
 const fetchJoke = async () => {
-
 loading.value = true;
-
 const response = await fetch(API_ENDPOINT_URL);
-
 const responseData = await response.json();
-
 data.setup = responseData.setup;
-
 data.punchline = responseData.punchline;
-
 loading.value = false;
-
 };
-
 fetchJoke();
-
-</script>
-```
+</script>```
 
 لاحظ أننا نستدعي الدالة `fetchJoke()` في نهاية قسم ``؟ هذا يضمن جلب النكتة فور عرض مكوّن `DataProvider`.
 
@@ -111,67 +77,38 @@ fetchJoke();
 
 ```javascript
 <template>
-
 <slot :checkbox="checkbox" :toggleCheckbox="toggleCheckbox"></slot>
-
 </template>
-
 <script setup>
-
 import { ref, reactive } from "vue";
-
 const API_ENDPOINT_URL = "https://official-joke-api.appspot.com/random_joke";
-
 const data = reactive({
-
 setup: null,
-
 punchline: null,
-
 });
-
 const loading = ref(false);
-
 const fetchJoke = async () => {
-
 loading.value = true;
-
 const response = await fetch(API_ENDPOINT_URL);
-
 const responseData = await response.json();
-
 data.setup = responseData.setup;
-
 data.punchline = responseData.punchline;
-
 loading.value = false;
-
 };
-
 fetchJoke();
-
-</script>
-```
+</script>```
 
 مع اكتمال مكوّن مزوّد البيانات بلا عرض، يمكننا الآن استخدامه في تطبيقنا. وفي مكوّن التطبيق الأب، سنستورد مكوّن `DataProvider` ونضعه داخل القالب.
 
 ```javascript
 <template>
-
 <DataProvider v-slot="{ data, loading }">
-
 <!-- ... -->
-
 </DataProvider>
-
 </template>
-
 <script setup>
-
 import DataProvider from "./components/DataProvider.vue";
-
-</script>
-```
+</script>```
 
 بمجرد عرض مكوّن ``، فإننا نُجري طلبًا إلى نقطة النهاية لجلب نكتة، ويمكننا الوصول إلى قيمتَي `data` و`loading` الخاصتين بالطلب بفضل التوجيه `v-slot`.
 
@@ -179,29 +116,17 @@ import DataProvider from "./components/DataProvider.vue";
 
 ```javascript
 <template>
-
 <DataProvider v-slot="{ data, loading }">
-
 <div class="joke-section">
-
 <p v-if="loading">Joke is loading...</p>
-
 <p v-if="!loading">{{ data.setup }}</p>
-
 <p v-if="!loading">{{ data.punchline }}</p>
-
 </div>
-
 </DataProvider>
-
 </template>
-
 <script setup>
-
 import DataProvider from "./components/DataProvider.vue";
-
-</script>
-```
+</script>```
 
 عند حفظ تغييراتنا، ستظهر لنا رسالة تحميل قصيرة يتبعها نكتة عشوائية.
 
@@ -211,47 +136,26 @@ import DataProvider from "./components/DataProvider.vue";
 
 ```javascript
 <template>
-
 <DataProvider v-slot="{ data, loading }">
-
 <div class="joke-section">
-
 <p v-if="loading">Joke is loading...</p>
-
 <p v-if="!loading">{{ data.setup }}</p>
-
 <p v-if="!loading">{{ data.punchline }}</p>
-
 </div>
-
 </DataProvider>
-
 <DataProvider v-slot="{ data, loading }">
-
 <p v-if="loading">Hold on one sec...</p>
-
 <div v-else class="joke-section">
-
 <details>
-
 <summary>{{ data.setup }}</summary>
-
 <p>{{ data.punchline }}</p>
-
 </details>
-
 </div>
-
 </DataProvider>
-
 </template>
-
 <script setup>
-
 import DataProvider from "./components/DataProvider.vue";
-
-</script>
-```
+</script>```
 
 في واجهة المستخدم التي عرضناها للتو، نضع الآن ردّ النكتة الطريف داخل عنصر كشف (disclosure element) بفضل عنصري HTML `` و``.
 
@@ -300,69 +204,39 @@ fetchJoke();
 
 ```javascript
 import { ref, reactive } from "vue";
-
 const API_ENDPOINT_URL = "https://official-joke-api.appspot.com/random_joke";
-
 export function useGetJoke() {
-
 const data = reactive({
-
 setup: null,
-
 punchline: null,
-
 });
-
 const loading = ref(false);
-
 const fetchJoke = async () => {
-
 loading.value = true;
-
 const response = await fetch(API_ENDPOINT_URL);
-
 const responseData = await response.json();
-
 data.setup = responseData.setup;
-
 data.punchline = responseData.punchline;
-
 loading.value = false;
-
 };
-
 fetchJoke();
-
 return { data, loading };
-
-}
-```
+}```
 
 في نسخ المكوّنات لدينا، يمكننا عندها استيراد دالة التركيب واستخدامها للحصول على بيانات `data` وحالة `loading` لطلب معيّن.
 
 ```javascript
 <template>
-
 <div class="joke-section">
-
 <p v-if="loading">Joke is loading...</p>
-
 <p v-if="!loading">{{ data.setup }}</p>
-
 <p v-if="!loading">{{ data.punchline }}</p>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { useGetJoke } from "./composables/useGetJoke";
-
 const { data, loading } = useGetJoke();
-
-</script>
-```
+</script>```
 
 سيتصرّف تطبيقنا الآن تمامًا كما كان قبله مع مثال مزوّد البيانات الخاص بنا.
 

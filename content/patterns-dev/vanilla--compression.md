@@ -92,19 +92,12 @@ JavaScript هو ثاني أكبر [مساهم في حجم الصفحة](https://
 
 ```javascript
 module.exports = {
-
 //...
-
 plugins: [
-
 //...
-
 new CompressionPlugin(),
-
 ],
-
-};
-```
+};```
 
 يوفر Next.js [ضغط Gzip افتراضيًا](https://nextjs.org/docs/api-reference/next.config.js/compression)، لكنه يوصي بتمكينه على وكيل HTTP مثل Nginx. ويدعم كل من Gzip وBrotli على [منصة Vercel](https://vercel.com/docs/concepts/edge-network/compression) عند مستوى الوكيل.
 

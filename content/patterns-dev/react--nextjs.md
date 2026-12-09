@@ -13,45 +13,25 @@ Next.js، الذي أنشأته Vercel، هو إطار عمل React (framework) 
 
 ```javascript
 app/
-
 layout.tsx         # Root layout (applies to all routes)
-
 page.tsx          # Home page (/)
-
 about/
-
 page.tsx        # About page (/about)
-
 blog/
-
 layout.tsx      # Blog layout
-
 page.tsx        # Blog list (/blog)
-
 [slug]/
-
 page.tsx      # Dynamic blog post (/blog/post-1)
-
 categories/
-
 [...slug]/    # Catch-all segments (/blog/categories/a/b/c)
-
 page.tsx
-
 (marketing)/      # Route groups
-
 page.tsx
-
 @modal/          # Parallel routes
-
 page.tsx
-
 not-found.tsx    # Custom 404 page
-
 error.tsx        # Error boundary
-
-loading.tsx      # Loading UI
-```
+loading.tsx      # Loading UI```
 
 ميزات التوجيه (routing) الأساسية:
 
@@ -84,27 +64,16 @@ loading.tsx      # Loading UI
 
 ```javascript
 // Dynamic imports for components
-
 import dynamic from 'next/dynamic'
-
 const DynamicChart = dynamic(() => import('@/components/Chart'), {
-
 loading: () => <p>Loading chart...</p>,
-
 ssr: false // Disable server-rendering
-
 })
-
 // Conditional imports
-
 const AdminPanel = dynamic(() =>
-
 import('@/components/Admin').then(mod => mod.AdminPanel), {
-
 loading: () => <p>Loading admin panel...</p>
-
-})
-```
+})```
 
 - **التقسيم على مستوى المكتبات**: تُقسَّم وحدات الطرف الثالث تلقائيًا
 - أجزاء مشتركة للشيفرة المستخدمة كثيرًا
@@ -126,25 +95,15 @@ loading: () => <p>Loading admin panel...</p>
 
 ```javascript
 // app/page.tsx
-
 export default async function Home() {
-
 const data = await fetchData(); // Server-side fetch
-
 return (
-
 <main>
-
 <StaticContent data={data} />
-
 <ClientComponent />
-
 </main>
-
 )
-
-}
-```
+}```
 
 ## جلب البيانات الحديث
 
@@ -160,15 +119,10 @@ return (
 
 ```javascript
 // app/blog/[slug]/page.tsx
-
 export async function generateStaticParams() {
-
 const posts = await getPosts();
-
 return posts.map((post) => ({ slug: post.slug }));
-
-}
-```
+}```
 
 ### إمكانات المكدس الكامل
 
@@ -176,39 +130,22 @@ return posts.map((post) => ({ slug: post.slug }));
 
 ```javascript
 // app/actions.ts
-
 'use server'
-
 export async function createPost(formData: FormData) {
-
 await db.post.create({
-
 data: { title: formData.get('title') }
-
 });
-
 }
-
 // app/page.tsx
-
 import { createPost } from './actions';
-
 export default function Page() {
-
 return (
-
 <form action={createPost}>
-
 <input name="title" />
-
 <button type="submit">Create</button>
-
 </form>
-
 )
-
-}
-```
+}```
 
 ## تحسين الأداء
 
@@ -218,23 +155,14 @@ return (
 
 ```javascript
 import Image from 'next/image';
-
 <Image
-
 src="/hero.jpg"
-
 alt="Hero Image"
-
 width={1200}
-
 height={800}
-
 priority
-
 className="rounded-lg"
-
-/>
-```
+/>```
 
 أفضل الممارسات:
 
@@ -248,23 +176,14 @@ className="rounded-lg"
 
 ```javascript
 import { Inter } from 'next/font/google';
-
 const inter = Inter({ subsets: ['latin'] });
-
 export default function Layout({ children }) {
-
 return (
-
 <html lang="en" className={inter.className}>
-
 {children}
-
 </html>
-
 )
-
-}
-```
+}```
 
 ## الميزات المتقدمة
 
@@ -274,33 +193,21 @@ Middleware جاهز لـEdge:
 
 ```javascript
 // middleware.ts
-
 export function middleware(request: NextRequest) {
-
 if (request.nextUrl.pathname.startsWith('/dashboard')) {
-
 return validateUserSession(request);
-
 }
-
-}
-```
+}```
 
 معالجات المسارات الديناميكية:
 
 ```javascript
 // app/api/route.ts
-
 export async function GET(request: Request) {
-
 return new Response(JSON.stringify({ data: 'Hello' }), {
-
 headers: { 'Content-Type': 'application/json' }
-
 });
-
-}
-```
+}```
 
 ### العرض الجزئي المسبق (تجريبي)
 
@@ -308,17 +215,11 @@ headers: { 'Content-Type': 'application/json' }
 
 ```javascript
 // app/dashboard/page.tsx
-
 import { unstable_noStore as noStore } from 'next/cache';
-
 export default function Page() {
-
 noStore(); // Opt-out of static rendering
-
 return <RealTimeDashboard />;
-
-}
-```
+}```
 
 ## البداية
 
@@ -332,21 +233,15 @@ npx create-next-app@latest
 
 ```javascript
 ✔ Would you like to use TypeScript? … Yes
-
 ✔ Would you like to use App Router? … Yes
-
-✔ Would you like to customize the default import alias? … No
-```
+✔ Would you like to customize the default import alias? … No```
 
 - سير العمل أثناء التطوير:
 
 ```bash
 npm run dev    # Local development
-
 npm run build  # Production build
-
-npm run start  # Start production server
-```
+npm run start  # Start production server```
 
 يوكّد Next.js الحديث على:
 

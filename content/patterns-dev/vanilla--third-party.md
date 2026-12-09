@@ -70,9 +70,7 @@ source: https://www.patterns.dev/vanilla/third-party/
 
 ```javascript
 <script src="https://example.com/deferthis.js" defer></script>
-
-<script src="https://example.com/asyncthis.js" async></script>
-```
+<script src="https://example.com/asyncthis.js" async></script>```
 
 ![مقارنة بين async وdefer](/images/patterns-dev/vanilla-third-party-4-optimizingthir__k6owmtevvl.webp)
 
@@ -90,13 +88,9 @@ source: https://www.patterns.dev/vanilla/third-party/
 
 ```javascript
 <head>
-
 <link rel="preconnect" href="http://example.com" />
-
 <link rel="dns-prefetch" href="http://example.com" />
-
-</head>
-```
+</head>```
 
 توفّر مقالتنا حول [تسلسل التحميل المثالي](https://www.patterns.dev/posts/loading-sequence/#proposed-sequence-with-3p) قائمة بموارد الأطراف الثالثة حيث ينبغي استخدام preconnect.
 
@@ -203,77 +197,43 @@ source: https://www.patterns.dev/vanilla/third-party/
 
 ```javascript
 import { Partytown } from '@builder.io/partytown/react';
-
 import Document, { Html, Head, Main, NextScript } from 'next/document';
-
 export default class MyDocument extends Document {
-
 render() {
-
 return (
-
 <Html>
-
 <Head>
-
 <Partytown />
-
 </Head>
-
 <body>
-
 <Main />
-
 <NextScript />
-
 </body>
-
 </Html>
-
 );
-
-}
-```
+}```
 
 يتضمن Partytown أيضًا مكوّنات React لمكتبات التحليلات الشائعة مثل [Google Tag Manager](https://github.com/BuilderIO/partytown#integrations). ويوضح المثال التالي كيف يمكنك إضافة هذا إلى مشاريع React/Next.js الخاصة بك.
 
 ```javascript
 import { Partytown, GoogleTagManager, GoogleTagManagerNoScript } from '@builder.io/partytown/react';
-
 import Document, { Html, Head, Main, NextScript } from 'next/document';
-
 export default class MyDocument extends Document {
-
 render() {
-
 return (
-
 <Html>
-
 <Head>
-
 <GoogleTagManager containerId={'GTM-XXXXX'} />
-
 <Partytown />
-
 </Head>
-
 <body>
-
 <GoogleTagManagerNoScript containerId={'GTM-XXXXX'} />
-
 <Main />
-
 <NextScript />
-
 </body>
-
 </Html>
-
 );
-
-}
-```
+}```
 
 يوفّر Next.js نفسه تحسينًا جاهزًا مسبقًا لسكربتات الأطراف الثالثة من خلال مكوّن Script. ولنتعرّف كيف يتيح لنا ذلك تحسين أداء التحميل لمختلف الأطراف الثالثة.
 
@@ -293,51 +253,30 @@ return (
 
 ```javascript
 import Head from "next/head";
-
 export default function Home() {
-
 return (
-
 <>
-
 <Head>
-
 <script async src="https://example.com/samplescript.js" />
-
 </Head>
-
 </>
-
 );
-
-}
-```
+}```
 
 بعد:
 
 ```javascript
 // pages/index.js
-
 // default strategy afterinteractive will apply when strategy not specified.
-
 import Script from 'next/script'
-
 <br>
-
 export default function Home() {
-
 return (
-
 <>
-
 <Script src="https://example.com/samplescript.js" />
-
 </>
-
 )
-
-}
-```
+}```
 
 يسمح لك مكوّن Script بمعالجة العديد من حالات الاستخدام التي ناقشناها سابقًا. ويمكنك استخدامه لتحميل سكربتات الأطراف الثالثة للتحليلات ووسائل التواصل الاجتماعي والمكتبات المساعدة وغيرها. وتوضح الأمثلة التالية كيف يمكنك تطبيق الاستراتيجيات أعلاه على أنواع مختلفة من سكربتات الأطراف الثالثة.
 
@@ -347,27 +286,16 @@ return (
 
 ```javascript
 import Script from "next/script";
-
 export default function Home() {
-
 return (
-
 <>
-
 <Script
-
 src="https://polyfill.io/v3/polyfill.min.js?features=IntersectionObserverEntry%2CIntersectionObserver"
-
 strategy="beforeInteractive"
-
 />
-
 </>
-
 );
-
-}
-```
+}```
 
 ### التحميل الكسول لتضمينات وسائل التواصل الاجتماعي
 
@@ -375,27 +303,16 @@ strategy="beforeInteractive"
 
 ```javascript
 import Script from "next/script";
-
 export default function Home() {
-
 return (
-
 <>
-
 <Script
-
 src="https://connect.facebook.net/en_US/sdk.js"
-
 strategy="lazyOnload"
-
 />
-
 </>
-
 );
-
-}
-```
+}```
 
 ### تنفيذ التعليمات البرمجية بشكل مشروط عند التحميل
 
@@ -403,19 +320,12 @@ strategy="lazyOnload"
 
 ```javascript
 <Script
-
 src={url} // consent management
-
 strategy="beforeInteractive"
-
 onLoad={() => {
-
 // If loaded successfully, then you can load other scripts in sequence
-
 }}
-
-/>
-```
+/>```
 
 ### استخدام السكربتات المضمَّنة داخل وسم script
 
@@ -423,27 +333,16 @@ onLoad={() => {
 
 ```javascript
 import Script from 'next/script'
-
 <Script id="show-banner" strategy="lazyOnload">
-
 {`document.getElementById('banner').removeClass('hidden')`}
-
 </Script>
-
 // or
-
 <Script
-
 id="show-banner"
-
 dangerouslySetInnerHTML={{
-
 __html: `document.getElementById('banner').removeClass('hidden')`
-
 }}
-
-/>
-```
+/>```
 
 هنا يُستخدم السكربت المضمَّن لتغيير وضوح إعلان بانر من طرف ثالث بعد تحميله كسولًا. ولاحظ أنه يمكن أيضًا تضمين السكربتات المضمَّنة باستخدام السمة dangerouslySetInnerHTML.
 
@@ -453,31 +352,18 @@ __html: `document.getElementById('banner').removeClass('hidden')`
 
 ```javascript
 import Script from "next/script";
-
 export default function Home() {
-
 return (
-
 <>
-
 <Script
-
 src="https://www.google-analytics.com/analytics.js"
-
 id="analytics"
-
 nonce="XUENAJFW"
-
 data-test="analytics"
-
 />
-
 </>
-
 );
-
-}
-```
+}```
 
 ### تحميل سكربتات التحليلات
 
@@ -487,137 +373,74 @@ data-test="analytics"
 
 ```python
 import Script from "next/script";
-
 // + other imports
-
 function MyApp({ Component, pageProps }) {
-
 // Other app code
-
 return (
-
 <>
-
 {/* Google Tag Manager - Global base code */}
-
 <Script
-
 strategy="afterInteractive"
-
 dangerouslySetInnerHTML={{
-
 __html: `
-
 (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-
 })(window,document,'script','dataLayer', '${GTM_ID}');
-
 `,
-
 }}
-
 />
-
 <Component {...pageProps} />
-
 </>
-
 );
-
 }
-
-export default MyApp;
-```
+export default MyApp;```
 
 وبدلًا من ذلك، إذا أردت تحميل analytics.js في صفحات محددة، فيمكنك تضمينه في الصفحة كما هو موضح.
 
 ```javascript
 import Script from "next/script";
-
 //other imports
-
 const Home = () => {
-
 return (
-
 <div class="container">
-
 <Script id="google-analytics" strategy="afterInteractive">
-
 {`
-
 (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-
 (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-
 m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-
 })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
 ga('create', 'UA-XXXXX-Y', 'auto');
-
 ga('send', 'pageview');
-
 `}
-
 </Script>
-
 </div>
-
 //Other UI related HTML
-
 );
-
-};
-```
+};```
 
 ```javascript
 import Script from "next/script";
-
 //other imports
-
 const Home = () => {
-
 return (
-
 <div class="container">
-
 <Script id="google-analytics" strategy="afterInteractive">
-
 {`
-
 (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-
 (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-
 m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-
 })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
 ga('create', 'UA-XXXXX-Y', 'auto');
-
 ga('send', 'pageview');
-
 `}
-
 </Script>
-
 </div>
-
 //Other UI related HTML
-
 );
-
 };
-
-export default Home;
-```
+export default Home;```
 
 ولاحظ أن في كلا المثالين أعلاه، يتم تحميل سكربتات التحليلات مع strategy = afterInteractive.
 

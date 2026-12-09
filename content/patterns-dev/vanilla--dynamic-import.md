@@ -13,13 +13,9 @@ source: https://www.patterns.dev/vanilla/dynamic-import/
 
 ```javascript
 Asset                             Size         Chunks            Chunk Names
-
 emoji-picker.bundle.js           1.48 KiB      1    [emitted]    emoji-picker
-
 main.bundle.js                   1.33 MiB      main [emitted]    main
-
-vendors~emoji-picker.bundle.js   171 KiB       2    [emitted]    vendors~emoji-picker
-```
+vendors~emoji-picker.bundle.js   171 KiB       2    [emitted]    vendors~emoji-picker```
 
 في حين كانت حزمة التحميل الأولية في السابق بحجم `1.5MiB`، تمكنا من تقليلها إلى `1.33 MiB` بفضل تعليق استيراد `EmojiPicker`!
 
