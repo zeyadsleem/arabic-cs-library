@@ -81,6 +81,7 @@
         "Git"
       ],
       "status": "translated",
+      "note": "الترجمة تجمع محاضرات طبعة 2026 مع أربع محاضرات من طبعة 2020: معالجة وصقل البيانات، وخليط من المواضيع، وأسئلة وأجوبة، والأمان والتشفير، ونصوصها من https://missing.csail.mit.edu/2020/.",
       "stage": "tools",
       "order": 1,
       "format": "markdown",
@@ -115,7 +116,7 @@
       "id": "learn-go-with-tests-ar",
       "title": "تعلّم Go مع الاختبارات",
       "titleEn": "Learn Go with Tests — Arabic",
-      "author": "Kent C. Dodds — الترجمة العربية: zeyadsleem",
+      "author": "Chris James (quii) — الترجمة العربية: zeyadsleem",
       "description": "تعلّم Go بالتطوير المبني على الاختبارات: أساسيات GO، وأساسيات الاختبار، وبناء تطبيق، وتغطية الاختبارات — ترجمة كاملة بالعربية.",
       "sourceUrl": "https://github.com/quii/learn-go-with-tests",
       "repoUrl": "https://github.com/zeyadsleem/learn-go-with-tests-ar",
