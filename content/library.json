@@ -7,14 +7,13 @@
       "title": "مرحباً بالخوارزميات",
       "titleEn": "Hello Algo",
       "author": "krahets",
-      "description": "بنى البيانات والخوارزميات بأسلوب مرئي تفاعلي، مع شيفرة جاهزة بلغتي Go وTypeScript. يغطي التعقيد، والبنى الخطية، والأشجار، والأكوام، والرسوم البيانية، والترتيب والبحث، والبرمجة الديناميكية.",
+      "description": "بنى البيانات والخوارزميات بأسلوب مرئي تفاعلي، مع شيفرة جاهزة بلغة Python. يغطي التعقيد، والبنى الخطية، والأشجار، والأكوام، والرسوم البيانية، والترتيب والبحث، والبرمجة الديناميكية.",
       "sourceUrl": "https://www.hello-algo.com/en/",
       "repoUrl": "https://github.com/krahets/hello-algo",
       "license": "CC BY-NC-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
       "languages": [
-        "Go",
-        "TypeScript"
+        "Python"
       ],
       "status": "translated",
       "stage": "foundations",
