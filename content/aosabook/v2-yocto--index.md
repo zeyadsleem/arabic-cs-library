@@ -4,9 +4,9 @@ lang: ar
 source: https://aosabook.org/en/v2/yocto.html
 ---
 
-بنية تطبيقات المصادر المفتوحة (المجلد 2)Yocto Project
+معمارية تطبيقات المصادر المفتوحة (المجلد 2)Yocto Project
 
-# بنية تطبيقات المصادر المفتوحة (المجلد 2) Yocto Project
+# معمارية تطبيقات المصادر المفتوحة (المجلد 2) Yocto Project
 
 Elizabeth Flanagan
 

@@ -4,9 +4,9 @@ lang: ar
 source: https://aosabook.org/en/v2/twisted.html
 ---
 
-بنية تطبيقات المصادر المفتوحة (المجلد 2)Twisted
+معمارية تطبيقات المصادر المفتوحة (المجلد 2)Twisted
 
-# بنية تطبيقات المصادر المفتوحة (المجلد 2) Twisted
+# معمارية تطبيقات المصادر المفتوحة (المجلد 2) Twisted
 
 Jessica McKellar
 

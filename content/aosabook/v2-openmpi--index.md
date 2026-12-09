@@ -4,9 +4,9 @@ lang: ar
 source: https://aosabook.org/en/v2/openmpi.html
 ---
 
-بنية تطبيقات المصادر المفتوحة (المجلد 2) Open MPI
+معمارية تطبيقات المصادر المفتوحة (المجلد 2) Open MPI
 
-# بنية تطبيقات المصادر المفتوحة (المجلد 2) Open MPI
+# معمارية تطبيقات المصادر المفتوحة (المجلد 2) Open MPI
 
 Jeffrey M. Squyres
 

@@ -4,9 +4,9 @@ lang: ar
 source: https://aosabook.org/en/v2/mediawiki.html
 ---
 
-بنية تطبيقات المصادر المفتوحة (المجلد الثاني)MediaWiki
+معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)MediaWiki
 
-# بنية تطبيقات المصادر المفتوحة (المجلد الثاني) MediaWiki
+# معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) MediaWiki
 
 Sumana Harihareswara و Guillaume Paumier
 
