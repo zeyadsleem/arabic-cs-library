@@ -12,15 +12,9 @@ source: https://opendatastructures.org/ods-java/6_Binary_Trees.html
 
 ولأنّ الأشجار الثنائية ذات أهمية بالغة، فقد ترسّخت لها اصطلاحات خاصة: فعمق (depth) العقدة $ \mathtt{u}$ في شجرة ثنائية هو طول المسار من $ \mathtt{u}$ إلى جذر الشجرة. وإذا كانت عقدة، $ \mathtt{w}$ ، تقع على المسار من $ \mathtt{u}$ إلى $ \mathtt{r}$ ، فإن $ \mathtt{w}$ تُسمّى سلفًا (ancestor) لـ $ \mathtt{u}$ ، وتُسمّى $ \mathtt{u}$ ذريةً (descendant) لـ $ \mathtt{w}$ . أمّا الشجرة الفرعية (subtree) للعقدة $ \mathtt{u}$ فهي الشجرة الثنائية المجذّرة عند $ \mathtt{u}$ وتضمّ جميع ذرية $ \mathtt{u}$ . وارتفاع (height) العقدة $ \mathtt{u}$ هو طول أطول مسار من $ \mathtt{u}$ إلى إحدى ذريّاتها، وارتفاع الشجرة هو ارتفاع جذرها. وتُسمّى العقدة $ \mathtt{u}$ ورقةً (leaf) إذا لم يكن لها أي ابنة. ونفكّر أحيانًا في الشجرة على أنها مُزوَّدة بعقد خارجية (external nodes): فكل عقدة ليس لها ابنة يسرى تكون لها عقدة خارجية بوصفها الابنة اليسرى، وعلى نحو مقابل، كل عقدة ليس لها ابنة يمنى تكون لها عقدة خارجية بوصفها الابنة اليمنى (انظر الشكّل 6.2.b). ومن السهل التحقّق، بالاستدلال (induction)، من أن شجرة ثنائية فيها $ \ensuremath{\mathtt{n}}\ge 1$ عقدة حقيقية تضمّ $ \ensuremath{\mathtt{n}}+1$ عقدة خارجية.
 
-**الأقسام الفرعية**
-
 [موقع opendatastructures.org](http://opendatastructures.org/)
 
 ## 6.1 BinaryTree: شجرة ثنائية أساسية
-
-**الأقسام الفرعية**
-
-# 6.1 BinaryTree: شجرة ثنائية أساسية
 
 أبسط طريقة لتمثيل عقدة، $ \mathtt{u}$ ، في شجرة ثنائية هي تخزين جارات $ \mathtt{u}$ — وعددها ثلاثة على الأكثر — صراحةً:
 
@@ -147,10 +141,6 @@ source: https://opendatastructures.org/ods-java/6_Binary_Trees.html
 [موقع opendatastructures.org](http://opendatastructures.org/)
 
 ## 6.2 BinarySearchTree: شجرة بحث ثنائية غير متوازنة
-
-**الأقسام الفرعية**
-
-# 6.2 BinarySearchTree: شجرة بحث ثنائية غير متوازنة
 
 شجرة BinarySearchTree نوع خاص من الأشجار الثنائية، تخزّن فيها كل عقدة، $ \mathtt{u}$ ، قيمة بيانات، $ \mathtt{u.x}$ ، مأخوذة من ترتيب كلي (total order) ما. وتخضع قيم البيانات في شجرة البحث الثنائية لخاصية شجرة البحث الثنائية (binary search tree property): فأمّا العقدة $ \mathtt{u}$ ، فكل قيمة بيانات مخزّنة في الشجرة الفرعية المجذّرة عند $ \mathtt{u.left}$ فهي أصغر من $ \mathtt{u.x}$ ، وكل قيمة بيانات مخزّنة في الشجرة الفرعية المجذّرة عند $ \mathtt{u.right}$ فهي أكبر من $ \mathtt{u.x}$ . ويعرض الشكّل 6.5 مثالًا على BinarySearchTree.
 
