@@ -292,14 +292,6 @@ def handle_module_upgrade_request(controller, module_id, pipeline):
 
 ## الحواشي
 
-1. `http://www.vistrails.org`
-2. `http://www.hibernate.org`
-3. `http://www.sqlobject.org`
-4. `http://www.makotemplates.org`
-5. `http://www.vtk.org`
-6. `http://www.vistrails.org/usersguide`
-7. `http://www.crowdlabs.org`
-
 [^1]: `http://www.vistrails.org`
 [^2]: `http://www.hibernate.org`
 [^3]: `http://www.sqlobject.org`

@@ -268,8 +268,5 @@ exten => 1234,1,Dial(SIP/bob)
 
 ## الحواشي
 
-1. `http://www.asterisk.org/`
-2. DTMF اختصار لعبارة Dual-Tone Multi-Frequency. وهي النغمة التي تُرسَل في صوت مكالمة هاتفية عندما يضغط أحدهم على مفتاح في هاتفه.
-
 [^1]: `http://www.asterisk.org/`
 [^2]: DTMF اختصار لعبارة Dual-Tone Multi-Frequency. وهي النغمة التي تُرسَل في صوت مكالمة هاتفية عندما يضغط أحدهم على مفتاح في هاتفه.

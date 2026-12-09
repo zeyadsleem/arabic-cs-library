@@ -517,22 +517,6 @@ box-shadow: inset 0 0 0 4px red, inset 0 0 0 2px green;
 
 ## الحواشي
 
-1. `https://github.com/audreyt/wikiwyg-js`
-2. `http://one.laptop.org/`
-3. `http://seeta.in/wiki/index.php?title=Collaboration_in_SocialCalc`
-4. `http://search.cpan.org/dist/Web-Hippie/`
-5. `http://about.digg.com/blog/duistream-and-mxhr`
-6. `https://github.com/gimite/web-socket-js`
-7. `http://perlcabal.org/syn/S02.html`
-8. `http://fit.c2.com/`
-9. `http://search.cpan.org/dist/Test-WWW-Mechanize/`
-10. `http://search.cpan.org/dist/Test-WWW-Selenium/`
-11. `https://www.socialtext.net/open/?cpal`
-12. `http://opensource.org/`
-13. `http://www.fsf.org`
-14. `https://github.com/facebook/platform`
-15. `https://github.com/reddit/reddit`
-
 [^1]: `https://github.com/audreyt/wikiwyg-js`
 [^2]: `http://one.laptop.org/`
 [^3]: `http://seeta.in/wiki/index.php?title=Collaboration_in_SocialCalc`

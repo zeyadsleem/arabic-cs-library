@@ -495,10 +495,6 @@ statusLine.setMessage(msg);
 
 ## الحواشي
 
-1. `http://www.eclipse.org`
-2. `http://www.eclipse.org/equinox`
-3. على سبيل المثال: `http://help.eclipse.org`.
-
 [^1]: `http://www.eclipse.org`
 [^2]: `http://www.eclipse.org/equinox`
 [^3]: على سبيل المثال: `http://help.eclipse.org`.
