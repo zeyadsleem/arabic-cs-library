@@ -3,56 +3,51 @@ title: "نموذج البيانات العلائقي"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-7-the-relational-data-model/
 ---
-المتن الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **القيمة الذرية (atomic value):** كل قيمة في النطاق غير قابلة للتجزئة بقدر ما يتعلق الأمر بالنموذج العلائقي
 
-atomic value: each value in the domain is indivisible as far as the relational model is concernedattribute: principle storage unit in a database
+- **السمة (attribute):** وحدة التخزين الأساسية في قاعدة البيانات
 
-column: see attribute
+- **العمود (column):** انظر: السمة
 
-degree: number of attributes in a table
+- **الدرجة (degree):** عدد السمات في جدول
 
-domain: the original sets of atomic values used to model data; a set of acceptable values that a column is allowed to contain
+- **النطاق (domain):** مجموعات القيم الذرية الأصلية المستخدمة لنمذجة البيانات؛ أي مجموعة القيم المقبولة المسموح بأن يحتويها عمود
 
-field: see attribute
+- **الحقل (field):** انظر: السمة
 
-file:see relation
+- **الملف (file):** انظر: العلاقة
 
-record: contains fields that are related; see tuple
+- **السجل (record):** يحتوي حقولًا مترابطة؛ انظر: الصف
 
-relation: a subset of the Cartesian product of a list of domains characterized by a name; the technical term for table or file
+- **العلاقة (relation):** مجموعة جزئية من الضرب الديكارتي لقائمة من النطاقات تتّميز باسم؛ المصطلح التقني للجدول أو الملف
 
-row: see tuple
+- **الصف (row):** انظر: الصف (tuple)
 
-structured query language (SQL): the standard database access language
+- **لغة الاستعلام البنيوية (structured query language (SQL)):** لغة الوصول القياسية إلى قواعد البيانات
 
-table:see relation
+- **الجدول (table):** انظر: العلاقة
 
-tuple: a technical term for row or record
+- **الصف (tuple) (tuple):** المصطلح التقني للصف أو السجل
 
-Terminology Key
-Several of the terms used in this chapter are synonymous. In addition to the Key Terms above, please refer to Table 7.1 below. The terms in the Alternative 1 column are most commonly used.
+يستخدم هذا الفصل عدة مصطلحات مترادفة. وإضافة إلى المصطلحات الأساسية أعلاه، راجع الجدول 7.1 أدناه. والمصطلحات في عمود «البديل 1» هي الأكثر استخدامًا.
 
- IMAGE3END Table 7.1. Terms and their synonyms by A. Watt.
-```
+![الجدول 7.1. المصطلحات ومرادفاتها، بقلم A. Watt.](/images/db-design/chapter-7-3-Terms.webp)
+
 
 قدَّم E. F. Codd نموذج البيانات العلائقي (relational data model) عام 1970. وهو في الوقت الحالي أكثر نماذج البيانات (data models) استخدامًا على نطاق واسع.
 
-```sql
-Exercises
+## تمارين
 
- Use Table 7.2 to answer questions 1-4.
+1. استعن بالجدول 7.2 للإجابة عن الأسئلة 1-4.
+   - حدّد كل المكوّنات في الجدول 7.2 وصفها بالمصطلحات الصحيحة.
+   - ما النطاق المحتمل للحقل EmpJobCode؟
+   - كم سجلًا يظهر؟
+   - كم سمة تظهر؟
+2. اسرد خصائص الجدول.
+   ![الجدول 7.2. جدول أسئلة التمرين، بقلم A. Watt.](/images/db-design/chapter-7-4-Ch7_Exercises_Fig7_1_e1409190387554.webp)
 
-Using correct terminology, identify and describe all the components  in Table 7.2.
-What is the possible domain for field EmpJobCode?
-How many records are shown?
-How many attributes are shown?
-List the properties of a table.
-
- IMAGE4END Table 7.2. Table for exercise questions, by A. Watt.
-```
 
 وفَّر النموذج العلائقي (relational model) الأساس لما يلي:
 

@@ -3,48 +3,46 @@ title: "عملية تطوير قاعدة البيانات"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-13-database-development-process/
 ---
-المتن الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **التحليل (analysis):** يبدأ بالنظر في بيان المتطلبات وينتهي بإنتاج مواصفة للنظام
 
-analysis: starts by considering the statement of requirements and finishes by producing a system specificationbulk load: the transfer of large quantities of existing data into a database
+- **التحميل الكمي (bulk load):** نقل كميات كبيرة من البيانات القائمة إلى قاعدة بيانات
 
-data requirements document:used to confirm the understanding of requirements with the user
+- **وثيقة متطلبات البيانات (data requirements document):** تُستخدم لتأكيد فهم المتطلبات مع المستخدم
 
-design: begins with a system specification, produces design documents and provides a detailed description of how a system should be constructed
+- **التصميم (design):** يبدأ بمواصفة النظام، وينتج وثائق تصميم، ويقدّم وصفًا مفصّلًا لكيفية بناء النظام
 
-establishing requirements: involves consultation with, and agreement among, stakeholders as to what they want from a system; expressed as a statement of requirements
+- **تحديد المتطلبات (establishing requirements):** يشمل التشاور بين أصحاب المصلحة والاتفاق بينهم على ما يريدونه من النظام؛ ويُعبَّر عنه ببيان المتطلبات
 
-flexing: a term that captures the simultaneous ideas of bending something for a different purpose and weakening aspects of it as it is bent
+- **المرونة (flexing):** مصطلح يجمع في الوقت نفسه فكرتي ثني الشيء لغرض مختلف وإضعاف جوانب منه أثناء ثنيه
 
-implementation: the construction of a computer system according to a given design document
+- **التنفيذ (implementation):** بناء نظام حاسوبي وفق وثيقة تصميم معيّنة
 
-maintenance: involves dealing with changes in the requirements or the implementation environment, bug fixing or porting of the system to new environments
+- **الصيانة (maintenance):** تشمل التعامل مع التغييرات في المتطلبات أو في بيئة التنفيذ، وإصلاح الأخطاء، أو نقل النظام إلى بيئات جديدة
 
-requirements gathering: a process during which the database designer interviews the database user to understand the proposed system and obtain and document the data and functional requirements
+- **جمع المتطلبات (requirements gathering):** عملية يُجري فيها مصمّم قاعدة البيانات مقابلات مع مستخدمها لفهم النظام المقترح والحصول على المتطلبات البيانية والوظيفية وتوثيقها
 
-second-cut designs:the collection of iterations that each involves a revision of the tables that lead to a new design
+- **تصاميم الجولة الثانية (second-cut designs):** مجموعة التكرارات التي يتضمن كل منها مراجعة للجداول تؤدي إلى تصميم جديد
 
-software development life cycle (SDLC): the series of steps involved in the database development process
+- **دورة حياة تطوير البرمجيات (software development life cycle (SDLC)):** سلسلة الخطوات التي تشملها عملية تطوير قاعدة البيانات
 
-testing: compares the implemented system against the design documents and requirements specification and produces an acceptance report
+- **الاختبار (testing):** يقارن النظام المنفَّذ بوثائق التصميم ومواصفة المتطلبات، وينتج تقرير قبول
 
-waterfall model: shows the database development process as a strict sequence of steps where the output of one step is the input to the next
+- **النموذج الشلالي (waterfall model):** يعرض عملية تطوير قاعدة البيانات بوصفها سلسلة صارمة من الخطوات يكون فيها مخرَج كل خطوة مدخَلًا للخطوة التالية
 
-waterfall process: a means of identifying the tasks required for database development, together with the input and output for each activity (see waterfall model)
-```
+- **عملية الشلال (waterfall process):** وسيلة لتحديد المهام اللازمة لتطوير قاعدة البيانات، مع مدخلات كل نشاط ومخرجاته (انظر النموذج الشلالي)
+
 
 يعدّ تقسيم عملية التطوير إلى سلسلة من المراحل أو الخطوات، كل منها تركّز على جانب واحد من جوانب التطوير، أحد المبادئ الأساسية في هندسة البرمجيات. وتُشار إلى مجموعة هذه الخطوات أحيانًا بدورة حياة تطوير البرمجيات (software development life cycle, SDLC). ويمرّ منتج البرمجيات عبر دورة الحياة هذه (أحيانًا مرارًا كلما جرى تحسينه أو إعادة تطويره) حتى يُسحب نهائيًا من الخدمة. ومن الناحية المثلى، يمكن التحقق من صحة كل مرحلة في دورة الحياة قبل الانتقال إلى المرحلة التالية.
 
-```sql
-Exercises
+## تمارين
 
-Describe the waterfall model. List the steps.
-What does the acronym SDLC mean, and what does an SDLC portray?
-What needs to be modified in the waterfall model to accommodate database design?
-Provide the iterative steps involved in database design.
-```
+1. صف النموذج الشلالي. واسرد خطواته.
+2. ما الذي يعنيه الاختصار SDLC، وما الذي تصوّره دورة حياة تطوير البرمجيات؟
+3. ما الذي يلزم تعديله في النموذج الشلالي ليتلاءم مع تصميم قواعد البيانات؟
+4. اذكر الخطوات التكرارية التي يشملها تصميم قواعد البيانات.
+
 
 ## دورة حياة تطوير البرمجيات – الشلال
 

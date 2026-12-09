@@ -3,29 +3,25 @@ title: "المفاهيم الأساسية"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-2-fundamental-concepts/
 ---
-النص الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **عناصر البيانات (data elements):** حقائق تمثّل معلومات من العالم الحقيقي
 
-data elements: facts that represent real-world information
+- **قاعدة البيانات (database):** مجموعة مشتركة من البيانات المترابطة تُستخدم لدعم أنشطة مؤسسة معيّنة
 
-database: a shared collection of related data used to support the activities of a particular organization
+- **نظام إدارة قواعد البيانات (database management system (DBMS)):** مجموعة برامج تتيح للمستخدمين إنشاء قواعد البيانات وصيانتها والتحكم في كل وسائل الوصول إليها
 
-database management system (DBMS):  a collection of programs that enables users to create and maintain databases and control all access to them
+- **الجدول (table):** تركيب من الحقول
 
-table: a combination of fields
-```
 
 ## ما هي قاعدة البيانات (database)؟
 
-```sql
-Exercises
+## تمارين
 
-What is a database management system (DBMS)?
-What are the properties of a DBMS?
-Provide three examples of a real-world database (e.g., the library contains a database of books).
-```
+1. ما نظام إدارة قواعد البيانات (DBMS)؟
+2. ما خصائص نظام إدارة قواعد البيانات؟
+3. أعطِ ثلاثة أمثلة على قاعدة بيانات من العالم الحقيقي (مثلًا: تحتوي المكتبة على قاعدة بيانات للكتب).
+
 
 قاعدة البيانات (database) هي مجموعة مشتركة من البيانات (data) المترابطة تُستخدم لدعم أنشطة مؤسسة بعينها. ويمكن النظر إلى قاعدة البيانات بوصفها مستودعًا للبيانات يُعرَّف مرة واحدة ثم يصل إليه مستخدمون مختلفون، كما هو مبيّن في الشكل 2.1.
 

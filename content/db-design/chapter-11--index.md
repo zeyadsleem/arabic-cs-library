@@ -3,8 +3,6 @@ title: "الاعتماديات الوظيفية"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-11-functional-dependencies/
 ---
-المتن الرئيسي
-
 ```sql
 SIN   ———-> Name, Address, Birthdate
 ```
@@ -23,31 +21,31 @@ ISBN  ———–>  Title
 
 يُسمَّى الجانب الأيسر في مخطط الاعتمادية الوظيفية أعلاه محدِّدًا (determinant)، بينما يُسمَّى الجانب الأيمن المعتمدًا (dependent). وفيما يلي بعض الأمثلة.
 
-```sql
-Key Terms
+## المصطلحات الأساسية
 
-Armstrong’s axioms: a set of inference rules used to infer all the functional dependencies on a relational databaseDBA: database administrator
+- **بديهيات Armstrong (Armstrong’s axioms):** مجموعة قواعد استنتاج تُستخدم لاستنتاج كل الاعتماديات الدالية في قاعدة بيانات علائقية
 
-decomposition: a rule that suggests if you have a table that appears to contain two entities that are determined by the same PK, consider breaking them up into two tables
+- **DBA:** مدير قاعدة البيانات
 
-dependent: the right side of the functional dependency diagram
+- **التفكيك (decomposition):** قاعدة تقترح أنه إن كان لديك جدول يبدو أنه يحتوي كيانين يحددهما المفتاح الأساسي نفسه، ففكّر في فصلهما إلى جدولين
 
-determinant: the left side of the functional dependency diagram
+- **التابع (dependent):** الجانب الأيمن من مخطط الاعتمادية الدالية
 
-functional dependency (FD): a relationship between two attributes, typically between the PK and other non-key attributes within a table
+- **المحدِّد (determinant):** الجانب الأيسر من مخطط الاعتمادية الدالية
 
-non-normalized table: a table that has data redundancy in it
+- **الاعتمادية الدالية (functional dependency (FD)):** علاقة بين سمتين، عادةً بين المفتاح الأساسي والسمات غير المفتاحية الأخرى في جدول
 
-Union: a rule that suggests that if two tables are separate, and the PK is the same, consider putting them together
-```
+- **الجدول غير المطبَّع (non-normalized table):** جدول يحتوي تكرارًا في بياناته
+
+- **الاتحاد (Union):** قاعدة تقترح أنه إن كان لديك جدولان منفصلان والمفتاح الأساسي واحد، ففكّر في دمجهما
+
 
 في المثال الأول أدناه، يحدّد SIN الاسم Name والعنوان Address وتاريخ الميلاد Birthdate. ومعرفة SIN، يمكننا تحديد أي من الخصائص الأخرى داخل الجدول.
 
-```sql
-Exercises
+## تمارين
 
-See Chapter 12.
-```
+1. انظر الفصل 12.
+
 
 SIN ———-> Name, Address, Birthdate
 

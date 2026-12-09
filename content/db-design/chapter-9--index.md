@@ -3,8 +3,6 @@ title: "قواعد السلامة والقيود"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-9-integrity-rules-and-constraints/
 ---
-المتن الرئيسي
-
 ```sql
 CREATE TABLE Customer
 
@@ -27,49 +25,45 @@ OrderDate DATETIME )
 
 ## سلامة النطاق (Domain integrity)
 
-```sql
-Key Terms
+## المصطلحات الأساسية
 
-business rules: obtained from users when gathering requirements and are used to determine cardinality
+- **قواعد الأعمال (business rules):** تُستقى من المستخدمين عند جمع المتطلبات، وتُستخدم لتحديد الحدّية
 
-cardinality: expresses the minimum and maximum number of entity occurrences associated with one occurrence of a related entity
+- **الحدّية (cardinality):** تعبّر عن الحدّ الأدنى والأقصى لعدد تكرارات الكيان المرتبطة بتكرار واحد من كيان مرتبط
 
-connectivity: the relationship between two tables, e.g., one to one or one to many
+- **الترابط (connectivity):** العلاقة بين جدولين، مثل واحد إلى واحد أو واحد إلى متعدد
 
-constraints: the rules that force DBMSs to check that data satisfies the semantics
+- **القيود (constraints):** القواعد التي تُلزم أنظمة إدارة قواعد البيانات بالتحقق من أن البيانات تحقق الدلالات
 
-entity integrity: requires that every table have a primary key; neither the primary key, nor any part of it, can contain null values
+- **سلامة الكيان (entity integrity):** تقتضي أن يكون لكل جدول مفتاح أساسي؛ ولا يجوز أن يحتوي المفتاح الأساسي، ولا أي جزء منه، قيمًا فارغة
 
-identifying relationship: where the primary key contains the foreign key; indicated in an ERD by a solid line
+- **العلاقة المعرِّفة (identifying relationship):** العلاقة التي يحتوي فيها المفتاح الأساسي على المفتاح الأجنبي؛ وتُشار إليها في المخطط بخط متصل
 
-integrity constraints: logical statements that state what data values are or are not allowed and which format is suitable for an attribute
+- **قيود السلامة (integrity constraints):** عبارات منطقية تنص على قيم البيانات المسموح بها وغير المسموح بها، وعلى الصيغة الملائمة للسمة
 
-mandatory relationship:one entity occurrence requires a corresponding entity occurrence.
+- **العلاقة الإلزامية (mandatory relationship):** تكرار كيان ما يستلزم وجود تكرار كيان مقابل
 
-non-identifying relationship: does not contain the foreign key in the primary key; indicated in an ERD by a dotted line
+- **العلاقة غير المعرِّفة (non-identifying relationship):** لا يحتوي فيها المفتاح الأساسي على المفتاح الأجنبي؛ وتُشار إليها في المخطط بخط منقّط
 
-optional relationship: the FK can be null or the parent table does not need to have a corresponding child table occurrence
+- **العلاقة الاختيارية (optional relationship):** يمكن أن يكون المفتاح الأجنبي فارغًا، أو لا يلزم أن يكون للجدول الأب تكرار جدول ابن مقابل
 
-orphan record: a record whose foreign key value is not found in the corresponding entity –  the entity where the primary key is located
+- **السجل اليتيم (orphan record):** سجل لا توجد له قيمة مفتاح أجنبي في الكيان المقابل، أي الكيان الذي يقع فيه المفتاح الأساسي
 
-referential integrity: requires that a foreign key must have a matching primary key or it must be null
+- **السلامة المرجعية (referential integrity):** تقتضي أن يكون للمفتاح الأجنبي مفتاح أساسي مطابق، أو أن يكون فارغًا
 
-relational database management system (RDBMS): a popular database system based on the relational model introduced by E. F. Codd of IBM’s San Jose Research Laboratory
+- **نظام إدارة قواعد البيانات العلائقية (relational database management system (RDBMS)):** نظام قواعد بيانات شائع قائم على النموذج العلائقي الذي قدّمه E. F. Codd من مختبر سان خوسيه البحثي في IBM
 
-relationship type: the type of relationship between two tables in an ERD (either identifying or non-identifying); this relationship is indicated by a line drawn between the two tables. 
-```
+- **نوع العلاقة (relationship type):** نوع العلاقة بين جدولين في المخطط (معرِّفة أو غير معرِّفة)؛ وتُشار إلى هذه العلاقة بخط يُرسم بين الجدولين
+
 
 يقيد النطاق (domain) قيم السمات في العلاقة، وهو قيد في النموذج العلائقي. غير أن هناك دلالات واقعية للبيانات لا يمكن تحديدها إذا استُخدمت القيود الخاصة بالنطاق وحده. فنحن بحاجة إلى طرق أكثر تحديدًا لبيان قيم البيانات المسموح بها أو غير المسموح بها، ولبيان الصيغة المناسبة لسمة ما. فمثلًا، يجب أن يكون معرّف الموظف (Employee ID - EID) فريدًا، أو أن يكون تاريخ ميلاد الموظف (Birthdate) في المدى [Jan 1, 1950, Jan 1, 2000]. وتُقدَّم هذه المعلومات في عبارات منطقية تُسمّى قيود السلامة (integrity constraints).
 
-```sql
-Exercises
+## تمارين
 
-Read the following description and then answer questions 1-5 at the end.
+1. اقرأ الوصف التالي ثم أجب عن الأسئلة 1-5 في نهايته.
+2. قُصّدت قاعدة بيانات نادي السباحة في الشكل 9.17 لتحتوي معلومات عن الطلاب المسجّلين في صفوف السباحة. وتُخزَّن المعلومات التالية: الطلاب، والتسجيل، وصفوف السباحة، والمسابح التي تُقام فيها الصفوف، ومدربو الصفوف، ومستويات صفوف السباحة المختلفة. استعن بالشكل 9.17 للإجابة عن الأسئلة 1 إلى 5.
+   ![الشكل 9.17. مخطط ERD للأسئلة 1-5. (رسم A. Watt.)](/images/db-design/chapter-9-16-SwimClubDatabase.webp)
 
-The swim club database in Figure 9.17 has been designed to hold information about students who are enrolled in swim classes. The following information is stored: students, enrollment, swim classes, pools where classes are held, instructors for the classes, and various levels of swim classes. Use Figure 9.17 to answer questions 1 to 5.
-
- IMAGE16END Figure 9.17. ERD for questions 1-5. (Diagram by A. Watt.)
-```
 
 وتوجد عدة أنواع من قيود السلامة، وهي موصوفة أدناه.
 
