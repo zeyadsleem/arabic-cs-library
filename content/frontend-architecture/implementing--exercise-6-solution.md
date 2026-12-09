@@ -11,7 +11,7 @@ lang: ar
 
    <h2 id="resources">الموارد</h2>
 <ul>
-<li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>..... تحقق من ال <code>restaurant-entities-reviews</code> فرع.</li>
+<li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>..... راجع فرع <code>restaurant-entities-reviews</code>.</li>
 </ul>
 <h2 id="transcript">التفريغ النصي</h2>
 <p><bdi dir="ltr">[00:02]</bdi> حسنا. اسمحوا لي أن تظهر لك الحل لهذا التمرين. لقد بدأت بنوع التقييمات، وهو النوع الذي شاركته في الفيديو السابق. أول شيء فعلته هو إنشاء وظيفة جديدة في وحدة واجهة برمجة التطبيقات الخاصة بي حيث أستخدم فقط وظيفة جلب عادية، مع استدعاء نقطة النهاية هذه. هذا يشبه تمامًا الوظائف الأخرى، باستثناء أنني أتصل بنقطة نهاية المراجعات. لذلك نأمل أن هذه لم تكن مشكلة كبيرة.</p>

@@ -11,7 +11,7 @@ lang: ar
 
    <h2 id="resources">الموارد</h2>
 <ul>
-<li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>..... تحقق من ال <code>restaurant-entities</code> فرع.</li>
+<li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>..... راجع فرع <code>restaurant-entities</code>.</li>
 <li><a href="https://www.figma.com/design/cKot2kO0cg2PpR3QwgppXm/FullSnack-Spec?node-id=0-1&#x26;t=WZTyl5KhUdk21WtA-0" target="_blank" rel="noopener noreferrer">مواصفات Figma</a></li>
 </ul>
 <h2 id="exercise-instructions">تعليمات التمرين</h2>
