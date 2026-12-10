@@ -8,10 +8,10 @@ source: "https://stevekinney.com/courses/testing/overriding-object-properties"
 
 ## Use Cases for Overriding Object Properties (حالات استخدام تجاوز خصائص الكائنات)
 
-- **متغيّرات البيئة**: محاكاة بيئات مختلفة بتجاوز خصائص `process.env`.
-- **كائنات التهيئة**: تغيير قيم إعدادات التهيئة لاختبار كيفية تصرف شيفرتك في ظروف مختلفة.
-- **الكائنات العامة**: تجاوز كائنات عامة مثل `window` أو `navigator` أو `document` في التطبيقات القائمة على المتصفّح.
-- **الخصائص الديناميكية**: محاكاة قيم خصائص تتغيّر مع الوقت، مثل `Date.now` أو `Math.random`.
+- **environment variables (متغيّرات البيئة)**: محاكاة بيئات مختلفة بتجاوز خصائص `process.env`.
+- **configuration objects (كائنات التهيئة)**: تغيير قيم إعدادات التهيئة لاختبار كيفية تصرف شيفرتك في ظروف مختلفة.
+- **global objects (الكائنات العامة)**: تجاوز كائنات عامة مثل `window` أو `navigator` أو `document` في التطبيقات القائمة على المتصفّح.
+- **dynamic properties (الخصائص الديناميكية)**: محاكاة قيم خصائص تتغيّر مع الوقت، مثل `Date.now` أو `Math.random`.
 
 ## Overriding Object Properties with `vi.spyOn()` (تجاوز خصائص الكائنات باستخدام `vi.spyOn()`)
 

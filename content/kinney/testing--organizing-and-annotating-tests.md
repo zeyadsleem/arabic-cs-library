@@ -35,10 +35,10 @@ source: "https://stevekinney.com/courses/testing/organizing-and-annotating-tests
 
 ### Benefits of Using `describe` (فوائد استخدام `describe`)
 
-- **قراءة أفضل**: التجميع المنطقي يسهّل فهم ما يُختبر.
-- **تهيئة وتنظيف مشتركان**: استخدم خُطّافات مثل `beforeEach` و`afterEach` داخل كتلة `describe` للتهيئة المشتركة.
-- **تنفيذ انتقائي**: شغّل مجموعات اختبارات كاملة أو تجاوزها أثناء التطوير.
-- **تنظيم هرمي**: اعكس بنية تطبيقك في اختباراتك.
+- **better readability (قراءة أفضل)**: التجميع المنطقي يسهّل فهم ما يُختبر.
+- **shared setup and cleanup (تهيئة وتنظيف مشتركان)**: استخدم خُطّافات مثل `beforeEach` و`afterEach` داخل كتلة `describe` للتهيئة المشتركة.
+- **selective execution (تنفيذ انتقائي)**: شغّل مجموعات اختبارات كاملة أو تجاوزها أثناء التطوير.
+- **hierarchical organization (تنظيم هرمي)**: اعكس بنية تطبيقك في اختباراتك.
 
 ## Hooks (الخُطّافات)
 
