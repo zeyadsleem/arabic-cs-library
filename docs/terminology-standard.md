@@ -99,7 +99,9 @@ grep -n "rmSync(" scripts/build-<course>.mjs
 
 Known generated courses, as of this writing (each has `scripts/build-<course>.mjs` writing `content/<course>/` and wiping it):
 
-`backend-first-principles`, `better-auth`, `go-production`, `hono`, `kinney`, `mooc`, `tanstack`
+`backend-first-principles`, `better-auth`, `go-production`, `go-tasker`, `hono`, `kinney`, `mooc`, `tanstack`
+
+`go-tasker`'s builder rewrites every page it publishes without deleting the directory first, so a hand edit to `content/go-tasker/` survives until the next build overwrites that page and then silently disappears; edit `content-src/go-tasker-translations/` and rebuild, the same as the rest.
 
 For those, the Arabic page you convert is the one under `content-src/` (for kinney: `content-src/kinney-translations/<key>.md`), then run the course's generator and commit what it produces. SICP is authored: `content/sicp/*.md` is edited directly, and `node scripts/build-content.mjs` regenerates the section JSON from it.
 

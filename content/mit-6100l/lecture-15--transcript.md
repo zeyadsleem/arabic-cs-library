@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 15: الاستدعاء الذاتي"
 ---
 
-# Full transcript of lecture 15: Recursion (النص الكامل للمحاضرة 15: الاستدعاء الذاتي)
+# Full transcript of lecture 15: Recursion (النص الكامل للمحاضرة 15: العودية)
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1uFTx7VBCy0zz2tZxzgf-VjE9TAsYp_0k_transcript.pdf)، [صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-15-recursion/)، [صفحة الفيديو الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-15-version-2_mp4/).
 

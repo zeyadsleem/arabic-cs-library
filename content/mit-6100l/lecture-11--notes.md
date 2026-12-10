@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ (Cloning)"
 ---
 
-# Aliasing, cloning (الأسماء المستعارة والاستنساخ)
+# Aliasing, cloning (المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -22,12 +22,12 @@ title: "المحاضرة 11: الأسماء المستعارة (Aliasing) وال
 
 **منهج الترجمة:** لكل صفحة في ملف الشرائح عنوان مستقل ورقم مطابق. شرائح التتبّع (التي تتكرّر فيها الشيفرة نفسها مع رسم بياني متغيّر) نُقلت كلّها مع جدول القيم. شرائح «تمارين التتبّع في المنزل» (At Home Tracing Examples) في الأصل قائمة على لقطات شاشة من Python Tutor، وقد نُقل نصّها وحده؛ ولم يُخمَّن محتوى اللقطات. النصّ المستخرَج من ملف PDF يحتوي في الشرائح 33 و35 و37 و39 على عبارة `6.0001 LECTURE 5` متبقّية من عرض قديم أعاد MIT استعماله؛ وقد أُشير إليها في موضعها ولم يُنسب المحتوى إلى مقرر آخر.
 
-## Slide 1: **aliasing, cloning (الأسماء المستعارة والاستنساخ)**
+## Slide 1: **aliasing, cloning** (الشريحة 1: الأسماء المستعارة والاستنساخ)
 نزّل الشرائح وملفات `.py` لمتابعة الشرح.
 
 6.100L، المحاضرة 11 — آنا بيل (Ana Bell).
 
-## Slide 2: **making a copy of the list (إنشاء نسخة من القائمة)**
+## Slide 2: **making a copy of the list** (الشريحة 2: إنشاء نسخة من القائمة)
 - يمكنك إنشاء نسخة من كائن قائمة بمضاعفة كل عناصره (على المستوى الأعلى — Top Level) في كائن قائمة جديد.
 - `Lcopy = L[:]`
 - هذا يكافئ المرور على `L` وإلحاق كل عنصر في `Lcopy`.
@@ -43,7 +43,7 @@ Lnew = Loriginal[:]
 | `Loriginal` | `[4,5,6]` |
 | `Lnew` | `[4,5,6]` |
 
-## Slide 3: **you try it (جرّب بنفسك!)**
+## Slide 3: **you try it** (الشريحة 3: جرّب بنفسك!)
 اكتب دالة تحقّق هذه المواصفات.
 
 تلميح: اصنع نسخةً لحفظ العناصر، ثم استعمل `L.clear()` لإفراغ القائمة وإعادة ملئها بالعناصر التي تقرّر الاحتفاظ بها.
@@ -63,7 +63,7 @@ print(L)
 # prints [1]
 ```
 
-## Slide 4: **operations on lists: remove (العمليات على القوائم: remove)**
+## Slide 4: **operations on lists: remove** (الشريحة 4: العمليات على القوائم — الإزالة)
 - احذف عنصرًا عند فهرس محدّد بـ `del(L[index])`.
 - أزل عنصرًا من نهاية القائمة بـ `L.pop()`، وتُرجِع العنصر المُزال (ويمكن استدعاؤها بفهرس محدّد: `L.pop(3)`).
 - أزل عنصرًا محدّدًا بـ `L.remove(element)`:
@@ -81,7 +81,7 @@ del(L[1])     # mutates L = [1,3,7,0]
 a = L.pop()   # returns 0 and mutates L = [1,3,7]
 ```
 
-## Slide 5: **exercise with remove instead of copy and clear (تمرين باستخدام remove بدلًا من copy وclear)**
+## Slide 5: **exercise with remove instead of copy and clear** (الشريحة 5: تمرين باستخدام `remove` بدل النسخ والإفراغ)
 - أعد كتابة الشيفرة لتزيل `e` طالما كان لا يزال في القائمة.
 - تعمل جيدًا!
 
@@ -96,7 +96,7 @@ while e in L:
     L.remove(e)
 ```
 
-## Slide 6: **exercise with remove: what if the code looked like this (ماذا لو كانت الشيفرة كذا)**
+## Slide 6: **exercise with remove: what if the code looked like this** (الشريحة 6: تمرين باستخدام `remove` — ماذا لو كانت الشيفرة كالتالي؟)
 
 ```python
 def remove_all(L, e):
@@ -115,7 +115,7 @@ print(L)
 # should print [1]
 ```
 
-## Slide 7: **exercise with remove: adding the name `elem` (إضافة اسم `elem`)**
+## Slide 7: **exercise with remove: adding the name `elem`** (الشريحة 7: تمرين باستخدام `remove` — إضافة اسم `elem`)
 
 الشريحة نفسها، والمخطط يُظهر اسم `elem` مربوطًا بالقيمة `2` (وهي أول قيمة في `L`):
 
@@ -124,7 +124,7 @@ print(L)
 | `L` | `[1,2,2,2]` |
 | `elem` | `2` |
 
-## Slide 8: **exercise with remove: the next step (الخطوة التالية)**
+## Slide 8: **exercise with remove: the next step** (الشريحة 8: تمرين باستخدام `remove` — الخطوة التالية)
 
 الشريحة نفسها، والقيم بعد أول تكرار:
 
@@ -135,14 +135,14 @@ print(L)
 
 **ملاحظة المترجم:** الشرائح 7 إلى 10 تعرض القيم على جانبي السطر في المستخرَج؛ نُقلت الجداول أعلاه موحّدة، والقيم نفسها هي ما تظهر في الأصل.
 
-## Slide 9: **exercise with remove: the next step, continued (الخطوة التالية، تابع)**
+## Slide 9: **exercise with remove: the next step, continued** (الشريحة 9: تمرين باستخدام `remove` — الخطوة التالية)
 
 | الاسم | القيمة |
 | --- | --- |
 | `L` | `[1,2]` |
 | `elem` | `2` |
 
-## Slide 10: **exercise with remove: the next step, continued (الخطوة التالية، تابع)**
+## Slide 10: **exercise with remove: the next step, continued** (الشريحة 10: تمرين باستخدام `remove` — الخطوة التالية)
 
 | الاسم | القيمة |
 | --- | --- |
@@ -150,7 +150,7 @@ print(L)
 
 **ملاحظة المترجم:** في المستخرَج لقيم `L` المتكرّرة (`[1,2,2,2]` ثم `[1,2,2]` ثم `[1,2]`) تظهر موزّعة على الشرائح 7 إلى 11 بحسب موضع كل رسم بياني.
 
-## Slide 11: **exercise with remove: the result (النتيجة)**
+## Slide 11: **exercise with remove: the result** (الشريحة 11: تمرين باستخدام `remove` — النتيجة)
 
 - ليس صحيحًا! لقد أزلنا عناصر أثناء ما كنّا نمرّ على القائمة!
 
@@ -160,13 +160,13 @@ print(L)
 
 المتوقّع `[1]`، والمطبوع `[1,2]`.
 
-## Slide 12: **tricky examples overview (لمحة عامة عن الأمثلة الصعبة)**
+## Slide 12: **tricky examples overview** (الشريحة 12: لمحة عامة عن الأمثلة الصعبة)
 - **المثال الصعب 1:** حلقة تمرّ على فهارس `L` وتُغيّر `L` في كل مرة (تضيف عناصر أكثر).
 - **المثال الصعب 2:** حلقة تمرّ على عناصر `L` مباشرة وتُغيّر `L` في كل مرة (تضيف عناصر أكثر).
 - **المثال الصعب 3:** حلقة تمرّ على عناصر `L` مباشرة لكنها تُعيد إسناد `L` إلى كائن جديد في كل مرة.
 - **المثال الصعب 4:** حلقة تمرّ على عناصر `L` مباشرة وتُغيّر `L` بإزالة عناصر.
 
-## Slide 13: **tricky example 4 (المثال الصعب 4)**
+## Slide 13: **tricky example 4** (الشريحة 13: المثال الصعب 4)
 
 - رابط Python Tutor لمشاهدة التنفيذ خطوة بخطوة: https://www.pythontutor.com/
 - نريد تغيير `L1` لإزالة أي عناصر موجودة أيضًا في `L2`.
@@ -188,7 +188,7 @@ remove_dups(L1, L2)
   - التغيير يُغيّر القائمة لكن بايثون لا تُحدّث العدّاد.
   - الحلقة لا ترى العنصر `20` أبدًا.
 
-## Slide 14: **mutation and iteration without clone (التغيير والتكرار بلا استنساخ)**
+## Slide 14: **mutation and iteration without clone** (الشريحة 14: التغيير والتكرار بدون نسخة)
 ```python
 def remove_dups(L1, L2):
     for e in L1:
@@ -208,7 +208,7 @@ remove_dups(L1, L2)
 | `L2` | `[10,20,50,60]` |
 | `e` | — |
 
-## Slide 15: **mutation and iteration without clone: after the iteration (بعد التكرار)**
+## Slide 15: **mutation and iteration without clone: after the iteration** (الشريحة 15: التغيير والتكرار بدون نسخة — بعد التنفيذ)
 
 نفس الشيفرة، والقيم بعد التنفيذ:
 
@@ -218,7 +218,7 @@ remove_dups(L1, L2)
 | `L2` | `[10,20,50,60]` |
 | `e` | `40` |
 
-## Slide 16: **mutation and iteration without clone: the values now (القيم الآن)**
+## Slide 16: **mutation and iteration without clone: the values now** (الشريحة 16: التغيير والتكرار بدون نسخة — القيم نفسها)
 
 نفس الشيفرة، ونفس القيم:
 
@@ -228,7 +228,7 @@ remove_dups(L1, L2)
 | `L2` | `[10,20,50,60]` |
 | `e` | `40` |
 
-## Slide 17: **mutation and iteration without clone: the values now, continued (القيم الآن، تابع)**
+## Slide 17: **mutation and iteration without clone: the values now, continued** (الشريحة 17: التغيير والتكرار بدون نسخة — القيم نفسها)
 
 نفس الشيفرة، ونفس القيم:
 
@@ -238,7 +238,7 @@ remove_dups(L1, L2)
 | `L2` | `[10,20,50,60]` |
 | `e` | `40` |
 
-## Slide 18: **mutation and iteration with clone (التغيير والتكرار مع الاستنساخ)**
+## Slide 18: **mutation and iteration with clone** (الشريحة 18: التغيير والتكرار مع نسخة)
 - اصنع **clone (نسخة)** بـ `[:]`.
 
 | النسخة الصحيحة | النسخة الخاطئة |
@@ -254,7 +254,7 @@ remove_dups(L1, L2)
   - غيّر القائمة الأصلية، لا النسخة.
   - الفهرسة صارت متّسقة.
 
-## Slide 19: **mutation and iteration with clone: before execution (قبل التنفيذ)**
+## Slide 19: **mutation and iteration with clone: before execution** (الشريحة 19: التغيير والتكرار مع نسخة — قبل التنفيذ)
 
 ```python
 def remove_dups(L1, L2):
@@ -275,7 +275,7 @@ remove_dups(L1, L2)
 | `L2` | `[10,20,50,60]` |
 | `e` | — |
 
-## Slide 20: **mutation and iteration with clone: the first step (الخطوة الأولى)**
+## Slide 20: **mutation and iteration with clone: the first step** (الشريحة 20: التغيير والتكرار مع نسخة — الخطوة الأولى)
 
 | الاسم | القيمة |
 | --- | --- |
@@ -284,7 +284,7 @@ remove_dups(L1, L2)
 | `L2` | `[10,20,50,60]` |
 | `e` | `10` |
 
-## Slide 21: **mutation and iteration with clone: the same step (الخطوة نفسها)**
+## Slide 21: **mutation and iteration with clone: the same step** (الشريحة 21: التغيير والتكرار مع نسخة — الخطوة نفسها)
 
 | الاسم | القيمة |
 | --- | --- |
@@ -293,7 +293,7 @@ remove_dups(L1, L2)
 | `L2` | `[10,20,50,60]` |
 | `e` | `20` |
 
-## Slide 22: **mutation and iteration with clone: the second step (الخطوة الثانية)**
+## Slide 22: **mutation and iteration with clone: the second step** (الشريحة 22: التغيير والتكرار مع نسخة — الخطوة الثانية)
 
 | الاسم | القيمة |
 | --- | --- |
@@ -302,7 +302,7 @@ remove_dups(L1, L2)
 | `L2` | `[10,20,50,60]` |
 | `e` | `30` |
 
-## Slide 23: **mutation and iteration with clone: the same step, continued (الخطوة نفسها، تابع)**
+## Slide 23: **mutation and iteration with clone: the same step, continued** (الشريحة 23: التغيير والتكرار مع نسخة — الخطوة نفسها)
 
 | الاسم | القيمة |
 | --- | --- |
@@ -311,7 +311,7 @@ remove_dups(L1, L2)
 | `L2` | `[10,20,50,60]` |
 | `e` | `40` |
 
-## Slide 24: **mutation and iteration with clone: after finishing (بعد الانتهاء)**
+## Slide 24: **mutation and iteration with clone: after finishing** (الشريحة 24: التغيير والتكرار مع نسخة — بعد الانتهاء)
 
 | الاسم | القيمة |
 | --- | --- |
@@ -319,7 +319,7 @@ remove_dups(L1, L2)
 | `L1` | `[30,40]` |
 | `L2` | `[10,20,50,60]` |
 
-## Slide 25: **aliasing (الأسماء المستعارة)**
+## Slide 25: **aliasing** (الشريحة 25: الأسماء المستعارة)
 - قد تكون المدينة معروفة بـ**many names (أسماء كثيرة)**.
 - صفات مدينة: **small (صغيرة)**، **tech-savvy (متقنة التقنية)**.
 - كل الألقاب تشير إلى المدينة نفسها.
@@ -333,7 +333,7 @@ remove_dups(L1, L2)
 
 - أضف صفة جديدة إلى لقب واحد… ثمفكل الأسماء المستعارة تشير جميعًا إلى الصفة الجديدة.
 
-## Slide 26: **mutation and iteration with an alias (التغيير والتكرار مع الاسم المستعار)**
+## Slide 26: **mutation and iteration with an alias** (الشريحة 26: التغيير والتكرار مع اسم مستعار)
 `L1_copy = L1`
 
 - علامة الإسناد `=` على كائن قابل للتغيير تنشئ **alias (اسمًا مستعارًا)**، لا **clone (نسخة)**.
@@ -350,7 +350,7 @@ remove_dups(L1, L2)
   - ينشئ اسمًا مستعارًا للقائمة (الكائن نفسه مُشارًا إليه باسم آخر).
   - هذا مثل المرور على `L` نفسها، فهو لا يعمل!
 
-## Slide 27: **mutation and iteration with an alias: the values (القيم)**
+## Slide 27: **mutation and iteration with an alias: the values** (الشريحة 27: التغيير والتكرار مع اسم مستعار — القيم)
 
 ```python
 def remove_dups(L1, L2):
@@ -373,10 +373,10 @@ remove_dups(L1, L2)
 
 **ملاحظة المترجم:** `L1_copy` و`L1` اسمان لكائن واحد، ولذلك لا تظهر لقيمة `L1_copy` قوسان مربّعان منفصلة في الأصل.
 
-## Slide 28: **big idea (الفكرة الكبرى)**
+## Slide 28: **big idea** (الشريحة 28: الفكرة الكبرى)
 > عندما تمرّر قائمة كـ**parameter (معامل)** إلى دالة، فأنت تصنع اسمًا مستعارًا. **actual parameter (المعامل الفعلي)**، من استدعاء الدالة هو اسم مستعار لـ**formal parameter (المعامل الصوري)**، من تعريف الدالة.
 
-## Slide 29: **aliases: in a function call (في نداء الدالة)**
+## Slide 29: **aliases: in a function call** (الشريحة 29: الأسماء المستعارة — في نداء الدالة)
 
 ```python
 def remove_dups(L1, L2):
@@ -398,10 +398,10 @@ print(La)
 | — | `L1_copy` | `[10,20,30,40]` |
 | — | `e` | `40` |
 
-## Slide 30: **aliases, shallow copies and deep copies (الأسماء المستعارة والنسخ السطحي والعميق)**
+## Slide 30: **aliases, shallow copies and deep copies** (الشريحة 30: الأسماء المستعارة والنسخ السطحية والنسخ العميقة مع عناصر قابلة للتغيير)
 شريحة عنوان تعلن موضوعًا جديدًا.
 
-## Slide 31: **control copying (التحكّم في النسخ)**
+## Slide 31: **control copying** (الشريحة 31: التحكّم في النسخ)
 - **assignment (الإسناد)** ينشئ فقط **new pointer (مؤشّرًا جديدًا)** إلى الكائن نفسه.
 
 ```python
@@ -416,7 +416,7 @@ print("Old list:", old_list)  # Old list: [[1,2],[3,4],[5,6]]
 - فالتغيير في كائن واحد يغيّر الآخر.
 - الرسم البياني: كلا الاسمين `old_list` و`new_list` يشيران إلى الكائن نفسه، وفيه `[1,2]` و`[3,4]` و`[5,6]` بعد التغيير.
 
-## Slide 32: **shallow copying (النسخ السطحي)**
+## Slide 32: **shallow copying** (الشريحة 32: التحكّم في النسخ — النسخ السطحي)
 - لنفترض أننا نريد إنشاء نسخة من قائمة، لا مجرّد مؤشّر مشترك.
 - **shallow copying (النسخ السطحي)** يفعل هذا على المستوى الأعلى من القائمة.
 - وهو مكافئ للصيغة `[:]`.
@@ -434,7 +434,7 @@ print("Old list:", old_list)
 
 **ملاحظة المترجم:** الشريحة تحمل في أصلها عبارة `6.0001 LECTURE 5` متبقّية من عرض قديم في الملف؛ وهي ليست إشارة إلى مقرر آخر، بل أثر باقٍ في ملف MIT نفسه، وقد أُشير إليها هنا للشفافية.
 
-## Slide 33: **control copying: shallow copy code (شيفرة النسخ السطحي)**
+## Slide 33: **control copying: shallow copy code** (الشريحة 33: التحكّم في النسخ — شيفرة النسخ السطحي)
 
 ```python
 old_list = [[1,2],[3,4],[5,6]]
@@ -447,7 +447,7 @@ print("Old list:", old_list)  # Old list: [[1,2],[3,4],[5,6]]
 
 **ملاحظة المترجم:** في هذه الشريحة أيضًا تتبقّى في الملف الأصلي عبارة `6.0001 LECTURE 5` من عرض قديم.
 
-## Slide 34: **control copying: changing the top-level structure (تغيير البنية الأعلى)**
+## Slide 34: **control copying: changing the top-level structure** (الشريحة 34: التحكّم في النسخ — تغيير البنية الأعلى)
 
 - الآن نغيّر البنية في المستوى الأعلى.
 
@@ -462,7 +462,7 @@ print("New list:", new_list)
 print("Old list:", old_list)
 ```
 
-## Slide 35: **control copying: the result (النتيجة)**
+## Slide 35: **control copying: the result** (الشريحة 35: التحكّم في النسخ — النتيجة)
 
 ```python
 old_list = [[1,2],[3,4],[5,6]]
@@ -477,7 +477,7 @@ print("Old list:", old_list)  # Old list: [[1,2],[3,4],[5,6],[7,8]]
 
 **ملاحظة المترجم:** في هذه الشريحة أيضًا تتبقّى في الملف الأصلي عبارة `6.0001 LECTURE 5` من عرض قديم.
 
-## Slide 36: **control copying: changing an element in a substructure (تغيير عنصر في بنية فرعية)**
+## Slide 36: **control copying: changing an element in a substructure** (الشريحة 36: التحكّم في النسخ — تغيير عنصر في بنية فرعية)
 
 - لكن إذا غيّرنا عنصرًا في إحدى البنى الفرعية، فهما **shared (مشتركة)**!
 - إذا لم تكن عناصرك قابلة للتغيير فليست هذه مشكلة.
@@ -494,7 +494,7 @@ print("New list:", new_list)
 print("Old list:", old_list)
 ```
 
-## Slide 37: **control copying: the result (النتيجة)**
+## Slide 37: **control copying: the result** (الشريحة 37: التحكّم في النسخ — النتيجة)
 
 ```python
 old_list = [[1,2],[3,4],[5,6]]
@@ -510,7 +510,7 @@ print("Old list:", old_list)  # Old list: [[1,2],[3,9],[5,6],[7,8]]
 
 **ملاحظة المترجم:** في هذه الشريحة أيضًا تتبقّى في الملف الأصلي عبارة `6.0001 LECTURE 5` من عرض قديم.
 
-## Slide 38: **deep copy (النسخة العميقة)**
+## Slide 38: **deep copy** (الشريحة 38: التحكّم في النسخ — النسخة العميقة)
 - إذا أردنا أن تكون كل البنى نسخًا جديدة، نحتاج إلى **deep copy (نسخة عميقة)**.
 - استعمل النسخة العميقة عندما قد تحتوي قائمتك على عناصر قابلة للتغيير، لضمان نسخ كل بنية في كل مستوى.
 
@@ -527,7 +527,7 @@ print("New list:", new_list)
 print("Old list:", old_list)
 ```
 
-## Slide 39: **control copying: the deep copy result (نتيجة النسخة العميقة)**
+## Slide 39: **control copying: the deep copy result** (الشريحة 39: التحكّم في النسخ — نتيجة النسخة العميقة)
 
 ```python
 old_list = [[1,2],[3,4],[5,6]]
@@ -544,7 +544,7 @@ print("Old list:", old_list)  # Old list: [[1,2],[3,9],[5,6],[7,8]]
 
 **ملاحظة المترجم:** في هذه الشريحة أيضًا تتبقّى في الملف الأصلي عبارة `6.0001 LECTURE 5` من عرض قديم.
 
-## Slide 40: **lists in memory (القوائم في الذاكرة)**
+## Slide 40: **lists in memory** (الشريحة 40: القوائم في الذاكرة)
 - افصل بين فكرة الـ **object (الكائن)** والاسم الذي نمنحه لهذا الكائن.
   - القائمة كائن في الذاكرة.
   - اسم المتغيّر يشير إلى الكائن.
@@ -556,7 +556,7 @@ print("Old list:", old_list)  # Old list: [[1,2],[3,9],[5,6],[7,8]]
 - العبارة المفتاحية التي ينبغي أن تحفظها عند العمل مع القوائم هي **side effects (الآثار الجانبية)**، وبخاصة عند التعامل مع الأسماء المستعارة — اسمان يشيران إلى البنية نفسها في الذاكرة.
 - Python Tutor هو أعزّ صديق يساعدك على ترتيب هذا الأمر: http://www.pythontutor.com/
 
-## Slide 41: **why lists and tuples? (لماذا القوائم والصفوف؟)**
+## Slide 41: **why lists and tuples?** (الشريحة 41: لماذا القوائم والصفوف؟)
 - إذا كان الـ **mutation (التغيير)** يسبب كل هذه المشاكل، فلماذا نريد القوائم أصلًا؟ أليست الصفوف تكفي؟
   - **efficiency (الكفاءة):** إذا كنّا نجرّسل تسلسلات كبيرة جدًا، فلا نريد نسخَها كاملة في كل مرة نغيّر فيها عنصرًا.
 - إذا كانت القوائم تفعل كل ما تفعله الصفوف تقريبًا، فلماذا نريد القوائم أصلًا؟
@@ -564,24 +564,24 @@ print("Old list:", old_list)  # Old list: [[1,2],[3,9],[5,6],[7,8]]
   - لا نريد أن تغيّر شيفرة أخرى بالخطأ بيانات مهمة؛ الصفوف تحمي من ذلك.
   - وقد تكون أسرع قليلًا.
 
-## Slide 42: **at home tracing examples (تمارين تتبّع في المنزل)**
+## Slide 42: **at home tracing examples** (الشريحة 42: تمارين تتبّع في المنزل)
 أمثلة تتبّع في المنزل تعرض الـ **aliasing** والـ **cloning**.
 
 **ملاحظة المترجم:** نصّ هذه الشريحة فقير، وقد اعتمد في الأصل على لقطات شاشة من Python Tutor والرسوم البيانية المميّزة. لم تُضمَّن اللقطات هنا لأن ترخيصها غير واضح داخل مادة OCW، ولم يُخمَّن محتواها.
 
-## Slide 43: **aliases (الأسماء المستعارة)**
+## Slide 43: **aliases** (الشريحة 43: الأسماء المستعارة)
 - `hot` اسم مستعار لـ`warm` — تغيير أحدهما يغيّر الآخر!
 - الدالة `append()` لها أثر جانبي.
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 44: **aliases, continued (الأسماء المستعارة، تابع)**
+## Slide 44: **aliases, continued** (الشريحة 44: الأسماء المستعارة)
 - `hot` اسم مستعار لـ`warm` — تغيير أحدهما يغيّر الآخر!
 - الدالة `append()` لها أثر جانبي.
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 45: **cloning a list (استنساخ قائمة)**
+## Slide 45: **cloning a list** (الشريحة 45: استنساخ قائمة)
 - أنشئ قائمة جديدة وانسخ كل عنصر فيها باستخدام **clone**.
 
 ```python
@@ -590,7 +590,7 @@ chill = cool[:]
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 46: **cloning a list, continued (استنساخ قائمة، تابع)**
+## Slide 46: **cloning a list, continued** (الشريحة 46: استنساخ قائمة)
 - أنشئ قائمة جديدة وانسخ كل عنصر فيها باستخدام **clone**.
 
 ```python
@@ -599,7 +599,7 @@ chill = cool[:]
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 47: **cloning a list, continued (استنساخ قائمة، تابع)**
+## Slide 47: **cloning a list, continued** (الشريحة 47: استنساخ قائمة)
 - أنشئ قائمة جديدة وانسخ كل عنصر فيها باستخدام **clone**.
 
 ```python
@@ -608,43 +608,43 @@ chill = cool[:]
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 48: **lists of lists of lists of… (قوائم من قوائم…)**
+## Slide 48: **lists of lists of lists of…** (الشريحة 48: قوائم من قوائم من قوائم…)
 - يمكن أن تكون القوائم **nested lists**.
 - **side effects** ما زالت ممكنة بعد التغيير.
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 49: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+## Slide 49: **lists of lists of lists of…, continued** (الشريحة 49: قوائم من قوائم من قوائم…)
 - يمكن أن تكون القوائم **nested lists**.
 - **side effects** ما زالت ممكنة بعد التغيير.
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 50: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+## Slide 50: **lists of lists of lists of…, continued** (الشريحة 50: قوائم من قوائم من قوائم…)
 - يمكن أن تكون القوائم **nested lists**.
 - **side effects** ما زالت ممكنة بعد التغيير.
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 51: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+## Slide 51: **lists of lists of lists of…, continued** (الشريحة 51: قوائم من قوائم من قوائم…)
 - يمكن أن تكون القوائم **nested lists**.
 - **side effects** ما زالت ممكنة بعد التغيير.
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 52: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+## Slide 52: **lists of lists of lists of…, continued** (الشريحة 52: قوائم من قوائم من قوائم…)
 - يمكن أن تكون القوائم **nested lists**.
 - **side effects** ما زالت ممكنة بعد التغيير.
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 53: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+## Slide 53: **lists of lists of lists of…, continued** (الشريحة 53: قوائم من قوائم من قوائم…)
 - يمكن أن تكون القوائم **nested lists**.
 - **side effects** ما زالت ممكنة بعد التغيير.
 
 **ملاحظة المترجم:** بقية الشريحة لقطات شاشة من Python Tutor لا يمكن نقلها بترخيص واضح، ولذلك لم تُنقل.
 
-## Slide 54: **MIT OpenCourseWare (بيانات النشر)**
+## Slide 54: **MIT OpenCourseWare** (الشريحة 54: MITOpenCourseWare)
 
 https://ocw.mit.edu
 

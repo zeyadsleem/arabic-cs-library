@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 24: خوارزميات الترتيب (Sorting Algorithms)"
 ---
 
-# Sorting Algorithms (خوارزميات الترتيب)
+# Sorting Algorithms (المحاضرة 24: خوارزميات الترتيب)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -24,10 +24,10 @@ title: "المحاضرة 24: خوارزميات الترتيب (Sorting Algorith
 
 > **ملاحظة المترجم:** تحمل تذييل شرائح هذه المحاضرة سطرًا متبقّيًا من عرض أقدم (``6.0001 LECTURE 9``) استُخدمت الشرائح فيه كقالب. هذا أثرٌ موجود في ملف MIT الأصلي، وليس إشارة إلى مقرر آخر.
 
-## Slide 1: **Sorting Algorithms (خوارزميات الترتيب)**
+## Slide 1: **Sorting Algorithms** (الشريحة 1: خوارزميات الترتيب)
 هذه المحاضرة عن خوارزميات الترتيب. يُرفق ملف الشرائح وملفات `.py` للمتابعة الجانبيًا.
 
-## Slide 2: **searching a sorted list (البحث في قائمة مرتّبة)**
+## Slide 2: **searching a sorted list** (الشريحة 2: البحث في قائمة مرتّبة — حيث `n` هو `len(L)`)
 
 - باستخدام البحث الخطّي، البحث عن عنصر هو $\Theta(n)$.
 - باستخدام البحث الثنائي، يمكننا البحث عن عنصر في $\Theta(\log n)$ — بافتراض أن القائمة مرتّبة!
@@ -39,18 +39,18 @@ $$\Rightarrow SORT < \Theta(n) - \Theta(\log n)$$
 
 «متى يكون الترتيب أصغر من $\Theta(n)$؟!؟ هذا لا يحدث أبدًا!»
 
-## Slide 3: **amortized cost (التكلفة المُطفَّرة)** — حيث `n` هو `len(L)`
+## Slide 3: **amortized cost**— `n` `len` (الشريحة 3: التكلفة المُطفَّرة (Amortized Cost) — حيث `n` هو `len(L)`)
 
 - لماذا نرتّب أولًا إذن؟
 - رتّب القائمة مرّة واحدة ثم أجرِ عمليات بحث كثيرة.
 - **amortize (نُطفئ)** كلفة الترتيب على عمليات البحث الكثيرة.
 - $SORT + K * \Theta(\log n) < K * \Theta(n)$، أي إن كان `K` كبيرًا فإن زمن الترتيب يصبح غير ذي أثر.
 
-## Slide 4: **sorting algorithms (خوارزميات الترتيب)**
+## Slide 4: **sorting algorithms** (الشريحة 4: خوارزميات الترتيب)
 
 شريحة فاصلة.
 
-## Slide 5: **bogo / random / monkey sort (الترتيب العشوائي)**
+## Slide 5: **bogo / random / monkey sort** (الشريحة 5: الترتيب العشوائي)
 - تُعرف أيضًا بـ: bogosort، stupidsort، slowsort، randomsort، shotgunsort.
 - **deck of cards (مجموعة ورق)**:
   - ارمِها في الهواء.
@@ -63,7 +63,7 @@ $$\Rightarrow SORT < \Theta(n) - \Theta(\log n)$$
 >
 > **ملاحظة المترجم:** صور Wikimedia هذه مرخّصة بـ CC BY-SA وهي **مستثناة صراحةً** من رخصة MIT OpenCourseWare، لذلك لم تُعَد نشرها هنا. الوصف النصّي أعلاه كافٍ لفهم الخوارزمية.
 
-## Slide 6: **complexity of bogo sort (تعقيد الترتيب العشوائي)**
+## Slide 6: **complexity of bogo sort** (الشريحة 6: تعقيد الترتيب العشوائي)
 ```python
 def bogo_sort(L):
     while not is_sorted(L):
@@ -73,7 +73,7 @@ def bogo_sort(L):
 - أفضل حالة: $\Theta(n)$ حيث $n$ هو `len(L)`، للتحقّق من كون القائمة مرتّبة.
 - أسوأ حالة: $\Theta(?)$ — **unbounded (غير محدودة)** إن كانت الحظّ سيّئًا جدًّا.
 
-## Slide 7: **bubble sort (الترتيب الفقاعي)**
+## Slide 7: **bubble sort** (الشريحة 7: الترتيب الفقاعي)
 - قارن أزواجًا متتالية من العناصر.
 - بدّل العنصرين في كل زوج بحيث يكون الأصغر أولًا.
 - عند بلوغ نهاية القائمة، ابدأ من جديد.
@@ -86,7 +86,7 @@ def bogo_sort(L):
 
 > «يبدو للترتيب الفقاعي **bubble sort (الترتيب الفقاعي)** أنه لا شيء يروّج له، إلا اسمًا سهل التلقّي وحقيقة أنه يقود إلى بعض المسائل النظرية المثيرة».
 
-## Slide 8: **complexity of bubble sort (تعقيد الترتيب الفقاعي)**
+## Slide 8: **complexity of bubble sort** (الشريحة 8: تعقيد الترتيب الفقاعي)
 
 ```python
 def bubble_sort(L):
@@ -103,7 +103,7 @@ def bubble_sort(L):
 - الحلقة `while` **passes (تمريرات)** حتى تصير المبادلات معدومة.
 - $\Theta(n^2)$ حيث $n$ هو `len(L)`، يلزم `len(L)-1` مقارنة و `len(L)-1` تمريرة.
 
-## Slide 9: **selection sort (الترتيب بالاختيار)**
+## Slide 9: **selection sort** (الشريحة 9: الترتيب بالاختيار)
 **الخطوة الأولى:**
 - **minimum element (العنصر الأصغر)**.
 - بدّله مع العنصر الموجود عند الفهرس 0.
@@ -118,7 +118,7 @@ def bubble_sort(L):
 > **إشعار حقوق في الشريحة الأصلية (نُقل نصًّا):**
 > © Nmnogueira at English Wikipedia. License: CC-BY-SA. All rights reserved. This content is excluded from our Creative Commons license. For more information, see https://ocw.mit.edu/help/faq-fair-use/
 
-## Slide 10: **complexity of selection sort (تعقيد الترتيب بالاختيار)**
+## Slide 10: **complexity of selection sort** (الشريحة 10: تعقيد الترتيب بالاختيار)
 
 ```python
 def selection_sort(L):
@@ -135,11 +135,11 @@ def selection_sort(L):
 
 $$1 + 2 + 3 + \dots + n = (n)(n+1)/2 = n^2/2 + n/2 = \Theta(n^2)$$
 
-## Slide 11: **a different version of selection sort: not swapping every time (نسخة مختلفة: لا تبدّل في كل مرّة)**
+## Slide 11: **a different version of selection sort: not swapping every time** (الشريحة 11: نسخة مختلفة من الترتيب بالاختيار: لا تبدّل في كل مرّة)
 
 شريحة فاصلة تعرض تغيّرًا بسيطًا في الخوارزمية.
 
-## Slide 12: **merge sort (الترتيب بالدمج)**
+## Slide 12: **merge sort** (الشريحة 12: الترتيب بالدمج)
 استخدِم منهج «اقسم وانتصر» (divide-and-conquer):
 
 - إذا كان طول القائمة 0 أو 1 فهي مرتّبة أصلًا.
@@ -149,7 +149,7 @@ $$1 + 2 + 3 + \dots + n = (n)(n+1)/2 = n^2/2 + n/2 = \Theta(n^2)$$
     - انظر إلى العنصر الأول من كلٍّ منهما، وانقل الأصغر إلى نهاية النتيجة.
     - عندما تفرغ إحدى القائمتين، انسخ بقيّة الأخرى.
 
-## Slide 13: **merge sort: divide and conquer (اقسم وانتصر)**
+## Slide 13: **merge sort: divide and conquer** (الشريحة 13: الترتيب بالدمج — «اقسم وانتصر»)
 
 رسم شجري يقسّم القائمة إلى أنصاف متساوية حتى القوائم الفرعية من عنصر واحد فقط:
 
@@ -163,7 +163,7 @@ $$1 + 2 + 3 + \dots + n = (n)(n+1)/2 = n^2/2 + n/2 = \Theta(n^2)$$
 
 > **ملاحظة المترجم:** رسم الشجرة في الأصل يحوي خطوطًا متّصلة وحوافّ لا تحفظها طبقة النصّ المستخرَجة؛ وقد صيغت الشجرة هنا على شكل جدول يبيّن التقسيم فقط.
 
-## Slide 14: **merge sort: divide and conquer, after the first sorts (بعد أول عمليات الفرز)**
+## Slide 14: **merge sort: divide and conquer, after the first sorts** (الشريحة 14: الترتيب بالدمج — «اقسم وانتصر» بعد أول عمليات الفرز)
 
 نفس الشجرة، وقد صارت أربع من القوائم الفرعية `sort` (مرتّبة):
 
@@ -176,7 +176,7 @@ $$1 + 2 + 3 + \dots + n = (n)(n+1)/2 = n^2/2 + n/2 = \Theta(n^2)$$
 
 - ادمج بحيث تصير القوائم الفرعية مرتّبة بعد الدمج.
 
-## Slide 15: **merge sort: divide and conquer, after the second merge (بعد الدمج الثاني)**
+## Slide 15: **merge sort: divide and conquer, after the second merge** (الشريحة 15: الترتيب بالدمج — «اقسم وانتصر» بعد الدمج الثاني)
 
 | المرحلة | القوائم |
 |---|---|
@@ -189,7 +189,7 @@ $$1 + 2 + 3 + \dots + n = (n)(n+1)/2 = n^2/2 + n/2 = \Theta(n^2)$$
 
 > **ملاحظة المترجم:** الرقم التسلسلي الظاهر في نسخة نصّ هذه الشريحة هو بقايا الرسم ولا يمثّل جزءًا من الخوارزمية.
 
-## Slide 16: **merge sort: divide and conquer, after the third merge (بعد الدمج الثالث)**
+## Slide 16: **merge sort: divide and conquer, after the third merge** (الشريحة 16: الترتيب بالدمج — «اقسم وانتصر» بعد الدمج الثالث)
 
 | المرحلة | القوائم |
 |---|---|
@@ -199,19 +199,19 @@ $$1 + 2 + 3 + \dots + n = (n)(n+1)/2 = n^2/2 + n/2 = \Theta(n^2)$$
 
 - ادمج القوائم الفرعية المرتّبة؛ set صارت القوائم الفرعية مرتّبة بعد الدمج.
 
-## Slide 17: **merge sort: divide and conquer, done (انتهى)**
+## Slide 17: **merge sort: divide and conquer, done** (الشريحة 17: الترتيب بالدمج — «اقسم وانتصر»: انتهى)
 
 | المستوى | الحالة |
 |---|---|
 | الجذر | `sorted` |
 
-## Slide 18: **a demonstration of merge sort (عرض توضيحي)**
+## Slide 18: **a demonstration of merge sort** (الشريحة 18: عرض توضيحي للترتيب بالدمج)
 
 1. قسّم المسألة إلى مشكلات فرعية بالاستدعاء الذاتي.
 2. رتّب كل مسألة فرعية باستخدام دمج خطّي.
 3. ادمج المشكلات الفرعية (المرتّبة) في قائمة المُخرج.
 
-## Slide 19: **a wider look at the merge step, an example (نظرة أوسع على خطوة الدمج)**
+## Slide 19: **a wider look at the merge step, an example** (الشريحة 19: نظرة أوسع على خطوة الدمج (مثال))
 
 | الباقي في القائمة ١ | الباقي في القائمة ٢ | المقارنة | النتيجة |
 |---|---|---|---|
@@ -226,7 +226,7 @@ $$1 + 2 + 3 + \dots + n = (n)(n+1)/2 = n^2/2 + n/2 = \Theta(n^2)$$
 | `[]` | `[]` | | `[1,2,3,4,5,12,17,18]` |
 | | | | `[1,2,3,4,5,12,17,18,19,20]` |
 
-## Slide 20: **the merge step of sublists (خطوة دمج القوائم الفرعية)**
+## Slide 20: **the merge step of sublists** (الشريحة 20: خطوة دمج القوائم الفرعية)
 
 ```python
 def merge(left, right):
@@ -248,7 +248,7 @@ def merge(left, right):
     return result
 ```
 
-## Slide 21: **complexity of the merge step (تعقيد خطوة الدمج)**
+## Slide 21: **complexity of the merge step** (الشريحة 21: تعقيد خطوة الدمج)
 
 - نمرّ على قائمتين في تمريرة واحدة فقط.
 - نقارن أصغر عنصر في كل قائمة فرعية فقط.
@@ -256,7 +256,7 @@ def merge(left, right):
 - أسوأ حالة: $\Theta(len(longer list))$ مقارنة.
 - خطّي في طول القوائم.
 
-## Slide 22: **the full merge sort algorithm, with recursion (كاملة بالاستدعاء الذاتي)**
+## Slide 22: **the full merge sort algorithm, with recursion** (الشريحة 22: خوارزمية الترتيب بالدمج كاملة — بالاستدعاء الذاتي)
 
 ```python
 def merge_sort(L):
@@ -272,7 +272,7 @@ def merge_sort(L):
 - يقسم القائمة تباعًا إلى أنصاف.
 - **depth-first (بعمق أولًا)** بحيث يخضع أصغر القطع في فرع واحد قبل الانتقال إلى قطع أكبر.
 
-## Slide 23: **the recursion tree of merge sort (شجرة الاستدعاء الذاتي)**
+## Slide 23: **the recursion tree of merge sort** (الشريحة 23: شجرة الاستدعاء الذاتي في الترتيب بالدمج)
 
 المدخل `84165920`، والناتج `01245689`. الشجرة المقروءة من الجذر إلى الأور:
 
@@ -294,7 +294,7 @@ def merge_sort(L):
         └── 0 (base case)
 ```
 
-## Slide 24: **complexity of merge sort (تعقيد الترتيب بالدمج)**
+## Slide 24: **complexity of merge sort** (الشريحة 24: تعقيد الترتيب بالدمج)
 
 **كل مستوى:**
 
@@ -316,7 +316,7 @@ def merge_sort(L):
 
 $$\Theta(n \log n) \text{ حيث } n = len(L)$$
 
-## Slide 25: **summary of sorting algorithms (خلاصة خوارزميات الترتيب)**
+## Slide 25: **summary of sorting algorithms** (الشريحة 25: خلاصة خوارزميات الترتيب — حيث `n` هو `len(L)`)
 
 | الخوارزمية | التعقيد | ملاحظة |
 |---|---|---|
@@ -327,7 +327,7 @@ $$\Theta(n \log n) \text{ حيث } n = len(L)$$
 
 $\Theta(n \log n)$ هو أسرع ما يمكن أن يكون عليه أي ترتيب.
 
-## Slide 26: **summary of complexity (خلاصة التعقيد)**
+## Slide 26: **summary of complexity** (الشريحة 26: خلاصة التعقيد)
 
 - **قارن كفاءة الخوارزميات:**
   - **asymptotic order of growth (الرتبة الحتمية)** بالحرف **Big Theta (ثيتا الكبير)**.
@@ -343,7 +343,7 @@ $\Theta(n \log n)$ هو أسرع ما يمكن أن يكون عليه أي تر�
     - يقيّم الخوارزمية بمعزل عن الآلة وعن التنفيذ.
     - يمنح رؤيةً مباشرة في تصميم الخوارزميات الفعّالة.
 
-## Slide 27: **MIT OpenCourseWare**
+## Slide 27: **MIT OpenCourseWare** (الشريحة 27: MIT OpenCourseWare)
 
 ```
 MITOpenCourseWare

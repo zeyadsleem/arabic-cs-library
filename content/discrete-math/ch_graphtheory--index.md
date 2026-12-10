@@ -4,11 +4,11 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_graphtheory.html
 ---
 
-# نظرية الرسوم البيانية
+# Graph Theory (نظرية الرسوم البيانية)
 
 نتعرّف في هذا الفصل على الرسوم البيانية وتطبيقاتها: الأشجار، والرسوم البيانية المستوية، والمسارات ودوائر أويلر، والتلوين، ثم العلاقات والتطابق.
 
-## محتوى الفصل
+## Chapter Contents (محتوى الفصل)
 
 - [المسائل والتعريفات](/book/discrete-math/ch_graphtheory/secgt-intro)
 - [الأشجار](/book/discrete-math/ch_graphtheory/sectrees)

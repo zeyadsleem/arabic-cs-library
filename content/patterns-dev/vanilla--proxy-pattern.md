@@ -1,5 +1,5 @@
 ---
-title: نمط الوسيط (proxy)
+title: "Proxy Pattern (نمط الوسيط)"
 lang: ar
 source: https://www.patterns.dev/vanilla/proxy-pattern/
 ---
@@ -14,7 +14,8 @@ const person = {
 name: "John Doe",
 age: 42,
 nationality: "American",
-};```
+};
+```
 
 بدلًا من التفاعل مع هذا الكائن مباشرةً، نريد التفاعل مع كائن وسيط. وفي JavaScript، يمكننا بسهولة إنشاء وسيط جديد عبر إنشاء نسخة جديدة من `Proxy`.
 
@@ -24,7 +25,8 @@ name: "John Doe",
 age: 42,
 nationality: "American",
 };
-const personProxy = new Proxy(person, {});```
+const personProxy = new Proxy(person, {});
+```
 
 المُعامل الثاني لـ `Proxy` هو كائن يمثّل *المُعالِج* (handler). وفي كائن المعالج، يمكننا تعريف سلوك محدد بناءً على نوع التفاعل. ورغم أن هناك [طرقًا كثيرة](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) يمكنك إضافيتها إلى معالج Proxy، فإن أكثر طريقتين شيوعًا هما `get` و`set`:
 
@@ -46,7 +48,8 @@ set: (obj, prop, value) => {
 console.log(`Changed ${prop} from ${obj[prop]} to ${value}`);
 obj[prop] = value;
 },
-});```
+});
+```
 
 ممتاز! لنرَ ما يحدث عندما نحاول تعديل خاصية أو استرجاعها.
 
@@ -103,7 +106,8 @@ console.log(`Changed ${prop} from ${obj[prop]} to ${value}.`);
 obj[prop] = value;
 }
 },
-});```
+});
+```
 
 لنرَ ما يحدث عندما نحاول تمرير قيم خاطئة!
 
@@ -163,7 +167,8 @@ set: (obj, prop, value) => {
 console.log(`Changed ${prop} from ${obj[prop]} to ${value}`);
 Reflect.set(obj, prop, value);
 },
-});```
+});
+```
 
 ممتاز! يمكننا الوصول إلى الخصائص على الكائن الهدف وتعديلها بسهولة باستخدام كائن `Reflect`.
 
@@ -193,13 +198,13 @@ personProxy.name = "Jane Doe";
 
 [افتح CodeSandbox](https://codesandbox.io/embed/gallant-violet-o1hjx)
 
-## المفاضلات
+## Tradeoffs (المفاضلات)
 
 الوسطاء طريقة قوية لإضافة التحكم في سلوك كائن ما. وللوسيط حالات استخدام متنوعة: فيمكنه المساعدة في التحقق من صحة البيانات، والتنسيق، والإشعارات، أو التصحيح الأخطاء.
 
 الإفراط في استخدام كائن `Proxy` أو تنفيذ عمليات ثقيلة مع كل استدعاء لأسلوب من أساليب `handler` يمكن أن يؤثر بسهولة وبشكل سلبي في أداء تطبيقك. ومن الأفضل ألا تستخدم الوسطاء مع الشيفرة الحرجة للأداء.
 
-## المراجع
+## References (المراجع)
 
 - [Proxy](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) - MDN
 - [JavaScript Proxy](https://davidwalsh.name/javascript-proxy) - David Walsh

@@ -552,7 +552,7 @@ type ColorValue = ValueOf<Colors>;
 
 ## Advanced combinations (توليفات متقدمة)
 
-### API response types (أنواع الاستجابة)
+### API Response Types (أنواع استجابات API)
 
 ```typescript
 // Combine multiple utilities
@@ -573,7 +573,7 @@ type UserData = ApiResponseData<User>;
 type UserMetadata = ApiMetadata<User>;
 ```
 
-### Form state management (حالة النماذج)
+### Form State Management (إدارة حالة النماذج)
 
 ```typescript
 // Form field state
@@ -604,7 +604,7 @@ interface LoginData {
 type LoginForm = ValidatedForm<LoginData>;
 ```
 
-### React HOC types (أنواع HOC)
+### React HOC Types (أنواع مكوّنات HOC في React)
 
 ```typescript
 // HOC that adds loading state

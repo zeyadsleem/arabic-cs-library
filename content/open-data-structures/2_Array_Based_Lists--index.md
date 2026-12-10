@@ -1,5 +1,5 @@
 ---
-title: "2. القوائم المعتمدة على المصفوفات"
+title: "2. Array-Based Lists (2. القوائم المعتمدة على المصفوفات)"
 lang: ar
 source: https://opendatastructures.org/ods-java/2_Array_Based_Lists.html
 ---
@@ -35,7 +35,7 @@ source: https://opendatastructures.org/ods-java/2_Array_Based_Lists.html
     }
 ```
 
-## 2.1.1 الأساسيات
+## 2.1.1 The Basics (الأساسيات)
 
 الوصول إلى عناصر ArrayStack وتعديلها باستخدام $ \mathtt{get(i)}$ و$ \mathtt{set(i,x)}$ أمرٌ بديهي. فبعد إجراء فحص الحدود (bounds-checking) اللازم، نكتفي بإرجاع $ \mathtt{a[i]}$ أو تعيينه على التوالي.
 
@@ -81,7 +81,7 @@ source: https://opendatastructures.org/ods-java/2_Array_Based_Lists.html
 
 إذا تجاهلنا تكلفة الدالة $ \mathtt{resize()}$ ، فإنَّ تكلفة عملية $ \mathtt{remove(i)}$ تتناسب مع عدد العناصر التي نزيحها، وهي $ O(\ensuremath{\mathtt{n}}-\ensuremath{\mathtt{i}})$ .
 
-## 2.1.2 النمو والانكماش
+## 2.1.2 Growing and Shrinking (النمو والانكماش)
 
 الدالة $ \mathtt{resize()}$ مباشرة إلى حدٍّ كبير؛ فهي تخصِّص مصفوفة جديدة $ \mathtt{b}$ حجمها $ 2\ensuremath{\mathtt{n}}$ وتنسخ عناصر $ \mathtt{n}$ الخاصة بـ $ \mathtt{a}$ إلى أول $ \mathtt{n}$ موضعًا في $ \mathtt{b}$ ، ثم تجعل $ \mathtt{a}$ مساويةً لـ $ \mathtt{b}$ . وعليه، بعد استدعاء $ \mathtt{resize()}$ ، يكون $ \ensuremath{\mathtt{a.length}} = 2\ensuremath{\mathtt{n}}$ .
 
@@ -131,7 +131,7 @@ $$
 
 يُعدّ ArrayStack طريقةً كفؤة لتنفيذ مكدّس (Stack). وعلى وجه التحديد، يمكننا تنفيذ $ \mathtt{push(x)}$ بوصفه $ \mathtt{add(n,x)}$ و$ \mathtt{pop()}$ بوصفه $ \mathtt{remove(n-1)}$ ، وفي هذه الحالة تعمل هاتان العمليتان بزمن مُستهلك قدره $ O(1)$.
 
-#### الحواشي
+#### Footnotes (الحواشي)
 
 ....2.1 إنَّ $ {}-1$ الواردة في هذه الصيغة تأخذ في الحسبان الحالة الخاصة التي تحدث عندما يكون $ \ensuremath{\mathtt{n}}=0$ و $ \ensuremath{\mathtt{a.length}} = 1$ . [opendatastructures.org](http://opendatastructures.org/)
 
@@ -246,7 +246,7 @@ $$
 
 2.3.1 الملخَّص تلخِّص المبرهنة التالية أداء بنية بيانات ArrayQueue: **المبرهنة 2.2** *يطبِّق ArrayQueue واجهة الطابور (Queue) من نوع FIFO. ومع تجاهل تكلفة الاستدعاءات لـ $ \mathtt{resize()}$ ، يدعم ArrayQueue العمليتين $ \mathtt{add(x)}$ و$ \mathtt{remove()}$ في $ O(1)$ لكل عملية. وعلاوة على ذلك، فإنَّ البدء من ArrayQueue فارغ وتنفيذ أي تسلسل من $ m$ عملية من $ \mathtt{add(i,x)}$ و$ \mathtt{remove(i)}$ ينتج عن ذلك كليًا $ O(m)$ من الزمن المستغرق في جميع استدعاءات $ \mathtt{resize()}$ .*
 
-#### الحواشي
+#### Footnotes (الحواشي)
 
 ... symbol.2.2 يُشار إلى هذا أحيانًا بـ«عامل الباقي الغبي» (brain-dead mod operator)، لأنَّه لا ينفِّذ معامل الباقي الرياضي تنفيذًا صحيحًا عندما يكون المعامل الأول سالبًا. [opendatastructures.org](http://opendatastructures.org/)
 
@@ -391,7 +391,7 @@ $$
     }
 ```
 
-## 2.5.1 الموازنة
+## 2.5.1 Balancing (الموازنة)
 
 أخيرًا، ننتقل إلى عملية $ \mathtt{balance()}$ التي تنفِّذها $ \mathtt{add(i,x)}$ و$ \mathtt{remove(i)}$ . وتضمن هذه العملية ألَّا يصير $ \mathtt{front}$ ولا $ \mathtt{back}$ كبيرًا جدًا (أو صغيرًا جدًا). فهي تضمن أنَّ كلًّا من $ \mathtt{front}$ و$ \mathtt{back}$ يحتوي على ما لا يقل عن $ \ensuremath{\mathtt{n}}/4$ عنصر، ما لم يكن عدد العناصر أقل من اثنين. وإن لم يكن الأمر كذلك، فإنَّها تنقل عناصر بينهما بحيث يحتوي كلٌّ من $ \mathtt{front}$ و$ \mathtt{back}$ على $ \lfloor\ensuremath{\mathtt{n}}/2\rfloor$ عنصر و $ \lceil\ensuremath{\mathtt{n}}/2\rceil$ عنصر على الترتيب.
 
@@ -666,11 +666,11 @@ $$
 
 وخلاصةً، يمكن تنفيذ الحسابات التي تجريها الدالة $ \mathtt{i2b(i)}$ بزمن ثابت على word-RAM باستخدام ذاكرة إضافية قدرها $ O(\sqrt{n})$ لتخزين مصفوفتي $ \mathtt{sqrttab}$ و$ \mathtt{logtab}$ . ويمكن إعادة بناء هاتين المصفوفتين عندما يزداد $ \mathtt{n}$ أو ينقص بمعامل اثنين، ويمكن توزيع تكلفة إعادة البناء على عدد عمليات $ \mathtt{add(i,x)}$ و$ \mathtt{remove(i)}$ التي سبَّبت التغيُّر في $ \mathtt{n}$ بالطريقة نفسها التي حُلِّل بها تكلفة $ \mathtt{resize()}$ في تنفيذ ArrayStack.
 
-#### الحواشي
+#### Footnotes (الحواشي)
 
 ... words)2.3 راجع القسم 1.4 لمناقشة كيفية قياس الذاكرة. [opendatastructures.org](http://opendatastructures.org/)
 
-## 2.7 مناقشة وتمارين
+## 2.7 Discussion and Exercises (مناقشة وتمارين)
 
 معظم بنى البيانات الموصوفة في هذا الفصل تراثية (folklore)، إذ يمكن العثور عليها في تنفيذات ترجع إلى أكثر من 30 عامًا. فمثلًا، يناقش Knuth [46, القسم 2.2.2] تنفيذات للمكدَّسات والطوابير deques (صفوف مزدوجة الطرفين)، التي تتعمَّم بسهولة إلى البنى ArrayStack وArrayQueue وArrayDeque الموصوفة هنا. ويبدو أنَّ Brodnik وآخرون [13] كانوا الأوائل في وصف RootishArrayStack وإثبات حدٍّ أدنى من الشكل $ \sqrt{n}$ مثل ذاك في القسم 2.6.2. وهم أيضًا يقدِّمون بنية مختلفة تستخدم اختيارًا أكثر تعقيدًا لأحجام الكتل من أجل تجنُّب حساب الجذور التربيعية في الدالة $ \mathtt{i2b(i)}$ . وفي مخطَّطهم، تكون الكتلة التي تحتوي $ \mathtt{i}$ هي الكتلة $ \lfloor\log (\ensuremath{\mathtt{i}}+1)\rfloor$ ، وهو ببساطة فهرس البت 1 الأبرز في التمثيل الثنائي لـ $ \ensuremath{\mathtt{i}}+1$ . وتوفِّر بعض معماريات الحاسوب تعليمةً لحساب فهرس البت 1 الأبرز في عدد صحيح. وفي Java، توفِّر الفئة Integer الدالة $ \mathtt{numberOfLeadingZeros(i)}$ التي يمكن منها بسهولة حساب $ \lfloor\log (\ensuremath{\mathtt{i}}+1)\rfloor$ . أما البنية المرتبطة بـ RootishArrayStack فهي المتجه المُطبَّق على مستويين (two-level tiered vector) لـ Goodrich وKloss [35]. تدعم هذه البنية عمليتَي $ \mathtt{get(i,x)}$ و$ \mathtt{set(i,x)}$ بزمن ثابت، وعمليتَي $ \mathtt{add(i,x)}$ و$ \mathtt{remove(i)}$ في $ O(\sqrt{\ensuremath{\mathtt{n}}})$ من الوقت. وهذه أزمنة التنفيذ مشابهة لما يمكن بلوغه مع التنفيذ الأدق لـ RootishArrayStack المناقش في التمرين 2.11. **التمرين 2.1** في تنفيذ ArrayStack، بعد أول استدعاء لـ $ \mathtt{remove(i)}$ ، تحتوي المصفوفة الخلفية $ \mathtt{a}$ على $ \ensuremath{\mathtt{n}}+1$ قيمة غير $ \mathtt{null}$ على الرغم من أنَّ ArrayStack يحتوي على $ \mathtt{n}$ عنصرًا فقط. فأين القيمة غير $ \mathtt{null}$ الزائدة؟ ناقش أي عواقب قد تُحدثها هذه القيمة غير $ \mathtt{null}$ في مدير الذاكرة الخاص ببيئة تشغيل Java.
 

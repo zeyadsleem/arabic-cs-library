@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 13: الاستثناءات والتأكيدات"
 ---
 
-# Exceptions, assertions (الاستثناءات والتأكيدات)
+# Exceptions, assertions (المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -23,16 +23,16 @@ title: "المحاضرة 13: الاستثناءات والتأكيدات"
 
 **منهج الترجمة:** عنوان واحد وترجمة عربية لكل شريحة من شرائح الملف الأصلي (24 شريحة)، مع إبقاء الشيفرة و**docstrings (سلاسل التوثيق)** كما هي بالإنجليزية. المواضع التي يعرض فيها النص المستخرَج عمودين متجاورين (الشيفرة «قبل» والشيفرة «بعد») نُقلت إلى كتلتين منفصلتين. الأشكال والمخططات لم تُضمَّن.
 
-## Slide 1: **exceptions, assertions (عنوان المحاضرة)**
+## Slide 1: **exceptions, assertions** (الشريحة 1: عنوان المحاضرة)
 
 - EXCEPTIONS, ASSERTIONS
 - (download slides and .py files to follow along)
 - 6.100L Lecture 13 — Ana Bell
 
-## Slide 2: **section title: exceptions (الاستثناءات)**
+## Slide 2: **section title: exceptions** (الشريحة 2: عنوان القسم — الاستثناءات)
 شريحة عنوان للقسم الأول.
 
-## Slide 3: **unexpected conditions (الحالات غير المتوقّعة)**
+## Slide 3: **unexpected conditions** (الشريحة 3: الحالات غير المتوقّعة)
 - ماذا يحدث عندما يصطدم تنفيذ **procedure (إجراء)** بحالة غير متوقّعة؟
 - تحصل على **exception (استثناء)**… أي حالة لم تكن متوقّعة:
 
@@ -67,7 +67,7 @@ a
   - الإشارة إلى متغيّر غير موجود.
   - الخلط بين أنواع البيانات دون **coercion (تحويل)**.
 
-## Slide 4: **handling exceptions (معالجة الاستثناءات)**
+## Slide 4: **handling exceptions** (الشريحة 4: معالجة الاستثناءات)
 - عادةً ما يؤدّي الاستثناء إلى حدوث خطأ وتوقّف التنفيذ.
 - يمكن لشيفرة Python أن توفّر **handlers (معالجات)** للاستثناءات:
 
@@ -97,7 +97,7 @@ else:
   - يستمرّ التنفيذ بجسم عبارة `except`،
   - ثم تُنفَّذ التعابير الأخرى بعد تلك الكتلة من الشيفرة.
 
-## Slide 5: **example with code you might have already seen (مثال على شيفرة رأيتها من قبل)**
+## Slide 5: **example with code you might have already seen** (الشريحة 5: مثال على شيفرة رأيتها من قبل)
 - دالة تجمع **digits (أرقام)** في **string (سلسلة)**.
 - تُعرض الشيفرة مرّتين: أولًا كما رأيناها من قبل، ثم بعد إضافة الاستثناءات.
 
@@ -135,7 +135,7 @@ def sum_digits(s):
     return total
 ```
 
-## Slide 6: **user input can lead to exceptions (مدخلات المستخدم قد تؤدّي إلى استثناءات)**
+## Slide 6: **user input can lead to exceptions** (الشريحة 6: مدخلات المستخدم قد تؤدّي إلى استثناءات)
 - قد يُدخل المستخدم حرفًا `:(` — أو قد يجعل `b` يساوي صفرًا `:(`:
 
 ```python
@@ -155,7 +155,7 @@ except:
     print("Bug in user input.")
 ```
 
-## Slide 7: **handling specific exceptions (معالجة استثناءات محدّدة)**
+## Slide 7: **handling specific exceptions** (الشريحة 7: معالجة استثناءات محدّدة)
 - اجعل لكل نوع من الاستثناءات عبارة `except` منفصلة:
 
 ```python
@@ -176,7 +176,7 @@ except:
 
 انتبه إلى أن `print("a+b =", a+b)` مكرّر مرّتين: مرّة داخل جسم معالج `ValueError` (لأن جمع `a+b` هو ما يمكن أن يفشل في التحويل)، ومرّة داخل جسم معالج `ZeroDivisionError` (لأن القسمة وحدها هي التي تفشل عند القسمة على صفر، بينما يظل الجمع صحيحًا).
 
-## Slide 8: **other blocks associated with a try block (كتل أخرى مرتبطة بكتلة `try`)**
+## Slide 8: **other blocks associated with a try block** (الشريحة 8: كتل أخرى مرتبطة بكتلة `try`)
 - `else`:
   - يُنفَّذ جسمها عندما يكتمل تنفيذ جسم `try` المرتبط بها **دون أي استثناء**.
 - `finally`:
@@ -184,7 +184,7 @@ except:
   - مفيدة ل**clean-up (شيفرة التنظيف)** التي يجب أن تعمل مهما حدث شيء آخر (مثل إغلاق ملف).
 - من المفيد أن تعرف أنها موجودة، لكننا لا نستخدمها فعليًا في هذه المادة.
 
-## Slide 9: **what to do with exceptions? (ماذا نفعل بالاستثناءات؟)**
+## Slide 9: **what to do with exceptions?** (الشريحة 9: ماذا نفعل بالاستثناءات؟)
 - ماذا نفعل عندما نواجه خطأً؟
 - **Fail silently (الفشل صامتًا)**:
   - استبدل بقيم افتراضية أو تابع فقط.
@@ -199,7 +199,7 @@ except:
 raise ValueError("something is wrong")
 ```
 
-## Slide 10: **example with something you’ve already seen (مثال على شيفرة رأيتها من قبل)**
+## Slide 10: **example with something you’ve already seen** (الشريحة 10: مثال على شيفرة رأيتها من قبل)
 - دالة تجمع أرقامًا في سلسلة.
 - إيقاف التنفيذ يعني أن النتيجة السيّئة **are not propagated (لا تنتشر)**.
 
@@ -217,7 +217,7 @@ def sum_digits(s):
     return total
 ```
 
-## Slide 11: **you try it (جربها بنفسك!)**
+## Slide 11: **you try it** (الشريحة 11: جربها بنفسك!)
 ```python
 def pairwise_div(Lnum, Ldenom):
     """ Lnum and Ldenom are non-empty lists of equal lengths containing numbers
@@ -240,10 +240,10 @@ L2 = [1,0,3]
 # raises a ValueError
 ```
 
-## Slide 12: **section title: assertions (التأكيدات)**
+## Slide 12: **section title: assertions** (الشريحة 12: عنوان القسم — التأكيدات)
 شريحة عنوان للقسم الثاني.
 
-## Slide 13: **assertions: defensive programming tool (التأكيدات: أداة برمجة دفاعية)**
+## Slide 13: **assertions: defensive programming tool** (الشريحة 13: التأكيدات: أداة برمجة دفاعية)
 - نريد التأكّد من أن الافتراضات حول **state of computation (حالة الحساب)** كما هو متوقّع.
 - استخدم عبارة `assert` لترفع استثناء `AssertionError` إذا لم تتحقّق الافتراضات:
 
@@ -258,7 +258,7 @@ assert <statement that should be true>, "message if not true"
 - يمكن استخدامها للتحقّق من مخرجات الدالة تفاديًا لانتشار قيم سيّئة.
 - يمكن أن تجعل تحديد **bug (مصدر الخطأ)** أسهل.
 
-## Slide 14: **example with something you’ve already seen (مثال على شيفرة رأيتها من قبل)**
+## Slide 14: **example with something you’ve already seen** (الشريحة 14: مثال على شيفرة رأيتها من قبل)
 - دالة تجمع أرقامًا في سلسلة **NON-EMPTY (غير فارغة)**.
 - إيقاف التنفيذ يعني أن النتيجة السيّئة لا تنتشر.
 
@@ -276,7 +276,7 @@ def sum_digits(s):
             raise ValueError("string contained a character")
 ```
 
-## Slide 15: **you try it (جربها بنفسك!)**
+## Slide 15: **you try it** (الشريحة 15: جربها بنفسك!)
 ```python
 def pairwise_div(Lnum, Ldenom):
     """ Lnum and Ldenom are non-empty lists of equal lengths
@@ -287,10 +287,10 @@ def pairwise_div(Lnum, Ldenom):
     # add an assert line here
 ```
 
-## Slide 16: **another example (مثال آخر)**
+## Slide 16: **another example** (الشريحة 16: مثال آخر)
 شريحة عنوان قصيرة تمهّد للمثال الطويل التالي. لم تُضمَّن صورتها.
 
-## Slide 17: **longer example of exceptions and assertions (مثال أطول على الاستثناءات والتأكيدات)**
+## Slide 17: **longer example of exceptions and assertions** (الشريحة 17: مثال أطول على الاستثناءات والتأكيدات)
 - نفترض أننا أعطينا **class list (قائمة فصل)** لمادة دراسية: كل مُدخَل فيها قائمة من جزأين:
   - قائمة من الاسم الأول واسم العائلة لطالبة أو طالب.
   - قائمة من درجات الواجبات.
@@ -310,7 +310,7 @@ test_grades = [[['peter', 'parker'], [80.0, 70.0, 85.0]],
 [['bruce', 'wayne'], [100.0, 80.0, 74.0], 84.666667]
 ```
 
-## Slide 18: **example code (الشيفرة)**
+## Slide 18: **example code** (الشريحة 18: الشيفرة)
 ```python
 test_grades = [[['peter', 'parker'], [80.0, 70.0, 85.0]],
                [['bruce', 'wayne'], [100.0, 80.0, 74.0]]]
@@ -325,7 +325,7 @@ def avg(grades):
     return sum(grades)/len(grades)
 ```
 
-## Slide 19: **error if no grade for a student (خطأ إذا لم تكن هناك درجات لطالبة أو طالب)**
+## Slide 19: **error if no grade for a student** (الشريحة 19: خطأ إذا لم تكن هناك درجات لطالبة أو طالب)
 - إذا كان أحد الطلبة (أو أكثر) لا يملك أي درجات، نحصل على خطأ:
 
 ```python
@@ -337,7 +337,7 @@ test_grades = [[['peter', 'parker'], [10.0,55.0,85.0]],
 
 - نحصل على `ZeroDivisionError: float division by zero`، لأننا نحاول تنفيذ `return sum(grades)/len(grades)` والمقام يساوي صفرًا.
 
-## Slide 20: **option 1: flag the error by printing a message (الخيار 1: وسم الخطأ بطباعة رسالة)**
+## Slide 20: **option 1: flag the error by printing a message** (الشريحة 20: الخيار 1: وسم الخطأ بطباعة رسالة)
 - نقرّر أن نُشعر بأن شيئًا ما حدث خطأ **msg (برسالة)**:
 
 ```python
@@ -360,7 +360,7 @@ warning: no grades data
 
 لاحظ أن الخانة الأخيرة صارت `None`: لأن الدالة `avg` لا تحتوي على `return` في حالة الاستثناء، وإلا فإنها تعيد `None` تلقائيًا.
 
-## Slide 21: **option 2: change the policy (الخيار 2: تغيير السياسة)**
+## Slide 21: **option 2: change the policy** (الشريحة 21: الخيار 2: تغيير السياسة)
 - نقرّر أن من لا توجد له درجات يحصل على صفر:
 
 ```python
@@ -384,7 +384,7 @@ warning: no grades data
 
 **ملاحظة المترجم:** في النص الأصلي للشرائح ظهر `62` في العمود الثالث بينما ظهر `62.0` في الشريحة السابقة؛ والقيمتان متساويتان عدديًا، والفرق في طريقة العرض لا في المعنى.
 
-## Slide 22: **option 3: halt execution if assert is not met (الخيار 3: إيقاف التنفيذ إذا لم تتحقّق التأكيد)**
+## Slide 22: **option 3: halt execution if assert is not met** (الشريحة 22: الخيار 3: إيقاف التنفيذ إذا لم تتحقّق التأكيد)
 ```python
 def avg(grades):
     assert len(grades) != 0, 'no grades data'
@@ -394,7 +394,7 @@ def avg(grades):
 - يرفع `AssertionError` إذا أعطي قائمة فارغة، ويطبع نص الرسالة، ويوقف التنفيذ.
 - وفي غير هذه الحالة يعمل كالمعتاد.
 
-## Slide 23: **assertions vs. exceptions (التأكيدات مقابل الاستثناءات)**
+## Slide 23: **assertions vs. exceptions** (الشريحة 23: التأكيدات مقابل الاستثناءات)
 - الهدف هو اكتشاف **bugs (الأخطاء)** بمجرّد ظهورها، وجعل موضع حدوثها واضحًا.
 - **Exceptions (الاستثناءات)** توفّر وسيلة لمعالجة المدخلات غير المتوقّعة:
   - استخدمها حين لا تحتاج إلى إيقاف تنفيذ البرنامج.
@@ -407,7 +407,7 @@ def avg(grades):
   - للتحقّق من قيود قيم الإرجاع.
   - للتحقّق من مخالفة قيود الإجراء (مثل: لا تكرارات في قائمة).
 
-## Slide 24: **MIT OpenCourseWare**
+## Slide 24: **MIT OpenCourseWare** (الشريحة 24: MIT OpenCourseWare)
 
 شريحة الختام: شعار MIT OpenCourseWare مع الروابط الرسمية:
 

@@ -1,0 +1,127 @@
+[
+  {
+    "page": "backmatter--secaddtops-numbth",
+    "token": "RSA",
+    "reason": "the cipher's name, written in Latin everywhere in the library"
+  },
+  {
+    "page": "ch_counting--secadvpie",
+    "token": "الـ14",
+    "reason": "the same clitic on a numeral, 'the 14 matching balls'"
+  },
+  {
+    "page": "ch_counting--secadvpie",
+    "token": "الـDodgeball",
+    "reason": "the tatweel clitic the standard requires before an English noun in Arabic prose"
+  },
+  {
+    "page": "ch_counting--seccount-conc",
+    "token": "American",
+    "reason": "an airline name, joined by a bare conjunction as the standard allows"
+  },
+  {
+    "page": "ch_counting--seccount-conc",
+    "token": "Blue",
+    "reason": "part of the airline name Jet Blue, same list"
+  },
+  {
+    "page": "ch_counting--seccount-conc",
+    "token": "Continental",
+    "reason": "an airline name in the same list"
+  },
+  {
+    "page": "ch_counting--seccount-conc",
+    "token": "Jet",
+    "reason": "a proper name inside a list joined by the Arabic conjunction: 'على Jet Blue'"
+  },
+  {
+    "page": "ch_counting--seccounting-combine-outcomes",
+    "token": "AA",
+    "reason": "a letter pair in the same sentence"
+  },
+  {
+    "page": "ch_counting--seccounting-combine-outcomes",
+    "token": "AB",
+    "reason": "a letter pair written after the tatweel clitic: 'بـ AB'"
+  },
+  {
+    "page": "ch_counting--seccounting-combine-outcomes",
+    "token": "Ace",
+    "reason": "a card value inside an Arabic list, separated by Arabic commas"
+  },
+  {
+    "page": "ch_counting--seccounting-combine-outcomes",
+    "token": "Jack",
+    "reason": "a card value, same list"
+  },
+  {
+    "page": "ch_counting--seccounting-combine-outcomes",
+    "token": "Queen",
+    "reason": "a card value, same list"
+  },
+  {
+    "page": "ch_counting--seccounting-multisets",
+    "token": "Yahtzee",
+    "reason": "the game name inside Super-Yahtzee"
+  },
+  {
+    "page": "ch_counting--seccounting-non-disjoint",
+    "token": "PIE",
+    "reason": "the principle's abbreviation, written in Latin as the page uses it"
+  },
+  {
+    "page": "ch_graphtheory--seccoloring",
+    "token": "KQEB",
+    "reason": "a vertex label inside an image description"
+  },
+  {
+    "page": "ch_graphtheory--secgt-relations",
+    "token": "Al",
+    "reason": "a person's name after the tatweel clitic: 'بـAl'"
+  },
+  {
+    "page": "ch_graphtheory--secgt-relations",
+    "token": "Bob",
+    "reason": "a person's name in the same exercise"
+  },
+  {
+    "page": "ch_graphtheory--secgt-relations",
+    "token": "Calculus",
+    "reason": "a course name the page keeps in Latin, with the conjunction glued as the standard allows"
+  },
+  {
+    "page": "ch_graphtheory--secgt-relations",
+    "token": "Cat",
+    "reason": "a person's name in the same exercise"
+  },
+  {
+    "page": "ch_graphtheory--secgt-relations",
+    "token": "Discrete",
+    "reason": "a course name, same sentence"
+  },
+  {
+    "page": "ch_graphtheory--secgt-relations",
+    "token": "Eva",
+    "reason": "a person's name in the same exercise"
+  },
+  {
+    "page": "ch_graphtheory--secgt-relations",
+    "token": "Statistics",
+    "reason": "a course name, same sentence"
+  },
+  {
+    "page": "ch_logic--seclogic-proofs",
+    "token": "Ace",
+    "reason": "a card value inside an Arabic list"
+  },
+  {
+    "page": "ch_logic--seclogic-statements",
+    "token": "Bowl",
+    "reason": "part of Super Bowl, a proper name"
+  },
+  {
+    "page": "ch_logic--seclogic-statements",
+    "token": "Comics",
+    "reason": "part of DC Comics, a proper name"
+  }
+]

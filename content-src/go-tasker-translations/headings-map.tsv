@@ -1,0 +1,165 @@
+المراجع	References
+التصنيفات	Categories
+التوقيع	Signing
+السجلّ	The log
+الحذف	Deletion
+الرفع	Upload
+أول تشغيل ناجح	The first successful run
+صفحة التوثيق التفاعلية	The interactive documentation page
+اختبار فحص الصحة	Testing the health check
+من الواجهة إلى المخطّط	From the interface to the schema
+لماذا نبدأ من مشروع جاهز؟	Why start from a ready-made project?
+نسخ المشروع	Copying the project
+ما يفعله الأمر الذي يشغّل الخادم	What the command that starts the server does
+الحزم الثلاث المشتركة	The three shared packages
+ما هو النموذج هنا؟	What the model is here
+الحقول المشتركة أولًا	The shared fields first
+الأنواع المحدودة: الحالة والأولوية	Constrained types: status and priority
+النموذج نفسه	The model itself
+ما يُبنى على النموذج	What is built on the model
+ما يتبقّى بعد المفاتيح	What remains after the keys
+بناء سلسلة الاتصال	Building the connection string
+قاعدة البيانات والذاكرة المؤقتة	The database and the cache
+صحة الاتصال	Connection health
+الخطأ التالي: قاعدة البيانات غير موجودة	The next error: the database does not exist
+من قائمة الميزات إلى الجداول	From the feature list to the tables
+الترحيل الأول: دالتان تُكتبان مرّة	The first migration: two functions written once
+الجدول الأول: التصنيفات	The first table: categories
+الجدول الثاني: المهام	The second table: tasks
+تطبيق الترحيلات	Applying the migrations
+لماذا نبدأ بالعقد قبل المنطق؟	Why start with the contract before the logic?
+عقد الإنشاء	The creation contract
+عقد التعديل	The update contract
+التحقّق عند حدود التطبيق	Validation at the application boundary
+ما ينتج عن هذا الفصل	What this separation produces
+لماذا يفشل الخادم أول مرة؟	Why the server fails the first time
+ما نحتاجه قبل أول تشغيل	What we need before the first run
+شكل ملف المتغيّرات	The shape of the variables file
+مفاتيح المصادقة	Authentication keys
+ما يتغيّر عند النشر	What changes on deploy
+ماذا نبني في هذه الدورة؟	What we build in this course
+لماذا تطبيق مهام بسيط؟	Why a simple task application?
+ما الذي يجعله مشروع إنتاج؟	What makes it a production project?
+خريطة الأجزاء الأربعة	The map of the four parts
+الواجهة التي ستخدمها هذه الخدمة	The interface this service will serve
+لماذا لا نحفظ الملفات على الخادم؟	Why we do not store files on the server
+مزوّد متوافق مع S3	An S3-compatible provider
+ما نحتاجه من لوحة المزوّد	What we need from the provider dashboard
+صورة الفصل	The image for this chapter
+لماذا روابط موقّعة مسبقًا؟	Why presigned links?
+خدمتان لا تعملان بلا حساب	Two services that do not run without an account
+مفتاح المراقبة	The observability key
+شكل إعداد المراقبة في الشيفرة	The shape of the observability setup in code
+فحوص الصحة	Health checks
+مفتاح البريد	The email key
+المشكلة التي يحلّها هذا الفصل	The problem this chapter solves
+إعادة التسمية على مرحلتين	Renaming in two stages
+أسماء الحزم بعد التسمية	Package names after the rename
+مسار الأمر وتشغيل الخادم	The command path and starting the server
+الدرس العملي	The practical lesson
+التعليقات	Comments
+لماذا التعليقات في مستودع منفصل؟	Why comments in a separate repository?
+الاستعلام كاملًا	The full query
+كيف يُقرأ	How it is read
+التجميع	Grouping
+الثمن	The cost
+توقيع الدالة	The function signature
+القيمة الافتراضية للأولوية	The default value for priority
+قراءة الصفّ العائد	Reading the returned row
+معنى `RETURNING *`	What `RETURNING *` means
+الأخطاء	Errors
+ما بعد الإدراج	After the insert
+لماذا بنية جديدة؟	Why a new struct?
+الفرق بين هذه الدالة و`CheckTodoExists`	The difference between this function and `CheckTodoExists`
+بنية المعالج	The shape of the handler
+معالج واحد كمثال	One handler as an example
+القاعدة التي تحكم هذه الطبقة	The rule that governs this layer
+من أين نبدأ؟	Where do we start?
+لماذا هذا الترتيب؟	Why this order?
+بناء الشروط ديناميكيًا	Building the conditions dynamically
+العدّ قبل الصفحة	Counting before the page
+الترتيب والحدّ	Ordering and limiting
+شكل كل مستودع جديد	The shape of every new repository
+من يملك هذا المستودع؟	Who owns this repository?
+القاعدة التي يحفظها هذا النمط	The rule this pattern preserves
+لماذا `/v1`؟	Why `/v1`?
+تسجيل المسارات	Registering the routes
+العقد والاختبار	The contract and the test
+ما تضيفه الخدمة؟	What the service adds
+المعرّف من الرمز	The identifier from the token
+ما تُعيده الخدمة	What the service returns
+الاستعلام	The query
+تمرير القيم	Passing the values
+بنية الإحصاءات	The shape of the statistics
+استعلام واحد لستة أرقام	One query for six numbers
+التعديل الجزئي	Partial update
+كل حقل يُضاف إن وُجد	Every field added if present
+التنزيل	Download
+ما يجعل هذا المعالج مختلفًا	What makes this handler different
+رفع مرفق	Uploading an attachment
+قراءة مرفق واحد	Reading one attachment
+قراءة مرفقات مهمة	Reading the attachments of a task
+حذف مرفق	Deleting an attachment
+لماذا سجلّ لا شروط؟	Why a log and not conditions?
+سطر الأوامر	The command line
+الاستدعاء	The invocation
+ما تحتاجه العملية المجدولة	What the scheduled job needs
+لماذا عملية منفصلة؟	Why a separate process?
+القالب كمكوّن	The template as a component
+من القالب إلى الخادم	From the template to the server
+لماذا HTML جاهز؟	Why ready-made HTML?
+ماذا نتحقّق منه؟	What do we check?
+المسار من Scalar	The path from Scalar
+الاختبارات التكاملية	Integration tests
+ما يبقى	What remains
+ما بقي من المشروع	What is left of the project
+لماذا جدول جديد لا عمود؟	Why a new table and not a column?
+بنية Go التي تقابل الجدول	The Go struct that matches the table
+الطابور	The queue
+العامل	The worker
+لماذا يُعاد الخطأ؟	Why is the error returned?
+ما لا يفعله العامل	What the worker does not do
+تنفيذ المهمة المجدولة	Running the scheduled job
+الحالات الأربع	The four states
+أنواع المهام	Task types
+حِمل المهمة	The task payload
+لماذا طابور أصلًا؟	Why a queue at all?
+المصادقة كواجهة	Authentication as an interface
+لماذا رابط موقّع؟	Why a signed link?
+عميل التخزين	The storage client
+الرابط الموقّع	The signed link
+الإعدادات كلها في بنية واحدة	All the settings in one struct
+الفرق بين المحلي والإنتاج	The difference between local and production
+ما يجب أن يبقى سرًّا	What must stay secret
+من الملف التنفيذي	From the executable
+الجدولة	Scheduling
+لماذا التشغيل اليدوي مهم؟	Why manual running matters
+الترتيب	The order
+ما يُختار عند الإنشاء	What is chosen at creation
+المشكلة: مستودع واحد وتطبيقان	The problem: one repository and two applications
+الخلفية	Background
+الواجهة	The interface
+عميل مبنيّ على العقد	A client built on the contract
+ما يعنيه هذا عمليًا	What this means in practice
+من الواجهة لا من Scalar	From the interface, not from Scalar
+المرفقات في الواجهة	Attachments in the interface
+ما يُختبر عمليًا	What is tested in practice
+تشغيل واحد لعدّة خوادم	One run for several servers
+لماذا Vite؟	Why Vite?
+آخر جزء	The last part
+حلقة التطوير	The development loop
+لوحة المراقبة	The dashboard
+السجلّات كأثر عمل	Logs as a record of work
+ما بُني في الدورة	What was built in the course
+ما نختبره ولماذا	What we test, and why
+أول اختبار	The first test
+الحالة الأولى	The first case
+من الواجهة المنشورة	From the deployed interface
+لماذا لا تكفي الاختبارات الآلية؟	Why are automated tests not enough?
+التعديل	The edit
+بقية الدوال	The rest of the functions
+ما تتركه للمتعلّم	What it leaves the learner
+حالة كاملة داخل الاختبار	A complete case inside the test
+لماذا `t.Run`؟	Why `t.Run`?
+بعد انتهاء البناء	After the build finishes
+الأخطاء الشائعة	Common mistakes

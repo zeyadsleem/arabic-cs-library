@@ -1,5 +1,5 @@
 ---
-title: الأخطاء
+title: "Errors (الأخطاء)"
 lang: ar
 ---
 

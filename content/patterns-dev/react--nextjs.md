@@ -1,11 +1,11 @@
 ---
-title: نظرة عامة على Next.js
+title: "Overview of Next.js (نظرة عامة على Next.js)"
 lang: ar
 source: https://www.patterns.dev/react/nextjs/
 ---
 Next.js، الذي أنشأته Vercel، هو إطار عمل React (framework) كامل المكدس ومحسّن للإنتاج. مع التحديثات الحديثة، يركّز Next.js على بنية App Router ومكوّنات React الخادمية (React Server Components) وإمكانات المكدس الكامل السلسة. لنستكشف ميزات Next.js وأنماطه الحديثة.
 
-## البنية الأساسية
+## Core Architecture (البنية الأساسية)
 
 ### App Router والتوجيه وتنظيم الشيفرة
 
@@ -31,7 +31,8 @@ page.tsx
 page.tsx
 not-found.tsx    # Custom 404 page
 error.tsx        # Error boundary
-loading.tsx      # Loading UI```
+loading.tsx      # Loading UI
+```
 
 ميزات التوجيه (routing) الأساسية:
 
@@ -52,7 +53,7 @@ loading.tsx      # Loading UI```
 - **حالات تحميل** مع loading.tsx
 - **صفحات 404** مع not-found.tsx
 
-### تقسيم الشيفرة وتحسين الحزمة (bundle)
+### Code-Splitting & Bundle Optimization (تقسيم الشيفرة وتحسين الحزمة)
 
 ينفّذ Next.js تلقائيًا عدة استراتيجيات لتقسيم الشيفرة:
 
@@ -73,7 +74,8 @@ ssr: false // Disable server-rendering
 const AdminPanel = dynamic(() =>
 import('@/components/Admin').then(mod => mod.AdminPanel), {
 loading: () => <p>Loading admin panel...</p>
-})```
+})
+```
 
 - **التقسيم على مستوى المكتبات**: تُقسَّم وحدات الطرف الثالث تلقائيًا
 - أجزاء مشتركة للشيفرة المستخدمة كثيرًا
@@ -82,7 +84,7 @@ loading: () => <p>Loading admin panel...</p>
 - استراتيجيات تحميل قائمة على مجال الرؤية
 - تحسين الصيغة (WebP/AVIF)
 
-### العرض الهجين
+### Hybrid Rendering (العرض الهجين)
 
 يدعم Next.js استراتيجيات عرض متعددة في تطبيق واحد:
 
@@ -103,11 +105,12 @@ return (
 <ClientComponent />
 </main>
 )
-}```
+}
+```
 
-## جلب البيانات الحديث
+## Modern Data Fetching (جلب البيانات الحديث)
 
-### أنماط بيانات App Router
+### App Router Data Patterns (أنماط بيانات App Router)
 
 | الميزة | أسلوب App Router |
 | --- | --- |
@@ -122,9 +125,10 @@ return (
 export async function generateStaticParams() {
 const posts = await getPosts();
 return posts.map((post) => ({ slug: post.slug }));
-}```
+}
+```
 
-### إمكانات المكدس الكامل
+### Full-Stack Capabilities (إمكانات المكدس الكامل)
 
 يقدّم Next.js 14 [Server Actions](https://nextjs.org/docs/app/api-reference/functions/server-actions) لعمليات الخلفية الآمنة:
 
@@ -145,11 +149,12 @@ return (
 <button type="submit">Create</button>
 </form>
 )
-}```
+}
+```
 
-## تحسين الأداء
+## Performance Optimization (تحسين الأداء)
 
-### معالجة الصور
+### Image Handling (معالجة الصور)
 
 الاستخدام الحديث لمكوّن Image:
 
@@ -162,7 +167,8 @@ width={1200}
 height={800}
 priority
 className="rounded-lg"
-/>```
+/>
+```
 
 أفضل الممارسات:
 
@@ -170,7 +176,7 @@ className="rounded-lg"
 - اضبط `remotePatterns` في next.config.js
 - فضّل صيغة AVIF مع تحسين `quality`
 
-### تحسين الخطوط
+### Font Optimization (تحسين الخطوط)
 
 نظام الخطوط المدمج:
 
@@ -183,9 +189,10 @@ return (
 {children}
 </html>
 )
-}```
+}
+```
 
-## الميزات المتقدمة
+## Advanced Features (الميزات المتقدمة)
 
 ### Middleware والتوجيه المتقدم
 
@@ -197,7 +204,8 @@ export function middleware(request: NextRequest) {
 if (request.nextUrl.pathname.startsWith('/dashboard')) {
 return validateUserSession(request);
 }
-}```
+}
+```
 
 معالجات المسارات الديناميكية:
 
@@ -207,9 +215,10 @@ export async function GET(request: Request) {
 return new Response(JSON.stringify({ data: 'Hello' }), {
 headers: { 'Content-Type': 'application/json' }
 });
-}```
+}
+```
 
-### العرض الجزئي المسبق (تجريبي)
+### Partial Prerendering (Experimental) (العرض الجزئي المسبق (تجريبي))
 
 قدّم Next.js 14 [Partial Prerendering](https://nextjs.org/blog/next-14#partial-prerendering) للصفحات الساكنة الديناميكية:
 
@@ -219,9 +228,10 @@ import { unstable_noStore as noStore } from 'next/cache';
 export default function Page() {
 noStore(); // Opt-out of static rendering
 return <RealTimeDashboard />;
-}```
+}
+```
 
-## البداية
+## Getting Started (البداية)
 
 - أنشئ مشروعًا جديدًا:
 
@@ -234,14 +244,16 @@ npx create-next-app@latest
 ```javascript
 ✔ Would you like to use TypeScript? … Yes
 ✔ Would you like to use App Router? … Yes
-✔ Would you like to customize the default import alias? … No```
+✔ Would you like to customize the default import alias? … No
+```
 
 - سير العمل أثناء التطوير:
 
 ```bash
 npm run dev    # Local development
 npm run build  # Production build
-npm run start  # Start production server```
+npm run start  # Start production server
+```
 
 يوكّد Next.js الحديث على:
 

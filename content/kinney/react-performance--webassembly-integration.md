@@ -586,7 +586,7 @@ export function useMathWASM() {
 }
 ```
 
-## WASM with Web Workers (استخدام WASM مع Web Workers)
+## WASM and Web Workers (تجميع WASM مع عمال الويب)
 
 اجمع WASM مع العمّال لأقصى أداء:
 

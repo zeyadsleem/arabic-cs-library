@@ -1,5 +1,5 @@
 ---
-title: التقسيم حسب المسار (Route Based Splitting)
+title: "Route Based Splitting (التقسيم حسب المسار)"
 lang: ar
 source: https://www.patterns.dev/vanilla/route-based/
 ---

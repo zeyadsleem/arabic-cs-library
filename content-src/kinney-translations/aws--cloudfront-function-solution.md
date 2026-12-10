@@ -6,17 +6,17 @@ title: "الحل"
 
 إذا أردت أن تطّلع على نسخة AWS من سلوك وقت التشغيل أثناء القراءة، فإن [دليل CloudFront Functions](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/cloudfront-functions.html) هو المرجع الرسمي.
 
-## لماذا ينجح هذا
+## Why This Works (لماذا ينجح هذا)
 
-- دوال طلب المشاهد (viewer-request) يمكنها تغيير التوجيه قبل أن تقرّر CloudFront ما تجلبه، ولهذا تنتمي عمليات إعادة التوجيه إلى هناك.
-- دوال استجابة المشاهد (viewer-response) يمكنها تعديل الترويسات أثناء الخروج، ما يجعلها المكان المناسب لترويسات الأمان.
+- دوال **viewer-request (طلب المشاهد)** يمكنها تغيير التوجيه قبل أن تقرّر CloudFront ما تجلبه، ولهذا تنتمي عمليات إعادة التوجيه إلى هناك.
+- دوال **viewer-response (استجابة المشاهد)** يمكنها تعديل الترويسات أثناء الخروج، ما يجعلها المكان المناسب لترويسات الأمان.
 - النشر إلى `LIVE` وربط الدالة بالتوزيع هو الخطوة التشغيلية التي تحوّل شيفرة عاملة إلى سلوك حقيقي على الحافة.
 
 > **نصيحة**
 >
 > كل دوال CloudFront Functions من هذا التمرين متاحة كملفات مستقلة في [مستودع Scratch Lab](https://github.com/stevekinney/scratch-lab/tree/main/cloudfront/functions).
 
-## دالة ترويسات الأمان
+## The Security Headers Function (دالة ترويسات الأمان)
 
 ```javascript
 function handler(event) {
@@ -36,7 +36,7 @@ function handler(event) {
 
 *ملاحظة:* إن ضبط الخصائص على كائن `headers` الموجود يحافظ على أي ترويسات موجودة أصلًا.
 
-### إنشاء الدالة
+### Create the function (إنشاء الدالة)
 
 ```bash
 aws cloudfront create-function \
@@ -70,7 +70,7 @@ aws cloudfront create-function \
 
 احفظ قيمة `ETag` — ستحتاجها للاختبار والنشر.
 
-### اختبار الدالة
+### Test the function (اختبار الدالة)
 
 ```bash
 aws cloudfront test-function \
@@ -99,7 +99,7 @@ aws cloudfront test-function \
 
 ينبغي أن تكون قيمة `ComputeUtilization` منخفضة (أقل بكثير من 100). إذا اقتربت من 100، فالدالة بطيئة جدًا.
 
-## دالة إعادة التوجيه القديمة
+## The Legacy Redirect Function (دالة إعادة التوجيه القديمة)
 
 ```javascript
 function handler(event) {
@@ -119,7 +119,7 @@ function handler(event) {
 }
 ```
 
-### إنشاء الدالة
+### Create the function (إنشاء الدالة)
 
 ```bash
 aws cloudfront create-function \
@@ -132,7 +132,7 @@ aws cloudfront create-function \
 
 احفظ `ETag`.
 
-### الاختبار: طلب إلى /old-path
+### Test: request to /old-path (الاختبار: طلب إلى /old-path)
 
 ```bash
 aws cloudfront test-function \
@@ -159,7 +159,7 @@ aws cloudfront test-function \
 }
 ```
 
-### الاختبار: طلب إلى /about (تمرير)
+### Test: request to /about (pass-through) (الاختبار: طلب إلى /about وتمريره)
 
 ```bash
 aws cloudfront test-function \
@@ -173,7 +173,7 @@ aws cloudfront test-function \
 
 المتوقع: يمرّ الطلب دون تغيير — يحتوي `FunctionOutput` على كائن الطلب الأصلي مع `uri: "/about"`.
 
-## نشر الدالتين
+## Publish Both Functions (نشر الدالتين)
 
 ```bash
 aws cloudfront publish-function \
@@ -193,7 +193,7 @@ aws cloudfront publish-function \
 
 استبدل قيم `ETag` بالقيم التي تلقّيتها من خطوة الإنشاء (أو من أحدث عملية على كل دالة). كل عملية نشر تُرجع `ETag` جديدًا.
 
-### التحقق من أن كلتيهما LIVE
+### Verify both are LIVE (التحقق من أن كلتيهما LIVE)
 
 ```bash
 aws cloudfront describe-function \
@@ -213,9 +213,9 @@ aws cloudfront describe-function \
 
 ينبغي أن تُظهر كلتاهما `"Stage": "LIVE"` في الاستجابة.
 
-## الربط بالتوزيع
+## Associate with the Distribution (الربط بالتوزيع)
 
-### الحصول على إعدادات التوزيع الحالية
+### Get the current distribution config (الحصول على إعدادات التوزيع الحالية)
 
 ```bash
 aws cloudfront get-distribution-config \
@@ -224,7 +224,7 @@ aws cloudfront get-distribution-config \
   --output json > dist-config.json
 ```
 
-### تحرير إعدادات التوزيع
+### Edit the distribution config (تحرير إعدادات التوزيع)
 
 افتح `dist-config.json`. ابحث عن قسم `DefaultCacheBehavior` وأضف كتلة `FunctionAssociations`:
 
@@ -252,7 +252,7 @@ aws cloudfront get-distribution-config \
 >
 > تُغلّف استجابة `get-distribution-config` الإعدادات في مفتاح `DistributionConfig` وتتضمن ترويسة `ETag`. حين تمرّر الإعدادات إلى `update-distribution`، فأنت تحتاج كائن `DistributionConfig` الداخلي (لا الغلاف الخارجي) وقيمة `ETag` كقيمة `--if-match`.
 
-### تحديث التوزيع
+### Update the distribution (تحديث التوزيع)
 
 ```bash
 aws cloudfront update-distribution \
@@ -263,7 +263,7 @@ aws cloudfront update-distribution \
   --output json
 ```
 
-### انتظار اكتمال النشر
+### Wait for deployment (انتظار اكتمال النشر)
 
 ```bash
 aws cloudfront wait distribution-deployed \
@@ -273,9 +273,9 @@ aws cloudfront wait distribution-deployed \
 
 يحجب هذا الأمر التنفيذ حتى تتغيّر حالة التوزيع من `InProgress` إلى `Deployed`. قد يستغرق بضع دقائق.
 
-## التحقق في بيئة الإنتاج
+## Verify in Production (التحقق في بيئة الإنتاج)
 
-### التحقق من ترويسات الأمان
+### Check security headers (التحقق من ترويسات الأمان)
 
 ```bash
 curl -I https://d111111abcdef8.cloudfront.net/
@@ -292,7 +292,7 @@ x-frame-options: DENY
 referrer-policy: strict-origin-when-cross-origin
 ```
 
-### التحقق من إعادة التوجيه
+### Check the redirect (التحقق من إعادة التوجيه)
 
 ```bash
 curl -I https://d111111abcdef8.cloudfront.net/old-path
@@ -305,7 +305,7 @@ HTTP/2 301
 location: /new-path
 ```
 
-### التحقق من تمرير المسارات الأخرى
+### Check that other paths pass through (التحقق من تمرير المسارات الأخرى)
 
 ```bash
 curl -I https://d111111abcdef8.cloudfront.net/about
@@ -313,7 +313,7 @@ curl -I https://d111111abcdef8.cloudfront.net/about
 
 المتوقع: استجابة 200 عادية (أو 404 إن لم تكن الصفحة موجودة) مع وجود ترويسات الأمان ودون إعادة توجيه.
 
-## هدف إضافي: سياسة أمان المحتوى
+## Stretch Goal: Content Security Policy (هدف إضافي: سياسة أمان المحتوى)
 
 وسّع دالة ترويسات الأمان لتضمّن ترويسة CSP:
 
@@ -339,7 +339,7 @@ function handler(event) {
 
 بعد تحديث شيفرة الدالة باستخدام `aws cloudfront update-function`، تذكّر أن تنشرها مرة أخرى — فالتحديث لا يغيّر إلا مرحلة `DEVELOPMENT`.
 
-## هدف إضافي: عمليات إعادة توجيه متعددة
+## Stretch Goal: Multiple Redirects (هدف إضافي: عمليات إعادة توجيه متعددة)
 
 استبدل فحص المسار الواحد بخريطة إعادة توجيه:
 
@@ -371,7 +371,7 @@ function handler(event) {
 
 يتوسّع هذا ليشمل أكبر عدد ممكن من عمليات إعادة التوجيه ضمن 10 كيلوبايت.
 
-## التنظيف
+## Cleanup (التنظيف)
 
 لا يمكن حذف دالة CloudFront Function ما دامت مرتبطة بأي توزيع. افصل الارتباط أولًا، وانتظر حتى يصل التوزيع إلى حالة `Deployed`، ثم احذف.
 
