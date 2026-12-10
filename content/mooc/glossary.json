@@ -10,6 +10,12 @@
       "firstSection": "part 1 · 5 conditional statements"
     },
     {
+      "en": "boolean",
+      "ar": "منطقي",
+      "firstPage": "auxiliary--frontmatter-guide",
+      "firstSection": "frontmatter guide"
+    },
+    {
       "en": "Boolean",
       "ar": "المنطقية",
       "firstPage": "part-1--5-conditional-statements",
@@ -26,6 +32,12 @@
       "ar": "قيمة منطقية",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "bug",
+      "ar": "خلل",
+      "firstPage": "part-2--1-programming_terminology",
+      "firstSection": "part 2 · 1 programming terminology"
     },
     {
       "en": "commands",
@@ -46,10 +58,34 @@
       "firstSection": "part 1 · 5 conditional statements"
     },
     {
+      "en": "data type",
+      "ar": "نوع البيانات",
+      "firstPage": "part-2--1-programming_terminology",
+      "firstSection": "part 2 · 1 programming terminology"
+    },
+    {
+      "en": "debugging",
+      "ar": "تنقيح الأخطاء",
+      "firstPage": "part-2--1-programming_terminology",
+      "firstSection": "part 2 · 1 programming terminology"
+    },
+    {
       "en": "f-strings",
       "ar": "السلاسل النصية ذات البادئة f",
       "firstPage": "part-1--3-more-about-variables",
       "firstSection": "part 1 · 3 more about variables"
+    },
+    {
+      "en": "floor function",
+      "ar": "دالة أرضية",
+      "firstPage": "part-2--1-programming_terminology",
+      "firstSection": "part 2 · 1 programming terminology"
+    },
+    {
+      "en": "hard-code",
+      "ar": "تثبيت صريح",
+      "firstPage": "part-2--1-programming_terminology",
+      "firstSection": "part 2 · 1 programming terminology"
     },
     {
       "en": "hard-coding",
@@ -70,6 +106,12 @@
       "firstSection": "part 1 · 2 information from the user"
     },
     {
+      "en": "integer",
+      "ar": "عدد صحيح",
+      "firstPage": "auxiliary--frontmatter-guide",
+      "firstSection": "frontmatter guide"
+    },
+    {
       "en": "integers",
       "ar": "الأعداد الصحيحة",
       "firstPage": "part-1--3-more-about-variables",
@@ -86,6 +128,12 @@
       "ar": "الضرب",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "string",
+      "ar": "سلسلة نصية",
+      "firstPage": "auxiliary--frontmatter-guide",
+      "firstSection": "frontmatter guide"
     },
     {
       "en": "strings",
