@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-function-arguments",
+  "title": "التجسس على وسائط الدوال (Spying on Function Arguments)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tfa-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا التحقق من الوسائط مهم؟",
+      "options": [
+        "لأنه يضمن أن تمر شيفرتك بالبيانات الصحيحة",
+        "لأنه يسرّع التنفيذ",
+        "لأنه يقلّل الحزمة",
+        "لأنه يضيف أنواعًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«من المهام الأساسية التحقق من أن الدوال تُستدعى بالوسائط الصحيحة. يضمن ذلك أن تمر شيفرتك البيان»"
+    },
+    {
+      "id": "tfa-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي ملف يُذكر؟",
+      "options": [
+        "`examples/logjam/src/log.test.js`",
+        "`examples/basic-math`",
+        "`examples/characters`",
+        "`tests/smoke.spec.ts`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إليك كيف تُنشئ جاسوسًا وتتحقق من الوسائط. لنلقِ نظرة على `examples/logjam/src/log.test.js`.»"
+    }
+  ]
+}
