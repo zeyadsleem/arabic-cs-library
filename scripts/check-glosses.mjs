@@ -32,6 +32,7 @@
 // listed and only a miss fails the run.
 
 import fs from 'node:fs';
+import { everyWordPresent } from './lib/gloss-match.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -294,7 +295,12 @@ function checkCourse(course) {
         else result.arabicFirst.push({ page, line: gloss.line, term: gloss.term });
         continue;
       }
-      if (!sourceText.includes(normalize(gloss.term)) && !sourceLoose.includes(loose(gloss.term))) {
+      const termNormalized = normalize(gloss.term);
+      if (
+        !sourceText.includes(termNormalized) &&
+        !sourceLoose.includes(loose(gloss.term)) &&
+        !everyWordPresent(termNormalized, sourceText)
+      ) {
         const key = `${page.split(path.sep).join('/')}::${normalize(gloss.term)}`;
         const reason = allowlist.get(key);
         if (reason) result.excused.push({ page, line: gloss.line, term: gloss.term, reason });
