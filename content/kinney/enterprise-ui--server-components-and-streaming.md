@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/server-components-and-streaming"
 ---
 
-أنظف طريقة لفهم هذه المنظومة هي الفصل بين التنفيذ والتسليم. فمكوّنات **server (الخادم)** (Server Components) تقرّر أي شيفرة تعمل مسبقًا على server. و`'use client'` تحدّد أي الوحدات تنتمي إلى المتصفح. وـ **rendering (التصيير)** من server (SSR) يقرّر هل يحوّل React النتيجة إلى HTML على server. وـ rendering المتدفّق من server يقرّر هل يُرسل ذلك HTML دفعة واحدة أم تدريجيًا، عادةً حول حدود Suspense. ويستطيع React الجمع بين كل هذه، لكنها تحلّ مشكلات مختلفة.
+أنظف طريقة لفهم هذه المنظومة هي الفصل بين التنفيذ والتسليم. فمكوّنات **server (الخادم)** (Server Components) تقرّر أي شيفرة تعمل مسبقًا على server. و`'use client'` تحدّد أي الوحدات تنتمي إلى المتصفح. وـ **render (التصيير)** من server (SSR) يقرّر هل يحوّل React النتيجة إلى HTML على server. وـ rendering المتدفّق من server يقرّر هل يُرسل ذلك HTML دفعة واحدة أم تدريجيًا، عادةً حول حدود Suspense. ويستطيع React الجمع بين كل هذه، لكنها تحلّ مشكلات مختلفة.
 
 وهذا نموذج ذهني مفيد لطلب واحد:
 
