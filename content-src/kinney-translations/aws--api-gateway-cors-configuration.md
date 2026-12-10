@@ -37,7 +37,7 @@ CORS ليس مفهومًا خاصًا بـ API Gateway — إنه آلية أم�
 
 تتعامل HTTP APIs مع طلبات الاستباق تلقائيًا عندما تهيّئ CORS على واجهة API. لا تحتاج إلى إنشاء مسار OPTIONS أو كتابة شيفرة Lambda للرد على طلبات الاستباق. هذه إحدى ميزات HTTP APIs على REST APIs، حيث تتطلّب تهيئة CORS ضبط أساليب OPTIONS على كل مورد.
 
-## Configuring CORS on Your HTTP API (تهيئة CORS على واجهة HTTP API الخاصة بك)
+## Configuring CORS on Your HTTP API (تهيئة CORS على HTTP API)
 
 افتراضيًا، لا تحتوي HTTP API لديك على أي تهيئة CORS. في وحدة التحكم، الانتقال إلى **CORS** في الشريط الجانبي الأيسر يعرض جميع الحقول فارغة — لا أصول مسموحة، ولا أساليب، ولا ترويسات.
 
@@ -124,7 +124,7 @@ await apigw.send(
 );
 ```
 
-## Testing CORS (اختبار إعدادات CORS عمليًا)
+## Testing CORS (اختبار CORS)
 
 بعد تهيئة CORS، اختبر باستخدام `curl` لرؤية الترويسات التي يعيدها API Gateway:
 
