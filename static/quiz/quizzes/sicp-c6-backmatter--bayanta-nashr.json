@@ -1,0 +1,55 @@
+{
+  "id": "sicp/c6-backmatter/bayanta-nashr",
+  "title": "بيانات النشر (Colophon)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fonts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطان المستخدمان لنصّ المتن والعناوين كما يذكر بيانات النشر؟",
+      "options": [
+        "Linux Libertine للمتن وLinux Biolinum للعناوين",
+        "IBM Plex Sans Arabic للمتن وAmiri للعناوين",
+        "Inconsolata للمتن وLinux Libertine للعناوين",
+        "Times للمتن وHelvetica للعناوين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والخطوط المستخدمة هي Linux Libertine لنصّ المتن، وLinux Biolinum للعناوين»"
+    },
+    {
+      "id": "toolchain",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ أداة يُحوَّل مصدر Texinfo إلى HTML؟",
+      "options": [
+        "نسخة معدَّلة من texi2any في حزمة Texinfo 5.1",
+        "MathJax",
+        "Inkscape",
+        "pandoc"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويُحوَّل مصدر Texinfo إلى HTML باستخدام نسخة معدَّلة من أداة `texi2any` في حزمة Texinfo 5.1.»"
+    },
+    {
+      "id": "bookwheel",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "من صمّم آلية عجلة الكتب الظاهرة على صفحة الغلاف، وفي أيّ عام؟",
+      "options": [
+        "أغوستينو راميلي عام 1588",
+        "أندريس رابا عام 1994",
+        "فيليب إتش. بول عام 1588",
+        "راف ليفين عام 1588"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يظهر على صفحة الغلاف آلية عجلة الكتب التي صمّمها أغوستينو راميلي عام 1588»"
+    }
+  ]
+}
