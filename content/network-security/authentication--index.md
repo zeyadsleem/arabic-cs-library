@@ -1,5 +1,5 @@
 ---
-title: "المصادقة والتفويض"
+title: "Chapter 5. Authentication Protocols (المصادقة والتفويض)"
 lang: ar
 source: https://security.systemsapproach.org/authentication.html
 ---
