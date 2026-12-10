@@ -80,7 +80,8 @@ def takeaway(scene: dict) -> str:
     return f"""
 <div class="zone">
   <div class="eyebrow jade">{esc(scene["eyebrow"])}</div>
-  <h1 style="font-size:{scene.get("title_px", 92)}px;margin-top:22px;margin-bottom:40px">{esc(scene["title"])}</h1>
+  {f'<div class="title-en" style="font-family:var(--latin);font-size:{int(scene.get("title_px", 92)*0.42)}px;color:#5f646d;letter-spacing:0.01em;white-space:nowrap;margin-bottom:6px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
+  <h1 style="font-size:{scene.get("title_px", 92)}px;margin-top:{6 if scene.get("title_en") else 22}px;margin-bottom:40px">{esc(scene["title"])}</h1>
   <div class="late">
     {items_html(scene.get("items", []), scene.get("item_px", 38), scene.get("item_pad", 17))}
     {f'<div class="naskh" style="font-size:30px;margin-top:40px;width:1400px;color:#5f646d">{esc(scene["note"])}</div>' if scene.get("note") else ""}
