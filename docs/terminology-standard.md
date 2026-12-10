@@ -132,41 +132,50 @@ enforces with `git diff --exit-code`. If the tree is dirty, the branch that land
 committed stale artifacts: regenerate and commit the result in the next pull request
 rather than leaving `main` broken for everyone else.
 
-## A conversion must not flip a page to English
+## Build rules that constrain a bilingual heading
 
-Converting a heading to `English (عربي)` adds Latin to the page. Some courses
-publish a page as Arabic only when it passes a validity check, and the check
-counts Arabic letters against Latin ones outside code. A heading that is mostly
-a Latin product name with a short Arabic gloss can therefore push a page under
-that threshold, and the page is then published in English: the reader loses the
-Arabic page entirely, which is worse than an Arabic-first heading.
+Three build rules in `scripts/lib/translation-rules.mjs` can refuse a page
+because of its headings. They were written to catch untranslated pages, so they
+were written before headings carried English, and each one has now cost an agent
+a rebuild to discover. The rules and the course that shows each:
 
-The rule: **the Arabic side gets fuller, never the English side shorter.** A
-heading like
+- **Minimum Arabic-letter ratio, 50%** (`ARABIC_RATIO_MINIMUM`). The share of
+  Arabic letters against Latin ones outside code. kinney: 30 of 157 pages in the
+  react dry run flipped to "not valid Arabic" and were published in English,
+  each set off by one or two headings that are mostly a Latin product name, like
+  `### Lighthouse CI Integration (تكامل Lighthouse CI)`.
+- **Maximum run of 20 consecutive Latin words** (`LATIN_RUN_MAXIMUM`). A long
+  English heading, or an English example sentence quoted in a heading, can pass
+  the ratio and still trip this one.
+- **A heading is still English when its Arabic is under a fifth of its letters**
+  (`UNTRANSLATED_ARABIC_SHARE`, with `UNTRANSLATED_HEADING_MINIMUM_WORDS` at 4).
+  A short heading clears the 12-word prose threshold by accident, so headings
+  are judged at four words: `## Removing keys and values from a dictionary` was
+  the line that forced this rule.
 
-```markdown
-### Lighthouse CI Integration (تكامل Lighthouse CI)
-```
-
-is mostly Latin because the product name is, and the Arabic gloss is too thin to
-carry the page. Give the Arabic side the words a reader needs:
+The fix is always a fuller Arabic side, never a shorter English one. Give the
+gloss the words a reader needs:
 
 ```markdown
 ### Lighthouse CI Integration (تكامل Lighthouse CI مع خط النشر)
 ```
 
-and never shorten the English to make the ratio pass.
+A page that flips to English is a failed conversion, not a style choice, and no
+heading count shows it: the gate reads headings, the build reads ratios, and the
+two never meet. So `scripts/prepush.sh` runs the course's own validity check for
+every course the push touches, and a page that flips fails the push.
 
-This is a failed conversion, not a style choice, and no heading count shows it:
-the gate reads headings, the build reads ratios, and the two never meet. So the
-course's own validity check runs in `scripts/prepush.sh` for every course the
-push touches, and a page that flips to English fails the push.
+**When the heading rule and a build rule collide on a page with almost no
+prose, the build rule gets the exemption.** A page that is a title and two
+sentences cannot carry a 50% Arabic ratio once its headings are bilingual, and
+its purpose is not to prove translation. The exemption belongs in the builder,
+for genuinely short structural pages, not in a shortened English that drops what
+the source says.
 
 Courses with a validity check that can flip a page: `kinney`, `mooc`,
-`tanstack-router`, `tanstack-form` (all through
-`validatePageTranslation` in `scripts/lib/translation-rules.mjs`). The rest
-publish whatever the translation says, so a heading conversion there cannot flip
-a page silently, but nothing checks their Arabic either: read the pages you
+`tanstack-router`, `tanstack-form` (all through `validatePageTranslation`). The
+rest publish whatever the translation says, so a heading conversion there cannot
+flip a page silently, but nothing checks their Arabic either: read the pages you
 change.
 
 ## The glossary
