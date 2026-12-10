@@ -194,7 +194,13 @@ def main(argv=None):
     if has_audio:
         audio_path = narration_track(clips, scene_list, durations, work)
 
-    video_path = os.path.join(out_dir, f"{spec['id'].split('/')[-1]}.mp4")
+    # A re-render must never land on the filename the uploader already has: a
+    # replacement is only safe when the new file is obviously new.
+    stem = spec["id"].split("/")[-1]
+    version = spec.get("version")
+    if version:
+        stem = f"{stem}-v{version}"
+    video_path = os.path.join(out_dir, f"{stem}.mp4")
     poster_cfg = spec.get("poster") or {}
     poster_index = poster_cfg.get("scene", 0)
     assemble.build(built, audio_path, video_path, work,
@@ -210,8 +216,8 @@ def main(argv=None):
         cursor += dur
     pauses = caps.detect_silences(audio_path) if audio_path else []
     cue_list = caps.build_cues(paragraphs, pauses)
-    vtt_path = os.path.join(out_dir, f"{spec['id'].split('/')[-1]}.ar.vtt")
-    srt_path = os.path.join(out_dir, f"{spec['id'].split('/')[-1]}.ar.srt")
+    vtt_path = os.path.join(out_dir, f"{stem}.ar.vtt")
+    srt_path = os.path.join(out_dir, f"{stem}.ar.srt")
     open(vtt_path, "w", encoding="utf-8").write(caps.to_vtt(cue_list))
     open(srt_path, "w", encoding="utf-8").write(caps.to_srt(cue_list))
 
@@ -245,6 +251,7 @@ def main(argv=None):
     failures = {k: v for k, v in report["gates"].items() if v}
     report["status"] = "pass" if not failures else "fail"
     report["provenance"] = provenance.collect(spec, args.spec)
+    report["version"] = version or 1
 
     report_path = os.path.join(out_dir, "qc.json")
     with open(report_path, "w", encoding="utf-8") as fh:
