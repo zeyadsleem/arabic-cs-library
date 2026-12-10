@@ -181,7 +181,7 @@ function usage(message) {
 }
 
 const args = process.argv.slice(2);
-const flags = { all: false, json: false, summary: false, gate: false, staged: false, selfTest: false, limit: 25 };
+const flags = { all: false, json: false, summary: false, gate: false, staged: false, selfTest: false, writeBaseline: false, limit: 25 };
 const positional = [];
 for (let i = 0; i < args.length; i += 1) {
   const arg = args[i];
@@ -191,6 +191,10 @@ for (let i = 0; i < args.length; i += 1) {
   else if (arg === '--gate') flags.gate = true;
   else if (arg === '--staged') flags.staged = true;
   else if (arg === '--self-test') flags.selfTest = true;
+  else if (arg === '--write-baseline') {
+    flags.writeBaseline = true;
+    flags.all = true;
+  }
   else if (arg === '--limit') flags.limit = Number(args[++i]);
   else if (arg.startsWith('-')) usage(`Unknown option ${arg}`);
   else positional.push(arg);
@@ -526,6 +530,48 @@ function pagesOf(course) {
   return out;
 }
 
+// The baseline is the welded damage that already exists, page by page and
+// boundary by boundary. It may only ever shrink: the gate fails anything not in
+// it, prints what is in it so the page's owner repairs it in the same push, and
+// refuses to write a larger file than the one it found. An addition needs a
+// written reason in the pull request that adds it, which is the whole point.
+const baselinePath = path.join(root, 'scripts/foreign-token-baseline.json');
+
+function loadBaseline() {
+  if (!fs.existsSync(baselinePath)) return { pages: {}, total: 0 };
+  const raw = JSON.parse(fs.readFileSync(baselinePath, 'utf8'));
+  const pages = raw.pages || {};
+  let total = 0;
+  for (const tokens of Object.values(pages)) {
+    for (const count of Object.values(tokens)) total += count;
+  }
+  return { pages, total };
+}
+
+function shapeOf(label) {
+  // Any reported tatweel boundary is the article family: the four particles are
+  // exempt, so what is left is \u0627\u0644\u0640 with or without a preposition in front.
+  if (label.includes(TATWEEL)) return 'article';
+  if (/[-\u2010\u2011]/.test(label)) return 'hyphen';
+  return 'adjacency';
+}
+
+function fixHint(shape) {
+  if (shape === 'article') return 'put a space after the article: \u0627\u0644\u0640 word';
+  if (shape === 'hyphen') return 'space the hyphen, or write the unit in Arabic';
+  return 'separate the Arabic and the Latin with a space';
+}
+
+function countsByPage(hits) {
+  const pages = {};
+  for (const hit of hits) {
+    if (hit.kind !== 'welded') continue;
+    pages[hit.page] = pages[hit.page] || {};
+    pages[hit.page][hit.token] = (pages[hit.page][hit.token] || 0) + 1;
+  }
+  return pages;
+}
+
 // The shapes the gate has to see, and the ones it has to leave alone. Run by
 // prepush before the staged scan, so the rule is proved on every push rather
 // than asserted in a comment.
@@ -624,34 +670,55 @@ if (flags.staged) {
   }
 
   const excused = new Set(allowlistEntries().map((entry) => `${entry.page}\u0000${entry.token}`));
-  const weldedHits = [];
+  const baseline = loadBaseline();
+  const newWelds = [];
+  const knownWelds = [];
   const reportHits = [];
   for (const page of pages) {
-    const parts = page.split('/');
-    const course = parts[1];
+    const course = page.split('/')[1];
     const result = foreignTokensIn(path.join(root, page), course);
+    const seen = new Map();
     for (const hit of result.hits) {
-      if (hit.kind === 'welded') {
-        if (excused.has(`${hit.page}\u0000${hit.token}`)) continue;
-        weldedHits.push(hit);
-      } else {
+      if (hit.kind !== 'welded') {
         reportHits.push(hit);
+        continue;
       }
+      if (excused.has(`${hit.page}\u0000${hit.token}`)) continue;
+      const allowed = (baseline.pages[hit.page] || {})[hit.token] || 0;
+      const already = seen.get(hit.token) || 0;
+      seen.set(hit.token, already + 1);
+      if (already < allowed) knownWelds.push(hit);
+      else newWelds.push(hit);
     }
   }
 
   console.log(
-    `Foreign tokens on ${pages.length} staged page(s): ${weldedHits.length} welded, ${reportHits.length} reported (free-standing words and wedged English function words are a report line, not a gate).`
+    `Foreign tokens on ${pages.length} staged page(s): ${newWelds.length} new welded, ${knownWelds.length} already in the baseline, ` +
+      `${reportHits.length} reported (free-standing words and wedged function words are a report line, not a gate). Baseline total: ${baseline.total}.`
   );
-  for (const hit of weldedHits) {
-    console.log(`  ${hit.page}:${hit.line}  ${hit.token}  ${hit.excerpt}`);
-  }
-  if (weldedHits.length) {
+
+  if (knownWelds.length) {
     console.log('');
-    console.log('A Latin fragment welded to Arabic letters is left behind by an edit inside the');
-    console.log('Arabic sentence. Repair the sentence so the Arabic reads as it did before, or,');
-    console.log('for a name or unit that belongs there, record it in scripts/foreign-token-allowlist.json');
-    console.log('with the page, the token and the reason.');
+    console.log('Already in the baseline. Pre-existing damage, not caused by this push, but it is on a');
+    console.log('page you are touching: repair it here and the baseline shrinks. Never add to the baseline.');
+    for (const hit of knownWelds) {
+      const shape = shapeOf(hit.token);
+      console.log(`  ${hit.page}:${hit.line}  ${shape}  ${hit.token}  -> ${fixHint(shape)}`);
+    }
+  }
+
+  if (newWelds.length) {
+    console.log('');
+    console.log('New welded boundaries. These fail the push:');
+    for (const hit of newWelds) {
+      const shape = shapeOf(hit.token);
+      console.log(`  ${hit.page}:${hit.line}  ${shape}  ${hit.token}  ${hit.excerpt}`);
+    }
+    console.log('');
+    console.log('A Latin fragment welded to Arabic is left behind by an edit inside the Arabic');
+    console.log('sentence. Repair the sentence so the Arabic reads as it did before. For a name or');
+    console.log('unit that legitimately sits against Arabic, record it in');
+    console.log('scripts/foreign-token-allowlist.json with the page, the token and the reason.');
     process.exit(1);
   }
   process.exit(0);
@@ -683,6 +750,58 @@ for (const course of courses) {
   all.push(...hits);
 }
 
+// Writing the baseline: current counts, but never a larger file than the one
+// already committed. A page or a boundary that is not in the file yet, or that
+// has grown, is an addition, and additions are refused here so they have to be
+// argued for in a pull request instead of slipped in by regenerating.
+if (flags.writeBaseline) {
+  const current = countsByPage(all);
+  // The very first run creates the file; every run after it may only shrink it.
+  const first = !fs.existsSync(baselinePath);
+  const existing = loadBaseline();
+  const additions = [];
+  for (const [page, tokens] of Object.entries(current)) {
+    for (const [token, count] of Object.entries(tokens)) {
+      const before = (existing.pages[page] || {})[token] || 0;
+      if (count > before) additions.push({ page, token, before, after: count });
+    }
+  }
+  if (additions.length && !first) {
+    console.error('Refusing to grow the baseline. These are new boundaries:');
+    for (const entry of additions) {
+      console.error(`  ${entry.page}  ${entry.token}  ${entry.before} -> ${entry.after}`);
+    }
+    console.error('');
+    console.error('Repair them instead. An addition to scripts/foreign-token-baseline.json needs a');
+    console.error('written reason in the pull request that adds it.');
+    process.exit(1);
+  }
+  const ordered = {};
+  let total = 0;
+  for (const page of Object.keys(current).sort()) {
+    const tokens = {};
+    for (const token of Object.keys(current[page]).sort()) {
+      tokens[token] = current[page][token];
+      total += current[page][token];
+    }
+    ordered[page] = tokens;
+  }
+  fs.writeFileSync(
+    baselinePath,
+    JSON.stringify(
+      {
+        note: 'Welded boundaries that already existed when the gate was introduced. This file may only shrink: the gate fails anything not listed here, and regenerating it refuses to add a page, a boundary or a count. An addition needs a written reason in the pull request that adds it.',
+        total,
+        pages: ordered,
+      },
+      null,
+      2
+    ) + '\n'
+  );
+  console.log(`Baseline written: ${total} boundaries on ${Object.keys(ordered).length} pages (was ${existing.total}).`);
+  process.exit(0);
+}
+
 if (flags.json) {
   console.log(JSON.stringify({ total: all.length, courses: byCourse, skippedPages, hits: all }, null, 2));
   process.exit(flags.gate && all.length ? 1 : 0);
@@ -693,7 +812,7 @@ if (flags.summary) {
   const wedged = all.filter((hit) => hit.kind === 'function-word').length;
   console.log(
     `Latin words in Arabic prose that do not belong there: ${all.length} (${welded} welded, ${wedged} wedged function words, ` +
-      `${all.length - welded - wedged} free-standing; report only)`
+      `${all.length - welded - wedged} free-standing; baseline ${loadBaseline().total}; report only)`
   );
   process.exit(flags.gate && all.length ? 1 : 0);
 }

@@ -1,0 +1,543 @@
+{
+  "note": "Welded boundaries that already existed when the gate was introduced. This file may only shrink: the gate fails anything not listed here, and regenerating it refuses to add a page, a boundary or a count. An addition needs a written reason in the pull request that adds it.",
+  "total": 510,
+  "pages": {
+    "content/500-lines/ci--index.md": {
+      "commit": 1
+    },
+    "content/500-lines/functionalDB--index.md": {
+      "bibsr": 1,
+      "cardinality": 1,
+      "operand": 2,
+      "الـdatom": 17,
+      "الـdatoms": 3,
+      "والـdatoms": 1
+    },
+    "content/500-lines/image-filters--index.md": {
+      "little": 1,
+      "الـalpha": 1
+    },
+    "content/500-lines/pedometer--index.md": {
+      "Lorraine": 1
+    },
+    "content/algorithms-unplugged/ch24_majority--index.md": {
+      "Adam": 1
+    },
+    "content/aosabook/v1-bash--index.md": {
+      "bash": 1
+    },
+    "content/aosabook/v1-hdfs--index.md": {
+      "cedure": 1,
+      "gazillions": 1
+    },
+    "content/aosabook/v1-violet--index.md": {
+      "Inkscape": 1
+    },
+    "content/aosabook/v1-vistrails--index.md": {
+      "ميتا-Python": 1
+    },
+    "content/aosabook/v2-distsys--index.md": {
+      "Chuck": 1
+    },
+    "content/aosabook/v2-git--index.md": {
+      "DAG": 3,
+      "VCS": 2
+    },
+    "content/aosabook/v2-matplotlib--index.md": {
+      "الـAxes": 1
+    },
+    "content/aosabook/v2-yesod--index.md": {
+      "MongoDB": 1,
+      "الـCSS": 1
+    },
+    "content/backend-first-principles/devops--orchestration.md": {
+      "pod": 1
+    },
+    "content/backend-first-principles/openapi--index.md": {
+      "API": 1
+    },
+    "content/crafting-interpreters/a-map-of-the-territory--index.md": {
+      "الـtranspilers": 1
+    },
+    "content/crafting-interpreters/calls-and-functions--index.md": {
+      "finished": 1
+    },
+    "content/crafting-interpreters/classes--index.md": {
+      "الجلب-get": 1,
+      "الصنف-class": 1,
+      "الضبط-set": 1,
+      "تعبير-this": 1
+    },
+    "content/crafting-interpreters/control-flow--index.md": {
+      "جملة-if": 1,
+      "جملة-while": 1
+    },
+    "content/crafting-interpreters/functions--index.md": {
+      "جملة-return": 1
+    },
+    "content/crafting-interpreters/garbage-collection--index.md": {
+      "include": 1
+    },
+    "content/crafting-interpreters/hash-tables--index.md": {
+      "include": 1
+    },
+    "content/crafting-interpreters/inheritance--index.md": {
+      "الفائق-super": 1
+    },
+    "content/crafting-interpreters/jumping-back-and-forth--index.md": {
+      "حلقات-for": 1
+    },
+    "content/crafting-interpreters/parsing-expressions--index.md": {
+      "الملتبسة-but": 1
+    },
+    "content/crafting-interpreters/representing-code--index.md": {
+      "التي-given": 1,
+      "الـtokens": 1
+    },
+    "content/crafting-interpreters/resolving-and-binding--index.md": {
+      "بال-simple": 1
+    },
+    "content/crafting-interpreters/scanning--index.md": {
+      "tj": 1
+    },
+    "content/crafting-interpreters/scanning-on-demand--index.md": {
+      "deal": 1,
+      "stuffing": 1,
+      "الـDFA": 1,
+      "الـDFa": 1,
+      "الـREPL": 1,
+      "الـVM": 1,
+      "الـcompiler": 2,
+      "الـlexeme": 1,
+      "الـscanner": 2,
+      "الـscanning": 1,
+      "الـtokens": 1,
+      "الـtrie": 1,
+      "الـtries": 1,
+      "والـREPL": 1
+    },
+    "content/crafting-interpreters/statements-and-state--index.md": {
+      "Lox": 1,
+      "SML": 1,
+      "الـREPL": 3,
+      "الكتلة-block": 1,
+      "يح-suited": 1
+    },
+    "content/crypto-101/hash-functions--index.md": {
+      "SHA-3": 1
+    },
+    "content/crypto-101/message-authentication-codes--index.md": {
+      "بادئة-MAC": 6
+    },
+    "content/db-performance-at-scale/ch04--index.md": {
+      "k-": 1
+    },
+    "content/db-performance-at-scale/ch07--index.md": {
+      "والـgossip": 1
+    },
+    "content/discrete-math/ch_counting--secadvpie.md": {
+      "الـDodgeball": 1
+    },
+    "content/discrete-math/ch_counting--seccounting-combine-outcomes.md": {
+      "become": 1
+    },
+    "content/discrete-math/ch_counting--seccounting-multisets.md": {
+      "ouin": 1
+    },
+    "content/discrete-math/ch_logic--seclogic-conc.md": {
+      "Body": 2
+    },
+    "content/discrete-math/ch_logic--seclogic-statements.md": {
+      "warf": 11
+    },
+    "content/discrete-math/ch_sequences--secseq-polynomial.md": {
+      "Across": 1,
+      "Portug": 1,
+      "Those": 1,
+      "fr": 1,
+      "summands": 1
+    },
+    "content/dive-into-systems/c11-memhierarchy--index.md": {
+      "Cartridge": 1
+    },
+    "content/dive-into-systems/c12-codeopt--index.md": {
+      "pointer": 1,
+      "premature": 1
+    },
+    "content/game-programming-patterns/architecture-performance-and-games--index.md": {
+      "Backup": 1,
+      "Things": 1
+    },
+    "content/game-programming-patterns/bytecode--index.md": {
+      "fly": 1
+    },
+    "content/game-programming-patterns/data-locality--index.md": {
+      "IT": 1,
+      "complex": 1,
+      "snippet": 1,
+      "usage": 1,
+      "ستبدل-shebang": 1
+    },
+    "content/game-programming-patterns/event-queue--index.md": {
+      "considered": 1
+    },
+    "content/game-programming-patterns/game-loop--index.md": {
+      "games": 1
+    },
+    "content/game-programming-patterns/observer--index.md": {
+      "eleg": 1
+    },
+    "content/game-programming-patterns/service-locator--index.md": {
+      "Research": 1,
+      "Things": 1,
+      "talked": 1,
+      "will": 1
+    },
+    "content/go-production/go--documentation.md": {
+      "DB": 1
+    },
+    "content/hpbn/building-blocks-of-udp--index.md": {
+      "RFC-": 1
+    },
+    "content/hpbn/http2--index.md": {
+      "Bulk": 1,
+      "Cleanup": 1,
+      "Priority": 1,
+      "indicated": 1
+    },
+    "content/introtcs/lec_01_introduction--index.md": {
+      "pta": 1
+    },
+    "content/introtcs/lec_10_efficient_alg--index.md": {
+      "OR": 2
+    },
+    "content/kinney/aws--cost-monitoring-and-budget-alarms.md": {
+      "GB-": 3
+    },
+    "content/kinney/aws--dynamodb-tables-and-keys.md": {
+      "الـGSI": 2
+    },
+    "content/kinney/aws--edge-compute-comparison.md": {
+      "GB-": 2
+    },
+    "content/kinney/aws--end-to-end-scratch-lab-api-solution.md": {
+      "الـAPI": 2
+    },
+    "content/kinney/aws--lambda-cold-starts-and-performance.md": {
+      "GB-": 1
+    },
+    "content/kinney/aws--security-review-checklist.md": {
+      "GB-": 1
+    },
+    "content/kinney/enterprise-ui--frontend-security.md": {
+      "الـBFF": 1,
+      "الـnonce": 10,
+      "الـnonces": 2,
+      "بالـnonces": 1
+    },
+    "content/kinney/enterprise-ui--github-actions.md": {
+      "GitHub": 1
+    },
+    "content/kinney/enterprise-ui--mock-service-worker.md": {
+      "MSW": 1
+    },
+    "content/kinney/enterprise-ui--nanostores.md": {
+      "Nanostores": 1,
+      "Redux": 1
+    },
+    "content/kinney/enterprise-ui--organizational-patterns-and-team-topology.md": {
+      "الـBFF": 1
+    },
+    "content/kinney/enterprise-ui--performance-budgets.md": {
+      "webpack": 1
+    },
+    "content/kinney/enterprise-ui--rspack-webpack-and-vite.md": {
+      "Rspack": 1,
+      "webpack": 2
+    },
+    "content/kinney/enterprise-ui--server-components-and-streaming.md": {
+      "React": 1
+    },
+    "content/kinney/enterprise-ui--server-rendering-across-frameworks.md": {
+      "الـDOM": 1,
+      "الـcomposable": 1
+    },
+    "content/kinney/python-ai--decoders.md": {
+      "الـLogits": 1
+    },
+    "content/kinney/react-performance--identity-stability-props.md": {
+      "React": 1
+    },
+    "content/kinney/react-typescript--forwardref-memo-and-displayname.md": {
+      "API": 1
+    },
+    "content/kinney/react-typescript--styling-csstype-and-css-modules.md": {
+      "An": 1
+    },
+    "content/kinney/self-testing-ai-agents--api-and-ui-hybrid-tests.md": {
+      "client": 1
+    },
+    "content/kinney/self-testing-ai-agents--fixtures-worker-scoped-test-scoped.md": {
+      "fixture": 1,
+      "test-scoped": 1
+    },
+    "content/kinney/self-testing-ai-agents--lab-wrap-a-custom-verification-mcp.md": {
+      "الـSDK": 1
+    },
+    "content/kinney/self-testing-ai-agents--lint-and-types-as-guardrails.md": {
+      "الـPR": 2
+    },
+    "content/kinney/self-testing-ai-agents--playwright-trace-viewer.md": {
+      "viewer": 1,
+      "وللـCI": 1
+    },
+    "content/kinney/self-testing-ai-agents--reading-a-trace.md": {
+      "الـfixtures": 1
+    },
+    "content/kinney/self-testing-ai-agents--recording-hars-for-network-isolation.md": {
+      "HAR": 1,
+      "matching": 1,
+      "replay": 1
+    },
+    "content/kinney/self-testing-ai-agents--the-second-opinion.md": {
+      "review": 3
+    },
+    "content/kinney/tailwind--clsx-and-tailwind-merge.md": {
+      "utility-": 1
+    },
+    "content/kinney/tailwind--truncation-and-wrapping.md": {
+      "الـCJK": 1
+    },
+    "content/kinney/visual-studio-code--vscode-snippets.md": {
+      "Visual": 1
+    },
+    "content/mathematics-for-cs/ch06-state-machines--sec-they-all-live-happily-ever-after.md": {
+      "Brad": 1
+    },
+    "content/mathematics-for-cs/ch12-simple-graphs--sec-forests-and-trees.md": {
+      "الـMST": 1
+    },
+    "content/missing-semester/agentic-coding--index.md": {
+      "الـvibe": 1,
+      "بالـvibe": 1
+    },
+    "content/missing-semester/beyond-code--index.md": {
+      "الـvibecoding": 1
+    },
+    "content/missing-semester/version-control--index.md": {
+      "commit": 1,
+      "الـblob": 1,
+      "الـcommit": 4,
+      "الـcommits": 6,
+      "الـtree": 5,
+      "بالـblob": 1,
+      "والـcommit": 1,
+      "والـtree": 1
+    },
+    "content/mit-6100l/lecture-01--transcript.md": {
+      "الـhandout": 1,
+      "الـhandouts": 1
+    },
+    "content/mit-6100l/lecture-05--transcript.md": {
+      "الـshell": 1,
+      "فمن-obviously": 1
+    },
+    "content/mit-6100l/lecture-16--notes.md": {
+      "سكوبي-doo": 1
+    },
+    "content/mit-6100l/problem-sets--ps5.md": {
+      "الـLSB": 6,
+      "الـLSBs": 1,
+      "الـPDF": 2,
+      "والـLSB": 1
+    },
+    "content/network-security/systems--index.md": {
+      "Basically": 1
+    },
+    "content/networks-systems-approach/ch01--index.md": {
+      "HTTP": 1,
+      "IP": 1,
+      "Larry": 1,
+      "TCP": 2
+    },
+    "content/networks-systems-approach/ch02--index.md": {
+      "EPC": 1
+    },
+    "content/networks-systems-approach/ch03--index.md": {
+      "والـoffset": 1
+    },
+    "content/networks-systems-approach/ch04--index.md": {
+      "DVMRP": 1,
+      "IPv6": 1
+    },
+    "content/networks-systems-approach/ch06--index.md": {
+      "RTT": 1,
+      "الـRSpec": 1,
+      "الـRTT": 1,
+      "فالـRSpec": 1,
+      "والـTSpec": 1
+    },
+    "content/networks-systems-approach/ch07--index.md": {
+      "الـMPEG": 1,
+      "الـURL": 1,
+      "الـURLs": 1,
+      "الـXSD": 7,
+      "بالـURL": 1
+    },
+    "content/networks-systems-approach/ch08--index.md": {
+      "الـHMAC": 1
+    },
+    "content/networks-systems-approach/ch09--index.md": {
+      "الـURI": 2,
+      "الـURL": 3,
+      "الـVPNs": 3,
+      "والـURI": 1,
+      "وكالـVPNs": 1
+    },
+    "content/ocaml-cs3110/intro--index.md": {
+      "OCaml": 1
+    },
+    "content/ocaml-manual/ch09--index.md": {
+      "OCaml": 2
+    },
+    "content/ocaml-manual/ch24--index.md": {
+      "رمز-let": 1
+    },
+    "content/ocaml-manual/ch27--index.md": {
+      "شبه-OCaml": 1
+    },
+    "content/open-data-structures/13_Data_Structures_Integers--index.md": {
+      "الـTreap": 12,
+      "بالـTreap": 2,
+      "للـTreap": 1
+    },
+    "content/open-data-structures/7_Random_Binary_Search_Tree--index.md": {
+      "الـTreap": 24,
+      "الـtreap": 7,
+      "للـTreap": 2
+    },
+    "content/open-workbook-cryptology/ch02--index.md": {
+      "Alice": 1,
+      "Eve": 2
+    },
+    "content/ostep/cpu-sched-mlfq--index.md": {
+      "time": 1
+    },
+    "content/ostep/dist-afs--index.md": {
+      "الـFID": 1
+    },
+    "content/ostep/dist-nfs--index.md": {
+      "memory": 1
+    },
+    "content/ostep/file-intro--index.md": {
+      "الـinode": 19
+    },
+    "content/ostep/file-lfs--index.md": {
+      "performance": 1,
+      "الـCR": 8,
+      "الـimap": 13,
+      "بالـRAID": 1,
+      "فالـimap": 2,
+      "للـCR": 1,
+      "للـimap": 1,
+      "والـimap": 1
+    },
+    "content/ostep/file-raid--index.md": {
+      "الـRAID": 48,
+      "فالـRAID": 5,
+      "فالـRAID-0": 1,
+      "فالـRAID-5": 2,
+      "للـRAID": 3,
+      "والـRAID": 2
+    },
+    "content/ostep/security-access--index.md": {
+      "Linux": 1
+    },
+    "content/ostep/threads-cv--index.md": {
+      "الـif": 1
+    },
+    "content/ostep/threads-locks--index.md": {
+      "الـfutex": 1
+    },
+    "content/ostep/vm-beyondphys--index.md": {
+      "operating": 1
+    },
+    "content/ostep/vm-complete--index.md": {
+      "الـTLB": 1
+    },
+    "content/ostep/vm-dialogue--index.md": {
+      "الـDRAM": 1,
+      "الـTLB": 1
+    },
+    "content/patterns-dev/react--react-2026.md": {
+      "الـSSR": 1,
+      "للـSSR": 1
+    },
+    "content/patterns-dev/vanilla--import-on-interaction.md": {
+      "الـfacade": 2,
+      "للـfacades": 1,
+      "للـpicker": 1
+    },
+    "content/sicp/c0-frontmatter--taqdimah.md": {
+      "Pascal": 1
+    },
+    "content/sicp/c1-building-abstractions-with-procedures--1-2.md": {
+      "algorithm": 2,
+      "argument": 2,
+      "input": 2,
+      "procedure": 3,
+      "state": 1,
+      "value": 1,
+      "variable": 1,
+      "variables": 1
+    },
+    "content/sicp/c1-building-abstractions-with-procedures--index.md": {
+      "operands": 1,
+      "operators": 1
+    },
+    "content/sicp/c3-modularity-objects-and-state--3-5.md": {
+      "Reason": 1
+    },
+    "content/sicp/c4-metalinguistic-abstraction--4-4.md": {
+      "isp": 1,
+      "كالـLisp": 1
+    },
+    "content/tanstack-router/router--adding-pagination.md": {
+      "الـloader": 7,
+      "للـloader": 1
+    },
+    "content/tanstack-router/router--loader-functions-posts-page.md": {
+      "الـloader": 6
+    },
+    "content/use-the-index-luke/sql-explain-plan-mysql-operations--index.md": {
+      "const": 1
+    },
+    "content/use-the-index-luke/sql-explain-plan-oracle-operations--index.md": {
+      "BY": 1,
+      "JOIN": 1,
+      "SCAN": 1,
+      "STOPKEY": 1
+    },
+    "content/use-the-index-luke/sql-explain-plan-postgresql-operations--index.md": {
+      "Key": 1,
+      "Limit": 1,
+      "Loops": 1
+    },
+    "content/use-the-index-luke/sql-explain-plan-sql-server-operations--index.md": {
+      "Loops": 1,
+      "Sort": 1,
+      "Top": 1
+    },
+    "content/use-the-index-luke/sql-explain-plan-sqlbase-operations--index.md": {
+      "scan": 1
+    },
+    "content/use-the-index-luke/sql-join-hash-join-partial-objects--index.md": {
+      "Java": 1,
+      "الـDTO": 1,
+      "وللـDTO": 1
+    },
+    "content/use-the-index-luke/sql-join-nested-loops-join-n1-problem--index.md": {
+      "Java": 2
+    }
+  }
+}
