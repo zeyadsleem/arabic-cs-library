@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 16 Native-code compilation (ocamlopt) (الترجمة إلى الشيفرة الأصلية)
+# 16 Native-code compilation (ocamlopt) (الفصل 16: الترجمة إلى الشيفرة الأصلية (ocamlopt))
 
 يصف هذا الفصل مترجم OCaml عالي الأداء للشيفرة الأصلية `ocamlopt`، الذي يترجم ملفات OCaml المصدرية إلى ملفات كائنات بالشيفرة الأصلية، ثم يربط ملفات الكائنات هذه لإنتاج ملفات تنفيذية مستقلة.
 

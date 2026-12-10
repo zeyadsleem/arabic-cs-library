@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 24 Optimisation with Flambda (التحسين باستخدام Flambda)
+# 24 Optimisation with Flambda (الفصل 24: التحسين باستخدام Flambda)
 
 ## 24.1 Overview (نظرة عامة)
 

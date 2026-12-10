@@ -4,7 +4,7 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_coloring.html
 ---
 
-## 2.5 Coloring (التلوين)
+## 2.5 Coloring (القسم 2.5 التلوين)
 
 ### Objectives (الأهداف)
 
@@ -35,7 +35,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_coloring.html
 
 وهدفنا في هذا القسم هو أن نرى كيف يمكن استعمالُ تلوين الرسوم البيانية لحلّ بعض المسائل، وأن نفهم بعض الخصائص الأساسيّة للتلوين.
 
-#### Preview Activity (نشاط تمهيدي)
+#### Preview Activity (ورقة العمل: نشاط تمهيدي)
 لكلّ رسمٍ بياني أدناه:
 
 - أوجد تلوينَ رؤوسٍ سليمًا باستعمال عددٍ ما من الألوان. أي: لوّن الرؤوس باستعمال أيّ عددٍ من الألوان، على أن لا يتشارك أيّ زوجٍ من الرؤوس المتجاورة اللونَ نفسه.
@@ -212,7 +212,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_coloring.html
 
 ما الأسئلةُ التي تدور في ذهنك بعد قراءة هذا القسم؟ اكتب سؤالًا واحدًا على الأقلّ عن محتوى هذا القسم يثيرُ اهتمامك.
 
-### Practice Problems (مسائل تدريبية)
+### Practice Problems (تمارين: مسائل تدريبية)
 
 #### 1.
 
@@ -274,7 +274,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_coloring.html
 | ![رسمٌ بيانيٌّ لإيجاد عدده اللوني](/images/discrete-math/sec_coloring-webwork-66-image-3.png) |  |
 |  |  |
 
-### Additional Exercises (تمارين إضافية)
+### Additional Exercises (تمارين: تمارين إضافية)
 
 #### 1.
 

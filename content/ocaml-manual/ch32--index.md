@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 32 The unix library: Unix system calls (مكتبة unix: نداءات نظام Unix)
+# 32 The unix library: Unix system calls (الفصل 32: مكتبة unix: نداءات نظام Unix)
 
 تتيح مكتبة `unix` لبرامج OCaml استعمال كثير من نداءات نظام Unix ودوال المكتبة المتصلة بالنظام. ويصف هذا الفصل بإيجاز الدوال التي توفّرها. وارجع إلى القسمين 2 و3 من دليل Unix لمزيد من التفاصيل عن سلوك هذه الدوال.
 
