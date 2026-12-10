@@ -268,6 +268,12 @@
       "firstSection": "6.1"
     },
     {
+      "en": "dirty bit",
+      "ar": "بت الاتّساخ",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.3"
+    },
+    {
       "en": "disk",
       "ar": "القرص",
       "firstPage": "intro--index",
@@ -520,6 +526,12 @@
       "firstSection": "6.1"
     },
     {
+      "en": "linear page table",
+      "ar": "جدول الصفحات الخطي",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.3"
+    },
+    {
       "en": "load imbalance",
       "ar": "اختلال الحمل",
       "firstPage": "cpu-sched-multi--index",
@@ -641,6 +653,12 @@
       "firstSection": "7.4"
     },
     {
+      "en": "offset",
+      "ar": "إزاحة",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.1"
+    },
+    {
       "en": "operating system",
       "ar": "نظام التشغيل",
       "firstPage": "preface--index",
@@ -671,10 +689,40 @@
       "firstSection": "7.7"
     },
     {
+      "en": "page",
+      "ar": "صفحة",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.1"
+    },
+    {
       "en": "page fault",
       "ar": "خطأ صفحة",
       "firstPage": "preface--index",
       "firstSection": "preface"
+    },
+    {
+      "en": "page frame",
+      "ar": "إطار صفحة",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.1"
+    },
+    {
+      "en": "page table",
+      "ar": "جدول الصفحات",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18"
+    },
+    {
+      "en": "page table entry (PTE)",
+      "ar": "مدخل جدول الصفحات",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.2"
+    },
+    {
+      "en": "page-table base register (PTBR)",
+      "ar": "سجل قاعدة جدول الصفحات",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.4"
     },
     {
       "en": "paging",
@@ -725,6 +773,12 @@
       "firstSection": "chapter 3 dialogue"
     },
     {
+      "en": "physical frame number (PFN)",
+      "ar": "رقم الإطار المادي",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.3"
+    },
+    {
       "en": "physical memory",
       "ar": "الذاكرة المادية",
       "firstPage": "intro--index",
@@ -771,6 +825,12 @@
       "ar": "الاستباقية",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.4"
+    },
+    {
+      "en": "present bit",
+      "ar": "بت الحضور",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.3"
     },
     {
       "en": "priority",
@@ -891,6 +951,12 @@
       "ar": "توجيه",
       "firstPage": "cpu-api--index",
       "firstSection": "5.4"
+    },
+    {
+      "en": "reference bit",
+      "ar": "بت المرجع",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.3"
     },
     {
       "en": "register",
@@ -1287,6 +1353,12 @@
       "ar": "نظام الذاكرة الافتراضية",
       "firstPage": "dialogue-threeeasy--index",
       "firstSection": "chapter 1 dialogue"
+    },
+    {
+      "en": "virtual page number (VPN)",
+      "ar": "رقم الصفحة الافتراضية",
+      "firstPage": "vm-paging--index",
+      "firstSection": "18.1"
     },
     {
       "en": "virtual runtime",
