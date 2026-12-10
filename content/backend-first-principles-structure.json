@@ -394,6 +394,35 @@
           "order": 1
         }
       ]
+    },
+    {
+      "key": "error-handling",
+      "title": "Error Handling and Building Fault Tolerant Systems",
+      "titleAr": "معالجة الأخطاء وبناء أنظمة تصمد للفشل",
+      "order": 15,
+      "sourceUrl": "https://www.youtube.com/watch?v=8NaM_9aKS24",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "أنواع الأخطاء التي تقابل الخلفية",
+          "order": 0
+        },
+        {
+          "slug": "preventing-and-detecting",
+          "title": "أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ",
+          "order": 1
+        },
+        {
+          "slug": "propagating-and-classifying",
+          "title": "رفع الخطأ إلى الأعلى دون أن يفقد معناه",
+          "order": 2
+        },
+        {
+          "slug": "responding-and-mapping",
+          "title": "ما تقوله للمستخدم وما لا تقوله أبدًا",
+          "order": 3
+        }
+      ]
     }
   ]
 }
