@@ -114,6 +114,7 @@ Rules for the rows:
 - One row per English term, one Arabic spelling per term - the source decides. Where the translation uses two words for one term, settle it and note the decision in the PR.
 - The Arabic column carries the spelling the page uses after the pass, so the glossary and the pages never disagree.
 - The glossary is the only place the pairs are listed together; pages carry the gloss once and then English.
+- The glossary carries the book's own phrases, not a cleaned-up textbook vocabulary. A phrase the source uses is a row even when it reads oddly; clean textbook terms go alongside, not instead.
 
 ## Build rules that fail silently
 
