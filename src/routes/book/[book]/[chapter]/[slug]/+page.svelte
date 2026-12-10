@@ -138,7 +138,10 @@
     <span class="reader-bar__chapter">› {chapter.title}</span>
     <button class="reader-tool contents-toggle" class:contents-toggle--tour={isTour} aria-expanded={tocOpen} aria-controls="tour-reader-toc" onclick={() => tocOpen = !tocOpen}>فهرس الكتاب</button>
     <span class="reader-bar__spacer"></span>
-    <span class="reader-tool" aria-label={`الفصل ${chapterIndex} من ${book.chapters.length}`}
+    <span
+      class="reader-tool reader-tool__count"
+      dir="ltr"
+      aria-label={`الفصل ${chapterIndex} من ${book.chapters.length}`}
       >{chapterIndex} / {book.chapters.length}</span
     >
     <button

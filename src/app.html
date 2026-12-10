@@ -2,13 +2,29 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="%sveltekit.assets%/fonts/fonts.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="%sveltekit.assets%/fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
     />
+    <link
+      rel="preload"
+      href="%sveltekit.assets%/fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
     <script>
       (function () {
         try {
@@ -19,8 +35,10 @@
           var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
           if (prefsRaw) {
             var prefs = JSON.parse(prefsRaw);
-            if (prefs && prefs.font === 'naskh') {
-              document.documentElement.dataset.readingFont = 'naskh';
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
             }
             if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
               document.documentElement.dataset.readingSize = prefs.size;
