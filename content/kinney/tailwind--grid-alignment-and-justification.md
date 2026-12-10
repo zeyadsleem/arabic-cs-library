@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 
 التحكّم في محاذاة العناصر وتوزيعها داخل مناطق grid، وفي توزيع المحتوى داخل حاوية grid، أمر جوهري في CSS Grid. ويوفّر Tailwind CSS أصناف أدوات لإدارة هذه الخصائص مباشرةً في HTML.
 
-## تهيئة حاوية Grid
+## Setting up a grid container (تهيئة حاوية Grid)
 
 أولًا، عرّف عنصرًا كحاوية grid باستخدام أدوات العرض `grid` أو `inline-grid`.
 
@@ -26,11 +26,11 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 
 يصبح الأبناء المباشرون لحاوية grid عناصر grid. عرّف بنية grid عبر `grid-cols-<number>` (للأعمدة) و`grid-rows-<number>` (للصفوف)، والمسافات عبر `gap-<number>`. وأدوات المحاذاة والتوزيع يضع هذه العناصر والمسارات في مواضعها.
 
-## محاذاة العناصر وتوزيعها داخل مناطقها
+## Aligning and justifying items in their areas (محاذاة العناصر وتوزيعها داخل مناطقها)
 
 تُطبَّق هذه الأدوات على حاوية grid (فتؤثّر في جميع الأبناء المباشرين) أو على عناصر grid المفردة (فتتجاوز إعدادات الحاوية)، وتتحكّم في وضع العنصر داخل منطقة grid المخصّصة له.
 
-### محاذاة العناصر على المحور العرضي
+### Aligning items on the cross axis (محاذاة العناصر على المحور العرضي)
 
 تتحكّم خاصية `align-items` في محاذاة عناصر grid على طول المحور العرضي للحاوية (رأسيًا عادةً في `grid-flow-row`). تُطبَّق على حاوية grid.
 
@@ -52,7 +52,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 </div>
 ```
 
-### توزيع العناصر على المحور السطري
+### Justifying items on the row axis (توزيع العناصر على المحور السطري)
 
 تتحكّم خاصية `justify-items` في محاذاة عناصر grid على طول محورها السطري (أفقيًا عادةً في `grid-flow-row`). تُطبَّق على حاوية grid.
 
@@ -74,7 +74,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 </div>
 ```
 
-### المحاذاة والتوزيع معًا
+### Alignment and justification together (المحاذاة والتوزيع معًا)
 
 خاصية `place-items` اختصار لـ `align-items` و`justify-items`. تُطبَّق على حاوية grid. القيمة الواحدة تُطبَّق على المحورين، والقيمتان تُطبَّقان على `align-items` (العرضي) ثم `justify-items` (السطري).
 
@@ -96,7 +96,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 </div>
 ```
 
-### محاذاة العناصر وتوزيعها منفردة
+### Aligning and justifying single items (محاذاة العناصر وتوزيعها منفردة)
 
 تجاوز إعدادات مستوى الحاوية للعناصر المفردة باستخدام `align-self` و`justify-self` و`place-self`. تُطبَّق مباشرةً على عنصر grid.
 
@@ -114,11 +114,11 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 </div>
 ```
 
-## محاذاة المحتوى وتوزيعه داخل الحاوية
+## Aligning and justifying content in the container (محاذاة المحتوى وتوزيعه داخل الحاوية)
 
 توزّع هذه الأدوات مسارات grid (الصفوف/الأعمدة) داخل حاوية grid، وتُستخدم عند وجود مساحة فائضة. تُطبَّق على حاوية grid.
 
-### محاذاة المحتوى على المحور العرضي
+### Aligning content on the cross axis (محاذاة المحتوى على المحور العرضي)
 
 تضع خاصية `align-content` الصفوف على المحور العرضي عندما يكون مجموع ارتفاع الصفوف أقل من ارتفاع الحاوية.
 
@@ -141,7 +141,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 </div>
 ```
 
-### توزيع المحتوى على المحور الأساسي
+### Justifying content on the main axis (توزيع المحتوى على المحور الأساسي)
 
 تضع خاصية `justify-content` الأعمدة (أو الشبكة) على المحور الأساسي عندما يكون مجموع عرض الأعمدة أقل من عرض الحاوية.
 
@@ -164,7 +164,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 </div>
 ```
 
-### المحاذاة والتوزيع معًا للمحتوى
+### Alignment and justification together for content (المحاذاة والتوزيع معًا للمحتوى)
 
 خاصية `place-content` اختصار لـ `align-content` و`justify-content`. تُطبَّق على حاوية grid. قيمة واحدة للمحورين، وقيمتان لـ `align-content` (العرضي) ثم `justify-content` (الأساسي).
 
@@ -184,9 +184,9 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 </div>
 ```
 
-## أمثلة ونصائح الاستخدام
+## Examples and usage tips (أمثلة ونصائح الاستخدام)
 
-### التصميم المتجاوب
+### Responsive design (التصميم المتجاوب)
 
 تدعم جميع أدوات محاذاة Grid متغيّرات متجاوبة (مثل `md:justify-items-start`) للتخطيطات المتكيّفة. وتُطبَّق الأدوات غير المسبوقة بالبادئة على جميع أحجام الشاشات، بينما تُطبَّق الأدوات المسبوقة بالبادئة عند نقطة التوقّف المحدَّدة وما فوقها.
 
@@ -207,10 +207,10 @@ source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justificati
 
 تُوسَّط العناصر افتراضيًا، ثم تُحاذى إلى البداية بـ `justify-items-start` على الشاشات المتوسطة فما فوق.
 
-### القيم التعسّفية
+### Arbitrary values (القيم التعسّفية)
 
 استخدم القيم التعسّفية `[]` لقيم CSS محدّدة غير موجودة في السمة الافتراضية، وإن كان استخدامها في المحاذاة أقل شيوعًا منها في الألوان أو المسافات.
 
-### الإعداد القائم على CSS في Tailwind 4
+### CSS-based configuration in Tailwind 4 (الإعداد القائم على CSS في Tailwind 4)
 
 يُبرز Tailwind 4 الإعداد القائم على CSS عبر `@theme` في ملف CSS لديك. فبينما تُستخدم أدوات المحاذاة في HTML، تبقى قيمها الأساسية (مثل المسافات في `gap-<number>`) معرَّفةً عبر متغيّرات CSS قابلة للتخصيص في `@theme`.

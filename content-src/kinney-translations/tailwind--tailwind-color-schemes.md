@@ -4,7 +4,7 @@ title: "أنظمة الألوان"
 
 يستخدم Tailwind 4 إعدادًا قائمًا على CSS أولًا مع `@theme` لإدارة الألوان وخاصية `color-scheme` لسمات المتصفح الأصلية.
 
-## خاصية `color-scheme`
+## The `color-scheme` property (خاصية `color-scheme`)
 
 تتحكم في كيفية تصيير المتصفحات لعناصر الواجهة الأصلية (عناصر النماذج وأشرطة التمرير وألوان النظام):
 
@@ -20,7 +20,7 @@ title: "أنظمة الألوان"
 </html>
 ```
 
-### الأدوات المتاحة
+### The available utilities (الأدوات المتاحة)
 
 - `scheme-normal` - افتراضي المتصفح
 - `scheme-light` - نظام ألوان فاتح
@@ -29,7 +29,7 @@ title: "أنظمة الألوان"
 - `scheme-only-light` - يفرض الفاتح فقط
 - `scheme-only-dark` - يفرض الداكن فقط
 
-## تعريف لوحات الألوان
+## Defining color palettes (تعريف لوحات الألوان)
 
 استخدم `@theme` لتعريف ألوان تولّد أدوات:
 
@@ -48,9 +48,9 @@ title: "أنظمة الألوان"
 }
 ```
 
-## تكامل الوضع الداكن
+## Dark mode integration (تكامل الوضع الداكن)
 
-### تفضيل النظام الافتراضي
+### The default system preference (تفضيل النظام الافتراضي)
 
 *تفضيل النظام الافتراضي — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/22c30b0a6f5692e496716ee7f7f72ae3c0e1636b16e466bc4fe41574bba6de5b.html)*
 
@@ -59,7 +59,7 @@ title: "أنظمة الألوان"
 <div class="bg-white dark:bg-gray-900">Adapts to system preference</div>
 ```
 
-### التحكم اليدوي في السمة
+### Manual theme control (التحكم اليدوي في السمة)
 
 ```css
 /* Override dark variant to use class */
@@ -76,7 +76,7 @@ title: "أنظمة الألوان"
 }
 ```
 
-## مثال نظام ألوان كامل
+## A full color-system example (مثال نظام ألوان كامل)
 
 ```css
 @import 'tailwindcss';
@@ -123,9 +123,9 @@ title: "أنظمة الألوان"
 }
 ```
 
-## استخدام ألوان السمة
+## Using theme colors (استخدام ألوان السمة)
 
-### في الأدوات
+### In utilities (في الأدوات)
 
 *في الأدوات — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/4628227dd3fb8306b7eb72ac11709a834d3e11d1478bdf8ec0577567df85269b.html)[CSS](#playground-css-semantic-colors)*
 
@@ -133,7 +133,7 @@ title: "أنظمة الألوان"
 <div class="bg-surface text-text border-surface-alt">Automatically themed content</div>
 ```
 
-### في CSS المخصص
+### In custom CSS (في CSS المخصص)
 
 ```css
 .card {
@@ -143,7 +143,7 @@ title: "أنظمة الألوان"
 }
 ```
 
-### في القيم العشوائية
+### In arbitrary values (في القيم العشوائية)
 
 *في القيم العشوائية — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/ebb34efbc0bb013bc0991bc30b67de2b3ee9de0dd7e65b6bb7bd9da7a9eb3351.html)[CSS](#playground-css-semantic-colors)*
 
@@ -155,7 +155,7 @@ title: "أنظمة الألوان"
 <div class="bg-(--color-brand)/20">...</div>
 ```
 
-## أفضل الممارسات
+## Best practices (أفضل الممارسات)
 
 1. **استخدم أسماء ألوان دلالية** تصف الغرض لا المظهر
 2. **اضبط `color-scheme` على الجذر** لواجهة أصلية متسقة

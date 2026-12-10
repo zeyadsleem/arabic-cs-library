@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 
 تدير أدوات `self-*` في Tailwind خاصية `align-self`.
 
-## التحكّم في محاذاة عنصر مفرد عبر `align-self`
+## Aligning a single item with `align-self` (التحكّم في محاذاة عنصر مفرد عبر `align-self`)
 
 تضبط خاصية `align-self` محاذاة عنصر flex أو grid داخل سطر flex أو منطقة grid الخاصة به، متجاوزةً `align-items` في الحاوية.
 
@@ -26,11 +26,11 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 - `self-end-safe`: تحاذي العنصر إلى النهاية، وإلى البداية إذا جرى تجاوز الحد.
 - `self-center-safe`: تحاذي العنصر إلى الوسط، وإلى البداية إذا جرى تجاوز الحد.
 
-### أمثلة
+### Examples (أمثلة)
 
 افترض أن الحاوية تملك `display: flex` أو `display: inline-flex`.
 
-#### إعادة الضبط إلى محاذاة الحاوية
+#### Resetting to the container alignment (إعادة الضبط إلى محاذاة الحاوية)
 
 افتراضيًا تكون `align-self` مساوية لـ `auto`، فتورث `align-items` من الحاوية. وتجعل `self-auto` هذا السلوك صريحًا.
 
@@ -44,7 +44,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 </div>
 ```
 
-#### المحاذاة إلى البداية
+#### Aligning to the start (المحاذاة إلى البداية)
 
 محاذي `self-start` يحاذي العنصر إلى بداية المحور العرضي، بغضّ النظر عن `align-items`.
 
@@ -58,7 +58,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 </div>
 ```
 
-#### المحاذاة إلى النهاية
+#### Aligning to the end (المحاذاة إلى النهاية)
 
 محاذي `self-end` يحاذي العنصر إلى نهاية المحور العرضي.
 
@@ -72,7 +72,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 </div>
 ```
 
-#### توسيط عنصر واحد
+#### Centering one item (توسيط عنصر واحد)
 
 يوسّط `self-center` عنصرًا محدّدًا عندما يكون لبقية العناصر محاذاة مختلفة.
 
@@ -88,7 +88,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 
 يُعدّ `self-center-safe` بديلًا أكثر أمانًا لأنه يتجنّب تجاوز الحد.
 
-#### تمديد عنصر واحد
+#### Stretching one item (تمديد عنصر واحد)
 
 يملأ `self-stretch` العنصر المحور العرضي، متجاوزًا حجمه أو `align-items`.
 
@@ -102,7 +102,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 </div>
 ```
 
-#### محاذاة خطوط الأساس
+#### Aligning baselines (محاذاة خطوط الأساس)
 
 يحاذي `self-baseline` خطوط أساس النصوص للعناصر، حتى مع اختلاف ارتفاعات المحتوى. ويحاذي `self-baseline-last` إلى خط الأساس الأخير.
 
@@ -118,17 +118,17 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 </div>
 ```
 
-### القيم التعسّفية والخصائص المخصّصة
+### Arbitrary values and custom properties (القيم التعسّفية والخصائص المخصّصة)
 
 للقيم التي لا تغطيها الأدوات المُعرَّفة مسبقًا، أو لاستخدام متغيّرات CSS، يدعم Tailwind صيغة `self-[]` (القيم التعسّفية) وصيغة `self-()` (الخصائص المخصّصة).
 
 على سبيل المثال، `self-[flex-start]` مثل `self-start`. و`self-(--my-custom-alignment)` تضبط `align-self` على قيمة `--my-custom-alignment`.
 
-## المحاذاة المتجاوبة
+## Responsive alignment (المحاذاة المتجاوبة)
 
 يمكن أن تتغيّر محاذاة العنصر المفرد بحسب حجم نافذة العرض أو الحاوية. تدعم أدوات `self-*` في Tailwind التصميم المتجاوب عبر البادئات.
 
-### نقاط توقّف نافذة العرض
+### Viewport breakpoints (نقاط توقّف نافذة العرض)
 
 طبّق أدوات `self-*` بشكل مشروط مع بادئات نقاط التوقّف (مثل `sm:` و`md:` و`lg:`).
 
@@ -144,7 +144,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-it
 
 يُحاذى العنصر 1 إلى `end` افتراضيًا. وفي الشاشات المتوسطة (`md`) فما فوق، توسّط الحاوية العناصر (`md:items-center`)، فيرث العنصر 1 ذلك (`md:self-auto`) ويُوسَّط أيضًا.
 
-### استعلامات الحاوية
+### Container queries (استعلامات الحاوية)
 
 اضبط محاذاة العنصر بحسب حجم الحاوية الأب باستخدام `@container` ومتغيّرات مثل `@sm:` و`@md:`.
 

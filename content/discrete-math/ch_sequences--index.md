@@ -1,5 +1,5 @@
 ---
-title: "المتتاليات"
+title: "4 Sequences (المتتاليات)"
 lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_sequences.html
 ---

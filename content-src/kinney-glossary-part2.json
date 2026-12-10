@@ -1,0 +1,457 @@
+{
+  "course": "kinney",
+  "source": "converted from stevekinney.com course pages (slice 2 of 5, pages 174-346)",
+  "updated": "2026-12-10",
+  "terms": [
+    {
+      "en": "A record",
+      "ar": "سجل A",
+      "firstPage": "aws--route-53-dns-exercise"
+    },
+    {
+      "en": "assets",
+      "ar": "الأصول",
+      "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "boundary",
+      "ar": "الحدّ",
+      "firstPage": "enterprise-ui--comlink"
+    },
+    {
+      "en": "bucket",
+      "ar": "حاوية",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "build plugin",
+      "ar": "إضافة البناء",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "build time",
+      "ar": "وقت البناء",
+      "firstPage": "enterprise-ui--runtime-composition-exercise"
+    },
+    {
+      "en": "build-time integration",
+      "ar": "التكامل وقت البناء",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "cache",
+      "ar": "تخزين مؤقت",
+      "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "cache behavior",
+      "ar": "سلوك التخزين المؤقت",
+      "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "cache behaviors",
+      "ar": "سلوكيات ذاكرة التخزين المؤقت",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "cache key",
+      "ar": "مفتاح التخزين المؤقت",
+      "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "cache policy",
+      "ar": "سياسة التخزين المؤقت",
+      "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "caching",
+      "ar": "التخزين المؤقت",
+      "firstPage": "enterprise-ui--turborepo"
+    },
+    {
+      "en": "catalogs",
+      "ar": "الكتالوجات",
+      "firstPage": "enterprise-ui--dependency-management"
+    },
+    {
+      "en": "certificate",
+      "ar": "شهادة",
+      "firstPage": "aws--acm-certificate-solution"
+    },
+    {
+      "en": "certificates",
+      "ar": "شهادات",
+      "firstPage": "aws--acm-certificate-exercise"
+    },
+    {
+      "en": "code",
+      "ar": "الشيفرة",
+      "firstPage": "enterprise-ui--rspack-webpack-and-vite"
+    },
+    {
+      "en": "component",
+      "ar": "المكوّن",
+      "firstPage": "enterprise-ui--error-boundaries-and-federation"
+    },
+    {
+      "en": "consumer",
+      "ar": "مستهلك",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "container",
+      "ar": "حاوية",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "container bundle",
+      "ar": "حزمة حاوية",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "custom error responses",
+      "ar": "استجابات الأخطاء المخصّصة",
+      "firstPage": "aws--full-static-pipeline"
+    },
+    {
+      "en": "dependency",
+      "ar": "اعتماد",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "deployable",
+      "ar": "وحدة نشر",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "deployment topology",
+      "ar": "طوبولوجيا النشر",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "design systems",
+      "ar": "أنظمة التصميم",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "distribution",
+      "ar": "التوزيع",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "domain",
+      "ar": "نطاق",
+      "firstPage": "aws--acm-certificate-exercise"
+    },
+    {
+      "en": "domain name",
+      "ar": "اسم النطاق",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "edge cache",
+      "ar": "ذاكرة الحافة المؤقتة",
+      "firstPage": "aws--full-static-pipeline"
+    },
+    {
+      "en": "edge location",
+      "ar": "موقع حافة",
+      "firstPage": "aws--full-static-pipeline"
+    },
+    {
+      "en": "edge locations",
+      "ar": "مواقع الحافة",
+      "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "edge servers",
+      "ar": "خوادم حافة",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "federation",
+      "ar": "الاتحاد",
+      "firstPage": "enterprise-ui--runtime-composition-exercise"
+    },
+    {
+      "en": "framework bindings",
+      "ar": "روابط الأطر",
+      "firstPage": "enterprise-ui--nanostores"
+    },
+    {
+      "en": "headers",
+      "ar": "ترويسات",
+      "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "host",
+      "ar": "المضيف",
+      "firstPage": "enterprise-ui--runtime-composition-exercise"
+    },
+    {
+      "en": "hosted zone",
+      "ar": "منطقة مستضافة",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "hot module replacement",
+      "ar": "الاستبدال الحار",
+      "firstPage": "enterprise-ui--rspack-webpack-and-vite"
+    },
+    {
+      "en": "hydration",
+      "ar": "الترطيب",
+      "firstPage": "enterprise-ui--island-architecture"
+    },
+    {
+      "en": "idempotent",
+      "ar": "متساوية الأثر",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "iframes",
+      "ar": "إطارات مدمجة",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "invalidation",
+      "ar": "إبطال",
+      "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "islands",
+      "ar": "الجزر",
+      "firstPage": "enterprise-ui--island-architecture"
+    },
+    {
+      "en": "lifecycle",
+      "ar": "دورة الحياة",
+      "firstPage": "enterprise-ui--nanostores"
+    },
+    {
+      "en": "lockfile",
+      "ar": "ملف القفل",
+      "firstPage": "enterprise-ui--workspace-package-managers"
+    },
+    {
+      "en": "messages",
+      "ar": "الرسائل",
+      "firstPage": "enterprise-ui--broadcast-channel"
+    },
+    {
+      "en": "microfrontend",
+      "ar": "واجهة مصغّرة",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "microfrontends",
+      "ar": "الواجهات الأمامية الدقيقة",
+      "firstPage": "enterprise-ui--build-time-microfrontends"
+    },
+    {
+      "en": "modular monolith",
+      "ar": "نظام أحادي معياري",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "module federation",
+      "ar": "اتحاد الوحدات",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "monolith",
+      "ar": "نظام أحادي",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "monorepo",
+      "ar": "مستودع أحادي",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "nameservers",
+      "ar": "خوادم أسماء",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "origin",
+      "ar": "أصل",
+      "firstPage": "aws--full-static-pipeline"
+    },
+    {
+      "en": "origin access control",
+      "ar": "تحكّم وصول الأصل",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "package",
+      "ar": "الحزمة",
+      "firstPage": "enterprise-ui--rsbuild-configuration"
+    },
+    {
+      "en": "packages",
+      "ar": "حزم",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "polyrepo",
+      "ar": "تعدد المستودعات",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "query string",
+      "ar": "سلسلة استعلام",
+      "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "record",
+      "ar": "سجل",
+      "firstPage": "aws--acm-certificate-exercise"
+    },
+    {
+      "en": "records",
+      "ar": "سجلات",
+      "firstPage": "aws--route-53-dns-exercise"
+    },
+    {
+      "en": "recursive resolvers",
+      "ar": "المحلّلات العودية",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "remote module",
+      "ar": "وحدة بعيدة",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "rendering",
+      "ar": "التصيير",
+      "firstPage": "enterprise-ui--nanostores"
+    },
+    {
+      "en": "repository",
+      "ar": "المستودع",
+      "firstPage": "enterprise-ui--turborepo-versus-nx"
+    },
+    {
+      "en": "repository topology",
+      "ar": "طوبولوجيا المستودعات",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "requests",
+      "ar": "الطلبات",
+      "firstPage": "enterprise-ui--backends-for-frontends"
+    },
+    {
+      "en": "runtime",
+      "ar": "وقت التشغيل",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "runtime architecture",
+      "ar": "معمارية وقت التشغيل",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "runtime composition",
+      "ar": "التركيب وقت التشغيل",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "runtime integration",
+      "ar": "التكامل وقت التشغيل",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "separate builds",
+      "ar": "عمليات بناء منفصلة",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "server",
+      "ar": "الخادم",
+      "firstPage": "enterprise-ui--island-architecture"
+    },
+    {
+      "en": "server-side composition",
+      "ar": "التركيب على الخادم",
+      "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "share scopes",
+      "ar": "نطاقات مشاركة",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "shared dependencies",
+      "ar": "الاعتمادات المشتركة",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "shared modules",
+      "ar": "الوحدات المشتركة",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "standalone mode",
+      "ar": "النمط المستقل",
+      "firstPage": "enterprise-ui--standalone-remotes"
+    },
+    {
+      "en": "store",
+      "ar": "المخزن",
+      "firstPage": "enterprise-ui--nanostores"
+    },
+    {
+      "en": "stores",
+      "ar": "المخازن",
+      "firstPage": "enterprise-ui--runtime-composition-exercise"
+    },
+    {
+      "en": "tabs",
+      "ar": "علامات التبويب",
+      "firstPage": "enterprise-ui--broadcast-channel"
+    },
+    {
+      "en": "traffic",
+      "ar": "حركة المرور",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "transfer handlers",
+      "ar": "معالِجات النقل",
+      "firstPage": "enterprise-ui--comlink"
+    },
+    {
+      "en": "tree shaking",
+      "ar": "تقليم الشيفرة غير المستخدمة",
+      "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "validation record",
+      "ar": "سجل التحقّق",
+      "firstPage": "aws--acm-certificate-solution"
+    },
+    {
+      "en": "validation records",
+      "ar": "سجلات التحقّق",
+      "firstPage": "aws--acm-certificate-exercise"
+    },
+    {
+      "en": "workers",
+      "ar": "العمال",
+      "firstPage": "enterprise-ui--comlink"
+    },
+    {
+      "en": "workspace",
+      "ar": "مساحة العمل",
+      "firstPage": "enterprise-ui--build-time-composition-exercise"
+    },
+    {
+      "en": "zone apex",
+      "ar": "جذر المنطقة",
+      "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    }
+  ]
+}

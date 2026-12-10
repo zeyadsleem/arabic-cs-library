@@ -4,11 +4,11 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-keyboard-shortcuts"
 ---
 
-## التنقّل والبحث العام
+## General Navigation & Search (التنقّل والبحث العام)
 
 | الإجراء | اختصار macOS | اختصار Windows | الوصف |
 | --- | --- | --- | --- |
-| **لوحة الأوامر** | **Cmd + Shift + P** | **Ctrl + Shift + P** | الوصول إلى جميع الأوامر والإعدادات وغيرها. |
+| **Command Palette (لوحة الأوامر)** | **Cmd + Shift + P** | **Ctrl + Shift + P** | الوصول إلى جميع الأوامر والإعدادات وغيرها. |
 | **الانتقال إلى ملف** | **Cmd + P** | **Ctrl + P** | البحث التقريبي عن الملفات وفتحها. |
 | **البحث في الملفات** | **Cmd + Shift + F** | **Ctrl + Shift + F** | بحث شامل في جميع الملفات والمجلدات. |
 | **إظهار/إخفاء الطرفية** | **Ctrl + `** | **Ctrl + `** | إظهار الطرفية المدمجة أو إخفاؤها. (العلامة الخلفية ` هي المفتاح فوق Tab.) |
@@ -16,7 +16,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-keyboard-shor
 | **الرجوع للخلف** | **Ctrl + -** | **Alt + Left Arrow** | العودة إلى الموضع السابق في الشيفرة. |
 | **التقدّم للأمام** | **Ctrl + Shift + -** | **Alt + Right Arrow** | الانتقال إلى الموضع التالي في الشيفرة. |
 
-## أساسيات التحرير
+## Editing Essentials (أساسيات التحرير)
 
 | الإجراء | اختصار macOS | اختصار Windows | الوصف |
 | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-keyboard-shor
 | **حذف السطر** | *غير مرتبط افتراضيًا (يُقترح Ctrl+Shift+K)* | **Ctrl + Shift + K** (افتراضيًا) | يحذف السطر الحالي كاملًا. |
 | **دمج الأسطر** | (اربطه يدويًا، مثل **Ctrl+J**) | (اربطه يدويًا، مثل **Ctrl+J**) | يدمج السطر التالي في نهاية السطر الحالي (بلا فاصل سطر). |
 
-## الذكاء البرمجي
+## Code Intelligence (الذكاء البرمجي)
 
 | الإجراء | اختصار macOS | اختصار Windows | الوصف |
 | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-keyboard-shor
 | **إعادة تسمية الرمز** | **F2** | **F2** | يعيد تسمية جميع حالات الرمز (دالة، متغيّر، وغيرها). |
 | **اقتراحات الإكمال التلقائي** | **Ctrl + Space** | **Ctrl + Space** | يُظهر اقتراحات intellisense لإكمالات مبنية على السياق. |
 
-## التخطيط والتنسيق
+## Layout & Formatting (التخطيط والتنسيق)
 
 | الإجراء | اختصار macOS | اختصار Windows | الوصف |
 | --- | --- | --- | --- |

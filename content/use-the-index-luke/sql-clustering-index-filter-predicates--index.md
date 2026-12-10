@@ -1,5 +1,5 @@
 ---
-title: "مُسندات ترشيح الفهرس المستخدمة عمداً"
+title: "Index Filter Predicates Used Intentionally (مُسندات ترشيح الفهرس المستخدمة عمداً)"
 lang: ar
 source: https://use-the-index-luke.com/sql/clustering/index-filter-predicates
 ---
@@ -17,7 +17,7 @@ SELECT first_name, last_name, subsidiary_id, phone_number
 
 تذكّر أن تعبيرات `LIKE` ذات المحارف البديلة في البداية [لا يمكنها استخدام شجرة الفهرس](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/index). ويعني ذلك أن فهرسة `LAST_NAME` لا تضيّق نطاق الفهرس الممسوح، سواء فهرست `LAST_NAME` أو `UPPER(last_name)`. لذلك لا تُعدّ هذه الحالة مرشّحاً جيداً للفهرسة.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-intentional-index-filter&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -63,13 +63,13 @@ Predicate Information (identified by operation id):
 
 ولا يُعدّ الوصول إلى الجدول عنق زجاجة بالضرورة إذا كانت الصفوف التي يُوصَل إليها مخزنة في كتلة جدول واحدة، لأن قاعدة البيانات تستطيع جلب جميع الصفوف بعملية قراءة واحدة. أما إذا كانت الصفوف نفسها موزعة على كتل مختلفة كثيرة، فقد يصبح الوصول إلى الجدول مشكلة أداء خطيرة، لأن قاعدة البيانات يجب أن تجلب كتلاً كثيرة لاسترجاع جميع الصفوف. ويعني ذلك أن الأداء يعتمد على التوزيع الفيزيائي للصفوف التي يُوصَل إليها، أي أنه يعتمد على عنقدة الصفوف (clustering of rows).
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 العلاقة بين ترتيب الفهرس وترتيب الجدول معيار للأداء، وهو ما يسمى [*عامل العنقدة في الفهرس*](#sb-clustering-factor).
 
 بل من الممكن فعلاً تحسين أداء الاستعلام بإعادة ترتيب صفوف الجدول بحيث توافق ترتيب الفهرس. لكن هذه الطريقة نادراً ما تكون قابلة للتطبيق، لأنك تستطيع تخزين صفوف الجدول في تسلسل واحد فقط. ويعني ذلك أنك لا تستطيع تحسين الجدول إلا لفهرس واحد. وحتى إذا استطعت اختيار فهرس واحد تحب تحسين الجدول له، فستبقى المهمة صعبة لأن معظم قواعد البيانات لا تقدم سوى أدوات بدائية لهذه المهمة. وما يسمى *تسلسل الصفوف* (row sequencing) في نهاية المطاف نهج غير عملي.
 
-## عامل العنقدة في الفهرس {#sb-clustering-factor}
+## The Index Clustering Factor (عامل العنقدة في الفهرس) {#sb-clustering-factor}
 
 عامل العنقدة في الفهرس مقياس غير مباشر لاحتمال أن يشير مدخلان متتاليان في الفهرس إلى كتلة الجدول نفسها. ويأخذ المُحسِّن هذا الاحتمال في الحسبان عند حساب قيمة تكلفة عملية `TABLE ACCESS BY INDEX ROWID`.
 
@@ -125,7 +125,7 @@ Predicate Information (identified by operation id):
 
 ويلزمك أيضاً أن تلاحظ أن قيمة تكلفة عملية `INDEX RANGE SCAN` ارتفعت من اثنين إلى ثلاثة لأن العمود الإضافي يكبّر الفهرس. وبالنظر إلى المكسب في الأداء، فهو تنازل مقبول.
 
-#### تحذير
+#### Warning (تحذير)
 
 لا تُدخِل فهرساً جديداً لغرض مُسندات الترشيح وحده؛ وسّع فهرساً قائماً بدلاً من ذلك وأبقِ [جهد الصيانة](/book/use-the-index-luke/sql-dml/index) منخفضاً. ومع بعض قواعد البيانات، يمكنك حتى إضافة أعمدة إلى فهرس المفتاح الأساسي ليست جزءاً من المفتاح الأساسي.
 
@@ -137,7 +137,7 @@ Predicate Information (identified by operation id):
 
 يكبر حجم الفهرس أيضاً مع عدد الأعمدة، خصوصاً عند إضافة أعمدة نصية. وبالطبع لا يتحسن الأداء بسبب كبر الفهرس، وإن كانت [قابلية التوسع اللوغاريتمية](/book/use-the-index-luke/sql-anatomy-the-tree/index) تحدّ من الأثر كثيراً. ولا ينبغي لك بأي حال إضافة كل الأعمدة المذكورة في شرط `where` إلى الفهرس، بل استخدم مُسندات ترشيح الفهرس عن عمد فقط لتقليل حجم البيانات في خطوة تنفيذ أبكر.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 - المسرد: [مُسندات ترشيح الفهرس](/book/use-the-index-luke/sql-glossary-index-filter-predicates/index)
 - [مُسندات الوصول والترشيح في الفهرس مشروحة بمثال](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index)

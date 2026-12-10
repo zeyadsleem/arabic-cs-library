@@ -1,5 +1,5 @@
 ---
-title: "الفهارس البطيئة، الجزء الثاني"
+title: "Slow Indexes, Part II (الفهارس البطيئة، الجزء الثاني)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/the-equals-operator/slow-indexes-part-ii
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/where-clause/the-equals-operator/slow
 
 حسّن فهرس `EMPLOYEES_PK` المعتمد أداء جميع الاستعلامات التي تبحث بالشركة الفرعية وحدها. لكنه صالح لجميع الاستعلامات التي تبحث بـ`SUBSIDIARY_ID`—بغض النظر عن وجود أي معايير بحث إضافية. ويعني ذلك أن الفهرس يصبح صالحاً لاستعلامات كانت تستخدم فهرساً آخر مع جزء آخر من عبارة `where`. وفي هذه الحالة، إذا توفرت مسارات وصول متعددة، فمهمة المُحسِّن (optimizer) اختيار الأفضل.
 
-## مُحسِّن الاستعلام
+## The Query Optimizer (مُحسِّن الاستعلام)
 
 مُحسِّن الاستعلام (query optimizer)، أو مخطِّط الاستعلام (query planner)، هو مكوّن قاعدة البيانات (database) الذي يحوّل عبارة SQL إلى خطة تنفيذ. وتسمى هذه العملية أيضاً *الترجمة* (compiling) أو *التحليل* (parsing). وهناك نوعان متميزان من المُحسِّنات.
 
@@ -27,7 +27,7 @@ SELECT first_name, last_name, subsidiary_id, phone_number
 
 وخطة التنفيذ هي:
 
-## مثال 2.1 خطة تنفيذ مع فهرس المفتاح الأساسي المُنقّح
+## Example 2.1 Execution Plan with Revised Primary Key Index (مثال 2.1 خطة تنفيذ مع فهرس المفتاح الأساسي المُنقّح)
 
 ```
 ---------------------------------------------------------------
@@ -75,7 +75,7 @@ Predicate Information (identified by operation id):
 
 في مثل هذه الحالات، من الأفضل المرور على كل خطوة من خطوات خطة التنفيذ الإشكالية. والخطوة الأولى هي `INDEX RANGE SCAN` على فهرس `EMPLOYEES_PK`. وهذا الفهرس لا يغطي العمود `LAST_NAME`—فـ`INDEX RANGE SCAN` لا يمكنه مراعاة مرشّح `SUBSIDIARY_ID` وحده؛ وتُظهر قاعدة بيانات Oracle ذلك في منطقة «معلومات المُسندات» (Predicate Information)—المدخل «2» من خطة التنفيذ. وهناك يمكنك رؤية الشروط المطبَّقة على كل عملية.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 يشرح [الملحق أ، «*خطط التنفيذ*»](/book/use-the-index-luke/sql-explain-plan/index) كيفية العثور على «معلومات المُسندات» في قواعد بيانات أخرى.
 
@@ -85,7 +85,7 @@ Predicate Information (identified by operation id):
 
 ولا يعتمد زمن استجابة العبارة على حجم مجموعة النتائج بل على عدد الموظفين في تلك الشركة الفرعية. فإذا كان للشركة الفرعية عدد قليل من الأعضاء، كان أداء `INDEX RANGE SCAN` أفضل. ومع ذلك قد يكون `TABLE ACCESS FULL` أسرع لشركة فرعية ضخمة لأنه يستطيع قراءة أجزاء كبيرة من الجدول دفعة واحدة (انظر [«*مسح كامل للجدول*»](/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index)).
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-slow-index-ii&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -93,7 +93,7 @@ Predicate Information (identified by operation id):
 
 ويعتمد اختيار أفضل خطة تنفيذ على توزيع بيانات الجدول أيضاً، لذا يستخدم المُحسِّن إحصاءات (statistics) عن محتويات قاعدة البيانات. في مثالنا، يُستخدم مدرج تكراري (histogram) يضم توزيع الموظفين على الشركات الفرعية. وهذا يتيح للمُحسِّن تقدير عدد الصفوف المعادة من البحث بالفهرس—وتُستخدم النتيجة لحساب التكلفة.
 
-## الإحصاءات
+## Statistics (الإحصاءات)
 
 يستخدم المُحسِّن القائم على التكلفة إحصاءات عن الجداول والأعمدة والفهارس. وتُجمع معظم الإحصاءات على مستوى العمود: عدد القيم المتمايزة، وأصغر القيم وأكبرها (نطاق البيانات)، وعدد مرات ظهور `NULL`، والمدرج التكراري للعمود (توزيع البيانات). وأهم قيمة إحصائية للجدول هي حجمه (بالصفوف والكتل).
 
@@ -130,7 +130,7 @@ CREATE INDEX emp_name ON employees (last_name)
 
 وباستخدام الفهرس الجديد، يحسب المُحسِّن قيمة تكلفة مقدارها 3:
 
-## مثال 2.2 خطة تنفيذ مع فهرس مخصّص
+## Example 2.2 Execution Plan with Dedicated Index (مثال 2.2 خطة تنفيذ مع فهرس مخصّص)
 
 ```
 --------------------------------------------------------------

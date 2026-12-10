@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة Oracle لـ«الاختبار وقابلية التوسع»"
+title: "Oracle Example Scripts for “Testing and Scalability” (سكربتات أمثلة Oracle لـ«الاختبار وقابلية التوسع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/performance-testing-scalability
 ---
 
 يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل اختبار قابلية التوسع من [الفصل 3*الأداء وقابلية التوسع*](/book/use-the-index-luke/sql-testing-scalability/index) في قاعدة بيانات Oracle 11gR2.
 
-#### تحذير
+#### Warning (تحذير)
 
 ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من سجلات الإعادة (redo logs).
 

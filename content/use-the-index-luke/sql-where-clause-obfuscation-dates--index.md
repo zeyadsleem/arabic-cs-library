@@ -1,5 +1,5 @@
 ---
-title: "أنواع التاريخ"
+title: "Date Types (أنواع التاريخ)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/obfuscation/dates
 ---
@@ -16,7 +16,7 @@ SELECT ...
 
 إنها عبارة سليمة وصحيحة تماماً، لكنها لا تستطيع استخدام فهرس على `SALE_DATE` استخداماً سليماً. والأمر كما شُرح في [«*البحث غير الحسّاس لحالة الأحرف باستخدام `UPPER` أو `LOWER`*»](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index)؛ فـ`TRUNC(sale_date)` شيء مختلف تماماً عن `SALE_DATE` — فالدوال بالنسبة إلى قاعدة البيانات صناديق سوداء.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-obfuscated-dates&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -164,7 +164,7 @@ END
 
 ويمكنك استخدام دوال مساعدة مماثلة لفترات أخرى — وسيكون معظمها أقل تعقيداً من الأمثلة أعلاه، خصوصاً عند استخدام شرطَي أكبر من أو يساوي (`>=`) وأصغر من (`<`) بدلاً من المعامل `between`. ويمكنك طبعاً حساب تاريخَي الحدّين في تطبيقك إن شئت.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 اكتب استعلامات الفترات المتصلة كشرط نطاق صريح. وافعل ذلك حتى ليوم واحد — مثلاً في قاعدة بيانات Oracle:
 
@@ -205,7 +205,7 @@ SELECT ...
 
 فكّر دائماً في استخدام شرط نطاق صريح عند مقارنة التواريخ.
 
-## `LIKE` على أنواع التاريخ
+## `LIKE` on Date Types (`LIKE` على أنواع التاريخ)
 
 حالة التشويش التالية خادعة بوجه خاص:
 

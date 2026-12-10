@@ -10,14 +10,14 @@ source: "https://stevekinney.com/courses/tailwind"
 >
 > يُرجى استنساخ أو تنزيل [Tailwind Skatepark](https://github.com/stevekinney/tailwind-skatepark) قبل أن نبدأ.
 
-## موارد مفيدة
+## Useful resources (موارد مفيدة)
 
 - [إضافة Tailwind لـ Prettier](https://tailwindcss.com/blog/automatic-class-sorting-with-prettier)
 - [Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
 - [ألوان واجهات المستخدم](https://uicolors.app/)
 - [designrift](https://designrift.vercel.app/)
 
-## لمن هذه الدورة؟
+## Who this course is for (لمن هذه الدورة؟)
 
 هذه الدورة مصمّمة لمطوري الويب الذين لديهم فهم أساسي لـ HTML وCSS. الإلمام بـ JavaScript وإطار قائم على المكوّنات (مثل Svelte أو React أو Vue) مفيد لكنه ليس مطلوبًا بشكل صارم. سنركّز على:
 

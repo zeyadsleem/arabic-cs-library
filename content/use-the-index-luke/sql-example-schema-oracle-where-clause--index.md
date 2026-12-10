@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة Oracle لـ«جملة WHERE»"
+title: "Oracle Example Scripts for “The Where Clause” (سكربتات أمثلة Oracle لـ«جملة WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/where-clause
 ---
 
-## معامل المساواة
+## The Equals Operator (معامل المساواة)
 
-### المفاتيح البديلة
+### Surrogate Keys (المفاتيح البديلة)
 
 ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.
 
@@ -57,7 +57,7 @@ END;
 - تُملأ بيانات عشوائية في الجدول، باستثناء مدخلي أنا، الذي يُحدَّث بعد الإدراج.
 - تُجمع [إحصاءات](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) الجدول والفهرس ليعرف [المُحسِّن](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) شيئاً عن محتوى الجدول.
 
-### المفاتيح المُدمجة
+### Concatenated Keys (المفاتيح المُدمجة)
 
 يغيّر هذا السكربت جدول `EMPLOYEES` ليعكس الحالة بعد الاندماج مع شركة Very Big Company:
 
@@ -217,7 +217,7 @@ END;
 - وما إن يتوقف استخدام فهرس المفتاح الأساسي القديم بواسطة القيد، حتى يمكن إسقاطه وإعادة إنشائه بترتيب أعمدته الجديد.
 - ويُغيَّر القيد مرة أخرى لاستخدام فهرس المفتاح الأساسي الجديد، ويمكن إسقاط الفهرس المؤقت — وكذلك الفهرس على معرّف الفرع الذي لم يعد لازماً.
 
-### الفهارس البطيئة، الجزء الثاني
+### Slow Indexes, Part II (الفهارس البطيئة، الجزء الثاني)
 
 تحذف العبارة التالية بعض الإحصاءات ليعمل مثالي.
 
@@ -250,9 +250,9 @@ BEGIN
 END
 ```
 
-## الدوال
+## Functions (الدوال)
 
-### البحث غير الحسّاس لحالة الأحرف
+### Case-Insensitive Search (البحث غير الحسّاس لحالة الأحرف)
 
 أُنشئت الأسماء العشوائية أصلاً بحالة الأحرف الصحيحة؛ حدّث سجل «ي» أنا فقط:
 
@@ -285,7 +285,7 @@ END;
 /
 ```
 
-### الدوال المعرّفة من المستخدم
+### User-Defined Functions (الدوال المعرّفة من المستخدم)
 
 عرّف دالة PL/SQL تحسب العمر وحدّد محاولة استخدامها في فهرس:
 
@@ -303,7 +303,7 @@ CREATE INDEX invalid ON EMPLOYEES (get_age(date_of_birth));
 
 ينبغي أن تحصل على الخطأ «ORA-30553: The function is not deterministic».
 
-## البحث عن النطاقات
+## Searching for Ranges (البحث عن النطاقات)
 
 إنشاء الفهرس `EMP_TEST`:
 
@@ -319,7 +319,7 @@ CREATE INDEX emp_test
      ON employees (subsidiary_id, date_of_birth);;
 ```
 
-## فهرسة NULL
+## Indexing NULL (فهرسة NULL)
 
 يعيد ما يلي إنشاء الفهارس القياسية بعد تشغيل أمثلة الكتاب:
 
@@ -337,7 +337,7 @@ DROP INDEX emp_dob_upname;;
 CREATE INDEX emp_dob ON employees (date_of_birth, '1');;
 ```
 
-## محاكاة الفهارس الجزئية
+## Emulating Partial Indexes (محاكاة الفهارس الجزئية)
 
 ```sql
 CREATE TABLE messages AS

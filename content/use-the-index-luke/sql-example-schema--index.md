@@ -1,12 +1,12 @@
 ---
-title: "المخطط التوضيحي"
+title: "Example Schema (المخطط التوضيحي)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema
 ---
 
 يحتوي هذا الملحق على جميع عبارات `create` و`insert` اللازمة لتشغيل أمثلة الكتاب. ومن أجل التوضيح التعليمي، لا يتضمن متن الكتاب الرئيسي دائماً جميع تفاصيل الأمثلة.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[Db2 (LUW)](/book/use-the-index-luke/sql-example-schema-db2/index)**[جملة `where`](/book/use-the-index-luke/sql-example-schema-db2-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-db2-performance-testing-scalability/index)*

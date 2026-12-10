@@ -1,5 +1,5 @@
 ---
-title: "تعديل البيانات"
+title: "Modifying Data (تعديل البيانات)"
 lang: ar
 source: https://use-the-index-luke.com/sql/dml
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/dml
 
 الفهرس تكرار محض (redundancy)؛ فهو لا يحتوي إلا على بيانات مخزّنة في الجدول أيضاً. وأثناء عمليات الكتابة، يجب على قاعدة البيانات أن تحافظ على اتساق هذه التكرارات. وبشكل محدد، يعني ذلك أن `insert` و`delete` و`update` لا تؤثر في الجدول فحسب، بل تؤثر أيضاً في الفهارس التي تحتفظ بنسخة من البيانات المتأثرة.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[الإدراج](/book/use-the-index-luke/sql-dml-insert/index)* — لا يستفيد استفادة مباشرة من الفهارس
 2. *[الحذف](/book/use-the-index-luke/sql-dml-delete/index)* — يستخدم الفهارس من أجل جملة `where`

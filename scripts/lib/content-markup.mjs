@@ -177,3 +177,46 @@ export function readHeadingCallout(line) {
   if (!opening) return null;
   return readAttributeList(line, opening[0].length - 1);
 }
+
+const ARABIC = /[\u0600-\u06FF]/;
+
+/** A bilingual heading reads English first on an Arabic page, but a leading
+ * section number ("3.6", "1.2.2") is a neutral run: inside the page's
+ * right-to-left direction the browser detaches it from its words and moves it
+ * to the other end, so "3.6 Combinatorial Proofs" renders as "Combinatorial
+ * Proofs 3.6". Wrapping the Latin run in <bdi> keeps it one left-to-right unit,
+ * the number stays with its words, and the Arabic gloss follows it in the
+ * page's own direction. Arabic-only headings are left untouched.
+ * @param {string} html rendered section HTML @returns {string}
+ */
+export function isolateBilingualHeadings(html) {
+  return html.replace(
+    /<h([1-6])([^>]*)>([\s\S]*?)<\/h\1>/g,
+    (match, level, attrs, inner) => {
+      if (/<bdi[\s>]/.test(inner)) return match;
+      let text = '';
+      const positions = [];
+      for (let i = 0; i < inner.length; i += 1) {
+        if (inner[i] === '<') {
+          const end = inner.indexOf('>', i);
+          if (end !== -1) {
+            i = end;
+            continue;
+          }
+        }
+        text += inner[i];
+        positions.push(i);
+      }
+      if (!ARABIC.test(text)) return match;
+      const open = text.lastIndexOf('(');
+      if (open < 1) return match;
+      const head = text.slice(0, open);
+      const tail = text.slice(open);
+      if (!ARABIC.test(tail) || !/[A-Za-z]/.test(head)) return match;
+      if (!/^[\s\dA-Za-z]/.test(head)) return match;
+      const cut = positions[open];
+      const latin = inner.slice(0, cut);
+      return `<h${level}${attrs}><bdi>${latin}</bdi>${inner.slice(cut)}</h${level}>`;
+    }
+  );
+}

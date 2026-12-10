@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/compound-tasks-vscode"
 ---
 
-تتيح لك المهام المركّبة تشغيل مهام متعددة بالتتابع. ويفيد ذلك في تنسيق مسارات عمل معقّدة.
+تتيح لك **compound tasks (المهام المركّبة)** تشغيل مهام متعددة بالتتابع. ويفيد ذلك في تنسيق مسارات عمل معقّدة.
 
 ```json
 {
@@ -30,14 +30,14 @@ source: "https://stevekinney.com/courses/visual-studio-code/compound-tasks-vscod
 }
 ```
 
-- `"dependsOn": ["Task A", "Task B"]` : ستشغّل مهمة `Run A and B` المهام ذات الوسمين `Task A` و `Task B`.
+- `"dependsOn": ["Task A", "Task B"]` : ستشغّل مهمة `Run A and B` المهام ذات التسميتين `Task A` و `Task B`.
 - `"dependsOrder": "sequence"`: ستُشغَّل المهام بالترتيب المعرّف في مصفوفة `dependsOn`.
 
-## فهم اعتماديات المهام: `dependsOn` و `dependsOrder`
+## Understanding Task Dependencies: `dependsOn` and `dependsOrder` (فهم اعتماديات المهام: `dependsOn` و `dependsOrder`)
 
 عند تنسيق مهام متعددة، تحتاج إلى التحكّم في المهام التي تُشغَّل (`dependsOn`) وفي طريقة تشغيلها بالنسبة إلى بعضها (`dependsOrder`). وتقبل خاصية `dependsOrder` ثلاث قيم، لكل منها سلوك مختلف:
 
-### `sequence` (الافتراضي)
+### `sequence` (Default) (الافتراضي)
 
 تعمل المهام تسلسليًا بالترتيب المذكور تمامًا في مصفوفة `dependsOn`. ويجب أن تكتمل كل مهمة قبل أن تبدأ التالية.
 
@@ -79,7 +79,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/compound-tasks-vscod
 
 وفي هذا المثال، تُعدّ مهمة “Development Server” مكتملة عندما يبدأ خادم الـ API أو خادم الواجهة الأمامية بنجاح.
 
-### دمج الاعتماديات
+### Combining Dependencies (دمج الاعتماديات)
 
 يمكنك إنشاء أشجار مهام معقّدة بدمج الاعتماديات. مثلًا:
 

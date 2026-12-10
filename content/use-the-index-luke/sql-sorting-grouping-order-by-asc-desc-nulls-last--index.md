@@ -1,5 +1,5 @@
 ---
-title: "فهرسة `ASC` و`DESC` و`NULLS FIRST`/`LAST`"
+title: "Indexing `ASC`, `DESC` and `NULLS FIRST`/`LAST` (فهرسة `ASC` و`DESC` و`NULLS FIRST`/`LAST`)"
 lang: ar
 source: https://use-the-index-luke.com/sql/sorting-grouping/order-by-asc-desc-nulls-last
 ---
@@ -51,7 +51,7 @@ Oracle
 
 ومن الجوهري طبعاً أن يكون نطاق الفهرس الممسوح بالترتيب المعاكس تماماً كما تحتاجه جملة `order by`.
 
-#### مهم
+#### Important (مهم)
 
 تستطيع قواعد البيانات قراءة الفهارس في الاتجاهين.
 
@@ -81,7 +81,7 @@ CREATE INDEX sales_dt_pr
     ON sales (sale_date ASC, product_id DESC)
 ```
 
-#### تحذير
+#### Warning (تحذير)
 
 قبل الإصدار 8.0، كانت قاعدة بيانات MySQL [تتجاهل مُعدِّلَي `ASC` و`DESC` في تعريف الفهرس](https://dev.mysql.com/doc/refman/9.7/en/create-index.html). ولا تحترم MariaDB `DESC` في الفهارس [إلا منذ الإصدار 10.8.](https://mariadb.com/docs/release-notes/community-server/old-releases/10.8/what-is-mariadb-108)
 
@@ -115,7 +115,7 @@ Oracle
 
 ويعرض [الشكل 6.4](#fig-ascdesc-mix) ترتيب الفهرس الجديد. وتغيير اتجاه الفرز للعمود الثاني يبادل بمعنى ما اتجاه الأسهم في الشكل السابق، فينتهي السهم الأول حيث يبدأ الثاني، ويكون للفهرس الصفوف بالترتيب المطلوب.
 
-#### مهم
+#### Important (مهم)
 
 عند استخدام مُعدِّلَي `ASC` و`DESC` مختلطَين في جملة `order by`، يجب تعريف الفهرس بالطريقة نفسها لاستخدامه في `order by` متدفق.
 
@@ -125,7 +125,7 @@ Oracle
 
 ولا تلزم فهرسة `ASC`/`DESC` إلا لفرز أعمدة فردية بالاتجاه المعاكس، ولا تلزم لعكس ترتيب جميع الأعمدة لأن قاعدة البيانات تستطيع مع ذلك قراءة الفهرس بترتيب تنازلي عند الحاجة — والاستثناء الوحيد هو [الفهارس الثانوية](/book/use-the-index-luke/sql-glossary-secondary-index/index) على [الجداول المنظَّمة بالفهرس](/book/use-the-index-luke/sql-clustering-index-organized-clustered-index/index). فالفهارس الثانوية تضيف ضمناً مفتاح العنقدة إلى الفهرس دون توفير أي إمكانية لتحديد ترتيب الفرز. وإذا احتجت إلى فرز مفتاح العنقدة بترتيب تنازلي، فليس لديك خيار سوى فرز جميع الأعمدة الأخرى بترتيب تنازلي، ثم تقرأ قاعدة البيانات الفهرس بالاتجاه المعاكس للحصول على الترتيب المطلوب.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-asc-desc-null&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 

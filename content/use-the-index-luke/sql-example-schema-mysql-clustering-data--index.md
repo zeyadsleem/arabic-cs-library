@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة MySQL لـ«تجميع البيانات»"
+title: "MySQL Example Scripts for “Clustering Data” (سكربتات أمثلة MySQL لـ«تجميع البيانات»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/mysql/clustering-data
 ---
 
 يحتوي هذا القسم على شيفرة `create` و`insert` لتشغيل أمثلة [الفصل 5*تجميع البيانات: القوة الثانية للفهرسة*](/book/use-the-index-luke/sql-clustering/index) في قاعدة بيانات MySQL.
 
-## الجداول المنظَّمة بالفهرس (الفهارس العنقودية)
+## Index-Organized Tables (Clustered Indexes) (الجداول المنظَّمة بالفهرس (الفهارس العنقودية))
 
 ينشئ ما يلي جدول `SALES` ثانياً باستخدام محرّك InnoDB بحيث يُنشأ كفهرس عنقودي. ويُضاف فهرس ثانوي على العمود `SALE_DATE`.
 
