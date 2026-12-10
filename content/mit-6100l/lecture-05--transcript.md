@@ -6,7 +6,7 @@ lang: ar
 title: "التفريغ الكامل للمحاضرة 5: الأعداد العائمة وطرائق التقريب"
 ---
 
-# التفريغ الكامل للمحاضرة 5: الأعداد العائمة وطرائق التقريب
+# Full transcript of lecture 5: Floats and Approximation Methods (التفريغ الكامل للمحاضرة 5: الأعداد العائمة وطرائق التقريب)
 
 **المصدر الأصلي:** [التفريغ الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1sdzlNzf_U9Dl1VICMcDzaSFH3WDS2W3x_transcript.pdf)، المرتبط بـ[صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-5-floats-and-approximation-methods/) و[صفحة الفيديو](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-5-multi_mp4/).
 

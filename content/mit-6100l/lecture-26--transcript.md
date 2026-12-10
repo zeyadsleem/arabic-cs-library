@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 26: الوصول إلى القوائم والتجزئة والمحاكاة والختام"
 ---
 
-# النص الكامل للمحاضرة 26: الوصول إلى القوائم والتجزئة والمحاكاة والختام
+# Full transcript of lecture 26: List Access, Hashing, Simulations, and Wrap-Up (النص الكامل للمحاضرة 26: الوصول إلى القوائم والتجزئة والمحاكاة والختام)
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1Jf1_GNVjvRScJqmNBDRrxyK6igxPavZg_transcript.pdf)، [صفحة المحاضرة الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-26-list-access-hashing-simulations-and-wrap-up/)، [فيديو المحاضرة الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-26-multi_mp4/).
 

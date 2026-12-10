@@ -316,9 +316,27 @@ const run = () => {
     });
   };
 
+  // A book whose status is not one of these is a mistake in library.json, not a
+  // book to skip: skipping it silently dropped all 134 pages of a finished book
+  // from the site once, so an unknown status now fails the build instead.
+  const PUBLISHABLE_STATUSES = new Set(['translated', 'in-progress']);
+  const unknownStatus = library.books.filter(
+    (book) => !PUBLISHABLE_STATUSES.has(book.status)
+  );
+  if (unknownStatus.length) {
+    console.error('\nlibrary.json has books with an unrecognised status:');
+    for (const book of unknownStatus) {
+      console.error(
+        `  - ${book.id}: status ${JSON.stringify(book.status)} ` +
+          `(expected one of ${[...PUBLISHABLE_STATUSES].join(', ')})`
+      );
+    }
+    process.exit(1);
+  }
+
   const contentBooks = library.books.filter(
     (book) =>
-      (book.status === 'translated' || book.status === 'in-progress') &&
+      PUBLISHABLE_STATUSES.has(book.status) &&
       fs.existsSync(path.join(contentDir, `${book.id}-structure.json`))
   );
 
@@ -387,6 +405,15 @@ const run = () => {
       `Generated ${count} sections for ${book.id} (missing ${missing}` +
         `${skipped ? `, untranslated ${skipped}` : ''})`
     );
+    // A published book that emits nothing would ship a course page whose every
+    // lesson 404s. That is a build failure, not a quietly empty book.
+    if (count === 0) {
+      console.error(
+        `\n${book.id}: status ${book.status} but no sections were generated, ` +
+          'so the book would publish with no readable pages.'
+      );
+      process.exit(1);
+    }
   }
 
   // A book declared `translated` must have every page in Arabic. Publishing a

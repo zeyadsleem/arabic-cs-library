@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 14: القواميس"
 ---
 
-# النص الكامل للمحاضرة 14: القواميس
+# Full transcript of lecture 14: Dictionaries (النص الكامل للمحاضرة 14: القواميس)
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1U0kBprsi-v9QhXIZdGgvCZd92936dmcz_transcript.pdf)، [المحاضرة والفيديو الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-14-dictionaries/).
 
