@@ -1,0 +1,114 @@
+# Terminology standard
+
+How the English term and the Arabic term live together in this library. The owner's rule, and the only rule: **the English term is the primary label; the Arabic gloss appears once, in parentheses, at the term's first appearance on a page. The prose stays Arabic.**
+
+Read this page before touching any course. It is written so that two people (or two agents) reading it produce the same style on two different pages.
+
+## The rule
+
+1. **First appearance on a page.** English term first, Arabic gloss in parentheses, bolded:
+   `**computational process (العمليّة الحسابيّة)**`
+2. **Every later mention on that page.** The English term alone, no gloss, no bold:
+   `فالـ processes كائناتٌ مجرّدةٌ تسكن الحواسيب.`
+3. **Prose stays Arabic.** Sentence structure, verbs, connectors, case endings on Arabic words: Arabic. Only the term itself crosses over.
+4. **One page, one gloss.** The same term gets a gloss again on the next page, because readers land on pages, not books.
+5. **Headings carry both.** A heading becomes English with the Arabic in parentheses:
+   `#### 1.1.6 Conditional expressions and predicates (التعابير الشرطيّة والمسندات)`
+
+## How الـ attaches
+
+Arabic marks definiteness with the article. Attach it to the English word with a tatweel, no space:
+
+- `الـ process` · `الـ processes` · `الـ data` · `الـ programs` · `الـ operator`
+
+Rules that follow from Arabic grammar, and why this works:
+
+- A non-human plural takes feminine-singular agreement, so an English plural sits comfortably in an Arabic sentence: `والـ processes كائناتٌ مجرّدةٌ` · `والـ programs التي نستخدمها` · `فإنّ الـ processes الناتجة ستؤدّي`.
+- No tanwin, no case ending, no dual on a Latin word. If a sentence needs a case ending, restructure the sentence instead.
+- Don't stack: `الـ primitive procedures` is fine, `الـprimitive procedures` is not, and never two articles.
+
+## The two exceptions
+
+Where the rule genuinely breaks Arabic, keep the Arabic and mark the spot in the file with an HTML comment. Do not silently fall back, and do not force a broken sentence.
+
+**1. Verb slots.** An English verb cannot carry Arabic tense, person or gender.
+
+```markdown
+فإنّهم *يُصحّحون (debug)* برامجهم. <!-- EXC(a): verb slot - an English verb cannot carry Arabic tense/agreement, so the Arabic verb stays and keeps its English gloss -->
+```
+
+**2. إضافة chains.** When the source's term is the second half of a possessive chain, English word order cannot express it without breaking the sentence.
+
+```markdown
+تركيب التعابير  →  keep the Arabic noun and gloss it; do not write "تركيب of expressions"
+```
+
+Every exception goes in the pull request description as a list, so the owner sees them instead of finding them buried in the text.
+
+## Do nots
+
+- **No mechanical replacement.** Do not run a find-and-replace over a page, a chapter or a course.
+- **No lexicon-driven map.** A dictionary of Arabic→English pairs applied across pages produces confidently wrong labels: the translation already renders the same term with different words on different pages (`operand` appears as العوامل and معامل on the same page), and twelve of forty candidate pairs never co-occur on the same page as their English source term.
+- **Do not edit the original sources.** `content-src/` is the untouched English source. Read it; never write to it.
+- **Do not touch inflected forms.** الإجراء / الإجراءات / إجراءات are the definite form and the plural, not inconsistencies. Leave them.
+- **Do not rewrite meaning.** This is a labelling pass. If a sentence is wrong, say so in the PR; do not fix it silently inside a terminology change.
+
+## The process
+
+1. Pick one page: `content/<book>/<chapter>--<slug>.md`.
+2. Open its source page: `content-src/<book>/<chapter>/<slug>.md`. For an `index` page the source is the chapter's `index.md` **plus** its first section file (`1-1.md`, `2-1.md`, …) — the index page is the chapter intro and the first section merged.
+3. Read the page against the source, paragraph by paragraph. Note the English term the source actually uses; do not invent one.
+4. Convert: gloss at first appearance, English elsewhere, headings both.
+5. Mark exceptions with `<!-- EXC(a): … -->`.
+6. Run `node scripts/build-content.mjs` and confirm it exits 0.
+7. Commit the page and its regenerated `src/lib/generated/sections/*.json` together. One page, or one small group of pages, per commit.
+
+## Worked example: the chapter 1 page
+
+`content/sicp/c1-building-abstractions-with-procedures--index.md` is the reference. Before and after, from 1.1:
+
+Before:
+
+```markdown
+- **التعابير الأوّليّة (primitive expressions)**، التي تمثّل أبسط الكيانات التي تعنى بها اللغة،
+في البرمجة، نتعامل مع نوعين من العناصر: الإجراءات والبيانات.
+```
+
+After:
+
+```markdown
+- **primitive expressions (التعابير الأوّليّة)**، التي تمثّل أبسط الكيانات التي تعنى بها اللغة،
+في البرمجة، نتعامل مع نوعين من العناصر: procedures وdata.
+```
+
+And the sentence that defines evaluation, before and after:
+
+```markdown
+وقيمة التركيب تُحصَل بتطبيق الإجراء الذي يُحدّده المشغّل على *المعطيات (arguments)* التي هي قيم العوامل.
+
+وقيمة الـ combination تُحصَل بتطبيق الـ procedure الذي يُحدّده الـ operator على **arguments (المعطيات)** التي هي قيم الـ operands.
+```
+
+## Glossary
+
+Each course gets one glossary page listing every term side by side. Build it from the reading, not from a script, and keep it in this shape:
+
+| English | Arabic | Where it first appears |
+| --- | --- | --- |
+| computational process | العمليّة الحسابيّة | chapter 1, introduction |
+| primitive expressions | التعابير الأوّليّة | 1.1 |
+| means of combination | وسائل التركيب | 1.1 |
+| operator | المشغّل | 1.1.1 |
+| operands | العوامل | 1.1.1 |
+| arguments | المعطيات | 1.1.1 |
+| predicate | المسند | 1.1.6 |
+
+Rules for the glossary:
+
+- One row per term, one Arabic spelling per term — the source decides. Where the translation uses two words for one term, settle it and note the decision in the PR.
+- The Arabic column carries the spelling used on the page after the pass, so the glossary and the pages never disagree.
+- The glossary is the only place the pairings are listed together; pages carry the gloss once and then English.
+
+## Scope and size
+
+2,735 Arabic pages across 53 courses, about 5.8M words. SICP alone is 31 pages, about 208,000 words, with at least 744 gloss points. The reading is the cost, not the insertions: a page takes as long as it takes to read it against its source.
