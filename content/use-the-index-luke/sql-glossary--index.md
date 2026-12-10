@@ -1,12 +1,12 @@
 ---
-title: "المسرد"
+title: "Glossary (المسرد)"
 lang: ar
 source: https://use-the-index-luke.com/sql/glossary
 ---
 
 مصطلحات قواعد البيانات مشروحة.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. [*خطة التنفيذ - خطة الشرح - خطة الاستعلام*](/book/use-the-index-luke/sql-glossary-execution-plan-explain-plan/index)
 2. [*فهرس عنقودي / فهرس غير عنقودي*](/book/use-the-index-luke/sql-glossary-clustered-index/index)

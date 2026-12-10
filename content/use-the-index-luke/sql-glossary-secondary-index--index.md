@@ -1,5 +1,5 @@
 ---
-title: "فهرس ثانوي"
+title: "Secondary Index (فهرس ثانوي)"
 lang: ar
 source: https://use-the-index-luke.com/sql/glossary/secondary-index
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/glossary/secondary-index
 
 والوصول إلى بيانات الجدول عبر فهرس ثانوي أبطأ من استعلام مشابه على [جدول كومة](/book/use-the-index-luke/sql-glossary-heap-table/index).
 
-#### روابط
+#### Links (روابط)
 
 - قسم في الكتاب: [الجداول المنظَّمة بالفهرس](/book/use-the-index-luke/sql-clustering-index-organized-clustered-index/index)
 - المسرد: [جدول كومة](/book/use-the-index-luke/sql-glossary-heap-table/index) — جداول مخزّنة بترتيب غير منظم.

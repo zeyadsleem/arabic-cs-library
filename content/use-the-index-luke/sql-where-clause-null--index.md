@@ -1,5 +1,5 @@
 ---
-title: "`NULL` في قاعدة بيانات Oracle"
+title: "`NULL` in the Oracle Database (`NULL` في قاعدة بيانات Oracle)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/null
 ---
@@ -37,7 +37,7 @@ SELECT dummy
 
 هذه الخصوصية ليست غريبة فحسب، بل خطيرة أيضاً. وإضافة إلى ذلك، لا تتوقف غرابة `NULL` في قاعدة بيانات Oracle عند هذا الحد، بل تمتد إلى الفهرسة.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[`NULL` في الفهارس](/book/use-the-index-luke/sql-where-clause-null-index/index)* — كل فهرس هو فهرس جزئي (partial index)
 2. *[قيود `NOT NULL`](/book/use-the-index-luke/sql-where-clause-null-not-null-constraint/index)* — تؤثر في استخدام الفهارس

@@ -1,12 +1,12 @@
 ---
-title: "الفهارس الجزئية"
+title: "Partial Indexes (الفهارس الجزئية)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/partial-and-filtered-indexes
 ---
 
 حتى الآن لم نناقش سوى *الأعمدة* التي تُضاف إلى الفهرس. ومع الفهارس *الجزئية* (partial) في PostgreSQL أو *المُرشَّحة* (filtered) في SQL Server، يمكنك أيضاً تحديد *الصفوف* التي تُفهرس.
 
-#### تنبيه
+#### Caution (تنبيه)
 
 لقاعدة بيانات Oracle نهج فريد في الفهرسة الجزئية؛ ويشرحه [القسم التالي](/book/use-the-index-luke/sql-where-clause-null/index) بالبناء على هذا القسم.
 
@@ -42,7 +42,7 @@ CREATE INDEX messages_todo
 
 لا يحتوي الفهرس إلا الصفوف التي تستوفي جملة `where`. وفي هذه الحالة تحديداً، يمكننا حتى حذف العمود `PROCESSED` لأنه دائماً `'N'` على أي حال. ويعني ذلك أن الفهرس يقلّص حجمه في بُعدين: عمودياً لأنه يحتوي صفوفاً أقل، وأفقياً بسبب حذف العمود.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-partial-indexes&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -52,7 +52,7 @@ CREATE INDEX messages_todo
 
 وتستطيع قاعدة البيانات استخدام فهرس جزئي كلما ظهرت جملة `where` في استعلام.
 
-#### فكّر في الأمر
+#### Think About It (فكّر في الأمر)
 
 ما الخصوصية التي يمتلكها أصغر فهرس ممكن للاستعلام التالي:
 

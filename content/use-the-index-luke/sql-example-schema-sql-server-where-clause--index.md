@@ -1,12 +1,12 @@
 ---
-title: "سكربتات SQL Server لـ«جملة WHERE»"
+title: "SQL Server Scripts for “The Where Clause” (سكربتات SQL Server لـ«جملة WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/where-clause
 ---
 
-## معامل المساواة
+## The Equals Operator (معامل المساواة)
 
-### المفاتيح البديلة
+### Surrogate Keys (المفاتيح البديلة)
 
 ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.
 
@@ -139,7 +139,7 @@ GO
 - تُجمع [إحصاءات](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) الجدول والفهرس ليعرف [المُحسِّن](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) شيئاً عن محتوى الجدول.
 - لـSQL Server 2008R2 [قيد مفتاح فهرس بحجم 900 بايت](https://learn.microsoft.com/en-us/previous-versions/sql/sql-server-2008-r2/ms191241(v=sql.105))؛ ولهذا خُفِّض `LAST_NAME` إلى 900.
 
-### المفاتيح المُدمجة
+### Concatenated Keys (المفاتيح المُدمجة)
 
 يغيّر هذا السكربت جدول `EMPLOYEES` ليعكس الحالة بعد الاندماج مع شركة Very Big Company:
 
@@ -233,7 +233,7 @@ exec sp_updatestats;
 - يترك الإجراء الجدول بلا مفتاح أساسي مدة. ويعني ذلك أن الإجراء غير مناسب للتشغيل المتصل. غير أن لا شيء يصل إلى مخطط الاختبار لدينا، فلا خطر.
 - الفهرس على `SUBSIDIARY_ID` أصبح مكرّراً كلياً ويمكن إسقاطه.
 
-## الدوال
+## Functions (الدوال)
 
 يستخدم SQL Server ترتيباً محرّفياً غير حسّاس لحالة الأحرف افتراضياً. وفي تلك الحالة لا تحتاج إلى فهرس قائم على الدوال؛ فالفهرس العادي يكفي:
 
@@ -241,7 +241,7 @@ exec sp_updatestats;
 CREATE INDEX emp_name ON employees (last_name);
 ```
 
-## الفهارس المُرشَّحة (الجزئية)
+## Filtered (Partial) Indexes (الفهارس المُرشَّحة (الجزئية))
 
 ```sql
 CREATE TABLE messages (

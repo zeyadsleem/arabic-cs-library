@@ -1,5 +1,5 @@
 ---
-title: "الحصول على خطة تنفيذ"
+title: "Getting an Execution Plan (الحصول على خطة تنفيذ)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/postgresql/getting-an-execution-plan
 ---
@@ -20,7 +20,7 @@ EXPLAIN EXECUTE stmt(1)
 
 منذ PostgreSQL 9.2، تأجّل إنشاء خطة التنفيذ إلى وقت التنفيذ، فيأخذ القيم الفعلية لوسائط الربط في الحسبان. وللحصول على خطة تنفيذ لا تراعي القيم الفعلية لوسائط الربط، أدخل PostgreSQL 16 [خيار `generic_plan` في `explain`](https://www.postgresql.org/docs/current/sql-explain.html#id-1.9.3.148.8).
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 يمكن شرح العبارات بلا وسائط ربط مباشرةً:
 
@@ -44,13 +44,13 @@ EXPLAIN SELECT 1
 
 ولأمر `explain` في PostgreSQL خيارات كثيرة، وأنفعها `analyze` و`buffers` و`settings`.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-plan-pg-get&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
 وتفعيل خيار `analyze` يعني أن خطة التنفيذ لا تُنشأ فحسب بل تُنفَّذ أيضاً. ويستلزم ذلك حدوث الآثار الجانبية لتشغيل العبارة المشروحة، مثل حذف الصفوف عند شرح عبارة `delete`. ويمكنك إحاطة `explain` بمعاملة والتراجع عنها بعد ذلك إن لم ترد أن تبقى تلك الآثار الجانبية.
 
-#### تحذير
+#### Warning (تحذير)
 
 ينفّذ `explain analyze` العبارة المشروحة، حتى إذا كانت عبارة `insert` أو `update` أو `delete`.
 
@@ -91,7 +91,7 @@ ROLLBACK
 DEALLOCATE stmt
 ```
 
-#### نصيحة
+#### Tip (نصيحة)
 
 [وسائط الربط](/book/use-the-index-luke/sql-where-clause-bind-parameters/index)
 
