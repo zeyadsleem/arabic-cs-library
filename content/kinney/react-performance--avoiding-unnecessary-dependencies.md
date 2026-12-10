@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/react-performance/avoiding-unnecessary-
 
 كل **dependency (اعتماد)** تضيفه إلى مشروع React هو رهان — رهان على أن القيمة التي يقدّمها تفوق تكلفته من حيث **bundle size (حجم الحزمة)**، و**maintenance burden (عبء الصيانة)**، و**security vulnerabilities (ثغرات الأمان)** المحتملة. وكثيرًا ما نلجأ إلى مكتبات شائعة دون أن نفكّر فيما إذا كنا نحتاجها فعلًا أو إذا كان هناك بديل أخف. لنستكشف كيفية **auditing (تدقيق)** اعتماداتك، وتحديد **bloat (التضخّم)** غير الضروري، واتخاذ خيارات مدروسة تُبقي تطبيقات React خفيفة وسريعة.
 
-## The hidden cost (التكلفة الخفية)
+## The hidden cost (التكلفة الخفية للاعتمادات)
 
 قبل أن نغوص في الحلول، لنتحدّث عمّا تدفعه فعلًا عند تنفيذ `npm install` لشيء جديد. فليست المسألة كيلوبايتات فقط (رغم أن لها أهمية كبيرة):
 
@@ -18,7 +18,7 @@ source: "https://stevekinney.com/courses/react-performance/avoiding-unnecessary-
 
 تأمّل هذا: إضافة Lodash من أجل دالة أدوات واحدة فقط قد تضيف 70KB إلى حزمتك إذا لم تُحسَّن إزالة الشيفرة غير المستخدمة كما ينبغي. وهذا ثمن باهظ مقابل الراحة.
 
-## Auditing your dependencies (تدقيق الاعتمادات)
+## Auditing your dependencies (تدقيق اعتماداتك الحالية)
 
 قبل أن تقلّم الزوائد، عليك معرفة موضعها. وإليك كيفية تدقيق اعتماداتك بفعالية:
 
@@ -46,7 +46,7 @@ npm install --save-dev webpack-bundle-analyzer
 - مكتبات متعددة تفعل أشياء متشابهة
 - مكتبات ضعيفة الدعم لإزالة الشيفرة غير المستخدمة
 
-### Exploring the dependency tree (شجرة الاعتمادات)
+### Exploring the dependency tree (استكشاف شجرة الاعتمادات)
 
 استخدم أدوات مثل `npm ls` أو `yarn why` لفهم شجرة اعتماداتك:
 
@@ -60,11 +60,11 @@ yarn why package-name
 
 أحيانًا تكتشف أن اعتمادًا ظننت أنك أزلته لا يزال تجرّه حزمة أخرى.
 
-## Common bloat and alternatives (المتّهمون الشائعون)
+## Common bloat and alternatives (المتّهمون الشائعون بالتضخّم وبدائلهم)
 
 لنستعرض بعض المتّهمين المتكرّرين وبدائلهم الأخف:
 
-### Dates: Moment.js to native or date-fns (معالجة التواريخ)
+### Dates: Moment.js to native or date-fns (معالجة التواريخ: من Moment.js إلى الواجهات الأصلية أو date-fns)
 
 كان Moment.js يومًا ما مكتبة التواريخ المفضّلة، لكنه ثقيل (67KB بعد التصغير) ولم يعد يُصان. وفي حالات استخدام كثيرة، تكفي JavaScript الأصلية:
 
@@ -99,7 +99,7 @@ import { format, isToday } from 'date-fns';
 const formatDate = (date: Date) => format(date, 'MM/dd/yyyy');
 ```
 
-### Utilities: Lodash to native (مكتبات الأدوات والبدائل)
+### Utilities: Lodash to native (مكتبات الأدوات: من Lodash إلى التوابع الأصلية أو الاستيرادات الموجّهة)
 
 Lodash مفيدة للغاية، لكن استيراد المكتبة كاملة من أجل بضع أدوات إسراف:
 
@@ -133,7 +133,7 @@ const grouped = users.reduce(
 );
 ```
 
-### HTTP: Axios to Fetch API (طلبات الشبكة)
+### HTTP: Axios to Fetch API (طلبات HTTP: من Axios إلى Fetch API)
 
 أصبح Fetch API مدعومًا على نطاق واسع ويتولّى معظم احتياجات HTTP:
 
@@ -183,7 +183,7 @@ const api = {
 };
 ```
 
-## Getting the most from tree shaking (إزالة الشيفرة الميتة)
+## Getting the most from tree shaking (تحقيق أقصى استفادة من إزالة الشيفرة الميتة)
 
 تُزيل تقنية tree-shaking الشيفرة الميتة من حزمتك، لكنها لا تعمل إلا عندما تُبنى المكتبات بوحدات ES modules وتكون استيراداتك محدّدة:
 
@@ -201,7 +201,7 @@ import debounce from 'lodash/debounce';
 import { useState, useEffect } from 'react';
 ```
 
-### Webpack configuration (تهيئة Webpack لإزالة الشيفرة)
+### Webpack configuration (تهيئة Webpack لتحسين إزالة الشيفرة الميتة)
 
 تأكّد من أن تهيئة webpack لديك تدعم إزالة الشيفرة غير المستخدمة:
 
@@ -219,7 +219,7 @@ module.exports = {
 };
 ```
 
-## Building your own utilities (بناء أدواتك)
+## Building your own utilities (بناء أدواتك الخاصة)
 
 أحيانًا أفضل اعتماد هو ألّا يكون هناك اعتماد. وللأدوات البسيطة، فكّر في كتابتها بنفسك:
 
@@ -272,11 +272,11 @@ export function deepClone<T>(obj: T): T {
 >
 > قبل كتابة أدوات مخصّصة، تحقّق مما إذا كانت JavaScript الأصلية قد أضافت دعمًا لحالتك. فاللغة تتطوّر بسرعة، وكثير من الميزات التي كانت تعتمد على مكتبات أصبحت الآن مدعومة أصليًا.
 
-## Making deliberate decisions (قرارات مدروسة)
+## Making deliberate decisions (اتخاذ قرارات مدروسة)
 
 عند تقييم ما إذا كنت ستضيف اعتمادًا جديدًا، اسأل نفسك:
 
-### Value versus cost (القيمة مقابل التكلفة)
+### Value versus cost (تحليل القيمة مقابل التكلفة)
 
 - **كم من القيمة تقدّم هذه المكتبة؟** هل تحلّ مشكلة معقّدة أم توفّر بضعة أسطر من الشيفرة فقط؟
 - **ما تكلفة الحزمة؟** تحقّق من حجم المكتبة على [Bundlephobia](https://bundlephobia.com/)
@@ -328,7 +328,7 @@ module.exports = {
 };
 ```
 
-### Update strategy (استراتيجية التحديث)
+### Update strategy (استراتيجية تحديث الاعتمادات)
 
 ليست كل التحديثات تستحقّ التبنّي فورًا. ضع في اعتبارك:
 
@@ -337,7 +337,7 @@ module.exports = {
 - **الميزات الجديدة**: قيّم ما إذا كنت تحتاجها
 - **التغييرات الجذرية**: قيّم جهد الترحيل بعناية
 
-## A real case study (دراسة حالة)
+## A real case study (دراسة حالة واقعية)
 
 دعني أشاركك مثالًا حديثًا من مشروع عملت عليه. كان لدينا لوحة تحكّم React تُحمَّل ببطء، بحزمة JavaScript تتجاوز 2MB. وهذا ما وجدناه وأصلحناه:
 

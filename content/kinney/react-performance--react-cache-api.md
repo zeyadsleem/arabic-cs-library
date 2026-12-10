@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/react-cache-api"
 
 ومع أن `cache()` مصمّمة أساسًا لمكوّنات الخادم في React (React Server Components) والتصيير على الخادم، فإن فهم طريقة عملها يمنحك أدوات قوية لتحسين العمليات المكلفة في تطبيقك كله. فتستطيع أن تلغي نداءات API المكررة، واستعلامات قاعدة البيانات، والحسابات الثقيلة التي كانت ستُنفَّذ مرات عدة على البيانات نفسها.
 
-## What `cache()` solves (المشكلات التي تحلّها)
+## What `cache()` solves (ما المشكلات التي تحلّها cache()؟)
 
 قبل الغوص في طريقة عمل `cache()`، لنفهم المشكلات التي تعالجها. تخيّل هذا السيناريو: لديك مكوّن لمنشور مدوّنة يحتاج معلومات المستخدم، وعدة مكوّنات ابنة تحتاج هي أيضًا بيانات المستخدم نفسها.
 
@@ -34,7 +34,7 @@ async function UserAvatar({ userId }: { userId: string }) {
 
 من دون `cache()`، يستدعي كل مكوّن `fetchUser()` بنفسه، حتى وإن كانت جميعها تطلب المستخدم نفسه. وهذا يخلق طلبات شبكة غير ضرورية، وضربات متكررة على قاعدة البيانات، وعقبات في الأداء.
 
-## Basic usage (الاستخدام الأساسي) {#basic-usage}
+## Basic usage (الاستخدام الأساسي {#basic-usage})
 
 استخدام دالة `cache()` بسيط: تغلّف أي دالة نقية، ويتولّى React إزالة التكرار تلقائيًا:
 
@@ -68,11 +68,11 @@ async function UserAvatar({ userId }: { userId: string }) {
 
 مع `cache()`، يتتبّع React نداءات الدوال وفق وسائطها ويعيد النتيجة نفسها للمدخلات المطابقة. ولا يظهر سجل «Fetching user» إلا مرة واحدة لكل `userId` فريد، مهما كان عدد المكوّنات التي تستدعي الدالة.
 
-## Cache scope and lifetime (النطاق والدورة)
+## Cache scope and lifetime (نطاق الذاكرة المؤقتة ودورة حياتها)
 
 فهم متى وأين تعمل `cache()` أمر جوهري لاستخدامها بفعالية. فللذاكرة المؤقتة حدود محدّدة:
 
-### Scope on the server (على الخادم)
+### Scope on the server (النطاق على الخادم)
 
 في مكوّنات الخادم في React والتصيير على الخادم (SSR)، تدوم الذاكرة المؤقتة طوال طلب واحد فقط:
 
@@ -100,7 +100,7 @@ async function BlogPost({ postId }: { postId: string }) {
 }
 ```
 
-### Behavior on the client (جهة العميل)
+### Behavior on the client (السلوك على جهة العميل)
 
 على جهة العميل، يعتمد سلوك `cache()` على إصدار React وإعداداتك. وفي React 19 وما بعده، تحافظ الدوال المخزّنة على ذاكرتها المؤقتة ما دام مرجع الدالة مستقرًا:
 
@@ -129,7 +129,7 @@ function DataVisualization({ dataset }: { dataset: number[] }) {
 
 ## Advanced patterns (أنماط متقدّمة)
 
-### Caching with complex args (وسائط معقّدة)
+### Caching with complex args (التخزين المؤقت مع وسائط معقّدة)
 
 تستخدم دالة `cache()` مقارنة سطحية للوسائط، لذا تهمّ مراجع الكائنات:
 
@@ -171,7 +171,7 @@ const queryProducts = cache(async (filters: ProductFilters) => {
 });
 ```
 
-### Combining with other features (الدمج مع الميزات)
+### Combining with other features (الدمج مع ميزات React الأخرى)
 
 تعمل الذاكرة المؤقتة بانسجام تام مع Suspense وحدود الأخطاء (error boundaries):
 
@@ -206,7 +206,7 @@ async function UserSettings({ userId }: { userId: string }) {
 }
 ```
 
-### Invalidation patterns (أنماط الإبطال)
+### Invalidation patterns (أنماط إبطال الذاكرة المؤقتة)
 
 بما أن `cache()` لا توفّر إبطالًا مدمجًا، فستحتاج إلى استراتيجيات للتعامل مع البيانات القديمة:
 
@@ -240,9 +240,9 @@ function DataComponent({ key }: { key: string }) {
 }
 ```
 
-## Real-world use cases (حالات استخدام)
+## Real-world use cases (حالات استخدام من العالم الحقيقي™)
 
-### Tuning database queries (استعلامات القاعدة)
+### Tuning database queries (تحسين استعلامات قاعدة البيانات)
 
 مثالية لإلغاء مشكلات الاستعلامات N+1 في مكوّنات الخادم:
 
@@ -276,7 +276,7 @@ async function UserPage({ userId }: { userId: string }) {
 }
 ```
 
-### Deduplicating API responses (إزالة تكرار الاستجابات)
+### Deduplicating API responses (إزالة تكرار استجابات API)
 
 ألغِ نداءات API الخارجية المكررة في شجرة مكوّناتك:
 
@@ -388,7 +388,7 @@ const complexQuery = cache(async (filters: ComplexFilters) => {
 });
 ```
 
-## When not to use `cache()` (متى تتجنّبها)
+## When not to use `cache()` (متى لا تستخدم cache())
 
 ليست الذاكرة المؤقتة الخيار الصحيح دائمًا:
 

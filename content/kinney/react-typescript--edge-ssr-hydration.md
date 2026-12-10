@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/react-typescript/edge-ssr-hydration"
 
 قدرات التصيير من جانب الخادم (SSR) والبثّ (streaming) الحديثة في React 19 قوية، لكنها تأتي بتعقيدٍ خفي: فعليَ بياناتك أن تنجو من رحلة خطِرة من الخادم إلى العميل، مرورًا ببيئات تنفيذ (runtimes) متعددة وحدود تسلسل (serialization) ومراحل ترطيب (hydration). وإنّ اختلالًا صغيرًا في الأنواع—مثل كائن `Date` يغدو سلسلة نصّية، أو `undefined` يختفي كليًّا—قد يحوّل شيفرتك جهة الخادم المحدَّدة الأنواع على نحوٍ مثالي إلى كابوس عدم تطابق الترطيب (hydration mismatch) في العميل. لنستكشف كيف نبني أنواع حمولات ترطيب متينةً تعمل بسلاسة عبر دوال الحوافّ (edge functions)، وخوادم Node.js، وعملية ترطيب React.
 
-## The hydration payload problem (حمولة الترطيب)
+## The hydration payload problem (مشكلة حمولة الترطيب)
 
 الترطيب (hydration) هو عملية React في إحياء HTML المُصيَّر على الخادم بربطه مع معالجات الأحداث وجعله تفاعليًّا. لكن بينهما توجد خطوة حرجة: على بياناتك أن تُسلسَل (إلى JSON في الغالب)، وأن تُغرز في HTML، ثم يُفكّ تسلسلها وتمرَّر إلى مكوّنات (components) React.
 
@@ -43,7 +43,7 @@ const actualClientData = {
 
 يتوقّع مكوّن (component) العميل `User` فيه كائن `Date`، لكنه يستقبل سلسلة نصّية. ولا يُمسكه TypeScript لأنّ التسلسل يقع وقت التشغيل، ما يخلق عدم تطابق ترطيب.
 
-## Serializable types (أنواع آمنة التسلسل)
+## Serializable types (بناء أنواع آمنة التسلسل)
 
 يبدأ الحل بتصميم أنواع تراعي بوضوح حدّ التسلسل. وبدلًا من الأمل في أن تنجو أنواعك الغنية في الرحلة، صمّم أنواع حمل (payload) آمنة JSON بطبيعتها:
 
@@ -81,7 +81,7 @@ export interface ClientUser {
 - الخصائص الاختيارية تغدو `null` صريحةً (لأن JSON يُسقِط `undefined`)
 - نستخدم Zod للتحقّق من البنية وقت التشغيل
 
-## The hydration contract pattern (عقد الترطيب)
+## The hydration contract pattern (نمط عقد الترطيب)
 
 أنشئ عقودًا صريحة بين الخادم والعميل تُدير تحويلات الأنواع:
 
@@ -149,7 +149,7 @@ export function UserProfile({ userPayload }: UserProfileProps) {
 }
 ```
 
-## Edge runtime considerations (وقت التنفيذ)
+## Edge runtime considerations (اعتبارات وقت التنفيذ في الحوافّ)
 
 تضيف دوال الحوافّ (edge functions) طبقة تعقيد إضافية. فهي تعمل في بيئة مقيَّدة بواجهات محدودة، وتحتاج حمولات الترطيب لديك إلى أن تكون خفيفة الوزن بوجهٍ خاصة. هكذا تبني عقود ترطيب محسّنة للحوافّ:
 
@@ -202,7 +202,7 @@ export class EdgeHydrationContract {
 }
 ```
 
-## Hydration mismatches (عدم التطابق)
+## Hydration mismatches (التعامل مع عدم تطابق الترطيب)
 
 حتى مع تحديد الأنواع بعناية، قد يقع عدم تطابق الترطيب. React 19 يوفّر أدوات أفضل للتعامل مع هذه الحالات بسلاسة:
 
@@ -287,11 +287,11 @@ export function UserProfile({ userPayload }: UserProfileProps) {
 }
 ```
 
-## Advanced payload tuning (تحسين الحمولات)
+## Advanced payload tuning (تحسين الحمولات المتقدّم)
 
 قد تحتاج في التطبيقات المعقّدة إلى معالجة حمولات أكثر تطوّرًا:
 
-### Chunked payloads (المجزَّأة)
+### Chunked payloads (الحمولات المجزَّأة)
 
 قسّم حمولات الترطيب الكبيرة إلى قطع تُحمَّل تدرّجيًّا:
 
@@ -339,7 +339,7 @@ export function useChunkedUser(chunks: Partial<z.infer<typeof UserPayloadChunkSc
 }
 ```
 
-### Compressed payloads (المضغوطة)
+### Compressed payloads (الحمولات المضغوطة)
 
 في دوال الحوافّ ذوات قيود الحجم، نفّذ ضغطًا للحمولات:
 
@@ -375,7 +375,7 @@ export class CompressedHydrationContract {
 }
 ```
 
-## Testing hydration payloads (اختبار الحمولات)
+## Testing hydration payloads (اختبار حمولات الترطيب)
 
 لا تنسَ اختبار عقود الترطيب لديك اختبارًا شاملًا:
 
@@ -430,7 +430,7 @@ describe('HydrationContract', () => {
 });
 ```
 
-## A real implementation (مثال تنفيذ)
+## A real implementation (مثال تنفيذ من الواقع)
 
 هذا تنفيذ كامل يريك كل هذه الأنماط وهي تعمل معًا:
 

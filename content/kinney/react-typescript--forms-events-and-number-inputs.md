@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/react-typescript/forms-events-and-numbe
 
 ينبغي أن يكون بناء النماذج في React باستخدام TypeScript أمرًا مباشرًا — حدّد حالتك، وتعامل مع الأحداث، وصيّر حقول الإدخال. لكنك تصطدم بالمزالق الكلاسيكية: أنواع أحداث لا معنى لها، و`<input type="number">` الذي يعيد سلاسل نصية على أي حال، ومعالِجات نماذج تحتاج إلى نفس الشيفرة المتكرّرة في كل مكان. لنُصلح كل ذلك بأنماط متينة تجعل نماذجك آمنة الأنواع وممتعة في العمل فعلًا.
 
-## The event type problem (أنواع الأحداث)
+## The event type problem (المشكلة مع أنواع الأحداث)
 
 قد يبدو نظام أحداث React كمتاهة من الأنواع العامة. تبدأ بمعالِج بسيط لحقل إدخال، فتتلقّى فورًا أخطاء TypeScript التي تدفعك للتساؤل عن قراراتك في الحياة:
 
@@ -19,7 +19,7 @@ const handleChange = (e) => {
 
 يخبرك المصرّف بكل لطف بأن `Parameter 'e' implicitly has an 'any' type`، وهو أمر عديم الفائدة كنسبة الشوكولاتة في إبريق الشاي. لنُصلح ذلك نهائيًا.
 
-## Generic handlers that work (معالِج عامة)
+## Generic handlers that work (معالِج أحداث عامة تعمل فعلًا)
 
 إليك النمط الذي أستخدمه في 90% من حقول النماذج — معالِج عام يستنتج الأنواع الصحيحة:
 
@@ -56,7 +56,7 @@ function ContactForm() {
 
 يناسب هذا النهج العام حقول الإدخال ومناطق النص وعناصر الاختيار. يضمن القيد `T extends HTMLInputElement | HTMLTextAreaElement` أن يعرف TypeScript ما الخصائص المتاحة على `e.target`.
 
-## The big number input trick (حقول الأرقام)
+## The big number input trick (خدعة حقول الأرقام الكبرى)
 
 هنا تصبح الأمور شهيرة. تظن أن `<input type="number">` سيعطيك أرقامًا، أليس كذلك؟ خطأ! إنه يعطيك سلاسل نصية تبدو كأرقام، لأن عناصر التحكم في نماذج HTML تعيد قيمًا نصية دائمًا عبر واجهة DOM.
 
@@ -71,7 +71,7 @@ const handleAgeChange = (e: ChangeEvent<HTMLInputElement>) => {
 
 أمامك بعض الخيارات، وجميعها تتطلّب أن تكون صريحًا بشأن عملية التحويل:
 
-### Option 1: convert in the handler (الخيار الأول)
+### Option 1: convert in the handler (الخيار 1: التحويل على مستوى المعالِج)
 
 ```typescript
 const handleNumberChange = (e: ChangeEvent<HTMLInputElement>) => {
@@ -80,7 +80,7 @@ const handleNumberChange = (e: ChangeEvent<HTMLInputElement>) => {
 };
 ```
 
-### Option 2: a checked number handler (الخيار الثاني)
+### Option 2: a checked number handler (الخيار 2: معالِج أرقام عام مع تحقّق)
 
 هذا هو نهجي المفضّل — معالِج قابل لإعادة الاستخدام يحوّل السلاسل إلى أرقام بأمان:
 
@@ -106,7 +106,7 @@ const handleNumericInput = (e: ChangeEvent<HTMLInputElement>, setter: (value: nu
 <input type="number" value={age} onChange={(e) => handleNumericInput(e, setAge)} />;
 ```
 
-### Option 3: a custom number hook (الخيار الثالث)
+### Option 3: a custom number hook (الخيار 3: خُطّاف مخصّص لحقول الأرقام)
 
 في «حالات الاستخدام من العالم الحقيقي™»، أغلّف هذا المنطق عادةً في خُطّاف مخصّص:
 
@@ -144,7 +144,7 @@ function PriceInput() {
 }
 ```
 
-## Submitting forms safely (إرسال النماذج)
+## Submitting forms safely (إرسال النماذج دون المزالق)
 
 إرسال النماذج هو مجال آخر يمكن فيه لـ TypeScript منع أخطاء وقت التشغيل. ستحتاج إلى التحقّق من بيانات نموذجك قبل الإرسال — وهنا يصبح التحقّق وقت التشغيل أمرًا جوهريًا.
 
@@ -202,7 +202,7 @@ function ContactForm() {
 >
 > في تطبيقات الإنتاج، استخدم مكتبة تحقّق بمخطّطات مثل Zod لضمان أمان الأنواع وقت التشغيل ورسائل خطأ متّسقة. راجع [جلب البيانات والتحقّق وقت التشغيل](https://stevekinney.com/courses/react-typescript/data-fetching-and-runtime-validation) أمثلة كاملة.
 
-## Controlled versus uncontrolled (المُتحكَّم به)
+## Controlled versus uncontrolled (المُتحكَّم به مقابل غير المُتحكَّم به: اختر سمّك)
 
 توفّر React لك طريقتين للتعامل مع حقول النماذج، ولكل منهما مكانها:
 
@@ -244,7 +244,7 @@ function UncontrolledForm() {
 
 في معظم الحالات ألتزم بالمكوّنات المُتحكَّم بها. لكن إن كان لديك نموذج كبير يهمّ فيه الأداء، فإن المكوّنات غير المُتحكَّم بها مع مكتبة مثل [React Hook Form](https://react-hook-form.com/) قد تُحدث فارقًا كبيرًا.
 
-## Advanced: a typed form builder (باني النماذج)
+## Advanced: a typed form builder (متقدّم: باني نماذج آمن الأنواع)
 
 للاطلاع على منهج أكثر متانة مع التحقّق وقت التشغيل، راجع أمثلة Zod في [جلب البيانات والتحقّق وقت التشغيل](https://stevekinney.com/courses/react-typescript/data-fetching-and-runtime-validation). وإليك نمطًا يركّز على TypeScript وينشئ بانيات نماذج آمنة الأنواع:
 
@@ -368,9 +368,9 @@ const UserFormBuilder = createFormBuilder(
 
 يمنحك هذا النمط أمان الأنواع، وتحقّقًا قابلًا لإعادة الاستخدام، ومعالجة متّسقة للخطأ عبر النماذج. وهو بالتأكيد أعقد مما تحتاجه في الحالات البسيطة، لكنه يتوسّع جيدًا حين يكون لديك عشرات النماذج لبنائها.
 
-## Common pitfalls (مزالق شائعة)
+## Common pitfalls (المزالق الشائعة وكيف تتجنّبها)
 
-### Fighting the DOM (واجهة DOM)
+### Fighting the DOM (محاربة واجهة DOM)
 
 تذكّر: حقول إدخال HTML تعيد سلاسل نصية دائمًا. لا تحاربها، بل حوّلها:
 
@@ -382,7 +382,7 @@ const age: number = e.target.value; // Type error
 const age: number = Number(e.target.value) || 0;
 ```
 
-### Over-complex event types (أنواع معقّدة)
+### Over-complex event types (أنواع أحداث معقّدة أكثر من اللازم)
 
 لست بحاجة إلى حفظ كل نوع من أنواع أحداث React. ابدأ ببساطة:
 
@@ -393,7 +393,7 @@ const handleChange = (e: ChangeEvent<HTMLInputElement>) => {
 };
 ```
 
-### Ignoring edge cases (الحالات الحدّية)
+### Ignoring edge cases (إهمال الحالات الحدّية)
 
 السلاسل الفارغة وقيم NaN والمراجع الفارغة هي واقع — تعامل معها:
 
@@ -410,7 +410,7 @@ if (!isNaN(numValue)) {
 
 يمكن لحقول النماذج أن تسبّب إعادة تصيير كثيرة، ولا سيما في المكوّنات المُتحكَّم بها. إليك بعض الاستراتيجيات لإبقاء الأمور سريعة:
 
-### Deferring heavy work (تأجيل العمليات)
+### Deferring heavy work (تأجيل العمليات المكلفة)
 
 ```typescript
 import { useMemo } from 'react';
@@ -428,11 +428,11 @@ function SearchForm() {
 }
 ```
 
-### Splitting large forms (تقسيم النماذج)
+### Splitting large forms (تقسيم النماذج الكبيرة)
 
 بدلًا من مكوّن نموذج عملاق واحد، قسّمه إلى مكوّنات أصغر ومركّزة لا تُعاد تصييرها إلا حين تتغيّر حقولها المعنيّة.
 
-## When to use form libraries (مكتبات النماذج)
+## When to use form libraries (متى تستخدم مكتبات النماذج)
 
 للنماذج البسيطة (من حقلين إلى خمسة)، تكفي الأنماط أعلاه عادةً. لكن حين تصطدم بنماذج فيها 10 حقول فأكثر، أو بتحقّق معقّد، أو بتوليد حقول ديناميكي، ففكّر في الوصول إلى مكتبة:
 

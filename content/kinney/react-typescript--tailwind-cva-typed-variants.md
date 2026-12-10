@@ -32,7 +32,7 @@ export function Button({
 }
 ```
 
-## Slots and polymorphism (التعدّد)
+## Slots and polymorphism (Slots والتعدّد (Polymorphism))
 
 استخدم CVA لكل slot وprop `as` متعدّد الأشكال (polymorphic) مع generics مقيدة للحفاظ على refs والخصائص مكتوبة.
 
@@ -61,7 +61,7 @@ const Card = forwardRef(
 );
 ```
 
-## Compound variants and strictness (المتغيّرات المركّبة)
+## Compound variants and strictness (المتغيّرات المركّبة (Compound Variants) والصرامة)
 
 عرّف حالات متبادلة الاستبعاد أو مجمّعة مع أمان at compile-time.
 
@@ -76,7 +76,7 @@ const badge = cva('inline-flex items-center rounded px-2 py-0.5 text-xs', {
 });
 ```
 
-## The slots pattern (نمط الأصناف)
+## The slots pattern (نمط Slots للأصناف)
 
 استخدم record من CVAs لمكوّنات متعدّدة الأجزاء (مثل `input`، `label`، `helper`).
 

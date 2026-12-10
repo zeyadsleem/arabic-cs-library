@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/higher-order-component
 
 وهنا جوهر الأمر: المكوّنات ذات الرتبة العليا ليست سوى دوالّ تأخذ مكوّنًا وتُعيد مكوّنًا جديدًا بسلوك إضافي. والجزء الصعب هو التأكّد من أن TypeScript يفهم أي الخصائص يتلقّاها المكوّن الملفوف، وأي الخصائص يحقنها المكوّن ذو الرتبة العليا، وكيف تُمرَّر المراجع (refs) على نحو صحيح. فلنمرّ خطوةً بخطوة على بناء مكوّنات ذات رتبة عليا مُحكمة الأنواع تحافظ على واجهة المكوّن الأصلي وتضيف تحسيناتنا.
 
-## The basic HOC pattern (النمط الأساسي)
+## The basic HOC pattern (النمط الأساسي للمكوّن ذي الرتبة العليا)
 
 قبل أن نغوص في تعقيدات الأنواع، لنثبّت أولًا ما نتعامل معه. يتبع المكوّن ذو الرتبة العليا الأساسي هذا النمط:
 
@@ -26,7 +26,7 @@ const withLoading = (WrappedComponent) => {
 
 وهذا يعمل وقت التشغيل، لكن TypeScript لا يعرف شيئًا عمّا يجري. لنُصلح ذلك خطوةً بخطوة.
 
-## Typing your first HOC (أول مكوّن)
+## Typing your first HOC (تحديد أنواع أول مكوّن ذي رتبة عليا)
 
 الفكرة المفتاحية في تحديد أنواع المكوّنات ذات الرتبة العليا هي فهم أنّك تعمل مع **الأنواع العامة** (generics) — ينبغي أن يعمل مكوّنك ذي الرتبة العليا مع أي نوع من المكوّنات مع الحفاظ على خصائص ذلك المكوّن تحديدًا. وهذا أول مكوّن ذي رتبة عليا مُحكم الأنواع عندنا:
 
@@ -62,7 +62,7 @@ function withLoading<T extends {}>(
 - **`T & WithLoadingProps`**: يتلقّى المكوّن الملفوف خصائصه الأصلية إضافةً إلى الخصائص التي نحقنها
 - **تأكيد النوع `as T`**: بعد التفكيك، نؤكّد أنّ الخصائص المتبقّية تطابق توقّعات المكوّن الأصلي
 
-## A real auth HOC (مكوّن للمصادقة)
+## A real auth HOC (مثال من العالم الحقيقي: مكوّن ذا رتبة عليا للمصادقة)
 
 إليك مثالًا أكثر عملية — مكوّنًا ذا رتبة عليا يتولّى منطق المصادقة:
 
@@ -132,7 +132,7 @@ const AuthenticatedDashboard = withAuth(Dashboard);
 
 لاحظ كيف يتلقّى المكوّن `Dashboard` الملفوف خاصية `title` الأصلية إضافةً إلى خصائص المصادقة المحقونة (`user` و`logout`)، بينما لا يحتاج مستهلكو `AuthenticatedDashboard` إلّا إلى تقديم الخصائص الأصلية مع أي خصائص خاصة بالمكوّن ذي الرتبة العليا.
 
-## Omitting props you inject (الخصائص المستبعدة)
+## Omitting props you inject (التعامل مع الخصائص التي تريد استبعادها)
 
 أحيانًا يستهلك مكوّنك ذي الرتبة العليا بعض الخصائص ولا ينبغي أن يمرّرها إلى الأسفل. استخدم نوع `Omit` من أدوات TypeScript:
 
@@ -183,7 +183,7 @@ function withTimestampExplicit<T extends {}>(
 >
 > عندما يستهلك مكوّنك ذي الرتبة العليا خصائص لا ينبغي أن تصل إلى المكوّن الملفوف، فإنّ نهج التفكيك يكون عادةً أنظف من أنواع `Omit` المعقّدة.
 
-## Forwarding refs properly (تمرير المراجع)
+## Forwarding refs properly (تمرير المراجع (refs) باحتراف)
 
 هنا تصبح الأمور أكثر تعقيدًا. إذا كان المكوّن الملفوف يستخدم `forwardRef`، فيحتاج مكوّنك ذي الرتبة العليا إلى الحفاظ على هذا السلوك:
 
@@ -214,7 +214,7 @@ const inputRef = useRef<HTMLInputElement>(null);
 
 الفكرة المفتاحية هي استخدام `forwardRef` داخل مكوّنك ذي الرتبة العليا والتأكّد من محاذاة الأنواع العامة بشكل صحيح.
 
-## `withErrorBoundary<P>` مقابل `useErrorBoundary()`
+## `withErrorBoundary<P>` مقابل `useErrorBoundary()` (`withErrorBoundary<P>` مقابل `useErrorBoundary()`)
 
 غلّف أي مكوّن بمكوّن حدّ أخطاء (error boundary) ذي رتبة عليا مُحكم الأنواع، وقارن تجربة المطوّر (DX) مع النهج القائم على الخُطّاف.
 
@@ -288,7 +288,7 @@ function ProfileWithHook(props: ProfileProps) {
 
 المكوّن ذو الرتبة العليا يعمل جيدًا مع المكوّنات الصنفية أو مكوّنات الأطراف الثالثة؛ أمّا الخُطّاف فأكثر راحةً في المكوّنات الدالية الجديدة ويُبقي معالجة الأخطاء أقرب إلى موضع الفشل.
 
-## Advanced: conditional props (الخصائص الشرطية)
+## Advanced: conditional props (النمط المتقدّم: الخصائص الشرطية)
 
 أحيانًا تريد لمكوّنك ذي الرتبة العليا أن يشترط بعض الخصائص بشكل شرطي بحسب الإعدادات:
 
@@ -340,9 +340,9 @@ const CustomWrapped = withConditionalLoading(MyComponent, true);
 // Requires both isLoading AND loadingComponent props
 ```
 
-## Common pitfalls (المآخذ الشائعة)
+## Common pitfalls (المآخذ الشائعة وكيف تتجنّبها)
 
-### The `any` escape hatch (مخرج any)
+### The `any` escape hatch (مخرج `any` 👎)
 
 ```typescript
 // ❌ Tempting but defeats the purpose
@@ -360,7 +360,7 @@ function goodHOC<T extends {}>(
 }
 ```
 
-### Missing generic constraints (قيود الأنواع)
+### Missing generic constraints (قيود الأنواع العامة المفقودة)
 
 ```typescript
 // ❌ Too permissive - T could be anything
@@ -374,7 +374,7 @@ function betterHOC<T extends {}>(component: ComponentType<T>) {
 }
 ```
 
-### Wrong prop spreading (النشر الخاطئ)
+### Wrong prop spreading (النشر الخاطئ للخصائص)
 
 ```typescript
 // ❌ Loses type safety
@@ -390,7 +390,7 @@ function safeHOC<T extends {}>(WrappedComponent: ComponentType<T>) {
 }
 ```
 
-## HOCs versus hooks (المقارنة)
+## HOCs versus hooks (متى تستخدم المكوّنات ذات الرتبة العليا مقابل الخُطّافات)
 
 > **ملاحظة**
 >

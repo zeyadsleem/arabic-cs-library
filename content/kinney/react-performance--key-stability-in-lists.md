@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/key-stability-in-list
 
 تخبر المفاتيح React أي عناصر القائمة يقابل أيًّا منها عبر عمليات التصيير. وعندما تتغيّر قائمتك — بإضافة عناصر أو حذفها أو إعادة ترتيبها — يستخدم React المفاتيح لتحديث DOM بكفاءة والحفاظ على حالة المكوّن حيث ينبغي الحفاظ عليها. فكّر في المفاتيح كطريقة React في القول «مكوّن `TodoItem` هذا يمثّل المهمة ذاتها كما قبل، فحدّث خصائصه فقط» بدلًا من «أزِل هذا المكوّن وأنشئ مكوّنًا جديدًا تمامًا».
 
-## The problem: unstable keys (مشكلة المفاتيح)
+## The problem: unstable keys (المشكلة: مفاتيح غير مستقرة)
 
 لنبدأ بما **لا** يجب فعله. إليك قائمة مهام بريئة الظاهر ستنقضّ عليك:
 
@@ -90,7 +90,7 @@ function EditableTodoItem({ todo }: { todo: Todo }) {
 
 هذا ليس نظريًا — بل هو نوع الأخطاء الذي يجعل المستخدمين يظنون أن تطبيقك معطوب.
 
-## The fix: stable, unique keys (الحل)
+## The fix: stable, unique keys (الحل: مفاتيح مستقرة وفريدة)
 
 الإصلاح مباشر: استخدم معرّفات مستقرة وفريدة كمفاتيح. وإذا كانت بياناتك تحتوي على معرّفات (وهذا ما ينبغي)، فاستخدمها:
 
@@ -115,7 +115,7 @@ function TodoList({ todos }: { todos: Todo[] }) {
 - تعمل الرسوم المتحركة بسلاسة
 - يستطيع React تحديث ما تغيّر فعلًا فقط بكفاءة
 
-### When you have no IDs (بلا معرّفات)
+### When you have no IDs (عندما لا تملك معرّفات)
 
 أحيانًا لا تأتي بياناتك بمعرّفات فريدة. وهذه خياراتك مرتّبة من الأفضل إلى الأسوأ:
 
@@ -155,7 +155,7 @@ function CommentList({ comments }: { comments: Comment[] }) {
 }
 ```
 
-## Keys and component state (حالة المكوّن)
+## Keys and component state (المفاتيح والحفاظ على حالة المكوّن)
 
 تتحكّم المفاتيح في متى يحافظ React على حالة المكوّن ومتى ينشئ نُسخًا جديدة. وهذا حاسم للمكوّنات ذات الحالة الداخلية:
 
@@ -229,9 +229,9 @@ function ExpensiveItem({ item }: { item: Item }) {
 
 مع مفاتيح الفهرس، تؤدي إضافة عنصر في البداية إلى إعادة تركيب كل المكوّنات، وإعادة تشغيل جميع الحسابات المكلفة. أما مع المفاتيح المستقرة، فلا يحتاج إلى المعالجة إلا العنصر الجديد.
 
-## Advanced key scenarios (سيناريوهات متقدّمة)
+## Advanced key scenarios (سيناريوهات متقدّمة للمفاتيح)
 
-### Nested lists (قوائم متداخلة)
+### Nested lists (القوائم المتداخلة)
 
 عندما تكون لديك قوائم داخل قوائم، يحتاج كل مستوى إلى مفاتيحه المستقرة الخاصة:
 
@@ -256,7 +256,7 @@ function CategoryList({ categories }: { categories: Category[] }) {
 
 لا تحتاج المفاتيح إلى أن تكون فريدة عالميًا، بل بين العناصر الشقيقة فقط. فقد يكون `item.id` نفسه في فئات مختلفة.
 
-### Dynamic content types (محتوى ديناميكي)
+### Dynamic content types (أنواع المحتوى الديناميكية)
 
 أحيانًا تحتوي قائمتك على أنواع مختلفة من المكوّنات:
 
@@ -286,7 +286,7 @@ function FeedList({ posts }: { posts: Post[] }) {
 
 فرغم أن المكوّنات من أنواع مختلفة، يمكنها مشاركة المفاتيح لأنها تمثّل العنصر المنطقي نفسه.
 
-### Conditional rendering (التصيير الشرطي)
+### Conditional rendering (التصيير الشرطي في القوائم)
 
 احذر التصيير الشرطي داخل القوائم:
 
@@ -314,9 +314,9 @@ function ItemList({ items }: { items: Item[] }) {
 
 عندما تختفي المفاتيح ثم تظهر من جديد، يعاملها React كمكوّنات جديدة، فيفقد الحالة ويسبّب إعادات تركيب غير ضرورية.
 
-## Common pitfalls (مزالق شائعة)
+## Common pitfalls (مزالق شائعة وحلولها)
 
-### The works-on-my-machine key (مفتاح يعمل على جهازي)
+### The works-on-my-machine key (مفتاح «يعمل على جهازي»)
 
 ```typescript
 // ❌ Dangerous: Works until you deploy to production
@@ -349,7 +349,7 @@ function MessageList({ messages }: { messages: Message[] }) {
 }
 ```
 
-### Premature optimization keys (التحسين قبل الأوان)
+### Premature optimization keys (مفتاح التحسين قبل الأوان)
 
 ```typescript
 // ❌ Don't get too clever with keys
@@ -369,7 +369,7 @@ function ProductList({ products }: { products: Product[] }) {
 
 استخدم المعرّف فقط. وقاوم الرغبة في ترميز معلومات إضافية داخل المفاتيح — فهذا ما وُجدت الخصائص من أجله.
 
-## Testing key stability (اختبار الاستقرار)
+## Testing key stability (اختبار استقرار المفاتيح)
 
 يمكنك اكتشاف الأخطاء المتعلقة بالمفاتيح ببعض الاختبارات الموجّهة:
 

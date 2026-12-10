@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/react-typescript/building-development-scripts"
 ---
 
-## Build and dev scripts (سكربتات البناء)
+## Build and dev scripts (سكربتات البناء والتطوير)
 
 أضف هذه السكربتات إلى ملف `package.json`:
 

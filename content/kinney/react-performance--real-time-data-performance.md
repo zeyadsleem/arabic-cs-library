@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/real-time-data-perfor
 
 لكن الزمن الحقيقي لا يعني البطء الحقيقي بالضرورة. فبالأنماط الصحيحة — تقييد المعدّل (throttling)، والتجميع (batching)، والمحاكاة الافتراضية (virtualization)، والتحديثات الانتقائية — تستطيع التعامل مع تدفقات بيانات هائلة مع الحفاظ على 60 إطارًا في الثانية. والمفتاح هو فهم مواضع الاختناقات (تلميح: ليست دائمًا حيث تظن) وتنفيذ التحسينات الصحيحة في كل طبقة من طبقات منظومتك. يعرض عليك هذا الدليل كيف تبني تطبيقات React تتعامل مع البيانات الزمنية الحقيقية باحتراف.
 
-## Real-time performance challenges (تحديات الأداء)
+## Real-time performance challenges (فهم تحديات الأداء في الزمن الحقيقي)
 
 تخلق البيانات الزمنية الحقيقية مشكلات أداء فريدة من نوعها:
 
@@ -53,7 +53,7 @@ const updateFrequencyImpact = {
 };
 ```
 
-## Managing WebSocket connections (الاتصالات)
+## Managing WebSocket connections (إدارة اتصالات WebSocket)
 
 إعداد فعّال لـ WebSocket مع إعادة الاتصال والضغط العكسي (backpressure):
 
@@ -270,7 +270,7 @@ export function useWebSocket(url: string) {
 }
 ```
 
-## Throttling and batching updates (التقييد والتجميع)
+## Throttling and batching updates (تقييد التحديثات وتجميعها)
 
 تحكّم في وتيرة التحديثات للحفاظ على الأداء:
 
@@ -423,7 +423,7 @@ export function useThrottledState<T>(
 }
 ```
 
-## Virtualizing large datasets (المحاكاة الافتراضية)
+## Virtualizing large datasets (المحاكاة الافتراضية لمجموعات البيانات الكبيرة)
 
 تعامل مع القوائم الزمنية الحقيقية الكبيرة بكفاءة:
 
@@ -511,7 +511,7 @@ function RealTimeVirtualList<T>({
 }
 ```
 
-## Selective component updates (التحديثات الانتقائية)
+## Selective component updates (تحديثات المكوّنات الانتقائية)
 
 حدّث ما تغيّر فقط:
 
@@ -603,7 +603,7 @@ function RealTimeCell({ path }: { path: string }) {
 }
 ```
 
-## Server-sent events (أحداث الخادم)
+## Server-sent events (أحداث الخادم المرسلة (SSE))
 
 بديل عن WebSockets للبثّ أحادي الاتجاه:
 
@@ -745,7 +745,7 @@ export function useSSE(url: string) {
 }
 ```
 
-## Processing in a Web Worker (المعالجة)
+## Processing in a Web Worker (المعالجة بواسطة Web Worker)
 
 عالج البيانات الزمنية الحقيقية خارج الخيط الرئيسي:
 
@@ -967,7 +967,7 @@ function RealTimeMonitor() {
 }
 ```
 
-## Best practices checklist (قائمة الممارسات)
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ```typescript
 interface RealTimeBestPractices {

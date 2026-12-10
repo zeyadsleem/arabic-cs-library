@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/advanced-type-tricks-f
 
 وفي نهاية هذا، ستفهم كيف تستخدم `satisfies` لتأكيدات أنواع لا تستسلم فيها للاستنتاج، وتأكيدات const لتثبيت واجهات مكوّناتك ثبات الصخر، والأنواع الشرطية والمُسقطة التي تتكيّف مع أي بيانات تُلقيها عليها.
 
-## `satisfies` for type safety (معامل satisfies بلا قيود)
+## `satisfies` for type safety (معامل `satisfies`: أمان أنواع بلا قيود)
 
 معامل `satisfies` (المُقدَّم في TypeScript 4.9) يتيح لك التحقّق من أن شيئًا يطابق نوعًا ما دون تغيير نوعه المستنتج فعليًا. فهو كأن لديك حرّاس أنواع لا يسرق معلومات نوعك.
 
@@ -75,7 +75,7 @@ function Button({ variant, size }: ButtonVariants) {
 >
 > استخدم `satisfies` حين تريد التحقّق من قيد نوعي دون فقدان النوع المستنتج المحدّد. وهو مفيد بصفة خاصة لكائنات الإعداد وجداول البحث.
 
-## const assertions: locked-down APIs (تأكيدات const)
+## const assertions: locked-down APIs (تأكيدات const: واجهات مكوّنات لا تُخترق)
 
 تحوّل تأكيدات const (لاحقة `as const`) القيم القابلة للتغيير إلى أنواع للقراءة فقط وأنواع حرفية. وبالنسبة لمكوّنات React، يجعل هذا واجهاتك أكثر قابلية للتنبؤ ويجعل الإكمال التلقائي أكثر نفعًا بكثير.
 
@@ -150,7 +150,7 @@ function StatusBadge({ status }: { status: StatusType }) {
 }
 ```
 
-## Conditional types (الأنواع الشرطية)
+## Conditional types (الأنواع الشرطية: مكوّنات تتكيّف مع بياناتك)
 
 تتيح لك الأنواع الشرطية إنشاء مكوّنات تغيّر سلوكها بناءً على الأنواع التي تتلقّاها. فكّر فيها كأنها جمل if على مستوى الأنواع.
 
@@ -245,7 +245,7 @@ function Button<T extends 'button' | 'link'>(props: ButtonProps<T>) {
 >
 > يمكن أن تتعقّد الأنواع الشرطية بسرعة. ابدأ ببساطة، ولا تضف التعقيد إلا حين تبرّر فوائد أمان الأنواع كلفة التفكير الإضافي.
 
-## Mapped types (الأنواع المُسقطة)
+## Mapped types (الأنواع المُسقطة: حوِّل الأنواع كالمحترفين)
 
 تتيح لك الأنواع المُسقطة إنشاء أنواع جديدة عبر تحويل خصائص أنواع موجودة. فهي مثل `Array.map()` لكن لتعريفات الأنواع.
 
@@ -379,11 +379,11 @@ emitter.emit('user:login', {
 });
 ```
 
-## Utility types (أنواع الأدوات)
+## Utility types (أنواع الأدوات (utility types) التي تجعل كل شيء ينضبط)
 
 يأتي TypeScript بأنواع أدوات مدمجة تعمل بشكل رائع مع أنماط React. ولنتعرّف على كيفية استخدامها بفاعلية:
 
-### `Pick` and `Omit` (تكوين المكوّنات)
+### `Pick` and `Omit` (`Pick` و `Omit` لتكوين المكوّنات)
 
 ```typescript
 interface User {
@@ -417,7 +417,7 @@ function UserProfile(props: Omit<User, 'isAdmin'>) {
 }
 ```
 
-### `Partial` for update helpers (دوال التحديث)
+### `Partial` for update helpers (`Partial` لدوال التحديث المرنة)
 
 ```typescript
 interface UserSettings {
@@ -453,7 +453,7 @@ function SettingsForm({
 }
 ```
 
-## Putting it together: a typed fetch hook (خُطّاف آمن النوع)
+## Putting it together: a typed fetch hook (جمع كل ذلك معًا: خُطّاف آمن النوع لجلب البيانات)
 
 لنجمع كل هذه التقنيات في مثال عملي — خُطّاف لجلب البيانات يتكيّف مع استجابات API المختلفة:
 
@@ -553,9 +553,9 @@ function UserDetail({ userId }: { userId: string }) {
 }
 ```
 
-## Common mistakes (أخطاء شائعة)
+## Common mistakes (الأخطاء الشائعة وكيف تتجنّبها)
 
-### Do not overcomplicate early (لا تُعقّد الأمور)
+### Do not overcomplicate early (لا تُعقّد الأمور في البداية)
 
 ابدأ بأنواع بسيطة وأضف التعقيد فقط حين تحتاجه:
 
@@ -578,7 +578,7 @@ interface ButtonProps {
 }
 ```
 
-### Watch excessive nesting (التداخل المفرط)
+### Watch excessive nesting (انتبه للتداخل المفرط)
 
 تصبح الأنواع الشرطية المتداخلة بعمق صعبة في التنقيح:
 
@@ -607,7 +607,7 @@ type ActionType<T extends string> = T extends `${ActionPrefix}:${infer Action}` 
 - فكّر في استخدام `any` أو `unknown` لواجهات API الخارجية المتداخلة بعمق
 - قسّم الأنواع المعقّدة إلى أجزاء أصغر قابلة لإعادة الاستخدام
 
-## Where to go next (إلى أين ننتقل)
+## Where to go next (إلى أين ننتقل من هنا)
 
 تفتح حِيَل الأنواع المتقدّمة هذه قدرات كثيرة، لكنها أدوات لا أهداف. فركّز على استخدامها لحلّ مشكلات حقيقية:
 

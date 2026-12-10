@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/rsc-server-actions"
 
 لكن هنا الحكمة: أن مع هذه القوة مسؤولية التعامل الصحيح مع حدّ الخادم/العميل. فالبيانات يجب أن تكون قابلة للتسلسل، والمكوّنات الخاملة تحتاج تنويعًا سليمًا، وتتطلب الإجراءات نمذجةً عناية تجنّبًا لمفاجآت وقت التشغيل. في هذا المرشد سنتكشف كيف نستثمر TypeScript لجعل تلك الأنماط الجديدة آمنةً ومثمرة معًا.
 
-## Server components and actions (إجراءات الخادم)
+## Server components and actions (فهم مكوّنات الخادم وإجراءات الخادم)
 
 لنبدأ بتوضيح ما نتعامل معه:
 
@@ -75,7 +75,7 @@ export async function addToCart(productId: string, quantity: number) {
 
 والسحر هنا أن TypeScript يعلم أن `getProducts()` تُعيد وعدًا، وأن `addToCart` إجراء خادم يمكن استدعاؤه من النماذج أو معالجات الأحداث، وأن كل البيانات المتدفقة بين الخادم والعميل تُسلسَل تلقائيًا.
 
-## Variants of server components (مكوّنات الخاملة)
+## Variants of server components (تنويع مكوّنات الخادم الخاملة)
 
 مكوّنات الخادم خاملة افتراضيًا، ما يعني حاجتك إلى معالجة أنواع Promise على الوجه الصحيح. لننظر إلى الأنماط:
 
@@ -184,7 +184,7 @@ function UserProfile({ user }: { user: User }) {
 >
 > افصل منطق جلب بياناتك عن منطق تصييرك. فهذا يجعل المكوّنات أيسر اختبارًا وفهمًا.
 
-## Type safety for actions (أمان الأنواع)
+## Type safety for actions (أمان الأنواع لإجراءات الخادم)
 
 تطلب إجراءات الخادم تنويعًا متأنيًا ليضمن أن تدفّق البيانات بين الخادم والعميل آمن. وإليك كيف تبني إجراءات محصّنة:
 
@@ -313,7 +313,7 @@ export async function deletePost(postId: string): Promise<ActionResult> {
 }
 ```
 
-## Form integration patterns (الدمج مع النماذج)
+## Form integration patterns (أنماط الدمج مع النماذج)
 
 تتكامل إجراءات الخادم مع النماذج تكاملًا جميلًا. وإليك كيفية معالجة أنماط النماذج المختلفة بتنويع سليم:
 
@@ -415,7 +415,7 @@ export default function QuickPostForm() {
 >
 > حين تستدعي إجراء خادم مباشرةً من خاصية action للنموذج، يحصل تلقائيًا على FormData كوسيط. ولهذا يعالج مساعد `createAction` عندنا أنواع الإدخال غير المعروفة.
 
-## Compound data flows (تدفقات مركّبة)
+## Compound data flows (التعامل مع تدفقات البيانات المركّبة)
 
 في التطبيقات الأكثر تقدّمًا ستحتاج إلى أنماط تعالج علاقات البيانات المركّبة ومزامنة الحالة:
 
@@ -499,7 +499,7 @@ export const bulkUpdatePosts = createAction(
 );
 ```
 
-## Optimistic updates (تحديثات متفائلة)
+## Optimistic updates (تحديثات متفائلة بواسطة إجراءات الخادم)
 
 أحيانًا تريد تغذيةً راجعة فورية لواجهة المستخدم في أثناء تنفيذ إجراء الخادم. وإليك كيف تطبّق التحديثات المتفائلة بأمان:
 
@@ -604,7 +604,7 @@ export const togglePostPublished = createAction(z.string().uuid(), async (postId
 >
 > تمهّل مع التحديثات المتفائلة في العمليات التي قد تفشل. واطمئن أن لديك استراتيجية تراجع ورسائل أخطاء واضحة للمستخدمين.
 
-## Error boundaries and failures (حدود الأخطاء)
+## Error boundaries and failures (حدود الأخطاء وإخفاقات إجراءات الخادم)
 
 قد تفشل إجراءات الخادم في صور شتى — مشكلات الشبكة، وأخطاء التحقق، وقيود قاعدة البيانات، أو مخالفات منطق العمل. وإليك كيف تعالجها برفق:
 
@@ -739,7 +739,7 @@ export default async function PostPage({ params }: { params: { postId: string } 
 }
 ```
 
-### Caching action results (تخزين النتائج)
+### Caching action results (تخزين نتائج إجراءات الخادم مؤقتًا)
 
 من أجل إجراءات الخادم المكلفة، طبّق التخزين المؤقت:
 
@@ -825,11 +825,11 @@ export const checkJobStatus = createAction(z.string(), async (jobId: string) => 
 });
 ```
 
-## Real patterns and practices (أفضل الممارسات)
+## Real patterns and practices (أنماط من الواقع وأفضل الممارسات)
 
 إليك بعض الأنماط الجاهزة للإنتاج في حالات الاستخدام الشائعة:
 
-### Multi-step forms with actions (متعددة الخطوات)
+### Multi-step forms with actions (نماذج متعددة الخطوات مع إجراءات الخادم)
 
 ```typescript
 // Multi-step form state management
@@ -886,7 +886,7 @@ export const processFormStep = createAction(
 );
 ```
 
-### Live updates (الزمن الحقيقي)
+### Live updates (التحديثات في الزمن الحقيقي)
 
 ```typescript
 'use client';
@@ -926,7 +926,7 @@ export function LiveDataComponent({ initialData }: { initialData: any[] }) {
 }
 ```
 
-## Testing server code (اختبار مكوّنات الخادم)
+## Testing server code (اختبار مكوّنات الخادم وإجراءاتها)
 
 اختبار هذه الأنماط الجديدة يستلزم بعض المقاربات الخاصة:
 
@@ -1010,7 +1010,7 @@ describe('createPost Server Action', () => {
 });
 ```
 
-## Next steps and production notes (اعتبارات الإنتاج)
+## Next steps and production notes (الخطوات التالية واعتبارات الإنتاج)
 
 تُمثّل مكوّنات خادم React وإجراءاتُ الخادم تحوّلًا هامًّا في تطوير React. وإليك ما ينبغي أن تركّز عليه أثناء تبنّي هذه الأنماط:
 

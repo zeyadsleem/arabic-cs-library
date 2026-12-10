@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/useoptimistic-typed-op
 
 لنستكشف كيفية بناء أنماط واجهة مستخدم متفائلة قوية وآمنة من حيث الأنواع، تتعامل برفق مع المسار السعيد، وأخطاء الشبكة، وكل ما بينهما.
 
-## What optimistic updates are (التحديثات المتفائلة)
+## What optimistic updates are (ما هي التحديثات المتفائلة؟)
 
 التحديثات المتفائلة (Optimistic Updates) هي نمط في واجهة المستخدم حيث تُظهر فورًا النتيجة المتوقعة لإجراء المستخدم، ثم تُطابِقها مع استجابة الخادم الفعلية بعد ذلك. بدلًا من عرض مؤشر التحميل أثناء انتظار الخادم، تفترض أن الإجراء سينجح وتُحدّث واجهة المستخدم وفقًا لذلك.
 
@@ -22,7 +22,7 @@ source: "https://stevekinney.com/courses/react-typescript/useoptimistic-typed-op
 
 الفكرة الرئيسية هي أن معظم إجراءات المستخدم تنجح في معظم الأوقات. من خلال التحسين للحالة الشائعة، تُنشئ تجربة مستخدم أسرع.
 
-## Understanding `useOptimistic` (فهم الخُطّاف)
+## Understanding `useOptimistic` (فهم خطّاف `useOptimistic`)
 
 يوفر خطّاف `useOptimistic` في React 19 تجريدًا نظيفًا لهذا النمط. يدير جزأين من الحالة: البيانات الفعلية والنسخة المتفائلة التي قد تختلف مؤقتًا.
 
@@ -46,7 +46,7 @@ function MyComponent() {
 - **الحالة الحالية (Current state)**: الحالة الفعلية والمؤكدة من الخادم
 - **دالة الاختزال (Reducer function)**: كيفية تطبيق التحديثات المتفائلة على تلك الحالة
 
-## Typing optimistic updates (إعداد الأنواع)
+## Typing optimistic updates (إعداد الأنواع للتحديثات المتفائلة)
 
 لنُنشئ نظام «إعجاب» بنمذجة مناسبة بـ TypeScript. أولًا، سنُعرّف الأنواع الأساسية:
 
@@ -79,7 +79,7 @@ type LikeResponse =
 
 لاحظ كيف نمذجنا كلًا من الإجراءات المتفائلة وردود الخادم المحتملة. هذا يمنحنا أمانًا أثناء الترجمة عند التعامل مع سيناريوهات مختلفة.
 
-## A type-safe optimistic hook (خطّاف آمن)
+## A type-safe optimistic hook (بناء خطّاف متفائل آمن من حيث الأنواع)
 
 لنُنشئ خطّافًا قابلاً لإعادة الاستخدام يُغلّف منطق «الإعجاب» المتفائل:
 
@@ -159,7 +159,7 @@ function useOptimisticLikes(posts: Post[]) {
 }
 ```
 
-## Complex optimistic state (حالة معقّدة)
+## Complex optimistic state (التعامل مع حالة متفائلة معقّدة)
 
 بالنسبة للسيناريوهات الأكثر تعقيدًا، قد تحتاج إلى نمذجة أنواع متعددة من التحديثات المتفائلة. لنوسّع مثالنا ليتعامل مع التعليقات:
 
@@ -276,7 +276,7 @@ function useOptimisticComments(postsWithComments: PostWithComments[]) {
 }
 ```
 
-## Reconciling with the server (المطابقة)
+## Reconciling with the server (المطابقة مع حالة الخادم)
 
 أحد أصعب جوانب التحديثات المتفائلة هو التعامل مع المطابقة عندما تتغير حالة الخادم. تحتاج إلى توخي الحذر بشأن كيفية دمج الحالة المتفائلة مع بيانات الخادم الجديدة.
 
@@ -323,7 +323,7 @@ function PostsWithOptimisticUpdates() {
 >
 > عند تحديث بيانات الخادم، يُطابِق `useOptimistic` تلقائيًا عن طريق تطبيق أي إجراءات متفائلة معلّقة على حالة الخادم الجديدة. وهذا يعني أن تحديثاتك المتفائلة «تلتصق» حتى تُلغى صراحةً.
 
-## Error handling patterns (معالجة الأخطاء)
+## Error handling patterns (أنماط معالجة الأخطاء)
 
 تتطلب التحديثات المتفائلة القوية معالجة مدروسة للأخطاء. إليك بعض الأنماط التي تعمل جيدًا:
 
@@ -379,7 +379,7 @@ function useResilientOptimisticUpdates<T, A>(
 }
 ```
 
-### Retry logic (إعادة المحاولة)
+### Retry logic (منطق إعادة المحاولة)
 
 بالنسبة للإجراءات الحرجة، قد ترغب في إعادة المحاولة تلقائيًا:
 
@@ -404,7 +404,7 @@ async function withRetry<T>(operation: () => Promise<T>, maxRetries = 3, delay =
 }
 ```
 
-## Testing optimistic updates (اختبار التحديثات)
+## Testing optimistic updates (اختبار التحديثات المتفائلة)
 
 يتطلب اختبار السلوك المتفائل محاكاة سيناريوهات النجاح والفشل:
 
@@ -451,7 +451,7 @@ describe('OptimisticLikes', () => {
 });
 ```
 
-## Real-world considerations (اعتبارات واقعية)
+## Real-world considerations (اعتبارات من العالم الواقعي)
 
 عند تنفيذ التحديثات المتفائلة في تطبيقات الإنتاج، ضع هذه الأنماط في الاعتبار:
 
@@ -489,7 +489,7 @@ function resolveOptimisticConflict<T>(
 }
 ```
 
-### Bandwidth considerations (عرض النطاق)
+### Bandwidth considerations (اعتبارات عرض النطاق الترددي)
 
 بالنسبة للمستخدمين على اتصالات بطيئة، فكر في تجميع التحديثات المتفائلة:
 

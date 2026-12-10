@@ -37,7 +37,7 @@ function UserProfile({ bio }: { bio: string }) {
 
 هذا يعمل، لكنه يعتمد على انضباط المطوّر. وماذا يحدث عندما يضيف أحدهم مكوّنًا جديدًا بعد ستّة أشهر ويتّنسى خطوة التنقية؟ يمكن لـ TypeScript أن يساعدنا في جعل هذا الخطأ مستحيلًا.
 
-## Modeling trust with types (نمذجة الثقة)
+## Modeling trust with types (نمذجة الثقة عبر الأنواع)
 
 الفكرة المحورية أنّنا يمكننا استعمال نظام أنواع TypeScript للتمييز بين السلاسل الموثوقة وغير الموثوقة. وبعد أن تُنقّى السلسلة تنقيةً سليمة، سنغلّفها في نوع موسوم (branded) لا يمكن إنشاؤه إلّا عبر عمليات آمنة.
 
@@ -83,7 +83,7 @@ export function escapeText(content: UntrustedString): TrustedText {
 }
 ```
 
-## Type-safe HTML rendering (تصيير HTML)
+## Type-safe HTML rendering (تصيير HTML الآمن من حيث الأنواع)
 
 الآن يمكننا إنشاء مكوّن يقبل HTML موثوقًا فقط:
 
@@ -114,7 +114,7 @@ function BrokenProfile({ bio }: { bio: string }) {
 }
 ```
 
-## Safe form input handling (مدخلات النماذج)
+## Safe form input handling (التعامل الآمن مع مدخلات النماذج)
 
 مدخلات النماذج مصدر شائع آخر لثغرات XSS. لنصنع نمطًا آمنًا من حيث الأنواع للتعامل مع إدخال المستخدم:
 
@@ -174,7 +174,7 @@ function UserForm() {
 }
 ```
 
-## Email validation (البريد الإلكتروني)
+## Email validation (التحقّق من البريد الإلكتروني بأمان)
 
 إليك كيف يمكننا تنفيذ دالة `validateEmail` تلك مع معالجة أخطاء سليمة:
 
@@ -201,7 +201,7 @@ export function validateEmail(email: UntrustedString): TrustedText {
 }
 ```
 
-## Real API integration (واجهات البرمجة)
+## Real API integration (التكامل مع واجهات البرمجة في العالم الحقيقي)
 
 عند العمل مع واجهات برمجية خارجية، غالبًا ما لا يمكنك الوثوق بالبيانات التي تتلقّاها. وإليك كيف تتعامل مع استجابات الواجهات البرمجية بأمان:
 
@@ -246,7 +246,7 @@ async function fetchUser(userId: number): Promise<{
 
 يجمع هذا النهج بين تحقّق Zod وقت التشغيل وأنواع الأمان لدينا، بما يضمن أنّ البيانات صحيحة بنيويًا ومنقّاة تنقيةً سليمة في آنٍ واحد.
 
-## Advanced: content security policies (سياسات الأمن)
+## Advanced: content security policies (متقدّم: سياسات أمن المحتوى)
 
 لأمان إضافي، فكّر في تنفيذ ترويسات سياسة أمن المحتوى (CSP) إلى جانب تنقيتك الآمنة من حيث الأنواع:
 
@@ -265,7 +265,7 @@ const cspDirectives = [
 
 تعمل CSP كخطّ دفاع ثانٍ — حتى لو تسلّل المحتوى الخبيث بشكلٍ ما عبر تنقيتك، فسيحظر المتصفّح تنفيذه.
 
-## Helpers for common cases (دوالّ مساعدة)
+## Helpers for common cases (دوالّ مساعدة للحالات الشائعة)
 
 إليك بعض الدوالّ العملية التي قد ترغب في وجودها في حقيبة أدوات الأمان لديك:
 
@@ -295,7 +295,7 @@ const userContent = sanitizeHtml(untrusted(userInput));
 const combined = html`<div>${staticContent}${userContent}</div>`;
 ```
 
-## Testing your safeguards (اختبار الإجراءات)
+## Testing your safeguards (اختبار إجراءاتك الأمنية)
 
 لا تنسَ اختبار منطق التنقية لديك! وإليك بعض حمولات XSS الشائعة التي يمكنك الاختبار مقابلها:
 

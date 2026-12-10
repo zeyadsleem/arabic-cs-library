@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/bundle-analysis-deep-
 
 الفرق بين تطبيق React سريع وآخر بطيء يعود غالبًا إلى ما داخل الحزمة. فكل كيلوبايت مهم، خصوصًا على شبكات الهاتف حيث قد يستغرق 200KB ثلاث ثوانٍ للتنزيل. أتقن تحليل الحزمة، وستلتقط تراجع الأداء قبل المستخدمين، وتحدّد فرص تحسين لا يكشفها حدسك أبدًا، وتتخذ قرارات مدروسة بشأن كل اعتماد تضيفه.
 
-## Understanding your bundle (بنية الحزمة)
+## Understanding your bundle (فهم بنية حزمتك)
 
 تُنتج تطبيقات React الحديثة عادةً ملفات حزمة متعددة عبر تقسيم الشيفرة:
 
@@ -40,7 +40,7 @@ const bundleBreakdown = {
 
 تخدم كل حزمة استراتيجية تخزين مؤقت مختلفة — فحزم المورّدين نادرًا ما تتغيّر، وحزم التطبيق الأساسية تتغيّر مع تحديثات التطبيق، وحزم المكوّنات تتغيّر عند تعديل الميزات.
 
-## Webpack Bundle Analyzer (رؤية بالأشعة السينية)
+## Webpack Bundle Analyzer (Webpack Bundle Analyzer: رؤيتك بالأشعة السينية)
 
 يُعدّ webpack-bundle-analyzer المعيار الذهبي لتصوّر محتوى الحزمة:
 
@@ -88,7 +88,7 @@ module.exports = {
 }
 ```
 
-### Reading the output (مخرجات المحلّل)
+### Reading the output (قراءة مخرجات المحلّل)
 
 يعرض محلّل الحزمة ثلاثة مقاييس رئيسية لكل وحدة:
 
@@ -141,7 +141,7 @@ const analysisFindings = {
 };
 ```
 
-### Advanced analysis techniques (تحليل متقدّم)
+### Advanced analysis techniques (تقنيات تحليل متقدّمة)
 
 ```javascript
 // Custom webpack plugin to analyze bundle composition
@@ -222,7 +222,7 @@ class BundleCompositionAnalyzer {
 }
 ```
 
-## Analyzing source maps (خرائط المصدر)
+## Analyzing source maps (تحليل خرائط المصدر)
 
 تكشف خرائط المصدر التركيب الحقيقي لحزمك المصغَّرة:
 
@@ -310,7 +310,7 @@ async function analyzeSourceMaps() {
 
 ## Auditing dependencies (تدقيق الاعتمادات)
 
-### Automated dependency analysis (تحليل آلي)
+### Automated dependency analysis (تحليل الاعتمادات الآلي)
 
 ```javascript
 // package.json analyzer
@@ -501,9 +501,9 @@ async function generateDependencyReport() {
 }
 ```
 
-## Bundle optimization strategies (استراتيجيات التحسين)
+## Bundle optimization strategies (استراتيجيات تحسين الحزمة)
 
-### Improving tree shaking (اهتزاز الشجرة)
+### Improving tree shaking (تعزيز اهتزاز الشجرة)
 
 يزيل اهتزاز الشجرة الشيفرة غير المستخدمة من حزمتك. وعند تحليل الحزم، ابحث عن:
 
@@ -513,7 +513,7 @@ async function generateDependencyReport() {
 
 لتفاصيل تهيئة اهتزاز الشجرة وتحسينه، انظر [تحسين اهتزاز الشجرة](https://stevekinney.com/courses/react-performance/tree-shaking-optimization).
 
-### Improving code splitting (تقسيم الشيفرة)
+### Improving code splitting (تحسين تقسيم الشيفرة)
 
 ```typescript
 // React component with optimized code splitting
@@ -579,7 +579,7 @@ function NavigationLink({ to, children }: { to: string; children: React.ReactNod
 }
 ```
 
-## Integrating performance tests (اختبارات الأداء)
+## Integrating performance tests (دمج اختبارات الأداء)
 
 ```javascript
 // Bundle size regression testing

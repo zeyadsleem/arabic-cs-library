@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/react-performance/the-use-hook"
 
 لنستكشف كيف يبسّط `use()` جلب البيانات، ويحسّن الأداء، وينشئ معماريات مكوّنات أسهل صيانة.
 
-## Why `use()` matters (لماذا يهم)
+## Why `use()` matters (لماذا يهم use())
 
 قبل `use()`، كان التعامل مع البيانات غير المتزامنة يعني التلاعب بحالات التحميل وحدود الأخطاء وحلّ الوعود عبر خُطّافات متعددة. وكنت ترى عادةً شيئًا كهذا:
 
@@ -48,7 +48,7 @@ function UserProfile({ userId }: { userId: string }) {
 
 تُعالَج حالات التحميل ومعالجة الأخطاء الآن عبر حدود Suspense الأعلى في شجرة مكوّناتك، ما يفضي إلى فصل أفضل للمسؤوليات وشيفرة أكثر تصريحية.
 
-## Basic promise usage (الاستخدام الأساسي)
+## Basic promise usage (الاستخدام الأساسي للوعود)
 
 أكثر حالات استخدام `use()` شيوعًا هو استهلاك الوعود. وإليك كيف يعمل ذلك عمليًا:
 
@@ -128,7 +128,7 @@ function ConditionalTheme({ showThemed }: { showThemed: boolean }) {
 
 هذه المرونة مفيدة خصوصًا للمكوّنات التي قد لا تحتاج دائمًا إلى قيم السياق، أو عند بناء مكوّنات قابلة لإعادة الاستخدام تعمل مع مزوّدي سياق اختياريين.
 
-## Caching and performance (التخزين المؤقت)
+## Caching and performance (التخزين المؤقت والأداء)
 
 من الجوانب الحاسمة في `use()` فهم كيفية تعامل React مع تخزين الوعود مؤقتًا. لا يخزّن React الوعود تلقائيًا — فإذا مرّرت نسخة وعد جديدة في كل تصيير، دخلت في حلقة لا نهائية من التعليق وإعادة التصيير:
 
@@ -142,7 +142,7 @@ function BadExample({ userId }: { userId: string }) {
 
 بدلًا من ذلك، عليك ضمان استقرار الوعد. وإليك عدة مقاربات:
 
-### Memoizing promises (تخزين الوعود)
+### Memoizing promises (تخزين الوعود مؤقتًا (memoization))
 
 ```typescript
 import { use, useMemo, Suspense } from 'react';
@@ -156,7 +156,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### Promises outside the component (خارج المكوّن)
+### Promises outside the component (إدارة الوعود خارج المكوّن)
 
 ```typescript
 // Create promises outside of components or in a cache
@@ -175,7 +175,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### With data fetching libraries (مكتبات الجلب)
+### With data fetching libraries (الاستخدام مع مكتبات جلب البيانات)
 
 مكتبات مثل SWR وReact Query وRelay تتولّى تخزين الوعود مؤقتًا نيابةً عنك بالفعل:
 
@@ -250,9 +250,9 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-## Patterns from practice (أنماط عملية)
+## Patterns from practice (أنماط من الواقع العملي)
 
-### Composing async resources (موارد متعددة)
+### Composing async resources (تركيب موارد غير متزامنة متعددة)
 
 من نقاط قوة `use()` تركيب موارد غير متزامنة متعددة بنظافة:
 
@@ -282,7 +282,7 @@ function App() {
 }
 ```
 
-### Sequential versus parallel loading (المتوازي)
+### Sequential versus parallel loading (التحميل المتتالي مقابل التحميل المتوازي)
 
 انتبه إلى طريقة هيكلة نداءاتك غير المتزامنة. فنداءات `use()` المتتابعة تُنشئ شلالات تحميل:
 
@@ -335,7 +335,7 @@ function ArticlePage({ articleId }: { articleId: string }) {
 
 ## Migration strategies (استراتيجيات الترحيل)
 
-### From `useEffect` plus `useState` (من الخُطّافات)
+### From `useEffect` plus `useState` (من `useEffect` + `useState`)
 
 إذا كنت تُرحّل من أنماط `useEffect` + `useState` التقليدية:
 
@@ -364,7 +364,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### From data fetching libraries (من المكتبات)
+### From data fetching libraries (من مكتبات جلب البيانات)
 
 تدعم مكتبات جلب البيانات كثيرة بالفعل وضع Suspense، ما يجعل الترحيل مباشرًا:
 
@@ -395,7 +395,7 @@ function UserProfile({ userId }: { userId: string }) {
 
 ## Performance considerations (اعتبارات الأداء)
 
-### `use()` versus classic hooks (المقارنة)
+### `use()` versus classic hooks (متى تستخدم use() مقابل الخُطّافات التقليدية)
 
 يبدع `use()` عندما تريد:
 
@@ -410,7 +410,7 @@ function UserProfile({ userId }: { userId: string }) {
 - **توافق مع الشيفرة القديمة**: العمل مع إصدارات React الأقدم
 - **تجربة تحميل دقيقة التفصيل**: حالات تحميل مختلفة لأجزاء مختلفة من واجهتك
 
-### Bundle size and tree shaking (حجم الحزمة)
+### Bundle size and tree shaking (حجم الحزمة واهتزاز الشجرة)
 
 `use()` جزء من حزمة React الأساسية، فلا وزن إضافي. لكن انتبه إلى كيفية هيكلة جلب بياناتك لتجنّب تضمين شيفرة غير ضرورية:
 
@@ -442,7 +442,7 @@ function UserProfile({ userId, includeAnalytics }: Props) {
 
 ومع تطوّر المنظومة، توقّع أن تتبنّى مكتبات وأطر أكثر `use()` لأنماط غير متزامنة أنظف. والمفتاح هو فهم متى وكيف تطبّقه بفعالية — وهو ما يعني غالبًا إعادة التفكير في تدفّق بياناتك من إدارة حالة أمرّية إلى استهلاك تصريحي للموارد.
 
-## Prerequisites (المتطلبات السابقة) {#prerequisites}
+## Prerequisites (المتطلبات السابقة {#prerequisites})
 
 - فهم React Suspense وحدود الأخطاء
 - خبرة بالوعود وasync/await في JavaScript

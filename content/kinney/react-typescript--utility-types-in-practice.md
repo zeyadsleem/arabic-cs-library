@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/utility-types-in-pract
 
 لنستكشف كيف تحلّ أنواع الأدوات هذه مشكلات العالم الحقيقي™ في تطبيقات React، من تبسيط تحديثات الحالة إلى إنشاء واجهات مكوّنات مرنة دون شيفرة متكرّرة.
 
-## The rigid types problem (الأنواع الجامدة)
+## The rigid types problem (المشكلة مع الأنواع الجامدة)
 
 تأمّل هذا المشهد الشائع: أنت تبني نموذج ملف تعريف مستخدم يحتاج إلى التعامل مع تحديثات جزئية. ودون أنواع الأدوات، قد تنتهي إلى فوضى كهذه:
 
@@ -49,7 +49,7 @@ function ProfileForm({
 - **خطر الانحراف**: حين يتغيّر `User`، قد تنسى تحديث `UserUpdateProps`
 - **الاستثناءات اليدوية**: عليك أن تتذكّر أيّ الحقول لا يجوز تحديثها
 
-## Where utility types fit (أنواع الأدوات)
+## Where utility types fit (ولأنواع الأدوات موضعها)
 
 تحلّ أنواع الأدوات هذه المشكلات عبر تحويل الأنواع القائمة بدلًا من تكرارها. وإليك المثال نفسه بعد التنظيف:
 
@@ -74,11 +74,11 @@ function ProfileForm({ user, onUpdate }: { user: User; onUpdate: (updates: UserU
 
 أصبح لديك الآن مصدر واحد موثوق لشكل المستخدم، ويبقى نوع التحديث لديك متزامنًا معه تلقائيًا.
 
-## Partial: everything optional (جعل كل شيء اختياريًا)
+## Partial: everything optional (Partial: جعل كل شيء اختياريًا)
 
 يجعل `Partial<T>` جميع الخصائص في `T` اختيارية، وهو مثالي لتحديثات الحالة وكائنات الإعداد.
 
-### Simple state updates (تحديثات الحالة)
+### Simple state updates (تحديثات الحالة بتصميم بسيط)
 
 ```typescript
 interface FormState {
@@ -154,11 +154,11 @@ function Chart({ config = {} }: { config?: Partial<ChartConfig> }) {
 <Chart config={{ width: 600, showLegend: false }} />
 ```
 
-## Pick: take what you need (اختيار ما تحتاجه)
+## Pick: take what you need (Pick: اختيار ما تحتاجه)
 
 ينشئ `Pick<T, K>` نوعًا جديدًا عبر انتقاء الخصائص المحدّدة فقط من `T`. وهو مثالي لخصائص المكوّنات التي تحتاج مجرّد مجموعة جزئية من واجهة أكبر.
 
-### Card components with flexible data (بيانات مرنة)
+### Card components with flexible data (مكوّنات البطاقات ببيانات مرنة)
 
 ```typescript
 interface Article {
@@ -206,7 +206,7 @@ function ArticlePreview({ article }: {
 }
 ```
 
-### Form field components (حقول النماذج)
+### Form field components (مكوّنات حقول النماذج)
 
 ممتاز `Pick` لإنشاء مكوّنات نماذج قابلة لإعادة الاستخدام تعمل مع أشكال بيانات مختلفة:
 
@@ -251,11 +251,11 @@ function NameField<T extends { name: string }>({
 <NameField item={product} onChange={(name) => updateProduct({ name })} />
 ```
 
-## Omit: drop what you do not need (استبعاد)
+## Omit: drop what you do not need (Omit: استبعاد ما لا تريده)
 
 ينشئ `Omit<T, K>` نوعًا جديدًا عبر استبعاد الخصائص المحدّدة من `T`. وهو عكس `Pick` ومثالي لإنشاء واجهات عامة انطلاقًا من أنواع داخلية.
 
-### Public versus private props (العامة والخاصة)
+### Public versus private props (خصائص المكوّنات العامة مقابل الخاصة)
 
 ```typescript
 interface InternalButtonProps {
@@ -284,7 +284,7 @@ export function Button(props: ButtonProps) {
 }
 ```
 
-### Removing conflicting props (الخصائص المتعارضة)
+### Removing conflicting props (إزالة الخصائص المتعارضة)
 
 أحيانًا تحتاج إلى تغليف عنصر أصلي لكن مع التحكّم في سلوكيات معيّنة:
 
@@ -317,11 +317,11 @@ function ControlledInput({ value, onChange, ...inputProps }: ControlledInputProp
 />
 ```
 
-## Record: indexed types (أنواع الفهرسة)
+## Record: indexed types (Record: إنشاء أنواع الفهرسة)
 
 ينشئ `Record<K, T>` نوع كائن بمفاتيح من النوع `K` وقيم من النوع `T`. وهو مثالي للقاموس وجداول البحث والحالة التي تُفهرَس بقيم ديناميكية.
 
-### Dynamic form state (حالة نموذج)
+### Dynamic form state (حالة نموذج ديناميكية)
 
 ```typescript
 // ✅ Type-safe form state for dynamic fields
@@ -366,7 +366,7 @@ function DynamicForm({ fieldNames }: { fieldNames: string[] }) {
 }
 ```
 
-### State keyed by id (حسب المعرّف)
+### State keyed by id (حالة المكوّنات حسب المعرّف)
 
 إدارة المجموعات التي تحتاج فيها إلى عمليات بحث سريعة بالمعرّف:
 
@@ -417,7 +417,7 @@ function useUserList() {
 }
 ```
 
-## Combining utility types (دمج الأنواع)
+## Combining utility types (دمج أنواع الأدوات)
 
 القوة الحقيقية تكمن في دمج أنواع الأدوات لإنشاء الواجهات التي تحتاجها بالضبط:
 
@@ -475,7 +475,7 @@ type EditableFields = Pick<PublicUser, 'name' | 'email'>;
 type UserUpdate = Partial<EditableFields>;
 ```
 
-### Consider type aliases (الأسماء المستعارة)
+### Consider type aliases (فكّر في الأسماء المستعارة (type aliases))
 
 للتوليفات المستخدَمة كثيرًا، أنشئ أسماءً مستعارة مسمّاة:
 
@@ -490,7 +490,7 @@ type ProductCreate = CreateRequest<Product>;
 type ProductUpdate = UpdateRequest<Product>;
 ```
 
-## When not to use them (متى تتجنّبها)
+## When not to use them (متى لا تستخدم أنواع الأدوات)
 
 ليست أنواع الأدوات هي الحلّ دائمًا. أحيانًا تكون الواجهات الصريحة أوضح:
 
@@ -510,9 +510,9 @@ interface ButtonProps {
 
 استخدم أنواع الأدوات حين تقضي على التكرار أو تعبّر عن علاقات بين الأنواع. واستخدم الواجهات الصريحة حين يكون النوع بسيطًا أو حين يتفوّق الوضوح على الذكاء.
 
-## Patterns and traps (أنماط ومَطبّات)
+## Patterns and traps (أنماط شائعة ومَطبّات)
 
-### Combining with generics (الأنواع العامة)
+### Combining with generics (الدمج مع الأنواع العامة)
 
 تعمل أنواع الأدوات بسلاسة مع المكوّنات ذات الأنواع العامة:
 
@@ -545,7 +545,7 @@ function ResourceForm<T extends ApiResource>({
 }
 ```
 
-### Watch for `any` leaks (تسرّب any)
+### Watch for `any` leaks (انتبه لتسرّب `any`)
 
 ```typescript
 // ❌ Record with any loses type safety

@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/useref-and-imperative-
 
 إذا سبق لك أن وجدت نفسك تقول «دعني فقط آخذ ذلك العنصر من DOM»، فالمراجع في صفّك. لكن مثل كل أداة قوية، لها حوافّ حادة — ولا سيما في TypeScript حيث تحتاج إلى مصارعة الأنواع الخاصة بعناصر DOM وكائنات المراجع القابلة للتغيير وواجهات المكوّنات.
 
-## The `useRef` playground (ملعب useRef)
+## The `useRef` playground (ملعب `useRef`)
 
 لنبدأ بأشيع نمط مراجع: `useRef` للوصول إلى عناصر DOM. يحتاج TypeScript إلى أن يعرف ما الذي تخزّنه، وعناصر DOM لها أنواع محدّدة.
 
@@ -68,7 +68,7 @@ export function DOMReferences() {
 }
 ```
 
-## Storing values with `useRef` (تخزين القيم)
+## Storing values with `useRef` (تخزين القيم باستخدام `useRef`)
 
 `useRef` ليس مخصّصًا لعناصر DOM فحسب — بل مثالي أيضًا لتخزين القيم القابلة للتغيير التي تبقى بين التصييرات (renders) دون أن تسبّب تصييرات جديدة. فكّر فيه كـ«صندوق» يمكنك وضع أي شيء بداخله.
 
@@ -128,7 +128,7 @@ export function TimerComponent() {
 >
 > عند تخزين قيم غير مرتبطة بـ DOM داخل المراجع، نمّطها صراحةً في كل مرة. فـ`useRef<number>()` دون قيمة أولية ينشئ `MutableRefObject<number | undefined>`، وهو ما تريده عادةً لمعرّفات المؤقّتات (timers) أو غيرها من القيم الاختيارية.
 
-## Callback refs (مراجع الاستدعاء)
+## Callback refs (مراجع الاستدعاء: حين لا يكفي `useRef`)
 
 أحيانًا يبدو `useRef` مرهقًا — مثلًا حين تحتاج إلى تشغيل شيفرة فور توفّر عنصر DOM، أو حين تعمل مع عناصر ديناميكية. تتيح لك مراجع الاستدعاء تمرير دالة بدل كائن مرجع، ويستدعيها React مع العنصر.
 
@@ -214,7 +214,7 @@ export function DynamicListRefs() {
 }
 ```
 
-## Forwarding refs (تمرير المراجع)
+## Forwarding refs (تمرير المراجع: تفويض المسؤولية)
 
 عندما تنشئ مكوّنات قابلة لإعادة الاستخدام، فغالبًا ما تريد للمكوّنات الأب أن تصل إلى عناصر DOM الداخلية. يتيح لك `forwardRef` «تمرير» مرجع عبر مكوّنك إلى العنصر في داخله.
 
@@ -290,7 +290,7 @@ export function ParentWithForwardedRef() {
 >
 > عند استخدام `forwardRef`، تستقبل دالة المكوّن `props` أولًا ثم `ref` ثانيًا. ويختلف هذا عن النمط المعتاد حيث يكون `ref` جزءًا من `props`.
 
-## Imperative handles (المقابض الإجرائية)
+## Imperative handles (المقابض الإجرائية: واجهات منتقاة)
 
 أحيانًا لا تريد كشف عنصر DOM بالكامل — بل تريد إنشاء واجهة إجرائية منتقاة. يتيح لك `useImperativeHandle` تخصيص ما يُكشف عندما يصل المكوّن الأب إلى مرجعك.
 
@@ -398,9 +398,9 @@ export function VideoController() {
 }
 ```
 
-## Patterns and pitfalls (الأنماط والمزالق)
+## Patterns and pitfalls (الأنماط الشائعة والمزالق)
 
-### The null check dance (التحقّق من القيم الفارغة)
+### The null check dance (رقصة التحقّق من القيم الفارغة)
 
 تبدأ مراجع DOM بقيمة `null`، لذا ستجري تحقّقات من `null` باستمرار. إليك بعض الأنماط التي تجعل ذلك أقل إزعاجًا:
 
@@ -448,7 +448,7 @@ export function NullCheckPatterns() {
 }
 ```
 
-### Ref timing pitfalls (مزالق التوقيت)
+### Ref timing pitfalls (مزالق التوقيت في المراجع)
 
 المراجع غير متاحة أثناء أول تصيير — تُضبط في مرحلة الالتزام (commit). إذا احتجت إلى تشغيل شيفرة عند توفّر المرجع، فاستخدم `useEffect`:
 
@@ -476,7 +476,7 @@ export function RefTimingExample() {
 }
 ```
 
-### Combining several refs (عدة مراجع)
+### Combining several refs (الجمع بين عدة مراجع)
 
 أحيانًا تحتاج إلى استخدام مرجع مُمرَّر ومرجع داخلي خاص بك في الوقت نفسه. إليك كيفية التعامل مع ذلك:
 
@@ -536,9 +536,9 @@ EnhancedButton.displayName = 'EnhancedButton';
 - **هل تبني مكوّنًا قابلًا لإعادة الاستخدام ينبغي أن يكشف عنصره؟** → `forwardRef`
 - **هل تريد كشف واجهة منتقاة بدل العنصر الخام؟** → `forwardRef` + `useImperativeHandle`
 
-## Real use cases (حالات الاستخدام)
+## Real use cases (حالات استخدام من العالم الحقيقي™)
 
-### Focus management (إدارة التركيز)
+### Focus management (إدارة التركيز (Focus Management))
 
 ```typescript
 import { useRef, useEffect } from 'react';
@@ -585,7 +585,7 @@ export function FocusTrap({ children, active }: FocusTrapProps) {
 }
 ```
 
-### Coordinating form fields (حقول النماذج)
+### Coordinating form fields (تنسيق حقول النماذج)
 
 ```typescript
 import { forwardRef, useImperativeHandle, useRef } from 'react';

@@ -16,11 +16,11 @@ source: "https://stevekinney.com/courses/react-typescript/typescript-modules-dec
 
 لنتعرّف على كيفية التعامل مع هذه السيناريوهات بثقة.
 
-## Importing assets (استيراد الأصول)
+## Importing assets (استيراد الأصول في React)
 
 أكثر ملفات التعريف التي ستكتبها في React شيوعًا هي الخاصة بالأصول. لا يعرف TypeScript ما الذي ينبغي فعله عند `import logo from './logo.svg'`، وعليك أن تخبره.
 
-### CSS modules (وحدات CSS في React)
+### CSS modules (وحدات CSS)
 
 عند استخدام وحدات CSS لتحقيق تنسيق محصور النطاق:
 
@@ -50,7 +50,7 @@ function Button() {
 
 **نصيحة من الواقع العملي**: بعض الأدوات مثل `typed-css-modules` تستطيع توليد أنواع محدّدة لوحدات CSS لديك، فتمنحك إكمالًا تلقائيًا لأسماء الأصناف الفعلية.
 
-### SVG as React components (استيراد ملفات SVG)
+### SVG as React components (ملفات SVG بوصفها مكوّنات React)
 
 كثير من تطبيقات React تستورد ملفات SVG كمكوّنات لتحكم أفضل:
 
@@ -78,7 +78,7 @@ function Header() {
 }
 ```
 
-### Importing images (استيراد الصور في React)
+### Importing images (استيراد الصور)
 
 لتحقيق تحميل محسّن للصور:
 
@@ -107,11 +107,11 @@ declare module '*.png' {
 }
 ```
 
-## Libraries without types (غير المزوّدة)
+## Libraries without types (العمل مع المكتبات غير المزوّدة بأنواع)
 
 ليست كل مكتبة تأتي مع تعريفات TypeScript. وإليك كيفية التعامل معها:
 
-### A quick fix: a basic declaration (حل سريع بتعريف أساسي)
+### A quick fix: a basic declaration (حل سريع: تعريف أساسي)
 
 ```typescript
 // types/untyped-libs.d.ts
@@ -145,7 +145,7 @@ function ImageGallery() {
 }
 ```
 
-### The better way: detailed types (الطريقة الأفضل: أنواع مفصّلة)
+### The better way: detailed types (الأفضل: أنواع مفصّلة)
 
 بالنسبة إلى المكتبات التي تستخدمها بكثافة، استثمر في أنواع أفضل:
 
@@ -187,7 +187,7 @@ declare module 'analytics-lib' {
 }
 ```
 
-## Globals in React apps (الكائنات العامة)
+## Globals in React apps (الكائنات العامة في تطبيقات React)
 
 تحتاج كثير من تطبيقات React إلى توسيع كائن window العام من أجل التحليلات أو أعلام الميزات أو نصوص الطرف الثالث:
 
@@ -234,7 +234,7 @@ function PaymentButton() {
 }
 ```
 
-## Component type definitions (تعريفات الأنواع)
+## Component type definitions (تعريفات أنواع مكوّنات React)
 
 عند إنشاء ملفات تعريف لمكوّنات React، وهو أمر شائع عند تغليف مكوّنات JavaScript، تحتاج إلى التعامل مع أنماط مختلفة من المكوّنات:
 
@@ -311,7 +311,7 @@ function App() {
 }
 ```
 
-## Extending built-in types (توسيع الأنواع)
+## Extending built-in types (توسيع الأنواع المدمجة في React)
 
 تحتاج أحيانًا إلى توسيع أنواع React نفسها لدعم خصائص CSS المخصّصة، أو سمات HTML الإضافية، أو الخصائص الخاصة بمكتبة معيّنة:
 
@@ -387,11 +387,11 @@ function TrackedButton() {
 }
 ```
 
-## Env vars and build constants (وقت البناء)
+## Env vars and build constants (متغيرات البيئة والثوابت وقت البناء)
 
 كثيرًا ما تستخدم تطبيقات React متغيرات البيئة لأغراض التهيئة. وإليك كيفية كتابة أنواعها:
 
-### CRA and `process.env` (الطريقة القياسية للمتغيرات)
+### CRA and `process.env` (تطبيق Create React App أو `Process.env` القياسي)
 
 ```typescript
 // types/env.d.ts
@@ -454,11 +454,11 @@ const envSchema = z.object({
 export const env = envSchema.parse(import.meta.env);
 ```
 
-## Typing popular untyped libraries (مكتبات شائعة)
+## Typing popular untyped libraries (كتابة أنواع لمكتبات React الشائعة التي تفتقر إلى الأنواع)
 
 إليك أمثلة واقعية على كتابة الأنواع لمكتبات شائعة الاستخدام في مشاريع React:
 
-### A Markdown editor (محرّر Markdown لمكتبة)
+### A Markdown editor (محرّر Markdown لـ React مخصّص)
 
 ```typescript
 // types/markdown-editor.d.ts
@@ -603,7 +603,7 @@ declare module 'react-form-validator' {
 }
 ```
 
-## Publishing typed components (نشر المكتبات)
+## Publishing typed components (نشر مكتبات مكوّنات React مع الأنواع)
 
 إذا كنت تبني مكتبة مكوّنات React، فإليك كيفية تهيئة الأنواع على النحو الصحيح:
 
@@ -637,7 +637,7 @@ declare module 'react-form-validator' {
 
 **نصيحة احترافية**: استخدم `peerDependencies` من أجل React لتجنّب تعارض الإصدارات. أدرج الأنواع في `devDependencies` وليس في الاعتماديات العادية.
 
-## Using @types packages (حزم الأنواع)
+## Using @types packages (استخدام حزم @types في مشاريع React)
 
 معظم مكتبات React الشائعة لديها أنواع يحافظ عليها المجتمع:
 
@@ -663,7 +663,7 @@ npm install --save-dev \
 3. ابحث في [TypeSearch](https://www.typescriptlang.org/dt/search)
 4. أنشئ ملف تعريف خاصًا بك إذا لزم الأمر
 
-### When @types packages clash (عندما تتعارض حزم الأنواع)
+### When @types packages clash (عندما تتعارض حزم @types)
 
 تحدث أحيانًا اختلافات في الإصدارات بين حزم @types:
 
@@ -676,9 +676,9 @@ declare module 'react-router-dom' {
 }
 ```
 
-## Advanced library typing (أنماط متقدمة)
+## Advanced library typing (أنماط متقدمة لكتابة الأنواع في مكتبات React)
 
-### Polymorphic component types (أنواع متعددة الأشكال)
+### Polymorphic component types (أنواع المكوّنات متعددة الأشكال)
 
 بالنسبة إلى مكتبات المكوّنات التي تدعم خاصية `as`:
 
@@ -709,7 +709,7 @@ import { Box, Text } from 'polymorphic-ui';
 </Box>
 ```
 
-### Render prop libraries (مكتبات خصائص التصيير)
+### Render prop libraries (مكتبات Render Prop الشائعة)
 
 ```typescript
 // types/render-prop-lib.d.ts
@@ -742,11 +742,11 @@ declare module 'react-intersection-observer' {
 }
 ```
 
-## Dynamic imports and splitting (تقسيم الشيفرة)
+## Dynamic imports and splitting (الاستيراد الديناميكي وتقسيم الشيفرة في React)
 
 يحتاج TypeScript إلى فهم مكوّناتك المحمّلة عند الطلب:
 
-### React.lazy with TypeScript (مع TypeScript في React)
+### React.lazy with TypeScript (React.lazy مع TypeScript)
 
 ```typescript
 // types/routes.d.ts
@@ -805,7 +805,7 @@ function App() {
 }
 ```
 
-### Importing components dynamically (ديناميكيًا)
+### Importing components dynamically (استيراد المكوّنات ديناميكيًا)
 
 ```typescript
 // For dynamically importing components based on strings
@@ -831,7 +831,7 @@ const iconLoaders: Record<IconName, () => Promise<any>> = {
 };
 ```
 
-## Platform-specific types (الويب وReact Native)
+## Platform-specific types (الويب مقابل React Native)
 
 ```typescript
 // index.d.ts
@@ -859,7 +859,7 @@ export interface ComponentProps {
 }
 ```
 
-## Testing type definitions (اختبار التعريفات)
+## Testing type definitions (اختبار تعريفات أنواع المكوّنات)
 
 عند إنشاء تعريفات أنواع لمكوّنات React، اختبرها للتأكد من أنها تعمل على النحو الصحيح:
 
@@ -905,9 +905,9 @@ test('Button renders with correct props', () => {
 });
 ```
 
-## Best practices (أفضل الممارسات)
+## Best practices (أفضل الممارسات في تعريفات أنواع React)
 
-### Organize your type files (نظّم الملفات)
+### Organize your type files (نظّم ملفات الأنواع لديك)
 
 ```
 src/
@@ -919,7 +919,7 @@ src/
     augmentations.d.ts // Extensions to existing types
 ```
 
-### Type-only imports (الاستيرادات النوعية)
+### Type-only imports (استخدم الاستيرادات الخاصة بالأنواع فقط للحصول على أداء أفضل)
 
 ```typescript
 // ✅ Good: Type-only imports are removed in production
@@ -930,7 +930,7 @@ import { getUser, getPost } from './api';
 import { User, getUser } from './api';
 ```
 
-### Path aliases for clean imports (أسماء المسارات)
+### Path aliases for clean imports (هيّئ أسماء مسارات مستعارة لاستيرادات نظيفة)
 
 ```typescript
 // tsconfig.json
@@ -960,7 +960,7 @@ export default defineConfig({
 });
 ```
 
-### Type React Context correctly (اكتب أنواع السياق صحيحة)
+### Type React Context correctly (اكتب أنواع React Context على النحو الصحيح)
 
 ```typescript
 // types/auth-context.d.ts
@@ -984,7 +984,7 @@ declare module '@/contexts/auth' {
 }
 ```
 
-### Match type versions to components (ربط الإصدارات)
+### Match type versions to components (اربط إصدارات أنواعك بإصدارات مكوّناتك)
 
 ```typescript
 // When breaking changes occur, export versioned types
@@ -1003,7 +1003,7 @@ export interface ButtonProps {
 export type ButtonPropsCompat = ButtonPropsV1 | ButtonProps;
 ```
 
-## Common problems and fixes (مشكلات شائعة)
+## Common problems and fixes (مشكلات TypeScript الشائعة في React وحلولها)
 
 ### "Cannot find module" for CSS/Images (خطأ «Cannot find module» مع ملفات CSS والصور)
 
@@ -1057,7 +1057,7 @@ declare module 'my-lib' {
 }
 ```
 
-### Prop inference problems (مشكلات استنتاج الخصائص)
+### Prop inference problems (مشكلات استنتاج أنواع الخصائص)
 
 ```typescript
 // When TypeScript can't infer prop types:
@@ -1076,9 +1076,9 @@ function MyComponent<T>(props: T) {
 }
 ```
 
-## Real declaration file examples (أمثلة واقعية)
+## Real declaration file examples (أمثلة واقعية على ملفات تعريف React)
 
-### Typing a Headless UI component (كتابة أنواع مكوّن Headless UI)
+### Typing a Headless UI component (كتابة أنواع لمكوّن Headless UI)
 
 ```typescript
 // types/headless-ui.d.ts
@@ -1118,7 +1118,7 @@ declare module '@company/headless-ui' {
 }
 ```
 
-### Typing a form library integration (كتابة أنواع تكامل مكتبة النماذج)
+### Typing a form library integration (كتابة أنواع لتكامل مكتبة النماذج)
 
 ```typescript
 // types/form-library.d.ts

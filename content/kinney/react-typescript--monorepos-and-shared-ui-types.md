@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/monorepos-and-shared-u
 
 يحل المستودع الموحّد مشكلة «مكتبة المكوّنات المشتركة» حلًّا أنيقًا. فبدلًا من نشر حزمة داخلية إلى npm أو مصارعة وحدات Git الفرعية (Git submodules)، تُبقي كل شيء في موضع واحد مع أدوات مناسبة تُعين في بناء كل حزمة على حدة واختبارها ونشرها استقلالًا. سنبني اليوم مستودعًا موحّدًا بـ TypeScript فيه مكتبة واجهة مستخدم مشتركة تقدّم للتطبيقات المستهلكة مكوّنات React وتعريفات أنواع معًا.
 
-## Why monorepos for shared UI (لماذا المستودعات)
+## Why monorepos for shared UI (لماذا المستودعات الموحّدة للمكتبات المشتركة؟)
 
 قبل أن نتعمّق، لنغطِّ بسرعة السبب الذي يجعل المستودعات الموحّدة مناسبة لمكتبات واجهة المستخدم المشتركة:
 
@@ -20,7 +20,7 @@ source: "https://stevekinney.com/courses/react-typescript/monorepos-and-shared-u
 
 والمفاضلة؟ حجم مستودع أكبر، وتنسيق بناء أكثر تعقيدًا بقليل — لكن الأدوات الحديثة تجعل هذه الهموم نظرية في الغالب لمعظم الفرق.
 
-## Monorepo structure (بنية المستودع)
+## Monorepo structure (تهيئة بنية المستودع الموحّد)
 
 سنستخدم [pnpm workspaces](https://pnpm.io/workspaces) لأنها تتعامل مع ربط الحزم بأناقة ولها دعم ممتاز لـ TypeScript. ستبدو بنيتنا كما يأتي:
 
@@ -61,7 +61,7 @@ packages:
   - 'packages/*'
 ```
 
-## A shared types package (حزمة الأنواع)
+## A shared types package (إنشاء حزمة الأنواع المشتركة)
 
 لنبدأ بحزمة الأنواع لأن مكوّنات واجهة المستخدم ستعتمد عليها. هكذا تبقى تعريفات الأنواع لدينا مصدرًا واحدًا موثوقًا للحق.
 
@@ -176,7 +176,7 @@ export type FormState<T extends Record<string, unknown>> = {
 
 تغطي هذه الأنواع أنماط واجهة المستخدم الشائعة التي ستريد مشاركتها: خصائص المكوّنات، وأنظمة السمات (themes)، ونماذج البيانات، وأدوات النماذج (forms).
 
-## A shared UI package (حزمة الواجهة)
+## A shared UI package (بناء حزمة واجهة المستخدم المشتركة)
 
 الآن الجزء الممتع: بناء مكوّنات React قابلة لإعادة الاستخدام. أنشئ بنية حزمة واجهة المستخدم:
 
@@ -427,7 +427,7 @@ export { default as Modal } from './components/Modal';
 export type { ButtonProps, ModalProps, ThemeVariant, Size, BaseProps } from '@my-org/types';
 ```
 
-## TypeScript project references (مراجع المشاريع)
+## TypeScript project references (تهيئة مراجع مشاريع TypeScript)
 
 يجري السحر في ملف `tsconfig.json` الجذري. هذا الملف ينسّق البناء عبر كل الحزم:
 
@@ -466,7 +466,7 @@ export type { ButtonProps, ModalProps, ThemeVariant, Size, BaseProps } from '@my
 
 يتيح إسناد `paths` لـ TypeScript أن يحل الاستيرادات من الحزم أثناء التطوير، فيما تُفعّل `references` التصريف التدريجي عبر الحزم.
 
-## A consumer app (تطبيق مستهلك)
+## A consumer app (إنشاء تطبيق مستهلك)
 
 لننشئ الآن تطبيقًا يستخدم مكتبة واجهة المستخدم المشتركة عندنا. أنشئ `packages/web-app`:
 
@@ -582,7 +582,7 @@ const App: React.FC = () => {
 export default App;
 ```
 
-## Build and workflow setup (سير العمل)
+## Build and workflow setup (تهيئة البناء وسير العمل)
 
 أنشئ سكربت بناء لحزمة واجهة المستخدم بواسطة Rollup. أضف `packages/ui/rollup.config.js`:
 
@@ -624,9 +624,9 @@ pnpm type-check
 pnpm dev
 ```
 
-## Advanced patterns (أنماط متقدمة)
+## Advanced patterns (أنماط متقدمة وأفضل الممارسات)
 
-### Barrel exports (التصديرات البرميلية)
+### Barrel exports (التصديرات البرميلية (barrel exports) لاستيراد نظيف)
 
 بدلًا من الاستيراد من مسارات معمّقة، أنشئ تصديرات برميلية في حزمة واجهة المستخدم عندك:
 
@@ -644,7 +644,7 @@ export * from './hooks';
 export * from '@my-org/types';
 ```
 
-### Shared build config (تهيئة مشتركة)
+### Shared build config (تهيئة بناء مشتركة)
 
 أنشئ تهيئة TypeScript مشتركة للإعدادات العامة:
 
@@ -678,7 +678,7 @@ export * from '@my-org/types';
 }
 ```
 
-### Type checks at runtime (وقت التشغيل)
+### Type checks at runtime (التحقق النوعي عند وقت التشغيل)
 
 أما الأنواع المشتركة التي تعبر حدود API فأضف إلى جانب أنواع TypeScript عندك مخططات Zod:
 
@@ -704,7 +704,7 @@ export const parseUser = (data: unknown): User => {
 
 بهذا تربح أنواعًا عند وقت التصريف وتحقّقًا عند وقت التشغيل من التعريف نفسه.
 
-## Common errors and fixes (أخطاء شائعة)
+## Common errors and fixes (الأخطاء الشائعة وحلولها)
 
 ### Circular dependencies (الاعتمادات الدائرية)
 
@@ -721,7 +721,7 @@ export const parseUser = (data: unknown): User => {
 // packages/ui depends on ui-types and api-types
 ```
 
-### Build order problems (ترتيب البناء)
+### Build order problems (مشكلات ترتيب البناء)
 
 استخدم مراجع مشاريع TypeScript على الصحيح حتى تُبنى الحزم بترتيب صحيح:
 
@@ -733,7 +733,7 @@ npx tsc --build
 pnpm --recursive run build
 ```
 
-### Dev versus production imports (التطوير والإنتاج)
+### Dev versus production imports (استيراد التطوير مقابل الإنتاج)
 
 أثناء التطوير تريد أن تُفسَّر الاستيرادات إلى ملفات المصدر. وفي الإنتاج تريد أن تُفسَّر إلى ملفات `.d.ts` المُبنَأة. فتهيئة `paths` في ملف `tsconfig.json` الجذري تعتني بالتطوير، بينما يعتني حقل `types` في `package.json` بأعمال البناء الإنتاجية.
 

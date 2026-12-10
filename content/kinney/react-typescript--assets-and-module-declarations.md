@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/assets-and-module-decl
 
 وهنا يأتي دور **إقرارات الوحدات (module declarations)**—طريقة TypeScript في القول: «أعرف ما هذا الامتداد الغريب للملف، وهذه هي الطريقة التي ينبغي أن تتعامل معه بها». فبكتابة إقرارات وحدات مخصّصة، يمكنك أن تجعل TypeScript يفهم أصولك، ويحصل على إكمال تلقائي صحيح، ويتخلّص من أخطاء «Cannot find module» المزعجة التي تلاحق كل مشروع React في وقت ما.
 
-## Why TypeScript gets confused (لماذا يلتبس)
+## Why TypeScript gets confused (لماذا يلتبس TypeScript)
 
 لنبدأ بالمشكلة. لقد رأيت على الأرجح شيئًا كهذا في تطبيق React لديك:
 
@@ -37,7 +37,7 @@ export function Button() {
 
 السبب بسيط: لا يفهم TypeScript افتراضيًا سوى ملفات JavaScript وTypeScript. وحين يصادف ملف `.css` أو `.png` أو `.svg` فلا فكرة لديه عمّا ينبغي أن تكون هذه الملفات أو كيف ينبغي أن تتصرّف في شيفرتك.
 
-## Your first module declaration (أول ملف إقرارات)
+## Your first module declaration (إنشاء ملف إقرارات الوحدات الأول)
 
 تعيش إقرارات الوحدات في ملفات `.d.ts` (الحرف «d» اختصارًا لكلمة «declaration»). يمكنك وضعها في أي مكان يعثر عليه TypeScript، لكن الأسلوب المتّبع هو إنشاء مجلّد `types` أو إضافتها إلى ملفات تعريف الأنواع الموجودة لديك.
 
@@ -80,9 +80,9 @@ declare module '*.webp' {
 >
 > تأكّد من أنّ `tsconfig.json` يتضمّن مجلّد `types` أو من أنّ ملفات الإقرارات هذه في مكان يعثر عليه TypeScript تلقائيًا.
 
-## Handling asset types (أنواع الأصول)
+## Handling asset types (التعامل مع أنواع الأصول المختلفة)
 
-### CSS and styling (التنسيق)
+### CSS and styling (CSS والتنسيق)
 
 إقرار CSS أعلاه يعمل مع ملفات CSS العادية ومع CSS Modules معًا. فإذا كنت تستخدم CSS Modules حصريًا وتريد تصنيفًا أدقّ، فيمكنك أن تكون أكثر تحديدًا:
 
@@ -116,7 +116,7 @@ declare module './Button.module.css' {
 }
 ```
 
-### SVG files (الحالة الصعبة لملفات SVG)
+### SVG files (ملفات SVG: الحالة الصعبة)
 
 تُعدّ ملفات SVG مثيرة للاهتمام بصفة خاصة لأن حُزّام الملفات (bundlers) غالبًا ما تتعامل معها بطرق مختلفة. فبعضها يتعامل معها كروابط صور، وبعضها يتيح لك استيرادها كمكوّنات React. إليك كيفية التعامل مع الحالتين معًا:
 
@@ -165,9 +165,9 @@ import iconUrl from './icon.svg?url'; // URL string
 <img src={iconUrl} alt="Icon" />
 ```
 
-## Advanced asset declarations (إقرارات متقدّمة)
+## Advanced asset declarations (إقرارات الأصول المتقدّمة)
 
-### Fonts and other files (الخطوط)
+### Fonts and other files (الخطوط والملفات الأخرى)
 
 لا تنسَ الأصول الأخرى التي قد يستخدمها تطبيقك:
 
@@ -227,7 +227,7 @@ declare module '*.wav' {
 }
 ```
 
-## Per-environment declarations (لكل بيئة)
+## Per-environment declarations (الإقرارات الخاصة بكل بيئة)
 
 أحيانًا تحتاج إلى إقرارات مختلفة لكل بيئة. يمكنك استخدام تحسين الوحدات (module augmentation) في TypeScript لهذا الغرض:
 
@@ -244,7 +244,7 @@ declare module '*.png' {
 import logoSrc, { width, height } from './logo.png';
 ```
 
-## A real full asset setup (مثال واقعي)
+## A real full asset setup (مثال واقعي: إعداد الأصول الكامل)
 
 إليك ملف `src/types/assets.d.ts` شاملًا يغطّي معظم حالات الاستخدام الشائعة:
 
@@ -368,7 +368,7 @@ declare module '*.txt' {
 }
 ```
 
-## Using your declarations (استخدام الإقرارات)
+## Using your declarations (استخدام إقراراتك)
 
 بعد أن تُنشئ إقرارات وحداتك، يصبح استيراد الأصول أمرًا يسيرًا:
 
@@ -392,7 +392,7 @@ export function Hero() {
 }
 ```
 
-## Framework notes (كل إطار عمل)
+## Framework notes (اعتبارات خاصة بكل إطار عمل)
 
 ### Create React App (أداة إنشاء التطبيقات) {#create-react-app}
 
@@ -431,9 +431,9 @@ declare module '*.mdx' {
 }
 ```
 
-## Common mistakes (أخطاء شائعة)
+## Common mistakes (الأخطاء الشائعة وكيف تتجنّبها)
 
-### Missing type roots (جذور الأنواع)
+### Missing type roots (جذور الأنواع المفقودة)
 
 إذا لم تكن إقراراتك قد التُقطت، فافحص `tsconfig.json`:
 
@@ -450,7 +450,7 @@ declare module '*.mdx' {
 
 إذا كانت لديك عدّة ملفات إقرارات تعرّف أنماط الوحدات نفسها، فسيشتكي TypeScript. تأكّد من أنّ كل نمط معرَّف مرّة واحدة فقط عبر كل ملفات `.d.ts` لديك.
 
-### Too broad or too narrow (العمومية والتحديد)
+### Too broad or too narrow (أكثر عمومية من اللازم أو أكثر تحديدًا من اللازم)
 
 ```typescript
 // ❌ Too generic - loses type information
@@ -476,7 +476,7 @@ declare module './specific-file.css' {
 }
 ```
 
-## Testing your declarations (اختبار الإقرارات)
+## Testing your declarations (اختبار إقرارات وحداتك)
 
 يمكنك التحقّق من عمل إقراراتك عبر استيراد أصل ومطابقة الأنواع المستنتجة:
 
@@ -493,7 +493,7 @@ const imageSrc = image; // string
 // const alsoInvalid: number = image; // Should error
 ```
 
-## When declarations are not enough (حين لا تكفي)
+## When declarations are not enough (حين لا تكفي إقرارات الوحدات)
 
 أحيانًا تحتاج إلى ما هو أكثر من إقرارات الوحدات الأساسية. في السيناريوهات المعقّدة، فكّر في:
 

@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/the-use-hook-and-suspe
 
 سنستكشف كيفية تحديد أنواع الخُطّاف `use()` على نحو صحيح، والتعامل مع حدود Suspense بثقة، وتجنّب الفخاخ التي تنشأ عن مزج البيانات غير المتزامنة مع TypeScript. وفي نهايتك، ستكتب مكوّنات تبدو سحرية في الاستخدام لكنها تبقى آمنة الأنواع تمامًا في العمق.
 
-## `use()` basics (الأساسيات)
+## `use()` basics (أساسيات use())
 
 الخُطّاف `use()` هو أحدث طريقة في React لفكّ تغليف الوعود وقيم السياق. وبخلاف الخُطّافات التقليدية، يمكن استدعاؤه بشكل شرطي بل وحتى داخل الحلقات — وهو ما يجعله مرنًا للغاية في سيناريوهات جلب البيانات الديناميكية.
 
@@ -26,7 +26,7 @@ function UserProfile({ userPromise }: { userPromise: Promise<User> }) {
 
 وهنا تصبح TypeScript مثيرة للاهتمام. يحتاج الخُطّاف `use()` إلى فهم النوع الذي يُحلّ إليه وعدك، ويحتاج مكوّنك إلى تحديد دقيق للحالتين: المعلَّقة والمحلولة.
 
-## Typing promise-based data (البيانات الموعودة)
+## Typing promise-based data (تحديد أنواع البيانات المبنيّة على الوعود)
 
 لنبدأ بالسيناريو الأكثر شيوعًا — جلب البيانات من واجهة برمجية واستهلاكها عبر `use()`.
 
@@ -78,7 +78,7 @@ function App() {
 >
 > تلتقط حدود الأخطاء رفض الوعود الصادرة عن `use()`، بينما تلتقط حدود Suspense الوعود نفسها أثناء حالة الانتظار.
 
-## Typed resource factories (مصانع الموارد)
+## Typed resource factories (إنشاء مصانع موارد مُنمَّطة)
 
 في السيناريوهات الأكثر تعقيدًا، ستحتاج غالبًا إلى إنشاء مصانع موارد تُعيد وعودًا مُحكمة الأنواع. وإليك نمطًا يعمل جيدًا مع TypeScript:
 
@@ -140,7 +140,7 @@ function PostsList() {
 }
 ```
 
-## Conditional `use()` calls (الاستدعاءات الشرطية)
+## Conditional `use()` calls (الاستدعاءات الشرطية لـ use() وأمان الأنواع)
 
 من المزايا الفريدة لـ `use()` أنّه يمكن استدعاؤه بشكل شرطي. وهذا يولّد سيناريوهات أنواع مثيرة للاهتمام:
 
@@ -187,7 +187,7 @@ function MultiResource({ userPromise, profilePromise, mode }: MultiResourceProps
 }
 ```
 
-## Typing `Suspense` boundaries (حدود Suspense)
+## Typing `Suspense` boundaries (تحديد أنواع حدود `Suspense`)
 
 حدود Suspense نفسها لا تحتاج إلى تحديد أنواع خاصّ، لكنّ المكوّنات التي تغلّفها تحتاج إلى ذلك. وإليك كيفية إنشاء بنية مكوّنات غير متزامنة مُحكمة الأنواع:
 
@@ -240,7 +240,7 @@ function ComplexAsyncPage({ userId }: { userId: string }) {
 }
 ```
 
-## Type-safe error handling (معالجة الأخطاء)
+## Type-safe error handling (معالجة الأخطاء بأمان الأنواع)
 
 حين تُرفض الوعود، تحتاج إلى حدود أخطاء ملائمة. وإليك كيفية إنشاء معالجة أخطاء آمنة الأنواع:
 
@@ -279,11 +279,11 @@ function App() {
 }
 ```
 
-## Real use cases (حالات الاستخدام)
+## Real use cases (حالات الاستخدام من العالم الحقيقي™)
 
 إليك بعض الأنماط التي من المرجّح أن تصادفها في تطبيقات الإنتاج:
 
-### Typed search results (نتائج البحث)
+### Typed search results (نتائج بحث مُنمَّطة)
 
 ```typescript
 interface SearchResult<T> {
@@ -311,7 +311,7 @@ const userSearchPromise = searchUsers('john'); // Returns Promise<SearchResult<U
 <SearchResults searchPromise={userSearchPromise} />;
 ```
 
-### Parallel data loading (التحميل المتوازي)
+### Parallel data loading (التحميل المتوازي للبيانات)
 
 ```typescript
 interface DashboardData {
@@ -342,9 +342,9 @@ function Dashboard({ userId }: { userId: string }) {
 }
 ```
 
-## Common pitfalls (المآخذ الشائعة)
+## Common pitfalls (المآخذ الشائعة وكيف تتجنّبها)
 
-### Do not create promises while rendering (أثناء التصيير)
+### Do not create promises while rendering (لا تنشئ وعودًا أثناء التصيير)
 
 ```typescript
 // ❌ Bad: Creates new promise on every render
@@ -361,7 +361,7 @@ function GoodExample({ userId }: { userId: string }) {
 }
 ```
 
-### Handling promise timing (توقيت الحلّ)
+### Handling promise timing (تعامل مع توقيت حلّ الوعد)
 
 ```typescript
 // ✅ Good: Handle the case where data might not be available
@@ -375,7 +375,7 @@ function SafeComponent({ dataPromise }: { dataPromise: Promise<Data> | null }) {
 }
 ```
 
-### Type promise factories correctly (مصانع الوعود)
+### Type promise factories correctly (حدّد أنواع مصانع الوعود على نحو صحيح)
 
 ```typescript
 // ❌ Bad: Loses type information
@@ -397,9 +397,9 @@ const createUserFetcher = async (id: string): Promise<User> => {
 >
 > تحقّق دائمًا من استجابات الواجهة البرمجية وقت التشغيل. أنواع TypeScript لا وجود لها وقت التشغيل، لذا فالبيانات الخارجية تحتاج إلى تحقّق.
 
-## Advanced patterns (أنماط متقدّمة)
+## Advanced patterns (الأنماط المتقدّمة)
 
-### Composing typed resources (تركيب الموارد)
+### Composing typed resources (تركيب موارد مُنمَّط)
 
 ```typescript
 interface CompositeResource<T, U> {
@@ -435,7 +435,7 @@ function CompositeView({ userId }: { userId: string }) {
 }
 ```
 
-### A resource with loading states (حالات التحميل)
+### A resource with loading states (مورد مع حالات تحميل)
 
 ```typescript
 interface ResourceWithMeta<T> {

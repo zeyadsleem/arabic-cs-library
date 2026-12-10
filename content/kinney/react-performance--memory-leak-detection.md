@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/memory-leak-detection
 
 وتلك الطبيعة الخبيثة لتسرّبات الذاكرة تجعلها خطيرة بشكل خاص — فهي غير مرئية أثناء التطوير لكنها كارثية في الإنتاج. فمستمع حدث واحد لا يُزال أبدًا، أو إغلاق (closure) يحتفظ بكائن كبير، أو مؤقّت لا يُلغى قط، قد يحوّل تطبيق React خفيفًا إلى وحش نهم للذاكرة. والمفتاح هو الكشف المنهجي، وفهم الأنماط الشائعة، وبناء ممارسات برمجة دفاعية.
 
-## Understanding memory leaks (تسرّبات الذاكرة)
+## Understanding memory leaks (فهم تسرّبات الذاكرة في React)
 
 تحدث تسرّبات الذاكرة عندما تحتفظ شيفرة JavaScript لديك بمراجع إلى كائنات كان ينبغي أن يجمعها جامع المهملات. ولمعرفة تفصيلية بكيفية عمل إدارة ذاكرة JavaScript وجمع المهملات، راجع [إدارة الذاكرة بعمق](https://stevekinney.com/courses/react-performance/memory-management-deep-dive).
 
@@ -51,11 +51,11 @@ function ProblematicComponent({ data }: { data: LargeData[] }) {
 
 ومفتاح الوقاية هو التنظيف المنهجي وفهم أي الأنماط تُنشئ مراجع دائمة.
 
-## Profiling memory in DevTools (تنميط الذاكرة)
+## Profiling memory in DevTools (تنميط الذاكرة في Chrome DevTools)
 
 يوفّر Chrome DevTools أدوات قوية لكشف تسرّبات الذاكرة:
 
-### Taking heap snapshots (لقطات الذاكرة)
+### Taking heap snapshots (أخذ لقطات للذاكرة)
 
 ```typescript
 // Memory profiling utility for development
@@ -166,7 +166,7 @@ function ProfiledComponent() {
 }
 ```
 
-### Automated leak detection (الكشف الآلي)
+### Automated leak detection (الكشف الآلي عن تسرّبات الذاكرة)
 
 ```typescript
 // Automated memory leak detector
@@ -320,11 +320,11 @@ function useMemoryLeakDetection(componentName: string) {
 }
 ```
 
-## Common leak patterns (الأنماط الشائعة)
+## Common leak patterns (أنماط تسرّبات الذاكرة الشائعة وكشفها)
 
 للاطلاع على أنماط مفصّلة وتقنيات تحسين متقدّمة، راجع [إدارة الذاكرة بعمق](https://stevekinney.com/courses/react-performance/memory-management-deep-dive). وهذه هي الأنماط الرئيسية التي ينبغي مراقبتها:
 
-### Listener leaks (تسرّبات المستمعات)
+### Listener leaks (كشف تسرّبات مستمعات الأحداث)
 
 **الأعراض**: نمو الذاكرة أثناء تفاعلات المستخدم، وخصوصًا التمرير أو النقر **الكشف**: افحص التنظيف المفقود في `useEffect`
 
@@ -342,7 +342,7 @@ useEffect(() => {
 }, []);
 ```
 
-### Timer leaks (تسرّبات المؤقّتات)
+### Timer leaks (كشف تسرّبات المؤقّتات)
 
 **الأعراض**: مكوّنات تُحدَّث بعد فكّ التركيب، وأخطاء في وحدة التحكّم **الكشف**: افحص كل نداءات `setInterval` و`setTimeout`
 
@@ -358,7 +358,7 @@ useEffect(() => {
 }, []);
 ```
 
-### Closure leaks (تسرّبات الإغلاقات)
+### Closure leaks (كشف تسرّبات الإغلاقات)
 
 **الأعراض**: نمو الذاكرة بما يتناسب مع حجم البيانات، وأداء بطيء **الكشف**: افحص مصفوفات الاعتماد في `useCallback` و`useMemo`
 
@@ -381,7 +381,7 @@ const processData = useCallback(
 );
 ```
 
-### Subscription leaks (تسرّبات الاشتراكات)
+### Subscription leaks (كشف تسرّبات الاشتراكات)
 
 **الأعراض**: تشغيل عدة معالجات أحداث، وتحديثات حالة غير متوقّعة **الكشف**: استخدم أدوات تطوير المتصفّح لفحص مستمعات الأحداث العامة
 
@@ -405,9 +405,9 @@ useEffect(() => {
 }, []);
 ```
 
-## Advanced leak tooling (أدوات متقدّمة)
+## Advanced leak tooling (أدوات متقدّمة لكشف تسرّبات الذاكرة)
 
-### A custom profiler component (مكوّن تنميط مخصّص)
+### A custom profiler component (مكوّن تنميط ذاكرة مخصّص)
 
 ```typescript
 // Production-safe memory monitoring
@@ -643,7 +643,7 @@ function MemoryProfilerPanel() {
 }
 ```
 
-## Testing for leaks (اختبار التسرّبات)
+## Testing for leaks (اختبار تسرّبات الذاكرة)
 
 ```typescript
 // Automated memory leak testing
@@ -767,7 +767,7 @@ describe('Memory Leak Tests', () => {
 
 ## Prevention strategies (استراتيجيات الوقاية)
 
-### ESLint rules (قواعد ESLint للذاكرة)
+### ESLint rules (قواعد ESLint لسلامة الذاكرة)
 
 ```javascript
 // .eslintrc.js - Custom rules for memory leak prevention
@@ -816,7 +816,7 @@ const timerCleanupRule = {
 };
 ```
 
-### Memory-safe component patterns (أنماط آمنة)
+### Memory-safe component patterns (أنماط مكوّنات آمنة للذاكرة)
 
 ```typescript
 // Template for memory-safe React components

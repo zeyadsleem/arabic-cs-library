@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/react-typescript/realtime-typing-websoc
 
 صمّم طبقة زمن حقيقي (real-time) تبقى آمنة الأنواع عبر إعادة الاتصال وتطوّر البروتوكول — تحقّق من صحة الرسائل عند الحافة (edge) وأبقِ حالة واجهة المستخدم متوقعة.
 
-## Message schemas and versions (مخططات الرسائل)
+## Message schemas and versions (مخططات الرسائل والنسخ)
 
 ```typescript
 import { z } from 'zod';
@@ -30,7 +30,7 @@ ws.onmessage = (e) => {
 };
 ```
 
-## SSE and graceful fallback (التراجع التدريجي)
+## SSE and graceful fallback (SSE والتراجع التدريجي)
 
 - استخدم EventSource للتدفقات خفيفة الحِمل.
 - أعِد الاتصال بتراجعٍ تدريجي أسّي (exponential backoff) مع تغيير عشوائي (jitter).
@@ -40,7 +40,7 @@ ws.onmessage = (e) => {
 
 استفد من دعم tRPC للاشتراكات لتبقى الأنواع متّصلة من الطرف إلى الطرف (end-to-end) أثناء دفع التحديثات عبر WS.
 
-## A typed `useWebSocket` hook (رسائل مُنوَّعة)
+## A typed `useWebSocket` hook (خُطّاف `useWebSocket` برسائل مُنوَّعة النوع)
 
 ```typescript
 type OnMessage<M> = (msg: M) => void;
@@ -79,7 +79,7 @@ function useWebSocket<M extends object>(
 }
 ```
 
-## Schema evolution (تطوّر المخطط)
+## Schema evolution (استراتيجية تطوّر المخطط)
 
 - أبقِ الصيغ القديمة في الاتحاد وعامِلها برفق؛ وقدّم الحقول الجديدة كاختيارية.
 - أضف حقل `version` وتفرّع بحسب الإصدار عند التغييرات الكاسرة.
@@ -91,7 +91,7 @@ const MessageV2 = z.discriminatedUnion('type', [
 ]);
 ```
 
-## React 19 transitions for streams (التحديثات المتدفقة)
+## React 19 transitions for streams (انتقالات React 19 للتحديثات المتدفقة)
 
 ```typescript
 function LiveView() {

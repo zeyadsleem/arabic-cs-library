@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/polymorphic-components
 
 التحدّي بسيط: تريد مكوّنًا واحدًا يتولّى منطق التنسيق والسلوك، لكنك تحتاجه ليُصيّر عناصر HTML مختلفة حسب السياق. زرٌّ يكون أحيانًا `<button>` وأحيانًا `<a href="...">` وأحيانًا مكوّن `Link` المخصّص من مكتبة الموجّه لديك.
 
-## The problem with the old approach (الأساليب التقليدية)
+## The problem with the old approach (المشكلة مع الأساليب التقليدية)
 
 لنبدأ بما لا يعمل. قد تغريك وتجربة شيء كالتالي:
 
@@ -30,7 +30,7 @@ const BadButton = ({ as: Component = 'button', children, ...props }: BadButtonPr
 
 هذا يعمل أثناء التشغيل، لكن TypeScript لا يدري ما يحدث. تفقد كل مزايا التحقق من الأنواع — لا إكمال تلقائي للخصائص الصحيحة، ولا تحذيرات من تركيبات الخصائص غير الصالحة، ولا شبكة أمان حين تعيد الهيكلة.
 
-## Building a polymorphic component (بناء صحيح)
+## Building a polymorphic component (بناء مكوّن متعدد الأشكال بشكل صحيح)
 
 إليك كيف نحلّ هذا بشكل صحيح. سنبني مكوّن `Button` يستطيع التصيير كأي عنصر HTML أو مكوّن React مع الحفاظ على أمان الأنواع كاملًا:
 
@@ -92,7 +92,7 @@ export default Button;
 3. **`ComponentPropsWithoutRef<T>`**: هذا يعطينا كل الخصائص القياسية للعنصر `T` (مثل `href` للروابط و`onClick` للأزرار)
 4. **القيد العام `<T extends ElementType>`**: يضمن ألا يكون `T` إلا شيئًا يستطيع React تصييره فعلًا
 
-## Using your polymorphic button (استخدام الزرّ)
+## Using your polymorphic button (استخدام زرّك متعدد الأشكال)
 
 الآن يمكنك استخدام مكوّن الزر متعدد الأشكال بطرق لا حصر لها، وسيلزمك TypeScript أن تلتزم الصواب:
 
@@ -129,9 +129,9 @@ import Link from 'next/link';
 >
 > لاحظ كيف يوفّر TypeScript تلقائيًا اقتراحات الإكمال التلقائي المناسبة بحسب خاصية `as`. حين تستخدم `as="a"` تحصل على `href` و`target` و`download` وغيرها. وحين تستخدم الزر الافتراضي تحصل على `onClick` و`disabled` و`type` وغيرها.
 
-## Advanced polymorphic patterns (أنماط متقدمة)
+## Advanced polymorphic patterns (أنماط متقدمة متعددة الأشكال)
 
-### Forwarding refs (تمرير الـ ref)
+### Forwarding refs (التعامل مع تمرير الـ ref)
 
 إن كنت بحاجة إلى تمرير الـ ref (وهو غالبًا ما ستحتاج إليه)، فإليك كيف تضيفه دون أن تكسر تعدّد الأشكال:
 
@@ -172,7 +172,7 @@ Button.displayName = 'Button';
 >
 > يصبح ضبط أنواع الـ ref معقّدًا بعض الشيء، لكنه يستحق ذلك مقابل تجربة تعدّد الأشكال الكاملة. إذ ستصبح مراجعك (refs) مضبوطة بشكل صحيح بحسب العنصر الذي تُصيّره فعلًا.
 
-### A reusable polymorphic type (نوع قابل لإعادة الاستخدام)
+### A reusable polymorphic type (إنشاء نوع متعدد الأشكال قابل لإعادة الاستخدام)
 
 إن كنت تبني عدة مكوّنات متعددة الأشكال (وهو ما ينبغي أن تفعله)، فاستخرج النمط في نوع قابل لإعادة الاستخدام:
 
@@ -213,7 +213,7 @@ const Card: PolymorphicComponent<'div', CardProps> = forwardRef(
 );
 ```
 
-## The asChild pattern (نمط asChild)
+## The asChild pattern (نمط «asChild»)
 
 تعرض بعض أنظمة التصميم خاصية `asChild` لتصيير أي عنصر فرعي تمرّره مع الحفاظ على تنسيق وسلوك المكوّن. وهذا يبقي دلالات DOM تحت سيطرتك (استخدم `Link` أو `button` أو أي عنصر) دون التضحية بكتابة الأنواع.
 
@@ -260,9 +260,9 @@ export const Button = forwardRef<HTMLElement, BaseButtonProps>(
 - استخدم `asChild` حين تحتاج إلى التحكم في العنصر المُصيَّر (مثل `Link` في Next.js أو روابط Reach Router) مع الرغبة في الإبقاء على تنسيق وسلوك الزر.
 - يصبح نوع الـ ref أكثر مرونة قليلًا (يمكن استخدام الأنواع العامة مع حرّاس العناصر)؛ وفي معظم الحالات، يعمل التمرير بوصفه `HTMLElement` جيدًا مع عناصر DOM.
 
-## Real-world use cases (حالات الاستخدام)
+## Real-world use cases (حالات الاستخدام في العالم الحقيقي™)
 
-### Design system components (نظام التصميم)
+### Design system components (مكوّنات نظام التصميم)
 
 تتألق المكوّنات متعددة الأشكال في أنظمة التصميم حيث تحتاج إلى تنسيق متّسق عبر العناصر الدلالية المختلفة:
 
@@ -317,9 +317,9 @@ const LinkComponent = Link;
 </Button>
 ```
 
-## Common mistakes (أخطاء شائعة)
+## Common mistakes (الأخطاء الشائعة وكيف تتجنّبها)
 
-### The `displayName` puzzle (لغز displayName)
+### The `displayName` puzzle (لغز `displayName`)
 
 اضبط `displayName` دائمًا على مكوّناتك متعددة الأشكال، ولا سيما عند استخدام `forwardRef`. وستشكلك أدوات مطوّري React على ذلك:
 

@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/forms-actions-and-usea
 
 في هذا التعمّق (deep dive)، سنستكشف كيف نستثمر TypeScript لنجعل التعامل مع النماذج متينًا، وقدرًا على التوسّع، وممتعًا في التعامل. وسنبدأ بمبادئ الإجراءات، ثم نتقدّم عبر أنماطٍ يزيد تعقيدًا يمكنك نشرها في الإنتاج فعلًا.
 
-## What actions are and why they matter (ما الإجراءات)
+## What actions are and why they matter (ما الإجرائات ولماذا تهمّك؟)
 
 فكّر في الإجراءات (Actions) على أنها دوالٌ مدركة TypeScript تتولى دورة حياة تحوّل (mutation) نموذجٍ بالكامل. فعلى خلاف معالجة النماذج التقليدية حيث توازي `useState` و`useEffect` وعدّة قيم منطقية لتتبّع حالات التحميل، تُغلّف الإجراءات كلّ شيء في تدفّقٍ واحد متوقَّع.
 
@@ -21,7 +21,7 @@ source: "https://stevekinney.com/courses/react-typescript/forms-actions-and-usea
 - **تمكين من التحسين التدريجي (progressive enhancement)**: تعمل النماذج بلا JavaScript
 - **تتعامل بلطفٍ مع TypeScript**: استنتاج كامل للأنواع من المدخلات إلى المخرجات
 
-## Basic action setup (إعداد الإجرائية)
+## Basic action setup (إعداد الإجرائية الأساسي)
 
 لنبدأ من نموذج تواصل بسيط لنرى كيف تلتحم القطع معًا. وبالنسبة إلى أنماط التحقّق وقت التشغيل الشاملة بالاستعانة بـ Zod، انظر [جلب البيانات والتحقّق وقت التشغيل](https://stevekinney.com/courses/react-typescript/data-fetching-and-runtime-validation).
 
@@ -166,7 +166,7 @@ function ContactForm() {
 >
 > لاحظ كيف نستخدم خصائص عناصر النماذج في HTML مثل `required` وقيم `aria-invalid` الصحيحة. هذا يضمن أن نموذجك يعمل حتى لو تعذّّر تحميل JavaScript — بذروة التحسين التدريجي (progressive enhancement).
 
-## Typed generic actions (الإجراءات العامة)
+## Typed generic actions (أمان الأنواع المتقدّم مع الإجرائات العامة)
 
 يعمل النمط الأساسي، لكن يمكن أن نجعله قابلًا لإعادة الاستخدام أكثر وأمان أنواع. وللتحقّق وقت التشغيل مع Zod، انظر [جلب البيانات والتحقّق وقت التشغيل](https://stevekinney.com/courses/react-typescript/data-fetching-and-runtime-validation). وهذا نهج يفضّل TypeScript أولًا عبر مُنشئ إجراءاتٍ عام:
 
@@ -316,7 +316,7 @@ const signupAction = createAction(validateSignup, async (userData) => {
 - **اتساق معالجة الأخطاء**: تتفرّع كل الإجراءات من النمط نفسه للخطأ/النجاح
 - **تكرار أقل**: لا مزيد من نسخ منطق التحقّق بين المكوّنات
 
-## Complex form state (حالات النماذج)
+## Complex form state (التعامل مع حالات النماذج المعقّدة)
 
 النماذج الواقعية تحتاج غالبًا إلى إدارة حالة أكثر طموحًا. لننظر إلى معالج خطوات (wizard) متعدّد الخطوات بحقولٍ متداخلة وتحديثاتٍ متفائلة (optimistic updates):
 
@@ -563,7 +563,7 @@ function OrderWizard() {
 >
 > لاحظ كيف نستخدم حقول إدخال خفية وقيم أزرار لتمرير معلومات الخطوة إلى إجرائتنا. هذا يضمن بقاءَ النموذج عاملًا بلا JavaScript—فالخادم يستطيع معالجة نفس FormData.
 
-## Optimistic updates (التحديثات المتفائلة)
+## Optimistic updates (التحديثات المتفائلة (optimistic updates) والتفاعل الفوري)
 
 أحيانًا تريد إظهار ردّ فعلٍ فوريّ أثناء عمل الإجرائية. هكذا يُنفَّذ التحديثات المتفائلة مع إعادة تراجعٍ سليمة:
 
@@ -746,7 +746,7 @@ function TodoApp() {
 }
 ```
 
-## Error handling and recovery (معالجة الأخطاء)
+## Error handling and recovery (أنماط معالجة الأخطاء والاسترداد)
 
 تحتاج نماذج الإنتاج إلى معالجة أخطاء متينة. وهذا نمط لمعالجة أنواع مختلفة من الأخطاء مع تغذيةٍ راجعة مناسبة للمستخدم:
 
@@ -982,11 +982,11 @@ function RobustForm() {
 >
 > انتبه من إعادة المحاولة آليًّا في التحولات (mutations). مطلبك عادةً إعادة المحاولة للعمليات الآمنة فقط مثل جلب البيانات، لا للعمليات التي قد تترك أثرًا جانبيًّا مثل إنشاء سجلات أو معالجة مدفوعات.
 
-## Performance and practices (اعتبارات الأداء)
+## Performance and practices (اعتبارات الأداء وأفضل الممارسات)
 
 كلّما ازداد تطوّر معالجة النماذج لديك، إليك أنماطًا تُبقي تطبيقك عالي الأداء:
 
-### Debounced validation (التحقّق المؤجَّل)
+### Debounced validation (التحقّق المؤجَّل (debounced validation))
 
 من أجل تحقّق لحظيٍّ لا يُثقل الخادم:
 
@@ -1088,7 +1088,7 @@ function createDebouncedValidation(
 }
 ```
 
-### Caching action results (حفظ النتائج)
+### Caching action results (حفظ نتائج الإجرائات في الذاكرة)
 
 منع إعادة التصيير غير الضرورية حين لا تتغيّر حالة الإجرائية تغيّرًا ذا معنى:
 
@@ -1118,7 +1118,7 @@ const [state, action, isPending] = useStableActionState(
 );
 ```
 
-### Splitting action code (تقسيم الشيفرة)
+### Splitting action code (تقسيم شيفرة الإجرائات)
 
 للتطبيقات الكبيرة، فكّر في التحميل الكسول (lazy loading) لتنفيذات الإجراءات:
 
@@ -1154,7 +1154,7 @@ function ContactForm() {
 }
 ```
 
-## Next steps and real usage (الخطوات التالية)
+## Next steps and real usage (الخطوات التالية والاستخدام في العالم الواقعي)
 
 الأنماط التي عُنيناها هنا تتوسّع من نماذج تواصل بسيطة إلى معالجات متعددة خطوات معقّدة، وما بينهما. وإليك جهات تستحق مزيدًا من الاستكشاف:
 

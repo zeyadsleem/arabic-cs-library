@@ -8,11 +8,11 @@ source: "https://stevekinney.com/courses/react-performance/identity-stability-pr
 
 والجزء الصعب ليس فهم المفهوم (**reference equality**، تساوي المراجع، مقابل **deep equality**، التساوي العميق)، بل معرفة متى يهمّ فعلًا وكيف تصلحه دون إفراط في هندسة شيفرتك باستخدام `useMemo` و`useCallback` في كل مكان.
 
-## When identity matters (متى تهمّ الهوية)
+## When identity matters (متى تهمّ الهوية فعلًا)
 
 ليست كل مرجع غير مستقر يسبّب مشكلات أداء. فReact سريع جدًا في إعادة تصيير المكوّنات التي لم تتغيّر فعلًا. لكن **identity stability (استقرار الهوية)** يصبح حاسمًا في حالات محددة قليلة:
 
-### Memoized components with object props (خصائص كائنية)
+### Memoized components with object props (المكوّنات المحفوظة ذات الخصائص الكائنية)
 
 عندما تلفّ مكوّنًا بـ `React.memo()`، فإنه يجري **shallow comparison (مقارنة سطحية)** للخصائص. وإذا مرّرت مرجع كائن جديدًا في كل تصيير — حتى بمحتوى مطابق — يفشل الحفظ.
 
@@ -45,7 +45,7 @@ function App() {
 }
 ```
 
-### `useEffect` dependencies (اعتمادات التأثيرات)
+### `useEffect` dependencies (اعتمادات `useEffect`)
 
 المراجع غير المستقرة في مصفوفات الاعتمادات تجعل التأثيرات تعمل في كل تصيير، حتى عندما لا تتغيّر البيانات الفعلية:
 
@@ -91,11 +91,11 @@ function App() {
 }
 ```
 
-## Anatomy of unstable refs (المراجع غير المستقرة)
+## Anatomy of unstable refs (تشريح المراجع غير المستقرة)
 
 لنستعرض أكثر الطرق شيوعًا التي ينشئ بها المطوّرون مراجع جديدة عن غير قصد:
 
-### Inline object literals (كائنات حرفية)
+### Inline object literals (كائنات حرفية مضمّنة)
 
 في كل مرة تكتب `{}` في JSX، فأنت تنشئ كائنًا جديدًا:
 
@@ -117,7 +117,7 @@ const config = useMemo(
 );
 ```
 
-### Array methods that return new arrays (توابع المصفوفات)
+### Array methods that return new arrays (توابع المصفوفات التي تعيد مصفوفات جديدة)
 
 عمليات مثل `.filter()` و`.map()` و`.slice()` تعيد دائمًا مصفوفات جديدة، حتى لو كان المحتوى مطابقًا:
 
@@ -157,11 +157,11 @@ function SearchResults({ query }: { query: string }) {
 }
 ```
 
-## Strategies for stable identity (استراتيجيات)
+## Strategies for stable identity (استراتيجيات للحصول على هوية مستقرة)
 
 المفتاح هو تطبيق التقنية المناسبة في الوقت المناسب. وهذه هي أدواتك:
 
-### Hoist constants (انقل القيم الثابتة)
+### Hoist constants (انقل القيم الثابتة خارج المكوّنات)
 
 إذا كانت القيمة لا تتغيّر أبدًا، فعرّفها خارج المكوّن:
 
@@ -191,7 +191,7 @@ function Dashboard() {
 }
 ```
 
-### `useMemo` for expensive work (الحسابات المكلفة)
+### `useMemo` for expensive work (`useMemo` للحسابات المكلفة)
 
 استخدم `useMemo` عندما تقوم بعمل لا تريد تكراره فعلًا:
 
@@ -214,7 +214,7 @@ function ProductGrid({ products, filters, sortBy }: Props) {
 }
 ```
 
-### `useCallback` for functions (استقرار الدوال)
+### `useCallback` for functions (`useCallback` لاستقرار الدوال)
 
 استخدم `useCallback` عندما تؤثّر هوية الدالة في تصيير المكوّنات الأبناء:
 
@@ -250,7 +250,7 @@ function DataTable({ data }: { data: TableRow[] }) {
 }
 ```
 
-### Extract child components (استخرج الأبناء)
+### Extract child components (استخرج المكوّنات الأبناء)
 
 أحيانًا يكون الحل الأنظف هو نقل JSX المعقّد إلى مكوّنات منفصلة:
 
@@ -291,7 +291,7 @@ function Dashboard({ user }: { user: User }) {
 
 السياق هو المجال الذي يهمّ فيه استقرار الهوية أكثر من أي مكان آخر، لأن القيم غير المستقرة تجعل كل مستهلك يعيد التصيير. وهذه أنماط فعّالة:
 
-### Split by update rate (قسّم حسب الوتيرة)
+### Split by update rate (قسّم السياق حسب وتيرة التحديث)
 
 بدلًا من سياق واحد كبير، قسّم القيم التي تتغيّر بمعدّلات مختلفة:
 
@@ -340,7 +340,7 @@ function App() {
 }
 ```
 
-### Reducers for complex state (المخفّضات)
+### Reducers for complex state (استخدم المخفّضات للحالة المعقّدة)
 
 عندما يدير السياق حالة معقّدة بأنماط تحديث متعددة، توفّر المخفّضات (reducers) دوال إرسال (dispatch) مستقرة:
 
@@ -392,7 +392,7 @@ function AppProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-## Anti-patterns to avoid (أنماط مضادة)
+## Anti-patterns to avoid (أنماط مضادة شائعة يجب تجنّبها)
 
 ### Do not memoize everything (لا تحفظ كل شيء)
 
@@ -408,7 +408,7 @@ const userName = user?.name ?? 'Guest';
 const isLoggedIn = !!user;
 ```
 
-### Do not memoize pass-through props (خصائص تمرّر للأسفل)
+### Do not memoize pass-through props (لا تحفظ خصائص تمرّرها فورًا إلى الأسفل)
 
 إذا كنت تمرّر قيمًا محفوظة كخصائص فقط، فقد لا تحتاج إلى الحفظ:
 
@@ -432,7 +432,7 @@ const Child = React.memo(({ data }: { data: Item[] }) => {
 });
 ```
 
-### Do not over-extract deps (لا تفرط في الاستخراج)
+### Do not over-extract deps (لا تفرط في استخراج الاعتمادات)
 
 إدراج اعتمادات أكثر من اللازم يُبطل الغرض:
 
@@ -449,11 +449,11 @@ const expensiveValue = useMemo(() => {
 }, [data, selectedCategory]);
 ```
 
-## Debugging identity problems (تصحيح الهوية)
+## Debugging identity problems (تصحيح مشكلات الهوية)
 
 عندما تشتبه في أن عدم استقرار الهوية يسبّب مشكلات أداء، إليك كيفية تتبّعه:
 
-### Use the Profiler (أداة Profiler)
+### Use the Profiler (استخدم React DevTools Profiler لفحص الأداء)
 
 يُظهر لك Profiler أي المكوّنات يُعاد تصييرها ولماذا:
 
@@ -463,7 +463,7 @@ const expensiveValue = useMemo(() => {
 4. تفاعل مع تطبيقك
 5. ابحث عن المكوّنات التي تُصيَّر أكثر من المتوقع
 
-### Add debug logs (سجلات تصحيح)
+### Add debug logs (أضف سجلات تصحيح)
 
 سجّل مؤقتًا وقت تشغيل العمليات المكلفة:
 
@@ -477,7 +477,7 @@ const expensiveComputation = useMemo(() => {
 }, [data]);
 ```
 
-### why-did-you-render (مكتبة التصحيح)
+### why-did-you-render (استخدم why-did-you-render)
 
 تستطيع مكتبة [`why-did-you-render`](https://github.com/welldone-software/why-did-you-render) كشف إعادات التصيير غير الضرورية وتسجيلها تلقائيًا:
 
@@ -497,7 +497,7 @@ const MyComponent = React.memo(() => <div>Hello</div>);
 MyComponent.whyDidYouRender = true;
 ```
 
-## Real example: a cart (عربة التسوّق)
+## Real example: a cart (مثال واقعي: عربة التسوّق)
 
 لنجمع كل ذلك في مثال واقعي لعربة تسوّق يعرض المشكلات والحلول معًا:
 

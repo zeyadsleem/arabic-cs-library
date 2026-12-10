@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/build-pipeline-tsc-swc
 
 على الأرجح أنت هنا لأن عمليات البناء لديك بطيئة، أو لأن التكامل المستمر (CI) ينتهي بمهلة زمنية، أو لأنك تتساءل لماذا يُصرّ الجميع على الحديث عن SWC و esbuild. والإجابة المختصرة: مُصرِّف TypeScript الرسمي شامل لكنه بطيء، بينما تركّز الأدوات الأحدث على السرعة عبر العمل أقل. والمفتاح هو معرفة كيف تدمجها بفاعلية.
 
-## The modern build landscape (مشهد البناء)
+## The modern build landscape (مشهد البناء الحديث)
 
 في الأيام الأولى لـ TypeScript، لم يكن أمامك خيار سوى `tsc` لفحص الأنواع والترجمة معًا. كان يعمل بشكل جيّد للمشاريع الأصغر، لكن مع نمو قواعد الشيفرة أصبحت أزمنة البناء مؤلمة. تحلّ الأدوات الحديثة هذا الأمر بالتخصّص:
 
@@ -18,9 +18,9 @@ source: "https://stevekinney.com/courses/react-typescript/build-pipeline-tsc-swc
 
 يتيح لك هذا الفصل ملاحظات سريعة أثناء التطوير مع الحفاظ على أمان الأنواع.
 
-## The players (الأطراف المشاركة)
+## The players (فهم الأطراف المشاركة)
 
-### The TypeScript compiler (مُصرِّف tsc)
+### The TypeScript compiler (مُصرِّف TypeScript (tsc) هو الأداة الأساسية)
 
 الخيار الأصلي والأكثر شمولًا. حين تُشغّل `tsc` فإنّه:
 
@@ -60,7 +60,7 @@ pnpm create vite my-app --template react-ts
 
 **المزايا**: خادم تطوير سريع، وتجربة مطوّر ممتازة، ويتعامل مع معظم سيناريوهات TypeScript. **العيوب**: الإعدادات المعقّدة قد تكون محيِّرة، و esbuild له بعض القيود في TypeScript.
 
-## A hybrid build setup (خط بناء هجين)
+## A hybrid build setup (إعداد خط بناء هجين)
 
 تتمثّل الاستراتيجية الفائزة في الجمع بين هذه الأدوات: استخدم المترجمين السريعين لسرعة التطوير، و `tsc` لفحص الأنواع وتوليد ملفات التصريح. إليك كيفية إعداد ذلك:
 
@@ -148,7 +148,7 @@ export default defineConfig({
 });
 ```
 
-### SWC config (ضبط اختياري)
+### SWC config (اختياري)
 
 إن أردت استخدام SWC مباشرةً في البناء، فأنشئ ملف `.swcrc`:
 
@@ -174,7 +174,7 @@ export default defineConfig({
 }
 ```
 
-### package.json scripts (السكربتات)
+### package.json scripts (سكربتات package.json)
 
 هنا تجتمع كل القطع معًا:
 
@@ -200,9 +200,9 @@ export default defineConfig({
 - `type-check`: يشغّل مُصرِّف TypeScript في وضع الفحص فقط
 - `type-check:watch`: فحص مستمر للأنواع أثناء التطوير
 
-## The development workflow (سير العمل)
+## The development workflow (سير عمل التطوير)
 
-### A fast dev loop (حلقة سريعة)
+### A fast dev loop (حلقة تطوير سريعة)
 
 أثناء التطوير النشط، تريد أسرع ملاحظات ممكنة:
 
@@ -231,7 +231,7 @@ pnpm type-check && pnpm lint && pnpm test
 
 فكّر في استخدام [Husky](https://typicode.github.io/husky/) لأتمتة ذلك.
 
-## The CI/CD pipeline (التكامل المستمر)
+## The CI/CD pipeline (خط التكامل المستمر والنشر (CI/CD))
 
 ينبغي أن يكون التكامل المستمر لديك شاملًا وفعّالًا في الوقت نفسه:
 
@@ -261,7 +261,7 @@ jobs:
 >
 > شغّل فحص الأنواع مبكرًا في خط CI — فهو غالبًا يكشف المشكلات أسرع من انتظار بناءٍ كامل.
 
-## Real patterns (أنماط واقعية)
+## Real patterns (أنماط من العالم الحقيقي)
 
 ### Library development (تطوير المكتبات)
 
@@ -286,7 +286,7 @@ jobs:
 3. يوفّر خرائط المصدر (source maps) لأغراض التصحيح
 4. يفصل المسؤوليات فصلًا نظيفًا
 
-### Monorepo setup (المستودع الأحادي)
+### Monorepo setup (إعداد المستودع الأحادي (Monorepo))
 
 في المستودعات الأحادية، يتألّق النهج الهجين:
 
@@ -328,9 +328,9 @@ jobs:
 
 الفكرة الأساسية: فصل المسؤوليات يمنحك أفضل ما في العالمين — تكرار سريع، وفحص شامل.
 
-## Troubleshooting (استكشاف المشكلات)
+## Troubleshooting (استكشاف المشكلات الشائعة وإصلاحها)
 
-### SWC and esbuild limits (القيود)
+### SWC and esbuild limits (قيود SWC و esbuild معًا)
 
 بعض ميزات TypeScript غير مدعومة في المترجمين السريعين:
 
@@ -348,7 +348,7 @@ const Colors = {
 } as const;
 ```
 
-### Decorator problems (المزخرفات)
+### Decorator problems (مشكلات المزخرفات (Decorators))
 
 إن كنت تستخدم المزخرفات (مثلًا مع مكوّنات React الصنفية أو MobX):
 
@@ -375,7 +375,7 @@ const Colors = {
 }
 ```
 
-### Import and export edge cases (حالات حدّية)
+### Import and export edge cases (حالات حدّية في الاستيراد والتصدير)
 
 قد تحتاج بعض أنماط الاستيراد المعقّدة إلى تعديل:
 
@@ -387,7 +387,7 @@ export { default as Button } from './Button';
 export { Button as default } from './Button';
 ```
 
-## Choosing your setup (اختيار الإعداد)
+## Choosing your setup (اختيار إعدادك)
 
 إليك مصفوفة قرار للسيناريوهات الشائعة:
 

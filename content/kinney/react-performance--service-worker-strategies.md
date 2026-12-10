@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/service-worker-strate
 
 تمتد قوة Service Workers إلى ما هو أبعد بكثير من دعم العمل دون اتصال. فهي تتيح التحميل الفوري باستراتيجيات التخزين المؤقت أولًا، ومزامنة البيانات في الخلفية عند عودة الاتصال، وإشعارات الدفع لإعادة جذب المستخدمين، وحتى تحديثات دورية في الخلفية. يوضح هذا الدليل كيفية تنفيذ Service Workers على نحو صحيح في تطبيقات React، من استراتيجيات التخزين المؤقت الأساسية إلى الأنماط المتقدمة التي تجعل تطبيقك يبدو أصيلًا كالتطبيقات الأصلية.
 
-## Service Workers in React (فهم العمال في React)
+## Service Workers in React (فهم Service Workers في سياق React وأثرها)
 
 Service Workers عبارة عن عمّال JavaScript يعملون في خيط منفصل عن تطبيق React:
 
@@ -103,7 +103,7 @@ function ServiceWorkerProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-## Caching strategies (استراتيجيات التخزين)
+## Caching strategies (استراتيجيات التخزين المؤقت)
 
 يتطلب كل نوع من المحتوى استراتيجية تخزين مؤقت مختلفة:
 
@@ -247,7 +247,7 @@ async function cacheOnly(request, cacheName) {
 }
 ```
 
-## Advanced caching with Workbox (التخزين المؤقت المتقدم)
+## Advanced caching with Workbox (التخزين المؤقت المتقدم باستخدام Workbox)
 
 يبسّط Workbox تنفيذ Service Worker:
 
@@ -333,7 +333,7 @@ registerRoute(
 );
 ```
 
-## Background sync (المزامنة في الخلفية)
+## Background sync (تنفيذ المزامنة في الخلفية)
 
 زامن البيانات عند عودة الاتصال:
 
@@ -552,7 +552,7 @@ self.addEventListener('notificationclick', (event) => {
 });
 ```
 
-## Offline React components (العاملة دون اتصال)
+## Offline React components (مكوّنات React العاملة دون اتصال)
 
 ابنِ مكوّنات تعمل دون اتصال:
 
@@ -712,7 +712,7 @@ function OfflineIndicator() {
 }
 ```
 
-## Cache management strategies (إدارة الذاكرة)
+## Cache management strategies (استراتيجيات إدارة ذاكرة التخزين المؤقت)
 
 إدارة ذكية لذاكرة التخزين المؤقت لأداء أمثل:
 
@@ -813,7 +813,7 @@ self.addEventListener('message', (event) => {
 });
 ```
 
-## Service Worker updates (التحديثات)
+## Service Worker updates (تحديثات Service Worker وكيف تصل)
 
 تعامل مع التحديثات بلطف:
 
@@ -931,7 +931,7 @@ class ServiceWorkerMetrics {
 }
 ```
 
-## Best practices checklist (قائمة الممارسات)
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ```typescript
 interface ServiceWorkerBestPractices {

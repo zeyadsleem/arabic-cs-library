@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/flushsync-and-imperati
 
 يُجبِر `flushSync` React على تفريغ التحديثات تزامنيًّا بدلًا من تجميعها معًا، بينما تستخدم أنماط الـ DOM الأمْرِيّة مراجع (refs) لمعالجة عناصر DOM مباشرةً. وكلاهما مخارج هروب من النموذج الإعلاني لـ React—أدوات قوية ينبغي استخدامها باقتصاد ودواعٍ وجيهة.
 
-## Async updates in React (فهم التحديثات)
+## Async updates in React (فهم التحديثات غير المتزامنة في React)
 
 قبل الغوص في `flushSync`، لنفهم أولًا لماذا تُجمّع React التحديثات أصلًا. تجمع React تحديثات حالة متعددة معًا لتفادي إعادة التصيير (re-render) غير اللازمة، وهو ما يُحسّن الأداء لكنه قد يخلق تحديات توقيت:
 
@@ -35,7 +35,7 @@ function AsyncExample() {
 
 التجميع هو عادةً ما تريد، لكن أحيانًا تحتاج أن تجري التحديثات فورًا—وهنا يقطع `flushSync` عزمًا.
 
-## When to use `flushSync` (متى تستخدمه)
+## When to use `flushSync` (متى تستخدم `flushSync`)
 
 يُجبِر `flushSync` React على تفريغ التحديثات إلى الـ DOM تزامنيًّا. فاستعمله باقتصاد في هذه الحالات بعينها:
 
@@ -48,7 +48,7 @@ function AsyncExample() {
 >
 > قد يُضرّ `flushSync` بالأداء بمنع تحسينات React. لا تستخدمه إلا إذا كان عندك شرط توقيت بعينه.
 
-## Basic typed `flushSync` usage (الاستخدام الأساسي)
+## Basic typed `flushSync` usage (استخدام `flushSync` الأساسي مع الأنواع)
 
 هكذا تستخدم `flushSync` مع أنواع TypeScript سليمة:
 
@@ -111,7 +111,7 @@ function TodoList() {
 }
 ```
 
-## A real modal focus example (إدارة التركيز)
+## A real modal focus example (مثال واقعي: إدارة التركيز في النافذة المنبثقة)
 
 هذا مثال تطبيقي يضمن فيه `flushSync` إدارة التركيز في نافذة منبثقة (modal):
 
@@ -181,11 +181,11 @@ function App() {
 }
 ```
 
-## Typed imperative DOM patterns (أنماط الـ DOM)
+## Typed imperative DOM patterns (أنماط الـ DOM الأمْرِيّة مع الأنواع)
 
 أحيانًا تحتاج معالجة عناصر DOM مباشرةً. وهذه أنماط شائعة بأنواع TypeScript سليمة:
 
-### A focus hook (خُطّاف مخصّص)
+### A focus hook (خُطّاف مخصّص للتركيز على المدخلات)
 
 ```typescript
 import { useRef, useCallback, type RefObject } from 'react';
@@ -244,7 +244,7 @@ function SearchForm() {
 }
 ```
 
-### Typed DOM measurement (قياس DOM)
+### Typed DOM measurement (قياس DOM بالأنواع)
 
 ```typescript
 import { useState, useRef, useCallback, type RefObject } from 'react';
@@ -320,7 +320,7 @@ function ResizableBox() {
 }
 ```
 
-## Coordinating with animations (التنسيق مع الحركات)
+## Coordinating with animations (مثال عن التنسيق مع الحركات)
 
 هكذا تنسّق بين تغيّرات حالة React ومكتبات الحركات (animation):
 
@@ -423,9 +423,9 @@ function TodoApp() {
 }
 ```
 
-## Traps and best practices (مزالق شائعة)
+## Traps and best practices (مزالق شائعة وأفضل الممارسات)
 
-### Bad: overusing `flushSync` (الإفراط)
+### Bad: overusing `flushSync` (❌ سيّئ: الإفراط في استخدام `flushSync`)
 
 ```typescript
 // Don't do this - unnecessary flushSync usage
@@ -443,7 +443,7 @@ function BadCounter() {
 }
 ```
 
-### Good: using it strategically (استراتيجيًّا)
+### Good: using it strategically (✅ جيّد: استخدام `flushSync` استراتيجيًّا)
 
 ```typescript
 // Do this - flushSync only when you need DOM coordination
@@ -483,7 +483,7 @@ function GoodInfiniteScroll() {
 }
 ```
 
-### Type safety tips (سلامة الأنواع)
+### Type safety tips (نصائح سلامة الأنواع)
 
 1. **استخدم أنواع عناصر محدّدة**: `RefObject<HTMLInputElement>` بدلًا من `RefObject<HTMLElement>`
 2. **افحص null**: افحص `ref.current` دومًا قبل استخدامها
@@ -513,7 +513,7 @@ flushSync(() => setLoading(false));
 flushSync(() => setError(null));
 ```
 
-## When to use `useLayoutEffect` instead (بدلًا منه)
+## When to use `useLayoutEffect` instead (متى تستخدم `useLayoutEffect` بدلًا منه)
 
 أحيانًا يكون `useLayoutEffect` خيارًا أفضل من `flushSync`:
 
@@ -545,11 +545,11 @@ function AutoResizeTextarea() {
 }
 ```
 
-## Real use cases (حالات الاستخدام)
+## Real use cases (حالات استخدام في الواقع™)
 
 هذه بعض السيناريوهات المطبِّقة التي تلمع فيها هذه الأنماط:
 
-### Form validation with focus (التحقّق من النموذج)
+### Form validation with focus (التحقّق من النموذج مع التركيز)
 
 ```typescript
 interface FormError {
@@ -606,7 +606,7 @@ function ValidatedForm() {
 }
 ```
 
-### Dynamic content and scroll position (موضع التمرير)
+### Dynamic content and scroll position (محتوى ديناميكي مع الحفاظ على موضع التمرير)
 
 ```typescript
 function ChatMessages() {

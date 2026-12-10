@@ -8,11 +8,11 @@ source: "https://stevekinney.com/courses/react-typescript/error-boundaries-and-s
 
 كلتا الحدّين تعملان كشبكات أمان في شجرة المكوّنات لديك. فحدود الأخطاء تلتقط أخطاء JavaScript أثناء التصيير وفي توابع دورة الحياة وفي البانِي، بينما تتعامل حدود Suspense مع العمليات غير المتزامنة عبر التقاط الوعود المرمية وعرض حالات التحميل. ويضمن ضبط الأنواع أن تكون معلومات الخطأ لديك منظّمة على نحو صحيح وأن يتلقّى مكوّنات البديل الخصائص التي تتوقّعها بالضبط.
 
-## Error boundaries (حدود الأخطاء)
+## Error boundaries (حدود الأخطاء: التقاط ما يحدث خطأً)
 
 حدود الأخطاء هي مكوّنات صنفية تُنفّذ إمّا `componentDidCatch` أو الأسلوب الساكن `getDerivedStateFromError`. وبما أنّنا نعمل مع TypeScript، فنحتاج إلى تحديد نوعَي حالة المكوّن ومعلومات الخطأ التي نتلقّاها على نحو صحيح.
 
-### A basic implementation (التنفيذ الأساسي)
+### A basic implementation (التنفيذ الأساسي لحدّ الأخطاء)
 
 لنبدأ بحدّ أخطاء مُحكم الأنواع يلتقط الخطأ ومعلومات الخطأ الإضافية:
 
@@ -70,7 +70,7 @@ class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundaryState> {
 
 لاحظ كيف نُحدّد نوع كائن `ErrorInfo` القادم من React على نحو صحيح، وهو يحتوي على معلومات تنقيب قيّمة مثل أثر مكدّس المكوّنات. أمّا خاصية fallback فهي دالة تتلقّى الخطأ ومعلومات الخطأ معًا، فتمنحك تحكّمًا كاملًا في كيفية عرض تفاصيل الخطأ.
 
-### Typed fallback components (مكوّنات بديل)
+### Typed fallback components (مكوّنات بديل مُنمَّطة)
 
 ينبغي أن تكون مكوّنات البديل لديك مُحكمة الأنواع لتتلقّى معلومات الخطأ التي تحتاج إليها:
 
@@ -100,7 +100,7 @@ function ErrorFallback({ error, errorInfo, resetErrorBoundary }: ErrorFallbackPr
 }
 ```
 
-### A boundary with reset support (إعادة التعيين)
+### A boundary with reset support (حدّ أخطاء محسَّن مع إمكانية إعادة التعيين)
 
 غالبًا ما تحتاج حدود الأخطاء في العالم الحقيقي إلى القدرة على إعادة تعيين حالتها. وإليك كيفية تنفيذ ذلك بدعم TypeScript على نحو صحيح:
 
@@ -173,7 +173,7 @@ class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundaryState> {
 >
 > استخدم الأنواع العامة حين تحتاج حدود أخطائك إلى التعامل مع أنواع أخطاء محدّدة. فمثلًا `ErrorBoundary<ApiError>` يمكن أن يوفّر وصولًا مُنمَّطًا إلى خصائص الأخطاء الخاصة بواجهة البرمجة.
 
-## `Suspense` boundaries (حدود Suspense)
+## `Suspense` boundaries (حدود `Suspense`: التعامل بأناقة مع اللاتزامنية)
 
 حدود Suspense أسهل بكثير في تحديد الأنواع لأنّها مكوّنات مدمجة في React، لكنّ خاصية fallback ومعالجة الأخطاء ما زالت تحتاج إلى تحديد دقيق:
 
@@ -214,7 +214,7 @@ function AsyncWrapper({ children, fallback, loadingMessage }: AsyncWrapperProps)
 }
 ```
 
-### Combining both boundaries (الجمع بين الحدود)
+### Combining both boundaries (الجمع بين حدود الخطأ وحدود `Suspense`)
 
 في الممارسة العملية، ستحتاج غالبًا إلى التعامل مع الأخطاء والتعليق معًا. وإليك غلافًا مُنمَّطًا يتعامل مع القيدين:
 
@@ -255,9 +255,9 @@ function BoundaryWrapper({
 </BoundaryWrapper>;
 ```
 
-## Real patterns (أنماط واقعية)
+## Real patterns (أنماط من العالم الحقيقي)
 
-### Route-level boundaries (على مستوى المسارات)
+### Route-level boundaries (حدود على مستوى المسارات)
 
 عند بناء تطبيقات تستخدم التوجيه (routing)، ستحتاج إلى حدود على مستوى المسار لمنع أخطاء التنقل من إسقاط التطبيق بأكمله:
 
@@ -298,7 +298,7 @@ function RouteFallback({ error, routeName }: RouteFallbackProps) {
 }
 ```
 
-### Context-aware boundaries (واعية بالسياق)
+### Context-aware boundaries (حدود أخطاء واعية بالسياق)
 
 أحيانًا تحتاج إلى حدود أخطاء تفهم سياقها وتستطيع تقديم معالجة أدقّ للأخطاء:
 
@@ -338,7 +338,7 @@ class ContextualErrorBoundary extends Component<ContextualErrorBoundaryProps, Er
 </ContextualErrorBoundary>;
 ```
 
-## Error info types (أنواع المعلومات)
+## Error info types (أنواع معلومات الخطأ)
 
 توفّر واجهة `ErrorInfo` في TypeScript معلومات منظّمة عن مكان وقوع الأخطاء. وإليك كيفية الاستفادة منها على نحو صحيح:
 
@@ -365,7 +365,7 @@ const logDetailedError = (error: Error, errorInfo: ErrorInfo) => {
 };
 ```
 
-## Common pitfalls and fixes (المآخذ الشائعة)
+## Common pitfalls and fixes (المآخذ الشائعة والحلول)
 
 ### Do not catch everything (لا تلتقط كل شيء)
 
@@ -404,7 +404,7 @@ const GoodAsyncComponent = () => {
 };
 ```
 
-### Type-safe error reporting (الإبلاغ عن الأخطاء)
+### Type-safe error reporting (الإبلاغ عن الأخطاء بأمان الأنواع)
 
 عند التكامل مع خدمات الإبلاغ عن الأخطاء، تأكّد من تحديد أنواع بيانات الخطأ لديك على نحو صحيح:
 

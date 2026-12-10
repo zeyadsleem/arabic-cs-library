@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/full-crud-todo-app"
 
 هذه ذروة كل ما تعلمناه — تطبيق واقعي يضم كل الميزات التي يتوقعها المستخدمون.
 
-## Project setup and types (إعداد المشروع)
+## Project setup and types (إعداد المشروع والأنواع)
 
 أولاً، دعونا نعرّف نظام الأنواع الشامل الخاص بنا:
 
@@ -61,7 +61,7 @@ interface AppState {
 }
 ```
 
-## The API service layer (طبقة الخدمة)
+## The API service layer (طبقة خدمة الـ API)
 
 أنشئ طبقة خدمة لجميع عمليات الـ API:
 
@@ -106,7 +106,7 @@ class TodoAPI {
 const todoAPI = new TodoAPI();
 ```
 
-## The main todo component (المكوّن الرئيسي)
+## The main todo component (المكوّن الرئيسي لتطبيق المهام)
 
 والآن التطبيق الرئيسي مع جميع عمليات CRUD:
 
@@ -413,7 +413,7 @@ function TodoApp() {
 
 ## Core components (المكوّنات الأساسية)
 
-### The create form (نموذج الإنشاء)
+### The create form (نموذج إنشاء المهمة)
 
 ```typescript
 interface CreateTodoFormProps {
@@ -461,7 +461,7 @@ function CreateTodoForm({ onSubmit }: CreateTodoFormProps) {
 }
 ```
 
-### The todo item (عنصر القائمة)
+### The todo item (عنصر قائمة المهام)
 
 ```typescript
 interface TodoListItemProps {
@@ -654,7 +654,7 @@ function useTodoState() {
 }
 ```
 
-### The useDebounce hook (خُطّاف التأجيل)
+### The useDebounce hook (خُطّاف useDebounce)
 
 ```typescript
 function useDebounce<T>(value: T, delay: number): T {
@@ -674,7 +674,7 @@ function useDebounce<T>(value: T, delay: number): T {
 }
 ```
 
-## Styling with CSS Modules (التنسيق)
+## Styling with CSS Modules (التنسيق (CSS Modules) داخل المكوّنات)
 
 ```css
 /* TodoApp.module.css */

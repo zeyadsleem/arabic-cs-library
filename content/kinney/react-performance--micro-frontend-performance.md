@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/micro-frontend-perfor
 
 لكن إن أحسنت تنفيذ الواجهات الأمامية المصغّرة، فستفتح نطاقًا تنظيميًا وأداءً تقنيًا معًا. تستطيع الفرق تحسين شرائحها باستقلال، وتقلّل الاعتمادات المشتركة حجم الحزمة الإجمالي، ويصبح التحميل المتأخّر طبيعيًا. والمفتاح هو فهم آثار كل نمط من أنماط الواجهات الأمامية المصغّرة على الأداء وتنفيذ التحسينات الصحيحة منذ اليوم الأول. يوضّح لك هذا الدليل كيف تبني واجهات أمامية مصغّرة تكون مستقلة وفعّالة في الأداء في الوقت نفسه.
 
-## Micro-frontend performance challenges (التحدّيات)
+## Micro-frontend performance challenges (فهم تحدّيات الأداء في الواجهات الأمامية المصغّرة)
 
 الخصائص الفريدة لأداء الواجهات الأمامية المصغّرة:
 
@@ -61,7 +61,7 @@ const architecturePatterns = {
 };
 ```
 
-## Setting up Module Federation (اتحاد الوحدات)
+## Setting up Module Federation (إعداد اتحاد الوحدات (Module Federation))
 
 اتحاد وحدات Webpack للتكامل وقت التشغيل:
 
@@ -130,7 +130,7 @@ module.exports = {
 };
 ```
 
-## Loading remote modules (الوحدات البعيدة)
+## Loading remote modules (التحميل الديناميكي للوحدات البعيدة)
 
 حمّل الواجهات الأمامية المصغّرة ديناميكيًا لأداء أفضل:
 
@@ -259,7 +259,7 @@ function DynamicRemote({
 }
 ```
 
-## Shared dependency tuning (الاعتمادات المشتركة)
+## Shared dependency tuning (تحسين الاعتمادات المشتركة)
 
 حسّن الاعتمادات المشتركة بين الواجهات الأمامية المصغّرة:
 
@@ -391,7 +391,7 @@ const sharedDependencies = {
 };
 ```
 
-## Cross-app communication (التواصل)
+## Cross-app communication (التواصل بين الواجهات الأمامية المصغّرة)
 
 تواصل فعّال بين الواجهات الأمامية المصغّرة:
 
@@ -701,7 +701,7 @@ function MicroFrontendTracker({ name, children }: { name: string; children: Reac
 }
 ```
 
-## Build-time optimization (وقت البناء)
+## Build-time optimization (التحسين وقت البناء)
 
 حسّن الواجهات الأمامية المصغّرة وقت البناء:
 
@@ -838,7 +838,7 @@ class MicroFrontendDeploymentOrchestrator {
 }
 ```
 
-## Best practices checklist (قائمة الممارسات)
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ```typescript
 interface MicroFrontendBestPractices {

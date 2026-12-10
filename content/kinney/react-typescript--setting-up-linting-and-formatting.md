@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/react-typescript/setting-up-linting-and-formatting"
 ---
 
-## Linting and formatting setup (الفحص والتنسيق)
+## Linting and formatting setup (ضبط الفحص الساكن والتنسيق)
 
 لا يكتمل أي إعداد لـ TypeScript دون فحص ساكن سليم. إليك إعدادًا متينًا لـ ESLint مع React 19 و TypeScript:
 

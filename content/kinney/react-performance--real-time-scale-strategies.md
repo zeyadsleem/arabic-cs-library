@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/react-performance/real-time-scale-strat
 
 فلنبنِ تطبيقات React زمنية حقيقية قادرة على التعامل مع تدفقات بيانات هائلة من دون عناء، باستخدام استراتيجيات الضغط العكسي، والتجميع الذكي، وتحسين المطابقة.
 
-## Real-time challenges at scale (على نطاق واسع)
+## Real-time challenges at scale (فهم تحديات الزمن الحقيقي على نطاق واسع)
 
 فيزياء التصيير في الزمن الحقيقي داخل المتصفحات:
 
@@ -31,9 +31,9 @@ interface RealTimeBottlenecks {
 // Result: Frozen UI and memory explosion
 ```
 
-## Handling backpressure (الضغط العكسي)
+## Handling backpressure (إدارة الضغط العكسي)
 
-### Implementing flow control (التحكّم في التدفّق)
+### Implementing flow control (تنفيذ التحكّم في التدفّق)
 
 ```typescript
 class BackpressureManager {
@@ -137,7 +137,7 @@ interface Message {
 }
 ```
 
-### A backpressure hook (خُطّاف مخصّص)
+### A backpressure hook (خُطّاف React للضغط العكسي)
 
 ```typescript
 const useBackpressure = <T>(
@@ -220,9 +220,9 @@ const RealTimeDisplay: React.FC = () => {
 };
 ```
 
-## Smart batching strategies (التجميع الذكي)
+## Smart batching strategies (استراتيجيات التجميع الذكي)
 
-### Time-window batching (بنوافذ زمنية)
+### Time-window batching (التجميع بنوافذ زمنية)
 
 ```typescript
 class TimeBatcher<T> {
@@ -318,7 +318,7 @@ interface BatcherOptions {
 }
 ```
 
-### Smart data batching (التجميع الذكي)
+### Smart data batching (التجميع الذكي للبيانات)
 
 ```typescript
 class DataAggregator<T> {
@@ -729,7 +729,7 @@ interface Item {
 }
 ```
 
-## Monitoring real-time performance (المراقبة)
+## Monitoring real-time performance (مراقبة الأداء في الزمن الحقيقي)
 
 ```typescript
 class RealTimeMetrics {
@@ -834,7 +834,7 @@ const useRealTimeMetrics = () => {
 };
 ```
 
-## Best practices checklist (قائمة الممارسات)
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ✅ **نفّذ الضغط العكسي:**
 

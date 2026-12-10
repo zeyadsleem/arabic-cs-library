@@ -37,7 +37,7 @@ source: "https://stevekinney.com/courses/react-performance/react-19-compiler-gui
 >   - أنت تعتمد على حفظ النتائج لضمان صحّة السلوك (اعتمادات تأثيرات يجب أن تبقى مستقرة مرجعيًا، ومنطق شرطي مبني على فحوص المراجع). نظّف ذلك أولًا أو استثنِ الملفات المشكلة.
 >   - أنت تستخدم مكتبات أو أنماطًا تصفها قواعد الفحص بأنها غير متوافقة. أبقِ تلك المسارات بلا تصريف.
 
-## How the compiler works (كيف يعمل المصرّف)
+## How the compiler works (كيف يعمل مصرّف React فعليًا)
 
 يعمل المصرّف وقت البناء، فيحوّل شيفرة React لديك قبل أن تصل إلى المتصفح أصلًا:
 
@@ -95,7 +95,7 @@ function ProductCard({ product, onAddToCart }: ProductCardProps) {
 }
 ```
 
-### The compiler decision tree (شجرة القرارات)
+### The compiler decision tree (شجرة قرارات المصرّف)
 
 يستخدم المصرّف استدلالات متطوّرة لتحديد ما ينبغي تحسينه:
 
@@ -127,11 +127,11 @@ interface CompilerDecisionCriteria {
 }
 ```
 
-## Preparing before migration (التحضير للترحيل)
+## Preparing before migration (التحضير قبل الترحيل)
 
 قبل تفعيل المصرّف، يحتاج مستودعك إلى الالتزام الصارم بقواعد React:
 
-### Step 1: enable strict mode everywhere (الوضع الصارم)
+### Step 1: enable strict mode everywhere (الخطوة 1: فعّل الوضع الصارم في كل مكان)
 
 ```typescript
 // The compiler requires Strict Mode for safety checks
@@ -152,7 +152,7 @@ function App() {
 // - Unsafe practices the compiler can't optimize
 ```
 
-### Step 2: audit existing optimizations (التحسينات الحالية)
+### Step 2: audit existing optimizations (الخطوة 2: دقّق في تحسيناتك الحالية)
 
 ```typescript
 // Script to analyze existing manual optimizations
@@ -279,7 +279,7 @@ walkDir(srcDir);
 auditor.generateReport();
 ```
 
-### Step 3: fix rule violations (انتهاكات القواعد)
+### Step 3: fix rule violations (الخطوة 3: أصلح انتهاكات قواعد React)
 
 ```typescript
 // Common violations that break compiler optimization
@@ -337,7 +337,7 @@ function ProperHooks({ isSpecial }: { isSpecial: boolean }) {
 }
 ```
 
-## Enabling the compiler (تفعيل المصرّف)
+## Enabling the compiler (تفعيل مصرّف React)
 
 ملاحظة: يركّز هذا الدليل على إعداد Vite. أما Webpack وغيره من المُجمِّعات فخارج النطاق حاليًا.
 
@@ -372,7 +372,7 @@ export default defineConfig({
 });
 ```
 
-### Gradual migration strategy (الترحيل التدريجي)
+### Gradual migration strategy (استراتيجية الترحيل التدريجي)
 
 ابدأ بالوضع الاختياري (opt-in) ثم توسّع تدريجيًا:
 
@@ -412,9 +412,9 @@ export function Component3() {
 }
 ```
 
-## Measuring the impact (قياس الأثر)
+## Measuring the impact (قياس أثر المصرّف)
 
-### Before and after metrics (المقاييس)
+### Before and after metrics (المقاييس قبل التفعيل وبعده)
 
 ```typescript
 // Create a performance baseline before enabling compiler
@@ -491,7 +491,7 @@ function MeasuredComponent() {
 }
 ```
 
-### Comparing real user metrics (مقاييس المستخدمين)
+### Comparing real user metrics (مقارنة مقاييس المستخدمين الحقيقيين)
 
 ```typescript
 // Track real user metrics before and after compiler
@@ -550,11 +550,11 @@ const metrics = new RealUserMetrics(process.env.REACT_APP_COMPILER_ENABLED === '
 metrics.trackCoreWebVitals();
 ```
 
-## When the compiler cannot help (حدود المصرّف)
+## When the compiler cannot help (متى لا يستطيع المصرّف المساعدة)
 
 فهم حدود المصرّف أمر بالغ الأهمية:
 
-### Dynamic code patterns (شيفرة ديناميكية)
+### Dynamic code patterns (أنماط الشيفرة الديناميكية)
 
 ```typescript
 // ❌ Compiler can't optimize dynamic property access
@@ -610,7 +610,7 @@ function OptimizableComponent() {
 }
 ```
 
-### Complex state logic (منطق معقّد)
+### Complex state logic (منطق الحالة المعقّد)
 
 ```typescript
 // ❌ Compiler struggles with complex reducer logic
@@ -654,9 +654,9 @@ function SimplerStateComponent() {
 }
 ```
 
-## Migration patterns and practices (أنماط الترحيل)
+## Migration patterns and practices (أنماط الترحيل وأفضل الممارسات)
 
-### Pattern 1: drop redundant memoization (حفظ النتائج الزائد)
+### Pattern 1: drop redundant memoization (النمط 1: إزالة حفظ النتائج الزائد)
 
 ```typescript
 // Before compiler: Manually optimized
@@ -707,7 +707,7 @@ function AfterCompiler({ items, filter }: Props) {
 }
 ```
 
-### Pattern 2: keep strategic manual optimizations (التحسينات اليدوية)
+### Pattern 2: keep strategic manual optimizations (النمط 2: الإبقاء على التحسينات اليدوية الاستراتيجية)
 
 ```typescript
 // Some optimizations should stay even with the compiler
@@ -740,7 +740,7 @@ function StrategicOptimization({ data }: { data: LargeDataset }) {
 }
 ```
 
-### Pattern 3: compiler-friendly components (مكوّنات صديقة)
+### Pattern 3: compiler-friendly components (النمط 3: تصميم مكوّنات صديقة للمصرّف)
 
 ```typescript
 // Design components to maximize compiler optimization
@@ -774,7 +774,7 @@ function CompilerHostile({ data }: Props) {
 }
 ```
 
-## Debugging compiler issues (تصحيح المشكلات)
+## Debugging compiler issues (تصحيح مشكلات المصرّف)
 
 عندما لا تسير الأمور كما هو متوقّع:
 
@@ -811,7 +811,7 @@ function HintedComponent({ complexProp }: Props) {
 }
 ```
 
-## A performance comparison dashboard (لوحة المقارنة)
+## A performance comparison dashboard (لوحة مقارنة الأداء)
 
 ابنِ لوحة معلومات لتتبّع فعالية المصرّف:
 
@@ -905,7 +905,7 @@ function CompilerDashboard() {
 }
 ```
 
-## Migration checklist (قائمة التدقيق)
+## Migration checklist (قائمة تدقيق الترحيل)
 
 قبل إعلان اكتمال ترحيلك:
 
@@ -941,7 +941,7 @@ interface MigrationChecklist {
 }
 ```
 
-## Adoption guidelines that hold up (إرشادات التبنّي)
+## Adoption guidelines that hold up (إرشادات تبنّي لن تلدغك)
 
 ابدأ بدليل «التبنّي التدريجي» الرسمي: فعّل إضافة Babel، وقيّد التصريف بمجلد أو راية ميزة (feature flag)، واتّكئ على التوجيهات. فضّل وضع الاستنتاج الافتراضي؛ واستثنِ المواضع الساخنة صراحةً بتوجيه بينما تصلح روائح الشيفرة. ([React](https://react.dev/learn/react-compiler/installation))
 

@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/passing-dispatch-and-c
 
 سنمرّ معًا على رحلة إعادة الهيكلة من دوال dispatch المنقولة عبر الخصائص (prop drilling) إلى حلٍّ نظيف ومكتوب الأنواع يعتمد على Context. ستتعلّم كيف تنتقل بأمان، وكيف تحافظ على أمان الأنواع طوال الطريق، وكيف تتجنّب الأخطاء الشائعة التي تجعل المطوّرين يلعنون واجهات Context.
 
-## The dispatch drilling problem (تمرير dispatch عبر الخصائص)
+## The dispatch drilling problem (المشكلة: تمرير dispatch عبر الخصائص عمليًا)
 
 إليك سيناريو نموذجي ينمو عضويًا في تطبيقات React. تبدأ باستخدام `useReducer` في المكوّن الرئيسي وتحتاج إلى تمرير دالة dispatch نزولًا إلى المكوّنات المتداخلة بعمق:
 
@@ -83,7 +83,7 @@ function TodoItem({ todo, dispatch }: { todo: Todo; dispatch: Dispatch<TodoActio
 >
 > تمرير دوال dispatch عبر الخصائص ينشئ اقترانًا محكمًا بين المكوّنات ويجعل إعادة الهيكلة مؤلمة. فنقل مكوّن يحتاج إلى dispatch يصبح عملية جراحية كبرى تمسّ كل مكوّن في الشجرة.
 
-## Step 1: build a typed context (الخطوة الأولى)
+## Step 1: build a typed context (الخطوة 1: أنشئ سياقك المكتوب الأنواع)
 
 الخطوة الأولى في ترحيلنا هي إنشاء سياق مكتوب الأنواع بشكل صحيح. سنبدأ باستخراج أنواع الحالة وdispatch، ثم إنشاء بنية السياق:
 
@@ -122,7 +122,7 @@ export function useTodoContext(): TodoContextValue {
 >
 > استخدم `undefined` دائمًا كقيمة افتراضية لسياقك، وقدّم خُطّافًا مخصّصًا. هذا يمنع الاستخدام العرضي للسياق خارج المزوّد، وهو ما كان سيفشل بصمت مع كائن افتراضي.
 
-## Step 2: implement the provider (الخطوة الثانية)
+## Step 2: implement the provider (الخطوة 2: نفّذ المزوّد)
 
 لننشئ الآن مكوّن المزوّد (Provider) الذي سيحلّ محل تمرير الخصائص. المفتاح هنا هو أن هذا المزوّد يجب أن يغلّف كل منطق إدارة الحالة:
 
@@ -172,7 +172,7 @@ function todoReducer(state: Todo[], action: TodoAction): Todo[] {
 
 لاحظ أننا نستخدم `useMemo` لقيمة السياق. هذا أمر حاسم — فمن دونه سيُنشئ كل تصيير كائنًا جديدًا، مما يُعيد تصيير جميع المكوّنات المستهلكة بلا داعٍ.
 
-## Step 3: migrate gradually (الخطوة الثالثة)
+## Step 3: migrate gradually (الخطوة 3: استراتيجية الترحيل التدريجي)
 
 إليك جمال هذا الأسلوب: يمكنك ترحيل المكوّن واحدًا تلو الآخر دون كسر أي شيء. ابدأ من أعمق المكوّنات وتدرّج إلى الأعلى:
 
@@ -241,7 +241,7 @@ function MainContent() {
 >
 > ابدأ الترحيل من المكوّنات الطرفية (التي تستخدم dispatch فعليًا) وتدرّج إلى الأعلى. هذا يضمن أن يبقى لديك تطبيق يعمل في كل أثناء الترحيل.
 
-## Step 4: better ergonomics (الخطوة الرابعة)
+## Step 4: better ergonomics (الخطوة 4: أنماط محسّنة لتجربة أفضل)
 
 بعد أن يعمل السياق الأساسي، يمكنك تحسينه بأنماط أكثر ملاءمة. تحسين شائع هو فصل dispatch إلى منشئ إجراءات دلالية (semantic action creators):
 
@@ -315,7 +315,7 @@ function AddTodoForm() {
 - **أمان الأنواع**: يضمن TypeScript أنك تمرّر المعاملات الصحيحة
 - **إعادة هيكلة أسهل**: غيّر شكل الإجراء في مكان واحد بدلًا من في كل مكوّناتك
 
-## Step 5: typed action builders (الخطوة الخامسة)
+## Step 5: typed action builders (الخطوة 5: أمان أنواع متقدّم مع بُناة الإجراءات)
 
 لمنح أمان أنواع أفضل، يمكنك إنشاء بُناة إجراءات (action builders) تضمن أن تكون إجراءاتك مصوغة على نحو صحيح دائمًا:
 
@@ -383,7 +383,7 @@ describe('todoActions', () => {
 });
 ```
 
-## A real migration: form state (إدارة النماذج)
+## A real migration: form state (مثال ترحيل واقعي: إدارة حالة النماذج)
 
 إليك مثالًا أكثر تعقيدًا يوضّح كيفية ترحيل إدارة حالة النماذج من تمرير الخصائص إلى السياق. هذا النمط مفيد بشكل خاص للنماذج متعدّدة الخطوات أو المعالجات المتدرجة:
 
@@ -467,11 +467,11 @@ function PersonalInfoStep() {
 }
 ```
 
-## Performance and traps (المَطبّات)
+## Performance and traps (اعتبارات الأداء والمَطبّات)
 
 عند الانتقال من تمرير الخصائص إلى السياق، انتبه إلى هذه الآثار على الأداء:
 
-### Memoizing the context value (التخزين المؤقت)
+### Memoizing the context value (التخزين المؤقت لقيمة السياق)
 
 ```typescript
 // ❌ This causes all consumers to re-render on every provider render
@@ -494,7 +494,7 @@ function TodoProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-### Selective subscriptions (الاشتراكات)
+### Selective subscriptions (الاشتراكات الانتقائية في السياق)
 
 لأداء أفضل مع كائنات حالة كبيرة، فكّر في فصل سياقك:
 
@@ -528,7 +528,7 @@ function AddTodoButton() {
 }
 ```
 
-## Testing the migration (اختبار الترحيل)
+## Testing the migration (اختبار ترحيل السياق)
 
 يصبح الاختبار السليم أكثر وضوحًا بعد الترحيل:
 
@@ -586,9 +586,9 @@ test('useTodoActions provides expected interface', () => {
 });
 ```
 
-## Migration traps and fixes (مَطبّات الترحيل)
+## Migration traps and fixes (مَطبّات الترحيل الشائعة وحلولها)
 
-### Trap 1: unmemoized action creators (المطبّة الأولى)
+### Trap 1: unmemoized action creators (المطبّة 1: نسيان التخزين المؤقت لمنشئي الإجراءات)
 
 ```typescript
 // ❌ This causes infinite re-renders
@@ -619,7 +619,7 @@ function useTodoActions() {
 }
 ```
 
-### Trap 2: provider placement (المطبّة الثانية)
+### Trap 2: provider placement (المطبّة 2: موضع مزوّد السياق)
 
 ```typescript
 // ❌ Provider too low in the tree
@@ -651,7 +651,7 @@ function App() {
 }
 ```
 
-### Trap 3: overusing context (المطبّة الثالثة)
+### Trap 3: overusing context (المطبّة 3: الإفراط في استخدام السياق)
 
 ```typescript
 // ❌ Don't put everything in global context
@@ -693,7 +693,7 @@ function TodoSection() {
 }
 ```
 
-## When not to use it (متى تتجنّبه)
+## When not to use it (متى لا تستخدم هذا النمط)
 
 السياق ليس الحل الصحيح دائمًا. التزم بتمرير الخصائص عندما:
 

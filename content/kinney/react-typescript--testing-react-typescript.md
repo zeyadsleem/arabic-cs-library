@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/testing-react-typescri
 
 وفي نهاية هذا الدليل ستملك إعداد اختبار يبدو طبيعيًا مع TypeScript — مع محاكاة سليمة، ومحاكاة أحداث المستخدم، وتقنيات لاختبار السلوك اللاتزامني من دون أن تفقد أمان الأنواع.
 
-## Why testing matters more here (لماذا يهمّ الاختبار)
+## Why testing matters more here (لماذا يهمّ الاختبار أكثر مع TypeScript)
 
 يمنحك TypeScript ضمانات وقت التجميع، لكنّ هناك فجوة بين «هذا يُصرَّف» و«هذا يعمل فعلًا». ربّما يقبل مكوّنك الخصائص الصحيحة، لكنّ هل يصيّرها على نحو صحيح؟ وهل يتعامل مع تفاعلات المستخدم معالجةً سليمة؟ وهل يتصرّف وقت التشغيل بالطريقة التي توحي بها أنواعك؟
 
@@ -21,9 +21,9 @@ source: "https://stevekinney.com/courses/react-typescript/testing-react-typescri
 
 يملأ الاختبار هذه الثغرات وهو يعمل *مع* إعدادك في TypeScript، لا ضدّه.
 
-## Test environment setup (تهيئة البيئة)
+## Test environment setup (تهيئة بيئة الاختبار)
 
-### Option 1: Vitest (الخيار الأول)
+### Option 1: Vitest (مُستحسن للمشاريع الجديدة)
 
 إذا كنت تبدأ من الصفر أو يمكنك الانتقال بسهولة، فإنّ [Vitest](https://vitest.dev/) يوفّر دعمًا ممتازًا لـ TypeScript من دون أيّ إعداد إضافي، ويتوافق بسلاسة مع إعدادات React المبنية على Vite.
 
@@ -48,7 +48,7 @@ export default defineConfig({
 });
 ```
 
-### Option 2: Jest (الخيار الثاني)
+### Option 2: Jest (للمشاريع القائمة)
 
 بالنسبة إلى المشاريع التي تستخدم Jest أصلًا، ستحتاج إلى القليل من الإعداد الإضافي حتى يعمل TypeScript بسلاسة.
 
@@ -74,7 +74,7 @@ module.exports = {
 };
 ```
 
-### The test config file (ملف التهيئة)
+### The test config file (ملف تهيئة الاختبار)
 
 يحتاج كلا النهجين ملف تهيئة (`src/test-setup.ts`) لضبط React Testing Library:
 
@@ -84,7 +84,7 @@ import '@testing-library/jest-dom';
 
 وهذا يوفّر لك مُطابقات مُنمَّطة مثل `toBeInTheDocument()` و`toHaveTextContent()`.
 
-## Your first type-safe test (أول اختبار)
+## Your first type-safe test (كتابة أول اختبار آمن من حيث الأنواع)
 
 لنبدأ بمكوّن بسيط ونبني التعقيد تدريجيًا:
 
@@ -172,7 +172,7 @@ render(
 );
 ```
 
-## Queries and matchers (المُطابقات)
+## Queries and matchers (الاستعلامات والمُطابقات الآمنة من حيث الأنواع)
 
 توفّر React Testing Library عدّة طرق للاستعلام، ولكلٍّ منها انعكاسات مختلفة على TypeScript:
 
@@ -198,7 +198,7 @@ const emailInput = screen.getByLabelText('Email') as HTMLInputElement;
 expect(emailInput.type).toBe('email');
 ```
 
-## Testing props and APIs (واجهات المكوّنات)
+## Testing props and APIs (اختبار الخصائص وواجهات مكوّنات البرمجة)
 
 يبرز TypeScript حقًّا عند اختبار عقود المكوّنات:
 
@@ -274,7 +274,7 @@ describe('UserCard', () => {
 });
 ```
 
-## Testing hooks (اختبار الخُطّافات)
+## Testing hooks (اختبار الخُطّافات مع TypeScript)
 
 الخُطّافات المخصّصة تحتاج إلى الاختبار أيضًا، ويساعدك TypeScript على التأكّد من أنّك تختبر العقد الصحيح:
 
@@ -350,11 +350,11 @@ describe('useCounter', () => {
 });
 ```
 
-## Type-safe mocking (المحاكاة)
+## Type-safe mocking (المحاكاة الآمنة من حيث الأنواع)
 
 تتطلّب المحاكاة في TypeScript عنايةً إضافية للحفاظ على أمان الأنواع. وإليك أنماطًا تنجح جيّدًا:
 
-### Mocking dependencies (الاعتماديات)
+### Mocking dependencies (محاكاة الاعتماديات الخارجية)
 
 ```typescript
 // api.ts
@@ -417,7 +417,7 @@ describe('UserProfile', () => {
 });
 ```
 
-### Mock factories (مصانع البدائل)
+### Mock factories (إنشاء مصانع للبدائل المُحاكاة)
 
 للأ objects المعقّدة، أنشئ مصانع آمنة من حيث الأنواع:
 
@@ -443,7 +443,7 @@ const mockUser = createMockUser({ name: 'Alice' });
 const mockResponse = createMockApiResponse(mockUser);
 ```
 
-## Testing async components (المكوّنات اللاتزامنية)
+## Testing async components (اختبار المكوّنات اللاتزامنية)
 
 يساعدك TypeScript على التقاط مشكلات التوقيت ومشاكل السلوك اللاتزامني:
 
@@ -534,9 +534,9 @@ describe('AsyncUserList', () => {
 });
 ```
 
-## Patterns and pitfalls (أنماط ومزالق)
+## Patterns and pitfalls (أنماط الاختبار الشائعة والمزالق)
 
-### Avoid `any` in tests (تجنّب any)
+### Avoid `any` in tests (تجنّب `any` في الاختبارات)
 
 ```typescript
 // ❌ Loses type safety
@@ -552,7 +552,7 @@ const mockProps: UserCardProps = {
 const mockProps: Partial<UserCardProps> = { user: mockUser };
 ```
 
-### Testing error boundaries (حدود الأخطاء)
+### Testing error boundaries (اختبار حدود الأخطاء)
 
 ```typescript
 // ErrorBoundary test
@@ -576,7 +576,7 @@ it('catches and displays errors', () => {
 });
 ```
 
-### Testing context providers (مزوّدي السياق)
+### Testing context providers (اختبار مزوّدي السياق)
 
 ```typescript
 // Custom render with context
@@ -595,7 +595,7 @@ it('displays user name from context', () => {
 });
 ```
 
-## Performance test notes (اختبار الأداء)
+## Performance test notes (اعتبارات اختبار الأداء)
 
 ولأنّ الأمر ليس متعلّقًا بـ TypeScript تحديدًا، فإنّ اختبار المكوّنات الحسّاسة للأداء يتطلّب مقاربات واعية بالأنواع:
 
@@ -623,7 +623,7 @@ describe('MemoizedExpensiveComponent', () => {
 });
 ```
 
-## Next steps and practices (أفضل الممارسات)
+## Next steps and practices (الخطوات التالية وأفضل الممارسات)
 
 إليك أبرز الخلاصات للحفاظ على أمان الأنواع في اختبارات React لديك:
 
@@ -642,7 +642,7 @@ describe('MemoizedExpensiveComponent', () => {
 - تتجاهل أخطاء TypeScript في ملفات الاختبار
 - تختبر تفاصيل التنفيذ التي يضمنها TypeScript أصلًا
 
-### Advanced topics worth exploring (مواضيع متقدّمة)
+### Advanced topics worth exploring (مواضيع متقدّمة تستحقّ الاستكشاف)
 
 - **الاختبار البصري الارتدادي (visual regression testing)**: أدوات مثل Chromatic تعمل بشكل ممتاز مع مكوّنات TypeScript
 - **اختبار E2E**: كلٌّ من Playwright وCypress يوفّران دعمًا ممتازًا لـ TypeScript

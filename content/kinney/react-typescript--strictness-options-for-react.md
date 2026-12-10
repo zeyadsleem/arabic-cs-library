@@ -8,11 +8,11 @@ source: "https://stevekinney.com/courses/react-typescript/strictness-options-for
 
 سنستكشف خيارات مُصرِّف TypeScript المحدّدة التي تمنحك أكبر عائد في مستودعات React، ونفهم لماذا تهمّ لثبات المكوّنات، ونرى أمثلة عملية على الأخطاء التي تمنعها. وفي النهاية، ستعرف أي الخيارات ينبغي تفعيلها أولًا وكيف تتبنّى إعدادات أكثر صرامة تدريجيًا من دون أن يتحوّل مستودعك إلى بحر من الخطوط المتعرّجة الحمراء الغاضبة.
 
-## The sweet spot: core strict options (خيارات الصرامة)
+## The sweet spot: core strict options (النقطة المثلى: خيارات الصرامة الأساسية)
 
 ليست جميع خيارات صرامة TypeScript متساوية. بعضها يلتقط أخطاء حرجة، وبعضها الآخر يبدو عملاً مملًا وإصرارًا على التفاصيل. وبالنسبة لتطبيقات React، تقدّم هذه الخيارات الأربعة أكبر قيمة:
 
-### `strict: true`, the foundation (الأساس)
+### `strict: true`, the foundation (`strict: true` - الأساس)
 
 الخيار النووي الذي يفعّل معظم فحوص الصرامة دفعة واحدة. لكن إليك المسألة — من المرجّح أنك ترغب في تفعيل الخيارات الفردية تدريجيًا بدلًا من قلب هذا المفتاح في مستودع قائم (ما لم تكن تستمتع بتصحيح 400 خطأ في TypeScript).
 
@@ -27,7 +27,7 @@ source: "https://stevekinney.com/courses/react-typescript/strictness-options-for
 
 هذا يفعّل عدة خيارات فرعية سنناقشها كلًا على حدة. للمشاريع الجديدة، ابدأ من هنا. أما القائمة منها، فواصل القراءة.
 
-### `noImplicitAny: true` (توقّف عن التخمين)
+### `noImplicitAny: true` (`noImplicitAny: true` - توقّف عن تخمين الأنواع)
 
 هذا يمنع TypeScript من الرجوع إلى نوع `any` المرعب عندما لا يستطيع استنتاج ما قصدته. في عالم React، يلتقط هذا الخصائص التي ينبغي كتابتها بأنواع، ومعالِج الأحداث بلا توقيعات سليمة، وتلك الاستدعاءات الغامضة لـ `useState()`.
 
@@ -51,7 +51,7 @@ function UserProfile({ user }: { user: User }) {
 
 العائد: ستلتقط الأخطاء الإملائية في أسماء الخصائص والخصائص الناقصة وتعارضات بنى البيانات قبل أن تصل إلى الإنتاج.
 
-### `strictNullChecks: true` (تبنَّ حالة null)
+### `strictNullChecks: true` (`strictNullChecks: true` - تبنَّ حالة الـ null)
 
 هذا الخيار يغيّر قواعد اللعبة في تطبيقات React. فهو يجعل TypeScript يميّز بين `T` و`T | null | undefined`، ويجبرك على التعامل مع حقيقة أن البيانات قد لا توجد.
 
@@ -85,7 +85,7 @@ function UserProfile({ user }: Props) {
 >
 > يلتقط هذا الخيار أخطاء React أكثر من أي خيار آخر. فالخصائص الاختيارية واستجابات API التي قد تكون null والحالة غير المتزامنة — كلها تصبح أكثر أمانًا بكثير.
 
-### `noImplicitReturns: true` (كل مسار يُعيد قيمة)
+### `noImplicitReturns: true` (`noImplicitReturns: true` - كل مسار يجب أن يُعيد قيمة)
 
 ينبغي لمكوّنات React أن تُعيد JSX (أو `null`) دائمًا. يضمن هذا الخيار أن كل مسار شيفري في دوالك يُعيد شيئًا ما، ما يمنع أخطاء «undefined is not valid JSX» المحيّرة.
 
@@ -107,7 +107,7 @@ function ConditionalComponent({ shouldShow, data }: Props) {
 }
 ```
 
-### `strictFunctionTypes: true` (أمان المعاملات)
+### `strictFunctionTypes: true` (`strictFunctionTypes: true` - أمان المعاملات)
 
 يضمن هذا أن معاملات الدوال تُفحص بصرامة أكبر. وهو مفيد خصوصًا لمعالِج الأحداث وخصائص الاستدعاء (callback props) في React.
 
@@ -135,11 +135,11 @@ function UserList({ onUserClick }: Props) {
 }
 ```
 
-## A gradual adoption strategy (التبنّي التدريجي)
+## A gradual adoption strategy (استراتيجية التبنّي التدريجي)
 
 لا يلزم أن يكون تفعيل خيارات الصرامة في مستودع React قائم بالأمر المؤلم. إليك نهجًا مجرَّبًا:
 
-### Step 1: start with `noImplicitAny` (الخطوة الأولى)
+### Step 1: start with `noImplicitAny` (الخطوة 1: ابدأ بـ `noImplicitAny`)
 
 عادةً ما يكون لهذا الخيار أعلى نسبة أخطاء إلى قيمة. معظم الأخطاء تتعلق بإضافة تعليقات أنواع صريحة — مملّة لكن مباشرة.
 
@@ -162,7 +162,7 @@ const [user, setUser] = useState();
 const [user, setUser] = useState<User | null>(null);
 ```
 
-### Step 2: add `strictNullChecks` (الخطوة الثانية)
+### Step 2: add `strictNullChecks` (الخطوة 2: أضف `strictNullChecks`)
 
 هذا الخيار يتطلّب تفكيرًا أكثر لكنه يلتقط أكثر أخطاء وقت التشغيل. تعامل مع المكوّنات واحدًا تلو الآخر:
 
@@ -178,13 +178,13 @@ function UserProfile({ user }: Props) {
 }
 ```
 
-### Step 3: layer the rest in (الخطوة الثالثة)
+### Step 3: layer the rest in (الخطوة 3: أضف الباقي طبقة فوق طبقة)
 
 بعد أن يتصفّن الخياران، أضف `noImplicitReturns` و`strictFunctionTypes`. فهما يُنتجان عادةً أخطاء أقل لكنهما يلتقطان حالات حدّية دقيقة.
 
-## Contracts and real fixes (العقود والحلول)
+## Contracts and real fixes (العقود والحلول في العالم الحقيقي)
 
-### The optional property trap (فخّ الخاصية)
+### The optional property trap (فخّ الخاصية الاختيارية)
 
 أحد أكثر أخطاء `strictNullChecks` شيوعًا في React:
 
@@ -209,7 +209,7 @@ function Header({ title = 'Untitled' }: Props) {
 }
 ```
 
-### The event handler signature dance (توقيع المعالِج)
+### The event handler signature dance (رقصة توقيع معالِج الحدث)
 
 قد تكون أنواع الدوال الصارمة عنيدة مع معالِج الأحداث:
 
@@ -238,7 +238,7 @@ function Input({ onChange }: Props) {
 }
 ```
 
-### Async data loading patterns (تحميل البيانات)
+### Async data loading patterns (أنماط تحميل البيانات غير المتزامنة)
 
 يتألق `strictNullChecks` مع الحالة غير المتزامنة:
 
@@ -275,7 +275,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-## Beyond the basics (خيارات متقدّمة)
+## Beyond the basics (ما وراء الأساسيات: خيارات الصرامة المتقدّمة)
 
 بعد أن ترتاح لإتقان الأساسيات، فكّر في خيارات المستخدم المتقدّم هذه:
 

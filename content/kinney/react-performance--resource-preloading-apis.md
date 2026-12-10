@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/resource-preloading-a
 
 تخيّل الأمر كأن تكون قهوتك جاهزة قبل أن تستيقظ تمامًا، أو كأن تجهّز الحلقة التالية بينما لا تزال تشاهد الحالية. بحلول الوقت الذي تحتاج فيه هذه الموارد فعلًا، تكون هناك بالفعل، ما يجعل تطبيقك أسرع استجابةً وأكثر سلاسة.
 
-## The resource preloading family (عائلة التحميل المسبق)
+## The resource preloading family (عائلة التحميل المسبق للموارد)
 
 يمنحك React 19 ثلاث دوال رئيسية للتحميل المسبق للموارد: `preload` و`prefetchDNS` و`preinit`. لكل منها غرض مختلف، ومعرفة متى تستخدم أيّها قد تصنع الفرق بين تجربة مستخدم سلسة وأخرى متعثّرة.
 
@@ -20,7 +20,7 @@ source: "https://stevekinney.com/courses/react-performance/resource-preloading-a
 
 صُمّمت كل هذه الدوال لتكون آمنة — فهي لا تنزّل الموارد مرتين إن نُوديت عدة مرات، ولا تعيق الخيط الرئيسي ولا تضرّ بمؤشرات الويب الأساسية (Core Web Vitals).
 
-## Understanding `preload` (شرح التحميل المسبق)
+## Understanding `preload` (فهم `preload`)
 
 دالة `preload` هي خيارك المفضّل لتنزيل الموارد التي سيحتاجها المستخدمون قريبًا على الأرجح، لكن لا يجب تنفيذها فورًا. هذا مثالي لأشياء مثل صور الصفحة التالية، أو الخطوط التي قد تُحتاج، أو بيانات API التي قد تُطلب.
 
@@ -60,7 +60,7 @@ function ProductList() {
 - `'style'` - لملفات CSS
 - `'fetch'` - لاستدعاءات API أو طلبات fetch الأخرى
 
-### Preloading API data (بيانات API)
+### Preloading API data (التحميل المسبق لبيانات API)
 
 يمكنك أيضًا تحميل استجابات API مسبقًا، وهذا مفيد خاصةً عندما تعلم أن المستخدمين مرجّحون للانتقال إلى مكان يتطلب بيانات محدّدة:
 
@@ -90,7 +90,7 @@ function NavigationMenu() {
 >
 > يمنحك التحميل المسبق عند المرور بالمؤشر توازنًا جميلًا — فالمستخدمون الذين يتصفحون فقط لن يطلقوا طلبات غير ضرورية، أما المهتمون فعلًا فيحصلون على شروع مبكر.
 
-## DNS prefetching (التحميل المسبق لـ DNS)
+## DNS prefetching (التحميل المسبق لـ DNS باستخدام `prefetchDNS`)
 
 قبل أن يستطيع متصفحك تنزيل أي مورد من نطاق خارجي، عليه أن يحلّ ذلك النطاق إلى عنوان IP. قد يضيف استعلام DNS هذا مئات الأجزاء من الثانية إلى زمن طلبك، خصوصًا للمستخدمين على شبكات أبطأ أو البعيدين جغرافيًا عن خوادم DNS.
 
@@ -120,11 +120,11 @@ function App() {
 
 جمال `prefetchDNS` أنه مجاني تقريبًا — فهو لا ينزّل أي محتوى فعلي، بل يحلّ اسم النطاق فقط. حتى إن لم يحتج المستخدم تلك الموارد إطلاقًا، كانت التكلفة ضئيلة.
 
-## Preinitializing resources (التهيئة المسبقة)
+## Preinitializing resources (التهيئة المسبقة للموارد باستخدام `preinit`)
 
 بينما تنزّل `preload` الموارد دون تنفيذها، تذهب `preinit` أبعد من ذلك بتنزيلها *وتهيئتها*. يعني هذا أن المورد يصبح متاحًا للاستخدام الفوري.
 
-### Preinitializing stylesheets (أوراق الأنماط)
+### Preinitializing stylesheets (التهيئة المسبقة لأوراق الأنماط)
 
 هذا مفيد خاصةً لأوراق الأنماط التي تعلم أنك ستحتاجها:
 
@@ -147,7 +147,7 @@ function SettingsPage() {
 }
 ```
 
-### Preinitializing scripts (السكربتات)
+### Preinitializing scripts (التهيئة المسبقة للسكربتات)
 
 يمكنك أيضًا تهيئة ملفات JavaScript مسبقًا تحتوي على شيفرة ستحتاجها قريبًا:
 
@@ -175,11 +175,11 @@ function PaymentForm() {
 >
 > توخَّ الحذر مع `preinit` للسكربتات — فهي تُنفَّذ فورًا عند تنزيلها. لا تهيّئ مسبقًا إلا السكربتات التي تثق بأنك ستحتاجها والتي يكون تشغيلها مبكرًا آمنًا.
 
-## Real-world use cases (حالات استخدام)
+## Real-world use cases (حالات استخدام من العالم الحقيقي™)
 
 لنلقِ نظرة على بعض السيناريوهات العملية التي يمكن أن يُحدث فيها التحميل المسبق للموارد فرقًا ملموسًا في تجربة المستخدم.
 
-### E-commerce product pages (صفحات المنتجات)
+### E-commerce product pages (صفحات منتجات التجارة الإلكترونية)
 
 ```typescript
 import { preload, prefetchDNS } from 'react-dom';
@@ -236,7 +236,7 @@ function OnboardingFlow() {
 }
 ```
 
-### Dashboard apps (لوحات المعلومات)
+### Dashboard apps (تطبيقات لوحات المعلومات)
 
 ```typescript
 import { preload, prefetchDNS } from 'react-dom';
@@ -267,7 +267,7 @@ function Dashboard() {
 
 قد يحسّن التحميل المسبق للموارد الأداء المدرَك تحسينًا جذريًا، لكن من المهم استخدامه بتفكير. إليك الأمور الرئيسية التي ينبغي وضعها في الاعتبار:
 
-### Do not preload everything (لا تحمّل كل شيء)
+### Do not preload everything (لا تحمّل كل شيء مسبقًا)
 
 الإغراء هو تحميل كل الأشياء مسبقًا، لكن هذا قد ينعكس سلبًا:
 
@@ -289,7 +289,7 @@ const handleGalleryEnter = () => {
 };
 ```
 
-### Mobile considerations (الهاتف المحمول)
+### Mobile considerations (اعتبارات الهاتف المحمول)
 
 كن حذرًا بشكل خاص على شبكات الهاتف المحمول حيث النطاق الترددي محدود والبيانات مكلّفة:
 
@@ -328,7 +328,7 @@ function ProductGrid() {
 }
 ```
 
-### Avoiding double loading (التحميل المزدوج)
+### Avoiding double loading (تجنّب التحميل المزدوج)
 
 من الأمور الرائعة في دوال التحميل المسبق في React أنها ذكية في عدم تحميل الموارد مرتين:
 
@@ -351,9 +351,9 @@ function ComponentB() {
 }
 ```
 
-## Common pitfalls (مزالق شائعة)
+## Common pitfalls (المزالق الشائعة وكيفية تجنّبها)
 
-### Preloading too early (في وقت مبكر)
+### Preloading too early (تحميل الموارد مسبقًا في وقت مبكر جدًا)
 
 ```typescript
 // ❌ This preloads immediately when the app starts, potentially wasting bandwidth
@@ -375,7 +375,7 @@ function PricingPage() {
 }
 ```
 
-### Forgetting CORS (الموارد عبر النطاقات)
+### Forgetting CORS (نسيان CORS للموارد عبر النطاقات)
 
 ```typescript
 // ❌ This might fail for cross-origin requests
@@ -388,7 +388,7 @@ preload('https://api.external.com/data', {
 });
 ```
 
-### Ignoring cache headers (ترويسات التخزين)
+### Ignoring cache headers (عدم مراعاة ترويسات التخزين المؤقت)
 
 تأكّد من أن خادمك يضبط ترويسات تخزين مؤقت مناسبة للموارد المحمّلة مسبقًا. إن كانت استجابات API لديك تحمل `Cache-Control: no-cache`، فلن يفيد تحميلها مسبقًا كثيرًا لأنها لا يمكن تخزينها مؤقتًا.
 
@@ -400,7 +400,7 @@ app.get('/api/products/:id', (req, res) => {
 });
 ```
 
-## Best practices checklist (قائمة الممارسات)
+## Best practices checklist (قائمة أفضل الممارسات)
 
 إليك قائمة سريعة لاستخدام التحميل المسبق للموارد بفاعلية:
 

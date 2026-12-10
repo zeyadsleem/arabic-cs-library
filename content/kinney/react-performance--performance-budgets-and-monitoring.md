@@ -28,6 +28,6 @@ source: "https://stevekinney.com/courses/react-performance/performance-budgets-a
 - التنبيه على الأداء
 - مقاييس مخصّصة وإسنادها
 
-## Watching INP specifically (مراقبة INP)
+## Watching INP specifically (مراقبة INP على وجه التحديد)
 
 لاستراتيجيات مفصّلة لمراقبة Interaction to Next Paint، راجع **[مراقبة INP في الإنتاج](https://stevekinney.com/courses/react-performance/inp-production-monitoring)**.

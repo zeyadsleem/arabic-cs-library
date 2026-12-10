@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/web-workers-with-reac
 
 تتيح لك Web Workers تشغيل JavaScript في خيوط خلفية، بالتوازي مع خيط تنفيذك الرئيسي. يعني هذا أن حساباتك المكلفة يمكن أن تعمل دون حجب تفاعلات المستخدم، فتبقى تطبيقات React سريعة الاستجابة حتى أثناء المعالجة الثقيلة. لكن دمج العمّال مع نموذج مكوّنات React يتطلب تعاملًا دقيقًا مع مزامنة الحالة وإدارة دورة الحياة وكتابة أنواع TypeScript. يوضح لك هذا الدليل كيف تفعل ذلك على نحو صحيح تمامًا.
 
-## Web Workers in the browser (فهم العمّال)
+## Web Workers in the browser (فهم Web Workers في المتصفح)
 
 قبل الغوص في تكامل React، افهم ما يستطيع العمّال فعله وما لا يستطيعون:
 
@@ -44,11 +44,11 @@ interface WorkerCapabilities {
 }
 ```
 
-## A basic Worker setup with React (الإعداد الأساسي)
+## A basic Worker setup with React (إعداد Web Worker أساسي مع React)
 
 لنبدأ بتكامل بسيط مع Worker:
 
-### A Worker in TypeScript (إنشاء عامل بـ TypeScript)
+### A Worker in TypeScript (إنشاء Worker بـ TypeScript مخصّص)
 
 ```typescript
 // worker/calculator.worker.ts
@@ -176,7 +176,7 @@ ctx.addEventListener('message', async (event: MessageEvent<WorkerMessage>) => {
 ctx.postMessage({ type: 'READY' });
 ```
 
-### A React hook for the Worker (خُطّاف مخصّص)
+### A React hook for the Worker (خُطّاف React لإدارة Worker)
 
 ```typescript
 // hooks/useWebWorker.ts
@@ -306,7 +306,7 @@ export function useWebWorker<T = any>(workerPath: string, options: UseWebWorkerO
 }
 ```
 
-### Using the Worker (استخدام العامل في مكوّن)
+### Using the Worker (استخدام Worker في مكوّن)
 
 ```typescript
 // components/PrimeCalculator.tsx
@@ -373,9 +373,9 @@ function PrimeCalculator() {
 }
 ```
 
-## Advanced worker patterns (أنماط متقدمة)
+## Advanced worker patterns (أنماط متقدمة للعمّال)
 
-### A worker pool (مجموعة عمّال متوازية)
+### A worker pool (مجموعة عمّال للمعالجة المتوازية)
 
 ```typescript
 // utils/workerPool.ts
@@ -527,7 +527,7 @@ export function useWorkerPool<T = any>(workerPath: string, poolSize?: number) {
 }
 ```
 
-### Transferables for big data (كائنات قابلة للنقل)
+### Transferables for big data (كائنات قابلة للنقل للبيانات الكبيرة)
 
 ```typescript
 // utils/transferableWorker.ts
@@ -663,7 +663,7 @@ export function useTransferableWorker(workerPath: string) {
 }
 ```
 
-### SharedArrayBuffer (التواصل في الزمن الحقيقي)
+### SharedArrayBuffer (SharedArrayBuffer للتواصل في الزمن الحقيقي)
 
 ```typescript
 // utils/sharedWorker.ts
@@ -749,9 +749,9 @@ function processSharedData() {
 }
 ```
 
-## Real use cases (حالات استخدام)
+## Real use cases (حالات استخدام واقعية)
 
-### Case 1: data visualization work (تصوّر البيانات)
+### Case 1: data visualization work (الحالة 1: معالجة تصور البيانات)
 
 ```typescript
 // components/DataVisualizer.tsx
@@ -804,7 +804,7 @@ function DataVisualizer({ rawData }: { rawData: number[][] }) {
 }
 ```
 
-### Case 2: live search (بحث في الزمن الحقيقي)
+### Case 2: live search (الحالة 2: بحث في الزمن الحقيقي باستخدام Worker)
 
 ```typescript
 // components/WorkerSearch.tsx
@@ -883,7 +883,7 @@ function WorkerSearch({ dataset }: { dataset: Item[] }) {
 }
 ```
 
-### Case 3: background sync (مزامنة في الخلفية)
+### Case 3: background sync (الحالة 3: مزامنة وتخزين مؤقت في الخلفية)
 
 ```typescript
 // utils/syncWorker.ts
@@ -1029,7 +1029,7 @@ export function useBackgroundSync() {
 }
 ```
 
-## Monitoring and debugging (المراقبة والتنقيح)
+## Monitoring and debugging (مراقبة الأداء والتنقيح)
 
 ```typescript
 // utils/workerPerformance.ts
@@ -1135,7 +1135,7 @@ function WorkerDebugPanel() {
 }
 ```
 
-## Best practices and pitfalls (المزالق)
+## Best practices and pitfalls (أفضل الممارسات والمزالق)
 
 ```typescript
 // Common patterns and anti-patterns
