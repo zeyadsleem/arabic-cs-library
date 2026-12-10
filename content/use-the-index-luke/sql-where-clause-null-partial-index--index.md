@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/null/partial-index
 ---
 
-يمكن استخدام الطريقة الغريبة التي تتعامل بها قاعدة بيانات Oracle مع `NULL` في الفهارس لمحاكاة الفهارس الجزئية؛ إذ يكفي أن نستخدم `NULL` للصفوف التي لا ينبغي فهرستها.
+يمكن استخدام الطريقة الغريبة التي تتعامل بها قاعدة بيانات Oracle مع `NULL` في الفهارس لمحاكاة **partial indexes (الفهارس الجزئية)**؛ إذ يكفي أن نستخدم `NULL` للصفوف التي لا ينبغي فهرستها.
 
 وللتوضيح، نحاكي الفهرس الجزئي التالي:
 
@@ -30,7 +30,7 @@ AS BEGIN
 END
 ```
 
-ويجب أن تكون الدالة [حتمية لتُستخدم في تعريف فهرس](/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index).
+ويجب أن تكون الدالة [**deterministic (حتمية)** لتُستخدم في تعريف فهرس](/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index).
 
 #### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
@@ -43,7 +43,7 @@ CREATE INDEX messages_todo
           ON messages (pi_processed(processed, receiver))
 ```
 
-لاستخدام الفهرس، يجب استخدام التعبير المفهرس في الاستعلام:
+لاستخدام الفهرس، يجب استخدام **indexed expression (التعبير المفهرس)** في الاستعلام:
 
 ```sql
 SELECT message
@@ -67,4 +67,4 @@ Predicate Information (identified by operation id):
 
 ## Partial Indexes, Part II (الفهارس الجزئية، الجزء الثاني)
 
-بدءاً من الإصدار 11*g*، يوجد نهج ثانٍ — مخيف بالقدر نفسه — لمحاكاة الفهارس الجزئية في قاعدة بيانات Oracle، وذلك باستخدام قسم فهرس معطَّل عمداً والمعامل [`SKIP_UNUSABLE_INDEXES`](https://docs.oracle.com/en/database/oracle/oracle-database/19/refrn/SKIP_UNUSABLE_INDEXES.html).
+بدءاً من الإصدار 11*g*، يوجد نهج ثانٍ — مخيف بالقدر نفسه — لمحاكاة الفهارس الجزئية في قاعدة بيانات Oracle، وذلك باستخدام **index partition (قسم فهرس)** معطَّل عمداً والمعامل [`SKIP_UNUSABLE_INDEXES`](https://docs.oracle.com/en/database/oracle/oracle-database/19/refrn/SKIP_UNUSABLE_INDEXES.html).

@@ -24,7 +24,7 @@ Bitmap Index Scan / Bitmap Heap Scan / Recheck Cond
 
 رسالة Tom Lane على [قائمة بريد أداء PostgreSQL](https://www.postgresql.org/message-id/12553.1135634231@sss.pgh.pa.us) واضحة وموجزة جداً.
 
-> يجلب `Index Scan` العادي مؤشر صف واحداً في المرة من الفهرس، ويزور ذلك الصف في الجدول فوراً. أما مسح البتات (bitmap scan) فيجلب جميع مؤشرات الصفوف من الفهرس دفعة واحدة، ويرتّبها باستخدام بنية بيانات «بتات» في الذاكرة، ثم يزور صفوف الجدول بترتيب مواقعها الفيزيائية.— [Tom Lane](https://www.postgresql.org/message-id/12553.1135634231@sss.pgh.pa.us)
+> يجلب `Index Scan` العادي مؤشر صف واحداً في المرة من الفهرس، ويزور ذلك الصف في الجدول فوراً. أما **bitmap scan (مسح البتات)** فيجلب جميع مؤشرات الصفوف من الفهرس دفعة واحدة، ويرتّبها باستخدام بنية بيانات «بتات» في الذاكرة، ثم يزور صفوف الجدول بترتيب مواقعها الفيزيائية.— [Tom Lane](https://www.postgresql.org/message-id/12553.1135634231@sss.pgh.pa.us)
 
 #### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
