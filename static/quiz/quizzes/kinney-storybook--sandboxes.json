@@ -1,0 +1,23 @@
+{
+  "id": "kinney/storybook/sandboxes",
+  "title": "بيئات Storybook المعزولة (Sandboxes)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sb-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح لك Storybook إعداده؟",
+      "options": [
+        "بيئات معزولة مهيّأة مسبقًا",
+        "قواعد بيانات",
+        "خوادم نشر",
+        "اختبارات وحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتيح لك Storybook إعداد **sandboxes (بيئات معزولة)** مهيّأة مسبقًا.»"
+    }
+  ]
+}

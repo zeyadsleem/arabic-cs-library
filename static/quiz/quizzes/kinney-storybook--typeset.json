@@ -1,0 +1,23 @@
+{
+  "id": "kinney/storybook/typeset",
+  "title": "عرض الخطوط باستخدام Typeset",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ts-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُشبَّه كتلة Typeset؟",
+      "options": [
+        "بلوحات الألوان ومعارض الأيقونات",
+        "بأدوات التحكم",
+        "بالاختبارات",
+        "بالملحقات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مثل [لوحات الألوان](https://stevekinney.com/courses/storybook/color-palette) و[معارض الأيقونات](https://stevekinney.com/courses/storybook/icon-gallery)، يوفّر Storybook أيضًا مجموعة مفيدة من المكوّنات»"
+    }
+  ]
+}
