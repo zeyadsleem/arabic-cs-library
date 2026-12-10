@@ -1,5 +1,5 @@
 ---
-title: "المجموعة 8"
+title: "Crypto Challenge Set 8 (المجموعة 8)"
 lang: ar
 source: https://cryptopals.com/sets/8
 ---
