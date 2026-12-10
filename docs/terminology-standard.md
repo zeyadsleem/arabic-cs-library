@@ -279,6 +279,17 @@ rest publish whatever the translation says, so a heading conversion there cannot
 flip a page silently, but nothing checks their Arabic either: read the pages you
 change.
 
+**A generated heading with no source takes the plainest word a reader would use.**
+Some headings belong to the site, not to the book: a chapter index page's
+`محتوى الفصل`, a front page's `بيانات النشر`. There is no English to copy, so the
+English half matches the scope of the Arabic half, in the word a reader would
+say, and the commit message records the choice. `محتوى الفصل` is `Chapter
+Contents` and not `Table of Contents`, because that name belongs to the
+book-level list and two different blocks should not share a name. `ملاحق` is
+`Appendices` rather than the source's structural `Backmatter`: where the source's
+word is jargon for people who build books and the Arabic says the plain thing,
+the plain thing wins.
+
 ## Pairing a heading with its source
 
 Two ways to pair, and both fail quietly when they are not constrained.
