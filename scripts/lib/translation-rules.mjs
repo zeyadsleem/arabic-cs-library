@@ -203,19 +203,19 @@ export const headingProblems = (markdown) => {
     // correctly translated with most of its letters Latin.
     if (/[\u0621-\u064A]/.test(line)) continue;
     // A heading that is only a name is house style, not untranslated prose:
-    // `### Jest`, `#### JSDOM`, `## jscodeshift`, `## map`. Two paths catch the
-    // English ones: two ordinary lowercase words, or a Latin function word, which
-    // is what Title Case English is made of (`## Why It Matters`,
-    // `## Deploying to Production`).
-    //
-    // A third path for pure Title Case (`## Test Listing Items`, no lowercase
-    // word and no function word) was tried and dropped: it also fires on real
-    // product names, `## Spring Cloud Contract`, `### Create React App` and
-    // `### Form State Management`, and a guard that rejects what already ships is
-    // worse than no guard.
+    // `### Jest`, `#### JSDOM`, `## jscodeshift`, `## map`. Three paths catch the
+    // English ones: two ordinary lowercase words, a Latin function word (what
+    // Title Case English is made of: `## Why It Matters`,
+    // `## Deploying to Production`), or three Title Case words
+    // (`## Test Listing Items`, `## Form State Management`). A heading whose text
+    // is on the closed name list is exempt whatever its shape.
     const cleaned = line.replace(/`[^`]*`/g, ' ');
     const prose = cleaned.split(/\s+/).filter((token) => /^[a-z][a-z'’-]{2,}$/.test(token));
-    if (prose.length < 2 && !HEADING_FUNCTION_WORD.test(cleaned)) continue;
+    const titleCase = cleaned.split(/\s+/).filter((token) => /^[A-Z][a-z]{2,}$/.test(token));
+    const readsAsProse =
+      prose.length >= 2 || HEADING_FUNCTION_WORD.test(cleaned) || titleCase.length >= 3;
+    if (!readsAsProse) continue;
+    if (HEADING_NAME_EXEMPTIONS.has(headingKey(line))) continue;
     found.push(line.trim());
   }
   return found;
@@ -315,6 +315,29 @@ const UNTRANSLATED_ARABIC_SHARE = 0.2;
  * two-lowercase-word test misses them. A closed list of function words catches
  * Title Case English without touching `## Jest`, `## API Gateway` or `## Docker`. */
 const HEADING_FUNCTION_WORD = /\b(?:of|the|and|to|in|for|from|with|your|its|is|are|when|how|why|what|if|then)\b/i;
+
+/** Latin-only headings that stay English, each with the reason it is exempt.
+ *
+ * The rule is that a heading is bilingual: English in front, Arabic behind. A
+ * heading with no Arabic at all fails it, so a Latin-only heading is either a
+ * page that was not translated or a real product name. Only a product name is
+ * exempt, and only when it is written here: the list is closed and each entry
+ * says why, so a new one is a decision someone made rather than a category that
+ * quietly widens. */
+export const HEADING_NAME_EXEMPTIONS = new Map([
+  ['spring cloud contract', 'product name: Spring Cloud Contract, the Spring contract-testing tool'],
+  ['create react app', 'product name: Create React App, the React scaffolding tool'],
+]);
+
+/** The comparable form of a heading: no marker, no code ticks, lowercase, no
+ * punctuation, single spaces. */
+const headingKey = (line) =>
+  line
+    .replace(/^\s*#+\s*/, '')
+    .replace(/`[^`]*`/g, ' ')
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()
+    .toLowerCase();
 
 /** A markdown heading line. Blockquote prefixes are excluded on purpose: a
  * `> # comment` line is a Python comment inside a quoted code block, not a

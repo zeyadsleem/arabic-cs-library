@@ -573,7 +573,7 @@ type UserData = ApiResponseData<User>;
 type UserMetadata = ApiMetadata<User>;
 ```
 
-### Form State Management
+### Form State Management (إدارة حالة النماذج)
 
 ```typescript
 // Form field state

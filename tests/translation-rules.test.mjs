@@ -3,7 +3,7 @@
  * leaked tool output. These cases pin the checks that reject them. */
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { validatePageTranslation } from '../scripts/lib/translation-rules.mjs';
+import { validatePageTranslation, HEADING_NAME_EXEMPTIONS } from '../scripts/lib/translation-rules.mjs';
 
 const SOURCE = `# A page title
 
@@ -272,6 +272,55 @@ const answer = 42;
 `)
   );
   assert.deepEqual(problems, []);
+});
+
+test('pure Title Case English is rejected even with no function word', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+## Test Listing Items
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.ok(
+    problems.some((p) => p.includes('heading(s) still in English')),
+    `expected the Title Case heading to be reported, got ${JSON.stringify(problems)}`
+  );
+});
+
+test('a product name on the closed list stays quiet', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+## Spring Cloud Contract
+
+### Create React App
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.deepEqual(problems, []);
+});
+
+test('every name exemption says why it is there', () => {
+  for (const [key, reason] of HEADING_NAME_EXEMPTIONS) {
+    assert.ok(reason && reason.trim().length > 10, `exemption ${key} needs a reason`);
+  }
 });
 
 test('a comment inside a fenced code block is not a heading', () => {
