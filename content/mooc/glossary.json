@@ -34,6 +34,12 @@
       "firstSection": "part 10 · 3 oo programming techniques"
     },
     {
+      "en": "binary trees",
+      "ar": "الأشجار الثنائية",
+      "firstPage": "part-11--4-more-recursion-examples",
+      "firstSection": "part 11 · 4 more recursion examples"
+    },
+    {
       "en": "boolean",
       "ar": "منطقي",
       "firstPage": "auxiliary--frontmatter-guide",
@@ -130,6 +136,12 @@
       "firstSection": "part 4 · 3 lists"
     },
     {
+      "en": "escape",
+      "ar": "تخطّي",
+      "firstPage": "part-12--4-regular-expressions",
+      "firstSection": "part 12 · 4 regular expressions"
+    },
+    {
       "en": "exceptions",
       "ar": "استثناءات",
       "firstPage": "part-6--3-errors",
@@ -146,6 +158,18 @@
       "ar": "المضروب",
       "firstPage": "part-6--3-errors",
       "firstSection": "part 6 · 3 errors"
+    },
+    {
+      "en": "factorials",
+      "ar": "المضاريب",
+      "firstPage": "part-11--1-list-comprehensions",
+      "firstSection": "part 11 · 1 list comprehensions"
+    },
+    {
+      "en": "Fibonacci",
+      "ar": "فيبوناتشي",
+      "firstPage": "part-11--3-recursion",
+      "firstSection": "part 11 · 3 recursion"
     },
     {
       "en": "file handle",
@@ -182,6 +206,12 @@
       "ar": "الدوال",
       "firstPage": "part-3--2-working-with-strings",
       "firstSection": "part 3 · 2 working with strings"
+    },
+    {
+      "en": "generator",
+      "ar": "مولّد بايثون",
+      "firstPage": "part-12--2-generators",
+      "firstSection": "part 12 · 2 generators"
     },
     {
       "en": "getter",
@@ -346,6 +376,12 @@
       "firstSection": "part 4 · 3 lists"
     },
     {
+      "en": "list comprehensions",
+      "ar": "إدراكات القوائم",
+      "firstPage": "part-11--1-list-comprehensions",
+      "firstSection": "part 11 · 1 list comprehensions"
+    },
+    {
       "en": "local",
       "ar": "المحلي",
       "firstPage": "part-6--4-scope-of-variables",
@@ -488,6 +524,12 @@
       "ar": "رفع استثناء",
       "firstPage": "part-9--3-encapsulation",
       "firstSection": "part 9 · 3 encapsulation"
+    },
+    {
+      "en": "regular expressions",
+      "ar": "التعبيرات النمطية",
+      "firstPage": "part-12--4-regular-expressions",
+      "firstSection": "part 12 · 4 regular expressions"
     },
     {
       "en": "scope",
