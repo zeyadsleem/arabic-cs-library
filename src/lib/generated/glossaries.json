@@ -2268,6 +2268,709 @@
       }
     ]
   },
+  "mooc": {
+    "course": "mooc",
+    "source": "Programming 1 (University of Helsinki MOOC)",
+    "updated": "2026-12-10",
+    "terms": [
+      {
+        "en": "actual",
+        "ar": "الفعلي",
+        "firstPage": "part-4--2-more-functions",
+        "firstSection": "part 4 · 2 more functions"
+      },
+      {
+        "en": "add",
+        "ar": "الجمع",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "anagrams",
+        "ar": "تباديل حرفية",
+        "firstPage": "part-4--4-definite-iteration",
+        "firstSection": "part 4 · 4 definite iteration"
+      },
+      {
+        "en": "animation",
+        "ar": "تحريك",
+        "firstPage": "part-13--2-animation",
+        "firstSection": "part 13 · 2 animation"
+      },
+      {
+        "en": "argument",
+        "ar": "الوسيط",
+        "firstPage": "part-4--2-more-functions",
+        "firstSection": "part 4 · 2 more functions"
+      },
+      {
+        "en": "attributes",
+        "ar": "خصائص",
+        "firstPage": "part-10--3-oo-programming-techniques",
+        "firstSection": "part 10 · 3 oo programming techniques"
+      },
+      {
+        "en": "binary trees",
+        "ar": "الأشجار الثنائية",
+        "firstPage": "part-11--4-more-recursion-examples",
+        "firstSection": "part 11 · 4 more recursion examples"
+      },
+      {
+        "en": "boolean",
+        "ar": "منطقي",
+        "firstPage": "auxiliary--frontmatter-guide",
+        "firstSection": "frontmatter guide"
+      },
+      {
+        "en": "Boolean",
+        "ar": "المنطقية",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "Boolean expression",
+        "ar": "تعبيرًا منطقيًا",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "Boolean value",
+        "ar": "قيمة منطقية",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "bug",
+        "ar": "خلل",
+        "firstPage": "part-2--1-programming_terminology",
+        "firstSection": "part 2 · 1 programming terminology"
+      },
+      {
+        "en": "class",
+        "ar": "صنف",
+        "firstPage": "part-9--1-objects-and-references",
+        "firstSection": "part 9 · 1 objects and references"
+      },
+      {
+        "en": "client",
+        "ar": "العميل",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
+      },
+      {
+        "en": "commands",
+        "ar": "أوامر",
+        "firstPage": "part-1--1-getting-started",
+        "firstSection": "part 1 · 1 getting started"
+      },
+      {
+        "en": "condition",
+        "ar": "شرط",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "conditional statement",
+        "ar": "جملة شرطية",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "constructor",
+        "ar": "الباني",
+        "firstPage": "part-8--2-classes-and-objects",
+        "firstSection": "part 8 · 2 classes and objects"
+      },
+      {
+        "en": "cosine",
+        "ar": "جيب التمام",
+        "firstPage": "part-13--2-animation",
+        "firstSection": "part 13 · 2 animation"
+      },
+      {
+        "en": "data type",
+        "ar": "نوع البيانات",
+        "firstPage": "part-2--1-programming_terminology",
+        "firstSection": "part 2 · 1 programming terminology"
+      },
+      {
+        "en": "debugging",
+        "ar": "تنقيح الأخطاء",
+        "firstPage": "part-2--1-programming_terminology",
+        "firstSection": "part 2 · 1 programming terminology"
+      },
+      {
+        "en": "dependency injection",
+        "ar": "حقن التبعيات",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
+      },
+      {
+        "en": "dictionary",
+        "ar": "القاموس",
+        "firstPage": "part-5--3-dictionary",
+        "firstSection": "part 5 · 3 dictionary"
+      },
+      {
+        "en": "elements",
+        "ar": "مكوّنات",
+        "firstPage": "part-4--3-lists",
+        "firstSection": "part 4 · 3 lists"
+      },
+      {
+        "en": "escape",
+        "ar": "تخطّي",
+        "firstPage": "part-12--4-regular-expressions",
+        "firstSection": "part 12 · 4 regular expressions"
+      },
+      {
+        "en": "exceptions",
+        "ar": "استثناءات",
+        "firstPage": "part-6--3-errors",
+        "firstSection": "part 6 · 3 errors"
+      },
+      {
+        "en": "f-strings",
+        "ar": "السلاسل النصية ذات البادئة f",
+        "firstPage": "part-1--3-more-about-variables",
+        "firstSection": "part 1 · 3 more about variables"
+      },
+      {
+        "en": "factorial",
+        "ar": "المضروب",
+        "firstPage": "part-6--3-errors",
+        "firstSection": "part 6 · 3 errors"
+      },
+      {
+        "en": "factorials",
+        "ar": "المضاريب",
+        "firstPage": "part-11--1-list-comprehensions",
+        "firstSection": "part 11 · 1 list comprehensions"
+      },
+      {
+        "en": "Fibonacci",
+        "ar": "فيبوناتشي",
+        "firstPage": "part-11--3-recursion",
+        "firstSection": "part 11 · 3 recursion"
+      },
+      {
+        "en": "file handle",
+        "ar": "مقبض الملف",
+        "firstPage": "part-6--1-reading-files",
+        "firstSection": "part 6 · 1 reading files"
+      },
+      {
+        "en": "file handling",
+        "ar": "معالجة الملفات",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
+      },
+      {
+        "en": "floor function",
+        "ar": "دالة أرضية",
+        "firstPage": "part-2--1-programming_terminology",
+        "firstSection": "part 2 · 1 programming terminology"
+      },
+      {
+        "en": "formal",
+        "ar": "الشكلي",
+        "firstPage": "part-4--2-more-functions",
+        "firstSection": "part 4 · 2 more functions"
+      },
+      {
+        "en": "format specifier",
+        "ar": "مُحدِّد تنسيق",
+        "firstPage": "part-4--5-print-statement-formatting",
+        "firstSection": "part 4 · 5 print statement formatting"
+      },
+      {
+        "en": "functions",
+        "ar": "الدوال",
+        "firstPage": "part-3--2-working-with-strings",
+        "firstSection": "part 3 · 2 working with strings"
+      },
+      {
+        "en": "generator",
+        "ar": "مولّد بايثون",
+        "firstPage": "part-12--2-generators",
+        "firstSection": "part 12 · 2 generators"
+      },
+      {
+        "en": "getter",
+        "ar": "توابع جلب",
+        "firstPage": "part-10--2-access-modifiers",
+        "firstSection": "part 10 · 2 access modifiers"
+      },
+      {
+        "en": "getter and setter",
+        "ar": "توابع الجلب والوضع",
+        "firstPage": "part-10--1-class-hierarchies",
+        "firstSection": "part 10 · 1 class hierarchies"
+      },
+      {
+        "en": "getters",
+        "ar": "دوال قارئة",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
+      },
+      {
+        "en": "global",
+        "ar": "عامة",
+        "firstPage": "part-4--6-strings-and-lists",
+        "firstSection": "part 4 · 6 strings and lists"
+      },
+      {
+        "en": "Global frame",
+        "ar": "الإطار العام",
+        "firstPage": "part-5--2-references",
+        "firstSection": "part 5 · 2 references"
+      },
+      {
+        "en": "hard-code",
+        "ar": "تثبيت صريح",
+        "firstPage": "part-2--1-programming_terminology",
+        "firstSection": "part 2 · 1 programming terminology"
+      },
+      {
+        "en": "hard-coded",
+        "ar": "ترميزًا ثابتًا",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
+      },
+      {
+        "en": "hard-coding",
+        "ar": "الترميز الثابت",
+        "firstPage": "part-1--3-more-about-variables",
+        "firstSection": "part 1 · 3 more about variables"
+      },
+      {
+        "en": "hash table",
+        "ar": "جدول تجزئة",
+        "firstPage": "part-5--3-dictionary",
+        "firstSection": "part 5 · 3 dictionary"
+      },
+      {
+        "en": "hash value",
+        "ar": "قيمة تجزئة",
+        "firstPage": "part-5--3-dictionary",
+        "firstSection": "part 5 · 3 dictionary"
+      },
+      {
+        "en": "histogram",
+        "ar": "مخطّطًا تكرارًا",
+        "firstPage": "part-5--3-dictionary",
+        "firstSection": "part 5 · 3 dictionary"
+      },
+      {
+        "en": "ID",
+        "ar": "معرّف المتغيّر",
+        "firstPage": "part-5--2-references",
+        "firstSection": "part 5 · 2 references"
+      },
+      {
+        "en": "immutable",
+        "ar": "غير قابلة للتغيير",
+        "firstPage": "part-4--6-strings-and-lists",
+        "firstSection": "part 4 · 6 strings and lists"
+      },
+      {
+        "en": "indented",
+        "ar": "مزاحًا",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "inheritance",
+        "ar": "الوراثة",
+        "firstPage": "part-10--1-class-hierarchies",
+        "firstSection": "part 10 · 1 class hierarchies"
+      },
+      {
+        "en": "input",
+        "ar": "المُدخَل",
+        "firstPage": "part-1--2-information-from-the-user",
+        "firstSection": "part 1 · 2 information from the user"
+      },
+      {
+        "en": "instances",
+        "ar": "نسخ الصنف",
+        "firstPage": "part-9--1-objects-and-references",
+        "firstSection": "part 9 · 1 objects and references"
+      },
+      {
+        "en": "integer",
+        "ar": "عدد صحيح",
+        "firstPage": "auxiliary--frontmatter-guide",
+        "firstSection": "frontmatter guide"
+      },
+      {
+        "en": "integers",
+        "ar": "الأعداد الصحيحة",
+        "firstPage": "part-1--3-more-about-variables",
+        "firstSection": "part 1 · 3 more about variables"
+      },
+      {
+        "en": "items",
+        "ar": "عناصر",
+        "firstPage": "part-4--3-lists",
+        "firstSection": "part 4 · 3 lists"
+      },
+      {
+        "en": "iterable",
+        "ar": "قابل للتكرار",
+        "firstPage": "part-10--3-oo-programming-techniques",
+        "firstSection": "part 10 · 3 oo programming techniques"
+      },
+      {
+        "en": "iteration",
+        "ar": "تغيّرات التكرار",
+        "firstPage": "part-3--1-loops-with-conditions",
+        "firstSection": "part 3 · 1 loops with conditions"
+      },
+      {
+        "en": "iterator",
+        "ar": "المُتكرِّرات",
+        "firstPage": "part-3--1-loops-with-conditions",
+        "firstSection": "part 3 · 1 loops with conditions"
+      },
+      {
+        "en": "keys",
+        "ar": "المفاتيح",
+        "firstPage": "part-5--3-dictionary",
+        "firstSection": "part 5 · 3 dictionary"
+      },
+      {
+        "en": "keyword argument",
+        "ar": "وسيط مسمّى",
+        "firstPage": "part-4--5-print-statement-formatting",
+        "firstSection": "part 4 · 5 print statement formatting"
+      },
+      {
+        "en": "Latitude",
+        "ar": "خط العرض",
+        "firstPage": "part-6--1-reading-files",
+        "firstSection": "part 6 · 1 reading files"
+      },
+      {
+        "en": "library",
+        "ar": "مكتبة",
+        "firstPage": "part-13--1-pygame",
+        "firstSection": "part 13 · 1 pygame"
+      },
+      {
+        "en": "list",
+        "ar": "القائمة",
+        "firstPage": "part-4--3-lists",
+        "firstSection": "part 4 · 3 lists"
+      },
+      {
+        "en": "list comprehensions",
+        "ar": "إدراكات القوائم",
+        "firstPage": "part-11--1-list-comprehensions",
+        "firstSection": "part 11 · 1 list comprehensions"
+      },
+      {
+        "en": "local",
+        "ar": "المحلي",
+        "firstPage": "part-6--4-scope-of-variables",
+        "firstSection": "part 6 · 4 scope of variables"
+      },
+      {
+        "en": "Longitude",
+        "ar": "خط الطول",
+        "firstPage": "part-6--1-reading-files",
+        "firstSection": "part 6 · 1 reading files"
+      },
+      {
+        "en": "median",
+        "ar": "الوسيط",
+        "firstPage": "part-4--3-lists",
+        "firstSection": "part 4 · 3 lists"
+      },
+      {
+        "en": "method",
+        "ar": "الطريقة",
+        "firstPage": "part-14--3-finishing-the-game",
+        "firstSection": "part 14 · 3 finishing the game"
+      },
+      {
+        "en": "methods",
+        "ar": "التابعات",
+        "firstPage": "part-8--1-objects-and-methods",
+        "firstSection": "part 8 · 1 objects and methods"
+      },
+      {
+        "en": "module",
+        "ar": "الوحدة",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "modules",
+        "ar": "وحدات",
+        "firstPage": "part-7--1-modules",
+        "firstSection": "part 7 · 1 modules"
+      },
+      {
+        "en": "multiply",
+        "ar": "الضرب",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "mutable",
+        "ar": "قابلة للتغيير",
+        "firstPage": "part-4--3-lists",
+        "firstSection": "part 4 · 3 lists"
+      },
+      {
+        "en": "namespace",
+        "ar": "نطاق الأسماء",
+        "firstPage": "part-9--4-scope-of-methods",
+        "firstSection": "part 9 · 4 scope of methods"
+      },
+      {
+        "en": "non-transitive dice",
+        "ar": "النرد غير المتعدّي",
+        "firstPage": "part-7--2-randomness",
+        "firstSection": "part 7 · 2 randomness"
+      },
+      {
+        "en": "object",
+        "ar": "كائنًا",
+        "firstPage": "part-8--1-objects-and-methods",
+        "firstSection": "part 8 · 1 objects and methods"
+      },
+      {
+        "en": "object oriented programming",
+        "ar": "البرمجة الموجّهة بالكائنات",
+        "firstPage": "part-9--1-objects-and-references",
+        "firstSection": "part 9 · 1 objects and references"
+      },
+      {
+        "en": "operators",
+        "ar": "المشغّلات",
+        "firstPage": "part-10--3-oo-programming-techniques",
+        "firstSection": "part 10 · 3 oo programming techniques"
+      },
+      {
+        "en": "overriding",
+        "ar": "إعادة التعريف",
+        "firstPage": "part-10--1-class-hierarchies",
+        "firstSection": "part 10 · 1 class hierarchies"
+      },
+      {
+        "en": "palindromes",
+        "ar": "المتناظرات",
+        "firstPage": "part-4--4-definite-iteration",
+        "firstSection": "part 4 · 4 definite iteration"
+      },
+      {
+        "en": "parameter",
+        "ar": "المعامل",
+        "firstPage": "part-4--2-more-functions",
+        "firstSection": "part 4 · 2 more functions"
+      },
+      {
+        "en": "parameters",
+        "ar": "المعاملات",
+        "firstPage": "part-4--2-more-functions",
+        "firstSection": "part 4 · 2 more functions"
+      },
+      {
+        "en": "path",
+        "ar": "المسار",
+        "firstPage": "part-13--1-pygame",
+        "firstSection": "part 13 · 1 pygame"
+      },
+      {
+        "en": "personal identity code",
+        "ar": "رمز الهوية الشخصي",
+        "firstPage": "part-6--1-reading-files",
+        "firstSection": "part 6 · 1 reading files"
+      },
+      {
+        "en": "PIC",
+        "ar": "رموز الهوية الشخصية الفنلندية",
+        "firstPage": "part-7--3-times-and-dates",
+        "firstSection": "part 7 · 3 times and dates"
+      },
+      {
+        "en": "private",
+        "ar": "خاصة",
+        "firstPage": "part-10--2-access-modifiers",
+        "firstSection": "part 10 · 2 access modifiers"
+      },
+      {
+        "en": "properties",
+        "ar": "الخصائص",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
+      },
+      {
+        "en": "pseudorandom",
+        "ar": "شبه عشوائية",
+        "firstPage": "part-7--2-randomness",
+        "firstSection": "part 7 · 2 randomness"
+      },
+      {
+        "en": "pure functions",
+        "ar": "دوال نقية",
+        "firstPage": "part-5--2-references",
+        "firstSection": "part 5 · 2 references"
+      },
+      {
+        "en": "raise",
+        "ar": "رفع استثناء",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
+      },
+      {
+        "en": "regular expressions",
+        "ar": "التعبيرات النمطية",
+        "firstPage": "part-12--4-regular-expressions",
+        "firstSection": "part 12 · 4 regular expressions"
+      },
+      {
+        "en": "scope",
+        "ar": "نطاق",
+        "firstPage": "part-6--4-scope-of-variables",
+        "firstSection": "part 6 · 4 scope of variables"
+      },
+      {
+        "en": "seed value",
+        "ar": "قيمة البذرة",
+        "firstPage": "part-7--2-randomness",
+        "firstSection": "part 7 · 2 randomness"
+      },
+      {
+        "en": "separation of concerns",
+        "ar": "فصل المخاوف",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
+      },
+      {
+        "en": "separator",
+        "ar": "الفاصل",
+        "firstPage": "part-4--5-print-statement-formatting",
+        "firstSection": "part 4 · 5 print statement formatting"
+      },
+      {
+        "en": "setters",
+        "ar": "دوال كاتبة",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
+      },
+      {
+        "en": "side effect",
+        "ar": "أثرًا جانبيًا",
+        "firstPage": "part-5--2-references",
+        "firstSection": "part 5 · 2 references"
+      },
+      {
+        "en": "sine",
+        "ar": "الجيب",
+        "firstPage": "part-13--2-animation",
+        "firstSection": "part 13 · 2 animation"
+      },
+      {
+        "en": "single-responsibility principle",
+        "ar": "مبدأ المسؤولية الواحدة",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
+      },
+      {
+        "en": "Sokoban",
+        "ar": "سوكوبان",
+        "firstPage": "part-14--1-game-project",
+        "firstSection": "part 14 · 1 game project"
+      },
+      {
+        "en": "Spell checker",
+        "ar": "مدقّق الإملاء",
+        "firstPage": "part-7--4-data-processing",
+        "firstSection": "part 7 · 4 data processing"
+      },
+      {
+        "en": "sprite",
+        "ar": "كائن رسومي",
+        "firstPage": "part-13--3-events",
+        "firstSection": "part 13 · 3 events"
+      },
+      {
+        "en": "standard library",
+        "ar": "المكتبة القياسية",
+        "firstPage": "part-7--1-modules",
+        "firstSection": "part 7 · 1 modules"
+      },
+      {
+        "en": "string",
+        "ar": "سلسلة نصية",
+        "firstPage": "auxiliary--frontmatter-guide",
+        "firstSection": "frontmatter guide"
+      },
+      {
+        "en": "strings",
+        "ar": "السلاسل النصية",
+        "firstPage": "part-1--1-getting-started",
+        "firstSection": "part 1 · 1 getting started"
+      },
+      {
+        "en": "subtract",
+        "ar": "الطرح",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "tabulator",
+        "ar": "الجدولة",
+        "firstPage": "part-1--5-conditional-statements",
+        "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "ternary operator",
+        "ar": "المعامل الثلاثي",
+        "firstPage": "part-7--6-more-features",
+        "firstSection": "part 7 · 6 more features"
+      },
+      {
+        "en": "traits",
+        "ar": "السمات",
+        "firstPage": "part-9--5-class-attributes",
+        "firstSection": "part 9 · 5 class attributes"
+      },
+      {
+        "en": "tuple",
+        "ar": "الصف",
+        "firstPage": "part-5--4-tuple",
+        "firstSection": "part 5 · 4 tuple"
+      },
+      {
+        "en": "type hint",
+        "ar": "تلميح النوع",
+        "firstPage": "part-9--1-objects-and-references",
+        "firstSection": "part 9 · 1 objects and references"
+      },
+      {
+        "en": "value",
+        "ar": "قيمة",
+        "firstPage": "part-1--2-information-from-the-user",
+        "firstSection": "part 1 · 2 information from the user"
+      },
+      {
+        "en": "variable",
+        "ar": "متغيّر",
+        "firstPage": "part-1--2-information-from-the-user",
+        "firstSection": "part 1 · 2 information from the user"
+      },
+      {
+        "en": "visualisation tool",
+        "ar": "أداة التصوير المرئي",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
+      }
+    ]
+  },
   "ostep": {
     "course": "ostep",
     "source": "Operating Systems: Three Easy Pieces",
