@@ -1,3 +1,18 @@
 {
-  "chapters": []
+  "chapters": [
+    {
+      "key": "roadmap",
+      "title": "Roadmap for backend from first principles",
+      "titleAr": "خريطة الطريق إلى هندسة الخلفية",
+      "order": 0,
+      "sourceUrl": "https://www.youtube.com/watch?v=0Rwb4Xmlcwc",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "خريطة هندسة الخلفية",
+          "order": 0
+        }
+      ]
+    }
+  ]
 }
