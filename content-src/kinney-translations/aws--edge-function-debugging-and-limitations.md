@@ -35,7 +35,7 @@ aws logs describe-log-groups \
 >
 > إذا كنت تصحّح دالة Lambda@Edge ولا ترى سجلات في `us-east-1`، فهذا متوقّع. فقد **نُشرت** الدالة في `us-east-1` لكنها **نُفّذت** في أي منطقة كانت الأقرب إلى المستخدم. افحص CloudWatch في المنطقة الأقرب إلى مصدر الطلب.
 
-### CloudFront Functions Logs (سجلات دوال CloudFront Functions وأين تجدها)
+### CloudFront Functions Logs (سجلات CloudFront Functions)
 
 تتعامل CloudFront Functions مع التسجيل بشكل مختلف. فسجلات التنفيذ الناتجة عن عبارات `console.log()` لا تُكتب تلقائيًا في CloudWatch. وبدلًا من ذلك، توفّر CloudFront Functions:
 
