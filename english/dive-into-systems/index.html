@@ -2,13 +2,29 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../fonts/fonts.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
     />
+    <link
+      rel="preload"
+      href="../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
     <script>
       (function () {
         try {
@@ -19,8 +35,10 @@
           var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
           if (prefsRaw) {
             var prefs = JSON.parse(prefsRaw);
-            if (prefs && prefs.font === 'naskh') {
-              document.documentElement.dataset.readingFont = 'naskh';
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
             }
             if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
               document.documentElement.dataset.readingSize = prefs.size;
@@ -29,32 +47,32 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../_app/immutable/entry/start.Diel1hpN.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/sMaDEcWt.js" rel="modulepreload">
+    <link href="../../_app/immutable/entry/start.Bgn7jJ1K.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Bexv3OqJ.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/DLHMcWRF.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/5qmGzxht.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../_app/immutable/entry/app.wKg6d5ba.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.C3MMocmD.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/0.BgUpg2sK.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.BzcaSFcp.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/DalsmZiz.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DjUFjDEw.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/BpsXO2Ba.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/DjDWCvQX.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/7.CwO5P3p8.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/BzspkVwQ.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/B0bdxKf5.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Cdor37RH.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/7.B1lzOaxy.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/lUGg73pg.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BUEG1qN1.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/cRddEJC-.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DB_886jX.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--qmk65n--><meta name="description" content="الغوص في الأنظمة كاملاً: 18 فصلاً عن C والثنائي والمعمارية ولغة التجميع والذاكرة والتوازي."/><!----><title>Dive into Systems — مدرسة الإنجليزية | المكتبة العربية لعلوم الحاسوب</title>
-		<link href="../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/0.CwKX2q0f.css" rel="stylesheet">
 		<link href="../../_app/immutable/assets/scene.BUsOPlN3.css" rel="stylesheet">
-		<link href="../../_app/immutable/assets/stars.CmvC-UVr.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/stars.twpIJjgK.css" rel="stylesheet">
 		<link href="../../_app/immutable/assets/7.BHsv6Zfl.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
@@ -66,7 +84,7 @@
 			
 			<script>
 				{
-					__sveltekit_cr7t93 = {
+					__sveltekit_10hnty3 = {
 						base: new URL("../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -74,8 +92,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../_app/immutable/entry/start.Diel1hpN.js"),
-						import("../../_app/immutable/entry/app.wKg6d5ba.js")
+						import("../../_app/immutable/entry/start.Bgn7jJ1K.js"),
+						import("../../_app/immutable/entry/app.C3MMocmD.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 7],

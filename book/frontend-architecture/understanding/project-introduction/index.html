@@ -2,13 +2,29 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../../../fonts/fonts.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="../../../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
     />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
     <script>
       (function () {
         try {
@@ -19,8 +35,10 @@
           var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
           if (prefsRaw) {
             var prefs = JSON.parse(prefsRaw);
-            if (prefs && prefs.font === 'naskh') {
-              document.documentElement.dataset.readingFont = 'naskh';
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
             }
             if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
               document.documentElement.dataset.readingSize = prefs.size;
@@ -29,35 +47,35 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.Diel1hpN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/sMaDEcWt.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Bgn7jJ1K.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bexv3OqJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DLHMcWRF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5qmGzxht.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.wKg6d5ba.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.C3MMocmD.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BgUpg2sK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BzcaSFcp.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DalsmZiz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DjUFjDEw.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BpsXO2Ba.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DjDWCvQX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BkOzO00o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BzspkVwQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B0bdxKf5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cdor37RH.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ClUvNAT8.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/lUGg73pg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="التعريف بالمشروع — فهم المشكلة"/><!----><title>التعريف بالمشروع | أساسيات معمارية الواجهات الأمامية</title>
-		<link href="../../../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.CwKX2q0f.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
-    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/frontend-architecture">أساسيات معمارية الواجهات الأمامية</a> <span class="reader-bar__chapter">› فهم المشكلة</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 2 من 5">2 / 5</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/frontend-architecture/understanding/index">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/frontend-architecture/understanding/the-c4-model">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>الأساسيات</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/foundations/index">مقدمة</a></li><li><a href="../../../../book/frontend-architecture/foundations/course-overview">نظرة عامة على الكورس</a></li><li><a href="../../../../book/frontend-architecture/foundations/what-is-software-architecture">ما معمارية البرمجيات؟</a></li><li><a href="../../../../book/frontend-architecture/foundations/what-is-frontend-architecture">ما معمارية الواجهات الأمامية؟</a></li><li><a href="../../../../book/frontend-architecture/foundations/software-design-vs-architecture">تصميم البرمجيات مقابل المعمارية</a></li><li><a href="../../../../book/frontend-architecture/foundations/the-frontend-architect-role">دور معماري الواجهات الأمامية</a></li><!--]--></ul><h3 class="active-chapter">فهم المشكلة</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/understanding/index">قبل أن نبدأ</a></li><li><a href="../../../../book/frontend-architecture/understanding/project-introduction" class="active">التعريف بالمشروع</a></li><li><a href="../../../../book/frontend-architecture/understanding/the-c4-model">نموذج C4</a></li><li><a href="../../../../book/frontend-architecture/understanding/exercise-1-container-diagram">التمرين 1: مخطط الحاويات</a></li><li><a href="../../../../book/frontend-architecture/understanding/exercise-1-solution">التمرين 1: الحل</a></li><li><a href="../../../../book/frontend-architecture/understanding/architectural-drivers">الدوافع المعمارية</a></li><li><a href="../../../../book/frontend-architecture/understanding/architectural-requirements">المتطلبات المعمارية</a></li><li><a href="../../../../book/frontend-architecture/understanding/exercise-2-architectural-requirements">التمرين 2: المتطلبات المعمارية</a></li><li><a href="../../../../book/frontend-architecture/understanding/exercise-2-solution">التمرين 2: الحل</a></li><li><a href="../../../../book/frontend-architecture/understanding/architectural-decisions">القرارات المعمارية</a></li><!--]--></ul><h3>التصميم</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/designing/index">مقدمة وحدة التصميم</a></li><li><a href="../../../../book/frontend-architecture/designing/entities-modules-and-components">الكيانات والوحدات والمكونات</a></li><li><a href="../../../../book/frontend-architecture/designing/domain-modeling">نمذجة المجال</a></li><li><a href="../../../../book/frontend-architecture/designing/exercise-3-domain-modeling">التمرين 3: نمذجة المجال</a></li><li><a href="../../../../book/frontend-architecture/designing/exercise-3-solution">التمرين 3: الحل</a></li><li><a href="../../../../book/frontend-architecture/designing/breaking-things-down">تقسيم التطبيق</a></li><li><a href="../../../../book/frontend-architecture/designing/useful-diagrams">مخططات مفيدة</a></li><li><a href="../../../../book/frontend-architecture/designing/exercise-4-sequence-diagram">التمرين 4: مخطط التسلسل</a></li><li><a href="../../../../book/frontend-architecture/designing/exercise-4-solution">التمرين 4: الحل</a></li><li><a href="../../../../book/frontend-architecture/designing/the-design-document">وثيقة التصميم</a></li><!--]--></ul><h3>التنفيذ</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/implementing/index">مقدمة وحدة التنفيذ</a></li><li><a href="../../../../book/frontend-architecture/implementing/project-setup">إعداد المشروع</a></li><li><a href="../../../../book/frontend-architecture/implementing/implementing-modules">تنفيذ الوحدات</a></li><li><a href="../../../../book/frontend-architecture/implementing/component-hierarchy-and-breakdown">التسلسل الهرمي للمكونات وتقسيمها</a></li><li><a href="../../../../book/frontend-architecture/implementing/exercise-5-component-breakdown">التمرين 5: تقسيم المكونات</a></li><li><a href="../../../../book/frontend-architecture/implementing/exercise-5-solution">التمرين 5: الحل</a></li><li><a href="../../../../book/frontend-architecture/implementing/implementing-entities">تنفيذ الكيانات</a></li><li><a href="../../../../book/frontend-architecture/implementing/exercise-6-entities">التمرين 6: الكيانات</a></li><li><a href="../../../../book/frontend-architecture/implementing/exercise-6-solution">التمرين 6: الحل</a></li><li><a href="../../../../book/frontend-architecture/implementing/guardrails-and-constraints">ضوابط الحماية والقيود</a></li><!--]--></ul><h3>الختام</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/wrapping-up/index">موارد للتعمّق</a></li><li><a href="../../../../book/frontend-architecture/wrapping-up/goodbye">إلى اللقاء…؟</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>التعريف بالمشروع</h1> <!--[-1--><!--]--> <!--[-1--><div class="reader-content"><!----><p>الدرس 8 من 38 · فهم المشكلة · 5 دقيقة و45 ثانية</p>
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/frontend-architecture">أساسيات معمارية الواجهات الأمامية</a> <span class="reader-bar__chapter">› فهم المشكلة</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool reader-tool__count" dir="ltr" aria-label="الفصل 2 من 5">2 / 5</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/frontend-architecture/understanding/index">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/frontend-architecture/understanding/the-c4-model">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>الأساسيات</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/foundations/index">مقدمة</a></li><li><a href="../../../../book/frontend-architecture/foundations/course-overview">نظرة عامة على الكورس</a></li><li><a href="../../../../book/frontend-architecture/foundations/what-is-software-architecture">ما معمارية البرمجيات؟</a></li><li><a href="../../../../book/frontend-architecture/foundations/what-is-frontend-architecture">ما معمارية الواجهات الأمامية؟</a></li><li><a href="../../../../book/frontend-architecture/foundations/software-design-vs-architecture">تصميم البرمجيات مقابل المعمارية</a></li><li><a href="../../../../book/frontend-architecture/foundations/the-frontend-architect-role">دور معماري الواجهات الأمامية</a></li><!--]--></ul><h3 class="active-chapter">فهم المشكلة</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/understanding/index">قبل أن نبدأ</a></li><li><a href="../../../../book/frontend-architecture/understanding/project-introduction" class="active">التعريف بالمشروع</a></li><li><a href="../../../../book/frontend-architecture/understanding/the-c4-model">نموذج C4</a></li><li><a href="../../../../book/frontend-architecture/understanding/exercise-1-container-diagram">التمرين 1: مخطط الحاويات</a></li><li><a href="../../../../book/frontend-architecture/understanding/exercise-1-solution">التمرين 1: الحل</a></li><li><a href="../../../../book/frontend-architecture/understanding/architectural-drivers">الدوافع المعمارية</a></li><li><a href="../../../../book/frontend-architecture/understanding/architectural-requirements">المتطلبات المعمارية</a></li><li><a href="../../../../book/frontend-architecture/understanding/exercise-2-architectural-requirements">التمرين 2: المتطلبات المعمارية</a></li><li><a href="../../../../book/frontend-architecture/understanding/exercise-2-solution">التمرين 2: الحل</a></li><li><a href="../../../../book/frontend-architecture/understanding/architectural-decisions">القرارات المعمارية</a></li><!--]--></ul><h3>التصميم</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/designing/index">مقدمة وحدة التصميم</a></li><li><a href="../../../../book/frontend-architecture/designing/entities-modules-and-components">الكيانات والوحدات والمكونات</a></li><li><a href="../../../../book/frontend-architecture/designing/domain-modeling">نمذجة المجال</a></li><li><a href="../../../../book/frontend-architecture/designing/exercise-3-domain-modeling">التمرين 3: نمذجة المجال</a></li><li><a href="../../../../book/frontend-architecture/designing/exercise-3-solution">التمرين 3: الحل</a></li><li><a href="../../../../book/frontend-architecture/designing/breaking-things-down">تقسيم التطبيق</a></li><li><a href="../../../../book/frontend-architecture/designing/useful-diagrams">مخططات مفيدة</a></li><li><a href="../../../../book/frontend-architecture/designing/exercise-4-sequence-diagram">التمرين 4: مخطط التسلسل</a></li><li><a href="../../../../book/frontend-architecture/designing/exercise-4-solution">التمرين 4: الحل</a></li><li><a href="../../../../book/frontend-architecture/designing/the-design-document">وثيقة التصميم</a></li><!--]--></ul><h3>التنفيذ</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/implementing/index">مقدمة وحدة التنفيذ</a></li><li><a href="../../../../book/frontend-architecture/implementing/project-setup">إعداد المشروع</a></li><li><a href="../../../../book/frontend-architecture/implementing/implementing-modules">تنفيذ الوحدات</a></li><li><a href="../../../../book/frontend-architecture/implementing/component-hierarchy-and-breakdown">التسلسل الهرمي للمكونات وتقسيمها</a></li><li><a href="../../../../book/frontend-architecture/implementing/exercise-5-component-breakdown">التمرين 5: تقسيم المكونات</a></li><li><a href="../../../../book/frontend-architecture/implementing/exercise-5-solution">التمرين 5: الحل</a></li><li><a href="../../../../book/frontend-architecture/implementing/implementing-entities">تنفيذ الكيانات</a></li><li><a href="../../../../book/frontend-architecture/implementing/exercise-6-entities">التمرين 6: الكيانات</a></li><li><a href="../../../../book/frontend-architecture/implementing/exercise-6-solution">التمرين 6: الحل</a></li><li><a href="../../../../book/frontend-architecture/implementing/guardrails-and-constraints">ضوابط الحماية والقيود</a></li><!--]--></ul><h3>الختام</h3> <ul><!--[--><li><a href="../../../../book/frontend-architecture/wrapping-up/index">موارد للتعمّق</a></li><li><a href="../../../../book/frontend-architecture/wrapping-up/goodbye">إلى اللقاء…؟</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>التعريف بالمشروع</h1> <!--[-1--><!--]--> <!--[-1--><div class="reader-content"><!----><p>الدرس 8 من 38 · فهم المشكلة · 5 دقيقة و45 ثانية</p>
 <div class="lecture-video"><iframe src="https://player.vimeo.com/video/996080023?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="التعريف بالمشروع — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
 <p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/understanding/project-introduction/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
    <h2 id="resources">الموارد</h2>
@@ -85,7 +103,7 @@
 			
 			<script>
 				{
-					__sveltekit_cr7t93 = {
+					__sveltekit_10hnty3 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -93,8 +111,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Diel1hpN.js"),
-						import("../../../../_app/immutable/entry/app.wKg6d5ba.js")
+						import("../../../../_app/immutable/entry/start.Bgn7jJ1K.js"),
+						import("../../../../_app/immutable/entry/app.C3MMocmD.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -2,13 +2,29 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../../../fonts/fonts.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="../../../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
     />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
     <script>
       (function () {
         try {
@@ -19,8 +35,10 @@
           var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
           if (prefsRaw) {
             var prefs = JSON.parse(prefsRaw);
-            if (prefs && prefs.font === 'naskh') {
-              document.documentElement.dataset.readingFont = 'naskh';
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
             }
             if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
               document.documentElement.dataset.readingSize = prefs.size;
@@ -29,35 +47,35 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.Diel1hpN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/sMaDEcWt.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Bgn7jJ1K.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bexv3OqJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DLHMcWRF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5qmGzxht.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.wKg6d5ba.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.C3MMocmD.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BgUpg2sK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BzcaSFcp.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DalsmZiz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DjUFjDEw.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BpsXO2Ba.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DjDWCvQX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BkOzO00o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BzspkVwQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B0bdxKf5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cdor37RH.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ClUvNAT8.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/lUGg73pg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="أمان طبقة النقل (TLS) — أمان طبقة النقل (TLS)"/><!----><title>أمان طبقة النقل (TLS) | الأداء العالي لشبكات المتصفح</title>
-		<link href="../../../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.CwKX2q0f.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
-    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/hpbn">الأداء العالي لشبكات المتصفح</a> <span class="reader-bar__chapter">› أمان طبقة النقل (TLS)</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 4 من 18">4 / 18</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/hpbn/building-blocks-of-udp/index">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/hpbn/introduction-to-wireless-networks/index">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>مقدمة في زمن الانتقال وعرض النطاق</h3> <ul><!--[--><li><a href="../../../../book/hpbn/primer-on-latency-and-bandwidth/index">مقدمة في زمن الانتقال وعرض النطاق</a></li><!--]--></ul><h3>الوحدات الأساسية لـ TCP</h3> <ul><!--[--><li><a href="../../../../book/hpbn/building-blocks-of-tcp/index">الوحدات الأساسية لـ TCP</a></li><!--]--></ul><h3>الوحدات الأساسية لـ UDP</h3> <ul><!--[--><li><a href="../../../../book/hpbn/building-blocks-of-udp/index">الوحدات الأساسية لـ UDP</a></li><!--]--></ul><h3 class="active-chapter">أمان طبقة النقل (TLS)</h3> <ul><!--[--><li><a href="../../../../book/hpbn/transport-layer-security-tls/index" class="active">أمان طبقة النقل (TLS)</a></li><!--]--></ul><h3>مقدمة في الشبكات اللاسلكية</h3> <ul><!--[--><li><a href="../../../../book/hpbn/introduction-to-wireless-networks/index">مقدمة في الشبكات اللاسلكية</a></li><!--]--></ul><h3>شبكات WiFi</h3> <ul><!--[--><li><a href="../../../../book/hpbn/wifi/index">شبكات WiFi</a></li><!--]--></ul><h3>شبكات المحمول</h3> <ul><!--[--><li><a href="../../../../book/hpbn/mobile-networks/index">شبكات المحمول</a></li><!--]--></ul><h3>التحسين لشبكات المحمول</h3> <ul><!--[--><li><a href="../../../../book/hpbn/optimizing-for-mobile-networks/index">التحسين لشبكات المحمول</a></li><!--]--></ul><h3>نبذة تاريخية عن HTTP</h3> <ul><!--[--><li><a href="../../../../book/hpbn/brief-history-of-http/index">نبذة تاريخية عن HTTP</a></li><!--]--></ul><h3>مقدمة في أداء الويب</h3> <ul><!--[--><li><a href="../../../../book/hpbn/primer-on-web-performance/index">مقدمة في أداء الويب</a></li><!--]--></ul><h3>HTTP/1.X: بروتوكول HTTP الأول</h3> <ul><!--[--><li><a href="../../../../book/hpbn/http1x/index">HTTP/1.X: بروتوكول HTTP الأول</a></li><!--]--></ul><h3>HTTP/2: بروتوكول HTTP الثاني</h3> <ul><!--[--><li><a href="../../../../book/hpbn/http2/index">HTTP/2: بروتوكول HTTP الثاني</a></li><!--]--></ul><h3>تحسين تسليم التطبيقات</h3> <ul><!--[--><li><a href="../../../../book/hpbn/optimizing-application-delivery/index">تحسين تسليم التطبيقات</a></li><!--]--></ul><h3>مقدمة في شبكات المتصفح</h3> <ul><!--[--><li><a href="../../../../book/hpbn/primer-on-browser-networking/index">مقدمة في شبكات المتصفح</a></li><!--]--></ul><h3>XMLHttpRequest: طلبات الشبكة داخل المتصفح</h3> <ul><!--[--><li><a href="../../../../book/hpbn/xmlhttprequest/index">XMLHttpRequest: طلبات الشبكة داخل المتصفح</a></li><!--]--></ul><h3>الأحداث المرسلة من الخادم (SSE)</h3> <ul><!--[--><li><a href="../../../../book/hpbn/server-sent-events-sse/index">الأحداث المرسلة من الخادم (SSE)</a></li><!--]--></ul><h3>WebSocket: اتصالات ثنائية الاتجاه</h3> <ul><!--[--><li><a href="../../../../book/hpbn/websocket/index">WebSocket: اتصالات ثنائية الاتجاه</a></li><!--]--></ul><h3>WebRTC: الاتصال الفوري داخل المتصفح</h3> <ul><!--[--><li><a href="../../../../book/hpbn/webrtc/index">WebRTC: الاتصال الفوري داخل المتصفح</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>أمان طبقة النقل (TLS)</h1> <!--[-1--><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="مقدمة">مقدمة</h2>
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/hpbn">الأداء العالي لشبكات المتصفح</a> <span class="reader-bar__chapter">› أمان طبقة النقل (TLS)</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool reader-tool__count" dir="ltr" aria-label="الفصل 4 من 18">4 / 18</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/hpbn/building-blocks-of-udp/index">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/hpbn/introduction-to-wireless-networks/index">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>مقدمة في زمن الانتقال وعرض النطاق</h3> <ul><!--[--><li><a href="../../../../book/hpbn/primer-on-latency-and-bandwidth/index">مقدمة في زمن الانتقال وعرض النطاق</a></li><!--]--></ul><h3>الوحدات الأساسية لـ TCP</h3> <ul><!--[--><li><a href="../../../../book/hpbn/building-blocks-of-tcp/index">الوحدات الأساسية لـ TCP</a></li><!--]--></ul><h3>الوحدات الأساسية لـ UDP</h3> <ul><!--[--><li><a href="../../../../book/hpbn/building-blocks-of-udp/index">الوحدات الأساسية لـ UDP</a></li><!--]--></ul><h3 class="active-chapter">أمان طبقة النقل (TLS)</h3> <ul><!--[--><li><a href="../../../../book/hpbn/transport-layer-security-tls/index" class="active">أمان طبقة النقل (TLS)</a></li><!--]--></ul><h3>مقدمة في الشبكات اللاسلكية</h3> <ul><!--[--><li><a href="../../../../book/hpbn/introduction-to-wireless-networks/index">مقدمة في الشبكات اللاسلكية</a></li><!--]--></ul><h3>شبكات WiFi</h3> <ul><!--[--><li><a href="../../../../book/hpbn/wifi/index">شبكات WiFi</a></li><!--]--></ul><h3>شبكات المحمول</h3> <ul><!--[--><li><a href="../../../../book/hpbn/mobile-networks/index">شبكات المحمول</a></li><!--]--></ul><h3>التحسين لشبكات المحمول</h3> <ul><!--[--><li><a href="../../../../book/hpbn/optimizing-for-mobile-networks/index">التحسين لشبكات المحمول</a></li><!--]--></ul><h3>نبذة تاريخية عن HTTP</h3> <ul><!--[--><li><a href="../../../../book/hpbn/brief-history-of-http/index">نبذة تاريخية عن HTTP</a></li><!--]--></ul><h3>مقدمة في أداء الويب</h3> <ul><!--[--><li><a href="../../../../book/hpbn/primer-on-web-performance/index">مقدمة في أداء الويب</a></li><!--]--></ul><h3>HTTP/1.X: بروتوكول HTTP الأول</h3> <ul><!--[--><li><a href="../../../../book/hpbn/http1x/index">HTTP/1.X: بروتوكول HTTP الأول</a></li><!--]--></ul><h3>HTTP/2: بروتوكول HTTP الثاني</h3> <ul><!--[--><li><a href="../../../../book/hpbn/http2/index">HTTP/2: بروتوكول HTTP الثاني</a></li><!--]--></ul><h3>تحسين تسليم التطبيقات</h3> <ul><!--[--><li><a href="../../../../book/hpbn/optimizing-application-delivery/index">تحسين تسليم التطبيقات</a></li><!--]--></ul><h3>مقدمة في شبكات المتصفح</h3> <ul><!--[--><li><a href="../../../../book/hpbn/primer-on-browser-networking/index">مقدمة في شبكات المتصفح</a></li><!--]--></ul><h3>XMLHttpRequest: طلبات الشبكة داخل المتصفح</h3> <ul><!--[--><li><a href="../../../../book/hpbn/xmlhttprequest/index">XMLHttpRequest: طلبات الشبكة داخل المتصفح</a></li><!--]--></ul><h3>الأحداث المرسلة من الخادم (SSE)</h3> <ul><!--[--><li><a href="../../../../book/hpbn/server-sent-events-sse/index">الأحداث المرسلة من الخادم (SSE)</a></li><!--]--></ul><h3>WebSocket: اتصالات ثنائية الاتجاه</h3> <ul><!--[--><li><a href="../../../../book/hpbn/websocket/index">WebSocket: اتصالات ثنائية الاتجاه</a></li><!--]--></ul><h3>WebRTC: الاتصال الفوري داخل المتصفح</h3> <ul><!--[--><li><a href="../../../../book/hpbn/webrtc/index">WebRTC: الاتصال الفوري داخل المتصفح</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>أمان طبقة النقل (TLS)</h1> <!--[-1--><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="مقدمة">مقدمة</h2>
 <p>بروتوكول SSL طُوِّر أصلًا في Netscape لتمكين أمان معاملات التجارة الإلكترونية على الويب، وهو ما تطلّب تشفيرًا لحماية بيانات العملاء الشخصية، فضلًا عن ضمانات المصادقة والسلامة لضمان معاملة آمنة. ولتحقيق ذلك، نُفِّذ بروتوكول SSL في طبقة التطبيق، فوق TCP مباشرة (<a href="#ssl-layer">الشكل 4-1</a>)، مما أتاح للبروتوكولات التي تعلوه (HTTP والبريد الإلكتروني والرسائل الفورية وغيرها كثير) أن تعمل دون تغيير مع توفير اتصال آمن عند الاتصال عبر الشبكة. وعند استخدام SSL بالشكل الصحيح، لا يستطيع المراقب من طرف ثالث سوى استنتاج طرفي الاتصال ونوع التشفير، فضلًا عن تكرار إرسال البيانات وحجمه التقريبي، لكنه لا يستطيع قراءة أيٍّ من البيانات الفعلية أو تعديلها. <img src="/arabic-cs-library/images/hpbn/transport-layer-security-tls-9873c7441be06e0b53a006aac442696c.svg.svg" alt="" id="ssl-layer"> الشكل 4-1. أمان طبقة النقل (TLS) وعندما وحّدت IETF بروتوكول SSL، أُعيدت تسميته إلى أمان طبقة النقل (TLS). ويستخدم كثيرون تسميتي TLS وSSL بالتبادل، لكنهما تقنيًا مختلفان، إذ يصف كلٌّ منهما إصدارًا مختلفًا من البروتوكول. وكان SSL 2.0 أول إصدار منشور للعموم من البروتوكول، لكنه استُبدل سريعًا بـ SSL 3.0 بسبب عدد من الثغرات الأمنية التي اكتُشفت. ولأن بروتوكول SSL كان ملكًا خاصًا بـ Netscape، شكلت IETF جهدًا لتوحيد البروتوكول، نتج عنه RFC 2246 الذي نُشر في يناير 1999 وصار معروفًا بـ TLS 1.0. ومنذ ذلك الحين، واصلت IETF تكرار العمل على البروتوكول لمعالجة الثغرات الأمنية وتوسيع قدراته: نُشر TLS 1.1 (RFC 4346) في أبريل 2006، وTLS 1.2 (RFC 5246) في أغسطس 2008، والعمل جارٍ الآن لتعريف TLS 1.3. ومع ذلك، لا تدع كثرة أرقام الإصدارات تخدعك: يجب أن تفضّل خوادمك دائمًا أن تتفاوض على أحدث إصدار مستقر من بروتوكول TLS لضمان أفضل ضمانات الأمان والقدرة والأداء. وفي الواقع، تتطلب بعض الميزات الحرجة للأداء، مثل HTTP/2، صراحةً استخدام TLS 1.2 أو أحدث وتقطع الاتصال بغير ذلك. الأمن الجيد والأداء الجيد يمشيان جنبًا إلى جنب. صُمِّم TLS ليعمل فوق بروتوكول نقل موثوق مثل TCP. غير أنه جرى تكييفه أيضًا ليعمل فوق بروتوكولات مخططات البيانات مثل UDP. وبروتوكول أمان طبقة النقل للمخططات (DTLS)، المعرَّف في RFC 6347، مبنيٌّ على بروتوكول TLS، وهو قادر على تقديم ضمانات أمنية مماثلة مع الحفاظ على نموذج تسليم المخططات.</p>
 <h2 id="التشفير-والمصادقة-والسلامة">التشفير والمصادقة والسلامة</h2>
 <p>صُمِّم بروتوكول TLS لتوفير ثلاث خدمات أساسية لكل التطبيقات التي تعمل فوقه: التشفير والمصادقة وسلامة البيانات. تقنيًا، لستَ مضطرًا إلى استخدام الخدمات الثلاث في كل حالة. يمكنك أن تقرر قبول شهادة دون التحقق من أصالتها، لكن ينبغي أن تكون واعيًا تمامًا بالمخاطر الأمنية وآثار هذا القرار. وعمليًا، سيستغل أي تطبيق ويب آمن الخدمات الثلاث جميعها. التشفير: آلية لتعتيم ما يُرسَل من مضيف إلى آخر. المصادقة: آلية للتحقق من صلاحية مواد التعريف المقدَّمة. السلامة: آلية للكشف عن عبث الرسائل وتزويرها. ولإقامة قناة بيانات آمنة تشفيريًا، يجب أن يتفق أطراف الاتصال على مجموعات التشفير (ciphersuites) التي ستُستخدم وعلى المفاتيح المستخدمة في تشفير البيانات. ويحدد بروتوكول TLS تسلسل مصافحة محددًا بدقة لإجراء هذا التبادل، وسنناقشه بالتفصيل في <a href="#tls-handshake">مصافحة TLS</a>. والجزء العبقرِي في هذه المصافحة، والسبب في نجاح TLS عمليًا، هو استخدامها للتشفير بالمفتاح العام (المعروف أيضًا بالتشفير بالمفتاح غير المتماثل)، وهو ما يسمح لأطراف الاتصال بالتفاوض على مفتاح سري مشترك دون الحاجة إلى أي معرفة مسبقة ببعضهما، ودون أن يتم ذلك عبر قناة غير مشفَّرة. وكجزء من مصافحة TLS، يسمح البروتوكول أيضًا للطرفين بمصادقة هوية كلٍّ منهما. وعند استخدامه في المتصفح، تتيح آلية المصادقة هذه للعميل التحقق من أن الخادم هو من يدّعي أنه (مثلًا مصرفك) وليس مجرد شخص ينتحل صفة الوجهة عبر انتحال اسمه أو عنوان IP. ويستند هذا التحقق إلى سلسلة الثقة المُنشأة — انظر &quot;سلسلة الثقة وسلطات الشهادات&quot;. وإضافةً إلى ذلك، يمكن للخادم أيضًا أن يتحقق اختياريًا من هوية العميل — مثلًا، يمكن لخادم وسيط في شركة أن يصادق على جميع الموظفين، لكلٍّ منهم شهادة فريدة خاصة به موقَّعة من الشركة. وأخيرًا، مع توفر التشفير والمصادقة، يوفر بروتوكول TLS آليته الخاصة لتأطير الرسائل ويوقّع كل رسالة برمز مصادقة الرسالة (MAC). وخوارزمية MAC هي دالة تجزئة تشفيرية أحادية الاتجاه (أي المجموع الاختباري عمليًا)، وتُتفاوض مفاتيحها من قبل أطراف الاتصال كليهما. ومع كلما يُرسَل سجل TLS، تُنشأ قيمة MAC وتُلحق بتلك الرسالة، فيصبح بإمكان المستلم حساب قيمة MAC المُرسلة والتحقق منها لضمان سلامة الرسالة وأصالتها. ومعًا، تشكل هذه الآليات الثلاث أساسًا للاتصال الآمن على الويب. وتوفّر جميع متصفحات الويب الحديثة دعمًا لمجموعة متنوعة من مجموعات التشفير، وهي قادرة على مصادقة كلٍّ من العميل والخادم، وتُجري بسلامة شفافيةً فحوص سلامة الرسائل لكل سجل.</p>
@@ -252,7 +270,7 @@ Content-Security-Policy-Report-Only: default-src https:;
 			
 			<script>
 				{
-					__sveltekit_cr7t93 = {
+					__sveltekit_10hnty3 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -260,8 +278,8 @@ Content-Security-Policy-Report-Only: default-src https:;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Diel1hpN.js"),
-						import("../../../../_app/immutable/entry/app.wKg6d5ba.js")
+						import("../../../../_app/immutable/entry/start.Bgn7jJ1K.js"),
+						import("../../../../_app/immutable/entry/app.C3MMocmD.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

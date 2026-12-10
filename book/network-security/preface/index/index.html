@@ -2,13 +2,29 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../../../fonts/fonts.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="../../../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
     />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
     <script>
       (function () {
         try {
@@ -19,8 +35,10 @@
           var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
           if (prefsRaw) {
             var prefs = JSON.parse(prefsRaw);
-            if (prefs && prefs.font === 'naskh') {
-              document.documentElement.dataset.readingFont = 'naskh';
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
             }
             if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
               document.documentElement.dataset.readingSize = prefs.size;
@@ -29,35 +47,35 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.Diel1hpN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/sMaDEcWt.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Bgn7jJ1K.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bexv3OqJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DLHMcWRF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5qmGzxht.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.wKg6d5ba.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.C3MMocmD.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BgUpg2sK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BzcaSFcp.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DalsmZiz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DjUFjDEw.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BpsXO2Ba.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DjDWCvQX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BkOzO00o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BzspkVwQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B0bdxKf5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cdor37RH.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ClUvNAT8.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/lUGg73pg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="المقدمة — المقدمة"/><!----><title>المقدمة | أمن الشبكات: مقاربة الأنظمة</title>
-		<link href="../../../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.CwKX2q0f.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
-    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/network-security">أمن الشبكات: مقاربة الأنظمة</a> <span class="reader-bar__chapter">› المقدمة</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 2 من 10">2 / 10</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/network-security/foreword/index">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/network-security/principles/index">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>الكلمة الافتتاحية</h3> <ul><!--[--><li><a href="../../../../book/network-security/foreword/index">الكلمة الافتتاحية</a></li><!--]--></ul><h3 class="active-chapter">المقدمة</h3> <ul><!--[--><li><a href="../../../../book/network-security/preface/index" class="active">المقدمة</a></li><!--]--></ul><h3>مبادئ تصميم الشبكات</h3> <ul><!--[--><li><a href="../../../../book/network-security/principles/index">مبادئ تصميم الشبكات</a></li><!--]--></ul><h3>أمن الشبكات من منظور الأنظمة</h3> <ul><!--[--><li><a href="../../../../book/network-security/systems/index">أمن الشبكات من منظور الأنظمة</a></li><!--]--></ul><h3>أمن البنية التحتية</h3> <ul><!--[--><li><a href="../../../../book/network-security/infra/index">أمن البنية التحتية</a></li><!--]--></ul><h3>التشفير في الشبكات</h3> <ul><!--[--><li><a href="../../../../book/network-security/crypto/index">التشفير في الشبكات</a></li><!--]--></ul><h3>توزيع المفاتيح</h3> <ul><!--[--><li><a href="../../../../book/network-security/key-distro/index">توزيع المفاتيح</a></li><!--]--></ul><h3>جدران الحماية</h3> <ul><!--[--><li><a href="../../../../book/network-security/firewall/index">جدران الحماية</a></li><!--]--></ul><h3>المصادقة والتفويض</h3> <ul><!--[--><li><a href="../../../../book/network-security/authentication/index">المصادقة والتفويض</a></li><!--]--></ul><h3>أمن طبقة النقل (TLS)</h3> <ul><!--[--><li><a href="../../../../book/network-security/tls/index">أمن طبقة النقل (TLS)</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>المقدمة</h1> <!--[-1--><!--]--> <!--[-1--><div class="reader-content"><!----><p>مجال أمن الشبكات (network security) قِدَمُه تقريبًا قِدَمُ الشبكات نفسها. فالحكمة المتوارثة تخبرنا بأنّ الإنترنت الأصلي بُني دون أيّ خصائص أمنية، وأنّنا نتحمّل آثار تلك القرارات التصميمية منذ ذلك الحين. وليس الأمر أنّ مصمّمي الإنترنت ومطوّريه ومهندسيه لم يكونوا واعين بمخاوف الأمن؛ فكثير منهم كان معنيًّا مباشرةً في تطوير تقنياتٍ أمنية في أنظمة التشغيل المبكرة. لكنّ بناء شبكة عالية الأداء، قابلةٍ للتوسّع حتى تبلغ أبعادًا عالمية وتستوعب مجموعةَ التقنيات المتنوّعة القائمة (وتلك التي ستأتي لاحقًا)، قدّمت تحدّياتٍ أكثر من كافية. ولأنقول بعبارة رائد الإنترنت فينت سيرف (Vint Cerf): <em>«إنّ جعل هذا الشيء يعمل إطلاقًا كان أمرًا غير بديهيّ.»</em></p>
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/network-security">أمن الشبكات: مقاربة الأنظمة</a> <span class="reader-bar__chapter">› المقدمة</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool reader-tool__count" dir="ltr" aria-label="الفصل 2 من 10">2 / 10</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/network-security/foreword/index">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/network-security/principles/index">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>الكلمة الافتتاحية</h3> <ul><!--[--><li><a href="../../../../book/network-security/foreword/index">الكلمة الافتتاحية</a></li><!--]--></ul><h3 class="active-chapter">المقدمة</h3> <ul><!--[--><li><a href="../../../../book/network-security/preface/index" class="active">المقدمة</a></li><!--]--></ul><h3>مبادئ تصميم الشبكات</h3> <ul><!--[--><li><a href="../../../../book/network-security/principles/index">مبادئ تصميم الشبكات</a></li><!--]--></ul><h3>أمن الشبكات من منظور الأنظمة</h3> <ul><!--[--><li><a href="../../../../book/network-security/systems/index">أمن الشبكات من منظور الأنظمة</a></li><!--]--></ul><h3>أمن البنية التحتية</h3> <ul><!--[--><li><a href="../../../../book/network-security/infra/index">أمن البنية التحتية</a></li><!--]--></ul><h3>التشفير في الشبكات</h3> <ul><!--[--><li><a href="../../../../book/network-security/crypto/index">التشفير في الشبكات</a></li><!--]--></ul><h3>توزيع المفاتيح</h3> <ul><!--[--><li><a href="../../../../book/network-security/key-distro/index">توزيع المفاتيح</a></li><!--]--></ul><h3>جدران الحماية</h3> <ul><!--[--><li><a href="../../../../book/network-security/firewall/index">جدران الحماية</a></li><!--]--></ul><h3>المصادقة والتفويض</h3> <ul><!--[--><li><a href="../../../../book/network-security/authentication/index">المصادقة والتفويض</a></li><!--]--></ul><h3>أمن طبقة النقل (TLS)</h3> <ul><!--[--><li><a href="../../../../book/network-security/tls/index">أمن طبقة النقل (TLS)</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>المقدمة</h1> <!--[-1--><!--]--> <!--[-1--><div class="reader-content"><!----><p>مجال أمن الشبكات (network security) قِدَمُه تقريبًا قِدَمُ الشبكات نفسها. فالحكمة المتوارثة تخبرنا بأنّ الإنترنت الأصلي بُني دون أيّ خصائص أمنية، وأنّنا نتحمّل آثار تلك القرارات التصميمية منذ ذلك الحين. وليس الأمر أنّ مصمّمي الإنترنت ومطوّريه ومهندسيه لم يكونوا واعين بمخاوف الأمن؛ فكثير منهم كان معنيًّا مباشرةً في تطوير تقنياتٍ أمنية في أنظمة التشغيل المبكرة. لكنّ بناء شبكة عالية الأداء، قابلةٍ للتوسّع حتى تبلغ أبعادًا عالمية وتستوعب مجموعةَ التقنيات المتنوّعة القائمة (وتلك التي ستأتي لاحقًا)، قدّمت تحدّياتٍ أكثر من كافية. ولأنقول بعبارة رائد الإنترنت فينت سيرف (Vint Cerf): <em>«إنّ جعل هذا الشيء يعمل إطلاقًا كان أمرًا غير بديهيّ.»</em></p>
 <p>لقد كان إضافة إمكاناتٍ أمنية إلى الإنترنت والأنظمة الموصولة به جهدًا استمرّ عقودًا. وعلىالرغم من وجود بعض النتائج الملحوظة — مثل التبنّي الواسع لأمن طبقة النقل (Transport Layer Security, TLS) — فإنّ الثغرات (vulnerabilities) ما زالت تُكتشَف وتُستغَلّ. ويرجع ذلك جزئيًّا إلى أنّ الأمن «هدفٌ سلبيّ»: فنحن نحاول دائمًا أن نضمن ألّا توجد شقوقٌ أكثر في دفاعاتنا، وإثبات أنّنا «انتهينا» أقلّ؛ فالأمن من هذا النوع مستحيلٌ إجمالًا. ولهذا يستمرّ الأمن في التطور مع استغلال الضعف الجديد ووَضع آليّاتٍ جديدة لمنع استغلالٍ إضافي.</p>
 <p>لقد كنّا نُعلّم أنفسنا عن أمن الشبكات منذ أن كتبنا الطبعة الأولى من <em>Computer Networks: A Systems Approach</em> عام 1995. وهناك مثلٌ سائرٍ في دوائر الأمن مفاده ألّا يكتب أحدٌ شيفرة التشفير (cryptography) الخاصّة به لأنّ ضبطها الصحيح صعبٌ جدًّا، ويمكن أن يُقال شيءٌ مشابه عن محاولة كتابة كتابٍ في الأمن. فالأخطاء سهلة الوقوع، خاصّةً إن لم تكن غارقًا في عالم الأمن وفي عقلية «ابحث عن كلّ ضعفٍ ممكن». وقد اضطررنا إلى إجراء بعض التصحيحات على مدى السنين في قسم الأمن من ذلك الكتاب الكبير. وقد سعينا إلى أن نقدّم تصوّرنا عن الأمن كما يُرى في سياق الشبكات الأوسع.</p>
 <p>فلماذا إذن قرّرنا كتابة هذا الكتاب الحالي؟ أولًا، رأينا فرصةً للكتابة عن الأمن بطريقةٍ تكون مفهومةً لشخصٍ في الشبكات. كما أردنا أن نتّخذ من الموضوع مقاربةَ النظام (systems approach) أكثر. فرغم أنّنا نحاول دائمًا أن نتّخذ رؤيةً على مستوى النظام في كلّ ما نكتبه، فإنّ من السهل مع الأمن أن نقع في تفاصيل المكوّنات الفردية، مثل الخوارزميات التشفيرية (cryptographic algorithms)، من دون أن نتصدّى فعليًا لقضايا النظام. والتشفير شيءٌ بارد ومثير للاهتمام (على الأقلّ في رأينا) لكنّه ليس الشيء الرئيسيّ الذي ينبغي التركيز عليه إن كنت تبني أنظمةً آمنة. ولهذا، وإن كنّا نشرح هنا أساسيات التشفير، فإنّه ليس محور التركيز. فنحن نرمي إلى شرح كيفية جعل نظامٍ يتضمّن أجزاءً متحرّكةً كثيرة، في الشبكة وفي النظام الطرفيّ معًا، آمنًا.</p>
@@ -82,7 +100,7 @@
 			
 			<script>
 				{
-					__sveltekit_cr7t93 = {
+					__sveltekit_10hnty3 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -90,8 +108,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Diel1hpN.js"),
-						import("../../../../_app/immutable/entry/app.wKg6d5ba.js")
+						import("../../../../_app/immutable/entry/start.Bgn7jJ1K.js"),
+						import("../../../../_app/immutable/entry/app.C3MMocmD.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

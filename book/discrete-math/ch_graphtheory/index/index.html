@@ -2,13 +2,29 @@
 <html lang="ar" dir="rtl">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1215" media="(prefers-color-scheme: dark)" />
+
+    <!-- Fonts are served from this site: no third-party request, no blocked-CDN
+         failure, and the arabic subset arrives with the first paint. -->
+    <link rel="stylesheet" href="../../../../fonts/fonts.css" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="../../../../fonts/plex-arabic-400-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
     />
+    <link
+      rel="preload"
+      href="../../../../fonts/plex-arabic-700-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
     <script>
       (function () {
         try {
@@ -19,8 +35,10 @@
           var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
           if (prefsRaw) {
             var prefs = JSON.parse(prefsRaw);
-            if (prefs && prefs.font === 'naskh') {
-              document.documentElement.dataset.readingFont = 'naskh';
+            // The naskh face is the default; only an explicit "sans" preference
+            // switches the reading column to the UI face.
+            if (prefs && prefs.font === 'sans') {
+              document.documentElement.dataset.readingFont = 'sans';
             }
             if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
               document.documentElement.dataset.readingSize = prefs.size;
@@ -29,35 +47,35 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.Diel1hpN.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/sMaDEcWt.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.Bgn7jJ1K.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bexv3OqJ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DLHMcWRF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/5qmGzxht.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.wKg6d5ba.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.C3MMocmD.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BgUpg2sK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.BzcaSFcp.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DalsmZiz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DjUFjDEw.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BpsXO2Ba.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DjDWCvQX.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BkOzO00o.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BzspkVwQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B0bdxKf5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cdor37RH.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.ClUvNAT8.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/lUGg73pg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="نظرية الرسوم البيانية — نظرية الرسوم البيانية"/><!----><title>نظرية الرسوم البيانية | الرياضيات المتقطعة: مقدمة مفتوحة</title>
-		<link href="../../../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/0.CwKX2q0f.css" rel="stylesheet">
 		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
-    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/discrete-math">الرياضيات المتقطعة: مقدمة مفتوحة</a> <span class="reader-bar__chapter">› نظرية الرسوم البيانية</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 5 من 9">5 / 9</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/discrete-math/ch_logic/seclogic-conc">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/discrete-math/ch_graphtheory/secgt-intro">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>مقدّمة الكتاب</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/frontmatter/index">الرياضيات المتقطعة: مقدمة مفتوحة</a></li><!--]--></ul><h3>تصدير</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/preface/index">تصدير</a></li><!--]--></ul><h3>مقدّمة</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_intro/index">مقدّمة</a></li><li><a href="../../../../book/discrete-math/ch_intro/secintro-intro">ما هي الرياضيات المتقطعة؟</a></li><li><a href="../../../../book/discrete-math/ch_intro/secintro-structures">البنى المنفصلة</a></li><!--]--></ul><h3>المنطق والبراهين</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_logic/index">المنطق والبراهين</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-statements">العبارات الرياضية</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-implications">الاستلزامات</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-rules">قواعد المنطق</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-proofs">البراهين</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-structures">البراهين حول البنى المنفصلة</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-conc">خلاصة الفصل</a></li><!--]--></ul><h3 class="active-chapter">نظرية الرسوم البيانية</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_graphtheory/index" class="active">نظرية الرسوم البيانية</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-intro">المسائل والتعريفات</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/sectrees">الأشجار</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-planar">الرسوم البيانية المستوية</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-paths">مسارات ودوائر أويلر</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/seccoloring">التلوين</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-relations">العلاقات والرسوم البيانية</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secmatchings">التطابق في الرسوم البيانية ثنائية الأجزاء</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-conc">خلاصة الفصل</a></li><!--]--></ul><h3>العدّ</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_counting/index">العدّ</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-pascal">مثلث باسكال الحسابي</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-combine-outcomes">دمج النتائج</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-non-disjoint">النتائج غير المتباعدة</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-combperm">التوافيق والتباديل</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-multisets">عدّ المجموعات المتعدّدة</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccomb-proofs">البراهين التركيبيّة</a></li><li><a href="../../../../book/discrete-math/ch_counting/secadvpie">العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccount-conc">خلاصة الفصل</a></li><!--]--></ul><h3>المتتاليات</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_sequences/index">المتتاليات</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseqintro">وصف المتتاليات</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-growth">معدل النمو</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-polynomial">المتتاليات متعدّدة الحدود</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-exponential">المتتاليات الأسية</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-induction">البرهان بالاستدلال</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-strong-induction">الاستدلال القوي</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secsequences-conc">خلاصة الفصل</a></li><!--]--></ul><h3>البنى الجبرية</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_structures/index">البنى الجبرية</a></li><li><a href="../../../../book/discrete-math/ch_structures/secstructures-sets">المجموعات</a></li><li><a href="../../../../book/discrete-math/ch_structures/secstructures-functions">الدوال</a></li><!--]--></ul><h3>ملاحق</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/backmatter/index">ملاحق</a></li><li><a href="../../../../book/discrete-math/backmatter/secaddtops-genfun">الدوال المولِّدة</a></li><li><a href="../../../../book/discrete-math/backmatter/secaddtops-numbth">مقدمة في نظرية الأعداد</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>نظرية الرسوم البيانية</h1> <!--[-1--><!--]--> <!--[-1--><div class="reader-content"><!----><h1>نظرية الرسوم البيانية</h1>
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/discrete-math">الرياضيات المتقطعة: مقدمة مفتوحة</a> <span class="reader-bar__chapter">› نظرية الرسوم البيانية</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool reader-tool__count" dir="ltr" aria-label="الفصل 5 من 9">5 / 9</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/discrete-math/ch_logic/seclogic-conc">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/discrete-math/ch_graphtheory/secgt-intro">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>مقدّمة الكتاب</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/frontmatter/index">الرياضيات المتقطعة: مقدمة مفتوحة</a></li><!--]--></ul><h3>تصدير</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/preface/index">تصدير</a></li><!--]--></ul><h3>مقدّمة</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_intro/index">مقدّمة</a></li><li><a href="../../../../book/discrete-math/ch_intro/secintro-intro">ما هي الرياضيات المتقطعة؟</a></li><li><a href="../../../../book/discrete-math/ch_intro/secintro-structures">البنى المنفصلة</a></li><!--]--></ul><h3>المنطق والبراهين</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_logic/index">المنطق والبراهين</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-statements">العبارات الرياضية</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-implications">الاستلزامات</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-rules">قواعد المنطق</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-proofs">البراهين</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-structures">البراهين حول البنى المنفصلة</a></li><li><a href="../../../../book/discrete-math/ch_logic/seclogic-conc">خلاصة الفصل</a></li><!--]--></ul><h3 class="active-chapter">نظرية الرسوم البيانية</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_graphtheory/index" class="active">نظرية الرسوم البيانية</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-intro">المسائل والتعريفات</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/sectrees">الأشجار</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-planar">الرسوم البيانية المستوية</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-paths">مسارات ودوائر أويلر</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/seccoloring">التلوين</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-relations">العلاقات والرسوم البيانية</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secmatchings">التطابق في الرسوم البيانية ثنائية الأجزاء</a></li><li><a href="../../../../book/discrete-math/ch_graphtheory/secgt-conc">خلاصة الفصل</a></li><!--]--></ul><h3>العدّ</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_counting/index">العدّ</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-pascal">مثلث باسكال الحسابي</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-combine-outcomes">دمج النتائج</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-non-disjoint">النتائج غير المتباعدة</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-combperm">التوافيق والتباديل</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccounting-multisets">عدّ المجموعات المتعدّدة</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccomb-proofs">البراهين التركيبيّة</a></li><li><a href="../../../../book/discrete-math/ch_counting/secadvpie">العدّ المتقدّم باستخدام مبدأ الاحتواء والاستبعاد</a></li><li><a href="../../../../book/discrete-math/ch_counting/seccount-conc">خلاصة الفصل</a></li><!--]--></ul><h3>المتتاليات</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_sequences/index">المتتاليات</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseqintro">وصف المتتاليات</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-growth">معدل النمو</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-polynomial">المتتاليات متعدّدة الحدود</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-exponential">المتتاليات الأسية</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-induction">البرهان بالاستدلال</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secseq-strong-induction">الاستدلال القوي</a></li><li><a href="../../../../book/discrete-math/ch_sequences/secsequences-conc">خلاصة الفصل</a></li><!--]--></ul><h3>البنى الجبرية</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/ch_structures/index">البنى الجبرية</a></li><li><a href="../../../../book/discrete-math/ch_structures/secstructures-sets">المجموعات</a></li><li><a href="../../../../book/discrete-math/ch_structures/secstructures-functions">الدوال</a></li><!--]--></ul><h3>ملاحق</h3> <ul><!--[--><li><a href="../../../../book/discrete-math/backmatter/index">ملاحق</a></li><li><a href="../../../../book/discrete-math/backmatter/secaddtops-genfun">الدوال المولِّدة</a></li><li><a href="../../../../book/discrete-math/backmatter/secaddtops-numbth">مقدمة في نظرية الأعداد</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>نظرية الرسوم البيانية</h1> <!--[-1--><!--]--> <!--[-1--><div class="reader-content"><!----><h1>نظرية الرسوم البيانية</h1>
 <p>نتعرّف في هذا الفصل على الرسوم البيانية وتطبيقاتها: الأشجار، والرسوم البيانية المستوية، والمسارات ودوائر أويلر، والتلوين، ثم العلاقات والتطابق.</p>
 <h2 id="محتوى-الفصل">محتوى الفصل</h2>
 <ul>
@@ -76,7 +94,7 @@
 			
 			<script>
 				{
-					__sveltekit_cr7t93 = {
+					__sveltekit_10hnty3 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -84,8 +102,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.Diel1hpN.js"),
-						import("../../../../_app/immutable/entry/app.wKg6d5ba.js")
+						import("../../../../_app/immutable/entry/start.Bgn7jJ1K.js"),
+						import("../../../../_app/immutable/entry/app.C3MMocmD.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
