@@ -6,7 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <script>
@@ -16,33 +16,43 @@
           if (theme === 'dark') {
             document.documentElement.dataset.theme = 'dark';
           }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            if (prefs && prefs.font === 'naskh') {
+              document.documentElement.dataset.readingFont = 'naskh';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
         } catch (e) {}
       })();
     </script>
-    <link href="../../_app/immutable/entry/start.e8dkm3yu.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/80uspXDQ.js" rel="modulepreload">
+    <link href="../../_app/immutable/entry/start.BWc-KSVI.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CuRdfcxX.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/CBch07Yq.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DXYyQSK0.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../_app/immutable/entry/app.DUp8ljux.js" rel="modulepreload">
+		<link href="../../_app/immutable/entry/app.DtX7F5Zj.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/0.Byceb7Gn.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/0.B3MGhjrp.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/ICIqPNnD.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/Df_mrrPt.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/DHNbMfcL.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/Di4l2OZl.js" rel="modulepreload">
-		<link href="../../_app/immutable/nodes/4.DJjVzIji.js" rel="modulepreload">
-		<link href="../../_app/immutable/chunks/BVSjnwCV.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/DU5vNvhW.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/CkjAPYss.js" rel="modulepreload">
+		<link href="../../_app/immutable/nodes/4.CauxDeh2.js" rel="modulepreload">
+		<link href="../../_app/immutable/chunks/0ly8UZUE.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--ohiipa--><meta name="description" content="دراسة نظام تشغيل حقيقي من الداخل: النواة، والجدولة، والذاكرة الافتراضية، والشوك، ونظام الملفات، والقيود — 9 فصول مع شيفرة C كاملة."/><!----><title>xv6 — نظام يونكس تعليمي | xv6: A Simple Unix-like Operating System</title>
-		<link href="../../_app/immutable/assets/0.apZULxeK.css" rel="stylesheet">
+		<link href="../../_app/immutable/assets/0.ursBu916.css" rel="stylesheet">
   </head>
   <body data-sveltekit-preload-data="hover">
     <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../">المكتبة</a><a href="../../path">خارطة التعلّم</a><a href="../../english">مدرسة الإنجليزية</a><a href="../../about">عن المكتبة</a><!--]--> <a href="../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><section class="book-head"><div class="container book-head__layout"><div class="book-cover" style="--book-cloth:#1f4049" aria-hidden="true"><span class="book-cover__title">xv6 — نظام يونكس تعليمي</span> <!--[0--><span class="book-cover__pages">150 pp</span><!--]--></div> <div><p class="book-head__meta">xv6: A Simple Unix-like Operating System · MIT PDOS (Russ Cox, Frans Kaashoek, Robert Morris et al.)</p> <h1 class="book-head__title">xv6 — نظام يونكس تعليمي</h1> <p class="book-head__lead">دراسة نظام تشغيل حقيقي من الداخل: النواة، والجدولة، والذاكرة الافتراضية، والشوك، ونظام الملفات، والقيود — 9 فصول مع شيفرة C كاملة.</p> <div class="book-facts"><div><span class="book-fact__label">الحالة</span> <span class="book-fact__value">مترجم بالكامل</span></div> <!--[0--><div><span class="book-fact__label">الصفحات</span> <span class="book-fact__value">150</span></div><!--]--> <!--[0--><div><span class="book-fact__label">الأقسام</span> <span class="book-fact__value">15</span></div><!--]--> <!--[0--><div><span class="book-fact__label">من خارطة التعلّم</span> <span class="book-fact__value">الأنظمة: من البوابة إلى نظام التشغيل</span></div><!--]--> <!--[0--><div><span class="book-fact__label">الترخيص</span> <span class="book-fact__value">MIT</span></div><!--]--> <!--[0--><div><span class="book-fact__label">لغات الشيفرة</span> <span class="book-fact__value">C</span></div><!--]--></div> <!--[0--><p class="book-head__author">يُقرأ بعد: Nand2Tetris — الجزء الثاني: من الآلة الافتراضية إلى نظام التشغيل</p><!--]--> <div class="book-actions"><!--[0--><!--[-1--><a class="button" href="../../book/xv6/foreword/index">ابدأ القراءة</a><!--]--><!--]--> <!--[-1--><!--]--> <!--[0--><a class="button button--quiet" href="https://mit-pdos.github.io/xv6-riscv-book/" target="_blank" rel="noopener noreferrer">المصدر الأصلي</a><!--]--></div> <!--[-1--><!--]--> <!--[-1--><!--]--></div></div></section> <!--[0--><div class="container book-body"><div><ul class="toc-list"><!--[--><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">تمهيد وشكر وتقدير</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/foreword/index"><span class="toc-sections__num">01</span> <span>تمهيد وشكر وتقدير</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">واجهات نظام التشغيل</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/unix/index"><span class="toc-sections__num">01</span> <span>واجهات نظام التشغيل</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">تنظيم نظام التشغيل</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/first/index"><span class="toc-sections__num">01</span> <span>تنظيم نظام التشغيل</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">جداول الصفحات</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/mem/index"><span class="toc-sections__num">01</span> <span>جداول الصفحات</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">المصائد ونداءات النظام</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/trap/index"><span class="toc-sections__num">01</span> <span>المصائد ونداءات النظام</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">أخطاء الصفحات</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/pgfault/index"><span class="toc-sections__num">01</span> <span>أخطاء الصفحات</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">المقاطعات ومُشغّلات الأجهزة</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/interrupt/index"><span class="toc-sections__num">01</span> <span>المقاطعات ومُشغّلات الأجهزة</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">القفل</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/lock/index"><span class="toc-sections__num">01</span> <span>القفل</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">الجدولة</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/sched/index"><span class="toc-sections__num">01</span> <span>الجدولة</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">النوم والإيقاظ</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/sleep/index"><span class="toc-sections__num">01</span> <span>النوم والإيقاظ</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">نظام الملفات</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/fs/index"><span class="toc-sections__num">01</span> <span>نظام الملفات</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">التسجيل</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/log/index"><span class="toc-sections__num">01</span> <span>التسجيل</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">التزامن من جديد</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/lock2/index"><span class="toc-sections__num">01</span> <span>التزامن من جديد</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">الخلاصة</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/sum/index"><span class="toc-sections__num">01</span> <span>الخلاصة</span></a></li><!--]--></ul></li><li class="toc-chapter"><div class="toc-chapter__head"><h2 class="toc-chapter__title">المراجع</h2> <span class="toc-chapter__count">01</span></div> <ul class="toc-sections"><!--[--><li><a href="../../book/xv6/references/index"><span class="toc-sections__num">01</span> <span>المراجع</span></a></li><!--]--></ul></li><!--]--></ul></div> <aside class="book-aside"><!--[0--><section class="aside-card"><h2>من المرحلة نفسها</h2> <ul><!--[--><li><a href="../../book/nand2tetris-1">Nand2Tetris — الجزء الأول: من المنطق إلى المعالج</a></li><li><a href="../../book/nand2tetris-2">Nand2Tetris — الجزء الثاني: من الآلة الافتراضية إلى نظام التشغيل</a></li><li><a href="../../book/ostep">أنظمة التشغيل: ثلاث قطع سهلة</a></li><li><a href="../../book/dive-into-systems">الغوص في الأنظمة</a></li><!--]--></ul></section><!--]--> <!--[0--><section class="aside-card"><h2>المسار</h2> <ul><!--[--><li>قبله: <a href="../../book/nand2tetris-2">Nand2Tetris — الجزء الثاني: من الآلة الافتراضية إلى نظام التشغيل</a></li><!--]--> <!--[-1--><!--]--></ul></section><!--]--> <section class="aside-card"><h2>الإسناد</h2> <ul><li>MIT PDOS (Russ Cox, Frans Kaashoek, Robert Morris et al.)</li> <!--[0--><li>MIT</li><!--]--> <li>ترجمة عربية غير رسمية وغير تجارية.</li></ul></section></aside></div><!--]--><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
@@ -51,7 +61,7 @@
 			
 			<script>
 				{
-					__sveltekit_1voitoz = {
+					__sveltekit_1qptomv = {
 						base: new URL("../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -59,8 +69,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../_app/immutable/entry/start.e8dkm3yu.js"),
-						import("../../_app/immutable/entry/app.DUp8ljux.js")
+						import("../../_app/immutable/entry/start.BWc-KSVI.js"),
+						import("../../_app/immutable/entry/app.DtX7F5Zj.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 4],

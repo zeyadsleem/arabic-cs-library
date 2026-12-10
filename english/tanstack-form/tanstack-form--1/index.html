@@ -6,7 +6,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Naskh+Arabic:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
     <script>
@@ -16,35 +16,45 @@
           if (theme === 'dark') {
             document.documentElement.dataset.theme = 'dark';
           }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            if (prefs && prefs.font === 'naskh') {
+              document.documentElement.dataset.readingFont = 'naskh';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
         } catch (e) {}
       })();
     </script>
-    <link href="../../../_app/immutable/entry/start.e8dkm3yu.js" rel="modulepreload">
-		<link href="../../../_app/immutable/chunks/80uspXDQ.js" rel="modulepreload">
+    <link href="../../../_app/immutable/entry/start.BWc-KSVI.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/CuRdfcxX.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../_app/immutable/chunks/CBch07Yq.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/DXYyQSK0.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../_app/immutable/entry/app.DUp8ljux.js" rel="modulepreload">
+		<link href="../../../_app/immutable/entry/app.DtX7F5Zj.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../_app/immutable/nodes/0.Byceb7Gn.js" rel="modulepreload">
+		<link href="../../../_app/immutable/nodes/0.B3MGhjrp.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../_app/immutable/chunks/ICIqPNnD.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/Df_mrrPt.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../_app/immutable/chunks/DHNbMfcL.js" rel="modulepreload">
-		<link href="../../../_app/immutable/chunks/Di4l2OZl.js" rel="modulepreload">
-		<link href="../../../_app/immutable/nodes/8.BF2EbtLy.js" rel="modulepreload">
-		<link href="../../../_app/immutable/chunks/BVSjnwCV.js" rel="modulepreload">
-		<link href="../../../_app/immutable/chunks/qzDX4SFV.js" rel="modulepreload">
-		<link href="../../../_app/immutable/chunks/hsMWDjO-.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/DU5vNvhW.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/CkjAPYss.js" rel="modulepreload">
+		<link href="../../../_app/immutable/nodes/8.CWudGvqx.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/0ly8UZUE.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/BeMw4FBK.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/D-ut_oxv.js" rel="modulepreload">
 		<link href="../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
-		<link href="../../../_app/immutable/chunks/BSMPkHbR.js" rel="modulepreload">
+		<link href="../../../_app/immutable/chunks/BqZsZ08U.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--j2zz78--><!----><title>tanstack-form — TanStack Form Full Course | مدرسة الإنجليزية</title>
-		<link href="../../../_app/immutable/assets/0.apZULxeK.css" rel="stylesheet">
+		<link href="../../../_app/immutable/assets/0.ursBu916.css" rel="stylesheet">
 		<link href="../../../_app/immutable/assets/scene.BUsOPlN3.css" rel="stylesheet">
 		<link href="../../../_app/immutable/assets/drill.Cr16_6R4.css" rel="stylesheet">
 		<link href="../../../_app/immutable/assets/stars.CmvC-UVr.css" rel="stylesheet">
@@ -61,7 +71,7 @@
 			
 			<script>
 				{
-					__sveltekit_1voitoz = {
+					__sveltekit_1qptomv = {
 						base: new URL("../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -69,8 +79,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../_app/immutable/entry/start.e8dkm3yu.js"),
-						import("../../../_app/immutable/entry/app.DUp8ljux.js")
+						import("../../../_app/immutable/entry/start.BWc-KSVI.js"),
+						import("../../../_app/immutable/entry/app.DtX7F5Zj.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 8],
