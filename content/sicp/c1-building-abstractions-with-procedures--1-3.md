@@ -764,9 +764,9 @@ let ⟨var₁⟩ have the value ⟨exp₁⟩ and
 
 
 
-[^49]: وحيث إنّ آلة المُقيّم تبدأ الآن بـ`branch`، ينبغي لنا دائمًا تهيئة المسجّل `flag` قبل تشغيل آلة المُقيّم. ولتشغيل الآلة على حلقة القراءة-التقييم-الطباعة المعتادة، كان بوسعنا استخدام ```scheme (define (start-eceval) (set! the-global-environment (setup-environment)) (set-register-contents! eceval 'flag false) (start eceval)) ```
+[^49]: وحيث إنّ آلة المُقيّم تبدأ الآن بـ`branch`، ينبغي لنا دائمًا تهيئة المسجّل `flag` قبل تشغيل آلة المُقيّم. ولتشغيل الآلة على حلقة القراءة-التقييم-الطباعة المعتادة، كان بوسعنا استخدام `(define (start-eceval) (set! the-global-environment (setup-environment)) (set-register-contents! eceval 'flag false) (start eceval))`
 
-[^50]: وبما أنّ الإجراء المصرّف كائنٌ قد يحاول النظام طباعته، نُعدّل أيضًا عمليّة طباعة النظام `user-print` (الواردة في [4.1.4](https://sarabander.github.io/sicp/html/4_002e1.xhtml#g_t4_002e1_002e4)) حتّى لا تحاول طباعة مكوّنات الإجراء المصرّف: ```scheme (define (user-print object) (cond ((compound-procedure? object) (display (list 'compound-procedure (procedure-parameters object) (procedure-body object) '))) ((compiled-procedure? object) (display ')) (else (display object)))) ```
+[^50]: وبما أنّ الإجراء المصرّف كائنٌ قد يحاول النظام طباعته، نُعدّل أيضًا عمليّة طباعة النظام `user-print` (الواردة في [4.1.4](https://sarabander.github.io/sicp/html/4_002e1.xhtml#g_t4_002e1_002e4)) حتّى لا تحاول طباعة مكوّنات الإجراء المصرّف: `(define (user-print object) (cond ((compound-procedure? object) (display (list 'compound-procedure (procedure-parameters object) (procedure-body object) '))) ((compiled-procedure? object) (display ')) (else (display object))))`
 
 [^51]: وبوسعنا أن نفعل أفضل من ذلك بتمديد المصرّف للسماح للشيفرة المصرّفة بنداء الإجراءات المُفسَّرة. انظر [التمرين 5.47](/book/sicp/c5-computing-with-register-machines/5-5/).
 
