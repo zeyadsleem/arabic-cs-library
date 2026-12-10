@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-where-clause/index",
+  "title": "جملة WHERE",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wc-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحدّد عبارة `where` في SQL؟",
+      "options": [
+        "شرط البحث",
+        "ترتيب النتائج",
+        "عدد الصفوف المعروضة",
+        "أعمدة الإخراج"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحدّد عبارة `where` **search condition (شرط البحث)** في عبارة SQL، وبذلك تقع في المجال الوظيفي الأساسي للفهرس: العثور على البيانات بسرعة.»"
+    },
+    {
+      "id": "wc-chapter-last",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يعرض القسم الأخير من الفصل؟",
+      "options": [
+        "أنماطاً مضادة شائعة وبدائل أفضل",
+        "قائمة الفهارس",
+        "إعدادات الخادم",
+        "أمثلة فصل الربط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويعرض القسم الأخير **anti-patterns (أنماطاً مضادة شائعة)** ويقدّم بدائل تحقق أداءً أفضل.»"
+    }
+  ]
+}

@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«لا تقدّم أي قاعدة بيانات أخرى معلومات أفضل عن نمط تقييم المُسندات كما تفعل Db2»"
+    },
+    {
+      "id": "db2-sarg",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني اختصار SARG؟",
+      "options": [
+        "Search ARGument",
+        "Sort Argument",
+        "Scan Argument",
+        "Shared Argument"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لأن SARG اختصار لعبارة Search ARGument.»"
     }
   ]
 }

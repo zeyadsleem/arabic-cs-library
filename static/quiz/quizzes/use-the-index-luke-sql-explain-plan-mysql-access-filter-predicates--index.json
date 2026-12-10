@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«منذ MySQL 5.6»"
+    },
+    {
+      "id": "mysql-three",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم طريقة تستخدمها MySQL لتقييم جمل `where`؟",
+      "options": [
+        "ثلاث طرق",
+        "طريقتان",
+        "أربع طرق",
+        "طريقة واحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تستخدم قاعدة بيانات MySQL ثلاث طرق مختلفة لتقييم جمل `where` (المُسندات):»"
     }
   ]
 }

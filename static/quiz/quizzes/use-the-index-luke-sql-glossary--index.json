@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-glossary/index",
+  "title": "مسرد المصطلحات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-what",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي تشرحه هذه الصفحة؟",
+      "options": [
+        "مصطلحات قواعد البيانات",
+        "إعدادات الخادم",
+        "أمثلة فصل الربط",
+        "أوامر النسخ الاحتياطي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مصطلحات قواعد البيانات مشروحة.»"
+    }
+  ]
+}

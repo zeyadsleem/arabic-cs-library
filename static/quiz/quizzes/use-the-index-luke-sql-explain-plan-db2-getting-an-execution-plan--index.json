@@ -18,6 +18,38 @@
         "0"
       ],
       "explanation": "«الحصول على خطة تنفيذ من Db2 (LUW) إجراء من ثلاث خطوات»"
+    },
+    {
+      "id": "db2-explain-for",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُخزَّن تفاصيل خطة التنفيذ في Db2؟",
+      "options": [
+        "بسبق العبارة بـ`explain plan for`",
+        "بتشغيل `show plan`",
+        "بقراءة سجل المعاملات",
+        "بنسخ الجدول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سبق أي عبارة SQL بـ`explain plan for` لتخزين تفاصيل خطة التنفيذ في جداول الشرح.»"
+    },
+    {
+      "id": "db2-systools",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "في أيّ مخطط تُثبَّت جداول الشرح المطلوبة؟",
+      "options": [
+        "`SYSTOOLS`",
+        "`SYSIBM`",
+        "`PUBLIC`",
+        "`SYSSTAT`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وسيثبّت هذا الجداول المطلوبة في المخطط `SYSTOOLS`»"
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-obfuscation-math/index",
+  "title": "تعتيم بالعمليات الحسابية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "obf-math",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تستخدم هذه الفئة من التعتيم بدل التعبيرات المنطقية؟",
+      "options": [
+        "عملية حسابية",
+        "دالة تجميع",
+        "فهرس جزئي",
+        "جملة `order by`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهي لا تستخدم تعبيرات منطقية بل عملية حسابية.»"
+    },
+    {
+      "id": "obf-math-col",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أيّ عمود يعمل مثال تعتيم العمليات الحسابية في الصفحة؟",
+      "options": [
+        "`NUMERIC_NUMBER`",
+        "`LAST_NAME`",
+        "`SALE_DATE`",
+        "`EMPLOYEE_ID`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هل يمكنها استخدام فهرس على `NUMERIC_NUMBER`؟»"
+    }
+  ]
+}

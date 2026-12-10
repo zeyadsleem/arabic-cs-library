@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-glossary-index-organized-table/index",
+  "title": "الجدول المنظَّم بالفهرس",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-iot-key",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مفتاح تستخدمه Oracle مفتاحاً للعنقدة في الجدول المنظَّم بالفهرس؟",
+      "options": [
+        "المفتاح الأساسي",
+        "أول عمود في الجدول",
+        "آخر عمود في الجدول",
+        "لا مفتاح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتستخدم قاعدة بيانات Oracle المفتاح الأساسي دائماً مفتاحاً للعنقدة.»"
+    },
+    {
+      "id": "gl-iot",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ جملة يُنشأ الجدول المنظَّم بالفهرس في Oracle؟",
+      "options": [
+        "`ORGANIZATION INDEX`",
+        "`CLUSTER BY`",
+        "`ORGANIZED TABLE`",
+        "`INDEX ONLY`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يُنشأ الجدول المنظَّم بالفهرس بجملة `ORGANIZATION INDEX`»"
+    }
+  ]
+}

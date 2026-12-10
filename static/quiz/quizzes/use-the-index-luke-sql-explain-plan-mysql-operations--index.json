@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«تقرأ الجدول بأكمله — جميع الصفوف والأعمدة — كما هو مخزّن على القرص.»"
+    },
+    {
+      "id": "mysql-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين توجد أهم المعلومات في خرج `explain` في MySQL؟",
+      "options": [
+        "في عمود `TYPE`",
+        "في عمود `Extra`",
+        "في عمود `key_len`",
+        "في عمود `rows`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وأهم المعلومات في عمود `TYPE` من خرج `explain` في MySQL»"
     }
   ]
 }
