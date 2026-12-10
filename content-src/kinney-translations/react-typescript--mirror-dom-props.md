@@ -6,7 +6,7 @@ title: "محاكاة خصائص DOM"
 
 وهنا يأتي `ComponentPropsWithoutRef` — نوع أدوات في React يمنحك جميع خصائص عنصر أصلي دون فوضى المراجع. وكأنك حصلت على تذكرة دعوة VIP إلى وليمة خصائص DOM مع إبقاء TypeScript راضيًا وإكمالك التلقائي سريعًا.
 
-## The manual props problem (تمرير يدوي)
+## The manual props problem (المشكلة: تمرير الخصائص يدويًا)
 
 لنبدأ بالمنهج الشائع الذي يجعل حياة الجميع أصعب:
 
@@ -46,7 +46,7 @@ function Button({ children, onClick, disabled, type, className, style }: ButtonP
 - **انزياح الأنواع**: قد لا تتطابق خصائصك المخصّصة مع سلوك عنصر DOM الفعلي
 - **بلا إكمال تلقائي**: لا يحصل المستخدمون على IntelliSense لخصائص HTML القياسية
 
-## The fix: ComponentPropsWithoutRef (الحل)
+## The fix: ComponentPropsWithoutRef (الحل: ComponentPropsWithoutRef)
 
 `ComponentPropsWithoutRef` هو نوع أدوات يستخرج جميع الخصائص من نوع عنصر HTML معيّن، بطرح خاصية `ref` (التي سنتعامل معها على حدة عند الحاجة):
 
@@ -86,7 +86,7 @@ function Button({ variant = 'primary', size = 'md', className, ...props }: Butto
 </Button>
 ```
 
-## How the types work (فهم السحر)
+## How the types work (فهم سحر الأنواع)
 
 لنُطل على الآلية الداخلية لفهم ما يقدّمه `ComponentPropsWithoutRef` فعليًا:
 
@@ -110,7 +110,7 @@ type ButtonElementProps = {
 
 الجميل في الأمر أنك لا تحتاج إلى معرفة هذه القائمة أو صيانتها — تتولّى تعريفات أنواع React ذلك نيابةً عنك، وتبقى محدَّثة مع معايير الويب.
 
-## Different HTML elements (عناصر مختلفة)
+## Different HTML elements (العمل مع عناصر HTML مختلفة)
 
 يعمل `ComponentPropsWithoutRef` مع أي عنصر HTML. ما عليك سوى تغيير السلسلة الحرفية:
 
@@ -150,7 +150,7 @@ function Card({ title, actions, children, className, ...props }: CardProps) {
 }
 ```
 
-## Handling prop conflicts (تعارض الخصائص)
+## Handling prop conflicts (التعامل بأناقة مع تعارض الخصائص)
 
 أحيانًا قد تتعارض خصائصك المخصّصة مع خصائص DOM الأصلية. إليك كيفية التعامل مع ذلك:
 
@@ -195,7 +195,7 @@ function CustomButton({ onClick, buttonType, ...props }: CustomButtonProps) {
 }
 ```
 
-## Adding `forwardRef` support (دعم المراجع)
+## Adding `forwardRef` support (إضافة دعم `forwardRef`)
 
 حين تحتاج إلى تمرير المراجع، اجمع بين `ComponentPropsWithoutRef` و`forwardRef`:
 
@@ -239,7 +239,7 @@ function App() {
 }
 ```
 
-## A real Link component (مكوّن رابط)
+## A real Link component (مثال من العالم الحقيقي: بناء مكوّن رابط)
 
 إليك مثالًا شاملًا يوضّح `ComponentPropsWithoutRef` في العمل:
 
@@ -298,7 +298,7 @@ Link.displayName = 'Link';
 </Link>
 ```
 
-## Advanced: polymorphic components (متعددة الأشكال)
+## Advanced: polymorphic components (النمط المتقدّم: المكوّنات متعددة الأشكال)
 
 لأقصى قدر من المرونة، يمكنك إنشاء مكوّنات قادرة على التصيير كعناصر HTML مختلفة:
 
@@ -339,9 +339,9 @@ const PolymorphicComponent = forwardRef(
 >
 > المكوّنات متعددة الأشكال قويّة لكنها معقّدة. استخدمها باعتدال — معظم المكوّنات تعمل بشكل أفضل مع نوع عنصر ثابت.
 
-## Patterns and practices (أفضل الممارسات)
+## Patterns and practices (الأنماط الشائعة وأفضل الممارسات)
 
-### Pattern 1: the wrapper (مكوّن الغلاف البسيط)
+### Pattern 1: the wrapper (النمط 1: مكوّن الغلاف)
 
 مثالي لإضافة التنسيق أو السلوك إلى العناصر الأصلية:
 
@@ -355,7 +355,7 @@ function StyledInput({ variant = 'outline', className, ...props }: StyledInputPr
 }
 ```
 
-### Pattern 2: the enhanced component (المكوّن المحسَّن)
+### Pattern 2: the enhanced component (النمط 2: المكوّن المحسَّن)
 
 إضافة وظائف مع الحفاظ على الواجهة الأصلية:
 
@@ -387,7 +387,7 @@ function AutoResizeTextarea({
 }
 ```
 
-### Pattern 3: the compound component (المكوّن المركّب)
+### Pattern 3: the compound component (النمط 3: المكوّن المركّب)
 
 بناء مكوّنات معقّدة من مكوّنات بسيطة:
 
@@ -455,11 +455,11 @@ const MyButton = ((props) => {
 }) satisfies React.FC<ComponentPropsWithoutRef<'button'>>;
 ```
 
-## The DOM type toolbox (ترسانة أنواع DOM)
+## The DOM type toolbox (ترسانة أنواع DOM في React)
 
 في حين أن `ComponentPropsWithoutRef` هو خيارك الأول في معظم الحالات، يوفّر React مجموعة من أدوات ربط DOM أكثر تخصّصًا. وفهم متى ولماذا تستخدم كل واحدة منها سيرفع مستواك في TypeScript.
 
-### Comparing the three families (مقارنة أنواع DOM)
+### Comparing the three families (مقارنة بين HTMLAttributes وHTMLProps وAllHTMLAttributes وأيها تختار)
 
 توفّر هذه الأنواع مستويات مختلفة من دعم خصائص HTML، ولكل منها حالات استخدام محدّدة:
 
@@ -484,7 +484,7 @@ interface GenericWrapperProps extends AllHTMLAttributes<HTMLElement> {
 
 لنُفصّل الفروقات:
 
-### HTMLAttributes, the base (الأساس)
+### HTMLAttributes, the base (HTMLAttributes: الأساس)
 
 يتضمّن `HTMLAttributes` جميع خصائص HTML الشائعة لكنه يستثني الخصائص الخاصة بنوع العنصر:
 
@@ -523,7 +523,7 @@ function Panel<T extends HTMLElement = HTMLDivElement>({
 }
 ```
 
-### HTMLProps, the full set (الحزمة الكاملة)
+### HTMLProps, the full set (HTMLProps: الحزمة الكاملة)
 
 يوسّع `HTMLProps` نوع `HTMLAttributes` بالخصائص الخاصة بنوع العنصر. وهذا هو ما يستخدمه `ComponentPropsWithoutRef` في الخلفية:
 
@@ -562,7 +562,7 @@ function EnhancedInput({ label, error, ...inputProps }: EnhancedInputProps) {
 />;
 ```
 
-### AllHTMLAttributes, everything (كل الصفات)
+### AllHTMLAttributes, everything (AllHTMLAttributes: كل الصفات مجتمعة)
 
 `AllHTMLAttributes` هو اتحاد جميع خصائص عناصر HTML. استخدمه عند بناء مكوّنات عامة بدرجة عالية:
 
@@ -589,7 +589,7 @@ function GenericElement({
 >
 > قد يؤدّي `AllHTMLAttributes` إلى واجهات مُربكة لأنه يسمح بأي خاصية HTML مهما كان نوع العنصر. استخدمه باعتدال وفضّل الأنواع الأدقّ كلما أمكن.
 
-### JSX.IntrinsicElements (خرائط العناصر)
+### JSX.IntrinsicElements (JSX.IntrinsicElements: خرائط عناصر آمنة الأنواع)
 
 يوفّر `JSX.IntrinsicElements` خريطة تربط أسماء عناصر HTML بأنواع خصائصها:
 
@@ -645,7 +645,7 @@ function Polymorphic<T extends keyof JSX.IntrinsicElements = 'div'>({
 <Polymorphic as="input" type="text" value="test" />
 ```
 
-### Choosing the right type (مصفوفة القرار)
+### Choosing the right type (اختيار النوع الصحيح: مصفوفة قرار)
 
 إليك متى تستخدم كل نوع من أنواع DOM المساعدة:
 
@@ -675,7 +675,7 @@ type ButtonOrLinkProps =
   ({ as: 'button' } & JSX.IntrinsicElements['button']) | ({ as: 'a' } & JSX.IntrinsicElements['a']);
 ```
 
-### A real form field system (نظام الحقول)
+### A real form field system (مثال من العالم الحقيقي: بناء نظام حقول للنماذج)
 
 لنرَ كيف تعمل هذه الأنواع معًا في نظام نماذج حقيقي:
 
@@ -751,7 +751,7 @@ function SelectField<T extends string | number>({
 }
 ```
 
-### Performance and bundle size (حجم الحزمة)
+### Performance and bundle size (اعتبارات الأداء وحجم الحزمة)
 
 هذه الأنواع المساعدة مجرّدات وقت التصريف (compile-time) بلا أي حمل على وقت التشغيل:
 

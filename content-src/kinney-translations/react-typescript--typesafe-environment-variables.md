@@ -2,7 +2,7 @@
 title: "متغيّرات بيئة آمنة الأنواع"
 ---
 
-## Type-safe env vars (متغيّرات بيئة آمنة)
+## Type-safe env vars (متغيّرات بيئة آمنة الأنواع (Type-Safe Environment Variables))
 
 إليك نمطًا للتعامل مع متغيّرات البيئة (environment variables) يجنّبك المفاجآت عند وقت التشغيل:
 

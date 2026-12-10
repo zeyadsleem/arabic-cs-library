@@ -6,7 +6,7 @@ title: "ComponentType والمكوّنات ذات الرتبة العليا وخ
 >
 > قُسِّم هذا المحتوى إلى أدلّة متخصّصة لزيادة التركيز والوضوح.
 
-## For higher-order components (للرتبة العليا)
+## For higher-order components (للمكوّنات ذات الرتبة العليا)
 
 **راجع: [أنواع المكوّنات ذات الرتبة العليا](https://stevekinney.com/courses/react-typescript/higher-order-components-typing)**
 
@@ -17,7 +17,7 @@ title: "ComponentType والمكوّنات ذات الرتبة العليا وخ
 - حقن الخصائص واستبعادها
 - أنماط المكوّنات ذات الرتبة العليا الشائعة وأدواتها المساعدة
 
-## For render props patterns (خصائص التصيير)
+## For render props patterns (لأنماط خصائص التصيير)
 
 **راجع: [خصائص التصيير وبدائل المكوّنات ذات الرتبة العليا](https://stevekinney.com/courses/react-typescript/render-props-and-hoc-alternatives)**
 
@@ -28,7 +28,7 @@ title: "ComponentType والمكوّنات ذات الرتبة العليا وخ
 - البدائل الحديثة للمكوّنات ذات الرتبة العليا
 - الخُطّافات المخصّصة مقابل خصائص التصيير
 
-## Understanding `ComponentType` (شرح النوع)
+## Understanding `ComponentType` (فهم `ComponentType`)
 
 `ComponentType` هو نوع أدوات في React مع TypeScript يمثّل أي مكوّن React صالح:
 

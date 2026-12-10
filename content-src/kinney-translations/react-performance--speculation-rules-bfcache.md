@@ -8,7 +8,7 @@ title: "قواعد التخمين وتحسين ذاكرة bfcache"
 
 لنصلح ذلك. لنبنِ تطبيقات React تتنقل بسرعة تجعل المستخدمين يظنون أنهم يستخدمون تطبيقًا أصليًا.
 
-## The Speculation Rules API (قواعد التخمين)
+## The Speculation Rules API (فهم واجهة قواعد التخمين (Speculation Rules API))
 
 تتيح لك واجهة قواعد التخمين إخبار المتصفح بالصفحات التي يجب تصييرها مسبقًا أو جلبها مسبقًا:
 
@@ -40,9 +40,9 @@ const addSpeculationRules = (rules: SpeculationRules) => {
 };
 ```
 
-## Smart speculation (تخمين ذكي)
+## Smart speculation (تنفيذ تخمين ذكي)
 
-### Static rules (القواعد الثابتة)
+### Static rules (قواعد التخمين الثابتة)
 
 عرّف قواعد لأنماط التنقل الشائعة:
 
@@ -91,7 +91,7 @@ const StaticSpeculation: React.FC = () => {
 };
 ```
 
-### Speculating from user behavior (بناءً على السلوك)
+### Speculating from user behavior (تخمين ديناميكي بناءً على سلوك المستخدم)
 
 تنبّأ واصيّر مسبقًا بناءً على أنماط المستخدم:
 
@@ -185,11 +185,11 @@ const usePredictiveSpeculation = () => {
 };
 ```
 
-## Back and forward cache (ذاكرة الرجوع)
+## Back and forward cache (تحسين ذاكرة الرجوع/التقدم (bfcache))
 
 تخزّن bfcache لقطات كاملة للصفحات لتنقّل فوري بالرجوع/التقدم:
 
-### What blocks bfcache (العوامل المانعة)
+### What blocks bfcache (فهم العوامل المانعة لـ bfcache)
 
 ```typescript
 // ❌ Common bfcache blockers
@@ -244,7 +244,7 @@ const BfcacheFriendly: React.FC = () => {
 };
 ```
 
-### Managing WebSocket connections (الاتصالات)
+### Managing WebSocket connections (إدارة اتصالات WebSocket)
 
 أغلق الاتصالات على نحو صحيح من أجل bfcache:
 
@@ -299,7 +299,7 @@ const useBfcacheWebSocket = (url: string) => {
 };
 ```
 
-### Handling timers and intervals (المؤقتات)
+### Handling timers and intervals (التعامل مع المؤقتات والفترات)
 
 أوقف المؤقتات واستأنفها من أجل bfcache:
 
@@ -359,7 +359,7 @@ const useBfcacheTimer = (callback: () => void, delay: number) => {
 };
 ```
 
-## Testing bfcache eligibility (اختبار الأهلية)
+## Testing bfcache eligibility (اختبار أهلية bfcache)
 
 ابنِ أدوات لاختبار bfcache ومراقبتها:
 
@@ -477,7 +477,7 @@ const BfcacheMonitor: React.FC = () => {
 };
 ```
 
-## Monitoring speculation success (مراقبة النجاح)
+## Monitoring speculation success (مراقبة نجاح التخمين)
 
 تتبّع ما إذا كان التخمين يعمل:
 
@@ -536,9 +536,9 @@ const useSpeculationMonitor = () => {
 };
 ```
 
-## Advanced speculation patterns (أنماط متقدمة)
+## Advanced speculation patterns (أنماط تخمين متقدمة)
 
-### Viewport-based speculation (إطار العرض)
+### Viewport-based speculation (التخمين بناءً على إطار العرض)
 
 خمّن الروابط الظاهرة في إطار العرض:
 
@@ -639,7 +639,7 @@ const useProgressiveSpeculation = () => {
 };
 ```
 
-## React Router integration (التكامل مع الراوتر)
+## React Router integration (التكامل مع React Router)
 
 ادمج التخمين مع React Router:
 
@@ -680,7 +680,7 @@ const SpeculativeRouter: React.FC<{ children: React.ReactNode }> = ({ children }
 };
 ```
 
-## Best practices checklist (قائمة الممارسات)
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ✅ **فعّل bfcache:**
 

@@ -4,7 +4,7 @@ title: "التصيير النوافذي والافتراضي في القوائم
 
 هل تصيّر 10,000 عنصر قائمة في React؟ سيرفض متصفحك بأدب بواجهة مجمدة وتسريب ذاكرة. الحل ليس رمي مزيد من الذاكرة على المشكلة — بل أن تكون أذكى فيما تصيّره. التصيير النوافذي (windowing)، ويسمى أيضًا الافتراضية (virtualization)، يصيّر فقط العناصر الظاهرة في إطار العرض، فيبقي واجهتك سريعة حتى مع مجموعات بيانات ضخمة. سنستكشف كيفية تنفيذ ذلك باستخدام `react-window`، والتعامل مع الحالات الطرفية، ومراعاة إمكانية الوصول، مع تحويل القوائم المتثاقلة إلى تجارب بالغة السلاسة.
 
-## What is windowing? (التصيير النوافذي)
+## What is windowing? (ما التصيير النوافذي؟)
 
 التصيير النوافذي كالنظر عبر نافذة إلى لوحة ضخمة — لا ترى إلا الجزء الذي يتسع في الإطار. وعندما تمرر، تكشف أقسامًا مختلفة، لكن اللوحة كاملة لا تُحمَّل في مجال رؤيتك دفعة واحدة. سيكون ذلك سخيفًا (ومكلفًا).
 
@@ -16,7 +16,7 @@ title: "التصيير النوافذي والافتراضي في القوائم
 
 يحوّل هذا الأسلوب قوائم كانت ستنهار متصفحك عادةً إلى تجارب أداء واستجابة.
 
-## When you need it (متى تحتاجه)
+## When you need it (متى تحتاج التصيير النوافذي)
 
 إليك بعض حالات الاستخدام الواقعية™ التي يصبح فيها التصيير النوافذي ضروريًا:
 
@@ -33,7 +33,7 @@ title: "التصيير النوافذي والافتراضي في القوائم
 >
 > ابدأ قياس الأداء عند نحو 50 عنصرًا. قد تفاجئك سرعة التباطؤ، خصوصًا على الأجهزة المحمولة.
 
-## Installing react-window (التثبيت)
+## Installing react-window (تثبيت react-window)
 
 سنستخدم `react-window`، أشهر مكتبة تصيير نوافذي لـ React. إنها خليفة `react-virtualized` لكن بحجم حزمة أصغر وواجهة أبسط.
 
@@ -51,7 +51,7 @@ npm install react-window-infinite-loader
 npm install react-virtualized-auto-sizer
 ```
 
-## A basic fixed-size list (ثابتة الحجم)
+## A basic fixed-size list (قائمة أساسية ثابتة الحجم)
 
 لنبدأ بأبسط حالة: قائمة يكون فيها كل عنصر بالارتفاع نفسه.
 
@@ -104,7 +104,7 @@ const UserList: React.FC<{ users: Item[] }> = ({ users }) => {
 - **`itemData`**: مرّر بياناتك عبر هذه الخاصية بدلًا من الإغلاق لتجنب إعادة إنشاء مكوّنات الصفوف
 - **أبعاد ثابتة**: يجب أن يكون `height` و`itemSize` معروفين مسبقًا
 
-## Variable-size lists (متغيرة الحجم)
+## Variable-size lists (قوائم متغيرة الحجم)
 
 نادرًا ما تناسب بيانات العالم الحقيقي صناديق موحدة. فأطوال الأسماء تختلف، وأحجام التعليقات تتفاوت، والمحتوى ديناميكي. في هذه الحالات، استخدم `VariableSizeList`:
 
@@ -165,7 +165,7 @@ const CommentList: React.FC<{ comments: Comment[] }> = ({ comments }) => {
 >
 > القوائم متغيرة الحجم أعقد لأن `react-window` يحتاج إلى معرفة ارتفاع كل عنصر قبل التصيير. التقديرات الضعيفة قد تسبب قفزات في التمرير أو مواضع تمرير غير صحيحة.
 
-## Auto-sizing the container (التحجيم التلقائي)
+## Auto-sizing the container (التحجيم التلقائي للحاوية)
 
 ليس ترميز أبعاد الحاوية يدويًا عمليًا دائمًا. يكتشف `react-virtualized-auto-sizer` حجم الحاوية الأم ويمرره إلى قائمتك:
 
@@ -198,7 +198,7 @@ const ResponsiveUserList: React.FC<{ users: Item[] }> = ({ users }) => {
 
 هذا مفيد خاصةً في التخطيطات المتجاوبة حيث تحتاج القائمة إلى ملء المساحة المتاحة.
 
-## Adding scroll controls (عناصر التحكم)
+## Adding scroll controls (إضافة عناصر تحكم في التمرير)
 
 أحيانًا تحتاج إلى تحكم برمجي في التمرير — الانتقال إلى عناصر محددة، أو التمرير السلس، أو استعادة موضع التمرير:
 
@@ -254,7 +254,7 @@ const ControllableList: React.FC<{ users: Item[] }> = ({ users }) => {
 };
 ```
 
-## Loading states and infinite scroll (التمرير اللانهائي)
+## Loading states and infinite scroll (التعامل مع حالات التحميل والتمرير اللانهائي)
 
 غالبًا ما تحمّل التطبيقات الواقعية البيانات تدريجيًا. اجمع التصيير النوافذي مع التمرير اللانهائي للتعامل مع مجموعات بيانات ضخمة فعلًا:
 
@@ -348,7 +348,7 @@ const InfiniteUserList: React.FC<InfiniteUserListProps> = ({ loadMoreUsers }) =>
 
 ## Performance considerations (اعتبارات الأداء)
 
-### Overscan count (عدد التجاوز)
+### Overscan count (عدد التجاوز (overscan))
 
 افتراضيًا، يصيّر `react-window` بعض العناصر الإضافية خارج إطار العرض لجعل التمرير أكثر سلاسة. يمكنك ضبط ذلك:
 
@@ -363,7 +363,7 @@ const InfiniteUserList: React.FC<InfiniteUserListProps> = ({ loadMoreUsers }) =>
 
 القيم الأعلى = تمرير أكثر سلاسة لكن استهلاك ذاكرة أكبر. القيم الأدنى = استهلاك ذاكرة أفضل لكن احتمال تعثّر التمرير.
 
-### Memoization (الحفظ)
+### Memoization (الحفظ (memoization))
 
 امنع إعادة التصيير غير الضرورية لمكوّنات صفوفك:
 
@@ -382,7 +382,7 @@ const Row = memo<RowProps>(({ index, style, data }) => {
 });
 ```
 
-### Avoiding inline objects (الكائنات المضمّنة)
+### Avoiding inline objects (تجنّب الكائنات المضمّنة)
 
 لا تنشئ كائنات أثناء التصيير — فستسبب إعادة تصيير كل صف:
 
@@ -395,7 +395,7 @@ const itemData = useMemo(() => ({ users, theme }), [users, theme]);
 <List itemData={itemData}>
 ```
 
-## Accessibility considerations (إمكانية الوصول)
+## Accessibility considerations (اعتبارات إمكانية الوصول)
 
 قد يكسر التصيير النوافذي تنقّل قارئ الشاشة لأن عناصر DOM تُضاف وتُزال باستمرار. إليك كيفية الحفاظ على إمكانية الوصول:
 
@@ -443,7 +443,7 @@ const AccessibleUserList: React.FC<{ users: Item[] }> = ({ users }) => {
 
 ## Common pitfalls (مزالق شائعة)
 
-### Wrong height math (حسابات خاطئة)
+### Wrong height math (حسابات ارتفاع غير صحيحة)
 
 القوائم متغيرة الحجم حساسة بشكل خاص لأخطاء حساب الارتفاع:
 
@@ -474,7 +474,7 @@ const Row = ({ index, data }) => <div>{data[index].name}</div>;
 const Row = ({ index, style, data }) => <div style={style}>{data[index].name}</div>;
 ```
 
-### Memory leaks in row components (تسريبات الذاكرة)
+### Memory leaks in row components (تسريبات ذاكرة في مكوّنات الصفوف)
 
 تجنّب إنشاء مستمعات أحداث أو اشتراكات في مكوّنات الصفوف دون تنظيف:
 
@@ -500,7 +500,7 @@ const Row = ({ index, style, data }) => {
 };
 ```
 
-## When not to use it (متى تتجنّبه)
+## When not to use it (متى لا تستخدم التصيير النوافذي)
 
 التصيير النوافذي ليس الحل الصحيح دائمًا:
 

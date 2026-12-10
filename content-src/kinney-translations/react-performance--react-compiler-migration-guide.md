@@ -6,7 +6,7 @@ title: "دليل الانتقال إلى مصرّف React"
 
 لكن الانتقال ليس مجرّد «شغّله ثم احذف كل تخزينك اليدوي للنتائج». فالمصرّف يعمل في أفضل حالاته حين تتبع شيفرتك أنماطًا معيّنة، وهناك حالات حدّية يبقى فيها التحسين اليدوي ضروريًا. يرشدك هذا الدليل خلال عملية الانتقال الكاملة: التحضير، وتفعيل المصرّف، ومعالجة حالات عدم التوافق، وقياس التحسّن، ومعرفة متى تُبقي تحسيناتك اليدوية.
 
-## Understanding the React compiler (فهم المصرّف)
+## Understanding the React compiler (فهم مصرّف React وكيف يعمل)
 
 يحلّل مصرّف React مكوّناتك وقت البناء ويُدرج التحسينات تلقائيًا. وكأن لديك مهندس أداء React خبيرًا يراجع كل مكوّن ويطبّق عليه التحسينات المثالية.
 
@@ -58,11 +58,11 @@ function ProductCard({ product, onAddToCart }: ProductCardProps) {
 >
 > تفعيل مصرّف React في React 19 اختياري (opt-in). وعليك تمكينه صراحةً في إعدادات البناء لديك. وقد صُمّم ليُتبنّى تدريجيًا، فتستطيع تفعيله لمكوّنات بعينها أو لمجلدات كاملة.
 
-## Assessing before you migrate (التقييم)
+## Assessing before you migrate (التقييم قبل الانتقال)
 
 قبل تفعيل المصرّف، قيّم قاعدة شيفرتك الحالية لتفهم التحسينات الموجودة لديك وأيّها قد يتعارض مع المصرّف:
 
-### Inventorying current optimizations (جرد التحسينات)
+### Inventorying current optimizations (جرد التحسينات القائمة)
 
 ```bash
 # Find all manual memoization in your codebase
@@ -257,9 +257,9 @@ console.log(report);
 fs.writeFileSync('optimization-audit.md', report);
 ```
 
-## Install and basic setup (الإعداد الأساسي)
+## Install and basic setup (التثبيت والإعداد الأساسي)
 
-### Installing the compiler (تثبيت المصرّف)
+### Installing the compiler (تثبيت مصرّف React)
 
 ```bash
 # Install the React Compiler (React 19+)
@@ -392,7 +392,7 @@ declare namespace ReactCompiler {
 }
 ```
 
-## A gradual migration strategy (الانتقال التدريجي)
+## A gradual migration strategy (استراتيجية الانتقال التدريجي)
 
 ### Phase 1: leaf components (خطر منخفض)
 
@@ -581,9 +581,9 @@ function DataTable({ data, columns, onSort, onFilter }: DataTableProps) {
 }
 ```
 
-## Handling incompatibilities (عدم التوافق)
+## Handling incompatibilities (معالجة حالات عدم التوافق مع المصرّف)
 
-### Common problems and fixes (مشكلات وحلول)
+### Common problems and fixes (مشكلات شائعة وحلولها)
 
 ```typescript
 // ❌ Issue: Dynamic hook usage (violates Rules of Hooks)
@@ -645,7 +645,7 @@ function FixedComponent({ items }: { items: Item[] }) {
 }
 ```
 
-### Compiler escape hatches (مخارج الطوارئ)
+### Compiler escape hatches (مخارج الطوارئ في المصرّف)
 
 تحتاج أحيانًا إلى تعطيل المصرّف لمكوّنات بعينها:
 
@@ -696,7 +696,7 @@ function ComplexComponent({ data }: ComplexProps) {
 }
 ```
 
-### Writing compiler-friendly code (واجهات صديقة)
+### Writing compiler-friendly code (إنشاء واجهات صديقة للمصرّف)
 
 صمّم واجهات برمجة التطبيقات لديك لتتوافق جيدًا مع المصرّف:
 
@@ -743,9 +743,9 @@ function useOptimizedSearch(items: Item[], searchTerm: string) {
 }
 ```
 
-## Measuring and verifying (قياس الأداء)
+## Measuring and verifying (قياس الأداء والتحقّق منه)
 
-### Before and after comparison (مقارنة)
+### Before and after comparison (مقارنة قبل/بعد)
 
 ```typescript
 // performance-comparison.ts - Script to measure compiler impact
@@ -886,9 +886,9 @@ ${this.generateRecommendations(improvement)}
 }
 ```
 
-## Phasing out optimizations (الإزالة التدريجية)
+## Phasing out optimizations (الإزالة التدريجية للتحسينات)
 
-### Removing manual optimizations (التحسينات اليدوية)
+### Removing manual optimizations (استراتيجية إزالة التحسينات اليدوية)
 
 ```typescript
 // migration-helper.ts - Tools to help remove manual optimizations
@@ -1001,9 +1001,9 @@ function createOptimizationRemovalCodemod() {
 }
 ```
 
-## Advanced compiler setup (إعداد متقدّم)
+## Advanced compiler setup (إعداد متقدّم للمصرّف)
 
-### Custom optimization profiles (ملفات مخصّصة)
+### Custom optimization profiles (ملفات تعريف تحسين مخصّصة)
 
 ```javascript
 // Advanced compiler configuration for different environments
@@ -1068,9 +1068,9 @@ module.exports = {
 };
 ```
 
-## Troubleshooting common issues (استكشاف المشكلات)
+## Troubleshooting common issues (استكشاف المشكلات الشائعة وإصلاحها)
 
-### Debugging compiled components (تنقيح المكوّنات)
+### Debugging compiled components (تنقيح المكوّنات المصرَّفة)
 
 ```typescript
 // Development utilities for debugging compiler output

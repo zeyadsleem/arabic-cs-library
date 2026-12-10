@@ -21,7 +21,7 @@ title: "React مع TypeScript"
 - تهيئة بيئات تطوير مُحسّنة لتطوير React مع TypeScript
 - كتابة شيفرة قابلة للصيانة تتوسّع مع فريقك وحجم تطبيقك
 
-## Appendix (الملحق)
+## Appendix (ملحق)
 
 - [أساسيات نظام الأنواع](https://stevekinney.com/courses/react-typescript/typescript-type-system-fundamentals)
 - [البرمجة على مستوى الأنواع](https://stevekinney.com/courses/react-typescript/typescript-type-level-programming)

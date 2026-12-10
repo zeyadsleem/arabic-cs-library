@@ -6,7 +6,7 @@ title: "دليل useTransition وstartTransition"
 
 يتيح لك `useTransition` و`startTransition` تأجيل تحديثات الحالة غير العاجلة، ومنعها من حجب خيط واجهة المستخدم أثناء كتابة المستخدمين أو نقرهم أو تمريرهم النشط. فبدل أن يتجمّد تطبيقك أثناء الحسابات الثقيلة، يبقى تفاعليًا بينما يجري العمل المكلف في الخلفية.
 
-## The problem: blocking updates (تحديثات تحجب الواجهة)
+## The problem: blocking updates (المشكلة: تحديثات تحجب الواجهة)
 
 قبل أن نغوص في الحل، لنفهم ما الذي نحلّه. تأمّل مكوّن البحث هذا الذي يرشّح قائمة كبيرة:
 
@@ -34,7 +34,7 @@ function SearchResults() {
 
 عندما تكتب في مربع البحث، تُطلق كل ضغطة مفتاح عملية ترشيح مكلفة تحجب واجهة المستخدم. ويبدو حقل الإدخال بطيئًا لأن React لا يستطيع تحديث قيمته حتى يكتمل الترشيح. وليست هذه تمامًا التجربة السلسة التي يتوقّعها مستخدموك.
 
-## The role of `useTransition` (دور الخُطّاف)
+## The role of `useTransition` (دور `useTransition`)
 
 يمنحك `useTransition` طريقة لتعليم تحديثات بأنها «انتقالات» — تحديثات غير عاجلة يمكن أن يقاطعها عمل أهم:
 
@@ -80,7 +80,7 @@ function SearchResults() {
 
 يتحدّث حقل الإدخال فورًا بينما يجري الترشيح المكلف في الخلفية. وإن واصل المستخدم الكتابة، سيقاطع React الترشيح الجاري ليعالج الإدخال الجديد.
 
-## Inside the `useTransition` hook (تعمّق في الخُطّاف)
+## Inside the `useTransition` hook (تعمّق في خُطّاف `useTransition`)
 
 يعيد خُطّاف `useTransition` زوجًا من عنصرين:
 
@@ -105,7 +105,7 @@ function FilteredList() {
 }
 ```
 
-### The startTransition function (الدالة)
+### The startTransition function (الدالة startTransition)
 
 دالة تغلّف تحديثات الحالة التي تريد تعليمها كانتقالات:
 
@@ -125,7 +125,7 @@ const handleExpensiveUpdate = (newData) => {
 
 تُجمَّع تحديثات الحالة المتعددة داخل `startTransition` معًا في انتقال واحد قابل للمقاطعة.
 
-## Standalone startTransition (الدالة المستقلة)
+## Standalone startTransition (الدالة startTransition المستقلة)
 
 لا تحتاج دائمًا إلى حالة `isPending`. وفي الحالات التي تريد فيها فقط تعليم التحديثات بأنها غير عاجلة، استورد `startTransition` مباشرةً:
 
@@ -168,7 +168,7 @@ function TabContainer() {
 
 ## Real patterns (أنماط واقعية)
 
-### Search with debouncing (بحث مع التخميد)
+### Search with debouncing (بحث مع التخميد (debouncing))
 
 اجمع الانتقالات مع التخميد للحصول على أداء بحث أفضل:
 
@@ -217,7 +217,7 @@ function AdvancedSearch() {
 }
 ```
 
-### Data visualization updates (تصوّر البيانات)
+### Data visualization updates (تحديثات تصوّر البيانات)
 
 مثالي للرسوم والمخططات التي تحتاج إعادة حسابات مكلفة:
 
@@ -249,11 +249,11 @@ function DataDashboard() {
 }
 ```
 
-## When not to use transitions (متى تتجنّبها)
+## When not to use transitions (متى لا تستخدم الانتقالات)
 
 ليست الانتقالات هي الجواب دائمًا. تجنّبها في:
 
-### Critical user response (استجابة حرجة)
+### Critical user response (استجابة المستخدم الحرجة)
 
 لا تؤجّل التحديثات التي تقدّم استجابة فورية لأفعال المستخدم:
 
@@ -293,7 +293,7 @@ const handleNavigation = (route: string) => {
 };
 ```
 
-### Small fast updates (تحديثات صغيرة)
+### Small fast updates (التحديثات الصغيرة السريعة)
 
 في تغييرات الحالة التافهة، تضيف الانتقالات تعقيدًا بلا داعٍ:
 
@@ -371,7 +371,7 @@ function OptimizedSearch() {
 
 تحويل المكوّنات القائمة لاستخدام الانتقالات:
 
-### Step 1: find the heavy operations (العمليات المكلفة)
+### Step 1: find the heavy operations (الخطوة 1: حدّد العمليات المكلفة)
 
 ابحث عن العمليات التي تسبّب تجمّدًا ملحوظًا في الواجهة:
 
@@ -380,7 +380,7 @@ function OptimizedSearch() {
 - تحديثات DOM ثقيلة
 - معالجة البيانات
 
-### Step 2: split the state (افصل الحالة)
+### Step 2: split the state (الخطوة 2: افصل الحالة)
 
 افصل التحديثات الفورية عن المكلفة:
 
@@ -396,7 +396,7 @@ const [query, setQuery] = useState('');
 const [results, setResults] = useState([]);
 ```
 
-### Step 3: add transitions gradually (تدريجيًا)
+### Step 3: add transitions gradually (الخطوة 3: أضف الانتقالات تدريجيًا)
 
 ابدأ بأكثر المكوّنات إشكالًا:
 
@@ -413,13 +413,13 @@ function DataTable() {
 }
 ```
 
-### Step 4: measure and iterate (قِس وكرّر)
+### Step 4: measure and iterate (الخطوة 4: قِس وكرّر)
 
 استخدم تنميق الأداء للتحقق من التحسينات والعثور على هدف التحسين التالي.
 
 ## Common pitfalls (مزالق شائعة)
 
-### Stale closures (الإغلاقات القديمة)
+### Stale closures (الإغلاقات القديمة في الانتقالات)
 
 احترس من الإغلاقات (closures) داخل `startTransition`:
 
@@ -440,7 +440,7 @@ const handleUpdate = () => {
 };
 ```
 
-### Transitions do not speed code up (لا تجعلها أسرع)
+### Transitions do not speed code up (الانتقالات لا تجعل الشيفرة أسرع)
 
 لا تُسرّع الانتقالات شيفرتك بسحر — إنها فقط تمنع الشيفرة البطيئة من حجب التحديثات العاجلة:
 

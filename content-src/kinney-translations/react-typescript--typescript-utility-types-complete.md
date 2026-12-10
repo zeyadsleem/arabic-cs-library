@@ -4,7 +4,7 @@ title: "دليل أنواع الأدوات (Utility Types)"
 
 يوفر TypeScript كنزًا من أنواع الأدوات المدمجة التي تجنبك كتابة تحويلات الأنواع (type transformations). اعتبرها المكتبة القياسية على مستوى الأنواع — أدوات جاهزة للتعاملات الشائعة. لنتعرف على كل نوع أداة ونتعلم كيفية إنشاء أنواعنا الخاصة.
 
-## Object utilities (أدوات الكائنات)
+## Object utilities (أدوات التعامل مع الكائنات)
 
 ### Partial&lt;T&gt; (كل الخصائص اختيارية)
 
@@ -112,7 +112,7 @@ const userCache: Cache<User> = {
 };
 ```
 
-## Property picking utilities (اختيار الخصائص)
+## Property picking utilities (أدوات اختيار الخصائص)
 
 ### Pick&lt;T, K&gt; (اختيار خصائص)
 
@@ -157,7 +157,7 @@ function sanitizeUser(user: User): Omit<User, 'password'> {
 }
 ```
 
-## Union utilities (أدوات الاتحادات)
+## Union utilities (أدوات التعامل مع الاتحادات)
 
 ### Exclude&lt;T, U&gt; (استبعاد من الاتحاد)
 
@@ -330,7 +330,7 @@ function factory<T extends new (...args: any[]) => any>(Constructor: T): Instanc
 }
 ```
 
-## String utilities (أدوات السلاسل)
+## String utilities (أدوات التعامل مع السلاسل)
 
 ### Uppercase&lt;T&gt; (أحرف كبيرة)
 
@@ -401,9 +401,9 @@ type FetchedUser = Awaited<ReturnType<typeof fetchUser>>;
 // User
 ```
 
-## React-specific utilities (أنماط React)
+## React-specific utilities (أنماط الأدوات الخاصة بـ React)
 
-### Component prop utilities (خصائص المكوّن)
+### Component prop utilities (أدوات خصائص المكوّن)
 
 ```typescript
 // Extract props from any component
@@ -422,7 +422,7 @@ type FlexibleButton = Optional<ButtonProps, 'disabled' | 'onClick'>;
 // { label: string; disabled?: boolean; onClick?: () => void; }
 ```
 
-### Handler types (معالجات الأحداث)
+### Handler types (أنواع معالجات الأحداث)
 
 ```typescript
 // Extract event type from handler
@@ -437,7 +437,7 @@ type Handler<E> = (event: E) => void;
 type MouseHandler = Handler<React.MouseEvent>;
 ```
 
-## Custom utility types (أدوات مخصّصة)
+## Custom utility types (أنواع الأدوات المخصصة)
 
 ### DeepPartial (جزئي متداخل)
 
@@ -635,7 +635,7 @@ type ThemedButton = WithTheme<ButtonProps>;
 // { label: string; onClick: () => void; theme?: ThemeProps['theme']; }
 ```
 
-## Type guards with utilities (حارسات الأنواع)
+## Type guards with utilities (حارسات الأنواع مع الأدوات)
 
 ```typescript
 // Create type guards for utility types
@@ -662,7 +662,7 @@ function processUser(user: Partial<User> | User) {
 
 ## Performance considerations (اعتبارات الأداء)
 
-### Avoid deep nesting (التداخل العميق)
+### Avoid deep nesting (تجنّب التداخل العميق)
 
 ```typescript
 // ❌ Can be slow
@@ -678,7 +678,7 @@ type LimitedDepth<T, D extends number = 3> = D extends 0
 type Prev = [never, 0, 1, 2, 3];
 ```
 
-### Use type aliases (أسماء الأنواع)
+### Use type aliases (استخدم أسماء الأنواع (Aliases))
 
 ```typescript
 // ✅ Good: Reusable and clear
@@ -690,9 +690,9 @@ function update(data: Partial<Omit<User, 'id'>>) {}
 function display(user: Pick<User, 'id' | 'name' | 'email'>) {}
 ```
 
-## Best practices (أفضل الممارسات)
+## Best practices (أفضل الممارسات {#best-practices})
 
-### Compose for clarity (اجمع للوضوح)
+### Compose for clarity (اجمع من أجل الوضوح)
 
 ```typescript
 // Instead of complex inline types
@@ -706,7 +706,7 @@ type UserFormData2 = {
 };
 ```
 
-### Domain-specific utilities (أدوات المجال)
+### Domain-specific utilities (أنشئ أدوات خاصة بالمجال)
 
 ```typescript
 // Project-specific utilities
@@ -726,7 +726,7 @@ type Identifiable<T> = T & {
 };
 ```
 
-### Document complex utilities (وثّق الأدوات)
+### Document complex utilities (وثّق الأدوات المعقدة)
 
 ```typescript
 /**

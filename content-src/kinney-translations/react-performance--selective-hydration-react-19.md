@@ -6,7 +6,7 @@ title: "الترطيب الانتقائي في تطبيقات React الحديث
 
 تخيّل الترطيب كملء حوض سباحة: فبدلًا من انتظار امتلاء الحوض بأكمله قبل أن يسبح أحد، يتيح لك الترطيب الانتقائي أن يقفز الناس إلى الطرف الضحل بينما لا يزال الطرف العميق يمتلئ. تصبح مكوّناتك الحرجة تفاعلية فورًا، بينما تُرطَّب المكوّنات الأقل أهمية على وتيرتها.
 
-## What is selective hydration? (الترطيب الانتقائي)
+## What is selective hydration? (ما الترطيب الانتقائي؟)
 
 الترطيب التقليدي كل شيء أو لا شيء. يجب أن يُرطَّب تطبيق React بأكمله قبل أن يصبح أي جزء منه تفاعليًا — حتى لو كان المستخدمون مهتمين بنقر زر واحد فقط في أعلى الشاشة. يخلق هذا تجارب محبطة ينقر فيها المستخدمون أشياء تبدو تفاعلية لكنها لا تستجيب لأن JavaScript لم ينتهِ من التحميل والتنفيذ.
 
@@ -19,7 +19,7 @@ title: "الترطيب الانتقائي في تطبيقات React الحديث
 
 والفكرة الجوهرية؟ ليست كل أجزاء واجهتك متساوية الأهمية عند التحميل الأول للصفحة.
 
-## How it works inside (كيف يعمل)
+## How it works inside (كيف يعمل الترطيب الانتقائي من الداخل)
 
 قدّم React 18 قدرات تزامنية تتيح الترطيب الانتقائي عبر حدود `Suspense`. وإليك السحر:
 
@@ -45,11 +45,11 @@ function App() {
 
 حين يحاول المستخدم التفاعل مع مكوّن لم يُرطَّب بعد، يعطي React الأولوية تلقائيًا لترطيب ذلك المكوّن أولًا. الأمر كأن لديك نادلًا ذكيًا يجلب المقبّلات لك قبل حلوى رفيقك على الطاولة، حتى لو كانت الحلوى قد طُلبت أولًا.
 
-## Setting it up (الإعداد)
+## Setting it up (إعداد الترطيب الانتقائي)
 
 لنبنِ مثالًا واقعيًا. تخيّل صفحة منتج في متجر إلكتروني بأقسام متعددة متمايزة لها أولويات مختلفة.
 
-### Basic setup with `Suspense` (الإعداد الأساسي)
+### Basic setup with `Suspense` (الإعداد الأساسي باستخدام حدود `Suspense`)
 
 ```typescript
 import { Suspense, lazy } from 'react';
@@ -95,7 +95,7 @@ function ProductPage({ productId }: { productId: string }) {
 }
 ```
 
-### Priority from user interaction (الأولوية الذكية)
+### Priority from user interaction (الأولوية الذكية مع تفاعلات المستخدم)
 
 هنا يتألق الترطيب الانتقائي حقًا. حين يتفاعل المستخدمون مع المكوّنات، يرفع React أولوية ترطيبها تلقائيًا:
 
@@ -131,9 +131,9 @@ function ProductPage({ productId }: { productId: string }) {
 }
 ```
 
-## Advanced patterns (أنماط متقدمة)
+## Advanced patterns (أنماط متقدمة واستخدامات واقعية)
 
-### Progressive enhancement with feature detection (التحسين التدريجي)
+### Progressive enhancement with feature detection (التحسين التدريجي مع اكتشاف الميزات)
 
 لا تحتاج كل الميزات إلى أن تكون تفاعلية فورًا. يمكنك تحسين واجهتك تدريجيًا:
 
@@ -170,7 +170,7 @@ function SearchBar() {
 }
 ```
 
-### Data-driven selective hydration (المعتمد على البيانات)
+### Data-driven selective hydration (الترطيب الانتقائي المعتمد على البيانات)
 
 أحيانًا تعتمد أولوية الترطيب على البيانات نفسها:
 
@@ -216,9 +216,9 @@ function Dashboard({ widgets }: { widgets: Widget[] }) {
 }
 ```
 
-## Common pitfalls (المزالق الشائعة)
+## Common pitfalls (المزالق الشائعة وكيفية تجنّبها)
 
-### Over-wrapping with Suspense (الإفراط في التغليف)
+### Over-wrapping with Suspense (الإفراط في تغليف المكوّنات بـ Suspense)
 
 لا تغلّف كل مكوّن على حدة بـ Suspense. فهذا يخلق عبئًا إضافيًا غير ضروري:
 
@@ -250,7 +250,7 @@ function ProductCard({ product }) {
 }
 ```
 
-### Forgetting error boundaries (حدود الأخطاء)
+### Forgetting error boundaries (نسيان حدود الأخطاء)
 
 اقرن Suspense دائمًا بمعالجة أخطاء مناسبة:
 
@@ -272,7 +272,7 @@ function SafeSelectiveComponent({ data }: { data: unknown }) {
 }
 ```
 
-### Inconsistent loading fallbacks (حالات غير متسقة)
+### Inconsistent loading fallbacks (حالات التحميل البديلة غير المتسقة)
 
 تأكّد من أن حالات الهياكل العظمية لديك تطابق أبعاد المحتوى الفعلي:
 
@@ -293,7 +293,7 @@ function ProductListSkeleton() {
 }
 ```
 
-## Benefits and tradeoffs (المقايضات)
+## Benefits and tradeoffs (مزايا الأداء والمقايضات)
 
 ### The good news (الأخبار السارة)
 
@@ -313,7 +313,7 @@ function ProductListSkeleton() {
 - **حدود الأخطاء تصبح حرجة** لتجربة مستخدم جيدة
 - **الاختبار يصبح أكثر تعقيدًا** مع التحميل غير المتزامن
 
-## When to use it (متى تستخدمه)
+## When to use it (متى تستخدم الترطيب الانتقائي)
 
 يعمل الترطيب الانتقائي أفضل ما يعمل عندما يكون لديك:
 

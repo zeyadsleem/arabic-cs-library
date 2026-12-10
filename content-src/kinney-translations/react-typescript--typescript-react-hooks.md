@@ -4,11 +4,11 @@ title: "خُطّافات React مع TypeScript"
 
 تمكّن خُطّافات React مع TypeScript معًا من أنماط قويّة للغاية، لكنّها تأتي أيضًا مع تحدّيات فريدة في تحديد الأنواع. يغطّي هذا الدليل كل شيء من تحديد أنواع الخُطّافات الأساسيّة إلى أنماط الخُطّافات المخصّصة المتقدّمة التي ستستخدمها في تطبيقات الإنتاج.
 
-## useState, typed correctly (ضبط الأنواع)
+## useState, typed correctly (useState: ضبط الأنواع على نحو صحيح)
 
 أكثر الخُطّافات شيوعًا يحتاج إلى تحديد دقيق للأنواع من أجل الحالات المعقّدة.
 
-### Basic useState patterns (الأنماط الأساسية)
+### Basic useState patterns (الأنماط الأساسية لـ useState)
 
 ```typescript
 import { useState } from 'react';
@@ -39,7 +39,7 @@ function Component() {
 }
 ```
 
-### Complex state patterns (الحالة المعقّدة)
+### Complex state patterns (أنماط الحالة المعقّدة)
 
 ```typescript
 // Union types for state
@@ -86,7 +86,7 @@ function Counter() {
 }
 ```
 
-### State initialization (تهيئة الحالة)
+### State initialization (أنماط تهيئة الحالة)
 
 ```typescript
 // Lazy initial state for expensive computations
@@ -124,11 +124,11 @@ function useStateWithStorage<T>(
 }
 ```
 
-## useReducer, type-safe state (إدارة الحالة)
+## useReducer, type-safe state (useReducer: إدارة حالة آمنة الأنواع)
 
 لمعالجة منطق الحالة المعقّد، يوفّر useReducer مع TypeScript أمانًا ممتازًا في الأنواع.
 
-### The basic pattern (النمط الأساسي)
+### The basic pattern (النمط الأساسي لـ useReducer)
 
 ```typescript
 import { useReducer } from 'react';
@@ -183,7 +183,7 @@ function Counter() {
 }
 ```
 
-### Advanced patterns (أنماط متقدّمة)
+### Advanced patterns (أنماط useReducer المتقدّمة)
 
 ```typescript
 // Generic reducer for CRUD operations
@@ -251,11 +251,11 @@ function UserManager() {
 }
 ```
 
-## useRef beyond DOM refs (أبعد من المراجع)
+## useRef beyond DOM refs (useRef: أبعد من مراجع DOM)
 
 ولـ useRef استخدامات متعدّدة، لكلٍّ منها متطلّبات خاصّة في تحديد الأنواع.
 
-### DOM element refs (مراجع العناصر)
+### DOM element refs (مراجع عناصر DOM)
 
 ```typescript
 import { useRef, useEffect } from 'react';
@@ -294,7 +294,7 @@ function MediaPlayer() {
 }
 ```
 
-### Mutable values with useRef (القيم القابلة للتغيير)
+### Mutable values with useRef (القيم القابلة للتغيير مع useRef)
 
 ```typescript
 // Storing mutable values that don't trigger re-renders
@@ -344,7 +344,7 @@ function Timer() {
 }
 ```
 
-## useCallback and useMemo typing (تحديد الأنواع)
+## useCallback and useMemo typing (useCallback و useMemo: تحديد أنواع محسَّن)
 
 تحتاج هذه الخُطّافات إلى تحديد دقيق لأنواع اعتمادياتها وقيمها المعادة.
 
@@ -460,11 +460,11 @@ function DataProcessor({ items }: { items: DataItem[] }) {
 }
 ```
 
-## Custom hook patterns (الخُطّافات المخصّصة)
+## Custom hook patterns (أنماط الخُطّافات المخصّصة)
 
 إنشاء خُطّافات مخصّصة قابلة لإعادة الاستخدام وآمنة الأنواع.
 
-### A basic custom hook (خُطّاف أساسي)
+### A basic custom hook (خُطّاف مخصّص أساسي)
 
 ```typescript
 // Simple custom hook with proper return type
@@ -494,7 +494,7 @@ function useToggle(initialValue = false): [boolean, () => void, (value: boolean)
 }
 ```
 
-### Generic custom hooks (خُطّافات عامة)
+### Generic custom hooks (خُطّافات مخصّصة عامة)
 
 ```typescript
 // Generic fetch hook
@@ -550,7 +550,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### Advanced patterns (أنماط متقدّمة)
+### Advanced patterns (أنماط الخُطّافات المخصّصة المتقدّمة)
 
 ```typescript
 // Hook with configuration options
@@ -600,7 +600,7 @@ function useAsync<T>(asyncFunction: () => Promise<T>, options: UseAsyncOptions<T
 }
 ```
 
-## useImperativeHandle (كشف الواجهات)
+## useImperativeHandle (useImperativeHandle: كشف واجهات المكوّنات)
 
 إنشاء واجهات للمكوّنات بأنواع دقيقة.
 
@@ -708,7 +708,7 @@ function App() {
 }
 ```
 
-## useContext with TypeScript (مع TypeScript)
+## useContext with TypeScript (useContext مع TypeScript)
 
 أنماط سياق آمنة الأنواع للحالة العامة.
 
@@ -787,7 +787,7 @@ const [ThemeProvider, useTheme] = createContextWithHook<{
 }>('Theme');
 ```
 
-## Composing hooks (تركيب الخُطّافات)
+## Composing hooks (أنماط تركيب الخُطّافات)
 
 تركيب الخُطّافات للحصول على وظائف معقّدة.
 
@@ -838,9 +838,9 @@ function useConditionalFeature(enabled: boolean) {
 }
 ```
 
-## Best practices (أفضل الممارسات)
+## Best practices (أفضل الممارسات {#best-practices})
 
-### What to do (ما ينبغي فعله)
+### What to do (ما ينبغي فعله ✅)
 
 ```typescript
 // ✅ Type state explicitly when needed
@@ -861,7 +861,7 @@ function useAsync<T>(asyncFn: () => Promise<T>) {}
 function useApi(): { data: Data | null; loading: boolean } {}
 ```
 
-### What to avoid (ما ينبغي تجنّبه)
+### What to avoid (ما ينبغي تجنّبه ❌)
 
 ```typescript
 // ❌ Don't use any for hook state

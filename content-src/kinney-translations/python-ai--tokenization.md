@@ -319,7 +319,7 @@ def debug_tokenization(tokenizer, text):
                                        if id in tokenizer.all_special_ids]}")
 ```
 
-## Conclusion (الخاتمة)
+## Conclusion (Conclusion (الخاتمة) {#conclusion})
 
 الـ tokenization هو أساس جميع مهام معالجة اللغة الطبيعية. وفهم كيف يتحوّل النص إلى أرقام، وكيف يعمل الـ padding والـ attention masks، وكيف تتصرّف الـ tokenizers المختلفة يساعدك على تنقيح المشكلات وتحسين الأداء وبناء تطبيقات أكثر تطورًا. فكل سلسلة نصية يعالجها نموذج لغوي تمرّ بهذا التحوّل الحاسم من نص مقروء بشريًا إلى **tensors (موتّرات)** جاهزة للنموذج.
 

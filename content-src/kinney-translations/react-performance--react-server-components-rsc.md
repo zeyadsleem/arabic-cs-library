@@ -6,7 +6,7 @@ title: "مكوّنات الخادم في React (React Server Components)"
 
 إذا كنت تصارع أحجام الحزم، أو بطء التحميل الأولي، أو تعقيد إدارة حالة الخادم، فإن RSC تقدّم لك طريقًا واعدًا. سنستكشف ما هي مكوّنات الخادم، وكيف تختلف عن الأساليب التقليدية، والأهم من ذلك: متى وكيف تستخدمها بفعالية في تطبيقاتك على React 19.
 
-## What are React Server Components? (مكوّنات الخادم)
+## What are React Server Components? (ما مكوّنات الخادم في React؟)
 
 تعمل مكوّنات الخادم في React على الخادم حصريًا ولا تُرطَّب على العميل أبدًا. وتستطيع الوصول مباشرةً إلى قاعدة بياناتك، أو نظام الملفات، أو أي واجهات API خاصة بالخادم، من دون المخاوف الأمنية أو تضخّم الحزمة الذي يأتي مع شيفرة جهة العميل. وعندما يُصيّر مكوّن الخادم، يُسلسل React خرجه ويبثّه إلى العميل بصيغة خاصة يمكن دمجها بسلاسة مع مكوّنات العميل لديك.
 
@@ -19,11 +19,11 @@ title: "مكوّنات الخادم في React (React Server Components)"
 - **وصول مباشر إلى الخادم**: لا حاجة إلى طبقة API للبيانات الخاصة بالخادم
 - **إلغاء الحزمة**: الاعتمادات الخاصة بالخادم لا تصل إلى العميل أبدًا
 
-## Server versus client components (المقارنة عمليًا)
+## Server versus client components (مكوّنات الخادم مقابل مكوّنات العميل عمليًا)
 
 لنبدأ بمثال عملي. تخيّل أنك تبني صفحة منتج تحتاج إلى جلب بيانات من قاعدة بياناتك وعرض سلة تسوّق تفاعلية.
 
-### The classic approach (كل شيء على العميل)
+### The classic approach (كل شيء على جهة العميل)
 
 ```typescript
 // ❌ Everything runs on the client
@@ -59,7 +59,7 @@ export default function ProductPage({ productId }: { productId: string }) {
 - بنى بيانات مكررة بين الخادم والعميل
 - نقطة نهاية API تُحتاج فقط للجسر بين بيانات الخادم والعميل
 
-### The server component approach (مكوّنات الخادم)
+### The server component approach (أسلوب مكوّنات الخادم)
 
 ```typescript
 // ✅ Server Component - runs only on the server
@@ -121,7 +121,7 @@ export function AddToCartButton({ productId }: { productId: string }) {
 - حزمة عميل أصغر، فلا يُرسَل إلى العميل إلا `AddToCartButton`
 - تحسين محركات البحث وأداء الرسم الأولي
 
-## The use client directive (التوجيه)
+## The use client directive (توجيه «use client» في المكوّنات)
 
 توجيه `'use client'` هو اختيارك الصريح للتصيير على جهة العميل. فافتراضيًا تكون المكوّنات مكوّنات خادم في الأطر التي تدعم RSC مثل موجّه التطبيقات في Next.js (Next.js App Router).
 
@@ -178,9 +178,9 @@ export function InteractiveChart({ data }: { data: AnalyticsData }) {
 >
 > بمجرد إضافة `'use client'` إلى مكوّن، يصبح كل أبنائه مكوّنات عميل أيضًا. فصمّم حدود مكوّناتك بعناية لتقليل ما يحتاج إلى العمل على العميل.
 
-## Common patterns (أنماط شائعة)
+## Common patterns (أنماط شائعة وأفضل الممارسات)
 
-### Pattern 1: server wrapper with client islands (غلاف الخادم وجزر العميل)
+### Pattern 1: server wrapper with client islands (النمط 1: غلاف مكوّن خادم مع جزر عميل)
 
 أبقِ مكوّنات الخادم في المستوى الأعلى، وأضف مكوّنات العميل فقط حيث تدعو الحاجة:
 
@@ -204,7 +204,7 @@ export default async function PostPage({ slug }: { slug: string }) {
 }
 ```
 
-### Pattern 2: streaming with `Suspense` (البثّ)
+### Pattern 2: streaming with `Suspense` (النمط 2: البثّ باستخدام `Suspense`)
 
 تعمل مكوّنات الخادم بانسجام تام مع Suspense في React لبثّ المحتوى فور توفّره:
 
@@ -238,7 +238,7 @@ async function AnalyticsChart() {
 }
 ```
 
-### Pattern 3: progressive enhancement (التحسين التدريجي)
+### Pattern 3: progressive enhancement (النمط 3: التحسين التدريجي)
 
 تتفوّق مكوّنات الخادم في التحسين التدريجي، أي بناء تجارب تعمل بلا JavaScript ثم تتحسّن به:
 
@@ -275,7 +275,7 @@ export function FilterControls({ category }: { category: string }) {
 }
 ```
 
-## Performance benefits and tradeoffs (المقايضات)
+## Performance benefits and tradeoffs (فوائد الأداء والمقايضات)
 
 ### The upside (الجانب الجيّد)
 
@@ -297,11 +297,11 @@ export function FilterControls({ category }: { category: string }) {
 
 **دعم محدود من المنظومة**: ليست كل مكتبات React تعمل مع مكوّنات الخادم بعد.
 
-## A real migration strategy (استراتيجية الانتقال)
+## A real migration strategy (استراتيجية الانتقال في العالم الحقيقي)
 
 إذا كنت تفكّر في تبنّي RSC لتطبيق قائم، فإليك مقاربة عملية:
 
-### Phase 1: pick candidates (تحديد المرشّحين)
+### Phase 1: pick candidates (المرحلة 1: تحديد المرشّحين لمكوّنات الخادم)
 
 ابحث عن المكوّنات التي:
 
@@ -330,7 +330,7 @@ function BlogPost({ slug }: { slug: string }) {
 }
 ```
 
-### Phase 2: extract client islands (جزر العميل)
+### Phase 2: extract client islands (المرحلة 2: استخراج جزر العميل)
 
 حدّد الأجزاء التفاعلية وافصلها:
 
@@ -360,7 +360,7 @@ function LikeButton({ postId, initialLikes }: { postId: string; initialLikes: nu
 }
 ```
 
-### Phase 3: expand gradually (التوسيع التدريجي)
+### Phase 3: expand gradually (المرحلة 3: توسيع مكوّنات الخادم تدريجيًا)
 
 بعد أن تألف هذه الأنماط، انقل مزيدًا من المكوّنات إلى الخادم تدريجيًا:
 
@@ -368,9 +368,9 @@ function LikeButton({ postId, initialLikes }: { postId: string; initialLikes: nu
 - المكوّنات كثيفة البيانات (لوحات المعلومات، والتقارير، وقوائم المنتجات)
 - الصفحات الحسّاسة لتحسين محركات البحث (صفحات الهبوط، ومنشورات المدوّنات، وصفحات المنتجات)
 
-## Common pitfalls (مزالق شائعة)
+## Common pitfalls (مزالق شائعة وكيف تتجنّبها)
 
-### Pitfall 1: prop serialization limits (تسلسل الخصائص)
+### Pitfall 1: prop serialization limits (المزلق 1: حدود تسلسل الخصائص)
 
 لا تستطيع مكوّنات الخادم تمرير إلا بيانات قابلة للتسلسل إلى مكوّنات العميل:
 
@@ -388,7 +388,7 @@ function ClientComponent({ data }: { data: SerializableData }) {
 }
 ```
 
-### Pitfall 2: too many client components (الإفراط في العميل)
+### Pitfall 2: too many client components (المزلق 2: الإفراط في مكوّنات العميل)
 
 لا تضع `'use client'` على كل شيء احتياطًا:
 
@@ -418,7 +418,7 @@ export default function Page() {
 }
 ```
 
-### Pitfall 3: mixed imports (خلط الاستيرادات)
+### Pitfall 3: mixed imports (المزلق 3: خلط الاستيرادات)
 
 احترس من استيراد شيفرة خاصة بالخادم داخل مكوّنات العميل:
 
@@ -443,7 +443,7 @@ function ClientComponent({ data }: { data: User }) {
 }
 ```
 
-## When to use server components (متى تستخدمها)
+## When to use server components (متى تستخدم مكوّنات الخادم)
 
 تتألّق مكوّنات الخادم حين:
 

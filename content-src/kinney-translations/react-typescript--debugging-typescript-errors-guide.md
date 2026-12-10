@@ -6,11 +6,11 @@ title: "دليل تصحيح أخطاء TypeScript"
 
 فكّر في أخطاء TypeScript على أنها صديقٌ مُفرط في المضاهرة إنما يحاول مساعدتك فعلًا. قد يكون كثير الكلام ومُزعجًا أحيانًا، لكنه يشير غالبًا بضبطٍ إلى ما الخطأ—كل ما تحتاجه أن تعرف كيف تُصغي.
 
-## Reading TypeScript errors (فهم اللغة)
+## Reading TypeScript errors (فهم لغة أخطاء TypeScript)
 
 قبل الخوض في أخطاء بعينها، لنفهم كيف يوصل TypeScript المشكلات إليك.
 
-### Anatomy of an error (تشريح الخطأ)
+### Anatomy of an error (تشريح خطأ TypeScript)
 
 ```typescript
 // Let's trigger a complex error
@@ -51,7 +51,7 @@ processUser(user);
 3. **لماذا وقع**: «Types of property 'role' are incompatible»
 4. **المشكلة بعينها**: النوع '«user»' غير قابل للإسناد إلى النوع '«admin»'
 
-### Reading complex type errors (أخطاء معقّدة)
+### Reading complex type errors (قراءة أخطاء الأنواع المعقّدة)
 
 ```typescript
 // A more complex example
@@ -89,7 +89,7 @@ updateConfig({} as Config, {
 
 **نصيحة محترفين**: ابدأ من أعمق خطأ وتقدّم نحو الخارج. هنا، `123` رقم، بينما `username` يتوقّع نصًّا (string).
 
-## Common React errors (الأخطاء الشائعة)
+## Common React errors (الأخطاء الشائعة في React مع TypeScript)
 
 لنتعامل مع الأخطاء التي ستواجهها أكثر من غيرها في تطوير React.
 
@@ -209,7 +209,7 @@ type CardProps = {
 } & React.ComponentPropsWithoutRef<'div'>;
 ```
 
-## Event handler errors (معالجات الأحداث)
+## Event handler errors (أخطاء معالجات الأحداث)
 
 معالجات الأحداث مصدرٌ شائع لاستفزاز TypeScript.
 
@@ -253,7 +253,7 @@ function Button() {
 }
 ```
 
-### Form event type errors (أحداث النماذج)
+### Form event type errors (أخطاء أنواع أحداث النماذج)
 
 ```typescript
 // ❌ Common form errors
@@ -287,7 +287,7 @@ function Form() {
 }
 ```
 
-## Generic component errors (المكوّنات العامة)
+## Generic component errors (أخطاء المكوّنات العامة)
 
 قد تُنتج الأنواع العامة (generics) من أويلر الأخطاء أكثر إرباكًا.
 
@@ -444,7 +444,7 @@ function useFormField(name?: string) {
 }
 ```
 
-## async errors (أخطاء async و Promise)
+## async errors (أخطاء `async` و `Promise`)
 
 تحتاج العمليات غير المتزامنة (async) في مكوّنات React إلى معالجة خاصة.
 
@@ -481,11 +481,11 @@ const UserProfile = lazy(async () => {
 });
 ```
 
-## Advanced debugging techniques (تقنيات متقدّمة)
+## Advanced debugging techniques (تقنيات التصحيح المتقدّمة)
 
 حين لا تفشل الحلول البسيطة بل لا تكفي، استخدم هذه القنوات المتقدّمة.
 
-### Diagnosing with type assertions (التأكيدات النوعية)
+### Diagnosing with type assertions (التشخيص عبر التأكيدات النوعية)
 
 ```typescript
 // Temporary type assertions for debugging
@@ -512,7 +512,7 @@ function ComplexComponent({ data }: { data: unknown }) {
 }
 ```
 
-### Type probes for diagnosis (مُحدِّدات الأنواع)
+### Type probes for diagnosis (استخدام مُحدِّدات الأنواع للتشخيص)
 
 ```typescript
 // Create detailed type guards
@@ -554,7 +554,7 @@ function UserCard({ data }: { data: unknown }) {
 }
 ```
 
-### Extracting complex types (استخراج الأنواع)
+### Extracting complex types (استخراج الأنواع المعقّدة)
 
 ```typescript
 // When types get too complex, extract and simplify
@@ -571,11 +571,11 @@ const debugProps: ButtonProps = {
 };
 ```
 
-## Decoding error messages (فكّ التشفير)
+## Decoding error messages (فكّ تشفير رسائل الأخطاء)
 
 إليك مُفكِّكًا للأنماط الشائعة من أخطاء TypeScript:
 
-### Type '…' is not assignable to type 'never' (النوع '…' غير قابل للإسناد إلى نوع 'never')
+### Type '…' is not assignable to type 'never' («النوع '…' غير قابل للإسناد إلى نوع 'never'»)
 
 ```typescript
 // This usually means impossible state
@@ -597,7 +597,7 @@ function handleStatus(status: Status) {
 }
 ```
 
-### Object is possibly 'null' or 'undefined' (الكائن قد يكون 'null' أو 'undefined')
+### Object is possibly 'null' or 'undefined' («الكائن قد يكون 'null' أو 'undefined'»)
 
 ```typescript
 // ❌ Causes error
@@ -623,7 +623,7 @@ function DisplayUser({ user }: { user: User | null }) {
 }
 ```
 
-### Expected X arguments, but got Y (كان يُتوقّع X من المعاملات، لكن وصل Y)
+### Expected X arguments, but got Y («كان يُتوقّع X من المعاملات، لكن وصل Y»)
 
 ```typescript
 // ❌ Common with array methods
@@ -640,9 +640,9 @@ const doubled = numbers.map(n => parseInt(n.toString()));
 <button onClick={() => doSomething('arg')} />
 ```
 
-## Tools for better messages (أدوات رسائل أفضل)
+## Tools for better messages (أدوات لرسائل أخطاء أفضل)
 
-### An error translator (مترجم الأخطاء)
+### An error translator (مترجم أخطاء TypeScript)
 
 ```typescript
 // Use the @typescript/error-translator
@@ -651,7 +651,7 @@ const doubled = numbers.map(n => parseInt(n.toString()));
 // Or use online: https://ts-error-translator.vercel.app/
 ```
 
-### A custom reporter (مُبلِّغ مخصّص)
+### A custom reporter (مُبلِّغ أخطاء مخصّص)
 
 ```typescript
 // Create your own error formatter
@@ -672,7 +672,7 @@ class TypeScriptErrorFormatter {
 }
 ```
 
-### IDE setup (إعداد IDE)
+### IDE setup (إعداد IDE من أجل رسائل أخطاء أفضل)
 
 ```json
 // .vscode/settings.json
@@ -686,9 +686,9 @@ class TypeScriptErrorFormatter {
 }
 ```
 
-## Common traps (مزالق شائعة)
+## Common traps (مزالق شائعة وحلولها)
 
-### React.FC versus functions (مقارنة React.FC)
+### React.FC versus functions (React.FC مقابل تعريف الدالة)
 
 ```typescript
 // ❌ React.FC can cause issues
@@ -735,7 +735,7 @@ type Data = Record<string, unknown>;
 type StrictData = Map<string, string>;
 ```
 
-## A debugging workflow (سير العمل)
+## A debugging workflow (سير عمل التصحيح)
 
 إليك نهجًا منهجيًا لتصحيح أخطاء TypeScript:
 

@@ -4,7 +4,7 @@ title: "مُجمِّع الويب السريع (SWC) لتطبيقات React"
 
 إن كانت أوقات بناء React لديك تبدو عالقة في الدبس، فقد حان الوقت للتعرف على SWC — مُجمِّع JavaScript المدفوع بـ Rust الذي يجعل Babel يبدو كأنه يعمل على حبة بطاطس. يحوّل SWC (Speedy Web Compiler) شيفرة JavaScript لديك ويحزمها بسرعة تصل إلى 20 ضعفًا مقارنة بالأدوات التقليدية، دون التضحية بالتحويلات التي يحتاجها تطبيق React الحديث. وسواء كنت تصارع بطء بدء خادم التطوير أو عمليات بناء الإنتاج التي تستغرق وقتًا طويلًا، يستطيع SWC إعادتك إلى إصدار الميزات بدلًا من الانتظار.
 
-## What is SWC? (ما هو SWC)
+## What is SWC? (ما هو SWC أصلًا؟)
 
 SWC مُجمِّع JavaScript/TypeScript من الجيل التالي مكتوب بـ Rust. اعتبره الشقيق الأصغر المليء بالكافيين لـ Babel — فهو يقوم بالتحويلات نفسها (JSX ← JavaScript، وES6+ الحديثة ← شيفرة متوافقة مع المتصفح، وTypeScript ← JavaScript) لكن بميزة السرعة الآتية من تنفيذه بلغة برمجة أنظمة.
 
@@ -18,11 +18,11 @@ SWC مُجمِّع JavaScript/TypeScript من الجيل التالي مكتوب
 4. **التصغير**: ضغط شيفرة يضاهي Terser أو يتفوق عليه في السرعة وحجم المخرجات
 5. **خرائط المصدر**: توليد سريع ودقيق لخرائط المصدر من أجل التنقيح
 
-## Setting up SWC with React (الإعداد مع React)
+## Setting up SWC with React (إعداد SWC مع React للتطبيق)
 
 لنبدأ بالسيناريو الأكثر شيوعًا: دمج SWC في مشروع React قائم. إن كنت تستخدم أداة مثل Vite، فربما تستخدم SWC بالفعل تحت الغطاء دون أن تدري (فـ Vite يستخدم SWC لتجميع الاعتماديات مسبقًا). لكن لنرَ كيف نضبطه صراحةً.
 
-### Installing SWC (التثبيت)
+### Installing SWC (تثبيت SWC)
 
 أولًا، لنثبّت حزم SWC اللازمة:
 
@@ -37,7 +37,7 @@ npm install -D swc-loader
 npm install -D @swc/plugin-transform-imports
 ```
 
-### Basic SWC config (الإعداد الأساسي)
+### Basic SWC config (إعداد SWC الأساسي)
 
 يستخدم SWC ملف إعداد `.swcrc` (شبيه بـ `.babelrc` في Babel). إليك إعدادًا أساسيًا لمشروع React بـ TypeScript:
 
@@ -124,9 +124,9 @@ module.exports = {
 };
 ```
 
-## SWC config for React (الإعداد الخاص)
+## SWC config for React (إعداد SWC الخاص بـ React)
 
-### JSX transform options (تحويل JSX)
+### JSX transform options (خيارات تحويل JSX)
 
 يمنحك SWC تحكمًا دقيقًا في تحويل JSX. إليك الخيارات الرئيسية لـ React:
 
@@ -161,7 +161,7 @@ module.exports = {
 >
 > استخدم إعدادات مختلفة للتطوير والإنتاج بإنشاء ملفات إعداد منفصلة والتبديل بينها حسب `NODE_ENV`.
 
-### Per-environment settings (خاصة بكل بيئة)
+### Per-environment settings (إعدادات خاصة بكل بيئة)
 
 يمكنك إنشاء إعدادات SWC منفصلة لبيئات مختلفة:
 
@@ -211,7 +211,7 @@ module.exports = {
 }
 ```
 
-## SWC versus Babel (مقارنة الأداء)
+## SWC versus Babel (SWC مقابل Babel: مقارنة الأداء)
 
 لنلقِ نظرة على بعض الأرقام الواقعية™. في مشروع React متوسط الحجم بـ TypeScript (نحو 500 مكوّن، ونحو 50 ألف سطر شيفرة)، إليك ما قد تتوقعه:
 
@@ -228,9 +228,9 @@ module.exports = {
 >
 > ستختلف النتائج لديك حسب حجم المشروع وتعقيده والعتاد. تميل المشاريع الأكبر إلى تحسينات أكثر جذرية.
 
-## Advanced SWC features (ميزات متقدمة)
+## Advanced SWC features (ميزات SWC المتقدمة لـ React)
 
-### Custom import transforms (تحويلات مخصصة)
+### Custom import transforms (تحويلات استيراد مخصصة)
 
 من الميزات القاتلة قدرة SWC على تحويل الاستيرادات، على غرار `babel-plugin-import`. هذا مفيد خاصةً لهزّ الأشجار (tree-shaking) لمكتبات واجهة كبيرة:
 
@@ -269,7 +269,7 @@ import Button from '@mui/material/Button';
 import TextField from '@mui/material/TextField';
 ```
 
-### Source map generation (خرائط المصدر)
+### Source map generation (توليد خرائط المصدر)
 
 يولّد SWC خرائط مصدر سريعة ودقيقة معًا. للتطوير، قد ترغب في خرائط مصدر مضمّنة:
 
@@ -290,7 +290,7 @@ import TextField from '@mui/material/TextField';
 }
 ```
 
-### Minifying with SWC (التصغير)
+### Minifying with SWC (التصغير باستخدام SWC)
 
 يتضمن SWC مُصغّرًا مدمجًا أسرع من Terser وينتج مخرجات مضغوطة بالمثل:
 
@@ -317,9 +317,9 @@ import TextField from '@mui/material/TextField';
 }
 ```
 
-## Real integration examples (أمثلة واقعية)
+## Real integration examples (أمثلة تكامل واقعية)
 
-### Next.js with SWC (التكامل مع Next)
+### Next.js with SWC (Next.js مع SWC)
 
 يستخدم Next.js 12+ SWC افتراضيًا، لكن يمكنك تخصيصه:
 
@@ -348,7 +348,7 @@ module.exports = {
 };
 ```
 
-### Vite with SWC (التكامل مع Vite)
+### Vite with SWC (Vite مع SWC)
 
 يستطيع Vite استخدام SWC بدلًا من esbuild للتحويلات:
 
@@ -363,7 +363,7 @@ export default defineConfig({
 });
 ```
 
-### A custom Webpack setup (إعداد مخصص)
+### A custom Webpack setup (إعداد Webpack + SWC مخصص)
 
 لإعداد webpack من الصفر محسّن لـ React:
 
@@ -419,9 +419,9 @@ module.exports = (env, argv) => {
 };
 ```
 
-## Pitfalls and tradeoffs (المقايضات)
+## Pitfalls and tradeoffs (المزالق والمقايضات الشائعة)
 
-### Type checking (فحص الأنواع)
+### Type checking (فحص أنواع TypeScript)
 
 SWC سريع للغاية في إزالة أنواع TypeScript، لكنه لا يفحصها فعليًا. ستحتاج إلى تشغيل `tsc --noEmit` منفصلًا:
 
@@ -480,7 +480,7 @@ module.exports = {
 
 ## Migration strategy (استراتيجية الانتقال)
 
-### Moving off Babel gradually (الانتقال التدريجي)
+### Moving off Babel gradually (الانتقال التدريجي من Babel)
 
 لا يلزمك تبديل كل شيء دفعة واحدة. إليك مقاربة عملية:
 
@@ -489,7 +489,7 @@ module.exports = {
 3. **بدّل بنيات الإنتاج**: عندما تثق، استخدم SWC للإنتاج
 4. **راقب أحجام الحزم**: تحقق من أن التصغير ينتج نتائج مماثلة
 
-### Testing the migration (اختبار الانتقال)
+### Testing the migration (اختبار انتقالك)
 
 أنشئ اختبارًا بسيطًا للتحقق من عمل إعداد SWC لديك:
 
@@ -522,7 +522,7 @@ npx swc test-swc.ts -o test-swc.js
 
 يجب أن تكون المخرجات JavaScript نظيفة ومحوّلة على نحو سليم.
 
-## When not to use SWC (متى تتجنّبه)
+## When not to use SWC (متى لا تستخدم SWC)
 
 رغم أن SWC ممتاز لمعظم مشاريع React، ثمة سيناريوهات قد يكون فيها البقاء على Babel منطقيًا:
 

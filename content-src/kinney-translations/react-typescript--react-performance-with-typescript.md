@@ -6,7 +6,7 @@ TypeScript ليس أداةً لالتقاط الأخطاء في وقت التج�
 
 والسرّ في هذا كلّه هو استخدام نظام أنواع TypeScript لجعل نوايا الأداء صريحة بدل أن تكون ضمنيّة. فبدلًا من تضييق أصابعك ورجاء أن يعمل React.memo كما هو متوقّع، يمكنك تصميم أنواع تجعل كسر تحسينات أداءك عن طريق الخطأ أمرًا مستحيلًا.
 
-## The problem: hoping for speed (الأداء بالأمل)
+## The problem: hoping for speed (المشكلة: الأداء بالأمل)
 
 لنبدأ بسيناريو شائع يبدو بريئًا لكنّه يخفي ألغامًا في الأداء:
 
@@ -38,7 +38,7 @@ const UserProfile = React.memo(({ user, onUpdate }: UserProfileProps) => {
 
 سينعاد تصيير هذا المكوّن في كل مرّة يُعاد فيها تصيير المكوّن الأب، رغم أنّنا لففناه بـ `React.memo`. ولماذا؟ لأنّ دالة `onUpdate` يُرجَّح أنّها تُنشأ من جديد في كل تصيير، ونوع `any` ذاك لا يساعدنا البتّة في فهم أي البيانات تهمّ هذا المكوّن فعلًا.
 
-## Fix 1: identity-based memo (الحلّ الأول)
+## Fix 1: identity-based memo (الحلّ 1: حدود memo المبنيّة على الهوية)
 
 النمط الأول هو استخدام الأنواع لترميز الخصائص التي تهمّ التصيير فعلًا. فبدلًا من رجاء أن يكتشف `React.memo` ذلك بنفسه، نجعل عقد الأداء صريحًا:
 
@@ -83,7 +83,7 @@ const UserProfile = React.memo(
 >
 > استخدم واجهات منفصلة للبيانات والأفعال. خصائص البيانات تؤثّر في التصيير؛ أمّا خصائص الأفعال فعادةً لا تؤثّر (بافتراض أنّها مراجع ثابتة).
 
-## Fix 2: stable reference types (الحلّ الثاني)
+## Fix 2: stable reference types (الحلّ 2: أنواع المراجع الثابتة)
 
 إليك نمطًا وجدتُه بالغ الفائدة: ترميز ثبات المرجع مباشرةً في نظام الأنواع.
 
@@ -139,7 +139,7 @@ function UserDashboard() {
 
 نوع `StableCallback` يعمل كعقدٍ في وقت التجميع: أي دالة موسومة بهذا النوع تَعِد بمرجع ثابت. ولا يمكنك تمرير دالة غير ثابتة عن طريق الخطأ من دون أن يشتكي TypeScript.
 
-## Fix 3: readonly data contracts (الحلّ الثالث)
+## Fix 3: readonly data contracts (الحلّ 3: عقود البيانات للقراءة فقط)
 
 من أكبر مصادر مشكلات الأداء هو التعديل العَرَضي على بيانات ينبغي أن تكون غير قابلة للتغيير. يمكن لمُعدِّلات `readonly` في TypeScript أن تساعد، لكنّنا يمكننا أن نذهب أبعد من ذلك:
 
@@ -186,7 +186,7 @@ const UserTable = React.memo(({ data, onDataChange }: UserTableProps) => {
 
 باستخدام `DeepReadonly` نجعل عدم القابلية للتغيير عقدًا في وقت التجميع بدل أن يكون أملًا في وقت التشغيل. وهذا يمنع خلل الأداء الكلاسيكي الذي يغيّر فيه أحدهم خاصية (prop) عن طريق الخطأ فيسبّب إعادة تصيير غير ضرورية.
 
-## Fix 4: computed value types (الحلّ الرابع)
+## Fix 4: computed value types (الحلّ 4: أنواع القيم المحسوبة)
 
 أحيانًا تريد تمرير بيانات مشتقّة إلى المكوّنات، لكنّك تريد التأكّد من أنّ هذا الاشتقاق مُخزَّن مؤقتًا. وإليك نمطًا لترميز ذلك العقد في الأنواع:
 
@@ -238,7 +238,7 @@ function UserDashboard({ users }: { users: User[] }) {
 
 يضمن نوع `MemoizedValue` أن تكون أي قيم محسوبة مكلفة قد خُزِّنت مؤقتًا على نحو صحيح قبل تمريرها إلى المكوّنات. وإذا حاول أحدهم تمرير قيمة محسوبة غير مخزَّنة مؤقتًا، فسيكتشف TypeScript ذلك.
 
-## Type-safe performance monitoring (مراقبة الأداء)
+## Type-safe performance monitoring (مراقبة أداء آمنة الأنواع)
 
 يمكنك إنشاء مراقبة أداء آمنة الأنواع لالتقاط حالات التراجع:
 
@@ -296,11 +296,11 @@ function ExpensiveComponent({ data }: { data: ComplexData[] }) {
 }
 ```
 
-## Typed stable references (المراجع الثابتة)
+## Typed stable references (إنشاء مراجع ثابتة بالأنواع)
 
 الخطوة الأولى نحو الأداء هي ضمان استقرار المراجع. ويمكن لـ TypeScript أن يساعدنا في التقاط الأنماط غير المستقرة قبل أن تتحوّل إلى مشكلات أداء.
 
-### Typed constants and factories (مصانع مُنمَّطة)
+### Typed constants and factories (ثوابت ومصانع مُنمَّطة)
 
 بدلًا من إنشاء الكائنات داخل المكوّن، أنشئها خارج المكوّن أو استخدم تخزينًا مؤقتًا (memoization) على نحو صحيح:
 
@@ -346,7 +346,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### Type-safe callbacks (أنماط الاستدعاء)
+### Type-safe callbacks (أنماط الاستدعاء الآمنة الأنواع)
 
 أحد الأنماط الشائعة هو إنشاء مصانع استدعاء (callback factories) مُنمَّطة لضمان استقرار المراجع:
 
@@ -392,7 +392,7 @@ function TodoList({ todos }: { todos: Todo[] }) {
 }
 ```
 
-## Typed selectors (مُحدِّدات مُنمَّطة)
+## Typed selectors (مُحدِّدات مُنمَّطة لإعادة تصيير دقيقة)
 
 من أكبر مكاسب الأداء تأتي من استخدام مُحدِّدات لا تسبّب إعادة التصيير إلّا حين تتغيّر البيانات ذات الصلة فعلًا. وإليك كيفية إنشاء مُحدِّدات آمنة الأنواع:
 
@@ -438,7 +438,7 @@ function UserDashboard({ userId }: { userId: string }) {
 }
 ```
 
-## A real typed data grid (شبكة بيانات)
+## A real typed data grid (مثال من العالم الحقيقي: شبكة بيانات مُنمَّطة للأداء)
 
 لنجمع كل ذلك معًا في مثال واقعي — مكوّن شبكة بيانات سريع وآمن الأنواع في آنٍ واحد:
 
@@ -563,7 +563,7 @@ function UserDataGridContainer() {
 }
 ```
 
-## Tradeoffs and when to use them (المفاضلات)
+## Tradeoffs and when to use them (مفاضلات الأداء ومتى تستخدم هذه الأنماط)
 
 هذه الأنماط ليست مجّانية — فهي تضيف تعقيدًا في الأنواع وبعض الحمل الزائد في وقت التشغيل بسبب أدوات فحص الأنواع. وإليك متى يكون كل نمط منطقيًا:
 
@@ -579,9 +579,9 @@ function UserDataGridContainer() {
 >
 > لا تفرط في هندسة التعقيد. هذه الأنماط أكثرها قيمة في المكوّنات الحرجة للأداء أو عند العمل مع مجموعات بيانات كبيرة. أمّا المكوّنات البسيطة التي نادرًا ما تُصيَّر فقد لا يستحقّ التعقيدُ الإضافي.
 
-## Common anti-patterns (الأنماط المضادة)
+## Common anti-patterns (وكيفية إصلاحها)
 
-### Anti-pattern 1: inline prop objects (النمط الأول)
+### Anti-pattern 1: inline prop objects (النمط المضاد 1: كائنات الخصائص المضمّنة)
 
 ```typescript
 // ❌ Bad: New object on every render
@@ -600,7 +600,7 @@ function ParentComponent() {
 }
 ```
 
-### Anti-pattern 2: unstable deps (النمط الثاني)
+### Anti-pattern 2: unstable deps (النمط المضاد 2: اعتماديات غير ثابتة في التأثيرات)
 
 ```typescript
 // ❌ Bad: Effect runs on every render due to unstable dependency
@@ -626,7 +626,7 @@ function UserComponent({ userId }: { userId: string }) {
 }
 ```
 
-### Anti-pattern 3: premature optimization (النمط الثالث)
+### Anti-pattern 3: premature optimization (النمط المضاد 3: التحسين المبكّر)
 
 ```typescript
 // ❌ Bad: Memoizing everything without measuring

@@ -6,7 +6,7 @@ title: "إرسال البيانات"
 
 في هذا الدليل سنبني إنشاء مهام متينًا بأنواع TypeScript سليمة، مع تحديثات متفائلة لتجربة مستخدم سريعة، ومعالجة أخطاء متيمة.
 
-## The create flow (تدفّق الإنشاء)
+## The create flow (تدفّق إنشاء المهمة)
 
 إليك ما يحدث عندما ينشئ المستخدم مهمة:
 
@@ -19,7 +19,7 @@ title: "إرسال البيانات"
 
 لنبنِ ذلك خطوة بخطوة.
 
-## The basic POST pattern (النمط الأساسي)
+## The basic POST pattern (النمط الأساسي لطلب POST)
 
 أولًا، لنعرّف أنواعنا وتدفّق الإنشاء الأساسي:
 
@@ -255,7 +255,7 @@ function OptimisticTodoCreator() {
 }
 ```
 
-## Form validation (التحقق من النماذج)
+## Form validation (التحقق من النماذج باستخدام TypeScript)
 
 لنضف تحققًا سليمًا قبل الإرسال إلى الخادم:
 
@@ -561,7 +561,7 @@ function BatchTodoCreator() {
 }
 ```
 
-## A custom create hook (خُطّاف مخصّص)
+## A custom create hook (خُطّاف مخصّص للإنشاء)
 
 لنغلّف منطق الإنشاء في خُطّاف قابل لإعادة الاستخدام:
 
@@ -678,7 +678,7 @@ function TodoFormWithHook() {
 }
 ```
 
-## Server-side validation (جانب الخادم)
+## Server-side validation (التعامل مع التحقق من جانب الخادم)
 
 أحيانًا يرفض الخادم مهمتك:
 
@@ -776,7 +776,7 @@ function TodoFormWithServerValidation() {
 }
 ```
 
-## A full-featured example (مثال كامل)
+## A full-featured example (مثال كامل بكل المزايا)
 
 إليك كل شيء مجتمعةً في مكوّن جاهز للإنتاج:
 
@@ -939,7 +939,7 @@ function CompleteTodoCreator() {
 }
 ```
 
-## Best practices (أفضل الممارسات)
+## Best practices (أفضل الممارسات {#best-practices})
 
 1. **تحقّق دائمًا قبل الإرسال** — لا تعتمد على التحقق من الخادم وحده
 2. **استخدم التحديثات المتفائلة** — لكن عالج التراجع دائمًا
@@ -957,6 +957,6 @@ function CompleteTodoCreator() {
 - معالجة أخطاء سليمة واستعادة
 - التعامل مع استجابات الخادم
 
-## What next? (ما التالي)
+## What next? (ما التالي؟)
 
 الآن وقد استطعنا إنشاء المهام، لنستكشف قراءتها وعرضها مع ترقيم صفحي سليم وتصفية وبحث.

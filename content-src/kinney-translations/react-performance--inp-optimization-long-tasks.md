@@ -8,7 +8,7 @@ title: "تحسين INP والمهام الطويلة"
 
 لنصلح ذلك. لنفكّك تلك المهام الطويلة، ونستفيد من واجهات الجدولة الحديثة، ونبنِ تطبيقات React تستجيب فورًا لكل تفاعل.
 
-## Understanding INP and long tasks (المهام الطويلة)
+## Understanding INP and long tasks (فهم INP والمهام الطويلة)
 
 يقيس INP زمن الاستجابة لكل التفاعلات أثناء زيارة الصفحة:
 
@@ -32,9 +32,9 @@ interface LongTask {
 }
 ```
 
-## Breaking up long tasks (تفكيك المهام)
+## Breaking up long tasks (تفكيك المهام الطويلة)
 
-### The problem: crowded handlers (معالجات مكتلة)
+### The problem: crowded handlers (المشكلة: معالجات أحداث مكتلة)
 
 ```typescript
 // ❌ Long task - blocks the main thread
@@ -67,7 +67,7 @@ const BadSearchComponent: React.FC = () => {
 };
 ```
 
-### Fix one: yield to the main thread (إعادة التحكم)
+### Fix one: yield to the main thread (الحل الأول: إعادة التحكم إلى الخيط الرئيسي)
 
 ```typescript
 // ✅ Yield control back to the browser
@@ -142,7 +142,7 @@ async function chunkSort<T>(
 }
 ```
 
-### Fix two: `requestIdleCallback` (الحل الثاني)
+### Fix two: `requestIdleCallback` (الحل الثاني: استخدام `requestIdleCallback`)
 
 ```typescript
 const useIdleProcessor = <T, R>(
@@ -204,9 +204,9 @@ const DataProcessor: React.FC = () => {
 };
 ```
 
-## The Scheduler API (واجهة الجدولة)
+## The Scheduler API (استخدام واجهة Scheduler API)
 
-### PostTask with priorities (الجدولة حسب الأولوية)
+### PostTask with priorities (واجهة PostTask للجدولة حسب الأولوية)
 
 ```typescript
 // Modern scheduler.postTask API
@@ -307,9 +307,9 @@ const InteractiveComponent: React.FC = () => {
 };
 ```
 
-## React rendering for INP (تحسين التصيير)
+## React rendering for INP (تحسين تصيير React من أجل INP)
 
-### Concurrent features (الميزات المتزامنة)
+### Concurrent features (الميزات المتزامنة لتحسين INP)
 
 ```typescript
 // ✅ Use transitions for non-urgent updates
@@ -356,7 +356,7 @@ const ExpensiveList: React.FC<{ items: Item[] }> = ({ items }) => {
 };
 ```
 
-### Event delegation (تفويض الأحداث)
+### Event delegation (تفويض الأحداث لأداء أفضل)
 
 ```typescript
 // ❌ Many event listeners
@@ -397,9 +397,9 @@ const GoodList: React.FC<{ items: Item[] }> = ({ items }) => {
 };
 ```
 
-## Avoiding layout thrashing (إرباك التخطيط)
+## Avoiding layout thrashing (تجنّب إرباك التخطيط)
 
-### Batching DOM reads and writes (الجمع في دفعات)
+### Batching DOM reads and writes (جمع عمليات قراءة DOM وكتابته في دفعات)
 
 ```typescript
 // ❌ Layout thrashing - forces multiple reflows
@@ -464,9 +464,9 @@ const AnimatedComponent: React.FC = () => {
 };
 ```
 
-## Improving input response (استجابة الإدخال)
+## Improving input response (تحسين استجابة الإدخال)
 
-### Debounce versus throttle (التهدئة والتقييد)
+### Debounce versus throttle (التهدئة مقابل التقييد في الإدخالات)
 
 ```typescript
 // Custom hook for optimized input handling
@@ -533,7 +533,7 @@ const SearchInput: React.FC = () => {
 };
 ```
 
-### Form validation tuning (التحقق من النماذج)
+### Form validation tuning (تحسين التحقق من صحة النماذج)
 
 ```typescript
 class ValidationScheduler {
@@ -603,7 +603,7 @@ interface ValidationRule {
 }
 ```
 
-## Monitoring INP in production (المراقبة في الإنتاج)
+## Monitoring INP in production (مراقبة INP في الإنتاج)
 
 ```typescript
 class INPMonitor {
@@ -706,33 +706,33 @@ const useINPMonitoring = () => {
 };
 ```
 
-## Best practices checklist (قائمة الممارسات)
+## Best practices checklist (قائمة أفضل الممارسات)
 
-### Break up long tasks (فكّك المهام)
+### Break up long tasks (فكّك المهام الطويلة)
 
 - أعد التحكم إلى الخيط الرئيسي كل 50 مللي ثانية
 - استخدم requestIdleCallback للعمل غير العاجل
 - نفّذ جدولة المهام مع الأولويات
 
-### Improve event handlers (معالجات الأحداث)
+### Improve event handlers (حسّن معالجات الأحداث)
 
 - هدّئ العمليات المكلفة
 - استخدم تفويض الأحداث
 - عالج البيانات في قطع مع إعادة التحكم
 
-### Avoid layout thrashing (إرباك التخطيط)
+### Avoid layout thrashing (تجنّب إرباك التخطيط)
 
 - اجمع عمليات قراءة DOM وكتابته في دفعات
 - استخدم requestAnimationFrame للتحديثات
 - خزّن قياسات التخطيط مؤقتًا
 
-### Use concurrent features (الميزات المتزامنة)
+### Use concurrent features (استخدم ميزات React المتزامنة)
 
 - ضع علامة على التحديثات غير العاجلة بالانتقالات
 - أخّر التصييرات المكلفة
 - استخدم Suspense لجلب البيانات
 
-### Monitor INP (راقب المؤشر)
+### Monitor INP (راقب INP)
 
 - تتبّع كل تفاعلات المستخدم
 - حدّد التفاعلات البطيئة

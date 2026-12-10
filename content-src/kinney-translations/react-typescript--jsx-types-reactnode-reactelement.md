@@ -16,7 +16,7 @@ title: "أنواع JSX: ReactNode وReactElement"
 
 في أغلب الأوقات، ستستخدم `ReactNode` لخصائص العناصر الفرعية، و`ReactElement` أو `JSX.Element` لأنواع عائدات المكوّنات. لكن دعنا نرِ لماذا.
 
-## ReactNode, the Swiss army knife (السكين السويسري)
+## ReactNode, the Swiss army knife (ReactNode: السكين السويسري)
 
 `ReactNode` هو أوسع الأنواع تسامحًا — إذ يمثّل أي شيء يستطيع React تصييره. ويشمل ذلك النصوص والأرقام والعناصر والمصفوفات والأجزاء، وحتى `null` أو `undefined`.
 
@@ -67,7 +67,7 @@ function Card({ children }: CardProps) {
 >
 > عند الشك في خصائص العناصر الفرعية، استخدم `ReactNode`. فهو يمنح مستهلكي المكوّن أقصى قدر من المرونة مع ضمان أمان الأنواع في الوقت نفسه.
 
-## Real children patterns (أنماط العناصر الفرعية)
+## Real children patterns (أنماط العناصر الفرعية في العالم الحقيقي)
 
 الآن بعد أن فهمت `ReactNode`، دعنا نطّلع على أكثر أنماط العناصر الفرعية شيوعًا التي ستصادفها، وكيف تُكتَب أنواعها بشكل صحيح.
 
@@ -96,7 +96,7 @@ function Card({ children, className }: CardProps) {
 <Card>{items.map(item => <Item key={item.id} item={item} />)}</Card>
 ```
 
-### Optional children (عناصر فرعية اختيارية)
+### Optional children (العناصر الفرعية الاختيارية)
 
 أحيانًا تكون العناصر الفرعية اختيارية، وتريد عندها تصيير عناصر التفاف شرطيًا:
 
@@ -122,7 +122,7 @@ function Section({ title, children }: SectionProps) {
 </Section>
 ```
 
-### Multiple children slots (خانات متعدّدة)
+### Multiple children slots (خانات متعدّدة للعناصر الفرعية)
 
 تستخدم أنماط React الحديثة غالبًا «خانات» متعدّدة لأنواع مختلفة من المحتوى:
 
@@ -157,7 +157,7 @@ function Layout({ header, sidebar, children, footer }: LayoutProps) {
 </Layout>;
 ```
 
-### Render functions as children (دوال التصيير)
+### Render functions as children (دوال التصيير مع العناصر الفرعية)
 
 حين تبني مكوّنات تستخدم دوال التصيير (render props)، تُبقي `ReactNode` الأمور مرنة:
 
@@ -193,7 +193,7 @@ function DataFetcher({ url, children }: DataFetcherProps) {
 </DataFetcher>;
 ```
 
-### Conditional children (التصيير الشرطي)
+### Conditional children (التصيير الشرطي للعناصر الفرعية)
 
 من أكثر الأنماط شيوعًا هو تصيير العناصر الفرعية شرطًا استنادًا إلى الحالة:
 
@@ -226,7 +226,7 @@ function Collapsible({ title, children, defaultOpen = false }: CollapsibleProps)
 </Collapsible>;
 ```
 
-## Children helpers from React (دوال مساعدة)
+## Children helpers from React (التعامل مع العناصر الفرعية: دوال مساعدة من React)
 
 حين تحتاج إلى معالجة العناصر الفرعية أو فحصها، يوفّر React عدة دوال مساعدة. إليك كيفية استخدامها مع كتابة أنواع TypeScript صحيحة:
 
@@ -317,7 +317,7 @@ function SingleChildWrapper({ children }: SingleChildProps) {
 </SingleChildWrapper>
 ```
 
-### Type guards for children (حرّاس الأنواع)
+### Type guards for children (حرّاس الأنواع للعناصر الفرعية)
 
 أحيانًا تحتاج إلى التمييز بين أنواع مختلفة من العناصر الفرعية:
 
@@ -370,7 +370,7 @@ function SmartList({ children }: SmartListProps) {
 >
 > كن حذرًا مع `React.Children.only` — فهو يرمي خطأً إن لم يكن لديك عنصر فرعي واحد بالضبط. استخدمه دائمًا حين تحتاج إلى هذا القيد تحديدًا، لا كمعالج عام للعناصر الفرعية.
 
-## ReactElement, the JSX output (ناتج JSX)
+## ReactElement, the JSX output (ReactElement: ناتج JSX)
 
 يمثّل `ReactElement` الكائنات التي تنشئها تعبيرات JSX — أي عقد DOM الافتراضية التي يستخدمها React داخليًا. وهو أكثر تحديدًا من `ReactNode` وأكثر مرونة من `JSX.Element`.
 
@@ -445,11 +445,11 @@ function Modal({ trigger, children }: ModalProps) {
 </Modal>;
 ```
 
-## ReactElement versus JSX.Element versus ReactNode (الصورة الكاملة)
+## ReactElement versus JSX.Element versus ReactNode (ReactElement مقابل JSX.Element مقابل ReactNode: الصورة الكاملة)
 
 الآن بعد أن فهمت الأساسيات، دعنا نتعمّق في متى ولماذا تختار كل نوع. هذه الأنواع الثلاثة تشكّل تسلسلًا هرميًا، ومعرفة فروقها الدقيقة ستجعلك مستخدمًا متقدمًا لـ TypeScript مع React.
 
-### JSX.Element: the TypeScript view (موقف TypeScript)
+### JSX.Element: the TypeScript view (JSX.Element: موقف TypeScript)
 
 `JSX.Element` هو نوع TypeScript الخاص بتعبيرات JSX. وهو في الأساس اسم بديل (alias) لـ `ReactElement<any, any>`، لكنه ما يستنتجه TypeScript حين تكتب JSX:
 
@@ -475,7 +475,7 @@ function createJSXElement(): JSX.Element {
 }
 ```
 
-### ReactElement: the middle ground (الحل الوسط)
+### ReactElement: the middle ground (ReactElement: الحل الوسط)
 
 يمثّل `ReactElement` الكائنات التي تنشئها تعبيرات JSX — أي عقد DOM الافتراضية التي يستخدمها React داخليًا. وهو أكثر تحديدًا من `ReactNode` وأكثر مرونة من `JSX.Element`:
 
@@ -496,7 +496,7 @@ const typedElement: ReactElement<ButtonProps> = <Button variant="primary">Click<
 type ExtractedProps = typeof typedElement.props; // ButtonProps
 ```
 
-### The type hierarchy (التسلسل الهرمي)
+### The type hierarchy (التسلسل الهرمي للأنواع)
 
 إليك العلاقة الجوهرية التي ينبغي فهمها:
 
@@ -519,7 +519,7 @@ type JSXElement = ReactElement<any, any>;
 // ReactNode > ReactElement > JSX.Element
 ```
 
-### When to use each type (شجرة قرار)
+### When to use each type (متى تستخدم كل نوع: شجرة قرار)
 
 ```typescript
 // Question 1: Are you typing children props?
@@ -565,7 +565,7 @@ function processElement(element: ReactElement<{ className?: string }>) {
 }
 ```
 
-### A real example: typed slots (خانات آمنة)
+### A real example: typed slots (مثال من العالم الحقيقي: خانات مكوّنات آمنة من ناحية الأنواع)
 
 إليك نمطًا يوضّح الفروق العملية:
 

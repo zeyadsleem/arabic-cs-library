@@ -6,11 +6,11 @@ title: "التصيير من جانب الخادم المتدفق مع TypeScript
 
 لنغص في تفاصيل كيفية عمل التصيير المتدفق مع TypeScript، بدءًا من الإعداد الأساسي وصولًا إلى الأنماط المتقدمة التي ستجعل تطبيقاتك تبدو فورية.
 
-## Understanding streaming SSR (التصيير المتدفق)
+## Understanding streaming SSR (فهم التصيير المتدفق من جانب الخادم)
 
 يُصيّر التصيير التقليدي من جانب الخادم كل شيء على الخادم، ثم يرسل كتلة HTML واحدة كبيرة. أما التصيير المتدفق فيرسل HTML على شكل قطع فور جاهزيتها، ما يعني أن المستخدمين يرون المحتوى بسرعة أكبر، وأن زمن الوصول إلى البايت الأول (TTFB) يتحسن تحسنًا هائلًا.
 
-### The streaming mental model (النموذج الذهني)
+### The streaming mental model (النموذج الذهني للتدفق)
 
 ```typescript
 // Traditional SSR: Everything waits for the slowest part
@@ -51,11 +51,11 @@ function StreamingPage() {
 }
 ```
 
-## Streaming setup with TypeScript (إعداد التدفق)
+## Streaming setup with TypeScript (إعداد التصيير المتدفق مع TypeScript)
 
 لنبنِ إعدادًا للتصيير المتدفق آمن الأنواع من الصفر.
 
-### A Node.js stream server (إعداد الخادم)
+### A Node.js stream server (إعداد الخادم باستخدام تدفقات Node.js)
 
 ```typescript
 // server/streaming-renderer.ts
@@ -107,7 +107,7 @@ export function createStreamingRenderer(element: ReactElement, options: Streamin
 }
 ```
 
-### A typed HTML template (قالب آمن)
+### A typed HTML template (قالب HTML آمن الأنواع)
 
 ```typescript
 // server/html-template.ts
@@ -245,11 +245,11 @@ app.listen(3000, () => {
 });
 ```
 
-## Progressive hydration patterns (الترطيب التدريجي)
+## Progressive hydration patterns (أنماط الترطيب التدريجي)
 
 مع التصيير المتدفق، تترطّب أجزاء مختلفة من تطبيقك في أوقات مختلفة. ويساعدك TypeScript في إدارة هذا التعقيد.
 
-### A hydration boundary component (حدّ الترطيب)
+### A hydration boundary component (مكوّن حدّ الترطيب)
 
 ```typescript
 // components/HydrationBoundary.tsx
@@ -305,7 +305,7 @@ function Page() {
 }
 ```
 
-### Progressive enhancement types (أنواع التحسين)
+### Progressive enhancement types (أنواع التحسين التدريجي)
 
 ```typescript
 // types/progressive.ts
@@ -351,11 +351,11 @@ export function ProgressiveImage({ src, placeholder, alt, width, height }: Progr
 }
 ```
 
-## Data streaming patterns (تدفق البيانات)
+## Data streaming patterns (أنماط تدفق البيانات)
 
 تتطلب إدارة جلب البيانات مع التصيير المتدفق دقة في كتابة الأنواع للتعامل مع الحالات الجزئية.
 
-### A streaming data loader (جالب بيانات متدفق)
+### A streaming data loader (جالب البيانات المتدفق)
 
 ```typescript
 // hooks/useStreamingData.ts
@@ -465,7 +465,7 @@ export async function fetchStreaming<T>(
 }
 ```
 
-### Server components with streaming (مكوّنات الخادم)
+### Server components with streaming (مكوّنات الخادم مع التدفق)
 
 ```typescript
 // app/components/StreamingDataList.tsx
@@ -527,11 +527,11 @@ function ItemSkeleton() {
 }
 ```
 
-## Boundaries and errors (حدود Suspense)
+## Boundaries and errors (حدود `Suspense` ومعالجة الأخطاء)
 
 يتطلب التصيير المتدفق وضعًا دقيقًا لحدود الأخطاء وكتابة أنواعها بعناية.
 
-### Typed error boundaries (حدود أخطاء آمنة)
+### Typed error boundaries (حدود أخطاء آمنة الأنواع)
 
 ```typescript
 // components/StreamingErrorBoundary.tsx
@@ -631,7 +631,7 @@ export function useStreamingError() {
 }
 ```
 
-### Nested `Suspense` patterns (أنماط متداخلة)
+### Nested `Suspense` patterns (أنماط `Suspense` المتداخلة)
 
 ```typescript
 // components/NestedSuspense.tsx
@@ -695,11 +695,11 @@ function StreamingPage() {
 }
 ```
 
-## Tuning stream performance (تحسين الأداء)
+## Tuning stream performance (تحسين أداء التدفق)
 
 يمكن أن يساعد TypeScript في تحسين أداء التدفق عبر التخزين المؤقت والجلب المسبق الآمنين من حيث الأنواع.
 
-### Streaming cache (التخزين المؤقت)
+### Streaming cache (ذاكرة التخزين المؤقت المتدفقة)
 
 ```typescript
 // utils/streaming-cache.ts
@@ -805,7 +805,7 @@ export function useStreamingCache<T>(
 }
 ```
 
-### Prefetch strategies (الجلب المسبق)
+### Prefetch strategies (استراتيجيات الجلب المسبق)
 
 ```typescript
 // utils/prefetch.ts
@@ -885,7 +885,7 @@ function PrefetchableSection({ id }: { id: string }) {
 }
 ```
 
-## Monitoring and debugging (المراقبة)
+## Monitoring and debugging (المراقبة وتصحيح الأخطاء)
 
 تتبّع أداء التدفق من خلال مراقبة مدعومة بـ TypeScript.
 
@@ -979,7 +979,7 @@ export function useStreamingMonitor() {
 }
 ```
 
-## Deploying to production (بيئة الإنتاج)
+## Deploying to production (النشر في بيئة الإنتاج)
 
 انشر التصيير المتدفق مع إعدادات TypeScript المناسبة.
 
@@ -1049,7 +1049,7 @@ export const webpackConfig = {
 };
 ```
 
-### CDN and edge settings (الحوسبة الطرفية)
+### CDN and edge settings (إعدادات CDN والحوسبة الطرفية)
 
 ```typescript
 // edge/streaming-handler.ts

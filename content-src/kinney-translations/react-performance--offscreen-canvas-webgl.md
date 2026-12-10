@@ -8,7 +8,7 @@ title: "OffscreenCanvas وWebGL في React"
 
 لنستكشف كيف تبني تصوّرات ورسوميات فائقة السرعة في React باستخدام OffscreenCanvas وWebGL، من دون التضحية بالتفاعلية.
 
-## Understanding OffscreenCanvas (شرح OffscreenCanvas)
+## Understanding OffscreenCanvas (فهم OffscreenCanvas)
 
 يتيح OffscreenCanvas تصيير canvas داخل عمال الويب (Web Workers):
 
@@ -31,9 +31,9 @@ const offscreen = canvas.transferControlToOffscreen();
 worker.postMessage({ canvas: offscreen }, [offscreen]);
 ```
 
-## Basic OffscreenCanvas setup (الإعداد الأساسي)
+## Basic OffscreenCanvas setup (الإعداد الأساسي لـ OffscreenCanvas)
 
-### Worker infrastructure (البنية التحتية للعامل)
+### Worker infrastructure (إنشاء البنية التحتية للعامل)
 
 ```typescript
 // canvas.worker.ts
@@ -124,7 +124,7 @@ function resizeCanvas(width: number, height: number) {
 }
 ```
 
-### A React hook for OffscreenCanvas (خُطّاف مخصّص)
+### A React hook for OffscreenCanvas (خُطّاف React لـ OffscreenCanvas مخصّص للرسم)
 
 ```typescript
 const useOffscreenCanvas = (
@@ -227,9 +227,9 @@ const VisualizationComponent: React.FC = () => {
 };
 ```
 
-## WebGL with OffscreenCanvas (تصيير WebGL)
+## WebGL with OffscreenCanvas (WebGL مع OffscreenCanvas)
 
-### Fast WebGL rendering (تصيير عالي الأداء)
+### Fast WebGL rendering (تصيير WebGL عالي الأداء)
 
 ```typescript
 // webgl.worker.ts
@@ -511,9 +511,9 @@ function animate() {
 }
 ```
 
-## Complex data visualization (تصوّر معقّد)
+## Complex data visualization (تصوّر بيانات معقّد)
 
-### Chart rendering (تصيير المخططات)
+### Chart rendering (تصيير المخططات بـ OffscreenCanvas)
 
 ```typescript
 // chart.worker.ts
@@ -656,7 +656,7 @@ interface ChartData {
 }
 ```
 
-### A visualization component (مكوّن تصوّر البيانات)
+### A visualization component (مكوّن React لتصوّر البيانات)
 
 ```typescript
 const DataVisualization: React.FC<{ data: any[] }> = ({ data }) => {
@@ -879,7 +879,7 @@ interface FrameTimer {
 }
 ```
 
-## Best practices checklist (قائمة الممارسات)
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ✅ **استخدم OffscreenCanvas في:**
 

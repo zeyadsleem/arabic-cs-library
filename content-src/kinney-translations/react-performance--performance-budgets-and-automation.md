@@ -6,7 +6,7 @@ title: "ميزانيات الأداء والأتمتة"
 
 يوضّح لك هذا الدليل كيف تضع ميزانيات أداء واقعية لتطبيقات React، وكيف تنفّذ اختبارات آلية تفرض هذه الميزانيات في خط CI/CD لديك، وكيف تنشئ ثقافة يكون فيها الأداء ميزة، لا فكرة متأخّرة. وستتعلّم كيف تلتقط إضافة مكتبة بحجم 50KB في مراجعة طلب السحب، وكيف تمنع خوارزمية بترتيب O(n²) من الوصول إلى الفرع main، وكيف تنام مطمئنًا لأن تطبيقك لن يصير بطيئًا فجأة.
 
-## Understanding performance budgets (ميزانيات الأداء)
+## Understanding performance budgets (فهم ميزانيات الأداء)
 
 ميزانيات الأداء قيود تفرضها على مقاييس متنوّعة تؤثّر في تجربة المستخدم:
 
@@ -49,9 +49,9 @@ interface PerformanceBudgets {
 }
 ```
 
-## Setting realistic budgets (ميزانيات واقعية)
+## Setting realistic budgets (وضع ميزانيات واقعية)
 
-### Measuring a baseline (خط الأساس)
+### Measuring a baseline (قياس خط الأساس)
 
 ```typescript
 // utils/performanceBaseline.ts
@@ -197,7 +197,7 @@ async function generateBaseline() {
 }
 ```
 
-## Bundle analysis and budgets in Webpack (تحليل الحزم)
+## Bundle analysis and budgets in Webpack (تحليل الحزم والميزانيات في Webpack)
 
 ### Webpack configuration (تهيئة Webpack)
 
@@ -249,7 +249,7 @@ module.exports = {
 };
 ```
 
-### A custom plugin to enforce budgets (إضافة مخصّصة)
+### A custom plugin to enforce budgets (إضافة مخصّصة لفرض الميزانيات)
 
 ```javascript
 // webpack/bundleBudgetPlugin.js
@@ -363,9 +363,9 @@ class BundleBudgetPlugin {
 module.exports = { BundleBudgetPlugin };
 ```
 
-## CI/CD integration (التكامل مع CI)
+## CI/CD integration (التكامل مع CI/CD)
 
-### A GitHub Actions workflow (سير العمل)
+### A GitHub Actions workflow (سير عمل GitHub Actions في التكامل المستمر)
 
 ```yaml
 # .github/workflows/performance.yml
@@ -445,7 +445,7 @@ jobs:
             });
 ```
 
-### Lighthouse CI configuration (تهيئة Lighthouse)
+### Lighthouse CI configuration (تهيئة Lighthouse CI داخل خط الأنابيب)
 
 ```javascript
 // lighthouserc.js
@@ -483,7 +483,7 @@ module.exports = {
 };
 ```
 
-## Runtime monitoring (أثناء التشغيل)
+## Runtime monitoring (مراقبة الأداء أثناء التشغيل)
 
 تندمج مراقبة الأداء أثناء التشغيل مع أتمتة CI لفرض الميزانيات أثناء التطوير. ولتفاصيل تنفيذ مراقبة الإنتاج، راجع [production-performance-monitoring.md](https://stevekinney.com/courses/react-performance/production-performance-monitoring).
 
@@ -509,11 +509,11 @@ export function setupBudgetWatcher(budgets: RuntimeBudgets) {
 }
 ```
 
-## Automated performance testing (اختبار آلي)
+## Automated performance testing (اختبار الأداء الآلي)
 
 ينبغي دمج اختبارات الأداء في خط فرض الميزانيات لديك. ولاستراتيجيات الاختبار وأنماطه الشاملة، راجع [performance-testing-strategy.md](https://stevekinney.com/courses/react-performance/performance-testing-strategy).
 
-### Performance tests with Jest (باستخدام Jest)
+### Performance tests with Jest (اختبارات الأداء باستخدام Jest)
 
 ```typescript
 // __tests__/performance.test.ts
@@ -597,7 +597,7 @@ export async function measureRender(component: ReactElement) {
 }
 ```
 
-### End-to-end tests with Playwright (من طرف إلى طرف)
+### End-to-end tests with Playwright (اختبارات الأداء من طرف إلى طرف باستخدام Playwright)
 
 ```typescript
 // e2e/performance.spec.ts
@@ -687,9 +687,9 @@ test.describe('Performance E2E Tests', () => {
 });
 ```
 
-## Tracking bundle size (تتبّع الحجم)
+## Tracking bundle size (تتبّع حجم الحزمة)
 
-### Size limit configuration (تهيئة الحدّ)
+### Size limit configuration (تهيئة حدّ الحجم)
 
 ```json
 // .size-limit.json
@@ -718,7 +718,7 @@ test.describe('Performance E2E Tests', () => {
 ]
 ```
 
-### NPM scripts (السكربتات)
+### NPM scripts (سكربتات NPM)
 
 ```json
 // package.json
@@ -747,6 +747,6 @@ test.describe('Performance E2E Tests', () => {
 }
 ```
 
-## Wiring up a dashboard (لوحة المعلومات)
+## Wiring up a dashboard (دمج لوحة معلومات الأداء)
 
 ينبغي دمج لوحات معلومات الأداء وأنظمة التنبيه مع خط الأتمتة لديك لتوفير رؤية واضحة لمدى الالتزام بالميزانيات عبر الزمن. ولتنفيذ لوحة معلومات شاملة وتنبيهات في الإنتاج، راجع [production-performance-monitoring.md](https://stevekinney.com/courses/react-performance/production-performance-monitoring).

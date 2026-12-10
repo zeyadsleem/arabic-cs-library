@@ -55,7 +55,7 @@ function App() {
 >
 > اقترن `useDeferredValue` دائمًا بـ `useMemo` أو `useCallback` — وإلا فستظل مكوّناتك تُعاد للتصيير مع كل تغيير، فتذهب الفائدة سدًى.
 
-## A real search UI (واجهة بحث)
+## A real search UI (واجهة بحث واقعية)
 
 لنبنِ واجهة بحث أكمل تُظهر عدة أنماط تعمل معًا:
 
@@ -154,7 +154,7 @@ function ProductList({ products, isStale }: { products: Product[]; isStale: bool
 - **استجابة بصرية** عندما تصبح النتائج قديمة (لاحظ خاصية `isStale`)
 - **حساب محفوظ النتائج** لمنع الترشيح غير الضروري
 
-## Advanced: chained deferrals (التأجيلات المتتابعة)
+## Advanced: chained deferrals (نمط متقدّم: التأجيلات المتتابعة)
 
 أحيانًا تكون لديك مستويات متعددة من الحسابات المكلفة. إليك نمطًا للتعامل مع التأجيلات المتتابعة:
 
@@ -194,7 +194,7 @@ function DataDashboard() {
 
 يحمي كل مستوى من التأجيل التحديثات الأكثر إلحاحًا فوقه. فغييرات نطاق التاريخ لن تحجب تحديثات المرشّحات، وغييرات المرشّحات لن تحجب تصيير الرسم البياني.
 
-## Handling loading states (حالات التحميل)
+## Handling loading states (التعامل مع حالات التحميل)
 
 من تحديات `useDeferredValue` إدارة حالات التحميل. وإليك نمطًا نظيفًا لتوضيح للمستخدمين متى تصبح النتائج قديمة:
 
@@ -231,7 +231,7 @@ function SearchWithLoadingState() {
 
 فحص `isStale` صديقك — فهو يخبرك عندما تعرض واجهة المستخدم نتائج قديمة بينما تُحسب نتائج جديدة.
 
-## When not to use `useDeferredValue` (متى تتجنّبه)
+## When not to use `useDeferredValue` (متى لا تستخدم `useDeferredValue`)
 
 ليست كل عملية مكلفة تستفيد من `useDeferredValue`. وإليك بعض الحالات التي لا تكون فيها الأداة المناسبة:
 
@@ -326,7 +326,7 @@ function ModernSearchApp() {
 
 إليك بعض النصائح العملية للاستفادة القصوى من `useDeferredValue`:
 
-### Measure before you optimize (قِس أولًا)
+### Measure before you optimize (قِس قبل أن تُحسّن)
 
 ```typescript
 // Use React DevTools Profiler to identify actual bottlenecks
@@ -359,7 +359,7 @@ const deferredCategory = useDeferredValue(filters.category);
 const sortOrder = filters.sortOrder;
 ```
 
-### Custom hooks for common cases (خُطّافات مخصّصة)
+### Custom hooks for common cases (خُطّافات مخصّصة للأنماط الشائعة)
 
 أنشئ خُطّافات قابلة لإعادة الاستخدام لأنماط التأجيل الشائعة:
 
@@ -398,7 +398,7 @@ function ProductSearch() {
 
 ## Common pitfalls (مزالق شائعة)
 
-### Pitfall 1: missing memoization (حفظ نتائج مفقود)
+### Pitfall 1: missing memoization (المزلق 1: حفظ نتائج مفقود)
 
 ```typescript
 // ❌ Still re-renders on every change
@@ -423,7 +423,7 @@ function GoodExample({ query }: { query: string }) {
 }
 ```
 
-### Pitfall 2: deferring the wrong thing (تأجيل خاطئ)
+### Pitfall 2: deferring the wrong thing (المزلق 2: تأجيل الشيء الخطأ)
 
 ```typescript
 // ❌ Deferring the final result instead of the input

@@ -4,7 +4,7 @@ title: "الأنواع الاتحادية المُميَّزة"
 
 إن كان هناك نمط واحد في TypeScript سيغيّر نظرتك إلى إدارة الحالة في React، فهو الأنواع الاتحادية المُميَّزة. فهي السلاح السريّ لجعل الحالات غير الصالحة مستحيلةَ التمثيل، وستوفّر عليك عددًا لا يُحصى من الأخطاء. فلنغوص بعمق في هذا النمط تغيير قواعد اللعبة.
 
-## What are discriminated unions? (الأنواع المُميَّزة)
+## What are discriminated unions? (ما هي الأنواع الاتحادية المُميَّزة؟)
 
 النوع الاتحادي المُميَّز (ويُعرف أيضًا بالاتحاد المُوسوم) هو نمطٌ تستخدم فيه خاصيةً مشتركة للتمييز بين أشكال مختلفة من البيانات. تخيّله طريقة TypeScript في القول: «هذا الشيء يمكن أن يكون واحدًا من عدّة أشكال محدّدة، وسأساعدك في معرفة أيّها هو».
 
@@ -49,7 +49,7 @@ function handleStatus(status: Status) {
 }
 ```
 
-## A real React example (مثال واقعي)
+## A real React example (مثال واقعي في React)
 
 لنبنِ مكوّنًا لجلب البيانات يستخدم الأنواع الاتحادية المُميَّزة:
 
@@ -124,7 +124,7 @@ const UserProfile = ({ userId }: { userId: string }) => {
 };
 ```
 
-## Invalid states become impossible (حالات مستحيلة)
+## Invalid states become impossible (جعل الحالات غير الصالحة مستحيلة)
 
 إليك القوة الحقيقية — الأنواع الاتحادية المُميَّزة تمنع الحالات غير الصالحة:
 
@@ -147,7 +147,7 @@ type GoodState =
 // Can't have error without error status
 ```
 
-## Forms with unions (التعامل مع النماذج)
+## Forms with unions (التعامل مع النماذج عبر الأنواع الاتحادية المُميَّزة)
 
 النماذج مثالية للأنواع الاتحادية المُميَّزة:
 
@@ -216,7 +216,7 @@ const LoginComponent = () => {
 };
 ```
 
-## Validation rules (قواعد التحقّق)
+## Validation rules (قواعد التحقّق عبر الأنواع الاتحادية المُميَّزة)
 
 يمكنك أيضًا نمذجة قواعد التحقّق كنوع اتحادي مُميَّز للحصول على معالجة واضحة وشاملة.
 
@@ -268,7 +268,7 @@ function validateField<T>(value: T, rules: ValidationRule<T>[]): string | null {
 }
 ```
 
-## The submit workflow (سير عمل الإرسال)
+## The submit workflow (سير عمل إرسال النموذج)
 
 كثيرًا ما تستفيد سير العمل للنموذج بالكامل من حالات موسومة مثل التحقّق، وخطأ التحقّق، والإرسال، والنجاح، والخطأ.
 
@@ -469,7 +469,7 @@ function renderNotification(notification: Notification) {
 }
 ```
 
-## Nested unions (اتحادات متداخلة)
+## Nested unions (أنواع اتحادية مُميَّزة متداخلة)
 
 يمكنك تداخل الأنواع الاتحادية المُميَّزة للحالات المعقّدة:
 
@@ -521,7 +521,7 @@ function getStatusMessage<T>(state: AppState<T>): string {
 }
 ```
 
-## Router state (حالة الموجّه)
+## Router state (إدارة حالة الموجّه (Router))
 
 الأنواع الاتحادية المُميَّزة مثالية للتوجيه (routing):
 
@@ -578,7 +578,7 @@ const Router = ({ state }: { state: RouterState }) => {
 };
 ```
 
-## Async operations (العمليات غير المتزامنة)
+## Async operations (نمط العمليات غير المتزامنة)
 
 إليك نمطًا قابلًا لإعادة الاستخدام للعمليات غير المتزامنة:
 
@@ -663,7 +663,7 @@ const SaveButton = ({ data }: { data: FormData }) => {
 };
 ```
 
-## Wizards and multi-step forms (متعددة الخطوات)
+## Wizards and multi-step forms (نماذج المعالج والنماذج متعددة الخطوات)
 
 الأنواع الاتحادية المُميَّزة تتفوّق في العمليات متعددة الخطوات:
 
@@ -762,7 +762,7 @@ const ProfileWizard = () => {
 };
 ```
 
-## Pattern matching libraries (مطابقة الأنماط)
+## Pattern matching libraries (مطابقة الأنماط عبر المكتبات)
 
 رغم أنّ TypeScript لا يملك مطابقة أنماط مدمجة، فإنّ مكتبات مثل `ts-pattern` تجعلها أقوى بكثير:
 
@@ -792,7 +792,7 @@ const handleEvent = (event: Event) =>
     .exhaustive();
 ```
 
-## Testing unions (اختبار الاتحادات)
+## Testing unions (اختبار الأنواع الاتحادية المُميَّزة)
 
 تجعل الأنواع الاتحادية المُميَّزة الاختبار أسهل:
 
@@ -825,9 +825,9 @@ describe('UserProfile', () => {
 });
 ```
 
-## Common patterns and tips (أنماط ونصائح)
+## Common patterns and tips (أنماط شائعة ونصائح)
 
-### Always keep the discriminator (المُميِّز دائمًا)
+### Always keep the discriminator (اجعل المُميِّز دائمًا موجودًا)
 
 ```typescript
 // ✅ Good - has discriminator
@@ -838,7 +838,7 @@ type Shape = { radius: number } | { size: number };
 // TypeScript can't easily tell these apart
 ```
 
-### Use literal types (الأنواع الحرفية)
+### Use literal types (استخدم الأنواع الحرفية للمُميِّزات)
 
 ```typescript
 // ✅ Good - literal types
@@ -849,7 +849,7 @@ type Status = { success: true } | { success: false };
 // Harder to extend and less clear
 ```
 
-### Keep related data together (البيانات المترابطة)
+### Keep related data together (أبقِ البيانات المترابطة معًا)
 
 ```typescript
 // ✅ Good - error with its message
@@ -863,7 +863,7 @@ interface Result {
 }
 ```
 
-### Use exhaustive checks (الفحوصات الشاملة)
+### Use exhaustive checks (استخدم الفحوصات الشاملة)
 
 ```typescript
 function handle(value: 'a' | 'b' | 'c') {
@@ -882,7 +882,7 @@ function handle(value: 'a' | 'b' | 'c') {
 }
 ```
 
-## Advanced: a state machine (آلة حالات)
+## Advanced: a state machine (متقدّم: بناء آلة حالات)
 
 الأنواع الاتحادية المُميَّزة مثالية لآلات الحالة:
 
@@ -944,7 +944,7 @@ const TrafficLightComponent = () => {
 };
 ```
 
-## Exclusive props without discriminators (خصائص حصرية)
+## Exclusive props without discriminators (خصائص حصرية من دون مُميِّزات)
 
 أحيانًا تريد حصريةً متبادلة من دون خاصية تنويع صريحة. وهذا نمطٌ يستخدم الأنواع الاتحادية والنوع `never`:
 
@@ -985,9 +985,9 @@ function IconButton(props: IconButtonProps) {
 
 أداة `ExclusiveProps` تجعل خصائص أحد النوعين من نوع `never` حين يكون النوع الآخر نشطًا، فتمنع الاستخدام المختلط.
 
-## Advanced React patterns (أنماط متقدّمة)
+## Advanced React patterns (أنماط React متقدّمة)
 
-### Form field unions (حقول النماذج)
+### Form field unions (اتحادات حقول النماذج)
 
 لنبنِ مكوّن حقل نموذج مرنًا يتعامل مع أنواع إدخال مختلفة:
 
@@ -1081,7 +1081,7 @@ function Field(props: FieldProps) {
 
 يضمن TypeScript ألّا تخلط خصائص غير متوافقة — لا `placeholder` في القوائم المنسدلة، ولا `options` في حقول النص.
 
-### A button with variants (مكوّن زر)
+### A button with variants (مكوّن زر بتنويعات)
 
 إليك كيف تنشئ زرًا يكون إمّا زرًا وإمّا رابطًا:
 
@@ -1123,7 +1123,7 @@ function Button(props: ButtonProps) {
 }
 ```
 
-## Runtime validation with Zod (وقت التشغيل)
+## Runtime validation with Zod (التحقّق وقت التشغيل مع Zod)
 
 لأمانٍ إضافي، وخصوصًا عند التعامل مع بيانات خارجية، اجمع الأنواع الاتحادية المُميَّزة مع التحقّق وقت التشغيل:
 
@@ -1160,7 +1160,7 @@ function Button(props: ButtonProps) {
 
 وهذا ذو قيمة خاصة للمكوّنات التي تتلقّى خصائصها من واجهات البرمجة أو ملفات الإعداد حيث لا يمكن لـ TypeScript المساعدة.
 
-### Validating async UI state (حالة الواجهة)
+### Validating async UI state (التحقّق وقت التشغيل لحالة الواجهة غير المتزامنة)
 
 يمكنك أيضًا التحقّق من حالة الواجهة الموسومة وقت التشغيل عبر مصنع مخططات قابل لإعادة الاستخدام:
 
@@ -1198,7 +1198,7 @@ function parseUserAsync(input: unknown): UserAsyncState | null {
 - **التداخل العميق** للأنواع الاتحادية المُميَّزة قد يجعل رسائل الأخطاء أصعب في القراءة
 - **التحقّق وقت التشغيل** له كلفة — استخدمه بحكمة في المسارات الحرجة للأداء
 
-## Common mistakes (أخطاء شائعة)
+## Common mistakes (الأخطاء الشائعة)
 
 ### Forgetting the discriminator (نسيان المُميِّز)
 
@@ -1215,14 +1215,14 @@ function process(props: BadUnion) {
 }
 ```
 
-### Optional discriminators (مُميِّزات اختيارية)
+### Optional discriminators (جعل المُميِّزات اختيارية)
 
 ```typescript
 // ❌ Optional discriminants defeat the purpose
 type WeakUnion = { type?: 'A'; propA: string } | { type?: 'B'; propB: number };
 ```
 
-### Overcomplicating simple state (الحالات البسيطة)
+### Overcomplicating simple state (تعقيد الحالات البسيطة)
 
 ```typescript
 // ❌ Overkill for a simple boolean flag
@@ -1235,7 +1235,7 @@ type Simple = {
 };
 ```
 
-## When to use each pattern (كل نمط)
+## When to use each pattern (متى تستخدم كل نمط)
 
 **استخدم الأنواع الاتحادية المُميَّزة عندما:**
 
@@ -1256,7 +1256,7 @@ type Simple = {
 - تبني مكتبة مكوّنات للاستهلاك الخارجي
 - سلامة البيانات أمرٌ حاسم للأمان أو لمنطق العمل
 
-## Conclusion (الخلاصة)
+## Conclusion (الخلاصة {#conclusion})
 
 الأنواع الاتحادية المُميَّزة إحدى مزايا TypeScript القاتلة في تطوير React. فهي:
 

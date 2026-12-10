@@ -6,7 +6,7 @@ title: "تحسين التدفق في التصيير على الخادم (SSR)"
 
 تحوّل قدرات التدفق في React 18 التصيير البطيء على الخادم من عبء إلى ميزة تنافسية. يرى المستخدمون محتوى أعلى الشاشة فورًا بينما تتدفق الأقسام الأسفل تدريجيًا. والنتيجة؟ تحسّن جذري في زمن الوصول إلى البايت الأول (TTFB)، ونتائج أفضل لمؤشرات الويب الأساسية، ومستخدمون يبقون متفاعلين بدلًا من الهروب إلى منافسين أسرع.
 
-## Understanding streaming SSR (فهم التدفق)
+## Understanding streaming SSR (فهم التدفق في التصيير على الخادم)
 
 التصيير التقليدي على الخادم متزامن — يجب على الخادم إكمال الصفحة كاملة قبل إرسال أي HTML:
 
@@ -65,9 +65,9 @@ app.get('/', (req, res) => {
 // Result: Sub-100ms TTFB, immediate visual feedback
 ```
 
-## Implementing streaming SSR (تنفيذ التدفق)
+## Implementing streaming SSR (تنفيذ التدفق في التصيير على الخادم)
 
-### Basic streaming setup (الإعداد الأساسي)
+### Basic streaming setup (إعداد التدفق الأساسي)
 
 ```typescript
 // server/streaming-ssr.ts
@@ -181,7 +181,7 @@ app.get('*', (req, res) => {
 });
 ```
 
-### `Suspense` boundaries for streaming (حدود التدفق)
+### `Suspense` boundaries for streaming (حدود `Suspense` من أجل التدفق)
 
 ```typescript
 // components/StreamingApp.tsx
@@ -268,7 +268,7 @@ export function StreamingApp() {
 }
 ```
 
-### Data fetching for streaming (جلب البيانات)
+### Data fetching for streaming (جلب البيانات من أجل التدفق)
 
 ```typescript
 // utils/streaming-data.ts
@@ -380,9 +380,9 @@ function StreamingErrorBoundary({
 }
 ```
 
-## Advanced streaming patterns (أنماط متقدمة)
+## Advanced streaming patterns (أنماط تدفق متقدمة)
 
-### Priority-based streaming (القائم على الأولوية)
+### Priority-based streaming (التدفق القائم على الأولوية)
 
 ```typescript
 // Priority-based streaming for optimal user experience
@@ -447,7 +447,7 @@ function StreamingBoundary({
 }
 ```
 
-### Streaming with live updates (تحديثات الزمن الحقيقي)
+### Streaming with live updates (التدفق مع تحديثات الزمن الحقيقي)
 
 ```typescript
 // Combine streaming SSR with real-time updates
@@ -656,7 +656,7 @@ hydrator.hydrateOnVisible('footer', Footer, footerProps);
 
 ## Performance tuning (تحسين الأداء)
 
-### Monitoring streaming (مراقبة الأداء)
+### Monitoring streaming (مراقبة أداء التدفق)
 
 ```typescript
 // Monitor streaming SSR performance
@@ -770,7 +770,7 @@ class ServerStreamingMonitor {
 }
 ```
 
-### Cache-friendly streaming (صديق للذاكرة)
+### Cache-friendly streaming (تدفق صديق لذاكرة التخزين المؤقت)
 
 ```typescript
 // Implement caching for streaming components
@@ -886,9 +886,9 @@ setInterval(() => {
 }, 60000); // Every minute
 ```
 
-## Edge cases and errors (الحالات الطرفية)
+## Edge cases and errors (الحالات الطرفية ومعالجة الأخطاء)
 
-### Streaming error recovery (استرداد الأخطاء)
+### Streaming error recovery (استرداد أخطاء التدفق)
 
 ```typescript
 // Robust error handling for streaming SSR
@@ -978,7 +978,7 @@ class StreamingErrorHandler {
 }
 ```
 
-## Testing streaming (اختبار التدفق)
+## Testing streaming (اختبار التدفق في التصيير على الخادم)
 
 ```typescript
 // Testing utilities for streaming SSR

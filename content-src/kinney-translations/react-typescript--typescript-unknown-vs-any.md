@@ -4,7 +4,7 @@ title: "`unknown` مقابل `any`"
 
 لنتحدّث عن طريقتي TypeScript لقول «لا أعرف نوع هذا» — وهما `any` و`unknown`. إحداهما مخرجٌ خطر يُفقد TypeScript غرضه، والأخرى طريقة آمنة للتعامل مع البيانات الديناميكية حقًا. ولنتعلّم متى وكيف نستخدم كلًّا منهما (**تحذير مسبق**: ستريد `unknown` في أغلب الأحوال).
 
-## The `any` problem (المشكلة مع any)
+## The `any` problem (المشكلة مع `any`)
 
 حين تستخدم `any`، فأنت تعطّل TypeScript عمليًا:
 
@@ -20,7 +20,7 @@ const result = value + 'hello'; // Works, but what's the result?
 
 فهو كأنك تقول لـ TypeScript «ثق بي، أنا أعرف ما أفعله» — إلا أنك قد لا تعرف، وTypeScript لن يساعدك حين تخطئ.
 
-## Enter `unknown`, the safe default (البديل الآمن)
+## Enter `unknown`, the safe default (حان دور `unknown`: البديل الآمن)
 
 يشبه `unknown` أخًا مسؤولًا لـ `any`. فهو يستطيع حمل أي قيمة، لكن عليك أن تفحص ما هو قبل استخدامه:
 
@@ -39,7 +39,7 @@ if (typeof value === 'string') {
 }
 ```
 
-## Real scenarios (سيناريوهات واقعية)
+## Real scenarios (سيناريوهات من العالم الحقيقي)
 
 ### API responses (استجابات API)
 
@@ -137,11 +137,11 @@ if (typeof data === 'object' && data !== null && 'name' in data) {
 }
 ```
 
-## Type guards for `unknown` (حرّاس الأنواع)
+## Type guards for `unknown` (حرّاس الأنواع لـ `unknown`)
 
 إليك كيف تضيّق أنواع `unknown` بأمان:
 
-### Basic guards (حرّاس أساسية)
+### Basic guards (حرّاس أنواع أساسيّة)
 
 ```typescript
 function processValue(value: unknown) {
@@ -184,7 +184,7 @@ function processValue(value: unknown) {
 }
 ```
 
-### Custom guards (حرّاس مخصّصة)
+### Custom guards (حرّاس أنواع مخصّصة)
 
 ```typescript
 interface Product {
@@ -221,7 +221,7 @@ function displayProduct(data: unknown) {
 }
 ```
 
-## Runtime validation libraries (مكتبات التحقّق)
+## Runtime validation libraries (مكتبات التحقّق وقت التشغيل)
 
 للتحقّق المعقّد، استخدم مكتبات مثل Zod:
 
@@ -330,7 +330,7 @@ try {
 }
 ```
 
-## Third-party libraries (الطرف الثالث)
+## Third-party libraries (العمل مع مكتبات الطرف الثالث)
 
 حين تكون أنواع المكتبات رديئة أو مفقودة:
 
@@ -379,7 +379,7 @@ function myFunctionSafe(data: unknown): string {
 }
 ```
 
-## React component props (خصائص المكوّنات)
+## React component props (خصائص مكوّنات React)
 
 التعامل الآمن مع الخصائص الديناميكية:
 
@@ -427,7 +427,7 @@ const DynamicComponent = (props: unknown) => {
 };
 ```
 
-## Local and session storage (التخزين المحلي)
+## Local and session storage (التخزين المحلي وتخزين الجلسة)
 
 يُعيد تخزين المتصفّح نصوصًا تحتاج إلى تحليل:
 
@@ -462,7 +462,7 @@ if (user) {
 }
 ```
 
-## Migrating from `any` to `unknown` (استراتيجية الترحيل)
+## Migrating from `any` to `unknown` (استراتيجية الترحيل: من `any` إلى `unknown`)
 
 إن كان لديك شيفرة قائمة تستخدم `any`، فإليك كيف ترحّل:
 
@@ -513,7 +513,7 @@ function processData(data: unknown): number {
 }
 ```
 
-## When `any` is acceptable (متى يكون مقبولًا)
+## When `any` is acceptable (متى يكون `any` مقبولًا؟)
 
 هناك حالات نادرة قد يكون فيها `any` مقبولًا:
 
@@ -535,7 +535,7 @@ it('handles any input', () => {
 });
 ```
 
-### Logging (التسجيل)
+### Logging (التسجيل في الطرفية)
 
 ```typescript
 // For debugging only
@@ -580,9 +580,9 @@ function isCachedValid(value: unknown): boolean {
 }
 ```
 
-## Best practices (أفضل الممارسات)
+## Best practices (أفضل الممارسات {#best-practices})
 
-### Make `unknown` the default (الافتراضي)
+### Make `unknown` the default (اجعل `unknown` هو الافتراضي)
 
 ```typescript
 // ✅ Start with unknown
@@ -596,7 +596,7 @@ function processInput(input: any) {
 }
 ```
 
-### Build reusable guards (حرّاس قابلة لإعادة الاستخدام)
+### Build reusable guards (أنشئ حرّاس أنواع قابلة لإعادة الاستخدام)
 
 ```typescript
 // Define once, use everywhere
@@ -613,7 +613,7 @@ const typeGuards = {
 };
 ```
 
-### Validate at boundaries (التحقّق عند الحدود)
+### Validate at boundaries (تحقّق عند الحدود)
 
 ```typescript
 // Validate data as it enters your application
@@ -630,7 +630,7 @@ async function fetchData(): Promise<ValidatedData> {
 }
 ```
 
-### Use assertion functions (دوال التأكيد)
+### Use assertion functions (استخدم دوال التأكيد)
 
 ```typescript
 function assertString(value: unknown): asserts value is string {

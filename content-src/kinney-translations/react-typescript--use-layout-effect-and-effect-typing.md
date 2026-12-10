@@ -30,7 +30,7 @@ useLayoutEffect(() => {
 >
 > لكلا الخطافين توقيعان متطابقان في TypeScript، لكن آثار التوقيت لديهما تؤثر في كيفية تحديد أنواع اعتمادياتهما ودوال التنظيف.
 
-## When to use `useLayoutEffect` (متى تستخدمه)
+## When to use `useLayoutEffect` (متى تستخدم `useLayoutEffect`)
 
 استخدم `useLayoutEffect` عندما تحتاج إلى:
 
@@ -87,7 +87,7 @@ function useMeasure<T extends HTMLElement>(): [React.RefObject<T>, ElementDimens
 >
 > تساعد فحوصات null الصارمة في TypeScript على التقاط أخطاء الوصول إلى ref. تحقق دائمًا من وجود `ref.current` قبل استخدامه، حتى في تأثيرات التخطيط.
 
-## Typing effect dependencies (اعتماديات التأثيرات)
+## Typing effect dependencies (تحديد أنواع اعتماديات التأثيرات)
 
 يتطلب كلا التأثيرين تحديد أنواع اعتمادياته بعناية. إليك كيفية تجنب المزالق الشائعة في TypeScript:
 
@@ -155,7 +155,7 @@ function GoodExample({ userId }: { userId: string | undefined }) {
 }
 ```
 
-## Typing cleanup functions (دوال التنظيف)
+## Typing cleanup functions (تحديد أنواع دوال التنظيف)
 
 يمكن لكلا التأثيرين إرجاع دوال تنظيف، ويساعد TypeScript على ضمان تحديد أنواعها بشكل صحيح:
 
@@ -200,7 +200,7 @@ useEffect(() => {
 }, []);
 ```
 
-## Performance and typing (اعتبارات الأداء)
+## Performance and typing (اعتبارات الأداء وتحديد الأنواع)
 
 `useLayoutEffect` متزامن ويعطّل الرسم، لذلك يمكن أن يساعدنا TypeScript على أن نكون أكثر وعيًا بالعمليات المكلفة:
 
@@ -258,9 +258,9 @@ function GoodPerformance() {
 }
 ```
 
-## Common TypeScript traps (مزالق شائعة)
+## Common TypeScript traps (مزالق TypeScript الشائعة)
 
-### Stale closures in handlers (الإغلاقات القديمة)
+### Stale closures in handlers (الإغلاقات القديمة مع معالجات الأحداث)
 
 ```typescript
 // ❌ Bad: Stale closure captures old count value
@@ -308,7 +308,7 @@ function FreshClosureExample() {
 }
 ```
 
-### Type guards on ref.current (حراس الأنواع)
+### Type guards on ref.current (حراس الأنواع على ref.current)
 
 ```typescript
 // ❌ Bad: Not checking ref.current exists
@@ -349,7 +349,7 @@ function SafeRefAccess() {
 }
 ```
 
-## A real tooltip position example (موضع التلميح)
+## A real tooltip position example (مثال من العالم الحقيقي: تحديد موضع التلميح)
 
 إليك مثالًا عمليًا يجمع بين تحديد الأنواع الصحيح و`useLayoutEffect` لتحديد موضع التلميح:
 
@@ -433,7 +433,7 @@ function Tooltip({ children, content, isVisible }: TooltipProps) {
 
 استخدام `useEffect` هنا سيجعل التلميح يظهر لفترة وجيزة في الموضع الخاطئ قبل أن يقفز إلى المكان الصحيح.
 
-## Testing layout effects (اختبار التأثيرات)
+## Testing layout effects (اختبار تأثيرات التخطيط)
 
 يتطلب اختبار المكوّنات التي تستخدم `useLayoutEffect` اعتبارًا خاصًا لأنها تعمل بشكل متزامن:
 

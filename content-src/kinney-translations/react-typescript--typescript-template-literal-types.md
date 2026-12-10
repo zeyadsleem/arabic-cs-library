@@ -19,7 +19,7 @@ type FullName = `${FirstName} ${LastName}`;
 // Type: "Alice Smith" | "Alice Jones" | "Bob Smith" | "Bob Jones"
 ```
 
-## Union combinations (أنواع الاتحاد)
+## Union combinations (توليفات أنواع الاتحاد)
 
 تتألّق أنواع القوالب النصّية حقًا عند دمجها مع أنواع الاتحاد:
 
@@ -46,7 +46,7 @@ const Button = ({ variant }: ButtonProps) => {
 <Button variant="huge-purple" />   // ❌ Error
 ```
 
-## Type safety in CSS-in-JS (أمان الأنواع)
+## Type safety in CSS-in-JS (أمان الأنواع في CSS-in-JS)
 
 أنواع القوالب النصّية مثالية لخصائص CSS:
 
@@ -83,7 +83,7 @@ const flexContainer: FlexStyles = {
 };
 ```
 
-## Event handler types (معالِجات الأحداث)
+## Event handler types (أنواع معالِجات الأحداث)
 
 أنشئ أسماء معالِجات أحداث آمنة من حيث الأنواع:
 
@@ -113,7 +113,7 @@ const InteractiveElement = (props: ElementHandlers & { children: React.ReactNode
 };
 ```
 
-## API route types (مسارات API)
+## API route types (أنواع مسارات API)
 
 مسارات API آمنة من حيث الأنواع مع معاملات:
 
@@ -148,7 +148,7 @@ const routes: Record<RouteWithMethod, Function> = {
 };
 ```
 
-## String utility helpers (معالجة النصوص)
+## String utility helpers (أدوات معالجة النصوص)
 
 يوفّر TypeScript أدوات مدمجة لمعالجة النصوص:
 
@@ -180,7 +180,7 @@ interface RequestHandlers {
 }
 ```
 
-## React prop patterns (خصائص المكوّنات)
+## React prop patterns (أنماط خصائص مكوّنات React)
 
 أنشئ أنماطًا متّسقة لتسمية الخصائص:
 
@@ -225,7 +225,7 @@ const element: ElementProps = {
 };
 ```
 
-## The BEM naming convention (اصطلاح التسمية)
+## The BEM naming convention (اصطلاح تسمية BEM)
 
 نفّذ BEM (Block Element Modifier) مع أمان الأنواع:
 
@@ -268,7 +268,7 @@ function bem<B extends Block>(block: B, element?: Element, modifier?: Modifier):
 const className = bem('button', 'icon', 'large'); // "button__icon--large"
 ```
 
-## Tailwind CSS type safety (أمان الأنواع)
+## Tailwind CSS type safety (أمان أنواع Tailwind CSS)
 
 أنشئ أسماء أصناف Tailwind آمنة من حيث الأنواع:
 
@@ -296,7 +296,7 @@ const Component = ({ className }: TailwindProps) => {
 <Component className="invalid-class" />     // ❌ Error
 ```
 
-## Query string types (سلاسل الاستعلام)
+## Query string types (أنواع سلاسل الاستعلام)
 
 معاملات استعلام URL آمنة من حيث الأنواع:
 
@@ -327,7 +327,7 @@ type BuildQuery<T extends QueryParam[]> = T extends []
     : never;
 ```
 
-## Environment variable types (متغيّرات البيئة)
+## Environment variable types (أنواع متغيّرات البيئة)
 
 متغيّرات بيئة آمنة من حيث الأنواع:
 
@@ -356,7 +356,7 @@ const apiUrl = process.env.REACT_APP_API_URL; // string
 const env = process.env.REACT_APP_ENVIRONMENT; // "development" | "production" | "test"
 ```
 
-## Database query types (استعلامات القاعدة)
+## Database query types (أنواع استعلامات قاعدة البيانات)
 
 عمليات قاعدة بيانات آمنة من حيث الأنواع:
 
@@ -383,7 +383,7 @@ executeQuery('DELETE FROM posts WHERE id = 5'); // ✅
 // executeQuery("DROP TABLE users");                          // ❌ Error
 ```
 
-## Recursive template literals (القوالب العودية)
+## Recursive template literals (القوالب النصّية العودية)
 
 أنشئ أنماطًا نصّية عودية:
 
@@ -406,7 +406,7 @@ type Path = `/${PathSegment}` | `/${PathSegment}/${Path}`;
 // Note: TypeScript has recursion depth limits, so this won't work infinitely
 ```
 
-## A real example: validation messages (رسائل التحقّق)
+## A real example: validation messages (مثال من العالم الحقيقي: رسائل التحقّق من النماذج)
 
 ```typescript
 type FieldName = "email" | "password" | "username" | "age";
@@ -442,7 +442,7 @@ const FormField = ({ field, rule }: ValidationError) => {
 };
 ```
 
-## An icon component with dynamic imports (مكوّن أيقونة)
+## An icon component with dynamic imports (مكوّن أيقونة مع استيراد ديناميكي)
 
 ```typescript
 type IconName = "home" | "user" | "settings" | "search" | "heart";
@@ -477,7 +477,7 @@ const Icon = ({ name, size = "md", variant = "outline" }: IconProps) => {
 };
 ```
 
-## Pattern matching (مطابقة الأنماط)
+## Pattern matching (مطابقة الأنماط مع القوالب النصّية)
 
 ```typescript
 // Email validation at type level
@@ -504,7 +504,7 @@ fetchFromURL('https://api.example.com'); // ✅
 fetchFromURL('ftp://files.example.com'); // Would fail at runtime
 ```
 
-## State machine types (آلات الحالة)
+## State machine types (أنواع آلات الحالة)
 
 ```typescript
 type State = 'idle' | 'loading' | 'success' | 'error';
@@ -528,9 +528,9 @@ function transition(currentState: State, action: Action): State {
 }
 ```
 
-## Best practices (أفضل الممارسات)
+## Best practices (أفضل الممارسات {#best-practices})
 
-### Use them for consistency (للاتّساق)
+### Use them for consistency (استخدمها للاتّساق)
 
 ```typescript
 // ✅ Good: Enforce naming patterns
@@ -539,7 +539,7 @@ type HookName = `use${Capitalize<string>}`;
 type HandlerName = `handle${Capitalize<string>}`;
 ```
 
-### Avoid over-complexity (التعقيد المفرط)
+### Avoid over-complexity (تجنّب التعقيد المفرط)
 
 ```typescript
 // ❌ Too complex
@@ -549,7 +549,7 @@ type ComplexPattern = `${Uppercase<string>}_${number}_${Lowercase<string>}-${str
 type SimplePattern = `${string}-${number}`;
 ```
 
-### Combine with other features (الدمج مع ميزات أخرى)
+### Combine with other features (ادمجها مع ميزات أخرى)
 
 ```typescript
 // Template literals + mapped types

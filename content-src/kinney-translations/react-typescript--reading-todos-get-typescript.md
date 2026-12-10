@@ -6,7 +6,7 @@ title: "قراءة المهام (todos) بواسطة TypeScript"
 
 في هذا الدرس سنبني نظامًا جامعًا لقراءة المهام بكل الميزات التي يتوقعها المستخدمون في تطبيق حديث.
 
-## A typed GET request (طلب GET أساسي)
+## A typed GET request (طلب GET أساسي مع الأنواع)
 
 لنبدأ بالأساسيات:
 
@@ -70,7 +70,7 @@ function BasicTodoList() {
 }
 ```
 
-## Typed pagination params (الترقيم)
+## Typed pagination params (الترقيم بمعاملات آمنة الأنواع)
 
 التطبيقات الواقعية تحتاج ترقيمًا للصفحات حفاظًا على الأداء:
 
@@ -223,7 +223,7 @@ function PaginatedTodoList() {
 }
 ```
 
-## Typed filter params (التصفية)
+## Typed filter params (التصفية بمعاملات استعلام آمنة الأنواع)
 
 أضف قدرات التصفية بأنواع TypeScript سليمة:
 
@@ -368,7 +368,7 @@ function FilteredTodoList() {
 }
 ```
 
-## Infinite scroll (التمرير اللانهائي)
+## Infinite scroll (نمط التمرير اللانهائي)
 
 من أجل تجربة مستخدم حديثة، طبّق التمرير اللانهائي:
 
@@ -451,7 +451,7 @@ function InfiniteScrollTodos() {
 }
 ```
 
-## Caching strategy (التخزين المؤقت)
+## Caching strategy (استراتيجية التخزين المؤقت)
 
 طبّق التخزين المؤقت للتقليل من نداءات API:
 
@@ -582,7 +582,7 @@ function CachedTodoList() {
 }
 ```
 
-## Debounced search (تأجيل النداءات)
+## Debounced search (البحث مع تأجيل النداءات (debouncing))
 
 طبّق بحثًا كفؤًا مع تأجيل النداءات:
 
@@ -664,7 +664,7 @@ function SearchableTodos() {
 }
 ```
 
-## A full example: a todo reader (قارئ مهام)
+## A full example: a todo reader (مثال كامل: قارئ مهام متقدم)
 
 فيما يلي كل شيء مجتمعاً في مكوّن جاهز للإنتاج:
 
@@ -873,7 +873,7 @@ function AdvancedTodoReader() {
 }
 ```
 
-## Best practices (أفضل الممارسات)
+## Best practices (أفضل الممارسات {#best-practices})
 
 1. **استخدم حالات تحميل سليمة** — أظهر التغذية الراجعة دائمًا أثناء الجلب
 2. **عالج الأخطاء برفق** — وفّر خيارات إعادة محاولة ورسائل نافعة
@@ -893,6 +893,6 @@ function AdvancedTodoReader() {
 - استراتيجيات التخزين المؤقت
 - معالجة الأخطاء ومنطق إعادة المحاولة
 
-## What next? (ما التالي)
+## What next? (ما التالي؟)
 
 بعد أن نستطيع إنشاء المهام وقراءتها، لنطبّق التحديث بتغييراتٍ متفائلة (optimistic updates) واستراتيجيات تراجع سليمة.

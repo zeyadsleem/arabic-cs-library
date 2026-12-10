@@ -4,7 +4,7 @@ title: "تحسين التصيير على الخادم (SSR)"
 
 يستطيع التصيير على الخادم (SSR) أن يحسّن الأداء الملموس لتطبيقك تحسينًا هائلًا عبر إيصال محتوى ذي معنى قبل تحميل JavaScript — لكن SSR ضعيف التحسين قد يضرّ أكثر مما ينفع. فبين أزمنة التصيير الطويلة على الخادم، وجلب البيانات على شكل شلال، والترطيب المكلف، توجد طرق كثيرة لإيذاء نفسك. لنستكشف تقنيات عملية لبناء SSR سريع حقًا: استجابات متدفقة، واستراتيجيات تخزين مؤقت ذكية، وأنماط محسّنة لجلب البيانات، وترطيب لا يحجب الخيط الرئيسي.
 
-## The SSR performance challenge (تحدّي الأداء)
+## The SSR performance challenge (تحدّي أداء SSR)
 
 يضيف SSR خطوة حاسمة إلى خط التصيير لديك: إذ يحتاج خادمك إلى توليد HTML *قبل* إرسال أي شيء إلى العميل. وهذا يُدخل اختناقات أداء جديدة لا وجود لها في التطبيقات التي تعمل على العميل وحده:
 
@@ -15,7 +15,7 @@ title: "تحسين التصيير على الخادم (SSR)"
 
 والخبر السار؟ أن React 19 والأطر الحديثة تمنحنا أدوات قوية لحلّ هذه المشكلات بصورة منهجية.
 
-## Streaming SSR overview (SSR المتدفق)
+## Streaming SSR overview (نظرة عامة على SSR المتدفق)
 
 يتيح SSR المتدفق إرسال HTML أثناء توليده بدل انتظار اكتمال الصفحة. وهذا يقلّل زمن الوصول إلى البايت الأول (TTFB) تقليلًا هائلًا ويحسّن الأداء الملموس.
 
@@ -43,7 +43,7 @@ const stream = await renderToReadableStream(<App />, {
 }
 ```
 
-### Strategic `Suspense` boundaries (حدود استراتيجية)
+### Strategic `Suspense` boundaries (حدود `Suspense` الاستراتيجية)
 
 ضع حدود `Suspense` حول المكوّنات التي قد تؤخّر التصيير الأولي:
 
@@ -90,11 +90,11 @@ async function ProductDetails({ productId }: { productId: string }) {
 >
 > ضع حدود Suspense عند مستوى التفصيل الذي كنت ستُظهر عنده حالات التحميل بصورة طبيعية. فكثرة الحدود تخلق تعقيدًا، وقلّتها تفقدك مزايا التدفق.
 
-## Smart data fetching patterns (جلب البيانات)
+## Smart data fetching patterns (أنماط جلب البيانات الذكية)
 
 أكبر قاتل لأداء SSR هو جلب البيانات المتسلسل. فلا ينبغي لمكوّناتك أن تنشئ شلالات بيانات — اجلب ما تحتاجه على التوازي، وخزّن مؤقتًا بلا تردّد.
 
-### Preloading critical data (البيانات الحرجة)
+### Preloading critical data (التحميل المسبق للبيانات الحرجة)
 
 ابدأ جلب البيانات مبكرًا في معالج الطلب، قبل أن يبدأ React التصيير حتى:
 
@@ -126,7 +126,7 @@ export async function handleRequest(request: Request) {
 }
 ```
 
-### Unwrapping promises with `use()` (فكّ الوعود)
+### Unwrapping promises with `use()` (استخدم خُطّاف `use()` في React لفكّ الوعود)
 
 يتيح خُطّاف `use()` في React 19 للمكوّنات استهلاك الوعود (promises) مباشرة، فيُغني عن إدارة حالة معقّدة:
 
@@ -153,7 +153,7 @@ function ProductPage({ productPromise }: { productPromise: Promise<Product> }) {
 }
 ```
 
-### Parallel fetching with error boundaries (على التوازي)
+### Parallel fetching with error boundaries (جلب البيانات على التوازي مع حدود الأخطاء)
 
 اجلب البيانات المستقلة على التوازي وتعامل مع الإخفاقات بلباقة:
 
@@ -194,11 +194,11 @@ function ProductPage({ data }: { data: Awaited<ReturnType<typeof getPageData>> }
 }
 ```
 
-## Caching strategies that work (التخزين المؤقت)
+## Caching strategies that work (استراتيجيات تخزين مؤقت تنجح فعلًا)
 
 يعمل التخزين المؤقت الفعّال لـ SSR على مستويات متعددة: استجابات HTTP، والمكوّنات المصيّرة، وعمليات جلب البيانات. والمفتاح هو إبطال كل مستوى بالطريقة المناسبة.
 
-### HTTP-level caching (مستوى HTTP)
+### HTTP-level caching (تخزين الاستجابات مؤقتًا على مستوى HTTP)
 
 خزّن استجابات HTML الكاملة مؤقتًا للصفحات التي لا تتغيّر كثيرًا:
 
@@ -250,7 +250,7 @@ async function streamToString(stream: ReadableStream): Promise<string> {
 }
 ```
 
-### Component-level caching (مستوى المكوّن)
+### Component-level caching (التخزين المؤقت على مستوى المكوّن)
 
 خزّن تصييرات المكوّنات المكلفة مؤقتًا بمعزل عن الصفحة الكاملة:
 
@@ -282,7 +282,7 @@ function CachedExpensiveComponent({ data, ttl = 60000 }: { data: ComplexData; tt
 }
 ```
 
-### Fetching with deduplication (إزالة التكرار)
+### Fetching with deduplication (جلب البيانات مع إزالة التكرار)
 
 امنع استدعاءات API المكرّرة عندما تحتاج مكوّنات متعددة إلى البيانات نفسها:
 
@@ -323,11 +323,11 @@ async function ProductDetails({ productId }: { productId: string }) {
 }
 ```
 
-## Hydration performance (أداء الترطيب)
+## Hydration performance (تحسين أداء الترطيب)
 
 عند الترطيب غالبًا ما تتعثّر تطبيقات SSR — إذ يصبح HTML المصيّر على الخادم تفاعليًا، لكن هذه العملية قد تحجب الخيط الرئيسي مئات الملّيثانية.
 
-### Selective hydration (الترطيب الانتقائي)
+### Selective hydration (الترطيب الانتقائي مع `Suspense`)
 
 لا تُرطّب كل شيء دفعة واحدة. استخدم حدود Suspense لترطيب المكوّنات تدريجيًا:
 
@@ -357,7 +357,7 @@ function App() {
 }
 ```
 
-### Shrinking the JavaScript bundle (تصغير الحزمة)
+### Shrinking the JavaScript bundle (تصغير حجم حزمة JavaScript)
 
 JavaScript أقل يعني ترطيبًا أسرع. قسّم الشيفرة بلا تردّد وحمّل المكوّنات غير الحرجة عند الحاجة:
 
@@ -396,7 +396,7 @@ function ProductPage() {
 }
 ```
 
-### Avoiding hydration mismatches (عدم التطابق)
+### Avoiding hydration mismatches (تجنّب عدم تطابق الترطيب)
 
 يجبر عدم التطابق بين الخادم والعميل React على إعادة تصيير كل شيء من الصفر. ومن الأسباب الشائعة الطوابع الزمنية، والمعرّفات العشوائية، وواجهات API الخاصة بالمتصفح:
 
@@ -440,11 +440,11 @@ function StableComponent() {
 }
 ```
 
-## A realistic rollout strategy (استراتيجية التنفيذ)
+## A realistic rollout strategy (استراتيجية التنفيذ الواقعية)
 
 إليك مقاربة عملية لتنفيذ SSR محسّن في تطبيقك:
 
-### Measure first (قِس أولًا)
+### Measure first (قِس أولًا، ثم حسّن)
 
 أنشئ خطوط أساس للأداء قبل إجراء أي تغييرات:
 
@@ -471,7 +471,7 @@ export async function handleSSRRequest(request: Request) {
 }
 ```
 
-### A gradual approach (التحسين التدريجي)
+### A gradual approach (مقاربة التحسين التدريجي)
 
 ابدأ بأساس SSR متين، ثم أضف التحسينات طبقة فوق طبقة:
 
@@ -570,9 +570,9 @@ export function trackSSRMetrics(): SSRMetrics {
 }
 ```
 
-## Common pitfalls (المزالق الشائعة)
+## Common pitfalls (المزالق الشائعة وكيفية تجنّبها)
 
-### Over-eager data fetching (جلب مفرط)
+### Over-eager data fetching (جلب بيانات مفرط في الحماس)
 
 لا تجلب بيانات لن تستخدمها. استخدم جلبًا مشروطًا للبيانات بناءً على أذونات المستخدم، أو أعلام الميزات (feature flags)، أو معاملات URL:
 
@@ -614,7 +614,7 @@ async function getPageData(userId: string, currentUser?: User) {
 }
 ```
 
-### Cache invalidation complexity (تعقيد الإبطال)
+### Cache invalidation complexity (تعقيد إبطال الذاكرة المؤقتة)
 
 أبقِ إبطال الذاكرة المؤقتة بسيطًا بأنماط متسقة:
 

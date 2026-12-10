@@ -4,7 +4,7 @@ title: "التنسيق (Styling) باستخدام Csstype ووحدات CSS (CSS 
 
 التنسيق في React مع TypeScript لا يجب أن يشعر وكأنه معركة مستمرة مع مدقق الأنواع. سواء كنت تستخدم أنماط inline، أو وحدات CSS (CSS Modules)، أو تبني نظام تصميم (design system)، يمكن لـ TypeScript أن يجعل تنسيقك أكثر متانة وودية للمطوّر. لنتعرّف على كيفية كتابة أنماطك بشكل آمن الأنواع باستخدام `csstype`، ووحدات CSS، وأنماط inline styles التي تتوسّع.
 
-## The styling challenge (التحدي في التنسيق)
+## The styling challenge (التحدي في التنسيق وTypeScript)
 
 عند تنسيق مكوّنات React، 종종 تجد نفسك في أحد هذه المواقف:
 
@@ -15,7 +15,7 @@ title: "التنسيق (Styling) باستخدام Csstype ووحدات CSS (CSS 
 
 الخبر السار؟ تطوّر نظام TypeScript أدوات متطوّرة للتعامل مع كل هذه السيناريوهات بسلاسة.
 
-## Enter csstype (الأساس)
+## Enter csstype (دخول csstype: الأساس)
 
 حزمة [`csstype`](https://www.npmjs.com/package/csstype) توفّر تعريفات TypeScript شاملة لجميع خصائص وقيم CSS. هي ما بُني عليه نوع `CSSProperties` المدمج في React، وفهمها يفتح أنماط تنسيق أفضل.
 
@@ -23,7 +23,7 @@ title: "التنسيق (Styling) باستخدام Csstype ووحدات CSS (CSS 
 npm install csstype
 ```
 
-### Basic `csstype` usage (الاستخدام الأساسي)
+### Basic `csstype` usage (الاستخدام الأساسي لـ `csstype` {#basic-usage})
 
 في أبسط صوره، يمنحك `csstype` أنواعًا دقيقة لخصائص CSS:
 
@@ -41,7 +41,7 @@ const color: Property.Color = '#3b82f6';
 
 هذا بالفعل أدق من استخدام `string` في كل مكان، لكن القوة الحقيقية تأتي عند بناء مكوّنات قابلة لإعادة الاستخدام.
 
-## Typing inline styles correctly (الأنماط المضمّنة)
+## Typing inline styles correctly (كتابة Anماط Inline (Inline Styles) بشكل صحيح)
 
 `CSSProperties` في React مبني على `csstype`، لكن يمكنك توسيعه لحالات استخدام أكثر تحديدًا:
 
@@ -81,7 +81,7 @@ const StyledBox: React.FC<StyledBoxProps> = ({ children, style }) => {
 </StyledBox>
 ```
 
-### Custom style types (أنواع مخصّصة)
+### Custom style types (إنشاء أنواع نمط (Style Types) مخصّصة)
 
 لأنظمة التصميم، 종종 تريد تقييد خصائص معينة بقيم محدّدة:
 

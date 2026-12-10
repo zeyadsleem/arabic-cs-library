@@ -6,7 +6,7 @@ title: "useState مع TypeScript: الأساسيات"
 
 في هذا الدليل، سنبني تدريجيًا من أبسط أنماط useState إلى التعامل مع أشكال الحالة المعقّدة، مستخدمين واجهة JSONPlaceholder لقوائم المهام مثالًا واقعيًا في كلّ مراحل الشرح.
 
-## Inference: when TypeScript knows (استنتاج الأنواع)
+## Inference: when TypeScript knows (استنتاج الأنواع: حين يعرف TypeScript وحده)
 
 TypeScript ذكيّ في استنتاج الأنواع من القيم الابتدائية. وللأنواع الأولية البسيطة، لن تحتاج غالبًا إلى أنواع صريحة:
 
@@ -37,11 +37,11 @@ function TodoCounter() {
 
 أين الجمال هنا؟ يقيّد TypeScript تلقائيًا نوع `setCount` ليقبل الأعداد فقط أو دالةً تُعيد عددًا. فتحصل على أمانٍ وقت التصريف دون كتابة أي تعليق نوع واحد.
 
-## When inference falls short (كن صريحًا)
+## When inference falls short (حين لا يكفي الاستنتاج: كن صريحًا)
 
 رغم أنّ الاستنتاج ممتاز مع الأنواع الأولية، ستحتاج إلى أن تكون صريحًا في عدّة سيناريوهات شائعة:
 
-### Empty arrays, the classic trap (الفخّ الكلاسيكي)
+### Empty arrays, the classic trap (المصفوفات الفارغة: الفخّ الكلاسيكي)
 
 ```typescript
 function TodoList() {
@@ -68,7 +68,7 @@ function TodoList() {
 }
 ```
 
-### Union types for bounded values (القيم المقيَّدة)
+### Union types for bounded values (أنواع اتحادية للقيم المقيَّدة)
 
 حين لا ينبغي أن تتجاوز حالتك قيمًا معيّنة، وجّه TypeScript باستخدام الأنواع الاتحادية:
 
@@ -93,7 +93,7 @@ function TodoFilter() {
 }
 ```
 
-## Working with objects (نوع Todo)
+## Working with objects (العمل مع الكائنات: نوع Todo)
 
 لنعرّف نوع Todo استنادًا إلى بنية واجهة JSONPlaceholder:
 
@@ -144,7 +144,7 @@ function TodoItem() {
 }
 ```
 
-## null and undefined for async data (البيانات غير المتزامنة)
+## null and undefined for async data (نمط null/undefined للبيانات غير المتزامنة)
 
 حين لا تكون البيانات قد حُمِّلت بعد، فإن استخدام `null` أو `undefined` كقيمة ابتدائية للحالة نمطٌ شائع:
 
@@ -176,7 +176,7 @@ function TodoDetail({ todoId }: { todoId: number }) {
 }
 ```
 
-## Functional updates (الطريقة الآمنة)
+## Functional updates (التحديثات الوظيفية: الطريقة الآمنة)
 
 حين تعتمد حالتك التالية على حالتك السابقة، استخدم نمط التحديث الوظيفي. ويستنتج TypeScript تلقائيًا نوع المُعامل:
 
@@ -215,7 +215,7 @@ function TodoStats() {
 }
 ```
 
-## Complex state: split or merge (الحالة المعقّدة)
+## Complex state: split or merge (الحالة المعقّدة: متى تُقسِّم ومتى تُدمج)
 
 إن كان قرارك بين استخدام عدّة استدعاءات لـ `useState` أو دمج الحالة في كائن واحد يعتمد على العلاقة بين القيم:
 
@@ -261,7 +261,7 @@ function TodoApp() {
 }
 ```
 
-## Generic custom hooks (خُطّافات عامة)
+## Generic custom hooks (خُطّافات مخصّصة عامة مع useState)
 
 أنشئ منطقًا ذا حالة قابلًا لإعادة الاستخدام عبر خُطّافات مخصّصة عامة:
 
@@ -293,9 +293,9 @@ function TodoControls() {
 }
 ```
 
-## Common mistakes (أخطاء شائعة)
+## Common mistakes (الأخطاء الشائعة وكيف تتجنّبها)
 
-### Mistake 1: mutating state (الخطأ الأول)
+### Mistake 1: mutating state (الخطأ 1: تعديل الحالة مباشرة)
 
 ```typescript
 function TodoMutationBug() {
@@ -319,7 +319,7 @@ function TodoMutationBug() {
 }
 ```
 
-### Mistake 2: stale closures (الخطأ الثاني)
+### Mistake 2: stale closures (الخطأ 2: الإغلاقات القديمة (stale closures) في معالجات الأحداث)
 
 ```typescript
 function StaleClosureExample() {
@@ -345,7 +345,7 @@ function StaleClosureExample() {
 }
 ```
 
-### Mistake 3: over-typing (الخطأ الثالث)
+### Mistake 3: over-typing (الخطأ 3: تحديد الأنواع أكثر من اللازم)
 
 ```typescript
 // ❌ Unnecessary: TypeScript can infer this
@@ -361,7 +361,7 @@ const [items, setItems] = useState<string[]>([]);
 
 ## Performance tips (نصائح الأداء)
 
-### Tip 1: lazy initial state (النصيحة الأولى)
+### Tip 1: lazy initial state (نصيحة 1: حالة ابتدائية كسولة)
 
 حين تتطلّب الحالة الابتدائية حسابًا مكلفًا، استخدم دالةً:
 
@@ -381,7 +381,7 @@ function ExpensiveComponent() {
 }
 ```
 
-### Tip 2: batch state updates (النصيحة الثانية)
+### Tip 2: batch state updates (نصيحة 2: تجميع تحديثات الحالة)
 
 يجمع React تحديثات الحالة تلقائيًا في معالجات الأحداث:
 
@@ -411,7 +411,7 @@ function TodoBatching() {
 }
 ```
 
-## Putting it together (مثال كامل)
+## Putting it together (تجميع كل ما سبق: مثال كامل)
 
 إليك كل ما تعلّمناه في مكوّن عملي لقائمة المهام:
 
@@ -529,6 +529,6 @@ function TodoManager() {
 5. **قسّم الحالة بحسب المسؤوليات** - أبقِ الحالة غير المرتبطة منفصلة للحصول على شيفرة أنظف
 6. **هيّئ الحالة المكلفة كسولًا** - استخدم الدوال للحسابات الابتدائية المكلفة
 
-## What next? (ما التالي)
+## What next? (ما التالي؟)
 
 الآن بعد أن فهمتَ أساسيات useState مع TypeScript، أصبحتَ مستعدًا لخوض غمار جلب البيانات غير المتزامنة. في الدليل التالي، سنجمع useState مع useEffect لجلب مهام حقيقية من واجهة JSONPlaceholder، ومعالجة حالات التحميل، وإدارة الأخطاء — كل ذلك بأمانٍ كامل في الأنواع.

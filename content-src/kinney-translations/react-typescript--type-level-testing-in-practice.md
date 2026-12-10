@@ -4,7 +4,7 @@ title: "اختبار الأنواع (Type-Level Testing) في الممارسة"
 
 يمكن للأنواع أن تتدحرج (regress) بصمت. أضف اختبارات على مستوى الأنواع (type-level tests) للكشف عن الأعطال عند إعادة تشكيل الأنواع العامة (generics)، والتحميلات الزائدة (overloads)، والواجهات البرمجية العامة (public APIs).
 
-## `tsd` or `expectTypeOf` (أدوات الفحص)
+## `tsd` or `expectTypeOf` (`tsd` أو `expectTypeOf`)
 
 ```typescript
 // vitest + expectTypeOf
@@ -20,13 +20,13 @@ describe('Foo', () => {
 });
 ```
 
-## CI and type coverage (التكامل المستمر)
+## CI and type coverage (التكامل المستمر (CI) وتغطية الأنواع)
 
 - شغّل اختبارات الأنواع في CI تمامًا كما تفعل مع اختبارات الوحدة.
 - تتبّع ميزانيات «تغطية الأنواع»: امنع `any`، وفرض `noUncheckedIndexedAccess`.
 - اجعل إصدارات مكتبات المكوّنات مشروطة باجتياز تحقّقات الأنواع.
 
-## Testing polymorphic components (متعدّدة الأشكال)
+## Testing polymorphic components (اختبار المكوّنات متعدّدة الأشكال (Polymorphic))
 
 ```typescript
 import { expectTypeOf, it } from 'vitest';
@@ -42,7 +42,7 @@ it('infers correct props for anchor', () => {
 });
 ```
 
-## Preserving HOC props (مكوّنات higher-order)
+## Preserving HOC props (الحفاظ على خصائص مكوّنات higher-order (HOC))
 
 ```typescript
 function withLogging<P>(Comp: React.ComponentType<P>) {
@@ -57,7 +57,7 @@ const LoggedInput = withLogging(Input);
 expectTypeOf<Parameters<typeof LoggedInput>[0]>().toEqualTypeOf<InputProps>();
 ```
 
-## Setting up `tsd` (إعداد بديل)
+## Setting up `tsd` (بديل)
 
 ```json
 // package.json
@@ -83,12 +83,12 @@ import { Button } from '../dist';
 expectType<JSX.Element>(<Button />);
 ```
 
-## Protecting public APIs (الواجهات العامة)
+## Protecting public APIs (حماية الواجهات البرمجية العامة (Public APIs) في المكتبات)
 
 - صدّر الأنواع (`export type { ButtonProps }`) وتحقّق منها في `test:types`.
 - ثبّت overloads والقيم الافتراضية (defaults) للـ generics بتحقّقات موجّهة.
 
-## Snapshots of public types (لقطات الأنواع)
+## Snapshots of public types (لقطات (Snapshots) لأنواع مكوّنات public)
 
 ثبّت واجهتك البرمجية public بأنواع type snapshots باستخدام `tsd` أو `expectTypeOf`.
 

@@ -6,7 +6,7 @@ title: "مراقبة الأداء في الإنتاج"
 
 تسدّ المراقبة الحقيقية للمستخدمين (RUM) الفجوة بين الاختبارات الاصطناعية وتجربة المستخدم الفعلية. فهي تلتقط بيانات الأداء من مستخدمين حقيقيين عبر أجهزة حقيقية، وشبكات حقيقية، وأنماط استخدام حقيقية. وتكشف هذه البيانات مشكلات أداء تفوت الاختبارات الاصطناعية: عربة التسوّق البطيئة فقط حين تحتوي أكثر من 50 عنصرًا، أو البحث الذي يتدهور مع المستخدمين المتزامنين، أو علّة iOS التي لا تصيب إلا Safari 14.1.
 
-## Real user monitoring (المراقبة الحقيقية للمستخدمين)
+## Real user monitoring (فهم المراقبة الحقيقية للمستخدمين (RUM))
 
 تجمع المراقبة الحقيقية للمستخدمين مقاييس الأداء من جلسات مستخدمين فعلية، وتقدّم لك رؤى حول كيفية أداء تطبيق React لديك في العالم الحقيقي:
 
@@ -55,9 +55,9 @@ interface RUMData {
 
 وبخلاف المراقبة الاصطناعية التي تعمل في بيئات مضبوطة، تلتقط المراقبة الحقيقية للمستخدمين فوضى الاستخدام في العالم الواقعي: مستخدمون على شبكات بطيئة، وأجهزة قديمة، مع إضافات للمتصفح، وبرامج مكافحة فيروسات، وعشرات من علامات التبويب الأخرى المفتوحة.
 
-## Implementing Core Web Vitals (مؤشرات الويب)
+## Implementing Core Web Vitals (تنفيذ مراقبة مؤشرات الويب الأساسية)
 
-### Adding the Web Vitals library (دمج المكتبة)
+### Adding the Web Vitals library (دمج مكتبة Web Vitals في التطبيق)
 
 ```typescript
 // rum/web-vitals-collector.ts
@@ -249,7 +249,7 @@ const webVitalsCollector = new WebVitalsCollector({
 });
 ```
 
-### React-specific monitoring (مراقبة React)
+### React-specific monitoring (مراقبة الأداء الخاصة بـ React)
 
 ```typescript
 // rum/react-performance-monitor.ts
@@ -632,7 +632,7 @@ class PerformanceAwareErrorBoundary extends React.Component<
 }
 ```
 
-## An alerting system (التنبيهات)
+## An alerting system (نظام التنبيهات على الأداء)
 
 ```typescript
 // rum/performance-alerting.ts
@@ -987,7 +987,7 @@ const performanceAnalytics = new PerformanceAnalytics({
 });
 ```
 
-## Dashboard and reports (لوحة المعلومات)
+## Dashboard and reports (لوحة المعلومات والتقارير)
 
 ```typescript
 // rum/performance-dashboard.ts

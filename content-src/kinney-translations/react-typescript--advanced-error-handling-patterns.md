@@ -4,7 +4,7 @@ title: "أنماط متقدّمة للتعامل مع الأخطاء"
 
 التعامل مع الأخطاء هو المجال الذي تنهار فيه تطبيقات كثيرة بُنيت بـ React. يرى المستخدمون رسائل عامّة من نوع «حدث خطأ ما»، ويضيع المطوّرون معلومات أساسية عن التشخيص، ويصبح التعافي من الخطأ مستحيلًا. لكن مع TypeScript والأنماط السليمة، يمكننا بناء تطبيقات مرنة تتعامل مع الأخطاء بلياقة، وتقدّم تغذية راجعة ذات معنًى، وتتعافى تلقائيًا كلما أمكن ذلك.
 
-## An error handling philosophy (الفلسفة)
+## An error handling philosophy (فلسفة التعامل مع الأخطاء)
 
 التعامل الجيّد مع الأخطاء يقوم على ثلاثة أمور:
 
@@ -38,7 +38,7 @@ try {
 }
 ```
 
-## A tightly typed error system (نظام مُحكَم)
+## A tightly typed error system (نظام أخطاء مُحكَم الأنواع)
 
 ابدأ بنظام أنواع أخطاء شامل:
 
@@ -131,7 +131,7 @@ export class ErrorFactory {
 }
 ```
 
-## The Result pattern (نمط Result)
+## The Result pattern (نمط Result في التعامل مع الأخطاء)
 
 نفّذ نمط `Result` من أجل تعامل صريح مع الأخطاء:
 
@@ -187,7 +187,7 @@ export const Result = {
 };
 ```
 
-## An error-aware API client (عميل واعٍ)
+## An error-aware API client (عميل API واعي بالأخطاء)
 
 ابنِ عميل API يتعامل مع الأخطاء بمنهجية:
 
@@ -339,7 +339,7 @@ class ApiClient {
 export const api = new ApiClient('/api');
 ```
 
-## A React error hook (خُطّاف للتعامل)
+## A React error hook (خُطّاف React للتعامل مع الأخطاء)
 
 أنشئ خُطّافًا شاملًا للتعامل مع الأخطاء:
 
@@ -479,7 +479,7 @@ function reportError(error: AppError): void {
 }
 ```
 
-## An advanced error boundary (حدّ متقدّم)
+## An advanced error boundary (حدّ أخطاء متقدّم)
 
 أنشئ حدّ أخطاء متطوّرًا مع إمكانية التعافي:
 
@@ -695,7 +695,7 @@ function DefaultErrorFallback({
 };
 ```
 
-## An async operation hook (خُطّاف للعمليات)
+## An async operation hook (خُطّاف للعمليات غير المتزامنة مع التعامل مع الأخطاء)
 
 أنشئ خُطّافًا للتعامل مع العمليات غير المتزامنة مع تغطية شاملة للأخطاء:
 
@@ -826,7 +826,7 @@ export function useAsyncOperation<T, Args extends any[] = []>(
 }
 ```
 
-## Component-level handling (مستوى المكوّن)
+## Component-level handling (التعامل مع الأخطاء على مستوى المكوّن)
 
 ادمج التعامل مع الأخطاء داخل المكوّنات:
 
@@ -1019,7 +1019,7 @@ function ErrorCard({
 };
 ```
 
-## App-level handling (مستوى التطبيق)
+## App-level handling (التعامل مع الأخطاء على مستوى التطبيق)
 
 اضبط معالجة أخطاء على نطاق التطبيق كلّه:
 
@@ -1141,7 +1141,7 @@ function ErrorToast({ error, onDismiss }: {
 };
 ```
 
-## Testing error handling (اختبار التعامل)
+## Testing error handling (اختبار التعامل مع الأخطاء)
 
 اكتب اختبارات شاملة لحالات الأخطاء:
 
@@ -1392,7 +1392,7 @@ export const monitoredApi = {
 };
 ```
 
-## Best practices summary (خلاصة الممارسات)
+## Best practices summary (خلاصة أفضل الممارسات)
 
 1. **استخدم أخطاء مُحكَمة الأنواع** - أنشئ أنواع أخطاء شاملة بدلًا من كائنات `Error` عامّة
 2. **نفّذ نمط `Result`** - اجعل التعامل مع الأخطاء صريحًا وآمنًا من ناحية الأنواع

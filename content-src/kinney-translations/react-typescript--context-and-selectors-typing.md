@@ -6,7 +6,7 @@ title: "أنواع Context والمحدِّدات"
 
 سنغطّي كل شيء من السياقات المكتوبة الأنواع الأساسية إلى الأنماط المتقدّمة مثل السياقات المعتمدة على المحدِّدات التي تقلّل إعادة التصيير غير الضرورية، إضافة إلى بعض «حالات الاستخدام الواقعية™» التي تبرز فيها هذه الأنماط.
 
-## The basic typed context pattern (النمط الأساسي)
+## The basic typed context pattern (النمط الأساسي للسياق المكتوب الأنواع)
 
 لنبدأ بالأساس — سياق مكتوب الأنواع بشكل صحيح يلتقط الأخطاء وقت التجميع بدلًا من وقت التشغيل. إليك ما يلجأ إليه أغلب المطوّرين أولًا:
 
@@ -56,7 +56,7 @@ export function useUser(): UserContextType {
 >
 > أنشئ دائمًا خُطّافًا مخصّصًا للسياق بدلًا من تعريض `useContext` مباشرة. يتيح لك ذلك إضافة فحوص وقت التشغيل وتغليف نمط استخدام السياق.
 
-## Splitting state from actions (فصل الحالة)
+## Splitting state from actions (نمط فصل الحالة والإجراءات)
 
 للحالة الأكثر تعقيدًا، يمكن فصل السياق إلى حالة وإجراءات منفصلتين لتحسين الأداء وقابلية الصيانة معًا. يستعير هذا النمط أفكارًا من Redux لكنه يبقي الأمور أبسط:
 
@@ -185,7 +185,7 @@ export function useTodoActions(): TodoActions {
 - **الوضوح**: الفصل يجعل من الواضح ما هي الحالة وما هو السلوك
 - **الاختبار**: يمكنك اختبار الإجراءات بمعزل عن المكوّنات التي تستخدمها
 
-## The selector pattern (نمط المحدِّد)
+## The selector pattern (نمط المحدِّد: أداء يهمّ فعلًا)
 
 هنا تصبح الأمور مثيرة. يتيح لك نمط المحدِّد أن تشترك المكوّنات في الشرائح المحدّدة من الحالة التي تعنيها فقط، ما يقلّل بشكل كبير إعادة التصيير غير الضرورية:
 
@@ -318,7 +318,7 @@ function ThemeToggle() {
 >
 > خُطّاف `useSyncExternalStore` هو الطريقة التي توصي بها React 18 للاشتراك في المخازن الخارجية. فهو يتولّى التفاصيل المعقّدة لضمان عمل محدِّداتك بشكل صحيح مع ميزات React المتزامنة.
 
-## Advanced union types (الاتحادات المُميَّزة)
+## Advanced union types (أنواع متقدّمة عبر الاتحادات المُميَّزة)
 
 لمنح أمان أنواع أكبر، يمكنك استخدام الاتحادات المُميَّزة (discriminated unions) لضمان أن تكون حالة سياقك دائمًا في إعداد صالح:
 
@@ -378,11 +378,11 @@ function AuthenticatedApp() {
 }
 ```
 
-## Real use cases (حالات الاستخدام)
+## Real use cases (حالات الاستخدام الواقعية™)
 
 إليك بعض السيناريوهات التي تبرز فيها هذه الأنماط فعلًا:
 
-### A shopping cart tuned for speed (سلة التسوّق)
+### A shopping cart tuned for speed (سلة التسوّق مع تحسين الأداء)
 
 ```typescript
 // Separate contexts for cart data and UI state
@@ -404,7 +404,7 @@ function CartDrawer() {
 }
 ```
 
-### A multi-step form with validation (نموذج متعدّد الخطوات)
+### A multi-step form with validation (نموذج متعدّد الخطوات مع حالة التحقّق)
 
 ```typescript
 type FormState = {
@@ -436,11 +436,11 @@ function MetricCard({ metric }: { metric: keyof DashboardMetrics }) {
 }
 ```
 
-## Performance traps (مَطبّات الأداء)
+## Performance traps (مَطبّات الأداء وكيفية تجنّبها)
 
 عند تنفيذ هذه الأنماط، انتبه لهذه الأخطاء الشائعة:
 
-### Reference equality in selectors (تساوي المراجع)
+### Reference equality in selectors (تساوي المراجع في المحدِّدات)
 
 ```typescript
 // ❌ This creates a new array on every selector call
@@ -461,7 +461,7 @@ function useActiveTodos() {
 }
 ```
 
-### Recreating the provider (إعادة الإنشاء)
+### Recreating the provider (إعادة إنشاء مزوّد السياق)
 
 ```typescript
 // ❌ This creates a new context value object on every render
@@ -481,7 +481,7 @@ function AppProvider({ children }) {
 }
 ```
 
-## Testing typed contexts (اختبار السياقات)
+## Testing typed contexts (اختبار سياقاتك المكتوبة الأنواع)
 
 يصبح اختبار السياقات أسهل بكثير مع أنماط TypeScript الصحيحة:
 

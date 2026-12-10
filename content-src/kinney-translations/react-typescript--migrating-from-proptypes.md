@@ -6,7 +6,7 @@ title: "الانتقال من PropTypes إلى TypeScript"
 
 هذا الترحيل ليس مجرد مسألة إزالة اعتمادية (وإن كان ذلك جميلاً). إنه نقل التحقق من وقت التشغيل إلى وقت التجميع، حيث يمكنك اكتشاف المشكلات قبل وصولها إلى المستخدمين. فيتحسن محررك، ويصبح بناؤك أسرع، وتصبح خصائصك ذاتية التوثيق.
 
-## Why make the switch (لماذا التحويل)
+## Why make the switch (لماذا تجري هذا التحويل؟)
 
 قبل أن نتعمق في التفاصيل، دعونا نستعرض سريعاً لماذا يستحق هذا الترحيل وقتك:
 
@@ -73,7 +73,7 @@ const UserCard = ({ name, email, age = 0, isActive = false }: UserCardProps) => 
 
 لاحظ كم أصبح هذا أنظف؟ لقد أزلنا تعريف `PropTypes` المنفصل ونقلنا القيم الافتراضية مباشرة إلى تفكيك المعاملات (parameter destructuring). وتشير صيغة `?` إلى خصائص اختيارية، مما يجعل الواجهة أوضح للقراءة مما كانت عليه `PropTypes` يوماً.
 
-## Complex types (الأنواع المعقّدة)
+## Complex types (التعامل مع الأنواع المعقّدة)
 
 كانت لدى PropTypes بعض القيود عندما يتعلق الأمر ببنى البيانات المعقّدة. وهنا يتألق TypeScript:
 
@@ -126,7 +126,7 @@ const ProductList = ({ products, onProductClick, filters = {} }: ProductListProp
 
 انظر إلى نوع `onProductClick` هذا! مع PropTypes، كنا نتحقق فقط من كونه دالة. أما TypeScript فيخبرنا بدقة بالمعاملات التي يتوقعها وما يعيده. ويمكن لمحررك الآن إكمال المعامل `product` تلقائياً أثناء تنفيذك لمعالج النقر.
 
-## Unions and enums (الأنواع الاتحادية)
+## Unions and enums (ترحيل الأنواع الاتحادية والتعدادات)
 
 كان لدى PropTypes التابع `PropTypes.oneOf()` لمجموعات القيم المقيَّدة. أما الأنواع الاتحادية (union types) في TypeScript فهي أكثر قوة:
 
@@ -171,7 +171,7 @@ const Button = ({
 
 نصيحة المحترفين: عرّف أنواعك الاتحادية بشكل منفصل حتى تتمكن من إعادة استخدامها عبر المكوّنات. فإذا كان لديك عدة مكوّنات شبيهة بالأزرار، يمكنها جميعاً مشاركة النوع `ButtonVariant` نفسه.
 
-## Polymorphic components (متعددة الأشكال)
+## Polymorphic components (التعامل مع المكوّنات متعددة الأشكال)
 
 من المجالات التي عانت فيها `PropTypes` فعلاً المكوّنات متعددة الأشكال — أي المكوّنات التي يمكن أن تُصيَّر بوصفها عناصر HTML مختلفة. ويتعامل TypeScript مع هذا بأناقة:
 
@@ -206,7 +206,7 @@ const Heading = <T extends React.ElementType = 'h1'>({
 
 لا تحاول ترحيل كل شيء دفعة واحدة. إليك نهجاً عملياً:
 
-### Step 1: start with leaves (المكوّنات الورقية)
+### Step 1: start with leaves (الخطوة 1: ابدأ بالمكوّنات الورقية)
 
 ابدأ بالمكوّنات التي ليس لديها مكوّنات أبناء. وهي عادةً أسهل في الترحيل وتساعدك على بناء الثقة:
 
@@ -217,7 +217,7 @@ const LoadingSpinner = ({ size = 'medium' }: { size?: 'small' | 'medium' | 'larg
 };
 ```
 
-### Step 2: create shared types (أنواع مشتركة)
+### Step 2: create shared types (الخطوة 2: أنشئ أنواعاً مشتركة)
 
 مع تقدّمك في الترحيل، ستلاحظ أنماطاً متكررة. استخرج الأنواع المشتركة:
 
@@ -239,11 +239,11 @@ export interface ApiError {
 export type LoadingState = 'idle' | 'loading' | 'success' | 'error';
 ```
 
-### Step 3: migrate parents (المكوّنات الآباء)
+### Step 3: migrate parents (الخطوة 3: رحّل المكوّنات الآباء)
 
 بمجرد أن تصبح مكوّناتك الورقية معرّفة بالأنواع، اصعد في شجرة المكوّنات. وسيساعدك مترجم TypeScript على اكتشاف أي تناقضات.
 
-### Step 4: remove `PropTypes` (إزالة PropTypes)
+### Step 4: remove `PropTypes` (الخطوة 4: أزل `PropTypes`)
 
 احذف PropTypes الخاص بمكوّن بعد اكتمال ترحيله بالكامل فقط. هكذا تتأكد من أن أنواع TypeScript تعمل بشكل صحيح قبل أن تفقد شبكة الأمان التي يوفرها التحقق في وقت التشغيل.
 
@@ -254,7 +254,7 @@ npm uninstall prop-types
 yarn remove prop-types
 ```
 
-## Common traps (فخاخ شائعة)
+## Common traps (فخاخ شائعة وحلولها)
 
 ### Children props (خصائص الأبناء)
 
@@ -311,7 +311,7 @@ interface FormProps {
 
 سيتكفل محررك الآن بإكمال `event.target` و`event.preventDefault()` تلقائياً، وإخبارك بدقة بالخصائص المتاحة.
 
-## Runtime prop checks (وقت التشغيل)
+## Runtime prop checks (التحقق من الخصائص في وقت التشغيل)
 
 قد تسأل: «لكن، ماذا عن التحقق في وقت التشغيل؟ ماذا لو عادت واجهة الـ API بالبيانات تالفة؟»
 
@@ -359,7 +359,7 @@ UserCard.propTypes = {
 
 وفي التطبيقات الكبيرة ذات المكوّنات العديدة، يمكن أن يترجم هذا إلى انخفاض معتبر في حجم الحزمة (bundle) واستبدال أسرع للوحدات (hot module replacement) أثناء التطوير.
 
-## When to keep `PropTypes` (متى تحتفظ بها)
+## When to keep `PropTypes` (متى قد تحتفظ بـ `PropTypes`)
 
 هناك بضعة سيناريوهات قد ترغب فيها مؤقتاً بالاحتفاظ بـ `PropTypes`:
 

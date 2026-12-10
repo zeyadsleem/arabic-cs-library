@@ -8,9 +8,9 @@ title: "مراقبة INP في الإنتاج"
 
 لنبنِ نظامًا شاملًا لمراقبة INP يلتقط كل تفاعل، ويحدّد الأنماط، ويمنحك الرؤى التي تحتاجها لإصلاح مشكلات الأداء قبل أن يشتكي المستخدمون.
 
-## Building an INP monitoring system (نظام المراقبة)
+## Building an INP monitoring system (بناء نظام مراقبة INP)
 
-### Collecting core INP data (جمع البيانات)
+### Collecting core INP data (جمع بيانات INP الأساسي)
 
 ```typescript
 import { onINP, INPMetric, INPAttribution } from 'web-vitals';
@@ -162,9 +162,9 @@ interface PerformanceEventTiming extends PerformanceEntry {
 }
 ```
 
-## INP tracking for React (التتبّع)
+## INP tracking for React (تتبّع INP الخاص بـ React)
 
-### Component-level tracking (مستوى المكوّن)
+### Component-level tracking (تتبّع الأداء على مستوى المكوّن)
 
 ```typescript
 // HOC for component interaction tracking
@@ -269,7 +269,7 @@ const useINPTracking = (componentName: string) => {
 };
 ```
 
-### INP by route (حسب المسار)
+### INP by route (تحليل INP حسب المسار)
 
 ```typescript
 const useRouteINPTracking = () => {
@@ -362,9 +362,9 @@ interface InteractionMetric {
 }
 ```
 
-## Tying INP to user actions (ربط الإجراءات)
+## Tying INP to user actions (ربط INP بإجراءات المستخدم)
 
-### An attribution system (إسناد الإجراءات)
+### An attribution system (نظام إسناد الإجراءات)
 
 ```typescript
 class ActionAttributionSystem {
@@ -496,9 +496,9 @@ const useActionTracking = () => {
 };
 ```
 
-## A real user monitoring dashboard (لوحة المراقبة)
+## A real user monitoring dashboard (لوحة مراقبة المستخدمين الحقيقيين)
 
-### Aggregating INP metrics (تجميع المقاييس)
+### Aggregating INP metrics (تجميع مقاييس INP)
 
 ```typescript
 class INPAggregator {
@@ -646,7 +646,7 @@ interface BucketStats {
 }
 ```
 
-## Alerts and anomaly detection (كشف الشذوذ)
+## Alerts and anomaly detection (التنبيه وكشف الشذوذ)
 
 ```typescript
 class INPAnomalyDetector {
@@ -770,7 +770,7 @@ interface AnomalyResult {
 }
 ```
 
-## Best practices checklist (قائمة الممارسات)
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ✅ **اجمع بيانات شاملة:**
 

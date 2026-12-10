@@ -6,7 +6,7 @@ title: "flushSync في react-dom"
 
 تخيّل `flushSync` كفرامل الطوارئ في نظام التصيير لدى React. إنه مفيد للغاية عندما تحتاج إلى التنسيق مع واجهات برمجية أمرية (imperative APIs)، مثل تركيز العناصر أو قياس عقد DOM أو تشغيل الحركات، لكنه يأتي بمقايضات أداء تجعله شيئًا ينبغي أن تلجأ إليه نادرًا وعن قصد.
 
-## What is `flushSync`? (ما هو flushSync)
+## What is `flushSync`? (ما هو `flushSync`؟)
 
 `flushSync` دالة من `react-dom` تُجبر React على دفع أي تحديثات معلّقة بشكل متزامن قبل المتابعة. وعندما تغلّف تحديث حالة داخل `flushSync`، تطبّق React ذلك التحديث على DOM فورًا — بلا تجميع في دفعات، وبلا جدولة متزامنة، وبلا انتظار.
 
@@ -32,11 +32,11 @@ function MyComponent() {
 
 الفرق الجوهري هو التوقيت: عادةً تجمع React التحديثات في دفعات وتدفعها خلال دورة التصيير التالية. أما مع `flushSync` فأنت تُجبر هذا الدفع على الحدوث فورًا داخل التنفيذ المتزامن الحالي.
 
-## When you really need it (متى تحتاجه)
+## When you really need it (متى تحتاج إلى `flushSync` فعلًا)
 
 في معظم الأوقات، لا تحتاج إلى `flushSync`. فالسلوك الافتراضي في React بتجميع التحديثات هو غالبًا ما تريده. لكن هناك سيناريوهات محددة تصبح فيها التحديثات المتزامنة ضرورية:
 
-### Coordinating focus management (إدارة التركيز)
+### Coordinating focus management (التنسيق مع إدارة التركيز)
 
 من أكثر الاستخدامات المشروعة شيوعًا إدارة التركيز بعد تغييرات DOM:
 
@@ -93,7 +93,7 @@ function SearchableList({ items }: { items: string[] }) {
 
 من دون `flushSync`، قد يحدث استدعاء التركيز قبل أن تحدّث React الـ DOM، ما يؤدي إلى تركيز العنصر الخطأ أو عدم تركيز أي عنصر إطلاقًا.
 
-### Measuring DOM after updates (قياس العناصر)
+### Measuring DOM after updates (قياس عناصر DOM بعد التحديثات)
 
 أحيانًا تحتاج إلى قياس العناصر فورًا بعد تغيّر الحالة:
 
@@ -140,7 +140,7 @@ function CollapsiblePanel({ children }: { children: React.ReactNode }) {
 
 هنا نحتاج إلى تصيير المحتوى (موسّعًا) قبل أن نتمكن من قياس ارتفاعه الطبيعي لأجل الحركة.
 
-### Third-party library integration (مكتبات الطرف الثالث)
+### Third-party library integration (التكامل مع مكتبات الطرف الثالث)
 
 عند التكامل مع مكتبات تتوقّع تحديثات DOM فورية:
 
@@ -189,7 +189,7 @@ function ChartComponent({ data }: { data: ChartData[] }) {
 
 يأتي `flushSync` بتداعيات أداء حقيقية ينبغي أن تفهمها:
 
-### Breaking React batching (تجميع الدفعات)
+### Breaking React batching (كسر تجميع React للدفعات)
 
 عادةً تجمع React تحديثات حالة متعددة في دورة تصيير واحدة. ويكسر `flushSync` هذا التحسين:
 
@@ -226,7 +226,7 @@ function GoodExample() {
 }
 ```
 
-### Blocking the main thread (الخيط الرئيسي)
+### Blocking the main thread (حجب الخيط الرئيسي)
 
 يُجبر `flushSync` عملًا متزامنًا على الخيط الرئيسي، ما قد يسبب تقطيعًا في الأداء:
 
@@ -272,9 +272,9 @@ function BetterList({ items }: { items: Item[] }) {
 }
 ```
 
-## Best practices (أفضل الممارسات)
+## Best practices (أفضل الممارسات والإرشادات)
 
-### Use it rarely and deliberately (نادرًا وبهدف)
+### Use it rarely and deliberately (استخدمه نادرًا وبهدف)
 
 لا تلجأ إلى `flushSync` إلا عندما تكون لديك حاجة تنسيق محددة:
 
@@ -306,7 +306,7 @@ function Counter() {
 }
 ```
 
-### Prefer alternatives when you can (فضّل البدائل)
+### Prefer alternatives when you can (فضّل البدائل عندما يكون ذلك ممكنًا)
 
 غالبًا ما تستطيع آليات React المدمجة تلبية احتياجاتك من دون `flushSync`:
 
@@ -327,7 +327,7 @@ function MeasuredComponent({ content }: { content: string }) {
 }
 ```
 
-### Batch multiple updates (اجمع التحديثات)
+### Batch multiple updates (اجمع تحديثات متعددة)
 
 إذا كان لا بد من استخدام `flushSync`، فاجمع التحديثات المرتبطة معًا:
 
@@ -352,7 +352,7 @@ const handleBadUpdate = () => {
 };
 ```
 
-## React 18+ considerations (اعتبارات React)
+## React 18+ considerations (اعتبارات React 18+)
 
 مع ميزات التصيير المتزامن في React 18، ثمة اعتبارات إضافية لـ `flushSync`:
 
@@ -384,7 +384,7 @@ function SearchResults() {
 }
 ```
 
-### Working with `Suspense` (العمل مع Suspense)
+### Working with `Suspense` (العمل مع `Suspense`)
 
 لا يتعامل `flushSync` بلطف مع حدود Suspense:
 
@@ -404,11 +404,11 @@ function ProblematicComponent() {
 }
 ```
 
-## Debugging problems (تصحيح المشكلات)
+## Debugging problems (تصحيح مشكلات `flushSync`)
 
 عندما تسوء الأمور مع `flushSync`، إليك أساليب التصحيح الشائعة:
 
-### The DevTools profiler (محلّل الأداء)
+### The DevTools profiler (محلّل الأداء في React DevTools)
 
 يمكن لمحلّل الأداء في React DevTools أن يعرض لك أثر الأداء:
 
@@ -425,7 +425,7 @@ function ProfiledComponent() {
 }
 ```
 
-### Timing with the console (قياس التوقيت)
+### Timing with the console (قياس التوقيت بوحدة التحكم)
 
 قِس العمل المتزامن:
 
@@ -444,11 +444,11 @@ function TimedComponent() {
 }
 ```
 
-## When not to use it (متى تتجنّبه)
+## When not to use it (متى لا تستخدم `flushSync`)
 
 إليك بعض الأنماط المضادة الشائعة التي ينبغي تجنّبها:
 
-### Form validation (التحقق من النماذج)
+### Form validation (التحقق من صحة النماذج)
 
 ```typescript
 // ❌ Don't use flushSync for form validation
@@ -511,7 +511,7 @@ function BadDataFetching() {
 }
 ```
 
-## A real example: focus in a modal (النافذة المنبثقة)
+## A real example: focus in a modal (مثال من الواقع: إدارة التركيز في النافذة المنبثقة)
 
 إليك مثالًا كاملًا يوضّح الاستخدام الصحيح لـ `flushSync` لإدارة التركيز في النافذة المنبثقة:
 

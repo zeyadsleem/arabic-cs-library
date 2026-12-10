@@ -4,7 +4,7 @@ title: "طلبات DELETE وتنظيف الحالة"
 
 يبدو حذف البيانات بسيطًا — أزله من المصفوفة واعتبر الأمر منتهيًا. لكن تطبيقات الإنتاج تحتاج إلى نوافذ تأكيد، وإمكانية التراجع (undo)، والحذف الناعم (soft delete)، وتنظيف سليم للبيانات المرتبطة. يساعدنا TypeScript على تنفيذ هذه الأنماط بأمان، ويضمن تعاملنا مع جميع الحالات الحدّية التي تصاحب العمليات المدمّرة.
 
-## The basic delete pattern (النمط الأساسي)
+## The basic delete pattern (النمط الأساسي للحذف)
 
 لنبدأ بتنفيذ حذف بسيط:
 
@@ -62,7 +62,7 @@ function BasicTodoDeleter() {
 }
 ```
 
-## Optimistic delete with rollback (التراجع)
+## Optimistic delete with rollback (الحذف المتفائل مع التراجع)
 
 نفّذ حذفًا فوريًا مع إمكانية التراجع:
 
@@ -200,7 +200,7 @@ function UndoableTodoList() {
 }
 ```
 
-## The confirm dialog pattern (نافذة التأكيد)
+## The confirm dialog pattern (نمط نافذة التأكيد)
 
 أضف خطوة تأكيد قبل الإجراءات المدمّرة:
 
@@ -308,7 +308,7 @@ function TodosWithConfirmDelete() {
 }
 ```
 
-## Soft delete (الحذف الناعم)
+## Soft delete (نمط الحذف الناعم)
 
 نفّذ حذفًا ناعمًا تُوسم فيه العناصر كمحذوفة دون إزالتها:
 
@@ -467,7 +467,7 @@ function SoftDeleteTodos() {
 }
 ```
 
-## Bulk deletes (الحذف بالدفعات)
+## Bulk deletes (عمليات الحذف بالدفعات)
 
 احذف عناصر متعدّدة بكفاءة:
 
@@ -599,7 +599,7 @@ function BatchDeleteTodos() {
 }
 ```
 
-## Cascading deletes (الحذف المتتالي)
+## Cascading deletes (عمليات الحذف المتتالية)
 
 تعامل مع حذف البيانات المرتبطة:
 
@@ -729,7 +729,7 @@ function CascadingDeleteTodos() {
 }
 ```
 
-## A custom delete hook (خُطّاف مخصّص)
+## A custom delete hook (خُطّاف مخصّص لعمليات الحذف)
 
 اجمع منطق الحذف داخل خُطّاف قابل لإعادة الاستخدام:
 
@@ -825,7 +825,7 @@ function useDelete<T extends { id: number }>(
 }
 ```
 
-## Best practices (أفضل الممارسات)
+## Best practices (أفضل الممارسات {#best-practices})
 
 1. **أكّد دائمًا الإجراءات المدمّرة** — استخدم نوافذ التأكيد أو إمكانية التراجع
 2. **نفّذ الحذف الناعم متى أمكن** — أبقِ البيانات قابلة للاسترجاع
@@ -843,6 +843,6 @@ function useDelete<T extends { id: number }>(
 - عمليات بالدفعات لزيادة الكفاءة
 - تنظيف سليم للحالة ومعالجة الأخطاء
 
-## What next? (ما التالي)
+## What next? (ما التالي؟)
 
 لنجمع كل ذلك معًا الآن في تطبيق مهام متكامل يعمل بعمليات CRUD.

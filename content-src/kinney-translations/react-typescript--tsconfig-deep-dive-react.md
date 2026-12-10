@@ -81,7 +81,7 @@ title: "غوص أعمق في tsconfig.json"
 }
 ```
 
-## Target and libraries (الهدف والمكتبات)
+## Target and libraries (ضبط الهدف والمكتبات)
 
 ### `"target": "ES2022"` (الهدف)
 
@@ -170,7 +170,7 @@ import { Button } from '../components/Button.tsx';
 
 **🔒 خيار أكثر صرامة:** اضبطه على `true` لفحص أنواع كامل في ملفات JS
 
-## Emit settings (ضبط الإخراج)
+## Emit settings (ضبط الإخراج (Emit))
 
 ### `"noEmit": true` (بلا إخراج)
 
@@ -291,7 +291,7 @@ switch(action) {
 }
 ```
 
-## Code quality checks (جودة الشيفرة)
+## Code quality checks (فحوص جودة الشيفرة)
 
 ### `"noUnusedLocals": false` / `"noUnusedParameters": false` (غير المستخدمة)
 
@@ -329,7 +329,7 @@ function example() {
 }
 ```
 
-## Module resolution options (حلّ الوحدات)
+## Module resolution options (خيارات حلّ الوحدات)
 
 ### `"esModuleInterop": true` (التوافق مع الوحدات)
 
@@ -457,13 +457,13 @@ import Button from '@components/Button';
 ]
 ```
 
-## Advanced: multi-config strategy (الضبط المتعدّد)
+## Advanced: multi-config strategy (متقدّم: استراتيجية الضبط المتعدّد)
 
-### The base config (الضبط الأساسي)
+### The base config (الضبط الأساسي (`tsconfig.json`))
 
 ضبطك الرئيسي (المُبيَّن أعلاه)
 
-### The Node config (ضبط Node)
+### The Node config (ضبط Node (`tsconfig.node.json`) في الإعدادات)
 
 لإعداد Vite وسكربتات Node.js:
 
@@ -479,7 +479,7 @@ import Button from '@components/Button';
 }
 ```
 
-### The build config (ضبط البناء)
+### The build config (ضبط البناء (`tsconfig.build.json`))
 
 أكثر صرامة للإنتاج:
 
@@ -494,7 +494,7 @@ import Button from '@components/Button';
 }
 ```
 
-### The server config (ضبط الخادم)
+### The server config (ضبط مكوّنات الخادم (`tsconfig.server.json`))
 
 إن كنت تستخدم مكوّنات خادم React:
 
@@ -509,7 +509,7 @@ import Button from '@components/Button';
 }
 ```
 
-### Dev versus production (التطوير والإنتاج)
+### Dev versus production (إعدادات التطوير مقابل الإنتاج)
 
 قد ترغب في مستويات صرامة مختلفة أثناء التطوير:
 
@@ -537,7 +537,7 @@ import Button from '@components/Button';
 }
 ```
 
-## Where we chose developer experience (تجربة المطور)
+## Where we chose developer experience (حيث اخترنا تجربة المطور على الصرامة)
 
 ### `noUncheckedIndexedAccess` (غير مُضمَّن)
 
@@ -616,7 +616,7 @@ function getUser(users: User[], id: string) {
 3. **لا تنسَ `isolatedModules`** - مطلوبة لـ Vite
 4. **لا تخلط بين أدوات البناء** - دع Vite يبني و TypeScript يفحص
 
-## Checking your config (فحص الضبط)
+## Checking your config (فحص ضبطك)
 
 شغّل هذه الأوامر للتحقق:
 
@@ -631,9 +631,9 @@ npx tsc --showConfig
 npx tsc --noEmit --explain-files | grep "yourfile.tsx"
 ```
 
-## React 19 features (ميزات React الحديثة)
+## React 19 features (React 19 وميزات React الحديثة)
 
-### `use` hook support (دعم الخُطّاف)
+### `use` hook support (دعم خُطّاف `use`)
 
 يتطلّب خُطّاف `use` في React 19 كتابة أنواع غير متزامنة صحيحة:
 
@@ -652,7 +652,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### Concurrent type safety (أمان الأنواع)
+### Concurrent type safety (أمان أنواع الميزات المتزامنة)
 
 تستفيد الميزات المتزامنة في React 19 من الأنماط غير المتزامنة الصارمة. ويضمن الضبط أعلاه:
 
@@ -660,7 +660,7 @@ function UserProfile({ userId }: { userId: string }) {
 - أن حدود اللاتزامن واضحة
 - أن حدود Suspense تعمل بشكل صحيح مع TypeScript
 
-## Verifying your config (التحقق من الضبط)
+## Verifying your config (التحقق من ضبطك)
 
 أنشئ ملف اختبار بسيطًا للتحقق من أن ضبطك يعمل:
 
@@ -684,7 +684,7 @@ console.log(maybeUser.name); // Should error with strict checks
 
 شغّل `tsc --noEmit` للتأكد من أن كل شيء يُفحص بأنواعه بشكل صحيح، ثم احذف ملف الاختبار.
 
-## Keeping config current (إبقاء الضبط محدّثًا)
+## Keeping config current (إبقاء ضبطك محدَّثًا)
 
 يتطوّر React و TypeScript بسرعة. إليك كيف تبقى على اطّلاع:
 

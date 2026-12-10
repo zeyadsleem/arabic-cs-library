@@ -6,7 +6,7 @@ title: "أنواع المكوّنات المركّبة والخانات"
 
 الفكرة المحورية في المكوّنات المركّبة أن المكوّن الأصل يدير الحالة المشتركة بينما تتولّى المكوّنات الفرعية منطق تصييرها الخاص. ويساعدنا TypeScript على التأكّد من نمذجة هذه العلاقات على نحو صحيح وأن تدفّق البيانات بين المكوّنات يسير بطرق يمكن التنبّؤ بها.
 
-## Understanding compound components (المكوّنات المركّبة)
+## Understanding compound components (فهم المكوّنات المركّبة)
 
 قبل الغوص في تفاصيل TypeScript، لنثبّت ما الذي يجعل المكوّن مركّبًا. في جوهره، هو مجموعة مكوّنات مصمّمة للعمل معًا، حيث:
 
@@ -48,7 +48,7 @@ function MenuItem({ id, children, selectedId, onSelect }) {
 
 هذا يعمل، لكن من دون أمان أنواع. فالمكوّن الأصل يمكنه تمرير أي شيء إلى الأبناء، وقد لا يتلقّى الأبناء الخصائص التي يتوقّعونها، ولا تتوفّر لدينا أي ضمانات بشأن شكل بياناتنا. لنصلح ذلك.
 
-## Building a typed Menu (بناء مكوّن Menu)
+## Building a typed Menu (بناء مكوّن Menu آمن الأنواع)
 
 لنبدأ بمكوّن Menu يوضّح المفاهيم الأساسية. نريد التأكّد من أن مكوّنات MenuItem تتلقّى الخصائص الصحيحة وأن Menu لا يمكن أن يحوي إلا أبناء صالحين.
 
@@ -159,7 +159,7 @@ function App() {
 >
 > استخدام React Context يُغني عن الحاجة إلى `React.cloneElement`، وهي قد تسبّب مشكلات مع TypeScript ولا تحافظ على توجيه المراجع (ref forwarding).
 
-## An advanced Menu with slots (خصائص الخانات)
+## An advanced Menu with slots (قائمة Menu متقدّمة مع خصائص الخانات)
 
 أحيانًا تريد تحكّمًا أكبر في العرض. لنوسّع Menu لدينا ليدعم خصائص التصيير (render props) (المعروفة أيضًا بـ«خصائص الخانات» (slot props) في بعض الأطر):
 
@@ -210,7 +210,7 @@ Menu.ItemSlot = MenuItemSlot;
 </Menu>
 ```
 
-## Typed Tab components (مكوّنات Tab)
+## Typed Tab components (بناء مكوّنات Tab آمنة الأنواع)
 
 تبقى Tab حالة استخدام ممتازة أخرى للمكوّنات المركّبة. لنبنِ نظام Tab مرنًا:
 
@@ -364,7 +364,7 @@ function App() {
 >
 > لاحظ كيف يسجّل TabPanel نفسه تلقائيًا لدى الحاوية. هذا يمنع المشكلة الشائعة بإضافة التبويب إلى قائمة التبويبات.
 
-## Generic List components (مكوّنات List)
+## Generic List components (مكوّنات List عامة مع قيود على العناصر)
 
 في مثالنا الأخير، لنبنِ مكوّن List عامًا يمكنه العمل مع أي نوع من البيانات مع الحفاظ على أمان الأنواع:
 
@@ -508,9 +508,9 @@ function UserList({ users }: { users: User[] }) {
 >
 > كن حذرًا مع السياق العام (generic context). فقد يجد TypeScript صعوبة أحيانًا في الاستنتاج عبر حدود المكوّنات، لذا قد تحتاج إلى تعليقات نوع صريحة.
 
-## Common traps (المَطبّات الشائعة)
+## Common traps (المَطبّات الشائعة وحلولها)
 
-### Trap: wrong context assertion (تأكيد خاطئ)
+### Trap: wrong context assertion (المطبّة: تأكيد نوع السياق بشكل خاطئ)
 
 ```typescript
 // ❌ Bad: Unsafe type assertion
@@ -526,7 +526,7 @@ function useSomeContext() {
 }
 ```
 
-### Trap: weak generic inference (استنتاج ضعيف)
+### Trap: weak generic inference (المطبّة: مكوّنات عامة ذات استنتاج ضعيف)
 
 ```typescript
 // ❌ Bad: TypeScript can't infer the type
@@ -540,7 +540,7 @@ function useSomeContext() {
 </List>
 ```
 
-### Trap: missing `readonly` (نسيان readonly)
+### Trap: missing `readonly` (المطبّة: نسيان `readonly` في الخصائص)
 
 ```typescript
 // ❌ Bad: Arrays are mutable
@@ -585,7 +585,7 @@ const MenuItem = memo(({ id, disabled = false, children }: MenuItemProps) => {
 });
 ```
 
-## Real use cases (حالات الاستخدام)
+## Real use cases (حالات الاستخدام الواقعية™)
 
 الأنماط التي استكشفناها تعمل بشكل ممتاز بشكل خاص مع:
 

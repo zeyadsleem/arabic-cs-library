@@ -34,7 +34,7 @@ console.log(add(2, 3));
 
 يعمل اهتزاز الشجرة لأن وحدات ES6 ذات **بنية ساكنة** — إذ يمكن تحديد الاستيرادات والتصديرات وقت الترجمة دون تنفيذ الشيفرة.
 
-### Static analysis (التحليل الساكن)
+### Static analysis (عملية التحليل الساكن)
 
 ```typescript
 // Bundler analysis process:
@@ -64,9 +64,9 @@ const eliminatedExports = [
 >
 > لا يعمل اهتزاز الشجرة إلا مع وحدات ES6 (import/export). أما وحدات CommonJS (require/module.exports) فلا يمكن تحليلها ساكنًا، فتُضمَّن دائمًا كاملة.
 
-## Common failures (إخفاقات شائعة)
+## Common failures (إخفاقات شائعة في اهتزاز الشجرة)
 
-### Problem 1: side-effect imports (استيرادات الآثار)
+### Problem 1: side-effect imports (المشكلة 1: استيرادات الآثار الجانبية)
 
 ```typescript
 // ❌ This prevents tree shaking of the entire module
@@ -84,7 +84,7 @@ import 'some-library/styles.css'; // Specific side effect
 import { specificFunction } from 'some-library';
 ```
 
-### Problem 2: default exports and barrels (ملفات البرميل)
+### Problem 2: default exports and barrels (المشكلة 2: التصديرات الافتراضية وملفات البرميل)
 
 ```typescript
 // ❌ Barrel files can prevent tree shaking
@@ -108,7 +108,7 @@ export { Modal } from './Modal';
 export { DataTable } from './DataTable';
 ```
 
-### Problem 3: class instance copies (نسخ الأصناف)
+### Problem 3: class instance copies (المشكلة 3: إنشاء نسخ الأصناف)
 
 ```typescript
 // ❌ Class instantiation can pull in entire classes
@@ -122,7 +122,7 @@ import { utilityFunction } from 'big-library';
 const result = utilityFunction(); // Only the function included
 ```
 
-## Third-party import tuning (مكتبات الأطراف الثالثة)
+## Third-party import tuning (تحسين استيرادات مكتبات الأطراف الثالثة)
 
 ### Optimizing Lodash (تحسين Lodash)
 
@@ -146,7 +146,7 @@ import { debounce, throttle } from 'lodash-es';
 import { debounce } from 'es-toolkit'; // Modern, smaller alternative
 ```
 
-### Optimizing MUI (تحسين Material-UI)
+### Optimizing MUI (تحسين Material-UI / MUI)
 
 ```typescript
 // ❌ Imports entire component library
@@ -182,7 +182,7 @@ import SettingsIcon from '@mui/icons-material/Settings';
 import UserIcon from '@mui/icons-material/User';
 ```
 
-### Optimizing React Icons (تحسين الأيقونات)
+### Optimizing React Icons (تحسين React Icons لتصغير حجم الحزمة)
 
 ```typescript
 // ❌ Bad: Imports all icon sets
@@ -218,7 +218,7 @@ export function Icon({ name, ...props }: { name: keyof typeof iconMap }) {
 }
 ```
 
-## Advanced configuration (تهيئة متقدّمة)
+## Advanced configuration (تهيئة متقدّمة لاهتزاز الشجرة)
 
 ### Webpack tuning (تحسين Webpack)
 
@@ -289,7 +289,7 @@ module.exports = {
 };
 ```
 
-### Declaring side effects (الآثار الجانبية)
+### Declaring side effects (إعلان الآثار الجانبية في package.json)
 
 ```json
 {
@@ -329,9 +329,9 @@ module.exports = {
 }
 ```
 
-## Testing effectiveness (اختبار الفعالية)
+## Testing effectiveness (اختبار فعالية اهتزاز الشجرة)
 
-### Bundle analysis for tree shaking (تحليل الحزمة)
+### Bundle analysis for tree shaking (تحليل الحزمة لأجل اهتزاز الشجرة)
 
 ```typescript
 // analyze-tree-shaking.js
@@ -455,7 +455,7 @@ async function analyzeTreeShaking() {
 }
 ```
 
-### Runtime verification (التحقق وقت التشغيل)
+### Runtime verification (التحقق من اهتزاز الشجرة وقت التشغيل)
 
 ```typescript
 // Development utility to detect unused imports
@@ -536,7 +536,7 @@ module.exports = function ({ types: t }) {
 };
 ```
 
-## Per-library optimizations (تحسينات خاصة)
+## Per-library optimizations (تحسينات خاصة بكل مكتبة)
 
 ### Date libraries (مكتبات التواريخ)
 
@@ -598,7 +598,7 @@ function App() {
 }
 ```
 
-### Utility libraries (الأدوات المساعدة)
+### Utility libraries (مكتبات الأدوات المساعدة)
 
 ```typescript
 // Create your own tree-shakeable utility library
@@ -625,7 +625,7 @@ export function debounce<T extends (...args: any[]) => any>(
 import { debounce, formatCurrency } from './utils';
 ```
 
-## Monitoring in CI/CD (المراقبة في CI)
+## Monitoring in CI/CD (مراقبة اهتزاز الشجرة في CI/CD)
 
 ```javascript
 // ci/check-tree-shaking.js
@@ -773,9 +773,9 @@ monitor.checkTreeShaking().catch(console.error);
 
 لتقنيات تحليل الحزمة المفصّلة، انظر [تحليل الحزم بعمق](https://stevekinney.com/courses/react-performance/bundle-analysis-deep-dive).
 
-## Common pitfalls and fixes (مزالق شائعة)
+## Common pitfalls and fixes (مزالق شائعة وحلولها)
 
-### Pitfall: side effects in pure functions (الآثار الجانبية)
+### Pitfall: side effects in pure functions (مَزلق: الآثار الجانبية في الدوال النقية)
 
 ```typescript
 // ❌ This looks pure but has side effects
@@ -798,7 +798,7 @@ export function createCounter(initialValue = 0) {
 }
 ```
 
-### Pitfall: dynamic imports break analysis (الاستيرادات الديناميكية)
+### Pitfall: dynamic imports break analysis (مَزلق: الاستيرادات الديناميكية تكسر التحليل الساكن)
 
 ```typescript
 // ❌ Dynamic require breaks tree shaking
@@ -811,7 +811,7 @@ import { add, subtract } from './utils';
 const result = someCondition ? add(a, b) : subtract(a, b);
 ```
 
-### Pitfall: re-exports that block shaking (إعادة التصدير)
+### Pitfall: re-exports that block shaking (مَزلق: إعادة التصدير دون اهتزاز الشجرة)
 
 ```typescript
 // ❌ This might export everything from lodash
