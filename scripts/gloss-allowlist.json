@@ -394,11 +394,5 @@
     "page": "content/mooc/part-9--6-more-examples-with-classes.md",
     "term": "2 +",
     "reason": "Arithmetic fragment in bold inside an example, not a term gloss."
-  },
-  {
-    "course": "kinney",
-    "page": "content/kinney/testing--how-tests-work.md",
-    "term": "expectation library",
-    "reason": "The source misspells it as \"libary\", so the words the gloss needs never sit together in the source; the gloss is right and the source is wrong."
   }
 ]
