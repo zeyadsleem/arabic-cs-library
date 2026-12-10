@@ -62,7 +62,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ## 4.3 Process Creation: A Little More Detail (إنشاء العملية: تفصيل إضافي صغير)
 
-من الألغاز التي يجدر بنا كشف بعضها كيف تتحوّل الـ programs إلى processes. وتحديدًا، كيف يجعل الـ operating system programًا يعمل؟ وكيف يعمل إنشاء الـ process فعليًا؟
+من الألغاز التي يجدر بنا كشف بعضها كيف تتحوّل الـ programs إلى processes. وتحديدًا، كيف يجعل الـ operating system برنامجًا يعمل؟ وكيف يعمل إنشاء الـ process فعليًا؟
 
 أول ما يجب أن يفعله الـ operating system لتشغيل program هو **loading (تحميل)** شيفرته وأي data ساكنة (كالمتغيّرات المهيّأة) إلى الـ memory، إلى address space الـ process. فالـ programs تقبع ابتداءً على الـ disk (أو، في بعض الأنظمة الحديثة، على أقراص الحالة الصلبة القائمة على الذاكرة الوميضية) في **executable (صيغة تنفيذية)** من نوع ما؛ ومن ثمّ فإن loading الـ program والـ data الساكنة إلى الـ memory يتطلّب من الـ operating system قراءة تلك البايتات من الـ disk ووضعها في الـ memory في مكان ما (كما في الشكل 4.1).
 
