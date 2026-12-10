@@ -21,7 +21,7 @@ title: "فهم المطابقة (Reconciliation) في React 19"
 
 تتبع مطابقة React مجموعة من القواعد المتوقّعة. فهم هذه القواعد جوهري لأنها تحدّد متى تُعاد مكوّناتك للتصيير ومدى كفاءة أداء تطبيقك.
 
-### Different types (القاعدة 1)
+### Different types (القاعدة 1: أنواع العناصر المختلفة = استبدال كامل)
 
 عندما تصادف React عناصر من أنواع مختلفة في الموضع نفسه، فإنها تهدم الشجرة الفرعية بالكامل وتبني واحدة جديدة من الصفر.
 
@@ -48,7 +48,7 @@ function Application({ isLoggedIn }: { isLoggedIn: boolean }) {
 
 هذا مكلف ويفقد حالة المكوّن. أما النهج الثاني فيُبقي `div` نفسه ويحدّث محتواه النصي فقط.
 
-### Keys decide identity (القاعدة 2)
+### Keys decide identity (القاعدة 2: تُقارَن العناصر ذات المفاتيح بمفاتيحها)
 
 تساعد **keys (المفاتيح)** React على تحديد العناصر التي تغيّرت أو أُضيفت أو حُذفت. بدون مفاتيح، تستخدم React المطابقة القائمة على **position (الموضع)**، وقد يُسبّب ذلك مشكلات في الأداء وأخطاء.
 
@@ -86,7 +86,7 @@ function TodoList({ todos }: { todos: Todo[] }) {
 >
 > لا تستخدم فهارس المصفوفة مفاتيح إن كانت قائمتك قابلة لتغيّر الترتيب. عندما تتغيّر مواضع العناصر، سترى React مفاتيح مختلفة في مواضع مختلفة وتظنّ أن العناصر تغيّرت.
 
-### Same type, same state (القاعدة 3)
+### Same type, same state (القاعدة 3: نوع المكوّن نفسه = مطابقة الخصائص والحالة)
 
 عندما تصادف React نوع المكوّن نفسه في الموضع نفسه، تُبقي نسخة المكوّن حيّة وتحدّث الخصائص المتغيّرة فقط.
 
@@ -110,11 +110,11 @@ function UserProfile({ userId, theme }: { userId: string; theme: 'light' | 'dark
 
 لهذا السبب يمكن لمكوّنات React الحفاظ على الحالة عبر عمليات إعادة التصيير — فما دامت في الموضع نفسه وبالنوع نفسه، تحتفظ React بنسخة المكوّن.
 
-## Reconciliation improvements in React 19 (تحسينات المطابقة)
+## Reconciliation improvements in React 19 (تحسينات المطابقة في React 19)
 
 يقدّم React 19 عدة تحسينات تجعل المطابقة أكثر كفاءة وقابلية للتنبّؤ.
 
-### Batching everywhere (التجميع التلقائي)
+### Batching everywhere (التجميع التلقائي في كل مكان)
 
 يوسّع React 19 **automatic batching (التجميع التلقائي)** ليعمل باطراد في جميع السياقات — بما في ذلك setTimeout والوعود (promises) ومعالجات الأحداث الأصلية.
 
@@ -137,7 +137,7 @@ setTimeout(() => {
 
 يعني هذا عمليات إعادة تصيير غير ضرورية أقل وأداءً أفضل دون أي إعداد.
 
-### Better concurrency (ميزات التزامن)
+### Better concurrency (ميزات التزامن المحسّنة)
 
 يمكن لـ**concurrent renderer (مُصيّر React 19 المتزامن)** مقاطعة العمل منخفض الأولوية لمعالجة التحديثات عالية الأولوية (مثل إدخال المستخدم) فورًا.
 
@@ -175,11 +175,11 @@ function SearchResults({ query }: { query: string }) {
 
 يضمن React 19 أن تظلّ الكتابة في مربّع البحث سريعة الاستجابة حتى أثناء تشغيل عمليات بحث مكلفة في الخلفية.
 
-## Common reconciliation pitfalls (مزالق الأداء الشائعة)
+## Common reconciliation pitfalls (مزالق الأداء الشائعة في المطابقة)
 
 يساعدك فهم المطابقة على تجنّب هذه الفخاخ الشائعة في الأداء:
 
-### New objects (المزلق 1)
+### New objects (المزلق 1: إنشاء كائنات أثناء التصيير)
 
 ```typescript
 // ❌ Creates a new object every render
@@ -202,7 +202,7 @@ function UserCard({ user }: { user: User }) {
 
 يُنشئ الإصدار الأول كائن `style` جديدًا عند كل عملية تصيير، فيظنّ `UserAvatar` أن خصائصه تغيّرت ويُعاد تصييره بلا داعٍ.
 
-### Functions as props (المزلق 2)
+### Functions as props (المزلق 2: دوال كخصائص)
 
 ```typescript
 // ❌ New function every render
@@ -240,7 +240,7 @@ function TodoList({ todos }: { todos: Todo[] }) {
 >
 > في React 19، قد لا تحتاج إلى `useCallback` بالقدر نفسه بفضل React Compiler، الذي يستطيع حفظ الدوال تلقائيًا في الذاكرة (memoize) عندما يكون ذلك مفيدًا.
 
-### Shifting positions (المزلق 3)
+### Shifting positions (المزلق 3: تغيّر الموضع عند التصيير الشرطي)
 
 ```typescript
 // ❌ Component position changes based on condition
@@ -270,7 +270,7 @@ function Dashboard({ showSidebar }: { showSidebar: boolean }) {
 
 إليك بعض الاستراتيجيات العملية لكتابة مكوّنات صديقة للمطابقة:
 
-### Use `React.memo()` wisely (استخدمه بحكمة)
+### Use `React.memo()` wisely (استخدم `React.memo()` بحكمة)
 
 ```typescript
 // ✅ Memo prevents re-renders when props haven't changed

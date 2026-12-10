@@ -168,7 +168,7 @@ print(tokenizer.decode(sampling_output[0], skip_special_tokens=True))
 
 فكّر في الـ temperature كمِقبض للإبداع: اخفضه للأمان وارفعه للتجريب.
 
-### Top-K and top-P (nucleus) sampling (أخذ العيّنات Top-K وTop-P)
+### Top-K and top-P (nucleus) sampling (أخذ العيّنات Top-K وTop-P (النواة))
 
 قد يُنتج أخذ العيّنات كلمات غريبة إن اختار عشوائيًا رموزًا منخفضة الاحتمال. لذلك نرشّح التوزيع قبل أخذ العيّنات:
 
@@ -258,7 +258,7 @@ print(tokenizer.decode(natural_stop_output[0], skip_special_tokens=True))
 
 وبالتدريب على ملايين الأمثلة من هذا القبيل، يتعلّم النموذج أن المدخل حين يكون سؤالًا، فإن «الرموز التالية» الأكثر احتمالًا إحصائيًا تشكّل إجابة متماسكة. والنموذج لا «يقرّر» الإجابة — بل جعل تدريبه نص الإجابة أكثر استكمال احتمالًا لنص السؤال.
 
-## From logits to tokens: processors and warpers (من الـLogits إلى الرموز)
+## From logits to tokens: processors and warpers (من الـLogits إلى الرموز: المعالجات والمحوّلات)
 
 تحسب حلقة التوليد الـ **logits** في كل خطوة، ثم تطبّق الـ **processors** قبل أخذ العيّنات:
 

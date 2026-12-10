@@ -384,7 +384,7 @@ for seed in seeds:
     images.append(image)
 ```
 
-## Troubleshooting common problems (استكشاف المشكلات الشائعة)
+## Troubleshooting common problems (استكشاف المشكلات الشائعة وإصلاحها)
 
 > **Oversaturation (الإفراط في التشبّع)**
 >

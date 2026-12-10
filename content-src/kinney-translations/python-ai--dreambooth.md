@@ -435,7 +435,7 @@ for param in itertools.chain(unet.parameters(), text_encoder.parameters()):
 torch.cuda.empty_cache()
 ```
 
-## Using the fine-tuned model (استخدام النموذج المضبوط)
+## Using the fine-tuned model (استخدام النموذج المضبط بدقة)
 
 حمّل نموذجك المخصّص واستخدمه:
 
