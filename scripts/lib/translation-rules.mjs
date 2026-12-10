@@ -183,11 +183,11 @@ export const untranslatedLines = (markdown) => {
  * design, so without this rule a page of English headings over Arabic prose
  * passes every check. Headings are short, so they clear the prose word
  * threshold by accident — `## Removing keys and values from a dictionary` is
- * five words — hence the lower `UNTRANSLATED_HEADING_MINIMUM_WORDS`.
+ * five words.
  *
- * A short English heading is not flagged here: the house style keeps brand and
- * tool names in English (`## SSH`), and a heading that carries no Latin at all
- * is `check-headings`' `no-latin` defect, not this one.
+ * A heading that is only a name is not flagged here: the house style keeps brand
+ * and tool names in English (`## SSH`), and a heading that carries no Latin at
+ * all is `check-headings`' `no-latin` defect, not this one.
  *
  * @param {string} markdown @returns {string[]}
  */
@@ -203,14 +203,19 @@ export const headingProblems = (markdown) => {
     // correctly translated with most of its letters Latin.
     if (/[\u0621-\u064A]/.test(line)) continue;
     // A heading that is only a name is house style, not untranslated prose:
-    // `### Jest`, `#### JSDOM`, `## jscodeshift`, `## map`. An English heading
-    // carries ordinary lowercase words, so two of those are what this rule looks
-    // for. One is not enough: `## jscodeshift` and `## map` are single names.
-    const prose = line
-      .replace(/`[^`]*`/g, ' ')
-      .split(/\s+/)
-      .filter((token) => /^[a-z][a-z'’-]{2,}$/.test(token));
-    if (prose.length < 2) continue;
+    // `### Jest`, `#### JSDOM`, `## jscodeshift`, `## map`. Two paths catch the
+    // English ones: two ordinary lowercase words, or a Latin function word, which
+    // is what Title Case English is made of (`## Why It Matters`,
+    // `## Deploying to Production`).
+    //
+    // A third path for pure Title Case (`## Test Listing Items`, no lowercase
+    // word and no function word) was tried and dropped: it also fires on real
+    // product names, `## Spring Cloud Contract`, `### Create React App` and
+    // `### Form State Management`, and a guard that rejects what already ships is
+    // worse than no guard.
+    const cleaned = line.replace(/`[^`]*`/g, ' ');
+    const prose = cleaned.split(/\s+/).filter((token) => /^[a-z][a-z'’-]{2,}$/.test(token));
+    if (prose.length < 2 && !HEADING_FUNCTION_WORD.test(cleaned)) continue;
     found.push(line.trim());
   }
   return found;
@@ -304,10 +309,13 @@ const COMPLETENESS_SOURCE_MINIMUM_WORDS = 120;
 export const SOURCE_COVERAGE_MINIMUM = 0.4;
 /** A line with at least this many Latin words, and this little Arabic, was left untranslated. */
 const UNTRANSLATED_MINIMUM_WORDS = 12;
-/** Headings are short, so they clear the prose threshold by accident: the English
- * `## Removing keys and values from a dictionary` sat below the 12-word rule. */
-const UNTRANSLATED_HEADING_MINIMUM_WORDS = 4;
 const UNTRANSLATED_ARABIC_SHARE = 0.2;
+/** Latin function words: `## Why It Matters` and `## Deploying to Production`
+ * are English headings whose only lowercase words are short or absent, so the
+ * two-lowercase-word test misses them. A closed list of function words catches
+ * Title Case English without touching `## Jest`, `## API Gateway` or `## Docker`. */
+const HEADING_FUNCTION_WORD = /\b(?:of|the|and|to|in|for|from|with|your|its|is|are|when|how|why|what|if|then)\b/i;
+
 /** A markdown heading line. Blockquote prefixes are excluded on purpose: a
  * `> # comment` line is a Python comment inside a quoted code block, not a
  * heading, and quoting a real heading is rare enough not to guess at. */
@@ -354,6 +362,17 @@ export const stagedPages = (sourceDirectory) =>
  */
 export const validatePageTranslation = (key, source, translation) => {
   const problems = [];
+  // Judged first, and on its own: a body with no Arabic letter at all was not
+  // translated, and reporting the code-block, link and image mismatches it also
+  // causes would bury that in four findings. One cause, one problem.
+  if (!translation.body.trim()) {
+    problems.push(`${key}: empty body`);
+    return problems;
+  }
+  if (!ARABIC_LETTER.test(translation.body)) {
+    problems.push(`${key}: the body carries no Arabic letters — nothing on the page was translated`);
+    return problems;
+  }
   const sourceFences = codeFences(source);
   const arabicFences = codeFences(translation.body);
 
@@ -391,18 +410,6 @@ export const validatePageTranslation = (key, source, translation) => {
     );
   }
 
-  if (!translation.body.trim()) {
-    problems.push(`${key}: empty body`);
-    return problems;
-  }
-  // A page can be nothing but headings. The ratio is exempt below
-  // SHORT_PAGE_PROSE_WORDS, the line rules see no prose, and coverage has no
-  // words to compare, so a page carrying no Arabic letter anywhere would pass
-  // every other rule. That is the shape of an untranslated page, not a short one.
-  if (!ARABIC_LETTER.test(translation.body)) {
-    problems.push(`${key}: the body carries no Arabic letters — nothing on the page was translated`);
-    return problems;
-  }
   const leaked = leakedText(translation.body);
   if (leaked.length) {
     problems.push(`${key}: leaked non-page text: ${JSON.stringify(leaked[0])}`);

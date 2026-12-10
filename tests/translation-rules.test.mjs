@@ -224,9 +224,74 @@ test('an all-headings page with no Arabic at all is rejected', () => {
 ## Second section
 `)
   );
+  assert.equal(problems.length, 1, `one cause, one problem, got ${JSON.stringify(problems)}`);
   assert.ok(
-    problems.some((p) => p.includes('no Arabic letters')),
+    problems[0].includes('no Arabic letters'),
     `expected the untranslated body to be reported, got ${JSON.stringify(problems)}`
+  );
+});
+
+test('a Title Case English heading is rejected', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+## Why It Matters
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.ok(
+    problems.some((p) => p.includes('heading(s) still in English')),
+    `expected the Title Case heading to be reported, got ${JSON.stringify(problems)}`
+  );
+});
+
+test('a heading that is only a name stays quiet', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+### Jest
+
+## API Gateway
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.deepEqual(problems, []);
+});
+
+test('a comment inside a fenced code block is not a heading', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+\`\`\`javascript
+// this comment line explains the sample and is not a heading
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.ok(
+    !problems.some((p) => p.includes('heading(s) still in English')),
+    `a fenced comment must not be read as a heading, got ${JSON.stringify(problems)}`
   );
 });
 
