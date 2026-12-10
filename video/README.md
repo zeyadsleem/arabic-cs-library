@@ -145,28 +145,24 @@ the cache first:
 
 Narration clips under `work/clips/` and the staged WAVs can stay.
 
-## Known limitation: the font half of the render gate
+## The font half of the render gate (resolved 2026-12-10)
 
-Unresolved as of 2026-12-10, bounded investigation stopped here on purpose.
+The probe used to report `Reem Kufi` and `IBM Plex Sans Arabic` as not loaded.
+Two causes, both in the probe rather than in the fonts:
 
-Symptom: probing a card page written to a scratch directory reports
-`Reem Kufi` and `IBM Plex Sans Arabic` as not loaded, while the same card
-rendered through `build.py` reports both loaded. `Noto Naskh Arabic` and
-`IBM Plex Mono` report loaded in both cases.
+1. It asked for each family at the default 400 weight. The cards set Arabic at
+   weight 600, the subsetted 400 face is never loaded, so the answer was for a
+   weight nothing on the card uses.
+2. The family list was hardcoded and included `Reem Kufi`, which fonts.css
+   declares but no card applies, so it could never load and reported false
+   forever.
 
-What was ruled out: it is not the viewport (reproduced at 800x600 and
-1920x1080), not the virtual-time budget (reproduced at 2000, 4000 and 8000 ms),
-not a missing font (video/fonts.css declares 8 faces for Reem Kufi and 12 for
-IBM Plex Sans Arabic), and not the text sample passed to `document.fonts.check`
-(Latin, Arabic and no sample all give the same answer).
+The probe now reads the families from the computed style of the rendered page
+and checks each at the weights the cards use (600, 500, 400). On a section card
+it reports `IBM Plex Sans Arabic` and `IBM Plex Mono`, both loaded, and nothing
+else.
 
-The honest summary: the font probe does not work outside a build, and the visual
-check does. A font result is therefore reported as a line in the gate output and
-in qc.json (`font_notes`), never as a failure, and every section whose font map
-comes back False gets that line in the message that accompanies the render, so
-someone looks at the frames before the video goes near the site. The overflow
-half of `gate_render` stays enforced: it has been verified both ways, a clean
-card reports zero and a deliberately oversized card is caught. A card that was
-never checked at all still fails, because that is a different thing from a check
-that cannot tell. Never delete the check for a font that is present in
-fonts.css; investigate the probe instead.
+The rule stays as it was: a font result is a line in the gate output and in
+qc.json (`font_notes`), never a failure, because the visual check is what
+decides. The overflow half stays enforced, and a card that was never checked at
+all still fails.
