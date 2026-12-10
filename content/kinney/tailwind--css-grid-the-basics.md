@@ -103,7 +103,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 ويمكن أيضًا استخدام متغيّرات CSS لتعريفات الصفوف عبر `grid-rows-(<custom-property>)`.
 
-### Subgrid
+### Subgrid (الشبكة الفرعية) {#subgrid}
 
 يدعم Tailwind خاصية `subgrid` لكل من `grid-template-columns` و`grid-template-rows` عبر أدوات `grid-cols-subgrid` و`grid-rows-subgrid`.
 
