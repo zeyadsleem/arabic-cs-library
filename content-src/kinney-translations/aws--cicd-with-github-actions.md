@@ -121,7 +121,7 @@ aws iam attach-role-policy \
 
 يمكنك إعادة استخدام `DeployBotPolicy` نفسها تمامًا — فالأذونات لا تتغيّر لمجرد أن المبدأ دور لا مستخدم. وهذا تطبيق لمبدأ الامتياز الأدنى الذي تعلمته في [مبدأ الامتياز الأدنى](https://stevekinney.com/courses/aws/principle-of-least-privilege) على خط أنابيب CI/CD لديك: دور النشر يمكنه مزامنة الملفات وإبطال الذاكرات المؤقتة، ولا شيء غير ذلك.
 
-## The GitHub Actions Workflow (سير عمل النشر عبر GitHub Actions)
+## The GitHub Actions Workflow (سير عمل GitHub Actions)
 
 > **نصيحة**
 >
