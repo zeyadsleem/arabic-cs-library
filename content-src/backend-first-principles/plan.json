@@ -151,6 +151,193 @@
         }
       ],
       "duration": 4693
+    },
+    {
+      "id": "SubuU1iOC2s",
+      "order": 6,
+      "chapter": "routing",
+      "titleEn": "What is Routing in Backend? How Requests Find Their Way Home",
+      "titleAr": "ما التوجيه: كيف يجد الطلب طريقه",
+      "docs": [
+        "https://www.rfc-editor.org/rfc/rfc3986.html"
+      ],
+      "duration": 1444,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Routing maps an intent to a handler",
+          "start": 0,
+          "end": 553,
+          "code": true
+        },
+        {
+          "slug": "query-and-nesting",
+          "titleEn": "Query parameters and nested routes",
+          "start": 553,
+          "end": 1139,
+          "code": true
+        },
+        {
+          "slug": "versioning",
+          "titleEn": "Route versioning and deprecation",
+          "start": 1139,
+          "end": 1444,
+          "code": true
+        }
+      ]
+    },
+    {
+      "id": "vzg90tY3uM0",
+      "order": 7,
+      "chapter": "serialization",
+      "titleEn": "Serialization and Deserialization for backend engineers",
+      "titleAr": "التسلسل وإعادة التسلسل",
+      "docs": [
+        "https://www.json.org/json-en.html",
+        "https://protobuf.dev/"
+      ],
+      "duration": 1308,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "What serialization is and why both sides need it",
+          "start": 0,
+          "end": 620,
+          "code": false
+        },
+        {
+          "slug": "formats",
+          "titleEn": "Text and binary formats, and the rules of JSON",
+          "start": 620,
+          "end": 1014,
+          "code": true
+        },
+        {
+          "slug": "on-the-wire",
+          "titleEn": "Serialization on the wire",
+          "start": 1014,
+          "end": 1308,
+          "code": true
+        }
+      ]
+    },
+    {
+      "id": "A95rliroC8Q",
+      "order": 8,
+      "chapter": "auth",
+      "titleEn": "Authentication and authorization for backend engineers",
+      "titleAr": "المصادقة والتصريح",
+      "docs": [
+        "https://www.rfc-editor.org/rfc/rfc7519.html",
+        "https://oauth.net/2/"
+      ],
+      "duration": 5757,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Why authentication exists, from seals to passwords",
+          "start": 0,
+          "end": 1200,
+          "code": false
+        },
+        {
+          "slug": "sessions-and-jwt",
+          "titleEn": "Stateless HTTP, sessions and JWTs",
+          "start": 1200,
+          "end": 2340,
+          "code": true
+        },
+        {
+          "slug": "stateful-and-stateless",
+          "titleEn": "Cookies, stateful and stateless auth, and API keys",
+          "start": 2340,
+          "end": 3540,
+          "code": false
+        },
+        {
+          "slug": "oauth",
+          "titleEn": "OAuth 2.0 and authorization",
+          "start": 3540,
+          "end": 5757,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "qedj_JjjL-U",
+      "order": 9,
+      "chapter": "validation",
+      "titleEn": "Validations and transformations for backend engineers",
+      "titleAr": "التحقق من البيانات وتحويلها",
+      "docs": [
+        "https://json-schema.org/"
+      ],
+      "duration": 2568,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Where validation sits in the request",
+          "start": 0,
+          "end": 660,
+          "code": false
+        },
+        {
+          "slug": "kinds",
+          "titleEn": "Syntactic, semantic and type validation",
+          "start": 660,
+          "end": 1309,
+          "code": true
+        },
+        {
+          "slug": "transformation",
+          "titleEn": "Transforming the data before the service",
+          "start": 1309,
+          "end": 2333,
+          "code": true
+        },
+        {
+          "slug": "client-vs-server",
+          "titleEn": "Client validation for people, server validation for integrity",
+          "start": 2333,
+          "end": 2568,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "hyc-7w3pee8",
+      "order": 10,
+      "chapter": "layers",
+      "titleEn": "What are controllers, services, repositories, middlewares and request context?",
+      "titleAr": "المعالجات والخدمات والمستودعات والوسطاء وسياق الطلب",
+      "docs": [
+        "https://martinfowler.com/eaaCatalog/repository.html",
+        "https://developer.mozilla.org/en-US/docs/Glossary/Middleware"
+      ],
+      "duration": 3597,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "The handler, the service and the repository",
+          "start": 0,
+          "end": 1660,
+          "code": false
+        },
+        {
+          "slug": "middlewares",
+          "titleEn": "Middlewares and why their order matters",
+          "start": 1660,
+          "end": 3074,
+          "code": true
+        },
+        {
+          "slug": "request-context",
+          "titleEn": "Request context",
+          "start": 3074,
+          "end": 3597,
+          "code": false
+        }
+      ]
     }
   ]
 }

@@ -104,6 +104,136 @@
           "order": 4
         }
       ]
+    },
+    {
+      "key": "routing",
+      "title": "What is Routing in Backend? How Requests Find Their Way Home",
+      "titleAr": "ما التوجيه: كيف يجد الطلب طريقه",
+      "order": 5,
+      "sourceUrl": "https://www.youtube.com/watch?v=SubuU1iOC2s",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "التوجيه: كيف يصل الطلب إلى معالجه",
+          "order": 0
+        },
+        {
+          "slug": "query-and-nesting",
+          "title": "معاملات الاستعلام والمسارات المتداخلة",
+          "order": 1
+        },
+        {
+          "slug": "versioning",
+          "title": "نسخ المسار والتخلّص التدريجي، والمسار الجامع",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "key": "serialization",
+      "title": "Serialization and Deserialization for backend engineers",
+      "titleAr": "التسلسل وإعادة التسلسل",
+      "order": 6,
+      "sourceUrl": "https://www.youtube.com/watch?v=vzg90tY3uM0",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات",
+          "order": 0
+        },
+        {
+          "slug": "formats",
+          "title": "الصيغ النصية والثنائية، وقواعد JSON",
+          "order": 1
+        },
+        {
+          "slug": "on-the-wire",
+          "title": "التسلسل على الشبكة",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "key": "auth",
+      "title": "Authentication and authorization for backend engineers",
+      "titleAr": "المصادقة والتصريح",
+      "order": 7,
+      "sourceUrl": "https://www.youtube.com/watch?v=A95rliroC8Q",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "لماذا وُجدت المصادقة: من الأختام إلى كلمات المرور",
+          "order": 0
+        },
+        {
+          "slug": "sessions-and-jwt",
+          "title": "HTTP بلا حالة، والجلسات، والرموز JWT",
+          "order": 1
+        },
+        {
+          "slug": "stateful-and-stateless",
+          "title": "ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة",
+          "order": 2
+        },
+        {
+          "slug": "oauth",
+          "title": "OAuth 2.0 والتصريح",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "key": "validation",
+      "title": "Validations and transformations for backend engineers",
+      "titleAr": "التحقق من البيانات وتحويلها",
+      "order": 8,
+      "sourceUrl": "https://www.youtube.com/watch?v=qedj_JjjL-U",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "أين تقع عملية التحقق في مسار الطلب",
+          "order": 0
+        },
+        {
+          "slug": "kinds",
+          "title": "قيد قاعدة البيانات وحده لا يكفي",
+          "order": 1
+        },
+        {
+          "slug": "transformation",
+          "title": "التحويل: من نصّ الطلب إلى نوع العمل",
+          "order": 2
+        },
+        {
+          "slug": "client-vs-server",
+          "title": "تحقق الواجهة لطيف، وتحقق الخادم أمان",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "key": "layers",
+      "title": "What are controllers, services, repositories, middlewares and request context?",
+      "titleAr": "المعالجات والخدمات والمستودعات والوسطاء وسياق الطلب",
+      "order": 9,
+      "sourceUrl": "https://www.youtube.com/watch?v=hyc-7w3pee8",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "ما يحدث داخل الخادم: دورة حياة الطلب",
+          "order": 0
+        },
+        {
+          "slug": "middlewares",
+          "title": "البرمجيات الوسيطة: دوالّ بين المراحل",
+          "order": 1
+        },
+        {
+          "slug": "request-context",
+          "title": "سياق الطلب: ذاكرة تعيش بقدر الطلب",
+          "order": 2
+        }
+      ]
     }
   ]
 }
