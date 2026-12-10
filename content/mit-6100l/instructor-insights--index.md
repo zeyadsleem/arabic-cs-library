@@ -1,10 +1,9 @@
 ---
-title: "حوار مع المدرّسة آنّا بيل (Instructor Insights)"
+title: "حوار مع المدرّسة **Instructor Insights (آنّا بيل)**"
 lang: ar
 ---
 
-# Instructor Insights (حوار مع المدرّسة آنّا بيل)
-
+# **Instructor Insights (حوار مع المدرّسة آنّا بيل)**
 ## المصادر والنسبة والترخيص
 
 - صفحة الحوار الرسمية على OCW: [Instructor Insights](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/instructor-insights/)
@@ -22,7 +21,7 @@ lang: ar
 
 ## نص الحوار
 
-تعرّف على بايثون، و**growth mindset (عقلية النمو)**، واستخدامات **rubber ducks (بطة المطاط)**، في هذا الحوار مع المدرّسة في MIT، **آنّا بيل (Ana Bell)**، المضمَّن أدناه.
+تعرّف على بايثون، و**growth mindset (عقلية النمو)**، واستخدامات **rubber ducks (بطة المطاط)**، في هذا الحوار مع المدرّسة في MIT، ****Ana Bell (آنّا بيل)****، المضمَّن أدناه.
 
 تقول البيل، التي تبرمج منذ أن كان عمرها اثنتي عشرة سنة والتي تدرّس الآن مقرّات تمهيدية رائجة في علوم الحاسوب، إن البرمجة تتكوّن تقريبًا من جزأين متساويين: **creativity (الإبداع)** و**logic (المنطق)**.
 
