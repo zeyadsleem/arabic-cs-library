@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.4qCFbTz2.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/EXCfzJpB.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.TvyqSUN6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/La1P1nCl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C8FJ9otY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWt1cESQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.STDDRyVz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.C1sj5ZF9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.DLaQruBm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DN4BLVg7.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B2tw9D7B.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CCA22Oz_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/D0cQ_u8V.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-bx6DxD.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.8HSfqTgf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CMI_zCUt.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bvid_NIH.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/jqkq4TyS.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BRohKlkZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7MpYSOQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -99,7 +99,7 @@
 <p><strong>هذا إعداد مختلف عن الدرس السابق</strong></p>
 <p>في <a href="https://stevekinney.com/courses/openclaw/connecting-securely-with-tailscale">الاتصال بـ OpenClaw بأمان عبر Tailscale</a>، تدير البوابة Tailscale بنفسها عبر <code>gateway.tailscale.mode: serve</code>. ويتطلب ذلك أن يعمل Tailscale على الجهاز نفسه الذي تعمل عليه البوابة. وهذا لا ينجح على Railway، لذا تحصل Tailscale على خدمة خاصة بها ويبقى تكامل OpenClaw المدمج معطّلًا. الأفكار واحدة، أما طريقة الربط فمختلفة.</p>
 </blockquote>
-<h2 id="لماذا-خدمة-tailscale-منفصلة">لماذا خدمة Tailscale منفصلة؟</h2>
+<h2 id="why-a-separate-tailscale-service-لماذا-خدمة-tailscale-منفصلة"><bdi>Why a Separate Tailscale Service? </bdi>(لماذا خدمة Tailscale منفصلة؟)</h2>
 <p>ثمة أمور قليلة تجعل Railway مختلفًا عن خادم VPS:</p>
 <ul>
 <li>لا تستطيع حاويات Railway استخدام شبكات النواة (kernel networking) التي يحتاجها تثبيت Tailscale العادي، ولا يمكنك تشغيل عمليتين طويلتي الأمد في حاوية واحدة دون مشرف (supervisor).</li>
@@ -107,10 +107,10 @@
 <li>أسماء المضيفين الخاصة في Railway (مثل <code>openclaw.railway.internal</code>) لا تُحلّ إلا داخل Railway.</li>
 </ul>
 <p>لذا تشغّل خدمة <code>tailscale</code> برنامج Tailscale في وضع <strong>الشبكات في فضاء المستخدم (userspace networking)</strong>، وتنضم إلى شبكة tailnet كجهاز قائم بذاته باسم <code>openclaw</code>، وتمرّر الاتصالات عبر شبكة Railway الخاصة إلى البوابة.</p>
-<h3 id="لماذا-tcp-الخام-لا-وسيط-http">لماذا TCP الخام لا وسيط HTTP؟</h3>
+<h3 id="why-raw-tcp-and-not-an-http-proxy-لماذا-tcp-الخام-لا-وسيط-http"><bdi>Why raw TCP and not an HTTP proxy </bdi>(لماذا TCP الخام لا وسيط HTTP؟)</h3>
 <p>يستطيع Tailscale Serve التمرير بطريقتين. الطريقة البديهية هي وسيط عكسي (reverse proxy) لـ HTTP، لكنها تضيف ترويسات <code>X-Forwarded-*</code> و<code>Tailscale-User-*</code> إلى كل طلب. وترفض البوابة الطلبات التي تحمل تلك الترويسات إلا إذا جاءت من وسيط أُخبرت بالثقة به، كما أن عنوان IP الخاص بحاوية Tailscale يتغيّر مع كل عملية نشر. وستنتهي إلى الثقة بنطاق كامل من شبكة Railway، أو إلى الاصطدام بخطأ <code>Proxy client attribution is required</code>.</p>
 <p>هذا القالب يمرّر <strong>TCP الخام</strong> بدلًا من ذلك. فالبايتات تمر كما هي دون تغيير، لذا ترى البوابة عميلًا عاديًا على الشبكة الخاصة بلا أي ادعاءات ممرَّرة، ولا شيء موثوق يمكن تزويره. ولا يزال TLS يُعالج في Tailscale على المنفذ 443، باستخدام شهادة شبكة tailnet الحقيقية.</p>
-<h2 id="قبل-أن-تبدأ">قبل أن تبدأ</h2>
+<h2 id="before-you-start-قبل-أن-تبدأ"><bdi>Before You Start </bdi>(قبل أن تبدأ)</h2>
 <p>ستحتاج إلى:</p>
 <ul>
 <li>حساب <a href="https://railway.com/?referralCode=kinney">Railway</a> على خطة مدفوعة (فوحدات التخزين أكبر مما تسمح به الخطة المجانية)، وأداة <a href="https://docs.railway.com/cli">Railway CLI</a>: <code>brew install railway</code> ثم <code>railway login</code>.</li>
@@ -121,7 +121,7 @@
 <p><strong>استخدم بيئة Railway جديدة</strong></p>
 <p>لا تستطيع البوابة الارتباط إلا بـ IPv4، وبيئات Railway التي أُنشئت قبل 2025-10-16 تُحلّ أسماء المضيفين الخاصة فيها إلى IPv6 فقط. وبيئة <code>production</code> في مشروع جديد سليمة. أما بيئة قديمة فسيفشل اتصالها.</p>
 </blockquote>
-<h2 id="الخطوة-1-جهز-سياسة-الوصول-لشبكة-tailnet">الخطوة 1: جهّز سياسة الوصول لشبكة tailnet</h2>
+<h2 id="step-1-prepare-your-tailnets-access-policy-الخطوة-1-جهز-سياسة-الوصول-لشبكة-tailnet"><bdi>Step 1: Prepare Your Tailnet’s Access Policy </bdi>(الخطوة 1: جهّز سياسة الوصول لشبكة tailnet)</h2>
 <p>افعل ذلك قبل نشر أي شيء. في <a href="https://login.tailscale.com/admin">وحدة تحكم الإدارة</a>، افتح <strong>ضوابط الوصول (Access controls)</strong> وأضف وسمًا (tag)، مع منح (grant) لا يسمح لأحد سواك بالوصول إلى البوابة. واستبدل <code>you@example.com</code> بتسجيل الدخول الخاص بك في Tailscale:</p>
 <pre><code class="language-json"><span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;tagOwners&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
@@ -140,8 +140,8 @@
 <li>إذا كانت سياستك لا تزال تحوي قاعدة السماح الشاملة الافتراضية (<code>&quot;src&quot;: [&quot;*&quot;], &quot;dst&quot;: [&quot;*:*&quot;]</code>)، فإن <strong>كل عضو في شبكة tailnet يستطيع الوصول إلى البوابة</strong>. فضيِّقها.</li>
 <li>لا يحصل جهاز <code>openclaw</code> الجديد على أي منح خاص به، لذا حتى لو اختُرقت البوابة لما استطاعت فتح اتصالات بأي شيء آخر في شبكة tailnet.</li>
 </ul>
-<h2 id="الخطوة-2-ولد-مفتاح-مصادقة">الخطوة 2: ولّد مفتاح مصادقة</h2>
-<p>تحتاج خدمة <code>tailscale</code> إلى مفتاح يُستخدم مرة واحدة كي تنضم إلى شبكة tailnet دون أن يسجّل أحد الدخول يدويًا. اذهب إلى <strong>الإعدادات (Settings) → المفاتيح (Keys) → توليد مفتاح مصادقة (Generate auth key)</strong>.</p>
+<h2 id="step-2-generate-an-auth-key-الخطوة-2-ولد-مفتاح-مصادقة"><bdi>Step 2: Generate an Auth Key </bdi>(الخطوة 2: ولّد مفتاح مصادقة)</h2>
+<p>تحتاج خدمة <code>tailscale</code> إلى مفتاح يُستخدم مرة واحدة كي تنضم إلى شبكة tailnet دون أن يسجّل أحد الدخول يدويًا. اذهب إلى <strong>الإعدادات (Settings) → المفاتيح (Keys) → توليد <strong>auth key (مفتاح مصادقة)</strong> (Generate auth key)</strong>.</p>
 <p><img src="/arabic-cs-library/images/kinney/32fcd84b09c248cb.webp" alt="مربّع الحوار Generate auth key في Tailscale وفيه مفاتيح تبديل الخيارات Reusable وEphemeral وTags."></p>
 <p>اضبطه على هذا النحو:</p>
 <table>
@@ -185,7 +185,7 @@
 <p><strong>تحذير</strong></p>
 <p>عامل المفتاح كأنه كلمة مرور. فمن يملكه يستطيع إضافة جهاز إلى شبكة tailnet. لا تلصقه في محادثة ولا تُثبّته في المستودع، واستخدم انتهاء الصلاحية ليوم واحد كي يصبح المفتاح المسرَّب عديم القيمة سريعًا.</p>
 </blockquote>
-<h3 id="تفضل-عدم-الوسم">تفضّل عدم الوسم؟ <span class="content-anchor" id="prefer-not-to-tag"></span></h3>
+<h3 id="prefer-not-to-tag-تفضل-عدم-الوسم"><bdi>Prefer Not to Tag? </bdi>(تفضّل عدم الوسم؟) <span class="content-anchor" id="prefer-not-to-tag"></span></h3>
 <p>الوسم مستحسن، لكنه ليس مطلوبًا. وإن كنت تفضّل عدم تعديل <code>tagOwners</code> في سياستك، فاترك <strong>Tags</strong> معطّلًا في مربع الحوار وستنضم العقدة كجهاز عادي يملكه مستخدمك. وكل ما عدا ذلك في هذا الدرس يعمل. وثمة ثلاثة أشياء تتغير:</p>
 <ol>
 <li><strong>عليك تعطيل انتهاء صلاحية المفتاح بنفسك.</strong> فالعقد غير الموسومة تنتهي صلاحيتها بعد 180 يومًا افتراضيًا، وحينها تسقط البوابة من شبكة tailnet بصمت. بعد انضمام الجهاز، افتح <code>openclaw</code> في وحدة تحكم الإدارة واختر <strong>تعطيل انتهاء صلاحية المفتاح (Disable key expiry)</strong>. والعقد الموسومة تتجاوز هذه الخطوة.</li>
@@ -202,7 +202,7 @@
 <li><strong>العقدة تحمل هويتك.</strong> فالعقدة الموسومة لا تحصل إلا على الوصول الذي تمنحه سياستها، وهذه العقدة لم تُمنح شيئًا. أما العقدة غير الموسومة فهي <em>أنت</em> بقدر ما تعنيه السياسة، لذا يمكن لحاوية بوابة مخترقة أن تصل إلى كل ما يستطيع حسابك الوصول إليه. ولا تتناول وثائق القالب هذه الحالة، لذا عاملها كسلوك عام في Tailscale لا كشيء يضمنه القالب. وإن كانت سياستك لا تزال السماح الشامل الافتراضي، فذلك يعني كل شيء في شبكة tailnet، لذا ضيّقها في كل الأحوال.</li>
 </ol>
 <p>بالنسبة إلى بوابة تستطيع تشغيل الأوامر، الوسم تأمين رخيص. أما على شبكة tailnet شخصية صغيرة بسياسة محكمة، فالاستغناء عنه مقايضة معقولة.</p>
-<h2 id="الخطوة-3-انشر-القالب">الخطوة 3: انشر القالب</h2>
+<h2 id="step-3-deploy-the-template-الخطوة-3-انشر-القالب"><bdi>Step 3: Deploy the Template </bdi>(الخطوة 3: انشر القالب)</h2>
 <p>افتح <a href="https://railway.com/deploy/openclaw-private-gateway?referralCode=kinney">قالب بوابة OpenClaw الخاصة</a> على Railway واملأ متغيرين:</p>
 <table>
 <thead>
@@ -229,15 +229,15 @@
 <p><strong>تريد النشر من نسختك المتفرعة؟</strong></p>
 <p>يصف المستودع الخدمتين أيضًا بـ Railway Infrastructure as Code في <code>.railway/railway.ts</code>. استخدم ذلك إن كنت تنوي تغيير الشيفرة. ويشرح <code>DEPLOYMENT.md</code> في القالب ذلك خطوة بخطوة.</p>
 </blockquote>
-<h2 id="الخطوة-4-تحقق-من-جهة-شبكة-tailnet">الخطوة 4: تحقق من جهة شبكة tailnet</h2>
+<h2 id="step-4-check-the-tailnet-side-الخطوة-4-تحقق-من-جهة-شبكة-tailnet"><bdi>Step 4: Check the Tailnet Side </bdi>(الخطوة 4: تحقق من جهة شبكة tailnet)</h2>
 <p>من جهاز على شبكة tailnet تسمح به سياستك:</p>
 <pre><code class="language-bash">tailscale ping openclaw
 curl -fsS https://openclaw.&lt;your-tailnet&gt;.ts.net/healthz
 </code></pre>
 <p>ينبغي أن تحصل على رد من <code>tailscale ping</code>، وأن يطبع <code>curl</code> القيمة <code>{&quot;ok&quot;:true,&quot;status&quot;:&quot;live&quot;}</code>. وقد يستغرق أول طلب HTTPS بضع ثوانٍ بينما يصدر Tailscale الشهادة.</p>
-<p>ثم شغّل الأمر <code>curl</code> نفسه من جهاز <strong>لا</strong> تسمح به سياستك. ينبغي أن تنتهي المهلة. فذلك هو عمل سياسة الوصول؛ فتحقق منها بعناية تماثل عنايتك بحالة النجاح.</p>
+<p>ثم شغّل الأمر <code>curl</code> نفسه من جهاز <strong>لا</strong> تسمح به سياستك. ينبغي أن تنتهي المهلة. فذلك هو عمل <strong>access policy (سياسة الوصول)</strong>؛ فتحقق منها بعناية تماثل عنايتك بحالة النجاح.</p>
 <p>وأخيرًا، افتح لوحة تحكم Railway وانظر إلى <strong>الإعدادات (Settings) → الشبكات (Networking)</strong> في كل خدمة. لا ينبغي أن يوجد أي نطاق ولا أي وسيط TCP في أي منهما.</p>
-<h2 id="الخطوة-5-أكمل-إعداد-البوابة">الخطوة 5: أكمل إعداد البوابة</h2>
+<h2 id="step-5-finish-setting-up-the-gateway-الخطوة-5-أكمل-إعداد-البوابة"><bdi>Step 5: Finish Setting Up the Gateway </bdi>(الخطوة 5: أكمل إعداد البوابة)</h2>
 <p>في هذه المرحلة تعمل البوابة، لكن ليس لديها مزوّد نماذج بعد. اربط Railway CLI بالمشروع، وسجّل مفتاح SSH، وتأكد من قدرتك على الوصول إلى الحاوية:</p>
 <pre><code class="language-bash">railway <span class="hljs-built_in">link</span>
 railway ssh keys add --key ~/.ssh/id_ed25519.pub
@@ -257,12 +257,12 @@ railway ssh --service openclaw -- openclaw health
 <pre><code class="language-bash">railway ssh --service openclaw -- openclaw agent --agent main --message <span class="hljs-string">&quot;Reply with exactly: OK&quot;</span>
 </code></pre>
 <p>لمزوّد غير Anthropic، اضبط متغير مفتاحه بدلًا من ذلك وغيّر <code>--auth-choice</code>. ويسرد <code>openclaw onboard --help</code> الخيارات.</p>
-<h2 id="الخطوة-6-صل-أجهزتك">الخطوة 6: صِل أجهزتك</h2>
+<h2 id="step-6-connect-your-devices-الخطوة-6-صل-أجهزتك"><bdi>Step 6: Connect Your Devices </bdi>(الخطوة 6: صِل أجهزتك)</h2>
 <p>كل شيء يستخدم عنوانًا واحدًا. استخدم العنوان الآمن <code>wss://</code>:</p>
 <pre><code>wss://openclaw.&lt;your-tailnet&gt;.ts.net
 </code></pre>
 <p>وثمة بديل نصي صريح (plaintext) على <code>ws://openclaw.&lt;your-tailnet&gt;.ts.net:18789</code>. لا تزال حركة المرور مشفّرة بـ WireGuard داخل شبكة tailnet، لكن فضّل <code>wss://</code> إلا إذا كانت شبكة tailnet لا تستطيع إصدار شهادات HTTPS.</p>
-<h3 id="تطبيق-macos">تطبيق macOS</h3>
+<h3 id="the-macos-app-تطبيق-macos"><bdi>The macOS app </bdi>(تطبيق macOS)</h3>
 <ol>
 <li>في شريط القوائم، افتح <strong>الاتصال… (Connection…)</strong>.</li>
 <li>تحت <strong>OpenClaw runs</strong>، اختر <strong>بعيد (Remote — مضيف آخر)</strong>.</li>
@@ -271,27 +271,27 @@ railway ssh --service openclaw -- openclaw health
 <li>اختر <strong>حفظ الاتصال (Save connection)</strong>، ثم <strong>اختبار (Test)</strong>.</li>
 </ol>
 <p>يبلّغ الاختبار الأول عن لزوم الاقتران (pairing). وهذا متوقع.</p>
-<h3 id="وافق-على-الجهاز">وافق على الجهاز</h3>
+<h3 id="approve-the-device-وافق-على-الجهاز"><bdi>Approve the device </bdi>(وافق على الجهاز)</h3>
 <p>تُعدّ اتصالات شبكة tailnet اتصالات بعيدة، لذا لا يُوافق على شيء تلقائيًا. وافق على كل طلب معلّق من البوابة:</p>
 <pre><code class="language-bash">railway ssh --service openclaw -- openclaw devices list
 railway ssh --service openclaw -- openclaw devices approve &lt;requestId&gt;
 </code></pre>
 <p>يرفع تطبيق Mac طلبين، أحدهما لدور المشغّل (operator) والآخر لدور العقدة (node). وافق على كليهما. ثم سيطلب إذنًا لكشف الأوامر على جهاز Mac، بما في ذلك تشغيل أوامر shell. اقرأ ذلك الطلب بعناية قبل الموافقة. ويشرح <a href="https://stevekinney.com/courses/openclaw/connecting-a-remote-node">درس العقدة المقترنة</a> ما توافق عليه.</p>
-<h3 id="المتصفحات-والهواتف">المتصفحات والهواتف</h3>
+<h3 id="browsers-and-phones-المتصفحات-والهواتف"><bdi>Browsers and phones </bdi>(المتصفحات والهواتف)</h3>
 <ul>
 <li><strong>متصفح:</strong> افتح <code>https://openclaw.&lt;your-tailnet&gt;.ts.net/</code> على جهاز في شبكة tailnet وسجّل الدخول برمز البوابة. كل ملف تعريف في المتصفح يُعدّ جهازًا منفصلًا، لذا وافق عليه بالطريقة نفسها.</li>
 <li><strong>iOS وAndroid:</strong> بعد وضع الهاتف على شبكة tailnet، شغّل <code>railway ssh --service openclaw -- openclaw qr</code> وامسح الرمز في تطبيق OpenClaw. أضف <code>--limited</code> لحجب الوصول الإداري عن الهاتف. ويحتوي الرمز على رمز قصير الأمد، فلا تنشره في أي مكان.</li>
 </ul>
 <p>تُخزَّن سجلات الاقتران على وحدة تخزين البوابة، لذا تبقى بعد عمليات إعادة النشر.</p>
-<h2 id="الخطوة-7-نظف">الخطوة 7: نظّف</h2>
+<h2 id="step-7-clean-up-الخطوة-7-نظف"><bdi>Step 7: Clean Up </bdi>(الخطوة 7: نظّف)</h2>
 <ul>
-<li><strong>أزل مفتاح المصادقة.</strong> بعد انضمام الجهاز يمكنك حذف <code>TS_AUTHKEY</code> من خدمة <code>tailscale</code>. فالمفتاح المستخدم لمرة واحدة عديم الفائدة على أي حال.</li>
+<li><strong>أزل الـ auth key.</strong> بعد انضمام الجهاز يمكنك حذف <code>TS_AUTHKEY</code> من خدمة <code>tailscale</code>. فالمفتاح المستخدم لمرة واحدة عديم الفائدة على أي حال.</li>
 <li><strong>تحقق من انتهاء صلاحية المفتاح.</strong> إن وسمت المفتاح، فإن العقدة لا تنتهي صلاحيتها أبدًا. وإن لم تفعل، فعطّل انتهاء صلاحية المفتاح على جهاز <code>openclaw</code> في وحدة تحكم الإدارة، وإلا سقط الجهاز من شبكة tailnet بعد 180 يومًا.</li>
 <li><strong>فعّل النسخ الاحتياطي.</strong> في كل خدمة، افتح <strong>النسخ الاحتياطي (Backups)</strong> وفعّل النسخ الاحتياطي اليومي. فوحدة تخزين <code>openclaw</code> تحوي رموز OAuth وسجلات الاقتران وسجل المحادثات.</li>
 <li><strong>التدقيق.</strong> شغّل التدقيق الأمني وتأكد من أنه يعود نظيفًا: <code><span class="line"><span style="color:#82AAFF;font-style:italic">railway</span><span style="color:#ECC48D"> ssh</span><span style="color:#82AAFF"> --service</span><span style="color:#ECC48D"> openclaw</span><span style="color:#82AAFF"> --</span><span style="color:#ECC48D"> openclaw</span><span style="color:#ECC48D"> security</span><span style="color:#ECC48D"> audit</span></span></code></li>
 </ul>
 <p>ثم تابع بقية الدورة: <a href="https://stevekinney.com/courses/openclaw/adding-telegram-as-a-channel">أضف قناة</a> و<a href="https://stevekinney.com/courses/openclaw/choosing-a-dm-policy">اختر سياسة رسائل مباشرة</a>، وشدّد ما يُسمح للوكيل بتشغيله.</p>
-<h2 id="كيف-تعمل-خدمة-tailscale">كيف تعمل خدمة Tailscale</h2>
+<h2 id="how-the-tailscale-service-works-كيف-تعمل-خدمة-tailscale"><bdi>How the Tailscale Service Works </bdi>(كيف تعمل خدمة Tailscale)</h2>
 <p>لا تحتاج إلى لمس أي من هذا لاستخدام القالب، لكنه يفسّر السلوك. فخدمة <code>tailscale</code> تُبنى من ملف Dockerfile صغير فوق صورة Tailscale الرسمية، إضافة إلى إعداد Serve مضمَّن في الصورة لأن Railway لا يستطيع تركيب ملفات داخل خدمة:</p>
 <pre><code class="language-json"><span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;TCP&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span>
@@ -354,7 +354,7 @@ railway ssh --service openclaw -- openclaw devices approve &lt;requestId&gt;
 </tbody>
 </table>
 <p>ولأن هوية العقدة تعيش على وحدة تخزين، تحافظ عمليات إعادة النشر وإعادة التشغيل على الجهاز والعنوان والشهادة نفسها.</p>
-<h2 id="من-يعرف-من-أنت">من يعرف من أنت؟</h2>
+<h2 id="who-knows-who-you-are-من-يعرف-من-أنت"><bdi>Who Knows Who You Are? </bdi>(من يعرف من أنت؟)</h2>
 <p>حين تتصل من جهاز Mac وهاتفك ومتصفح، فمن الطبيعي أن تفترض أن شيئًا ما يعرف أنها كلها أنت. وثمة ثلاث طبقات مختلفة تعرف كل منها شيئًا مختلفًا، ويستحق الأمر إبقاءها واضحة.</p>
 <table>
 <thead>
@@ -398,13 +398,13 @@ railway ssh --service openclaw -- openclaw devices approve &lt;requestId&gt;
 <li><strong>لسؤال «أي جهاز فعل ذلك؟»، راجع سجلات Tailscale.</strong> فسجلات البوابة لا تُظهر إلا عنوان IP المشترك.</li>
 </ul>
 <p>إعداد <a href="https://stevekinney.com/courses/openclaw/connecting-securely-with-tailscale">الدرس السابق</a> يعمل بشكل مختلف. فحين يعمل Tailscale على مضيف البوابة، يستطيع OpenClaw أن يسأل الخادم الخفي المحلي لـ Tailscale عن هوية المتصل ويستخدم ذلك لتسجيل الدخول إلى واجهة التحكم (Control UI). وRailway لا يستطيع فعل ذلك، وهي المقايضة التي تقبلها لإبقاء البوابة خارج الإنترنت العام هناك.</p>
-<h2 id="مقايضات-يجب-معرفتها">مقايضات يجب معرفتها</h2>
+<h2 id="trade-offs-to-know-about-مقايضات-يجب-معرفتها"><bdi>Trade-offs to Know About </bdi>(مقايضات يجب معرفتها)</h2>
 <ul>
 <li><strong>الجميع يتشاركون عنوان IP واحدًا.</strong> فالبوابة ترى كل عميل على شبكة tailnet كعنوان IP الخاص بخدمة Tailscale. ولن تُظهر سجلاتها أي جهاز اتصل (ستُظهره سجلات Tailscale)، وتقييد محاولات تسجيل الدخول الفاشلة مشترك. فعشر محاولات سيئة في دقيقة تقفل <strong>كل</strong> أجهزتك خمس دقائق.</li>
 <li><strong>من يملك وصولًا إلى Railway يملك صدفة جذر (root shell).</strong> فأعضاء المشروع يستطيعون الدخول إلى الحاويات عبر <code>railway ssh</code>. ووحدة التخزين تحوي الرموز والسجل، فحدّد من يكون في المشروع.</li>
 <li><strong>لا تفعّل Funnel لهذه العقدة أبدًا.</strong> فاختبارات القالب تفشل إن فعّل إعداد Serve خاصية Funnel أو تحوّل إلى وسيط HTTP.</li>
 </ul>
-<h2 id="استكشاف-الأخطاء-وإصلاحها">استكشاف الأخطاء وإصلاحها</h2>
+<h2 id="troubleshooting-استكشاف-الأخطاء-وإصلاحها"><bdi>Troubleshooting </bdi>(استكشاف الأخطاء وإصلاحها)</h2>
 <p>ابدأ بالسجلات:</p>
 <pre><code class="language-bash">railway logs --service tailscale
 railway logs --service openclaw
@@ -455,7 +455,7 @@ railway logs --service openclaw
 </tr>
 </tbody>
 </table>
-<h3 id="إن-كانت-tailscale-متوقفة">إن كانت Tailscale متوقفة</h3>
+<h3 id="if-tailscale-is-down-إن-كانت-tailscale-متوقفة"><bdi>If Tailscale Is Down </bdi>(إن كانت Tailscale متوقفة)</h3>
 <p>توفّر بوابة SSH في Railway بديلًا للطوارئ. ويحتاج إلى حساب Railway في المشروع ومفتاح SSH مسجّل. انسخ معرّف نسخة خدمة <code>openclaw</code> (اضغط ⌘K في لوحة التحكم واختر <strong>نسخ معرّف نسخة الخدمة (Copy Service Instance ID)</strong>)، ثم مرّر منفذ البوابة:</p>
 <pre><code class="language-bash">ssh -N -L 18789:127.0.0.1:8080 &lt;service-instance-id&gt;@ssh.railway.com
 </code></pre>
@@ -470,7 +470,7 @@ railway logs --service openclaw
 			
 			<script>
 				{
-					__sveltekit_vw9ygs = {
+					__sveltekit_rvoopo = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -478,8 +478,8 @@ railway logs --service openclaw
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.4qCFbTz2.js"),
-						import("../../../../_app/immutable/entry/app.STDDRyVz.js")
+						import("../../../../_app/immutable/entry/start.TvyqSUN6.js"),
+						import("../../../../_app/immutable/entry/app.C1sj5ZF9.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

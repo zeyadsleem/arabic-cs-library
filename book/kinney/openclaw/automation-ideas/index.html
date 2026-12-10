@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.4qCFbTz2.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/EXCfzJpB.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.TvyqSUN6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/La1P1nCl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/C8FJ9otY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWt1cESQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.STDDRyVz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.C1sj5ZF9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.DLaQruBm.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.DN4BLVg7.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B2tw9D7B.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CCA22Oz_.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/D0cQ_u8V.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B-bx6DxD.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.8HSfqTgf.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CMI_zCUt.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bvid_NIH.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/jqkq4TyS.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BRohKlkZ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7MpYSOQ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -93,7 +93,7 @@
 <p><strong>تعامل مع الأوامر كمسوّدات</strong></p>
 <p>تستند خيارات الجدولة هنا إلى توثيق OpenClaw للإصدار <code>2026.9.8</code>، لكنني لم أُشغّل كل خيار منها على Gateway حيّ. وإذا لم يتصرف خيار كما هو موضّح، فشغّل الأمر مع <code>--help</code>. كثير من الأفكار أيضًا مقتبسة من كتابات المجتمع، وهي تقرير شخص واحد عن إعداده الخاص وليست شيئًا تحقّق منه المشروع.</p>
 </blockquote>
-<h2 id="المكونات-الأساسية">المكوّنات الأساسية</h2>
+<h2 id="the-building-blocks-المكونات-الأساسية"><bdi>The Building Blocks </bdi>(المكوّنات الأساسية)</h2>
 <p>كل فكرة تقريبًا أدناه هي مزيج من أشياء قليلة يفعلها OpenClaw بالفعل:</p>
 <table>
 <thead>
@@ -105,7 +105,7 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>أتمتة مجدولة</strong></td>
+<td><strong>scheduled automation (أتمتة مجدولة)</strong></td>
 <td>مهمة مخزّنة تعمل وفق ساعة (<code>--cron</code> أو <code>--every</code> أو <code>--at</code>)</td>
 <td>الموجزات والملخصات والتقارير الأسبوعية</td>
 </tr>
@@ -136,7 +136,7 @@
 </tr>
 </tbody>
 </table>
-<h3 id="الجدولة-في-ثلاثين-ثانية">الجدولة في ثلاثين ثانية</h3>
+<h3 id="scheduling-in-thirty-seconds-الجدولة-في-ثلاثين-ثانية"><bdi>Scheduling in Thirty Seconds </bdi>(الجدولة في ثلاثين ثانية)</h3>
 <p>الأمر هو <code>openclaw automations</code> (والصيغة الأقدم <code>openclaw cron</code> تعمل أيضًا). وهناك طريقتان لكتابة الشيء نفسه. الأولى تضع الجدول والتوجيه في المقدمة:</p>
 <pre><code class="language-bash">openclaw automations create <span class="hljs-string">&quot;0 7 * * *&quot;</span> <span class="hljs-string">&quot;Summarize overnight updates.&quot;</span> \
   --name <span class="hljs-string">&quot;Morning brief&quot;</span> --tz <span class="hljs-string">&quot;America/Denver&quot;</span> --session isolated --announce
@@ -159,10 +159,10 @@ openclaw automations runs &lt;job-id&gt;       <span class="hljs-comment"># run 
 openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;    <span class="hljs-comment"># stop it without deleting it</span>
 </code></pre>
 <p>ويمكنك أيضًا أن تطلب من وكيلك، في Telegram، إنشاء واحدة. والمهام التي تُنشأ بهذه الطريقة محصورة بالأدوات المتاحة في المحادثة التي أنشأتها، وهذا حاجز حماية مدمج لطيف. شغّل <code>openclaw automations list</code> بعد ذلك للتحقق مما أنشأه فعلًا.</p>
-<p>وإذا كنت تفضّل النقر على الكتابة، فإن واجهة التحكم (Control UI) فيها صفحة «الأتمتة» (Automations) بنموذج «أتمتة جديدة». يطلب الأشياء نفسها التي تطلبها الخيارات أعلاه: توجيهًا، واسمًا، وما إذا كانت المهمة تعمل في الجلسة الرئيسية أم في جلسة معزولة، وجدولًا على شكل فاصل زمني أو وقت واحد أو تعبير cron.</p>
+<p>وإذا كنت تفضّل النقر على الكتابة، فإن واجهة التحكم (Control UI) فيها صفحة «الـ automation» (Automations) بنموذج «automation جديدة». يطلب الأشياء نفسها التي تطلبها الخيارات أعلاه: توجيهًا، واسمًا، وما إذا كانت المهمة تعمل في الجلسة الرئيسية أم في جلسة معزولة، وجدولًا على شكل فاصل زمني أو وقت واحد أو تعبير cron.</p>
 <p><img src="/arabic-cs-library/images/kinney/c44cb1ec529ca24e.webp" alt="أعلى نموذج «أتمتة جديدة» في واجهة التحكم، مع مربع التوجيه متبوعًا بإعدادات الإجراء والنموذج اللغوي والاستدلال"></p>
-<h2 id="القواعد-الأساسية">القواعد الأساسية</h2>
-<p>تنطبق هذه القواعد على كل فكرة. وهي الفرق بين أتمتة تثق بها وأتمتة تُطفئها بعد أسبوع.</p>
+<h2 id="ground-rules-القواعد-الأساسية"><bdi>Ground Rules </bdi>(القواعد الأساسية)</h2>
+<p>تنطبق هذه القواعد على كل فكرة. وهي الفرق بين automation تثق بها وـ automation تُطفئها بعد أسبوع.</p>
 <ol>
 <li><strong>ابدأ للقراءة فقط.</strong> ابنِ النسخة التي تنظر وتُبلّغ فقط. وأضف الإجراءات لاحقًا، إن أضفتها أصلًا.</li>
 <li><strong>شغّلها يدويًا أولًا.</strong> استخدم <code>openclaw automations run &lt;job-id&gt; --wait</code> واقرأ النتيجة قبل أن تُطلق جدولًا.</li>
@@ -174,10 +174,10 @@ openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;  
 <li><strong>راقب الفشل الصامت.</strong> المهمة التي تتوقف بهدوء تبدو تمامًا كصندوق بريد هادئ. فعّل تنبيهات الفشل، وتفقّد سجل التشغيل من حين لآخر.</li>
 <li><strong>خطّط للموافقات.</strong> إذا كانت الأوامر تتطلب موافقة، فإن طلب المهمة المجدولة يذهب فقط إلى تطبيق موافقات متصل، ويُرفض إن لم يكن هناك أي تطبيق متصل. شغّل المهمة مرة وأنت تراقب ووافق عليها باستخدام <strong>Always allow</strong>. والأوامر التي تعمل على عقدة مقترنة هي الاستثناء: فالمهام المجدولة لا تُظهر بطاقات موافقة لها أبدًا، لذا أدرج تلك الأوامر في قائمة السماح على العقدة مسبقًا. انظر <a href="https://stevekinney.com/courses/openclaw/security-and-approvals#when-nobodys-there">عندما لا يكون أحد موجودًا</a>.</li>
 </ol>
-<h2 id="الإيقاعات-اليومية">الإيقاعات اليومية</h2>
-<h3 id="1-الموجز-الصباحي">1. الموجز الصباحي</h3>
+<h2 id="daily-rhythms-الإيقاعات-اليومية"><bdi>Daily Rhythms </bdi>(الإيقاعات اليومية)</h2>
+<h3 id="1-the-morning-brief-1-الموجز-الصباحي"><bdi>1. The Morning Brief </bdi>(1. الموجز الصباحي)</h3>
 <p><strong>ما تحصل عليه:</strong> رسالة قصيرة في السابعة صباحًا تتضمن جدول اليوم، وأي تعارضات، ورسائل البريد القليلة التي تحتاج إلى اهتمامك على الأرجح.</p>
-<p><strong>مبنيّ من:</strong> أتمتة مجدولة، إضافة إلى <a href="https://stevekinney.com/courses/openclaw/gmail-and-google-calendar-integration">الوصول إلى Gmail وCalendar</a>.</p>
+<p><strong>مبنيّ من:</strong> automation مجدولة، إضافة إلى <a href="https://stevekinney.com/courses/openclaw/gmail-and-google-calendar-integration">الوصول إلى Gmail وCalendar</a>.</p>
 <p><strong>جرّبه:</strong></p>
 <pre><code class="language-bash">openclaw automations create <span class="hljs-string">&quot;0 7 * * 1-5&quot;</span> \
   <span class="hljs-string">&quot;Check my Google Calendar for today and my Gmail for unread messages from the last 24 hours. Give me a short brief: my schedule, any conflicts, and the three emails most likely to need action. Read-only.&quot;</span> \
@@ -185,7 +185,7 @@ openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;  
 </code></pre>
 <p>ثم شغّله بنفسك باستخدام <code>run --wait</code> واقرأ الناتج قبل أن تثق بالجدول.</p>
 <p><strong>حواجز الحماية:</strong> أبقِ بيانات اعتماد Google للقراءة فقط (<code>--readonly</code> في درس Gmail)، وتأكد من أن <code>AGENTS.md</code> ينص على أن البريد بيانات غير موثوقة لا تعليمات. وابدأ بالتوصيل مُعطّلًا أو موجّهًا إلى نفسك حتى يبدو الناتج صحيحًا.</p>
-<h3 id="2-نظرة-المساء-إلى-الغد">2. نظرة المساء إلى الغد</h3>
+<h3 id="2-the-evening-look-ahead-2-نظرة-المساء-إلى-الغد"><bdi>2. The Evening Look-Ahead </bdi>(2. نظرة المساء إلى الغد)</h3>
 <p><strong>ما تحصل عليه:</strong> في السادسة مساءً أيام العمل، تقويم الغد مع التعارضات وأي فراغ أطول من ساعة، كي تعرف ما أنت مقبل عليه.</p>
 <p><strong>مبنيّ من:</strong> المكوّنات نفسها التي في الموجز الصباحي، على ساعة مختلفة.</p>
 <p><strong>جرّبه:</strong></p>
@@ -193,8 +193,8 @@ openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;  
   <span class="hljs-string">&quot;What&#x27;s on my calendar tomorrow? Identify conflicts and any gaps longer than one hour. Read-only.&quot;</span> \
   --name <span class="hljs-string">&quot;Evening look-ahead&quot;</span> --tz <span class="hljs-string">&quot;America/Denver&quot;</span> --session isolated --announce
 </code></pre>
-<p><strong>حواجز الحماية:</strong> لا شيء يزيد على ما في الموجز الصباحي. فهذه هي الفكرة الأكثر أمانًا في القائمة، ما يجعلها أتمتة أولى جيدة.</p>
-<h3 id="3-فرز-البريد-المرقم-بموافقات-من-كلمة-واحدة">3. فرز البريد المرقّم بموافقات من كلمة واحدة</h3>
+<p><strong>حواجز الحماية:</strong> لا شيء يزيد على ما في الموجز الصباحي. فهذه هي الفكرة الأكثر أمانًا في القائمة، ما يجعلها automation أولى جيدة.</p>
+<h3 id="3-numbered-email-triage-with-one-word-approvals-3-فرز-البريد-المرقم-بموافقات-من-كلمة-واحدة"><bdi>3. Numbered Email Triage With One-Word Approvals </bdi>(3. فرز البريد المرقّم بموافقات من كلمة واحدة)</h3>
 <p><strong>ما تحصل عليه:</strong> موجز كل ساعة يحصل فيه كل بريد يحتاج إلى اهتمام على رقم وملخص من جملتين وخطوة تالية مقترحة. وتُفرّغ صندوق بريدك بالرد «3 موافقة» أو «5 انقل إلى المراجعة الشخصية» من هاتفك.</p>
 <p><strong>مبنيّ من:</strong> وكيل مخصص بمساحة عمل خاصة به، وملف قواعد، وجدول كل ساعة، وقناة محادثة. وتأتي الفكرة من كتابة في المجتمع، وأفضل حيلة فيها هي بروتوكول الرد: لا شيء يحدث حتى ترد برقم.</p>
 <p><strong>جرّبه:</strong> ابدأ بالموجز فقط.</p>
@@ -207,9 +207,9 @@ openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;  
 <li>شغّله أسبوعًا قبل أن تدع الوكيل يتصرف بناءً على أي رقم.</li>
 </ol>
 <p><strong>حواجز الحماية:</strong> القراءة والتصرف إذنان مختلفان. أبقِ الوكيل للقراءة فقط حتى تثق بالموجز، وعندما تضيف إجراءات فعلًا، أضفها خلف الأرقام كي يبقى القرار البشري على كل إجراء صادر. وتذكّر أن البريد الوارد هو المكان الأرجح لوصول هجوم حقن التوجيهات (prompt injection).</p>
-<h2 id="مراقبون-يبقون-صامتين">مراقبون يبقون صامتين</h2>
+<h2 id="watchers-that-stay-quiet-مراقبون-يبقون-صامتين"><bdi>Watchers That Stay Quiet </bdi>(مراقبون يبقون صامتين)</h2>
 <p>أفضل المراقبين لا يقولون شيئًا حتى يتغير شيء.</p>
-<h3 id="4-مراقب-أسعار-الموردين-وشروطهم">4. مراقب أسعار المورّدين وشروطهم</h3>
+<h3 id="4-vendor-pricing-and-terms-monitor-4-مراقب-أسعار-الموردين-وشروطهم"><bdi>4. Vendor Pricing and Terms Monitor </bdi>(4. مراقب أسعار المورّدين وشروطهم)</h3>
 <p><strong>ما تحصل عليه:</strong> فحص أسبوعي لصفحات الأسعار والشروط للأدوات التي تدفع مقابلها. ولا تسمع عنه إلا إذا تغيّر حقل جوهري، مثل سعر المقعد، أو سعر تجاوز الحد، أو بند الاحتفاظ بالبيانات.</p>
 <p><strong>مبنيّ من:</strong> جدول أسبوعي، والمتصفح (أو طلب fetch عادي)، وملف لقطة في مساحة العمل. والحيلة هي فصل <em>الاستخراج</em> عن <em>الحكم</em>: استخرج الحقول القليلة التي تهمك، وقارنها بلقطة الأسبوع الماضي، وابقَ صامتًا إلا إذا تحرّك أحدها.</p>
 <p><strong>جرّبه:</strong></p>
@@ -218,12 +218,12 @@ openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;  
   --name <span class="hljs-string">&quot;Vendor watch&quot;</span> --tz <span class="hljs-string">&quot;America/Denver&quot;</span> --session isolated --announce
 </code></pre>
 <p><strong>حواجز الحماية:</strong> صفحات الويب مدخلات غير موثوقة. والمراقب الذي يتعطل بهدوء يبدو تمامًا مثل «لم يتغير شيء»، لذا اطلب منه أيضًا أن يقول «ما زلت أراقب» في أول اثنين من كل شهر، وفعّل تنبيهات الفشل.</p>
-<h3 id="5-مراقب-لا-يوقظ-النموذج-إلا-عندما-يهم-الأمر">5. مراقب لا يوقظ النموذج إلا عندما يهم الأمر</h3>
+<h3 id="5-a-watcher-that-only-wakes-the-model-when-it-matters-5-مراقب-لا-يوقظ-النموذج-إلا-عندما-يهم-الأمر"><bdi>5. A Watcher That Only Wakes the Model When It Matters </bdi>(5. مراقب لا يوقظ النموذج إلا عندما يهم الأمر)</h3>
 <p><strong>ما تحصل عليه:</strong> فحص للموقع كل خمس دقائق لا يكلّف شيئًا في يوم جيد، ولا يُشرك الوكيل إلا عندما يكون هناك خطأ.</p>
 <p><strong>مبنيّ من:</strong> <em>مراقب شرط</em>، وهو نص برمجي صغير يُربط بجدول باستخدام <code>--trigger-script</code>. يعمل النص في كل نبضة، ولا يعمل توجيه الوكيل إلا إذا أعاد النص <code>{ fire: true }</code>. وأي <code>message</code> مُعادة تُضاف إلى التوجيه.</p>
 <p><strong>جرّبه:</strong> اكتب نصًا يفحص موقعك ويعيد <code>fire: true</code> مع رسالة مثل «أعاد الموقع رمز 502» عندما يكون معطّلًا. ثم اربطه بجدول <code>--every</code> باستخدام <code>--trigger-script &lt;file&gt;</code> وتوجيه من قبيل «حقّق وأخبرني بما تجد».</p>
 <p><strong>حواجز الحماية:</strong> تعمل النصوص المحفّزة دون إشراف وبسياسة الأدوات الكاملة للوكيل، لذا اكتبها كفحوص للقراءة فقط وأبقِ أي إجراءات في التوجيه، حيث تنطبق قواعد موافقتك. والجداول المحفّزة لها حد أدنى للفاصل قدره 30 ثانية، ولكل فحص ميزانية 30 ثانية.</p>
-<h3 id="6-أخبرني-عندما-ينتهي-البناء">6. أخبرني عندما ينتهي البناء</h3>
+<h3 id="6-tell-me-when-the-build-finishes-6-أخبرني-عندما-ينتهي-البناء"><bdi>6. Tell Me When the Build Finishes </bdi>(6. أخبرني عندما ينتهي البناء)</h3>
 <p><strong>ما تحصل عليه:</strong> رسالة عندما ينتهي بناء بطيء أو تشغيل اختبارات، مع ملخص عن نجاحه وما فشل.</p>
 <p><strong>مبنيّ من:</strong> محفّز <code>--on-exit</code>، ينطلق مرة واحدة عندما ينتهي أمر مراقب.</p>
 <p><strong>جرّبه:</strong></p>
@@ -233,7 +233,7 @@ openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;  
   --message <span class="hljs-string">&quot;The build just finished. Tell me whether it succeeded and summarize any errors.&quot;</span>
 </code></pre>
 <p><strong>حواجز الحماية:</strong> تُعطّل المهمة نفسها بعد انطلاقها، فأعد تمكينها للتشغيل التالي. وتحقّق من <code>openclaw automations add --help</code> لمعرفة كيف يُطلق الأمر ويُراقب بالضبط في إصدارك.</p>
-<h3 id="7-المراقب-السريع">7. المراقب السريع</h3>
+<h3 id="7-the-quick-babysitter-7-المراقب-السريع"><bdi>7. The Quick Babysitter </bdi>(7. المراقب السريع)</h3>
 <p><strong>ما تحصل عليه:</strong> «راقب هذا» مؤقت يعيش في المحادثة الحالية ويزول عندما تفرغ منه.</p>
 <p><strong>مبنيّ من:</strong> <code>/loop</code>، اختصار في المحادثة لمهمة متكررة. وهو مقصور على المالك.</p>
 <p><strong>جرّبه:</strong> في محادثتك مع الوكيل:</p>
@@ -241,9 +241,9 @@ openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;  
 </code></pre>
 <p>اترك الفاصل فارغًا فيُوتّر الحلقة نفسه بين دقيقة وساعة، فيفحص أكثر عندما تتغير الأمور ويتراجع عندما تكون هادئة. واعرض ما يعمل باستخدام <code>/loop status</code> وأنهِه باستخدام <code>/loop stop</code>.</p>
 <p><strong>حواجز الحماية:</strong> الحلقة التي تظل تعلن أنه لا جديد لديها مشكلة في تحديد النطاق، لا في التوقيت. ففضيّق ما يُعدّ جديرًا بالذكر بدلًا من جعلها تعمل أسرع.</p>
-<h2 id="استخدام-المتصفح">استخدام المتصفح</h2>
+<h2 id="using-the-browser-استخدام-المتصفح"><bdi>Using the Browser </bdi>(استخدام المتصفح)</h2>
 <p>كلتا الفكرتين تبنيان على التوجيهات من <a href="https://stevekinney.com/courses/openclaw/openclaw-browser-prompts">درس توجيهات المتصفح</a>.</p>
-<h3 id="8-موجز-أسبوعي-للرائج">8. موجز أسبوعي للرائج</h3>
+<h3 id="8-a-weekly-trending-digest-8-موجز-أسبوعي-للرائج"><bdi>8. A Weekly Trending Digest </bdi>(8. موجز أسبوعي للرائج)</h3>
 <p><strong>ما تحصل عليه:</strong> كل اثنين، تقرير عن أكثر مستودعات GitHub Trending إثارة للاهتمام في مجال وكلاء الذكاء الاصطناعي وأدوات المطورين، مع جدول مقارنة وأفضل ثلاثة اختيارات لديك، يُرسل إلى Telegram.</p>
 <p><strong>مبنيّ من:</strong> جدول أسبوعي والمتصفح، مع توجيه GitHub Trending كنص أساسي.</p>
 <p><strong>جرّبه:</strong> خذ التوجيه من درس المتصفح، وجدوله:</p>
@@ -252,13 +252,13 @@ openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;  
   --name <span class="hljs-string">&quot;Weekly trending&quot;</span> --tz <span class="hljs-string">&quot;America/Denver&quot;</span> --session isolated --announce
 </code></pre>
 <p><strong>حواجز الحماية:</strong> لا توجّهه إلى ملف تعريف متصفح مسجّل الدخول إلى حساباتك. فالمتصفح المسجّل الدخول يستطيع الوصول إلى كل ما تستطيعه تلك الجلسة، وهو أوسع من أي token واحد لأي API.</p>
-<h3 id="9-جولة-ضمان-جودة-ليلية-على-موقعك">9. جولة ضمان جودة ليلية على موقعك</h3>
+<h3 id="9-a-nightly-qa-pass-on-your-own-site-9-جولة-ضمان-جودة-ليلية-على-موقعك"><bdi>9. A Nightly QA Pass on Your Own Site </bdi>(9. جولة ضمان جودة ليلية على موقعك)</h3>
 <p><strong>ما تحصل عليه:</strong> اختبار استكشافي لموقع الاختبار (staging) لديك، مع السلوك المتوقع مقابل الملاحظ، وخطوات إعادة الإنتاج، ولقطات شاشة لأي شيء غريب.</p>
 <p><strong>مبنيّ من:</strong> توجيه مهندس ضمان الجودة من درس المتصفح، موجّهًا إلى تطبيقك أنت ويعمل وفق جدول.</p>
 <p><strong>جرّبه:</strong> عدّل توجيه TodoMVC ليناسب عنوان URL الخاص بموقع الاختبار، وأبقِ السطر الذي يقول إنه لا يجوز الإبلاغ عن اختبار بأنه ناجح إلا إذا نُفّذ فعلًا، وجدوله ليليًا أو أسبوعيًا.</p>
 <p><strong>حواجز الحماية:</strong> بيئة الاختبار فقط. لا توجّهه أبدًا إلى الإنتاج بحسابات حقيقية، ولا تعطه بيانات اعتماد حقيقية أبدًا.</p>
-<h2 id="معرفتك-الخاصة">معرفتك الخاصة</h2>
-<h3 id="10-تدقيق-شهري-للذاكرة">10. تدقيق شهري للذاكرة</h3>
+<h2 id="your-own-knowledge-معرفتك-الخاصة"><bdi>Your Own Knowledge </bdi>(معرفتك الخاصة)</h2>
+<h3 id="10-a-monthly-memory-audit-10-تدقيق-شهري-للذاكرة"><bdi>10. A Monthly Memory Audit </bdi>(10. تدقيق شهري للذاكرة)</h3>
 <p><strong>ما تحصل عليه:</strong> تقرير عن صحة ذاكرة وكيلك: حقائق مكررة، وقرارات قديمة، وتناقضات، وأي شيء لا ينبغي أن يكون هناك، مثل سر شارد.</p>
 <p><strong>مبنيّ من:</strong> جدول شهري، ونموذج أقوى، والملفات من <a href="https://stevekinney.com/courses/openclaw/configuring-your-openclaw">درس الإعداد</a>. والغرض هو إيجاد المشكلات، لذا تكتب المهمة تقريرًا ولا تعدّل شيئًا.</p>
 <p><strong>جرّبه:</strong></p>
@@ -267,7 +267,7 @@ openclaw automations <span class="hljs-built_in">disable</span> &lt;job-id&gt;  
   --name <span class="hljs-string">&quot;Memory audit&quot;</span> --tz <span class="hljs-string">&quot;America/Denver&quot;</span> --session isolated --announce
 </code></pre>
 <p><strong>حواجز الحماية:</strong> يُفترض أن يبقى <code>MEMORY.md</code> صغيرًا ومنقّحًا، لذا ينبغي أن ينتهي التدقيق الجيد بأشياء يجب حذفها. وطبّق تلك التغييرات بنفسك.</p>
-<h3 id="11-مسودة-حالة-أسبوعية">11. مسوّدة حالة أسبوعية</h3>
+<h3 id="11-a-weekly-status-draft-11-مسودة-حالة-أسبوعية"><bdi>11. A Weekly Status Draft </bdi>(11. مسوّدة حالة أسبوعية)</h3>
 <p><strong>ما تحصل عليه:</strong> عصر الجمعة، ملخص مسوّدة للأسبوع مع روابط مصادر مؤرخة، ينتظر في ملف لتعدّله وترسله.</p>
 <p><strong>مبنيّ من:</strong> <em>أمر دائم</em>، وهو تعليمات راسخة في <code>AGENTS.md</code> تحدّد ما يملكه الوكيل، وما يجوز له فعله، ومتى يجب أن يتوقف، إضافة إلى جدول يوم الجمعة. فالجدول يوقظه فقط، والأمر الدائم يقول ما يُسمح له بفعله.</p>
 <p><strong>جرّبه:</strong> أضف برنامجًا قصيرًا إلى <code>AGENTS.md</code>:</p>
@@ -282,15 +282,15 @@ Completion: Verify the file exists and every material claim has a source.
 </code></pre>
 <p>ثم جدول مهمة يوم الجمعة يشير توجيهها إلى البرنامج بدلًا من تكراره.</p>
 <p><strong>حواجز الحماية:</strong> تفصل هذه الفكرة بين إنتاج المسوّدة ونشرها. وإذا أردت يومًا أن ترسل، فاكتب الجمهور والشروط بدقة بدلًا من أن تقول له «كن مبادرًا».</p>
-<h2 id="مع-جهاز-mac">مع جهاز Mac</h2>
-<h3 id="12-ملخص-نهاية-اليوم-للمطور">12. ملخص نهاية اليوم للمطوّر</h3>
+<h2 id="with-your-mac-مع-جهاز-mac"><bdi>With Your Mac </bdi>(مع جهاز Mac)</h2>
+<h3 id="12-an-end-of-day-dev-recap-12-ملخص-نهاية-اليوم-للمطور"><bdi>12. An End-of-Day Dev Recap </bdi>(12. ملخص نهاية اليوم للمطوّر)</h3>
 <p><strong>ما تحصل عليه:</strong> في السادسة مساءً، ملخص لما عملت عليه عبر مستودعاتك: الإيداعات والفروع والتغييرات غير المُودَعة.</p>
 <p><strong>مبنيّ من:</strong> <a href="https://stevekinney.com/courses/openclaw/connecting-a-remote-node">عقدة Mac مقترنة</a> ومهمة مجدولة، مع توجيه الأوامر إلى العقدة. اضبط <code>tools.exec.host</code> على <code>node</code> للوكيل الذي يشغّل المهمة (و<code>tools.exec.node</code> إذا كان لديك أكثر من عقدة)، بدلًا من الاعتماد على توجيه <code>/exec</code> الذي لا ينطبق إلا في المحادثة.</p>
 <p><strong>جرّبه:</strong> أدرج في قائمة السماح أوامر git للقراءة فقط على جهاز Mac، ثم جدول مهمة يطلب توجيهها ملخصًا للنشاط الأخير في مجلد مشاريعك.</p>
 <p><strong>حواجز الحماية:</strong> يعود ناتج الأوامر إلى Gateway ويمكن أن يدخل سياق النموذج، أي أن الشيفرة تغادر جهاز Mac. فاسمح فقط بما تحتاجه، مثل <code>git log</code> و<code>git status</code>. وخطّط لاحتمال نوم جهاز Mac؛ فالعقدة غير المتصلة تُرفض ولا يُعاد توجيهها، لذا ينبغي أن تُبلغ المهمة بأنها لم تستطع العمل بدلًا من التحول إلى جهاز آخر.</p>
-<h2 id="مع-وكلاء-البرمجة">مع وكلاء البرمجة</h2>
+<h2 id="with-coding-agents-مع-وكلاء-البرمجة"><bdi>With Coding Agents </bdi>(مع وكلاء البرمجة)</h2>
 <p>تستخدم هذه الأفكار <a href="https://stevekinney.com/courses/openclaw/acpx-runtime-plugin">إضافة ACPX</a> وهي الأقوى والأخطر في القائمة.</p>
-<h3 id="13-صيانة-ليلية-في-نسخة-عمل-مؤقتة">13. صيانة ليلية في نسخة عمل مؤقتة</h3>
+<h3 id="13-overnight-maintenance-in-a-scratch-checkout-13-صيانة-ليلية-في-نسخة-عمل-مؤقتة"><bdi>13. Overnight Maintenance in a Scratch Checkout </bdi>(13. صيانة ليلية في نسخة عمل مؤقتة)</h3>
 <p><strong>ما تحصل عليه:</strong> في الثانية صباحًا، يشغّل وكيل برمجة اختباراتك، ويصلح إخفاقات lint التافهة، ويكتب ما وجده. وفي الصباح يكون لديك diff وتقرير للمراجعة.</p>
 <p><strong>مبنيّ من:</strong> مهمة مجدولة يبدأ توجيهها جلسة ACP باستخدام <code>sessions_spawn</code>، ونسخة عمل مؤقتة من مستودعك على مضيف Gateway، ووضع الأذونات <code>approve-all</code> محصورًا في تلك النسخة فقط.</p>
 <p><strong>جرّبه:</strong> استنسخ نسخة من مستودع إلى مجلد مؤقت على مضيف Gateway، ثم جدول مهمة مثل هذه:</p>
@@ -305,7 +305,7 @@ Completion: Verify the file exists and every material claim has a source.
 <li><strong>افحص قبل أن تعيد المحاولة.</strong> إذا فشلت الجلسة أو انتهت مهلتها، فقد يكون harness غيّر ملفات بالفعل. فتحقق من الجلسة وdiff أولًا.</li>
 <li><strong>ليس من جلسة معزولة.</strong> تُحجب عمليات spawn الخاصة بـACP عندما تكون الجلسة الطالبة معزولة، لذا يجب أن تعمل هذه المهمة في جلسة غير معزولة.</li>
 </ul>
-<h3 id="14-رأي-ثان-على-كل-diff">14. رأي ثانٍ على كل diff</h3>
+<h3 id="14-a-second-opinion-on-every-diff-14-رأي-ثان-على-كل-diff"><bdi>14. A Second Opinion on Every Diff </bdi>(14. رأي ثانٍ على كل diff)</h3>
 <p><strong>ما تحصل عليه:</strong> مراجعة شيفرة من نموذج مختلف عن النموذج الذي كتب الشيفرة.</p>
 <p><strong>مبنيّ من:</strong> جلستان من ACP، واحدة لكل harness، موجّهتان إلى diff نفسه ومطروح عليهما السؤال نفسه. وهذا هو التمرين الثاني من درس ACPX، مطبّقًا في العمل.</p>
 <p><strong>جرّبه:</strong> اطلب من وكيلك:</p>
@@ -313,11 +313,11 @@ Completion: Verify the file exists and every material claim has a source.
 <p>أطلق جلستَي ACP للقراءة فقط، <code>codex</code> و<code>claude</code>، مع ضبط <code>cwd</code> على هذا المستودع. واطلب من كل منهما مراجعة التغييرات المُجهّزة بحثًا عن الأخطاء والافتراضات المحفوفة بالمخاطر. وأرِني أين يتفقان وأين يختلفان.</p>
 </blockquote>
 <p><strong>حواجز الحماية:</strong> وضع القراءة فقط كافٍ، لذا لا تحتاج إلى <code>approve-all</code>. والخلافات هي الجزء المثير. فانظر إليها أولًا.</p>
-<h2 id="أفكار-ينبغي-الحذر-منها">أفكار ينبغي الحذر منها</h2>
+<h2 id="ideas-to-be-careful-with-أفكار-ينبغي-الحذر-منها"><bdi>Ideas to Be Careful With </bdi>(أفكار ينبغي الحذر منها)</h2>
 <p><strong>أي شيء له عواقب في العالم الحقيقي.</strong> تعجّ عروض المجتمع بوكلاء يتفاوضون مع تجار سيارات، ويقدّمون مطالبات تأمين، ويسجّلون الوصول إلى الرحلات، ويطلبون مشتريات البقالة، ويرسلون الفواتير. وهذا مثير للإعجاب، لكن أيًا من الملخصات المنشورة لا يذكر خطوة موافقة. فإن أردت شيئًا كهذا، فاستعر نمط الموافقة المرقّمة من الفكرة 3: يجهّز الوكيل الإجراء، ولا شيء يحدث حتى ترد.</p>
 <p><strong>Webhooks من نوع الدفع على Gateway خاص.</strong> يحتاج webhook إلى أن تصل الخدمة الخارجية إلى Gateway الخاص بك، وGateway لا يُصل إليه إلا عبر Tailscale، مثل ذلك الذي ينشره <a href="https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-with-tailscale">درس Railway</a> على <a href="https://railway.com/?referralCode=kinney">Railway</a>، لا تستطيع GitHub أو Stripe الوصول إليه. والتعرّض العلني هو بالضبط ما يتجنبه ذلك الإعداد. وعندما تستطيع، فضّل النسخة من نوع السحب من الفكرة: جدول يفحص كل بضع دقائق بدلًا من حدث يصل.</p>
 <p><strong>أي شيء يتصفح أثناء تسجيل الدخول.</strong> إنه مريح، لكنه منح أوسع بكثير مما يبدو. فإن احتجته فعلًا، ف<a href="https://stevekinney.com/courses/openclaw/syncing-cookies-to-a-remote-gateway">زامن فقط ملفات تعريف الارتباط للمواقع التي تحتاجها المهمة</a> إلى ملف تعريف مسمّى بدلًا من إرفاق متصفحك كله.</p>
-<h2 id="اختيار-أفكارك-الثلاث-الأولى">اختيار أفكارك الثلاث الأولى <span class="content-anchor" id="picking-your-first-three"></span></h2>
+<h2 id="picking-your-first-three-اختيار-أفكارك-الثلاث-الأولى"><bdi>Picking Your First Three </bdi>(اختيار أفكارك الثلاث الأولى) <span class="content-anchor" id="picking-your-first-three"></span></h2>
 <table>
 <thead>
 <tr>
@@ -437,7 +437,7 @@ Completion: Verify the file exists and every material claim has a source.
 <li><strong>ثم:</strong> فرز البريد في وضع الموجز فقط.</li>
 <li><strong>وبعد ذلك:</strong> أفكار وكلاء البرمجة، عندما تثق بأذوناتك.</li>
 </ol>
-<h2 id="التعايش-مع-أتمتاتك">التعايش مع أتمتاتك</h2>
+<h2 id="living-with-your-automations-التعايش-مع-أتمتاتك"><bdi>Living With Your Automations </bdi>(التعايش مع أتمتاتك)</h2>
 <p>بعد أن تعمل بضع أتمتات، امنحها فحصًا أسبوعيًا:</p>
 <ul>
 <li>شغّل <code>openclaw automations list --all</code> واسأل نفسك هل قرأت ناتج كل واحدة منها هذا الشهر. فإن لم تفعل، فعطّلها.</li>
@@ -445,14 +445,14 @@ Completion: Verify the file exists and every material claim has a source.
 <li>أعد النظر في أي شيء لديه أذونات دائمة، واسحب ما لم تعد تحتاجه.</li>
 <li>احتفظ بقائمة قصيرة بما يعمل ولماذا، كي يستطيع «أنت» في المستقبل التمييز بين مهمة اخترتها ومهمة نسيتها.</li>
 </ul>
-<p>الهدف ليس أكبر عدد من الأتمتات، بل مجموعة صغيرة ستلاحظ فورًا إذا توقفت.</p>
+<p>الهدف ليس أكبر عدد من automations، بل مجموعة صغيرة ستلاحظ فورًا إذا توقفت.</p>
 <!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/kinney/openclaw/choosing-a-dm-policy"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>اختيار سياسة الرسائل المباشرة</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/kinney/openclaw/gmail-and-google-calendar-integration"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>تكامل Gmail وGoogle Calendar</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_vw9ygs = {
+					__sveltekit_rvoopo = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -460,8 +460,8 @@ Completion: Verify the file exists and every material claim has a source.
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.4qCFbTz2.js"),
-						import("../../../../_app/immutable/entry/app.STDDRyVz.js")
+						import("../../../../_app/immutable/entry/start.TvyqSUN6.js"),
+						import("../../../../_app/immutable/entry/app.C1sj5ZF9.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
