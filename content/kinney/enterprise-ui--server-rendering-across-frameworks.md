@@ -40,7 +40,7 @@ const { data: product } = await useAsyncData(`product-${id}`, () =>
 );
 ```
 
-آلية الحِمل هي التفصيل المهم. و[توثيقات](https://nuxt.com/docs/getting-started/data-fetching) Nuxt صريحة: إذا أُجري نداء API على server، فتُنقل البيانات إلى المتصفح في الحِمل، ما يتجنب طلبًا مكررًا وعدم تطابق في hydration معًا. ويتلقى المتصفح البيانات المجلوبة سابقًا ولا يعيد تنفيذ الـcomposable حتى التنقل التالي.
+آلية الحِمل هي التفصيل المهم. و[توثيقات](https://nuxt.com/docs/getting-started/data-fetching) Nuxt صريحة: إذا أُجري نداء API على server، فتُنقل البيانات إلى المتصفح في الحِمل، ما يتجنب طلبًا مكررًا وعدم تطابق في hydration معًا. ويتلقى المتصفح البيانات المجلوبة سابقًا ولا يعيد تنفيذ الـ composable حتى التنقل التالي.
 
 ### The server/client boundary (حد الخادم/العميل)
 
@@ -270,7 +270,7 @@ export const useAddToCart = routeAction$(
 
 ### Hydration (الترطيب)
 
-قدّم Angular 17 [الترطيب غير الإتلافي](https://angular.dev/guide/hydration) — إذ يعيد المتصفح استخدام DOM المُصيَّر على server بدل تصييره من الصفر. فقبل الإصدار 17، كان rendering على server في Angular يصيّر HTML على server، ويرسله إلى المتصفح، ثم *يهدم* الـDOM كاملًا ويعيد إنشاءه أثناء hydration. وكان hydration غير الإتلافي تحسينًا كبيرًا جاء بـAngular إلى ما كانت React وVue وSvelte تفعله.
+قدّم Angular 17 [الترطيب غير الإتلافي](https://angular.dev/guide/hydration) — إذ يعيد المتصفح استخدام DOM المُصيَّر على server بدل تصييره من الصفر. فقبل الإصدار 17، كان rendering على server في Angular يصيّر HTML على server، ويرسله إلى المتصفح، ثم *يهدم* الـ DOM كاملًا ويعيد إنشاءه أثناء hydration. وكان hydration غير الإتلافي تحسينًا كبيرًا جاء بـAngular إلى ما كانت React وVue وSvelte تفعله.
 
 وتفعّله في إقلاع التطبيق:
 
