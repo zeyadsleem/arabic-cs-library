@@ -189,6 +189,48 @@ const ARABIC = /[\u0600-\u06FF]/;
  * page's own direction. Arabic-only headings are left untouched.
  * @param {string} html rendered section HTML @returns {string}
  */
+/** Index of the '(' that opens the final `English (عربي)` gloss.
+ *
+ * The last '(' in the heading is not necessarily the one that opens the gloss: a
+ * gloss can hold parentheses of its own ("before v3.10.0 (deprecated)"), and so
+ * can a code span inside it ("`getColorEnabledAsync()`"). Cutting at the wrong
+ * one leaves the end of the Arabic outside the isolate and can close the <bdi>
+ * inside a <code>. So walk back from the closing bracket, keeping a depth count,
+ * and take the earliest balanced group whose head is Latin-only prose.
+ * @param {string} text heading text with tags removed @returns {number}
+ */
+function glossCandidates(text) {
+  if (!text.trimEnd().endsWith(')')) return [];
+  let depth = 0;
+  const candidates = [];
+  for (let i = text.length - 1; i >= 0; i -= 1) {
+    if (text[i] === ')') depth += 1;
+    else if (text[i] === '(') {
+      depth -= 1;
+      if (depth === 0) candidates.push(i);
+      if (depth < 0) break;
+    }
+  }
+  return candidates;
+}
+
+/** Whether `prefix` leaves no inline element open, so a cut there cannot split one. */
+function openTagsAt(prefix) {
+  const stack = [];
+  const tag = /<(\/?)([a-zA-Z][a-zA-Z0-9]*)[^>]*>/g;
+  let found;
+  while ((found = tag.exec(prefix))) {
+    const [, closing, name] = found;
+    if (closing) {
+      const at = stack.map((open) => open.name).lastIndexOf(name);
+      if (at !== -1) stack.length = at;
+    } else if (!/\/>$/.test(found[0]) && !['br', 'img', 'hr', 'wbr', 'input'].includes(name.toLowerCase())) {
+      stack.push({ name, source: found[0] });
+    }
+  }
+  return stack;
+}
+
 export function isolateBilingualHeadings(html) {
   return html.replace(
     /<h([1-6])([^>]*)>([\s\S]*?)<\/h\1>/g,
@@ -208,15 +250,25 @@ export function isolateBilingualHeadings(html) {
         positions.push(i);
       }
       if (!ARABIC.test(text)) return match;
-      const open = text.lastIndexOf('(');
-      if (open < 1) return match;
-      const head = text.slice(0, open);
-      const tail = text.slice(open);
-      if (!ARABIC.test(tail) || !/[A-Za-z]/.test(head)) return match;
-      if (!/^[\s\dA-Za-z]/.test(head)) return match;
-      const cut = positions[open];
+      let cut = -1;
+      for (const open of glossCandidates(text)) {
+        const head = text.slice(0, open);
+        const tail = text.slice(open);
+        // An empty group is a call in a code span (`transfer()`), not a gloss.
+        if (text[open + 1] === ')') continue;
+        if (!/[A-Za-z]/.test(head) || !ARABIC.test(tail)) continue;
+        cut = positions[open];
+        break;
+      }
+      if (cut < 1) return match;
+      // A gloss can sit inside the heading's own emphasis (`**Calendar (التقويم)**`),
+      // where the cut falls inside an open tag: close what is open inside the
+      // isolate and reopen it after, so the markup stays balanced.
       const latin = inner.slice(0, cut);
-      return `<h${level}${attrs}><bdi>${latin}</bdi>${inner.slice(cut)}</h${level}>`;
+      const open = openTagsAt(latin);
+      const closers = open.map((tag) => `</${tag.name}>`).reverse().join('');
+      const openers = open.map((tag) => tag.source).join('');
+      return `<h${level}${attrs}><bdi>${latin}${closers}</bdi>${openers}${inner.slice(cut)}</h${level}>`;
     }
   );
 }
