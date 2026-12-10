@@ -54,7 +54,7 @@ await expect(page.getByText('Added to your shelf')).toBeVisible();
 - `toHaveCount(n)`—وهو المفضّل عندي شخصيًا لـ«انتظر حتى تُرسَم المدخلات الثلاثة كلها في قائمة الكتب»
 - `toBeInViewport()`
 
-أي شيء تريد assertionه ويكون صحيحًا في النهاية، استخدم عليه `expect` مربوطًا بمحدّد موقع. ذلك هو انتظارك.
+أي شيء تريد أن تصوغه كـ assertion ويكون صحيحًا في النهاية، استخدم عليه `expect` مربوطًا بمحدّد موقع. ذلك هو انتظارك.
 
 ## Actions already wait for actionability (الأفعال تنتظر أصلًا قابلية التنفيذ)
 

@@ -46,7 +46,7 @@ npx playwright test tests/smoke.spec.ts --ui
 
 ## Code-level locator debugging (تصحيح المحدّدات على مستوى الشيفرة)
 
-يبقى UI Mode المحطة الأولى. لكن أحيانًا تكون بالفعل في تشغيل بنافذة مرئية وتحتاج فقط إلى دليل على أن locatorك يشير إلى الشيء الذي تظنه. [`locator.highlight()`](https://playwright.dev/docs/api/class-locator) هو النسخة البرمجية من ذلك الفحص.
+يبقى UI Mode المحطة الأولى. لكن أحيانًا تكون بالفعل في تشغيل بنافذة مرئية وتحتاج فقط إلى دليل على أن الـ locator الخاص بك يشير إلى الشيء الذي تظنه. [`locator.highlight()`](https://playwright.dev/docs/api/class-locator) هو النسخة البرمجية من ذلك الفحص.
 
 ```typescript
 const saveButton = page.getByRole('button', { name: 'Save draft' });
