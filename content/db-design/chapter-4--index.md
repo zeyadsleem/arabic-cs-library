@@ -1,9 +1,9 @@
 ---
-title: "أنواع نماذج قواعد البيانات"
+title: "Types of Data Models (أنواع نماذج قواعد البيانات)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-4-types-of-database-models/
 ---
-## المصطلحات الأساسية
+## Key Terms (المصطلحات الأساسية)
 
 - **النموذج الهرمي (hierarchical model):** يمثّل البيانات بوصفها بنية شجرية هرمية
 
@@ -18,9 +18,9 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-4-types-of-database-mod
 - **نوع المجموعة (set type):** نوع محدود من علاقة واحد إلى متعدد
 
 
-## نماذج البيانات المفاهيمية عالية المستوى
+## High-level Conceptual Data Models (نماذج البيانات المفاهيمية عالية المستوى)
 
-## تمارين
+## Exercises (تمارين)
 
 1. ما نموذج البيانات (data model)؟
 2. ما نموذج البيانات المفاهيمي عالي المستوى؟
@@ -30,7 +30,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-4-types-of-database-mod
 
 توفّر نماذج البيانات المفاهيمية عالية المستوى مفاهيم لعرض البيانات بطرق قريبة من الطريقة التي يدرك بها الناس البيانات. ومن الأمثلة النموذجية نموذج الكيانات والعلاقات (entity relationship model)، الذي يستخدم مفاهيم رئيسية مثل الكيانات (entities) والخصائص (attributes) والعلاقات (relationships). ويمثّل الكيان (entity) كائنًا من العالم الحقيقي مثل موظف أو مشروع. ويمتلك الكيان خصائص (attributes) تمثّل صفات مثل اسم الموظف وعنوانه وتاريخ ميلاده. أما العلاقة (relationship) فتمثّل ترابطًا بين الكيانات؛ فعلى سبيل المثال، يعمل موظف على العديد من المشاريع. وهناك علاقة بين الموظف وكل مشروع.
 
-## نماذج البيانات المنطقية المعتمدة على السجلات
+## Record-based Logical Data Models (نماذج البيانات المنطقية المعتمدة على السجلات)
 
 توفّر نماذج البيانات المنطقية المعتمدة على السجلات (record-based logical data models) مفاهيم يستطيع المستخدمون فهمها، لكنها ليست بعيدة جدًا عن الطريقة التي تُخزَّن بها البيانات في الحاسوب. وهناك ثلاثة نماذج بيانات معروفة جيدًا من هذا النوع، وهي: نماذج البيانات العلائقية، ونماذج البيانات الشبكية، ونماذج البيانات الهرمية.
 
@@ -61,7 +61,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-4-types-of-database-mod
 - ما هو الكيان (entity)؟ وما الخاصية (attribute)؟ وما العلاقة (relationship)؟
 - اذكر النماذج المنطقية المعتمدة على السجلات الشائعة وصفها بإيجاز.
 
-## نسب العمل
+## Attribution (نسب العمل)
 
 هذا الفصل من كتاب Database Design هو نسخة مشتقة من [Database System Concepts](http://cnx.org/contents/b57b8760-6898-469d-a0f7-06e0537f6817@1) من تأليف Nguyen Kim Anh، بترخيص [Creative Commons Attribution License 3.0 license](http://creativecommons.org/licenses/by/3.0/)
 
