@@ -29,26 +29,26 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.BWc-KSVI.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CuRdfcxX.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.B8cj5a43.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/mSIKYe34.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DXYyQSK0.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/z6ibsZw4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.DtX7F5Zj.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B5r_MbAe.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B3MGhjrp.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0._8thg-kt.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df_mrrPt.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWcwjlg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DU5vNvhW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CkjAPYss.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DZxCUJGi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/0ly8UZUE.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CTvvlozP.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQ4FNZO6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.C-ZUmYoK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CYZ8qVfg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
@@ -247,7 +247,7 @@ $ <span class="hljs-built_in">ls</span> -la base/16384/18751*
 <p>ويعرض الاستعلام الثاني قيمة pg_database.datfrozenxid لقاعدة البيانات ’testdb’.</p>
 <pre><code>testdb=# VACUUM table_1;
 VACUUM
-testdb=# SELECT n.nspname as &amp;#34;Schema&amp;#34;, c.relname as &amp;#34;Name&amp;#34;, c.relfrozenxid
+testdb=# SELECT n.nspname as &quot;Schema&quot;, c.relname as &quot;Name&quot;, c.relfrozenxid
              FROM pg_catalog.pg_class c
              LEFT JOIN pg_catalog.pg_namespace n ON n.oid = c.relnamespace
              WHERE c.relkind IN ('r','')
@@ -289,7 +289,7 @@ testdb=# SELECT datname, datfrozenxid FROM pg_database WHERE datname = 'testdb';
 <h4>الشكل 6.9. إزالة ملفات وصفحات سجل الالتزام غير الضرورية.</h4>
 <p>** pg_database.datfrozenxid وملف سجل الالتزام</p>
 <p>فيما يلي المخرجات الفعلية لقيمة pg_database.datfrozenxid وملفات سجل الالتزام:</p>
-<pre><code class="language-bash">$ psql testdb -c &amp;#34;SELECT datname, datfrozenxid FROM pg_database&amp;#34;
+<pre><code class="language-bash">$ psql testdb -c <span class="hljs-string">&quot;SELECT datname, datfrozenxid FROM pg_database&quot;</span>
   datname  | datfrozenxid
 -----------+--------------
  template1 |      7308883
@@ -298,7 +298,7 @@ testdb=# SELECT datname, datfrozenxid FROM pg_database WHERE datname = 'testdb';
  testdb    |      7506298
 (4 rows)
 </code></pre>
-<pre><code class="language-bash">$ <span class="hljs-built_in">ls</span> -la -h data/pg_xact/	<span class="hljs-comment"># In versions 9.6 or earlier, &amp;#34;ls -la -h data/pg_clog/&amp;#34;</span>
+<pre><code class="language-bash">$ <span class="hljs-built_in">ls</span> -la -h data/pg_xact/	<span class="hljs-comment"># In versions 9.6 or earlier, &quot;ls -la -h data/pg_clog/&quot;</span>
 total 316K
 drwx------  2 postgres postgres   28 Dec 29 17:15 .
 drwx------ 20 postgres postgres 4.0K Dec 29 17:13 ..
@@ -476,13 +476,13 @@ testdb=# VACUUM tbl;
 <p>لتبسيط الشرح، تُحذف هنا عمليات القفل، مع التركيز بدلاً من ذلك على مسار فك ترميز WAL وتطبيق التغييرات.</p>
 <p>افترض أن الجدول الهدف <em>tbl</em> معرّف كما يلي:</p>
 <pre><code>testdb=# \d tbl
-                 Table &amp;#34;public.tbl&amp;#34;
+                 Table &quot;public.tbl&quot;
  Column |  Type   | Collation | Nullable | Default
 --------+---------+-----------+----------+---------
  id     | integer |           | not null |
  data   | text    |           |          |
 Indexes:
-    &amp;#34;tbl_pkey&amp;#34; PRIMARY KEY, btree (id)
+    &quot;tbl_pkey&quot; PRIMARY KEY, btree (id)
 </code></pre>
 <p>في هذا المثال، تكون REPLICA IDENTITY هي المفتاح الأساسي: “tbl_pkey”.</p>
 <p>يوضّح الشكل 6.12 عملية REPACK CONCURRENTLY تصورية من مرحلتين (أما التنفيذ الفعلي فيتكوّن من ثلاث مراحل، كما هو موضّح في القسم التالي).</p>
@@ -534,7 +534,7 @@ Indexes:
 			
 			<script>
 				{
-					__sveltekit_1qptomv = {
+					__sveltekit_1yphkd2 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -542,8 +542,8 @@ Indexes:
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWc-KSVI.js"),
-						import("../../../../_app/immutable/entry/app.DtX7F5Zj.js")
+						import("../../../../_app/immutable/entry/start.B8cj5a43.js"),
+						import("../../../../_app/immutable/entry/app.B5r_MbAe.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

@@ -29,26 +29,26 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.BWc-KSVI.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CuRdfcxX.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.B8cj5a43.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/mSIKYe34.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DXYyQSK0.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/z6ibsZw4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.DtX7F5Zj.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B5r_MbAe.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B3MGhjrp.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0._8thg-kt.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df_mrrPt.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWcwjlg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DU5vNvhW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CkjAPYss.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DZxCUJGi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/0ly8UZUE.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CTvvlozP.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQ4FNZO6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.C-ZUmYoK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CYZ8qVfg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
@@ -162,7 +162,7 @@
 <p>** pg_xlogfile_name / pg_walfile_name</p>
 <p>تحدّد الدالة المدمجة pg_xlogfile_name (في الإصدار 9.6 أو أقدم) أو pg_walfile_name (في الإصدار 10 أو أحدث) اسم ملف قطعة WAL الذي يحتوي على LSN محدَّد.</p>
 <p>وفيما يلي مثال:</p>
-<pre><code>testdb=# SELECT pg_xlogfile_name('1/00002D3E');  # In versions 10 or later, &amp;#34;SELECT pg_walfile_name('1/00002D3E');&amp;#34;
+<pre><code>testdb=# SELECT pg_xlogfile_name('1/00002D3E');  # In versions 10 or later, &quot;SELECT pg_walfile_name('1/00002D3E');&quot;
      pg_xlogfile_name
 --------------------------
  000000010000000100000000
@@ -315,8 +315,8 @@ typedef struct XLogPageHeaderData
   RelFileNode node;        /* relation containing block */
   ForkNumber  fork;        /* fork within the relation */
   BlockNumber block;       /* block number */
-  uint16      hole_offset; /* number of bytes before &amp;#34;hole&amp;#34; */
-  uint16      hole_length; /* number of bytes in &amp;#34;hole&amp;#34; */
+  uint16      hole_offset; /* number of bytes before &quot;hole&quot; */
+  uint16      hole_length; /* number of bytes in &quot;hole&quot; */
 
   /* ACTUAL BLOCK DATA FOLLOWS AT END OF STRUCT */
 } BkpBlock;
@@ -424,64 +424,64 @@ typedef struct XLogRecordBlockHeader
  * Additional header information when a full-page image <span class="hljs-keyword">is</span> included
  * (i.e. when BKPBLOCK_HAS_IMAGE <span class="hljs-keyword">is</span> <span class="hljs-built_in">set</span>).
  *
- * The XLOG code <span class="hljs-keyword">is</span> aware that PG data pages usually contain an unused &amp;<span class="hljs-comment">#34;hole&amp;#34;</span>
+ * The XLOG code <span class="hljs-keyword">is</span> aware that PG data pages usually contain an unused <span class="hljs-string">&quot;hole&quot;</span>
  * <span class="hljs-keyword">in</span> the middle, which contains only zero <span class="hljs-built_in">bytes</span>.  Since we know that the
- * &amp;<span class="hljs-comment">#34;hole&amp;#34; is all zeros, we remove it from the stored data (and it&#x27;s not counted</span>
- * <span class="hljs-keyword">in</span> the XLOG record<span class="hljs-string">&#x27;s CRC, either).  Hence, the amount of block data actually
- * present is (BLCKSZ - &lt;length of &amp;#34;hole&amp;#34; bytes&gt;).
+ * <span class="hljs-string">&quot;hole&quot;</span> <span class="hljs-keyword">is</span> <span class="hljs-built_in">all</span> zeros, we remove it <span class="hljs-keyword">from</span> the stored data (<span class="hljs-keyword">and</span> i<span class="hljs-string">t&#x27;s not counted
+ * in the XLOG record&#x27;</span>s CRC, either).  Hence, the amount of block data actually
+ * present <span class="hljs-keyword">is</span> (BLCKSZ - &lt;length of <span class="hljs-string">&quot;hole&quot;</span> <span class="hljs-built_in">bytes</span>&gt;).
  *
- * Additionally, when wal_compression is enabled, we will try to compress full
+ * Additionally, when wal_compression <span class="hljs-keyword">is</span> enabled, we will <span class="hljs-keyword">try</span> to compress full
  * page images using one of the supported algorithms, after removing the
- * &amp;#34;hole&amp;#34;. This can reduce the WAL volume, but at some extra cost of CPU spent
- * on the compression during WAL logging. In this case, since the &amp;#34;hole&amp;#34;
- * length cannot be calculated by subtracting the number of page image bytes
- * from BLCKSZ, basically it needs to be stored as an extra information.
- * But when no &amp;#34;hole&amp;#34; exists, we can assume that the &amp;#34;hole&amp;#34; length is zero
- * and no such an extra information needs to be stored. Note that
- * the original version of page image is stored in WAL instead of the
- * compressed one if the number of bytes saved by compression is less than
- * the length of extra information. Hence, when a page image is successfully
- * compressed, the amount of block data actually present is less than
- * BLCKSZ - the length of &amp;#34;hole&amp;#34; bytes - the length of extra information.
+ * <span class="hljs-string">&quot;hole&quot;</span>. This can reduce the WAL volume, but at some extra cost of CPU spent
+ * on the compression during WAL logging. In this <span class="hljs-keyword">case</span>, since the <span class="hljs-string">&quot;hole&quot;</span>
+ * length cannot be calculated by subtracting the number of page image <span class="hljs-built_in">bytes</span>
+ * <span class="hljs-keyword">from</span> BLCKSZ, basically it needs to be stored <span class="hljs-keyword">as</span> an extra information.
+ * But when no <span class="hljs-string">&quot;hole&quot;</span> exists, we can assume that the <span class="hljs-string">&quot;hole&quot;</span> length <span class="hljs-keyword">is</span> zero
+ * <span class="hljs-keyword">and</span> no such an extra information needs to be stored. Note that
+ * the original version of page image <span class="hljs-keyword">is</span> stored <span class="hljs-keyword">in</span> WAL instead of the
+ * compressed one <span class="hljs-keyword">if</span> the number of <span class="hljs-built_in">bytes</span> saved by compression <span class="hljs-keyword">is</span> less than
+ * the length of extra information. Hence, when a page image <span class="hljs-keyword">is</span> successfully
+ * compressed, the amount of block data actually present <span class="hljs-keyword">is</span> less than
+ * BLCKSZ - the length of <span class="hljs-string">&quot;hole&quot;</span> <span class="hljs-built_in">bytes</span> - the length of extra information.
  */
 typedef struct XLogRecordBlockImageHeader
 {
-	uint16		length;			/* number of page image bytes */
-	uint16		hole_offset;	/* number of bytes before &amp;#34;hole&amp;#34; */
+	uint16		length;			/* number of page image <span class="hljs-built_in">bytes</span> */
+	uint16		hole_offset;	/* number of <span class="hljs-built_in">bytes</span> before <span class="hljs-string">&quot;hole&quot;</span> */
 	uint8		bimg_info;		/* flag bits, see below */
 
 	/*
-	 * If BKPIMAGE_HAS_HOLE and BKPIMAGE_COMPRESSED(), an
+	 * If BKPIMAGE_HAS_HOLE <span class="hljs-keyword">and</span> BKPIMAGE_COMPRESSED(), an
 	 * XLogRecordBlockCompressHeader struct follows.
 	 */
 } XLogRecordBlockImageHeader;
 
-/* Information stored in bimg_info */
-#define BKPIMAGE_HAS_HOLE		0x01	/* page image has &amp;#34;hole&amp;#34; */
-#define BKPIMAGE_APPLY			0x02	/* page image should be restored
+/* Information stored <span class="hljs-keyword">in</span> bimg_info */
+<span class="hljs-comment">#define BKPIMAGE_HAS_HOLE		0x01	/* page image has &quot;hole&quot; */</span>
+<span class="hljs-comment">#define BKPIMAGE_APPLY			0x02	/* page image should be restored</span>
 										 * during replay */
 /* compression methods supported */
-#define BKPIMAGE_COMPRESS_PGLZ	0x04
-#define BKPIMAGE_COMPRESS_LZ4	0x08
-#define BKPIMAGE_COMPRESS_ZSTD	0x10
+<span class="hljs-comment">#define BKPIMAGE_COMPRESS_PGLZ	0x04</span>
+<span class="hljs-comment">#define BKPIMAGE_COMPRESS_LZ4	0x08</span>
+<span class="hljs-comment">#define BKPIMAGE_COMPRESS_ZSTD	0x10</span>
 
-#define	BKPIMAGE_COMPRESSED(info) \
+<span class="hljs-comment">#define	BKPIMAGE_COMPRESSED(info) \</span>
 	((info &amp; (BKPIMAGE_COMPRESS_PGLZ | BKPIMAGE_COMPRESS_LZ4 | \
-			  BKPIMAGE_COMPRESS_ZSTD)) != 0)
-</span></code></pre>
+			  BKPIMAGE_COMPRESS_ZSTD)) != <span class="hljs-number">0</span>)
+</code></pre>
 <p>** ** XLogRecordBlockCompressHeader</p>
 <pre><code>/*
- * Extra header information used when page image has &amp;#34;hole&amp;#34; and
+ * Extra header information used when page image has &quot;hole&quot; and
  * is compressed.
  */
 typedef struct XLogRecordBlockCompressHeader
 {
-	uint16		hole_length;	/* number of bytes in &amp;#34;hole&amp;#34; */
+	uint16		hole_length;	/* number of bytes in &quot;hole&quot; */
 } XLogRecordBlockCompressHeader;
 </code></pre>
 <p>** ** XLogRecordDataHeader</p>
 <pre><code>/*
- * XLogRecordDataHeaderShort/Long are used for the &amp;#34;main data&amp;#34; portion of
+ * XLogRecordDataHeaderShort/Long are used for the &quot;main data&quot; portion of
  * the record. If the length of the data is less than 256 bytes, the short
  * form is used, with a single byte to hold the length. Otherwise the long
  * form is used.
@@ -575,7 +575,7 @@ typedef struct XLogRecordDataHeaderLong
 <pre><code class="language-python">exec_simple_query() @postgres.c
 
 (<span class="hljs-number">1</span>) ExtendCLOG() @clog.c                  /* Write the state of this transaction
-                                           * &amp;<span class="hljs-comment">#34;IN_PROGRESS&amp;#34; to the CLOG.</span>
+                                           * <span class="hljs-string">&quot;IN_PROGRESS&quot;</span> to the CLOG.
                                            */
 (<span class="hljs-number">2</span>) heap_insert()@heapam.c                /* Insert a <span class="hljs-built_in">tuple</span>, creates a XLOG record,
                                            * <span class="hljs-keyword">and</span> invoke the function XLogInsert.
@@ -594,7 +594,7 @@ typedef struct XLogRecordDataHeaderLong
                                            * the WAL buffer to WAL segment.
                                            */
 (6) TransactionIdCommitTree() @transam.c  /* Change the state of this transaction
-                                           * from &amp;#34;IN_PROGRESS&amp;#34; to &amp;#34;COMMITTED&amp;#34;
+                                           * from &quot;IN_PROGRESS&quot; to &quot;COMMITTED&quot;
                                            * on the CLOG.
                                            */
 </span></code></pre>
@@ -1044,7 +1044,7 @@ Latest checkpoint&#x27;</span>s REDO WAL file:    000000010000000000000016
 			
 			<script>
 				{
-					__sveltekit_1qptomv = {
+					__sveltekit_1yphkd2 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1052,8 +1052,8 @@ Latest checkpoint&#x27;</span>s REDO WAL file:    000000010000000000000016
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWc-KSVI.js"),
-						import("../../../../_app/immutable/entry/app.DtX7F5Zj.js")
+						import("../../../../_app/immutable/entry/start.B8cj5a43.js"),
+						import("../../../../_app/immutable/entry/app.B5r_MbAe.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

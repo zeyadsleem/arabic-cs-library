@@ -29,26 +29,26 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.BWc-KSVI.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CuRdfcxX.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.B8cj5a43.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/mSIKYe34.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DXYyQSK0.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/z6ibsZw4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.DtX7F5Zj.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B5r_MbAe.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.B3MGhjrp.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0._8thg-kt.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Df_mrrPt.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CWcwjlg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DU5vNvhW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CkjAPYss.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DZxCUJGi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/0ly8UZUE.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CTvvlozP.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BQ4FNZO6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.C-ZUmYoK.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CYZ8qVfg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
@@ -90,7 +90,7 @@
 	NodeTag		type;
 
 	/*
-	 * These fields are used only in &amp;#34;leaf&amp;#34; SelectStmts.
+	 * These fields are used only in &quot;leaf&quot; SelectStmts.
 	 */
 	List	   *distinctClause; /* NULL, list of DISTINCT ON exprs, or
 								 * lcons(NIL,NIL) for all (SELECT DISTINCT) */
@@ -104,7 +104,7 @@
 	List	   *windowClause;	/* WINDOW window_name AS (...), ... */
 
 	/*
-	 * In a &amp;#34;leaf&amp;#34; node representing a VALUES list, the above fields are all
+	 * In a &quot;leaf&quot; node representing a VALUES list, the above fields are all
 	 * null, and instead this field is set.  Note that the elements of the
 	 * sublists are just expressions, without ResTarget decoration. Also note
 	 * that a list element can be DEFAULT (represented as a SetToDefault
@@ -114,7 +114,7 @@
 	List	   *valuesLists;	/* untransformed list of expression lists */
 
 	/*
-	 * These fields are used in both &amp;#34;leaf&amp;#34; SelectStmts and upper-level
+	 * These fields are used in both &quot;leaf&quot; SelectStmts and upper-level
 	 * SelectStmts.
 	 */
 	List	   *sortClause;		/* sort clause (a list of SortBy's) */
@@ -255,7 +255,7 @@ typedef struct Query
 	 * The following three fields describe the contents of the RETURNING list
 	 * for INSERT/UPDATE/DELETE/MERGE. returningOldAlias and returningNewAlias
 	 * are the alias names for OLD and NEW, which may be user-supplied values,
-	 * the defaults &amp;#34;old&amp;#34; and &amp;#34;new&amp;#34;, or NULL (if the default &amp;#34;old&amp;#34;/&amp;#34;new&amp;#34; is
+	 * the defaults &quot;old&quot; and &quot;new&quot;, or NULL (if the default &quot;old&quot;/&quot;new&quot; is
 	 * already in use as the alias for some other relation).
 	 */
 	char	   *returningOldAlias pg_node_attr(query_jumble_ignore);
@@ -297,11 +297,11 @@ typedef struct Query
 	 * The following two fields identify the portion of the source text string
 	 * containing this query.  They are typically only populated <span class="hljs-keyword">in</span> top-level
 	 * Queries, <span class="hljs-keyword">not</span> <span class="hljs-keyword">in</span> sub-queries.  When <span class="hljs-keyword">not</span> <span class="hljs-built_in">set</span>, they might both be zero, <span class="hljs-keyword">or</span>
-	 * both be -<span class="hljs-number">1</span> meaning &amp;<span class="hljs-comment">#34;unknown&amp;#34;.</span>
+	 * both be -<span class="hljs-number">1</span> meaning <span class="hljs-string">&quot;unknown&quot;</span>.
 	 */
 	/* start location, <span class="hljs-keyword">or</span> -<span class="hljs-number">1</span> <span class="hljs-keyword">if</span> unknown */
 	ParseLoc	stmt_location;
-	/* length <span class="hljs-keyword">in</span> <span class="hljs-built_in">bytes</span>; <span class="hljs-number">0</span> means &amp;<span class="hljs-comment">#34;rest of string&amp;#34; */</span>
+	/* length <span class="hljs-keyword">in</span> <span class="hljs-built_in">bytes</span>; <span class="hljs-number">0</span> means <span class="hljs-string">&quot;rest of string&quot;</span> */
 	ParseLoc	stmt_len pg_node_attr(query_jumble_ignore);
 } Query;
 </code></pre>
@@ -399,14 +399,14 @@ testdb=# CREATE INDEX tbl_data_idx ON tbl (data);
 testdb=# INSERT INTO tbl SELECT generate_series(1,10000),generate_series(1,10000);
 testdb=# ANALYZE;
 testdb=# \d tbl
-      Table &amp;#34;public.tbl&amp;#34;
+      Table &quot;public.tbl&quot;
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer | not null
  data   | integer |
 Indexes:
-    &amp;#34;tbl_pkey&amp;#34; PRIMARY KEY, btree (id)
-    &amp;#34;tbl_data_idx&amp;#34; btree (data)
+    &quot;tbl_pkey&quot; PRIMARY KEY, btree (id)
+    &quot;tbl_data_idx&quot; btree (data)
 </code></pre>
 <p>محتويات القسم</p>
 <ul>
@@ -991,17 +991,17 @@ South America	Venezuela
 <span class="hljs-comment">--</span>
 </code></pre>
 <pre><code>testdb=# \d countries
-   Table &amp;#34;public.countries&amp;#34;
+   Table &quot;public.countries&quot;
   Column   | Type | Modifiers
 -----------+------+-----------
  country   | text |
  continent | text |
 Indexes:
-    &amp;#34;continent_idx&amp;#34; btree (continent)
+    &quot;continent_idx&quot; btree (continent)
 
-testdb=# SELECT continent, count(*) AS &amp;#34;number of countries&amp;#34;,
-testdb-#     (count(*)/(SELECT count(*) FROM countries)::real) AS &amp;#34;number of countries / all countries&amp;#34;
-testdb-#       FROM countries GROUP BY continent ORDER BY &amp;#34;number of countries&amp;#34; DESC;
+testdb=# SELECT continent, count(*) AS &quot;number of countries&quot;,
+testdb-#     (count(*)/(SELECT count(*) FROM countries)::real) AS &quot;number of countries / all countries&quot;
+testdb-#       FROM countries GROUP BY continent ORDER BY &quot;number of countries&quot; DESC;
    continent   | number of countries | number of countries / all countries
 ---------------+---------------------+-------------------------------------
  Africa        |                  53 |                   0.274611398963731
@@ -1021,7 +1021,7 @@ Expanded display is on.
 testdb=# SELECT most_common_vals, most_common_freqs FROM pg_stats
 testdb-#                  WHERE tablename = 'countries' AND attname='continent';
 -[ RECORD 1 ]-----+-------------------------------------------------------------
-most_common_vals  | {Africa,Europe,Asia,&amp;#34;North America&amp;#34;,Oceania,&amp;#34;South America&amp;#34;}
+most_common_vals  | {Africa,Europe,Asia,&quot;North America&quot;,Oceania,&quot;South America&quot;}
 most_common_freqs | {0.274611,0.243523,0.227979,0.119171,0.0725389,0.0621762}
 </code></pre>
 <p>وكما هو موضّح أعلاه، فإن التكرار في most_common_freqs المقابل لـ ‘Asia’ في most_common_vals هو <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0.227979</mn></mrow><annotation encoding="application/x-tex">0.227979</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">0.227979</span></span></span></span>. وبناءً على ذلك، تُعتمد هذه القيمة انتقائيةً لتقدير الكلفة.</p>
@@ -1074,7 +1074,7 @@ most_common_freqs | {0.274611,0.243523,0.227979,0.119171,0.0725389,0.0621762}
 <p>يتكوّن الجدول <em>tbl_corr</em> من خمسة أعمدة: عمودان من نوع نصي وثلاثة من نوع صحيح.</p>
 <p>وتخزّن الأعمدة الصحيحة قيمًا من <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn></mrow><annotation encoding="application/x-tex">1</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">1</span></span></span></span> إلى <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn></mrow><annotation encoding="application/x-tex">12</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6444em;"></span><span class="mord">12</span></span></span></span>. ومن الناحية الفيزيائية، يتكوّن <em>tbl_corr</em> من ثلاث صفحات، وتحتوي كل صفحة على أربعة صفوف. ولكل عمود صحيح فهرس B-Tree مقابل.</p>
 <pre><code>testdb=# \d tbl_corr
-    Table &amp;#34;public.tbl_corr&amp;#34;
+    Table &quot;public.tbl_corr&quot;
   Column  |  Type   | Modifiers
 ----------+---------+-----------
  col      | text    |
@@ -1083,9 +1083,9 @@ most_common_freqs | {0.274611,0.243523,0.227979,0.119171,0.0725389,0.0621762}
  col_rand | integer |
  data     | text    |
 Indexes:
-    &amp;#34;tbl_corr_asc_idx&amp;#34; btree (col_asc)
-    &amp;#34;tbl_corr_desc_idx&amp;#34; btree (col_desc)
-    &amp;#34;tbl_corr_rand_idx&amp;#34; btree (col_rand)
+    &quot;tbl_corr_asc_idx&quot; btree (col_asc)
+    &quot;tbl_corr_desc_idx&quot; btree (col_desc)
+    &quot;tbl_corr_rand_idx&quot; btree (col_rand)
 </code></pre>
 <p>والتوزيع المنطقي للبيانات كما يلي:</p>
 <pre><code>testdb=# SELECT col,col_asc,col_desc,col_rand
@@ -1213,7 +1213,7 @@ testdb<span class="hljs-operator">=</span># <span class="hljs-keyword">CREATE TA
 <span class="hljs-keyword">CREATE TABLE</span>
 
 testdb<span class="hljs-operator">=</span># \d residents
-<span class="hljs-keyword">Table</span> <span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;public.residents<span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;
+<span class="hljs-keyword">Table</span> &quot;public.residents&quot;
  <span class="hljs-keyword">Column</span>  <span class="hljs-operator">|</span>  Type   <span class="hljs-operator">|</span> <span class="hljs-keyword">Collation</span> <span class="hljs-operator">|</span> Nullable <span class="hljs-operator">|</span> <span class="hljs-keyword">Default</span>
 <span class="hljs-comment">---------+---------+-----------+----------+---------</span>
  id      <span class="hljs-operator">|</span> <span class="hljs-type">integer</span> <span class="hljs-operator">|</span>           <span class="hljs-operator">|</span>          <span class="hljs-operator">|</span>
@@ -1550,7 +1550,7 @@ typedef struct Path
  * PlannerInfo
  *		Per-query information for planning/optimization
  *
- * This struct is conventionally called &amp;#34;root&amp;#34; in all the planner routines.
+ * This struct is conventionally called &quot;root&quot; in all the planner routines.
  * It holds links to all of the planner&#x27;s working state, in addition to the
  * original Query.  Note that at present the planner extensively modifies
  * the passed-in Query data structure; someday that should stop.
@@ -1602,7 +1602,7 @@ struct <span class="hljs-title class_">PlannerInfo</span>
 	<span class="hljs-title class_">Bitmapset</span>  *outer_params;
 
 	<span class="hljs-comment">/*
-	 * simple_rel_array holds pointers to &amp;#34;base rels&amp;#34; and &amp;#34;other rels&amp;#34; (see
+	 * simple_rel_array holds pointers to &quot;base rels&quot; and &quot;other rels&quot; (see
 	 * comments for RelOptInfo for more info).  It is indexed by rangetable
 	 * index (so entry 0 is always wasted).  Entries can be NULL when an RTE
 	 * does not correspond to a base relation, such as a join RTE or an
@@ -1631,7 +1631,7 @@ struct <span class="hljs-title class_">PlannerInfo</span>
 
 	<span class="hljs-comment">/*
 	 * all_baserels is a Relids set of all base relids (but not joins or
-	 * &amp;#34;other&amp;#34; rels) in the query.  This is computed in deconstruct_jointree.
+	 * &quot;other&quot; rels) in the query.  This is computed in deconstruct_jointree.
 	 */</span>
 	<span class="hljs-title class_">Relids</span>		all_baserels;
 
@@ -1643,7 +1643,7 @@ struct <span class="hljs-title class_">PlannerInfo</span>
 
 	<span class="hljs-comment">/*
 	 * all_query_rels is a Relids set of all base relids and outer join relids
-	 * (but not &amp;#34;other&amp;#34; relids) in the query.  This is the Relids identifier
+	 * (but not &quot;other&quot; relids) in the query.  This is the Relids identifier
 	 * of the final join we need to form.  This is computed in
 	 * deconstruct_jointree.
 	 */</span>
@@ -1697,7 +1697,7 @@ struct <span class="hljs-title class_">PlannerInfo</span>
 	<span class="hljs-comment">/* set true once ECs are canonical */</span>
 	bool		ec_merging_done;
 
-	<span class="hljs-comment">/* list of &amp;#34;canonical&amp;#34; PathKeys */</span>
+	<span class="hljs-comment">/* list of &quot;canonical&quot; PathKeys */</span>
 	<span class="hljs-title class_">List</span>	   *canon_pathkeys;
 
 	<span class="hljs-comment">/*
@@ -1981,7 +1981,7 @@ struct <span class="hljs-title class_">PlannerInfo</span>
 } RelOptKind;
 
 /*
- * Is the given relation a simple relation i.e a base <span class="hljs-keyword">or</span> &amp;<span class="hljs-comment">#34;other&amp;#34; member</span>
+ * Is the given relation a simple relation i.e a base <span class="hljs-keyword">or</span> <span class="hljs-string">&quot;other&quot;</span> member
  * relation?
  */
 <span class="hljs-comment">#define IS_SIMPLE_REL(rel) \</span>
@@ -1998,7 +1998,7 @@ struct <span class="hljs-title class_">PlannerInfo</span>
 	((rel)-&gt;reloptkind == RELOPT_UPPER_REL || \
 	 (rel)-&gt;reloptkind == RELOPT_OTHER_UPPER_REL)
 
-/* Is the given relation an &amp;<span class="hljs-comment">#34;other&amp;#34; relation? */</span>
+/* Is the given relation an <span class="hljs-string">&quot;other&quot;</span> relation? */
 <span class="hljs-comment">#define IS_OTHER_REL(rel) \</span>
 	((rel)-&gt;reloptkind == RELOPT_OTHER_MEMBER_REL || \
 	 (rel)-&gt;reloptkind == RELOPT_OTHER_JOINREL || \
@@ -2114,7 +2114,7 @@ typedef struct RelOptInfo
 	Oid			userid;
 	/* join is only valid for current user */
 	bool		useridiscurrent;
-	/* use &amp;#34;struct FdwRoutine&amp;#34; to avoid including fdwapi.h here */
+	/* use &quot;struct FdwRoutine&quot; to avoid including fdwapi.h here */
 	struct FdwRoutine *fdwroutine pg_node_attr(read_write_ignore);
 	void	   *fdw_private pg_node_attr(read_write_ignore);
 
@@ -2210,7 +2210,7 @@ typedef struct RelOptInfo
 <h3 id="3321-المثال-الأول">3.3.2.1. المثال الأول</h3>
 <p>يستكشف هذا المثال استعلامًا بسيطًا ذا جدول واحد بلا فهارس. ويتضمّن الاستعلام عبارتي WHERE وORDER BY معًا:</p>
 <pre><code>testdb=# \d tbl_1
-     Table &amp;#34;public.tbl_1&amp;#34;
+     Table &quot;public.tbl_1&quot;
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |
@@ -2246,14 +2246,14 @@ testdb=# SELECT * FROM tbl_1 WHERE id &lt; 300 ORDER BY data;
 <h3 id="3322-المثال-الثاني">3.3.2.2. المثال الثاني</h3>
 <p>يفحص هذا المثال استعلامًا ذا جدول واحد على جدول يحتوي على فهرسين. ويتضمّن الاستعلام عبارة WHERE:</p>
 <pre><code>testdb=# \d tbl_2
-     Table &amp;#34;public.tbl_2&amp;#34;
+     Table &quot;public.tbl_2&quot;
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer | not null
  data   | integer |
 Indexes:
-    &amp;#34;tbl_2_pkey&amp;#34; PRIMARY KEY, btree (id)
-    &amp;#34;tbl_2_data_idx&amp;#34; btree (data)
+    &quot;tbl_2_pkey&quot; PRIMARY KEY, btree (id)
+    &quot;tbl_2_data_idx&quot; btree (data)
 
 testdb=# SELECT * FROM tbl_2 WHERE id &lt; 240;
 </code></pre>
@@ -2536,7 +2536,7 @@ struct IndexOptInfo
 	/* statement location in source string (copied from Query) */
 	/* start location, or -1 if unknown */
 	ParseLoc	stmt_location;
-	/* length in bytes; 0 means &amp;#34;rest of string&amp;#34; */
+	/* length in bytes; 0 means &quot;rest of string&quot; */
 	ParseLoc	stmt_len;
 } PlannedStmt;
 </span></code></pre>
@@ -2555,7 +2555,7 @@ struct IndexOptInfo
 <pre><code class="language-python">/* ----------------
  *		Plan node
  *
- * All plan nodes &amp;<span class="hljs-comment">#34;derive&amp;#34; from the Plan structure by having the</span>
+ * All plan nodes <span class="hljs-string">&quot;derive&quot;</span> <span class="hljs-keyword">from</span> the Plan structure by having the
  * Plan structure <span class="hljs-keyword">as</span> the first field.  This ensures that everything works
  * when nodes are cast to Plan<span class="hljs-string">&#x27;s.  (node pointers are frequently cast to Plan*
  * when passed around generically in the executor)
@@ -2729,7 +2729,7 @@ typedef struct Sort
  * and indexorderbyops are used for amcanorderbyop cases, not amcanorder.)
  *
  * indexorderdir specifies the scan ordering, for indexscans on amcanorder
- * indexes (for other indexes it should be &amp;#34;don&#x27;</span>t care&amp;<span class="hljs-comment">#34;).</span>
+ * indexes (for other indexes it should be &quot;don&#x27;</span>t care<span class="hljs-string">&quot;).
  * ----------------
  */
 typedef struct Scan
@@ -2737,7 +2737,7 @@ typedef struct Scan
 	pg_node_attr(abstract)
 
 	Plan		plan;
-	Index		scanrelid;		/* relid <span class="hljs-keyword">is</span> index into the <span class="hljs-built_in">range</span> table */
+	Index		scanrelid;		/* relid is index into the range table */
 } Scan;
 
 typedef struct IndexScan
@@ -2745,17 +2745,17 @@ typedef struct IndexScan
 	Scan		scan;
 	/* OID of index to scan */
 	Oid			indexid;
-	/* <span class="hljs-built_in">list</span> of index quals (usually OpExprs) */
-	<span class="hljs-type">List</span>	   *indexqual;
-	/* the same <span class="hljs-keyword">in</span> original form */
-	<span class="hljs-type">List</span>	   *indexqualorig;
-	/* <span class="hljs-built_in">list</span> of index ORDER BY exprs */
-	<span class="hljs-type">List</span>	   *indexorderby;
-	/* the same <span class="hljs-keyword">in</span> original form */
-	<span class="hljs-type">List</span>	   *indexorderbyorig;
-	/* OIDs of sort ops <span class="hljs-keyword">for</span> ORDER BY exprs */
-	<span class="hljs-type">List</span>	   *indexorderbyops;
-	/* forward <span class="hljs-keyword">or</span> backward <span class="hljs-keyword">or</span> don<span class="hljs-string">&#x27;t care */
+	/* list of index quals (usually OpExprs) */
+	List	   *indexqual;
+	/* the same in original form */
+	List	   *indexqualorig;
+	/* list of index ORDER BY exprs */
+	List	   *indexorderby;
+	/* the same in original form */
+	List	   *indexorderbyorig;
+	/* OIDs of sort ops for ORDER BY exprs */
+	List	   *indexorderbyops;
+	/* forward or backward or don&#x27;t care */
 	ScanDirection indexorderdir;
 } IndexScan;
 </span></code></pre>
@@ -2902,8 +2902,8 @@ S = <span class="hljs-number">0</span>
     N += <span class="hljs-number">1</span>
     S += x
 
-<span class="hljs-built_in">print</span>(&amp;<span class="hljs-comment">#34;Sum=&amp;#34;, S)</span>
-<span class="hljs-built_in">print</span>(&amp;<span class="hljs-comment">#34;Avg=&amp;#34;, S/N)</span>
+<span class="hljs-built_in">print</span>(<span class="hljs-string">&quot;Sum=&quot;</span>, S)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">&quot;Avg=&quot;</span>, S/N)
 </code></pre>
 <h3 id="3422-التباين">3.4.2.2. التباين</h3>
 <p>لأغراض التبسيط، يُعرَّف التباين <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>n</mi></msub></mrow><annotation encoding="application/x-tex">V_{n}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span> بناءً على مجموع مربعات الانحرافات عن المتوسط:</p>
@@ -2948,9 +2948,9 @@ X2 = <span class="hljs-number">0</span>
 
 V = X2 - S**<span class="hljs-number">2</span>/N
 
-<span class="hljs-built_in">print</span>(&amp;<span class="hljs-comment">#34;V=&amp;#34;, V)</span>
-<span class="hljs-built_in">print</span>(&amp;<span class="hljs-comment">#34;Var_samp=&amp;#34;, V/(N-1))</span>
-<span class="hljs-built_in">print</span>(&amp;<span class="hljs-comment">#34;Var_pop=&amp;#34;, V/N)</span>
+<span class="hljs-built_in">print</span>(<span class="hljs-string">&quot;V=&quot;</span>, V)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">&quot;Var_samp=&quot;</span>, V/(N-<span class="hljs-number">1</span>))
+<span class="hljs-built_in">print</span>(<span class="hljs-string">&quot;Var_pop=&quot;</span>, V/N)
 </code></pre>
 <p>** إعادة كتابة طريقة المرورين إلى طريقة المرور الواحد</p>
 <span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mtable rowspacing="0.25em" columnalign="right left" columnspacing="0em"><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><msub><mi>V</mi><mi>n</mi></msub></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><msub><mi>A</mi><mi>n</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mo stretchy="false">(</mo><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><msub><mi>A</mi><mi>n</mi></msub><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><mo stretchy="false">(</mo><msub><mi>A</mi><mi>n</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo stretchy="false">)</mo><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><msub><mi>A</mi><mi>n</mi></msub><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><mo stretchy="false">(</mo><msub><mi>A</mi><mi>n</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mfrac><msub><mi>S</mi><mi>n</mi></msub><mi>n</mi></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msub><mi>x</mi><mi>i</mi></msub><mo>+</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msup><mrow><mo fence="true">(</mo><mfrac><msub><mi>S</mi><mi>n</mi></msub><mi>n</mi></mfrac><mo fence="true">)</mo></mrow><mn>2</mn></msup><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mo>−</mo><mn>2</mn><mfrac><msub><mi>S</mi><mi>n</mi></msub><mi>n</mi></mfrac><msub><mi>S</mi><mi>n</mi></msub><mo>+</mo><mi>n</mi><mo>⋅</mo><msup><mrow><mo fence="true">(</mo><mfrac><msub><mi>S</mi><mi>n</mi></msub><mi>n</mi></mfrac><mo fence="true">)</mo></mrow><mn>2</mn></msup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>2</mn><mi>n</mi></mfrac><mo stretchy="false">(</mo><msub><mi>S</mi><mi>n</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup><mo>+</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo stretchy="false">(</mo><msub><mi>S</mi><mi>n</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></mstyle></mtd></mtr><mtr><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow></mrow></mstyle></mtd><mtd><mstyle scriptlevel="0" displaystyle="true"><mrow><mrow></mrow><mo>=</mo><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>n</mi></munderover><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mo>−</mo><mfrac><mn>1</mn><mi>n</mi></mfrac><mo stretchy="false">(</mo><msub><mi>S</mi><mi>n</mi></msub><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow></mstyle></mtd></mtr></mtable><annotation encoding="application/x-tex"> \begin{align*} V_{n} &amp;= \sum_{i=1}^{n} (x_{i} - A_{n})^{2} = \sum_{i=1}^{n} (x_{i}^{2} - 2 A_{n} x_{i} + (A_{n})^{2}) = \sum_{i=1}^{n} x_{i}^{2} - 2 A_{n} \sum_{i=1}^{n} x_{i} + \sum_{i=1}^{n} (A_{n})^{2} \\ &amp;= \sum_{i=1}^{n} x_{i}^{2} - 2 \frac{S_{n}}{n} \sum_{i=1}^{n} x_{i} + \sum_{i=1}^{n} \left( \frac{S_{n}}{n} \right)^{2} = \sum_{i=1}^{n} x_{i}^{2} - 2 \frac{S_{n}}{n} S_{n} + n \cdot \left( \frac{S_{n}}{n} \right)^{2} \\ &amp;= \sum_{i=1}^{n} x_{i}^{2} - \frac{2}{n} (S_{n})^{2} + \frac{1}{n} (S_{n})^{2} \\ &amp;= \sum_{i=1}^{n} x_{i}^{2} - \frac{1}{n} (S_{n})^{2} \end{align*} </annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:12.6189em;vertical-align:-6.0594em;"></span><span class="mord"><span class="mtable"><span class="col-align-r"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:6.5594em;"><span style="top:-8.562em;"><span class="pstrut" style="height:3.654em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.2222em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span><span style="top:-5.3304em;"><span class="pstrut" style="height:3.654em;"></span><span class="mord"></span></span><span style="top:-2.1013em;"><span class="pstrut" style="height:3.654em;"></span><span class="mord"></span></span><span style="top:1.1278em;"><span class="pstrut" style="height:3.654em;"></span><span class="mord"></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:6.0594em;"><span></span></span></span></span></span><span class="col-align-l"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:6.5594em;"><span style="top:-8.562em;"><span class="pstrut" style="height:3.654em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">A</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span style="top:-5.3304em;"><span class="pstrut" style="height:3.654em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="minner"><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.654em;"><span style="top:-3.9029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord">2</span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">n</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="minner"><span class="minner"><span class="mopen delimcenter" style="top:0em;"><span class="delimsizing size3">(</span></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mclose delimcenter" style="top:0em;"><span class="delimsizing size3">)</span></span></span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:1.654em;"><span style="top:-3.9029em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span style="top:-2.1013em;"><span class="pstrut" style="height:3.654em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span style="top:1.1278em;"><span class="pstrut" style="height:3.654em;"></span><span class="mord"><span class="mord"></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mop op-limits"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.6514em;"><span style="top:-1.8723em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span><span class="mrel mtight">=</span><span class="mord mtight">1</span></span></span></span><span style="top:-3.05em;"><span class="pstrut" style="height:3.05em;"></span><span><span class="mop op-symbol large-op">∑</span></span></span><span style="top:-4.3em;margin-left:0em;"><span class="pstrut" style="height:3.05em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.2777em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-2.453em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">i</span></span></span></span><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.247em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">n</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.686em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0576em;">S</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.1514em;"><span style="top:-2.55em;margin-left:-0.0576em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mathnormal mtight">n</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:6.0594em;"><span></span></span></span></span></span></span></span></span></span></span></span>
@@ -2975,9 +2975,9 @@ V = <span class="hljs-number">0</span>
     <span class="hljs-keyword">if</span> <span class="hljs-number">1</span> &lt; N:
         V += (x * N - S)**<span class="hljs-number">2</span> / (N * (N-<span class="hljs-number">1</span>))
 
-<span class="hljs-built_in">print</span>(&amp;<span class="hljs-comment">#34;V=&amp;#34;, V)</span>
-<span class="hljs-built_in">print</span>(&amp;<span class="hljs-comment">#34;Var_samp=&amp;#34;, V/(N-1))</span>
-<span class="hljs-built_in">print</span>(&amp;<span class="hljs-comment">#34;Var_pop=&amp;#34;, V/N)</span>
+<span class="hljs-built_in">print</span>(<span class="hljs-string">&quot;V=&quot;</span>, V)
+<span class="hljs-built_in">print</span>(<span class="hljs-string">&quot;Var_samp=&quot;</span>, V/(N-<span class="hljs-number">1</span>))
+<span class="hljs-built_in">print</span>(<span class="hljs-string">&quot;Var_pop=&quot;</span>, V/N)
 </code></pre>
 <h2 id="343-القيود">3.4.3. القيود</h2>
 <p>عندما ينفّذ PostgreSQL عبارة INSERT أو UPDATE أو DELETE، يتحقق المنفِّذ من القيود المعرَّفة على الجدول الهدف.</p>
@@ -3070,8 +3070,8 @@ V = <span class="hljs-number">0</span>
 <p>أثناء الكتلة 4، ينفّذ PostgreSQL دالة محفّز FOREIGN KEY.</p>
 <p>في الإصدارات 18 والأقدم، يولّد المحفّز استعلامًا مشابهًا لما يلي وينفّذه:</p>
 <pre><code class="language-sql"><span class="hljs-keyword">SELECT</span> <span class="hljs-number">1</span>
-<span class="hljs-keyword">FROM</span> <span class="hljs-keyword">ONLY</span> <span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;public<span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;.<span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;tbl_parent<span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>; x
-<span class="hljs-keyword">WHERE</span> <span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;id<span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>; OPERATOR(pg_catalog.<span class="hljs-operator">=</span>) $<span class="hljs-number">1</span>
+<span class="hljs-keyword">FROM</span> <span class="hljs-keyword">ONLY</span> &quot;public&quot;.&quot;tbl_parent&quot; x
+<span class="hljs-keyword">WHERE</span> &quot;id&quot; OPERATOR(pg_catalog.<span class="hljs-operator">=</span>) $<span class="hljs-number">1</span>
 <span class="hljs-keyword">FOR</span> KEY SHARE <span class="hljs-keyword">OF</span> x;
 </code></pre>
 <p>يستخدم بيان SELECT هذا <em>FOR KEY SHARE</em> لقفل الصف المُشار إليه. ويمنع هذا القفل المعاملات المتزامنة من حذف الصف أو تعديل المفتاح المُشار إليه أثناء تحقق PostgreSQL من قيد المفتاح الأجنبي.</p>
@@ -3143,16 +3143,16 @@ V = <span class="hljs-number">0</span>
 <p>وبإعادة استخدام المسارات الأقل كلفة للمسائل الجزئية في كل مستوى، يمكن للمخطِّط تحديد شجرة الخطة المثلى بكفاءة.</p>
 <p>ويصف القسم التالي كيفية تحديد المخطِّط للخطة الأقل كلفة للاستعلام التالي:</p>
 <pre><code>testdb=# \d tbl_a
-     Table &amp;#34;public.tbl_a&amp;#34;
+     Table &quot;public.tbl_a&quot;
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer | not null
  data   | integer |
 Indexes:
-    &amp;#34;tbl_a_pkey&amp;#34; PRIMARY KEY, btree (id)
+    &quot;tbl_a_pkey&quot; PRIMARY KEY, btree (id)
 
 testdb=# \d tbl_b
-     Table &amp;#34;public.tbl_b&amp;#34;
+     Table &quot;public.tbl_b&quot;
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |
@@ -3284,27 +3284,27 @@ testdb=# SELECT * FROM tbl_a AS a, tbl_b AS b WHERE a.id = b.id AND b.data &lt; 
 <h2 id="363-تحديد-المسار-الأقل-كلفة-لاستعلام-بثلاثة-جداول">3.6.3. تحديد المسار الأقل كلفة لاستعلام بثلاثة جداول</h2>
 <p>عملية تحديد المسار الأقل كلفة لاستعلام يشمل ثلاثة جداول هي كما يلي:</p>
 <pre><code>testdb=# \d tbl_a
-     Table &amp;#34;public.tbl_a&amp;#34;
+     Table &quot;public.tbl_a&quot;
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |
  data   | integer |
 
 testdb=# \d tbl_b
-     Table &amp;#34;public.tbl_b&amp;#34;
+     Table &quot;public.tbl_b&quot;
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |
  data   | integer |
 
 testdb=# \d tbl_c
-     Table &amp;#34;public.tbl_c&amp;#34;
+     Table &quot;public.tbl_c&quot;
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer | not null
  data   | integer |
 Indexes:
-    &amp;#34;tbl_c_pkey&amp;#34; PRIMARY KEY, btree (id)
+    &quot;tbl_c_pkey&quot; PRIMARY KEY, btree (id)
 
 testdb=# SELECT * FROM tbl_a AS a, tbl_b AS b, tbl_c AS c
 testdb-#                WHERE a.id = b.id AND b.id = c.id AND a.data &lt; 40;
@@ -3532,16 +3532,16 @@ testdb<span class="hljs-operator">=</span># <span class="hljs-keyword">CREATE TA
 testdb<span class="hljs-operator">=</span># <span class="hljs-keyword">INSERT INTO</span> f <span class="hljs-keyword">SELECT</span> i::<span class="hljs-type">double precision</span>, (random()<span class="hljs-operator">*</span><span class="hljs-number">1000</span>)::<span class="hljs-type">int</span> <span class="hljs-keyword">FROM</span> generate_series(<span class="hljs-number">1</span>, <span class="hljs-number">10000000</span>) <span class="hljs-keyword">AS</span> i;
 <span class="hljs-keyword">INSERT</span> <span class="hljs-number">0</span> <span class="hljs-number">10000000</span>
 testdb<span class="hljs-operator">=</span># \d d
-                      <span class="hljs-keyword">Table</span> <span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;public.d<span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;
+                      <span class="hljs-keyword">Table</span> &quot;public.d&quot;
  <span class="hljs-keyword">Column</span> <span class="hljs-operator">|</span>       Type       <span class="hljs-operator">|</span> <span class="hljs-keyword">Collation</span> <span class="hljs-operator">|</span> Nullable <span class="hljs-operator">|</span> <span class="hljs-keyword">Default</span>
 <span class="hljs-comment">--------+------------------+-----------+----------+---------</span>
  id     <span class="hljs-operator">|</span> <span class="hljs-type">double precision</span> <span class="hljs-operator">|</span>           <span class="hljs-operator">|</span>          <span class="hljs-operator">|</span>
  data   <span class="hljs-operator">|</span> <span class="hljs-type">integer</span>          <span class="hljs-operator">|</span>           <span class="hljs-operator">|</span>          <span class="hljs-operator">|</span>
 Indexes:
-    <span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;d_id_idx<span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>; btree (id)
+    &quot;d_id_idx&quot; btree (id)
 
 testdb<span class="hljs-operator">=</span># \d f
-                      <span class="hljs-keyword">Table</span> <span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;public.f<span class="hljs-operator">&amp;</span>#<span class="hljs-number">34</span>;
+                      <span class="hljs-keyword">Table</span> &quot;public.f&quot;
  <span class="hljs-keyword">Column</span> <span class="hljs-operator">|</span>       Type       <span class="hljs-operator">|</span> <span class="hljs-keyword">Collation</span> <span class="hljs-operator">|</span> Nullable <span class="hljs-operator">|</span> <span class="hljs-keyword">Default</span>
 <span class="hljs-comment">--------+------------------+-----------+----------+---------</span>
  id     <span class="hljs-operator">|</span> <span class="hljs-type">double precision</span> <span class="hljs-operator">|</span>           <span class="hljs-operator">|</span>          <span class="hljs-operator">|</span>
@@ -3726,7 +3726,7 @@ testdb=# EXPLAIN  SELECT var_pop(id) FROM d where data &gt; 100;
 			
 			<script>
 				{
-					__sveltekit_1qptomv = {
+					__sveltekit_1yphkd2 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -3734,8 +3734,8 @@ testdb=# EXPLAIN  SELECT var_pop(id) FROM d where data &gt; 100;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BWc-KSVI.js"),
-						import("../../../../_app/immutable/entry/app.DtX7F5Zj.js")
+						import("../../../../_app/immutable/entry/start.B8cj5a43.js"),
+						import("../../../../_app/immutable/entry/app.B5r_MbAe.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
