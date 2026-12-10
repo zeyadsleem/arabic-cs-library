@@ -40,6 +40,12 @@
       "firstSection": "15"
     },
     {
+      "en": "address-space identifier (ASID)",
+      "ar": "معرّف فضاء العناوين",
+      "firstPage": "vm-tlbs--index",
+      "firstSection": "19.5"
+    },
+    {
       "en": "algorithm",
       "ar": "الخوارزمية",
       "firstPage": "cpu-sched--index",
@@ -977,6 +983,12 @@
       "firstSection": "2.5"
     },
     {
+      "en": "replacement policy",
+      "ar": "سياسة الإحلال",
+      "firstPage": "vm-tlbs--index",
+      "firstSection": "19.6"
+    },
+    {
       "en": "resource",
       "ar": "مورد",
       "firstPage": "cpu-intro--index",
@@ -1115,6 +1127,12 @@
       "firstSection": "4"
     },
     {
+      "en": "spatial locality",
+      "ar": "المحلية المكانية",
+      "firstPage": "vm-tlbs--index",
+      "firstSection": "19.2"
+    },
+    {
       "en": "splitting",
       "ar": "التقسيم",
       "firstPage": "vm-freespace--index",
@@ -1187,6 +1205,12 @@
       "firstSection": "2"
     },
     {
+      "en": "temporal locality",
+      "ar": "المحلية الزمنية",
+      "firstPage": "vm-tlbs--index",
+      "firstSection": "19.2"
+    },
+    {
       "en": "threads",
       "ar": "الخيوط",
       "firstPage": "preface--index",
@@ -1257,6 +1281,24 @@
       "ar": "TLB",
       "firstPage": "dialogue-vm--index",
       "firstSection": "12"
+    },
+    {
+      "en": "TLB hit",
+      "ar": "إصابة في مخزن الترجمة المؤقت",
+      "firstPage": "vm-tlbs--index",
+      "firstSection": "19.1"
+    },
+    {
+      "en": "TLB miss",
+      "ar": "إخفاق في مخزن الترجمة المؤقت",
+      "firstPage": "vm-tlbs--index",
+      "firstSection": "19.1"
+    },
+    {
+      "en": "translation-lookaside buffer (TLB)",
+      "ar": "مخزن الترجمة المؤقت",
+      "firstPage": "vm-tlbs--index",
+      "firstSection": "19"
     },
     {
       "en": "trap",
