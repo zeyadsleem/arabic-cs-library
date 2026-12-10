@@ -150,12 +150,28 @@ The English goes in front of the Arabic the heading already had; the Arabic
 stays word for word. A heading that gets too long keeps its Arabic intact and
 takes the English in front of it.
 
-This is the defect that reads as success to every check we have: an agent turned
-`لماذا نُرمِّز قيود الوصولية في الأنواع؟` into `لماذا نُرمِّز` and `أنواع قيود
-ARIA الأساسية` into `القيود الأساسية` while adding the English. The English
-leads, the gate passes, and the Arabic is now a fragment that says less than the
-page it titles, which is worse than the Arabic-first heading it replaced. A
-shorter Arabic is not a style choice; it is a lost sentence.
+**The only permitted change to the Arabic is none.** That is the whole rule, and
+it is stronger than "do not shorten" because most of the damage is not
+shortening. An audit of 1,225 converted headings found four shapes, all from the
+same habit of editing the Arabic while adding the English:
+
+1. **Dropping the structural label.** `الشريحة 4: أهلًا وسهلًا!` became
+   `Slide 4: Welcome! (أهلًا وسهلًا!)` - the Arabic lost its label entirely.
+2. **Dropping half of a two-part heading.** `نطاق المتغيّرات — بعد تقييم def`
+   became `بعد تقييم def`.
+3. **Trimming a trailing clause.** A heading lost its last four words.
+4. **Retranslating words that were already correct.** `الدوال كائنات` for
+   `الدوال كائنات`, `من المحاضرة الماضية` for `من المحاضرة السابقة`.
+
+A bilingual heading therefore legitimately repeats a structural label in both
+languages: `Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)` is
+correct, not duplication, because each reader sees the label once, in their own
+language.
+
+This is the defect that reads as success to every check we have: the English
+leads, the gate passes, and the Arabic is now a fragment or a paraphrase that
+says something other than what the page said, which is worse than the
+Arabic-first heading it replaced.
 
 ### The Arabic goes in whole, chrome included
 
