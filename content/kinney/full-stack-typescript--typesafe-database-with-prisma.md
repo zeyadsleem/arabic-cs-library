@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/typesafe-database
 
 في ما يلي درس تعليمي خطوة بخطوة لا يوضّح لك كيفية إعداد Prisma مع Express و TypeScript لتطبيق مهام بسيط فحسب، بل يسلّط الضوء أيضًا على التغييرات التي أجريتها — باستبدالك عميل `TaskClient` المخصّص لديك بـ Prisma للحصول على أمان كامل للأنواع. لِنبدأ.
 
-## تهيئة Prisma
+## Initialize Prisma (تهيئة Prisma)
 
 هيّئ Prisma بتشغيل:
 
@@ -41,7 +41,7 @@ npx prisma migrate dev --name init
 npx prisma generate
 ```
 
-## دمج Prisma في خادم Express لديك
+## Integrating Prisma in Your Express Server (دمج Prisma في خادم Express لديك)
 
 في السابق كنت تستخدم `TaskClient` مخصّصًا (ونوع `Database` من SQLite) للتعامل مع عمليات قاعدة البيانات لديك. والآن ننتقل إلى Prisma للحصول على أمان أنواع حقيقي. وإليك نظرة على الفرق مع التغييرات:
 
@@ -61,7 +61,7 @@ index bbdd593..53ee07a 100644
 +
 ```
 
-### استبدال توابع CRUD
+### Replacing CRUD Methods (استبدال توابع CRUD)
 
 بدلًا من استدعاء توابع على عميلك المخصّص، تستخدم الآن توابع Prisma:
 
@@ -96,7 +96,7 @@ await prisma.task.update({ where: { id }, data });
 await prisma.task.delete({ where: { id } });
 ```
 
-## مثال `server.ts` المحدَّث بالكامل
+## Full Updated `server.ts` Example (مثال `server.ts` المحدَّث بالكامل)
 
 إليك كيف قد يبدو ملف `server.ts` الكامل لديك بعد دمج Prisma:
 
