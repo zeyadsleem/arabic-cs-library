@@ -737,6 +737,104 @@
           "code": true
         }
       ]
+    },
+    {
+      "id": "xB1C1xZZW4k",
+      "order": 20,
+      "chapter": "security",
+      "titleEn": "Backend Security: Everything You Need to Know",
+      "titleAr": "أمن الخلفية: ما تحتاج معرفته كله",
+      "docs": [
+        "https://owasp.org/www-project-top-ten/",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP"
+      ],
+      "duration": 10199,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Security as a way of thinking, not a checklist",
+          "start": 0,
+          "end": 1200,
+          "code": false
+        },
+        {
+          "slug": "injection",
+          "titleEn": "When input becomes code: injection",
+          "start": 1200,
+          "end": 3000,
+          "code": true
+        },
+        {
+          "slug": "passwords",
+          "titleEn": "Storing passwords: hashing and cost",
+          "start": 3000,
+          "end": 4500,
+          "code": true
+        },
+        {
+          "slug": "sessions-and-tokens",
+          "titleEn": "Sessions, tokens and how long they live",
+          "start": 4500,
+          "end": 6300,
+          "code": false
+        },
+        {
+          "slug": "authorization",
+          "titleEn": "Authorization: ownership, roles and default deny",
+          "start": 6300,
+          "end": 7800,
+          "code": true
+        },
+        {
+          "slug": "browser-and-config",
+          "titleEn": "The browser surface, misconfiguration and defence in depth",
+          "start": 7800,
+          "end": 10199,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "z7kt_p44rjs",
+      "order": 21,
+      "chapter": "scaling",
+      "titleEn": "Backend Scaling and Performance Engineering: Part 1",
+      "titleAr": "توسيع الخلفية وهندسة الأداء: الجزء الأول",
+      "docs": [
+        "https://developer.mozilla.org/en-US/docs/Web/Performance",
+        "https://redis.io/docs/latest/"
+      ],
+      "duration": 6446,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Latency, throughput and percentiles",
+          "start": 0,
+          "end": 1200,
+          "code": false
+        },
+        {
+          "slug": "measuring",
+          "titleEn": "Measuring before optimising",
+          "start": 1200,
+          "end": 2700,
+          "code": false
+        },
+        {
+          "slug": "database-first",
+          "titleEn": "The database is usually the bottleneck",
+          "start": 2700,
+          "end": 4500,
+          "code": true
+        },
+        {
+          "slug": "caching-and-spikes",
+          "titleEn": "Caching, spikes and invalidation",
+          "start": 4500,
+          "end": 6446,
+          "code": false
+        }
+      ]
     }
   ]
 }
