@@ -68,6 +68,13 @@
         "note": "the page glosses it inline as (graph)"
       },
       {
+        "en": "greatest common divisor",
+        "ar": "القاسم المشترك الأكبر",
+        "firstPage": "ch12_euclidean_algorithm--index",
+        "firstSection": "12",
+        "note": "the page's own term, and the object the Euclidean algorithm computes"
+      },
+      {
         "en": "insertion sort",
         "ar": "الترتيب بالإدراج",
         "firstPage": "ch02_insertion_sort--index",
@@ -94,6 +101,13 @@
         "firstPage": "ch03_fast_sorting--index",
         "firstSection": "3",
         "note": "the page glosses it inline as (pivot), with the article"
+      },
+      {
+        "en": "prime number",
+        "ar": "عدد أولي",
+        "firstPage": "ch13_sieve_of_eratosthenes--index",
+        "firstSection": "13",
+        "note": "the page's own term for what the sieve tabulates"
       },
       {
         "en": "queue",
