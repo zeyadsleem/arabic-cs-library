@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-build-a-failure-dossier-for-shelf",
+  "title": "مختبر: بناء ملفّ فشل لـShelf",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lbd-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل في هذا المختبر؟",
+      "options": [
+        "تضيف بنية ملف الفشل وتكسر اختبارًا وتراقب الحلقة تُغلَق",
+        "تحذف الاختبارات",
+        "تنشر التطبيق",
+        "تضيف ميزانية أداء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مختبر قصير. أضف بنية ملفّ الفشل إلى Shelf من جديد، وافهم لماذا كل قطعة موجودة، ثم اكسر اختبارًا وراقب الحلقة تُغلَق.»"
+    },
+    {
+      "id": "lbd-path",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يُكتب الملخّص بصيغة ماركداون؟",
+      "options": [
+        "`playwright-report/dossier.md`",
+        "`playwright-report/report.json`",
+        "`playwright-report/html/`",
+        "`test-results/`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حين تُوصَّل البنية، يكتب Shelf الآثار تحت `playwright-report/test-results/`، وتقرير HTML إلى `playwright-report/html/`، وتقرير JSON إلى `playwright-report/report.json`»"
+    }
+  ]
+}

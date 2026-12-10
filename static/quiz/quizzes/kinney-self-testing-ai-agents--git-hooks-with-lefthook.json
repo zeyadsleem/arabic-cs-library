@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/git-hooks-with-lefthook",
+  "title": "خطّافات Git مع Lefthook",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ghl-old",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتضمّن رقصة خطّافات git المعتادة؟",
+      "options": [
+        "Husky وlint-staged وسكربت pre-commit",
+        "Lefthook فقط",
+        "ESLint فقط",
+        "Prettier فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن كنت قد جرّبت رقصة خطّافات git من قبل، فأنت تعرف كيف تسير عادةً: ثبّت [Husky](https://typicode.github.io/husky/)، وثبّت [lint-staged](https://github.com/lint-staged/lint-staged)، واربط سكربت صدفة `.husky/pre-commit` ينادي سكربتًا في `package.json`»"
+    },
+    {
+      "id": "ghl-doubt",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشكّ الذي يعبّر عنه الكاتب؟",
+      "options": [
+        "أن الالتفاف كبير مقابل تشغيل ESLint على الملفات قبل الالتزام",
+        "أن الأدوات لا تعمل",
+        "أن الخطّافات بطيئة جدًا",
+        "أن git لا يدعمها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إنه يعمل. وقد شحنته في كثير من المشاريع. لكن في كل مرة أُعِدّه أفكّر: هذا قدر كبير من الالتفاف مقابل «شغّل ESLint على الملفات التي أنا على وشك الالتزام بها».»"
+    }
+  ]
+}

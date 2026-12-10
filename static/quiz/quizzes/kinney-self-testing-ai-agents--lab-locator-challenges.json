@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-locator-challenges",
+  "title": "مختبر",
+  "version": 1,
+  "questions": [
+    {
+      "id": "llc-page",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما صفحة `/playground`؟",
+      "options": [
+        "صفحة مبنية خصيصًا بأحد عشر قسمًا لتمرين المحدِّدات",
+        "صفحة تسويقية",
+        "صفحة خطأ",
+        "لوحة تحكم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا المختبر يعالج ذلك. يشحن Shelf صفحة `/playground` مبنية لهذا الغرض تحديدًا: أحد عشر قسمًا من أنماط واجهة المستخدم، كل واحد منها مصمَّم لتمرين جزء مختلف من عدّة **locators (المحدِّدات)**»"
+    },
+    {
+      "id": "llc-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم ملف الاختبار المطلوب؟",
+      "options": [
+        "`tests/playground.spec.ts`",
+        "`tests/smoke.spec.ts`",
+        "`tests/rate-book.spec.ts`",
+        "`tests/index.spec.ts`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنشئ ملف اختبار جديدًا في `tests/playground.spec.ts`. كل تحدٍّ كتلة `test()` واحدة.»"
+    }
+  ]
+}

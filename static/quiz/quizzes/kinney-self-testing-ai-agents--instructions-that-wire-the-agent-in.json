@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/instructions-that-wire-the-agent-in",
+  "title": "كتابة تعليمات جيدة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "iwa-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا كتبت إن استخدمت Claude Code أو Cursor أو Codex؟",
+      "options": [
+        "شكلًا من أشكال ملف التعليمات",
+        "ملف اختبار",
+        "ملف بناء",
+        "ملف أنماط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن كنت قد استخدمت [Claude Code](https://docs.claude.com/en/docs/claude-code/overview)، أو [Cursor](https://cursor.com/)، أو Codex أكثر من عصر واحد، فقد كتبت شكلًا من أشكال ملف التعليمات.»"
+    },
+    {
+      "id": "iwa-bad",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي معنى كانت معظم هذه الملفات سيئة؟",
+      "options": [
+        "بمعنى أن الوكيل لم يستطع أن يفعل شيئًا بما كُتب",
+        "بمعنى أن المعلومات خاطئة",
+        "بمعنى أنها طويلة",
+        "بمعنى أنها قديمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«كتبت الكثير من هذه، ومعظمها كان *سيئًا*. لا سيئًا بمعنى «المعلومة الخاطئة»، بل سيئًا بمعنى «لم يستطع الوكيل أن يفعل شيئًا بما كتبته».»"
+    }
+  ]
+}
