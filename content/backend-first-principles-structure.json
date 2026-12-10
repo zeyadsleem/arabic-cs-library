@@ -273,6 +273,50 @@
           "order": 5
         }
       ]
+    },
+    {
+      "key": "databases",
+      "title": "Mastering Databases with Postgres",
+      "titleAr": "إتقان قواعد البيانات مع Postgres",
+      "order": 11,
+      "sourceUrl": "https://www.youtube.com/watch?v=F7Vwp2Xo5Do",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "لماذا تحتاج الخلفية إلى قاعدة بيانات",
+          "order": 0
+        },
+        {
+          "slug": "data-modeling",
+          "title": "لماذا لا يكفي ملف نصّي",
+          "order": 1
+        },
+        {
+          "slug": "postgres-and-types",
+          "title": "الجداول والأنواع: اختيار الحقل الصحيح",
+          "order": 2
+        },
+        {
+          "slug": "schema-and-constraints",
+          "title": "الترحيلات والقيود والمشغّلات",
+          "order": 3
+        },
+        {
+          "slug": "relations-and-integrity",
+          "title": "العلاقات وسلامة المراجع",
+          "order": 4
+        },
+        {
+          "slug": "transactions-and-queries",
+          "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات",
+          "order": 5
+        },
+        {
+          "slug": "indexes-and-performance",
+          "title": "الفهارس وثمن القراءة",
+          "order": 6
+        }
+      ]
     }
   ]
 }
