@@ -2,7 +2,7 @@
 title: "أنواع متقدمة مع Zod"
 ---
 
-## القيم الحرفية (Literals)
+## Literals (القيم الحرفية)
 
 ```typescript
 const literalSchema = z.literal('hello');
@@ -11,11 +11,11 @@ literalSchema.parse('hello'); // Valid
 // literalSchema.parse("world"); // Throws ZodError: Expected literal 'hello', received 'world'
 ```
 
-## `z.enum()` للمجموعات الثابتة
+## `z.enum()` for fixed sets (`z.enum()` للمجموعات الثابتة)
 
 عندما تسمح فقط بقيم نصية قليلة صالحة، عرّفها في مخطط تعداد.
 
-### مثال
+### Example (مثال)
 
 ```typescript
 const colorEnum = z.enum(['RED', 'GREEN', 'BLUE']);
@@ -27,13 +27,13 @@ colorEnum.parse('RED');
 colorEnum.parse('PURPLE');
 ```
 
-### لماذا لا تستخدم اتحاد `.literal()`؟
+### Why not use a `.literal()` union? (لماذا لا تستخدم اتحاد `.literal()`؟)
 
 - `z.enum(["RED", "GREEN", "BLUE"])` أدنى مباشرةً للمجموعات الصغيرة من النصوص.
 - يستطيع TS أيضًا تفسيره كاتحاد لتلك القيم النصية الحرفية.
 - إن كانت لديك مجموعة كبيرة، فالانحاد صالح بالقدر نفسه، لكنه أكثر إسهابًا فقط.
 
-## الصفوف (Tuples)
+## Tuples (الصفوف)
 
 ```typescript
 const tupleSchema = z.tuple([z.string(), z.number()]);
@@ -43,7 +43,7 @@ tupleSchema.parse(['hello', 123]); // Valid
 // tupleSchema.parse(["hello"]); // Throws ZodError: Expected tuple to have 2 elements, but got 1
 ```
 
-## الاتحادات (Unions)
+## Unions (الاتحادات)
 
 ```typescript
 const stringOrNumberSchema = z.union([z.string(), z.number()]);
@@ -53,7 +53,7 @@ stringOrNumberSchema.parse(123); // Valid
 // stringOrNumberSchema.parse(true);  // Throws ZodError: Expected string | number, received boolean
 ```
 
-## التقاطعات (Intersections)
+## Intersections (التقاطعات)
 
 ```typescript
 const stringSchema = z.object({ a: z.string() });
@@ -64,9 +64,9 @@ intersectionSchema.parse({ a: 'hello', b: 123 }); // Valid
 // intersectionSchema.parse({ a: "hello" }); // Throws ZodError: Required at 'b'
 ```
 
-### مكوّنات مخططات قابلة لإعادة الاستخدام مع الاتحادات
+### Reusable schema pieces with unions (مكوّنات مخططات قابلة لإعادة الاستخدام مع الاتحادات)
 
-أنشئ مكوّنات مخططات قابلة لإعادة الاستخدام بتعريف المخططات كمتغيّرات أو دوال. وهذا يعزّز المعيارية ويقلّل تكرار الشيفرة.
+أنشئ مكوّنات مخططات قابلة لإعادة الاستخدام بتعريف **schemas (المخططات)** كمتغيّرات أو دوال. وهذا يعزّز المعيارية ويقلّل تكرار الشيفرة.
 
 ```typescript
 const baseUserSchema = z.object({
@@ -87,11 +87,11 @@ const adminSchema = baseUserSchema.extend({
 const userSchema = z.union([customerSchema, adminSchema]); // Combine reusable schemas
 ```
 
-## الاتحادات المُميَّزة (Discriminated Unions)
+## Discriminated Unions (الاتحادات المُميَّزة)
 
-عندما تحتوي بياناتك على حقل «مُميِّز» معروف، يكون `z.discriminatedUnion()` أكفأ (وأوضح) من الاتحادات العادية.
+عندما تحتوي بياناتك على حقل «مُميِّز» معروف، يكون `z.discriminatedUnion()` أكفأ (وأوضح) من **unions (الاتحادات)** العادية.
 
-### مثال: `type` أو `kind` كمُميِّز
+### Example: `type` or `kind` as the discriminant (مثال: `type` أو `kind` كمُميِّز)
 
 ```typescript
 import { z } from 'zod';
@@ -115,12 +115,12 @@ userSchema.parse({
 });
 ```
 
-### الفوائد
+### Benefits (الفوائد)
 
-- **الأداء**: يستطيع Zod تجاوز فحص كل فرع من فروع الاتحاد بمجرد رؤية المُميِّز.
+- **الأداء**: يستطيع Zod تجاوز فحص كل فرع من فروع union بمجرد رؤية المُميِّز.
 - **الوضوح**: إذا كان `type` أو `kind` في كائن مدخلك غير صحيح، فستحصل على خطأ فوري.
 
-## `never` و`unknown` و`any`
+## `never`, `unknown`, and `any` (`never` و`unknown` و`any`)
 
 يضمّ Zod مخططات خاصة تحاكي الأنواع المساعدة المدمجة في TypeScript:
 
@@ -128,7 +128,7 @@ userSchema.parse({
 - `z.unknown()` — يمكن لأي شيء أن يمرّ، لكن النوع النهائي هو `unknown`. جيد لتخزين بيانات لن تتفاعل معها مباشرةً.
 - `z.any()` — يمكن لأي شيء أن يمرّ *و* النوع النهائي هو `any`. نادرًا ما يُنصح به، لكنه قد يكون آخر ملاذ إن لم تستطع تنميط شيء ما إطلاقًا.
 
-### مثال
+### Example (مثال)
 
 ```typescript
 const exoticSchema = z.object({
@@ -140,17 +140,17 @@ const exoticSchema = z.object({
 
 **نصيحة احترافية**: اعتمد على التنميط القوي قدر الإمكان. فقد يكون `z.unknown()` و`z.any()` ضروريين، لكنهما يقلّلان أمان الأنواع عمومًا.
 
-## الصرامة مقابل التمرير مقابل النزع
+## Strict versus strip versus passthrough (الصرامة مقابل النزع مقابل التمرير)
 
 عند التحقّق من الكائنات، يتعامل Zod مع *المفاتيح الإضافية/المجهولة* بطرق مختلفة حسب النمط:
 
-### النزع (افتراضي)
+### Strip, the default (النزع، وهو الافتراضي)
 
-### الصرامة
+### Strict (الصرامة)
 
-### التمرير
+### Passthrough (التمرير)
 
-### مثال
+### Example (مثال)
 
 ```typescript
 const baseObj = z.object({ name: z.string() });

@@ -1,12 +1,12 @@
 ---
-title: "العمليات"
+title: "Operations (العمليات)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/sql-server/operations
 ---
 
 يشرح هذا القسم أشهر عمليات خطة التنفيذ في قاعدة بيانات SQL Server من Microsoft. ويمكنك أيضاً الاطلاع على [وثائق Microsoft](https://learn.microsoft.com/en-us/sql/relational-databases/showplan-logical-and-physical-operators-reference).
 
-## الوصول إلى الفهرس والجدول
+## Index and Table Access (الوصول إلى الفهرس والجدول)
 
 لمصطلحات SQL Server بساطة: عمليات «Scan» تقرأ الفهرس أو الجدول بأكمله، بينما تستخدم عمليات «Seek» شجرة B أو عنواناً فيزيائياً (`RID`، مثل `ROWID` في Oracle) للوصول إلى جزء محدد من الفهرس أو الجدول.
 
@@ -30,11 +30,11 @@ Table Scan
 
 وتُعرف أيضاً بالمسح الكامل للجدول. تقرأ الجدول بأكمله — جميع الصفوف والأعمدة — كما هو مخزّن على القرص. ومع أن عمليات القراءة متعددة الكتل قد تحسّن سرعة `Table Scan` تحسناً كبيراً، فهي لا تزال من أغلى العمليات. فإلى جانب معدلات الإدخال/الإخراج العالية، يجب أن تفحص `Table Scan` جميع صفوف الجدول، لذا قد تستهلك أيضاً قدراً كبيراً من وقت المعالج. انظر أيضاً [«*المسح الكامل للجدول*»](/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index).
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-plan-mssql-ops&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
-## عمليات الربط
+## Join Operations (عمليات الربط)
 
 تعالج عمليات الربط عموماً جدولين في المرة الواحدة. وإذا كان للاستعلام عمليات ربط أكثر، نُفِّذت تتابعياً: الجدولان الأولان أولاً، ثم النتيجة الوسيطة مع الجدول التالي. وفي سياق الربط، قد يعني مصطلح «جدول» أيضاً «نتيجة وسيطة».
 
@@ -48,7 +48,7 @@ Merge Join
 
 يجمع ربط الدمج قائمتين مرتَّبتين كما يُغلق السحّاب. ويجب أن يكون طرفا الربط مرتَّبين مسبقاً. انظر أيضاً [«*دمج الترتيب*»](/book/use-the-index-luke/sql-join-sort-merge-join/index).
 
-## الترتيب والتجميع
+## Sorting and Grouping (الترتيب والتجميع)
 
 Sortترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
@@ -64,7 +64,7 @@ Hash Match (Aggregate)
 
 تجمّع النتيجة باستخدام جدول تجزئة. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). والخرج غير مرتَّب بأي طريقة ذات معنى. انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
 
-## استعلامات Top-N
+## Top-N Queries (استعلامات Top-N)
 
 Topتوقف العمليات الأساسية عند جلب عدد الصفوف المطلوب. انظر أيضاً [«*الاستعلام عن صفوف Top-N*»](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
 

@@ -1,5 +1,5 @@
 ---
-title: "الأكثر انتقائية أولاً"
+title: "Most Selective First (الأكثر انتقائية أولاً)"
 lang: ar
 source: https://use-the-index-luke.com/sql/myth-directory/most-selective-first
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/myth-directory/most-selective-first
 
 غير أن هناك خرافة تقول إنه ينبغي دائماً وضع العمود الأكثر انتقائية في الموضع الأول؛ وهذا خطأ محض.
 
-#### مهم
+#### Important (مهم)
 
 أهم اعتبار عند تعريف فهرس مُدمج هو كيفية اختيار ترتيب الأعمدة بحيث يمكن استخدامه بأكبر قدر ممكن من التكرار.
 
@@ -16,7 +16,7 @@ source: https://use-the-index-luke.com/sql/myth-directory/most-selective-first
 
 ويرتبط جوهر هذه الخرافة الحقيقي بفهرسة شروط النطاق المستقلة — وهي الحالة الوحيدة التي ينبغي أن تؤثر فيها الانتقائية في تصميم الفهرس (انظر [*دمج الفهارس: الجمع بين فهارس متعددة*](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index)).
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=myth-most-selective-first&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 

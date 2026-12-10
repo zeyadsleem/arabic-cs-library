@@ -1,5 +1,5 @@
 ---
-title: "آثار حِمل النظام في الأداء"
+title: "Performance Impacts of System Load (آثار حِمل النظام في الأداء)"
 lang: ar
 source: https://use-the-index-luke.com/sql/testing-scalability/system-load
 ---
@@ -16,7 +16,7 @@ source: https://use-the-index-luke.com/sql/testing-scalability/system-load
 
 ومهما بدت معلومات المُسندات تافهة في خطة التنفيذ، فلأثرها في الأداء أهمية كبيرة — وبخاصة عندما ينمو النظام. وتذكّر أن ما ينمو ليس حجم البيانات فحسب بل معدل الوصول أيضاً؛ وهذا معامل آخر من معاملات دالة قابلية التوسع.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-scale-load&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -28,7 +28,7 @@ source: https://use-the-index-luke.com/sql/testing-scalability/system-load
 
 أما الخط المتصل فيعرض زمن الاستجابة عند استخدام فهرس `SCALE_FAST` — وليس له أي مُسندات ترشيح. ويبقى زمن الاستجابة أقل بكثير من ثانيتين حتى إذا كان هناك 25 استعلاماً يعمل تزامنياً.
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 فحص خطة التنفيذ *بعناية* يمنح ثقة أكثر من اختبارات الأداء *السطحية*.
 
@@ -36,7 +36,7 @@ source: https://use-the-index-luke.com/sql/testing-scalability/system-load
 
 كثيراً ما يُستهان بأزمنة الاستجابة المشبوهة أثناء التطوير، ويرجع ذلك في معظمه إلى توقعنا أن «عتاد الإنتاج الأقوى» سيقدّم أداءً أفضل. غير أن العكس هو الحال في أكثر الأحيان، لأن بنية الإنتاج التحتية أكثر تعقيداً وتراكم أزمنة استجابة لا تحدث في بيئة التطوير. وحتى عند الاختبار على بنية مكافئة لبنية الإنتاج، قد يظل الحِمل الخلفي سبباً في أزمنة استجابة مختلفة. وسنرى في القسم التالي أنه ليس من المعقول عموماً توقع استجابات أسرع من «عتاد أكبر».
 
-#### روابط
+#### Links (روابط)
 
 - مقال «[زمن الاستجابة: الأمان مقابل الأداء](https://blog.fatalmind.com/2009/12/22/latency-security-vs-performance/)» عن أزمنة الاستجابة في البنى التحتية المعقدة.
 - مقال: «[نعاني حِملاً كبيراً جداً. لنضف خادماً جديداً](https://jamesgolick.com/2010/10/27/we-are-experiencing-too-much-load-lets-add-a-new-server..html)» لـJams Golick.

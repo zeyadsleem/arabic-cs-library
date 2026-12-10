@@ -1,5 +1,5 @@
 ---
-title: "التشفير { #chapcryptography  }"
+title: "Cryptography (التشفير { #chapcryptography  })"
 lang: ar
 source: https://introtcs.org/
 ---

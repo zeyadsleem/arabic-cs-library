@@ -48,7 +48,7 @@ source: "https://stevekinney.com/courses/storybook/naming-and-hierarchy"
  <Title>Icons</Title>
 ```
 
-## النتيجة
+## The result (النتيجة)
 
 ينبغي أن نعيش الآن في عالم أكثر نظامًا بكثير.
 

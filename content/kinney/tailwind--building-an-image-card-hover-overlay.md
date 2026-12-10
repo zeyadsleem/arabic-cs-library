@@ -27,7 +27,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-o
 
 لدينا بطاقة منتج مصقولة بتنسيق احترافي وتأثيرات تمرير خفيفة، مبنية على أنماط من [درس البطاقة](https://stevekinney.com/courses/tailwind/building-a-card). لكن ماذا لو أردنا أن تظهر معلومات المنتج كطبقة تغطية على الصورة بدلًا من ذلك؟ لنحوّلها إلى تأثير طبقة تغطية جذاب عند التمرير.
 
-## تقديم نظام group
+## Introducing the `group` system (تقديم نظام `group`)
 
 أولًا، لنقدّم أداة `group` في Tailwind، التي تتيح لنا تنسيق تأثيرات التمرير عبر عدة عناصر ابنة.
 
@@ -52,7 +52,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-o
 
 يعلّم صنف `group` هذه الحاوية كـ«أب مجموعة». الآن يستطيع أي عنصر ابن استخدام أدوات `group-hover:*` لتنسيق نفسه بناءً على تمرير المؤشر على الأب. وهذا مثالي لتأثير طبقة التغطية حيث تحتاج عدة عناصر إلى الاستجابة لتمرير المؤشر على البطاقة كلها.
 
-## وضع محتوى الطبقة
+## Placing the overlay content (وضع محتوى الطبقة)
 
 لننقل الآن محتوانا ليستقر كطبقة تغطية فوق الصورة. سنحتاج إلى إضافة تحديد موضع `relative` إلى الحاوية وتحديد موضع `absolute` إلى المحتوى.
 
@@ -83,7 +83,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-o
 
 الآن يستقر نصنا مباشرة فوق الصورة، لكنه ظاهر دائمًا ويصعب قراءته على ألوان الصورة المتفاوتة.
 
-## إضافة الخلفية وظهور التمرير
+## Adding the background and hover reveal (إضافة الخلفية وظهور التمرير)
 
 لنضف خلفية شبه شفافة ونجعل الطبقة تظهر فقط عند تمرير المؤشر على البطاقة.
 
@@ -115,7 +115,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-o
 
 هذا أول استخدام لنا لـ`group-hover:` — تظهر الطبقة تلقائيًا عند تمرير المؤشر في أي مكان على البطاقة! صيغة `/60` هي معدِّل العتامة في Tailwind، ويكافئ `rgba(0, 0, 0, 0.6)`.
 
-## إضافة موضع المحتوى والحركة
+## Adding content position and motion (إضافة موضع المحتوى والحركة)
 
 لنحسّن تخطيط الطبقة بوضع المحتوى في الأسفل وإضافة حركة دخول سلسة.
 
@@ -151,7 +151,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-o
 
 ينشئ هذا حركة انزلاق لأعلى خفيفة يبدأ فيها المحتوى أسفل موضعه النهائي قليلًا ثم ينزلق لأعلى عند ظهور الطبقة.
 
-## إضافة انتقالات سلسة
+## Adding smooth transitions (إضافة انتقالات سلسة)
 
 أخيرًا، لنضف انتقالات سلسة لتجعل تأثيرات التمرير تبدو مصقولة واحترافية.
 
@@ -188,7 +188,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-o
 
 تنشئ مدة 300ms إحساسًا سلسًا واحترافيًا — سريعة بما يكفي لتبدو متجاوبة، وبطيئة بما يكفي لتكون ملحوظة وأنيقة.
 
-## لماذا ينجح نظام group
+## Why the `group` system works (لماذا ينجح نظام `group`)
 
 نظام `group` مثالي لتأثيرات التمرير المعقدة لأنه ينسّق استجابة عدة عناصر لتفاعل واحد. وخلافًا لنظام `peer` الذي يتعامل مع علاقات الأشقاء، يدير `group` علاقات الأب والابن حيث يؤثر تمرير المؤشر على الأب في عدة أبناء.
 
@@ -199,7 +199,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-o
 - **الأداء**: تأثيرات تمرير بـCSS وحدها دون عبء JavaScript
 - **سلوك بديهي**: البطاقة كلها هدف التمرير، ما يسهّل على المستخدمين تفعيله
 
-## أنماط group الشائعة
+## Common `group` patterns (أنماط `group` الشائعة)
 
 يعمل نظام group بامتياز مع:
 
@@ -209,7 +209,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-o
 - مجموعات أزرار حيث يؤثر التمرير في الأيقونات والنص والخلفيات بشكل مختلف
 - بطاقات منتجات بلوحات معلومات متوسّعة
 
-## تحديات
+## Challenges (تحديات)
 
 جرّب بناء هذه التنويعات:
 

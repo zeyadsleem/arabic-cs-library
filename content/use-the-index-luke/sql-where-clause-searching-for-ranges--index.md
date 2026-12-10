@@ -1,5 +1,5 @@
 ---
-title: "البحث عن النطاقات"
+title: "Searching for Ranges (البحث عن النطاقات)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/searching-for-ranges
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/where-clause/searching-for-ranges
 
 ويحدّ استخدام هذه العمليات من اختيار ترتيب الأعمدة في الفهارس متعددة الأعمدة. وقد يستبعد هذا القيد كل خيارات الفهرسة المثلى—فهناك استعلامات لا يمكنك فيها ببساطة تعريف ترتيب أعمدة «صحيح» على الإطلاق.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[أكبر وأصغر و`BETWEEN`](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index)* — ترتيب الأعمدة مرة أخرى
 2. *[فهرسة مرشّحات `LIKE` في SQL](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/index)* — `LIKE` ليس للبحث النصي الكامل

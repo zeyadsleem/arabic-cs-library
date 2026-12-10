@@ -1,5 +1,5 @@
 ---
-title: "التمييز بين مُسندات الوصول والترشيح"
+title: "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/postgresql/filter-predicates
 ---
@@ -18,19 +18,19 @@ source: https://use-the-index-luke.com/sql/explain-plan/postgresql/filter-predic
 
 تُقيَّم المُسندات على الأعمدة غير الموجودة في الفهرس على مستوى الجدول. ولحدوث ذلك، يجب على قاعدة البيانات تحميل الصف من جدول الكومة أولاً.
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 تعطي مُسندات ترشيح الفهرس إحساساً زائفاً بالأمان؛ فرغم استخدام الفهرس، يتدهور الأداء سريعاً مع نمو حجم البيانات أو حِمل النظام.
 
 لا تعرض خطط تنفيذ PostgreSQL مُسندات وصول الفهرس وترشيحه منفصلةً — بل يظهر كلاهما كـ«Index Cond». ويعني ذلك أنه يجب مقارنة خطة التنفيذ بتعريف الفهرس للتمييز بين مُسندات الوصول ومُسندات ترشيح الفهرس.
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 لا تقدّم خطة شرح PostgreSQL معلومات كافية للعثور على مُسندات ترشيح الفهرس.
 
 والمُسندات المعروضة كـ«Filter» هي دائماً مُسندات ترشيح على مستوى الجدول — حتى عند عرضها لعملية `Index Scan`.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-explain-pg-filter&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -63,7 +63,7 @@ EXPLAIN EXECUTE stmt(1)
 
 يظهر مُسند `ID2` كـ«`Filter`» أسفل عملية `Index Scan`. والسبب أن PostgreSQL ينفّذ الوصول إلى الجدول كجزء من عملية `Index Scan`؛ وبعبارة أخرى، عملية `TABLE ACCESS BY INDEX ROWID` في قاعدة بيانات Oracle مخفية داخل عملية `Index Scan` في PostgreSQL. ولذلك من الممكن أن يفلتر `Index Scan` على أعمدة غير مشمولة في الفهرس.
 
-#### مهم
+#### Important (مهم)
 
 مُسندات `Filter` في PostgreSQL هي مُسندات ترشيح على مستوى الجدول — حتى عند عرضها لعملية `Index Scan`.
 
@@ -87,7 +87,7 @@ Aggregate  (cost=14215.98..14215.99 rows=1 width=0)
 
 يرجى ملاحظة أن الشرط على `ID2` لا يستطيع تضييق اجتياز العقد الورقية لأن الفهرس يضع العمود `ID1` قبل `ID2`. ويعني ذلك أن `Index Scan` سيمسح النطاق بأكمله من أجل الشرط `SECTION=1::numeric` ويطبّق المرشّح `ID2=($1)::numeric` على كل صف يحقق الشرط على `SECTION`.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 - يشرح قسم [«*أكبر من، وأصغر من، و`BETWEEN`*»](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index) الفرق بين مُسندات الوصول ومُسندات ترشيح الفهرس بمثال.
 - ويبيّن [الفصل 3، «*الأداء وقابلية التوسع*»](/book/use-the-index-luke/sql-testing-scalability/index) فرق الأداء الذي تُحدثه مُسندات الوصول والترشيح.

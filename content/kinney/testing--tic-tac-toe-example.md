@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/testing/tic-tac-toe-example"
 ---
 
-## بناء لعبة Tic Tac Toe باستخدام التطوير المدفوع بالاختبارات مع Vitest
+## Building a Tic Tac Toe Game Using Test-Driven Development with Vitest (بناء لعبة Tic Tac Toe باستخدام التطوير المدفوع بالاختبارات مع Vitest)
 
 **جدول المحتويات**
 
@@ -26,9 +26,9 @@ source: "https://stevekinney.com/courses/testing/tic-tac-toe-example"
 
 ---
 
-### المقدمة {#introduction}
+### Introduction (المقدمة) {#introduction}
 
-في هذا الدليل سنبني لعبة **Tic Tac Toe** الكلاسيكية باستخدام **التطوير المدفوع بالاختبارات (TDD)** مع **Vitest**، إطار اختبار JavaScript سريع وحديث. سنبدأ بتطوير منطق اللعبة عبر اختبارات الوحدات ثم ننشئ واجهة مستخدم بسيطة باستخدام JavaScript العادية، بما يضمن اختبار واجهتنا وعملها بشكل صحيح.
+في هذا الدليل سنبني لعبة **Tic Tac Toe** الكلاسيكية باستخدام **TDD (التطوير المدفوع بالاختبارات)** مع **Vitest**، إطار اختبار JavaScript سريع وحديث. سنبدأ بتطوير منطق اللعبة عبر اختبارات الوحدات ثم ننشئ واجهة مستخدم بسيطة باستخدام JavaScript العادية، بما يضمن اختبار واجهتنا وعملها بشكل صحيح.
 
 **الأهداف:**
 
@@ -37,14 +37,14 @@ source: "https://stevekinney.com/courses/testing/tic-tac-toe-example"
 - تطوير منطق لعبة Tic Tac Toe وواجهة المستخدم.
 - كتابة اختبارات لمنطق اللعبة ولتفاعلات واجهة المستخدم معًا.
 
-### المتطلبات المسبقة {#prerequisites}
+### Prerequisites (المتطلبات المسبقة) {#prerequisites}
 
 - معرفة أساسية بـ JavaScript (صيغة ES6+).
 - إلمام بـ Node.js وnpm.
 - فهم مفاهيم اختبار الوحدات.
 - Node.js وnpm مثبّتان على جهازك.
 
-### تهيئة المشروع {#project-setup}
+### Project Setup (تهيئة المشروع) {#project-setup}
 
 1. **أنشئ دليلًا جديدًا** <code><span class="line"><span style="color:#82AAFF;font-style:italic">mkdir</span><span style="color:#ECC48D"> tic-tac-toe-tdd</span></span>
 <span class="line"><span style="color:#C5E478;font-style:italic">cd</span><span style="color:#ECC48D"> tic-tac-toe-tdd</span></span></code>
@@ -63,9 +63,9 @@ source: "https://stevekinney.com/courses/testing/tic-tac-toe-example"
   - `src/`: يحتوي على الشيفرة المصدرية لمنطق اللعبة وواجهة المستخدم.
   - `tests/`: يحتوي على ملفات الاختبار.
 
-### فهم التطوير المدفوع بالاختبارات {#understanding-test-driven-development}
+### Understanding Test-Driven Development (فهم التطوير المدفوع بالاختبارات) {#understanding-test-driven-development}
 
-**التطوير المدفوع بالاختبارات (TDD)** مقاربة لتطوير البرمجيات تقوم فيها بما يلي:
+**TDD (التطوير المدفوع بالاختبارات)** مقاربة لتطوير البرمجيات تقوم فيها بما يلي:
 
 1. **اكتب اختبارًا**: اكتب اختبارًا للجزء التالي من الوظائف.
 2. **شغّل الاختبار وشاهده يفشل**: يضمن أن الاختبار يكتشف غياب الوظيفة.
@@ -73,9 +73,9 @@ source: "https://stevekinney.com/courses/testing/tic-tac-toe-example"
 4. **أعد الهيكلة**: حسّن الشيفرة مع إبقاء الاختبارات ناجحة.
 5. **كرّر**: تابع مع الوظيفة التالية.
 
-غالبًا ما تُسمّى هذه الدورة **الأحمر-الأخضر-إعادة الهيكلة** (Red-Green-Refactor).
+غالبًا ما تُسمّى هذه الدورة **Red-Green-Refactor (الأحمر-الأخضر-إعادة الهيكلة)** (Red-Green-Refactor).
 
-### تهيئة Vitest {#setting-up-vitest}
+### Setting Up Vitest (تهيئة أداة الاختبار Vitest) {#setting-up-vitest}
 
 أضف سكربت اختبار إلى `package.json`:
 
@@ -100,7 +100,7 @@ export default defineConfig({
 });
 ```
 
-### تصميم منطق اللعبة {#designing-the-game-logic}
+### Designing the Game Logic (تصميم منطق اللعبة) {#designing-the-game-logic}
 
 قبل أن نبدأ البرمجة، لنرسم منطق اللعبة:
 
@@ -110,11 +110,11 @@ export default defineConfig({
 - يفوز اللاعب إذا كانت لديه ثلاث من علاماته في صف أو عمود أو قطر.
 - تنتهي اللعبة بالتعادل إذا امتلأت كل الخانات دون فائز.
 
-### تنفيذ منطق اللعبة بالتطوير المدفوع بالاختبارات {#implementing-the-game-logic-with-tdd}
+### Implementing the Game Logic with TDD (تنفيذ منطق اللعبة بالتطوير المدفوع بالاختبارات) {#implementing-the-game-logic-with-tdd}
 
-#### إنشاء لوحة اللعبة {#creating-the-game-board}
+#### Creating the Game Board (إنشاء لوحة اللعبة) {#creating-the-game-board}
 
-##### الخطوة 1: اكتب الاختبار (الأحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (الأحمر))
 
 أنشئ `tests/game.test.js`:
 
@@ -145,7 +145,7 @@ describe('Tic Tac Toe Game Logic', () => {
 - نختبر أن `createGame` تهيّئ لوحة 3x3 فارغة.
 - نختبر أن اللعبة تبدأ باللاعب «X».
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -155,7 +155,7 @@ npm test
 
 ستحصل على خطأ: `createGame` غير معرّفة.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
+##### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر))
 
 نفّذ `createGame` في `src/game.js`:
 
@@ -173,7 +173,7 @@ export function createGame() {
 }
 ```
 
-##### الخطوة 4: شغّل الاختبار مرة أخرى
+##### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -183,15 +183,15 @@ npm test
 
 ينبغي أن تنجح الاختبارات الآن.
 
-##### الخطوة 5: أعد الهيكلة (إن لزم)
+##### Step 5: Refactor (if necessary) (الخطوة 5: أعد الهيكلة (إن لزم))
 
 شيفرتنا بسيطة؛ لا حاجة إلى إعادة هيكلة.
 
-#### وضع نقلة {#placing-a-move}
+#### Placing a Move (وضع نقلة) {#placing-a-move}
 
 نحتاج إلى تنفيذ دالة تضع نقلة على اللوحة.
 
-##### الخطوة 1: اكتب الاختبار (الأحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (الأحمر))
 
 أضف إلى `tests/game.test.js`:
 
@@ -223,7 +223,7 @@ describe('placeMove', () => {
 - نختبر أن اللاعب يتبدّل بعد النقلة.
 - نختبر أن وضع نقلة على خانة مشغولة يرمي خطأً.
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -233,7 +233,7 @@ npm test
 
 تحدث أخطاء لأن `placeMove` غير معرّفة.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
+##### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر))
 
 حدّث `src/game.js`:
 
@@ -257,7 +257,7 @@ export function createGame() {
 }
 ```
 
-##### الخطوة 4: شغّل الاختبار مرة أخرى
+##### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -267,15 +267,15 @@ npm test
 
 ينبغي أن تنجح كل الاختبارات.
 
-##### الخطوة 5: أعد الهيكلة
+##### Step 5: Refactor (الخطوة 5: أعد الهيكلة)
 
 فكّر في فصل منطق تبديل اللاعب.
 
-#### التحقق من فائز {#checking-for-a-winner}
+#### Checking for a Winner (التحقق من فائز) {#checking-for-a-winner}
 
 نحتاج إلى تنفيذ تابع للتحقق من وجود فائز.
 
-##### الخطوة 1: اكتب الاختبار (الأحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (الأحمر))
 
 أضف إلى `tests/game.test.js`:
 
@@ -318,7 +318,7 @@ describe('checkWinner', () => {
 });
 ```
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -328,7 +328,7 @@ npm test
 
 خطأ: `checkWinner` غير معرّفة.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
+##### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر))
 
 حدّث `src/game.js`:
 
@@ -375,7 +375,7 @@ export function createGame() {
 }
 ```
 
-##### الخطوة 4: شغّل الاختبار مرة أخرى
+##### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -385,15 +385,15 @@ npm test
 
 ينبغي أن تنجح كل الاختبارات.
 
-##### الخطوة 5: أعد الهيكلة
+##### Step 5: Refactor (الخطوة 5: أعد الهيكلة)
 
 فكّر في نقل مصفوفة `lines` خارج الدالة إن لزم.
 
-#### التحقق من التعادل {#checking-for-a-draw}
+#### Checking for a Draw (التحقق من التعادل) {#checking-for-a-draw}
 
 نحتاج إلى التحقق من انتهاء اللعبة بالتعادل.
 
-##### الخطوة 1: اكتب الاختبار (الأحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (الأحمر))
 
 أضف إلى `tests/game.test.js`:
 
@@ -431,7 +431,7 @@ describe('isDraw', () => {
 });
 ```
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -441,7 +441,7 @@ npm test
 
 خطأ: `isDraw` غير معرّفة.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
+##### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر))
 
 حدّث `src/game.js`:
 
@@ -464,7 +464,7 @@ export function createGame() {
 }
 ```
 
-##### الخطوة 4: شغّل الاختبار مرة أخرى
+##### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -474,7 +474,7 @@ npm test
 
 ينبغي أن تنجح كل الاختبارات.
 
-##### الخطوة 5: أعد الهيكلة
+##### Step 5: Refactor (الخطوة 5: أعد الهيكلة)
 
 لا حاجة إلى إعادة هيكلة فورية.
 
@@ -482,11 +482,11 @@ npm test
 
 في هذه المرحلة، نكون قد نفّذنا منطق اللعبة الأساسي باستخدام التطوير المدفوع بالاختبارات.
 
-### بناء واجهة المستخدم {#building-the-user-interface}
+### Building the User Interface (بناء واجهة المستخدم) {#building-the-user-interface}
 
 الآن سننشئ واجهة مستخدم بسيطة باستخدام HTML وJavaScript.
 
-#### إنشاء `index.html`
+#### Create `index.html` (إنشاء `index.html`)
 
 ```html
 <!-- src/index.html -->
@@ -530,15 +530,15 @@ npm test
 </html>
 ```
 
-#### إنشاء `ui.js`
+#### Create `ui.js` (إنشاء `ui.js`)
 
 سنكتب شيفرة واجهة المستخدم بينما نكتب اختباراتها.
 
-### اختبار واجهة المستخدم {#testing-the-user-interface}
+### Testing the User Interface (اختبار واجهة المستخدم) {#testing-the-user-interface}
 
 سنستخدم **Vitest** مع **Testing Library** لاختبار واجهتنا.
 
-#### تهيئة Testing Library
+#### Set Up Testing Library (تهيئة مكتبة الاختبار Testing Library)
 
 ثبّت الاعتمادات:
 
@@ -566,7 +566,7 @@ export default defineConfig({
 import '@testing-library/jest-dom';
 ```
 
-#### كتابة اختبارات واجهة المستخدم
+#### Writing UI Tests (كتابة اختبارات واجهة المستخدم)
 
 أنشئ `tests/ui.test.js`:
 
@@ -635,7 +635,7 @@ describe('Tic Tac Toe UI', () => {
 });
 ```
 
-#### تنفيذ شيفرة واجهة المستخدم لنجاح الاختبارات
+#### Implementing UI Code to Pass Tests (تنفيذ شيفرة واجهة المستخدم لنجاح الاختبارات)
 
 حدّث `src/ui.js`:
 
@@ -720,7 +720,7 @@ cells.forEach((cell) => {
 resetButton.addEventListener('click', resetGame);
 ```
 
-#### تشغيل الاختبارات
+#### Run the Tests (تشغيل الاختبارات)
 
 شغّل الاختبارات:
 
@@ -732,7 +732,7 @@ npm test
 
 ---
 
-### الخلاصة {#conclusion}
+### Conclusion (الخلاصة) {#conclusion}
 
 باتباع مبادئ التطوير المدفوع بالاختبارات، بنينا لعبة Tic Tac Toe فعّالة بمنطق لعبة وواجهة مستخدم معًا. كتبنا اختبارات وحدات لمنطق اللعبة واستخدمنا Testing Library لاختبار تفاعلات واجهة المستخدم، بما يضمن أن تطبيقنا موثوق ويتصرف كما هو متوقع.
 
@@ -742,7 +742,7 @@ npm test
 - **Vitest للاختبار:** يوفر Vitest تجربة اختبار سريعة وحديثة لتطبيقات JavaScript.
 - **Testing Library:** يتيح لنا استخدام Testing Library كتابة اختبارات تشبه طريقة تفاعل المستخدمين مع تطبيقنا.
 
-### تمارين إضافية {#additional-exercises}
+### Additional Exercises (تمارين إضافية) {#additional-exercises}
 
 لتعزيز لعبتك Tic Tac Toe ومهاراتك في الاختبار أكثر، فكّر في تنفيذ المزايا التالية:
 

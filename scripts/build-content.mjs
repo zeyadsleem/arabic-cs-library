@@ -7,7 +7,7 @@ import MarkdownIt from 'markdown-it';
 import footnotes from 'markdown-it-footnote';
 import hljs from 'highlight.js';
 import { installContentMath } from './lib/content-math.mjs';
-import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading } from './lib/content-markup.mjs';
+import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings } from './lib/content-markup.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
 import { resolveBasePath } from './lib/base-path.mjs';
@@ -370,6 +370,7 @@ const run = () => {
         currentSection = `${book.id}/${chapter.key}--${slug}`;
         let html = markdown.render(content);
         html = addHeadingIds(html);
+        html = isolateBilingualHeadings(html);
         html = wrapExercises(html);
         html = dedupeIds(html);
         html = withBasePath(html);

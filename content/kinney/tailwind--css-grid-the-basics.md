@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 يوفّر CSS Grid مع Tailwind تحكّمًا دقيقًا في التخطيطات ثنائية الأبعاد. وFlexbox قوي في المحاذاة أحادية البُعد، لكنّ Grid يتفوّق في البُعدين. أما Tailwind 4، بنهج «الأدوات أولًا»، فيجعل بناء تخطيطات Grid المعقّدة بديهيًا وسريعًا. يُركّب التخطيطات مباشرةً في HTML عبر أصناف واضحة ودلالية، فتقلّ الحاجة إلى CSS مخصّص.
 
-## تهيئة حاوية Grid
+## Setting up a grid container (تهيئة حاوية Grid)
 
 لإنشاء تخطيط grid، عرّف أولًا حاوية grid. وفي CSS القياسية يكون ذلك `display: grid;`. ويستخدم Tailwind صنف الأداة `grid`.
 
@@ -25,11 +25,11 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 هذا الصنف هو أساس كل قدرات تخطيط grid.
 
-## تعريف مسارات Grid الصريحة
+## Defining explicit grid tracks (تعريف مسارات Grid الصريحة)
 
 بعد أن تحصل على حاوية grid، عرّف الشبكة بتحديد الأعمدة والصفوف، وهي ما يُعرف بمسارات grid الصريحة.
 
-### أعمدة Grid
+### Grid columns (أعمدة Grid)
 
 عرّف أعمدة grid صريحة باستخدام أدوات تقابل خاصية `grid-template-columns` في CSS. والأداة الأساسية في Tailwind هي `grid-cols-<number>`.
 
@@ -66,7 +66,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 أشِر إلى متغيّرات CSS لتعريفات الأعمدة عبر `grid-cols-(<custom-property>)`، مثل `grid-cols-(--my-column-layout)`.
 
-### صفوف Grid
+### Grid rows (صفوف Grid)
 
 وبالمثل، عرّف صفوف grid صريحة باستخدام أدوات تقابل `grid-template-rows`. والأداة الأساسية هي `grid-rows-<number>`.
 
@@ -103,7 +103,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 ويمكن أيضًا استخدام متغيّرات CSS لتعريفات الصفوف عبر `grid-rows-(<custom-property>)`.
 
-### Subgrid
+### Subgrid (الشبكة الفرعية) {#subgrid}
 
 يدعم Tailwind خاصية `subgrid` لكل من `grid-template-columns` و`grid-template-rows` عبر أدوات `grid-cols-subgrid` و`grid-rows-subgrid`.
 
@@ -125,7 +125,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 تحافظ هذه الميزة على محاذيات grid المعقّدة عبر العناصر المتداخلة.
 
-## التحكّم في الوضع التلقائي
+## Controlling auto placement (التحكّم في الوضع التلقائي)
 
 تُوضَع عناصر grid تلقائيًا في خلايا grid المعرَّفة. وتتحكّم خاصية `grid-auto-flow` في هذا الوضع التلقائي.
 
@@ -152,7 +152,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 هنا، تجعل `grid-flow-col` العناصر 1 و2 و3 تملأ صفوف العمود الأول قبل الانتقال إلى الثاني.
 
-## تحديد مقاسات المسارات الضمنية
+## Sizing implicit tracks (تحديد مقاسات المسارات الضمنية)
 
 إذا كان عدد عناصر grid أكبر من عدد الخلايا الصريحة، فإنّ الشبكة تنشئ مسارات *ضمنية* (أعمدة أو صفوف). ويُتحكّم في مقاسها عبر `grid-auto-columns` و`grid-auto-rows`.
 
@@ -178,7 +178,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 وتُدعم القيم التعسّفية لـ `auto-cols-[<value>]` و`auto-rows-[<value>]`.
 
-## التحكّم في الفجوات
+## Controlling gaps (التحكّم في الفجوات)
 
 تحتاج التخطيطات غالبًا إلى مسافة بين عناصر grid. ويوفّر Grid `gap` و`row-gap` و`column-gap`.
 
@@ -210,11 +210,11 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 تطبّق هذه الأدوات مسافات متّسقة. ويمكن استخدام القيم التعسّفية مثل `gap-[10px]` أو `gap-x-[5%]` أيضًا.
 
-## وضع عناصر Grid
+## Placing grid items (وضع عناصر Grid)
 
 يتيح Grid وضع العناصر بدقّة، متجاوزًا الوضع التلقائي.
 
-### تمدّد العناصر عبر المسارات
+### Spanning items across tracks (تمدّد العناصر عبر المسارات)
 
 لجعل عنصر يمتدّ عبر عدة أعمدة أو صفوف، استخدم `grid-column` أو `grid-row` مع `span`.
 
@@ -238,7 +238,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 وتُدعم القيم التعسّفية لـ `col-span-[<value>]` و`row-span-[<value>]`.
 
-### البدء والانتهاء عند خطوط محدّدة
+### Starting and ending at named lines (البدء والانتهاء عند خطوط محدّدة)
 
 ضع العنصر بتحديد سطري البداية والنهاية في grid عبر `grid-column-start` و`grid-column-end` و`grid-row-start` و`grid-row-end`.
 
@@ -266,11 +266,11 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 وتُدعم القيم التعسّفية والأرقام السالبة (مثل `col-start-[-1]`).
 
-## المحاذاة والتوزيع
+## Alignment and distribution (المحاذاة والتوزيع)
 
 يوفّر Grid تحكّمًا في محاذاة العناصر داخل مناطق grid وفي تموضع المسارات داخل الحاوية.
 
-### محاذاة المحتوى (`align-content`)
+### Aligning content with `align-content` (محاذاة المحتوى)
 
 تتحكّم `align-content` في محاذاة *مسارات* grid على طول *المحور العرضي* للحاوية (رأسيًا عادةً) عند وجود مساحة فائضة. وتُطبَّق على حاوية grid.
 
@@ -288,7 +288,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 تُوسَّط الصفوف رأسيًا بفضل `content-center`.
 
-### محاذاة العناصر (`align-items`)
+### Aligning items with `align-items` (محاذاة العناصر)
 
 تتحكّم `align-items` في محاذاة عناصر grid *المفردة* داخل *خلاياها* على طول *المحور العرضي* للحاوية. وتُطبَّق على حاوية grid.
 
@@ -307,7 +307,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 وتمنع أدوات اللاحقة `-safe` (مثل `items-end-safe`) العناصر من الخروج خارج حاويتها.
 
-### محاذاة العنصر نفسه (`align-self`)
+### Aligning one item with `align-self` (محاذاة العنصر نفسه)
 
 تتجاوز `align-self` قيمة `align-items` بالنسبة إلى عنصر grid *واحد*. وتُطبَّق على عنصر grid.
 
@@ -326,7 +326,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 وتتوفّر أدوات اللاحقة `-safe`.
 
-### توزيع المحتوى (`justify-content`)
+### Distributing content with `justify-content` (توزيع المحتوى)
 
 تتحكّم `justify-content` في محاذاة *مسارات* grid على طول *المحور الأساسي* للحاوية (أفقيًا عادةً) عند وجود مساحة فائضة. وتُطبَّق على حاوية grid.
 
@@ -343,7 +343,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 تُوسَّط الأعمدة الضمنية داخل الحاوية بفضل `justify-center`.
 
-### توزيع العناصر (`justify-items`)
+### Distributing items with `justify-items` (توزيع العناصر)
 
 تتحكّم `justify-items` في محاذاة عناصر grid *المفردة* داخل *خلاياها* على طول *المحور السطري* للحاوية (أفقيًا عادةً). وتُطبَّق على حاوية grid.
 
@@ -362,7 +362,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 وتتوفّر أدوات اللاحقة `-safe`.
 
-### توزيع العنصر نفسه (`justify-self`)
+### Distributing one item with `justify-self` (توزيع العنصر نفسه)
 
 تتجاوز `justify-self` قيمة `justify-items` بالنسبة إلى عنصر grid *واحد*. وتُطبَّق على عنصر grid.
 
@@ -381,7 +381,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 وتتوفّر أدوات اللاحقة `-safe`.
 
-### وضع المحتوى والعناصر (`place-content` و`place-items` و`place-self`)
+### Placing with `place-content`, `place-items`, `place-self` (وضع المحتوى والعناصر بـ place)
 
 يوفّر Grid اختصارات لضبط المحاذاة والتوزيع معًا.
 
@@ -408,7 +408,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 وتتوفّر أدوات اللاحقة `-safe`.
 
-## تخطيطات Grid المتجاوبة
+## Responsive grid layouts (تخطيطات Grid المتجاوبة)
 
 يدعم Tailwind التصميم المتجاوب. ويمكن تطبيق أدوات Grid بشكل مشروط عند نقاط التوقّف (`sm:` و`md:` و`lg:` و`xl:` و`2xl:`).
 
@@ -446,7 +446,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 شبكة الابن بعمود واحد افتراضيًا، لكنها بعمودين عندما يبلغ عنصر `@container` المقاس المتوسط.
 
-## تخصيص إعدادات Grid
+## Customizing grid settings (تخصيص إعدادات Grid)
 
 خصّص أعمدة grid وصفوفه وفجواته باستخدام التوجيه `@theme` في ملف CSS الرئيسي.
 
@@ -479,7 +479,7 @@ source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 
 يدمج هذا تعاريف grid المعقّدة في نظام التصميم لديك. وخصّص مسافات الفجوات عبر `--spacing`.
 
-## استخدام القيم التعسّفية مع أدوات Grid
+## Arbitrary values with grid utilities (استخدام القيم التعسّفية مع أدوات Grid)
 
 تدعم كثير من أدوات grid في Tailwind القيم التعسّفية عبر صيغة `[<value>]`، ما يسمح بأي قيمة CSS صالحة.
 

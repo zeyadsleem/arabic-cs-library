@@ -17,9 +17,9 @@ source: "https://stevekinney.com/courses/visual-studio-code/dev-containers-and-d
 
 إذا كان Dockerfile في المجلد نفسه الذي يضمّ `devcontainer.json`، فاستخدم `"dockerFile": "Dockerfile"` ببساطة. وإذا كان في مجلد فرعي، فاستخدم مسارًا نسبيًا مثل `"dockerFile": "./path/to/Dockerfile"`.
 
-## أمثلة على تخصيص Dockerfile
+## DockerFile Customization Examples (أمثلة على تخصيص Dockerfile)
 
-### تثبيت برمجيات إضافية
+### Installing Additional Software (تثبيت برمجيات إضافية)
 
 استخدم تعليمات `RUN` في Dockerfile لتثبيت أي حزم برمجية أو مكتبات أو أدوات يحتاجها بيئتك.
 
@@ -32,7 +32,7 @@ graphicsmagick
 
 يضيف هذا المثال مكتبة معالجة الصور `graphicsmagick` إلى حاوية تطوير Node.js.
 
-### ضبط إعدادات النظام
+### Configuring System Settings (ضبط إعدادات النظام)
 
 استخدم تعليمات `RUN` لتعديل إعدادات النظام داخل الحاوية.
 
@@ -49,7 +49,7 @@ ENV LC_ALL en_US.UTF-8
 
 يضبط هذا المثال اللغة المحلية (locale) داخل حاوية تطوير Python على UTF-8.
 
-### إعداد الخدمات (قواعد البيانات، ونواقل الرسائل)
+### Setting Up Services (Databases, Message Queues) (إعداد الخدمات (قواعد البيانات، ونواقل الرسائل))
 
 مع أن ملفات Dockerfile مخصّصة أساسًا لبناء الصور، يمكنك استخدام أوامر `RUN` لإعداد خدمات بسيطة. لكن بالنسبة إلى البنى الأكثر تعقيدًا متعدّدة الحاويات مع قواعد البيانات ونواقل الرسائل وغيرها، فكّر في استخدام **Docker Compose** (وسنتناوله لاحقًا).
 
@@ -62,11 +62,11 @@ postgresql-client
 
 يثبّت هذا المثال أدوات عميل PostgreSQL في حاوية تطوير Go.
 
-### صور أساسية مخصّصة
+### Custom Base Images (صور أساسية مخصّصة)
 
 يمكنك استخدام أي صورة Docker كصورة أساسية في Dockerfile، بما في ذلك صور مخصّصة تنشئها وتستضيفها بنفسك أو صور من سجلات خاصة.
 
-## أفضل الممارسات لملفات Dockerfile في حاويات التطوير
+## Best Practices for Dockerfiles in Dev Containers (أفضل الممارسات لملفات Dockerfile في حاويات التطوير)
 
 - **ابدأ بصورة أساسية جيدة الصيانة:** ابدأ `Dockerfile` بـ`FROM` من صورة أساسية موثوقة وجيدة الصيانة وذات صلة بمنظومتك التقنية (مثل الصور الرسمية للغات، وصور Microsoft Dev Container).
 - **تحسين الطبقات:** اتبع أفضل ممارسات Dockerfile في الطبقات الفعّالة والتخزين المؤقت لتسريع عمليات بناء الحاويات (اجمع الأوامر المترابطة في تعليمة `RUN` واحدة، ورتّب التعليمات بذكاء).

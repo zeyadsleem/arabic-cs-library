@@ -1,5 +1,5 @@
 ---
-title: "الحصول على خطة تنفيذ"
+title: "Getting an Execution Plan (الحصول على خطة تنفيذ)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/sql-server/getting-an-execution-plan
 ---
@@ -14,7 +14,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/sql-server/getting-an-ex
 
 يصعب قراءة خطة التنفيذ الجدولية لكن يسهل نسخها، لأنها تعرض جميع المعلومات ذات الصلة دفعة واحدة.
 
-## رسومياً
+## Graphically (رسومياً)
 
 تُنشأ خطة الشرح الرسومية بأحد الزرين المميزين أدناه.
 
@@ -30,11 +30,11 @@ source: https://use-the-index-luke.com/sql/explain-plan/sql-server/getting-an-ex
 
 ويعرض Management Studio معلومات إضافية عند تمرير الفأرة فوق عملية (mouseover/hover). وهذا ما يجعل مشاركة خطة تنفيذ بكل تفاصيلها صعباً.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-explain-mssql&utm_medium=web&utm_content=ap-explain-mssql-gra)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
-## جدولياً
+## Tabular (جدولياً)
 
 يُسترجَع التمثيل الجدولي لخطة تنفيذ SQL Server بتنميط تنفيذ عبارة. ويُمكّنه الأمر التالي:
 

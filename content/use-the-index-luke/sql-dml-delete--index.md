@@ -1,5 +1,5 @@
 ---
-title: "الحذف"
+title: "Delete (الحذف)"
 lang: ar
 source: https://use-the-index-luke.com/sql/dml/delete
 ---
@@ -14,13 +14,13 @@ source: https://use-the-index-luke.com/sql/dml/delete
 
 ومع ذلك، قد يكون من المعقول تنفيذ عبارة `delete` دون فهرس، تماماً كما قد يكون من المعقول تنفيذ عبارة `select` دون فهرس إذا كانت تُرجع جزءاً كبيراً من الجدول.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 حتى عبارات `delete` و`update` لها [خطة تنفيذ](/book/use-the-index-luke/sql-explain-plan/index) (execution plan).
 
 تُعدّ عبارة `delete` بلا جملة `where` مثالاً واضحاً لا تستطيع فيه قاعدة البيانات استخدام فهرس، مع أن هذه حالة خاصة لها أمر SQL خاص بها: `truncate table`. ولهذا الأمر الأثر نفسه الذي لـ`delete` بلا `where`، إلا أنه يحذف جميع الصفوف دفعة واحدة. وهو سريع جداً لكن له تأثيران جانبيان مهمان: (1) ينفّذ إيداعاً ضمنياً (`commit`) (الاستثناءات: [PostgreSQL](https://www.postgresql.org/docs/current/sql-truncate.html) وSQL Server)؛ (2) لا ينفّذ أي مُشغِّلات (triggers).
 
-## الآثار الجانبية للتحكم بالتزامن متعدد الإصدارات (MVCC)
+## Side Effects of MVCC (الآثار الجانبية للتحكم بالتزامن متعدد الإصدارات)
 
 التحكم بالتزامن متعدد الإصدارات (multiversion concurrency control — MVCC) آلية في قاعدة البيانات تُتيح وصولاً متزامناً غير حاجب إلى البيانات ورؤية متسقة للمعاملات (transactions). غير أن تطبيقاته تختلف من قاعدة بيانات إلى أخرى، وقد تكون لها حتى آثار كبيرة على الأداء.
 

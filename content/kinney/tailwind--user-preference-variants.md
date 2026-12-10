@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 
 يوفّر Tailwind صيغًا للاستجابة إلى تفضيلات المستخدم وإعدادات النظام، لتبقى الأنماط التكيفية داخل HTML.
 
-## الوضع الداكن
+## Dark mode (الوضع الداكن)
 
 **الاستخدام الأساسي:**
 
@@ -30,7 +30,7 @@ source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 </div>
 ```
 
-## تفضيلات الحركة
+## Motion preferences (تفضيلات الحركة)
 
 **قلّل الحركات من أجل إمكانية الوصول:**
 
@@ -44,7 +44,7 @@ source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 <button class="motion-safe:transition motion-safe:hover:scale-105">Hover me</button>
 ```
 
-## التباين والألوان
+## Contrast and color (التباين والألوان)
 
 **أوضاع التباين العالي:**
 
@@ -66,7 +66,7 @@ source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 </div>
 ```
 
-## طرق الإدخال
+## Input methods (طرق الإدخال)
 
 **تكيّف مع أجهزة التأشير:**
 
@@ -82,7 +82,7 @@ source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 
 **ملاحظة:** في Tailwind 4، لا يُطبَّق `hover:` إلا عندما يدعم الجهاز الأساسي التمرير.
 
-## تفضيلات أخرى
+## Other preferences (تفضيلات أخرى)
 
 **الاتجاه:**
 
@@ -112,7 +112,7 @@ source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 <noscript class="hidden noscript:block"> Please enable JavaScript </noscript>
 ```
 
-## كشف الميزات
+## Feature detection (كشف الميزات)
 
 **دعم ميزات CSS:**
 
@@ -134,7 +134,7 @@ source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 }
 ```
 
-## أنماط البداية (v4)
+## Starting styles in v4 (أنماط البداية في v4)
 
 حرّك العناصر عند ظهورها أول مرة:
 
@@ -144,7 +144,7 @@ source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 <div class="transition-opacity duration-300 starting:opacity-0">Fades in on appearance</div>
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best practices (أفضل الممارسات) {#best-practices}
 
 1. **وفّر دائمًا بدائل احتياطية** - لا تعتمد على صيغ التفضيلات وحدها
 2. **اختبر كل الأوضاع** - تحقّق من الوضع الداكن وتقليل الحركة وما شابه

@@ -12,7 +12,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/add-performance-
 npm install -D rollup-plugin-visualizer
 ```
 
-## ما الذي تضيفه
+## What you add (ما الذي تضيفه)
 
 ### `performance-budgets.json`
 
@@ -96,9 +96,9 @@ expect(navigationTiming.domContentLoaded).toBeLessThan(budgetMilliseconds);
 
 وقيمة الميزانية تأتي من `performance-budgets.json` نفسه، فلا يوجد رقم سحري مخبّأ في ملف الاختبار. وإن كانت نسخة Shelf الحالية لديك قد أضافت مشروع Playwright الموثَّق من درس حالة التخزين، فشغّل هذه المواصفة هناك. وإن لم تكن، فوجّه النسخة الأولى من الفحص إلى مسار عام ثم شدّدها حين توجد حلقة المصادقة.
 
-## ما يبقى عليك تشغيله
+## What you still need to run (ما يبقى عليك تشغيله)
 
-### حلقة ميزانية البناء
+### The build-budget loop (حلقة ميزانية البناء)
 
 ```bash
 npm run performance:build
@@ -112,7 +112,7 @@ Performance budget check OK: total 78.3 kB / 110 kB, largest chunk 42.1 kB / 55 
 
 الأرقام الدقيقة ستتغيّر مع بناءك، لكن يجب أن تبقى تحت العتبات.
 
-### ميزانية وقت التشغيل
+### The runtime budget (ميزانية وقت التشغيل)
 
 ```bash
 npm run performance:runtime
@@ -120,7 +120,7 @@ npm run performance:runtime
 
 يشغّل هذا الأمر مواصفة أداء Playwright على خادم المعاينة. وإن كنت قد بنيت المشروع الموثَّق في مختبر المصادقة السابق، فيجب أن يستهدف هذا الأمر ذلك المشروع. وإن لم تفعل، فالنسخة الأولى من فحص وقت التشغيل تستطيع أن تتوجّه إلى مسار عام بدلًا منه. وفي الحالتين، يقرأ الاختبار `domContentLoaded` من المتصفّح ويقارنه بالعتبة في `performance-budgets.json`.
 
-### الحلقة الكاملة
+### The full loop (الحلقة الكاملة)
 
 ```bash
 npm run performance:check
@@ -128,7 +128,7 @@ npm run performance:check
 
 يسلسل هذا الأمر النصفين: ميزانيات البناء أولًا، ثم وقت التشغيل. وإن فشل أي منهما، خرج الأمر برمز غير صفري. وهذا هو الأمر الذي توصّله بـCI.
 
-### تجربة الفشل المتعمَّد
+### The deliberate-failure experiment (تجربة الفشل المتعمَّد)
 
 هذا هو الجزء الذي يثبت أن الميزانيات ليست للزينة فحسب. افتح `performance-budgets.json` وأنزل عتبة واحدة تحت ما ينتجه بناءك فعلًا:
 
@@ -156,7 +156,7 @@ Performance budget check FAILED:
 
 رمز الخروج 1. السكربت أمسكه. وأعد التغيير حين تنتهي — فالهدف كان رؤية نمط الفشل، لا العيش مع ميزانية مستحيلة.
 
-## أنماط تأخذها معك
+## Patterns to take with you (أنماط تأخذها معك)
 
 - **ملف واحد، وحقيقة واحدة.** سكربت البناء واختبار Playwright كلاهما يقرأ من `performance-budgets.json`. فحين تشدّد ميزانية، تعدّل رقمًا واحدًا. وحين يقرأ وكيل الميزانية، يجد ملفًا واحدًا.
 - **وقت البناء ووقت التشغيل سؤالان مختلفان.** حجم الحزمة خاصية من خصائص وقت البناء. وسرعة تحميل الصفحة خاصية من خصائص وقت التشغيل. وقياسهما معًا يمنحك تغطية لأشيع طريقتين يتراجع بهما الأداء.
@@ -164,7 +164,7 @@ Performance budget check FAILED:
 - **توقيت متصفّح حقيقي، لا تقديرات.** يستخدم اختبار Playwright واجهة `PerformanceNavigationTiming` من نسخة Chromium فعلية. والمعايير الاصطناعية أفضل من لا معايير، لكن واجهات المتصفّح الحقيقية أفضل من المعايير الاصطناعية.
 - **الأوامر المسمّاة تتركّب.** `performance:build` و`performance:runtime` و`performance:check` كلها قابلة للتشغيل منفصلة. فالوكيل يستطيع استدعاء ما يحتاجه دون تشغيل الحلقة كاملة كل مرة.
 
-## قراءات إضافية
+## Additional reading (قراءات إضافية)
 
 - [مختبر: إضافة ميزانيات الأداء إلى Shelf](https://stevekinney.com/courses/self-testing-ai-agents/lab-add-performance-budgets-to-shelf)
 - [ميزانيات الأداء كحلقة تغذية راجعة](https://stevekinney.com/courses/self-testing-ai-agents/performance-budgets-as-a-feedback-loop)

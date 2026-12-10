@@ -4,9 +4,9 @@ title: "صيغ خصائص البيانات"
 
 نسّق العناصر بناءً على خصائص بياناتها — مثالي للحالة التي تديرها أطر JavaScript.
 
-## الاستخدام الأساسي
+## Basic usage (الاستخدام الأساسي)
 
-### فحص الوجود (مبسّط في v4)
+### Checking presence, simpler in v4 (فحص الوجود، مبسّط في v4)
 
 *فحص الوجود (مبسّط في v4) — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/f0d1f5e83346cd30a29c2fe02dc5a5bef61a5431b906f6fe6940eb4932564769.html)*
 
@@ -19,7 +19,7 @@ title: "صيغ خصائص البيانات"
 <button data-loading class="data-loading:animate-pulse">Submit</button>
 ```
 
-### فحص القيمة
+### Checking the value (فحص القيمة)
 
 *فحص القيمة — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/80f892658d07ce659bb4989f33f1975c88304f48831d190196991bbd16e4cb3a.html)*
 
@@ -30,7 +30,7 @@ title: "صيغ خصائص البيانات"
 <div data-state="expanded" class="h-12 data-[state=expanded]:h-auto">Expandable content</div>
 ```
 
-## مع Group وPeer
+## With `group` and `peer` (مع `group` و`peer`)
 
 *مع Group وPeer — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/8bc6bcda79272a0b9d855bbed5555b28f96be7a491280e31fc81f70956ac0391.html)*
 
@@ -46,7 +46,7 @@ title: "صيغ خصائص البيانات"
 <div class="hidden peer-data-visible:block">Shown when sibling has data-visible</div>
 ```
 
-## اختصارات مخصصة
+## Custom shorthands (اختصارات مخصصة)
 
 عرّف صيغ خصائص بيانات قابلة لإعادة الاستخدام في CSS:
 
@@ -68,9 +68,9 @@ title: "صيغ خصائص البيانات"
 <button data-state="loading" class="data-state-loading:opacity-50">Save</button>
 ```
 
-## أنماط شائعة
+## Common patterns (أنماط شائعة)
 
-### واجهات التبويبات
+### Tab interfaces (واجهات التبويبات)
 
 *واجهات التبويبات — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/f9beb25beff28a28ba9808b5a079d447699d3eb96e66f7646fd2c8f6851bac6b.html)*
 
@@ -78,7 +78,7 @@ title: "صيغ خصائص البيانات"
 <button data-selected class="data-selected:border-b-2">Tab 1</button>
 ```
 
-### عناصر الأكورديون
+### Accordion elements (عناصر الأكورديون)
 
 *عناصر الأكورديون — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/616bba8200728c767651487f6d4ed971fe6a242fcf07377c2e610f4b8dfecbc0.html)*
 
@@ -86,7 +86,7 @@ title: "صيغ خصائص البيانات"
 <div data-expanded class="data-expanded:pb-4">Content</div>
 ```
 
-### التحقق من النماذج
+### Form validation (التحقق من النماذج)
 
 *التحقق من النماذج — المثال 7 — [افتح المثال](https://stevekinney.com/generated/playgrounds/68f3eecffa8e1ecdcb42b7ab7d4fa7d03cc53603e5a9e18ce6bc82585212549f.html)*
 
@@ -94,7 +94,7 @@ title: "صيغ خصائص البيانات"
 <input data-invalid class="data-invalid:ring-red-500" />
 ```
 
-## أفضل الممارسات
+## Best practices (أفضل الممارسات)
 
 - استخدم خصائص البيانات للحالة التي يديرها JavaScript
 - أبقِ أسماء الخصائص دلالية ومتسقة
