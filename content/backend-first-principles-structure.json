@@ -549,6 +549,35 @@
           "order": 5
         }
       ]
+    },
+    {
+      "key": "scaling",
+      "title": "Backend Scaling and Performance Engineering: Part 1",
+      "titleAr": "توسيع الخلفية وهندسة الأداء: الجزء الأول",
+      "order": 20,
+      "sourceUrl": "https://www.youtube.com/watch?v=z7kt_p44rjs",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "الزمن والتدفّق والنسب المئوية",
+          "order": 0
+        },
+        {
+          "slug": "measuring",
+          "title": "قِس قبل أن تُحسّن",
+          "order": 1
+        },
+        {
+          "slug": "database-first",
+          "title": "قاعدة البيانات هي العنق عادة",
+          "order": 2
+        },
+        {
+          "slug": "caching-and-spikes",
+          "title": "الكاش والذروة وإبطال ما خزّنته",
+          "order": 3
+        }
+      ]
     }
   ]
 }
