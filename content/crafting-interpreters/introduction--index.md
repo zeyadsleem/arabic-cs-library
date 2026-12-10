@@ -83,7 +83,7 @@ name="formal">صورة رسمية</span> في **syntax (الصياغة)** و**se
 
 ### Little languages are everywhere (اللّغات الصغيرة في كلّ مكان)
 
-لكلّ general-purpose language ناجحة، ألف **niche language (لغة تخصّصية)** ناجحة. كنّا نسمّيها
+لكلّ general-purpose language ناجحة، ألف **niche (لغة تخصّصية)** ناجحة. كنّا نسمّيها
 **little languages (اللّغات الصغيرة)**، لكنّ تضخّم اقتصاد المصطلحات أدّى إلى تسمية
 **domain-specific languages (اللّغات التخصّصية للمجال)**. وهذه لغات مرتجلة مصمَّمة خصّيصاً
 لمنطقٍ معيّن. فكّر في **application scripting languages (لغات برمجة نصوص التطبيقات)**، و**template engines (محرّكات
