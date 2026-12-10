@@ -2,15 +2,15 @@
 title: "التخطيطات متعددة الأعمدة"
 ---
 
-تُعدّ التخطيطات متعددة الأعمدة في CSS مفيدة للمحتوى الغنيّ بالنص مثل المقالات. وتوزّع خاصية `columns` في CSS المحتوى على عدد محدّد من الأعمدة أو على أعمدة بعرض أدنى. ويقدّم Tailwind CSS أدوات تُطابِق هذه الخاصية.
+تُعدّ **multi-column layouts (التخطيطات متعددة الأعمدة)** في CSS مفيدة للمحتوى الغنيّ بالنص مثل المقالات. وتوزّع خاصية `columns` في CSS المحتوى على عدد محدّد من الـ **columns (الأعمدة)** أو على columns بعرض أدنى. ويقدّم Tailwind CSS **utilities (أدوات)** تُطابِق هذه الخاصية.
 
-## تعريف التخطيطات متعددة الأعمدة
+## Defining Multi-column Layouts (تعريف التخطيطات متعددة الأعمدة)
 
-أدوات Tailwind الخاصة بخاصية `columns` في CSS تنشئ حاويات متعددة الأعمدة. ويمكنك تحديد عدد الأعمدة أو عرض العمود المثالي.
+utilities الـ Tailwind الخاصة بخاصية `columns` في CSS تنشئ حاويات متعددة الـ columns. ويمكنك تحديد عدد الـ columns أو عرض الـ column المثالي.
 
-### ضبط عدد الأعمدة
+### Setting the Number of Columns (ضبط عدد الأعمدة)
 
-استخدم أدوات `columns-<number>` لعدد ثابت من الأعمدة. فمثلًا، يقسم `columns-3` المحتوى إلى ثلاثة أعمدة. ويحسب المتصفح عرض العمود ليملأ الحاوية.
+استخدم utilities الـ `columns-<number>` لعدد ثابت من الـ columns. فمثلًا، يقسم `columns-3` المحتوى إلى ثلاثة columns. ويحسب المتصفح عرض الـ column ليملأ الحاوية.
 
 *ضبط عدد الأعمدة — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7038114c98a3d142f3c399bdb81e94ecdfd0d5af8942f35d53498b00645e7e28.html)*
 
@@ -40,9 +40,9 @@ title: "التخطيطات متعددة الأعمدة"
 
 وهذا مفيد لتصميم متّسق عبر أحجام الشاشات.
 
-### ضبط عرض الأعمدة
+### Setting the Width of Columns (ضبط عرض الأعمدة)
 
-على العكس من ذلك، حدّد عرض العمود المثالي، فينشئ المتصفح بقدر ما يتّسع من أعمدة بهذا العرض التقريبي. وتقدّم Tailwind أدوات مثل `columns-xs` إلى `columns-7xl` تقابل عروضًا مُعرَّفة مسبقًا (فمثلًا `columns-sm` هو `24rem`).
+على العكس من ذلك، حدّد عرض الـ column المثالي، فينشئ المتصفح بقدر ما يتّسع من columns بهذا العرض التقريبي. وتقدّم Tailwind utilities مثل `columns-xs` إلى `columns-7xl` تقابل عروضًا مُعرَّفة مسبقًا (فمثلًا `columns-sm` هو `24rem`).
 
 *ضبط عرض الأعمدة — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/1b73d273441fda95204dfc46596b07d03f05d6b74e394b9aa68b779b4d50394f.html)*
 
@@ -63,11 +63,11 @@ title: "التخطيطات متعددة الأعمدة"
 </div>
 ```
 
-الأعمدة القائمة على العرض مناسبة للتصاميم المستجيبة التي يحدّد فيها المحتوى عدد الأعمدة.
+الـ columns القائمة على العرض مناسبة للتصاميم المستجيبة التي يحدّد فيها المحتوى عدد الـ columns.
 
-### التحكم في الفاصل بين الأعمدة
+### Controlling the Gap Between Columns (التحكم في الـ gap بين الـ columns)
 
-تضيف المتصفحات فاصلًا افتراضيًا صغيرًا بين الأعمدة. وتحكّم في ذلك بأدوات `gap-*` إلى جانب `columns-*`.
+تضيف المتصفحات **gap (فاصلًا)** افتراضيًا صغيرًا بين الـ columns. وتحكّم في ذلك بـ utilities `gap-*` إلى جانب `columns-*`.
 
 *التحكم في الفاصل بين الأعمدة — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2577a180fb3061d3df5775cfc199d941880430fc393b13774548f315baeff600.html)*
 
@@ -81,15 +81,15 @@ title: "التخطيطات متعددة الأعمدة"
 </div>
 ```
 
-تطبّق أدوات `gap-*` خاصية `column-gap`. وفي التخطيطات متعددة الأعمدة، تتحكّم أدوات `gap` أو `gap-x` في `column-gap`.
+تطبّق utilities الـ `gap-*` خاصية `column-gap`. وفي الـ multi-column layouts، تتحكّم utilities `gap` أو `gap-x` في `column-gap`.
 
-## المرونة مع القيم العشوائية
+## Flexibility with Arbitrary Values (المرونة مع القيم العشوائية)
 
-تتيح صيغة القيم العشوائية في Tailwind أي قيمة CSS في أصناف الأدوات. وهذا مفيد إذا لم تناسب قيم `columns` المُعرَّفة مسبقًا، أو مع قيم ديناميكية مثل متغيّرات CSS.
+تتيح صيغة **arbitrary values (القيم العشوائية)** في Tailwind أي قيمة CSS في أصناف الـ utilities. وهذا مفيد إذا لم تناسب قيم `columns` المُعرَّفة مسبقًا، أو مع قيم ديناميكية مثل CSS **variables (متغيّرات)**.
 
-### عدد أعمدة عشوائي
+### Arbitrary Column Count (عدد columns عشوائي)
 
-حدّد عدد أعمدة مخصّصًا عبر `columns-[<number>]`.
+حدّد عدد columns مخصّصًا عبر `columns-[<number>]`.
 
 *عدد أعمدة عشوائي — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/c3bb218fdcffcbecb5c35666913cb50e84a32988c8b0f0dff28b6f027c2d809f.html)*
 
@@ -103,9 +103,9 @@ title: "التخطيطات متعددة الأعمدة"
 </div>
 ```
 
-### عرض عمود عشوائي
+### Arbitrary Column Width (عرض column عشوائي)
 
-حدّد عرض عمود مخصّصًا عبر `columns-[<value>]`، حيث `<value>` أي طول في CSS.
+حدّد عرض column مخصّصًا عبر `columns-[<value>]`، حيث `<value>` أي طول في CSS.
 
 *عرض عمود عشوائي — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/45508072518e388dfd318ced9b1b4efa06d484568fd5c83b98e594547a78217d.html)*
 
@@ -119,7 +119,7 @@ title: "التخطيطات متعددة الأعمدة"
 </div>
 ```
 
-### استخدام متغيّرات CSS مع القيم العشوائية
+### Using CSS Variables with Arbitrary Values (استخدام متغيّرات CSS مع القيم العشوائية)
 
 ```css
 :root {
@@ -128,7 +128,7 @@ title: "التخطيطات متعددة الأعمدة"
 }
 ```
 
-أشِر إلى متغيّرات CSS عبر `columns-[var(--my-column-width)]` أو عبر الاختصار `columns-(<custom-property>)`.
+أشِر إلى CSS variables عبر `columns-[var(--my-column-width)]` أو عبر اختصار **custom property (خاصية مخصّصة)** `columns-(<custom-property>)`.
 
 *استخدام متغيّرات CSS مع القيم العشوائية — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/c6fb806f8a87d101a1e34c44939a3c054b05c0112682b204ba77302fd9a0fa69.html)[CSS](#playground-css-column-vars)*
 
@@ -146,13 +146,13 @@ title: "التخطيطات متعددة الأعمدة"
 </div>
 ```
 
-يتيح ذلك تحكمًا متقدّمًا، مثل ضبط عروض الأعمدة بناءً على قيم السمة.
+يتيح ذلك تحكمًا متقدّمًا، مثل ضبط عروض الـ columns بناءً على قيم السمة.
 
-## التخطيطات متعددة الأعمدة المستجيبة
+## Responsive Multi-column Layouts (تخطيطات متعددة الأعمدة مستجيبة)
 
-تعمل قدرات التصميم المستجيب في Tailwind مع أدوات الأعمدة المتعددة عبر الصيغ الخاصة بنقاط التوقف المحدّدة.
+تعمل قدرات التصميم المستجيب في Tailwind مع utilities الـ multi-column عبر الصيغ الخاصة بـ **breakpoints (نقاط التوقف)** المحدّدة.
 
-طبّق أدوات `columns-*` مختلفة عند نقاط التوقف المختلفة.
+طبّق utilities `columns-*` مختلفة عند الـ breakpoints المختلفة.
 
 *التخطيطات متعددة الأعمدة المستجيبة — المثال 7 — [افتح المثال](https://stevekinney.com/generated/playgrounds/21eebe3e49cc7ed1708fefbd8e44fd90b8513a50d042c9610274c53a5bdb5d8e.html)*
 
@@ -167,11 +167,11 @@ title: "التخطيطات متعددة الأعمدة"
 </div>
 ```
 
-يبيّن هذا المثال عمودًا واحدًا يبدأ بالجوال أولًا، ويُستبدل عند نقاط التوقف `sm` و`md` و`lg`.
+يبيّن هذا المثال عمودًا واحدًا يبدأ بالجوال أولًا، ويُستبدل عند الـ breakpoints `sm` و`md` و`lg`.
 
-## تخصيص إعدادات الأعمدة المتعددة
+## Customizing Multi-column Settings (تخصيص إعدادات الـ multi-column)
 
-تستخدم Tailwind تهيئة قائمة على CSS أولًا عبر التوجيه `@theme`. خصّص عروض الأعمدة المُعرَّفة مسبقًا (`columns-xs` إلى `columns-7xl`) أو أضف عروضًا جديدة بتعريف متغيّرات CSS داخل `@theme`. وهذه تُطابِق نطاق `--container-*`.
+تستخدم Tailwind تهيئة قائمة على CSS أولًا عبر التوجيه `@theme`. خصّص عروض الـ columns المُعرَّفة مسبقًا (`columns-xs` إلى `columns-7xl`) أو أضف عروضًا جديدة بتعريف CSS variables داخل `@theme`. وهذه تُطابِق نطاق `--container-*`.
 
 ```css
 /* In your main CSS file */
@@ -189,20 +189,20 @@ title: "التخطيطات متعددة الأعمدة"
 }
 ```
 
-ستصبح أداة `columns-8xl` الجديدة متاحة، وسيستخدم `columns-sm` القيمة المحدّثة. واستخدم `--article-column-width` مع `columns-[var(--article-column-width)]`.
+ستصبح utility الـ `columns-8xl` الجديدة متاحة، وسيستخدم `columns-sm` القيمة المحدّثة. واستخدم `--article-column-width` مع `columns-[var(--article-column-width)]`.
 
 استبدل القيم الافتراضية أو عطّلها بضبطها على `initial` داخل `@theme`.
 
-## تحسينات Tailwind 4
+## Tailwind 4 Enhancements (تحسينات Tailwind 4)
 
-تستفيد أدوات الأعمدة المتعددة من تحسينات Tailwind 4:
+تستفيد utilities الـ multi-column من تحسينات Tailwind 4:
 
 - يقدّم محرّك Oxide المبنيّ على Rust عمليات بناء أسرع.
 - يجعل اكتشاف المحتوى بلا إعداد العملية أكثر بساطة.
 - التهيئة القائمة على CSS أولًا عبر `@theme` أكثر أصالة.
 
-- القيم العشوائية لمتغيّرات CSS تستخدم أحيانًا صيغة `-(...)`، مع بقاء `[<value>]` هي الأساسية.
+- الـ arbitrary values لـ CSS variables تستخدم أحيانًا صيغة `-(...)`، مع بقاء `[<value>]` هي الأساسية.
 
-## الخاتمة
+## Conclusion (الخاتمة)
 
-يبسّط Tailwind CSS التخطيطات متعددة الأعمدة المستجيبة عبر أدوات `columns` و`gap`. وهو يدعم الأعمدة الثابتة أو القائمة على العرض والتعديلات المستجيبة. وتوفّر القيم العشوائية والتهيئة القائمة على CSS أولًا في Tailwind 4 مرونة إضافية.
+يبسّط Tailwind CSS الـ multi-column layouts المستجيبة عبر utilities `columns` و`gap`. وهو يدعم الـ columns الثابتة أو القائمة على العرض والتعديلات المستجيبة. وتوفّر الـ arbitrary values والتهيئة القائمة على CSS أولًا في Tailwind 4 مرونة إضافية.
