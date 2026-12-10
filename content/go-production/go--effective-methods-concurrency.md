@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=pstmrHZeJd4&t=2414s"
 ---
 
-## ترتيب التهيئة
+## Initialisation order (ترتيب التهيئة)
 
 قبل أن يعمل أي شيء في برنامج Go، يحدث ترتيب محدّد: تُهيَّأ الحزم المستوردة أولًا بحسب تسلسل اعتمادياتها، ثم تُقيَّم متغيّرات مستوى الحزمة، ثم تُنفَّذ دوال `init`. وكل ملف يمكن أن يملك `init` خاصة به، وتُستدعى قبل أي شيء في ذلك الملف.
 
@@ -20,7 +20,7 @@ func init() {
 
 هذا الترتيب يفسّر خطأً شائعًا: من يظن أن `init` تعمل قبل المتغيّرات العامة، فيقرأ في `init` متغيّرًا لم يُقيَّم بعد. القاعدة: المتغيّرات أولًا، ثم `init`. ويُستخدم `init` عادةً لتسجيل نوع في مصنع، أو ضبط إعدادات، أو التحقق من شرط لا يمكن التحقق منه في تعريف متغيّر.
 
-## المعرّف الفارغ
+## The blank identifier (المعرّف الفارغ)
 
 المترجم يرفض متغيّرًا مُصرَّحًا لا يُستخدم. وحين تريد تجاهل قيمة صريحةً، استخدم `_`:
 
@@ -36,7 +36,7 @@ import _ "github.com/lib/pq"
 
 هذا السطر لا يجلب أسماء إلى ملفك، لكنه ينفّذ `init` الحزمة، وهو ما تحتاجه لتسجيل السائق.
 
-## فحص الواجهة وقت الترجمة
+## Checking an interface at compile time (فحص الواجهة وقت الترجمة)
 
 للتأكد من أن نوعًا يُحقّق واجهة، تُكتب جملة تصريح فارغة:
 
@@ -46,7 +46,7 @@ var _ io.Writer = (*File)(nil)
 
 إن توقّف `*File` عن تحقيق `io.Writer`، صار هذا السطر خطأ ترجمة، لا خطأ يظهر في أول استخدام. هذه الجملة تظهر في كل مشروع Go ناضج تقريبًا.
 
-## التضمين بدل الوراثة
+## Embedding instead of inheritance (التضمين بدل الوراثة)
 
 ```go
 type Logger struct{ prefix string }
@@ -75,7 +75,7 @@ defer func() {
 
 وهذا هو الاستخدام الصحيح: حماية حدود النظام، مثل معالج HTTP، حتى لا يُسقط خطأ في طلب واحد الخادم كله. أما داخل منطق العمل فالخطأ يُعاد كقيمة، لا يُرفع كـ `panic`. والقاعدة التي يكرّرها مجتمع Go: `panic` للأخطاء البرمجية التي لا يمكن الاستمرار بعدها، و`error` لكل ما يمكن توقّعه.
 
-## القنوات كقيم
+## Channels as values (القنوات كقيم)
 
 القناة نوع، فيمكن أن تحمل قناة:
 
@@ -95,7 +95,7 @@ func worker(in <-chan request) {
 
 ![لقطة من الفيديو: التهيئة والطرائق والتزامن](/images/go-production/effective-methods-concurrency.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Effective GO](https://www.youtube.com/watch?v=pstmrHZeJd4&t=2414s) — أقسام «Initialization and init» و«Blank identifier» و«Interfaces and embedding» و«Concurrency and channels» و«Panic and recover»
 - [Effective Go: The blank identifier](https://go.dev/doc/effective_go#blank) و[Embedding](https://go.dev/doc/effective_go#embedding)

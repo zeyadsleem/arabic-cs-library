@@ -18,7 +18,7 @@ for i, v := range s {
 
 وإن لم تحتج الفهرس استخدم `_`، وإن احتجت الفهرس وحده فاكتب `for i := range s`. وحين لا تحتاج أيًّا منهما، `for range s` تُكرّر العدد نفسه دون قيم.
 
-## القوائم (maps)
+## Maps (القوائم)
 
 القائمة في Go هي جدول تجزئة: مفتاح وقيمة. المفتاح يجب أن يكون قابلًا للمقارنة (منطقيًا: نوع يدعم `==`)، والقيمة أي شيء. والبنية:
 
@@ -38,7 +38,7 @@ m := map[string]Vertex{
 
 والخطأ الذي يقع فيه الجميع مرة واحدة: تصريح قائمة بـ `var` ثم الكتابة فيها. القيمة الصفرية للقائمة `nil`، والكتابة في قائمة `nil` تُسبب `panic: assignment to entry in nil map`. القاعدة: إمّا `make` وإمّا قائمة حرفية. أما القراءة من قائمة `nil` فتعمل وتُعيد القيمة الصفرية، وهذا فرق يفسّر كثيرًا من الأخطاء الغامضة.
 
-## الحذف، وسؤال «هل المفتاح موجود؟»
+## Deletion, and the question of whether the key is there (الحذف، وسؤال «هل المفتاح موجود؟»)
 
 ```go
 delete(m, "answer")
@@ -55,7 +55,7 @@ if ok {
 
 `ok` منطقي يقول إن كان المفتاح موجودًا. وهذه الصيغة مستخدمة في Go أكثر مما تتوقّع: في قراءة القنوات، وفي تأكيد النوع، وفي فحص الأخطاء.
 
-## المرور على القائمة
+## Ranging over a map (المرور على القائمة)
 
 ```go
 for key, value := range m {
@@ -65,7 +65,7 @@ for key, value := range m {
 
 الترتيب **غير ثابت ومقصود**. Go تُعشِّئ ترتيب المرور حتى لا يعتمد أحد على ترتيب لا يضمنه. من يريد ترتيبًا يفرز المفاتيح بنفسه في قطاع ثم يمرّ عليه.
 
-## متى قائمة ومتى بنية
+## When a map and when a struct (متى قائمة ومتى بنية)
 
 الفرق ليس ذوقًا، بل خصائص:
 
@@ -77,7 +77,7 @@ for key, value := range m {
 
 ![لقطة من الفيديو: المرور على القطاعات والقوائم](/images/go-production/range-and-maps.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=11853s) — أقسام «loop over slices» و«maps» و«when to use maps and structs»
 - [A Tour of Go: Range](https://go.dev/tour/moretypes/16) و[Maps](https://go.dev/tour/moretypes/19)
