@@ -1,10 +1,10 @@
 ---
-title: "Chapter 46 Summary Dialogue on Persistence (الفصل 46: حوار ختامي حول الاستمرارية)"
+title: "Chapter 46 Summary Dialogue on Persistence (الفصل 46: حوار: الاستمرارية، خلاصة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 46 Summary Dialogue on Persistence (الفصل 46: حوار ختامي حول الاستمرارية)
+# Chapter 46 Summary Dialogue on Persistence (الفصل 46: حوار: الاستمرارية، خلاصة)
 
 ## Summary Dialogue On Persistence (حوار ختامي حول الاستمرارية)
 
