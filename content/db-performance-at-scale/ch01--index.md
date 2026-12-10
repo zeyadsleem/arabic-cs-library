@@ -4,7 +4,7 @@ lang: ar
 source: https://link.springer.com/book/10.1007/978-1-4842-9711-7
 ---
 
-# A Taste of What You’re Up Against: Two Tales (طعم ما أنت مقبل عليه: حكايتان)
+# A Taste of What You’re Up Against: Two Tales (الفصل 1: طعم ما أنت مقبل عليه: حكايتان)
 
 **Felipe Cardeneti Mendes, Piotr Sarna, Pavel Emelyanov, Cynthia Dunlop**
 
