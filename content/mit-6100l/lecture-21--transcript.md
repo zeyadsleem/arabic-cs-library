@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 21: توقيت البرامج وعدّ العمليات"
 ---
 
-# النص الكامل للمحاضرة 21: توقيت البرامج وعدّ العمليات
+# Full transcript of lecture 21: Timing Programs, Counting Operations (النص الكامل للمحاضرة 21: توقيت البرامج وعدّ العمليات)
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1xvoC1C2Y-utkqO-wB9gc4lhFPNpM5Zjj_transcript.pdf)، [التعليقات النصية الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1xvoC1C2Y-utkqO-wB9gc4lhFPNpM5Zjj_transcript.webvtt).
 

@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 19: الوراثة"
 ---
 
-# النص الكامل للمحاضرة 19: الوراثة
+# Full transcript of lecture 19: Inheritance (النص الكامل للمحاضرة 19: الوراثة)
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1jicSeVbkfCJ6PQAOsX0o52Z998OZwDoD_transcript.pdf)، [فيديو المحاضرة الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/6100l-lecture-19-multi-version-2_360p_16_9.mp4)، [صفحة المقرر](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/).
 

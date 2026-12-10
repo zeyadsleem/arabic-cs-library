@@ -6,7 +6,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 # Chapter 12 Dialogue: Virtual Memory (الفصل 12: حوار: الذاكرة الافتراضية)
 
-## A Dialogue on Memory Virtualization (حوار حول المحاكاة الافتراضية للذاكرة)
+## A Dialogue on Memory Virtualization (حوار حول افتراضية الذاكرة)
 
 **الطالب:** إذًا، هل انتهينا من الافتراضية؟
 
