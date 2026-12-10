@@ -698,5 +698,5 @@ source: "https://stevekinney.com/courses/tailwind/navigation-menu-container-quer
 
 جرّب بناء هذه الصيغ:
 
-1. **تنقّل مسار التنقّل (Breadcrumbs)**: أنشئ مكوّن breadcrumbs ينهار تدريجيًا (يُظهر «Home > … > Current») عندما تضيق الحاوية، باستخدام تقنيات container queries المشابهة.
+1. **Breadcrumb Navigation (مسار التنقّل)**: أنشئ مكوّن breadcrumbs ينهار تدريجيًا (يُظهر «Home > … > Current») عندما تضيق الحاوية، باستخدام تقنيات container queries المشابهة.
 2. **تنقّل بتبويبات**: ابنِ واجهة تبويبات تنتقل من التبويبات الأفقية إلى مُحدِّد منسدل عندما لا يتّسع عرض الحاوية لكل التبويبات، بما يُظهر container queries مع أنماط واجهة مختلفة.

@@ -52,7 +52,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/prebuilt-dev-contain
 - **اتصال Visual Studio Code:**
 يتّصل Visual Studio Code بالحاوية قيد التشغيل.
 - **تثبيت مساحة العمل:**
-يُثبَّت مجلد مشروعك بـ**ربط مباشر** (bind mount) في الحاوية عند `workspaceFolder` (والافتراضي `/workspace`)، بما يضمن تزامن التغييرات بين المضيف والحاوية.
+يُثبَّت مجلد مشروعك بـ**Workspace Mount (ربط مساحة العمل)** (bind mount) في الحاوية عند `workspaceFolder` (والافتراضي `/workspace`)، بما يضمن تزامن التغييرات بين المضيف والحاوية.
 - **تثبيت الإضافات (داخل الحاوية):**
 تُثبَّت الإضافات المدرَجة في `devcontainer.json` تلقائيًا داخل الحاوية.
 - **تطبيق الإعدادات (داخل الحاوية):**
@@ -200,7 +200,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/prebuilt-dev-contain
 
 ### Advanced Capabilities (قدرات متقدّمة)
 
-**عمليات التثبيت المباشر (Bind Mounts):**
+**Bind Mounts (الربط المباشر):**
 
 - ثبّت أدلة المضيف داخل الحاوية.
 - عرّفها في `devcontainer.json` باستخدام خاصية `mounts`: <code><span class="line"><span>{</span></span>

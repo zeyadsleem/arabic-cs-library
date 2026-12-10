@@ -18,8 +18,8 @@ source: "https://stevekinney.com/courses/visual-studio-code/using-dev-containers
 
 #### Configuration Notes for Docker (ملاحظات حول إعداد Docker)
 
-- **تخصيص الموارد (Docker Desktop):** تستهلك حاويات Docker موارد النظام. للحصول على أفضل أداء، وخصوصًا مع الحاويات المعقّدة، فكّر في زيادة الموارد المخصّصة لـ Docker Desktop. يمكنك ضبط المعالج والذاكرة ومساحة القرص من إعدادات Docker Desktop.
-- **مشاركة الملفات (Docker Desktop على Windows):** تأكّد من مشاركة القرص الذي يحتوي على مجلّد مشروعك مع Docker Desktop. يحدث هذا عادةً أثناء تثبيت Docker Desktop أو عبر إعداداته. يتيح ذلك للحاويات الوصول إلى ملفات مشروعك.
+- **Docker Desktop (تخصيص الموارد):** تستهلك حاويات Docker موارد النظام. للحصول على أفضل أداء، وخصوصًا مع الحاويات المعقّدة، فكّر في زيادة الموارد المخصّصة لـ Docker Desktop. يمكنك ضبط المعالج والذاكرة ومساحة القرص من إعدادات Docker Desktop.
+- **Docker Desktop on Windows (مشاركة الملفات):** تأكّد من مشاركة القرص الذي يحتوي على مجلّد مشروعك مع Docker Desktop. يحدث هذا عادةً أثناء تثبيت Docker Desktop أو عبر إعداداته. يتيح ذلك للحاويات الوصول إلى ملفات مشروعك.
 
 ### Remote - Containers Extension (إضافة الحاويات البعيدة Remote Containers)
 

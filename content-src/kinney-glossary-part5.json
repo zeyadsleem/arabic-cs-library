@@ -4,45 +4,9 @@
   "updated": "2026-12-10",
   "terms": [
     {
-      "en": "CSS Anchor Positioning",
-      "ar": "التموضع بالمرساة",
-      "firstPage": "tailwind--building-a-popover",
-      "firstSection": "tailwind"
-    },
-    {
-      "en": "CSS modules",
-      "ar": "وحدات CSS",
-      "firstPage": "tailwind--cva-tailwind",
-      "firstSection": "tailwind"
-    },
-    {
-      "en": "CSS variables",
-      "ar": "متغيّرات CSS",
-      "firstPage": "tailwind--color-mix",
-      "firstSection": "tailwind"
-    },
-    {
-      "en": "ESM",
-      "ar": "وحدات EcmaScript",
-      "firstPage": "testing--differences-between-jest-and-vitest",
-      "firstSection": "testing"
-    },
-    {
-      "en": "HTML5 validation states",
-      "ar": "حالات التحقق في HTML5",
-      "firstPage": "tailwind--has-solutions",
-      "firstSection": "tailwind"
-    },
-    {
-      "en": "ID",
-      "ar": "المعرّف",
-      "firstPage": "tailwind--building-a-popover",
-      "firstSection": "tailwind"
-    },
-    {
-      "en": "TDD",
-      "ar": "التطوير الموجّه بالاختبارات",
-      "firstPage": "testing--authentication-example",
+      "en": "A framework-specific flavor of helper methods",
+      "ar": "نسخة خاصة بإطار معيّن من التوابع المساعدة",
+      "firstPage": "testing--testing-library",
       "firstSection": "testing"
     },
     {
@@ -74,6 +38,12 @@
       "ar": "مرساة",
       "firstPage": "tailwind--building-a-popover",
       "firstSection": "tailwind"
+    },
+    {
+      "en": "API styles",
+      "ar": "أنماط الواجهة",
+      "firstPage": "testing--assert-versus-expect",
+      "firstSection": "testing"
     },
     {
       "en": "arbitrary value",
@@ -208,12 +178,6 @@
       "firstSection": "visual-studio-code"
     },
     {
-      "en": "call recording",
-      "ar": "تسجيل الاستدعاءات",
-      "firstPage": "testing--mocks",
-      "firstSection": "testing"
-    },
-    {
       "en": "call stacks",
       "ar": "مكدّسات الاستدعاء",
       "firstPage": "visual-studio-code--vscode-debugging-basics",
@@ -280,12 +244,6 @@
       "firstSection": "tailwind"
     },
     {
-      "en": "component library",
-      "ar": "مكتبة مكوّنات",
-      "firstPage": "tailwind--tailwind-plugins",
-      "firstSection": "tailwind"
-    },
-    {
       "en": "components",
       "ar": "المكوّنات",
       "firstPage": "tailwind--building-a-blog-layout",
@@ -344,6 +302,24 @@
       "ar": "التحكم",
       "firstPage": "testing--mocking-dependencies",
       "firstSection": "testing"
+    },
+    {
+      "en": "CSS Anchor Positioning",
+      "ar": "التموضع بالمرساة",
+      "firstPage": "tailwind--building-a-popover",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "CSS modules",
+      "ar": "وحدات CSS",
+      "firstPage": "tailwind--cva-tailwind",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "CSS variables",
+      "ar": "متغيّرات CSS",
+      "firstPage": "tailwind--color-mix",
+      "firstSection": "tailwind"
     },
     {
       "en": "custom properties",
@@ -484,6 +460,12 @@
       "firstSection": "testing"
     },
     {
+      "en": "ESM",
+      "ar": "وحدات EcmaScript",
+      "firstPage": "testing--differences-between-jest-and-vitest",
+      "firstSection": "testing"
+    },
+    {
       "en": "event history",
       "ar": "سجل أحداث",
       "firstPage": "testing--asymmetric-matching-example",
@@ -568,12 +550,6 @@
       "firstSection": "tailwind"
     },
     {
-      "en": "framework-specific wrapper",
-      "ar": "نسخة خاصة بإطار معيّن من التوابع المساعدة",
-      "firstPage": "testing--testing-library",
-      "firstSection": "testing"
-    },
-    {
       "en": "function coverage",
       "ar": "تغطية الدوال",
       "firstPage": "testing--code-coverage",
@@ -652,12 +628,6 @@
       "firstSection": "testing"
     },
     {
-      "en": "helper",
-      "ar": "مساعدة",
-      "firstPage": "testing--the-basics",
-      "firstSection": "testing"
-    },
-    {
       "en": "hierarchical organization",
       "ar": "تنظيم هرمي",
       "firstPage": "testing--organizing-and-annotating-tests",
@@ -668,6 +638,18 @@
       "ar": "الخطّافات",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
+    },
+    {
+      "en": "HTML5 validation states",
+      "ar": "حالات التحقق في HTML5",
+      "firstPage": "tailwind--has-solutions",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "ID",
+      "ar": "المعرّف",
+      "firstPage": "tailwind--building-a-popover",
+      "firstSection": "tailwind"
     },
     {
       "en": "implementation",
@@ -703,12 +685,6 @@
       "en": "integration tests",
       "ar": "اختبارات التكامل",
       "firstPage": "testing--index",
-      "firstSection": "testing"
-    },
-    {
-      "en": "interface patterns",
-      "ar": "أنماط الواجهة",
-      "firstPage": "testing--assert-versus-expect",
       "firstSection": "testing"
     },
     {
@@ -988,6 +964,12 @@
       "firstSection": "testing"
     },
     {
+      "en": "Recording Calls",
+      "ar": "تسجيل الاستدعاءات",
+      "firstPage": "testing--mocks",
+      "firstSection": "testing"
+    },
+    {
       "en": "refactor",
       "ar": "أعد هيكلة",
       "firstPage": "testing--basic-math",
@@ -1222,6 +1204,12 @@
       "firstSection": "visual-studio-code"
     },
     {
+      "en": "TDD",
+      "ar": "التطوير الموجّه بالاختبارات",
+      "firstPage": "testing--authentication-example",
+      "firstSection": "testing"
+    },
+    {
       "en": "teardown",
       "ar": "التفكيك",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
@@ -1414,7 +1402,7 @@
       "firstSection": "testing"
     },
     {
-      "en": "versatility",
+      "en": "Versatile",
       "ar": "متعددة الاستخدامات",
       "firstPage": "testing--mocks",
       "firstSection": "testing"
