@@ -490,6 +490,12 @@
       "firstSection": "4.3"
     },
     {
+      "en": "end-to-end argument",
+      "ar": "حجّة الطرف إلى الطرف",
+      "firstPage": "dist-intro--index",
+      "firstSection": "48.6"
+    },
+    {
       "en": "entry point",
       "ar": "نقطة الدخول",
       "firstPage": "cpu-intro--index",
@@ -1511,6 +1517,12 @@
       "firstSection": "2.5"
     },
     {
+      "en": "remote procedure call (RPC)",
+      "ar": "استدعاء الإجراء البعيد",
+      "firstPage": "dist-intro--index",
+      "firstSection": "48.5"
+    },
+    {
       "en": "replacement policy",
       "ar": "سياسة الإحلال",
       "firstPage": "vm-tlbs--index",
@@ -1781,6 +1793,12 @@
       "firstSection": "38.4"
     },
     {
+      "en": "stub",
+      "ar": "وكيل",
+      "firstPage": "dist-intro--index",
+      "firstSection": "48.5"
+    },
+    {
       "en": "superblock",
       "ar": "الكتلة العليا",
       "firstPage": "file-implementation--index",
@@ -1917,6 +1935,12 @@
       "ar": "مقايضة الزمن بالمساحة",
       "firstPage": "vm-smalltables--index",
       "firstSection": "20.3"
+    },
+    {
+      "en": "timeout",
+      "ar": "المهلة",
+      "firstPage": "dist-intro--index",
+      "firstSection": "48.3"
     },
     {
       "en": "timer device",
