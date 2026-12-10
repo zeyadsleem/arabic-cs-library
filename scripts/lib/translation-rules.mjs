@@ -183,9 +183,12 @@ export const untranslatedLines = (markdown) => {
     // half too ("(تهيئة CORS على HTTP API)"). Those tokens are the term, not
     // untranslated English, so they are set aside before the line is measured.
     const measured = HEADING_LINE.test(line) ? withoutSharedHeadingTerms(line) : line;
+    const heading = HEADING_LINE.test(line);
+    // A heading is a handful of words, so a word count says nothing about it: a
+    // heading with one English word and one Arabic word is translated. The
+    // letter ratio is the test that fits it, so headings get no word floor.
     const words = measured.split(/\s+/).filter((token) => LATIN_WORD.test(token));
-    const threshold = HEADING_LINE.test(line) ? UNTRANSLATED_HEADING_MINIMUM_WORDS : UNTRANSLATED_MINIMUM_WORDS;
-    if (words.length < threshold) continue;
+    if (!heading && words.length < UNTRANSLATED_MINIMUM_WORDS) continue;
     const arabic = (measured.match(/[\u0621-\u064A]/g) || []).length;
     const latin = (measured.match(/[A-Za-z]/g) || []).length;
     if (arabic + latin === 0 || arabic / (arabic + latin) >= UNTRANSLATED_ARABIC_SHARE) continue;
