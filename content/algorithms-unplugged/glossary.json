@@ -4,6 +4,16 @@
   "updated": "2026-12-10",
   "terms": [
     {
+<<<<<<< ours
+=======
+      "en": "Quicksort",
+      "ar": "الترتيب السريع",
+      "firstPage": "ch03_fast_sorting--index",
+      "firstSection": "3",
+      "note": "the page glosses it as (Quicksort), capitalised as the book does"
+    },
+    {
+>>>>>>> theirs
       "en": "array",
       "ar": "مصفوفة",
       "firstPage": "ch01_binary_search--index",
@@ -18,6 +28,30 @@
       "note": "the page glosses it inline as (binary search)"
     },
     {
+<<<<<<< ours
+=======
+      "en": "divide-and-conquer",
+      "ar": "فرق تسد",
+      "firstPage": "ch03_fast_sorting--index",
+      "firstSection": "3",
+      "note": "the page glosses it inline as (divide-and-conquer)"
+    },
+    {
+      "en": "insertion sort",
+      "ar": "الترتيب بالإدراج",
+      "firstPage": "ch02_insertion_sort--index",
+      "firstSection": "2",
+      "note": "derived, the page carries no English gloss for it"
+    },
+    {
+      "en": "pivot",
+      "ar": "المحور",
+      "firstPage": "ch03_fast_sorting--index",
+      "firstSection": "3",
+      "note": "the page glosses it inline as (pivot), with the article"
+    },
+    {
+>>>>>>> theirs
       "en": "recursion",
       "ar": "التعاود",
       "firstPage": "ch01_binary_search--index",
@@ -30,6 +64,16 @@
       "firstPage": "ch01_binary_search--index",
       "firstSection": "1",
       "note": "the page glosses it as (sequential search) and gives البحث الخطي (linear search) as the other name in the same paragraph"
+<<<<<<< ours
+=======
+    },
+    {
+      "en": "tree",
+      "ar": "شجرة",
+      "firstPage": "ch03_fast_sorting--index",
+      "firstSection": "3",
+      "note": "the page glosses it inline as (tree)"
+>>>>>>> theirs
     }
   ]
 }
