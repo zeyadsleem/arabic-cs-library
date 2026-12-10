@@ -157,7 +157,7 @@ class Coordinate(object):
     #define attributes here
 ```
 
-- مشابهة لـ `def`: **indentation (شفّر الكود)** لتبيّن أيّ الجمل تنتمي إلى تعريف الصنف
+- مشابهة لـ `def`: **indentation (المسافات البادئة)** لتبيّن أيّ الجمل تنتمي إلى تعريف الصنف
 - كلمة `object` تعني أنّ `Coordinate` هو كائن في Python وأنّه يرث كل سماته (سنرى ذلك في محاضرات لاحقة)
 
 ## Slide 13: **what are attributes? (ما هي السمات؟)**
