@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/cursor-environment-configuration",
+  "title": "تهيئة بيئة Cursor",
+  "version": 1,
+  "questions": [
+    {
+      "id": "env-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملف المستخدم لتهيئة بيئة Cursor السحابية؟",
+      "options": [
+        "`.cursor/environment.json`",
+        "`.cursor/rules`",
+        "`package.json`",
+        "`.env.example`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم `.cursor/environment.json` للتهيئة الخاصة بالسحابة.»"
+    },
+    {
+      "id": "env-local",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث إذا اعتمدت التهيئة على حاسوبك المحمول؟",
+      "options": [
+        "يفشل وكيل السحابة أو يختلق حلًا ملتويًا",
+        "يعمل أسرع",
+        "يزداد السياق",
+        "تُلغى الصلاحيات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وإذا اعتمدت التهيئة على حاسوبك المحمول، فسيفشل وكيل السحابة أو يختلق حلًا ملتويًا.»"
+    }
+  ]
+}

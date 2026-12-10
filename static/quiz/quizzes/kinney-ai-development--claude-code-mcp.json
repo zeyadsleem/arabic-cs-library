@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/claude-code-mcp",
+  "title": "استخدام خوادم MCP",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mcp-project",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يمكن أن تسكن الخوادم ذات النطاق المشروع؟",
+      "options": [
+        "في `.mcp.json`",
+        "في `package.json`",
+        "في `.env`",
+        "في `CLAUDE.md` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن أن تسكن الخوادم ذات النطاق المشروع في `.mcp.json`.»"
+    },
+    {
+      "id": "mcp-transports",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الناقلات التي يدعمها Claude Code؟",
+      "options": [
+        "`stdio` و HTTP و SSE",
+        "`stdio` فقط",
+        "WebSocket فقط",
+        "gRPC فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يدعم Claude Code ناقلات `stdio` و HTTP و SSE.»"
+    }
+  ]
+}

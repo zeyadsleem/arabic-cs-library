@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/planning-and-task-contracts",
+  "title": "التخطيط وعقود المهام",
+  "version": 1,
+  "questions": [
+    {
+      "id": "plan-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تُطوى الحالة المتحقَّق منها إلى `plan.md`؟",
+      "options": [
+        "بعد أن تنجح",
+        "قبل البدء",
+        "بعد النشر",
+        "عند فشل الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولا تطوِ الحالة المتحقَّق منها إلى `plan.md` إلا بعد أن تنجح.»"
+    },
+    {
+      "id": "plan-spec",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مخرَج التخطيط المذكور؟",
+      "options": [
+        "ملف `SPEC.md` واحد قائم بذاته",
+        "قائمة مهام طويلة",
+        "فرع جديد",
+        "طلب سحب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والمخرَج ملف `SPEC.md` واحد قائم بذاته، فيه الملفات والواجهات المعنية، وقائمة صريحة بما هو خارج النطاق، وخطوة تحقّق من الطرف إلى الطرف.»"
+    }
+  ]
+}

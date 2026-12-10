@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/patterns-for-running-unattended-work",
+  "title": "تشغيل العمل بلا إشراف",
+  "version": 1,
+  "questions": [
+    {
+      "id": "unatt-budget",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يحدّ تشغيلة واحدة في نمط الطباعة؟",
+      "options": [
+        "`--max-budget-usd`",
+        "`--max-turns`",
+        "`--sandbox`",
+        "`--ephemeral`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحدّ `--max-budget-usd` من تشغيلة واحدة في نمط الطباعة (`claude -p`، تشغيل واحد غير تفاعلي).»"
+    },
+    {
+      "id": "unatt-weak",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تنتج الحلقة بلا إشراف مع فحص إنجاز ضعيف؟",
+      "options": [
+        "عملًا خاطئًا واثقًا بسرعة أكبر",
+        "توفيرًا للوقت",
+        "تحسينًا للاختبارات",
+        "توفيرًا للميزانية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فالحلقة بلا إشراف مع فحص «إنجاز» ضعيف لا توفر وقتك، بل تنتج عملًا خاطئًا واثقًا بسرعة أكبر.»"
+    }
+  ]
+}

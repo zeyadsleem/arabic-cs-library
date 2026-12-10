@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/caching-and-cost",
+  "title": "التخزين المؤقت للطلبات والكلفة (Prompt Caching and Cost)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cache-hour",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تكلّف كتابات الساعة مقارنةً بذاكرة الخمس دقائق؟",
+      "options": [
+        "نحو 1.25 ضعف",
+        "الضعف",
+        "أربعة أضعاف",
+        "لا فرق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نحو 1.25 ضعف لذاكرة الخمس دقائق، وضعفان لذاكرة الساعة.»"
+    },
+    {
+      "id": "cache-ttl",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل ضبط `subagentPromptCacheTtl` على `1h`؟",
+      "options": [
+        "يمدّد مدة الذاكرة مع أن كتابات الساعة تكلّف أكثر",
+        "يُلغي الذاكرة",
+        "يقلّل التكلفة دائمًا",
+        "يعطّل الوكلاء الفرعيين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وضبط `subagentPromptCacheTtl` على `1h` في إعدادات Claude Code يمدّد كل ذلك، رغم الاسم، وإن كانت كتابات الساعة تكلّف أكثر.»"
+    }
+  ]
+}

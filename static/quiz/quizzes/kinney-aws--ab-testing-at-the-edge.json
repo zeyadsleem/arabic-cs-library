@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/ab-testing-at-the-edge",
+  "title": "اختبار A/B على الحافة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ab-maxage",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أيّ مدة يساوي `Max-Age=2592000`؟",
+      "options": [
+        "30 يومًا",
+        "30 ساعة",
+        "30 دقيقة",
+        "سنة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«`Max-Age=2592000` يساوي 30 يومًا.»"
+    },
+    {
+      "id": "ab-zero",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يخبر `Max-Age=0` المتصفح؟",
+      "options": [
+        "بحذف ملف تعريف الارتباط",
+        "بإبقائه للأبد",
+        "بتجاهل الرأس",
+        "بإعادة التوجيه"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ضبط `Max-Age=0` يخبر المتصفح بحذف ملف تعريف الارتباط.»"
+    }
+  ]
+}

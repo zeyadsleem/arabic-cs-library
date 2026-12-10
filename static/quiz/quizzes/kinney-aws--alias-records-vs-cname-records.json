@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/alias-records-vs-cname-records",
+  "title": "سجلات Alias مقابل سجلات CNAME",
+  "version": 1,
+  "questions": [
+    {
+      "id": "alias-zone",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما معرّف النطاق المستضاف الذي تستخدمه كل توزيعات CloudFront؟",
+      "options": [
+        "`Z2FDTNDATAQYW2`",
+        "`Z1D633PJN98FT9`",
+        "`Z2FDTNDATAQYW3`",
+        "لا معرّف ثابت"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم معرّف النطاق المستضاف `Z2FDTNDATAQYW2` لكل التوزيعات.»"
+    },
+    {
+      "id": "alias-health",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يحدده علم `EvaluateTargetHealth`؟",
+      "options": [
+        "ما إذا كانت Route 53 تعتبر الهدف سليمًا قبل إعادة السجل",
+        "نوع السجل",
+        "مدة التخزين المؤقت",
+        "منطقة التوزيع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فيحدد علم `EvaluateTargetHealth` ما إذا كانت Route 53 تعتبر الهدف سليمًا قبل إعادة السجل.»"
+    }
+  ]
+}
