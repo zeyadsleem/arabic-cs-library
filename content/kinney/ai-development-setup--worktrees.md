@@ -8,9 +8,9 @@ source: "https://stevekinney.com/courses/ai-development-setup/worktrees"
 
 ذلك الإصلاح أضيق مما يبدو. فأشجار العمل تقلّل تصادمات الملفات. لكنها *لا* تعزل الخدمات ولا المنافذ ولا قواعد البيانات ولا الأسرار ولا القرارات. وتلك الثغرة، بفارق كبير، أكبر مصدر لإرباك الوكلاء عندي: فقد رفض حارس أشجار العمل لديّ، وهو [خُطّاف](https://stevekinney.com/courses/ai-development-setup/hooks) يمنع الأوامر التي قد تخرج من شجرة عمل الوكيل، 465 منها في شهرين.
 
-## ما هو مشترك وما ليس كذلك
+## What’s shared and what isn’t (ما هو مشترك وما ليس كذلك)
 
-| منفصل لكل شجرة عمل | مشترك بينها جميعًا |
+| Separate per worktree (منفصل لكل شجرة عمل) | Shared (مشترك بينها جميعًا) |
 | --- | --- |
 | ملفات العمل | الإيداعات والفروع والوسوم |
 | الفهرس | المخبأ (stash) وإعداد Git وخطافات Git |
@@ -19,24 +19,24 @@ source: "https://stevekinney.com/courses/ai-development-setup/worktrees"
 
 وبعض النتائج المترتبة:
 
-- **الفرع ينتمي إلى شجرة عمل واحدة**: يرفض Git إخراج الفرع نفسه مرتين. وذلك إشارة ملكية، لا إزعاج.
-- **`.git` ملف في شجرة عمل مرتبطة**: ينبغي للسكربتات أن تسأل Git بـ `git rev-parse --show-toplevel` أو `--git-common-dir` بدلًا من افتراض أن `.git` مجلد.
-- **المخبأ مشترك**: الأتمتة التي تُفرِّغ `stash@{0}` قد تفرّغ عمل شجرة عمل أخرى.
-- **`git config --local` يغيّر كل شجرة عمل**: إذ ثمة ملف إعداد واحد للمستودع.
+- **A branch belongs to one worktree (الفرع ينتمي إلى شجرة عمل واحدة)**: يرفض Git إخراج الفرع نفسه مرتين. وذلك إشارة ملكية، لا إزعاج.
+- **`.git` is a file in a linked worktree (`.git` ملف في شجرة عمل مرتبطة)**: ينبغي للسكربتات أن تسأل Git بـ `git rev-parse --show-toplevel` أو `--git-common-dir` بدلًا من افتراض أن `.git` مجلد.
+- **The stash is shared (المخبأ مشترك)**: الأتمتة التي تُفرِّغ `stash@{0}` قد تفرّغ عمل شجرة عمل أخرى.
+- **`git config --local` changes every worktree (`git config --local` يغيّر كل شجرة عمل)**: إذ ثمة ملف إعداد واحد للمستودع.
 
 يتولّى Git حدًّا واحدًا فقط عنك: من يعدّل أيّ الملفات. أما المنافذ وقواعد البيانات ودمج التغييرات من جديد وتقرير متى تكون شجرة العمل آمنة للحذف، فهي مهمتك.
 
-## أمور ستؤذيك {#things-that-will-bite-you}
+## Things that will bite you (أمور ستؤذيك) {#things-that-will-bite-you}
 
-- **القاعدة ليست ما تظن**: `isolation: worktree` (وهو الإعداد الذي يمنح وكيلًا فرعيًا شجرة عمل خاصة) ينشئ شجرة العمل من الفرع الافتراضي لمستودعك، لا من الإيداع الذي عليه جلستك. والعمل غير المُودَع وغير المدفوع لا ينتقل أبدًا. فأودِع الأساس *و*اضبط `worktree.baseRef` على `"head"` في إعدادات Claude Code.
-- **فرق الوكلاء تتجاهل `isolation`**: لا تفترض أن [الزملاء](https://stevekinney.com/courses/ai-development-setup/agent-teams) معزولون عن بعضهم.
-- **نسخة العمل الجديدة ليست بيئة جاهزة**: الملفات المتجاهَلة لا تأتي معها. فثبّت الاعتمادات لكل شجرة عمل، واسرد الملفات المتجاهَلة التي تحتاج نسخها (مثل `.env`) في `.worktreeinclude`، وهو ملف Claude Code في جذر المستودع. ونفّذ فحص المشروع الخاص قبل أن يعدّل أحد أي شيء.
-- **النجاح مقابل الخادم الخطأ**: سيشغّل `reuseExistingServer` في [Playwright](https://playwright.dev/) اختباراتك بسرور تطوير من شجرة عمل *مختلفة* عن طيب خاطر. ومنافذ المضيف الثابتة في [Docker Compose](https://docs.docker.com/compose/) تتصادم بالطريقة نفسها، وملف `.env` منسوخ يوجّه كل شجرة عمل إلى قاعدة البيانات نفسها.
-- **امنح كل مهمة مواردها الخاصة**: منفذًا، وقاعدة بيانات، واسم مشروع Compose، وسياق متصفح. وسلسل عمليات البناء المكلفة خلف قفل. وشارك ذاكرة التنزيل المؤقتة، لكن لا تُنشئ رابطًا رمزيًا لـ `node_modules` أبدًا.
+- **The base isn’t what you think (القاعدة ليست ما تظن)**: `isolation: worktree` (وهو الإعداد الذي يمنح وكيلًا فرعيًا شجرة عمل خاصة) ينشئ شجرة العمل من الفرع الافتراضي لمستودعك، لا من الإيداع الذي عليه جلستك. والعمل غير المُودَع وغير المدفوع لا ينتقل أبدًا. فأودِع الأساس *و*اضبط `worktree.baseRef` على `"head"` في إعدادات Claude Code.
+- **Agent teams ignore `isolation` (فرق الوكلاء تتجاهل `isolation`)**: لا تفترض أن [الزملاء](https://stevekinney.com/courses/ai-development-setup/agent-teams) معزولون عن بعضهم.
+- **A fresh checkout isn’t a ready environment (نسخة العمل الجديدة ليست بيئة جاهزة)**: الملفات المتجاهَلة لا تأتي معها. فثبّت الاعتمادات لكل شجرة عمل، واسرد الملفات المتجاهَلة التي تحتاج نسخها (مثل `.env`) في `.worktreeinclude`، وهو ملف Claude Code في جذر المستودع. ونفّذ فحص المشروع الخاص قبل أن يعدّل أحد أي شيء.
+- **Passing against the wrong server (النجاح مقابل الخادم الخطأ)**: سيشغّل `reuseExistingServer` في [Playwright](https://playwright.dev/) اختباراتك بسرور تطوير من شجرة عمل *مختلفة* عن طيب خاطر. ومنافذ المضيف الثابتة في [Docker Compose](https://docs.docker.com/compose/) تتصادم بالطريقة نفسها، وملف `.env` منسوخ يوجّه كل شجرة عمل إلى قاعدة البيانات نفسها.
+- **Give each task its own resources (امنح كل مهمة مواردها الخاصة)**: منفذًا، وقاعدة بيانات، واسم مشروع Compose، وسياق متصفح. وسلسل عمليات البناء المكلفة خلف قفل. وشارك ذاكرة التنزيل المؤقتة، لكن لا تُنشئ رابطًا رمزيًا لـ `node_modules` أبدًا.
 
 اكتب اختبار عزل سلبيًا واحدًا: علامة تُنشأ في شجرة العمل A يجب أن تكون غير مرئية من شجرة العمل B.
 
-## أشجار العمل والوكلاء المتوازون {#worktrees-and-parallel-agents}
+## Worktrees and parallel agents (أشجار العمل والوكلاء المتوازون) {#worktrees-and-parallel-agents}
 
 لكل من [Claude Code](https://code.claude.com/docs/en/overview) و[Codex](https://developers.openai.com/codex) و[Cursor](https://cursor.com/) و[GitHub Copilot](https://github.com/features/copilot) أوضاع أشجار عمل. وهي تختلف في أين تعيش أشجار العمل، وعمّا تستند إليه، وكيف يعمل التنظيف، فتفقّد الإعدادات الافتراضية لأداتك قبل أن تثق بها.
 
@@ -46,14 +46,14 @@ source: "https://stevekinney.com/courses/ai-development-setup/worktrees"
 
 تقترح Anthropic [ثلاث إلى خمس جلسات متوازية](https://support.claude.com/en/articles/14554000-claude-code-power-user-tips). لكن الحد الحقيقي ليس Git. بل هو مقدار ما تستطيع مراجعته، للأسباب المشروحة في [أنت مكوّن حسّاس للحمل](https://stevekinney.com/courses/ai-development-setup/verification-and-evidence#you-are-a-load-sensitive-component).
 
-## التنظيف قرار ملكية
+## Cleanup is an ownership decision (التنظيف قرار ملكية)
 
 حذف شجرة عمل يبدو كترتيب البيت. لكنه في الحقيقة حكم بأن لا أحد ما زال يحتاج ما فيها.
 
-- **القِدَم ليس دليل هجران**: يخبرك `git rev-list --count HEAD --not --remotes` ما إذا كانت لشجرة العمل إيداعات لا توجد في مكان آخر. فإن كانت متسخة أو غير مدفوعة فلا تحذفها.
-- **حالة `git status` نظيفة ليست آمنة أيضًا**: فـ `git worktree remove` يحذف الملفات المتجاهَلة، مثل قاعدة بيانات SQLite محلية، دون سؤال.
-- **عمليات دمج الضغط (squash) تكذب**: يقول `git merge-base --is-ancestor` إن العمل لم يصل قط، لأن الإيداعات الأصلية لا تصير أسلافًا لـ `main` أبدًا.
-- **دع النموذج يصنّف، ودع سكربتًا يحذف**: النموذج جيد في فرز أشجار العمل إلى «منتهية بوضوح» و«اسأل إنسانًا». وينبغي أن يتولّى `rm` سكربت يعمل افتراضيًا بوضع المحاكاة (dry-run) وقد قرأته.
+- **Age is not evidence of abandonment (القِدَم ليس دليل هجران)**: يخبرك `git rev-list --count HEAD --not --remotes` ما إذا كانت لشجرة العمل إيداعات لا توجد في مكان آخر. فإن كانت متسخة أو غير مدفوعة فلا تحذفها.
+- **A clean `git status` isn’t safe either (حالة `git status` نظيفة ليست آمنة أيضًا)**: فـ `git worktree remove` يحذف الملفات المتجاهَلة، مثل قاعدة بيانات SQLite محلية، دون سؤال.
+- **Squash merges lie (عمليات دمج الضغط تكذب)**: يقول `git merge-base --is-ancestor` إن العمل لم يصل قط، لأن الإيداعات الأصلية لا تصير أسلافًا لـ `main` أبدًا.
+- **Let the model classify, and let a script delete (دع النموذج يصنّف، ودع سكربتًا يحذف)**: النموذج جيد في فرز أشجار العمل إلى «منتهية بوضوح» و«اسأل إنسانًا». وينبغي أن يتولّى `rm` سكربت يعمل افتراضيًا بوضع المحاكاة (dry-run) وقد قرأته.
 
 الترتيب الآمن: أوقف عمليات المهمة وتفقّد الحالة، بما فيها الملفات المتجاهَلة. وتأكّد أن العمل وصل، أو احفظه برفع أو [`git bundle`](https://git-scm.com/docs/git-bundle)، وانسخ أي ملفات متجاهَلة تحتاجها. ثم نفّذ `git worktree remove` *بدون* `--force`، ونفّذ `git branch -d` كخطوة منفصلة. ولا تنفّذ `rm -rf` على شجرة عمل ولا تعِد تسمية مجلدها يدويًا أبدًا: استخدم `git worktree move`، و`git worktree list --porcelain -z` حين يحتاج سكربت إلى قراءة القائمة.
 

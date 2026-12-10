@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/patterns-for-runni
 
 وهي تفترض أن أنماط [إثبات أنه ينجح](https://stevekinney.com/courses/ai-development-setup/patterns-for-proving-it-works) قائمة. فالحلقة بلا إشراف مع فحص «إنجاز» ضعيف لا توفر وقتك، بل تنتج عملًا خاطئًا واثقًا بسرعة أكبر.
 
-## حلقة Ralph
+## Ralph loop (حلقة Ralph)
 
 **ما هو:** ابدأ وكيلًا جديدًا، وأعطه مهمة صغيرة واحدة، وأبقِ كل التقدّم على القرص، ثم افحص النتيجة، وكرّر حتى يقول فحص خارجي إن العمل انتهى أو تنفد الميزانية.
 
@@ -20,16 +20,16 @@ source: "https://stevekinney.com/courses/ai-development-setup/patterns-for-runni
 
 وعندما يحتاج الفحص الخارجي إلى حكم، يستطيع [حَكَم](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#referee) أن يقرر عند نهاية كل دورة. و[مهارة تهيئة المشروع](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#project-initializer) تهيّئ قائمة الميزات وملف التقدّم الذي تقرؤه كل دورة أولًا، و[مهارة تسليم الجلسة](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#session-handoff) تكتب المدخل الذي تتركه كل دورة.
 
-## قاطع الدائرة {#circuit-breaker}
+## Circuit breaker (قاطع الدائرة) {#circuit-breaker}
 
 **ما هو:** حُدّ كل حلقة بشيء لا يتحكم به الوكيل: عدد تكرارات، أو مبلغ بالدولار، أو حدّ زمني، أو انعدام تقدّم.
 
 **كيف يعمل:** هناك أربعة أنواع، وهي تفشل بطرق مختلفة، لذا تستخدم الإعدادات الجدّية أكثر من واحد.
 
-- **العدّ**: توقف بعد *n* تكرار أو دور. وهو الأبسط والأهم. ويسمّي [إضافة Ralph](https://github.com/anthropics/claude-code/blob/main/plugins/ralph-wiggum/README.md) من Anthropic العدّاد `--max-iterations` آلية أمانك الأساسية، قبل فحص الإنجاز.
-- **الإنفاق**: توقف عند حدّ دولاري. فتكلفة التكرارات تتفاوت تفاوتًا واسعًا، لذا لا يحدّ حدّ العدّ من الفاتورة. وفي Claude Code، يحدّ `--max-budget-usd` من تشغيلة واحدة في نمط الطباعة (`claude -p`، تشغيل واحد غير تفاعلي).
-- **الوقت**: توقف عند حدّ زمني فعلي. ويهم ذلك حين تتشارك الحلقة جهازًا أو موعدًا نهائيًا.
-- **التعثّر**: توقف عندما يتوقف مقياس تقدّم، مثل الاختبارات الفاشلة المتبقية أو الميزات المتبقية، عن التحسّن. وهو الأقل شيوعًا والأكثر فائدة، لأنه في مهمة مستحيلة يُطلق قبل حدّ العدّ بوقت طويل.
+- **Count (العدّ)**: توقف بعد *n* تكرار أو دور. وهو الأبسط والأهم. ويسمّي [إضافة Ralph](https://github.com/anthropics/claude-code/blob/main/plugins/ralph-wiggum/README.md) من Anthropic العدّاد `--max-iterations` آلية أمانك الأساسية، قبل فحص الإنجاز.
+- **Spend (الإنفاق)**: توقف عند حدّ دولاري. فتكلفة التكرارات تتفاوت تفاوتًا واسعًا، لذا لا يحدّ حدّ العدّ من الفاتورة. وفي Claude Code، يحدّ `--max-budget-usd` من تشغيلة واحدة في نمط الطباعة (`claude -p`، تشغيل واحد غير تفاعلي).
+- **Time (الوقت)**: توقف عند حدّ زمني فعلي. ويهم ذلك حين تتشارك الحلقة جهازًا أو موعدًا نهائيًا.
+- **Stall (التعثّر)**: توقف عندما يتوقف مقياس تقدّم، مثل الاختبارات الفاشلة المتبقية أو الميزات المتبقية، عن التحسّن. وهو الأقل شيوعًا والأكثر فائدة، لأنه في مهمة مستحيلة يُطلق قبل حدّ العدّ بوقت طويل.
 
 وأيها أُطلق، فعلى الحلقة أن تقول أيها. فـ«انتهى» و«نفدت الأدوار» و«نفد المال» تستدعي ثلاث استجابات مختلفة، ورمز خروج مجرّد لا يستطيع التمييز بينها.
 
@@ -39,7 +39,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/patterns-for-runni
 
 ويغطي [الحدود عليك](https://stevekinney.com/courses/ai-development-setup/goals-and-loops#limits-are-on-you) أي الحدود تفرضها لك Claude Code وأيها عليك أن تبنيه.
 
-## استقلالية ببوابات بشرية {#human-gated-autonomy}
+## Human-gated autonomy (استقلالية ببوابات بشرية) {#human-gated-autonomy}
 
 **ما هو:** ضع البشر عند القرارات القليلة الصعبة التراجع، ودع الصلاحيات والعزل الرملي يتولّيان كل ما عداها.
 
@@ -57,7 +57,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/patterns-for-runni
 
 ويغطي [سلّم الفرض](https://stevekinney.com/courses/ai-development-setup/the-enforcement-ladder) أي حدّ ينتمي إلى أي آلية. وحين يضطر الوكيل إلى قراءة شيء غير موثوق، مثل مشكلة أو صفحة ويب، فاجعل [قارئًا نهِمًا](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#bookworm) بلا أدوات تتصرّف يستخلص الحقائق أولًا. وعند بوابة الخطة، يخبرك [مهندس مبتدئ](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#junior-engineer) بما تتركه الخطة للوكيل ليخمّنه. و[مهارة راعي طلب السحب](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#pull-request-shepherd) مثال جيد على بوابة موضوعة جيدًا: تتعامل مع CI والتعارضات وتعليقات المراجعة بنفسها، وتتوقف عند «جاهز للدمج».
 
-## سرب worktrees متوازٍ {#parallel-worktree-swarm}
+## Parallel worktree swarm (سرب worktrees متوازٍ) {#parallel-worktree-swarm}
 
 **ما هو:** أعطِ كل وكيل [worktree](https://stevekinney.com/courses/ai-development-setup/worktrees) وفرعًا خاصًا به، فيعمل عدة وكلاء في وقت واحد دون تشابك تحريراتهم، ثم ادمج النتائج واحدة تلو الأخرى.
 
