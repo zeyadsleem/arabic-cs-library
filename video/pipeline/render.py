@@ -1,0 +1,90 @@
+# -*- coding: utf-8 -*-
+"""Render a card with headless Chrome, and measure it while it renders.
+
+Chrome is what shapes the Arabic: PIL and ImageMagick do not, and a fallback
+font is silent, so the two things worth checking are that the four families
+actually loaded and that no text runs outside its box. Both are measured on
+the live page and returned with the PNG.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+import subprocess
+
+CHROME = os.environ.get("CHROME", "google-chrome")
+SCALE = 1.25          # render at 2400x1350, downscale to 1080p: keeps type crisp
+STAGE = (1920, 1080)
+
+PROBE_JS = r"""
+<script>
+window.addEventListener('load', async () => {
+  try { await document.fonts.ready; } catch (e) {}
+  const families = ['Reem Kufi', 'IBM Plex Sans Arabic', 'Noto Naskh Arabic', 'IBM Plex Mono'];
+  const fonts = {};
+  for (const f of families) fonts[f] = document.fonts.check('16px "' + f + '"');
+  const overflow = [];
+  const nodes = document.querySelectorAll('h1, .eyebrow, .it .t, .naskh, pre, .head div, .stat .v, .k, .cap, .label, .cbody');
+  nodes.forEach((el) => {
+    const r = el.getBoundingClientRect();
+    const clipped = el.scrollWidth > el.clientWidth + 1;
+    const outside = r.right > 1921 || r.left < -1 || r.bottom > 1081 || r.top < -1;
+    if (clipped || outside) {
+      overflow.push({
+        tag: el.tagName.toLowerCase(),
+        cls: el.className || '',
+        text: (el.textContent || '').trim().slice(0, 60),
+        scrollW: el.scrollWidth, clientW: el.clientWidth,
+        right: Math.round(r.right), bottom: Math.round(r.bottom),
+      });
+    }
+  });
+  document.body.setAttribute('data-probe', JSON.stringify({ fonts, overflow }));
+});
+</script>
+"""
+
+
+def _inject(html: str) -> str:
+    return html.replace("</body>", PROBE_JS + "</body>")
+
+
+def _chrome(args, timeout=90):
+    return subprocess.run(
+        [CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+         *args], capture_output=True, text=True, timeout=timeout)
+
+
+def render(html: str, out_png: str, workdir: str, name: str) -> dict:
+    """Write the card PNG at 2400x1350 and return the probe result."""
+    os.makedirs(workdir, exist_ok=True)
+    if os.path.exists(out_png) and os.path.getsize(out_png) > 20000:
+        return {}          # resumable: the card is already on disk
+    page_path = os.path.join(workdir, f"{name}.html")
+    with open(page_path, "w", encoding="utf-8") as fh:
+        fh.write(_inject(html))
+
+    shot = os.path.join(workdir, f"{name}-raw.png")
+    res = _chrome([f"--force-device-scale-factor={SCALE}",
+                   f"--window-size={STAGE[0]},{STAGE[1]}",
+                   f"--screenshot={shot}", f"file://{page_path}"])
+    if not os.path.exists(shot):
+        raise SystemExit(f"chrome produced no screenshot for {name}: {res.stderr[-400:]}")
+
+    dom = _chrome(["--dump-dom", "--virtual-time-budget=4000", f"file://{page_path}"])
+    match = re.search(r'data-probe="([^"]*)"', dom.stdout)
+    probe = {"fonts": {}, "overflow": []}
+    if match:
+        try:
+            probe = json.loads(match.group(1).replace("&quot;", '"').replace("&amp;", "&"))
+        except json.JSONDecodeError:
+            probe["parse_error"] = True
+
+    out = out_png
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", shot,
+                    "-vf", f"scale={STAGE[0]}:{STAGE[1]}:flags=lanczos",
+                    "-frames:v", "1", out], check=True)
+    os.remove(shot)
+    return probe
