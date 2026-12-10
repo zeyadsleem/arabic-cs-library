@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/multiple-cursors-with-find-and-replace",
+  "title": "المؤشرات المتعددة مع البحث والاستبدال",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mcf-trick",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الطريقة الأنيقة لتحويل نتائج البحث إلى مؤشرات؟",
+      "options": [
+        "استخدام البحث ثم تحديد كل المطابقات",
+        "استخدام المقتطفات",
+        "استخدام المهام",
+        "استخدام الحاويات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وإليك الطريقة الأنيقة لتحويل نتائج بحثك إلى مؤشرات متعددة»"
+    },
+    {
+      "id": "mcf-key",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الاختصار الذي ينشئ مؤشرًا عند كل مطابقة؟",
+      "options": [
+        "Alt+Enter (أو Option+Enter على macOS)",
+        "Ctrl+D",
+        "F2",
+        "Ctrl+Shift+F"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**حدّد كل المطابقات**: من الاختصارات الشائعة **Alt+Enter**»"
+    }
+  ]
+}

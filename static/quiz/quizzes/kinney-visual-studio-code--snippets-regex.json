@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/snippets-regex",
+  "title": "المقتطفات والتعبيرات النمطية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "srg-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي شكل يُحوَّل `hello-world.ts`؟",
+      "options": [
+        "`HELLO_WORLD`",
+        "`helloworld`",
+        "`HelloWorld`",
+        "`hello_world`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بتحويل `hello-world.ts` إلى `HELLO_WORLD»"
+    },
+    {
+      "id": "srg-problem",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما قصور المقتطف الحالي؟",
+      "options": [
+        "يجعل اسم الملف بأحرف كبيرة دون التعامل مع الشرطات",
+        "أنه لا يعمل",
+        "أنه بطيء",
+        "أنه لا يدعم TypeScript"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا **snippet (المقتطف)** حاليًا يجعل اسم الملف كاملًا بأحرف كبيرة فقط دون التعامل مع الشرطات.»"
+    }
+  ]
+}
