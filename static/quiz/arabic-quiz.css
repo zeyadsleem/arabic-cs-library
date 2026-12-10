@@ -6,7 +6,10 @@
  */
 
 .aq {
-  --aq-display: "Reem Kufi", "Noto Kufi Arabic", system-ui, sans-serif;
+  /* The library self-hosts IBM Plex Sans Arabic and Noto Naskh Arabic only,
+     so the display face is the one the rest of the site uses (--font-ui).
+     The pilot sites ship Reem Kufi, which this site does not serve. */
+  --aq-display: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif;
   --aq-ui: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
   --aq-mono: "IBM Plex Mono", ui-monospace, monospace;
   --aq-ink: #171a1f;
