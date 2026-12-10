@@ -2,7 +2,7 @@
 title: "المحدِّدات الزائفة before وafter"
 ---
 
-## الاستخدام الأساسي
+## Basic usage (الاستخدام الأساسي)
 
 أضف البادئة `before:` أو `after:` إلى أي أداة لتنسيق العناصر الزائفة:
 
@@ -12,13 +12,13 @@ title: "المحدِّدات الزائفة before وafter"
 <div class="before:block before:h-px before:bg-gray-300 before:content-['']">Decorated text</div>
 ```
 
-### محتوى فارغ تلقائي
+### Automatic empty content (محتوى فارغ تلقائي)
 
 يضيف Tailwind `content: ''` افتراضيًا عند استخدام هذه الصيغ.
 
-## ضبط المحتوى
+## Setting the content (ضبط المحتوى)
 
-### محتوى نصي
+### Text content (محتوى نصي)
 
 *محتوى نصي — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/40cdfd9e281afc7e6825f83edb3ba4ab1545c8d4d7bdf5073fcc83d35dc0277b.html)*
 
@@ -27,7 +27,7 @@ title: "المحدِّدات الزائفة before وafter"
 <span class="after:text-red-500 after:content-['*']">Required</span>
 ```
 
-### المسافات
+### Whitespace (المسافات)
 
 استخدم الشرطات السفلية (تُحوَّل إلى مسافات):
 
@@ -37,7 +37,7 @@ title: "المحدِّدات الزائفة before وafter"
 <div class="before:content-['Hello_world']"></div>
 ```
 
-### شرطة سفلية حرفية
+### A literal underscore (شرطة سفلية حرفية)
 
 هرّبها بشرطة مائلة عكسية:
 
@@ -47,7 +47,7 @@ title: "المحدِّدات الزائفة before وafter"
 <div class="before:content-['snake\_case']"></div>
 ```
 
-### قيم الخصائص
+### Attribute values (قيم الخصائص)
 
 *قيم الخصائص — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/91ea86dded975987c1c3c4cf9ac7bb35405e64ebb908a7170d7f09cfc9d64907.html)*
 
@@ -55,7 +55,7 @@ title: "المحدِّدات الزائفة before وafter"
 <div data-label="Status" class="before:content-[attr(data-label)]">...</div>
 ```
 
-### متغيّرات CSS
+### CSS variables (متغيّرات CSS)
 
 ```css
 :root {
@@ -69,7 +69,7 @@ title: "المحدِّدات الزائفة before وafter"
 <div class="before:content-[var(--label)]">...</div>
 ```
 
-## متى تستخدم العناصر الزائفة
+## When to use pseudo-elements (متى تستخدم العناصر الزائفة)
 
 **فضّل العناصر الحقيقية** في معظم الحالات:
 
@@ -89,7 +89,7 @@ title: "المحدِّدات الزائفة before وafter"
 - يكون المحتوى زخرفيًا بحتًا
 - تحتاج إلى تجنّب التأثير في تدفق المستند
 
-## قابلية التركيب
+## Composability (قابلية التركيب)
 
 كدّسها مع صيغ أخرى:
 

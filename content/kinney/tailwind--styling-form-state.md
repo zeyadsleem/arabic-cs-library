@@ -14,7 +14,7 @@ source: "https://stevekinney.com/courses/tailwind/styling-form-state"
 />
 ```
 
-### المتغيّرات المتاحة
+### The available variants (المتغيّرات المتاحة)
 
 - `required:`
 - `invalid:` / `valid:`: حالة التحقق من الإدخال.
@@ -29,9 +29,9 @@ source: "https://stevekinney.com/courses/tailwind/styling-form-state"
 - `autofill:`: الحقول التي ملأها المتصفح تلقائيًا.
 - `focus:` / `focus-visible:` / `focus-within:`: [حالات التركيز](https://stevekinney.com/courses/tailwind/focus-states)
 
-## تنسيق عناصر النماذج
+## Styling form elements (تنسيق عناصر النماذج)
 
-### النص النائب
+### Placeholder text (النص النائب)
 
 *النص النائب — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/38798eaa0e52d336bc1fdca80c75f2c4b65c87b885055ccafc761cf4364a6ac7.html)*
 
@@ -42,7 +42,7 @@ source: "https://stevekinney.com/courses/tailwind/styling-form-state"
 />
 ```
 
-### حقول الملفات
+### File inputs (حقول الملفات)
 
 *حقول الملفات — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/8c004bb37631e0b89251744317062fb731a4997b0887625bf92fa40ba3e79967.html)*
 
@@ -53,7 +53,7 @@ source: "https://stevekinney.com/courses/tailwind/styling-form-state"
 />
 ```
 
-### مؤشر النص
+### The caret (مؤشر النص)
 
 *مؤشر النص — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/d570037265e2c7e6bcebd2268f2afe7aa6f76a1b3044cb7fdb25091acda902b3.html)*
 
@@ -61,9 +61,9 @@ source: "https://stevekinney.com/courses/tailwind/styling-form-state"
 <input class="rounded-md bg-white px-3 py-1.5 caret-pink-500 outline-2 outline-slate-400" />
 ```
 
-## أدوات النماذج
+## Form utilities (أدوات النماذج)
 
-### إعادة ضبط أنماط المتصفح
+### Resetting browser styles (إعادة ضبط أنماط المتصفح)
 
 *إعادة ضبط أنماط المتصفح — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/bc42508d7caaf3b69c83459c077888ea695f91c7569beec063a390017853ac25.html)*
 
@@ -78,7 +78,7 @@ source: "https://stevekinney.com/courses/tailwind/styling-form-state"
 </select>
 ```
 
-### التحكم في تحديد النص
+### Controlling text selection (التحكم في تحديد النص)
 
 *التحكم في تحديد النص — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/71fd9217266eb04012e39416eb54582070b292c24c443f4c1bbf95963e95f1b2.html)*
 
@@ -102,7 +102,7 @@ source: "https://stevekinney.com/courses/tailwind/styling-form-state"
 </div>
 ```
 
-### سلوك تغيير الحجم
+### Resize behavior (سلوك تغيير الحجم)
 
 *سلوك تغيير الحجم — المثال 7 — [افتح المثال](https://stevekinney.com/generated/playgrounds/c6c6943f01ced5830d6b5cf4e54c8a607a347f0e17ce9180fdc2c4e8a007b0fc.html)*
 
@@ -127,7 +127,7 @@ source: "https://stevekinney.com/courses/tailwind/styling-form-state"
 </div>
 ```
 
-## تحديثات Tailwind 4
+## Tailwind 4 updates (تحديثات Tailwind 4)
 
 - **تحجيم الحقول:** `field-sizing-content` (نمو تلقائي) أو `field-sizing-fixed`
 - **لون النص النائب:** الآن بعتامة 50% من لون النص (كان gray-400)

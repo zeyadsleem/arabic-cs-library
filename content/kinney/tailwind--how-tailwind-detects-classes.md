@@ -23,7 +23,7 @@ source: "https://stevekinney.com/courses/tailwind/how-tailwind-detects-classes"
 > - استخدم أسماء أصناف ثابتة كاملة
 > - اربط الخصائص بأسماء أصناف كاملة، ولا تبنِها ديناميكيًا
 
-## التسجيل الصريح للمصادر
+## Explicit source registration (التسجيل الصريح للمصادر)
 
 للملفات التي يفوتها الاكتشاف التلقائي (مثل المكتبات الخارجية)، استخدم `@source` لتسجيل المسارات:
 
@@ -47,7 +47,7 @@ source: "https://stevekinney.com/courses/tailwind/how-tailwind-detects-classes"
 
 عطّل الاكتشاف التلقائي: `source(none)`.
 
-## القائمة الآمنة المضمّنة
+## The built-in safelist (القائمة الآمنة المضمّنة)
 
 اجبر توليد أصناف محدّدة باستخدام `@source inline()` (يحلّ محل مصفوفة `safelist` في Tailwind 3):
 

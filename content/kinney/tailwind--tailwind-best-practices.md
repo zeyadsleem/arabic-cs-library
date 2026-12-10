@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/tailwind-best-practices"
 
 اعتبارًا من Tailwind 4 وما بعده، تتبنّى Tailwind بالكامل CSS الحديث — طبقات التسلسل، وألوان OKLCH، واستعلامات الحاويات، ومتغيّرات CSS الأصلية. يبقى الإطار بعيدًا عن طريقك إن حافظت على عقلية الأولوية للأدوات واعتمدت على التهيئة بدلًا من CSS المخصص.
 
-## اعتمد على مكدّس الطبقات
+## Lean on the layer stack (اعتمد على مكدّس الطبقات)
 
 ```
 flowchart TD
@@ -31,7 +31,7 @@ flowchart TD
 >
 > لا تستخدم `!important` على الأدوات أبدًا — أعد النظر في موضع الطبقة.
 
-## هيّئ في CSS، لا في JavaScript
+## Configure in CSS, not JavaScript (هيّئ الإعدادات في ملف الأنماط، لا في شيفرة JavaScript)
 
 صرّح برموز التصميم في كتل `@theme`:
 
@@ -39,18 +39,18 @@ flowchart TD
 - أعد استخدامها عبر جميع الطبقات لتنسيق من مصدر واحد للحقيقة
 - أبقِ التوثيق قريبًا من الشيفرة المستهلِكة؛ لا حاجة إلى تهيئة JavaScript.
 
-## المتغيّرات المتجاوبة والحالية والحاويات
+## Responsive, state, and container variants (المتغيّرات المتجاوبة والحالية والحاويات)
 
 - الجوال أولًا: القاعدة الافتراضية، ثم بادئات `md:` و`lg:`
 - اجمع الحالة والوسائط: `md:hover:bg-primary-600`
 
-## افتراضات إمكانية الوصول
+## Accessibility defaults (افتراضات إمكانية الوصول)
 
 - استخدم `focus-visible:outline-none` بدلًا من `outline-none` لإمكانية الوصول بلوحة المفاتيح
 - مساعدات مدمجة: `sr-only`، `not-sr-only`، `motion-safe:*`، `selection:*`
 - فضّل HTML الدلالي على بهلوانيات ARIA؛ فـ Tailwind ينسّق العناصر، ولا يصلح الدلالات.
 
-## نظافة الأداء
+## Performance hygiene (نظافة الأداء)
 
 - اسرد جميع مسارات القوالب في `content` لأجل tree-shaking
 - استخدم `safelist` للأصناف الديناميكية (ألوان يولّدها المستخدم)
@@ -60,7 +60,7 @@ flowchart TD
 >
 > تعتمد Tailwind 4 على طبقات التسلسل. إن كان عليك دعم أي شيء أقدم من Safari 15.4 أو Chrome 99 أو Firefox 97، فابقَ على Tailwind v3.x.
 
-## راقب المستقبل
+## Watch the future (راقب المستقبل)
 
 جرّب CSS الجديد خلف استعلامات الميزات:
 
