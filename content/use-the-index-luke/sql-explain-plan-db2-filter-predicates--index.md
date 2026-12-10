@@ -1,5 +1,5 @@
 ---
-title: "التمييز بين مُسندات الوصول والترشيح"
+title: "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/db2/filter-predicates
 ---

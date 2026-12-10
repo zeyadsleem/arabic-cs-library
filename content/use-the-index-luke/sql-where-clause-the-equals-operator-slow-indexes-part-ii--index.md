@@ -27,7 +27,7 @@ SELECT first_name, last_name, subsidiary_id, phone_number
 
 وخطة التنفيذ هي:
 
-## Example 2.1 Execution Plan with Revised Primary Key Index (مثال 2.1 خطة تنفيذ مع فهرس المفتاح الأساسي المُنقّح)
+## Example 2.1 Execution Plan with Revised Primary Key Index (مثال 2.1 خطة تنفيذ مع فهرس المفتاح الأساسي المُنقّح) {#ex-plan-revised-pk}
 
 ```
 ---------------------------------------------------------------
@@ -130,7 +130,7 @@ CREATE INDEX emp_name ON employees (last_name)
 
 وباستخدام الفهرس الجديد، يحسب المُحسِّن قيمة تكلفة مقدارها 3:
 
-## Example 2.2 Execution Plan with Dedicated Index (مثال 2.2 خطة تنفيذ مع فهرس مخصّص)
+## Example 2.2 Execution Plan with Dedicated Index (مثال 2.2 خطة تنفيذ مع فهرس مخصّص) {#fig-plan-dedicted-name-index}
 
 ```
 --------------------------------------------------------------

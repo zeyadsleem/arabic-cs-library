@@ -42,7 +42,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 يحمّل الربط بالتجزئة السجلات المرشحة من أحد طرفَي الربط إلى جدول تجزئة، ثم يُفحص مقابل كل صف من الطرف الآخر للربط. انظر أيضاً [«*الربط بالتجزئة*»](/book/use-the-index-luke/sql-join-hash-join-partial-objects/index).
 
-[MSJOIN](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021331.htm)
+[MSJOIN](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021331.htm) {#apa-db2-ops-msjoin}
 
 يجمع ربط الدمج قائمتين مرتَّبتين كما يُغلق السحّاب. ويجب أن يكون طرفا الربط مرتَّبين مسبقاً. انظر أيضاً [«*دمج الترتيب*»](/book/use-the-index-luke/sql-join-sort-merge-join/index).
 
@@ -62,7 +62,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 تزيل تكرار الصفوف في مجموعة مرتَّبة مسبقاً. وتُستخدم من أجل `distinct` عندما يمكن إنشاء الترتيب المطلوب دون عملية `SORT` (مثلاً لأن `IXSCAN` يعيدها بالترتيب المطلوب). وعند لزوم عملية `SORT`، تتولى عملية `SORT` نفسها إزالة التكرار.
 
-[GRPBY](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021326.htm)
+[GRPBY](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021326.htm) {#apa-db2-ops-grpby}
 
 تجمّع مجموعة وفق جملة `group by`. وقد تُنفَّذ هذه العملية بخوارزمية فرز/تجميع أو بنهج قائم على التجزئة (منذ الإصدار 10.1). انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
 

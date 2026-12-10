@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة SQLite لـ«عملية الربط»"
+title: "SQLite Example Scripts for “The Join Operation” (سكربتات أمثلة SQLite لـ«عملية الربط»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sqlite/join
 ---

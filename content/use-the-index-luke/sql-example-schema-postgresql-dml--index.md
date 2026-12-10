@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة PostgreSQL لـ«الإدراج والحذف والتحديث»"
+title: "PostgreSQL Example Scripts for “Insert, Delete and Update” (سكربتات أمثلة PostgreSQL لـ«الإدراج والحذف والتحديث»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/dml
 ---

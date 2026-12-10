@@ -20,7 +20,7 @@ source: https://use-the-index-luke.com/sql/dml/insert
 
 فـ**index maintenance (صيانة الفهرس)**، في نهاية المطاف، هي الجزء الأغلى في عملية `insert`. ويظهر ذلك أيضاً في [الشكل 8.1*أداء الإدراج حسب عدد الفهارس*](#fig_insert): فزمن التنفيذ لا يكاد يُرى إذا لم يكن للجدول أي فهارس. ومع ذلك، يكفي إضافة فهرس واحد لمضاعفة زمن التنفيذ مئة مرة. وكل فهرس إضافي يزيد التنفيذ إبطاءً.
 
-## Figure 8.1 Insert Performance by Number of Indexes (الشكل 8.1 أداء الإدراج حسب عدد الفهارس)
+## Figure 8.1 Insert Performance by Number of Indexes (الشكل 8.1 أداء الإدراج حسب عدد الفهارس) {#fig_insert}
 
 #### Note (ملاحظة)
 

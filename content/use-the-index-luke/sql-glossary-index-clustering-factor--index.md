@@ -1,5 +1,5 @@
 ---
-title: "عامل العنقدة في الفهرس"
+title: "Index Clustering Factor (عامل العنقدة في الفهرس)"
 lang: ar
 source: https://use-the-index-luke.com/sql/glossary/index-clustering-factor
 ---
