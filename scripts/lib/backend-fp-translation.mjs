@@ -74,6 +74,8 @@ pipelines deploy deployment deployments rollback monolith microservice microserv
 pods container containers vm vms ssh systemd stdout stderr signal signals sigterm sigint graceful
 shutdown startup liveness readiness probe probes autoscaling horizontal vertical stateless stateful
 sticky parity dev prod staging config configuration secret secrets vault environment variables
+codebase backing disposability disposable build release run commit observability isolation
+dependencies lockfile formation handle
 `.trim().split(/\s+/));
 
 const titleWords = (title) =>
