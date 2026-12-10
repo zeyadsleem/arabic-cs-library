@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            if (prefs && prefs.font === 'naskh') {
+              document.documentElement.dataset.readingFont = 'naskh';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link href="../../../../_app/immutable/entry/start.DdEntxr4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CHRDVTCY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/0tapyP9f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CwZ3lSm4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.2iFfYZ7_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DONa7cPu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/COr9KosW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BlLkBDGL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BYm-bagW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DAqUFI85.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="التعليقات ومنطق التصنيفات — الجزء الثاني: المستودعات والخدمات والمعالجات وعقد OpenAPI"/><!----><title>التعليقات ومنطق التصنيفات | تطبيق إدارة مهام جاهز للإنتاج بلغة Go</title>
+		<link href="../../../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/go-tasker">تطبيق إدارة مهام جاهز للإنتاج بلغة Go</a> <span class="reader-bar__chapter">› الجزء الثاني: المستودعات والخدمات والمعالجات وعقد OpenAPI</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 2 من 2">2 / 2</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/go-tasker/part2/stats-and-category-repository">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/go-tasker/part2/service-layer">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>الجزء الأول: قاعدة البيانات والنماذج وكائنات النقل</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part1/index">نظرة عامة على المشروع</a></li><li><a href="../../../../book/go-tasker/part1/cloning-the-boilerplate">نسخ المشروع الأساسي (Boilerplate)</a></li><li><a href="../../../../book/go-tasker/part1/project-renaming">إعادة تسمية المشروع وتهيئته</a></li><li><a href="../../../../book/go-tasker/part1/environment-configuration">إعداد متغيّرات البيئة</a></li><li><a href="../../../../book/go-tasker/part1/observability-and-email">المراقبة والبريد الإلكتروني</a></li><li><a href="../../../../book/go-tasker/part1/object-storage-setup">تهيئة تخزين الملفات (S3)</a></li><li><a href="../../../../book/go-tasker/part1/database-configuration">إعداد قاعدة البيانات</a></li><li><a href="../../../../book/go-tasker/part1/api-testing-and-docs">اختبار الواجهة وتوثيقها</a></li><li><a href="../../../../book/go-tasker/part1/database-schema-design">تصميم مخطط قاعدة البيانات</a></li><li><a href="../../../../book/go-tasker/part1/data-models">بناء النماذج (Models)</a></li><li><a href="../../../../book/go-tasker/part1/dto-and-validation">كائنات النقل والتحقّق (DTOs)</a></li><!--]--></ul><h3 class="active-chapter">الجزء الثاني: المستودعات والخدمات والمعالجات وعقد OpenAPI</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part2/index">نظرة عامة على الجزء الثاني</a></li><li><a href="../../../../book/go-tasker/part2/repository-pattern">نمط المستودع: الطبقات والمسؤوليات</a></li><li><a href="../../../../book/go-tasker/part2/create-todo">إنشاء مهمة: من الخدمة إلى الاستعلام</a></li><li><a href="../../../../book/go-tasker/part2/sql-query">كتابة الاستعلام وإرجاع الصفّ</a></li><li><a href="../../../../book/go-tasker/part2/finalizing-create-todo">إتمام الإنشاء وربط المرفقات</a></li><li><a href="../../../../book/go-tasker/part2/get-todo-by-id">جلب مهمة واحدة بمعرّفها</a></li><li><a href="../../../../book/go-tasker/part2/complex-query-logic">استعلام مركّب للمهمة المكتملة</a></li><li><a href="../../../../book/go-tasker/part2/paginated-list">قائمة مُصفَّحة بالصفحات</a></li><li><a href="../../../../book/go-tasker/part2/update-and-delete">التعديل والحذف</a></li><li><a href="../../../../book/go-tasker/part2/stats-and-category-repository">الإحصاءات ومستودع التصنيفات</a></li><li><a href="../../../../book/go-tasker/part2/comment-and-category-logic" class="active">التعليقات ومنطق التصنيفات</a></li><li><a href="../../../../book/go-tasker/part2/service-layer">طبقة الخدمة ومنطق العمل</a></li><li><a href="../../../../book/go-tasker/part2/handlers-and-routes">المعالجات (Handlers)</a></li><li><a href="../../../../book/go-tasker/part2/schema-and-api-testing">المسارات، عقد OpenAPI واختبار الواجهة</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>التعليقات ومنطق التصنيفات</h1> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li><a href="#التعليقات">التعليقات</a></li><li><a href="#لماذا-التعليقات-في-مستودع-منفصل">لماذا التعليقات في مستودع منفصل؟</a></li><li><a href="#التصنيفات">التصنيفات</a></li><li><a href="#المراجع">المراجع</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="التعليقات">التعليقات</h2>
+<p>التعليق في هذا المشروع كائن تابع لمهمة: لا وجود له بدونها، وكل استعلام فيه يحمل <code>todo_id</code> و<code>user_id</code> معًا. وهذا توقيع الإضافة:</p>
+<pre><code class="language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(r *CommentRepository)</span></span> AddComment(ctx context.Context, userID <span class="hljs-type">string</span>, todoID uuid.UUID,
+	payload *comment.AddCommentPayload,
+) (*comment.Comment, <span class="hljs-type">error</span>) {
+</code></pre>
+<p>ومعرّف المهمة جزء من التوقيع لا من الحِمل: التعليق يُضاف <strong>إلى</strong> مهمة، والمسار هو الذي يحدّد أي مهمة (<code>/todos/:id/comments</code>)، فلا يُترك للعميل أن يذكرها في الجسم أيضًا. ذكرها في مكانين يعني احتمال تناقضهما.</p>
+<p>ولقراءة التعليقات:</p>
+<pre><code class="language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(r *CommentRepository)</span></span> GetCommentsByTodoID(ctx context.Context, userID <span class="hljs-type">string</span>, todoID uuid.UUID) ([]comment.Comment, <span class="hljs-type">error</span>) {
+</code></pre>
+<p><code>[]comment.Comment</code> لا مؤشّرًا واحدًا: النتيجة قائمة قد تكون فارغة. والقائمة الفارغة ليست خطأً؛ المهمة التي لا تعليقات لها حالة طبيعية، وإرجاع خطأ «غير موجود» هنا يجعل كل صفحة مهمة جديدة تبدو معطوبة.</p>
+<h2 id="لماذا-التعليقات-في-مستودع-منفصل">لماذا التعليقات في مستودع منفصل؟</h2>
+<p>لأنّها جدول آخر ونمط وصول آخر. لو حُشيت في مستودع المهام لصار ملف واحد يعرف جدولين وثلاث عشرة دالة. الفصل هنا رأسي (جدول لكل مستودع) لا أفقي (دالة لكل ملف)، وهو ما يجعل كل ملف مفهومًا كاملًا وحده.</p>
+<h2 id="التصنيفات">التصنيفات</h2>
+<p>مستودع التصنيفات يضيف فوق ذلك قرارًا لا يظهر في SQL: التصنيف الذي يُحذف لا تُحذف مهامه، بل تفقد تصنيفها ويبقى <code>category_id</code> فارغًا. هذا القرار يُتّخذ في الخدمة لأنه قرار عمل: «ماذا يعني حذف تصنيف؟» سؤال يخصّ المستخدم لا قاعدة البيانات.</p>
+<h2 id="المراجع">المراجع</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=KVEth4MlMLM&amp;t=2728s">فيديو الفصل: التعليقات ومنطق التصنيفات</a></li>
+<li><a href="https://github.com/sriniously/tasker/tree/main">مستودع الدورة على GitHub</a></li>
+<li><a href="https://go.dev/doc/">توثيق Go الرسمي</a></li>
+</ul>
+<hr>
+<blockquote>
+<p>هذا الدرس شرحٌ عربيٌّ مُعَدّ عن فصل «Comment and category logic» من دورة إدارة المهام بلغة Go؛ والشيفرة فيه من مستودع الدورة، والترجمة غير رسمية وحقوق العمل الأصلي محفوظة لصاحبه ولقناته.</p>
+</blockquote>
+<!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/go-tasker/part2/stats-and-category-repository"><span class="prev-next__label">السابق</span> <span class="prev-next__title">الإحصاءات ومستودع التصنيفات</span></a><!--]--> <!--[0--><a href="../../../../book/go-tasker/part2/service-layer"><span class="prev-next__label">التالي</span> <span class="prev-next__title">طبقة الخدمة ومنطق العمل</span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_1j82dwe = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.DdEntxr4.js"),
+						import("../../../../_app/immutable/entry/app.CwZ3lSm4.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
