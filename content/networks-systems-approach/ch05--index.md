@@ -4,7 +4,7 @@ lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# 5: End-to-End Protocols (بروتوكولات الطرف إلى الطرف)
+# 5: End-to-End Protocols (الفصل 5: بروتوكولات الطرف إلى الطرف)
 
 **Larry Peterson and Bruce Davie**
 
