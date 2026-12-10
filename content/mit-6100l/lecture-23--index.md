@@ -9,7 +9,7 @@ lang: ar
 
 **string and list examples (أمثلة على النصوص والقوائم)**، و**analyzing complexity (تحليل التعقيد)**، و**search (البحث)**: **indirection (التوجيه غير المباشر)**، و**linear search (البحث الخطّي)**، و**bisection search (البحث بالتنصيف)**.
 
-## مواد المحاضرة
+## Lecture materials (مواد المحاضرة)
 
 - [صفحة المحاضرة على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/) — المحاضرة مسجّلة بالكامل على موقع MIT، ومعها النص الإنجليزي (Transcript) للمحاضرة.
 - [ملاحظات المحاضرة (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec23_pdf/)

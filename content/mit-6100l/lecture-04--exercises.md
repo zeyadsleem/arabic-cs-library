@@ -12,7 +12,7 @@ title: "المحاضرة ٤: تمرين الأصابع وحلّه الرسمي"
 
 المصادر الدقيقة: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-4-loops-over-strings-guess-and-check-binary/)، [صفحة مورد الحل](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex04_sol_pdf/)، [PDF الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex04_sol.pdf).
 
-## صفحة المصدر 1: تمارين الأصابع للمحاضرة ٤
+## Source page 1: finger exercises for lecture ٤ (صفحة المصدر 1: تمارين الأصابع للمحاضرة ٤)
 
 موعد تسليم الأسئلة أدناه: الأربعاء 21 سبتمبر 2022، الساعة 03:00:00 مساءً. هذا هو موعد المقرر الأصلي، وليس موعدًا جديدًا لهذه الترجمة.
 
@@ -44,7 +44,7 @@ else:
 
 ملاحظة تحريرية: نُسخت الشفرة من ملف PDF الرسمي مع الحفاظ على أسماء الـ **variables (المتغيّرات)** وعلامات الاقتباس والـ **indentation (المسافات البادئة)** والتعليق. ملف PDF لا يملك تسلسل بايتات لملف Python يمكن ادعاء مطابقته بايتًا ببايت.
 
-## صفحة المصدر 2: الإسناد
+## Source page 2: attribution (صفحة المصدر 2: الإسناد)
 
 MIT OpenCourseWare — https://ocw.mit.edu
 

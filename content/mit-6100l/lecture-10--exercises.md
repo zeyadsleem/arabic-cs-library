@@ -12,7 +12,7 @@ title: "المحاضرة 10: تمرين الإصبع وحلّه الرسمي —
 
 المصادر الدقيقة: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-10-lists-mutability/)، [صفحة مورد الحل](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex10_sol_pdf/)، [PDF الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex10_sol.pdf).
 
-## صفحة المصدر 1: تمارين الأصابع للمحاضرة 10
+## Source page 1: finger exercises for lecture 10 (صفحة المصدر 1: تمارين الأصابع للمحاضرة 10)
 
 موعد تسليم الأسئلة أدناه: الاثنين 17 أكتوبر 2022، الساعة 03:00:00 مساءً. هذا هو موعد المقرر الأصلي، وليس موعدًا جديدًا لهذه الترجمة.
 
@@ -58,7 +58,7 @@ def all_true(n, Lf):
     return flag
 ```
 
-## صفحة المصدر 2: الإسناد
+## Source page 2: attribution (صفحة المصدر 2: الإسناد)
 
 MIT OpenCourseWare — https://ocw.mit.edu
 
