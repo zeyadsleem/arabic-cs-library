@@ -4,6 +4,8 @@ lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=1140s"
 ---
 
+![منصّة Scalar وفيها نقطة رفع مرفق إلى مهمة، مع حقل الملف المختار في جسم الطلب متعدّد الأجزاء](/images/go-tasker/part3--attachment-endpoints--scalar-upload.png)
+
 ## الرفع
 
 ```go

@@ -1299,13 +1299,13 @@
         "SQL",
         "TypeScript"
       ],
-      "status": "in-progress",
+      "status": "translated",
       "stage": "go",
       "order": 8,
       "format": "video",
-      "pages": 36,
-      "completeCourse": false,
-      "note": "دورة على YouTube للمؤلف Sriniously؛ الترجمة غير رسمية وغير تجارية، وحقوق العمل الأصلي محفوظة لصاحبه. تُنشَر الأجزاء تِباعًا: الأجزاء الثلاثة الأولى جاهزة الآن، والجزء الرابع قيد الكتابة. كل درس يقابل فصلًا من الفيديو، وشيفرته من مستودع الدورة: https://github.com/sriniously/tasker.",
+      "pages": 50,
+      "completeCourse": true,
+      "note": "دورة على YouTube للمؤلف Sriniously؛ الترجمة غير رسمية وغير تجارية، وحقوق العمل الأصلي محفوظة لصاحبه. الأجزاء الأربعة كاملة: 50 درسًا، كل درس يقابل فصلًا من الفيديو، وشيفرته من مستودع الدورة: https://github.com/sriniously/tasker.",
       "prerequisites": [
         "go-tour",
         "effective-go"
