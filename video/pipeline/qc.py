@@ -19,7 +19,7 @@ FPS_TOLERANCE = 0.05
 SSIM_MIN = 0.90
 LOUDNESS_TARGET = -16.0
 LOUDNESS_TOLERANCE = 1.5
-TRUE_PEAK_MAX = -1.0
+TRUE_PEAK_MAX = -1.5
 SILENCE_MAX = 3.0
 
 
@@ -97,6 +97,8 @@ def gate_render(probes):
         if probe_result.get("missing_probe"):
             problems.append(f"{name}: card was not checked (cached without a probe "
                             f"record); delete its PNG to re-render it")
+        for leak in probe_result.get("leaks", []):
+            problems.append(f"{name}: HTML entity printed as text -> {leak!r}")
         for item in probe_result.get("overflow", []):
             problems.append(
                 f"{name}: text leaves its box -> <{item['tag']} class=\"{item['cls']}\"> "
@@ -104,7 +106,7 @@ def gate_render(probes):
     return problems
 
 
-def gate_media(video, expected_duration, audio_duration=None):
+def gate_media(video, expected_duration, audio_duration=None, segments=1):
     problems = []
     info = probe(video)
     streams = info.get("streams", [])
@@ -113,7 +115,11 @@ def gate_media(video, expected_duration, audio_duration=None):
     if not v:
         return ["no video stream"]
     duration = float(v.get("duration") or info.get("format", {}).get("duration") or 0)
-    if abs(duration - expected_duration) > FPS_TOLERANCE + 0.02:
+    # Every segment rounds to the frame grid, so a correct long video drifts by
+    # up to a frame per segment. Allow that budget rather than failing renders
+    # that are in sync.
+    budget = (segments + 1) / 30.0 + 0.02
+    if abs(duration - expected_duration) > max(budget, FPS_TOLERANCE + 0.02):
         problems.append(f"video duration {duration:.2f}s != planned {expected_duration:.2f}s")
     if v.get("width") != 1920 or v.get("height") != 1080:
         problems.append(f"resolution {v.get('width')}x{v.get('height')}, expected 1920x1080")

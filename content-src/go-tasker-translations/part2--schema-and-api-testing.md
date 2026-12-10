@@ -2,11 +2,11 @@
 title: "المسارات، عقد OpenAPI واختبار الواجهة"
 ---
 
-## لماذا `/v1`؟
+## Why `/v1`? (لماذا `/v1`؟)
 
 قبل كتابة أي مسار يُوضع المجلّد `router/v1`. الإصدار في المسار ليس زينة: هو ما يسمح بإصدار ثانٍ لاحقًا يغيّر الشكل دون كسر عملاء لا يزالون على الأول. بلا إصدار، كل تغيير في الاستجابة تغيير كاسر.
 
-## تسجيل المسارات
+## Registering the routes (تسجيل المسارات)
 
 ```go
 package v1
@@ -56,13 +56,13 @@ func registerTodoRoutes(r *echo.Group, h *handler.TodoHandler, ch *handler.Comme
 
 ![ملف router.go في محرّر الشيفرة عند دالة NewRouter، وفيها تسجيل الوسائط العامة ثم مجموعة المسارات /api/v1](/images/go-tasker/part2--schema-and-api-testing--router-registration.webp)
 
-## العقد والاختبار
+## The contract and the test (العقد والاختبار)
 
 بعد المسارات يُكتب عقد OpenAPI، وتُكتب مخطّطات zod التي تتحقّق من الشكل نفسه. ثم تُفتح المنصّة التفاعلية Scalar: كل نقطة تظهر بجسمها ومخطّطها، فتُجرَّب بالنداء مباشرةً بدل كتابة `curl` وتخمين سبب الرفض.
 
 هذا الترتيب مقصود: العقد لا يُكتب أولًا ثم يُطابَق الكود، بل يُشتقّ مما بُني فعلًا، ولهذا يبقى صادقًا.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: عقد OpenAPI واختبار الواجهة](https://www.youtube.com/watch?v=KVEth4MlMLM&t=4421s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

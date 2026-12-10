@@ -1,5 +1,5 @@
 ---
-title: خادم ويب
+title: "A web server (خادم ويب)"
 lang: ar
 ---
 

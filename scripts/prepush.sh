@@ -44,7 +44,10 @@ echo "==> heading gate (fatal for the courses this push touches)"
 # with page and line so the fix is obvious.
 base="$(git merge-base HEAD origin/main 2>/dev/null || git rev-parse HEAD)"
 touched="$(git diff --cached --name-only | sed -n 's#^content/\([^/]*\)/.*#\1#p' | sort -u)"
-node scripts/check-headings.mjs
+# The library-wide run is a report, not a gate: `set -e` would otherwise end the
+# script here on the unswept courses that still have Arabic-first headings, before
+# the per-course comparison below ever runs.
+node scripts/check-headings.mjs || true
 if [ -n "$touched" ]; then
   tmp="$(mktemp -d)"
   git archive "$base" content 2>/dev/null | tar -x -C "$tmp"

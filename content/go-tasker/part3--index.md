@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=0s"
 ---
 
-## ما بقي من المشروع
+## What is left of the project (ما بقي من المشروع)
 
 انتهى الجزء الثاني عند واجهة برمجية تعمل: مسارات، ومعالجات، وخدمات، ومستودعات، وعقد OpenAPI مُختبَر في Scalar. لكن تطبيق مهام بلا مرفقات وبلا تذكير ليس تطبيقًا إنتاجيًا بعد.
 
@@ -16,7 +16,7 @@ source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=0s"
 4. **العمليات المجدولة (Cron):** تذكير بالمهام القريبة، وتقرير أسبوعي، وتنبيه بالمتأخرات.
 5. **الاختبارات التكاملية:** قاعدة بيانات حقيقية داخل حاوية، واختبارات للمستودعات.
 
-## لماذا جدول جديد لا عمود؟
+## Why a new table and not a column? (لماذا جدول جديد لا عمود؟)
 
 المرفق كائن له معرّف واسم وحجم ونوع ومن رفعه ومفتاح التنزيل. مهمة واحدة قد تحمل عدّة مرفقات، فالتخزين في عمود واحد يعني نصًّا مفكوكًا يُعاد تحليله في كل قراءة. الجدول الجديد يحمل كل ذلك بأنواعه:
 
@@ -53,7 +53,7 @@ CREATE TRIGGER set_updated_at_todo_attachments
 
 **فهارس على `todo_id` و`uploaded_by`.** كل قراءة تقريبًا تُرشَّح بأحدهما.
 
-## بنية Go التي تقابل الجدول
+## The Go struct that matches the table (بنية Go التي تقابل الجدول)
 
 ```go
 package todo
@@ -76,7 +76,7 @@ type TodoAttachment struct {
 
 `model.Base` تحمل المعرّف وطوابع الوقت المشتركة بين الجداول، ووسوم `db` تربط الأعمدة بالحقول. و`FileSize *int64` و`MimeType *string` مؤشّران لأنّ العمودين يقبلان `NULL`: قد يصل ملف بلا نوع معروف.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: نظرة عامة على الجزء الثالث](https://www.youtube.com/watch?v=ANSO2Y9szJI&t=0s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=1085s"
 ---
 
-## التعديل
+## The edit (التعديل)
 
 ```go
 func TestTodoRepository_UpdateTodo(t *testing.T) {
@@ -109,7 +109,7 @@ func TestTodoRepository_UpdateTodo(t *testing.T) {
 
 اختبار التعديل أصعب من اختبار الإنشاء، لأنّ الـ DTO كله مؤشّرات: يجب أن تختبر «أُرسل الحقل» و«لم يُرسل» و«أُرسل فارغًا». ولهذا تُكتب له حالات متعدّدة داخل الدالة نفسها: تعديل حقل واحد، وتعديل عدّة حقول، وتعديل بحِمل فارغ.
 
-## بقية الدوال
+## The rest of the functions (بقية الدوال)
 
 على النمط نفسه تُختبر `GetTodoByID` و`GetTodos` و`DeleteTodo` و`GetTodoStats`. ولكل منها ما يستحقّ حالةً خاصة:
 
@@ -120,11 +120,11 @@ func TestTodoRepository_UpdateTodo(t *testing.T) {
 
 هذه الحالات هي ما يفصل اختبارًا يمرّ عن اختبار يحمي. الحالة السعيدة الواحدة تمرّ دائمًا؛ التي تكشف الخطأ هي حالة الحدّ.
 
-## ما تتركه للمتعلّم
+## What it leaves the learner (ما تتركه للمتعلّم)
 
 المؤلف يكتب اختبارات مستودع المهام ويترك التعليقات والتصنيفات للمشاهد. القصد ليس الإهمال بل التمرين: النمط واحد، وتكراره مرّةً بيدك هو ما يثبّته.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: اختبار بقية دوال المستودع](https://www.youtube.com/watch?v=wdoIff5GjFc&t=1085s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

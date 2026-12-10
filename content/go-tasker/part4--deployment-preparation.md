@@ -4,11 +4,11 @@ lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=1193s"
 ---
 
-## المشكلة: مستودع واحد وتطبيقان
+## The problem: one repository and two applications (المشكلة: مستودع واحد وتطبيقان)
 
 منصّة الاستضافة تبني ما تجد: إن وجدت `package.json` بنت مشروع Node، وإن وجدت `go.mod` بنت مشروع Go. أما هنا فالمستودع يحتوي الاثنين معًا، وحزمًا مشتركة، وتطبيقين لهما مسارا بناء مختلفان. ولهذا تُكتب إعدادات البناء صراحةً.
 
-## الخلفية
+## Background (الخلفية)
 
 ```text
 [phases.setup]
@@ -41,7 +41,7 @@ CGO_ENABLED = '0'
 
 السطر الذي يستحقّ التوقّف هو بناء `cron`: هو ما يجعل المهامّ المجدولة ممكنة لاحقًا، لأنّ المنصّة ستشغّل الملف نفسه بأمر مختلف.
 
-## الواجهة
+## The interface (الواجهة)
 
 ```text
 [phases.setup]
@@ -72,7 +72,7 @@ NODE_ENV = 'production'
 
 و`--frozen-lockfile` في `bun install` يمنع تحديث القفل أثناء النشر: نسخة الإنتاج تُبنى من الاعتماديات التي اختُبرت، لا من أحدث نسخة متاحة.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: التهيئة للنشر](https://www.youtube.com/watch?v=wdoIff5GjFc&t=1193s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)
