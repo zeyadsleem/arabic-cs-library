@@ -4,17 +4,17 @@ lang: ar
 source: "https://stevekinney.com/courses/storybook/adding-variants"
 ---
 
-لنصبح فلسفيين قليلًا. هناك *الكثير* من أنواع الأزرار في العالم. ولمقاصدنا، سنسمّي هذه **المتغيّرات (variants)**. ومن أكثر المتغيّرات شيوعًا التي نراها في الميدان فكرة وجود أزرار أساسية وأزرار ثانوية. ومن الأمثلة الإضافية الأزرار المدمِّرة والأزرار المعطّلة، وما إلى ذلك.
+لنصبح فلسفيين قليلًا. هناك *الكثير* من أنواع الأزرار في العالم. ولمقاصدنا، سنسمّي هذه **المتغيّرات (variants)**. ومن أكثر **variants (المتغيّرات)** شيوعًا التي نراها في الميدان فكرة وجود أزرار أساسية وأزرار ثانوية. ومن الأمثلة الإضافية الأزرار المدمِّرة والأزرار المعطّلة، وما إلى ذلك.
 
-## استخدام خاصية لتعيين المتغيّر
+## Using a prop to set the variant (استخدام خاصية لتعيين المتغيّر)
 
-إذا راجعنا مجموعة مختارة من تطبيقات أنظمة التصميم القائمة، سنرى أن الطريقة الأكثر شيوعًا بفارق كبير للسماح لمستهلكي مكتبة مكوّناتك بتعيين متغيّر هي توفير خاصية (prop). أما ما تختار أن تسمّي به تلك الخاصية بالضبط وما القيم التي تقبلها فمتروك لك. وكما سترى، فإن `variant` خيار شائع إلى حد كبير، لكن `appearance` و`kind` تُستخدمان أيضًا.
+إذا راجعنا مجموعة مختارة من تطبيقات أنظمة التصميم القائمة، سنرى أن الطريقة الأكثر شيوعًا بفارق كبير للسماح لمستهلكي مكتبة مكوّناتك بتعيين **variant (المتغيّر)** هي توفير خاصية (prop). أما ما تختار أن تسمّي به تلك الخاصية بالضبط وما القيم التي تقبلها فمتروك لك. وكما سترى، فإن `variant` خيار شائع إلى حد كبير، لكن `appearance` و`kind` تُستخدمان أيضًا.
 
-- [نظام Fluent التصميمي من Microsoft](https://react.fluentui.dev/?path=/docs/components-button-button--default) يستخدم خاصية `appearance` تكون إحدى المتغيّرات التالية: `primary`، و`secondary`، و`subtle`، و`outline`، و`transparent`.
+- [نظام Fluent التصميمي من Microsoft](https://react.fluentui.dev/?path=/docs/components-button-button--default) يستخدم خاصية `appearance` تكون إحدى الـ variants التالية: `primary`، و`secondary`، و`subtle`، و`outline`، و`transparent`.
 - [نظام التصميم من Atlassian](https://atlassian.design/components/button/examples#appearance) يستخدم أيضًا خاصية `appearance` التي يمكن أن تكون `primary` أو `subtle` أو `link` أو `subtle-link` أو `warning` أو `danger`.
 - [نظام Carbon التصميمي من IBM](https://react.carbondesignsystem.com/?path=/story/components-button--default) يستخدم خاصية `kind` التي يمكن تعيينها إلى `primary` أو `secondary` أو `danger` أو `ghost` أو `tertiary` أو `danger--primary` أو `danger--ghost` أو `danger--tertiary`.
 - [نظام Primer التصميمي من GitHub](https://primer.style/components/button/react/alpha) يستخدم خاصية `variant` التي يمكن أن تكون `default` أو `primary` أو `danger` أو `invisible`.
-- [نظام Paste التصميمي من Twilio](https://paste.twilio.design/components/button) يستخدم خاصية `variant` أيضًا مع المتغيّرات التالية: `primary`، و`primary_icon`، و`secondary`، و`secondary_icon`، و`destructive`، و`destructive_icon`، و`destructive_link`، و`destructive_secondary`، و`link`، و`inverse_link`، و`inverse`.
+- [نظام Paste التصميمي من Twilio](https://paste.twilio.design/components/button) يستخدم خاصية `variant` أيضًا مع الـ variants التالية: `primary`، و`primary_icon`، و`secondary`، و`secondary_icon`، و`destructive`، و`destructive_icon`، و`destructive_link`، و`destructive_secondary`، و`link`، و`inverse_link`، و`inverse`.
 - [نظام Polaris التصميمي من Shopify](https://polaris.shopify.com/components/actions/button) يستخدم خاصية `variant` تتكوّن من `plain`، و`primary`، و`secondary`، و`tertiary`، و`monochromePlain`.
 - [نظام Pajamas التصميمي من GitLab](https://design.gitlab.com/components/button/code) يستخدم أيضًا خاصية `variant` تكون إحدى ما يلي: `default`، و`confirm`، و`info`، و`success`، و`danger`، و`dashed`، و`link`، و`reset`.
 - [نظام Spectrum التصميمي من Adobe](https://react-spectrum.adobe.com/react-spectrum/Button.html) يستخدم أيضًا خاصية `variant` التي يمكن أن تكون `primary` أو `secondary` أو `negative`. وفي نظامهم، `negative` مشابه لـ `destructive` أو `danger` في بعض الأنظمة الأخرى. ولديهم *أيضًا* نمطان: `fill` و`outline`، وهما أقرب إلى `primary` و`secondary` في الأنظمة الأخرى.
@@ -27,7 +27,7 @@ source: "https://stevekinney.com/courses/storybook/adding-variants"
 <Button appearance="primary">Button</Button>
 ```
 
-## استخدام الخصائص المنطقية (Boolean Props)
+## Using boolean props (استخدام الخصائص المنطقية)
 
 [نظام Acorn التصميمي من Mozilla](https://firefoxux.github.io/firefox-desktop-components/?path=/story/ui-widgets-button--regular-button) يستخدم خاصية `primary` وخاصية `disabled`، وكلٌّ منهما قيمة منطقية. وسيبدو هذا الأسلوب شيئًا كهذا:
 
@@ -36,7 +36,7 @@ source: "https://stevekinney.com/courses/storybook/adding-variants"
 <Button secondary>Button</Button>
 ```
 
-هذه الصيغة جميلة فعلًا، لكنك تخاطر بأن ينتهي بك الأمر إلى شخص يمرّر مجموعة متغيّرات متعارضة.
+هذه الصيغة جميلة فعلًا، لكنك تخاطر بأن ينتهي بك الأمر إلى شخص يمرّر مجموعة variants متعارضة.
 
 ```typescript
 <Button primary secondary>
@@ -46,9 +46,9 @@ source: "https://stevekinney.com/courses/storybook/adding-variants"
 
 نستطيع *أن* نحتمي من هذا السلوك بأمان الأنواع وفحوص زمن التشغيل معًا، لكنه بالتأكيد أكثر تعقيدًا. وبما أن الأسلوب الأول أكثر شيوعًا، فلننظر في تنفيذه أولًا.
 
-## تنفيذ خاصية متغيّر
+## Implementing a variant prop (تنفيذ خاصية متغيّر)
 
-لنستخدم `variant` كخاصيتنا، فهذا يبدو أسلوبًا مجرَّبًا وموثوقًا، وربما الأكثر شيوعًا استنادًا إلى بحثي العابر جدًا أعلاه. وكبداية، ستكون لدينا المتغيّرات التالية:
+لنستخدم `variant` كخاصيتنا، فهذا يبدو أسلوبًا مجرَّبًا وموثوقًا، وربما الأكثر شيوعًا استنادًا إلى بحثي العابر جدًا أعلاه. وكبداية، ستكون لدينا الـ variants التالية:
 
 - `primary`
 - `secondary`
@@ -74,13 +74,13 @@ type ButtonProps = ComponentProps<'button'> & {
 };
 ```
 
-### تصميم الزر
+### Designing the button (تصميم الزر)
 
 > **كلمة مختصرة عن التصميم**
 >
 > سنبدأ الآن باستخدام CSS العادي ووحدات CSS. ولاحقًا، سنستخدم [Tailwind](https://tailwindcss.com/) في محاولة لتسهيل حياتنا والتركيز على تفاصيل Storybook نفسها بدلًا من CSS. لكن لك أن تستخدم أي أدوات تصميم تُسعدك أكثر. وليس لـ Storybook حصان في هذا السباق.
 
-لنبدأ بتصميم الزر. لم ننفّذ أي من هذه المتغيّرات بعد، لذا سنعمل على تصميم الزر الأساسي أولًا ثم نمضي من هناك. وفي `button.module.css`، لدي الأنماط التالية في انتظارك.
+لنبدأ بتصميم الزر. لم ننفّذ أي من هذه الـ variants بعد، لذا سنعمل على تصميم الزر الأساسي أولًا ثم نمضي من هناك. وفي `button.module.css`، لدي الأنماط التالية في انتظارك.
 
 ```css
 .button {
@@ -178,7 +178,7 @@ export const Button = (props: ButtonProps) => {
 
 صار زرنا الآن أجمل قليلًا.
 
-![إضافة متغيّرات إلى مكوّن الزر](/images/kinney/9539156f5cfd5695.webp)
+![إضافة variants إلى مكوّن الزر](/images/kinney/9539156f5cfd5695.webp)
 
 حتى الآن، أجرينا التغييرات التالية على شيفرتنا.
 
@@ -202,7 +202,7 @@ index 578f1d2..a6632c5 100644
  };
 ```
 
-### تصميم متغيّراتنا
+### Designing our variants (تصميم متغيّراتنا)
 
 لقد وفّرت بالفعل بعض الأصناف لمتغيّراتنا، لكننا نحتاج إلى إضافتها ديناميكيًا إلى مكوّننا. وإحدى الطرق البسيطة—والمُمِلّة—لفعل ذلك هي إلحاقها بسلسلة `className` فحسب. وقد يبدو هذا شيئًا كهذا:
 
@@ -216,9 +216,9 @@ export const Button = ({ variant = 'primary', ...props }: ButtonProps) => {
 };
 ```
 
-#### إضافة قصص لمتغيّراتنا
+#### Adding stories for our variants (إضافة قصص لمتغيّراتنا)
 
-إذا أردنا أن نرى كلًّا من هذه المتغيّرات بسهولة في Storybook، فسنحتاج إلى إضافة قصص إضافية لكل متغيّر.
+إذا أردنا أن نرى كلًّا من هذه الـ variants بسهولة في Storybook، فسنحتاج إلى إضافة قصص إضافية لكل variant.
 
 ```typescript
 export const Primary: Story = {
@@ -243,11 +243,11 @@ export const Destructive: Story = {
 };
 ```
 
-سنرى الآن كل متغيّر في Storybook لدينا، إضافة إلى أداة تحكم إضافية للتبديل بين المتغيّرات.
+سنرى الآن كل variant في Storybook لدينا، إضافة إلى أداة تحكم إضافية للتبديل بين الـ variants.
 
-![زر أساسي مع المتغيّرات](/images/kinney/7d48f6d7198d8b75.webp)
+![زر أساسي مع الـ variants](/images/kinney/7d48f6d7198d8b75.webp)
 
-### استخدام `clsx` لتركيب أسماء الأصناف
+### Using `clsx` to compose class names (استخدام `clsx` لتركيب أسماء الأصناف)
 
 > **تثبيت `clsx`**
 >
