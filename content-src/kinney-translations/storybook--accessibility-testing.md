@@ -18,7 +18,7 @@ npx storybook@latest add @storybook/addon-a11y
 
 توجد تكاملة بين [Axe](https://www.deque.com/axe/) و[Playwright](https://playwright.dev/) تُسمّى—بلا مفاجأة—[`axe-playwright`](https://npm.im/axe-playwright). والرائع جدًا أن Storybook يستطيع تشغيل Playwright وتنفيذ هذه الاختبارات لك عبر [مشغّل الاختبارات](https://stevekinney.com/courses/storybook/test-runner) الخاص به.
 
-> **الاعتمادات (Dependencies)**
+> **Dependencies (الاعتمادات)**
 >
 > ستحتاج إلى تثبيت `axe-playwright` إن لم يكن مثبّتًا لديك بالفعل. يمكنك تدبّر ذلك بتشغيل `npm install axe-playwright --save-dev`.
 >

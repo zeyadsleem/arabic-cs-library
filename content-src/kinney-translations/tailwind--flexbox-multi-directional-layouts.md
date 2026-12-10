@@ -52,8 +52,8 @@ title: "التخطيطات متعددة الاتجاهات"
 - **حشو سطري:** `ps-*` (`padding-inline-start`)، و`pe-*` (`padding-inline-end`). وتُقابل `px-*` قيمة `padding-inline`. و`ps-4` تعني `padding-left` في LTR و`padding-right` في RTL. و`pe-4` تعني `padding-right` في LTR و`padding-left` في RTL.
   - `ps-4`: `padding-left` في LTR، و`padding-right` في RTL.
   - `pe-4`: `padding-right` في LTR، و`padding-left` في RTL.
-- **التمرير (float):** `float-start` (`float: inline-start`)، و`float-end` (`float: inline-end`).
-- **التنظيف (clear):** `clear-start` (`clear: inline-start`)، و`clear-end` (`clear: inline-end`).
+- **float (التمرير):** `float-start` (`float: inline-start`)، و`float-end` (`float: inline-end`).
+- **clear (التنظيف):** `clear-start` (`clear: inline-start`)، و`clear-end` (`clear: inline-end`).
 - **محاذاة النص:** `text-start` (`text-align: start`)، و`text-end` (`text-align: end`).
 - **انحناء الحواف:** `rounded-s-*` و`rounded-e-*` وغيرها تستخدم الـ logical properties.
 - **عرض ولون ونمط الحدّ:** تستخدم `border-s-*` و`border-e-*` و`divide-s-*` و`divide-e-*` الـ logical properties للحدود السطرية. وتستخدم `divide-x-*` أيضًا الـ logical properties. و`divide-x-reverse` تعكس الفواصل الأفقية.
