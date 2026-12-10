@@ -3,7 +3,7 @@
  * leaked tool output. These cases pin the checks that reject them. */
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { validatePageTranslation } from '../scripts/lib/translation-rules.mjs';
+import { headingName, validatePageTranslation } from '../scripts/lib/translation-rules.mjs';
 
 const SOURCE = `# A page title
 
@@ -144,4 +144,12 @@ const answer = 42;
 `)
   );
   assert.deepEqual(problems, []);
+});
+
+test('a heading name drops its anchor so an exempt name stays exempt', () => {
+  assert.equal(headingName('## Create React App'), 'create react app');
+  assert.equal(headingName('## Create React App {#create-react-app}'), 'create react app');
+  assert.equal(headingName('### Spring Cloud Contract {#scc}'), 'spring cloud contract');
+  assert.equal(headingName('## Test Listing Items'), 'test listing items');
+  assert.equal(headingName('## `GET /items` Endpoint {#get}'), 'get /items endpoint');
 });
