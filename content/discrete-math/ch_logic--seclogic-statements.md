@@ -4,7 +4,7 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html
 ---
 
-## 1.1 Mathematical Statements (العبارات الرياضية)
+## 1.1 Mathematical Statements (القسم 1.1 العبارات الرياضية)
 
 ### Objectives (الأهداف)
 
@@ -87,7 +87,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html
 
 والهدف من هذا القسم هو استكشاف «الأشكال» المختلفة التي يمكن أن تتّخذها العبارة. وسنرى أنّ العبارات الأكثر تعقيدًا يمكن بناؤها من عبارات أبسط، بطرق تحدّد قيمة صدقها كليًا بناءً على قيم صدق أجزاءها.
 
-#### Preview Activity (نشاط تمهيدي)
+#### Preview Activity (ورقة العمل: نشاط تمهيدي)
 قبل أن تتابع قراءة المحتوى الرئيس للقسم، أكمل هذا النشاط التمهيدي كي تبدأ التفكير في أنواع الأسئلة التي سيعالجها هذا القسم.
 
 #### 1.
@@ -291,7 +291,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html
 
 وليس لدينا بعد التقنية المنطقية لترجمة هذه العبارة على صورة تتجاوز \(P\text{,}\) حيث \(P\) هي العبارة «كلّ الأعداد زوجية أو فردية». ولحسن الحظّ فإنّ تلك التقنية متاحة، ابتداءً من... الآن!
 
-### Quantifiers and Predicates (المكمِّمات والمنشِّقات) {#subsec_logic-statements-quant}
+### Quantifiers and Predicates (قسم فرعي: المكمِّمات والمنشِّقات {#subsec_logic-statements-quant}) {#subsec_logic-statements-quant}
 
 هل تعلم أنّ جميع الثدييات لها شعر؟ وأنّ كل عدد صحيح زوجيّ أو فرديّ؟ وأنّ بعض الأعداد الفردية ليست أوليّة؟
 
@@ -387,7 +387,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html
 
 ما الأسئلة التي تدور في ذهنك بعد قراءة هذا القسم؟ اكتب سؤالًا واحدًا على الأقلّ حول محتوى هذا القسم يثير فضولك.
 
-### Practice Problems (مسائل تدريبية)
+### Practice Problems (تمارين: مسائل تدريبية)
 
 #### 1.
 
@@ -514,7 +514,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-statements.html
 3. \(\displaystyle \exists x \forall y P(x,y)\text{.}\)
 4. \(\displaystyle \forall x \exists y P(x,y)\text{.}\)
 
-### Additional Exercises (تمارين إضافية)
+### Additional Exercises (تمارين: تمارين إضافية)
 
 #### 1.
 
