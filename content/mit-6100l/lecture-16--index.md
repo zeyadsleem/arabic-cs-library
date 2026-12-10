@@ -9,7 +9,7 @@ lang: ar
 
 **recursion (الاستدعاء الذاتي)**: **Fibonacci (فيبوناتشي)**، وFibonacci مع قاموس، والـ **recursion** على غير الأعداد وعلى **lists (القوائم)**، و**Towers of Hanoi (برج هانوي)** كمادة إضافية.
 
-## مواد المحاضرة
+## Lecture materials (مواد المحاضرة)
 
 - [صفحة المحاضرة على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-16-recursion-on-non-numerics/) — المحاضرة مسجّلة بالكامل على موقع MIT، ومعها النص الإنجليزي (Transcript) للمحاضرة.
 - [ملاحظات المحاضرة (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec16_pdf/)

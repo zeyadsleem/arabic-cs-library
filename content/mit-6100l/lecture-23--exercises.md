@@ -75,7 +75,7 @@ def sum_f(n):
 
 **الحل المنشور:** $\Theta(\log n)$.
 
-## صفحة النسبة في الأصل
+## **Attribution page in the source (صفحة النسبة في الأصل)**
 
 MIT OpenCourseWare — <https://ocw.mit.edu>.
 
