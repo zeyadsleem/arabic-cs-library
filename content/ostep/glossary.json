@@ -82,6 +82,12 @@
       "firstSection": "preface"
     },
     {
+      "en": "asynchronous I/O",
+      "ar": "الإدخال/الإخراج اللامتزامن",
+      "firstPage": "threads-events--index",
+      "firstSection": "33.6"
+    },
+    {
       "en": "atomic",
       "ar": "ذرّي",
       "firstPage": "threads-intro--index",
@@ -152,6 +158,12 @@
       "ar": "محجوبة",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.4"
+    },
+    {
+      "en": "blocking call",
+      "ar": "نداء حاجز",
+      "firstPage": "threads-events--index",
+      "firstSection": "33.2"
     },
     {
       "en": "bounded buffer",
@@ -404,6 +416,18 @@
       "ar": "نقطة الدخول",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.3"
+    },
+    {
+      "en": "event loop",
+      "ar": "حلقة الأحداث",
+      "firstPage": "threads-events--index",
+      "firstSection": "33.1"
+    },
+    {
+      "en": "event-based concurrency",
+      "ar": "التزامن القائم على الأحداث",
+      "firstPage": "threads-events--index",
+      "firstSection": "33"
     },
     {
       "en": "exception",
@@ -1455,6 +1479,12 @@
       "ar": "التجويع",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.7"
+    },
+    {
+      "en": "state management",
+      "ar": "إدارة الحالة",
+      "firstPage": "threads-events--index",
+      "firstSection": "33.7"
     },
     {
       "en": "store-conditional",
