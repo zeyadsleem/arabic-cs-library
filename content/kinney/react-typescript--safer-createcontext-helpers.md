@@ -8,7 +8,7 @@ React Context قوي، لكن واجهة `createContext` الافتراضية ت
 
 لنبنِ بعض الدوال المساعدة التي تمنحك سياقًا متينًا مع TypeScript — حيث تضمن الأنواع أن سياقك متاح دائمًا، ولا تحتاج أبدًا إلى كتابة رسالة خطأ «يجب استخدام السياق داخل المزوّد» مرة أخرى.
 
-## المشكلة مع createContext الافتراضي
+## The default createContext problem (مشكلة القيمة الافتراضية)
 
 إليك ما يلجأ إليه أغلب المطوّرين عند إنشاء سياق مكتوب الأنواع:
 
@@ -47,7 +47,7 @@ export function useUser() {
 
 هذا النمط يعمل، لكنه هشّ. كل خُطّاف مخصّص يحتاج إلى ذلك الفحص وقت التشغيل، ولا يستطيع TypeScript مساعدتك على التقاط المزوّدات المفقودة وقت التجميع، وأنت دائمًا على بُعد مزوّد واحد منسي من خطأ وقت التشغيل.
 
-## مساعد createContext أكثر أمانًا
+## A safer createContext helper (مساعد آمن)
 
 لنبنِ مساعدًا يزيل هذه المشكلات:
 
@@ -146,7 +146,7 @@ function UserProfile() {
 }
 ```
 
-## متقدّم: سياق بنمط الإجراءات
+## Advanced: an actions-style context (بنمط الإجراءات)
 
 للحالة الأكثر تعقيدًا، قد ترغب في سياقات منفصلة للحالة والإجراءات (وهذا يمنع إعادة التصيير غير الضرورية حين تحتاج المكوّنات إلى إطلاق الإجراءات فقط):
 
@@ -300,7 +300,7 @@ function TodoFilters() {
 }
 ```
 
-## التحقّق وقت التشغيل باستخدام Zod
+## Runtime validation with Zod (وقت التشغيل)
 
 لمزيد من الأمان، يمكنك الجمع بين هذا النمط والتحقّق وقت التشغيل:
 
@@ -357,9 +357,9 @@ const [useValidatedUser, ValidatedUserProvider] = createValidatedContext('User',
 >
 > التحقّق وقت التشغيل يضيف عبئًا، لذا استخدمه بحكمة. فهو ممتاز أثناء التطوير وللسياقات التي تستقبل بيانات من مصادر خارجية، لكن قد ترغب في تعطيله في بناءات الإنتاج.
 
-## حالات الاستخدام الواقعية™
+## Real use cases (حالات الاستخدام)
 
-### سياق السمة مع كشف تفضيل النظام
+### A theme context (سياق السمة)
 
 ```typescript
 interface ThemeContextType {
@@ -407,7 +407,7 @@ function ThemeToggle() {
 }
 ```
 
-### سلة التسوّق مع تحديثات متفائلة
+### A cart with optimistic updates (سلة التسوّق)
 
 ```typescript
 interface CartItem {
@@ -450,7 +450,7 @@ function AddToCartButton({ product }: { product: Product }) {
 }
 ```
 
-## اختبار سياقاتك الآمنة
+## Testing safe contexts (اختبار السياقات)
 
 يصبح الاختبار أنظف بكثير حين لا تتعامل مع قيم سياق غير معرّفة:
 
@@ -499,11 +499,11 @@ test('throws helpful error when used outside provider', () => {
 });
 ```
 
-## اعتبارات الأداء
+## Performance considerations (اعتبارات الأداء)
 
 تضيف هذه الدوال المساعدة عبئًا ضئيلًا، لكن إليك بعض النصائح للحصول على أفضل أداء:
 
-### التخزين المؤقت لقيمة المزوّد
+### Memoizing the provider value (التخزين المؤقت)
 
 ```typescript
 export function OptimizedUserProvider({ children }: { children: ReactNode }) {
@@ -529,7 +529,7 @@ export function OptimizedUserProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-### ثبات دوال الاستدعاء
+### Stable callbacks (ثبات الدوال)
 
 ```typescript
 export function StableCallbackProvider({ children }: { children: ReactNode }) {
@@ -552,7 +552,7 @@ export function StableCallbackProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 تساعد مساعدات السياق الآمنة على إزالة فئة كاملة من أخطاء React، مع توفير تجربة تطوير أفضل. وهذه هي الفوائد الأساسية:
 

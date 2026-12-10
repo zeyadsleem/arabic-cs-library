@@ -4,11 +4,11 @@ title: "خُطّافات React مع TypeScript"
 
 تمكّن خُطّافات React مع TypeScript معًا من أنماط قويّة للغاية، لكنّها تأتي أيضًا مع تحدّيات فريدة في تحديد الأنواع. يغطّي هذا الدليل كل شيء من تحديد أنواع الخُطّافات الأساسيّة إلى أنماط الخُطّافات المخصّصة المتقدّمة التي ستستخدمها في تطبيقات الإنتاج.
 
-## useState: ضبط الأنواع على نحو صحيح
+## useState, typed correctly (ضبط الأنواع)
 
 أكثر الخُطّافات شيوعًا يحتاج إلى تحديد دقيق للأنواع من أجل الحالات المعقّدة.
 
-### الأنماط الأساسية لـ useState
+### Basic useState patterns (الأنماط الأساسية)
 
 ```typescript
 import { useState } from 'react';
@@ -39,7 +39,7 @@ function Component() {
 }
 ```
 
-### أنماط الحالة المعقّدة
+### Complex state patterns (الحالة المعقّدة)
 
 ```typescript
 // Union types for state
@@ -86,7 +86,7 @@ function Counter() {
 }
 ```
 
-### أنماط تهيئة الحالة
+### State initialization (تهيئة الحالة)
 
 ```typescript
 // Lazy initial state for expensive computations
@@ -124,11 +124,11 @@ function useStateWithStorage<T>(
 }
 ```
 
-## useReducer: إدارة حالة آمنة الأنواع
+## useReducer, type-safe state (إدارة الحالة)
 
 لمعالجة منطق الحالة المعقّد، يوفّر useReducer مع TypeScript أمانًا ممتازًا في الأنواع.
 
-### النمط الأساسي لـ useReducer
+### The basic pattern (النمط الأساسي)
 
 ```typescript
 import { useReducer } from 'react';
@@ -183,7 +183,7 @@ function Counter() {
 }
 ```
 
-### أنماط useReducer المتقدّمة
+### Advanced patterns (أنماط متقدّمة)
 
 ```typescript
 // Generic reducer for CRUD operations
@@ -251,11 +251,11 @@ function UserManager() {
 }
 ```
 
-## useRef: أبعد من مراجع DOM
+## useRef beyond DOM refs (أبعد من المراجع)
 
 ولـ useRef استخدامات متعدّدة، لكلٍّ منها متطلّبات خاصّة في تحديد الأنواع.
 
-### مراجع عناصر DOM
+### DOM element refs (مراجع العناصر)
 
 ```typescript
 import { useRef, useEffect } from 'react';
@@ -294,7 +294,7 @@ function MediaPlayer() {
 }
 ```
 
-### القيم القابلة للتغيير مع useRef
+### Mutable values with useRef (القيم القابلة للتغيير)
 
 ```typescript
 // Storing mutable values that don't trigger re-renders
@@ -344,11 +344,11 @@ function Timer() {
 }
 ```
 
-## useCallback و useMemo: تحديد أنواع محسَّن
+## useCallback and useMemo typing (تحديد الأنواع)
 
 تحتاج هذه الخُطّافات إلى تحديد دقيق لأنواع اعتمادياتها وقيمها المعادة.
 
-### أنماط useCallback
+### useCallback patterns (أنماط useCallback)
 
 ```typescript
 import { useCallback, useState } from 'react';
@@ -414,7 +414,7 @@ function SearchBar() {
 }
 ```
 
-### أنماط useMemo
+### useMemo patterns (أنماط useMemo)
 
 ```typescript
 import { useMemo } from 'react';
@@ -460,11 +460,11 @@ function DataProcessor({ items }: { items: DataItem[] }) {
 }
 ```
 
-## أنماط الخُطّافات المخصّصة
+## Custom hook patterns (الخُطّافات المخصّصة)
 
 إنشاء خُطّافات مخصّصة قابلة لإعادة الاستخدام وآمنة الأنواع.
 
-### خُطّاف مخصّص أساسي
+### A basic custom hook (خُطّاف أساسي)
 
 ```typescript
 // Simple custom hook with proper return type
@@ -494,7 +494,7 @@ function useToggle(initialValue = false): [boolean, () => void, (value: boolean)
 }
 ```
 
-### خُطّافات مخصّصة عامة
+### Generic custom hooks (خُطّافات عامة)
 
 ```typescript
 // Generic fetch hook
@@ -550,7 +550,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### أنماط الخُطّافات المخصّصة المتقدّمة
+### Advanced patterns (أنماط متقدّمة)
 
 ```typescript
 // Hook with configuration options
@@ -600,7 +600,7 @@ function useAsync<T>(asyncFunction: () => Promise<T>, options: UseAsyncOptions<T
 }
 ```
 
-## useImperativeHandle: كشف واجهات المكوّنات
+## useImperativeHandle (كشف الواجهات)
 
 إنشاء واجهات للمكوّنات بأنواع دقيقة.
 
@@ -708,7 +708,7 @@ function App() {
 }
 ```
 
-## useContext مع TypeScript
+## useContext with TypeScript (مع TypeScript)
 
 أنماط سياق آمنة الأنواع للحالة العامة.
 
@@ -787,7 +787,7 @@ const [ThemeProvider, useTheme] = createContextWithHook<{
 }>('Theme');
 ```
 
-## أنماط تركيب الخُطّافات
+## Composing hooks (تركيب الخُطّافات)
 
 تركيب الخُطّافات للحصول على وظائف معقّدة.
 
@@ -838,9 +838,9 @@ function useConditionalFeature(enabled: boolean) {
 }
 ```
 
-## أفضل الممارسات
+## Best practices (أفضل الممارسات)
 
-### ما ينبغي فعله ✅
+### What to do (ما ينبغي فعله)
 
 ```typescript
 // ✅ Type state explicitly when needed
@@ -861,7 +861,7 @@ function useAsync<T>(asyncFn: () => Promise<T>) {}
 function useApi(): { data: Data | null; loading: boolean } {}
 ```
 
-### ما ينبغي تجنّبه ❌
+### What to avoid (ما ينبغي تجنّبه)
 
 ```typescript
 // ❌ Don't use any for hook state
@@ -885,6 +885,6 @@ useEffect(() => {
 }, []);
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 تقدّم خُطّافات React مع TypeScript أساسًا قويًا لبناء منطق آمن الأنواع وقابل لإعادة الاستخدام. والمفتاح هو فهم متى تكون صريحًا في الأنواع ومتى تترك الاستدلال في TypeScript يقوم بالعمل. ركّز على إنشاء خُطّافات آمنة الأنواع ومريحة في الاستخدام معًا، وتذكّر أنّ تحديد الأنواع الجيّد يساعد في منع الأخطاء قبل وقوعها.

@@ -364,9 +364,19 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "callback ref",
+      "ar": "مرجع الاستدعاء",
+      "firstPage": "react-typescript--useref-and-imperative-handles"
+    },
+    {
       "en": "callbacks",
       "ar": "دوال الاستدعاء المرتد",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "cascading delete",
+      "ar": "الحذف المتتالي",
+      "firstPage": "react-typescript--deleting-todos-state-cleanup"
     },
     {
       "en": "causal attention",
@@ -494,6 +504,11 @@
       "firstPage": "react-performance--measuring-performance-with-real-tools"
     },
     {
+      "en": "compound component",
+      "ar": "المكوّن المركّب",
+      "firstPage": "react-typescript--compound-components-and-slots-typing"
+    },
+    {
       "en": "compound components",
       "ar": "المكوّنات المركّبة",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
@@ -577,6 +592,11 @@
       "en": "control methods",
       "ar": "أساليب التحكّم",
       "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "controlled input",
+      "ar": "المكوّن المُتحكَّم به",
+      "firstPage": "react-typescript--forms-events-and-number-inputs"
     },
     {
       "en": "controlling boundaries",
@@ -809,6 +829,11 @@
       "firstPage": "react-performance--useactionstate-performance"
     },
     {
+      "en": "displayName",
+      "ar": "اسم العرض",
+      "firstPage": "react-typescript--forwardref-memo-and-displayname"
+    },
+    {
       "en": "distinct app state",
       "ar": "قطعة مميزة من حالة التطبيق",
       "firstPage": "react-performance--derived-vs-stored-state"
@@ -1014,6 +1039,11 @@
       "firstPage": "react-performance--flushsync-in-react-dom"
     },
     {
+      "en": "form builder",
+      "ar": "باني النماذج",
+      "firstPage": "react-typescript--forms-events-and-number-inputs"
+    },
+    {
       "en": "formatting",
       "ar": "تنسيقها",
       "firstPage": "python-ai--fine-tuning"
@@ -1022,6 +1052,11 @@
       "en": "forward process",
       "ar": "العملية الأمامية",
       "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "forwardRef",
+      "ar": "تمرير المراجع",
+      "firstPage": "react-typescript--forwardref-memo-and-displayname"
     },
     {
       "en": "fragment colocation",
@@ -1177,6 +1212,11 @@
       "en": "immutable assets",
       "ar": "الأصول غير القابلة للتغيير",
       "firstPage": "react-performance--cdn-caching-immutable-assets"
+    },
+    {
+      "en": "imperative handle",
+      "ar": "المقبض الإجرائي",
+      "firstPage": "react-typescript--useref-and-imperative-handles"
     },
     {
       "en": "impure components",
@@ -1494,6 +1534,11 @@
       "firstPage": "react-performance--measuring-performance-with-real-tools"
     },
     {
+      "en": "memo boundary",
+      "ar": "حدّ الحفظ",
+      "firstPage": "react-typescript--react-performance-with-typescript"
+    },
+    {
       "en": "memoization",
       "ar": "الحفظ في الذاكرة",
       "firstPage": "react-performance--index"
@@ -1652,6 +1697,11 @@
       "en": "on success",
       "ar": "عند النجاح",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "optimistic update",
+      "ar": "التحديث المتفائل",
+      "firstPage": "react-typescript--updating-todos-optimistic"
     },
     {
       "en": "optimistic updates",
@@ -2019,6 +2069,11 @@
       "firstPage": "react-performance--colocation-of-state"
     },
     {
+      "en": "readonly",
+      "ar": "للقراءة فقط",
+      "firstPage": "react-typescript--react-performance-with-typescript"
+    },
+    {
       "en": "real user monitoring",
       "ar": "المراقبة الحقيقية للمستخدمين",
       "firstPage": "react-performance--production-performance-monitoring"
@@ -2209,6 +2264,11 @@
       "firstPage": "react-performance--context-api-performance-pitfalls"
     },
     {
+      "en": "selector pattern",
+      "ar": "نمط المحدِّد",
+      "firstPage": "react-typescript--context-and-selectors-typing"
+    },
+    {
       "en": "self-attention",
       "ar": "الانتباه الذاتي",
       "firstPage": "python-ai--attention-mechanism"
@@ -2294,9 +2354,19 @@
       "firstPage": "python-ai--tokenization"
     },
     {
+      "en": "slot",
+      "ar": "الخانة",
+      "firstPage": "react-typescript--compound-components-and-slots-typing"
+    },
+    {
       "en": "smart upscaling",
       "ar": "تكبير ذكي",
       "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "soft delete",
+      "ar": "الحذف الناعم",
+      "firstPage": "react-typescript--deleting-todos-state-cleanup"
     },
     {
       "en": "source images",
@@ -2692,6 +2762,11 @@
       "en": "unconditional prompt",
       "ar": "الأمر غير المشروط",
       "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "uncontrolled input",
+      "ar": "المكوّن غير المُتحكَّم به",
+      "firstPage": "react-typescript--forms-events-and-number-inputs"
     },
     {
       "en": "underfitting",
