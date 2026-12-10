@@ -1,5 +1,5 @@
 ---
-title: "نقطة الإدراج في البحث الثنائي"
+title: "Binary Search Insertion Point (نقطة الإدراج في البحث الثنائي)"
 book: hello-algo
 chapter: chapter_searching
 slug: binary_search_insertion
@@ -8,7 +8,7 @@ lang: ar
 ---
 لا يقتصر استخدام البحث الثنائي على البحث عن العناصر المستهدفة، بل يمكنه أيضاً حل كثير من المسائل المتغيّرة، مثل إيجاد موضع إدراج عنصر مستهدف.
 
-## حالة عدم وجود عناصر مكررة
+## Case Without Duplicate Elements (حالة عدم وجود عناصر مكررة)
 
 <div class="note">
 
@@ -50,7 +50,7 @@ def binary_search_insertion_simple(nums: list[int], target: int) -> int:
 ```
 
 </div>
-## حالة وجود عناصر مكررة
+## Case with Duplicate Elements (حالة وجود عناصر مكررة)
 
 <div class="note">
 
