@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 23: أمثلة على فئات التعقيد"
 ---
 
-# النص الكامل للمحاضرة 23: أمثلة على فئات التعقيد
+# Full transcript of lecture 23: Complexity Classes Examples (النص الكامل للمحاضرة 23: أمثلة على فئات التعقيد)
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1xR3e2ychp7hYL-4PwrUUucM6a_hYVwvo_transcript.pdf)، [فيديو المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/6100l-lecture-23-version-2_360p_16_9.mp4)، [صفحة المقرر](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/).
 
