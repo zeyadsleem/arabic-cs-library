@@ -8,6 +8,10 @@
 // invented outright, and both read as confidently wrong labels to a reader who
 // knows the source.
 //
+// A correct gloss against a misspelled source can be excused by an entry in
+// scripts/gloss-allowlist.json (page, term, reason); excused terms are printed,
+// never silent.
+//
 // This is a reading aid, not a replacement for the reading: a hit only means
 // the words are there somewhere on the page's source. Word order, sense and
 // whether the term labels the right thing are still the reviewer's call.
@@ -31,6 +35,8 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentRoot = path.join(root, 'content');
 const sourceRoot = path.join(root, 'content-src');
+
+const allowlistPath = path.join(root, 'scripts/gloss-allowlist.json');
 
 const ARABIC = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
 // Bold, or bold-italic (***term***), which the pages use for the same thing.
@@ -177,9 +183,27 @@ function pageFiles(course) {
     .map((name) => path.join(dir, name));
 }
 
+// Source typos are a small, named set: a correct gloss against a misspelled
+// source is excused for that page and that term, with a reason, and the excuse
+// is printed. It never becomes a blanket tolerance.
+function loadAllowlist() {
+  if (!fs.existsSync(allowlistPath)) return new Map();
+  const entries = JSON.parse(fs.readFileSync(allowlistPath, 'utf8'));
+  return new Map(entries.map((entry) => [`${entry.page}::${normalize(entry.term)}`, entry.reason]));
+}
+
 function checkCourse(course) {
   const files = flags.file ? [path.resolve(flags.file)] : pageFiles(course);
-  const result = { course, pages: files.length, pagesWithoutSource: [], glosses: 0, misses: [], arabicFirst: [] };
+  const allowlist = loadAllowlist();
+  const result = {
+    course,
+    pages: files.length,
+    pagesWithoutSource: [],
+    glosses: 0,
+    misses: [],
+    excused: [],
+    arabicFirst: [],
+  };
 
   for (const file of files) {
     const sources = sourceFilesFor(course, file);
@@ -196,7 +220,10 @@ function checkCourse(course) {
         continue;
       }
       if (!sourceText.includes(normalize(gloss.term))) {
-        result.misses.push({ page, line: gloss.line, term: gloss.term, source: path.relative(root, sources[0]) });
+        const key = `${page.split(path.sep).join('/')}::${normalize(gloss.term)}`;
+        const reason = allowlist.get(key);
+        if (reason) result.excused.push({ page, line: gloss.line, term: gloss.term, reason });
+        else result.misses.push({ page, line: gloss.line, term: gloss.term, source: path.relative(root, sources[0]) });
       }
     }
   }
@@ -208,13 +235,17 @@ function checkCourse(course) {
 }
 
 function printCourse(result, label) {
-  const { course, pages, pagesWithoutSource, glosses, misses, arabicFirst } = result;
+  const { course, pages, pagesWithoutSource, glosses, misses, excused, arabicFirst } = result;
   console.log(
     `${label}: ${pages} pages, ${glosses} glosses, ${misses.length} not in source, ${arabicFirst.length} Arabic-first` +
+      (excused.length ? `, ${excused.length} excused by scripts/gloss-allowlist.json` : '') +
       (pagesWithoutSource.length ? `, ${pagesWithoutSource.length} pages with no source file` : ''),
   );
   for (const miss of misses.slice(0, flags.limit)) {
     console.log(`  ${miss.page}:${miss.line}  "${miss.term}"  (not in ${miss.source})`);
+  }
+  for (const item of excused.slice(0, flags.limit)) {
+    console.log(`  excused  ${item.page}:${item.line}  "${item.term}"  - ${item.reason}`);
   }
   if (misses.length > flags.limit) console.log(`  ... ${misses.length - flags.limit} more`);
   if (result.vacuous) console.log(`  NOT CHECKED: ${result.vacuous} - nothing was verified on this course`);
