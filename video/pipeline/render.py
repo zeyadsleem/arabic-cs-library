@@ -1,0 +1,123 @@
+# -*- coding: utf-8 -*-
+"""Render a card with headless Chrome, and measure it while it renders.
+
+Chrome is what shapes the Arabic: PIL and ImageMagick do not, and a fallback
+font is silent, so the two things worth checking are that the four families
+actually loaded and that no text runs outside its box. Both are measured on
+the live page and returned with the PNG.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+import subprocess
+
+CHROME = os.environ.get("CHROME", "google-chrome")
+SCALE = 1.25          # render at 2400x1350, downscale to 1080p: keeps type crisp
+STAGE = (1920, 1080)
+
+PROBE_JS = r"""
+<script>
+window.addEventListener('load', async () => {
+  try { await document.fonts.ready; } catch (e) {}
+  // Check the families the page actually applies, read from computed style,
+  // rather than a hardcoded list: a font declared in fonts.css but used by no
+  // element can never load, and reporting it false forever is noise.
+  const used = new Set();
+  document.querySelectorAll('body *').forEach((el) => {
+    const ff = getComputedStyle(el).fontFamily || '';
+    ff.split(',').forEach((part) => {
+      const name = part.trim().replace(/^["']|["']$/g, '');
+      if (name && !['sans-serif', 'serif', 'monospace', 'system-ui'].includes(name)) used.add(name);
+    });
+  });
+  const families = Array.from(used);
+  // The cards set Arabic at weight 600; the 400 face is subsetted and never
+  // loaded, so asking for 16px (400) answers for a weight nothing uses.
+  const sample = { 'IBM Plex Mono': 'Aa 0123' };
+  const weights = ['600', '500', '400'];
+  const fonts = {};
+  for (const f of families) {
+    fonts[f] = weights.some(w => {
+      try { return document.fonts.check(w + ' 16px "' + f + '"', sample[f] || 'أبج'); }
+      catch (e) { return false; }
+    });
+  }
+  const overflow = [];
+  const nodes = document.querySelectorAll('h1, .eyebrow, .it .t, .naskh, pre, .head div, .stat .v, .k, .cap, .label, .cbody');
+  nodes.forEach((el) => {
+    const r = el.getBoundingClientRect();
+    const clipped = el.scrollWidth > el.clientWidth + 1;
+    const outside = r.right > 1921 || r.left < -1 || r.bottom > 1081 || r.top < -1;
+    if (clipped || outside) {
+      overflow.push({
+        tag: el.tagName.toLowerCase(),
+        cls: el.className || '',
+        text: (el.textContent || '').trim().slice(0, 60),
+        scrollW: el.scrollWidth, clientW: el.clientWidth,
+        right: Math.round(r.right), bottom: Math.round(r.bottom),
+      });
+    }
+  });
+  document.body.setAttribute('data-probe', JSON.stringify({ fonts, overflow }));
+});
+</script>
+"""
+
+
+def _inject(html: str) -> str:
+    return html.replace("</body>", PROBE_JS + "</body>")
+
+
+def _chrome(args, timeout=90):
+    return subprocess.run(
+        [CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+         *args], capture_output=True, text=True, timeout=timeout)
+
+
+def render(html: str, out_png: str, workdir: str, name: str) -> dict:
+    """Write the card PNG at 2400x1350 and return the probe result."""
+    os.makedirs(workdir, exist_ok=True)
+    probe_path = out_png + ".probe.json"
+    if os.path.exists(out_png) and os.path.getsize(out_png) > 20000:
+        # Resumable: the card is already on disk. Return what it measured when
+        # it was rendered, never an empty result - a gate that gets {} reports
+        # pass on a card it did not look at.
+        if os.path.exists(probe_path):
+            try:
+                return json.load(open(probe_path, encoding="utf-8"))
+            except json.JSONDecodeError:
+                pass
+        return {"missing_probe": True, "fonts": {}, "overflow": []}
+    page_path = os.path.join(workdir, f"{name}.html")
+    with open(page_path, "w", encoding="utf-8") as fh:
+        fh.write(_inject(html))
+
+    shot = os.path.join(workdir, f"{name}-raw.png")
+    # One Chrome launch for both the screenshot and the probe. Two launches per
+    # card was most of the card phase; the flags compose.
+    res = _chrome(["--dump-dom", "--virtual-time-budget=4000",
+                   f"--force-device-scale-factor={SCALE}",
+                   f"--window-size={STAGE[0]},{STAGE[1]}",
+                   f"--screenshot={shot}", f"file://{page_path}"])
+    if not os.path.exists(shot):
+        raise SystemExit(f"chrome produced no screenshot for {name}: {res.stderr[-400:]}")
+
+    match = re.search(r'data-probe="([^"]*)"', res.stdout)
+    probe = {"fonts": {}, "overflow": []}
+    if match:
+        try:
+            probe = json.loads(match.group(1).replace("&quot;", '"').replace("&amp;", "&"))
+        except json.JSONDecodeError:
+            probe["parse_error"] = True
+
+    out = out_png
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", shot,
+                    "-vf", f"scale={STAGE[0]}:{STAGE[1]}:flags=lanczos",
+                    "-frames:v", "1", out], check=True)
+    os.remove(shot)
+    with open(probe_path, "w", encoding="utf-8") as fh:
+        json.dump(probe, fh, ensure_ascii=False)
+    return probe

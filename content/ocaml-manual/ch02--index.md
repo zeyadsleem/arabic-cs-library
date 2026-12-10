@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 2 The module system (نظام الوحدات)
+# 2 The module system (الفصل 2: نظام الوحدات)
 
 يعرّفنا هذا الفصل بنظام الوحدات في OCaml.
 

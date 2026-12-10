@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 28 Runtime detection of data races with ThreadSanitizer (الكشف عن تسابقات البيانات وقت التشغيل باستخدام ThreadSanitizer)
+# 28 Runtime detection of data races with ThreadSanitizer (الفصل 28: الكشف عن تسابقات البيانات وقت التشغيل باستخدام ThreadSanitizer)
 
 ## 28.1 Overview and usage (نظرة عامة والاستعمال)
 

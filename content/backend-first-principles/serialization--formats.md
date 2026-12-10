@@ -4,13 +4,13 @@ lang: ar
 source: "https://www.youtube.com/watch?v=vzg90tY3uM0&t=620s"
 ---
 
-## عائلتان من الصيغ
+## Two families of formats (عائلتان من الصيغ)
 
 كما اختار المؤلف قاعدة بيانات واحدة، اختار صيغة تسلسل واحدة، ويقول إنها تُستعمل في معظم الحالات: `JSON`.
 
 لكن الصيغ عائلتان. **الصيغ النصية**: `JSON` و`YAML` و`XML`، وهي التي تُستعمل في التواصل عبر `HTTP` غالبًا. **والصيغ الثنائية**: وأشهرها `protobuf`، وتُستعمل في التسلسل وليست بالضرورة في التواصل عبر `HTTP`. والدرس يقف عند `JSON` لأنها الخيار الأشهر في التواصل عبر `HTTP`.
 
-## ما هي JSON
+## What JSON is (ما هي JSON)
 
 اسمها اختصار لترميز كائنات `JavaScript`، ويشبه شكلها كائن `JavaScript`، ومن هنا جاء الاسم. لكنها ليست حصرًا لـ`JavaScript`، بل تجدها في ملفات الإعدادات وفي السجلات وفي نقل البيانات بين الخدمات.
 
@@ -33,7 +33,7 @@ source: "https://www.youtube.com/watch?v=vzg90tY3uM0&t=620s"
 
 ![كائن JSON كما كتبه المؤلف، وفي وسطه تعريفه بنوع الصيغة](/images/backend-first-principles/serialization--formats--json.jpg)
 
-## المراجع
+## References (المراجع)
 
 - [الفيديو على يوتيوب](https://www.youtube.com/watch?v=vzg90tY3uM0&t=620s)
 - [مقدمة إلى JSON](https://www.json.org/json-en.html)

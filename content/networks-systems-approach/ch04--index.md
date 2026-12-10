@@ -4,7 +4,7 @@ lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# 4: Advanced Internetworking (التشبيك البيني المتقدّم)
+# 4: Advanced Internetworking (الفصل 4: التشبيك البيني المتقدّم)
 
 **Larry Peterson and Bruce Davie**
 

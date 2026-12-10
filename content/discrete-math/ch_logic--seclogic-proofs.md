@@ -4,7 +4,7 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html
 ---
 
-## 1.4 Proofs (البراهين)
+## 1.4 Proofs (القسم 1.4 البراهين)
 
 ### Objectives (الأهداف)
 
@@ -44,7 +44,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html
 
 وغالبًا ما يكون الإقبال على الدقة في البراهين عسيرًا عندما تبدو العبارات التي نحاول إثباتها بديهيةً أو مألوفةً أكثر من اللازم. ولئن كنا سنرغب قطعًا في إثبات حقائق بسيطة عن الأعداد، مثل أنّ مجموع عددين زوجيّين زوجي، فإنّ ألفتنا بالأعداد قد تجعل من الصعب أن نأخذ هذه المهمة على محمل الجدّ. لذلك سنبدأ بدلًا من ذلك بإثبات بعض الحقائق في سياقٍ نأمل أن يكون مبتكرًا: ألغاز السودوكو المصغّرة.
 
-#### Preview Activity (نشاط تمهيدي)
+#### Preview Activity (ورقة العمل: نشاط تمهيدي)
 تأمّل العبارة التالية:
 
 > إذا كان \(a b\) عددًا زوجيًا، فإنّ \(a\) أو \(b\) زوجي.
@@ -460,7 +460,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html
 
 ما الأسئلة التي تدور في ذهنك بعد قراءة هذا القسم؟ اكتب سؤالًا واحدًا على الأقلّ عن محتوى هذا القسم يثير فضولك.
 
-### Practice Problems (مسائل تدريبية)
+### Practice Problems (تمارين: مسائل تدريبية)
 
 #### 1.
 
@@ -581,7 +581,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-proofs.html
 - افترض أنّ \(f: A \to B\) دالةٌ تقابلية (bijection) و\(|A|\ne|B|\)
 - برهان بالتناقض
 
-### Additional Exercises (تمارين إضافية)
+### Additional Exercises (تمارين: تمارين إضافية)
 
 #### 1.
 
