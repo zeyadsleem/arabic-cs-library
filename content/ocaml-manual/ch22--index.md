@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 22 Profiling (ocamlprof, perf) (قياس الأداء)
+# 22 Profiling (ocamlprof, perf) (الفصل 22: قياس الأداء (ocamlprof, perf))
 
 يصف هذا الفصل طرقًا مختلفة لقياس تنفيذ برامج OCaml.
 

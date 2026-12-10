@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 27 The “Tail Modulo Constructor” program transformation (تحويل البرنامج «ذَيلِي مع الباني»)
+# 27 The “Tail Modulo Constructor” program transformation (الفصل 27: تحويل البرنامج «ذَيلِي مع الباني»)
 
 *(أُضيف في OCaml 4.14)*
 

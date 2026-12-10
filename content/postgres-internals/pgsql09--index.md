@@ -1,10 +1,10 @@
 ---
-title: "سجل ما قبل الكتابة (WAL)"
+title: "Write Ahead Logging (سجل ما قبل الكتابة (WAL))"
 lang: ar
 source: https://www.interdb.jp/pg/pgsql09/index.html
 ---
 
-# 9.1. نظرة عامة
+# 9.1. Overview (نظرة عامة)
 
 يقدّم هذا القسم نظرة عامة على آلية التسجيل المسبق للكتابة (write-ahead logging, WAL).
 
@@ -18,7 +18,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 - 9.1.2. عمليات الإدراج واستعادة قاعدة البيانات
 - 9.1.3. كتابات الصفحة الكاملة
 
-## 9.1.1. عمليات الإدراج دون WAL
+## 9.1.1. Insertion Operations without WAL (عمليات الإدراج دون WAL)
 
 تُنفّذ كل نظم إدارة قواعد البيانات (DBMS) تجمّع مخزن مؤقت مشتركًا (shared buffer pool) لتوفير وصول فعّال إلى صفحات العلاقات.
 
@@ -26,7 +26,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 ![](/images/postgres-internals/pgsql09-fig-9-01.webp)
 
-#### الشكل 9.1. عمليات الإدراج دون WAL.
+#### Figure 9.1. Insertion operations without WAL. (الشكل 9.1. عمليات الإدراج دون WAL.)
 
 - (1) عند تنفيذ عبارة INSERT الأولى، يحمّل PostgreSQL صفحة TABLE_A من تجمّع قاعدة البيانات إلى تجمّع المخزن المؤقت المشترك ويُدرج صفًّا. وتُسمى هذه الصفحة المعدَّلة **صفحة قذرة** (dirty page). ولا تُكتب الصفحة إلى وسيط التخزين فورًا.
 - (2) عند تنفيذ عبارة INSERT الثانية، يُدرج PostgreSQL صفًّا جديدًا في الصفحة الموجودة في تجمّع المخزن المؤقت. وتظل الصفحة في الذاكرة فقط.
@@ -40,7 +40,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 ومع أن ذلك كان يضمن المتانة، فقد أدى إلى أداء ضعيف لأوامر التعديل مثل INSERT وUPDATE وDELETE.
 
-## 9.1.2. عمليات الإدراج واستعادة قاعدة البيانات
+## 9.1.2. Insertion Operations and Database Recovery (عمليات الإدراج واستعادة قاعدة البيانات)
 
 يدعم PostgreSQL آلية WAL لمنع فقدان البيانات دون المساس بالأداء. ويصف هذا القسم الفرعي المفاهيم الأساسية، وكتابة بيانات WAL، واستعادة قاعدة البيانات.
 
@@ -58,7 +58,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 ![](/images/postgres-internals/pgsql09-fig-9-02.webp)
 
-#### الشكل 9.2. عمليات الإدراج باستخدام WAL.
+#### Figure 9.2. Insertion operations with WAL. (الشكل 9.2. عمليات الإدراج باستخدام WAL.)
 
 ** إشارات
 
@@ -75,7 +75,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 ![](/images/postgres-internals/pgsql09-fig-9-03.webp)
 
-#### الشكل 9.3. استعادة قاعدة البيانات باستخدام WAL.
+#### Figure 9.3. Database recovery using WAL. (الشكل 9.3. استعادة قاعدة البيانات باستخدام WAL.)
 
 - (1) يقرأ PostgreSQL أول سجل XLOG للإدراج ويحمّل صفحة TABLE_A من وسيط التخزين إلى تجمّع المخزن المؤقت المشترك.
 - (2) قبل إعادة التنفيذ، يقارن PostgreSQL بين LSN الخاص بسجل XLOG وLSN الخاص بالصفحة. وقواعد إعادة التنفيذ كما يلي: إذا كان LSN الخاص بسجل XLOG أحدث (أكبر) من LSN الخاص بالصفحة، يُدرَج الجزء الخاص بالبيانات من السجل في الصفحة، ويُحدَّث LSN الخاص بالصفحة.
@@ -85,7 +85,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 على الرغم من أن كتابة سجلات XLOG تحمل بالتأكيد تكلفة طفيفة، فإنها تتضاءل أمام كلفة كتابة الصفحات المعدَّلة كاملة. ولا شك في أن قدرة تحمّل أعطال النظام المكتسبة تستحق هذه الكلفة.
 
-## 9.1.3. كتابات الصفحة الكاملة
+## 9.1.3. Full-Page Writes (كتابات الصفحة الكاملة)
 
 إذا تعطّل نظام التشغيل أثناء كتابة صفحة قذرة، فقد تتلف بيانات الصفحة على وسيط التخزين. ولا يمكن إعادة تنفيذ سجلات XLOG على صفحة تالفة.
 
@@ -95,7 +95,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 ![](/images/postgres-internals/pgsql09-fig-9-04.webp)
 
-#### الشكل 9.4. كتابات الصفحة الكاملة.
+#### Figure 9.4. Full page writes. (الشكل 9.4. كتابات الصفحة الكاملة.)
 
 - (1) تبدأ عملية نقاط التفتيش نقطة تفتيش.
 - (2) تؤدي عبارة INSERT الأولى إلى إنشاء **كتلة احتياطية** لأنها أول تعديل على الصفحة منذ نقطة التفتيش.
@@ -108,7 +108,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 ![](/images/postgres-internals/pgsql09-fig-9-05.webp)
 
-#### الشكل 9.5. استعادة قاعدة البيانات باستخدام الكتلة الاحتياطية.
+#### Figure 9.5. Database recovery with backup block. (الشكل 9.5. استعادة قاعدة البيانات باستخدام الكتلة الاحتياطية.)
 
 - (1) يقرأ PostgreSQL أول سجل XLOG ويحمّل الصفحة التالفة إلى تجمّع المخزن المؤقت.
 - (2) بما أن السجل كتلة احتياطية، يُكتب محتوى الصفحة كاملًا فوق الصفحة التالفة بصرف النظر عن قيم LSN. ويُحدَّث LSN الخاص بالصفحة إلى LSN_1. وبذلك تُستعاد الصفحة التالفة.
@@ -135,7 +135,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 في مثل هذه الحالات، لا يمكن للنسخ المتماثل استعادة البيانات المفقودة أو التالفة. وليس أمامك للتعافي من هذه الأعطال سوى استخدام بيانات النسخ الاحتياطي (+ سجلات الأرشيف).
 
-# 9.2. سجل المعاملات وملفات قطع WAL
+# 9.2. Transaction Log and WAL Segment Files (سجل المعاملات وملفات قطع WAL)
 
 منطقيًا، يكتب PostgreSQL سجلات XLOG في ملف افتراضي بمساحة عناوين من 8 بايتات (16 إكسابايت).
 
@@ -147,7 +147,7 @@ source: https://www.interdb.jp/pg/pgsql09/index.html
 
 ![](/images/postgres-internals/pgsql09-fig-9-06.webp)
 
-#### الشكل 9.6. سجل المعاملات وملفات قطع WAL
+#### Figure 9.6. Transaction log and WAL segment files (الشكل 9.6. سجل المعاملات وملفات قطع WAL)
 
 اسم ملف قطعة WAL عدد سداسي عشري من 24 خانة. وقاعدة التسمية كما يلي:
 
@@ -175,7 +175,7 @@ testdb=# SELECT pg_xlogfile_name('1/00002D3E');  # In versions 10 or later, "SEL
 (1 row)
 ```
 
-# 9.3. التخطيط الداخلي لقطعة WAL
+# 9.3. Internal Layout of WAL Segment (التخطيط الداخلي لقطعة WAL)
 
 قطعة WAL ملف بحجم 16 ميغابايت افتراضيًا. وهي مقسّمة داخليًا إلى صفحات من 8192 بايت (8 كيلوبايت). وتحتوي الصفحة الأولى على ترويسة معرّفة بالبنية `XLogLongPageHeaderData`.
 
@@ -227,11 +227,11 @@ typedef struct XLogPageHeaderData
 
 ![](/images/postgres-internals/pgsql09-fig-9-07.webp)
 
-#### الشكل 9.7. التخطيط الداخلي لملف قطعة WAL.
+#### Figure 9.7. Internal layout of a WAL segment file. (الشكل 9.7. التخطيط الداخلي لملف قطعة WAL.)
 
 البنيتان XLogLongPageHeaderData وXLogPageHeaderData معرّفتان في [xlog_internal.h](https://github.com/postgres/postgres/blob/master/src/include/access/xlog_internal.h). وقد حُذف وصف هاتين البنيتين هنا لأنه غير مطلوب في الأقسام التالية.
 
-# 9.4. التخطيط الداخلي لسجل XLOG
+# 9.4. Internal Layout of XLOG Record (التخطيط الداخلي لسجل XLOG)
 
 يتكوّن سجل XLOG من جزء ترويسة عامة وأجزاء بيانات مرتبطة به.
 
@@ -243,7 +243,7 @@ typedef struct XLogPageHeaderData
 - 9.4.2. جزء البيانات من سجل XLOG (الإصدار 9.4 أو أقدم)
 - 9.4.3. جزء البيانات من سجل XLOG (الإصدار 9.5 أو أحدث)
 
-## 9.4.1. جزء الترويسة من سجل XLOG
+## 9.4.1. Header Portion of XLOG Record (جزء الترويسة من سجل XLOG)
 
 تحتوي جميع سجلات XLOG على جزء ترويسة عامة معرّف ببنية XLogRecord. وبنية الإصدار 9.4 وما قبله معروضة أدناه:
 
@@ -308,17 +308,17 @@ typedef struct XLogRecord
 
 الدالتان heap_xlog_insert وheap_xlog_update معرّفتان في [heapam.c](https://github.com/postgres/postgres/blob/master/src/backend/access/heap/heapam.c)؛ وxact_redo_commit معرّفة في [xact.c](https://github.com/postgres/postgres/blob/master/src/backend/access/transam/xact.c).
 
-## 9.4.2. جزء البيانات من سجل XLOG (الإصدار 9.4 أو أقدم)
+## 9.4.2. Data Portion of XLOG Record (versions 9.4 or earlier) (جزء البيانات من سجل XLOG (الإصدار 9.4 أو أقدم))
 
 يُصنَّف جزء البيانات من سجل XLOG إما ككتلة احتياطية (تحتوي على صفحة كاملة) أو ككتلة غير احتياطية (تحتوي على بيانات تختلف وفقًا للعملية).
 
 ![](/images/postgres-internals/pgsql09-fig-9-08.webp)
 
-#### الشكل 9.8. أمثلة على سجلات XLOG (الإصدار 9.4 أو أقدم).
+#### Figure 9.8. Examples of XLOG records (versions 9.4 or earlier). (الشكل 9.8. أمثلة على سجلات XLOG (الإصدار 9.4 أو أقدم).)
 
 تُوصف التخطيطات الداخلية لسجلات XLOG أدناه باستخدام أمثلة محددة.
 
-### 9.4.2.1. الكتلة الاحتياطية
+### 9.4.2.1. Backup Block (الكتلة الاحتياطية)
 
 تُعرض الكتلة الاحتياطية في الشكل 9.8(a). وهي تتكوّن من بنيتَي بيانات وكائن بيانات واحد:
 
@@ -343,7 +343,7 @@ typedef struct BkpBlock @ include/access/xlog_internal.h
 } BkpBlock;
 ```
 
-### 9.4.2.2. الكتلة غير الاحتياطية
+### 9.4.2.2. Non-Backup Block (الكتلة غير الاحتياطية)
 
 في الكتل غير الاحتياطية، يختلف تخطيط جزء البيانات وفقًا للعملية. ويُشرح هنا سجل XLOG الخاص بعبارة INSERT كمثال تمثيلي. انظر الشكل 9.8(b). وفي هذه الحالة، يتكوّن سجل XLOG من بنيتَي بيانات وكائن بيانات واحد:
 
@@ -407,7 +407,7 @@ typedef struct xl_heap_insert
 
 بنية xl_heap_header (الإصدار 9.4 أو أقدم) معرّفة في [heapam_xlog.h](https://github.com/postgres/postgres/blob/REL9_4_STABLE/src/include/access/heapam_xlog.h)، بينما بنية CheckPoint معرّفة في [pg_control.h](https://github.com/postgres/postgres/blob/REL9_4_STABLE/src/include/catalog/pg_control.h).
 
-## 9.4.3. جزء البيانات من سجل XLOG (الإصدار 9.5 أو أحدث)
+## 9.4.3. Data Portion of XLOG Record (versions 9.5 or later) (جزء البيانات من سجل XLOG (الإصدار 9.5 أو أحدث))
 
 في الإصدار 9.4 أو أقدم، لم يكن لسجلات XLOG تنسيق موحّد، إذ كان كل مدير موارد يعرّف تنسيقه الخاص. وقد جعل ذلك صيانة الشيفرة المصدرية وتنفيذ ميزات WAL جديدة يتزايد صعوبة.
 
@@ -417,7 +417,7 @@ typedef struct xl_heap_insert
 
 ![](/images/postgres-internals/pgsql09-fig-9-09.webp)
 
-#### الشكل 9.9. التنسيق الموحّد لسجل XLOG.
+#### Figure 9.9. Common XLOG record format. (الشكل 9.9. التنسيق الموحّد لسجل XLOG.)
 
 يحتوي جزء الترويسة على صفر أو أكثر من `XLogRecordBlockHeaders` وصفر أو واحد من `XLogRecordDataHeaderShort` (أو `XLogRecordDataHeaderLong`). ويجب أن يحتوي على واحد منها على الأقل.
 
@@ -568,11 +568,11 @@ typedef struct XLogRecordDataHeaderLong
 
 ![](/images/postgres-internals/pgsql09-fig-9-10.webp)
 
-#### الشكل 9.10. أمثلة على سجلات XLOG (الإصدار 9.5 أو أحدث).
+#### Figure 9.10. Examples of XLOG records (versions 9.5 or later). (الشكل 9.10. أمثلة على سجلات XLOG (الإصدار 9.5 أو أحدث).)
 
 وفيما يلي بعض الأمثلة المحددة.
 
-### 9.4.3.1. الكتلة الاحتياطية
+### 9.4.3.1. Backup Block (الكتلة الاحتياطية)
 
 تُعرض الكتلة الاحتياطية الناتجة عن عبارة INSERT في الشكل 9.10(a). وهي تتكوّن من أربع بنى بيانات وكائن بيانات واحد:
 
@@ -586,7 +586,7 @@ typedef struct XLogRecordDataHeaderLong
 
 وتخزّن بنيتا الترويسة هاتان معًا البيانات نفسها التي كانت تخزّنها بنية BkBlock المستخدمة حتى الإصدار 9.4.
 
-#### قسم البيانات الرئيسية
+#### Main Data Section (قسم البيانات الرئيسية)
 
 تحوي بنية XLogRecordDataHeaderShort طول بنية xl_heap_insert، التي تعمل كبيانات رئيسية للسجل.
 
@@ -600,13 +600,13 @@ typedef struct XLogRecordDataHeaderLong
 
 ![](/images/postgres-internals/pgsql09-fig-9-11.webp)
 
-#### الشكل 9.11. سجل XLOG يحتوي على كتلة احتياطية (wal_level = logical).
+#### Figure 9.11. XLOG record with a Backup Block (wal_level = logical). (الشكل 9.11. سجل XLOG يحتوي على كتلة احتياطية.)
 
 هذا التصميم بالغ الأهمية من أجل **النسخ المتماثل المنطقي**. فهو يتيح لعملية walsender تجاوز FPI الفيزيائية وفكّ ترميز معلومات الصف المخزّنة في البيانات الرئيسية مباشرة. وبذلك يحقّق PostgreSQL عملية فكّ ترميز فعّالة مستقلة عن التخطيط الفيزيائي للصفحة.
 
 ويضمن ذلك أداءً عاليًا وإنتاجية ثابتة حتى خلال «طفرة نقاط التفتيش» التي يتكرر فيها توليد FPI.
 
-### 9.4.3.2. الكتلة غير الاحتياطية
+### 9.4.3.2. Non-Backup Block (الكتلة غير الاحتياطية)
 
 يُعرض سجل الكتلة غير الاحتياطية الناتج عن عبارة INSERT في الشكل 9.10(b). وهو يتكوّن من أربع بنى بيانات وكائن بيانات واحد:
 
@@ -650,7 +650,7 @@ typedef struct xl_heap_insert
 
 [^1]: مع أن سجل نقطة التفتيش الجديد أكبر من السابق، فإنه يتضمّن متغيّرات أكثر.
 
-# 9.5. كتابة سجلات XLOG
+# 9.5. Writing of XLOG Records (كتابة سجلات XLOG)
 
 يقدّم هذا القسم نظرة شاملة على عملية كتابة سجلات XLOG.
 
@@ -701,14 +701,14 @@ exec_simple_query() @postgres.c
 
 ![](/images/postgres-internals/pgsql09-fig-9-12.webp)
 
-#### الشكل 9.12. تسلسل كتابة سجلات XLOG.
+#### Figure 9.12. Write-sequence of XLOG records. (الشكل 9.12. تسلسل كتابة سجلات XLOG.)
 
 - (5) تكتب الدالة XLogWrite() جميع سجلات XLOG من مخزن WAL المؤقت وتدفعها إلى ملف قطعة WAL. وإذا كانت المعلمة [wal_sync_method](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-WAL-SYNC-METHOD) مضبوطة على ‘open_sync’ أو ‘open_datasync’، تُكتب السجلات تزامنيًا. وفي هذه الحالة، تكتب الدالة جميع السجلات باستدعاء النظام open() مع العلامة ‘O_SYNC’ أو ‘O_DSYNC’. وإذا كانت المعلمة مضبوطة على ‘fsync’ أو ‘fsync_writethrough’ أو ‘fdatasync’، ينفّذ النظام استدعاء النظام المقابل: fsync() أو fcntl() مع خيار F_FULLFSYNC أو fdatasync(). وتضمن هذه الاستدعاءات كتابة جميع سجلات XLOG إلى وسيط التخزين.
 - (6) تغيّر الدالة TransactionIdCommitTree() حالة المعاملة من ‘IN_PROGRESS’ إلى ‘COMMITTED’ في CLOG.
 
 ![](/images/postgres-internals/pgsql09-fig-9-13.webp)
 
-#### الشكل 9.13. تسلسل كتابة سجلات XLOG. (تابع من الشكل 9.12)
+#### Figure 9.13. Write-sequence of XLOG records. (continued from Figure 9.12) (الشكل 9.13. تسلسل كتابة سجلات XLOG. (تابع من الشكل 9.12))
 
 في المثال أعلاه، أدّى الالتزام إلى كتابة سجلات XLOG في قطعة WAL. ومع ذلك، تحدث هذه الكتابة في أي من الحالات التالية:
 
@@ -718,7 +718,7 @@ exec_simple_query() @postgres.c
 
 وإذا حدث أي من ذلك، تُكتب جميع سجلات WAL الموجودة في مخزن WAL المؤقت إلى ملف قطعة WAL بصرف النظر عن حالة الالتزام الخاصة بمعاملاتها.
 
-## 9.5.1. ملاحظة حول كتابة سجلات XLOG
+## 9.5.1. Remark on Writing XLOG records (ملاحظة حول كتابة سجلات XLOG)
 
 تولّد عمليات لغة معالجة البيانات (DML) عادةً سجلات XLOG، لكن العمليات غير المتعلقة بـDML يمكنها أيضًا توليدها.
 
@@ -736,15 +736,15 @@ exec_simple_query() @postgres.c
 
 [^1]: يُبلّغ المستخدمون أحيانًا عن زيادات غير متوقعة في استهلاك قطع WAL رغم تنفيذ أوامر SELECT فقط. وفي مثل هذه الحالات، تحقّق مما إذا كانت أوامر SELECT FOR UPDATE قيد التنفيذ.
 
-# 9.6. عمليات WAL ذات الصلة
+# 9.6. WAL related processes (عمليات WAL ذات الصلة)
 
-## 9.6.1. عملية كاتب WAL
+## 9.6.1. WAL Writer Process (عملية كاتب WAL)
 
 كاتب WAL عملية خلفية تفحص مخزن WAL المؤقت دوريًا وتكتب جميع سجلات XLOG غير المكتوبة إلى قطع WAL. وتساعد هذه العملية على تجنّب اندفاعات كتابة XLOG. وإذا لم يكن كاتب WAL مفعّلًا، فقد تصبح كتابة XLOG عنق زجاجة عند الالتزام بكمية كبيرة من البيانات دفعة واحدة.
 
 كاتب WAL مفعّل افتراضيًا ولا يمكن تعطيله. وتضبط معلمة الإعداد [wal_writer_delay](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-WAL-WRITER-DELAY) فترة الفحص، وقيمتها الافتراضية 200 ميلي ثانية.
 
-## 9.6.2. عملية مُلخِّص WAL
+## 9.6.2. WAL Summarizer Process (عملية مُلخِّص WAL)
 
 أُدخلت في الإصدار 17 (2024) لدعم النسخ الاحتياطية التزايدية (الموصوفة في القسم 10.5)، وتتتبّع عملية مُلخِّص WAL التغييرات في جميع كتل قاعدة البيانات، بما فيها العلاقات وخرائط الظهور.
 
@@ -754,7 +754,7 @@ exec_simple_query() @postgres.c
 
 لاحظ أن مُلخِّص WAL **لا يتتبّع تفريعة خريطة المساحة الحرة** لأنها لا تُسجَّل في WAL تسجيلًا سليمًا.
 
-### 9.6.2.1. مخطط عمل عملية مُلخِّص WAL
+### 9.6.2.1. Outline of how WAL Summarizer process works (مخطط عمل عملية مُلخِّص WAL)
 
 تعمل عملية مُلخِّص WAL كما يلي:
 
@@ -798,7 +798,7 @@ testdb=# SELECT tli, start_lsn, end_lsn FROM pg_available_wal_summaries() ORDER 
 
 يحذف PostgreSQL ملفات الملخّص تلقائيًا بعد مرور المدة التي تحدّدها [wal_summary_keep_time](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-WAL-SUMMARY-KEEP-TIME) (افتراضيًا 10 أيام) منذ إنشائها.
 
-### 9.6.2.2. محتويات ملف الملخّص
+### 9.6.2.2. Contents of a Summary File (محتويات ملف الملخّص)
 
 لتوضيح محتوى ملف الملخّص، ينشئ المثال التالي أربعة جداول (t1 وt2 وt3 وt4)، يتكوّن كل منها من أربع كتل.
 
@@ -864,7 +864,7 @@ CHECKPOINT
 
 تعرض الدالة [pg_wal_summary_contents(timeline, start_lsn, end_lsn)](https://www.postgresql.org/docs/current/functions-info.html#FUNCTIONS-INFO-WAL-SUMMARY) جميع الكتل المتغيّرة بين ‘start_lsn’ و’end_lsn’. ويتضمّن الخرج filenode (OID)، ورقم الكتلة، ورقم التفريعة، وعلامة ‘is_limit_block’.
 
-#### [1] كتل معدَّلة
+#### [1] Modified blocks ([1] كتل معدَّلة)
 
 يُحدَّث صفّان في الجدول t1.
 
@@ -892,9 +892,9 @@ testdb-#  	WHERE s.relfilenode = p.oid AND p.relname = 't1';
 
 ![](/images/postgres-internals/pgsql09-fig-9-14.webp)
 
-#### الشكل 9.14. تعديل الجدول t1.
+#### Figure 9.14. The modification of table t1. (الشكل 9.14. تعديل الجدول t1.)
 
-#### [2] كتل مضافة
+#### [2] Added blocks ([2] كتل مضافة)
 
 أُضيف 150 صفًّا جديدًا إلى الجدول t2.
 
@@ -925,9 +925,9 @@ testdb=# select * from pg_freespace('t2');
 
 ![](/images/postgres-internals/pgsql09-fig-9-15.webp)
 
-#### الشكل 9.15. تعديل الجدول t2.
+#### Figure 9.15. The modification of table t2. (الشكل 9.15. تعديل الجدول t2.)
 
-#### [3] كتل مُزالة
+#### [3] Removed blocks ([3] كتل مُزالة)
 
 عند حذف كتل بعد رقم كتلة معيّن، تسجّل العملية الكتلة الحدّية وتضبط **is_limit_block** على **true**. وتعمل هذه الكتلة الحدّية ككتلة إنهاء افتراضية.
 
@@ -962,9 +962,9 @@ testdb=# select * from pg_freespace('t3');
 
 ![](/images/postgres-internals/pgsql09-fig-9-16.webp)
 
-#### الشكل 9.16. تعديل الجدول t3.
+#### Figure 9.16. The modification of table t3. (الشكل 9.16. تعديل الجدول t3.)
 
-#### [4] اقتطاع جميع الكتل
+#### [4] Truncated all blocks ([4] اقتطاع جميع الكتل)
 
 عند اقتطاع الجدول t4، يُضبط رقم الكتلة لجميع الكتل المرتبطة على 0، وتُضبط **is_limit_block** على **true**.
 
@@ -990,11 +990,11 @@ testdb=# select * from pg_freespace('t4');
 
 ![](/images/postgres-internals/pgsql09-fig-9-17.webp)
 
-#### الشكل 9.17. تعديل الجدول t4.
+#### Figure 9.17. The modification of table t4. (الشكل 9.17. تعديل الجدول t4.)
 
 وتحدث النتيجة نفسها عند تنفيذ أمر DROP TABLE.
 
-#### [5] إنشاء جدول جديد
+#### [5] Created new table ([5] إنشاء جدول جديد)
 
 عند إنشاء جدول جديد، يُضبط رقم الكتلة على 0، وتُضبط **is_limit_block** على **true**.
 
@@ -1019,9 +1019,9 @@ testdb-#  	WHERE s.relfilenode = p.oid AND p.relname = 't5';
 
 ![](/images/postgres-internals/pgsql09-fig-9-18.webp)
 
-#### الشكل 9.18. تعديل الجدول t5.
+#### Figure 9.18. The modification of table t5. (الشكل 9.18. تعديل الجدول t5.)
 
-# 9.7. معالجة نقاط التفتيش في PostgreSQL
+# 9.7. Checkpoint Processing in PostgreSQL (معالجة نقاط التفتيش في PostgreSQL)
 
 في PostgreSQL، تنفّذ عملية نقاط التفتيش (الخلفية) نقاط التفتيش. وتبدأ هذه العملية عند حدوث أحد الأحداث التالية:
 
@@ -1042,7 +1042,7 @@ testdb-#  	WHERE s.relfilenode = p.oid AND p.relname = 't5';
 - 9.7.1. مخطط معالجة نقاط التفتيش
 - 9.7.2. ملف pg_control
 
-## 9.7.1. مخطط معالجة نقاط التفتيش
+## 9.7.1. Outline of the Checkpoint Processing (مخطط معالجة نقاط التفتيش)
 
 لمعالجة نقاط التفتيش جانبان: التحضير لاستعادة قاعدة البيانات، وتنظيف الصفحات القذرة في تجمّع المخزن المؤقت المشترك.
 
@@ -1050,7 +1050,7 @@ testdb-#  	WHERE s.relfilenode = p.oid AND p.relname = 't5';
 
 ![](/images/postgres-internals/pgsql09-fig-9-19.webp)
 
-#### الشكل 9.19. المعالجة الداخلية لنقطة تفتيش PostgreSQL.
+#### Figure 9.19. Internal processing of PostgreSQL Checkpoint. (الشكل 9.19. المعالجة الداخلية لنقطة تفتيش PostgreSQL.)
 
 - (1) **تخزين نقطة إعادة التنفيذ**: عند بدء نقطة تفتيش، تخزّن عملية نقاط التفتيش نقطة إعادة التنفيذ في الذاكرة. ونقطة إعادة التنفيذ هي LSN الخاص بسجل XLOG المكتوب في لحظة بدء نقطة التفتيش. وتبدأ استعادة قاعدة البيانات من هذه النقطة.
 - (2) **دفع الذاكرة المشتركة**: تدفع عملية نقاط التفتيش جميع البيانات الموجودة في الذاكرة المشتركة (مثل محتويات clog) إلى وسيط التخزين.
@@ -1090,7 +1090,7 @@ typedef struct CheckPoint
 } CheckPoint;
 ```
 
-## 9.7.2. ملف pg_control
+## 9.7.2. pg_control File (ملف pg_control)
 
 ملف pg_control ضروري لاستعادة قاعدة البيانات لأنه يحتوي على معلومات نقطة التفتيش الأساسية. وإذا تلف هذا الملف أو تعذّرت قراءته، فلا يمكن أن تبدأ عملية الاستعادة لأن نقطة البداية مفقودة.
 
@@ -1126,7 +1126,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 انظر [هذا الموضوع](https://www.postgresql.org/message-id/E1eC87v-0008E6-Ih%40gemulon.postgresql.org) لمزيد من التفاصيل.
 
-# 9.8. استعادة قاعدة البيانات في PostgreSQL
+# 9.8. Database Recovery in PostgreSQL (استعادة قاعدة البيانات في PostgreSQL)
 
 ينفّذ PostgreSQL استعادة قائمة على سجل إعادة التنفيذ. وإذا انهار خادم قاعدة البيانات، يستعيد PostgreSQL تجمّع قاعدة البيانات بإعادة تنفيذ سجلات XLOG في ملفات قطع WAL بالتسلسل بدءًا من نقطة إعادة التنفيذ.
 
@@ -1137,7 +1137,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 - 9.8.1. معالجة الاستعادة
 - 9.8.2. مقارنة LSN وعدم التأثر بالتكرار
 
-## 9.8.1. معالجة الاستعادة
+## 9.8.1. Recovery Processing (معالجة الاستعادة)
 
 يتعلق الجانب الأول ببدء عملية الاستعادة. فعند تشغيل PostgreSQL، يقرأ ملف pg_control. وتصف التفاصيل التالية عملية الاستعادة من تلك النقطة.
 
@@ -1145,7 +1145,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 ![](/images/postgres-internals/pgsql09-fig-9-20.webp)
 
-#### الشكل 9.20. تفاصيل عملية الاستعادة.
+#### Figure 9.20. Details of the recovery process. (الشكل 9.20. تفاصيل عملية الاستعادة.)
 
 - (1) يقرأ PostgreSQL جميع العناصر في ملف pg_control عند بدء التشغيل. وإذا كان عنصر *state* هو ‘in production’، يدخل PostgreSQL في وضع الاستعادة لأن قاعدة البيانات لم تُوقف إيقافًا طبيعيًا.
 - وإذا كانت الحالة ‘shut down’، يدخل PostgreSQL في وضع بدء التشغيل الطبيعي.
@@ -1157,7 +1157,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 - إذا كان سجل XLOG المعاد تنفيذه كتلة احتياطية، يكتب المدير فوق صفحة الجدول المقابلة بصرف النظر عن LSN الخاص بها.
 - وإلا، فلا يعيد المدير تنفيذ سجل XLOG غير الاحتياطي إلا إذا كان LSN الخاص بالسجل أكبر من pd_lsn الخاص بالصفحة المقابلة.
 
-## 9.8.2. مقارنة LSN وعدم التأثر بالتكرار
+## 9.8.2. LSN Comparison and Idempotency (مقارنة LSN وعدم التأثر بالتكرار)
 
 تتعلق النقطة الثانية بمقارنة LSN: لماذا يجب مقارنة LSN الخاص بالكتلة غير الاحتياطية مع pd_lsn الخاص بالصفحة المقابلة.
 
@@ -1165,7 +1165,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 ![](/images/postgres-internals/pgsql09-fig-9-21.webp)
 
-#### الشكل 9.21. عمليات الإدراج أثناء عمل الكاتب الخلفي.
+#### Figure 9.21. Insertion operations during the background writer working. (الشكل 9.21. عمليات الإدراج أثناء عمل الكاتب الخلفي.)
 
 - (1) يُدرج PostgreSQL صفًّا في الجدول TABLE_A ويكتب سجل XLOG عند LSN_1.
 - (2) تكتب عملية نقاط التفتيش صفحة TABLE_A إلى وسيط التخزين. وعند هذه النقطة، يكون pd_lsn الخاص بالصفحة هو LSN_1.
@@ -1177,7 +1177,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 ![](/images/postgres-internals/pgsql09-fig-9-22.webp)
 
-#### الشكل 9.22. استعادة قاعدة البيانات.
+#### Figure 9.22. Database recovery. (الشكل 9.22. استعادة قاعدة البيانات.)
 
 - (1) يحمّل PostgreSQL أول سجل XLOG وصفحة TABLE_A. ولا يعيد تنفيذ السجل لأن LSN الخاص بالسجل (LSN_1) ليس أكبر من LSN الخاص بالصفحة (وهو أيضًا LSN_1). فلا حاجة لإعادة تنفيذه.
 - (2) بعد ذلك، يعيد PostgreSQL تنفيذ سجل XLOG الثاني لأن LSN الخاص بالسجل (LSN_2) أكبر من pd_lsn الحالي لصفحة TABLE_A (LSN_1).
@@ -1186,7 +1186,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 في المقابل، فإن عملية إعادة التنفيذ للكتل الاحتياطية **عديمة التأثر بالتكرار**، أي يمكن إعادة تنفيذ هذه الكتل عدة مرات بصرف النظر عن LSN الخاص بها.
 
-# 9.9. إدارة ملفات قطع WAL
+# 9.9. WAL Segment Files Management (إدارة ملفات قطع WAL)
 
 يكتب PostgreSQL سجلات XLOG في ملفات قطع WAL المخزّنة في الدليل الفرعي pg_wal (المسمى pg_xlog في الإصدار 9.6 أو أقدم). ويُبدَّل إلى ملف قطعة WAL جديد كلما امتلأ الملف الحالي. ويتغيّر عدد ملفات WAL وفقًا لمعلمات الإعداد ونشاط الخادم.
 
@@ -1199,7 +1199,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 - 9.9.1. تبديل قطع WAL
 - 9.9.2. إدارة قطع WAL
 
-## 9.9.1. تبديل قطع WAL
+## 9.9.1. WAL Segment Switches (تبديل قطع WAL)
 
 تحدث عمليات تبديل قطع WAL عند حدوث أي من الأحداث التالية:
 
@@ -1209,7 +1209,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 عند تبديل ملف قطعة WAL، يعيد PostgreSQL تدويره عادةً (بإعادة تسميته وإعادة استخدامه) للاستخدام المستقبلي. ومع ذلك، قد يُحذف الملف لاحقًا إذا لم تعد هناك حاجة إليه.
 
-## 9.9.2. إدارة قطع WAL
+## 9.9.2. WAL Segment Management (إدارة قطع WAL)
 
 كلما بدأت نقطة تفتيش، يقدّر PostgreSQL عدد ملفات قطع WAL اللازمة لدورة نقطة التفتيش التالية ويجهّزها. ويستند هذا التقدير إلى استهلاك WAL في دورات نقاط التفتيش السابقة.
 
@@ -1227,7 +1227,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 ![](/images/postgres-internals/pgsql09-fig-9-23.webp)
 
-#### الشكل 9.23. إعادة تدوير ملفات قطع WAL وحذفها عند نقطة تفتيش.
+#### Figure 9.23. Recycling and removing WAL segment files at a checkpoint. (الشكل 9.23. إعادة تدوير ملفات قطع WAL وحذفها عند نقطة تفتيش.)
 
 وإذا تطلّب ارتفاع مفاجئ في نشاط WAL مزيدًا من القطع، ينشئ PostgreSQL ملفات قطع WAL جديدة ما دام الحجم الكلي يبقى دون max_wal_size.
 
@@ -1235,7 +1235,7 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 ![](/images/postgres-internals/pgsql09-fig-9-24.webp)
 
-#### الشكل 9.24. إنشاء ملف قطعة WAL.
+#### Figure 9.24. Creating WAL segment file. (الشكل 9.24. إنشاء ملف قطعة WAL.)
 
 يتكيّف عدد ملفات قطع WAL مع نشاط الخادم. وإذا زاد معدل كتابة WAL باستمرار، يزداد العدد المقدَّر للملفات والحجم الكلي تدريجيًا. وبالعكس، إذا انخفض معدل الكتابة، تنخفض هذه القيم.
 
@@ -1243,13 +1243,13 @@ Latest checkpoint's REDO WAL file:    000000010000000000000016
 
 ![](/images/postgres-internals/pgsql09-fig-9-25.webp)
 
-#### الشكل 9.25. نقاط التفتيش وإعادة تدوير ملفات قطع WAL.
+#### Figure 9.25. Checkpointing and recycling WAL segment files. (الشكل 9.25. نقاط التفتيش وإعادة تدوير ملفات قطع WAL.)
 
-### 9.9.2.1. عوامل أخرى
+### 9.9.2.1. Other Factors (عوامل أخرى)
 
 تؤثر المعلمة [wal_keep_size](http://www.postgresql.org/docs/current/static/runtime-config-replication.html#GUC-WAL-KEEP-SIZE) (أو wal_keep_segments في الإصدار 12 أو أقدم) وميزة [فتحة النسخ](http://www.postgresql.org/docs/current/static/warm-standby.html#STREAMING-REPLICATION-SLOTS) أيضًا في عدد ملفات قطع WAL.
 
-# 9.10. الأرشفة المستمرة وسجلات الأرشيف
+# 9.10. Continuous Archiving and Archive Logs (الأرشفة المستمرة وسجلات الأرشيف)
 
 **الأرشفة المستمرة** ميزة تنسخ ملفات قطع WAL إلى منطقة أرشيف كلما حدث تبديل لقطعة WAL. وتؤدي عملية *الأرشفة (الخلفية)* هذه المهمة. ويُعرف الملف المنسوخ باسم **سجل الأرشيف**. وتُستخدم هذه الميزة عادةً من أجل النسخ الاحتياطي الفيزيائي الساخن والاستعادة الزمنية (PITR)، وهما موصوفان في [الفصل 10](/book/postgres-internals/pgsql10/index).
 
@@ -1263,7 +1263,7 @@ archive_command = 'cp %p /home/postgres/archives/%f'
 
 ![عند تبديل ملف قطعة WAL المسمى WAL_7، يُنسخ الملف إلى منطقة الأرشيف باسم Archive log 7.](/images/postgres-internals/pgsql09-fig-9-26.webp)
 
-#### الشكل 9.26. الأرشفة المستمرة.
+#### Figure 9.26. Continuous archiving. (الشكل 9.26. الأرشفة المستمرة.)
 
 عند تبديل ملف قطعة WAL المسمى WAL_7، يُنسخ الملف إلى منطقة الأرشيف باسم Archive log 7.
 

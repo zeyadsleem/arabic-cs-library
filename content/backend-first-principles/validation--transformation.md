@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=qedj_JjjL-U&t=1309s"
 ---
 
-## معاملات الاستعلام نصوص دائمًا
+## Query parameters are always text (معاملات الاستعلام نصوص دائمًا)
 
 يعرض المؤلف واجهة لجلب العلامات المرجعية مع ترقيم صفحات:
 
@@ -26,11 +26,11 @@ valid: limit >= 1 && limit <= 10000
 
 ![رسم المؤلف: دائرة التحقق بجانب المتحكم، وطلب العلامات المرجعية بمعاملَي الصفحة والحد](/images/backend-first-principles/validation--transformation--query.jpg)
 
-## حدود ذات معنى
+## Meaningful bounds (حدود ذات معنى)
 
 الحدود ليست زخرفًا. أن تسمح بحدّ أعلى للصفحة يمنع طلبًا يجرّ الجدول كله، وأن تسمح بحدّ أعلى للحد يمنع إغراق الخادم بكمية لا يقدر عليها. وهي أرقام تُختار من قدرة النظام، لا من فراغ.
 
-## المراجع
+## References (المراجع)
 
 - [الفيديو على يوتيوب](https://www.youtube.com/watch?v=qedj_JjjL-U&t=1309s)
 - [موقع JSON Schema الرسمي](https://json-schema.org/)

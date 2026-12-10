@@ -4,7 +4,7 @@ lang: ar
 source: "https://programming-26.mooc.fi/support-and-assistance"
 ---
 
-### الإرشاد خلال فصل الخريف
+### Guidance during autumn (الإرشاد خلال فصل الخريف)
 
 **سيتم تحديث جدول الإرشاد في مطلع شهر سبتمبر، مع توفّر مواعيد إرشاد أكثر**
 

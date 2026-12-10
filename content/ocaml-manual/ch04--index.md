@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 4 Labeled arguments (الوسائط المُعنونة)
+# 4 Labeled arguments (الفصل 4: الوسائط المُعنونة)
 
 *كتب هذا الفصل جاك غاريغ*
 

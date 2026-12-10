@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=1250s"
 ---
 
-## السؤال الذي يبدأ به كل فريق
+## The question every team starts with (السؤال الذي يبدأ به كل فريق)
 
 إن كان الملف عقدًا بين الشيفرة والعميل، فأيّهما يكتب أولًا؟ جوابان، وكلاهما مستعمل في الصناعة.
 
@@ -35,11 +35,11 @@ const contract = {
 
 ![لقطة من الفيديو تظهر مقارنة بين مسارين لتوليد الملف: تعليقات فوق handler تُقرأ بـ parser، وكائنات في الشيفرة تُقرأ بـ generator، وتحتهما ملاحظة أن الشيفرة أفضل من التعليقات وأسهل صيانة](/images/backend-first-principles/openapi--code-first-vs-design-first--generator.jpg)
 
-## الحكم العملي
+## The practical judgement (الحكم العملي)
 
 الطريقتان تصلان إلى الملف نفسه. والفرق في أيّهما يملك الحقيقة: في الـ code-first الحقيقة في الشيفرة والملف يتبعها، وفي الـ design-first الحقيقة في الملف والشيفرة تتبعه. والأهم في الحالتين أن يكون هناك مصدر واحد، لا ثلاثة كما بدأنا الفصل.
 
-## المراجع
+## References (المراجع)
 
 - [الفيديو على يوتيوب](https://www.youtube.com/watch?v=CwKsU84jIWs&t=1250s)
 - [مواصفة OpenAPI](https://spec.openapis.org/oas/latest.html)

@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 21 Native debugging (gdb, lldb) (التنقيح الأصلي)
+# 21 Native debugging (gdb, lldb) (الفصل 21: التنقيح الأصلي (gdb, lldb))
 
 ## 21.1 Overview (نظرة عامة)
 

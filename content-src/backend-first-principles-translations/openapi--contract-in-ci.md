@@ -2,7 +2,7 @@
 title: "العقد كفحص في خط البناء"
 ---
 
-## ست مراحل من ملف واحد
+## Six stages from a single file (ست مراحل من ملف واحد)
 
 حين يكون الملف هو المصدر، تتفرّع عنه ست مراحل، وكلها تقرأ الملف نفسه: lint ثم mock ثم client ثم server ثم docs ثم test. وهذه هي صورة خط النشر في الـ design-first.
 
@@ -28,13 +28,13 @@ npx @scalar/cli serve openapi.yaml
 
 ![لقطة من الفيديو تظهر خط المراحل الست: lint ثم mock ثم client ثم server ثم docs ثم test، وتحتها ملف openapi.yaml واحد يغذّيها كلها](/images/backend-first-principles/openapi--contract-in-ci--pipeline.jpg)
 
-## لماذا يصلح هذا كفحص في خط البناء
+## Why this works as a check in the pipeline (لماذا يصلح هذا كفحص في خط البناء)
 
 لأن كل مرحلة تفشل بصوت عالٍ. الملف المخالف للمواصفة يسقط في الـ lint، والـ handler المخالف يسقط في التصريف، والتنفيذ المخالف يسقط في اختبار العقد. فلا يصل إلى الإنتاج تغيير لم يوافق عليه العقد.
 
 ولهذا تنشر المنصّات الكبيرة ملفها: ملف GitHub نحو ثلاث مئة وأربعة وأربعين ألف سطر، وملف Stripe نحو مئة وواحد وسبعين ألفًا، ليقرأه أي عميل يريد التكامل معها. ولهذا أيضًا صار الملف هو ما يُعطى للوكيل الذكي ليعرف كيف ينادي أداتك.
 
-## المراجع
+## References (المراجع)
 
 - [الفيديو على يوتيوب](https://www.youtube.com/watch?v=CwKsU84jIWs&t=2300s)
 - [مواصفة OpenAPI](https://spec.openapis.org/oas/latest.html)
