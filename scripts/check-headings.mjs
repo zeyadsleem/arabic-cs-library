@@ -36,6 +36,7 @@
 // that are correct as they stand and would drown the signal.
 
 import fs from 'node:fs';
+import { spawnSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -54,10 +55,13 @@ const HEADING = /^(#{1,6})[ \t]+(.+?)[ \t]*$/;
 // mit-6100l alone carries hundreds of Python comments that way.
 const FENCE = /^[ \t]*(`{3,}|~{3,})/;
 
-const args = process.argv.slice(2).filter((a, i, all) => a !== '--root' && all[i - 1] !== '--root');
+const args = process.argv.slice(2).filter((a, i, all) => a !== '--root' && all[i - 1] !== '--root' && a !== '--against' && all[i - 1] !== '--against');
 const json = args.includes('--json');
 const verbose = args.includes('--verbose');
 const bilingualOnly = args.includes('--bilingual-only');
+const rawArgs = process.argv.slice(2);
+const againstIndex = rawArgs.indexOf('--against');
+const against = againstIndex !== -1 ? rawArgs[againstIndex + 1] : null;
 const named = args.filter((a) => !a.startsWith('--'));
 
 function listCourses() {
@@ -90,7 +94,10 @@ function walk(dir, out = []) {
 // shell comment inside a fence is not a heading, and a sample `# Title` inside
 // one is the source's example text, not this page's structure.
 function scan(file) {
-  const text = fs.readFileSync(file, 'utf8');
+  return scanText(fs.readFileSync(file, 'utf8'));
+}
+
+function scanText(text) {
   const lines = text.split('\n');
   let i = 0;
   if (lines[0] === '---') {
@@ -150,6 +157,20 @@ function firstScript(text) {
   return 'none';
 }
 
+/** Arabic letters only, so a comparison ignores spacing, punctuation and the
+ * English half that was added in front. */
+function arabicLetters(text) {
+  return text.replace(/[^\u0600-\u06FF]/g, '');
+}
+
+/** Headings of a file at a git revision, or null when the file did not exist. */
+function headingsAtRef(ref, file) {
+  const shown = spawnSync('git', ['show', `${ref}:${file}`], { cwd: root, encoding: 'utf8' });
+  if (shown.status !== 0) return null;
+  const { headings: found } = scanText(shown.stdout);
+  return found;
+}
+
 function levelSplit(violations) {
   const split = { h1: 0, deeper: 0 };
   for (const violation of violations) {
@@ -180,6 +201,31 @@ function checkCourse(course) {
         line: heading.line,
         text: heading.text,
       });
+    }
+
+    // Arabic that got shorter or was replaced while the English went in front.
+    // A conversion may add English and may move the Arabic behind it; it may not
+    // drop or re-word the Arabic the heading already had. Positional pairing only,
+    // and only where the heading count matches, so a shifted page is skipped
+    // rather than misread.
+    if (against) {
+      const base = headingsAtRef(against, `content/${course}/${rel}`);
+      if (base && base.length === found.length) {
+        for (let i = 0; i < found.length; i += 1) {
+          const before = arabicLetters(base[i].text);
+          const now = arabicLetters(found[i].text);
+          if (!before) continue;
+          if (now.includes(before)) continue;
+          violations.push({
+            kind: 'clipped-arabic',
+            level: found[i].level,
+            file: `content/${course}/${rel}`,
+            line: found[i].line,
+            text: found[i].text,
+            note: `at ${against}: ${base[i].text}`,
+          });
+        }
+      }
     }
 
     // A heading that lost its marker: a body line that begins with a heading
@@ -248,6 +294,7 @@ if (json) {
           h1: r.levels.h1,
           deeper: r.levels.deeper,
           lostMarker: r.violations.filter((v) => v.kind === 'lost-marker').length,
+          clippedArabic: r.violations.filter((v) => v.kind === 'clipped-arabic').length,
           warnings: r.warnings.length,
         })),
         total,
@@ -261,13 +308,14 @@ if (json) {
   for (const result of results) {
     const noLatin = result.violations.filter((v) => v.kind === 'no-latin').length;
     const lost = result.violations.filter((v) => v.kind === 'lost-marker').length;
+    const clipped = result.violations.filter((v) => v.kind === 'clipped-arabic').length;
     const flag = result.violations.length ? 'FAIL' : 'ok  ';
     console.log(
       `${flag} ${result.course.padEnd(28)} ${String(result.files).padStart(4)} pages ${String(
         result.headings,
       ).padStart(5)} headings  no-latin ${String(noLatin).padStart(4)}  lost-marker ${String(
         lost,
-      ).padStart(3)}  H1 ${String(result.levels.h1).padStart(4)}  H2+ ${String(
+      ).padStart(3)}  clipped-arabic ${String(clipped).padStart(4)}  H1 ${String(result.levels.h1).padStart(4)}  H2+ ${String(
         result.levels.deeper,
       ).padStart(4)}  warnings ${String(result.warnings.length).padStart(3)}`,
     );
