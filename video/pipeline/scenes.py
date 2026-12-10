@@ -32,7 +32,7 @@ def esc(text: str) -> str:
 # "-" and ">" belong inside a run: splitting "scheme->number" at the
 # arrow leaves the arrow itself in the Arabic run, where RTL reorders it
 # and the card reads "scheme<-number".
-LATIN_RUN = re.compile(r"([A-Za-z][A-Za-z0-9_().\[\]\->]*)")
+LATIN_RUN = re.compile(r"([A-Za-z][A-Za-z0-9_().\[\]\->!?+*/=%#@:]*)")
 
 
 def esc_mixed(text: str) -> str:
