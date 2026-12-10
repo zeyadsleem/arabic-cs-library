@@ -14,9 +14,9 @@ export const Button = (props: ButtonProps) => {
 };
 ```
 
-ثم سننشئ أول قصة لنا تُسمّى — دون مفاجأة — `button.stories.tsx`.
+ثم سننشئ أول **story (القصة)** لنا تُسمّى — دون مفاجأة — `button.stories.tsx`.
 
-أولًا، استورد النوعين `Meta` و`StoryObj` لتحصل على الإكمال التلقائي الرائع في قصص TypeScript وكذلك الأمان النوعي المسؤول.
+أولًا، استورد النوعين `Meta` و`StoryObj` لتحصل على الإكمال التلقائي الرائع في **stories (القصص)** TypeScript وكذلك الأمان النوعي المسؤول.
 
 ```typescript
 import type { Meta, StoryObj } from '@storybook/react';
@@ -28,7 +28,7 @@ import type { Meta, StoryObj } from '@storybook/react';
 import { Button } from './button';
 ```
 
-يحتوي التصدير الافتراضي، `Meta`، على البيانات الوصفية الخاصة بقصص هذا المكوّن. ويتحكّم حقل العنوان في مكان ظهور القصص في الشريط الجانبي.
+يحتوي التصدير الافتراضي، `Meta`، على البيانات الوصفية الخاصة بstories هذا المكوّن. ويتحكّم حقل العنوان في مكان ظهور stories في الشريط الجانبي.
 
 ```typescript
 const meta: Meta<typeof Button> = {
@@ -39,7 +39,7 @@ const meta: Meta<typeof Button> = {
 export default meta;
 ```
 
-كل تصدير باسم هو قصة. وستحتاج إلى تصدير واحد على الأقل باسم إن أردت أن ترى أي شيء.
+كل تصدير باسم هو story. وستحتاج إلى تصدير واحد على الأقل باسم إن أردت أن ترى أي شيء.
 
 ```typescript
 type Story = StoryObj<typeof Button>;
@@ -72,11 +72,11 @@ export const Primary: Story = {
 
 إن شغّلت Storybook باستخدام `npm run storybook`، فسترى شيئًا مثل ما يلي:
 
-قصة زرّ أساسية في Storybook. ليست شيئًا يُذكر للنظر إليه، لكنها أول قصة لنا، وأظن أننا كان علينا البدء من مكان ما، أليس كذلك؟
+story زرّ أساسية في Storybook. ليست شيئًا يُذكر للنظر إليه، لكنها أول story لنا، وأظن أننا كان علينا البدء من مكان ما، أليس كذلك؟
 
-## استخدام `args`
+## Using `args` (استخدام `args`)
 
-بدلًا من تصيير المكوّن نفسه، يمكنك أن تختار استخدام كائن `args` سيُستخدم كخصائص (`props`) للمكوّن المصيَّر في القصة. وهذا يستفيد من [صيغة قصة المكوّن في Storybook](https://storybook.js.org/docs/api/csf).
+بدلًا من تصيير المكوّن نفسه، يمكنك أن تختار استخدام كائن `args` سيُستخدم كخصائص (`props`) للمكوّن المصيَّر في story. وهذا يستفيد من [صيغة story المكوّن في Storybook](https://storybook.js.org/docs/api/csf).
 
 ```typescript
 export const Primary: Story = {
@@ -90,7 +90,7 @@ export const Primary: Story = {
 
 ![تنفيذ أساسي للتحكّم في Storybook](/images/kinney/60d2c9b175606449.webp)
 
-## زرّنا الأساسي
+## Our base button (زرّنا الأساسي)
 
 فيما يلي النتيجة النهائية لزرّنا في هذه المرحلة:
 
@@ -115,4 +115,4 @@ export const Primary: Story = {
 };
 ```
 
-في الوقت الحالي، لا يفعل مكوّن `Button` لدينا شيئًا يُذكر وشكله *قبيح حقًّا*. لنُضِف شيئًا إلى الزرّ. لنُضِف بعض [الأنماط (variants)](https://stevekinney.com/courses/storybook/adding-variants) إلى القصة.
+في الوقت الحالي، لا يفعل مكوّن `Button` لدينا شيئًا يُذكر وشكله *قبيح حقًّا*. لنُضِف شيئًا إلى الزرّ. لنُضِف بعض [الأنماط (variants)](https://stevekinney.com/courses/storybook/adding-variants) إلى story.
