@@ -234,20 +234,29 @@ WASI) (WebAssembly (مع WASI))` repeats the English half's own first word insid
 the Arabic; the word the Arabic repeats is already standing in front of it, so it
 goes and the heading reads `WebAssembly (w/ WASI) (مع WASI)`.
 
-**When the inner parenthetical carries Arabic, the outer pair takes square
-brackets.** The rule above cannot help there, because dropping the inner pair
-would delete Arabic words, and the nesting is still a rendering problem. The
-heading keeps every Arabic word, parenthesis included, and writes the gloss in
-brackets so the two pairs never nest:
+**A heading and a page title follow the same two rules when the Arabic half
+carries a parenthetical of its own.** Take the inner parenthetical first, then
+decide how the outer pair is written:
+
+1. **The inner parenthetical is Latin only, and every word of it already stands
+   in the English half: delete it.** The rule above. The reader has just read
+   that word, so the Arabic loses nothing, and the nesting goes with it.
+2. **The inner parenthetical contains Arabic: keep it, and write the outer pair
+   in square brackets.** Deleting it would delete Arabic words, which no rule
+   permits, and nesting two sets of parentheses still renders badly in a
+   right-to-left line. The heading or title keeps every Arabic word, parenthesis
+   included, and the gloss goes in brackets:
 
 - `Before v3.10.0 (deprecated) [قبل الإصدار v3.10.0 (مهمل)]`
 - `Use offline cache (no network) [استخدام التخزين المؤقت دون اتصال (بدون شبكة)]`
 - `Compile your code before using it (recommended) [ترجم الكود قبل استخدامه (مُوصى به)]`
 
-The bracket is a rendering decision, not a change to the Arabic: what sits
-inside it is exactly what the page had. Use it only when the Arabic half itself
-contains a parenthetical. Every other heading keeps `English (عربي)`, and a
-heading whose Arabic half is a bare technical name keeps no gloss at all.
+The rules apply wherever a heading or a page title is composed: by hand in a
+sweep, in the nav titles of a structure file, and in the build of a generated
+course, which applies both in one place to headings, page titles and nav titles
+alike. The bracket is a rendering decision, not a change to the Arabic: what
+sits inside it is exactly what the page had, parenthesis included. A heading
+whose Arabic half is a bare technical name still keeps no gloss at all.
 
 A bilingual heading therefore legitimately repeats a structural label in both
 languages: `Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)` is
