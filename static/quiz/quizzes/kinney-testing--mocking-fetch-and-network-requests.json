@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/mocking-fetch-and-network-requests",
+  "title": "محاكاة fetch وطلبات الشبكة (Mocking Fetch and Network Requests)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mfn-topic",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الموضوع الذي يُوصف بأنه عزيز على قلب كل مطوّر؟",
+      "options": [
+        "طلبات الشبكة واختبارها",
+        "التنسيق",
+        "الأنواع",
+        "النشر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنتحدث عن شيء عزيز على قلب كل مطوّر — التعامل مع **network requests (طلبات الشبكة)**»"
+    },
+    {
+      "id": "mfn-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي واجهة تُستخدم في المثال؟",
+      "options": [
+        "JSONPlaceholder",
+        "GitHub API",
+        "Stripe",
+        "Open Library"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لننشئ دالة أساسية تطلق نداء fetch في البرية وتعيد البيانات. سنبقي الأمور بسيطة باستخدام واجهة برمجة تطبيقات JSON placeholder.»"
+    }
+  ]
+}
