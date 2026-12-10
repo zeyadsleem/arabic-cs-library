@@ -76,7 +76,7 @@ test('staged pages match the plan exactly, in course order', () => {
   );
   for (const page of pages) {
     assert.match(page.source, /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]+&t=\d+s$/, `${page.key}: source is not a timed video link`);
-    assert.match(page.body, /\[\d{2}:\d{2}\]/, `${page.key}: staged page carries no transcript`);
+    assert.match(page.body, /\[\d{2,}:\d{2}\]/, `${page.key}: staged page carries no transcript`);
   }
 });
 

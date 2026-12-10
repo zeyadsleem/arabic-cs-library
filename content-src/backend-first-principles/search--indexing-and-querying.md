@@ -1,0 +1,50 @@
+---
+title: "An inverted index in practice"
+lang: en
+chapter: search
+slug: indexing-and-querying
+order: 51
+source: "https://www.youtube.com/watch?v=7_sovzAhRSM&t=1320s"
+---
+
+> **Lesson video**
+>
+> [15. Full text search using Elasticsearch for blazingly fast search](https://www.youtube.com/watch?v=7_sovzAhRSM&t=1320s)
+> — from 00:22:00 to 00:32:06 of the recording.
+
+[22:01] lot of sense instead of going with posgress. Let's go through an example of the difference between a traditional database search and an elastic search based search. I have a project here. It is a nextjs based project. There is no reason for creating it in nextJS just
+[22:16] that LLMs are very good at generating these prototype based applications using nextJS. That's why I went ahead with it instead of writing my own in any other language. In this project basically we have a UI like this where we are comparing we are executing query and
+[22:32] running that query in a traditional posgress based database and also a elastic search instance. To keep it fair, I have created a project in neon serverless cloud-based posgress instance and a project in elastic cloud right and both the instances are situated in the region of US- west. So latency because
+[22:56] of distance should not be a big factor in our test which or kind of benchmark that we are going to do just now. But before that I just want to explain what I have done in this project for the purpose of the demo. I created a table
+[23:09] called reviews in a posgress database in the neon posgress database where the table has three fields one ID one review is a text field and one sentiment is positive or negative that is the database table then going to this script which populates our database and our
+[23:29] elastic search index I have this very big CSV file it is around 50,000 entries of review and sentiment. I have collected it from somewhere. I'm not sure. So, it has two fields. It has a review and it has a sentiment that whether it is a positive review or
+[23:48] negative review, right? And it has 50,000 entries. And we want to insert it first into our database and our elastic search index. So, what am I doing? What I'm doing here in the populate script is it's a NodeJS script and I'm taking the database URL from environment and
+[24:06] elastic search address and the elastic search API key right if any of them are not present I'm throwing an error then we initialize the clients for the database we start in neon client and for the elastic search we start in elastic search client is where we are building
+[24:26] the clients Then we read the data from CSV. We are just doing a read file sync and we are reading the data and storing it in this variable. Then first we populate the Postgress instance. This is our script to run which basically says that if this
+[24:45] table is not already existing then create a table. But since I have already run this migration once the table already exists this part does not really run. Then we are just resetting the ID field so that we start fresh. Then we are doing some kind of filteration so
+[25:01] that we have both the review and the sentiment field. If it does not have it, we're just filtering it out. Right? Then we have valid records then we start inserting them in batches. Since inserting them all at once has a limitation in the neon instance. We are
+[25:17] inserting them in batches. So we are creating a batches of thousand and we're looping through those batches and we are just doing a normal insert statement insert into reviews review and sentiment and just in the values we are just inserting the review and the
+[25:33] corresponding sentiment and we are executing the query here. That's the database part. Then we are populating the elastic search if the index exists or not. We are checking first whether this elastic search index which is called reviews exist or not. If it already exists, we are deleting it since
+[25:51] we want to start fresh. If if it does not exist, then here we are creating an index. And in the inside that index, here is how we map the fields. We're saying that we have two fields. Review, which is of type text, and sentiment,
+[26:06] which is of type keyword. Text basically means that we don't want to do any kind of discrimination around the different words in the text. But keyword means that we want to exactly match that particular word. Now again we are checking the val records by the present
+[26:21] of both the fields. Then we are doing a bulk insert of all the 50,000 records in the elastic search. So I have gone ahead and run this script. You can see here 50,000 documents inserted to elastic search etc. And if we check in our cloud
+[26:39] instance, you can see that in our elastic search cloud instance, we have 50,000 documents here all populated. Same for our neon uh database. So if we come here in the SQL editor, if we run this query, select count star from reviews, then we get this value that
+[26:55] 50,000, which means that we have 50,000 rows in our reviews table. So both the database and the elastic search have been populated successfully. Then what am I doing here? This is the key part, not the UI. UI is pretty generic. The route. This is basically the API
+[27:11] endpoint which we call once the user types something and hits enter runs the query. This is the API we call. So what exactly were we doing here? We are taking the search term from the JSON and if there is something wrong with it, we
+[27:25] just threw a bad request error and we are starting a stream because the result timing of the database and the elastic search can be different and we don't want to delay the result of one because of the other. That's why as the results are available to us, we are just
+[27:44] streaming it to our front end so that we can immediately see which one is faster and how much time it is taking. Right? For that we are just starting a new stream here. And this is our posgress search. And what are we doing? We are
+[27:57] just starting a timer to track how much time it took to run the query. And this is the query that we are running. Select these three fields from reviews table where review is like this search term as I have already shown in the just a while
+[28:12] back. This is how we typically do a search in a relational database. We use I like because we want to do a case insensitive search to cover more uh breadth and we put the percentage sign before and after the term to say that we
+[28:28] it does not matter what character comes before it and after it as long as the term is present itself we want to take that result. Then we have this query and we are just running it and taking all the information that comes with it and
+[28:41] we are just sending the result. End result is the function which actually streams the data to our front end as the data is available. Right? Second, elastic search. Same thing we are doing. We are running a search through the elastic search index. We have the index
+[28:58] name here which is reviews and we are searching a query string. In the queries the search term we are converting it to lower case to cover as much breadth as possible. And whatever characters that come before and after it, we are taking that and we are adding some default
+[29:15] fields to enhance the search. Again, we are running it. We are executing the result and returning whatever that data comes with it. And as a response, we are saying that we are returning the stream of response as it becomes available. And in our front end, we are just reading
+[29:32] that response as it comes through. Right? There is nothing to see in the front end side. Now, moving on. This is a demo. So let's say I want to run a query for the keyword laptop. Now laptop and let's say I hit search. This is our
+[29:48] elastic search results, right? How much time it took? It took around 1 second. And our database search it took around 3 seconds. Almost 4 seconds, but 3 seconds. Now run something else. Let's say let's say something only. and we hit search and elastic search results is
+[30:09] already ready in 500 milliseconds and it found around 8,000 results. And our database also found the same number of results because to keep it fair, we are kind of keeping the search criteria the same by converting it to lower case and matching any characters that come before
+[30:27] and after. Because in this demo, we just want to show the speed, right? Even if we run it one more time again our elastic search results is here in 500 milliseconds and our postcrist search results is still running and it took around 7.5 seconds for the database
+[30:46] results to come even though the number of results same the time it takes is significantly larger in a relational database with the I like base syntax so this is what I wanted to show where you have a use case of any kind of search or
+[31:01] type ahead things like that you go ahead with full text search you can go with posgress full case full text search or elastic search a tools like elastic search right there's something as a backend engineer you should have in your arsenal you don't have to master it or anything it
+[31:17] is knowing the knowledge of elastic search is not as important as the knowledge of database knowledge of database is something you absolutely have to master you have to master how to work with databases how to optimize them how to understand indexes is every single part of it because that is
+[31:34] something that involves almost 99% of your codebase as a backend engineer. But elastic search is something that you can get away with just by copy pasting some snippets from any LLM or any docs. Now, of course, if you want to optimize, you have to read a little more into it. But
+[31:53] most of the use cases, most of the examples provided in these docs and in these snippets are pretty much more than enough to cover most of the search based use cases. That's pretty much all about full text search, full text search, and

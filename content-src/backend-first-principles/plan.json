@@ -338,6 +338,237 @@
           "code": false
         }
       ]
+    },
+    {
+      "id": "RG6q57DwV8Y",
+      "order": 11,
+      "chapter": "rest-design",
+      "titleEn": "Complete REST API Design",
+      "titleAr": "تصميم واجهة REST كاملة",
+      "docs": [
+        "https://restfulapi.net/resource-naming/",
+        "https://www.rfc-editor.org/rfc/rfc9110.html"
+      ],
+      "duration": 7411,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "REST, resources and the uniform interface",
+          "start": 0,
+          "end": 1740,
+          "code": false
+        },
+        {
+          "slug": "resources-and-paths",
+          "titleEn": "Designing resources and their paths",
+          "start": 1740,
+          "end": 2820,
+          "code": false
+        },
+        {
+          "slug": "design-first",
+          "titleEn": "Design the contract before the code",
+          "start": 2820,
+          "end": 3420,
+          "code": false
+        },
+        {
+          "slug": "building-endpoints",
+          "titleEn": "Building endpoints and their responses",
+          "start": 3420,
+          "end": 4600,
+          "code": true
+        },
+        {
+          "slug": "pagination-and-filtering",
+          "titleEn": "Pagination, sorting, filtering and custom actions",
+          "start": 4600,
+          "end": 5940,
+          "code": true
+        },
+        {
+          "slug": "naming-and-docs",
+          "titleEn": "Naming, consistency and documentation",
+          "start": 5940,
+          "end": 7411,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "F7Vwp2Xo5Do",
+      "order": 12,
+      "chapter": "databases",
+      "titleEn": "Mastering Databases with Postgres",
+      "titleAr": "إتقان قواعد البيانات مع Postgres",
+      "docs": [
+        "https://www.postgresql.org/docs/current/",
+        "https://www.postgresql.org/docs/current/ddl-constraints.html"
+      ],
+      "duration": 9923,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Why backends lean on databases",
+          "start": 0,
+          "end": 660,
+          "code": false
+        },
+        {
+          "slug": "data-modeling",
+          "titleEn": "Modeling data and choosing a database",
+          "start": 660,
+          "end": 1990,
+          "code": false
+        },
+        {
+          "slug": "postgres-and-types",
+          "titleEn": "Postgres and the types that fit",
+          "start": 1990,
+          "end": 3330,
+          "code": true
+        },
+        {
+          "slug": "schema-and-constraints",
+          "titleEn": "Migrations, constraints and triggers",
+          "start": 3330,
+          "end": 4620,
+          "code": true
+        },
+        {
+          "slug": "relations-and-integrity",
+          "titleEn": "Normalization, enums and referential integrity",
+          "start": 4620,
+          "end": 6000,
+          "code": true
+        },
+        {
+          "slug": "transactions-and-queries",
+          "titleEn": "Transactions, joins, pagination and filtering",
+          "start": 6000,
+          "end": 7400,
+          "code": true
+        },
+        {
+          "slug": "indexes-and-performance",
+          "titleEn": "Indexes and the cost of reading",
+          "start": 7400,
+          "end": 9923,
+          "code": true
+        }
+      ]
+    },
+    {
+      "id": "estH64OkwxU",
+      "order": 13,
+      "chapter": "caching",
+      "titleEn": "Caching, the secret behind it all",
+      "titleAr": "التخزين المؤقت: السرّ الذي يقف خلف كل شيء",
+      "docs": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching",
+        "https://redis.io/docs/latest/"
+      ],
+      "duration": 3861,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "What caching is and why it exists",
+          "start": 0,
+          "end": 1020,
+          "code": false
+        },
+        {
+          "slug": "where-caches-live",
+          "titleEn": "DNS, the CDN, the browser and the OS",
+          "start": 1020,
+          "end": 2280,
+          "code": false
+        },
+        {
+          "slug": "invalidation-and-tradeoffs",
+          "titleEn": "Invalidation, staleness and the tradeoffs",
+          "start": 2280,
+          "end": 3420,
+          "code": true
+        },
+        {
+          "slug": "key-value-and-rate-limiting",
+          "titleEn": "A key-value store and rate limiting",
+          "start": 3420,
+          "end": 3861,
+          "code": true
+        }
+      ]
+    },
+    {
+      "id": "r-nQsyguU1Y",
+      "order": 14,
+      "chapter": "task-queues",
+      "titleEn": "Task queues and background jobs",
+      "titleAr": "طوابير المهام والأعمال الخلفية",
+      "docs": [
+        "https://www.rabbitmq.com/tutorials",
+        "https://www.rabbitmq.com/docs/confirms"
+      ],
+      "duration": 3346,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Why a request should not wait for the work",
+          "start": 0,
+          "end": 1200,
+          "code": false
+        },
+        {
+          "slug": "producer-and-consumer",
+          "titleEn": "Producers, consumers and acknowledgement",
+          "start": 1200,
+          "end": 2100,
+          "code": true
+        },
+        {
+          "slug": "idempotency-and-retries",
+          "titleEn": "Retries, timeouts and idempotency",
+          "start": 2100,
+          "end": 2880,
+          "code": true
+        },
+        {
+          "slug": "scaling-and-failure",
+          "titleEn": "Scaling workers and handling failure",
+          "start": 2880,
+          "end": 3346,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "7_sovzAhRSM",
+      "order": 15,
+      "chapter": "search",
+      "titleEn": "Full text search using Elasticsearch for blazingly fast search",
+      "titleAr": "البحث النصّي الكامل باستخدام Elasticsearch",
+      "docs": [
+        "https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html",
+        "https://www.elastic.co/guide/en/elasticsearch/reference/current/inverted-index.html"
+      ],
+      "duration": 1926,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Why a database query is not search",
+          "start": 0,
+          "end": 1320,
+          "code": false
+        },
+        {
+          "slug": "indexing-and-querying",
+          "titleEn": "An inverted index in practice",
+          "start": 1320,
+          "end": 1926,
+          "code": true
+        }
+      ]
     }
   ]
 }
