@@ -58,6 +58,12 @@
       "firstSection": "part 7 · 3 times and dates"
     },
     {
+      "en": "Sokoban",
+      "ar": "سوكوبان",
+      "firstPage": "part-14--1-game-project",
+      "firstSection": "part 14 · 1 game project"
+    },
+    {
       "en": "Spell checker",
       "ar": "مدقّق الإملاء",
       "firstPage": "part-7--4-data-processing",
@@ -80,6 +86,12 @@
       "ar": "تباديل حرفية",
       "firstPage": "part-4--4-definite-iteration",
       "firstSection": "part 4 · 4 definite iteration"
+    },
+    {
+      "en": "animation",
+      "ar": "تحريك",
+      "firstPage": "part-13--2-animation",
+      "firstSection": "part 13 · 2 animation"
     },
     {
       "en": "argument",
@@ -146,6 +158,12 @@
       "ar": "الباني",
       "firstPage": "part-8--2-classes-and-objects",
       "firstSection": "part 8 · 2 classes and objects"
+    },
+    {
+      "en": "cosine",
+      "ar": "جيب التمام",
+      "firstPage": "part-13--2-animation",
+      "firstSection": "part 13 · 2 animation"
     },
     {
       "en": "data type",
@@ -390,6 +408,12 @@
       "firstSection": "part 4 · 5 print statement formatting"
     },
     {
+      "en": "library",
+      "ar": "مكتبة",
+      "firstPage": "part-13--1-pygame",
+      "firstSection": "part 13 · 1 pygame"
+    },
+    {
       "en": "list",
       "ar": "القائمة",
       "firstPage": "part-4--3-lists",
@@ -412,6 +436,12 @@
       "ar": "الوسيط",
       "firstPage": "part-4--3-lists",
       "firstSection": "part 4 · 3 lists"
+    },
+    {
+      "en": "method",
+      "ar": "الطريقة",
+      "firstPage": "part-14--3-finishing-the-game",
+      "firstSection": "part 14 · 3 finishing the game"
     },
     {
       "en": "methods",
@@ -498,6 +528,12 @@
       "firstSection": "part 4 · 2 more functions"
     },
     {
+      "en": "path",
+      "ar": "المسار",
+      "firstPage": "part-13--1-pygame",
+      "firstSection": "part 13 · 1 pygame"
+    },
+    {
       "en": "personal identity code",
       "ar": "رمز الهوية الشخصي",
       "firstPage": "part-6--1-reading-files",
@@ -576,10 +612,22 @@
       "firstSection": "part 5 · 2 references"
     },
     {
+      "en": "sine",
+      "ar": "الجيب",
+      "firstPage": "part-13--2-animation",
+      "firstSection": "part 13 · 2 animation"
+    },
+    {
       "en": "single-responsibility principle",
       "ar": "مبدأ المسؤولية الواحدة",
       "firstPage": "part-10--4-application-development",
       "firstSection": "part 10 · 4 application development"
+    },
+    {
+      "en": "sprite",
+      "ar": "كائن رسومي",
+      "firstPage": "part-13--3-events",
+      "firstSection": "part 13 · 3 events"
     },
     {
       "en": "standard library",
