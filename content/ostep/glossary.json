@@ -148,6 +148,12 @@
       "firstSection": "5.1"
     },
     {
+      "en": "coarse-grained",
+      "ar": "خشن",
+      "firstPage": "vm-segmentation--index",
+      "firstSection": "16.5"
+    },
+    {
       "en": "completely fair scheduler (CFS)",
       "ar": "المجدول العادل تمامًا",
       "firstPage": "cpu-sched-lottery--index",
@@ -320,6 +326,12 @@
       "ar": "نظم الملفات",
       "firstPage": "intro--index",
       "firstSection": "2.4"
+    },
+    {
+      "en": "fine-grained",
+      "ar": "ناعم",
+      "firstPage": "vm-segmentation--index",
+      "firstSection": "16.5"
     },
     {
       "en": "frame pointer",
@@ -921,6 +933,24 @@
       "ar": "سياسة جدولة",
       "firstPage": "cpu-intro--index",
       "firstSection": "4"
+    },
+    {
+      "en": "segment",
+      "ar": "مقطع",
+      "firstPage": "vm-segmentation--index",
+      "firstSection": "16.1"
+    },
+    {
+      "en": "segmentation",
+      "ar": "التقطيع",
+      "firstPage": "vm-segmentation--index",
+      "firstSection": "16"
+    },
+    {
+      "en": "segmentation fault",
+      "ar": "خطأ التقطيع",
+      "firstPage": "vm-segmentation--index",
+      "firstSection": "16.1"
     },
     {
       "en": "semaphores",
