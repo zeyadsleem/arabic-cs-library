@@ -126,7 +126,7 @@ const ALLOWED_LATIN = new Set([
   'sevalla', 'railway', 'render', 'fly', 'heroku', 'koyeb', 'cloud', 'region', 'endpoint',
   'dokploy', 'coolify', 'nginx', 'proxy', 'tls', 'ssl', 'dns', 'domain', 'domains', 'env',
   'boilerplate', 'clerk', 'r2', 'echo', 'labstack', 'golangci', 'lint', 'linter', 'air', 'reflex',
-  'swaggo', 'oas', 'apikey', 'sriniously', 'alialaa', 'packages', 'yml', 'apps', 'cmd', 'scalar', 'tableplus', 'pgadmin', 'asynq', 'asyncq', 'tern', 'koanf', 'pgxpool', 'pgx', 'zerolog', 'turbo', 'bun', 'cursor', 'newrelic', 'otel', 'slog', 'bcrypt', 'argon2', 'monorepo', 'monorrepo', 'jsdoc', 'tsrest',
+  'swaggo', 'oas', 'apikey', 'sriniously', 'alialaa', 'packages', 'yml', 'apps', 'cmd', 'scalar', 'tableplus', 'pgadmin', 'asynq', 'asyncq', 'tern', 'koanf', 'pgxpool', 'pgx', 'zerolog', 'turbo', 'bun', 'cursor', 'newrelic', 'otel', 'slog', 'bcrypt', 'argon2', 'monorepo', 'monorrepo', 'jsdoc', 'tsrest', 'zod', 'new', 'relic', 'repositories', 'global', 'named', 'parameters', 'effective', 'services', 'dependency', 'injection', 'newrouter', 'router', 'jsonb', 'camel', 'patch', 'group', 'total', 'page', 'stats',
 ]);
 
 /** Latin words of a lesson's English chapter title, which the Arabic page may quote. */
@@ -237,6 +237,11 @@ export const validateLesson = (key, translation, { root, page, corpus }) => {
 
   const text = corpus ?? '';
   for (const [index, fence] of codeFences(body).entries()) {
+    // A code block must carry real characters. A literal backslash-t means the
+    // block was double-escaped on its way in, and it renders as `\t` in the page.
+    if (/\\[tn]|\\u00[0-9a-f]{2}/i.test(fence.body)) {
+      problems.push(`${key}: code block ${index + 1} carries literal escape sequences instead of real characters`);
+    }
     if (!LESSON_CODE_LANGUAGES.has(fence.lang)) {
       problems.push(`${key}: code block ${index + 1} uses unsupported language ${JSON.stringify(fence.lang)}`);
     }

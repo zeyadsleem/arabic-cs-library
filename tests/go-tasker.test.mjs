@@ -59,16 +59,19 @@ test('go-tasker: the committed transcript covers every chapter', () => {
 });
 
 test('go-tasker: staged pages and the published structure agree', () => {
-  assert.equal(structure.chapters.length, 1, 'only the first part is published so far');
-  const chapter = structure.chapters[0];
-  assert.equal(chapter.key, 'part1');
-  assert.ok(chapter.titleAr, 'chapter lacks an Arabic title');
-  const staged = pages.filter((page) => page.chapter === chapter.key);
-  assert.deepEqual(
-    chapter.sections.map((section) => `${chapter.key}--${section.slug}`),
-    [...staged].sort((a, b) => a.order - b.order).map((page) => page.key)
-  );
-  assert.equal(book.pages, staged.length, 'library.json page count differs from the staged part');
+  assert.ok(structure.chapters.length >= 1, 'no chapter is published yet');
+  let total = 0;
+  for (const chapter of structure.chapters) {
+    assert.ok(chapter.titleAr, `chapter ${chapter.key} lacks an Arabic title`);
+    const staged = pages.filter((page) => page.chapter === chapter.key);
+    assert.ok(staged.length > 0, `chapter ${chapter.key} has no staged pages`);
+    assert.deepEqual(
+      chapter.sections.map((section) => `${chapter.key}--${section.slug}`),
+      [...staged].sort((a, b) => a.order - b.order).map((page) => page.key)
+    );
+    total += staged.length;
+  }
+  assert.equal(book.pages, total, 'library.json page count differs from the staged parts');
 });
 
 test('go-tasker: the course repository is committed as the code corpus', () => {
