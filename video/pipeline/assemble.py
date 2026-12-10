@@ -61,8 +61,11 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
         inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{dur_x:.3f}", "-i", a]
         filters.append(f"[0:v]fps={fps},format=yuv420p,trim=duration={dur_x:.3f},setpts=PTS-STARTPTS[base]")
 
-    filters.append(f"[base]fade=t=in:st=0:d={DIP}:color={PAPER},"
-                   f"fade=t=out:st={dur - DIP:.3f}:d={DIP}:color={PAPER}[faded]")
+    # A scene shorter than the dip would ask for a negative fade start, which
+    # ffmpeg rejects outright; clamp the dip to the scene.
+    dip = min(DIP, max(dur / 2, 0.02))
+    filters.append(f"[base]fade=t=in:st=0:d={dip:.3f}:color={PAPER},"
+                   f"fade=t=out:st={max(dur - dip, 0):.3f}:d={dip:.3f}:color={PAPER}[faded]")
 
     idx = 1 if not (b and reveal > 0) else 2
     inputs += ["-f", "lavfi", "-i", f"color=c={BAR}:s={size[0]}x{bar_h}:r={fps}:d={dur + 1:.2f}"]
