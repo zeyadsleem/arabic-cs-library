@@ -1,5 +1,5 @@
 ---
-title: "مبادئ تصميم الشبكات"
+title: "Chapter 2. Design Principles (مبادئ تصميم الشبكات)"
 lang: ar
 source: https://security.systemsapproach.org/principles.html
 ---

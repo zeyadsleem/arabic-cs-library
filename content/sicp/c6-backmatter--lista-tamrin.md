@@ -1,11 +1,11 @@
 ---
-title: "قائمة التمارين"
+title: "List of Exercises (قائمة التمارين)"
 lang: ar
 ---
 
-## قائمة التمارين
+## List of Exercises (قائمة التمارين)
 
-#### الفصل 1
+#### Chapter 1 (الفصل 1)
 
 | [1.1](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e1) | [1.2](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e2) | [1.3](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e3) | [1.4](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e4) | [1.5](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e5) | [1.6](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e6) | [1.7](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e7) | [1.8](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e8) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ lang: ar
 | [1.33](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e33) | [1.34](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e34) | [1.35](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e35) | [1.36](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e36) | [1.37](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e37) | [1.38](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e38) | [1.39](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e39) | [1.40](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e40) |
 | [1.41](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e41) | [1.42](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e42) | [1.43](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e43) | [1.44](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e44) | [1.45](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e45) | [1.46](https://sarabander.github.io/sicp/html/1_002e3.xhtml#Exercise-1_002e46) |  |  |
 
-#### الفصل 2
+#### Chapter 2 (الفصل 2)
 
 | [2.1](https://sarabander.github.io/sicp/html/2_002e1.xhtml#Exercise-2_002e1) | [2.2](https://sarabander.github.io/sicp/html/2_002e1.xhtml#Exercise-2_002e2) | [2.3](https://sarabander.github.io/sicp/html/2_002e1.xhtml#Exercise-2_002e3) | [2.4](https://sarabander.github.io/sicp/html/2_002e1.xhtml#Exercise-2_002e4) | [2.5](https://sarabander.github.io/sicp/html/2_002e1.xhtml#Exercise-2_002e5) | [2.6](https://sarabander.github.io/sicp/html/2_002e1.xhtml#Exercise-2_002e6) | [2.7](https://sarabander.github.io/sicp/html/2_002e1.xhtml#Exercise-2_002e7) | [2.8](https://sarabander.github.io/sicp/html/2_002e1.xhtml#Exercise-2_002e8) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ lang: ar
 | [2.89](https://sarabander.github.io/sicp/html/2_002e5.xhtml#Exercise-2_002e89) | [2.90](https://sarabander.github.io/sicp/html/2_002e5.xhtml#Exercise-2_002e90) | [2.91](https://sarabander.github.io/sicp/html/2_002e5.xhtml#Exercise-2_002e91) | [2.92](https://sarabander.github.io/sicp/html/2_002e5.xhtml#Exercise-2_002e92) | [2.93](https://sarabander.github.io/sicp/html/2_002e5.xhtml#Exercise-2_002e93) | [2.94](https://sarabander.github.io/sicp/html/2_002e5.xhtml#Exercise-2_002e94) | [2.95](https://sarabander.github.io/sicp/html/2_002e5.xhtml#Exercise-2_002e95) | [2.96](https://sarabander.github.io/sicp/html/2_002e5.xhtml#Exercise-2_002e96) |
 | [2.97](https://sarabander.github.io/sicp/html/2_002e5.xhtml#Exercise-2_002e97) |  |  |  |  |  |  |  |
 
-#### الفصل 3
+#### Chapter 3 (الفصل 3)
 
 | [3.1](https://sarabander.github.io/sicp/html/3_002e1.xhtml#Exercise-3_002e1) | [3.2](https://sarabander.github.io/sicp/html/3_002e1.xhtml#Exercise-3_002e2) | [3.3](https://sarabander.github.io/sicp/html/3_002e1.xhtml#Exercise-3_002e3) | [3.4](https://sarabander.github.io/sicp/html/3_002e1.xhtml#Exercise-3_002e4) | [3.5](https://sarabander.github.io/sicp/html/3_002e1.xhtml#Exercise-3_002e5) | [3.6](https://sarabander.github.io/sicp/html/3_002e1.xhtml#Exercise-3_002e6) | [3.7](https://sarabander.github.io/sicp/html/3_002e1.xhtml#Exercise-3_002e7) | [3.8](https://sarabander.github.io/sicp/html/3_002e1.xhtml#Exercise-3_002e8) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ lang: ar
 | [3.73](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e73) | [3.74](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e74) | [3.75](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e75) | [3.76](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e76) | [3.77](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e77) | [3.78](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e78) | [3.79](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e79) | [3.80](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e80) |
 | [3.81](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e81) | [3.82](https://sarabander.github.io/sicp/html/3_002e5.xhtml#Exercise-3_002e82) |  |  |  |  |  |  |
 
-#### الفصل 4
+#### Chapter 4 (الفصل 4)
 
 | [4.1](https://sarabander.github.io/sicp/html/4_002e1.xhtml#Exercise-4_002e1) | [4.2](https://sarabander.github.io/sicp/html/4_002e1.xhtml#Exercise-4_002e2) | [4.3](https://sarabander.github.io/sicp/html/4_002e1.xhtml#Exercise-4_002e3) | [4.4](https://sarabander.github.io/sicp/html/4_002e1.xhtml#Exercise-4_002e4) | [4.5](https://sarabander.github.io/sicp/html/4_002e1.xhtml#Exercise-4_002e5) | [4.6](https://sarabander.github.io/sicp/html/4_002e1.xhtml#Exercise-4_002e6) | [4.7](https://sarabander.github.io/sicp/html/4_002e1.xhtml#Exercise-4_002e7) | [4.8](https://sarabander.github.io/sicp/html/4_002e1.xhtml#Exercise-4_002e8) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ lang: ar
 | [4.65](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e65) | [4.66](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e66) | [4.67](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e67) | [4.68](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e68) | [4.69](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e69) | [4.70](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e70) | [4.71](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e71) | [4.72](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e72) |
 | [4.73](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e73) | [4.74](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e74) | [4.75](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e75) | [4.76](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e76) | [4.77](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e77) | [4.78](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e78) | [4.79](https://sarabander.github.io/sicp/html/4_002e4.xhtml#Exercise-4_002e79) |  |
 
-#### الفصل 5
+#### Chapter 5 (الفصل 5)
 
 | [5.1](https://sarabander.github.io/sicp/html/5_002e1.xhtml#Exercise-5_002e1) | [5.2](https://sarabander.github.io/sicp/html/5_002e1.xhtml#Exercise-5_002e2) | [5.3](https://sarabander.github.io/sicp/html/5_002e1.xhtml#Exercise-5_002e3) | [5.4](https://sarabander.github.io/sicp/html/5_002e1.xhtml#Exercise-5_002e4) | [5.5](https://sarabander.github.io/sicp/html/5_002e1.xhtml#Exercise-5_002e5) | [5.6](https://sarabander.github.io/sicp/html/5_002e1.xhtml#Exercise-5_002e6) | [5.7](https://sarabander.github.io/sicp/html/5_002e2.xhtml#Exercise-5_002e7) | [5.8](https://sarabander.github.io/sicp/html/5_002e2.xhtml#Exercise-5_002e8) |
 | --- | --- | --- | --- | --- | --- | --- | --- |

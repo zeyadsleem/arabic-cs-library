@@ -1,5 +1,5 @@
 ---
-title: "المقدمة"
+title: "Preface (المقدمة)"
 lang: ar
 source: https://security.systemsapproach.org/preface.html
 ---

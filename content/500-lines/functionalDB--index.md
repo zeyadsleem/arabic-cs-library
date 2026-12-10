@@ -1100,7 +1100,7 @@ transact →  _transact → swap! → transact-on-db
 \end{table}
 </latex>
 
-والآن حان وقت التعمق في ثقب الأرنب والنظر إلى الدالة `query-index`، حيث يبدأ استعلامنا أخيرًا فيإbibsr بعض النتائج:
+والآن حان وقت التعمق في ثقب الأرنب والنظر إلى الدالة `query-index`، حيث يبدأ استعلامنا أخيرًا في إرجاع بعض النتائج:
 
 ```clojure
 (defn query-index [index pred-clauses]
