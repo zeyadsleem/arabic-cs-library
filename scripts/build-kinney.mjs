@@ -29,6 +29,7 @@ import {
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const outputDirectory = path.join(root, 'content', 'kinney');
 const structurePath = path.join(root, 'content', 'kinney-structure.json');
+const glossarySourcePath = path.join(root, 'content-src', 'kinney-glossary.json');
 
 const FENCE_LINE = /^ {0,3}(`{3,}|~{3,})(.*)$/;
 const HEADING_LINE = /^(#{1,6})[ \t]+(.*?)[ \t]*$/;
@@ -116,6 +117,36 @@ const restoreAnchors = (translated, source, anchors) => {
   return { body: lines.join('\n'), attached };
 };
 
+/** Write `content/kinney/glossary.json` from the authored source, when there is one.
+ *
+ * `content/kinney/` is wiped on every run, so the pairs cannot live there, and
+ * `scripts/build-content.mjs` reads `content/<course>/glossary.json` to build
+ * `src/lib/generated/glossaries.json`. The authored pairs therefore live in
+ * `content-src/kinney-glossary.json`, in the same shape the other courses use.
+ * No source file means no glossary file, and nothing else changes: a branch that
+ * has not merged its pairs yet still builds exactly as before.
+ */
+const writeGlossary = () => {
+  if (!fs.existsSync(glossarySourcePath)) return;
+  const source = JSON.parse(fs.readFileSync(glossarySourcePath, 'utf8'));
+  const terms = (Array.isArray(source.terms) ? source.terms : [])
+    .map((term) => ({
+      en: term.en,
+      ar: term.ar,
+      ...(term.firstPage ? { firstPage: term.firstPage } : {}),
+      ...(term.firstSection ? { firstSection: term.firstSection } : {}),
+    }))
+    .sort((a, b) => a.en.localeCompare(b.en));
+  const glossary = {
+    course: 'kinney',
+    ...(source.source ? { source: source.source } : {}),
+    ...(source.updated ? { updated: source.updated } : {}),
+    terms,
+  };
+  fs.writeFileSync(path.join(outputDirectory, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
+  console.log(`kinney: ${terms.length} glossary terms`);
+};
+
 const main = () => {
   const pages = stagedPages(sourceDirectory(root));
   const anchors = samePageAnchors(pages);
@@ -164,6 +195,7 @@ const main = () => {
   }
 
   fs.writeFileSync(structurePath, `${JSON.stringify(structure, null, 2)}\n`);
+  writeGlossary();
   console.log(`kinney: ${report.pages} pages (${report.arabic} Arabic, ${report.english} English)`);
   for (const { key, problems } of report.invalid) {
     console.warn(`kinney: ${key} is not valid Arabic yet, published in English`);
