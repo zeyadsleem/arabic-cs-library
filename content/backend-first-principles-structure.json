@@ -11,6 +11,11 @@
           "slug": "index",
           "title": "خريطة هندسة الخلفية",
           "order": 0
+        },
+        {
+          "slug": "request-lifecycle",
+          "title": "رحلة الطلب داخل الخادم",
+          "order": 1
         }
       ]
     }
