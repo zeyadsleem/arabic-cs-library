@@ -6,7 +6,7 @@ title: "دليل الانتقال إلى مصرّف React"
 
 لكن الانتقال ليس مجرّد «شغّله ثم احذف كل تخزينك اليدوي للنتائج». فالمصرّف يعمل في أفضل حالاته حين تتبع شيفرتك أنماطًا معيّنة، وهناك حالات حدّية يبقى فيها التحسين اليدوي ضروريًا. يرشدك هذا الدليل خلال عملية الانتقال الكاملة: التحضير، وتفعيل المصرّف، ومعالجة حالات عدم التوافق، وقياس التحسّن، ومعرفة متى تُبقي تحسيناتك اليدوية.
 
-## فهم مصرّف React
+## Understanding the React compiler (فهم مصرّف React وكيف يعمل)
 
 يحلّل مصرّف React مكوّناتك وقت البناء ويُدرج التحسينات تلقائيًا. وكأن لديك مهندس أداء React خبيرًا يراجع كل مكوّن ويطبّق عليه التحسينات المثالية.
 
@@ -58,11 +58,11 @@ function ProductCard({ product, onAddToCart }: ProductCardProps) {
 >
 > تفعيل مصرّف React في React 19 اختياري (opt-in). وعليك تمكينه صراحةً في إعدادات البناء لديك. وقد صُمّم ليُتبنّى تدريجيًا، فتستطيع تفعيله لمكوّنات بعينها أو لمجلدات كاملة.
 
-## التقييم قبل الانتقال
+## Assessing before you migrate (التقييم قبل الانتقال)
 
 قبل تفعيل المصرّف، قيّم قاعدة شيفرتك الحالية لتفهم التحسينات الموجودة لديك وأيّها قد يتعارض مع المصرّف:
 
-### جرد التحسينات القائمة
+### Inventorying current optimizations (جرد التحسينات القائمة)
 
 ```bash
 # Find all manual memoization in your codebase
@@ -257,9 +257,9 @@ console.log(report);
 fs.writeFileSync('optimization-audit.md', report);
 ```
 
-## التثبيت والإعداد الأساسي
+## Install and basic setup (التثبيت والإعداد الأساسي)
 
-### تثبيت مصرّف React
+### Installing the compiler (تثبيت مصرّف React)
 
 ```bash
 # Install the React Compiler (React 19+)
@@ -271,7 +271,7 @@ yarn add react-compiler-runtime
 yarn add --dev babel-plugin-react-compiler
 ```
 
-### إعداد Babel
+### Babel setup (إعداد Babel)
 
 ```javascript
 // babel.config.js
@@ -307,7 +307,7 @@ module.exports = {
 };
 ```
 
-### إعداد Webpack
+### Webpack setup (إعداد Webpack)
 
 ```javascript
 // webpack.config.js
@@ -348,7 +348,7 @@ module.exports = {
 };
 ```
 
-### إعداد TypeScript
+### TypeScript setup (إعداد TypeScript)
 
 ```json
 // tsconfig.json
@@ -392,9 +392,9 @@ declare namespace ReactCompiler {
 }
 ```
 
-## استراتيجية الانتقال التدريجي
+## A gradual migration strategy (استراتيجية الانتقال التدريجي)
 
-### المرحلة 1: المكوّنات الطرفية (خطر منخفض)
+### Phase 1: leaf components (المرحلة 1: المكوّنات الطرفية (خطر منخفض))
 
 ابدأ بالمكوّنات الطرفية البسيطة التي لا اعتمادات معقّدة لها:
 
@@ -437,7 +437,7 @@ function ProductCard({ product }: ProductCardProps) {
 }
 ```
 
-### المرحلة 2: مكوّنات الحاويات (خطر متوسط)
+### Phase 2: container components (المرحلة 2: مكوّنات الحاويات (خطر متوسط))
 
 بعد التأكد من أن المصرّف يعمل مع المكوّنات الطرفية، انتقل إلى مكوّنات الحاويات:
 
@@ -479,7 +479,7 @@ function UserList({ users, onUserSelect }: UserListProps) {
 }
 ```
 
-### المرحلة 3: المكوّنات المعقّدة (خطر أعلى)
+### Phase 3: complex components (المرحلة 3: المكوّنات المعقّدة (خطر أعلى))
 
 وأخيرًا، انقل المكوّنات المعقّدة التي تتضمّن التأثيرات والمراجع وأنماطًا متقدّمة:
 
@@ -581,9 +581,9 @@ function DataTable({ data, columns, onSort, onFilter }: DataTableProps) {
 }
 ```
 
-## معالجة حالات عدم التوافق مع المصرّف
+## Handling incompatibilities (معالجة حالات عدم التوافق مع المصرّف)
 
-### مشكلات شائعة وحلولها
+### Common problems and fixes (مشكلات شائعة وحلولها)
 
 ```typescript
 // ❌ Issue: Dynamic hook usage (violates Rules of Hooks)
@@ -645,7 +645,7 @@ function FixedComponent({ items }: { items: Item[] }) {
 }
 ```
 
-### مخارج الطوارئ في المصرّف
+### Compiler escape hatches (مخارج الطوارئ في المصرّف)
 
 تحتاج أحيانًا إلى تعطيل المصرّف لمكوّنات بعينها:
 
@@ -696,7 +696,7 @@ function ComplexComponent({ data }: ComplexProps) {
 }
 ```
 
-### إنشاء واجهات صديقة للمصرّف
+### Writing compiler-friendly code (إنشاء واجهات صديقة للمصرّف)
 
 صمّم واجهات برمجة التطبيقات لديك لتتوافق جيدًا مع المصرّف:
 
@@ -743,9 +743,9 @@ function useOptimizedSearch(items: Item[], searchTerm: string) {
 }
 ```
 
-## قياس الأداء والتحقّق منه
+## Measuring and verifying (قياس الأداء والتحقّق منه)
 
-### مقارنة قبل/بعد
+### Before and after comparison (مقارنة قبل/بعد)
 
 ```typescript
 // performance-comparison.ts - Script to measure compiler impact
@@ -886,9 +886,9 @@ ${this.generateRecommendations(improvement)}
 }
 ```
 
-## الإزالة التدريجية للتحسينات
+## Phasing out optimizations (الإزالة التدريجية للتحسينات)
 
-### استراتيجية إزالة التحسينات اليدوية
+### Removing manual optimizations (استراتيجية إزالة التحسينات اليدوية)
 
 ```typescript
 // migration-helper.ts - Tools to help remove manual optimizations
@@ -1001,9 +1001,9 @@ function createOptimizationRemovalCodemod() {
 }
 ```
 
-## إعداد متقدّم للمصرّف
+## Advanced compiler setup (إعداد متقدّم للمصرّف)
 
-### ملفات تعريف تحسين مخصّصة
+### Custom optimization profiles (ملفات تعريف تحسين مخصّصة)
 
 ```javascript
 // Advanced compiler configuration for different environments
@@ -1068,9 +1068,9 @@ module.exports = {
 };
 ```
 
-## استكشاف المشكلات الشائعة وإصلاحها
+## Troubleshooting common issues (استكشاف المشكلات الشائعة وإصلاحها)
 
-### تنقيح المكوّنات المصرَّفة
+### Debugging compiled components (تنقيح المكوّنات المصرَّفة)
 
 ```typescript
 // Development utilities for debugging compiler output

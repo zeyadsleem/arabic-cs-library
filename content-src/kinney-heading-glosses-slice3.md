@@ -1,0 +1,100 @@
+# kinney slice 3: headings whose Arabic is mine, not the course's
+
+Slice 3 (pages 347-519). Every other heading on these pages keeps the course's own Arabic; these 94 headings had no Arabic in the original page (they were English-only), so the Arabic in the parentheses is a gloss written during the conversion and should be reviewed by a human.
+
+Format: page, heading level, original heading, heading as shipped.
+
+- `python-ai--fine-tuning` h3: `LoRA/PEFT` -> `LoRA/PEFT (الضبط الدقيق منخفض الرتبة)`
+- `react-performance--index` h3: `React Fiber` -> `React Fiber (معمارية فايبر)`
+- `react-performance--index` h4: `React.memo` -> `React.memo (حفظ نتائج المكوّن)`
+- `react-performance--index` h4: `useMemo` -> `useMemo (حفظ القيم المحسوبة)`
+- `react-performance--index` h4: `useCallback` -> `useCallback (حفظ الدوال)`
+- `react-performance--index` h3: `React Compiler` -> `React Compiler (المصرّف التلقائي)`
+- `react-performance--index` h3: `Suspense (Suspense)` -> `Suspense (تعليق التصيير)`
+- `react-performance--index` h3: `useTransition (useTransition)` -> `useTransition (الانتقالات)`
+- `react-performance--index` h3: `useDeferredValue (useDeferredValue)` -> `useDeferredValue (القيم المؤجَّلة)`
+- `react-performance--index` h3: `useOptimistic (useOptimistic)` -> `useOptimistic (التحديثات المتفائلة)`
+- `react-performance--index` h3: `React Compiler` -> `React Compiler (المصرّف التلقائي)`
+- `react-typescript--setting-up-react-and-typescript` h3: `\`eslint-plugin-react\`` -> `\`eslint-plugin-react\` (إضافة قواعد React)`
+- `react-typescript--setting-up-react-and-typescript` h3: `\`eslint-plugin-react-hooks\`` -> `\`eslint-plugin-react-hooks\` (قواعد الخُطّافات)`
+- `react-typescript--setting-up-react-and-typescript` h3: `\`eslint-plugin-react-refresh\`` -> `\`eslint-plugin-react-refresh\` (قواعد التحديث السريع)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"target": "ES2022"\`` -> `\`"target": "ES2022"\` (الهدف)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"lib": ["DOM", "DOM.Iterable", "ES2022"]\`` -> `\`"lib": ["DOM", "DOM.Iterable", "ES2022"]\` (المكتبات)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"module": "ESNext"\`` -> `\`"module": "ESNext"\` (نظام الوحدات)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"moduleResolution": "bundler"\`` -> `\`"moduleResolution": "bundler"\` (حلّ الوحدات)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"allowImportingTsExtensions": true\`` -> `\`"allowImportingTsExtensions": true\` (استيراد امتدادات TS)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"allowJs": true\`` -> `\`"allowJs": true\` (دعم JavaScript)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"checkJs": false\`` -> `\`"checkJs": false\` (فحص JavaScript)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"noEmit": true\`` -> `\`"noEmit": true\` (بلا إخراج)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"sourceMap": true\`` -> `\`"sourceMap": true\` (خرائط المصدر)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"jsx": "react-jsx"\`` -> `\`"jsx": "react-jsx"\` (تحويل JSX)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"strict": true\`` -> `\`"strict": true\` (الصرامة)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"noImplicitOverride": true\`` -> `\`"noImplicitOverride": true\` (منع التجاوز الضمني)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"noPropertyAccessFromIndexSignature": false\`` -> `\`"noPropertyAccessFromIndexSignature": false\` (الوصول عبر الفهرس)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"exactOptionalPropertyTypes": false\`` -> `\`"exactOptionalPropertyTypes": false\` (الخصائص الاختيارية)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"noFallthroughCasesInSwitch": true\`` -> `\`"noFallthroughCasesInSwitch": true\` (منع السقوط في switch)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"noUnusedLocals": false\` / \`"noUnusedParameters": false\`` -> `\`"noUnusedLocals": false\` / \`"noUnusedParameters": false\` (غير المستخدمة)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"noImplicitReturns": true\`` -> `\`"noImplicitReturns": true\` (الإرجاع الضمني)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"allowUnreachableCode": false\`` -> `\`"allowUnreachableCode": false\` (الشيفرة غير القابلة للوصول)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"esModuleInterop": true\`` -> `\`"esModuleInterop": true\` (التوافق مع الوحدات)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"allowSyntheticDefaultImports": true\`` -> `\`"allowSyntheticDefaultImports": true\` (الاستيرادات الافتراضية)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"resolveJsonModule": true\`` -> `\`"resolveJsonModule": true\` (استيراد JSON)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"isolatedModules": true\`` -> `\`"isolatedModules": true\` (الوحدات المعزولة)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"moduleDetection": "force"\`` -> `\`"moduleDetection": "force"\` (كشف الوحدات)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"verbatimModuleSyntax": true\`` -> `\`"verbatimModuleSyntax": true\` (صياغة الوحدات الحرفية)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"baseUrl": "."\`` -> `\`"baseUrl": "."\` (المسار الأساسي)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"paths"\`` -> `\`"paths"\` (المسارات)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"skipLibCheck": true\`` -> `\`"skipLibCheck": true\` (تخطّي فحص المكتبات)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"incremental": true\`` -> `\`"incremental": true\` (البناء التدريجي)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"tsBuildInfoFile"\`` -> `\`"tsBuildInfoFile"\` (ملف معلومات البناء)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`"types": ["vite/client"]\`` -> `\`"types": ["vite/client"]\` (أنواع البيئة)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`noPropertyAccessFromIndexSignature: false\`` -> `\`noPropertyAccessFromIndexSignature: false\` (الوصول عبر الفهرس)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`exactOptionalPropertyTypes: false\`` -> `\`exactOptionalPropertyTypes: false\` (الخصائص الاختيارية)`
+- `react-typescript--tsconfig-deep-dive-react` h3: `\`noUnusedLocals/Parameters: false\`` -> `\`noUnusedLocals/Parameters: false\` (غير المستخدمة)`
+- `react-typescript--strictness-options-for-react` h3: `\`exactOptionalPropertyTypes: true\`` -> `\`exactOptionalPropertyTypes: true\` (الخصائص الاختيارية)`
+- `react-typescript--strictness-options-for-react` h3: `\`noUncheckedIndexedAccess: true\`` -> `\`noUncheckedIndexedAccess: true\` (الوصول المفهرس)`
+- `react-typescript--jsx-types-reactnode-reactelement` h3: `React.Children.map` -> `React.Children.map (تحويل الأبناء)`
+- `react-typescript--jsx-types-reactnode-reactelement` h3: `React.Children.count` -> `React.Children.count (عدّ الأبناء)`
+- `react-typescript--jsx-types-reactnode-reactelement` h3: `React.Children.only` -> `React.Children.only (ابن واحد فقط)`
+- `react-typescript--assets-and-module-declarations` h3: `Create React App {#create-react-app}` -> `Create React App (أداة إنشاء التطبيقات)`
+- `react-typescript--assets-and-module-declarations` h3: `Vite` -> `Vite (أداة البناء)`
+- `react-typescript--assets-and-module-declarations` h3: `Next.js` -> `Next.js (إطار Next)`
+- `react-typescript--build-pipeline-tsc-swc` h3: `SWC (Speedy Web Compiler)` -> `SWC (مصرّف سريع)`
+- `react-typescript--build-pipeline-tsc-swc` h3: `Vite` -> `Vite (أداة البناء)`
+- `react-typescript--typescript-react-patterns` h3: `Do’s ✅` -> `Do (ما يُنصح به)`
+- `react-typescript--typescript-react-patterns` h3: `Don’ts ❌` -> `Don't (ما يُتجنّب)`
+- `react-typescript--typescript-utility-types-complete` h3: `Partial&lt;T&gt;` -> `Partial&lt;T&gt; (كل الخصائص اختيارية)`
+- `react-typescript--typescript-utility-types-complete` h3: `Required&lt;T&gt;` -> `Required&lt;T&gt; (كل الخصائص مطلوبة)`
+- `react-typescript--typescript-utility-types-complete` h3: `Readonly&lt;T&gt;` -> `Readonly&lt;T&gt; (للقراءة فقط)`
+- `react-typescript--typescript-utility-types-complete` h3: `Record<K, T>` -> `Record&lt;K, T&gt; (خريطة مفاتيح)`
+- `react-typescript--typescript-utility-types-complete` h3: `Pick<T, K>` -> `Pick&lt;T, K&gt; (اختيار خصائص)`
+- `react-typescript--typescript-utility-types-complete` h3: `Omit<T, K>` -> `Omit&lt;T, K&gt; (استبعاد خصائص)`
+- `react-typescript--typescript-utility-types-complete` h3: `Exclude<T, U>` -> `Exclude&lt;T, U&gt; (استبعاد من الاتحاد)`
+- `react-typescript--typescript-utility-types-complete` h3: `Extract<T, U>` -> `Extract&lt;T, U&gt; (استخراج من الاتحاد)`
+- `react-typescript--typescript-utility-types-complete` h3: `NonNullable&lt;T&gt;` -> `NonNullable&lt;T&gt; (إزالة null)`
+- `react-typescript--typescript-utility-types-complete` h3: `Parameters&lt;T&gt;` -> `Parameters&lt;T&gt; (معاملات الدالة)`
+- `react-typescript--typescript-utility-types-complete` h3: `ReturnType&lt;T&gt;` -> `ReturnType&lt;T&gt; (نوع الإرجاع)`
+- `react-typescript--typescript-utility-types-complete` h3: `ConstructorParameters&lt;T&gt;` -> `ConstructorParameters&lt;T&gt; (معاملات المنشئ)`
+- `react-typescript--typescript-utility-types-complete` h3: `InstanceType&lt;T&gt;` -> `InstanceType&lt;T&gt; (نوع النسخة)`
+- `react-typescript--typescript-utility-types-complete` h3: `Uppercase&lt;T&gt;` -> `Uppercase&lt;T&gt; (أحرف كبيرة)`
+- `react-typescript--typescript-utility-types-complete` h3: `Lowercase&lt;T&gt;` -> `Lowercase&lt;T&gt; (أحرف صغيرة)`
+- `react-typescript--typescript-utility-types-complete` h3: `Capitalize&lt;T&gt;` -> `Capitalize&lt;T&gt; (أول حرف كبير)`
+- `react-typescript--typescript-utility-types-complete` h3: `Uncapitalize&lt;T&gt;` -> `Uncapitalize&lt;T&gt; (أول حرف صغير)`
+- `react-typescript--typescript-utility-types-complete` h3: `Awaited&lt;T&gt;` -> `Awaited&lt;T&gt; (ناتج الوعود)`
+- `react-typescript--typescript-utility-types-complete` h3: `DeepPartial` -> `DeepPartial (جزئي متداخل)`
+- `react-typescript--typescript-utility-types-complete` h3: `DeepReadonly` -> `DeepReadonly (للقراءة فقط متداخل)`
+- `react-typescript--typescript-utility-types-complete` h3: `Mutable` -> `Mutable (قابل للتغيير)`
+- `react-typescript--typescript-utility-types-complete` h3: `PickByValue` -> `PickByValue (اختيار حسب القيمة)`
+- `react-typescript--typescript-utility-types-complete` h3: `OmitByValue` -> `OmitByValue (استبعاد حسب القيمة)`
+- `react-typescript--typescript-utility-types-complete` h3: `Nullable` -> `Nullable (يقبل null)`
+- `react-typescript--typescript-utility-types-complete` h3: `ValueOf` -> `ValueOf (قيم النوع)`
+- `react-typescript--typescript-utility-types-complete` h3: `API Response Types` -> `API response types (أنواع الاستجابة)`
+- `react-typescript--typescript-utility-types-complete` h3: `Form State Management` -> `Form state management (حالة النماذج)`
+- `react-typescript--typescript-utility-types-complete` h3: `React HOC Types` -> `React HOC types (أنواع HOC)`
+- `self-testing-ai-agents--instructions-that-wire-the-agent-in` h3: `Claude` -> `Claude (أداة Claude)`
+- `self-testing-ai-agents--instructions-that-wire-the-agent-in` h3: `Codex` -> `Codex (أداة Codex)`
+- `self-testing-ai-agents--instructions-that-wire-the-agent-in` h3: `Claude` -> `Claude (أداة Claude)`
+- `self-testing-ai-agents--instructions-that-wire-the-agent-in` h3: `Codex` -> `Codex (أداة Codex)`
+- `self-testing-ai-agents--git-hooks-with-lefthook` h3: `Claude` -> `Claude (أداة Claude)`
+- `self-testing-ai-agents--git-hooks-with-lefthook` h3: `Cursor` -> `Cursor (محرّر Cursor)`
+- `self-testing-ai-agents--git-hooks-with-lefthook` h3: `Codex` -> `Codex (أداة Codex)`

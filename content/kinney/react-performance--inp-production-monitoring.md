@@ -10,9 +10,9 @@ source: "https://stevekinney.com/courses/react-performance/inp-production-monito
 
 لنبنِ نظامًا شاملًا لمراقبة INP يلتقط كل تفاعل، ويحدّد الأنماط، ويمنحك الرؤى التي تحتاجها لإصلاح مشكلات الأداء قبل أن يشتكي المستخدمون.
 
-## بناء نظام مراقبة INP
+## Building an INP monitoring system (بناء نظام مراقبة INP)
 
-### جمع بيانات INP الأساسي
+### Collecting core INP data (جمع بيانات INP الأساسي)
 
 ```typescript
 import { onINP, INPMetric, INPAttribution } from 'web-vitals';
@@ -164,9 +164,9 @@ interface PerformanceEventTiming extends PerformanceEntry {
 }
 ```
 
-## تتبّع INP الخاص بـ React
+## INP tracking for React (تتبّع INP الخاص بـ React)
 
-### تتبّع الأداء على مستوى المكوّن
+### Component-level tracking (تتبّع الأداء على مستوى المكوّن)
 
 ```typescript
 // HOC for component interaction tracking
@@ -271,7 +271,7 @@ const useINPTracking = (componentName: string) => {
 };
 ```
 
-### تحليل INP حسب المسار
+### INP by route (تحليل INP حسب المسار)
 
 ```typescript
 const useRouteINPTracking = () => {
@@ -364,9 +364,9 @@ interface InteractionMetric {
 }
 ```
 
-## ربط INP بإجراءات المستخدم
+## Tying INP to user actions (ربط INP بإجراءات المستخدم)
 
-### نظام إسناد الإجراءات
+### An attribution system (نظام إسناد الإجراءات)
 
 ```typescript
 class ActionAttributionSystem {
@@ -498,9 +498,9 @@ const useActionTracking = () => {
 };
 ```
 
-## لوحة مراقبة المستخدمين الحقيقيين
+## A real user monitoring dashboard (لوحة مراقبة المستخدمين الحقيقيين)
 
-### تجميع مقاييس INP
+### Aggregating INP metrics (تجميع مقاييس INP)
 
 ```typescript
 class INPAggregator {
@@ -648,7 +648,7 @@ interface BucketStats {
 }
 ```
 
-## التنبيه وكشف الشذوذ
+## Alerts and anomaly detection (التنبيه وكشف الشذوذ)
 
 ```typescript
 class INPAnomalyDetector {
@@ -772,7 +772,7 @@ interface AnomalyResult {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ✅ **اجمع بيانات شاملة:**
 

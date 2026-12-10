@@ -14,13 +14,13 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/instructions-tha
 
 هذا الدرس هو القاعدة الوحيدة التي أريدك أن تأخذها معك عن ملفات التعليمات. يمكن لدورات أخرى أن تعلّمك التصنيف الكامل لأنماط [`CLAUDE.md`](https://docs.claude.com/en/docs/claude-code/memory). سنركّز على شيء واحد: **كيف تستخدم ملف التعليمات لربط الوكيل بحلقة التغذية الراجعة التي سنقضي بقيّة اليوم في بنائها**.
 
-## القاعدة
+## The rule (القاعدة)
 
 > أي شيء لا يستطيع الوكيل التصرّف فيه آليًا لا مكان له في ملف التعليمات.
 
 هذه هي. هذه هي القاعدة كلها. إن لم تستطع تخيّل الوكيل يقرأ سطرًا ويفعل شيئًا محدّدًا في الثلاثين ثانية التالية بسببه، فالسطر يشغل مساحة.
 
-## ما الذي تستبعده
+## What it excludes (ما الذي تستبعده)
 
 معظم ما يكتبه الناس في ملفات التعليمات، بصراحة. فقد تبيّن أن التعليمات الغامضة لا تنفع البشر ولا وكلاء الذكاء الاصطناعي الذين يتظاهرون بأنهم بشر.
 
@@ -34,7 +34,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/instructions-tha
 
 العلامة الأخرى أن تجد نفسك تكتب تعليمات هي في الحقيقة تعليمات *لنفسك* — أشياء كنت تتمنّى أنك تذكّرتها. مكانها قائمة تحقّق أو قالب مراجعة شيفرة، لا طلب الوكيل.
 
-## ما الذي يتضمّنه
+## What it includes (ما الذي يتضمّنه)
 
 الخبر الجيد أن القاعدة مولّدة لا مقصورة على المنع. فحين تكتب فقط أشياء يستطيع الوكيل التصرّف فيها، ينفتح أمامك كثير من المفيد.
 
@@ -50,7 +50,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/instructions-tha
 
 في Shelf، تأتي هذه القواعد الملموسة من ملفات حقيقية مباشرة. فأوامر «النجاح يعني النجاح» تعيش في `package.json`، والقواعد الأقوى تشير إلى مواضع فعلية في الشجرة مثل `src/lib/components` أو `tests/` بدلًا من أفكار مبهمة مثل «مجلد المكوّنات». وإن لم تستطع قاعدة أن تسمّي الأمر أو المسار الذي تعتمد عليه، فهي على الأرجح ما زالت غامضة أكثر من اللازم.
 
-## مرتكز «ما معنى النجاح»
+## The what-success-means anchor (مرتكز «ما معنى النجاح»)
 
 إن كنت ستضع شيئًا واحدًا فقط في قواعد وكيلك بعد هذه الورشة، فليكن هذا: **تعريف لما يعنيه «النجاح» في هذه الشيفرة، مع الأوامر الدقيقة.**
 
@@ -74,7 +74,7 @@ Do not report a task complete with any of these failing. If you later add the st
 
 هذا المقطع وحده يلتقط من مخرجات الوكيل السيئة أكثر من أي عدد من توجيهات «اكتب شيفرة نظيفة». إنه آلي. وقابل للفحص. ويُرمّز الحلقة.
 
-## مثال غير ناجح، قبل وبعد
+## A failing example, before and after (مثال غير ناجح، قبل وبعد)
 
 هذا ملف `CLAUDE.md` حقيقي كنت سأكتبه قبل عامين. ولست فخورًا به.
 
@@ -139,7 +139,7 @@ Do not report a task complete with any of these failing. If you later add the st
 
 كل سطر في النسخة الثانية شيء يستطيع الوكيل *فعله*. النسخة الأولى عبارة عن انطباع. والنسخة الثانية حلقة.
 
-## كيف ينطبق هذا على الوكلاء الآخرين
+## How this applies to other agents (كيف ينطبق هذا على الوكلاء الآخرين)
 
 النمط نفسه يعمل في [Cursor](https://cursor.com/) (`.cursor/rules/*.mdc`)، وCodex ([`AGENTS.md`](https://developers.openai.com/codex/guides/agents-md) بالإضافة إلى [`.rules`](https://developers.openai.com/codex/rules))، وCopilot (`.github/copilot-instructions.md`). تتغيّر أسماء الملفات، ويتغيّر المجلد، ويتغيّر تركيب تحديد النطاق. أما القاعدة فلا تتغيّر. وإن كان ملف تعليماتك مليئًا بالصفات، فستعاني سوءًا أيًّا كان الوكيل الذي يقرأه.
 
@@ -152,7 +152,7 @@ Do not report a task complete with any of these failing. If you later add the st
 
 سنعود إلى ملفات التعليمات في كل درس تقريبًا من هنا فصاعدًا. فـ[تسلسل المحدّدات الهرمي](https://stevekinney.com/courses/self-testing-ai-agents/locators-and-the-accessibility-hierarchy) ينتهي قاعدةً في هذا الملف. و[إعداد التدقيق](https://stevekinney.com/courses/self-testing-ai-agents/lint-and-types-as-guardrails) ينتهي قاعدةً في هذا الملف. و[أمر التكامل المستمر المعتمد](https://stevekinney.com/courses/self-testing-ai-agents/ci-as-the-loop-of-last-resort) ينتهي «معنى النجاح» في هذا الملف. فملف التعليمات هو حيث *تُسمّى* للوكيل بقية حلقة الورشة.
 
-## ضبط الأذونات
+## Permission settings (ضبط الأذونات)
 
 الأذونات هي النقطة التي يتوقّف عندها «من فضلك لا تلمس هذا» عن كونه طلبًا مؤدّبًا ليصبح حدًّا فعليًا. فإن كان ملف محظورًا حقًا، فلا تخفِ القاعدة في النثر. ضعها في نموذج وصول الوكيل كي تفشل القراءة أو التعديل قبل أن يصيرا فرقًا.
 
@@ -162,7 +162,7 @@ Do not report a task complete with any of these failing. If you later add the st
 - ملفات إعداد ينبغي أن يتعامل معها الوكيل كقراءة فقط
 - مخرجات مولّدة يجب ألّا يعيد الوكيل كتابتها بالخطأ
 
-### Claude
+### Claude (أداة Claude)
 
 يمنحك Claude Code قواعد أذونات محدّدة النطاق بالمسار في `.claude/settings.json` أو `.claude/settings.local.json`.
 
@@ -195,7 +195,7 @@ Do not report a task complete with any of these failing. If you later add the st
 
 الفارق الدقيق المهم: قواعد `Read(...)` و`Edit(...)` و`Write(...)` في Claude تنطبق على أدوات Claude المدمجة. وهي *لا* تمنع عملية Bash فرعية من تنفيذ `cat .env` أو `sed -i eslint.config.js`. إن احتجت فرضًا على مستوى نظام التشغيل، فاقرن القواعد بالعزل.
 
-### Codex
+### Codex (أداة Codex)
 
 يقسّم Codex الأذونات بين آليتين:
 
@@ -265,7 +265,7 @@ codex execpolicy check --pretty \
 - [قواعد Codex](https://developers.openai.com/codex/rules)
 - [مرجع إعداد Codex](https://developers.openai.com/codex/config-reference)
 
-## استخدام الخطّافات لفحوص السياسة وقت التشغيل
+## Hooks for runtime policy checks (استخدام الخطّافات لفحوص السياسة وقت التشغيل)
 
 الأذونات تجيب عن **أي المسارات داخل الحدود**. والقواعد تجيب عن **أي الأوامر خارج العزل ينبغي السماح به أصلًا**. أما الخطّافات فتجيب عن **بالنظر إلى هذا الاستدعاء أو النتيجة بالضبط، هل نسمح به الآن**. تلك هي الطبقة التي تستخدمها حين تعتمد القاعدة على محتوى الملف لا على اسم مسار أو بادئة أمر فحسب.
 
@@ -274,7 +274,7 @@ codex execpolicy check --pretty \
 1. ألّا ندع الوكيل يغيّر إعداد التدقيق أبدًا
 2. ألّا ندع الوكيل يعدّل ملفًا يحتوي محتواه على كلمة `autogenerated`
 
-### ميكانيكا الخطّافات التي ينبغي أن تعرفها قبل الأمثلة
+### Hook mechanics to know first (ميكانيكا الخطّافات التي ينبغي أن تعرفها قبل الأمثلة)
 
 قبل الغوص في أمثلة السياسة، ثمة ملاحظات تنطبق على كل خطّاف Claude Code ستكتبه:
 
@@ -285,7 +285,7 @@ codex execpolicy check --pretty \
 - **التنقيح.** إن لم يُطلق الخطّاف كما هو متوقّع، فتحقّق من صلاحية `.claude/settings.json` كـ JSON، وتأكّد أن السكربت قابل للتنفيذ، وشغّله مباشرةً بحمولة نموذجية على المدخل القياسي: <code><span class="line"><span style="color:#C5E478;font-style:italic">echo</span><span style="color:#D9F5DD"> '</span><span style="color:#ECC48D">{"tool_input":{"command":"git commit --no-verify"}}</span><span style="color:#D9F5DD">'</span><span style="color:#F78C6C"> \</span></span>
 <span class="line"><span style="color:#7FDBCA"> |</span><span style="color:#82AAFF;font-style:italic"> node</span><span style="color:#ECC48D"> .claude/hooks/block-no-verify.mjs</span></span></code> رمز الخروج `0` دون أي مخرجات قياسية يعني «اسمح». ورمز الخروج `0` مع حمولة JSON فيها `permissionDecision: "deny"` على المخرجات القياسية يعني «احجب». وأي رمز خروج آخر يظهر كخطأ في الخطّاف.
 
-### Claude
+### Claude (أداة Claude)
 
 يستطيع Claude فعل ذلك مباشرة لأن خطّافات `PreToolUse` يمكنها اعتراض `Edit` و`Write` قبل تنفيذهما.
 
@@ -369,7 +369,7 @@ if (existsSync(filePath)) {
 
 > **إن كنت تسمح بـ Bash أيضًا، فتذكّر أن Bash مسار منفصل. فالأمر الصدفي يمكنه إعادة كتابة الملفات ما لم تحجبه بأذونات Bash أو بالعزل.**
 
-### Codex
+### Codex (أداة Codex)
 
 خطّافات Codex ما زالت تجريبية، وهي ليست بديلًا عن العزل أو `.rules`. استخدم العزل لحدود نظام الملفات، و`.rules` لسياسة الأوامر البسيطة خارج العزل، والخطّافات حين يعتمد القرار على محتوى الأمر أو الفرق الناتج. واعتبارًا من كتابة هذه السطور، تحتاج إلى تفعيل الخطّافات صراحةً في `.codex/config.toml` قبل أن يعمل أي شيء في هذا القسم (راجع [وثائق خطّافات Codex](https://developers.openai.com/codex/hooks) للتركيب الحالي):
 
@@ -477,7 +477,7 @@ console.log(
 - [خطّافات Claude Code](https://code.claude.com/docs/en/hooks)
 - [خطّافات Codex](https://developers.openai.com/codex/hooks)
 
-## قراءات إضافية
+## Further reading (قراءات إضافية)
 
 - [الفرضية](https://stevekinney.com/courses/self-testing-ai-agents/the-hypothesis)
 - [مختبر: أعد كتابة ملف CLAUDE.md السيئ](https://stevekinney.com/courses/self-testing-ai-agents/lab-rewrite-the-bad-claude-md)

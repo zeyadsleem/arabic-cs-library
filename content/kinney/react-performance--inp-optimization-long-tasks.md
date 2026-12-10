@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/react-performance/inp-optimization-long
 
 لنصلح ذلك. لنفكّك تلك المهام الطويلة، ونستفيد من واجهات الجدولة الحديثة، ونبنِ تطبيقات React تستجيب فورًا لكل تفاعل.
 
-## فهم INP والمهام الطويلة
+## Understanding INP and long tasks (فهم INP والمهام الطويلة)
 
 يقيس INP زمن الاستجابة لكل التفاعلات أثناء زيارة الصفحة:
 
@@ -34,9 +34,9 @@ interface LongTask {
 }
 ```
 
-## تفكيك المهام الطويلة
+## Breaking up long tasks (تفكيك المهام الطويلة)
 
-### المشكلة: معالجات أحداث مكتلة
+### The problem: crowded handlers (المشكلة: معالجات أحداث مكتلة)
 
 ```typescript
 // ❌ Long task - blocks the main thread
@@ -69,7 +69,7 @@ const BadSearchComponent: React.FC = () => {
 };
 ```
 
-### الحل الأول: إعادة التحكم إلى الخيط الرئيسي
+### Fix one: yield to the main thread (الحل الأول: إعادة التحكم إلى الخيط الرئيسي)
 
 ```typescript
 // ✅ Yield control back to the browser
@@ -144,7 +144,7 @@ async function chunkSort<T>(
 }
 ```
 
-### الحل الثاني: استخدام `requestIdleCallback`
+### Fix two: `requestIdleCallback` (الحل الثاني: استخدام `requestIdleCallback`)
 
 ```typescript
 const useIdleProcessor = <T, R>(
@@ -206,9 +206,9 @@ const DataProcessor: React.FC = () => {
 };
 ```
 
-## استخدام واجهة Scheduler API
+## The Scheduler API (استخدام واجهة Scheduler API)
 
-### واجهة PostTask للجدولة حسب الأولوية
+### PostTask with priorities (واجهة PostTask للجدولة حسب الأولوية)
 
 ```typescript
 // Modern scheduler.postTask API
@@ -309,9 +309,9 @@ const InteractiveComponent: React.FC = () => {
 };
 ```
 
-## تحسين تصيير React من أجل INP
+## React rendering for INP (تحسين تصيير React من أجل INP)
 
-### الميزات المتزامنة لتحسين INP
+### Concurrent features (الميزات المتزامنة لتحسين INP)
 
 ```typescript
 // ✅ Use transitions for non-urgent updates
@@ -358,7 +358,7 @@ const ExpensiveList: React.FC<{ items: Item[] }> = ({ items }) => {
 };
 ```
 
-### تفويض الأحداث لأداء أفضل
+### Event delegation (تفويض الأحداث لأداء أفضل)
 
 ```typescript
 // ❌ Many event listeners
@@ -399,9 +399,9 @@ const GoodList: React.FC<{ items: Item[] }> = ({ items }) => {
 };
 ```
 
-## تجنّب إرباك التخطيط
+## Avoiding layout thrashing (تجنّب إرباك التخطيط)
 
-### جمع عمليات قراءة DOM وكتابته في دفعات
+### Batching DOM reads and writes (جمع عمليات قراءة DOM وكتابته في دفعات)
 
 ```typescript
 // ❌ Layout thrashing - forces multiple reflows
@@ -466,9 +466,9 @@ const AnimatedComponent: React.FC = () => {
 };
 ```
 
-## تحسين استجابة الإدخال
+## Improving input response (تحسين استجابة الإدخال)
 
-### التهدئة مقابل التقييد في الإدخالات
+### Debounce versus throttle (التهدئة مقابل التقييد في الإدخالات)
 
 ```typescript
 // Custom hook for optimized input handling
@@ -535,7 +535,7 @@ const SearchInput: React.FC = () => {
 };
 ```
 
-### تحسين التحقق من صحة النماذج
+### Form validation tuning (تحسين التحقق من صحة النماذج)
 
 ```typescript
 class ValidationScheduler {
@@ -605,7 +605,7 @@ interface ValidationRule {
 }
 ```
 
-## مراقبة INP في الإنتاج
+## Monitoring INP in production (مراقبة INP في الإنتاج)
 
 ```typescript
 class INPMonitor {
@@ -708,33 +708,33 @@ const useINPMonitoring = () => {
 };
 ```
 
-## قائمة أفضل الممارسات
+## Best practices checklist (قائمة أفضل الممارسات)
 
-### فكّك المهام الطويلة
+### Break up long tasks (فكّك المهام الطويلة)
 
 - أعد التحكم إلى الخيط الرئيسي كل 50 مللي ثانية
 - استخدم requestIdleCallback للعمل غير العاجل
 - نفّذ جدولة المهام مع الأولويات
 
-### حسّن معالجات الأحداث
+### Improve event handlers (حسّن معالجات الأحداث)
 
 - هدّئ العمليات المكلفة
 - استخدم تفويض الأحداث
 - عالج البيانات في قطع مع إعادة التحكم
 
-### تجنّب إرباك التخطيط
+### Avoid layout thrashing (تجنّب إرباك التخطيط)
 
 - اجمع عمليات قراءة DOM وكتابته في دفعات
 - استخدم requestAnimationFrame للتحديثات
 - خزّن قياسات التخطيط مؤقتًا
 
-### استخدم ميزات React المتزامنة
+### Use concurrent features (استخدم ميزات React المتزامنة)
 
 - ضع علامة على التحديثات غير العاجلة بالانتقالات
 - أخّر التصييرات المكلفة
 - استخدم Suspense لجلب البيانات
 
-### راقب INP
+### Monitor INP (راقب INP)
 
 - تتبّع كل تفاعلات المستخدم
 - حدّد التفاعلات البطيئة
