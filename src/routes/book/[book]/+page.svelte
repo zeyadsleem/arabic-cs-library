@@ -1,6 +1,7 @@
 <script>
   import { books, bookPath, sectionPath } from '$lib/content.js';
   import { readPosition } from '$lib/reading.js';
+  import VideoPlayer from '$lib/VideoPlayer.svelte';
 
   let { data } = $props();
   const { book } = $derived(data);
@@ -183,6 +184,10 @@
           </a>
         {/if}
       </div>
+
+      {#if book.video}
+        <VideoPlayer video={book.video} title={book.title} />
+      {/if}
 
       {#if book.note}
         <p class="sheet-note">{book.note}</p>
