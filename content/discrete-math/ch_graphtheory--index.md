@@ -1,5 +1,5 @@
 ---
-title: "نظرية الرسوم البيانية"
+title: "2 Graph Theory (نظرية الرسوم البيانية)"
 lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_graphtheory.html
 ---

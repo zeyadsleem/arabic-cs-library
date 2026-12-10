@@ -1,5 +1,5 @@
 ---
-title: "العدّ"
+title: "3 Counting (العدّ)"
 lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_counting.html
 ---
