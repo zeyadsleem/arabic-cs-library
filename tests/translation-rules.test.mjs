@@ -3,7 +3,7 @@
  * leaked tool output. These cases pin the checks that reject them. */
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { validatePageTranslation } from '../scripts/lib/translation-rules.mjs';
+import { headingExemptionKey, untranslatedLines, validatePageTranslation } from '../scripts/lib/translation-rules.mjs';
 
 const SOURCE = `# A page title
 
@@ -144,4 +144,24 @@ const answer = 42;
 `)
   );
   assert.deepEqual(problems, []);
+});
+
+test('the exemption key drops an anchor so an exempt name stays exempt', () => {
+  assert.equal(headingExemptionKey('## Create React App'), 'create react app');
+  assert.equal(headingExemptionKey('## Create React App {#create-react-app}'), 'create react app');
+  assert.equal(headingExemptionKey('### Spring Cloud Contract {#scc}'), 'spring cloud contract');
+  assert.equal(headingExemptionKey('## Test Listing Items'), 'test listing items');
+  assert.equal(headingExemptionKey('## `GET /items` Endpoint {#get}'), 'get /items endpoint');
+});
+
+test('the exemption lookup runs the anchor strip at its call site', () => {
+  // Four Latin words clear the heading minimum, so the exemption is the only
+  // thing keeping this heading quiet: if the call site ever stops using
+  // headingExemptionKey, the anchored form below is reported and this fails.
+  const exempt = new Set(['create react app with router']);
+  assert.deepEqual(untranslatedLines('## Create React App With Router {#router}\n', { exempt }), []);
+  assert.deepEqual(untranslatedLines('## Create React App With Router\n', { exempt }), []);
+  assert.deepEqual(untranslatedLines('## Create React App With Router {#router}\n'), [
+    '## Create React App With Router {#router}',
+  ]);
 });

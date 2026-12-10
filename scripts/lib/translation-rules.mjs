@@ -199,7 +199,26 @@ export const withoutSharedHeadingTerms = (line) => {
   return line.replace(/[A-Za-z][A-Za-z'’-]*/g, (token) => (shared.has(token.toLowerCase()) ? '' : token));
 };
 
-export const untranslatedLines = (markdown) => {
+/** The lookup key for `UNTRANSLATABLE_HEADINGS`: the marker and code ticks
+ * removed, every `{#anchor}` removed, whitespace collapsed, case folded. An
+ * anchor pins a link target to the heading and is not part of its name, so an
+ * exempt name stays exempt when a page carries one.
+ *
+ * This is a key for that one set, not a general heading-name function: it strips
+ * `{#...}` anywhere in the line, and it is not meant to be imported by code that
+ * wants the heading's real name.
+ * @param {string} line @returns {string}
+ */
+export const headingExemptionKey = (line) =>
+  line
+    .replace(/^#+\s*/, '')
+    .replace(/\{#[^}]*\}/g, '')
+    .replace(/`/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+
+export const untranslatedLines = (markdown, { exempt = UNTRANSLATABLE_HEADINGS } = {}) => {
   const found = [];
   for (const line of withoutDestinations(markdown).split('\n')) {
     // A bilingual heading carries its technical terms in Latin inside the Arabic
@@ -207,8 +226,7 @@ export const untranslatedLines = (markdown) => {
     // untranslated English, so they are set aside before the line is measured.
     const measured = HEADING_LINE.test(line) ? withoutSharedHeadingTerms(line) : line;
     if (HEADING_LINE.test(line)) {
-      const text = line.replace(/^#+\s*/, '').replace(/`/g, '').trim().toLowerCase();
-      if (UNTRANSLATABLE_HEADINGS.has(text)) continue;
+      if (exempt.has(headingExemptionKey(line))) continue;
     }
     const words = measured.split(/\s+/).filter((token) => LATIN_WORD.test(token));
     const threshold = HEADING_LINE.test(line) ? UNTRANSLATED_HEADING_MINIMUM_WORDS : UNTRANSLATED_MINIMUM_WORDS;
