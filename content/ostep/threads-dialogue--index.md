@@ -1,5 +1,5 @@
 ---
-title: "حوار: التزامن (خلاصة)"
+title: "Chapter 34 Summary Dialogue on Concurrency (الفصل 34: حوار ختامي حول التزامن)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

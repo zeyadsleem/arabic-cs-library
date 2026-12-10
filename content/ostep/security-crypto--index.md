@@ -1,5 +1,5 @@
 ---
-title: "التعمية"
+title: "Chapter 56 Cryptography (الفصل 56: التعمية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

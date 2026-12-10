@@ -1,5 +1,5 @@
 ---
-title: "الملفات والأدلّة"
+title: "Chapter 39 Interlude: Files and Directories (الفصل 39: استراحة: الملفات والأدلّة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

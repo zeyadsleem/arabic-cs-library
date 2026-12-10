@@ -1,5 +1,5 @@
 ---
-title: "الجدولة على معالجات متعددة (متقدّم)"
+title: "Chapter 10 Multiprocessor Scheduling (Advanced) (الفصل 10: الجدولة على معالجات متعددة، متقدّم)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

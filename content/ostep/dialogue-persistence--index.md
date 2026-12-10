@@ -1,5 +1,5 @@
 ---
-title: "حوار: الاستمرارية"
+title: "Chapter 35 A Dialogue on Persistence (الفصل 35: حوار حول الاستمرارية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

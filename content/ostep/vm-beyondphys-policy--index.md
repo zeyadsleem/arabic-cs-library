@@ -1,5 +1,5 @@
 ---
-title: "التبديل: السياسات"
+title: "Chapter 22 Beyond Physical Memory: Policies (الفصل 22: تجاوز الذاكرة المادية: السياسات)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

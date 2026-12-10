@@ -1,5 +1,5 @@
 ---
-title: "حوار: المحاكاة الافتراضية"
+title: "Chapter 3 Dialogue: Virtualization (الفصل 3: حوار: المحاكاة الافتراضية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

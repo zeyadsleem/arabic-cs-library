@@ -1,5 +1,5 @@
 ---
-title: "حوار: الأمن"
+title: "Chapter 52 Dialogue: Security (الفصل 52: حوار: الأمن)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

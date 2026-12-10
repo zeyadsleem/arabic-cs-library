@@ -1,5 +1,5 @@
 ---
-title: "نظام ملفات الشبكة (NFS)"
+title: "Chapter 49 Network File System (NFS) (الفصل 49: نظام ملفات الشبكة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "حوار حول الأنظمة الموزّعة"
+title: "Chapter 48 Distributed Systems (الفصل 48: الأنظمة الموزّعة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

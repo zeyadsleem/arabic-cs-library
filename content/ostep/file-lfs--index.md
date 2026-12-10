@@ -1,5 +1,5 @@
 ---
-title: "نظم الملفات ذات البنية السجلية"
+title: "Chapter 43 Log-structured File Systems (الفصل 43: نظم الملفات ذات البنية السجلية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

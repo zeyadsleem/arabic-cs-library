@@ -1,5 +1,5 @@
 ---
-title: "إدارة المساحة الحرة"
+title: "Chapter 17 Free-Space Management (الفصل 17: إدارة المساحة الحرة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "سلامة البيانات وحمايتها"
+title: "Chapter 45 Data Integrity and Protection (الفصل 45: سلامة البيانات وحمايتها)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "حوار: مراقبات الآلات الافتراضية"
+title: "Dialogue: Virtual Machine Monitors (حوار: مراقبات الآلات الافتراضية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

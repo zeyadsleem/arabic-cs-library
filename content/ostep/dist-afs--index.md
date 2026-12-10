@@ -1,5 +1,5 @@
 ---
-title: "نظام ملفات أندرو (AFS)"
+title: "Chapter 50 The Andrew File System (AFS) (الفصل 50: نظام ملفات أندرو)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

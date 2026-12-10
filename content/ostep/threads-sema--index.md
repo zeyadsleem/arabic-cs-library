@@ -1,5 +1,5 @@
 ---
-title: "الإشارات"
+title: "Chapter 31 Semaphores (الفصل 31: الإشارات)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

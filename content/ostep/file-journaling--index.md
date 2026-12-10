@@ -1,5 +1,5 @@
 ---
-title: "الاتساق بعد الانهيار: FSCK والسجلّات"
+title: "Chapter 42 Crash Consistency: FSCK and Journaling (الفصل 42: الاتساق بعد الانهيار: FSCK والسجلّات)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

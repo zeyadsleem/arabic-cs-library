@@ -1,5 +1,5 @@
 ---
-title: "استراحة: واجهة برمجة الذاكرة"
+title: "Chapter 14 Interlude: Memory API (الفصل 14: استراحة: واجهة برمجة الذاكرة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

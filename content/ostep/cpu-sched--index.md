@@ -1,5 +1,5 @@
 ---
-title: "الجدولة: مقدمة"
+title: "Chapter 7 Scheduling: Introduction (الفصل 7: الجدولة: مقدمة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

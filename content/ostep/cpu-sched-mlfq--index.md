@@ -1,5 +1,5 @@
 ---
-title: "الجدولة: قائمة الانتظار متعددة المستويات"
+title: "Chapter 8 Scheduling: The Multi-Level Feedback Queue (الفصل 8: الجدولة: قائمة الانتظار متعددة المستويات)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

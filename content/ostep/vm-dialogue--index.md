@@ -1,5 +1,5 @@
 ---
-title: "حوار: الذاكرة الافتراضية (خلاصة)"
+title: "Chapter 24 Dialogue: Virtual Memory (Summary) (الفصل 24: حوار: الذاكرة الافتراضية، خلاصة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

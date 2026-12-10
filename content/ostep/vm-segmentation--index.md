@@ -1,5 +1,5 @@
 ---
-title: "التقطيع"
+title: "Chapter 16 Segmentation (الفصل 16: التقطيع)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الأنظمة الموزّعة"
+title: "Chapter 57 Distributed Systems (الفصل 57: الأنظمة الموزّعة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الآلية: التنفيذ المباشر المحدود"
+title: "Chapter 6: Mechanism: Limited Direct Execution (الفصل 6: الآلية: التنفيذ المباشر المحدود)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

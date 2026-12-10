@@ -1,5 +1,5 @@
 ---
-title: "حوار: المعامل"
+title: "Dialogue: Labs (حوار: المعامل)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

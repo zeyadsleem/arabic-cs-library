@@ -1,5 +1,5 @@
 ---
-title: "تنفيذ نظم الملفات"
+title: "Chapter 40 File System Implementation (الفصل 40: تنفيذ نظم الملفات)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

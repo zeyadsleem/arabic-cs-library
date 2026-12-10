@@ -1,5 +1,5 @@
 ---
-title: "المعمل: مشاريع xv6"
+title: "Laboratory: Projects (xv6) (المعمل: مشاريع xv6)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "أنظمة ذاكرة افتراضية كاملة"
+title: "Chapter 23 Complete Virtual Memory Systems (الفصل 23: أنظمة ذاكرة افتراضية كاملة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

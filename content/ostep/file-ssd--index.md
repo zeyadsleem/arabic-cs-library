@@ -1,5 +1,5 @@
 ---
-title: "أقراص الحالة الصلبة القائمة على الذاكرة الوميضية"
+title: "Chapter 44 Flash-based SSDs (الفصل 44: أقراص الحالة الصلبة القائمة على الذاكرة الوميضية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

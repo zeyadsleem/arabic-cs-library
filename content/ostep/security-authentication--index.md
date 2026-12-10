@@ -1,5 +1,5 @@
 ---
-title: "المصادقة"
+title: "Chapter 54 Authentication (الفصل 54: المصادقة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

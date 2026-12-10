@@ -1,5 +1,5 @@
 ---
-title: "التجريد: فضاءات العناوين"
+title: "Chapter 13 The Abstraction: Address Spaces (الفصل 13: التجريد: فضاءات العناوين)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

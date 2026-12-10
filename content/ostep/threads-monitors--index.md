@@ -1,5 +1,5 @@
 ---
-title: "المراقبات (مهجورة)"
+title: "Monitors (Deprecated) (المراقبات، مهجورة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

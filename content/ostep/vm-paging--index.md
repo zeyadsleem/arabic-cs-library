@@ -1,5 +1,5 @@
 ---
-title: "مقدمة في الترقيم الصفحي"
+title: "Chapter 18 Paging: Introduction (الفصل 18: مقدمة في الترقيم الصفحي)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

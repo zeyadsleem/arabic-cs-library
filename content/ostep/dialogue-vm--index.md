@@ -1,5 +1,5 @@
 ---
-title: "حوار: الذاكرة الافتراضية"
+title: "Chapter 12 Dialogue: Virtual Memory (الفصل 12: حوار: الذاكرة الافتراضية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

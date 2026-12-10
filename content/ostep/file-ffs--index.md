@@ -1,5 +1,5 @@
 ---
-title: "المحلّية ونظام الملفات السريع"
+title: "Chapter 41 Locality and The Fast File System (الفصل 41: المحلّية ونظام الملفات السريع)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

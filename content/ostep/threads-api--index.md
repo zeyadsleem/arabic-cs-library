@@ -1,5 +1,5 @@
 ---
-title: "استراحة: واجهة برمجة الخيوط"
+title: "Chapter 27 Interlude: Thread API (الفصل 27: استراحة: واجهة برمجة الخيوط)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

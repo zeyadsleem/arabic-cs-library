@@ -1,5 +1,5 @@
 ---
-title: "التحكّم في الوصول"
+title: "Chapter 55 Access Control (الفصل 55: التحكّم في الوصول)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

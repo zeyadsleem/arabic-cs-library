@@ -1,5 +1,5 @@
 ---
-title: "مراقبات الآلات الافتراضية"
+title: "Virtual Machine Monitors (مراقبات الآلات الافتراضية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

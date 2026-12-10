@@ -1,5 +1,5 @@
 ---
-title: "المعمل: دليل تمهيدي"
+title: "Laboratory: Tutorial (المعمل: دليل تمهيدي)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

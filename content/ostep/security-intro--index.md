@@ -1,5 +1,5 @@
 ---
-title: "مقدمة في الأمن"
+title: "Chapter 53 Introduction to Security (الفصل 53: مقدمة في الأمن)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

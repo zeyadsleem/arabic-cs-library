@@ -1,5 +1,5 @@
 ---
-title: "المصفوفات المتكرّرة من الأقراص الرخيصة (RAID)"
+title: "Chapter 38 Redundant Arrays of Inexpensive Disks (RAIDs) (الفصل 38: المصفوفات المتكرّرة من الأقراص الرخيصة، RAID)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

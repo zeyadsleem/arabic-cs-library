@@ -1,5 +1,5 @@
 ---
-title: "مخازن الترجمة المؤقتة (TLB)"
+title: "Chapter 19 Paging: Faster Translations (TLBs) (الفصل 19: الترقيم الصفحي: ترجمات أسرع عبر مخازن الترجمة المؤقتة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

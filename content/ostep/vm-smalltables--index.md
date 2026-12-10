@@ -1,5 +1,5 @@
 ---
-title: "جداول صفحات متقدّمة"
+title: "Chapter 20 Paging: Smaller Tables (الفصل 20: جداول صفحات متقدّمة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

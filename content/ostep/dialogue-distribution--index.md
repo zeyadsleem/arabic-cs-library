@@ -1,5 +1,5 @@
 ---
-title: "حوار: الأنظمة الموزّعة"
+title: "Chapter 47 A Dialogue on Distribution (الفصل 47: حوار حول الأنظمة الموزّعة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

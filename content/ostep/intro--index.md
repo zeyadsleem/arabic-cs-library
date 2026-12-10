@@ -1,5 +1,5 @@
 ---
-title: "مقدمة في أنظمة التشغيل"
+title: "Chapter 2 Introduction to Operating Systems (الفصل 2: مقدمة في أنظمة التشغيل)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

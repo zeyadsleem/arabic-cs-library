@@ -1,5 +1,5 @@
 ---
-title: "بنى بيانات مقفلة"
+title: "Chapter 29 Lock-based Concurrent Data Structures (الفصل 29: بنى بيانات متزامنة قائمة على الأقفال)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

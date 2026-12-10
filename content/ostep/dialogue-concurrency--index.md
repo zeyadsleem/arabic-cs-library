@@ -1,5 +1,5 @@
 ---
-title: "حوار: التزامن"
+title: "Chapter 25 Dialogue: Concurrency (الفصل 25: حوار: التزامن)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

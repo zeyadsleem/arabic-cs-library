@@ -1,5 +1,5 @@
 ---
-title: "المتغيّرات الشرطية"
+title: "Chapter 30 Condition Variables (الفصل 30: المتغيّرات الشرطية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

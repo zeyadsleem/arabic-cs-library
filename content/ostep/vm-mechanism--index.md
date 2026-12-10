@@ -1,5 +1,5 @@
 ---
-title: "الآلية: ترجمة العناوين"
+title: "Chapter 15 Mechanism: Address Translation (الفصل 15: الآلية: ترجمة العناوين)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

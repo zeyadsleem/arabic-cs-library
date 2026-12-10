@@ -1,5 +1,5 @@
 ---
-title: "التجريد: العملية"
+title: "Chapter 4 The Abstraction: The Process (الفصل 4: التجريد: العملية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

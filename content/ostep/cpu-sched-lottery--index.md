@@ -1,5 +1,5 @@
 ---
-title: "الجدولة: الحصة التناسبية"
+title: "Chapter 9 Scheduling: Proportional Share (الفصل 9: الجدولة: الحصة التناسبية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

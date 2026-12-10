@@ -1,5 +1,5 @@
 ---
-title: "التزامن القائم على الأحداث (متقدّم)"
+title: "Chapter 33 Event-based Concurrency (Advanced) (الفصل 33: التزامن القائم على الأحداث، متقدّم)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

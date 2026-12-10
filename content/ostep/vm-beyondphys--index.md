@@ -1,5 +1,5 @@
 ---
-title: "التبديل: الآليات"
+title: "Chapter 21 Beyond Physical Memory: Mechanisms (الفصل 21: تجاوز الذاكرة المادية: الآليات)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "محرّكات الأقراص الصلبة"
+title: "Chapter 37 Hard Disk Drives (الفصل 37: محرّكات الأقراص الصلبة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

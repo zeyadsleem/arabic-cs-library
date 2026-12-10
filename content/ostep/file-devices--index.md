@@ -1,5 +1,5 @@
 ---
-title: "أجهزة الإدخال والإخراج"
+title: "Chapter 36 I/O Devices (الفصل 36: أجهزة الإدخال والإخراج)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "حوار: الاستمرارية (خلاصة)"
+title: "Chapter 46 Summary Dialogue on Persistence (الفصل 46: حوار ختامي حول الاستمرارية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

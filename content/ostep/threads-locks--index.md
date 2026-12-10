@@ -1,5 +1,5 @@
 ---
-title: "الأقفال"
+title: "Chapter 28 Locks (الفصل 28: الأقفال)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "حوار: الجدولة"
+title: "Chapter 11 Dialogue: Scheduling (الفصل 11: حوار: الجدولة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

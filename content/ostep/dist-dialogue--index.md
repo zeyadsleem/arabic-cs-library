@@ -1,5 +1,5 @@
 ---
-title: "حوار: الأنظمة الموزّعة (خلاصة)"
+title: "Chapter 51 Dialogue: Distributed Systems (Summary) (الفصل 51: حوار: الأنظمة الموزّعة، خلاصة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

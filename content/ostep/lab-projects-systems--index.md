@@ -1,5 +1,5 @@
 ---
-title: "المعمل: مشاريع الأنظمة"
+title: "Laboratory: Projects (Systems) (المعمل: مشاريع الأنظمة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

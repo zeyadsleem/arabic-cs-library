@@ -1,5 +1,5 @@
 ---
-title: "التزامن: مقدمة"
+title: "Chapter 26 Concurrency: An Introduction (الفصل 26: التزامن: مقدمة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
