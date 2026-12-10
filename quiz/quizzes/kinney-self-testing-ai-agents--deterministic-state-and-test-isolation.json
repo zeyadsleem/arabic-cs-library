@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/deterministic-state-and-test-isolation",
+  "title": "الحالة الحتمية وعزل الاختبارات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dti-out",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تعاملنا مع الأشياء خارج التطبيق مثل واجهة Open Library؟",
+      "options": [
+        "بتسجيل HAR وإعادة تشغيله",
+        "بتعطيل الشبكة",
+        "بمحاكاة يدوية",
+        "بتجاهلها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تعاملنا مع الأشياء خارج تطبيقك — واجهة Open Library API — بتسجيل HAR وإعادة تشغيله.»"
+    },
+    {
+      "id": "dti-in",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي نحتاج التعامل معه الآن؟",
+      "options": [
+        "الأشياء داخل التطبيق كقاعدة البيانات والجلسة",
+        "الشبكة الخارجية",
+        "المتصفح",
+        "ملفات الأنماط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا هو الدرس الذي تصبح فيه اختبارات Playwright قابلة للتنبؤ. وهو أيضًا الدرس الذي تتخطاه معظم المشاريع — وهو سبب كون معظم حزم Playwright جدارًا من تعليقات `.only` و`.skip`»"
+    }
+  ]
+}

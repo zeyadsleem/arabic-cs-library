@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/uploading-and-organizing-files",
+  "title": "رفع الملفات وتنظيمها",
+  "version": 1,
+  "questions": [
+    {
+      "id": "upl-sync",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يحذف `sync` افتراضيًا الملفات التي لم تعد موجودة محليًا؟",
+      "options": [
+        "لا",
+        "نعم",
+        "نعم مع `--delete` فقط",
+        "نعم دائمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«افتراضيًا، لا يحذف `sync` من S3 الملفات التي لم تعد موجودة محليًا.»"
+    },
+    {
+      "id": "upl-sdk",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يوجد في SDK مكافئ مباشر لـ `aws s3 sync`؟",
+      "options": [
+        "لا، فهي تسهيل على مستوى CLI يصدر `PutObject`/`DeleteObject` لكل ملف",
+        "نعم، `syncObjects`",
+        "نعم، في SDK v2 فقط",
+        "نعم عبر `HeadObject`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يوجد في SDK مكافئ مباشر لـ `aws s3 sync`—فـ `sync` تسهيل على مستوى CLI يمشي عبر دليل، ويقارنه بـ bucket، ويصدر استدعاءات `PutObject`/`DeleteObject` لكل ملف.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/python-ai/tokenization",
+  "title": "الترميز — من النص إلى الموتّرات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tok-cls",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الرمز الذي يحدّد بداية الـsequence؟",
+      "options": [
+        "`[CLS]` ورمزه 101",
+        "`[SEP]` ورمزه 102",
+        "`[PAD]` ورمزه 0",
+        "`[MASK]`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحدّد **`[CLS]`** (101) بداية الـ sequence، ويُستخدم في مهام الـ classification.»"
+    },
+    {
+      "id": "tok-pad",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `[PAD]`؟",
+      "options": [
+        "يملأ الـsequences الأقصر لتوافق طول الـbatch",
+        "يحذف الرموز",
+        "يبدأ الجملة",
+        "يفصل المقاطع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويملأ **`[PAD]`** (0) الـ sequences الأقصر لتوافق طول الـ batch.»"
+    }
+  ]
+}

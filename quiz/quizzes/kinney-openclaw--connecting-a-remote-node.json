@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/connecting-a-remote-node",
+  "title": "الاتصال بـ OpenClaw البعيد بوصفه عقدة مقترنة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rem-listener",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يبقى مستمع gateway العادي؟",
+      "options": [
+        "على `127.0.0.1:18789`",
+        "على المنفذ 443",
+        "على `0.0.0.0:18789`",
+        "على `18790`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يبقى مستمع gateway العادي على `127.0.0.1:18789`، وينشر Serve بروتوكول HTTPS على المنفذ 443.»"
+    },
+    {
+      "id": "rem-public",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا يُفتح المنفذ 18789 على الإنترنت العام؟",
+      "options": [
+        "لأن إبقاء المستمع خاصًا هو جوهر الأمر",
+        "لأنه محجوب",
+        "لأن Tailscale يمنعه",
+        "لأنه غير مشفّر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تفتح المنفذ 18789 على الإنترنت العام كي يتصل جهاز Mac؛ فإبقاء ذلك المستمع خاصًا هو جوهر الأمر.»"
+    }
+  ]
+}

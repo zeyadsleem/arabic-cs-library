@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/vscode-snippet-exercises",
+  "title": "تمارين",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sn-basic",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما البادئة التي يولّد بها المقتطف الأساسي تعريف دالة TypeScript؟",
+      "options": [
+        "`func`",
+        "`arrfunc`",
+        "`class`",
+        "`asyncfunc`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**دالة أساسية:** أنشئ مقتطفًا يولّد، عند كتابتك `func`، تعريف دالة TypeScript أساسيًا.»"
+    },
+    {
+      "id": "sn-async",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما البادئة الخاصة بمقتطف الدالة غير المتزامنة؟",
+      "options": [
+        "`asyncfunc`",
+        "`func`",
+        "`arrfunc`",
+        "`class`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**دالة غير متزامنة:** طوّر مقتطفًا بادئته `asyncfunc` يولّد تعريف دالة TypeScript غير متزامنة.»"
+    }
+  ]
+}

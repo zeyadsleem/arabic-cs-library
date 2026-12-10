@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/type-safe-routes-in-express",
+  "title": "المسارات الآمنة الأنواع في Express",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trs-limit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا تُفحص مسارات Express؟",
+      "options": [
+        "أنواع المعاملات",
+        "طريقة HTTP",
+        "المسار نفسه",
+        "الوسائط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«من قيود Express أن مسارات الطرق ليست سوى نصوص، ولا تُفحص مقابل أنواع المعاملات.»"
+    },
+    {
+      "id": "trs-register",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُسجَّل المسارات المُعرَّفة في المصفوفة؟",
+      "options": [
+        "بتكرار المصفوفة واستدعاء `app.get` لكل مسار",
+        "يدويًا مسارًا مسارًا",
+        "بـ`app.use` فقط",
+        "بملف إعداد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«userRoutes.forEach(({ path, handlers }) => {\n  app.get(path, …handlers);»"
+    }
+  ]
+}

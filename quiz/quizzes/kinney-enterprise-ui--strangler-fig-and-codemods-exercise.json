@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/strangler-fig-and-codemods-exercise",
+  "title": "التمرين 9: شجرة الخنّاق التينيّ وأدوات التحويل البرمجي (Codemods)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sfx-port",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي منفذ يتاح التطبيقان عبر نقطة دخول واحدة؟",
+      "options": [
+        "`localhost:5173`",
+        "`localhost:5174`",
+        "`localhost:3000`",
+        "`localhost:3001`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«التطبيقان متاحان عبر نقطة دخول واحدة عند `localhost:5173`.»"
+    },
+    {
+      "id": "sfx-tw",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى ماذا يحوّل codemod أنماط التنسيق المضمّنة؟",
+      "options": [
+        "إلى أصناف Tailwind CSS",
+        "إلى ملف CSS خارجي",
+        "إلى متغيّرات CSS",
+        "إلى وحدات CSS"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إلى أصناف Tailwind CSS (`className=\"text-gray-700\"`»"
+    }
+  ]
+}

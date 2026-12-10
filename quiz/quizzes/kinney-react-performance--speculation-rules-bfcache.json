@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/speculation-rules-bfcache",
+  "title": "قواعد التخمين وتحسين ذاكرة bfcache",
+  "version": 1,
+  "questions": [
+    {
+      "id": "srb-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يفسّر الفورية عند الضغط على الرجوع؟",
+      "options": [
+        "الاستفادة من قواعد التخمين وذاكرة الرجوع/التقدم",
+        "التخزين المؤقت للصور",
+        "إعادة التصيير السريعة",
+        "Service Worker فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا ليس سحرًا — بل ما يحدث عندما تستفيد على نحو صحيح من واجهة قواعد التخمين (Speculation Rules API) ومن ذاكرة الرجوع/التقدم (bfcache).»"
+    },
+    {
+      "id": "srb-break",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تكسر التطبيقات هذه الميزات؟",
+      "options": [
+        "بمستمعات أحداث غير مبالية تمنع bfcache",
+        "بحذف الروابط",
+        "بتعطيل JavaScript",
+        "بتقليل عدد الصفحات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهي تمنع bfcache بمستمعات أحداث غير مبالية.»"
+    }
+  ]
+}

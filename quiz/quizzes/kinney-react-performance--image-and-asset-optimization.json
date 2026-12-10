@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/image-and-asset-optimization",
+  "title": "تحسين الصور والأصول لـ React",
+  "version": 1,
+  "questions": [
+    {
+      "id": "img-killer",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُوصف الصور في الويب الحديث؟",
+      "options": [
+        "قاتل الأداء الصامت",
+        "أسرع مورد",
+        "بلا أثر",
+        "أصغر مورد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الصور هي قاتل الأداء الصامت في الويب الحديث.»"
+    },
+    {
+      "id": "img-save",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم يمكن أن تخفض الصيغ الحديثة مثل WebP وAVIF من أحجام الملفات؟",
+      "options": [
+        "50% أو أكثر",
+        "10%",
+        "5%",
+        "90%"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن للصيغ الحديثة مثل WebP وAVIF خفض أحجام الملفات بنسبة 50% أو أكثر.»"
+    }
+  ]
+}

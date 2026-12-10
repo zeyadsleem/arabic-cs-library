@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/navigation-menu-container-queries",
+  "title": "بناء قائمة تنقّل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "nmc-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حالة التنقّل في البداية؟",
+      "options": [
+        "شعار وخمسة روابط مكدّسة رأسيًا وبلا تنسيق",
+        "منسّق أفقيًا",
+        "قائمة منسدلة",
+        "مخفي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لدينا تنقّل أساسي فيه شعار العلامة التجارية وخمسة روابط تنقّل، لكنها مكدّسة رأسيًا وبلا أي تنسيق.»"
+    },
+    {
+      "id": "nmc-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب فهمه قبل البناء؟",
+      "options": [
+        "لماذا تُعدّ container queries ثورية في تصميم التنقّل",
+        "تاريخ CSS",
+        "أدوات البناء",
+        "الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«قبل أن نبدأ البناء، من الضروري أن نفهم لماذا تُعدّ container queries ثورية في تصميم التنقّل.»"
+    }
+  ]
+}

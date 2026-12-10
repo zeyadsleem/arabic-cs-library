@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/mocking-dom-methods",
+  "title": "محاكاة توابع DOM",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mdm-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا جعلنا يعمل في البداية؟",
+      "options": [
+        "`add`",
+        "`subtract`",
+        "`reset`",
+        "`fetch`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«جعلنا `add` يعمل، لكن لنرفع مستوى لعبتنا.»"
+    },
+    {
+      "id": "mdm-focus",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بدلًا من الحالة الداخلية، ما الذي نتحقق منه؟",
+      "options": [
+        "ما يراه المستخدم",
+        "عدد الاستدعاءات",
+        "الأنواع",
+        "الحجم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فبدلًا من اختبار الحالة الداخلية مباشرةً، نتحقق من **الشيء الذي يهمّنا أكثر**»"
+    }
+  ]
+}

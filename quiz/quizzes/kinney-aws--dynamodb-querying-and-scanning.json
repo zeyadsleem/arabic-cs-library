@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/dynamodb-querying-and-scanning",
+  "title": "الاستعلام والمسح الضوئي في DynamoDB",
+  "version": 1,
+  "questions": [
+    {
+      "id": "qry-page",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُكمل قراءة بقية العناصر؟",
+      "options": [
+        "بإرسال طلب آخر مع `LastEvaluatedKey` كـ `ExclusiveStartKey`",
+        "بزيادة حجم الصفحة",
+        "بتكرار الطلب نفسه",
+        "باستخدام `Scan` دائمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا تضمنت الاستجابة `LastEvaluatedKey`، فأرسل طلبًا آخر بتلك القيمة كـ `ExclusiveStartKey`»"
+    },
+    {
+      "id": "qry-partition",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ معامل يجب أن يستخدم `=` دائمًا؟",
+      "options": [
+        "مفتاح القسم",
+        "مفتاح الفرز",
+        "`Limit`",
+        "`FilterExpression`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما مفتاح القسم فيجب أن يستخدم `=` دائمًا.»"
+    }
+  ]
+}

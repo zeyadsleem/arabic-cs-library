@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/introduction-to-zod",
+  "title": "مقدّمة إلى Zod",
+  "version": 1,
+  "questions": [
+    {
+      "id": "itz-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يدخل Zod في الصورة؟",
+      "options": [
+        "عندما تأتي البيانات من العالم الخارجي فلا ضمان لسلوكها",
+        "عند كتابة CSS",
+        "عند بناء الواجهة",
+        "عند إعداد Git"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمنحك TypeScript أمان أنواع في وقت الترجمة، لكن عندما تأتي بياناتك من العالم الخارجي (واجهات API، مدخلات المستخدم، متغيّرات البيئة)، فلا ضمان أن تتصرّف كما ينبغي.»"
+    },
+    {
+      "id": "itz-uuid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الصيغة المفضّلة لـ uuid في Zod v4؟",
+      "options": [
+        "`z.uuid()`",
+        "`z.string().uuid()`",
+        "`z.guid()`",
+        "`z.id()`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في Zod v4، يمكن كتابة `z.string().uuid()` بالصيغة `z.uuid()`.»"
+    }
+  ]
+}

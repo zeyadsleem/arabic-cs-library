@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/subagent-configuration",
+  "title": "تهيئة الوكلاء الفرعيين",
+  "version": 1,
+  "questions": [
+    {
+      "id": "subc-force",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المفتاح الذي أضافه 2.1.257 لاستعادة السلوك القديم؟",
+      "options": [
+        "`CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1`",
+        "`CLAUDE_CODE_DISABLE_BACKGROUND_TASKS=1`",
+        "`CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`",
+        "`subagentPromptCacheTtl`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولاستعادة السلوك القديم، أضاف 2.1.257 المفتاح `CLAUDE_CODE_SUBAGENT_MODEL_FORCE=1`.»"
+    },
+    {
+      "id": "subc-tasks",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعرض `/tasks` منذ 2.1.243؟",
+      "options": [
+        "النموذج الذي عمل عليه كل وكيل فرعي فعلًا",
+        "قائمة الملفات المعدَّلة",
+        "الميزانية المتبقية",
+        "الاختبارات الفاشلة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ومن 2.1.243، يعرض `/tasks` النموذج الذي عمل عليه كل وكيل فرعي فعلًا.»"
+    }
+  ]
+}

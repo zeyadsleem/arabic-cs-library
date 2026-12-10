@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/setting-up-and-tearing-down-with-hooks",
+  "title": "خطّافات قبل وبعد",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sth-shuffle",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي ميزة تُقترح لمزيد من المتعة؟",
+      "options": [
+        "`describe.shuffle`",
+        "`describe.skip`",
+        "`describe.only`",
+        "`describe.each`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لمزيد من المتعة، جرّب `describe.shuffle` لتراه يدخل في بعض الحالات الغريبة الأخرى.»"
+    },
+    {
+      "id": "sth-hooks",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمكن أن تكون لديك عند التنظيم بـ`describe`؟",
+      "options": [
+        "خطّافات تنطبق على تلك المجموعة وحدها",
+        "خطّافات عامة فقط",
+        "لا خطّافات",
+        "ملفات منفصلة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عند تنظيم الاختبارات في مجموعات باستخدام `describe`، يمكن أن تكون لديك خطّافات تنطبق على تلك المجموعة وحدها.»"
+    }
+  ]
+}

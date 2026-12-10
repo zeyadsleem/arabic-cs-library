@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/flexbox-direction-and-wrapping",
+  "title": "الاتجاه والالتفاف",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fdw-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُنشئ حاوية flex؟",
+      "options": [
+        "باستخدام `flex`",
+        "باستخدام `grid`",
+        "باستخدام `block`",
+        "باستخدام `inline`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم `flex` لإنشاء حاوية flex. تحكّم في اتجاه التخطيط والالتفاف بأدوات Flexbox في Tailwind.»"
+    },
+    {
+      "id": "fdw-container",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صيغة تُستخدم لنقاط توقف الحاوية؟",
+      "options": [
+        "`@min-[400px]:`",
+        "`md:`",
+        "`sm:`",
+        "`min-[400px]:`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم `@min-[400px]:` لنقاط توقف حاوية مخصصة أو `@container/{name}` لحاويات مسمّاة.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/lobster-workflows",
+  "title": "سير عمل Lobster",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lob-pipe",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُضمّ الخطوات في Lobster؟",
+      "options": [
+        "بـ`|` مع تدفّق بيانات JSON",
+        "بفواصل منقوطة",
+        "بـ`&&`",
+        "بأسطر جديدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُضمّ الخطوات بـ `|`، وتتدفّق البيانات بينها بصيغة JSON لا كنص:»"
+    },
+    {
+      "id": "lob-out",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب أن تراه في المثال؟",
+      "options": [
+        "حالة `ok` وخرجًا هو `[1, 2, 3]`",
+        "خطأ",
+        "خرجًا نصيًا",
+        "لا خرج"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينبغي أن ترى حالة `ok` وخرجًا هو `[1, 2, 3]`.»"
+    }
+  ]
+}

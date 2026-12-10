@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/why-systems",
+  "title": "نحو التفكير المنظومي",
+  "version": 1,
+  "questions": [
+    {
+      "id": "why-asdf",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم جلسة كسرها شيم Python المكسور لـ `asdf`؟",
+      "options": [
+        "252 جلسة",
+        "131 جلسة",
+        "25 جلسة",
+        "1000 جلسة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«شيم Python مكسور لـ `asdf` (سكربت مُشغّل صغير يختار إصدار Python الذي يعمل) كسر 252 جلسة»"
+    },
+    {
+      "id": "why-delete",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا توصي Anthropic لمن يستخدمون Claude Code دون بناء منتجات وكيلية؟",
+      "options": [
+        "بحذف ملف `CLAUDE.md` والمهارات والخطافات دوريًا",
+        "بإضافة مزيد من القواعد",
+        "بتعطيل الاختبارات",
+        "بتقليل عدد الجلسات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لمن لا يبنون منتجات وكيلية لكنهم يستخدمون Claude Code، احذفوا ملف `CLAUDE.md` كل ستة أشهر، واحذفوا مهاراتكم، واحذفوا خطافاتكم.»"
+    }
+  ]
+}

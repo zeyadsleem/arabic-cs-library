@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/icon-gallery",
+  "title": "معرض الأيقونات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ig-rule",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القاعدة العملية للأيقونات في نظام التصميم؟",
+      "options": [
+        "أكبر عدد تحتاج إليه وأقل عدد يمكنك تدبّره",
+        "أكبر عدد ممكن",
+        "أيقونة واحدة",
+        "لا أيقونات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هناك الكثير من الأيقونات في العالم، لكنك عمومًا تريد استخدام أكبر عدد تحتاج إليه من الأيقونات وأقل عدد يمكنك تدبّره في تطبيقك أو نظام تصميمك.»"
+    },
+    {
+      "id": "ig-block",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي كتلة في Storybook تُستخدم لعرض الأيقونات؟",
+      "options": [
+        "`IconGallery`",
+        "`ColorPalette`",
+        "`Typeset`",
+        "`Canvas`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وكتلة `IconGallery`»"
+    }
+  ]
+}

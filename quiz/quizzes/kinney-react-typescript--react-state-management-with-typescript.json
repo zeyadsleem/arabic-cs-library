@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/react-state-management-with-typescript",
+  "title": "إدارة حالة React مع TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rsm-value",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل TypeScript بخُطّافات إدارة الحالة؟",
+      "options": [
+        "يحوّلها إلى أدوات دقيقة تلتقط الأخطاء قبل وقوعها",
+        "يبطئها",
+        "يحذفها",
+        "يجعلها بلا أنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«خُطّافات إدارة الحالة في React بسيطةً إلى حدّ الجمال في JavaScript، لكنّ TypeScript يحوّلها إلى أدواتٍ دقيقّة تلتقط الأخطاء قبل وقوعها.»"
+    },
+    {
+      "id": "rsm-infer",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يتبع استنتاج TypeScript مع `useState`؟",
+      "options": [
+        "أنماطًا يمكن التنبّؤ بها مع حالات حدّية قد تفاجئك",
+        "نمطًا عشوائيًا",
+        "لا استنتاج إطلاقًا",
+        "نمطًا واحدًا دائمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتبع استنتاج TypeScript مع `useState` أنماطًا يمكن التنبّؤ بها، لكنّ هناك حالات حدّية قد تفاجئك. وفهم هذه الأنماط يساعدك على كتابة شيفرة إدارة حالة أكثر موثوقية وتجنّب المفاجآت وقت التشغيل.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/python-ai/hugging-face-pipeline-tasks",
+  "title": "خطوط أنابيب Hugging Face",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hf-pipe",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما دالة `pipeline()`؟",
+      "options": [
+        "تجريد عالي المستوى لأبسط طريقة لاستخدام نماذج مدرّبة مسبقًا",
+        "مكتبة رسم",
+        "أداة تكميم",
+        "خادم API"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«دالة `pipeline()` في مكتبة Hugging Face Transformers هي **تجريد عالي المستوى يوفّر أبسط طريقة لاستخدام نماذج الذكاء الاصطناعي المدرّبة مسبقًا وجاهزةً للعمل** في مهام متنوّعة.»"
+    },
+    {
+      "id": "hf-labels",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعيد النموذج عند تقديم `candidate_labels`؟",
+      "options": [
+        "درجات احتمال لكل تصنيف",
+        "نصًا واحدًا",
+        "مصفوفة صور",
+        "لا شيء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فتقدّم مجموعة من `candidate_labels`، ويعيد النموذج درجات احتمال لكل منها.»"
+    }
+  ]
+}

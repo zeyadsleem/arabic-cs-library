@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/making-it-hard-to-cheat-the-guardrails",
+  "title": "جعل التلاعب بالقضبان صعبًا",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mhc-test",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اختبار القضيب الحقيقي؟",
+      "options": [
+        "ألا يستطيع وكيل التحايل عليه أول مرة يضيق بها",
+        "أن يعمل محليًا",
+        "أن يكون مكتوبًا بلغة معينة",
+        "أن يمر في CI"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن استطاع وكيل أن يتحايل على القضيب أول مرة يضيق بها، فذلك لم يكن قضيبًا. كان اقتراحًا بطباعة أنيقة.»"
+    },
+    {
+      "id": "mhc-hooks",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي ما زال يستحق الوجود؟",
+      "options": [
+        "خطّافات Git المحلية",
+        "سير عمل CI",
+        "لقطات الشاشة",
+        "اختبارات الوحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«المحلية ما زالت تستحق الوجود. أحبّ تهيئة سريعة لـ [`Lefthook`](https://github.com/evilmartians/lefthook) أو [`Husky`](https://typicode.github.io/husky/) لأنها تقصّر الحلقة»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/add-post-deploy-smoke-checks-to-shelf-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "aps-small",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أصغر اختبار في المستودع؟",
+      "options": [
+        "اختبار الدخان",
+        "اختبار الوحدة",
+        "اختبار التكامل",
+        "الاختبار الشامل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اختبار الدخان هو أصغر اختبار في المستودع. وهذا هو المقصود.»"
+    },
+    {
+      "id": "aps-proof",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يثبت اختبار الدخان؟",
+      "options": [
+        "أن التطبيق شُحن",
+        "أن التطبيق يعمل",
+        "أن الأنواع سليمة",
+        "أن الاختبارات تمر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا الاختبار يثبت أن التطبيق *شُحن*.»"
+    }
+  ]
+}

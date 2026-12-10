@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/callout-component-solution",
+  "title": "تنفيذ مكوّن Callout",
+  "version": 1,
+  "questions": [
+    {
+      "id": "acs-rep",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يصف الكاتب هذا الجزء؟",
+      "options": [
+        "بتكرار لما سبق مع فحص سريع للجزء الأول",
+        "بجزء جديد تمامًا",
+        "بحل معقّد",
+        "بمشكلة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن القول إن هذا تكرار لِما سبق، لكني أردت إجراء فحص سريع على الجزء الأول قبل الغوص بعيدًا.»"
+    },
+    {
+      "id": "acs-class",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صنف يمثّل خلفية المعلومات؟",
+      "options": [
+        "`bg-information-200`",
+        "`border-information-500`",
+        "`text-information-900`",
+        "`bg-information-500`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«information: ['bg-information-200»"
+    }
+  ]
+}

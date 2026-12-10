@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/wire-the-static-layer-into-shelf-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wsl-size",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف هذا المختبر وحلّه؟",
+      "options": [
+        "أطول مختبر وأطول حل",
+        "أقصر مختبر",
+        "حل من سطر واحد",
+        "بلا شيفرة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا أطول مختبر وأطول حل. مشروع Shelf الأولي الحالي أصغر عمدًا، لذا هذا الحل هو النسخة القابلة للنسخ من الطبقة الساكنة التي تضيفها أثناء المختبر.»"
+    },
+    {
+      "id": "wsl-eslint",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الكتلتان الموجودتان في `eslint.config.js`؟",
+      "options": [
+        "كتلتان من `no-restricted-syntax`",
+        "كتلتان من `no-unused-vars`",
+        "كتلة Prettier فقط",
+        "لا كتل مخصّصة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«افتح `eslint.config.js`. بعد كتل إعداد Svelte/TypeScript/Prettier القياسية، توجد كتلتان من `no-restricted-syntax`.»"
+    }
+  ]
+}

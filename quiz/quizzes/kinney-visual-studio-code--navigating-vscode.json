@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/navigating-vscode",
+  "title": "التنقل في Visual Studio Code",
+  "version": 1,
+  "questions": [
+    {
+      "id": "nv-skill",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المهارة التي تُوصف بأنها من أفضل ما يمكن تعلّمه؟",
+      "options": [
+        "كيفية التنقل في قاعدة الشيفرة",
+        "كتابة الأنواع",
+        "اختبار الشيفرة",
+        "النشر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«من أفضل المهارات التي يمكنك تعلّمها هي كيفية الدخول إلى قاعدة شيفرة كبيرة والإلمام بها سريعًا.»"
+    },
+    {
+      "id": "nv-macos",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المشكلة مع macOS؟",
+      "options": [
+        "أنه يستخدم مفاتيح الوظائف كثيرًا أيضًا",
+        "أنه لا يدعم VS Code",
+        "أنه أبطأ",
+        "أنه بلا اختصارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يستخدم Visual Studio Code مفاتيح الوظائف كثيرًا.»"
+    }
+  ]
+}

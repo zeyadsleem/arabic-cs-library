@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/dev-tools-and-type-driven-dx",
+  "title": "أدوات المطوّر والتجربة المدفوعة بالأنواع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dtd-fun",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي ليس ممتعًا كثيرًا في تطبيقات React؟",
+      "options": [
+        "تصحيحها (debugging)",
+        "بناؤها",
+        "اختبارها",
+        "تنسيقها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بناء تطبيقات React ممتع. أما تصحيحها (debugging)؟ ليس كثيرًا.»"
+    },
+    {
+      "id": "dtd-end",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ستعرف عند نهاية الصفحة؟",
+      "options": [
+        "كيف تستخدم TypeScript لترسم أدوات المطوّر قصة عن حالة تطبيقك",
+        "كيف تحذف الأنواع",
+        "كيف تبني خادمًا",
+        "كيف تكتب CSS"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عند نهاية هذه الصفحة، ستعرف كيف تستخدم TypeScript لترسم أدوات المطوّر قصةً عن حالة تطبيقك، وأنشئ أسماء مكوّنات ذات معنى تصمد أمام التصغير (minification)، وتبني أدوات تصحيح تفهم نماذج النطاق (domain models) كما تفهمها أنت.»"
+    }
+  ]
+}

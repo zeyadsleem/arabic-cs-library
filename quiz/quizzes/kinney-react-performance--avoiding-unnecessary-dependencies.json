@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/avoiding-unnecessary-dependencies",
+  "title": "تجنّب الاعتمادات غير الضرورية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "aud-bet",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني كل اعتماد تضيفه إلى مشروع React؟",
+      "options": [
+        "رهان على أن قيمته تفوق تكلفته",
+        "تحسينًا مجانيًا",
+        "شرطًا للنشر",
+        "تقليلًا للحجم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«كل **dependency (اعتماد)** تضيفه إلى مشروع React هو رهان»"
+    },
+    {
+      "id": "aud-lodash",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم قد تضيف Lodash من أجل دالة أدوات واحدة؟",
+      "options": [
+        "70KB",
+        "7KB",
+        "700KB",
+        "2MB"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إضافة Lodash من أجل دالة أدوات واحدة فقط قد تضيف 70KB إلى حزمتك إذا لم تُحسَّن إزالة الشيفرة غير المستخدمة كما ينبغي. وهذا ثمن باهظ مقابل الراحة.»"
+    }
+  ]
+}

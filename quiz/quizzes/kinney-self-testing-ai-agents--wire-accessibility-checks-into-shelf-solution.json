@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/wire-accessibility-checks-into-shelf-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "was-two",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يشحن هذا المختبر؟",
+      "options": [
+        "مواصفة تشغّل axe-core وقائمة تحقّق markdown بخمسة بنود",
+        "ملف اختبار واحد",
+        "سير عمل CI",
+        "أداة جديدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يشحن هذا المختبر ملفين. أحدهما مواصفة Playwright تشغّل axe-core على مسارات Shelf الأعلى إشارة. والآخر قائمة تحقّق markdown من خمسة بنود للأمور التي لا يستطيع الماسح إثباتها.»"
+    },
+    {
+      "id": "was-pkg",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي حزمة تُضاف إن لم تكن موجودة؟",
+      "options": [
+        "`@axe-core/playwright`",
+        "`playwright-axe`",
+        "`jest-axe`",
+        "`axe-cli`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«قد يكون `@axe-core/playwright` موجودًا بالفعل في `devDependencies`. إن لم يكن، فأضفه:»"
+    }
+  ]
+}

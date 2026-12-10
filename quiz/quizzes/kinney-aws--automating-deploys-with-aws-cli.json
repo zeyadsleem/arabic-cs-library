@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/automating-deploys-with-aws-cli",
+  "title": "أتمتة عمليات النشر باستخدام AWS CLI",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dep-delete",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل علامة `--delete` في `aws s3 sync`؟",
+      "options": [
+        "تزيل الملفات القديمة التي لم يعد البناء ينتجها",
+        "تحذف الحاوية",
+        "تحذف التوزيع",
+        "تلغي التخزين المؤقت"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تزيل علامة `--delete` الملفات القديمة المُجزّأة من S3 التي لم يعد بناؤك ينتجها.»"
+    },
+    {
+      "id": "dep-fail",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث إذا فشل `aws s3 sync` في السكربت؟",
+      "options": [
+        "لا يعمل الـ invalidation",
+        "يُعاد المحاولة تلقائيًا",
+        "يُحذف التوزيع",
+        "تُحدَّث الشهادة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وإذا فشل `aws s3 sync`، لا يعمل الـ invalidation.»"
+    }
+  ]
+}

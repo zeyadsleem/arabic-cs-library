@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/openclaw-setup",
+  "title": "تهيئة OpenClaw",
+  "version": 1,
+  "questions": [
+    {
+      "id": "setup-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة في الإعداد؟",
+      "options": [
+        "تعيين النماذج التي ستُستخدم",
+        "تثبيت Tailscale",
+        "إنشاء قناة تيليجرام",
+        "كتابة AGENTS.md"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أول ما سنفعله هو تعيين النماذج التي سنستخدمها.»"
+    },
+    {
+      "id": "setup-exec",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الصلاحية الافتراضية لتنفيذ الأوامر؟",
+      "options": [
+        "صلاحية كاملة افتراضيًا",
+        "بلا صلاحية",
+        "بعد موافقة كل مرة",
+        "قراءة فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يملك OpenClaw افتراضيًا صلاحية كاملة لتنفيذ الأوامر.»"
+    }
+  ]
+}

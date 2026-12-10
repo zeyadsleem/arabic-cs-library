@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/installing-claude-code",
+  "title": "التثبيت والتهيئة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "inst-doctor",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفحص `claude doctor`؟",
+      "options": [
+        "مشكلات البيئة والمصادقة الشائعة",
+        "جودة الشيفرة",
+        "تغطية الاختبارات",
+        "أداء الاستعلامات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يفحص `claude doctor` مشكلات البيئة والمصادقة الشائعة.»"
+    },
+    {
+      "id": "inst-brew",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من يتولّى التحديثات عند التثبيت عبر Homebrew أو WinGet؟",
+      "options": [
+        "مدير الحزم",
+        "مسار التحديث التلقائي المدمج",
+        "`claude doctor`",
+        "المستخدم يدويًا دائمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فتثبيت Homebrew و WinGet لا يستخدم مسار التحديث التلقائي المدمج في Claude Code، لذا يتولّى مدير الحزم مسؤولية التحديثات.»"
+    }
+  ]
+}

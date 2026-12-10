@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/build-time-composition-exercise",
+  "title": "التمرين 2: التركيب وقت البناء",
+  "version": 1,
+  "questions": [
+    {
+      "id": "comp-ws",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يخبر بروتوكول `workspace:*` مدير الحزم؟",
+      "options": [
+        "أن يحلّ الاعتماد إلى الحزمة المطابقة داخل مساحة عمل المستودع بدل جلبها من npm",
+        "أن يجلب أحدث إصدار من السجل",
+        "أن يتجاهل الاعتماد",
+        "أن ينشر الحزمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهذا يخبر pnpm بأن يحلّ ذلك الاعتماد إلى package المطابقة داخل مساحة عمل المستودع الأحادي بدلًا من جلبها من سجلّ npm.»"
+    },
+    {
+      "id": "comp-mock",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي تأخير يُغيَّر في المحاكاة لاستكشاف الحالات البديلة؟",
+      "options": [
+        "من `200` إلى `3000`",
+        "من `0` إلى `100`",
+        "من `1000` إلى `2000`",
+        "من `50` إلى `500`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«افتح `mocks/src/handlers.ts` وغيّر التأخير على `/api/analytics/summary` من `200` إلى `3000`.»"
+    }
+  ]
+}

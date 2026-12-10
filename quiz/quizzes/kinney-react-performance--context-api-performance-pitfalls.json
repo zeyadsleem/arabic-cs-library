@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/context-api-performance-pitfalls",
+  "title": "مزالق أداء Context API",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ctx-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المثال الذي يوضّح مشكلة Context؟",
+      "options": [
+        "إعادة تصيير التطبيق كاملًا كل مرة يكتب أحدهم في مربّع بحث",
+        "بطء الشبكة",
+        "حجم الحزمة",
+        "تعارض الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يبدو Context حلًّا مثاليًا لتمرير الخصائص عبر الطبقات (prop drilling) — إلى أن يُعاد تصيير تطبيقك كاملًا في كل مرة يكتب فيها أحدهم في مربّع بحث.»"
+    },
+    {
+      "id": "ctx-cause",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تكمن المشكلة؟",
+      "options": [
+        "في طريقة استخدامنا لـContext لا في Context نفسه",
+        "في Context نفسه",
+        "في React",
+        "في المتصفح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«المشكلة ليست في **Context** نفسه، بل في طريقة استخدامنا له. فإلقاء كل شيء في سياق واحد، وعدم فصل الحالة عن الإجراءات، وتجاهل **memo boundaries (حدود الحفظ)**، وسوء فهم متى يُطلق Cont»"
+    }
+  ]
+}

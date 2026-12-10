@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/tsconfig-deep-dive-react",
+  "title": "غوص أعمق في tsconfig.json",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tdd-center",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُوصف ملف `tsconfig.json`؟",
+      "options": [
+        "بمركز القيادة لـ TypeScript في مشروعك",
+        "بملف تنسيق",
+        "بملف اختبار",
+        "بملف نشر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فإن ملف `tsconfig.json` هو مركز القيادة لـ TypeScript في مشروعك.»"
+    },
+    {
+      "id": "tdd-noemit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من يترجم الشيفرة في مشروع React + Vite؟",
+      "options": [
+        "Vite، ولهذا نستخدم `noEmit: true`",
+        "TypeScript",
+        "SWC",
+        "esbuild"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في مشروع React + Vite، لا يترجم TypeScript شيفرتك فعليًا — بل يتولّى ذلك Vite. وبدلًا من ذلك، يوفّر TypeScript فحص الأنواع فقط. ولهذا نستخدم `noEmit: true`.»"
+    }
+  ]
+}

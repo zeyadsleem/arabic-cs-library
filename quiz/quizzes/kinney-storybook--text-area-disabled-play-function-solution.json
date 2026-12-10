@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/text-area-disabled-play-function-solution",
+  "title": "الحل: التحقق من منطقة نص معطّلة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tad-story",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم القصة في المثال؟",
+      "options": [
+        "`Disabled`",
+        "`Enabled`",
+        "`Default`",
+        "`Error`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«export const Disabled»"
+    },
+    {
+      "id": "tad-assert",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتحقق السطر `expect(textArea).toBeDisabled()`؟",
+      "options": [
+        "أن حقل النص معطّل",
+        "أن الحقل مرئي",
+        "أن الحقل فارغ",
+        "أن الحقل مكتوب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«expect(textArea).toBeDisabled»"
+    }
+  ]
+}

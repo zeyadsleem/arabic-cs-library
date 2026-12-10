@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/acpx-runtime-plugin",
+  "title": "إضافة ACPX لبيئة التشغيل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "acpx-ver",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ إصدار من OpenClaw يتبعه هذا الدرس؟",
+      "options": [
+        "`2026.9.x`",
+        "`2025.9.x`",
+        "`2026.1.x`",
+        "`2026.9.8` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتبع هذا الدرس وثائق OpenClaw للإصدار `2026.9.x`.»"
+    },
+    {
+      "id": "acpx-allow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يجب أن يكون `acpx` إن قيّدت الإضافات؟",
+      "options": [
+        "على قائمة `plugins.allow`",
+        "في `plugins.deny`",
+        "في ملف `.env`",
+        "في `AGENTS.md`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كنت قد قيّدت الإضافات عبر `plugins.allow`، فيجب أن يكون `acpx` على القائمة.»"
+    }
+  ]
+}

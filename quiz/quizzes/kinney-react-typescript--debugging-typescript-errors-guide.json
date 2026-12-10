@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/debugging-typescript-errors-guide",
+  "title": "دليل تصحيح أخطاء TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dte-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُشبَّه أخطاء TypeScript؟",
+      "options": [
+        "بقراءة الهيروغليفية القديمة",
+        "بأخطاء الشبكة",
+        "بأخطاء وقت التشغيل",
+        "بتحذيرات CSS"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«قد تبدو أخطاء TypeScript وكأنّك تقرأ الهيروغليفية القديمة.»"
+    },
+    {
+      "id": "dte-secret",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما السر الذي يحوّل هذه الرسائل؟",
+      "options": [
+        "تعلّم فك شفرة لغة أخطاء TypeScript",
+        "تجاهل الأخطاء",
+        "تعطيل الفحص",
+        "استخدام `any`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتحوّل تلك الرسائل المبهمة إلى أفضل أداة تصحيح»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/claude-code-and-codex-together",
+  "title": "Claude Code و Codex معًا (Claude Code and Codex, Together)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ccx-exec",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وضع Codex بلا واجهة؟",
+      "options": [
+        "`codex exec`",
+        "`codex run`",
+        "`codex -p`",
+        "`codex shell`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«و `codex exec` هو الوضع بلا واجهة في Codex:»"
+    },
+    {
+      "id": "ccx-sandbox",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يفعله `--sandbox read-only` في المثال؟",
+      "options": [
+        "يثبّت صندوق رمل صدفةً للقراءة فقط",
+        "يفتح وصول كتابة",
+        "يعطّل الشبكة فقط",
+        "يحفظ الجلسة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ذلك يثبّت صندوق رمل صدفةً للقراءة فقط (`--sandbox read-only`)، ويشغّل سؤالًا واحدًا بلا جلسة محفوظة (`--ephemeral`)، ويكتب الإجابة النهائية فقط إلى ملف (`-o`)، ويغلق المدخل القياسي.»"
+    }
+  ]
+}

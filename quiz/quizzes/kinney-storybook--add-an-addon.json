@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/add-an-addon",
+  "title": "إضافة ملحق إلى Storybook",
+  "version": 1,
+  "questions": [
+    {
+      "id": "aaa-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة عند إضافة ملحق يدويًا؟",
+      "options": [
+        "تثبيت الملحق المعني",
+        "حذف الإعداد",
+        "تشغيل البناء",
+        "نشر القصص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا احتجت إلى إضافة ملحق يدويًا في Storybook، فيمكنك اتباع هذه الخطوات للبدء.»"
+    },
+    {
+      "id": "b-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي ملف نضيف الملحق في مصفوفة الملحقات؟",
+      "options": [
+        ".storybook/main.ts",
+        ".storybook/preview.ts",
+        "package.json",
+        "vite.config.ts"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ننتقل إلى `.storybook/main.ts` ونضيفه إلى مصفوفة الملحقات.»"
+    }
+  ]
+}

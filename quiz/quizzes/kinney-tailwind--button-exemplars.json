@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/button-exemplars",
+  "title": "نماذج الأزرار",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bex-hover",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي لون ينتقل خلفية الزر الأساسي عند التمرير؟",
+      "options": [
+        "`bg-indigo-500`",
+        "`bg-indigo-600`",
+        "`bg-white`",
+        "`bg-slate-50`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«class=\"rounded-md bg-indigo-600 px-2.5 py-1.5 text-sm font-semibold text-white shadow-xs transition-colors duration-200 hover:bg-indigo-500»"
+    },
+    {
+      "id": "bex-ring",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صنف يرسم حلقة بسماكة واحدة في الزر الثانوي؟",
+      "options": [
+        "`ring-1`",
+        "`ring-2`",
+        "`outline-2`",
+        "`border`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«class=\"rounded-md bg-white px-2.5 py-1.5 text-sm font-semibold text-slate-900 shadow-xs ring-1»"
+    }
+  ]
+}

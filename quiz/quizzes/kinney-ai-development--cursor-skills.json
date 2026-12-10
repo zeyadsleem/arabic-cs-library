@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/cursor-skills",
+  "title": "مهارات Cursor",
+  "version": 1,
+  "questions": [
+    {
+      "id": "skills-refs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين توضع الأمثلة الطويلة والسكربتات والموجودات داخل المهارة؟",
+      "options": [
+        "الأمثلة في `references/` والسكربتات في `scripts/` والموجودات في `assets/`",
+        "كلها في `SKILL.md`",
+        "في `src/`",
+        "في مجلد واحد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ضع الأمثلة الطويلة في `references/`، والأوامر القابلة لإعادة الاستخدام في `scripts/`، والمدخلات المرئية أو الثنائية في `assets/`.»"
+    },
+    {
+      "id": "skills-fs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين ينبغي أن يستطيع الوكيل تشغيل سير العمل؟",
+      "options": [
+        "من نظام الملفات لا من ذاكرة محادثة سابقة",
+        "من سجل المحادثة",
+        "من ذاكرة النموذج",
+        "من ملف مؤقت"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينبغي أن يستطيع الوكيل تشغيل سير العمل من نظام الملفات، لا من ذاكرة محادثة سابقة.»"
+    }
+  ]
+}

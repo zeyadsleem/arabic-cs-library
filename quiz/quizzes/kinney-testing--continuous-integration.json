@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/continuous-integration",
+  "title": "إعداد التكامل المستمر (Setting Up Continuous Integration)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ci-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح CI للفرق؟",
+      "options": [
+        "اكتشاف المشكلات مبكرًا بتشغيل الاختبارات تلقائيًا",
+        "تسريع الكتابة",
+        "حذف الاختبارات",
+        "تقليل التكلفة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«التكامل المستمر (CI) ممارسة حاسمة في تطوير البرمجيات الحديث، تتيح للفرق اكتشاف المشكلات مبكرًا بتشغيل الاختبارات تلقائيًا»"
+    },
+    {
+      "id": "ci-path",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الدليل والملف المطلوبان؟",
+      "options": [
+        "`.github/workflows` وملف `ci.yml`",
+        "`.gitlab` و`ci.yaml`",
+        "`tests` و`ci.json`",
+        "`.ci` و`config.yml`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في مستودعك، أنشئ دليلًا اسمه `.github/workflows` إن لم يكن موجودًا. داخل هذا الدليل، أنشئ ملف YAML جديدًا لسير عملك، مثل `ci.yml`.»"
+    }
+  ]
+}

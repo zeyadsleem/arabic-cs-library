@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/s3-static-site-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "s3sol-404",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب أن ترى عند زيارة مسار غير موجود؟",
+      "options": [
+        "صفحة 404 المخصّصة وفيها «This page does not exist.»",
+        "صفحة XML من S3",
+        "صفحة فارغة",
+        "إعادة توجيه إلى الجذر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويجب أن ترى صفحة 404 المخصّصة وفيها «This page does not exist.»»"
+    },
+    {
+      "id": "s3sol-cache",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ترى بعد تحديث المتصفح قبل انتهاء صلاحية التخزين المؤقت؟",
+      "options": [
+        "العنوان الأصلي «Hello from S3» بلا «(v2)»",
+        "النسخة المحدّثة",
+        "صفحة خطأ",
+        "لا شيء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حدّث المتصفح — ويجب أن ترى العنوان الأصلي «Hello from S3» (بلا «(v2)»).»"
+    }
+  ]
+}

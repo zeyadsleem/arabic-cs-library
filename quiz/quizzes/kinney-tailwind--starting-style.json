@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/starting-style",
+  "title": "بداية الأنماط (@starting-style)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ss-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح مُبدّل `starting`؟",
+      "options": [
+        "حركات سلسة عندما تظهر العناصر أول مرة أو تنتقل من `display: none`",
+        "تغيير الألوان",
+        "ضبط الخطوط",
+        "إضافة ظلال"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتيح **variant (مُبدّل)** الـ `starting` (جديد في Tailwind 4) حركات سلسة عندما تظهر العناصر أول مرة أو تنتقل من `display: none`.»"
+    },
+    {
+      "id": "ss-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا تعمل الانتقالات عند التصيير الأول؟",
+      "options": [
+        "لأن المتصفح يحتاج حالتين ينتقل بينهما",
+        "لأن CSS لا يدعمها",
+        "لأن الأنواع تُحذف",
+        "لأن المتصفح قديم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تعمل انتقالات CSS عند التصيير الأول أو عند التبديل من `display: none`، لأن المتصفح يحتاج حالتين ينتقل بينهما.»"
+    }
+  ]
+}

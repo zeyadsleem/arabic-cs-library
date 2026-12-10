@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/authentication-example",
+  "title": "اختبار المصادقة باستخدام Vitest",
+  "version": 1,
+  "questions": [
+    {
+      "id": "aue-tdd",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطوة السادسة في الفهرس؟",
+      "options": [
+        "تنفيذ النظام باستخدام TDD",
+        "تسجيل الخروج",
+        "اختبارات الوحدات",
+        "مجالات التركيز"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«6. [تنفيذ النظام باستخدام TDD](#implementing-the-system-with-tdd) [1. تسجيل المستخدم]»"
+    },
+    {
+      "id": "aue-focus",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطوة السابعة في الفهرس؟",
+      "options": [
+        "مجالات التركيز في الاختبار",
+        "تسجيل الدخول",
+        "تنفيذ النظام",
+        "النشر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«7. [مجالات التركيز في الاختبار](#testing-focus-areas) [اختبارات الوحدات: التحقق من النماذج وطرق التشفير]»"
+    }
+  ]
+}

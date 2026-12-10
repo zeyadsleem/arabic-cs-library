@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-modules-declarations",
+  "title": "الوحدات وملفات التعريف في React",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tmd-error",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي خطأ يصطدم كل مشروع React في النهاية؟",
+      "options": [
+        "«Cannot find module»",
+        "«Unexpected token»",
+        "«Type mismatch»",
+        "«Out of memory»"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«كل مشروع React يصطدم في النهاية بخطأ «Cannot find module». قد تكون المشكلة تلك المكتبة من نوع CSS-in-JS التي تفتقر إلى الأنواع»"
+    },
+    {
+      "id": "tmd-common",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أكثر ملفات التعريف شيوعًا في React؟",
+      "options": [
+        "الخاصة بالأصول",
+        "الخاصة بالشبكة",
+        "الخاصة بالاختبارات",
+        "الخاصة بالخوادم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أكثر ملفات التعريف التي ستكتبها في React شيوعًا هي الخاصة بالأصول. لا يعرف TypeScript ما الذي ينبغي فعله عند `import logo from './logo.svg'`، وعليك أن تخبره.»"
+    }
+  ]
+}

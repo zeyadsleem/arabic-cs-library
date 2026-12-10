@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/usetransition-and-starttransition",
+  "title": "دليل useTransition وstartTransition",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ust-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح `useTransition` و`startTransition`؟",
+      "options": [
+        "تأجيل تحديثات الحالة غير العاجلة ومنعها من حجب الخيط الرئيسي",
+        "حذف التحديثات",
+        "تسريع الشبكة",
+        "إدارة الحالة العامة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتيح لك `useTransition` و`startTransition` تأجيل تحديثات الحالة غير العاجلة، ومنعها من حجب خيط واجهة المستخدم أثناء كتابة المستخدمين أو نقرهم أو تمريرهم النشط.»"
+    },
+    {
+      "id": "ust-metaphor",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُشبَّه الانتقالات؟",
+      "options": [
+        "بإدارة مرور بمسارات سريعة للتحديثات العاجلة",
+        "بحوض سباحة",
+        "بفرامل طوارئ",
+        "بخادم وسيط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تخيّل الأمر كإدارة مرور: مسارات سريعة للتحديثات العاجلة، ومسارات عادية لكل ما سواها.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/syncing-cookies-to-a-remote-gateway",
+  "title": "مزامنة كوكيز متصفحك مع Gateway بعيد",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ck-zero",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني أن `pushed` يساوي 0؟",
+      "options": [
+        "لم يطابق أي من نطاقاتك",
+        "نجحت المزامنة",
+        "فشل الاتصال",
+        "حُذف الملف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كان `pushed` يساوي `0`، فلم يطابق أي من نطاقاتك.»"
+    },
+    {
+      "id": "ck-url",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `--url`؟",
+      "options": [
+        "يوجّه الأمر إلى Gateway البعيد بدلًا من المحلي",
+        "يحذف الكوكيز",
+        "يغيّر ملف التعريف",
+        "يحدّد النطاقات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**`--url`** يوجّه الأمر إلى Gateway البعيد بدلًا من المحلي.»"
+    }
+  ]
+}

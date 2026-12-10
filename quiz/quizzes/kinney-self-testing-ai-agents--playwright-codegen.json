@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/playwright-codegen",
+  "title": "مولّد الشيفرة في Playwright (Codegen)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pcg-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل codegen في Playwright؟",
+      "options": [
+        "يسجّل نقراتك وضغطات مفاتيحك ويحوّلها إلى شيفرة",
+        "يشغّل الاختبارات",
+        "ينشر التطبيق",
+        "يولّد الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أحيانًا تكون أسرع طريقة لكتابة اختبار هي أن *تفعل الشيء* فقط وتدع الأدوات تراقب.»"
+    },
+    {
+      "id": "pcg-windows",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم نافذة تُفتح؟",
+      "options": [
+        "اثنتان: متصفح وPlaywright Inspector",
+        "نافذة واحدة",
+        "ثلاث نوافذ",
+        "لا نوافذ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُفتح نافذتان: متصفح تتفاعل معه، وPlaywright Inspector يعرض الشيفرة المولَّدة في الوقت الحقيقي.»"
+    }
+  ]
+}

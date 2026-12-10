@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/publishing-figma-libraries",
+  "title": "نشر المكتبات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pub-hide",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ خيار يخفي مكوّنات لا تريد نشرها؟",
+      "options": [
+        "`Hide when publishing`",
+        "`Unpublish`",
+        "`Archive`",
+        "`Detach`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وإذا كانت هناك أي مكوّنات *لا* تريد نشرها، يمكنك اختيار **Hide when publishing**.»"
+    },
+    {
+      "id": "pub-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الهدف الآن بعد إنشاء الرموز والمتغيّرات والمكوّنات؟",
+      "options": [
+        "نشر المكتبات لاستخدامها في كل أنحاء المؤسسة",
+        "حذف الملف",
+        "تصدير الصور",
+        "إنشاء متغيّرات جديدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والآن نريد نشر هذه **libraries (المكتبات)** لاستخدامها في كل أنحاء مؤسستك.»"
+    }
+  ]
+}

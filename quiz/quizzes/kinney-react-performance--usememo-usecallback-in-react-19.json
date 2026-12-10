@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/usememo-usecallback-in-react-19",
+  "title": "استخدام useMemo وuseCallback",
+  "version": 1,
+  "questions": [
+    {
+      "id": "umc-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف `useMemo` و`useCallback`؟",
+      "options": [
+        "خُطّافا تحسين للأداء لا حلّ سحري",
+        "بدائل عن الحالة",
+        "أدوات اختبار",
+        "خطّافات إلزامية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهما ليسا حلًّا سحريًا يجعل تطبيقك سريعًا، بل أداتان جراحيتان لمعالجة اختناقات أداء محددة.»"
+    },
+    {
+      "id": "umc-19",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا غيّر React 19 في هذا السياق؟",
+      "options": [
+        "تحسينات المترجم تجعل فهم متى تستخدمهما أكثر إلحاحًا وأقل تكرارًا",
+        "حذف الخُطّافين",
+        "جعلهما إلزاميين",
+        "أوقف الحفظ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ومع تحسينات **compiler (المترجم)** في React 19 وسلوكه الافتراضي الأفضل، يصبح فهم متى وكيف تستخدم هذين الخُطّافين أكثر إلحاحًا»"
+    }
+  ]
+}

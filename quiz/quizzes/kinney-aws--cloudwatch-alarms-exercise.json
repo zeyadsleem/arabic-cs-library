@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cloudwatch-alarms-exercise",
+  "title": "تمرين: إعداد إنذارات لدوال Lambda",
+  "version": 1,
+  "questions": [
+    {
+      "id": "alex-arn",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ARN موضوع SNS في التمرين؟",
+      "options": [
+        "`arn:aws:sns:us-east-1:123456789012:my-frontend-app-alerts`",
+        "`arn:aws:sns:us-east-1:123456789012:my-frontend-app-api`",
+        "`arn:aws:sqs:us-east-1:123456789012:alerts`",
+        "`arn:aws:sns:us-west-2:123456789012:alerts`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«`arn:aws:sns:us-east-1:123456789012:my-frontend-app-alerts`»"
+    },
+    {
+      "id": "alex-acct",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما معرّف الحساب والمنطقة المستخدمان في التمرين؟",
+      "options": [
+        "`123456789012` و`us-east-1`",
+        "`123456789012` و`us-west-2`",
+        "`111111111111` و`us-east-1`",
+        "لا معرّف محدد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم معرّف الحساب `123456789012` والمنطقة `us-east-1`.»"
+    }
+  ]
+}

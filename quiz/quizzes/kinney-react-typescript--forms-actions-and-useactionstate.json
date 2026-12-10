@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/forms-actions-and-useactionstate",
+  "title": "النماذج المحدَّدة الأنواع، والإجراءات (Actions)، وuseActionState",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fau-pattern",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما النمط الجديد في React 19 لإرسال النماذج؟",
+      "options": [
+        "الإجراءات وخُطّاف `useActionState`",
+        "`useReducer`",
+        "`forwardRef`",
+        "`useLayoutEffect`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يقدّم React 19 نمطًا جديدًا قويًّا لمعالجة إرسال النماذج والتحولات (mutations): الإجراءات (Actions) وخُطّاف (hook) `useActionState`.»"
+    },
+    {
+      "id": "fau-cover",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تغلّف الإجراءات؟",
+      "options": [
+        "مسار إرسال النموذج كاملًا من التحقّق إلى الخادم إلى تحديث الحالة",
+        "التحقّق فقط",
+        "التواصل مع الخادم فقط",
+        "الحالة فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذ تُغلّف الإجراءات مسار إرسال النموذج بالكامل — من التحقّق، إلى التواصل مع الخادم، إلى تحديثات الحالة — بأسلوبٍ آمن الأنواع،»"
+    }
+  ]
+}

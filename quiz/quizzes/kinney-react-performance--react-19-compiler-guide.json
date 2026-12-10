@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/react-19-compiler-guide",
+  "title": "مصرّف React 19 (React Compiler)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rcg-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل المصرّف بدل رش `useMemo` و`useCallback`؟",
+      "options": [
+        "يحلّل الشيفرة وقت البناء ويطبّق التحسينات تلقائيًا حيث تهمّ",
+        "يحذف المكوّنات",
+        "يستبدل React",
+        "يزيل الحالة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فبدلًا من رشّ `useMemo` و`useCallback` و`React.memo` في أنحاء مستودعك كأنها غبار الأداء السحري، يحلّل المصرّف شيفرتك وقت البناء ويطبّق التحسينات تلقائيًا في المواضع التي تهمّ فعلًا.»"
+    },
+    {
+      "id": "rcg-magic",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل المصرّف سحر؟",
+      "options": [
+        "لا، بل أداة تحليل ساكن تفهم قواعد React",
+        "نعم، يحسّن أي شيفرة",
+        "نعم، يصلح المعمارية",
+        "لا يعمل في الإنتاج"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**the compiler (المصرّف)** ليس سحرًا.»"
+    }
+  ]
+}

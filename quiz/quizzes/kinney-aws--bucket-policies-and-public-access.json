@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/bucket-policies-and-public-access",
+  "title": "سياسات الحاويات والوصول العام",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pol-date",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما معنى `\"2012-10-17\"` في سياسة الحاوية؟",
+      "options": [
+        "نسخة لغة السياسة لا تاريخ تحديث",
+        "تاريخ إنشاء الحاوية",
+        "تاريخ انتهاء الصلاحية",
+        "معرّف الحساب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«دائمًا `\"2012-10-17\"`—هذه نسخة لغة السياسة، لا تاريخًا تحدّثه.»"
+    },
+    {
+      "id": "pol-arn",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أيّ شيء ينطبق `arn:aws:s3:::my-frontend-app-assets/*`؟",
+      "options": [
+        "جميع objects داخل الحاوية",
+        "الحاوية نفسها فقط",
+        "سياسة الحساب",
+        "توزيع CloudFront"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تنطبق على جميع objects داخل bucket.»"
+    }
+  ]
+}

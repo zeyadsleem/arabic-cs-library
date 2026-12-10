@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/separating-actions-from-state-two-contexts",
+  "title": "فصل الإجراءات عن الحالة: سياقان",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sas-problem",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث كلما تغيّرت قيمة السياق؟",
+      "options": [
+        "يُعاد تصيير كل مستهلك له",
+        "يُحذف السياق",
+        "تتوقف الحالة",
+        "تُعاد الصفحة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«كلما تغيّرت قيمة السياق، أُعيد تصيير كل مستهلك له.»"
+    },
+    {
+      "id": "sas-fix",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحل المقترح؟",
+      "options": [
+        "فصل الحالة في سياق والإجراءات في سياق آخر",
+        "حذف Context",
+        "استخدام Redux",
+        "رفع الحالة للجذر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والحل؟ افصل **contexts (سياقاتك)**. ضع حالتك في سياق والإجراءات في سياق آخر.»"
+    }
+  ]
+}

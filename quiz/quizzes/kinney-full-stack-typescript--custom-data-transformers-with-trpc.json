@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/custom-data-transformers-with-trpc",
+  "title": "مُحوّلات البيانات المخصّصة (Custom Data Transformers) في tRPC",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trpc-dates",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تضمن إضافة المحوّل إلى tRPC؟",
+      "options": [
+        "أن تبقى كائنات التاريخ كائنات `Date` حقيقية على العميل",
+        "أن التواريخ تُحوَّل إلى نصوص",
+        "أن التواريخ تُحذف",
+        "أن الاستجابة XML"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الآن ستبقى كائنات التاريخ (date) كائنات `Date` حقيقية على العميل، لا سلاسل نصية عشوائية.»"
+    },
+    {
+      "id": "trpc-super",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يجب تسجيل `superjson`؟",
+      "options": [
+        "على الخادم والعميل",
+        "على الخادم فقط",
+        "على العميل فقط",
+        "في ملف الإعداد فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ثبّت `superjson` وسجّله على الخادم والعميل:»"
+    }
+  ]
+}

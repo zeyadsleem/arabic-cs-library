@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/building-a-card",
+  "title": "بناء مكوّن بطاقة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bca-prior",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين رأينا هذا سابقًا؟",
+      "options": [
+        "عند بناء زر",
+        "عند بناء جدول",
+        "عند بناء نموذج",
+        "عند بناء قائمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«رأينا هذا سابقًا عندما كنا [نبني زرًا](https://stevekinney.com/courses/tailwind/building-a-button)، لكن لا ضرر من المزيد من التمرين.»"
+    },
+    {
+      "id": "bca-shadow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا نستخدم `shadow-md` بدل `shadow-xs`؟",
+      "options": [
+        "لأن البطاقات تحتاج إلى بروز أكبر",
+        "لأن `shadow-xs` غير موجود",
+        "لأن الأداء أفضل",
+        "لأن الظل أفتح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يزال لا يبدو بهذه الجودة، لكننا نتقدم — على ما أظن. نستخدم `shadow-md` بدلًا من `shadow-xs`»"
+    }
+  ]
+}

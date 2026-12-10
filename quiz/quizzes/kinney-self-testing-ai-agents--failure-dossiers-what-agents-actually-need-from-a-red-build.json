@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/failure-dossiers-what-agents-actually-need-from-a-red-build",
+  "title": "ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fdw-shift",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما تحوّل الإطار كله في هذا الدرس؟",
+      "options": [
+        "أن مخرجات الاختبار موجّه",
+        "أن الاختبارات بطيئة",
+        "أن الوكيل لا يقرأ",
+        "أن البناء يفشل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**حين يرى الوكيل فشل اختبار، فإن مخرجات الاختبار موجّه.**»"
+    },
+    {
+      "id": "fdw-quality",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحدّد جودة مخرجات الاختبار؟",
+      "options": [
+        "مدى قدرة الوكيل على إصلاح الأمور",
+        "سرعة البناء",
+        "حجم الحزمة",
+        "عدد الملفات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهذا يعني أن جودة مخرجات اختبارك تحدّد مدى قدرة الوكيل على إصلاح الأمور.»"
+    }
+  ]
+}

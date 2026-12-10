@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/add-cross-browser-coverage-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "acb-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الهدف من تغطية المتصفحات هنا؟",
+      "options": [
+        "تشغيل الاختبارات الصحيحة على المتصفحات الصحيحة دون إفساد الحلقة الافتراضية",
+        "تشغيل كل شيء في كل مكان",
+        "إلغاء الحلقة الافتراضية",
+        "استخدام متصفح واحد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الهدف هنا ليس «شغّل كل شيء في كل مكان». الهدف هو «شغّل الاختبارات الصحيحة على المتصفحات الصحيحة دون أن تجعل الحلقة الافتراضية بائسة».»"
+    },
+    {
+      "id": "acb-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المشغّل اليومي الافتراضي؟",
+      "options": [
+        "Chromium",
+        "Firefox",
+        "WebKit",
+        "Safari"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«Chromium هو المشغّل اليومي الافتراضي. Firefox وWebKit مشروعا دخان اختياريان يشغّلان فقط الاختبارات الموسومة `@cross-browser`.»"
+    }
+  ]
+}

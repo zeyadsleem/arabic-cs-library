@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/editing-settings-through-the-vs-code-ui",
+  "title": "تحرير الإعدادات (بصريًا)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "esu-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما محرّر الإعدادات؟",
+      "options": [
+        "واجهة سهلة الاستخدام لتصفّح الإعدادات وتعديلها",
+        "ملف JSON",
+        "طرفية",
+        "إضافة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«محرّر الإعدادات هو واجهة Visual Studio Code سهلة الاستخدام لتصفّح الإعدادات وتعديلها. وهو يوفّر قائمة قابلة للبحث بكل الإعدادات الم»"
+    },
+    {
+      "id": "esu-mod",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُظهر البحث بـ`@modified`؟",
+      "options": [
+        "الإعدادات التي غيّرتها",
+        "كل الإعدادات",
+        "الإعدادات الافتراضية",
+        "الإعدادات المعطّلة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فمثلًا، تُظهر كتابة `@modified` الإعدادات التي غيّر»"
+    }
+  ]
+}

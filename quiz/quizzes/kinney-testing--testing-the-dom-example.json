@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-the-dom-example",
+  "title": "مثال أساسي",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tde-scene",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحالة الكلاسيكية التي يُبدأ بها؟",
+      "options": [
+        "زر يحدث شيئًا عند النقر",
+        "نموذج إدخال",
+        "جدول بيانات",
+        "قائمة منسدلة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تخيّل أن لديك زرًا، وعندما تنقر عليه يحدث شيء ما. حالة كلاسيكية، أليس كذلك؟»"
+    },
+    {
+      "id": "tde-text",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي نص يتحوّل الزر عند النقر؟",
+      "options": [
+        "«Clicked!»",
+        "«Click Me»",
+        "«Done»",
+        "«Loading»"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وعندما تنقر عليه يتغيّر إلى «Clicked!»"
+    }
+  ]
+}

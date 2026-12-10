@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/mocking-best-practices",
+  "title": "قائمة غير مكتملة بأفضل الممارسات للمحاكاة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mbp-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تنظر الصفحة؟",
+      "options": [
+        "أفضل الممارسات عند استخدام البدائل المُحاكاة",
+        "تاريخ المضاهاة",
+        "أدوات النشر",
+        "أنواع الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لننظر في بعض أفضل الممارسات عند استخدام [البدائل المُحاكاة](https://stevekinney.com/courses/testing/mocks)، و[البدائل]»"
+    },
+    {
+      "id": "b-isolation",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُضمن العزل في البدائل المُحاكاة؟",
+      "options": [
+        "باستخدام vi.clearAllMocks أو vi.resetAllMocks داخل afterEach",
+        "بحذف الاختبارات",
+        "باستخدام الجواسيس فقط",
+        "بتعطيل vitest"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**ensure isolation (اضمن العزل)**: استخدم `vi.clearAllMocks()` أو `vi.resetAllMocks()` داخل `afterEach` لإعادة ضبط البدائل المُحاكاة.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/core-web-vitals-for-react",
+  "title": "مؤشرات الويب الأساسية (Core Web Vitals) لـ React",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cwv-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مؤشرات الويب الأساسية؟",
+      "options": [
+        "مقياس لإحباط المستخدمين الحقيقي لا مجرّد عامل ترتيب SEO",
+        "عدد الزيارات",
+        "حجم الحزمة",
+        "زمن البناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ليست **Core Web Vitals (مؤشرات الويب الأساسية)** مجرّد **SEO ranking factor (عامل ترتيب SEO)** أحدث من Google، بل مقياس لإحباط المستخدمين الحقيقي.»"
+    },
+    {
+      "id": "cwv-real",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعكس هذه المؤشرات؟",
+      "options": [
+        "ما يختبره المستخدمون الفعليون على أجهزة فعلية",
+        "بيئة الاختبار",
+        "أداء جهاز المطوّر",
+        "زمن الشبكة فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تعكس مؤشرات الويب الأساسية ما يختبره المستخدمون الفعليون على أجهزة فعلي»"
+    }
+  ]
+}

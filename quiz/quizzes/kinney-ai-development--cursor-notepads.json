@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/cursor-notepads",
+  "title": "ترحيل الدفتر (Notepads)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "np-rules",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يصير الإرشاد السلوكي المتكرر في Cursor؟",
+      "options": [
+        "في `.cursor/rules/*.mdc` كقاعدة مشروع",
+        "في ذاكرة المحادثة",
+        "في `package.json`",
+        "في ملف README"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الإرشاد السلوكي المتكرر يصير قاعدة مشروع في `.cursor/rules/*.mdc`.»"
+    },
+    {
+      "id": "np-user",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تصير التفضيلات الشخصية التي لا تنتمي إلى المستودع؟",
+      "options": [
+        "في ذكريات Cursor أو قواعد المستخدم",
+        "في قواعد المشروع",
+        "في `CLAUDE.md`",
+        "في المهارات المشتركة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«التفضيلات الشخصية التي لا ينبغي أن تسكن في المستودع تصير ذكريات Cursor أو قواعد مستخدم.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/notebooklm",
+  "title": "NotebookLM: مساحة بحث وتدوين ملاحظات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "nlm-sources",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم مصدرًا يُضاف إلى NotebookLM وبأيّ ترتيب؟",
+      "options": [
+        "من 5 إلى 10 مصادر تبدأ بالتوثيق المرجعي",
+        "أكثر من 50 مصدرًا",
+        "مصدر واحد",
+        "لا مصادر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أضف من 5 إلى 10 مصادر أساسية (التوثيق المرجعي أولًا»"
+    },
+    {
+      "id": "nlm-week",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما أحد الطلبات المقترحة على NotebookLM؟",
+      "options": [
+        "إنشاء خطة تهيئة للأسبوع الأول",
+        "كتابة الشيفرة الإنتاجية",
+        "تشغيل الاختبارات",
+        "نشر التطبيق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنشئ خطة تهيئة للأسبوع الأول مع روابط للمستندات الأساسية ومهام نموذجية.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/dynamodb-lambda-exercise",
+  "title": "تمرين: بناء واجهة API للبيانات باستخدام DynamoDB",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ddbx-status",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يرجع `describe-table` للجدول الجاهز؟",
+      "options": [
+        "`ACTIVE`",
+        "`CREATING`",
+        "`UPDATING`",
+        "`DELETED`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يُرجع `\"ACTIVE\"`.»"
+    },
+    {
+      "id": "ddbx-policies",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ سياسات يعرضها `list-attached-role-policies` بعد الإرفاق؟",
+      "options": [
+        "`AWSLambdaBasicExecutionRole` وسياسة DynamoDB الجديدة",
+        "سياسة S3 فقط",
+        "سياسة CloudFront",
+        "لا سياسات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يعرض كلا من `AWSLambdaBasicExecutionRole` وسياستك الجديدة لـ DynamoDB.»"
+    }
+  ]
+}

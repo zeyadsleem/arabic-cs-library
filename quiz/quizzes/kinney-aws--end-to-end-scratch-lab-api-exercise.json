@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/end-to-end-scratch-lab-api-exercise",
+  "title": "المشروع الختامي: واجهة برمجية متكاملة من الطرف إلى الطرف لتطبيق Scratch Lab",
+  "version": 1,
+  "questions": [
+    {
+      "id": "e2e-del",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعيد `DELETE /notes/{noteId}`؟",
+      "options": [
+        "يحذف العنصر ويجعل طلب GET لاحقًا يعيد 404",
+        "يعيد 204 دائمًا",
+        "يعيد المصفوفة كاملة",
+        "يعيد 500"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحذف `DELETE /notes/{noteId}` العنصر، ويعيد طلب GET لاحق استجابة 404.»"
+    },
+    {
+      "id": "e2e-doc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُستخدم DynamoDB Document Client؟",
+      "options": [
+        "حتى لا تضطر إلى تحويل الأنواع يدويًا",
+        "لأنه أسرع",
+        "لأنه يعمل دون بيانات اعتماد",
+        "لأنه يخزّن الملفات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يستخدم DynamoDB Document Client (`@aws-sdk/lib-dynamodb`) حتى لا تضطر إلى تحويل الأنواع يدويًا.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/skill-configuration",
+  "title": "تهيئة المهارات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "skc-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشروط التي يجب أن يحققها اسم المهارة؟",
+      "options": [
+        "من 1 إلى 64 حرفًا صغيرة وأرقام وشرطات مطابقة لاسم الدليل",
+        "أي اسم",
+        "حروف كبيرة فقط",
+        "لا شرط على الاسم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«من 1 إلى 64 حرفًا من الأحرف الصغيرة والأرقام والشرطات، مطابقةً لاسم الدليل، بلا شرطات بادئة أو لاحقة أو مضاعفة.»"
+    },
+    {
+      "id": "skc-agent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني غياب الوكيل في تعريف المهارة؟",
+      "options": [
+        "`general-purpose` بكل الأدوات",
+        "لا مهارة",
+        "وكيل فارغ",
+        "خطأ في التحميل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وغياب الوكيل يعني `general-purpose` بكل الأدوات.»"
+    }
+  ]
+}

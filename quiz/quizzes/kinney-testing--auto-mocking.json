@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/auto-mocking",
+  "title": "المحاكاة التلقائية في Vitest",
+  "version": 1,
+  "questions": [
+    {
+      "id": "aum-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح المحاكاة التلقائية في Vitest؟",
+      "options": [
+        "محاكاة وحدات كاملة أو دوال بعينها",
+        "توليد الاختبارات",
+        "تشغيل Playwright",
+        "قياس التغطية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتيح لك Vitest أن تُحاكي تلقائيًا [وحدات](https://stevekinney.com/courses/testing/mocks) كاملة أو دوال بعينها»"
+    },
+    {
+      "id": "aum-effect",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل المثال بالوحدة `api`؟",
+      "options": [
+        "يحاكيها بأكملها ويستبدل `getConcertDetails` بدالة مُحاكاة",
+        "يحذفها",
+        "يعطّلها",
+        "يحمّلها من الشبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سيُحاكي هذا الوحدة `api` بأكملها ويستبدل `getConcertDetails` بدالة مُحاكاة تُعيد بيانات محددة مسبقًا.»"
+    }
+  ]
+}

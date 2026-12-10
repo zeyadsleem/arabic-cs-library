@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/data-fetching-and-runtime-validation",
+  "title": "جلب البيانات والتحقّق وقت التشغيل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dfr-limit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا يستطيع TypeScript ضمانه عند جلب البيانات؟",
+      "options": [
+        "أن الواجهة البرمجية تعيد ما تتوقّعه",
+        "أن الشيفرة تُصرَّف",
+        "أن الأنواع موجودة",
+        "أن الطلب ينجح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكنّه لا يستطيع أن يضمن بشكل سحري أنّ الواجهة البرمجية التي تستدعيها تُعيد ما تتوقّعه.»"
+    },
+    {
+      "id": "dfr-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما طبيعة أنواع TypeScript؟",
+      "options": [
+        "تلميحات للمُصرِّف تختفي وقت التشغيل",
+        "قيود وقت التشغيل",
+        "تحقّق من الشبكة",
+        "تخزين دائم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنواع TypeScript ليست سوى تلميحات للمُصرِّف تختفي وقت التشغيل»"
+    }
+  ]
+}
