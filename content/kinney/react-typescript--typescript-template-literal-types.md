@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/react-typescript/typescript-template-li
 
 أتذكر القوالب النصّية (template literals) في JavaScript؟ أخذ TypeScript هذا المفهوم وجعله قوةً خارقة في معالجة النصوص على مستوى الأنواع. تتيح لك أنواع القوالب النصّية إنشاء أنواع حرفية نصّية جديدة عبر دمج الأنواع القائمة وتحويلها. وهي مفيدة إلى حدّ بعيد لـ CSS-in-JS ومسارات API وأسماء الأحداث، وفي كل مكان تحتاج فيه إلى أنماط نصّية آمنة من حيث الأنواع.
 
-## الأساسيات
+## The basics (الأساسيات)
 
 تستخدم أنواع القوالب النصّية الصيغة نفسها التي تستخدمها القوالب النصّية في JavaScript، لكن على مستوى الأنواع:
 
@@ -21,7 +21,7 @@ type FullName = `${FirstName} ${LastName}`;
 // Type: "Alice Smith" | "Alice Jones" | "Bob Smith" | "Bob Jones"
 ```
 
-## توليفات أنواع الاتحاد
+## Union combinations (أنواع الاتحاد)
 
 تتألّق أنواع القوالب النصّية حقًا عند دمجها مع أنواع الاتحاد:
 
@@ -48,7 +48,7 @@ const Button = ({ variant }: ButtonProps) => {
 <Button variant="huge-purple" />   // ❌ Error
 ```
 
-## أمان الأنواع في CSS-in-JS
+## Type safety in CSS-in-JS (أمان الأنواع)
 
 أنواع القوالب النصّية مثالية لخصائص CSS:
 
@@ -85,7 +85,7 @@ const flexContainer: FlexStyles = {
 };
 ```
 
-## أنواع معالِجات الأحداث
+## Event handler types (معالِجات الأحداث)
 
 أنشئ أسماء معالِجات أحداث آمنة من حيث الأنواع:
 
@@ -115,7 +115,7 @@ const InteractiveElement = (props: ElementHandlers & { children: React.ReactNode
 };
 ```
 
-## أنواع مسارات API
+## API route types (مسارات API)
 
 مسارات API آمنة من حيث الأنواع مع معاملات:
 
@@ -150,7 +150,7 @@ const routes: Record<RouteWithMethod, Function> = {
 };
 ```
 
-## أدوات معالجة النصوص
+## String utility helpers (معالجة النصوص)
 
 يوفّر TypeScript أدوات مدمجة لمعالجة النصوص:
 
@@ -182,7 +182,7 @@ interface RequestHandlers {
 }
 ```
 
-## أنماط خصائص مكوّنات React
+## React prop patterns (خصائص المكوّنات)
 
 أنشئ أنماطًا متّسقة لتسمية الخصائص:
 
@@ -227,7 +227,7 @@ const element: ElementProps = {
 };
 ```
 
-## اصطلاح تسمية BEM
+## The BEM naming convention (اصطلاح التسمية)
 
 نفّذ BEM (Block Element Modifier) مع أمان الأنواع:
 
@@ -270,7 +270,7 @@ function bem<B extends Block>(block: B, element?: Element, modifier?: Modifier):
 const className = bem('button', 'icon', 'large'); // "button__icon--large"
 ```
 
-## أمان أنواع Tailwind CSS
+## Tailwind CSS type safety (أمان الأنواع)
 
 أنشئ أسماء أصناف Tailwind آمنة من حيث الأنواع:
 
@@ -298,7 +298,7 @@ const Component = ({ className }: TailwindProps) => {
 <Component className="invalid-class" />     // ❌ Error
 ```
 
-## أنواع سلاسل الاستعلام
+## Query string types (سلاسل الاستعلام)
 
 معاملات استعلام URL آمنة من حيث الأنواع:
 
@@ -329,7 +329,7 @@ type BuildQuery<T extends QueryParam[]> = T extends []
     : never;
 ```
 
-## أنواع متغيّرات البيئة
+## Environment variable types (متغيّرات البيئة)
 
 متغيّرات بيئة آمنة من حيث الأنواع:
 
@@ -358,7 +358,7 @@ const apiUrl = process.env.REACT_APP_API_URL; // string
 const env = process.env.REACT_APP_ENVIRONMENT; // "development" | "production" | "test"
 ```
 
-## أنواع استعلامات قاعدة البيانات
+## Database query types (استعلامات القاعدة)
 
 عمليات قاعدة بيانات آمنة من حيث الأنواع:
 
@@ -385,7 +385,7 @@ executeQuery('DELETE FROM posts WHERE id = 5'); // ✅
 // executeQuery("DROP TABLE users");                          // ❌ Error
 ```
 
-## القوالب النصّية العودية
+## Recursive template literals (القوالب العودية)
 
 أنشئ أنماطًا نصّية عودية:
 
@@ -408,7 +408,7 @@ type Path = `/${PathSegment}` | `/${PathSegment}/${Path}`;
 // Note: TypeScript has recursion depth limits, so this won't work infinitely
 ```
 
-## مثال من العالم الحقيقي: رسائل التحقّق من النماذج
+## A real example: validation messages (رسائل التحقّق)
 
 ```typescript
 type FieldName = "email" | "password" | "username" | "age";
@@ -444,7 +444,7 @@ const FormField = ({ field, rule }: ValidationError) => {
 };
 ```
 
-## مكوّن أيقونة مع استيراد ديناميكي
+## An icon component with dynamic imports (مكوّن أيقونة)
 
 ```typescript
 type IconName = "home" | "user" | "settings" | "search" | "heart";
@@ -479,7 +479,7 @@ const Icon = ({ name, size = "md", variant = "outline" }: IconProps) => {
 };
 ```
 
-## مطابقة الأنماط مع القوالب النصّية
+## Pattern matching (مطابقة الأنماط)
 
 ```typescript
 // Email validation at type level
@@ -506,7 +506,7 @@ fetchFromURL('https://api.example.com'); // ✅
 fetchFromURL('ftp://files.example.com'); // Would fail at runtime
 ```
 
-## أنواع آلات الحالة
+## State machine types (آلات الحالة)
 
 ```typescript
 type State = 'idle' | 'loading' | 'success' | 'error';
@@ -530,9 +530,9 @@ function transition(currentState: State, action: Action): State {
 }
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best practices (أفضل الممارسات) {#best-practices}
 
-### استخدمها للاتّساق
+### Use them for consistency (للاتّساق)
 
 ```typescript
 // ✅ Good: Enforce naming patterns
@@ -541,7 +541,7 @@ type HookName = `use${Capitalize<string>}`;
 type HandlerName = `handle${Capitalize<string>}`;
 ```
 
-### تجنّب التعقيد المفرط
+### Avoid over-complexity (التعقيد المفرط)
 
 ```typescript
 // ❌ Too complex
@@ -551,7 +551,7 @@ type ComplexPattern = `${Uppercase<string>}_${number}_${Lowercase<string>}-${str
 type SimplePattern = `${string}-${number}`;
 ```
 
-### ادمجها مع ميزات أخرى
+### Combine with other features (الدمج مع ميزات أخرى)
 
 ```typescript
 // Template literals + mapped types
@@ -571,7 +571,7 @@ type UserGetters = Getters<User>;
 // }
 ```
 
-### وثّق النية
+### Document intent (وثّق النية)
 
 ```typescript
 // Make the pattern clear
@@ -580,7 +580,7 @@ type UUID = `${string}-${string}-${string}-${string}-${string}`;
 type SemVer = `${number}.${number}.${number}`;
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 تنقل أنواع القوالب النصّية قوة قوالب النصوص في JavaScript إلى نظام أنواع TypeScript. وهي تتيح:
 

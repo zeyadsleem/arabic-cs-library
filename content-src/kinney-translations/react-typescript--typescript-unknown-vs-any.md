@@ -4,7 +4,7 @@ title: "`unknown` مقابل `any`"
 
 لنتحدّث عن طريقتي TypeScript لقول «لا أعرف نوع هذا» — وهما `any` و`unknown`. إحداهما مخرجٌ خطر يُفقد TypeScript غرضه، والأخرى طريقة آمنة للتعامل مع البيانات الديناميكية حقًا. ولنتعلّم متى وكيف نستخدم كلًّا منهما (**تحذير مسبق**: ستريد `unknown` في أغلب الأحوال).
 
-## المشكلة مع `any`
+## The `any` problem (المشكلة مع any)
 
 حين تستخدم `any`، فأنت تعطّل TypeScript عمليًا:
 
@@ -20,7 +20,7 @@ const result = value + 'hello'; // Works, but what's the result?
 
 فهو كأنك تقول لـ TypeScript «ثق بي، أنا أعرف ما أفعله» — إلا أنك قد لا تعرف، وTypeScript لن يساعدك حين تخطئ.
 
-## حان دور `unknown`: البديل الآمن
+## Enter `unknown`, the safe default (البديل الآمن)
 
 يشبه `unknown` أخًا مسؤولًا لـ `any`. فهو يستطيع حمل أي قيمة، لكن عليك أن تفحص ما هو قبل استخدامه:
 
@@ -39,9 +39,9 @@ if (typeof value === 'string') {
 }
 ```
 
-## سيناريوهات من العالم الحقيقي
+## Real scenarios (سيناريوهات واقعية)
 
-### استجابات API
+### API responses (استجابات API)
 
 عند التعامل مع واجهات API خارجية، غالبًا ما لا تعرف الشكل الدقيق للبيانات:
 
@@ -84,7 +84,7 @@ if (isUser(data)) {
 }
 ```
 
-### معالِجات الأحداث
+### Event handlers (معالِجات الأحداث)
 
 غالبًا ما تتعامل معالِجات أحداث React مع أنواع أحداث غير معروفة:
 
@@ -116,7 +116,7 @@ const handleSubmit = (e: React.FormEvent) => {
 };
 ```
 
-### تحليل JSON
+### JSON parsing (تحليل JSON)
 
 تُعيد `JSON.parse` القيمة `any` افتراضيًا، وهذا أمر خطر:
 
@@ -137,11 +137,11 @@ if (typeof data === 'object' && data !== null && 'name' in data) {
 }
 ```
 
-## حرّاس الأنواع لـ `unknown`
+## Type guards for `unknown` (حرّاس الأنواع)
 
 إليك كيف تضيّق أنواع `unknown` بأمان:
 
-### حرّاس أنواع أساسيّة
+### Basic guards (حرّاس أساسية)
 
 ```typescript
 function processValue(value: unknown) {
@@ -184,7 +184,7 @@ function processValue(value: unknown) {
 }
 ```
 
-### حرّاس أنواع مخصّصة
+### Custom guards (حرّاس مخصّصة)
 
 ```typescript
 interface Product {
@@ -221,7 +221,7 @@ function displayProduct(data: unknown) {
 }
 ```
 
-## مكتبات التحقّق وقت التشغيل
+## Runtime validation libraries (مكتبات التحقّق)
 
 للتحقّق المعقّد، استخدم مكتبات مثل Zod:
 
@@ -273,7 +273,7 @@ const UserProfile = ({ data }: { data: unknown }) => {
 };
 ```
 
-## معالجة الأخطاء
+## Error handling (معالجة الأخطاء)
 
 قد تكون الأخطاء في JavaScript أيّ شيء، فتعامل معها بأمان:
 
@@ -330,7 +330,7 @@ try {
 }
 ```
 
-## العمل مع مكتبات الطرف الثالث
+## Third-party libraries (الطرف الثالث)
 
 حين تكون أنواع المكتبات رديئة أو مفقودة:
 
@@ -379,7 +379,7 @@ function myFunctionSafe(data: unknown): string {
 }
 ```
 
-## خصائص مكوّنات React
+## React component props (خصائص المكوّنات)
 
 التعامل الآمن مع الخصائص الديناميكية:
 
@@ -427,7 +427,7 @@ const DynamicComponent = (props: unknown) => {
 };
 ```
 
-## التخزين المحلي وتخزين الجلسة
+## Local and session storage (التخزين المحلي)
 
 يُعيد تخزين المتصفّح نصوصًا تحتاج إلى تحليل:
 
@@ -462,7 +462,7 @@ if (user) {
 }
 ```
 
-## استراتيجية الترحيل: من `any` إلى `unknown`
+## Migrating from `any` to `unknown` (استراتيجية الترحيل)
 
 إن كان لديك شيفرة قائمة تستخدم `any`، فإليك كيف ترحّل:
 
@@ -513,11 +513,11 @@ function processData(data: unknown): number {
 }
 ```
 
-## متى يكون `any` مقبولًا؟
+## When `any` is acceptable (متى يكون مقبولًا)
 
 هناك حالات نادرة قد يكون فيها `any` مقبولًا:
 
-### شيفرة الترحيل
+### Migration code (شيفرة الترحيل)
 
 ```typescript
 // Temporarily during migration
@@ -525,7 +525,7 @@ function processData(data: unknown): number {
 const legacyData: any = getLegacyData();
 ```
 
-### شيفرة الاختبار
+### Test code (شيفرة الاختبار)
 
 ```typescript
 // In tests where type safety is less critical
@@ -535,7 +535,7 @@ it('handles any input', () => {
 });
 ```
 
-### التسجيل في الطرفية
+### Logging (التسجيل)
 
 ```typescript
 // For debugging only
@@ -546,7 +546,7 @@ function debugLog(label: string, value: any) {
 
 لكن حتى في هذه الحالات، اسأل نفسك: هل سيعمل `unknown` بالمثل؟
 
-## اعتبارات الأداء
+## Performance considerations (اعتبارات الأداء)
 
 لفحص الأنواع لا أيّ أثر في أداء وقت التشغيل، لكنّ التحقّق له أثر:
 
@@ -580,9 +580,9 @@ function isCachedValid(value: unknown): boolean {
 }
 ```
 
-## أفضل الممارسات
+## Best practices (أفضل الممارسات)
 
-### اجعل `unknown` هو الافتراضي
+### Make `unknown` the default (الافتراضي)
 
 ```typescript
 // ✅ Start with unknown
@@ -596,7 +596,7 @@ function processInput(input: any) {
 }
 ```
 
-### أنشئ حرّاس أنواع قابلة لإعادة الاستخدام
+### Build reusable guards (حرّاس قابلة لإعادة الاستخدام)
 
 ```typescript
 // Define once, use everywhere
@@ -613,7 +613,7 @@ const typeGuards = {
 };
 ```
 
-### تحقّق عند الحدود
+### Validate at boundaries (التحقّق عند الحدود)
 
 ```typescript
 // Validate data as it enters your application
@@ -630,7 +630,7 @@ async function fetchData(): Promise<ValidatedData> {
 }
 ```
 
-### استخدم دوال التأكيد
+### Use assertion functions (دوال التأكيد)
 
 ```typescript
 function assertString(value: unknown): asserts value is string {
@@ -646,7 +646,7 @@ function processName(name: unknown) {
 }
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 الفرق بين `any` و`unknown` بسيط لكنه حاسم:
 

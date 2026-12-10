@@ -4,6 +4,11 @@
   "updated": "2026-12-10",
   "terms": [
     {
+      "en": "AbortController",
+      "ar": "AbortController",
+      "firstPage": "react-typescript--fetching-data-usestate"
+    },
+    {
       "en": "Babel plugin",
       "ar": "إضافة Babel",
       "firstPage": "react-performance--index"
@@ -34,6 +39,11 @@
       "firstPage": "react-performance--animation-performance-advanced"
     },
     {
+      "en": "JSDoc",
+      "ar": "JSDoc",
+      "firstPage": "react-typescript--component-props-complete-guide"
+    },
+    {
       "en": "LCP",
       "ar": "أكبر رسم محتوى",
       "firstPage": "react-performance--core-web-vitals-for-react"
@@ -47,6 +57,16 @@
       "en": "React Compiler",
       "ar": "مُصرّف React",
       "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
+    },
+    {
+      "en": "ReactElement",
+      "ar": "ReactElement",
+      "firstPage": "react-typescript--jsx-types-reactnode-reactelement"
+    },
+    {
+      "en": "ReactNode",
+      "ar": "ReactNode",
+      "firstPage": "react-typescript--jsx-types-reactnode-reactelement"
     },
     {
       "en": "SEO ranking factor",
@@ -132,6 +152,11 @@
       "en": "assets",
       "ar": "أصولك",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "async state",
+      "ar": "الحالة غير المتزامنة",
+      "firstPage": "react-typescript--loading-states-error-handling"
     },
     {
       "en": "attention",
@@ -509,6 +534,11 @@
       "firstPage": "python-ai--image-generation"
     },
     {
+      "en": "conditional types",
+      "ar": "الأنواع الشرطية",
+      "firstPage": "react-typescript--advanced-type-tricks-for-react"
+    },
+    {
       "en": "connection preconnect",
       "ar": "الاتصال المسبق",
       "firstPage": "react-performance--priority-hints-resource-loading"
@@ -532,6 +562,11 @@
       "en": "context-free embeddings",
       "ar": "التضمينات الخالية من السياق",
       "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "contextual typing",
+      "ar": "الكتابة السياقية",
+      "firstPage": "react-typescript--typescript-type-inference-mastery"
     },
     {
       "en": "control flow analysis",
@@ -909,6 +944,11 @@
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
+      "en": "excess property checks",
+      "ar": "فحص الخصائص الزائدة",
+      "firstPage": "react-typescript--typescript-structural-typing"
+    },
+    {
       "en": "excessive garbage collection",
       "ar": "جمع نفايات مفرط",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
@@ -1147,6 +1187,11 @@
       "en": "in our time",
       "ar": "في زمننا",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "index signature",
+      "ar": "توقيع الفهرس",
+      "firstPage": "react-typescript--typescript-structural-typing"
     },
     {
       "en": "induction heads",
@@ -1399,6 +1444,11 @@
       "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
     },
     {
+      "en": "mapped types",
+      "ar": "الأنواع المُسقطة",
+      "firstPage": "react-typescript--advanced-type-tricks-for-react"
+    },
+    {
       "en": "masked language modeling",
       "ar": "نمذجة اللغة المقنّعة",
       "firstPage": "python-ai--tokenization"
@@ -1629,6 +1679,11 @@
       "firstPage": "python-ai--fine-tuning"
     },
     {
+      "en": "overloads",
+      "ar": "التحميلات الزائدة",
+      "firstPage": "react-typescript--prop-combinations-and-unions"
+    },
+    {
       "en": "oversaturation",
       "ar": "الإفراط في التشبّع",
       "firstPage": "python-ai--image-generation"
@@ -1647,6 +1702,11 @@
       "en": "padding mask",
       "ar": "قناع الحشو",
       "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "pagination",
+      "ar": "الترقيم الصفحي",
+      "firstPage": "react-typescript--fetching-data-usestate"
     },
     {
       "en": "parameter-efficient",
@@ -1732,6 +1792,11 @@
       "en": "plugin ecosystem",
       "ar": "منظومة الإضافات",
       "firstPage": "react-performance--swc-speedy-web-compiler"
+    },
+    {
+      "en": "polymorphic component",
+      "ar": "المكوّن متعدد الأشكال",
+      "firstPage": "react-typescript--polymorphic-components-and-as-prop"
     },
     {
       "en": "position",
@@ -2014,6 +2079,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "render props",
+      "ar": "خصائص التصيير",
+      "firstPage": "react-typescript--render-props-and-hoc-alternatives"
+    },
+    {
       "en": "render storms",
       "ar": "عواصف التصيير",
       "firstPage": "react-performance--colocation-of-state"
@@ -2097,6 +2167,11 @@
       "en": "rotary position embeddings",
       "ar": "RoPE، تضمينات المواضع الدورانية",
       "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "satisfies operator",
+      "ar": "معامل satisfies",
+      "firstPage": "react-typescript--advanced-type-tricks-for-react"
     },
     {
       "en": "scales",
@@ -2339,6 +2414,11 @@
       "firstPage": "react-typescript--strictness-options-for-react"
     },
     {
+      "en": "structural typing",
+      "ar": "الأنواع البنيوية",
+      "firstPage": "react-typescript--typescript-structural-typing"
+    },
+    {
       "en": "style",
       "ar": "الأسلوب",
       "firstPage": "python-ai--image-generation"
@@ -2412,6 +2492,11 @@
       "en": "temperature",
       "ar": "الحرارة",
       "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "template literal types",
+      "ar": "القوالب النصّية",
+      "firstPage": "react-typescript--typescript-template-literal-types"
     },
     {
       "en": "tensors",
@@ -2589,6 +2674,11 @@
       "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
+      "en": "type inference",
+      "ar": "استنتاج الأنواع",
+      "firstPage": "react-typescript--typescript-type-inference-mastery"
+    },
+    {
       "en": "type narrowing",
       "ar": "تضييق الأنواع",
       "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
@@ -2674,6 +2764,11 @@
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
+      "en": "utility types",
+      "ar": "أنواع الأدوات",
+      "firstPage": "react-typescript--utility-types-in-practice"
+    },
+    {
       "en": "valid dimensions",
       "ar": "الأبعاد الصالحة",
       "firstPage": "python-ai--image-generation"
@@ -2752,6 +2847,11 @@
       "en": "when to use",
       "ar": "التبرير",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "widening",
+      "ar": "التوسيع",
+      "firstPage": "react-typescript--typescript-type-inference-mastery"
     },
     {
       "en": "widgets",

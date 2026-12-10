@@ -8,11 +8,11 @@ source: "https://stevekinney.com/courses/react-typescript/typescript-structural-
 
 فكّر في الأمر هكذا: إن طلبت مني بطة، فلا يهمني إن أعطيتني بطةً حقيقية أو بطةً مطاطية أو حتى إنسانًا يرتدي زي البطة — ما دام يستطيع السباحة والصفير، فإن TypeScript يكون راضيًا. وهذه المرونة هي ما يجعل TypeScript قويًّا جدًا في عالم JavaScript، ولا سيما مع React.
 
-## النموذج الذهني: البنية قبل الأسماء
+## The mental model: shape first (البنية قبل الأسماء)
 
 في TypeScript، يتوافق نوعان إذا كان لهما البنية نفسها، بغضّ النظر عن اسميهما أو عن مكان تعريفهما.
 
-### أول نوع بنيوي لك
+### Your first structural type (أول نوع بنيوي)
 
 ```typescript
 // These two interfaces have different names
@@ -35,7 +35,7 @@ person = employee; // ✅ Also works!
 // TypeScript doesn't care about the names 'Person' or 'Employee'
 ```
 
-### توافق البنية في التطبيق العملي
+### Shape compatibility in practice (التوافق البنيوي)
 
 ```typescript
 // TypeScript only requires the minimum shape
@@ -60,11 +60,11 @@ const user = {
 greet(user); // ✅ Has the required shape plus more
 ```
 
-## لماذا تهم الأنواع البنيوية مع React
+## Why structural types matter in React (لماذا تهم)
 
 كل ما في مكوّنات React هو تمرير الخصائص، والكتابة البنيوية تجعل ذلك شديد المرونة.
 
-### الخصائص ليست سوى بنى
+### Props are just shapes (الخصائص بنى)
 
 ```typescript
 // A component asks for a certain shape
@@ -98,7 +98,7 @@ const enhancedProps = {
 <Button {...enhancedProps} /> // Still works!
 ```
 
-### تركيب المكوّنات عبر البنى
+### Composing via shapes (تركيب المكوّنات)
 
 ```typescript
 interface ClickableProps {
@@ -141,11 +141,11 @@ function Card(props: CardProps) {
 }
 ```
 
-## فحص الخصائص الزائدة: الاستثناء
+## Excess property checks (الخصائص الزائدة)
 
 هناك استثناء مهم واحد للكتابة البنيوية: فحص الخصائص الزائدة في الكائنات الحرفية (object literals).
 
-### الكائنات الحرفية صارمة
+### Literals are strict (الكائنات الحرفية)
 
 ```typescript
 interface Config {
@@ -169,7 +169,7 @@ const settings = {
 const config2: Config = settings; // No error - structural typing applies
 ```
 
-### لماذا يهم هذا في React
+### Why this matters in React (لماذا يهم)
 
 ```typescript
 interface ButtonProps {
@@ -200,7 +200,7 @@ const buttonProps: ButtonProps = {
 };
 ```
 
-### التملّص من فحص الخصائص الزائدة
+### Working around the check (التملّص)
 
 ```typescript
 interface Options {
@@ -238,11 +238,11 @@ const options3: Options = {
 };
 ```
 
-## الأصناف والأنواع البنيوية
+## Classes and structural types (الأصناف)
 
 حتى الأصناف تتبع الكتابة البنيوية في TypeScript، بخلاف معظم لغات البرمجة كائنية التوجه.
 
-### الأصناف بنى أيضًا
+### Classes are shapes too (الأصناف بنى)
 
 ```typescript
 class Person {
@@ -281,7 +281,7 @@ let notAClass: Person = {
 }; // ✅ Works!
 ```
 
-### الأعضاء الخاصة تكسر التوافق
+### Private members break it (الأعضاء الخاصة)
 
 ```typescript
 class Car {
@@ -324,11 +324,11 @@ class PublicMotorcycle {
 let publicVehicle: PublicCar = new PublicMotorcycle(); // Works!
 ```
 
-## توافق الدوال
+## Function compatibility (توافق الدوال)
 
 للدوال قواعدها الخاصة في الكتابة البنيوية، وهي حاسمة في معالِجات أحداث React.
 
-### توافق نوعَي المعامل والعائد
+### Parameter and return compatibility (المعامل والعائد)
 
 ```typescript
 // Functions are compatible if parameters and returns are compatible
@@ -355,7 +355,7 @@ const noParamHandler: Handler = () => {
 }; // ✅ Works!
 ```
 
-### لماذا يهم هذا في أحداث React
+### Events and compatibility (لماذا يهم في أحداث React)
 
 ```typescript
 // React expects specific event handler signatures
@@ -386,11 +386,11 @@ const simpleUsage = (handler: typeof complexHandler) => {
 };
 ```
 
-## علاقات النوع الفرعي
+## Subtype relationships (النوع الفرعي)
 
 تنشئ الكتابة البنيوية علاقات نوع فرعي ضمنية استنادًا إلى البنية.
 
-### النمذجة الفرعية بالعرض
+### Width subtyping (بالعرض)
 
 ```typescript
 // A type with more properties is a subtype of one with fewer
@@ -425,7 +425,7 @@ processUser(detailed); // ✅ Works!
 processUser({ name: 'Bob', extra: 'data' }); // ✅ Works!
 ```
 
-### النمذجة الفرعية بالعمق
+### Depth subtyping (بالعمق)
 
 ```typescript
 // Nested structures follow the same rules
@@ -457,11 +457,11 @@ let detailed: DetailedConfig = {
 simple = detailed; // ✅ Works - detailed has all required properties
 ```
 
-## الأنواع البنيوية مع الأنواع العامة
+## Structural types with generics (مع الأنواع العامة)
 
 تحافظ الأنواع العامة على العلاقات البنيوية.
 
-### التوافق البنيوي العام
+### Generic compatibility (التوافق البنيوي العام)
 
 ```typescript
 interface Container<T> {
@@ -490,7 +490,7 @@ const result1 = processContainer(box); // ✅ Works!
 const result2 = processBox(container); // ✅ Works!
 ```
 
-### الأنواع العامة في مكوّنات React
+### Generics in components (الأنواع العامة)
 
 ```typescript
 // Generic props follow structural typing
@@ -523,11 +523,11 @@ const props = {
 <Collection {...props} /> // ✅ Works!
 ```
 
-## تواقيع الفهرس والأنواع البنيوية
+## Index signatures (تواقيع الفهرس)
 
 تضيف تواقيع الفهرس مرونةً إلى الكتابة البنيوية.
 
-### أسماء الخصائص الديناميكية
+### Dynamic property names (أسماء ديناميكية)
 
 ```typescript
 interface StringDictionary {
@@ -552,7 +552,7 @@ generic = specific; // ✅ Works!
 // specific = generic; // ❌ Error - generic might not have name/email
 ```
 
-### خصائص React مع تواقيع الفهرس
+### Props with index signatures (خصائص React وتواقيع الفهرس)
 
 ```typescript
 // Common pattern for accepting arbitrary HTML attributes
@@ -582,9 +582,9 @@ function FlexibleComponent(props: FlexibleProps) {
 />
 ```
 
-## الأنماط الشائعة وحالات الاستخدام
+## Common patterns (أنماط شائعة)
 
-### نمط نشر الخصائص
+### The spread props pattern (نشر الخصائص)
 
 ```typescript
 interface BaseProps {
@@ -623,7 +623,7 @@ const sharedProps: BaseProps = {
 <Link {...sharedProps} href="/home" label="Home" />
 ```
 
-### أنماط المكوّنات ذات الرتبة العليا
+### Higher-order component patterns (الرتبة العليا)
 
 ```typescript
 // HOCs rely heavily on structural typing
@@ -660,7 +660,7 @@ const UserWithLoading = withLoading(User);
 <UserWithLoading name="Alice" age={30} loading={false} />
 ```
 
-### التعامل مع استجابات API
+### Handling API responses (استجابات API)
 
 ```typescript
 // Structural typing for flexible API responses
@@ -694,9 +694,9 @@ const userResponse: UserResponse = {
 handleResponse(userResponse); // ✅ Works!
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best practices (أفضل الممارسات) {#best-practices}
 
-### استثمر الأنواع البنيوية في المرونة
+### Invest in flexibility (المرونة)
 
 ```typescript
 // ✅ Good: Accept minimal required shape
@@ -715,7 +715,7 @@ print([1, 2, 3]); // Arrays have toString
 print(new Date()); // Dates have toString
 ```
 
-### استخدم الكتابة الاسمية عند الحاجة
+### Use nominal typing when needed (الكتابة الاسمية)
 
 ```typescript
 // Sometimes you want to prevent structural compatibility
@@ -742,7 +742,7 @@ getUserById(postId); // ❌ Error - different brands
 // even though both are structurally strings
 ```
 
-### صمّم الواجهات لتوافق بنيوي
+### Design for compatibility (التوافق البنيوي)
 
 ```typescript
 // ✅ Good: Small, focused interfaces
@@ -773,9 +773,9 @@ function getRecent<T extends Timestamped>(items: T[]): T[] {
 }
 ```
 
-## الأخطاء الشائعة والحلول
+## Common errors and fixes (أخطاء شائعة)
 
-### الأنواع الفارغة
+### Empty types (الأنواع الفارغة)
 
 ```typescript
 // Empty types are compatible with everything!
@@ -795,7 +795,7 @@ interface Props {
 }
 ```
 
-### مقارنة الدوال
+### Comparing functions (مقارنة الدوال)
 
 ```typescript
 // Functions with fewer parameters can be assigned to those with more
@@ -813,7 +813,7 @@ onClick={(e) => {}} // Can ignore event
 onClick={() => {}}  // Can ignore all params
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 الكتابة البنيوية هي أساس نظام أنواع TypeScript. إنها ما يجعل TypeScript يبدو طبيعيًّا في عالم JavaScript ومثاليًّا مع React. فبتركيزك على البنية بدل الأسماء، يمنحك TypeScript مرونةً هائلة مع الحفاظ على أمان الأنواع.
 
