@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 import { parse } from 'node-html-parser';
 
 const argv = process.argv.slice(2);
@@ -134,6 +135,20 @@ const serialized = JSON.stringify(report, null, 2) + '\n';
 console.log(`Audited ${report.sections} sections across ${Object.keys(report.books).length} books. Images: ${JSON.stringify(report.images)}`);
 console.log(`Missing image references: ${report.missingImages.length}; invalid: ${report.invalidImages.length}; mismatched MIME: ${report.mismatchedImages.length}`);
 console.log(`Unreferenced images shipped: ${report.orphanImages.reduce((sum, entry) => sum + entry.count, 0)} (${report.orphanImages.map((entry) => `${entry.book} ${entry.count}`).join(', ') || 'none'})`);
+// Report only, and deliberately so: a Latin word pasted into an Arabic
+// sentence is the signature of a bad translation import, but the detector is
+// young and its free-standing bucket is still a reading list. It prints its
+// count here and never adds to failures until the signal has been reviewed.
+try {
+  const foreign = execFileSync(process.execPath, [path.join(root, 'scripts/check-foreign-tokens.mjs'), '--all', '--summary'], {
+    encoding: 'utf8',
+    stdio: ['ignore', 'pipe', 'pipe'],
+  }).trim();
+  console.log(foreign);
+} catch (error) {
+  const detail = (error.stdout || '').trim() || error.message.split('\n')[0];
+  console.log(`Foreign-token scan did not run: ${detail}`);
+}
 for (const [id, book] of Object.entries(report.books)) {
   if (book.issues.length || book.mathErrors) console.log(`${id}: ${book.mathErrors} math errors, ${book.issues.reduce((sum, issue) => sum + issue.count, 0)} text artifacts (${[...new Set(book.issues.map((issue) => issue.kind))].join(', ')})`);
 }
