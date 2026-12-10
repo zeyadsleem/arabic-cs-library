@@ -4,7 +4,7 @@ lang: ar
 source: https://link.springer.com/book/10.1007/978-1-4842-9711-7
 ---
 
-# Database Internals: Hardware and Operating System Interactions (داخليات قواعد البيانات: تفاعل العتاد ونظام التشغيل)
+# Database Internals: Hardware and Operating System Interactions (الفصل 3: داخليات قواعد البيانات: تفاعل العتاد ونظام التشغيل)
 
 **Felipe Cardeneti Mendes، Piotr Sarna، Pavel Emelyanov، Cynthia Dunlop**
 
