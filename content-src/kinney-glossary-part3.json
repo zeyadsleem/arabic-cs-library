@@ -3248,5 +3248,19 @@
       "ar": "التنازل",
       "firstPage": "react-performance--index"
     }
+  ],
+  "notes": [
+    {
+      "ar": "الترميز",
+      "en": [
+        "tokenization",
+        "encoding"
+      ],
+      "decision": "One Arabic word covers both senses on purpose: الترميز is the established Arabic term for tokenization in ML writing, and also the standard rendering of encoding (as in BPE and فك الترميز for decoding). Kept as one gloss rather than inventing التقطيع for tokenization.",
+      "pages": [
+        "python-ai--tokenization",
+        "python-ai--attention-mechanism"
+      ]
+    }
   ]
 }
