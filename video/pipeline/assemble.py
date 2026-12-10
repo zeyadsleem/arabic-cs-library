@@ -111,10 +111,15 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total):
             fh.write(f"file '{seg}'\n")
     measured = measure_loudness(audio) if audio else {}
     if audio:
-        af = ("loudnorm=I=-16:TP=-1.5:LRA=11"
-              + (f":measured_I={measured['input_i']}:measured_TP={measured['input_tp']}"
-                 f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
-                 f":offset={measured['target_offset']}" if measured.get("input_i") else ""))
+        # loudnorm in linear mode does not enforce true peak; a clip whose peak
+        # shape overshoots lands above the ceiling. The limiter after it is what
+        # makes TP=-1.5 the number that is actually delivered.
+        ln = "loudnorm=I=-16:TP=-1.5:LRA=11"
+        if measured.get("input_i"):
+            ln += (f":measured_I={measured['input_i']}:measured_TP={measured['input_tp']}"
+                   f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
+                   f":offset={measured['target_offset']}")
+        af = ln + ",alimiter=limit=0.794:level=disabled"
         cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", listing,
                "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
