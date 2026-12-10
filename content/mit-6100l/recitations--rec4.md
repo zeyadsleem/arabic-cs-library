@@ -6,11 +6,11 @@ lang: ar
 title: "الجلسة التطبيقية 4: الدوال والنطاق، ودوال Lambda"
 ---
 
-# الجلسة التطبيقية 4 (Recitation 4)
+# **Recitation 4 (الجلسة التطبيقية 4)**
 
 ## المصادر والنسبة والترخيص
 
-المادة الأصلية: **آنا بيل (Ana Bell)**، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
+المادة الأصلية: ****Ana Bell (آنا بيل)****، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
 
 - [صفحة الجلسة الرسمية على OCW](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_rec04_zip/).
 
@@ -22,25 +22,25 @@ title: "الجلسة التطبيقية 4: الدوال والنطاق، ودو�
 
 ## المحاضرة المرتبطة
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 9: دوال لامدا، والصفوف، والقوائم (Lambda Functions, Tuples, and Lists)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-9-lambda-functions-tuples-and-lists/). ويعرض ملخّصها مراجعةً للدوال والنطاق في المحاضرة 8، ثم مقدّمةً إلى دوال لامدا وإلى الصفوف (Tuples) والقوائم (Lists).
+تُرافق هذه الجلسة التطبيقية [المحاضرة 9: دوال لامدا، والصفوف، والقوائم (Lambda Functions, Tuples, and Lists)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-9-lambda-functions-tuples-and-lists/). ويعرض ملخّصها مراجعةً للدوال والنطاق في المحاضرة 8، ثم مقدّمةً إلى دوال لامدا **Tuples (وإلى الصفوف)** **Lists (والقوائم)**.
 
-## تذكيرات (Reminders)
+## **Reminders (تذكيرات)**
 
 - لا محاضرة يوم الاثنين.
 - لا مسابقة MQ الأسبوع المقبل.
 - التسليم المرحلي في منتصف مجموعة المسائل PS2 مستحقّ الأربعاء المقبل.
 
-## المحاضرة 8: الدوال والنطاق (Functions and Scope)
+## **Functions and Scope (المحاضرة 8: الدوال والنطاق)**
 
-### الدوال (Functions)
+### **Functions (الدوال)**
 
 - تلتقط الدوال العمل الحسابي داخل صندوق أسود.
 - نستخدمها لإعادة استخدام الشيفرة وكتابة برامج بصياغة أكثر إيجازًا.
 - تأخذ مدخلات وتُعيد مخرجات.
-- نسمّي المدخلات معاملات (parameters).
+- نسمّي **parameters (المدخلات معاملات)**.
 - تُخرَج المخرجات بعبارة `return`.
 
-### تعريف دالة (Defining a function)
+### **Defining a function (تعريف دالة)**
 
 ```python
 def count_letter_e(my_word):
@@ -51,7 +51,7 @@ def count_letter_e(my_word):
     return count
 ```
 
-### استدعاء دالة (Calling a function)
+### **Calling a function (استدعاء دالة)**
 
 ```python
 print(count_letter_e("hello, this is a test")
@@ -62,14 +62,14 @@ print(count_letter_e("hello, this is a test")
 - `print`: للمستخدم، ويعرض قيمة فحسب.
 - `return`: للحاسوب، ويتيح لك إرسال قيم من الدالة إلى أجزاء أخرى من شيفرتك. القيمة المُعادة الافتراضية في بايثون هي `None`، ولا يُنفَّذ شيء بعد عبارة `return`.
 
-### النطاق (Scope)
+### **Scope (النطاق)**
 
-- تُتابَع إسنادات المتغيّرات في جدول رموز (symbol table) أو إطار مكدّس (stack frame) يربط أسماء المتغيّرات بقيمها.
+- تُتابَع إسنادات المتغيّرات في **symbol table (جدول رموز)** أو **stack frame (إطار مكدّس)** يربط أسماء المتغيّرات بقيمها.
 - عند استدعاء دالة، يُنشأ إطار مكدّس جديد.
 - عند إعادة الدالة، يُزال إطار المكدّس أو يُتلف.
 - يقدّم Python Tutor تصورًا جيّدًا لذلك: https://pythontutor.com/.
 
-### الدالة معاملًا (Functions as a Parameter)
+### **Functions as a Parameter (الدالة معاملًا)**
 
 **مثال:**
 
@@ -93,12 +93,12 @@ print(calc(add, 2, 3))
 ### ملاحظات إضافية على الدوال
 
 - للدوال نوع خاص بها.
-- يمكن تمريرها كوسائط (arguments) إلى دوال أخرى.
+- يمكن **arguments (تمريرها كوسائط)** إلى دوال أخرى.
 - يمكن إرجاعها قيمةً من إجراء آخر.
 
-### دوال لامدا (Lambda Functions)
+### **Lambda Functions (دوال لامدا)**
 
-- طريقة مجهولة (anonymous) لكتابة دوال لا تكون مربوطة باسم محدّد.
+- **anonymous (طريقة مجهولة)** لكتابة دوال لا تكون مربوطة باسم محدّد.
 
 **مثلًا:**
 
@@ -107,23 +107,23 @@ y = lambda x: x + 5
 print(y(4))  # this prints 9 to the console
 ```
 
-### الصفوف (Tuples)
+### **Tuples (الصفوف)**
 
 - تسلسلات مرتّبة من الكائنات.
 - الصيغة: `my_tuple = (1, 2, "test", 4, "hello")`
 - يمكن أن تكون الكائنات من أي نوع.
-- وهي غير قابلة للتغيير (immutable) — أي لا يمكن تغييرها بعد إنشائها.
+- وهي غير **immutable (قابلة للتغيير)** — أي لا يمكن تغييرها بعد إنشائها.
 
-### القوائم (Lists)
+### **Lists (القوائم)**
 
 - تسلسل مرتّب من الكائنات.
 - الصيغة: `my_list = [1, 2, "test", 4, "hello"]`
 - يمكن أن تكون الكائنات من أي نوع.
-- وهي قابلة للتغيير (mutable) — أي يمكن تغييرها بعد إنشائها.
+- وهي **mutable (قابلة للتغيير)** — أي يمكن تغييرها بعد إنشائها.
 
 ### عمليات شائعة على القوائم والصفوف
 
-**الفهرسة (Indexing):**
+****Indexing (الفهرسة)**:**
 
 ```python
 my_list = [1, 2, "test", 4, "hello]
@@ -134,7 +134,7 @@ my_tuple = (1, 2, "test", 4)
 print(my_tuple[2])  # this prints test
 ```
 
-**التقطيع (Slicing):**
+****Slicing (التقطيع)**:**
 
 ```python
 my_list = [1, 2, "test", 4, "hello]
@@ -144,7 +144,7 @@ my_tuple = (1, 2, "test", 4)
 print(my_tuple[2:]). # this prints ("test", 4)
 ```
 
-**المرور على العناصر (Looping over elements):** يمكن كتابة شيفرة مشابهة للصفوف والقوائم معًا.
+**المرور **Looping over elements (على العناصر)**:** يمكن كتابة شيفرة مشابهة للصفوف والقوائم معًا.
 
 ```python
 my_list = [1, 2, "test", 4, "hello]
