@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            if (prefs && prefs.font === 'naskh') {
+              document.documentElement.dataset.readingFont = 'naskh';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link href="../../../../_app/immutable/entry/start.BsRvvPLL.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CT07dHOG.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/P_DYaUUy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.BcM-EvSX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.C4zolAt_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C1Nx8vKk.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CUgDBqTd.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BKUfY21e.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.fcVGhTio.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/0mR6k0ag.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات — التسلسل وإعادة التسلسل"/><!----><title>التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات | هندسة الخلفية من المبادئ الأولى</title>
+		<link href="../../../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/backend-first-principles">هندسة الخلفية من المبادئ الأولى</a> <span class="reader-bar__chapter">› التسلسل وإعادة التسلسل</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 7 من 10">7 / 10</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/backend-first-principles/routing/versioning">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/backend-first-principles/serialization/formats">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>خريطة الطريق إلى هندسة الخلفية</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/roadmap/index">خريطة هندسة الخلفية</a></li><li><a href="../../../../book/backend-first-principles/roadmap/request-lifecycle">رحلة الطلب داخل الخادم</a></li><li><a href="../../../../book/backend-first-principles/roadmap/running-in-production">النصف الثاني من الخريطة: التشغيل</a></li><!--]--></ul><h3>طريق مهندس الخلفية الحقيقي</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/path/index">طريق المهندس: ثلاث مراحل</a></li><!--]--></ul><h3>ما الخلفية وكيف تعمل ولماذا نحتاجها</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/what-is-backend/index">ما الخلفية، وكيف يصل إليها الطلب</a></li><li><a href="../../../../book/backend-first-principles/what-is-backend/why-frontends-need-one">لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية</a></li><!--]--></ul><h3>لماذا نتعلّم هندسة الخلفية من المبادئ الأولى</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/benefits/index">ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى</a></li><!--]--></ul><h3>فهم HTTP: من هنا تبدأ هندسة الخلفية</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/http/index">ما HTTP، وكيف تطوّر، وكيف تبدو رسائله</a></li><li><a href="../../../../book/backend-first-principles/http/headers-and-methods">الرؤوس والطرق ومعنى انعدام الأثر</a></li><li><a href="../../../../book/backend-first-principles/http/cors">الطريقة OPTIONS وتدفّق CORS</a></li><li><a href="../../../../book/backend-first-principles/http/status-codes">رموز حالة الردّ</a></li><li><a href="../../../../book/backend-first-principles/http/caching-and-the-wire">التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات</a></li><!--]--></ul><h3>ما التوجيه: كيف يجد الطلب طريقه</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/routing/index">التوجيه: كيف يصل الطلب إلى معالجه</a></li><li><a href="../../../../book/backend-first-principles/routing/query-and-nesting">معاملات الاستعلام والمسارات المتداخلة</a></li><li><a href="../../../../book/backend-first-principles/routing/versioning">نسخ المسار والتخلّص التدريجي، والمسار الجامع</a></li><!--]--></ul><h3 class="active-chapter">التسلسل وإعادة التسلسل</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/serialization/index" class="active">التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات</a></li><li><a href="../../../../book/backend-first-principles/serialization/formats">الصيغ النصية والثنائية، وقواعد JSON</a></li><li><a href="../../../../book/backend-first-principles/serialization/on-the-wire">التسلسل على الشبكة</a></li><!--]--></ul><h3>المصادقة والتصريح</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/auth/index">لماذا وُجدت المصادقة: من الأختام إلى كلمات المرور</a></li><li><a href="../../../../book/backend-first-principles/auth/sessions-and-jwt">HTTP بلا حالة، والجلسات، والرموز JWT</a></li><li><a href="../../../../book/backend-first-principles/auth/stateful-and-stateless">ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة</a></li><li><a href="../../../../book/backend-first-principles/auth/oauth">OAuth 2.0 والتصريح</a></li><!--]--></ul><h3>التحقق من البيانات وتحويلها</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/validation/index">أين تقع عملية التحقق في مسار الطلب</a></li><li><a href="../../../../book/backend-first-principles/validation/kinds">قيد قاعدة البيانات وحده لا يكفي</a></li><li><a href="../../../../book/backend-first-principles/validation/transformation">التحويل: من نصّ الطلب إلى نوع العمل</a></li><li><a href="../../../../book/backend-first-principles/validation/client-vs-server">تحقق الواجهة لطيف، وتحقق الخادم أمان</a></li><!--]--></ul><h3>المعالجات والخدمات والمستودعات والوسطاء وسياق الطلب</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/layers/index">ما يحدث داخل الخادم: دورة حياة الطلب</a></li><li><a href="../../../../book/backend-first-principles/layers/middlewares">البرمجيات الوسيطة: دوالّ بين المراحل</a></li><li><a href="../../../../book/backend-first-principles/layers/request-context">سياق الطلب: ذاكرة تعيش بقدر الطلب</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات</h1> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li><a href="#الطرفان-لا-يتكلمان-اللغة-نفسها">الطرفان لا يتكلمان اللغة نفسها</a></li><li><a href="#طبقات-الشبكة">طبقات الشبكة</a></li><li><a href="#الحل-معيار-مشترك">الحل: معيار مشترك</a></li><li><a href="#لماذا-http-في-هذه-السلسلة">لماذا HTTP في هذه السلسلة</a></li><li><a href="#المراجع">المراجع</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="الطرفان-لا-يتكلمان-اللغة-نفسها">الطرفان لا يتكلمان اللغة نفسها</h2>
+<p>يبدأ المؤلف بصورة نعرفها: عميل، متصفح أو تطبيق <code>JavaScript</code> بـ<code>React</code> أو <code>Angular</code> أو <code>Vue</code>، يخاطب خادمًا عبر الشبكة، بـ<code>HTTP</code> أو <code>gRPC</code> أو <code>WebSocket</code>. والعميل يرسل طلبًا فيه العنوان والرؤوس وجسم الطلب، والخادم يردّ بما يفهمه العميل.</p>
+<p>والسؤال الذي يبنى عليه الدرس: العميل هنا تطبيق <code>JavaScript</code>، والخادم مكتوب بـ<code>Rust</code>. و<code>JavaScript</code> لغة ديناميكية لا تُترجم، و<code>Rust</code> صارمة في الأنواع ومترجمة، وأنواع البيانات فيهما مختلفة تمامًا. فكيف يصل كائنٌ من الأولى إلى الثانية فتفهمه وتنفّذ عليه منطقها، ثم تردّ بما يفهمه الأول؟</p>
+<h2 id="طبقات-الشبكة">طبقات الشبكة</h2>
+<p>قبل الإجابة يعرّف المؤلف بنموذج الطبقات (<code>OSI</code>) على مستوى عالٍ: طبقة تطبيق في الأعلى، وطبقة فيزيائية في الأسفل، وبينهما طبقات، والعميل والخادم كلاهما يمرّ بها. ومن أراد التعمّق في الحزم والأطر فله موارد أفضل، فالخوض في ذلك خارج نطاق الدرس.</p>
+<p><img src="/arabic-cs-library/images/backend-first-principles/serialization--index--layers.jpg" alt="رسم المؤلف لطبقات الشبكة على السبورة"></p>
+<h2 id="الحل-معيار-مشترك">الحل: معيار مشترك</h2>
+<p>لو كُلّفت حلّ مشكلة جهازين في مكانين مختلفين يجب أن يتبادلا بيانات ويفهم كلٌّ منهما الأخرى، فالطريق الواضح أن تضع معيارًا مشتركًا: قواعد متّفق عليها، يرسل بها العميل ويستجيب بها الخادم.</p>
+<p>فيحوّل العميل بياناته من صيغة لغته إلى هذه الصيغة المشتركة ويرسلها، ويستقبل الخادم تلك الصيغة فيحوّلها إلى نوعه الخاص، مثل بنية في <code>Rust</code>، فيفهمها وينفّذ ما يلزم. وحين يردّ يحوّل نتيجته إلى الصيغة المشتركة نفسها، فيقرأها العميل ويحوّلها إلى <code>JavaScript</code> ويتصرّف.</p>
+<p>فالتسلسل وإعادة التسلسل، باختصار، تحويل البيانات من صيغةٍ إلى صيغة مشتركة وبالعكس، أثناء النقل أو أثناء التخزين، حتى تصير البيانات مستقلة عن المجال واللغة، فيفهمها كل من يستقبلها أيًا كانت لغته وبيئته.</p>
+<h2 id="لماذا-http-في-هذه-السلسلة">لماذا <code>HTTP</code> في هذه السلسلة</h2>
+<p>يلفت المؤلف إلى أن الخلفية مجال واسع وفيه مئات التقنيات، ولا يمكن الإحاطة بها كلها. فالسلسلة تختار الأكثر استعمالًا: في النقل تختار <code>HTTP</code> لأن واجهات <code>REST</code> ما زالت الوسيلة الأشهر بين العملاء والخوادم، وفي قواعد البيانات تختار <code>Postgres</code>، وفي صيغ التسلسل تختار <code>JSON</code>. ومن أتقن هذه البداية تعلّم البقية في طريقه.</p>
+<h2 id="المراجع">المراجع</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=vzg90tY3uM0&amp;t=0s">الفيديو على يوتيوب</a></li>
+<li><a href="https://www.json.org/json-en.html">مقدمة إلى JSON</a></li>
+</ul>
+<!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/backend-first-principles/routing/versioning"><span class="prev-next__label">السابق</span> <span class="prev-next__title">نسخ المسار والتخلّص التدريجي، والمسار الجامع</span></a><!--]--> <!--[0--><a href="../../../../book/backend-first-principles/serialization/formats"><span class="prev-next__label">التالي</span> <span class="prev-next__title">الصيغ النصية والثنائية، وقواعد JSON</span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_n0ye56 = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.BsRvvPLL.js"),
+						import("../../../../_app/immutable/entry/app.BcM-EvSX.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
