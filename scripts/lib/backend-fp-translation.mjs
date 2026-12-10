@@ -23,6 +23,7 @@ import {
   stagedPages,
   untranslatedLines,
   withoutCodeFences,
+  withoutDestinations,
 } from './translation-rules.mjs';
 
 export {
@@ -36,6 +37,7 @@ export {
   stagedPages,
   untranslatedLines,
   withoutCodeFences,
+  withoutDestinations,
 };
 
 export const BOOK_ID = 'backend-first-principles';
@@ -84,7 +86,7 @@ const titleWords = (title) =>
 export const latinDrift = (markdown, extraAllowed = []) => {
   const allowed = new Set([...ALLOWED_LATIN, ...extraAllowed.map((word) => word.toLowerCase())]);
   const found = [];
-  for (const line of withoutCodeFences(markdown).split('\n')) {
+  for (const line of withoutDestinations(withoutCodeFences(markdown)).split('\n')) {
     if (!ARABIC_LETTER.test(line)) continue;
     const words = line
       .split(/[^\p{L}\p{N}'’-]+/u)
@@ -184,7 +186,7 @@ export const validateLesson = (key, translation, { root, entry }) => {
   if (latinRun > 20) problems.push(`${key}: ${latinRun} Latin words in a row outside code`);
   for (const line of untranslatedLines(body)) problems.push(`${key}: untranslated line — ${line.slice(0, 80)}`);
   for (const leak of leakedText(body)) problems.push(`${key}: leaked text — ${leak}`);
-  for (const drift of latinDrift(body, titleWords(entry.lesson.titleEn))) problems.push(`${key}: Latin drift — ${drift}`);
+  for (const drift of latinDrift(body, [...titleWords(entry.lesson.titleEn), ...titleWords(entry.video.titleEn)])) problems.push(`${key}: Latin drift — ${drift}`);
 
   return problems;
 };
