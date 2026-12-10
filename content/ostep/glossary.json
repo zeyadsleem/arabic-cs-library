@@ -749,6 +749,12 @@
       "firstSection": "18.2"
     },
     {
+      "en": "page-fault handler",
+      "ar": "معالج خطأ الصفحة",
+      "firstPage": "vm-beyondphys--index",
+      "firstSection": "21.3"
+    },
+    {
       "en": "page-table base register (PTBR)",
       "ar": "سجل قاعدة جدول الصفحات",
       "firstPage": "vm-paging--index",
@@ -1145,6 +1151,12 @@
       "firstSection": "2.4"
     },
     {
+      "en": "solid-state storage",
+      "ar": "قرص الحالة الصلبة",
+      "firstPage": "vm-beyondphys--index",
+      "firstSection": "21"
+    },
+    {
       "en": "space sharing",
       "ar": "المشاركة المكانية",
       "firstPage": "cpu-intro--index",
@@ -1209,6 +1221,12 @@
       "ar": "المستخدم الخارق",
       "firstPage": "cpu-api--index",
       "firstSection": "5.6"
+    },
+    {
+      "en": "swap space",
+      "ar": "مساحة التبديل",
+      "firstPage": "vm-beyondphys--index",
+      "firstSection": "21.1"
     },
     {
       "en": "swapping",
