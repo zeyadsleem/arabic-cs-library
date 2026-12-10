@@ -186,7 +186,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 وكما ذُكر أعلاه، فكلمات المرور هي أكثر طرق المصادقة شيوعًا في تحديد ما إذا كان يمكن إسناد process إلى أحد هؤلاء المستخدمين غير البشريين. لكن أحيانًا لا تُطلب مصادقة للـ user غير البشري على الإطلاق. بل يُمنح مستخدمون آخرون معيّنون (مثل مديري النظام الموثوقين) حقّ إسناد هويات جديدة إلى الـ processes التي ينشئونها، دون تقديم أي معلومات مصادقة أخرى غير معلوماتهم الخاصة. وفي Linux وغيره من أنظمة Unix، يوفّر الأمر sudo هذه القدرة. فمثلًا، إن كتبت ما يلي: `sudo -u webserver apache2`
 
-وهذا يدلّ على أن program apache2 ينبغي أن يبدأ تحت هوية webserver، لا تحت هوية مَن شغّل أمر sudo. وقد يتطلّب هذا الأمر من الـ user الذي يشغّله أن يقدّم بيانات اعتماد المصادقة الخاصة به (لمزيد من اليقين بأن الطالب هو حقًا الـ user ذو الامتياز، لا زائر عشوائي يصل إلى الحاسوب أثناء استراحة قهوة الـ user ذي الامتياز)، لكنه لن يتطلّب معلومات مصادقة مرتبطة بـwebserver. وأي processes فرعية ينشئها apache2 سترث بالطبع هوية webserver. وسنقول المزيد عن sudo في فصل التحكّم في الوصول.
+وهذا يدلّ على أن program apache2 ينبغي أن يبدأ تحت هوية webserver، لا تحت هوية مَن شغّل أمر sudo. وقد يتطلّب هذا الأمر من الـ user الذي يشغّله أن يقدّم بيانات اعتماد المصادقة الخاصة به (لمزيد من اليقين بأن الطالب هو حقًا الـ user ذو الامتياز، لا زائر عشوائي يصل إلى الحاسوب أثناء استراحة قهوة الـ user ذي الامتياز)، لكنه لن يتطلّب معلومات مصادقة مرتبطة بـ webserver. وأي processes فرعية ينشئها apache2 سترث بالطبع هوية webserver. وسنقول المزيد عن sudo في فصل التحكّم في الوصول.
 
 > **Aside: Other Authentication Possibilities (استطراد: إمكانات مصادقة أخرى)**
 >
@@ -204,23 +204,23 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ## References (المراجع)
 
-> [B+09] «The road from Panama to Keccak via RadioGatun» لـGuido Bertoni وJoan Daemen وMichael Peeters وGilles Van Assche. المؤلفون الذين طوّروا SHA-3. للحصول على نسخة أسهل قراءة، جرّب صفحة Wikipedia عن SHA-3 أولًا. وستتعلّم هناك عن «بنية الإسفنج» (sponge construction)، التي لها علاقة فعلًا بدوال التجزئة التشفيرية، لا بتنظيف مطبخك.
+> [B+09] «The road from Panama to Keccak via RadioGatun» لـ Guido Bertoni وJoan Daemen وMichael Peeters وGilles Van Assche. المؤلفون الذين طوّروا SHA-3. للحصول على نسخة أسهل قراءة، جرّب صفحة Wikipedia عن SHA-3 أولًا. وستتعلّم هناك عن «بنية الإسفنج» (sponge construction)، التي لها علاقة فعلًا بدوال التجزئة التشفيرية، لا بتنظيف مطبخك.
 
-> [C100] «Letter of recommendation to Tiberius Claudius Hermeros» لـCeler the Architect. نحو سنة 100 ميلادية. قدّمت هذه الرسالة عبدًا إلى الوكيل الإمبراطوري، فوفّرت بذلك للوكيل المذكور دليلًا على أن العبد هو مَن يزعم أنه هو. اقرأ الترجمة على الموقع التالي: http://papyri.info/ddbdp/c.ep.lat;;81.
+> [C100] «Letter of recommendation to Tiberius Claudius Hermeros» لـ Celer the Architect. نحو سنة 100 ميلادية. قدّمت هذه الرسالة عبدًا إلى الوكيل الإمبراطوري، فوفّرت بذلك للوكيل المذكور دليلًا على أن العبد هو مَن يزعم أنه هو. اقرأ الترجمة على الموقع التالي: http://papyri.info/ddbdp/c.ep.lat;;81.
 
-> [G13] «Anatomy of a hack: even your 'complicated' password is easy to crack» لـDan Goodin. http://www.wired.co.uk/article/password-cracking، مايو 2013. وصف لكيفية استخدام ثلاثة خبراء هجمات القاموس لتخمين عدد كبير من كلمات المرور الحقيقية، بنجاح بلغ 90%.
+> [G13] «Anatomy of a hack: even your 'complicated' password is easy to crack» لـ Dan Goodin. http://www.wired.co.uk/article/password-cracking، مايو 2013. وصف لكيفية استخدام ثلاثة خبراء هجمات القاموس لتخمين عدد كبير من كلمات المرور الحقيقية، بنجاح بلغ 90%.
 
 > [JB-500] «Judges 12, verses 5-6» من الكتاب المقدّس، نحو القرن الخامس قبل الميلاد. مثال مبكّر على استخدام القياسات الحيوية. وكان للفشل في هذه المصادقة عواقب وخيمة، إذ قتل الجلعاديون مَن لم ينطقوا الكلمة نطقًا صحيحًا، وعددهم نحو 42000 بحسب سفر القضاة.
 
-> [KA16] «VK.com Hacked! 100 Million Clear Text Passwords Leaked Online» لـSwati Khandelwal. http://thehackernews.com/2016/06/vk-com-data-breach.html. أحد تقارير كثيرة عن كلمات مرور مسروقة مخزّنة في صورة نص صريح.
+> [KA16] «VK.com Hacked! 100 Million Clear Text Passwords Leaked Online» لـ Swati Khandelwal. http://thehackernews.com/2016/06/vk-com-data-breach.html. أحد تقارير كثيرة عن كلمات مرور مسروقة مخزّنة في صورة نص صريح.
 
-> [MT79] «Password Security: A Case History» لـRobert Morris وKen Thompson. Communications of the ACM، المجلد 22، العدد 11، 1979. وصف لاستخدام كلمات المرور في أنظمة Unix المبكّرة. ويتحدّث أيضًا عن عيوب كلمات المرور منذ أكثر من عقد سابق، في نظام CTSS. وكان أول ورقة تناقش تقنية تمليح كلمات المرور.
+> [MT79] «Password Security: A Case History» لـ Robert Morris وKen Thompson. Communications of the ACM، المجلد 22، العدد 11، 1979. وصف لاستخدام كلمات المرور في أنظمة Unix المبكّرة. ويتحدّث أيضًا عن عيوب كلمات المرور منذ أكثر من عقد سابق، في نظام CTSS. وكان أول ورقة تناقش تقنية تمليح كلمات المرور.
 
-> [M+02] «Impact of Artificial "Gummy" Fingers on Fingerprint Systems» لـTsutomu Matsumoto وHiroyuki Matsumoto وKoji Yamada وSatoshi Hoshino. SPIE Vol. #4677، يناير 2003. وفي هذه الحالة، أظهر الباحثون مدى سهولة خداع آلات قراءة بصمات الأصابع التجارية.
+> [M+02] «Impact of Artificial "Gummy" Fingers on Fingerprint Systems» لـ Tsutomu Matsumoto وHiroyuki Matsumoto وKoji Yamada وSatoshi Hoshino. SPIE Vol. #4677، يناير 2003. وفي هذه الحالة، أظهر الباحثون مدى سهولة خداع آلات قراءة بصمات الأصابع التجارية.
 
-> [P-46] «The Histories» لـPolybius. نحو 146 قبل الميلاد. تاريخ الجمهورية الرومانية حتى 146 قبل الميلاد. ويقدّم بوليبيوس قدرًا معقولًا من التفاصيل لا عن كيفية استخدام الجيش الروماني كلمات الحراسة للمصادقة على نفسه فحسب، بل عن كيفية توزيعها حيث يحتاج إليها، وهو عنصر لا يزال جوهريًا في استخدام كلمات المرور.
+> [P-46] «The Histories» لـ Polybius. نحو 146 قبل الميلاد. تاريخ الجمهورية الرومانية حتى 146 قبل الميلاد. ويقدّم بوليبيوس قدرًا معقولًا من التفاصيل لا عن كيفية استخدام الجيش الروماني كلمات الحراسة للمصادقة على نفسه فحسب، بل عن كيفية توزيعها حيث يحتاج إليها، وهو عنصر لا يزال جوهريًا في استخدام كلمات المرور.
 
-> [TR78] «On the Extraordinary: An Attempt at Clarification» لـMarcello Truzzi. Zetetic Scholar، المجلد 1، العدد 1، ص 11، 1978. كان تروتزي باحثًا حقّق في مزاعم متنوّعة من العلوم الزائفة والخوارق. وهو غير معتاد في هذه الصحبة لأنه أصرّ على أن المرء يجب أن يحقّق في مثل هذه المزاعم فعلًا قبل رفضها، لا أن يفترض ببساطة أنها باطلة لأنها تخالف الأرثوذكسية العلمية.
+> [TR78] «On the Extraordinary: An Attempt at Clarification» لـ Marcello Truzzi. Zetetic Scholar، المجلد 1، العدد 1، ص 11، 1978. كان تروتزي باحثًا حقّق في مزاعم متنوّعة من العلوم الزائفة والخوارق. وهو غير معتاد في هذه الصحبة لأنه أصرّ على أن المرء يجب أن يحقّق في مثل هذه المزاعم فعلًا قبل رفضها، لا أن يفترض ببساطة أنها باطلة لأنها تخالف الأرثوذكسية العلمية.
 
 [^1]: تحميل آخر من تحميلات علوم الحاسب لكلمة «object». فهي هنا لا تشير إلى «البرمجة الكائنية» (object oriented)، بل إلى المفهوم الأعمّ لمورد محدّد له حدود وسلوكيات، مثل ملف أو قناة IPC.
 

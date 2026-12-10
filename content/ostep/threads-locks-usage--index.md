@@ -158,27 +158,27 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 >
 > حين تبني بنية بيانات متزامنة، ابدأ بأبسط مقاربة، وهي إضافة قفل واحد كبير لتوفير وصول متزامن. وفعل ذلك يُرجَّح أن ينتج قفلًا صحيحًا؛ فإن وجدت بعد ذلك أنه يعاني مشكلات الأداء، أمكنك أن تصقله، فلا تجعله سريعًا إلا إن لزم. وكما قال كنوث قولته الشهيرة: «التحسين المبكر أصل الشرور كلها.»
 >
-> وقد استخدمت أنظمة تشغيل كثيرة قفلًا واحدًا حين انتقلت أول مرة إلى المعالجات المتعددة، منها Sun OS ولينكس. وفي الأخير كان لهذا القفل اسم حتى، هو قفل النواة الكبير (BKL). ولسنوات كثيرة كانت هذه المقاربة البسيطة مقاربة جيدة، لكن حين صارت الأنظمة متعددة المعالجات هي القاعدة، صار السماح بخيط نشط واحد فقط في النواة في المرة الواحدة عنق زجاجة في الأداء. ومن ثمّ آن الأوان أخيرًا لإضافة تحسين التزامن إلى هذه الأنظمة. وفي لينكس اتُّخذت المقاربة الأكثر مباشرة: استبدال قفل واحد بأقفال كثيرة. وفي Sun اتُّخذ قرار أكثر جذرية: بناء نظام تشغيل جديد كليًا، يُعرف بـSolaris، يدمج التزامن دمجًا أكثر جوهرية من اليوم الأول. اقرأ كتابَي نواة لينكس وSolaris لمزيد من المعلومات عن هذين النظامين الساحرين [BC05, MM00].
+> وقد استخدمت أنظمة تشغيل كثيرة قفلًا واحدًا حين انتقلت أول مرة إلى المعالجات المتعددة، منها Sun OS ولينكس. وفي الأخير كان لهذا القفل اسم حتى، هو قفل النواة الكبير (BKL). ولسنوات كثيرة كانت هذه المقاربة البسيطة مقاربة جيدة، لكن حين صارت الأنظمة متعددة المعالجات هي القاعدة، صار السماح بخيط نشط واحد فقط في النواة في المرة الواحدة عنق زجاجة في الأداء. ومن ثمّ آن الأوان أخيرًا لإضافة تحسين التزامن إلى هذه الأنظمة. وفي لينكس اتُّخذت المقاربة الأكثر مباشرة: استبدال قفل واحد بأقفال كثيرة. وفي Sun اتُّخذ قرار أكثر جذرية: بناء نظام تشغيل جديد كليًا، يُعرف بـ Solaris، يدمج التزامن دمجًا أكثر جوهرية من اليوم الأول. اقرأ كتابَي نواة لينكس وSolaris لمزيد من المعلومات عن هذين النظامين الساحرين [BC05, MM00].
 
 ## References (المراجع)
 
-> [B+10] «An Analysis of Linux Scalability to Many Cores» لـSilas Boyd-Wickizer وAustin T. Clements وYandong Mao وAleksey Pesterev وM. Frans Kaashoek وRobert Morris وNickolai Zeldovich. OSDI '10، فانكوفر، كندا، أكتوبر 2010. دراسة رائعة لكيفية أداء لينكس على الأجهزة متعددة الأنوية، مع بعض الحلول البسيطة. تتضمن عدّادًا «مُهملًا» أنيقًا يحل أحد أشكال مشكلة العدّ القابل للتوسّع.
+> [B+10] «An Analysis of Linux Scalability to Many Cores» لـ Silas Boyd-Wickizer وAustin T. Clements وYandong Mao وAleksey Pesterev وM. Frans Kaashoek وRobert Morris وNickolai Zeldovich. OSDI '10، فانكوفر، كندا، أكتوبر 2010. دراسة رائعة لكيفية أداء لينكس على الأجهزة متعددة الأنوية، مع بعض الحلول البسيطة. تتضمن عدّادًا «مُهملًا» أنيقًا يحل أحد أشكال مشكلة العدّ القابل للتوسّع.
 
-> [BH73] «Operating System Principles» لـPer Brinch Hansen. Prentice-Hall، 1973. متاح: http://portal.acm.org/citation.cfm?id=540365. من أوائل كتب أنظمة التشغيل؛ ومتقدّم على عصره بالتأكيد. قدّم المراقبات كبدائية تزامن.
+> [BH73] «Operating System Principles» لـ Per Brinch Hansen. Prentice-Hall، 1973. متاح: http://portal.acm.org/citation.cfm?id=540365. من أوائل كتب أنظمة التشغيل؛ ومتقدّم على عصره بالتأكيد. قدّم المراقبات كبدائية تزامن.
 
-> [BC05] «Understanding the Linux Kernel (Third Edition)» لـDaniel P. Bovet وMarco Cesati. O'Reilly Media، نوفمبر 2005. الكتاب الكلاسيكي عن نواة لينكس. عليك أن تقرأه.
+> [BC05] «Understanding the Linux Kernel (Third Edition)» لـ Daniel P. Bovet وMarco Cesati. O'Reilly Media، نوفمبر 2005. الكتاب الكلاسيكي عن نواة لينكس. عليك أن تقرأه.
 
-> [C06] «The Search For Fast, Scalable Counters» لـJonathan Corbet. 1 فبراير 2006. متاح: https://lwn.net/Articles/170003. لدى LWN مقالات رائعة كثيرة عن أحدث ما في لينكس. وهذا المقال وصف قصير للعدّ التقريبي القابل للتوسّع؛ اقرأه وغيره لتتعلّم المزيد عن أحدث ما في لينكس.
+> [C06] «The Search For Fast, Scalable Counters» لـ Jonathan Corbet. 1 فبراير 2006. متاح: https://lwn.net/Articles/170003. لدى LWN مقالات رائعة كثيرة عن أحدث ما في لينكس. وهذا المقال وصف قصير للعدّ التقريبي القابل للتوسّع؛ اقرأه وغيره لتتعلّم المزيد عن أحدث ما في لينكس.
 
-> [L+13] «A Study of Linux File System Evolution» لـLanyue Lu وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau وShan Lu. FAST '13، سان خوسيه، كاليفورنيا، فبراير 2013. ورقتنا التي تدرس كل رقعة طُبّقت على أنظمة ملفات لينكس على مدى قرابة عقد. فيها نتائج ممتعة كثيرة؛ اقرأها لترى! غير أن العمل كان مؤلمًا في أدائه؛ فقد كان على طالب الدراسات العليا المسكين، لانيوي لو، أن ينظر في كل رقعة بيده ليفهم ما فعلته.
+> [L+13] «A Study of Linux File System Evolution» لـ Lanyue Lu وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau وShan Lu. FAST '13، سان خوسيه، كاليفورنيا، فبراير 2013. ورقتنا التي تدرس كل رقعة طُبّقت على أنظمة ملفات لينكس على مدى قرابة عقد. فيها نتائج ممتعة كثيرة؛ اقرأها لترى! غير أن العمل كان مؤلمًا في أدائه؛ فقد كان على طالب الدراسات العليا المسكين، لانيوي لو، أن ينظر في كل رقعة بيده ليفهم ما فعلته.
 
-> [MS98] «Nonblocking Algorithms and Preemption-safe Locking on Multiprogrammed Shared-memory Multiprocessors» لـM. Michael وM. Scott. Journal of Parallel and Distributed Computing، المجلد 51، العدد 1، 1998. كان البروفيسور سكوت وطلابه في مقدمة خوارزميات التزامن وبنى البيانات المتزامنة سنوات كثيرة؛ تفقّد صفحته على الويب أو أوراقه الكثيرة أو كتبه لتعرف المزيد.
+> [MS98] «Nonblocking Algorithms and Preemption-safe Locking on Multiprogrammed Shared-memory Multiprocessors» لـ M. Michael وM. Scott. Journal of Parallel and Distributed Computing، المجلد 51، العدد 1، 1998. كان البروفيسور سكوت وطلابه في مقدمة خوارزميات التزامن وبنى البيانات المتزامنة سنوات كثيرة؛ تفقّد صفحته على الويب أو أوراقه الكثيرة أو كتبه لتعرف المزيد.
 
-> [MS04] «Concurrent Data Structures» لـMark Moir وNir Shavit. في Handbook of Data Structures and Applications (بتحرير D. Metha وS.Sahni). Chapman and Hall/CRC Press، 2004. متاح: www.ostep.org/Citations/concurrent.pdf. مرجع قصير لكنه شامل نسبيًا في بنى البيانات المتزامنة. ومع أنه يفتقد بعض أحدث الأعمال في المجال (بسبب قدمه)، فإنه يبقى مرجعًا نافعًا نفعًا لا يُصدَّق.
+> [MS04] «Concurrent Data Structures» لـ Mark Moir وNir Shavit. في Handbook of Data Structures and Applications (بتحرير D. Metha وS.Sahni). Chapman and Hall/CRC Press، 2004. متاح: www.ostep.org/Citations/concurrent.pdf. مرجع قصير لكنه شامل نسبيًا في بنى البيانات المتزامنة. ومع أنه يفتقد بعض أحدث الأعمال في المجال (بسبب قدمه)، فإنه يبقى مرجعًا نافعًا نفعًا لا يُصدَّق.
 
-> [MM00] «Solaris Internals: Core Kernel Architecture» لـJim Mauro وRichard McDougall. Prentice Hall، أكتوبر 2000. كتاب Solaris. عليك أن تقرأه أيضًا، إن أردت أن تتعلّم شيئًا غير لينكس.
+> [MM00] «Solaris Internals: Core Kernel Architecture» لـ Jim Mauro وRichard McDougall. Prentice Hall، أكتوبر 2000. كتاب Solaris. عليك أن تقرأه أيضًا، إن أردت أن تتعلّم شيئًا غير لينكس.
 
-> [S+11] «Making the Common Case the Only Case with Anticipatory Memory Allocation» لـSwaminathan Sundararaman وYupu Zhang وSriram Subramanian وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. FAST '11، سان خوسيه، كاليفورنيا، فبراير 2011. عملنا على إزالة استدعاءات التخصيص القابلة للفشل من مسارات شيفرة النواة. فبتخصيص كل الذاكرة التي قد تلزم قبل أداء أي عمل، نتجنّب الفشل في عمق مكدّس التخزين.
+> [S+11] «Making the Common Case the Only Case with Anticipatory Memory Allocation» لـ Swaminathan Sundararaman وYupu Zhang وSriram Subramanian وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. FAST '11، سان خوسيه، كاليفورنيا، فبراير 2011. عملنا على إزالة استدعاءات التخصيص القابلة للفشل من مسارات شيفرة النواة. فبتخصيص كل الذاكرة التي قد تلزم قبل أداء أي عمل، نتجنّب الفشل في عمق مكدّس التخزين.
 
 ## Homework (Code) (الواجب: شيفرة)
 

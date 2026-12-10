@@ -112,25 +112,25 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 > [BH70] «The Nucleus of a Multiprogramming System» لبير برينك هانسن. Communications of the ACM، المجلّد 13، العدد 4، أبريل 1970. أول ورقة تقترح أن يكون نظام التشغيل، أو النواة، ركيزة صغيرة ومرنة لبناء أنظمة تشغيل مخصّصة؛ وقد عاد هذا الموضوع في تاريخ بحوث أنظمة التشغيل كلّه.
 
-> [CV65] «Introduction and Overview of the Multics System» لـF. J. Corbato وV. A. Vyssotsky. مؤتمر الحاسوب المشترك الخريفي، 1965. ورقة Multics مبكّرة رائعة. وهنا الاقتباس العظيم عن مشاركة الزمن: «نشأ الحافز إلى مشاركة الزمن أولًا عند المبرمجين المحترفين، بسبب إحباطهم الدائم في تصحيح البرامج في منشآت المعالجة بالدفعات. ومن ثمّ كان الهدف الأصلي أن تُشارك أزمنة الحواسيب للسماح بوصول متزامن من أشخاص عدة، مع إعطاء كل واحد منهم وهم أن الآلة كلها تحت تصرّفه.»
+> [CV65] «Introduction and Overview of the Multics System» لـ F. J. Corbato وV. A. Vyssotsky. مؤتمر الحاسوب المشترك الخريفي، 1965. ورقة Multics مبكّرة رائعة. وهنا الاقتباس العظيم عن مشاركة الزمن: «نشأ الحافز إلى مشاركة الزمن أولًا عند المبرمجين المحترفين، بسبب إحباطهم الدائم في تصحيح البرامج في منشآت المعالجة بالدفعات. ومن ثمّ كان الهدف الأصلي أن تُشارك أزمنة الحواسيب للسماح بوصول متزامن من أشخاص عدة، مع إعطاء كل واحد منهم وهم أن الآلة كلها تحت تصرّفه.»
 
 > [DV66] «Programming Semantics for Multiprogrammed Computations» لجاك ب. دينيس وإيرل ك. ڤان هورن. Communications of the ACM، المجلّد 9، العدد 3، مارس 1966. ورقة مبكّرة (لكنها ليست الأولى) عن البرمجة المتعددة.
 
-> [L60] «Man-Computer Symbiosis» لـJ. C. R. Licklider. IRE Transactions on Human Factors in Electronics، HFE-1:1، مارس 1960. ورقة طريفة عن كيفية دخول الحواسيب والناس في عصر من التكافل؛ إنها سابقة لزمنها بوضوح، لكنها قراءة بديعة مع ذلك.
+> [L60] «Man-Computer Symbiosis» لـ J. C. R. Licklider. IRE Transactions on Human Factors in Electronics، HFE-1:1، مارس 1960. ورقة طريفة عن كيفية دخول الحواسيب والناس في عصر من التكافل؛ إنها سابقة لزمنها بوضوح، لكنها قراءة بديعة مع ذلك.
 
-> [M62] «Time-Sharing Computer Systems» لـJ. McCarthy. Management and the Computer of the Future، MIT Press، كامبريدج، ماساتشوستس، 1962. وهي على الأرجح أولى أوراق مكارثي المسجّلة عن مشاركة الزمن. وفي ورقة أخرى [M83] يزعم أنه كان يفكّر في الفكرة منذ 1957. وقد ترك مكارثي مجال الأنظمة ليصبح عملاقًا في الذكاء الاصطناعي في ستانفورد، بما في ذلك إنشاء لغة البرمجة LISP. انظر صفحته الرئيسية لمزيد من المعلومات: http://www-formal.stanford.edu/jmc/
+> [M62] «Time-Sharing Computer Systems» لـ J. McCarthy. Management and the Computer of the Future، MIT Press، كامبريدج، ماساتشوستس، 1962. وهي على الأرجح أولى أوراق مكارثي المسجّلة عن مشاركة الزمن. وفي ورقة أخرى [M83] يزعم أنه كان يفكّر في الفكرة منذ 1957. وقد ترك مكارثي مجال الأنظمة ليصبح عملاقًا في الذكاء الاصطناعي في ستانفورد، بما في ذلك إنشاء لغة البرمجة LISP. انظر صفحته الرئيسية لمزيد من المعلومات: http://www-formal.stanford.edu/jmc/
 
-> [M+63] «A Time-Sharing Debugging System for a Small Computer» لـJ. McCarthy وS. Boilen وE. Fredkin وJ. C. R. Licklider. AFIPS '63 (الربيع)، نيويورك، مايو 1963. مثال مبكّر عظيم لنظام كان يبدّل ذاكرة البرنامج إلى «الأسطوانة» حين لا يكون البرنامج قيد التشغيل، ثم يعيدها إلى ذاكرة «النواة المغناطيسية» حين يحين تشغيله.
+> [M+63] «A Time-Sharing Debugging System for a Small Computer» لـ J. McCarthy وS. Boilen وE. Fredkin وJ. C. R. Licklider. AFIPS '63 (الربيع)، نيويورك، مايو 1963. مثال مبكّر عظيم لنظام كان يبدّل ذاكرة البرنامج إلى «الأسطوانة» حين لا يكون البرنامج قيد التشغيل، ثم يعيدها إلى ذاكرة «النواة المغناطيسية» حين يحين تشغيله.
 
 > [M83] «Reminiscences on the History of Time Sharing» لجون مكارثي. 1983. متاح على: http://www-formal.stanford.edu/jmc/history/timesharing/timesharing.html. ملاحظة تاريخية بديعة عن مصدر فكرة مشاركة الزمن، وفيها بعض التشكيك في الذين ينسبون عمل ستراتشي [S59] إلى الريادة في هذا المجال.
 
-> [NS07] «Valgrind: A Framework for Heavyweight Dynamic Binary Instrumentation» لـN. Nethercote وJ. Seward. PLDI 2007، سان دييغو، كاليفورنيا، يونيو 2007. Valgrind برنامج منقذ لمن يستعملون لغات غير آمنة مثل C. اقرأ هذه الورقة لتتعلّم تقنياته الرائعة في تجهيز الشيفرة الثنائية — إنها مبهرة حقًا.
+> [NS07] «Valgrind: A Framework for Heavyweight Dynamic Binary Instrumentation» لـ N. Nethercote وJ. Seward. PLDI 2007، سان دييغو، كاليفورنيا، يونيو 2007. Valgrind برنامج منقذ لمن يستعملون لغات غير آمنة مثل C. اقرأ هذه الورقة لتتعلّم تقنياته الرائعة في تجهيز الشيفرة الثنائية — إنها مبهرة حقًا.
 
-> [R+89] «Mach: A System Software kernel» لـR. Rashid وD. Julin وD. Orr وR. Sanzi وR. Baron وA. Forin وD. Golub وM. Jones. COMPCON '89، فبراير 1989. ومع أنه ليس أول مشروع في النوى الدقيقة بالمعنى الدقيق، فإن مشروع Mach في جامعة كارنيغي ميلون كان معروفًا ومؤثّرًا؛ وهو ما يزال حيًّا اليوم في أعماق نظام Mac OS X.
+> [R+89] «Mach: A System Software kernel» لـ R. Rashid وD. Julin وD. Orr وR. Sanzi وR. Baron وA. Forin وD. Golub وM. Jones. COMPCON '89، فبراير 1989. ومع أنه ليس أول مشروع في النوى الدقيقة بالمعنى الدقيق، فإن مشروع Mach في جامعة كارنيغي ميلون كان معروفًا ومؤثّرًا؛ وهو ما يزال حيًّا اليوم في أعماق نظام Mac OS X.
 
-> [S59] «Time Sharing in Large Fast Computers» لـC. Strachey. وقائع المؤتمر الدولي لمعالجة المعلومات، اليونسكو، يونيو 1959. من أوائل المراجع عن مشاركة الزمن.
+> [S59] «Time Sharing in Large Fast Computers» لـ C. Strachey. وقائع المؤتمر الدولي لمعالجة المعلومات، اليونسكو، يونيو 1959. من أوائل المراجع عن مشاركة الزمن.
 
-> [S+03] «Improving the Reliability of Commodity Operating Systems» لـM. M. Swift وB. N. Bershad وH. M. Levy. SOSP '03. أول ورقة تبيّن كيف يمكن للتفكير الشبيه بالنوى الدقيقة أن يحسّن وثوقية أنظمة التشغيل.
+> [S+03] «Improving the Reliability of Commodity Operating Systems» لـ M. M. Swift وB. N. Bershad وH. M. Levy. SOSP '03. أول ورقة تبيّن كيف يمكن للتفكير الشبيه بالنوى الدقيقة أن يحسّن وثوقية أنظمة التشغيل.
 
 ## Homework (Code) (الواجب: شيفرة)
 

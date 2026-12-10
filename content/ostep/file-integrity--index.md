@@ -16,7 +16,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ## 45.1 Disk Failure Modes (أنماط أعطال الأقراص)
 
-كما تعلّمت في الفصل الخاص بـRAID، فإن الأقراص ليست كاملة، وقد تفشل (أحيانًا). ففي أنظمة RAID المبكرة كان نموذج العطل بسيطًا جدًا: إمّا أن الـ **disk (القرص)** كله يعمل، أو أنه يفشل فشلًا كاملًا، ويكون كشف عطل كهذا مباشرًا. ونموذج العطل هذا، أي نموذج التوقف بالفشل، يجعل بناء RAID بسيطًا نسبيًا [S90].
+كما تعلّمت في الفصل الخاص بـ RAID، فإن الأقراص ليست كاملة، وقد تفشل (أحيانًا). ففي أنظمة RAID المبكرة كان نموذج العطل بسيطًا جدًا: إمّا أن الـ **disk (القرص)** كله يعمل، أو أنه يفشل فشلًا كاملًا، ويكون كشف عطل كهذا مباشرًا. ونموذج العطل هذا، أي نموذج التوقف بالفشل، يجعل بناء RAID بسيطًا نسبيًا [S90].
 
 لكن ما لم تتعلّمه هو كل أنماط الأعطال الأخرى التي تُظهرها الأقراص الحديثة. وتحديدًا، وكما درس بيرافاسوندارام وغيره بتفصيل كبير [B+07, B+08]، فإن الأقراص الحديثة تبدو أحيانًا عاملة في معظمها لكنها تجد صعوبة في الوصول بنجاح إلى كتلة أو أكثر. وتحديدًا، ثمة نوعان شائعان من أعطال الكتلة الواحدة جديران بالاعتبار: أخطاء القطاعات الكامنة والتلف في الكتل. وسنناقش كلًّا منهما بمزيد من التفصيل الآن.
 
@@ -232,31 +232,31 @@ Disk 0                       D0   C[D1]             D1    C[D2]             D2
 
 ## References (المراجع)
 
-> [B+07] «An Analysis of Latent Sector Errors in Disk Drives» لـL. Bairavasundaram وG. Goodson وS. Pasupathy وJ. Schindler. SIGMETRICS '07، سان دييغو، كاليفورنيا. أول ورقة تدرس أخطاء القطاعات الكامنة بتفصيل. وقد نالت الورقة أيضًا جائزة كينيث ك. سيفيك للورقة الطلابية المتميّزة، المسماة على اسم باحث لامع ورجل رائع رحل مبكرًا. وليري أتباع OSTEP أنه ممكن الانتقال من الولايات المتحدة إلى كندا، غنّى لنا كين مرة النشيد الوطني الكندي واقفًا في وسط مطعم. اخترنا الولايات المتحدة، لكننا حصلنا على هذه الذكرى.
+> [B+07] «An Analysis of Latent Sector Errors in Disk Drives» لـ L. Bairavasundaram وG. Goodson وS. Pasupathy وJ. Schindler. SIGMETRICS '07، سان دييغو، كاليفورنيا. أول ورقة تدرس أخطاء القطاعات الكامنة بتفصيل. وقد نالت الورقة أيضًا جائزة كينيث ك. سيفيك للورقة الطلابية المتميّزة، المسماة على اسم باحث لامع ورجل رائع رحل مبكرًا. وليري أتباع OSTEP أنه ممكن الانتقال من الولايات المتحدة إلى كندا، غنّى لنا كين مرة النشيد الوطني الكندي واقفًا في وسط مطعم. اخترنا الولايات المتحدة، لكننا حصلنا على هذه الذكرى.
 
-> [B+08] «An Analysis of Data Corruption in the Storage Stack» لـLakshmi N. Bairavasundaram وGarth R. Goodson وBianca Schroeder وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. FAST '08، سان خوسيه، كاليفورنيا، فبراير 2008. أول ورقة تدرس تلف القرص بتفصيل حقيقي، مركّزة على تكرار حدوثه على مدى ثلاث سنوات لأكثر من 1.5 مليون قرص.
+> [B+08] «An Analysis of Data Corruption in the Storage Stack» لـ Lakshmi N. Bairavasundaram وGarth R. Goodson وBianca Schroeder وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. FAST '08، سان خوسيه، كاليفورنيا، فبراير 2008. أول ورقة تدرس تلف القرص بتفصيل حقيقي، مركّزة على تكرار حدوثه على مدى ثلاث سنوات لأكثر من 1.5 مليون قرص.
 
-> [BS04] «Commercial Fault Tolerance: A Tale of Two Systems» لـWendy Bartlett وLisa Spainhower. IEEE Transactions on Dependable and Secure Computing، المجلد 1:1، يناير 2004. هذا العمل الكلاسيكي في بناء أنظمة تحمّل الأعطال نظرة ممتازة على أحدث ما وصلت إليه الصناعة عند IBM وTandem معًا. وقراءة لا بد منها لمن يهتم بالمجال.
+> [BS04] «Commercial Fault Tolerance: A Tale of Two Systems» لـ Wendy Bartlett وLisa Spainhower. IEEE Transactions on Dependable and Secure Computing، المجلد 1:1، يناير 2004. هذا العمل الكلاسيكي في بناء أنظمة تحمّل الأعطال نظرة ممتازة على أحدث ما وصلت إليه الصناعة عند IBM وTandem معًا. وقراءة لا بد منها لمن يهتم بالمجال.
 
-> [C+04] «Row-Diagonal Parity for Double Disk Failure Correction» لـP. Corbett وB. English وA. Goel وT. Grcanac وS. Kleiman وJ. Leong وS. Sankar. FAST '04، سان خوسيه، كاليفورنيا، فبراير 2004. ورقة مبكرة عن كيفية مساعدة التكرار الإضافي في حل مشكلة عطل القرص الكامل والعطل الجزئي معًا. وهي أيضًا مثال جميل على كيفية مزج عمل نظري أكثر بعمل عملي.
+> [C+04] «Row-Diagonal Parity for Double Disk Failure Correction» لـ P. Corbett وB. English وA. Goel وT. Grcanac وS. Kleiman وJ. Leong وS. Sankar. FAST '04، سان خوسيه، كاليفورنيا، فبراير 2004. ورقة مبكرة عن كيفية مساعدة التكرار الإضافي في حل مشكلة عطل القرص الكامل والعطل الجزئي معًا. وهي أيضًا مثال جميل على كيفية مزج عمل نظري أكثر بعمل عملي.
 
-> [F04] «Checksums and Error Control» لـPeter M. Fenwick. النسخة متاحة على الإنترنت هنا: http://www.ostep.org/Citations/checksums-03.pdf. درس تعليمي بسيط ممتاز عن المجاميع الاختبارية، متاح لك بكلفة مذهلة: مجانًا.
+> [F04] «Checksums and Error Control» لـ Peter M. Fenwick. النسخة متاحة على الإنترنت هنا: http://www.ostep.org/Citations/checksums-03.pdf. درس تعليمي بسيط ممتاز عن المجاميع الاختبارية، متاح لك بكلفة مذهلة: مجانًا.
 
-> [F82] «An Arithmetic Checksum for Serial Transmissions» لـJohn G. Fletcher. IEEE Transactions on Communication، المجلد 30:1، يناير 1982. عمل فليتشر الأصلي على مجموعه الاختباري المنسوب إليه. لم يسمّه مجموع فليتشر الاختباري، بل لم يسمّه شيئًا أصلًا؛ ثم سمّاه آخرون بعده باسمه. فلا تلوم فليتشر العجوز على ما يبدو تفاخرًا. وقد تذكّرك هذه الحكاية بروبيك؛ فلم يسمّه روبيك «مكعب روبيك»، بل سمّاه «مكعبي».
+> [F82] «An Arithmetic Checksum for Serial Transmissions» لـ John G. Fletcher. IEEE Transactions on Communication، المجلد 30:1، يناير 1982. عمل فليتشر الأصلي على مجموعه الاختباري المنسوب إليه. لم يسمّه مجموع فليتشر الاختباري، بل لم يسمّه شيئًا أصلًا؛ ثم سمّاه آخرون بعده باسمه. فلا تلوم فليتشر العجوز على ما يبدو تفاخرًا. وقد تذكّرك هذه الحكاية بروبيك؛ فلم يسمّه روبيك «مكعب روبيك»، بل سمّاه «مكعبي».
 
-> [HLM94] «File System Design for an NFS File Server Appliance» لـDave Hitz وJames Lau وMichael Malcolm. USENIX Spring '94. الورقة الرائدة التي تصف الأفكار والمنتج في قلب جوهر NetApp. وعلى أساس هذا النظام نمت NetApp حتى صارت شركة تخزين بمليارات الدولارات. ولمزيد عن NetApp اقرأ سيرة هيتز «How to Castrate a Bull» (وهذا هو عنوانها الفعلي، لا مزاح). وكنت تظن أنك تستطيع تجنّب هذا الأمر بدخول علوم الحاسوب.
+> [HLM94] «File System Design for an NFS File Server Appliance» لـ Dave Hitz وJames Lau وMichael Malcolm. USENIX Spring '94. الورقة الرائدة التي تصف الأفكار والمنتج في قلب جوهر NetApp. وعلى أساس هذا النظام نمت NetApp حتى صارت شركة تخزين بمليارات الدولارات. ولمزيد عن NetApp اقرأ سيرة هيتز «How to Castrate a Bull» (وهذا هو عنوانها الفعلي، لا مزاح). وكنت تظن أنك تستطيع تجنّب هذا الأمر بدخول علوم الحاسوب.
 
-> [K+08] «Parity Lost and Parity Regained» لـAndrew Krioukov وLakshmi N. Bairavasundaram وGarth R. Goodson وKiran Srinivasan وRandy Thelen وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. FAST '08، سان خوسيه، كاليفورنيا، فبراير 2008. يستكشف هذا العمل كيف تعمل مخططات المجموع الاختباري المختلفة (أو لا تعمل) في حماية البيانات. ونكشف فيه عددًا من العيوب المثيرة للاهتمام في استراتيجيات الحماية الحالية.
+> [K+08] «Parity Lost and Parity Regained» لـ Andrew Krioukov وLakshmi N. Bairavasundaram وGarth R. Goodson وKiran Srinivasan وRandy Thelen وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. FAST '08، سان خوسيه، كاليفورنيا، فبراير 2008. يستكشف هذا العمل كيف تعمل مخططات المجموع الاختباري المختلفة (أو لا تعمل) في حماية البيانات. ونكشف فيه عددًا من العيوب المثيرة للاهتمام في استراتيجيات الحماية الحالية.
 
 > [M13] «Cyclic Redundancy Checks» لمؤلف مجهول. متاح: http://www.mathpages.com/home/kmath458.htm. وصف فائق الوضوح والإيجاز لفحوص التكرار الدوري. فالإنترنت مليء بالمعلومات، كما تبيّن.
 
-> [P+05] «IRON File Systems» لـV. Prabhakaran وL. Bairavasundaram وN. Agrawal وH. Gunawi وA. Arpaci-Dusseau وR. Arpaci-Dusseau. SOSP '05، برايتون، إنجلترا. ورقتنا عن كيف تكون للأقراص أنماط عطل جزئي، ودراسة مفصّلة لكيفية تفاعل نظم الملفات الحديثة مع أعطال كهذه. وكما تبيّن، تفاعل رديء إلى حدّ كبير! فقد وجدنا أخطاء كثيرة وعيوب تصميم وأمورًا غريبة أخرى في هذا العمل. وقد رجع بعض ذلك إلى مجتمع لينكس، فحسّن موثوقية نظام الملفات. على الرحب والسعة!
+> [P+05] «IRON File Systems» لـ V. Prabhakaran وL. Bairavasundaram وN. Agrawal وH. Gunawi وA. Arpaci-Dusseau وR. Arpaci-Dusseau. SOSP '05، برايتون، إنجلترا. ورقتنا عن كيف تكون للأقراص أنماط عطل جزئي، ودراسة مفصّلة لكيفية تفاعل نظم الملفات الحديثة مع أعطال كهذه. وكما تبيّن، تفاعل رديء إلى حدّ كبير! فقد وجدنا أخطاء كثيرة وعيوب تصميم وأمورًا غريبة أخرى في هذا العمل. وقد رجع بعض ذلك إلى مجتمع لينكس، فحسّن موثوقية نظام الملفات. على الرحب والسعة!
 
-> [RO91] «Design and Implementation of the Log-structured File System» لـMendel Rosenblum وJohn Ousterhout. SOSP '91، باسيفيك غروف، كاليفورنيا، أكتوبر 1991. رائع إلى حدّ أننا نستشهد به مرة أخرى.
+> [RO91] «Design and Implementation of the Log-structured File System» لـ Mendel Rosenblum وJohn Ousterhout. SOSP '91، باسيفيك غروف، كاليفورنيا، أكتوبر 1991. رائع إلى حدّ أننا نستشهد به مرة أخرى.
 
-> [S90] «Implementing Fault-Tolerant Services Using The State Machine Approach: A Tutorial» لـFred B. Schneider. ACM Surveys، المجلد 22، العدد 4، ديسمبر 1990. كيف نبني خدمات متحمّلة للأعطال. قراءة لا بد منها لمن يبني أنظمة موزّعة.
+> [S90] «Implementing Fault-Tolerant Services Using The State Machine Approach: A Tutorial» لـ Fred B. Schneider. ACM Surveys، المجلد 22، العدد 4، ديسمبر 1990. كيف نبني خدمات متحمّلة للأعطال. قراءة لا بد منها لمن يبني أنظمة موزّعة.
 
-> [Z+13] «Zettabyte Reliability with Flexible End-to-end Data Integrity» لـY. Zhang وD. Myers وA. Arpaci-Dusseau وR. Arpaci-Dusseau. MSST '13، لونغ بيتش، كاليفورنيا، مايو 2013. كيف نضيف حماية البيانات إلى ذاكرة الصفحات المؤقتة في النظام. لا مساحة، وإلا لكتبنا شيئًا...
+> [Z+13] «Zettabyte Reliability with Flexible End-to-end Data Integrity» لـ Y. Zhang وD. Myers وA. Arpaci-Dusseau وR. Arpaci-Dusseau. MSST '13، لونغ بيتش، كاليفورنيا، مايو 2013. كيف نضيف حماية البيانات إلى ذاكرة الصفحات المؤقتة في النظام. لا مساحة، وإلا لكتبنا شيئًا...
 
 ## Homework (Simulation) (الواجب: محاكاة)
 

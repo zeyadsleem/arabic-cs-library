@@ -24,7 +24,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 وبطبيعة الحال، تستخدم الأنظمة الحديثة على نحو متزايد مجموعات شرائح متخصّصة ووصلات بينية نقطية أسرع لتحسين الـ performance. ويعرض الشكل 36.2 (الصفحة 3) مخططًا تقريبيًا لمجموعة شرائح Intel Z270 [H17]. وعلى طول الجزء العلوي، يتصل الـ CPU بأقرب صلة بنظام الـ memory، لكن له أيضًا وصلة عالية الـ performance ببطاقة الرسوميات (ومن ثمّ بالشاشة) لتمكين الألعاب (يا للهول!) وغيرها من الـ **applications (التطبيقات)** الكثيفة الرسوميات.
 
-ويتصل الـ CPU بشريحة I/O عبر واجهة DMI الخاصة بـIntel (واجهة الوسائط المباشرة)، وتتصل بقية الأجهزة بهذه الشريحة عبر عدد من الوصلات البينية المختلفة. وعلى اليمين، يتصل الـ **disk (القرص)** صلب واحد أو أكثر بالنظام عبر واجهة eSATA؛ وقد مثّلت ATA (وصل التوصيل AT، إشارةً إلى توفير التوصيل بحاسوب IBM PC AT)، ثم SATA (من أجل ATA التسلسلي)، ثم eSATA (من أجل SATA الخارجي) تطورًا في واجهات التخزين على مدى العقود الماضية، مع زيادة الـ performance في كل خطوة لمواكبة أجهزة التخزين الحديثة.
+ويتصل الـ CPU بشريحة I/O عبر واجهة DMI الخاصة بـ Intel (واجهة الوسائط المباشرة)، وتتصل بقية الأجهزة بهذه الشريحة عبر عدد من الوصلات البينية المختلفة. وعلى اليمين، يتصل الـ **disk (القرص)** صلب واحد أو أكثر بالنظام عبر واجهة eSATA؛ وقد مثّلت ATA (وصل التوصيل AT، إشارةً إلى توفير التوصيل بحاسوب IBM PC AT)، ثم SATA (من أجل ATA التسلسلي)، ثم eSATA (من أجل SATA الخارجي) تطورًا في واجهات التخزين على مدى العقود الماضية، مع زيادة الـ performance في كل خطوة لمواكبة أجهزة التخزين الحديثة.
 
 وأدنى من شريحة الإدخال/الإخراج توجد عدد من وصلات USB (الناقل التسلسلي العام)، وهي في هذا الرسم تمكّن من توصيل لوحة مفاتيح وفأرة بالحاسوب. وفي كثير من الأنظمة الحديثة يُستخدم USB لأجهزة منخفضة الـ performance كتلك.
 
@@ -215,28 +215,28 @@ Disk                                      1   1   1   1   1
 
 ## References (المراجع)
 
-> [A+11] «vIC: Interrupt Coalescing for Virtual Machine Storage Device IO» لـIrfan Ahmad وAjay Gulati وAli Mashtizadeh. USENIX '11. مسح رائع لدمج الانقطاعات في البيئات التقليدية والافتراضية.
+> [A+11] «vIC: Interrupt Coalescing for Virtual Machine Storage Device IO» لـ Irfan Ahmad وAjay Gulati وAli Mashtizadeh. USENIX '11. مسح رائع لدمج الانقطاعات في البيئات التقليدية والافتراضية.
 
-> [AD14] «Operating Systems: Three Easy Pieces» (الفصلان: اتساق الانهيار: FSCK والسجلّات، ونظم الملفات ذات البنية السجلية) لـRemzi Arpaci-Dusseau وAndrea Arpaci-Dusseau. Arpaci-Dusseau Books، 2014. وصف لمدقّق نظام ملفات وكيف يعمل، وهو يحتاج إلى وصول منخفض المستوى إلى أجهزة الأقراص لا يوفّره نظام الملفات مباشرةً عادةً.
+> [AD14] «Operating Systems: Three Easy Pieces» (الفصلان: اتساق الانهيار: FSCK والسجلّات، ونظم الملفات ذات البنية السجلية) لـ Remzi Arpaci-Dusseau وAndrea Arpaci-Dusseau. Arpaci-Dusseau Books، 2014. وصف لمدقّق نظام ملفات وكيف يعمل، وهو يحتاج إلى وصول منخفض المستوى إلى أجهزة الأقراص لا يوفّره نظام الملفات مباشرةً عادةً.
 
-> [C01] «An Empirical Study of Operating System Errors» لـAndy Chou وJunfeng Yang وBenjamin Chelf وSeth Hallem وDawson Engler. SOSP '01. من أوائل الأوراق التي تستقصي على نحو منهجي كم من الأخطاء في أنظمة التشغيل الحديثة. ومن بين نتائجها اللطيفة الأخرى أن المؤلفين يُظهرون أن سائقات الأجهزة فيها نحو سبعة أضعاف أخطاء شيفرة النواة الأساسية.
+> [C01] «An Empirical Study of Operating System Errors» لـ Andy Chou وJunfeng Yang وBenjamin Chelf وSeth Hallem وDawson Engler. SOSP '01. من أوائل الأوراق التي تستقصي على نحو منهجي كم من الأخطاء في أنظمة التشغيل الحديثة. ومن بين نتائجها اللطيفة الأخرى أن المؤلفين يُظهرون أن سائقات الأجهزة فيها نحو سبعة أضعاف أخطاء شيفرة النواة الأساسية.
 
-> [CK+08] «The xv6 Operating System» لـRuss Cox وFrans Kaashoek وRobert Morris وNickolai Zeldovich. من: http://pdos.csail.mit.edu/6.828/2008/index.html. انظر ide.c لسائق جهاز IDE، وفيه تفاصيل أكثر قليلًا.
+> [CK+08] «The xv6 Operating System» لـ Russ Cox وFrans Kaashoek وRobert Morris وNickolai Zeldovich. من: http://pdos.csail.mit.edu/6.828/2008/index.html. انظر ide.c لسائق جهاز IDE، وفيه تفاصيل أكثر قليلًا.
 
-> [D07] «What Every Programmer Should Know About Memory» لـUlrich Drepper. نوفمبر 2007. متاح: http://www.akkadia.org/drepper/cpumemory.pdf. قراءة رائعة عن أنظمة الذاكرة الحديثة، تبدأ من DRAM وتصل إلى الافتراضية والخوارزميات المحسّنة للذاكرة المخبئية.
+> [D07] «What Every Programmer Should Know About Memory» لـ Ulrich Drepper. نوفمبر 2007. متاح: http://www.akkadia.org/drepper/cpumemory.pdf. قراءة رائعة عن أنظمة الذاكرة الحديثة، تبدأ من DRAM وتصل إلى الافتراضية والخوارزميات المحسّنة للذاكرة المخبئية.
 
-> [G08] «EIO: Error-handling is Occasionally Correct» لـHaryadi Gunawi وCindy Rubio-Gonzalez وAndrea Arpaci-Dusseau وRemzi Arpaci-Dusseau وBen Liblit. FAST '08، سان خوسيه، كاليفورنيا، فبراير 2008. عملنا نحن على بناء أداة تجد الشيفرة في نظم ملفات لينكس التي لا تعالج عودة الخطأ معالجة سليمة. وجدنا مئات ومئات الأخطاء، وقد أُصلح كثير منها الآن.
+> [G08] «EIO: Error-handling is Occasionally Correct» لـ Haryadi Gunawi وCindy Rubio-Gonzalez وAndrea Arpaci-Dusseau وRemzi Arpaci-Dusseau وBen Liblit. FAST '08، سان خوسيه، كاليفورنيا، فبراير 2008. عملنا نحن على بناء أداة تجد الشيفرة في نظم ملفات لينكس التي لا تعالج عودة الخطأ معالجة سليمة. وجدنا مئات ومئات الأخطاء، وقد أُصلح كثير منها الآن.
 
-> [H17] «Intel Core i7-7700K review: Kaby Lake Debuts for Desktop» لـJoel Hruska. 3 يناير 2017. www.extremetech.com/extreme/241950-intels-core-i7-7700k-reviewed-kaby-lake-debuts-desktop. مراجعة معمّقة لمجموعة شرائح Intel حديثة، تشمل المعالجات والنظام الفرعي للإدخال/الإخراج.
+> [H17] «Intel Core i7-7700K review: Kaby Lake Debuts for Desktop» لـ Joel Hruska. 3 يناير 2017. www.extremetech.com/extreme/241950-intels-core-i7-7700k-reviewed-kaby-lake-debuts-desktop. مراجعة معمّقة لمجموعة شرائح Intel حديثة، تشمل المعالجات والنظام الفرعي للإدخال/الإخراج.
 
 > [H18] «Hacker News» لمحرّرين كثُر. متاح: https://news.ycombinator.com. من أفضل مجمّعات أخبار التقنية. ذات مرة في 2014 صار هذا الكتاب مدخلًا عالي الترتيب، فأدى ذلك إلى مليون تنزيل للفصول في يوم واحد فقط! وللأسف، لم نعد نختبر نشوة كهذه.
 
-> [L94] «AT Attachment Interface for Disk Drives» لـLawrence J. Lamers. رقم المرجع: ANSI X3.221، 1994. متاح: ftp://ftp.t10.org/t13/project/d0791r4c-ATA-1.pdf. وثيقة جافّة إلى حد ما عن واجهات الأجهزة. اقرأها على مسؤوليتك.
+> [L94] «AT Attachment Interface for Disk Drives» لـ Lawrence J. Lamers. رقم المرجع: ANSI X3.221، 1994. متاح: ftp://ftp.t10.org/t13/project/d0791r4c-ATA-1.pdf. وثيقة جافّة إلى حد ما عن واجهات الأجهزة. اقرأها على مسؤوليتك.
 
-> [MR96] «Eliminating Receive Livelock in an Interrupt-driven Kernel» لـJeffrey Mogul وK. K. Ramakrishnan. USENIX '96، سان دييغو، كاليفورنيا، يناير 1996. أنجز موغول وزملاؤه عملًا رائدًا كبيرًا في أداء شبكات خوادم الويب. وهذه الورقة مثال واحد فقط.
+> [MR96] «Eliminating Receive Livelock in an Interrupt-driven Kernel» لـ Jeffrey Mogul وK. K. Ramakrishnan. USENIX '96، سان دييغو، كاليفورنيا، يناير 1996. أنجز موغول وزملاؤه عملًا رائدًا كبيرًا في أداء شبكات خوادم الويب. وهذه الورقة مثال واحد فقط.
 
-> [S08] «Interrupts» لـMark Smotherman. يوليو '08. متاح: http://people.cs.clemson.edu/~mark/interrupts.html. كنز من المعلومات عن تاريخ الانقطاعات وDMA والأفكار المبكرة المتصلة في الحوسبة.
+> [S08] «Interrupts» لـ Mark Smotherman. يوليو '08. متاح: http://people.cs.clemson.edu/~mark/interrupts.html. كنز من المعلومات عن تاريخ الانقطاعات وDMA والأفكار المبكرة المتصلة في الحوسبة.
 
-> [S03] «Improving the Reliability of Commodity Operating Systems» لـMichael M. Swift وBrian N. Bershad وHenry M. Levy. SOSP '03. أعاد عمل سويفت إحياء الاهتمام بمقاربة أقرب إلى النواة الدقيقة في أنظمة التشغيل؛ وعلى الأقل أعطى أخيرًا أسبابًا وجيهة لجدوى الحماية القائمة على فضاء العنوان في نظام تشغيل حديث.
+> [S03] «Improving the Reliability of Commodity Operating Systems» لـ Michael M. Swift وBrian N. Bershad وHenry M. Levy. SOSP '03. أعاد عمل سويفت إحياء الاهتمام بمقاربة أقرب إلى النواة الدقيقة في أنظمة التشغيل؛ وعلى الأقل أعطى أخيرًا أسبابًا وجيهة لجدوى الحماية القائمة على فضاء العنوان في نظام تشغيل حديث.
 
 > [W10] «Hard Disk Driver» لصفحة مقرر ولاية واشنطن. متاح على هذا الموقع: http://eecs.wsu.edu/~cs460/cs560/HDdriver.html. ملخّص لطيف لواجهة محرّك قرص IDE بسيط وكيفية بناء سائق جهاز له.

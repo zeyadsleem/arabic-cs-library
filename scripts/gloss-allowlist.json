@@ -418,5 +418,11 @@
     "page": "content/kinney/testing--how-tests-work.md",
     "term": "expectation library",
     "reason": "The page glosses the term the source intends, but the source misspells it as \"expectation libary\", so the string is genuinely absent and the page is right."
+  },
+  {
+    "course": "ostep",
+    "page": "content/ostep/security-intro--index.md",
+    "term": "Aside: Usability",
+    "reason": "The English source's extraction lost the \"ASIDE: USABILITY\" heading: the source line at that point begins mid-sentence at \"usability.\". The Arabic heading restores structure the source has, so it is not a wrong gloss. Recorded here rather than repaired in content-src/ostep/src, which import-ostep.mjs rewrites."
   }
 ]

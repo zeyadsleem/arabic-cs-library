@@ -207,29 +207,29 @@ VPN     PFN     valid   prot    ASID
 
 ## References (المراجع)
 
-> [BC91] «Performance from Architecture: Comparing a RISC and a CISC with Similar Hardware Organization» لـD. Bhandarkar وDouglas W. Clark. Communications of the ACM، سبتمبر 1991. مقارنة رائعة وعادلة بين RISC وCISC. والخلاصة: على عتاد متشابه كان RISC أفضل بنحو ثلاثة أضعاف في الأداء.
+> [BC91] «Performance from Architecture: Comparing a RISC and a CISC with Similar Hardware Organization» لـ D. Bhandarkar وDouglas W. Clark. Communications of the ACM، سبتمبر 1991. مقارنة رائعة وعادلة بين RISC وCISC. والخلاصة: على عتاد متشابه كان RISC أفضل بنحو ثلاثة أضعاف في الأداء.
 
-> [CM00] «The evolution of RISC technology at IBM» لـJohn Cocke وV. Markstein. IBM Journal of Research and Development، 44:1/2. ملخّص للأفكار والعمل وراء حاسوب IBM 801، الذي يعتبره كثيرون أول معالج RISC حقيقي.
+> [CM00] «The evolution of RISC technology at IBM» لـ John Cocke وV. Markstein. IBM Journal of Research and Development، 44:1/2. ملخّص للأفكار والعمل وراء حاسوب IBM 801، الذي يعتبره كثيرون أول معالج RISC حقيقي.
 
-> [C95] «The Core of the Black Canyon Computer Corporation» لـJohn Couleur. IEEE Annals of History of Computing، 17:4، 1995. في هذه الملاحظة التاريخية الشائقة يتحدّث كولور عن كيف اخترع TLB في عام 1964 وهو يعمل لدى GE، وعن التعاون المحظوظ الذي نشأ بعد ذلك مع فريق مشروع MAC في MIT.
+> [C95] «The Core of the Black Canyon Computer Corporation» لـ John Couleur. IEEE Annals of History of Computing، 17:4، 1995. في هذه الملاحظة التاريخية الشائقة يتحدّث كولور عن كيف اخترع TLB في عام 1964 وهو يعمل لدى GE، وعن التعاون المحظوظ الذي نشأ بعد ذلك مع فريق مشروع MAC في MIT.
 
-> [CG68] «Shared-access Data Processing System» لـJohn F. Couleur وEdward L. Glaser. براءة اختراع 3412382، نوفمبر 1968. البراءة التي تحوي فكرة ذاكرة ترابطية لتخزين ترجمات العناوين. والفكرة، بحسب كولور، جاءت في عام 1964.
+> [CG68] «Shared-access Data Processing System» لـ John F. Couleur وEdward L. Glaser. براءة اختراع 3412382، نوفمبر 1968. البراءة التي تحوي فكرة ذاكرة ترابطية لتخزين ترجمات العناوين. والفكرة، بحسب كولور، جاءت في عام 1964.
 
-> [CP78] «The architecture of the IBM System/370» لـR.P. Case وA. Padegs. Communications of the ACM. 21:1، 73-96، يناير 1978. ربما كانت أول ورقة تستخدم مصطلح مخزن الترجمة المؤقت. وقد نشأ الاسم من الاسم التاريخي للمخزن المؤقت، الذي كان «مخزنًا جانبيًا» كما سمّاه مطوّرو نظام Atlas في جامعة مانشستر؛ فصار مخزن ترجمات العناوين «مخزن ترجمة مؤقتًا». ومع أنّ مصطلح «المخزن الجانبي» خرج من الاستعمال، يبدو أنّ TLB ظلّ عالقًا، لأي سبب كان.
+> [CP78] «The architecture of the IBM System/370» لـ R.P. Case وA. Padegs. Communications of the ACM. 21:1، 73-96، يناير 1978. ربما كانت أول ورقة تستخدم مصطلح مخزن الترجمة المؤقت. وقد نشأ الاسم من الاسم التاريخي للمخزن المؤقت، الذي كان «مخزنًا جانبيًا» كما سمّاه مطوّرو نظام Atlas في جامعة مانشستر؛ فصار مخزن ترجمات العناوين «مخزن ترجمة مؤقتًا». ومع أنّ مصطلح «المخزن الجانبي» خرج من الاستعمال، يبدو أنّ TLB ظلّ عالقًا، لأي سبب كان.
 
-> [H93] «MIPS R4000 Microprocessor User's Manual». لـJoe Heinrich. Prentice-Hall، يونيو 1993. متوفر على: http://cag.csail.mit.edu/raw/documents/R4400_Uman_book_Ed2.pdf. دليل، وهو دليل يُقرأ بسهولة مفاجئة. أم تراه كذلك؟
+> [H93] «MIPS R4000 Microprocessor User's Manual». لـ Joe Heinrich. Prentice-Hall، يونيو 1993. متوفر على: http://cag.csail.mit.edu/raw/documents/R4400_Uman_book_Ed2.pdf. دليل، وهو دليل يُقرأ بسهولة مفاجئة. أم تراه كذلك؟
 
-> [HP06] «Computer Architecture: A Quantitative Approach» لـJohn Hennessy وDavid Patterson. Morgan-Kaufmann، 2006. كتاب رائع عن معمارية الحاسوب. ولدينا تعلّق خاص بالطبعة الأولى الكلاسيكية.
+> [HP06] «Computer Architecture: A Quantitative Approach» لـ John Hennessy وDavid Patterson. Morgan-Kaufmann، 2006. كتاب رائع عن معمارية الحاسوب. ولدينا تعلّق خاص بالطبعة الأولى الكلاسيكية.
 
-> [I09] «Intel 64 and IA-32 Architectures Software Developer's Manuals» لـIntel، 2009. متوفر على: http://www.intel.com/products/processor/manuals. وانتبه خصوصًا إلى «Volume 3A: System Programming Guide» الجزء 1 و«Volume 3B: System Programming Guide Part 2».
+> [I09] «Intel 64 and IA-32 Architectures Software Developer's Manuals» لـ Intel، 2009. متوفر على: http://www.intel.com/products/processor/manuals. وانتبه خصوصًا إلى «Volume 3A: System Programming Guide» الجزء 1 و«Volume 3B: System Programming Guide Part 2».
 
-> [PS81] «RISC-I: A Reduced Instruction Set VLSI Computer» لـD.A. Patterson وC.H. Sequin. ISCA '81، منيابوليس، مايو 1981. الورقة التي قدّمت مصطلح RISC وأطلقت سيلًا من البحث في تبسيط شرائح الحاسوب لأجل الأداء.
+> [PS81] «RISC-I: A Reduced Instruction Set VLSI Computer» لـ D.A. Patterson وC.H. Sequin. ISCA '81، منيابوليس، مايو 1981. الورقة التي قدّمت مصطلح RISC وأطلقت سيلًا من البحث في تبسيط شرائح الحاسوب لأجل الأداء.
 
-> [SB92] «CPU Performance Evaluation and Execution Time Prediction Using Narrow Spectrum Benchmarking» لـRafael H. Saavedra-Barrera. قسم EECS، جامعة كاليفورنيا في بيركلي. التقرير التقني رقم UCB/CSD-92-684، فبراير 1992. أطروحة رائعة عن كيفية توقّع زمن تنفيذ التطبيقات بتجزئتها إلى أجزاء مكوّنة ومعرفة كلفة كل جزء. وربما كان الجزء الأكثر إثارة للاهتمام الذي يخرج من هذا العمل هو أداة قياس تفاصيل هرم المخازن المؤقتة (الموصوفة في الفصل 5). احرص على النظر في الرسوم الرائعة الواردة فيه.
+> [SB92] «CPU Performance Evaluation and Execution Time Prediction Using Narrow Spectrum Benchmarking» لـ Rafael H. Saavedra-Barrera. قسم EECS، جامعة كاليفورنيا في بيركلي. التقرير التقني رقم UCB/CSD-92-684، فبراير 1992. أطروحة رائعة عن كيفية توقّع زمن تنفيذ التطبيقات بتجزئتها إلى أجزاء مكوّنة ومعرفة كلفة كل جزء. وربما كان الجزء الأكثر إثارة للاهتمام الذي يخرج من هذا العمل هو أداة قياس تفاصيل هرم المخازن المؤقتة (الموصوفة في الفصل 5). احرص على النظر في الرسوم الرائعة الواردة فيه.
 
-> [W03] «A Survey on the Interaction Between Caching, Translation and Protection» لـAdam Wiggins. جامعة نيو ساوث ويلز TR UNSW-CSE-TR-0321، أغسطس 2003. دراسة ممتازة لكيفية تفاعل مخازن TLB مع أجزاء أخرى من خط أنابيب المعالج، أي المخازن المؤقتة العتادية.
+> [W03] «A Survey on the Interaction Between Caching, Translation and Protection» لـ Adam Wiggins. جامعة نيو ساوث ويلز TR UNSW-CSE-TR-0321، أغسطس 2003. دراسة ممتازة لكيفية تفاعل مخازن TLB مع أجزاء أخرى من خط أنابيب المعالج، أي المخازن المؤقتة العتادية.
 
-> [WG00] «The SPARC Architecture Manual: Version 9» لـDavid L. Weaver وTom Germond. SPARC International، سان خوسيه، كاليفورنيا، سبتمبر 2000. متوفر على: www.sparc.org/standards/SPARCV9.pdf. دليل آخر. أراهن أنك كنت تأمل في إحالة أمتع لإنهاء هذا الفصل.
+> [WG00] «The SPARC Architecture Manual: Version 9» لـ David L. Weaver وTom Germond. SPARC International، سان خوسيه، كاليفورنيا، سبتمبر 2000. متوفر على: www.sparc.org/standards/SPARCV9.pdf. دليل آخر. أراهن أنك كنت تأمل في إحالة أمتع لإنهاء هذا الفصل.
 
 ## Homework (Measurement) (الواجب: قياس)
 
