@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/testing/guess-the-number-example"
 ---
 
-## بناء لعبة «خمّن الرقم» باستخدام التطوير الموجّه بالاختبارات مع Vitest
+## Building a “Guess the Number” Game Using Test-Driven Development with Vitest (بناء لعبة «خمّن الرقم» باستخدام التطوير الموجّه بالاختبارات مع Vitest)
 
 **جدول المحتويات**
 
@@ -26,7 +26,7 @@ source: "https://stevekinney.com/courses/testing/guess-the-number-example"
 
 ---
 
-### المقدمة {#introduction}
+### Introduction (المقدمة) {#introduction}
 
 في هذا الدليل، سنبني لعبة بسيطة هي **«خمّن الرقم»** باستخدام **التطوير الموجّه بالاختبارات (TDD)** مع **Vitest**، إطار اختبارات JavaScript حديث. سيُطوَّر منطق اللعبة عبر اختبارات الوحدات دون أي واجهة مستخدم. سيساعدك هذا الأسلوب على التركيز على كتابة شيفرة نظيفة قابلة للاختبار وعلى فهم مبادئ TDD.
 
@@ -37,14 +37,14 @@ source: "https://stevekinney.com/courses/testing/guess-the-number-example"
 - تطوير منطق لعبة «خمّن الرقم».
 - كتابة اختبارات لوظائف متنوّعة، منها توليد الأرقام العشوائية والتعامل مع مدخلات المستخدم.
 
-### المتطلبات المسبقة {#prerequisites}
+### Prerequisites (المتطلبات المسبقة) {#prerequisites}
 
 - معرفة أساسية بـ JavaScript (صياغة ES6+).
 - إلمام بـ Node.js وnpm.
 - فهم مفاهيم اختبار الوحدات.
 - تثبيت Node.js وnpm على جهازك.
 
-### إعداد المشروع {#project-setup}
+### Project Setup (إعداد المشروع) {#project-setup}
 
 1. **أنشئ دليلًا جديدًا** <code><span class="line"><span style="color:#82AAFF;font-style:italic">mkdir</span><span style="color:#ECC48D"> guess-the-number-tdd</span></span>
 <span class="line"><span style="color:#C5E478;font-style:italic">cd</span><span style="color:#ECC48D"> guess-the-number-tdd</span></span></code>
@@ -60,7 +60,7 @@ source: "https://stevekinney.com/courses/testing/guess-the-number-example"
   - `src/`: يحتوي على الشيفرة المصدرية لمنطق اللعبة.
   - `tests/`: يحتوي على ملفات الاختبار.
 
-### فهم التطوير الموجّه بالاختبارات {#understanding-test-driven-development}
+### Understanding Test-Driven Development (فهم التطوير الموجّه بالاختبارات) {#understanding-test-driven-development}
 
 **التطوير الموجّه بالاختبارات (TDD)** أسلوب لتطوير البرمجيات يقوم فيه المطوّر بما يلي:
 
@@ -72,7 +72,7 @@ source: "https://stevekinney.com/courses/testing/guess-the-number-example"
 
 غالبًا ما تُسمّى هذه الدورة **أحمر-أخضر-إعادة هيكلة**.
 
-### تهيئة Vitest {#setting-up-vitest}
+### Setting Up Vitest (تهيئة Vitest) {#setting-up-vitest}
 
 أضف سكربت اختبار إلى `package.json`:
 
@@ -97,7 +97,7 @@ export default defineConfig({
 });
 ```
 
-### تصميم منطق اللعبة {#designing-the-game-logic}
+### Designing the Game Logic (تصميم منطق اللعبة) {#designing-the-game-logic}
 
 قبل أن نبدأ بالبرمجة، لنحدّد منطق اللعبة بإيجاز:
 
@@ -111,11 +111,11 @@ export default defineConfig({
 - تنتهي اللعبة عندما يخمّن اللاعب الرقم الصحيح.
 - يضمن التحقق من المدخلات أن التخمينات أرقام صالحة داخل النطاق.
 
-### تنفيذ منطق اللعبة باستخدام TDD {#implementing-the-game-logic-with-tdd}
+### Implementing the Game Logic with TDD (تنفيذ منطق اللعبة باستخدام TDD) {#implementing-the-game-logic-with-tdd}
 
-#### توليد رقم عشوائي {#generating-a-random-number}
+#### Generating a Random Number (توليد رقم عشوائي) {#generating-a-random-number}
 
-##### الخطوة 1: اكتب الاختبار (أحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (أحمر))
 
 أنشئ `tests/game.test.js`:
 
@@ -144,7 +144,7 @@ describe('Guess the Number Game', () => {
 - نختبر أن `createGame` تولّد رقمًا عشوائيًا داخل النطاق الافتراضي (من 1 إلى 100).
 - نختبر أنه يمكن تحديد نطاق مخصّص.
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -154,7 +154,7 @@ npm test
 
 ستحصل على خطأ: `createGame` غير معرّفة.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر)
+##### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر))
 
 نفّذ `createGame` في `src/game.js`:
 
@@ -170,7 +170,7 @@ export function createGame(min = 1, max = 100) {
 }
 ```
 
-##### الخطوة 4: شغّل الاختبار مرة أخرى
+##### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -180,15 +180,15 @@ npm test
 
 ينبغي أن تنجح الاختبارات الآن.
 
-##### الخطوة 5: أعد الهيكلة (إن لزم)
+##### Step 5: Refactor (if necessary) (الخطوة 5: أعد الهيكلة (إن لزم))
 
 شيفرتنا مقبولة كما هي.
 
-#### إجراء تخمين {#making-a-guess}
+#### Making a Guess (إجراء تخمين) {#making-a-guess}
 
 نحتاج إلى تنفيذ دالة لإجراء تخمين.
 
-##### الخطوة 1: اكتب الاختبار (أحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (أحمر))
 
 أضف إلى `tests/game.test.js`:
 
@@ -228,7 +228,7 @@ describe('makeGuess', () => {
 - نختبر أن `makeGuess` تزيد عدد المحاولات.
 - نختبر التغذية الراجعة للتخمينات الصحيحة والمرتفعة جدًا والمنخفضة جدًا.
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -238,7 +238,7 @@ npm test
 
 تحدث أخطاء لأن `makeGuess` غير معرّفة.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر)
+##### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر))
 
 حدّث `src/game.js`:
 
@@ -263,7 +263,7 @@ export function createGame(min = 1, max = 100) {
 }
 ```
 
-##### الخطوة 4: شغّل الاختبار مرة أخرى
+##### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -273,15 +273,15 @@ npm test
 
 ينبغي أن تنجح كل الاختبارات.
 
-##### الخطوة 5: أعد الهيكلة
+##### Step 5: Refactor (الخطوة 5: أعد الهيكلة)
 
 لا حاجة إلى إعادة هيكلة فورية.
 
-#### تقديم التغذية الراجعة {#providing-feedback}
+#### Providing Feedback (تقديم التغذية الراجعة) {#providing-feedback}
 
 نفّذنا التغذية الراجعة بالفعل في الخطوة السابقة، لكن لنضف اختبارات للحالات الحدّية.
 
-##### الخطوة 1: اكتب اختبارات إضافية (أحمر)
+##### Step 1: Write Additional Tests (Red) (الخطوة 1: اكتب اختبارات إضافية (أحمر))
 
 أضف إلى `tests/game.test.js`:
 
@@ -298,7 +298,7 @@ describe('makeGuess', () => {
 });
 ```
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -308,19 +308,19 @@ npm test
 
 ينبغي أن ينجح الاختبار إن كان التنفيذ السابق يتعامل مع الأرقام السالبة.
 
-##### الخطوة 3: تحقّق من التنفيذ
+##### Step 3: Verify the Implementation (الخطوة 3: تحقّق من التنفيذ)
 
 دالتنا `makeGuess` تقارن الأرقام بشكل صحيح بالفعل، بما في ذلك الأرقام السالبة.
 
-##### الخطوة 4: أعد الهيكلة
+##### Step 4: Refactor (الخطوة 4: أعد الهيكلة)
 
 تأكد من أن المقارنات تتعامل مع الحالات الحدّية بشكل صحيح.
 
-#### تتبّع المحاولات {#tracking-attempts}
+#### Tracking Attempts (تتبّع المحاولات) {#tracking-attempts}
 
 نحتاج إلى التأكد من أن اللعبة تتبّع عدد المحاولات بدقة.
 
-##### الخطوة 1: اكتب اختبارات إضافية (أحمر)
+##### Step 1: Write Additional Tests (Red) (الخطوة 1: اكتب اختبارات إضافية (أحمر))
 
 أضف إلى `tests/game.test.js`:
 
@@ -336,7 +336,7 @@ describe('attempts tracking', () => {
 });
 ```
 
-##### الخطوة 2: شغّل الاختبار
+##### Step 2: Run the Test (الخطوة 2: شغّل الاختبار)
 
 شغّل الاختبار:
 
@@ -346,11 +346,11 @@ npm test
 
 ينبغي أن ينجح الاختبار، مؤكدًا تتبّع المحاولات.
 
-#### التعامل مع المدخلات غير الصالحة {#handling-invalid-inputs}
+#### Handling Invalid Inputs (التعامل مع المدخلات غير الصالحة) {#handling-invalid-inputs}
 
 نحتاج إلى التعامل مع الحالات التي لا يكون فيها التخمين رقمًا صالحًا أو يكون خارج النطاق.
 
-##### الخطوة 1: اكتب الاختبار (أحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (أحمر))
 
 أضف إلى `tests/game.test.js`:
 
@@ -369,7 +369,7 @@ describe('input validation', () => {
 });
 ```
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -379,7 +379,7 @@ npm test
 
 تحدث أخطاء لأننا لم ننفّذ التحقق من المدخلات.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر)
+##### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر))
 
 حدّث `src/game.js`:
 
@@ -410,7 +410,7 @@ export function createGame(min = 1, max = 100) {
 }
 ```
 
-##### الخطوة 4: شغّل الاختبار مرة أخرى
+##### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -420,7 +420,7 @@ npm test
 
 ينبغي أن تنجح كل الاختبارات.
 
-##### الخطوة 5: أعد الهيكلة
+##### Step 5: Refactor (الخطوة 5: أعد الهيكلة)
 
 فكّر في نقل منطق التحقق إلى دوال منفصلة إن لزم.
 
@@ -428,7 +428,7 @@ npm test
 
 في هذه المرحلة، نفّذنا منطق اللعبة الأساسي باستخدام TDD.
 
-### تشغيل الاختبارات {#running-the-tests}
+### Running the Tests (تشغيل الاختبارات) {#running-the-tests}
 
 يمكنك في أي وقت تشغيل كل الاختبارات باستخدام:
 
@@ -438,7 +438,7 @@ npm test
 
 سينفّذ Vitest كل الاختبارات في دليل `tests/` ويبلّغ بالنتائج.
 
-### الخاتمة {#conclusion}
+### Conclusion (الخاتمة) {#conclusion}
 
 باتّباع مبادئ التطوير الموجّه بالاختبارات، بنينا لعبة «خمّن الرقم» عاملة دون واجهة مستخدم. كتبنا اختبارات وحدات لمنطق اللعبة، ضامنين أن شيفرتنا موثوقة وتتصرّف كما هو متوقع.
 
@@ -448,7 +448,7 @@ npm test
 - **Vitest للاختبار:** يوفّر Vitest تجربة اختبار سريعة وحديثة لتطبيقات JavaScript.
 - **التركيز على اختبار الوحدات:** يتيح لنا التركيز على اختبارات الوحدات ضمان أن كل جزء من شيفرتنا يعمل بشكل صحيح في عزلة.
 
-### تمارين إضافية {#additional-exercises}
+### Additional Exercises (تمارين إضافية) {#additional-exercises}
 
 لتعزيز لعبة «خمّن الرقم» ومهاراتك في الاختبار أكثر، فكّر في تنفيذ الميزات التالية:
 

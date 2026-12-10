@@ -11,6 +11,6 @@ title: "أي إطار اختبار ينبغي أن أستخدم؟"
 
 لن أضيّع وقتك وأجبرك على أكل خضرواتك وبناء واحدة من الصفر لمجرد إثبات وجهة نظر.
 
-## إضافة Vitest إلى Visual Studio Code
+## Adding Vitest to Visual Studio Code (إضافة أداة الاختبار Vitest إلى محرّر Visual Studio Code)
 
 إن كنت تستخدم Vitest وVisual Studio Code، فهناك [إضافة مفيدة لـ Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ZixuanChen.vitest-explorer) تجعل تشغيل اختباراتك من داخل محرّرك أمرًا سهلًا. وهناك أيضًا [إضافة Visual Studio Code لـ Jest](https://marketplace.visualstudio.com/items?itemName=Orta.vscode-jest).

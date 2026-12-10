@@ -31,7 +31,7 @@ title: "المهام المركّبة"
 - `"dependsOn": ["Task A", "Task B"]` : ستشغّل مهمة `Run A and B` المهام ذات الوسمين `Task A` و `Task B`.
 - `"dependsOrder": "sequence"`: ستُشغَّل المهام بالترتيب المعرّف في مصفوفة `dependsOn`.
 
-## فهم اعتماديات المهام: `dependsOn` و `dependsOrder`
+## Understanding Task Dependencies: `dependsOn` and `dependsOrder` (فهم اعتماديات المهام: `dependsOn` و `dependsOrder`)
 
 عند تنسيق مهام متعددة، تحتاج إلى التحكّم في المهام التي تُشغَّل (`dependsOn`) وفي طريقة تشغيلها بالنسبة إلى بعضها (`dependsOrder`). وتقبل خاصية `dependsOrder` ثلاث قيم، لكل منها سلوك مختلف:
 
@@ -77,7 +77,7 @@ title: "المهام المركّبة"
 
 وفي هذا المثال، تُعدّ مهمة “Development Server” مكتملة عندما يبدأ خادم الـ API أو خادم الواجهة الأمامية بنجاح.
 
-### دمج الاعتماديات
+### Combining Dependencies (دمج الاعتماديات)
 
 يمكنك إنشاء أشجار مهام معقّدة بدمج الاعتماديات. مثلًا:
 

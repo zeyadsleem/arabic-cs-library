@@ -174,7 +174,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "runtimeExecutable": "/Users/me/.nvm/versions/node/v16.14.0/bin/node"
 ```
 
-## نوع الطلب `attach` (خصائص خاصة)**
+## `attach` Request Type (Specific Properties)** (نوع الطلب `attach` (خصائص خاصة)**)
 
 عند استخدام `request: "attach"`، تختلف بعض الخصائص أو يتغيّر معناها:
 
@@ -185,7 +185,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 - **`localRoot` (اختياري):** جذر المصدر المحلي للتنقيح عن بُعد. ويساعد هذا Visual Studio Code في العثور على ملفات المصدر إذا كانت المسارات على الجهاز البعيد مختلفة.
 - **`remoteRoot` (اختياري):** جذر المصدر البعيد للتنقيح عن بُعد.
 
-## أمثلة على الإعدادات
+## Example Configurations (أمثلة على الإعدادات)
 
 فيما يلي بعض إعدادات `launch.json` الشائعة لسيناريوهات مختلفة:
 
@@ -259,7 +259,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 }
 ```
 
-## الإعدادات المركّبة
+## Compound Configurations (الإعدادات المركّبة)
 
 تتيح لك الإعدادات المركّبة تشغيل عدّة إعدادات تنقيح في آنٍ واحد. وهذا مفيد بشكل خاص في السيناريوهات المعقّدة، مثل تشغيل خادم للجهة الخلفية وتطبيق للجهة الأمامية في الوقت نفسه. وتعريف الإعداد المركّب يكون بإضافة مصفوفة `compounds` في جذر ملف `launch.json`. ويحدّد كل إعداد مركّب اسمًا ومصفوفة من الإعدادات التي تُشغَّل معًا.
 
@@ -274,7 +274,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 
 > **استخدم الإعدادات المركّبة لتبسيط سير عمل تنقيح العمليات المتعدّدة من دون الحاجة إلى تشغيل كل إعداد يدويًا.**
 
-## استخدام متغيّرات التنقيح
+## Using Debug Variables (استخدام متغيّرات التنقيح)
 
 يدعم Visual Studio Code مجموعة من المتغيّرات المعرّفة مسبقًا داخل `launch.json`، مثل `${workspaceFolder}` و`${file}` و`${env:VARIABLE_NAME}`. وتتيح لك هذه المتغيّرات كتابة إعدادات ديناميكية تتلاءم مع بيئتك. فمثلًا، يُحلّ `${workspaceFolder}` دائمًا إلى جذر مشروعك، مما يجعل إعدادك قابلًا للنقل بين الأجهزة المختلفة.
 
@@ -284,7 +284,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 
 > **استفد من هذه المتغيّرات لإنشاء إعدادات تشغيل مرنة تتكيّف تلقائيًا مع تغيّرات بنية مساحة عملك.**
 
-## إجراء جاهزية الخادم
+## Server Ready Action (إجراء جاهزية الخادم)
 
 عند تنقيح تطبيقات الويب، يلزمك غالبًا انتظار أن يصبح خادم التطوير جاهزًا للعمل بالكامل قبل إرفاق المُنقّح. وتتيح لك خاصية `serverReadyAction` تحديد نمط تراقبه في المخرَج. وما إن يُكتشف النمط حتى يمكن لـ VS Code أن يفتح عنوان URL تلقائيًا أو يرفق المُنقّح.
 

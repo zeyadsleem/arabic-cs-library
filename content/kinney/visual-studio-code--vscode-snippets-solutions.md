@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 
 في ما يلي بعض الحلول الممكنة [لهذه التمارين حول إنشاء المقاطع في Visual Studio Code](https://stevekinney.com/courses/visual-studio-code/vscode-snippet-exercises).
 
-## دالة أساسية
+## Basic Function (دالة أساسية بسيطة)
 
 ```json
 {
@@ -18,7 +18,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## دالة سهمية
+## Arrow Function (دالة سهمية مختصرة)
 
 ```json
 {
@@ -30,7 +30,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## دالة غير متزامنة
+## Async Function (دالة غير متزامنة)
 
 ```json
 {
@@ -46,7 +46,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## صنف أساسي
+## Basic Class (صنف أساسي بسيط)
 
 ```json
 {
@@ -58,7 +58,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## تابع الصنف
+## Class Method (تابع داخل الصنف)
 
 ```json
 {
@@ -70,7 +70,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## خاصية خاصة
+## Private Property (خاصية خاصة بالصنف)
 
 ```json
 {
@@ -82,7 +82,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## استيراد أساسي
+## Basic Import (استيراد أساسي بسيط)
 
 ```json
 {
@@ -94,7 +94,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## استيراد الكل
+## Import All (استيراد كل الصادرات)
 
 ```json
 {
@@ -106,7 +106,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## اسم نوع بديل
+## Type Alias (اسم نوع بديل)
 
 ```json
 {
@@ -118,7 +118,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## Promise
+## Promise (كائن الوعد)
 
 ```json
 {
@@ -130,7 +130,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## طلب `Workspace` أساسي
+## Basic `Workspace` Request (طلب `Workspace` أساسي)
 
 ```json
 {
@@ -153,7 +153,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## استيراد التصدير الافتراضي
+## Import Default Export (استيراد التصدير الافتراضي للملف)
 
 ```json
 {
@@ -165,7 +165,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## مسار Express أساسي
+## Basic Express Route (مسار أساسي في Express)
 
 ```json
 {
@@ -182,7 +182,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## مكوّن React أساسي
+## Basic React Component (مكوّن أساسي في React)
 
 ```json
 {
@@ -208,7 +208,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## مقطع ترويسة الملف
+## File Header Snippet (مقطع ترويسة الملف)
 
 ```json
 {
@@ -225,7 +225,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## التحويل إلى أحرف كبيرة
+## Transform to Uppercase (التحويل إلى أحرف كبيرة)
 
 ```json
 {
@@ -240,7 +240,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets-solu
 }
 ```
 
-## الإحاطة بـ `try…catch`
+## Surround with `try…catch` (الإحاطة بـ `try…catch`)
 
 ```json
 {

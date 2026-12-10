@@ -4,9 +4,9 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/snippets-libraries-and-extensions"
 ---
 
-## مكتبات المقتطفات وإضافاتها
+## Snippet Libraries and Extensions (مكتبات المقتطفات وإضافاتها)
 
-### المقتطفات المدمجة
+### Built-in Snippets (المقتطفات المدمجة)
 
 يأتي Visual Studio Code بمجموعة من المقتطفات المدمجة لكثير من اللغات الشائعة. وتوفّر هذه المقتطفات بنى شيفرة أساسية، وهي نقطة بداية جيدة لفهم استخدام المقتطفات.
 
@@ -20,7 +20,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/snippets-libraries-a
 
 استكشف المقتطفات المدمجة للغات التي تستخدمها بانتظام لتكتشف اختصارات سريعة وتفهم أنماط الشيفرة الشائعة.
 
-### مقتطفات المجتمع: الإضافات والمكتبات
+### Community Snippets: Extensions and Libraries (مقتطفات المجتمع: الإضافات والمكتبات)
 
 يعجّ سوق إضافات Visual Studio Code بإضافات ومكتبات مقتطفات أنشأها المجتمع. وتوفّر هذه الإضافات مجموعات مقتطفات جاهزة للغات وأطر ومكتبات متنوّعة، فتوفّر عليك عناء إنشاء كل شيء من الصفر.
 
@@ -28,14 +28,14 @@ source: "https://stevekinney.com/courses/visual-studio-code/snippets-libraries-a
 >
 > الناس يحبّونها، لكني شخص متوتّر *جدًا* وأفضّل بناء مقتطفاتي بنفسي. وقد تختلف تجربتك.
 
-### انطلق للبحث عن إضافة مقتطفات
+### Go Hunting for a Snippets Extension (انطلق للبحث عن إضافة مقتطفات)
 
 1. **افتح عرض الإضافات:** انقر أيقونة الإضافات في شريط النشاط على جانب Visual Studio Code (أو اضغط `Ctrl+Shift+X` / `Cmd+Shift+X`).
 2. **ابحث عن “snippets”:** في شريط البحث في سوق الإضافات، اكتب “snippets” ثم اللغة أو الإطار الذي يهمّك (مثل “snippets javascript” و “snippets react” و “snippets python”).
 3. **تصفّح وثبّت:** استكشف نتائج البحث. وابحث عن إضافات بتقييمات جيدة وعدد تثبيتات كبير وتحديثات حديثة. واقرأ وصف الإضافة وميزاتها لترى إن كانت تلبي احتياجاتك.
 4. **ثبّت الإضافة:** انقر زر “Install” لتثبيت الإضافة. وسينزّل Visual Studio Code الإضافة وينشّطها.
 
-### بعض الخيارات الشائعة
+### Some Popular Options (بعض الخيارات الشائعة)
 
 - **ES7+ React/Redux/React-Native snippets:** لتطوير React.
 - **Python Snippets:** لتطوير Python.
@@ -46,7 +46,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/snippets-libraries-a
 - **HTML Snippets:** مقتطفات HTML محسّنة.
 - **CSS Peek:** وإن كان مخصّصًا أساسًا للنظر في CSS، فهو يتضمّن غالبًا مقتطفات CSS.
 
-### إنشاء إضافات المقتطفات
+### Creating Snippet Extensions (إنشاء إضافات المقتطفات)
 
 > **سنتحدّث أكثر عن الإضافات لاحقًا.**
 >

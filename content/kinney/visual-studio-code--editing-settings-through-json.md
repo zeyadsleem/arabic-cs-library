@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/editing-settings-thr
 
 يوفّر محرّر الإعدادات واجهة مرئية مريحة، لكن تحرير ملف `settings.json` مباشرةً يمنحك تحكّمًا أكثر تقدمًا وهو ضروري لبعض التخصيصات. وملفات `settings.json` هي ملفات نصية عادية مصاغة بتنسيق JSON (JavaScript Object Notation).
 
-## الوصول إلى `settings.json`
+## Accessing `settings.json` (الوصول إلى `settings.json`)
 
 - **محرّر الإعدادات:** في محرّر الإعدادات، انقر أيقونة “Open Settings (JSON)” في الزاوية العلوية اليمنى. وسيفتح ذلك ملف `settings.json` للنطاق المحدّد حاليًا (User أو Workspace).
 - **لوحة الأوامر:** افتح لوحة الأوامر (`Ctrl+Shift+P` أو `Cmd+Shift+P`) ونفّذ “Preferences: Open Settings (JSON)“. يفتح ذلك ملف `settings.json` الخاص بـ User. ولفتح ملف `settings.json` الخاص بـ Workspace، نفّذ “Preferences: Open Workspace Settings (JSON)“.
@@ -17,7 +17,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/editing-settings-thr
 - **macOS** `$HOME/Library/Application\ Support/Code/User/settings.json`
 - **Linux** `$HOME/.config/Code/User/settings.json`
 
-### صياغة JSON ومخطّطه
+### JSON Syntax and Schema (صياغة JSON ومخطّطه)
 
 ```json
 {
@@ -46,7 +46,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/editing-settings-thr
 }
 ```
 
-## تهيئة متقدّمة باستخدام `settings.json`
+## Advanced Configuration with `settings.json` (تهيئة متقدّمة باستخدام `settings.json`)
 
 **التعليقات:** في حين أن JSON نفسه لا يدعم التعليقات، فإن ملف `settings.json` في Visual Studio Code يسمح بالتعليقات أحادية السطر (`//`) ومتعددة الأسطر (`/* … */`) للتوثيق والملاحظات.
 

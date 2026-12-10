@@ -28,7 +28,7 @@ test('it should increment with the "Increment" button is pressed', () => {
 });
 ```
 
-## استخدام `userEvent`
+## Using `userEvent` (استخدام `userEvent`)
 
 قد تكون محاولتنا الأولى شيئًا كهذا:
 
@@ -64,7 +64,7 @@ test('it should increment with the "Increment" button is pressed', async () => {
 });
 ```
 
-## ترويج إضافي لـ `user-event`
+## Additional Hype for `user-event` (ترويج إضافي لـ `user-event`)
 
 قد لا تكون مقتنعًا تمامًا بـ `user-event` بعد، لكنها تأتي مع مجموعة أخرى من المزايا يصعب محاكاتها يدويًا. على سبيل المثال، لنفترض أنك أردت محاكاة مستخدم يضغط باستمرار على مفتاح Shift الأيسر:
 

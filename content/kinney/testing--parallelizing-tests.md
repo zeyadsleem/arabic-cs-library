@@ -87,6 +87,6 @@ describe.concurrent('sleep', () => {
 
 الآن سينطلق كل اختبار من الاختبارات الأربعة في الوقت نفسه. وقد قلّص هذا الزمن الكلي للمجموعة من نحو 3.77 ثانية إلى 1.5 ثانية (وهو أطول زمن نوم مرّرناه).
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 - [Vitest: تشغيل الاختبارات بالتزامن](https://vitest.dev/guide/features.html#running-tests-concurrently)

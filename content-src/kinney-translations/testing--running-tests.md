@@ -34,7 +34,7 @@ npx vitest --ui
 
 بشكل افتراضي، يشغّل معظم مشغّلات الاختبارات *كل* اختبار يوافق أي اصطلاح لتسمية الملفات صُمّمت عليه. لكن يمكنك التحكّم في ذلك بعض الشيء عبر [تزويد مرشّح للاختبارات التي تريد تشغيلها](https://stevekinney.com/courses/testing/filtering-tests).
 
-## قراءات إضافية
+## Additional Reading (قراءات إضافية)
 
 - [ترشيح الاختبارات](https://stevekinney.com/courses/testing/filtering-tests)
 - [تنظيم الاختبارات والتعليق عليها](https://stevekinney.com/courses/testing/organizing-and-annotating-tests)

@@ -19,11 +19,11 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-debugging-bas
 
 ![إعداد تهيئة التشغيل](/images/kinney/642f8d223e160b1d.webp)
 
-## معًا
+## Together (معًا)
 
 سنتنقّل في مثال `maths` في [هذا المستودع].
 
-## تمرين: تصحيح تطبيق Express
+## Exercise: Debugging an Express Application (تمرين: تصحيح تطبيق Express)
 
 أعدّ ملف `launch.json`. وإليك مثالًا لملف `launch.json` *بالغ البساطة*.
 

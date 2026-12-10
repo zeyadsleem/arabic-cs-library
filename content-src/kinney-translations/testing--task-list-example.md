@@ -2,7 +2,7 @@
 title: "بناء قائمة مهام باستخدام Vitest"
 ---
 
-## بناء تطبيق قائمة مهام في React بالتطوير المدفوع بالاختبارات مع Vitest
+## Building a To-Do List Application in React Using Test-Driven Development with Vitest (بناء تطبيق قائمة مهام في React بالتطوير المدفوع بالاختبارات مع Vitest)
 
 **جدول المحتويات**
 
@@ -69,7 +69,7 @@ title: "بناء قائمة مهام باستخدام Vitest"
 <span class="line"><span style="color:#D6DEEB">├── vite</span><span style="color:#C792EA;font-style:italic">.</span><span style="color:#FAF39F;font-style:italic">config</span><span style="color:#C792EA;font-style:italic">.</span><span style="color:#BAEBE2">js</span></span>
 <span class="line"><span style="color:#D6DEEB">└── vitest</span><span style="color:#C792EA;font-style:italic">.</span><span style="color:#FAF39F;font-style:italic">config</span><span style="color:#C792EA;font-style:italic">.</span><span style="color:#BAEBE2">js</span></span></code>
 
-### فهم التطوير المدفوع بالاختبارات
+### Understanding Test-Driven Development (فهم التطوير المدفوع بالاختبارات)
 
 **التطوير المدفوع بالاختبارات (TDD)** مقاربة لتطوير البرمجيات تقوم فيها بما يلي:
 
@@ -81,7 +81,7 @@ title: "بناء قائمة مهام باستخدام Vitest"
 
 غالبًا ما تُسمّى هذه الدورة **الأحمر-الأخضر-إعادة الهيكلة** (Red-Green-Refactor).
 
-### تهيئة React مع Vitest
+### Setting Up React with Vitest (تهيئة React للعمل مع Vitest)
 
 1. **هيّئ Vitest** أنشئ ملف `vitest.config.js` في الدليل الجذر: <code><span class="line"><span style="color:#637777;font-style:italic">// vitest.config.js</span></span>
 <span class="line"><span style="color:#C792EA;font-style:italic">import</span><span style="color:#D6DEEB"> { defineConfig } </span><span style="color:#C792EA;font-style:italic">from</span><span style="color:#D9F5DD"> '</span><span style="color:#ECC48D">vitest/config</span><span style="color:#D9F5DD">'</span><span style="color:#D6DEEB">;</span></span>
@@ -108,7 +108,7 @@ title: "بناء قائمة مهام باستخدام Vitest"
 <span class="line"><span style="color:#D6DEEB"> }</span></span>
 <span class="line"><span style="color:#D6DEEB">}</span></span></code>
 
-### تصميم تطبيق قائمة المهام
+### Designing the To-Do List Application (تصميم تطبيق قائمة المهام)
 
 **المزايا:**
 
@@ -124,11 +124,11 @@ title: "بناء قائمة مهام باستخدام Vitest"
 - `PUT /api/todos/:id`: تحديث مهمة.
 - `DELETE /api/todos/:id`: حذف مهمة.
 
-### تنفيذ التطبيق بالتطوير المدفوع بالاختبارات
+### Implementing the Application with TDD (تنفيذ التطبيق بالتطوير المدفوع بالاختبارات)
 
-#### إنشاء مكوّن `ToDoList`
+#### Creating the `ToDoList` Component (إنشاء مكوّن `ToDoList`)
 
-##### الخطوة 1: اكتب الاختبار (الأحمر)
+##### Red) (الخطوة 1: اكتب الاختبار (الأحمر)
 
 أنشئ `src/tests/ToDoList.test.jsx`:
 
@@ -182,7 +182,7 @@ npm run test
 
 يفشل الاختبار لأن مكوّن `ToDoList` غير موجود.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
+##### Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
 
 أنشئ `src/components/ToDoList.jsx`:
 
@@ -227,17 +227,17 @@ npm run test
 
 ينبغي أن ينجح الاختبار.
 
-##### الخطوة 5: أعد الهيكلة (إن لزم)
+##### if necessary) (الخطوة 5: أعد الهيكلة (إن لزم)
 
 لا حاجة إلى إعادة هيكلة فورية.
 
-#### جلب المهام من واجهة برمجة تطبيقات
+#### Fetching To-Dos From an API (جلب المهام من واجهة برمجة تطبيقات)
 
 سبق أن نفّذنا جلب المهام في الخطوة السابقة.
 
-#### إضافة مهمة جديدة
+#### Adding a New To-Do (إضافة مهمة جديدة)
 
-##### الخطوة 1: اكتب الاختبار (الأحمر)
+##### Red) (الخطوة 1: اكتب الاختبار (الأحمر)
 
 حدّث `src/tests/ToDoList.test.jsx`:
 
@@ -289,7 +289,7 @@ npm run test
 
 يفشل الاختبار لأن المُدخل والزر غير موجودين.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
+##### Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
 
 حدّث `src/components/ToDoList.jsx`:
 
@@ -358,13 +358,13 @@ npm run test
 
 ينبغي أن ينجح الاختبار.
 
-##### الخطوة 5: أعد الهيكلة (إن لزم)
+##### if necessary) (الخطوة 5: أعد الهيكلة (إن لزم)
 
 فكّر في معالجة الأخطاء وتحسين تحديثات الحالة.
 
-#### تعليم مهمة كمكتملة
+#### Marking a To-Do as Completed (تعليم مهمة كمكتملة)
 
-##### الخطوة 1: اكتب الاختبار (الأحمر)
+##### Red) (الخطوة 1: اكتب الاختبار (الأحمر)
 
 حدّث `src/tests/ToDoList.test.jsx`:
 
@@ -404,7 +404,7 @@ npm run test
 
 يفشل الاختبار لأن مربع الاختيار غير موجود.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
+##### Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
 
 حدّث `src/components/ToDoList.jsx`:
 
@@ -448,13 +448,13 @@ npm run test
 
 ينبغي أن ينجح الاختبار.
 
-##### الخطوة 5: أعد الهيكلة (إن لزم)
+##### if necessary) (الخطوة 5: أعد الهيكلة (إن لزم)
 
 حسّن `fetchTodos` لتجنّب طلبات الشبكة غير الضرورية.
 
-#### حذف مهمة
+#### Deleting a To-Do (حذف مهمة)
 
-##### الخطوة 1: اكتب الاختبار (الأحمر)
+##### Red) (الخطوة 1: اكتب الاختبار (الأحمر)
 
 حدّث `src/tests/ToDoList.test.jsx`:
 
@@ -500,7 +500,7 @@ npm run test
 
 يفشل الاختبار لأن المكوّن لا يصيّر زر حذف بعد.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
+##### Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (الأخضر)
 
 حدّث `src/components/ToDoList.jsx`:
 
@@ -545,11 +545,11 @@ npm run test
 
 ينبغي أن ينجح الاختبار.
 
-##### الخطوة 5: أعد الهيكلة (إن لزم)
+##### if necessary) (الخطوة 5: أعد الهيكلة (إن لزم)
 
 فكّر في استخراج استدعاءات واجهة برمجة التطبيقات إلى وحدة خدمة صغيرة إن بدأ المكوّن يتولّى مسؤوليات كثيرة.
 
-### محاكاة واجهة برمجة التطبيقات باستخدام MSW
+### Mocking the API with MSW (محاكاة واجهة برمجة التطبيقات باستخدام MSW)
 
 يتيح لك **Mock Service Worker (MSW)** اختبار المكوّن في مواجهة سلوك شبكي واقعي دون تغيير شيفرة الإنتاج. استخدمنا في هذا الدليل:
 
