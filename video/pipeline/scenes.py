@@ -65,6 +65,7 @@ def section(scene: dict) -> str:
     body += f"""
 <div class="cbody">
   <div class="kicker"><div class="eyebrow rubric">{esc(scene["kicker"])}</div><div class="line"></div></div>
+  {f'<div class="title-en" style="font-family:var(--latin);font-size:{int(title_px*0.42)}px;color:#5f646d;letter-spacing:0.01em;white-space:nowrap;margin-bottom:6px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
   <h1 style="font-size:{title_px}px">{esc(scene["title"])}</h1>
   <div class="late">
     {items_html(scene.get("items", []), scene.get("item_px", 34), scene.get("item_pad", 22))}

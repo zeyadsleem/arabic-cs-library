@@ -1,9 +1,9 @@
 {
  "id": "sicp/1-2-procedures",
  "book": "sicp",
- "title": "الإجراءات والعمليات التي تولّدها",
- "head_left": "بنية وتفسير برامج الحاسوب",
- "head_right": "فصلًا فصلًا · القسم 1.2",
+ "title": "Procedures and the Processes They Generate (الإجراءات والعمليات التي تولّدها)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 1.2 (القسم 1.2)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -31,7 +31,8 @@
    ],
    "id": "sicp-1-2-p01",
    "narration": "حتى الآن نظرنا في عناصر البرمجة: عمليات أوّلية، وتركيب، وتجريد. الآن ننظر في النتيجة: ما الذي يحدث فعلًا عندما يعمل إجراء؟ سنرى أن الإجراء يصف العملية، وأن إجراءين متشابهين قد يولّدان عمليتين مختلفتين تمامًا.",
-   "reveal_at": "auto"
+   "reveal_at": "auto",
+   "title_en": "Procedures and the Processes They Generate"
   },
   {
    "template": "section",

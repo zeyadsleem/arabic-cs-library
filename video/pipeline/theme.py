@@ -53,8 +53,8 @@ h1{font-family:"IBM Plex Sans Arabic";font-weight:600;line-height:1.28}
 HEAD_TMPL = """<div class="head"><div class="l">{left}</div><div>{right}</div></div>
 <div class="hrule"></div>"""
 
-DEFAULT_HEAD_LEFT = "بنية وتفسير برامج الحاسوب"
-DEFAULT_HEAD_RIGHT = "نظرة عامة · الفيديو الأول"
+DEFAULT_HEAD_LEFT = "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)"
+DEFAULT_HEAD_RIGHT = "Section by section (فصلًا فصلًا)"
 
 HEAD = HEAD_TMPL.format(left=DEFAULT_HEAD_LEFT, right=DEFAULT_HEAD_RIGHT)
 
