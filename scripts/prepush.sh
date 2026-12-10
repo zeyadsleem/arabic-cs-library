@@ -16,6 +16,12 @@
 #
 # The script stops before committing on purpose: read the staged list, commit
 # it with your own message, then push.
+#
+# The last check gates the push on the staged pages only: a Latin fragment
+# welded to Arabic letters (no space between them) fails, because that is the
+# shape a terminology pass leaves behind when it edits inside an Arabic
+# sentence. Scoping to staged pages means a course's backlog cannot block
+# another course's push.
 
 set -euo pipefail
 
@@ -109,6 +115,10 @@ done
 echo
 echo "==> still modified but not staged (yours to judge):"
 git diff --name-status
+
+echo
+echo "==> foreign tokens on the staged pages (a welded fragment fails the push)"
+node scripts/check-foreign-tokens.mjs --staged
 
 cat <<'MSG'
 

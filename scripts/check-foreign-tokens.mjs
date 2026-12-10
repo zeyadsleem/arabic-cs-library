@@ -181,7 +181,7 @@ function usage(message) {
 }
 
 const args = process.argv.slice(2);
-const flags = { all: false, json: false, summary: false, gate: false, limit: 25 };
+const flags = { all: false, json: false, summary: false, gate: false, staged: false, limit: 25 };
 const positional = [];
 for (let i = 0; i < args.length; i += 1) {
   const arg = args[i];
@@ -189,11 +189,12 @@ for (let i = 0; i < args.length; i += 1) {
   else if (arg === '--json') flags.json = true;
   else if (arg === '--summary') flags.summary = true;
   else if (arg === '--gate') flags.gate = true;
+  else if (arg === '--staged') flags.staged = true;
   else if (arg === '--limit') flags.limit = Number(args[++i]);
   else if (arg.startsWith('-')) usage(`Unknown option ${arg}`);
   else positional.push(arg);
 }
-if (!flags.all && positional.length !== 1) usage('Give one course name, or --all.');
+if (!flags.all && !flags.staged && positional.length !== 1) usage('Give one course name, --all, or --staged.');
 
 // Words the page's source uses, cached per source file: the resolver can hand
 // back the same chapter file for several pages.
@@ -271,6 +272,34 @@ function sourceUsesLoosely(words, prefixes, token) {
   const base = token.toLowerCase().replace(/'/g, '');
   if (base.length < 4) return false;
   return prefixes.has(base.slice(0, Math.min(base.length, 8)));
+}
+
+// Spans where Latin is deliberate: an inline code span, a link, bold, a
+// parenthetical gloss, an attribute block, a URL. A token inside one is not a
+// paste, whatever it is.
+const PROTECTED = /`[^`]*`|!?\[[^\]]*\]\([^)]*\)|\*\*[^*]*\*\*\([^)]*\)|\([^)]*\)|\{[^}]*\}|https?:\/\/\S+/g;
+
+// A closed-class English word inside an Arabic sentence is never deliberate:
+// it cannot be a term, it cannot be a name, and the source having it somewhere
+// does not explain it opening a clause in the middle of an Arabic page. This is
+// the shape the source comparison cannot see, because the word is in the
+// source.
+const FUNCTION_WORDS = new Set(
+  ('there the this that these those is are was were be been being of and or but for with from ' +
+    'to in on at by as if then than when where which who whom whose it its you your we our they ' +
+    'their he she his her not no can will would should could may might must have has had do does ' +
+    'did so such also however thus therefore because while after before both each other more ' +
+    'most some any all only very just up out about into over under between through during').split(' ')
+);
+
+function analyseLine(line) {
+  const protectedAt = new Array(line.length).fill(false);
+  PROTECTED.lastIndex = 0;
+  let match;
+  while ((match = PROTECTED.exec(line)) !== null) {
+    for (let i = match.index; i < match.index + match[0].length; i += 1) protectedAt[i] = true;
+  }
+  return protectedAt;
 }
 
 // Inline code, URLs and HTML carry Latin that is not prose and is not expected
@@ -364,13 +393,59 @@ function foreignTokensIn(pageFile, course) {
         line: index + 1,
         token,
         glued,
+        kind: glued ? 'welded' : 'free',
+        excerpt: line.trim().slice(0, 160),
+      });
+    }
+  });
+  // The source comparison cannot see an English word the source does use, so
+  // look for one wedged between Arabic words on a mostly-Arabic line.
+  lines.forEach((line, index) => {
+    const prose = proseOnly(line);
+    if (!ARABIC_LETTER.test(prose)) return;
+    const arabic = (prose.match(/[\u0621-\u063A\u0641-\u064A]/g) || []).length;
+    const latin = (prose.match(/[A-Za-z]/g) || []).length;
+    if (arabic <= latin) return;
+    // A heading is bilingual by design, and an English phrase is a gloss or a
+    // quotation: the defect is one isolated English word between Arabic ones.
+    if (/^\s*#/.test(line)) return;
+    const protectedAt = analyseLine(line);
+    LATIN_TOKEN.lastIndex = 0;
+    let match;
+    while ((match = LATIN_TOKEN.exec(prose)) !== null) {
+      const token = match[0];
+      if (!FUNCTION_WORDS.has(token.toLowerCase())) continue;
+      if (protectedAt[match.index]) continue;
+      const before = prose.slice(0, match.index);
+      const after = prose.slice(match.index + token.length);
+      const arabicBefore = /[\u0621-\u063A\u0641-\u064A][^A-Za-z]*$/.test(before);
+      const arabicAfter = /^[^A-Za-z]*[\u0621-\u063A\u0641-\u064A]/.test(after);
+      const latinBefore = /[A-Za-z][^A-Za-z]*$/.test(before);
+      const latinAfter = /^[^A-Za-z]*[A-Za-z]/.test(after);
+      // Isolated: Arabic on one side and nothing Latin running into it on the
+      // other. "There" opening an Arabic clause qualifies; "And Many More"
+      // does not.
+      const isolated = (arabicBefore && !latinAfter) || (arabicAfter && !latinBefore);
+      if (!isolated) continue;
+      hits.push({
+        page: path.relative(root, pageFile),
+        line: index + 1,
+        token,
+        glued: false,
+        kind: 'function-word',
         excerpt: line.trim().slice(0, 160),
       });
     }
   });
   const coverage = found ? coverageOf(lines.map((line) => proseOnly(line)), words) : 0;
-  if (found && coverage < MIN_COVERAGE) return { hits: [], skipped: true, coverage };
-  return { hits: hits.filter((hit) => hit.glued || coverage >= MIN_COVERAGE), skipped: false, coverage };
+  if (found && coverage < MIN_COVERAGE) {
+    return { hits: hits.filter((hit) => hit.kind !== 'free'), skipped: true, coverage };
+  }
+  return {
+    hits: hits.filter((hit) => hit.kind !== 'free' || coverage >= MIN_COVERAGE),
+    skipped: false,
+    coverage,
+  };
 }
 
 function courseDirs() {
@@ -396,6 +471,86 @@ function pagesOf(course) {
   return out;
 }
 
+// The gate: only the pages this push touches, and only the welded shape.
+//
+// A translation can leave a stump of an English word welded to the Arabic it
+// was written into: the line stays valid markdown, the links resolve, and every
+// other check passes. Two from the library, on the HDFS page of aosabook:
+//   "gazillions" welded to the Arabic word before it, and the tail of
+//   "procedure" left behind mid-phrase.
+// Traced with git log -S, both came from the bulk translation commits, not from
+// the terminology passes. The gate is here so that new ones are not added on
+// top of them, whichever step would introduce them.
+// Scoping to staged pages means a push is judged on the damage it is carrying,
+// not on another course's backlog.
+const allowlistPath = path.join(root, 'scripts/foreign-token-allowlist.json');
+
+function allowlistEntries() {
+  if (!fs.existsSync(allowlistPath)) return [];
+  try {
+    const raw = JSON.parse(fs.readFileSync(allowlistPath, 'utf8'));
+    const list = Array.isArray(raw) ? raw : raw.entries || [];
+    return list.filter((entry) => entry && typeof entry.page === 'string' && typeof entry.token === 'string');
+  } catch (error) {
+    console.error(`Ignoring unreadable ${path.relative(root, allowlistPath)}: ${error.message}`);
+    return [];
+  }
+}
+
+if (flags.staged) {
+  const { execFileSync } = await import('node:child_process');
+  let staged = '';
+  try {
+    staged = execFileSync('git', ['diff', '--cached', '--name-only', '--diff-filter=ACM'], { encoding: 'utf8' });
+  } catch (error) {
+    console.error(`Could not read the staged list: ${error.message}`);
+    process.exit(1);
+  }
+  const pages = staged
+    .split('\n')
+    .map((line) => line.trim())
+    .filter((line) => line.startsWith('content/') && line.endsWith('.md'))
+    .filter((line) => fs.existsSync(path.join(root, line)));
+
+  if (!pages.length) {
+    console.log('Foreign tokens: no content pages staged, nothing to check.');
+    process.exit(0);
+  }
+
+  const excused = new Set(allowlistEntries().map((entry) => `${entry.page}\u0000${entry.token}`));
+  const weldedHits = [];
+  const reportHits = [];
+  for (const page of pages) {
+    const parts = page.split('/');
+    const course = parts[1];
+    const result = foreignTokensIn(path.join(root, page), course);
+    for (const hit of result.hits) {
+      if (hit.kind === 'welded') {
+        if (excused.has(`${hit.page}\u0000${hit.token}`)) continue;
+        weldedHits.push(hit);
+      } else {
+        reportHits.push(hit);
+      }
+    }
+  }
+
+  console.log(
+    `Foreign tokens on ${pages.length} staged page(s): ${weldedHits.length} welded, ${reportHits.length} reported (free-standing words and wedged English function words are a report line, not a gate).`
+  );
+  for (const hit of weldedHits) {
+    console.log(`  ${hit.page}:${hit.line}  ${hit.token}  ${hit.excerpt}`);
+  }
+  if (weldedHits.length) {
+    console.log('');
+    console.log('A Latin fragment welded to Arabic letters is left behind by an edit inside the');
+    console.log('Arabic sentence. Repair the sentence so the Arabic reads as it did before, or,');
+    console.log('for a name or unit that belongs there, record it in scripts/foreign-token-allowlist.json');
+    console.log('with the page, the token and the reason.');
+    process.exit(1);
+  }
+  process.exit(0);
+}
+
 const courses = flags.all ? courseDirs() : positional;
 const byCourse = [];
 const skippedPages = [];
@@ -415,8 +570,9 @@ for (const course of courses) {
   }
   if (skipped) skippedPages.push({ course, skipped });
   if (hits.length) {
-    const welded = hits.filter((hit) => hit.glued).length;
-    byCourse.push({ course, count: hits.length, glued: welded, free: hits.length - welded });
+    const welded = hits.filter((hit) => hit.kind === 'welded').length;
+    const wedged = hits.filter((hit) => hit.kind === 'function-word').length;
+    byCourse.push({ course, count: hits.length, glued: welded, wedged, free: hits.length - welded - wedged });
   }
   all.push(...hits);
 }
@@ -427,13 +583,21 @@ if (flags.json) {
 }
 
 if (flags.summary) {
-  const welded = all.filter((hit) => hit.glued).length;
-  console.log(`Latin words in Arabic prose that the page source never uses: ${all.length} (${welded} welded, ${all.length - welded} free-standing; report only)`);
+  const welded = all.filter((hit) => hit.kind === 'welded').length;
+  const wedged = all.filter((hit) => hit.kind === 'function-word').length;
+  console.log(
+    `Latin words in Arabic prose that do not belong there: ${all.length} (${welded} welded, ${wedged} wedged function words, ` +
+      `${all.length - welded - wedged} free-standing; report only)`
+  );
   process.exit(flags.gate && all.length ? 1 : 0);
 }
 
-const welded = all.filter((hit) => hit.glued).length;
-console.log(`Latin words in Arabic prose that the page source never uses: ${all.length} (${welded} welded to Arabic letters, ${all.length - welded} free-standing)`);
+const welded = all.filter((hit) => hit.kind === 'welded').length;
+const wedged = all.filter((hit) => hit.kind === 'function-word').length;
+console.log(
+  `Latin words in Arabic prose that do not belong there: ${all.length} (${welded} welded to Arabic letters, ` +
+    `${wedged} English function words wedged into an Arabic sentence, ${all.length - welded - wedged} free-standing words the source never uses)`
+);
 if (byCourse.length) {
   if (skippedPages.length) {
     console.log(
