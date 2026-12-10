@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/whats-next-services-youll-eventually-need",
+  "title": "ما التالي: خدمات ستحتاجها في النهاية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "next-logs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ أمر تحذف مجموعة سجلات CloudWatch للدالة؟",
+      "options": [
+        "`aws logs delete-log-group --log-group-name /aws/lambda/my-frontend-app-api`",
+        "`aws lambda delete-function`",
+        "`aws apigatewayv2 delete-api`",
+        "`aws s3 rm --recursive`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«aws logs delete-log-group --log-group-name /aws/lambda/my-frontend-app-api»"
+    },
+    {
+      "id": "next-recreate",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث لمجموعة سجلات CloudWatch بعد حذفها؟",
+      "options": [
+        "تعيد Lambda إنشاءها عند النشر",
+        "تُحذف نهائيًا",
+        "تُنقل إلى حساب آخر",
+        "تُؤرشف تلقائيًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«احذف مجموعة سجلات CloudWatch (تعيد Lambda إنشاءها عند النشر)»"
+    }
+  ]
+}

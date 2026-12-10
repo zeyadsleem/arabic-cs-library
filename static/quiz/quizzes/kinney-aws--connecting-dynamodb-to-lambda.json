@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/connecting-dynamodb-to-lambda",
+  "title": "ربط DynamoDB بـ Lambda",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ddb-uuid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُفضّل `crypto.randomUUID()` على `Date.now()` لتوليد المعرّف؟",
+      "options": [
+        "لأنه خالٍ من التصادم ولا يسرّب معلومات طابع زمني",
+        "لأنه أسرع",
+        "لأنه يعمل في Node 16",
+        "لأنه يُخزَّن كنص فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أصلي في Node 18+، وخالٍ من التصادم، ولا يسرّب معلومات طابع زمني كما يفعل `Date.now()`.»"
+    },
+    {
+      "id": "ddb-sdk",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني أن وقت التشغيل `nodejs22.x` يضمّن AWS SDK v3؟",
+      "options": [
+        "أن حزم `@aws-sdk/*` تُحلّ في وقت التشغيل دون شحنها في zip",
+        "أن الحزم تُحذف",
+        "أن التثبيت المحلي ممنوع",
+        "أن النسخة القديمة مطلوبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن وقت التشغيل `nodejs22.x` يضمّن AWS SDK v3، لذا فإن أي شيء تحت `@aws-sdk/*` يُحلّ في وقت التشغيل — ويكفي `npm install` المحلي للتحقق من الأنواع أثناء التطوير.»"
+    }
+  ]
+}

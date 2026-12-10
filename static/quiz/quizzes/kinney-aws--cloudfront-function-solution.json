@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cloudfront-function-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cfs-publish",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب أن تفعل بعد تحديث شيفرة الدالة؟",
+      "options": [
+        "تنشرها مرة أخرى لأن التحديث لا يغيّر إلا مرحلة التطوير",
+        "تعيد إنشاء التوزيع",
+        "تحذف الدالة",
+        "تعطّل التخزين المؤقت"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فالتحديث لا يغيّر إلا مرحلة `DEVELOPMENT`.»"
+    },
+    {
+      "id": "cfs-etag",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحتاج عند تمرير الإعدادات إلى `update-distribution`؟",
+      "options": [
+        "كائن `DistributionConfig` الداخلي وقيمة `ETag` كـ `--if-match`",
+        "الغلاف الخارجي فقط",
+        "معرّف الحساب فقط",
+        "شهادة ACM"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حين تمرّر الإعدادات إلى `update-distribution`، فأنت تحتاج كائن `DistributionConfig` الداخلي (لا الغلاف الخارجي) وقيمة `ETag` كقيمة `--if-match`.»"
+    }
+  ]
+}

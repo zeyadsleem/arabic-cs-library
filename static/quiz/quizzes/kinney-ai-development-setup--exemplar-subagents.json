@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/exemplar-subagents",
+  "title": "وكلاء فرعيون نموذجيون (Exemplar Subagents)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "exsa-handoff",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يسلّم الوكيل بعد كل جولة عمل؟",
+      "options": [
+        "الحكم الشرط والدليل لا نصّ المحادثة",
+        "نصّ المحادثة كاملًا",
+        "قائمة الملفات فقط",
+        "خطة المرحلة التالية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بعد كل جولة عمل، سلّم الحكم الشرط والدليل (مخرجات الاختبار، الفرق، لقطات الشاشة)، لا نصّ المحادثة أبدًا.»"
+    },
+    {
+      "id": "exsa-orch",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُبدأ وكيل التنسيق في المثال؟",
+      "options": [
+        "بـ `claude --agent orchestrator` فيدير الجلسة كلها",
+        "بفتح المحرّر",
+        "بتشغيل `agent`",
+        "بكتابة طلب عادي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ابدأه بـ `claude --agent orchestrator`، فيدير الجلسة كلها بدلًا من أن يبدأه أحد.»"
+    }
+  ]
+}

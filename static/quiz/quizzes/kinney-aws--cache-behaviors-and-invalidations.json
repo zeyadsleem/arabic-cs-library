@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cache-behaviors-and-invalidations",
+  "title": "سلوكات التخزين المؤقت وعمليات الإبطال",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cache-respect",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحترم CloudFront من الأصل بدلًا من التخزين الأعمى؟",
+      "options": [
+        "ترويسات `Cache-Control` ضمن حدود TTL",
+        "اسم الملف",
+        "نوع التوزيع",
+        "حجم الكائن"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بل تحترم ترويسات `Cache-Control` من أصلك (S3) ضمن حدود الحدّين الأدنى والأقصى لـ TTL:»"
+    },
+    {
+      "id": "cache-spa",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث لطلب مسار مثل `/dashboard/settings` في توزيع S3؟",
+      "options": [
+        "يرجع خطأ 403 أو 404 لأن الملف غير موجود",
+        "يعيد index.html تلقائيًا",
+        "يعيد 500",
+        "يعيد توجيهًا دائمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولا يوجد في S3 ملف اسمه `/dashboard/settings`، فتُرجع خطأ 403 أو 404.»"
+    }
+  ]
+}

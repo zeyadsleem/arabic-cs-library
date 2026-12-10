@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/cicd-pipeline-exercise",
+  "title": "التمرين 7: خط أنابيب CI/CD",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ci-lh",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحد الأدنى لدرجة أداء Lighthouse في التحقّق؟",
+      "options": [
+        "90/100",
+        "70/100",
+        "100/100",
+        "50/100"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يجب أن تكون درجة أداء Lighthouse الإجمالية 90/100 على الأقل.»"
+    },
+    {
+      "id": "ci-lcp",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "خلال أي مدة يجب أن يكون المحتوى الرئيسي مرئيًا؟",
+      "options": [
+        "2.5 ثانية",
+        "1 ثانية",
+        "5 ثوانٍ",
+        "250 مللي ثانية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يجب أن يكون المحتوى الرئيسي مرئيًا خلال 2.5 ثانية.»"
+    }
+  ]
+}

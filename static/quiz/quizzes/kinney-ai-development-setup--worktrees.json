@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/worktrees",
+  "title": "أشجار العمل (Worktrees)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wt-git",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف ينبغي للسكربتات أن تسأل Git عن المسار بدلًا من افتراض أن `.git` مجلد؟",
+      "options": [
+        "بـ `git rev-parse --show-toplevel` أو `--git-common-dir`",
+        "بقراءة `.git/config`",
+        "بـ `git status`",
+        "بـ `pwd`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينبغي للسكربتات أن تسأل Git بـ `git rev-parse --show-toplevel` أو `--git-common-dir` بدلًا من افتراض أن `.git` مجلد.»"
+    },
+    {
+      "id": "wt-node",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي لا ينبغي إنشاؤه كرابط رمزي في أشجار العمل؟",
+      "options": [
+        "`node_modules`",
+        "مجلد البناء",
+        "ذاكرة التنزيل المؤقتة",
+        "مجلد الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وشارك ذاكرة التنزيل المؤقتة، لكن لا تُنشئ رابطًا رمزيًا لـ `node_modules` أبدًا.»"
+    }
+  ]
+}

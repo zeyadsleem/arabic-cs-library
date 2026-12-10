@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/static-site-deployment-solution",
+  "title": "الحل: نشر موقع ثابت من البداية إلى النهاية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "deps-live",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي عنوان أصبح الموقع مباشرًا؟",
+      "options": [
+        "`https://d1234abcdef.cloudfront.net`",
+        "`https://example.com`",
+        "`https://my-frontend-app-assets.s3.us-east-1.amazonaws.com`",
+        "`https://abc123def4.execute-api.us-east-1.amazonaws.com`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«موقعك الثابت الآن مباشر على `https://d1234abcdef.cloudfront.net`، مقدَّمًا عالميًا عبر CloudFront، ومخزَّنًا في bucket S3 خاصة، ومؤمَّنًا بـ HTTPS عبر **certificate (شهادة)** CloudFront الافتراضية.»"
+    },
+    {
+      "id": "deps-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الملف الذي تُحفظ فيه إعدادات التوزيع؟",
+      "options": [
+        "`distribution-config.json`",
+        "`bucket-policy-oac.json`",
+        "`function.zip`",
+        "`lambda-s3-policy.json`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«احفظ ما يلي باسم `distribution-config.json`»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/writing-a-cloudfront-function",
+  "title": "كتابة دالة CloudFront",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cff-slash",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث عند طلب `/about/` دون الدالة؟",
+      "options": [
+        "تبحث S3 عن كائن مفتاحه الحرفي `about/` فلا تجده وتُرجع 403",
+        "تُقدَّم الصفحة",
+        "يُرجع 404",
+        "يُعاد التوجيه إلى `/about`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وعندما يطلب أحد `/about/`، تبحث S3 عن كائن مفتاحه الحرفي `about/` فلا تجده وتُرجع 403.»"
+    },
+    {
+      "id": "cff-rewrite",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تعيد الدالة كتابة المسار؟",
+      "options": [
+        "قبل أن تفحص CloudFront ذاكرتها المؤقتة",
+        "بعد استجابة S3",
+        "أثناء النشر",
+        "عند الخطأ فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذه الدالة تعيد كتابة المسار قبل أن تفحص CloudFront ذاكرتها المؤقتة أصلًا، فتتلقى S3 طلبًا لـ `about/index.html` بدلًا من ذلك.»"
+    }
+  ]
+}

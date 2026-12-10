@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/end-to-end-scratch-lab-api-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "e2es-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ معرّف HTTP API تفترضه الصفحة في الحل؟",
+      "options": [
+        "`abc123def4`",
+        "`123456789012`",
+        "`E1A2B3C4D5E6F7`",
+        "`d1234abcdef`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بافتراض وجود HTTP API قائمة بمعرّف `abc123def4`»"
+    },
+    {
+      "id": "e2es-secure",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ نوع يُخزَّن السر في Parameter Store؟",
+      "options": [
+        "`SecureString`",
+        "`String`",
+        "`StringList`",
+        "`SecretBinary`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«باستخدام Parameter Store كـ`SecureString`»"
+    }
+  ]
+}

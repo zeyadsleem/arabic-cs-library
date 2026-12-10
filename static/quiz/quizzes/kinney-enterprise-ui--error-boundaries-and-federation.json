@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/error-boundaries-and-federation",
+  "title": "حدود الأخطاء واتحاد الوحدات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fed-manifest",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين يجلب وقت تشغيل federation ملف البيان في المثال؟",
+      "options": [
+        "من `localhost:3001`",
+        "من `localhost:5173`",
+        "من CDN",
+        "من `mf-manifest.json` المحلي فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يجلب وقت تشغيل federation `mf-manifest.json` من `localhost:3001`.»"
+    },
+    {
+      "id": "fed-boundary",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تعترضه حدود الأخطاء؟",
+      "options": [
+        "الاستثناءات من `render()` ودورة الحياة وبواني المكوّنات التابعة",
+        "أخطاء الشبكة فقط",
+        "أخطاء البناء",
+        "أخطاء TypeScript"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهي تلفّ شجرة مكوّنات وتعترض الاستثناءات التي ترميها `render()`، أو توابع دورة الحياة، أو بواني المكوّنات التابعة.»"
+    }
+  ]
+}

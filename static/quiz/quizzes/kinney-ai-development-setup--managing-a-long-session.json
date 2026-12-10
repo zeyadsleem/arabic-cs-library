@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/managing-a-long-session",
+  "title": "إدارة جلسة طويلة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "long-edit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يؤثر تحرير `CLAUDE.md` في منتصف الجلسة فورًا؟",
+      "options": [
+        "لا، لا يفعل شيئًا بعد",
+        "نعم فورًا",
+        "نعم بعد إعادة التشغيل فقط",
+        "لا يمكن تحريره"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحرير `CLAUDE.md` في منتصف الجلسة لا يفعل شيئًا بعد»"
+    },
+    {
+      "id": "long-nested",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تعود ملفات `CLAUDE.md` المتداخلة والقواعد المرتبطة بمسارات؟",
+      "options": [
+        "عندما يقرأ الوكيل ملفًا مطابقًا مرة أخرى",
+        "بعد كل رسالة",
+        "عند بدء جلسة جديدة فقط",
+        "لا تعود أبدًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما ملفات `CLAUDE.md` المتداخلة والقواعد المرتبطة بمسارات فلا تعود حتى يقرأ الوكيل ملفًا مطابقًا مرة أخرى.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/security-review-checklist",
+  "title": "قائمة مراجعة الأمان",
+  "version": 1,
+  "questions": [
+    {
+      "id": "chk-arn",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي ARN يجب أن تشير سياسة الدور بدقة؟",
+      "options": [
+        "ARN الجدول المحدّد لا `arn:...:table/*`",
+        "`*`",
+        "ARN الحساب",
+        "ARN الحاوية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينبغي أن تشير سياسة IAM لديك إلى `arn:aws:dynamodb:us-east-1:123456789012:table/my-frontend-app-data`»"
+    },
+    {
+      "id": "chk-ddb",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأذونات التي يحتاجها الدور الذي يقرأ من DynamoDB؟",
+      "options": [
+        "`dynamodb:GetItem` و`dynamodb:Query` على الجدول المحدّد",
+        "`dynamodb:*` على `*`",
+        "`s3:GetObject`",
+        "`lambda:InvokeFunction`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فيحتاج الدور إلى `dynamodb:GetItem` و`dynamodb:Query` على جدولك المحدّد»"
+    }
+  ]
+}

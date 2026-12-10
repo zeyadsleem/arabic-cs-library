@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/connecting-api-gateway-to-lambda",
+  "title": "ربط API Gateway بـ Lambda",
+  "version": 1,
+  "questions": [
+    {
+      "id": "conn-format",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث إذا أغفلت `--payload-format-version`؟",
+      "options": [
+        "قد يلجأ API Gateway إلى الصيغة 1.0",
+        "يفشل النشر",
+        "تُلغى الدالة",
+        "يتغيّر نوع الحدث إلى 3.0"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا أغفلت `--payload-format-version`، فسيلجأ API Gateway إلى `1.0` في بعض إعدادات التكامل.»"
+    },
+    {
+      "id": "conn-url",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما شكل عنوان URL الذي تمنحه Lambda URLs؟",
+      "options": [
+        "`https://<id>.lambda-url.us-east-1.on.aws`",
+        "`https://<id>.execute-api.us-east-1.amazonaws.com`",
+        "`https://<id>.cloudfront.net`",
+        "`https://<id>.lambda.aws`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهي تمنحك عنوان URL بالشكل `https://<id>.lambda-url.us-east-1.on.aws` موصولًا مباشرة بدالة، مع مصادقة IAM اختيارية، دون تكلفة إضافية»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/patterns-for-keeping-context-useful",
+  "title": "إبقاء السياق مفيدًا",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ctx-write",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُكتب الدروس المستفادة لتُحفظ؟",
+      "options": [
+        "في `CLAUDE.md` أو توثيق المشروع أو تعديل لمهارة",
+        "في نص المحادثة",
+        "في ذاكرة النموذج",
+        "في سجل الطرفية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«واكتبه كقاعدة في `CLAUDE.md`، أو ملاحظة في توثيق المشروع، أو تعديل لمهارة.»"
+    },
+    {
+      "id": "ctx-bloat",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما تكلفة `CLAUDE.md` المحمّل دائمًا والمليء بالدروس؟",
+      "options": [
+        "يكلّف السياق الذي كان يُفترض أن يوفّره",
+        "يزيد السرعة",
+        "يقلّل عدد الملفات",
+        "يلغي القواعد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويكلّف `CLAUDE.md` المحمّل دائمًا والمليء بها السياق الذي كان يُفترض أن يوفّره.»"
+    }
+  ]
+}

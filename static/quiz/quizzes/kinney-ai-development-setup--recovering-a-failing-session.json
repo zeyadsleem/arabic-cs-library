@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/recovering-a-failing-session",
+  "title": "استعادة جلسة فاشلة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rec-reset",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يُستخدم `git reset --hard` بحسب الصفحة؟",
+      "options": [
+        "بعد أن تصبح نسخة العمل نظيفة والإيداعات إيداعاتك",
+        "في أي وقت",
+        "بعد الدفع إلى البعيد",
+        "قبل أي مراجعة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولا تستخدم `git reset --hard <trusted-commit>` إلا بعد أن تصبح نسخة العمل نظيفة والإيداعات إيداعاتك التي يجوز لك التخلص منها؛»"
+    },
+    {
+      "id": "rec-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القاعدة الافتراضية للمحاولات قبل `/clear`؟",
+      "options": [
+        "المحاولة الأصلية زائد تصحيحان فاشلان",
+        "محاولة واحدة",
+        "خمس محاولات",
+        "بلا حدّ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فالقاعدة الافتراضية هي المحاولة الأصلية زائد تصحيحان فاشلان، ثم `/clear`، الذي يبدأ محادثة جديدة بسياق فارغ.»"
+    }
+  ]
+}

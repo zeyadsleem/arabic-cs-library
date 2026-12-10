@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cloudwatch-alarms-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "alsol-200",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني قيمة 200 في مقياس أخطاء Lambda؟",
+      "options": [
+        "أن Lambda استدعت الدالة بنجاح لا أن الدالة نجحت",
+        "أن الدالة نجحت",
+        "أن الإنذار معطّل",
+        "أن الطلب فشل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فقيمة 200 تعني أن Lambda *استدعت* الدالة بنجاح، لا أن الدالة نجحت.»"
+    },
+    {
+      "id": "alsol-reset",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يعود الإنذار إلى حالته الفعلية؟",
+      "options": [
+        "في فترة التقييم التالية خلال 5 دقائق",
+        "بعد ساعة",
+        "بعد إعادة النشر",
+        "لا يعود أبدًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سيعود الإنذار إلى حالته الفعلية (`INSUFFICIENT_DATA` أو `OK`) في فترة التقييم التالية (خلال 5 دقائق).»"
+    }
+  ]
+}

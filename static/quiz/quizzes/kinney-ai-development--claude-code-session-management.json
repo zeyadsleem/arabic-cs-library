@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/claude-code-session-management",
+  "title": "إدارة الجلسات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sess-memory",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تنتمي المعرفة الدائمة بالمشروع؟",
+      "options": [
+        "إلى ملفات المستودع مثل `CLAUDE.md` والقواعد والمهارات والاختبارات",
+        "إلى نص المحادثة",
+        "إلى ذاكرة النموذج",
+        "إلى سجل الطرفية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فالمعرفة الدائمة بالمشروع تنتمي إلى ملفات مثل `CLAUDE.md` و`.claude/rules/*.md` والمهارات والاختبارات والسكربتات.»"
+    },
+    {
+      "id": "sess-truth",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مصدر الحقيقة عند استخدام الجلسات؟",
+      "options": [
+        "ملفات المستودع",
+        "المحادثة الحالية",
+        "سجل الأوامر",
+        "ذاكرة الأداة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكن ملفات المستودع يجب أن تبقى مصدر الحقيقة.»"
+    }
+  ]
+}

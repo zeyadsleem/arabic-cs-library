@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/edge-function-use-cases",
+  "title": "حالات الاستخدام الشائعة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "uc-size",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحد الذي يجب أن تتّسع له دالتك كاملة عند استخدام CloudFront Functions؟",
+      "options": [
+        "10 KB",
+        "1 MB",
+        "50 MB",
+        "37 MB"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فيجب أن تتّسع دالتك كاملة في 10 KB عند استخدام CloudFront Functions.»"
+    },
+    {
+      "id": "uc-country",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تتوفر ترويسة `cloudfront-viewer-country`؟",
+      "options": [
+        "فقط إذا كانت تهيئة سلوك الذاكرة المؤقتة تمرّرها",
+        "دائمًا",
+        "في Lambda@Edge فقط",
+        "عند تفعيل HTTPS"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تتوفر ترويسة `cloudfront-viewer-country` إلا إذا كانت تهيئة **cache behavior (سلوك الذاكرة المؤقتة)** لديك تمرّرها.»"
+    }
+  ]
+}

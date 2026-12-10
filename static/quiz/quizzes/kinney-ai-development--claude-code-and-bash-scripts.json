@@ -1,0 +1,55 @@
+{
+  "id": "kinney/ai-development/claude-code-and-bash-scripts",
+  "title": "Claude Code وسكربتات Bash",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bash-bang",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما السلوك الافتراضي للأوامر المُدخَلة بـ `!` في Claude Code؟",
+      "options": [
+        "تُطلق استجابة من Claude",
+        "تُنفَّذ بلا أي استجابة",
+        "تُحجب دائمًا",
+        "تُرسَل إلى خادم MCP"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فإن الأوامر المُدخَلة بـ `!` تُطلق استجابة من Claude افتراضيًا إلا إذا ضُبط [`respondToBashCommands`»"
+    },
+    {
+      "id": "bash-evidence",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف ينبغي التعامل مع مخرَج الطرفية؟",
+      "options": [
+        "كدليل",
+        "كانطباع عام",
+        "كملاحظة اختيارية",
+        "كتحذير فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهذا يجعل مخرَج الطرفية جزءًا من المحادثة. فتعامل معه كدليل.»"
+    },
+    {
+      "id": "bash-avoid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ الأوامر ينبغي تجنّبها؟",
+      "options": [
+        "ما قد يتوقف بلا نهاية أو يكتب إلى الإنتاج",
+        "أوامر القراءة فقط",
+        "سكربتات المستودع الموثّقة",
+        "أوامر الاختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تجنّب الأوامر التي قد تتوقف بلا نهاية، أو تكتب إلى الإنتاج، أو تغيّر حالة واسعة.»"
+    }
+  ]
+}

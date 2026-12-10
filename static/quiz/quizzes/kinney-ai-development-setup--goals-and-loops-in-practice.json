@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/goals-and-loops-in-practice",
+  "title": "الأهداف والحلقات عمليًا (Goals and Loops in Practice)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "loop0-zero",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل الخروج بالرمز `0` من سكربت التحقق؟",
+      "options": [
+        "يعطّل التحقّقات وإعادات المحاولة الآلية",
+        "يحجب كل شيء",
+        "يوقف الجلسة",
+        "يفتح طلب سحب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«و `0` يعطّل التحقّقات *و* إعادات المحاولة الآلية.»"
+    },
+    {
+      "id": "loop0-cap",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سقف المنع الذي يجب احترامه؟",
+      "options": [
+        "8",
+        "2",
+        "0",
+        "64"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«احترم سقف المنع البالغ 8، واجعل السكربت يخرج بالرمز `0` عند *أخطائه* الخاصة:»"
+    }
+  ]
+}
