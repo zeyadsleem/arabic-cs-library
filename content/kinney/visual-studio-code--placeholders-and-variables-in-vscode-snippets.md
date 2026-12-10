@@ -14,7 +14,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/placeholders-and-var
 
 ## Variable Transformation (تحويل المتغيّرات)
 
-تصبح متغيّرات المقتطف أقوى بإدماجها مع التحويلات (transformations). وتتيح لك التحويلات تعديل قيمة متغيّر قبل إدراجه في المقتطف. وصياغة التحويلات هي:
+تصبح متغيّرات المقتطف أقوى بإدماجها مع **transformations (التحويلات)**. وتتيح لك التحويلات تعديل قيمة متغيّر قبل إدراجه في المقتطف. وصياغة التحويلات هي:
 
 ```typescript
 ${variable_name/regular_expression/format_string/options}

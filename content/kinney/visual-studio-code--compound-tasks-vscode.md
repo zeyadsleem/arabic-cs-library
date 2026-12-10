@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/compound-tasks-vscode"
 ---
 
-تتيح لك المهام المركّبة تشغيل مهام متعددة بالتتابع. ويفيد ذلك في تنسيق مسارات عمل معقّدة.
+تتيح لك **compound tasks (المهام المركّبة)** تشغيل مهام متعددة بالتتابع. ويفيد ذلك في تنسيق مسارات عمل معقّدة.
 
 ```json
 {
