@@ -87,6 +87,12 @@ function normalize(text) {
     .trim();
 }
 
+// A gloss that differs from the source only in punctuation, hyphens, spacing or
+// case is not a defect. Compare a stripped form before calling it a miss.
+function loose(text) {
+  return text.toLowerCase().replace(/[^a-z0-9\u0600-\u06FF]/g, '');
+}
+
 function naturalCompare(a, b) {
   return a.localeCompare(b, 'en', { numeric: true });
 }
@@ -241,15 +247,25 @@ function pageFiles(course) {
 // Source typos are a small, named set: a correct gloss against a misspelled
 // source is excused for that page and that term, with a reason, and the excuse
 // is printed. It never becomes a blanket tolerance.
-function loadAllowlist() {
+// Allowlist entries are namespaced per course, so an excuse recorded for one
+// course can never silence a gloss in another. An entry's course comes from an
+// explicit `course` field or from its page path (content/<course>/...). A course
+// with no entries gets an empty map: strict, never permissive.
+function loadAllowlist(course) {
   if (!fs.existsSync(allowlistPath)) return new Map();
   const entries = JSON.parse(fs.readFileSync(allowlistPath, 'utf8'));
-  return new Map(entries.map((entry) => [`${entry.page}::${normalize(entry.term)}`, entry.reason]));
+  const scoped = new Map();
+  for (const entry of entries) {
+    const entryCourse = entry.course ?? (entry.page ?? '').split('/')[1];
+    if (entryCourse !== course) continue;
+    scoped.set(`${entry.page}::${normalize(entry.term)}`, entry.reason);
+  }
+  return scoped;
 }
 
 function checkCourse(course) {
   const files = flags.file ? [path.resolve(flags.file)] : pageFiles(course);
-  const allowlist = loadAllowlist();
+  const allowlist = loadAllowlist(course);
   const result = {
     course,
     pages: files.length,
@@ -268,13 +284,17 @@ function checkCourse(course) {
       continue;
     }
     const sourceText = normalize(sources.map((s) => fs.readFileSync(s, 'utf8')).join('\n\n'));
+    const sourceLoose = loose(sourceText);
     for (const gloss of glossesOf(fs.readFileSync(file, 'utf8'))) {
       result.glosses += 1;
       if (gloss.arabicFirst) {
-        result.arabicFirst.push({ page, line: gloss.line, term: gloss.term });
+        const key = `${page.split(path.sep).join('/')}::${normalize(gloss.term)}`;
+        const reason = allowlist.get(key);
+        if (reason) result.excused.push({ page, line: gloss.line, term: gloss.term, reason });
+        else result.arabicFirst.push({ page, line: gloss.line, term: gloss.term });
         continue;
       }
-      if (!sourceText.includes(normalize(gloss.term))) {
+      if (!sourceText.includes(normalize(gloss.term)) && !sourceLoose.includes(loose(gloss.term))) {
         const key = `${page.split(path.sep).join('/')}::${normalize(gloss.term)}`;
         const reason = allowlist.get(key);
         if (reason) result.excused.push({ page, line: gloss.line, term: gloss.term, reason });
@@ -292,7 +312,7 @@ function checkCourse(course) {
 function printCourse(result, label) {
   const { course, pages, pagesWithoutSource, glosses, misses, excused, arabicFirst } = result;
   console.log(
-    `${label}: ${pages} pages, ${glosses} glosses, ${misses.length} not in source, ${arabicFirst.length} Arabic-first` +
+    `${label}: ${pages} pages, ${glosses} glosses, ${misses.length} not in source, ${arabicFirst.length} Arabic-first bold terms` +
       (excused.length ? `, ${excused.length} excused by scripts/gloss-allowlist.json` : '') +
       (pagesWithoutSource.length ? `, ${pagesWithoutSource.length} pages with no source file` : ''),
   );

@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/trpc-on-the-clien
 - مخططات مشتركة بين العميل والخادم (في `shared/schemas.ts`)
 - عميل REST API قائم بالفعل (في `/client/src/api.ts`)
 
-## تثبيت الاعتمادات
+## Install dependencies (تثبيت الاعتمادات)
 
 فعلت ذلك نيابةً عنك بالفعل، لكن يبدو من المناسب التنبيه إليه صراحةً. كانت الخطوة الأولى هي تثبيت حزم tRPC اللازمة على جانب العميل:
 
@@ -18,7 +18,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/trpc-on-the-clien
 npm install @trpc/client
 ```
 
-## تحديث عميل الواجهة البرمجية
+## Update API client (تحديث عميل الواجهة البرمجية)
 
 أُعيدت هيكلة عميل REST API القائم بالكامل لاستخدام tRPC:
 
@@ -42,7 +42,7 @@ export const fetchTasks = async (showCompleted: boolean): Promise<Task[]> => {
 };
 ```
 
-### أبرز التغييرات التي أُجريت
+### Key changes made (أبرز التغييرات التي أُجريت)
 
 **إعداد العميل**: أنشأنا عميل tRPC الوسيط الذي يتصل بنقطة نهاية الخادم:
 
@@ -56,7 +56,7 @@ const client = createTRPCProxyClient<AppRouter>({
 });
 ```
 
-### جلب المهام
+### Fetch tasks (جلب المهام)
 
 حُدِّث لاستخدام استعلام tRPC
 
@@ -66,7 +66,7 @@ export const fetchTasks = async (showCompleted: boolean): Promise<Task[]> => {
 };
 ```
 
-### جلب مهمة واحدة
+### Get single task (جلب مهمة واحدة)
 
 حُدِّث لاستخدام استعلام tRPC مع معامل المعرّف
 
@@ -80,7 +80,7 @@ export const getTask = async (id: string): Promise<Task> => {
 };
 ```
 
-### إنشاء مهمة
+### Create task (إنشاء مهمة)
 
 حُدِّث لاستخدام تعديل tRPC
 
@@ -90,7 +90,7 @@ export const createTask = async (task: NewTask): Promise<void> => {
 };
 ```
 
-### تحديث مهمة
+### Update task (تحديث مهمة)
 
 حُدِّث لاستخدام تعديل tRPC مع بنية معاملات سليمة
 
@@ -104,7 +104,7 @@ export const updateTask = async (id: string, task: UpdateTask): Promise<void> =>
 };
 ```
 
-### حذف مهمة
+### Delete task (حذف مهمة)
 
 حُدِّث لاستخدام تعديل tRPC
 
@@ -114,7 +114,7 @@ export const deleteTask = async (id: string): Promise<void> => {
 };
 ```
 
-## فوائد استخدام tRPC
+## Benefits of using tRPC (فوائد استخدام tRPC)
 
 1. **أمان الأنواع**: أمان كامل للأنواع من طرف إلى طرف بين العميل والخادم
 2. **استدعاءات واجهة برمجية مبسّطة**: لا حاجة إلى بناء عناوين URL يدويًا أو التعامل مع أخطاء HTTP
@@ -122,7 +122,7 @@ export const deleteTask = async (id: string): Promise<void> => {
 4. **تقليل الشيفرة المتكرّرة**: لا حاجة إلى تحقق صريح من البيانات أو تحليلها
 5. **تجربة مطوّر أفضل**: إكمال تلقائي لنقاط النهاية المتاحة
 
-## الخطوات التالية
+## Next steps (الخطوات التالية)
 
 - نفّذ تحديثات تفاؤلية لتحسين تجربة المستخدم
 - أضف وسيطًا لمعالجة الأخطاء
