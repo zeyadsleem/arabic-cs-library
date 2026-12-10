@@ -200,6 +200,83 @@
           "order": 10
         }
       ]
+    },
+    {
+      "key": "part4",
+      "title": "Part-4: Task Management App in Go (Integration tests, deployment and observability)",
+      "titleAr": "الجزء الرابع: الاختبارات التكاملية والنشر والمراقبة",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "نظرة عامة على الجزء الرابع",
+          "order": 0
+        },
+        {
+          "slug": "overview-and-testing-setup",
+          "title": "الاختبارات التكاملية: الإعداد",
+          "order": 1
+        },
+        {
+          "slug": "frontend-server-launch",
+          "title": "تشغيل الواجهة الأمامية",
+          "order": 2
+        },
+        {
+          "slug": "frontend-feature-demonstration",
+          "title": "استعراض الميزات في الواجهة",
+          "order": 3
+        },
+        {
+          "slug": "frontend-api-contract-benefits",
+          "title": "عقد الواجهة كما يراه العميل",
+          "order": 4
+        },
+        {
+          "slug": "repository-integration-tests",
+          "title": "اختبار إنشاء المهمة",
+          "order": 5
+        },
+        {
+          "slug": "remaining-repository-tests",
+          "title": "اختبار بقية دوال المستودع",
+          "order": 6
+        },
+        {
+          "slug": "deployment-preparation",
+          "title": "التهيئة للنشر",
+          "order": 7
+        },
+        {
+          "slug": "backend-production-settings",
+          "title": "إعدادات الإنتاج في الخلفية",
+          "order": 8
+        },
+        {
+          "slug": "deploying-on-sevalla",
+          "title": "النشر على المنصّة",
+          "order": 9
+        },
+        {
+          "slug": "verifying-the-deployment",
+          "title": "التحقّق من النشر",
+          "order": 10
+        },
+        {
+          "slug": "post-deployment-validation",
+          "title": "التحقّق بعد النشر بالمهام الحقيقية",
+          "order": 11
+        },
+        {
+          "slug": "cron-jobs-in-production",
+          "title": "المهامّ المجدولة في الإنتاج",
+          "order": 12
+        },
+        {
+          "slug": "observability-and-final-review",
+          "title": "المراقبة ومراجعة المشروع",
+          "order": 13
+        }
+      ]
     }
   ]
 }

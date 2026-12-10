@@ -126,7 +126,7 @@ const ALLOWED_LATIN = new Set([
   'sevalla', 'railway', 'render', 'fly', 'heroku', 'koyeb', 'cloud', 'region', 'endpoint',
   'dokploy', 'coolify', 'nginx', 'proxy', 'tls', 'ssl', 'dns', 'domain', 'domains', 'env',
   'boilerplate', 'clerk', 'r2', 'echo', 'labstack', 'golangci', 'lint', 'linter', 'air', 'reflex',
-  'swaggo', 'oas', 'apikey', 'sriniously', 'alialaa', 'packages', 'yml', 'apps', 'cmd', 'scalar', 'tableplus', 'pgadmin', 'asynq', 'asyncq', 'tern', 'koanf', 'pgxpool', 'pgx', 'zerolog', 'turbo', 'bun', 'cursor', 'newrelic', 'otel', 'slog', 'bcrypt', 'argon2', 'monorepo', 'monorrepo', 'jsdoc', 'tsrest', 'zod', 'new', 'relic', 'repositories', 'global', 'named', 'parameters', 'effective', 'services', 'dependency', 'injection', 'newrouter', 'router', 'anonymous', 'cobra', 'jsonb', 'camel', 'patch', 'group', 'total', 'page', 'stats',
+  'swaggo', 'oas', 'apikey', 'sriniously', 'alialaa', 'packages', 'yml', 'apps', 'cmd', 'scalar', 'tableplus', 'pgadmin', 'asynq', 'asyncq', 'tern', 'koanf', 'pgxpool', 'pgx', 'zerolog', 'turbo', 'bun', 'cursor', 'newrelic', 'otel', 'slog', 'bcrypt', 'argon2', 'monorepo', 'monorrepo', 'jsdoc', 'tsrest', 'zod', 'new', 'relic', 'repositories', 'global', 'named', 'parameters', 'effective', 'services', 'dependency', 'injection', 'newrouter', 'router', 'anonymous', 'cobra', 'google', 'nixpacks', 'setuptest', 'now', 'transactions', 'run', 'jsonb', 'camel', 'patch', 'group', 'total', 'page', 'stats',
 ]);
 
 /** Latin words of a lesson's English chapter title, which the Arabic page may quote. */
