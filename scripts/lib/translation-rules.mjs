@@ -206,6 +206,10 @@ export const untranslatedLines = (markdown) => {
     // half too ("(تهيئة CORS على HTTP API)"). Those tokens are the term, not
     // untranslated English, so they are set aside before the line is measured.
     const measured = HEADING_LINE.test(line) ? withoutSharedHeadingTerms(line) : line;
+    if (HEADING_LINE.test(line)) {
+      const text = line.replace(/^#+\s*/, '').replace(/`/g, '').trim().toLowerCase();
+      if (UNTRANSLATABLE_HEADINGS.has(text)) continue;
+    }
     const words = measured.split(/\s+/).filter((token) => LATIN_WORD.test(token));
     // A heading's floor is lower: `### S3` has nothing to translate, while
     // `Getting Started With Kubernetes (Kubernetes)` repeats the term instead of
@@ -289,6 +293,16 @@ const UNTRANSLATED_MINIMUM_WORDS = 12;
 /** Headings are short, so they clear the prose threshold by accident: the English
  * `## Removing keys and values from a dictionary` sat below the 12-word rule. */
 const UNTRANSLATED_HEADING_MINIMUM_WORDS = 3;
+
+/** Headings that carry nothing to translate.
+ *
+ * A product or project name is the name, in every language: `Spring Cloud
+ * Contract` and `Create React App` are not untranslated English, and writing
+ * Arabic beside them to satisfy a checker is padding. The list is exact-match
+ * and deliberately tiny: anything with a word that could be translated is real
+ * work, not an entry here.
+ */
+const UNTRANSLATABLE_HEADINGS = new Set(['spring cloud contract', 'create react app']);
 const UNTRANSLATED_ARABIC_SHARE = 0.2;
 /** A markdown heading line. Blockquote prefixes are excluded on purpose: a
  * `> # comment` line is a Python comment inside a quoted code block, not a
