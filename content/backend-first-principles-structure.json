@@ -802,6 +802,45 @@
           "order": 5
         }
       ]
+    },
+    {
+      "key": "twelve-factor",
+      "title": "The Twelve-Factor App",
+      "titleAr": "منهجية التطبيقات ذات الاثني عشر عاملاً",
+      "order": 27,
+      "sourceUrl": "https://www.youtube.com/watch?v=2_fcv3-XfN4",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "الاثنا عشر عاملاً: عقدٌ وقّعته خدمتك الخلفية مسبقًا",
+          "order": 0
+        },
+        {
+          "slug": "codebase-and-dependencies",
+          "title": "قاعدة كود واحدة، وتبعيات مُعلنة ومعزولة",
+          "order": 1
+        },
+        {
+          "slug": "config-and-backing-services",
+          "title": "التهيئة في البيئة، والخدمات المساندة تُعلَّق لا تُبنى",
+          "order": 2
+        },
+        {
+          "slug": "build-release-run",
+          "title": "ابنِ، ثم أطلق، ثم شغّل: ثلاث مراحل لا تُخلط",
+          "order": 3
+        },
+        {
+          "slug": "concurrency-and-disposability",
+          "title": "عمليات بلا ذاكرة، وقابلة للتخلّص منها في أي لحظة",
+          "order": 4
+        },
+        {
+          "slug": "logs-and-admin",
+          "title": "السجلّ تيّار لا ملف، والإدارة عمليات تُنفَّذ مرّة",
+          "order": 5
+        }
+      ]
     }
   ]
 }
