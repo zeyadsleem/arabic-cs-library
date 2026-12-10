@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/testing/authentication-example"
 ---
 
-## بناء نظام مصادقة باستخدام التطوير الموجّه بالاختبارات مع Express وVitest
+## Building an Authentication System Using Test-Driven Development with Express and Vitest (بناء نظام مصادقة باستخدام التطوير الموجّه بالاختبارات مع Express وVitest)
 
 **جدول المحتويات**
 
@@ -25,9 +25,9 @@ source: "https://stevekinney.com/courses/testing/authentication-example"
 9. [الخلاصة](#conclusion)
 10. [تمارين إضافية](#additional-exercises)
 
-### المقدمة {#introduction}
+### Introduction (المقدمة) {#introduction}
 
-بناء نظام مصادقة آمن جانبًا بالغ الأهمية في كثير من تطبيقات الويب. في هذا الدليل، سنطوّر نظام مصادقة بسيطًا باستخدام **التطوير الموجّه بالاختبارات (TDD)** مع **Express** (إطار تطبيقات ويب لـ Node.js) و**Vitest**، إطار اختبارات JavaScript حديث.
+بناء نظام مصادقة آمن جانبًا بالغ الأهمية في كثير من تطبيقات الويب. في هذا الدليل، سنطوّر نظام مصادقة بسيطًا باستخدام **TDD (التطوير الموجّه بالاختبارات)** مع **Express** (إطار تطبيقات ويب لـ Node.js) و**Vitest**، إطار اختبارات JavaScript حديث.
 
 **الأهداف:**
 
@@ -36,14 +36,14 @@ source: "https://stevekinney.com/courses/testing/authentication-example"
 - تنفيذ وظائف تسجيل المستخدم وتسجيل الدخول وتسجيل الخروج.
 - ضمان التعامل الصحيح مع رموز المصادقة.
 
-### المتطلبات المسبقة {#prerequisites}
+### Prerequisites (المتطلبات المسبقة) {#prerequisites}
 
 - معرفة أساسية بـ JavaScript (صياغة ES6+) وNode.js.
 - إلمام بـ Express.js.
 - فهم مفاهيم اختبار الوحدات وTDD.
 - تثبيت Node.js وnpm على جهازك.
 
-### إعداد المشروع {#project-setup}
+### Project Setup (إعداد المشروع) {#project-setup}
 
 1. **أنشئ دليل مشروع جديدًا** <code><span class="line"><span style="color:#82AAFF;font-style:italic">mkdir</span><span style="color:#ECC48D"> auth-system-tdd</span></span>
 <span class="line"><span style="color:#C5E478;font-style:italic">cd</span><span style="color:#ECC48D"> auth-system-tdd</span></span></code>
@@ -74,9 +74,9 @@ source: "https://stevekinney.com/courses/testing/authentication-example"
   - `src/`: يحتوي على شيفرة التطبيق.
   - `tests/`: يحتوي على ملفات الاختبار.
 
-### فهم التطوير الموجّه بالاختبارات {#understanding-test-driven-development}
+### Understanding Test-Driven Development (فهم التطوير الموجّه بالاختبارات) {#understanding-test-driven-development}
 
-**التطوير الموجّه بالاختبارات (TDD)** أسلوب لتطوير البرمجيات يقوم فيه المطوّر بما يلي:
+**TDD (التطوير الموجّه بالاختبارات)** أسلوب لتطوير البرمجيات يقوم فيه المطوّر بما يلي:
 
 1. **كتابة اختبار**: اكتب اختبارًا للجزء التالي من الوظيفة.
 2. **تشغيل الاختبار ورؤيته يفشل**: يضمن أن الاختبار يكتشف غياب الوظيفة.
@@ -86,7 +86,7 @@ source: "https://stevekinney.com/courses/testing/authentication-example"
 
 غالبًا ما تُسمّى هذه الدورة **أحمر-أخضر-إعادة هيكلة**.
 
-### تصميم نظام المصادقة {#designing-the-authentication-system}
+### Designing the Authentication System (تصميم نظام المصادقة) {#designing-the-authentication-system}
 
 **الميزات:**
 
@@ -100,11 +100,11 @@ source: "https://stevekinney.com/courses/testing/authentication-example"
 - **تشفير كلمة المرور**: تخزين كلمات مرور المستخدمين بشكل آمن باستخدام التجزئة.
 - **التعامل مع رمز JWT**: توليد رموز JSON Web Tokens والتحقق منها لأغراض المصادقة.
 
-### تنفيذ النظام باستخدام TDD {#implementing-the-system-with-tdd}
+### Implementing the System with TDD (تنفيذ النظام باستخدام TDD) {#implementing-the-system-with-tdd}
 
-#### تسجيل المستخدم {#user-registration}
+#### User Registration (تسجيل المستخدم) {#user-registration}
 
-##### الخطوة 1: اكتب الاختبار (أحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (أحمر))
 
 أنشئ `tests/unit/auth.test.js`:
 
@@ -148,7 +148,7 @@ describe('Auth Controller - Unit Tests', () => {
 - نختبر `validateRegistrationData` بمدخلات صالحة وأخرى غير صالحة.
 - نختبر `hashPassword` للتأكد من أنها تجزّئ كلمة المرور بشكل صحيح.
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -158,7 +158,7 @@ npm run test
 
 تفشل الاختبارات لأن `validateRegistrationData` و`hashPassword` غير معرّفتين.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر)
+##### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر))
 
 أنشئ `src/controllers/authController.js`:
 
@@ -185,7 +185,7 @@ export async function hashPassword(password) {
 }
 ```
 
-##### الخطوة 4: شغّل الاختبار مرة أخرى
+##### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -195,13 +195,13 @@ npm run test
 
 ينبغي أن تنجح الاختبارات.
 
-##### الخطوة 5: أعد الهيكلة (إن لزم)
+##### Step 5: Refactor (if necessary) (الخطوة 5: أعد الهيكلة (إن لزم))
 
 تأكد من اتساق رسائل الخطأ ومن نظافة الشيفرة.
 
-#### تسجيل دخول المستخدم {#user-login}
+#### User Login (تسجيل دخول المستخدم) {#user-login}
 
-##### الخطوة 1: اكتب الاختبار (أحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (أحمر))
 
 أضف إلى `tests/unit/auth.test.js`:
 
@@ -239,7 +239,7 @@ describe('generateToken', () => {
 - نختبر `verifyPassword` بكلمات مرور صحيحة وأخرى غير صحيحة.
 - نختبر `generateToken` للتأكد من أنها تُنشئ رمز JWT.
 
-##### الخطوة 2: شغّل الاختبار وشاهده يفشل
+##### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -249,7 +249,7 @@ npm run test
 
 تفشل الاختبارات لأن `verifyPassword` و`generateToken` غير معرّفتين.
 
-##### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر)
+##### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر))
 
 حدّث `src/controllers/authController.js`:
 
@@ -270,7 +270,7 @@ export function generateToken(user) {
 }
 ```
 
-##### الخطوة 4: شغّل الاختبار مرة أخرى
+##### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -280,28 +280,28 @@ npm run test
 
 ينبغي أن تنجح الاختبارات.
 
-##### الخطوة 5: أعد الهيكلة
+##### Step 5: Refactor (الخطوة 5: أعد الهيكلة)
 
 تأكد من إدارة المفتاح السري بشكل آمن (مثلًا باستخدام متغيّرات البيئة).
 
-#### تسجيل خروج المستخدم {#user-logout}
+#### User Logout (تسجيل خروج المستخدم) {#user-logout}
 
 بما أننا نستخدم رموز JWT، يمكن التعامل مع تسجيل الخروج في جهة العميل بحذف الرمز. لكن تسجيل الخروج في جهة الخادم (مثلًا بإدراج الرموز في قائمة سوداء) يتطلب بنية تحتية إضافية. للتبسيط، سنفترض أن JWT عديم الحالة ونركّز على تسجيل الخروج في جهة العميل.
 
-### مجالات التركيز في الاختبار {#testing-focus-areas}
+### Testing Focus Areas (مجالات التركيز في الاختبار) {#testing-focus-areas}
 
-#### اختبارات الوحدات: التحقق من النماذج وطرق التشفير {#unit-tests-form-validation-and-encryption-methods}
+#### Unit Tests: Form Validation and Encryption Methods (اختبارات الوحدات: التحقق من النماذج وطرق التشفير) {#unit-tests-form-validation-and-encryption-methods}
 
 كتبنا بالفعل اختبارات وحدات لـ:
 
 - **التحقق من النموذج**: ضمان أن بيانات التسجيل تستوفي المعايير.
 - **طرق التشفير**: اختبار تجزئة كلمة المرور والتحقق منها.
 
-#### اختبارات التكامل: نقاط نهاية API للمصادقة {#integration-tests-api-endpoints-for-authentication}
+#### Integration Tests: API Endpoints for Authentication (اختبارات التكامل: نقاط نهاية API للمصادقة) {#integration-tests-api-endpoints-for-authentication}
 
 سنكتب اختبارات تكامل لاختبار نقاط نهاية API.
 
-##### الخطوة 1: أعدّ تطبيق Express
+##### Step 1: Set Up the Express App (الخطوة 1: أعدّ تطبيق Express)
 
 أنشئ `src/app.js`:
 
@@ -371,7 +371,7 @@ export async function login(req, res) {
 }
 ```
 
-##### الخطوة 2: اكتب اختبارات التكامل (أحمر)
+##### Step 2: Write Integration Tests (Red) (الخطوة 2: اكتب اختبارات التكامل (أحمر))
 
 أنشئ `tests/integration/auth.integration.test.js`:
 
@@ -443,7 +443,7 @@ describe('Auth Routes - Integration Tests', () => {
 - نختبر نقطتي النهاية `/register` و`/login`.
 - نضمن أن التسجيل وتسجيل الدخول يعملان كما هو متوقع.
 
-##### الخطوة 3: شغّل الاختبار وشاهده يفشل
+##### Step 3: Run the Test and See It Fail (الخطوة 3: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -453,7 +453,7 @@ npm run test
 
 قد تفشل الاختبارات لأن `Username already exists` غير معالَج.
 
-##### الخطوة 4: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر)
+##### Step 4: Write Minimal Code to Pass the Test (Green) (الخطوة 4: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر))
 
 حدّث دالة `register` في `authController.js`:
 
@@ -475,7 +475,7 @@ export async function register(req, res) {
 }
 ```
 
-##### الخطوة 5: شغّل الاختبار مرة أخرى
+##### Step 5: Run the Test Again (الخطوة 5: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -485,15 +485,15 @@ npm run test
 
 ينبغي أن تنجح كل الاختبارات.
 
-##### الخطوة 6: أعد الهيكلة
+##### Step 6: Refactor (الخطوة 6: أعد الهيكلة)
 
 فكّر في نقل مخزن المستخدمين إلى وحدة منفصلة أو في استخدام قاعدة بيانات.
 
-#### اختبارات الأمان: التعامل مع رموز المصادقة {#security-tests-handling-authentication-tokens}
+#### Security Tests: Handling Authentication Tokens (اختبارات الأمان: التعامل مع رموز المصادقة) {#security-tests-handling-authentication-tokens}
 
 نحتاج إلى ضمان التعامل مع الرموز بشكل آمن.
 
-##### الخطوة 1: اكتب الاختبار (أحمر)
+##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (أحمر))
 
 أضف إلى `tests/integration/auth.integration.test.js`:
 
@@ -541,7 +541,7 @@ describe('Protected Routes', () => {
 - نختبر إمكانية الوصول إلى مسار محمي برمز صالح.
 - نختبر رفض الوصول دون رمز أو برمز غير صالح.
 
-##### الخطوة 2: نفّذ المسار المحمي
+##### Step 2: Implement Protected Route (الخطوة 2: نفّذ المسار المحمي)
 
 حدّث `src/app.js`:
 
@@ -575,7 +575,7 @@ export function authenticateToken(req, res, next) {
 }
 ```
 
-##### الخطوة 3: شغّل الاختبار مرة أخرى
+##### Step 3: Run the Test Again (الخطوة 3: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -585,12 +585,12 @@ npm run test
 
 ينبغي أن تنجح كل الاختبارات.
 
-##### الخطوة 4: أعد الهيكلة
+##### Step 4: Refactor (الخطوة 4: أعد الهيكلة)
 
 - خزّن `SECRET_KEY` في متغيّرات البيئة.
 - تعامل مع انتهاء صلاحية الرمز وتحديثه إن لزم.
 
-### تشغيل الاختبارات {#running-the-tests}
+### Running the Tests (تشغيل الاختبارات) {#running-the-tests}
 
 شغّل كل الاختبارات باستخدام:
 
@@ -600,7 +600,7 @@ npm run test
 
 سينفّذ Vitest كل الاختبارات في دليل `tests/` ويبلّغ بالنتائج.
 
-### الخلاصة {#conclusion}
+### Conclusion (الخلاصة) {#conclusion}
 
 باتّباع مبادئ التطوير الموجّه بالاختبارات، بنينا نظام مصادقة أساسيًا باستخدام Express. كتبنا اختبارات وحدات للتحقق من النماذج وطرق التشفير، واختبارات تكامل لنقاط نهاية API، واختبارات أمان للتعامل مع رموز المصادقة. يضمن هذا الأسلوب أن يكون تطبيقنا موثوقًا وآمنًا ويتصرّف كما هو متوقع.
 
@@ -610,7 +610,7 @@ npm run test
 - **Vitest للاختبار:** يوفّر Vitest تجربة اختبار سريعة وحديثة لتطبيقات JavaScript.
 - **اختبار شامل:** الجمع بين اختبارات الوحدات والتكامل والأمان يضمن تطبيقًا متينًا.
 
-### تمارين إضافية {#additional-exercises}
+### Additional Exercises (تمارين إضافية) {#additional-exercises}
 
 لتعزيز نظام المصادقة ومهاراتك في الاختبار أكثر، فكّر في تنفيذ الميزات التالية:
 
