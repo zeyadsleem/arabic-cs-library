@@ -220,6 +220,12 @@
       "firstSection": "10.1"
     },
     {
+      "en": "checkpoint region",
+      "ar": "منطقة نقاط التحقّق",
+      "firstPage": "file-lfs--index",
+      "firstSection": "43.6"
+    },
+    {
       "en": "child",
       "ar": "الابن",
       "firstPage": "cpu-api--index",
@@ -634,6 +640,12 @@
       "firstSection": "7.5"
     },
     {
+      "en": "garbage collection",
+      "ar": "جمع القمامة",
+      "firstPage": "file-lfs--index",
+      "firstSection": "43.9"
+    },
+    {
       "en": "hard disk",
       "ar": "القرص الصلب",
       "firstPage": "intro--index",
@@ -686,6 +698,12 @@
       "ar": "خريطة بتات العقد",
       "firstPage": "file-implementation--index",
       "firstSection": "40.2"
+    },
+    {
+      "en": "inode map",
+      "ar": "خريطة العقد الفهرسة",
+      "firstPage": "file-lfs--index",
+      "firstSection": "43.5"
     },
     {
       "en": "instruction pointer",
@@ -842,6 +860,12 @@
       "ar": "ترتيب الأقفال",
       "firstPage": "threads-bugs--index",
       "firstSection": "32.3"
+    },
+    {
+      "en": "log-structured file system (LFS)",
+      "ar": "نظام الملفات ذو البنية السجلية",
+      "firstPage": "file-lfs--index",
+      "firstSection": "43"
     },
     {
       "en": "lottery scheduling",
