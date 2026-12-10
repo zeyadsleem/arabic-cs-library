@@ -219,7 +219,7 @@ code".
 ذلك أنّك تلتزم بكتابة *تسعة* compilers كاملة: Pascal&rarr;x86
 و C&rarr;ARM وكلّ التوافيق الأخرى.
 
-ويقلّل <span name="gcc">**shared IR (التمثيل الوسيط المشترك)**</span> ذلك
+ويقلّل <span name="gcc">**shared intermediate representation (التمثيل الوسيط المشترك)**</span> ذلك
 بدرجةٍ هائلة.
 فأنت تكتب *front end* واحدة لكلّ لغة مصدرية تُنتج التمثيل
 الوسيط. ثمّ *back end* واحدة لكلّ بنية هدف. والآن يمكنك
