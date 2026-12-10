@@ -1,10 +1,10 @@
 ---
-title: "مشروع من البداية إلى النهاية: HiveBox"
+title: "End-to-End Project: HiveBox (مشروع من البداية إلى النهاية: HiveBox)"
 lang: ar
 source: https://devopsroadmap.io/projects/hivebox
 ---
 
-# مشروع من البداية إلى النهاية: HiveBox
+# End-to-End Project: HiveBox (مشروع من البداية إلى النهاية: HiveBox)
 
 يحبّ الجميع تقريبًا العسل، ونحن في [DevOps Hive](https://devopshive.com/) نحبّه أيضًا ونُقدّر دور النحل في كوكبنا! لأنّ [النحل أساسي للناس والكوكب](https://www.unep.org/news-and-stories/story/why-bees-are-essential-people-and-planet). ولهذا السبب، سيكون مشروعنا العملي الرئيسي في خارطة الطريق هذه من أجل النحل!
 
@@ -29,7 +29,7 @@ source: https://devopsroadmap.io/projects/hivebox
 
 ---
 
-## المقاربة
+## Approach (المقاربة)
 
 يتبع هذا المشروع العقلية الديناميكية بأسلوب MVP ذاتها المستخدمة في [خارطة الطريق](/book/devops-roadmap/getting-started/index)، والتي تهدف إلى تغطية دورة حياة تطوير البرمجيات (SDLC) كاملة. وهذا يعني أنّ كل مرحلة من مراحل هذا المشروع ستغطّي جميع جوانب مجالات DevOps، مثل التخطيط والبرمجة والحاويات والاختبار والتكامل المستمر والتسليم المستمر والبنية التحتية وغيرها.
 
@@ -50,7 +50,7 @@ source: https://devopsroadmap.io/projects/hivebox
 فمجرد تطبيق هذا المشروع دون فهم المشكلات المراد حلّها لن يساعدك على أن تصبح مهندس DevOps!
 :::
 
-## الهدف
+## Goal (الهدف)
 
 شكل توضيحي: معمارية HiveBox. يهدف هذا المشروع إلى بناء نظام حقيقي من الشيفرة إلى البنية التحتية وكل ما بينهما، على مراحل متكرّرة.
 
@@ -60,11 +60,11 @@ source: https://devopsroadmap.io/projects/hivebox
 
 ---
 
-## المرحلة 1 {#phase-1}
+## Phase 1 (المرحلة 1) {#phase-1}
 
 وحدة خارطة الطريق: [مرحبًا بك في عالم DevOps](/book/devops-roadmap/foundations/module-01)
 
-### 1.1 الانطلاق
+### 1.1 Kickoff (الانطلاق)
 
 - افهم دورك في هذا المشروع وكيف تعمل مع الفرق الأخرى (افترض أنك في فريق ولا تتصرّف كما لو كنت تعمل منفردًا!).
 - راجع معلوماتك عن إدارة مشاريع البرمجيات (تلميح: [ما هي إدارة المشاريع الرشيقة؟](https://www.apm.org.uk/resources/find-a-resource/agile-project-management/)).
@@ -72,7 +72,7 @@ source: https://devopsroadmap.io/projects/hivebox
 - تجنّب [تضخّم النطاق](https://www.pmi.org/learning/library/top-five-causes-scope-creep-6675)! **اجعله يعمل، ثم اجعله صحيحًا، ثم اجعله سريعًا**!
 - لا تنسَ! أنت [مدير نفسك](https://handbook.gitlab.com/handbook/leadership/#managers-of-one)!
 
-### 1.2 التحضير
+### 1.2 Preparation (التحضير)
 
 - [أنشئ حساب GitHub](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github) (إن لم يكن لديك واحد)، ثم [اعمل تفريعًا (fork) لمستودع HiveBox على GitHub](https://github.com/DevOpsHiveHQ/devops-hands-on-project-hivebox/fork) وابدأ من هناك.
 - [أنشئ لوحة مشروع GitHub](https://docs.github.com/en/issues/planning-and-tracking-with-projects/creating-projects/creating-a-project) لهذا المستودع (استخدم قالب `Kanban`).
@@ -82,17 +82,17 @@ source: https://devopsroadmap.io/projects/hivebox
 
 ---
 
-## المرحلة 2 {#phase-2}
+## Phase 2 (المرحلة 2) {#phase-2}
 
 وحدة خارطة الطريق: [الأساسيات - جوهر DevOps](/book/devops-roadmap/foundations/module-02)
 
-### 2.1 الأدوات
+### 2.1 Tools (الأدوات)
 
 - Git
 - VS Code
 - Docker
 
-### 2.2 الشيفرة
+### 2.2 Code (الشيفرة)
 
 - نفّذ متطلّبات الشيفرة في تفريع مستودع GitHub الخاص بمشروعك (الذي أنشأته في المرحلة 1).
 
@@ -101,28 +101,28 @@ source: https://devopsroadmap.io/projects/hivebox
 - كإصدار أوّلي لتطبيق HiveBox، استخدم [الإصدار الدلالي](https://semver.org/) `v0.0.1`.
 - أنشئ دالة تطبع إصدار التطبيق الحالي. ولا تحتاج إلا لطباعة الإصدار ثم الخروج.
 
-### 2.3 الحاويات
+### 2.3 Containers (الحاويات)
 
 - أنشئ `Dockerfile` للمشروع.
 - ابنِ صورة Docker وشغّلها محليًّا.
 
-### 2.4 الاختبار
+### 2.4 Testing (الاختبار)
 
 - محليًّا، شغّل حاوية التطبيق وتأكّد من أنها تُرجع القيمة الصحيحة.
 - تأكّد من توفير توثيق حول كيفية اختبار التطبيق.
 
 ---
 
-## المرحلة 3 {#phase-3}
+## Phase 3 (المرحلة 3) {#phase-3}
 
 وحدة خارطة الطريق: [الانطلاق - إرساء القاعدة](/book/devops-roadmap/foundations/module-03)
 
-### 3.1 الأدوات
+### 3.1 Tools (الأدوات)
 
 - [Hadolint](https://github.com/hadolint/hadolint) **و** [إضافة hadolint لـ VS Code](https://marketplace.visualstudio.com/items?itemName=exiasr.hadolint)
 - [Pylint](https://pypi.org/project/pylint/) **و** [إضافة Pylint لـ VS Code](https://marketplace.visualstudio.com/items?itemName=ms-python.pylint)
 
-### 3.2 الشيفرة
+### 3.2 Code (الشيفرة)
 
 - استخدم [الالتزامات التقليدية](https://www.conventionalcommits.org/en/v1.0.0/) لالتزامات Git.
 - تعرّف على [واجهة openSenseMap البرمجية](https://docs.opensensemap.org/).
@@ -144,11 +144,11 @@ source: https://devopsroadmap.io/projects/hivebox
   - تُرجع متوسط درجة الحرارة الحالي استنادًا إلى بيانات جميع صناديق senseBox.
   - تأكّد من أنّ البيانات لا يزيد عمرها على ساعة واحدة.
 
-### 3.3 الحاويات
+### 3.3 Containers (الحاويات)
 
 - طبّق أفضل الممارسات الخاصة بالحاويات (تلميح: [أفضل ممارسات Docker](https://tech.aabouzaid.com/2021/09/docker-best-practices-workshop-presentation.html)).
 
-### 3.4 التكامل المستمر
+### 3.4 Continuous Integration (التكامل المستمر)
 
 - أنشئ سير عمل GitHub Actions للتكامل المستمر (CI).
 - أضف خطوة لفحص الشيفرة وDockerfile.
@@ -156,22 +156,22 @@ source: https://devopsroadmap.io/projects/hivebox
 - أضف خطوة لاختبارات الوحدة.
 - أعدّ [إجراء GitHub لبطاقة تقييم OpenSSF](https://securityscorecards.dev/#using-the-github-action) وأصلح أي مشكلات يُبلغ عنها.
 
-### 3.5 الاختبار
+### 3.5 Testing (الاختبار)
 
 - في خط أنابيب CI، استدعِ نقطة النهاية `/version` وتأكّد من أنها تُرجع القيمة الصحيحة.
 
 ---
 
-## المرحلة 4 {#phase-4}
+## Phase 4 (المرحلة 4) {#phase-4}
 
 وحدة خارطة الطريق: [التوسّع - بناء القشرة](/book/devops-roadmap/foundations/module-04)
 
-### 4.1 الأدوات
+### 4.1 Tools (الأدوات)
 
 - Kind
 - Kubectl
 
-### 4.2 الشيفرة
+### 4.2 Code (الشيفرة)
 
 - نفّذ متطلّبات الشيفرة.
 - اكتب اختبار تكامل (تلميح: [3 طرق لاختبار واجهتك البرمجية بلغة Python](https://opensource.com/article/21/9/unit-test-python)).
@@ -196,35 +196,35 @@ source: https://devopsroadmap.io/projects/hivebox
     - بين 11-36: جيد
     - أكثر من 37: حار جدًّا
 
-### 4.3 الحاويات
+### 4.3 Containers (الحاويات)
 
 - أنشئ إعداد KIND ليعمل مع Ingress-Nginx.
 - أنشئ ملفات Kubernetes الأساسية (manifests) لنشر التطبيق.
 
-### 4.4 التكامل المستمر
+### 4.4 Continuous Integration (التكامل المستمر)
 
 - شغّل اختبارات تكامل الشيفرة.
 - شغّل SonarQube لجودة الشيفرة والأمن والتحليل الساكن (تلميح: استخدم إجراء [فحص بوابة الجودة في SonarQube](https://github.com/marketplace/actions/sonarqube-quality-gate-check)، وفكّر أيضًا في [Semgrep](https://github.com/semgrep/semgrep)).
 - شغّل Terrascan لاكتشاف حالات الضبط الخاطئ والثغرات في ملفات Kubernetes (تلميح: [إجراء Terrascan على GitHub](https://github.com/marketplace/actions/terrascan-iac-scanner)).
 - طبّق أفضل الممارسات في CI (تلميح: [أفضل الممارسات عند تبنّي التكامل المستمر](https://github.com/resources/articles/devops/continuous-integration#best-practices-when-adopting-continuous-integration)).
 
-### 4.5 التسليم المستمر
+### 4.5 Continuous Delivery (التسليم المستمر)
 
 - أنشئ سير عمل GitHub Actions للتسليم المستمر (CD).
 - أضف خطوة للإصدار عبر دفع صورة Docker ذات إصدار إلى سجل الحاويات (تلميح: [استخدم سجل حاويات GitHub](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry)).
 
 ---
 
-## المرحلة 5 {#phase-5}
+## Phase 5 (المرحلة 5) {#phase-5}
 
 وحدة خارطة الطريق: [التحوّل - إتمام البنية](/book/devops-roadmap/foundations/module-05)
 
-### 5.1 الأدوات
+### 5.1 Tools (الأدوات)
 
 - Kind
 - Kubectl
 
-### 5.2 الشيفرة
+### 5.2 Code (الشيفرة)
 
 - نفّذ متطلّبات الشيفرة.
 
@@ -271,30 +271,30 @@ source: https://devopsroadmap.io/projects/hivebox
     - أو إن كان المحتوى **المخزّن مؤقّتًا** أقدم من دورتين (أي أنّ البيانات المخزّنة مؤقّتًا قديمة وأنّ شيئًا ما لا يعمل كما هو متوقّع).
     - أو إن كان المحتوى **المخزّن** أقدم من دورتين (أي أنّ البيانات المخزّنة قديمة وأنّ شيئًا ما لا يعمل كما هو متوقّع).
 
-### 5.3 الحاويات
+### 5.3 Containers (الحاويات)
 
 - أنشئ مخطط Helm للتطبيق (تلميح: [قائمة Helm الرائعة](https://github.com/cdwv/awesome-helm)).
 - أنشئ ملفات Kustomize لموارد البنية التحتية مثل KeyVal (تلميح: [قائمة Kustomize الرائعة](https://github.com/DevOpsHiveHQ/awesome-kustomize)).
 - راجع أفضل ممارسات أمان Kubernetes (تلميح: [أفضل ممارسات أمان Kubernetes مع نصائح لاختبار CKS](https://tech.aabouzaid.com/2022/07/kubernetes-security-best-practices-with-tips-for-the-cks-exam.html)).
 - اضبط ملف تطبيق Kubernetes لاستخدام `/readyz` كمسبار الجاهزية (readiness probe).
 
-### 5.4 البنية التحتية كشيفرة
+### 5.4 Infrastructure as Code (البنية التحتية كشيفرة)
 
 - انشر وكيل Grafana لجمع السجلات والمقاييس (تلميح: أنشئ حساب [Grafana Cloud](https://grafana.com/products/cloud/) مجانيًا لاستخدام Loki وGrafana).
 - أنشئ عنقود Kubernetes باستخدام Terraform IaC (تلميح: استخدم الطبقة المجانية من أي مزوّد سحابي أو استخدم محاكيًا محليًّا مثل [Floci](https://github.com/floci-io/floci)).
 
-### 5.5 التكامل المستمر
+### 5.5 Continuous Integration (التكامل المستمر)
 
 - أنشئ اختبارًا من البداية إلى النهاية (تلميح: [Venom، مجموعة اختبارات تصريحية](https://github.com/ovh/venom)).
 - شغّل عنقود KIND، وانشر التطبيق والبنية التحتية، ثم شغّل اختبار البداية إلى النهاية.
 
-### 5.6 التسليم المستمر
+### 5.6 Continuous Delivery (التسليم المستمر)
 
 - طبّق أفضل الممارسات في CD.
 
 ---
 
-## المرحلة 6 {#phase-6}
+## Phase 6 (المرحلة 6) {#phase-6}
 
 وحدة خارطة الطريق: [التحسين - واصل التحسّن](/book/devops-roadmap/foundations/module-06)
 
@@ -316,7 +316,7 @@ source: https://devopsroadmap.io/projects/hivebox
 
 ---
 
-## المرحلة 7 {#phase-7}
+## Phase 7 (المرحلة 7) {#phase-7}
 
 وحدة خارطة الطريق: [مشروع التخرّج](/book/devops-roadmap/foundations/module-07)
 
