@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/skills-and-clawhub",
+  "title": "المهارات وClawHub",
+  "version": 1,
+  "questions": [
+    {
+      "id": "skl-desc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُكتب حقل `description` للـskill؟",
+      "options": [
+        "كإجابة من سطر واحد عن متى يلجأ إليها الوكيل في أقل من 160 حرفًا",
+        "كوصف طويل",
+        "كنص تسويقي",
+        "بلا وصف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«واكتب `description` كإجابة من سطر واحد عن سؤال «متى ينبغي للوكيل أن يلجأ إلى هذه؟»، في أقل من 160 حرفًا.»"
+    },
+    {
+      "id": "skl-basedir",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى ماذا يرجع `{baseDir}`؟",
+      "options": [
+        "إلى مجلد الـskill نفسه",
+        "إلى مجلد المنزل",
+        "إلى جذر المستودع",
+        "إلى مجلد السجلات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يرجع **`{baseDir}`** إلى مجلد الـ skill نفسه، فلا تُثبّت أبدًا دليل المنزل في الشيفرة.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/validating-the-data-layer",
+  "title": "التحقق من طبقة البيانات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vdl-trust",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي ما زلنا نضع فيه ثقة كبيرة؟",
+      "options": [
+        "طبقة قاعدة البيانات",
+        "طبقة العرض",
+        "ملف الإعداد",
+        "الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ما زلنا نضع ثقة كبيرة في طبقة قاعدة بياناتنا»"
+    },
+    {
+      "id": "vdl-prep",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُنفَّذ استعلامات التحديث؟",
+      "options": [
+        "بتحضير الاستعلام ثم تشغيله بقيم محدّدة",
+        "ببناء نص SQL مباشرة",
+        "بـ`INSERT` فقط",
+        "بـ`find`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«await this.database.prepare('SELECT * FROM tasks WHERE completed = 1')\n      : await this.database.prepare('SELECT * FROM tasks WHERE completed = 0');\n\n    return TasksSchema.parse(await query.all());\n  }\n\n  async getTask(id: number) {\n    const query = await this.database.prepare('SELECT * FROM tasks WHERE id = ?');\n    return TaskSchema.or(z.undefined()).parse(await query.get([id]));\n  }\n\n  async createTask({ task }: { task: NewTask }) {\n    const query = await this.database.prepare(\n      'INSERT INTO tasks (title, description) VALUES (?, ?)',\n    );\n    await query.run([task.title, task.description]);\n  }\n\n  async updateTask(id: number, task: NewTask) {\n    const previous = TaskSchema.parse(await this.getTask(id));\n    const updated = { ...previous, ...task };\n\n    const query = await this.database.prepare(\n      `UPDATE tasks SET title»"
+    }
+  ]
+}

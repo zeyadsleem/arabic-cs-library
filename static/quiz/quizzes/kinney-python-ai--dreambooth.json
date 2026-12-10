@@ -1,0 +1,39 @@
+{
+  "id": "kinney/python-ai/dreambooth",
+  "title": "DreamBooth — تخصيص نماذج النص إلى صورة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "db-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما DreamBooth؟",
+      "options": [
+        "تقنية تخصيص تضبط نموذج نص إلى صورة بقليل من صور المرجع",
+        "نموذج لغوي",
+        "طريقة تكميم",
+        "مكتبة توليد نصوص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**DreamBooth** تقنية **personalization (تخصيص)** تضبط نموذج **text-to-image (انتشار كامل من النص إلى صورة)** باستخدام قليل من **reference images (صور المرجع)** فحسب، عادةً من 3 إلى 5 صور.»"
+    },
+    {
+      "id": "db-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم صورة تدريب يُنصح برفعها؟",
+      "options": [
+        "من 3 إلى 10 صور عالية الجودة",
+        "صورة واحدة",
+        "من 50 إلى 100",
+        "من 20 إلى 30"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«رفع صور تدريبك (من 3 إلى 10 صور عالية الجودة لموضوعك)»"
+    }
+  ]
+}

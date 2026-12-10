@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/validating-zod-schemas-solution",
+  "title": "التحقق من مخططات Zod (الحلول)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vzs-uuid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحلّ `z.uuid()` على المستوى الأعلى؟",
+      "options": [
+        "محل `z.string().uuid()`",
+        "محل `z.email()`",
+        "محل `z.guid()`",
+        "محل `z.brand()`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتحلّ `z.uuid()` على المستوى الأعلى محل `z.string().uuid()`، ويفرض `z.uuid()` في الإصدار الرابع تحققًا أكثر صرامة وفق RFC 9562.»"
+    },
+    {
+      "id": "vzs-brand",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُكتب صيغة الوسم في v4؟",
+      "options": [
+        "`z.uuid().brand<'UserId'>()`",
+        "`z.string().uuid().brand()`",
+        "`z.brand('UserId')`",
+        "لا يمكن الوسم في v4"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«z.uuid().brand<'UserId'>()»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/validating-zod-schema-exercises",
+  "title": "التحقّق من مخطط Zod (تمرين)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vze-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تحدّيًا في قائمة التمارين؟",
+      "options": [
+        "عشرة",
+        "خمسة",
+        "عشرون",
+        "ثمانية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فيما يلي قائمة بعشرة تحدّيات عملية تنقلك من مبتدئ في Zod إلى ساحر في Zod.»"
+    },
+    {
+      "id": "vze-prime",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب أن يضمن فحص `.refine()`؟",
+      "options": [
+        "أن `quantity` عدد أولي",
+        "أن `quantity` موجب",
+        "أن `quantity` نص",
+        "أن `quantity` اختياري"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أضف فحص `.refine()` يضمن أن quantity عدد أولي (مثل 2 و3 و5 و7 وغيرها).»"
+    }
+  ]
+}

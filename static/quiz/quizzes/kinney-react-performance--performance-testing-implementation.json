@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/performance-testing-implementation",
+  "title": "دليل تنفيذ اختبارات الأداء",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pti-scope",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يغطيه دليل التنفيذ؟",
+      "options": [
+        "اختبار الأداء من طرف إلى طرف وتكامل Lighthouse CI والمراقبة المستمرة والكشف الآلي عن الانحدارات",
+        "اختبارات الوحدة فقط",
+        "تحسين الصور",
+        "إدارة الحالة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يغطّي دليل التنفيذ هذا تقنيات متقدّمة لاختبار الأداء، من بينها اختبار الأداء من طرف إلى طرف، وتكامل Lighthouse CI، والمراقبة المستمرة، والكشف الآلي عن انحدارات الأداء في تطبيقات React الإنتاجية.»"
+    },
+    {
+      "id": "pti-score",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُحسب متوسط درجة الأداء في المثال؟",
+      "options": [
+        "بمتوسط درجات `performance.score` من نتائج Lighthouse",
+        "بأخذ أعلى درجة",
+        "بعدد الاختبارات",
+        "بزمن البناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«results.reduce((sum, r) => sum + r.lhr.categories.performance.score, 0)»"
+    }
+  ]
+}

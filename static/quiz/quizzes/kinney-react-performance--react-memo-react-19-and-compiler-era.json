@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/react-memo-react-19-and-compiler-era",
+  "title": "React.memo في عصر React 19 والمُصرّف",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rme-obsolete",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل صار `React.memo` عتيقًا مع المصرّف؟",
+      "options": [
+        "ليس تمامًا، ففهم متى تستخدمه يبقى جوهريًا",
+        "نعم، حُذف",
+        "نعم، لا يعمل في React 19",
+        "لم يكن مستخدمًا أصلًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكن هل يعني ذلك أن `React.memo` صار عتيقًا؟ ليس تمامًا.»"
+    },
+    {
+      "id": "rme-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يعمل `React.memo`؟",
+      "options": [
+        "يقارن الخصائص بمقارنة سطحية ولا يعيد التصيير إلا إن تغيّرت",
+        "يقارن بعمق دائمًا",
+        "يحذف المكوّن",
+        "يوقف الحالة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهو يقارن الخصائص الحالية بالخصائص السابقة بمقارنة سطحية، ولا يعيد التصيير إلا إن تغيّرت.»"
+    }
+  ]
+}

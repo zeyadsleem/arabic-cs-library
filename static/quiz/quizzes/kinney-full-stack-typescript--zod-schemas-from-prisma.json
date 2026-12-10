@@ -1,0 +1,23 @@
+{
+  "id": "kinney/full-stack-typescript/zod-schemas-from-prisma",
+  "title": "توليد مخططات Zod من Prisma",
+  "version": 1,
+  "questions": [
+    {
+      "id": "zsp-next",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يقول الدرس بعد إعداد Prisma؟",
+      "options": [
+        "أن الجزء التالي سهل",
+        "أن العمل انتهى",
+        "أن Prisma غير مدعوم",
+        "أن Zod لا يلزم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الآن وقد أعددنا Prisma، الجزء التالي سهل.»"
+    }
+  ]
+}

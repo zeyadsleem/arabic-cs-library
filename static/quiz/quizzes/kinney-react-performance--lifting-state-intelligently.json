@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/lifting-state-intelligently",
+  "title": "رفع الحالة بذكاء (Lifting State Intelligently)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lift-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يُرفع الحالة؟",
+      "options": [
+        "فقط عندما تحتاج المكوّنات فعلًا إلى مشاركتها",
+        "دائمًا إلى الجذر",
+        "عند كل تغيير",
+        "عند استخدام Context"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**لا ترفع الحالة إلا عندما تحتاج المكوّنات فعلًا إلى مشاركتها** (**share it**)»"
+    },
+    {
+      "id": "lift-naive",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما النهج الساذج في مثال لوحة التحكّم؟",
+      "options": [
+        "رفع كل الحالة إلى المستوى الأعلى",
+        "ترك الحالة محلية",
+        "استخدام Redux",
+        "تقسيم المكوّنات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وقد يكون النهج الساذج هو رفع كل الحالة إلى المستوى الأعلى — فالحالة المركزية تبدو منظّمة، أليس كذلك؟»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/inp-optimization-long-tasks",
+  "title": "تحسين INP والمهام الطويلة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "inp-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يقيسه INP؟",
+      "options": [
+        "سرعة استجابة التطبيق لتفاعلات المستخدم طوال دورة حياته",
+        "زمن التحميل الأولي",
+        "حجم الحزمة",
+        "عدد إعادات التصيير"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أهلًا بك في عالم **INP** (التفاعل إلى الرسم التالي - Interaction to Next Paint)»"
+    },
+    {
+      "id": "inp-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تفشل معظم تطبيقات React في INP؟",
+      "options": [
+        "لأنها تؤدي عملًا أكثر من اللازم على الخيط الرئيسي في الوقت الخطأ",
+        "لأن الشبكة بطيئة",
+        "لأن الحزمة كبيرة",
+        "لأن CSS ثقيل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«معظم تطبيقات React تفشل في INP لا لأنها بطيئة، بل لأنها تؤدي عملًا أكثر من اللازم على الخيط الرئيسي في الوقت الخطأ.»"
+    }
+  ]
+}

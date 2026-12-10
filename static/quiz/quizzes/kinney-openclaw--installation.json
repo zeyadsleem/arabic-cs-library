@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/installation",
+  "title": "تثبيت OpenClaw",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ins-doctor",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأمر الذي يفحص التهيئة ويطبّق التعديلات اللازمة؟",
+      "options": [
+        "`openclaw doctor` أو `openclaw doctor --fix`",
+        "`openclaw audit`",
+        "`openclaw init`",
+        "`openclaw serve`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نصيحتي في هذه المرحلة هي تشغيل `openclaw doctor` أو `openclaw doctor --fix` ليجري فحص تهيئتك ويطبّق أي تعديلات لازمة.»"
+    },
+    {
+      "id": "ins-app",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لأيّ غرض يُستخدم تطبيق سطح المكتب؟",
+      "options": [
+        "لتثبيت OpenClaw محليًا أو الاتصال ببوابة بعيدة",
+        "لتحرير الملفات",
+        "لإدارة Tailscale",
+        "للتصدير"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك استخدام التطبيق لتثبيت OpenClaw على حاسوبك أو للاتصال ببوابة OpenClaw بعيدة.»"
+    }
+  ]
+}
