@@ -98,7 +98,7 @@ setup('authenticate the seeded admin', async ({ page }) => {
 PLAYWRIGHT_INCLUDE_LABS=1 npx playwright test tests/labs/admin.setup.ts
 ```
 
-ذلك التشغيل الواحد يكتب `playwright/.authentication/admin.json`، ويمكن لfixture `adminRequest` إعادة استخدامه بعد ذلك.
+ذلك التشغيل الواحد يكتب `playwright/.authentication/admin.json`، ويمكن لـfixture `adminRequest` إعادة استخدامه بعد ذلك.
 
 وبوجود الـ fixture، يمكن لاختبار يحتاج إلى إنشاء كتاب كمدير والتحقق منه كقارئ أن يبقى بهذا الصغر:
 

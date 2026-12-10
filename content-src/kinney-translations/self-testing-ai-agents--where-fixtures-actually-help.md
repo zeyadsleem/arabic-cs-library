@@ -133,7 +133,7 @@ mobileReaderContext: async ({ browser }, use) => {
 },
 ```
 
-النموذج الذهني هنا بسيط: إن كان سياق المتصفح يحتاج إلى تشكيل بطريقة معينة قبل إقلاع التطبيق، فذلك التشكيل مرشح جيد لfixture.
+النموذج الذهني هنا بسيط: إن كان سياق المتصفح يحتاج إلى تشكيل بطريقة معينة قبل إقلاع التطبيق، فذلك التشكيل مرشح جيد لـfixture.
 
 يتعمّق درس [**mocking (المحاكاة)** واجهات API في المتصفح](https://stevekinney.com/courses/self-testing-ai-agents/mocking-browser-apis) الجديد في الواجهات التي لا يصمّمها Playwright مباشرة. والنسخة القصيرة أن الـ fixtures بيت جيد لـ[`browserContext.addInitScript()`](https://playwright.dev/docs/api/class-browsercontext#browser-context-add-init-script) وإعداد الأذونات لأن كليهما يحتاج إلى الحدوث *قبل* الملاحة.
 

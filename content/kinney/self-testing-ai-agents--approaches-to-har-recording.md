@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/approaches-to-ha
 
 ## Programmatic recording inside a test (التسجيل البرمجي داخل اختبار)
 
-هذا هو الأسلوب الذي عرضه الدرس السابق — `page.routeFromHAR` مع `update: true`. وتستخدم الأمثلة أدناه `tests/fixtures/` مجلدًا لHAR files — وهو اصطلاح تتبنّاه هذه الدورة لا مجلد موجود أصلًا في نسخة Shelf الانطلاقية. أنشئه أول مرة تسجّل فيها:
+هذا هو الأسلوب الذي عرضه الدرس السابق — `page.routeFromHAR` مع `update: true`. وتستخدم الأمثلة أدناه `tests/fixtures/` مجلدًا لـHAR files — وهو اصطلاح تتبنّاه هذه الدورة لا مجلد موجود أصلًا في نسخة Shelf الانطلاقية. أنشئه أول مرة تسجّل فيها:
 
 ```typescript
 test('search for books', async ({ page }) => {

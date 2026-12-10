@@ -113,4 +113,4 @@ PLAYWRIGHT_INCLUDE_LABS=1 npx playwright test --config=playwright.lab.local.conf
 
 - [التجهيزات: على مستوى العامل، وعلى مستوى الاختبار، والفخّ بينهما](https://stevekinney.com/courses/self-testing-ai-agents/fixtures-worker-scoped-test-scoped) — الدرس الذي يتمرّن عليه هذا المختبر.
 - [الحالة الحتمية وعزل الاختبارات](https://stevekinney.com/courses/self-testing-ai-agents/deterministic-state-and-test-isolation) — لأداتي `resetShelfContent` و`seedFreshDatabase` المساعدتين اللتين ستلفّهما في عمليات التفكيك.
-- [مختبر: تحصين اختبار دفتر الأسعار المتقلّب](https://stevekinney.com/courses/self-testing-ai-agents/lab-harden-the-flaky-rate-book-test) — المختبر الآخر لrefactor الحقيقية في هذه الدورة، حين تريد المزيد من هذا النوع.
+- [مختبر: تحصين اختبار دفتر الأسعار المتقلّب](https://stevekinney.com/courses/self-testing-ai-agents/lab-harden-the-flaky-rate-book-test) — المختبر الآخر لـrefactor الحقيقية في هذه الدورة، حين تريد المزيد من هذا النوع.

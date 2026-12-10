@@ -18,7 +18,7 @@ HAR اختصار HTTP Archive. وهو صيغة JSON — معيارية، وإن 
 
 ## Recording (التسجيل)
 
-تسجّل HAR file بتشغيل اختبار (أو سكربت) في وضع التسجيل. الواجهة المفضّلة في Playwright هي [`page.routeFromHAR`](https://playwright.dev/docs/mock#mocking-with-har-files) مع `update: true`. ومسار `tests/fixtures/` أدناه هو الاصطلاح الذي تتبنّاه هذه الدورة لHAR files الثابتة؛ وهو ليس مجلدًا يأتي مع نسخة Shelf الانطلاقية، لذا ستنشئه أول مرة تسجّل فيها.
+تسجّل HAR file بتشغيل اختبار (أو سكربت) في وضع التسجيل. الواجهة المفضّلة في Playwright هي [`page.routeFromHAR`](https://playwright.dev/docs/mock#mocking-with-har-files) مع `update: true`. ومسار `tests/fixtures/` أدناه هو الاصطلاح الذي تتبنّاه هذه الدورة لـHAR files الثابتة؛ وهو ليس مجلدًا يأتي مع نسخة Shelf الانطلاقية، لذا ستنشئه أول مرة تسجّل فيها.
 
 ```typescript
 test('search for books', async ({ page }) => {

@@ -54,7 +54,7 @@ setup('authenticate test user for OAuth-backed app', async ({ request }) => {
 
 فحركة عودة OAuth الحقيقية لديك تستقبل الهوية من Google وتحوّلها إلى session تطبيق. والمساعد ينبغي أن يفعل ذلك الجزء *الذي تملكه* أنت مباشرةً. وما تتخطّاه هو واجهة الـ provider، لا نموذج التخويل الخاص بك.
 
-تستخدم الوثائق الرسمية `playwright/.auth/` مجلدًا تقليديًا لstorage state. أما Shelf فيستخدم `playwright/.authentication/` في مواد الورشة. وكلاهما يعمل. اختر واحدًا، وأبعده عن git، ولا تدع الاصطلاحين ينزلقان إلى المستودع نفسه.
+تستخدم الوثائق الرسمية `playwright/.auth/` مجلدًا تقليديًا لـstorage state. أما Shelf فيستخدم `playwright/.authentication/` في مواد الورشة. وكلاهما يعمل. اختر واحدًا، وأبعده عن git، ولا تدع الاصطلاحين ينزلقان إلى المستودع نفسه.
 
 وثمّة قاعدتان تهمّان هنا:
 
@@ -113,7 +113,7 @@ test('google sign-in starts the OAuth redirect', async ({ page }) => {
 
 ## Put the real provider flow in its own lane (ضع تدفّق المزوّد الحقيقي في مسار خاص به)
 
-أحيانًا تحتاج فعلًا إلى اختبار شامل واحد كامل لflow الـ provider. ربما يطلبه فريق الامتثال لديك. وربما تنكسر تهيئة SAML الخاصّة بعميل ما في كثير من الأحيان بما يكفي لتريد مراقبًا حقيقيًا واحدًا.
+أحيانًا تحتاج فعلًا إلى اختبار شامل واحد كامل لـflow الـ provider. ربما يطلبه فريق الامتثال لديك. وربما تنكسر تهيئة SAML الخاصّة بعميل ما في كثير من الأحيان بما يكفي لتريد مراقبًا حقيقيًا واحدًا.
 
 لا بأس. اعزله فقط.
 
@@ -171,6 +171,6 @@ test('google sign-in starts the OAuth redirect', async ({ page }) => {
 
 ## Additional reading (قراءات إضافية)
 
-- [الـ authentication بstorage state](https://stevekinney.com/courses/self-testing-ai-agents/storage-state-authentication)
+- [الـ authentication بـstorage state](https://stevekinney.com/courses/self-testing-ai-agents/storage-state-authentication)
 - [مشاريع Playwright](https://stevekinney.com/courses/self-testing-ai-agents/playwright-projects)
 - [APIRequestContext: ما هو أبعد من storage state](https://stevekinney.com/courses/self-testing-ai-agents/api-request-context-beyond-storage-state)

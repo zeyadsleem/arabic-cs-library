@@ -213,6 +213,6 @@ time npx playwright test --project=authenticated tests/rate-book.spec.ts
 
 - [مختبر: تحصين اختبار تقييم الكتاب المتذبذب](https://stevekinney.com/courses/self-testing-ai-agents/lab-harden-the-flaky-rate-book-test)
 - [حكاية الانتظار](https://stevekinney.com/courses/self-testing-ai-agents/the-waiting-story)
-- [المصادقة بstorage state](https://stevekinney.com/courses/self-testing-ai-agents/storage-state-authentication)
+- [المصادقة بـstorage state](https://stevekinney.com/courses/self-testing-ai-agents/storage-state-authentication)
 - [الحالة الحتمية وعزل الاختبار](https://stevekinney.com/courses/self-testing-ai-agents/deterministic-state-and-test-isolation)
 - [اختبارات API وUI الهجينة](https://stevekinney.com/courses/self-testing-ai-agents/api-and-ui-hybrid-tests)

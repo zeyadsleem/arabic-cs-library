@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/the-testing-pyramid-as-a-feedback-hierarchy"
 ---
 
-سأمرّ على هذا الدرس بسرعة. إذا أردت المعالجة الكاملة لpyramid الاختبارات من المبادئ الأولى، فلديّ دورتان لذلك — [Testing JavaScript Applications](https://frontendmasters.com/courses/testing/?utm_source=kinney&utm_medium=social&code=kinney) و[Enterprise UI Development](https://frontendmasters.com/courses/enterprise-ui-dev-v2/?utm_source=kinney&utm_medium=social&code=kinney) — ولست بحاجة إلى إعادة مشاهدتهما لتتابع ما هنا.
+سأمرّ على هذا الدرس بسرعة. إذا أردت المعالجة الكاملة لـpyramid الاختبارات من المبادئ الأولى، فلديّ دورتان لذلك — [Testing JavaScript Applications](https://frontendmasters.com/courses/testing/?utm_source=kinney&utm_medium=social&code=kinney) و[Enterprise UI Development](https://frontendmasters.com/courses/enterprise-ui-dev-v2/?utm_source=kinney&utm_medium=social&code=kinney) — ولست بحاجة إلى إعادة مشاهدتهما لتتابع ما هنا.
 
 ما أريده هو أن يكون لدينا جميعًا النموذج الذهني نفسه للهرم قبل أن نبدأ صباح [Playwright](https://playwright.dev/) المكثّف. لأن الـ pyramid، عندما يكون الوكيل هو من يقود الاختبارات، يتوقف عن كونه شكلًا مجرّدًا عن «نسب الاختبارات» ويصبح *هرمية تغذية راجعة*. كل طبقة حلقة مختلفة بتكلفة مختلفة ونطاق مختلف، ويحتاج الوكيل إلى معرفة أي حلقة يطرق ومتى.
 

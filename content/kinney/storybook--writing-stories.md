@@ -30,7 +30,7 @@ import type { Meta, StoryObj } from '@storybook/react';
 import { Button } from './button';
 ```
 
-يحتوي التصدير الافتراضي، `Meta`، على البيانات الوصفية الخاصة بstories هذا المكوّن. ويتحكّم حقل العنوان في مكان ظهور stories في الشريط الجانبي.
+يحتوي التصدير الافتراضي، `Meta`، على البيانات الوصفية الخاصة بـstories هذا المكوّن. ويتحكّم حقل العنوان في مكان ظهور stories في الشريط الجانبي.
 
 ```typescript
 const meta: Meta<typeof Button> = {
