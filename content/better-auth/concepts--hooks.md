@@ -1,5 +1,5 @@
 ---
-title: "الخطافات"
+title: "Hooks (الخطافات)"
 lang: ar
 chapter: concepts
 slug: hooks
@@ -7,7 +7,7 @@ order: 28
 source: https://better-auth.com/docs/concepts/hooks
 ---
 
-# الخطافات (/docs/concepts/hooks)
+# Hooks (الخطافات)
 
 تعرّف على كيفية استخدام خطافات before و after لتخصيص سلوك نقاط النهاية (endpoints)، وتعديل الطلبات والاستجابات، والتعامل مع ملفات تعريف الارتباط (cookies)، ورفع الأخطاء، والوصول إلى سياق المصادقة، وتشغيل المهام في الخلفية.
 
@@ -17,11 +17,11 @@ source: https://better-auth.com/docs/concepts/hooks
 نوصي بشدة باستخدام الخطافات إذا كنت تحتاج إلى إجراء تعديلات مخصّصة على نقطة نهاية بدلًا من إنشاء نقطة نهاية أخرى خارج Better Auth.
 :::
 
-## خطافات before
+## Before Hooks (خطافات before)
 
 تعمل **خطافات before** *قبل* تنفيذ نقطة النهاية. استخدمها لتعديل الطلبات، أو التحقق المسبق من البيانات، أو الإرجاع المبكر.
 
-### مثال: فرض قيد على نطاق البريد الإلكتروني
+### Example: Enforce Email Domain Restriction (مثال: فرض قيد على نطاق البريد الإلكتروني)
 
 يضمن هذا الخطاف أن المستخدمين لا يمكنهم التسجيل إلا إذا انتهى بريدهم الإلكتروني بـ `@example.com`:
 
@@ -45,7 +45,7 @@ export const auth = betterAuth({
 });
 ```
 
-### مثال: تعديل سياق الطلب
+### Example: Modify Request Context (مثال: تعديل سياق الطلب)
 
 لضبط سياق الطلب قبل المتابعة:
 
@@ -72,11 +72,11 @@ export const auth = betterAuth({
 });
 ```
 
-## خطافات after
+## After Hooks (خطافات after)
 
 تعمل **خطافات after** *بعد* تنفيذ نقطة النهاية. استخدمها لتعديل الاستجابات.
 
-### مثال: إرسال إشعار إلى قناتك عند تسجيل مستخدم جديد
+### Example: Send a notification to your channel when a new user is registered (مثال: إرسال إشعار إلى قناتك عند تسجيل مستخدم جديد)
 
 ```ts title="auth.ts"
 import { betterAuth } from "better-auth";
@@ -100,7 +100,7 @@ export const auth = betterAuth({
 });
 ```
 
-### مثال: التعامل مع عدة نقاط نهاية في خطاف واحد
+### Example: Handling Multiple Endpoints in a Single Hook (مثال: التعامل مع عدة نقاط نهاية في خطاف واحد)
 
 بما أن `before` و `after` يقبل كل منهما استدعاء `createAuthMiddleware` واحدًا فقط، فاستخدم فحوصات شرطية على `ctx.path` للتعامل مع عدة نقاط نهاية داخل الخطاف نفسه:
 
@@ -142,11 +142,11 @@ export const auth = betterAuth({
 
 وغير ذلك.
 
-### الطلب والاستجابة
+### Request Response (الطلب والاستجابة)
 
 تتيح لك هذه الأدوات الحصول على معلومات الطلب وإرسال استجابة من داخل الخطاف.
 
-#### استجابات JSON
+#### JSON Responses (استجابات JSON)
 
 استخدم `ctx.json` لإرسال استجابات JSON:
 
@@ -160,7 +160,7 @@ const hook = createAuthMiddleware(async (ctx) => {
 });
 ```
 
-#### عمليات إعادة التوجيه
+#### Redirects (عمليات إعادة التوجيه)
 
 استخدم `ctx.redirect` لإعادة توجيه المستخدمين:
 
@@ -172,7 +172,7 @@ const hook = createAuthMiddleware(async (ctx) => {
 });
 ```
 
-#### ملفات تعريف الارتباط (Cookies)
+#### Cookies (ملفات تعريف الارتباط)
 
 * لضبط ملفات تعريف الارتباط: `ctx.setCookie` أو `ctx.setSignedCookie`.
 * لقراءة ملفات تعريف الارتباط: `ctx.getCookie` أو `ctx.getSignedCookie`.
@@ -193,7 +193,7 @@ const hook = createAuthMiddleware(async (ctx) => {
 });
 ```
 
-#### الأخطاء
+#### Errors (الأخطاء)
 
 ارفع الأخطاء باستخدام `APIError` لرمز حالة ورسالة محدّدين:
 
@@ -207,11 +207,11 @@ const hook = createAuthMiddleware(async (ctx) => {
 });
 ```
 
-### السياق (Context)
+### Context (السياق)
 
 يحتوي كائن `ctx` بداخله على كائن `context` آخر مخصّص لاحتواء السياقات المتعلقة بالمصادقة، بما في ذلك جلسة أُنشئت حديثًا في خطاف after، وإعدادات ملفات تعريف الارتباط، وأداة تجزئة كلمة المرور، وما إلى ذلك.
 
-#### الجلسة الجديدة
+#### New Session (الجلسة الجديدة)
 
 الجلسة المُنشأة حديثًا بعد تشغيل نقطة النهاية. وهي موجودة فقط في خطاف after.
 
@@ -223,7 +223,7 @@ createAuthMiddleware(async (ctx) => {
 });
 ```
 
-#### القيمة المُرجَعة (Returned)
+#### Returned (القيمة المُرجَعة)
 
 تُمرَّر القيمة المُرجَعة من الخطاف إلى الخطاف التالي في السلسلة.
 
@@ -235,7 +235,7 @@ createAuthMiddleware(async (ctx) => {
 });
 ```
 
-#### ترويسات الاستجابة
+#### Response Headers (ترويسات الاستجابة)
 
 ترويسات الاستجابة التي تضيفها نقاط النهاية والخطافات التي تعمل قبل هذا الخطاف.
 
@@ -247,7 +247,7 @@ createAuthMiddleware(async (ctx) => {
 });
 ```
 
-#### ملفات تعريف الارتباط المسبقة للمصادقة
+#### Predefined Auth Cookies (ملفات تعريف الارتباط المسبقة للمصادقة)
 
 الوصول إلى خصائص ملفات تعريف الارتباط المسبقة في BetterAuth:
 
@@ -259,22 +259,22 @@ createAuthMiddleware(async (ctx) => {
 });
 ```
 
-#### السر (Secret)
+#### Secret (السر)
 
 يمكنك الوصول إلى `secret` الخاص بنسخة المصادقة لديك عبر `ctx.context.secret`
 
-#### كلمة المرور
+#### Password (كلمة المرور)
 
 يوفّر كائن كلمة المرور `hash` و `verify`
 
 * `ctx.context.password.hash`: يتيح لك تجزئة كلمة مرور معطاة.
 * `ctx.context.password.verify`: يتيح لك التحقق من `password` و `hash` معطيين.
 
-#### المحوّل (Adapter)
+#### Adapter (المحوّل)
 
 يعرض المحوّل طرق المحوّل التي يستخدمها Better Auth، بما في ذلك `findOne` و `findMany` و `create` و `delete` و `update` و `updateMany`. وينبغي لك عمومًا استخدام نسخة `db` الفعلية من ORM لديك بدلًا من هذا المحوّل.
 
-#### المحوّل الداخلي
+#### Internal Adapter (المحوّل الداخلي)
 
 هذه استدعاءات لقاعدة بياناتك تنفّذ إجراءات محدّدة، مثل `createUser` و `createSession` و `updateSession`...
 
@@ -330,6 +330,6 @@ export const auth = betterAuth({
 });
 ```
 
-## الخطافات القابلة لإعادة الاستخدام
+## Reusable Hooks (الخطافات القابلة لإعادة الاستخدام)
 
 إذا كنت تحتاج إلى إعادة استخدام خطاف عبر عدة نقاط نهاية، ففكّر في إنشاء إضافة (plugin). اعرف المزيد في [Plugins Documentation](https://better-auth.com/docs/concepts/plugins).

@@ -7,7 +7,7 @@ order: 23
 source: https://better-auth.com/docs/concepts/cli
 ---
 
-# CLI (/docs/concepts/cli)
+# CLI
 
 تعرّف على أوامر Better Auth CLI لتوليد مخططات قواعد البيانات وترحيلها والتحقق منها، وإنشاء المسؤولين الأوليين، وتهيئة المشاريع، وتوليد المفاتيح السرّية، وجمع معلومات التشخيص.
 

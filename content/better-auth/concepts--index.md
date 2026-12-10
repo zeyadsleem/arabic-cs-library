@@ -7,7 +7,7 @@ order: 22
 source: https://better-auth.com/docs/concepts/api
 ---
 
-# API (/docs/concepts/api)
+# API
 
 تعرّف على كيفية استدعاء نقاط نهاية Better Auth API على الخادم، وتمرير body وheaders ومعاملات الاستعلام، واسترجاع ترويسات الاستجابة، ومعالجة الأخطاء.
 
@@ -15,7 +15,7 @@ source: https://better-auth.com/docs/concepts/api
 
 أي نقطة نهاية تُضاف إلى Better Auth، سواء من الإضافات أو النواة، ستكون متاحة عبر الكائن `api`.
 
-## استدعاء نقاط نهاية API على الخادم
+## Calling API Endpoints on the Server (استدعاء نقاط نهاية API على الخادم)
 
 لاستدعاء نقطة نهاية API على الخادم، استورد مثيل `auth` لديك واستدعِ نقطة النهاية باستخدام الكائن `api`.
 
@@ -33,7 +33,7 @@ await auth.api.getSession({
 })
 ```
 
-### Body وHeaders وQuery
+### Body, Headers, Query (Body وHeaders وQuery)
 
 على عكس العميل، يحتاج الخادم إلى تمرير القيم ككائن بالمفتاح `body` للمتن، و`headers` للترويسات، و`query` لمعاملات الاستعلام.
 
@@ -63,13 +63,13 @@ await auth.api.verifyEmail({
 بُنيت نقاط نهاية Better Auth API فوق [better-call](https://github.com/bekacru/better-call)، وهو إطار ويب صغير يتيح لك استدعاء نقاط نهاية REST API كأنها دوال عادية ويسمح لنا باستنتاج أنواع العميل من الخادم بسهولة.
 :::
 
-### الحصول على كائن `headers` و`Response`
+### Getting `headers` and `Response` Object (الحصول على كائن `headers` و`Response`)
 
 عند استدعاء نقطة نهاية API على الخادم، فإنها سترجع كائن JavaScript قياسيًا أو مصفوفة مباشرةً لأنها مجرد استدعاء دالة عادي.
 
 لكن هناك أوقات قد ترغب فيها بدلًا من ذلك في الحصول على الكائن `headers` أو `Response`. على سبيل المثال، إذا احتجت إلى الحصول على ملفات تعريف الارتباط (cookies) أو الترويسات.
 
-#### الحصول على `headers`
+#### Getting `headers` (الحصول على `headers`)
 
 للحصول على `headers`، يمكنك تمرير الخيار `returnHeaders` إلى نقطة النهاية.
 
@@ -93,7 +93,7 @@ const cookies = headers.getSetCookie();
 const customHeader = headers.get("x-custom-header");
 ```
 
-#### الحصول على كائن `Response`
+#### Getting `Response` Object (الحصول على كائن `Response`)
 
 للحصول على كائن `Response`، يمكنك تمرير الخيار `asResponse` إلى نقطة النهاية.
 
@@ -109,7 +109,7 @@ const response = await auth.api.signInEmail({
 })
 ```
 
-### معالجة الأخطاء
+### Error Handling (معالجة الأخطاء)
 
 عند استدعاء نقطة نهاية API على الخادم، فإنها ستطرح خطأً إذا فشل الطلب. يمكنك التقاط الخطأ ومعالجته كما تراه مناسبًا. مثيل الخطأ هو مثيل من `APIError`.
 

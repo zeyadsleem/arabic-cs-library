@@ -1,5 +1,5 @@
 ---
-title: "بروتوكول OAuth"
+title: "OAuth (بروتوكول OAuth)"
 lang: ar
 chapter: concepts
 slug: oauth
@@ -7,7 +7,7 @@ order: 29
 source: https://better-auth.com/docs/concepts/oauth
 ---
 
-# بروتوكول OAuth (/docs/concepts/oauth)
+# OAuth (بروتوكول OAuth)
 
 تعرّف على كيفية تهيئة مزوّدي OAuth الاجتماعيين، وتسجيل الدخول وربط الحسابات، وطلب النطاقات (scopes)، وتمرير بيانات إضافية، وتحديث رموز الوصول (access tokens)، وتعيين الملفات الشخصية (profiles)، وتخصيص خيارات المزوّد.
 
@@ -15,7 +15,7 @@ source: https://better-auth.com/docs/concepts/oauth
 
 إذا لم يكن المزوّد الذي تريده مدعومًا مباشرةً، يمكنك استخدام [إضافة OAuth العامة (Generic OAuth Plugin)](https://better-auth.com/docs/plugins/generic-oauth) للتكاملات المخصّصة.
 
-## تهيئة المزوّدين الاجتماعيين
+## Configuring Social Providers (تهيئة المزوّدين الاجتماعيين)
 
 لتمكين مزوّد اجتماعي، تحتاج إلى توفير `clientId` و`clientSecret` الخاصّين بالمزوّد.
 
@@ -35,9 +35,9 @@ export const auth = betterAuth({
 });
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
-### تسجيل الدخول
+### Sign In (تسجيل الدخول)
 
 لتسجيل الدخول باستخدام مزوّد اجتماعي، يمكنك استخدام الدالة `signIn.social` مع `authClient` أو `auth.api` للاستخدام من جانب الخادم.
 
@@ -57,7 +57,7 @@ await auth.api.signInSocial({
 });
 ```
 
-### ربط الحساب
+### Link account (ربط الحساب)
 
 لربط حساب بمزوّد اجتماعي، يمكنك استخدام الدالة `linkAccount` مع `authClient` أو `auth.api` للاستخدام من جانب الخادم.
 
@@ -78,7 +78,7 @@ await auth.api.linkSocialAccount({
 });
 ```
 
-### التحقق من معلومات مستخدم OAuth
+### Validate OAuth User Info (التحقق من معلومات مستخدم OAuth)
 
 استخدم [`user.validateUserInfo`](https://better-auth.com/docs/concepts/users-accounts#callbacks) لرفض هوية OAuth قبل أن ينشئ Better Auth مستخدمًا أو يربط حسابًا جديدًا أو يعيد تسجيل دخول مستخدم عائد. يستقبل الاستدعاء (callback) كائن `user` المُعيَّن، ويحمّل في `source.oauth` معرّف المزوّد والملف الشخصي الخام للمزوّد.
 
@@ -109,7 +109,7 @@ export const auth = betterAuth({
 });
 ```
 
-### الحصول على رمز الوصول
+### Get Access Token (الحصول على رمز الوصول)
 
 استخدم `getAccessToken` لاسترداد رمز الوصول لحساب مرتبط. يجب على كل طلب للحصول على رمز أو على ملف شخصي من المزوّد أن يحدّد الحساب صراحةً: مرِّر `id` الخاص بسجل حساب Better Auth في الحقل `accountId`، أو مرِّر `useAccountCookie: true` لتحديد الحساب من ملف تعريف الارتباط (cookie) الموقَّع الخاص به. ولا يُعدّ `providerId` أبدًا محدِّدًا للحساب، وأي طلب يخلو من أيٍّ من المحدِّدين المدعومين يُعدّ غير صالح.
 
@@ -152,7 +152,7 @@ await auth.api.getAccessToken({
 });
 ```
 
-### تحديث رمز الوصول
+### Refresh Access Token (تحديث رمز الوصول)
 
 استخدم `refreshToken` عندما تحتاج إلى تحديث رمز الوصول للحساب المحدَّد فورًا. وهو يستعمل عقد المحدِّد الصريح نفسه الذي يستعمله `getAccessToken`.
 
@@ -173,7 +173,7 @@ await auth.api.refreshToken({
 });
 ```
 
-### الحصول على معلومات الحساب المقدَّمة من المزوّد
+### Get Account Info Provided by the provider (الحصول على معلومات الحساب المقدَّمة من المزوّد)
 
 استخدم `accountInfo` لاسترداد بيانات الملف الشخصي الحالية من المزوّد لحساب مرتبط. مرِّر `id` الخاص بسجل حساب Better Auth، وليس معرّف الموضوع (subject identifier) الخاص بالمزوّد.
 
@@ -207,7 +207,7 @@ await auth.api.accountInfo({
 });
 ```
 
-### طلب نطاقات إضافية
+### Requesting Additional Scopes (طلب نطاقات إضافية)
 
 قد يحتاج تطبيقك أحيانًا إلى نطاقات OAuth إضافية بعد أن يكون المستخدم قد سجّل بالفعل (مثل الوصول إلى مستودعات GitHub أو Google Drive). وقد لا يرغب المستخدمون في منح صلاحيات واسعة مبدئيًا، مفضّلين البدء بأقل صلاحيات ومنح وصول إضافي عند الحاجة.
 
@@ -226,7 +226,7 @@ const requestAdditionalScopes = async () => {
 تأكد من تشغيلك الإصدار 1.2.7 من Better Auth أو أحدث. وقد تُظهر الإصدارات الأقدم (مثل 1.2.2) خطأ "Social account already linked" عند محاولة الربط بمزوّد موجود لطلب نطاقات إضافية.
 :::
 
-### تخصيص رابط التفويض (Authorization URL)
+### Customizing the Authorization URL (تخصيص رابط التفويض)
 
 لتمرير معاملات استعلام (query parameters) إضافية إلى نقطة نهاية التفويض لدى المزوّد، مرِّر `additionalParams` عند استدعاء `signIn.social` أو `linkSocial`. وتُطبَّق القيم بعد أن يكتب الإطار حالة OAuth وتحدّي PKCE و`redirect_uri`؛ وتُرفض المفاتيح المحجوزة `state` و`client_id` و`redirect_uri` و`response_type` و`code_challenge` و`code_challenge_method` و`scope` برمز 400 حتى لا يستطيع المستدعي إفساد ارتباط الاستدعاء.
 
@@ -250,7 +250,7 @@ await authClient.linkSocial({
 
 تُدمج معاملات الاستعلام المضمّنة الخاصة بالمزوّد (على سبيل المثال `include_granted_scopes=true` لدى Google، و`config_id` لدى Facebook، و`identity_provider` لدى Cognito عند ضبطه عبر `identityProvider`) مع `additionalParams` الممرَّرة وقت الاستدعاء؛ وتفوز القيمة الممرَّرة وقت الاستدعاء عند تعارض المفاتيح.
 
-### تمرير بيانات إضافية عبر تدفّق OAuth
+### Passing Additional Data Through OAuth Flow (تمرير بيانات إضافية عبر تدفّق OAuth)
 
 يتيح لك Better Auth تمرير بيانات إضافية عبر تدفّق OAuth دون تخزينها في قاعدة البيانات. وهذا مفيد في حالات مثل تتبّع رموز الإحالة (referral codes)، أو مصادر التحليلات، أو أي بيانات مؤقتة أخرى ينبغي معالجتها أثناء المصادقة دون حفظها.
 
@@ -286,7 +286,7 @@ await auth.api.signInSocial({
 });
 ```
 
-#### الوصول إلى البيانات الإضافية في الخطافات (Hooks)
+#### Accessing Additional Data in Hooks (الوصول إلى البيانات الإضافية في الخطافات)
 
 تتوفّر البيانات الإضافية في خطافاتك أثناء استدعاء OAuth عبر `getOAuthState`.
 
@@ -380,7 +380,7 @@ export const auth = betterAuth({
 * `[key: string]` - البيانات `additionalData` التي مرّرتها. وهي مصدرها العميل، لذا تعامل معها على أنها غير موثوقة.
 :::
 
-#### تمرير بيانات موثوقة من الخادم
+#### Passing Server-Trusted Data (تمرير بيانات موثوقة من الخادم)
 
 البيانات `additionalData` يوفّرها العميل، لذا يجب التحقق من صحتها قبل استخدامها في الاستدعاء. وعندما تحتاج إضافة (plugin) (أو خطاف `before` الخاص بك) إلى نقل بيانات مشتقّة من الخادم عبر إعادة التوجيه، استخدم `addOAuthServerContext`. فهي تكتب في خانة خاصة بالخادم وحده لا يستطيع العميل تعبئتها، ويمكن قراءة القيم في الاستدعاء ضمن `serverContext`.
 
@@ -411,7 +411,7 @@ export const auth = betterAuth({
 });
 ```
 
-## التعامل مع المزوّدين الذين لا يوفّرون البريد الإلكتروني
+## Handling Providers Without Email (التعامل مع المزوّدين الذين لا يوفّرون البريد الإلكتروني)
 
 يتطلّب Better Auth حاليًا وجود عنوان بريد إلكتروني في كل سجل مستخدم. ويعيد معظم المزوّدين بريدًا إلكترونيًا مع نطاق `email`، لكن يمكن لعدة مزوّدين حذفه بشكل مشروع. وعندما يحدث ذلك يفشل تدفّق OAuth بالخطأ `error=email_not_found` (أو `error=email_is_missing` لإضافة OAuth العامة).
 
@@ -427,7 +427,7 @@ export const auth = betterAuth({
 | Microsoft Entra ID | المستخدمون المُدارون دون سمة `mail`، ما لم يُضبط `email` كـ[مطالبة اختيارية (optional claim)](https://learn.microsoft.com/en-us/entra/identity-platform/optional-claims) | `profile.oid` (مستقرّ ضمن `profile.tid`)    | **غير موثوق**: تحذّر Microsoft [صراحةً](https://learn.microsoft.com/en-us/entra/identity-platform/id-token-claims-reference) من استخدامه للتفويض                    |
 | Roblox             | لا يعيد تدفّق الملف الشخصي الافتراضي في Roblox بريدًا إلكترونيًا؛ وينشئ Better Auth بديلًا غير قابل للتوجيه من `profile.sub`                                               | `profile.sub` (معرّف مستخدم Roblox)         | غير معروف في تدفّق الملف الشخصي الافتراضي                                                                                                                            |
 
-### إنشاء بريد إلكتروني بديل باستخدام `mapProfileToUser`
+### Create a placeholder email with `mapProfileToUser` (إنشاء بريد إلكتروني بديل باستخدام `mapProfileToUser`)
 
 استخدم المعرّف المستقرّ للمزوّد عند يكون حقل `email` فارغًا (null) أو غائبًا:
 
@@ -465,7 +465,7 @@ export const auth = betterAuth({
 عناوين البريد الإلكتروني البديلة ليست عناوين تواصل. ولا تستطيع الإضافات التي ترسل بريدًا (إعادة تعيين كلمة المرور، والرابط السحري، والتحقق من البريد الإلكتروني، ودعوات المؤسسة) التسليم إليها. استخدم نطاقًا تملكه أو النطاق المحجوز `.invalid` حتى لا يُستهدف أي صندوق بريد حقيقي عن طريق الخطأ.
 :::
 
-### ملاحظات خاصة بكل مزوّد
+### Provider-specific notes (ملاحظات خاصة بكل مزوّد)
 
 * **Apple**: احفظ البريد الإلكتروني في أول مرة تراه. فلا توفّر Apple نقطة نهاية لمعلومات المستخدم، لذا إن لم تخزّنه عند أول تسجيل دخول فلن تستطيع استرداده لاحقًا. ويُسلسَل كلٌّ من `email_verified` و`is_private_email` كـ**سلاسل نصية** (`"true"` / `"false"`)، لا كقيم منطقية.
 * **GitHub**: يُطلب نطاق `user:email` افتراضيًا. ومع ذلك تعيد رسائل البريد الخاصة `null` على `/user`؛ ويتوفّر العنوان الأساسي المُتحقَّق منه على [`/user/emails`](https://docs.github.com/en/rest/users/emails).
@@ -474,7 +474,7 @@ export const auth = betterAuth({
 
 يتعرّف Better Auth على حساب OAuth العائد عبر مفتاحه المستقرّ `(providerId, accountId)`، لكن مستخدم Better Auth المرتبط لا يزال يتطلّب عنوان بريد إلكتروني. وتُتابَع مسألة دعم المستخدمين الذين لا يملكون بريدًا إلكترونيًا في [#9124](https://github.com/better-auth/better-auth/issues/9124).
 
-## خيارات المزوّد
+## Provider Options (خيارات المزوّد)
 
 ### clientId
 
@@ -658,7 +658,7 @@ export const auth = betterAuth({
 صرّح بالحقول المُعيَّنة في [خيار](https://better-auth.com/docs/concepts/database#extending-core-schema) `user.additionalFields` واسمح بتلك الحقول كمدخلات. وتنطبق القاعدة نفسها على إعدادات المصادقة بلا حالة.
 :::
 
-#### الحقول المملوكة للخادم ومطالبات التفويض
+#### Server-Owned Fields and Authorization Claims (الحقول المملوكة للخادم ومطالبات التفويض)
 
 أبقِ الحقول الحسّاسة أمنيًا مثل الأدوار (roles) والحظر (bans) والعلامات الداخلية وعضوية المؤسسة عند `input: false`. ولا تمكّن الإدخال فقط لكي يتمكّن `mapProfileToUser` من حفظ مطالبة من المزوّد، لأن الإعداد نفسه يتيح لطلبات التسجيل العامة وتحديث المستخدم توفير ذلك الحقل أيضًا.
 
@@ -823,6 +823,6 @@ export const auth = betterAuth({
 });
 ```
 
-### تهيئات أخرى للمزوّد
+### Other Provider Configurations (تهيئات أخرى للمزوّد)
 
 قد يكون لكل مزوّد خيارات إضافية؛ راجع توثيق المزوّد المحدّد لمزيد من التفاصيل.

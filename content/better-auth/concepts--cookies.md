@@ -1,5 +1,5 @@
 ---
-title: "ملفات تعريف الارتباط"
+title: "Cookies (ملفات تعريف الارتباط)"
 lang: ar
 chapter: concepts
 slug: cookies
@@ -7,7 +7,7 @@ order: 25
 source: https://better-auth.com/docs/concepts/cookies
 ---
 
-# ملفات تعريف الارتباط (/docs/concepts/cookies)
+# Cookies (ملفات تعريف الارتباط)
 
 تعرّف على كيفية استخدام Better Auth لملفات تعريف الارتباط، بما في ذلك بادئات ملفات تعريف الارتباط، والسمات المخصّصة لها، والمشاركة عبر النطاقات الفرعية، والملفات الآمنة، والتعامل مع ITP في Safari باستخدام الوسائط (proxies).
 
@@ -21,7 +21,7 @@ source: https://better-auth.com/docs/concepts/cookies
 
 إذا استخدمت [versioned secrets](https://better-auth.com/docs/reference/options#secrets) لتدوير المفاتيح، فستستخدم بيانات ملفات تعريف الارتباط المعتمدة على السر (بما في ذلك ملفات تعريف الارتباط الموقّعة وذاكرات جلسة JWE المشفّرة) المفتاح الحالي تلقائيًا وتبقى متوافقة مع المفاتيح السابقة حيث يُدعم ذلك.
 
-### بادئة ملفات تعريف الارتباط
+### Cookie Prefix (بادئة ملفات تعريف الارتباط)
 
 افتراضيًا، تتبع ملفات تعريف الارتباط في Better Auth الصيغة `${prefix}.${cookie_name}`. البادئة الافتراضية هي "better-auth". يمكنك تغيير البادئة عبر ضبط `cookiePrefix` في كائن `advanced` ضمن خيارات المصادقة.
 
@@ -35,7 +35,7 @@ export const auth = betterAuth({
 })
 ```
 
-### ملفات تعريف ارتباط مخصّصة
+### Custom Cookies (ملفات تعريف ارتباط مخصّصة)
 
 تكون جميع ملفات تعريف الارتباط `httpOnly` و `secure` عندما يعمل الخادم في وضع الإنتاج.
 
@@ -66,7 +66,7 @@ export const auth = betterAuth({
 })
 ```
 
-### ملفات تعريف الارتباط عبر النطاقات الفرعية
+### Cross Subdomain Cookies (ملفات تعريف الارتباط عبر النطاقات الفرعية)
 
 قد تحتاج أحيانًا إلى مشاركة ملفات تعريف الارتباط عبر النطاقات الفرعية.
 على سبيل المثال، إذا صادقت على `auth.example.com`، فقد ترغب أيضًا في الوصول إلى الجلسة نفسها على `app.example.com`.
@@ -98,7 +98,7 @@ export const auth = betterAuth({
 })
 ```
 
-### ملفات تعريف الارتباط الآمنة
+### Secure Cookies (ملفات تعريف الارتباط الآمنة)
 
 افتراضيًا، تكون ملفات تعريف الارتباط آمنة فقط عندما يعمل الخادم في وضع الإنتاج. يمكنك فرض أن تكون ملفات تعريف الارتباط آمنة دائمًا عبر ضبط `useSecureCookies` على `true` في كائن `advanced` ضمن خيارات المصادقة.
 
@@ -112,7 +112,7 @@ export const auth = betterAuth({
 })
 ```
 
-## Safari و ITP والإعدادات عبر النطاقات
+## Safari, ITP, and Cross-Domain Setups (Safari و ITP والإعدادات عبر النطاقات)
 
 يتضمن Safari ميزة خصوصية تُسمّى Intelligent Tracking Prevention (ITP) تحجب ملفات تعريف الارتباط الخاصة بطرف ثالث.
 
@@ -141,7 +141,7 @@ fetch("https://domainA.com/api/auth/get-session", {
 1. استخدام وسيط عكسي (reverse proxy) لتمرير الطلب إلى الـ API.
 2. استخدام نطاق أب مشترك.
 
-### استخدام وسيط عكسي
+### Using a Reverse Proxy (استخدام وسيط عكسي)
 
 بدلًا من استدعاء الـ API مباشرةً، يمكنك تمريره عبر الوسيط باستخدام النطاق نفسه الخاص بواجهتك الأمامية.
 
@@ -161,7 +161,7 @@ https://app.domainB.com/api/auth/*
 
 يجعل هذا الطلب يبدو كطلب طرف أول (first-party) بالنسبة إلى Safari، ما يسمح لملفات تعريف الارتباط بالعمل بشكل صحيح.
 
-#### مثال باستخدام Netlify
+#### Example with Netlify (مثال باستخدام Netlify)
 
 ```toml title="netlify.toml"
 [[redirects]]
@@ -171,7 +171,7 @@ https://app.domainB.com/api/auth/*
   force = true
 ```
 
-#### مثال باستخدام Vercel
+#### Example with Vercel (مثال باستخدام Vercel)
 
 ```ts title="vercel.json"
 {
@@ -184,7 +184,7 @@ https://app.domainB.com/api/auth/*
 }
 ```
 
-### استخدام نطاق أب مشترك
+### Using a Shared Parent Domain (استخدام نطاق أب مشترك)
 
 يمكنك أيضًا استخدام نطاق أب مشترك للسماح بمشاركة ملفات تعريف الارتباط عبر النطاقات الفرعية:
 
