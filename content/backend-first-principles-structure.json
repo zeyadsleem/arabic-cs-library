@@ -423,6 +423,35 @@
           "order": 3
         }
       ]
+    },
+    {
+      "key": "configuration",
+      "title": "Production-grade Configuration Management",
+      "titleAr": "إدارة الإعدادات بمستوى الإنتاج",
+      "order": 16,
+      "sourceUrl": "https://www.youtube.com/watch?v=GR9NtirPXyc",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "ما هي الإعدادات وما ليست هي",
+          "order": 0
+        },
+        {
+          "slug": "flags-rules-and-regions",
+          "title": "أعلام الميزات وقواعد العمل وإعدادات كل منطقة",
+          "order": 1
+        },
+        {
+          "slug": "files-formats-and-precedence",
+          "title": "الملفات وصيغها وأي قيمة تفوز عند التعارض",
+          "order": 2
+        },
+        {
+          "slug": "secrets-and-encryption",
+          "title": "الأسرار وتشفيرها وتدويرها",
+          "order": 3
+        }
+      ]
     }
   ]
 }
