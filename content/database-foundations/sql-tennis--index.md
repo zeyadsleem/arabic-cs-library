@@ -8,15 +8,15 @@ source: https://df.webontwerp.ucll.be/EN/SQL_tennis/
 
 ننتقل إلى مخطط أكبر فيه خمسة جداول مترابطة. وهذا المخطط أساس كتاب "The SQL Textbook"، الطبعة السابعة، Rick van der Lans، Academic Service.
 
-## قاعدة بيانات التنس
+## The tennis database (قاعدة بيانات التنس)
 
-### النموذج الفيزيائي العلائقي
+### Relational physical model (النموذج الفيزيائي العلائقي)
 
 يوضح الشكل أدناه مخطط الكيانات والعلاقات (ERD) لهذا المخطط. ادرس هذا المخطط بتمعّن واقرأ التفسيرات في الأقسام التالية بعناية. وتتبع ذلك تمارين كثيرة على هذا المخطط.
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-0-tennis.webp)
 
-### معلومات مهمة عن النادي/قاعدة البيانات
+### Important information about the club/database (معلومات مهمة عن النادي/قاعدة البيانات)
 
 تأسّس نادي التنس في عام 1970، ومنذ البداية خُزّن عدد من السجلات الإدارية في قاعدة بيانات. وتتكوّن قاعدة البيانات هذه من الجداول التالية: players وteams وmatches وfines وboard members.
 
@@ -42,7 +42,7 @@ source: https://df.webontwerp.ucll.be/EN/SQL_tennis/
 
 ومنذ 1 يناير 1990، يتتبّع جدول عضوية المجلس من هم في المجلس. وتُميَّز أربعة مناصب: الرئيس وأمين الصندوق والأمين والعضو العام. ويُنتخب مجلس جديد كل عام في 1 يناير. وعندما يشغل لاعب منصبًا في المجلس، يُسجَّل تاريخا بداية هذا المنصب ونهايته. وإذا كان شخص ما لا يزال نشطًا، فلا يُدخل تاريخ نهاية.
 
-### جمل CREATE
+### CREATE statements (جمل CREATE)
 
 لا يلزمك بناء هذا المخطط بنفسك. *ويمكن الوصول إليه عبر اتصال التجميع، قاعدة البيانات df، المخطط "tennis_en".*
 
@@ -115,7 +115,7 @@ CREATE  TABLE tennis_en.fines (
 );
 ```
 
-### بعض النقاط المثيرة للاهتمام
+### Some points of interest (بعض النقاط المثيرة للاهتمام)
 
 في مخطط الكيانات والعلاقات (وفي شيفرة `CREATE`) نريد فقط الإشارة إلى بضعة أمور:
 
@@ -123,7 +123,7 @@ CREATE  TABLE tennis_en.fines (
 - وجاء جدول أعضاء المجلس بمفتاح أساسي مركّب. ويمكنك رؤية ذلك في الشكل عبر رمزَي المفتاح، وفي الشيفرة يوجد عمودان في `PRIMARY KEY`.
 - ومن الأخطاء الشائعة عدم أخذ حقيقة *أن رقم اللاعب في جدول الفرق هو رقم قائد ذلك الفريق* في الاعتبار. ولمعرفة من لعب المباريات فعليًا، عليك النظر في جدول *matches* واستخدام رقم اللاعب.
 
-## تمارين بسيطة
+## Simple exercises (تمارين بسيطة)
 
 نبدأ ببعض التمارين البسيطة المصمّمة أساسًا للتعرّف على هذا المخطط قليلًا. وكالعادة: أنجزها بنفسك ولا تنظر إلى الحل إلا بعد ذلك.
 
@@ -131,7 +131,7 @@ CREATE  TABLE tennis_en.fines (
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-2-oef1_4.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT player_number, name || ' ' || initials AS name, year_of_entry
@@ -143,7 +143,7 @@ WHERE municipality = 'Zoetermeer' AND year_of_entry < 1984;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-3-oef1_5.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT *
@@ -155,7 +155,7 @@ WHERE player_number = 27;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-4-oef1_6.webp)
 
-#### الحل
+#### Solution (الحل)
 
 تفوز بمباراة إذا فزت بمجموعات أكثر مما خسرت:
 
@@ -169,7 +169,7 @@ WHERE won > lost;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-5-oef1_8.webp)
 
-#### الحل
+#### Solution (الحل)
 
 يوضح الشكل أنك تحتاج إلى إضافة عمود جديد ناتج عن حساب بسيط:
 
@@ -183,7 +183,7 @@ WHERE player_number = 112;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-6-oef1_9.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT *
@@ -194,7 +194,7 @@ FROM fines
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-7-oef1_10.webp)
 
-#### الحل
+#### Solution (الحل)
 
 المعلومات التي تحتاجها موزّعة الآن على جدولين، لذا تحتاج إلى `JOIN`.
 
@@ -207,7 +207,7 @@ FROM fines b INNER JOIN players s ON b.player_number = s.player_number;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-8-oef1_11.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT min(amount) AS min, max(amount) AS max
@@ -218,7 +218,7 @@ FROM fines;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-9-oef2_1.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT b.player_number, s.name || ' ' || s.initials AS name, b.start_date, b.function
@@ -230,7 +230,7 @@ WHERE end_date IS null;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-10-oef2_2.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT player_number, name, municipality, sex
@@ -238,13 +238,13 @@ FROM players
 WHERE sex = 'F' AND municipality != 'Leiden';
 ```
 
-## الغرامات
+## Fines (الغرامات)
 
 ما متوسط مبلغ الغرامة؟ وكم غرامة دُفعت بالفعل؟
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-11-oef2_3.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT round(avg(amount)) AS average, count(amount) AS "number of fines"
@@ -255,7 +255,7 @@ FROM fines;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-12-oef2_4.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT b.player_number, s.name, round(amount*100) AS "amount in cents"
@@ -266,7 +266,7 @@ FROM fines b INNER JOIN players s ON b.player_number = s.player_number AND amoun
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-13-oef2_5.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT DISTINCT player_number
@@ -274,13 +274,13 @@ FROM fines
 WHERE amount > 30;
 ```
 
-## المباريات واللاعبون والقادة...
+## Matches, players, captains, ... (المباريات واللاعبون والقادة...)
 
 اسرد جميع المباريات التي فُزيت ولعبها أعضاء الفريق 2. واعرض رقم اللاعب الفائز ورقم قائد الفريق أيضًا.
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-14-oef2_6.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT w.match_number, w.player_number, w.team_number, t.player_number AS captain
@@ -292,7 +292,7 @@ WHERE w.team_number = 2 AND won-lost > 0;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-15-oef2_7.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT player_number, name
@@ -304,7 +304,7 @@ WHERE association_number IS NOT null;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-16-oef2_8.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT player_number, name, sex
@@ -316,7 +316,7 @@ WHERE association_number IS NOT null AND sex = 'F';
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-17-oef2_9.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT t.team_number,t.player_number, s.name || ' ' || s.initials AS captain, t.division
@@ -327,7 +327,7 @@ FROM teams t INNER JOIN players s ON t.player_number = s.player_number;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-18-oef2_10.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT t.team_number,t.player_number, s.name || ' ' || s.initials AS captain, t.division
@@ -335,13 +335,13 @@ FROM teams t INNER JOIN players s ON t.player_number = s.player_number
 WHERE s.sex = 'F';
 ```
 
-## تمارين أصعب
+## More difficult exercises (تمارين أصعب)
 
 اسرد رقم اللاعب واسمه وتاريخ الغرامة ومبلغها لجميع اللاعبين الذين غُرِّموا مبلغًا أكبر من 45.50 يورو ويسكنون في Rijswijk. ورتّب حسب رقم اللاعب ورقم الغرامة.
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-19-tennis_opg_1.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT players.player_number, players.name, fines.date, fines.amount
@@ -354,7 +354,7 @@ ORDER BY players.player_number, fines.payment_number;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-20-tennis_opg_2.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT W.match_number, T.player_number, name, initials
@@ -367,7 +367,7 @@ ORDER BY 1;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-21-tennis_opg_3.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT municipality, COUNT(*) AS number
@@ -381,7 +381,7 @@ ORDER BY municipality;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-22-tennis_opg_4.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT players.name,
@@ -398,7 +398,7 @@ ORDER BY 1;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-23-tennis_opg_5.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT EXTRACT(YEAR FROM birth_date) AS birthyear, ROUND(AVG(won),2) AS won,
@@ -412,7 +412,7 @@ ORDER BY birthyear DESC;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-tennis-24-tennis_opg_6.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT board_members.player_number, MAX(matches.match_number) AS final_match
