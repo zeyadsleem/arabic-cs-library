@@ -19,6 +19,27 @@
         "note": "the page glosses it inline as (binary search)"
       },
       {
+        "en": "comparator",
+        "ar": "المقارن",
+        "firstPage": "ch04_parallel_sorting--index",
+        "firstSection": "4",
+        "note": "the page glosses it inline as (Comparator), with the article"
+      },
+      {
+        "en": "cycle",
+        "ar": "دورة",
+        "firstPage": "ch05_topological_sorting--index",
+        "firstSection": "5",
+        "note": "the page glosses it inline as (cycle)"
+      },
+      {
+        "en": "deadlock",
+        "ar": "حالة جمود",
+        "firstPage": "ch05_topological_sorting--index",
+        "firstSection": "5",
+        "note": "the page glosses it inline as (deadlock)"
+      },
+      {
         "en": "divide-and-conquer",
         "ar": "فرق تسد",
         "firstPage": "ch03_fast_sorting--index",
@@ -26,11 +47,25 @@
         "note": "the page glosses it inline as (divide-and-conquer)"
       },
       {
+        "en": "graph",
+        "ar": "رسم بياني",
+        "firstPage": "ch05_topological_sorting--index",
+        "firstSection": "5",
+        "note": "the page glosses it inline as (graph)"
+      },
+      {
         "en": "insertion sort",
         "ar": "الترتيب بالإدراج",
         "firstPage": "ch02_insertion_sort--index",
         "firstSection": "2",
         "note": "derived, the page carries no English gloss for it"
+      },
+      {
+        "en": "permutation",
+        "ar": "تبديل",
+        "firstPage": "ch04_parallel_sorting--index",
+        "firstSection": "4",
+        "note": "the page glosses it inline as (permutation)"
       },
       {
         "en": "pivot",
@@ -59,6 +94,20 @@
         "firstPage": "ch01_binary_search--index",
         "firstSection": "1",
         "note": "the page glosses it as (sequential search) and gives البحث الخطي (linear search) as the other name in the same paragraph"
+      },
+      {
+        "en": "sorting network",
+        "ar": "دوائر الترتيب",
+        "firstPage": "ch04_parallel_sorting--index",
+        "firstSection": "4",
+        "note": "the book's usual English term for this concept; this page says دوائر الترتيب, which reads as circuits, so the heading follows the page and says Sorting Circuits. If the Arabic is ever corrected to شبكات الترتيب, the heading becomes Sorting Networks and this row is the record of why."
+      },
+      {
+        "en": "topological sorting",
+        "ar": "الترتيب الطوبولوجي",
+        "firstPage": "ch05_topological_sorting--index",
+        "firstSection": "5",
+        "note": "the page glosses it inline as (topological sorting)"
       },
       {
         "en": "tree",
