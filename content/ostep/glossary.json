@@ -431,9 +431,10 @@
     },
     {
       "en": "multi-level feedback queue",
-      "ar": "قائمة التغذية الراجعة متعددة المستويات",
+      "ar": "قائمة الانتظار متعددة المستويات",
       "firstPage": "cpu-sched--index",
-      "firstSection": "7.10"
+      "firstSection": "7.10",
+      "note": "cpu-sched first rendered it قائمة التغذية الراجعة متعددة المستويات; the mlfq chapter wording قائمة الانتظار متعددة المستويات is settled and now appears on both pages"
     },
     {
       "en": "multi-threaded",
