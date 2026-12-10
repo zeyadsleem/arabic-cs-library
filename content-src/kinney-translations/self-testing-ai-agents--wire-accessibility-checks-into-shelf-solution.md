@@ -4,9 +4,9 @@ title: "الحل"
 
 يشحن هذا المختبر ملفين. أحدهما مواصفة Playwright تشغّل axe-core على مسارات Shelf الأعلى إشارة. والآخر قائمة تحقّق markdown من خمسة بنود للأمور التي لا يستطيع الماسح إثباتها. معًا، يحوّلان «نحن نهتم بإمكانية الوصول» إلى «انحدارات إمكانية الوصول تكسر البناء». وهذا هو المقصود كله.
 
-## ما يجب إضافته
+## What to add (ما يجب إضافته)
 
-### الاعتماد
+### The dependency (الاعتماد)
 
 قد يكون `@axe-core/playwright` موجودًا بالفعل في `devDependencies`. إن لم يكن، فأضفه:
 
@@ -16,7 +16,7 @@ npm install -D @axe-core/playwright
 
 اعتماد واحد. لا كلفة وقت تشغيل في الإنتاج. ولا كرنفال إضافات.
 
-### المواصفة: `tests/accessibility.spec.ts`
+### The spec: `tests/accessibility.spec.ts` (المواصفة: `tests/accessibility.spec.ts`)
 
 إليك نسخة أولى نظيفة تطابق شكل بادئة Shelf الحالية:
 
@@ -58,7 +58,7 @@ test('design-system page has no automated accessibility violations', async ({ pa
 
 إن كنت قد بنيت مشروع المصادقة من مختبرات المصادقة السابقة، فوسّع الملف بفحص `/shelf`. عندئذٍ يكون النمط نفسه: أعد تهيئة الرف، وانتقل إلى `/shelf`، وانتظر العنوان مع مقالة واحدة مهيأة، ثم شغّل الفحص. المهم أن المسارات العامة تأتي أولًا لأن البادئة الحالية تستطيع تشغيلها فورًا.
 
-### قائمة التحقّق: `docs/accessibility-smoke-checklist.md`
+### The checklist: `docs/accessibility-smoke-checklist.md` (قائمة التحقّق: `docs/accessibility-smoke-checklist.md`)
 
 ```markdown
 # Accessibility smoke checklist
@@ -83,7 +83,7 @@ covers what a scanner can prove — this file covers what it cannot.
 
 لاحظ الصياغة في المقدمة: «فحص axe الآلي يغطي ما يستطيع الماسح إثباته — وهذا الملف يغطي ما لا يستطيع». تلك الجملة تؤدي عملًا حقيقيًا. إنها تمنع الناس من اعتبار القائمة زائدة عن المواصفة.
 
-### الصلة بـ CLAUDE.md
+### The link to CLAUDE.md (الصلة بـ CLAUDE.md)
 
 ينبغي أن يسمّي ملف التعليمات كلا الأثرين صراحة:
 
@@ -99,7 +99,7 @@ covers what a scanner can prove — this file covers what it cannot.
 
 بلا هذا، تبقى المواصفة مجرد ملف آخر قد يلاحظه الوكيل أو لا يلاحظه. لا تُغلق الحلقة إلا عندما تخبر التعليمات الوكيل أن الفحص موجود ومتى يشغّله.
 
-## ما ما زلت بحاجة إلى تشغيله
+## What you still need to run (ما ما زلت بحاجة إلى تشغيله)
 
 تأكد من الاعتماد:
 
@@ -128,7 +128,7 @@ npm run test -- tests/accessibility.spec.ts
 
 إن أضفت لاحقًا فحص `/shelf` المصادَق، فتأكد من أنه ما زال يعمل عبر الحلقة الرئيسية نفسها بدلًا من أن يتحول إلى طقس منفرد لا يتذكره أحد.
 
-## أنماط تستحق الاحتفاظ بها
+## Patterns worth keeping (أنماط تستحق الاحتفاظ بها)
 
 - ابدأ بمسارات تستطيع البادئة الحالية تشغيلها فورًا. الصفحات العامة أولًا، والصفحات المصادَقة عندما توجد حلقة المصادقة.
 - افحص بعد التصيير، لا بعد الانتقال. يجب أن يكون DOM الذي تدققه هو DOM الذي يراه المستخدم.
@@ -136,7 +136,7 @@ npm run test -- tests/accessibility.spec.ts
 - وثّق الفجوة. يلتقط Axe فئة من المشكلات، لا المشكلة كلها.
 - سمّ الملفات في `CLAUDE.md`. اختبار لا يشغّله الوكيل أبدًا ليس بوابة.
 
-## قراءات إضافية
+## Additional reading (قراءات إضافية)
 
 - [مختبر: توصيل فحوصات إمكانية الوصول إلى Shelf](https://stevekinney.com/courses/self-testing-ai-agents/lab-wire-accessibility-checks-into-shelf)
 - [إمكانية الوصول كبوابة جودة](https://stevekinney.com/courses/self-testing-ai-agents/accessibility-as-a-quality-gate)
