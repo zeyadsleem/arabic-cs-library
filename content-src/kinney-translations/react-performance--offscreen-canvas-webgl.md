@@ -8,7 +8,7 @@ title: "OffscreenCanvas وWebGL في React"
 
 لنستكشف كيف تبني تصوّرات ورسوميات فائقة السرعة في React باستخدام OffscreenCanvas وWebGL، من دون التضحية بالتفاعلية.
 
-## فهم OffscreenCanvas
+## Understanding OffscreenCanvas (شرح OffscreenCanvas)
 
 يتيح OffscreenCanvas تصيير canvas داخل عمال الويب (Web Workers):
 
@@ -31,9 +31,9 @@ const offscreen = canvas.transferControlToOffscreen();
 worker.postMessage({ canvas: offscreen }, [offscreen]);
 ```
 
-## الإعداد الأساسي لـ OffscreenCanvas
+## Basic OffscreenCanvas setup (الإعداد الأساسي)
 
-### إنشاء البنية التحتية للعامل
+### Worker infrastructure (البنية التحتية للعامل)
 
 ```typescript
 // canvas.worker.ts
@@ -124,7 +124,7 @@ function resizeCanvas(width: number, height: number) {
 }
 ```
 
-### خُطّاف React لـ OffscreenCanvas
+### A React hook for OffscreenCanvas (خُطّاف مخصّص)
 
 ```typescript
 const useOffscreenCanvas = (
@@ -227,9 +227,9 @@ const VisualizationComponent: React.FC = () => {
 };
 ```
 
-## WebGL مع OffscreenCanvas
+## WebGL with OffscreenCanvas (تصيير WebGL)
 
-### تصيير WebGL عالي الأداء
+### Fast WebGL rendering (تصيير عالي الأداء)
 
 ```typescript
 // webgl.worker.ts
@@ -511,9 +511,9 @@ function animate() {
 }
 ```
 
-## تصوّر بيانات معقّد
+## Complex data visualization (تصوّر معقّد)
 
-### تصيير المخططات بـ OffscreenCanvas
+### Chart rendering (تصيير المخططات)
 
 ```typescript
 // chart.worker.ts
@@ -656,7 +656,7 @@ interface ChartData {
 }
 ```
 
-### مكوّن React لتصوّر البيانات
+### A visualization component (مكوّن تصوّر البيانات)
 
 ```typescript
 const DataVisualization: React.FC<{ data: any[] }> = ({ data }) => {
@@ -797,7 +797,7 @@ function renderOnMainThread(canvas: HTMLCanvasElement, data: any[]) {
 }
 ```
 
-## مراقبة الأداء
+## Monitoring performance (مراقبة الأداء)
 
 ```typescript
 class CanvasPerformanceMonitor {
@@ -879,7 +879,7 @@ interface FrameTimer {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best practices checklist (قائمة الممارسات)
 
 ✅ **استخدم OffscreenCanvas في:**
 

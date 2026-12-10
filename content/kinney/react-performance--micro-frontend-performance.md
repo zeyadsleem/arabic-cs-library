@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/micro-frontend-perfor
 
 لكن إن أحسنت تنفيذ الواجهات الأمامية المصغّرة، فستفتح نطاقًا تنظيميًا وأداءً تقنيًا معًا. تستطيع الفرق تحسين شرائحها باستقلال، وتقلّل الاعتمادات المشتركة حجم الحزمة الإجمالي، ويصبح التحميل المتأخّر طبيعيًا. والمفتاح هو فهم آثار كل نمط من أنماط الواجهات الأمامية المصغّرة على الأداء وتنفيذ التحسينات الصحيحة منذ اليوم الأول. يوضّح لك هذا الدليل كيف تبني واجهات أمامية مصغّرة تكون مستقلة وفعّالة في الأداء في الوقت نفسه.
 
-## فهم تحدّيات الأداء في الواجهات الأمامية المصغّرة
+## Micro-frontend performance challenges (التحدّيات)
 
 الخصائص الفريدة لأداء الواجهات الأمامية المصغّرة:
 
@@ -61,7 +61,7 @@ const architecturePatterns = {
 };
 ```
 
-## إعداد اتحاد الوحدات (Module Federation)
+## Setting up Module Federation (اتحاد الوحدات)
 
 اتحاد وحدات Webpack للتكامل وقت التشغيل:
 
@@ -130,7 +130,7 @@ module.exports = {
 };
 ```
 
-## التحميل الديناميكي للوحدات البعيدة
+## Loading remote modules (الوحدات البعيدة)
 
 حمّل الواجهات الأمامية المصغّرة ديناميكيًا لأداء أفضل:
 
@@ -259,7 +259,7 @@ function DynamicRemote({
 }
 ```
 
-## تحسين الاعتمادات المشتركة
+## Shared dependency tuning (الاعتمادات المشتركة)
 
 حسّن الاعتمادات المشتركة بين الواجهات الأمامية المصغّرة:
 
@@ -391,7 +391,7 @@ const sharedDependencies = {
 };
 ```
 
-## التواصل بين الواجهات الأمامية المصغّرة
+## Cross-app communication (التواصل)
 
 تواصل فعّال بين الواجهات الأمامية المصغّرة:
 
@@ -545,7 +545,7 @@ export function useMicroFrontendState<T>(
 }
 ```
 
-## مراقبة الأداء
+## Monitoring performance (مراقبة الأداء)
 
 راقب أداء الواجهات الأمامية المصغّرة:
 
@@ -701,7 +701,7 @@ function MicroFrontendTracker({ name, children }: { name: string; children: Reac
 }
 ```
 
-## التحسين وقت البناء
+## Build-time optimization (وقت البناء)
 
 حسّن الواجهات الأمامية المصغّرة وقت البناء:
 
@@ -770,7 +770,7 @@ if (process.env.ANALYZE) {
 }
 ```
 
-## استراتيجيات النشر
+## Deployment strategies (استراتيجيات النشر)
 
 انشر الواجهات الأمامية المصغّرة لأداء أمثل:
 
@@ -838,7 +838,7 @@ class MicroFrontendDeploymentOrchestrator {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best practices checklist (قائمة الممارسات)
 
 ```typescript
 interface MicroFrontendBestPractices {

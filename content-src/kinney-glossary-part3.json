@@ -39,6 +39,11 @@
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
+      "en": "Module Federation",
+      "ar": "اتحاد الوحدات",
+      "firstPage": "react-performance--micro-frontend-performance"
+    },
+    {
       "en": "React Compiler",
       "ar": "مُصرّف React",
       "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
@@ -47,6 +52,11 @@
       "en": "SEO ranking factor",
       "ar": "عامل ترتيب SEO",
       "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "Server Components",
+      "ar": "مكوّنات الخادم",
+      "firstPage": "react-performance--react-server-components-rsc"
     },
     {
       "en": "VAE",
@@ -89,6 +99,11 @@
       "firstPage": "python-ai--image-generation"
     },
     {
+      "en": "art direction",
+      "ar": "التوجيه الفني",
+      "firstPage": "react-performance--image-and-asset-optimization"
+    },
+    {
       "en": "assets",
       "ar": "أصولك",
       "firstPage": "react-performance--index"
@@ -124,6 +139,11 @@
       "firstPage": "python-ai--attention-mechanism"
     },
     {
+      "en": "attribution",
+      "ar": "إسناد الإجراءات",
+      "firstPage": "react-performance--inp-production-monitoring"
+    },
+    {
       "en": "auditing",
       "ar": "تدقيق",
       "firstPage": "react-performance--avoiding-unnecessary-dependencies"
@@ -147,6 +167,11 @@
       "en": "autoregressive generation",
       "ar": "التوليد الانحداري التلقائي",
       "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "backpressure",
+      "ar": "الضغط العكسي",
+      "firstPage": "react-performance--real-time-scale-strategies"
     },
     {
       "en": "backpropagation",
@@ -349,6 +374,11 @@
       "firstPage": "python-ai--fine-tuning"
     },
     {
+      "en": "client islands",
+      "ar": "جزر العميل",
+      "firstPage": "react-performance--react-server-components-rsc"
+    },
+    {
       "en": "colocation of state",
       "ar": "إبقاء الحالة قريبة من موضع استخدامها",
       "firstPage": "react-performance--colocation-of-state"
@@ -389,6 +419,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "compositing layers",
+      "ar": "طبقات التركيب",
+      "firstPage": "react-performance--gpu-acceleration-patterns"
+    },
+    {
       "en": "composition",
       "ar": "التكوين",
       "firstPage": "python-ai--image-generation"
@@ -414,6 +449,11 @@
       "firstPage": "react-performance--derived-vs-stored-state"
     },
     {
+      "en": "compute shaders",
+      "ar": "تظليلات مخصّصة",
+      "firstPage": "react-performance--gpu-acceleration-patterns"
+    },
+    {
       "en": "compute time",
       "ar": "وقت الحساب",
       "firstPage": "react-performance--avoiding-over-memoization"
@@ -432,6 +472,11 @@
       "en": "conditional",
       "ar": "المشروطة",
       "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "connection preconnect",
+      "ar": "الاتصال المسبق",
+      "firstPage": "react-performance--priority-hints-resource-loading"
     },
     {
       "en": "context",
@@ -784,6 +829,11 @@
       "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
     },
     {
+      "en": "escape hatch",
+      "ar": "مخرج طوارئ",
+      "firstPage": "react-performance--react-compiler-migration-guide"
+    },
+    {
       "en": "evaluation prompts",
       "ar": "أوامر التقييم",
       "firstPage": "python-ai--dreambooth"
@@ -792,6 +842,11 @@
       "en": "evaluation strategy",
       "ar": "استراتيجية التقييم",
       "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "event delegation",
+      "ar": "تفويض الأحداث",
+      "firstPage": "react-performance--inp-optimization-long-tasks"
     },
     {
       "en": "event loop",
@@ -869,6 +924,11 @@
       "firstPage": "python-ai--image-generation"
     },
     {
+      "en": "fragment colocation",
+      "ar": "تجاور الشظايا",
+      "firstPage": "react-performance--graphql-react-performance"
+    },
+    {
       "en": "frame budget",
       "ar": "ميزانية الإطار",
       "firstPage": "react-performance--animation-performance"
@@ -887,6 +947,11 @@
       "en": "function definition",
       "ar": "تعريف دالة",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "garbage collector",
+      "ar": "جامع المهملات",
+      "firstPage": "react-performance--memory-management-deep-dive"
     },
     {
       "en": "generation",
@@ -944,6 +1009,11 @@
       "firstPage": "react-performance--animation-performance"
     },
     {
+      "en": "heap snapshot",
+      "ar": "لقطة الذاكرة",
+      "firstPage": "react-performance--memory-leak-detection"
+    },
+    {
       "en": "high temperature",
       "ar": "الحرارة المرتفعة، 1.5",
       "firstPage": "python-ai--decoders"
@@ -972,6 +1042,11 @@
       "en": "hook changed",
       "ar": "تغيّر خُطّاف",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "hydration",
+      "ar": "الترطيب",
+      "firstPage": "react-performance--optimizing-server-side-rendering"
     },
     {
       "en": "hypotheses",
@@ -1334,9 +1409,19 @@
       "firstPage": "react-performance--avoiding-over-memoization"
     },
     {
+      "en": "memory leak",
+      "ar": "تسرّب الذاكرة",
+      "firstPage": "react-performance--memory-leak-detection"
+    },
+    {
       "en": "memory problems",
       "ar": "مشكلات الذاكرة",
       "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "micro-frontend",
+      "ar": "الواجهة الأمامية المصغّرة",
+      "firstPage": "react-performance--micro-frontend-performance"
     },
     {
       "en": "min/max length",
@@ -1417,6 +1502,11 @@
       "en": "noise schedule",
       "ar": "جدول الضوضاء",
       "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "object pooling",
+      "ar": "تجميع الكائنات",
+      "firstPage": "react-performance--memory-management-deep-dive"
     },
     {
       "en": "offset mapping",
@@ -1589,6 +1679,11 @@
       "firstPage": "python-ai--fine-tuning"
     },
     {
+      "en": "prerendering",
+      "ar": "التصيير المسبق",
+      "firstPage": "react-performance--priority-hints-resource-loading"
+    },
+    {
       "en": "preserving referential equality",
       "ar": "الحفاظ على المساواة المرجعية",
       "firstPage": "react-performance--index"
@@ -1602,6 +1697,11 @@
       "en": "priority",
       "ar": "الأولوية",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "priority hints",
+      "ar": "تلميحات الأولوية",
+      "firstPage": "react-performance--priority-hints-resource-loading"
     },
     {
       "en": "priority scheduling",
@@ -1632,6 +1732,11 @@
       "en": "programming model",
       "ar": "نموذج برمجي",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "progressive loading",
+      "ar": "التحميل التدريجي",
+      "firstPage": "react-performance--image-and-asset-optimization"
     },
     {
       "en": "prompt",
@@ -1697,6 +1802,11 @@
       "en": "query",
       "ar": "استعلامك",
       "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "query complexity",
+      "ar": "تعقيد الاستعلامات",
+      "firstPage": "react-performance--graphql-react-performance"
     },
     {
       "en": "race conditions",
@@ -1779,6 +1889,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "regression",
+      "ar": "انحدار الأداء",
+      "firstPage": "react-performance--performance-testing-implementation"
+    },
+    {
       "en": "remounts",
       "ar": "إعادات تركيب",
       "firstPage": "react-performance--key-stability-in-lists"
@@ -1854,6 +1969,11 @@
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
+      "en": "responsive images",
+      "ar": "الصور المتجاوبة",
+      "firstPage": "react-performance--image-and-asset-optimization"
+    },
+    {
       "en": "retry",
       "ar": "إعادة محاولة",
       "firstPage": "react-performance--index"
@@ -1899,6 +2019,11 @@
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
+      "en": "selective hydration",
+      "ar": "الترطيب الانتقائي",
+      "firstPage": "react-performance--optimizing-server-side-rendering"
+    },
+    {
       "en": "selector",
       "ar": "المحدِّد",
       "firstPage": "react-performance--context-api-performance-pitfalls"
@@ -1922,6 +2047,16 @@
       "en": "sequence-to-sequence models",
       "ar": "نماذج متتالية-إلى-متتالية",
       "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "serialization",
+      "ar": "تسلسل الخصائص",
+      "firstPage": "react-performance--react-server-components-rsc"
+    },
+    {
+      "en": "server-sent events",
+      "ar": "أحداث الخادم المرسلة",
+      "firstPage": "react-performance--real-time-data-performance"
     },
     {
       "en": "servers",
@@ -2074,6 +2209,11 @@
       "firstPage": "python-ai--decoders"
     },
     {
+      "en": "streaming SSR",
+      "ar": "SSR المتدفق",
+      "firstPage": "react-performance--optimizing-server-side-rendering"
+    },
+    {
       "en": "strength",
       "ar": "معامل القوة",
       "firstPage": "python-ai--image-to-image"
@@ -2162,6 +2302,11 @@
       "en": "test prompts",
       "ar": "أوامر الاختبار",
       "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "test pyramid",
+      "ar": "هرم الاختبار",
+      "firstPage": "react-performance--performance-testing-strategy"
     },
     {
       "en": "testing complexity",
@@ -2414,6 +2559,11 @@
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
+      "en": "virtualization",
+      "ar": "المحاكاة الافتراضية",
+      "firstPage": "react-performance--real-time-data-performance"
+    },
+    {
       "en": "visual stability",
       "ar": "الاستقرار البصري",
       "firstPage": "react-performance--index"
@@ -2472,6 +2622,11 @@
       "en": "work in progress",
       "ar": "العمل الجاري",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "worker",
+      "ar": "العامل",
+      "firstPage": "react-performance--offscreen-canvas-webgl"
     },
     {
       "en": "wrong max length",

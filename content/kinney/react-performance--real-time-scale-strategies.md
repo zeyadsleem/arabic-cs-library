@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/react-performance/real-time-scale-strat
 
 فلنبنِ تطبيقات React زمنية حقيقية قادرة على التعامل مع تدفقات بيانات هائلة من دون عناء، باستخدام استراتيجيات الضغط العكسي، والتجميع الذكي، وتحسين المطابقة.
 
-## فهم تحديات الزمن الحقيقي على نطاق واسع
+## Real-time challenges at scale (على نطاق واسع)
 
 فيزياء التصيير في الزمن الحقيقي داخل المتصفحات:
 
@@ -31,9 +31,9 @@ interface RealTimeBottlenecks {
 // Result: Frozen UI and memory explosion
 ```
 
-## إدارة الضغط العكسي
+## Handling backpressure (الضغط العكسي)
 
-### تنفيذ التحكّم في التدفّق
+### Implementing flow control (التحكّم في التدفّق)
 
 ```typescript
 class BackpressureManager {
@@ -137,7 +137,7 @@ interface Message {
 }
 ```
 
-### خُطّاف React للضغط العكسي
+### A backpressure hook (خُطّاف مخصّص)
 
 ```typescript
 const useBackpressure = <T>(
@@ -220,9 +220,9 @@ const RealTimeDisplay: React.FC = () => {
 };
 ```
 
-## استراتيجيات التجميع الذكي
+## Smart batching strategies (التجميع الذكي)
 
-### التجميع بنوافذ زمنية
+### Time-window batching (بنوافذ زمنية)
 
 ```typescript
 class TimeBatcher<T> {
@@ -318,7 +318,7 @@ interface BatcherOptions {
 }
 ```
 
-### التجميع الذكي للبيانات
+### Smart data batching (التجميع الذكي)
 
 ```typescript
 class DataAggregator<T> {
@@ -458,9 +458,9 @@ interface Tick {
 }
 ```
 
-## تحسين المطابقة
+## Reconciliation tuning (تحسين المطابقة)
 
-### عزل اللقطات
+### Snapshot isolation (عزل اللقطات)
 
 ```typescript
 class SnapshotIsolation<T> {
@@ -580,7 +580,7 @@ interface OrderBookState {
 }
 ```
 
-### التحديثات الافتراضية
+### Speculative updates (التحديثات الافتراضية)
 
 ```typescript
 class VirtualizedUpdater<T> {
@@ -729,7 +729,7 @@ interface Item {
 }
 ```
 
-## مراقبة الأداء في الزمن الحقيقي
+## Monitoring real-time performance (المراقبة)
 
 ```typescript
 class RealTimeMetrics {
@@ -834,7 +834,7 @@ const useRealTimeMetrics = () => {
 };
 ```
 
-## قائمة أفضل الممارسات
+## Best practices checklist (قائمة الممارسات)
 
 ✅ **نفّذ الضغط العكسي:**
 

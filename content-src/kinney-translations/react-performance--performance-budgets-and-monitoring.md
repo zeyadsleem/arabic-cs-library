@@ -4,7 +4,7 @@ title: "ميزانيات الأداء والمراقبة"
 
 تعمل ميزانيات الأداء والمراقبة جنبًا إلى جنب على إبقاء تطبيق React لديك سريعًا. فالميزانيات تضع القيود، والمراقبة تضمن بقاءك ضمنها.
 
-## ميزانيات الأداء
+## Performance budgets (ميزانيات الأداء)
 
 للحصول على إرشادات شاملة حول وضع ميزانيات الأداء وفرضها في خط أنابيب CI/CD لديك، راجع **[ميزانيات الأداء والأتمتة](https://stevekinney.com/courses/react-performance/performance-budgets-and-automation)**.
 
@@ -15,7 +15,7 @@ title: "ميزانيات الأداء والمراقبة"
 - ميزانيات Core Web Vitals
 - الفرض الآلي في CI/CD
 
-## مراقبة الإنتاج
+## Production monitoring (مراقبة الإنتاج)
 
 لمراقبة المستخدمين الحقيقيين (RUM) وتتبّع الأداء في الإنتاج، راجع **[مراقبة أداء الإنتاج](https://stevekinney.com/courses/react-performance/production-performance-monitoring)**.
 
@@ -26,6 +26,6 @@ title: "ميزانيات الأداء والمراقبة"
 - التنبيه على الأداء
 - مقاييس مخصّصة وإسنادها
 
-## مراقبة INP على وجه التحديد
+## Watching INP specifically (مراقبة INP)
 
 لاستراتيجيات مفصّلة لمراقبة Interaction to Next Paint، راجع **[مراقبة INP في الإنتاج](https://stevekinney.com/courses/react-performance/inp-production-monitoring)**.

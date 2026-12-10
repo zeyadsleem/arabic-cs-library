@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/real-time-data-perfor
 
 لكن الزمن الحقيقي لا يعني البطء الحقيقي بالضرورة. فبالأنماط الصحيحة — تقييد المعدّل (throttling)، والتجميع (batching)، والمحاكاة الافتراضية (virtualization)، والتحديثات الانتقائية — تستطيع التعامل مع تدفقات بيانات هائلة مع الحفاظ على 60 إطارًا في الثانية. والمفتاح هو فهم مواضع الاختناقات (تلميح: ليست دائمًا حيث تظن) وتنفيذ التحسينات الصحيحة في كل طبقة من طبقات منظومتك. يعرض عليك هذا الدليل كيف تبني تطبيقات React تتعامل مع البيانات الزمنية الحقيقية باحتراف.
 
-## فهم تحديات الأداء في الزمن الحقيقي
+## Real-time performance challenges (تحديات الأداء)
 
 تخلق البيانات الزمنية الحقيقية مشكلات أداء فريدة من نوعها:
 
@@ -53,7 +53,7 @@ const updateFrequencyImpact = {
 };
 ```
 
-## إدارة اتصالات WebSocket
+## Managing WebSocket connections (الاتصالات)
 
 إعداد فعّال لـ WebSocket مع إعادة الاتصال والضغط العكسي (backpressure):
 
@@ -270,7 +270,7 @@ export function useWebSocket(url: string) {
 }
 ```
 
-## تقييد التحديثات وتجميعها
+## Throttling and batching updates (التقييد والتجميع)
 
 تحكّم في وتيرة التحديثات للحفاظ على الأداء:
 
@@ -423,7 +423,7 @@ export function useThrottledState<T>(
 }
 ```
 
-## المحاكاة الافتراضية لمجموعات البيانات الكبيرة
+## Virtualizing large datasets (المحاكاة الافتراضية)
 
 تعامل مع القوائم الزمنية الحقيقية الكبيرة بكفاءة:
 
@@ -511,7 +511,7 @@ function RealTimeVirtualList<T>({
 }
 ```
 
-## تحديثات المكوّنات الانتقائية
+## Selective component updates (التحديثات الانتقائية)
 
 حدّث ما تغيّر فقط:
 
@@ -603,7 +603,7 @@ function RealTimeCell({ path }: { path: string }) {
 }
 ```
 
-## أحداث الخادم المرسلة (SSE)
+## Server-sent events (أحداث الخادم)
 
 بديل عن WebSockets للبثّ أحادي الاتجاه:
 
@@ -745,7 +745,7 @@ export function useSSE(url: string) {
 }
 ```
 
-## المعالجة بواسطة Web Worker
+## Processing in a Web Worker (المعالجة)
 
 عالج البيانات الزمنية الحقيقية خارج الخيط الرئيسي:
 
@@ -857,7 +857,7 @@ export function useRealTimeWorker() {
 }
 ```
 
-## مراقبة الأداء
+## Monitoring performance (مراقبة الأداء)
 
 تتبّع مقاييس الأداء في الزمن الحقيقي:
 
@@ -967,7 +967,7 @@ function RealTimeMonitor() {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best practices checklist (قائمة الممارسات)
 
 ```typescript
 interface RealTimeBestPractices {
