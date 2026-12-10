@@ -186,6 +186,26 @@ the published Arabic against a shortened copy and reported 47 where the real
 count was 139. A reference that has to be maintained per course goes wrong
 quietly; `origin/main` cannot.
 
+### The Arabic half of a bilingual heading has no check
+
+The heading check enforces one direction of the bilingual rule and only one.
+`no-latin` and `no-latin-title` fire when the first script is Arabic, so they
+catch English missing from the front. Nothing in the repository fires when the
+Arabic is the half that is missing: a heading that is English with no Arabic
+behind it passes every check we run.
+
+`scripts/lib/translation-rules.mjs` exports `headingProblems`, the only rule that
+looks at the Arabic half, and no script calls it. Only its own tests do. As it
+stands it clears any heading that contains a single Arabic letter, so a long
+English heading with a one-word Arabic parenthetical counts as bilingual there
+too.
+
+A gate for the missing direction is not written yet. When one is, it should
+require an Arabic gloss on every heading that carries English, and it should be
+measured against the courses before it gates anything. Until then, a zero from
+the heading check means the English half is in place, not that the headings are
+bilingual.
+
 ## Adding English never changes the Arabic that was already there
 
 The English goes in front of the Arabic the heading already had; the Arabic
