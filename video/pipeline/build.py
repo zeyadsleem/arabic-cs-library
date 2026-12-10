@@ -116,6 +116,29 @@ def narration_track(clips, scene_list, durations, workdir):
     return concat_audio(parts, os.path.join(workdir, "narration.wav"), workdir)
 
 
+def check_clips(spec, audio_dir):
+    """A staged clip whose name does not match a scene id is silent, not an
+    error: every scene plans as zero seconds and the section renders wrong with
+    nothing complaining. Refuse to start instead, and name the mismatches."""
+    if not audio_dir:
+        return
+    scenes = spec["scenes"]
+    ids = {s["id"] for s in scenes}
+    staged = {os.path.splitext(f)[0] for f in os.listdir(audio_dir)
+              if f.lower().endswith((".wav", ".mp3", ".m4a"))}
+    unmatched = sorted(staged - ids)
+    missing = sorted(s["id"] for s in scenes
+                     if s["id"] not in staged and (s.get("narration") or "").strip())
+    problems = []
+    if unmatched:
+        problems.append("clips that match no scene id: " + ", ".join(unmatched))
+    if missing:
+        problems.append("scenes with narration but no clip: " + ", ".join(missing))
+    if problems:
+        raise SystemExit("narration does not line up with the spec:\n  "
+                         + "\n  ".join(problems))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -127,6 +150,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     spec = json.load(open(args.spec, encoding="utf-8"))
+    check_clips(spec, args.audio_dir)
     out_dir = os.path.abspath(args.out)
     work = os.path.abspath(args.work or os.path.join(out_dir, "work"))
     png_dir = os.path.join(work, "png")
