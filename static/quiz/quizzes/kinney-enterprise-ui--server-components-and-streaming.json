@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/server-components-and-streaming",
+  "title": "مكوّنات الخادم والتصيير المتدفّق من الخادم",
+  "version": 1,
+  "questions": [
+    {
+      "id": "srv-shell",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث عند فشل الهيكل؟",
+      "options": [
+        "يستطيع `onShellError` إرسال 500",
+        "يُرسل 200",
+        "يُعاد التوجيه",
+        "يُغلق الاتصال بلا رمز"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فإن فشل الهيكل، فما زال `onShellError` قادرًا على إرسال 500.»"
+    },
+    {
+      "id": "srv-browser",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا تستطيع مكوّنات server استخدامه؟",
+      "options": [
+        "`useState` ومعالجات الأحداث ومعظم الخُطّافات",
+        "JSX",
+        "الاستيراد",
+        "البيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مكوّنات server لا تُرسل إلى المتصفح، فلا تستطيع استخدام واجهات المتصفح التفاعلية مثل `useState` أو معالجات الأحداث أو معظم الخُطّافات.»"
+    }
+  ]
+}

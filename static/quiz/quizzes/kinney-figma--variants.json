@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/variants",
+  "title": "الأنماط البديلة (Variants)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "var-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما النمط البديل variant؟",
+      "options": [
+        "نسخة مختلفة من مكوّن",
+        "مكوّن جديد تمامًا",
+        "متغيّر لوني",
+        "إطار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**variant (النمط البديل)** (variant) ليس إلا نسخة مختلفة من مكوّن.»"
+    },
+    {
+      "id": "var-swap",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يدعمه Figma إلى جانب variants؟",
+      "options": [
+        "تسهيل استبدال مكوّن بآخر مشابه له",
+        "حذف الأنماط",
+        "توليد الشيفرة",
+        "تصدير PDF"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يدعم Figma variants فحسب، بل يدعم أيضًا فكرة تسهيل استبدال مكوّن بآخر — مشابه — له.»"
+    }
+  ]
+}

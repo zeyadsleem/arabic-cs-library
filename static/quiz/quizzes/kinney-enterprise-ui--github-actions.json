@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/github-actions",
+  "title": "GitHub Actions: أتمتة المستودعات وخطوط CI/CD",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gh-rate",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حدّ معدّل `GITHUB_TOKEN` لكل مستودع؟",
+      "options": [
+        "1,000 طلب في الساعة",
+        "15,000 طلب في الساعة",
+        "100 طلب في الساعة",
+        "بلا حدّ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولـ`GITHUB_TOKEN` حدّ معدّل خاص بواجهة برمجة التطبيقات—1,000 طلب في الساعة لكل مستودع»"
+    },
+    {
+      "id": "gh-needs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تفرض تسلسل المهام بين jobs؟",
+      "options": [
+        "بإضافة `needs` واستخدام `if:` كبوابة ومخرجات jobs",
+        "بتكرار الخطوات",
+        "بـ`env` فقط",
+        "بـ`runs-on`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أضف `needs` لفرض التسلسل، واستخدم `if:` لبوابة التنفيذ، واستخدم مخرجات jobs حين يجب أن تعبر البيانات حدود jobs.»"
+    }
+  ]
+}

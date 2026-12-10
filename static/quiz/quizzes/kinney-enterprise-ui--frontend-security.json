@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/frontend-security",
+  "title": "أمن الواجهة الأمامية وسلامة سلسلة التوريد",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sec-nonce",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تسمح قيمة `nonce-abc123` في سياسة CSP؟",
+      "options": [
+        "السكربتات المضمّنة التي تحمل هذا الـnonce فقط",
+        "كل السكربتات المضمّنة",
+        "السكربتات الخارجية فقط",
+        "لا شيء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«`nonce-abc123` — السكربتات المضمّنة التي تحمل هذا الـnonce فقط (يُولَّد لكل طلب).»"
+    },
+    {
+      "id": "sec-inject",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث عند حقن وسم `<script>` لا تسمح به السياسة؟",
+      "options": [
+        "يحجبه المتصفح",
+        "يُنفَّذ عادةً",
+        "يُحوَّل إلى تعليق",
+        "يُسجَّل فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وإن حقن مهاجم وسم `<script>` لا تسمح به السياسة، حجبه المتصفح.»"
+    }
+  ]
+}

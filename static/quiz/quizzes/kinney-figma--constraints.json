@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/constraints",
+  "title": "القيود",
+  "version": 1,
+  "questions": [
+    {
+      "id": "con-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تظهر constraints؟",
+      "options": [
+        "فقط عندما يكون الكائن داخل إطار",
+        "دائمًا",
+        "عند التحديد فقط",
+        "عند التصدير"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تظهر constraints *إلا* عندما يكون الكائن داخل إطار.»"
+    },
+    {
+      "id": "con-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتحكم constraints؟",
+      "options": [
+        "كيفية تصرّف الطبقات داخل إطار عند تغيّر حجم الإطار",
+        "ترتيب الطبقات",
+        "ألوان التعبئة",
+        "حجم الخط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتحكّم **constraints (القيود)** في كيفية تصرّف الطبقات داخل إطار عند تغيّر حجم الإطار.»"
+    }
+  ]
+}

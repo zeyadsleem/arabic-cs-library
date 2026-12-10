@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/component-properties",
+  "title": "خصائص المكوّن",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cp-types",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم نوعًا لخصائص المكوّن في Figma؟",
+      "options": [
+        "أربعة",
+        "ثلاثة",
+        "اثنان",
+        "خمسة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في Figma، هناك أربعة أنواع لخصائص المكوّن»"
+    },
+    {
+      "id": "cp-bool",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تضبط خصائص المكوّن المنطقية؟",
+      "options": [
+        "القيم `true` و`false`",
+        "الألوان",
+        "النصوص",
+        "الصور"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«properties المنطقية تضبط القيم `true` و`false`.»"
+    }
+  ]
+}

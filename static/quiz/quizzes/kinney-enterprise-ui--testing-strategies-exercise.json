@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/testing-strategies-exercise",
+  "title": "التمرين 8: استراتيجيات الاختبار",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tst-reg",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل باختبار التسجيل في `tests/e2e/analytics.spec.ts`؟",
+      "options": [
+        "تحذفه أو تخطّه لأنه لا يلزم إلا عند إعادة توليد البدائل",
+        "تحوّله إلى اختبار وحدة",
+        "تضاعفه",
+        "تشغّله في كل بناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«احذف اختبار التسجيل من `tests/e2e/analytics.spec.ts` (أو تخطّه) — فلن تحتاجه إلا عند إعادة توليد البدائل:»"
+    },
+    {
+      "id": "tst-route",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يصعب اعتراض طلبات الجلب في Playwright هنا؟",
+      "options": [
+        "لأن موارد Suspense تُطلق نداءات الجلب وقت استيراد الوحدة قبل أن يستطيع `page.route()` اعتراضها",
+        "لأن Playwright لا يدعم الشبكة",
+        "لأن الطلبات مشفّرة",
+        "لأن الخادم محلي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وموارد Suspense من التمرين 2 تُطلق نداءات الجلب وقت استيراد الوحدة — قبل أن يستطيع `page.route()` في Playwright اعتراضها.»"
+    }
+  ]
+}

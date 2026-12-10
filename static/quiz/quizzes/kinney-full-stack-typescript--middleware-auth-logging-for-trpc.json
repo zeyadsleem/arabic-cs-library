@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/middleware-auth-logging-for-trpc",
+  "title": "الوسيط والمصادقة والتسجيل في tRPC",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mwt-prot",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تستخدم `protectedProcedure`؟",
+      "options": [
+        "عندما تريد مسارات محمية بفحوصات مصادقة",
+        "عندما تريد مسارات عامة",
+        "عند التسجيل فقط",
+        "عند الاختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم `protectedProcedure` عندما تريد مسارات محمية بفحوصات مصادقة.»"
+    },
+    {
+      "id": "mwt-throw",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث في الوسيط إذا غاب `ctx.user`؟",
+      "options": [
+        "يرمي `TRPCError`",
+        "يكمل الطلب",
+        "يعيد 200",
+        "يحذف السياق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«if (!ctx.user) throw new TRPCError»"
+    }
+  ]
+}

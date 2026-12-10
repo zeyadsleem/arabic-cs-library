@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/selecting-and-inspecting",
+  "title": "التحديد والفحص",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sel-cmd",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح مفتاح `Command` أثناء السحب؟",
+      "options": [
+        "تحديد منطقة حتى وإن كان من المفترض أن ينتهي بك الأمر بنقر إطار فردي",
+        "تكرار العنصر",
+        "قفل الطبقة",
+        "تصدير التحديد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الضغط على مفتاح `Command` سيتيح لك دائمًا السحب لتحديد منطقة حتى وإن كان من المفترض أن ينتهي بك الأمر بالنقر على إطار فردي.»"
+    },
+    {
+      "id": "sel-hover",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تحدد العنصر نفسه الذي تمرّ عليه بالتحويم؟",
+      "options": [
+        "بالضغط مطوّلًا على `Command` في macOS أو `Control` في Windows",
+        "بالنقر المزدوج",
+        "بالضغط على `Shift`",
+        "بالضغط على `Alt`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اضغط مطوّلًا على مفتاح `Command` في نظام macOS أو مفتاح `Control` في Windows لتحديد العنصر نفسه الذي تمرّ عليه بالتحويم.»"
+    }
+  ]
+}

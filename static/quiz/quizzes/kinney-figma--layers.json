@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/layers",
+  "title": "العمل مع الطبقات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lay-ungroup",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اختصار فكّ مجموعة أو إطار؟",
+      "options": [
+        "`Command-Shift-G` أو `Control-Shift-G`",
+        "`Command-Option-G` أو `Control-Alt-G`",
+        "`Shift-S`",
+        "`F`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«`Command-Shift-G` أو `Control-Shift-G` *يفكّ* مجموعة أو إطارًا.»"
+    },
+    {
+      "id": "lay-section",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اختصار إنشاء قسم؟",
+      "options": [
+        "`Shift-S`",
+        "`F`",
+        "`Command-Option-G`",
+        "`Shift-G`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لإنشاء قسم، اضغط `Shift-S` أو اختره من شريط الأدوات.»"
+    }
+  ]
+}

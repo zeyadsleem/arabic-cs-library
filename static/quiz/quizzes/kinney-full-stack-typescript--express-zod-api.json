@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/express-zod-api",
+  "title": "بناء واجهة برمجية مع Express Zod API",
+  "version": 1,
+  "questions": [
+    {
+      "id": "eza-400",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `express-zod-api` عند أخطاء تحقّق Zod؟",
+      "options": [
+        "يعيد حالة 400 مع تفاصيل الخطأ",
+        "يعيد 500",
+        "يتجاهلها",
+        "يعيد 200"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتعامل `express-zod-api` تلقائيًا مع أخطاء تحقّق Zod، فيعيد حالة 400 مع تفاصيل الخطأ.»"
+    },
+    {
+      "id": "eza-core",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "حول ماذا يدور `express-zod-api`؟",
+      "options": [
+        "تعريف نقاط نهاية الواجهة البرمجية كائناتٍ تحدّد المسار والتابع والتحقق ومخطط الخرج",
+        "إنشاء قواعد بيانات",
+        "توليد واجهة المستخدم",
+        "إدارة الجلسات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يدور `express-zod-api` حول تعريف نقاط نهاية الواجهة البرمجية كائناتٍ تحدّد المسار والتابع (method) والتحقق من المدخلات (باستخدام Zod) ومخطط الخرج.»"
+    }
+  ]
+}

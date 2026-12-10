@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/open-api-swagger-express",
+  "title": "عقود OpenAPI/Swagger",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oas-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يولّد الأمر في `src/types/api.d.ts`؟",
+      "options": [
+        "أنواع TypeScript المقابلة لمخططات OpenAPI",
+        "ملف YAML",
+        "عميل fetch",
+        "اختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يولّد هذا الأمر ملف `src/types/api.d.ts` الذي يحتوي أنواع TypeScript المقابلة لمخططات OpenAPI لديك.»"
+    },
+    {
+      "id": "oas-format",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ صيغة يصف OpenAPI النقاط والأجسام؟",
+      "options": [
+        "YAML أو JSON",
+        "XML",
+        "CSV",
+        "SQL"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يستخدم OpenAPI صيغة YAML أو JSON لوصف نقاط نهاية API وأجسام الطلبات والاستجابات وتفاصيل أخرى.»"
+    }
+  ]
+}

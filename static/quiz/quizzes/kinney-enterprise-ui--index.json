@@ -1,0 +1,23 @@
+{
+  "id": "kinney/enterprise-ui/index",
+  "title": "واجهات المؤسسات (Enterprise UI)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "eui-index",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تمرينًا تطبيقيًا يتضمنه المسار؟",
+      "options": [
+        "تسع تمارين",
+        "خمسة تمارين",
+        "اثنا عشر تمرينًا",
+        "ثلاثة تمارين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويبني الطلاب قاعدة شيفرة حقيقية ويطوّرونها خلال تسع تمارين تطبيقية»"
+    }
+  ]
+}
