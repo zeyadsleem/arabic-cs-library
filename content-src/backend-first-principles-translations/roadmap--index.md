@@ -47,5 +47,5 @@ title: "خريطة هندسة الخلفية"
 - [الفيديو على يوتيوب](https://www.youtube.com/watch?v=0Rwb4Xmlcwc&t=0s)
 - [قائمة التشغيل الكاملة](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1)
 - [توثيق HTTP على MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP)
-- [The Twelve-Factor App](https://12factor.net)
+- [نصّ التطبيق ذي الاثني عشر عاملاً](https://12factor.net)
 - [مواصفة OpenAPI](https://spec.openapis.org)
