@@ -1,5 +1,0 @@
-const e="introtcs",c="lec_14a_space_complexity",s="الاحتساب المحدود مكانيًا",i="index",t="Space bounded computation (الحساب المقيّد بالمساحة { #spacechap })",a=[{depth:2,id:"exercises-تمارين",text:"Exercises (تمارين)"},{depth:2,id:"bibliographical-notes-ملاحظات-ببليوغرافية",text:"Bibliographical notes (ملاحظات ببليوغرافية)"}],n=`<h1><bdi>Space bounded computation <span class="content-anchor" id="spacechap"></span> </bdi>(الحساب المقيّد بالمساحة <span class="content-anchor" id="spacechap-1"></span>)</h1>
-<p>خطة: أمثلة على خوارزميات مقيّدة بالمساحة (space bounded algorithms)، وأهمية الحفاظ على المساحة. الصنفان L و PSPACE، ونظرية تدرّج المساحة (space hierarchy theorem)، و PSPACE=NPSPACE، والمساحة الثابتة = اللغات المنتظمة.</p>
-<div class="exercises"><h2 id="exercises-تمارين"><bdi>Exercises </bdi>(تمارين)</h2>
-<h2 id="bibliographical-notes-ملاحظات-ببليوغرافية"><bdi>Bibliographical notes </bdi>(ملاحظات ببليوغرافية)</h2>
-</div>`,o={book:e,chapter:c,chapterTitle:s,slug:i,title:t,headings:a,html:n};export{e as book,c as chapter,s as chapterTitle,o as default,a as headings,n as html,i as slug,t as title};
