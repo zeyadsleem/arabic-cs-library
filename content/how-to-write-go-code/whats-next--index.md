@@ -1,5 +1,5 @@
 ---
-title: الخطوة التالية
+title: "What's next (الخطوة التالية)"
 lang: ar
 ---
 
