@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«إن كنت ترغب في رؤية قائمة كاملة بالأحداث التي يمكنك إطلاقها، فقد بحثت عنها [في الشيفرة المصدرية نيابةً عنك]»"
+    },
+    {
+      "id": "b-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين بحث المؤلف عن قائمة الأحداث الكاملة؟",
+      "options": [
+        "في الشيفرة المصدرية لمكتبة dom-testing-library",
+        "في الوثائق الرسمية",
+        "في ملف README",
+        "في منتدى"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فقد بحثت عنها [في الشيفرة المصدرية نيابةً عنك](https://raw.githubusercontent.com/testing-library/dom-testing-library/main/src/event-map.js).»"
     }
   ]
 }

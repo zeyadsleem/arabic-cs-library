@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«الآن وقد أعددنا Prisma، الجزء التالي سهل.»"
+    },
+    {
+      "id": "b-tool",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الأداة المستخدمة لتوليد المخططات؟",
+      "options": [
+        "zod-prisma-types",
+        "prisma-zod",
+        "zodgen",
+        "prisma-types"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سنستخدم أداة مُسمّاة aptly، تُدعى [`zod-prisma-types`](https://www.npmjs.com/package/zod-prisma-types).»"
     }
   ]
 }

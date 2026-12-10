@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«إليك نمطًا للتعامل مع متغيّرات البيئة (environment variables) يجنّبك المفاجآت عند وقت التشغيل:»"
+    },
+    {
+      "id": "b-env",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الدالة المساعدة التي تعالج متغيّرات البيئة؟",
+      "options": [
+        "getEnvVar",
+        "readEnv",
+        "loadEnv",
+        "envOrThrow"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إليك نمطًا للتعامل مع متغيّرات البيئة (environment variables) يجنّبك المفاجآت عند وقت التشغيل:»"
     }
   ]
 }

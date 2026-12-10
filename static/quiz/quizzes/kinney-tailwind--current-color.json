@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«`currentColor` كلمة مفتاحية في CSS تعني ببساطة «استخدم لون نص العنصر».»"
+    },
+    {
+      "id": "b-mean",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني currentColor في CSS؟",
+      "options": [
+        "استخدم لون نص العنصر",
+        "استخدم لون الخلفية",
+        "استخدم لون الحدود",
+        "استخدم اللون الأبيض"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«`currentColor` كلمة مفتاحية في CSS تعني ببساطة «استخدم لون نص العنصر».»"
     }
   ]
 }

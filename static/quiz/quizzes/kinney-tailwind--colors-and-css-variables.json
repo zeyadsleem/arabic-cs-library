@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«ينقل Tailwind الإعداد من JavaScript إلى CSS باستخدام توجيه `@theme` ومتغيّرات CSS.»"
+    },
+    {
+      "id": "b-theme",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي توجيه تُضاف الألوان في ملف CSS؟",
+      "options": [
+        "@theme",
+        "@apply",
+        "@layer",
+        "@import"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أضف ألوانًا في ملف CSS باستخدام `@theme`»"
     }
   ]
 }

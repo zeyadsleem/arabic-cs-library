@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«نسّق العناصر بناءً على خصائص بياناتها — مثالي للحالة التي تديرها أطر JavaScript.»"
+    },
+    {
+      "id": "b-exist",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشرط الذي تُطبَّق به الأنماط في مثال فحص الوجود؟",
+      "options": [
+        "وجود الخاصية data-active",
+        "غياب الخاصية",
+        "قيمة تساوي true",
+        "التمرير بالفأرة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«<!-- Styles apply when data-active exists -->»"
     }
   ]
 }

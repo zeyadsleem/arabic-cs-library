@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«يبسّط Tailwind CSS العمل مع الأعمدة الديناميكية، وخاصة مع الشبكات الفرعية، باستخدام أدواته الخاصة بـ grid.»"
+    },
+    {
+      "id": "b-sub",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي قيمة لـ grid-template-columns تُعدّ مفتاحًا للتخطيطات المتداخلة المحاذاة؟",
+      "options": [
+        "subgrid",
+        "grid",
+        "inherit",
+        "auto"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُعدّ قيمة `subgrid` الخاصة بـ `grid-template-columns` مفتاحًا للتخطيطات المتداخلة المحاذاة.»"
     }
   ]
 }

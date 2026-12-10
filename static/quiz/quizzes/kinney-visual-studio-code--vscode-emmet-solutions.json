@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«إليك بعض الحلول الممكنة [لهذه التمارين](https://stevekinney.com/courses/visual-studio-code/vscode-emmet-exercises).»"
+    },
+    {
+      "id": "b-img",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي اختصار Emmet ينتج صورة مع المصدر والنص البديل؟",
+      "options": [
+        "img[src='image.jpg'][alt='Placeholder Image']",
+        "img>src+alt",
+        "figure>img",
+        "picture>img"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«img[src='image.jpg'][alt='Placeholder Image']»"
     }
   ]
 }

@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«إليك طريقة واحدة لتنفيذ اختبارات لصنف `Character` لدينا»"
+    },
+    {
+      "id": "b-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أي ملف يُستورد الصنف Character في هذا الحل؟",
+      "options": [
+        "./character.js",
+        "./character.ts",
+        "../character",
+        "character"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«import { Character } from './character.js';»"
     }
   ]
 }

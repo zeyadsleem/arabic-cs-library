@@ -18,6 +18,22 @@
         "0"
       ],
       "explanation": "«ينسّق **variant (تنويع)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**.»"
+    },
+    {
+      "id": "b-ancestor",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على حالة أي عنصر يعتمد تنويع in-* في التنسيق؟",
+      "options": [
+        "أي سلف (ancestor)",
+        "الأب المباشر فقط",
+        "العنصر نفسه",
+        "الابن الأول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينسّق **variant (تنويع)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**.»"
     }
   ]
 }
