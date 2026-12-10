@@ -1,5 +1,5 @@
 ---
-title: "أمن البنية التحتية"
+title: "Chapter 8. Infrastructure Security (أمن البنية التحتية)"
 lang: ar
 source: https://security.systemsapproach.org/infra.html
 ---
