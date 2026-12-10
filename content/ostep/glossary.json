@@ -112,6 +112,12 @@
       "firstSection": "32.2"
     },
     {
+      "en": "authentication",
+      "ar": "المصادقة",
+      "firstPage": "security-authentication--index",
+      "firstSection": "54"
+    },
+    {
       "en": "automatic memory",
       "ar": "الذاكرة التلقائية",
       "firstPage": "vm-api--index",
@@ -164,6 +170,12 @@
       "ar": "إشارة ثنائية",
       "firstPage": "threads-sema--index",
       "firstSection": "31.2"
+    },
+    {
+      "en": "biometric",
+      "ar": "قياس حيوي",
+      "firstPage": "security-authentication--index",
+      "firstSection": "54.6"
     },
     {
       "en": "blocked",
@@ -754,6 +766,12 @@
       "firstSection": "49.7"
     },
     {
+      "en": "identity",
+      "ar": "هوية",
+      "firstPage": "security-authentication--index",
+      "firstSection": "54.2"
+    },
+    {
       "en": "indeterminate",
       "ar": "غير محدّد",
       "firstPage": "threads-intro--index",
@@ -1251,6 +1269,12 @@
       "ar": "التكافؤ",
       "firstPage": "file-raid--index",
       "firstSection": "38.6"
+    },
+    {
+      "en": "password vault",
+      "ar": "خزانة كلمات المرور",
+      "firstPage": "security-authentication--index",
+      "firstSection": "54.4"
     },
     {
       "en": "performance",
