@@ -802,6 +802,12 @@
       "firstSection": "4.3"
     },
     {
+      "en": "hypervisor",
+      "ar": "المراقب الفائق",
+      "firstPage": "vmm-intro--index",
+      "firstSection": "B.1"
+    },
+    {
       "en": "I/O",
       "ar": "إدخال وإخراج",
       "firstPage": "intro--index",
@@ -824,6 +830,12 @@
       "ar": "غير محدّد",
       "firstPage": "threads-intro--index",
       "firstSection": "26.6"
+    },
+    {
+      "en": "information gap",
+      "ar": "فجوة المعلومات",
+      "firstPage": "vmm-intro--index",
+      "firstSection": "B.5"
     },
     {
       "en": "inode",
@@ -1323,6 +1335,12 @@
       "ar": "الترقيم الصفحي",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.3"
+    },
+    {
+      "en": "para-virtualization",
+      "ar": "المحاكاة الافتراضية الجزئية",
+      "firstPage": "vmm-intro--index",
+      "firstSection": "B.4"
     },
     {
       "en": "parent",
@@ -2259,6 +2277,12 @@
       "ar": "آلة افتراضية",
       "firstPage": "intro--index",
       "firstSection": "2"
+    },
+    {
+      "en": "virtual machine monitor (VMM)",
+      "ar": "مراقب آلة افتراضية",
+      "firstPage": "vmm-intro--index",
+      "firstSection": "B.1"
     },
     {
       "en": "virtual machine monitors",
