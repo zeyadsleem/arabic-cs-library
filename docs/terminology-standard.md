@@ -91,9 +91,13 @@ For those, the Arabic page you convert is the one under `content-src/` (for kinn
 
 If you find another generated course, add it to this list in the same pull request that taught you.
 
-## Committing generated files without colliding
+## Committing generated files
 
-Every agent commits **only its own course's** `src/lib/generated/sections/*.json`. Do not commit `src/lib/generated/manifest.json`: it is global, every course touches it, and committing it makes agents collide and overwrite each other's entries. Leave it modified in your working tree and uncommitted. Same for any other file under `src/lib/generated/` that is not your course's own section JSON.
+CI decides this, not preference. `.github/workflows/ci.yml` runs the `content` script and then `git diff --exit-code` over the generated `content/` directories, their structure files, and all of `src/lib/generated`. Everything the generators produce therefore has to be committed and match exactly: `src/lib/generated/manifest.json`, `glossaries.json`, `english.json`, `search-index.json`, and every section JSON. A branch that leaves a generated file modified in the working tree fails CI, so reverting `manifest.json` to keep a diff small is not a shortcut, it is a red build.
+
+The last step before every push: run the `content` script (`pnpm content`, or `npm run content`), then commit everything `git status` reports under `src/lib/generated` and under the generated `content/` paths.
+
+While you are still building a branch, commit only the pages and generated files your own course produced, so you do not pick up another agent's half-built output. That is a mid-branch habit, not the push-time rule. At push time a full regenerate and a full commit of the generated tree is what CI expects.
 
 ## The glossary
 
