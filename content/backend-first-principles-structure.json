@@ -617,6 +617,45 @@
           "order": 5
         }
       ]
+    },
+    {
+      "key": "concurrency",
+      "title": "Concurrency & Parallelism: IO Bound vs CPU Bound",
+      "titleAr": "التزامن والتوازي: العمل المحظور بالمدخلات والمخرجات مقابل المحظور بالمعالج",
+      "order": 22,
+      "sourceUrl": "https://www.youtube.com/watch?v=bs9MEYRTA30",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "التزامن ليس التوازي",
+          "order": 0
+        },
+        {
+          "slug": "threads",
+          "title": "الخيوط: ما تدفعه مقابل التزامن",
+          "order": 1
+        },
+        {
+          "slug": "event-loops",
+          "title": "حلقة الأحداث: خيط واحد لا ينتظر",
+          "order": 2
+        },
+        {
+          "slug": "green-threads",
+          "title": "الخيوط الخضراء: مخطِّط اللغة",
+          "order": 3
+        },
+        {
+          "slug": "async-await",
+          "title": "الانتظار كآلة حالات",
+          "order": 4
+        },
+        {
+          "slug": "race-conditions",
+          "title": "حالة السباق لا تختفي بخيط واحد",
+          "order": 5
+        }
+      ]
     }
   ]
 }
