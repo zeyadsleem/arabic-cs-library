@@ -273,7 +273,7 @@ console.log(versions.Versions, versions.DeleteMarkers);
 - حاوية في `us-east-1` باسم فريد عالميًا
 - ملفات بناء مرفوعة عبر `aws s3 sync`
 - **bucket policy (سياسة حاوية)** تمنح وصول قراءة عامًا
-- **static website hosting (استضافة موقع ثابت)** ممكّنة مع **index document (مستند الفهرس)** و**error document (مستند الخطأ)**
+- **static website hosting** ممكّنة مع **index and error documents (مستندي الفهرس والخطأ)**
 - **versioning** ممكّن للحماية من الكتابة فوق الملفات عرضيًا
 - قاعدة دورة حياة لتنظيف الإصدارات القديمة بعد 30 يومًا
 
