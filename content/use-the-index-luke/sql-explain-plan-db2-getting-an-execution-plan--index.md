@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/getting-an-execution
 
 ## Create required tables (once) (إنشاء الجداول المطلوبة (مرة واحدة))
 
-الطريقة الموصى بها لإنشاء جداول الشرح المطلوبة هي استدعاء هذا الإجراء:
+الطريقة الموصى بها لإنشاء **explain tables (جداول الشرح)** المطلوبة هي استدعاء هذا الإجراء:
 
 ```
 CALL SYSPROC.SYSINSTALLOBJECTS('EXPLAIN', 'C', 

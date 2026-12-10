@@ -6,7 +6,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/filter-predicates
 
 لا تقدّم أي قاعدة بيانات أخرى معلومات أفضل عن نمط تقييم المُسندات كما تفعل Db2، لأنها تقول ببساطة في خطة التنفيذ ما إذا كان المُسند يُستخدم كشرط بدء و/أو توقف لـ[IXSCAN](/book/use-the-index-luke/sql-explain-plan-db2-operations/index) أو كمُسند ترشيح محض. لكن الأمر مربك لأنها تستخدم تعريفاً قديماً لمصطلح «*sarg*».
 
-> في الأيام الأولى، سمّى باحثو IBM هذه الأنواع من شروط البحث «مُسندات قابلة للبحث (sargable predicates)» لأن SARG اختصار لعبارة Search ARGument. وفي أيام لاحقة، أعادت Microsoft وSybase تعريف «sargable» لتعني «يمكن البحث عنه عبر الفهرس».— [SQL Performance Tuning](https://web.archive.org/web/20241210124531/https://www.informit.com/articles/article.aspx?p=30247)
+> في الأيام الأولى، سمّى باحثو IBM هذه الأنواع من شروط البحث «**sargable predicates (مُسندات قابلة للبحث)**» لأن SARG اختصار لعبارة Search ARGument. وفي أيام لاحقة، أعادت Microsoft وSybase تعريف «sargable» لتعني «يمكن البحث عنه عبر الفهرس».— [SQL Performance Tuning](https://web.archive.org/web/20241210124531/https://www.informit.com/articles/article.aspx?p=30247)
 
 أجد التعريفين عديمي الفائدة إلى حد كبير، وأتجنّب المصطلح كلياً في كتبي ومقالاتي. غير أن مُسندات الترشيح في خطط تنفيذ Db2 تُوسَم بـ`SARG` — لذا يجب أن نوضح أن IBM Db2 تستخدم التعريف «الأصلي» المذكور أعلاه. وهذا مدعوم طبعاً بالوثائق:
 
