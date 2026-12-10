@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            if (prefs && prefs.font === 'naskh') {
+              document.documentElement.dataset.readingFont = 'naskh';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link href="../../../../_app/immutable/entry/start.BQ3rgKF7.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BguEMKNy.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BUKZE_Fn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.BTRDJr3f.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CNsn1YMM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DWu-oU_b.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Ds3kjXLR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bj3GjVAb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.BqnwVqpv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dgb3H_Lq.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="الدوال المجهولة والإغلاقات والطرائق — برمجة Go الاحترافية من الصفر"/><!----><title>الدوال المجهولة والإغلاقات والطرائق | برمجة Go الاحترافية من الصفر</title>
+		<link href="../../../../_app/immutable/assets/0.ursBu916.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/go-production">برمجة Go الاحترافية من الصفر</a> <span class="reader-bar__chapter">› برمجة Go الاحترافية من الصفر</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 1 من 1">1 / 1</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/go-production/go/range-and-maps">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/go-production/go/interfaces">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3 class="active-chapter">برمجة Go الاحترافية من الصفر</h3> <ul><!--[--><li><a href="../../../../book/go-production/go/why-go">لماذا Go؟</a></li><li><a href="../../../../book/go-production/go/documentation">التوثيق الرسمي: كيف تقرأه</a></li><li><a href="../../../../book/go-production/go/learning-roadmap">خريطة التعلّم ودراسة الشيفرة</a></li><li><a href="../../../../book/go-production/go/priorities">الأولويات قبل أن تكتب سطرًا</a></li><li><a href="../../../../book/go-production/go/module-and-main">ملف go.mod وملف main.go</a></li><li><a href="../../../../book/go-production/go/build-packages-functions">البناء والحزم والدوال</a></li><li><a href="../../../../book/go-production/go/variables">المتغيّرات</a></li><li><a href="../../../../book/go-production/go/control-flow">الحلقات والشروط والمفاتيح</a></li><li><a href="../../../../book/go-production/go/defer-and-reference-types">defer والأنواع المرجعية</a></li><li><a href="../../../../book/go-production/go/structs-and-arrays">البنى والمصفوفات</a></li><li><a href="../../../../book/go-production/go/slices-and-append">القطاعات ودالة append</a></li><li><a href="../../../../book/go-production/go/range-and-maps">المرور على القطاعات والقوائم</a></li><li><a href="../../../../book/go-production/go/closures-and-methods" class="active">الدوال المجهولة والإغلاقات والطرائق</a></li><li><a href="../../../../book/go-production/go/interfaces">الواجهات</a></li><li><a href="../../../../book/go-production/go/generics">الأجناس (Generics)</a></li><li><a href="../../../../book/go-production/go/concurrency">التزامن</a></li><li><a href="../../../../book/go-production/go/spec-introduction">المواصفة: المدخل والتصريحات</a></li><li><a href="../../../../book/go-production/go/spec-type-system">النظام النوعي والأجناس</a></li><li><a href="../../../../book/go-production/go/spec-types-and-channels">تطابق الأنواع والقنوات</a></li><li><a href="../../../../book/go-production/go/spec-scope">النطاق والمعرّفات والتصريحات</a></li><li><a href="../../../../book/go-production/go/spec-expressions">التعبيرات والجمل</a></li><li><a href="../../../../book/go-production/go/effective-philosophy">فلسفة Go وتنسيقها وأسماؤها</a></li><li><a href="../../../../book/go-production/go/effective-control-flow">بنى التحكّم في Go الفعّالة</a></li><li><a href="../../../../book/go-production/go/effective-functions">الدوال والتخصيص</a></li><li><a href="../../../../book/go-production/go/effective-methods-concurrency">التهيئة والطرائق والتزامن</a></li><li><a href="../../../../book/go-production/go/openapi">OpenAPI وتوليد التوثيق</a></li><li><a href="../../../../book/go-production/go/interfaces-and-concurrency">الواجهات والتزامن: متى تحتاجهما فعلًا</a></li><li><a href="../../../../book/go-production/go/stdlib-and-di">المكتبة القياسية وحقن الاعتماديات</a></li><li><a href="../../../../book/go-production/go/errors-and-structure">معالجة الأخطاء وبنية المشروع</a></li><li><a href="../../../../book/go-production/go/orms-vs-sql">ORM أم SQL مباشر</a></li><li><a href="../../../../book/go-production/go/boilerplate-overview">مشروع القالب: الخطة والحزم</a></li><li><a href="../../../../book/go-production/go/project-setup">إعداد المستودع وبنية المجلدات</a></li><li><a href="../../../../book/go-production/go/database-and-errors">الإعدادات وقاعدة البيانات والتسجيل</a></li><li><a href="../../../../book/go-production/go/tracing-jobs-email">التتبّع والاتصال بقاعدة البيانات والترحيلات</a></li><li><a href="../../../../book/go-production/go/server-handlers">بنية الخادم والوسائط والمسارات</a></li><li><a href="../../../../book/go-production/go/main-assembly">المعالج الأساسي والتركيب النهائي</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>الدوال المجهولة والإغلاقات والطرائق</h1> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li><a href="#الدوال-قيم">الدوال قيم</a></li><li><a href="#الإغلاق">الإغلاق</a></li><li><a href="#الطرائق">الطرائق</a></li><li><a href="#المستقبل-قيمة-أم-مؤشر">المستقبِل: قيمة أم مؤشر</a></li><li><a href="#المراجع">المراجع</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="الدوال-قيم">الدوال قيم</h2>
+<p>في Go الدالة قيمة من الدرجة الأولى: تُسند إلى متغيّر، وتُمرَّر معاملًا، وتُعاد من دالة. ويمكن تعريفها بلا اسم:</p>
+<pre><code class="language-go">hypot := <span class="hljs-function"><span class="hljs-keyword">func</span><span class="hljs-params">(x, y <span class="hljs-type">float64</span>)</span></span> <span class="hljs-type">float64</span> {
+	<span class="hljs-keyword">return</span> math.Sqrt(x*x + y*y)
+}
+fmt.Println(hypot(<span class="hljs-number">5</span>, <span class="hljs-number">12</span>)) <span class="hljs-comment">// 13</span>
+</code></pre>
+<p>وهذا يفتح باب التركيب: دالة تقبل دالة.</p>
+<pre><code class="language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">compute</span><span class="hljs-params">(fn <span class="hljs-keyword">func</span>(<span class="hljs-type">float64</span>, <span class="hljs-type">float64</span>)</span></span> <span class="hljs-type">float64</span>) <span class="hljs-type">float64</span> {
+	<span class="hljs-keyword">return</span> fn(<span class="hljs-number">3</span>, <span class="hljs-number">4</span>)
+}
+
+compute(hypot)      <span class="hljs-comment">// 5</span>
+compute(math.Pow)   <span class="hljs-comment">// 81</span>
+</code></pre>
+<p>لاحظ أنّ المعامل يُكتب بتوقيعه لا باسمه: <code>func(float64, float64) float64</code>. وأي دالة بهذا التوقيع تصلح، سواء كانت من كودك أو من المكتبة القياسية مثل <code>math.Pow</code>. هذا النوع من التركيب هو أساس كثير من أنماط Go: وسطاء الخادم (middleware) دوال تأخذ دالة وتُعيد دالة، ومعالجات الأخطاء، وخيارات التهيئة.</p>
+<h2 id="الإغلاق">الإغلاق</h2>
+<p>الإغلاق (closure) دالة داخلية تحتفظ بمتغيّرات الدالة الخارجية بعد أن تعود:</p>
+<pre><code class="language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-title">counter</span><span class="hljs-params">()</span></span> <span class="hljs-function"><span class="hljs-keyword">func</span><span class="hljs-params">()</span></span> <span class="hljs-type">int</span> {
+	sum := <span class="hljs-number">0</span>
+	<span class="hljs-keyword">return</span> <span class="hljs-function"><span class="hljs-keyword">func</span><span class="hljs-params">()</span></span> <span class="hljs-type">int</span> {
+		sum++
+		<span class="hljs-keyword">return</span> sum
+	}
+}
+
+next := counter()
+next() <span class="hljs-comment">// 1</span>
+next() <span class="hljs-comment">// 2</span>
+</code></pre>
+<p><code>sum</code> انتهى نطاقه حين عادت <code>counter</code>، لكن الدالة المُعادة ما زالت تحتفظ به. والمثال في الفيديو يوضّح الأثر: دالتان (<code>positive</code> و<code>negative</code>) تُنشأ كل واحدة مرة واحدة، وكل واحدة تحتفظ بمجموعها الخاص عبر الاستدعاءات، فلا تبدأ من الصفر في كل مرة.</p>
+<p>الفيديو يقول صراحةً: إن كنت تعرف الإغلاقات من JavaScript فالأمر نفسه؛ وإن لم تكن تعرفها فلا تتوقّف عندها. هي موجودة في المكتبات وتُستخدم ضمنيًا أكثر مما تُستخدم صراحةً، وفهمها يصبح ضروريًا حين تبدأ بوسطاء الخادم والمهام الخلفية.</p>
+<h2 id="الطرائق">الطرائق</h2>
+<p>الطريقة (method) دالة لها مستقبِل (receiver): معامل خاص يُكتب قبل اسم الدالة، ويحدّد النوع الذي تنتمي إليه:</p>
+<pre><code class="language-go"><span class="hljs-keyword">type</span> Vertex <span class="hljs-keyword">struct</span>{ X, Y <span class="hljs-type">float64</span> }
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(v Vertex)</span></span> Abs() <span class="hljs-type">float64</span> {
+	<span class="hljs-keyword">return</span> math.Sqrt(v.X*v.X + v.Y*v.Y)
+}
+
+v := Vertex{<span class="hljs-number">3</span>, <span class="hljs-number">4</span>}
+fmt.Println(v.Abs()) <span class="hljs-comment">// 5</span>
+</code></pre>
+<p>الفرق عن الدالة العادية في الشكل صغير، وفي المعنى كبير: <code>Abs</code> سلوك على النوع، فتُقرأ <code>v.Abs()</code> كجملة واحدة، ويظهر في التوثيق تحت النوع نفسه. ويمكن تعريف الطرائق على أي نوع معرَّف في الحزمة نفسها، لا على البنى فقط:</p>
+<pre><code class="language-go"><span class="hljs-keyword">type</span> MyFloat <span class="hljs-type">float64</span>
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(f MyFloat)</span></span> Abs() <span class="hljs-type">float64</span> {
+	<span class="hljs-keyword">if</span> f &lt; <span class="hljs-number">0</span> {
+		<span class="hljs-keyword">return</span> <span class="hljs-type">float64</span>(-f)
+	}
+	<span class="hljs-keyword">return</span> <span class="hljs-type">float64</span>(f)
+}
+</code></pre>
+<h2 id="المستقبل-قيمة-أم-مؤشر">المستقبِل: قيمة أم مؤشر</h2>
+<p>هذا الفرق هو الأهم عمليًا:</p>
+<pre><code class="language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(v Vertex)</span></span> Scale(f <span class="hljs-type">float64</span>) {  <span class="hljs-comment">// قيمة: التعديل يضيع</span>
+	v.X = v.X * f
+	v.Y = v.Y * f
+}
+
+<span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(v *Vertex)</span></span> Scale(f <span class="hljs-type">float64</span>) { <span class="hljs-comment">// مؤشر: التعديل يصل</span>
+	v.X = v.X * f
+	v.Y = v.Y * f
+}
+</code></pre>
+<p>مع المستقبِل القيمي تصل نسخة، فأي إسناد داخل الطريقة لا يظهر خارجها. ومع مستقبِل المؤشر يصل العنوان، فيصل التعديل إلى الأصل. وفي المثال: <code>v.Scale(10)</code> ثم <code>v.Abs()</code> تُعيد 50 مع المؤشر، و5 مع القيمة.</p>
+<p>وGo تتكفّل بالتفصيل النحوي: <code>v.Scale(10)</code> تعمل ولو كان <code>v</code> قيمة، فتحوّلها تلقائيًا إلى <code>&amp;v</code>. لكن العكس ليس صحيحًا: دالة تقبل <code>Vertex</code> لا تقبل <code>*Vertex</code>، وهو خطأ يُظهره المترجم صريحًا.</p>
+<p>القاعدة العملية في المشاريع: إن كانت الطريقة تعدّل الحالة فمستقبِل مؤشر، وإن كانت تقرأ فقط فالقيمة مقبولة، والأكثر شيوعًا أن تكون كل طرائق النوع الواحد على النوع نفسه من المستقبِل حتى لا يختلط على القارئ ما يعدّل وما لا يعدّل.</p>
+<p><img src="/arabic-cs-library/images/go-production/closures-and-methods.png" alt="لقطة من الفيديو: الدوال المجهولة والإغلاقات والطرائق"></p>
+<h2 id="المراجع">المراجع</h2>
+<ul>
+<li>الفيديو: <a href="https://www.youtube.com/watch?v=tgGNwG_UxFo&amp;t=12850s">The LAST Go basics video you will ever watch</a> — أقسام «anonymous functions» و«closure» و«methods»</li>
+<li><a href="https://go.dev/tour/moretypes/24">A Tour of Go: Function values</a> و<a href="https://go.dev/tour/methods/1">Methods</a> و<a href="https://go.dev/tour/methods/4">Pointer receivers</a></li>
+<li><a href="https://go.dev/doc/effective_go#methods">Effective Go: Methods</a></li>
+<li><a href="https://go.dev/ref/spec#Method_declarations">المواصفة: تصريحات الطرائق</a></li>
+</ul>
+<!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/go-production/go/range-and-maps"><span class="prev-next__label">السابق</span> <span class="prev-next__title">المرور على القطاعات والقوائم</span></a><!--]--> <!--[0--><a href="../../../../book/go-production/go/interfaces"><span class="prev-next__label">التالي</span> <span class="prev-next__title">الواجهات</span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_fhqjco = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.BQ3rgKF7.js"),
+						import("../../../../_app/immutable/entry/app.BTRDJr3f.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
