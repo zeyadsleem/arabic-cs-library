@@ -1,10 +1,10 @@
 ---
-title: "تقديم الطبعة الأولى"
+title: "Foreword to the First Edition (تقديم الطبعة الأولى)"
 lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# تقديم الطبعة الأولى
+# Foreword to the First Edition (تقديم الطبعة الأولى)
 
 **David Clark**
 

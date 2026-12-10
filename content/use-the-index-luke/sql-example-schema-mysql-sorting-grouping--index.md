@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة MySQL لـ«الترتيب والتجميع»"
+title: "MySQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة MySQL لـ«الترتيب والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/mysql/sorting-grouping
 ---
 
 يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات MySQL.
 
-## `order by` المفهرس
+## Indexed Order By (`order by` المفهرس)
 
 ```sql
 ALTER TABLE sales
@@ -63,7 +63,7 @@ EXPLAIN
 +-------------+------+-------------+------+----------------+
 ```
 
-## Order By ASC/DESC وNULLS FIRST/LAST
+## Order By ASC/DESC and NULLS FIRST/LAST (Order By ASC/DESC وNULLS FIRST/LAST)
 
 يستخدم MySQL الفهرس بالاتجاه المعاكس، لكنه لا يذكر ذلك في خطة التنفيذ:
 
@@ -111,7 +111,7 @@ EXPLAIN
   ORDER BY sale_date ASC, product_id ASC;
 ```
 
-## فهرسة `group by`
+## Indexing Group By (فهرسة `group by`)
 
 لا تُظهر `group by` المفهرسة أي عملية فرز في خطة التنفيذ:
 

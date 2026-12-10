@@ -35,7 +35,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/setting-up-dev-conta
 
 ![نافذة حوارية لاختيار ملفات إعدادات اختيارية](/images/kinney/92dfff9ebad73dd7.webp)
 
-## النتيجة النهائية
+## The End Result (النتيجة النهائية)
 
 في النهاية، ينبغي أن ترى شيئًا مثل هذا.
 
@@ -64,6 +64,6 @@ source: "https://stevekinney.com/courses/visual-studio-code/setting-up-dev-conta
 }
 ```
 
-## تخصيص التعريفات الجاهزة
+## Customizing Pre-built Definitions (تخصيص التعريفات الجاهزة)
 
 التعريفات الجاهزة نقاط انطلاق ممتازة. ويمكنك تخصيصها أكثر بسهولة عبر تعديل ملف `devcontainer.json` المُولَّد. فيمكنك إضافة مزيد من الإضافات، وتخصيص الإعدادات، وتحويل المنافذ (forward ports)، وإضافة `postCreateCommand`، وغير ذلك، لتفصيل البيئة الجاهزة على مقاس احتياجات مشروعك تحديدًا.

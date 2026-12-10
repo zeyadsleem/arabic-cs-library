@@ -1,0 +1,7 @@
+[
+  {
+    "page": "content/kinney/react-performance--index.md",
+    "term": "Cumulative Layout Shift",
+    "reason": "The source page misspells it as \"Cummulative Layout Shift\"; the gloss is right and the source is wrong."
+  }
+]

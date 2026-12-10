@@ -1,5 +1,5 @@
 ---
-title: "التمييز بين مُسندات الوصول والترشيح"
+title: "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/mysql/access-filter-predicates
 ---
@@ -62,7 +62,7 @@ EXPLAIN
 
 لا تظهر «Using where» ولا «Using index condition» في عمود «Extra». غير أن الفهرس مستخدم (`type=ref, key=demo_idx`)، لذا يمكنك افتراض أن جملة `where` بأكملها مؤهَّلة لتكون مُسند وصول.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-explain-my-filter&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -98,7 +98,7 @@ EXPLAIN
 +------+----------+---------+-------+------+-------------+
 ```
 
-#### نصيحة
+#### Tip (نصيحة)
 
 - يشرح قسم [«*أكبر من، وأصغر من، و`BETWEEN`*»](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index) الفرق بين مُسندات الوصول ومُسندات ترشيح الفهرس بمثال.
 - ويبيّن [الفصل 3، «*الأداء وقابلية التوسع*»](/book/use-the-index-luke/sql-testing-scalability/index) فرق الأداء الذي تُحدثه مُسندات الوصول والترشيح.

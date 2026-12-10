@@ -1,14 +1,14 @@
 ---
-title: "المكتبات المُزالة أو المنقولة حديثًا (Graphics وBigarray وNum وLablTk)"
+title: "37 Recently removed or moved libraries (Graphics, Bigarray, Num, LablTk) (المكتبات المُزالة أو المنقولة حديثًا (Graphics وBigarray وNum وLablTk))"
 lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# الفصل 37: المكتبات المُزالة أو المنقولة حديثًا (Graphics وBigarray وNum وLablTk)
+# 37 Recently removed or moved libraries (Graphics, Bigarray, Num, LablTk) (المكتبات المُزالة أو المنقولة حديثًا (Graphics وBigarray وNum وLablTk))
 
 يصف هذا الفصل ثلاث مكتبات كانت في السابق جزءًا من توزيعة OCaml (Graphics وNum وLablTk)، ومكتبة أصبحت الآن جزءًا من المكتبة القياسية لـ OCaml وتُوثَّق فيها (Bigarray).
 
-## 37.1 مكتبة Graphics
+## 37.1 The Graphics Library (مكتبة Graphics)
 
 منذ OCaml 4.09، تُوزَّع مكتبة `graphics` على هيئة حزمة خارجية. وموطنها الجديد هو:
 
@@ -22,7 +22,7 @@ source: https://ocaml.org/manual/5.5/
 
 وقبل OCaml 4.09، كانت هذه الحزمة تكفل فقط أن مكتبة `graphics` مثبَّتة مع المترجم؛ أما بدءًا من OCaml 4.09 فإن هذه الحزمة توفّر مكتبة `graphics` فعليًا.
 
-## 37.2 مكتبة Bigarray
+## 37.2 The Bigarray Library (مكتبة Bigarray)
 
 بدءًا من OCaml 4.07، أُدمجت مكتبة `bigarray` في المكتبة القياسية لـ OCaml.
 
@@ -48,12 +48,12 @@ source: https://ocaml.org/manual/5.5/
 
 أو (إذا كان الربط الدينامي لمكتبات C مدعومًا على منصّتك) ابدأ `ocaml` واكتب `#load "bigarray.cma";;`.
 
-## 37.3 مكتبة Num
+## 37.3 The Num Library (مكتبة Num)
 
 تنفّذ مكتبة `num` حساب الأعداد الصحيحة وحساب الأعداد الكسرية بدقّة اعتباطية. وقد فُصلت عن التوزيعة الأساسية لـ OCaml بدءًا من الإصدار 4.06.0، ويمكن الآن العثور عليها في [`https://github.com/ocaml/num`](https://github.com/ocaml/num).
 
 وينبغي للتطبيقات الجديدة التي تحتاج إلى حساب بدقّة اعتباطية أن تستعمل مكتبة `Zarith` ([`https://github.com/ocaml/Zarith`](https://github.com/ocaml/Zarith)) بدلًا من مكتبة `Num`، ويُشجَّع التطبيقات القديمة التي تستعمل `Num` بالفعل على الانتقال إلى `Zarith`. فمكتبة `Zarith` توفّر أداءً أفضل بكثير من `Num` ولها واجهة برمجية أجمل.
 
-## 37.4 مكتبة Labltk وOCamlBrowser
+## 37.4 The Labltk Library and OCamlBrowser (مكتبة Labltk وOCamlBrowser)
 
 منذ الإصدار 4.02 من OCaml، تُوزَّع أداة OCamlBrowser ومكتبة Labltk منفصلتين عن مترجم OCaml. ويُستضاف المشروع الآن في [`https://github.com/garrigue/labltk`](https://github.com/garrigue/labltk).

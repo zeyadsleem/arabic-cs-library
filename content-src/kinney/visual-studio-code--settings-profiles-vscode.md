@@ -15,9 +15,6 @@ source: "https://stevekinney.com/courses/visual-studio-code/settings-profiles-vs
 
 1. **Command Palette:** Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`) and run “Preferences: Create Settings Profile”.
 2. **Profile Type:** Choose a profile type: **Empty Profile:** Starts with default settings. **Based on Current Profile:** Copies settings from your current profile. **Based on Template Profile:** Starts with settings from a predefined template (e.g., “Web Development”, “Data Science”).
-  - **Empty Profile:** Starts with default settings.
-  - **Based on Current Profile:** Copies settings from your current profile.
-  - **Based on Template Profile:** Starts with settings from a predefined template (e.g., “Web Development”, “Data Science”).
 3. **Profile Name:** Enter a name for your new profile.
 
 ## Switching Profiles
@@ -29,11 +26,6 @@ source: "https://stevekinney.com/courses/visual-studio-code/settings-profiles-vs
 
 1. **Command Palette:** Open the Command Palette (`Ctrl+Shift+P` or `Cmd+Shift+P`) and run “Preferences: Manage Settings Profiles”.
 2. **Profile Actions:** In the Settings Profiles view, you can: **Edit:** Modify settings within a profile. **Rename:** Change the name of a profile. **Export:** Export a profile to a JSON file. **Import:** Import a profile from a JSON file. **Delete:** Delete a profile.
-  - **Edit:** Modify settings within a profile.
-  - **Rename:** Change the name of a profile.
-  - **Export:** Export a profile to a JSON file.
-  - **Import:** Import a profile from a JSON file.
-  - **Delete:** Delete a profile.
 
 > **Profile Scope**
 >

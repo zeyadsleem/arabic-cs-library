@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة Oracle لـ«الترتيب والتجميع»"
+title: "Oracle Example Scripts for “Sorting and Grouping” (سكربتات أمثلة Oracle لـ«الترتيب والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/sorting-grouping
 ---
 
 يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل أمثلة [الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات Oracle 11gR2.
 
-## `order by` المفهرس
+## Indexed Order By (`order by` المفهرس)
 
 ```sql
 SELECT sale_date, product_id, quantity
@@ -25,7 +25,7 @@ END;
 /
 ```
 
-## `group by` المفهرس
+## Indexed Group By (`group by` المفهرس)
 
 توجد مشكلة خاصة في قاعدة بيانات Oracle (من 11g إلى 19c على الأقل) تظهر عند ترتيب النتيجة المجمَّعة بترتيب الفهرس المعاكس:
 

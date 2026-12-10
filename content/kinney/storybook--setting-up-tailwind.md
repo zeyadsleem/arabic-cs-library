@@ -23,7 +23,7 @@ npm install -D tailwindcss postcss autoprefixer
 npx tailwind init --ts -p
 ```
 
-## إضافة أنماطك إلى Storybook
+## Adding your styles to Storybook (إضافة أنماطك إلى Storybook)
 
 في `.storybook/preview.ts`، ما عليك إلا استيراد أي ورقة أنماط تريد تضمينها في قصصك. وستُطبَّق هذه *فقط* على اللوحة (canvas) و*ليس* على واجهة Storybook بأكملها.
 
@@ -42,7 +42,7 @@ index adcda96..6725718 100644
      controls: {
 ```
 
-## دعم الوضع الداكن
+## Supporting dark mode (دعم الوضع الداكن)
 
 يأتي Tailwind بدعم جاهز لـ[الوضع الداكن](https://tailwindcss.com/docs/dark-mode). يستخدم Tailwind افتراضيًا تفضيلات المتصفح (باستخدام [استعلام الوسائط `prefers-color-scheme`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-color-scheme)) لتحديد ما إذا كان ينبغي تصيير المحتوى في الوضع الداكن، لكنه يتيح لك أيضًا تحديد ما إذا كنت تفضّل تفعيل الوضع الداكن عبر محدِّد CSS.
 
@@ -63,7 +63,7 @@ index bc8a713..5015364 100644
    },
 ```
 
-## استخدام إضافة السمات في Storybook
+## Using the themes addon in Storybook (استخدام إضافة السمات في Storybook)
 
 تحتوي واجهة Storybook الطرفية على مساعد يثبّت الإضافات كاعتماد ويضيف الإضافة أيضًا إلى `.storybook/main.ts`.
 
@@ -100,7 +100,7 @@ index 098b7b7..63965e0 100644
      name: '@storybook/react-vite',
 ```
 
-### استخدام خاصية بيانات
+### Using a data attribute (استخدام خاصية بيانات)
 
 اخترنا استخدام خاصية بيانات للوضع الداكن، لكن يمكنك أيضًا استخدام صنف (class). وقد تختلف النتيجة لديك، لكن نتيجتي مستمدّة من إضافة الوضع الداكن إلى قاعدة شيفرة قديمة. لذا سأختار استخدام خاصية بيانات.
 

@@ -1,5 +1,5 @@
 ---
-title: "عن هذا الكتاب"
+title: "About This Book (عن هذا الكتاب)"
 book: hello-algo
 chapter: chapter_preface
 slug: about_the_book
@@ -12,7 +12,7 @@ lang: ar
 - يمكن تشغيل الشيفرة المصدرية بنقرة واحدة، مما يساعد القراء على تحسين مهاراتهم البرمجية عبر التدريب وفهم كيفية عمل الخوارزميات والتنفيذ الأساسي لبنى البيانات.
 - نشجّع القراء على التعلّم من بعضهم البعض، ونرحّب بالجميع لطرح الأسئلة ومشاركة الأفكار في قسم التعليقات، للتقدم معاً عبر النقاش والتبادل.
 
-## الجمهور المستهدف
+## Target Audience (الجمهور المستهدف)
 
 إذا كنت مبتدئاً في الخوارزميات ولم تدرسها قط، أو كانت لديك بعض خبرة حل المسائل لكن فهمك لبنى البيانات والخوارزميات ضبابي فحسب، فهذا الكتاب مُفصَّل خصيصاً لك!
 
@@ -27,7 +27,7 @@ lang: ar
 
 </div>
 
-## بنية المحتوى
+## Content Structure (بنية المحتوى)
 
 يظهر المحتوى الرئيسي لهذا الكتاب في الشكل أدناه.
 
@@ -37,7 +37,7 @@ lang: ar
 
 ![المحتوى الرئيسي لهذا الكتاب](/images/hello-algo/chapter_preface--hello_algo_mindmap.png)
 
-## شكر وتقدير
+## Acknowledgements (شكر وتقدير)
 
 تحسّن هذا الكتاب باستمرار بفضل الجهود المشتركة لكثير من المساهمين في مجتمع المصادر المفتوحة. والشكر لكل مساهم بذل وقتاً وجهداً، وهم (بالترتيب الذي يولّده GitHub تلقائياً): krahets, coderonion, Gonglja, nuomi1, Reanon, justin-tse, hpstory, danielsss, curtishd, night-cruise, S-N-O-R-L-A-X, rongyi, msk397, gvenusleo, khoaxuantu, rivertwilight, K3v123, gyt95, zhuoqinyue, yuelinxin, Zuoxun, mingXta, Phoenix0415, FangYuan33, GN-Yu, longsizhuo, pengchzn, QiLOL, Cathay-Chen, guowei-gong, xBLACKICEx, IsChristina, JoseHung, qualifier1024, hello-ikun, magentaqin, Guanngxu, thomasq0, sunshinesDL, L-Super, Transmigration-zhou, WSL0809, Slone123c, lhxsm, yuan0221, what-is-me, theNefelibatas, Shyam-Chen, sangxiaai, longranger2, codeberg-user, xiongsp, JeffersonHuang, prinpal, seven1240, Wonderdch, malone6, xiaomiusa87, gaofer, bluebean-cloud, a16su, SamJin98, hongyun-robot, nanlei, XiaChuerwu, yd-j, iron-irax, mgisr, steventimes, junminhong, heshuyue, danny900714, Nigh, Dr-XYZ, MolDuM, XC-Zero, reeswell, PXG-XPG, NI-SW, Horbin-Magician, Enlightenus, YangXuanyi, xjr7670, beatrix-chan, DullSword, qq909244296, iStig, boloboloda, hts0000, gledfish, fbigm, echo1937, jiaxianhua, wenjianmin, keshida, kilikilikid, lclc6, lwbaptx, linyejoe2, liuxjerry, szu17dmy, dshlstarr, Yucao-cy, coderlef, czruby, bongbongbakudan, beintentional, ZongYangL, ZhongYuuu, ZhongGuanbin, hezhizhen, linzeyan, ZJKung, JTCPOWI, KawaiiAsh, luluxia, xb534, ztkuaikuai, yw-1021, ElaBosak233, baagod, zhouLion, yishangzhang, yi427, yanedie, yabo083, weibk, wangwang105, th1nk3r-ing, tao363, 4yDX3906, syd168, sslmj2020, smilelsb, siqyka, selear, sdshaoda, Xi-Row, popozhu, nuquist19, noobcodemaker, XiaoK29, chadyi, lyl625760, lucaswangdev, llql1211, 0130w, shanghai-Jerry, EJackYang, Javesun99, eltociear, lipusheng, KNChiu, BlindTerran, ShiMaRing, lovelock, FreddieLi, FloranceYeh, fanchenggang, gltianwen, goerll, nedchu, curly210102, CuB3y0nd, KraHsu, CarrotDLaw, youshaoXG, bubble9um, Asashishi, Asa0oo0o0o, fanenr, eagleanurag, akshiterate, 52coder, foursevenlove, KorsChen, hopkings2008, yang-le, realwujing, Evilrabbit520, Umer-Jahangir, Turing-1024-Lee, Suremotoo, paoxiaomooo, Chieko-Seren, Senrian, Allen-Scai, 19santosh99, ymmmas, Risuntsy, Richard-Zhang1019, RafaelCaso, qingpeng9802, primexiao, Urbaner3, codetypess, nidhoggfgg, MwumLi, CreatorMetaSky, martinx, ZnYang2018, hugtyftg, logan-qiu, psychelzh, Kunchen-Luo, Keynman, and KeiichiKasai.
 

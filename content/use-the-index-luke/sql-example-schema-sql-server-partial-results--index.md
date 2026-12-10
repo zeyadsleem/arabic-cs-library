@@ -1,12 +1,12 @@
 ---
-title: "سكربتات SQL Server لـ«النتائج الجزئية»"
+title: "SQL Server Scripts for “Partial Results” (سكربتات SQL Server لـ«النتائج الجزئية»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/partial-results
 ---
 
 يحتوي هذا القسم على عبارتَي `create` و`insert` لتشغيل أمثلة [الفصل 7*النتائج الجزئية*](/book/use-the-index-luke/sql-partial-results/index) في قاعدة بيانات SQL Server.
 
-## الاستعلام عن صفوف Top-N
+## Querying Top-N Rows (الاستعلام عن صفوف Top-N)
 
 نَهج اختبار قابلية التوسع في استعلامات Top-N هو نفسه المستخدم في فصل «[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-sql-server-performance-testing-scalability/index)».
 
@@ -81,7 +81,7 @@ SELECT * FROM [dbo].[test_top_n_scalability] (10);
 GO
 ```
 
-## التنقّل عبر الصفحات في النتائج
+## Paging Through Results (التنقّل عبر الصفحات في النتائج)
 
 ```sql
 CREATE FUNCTION [dbo].test_topn_scalability (@n int)
@@ -176,7 +176,7 @@ SELECT section, mode, page, sum(seconds)
 GO
 ```
 
-## دوال النوافذ
+## Window-Functions (دوال النوافذ)
 
 يستفيد SQL Server 2008R2 من الفهرس لتنفيذ استعلام Top-N متدفق عند استخدام دالة النافذة `ROW_NUMBER`:
 

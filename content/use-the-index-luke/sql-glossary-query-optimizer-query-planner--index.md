@@ -1,5 +1,5 @@
 ---
-title: "المُحسِّن - مُحسِّن الاستعلام - مخطِّط الاستعلام"
+title: "Optimizer - Query Optimizer - Query Planner (المُحسِّن - مُحسِّن الاستعلام - مخطِّط الاستعلام)"
 lang: ar
 source: https://use-the-index-luke.com/sql/glossary/query-optimizer-query-planner
 ---
@@ -31,7 +31,7 @@ source: https://use-the-index-luke.com/sql/glossary/query-optimizer-query-planne
 - تحسين SQL المشوَّش
 - إعادة تجميع البيانات (defragmentation)
 
-#### روابط
+#### Links (روابط)
 
 - [استخدام وسائط الربط لتقليل كلفة المُحسِّن](/book/use-the-index-luke/sql-where-clause-bind-parameters/index)
 - مقال: «[التخطيط لإعادة الاستخدام](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index)» حول تخزين خطط التنفيذ مؤقتاً

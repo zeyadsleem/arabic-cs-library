@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 
 ينقل Tailwind الإعداد من JavaScript إلى CSS باستخدام توجيه `@theme` ومتغيّرات CSS.
 
-## تعريف ألوان مخصصة
+## Defining custom colors (تعريف ألوان مخصصة)
 
 أضف ألوانًا في ملف CSS باستخدام `@theme`:
 
@@ -22,7 +22,7 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 
 يولّد هذا أدوات مثل `bg-brand` و`text-neon-pink` وما شابه.
 
-## تجاوز الألوان الافتراضية
+## Overriding the default colors (تجاوز الألوان الافتراضية)
 
 استبدل ألوانًا محددة:
 
@@ -55,11 +55,11 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 }
 ```
 
-## استخدام الألوان كمتغيّرات CSS
+## Using colors as CSS variables (استخدام الألوان كمتغيّرات CSS)
 
 تُعرَّض ألوان السمة كمتغيّرات CSS:
 
-### في CSS المخصص
+### In custom CSS (في CSS المخصص)
 
 ```css
 .custom-element {
@@ -68,7 +68,7 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 }
 ```
 
-### في القيم العشوائية
+### In arbitrary values (في القيم العشوائية)
 
 *في القيم العشوائية — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/d5c13ff05aa9a0a53809fa2fd70f3d8548a7e37e8a84cff1345d2d296c587de9.html)[CSS](#playground-css-brand)*
 
@@ -80,7 +80,7 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 <div class="text-(--color-brand)">...</div>
 ```
 
-## معدِّلات العتامة
+## Opacity modifiers (معدِّلات العتامة)
 
 تعمل مع كل تعريفات الألوان:
 
@@ -92,9 +92,9 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 <div class="border-[var(--color-custom)]/20">20% opacity</div>
 ```
 
-## تغييرات مهمة في Tailwind 4
+## Important changes in Tailwind 4 (تغييرات مهمة في Tailwind 4)
 
-### افتراضي لون الحد
+### The default border color (افتراضي لون الحد)
 
 *افتراضي لون الحد — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/490c65ef2eef35486a26c95676aef108baa6213f3cde7b19cf99e61108c459d7.html)*
 
@@ -106,7 +106,7 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 <div class="border border-gray-200">Explicit color needed</div>
 ```
 
-### افتراضي لون الحلقة
+### The default ring color (افتراضي لون الحلقة)
 
 *افتراضي لون الحلقة — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/26d74d233c1e5ef322cdc70c1bdb5a19b2d56a2afae372964d6f4064c1f06a04.html)*
 
@@ -118,7 +118,7 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 <div class="ring-3 ring-blue-500">Explicit width and color</div>
 ```
 
-## السمات الديناميكية
+## Dynamic themes (السمات الديناميكية)
 
 تتيح متغيّرات CSS تبديل السمة وقت التشغيل:
 
@@ -157,7 +157,7 @@ source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 </body>
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best practices (أفضل الممارسات) {#best-practices}
 
 1. **استخدم أسماء دلالية** لألوان العلامة: `--color-primary` و`--color-accent`
 2. **جمّع الألوان المترابطة**: `--color-gray-*` و`--color-brand-*`

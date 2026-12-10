@@ -1,5 +1,5 @@
 ---
-title: "الرياضيات"
+title: "Math (الرياضيات)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/obfuscation/math
 ---
@@ -24,7 +24,7 @@ SELECT a, b
 
 لنضع هذين السؤالين في منظور مختلف؛ لو كنت تطوّر قاعدة بيانات (database) SQL، هل ستضيف حلال معادلات؟ معظم موردي قواعد البيانات يقولون ببساطة «لا!»، وبالتالي لا يستخدم أي من المثالين الفهرس.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-obf-math&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 

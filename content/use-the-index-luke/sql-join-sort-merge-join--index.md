@@ -1,5 +1,5 @@
 ---
-title: "دمج الترتيب"
+title: "Sort Merge (دمج الترتيب)"
 lang: ar
 source: https://use-the-index-luke.com/sql/join/sort-merge-join
 ---
@@ -12,13 +12,13 @@ source: https://use-the-index-luke.com/sql/join/sort-merge-join
 
 ومع أن ربط الدمج بالترتيب يؤدي أداءً جيداً جداً بعد ترتيب المدخلات، فقلّما يُستخدم لأن فرز الطرفين باهظ جداً. أما الربط بالتجزئة فيحتاج إلى معالجة مسبقة لطرف واحد فقط.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-sort-merge&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
 وتبرز قوة ربط الدمج بالترتيب إذا كانت المدخلات مرتَّبة أصلاً. وهذا ممكن باستغلال ترتيب الفهرس لتجنّب عمليات الفرز كلياً. ويشرح [الفصل 6، «*الترتيب والتجميع*»](/book/use-the-index-luke/sql-sorting-grouping/index) هذا المفهوم بالتفصيل. ومع ذلك تتفوق خوارزمية الربط بالتجزئة في حالات كثيرة.
 
-#### مربع حقائق
+#### Factbox (مربع حقائق)
 
 - لا تحتاج عمليات ربط الدمج بالترتيب فهارس على مُسندات الربط.
 - لا تدعم MySQL عمليات ربط الدمج بالترتيب إطلاقاً.

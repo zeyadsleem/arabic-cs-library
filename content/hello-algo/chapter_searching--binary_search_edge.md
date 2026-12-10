@@ -1,12 +1,12 @@
 ---
-title: "حدود البحث الثنائي"
+title: "Binary Search Boundaries (حدود البحث الثنائي)"
 book: hello-algo
 chapter: chapter_searching
 slug: binary_search_edge
 order: 65
 lang: ar
 ---
-## إيجاد الحد الأيسر
+## Finding the Left Boundary (إيجاد الحد الأيسر)
 
 <div class="note">
 
@@ -39,13 +39,13 @@ def binary_search_left_edge(nums: list[int], target: int) -> int:
 ```
 
 </div>
-## إيجاد الحد الأيمن
+## Finding the Right Boundary (إيجاد الحد الأيمن)
 
 فكيف نجد `target` الأقرب إلى أقصى اليمين؟ الطريقة الأكثر مباشرة هي تعديل الشيفرة واستبدال عملية تقليص المؤشر في حالة `nums[m] == target`. ونحذف الشيفرة هنا؛ ويمكن للقارئ المهتم تنفيذها بنفسه.
 
 نستعرض أدناه طريقتين أكثر براعة.
 
-### إعادة استخدام بحث الحد الأيسر
+### Reusing Left Boundary Search (إعادة استخدام بحث الحد الأيسر)
 
 في الواقع، يمكننا استخدام دالة إيجاد `target` الأقرب إلى أقصى اليسار لإيجاد `target` الأقرب إلى أقصى اليمين. والطريقة المحددة هي: **تحويل إيجاد `target` الأقرب إلى أقصى اليمين إلى إيجاد `target + 1` الأقرب إلى أقصى اليسار**.
 
@@ -73,7 +73,7 @@ def binary_search_right_edge(nums: list[int], target: int) -> int:
 ```
 
 </div>
-### التحويل إلى بحث عنصر
+### Converting to Element Search (التحويل إلى بحث عنصر)
 
 نعلم أنه عندما لا تحتوي المصفوفة على `target`، سيشير $i$ و$j$ في النهاية إلى أول عنصر أكبر من `target` والعنصر الأقصى يميناً الأصغر من `target` على الترتيب.
 

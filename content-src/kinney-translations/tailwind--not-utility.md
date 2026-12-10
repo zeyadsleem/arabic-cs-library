@@ -6,7 +6,7 @@ title: "المتغيّر not-*"
 
 يطبّق المتغيّر `not-*` الأنماط عندما يكون شرط ما غير صحيح، ما يبسّط التنسيق الشرطي ويقلّل الحاجة إلى أنماط افتراضية تُستبدل لاحقًا.
 
-## الاستخدام الأساسي
+## Basic usage (الاستخدام الأساسي)
 
 *الاستخدام الأساسي — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/a4f606cc7618aed49848e37bc5930d37614e3ec68bd5d29d029ed68ba520c9df.html)*
 
@@ -25,9 +25,9 @@ title: "المتغيّر not-*"
 />
 ```
 
-## أنماط شائعة
+## Common patterns (أنماط شائعة)
 
-### حالات الأزرار التفاعلية
+### Interactive button states (حالات الأزرار التفاعلية)
 
 *حالات الأزرار التفاعلية — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/139231ac89b4095bb75b4b0cd00108c58fa4bc81cf7c3c255e981f1cf1729763.html)*
 
@@ -41,7 +41,7 @@ title: "المتغيّر not-*"
 </button>
 ```
 
-### الظهور المتجاوب
+### Responsive visibility (الظهور المتجاوب)
 
 *الظهور المتجاوب — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/bf72a456193f1f7bc9e00fb4fb08ae53fac3d34eaaa7658a14e2935a37bf776f.html)*
 
@@ -55,9 +55,9 @@ title: "المتغيّر not-*"
 </nav>
 ```
 
-## تركيبات متقدمة
+## Advanced combinations (تركيبات متقدمة)
 
-### تفاعلات المجموعة
+### Group interactions (تفاعلات المجموعة)
 
 *تفاعلات المجموعة — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/27fb4f2440da13c82b24955e95c2d13656505f847cd534b710349090398235d9.html)*
 
@@ -75,7 +75,7 @@ title: "المتغيّر not-*"
 </div>
 ```
 
-### التنسيق عبر العنصر الشقيق
+### Styling across a sibling (التنسيق عبر العنصر الشقيق)
 
 *التنسيق عبر العنصر الشقيق — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2d0c49b6ad1b94194244efca9f0e3dafa55494674655e7daf7546747579b6968.html)*
 
@@ -95,7 +95,7 @@ title: "المتغيّر not-*"
 </div>
 ```
 
-### إدارة حالة مركّبة
+### Managing compound state (إدارة حالة مركّبة)
 
 *إدارة حالة مركّبة — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/307cb8811b2c124520a4ec9acaadb49e39e543fc2c0c4fcd02163dd9ae1331d9.html)*
 
@@ -116,9 +116,9 @@ title: "المتغيّر not-*"
 </div>
 ```
 
-## أمثلة عملية
+## Practical examples (أمثلة عملية)
 
-### التحقق من حقل النموذج
+### Form-field validation (التحقق من حقل النموذج)
 
 *التحقق من حقل النموذج — المثال 7 — [افتح المثال](https://stevekinney.com/generated/playgrounds/c471aae4d87486f04334de2dab3246dbef33b6f3b5f0131ca4aaf3fa095fba0b.html)*
 
@@ -142,7 +142,7 @@ title: "المتغيّر not-*"
 </div>
 ```
 
-### تنسيق قائمة ديناميكي
+### Styling a dynamic list (تنسيق قائمة ديناميكي)
 
 *تنسيق قائمة ديناميكي — المثال 8 — [افتح المثال](https://stevekinney.com/generated/playgrounds/e9a7e4ad3277f9c7fc85eb45adb619de20bd649c87d2a9b68bae5e42b7b61ff6.html)*
 
@@ -161,7 +161,7 @@ title: "المتغيّر not-*"
 </ul>
 ```
 
-### بدائل احتياطية لكشف الميزات
+### Fallbacks for feature detection (بدائل احتياطية لكشف الميزات)
 
 *بدائل احتياطية لكشف الميزات — المثال 9 — [افتح المثال](https://stevekinney.com/generated/playgrounds/53db83af196cc0b72a214e95c7ecb1f153adde4ee10174ed394e83519966d917.html)*
 
@@ -183,7 +183,7 @@ title: "المتغيّر not-*"
 </div>
 ```
 
-## الفوائد
+## The benefits (الفوائد)
 
 - **منطق أنظف**: عبّر عن الشروط السلبية مباشرة بدلًا من استبدال الأنماط الافتراضية
 - **أداء أفضل**: تجنّب إعادة حسابات الأنماط غير الضرورية الناتجة عن الاستبدال

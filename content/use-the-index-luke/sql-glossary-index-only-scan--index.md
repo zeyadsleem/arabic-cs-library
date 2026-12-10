@@ -1,5 +1,5 @@
 ---
-title: "مسح الفهرس فقط"
+title: "Index-Only Scan (مسح الفهرس فقط)"
 lang: ar
 source: https://use-the-index-luke.com/sql/glossary/index-only-scan
 ---
@@ -12,7 +12,7 @@ source: https://use-the-index-luke.com/sql/glossary/index-only-scan
 
 وتعتمد الميزة الأدائية لمسح الفهرس فقط على عدد الصفوف التي يُوصَل إليها وعلى عامل العنقدة في الفهرس.
 
-#### روابط
+#### Links (روابط)
 
 - قسم في الكتاب: [مسح الفهرس فقط: تجنّب الوصول إلى الجدول](/book/use-the-index-luke/sql-clustering-index-only-scan-covering-index/index)
 - المسرد: [فهرس مُغطٍّ](/book/use-the-index-luke/sql-glossary-covering-index/index) — اسم بديل لمسح الفهرس فقط
