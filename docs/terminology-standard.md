@@ -103,6 +103,12 @@ The last step before every push is one command: `bash scripts/prepush.sh`. It ru
 
 The frozen install is the reason the script exists, not an incidental line in it. A stale `node_modules` regenerates other courses differently from the way CI's clean install does, so the diff it produces is not a real content change. A push carrying one fails CI's `git diff --exit-code` and takes every other course's deploy down with it. `--frozen-lockfile` makes the local dependency tree match the lockfile, so what you generate is what CI generates.
 
+### A pull request with no CI run
+
+A pull request that conflicts with `main` gets no checks at all. GitHub cannot build `refs/pull/<n>/merge`, so the `pull_request` workflow never starts, and the pull request API reports `mergeable: null` and state `unknown` rather than `false`. Nothing goes red, nothing goes green, and the silence reads like a queue that has not reached you yet.
+
+The rule: if a pull request's mergeable state stays `unknown` for more than a minute or two, treat it as conflicting. Merge `main` in, resolve, push the conflict-free head, and wait: the run appears within seconds. Never merge on the assumption that checks are coming.
+
 While you are still building a branch, commit only the pages and generated files your own course produced, so you do not pick up another agent's half-built output. That is a mid-branch habit, not the push-time rule. At push time a full regenerate and a full commit of the generated tree is what CI expects.
 
 ## The acceptance check for a heading or terminology pass
