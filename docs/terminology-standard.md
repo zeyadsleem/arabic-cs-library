@@ -103,6 +103,27 @@ The last step before every push: run the `content` script (`pnpm content`, or `n
 
 While you are still building a branch, commit only the pages and generated files your own course produced, so you do not pick up another agent's half-built output. That is a mid-branch habit, not the push-time rule. At push time a full regenerate and a full commit of the generated tree is what CI expects.
 
+## The acceptance check for a heading or terminology pass
+
+CI cannot be observed on `main`: the workflow's concurrency group is per ref, so every
+push to `main` cancels the run for the previous one, and a busy day leaves nothing but
+`cancelled`. A cancelled run on `main` is not a failure and is not evidence of a failure.
+
+Use this check instead, on the exact commit you are about to merge or have just merged:
+
+```bash
+git fetch origin main && git checkout -B check-main origin/main
+npm run content
+git status --porcelain     # must print nothing: the committed artifacts match the generators
+npm run audit:content      # must pass
+```
+
+A clean tree after regenerating `main` means every committed artifact under `content/`
+and `src/lib/generated` matches what the generators produce, which is the invariant CI
+enforces with `git diff --exit-code`. If the tree is dirty, the branch that landed last
+committed stale artifacts: regenerate and commit the result in the next pull request
+rather than leaving `main` broken for everyone else.
+
 ## The glossary
 
 Every course has a glossary page, and it is a deliverable, not a by-product: the pages that settle a term are not finished until the pair is in the course's glossary file. Every term you settle goes into `content/<course>/glossary.json`, in the shape defined in [glossary-format.md](glossary-format.md), which `scripts/build-content.mjs` turns into `src/lib/generated/glossaries.json` and the site renders at `/book/<course>/glossary/`. For a generated course the file has to be emitted by that course's builder from a source file outside the generated directory, the way `scripts/build-kinney.mjs` writes `content/kinney/glossary.json` from `content-src/kinney-glossary.json`. Write it in the same pull request as the pages that settled the terms. Do not keep pairs in a PR body, in memory, or in a file of your own invention, and do not edit `src/lib/generated/glossaries.json` (generated).
