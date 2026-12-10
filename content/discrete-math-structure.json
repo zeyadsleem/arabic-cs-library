@@ -241,12 +241,12 @@
     },
     {
       "key": "ch_structures",
-      "title": "Algebraic Structures",
-      "titleAr": "البنى الجبرية",
+      "title": "Discrete Structures Revisited",
+      "titleAr": "البنى المتقطعة",
       "sections": [
         {
           "slug": "index",
-          "title": "البنى الجبرية",
+          "title": "البنى المتقطعة",
           "order": 0
         },
         {
