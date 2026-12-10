@@ -46,6 +46,12 @@
       "firstSection": "2"
     },
     {
+      "en": "arguments",
+      "ar": "الوسائط",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.3"
+    },
+    {
       "en": "asides",
       "ar": "استطرادات",
       "firstPage": "preface--index",
@@ -68,6 +74,12 @@
       "ar": "محجوبة",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.4"
+    },
+    {
+      "en": "child",
+      "ar": "الابن",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.1"
     },
     {
       "en": "computer architecture",
@@ -104,6 +116,18 @@
       "ar": "المعالج",
       "firstPage": "intro--index",
       "firstSection": "2"
+    },
+    {
+      "en": "CPU counters",
+      "ar": "عدّادات المعالج",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.6"
+    },
+    {
+      "en": "CPU scheduler",
+      "ar": "مجدول المعالج",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.1"
     },
     {
       "en": "CPU virtualization",
@@ -164,6 +188,12 @@
       "ar": "صيغة تنفيذية",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.3"
+    },
+    {
+      "en": "exit status",
+      "ar": "رمز عودة",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.1"
     },
     {
       "en": "file descriptors",
@@ -230,6 +260,12 @@
       "ar": "تعليمات",
       "firstPage": "intro--index",
       "firstSection": "2"
+    },
+    {
+      "en": "interludes",
+      "ar": "الاستراحات",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5"
     },
     {
       "en": "interrupts",
@@ -316,6 +352,12 @@
       "firstSection": "2.6"
     },
     {
+      "en": "non-determinism",
+      "ar": "اللاحتمية",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.1"
+    },
+    {
       "en": "operating system",
       "ar": "نظام التشغيل",
       "firstPage": "preface--index",
@@ -344,6 +386,12 @@
       "ar": "الترقيم الصفحي",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.3"
+    },
+    {
+      "en": "parent",
+      "ar": "الأب",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.1"
     },
     {
       "en": "persistence",
@@ -394,6 +442,12 @@
       "firstSection": "2.2"
     },
     {
+      "en": "pipes",
+      "ar": "أنابيب",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.4"
+    },
+    {
       "en": "policies",
       "ar": "السياسات",
       "firstPage": "preface--index",
@@ -416,6 +470,12 @@
       "ar": "واجهة برمجة عملية",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.2"
+    },
+    {
+      "en": "process groups",
+      "ar": "مجموعات عمليات",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.5"
     },
     {
       "en": "process list",
@@ -460,6 +520,12 @@
       "firstSection": "4.4"
     },
     {
+      "en": "redirecting",
+      "ar": "توجيه",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.4"
+    },
+    {
       "en": "register",
       "ar": "سجل",
       "firstPage": "intro--index",
@@ -502,6 +568,12 @@
       "firstSection": "4.1"
     },
     {
+      "en": "root",
+      "ar": "الجذر",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.6"
+    },
+    {
       "en": "running",
       "ar": "قيد التشغيل",
       "firstPage": "cpu-intro--index",
@@ -538,6 +610,18 @@
       "firstSection": "preface"
     },
     {
+      "en": "shell",
+      "ar": "صدفة",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.4"
+    },
+    {
+      "en": "signals",
+      "ar": "إشارات",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.5"
+    },
+    {
       "en": "simulation",
       "ar": "محاكاة",
       "firstPage": "preface--index",
@@ -572,6 +656,18 @@
       "ar": "مكتبة قياسية",
       "firstPage": "intro--index",
       "firstSection": "2"
+    },
+    {
+      "en": "standard output",
+      "ar": "المخرج القياسي",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.4"
+    },
+    {
+      "en": "superuser",
+      "ar": "المستخدم الخارق",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.6"
     },
     {
       "en": "swapping",
@@ -614,6 +710,12 @@
       "ar": "معالج فخّ",
       "firstPage": "intro--index",
       "firstSection": "2.6"
+    },
+    {
+      "en": "user",
+      "ar": "المستخدم",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.5"
     },
     {
       "en": "user mode",
