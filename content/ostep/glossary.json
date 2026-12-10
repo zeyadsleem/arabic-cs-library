@@ -424,6 +424,12 @@
       "firstSection": "7.2"
     },
     {
+      "en": "MLFQ",
+      "ar": "قائمة الانتظار متعددة المستويات",
+      "firstPage": "cpu-sched-mlfq--index",
+      "firstSection": "8.1"
+    },
+    {
       "en": "multi-level feedback queue",
       "ar": "قائمة التغذية الراجعة متعددة المستويات",
       "firstPage": "cpu-sched--index",
@@ -586,6 +592,18 @@
       "firstSection": "7.4"
     },
     {
+      "en": "priority",
+      "ar": "الأولوية",
+      "firstPage": "cpu-sched-mlfq--index",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "priority boost",
+      "ar": "رفع الأولوية",
+      "firstPage": "cpu-sched-mlfq--index",
+      "firstSection": "8.3"
+    },
+    {
       "en": "privileged mode",
       "ar": "نمط امتياز",
       "firstPage": "cpu-mechanisms--index",
@@ -650,6 +668,12 @@
       "ar": "الحماية",
       "firstPage": "intro--index",
       "firstSection": "2.5"
+    },
+    {
+      "en": "queue",
+      "ar": "الطابور",
+      "firstPage": "cpu-sched-mlfq--index",
+      "firstSection": "8.1"
     },
     {
       "en": "random seed",
