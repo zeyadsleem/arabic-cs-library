@@ -64,3 +64,68 @@ test('a heading inside a fence is still not structure', () => {
   assert.equal(json.courses[0].headings, 0);
   assert.equal(json.courses[0].violations, 0);
 });
+
+function gitFixture(files) {
+  const root = fixture(files);
+  const git = (...args) => spawnSync('git', args, { cwd: root, encoding: 'utf8' });
+  git('init', '-q');
+  git('config', 'user.email', 'test@example.com');
+  git('config', 'user.name', 'Test');
+  git('add', '-A');
+  git('commit', '-q', '-m', 'base');
+  return root;
+}
+
+function runAgainst(root, ref) {
+  const out = spawnSync(process.execPath, [script, '--root', root, '--json', '--against', ref], {
+    cwd: root,
+    encoding: 'utf8',
+  });
+  return { status: out.status, json: JSON.parse(out.stdout) };
+}
+
+test('an HTML heading clipped behind its English is caught, paired by id', () => {
+  const root = gitFixture({
+    'content/demo/a.md':
+      '---\ntitle: "Demo page (صفحة العرض)"\n---\n\n<h2 id="resources">الموارد والتفاصيل</h2>\n',
+  });
+  fs.writeFileSync(
+    path.join(root, 'content/demo/a.md'),
+    '---\ntitle: "Demo page (صفحة العرض)"\n---\n\n<h2 id="resources">Resources (الموارد)</h2>\n',
+  );
+  const { json } = runAgainst(root, 'HEAD');
+  const course = json.courses[0];
+  assert.equal(course.clippedArabic, 1, 'the Arabic lost its second half');
+});
+
+test('a frontmatter title clipped behind its English is caught', () => {
+  const root = gitFixture({
+    'content/demo/a.md': '---\ntitle: "عنوان عربي طويل"\n---\n\n## Topics (الموضوعات)\n',
+  });
+  fs.writeFileSync(
+    path.join(root, 'content/demo/a.md'),
+    '---\ntitle: "Long Arabic title (عنوان)"\n---\n\n## Topics (الموضوعات)\n',
+  );
+  const { json } = runAgainst(root, 'HEAD');
+  assert.equal(json.courses[0].clippedArabic, 1);
+  assert.equal(json.courses[0].noLatinTitles, 0, 'English-first, so the shape check passes');
+});
+
+test('an HTML heading whose text wraps onto a second line is one heading', () => {
+  const root = fixture({
+    'content/demo/a.md':
+      '---\ntitle: "Demo page (صفحة)"\n---\n\n<h2 id="resources">Resources\n(الموارد)</h2>\n',
+  });
+  const { json } = run(root);
+  assert.equal(json.courses[0].headings, 1);
+  assert.equal(json.courses[0].noLatin, 0);
+});
+
+test('an unchanged page reports no clipping against its own base', () => {
+  const root = gitFixture({
+    'content/demo/a.md':
+      '---\ntitle: "Demo page (صفحة)"\n---\n\n<h2 id="resources">Resources (الموارد)</h2>\n',
+  });
+  const { json } = runAgainst(root, 'HEAD');
+  assert.equal(json.courses[0].violations, 0);
+});
