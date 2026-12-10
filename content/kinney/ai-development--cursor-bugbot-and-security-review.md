@@ -4,13 +4,13 @@ lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-bugbot-and-security-review"
 ---
 
-يضيف [Cursor Bugbot](https://cursor.com/docs/bugbot) و[وكلاء الأمان في Cursor](https://cursor.com/docs/security-agent) أسطح مراجعة آلية حول تغييرات الشيفرة. وهي مفيدة لأنها تنظر إلى الفرق بعينين مختلفتين. لكنها ليست بديلًا عن الملكية.
+يضيف [Cursor Bugbot](https://cursor.com/docs/bugbot) و[Cursor Security Agents](https://cursor.com/docs/security-agent) **automated review surfaces (أسطح مراجعة آلية)** حول **code changes (تغييرات الشيفرة)**. وهي مفيدة لأنها تنظر إلى الـ diff بـ**different set of eyes (عينين مختلفتين)**. لكنها ليست بديلًا عن **ownership (الملكية)**.
 
 ## Bugbot
 
-يراجع Bugbot التغييرات ويشير إلى العيوب المحتملة. استخدمه كمراجع ثانٍ لطلبات السحب، خصوصًا عندما يمسّ تغيير حالات حافة أو معالجة أخطاء أو سلوكًا بين الملفات.
+يراجع Bugbot الـ changes ويشير إلى **likely defects (العيوب المحتملة)**. استخدمه كـ**second reviewer (مراجع ثانٍ)** لـ**pull requests (طلبات السحب)**، خصوصًا عندما يمسّ **change (تغيير)** **edge cases (حالات حافة)** أو **error handling (معالجة أخطاء)** أو **cross-file behavior (سلوكًا بين الملفات)**.
 
-المتابعة الجيدة مع Bugbot تطلب دليلًا:
+**Bugbot follow-up (المتابعة مع Bugbot)** الجيدة تطلب **evidence (دليلًا)**:
 
 ```
 For each Bugbot finding, verify whether the issue is real by reading the changed
@@ -18,11 +18,11 @@ code and the closest tests. Fix only confirmed issues. If a finding is invalid,
 explain why with file references.
 ```
 
-لا تقبل نتيجة روبوت بشكل أعمى. ولا تتجاهلها بشكل أعمى أيضًا.
+لا تقبل **bot finding (نتيجة روبوت)** بشكل أعمى. ولا تتجاهلها بشكل أعمى أيضًا.
 
-## المراجعة الأمنية
+## Security review (المراجعة الأمنية)
 
-يركّز وكلاء الأمان على المخاطر: الأسرار، والتفويض، والحقن، وسطح الاعتماديات، والأوامر الخطيرة، وما شابه. وهم أكثر قيمة عندما يسمّي الطلب نموذج التهديد:
+يركّز Security Agents على **risk (المخاطر)**: **secrets (الأسرار)**، و**authorization (التفويض)**، و**injection (الحقن)**، و**dependency surface (سطح الاعتماديات)**، و**dangerous commands (الأوامر الخطيرة)**، وما شابه. وهم أكثر قيمة عندما يسمّي الـ prompt **threat model (نموذج التهديد)**:
 
 ```
 Review this pull request for authorization bypasses and secret exposure.
@@ -30,10 +30,10 @@ Ignore style issues. Cite exact files and propose the smallest fix for confirmed
 security issues.
 ```
 
-## الأمان و MCP
+## Security and MCP (الأمان و MCP)
 
-يمكن أن تكشف خوادم MCP أدوات وبيانات قوية. وينبغي أن يعامل وكيل المراجعة تهيئة MCP كجزء من سطح التطبيق، لا كزينة للمحرّر. ابحث عن خوادم غير موثوقة، وصلاحيات واسعة، وتسرّبات متغيّرات البيئة، وأدوات تستطيع الكتابة إلى أنظمة خارجية.
+يمكن أن تكشف **MCP servers (خوادم MCP)** أدوات وبيانات قوية. وينبغي أن يعامل **review agent (وكيل المراجعة)** **MCP configuration (تهيئة MCP)** كجزء من **application surface (سطح التطبيق)**، لا كزينة للمحرّر. ابحث عن **untrusted servers (خوادم غير موثوقة)**، و**broad permissions (صلاحيات واسعة)**، و**environment variable leaks (تسرّبات متغيّرات البيئة)**، وأدوات تستطيع الكتابة إلى **external systems (أنظمة خارجية)**.
 
-## انضباط الدمج
+## Merge discipline (انضباط الدمج)
 
-مخرَج المراجعة الآلية مُدخَل. ويبقى قرار الدمج لإنسان. وقبل الدمج، تأكد من حلّ الملاحظات، ونجاح الاختبارات، وأن الفرق النهائي مفهوم دون محادثة الروبوت.
+**Automated review output (مخرَج المراجعة الآلية)** هو **input (مُدخَل)**. ويبقى **merge decision (قرار الدمج)** لإنسان. وقبل الدمج، تأكد من حلّ **findings (الملاحظات)**، ونجاح **tests (الاختبارات)**، وأن **final diff (الفرق النهائي)** مفهوم دون **bot conversation (محادثة الروبوت)**.

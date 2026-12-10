@@ -4,32 +4,32 @@ lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-session-management"
 ---
 
-جلسات [Claude Code](https://code.claude.com/docs/en/overview) هي ذاكرة عمل زائد حالة الأدوات. عاملها كمفيدة لكن مؤقتة. فالمعرفة الدائمة بالمشروع تنتمي إلى ملفات مثل `CLAUDE.md` و`.claude/rules/*.md` والمهارات والاختبارات والسكربتات.
+جلسات [Claude Code](https://code.claude.com/docs/en/overview) هي **working memory (ذاكرة عمل)** زائد **tool state (حالة الأدوات)**. عاملها كمفيدة لكن مؤقتة. فـ**durable project knowledge (المعرفة الدائمة بالمشروع)** تنتمي إلى ملفات مثل `CLAUDE.md` و`.claude/rules/*.md` والـ skills والـ tests والـ scripts.
 
-## ابدأ بالاستكشاف
+## Start with orientation (ابدأ بالاستكشاف)
 
-لمستودع جديد، ابدأ بطلب للقراءة فقط:
+لـrepository جديد، ابدأ بـ**read-only request (طلب للقراءة فقط)**:
 
 ```
 Read this repository and summarize the build, test, lint, and release commands.
 Do not edit files. Cite the files you used.
 ```
 
-يمنحك ذلك إشارة سريعة إلى ما إذا كان Claude يفهم شكل المشروع. وإذا اختلق أوامر، فأصلح السياق قبل أن تطلب منه تغيير الشيفرة.
+يمنحك ذلك **quick signal (إشارة سريعة)** إلى ما إذا كان Claude يفهم **project shape (شكل المشروع)**. وإذا اختلق أوامر، فأصلح الـ context قبل أن تطلب منه تغيير الشيفرة.
 
-## أبقِ الجلسات محدودة
+## Keep sessions bounded (أبقِ الجلسات محدودة)
 
-تتراكم الافتراضات في الجلسات الطويلة. وعندما تتغيّر المهمة، ابدأ جلسة جديدة أو اضغطها عن قصد. فالجلسة الجيدة لها هدف واحد ومسار تحقق واحد وفرق نهائي واحد.
+تتراكم **assumptions (الافتراضات)** في **long sessions (الجلسات الطويلة)**. وعندما تتغيّر الـ task، ابدأ **new session (جلسة جديدة)** أو **compact (اضغطها)** عن قصد. فـ**good session (الجلسة الجيدة)** لها **one goal (هدف واحد)** و**one verification path (مسار تحقق واحد)** و**one final diff (فرق نهائي واحد)**.
 
-استخدم المتابعة عندما تكون داخل الهدف نفسه. وابدأ من جديد عندما تغيّر الأهداف، أو تراجع شيفرة غير ذات صلة، أو تنتقل بين المستودعات.
+استخدم **continuation (المتابعة)** عندما تكون داخل الهدف نفسه. وابدأ من جديد عندما تغيّر الأهداف، أو تراجع **unrelated code (شيفرة غير ذات صلة)**، أو تنتقل بين **repositories (المستودعات)**.
 
-## الأسطح
+## Surfaces (الأسطح)
 
-Claude Code متاح في أماكن أكثر من الطرفية: تكاملات بيئات التطوير، وسطح المكتب، والويب، وسير عمل التحكم عن بعد، وأسطح الأتمتة. والمبدأ نفسه ينطبق في كل مكان: قد تساعدك الجلسة في العمل، لكن ملفات المستودع يجب أن تبقى مصدر الحقيقة.
+Claude Code متاح في أماكن أكثر من الـ terminal: **IDE integrations (تكاملات بيئات التطوير)**، و**desktop (سطح المكتب)**، و**web (الويب)**، و**remote control workflows (سير عمل التحكم عن بعد)**، و**automation surfaces (أسطح الأتمتة)**. والـ **principle (المبدأ)** نفسه ينطبق في كل مكان: قد تساعدك الجلسة في العمل، لكن ملفات الـ repository يجب أن تبقى **source of truth (مصدر الحقيقة)**.
 
-## تسليم الجلسة {#session-handoff}
+## Session handoff (تسليم الجلسة) {#session-handoff}
 
-عندما تسلّم عملًا بين Claude Code وأداة أخرى، لخّص حالة نظام الملفات لا المحادثة:
+عندما تسلّم عملًا بين Claude Code وأداة أخرى، لخّص **filesystem state (حالة نظام الملفات)** لا المحادثة:
 
 ```bash
 git status --short
@@ -37,4 +37,4 @@ git diff --stat
 git diff
 ```
 
-ينبغي أن تستطيع الأداة التالية المتابعة من الفرع والاختبارات والملفات. وإذا احتاجت إلى نصّ المحادثة لفهم الصحة، فالعمل غير مُحزَّم جيدًا بعد.
+ينبغي أن تستطيع **next tool (الأداة التالية)** المتابعة من الفرع والـ tests والـ files. وإذا احتاجت إلى **chat transcript (نصّ المحادثة)** لفهم الـ correctness، فالعمل غير **packaged (مُحزَّم)** جيدًا بعد.

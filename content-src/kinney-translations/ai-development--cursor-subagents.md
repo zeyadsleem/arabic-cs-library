@@ -2,23 +2,23 @@
 title: "وكلاء Cursor الفرعيون"
 ---
 
-[الوكلاء الفرعيون في Cursor](https://cursor.com/docs/subagents) وكلاء متخصصون لهم سياقهم الخاص. ويستطيعون العمل في المحرّر وواجهة سطر الأوامر ووكلاء السحابة.
+[Cursor subagents](https://cursor.com/docs/subagents) **specialized agents (وكلاء متخصصون)** لهم **own context (سياقهم الخاص)**. ويستطيعون العمل في المحرّر وواجهة سطر الأوامر و**Cloud Agents (وكلاء السحابة)**.
 
-القيمة في العزل. يستطيع وكيل فرعي فحص شاغل واحد بعمق دون أن يلوّث سياق الوكيل الرئيسي بكل تفصيل وسيط.
+القيمة في **isolation (العزل)**. يستطيع **subagent (وكيل فرعي)** فحص **one concern (شاغل واحد)** بعمق دون أن يلوّث سياق **main agent (الوكيل الرئيسي)** بكل **intermediate detail (تفصيل وسيط)**.
 
-## الوكلاء الفرعيون المدمجون
+## Built-in subagents (الوكلاء الفرعيون المدمجون)
 
-يتضمن Cursor وكلاء فرعيين مدمجين مثل Explore و Bash و Browser. وهم مفيدون للمهام المحدودة:
+يتضمن Cursor **built-in subagents (وكلاء فرعيين مدمجين)** مثل Explore و Bash و Browser. وهم مفيدون لـ**bounded tasks (المهام المحدودة)**:
 
-- Explore: فحص مستودع أو فضاء تصميم.
-- Bash: تشغيل تحقيق كثيف الطرفية.
+- Explore: فحص repository أو **design space (فضاء تصميم)**.
+- Bash: تشغيل **terminal-heavy investigation (تحقيق كثيف الطرفية)**.
 - Browser: فحص سلوك الويب أو التطبيق.
 
-استخدمهم عندما يطابق شكل المهمة الأداة. لا تجزّأ العمل فقط لكي يبدو الطلب متطورًا.
+استخدمهم عندما يطابق **task shape (شكل المهمة)** الأداة. لا تجزّأ العمل فقط لكي يبدو الـ prompt **sophisticated (متطورًا)**.
 
-## الوكلاء الفرعيون المخصّصون
+## Custom subagents (الوكلاء الفرعيون المخصّصون)
 
-يسكن الوكلاء الفرعيون المخصّصون في `.cursor/agents/`:
+يسكن **custom subagents (الوكلاء الفرعيون المخصّصون)** في `.cursor/agents/`:
 
 ```markdown
 ---
@@ -32,18 +32,18 @@ Inspect the changed files and closest tests. Report missing coverage with file
 references. Do not edit files.
 ```
 
-يدعم Cursor أيضًا تعريفات وكلاء متوافقة من `.claude/agents` و`.codex/agents`، وهو مفيد في المستودعات المختلطة الوكلاء.
+يدعم Cursor أيضًا **compatible agent definitions (تعريفات وكلاء متوافقة)** من `.claude/agents` و`.codex/agents`، وهو مفيد في **mixed-agent repositories (المستودعات المختلطة الوكلاء)**.
 
-## العمل الأمامي والخلفي
+## Foreground and background work (العمل الأمامي والخلفي)
 
-يمنع الوكيل الفرعي الأمامي المهمة الرئيسية حتى يعيد. ويستطيع الوكيل الفرعي في الخلفية المواصلة بينما يتقدّم الوكيل الرئيسي. والعمل في الخلفية مفيد للبحث المستقل، لكنه يحتاج صيغة إعادة حادة:
+يمنع الـ **foreground subagent (الوكيل الفرعي الأمامي)** الـ **main task (المهمة الرئيسية)** حتى يعيد. ويستطيع الـ **background subagent (الوكيل الفرعي في الخلفية)** المواصلة بينما يتقدّم الـ main agent. والعمل في الخلفية مفيد لـ**independent research (البحث المستقل)**، لكنه يحتاج **crisp return format (صيغة إعادة حادة)**:
 
 ```
 Return only: findings, file references, and whether the main task should stop.
 ```
 
-دون عقد إعادة، كثيرًا ما ينشئ العمل المتوازٍ سياقًا أكثر مما ينشئ قيمة.
+دون **return contract (عقد إعادة)**، كثيرًا ما ينشئ **parallel work (العمل المتوازٍ)** سياقًا أكثر مما ينشئ قيمة.
 
-## متى لا تستخدم وكيلًا فرعيًا
+## When not to use a subagent (متى لا تستخدم وكيلًا فرعيًا)
 
-لا تستخدم الوكلاء الفرعيين للتعديلات الصغيرة أو إصلاحات الملف الواحد أو المهام التي يحتاج فيها مطوّر واحد إلى إبقاء النموذج الذهني كله أمامه. فالوكلاء الفرعيون وسيلة لتخفيف ضغط السياق، لا وسيلة للتهرب من التفكير.
+لا تستخدم الـ subagents لـ**tiny edits (التعديلات الصغيرة)** أو **single-file fixes (إصلاحات الملف الواحد)** أو المهام التي يحتاج فيها **one developer (مطوّر واحد)** إلى إبقاء **whole mental model (النموذج الذهني كله)** أمامه. فالـ subagents وسيلة لـ**reducing context pressure (تخفيف ضغط السياق)**، لا وسيلة للتهرّب من التفكير.

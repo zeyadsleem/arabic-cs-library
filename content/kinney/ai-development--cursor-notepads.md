@@ -4,32 +4,32 @@ lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-notepads"
 ---
 
-أُهملت [دفاتر Cursor](https://forum.cursor.com/t/deprecating-notepads-in-cursor/138305) من Cursor في 2025. لا تُدخل الدفاتر في سير عمل حالي. وإذا وجدت واحدًا في دورة أقدم أو عملية فريق أو إعداد شخصي، فرحّل المحتوى إلى مصدر دائم يطابق طريقة استخدام المعلومة.
+أُهملت [Cursor Notepads](https://forum.cursor.com/t/deprecating-notepads-in-cursor/138305) من Cursor في 2025. لا تُدخل الـ **Notepads (الدفاتر)** في workflow حالي. وإذا وجدت واحدًا في دورة أقدم أو **team process (عملية فريق)** أو **personal setup (إعداد شخصي)**، فرحّل المحتوى إلى **durable source (مصدر دائم)** يطابق طريقة استخدام المعلومة.
 
-تُبقي هذه الصفحة المسار القديم حيًّا لأن الروابط الخارجية قد لا تزال تشير هنا. والدرس الحالي هو الترحيل، لا الاستخدام.
+تُبقي هذه الصفحة **old route (المسار القديم)** حيًّا لأن **external links (الروابط الخارجية)** قد لا تزال تشير هنا. والدرس الحالي هو **migration (الترحيل)**، لا الاستخدام.
 
-## أين ينبغي أن يذهب محتوى الدفتر الآن
+## Where notepad content should go now (أين ينبغي أن يذهب محتوى الدفتر الآن)
 
-استخدم هذا التعيين:
+استخدم هذا **mapping (التعيين)**:
 
-- الإرشاد السلوكي المتكرر يصير قاعدة مشروع في `.cursor/rules/*.mdc`.
-- سير العمل متعدد الخطوات يصير مهارة في `.cursor/skills/<name>/SKILL.md`.
-- التفضيلات الشخصية التي لا ينبغي أن تسكن في المستودع تصير ذكريات Cursor أو قواعد مستخدم.
-- الشروح الطويلة وملاحظات المعمارية ومواد الإعداد تصير ملفات Markdown عادية في المستودع.
-- سياسة الفريق بأكملها تنتمي إلى قواعد الفريق أو توثيق مملوك للمستودع.
+- **Repeated behavioral guidance (الإرشاد السلوكي المتكرر)** يصير **Project Rule (قاعدة مشروع)** في `.cursor/rules/*.mdc`.
+- **Multi-step workflows (سير العمل متعدد الخطوات)** يصير **Skill (مهارة)** في `.cursor/skills/<name>/SKILL.md`.
+- **Personal preferences (التفضيلات الشخصية)** التي لا ينبغي أن تسكن في الـ repository تصير **Cursor Memories (ذكريات Cursor)** أو **User Rules (قواعد مستخدم)**.
+- **Long explanations (الشروح الطويلة)** و**architecture notes (ملاحظات المعمارية)** و**onboarding material (مواد الإعداد)** تصير ملفات Markdown عادية في الـ repository.
+- **Team-wide policy (سياسة الفريق بأكملها)** تنتمي إلى **Team Rules (قواعد الفريق)** أو **repository-owned documentation (توثيق مملوك للمستودع)**.
 
-العادة القديمة كانت «احزم كل ما أحتاجه لاحقًا». والعادة الحالية ينبغي أن تكون «ضع المعلومة حيث تكون الملكية والمراجعة واضحتين».
+الـ **old habit (العادة القديمة)** كانت «احزم كل ما أحتاجه لاحقًا». والـ **current habit (العادة الحالية)** ينبغي أن تكون «ضع المعلومة حيث تكون **ownership (الملكية)** والـ **review (المراجعة)** واضحتين».
 
-## مثال ترحيل
+## Migration example (مثال ترحيل)
 
-قد يحتوي دفتر قديم على هذا:
+قد يحتوي **old Notepad (دفتر قديم)** على هذا:
 
 ```
 When editing API routes, use zod validation, return typed errors, update tests,
 and run bun test:unit.
 ```
 
-ينبغي أن يصير قاعدة مشروع مُنطَّقة:
+ينبغي أن يصير **scoped project rule (قاعدة مشروع مُنطَّقة)**:
 
 ```markdown
 ---
@@ -44,8 +44,8 @@ typed error shape, update the closest regression test, and run the targeted unit
 test command before reporting completion.
 ```
 
-وإذا تضمّن الدفتر أيضًا قائمة تحقق للإصدار، فانقل تلك القائمة إلى مهارة بدلًا من إطالة القاعدة.
+وإذا تضمّن الـ Notepad أيضًا **release checklist (قائمة تحقق للإصدار)**، فانقل تلك القائمة إلى skill بدلًا من إطالة الـ rule.
 
-## ما لا يجب ترحيله
+## What not to migrate (ما لا يجب ترحيله)
 
-لا تحافظ على محتوى دفتر بائد لمجرد أنه كان موجودًا. احذف الطلبات المؤقتة، وتوصيات النماذج القديمة، والتوثيق المنسوخ، والملاحظات التي لم تعد تطابق المستودع. فترحيل السياق السيّئ يمنحه مجلدًا جديدًا فقط.
+لا تحافظ على **stale Notepad content (محتوى دفتر بائد)** لمجرد أنه كان موجودًا. احذف **temporary prompts (الطلبات المؤقتة)**، و**old model recommendations (توصيات النماذج القديمة)**، والـ **copied documentation (التوثيق المنسوخ)**، والملاحظات التي لم تعد تطابق الـ repository. فترحيل **bad context (السياق السيّئ)** يمنحه مجلدًا جديدًا فقط.
