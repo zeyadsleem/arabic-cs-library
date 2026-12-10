@@ -4,7 +4,7 @@ title: "استنتاج الأنواع"
 
 لعلّك لاحظت أن TypeScript ذكي إلى حدّ كبير في استنتاج الأنواع من تلقاء نفسه. لكن متى تتركه يعمل سحره، ومتى تكون صريحًا؟ فلنتقن فنّ استنتاج الأنواع لنكتب شيفرة React أنظف وأقلّ تكرارًا.
 
-## القاعدة الذهبية
+## The golden rule (القاعدة الذهبية)
 
 الأمر المهمّ في استنتاج الأنواع هو: **كن صريحًا عند الحدود، ضمنيًّا في التنفيذ**. وماذا يعني ذلك؟ لنرَ ذلك في العمل:
 
@@ -28,11 +28,11 @@ const MyComponent = () => {
 };
 ```
 
-## عندما يكون TypeScript على علم
+## When TypeScript already knows (عندما يكون TypeScript على علم)
 
 يتفاجأ TypeScript بمدى قدرته على استنتاع الأمور من السياق. وإليك المواقف التي يمكنك الوثوق بالاستنتاج فيها:
 
-### تهيئة المتغيّرات
+### Variable initialization (تهيئة المتغيّرات)
 
 ```typescript
 // TypeScript infers these perfectly
@@ -47,7 +47,7 @@ const doubled = items.map((x) => x * 2); // number[]
 const names = users.map((u) => u.name); // string[]
 ```
 
-### أنواع إرجاع الدوال (في بعض الأحيان)
+### Function return types (أنواع إرجاع الدوال (في بعض الأحيان))
 
 ```typescript
 // Return type is inferred from implementation
@@ -63,7 +63,7 @@ const Button = ({ onClick, children }: ButtonProps) => {
 };
 ```
 
-### توابع المصفوفات والدوال التمريرية
+### Array methods and callbacks (توابع المصفوفات والدوال التمريرية)
 
 ```typescript
 const numbers = [1, 2, 3, 4, 5];
@@ -83,11 +83,11 @@ const names = users.map((user) => user.name); // string[]
 const adults = users.filter((user) => user.age >= 18); // same type as users
 ```
 
-## متى تكون صريحًا
+## When to be explicit (متى تكون صريحًا)
 
 الآن لنتحدّث عن المواقف التي ينبغي أن تكتب فيها الأنواع صراحةً:
 
-### معاملات الدوال
+### Function parameters (معاملات الدوال)
 
 ```typescript
 // ❌ This won't work - parameters need types
@@ -102,7 +102,7 @@ function greet(name: string) {
 }
 ```
 
-### خصائص المكوّنات
+### Component props (خصائص المكوّنات)
 
 ```typescript
 // ❌ Don't rely on inference for props
@@ -121,7 +121,7 @@ const Button = ({ onClick, children }: ButtonProps) => {
 };
 ```
 
-### المصفوفات والكائنات الفارغة
+### Empty arrays and objects (المصفوفات والكائنات الفارغة)
 
 ```typescript
 // ❌ TypeScript can't know what you'll put in here
@@ -138,7 +138,7 @@ items.push(123); // Error!
 const cache: Record<string, User> = {};
 ```
 
-### عندما تريد تقييد الأنواع
+### When you want to constrain (عندما تريد تقييد الأنواع)
 
 ```typescript
 // You want to ensure this can only be specific values
@@ -154,9 +154,9 @@ const status: Status = 'pending'; // Status
 const status2: Status = 'complete'; // Error!
 ```
 
-## أنماط الاستنتاج المتقدّمة
+## Advanced inference patterns (أنماط الاستنتاج المتقدّمة)
 
-### تأكيدات const
+### const assertions (تأكيدات const)
 
 أحيانًا تريد من TypeScript أن يكون أكثر تحديدًا:
 
@@ -180,7 +180,7 @@ const colors = ['red', 'green', 'blue'] as const;
 // Type: readonly ['red', 'green', 'blue']
 ```
 
-### الكتابة السياقية (contextual typing)
+### Contextual typing (الكتابة السياقية (contextual typing))
 
 يستخدم TypeScript السياق لاستنتاج الأنواع في مواقف كثيرة:
 
@@ -200,7 +200,7 @@ const colors = ['red', 'green', 'blue'] as const;
 });
 ```
 
-### استنتاج الأنواع العامة
+### Generic inference (استنتاج الأنواع العامة)
 
 TypeScript متفوق في استنتاج الأنواع العامة:
 
@@ -220,9 +220,9 @@ const [user, setUser] = useState<User | null>(null);
 const [count, setCount] = useState(0); // Generic inferred as number
 ```
 
-## الاستنتاج الخاص بـ React
+## Inference in React (الاستنتاج الخاص بـ React)
 
-### استنتاج `useState`
+### `useState` inference (استنتاج `useState`)
 
 ```typescript
 // TypeScript infers from initial value
@@ -237,7 +237,7 @@ const [user, setUser] = useState({
 }); // { id: number; name: string }
 ```
 
-### استنتاج `useReducer`
+### `useReducer` inference (استنتاج `useReducer`)
 
 ```typescript
 // TypeScript infers a lot from your reducer
@@ -256,7 +256,7 @@ const reducer = (state: State, action: Action) => {
 const [state, dispatch] = useReducer(reducer, { count: 0 });
 ```
 
-### استنتاج معالِج الأحداث
+### Event handler inference (استنتاج معالِج الأحداث)
 
 ```typescript
 const Form = () => {
@@ -281,7 +281,7 @@ const Form = () => {
 };
 ```
 
-## الاستنتاج عبر تدفّق التحكم
+## Inference through control flow (الاستنتاج عبر تدفّق التحكم)
 
 يصبح TypeScript أذكى كلّما ضيّقَت أنماطك:
 
@@ -302,7 +302,7 @@ function processValue(value: string | number | null) {
 }
 ```
 
-## التفكيك والاستنتاج
+## Destructuring and inference (التفكيك والاستنتاج)
 
 ```typescript
 // TypeScript infers through destructuring
@@ -319,7 +319,7 @@ const [first, second] = [1, 2, 3]; // both are number
 const [str, num] = ['hello', 42]; // str is string, num is number
 ```
 
-## معامل satisfies
+## The satisfies operator (معامل satisfies)
 
 قدّم TypeScript 4.9 المعامل `satisfies` لتحسين الاستنتاج مع القيود:
 
@@ -339,9 +339,9 @@ const config = {
 config.port.toFixed(); // Works! port is number
 ```
 
-## أخطاء الاستنتاج الشائعة
+## Common inference bugs (أخطاء الاستنتاج الشائعة)
 
-### التوسيع (widening)
+### Widening (التوسيع (widening))
 
 ```typescript
 // TypeScript widens types by default
@@ -355,7 +355,7 @@ const status = 'pending'; // 'pending'
 let status: 'pending' | 'complete' = 'pending';
 ```
 
-### استنتاج خصائص الكائنات
+### Object property inference (استنتاج خصائص الكائنات)
 
 ```typescript
 // Properties are widened
@@ -373,7 +373,7 @@ const config = {
 // Type: { readonly retries: 3; readonly timeout: 1000 }
 ```
 
-### مشكلات أنواع إرجاع الدوال
+### Return type problems (مشكلات أنواع إرجاع الدوال)
 
 ```typescript
 // Sometimes you need explicit return types
@@ -393,9 +393,9 @@ function createUser(name: string): User {
 }
 ```
 
-## أفضل الممارسات في React
+## Best practices in React (أفضل الممارسات في React)
 
-### دع الخُطّافات تستنتج متى أمكن
+### Let hooks infer (دع الخُطّافات تستنتج متى أمكن)
 
 ```typescript
 // ✅ Good - let TypeScript infer
@@ -409,7 +409,7 @@ const mounted = useRef<boolean>(false);
 const id: string = useId();
 ```
 
-### كن صريحًا عند حدود المكوّنات
+### Be explicit at boundaries (كن صريحًا عند حدود المكوّنات)
 
 ```typescript
 // ✅ Always type props
@@ -432,7 +432,7 @@ const Card = ({ title, description }: CardProps) => {
 };
 ```
 
-### استخدم الاستنتاج لمعالِجات الأحداث
+### Infer handler types (استخدم الاستنتاج لمعالِجات الأحداث)
 
 ```typescript
 const SearchForm = () => {
@@ -456,7 +456,7 @@ const SearchForm = () => {
 };
 ```
 
-## اعتبارات الأداء
+## Performance considerations (اعتبارات الأداء)
 
 لا يؤثّر استنتاج الأنواع في أداء وقت التشغيل، لكنه قد يؤثّر في سرعة تصريف TypeScript:
 
@@ -499,7 +499,7 @@ const UserList = ({
 };
 ```
 
-## مثال من العالم الحقيقي
+## A real example (مثال من العالم الحقيقي)
 
 لنجمع كل ذلك معًا في مكوّن حقيقي:
 
@@ -579,9 +579,9 @@ const TaskList = ({ initialTasks = [], onTaskComplete }: TaskListProps) => {
 };
 ```
 
-## خلاصة الإرشادات
+## Guidance summary (خلاصة الإرشادات)
 
-### متى تدع TypeScript يستنتج:
+### When to let TypeScript infer (متى تدع TypeScript يستنتج:)
 
 1. تهيئة المتغيّرات بقيم
 2. أنواع إرجاع الدوال البسيطة
@@ -590,7 +590,7 @@ const TaskList = ({ initialTasks = [], onTaskComplete }: TaskListProps) => {
 5. معاملات الأنواع العامة ذات السياق الواضح
 6. القيم المحسوبة والتحويلات
 
-### متى تكون صريحًا:
+### When to be explicit (متى تكون صريحًا:)
 
 1. معاملات الدوال
 2. خصائص المكوّنات
@@ -600,7 +600,7 @@ const TaskList = ({ initialTasks = [], onTaskComplete }: TaskListProps) => {
 6. أنواع الإرجاع المعقّدة
 7. حين يكون الاستنتاج `any`
 
-## التوازن
+## The balance (التوازن)
 
 المفتاح هو إيجاد التوازن الصحيح. فالإفراط في شروح الأنواع يجعل شيفرتك مطوّلة وأصعب في القراءة، والإفراط في نقصها يفقدك سلامة الأنواع. فاتّبع هذه المبادئ:
 

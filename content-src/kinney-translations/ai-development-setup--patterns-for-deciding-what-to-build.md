@@ -6,7 +6,7 @@ title: "تقرير ما تبنيه"
 
 وكل نمط يجيب عن سؤال مختلف: كيف ينبغي أن يمضي التغيير، وما الذي تريده فعلًا، وأين العلّة قبل أن يسأل أحد كيف يصلحها.
 
-## البحث، ثم التخطيط، ثم التنفيذ
+## Research, plan, implement (البحث، ثم التخطيط، ثم التنفيذ)
 
 **ما هو:** ثلاث مراحل، كل واحدة تنتج مخرَجًا مكتوبًا. ابحث في الشيفرة دون تغييرها، واكتب خطة بالملفات والفحوص الدقيقة، ثم نفّذ مرحلة واحدة في كل مرة وفق الخطة.
 
@@ -18,7 +18,7 @@ title: "تقرير ما تبنيه"
 
 و[مهارة كاتب الخطة](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#plan-writer) تشغّل المرحلتين الأولى والثانية وتتوقف لمراجعتك بعد كل واحدة. وللبحث، تغطي [بعض الكشّافة](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#scout) التي تعمل على التوازي الشيفرة، وتغطي [مهارة ملف التذكرة](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#ticket-dossier) كل ما حولها: محادثات Slack، والاجتماع الذي قُرّر فيه، والتذكرة التي يكرّرها. وقبل أن توافق على الخطة، اجعل [مهندسًا مبتدئًا](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#junior-engineer) يقرؤها باردًا ويسرد كل ما سيضطر إلى تخمينه. وإن كان عكسها مكلفًا، فاسأل [المستشار](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#advisor) أيضًا. وبمجرد الموافقة، يستطيع [المنسّق](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#orchestrator) تسليم كل مرحلة إلى [طاهٍ في الخط](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#line-cook) والمضي فقط عندما يقول [حَكَم](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#referee) إن المرحلة انتهت.
 
-## المقابلة حتى المواصفة
+## Interview to spec (المقابلة حتى المواصفة)
 
 **ما هو:** قبل تخطيط أي شيء، اجعل الوكيل يقابلّك حتى تُجاب الأسئلة الصعبة. فيكتب مواصفة قائمة بذاتها، وتنفّذها أنت في جلسة جديدة.
 
@@ -30,7 +30,7 @@ title: "تقرير ما تبنيه"
 
 و[مهارة المقابلة حتى المواصفة](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#interview-to-spec) تحزم ذلك. شغّل [مهارة ملف التذكرة](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#ticket-dossier) أولًا، حتى لا تسألك المقابلة أشياء قرّرها فريقك بالفعل. وقبل أن تبدأ الجلسة الجديدة البناء، اجعل [مهندسًا مبتدئًا](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#junior-engineer) يقرأ المواصفة ويبلّغ بأي شيء سيضطر إلى تخمينه.
 
-## تحديد موضع العلّة أولًا
+## Fault localization first (تحديد موضع العلّة أولًا)
 
 **ما هو:** في حالة علّة، عامل السؤال «أين توجد؟» كمخرَج قائم بذاته، يُنجَز قبل أن يكتب أحد رقعة.
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 25 Fuzzing with afl-fuzz (الاختبار العشوائي باستخدام afl-fuzz)
+# 25 Fuzzing with afl-fuzz (الفصل 25: الاختبار العشوائي باستخدام afl-fuzz)
 
 ## 25.1 Overview (نظرة عامة)
 

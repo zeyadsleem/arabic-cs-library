@@ -1,5 +1,5 @@
 ---
-title: افتراضية القوائم (List Virtualization)
+title: "List Virtualization (افتراضية القوائم)"
 lang: ar
 source: https://www.patterns.dev/vanilla/virtual-lists/
 ---
@@ -7,7 +7,7 @@ source: https://www.patterns.dev/vanilla/virtual-lists/
 
 إذا كنت تستخدم React وتحتاج إلى **عرض قائمة كبيرة من البيانات بكفاءة**، فقد تكون على دراية بـ [react-virtualized](https://bvaughn.github.io/react-virtualized/). هذه مكتبة نوافذ أنشأها [Brian Vaughn](https://twitter.com/brian_d_vaughn)، وتعرض العناصر المرئية فقط داخل قائمة قابلة للتمرير. هذا يعني أنك لا تدفع تكلفة عرض آلاف الصفوف مرة واحدة. ويرافق هذا الدليل [فيديو](https://www.youtube.com/embed/QhPn6hLGljU) عن افتراضية القوائم باستخدام react-window.
 
-## كيف تعمل افتراضية القوائم؟
+## How does list virtualization work? (كيف تعمل افتراضية القوائم؟)
 
 
 <ul> تعني «افتراضية» قائمة العناصر **الحفاظ على نافذة** و**تحريك هذه النافذة حول القائمة**. تعمل النوافذ في react-virtualized بطريقتين:
@@ -20,7 +20,7 @@ source: https://www.patterns.dev/vanilla/virtual-lists/
 
 يمكن أن يساعد ذلك في الحفاظ على سرعة عرض القوائم على الأجهزة متوسطة الأدئة ومنخفضة المواصفات. يمكنك جلب عناصر وعرضها أكثر مع تمرير المستخدم، مع تفريغ العناصر السابقة واستبدالها بأخرى جديدة.
 
-## بديل أصغر لـ react-virtualized
+## A smaller alternative to react-virtualized (بديل أصغر لـ react-virtualized)
 
 [react-window](https://react-window.now.sh/) هو إعادة كتابة لـ react-virtualized من المؤلف نفسه، ويهدف إلى أن يكون **أصغر** وأسرع وأكثر [قابلية لإزالة الشيفرة الميتة](https://developers.google.com/web/fundamentals/performance/optimizing-javascript/tree-shaking/).
 
@@ -28,7 +28,7 @@ source: https://www.patterns.dev/vanilla/virtual-lists/
 
 واجهات API في الحزمتين متشابهة، ويميل react-window إلى البساطة عند اختلافهما. تتضمن مكوّنات react-window:
 
-### القائمة
+### List (القائمة)
 
 تعرض القوائم **قائمة نوافذ من العناصر**، أي أن الصفوف المرئية فقط تظهر للمستخدم، مثل [FixedSizeList](https://react-window.now.sh/#/examples/list/fixed-size) و[VariableSizeList](https://react-window.now.sh/#/examples/list/variable-size). تستخدم القوائم Grid داخليًا لعرض الصفوف وتمرير الخصائص إلى الشبكة الداخلية.
 
@@ -69,7 +69,8 @@ class="List"
 {itemsArray.map((item, index) => Row({ index }))}
 </div>
 );
-ReactDOM.render(<Example />, document.getElementById("root"));```
+ReactDOM.render(<Example />, document.getElementById("root"));
+```
 
 **عرض قائمة باستخدام react-window**
 
@@ -96,11 +97,12 @@ width={300}
 {Row}
 </List>
 );
-ReactDOM.render(<Example />, document.getElementById("root"));```
+ReactDOM.render(<Example />, document.getElementById("root"));
+```
 
 يمكنك تجربة `FixedSizeList` على [CodeSandbox](https://codesandbox.io/s/github/bvaughn/react-window/tree/master/website/sandboxes/fixed-size-list-vertical).
 
-### الشبكة
+### Grid (الشبكة)
 
 تعرض Grid **بيانات جدولية** مع افتراضية على المحورين الرأسي والأفقي، مثل [FizedSizeGrid](https://react-window.now.sh/#/examples/grid/fixed-size) و[VariableSizeGid](https://react-window.now.sh/#/examples/grid/variable-size). وتعرض فقط خلايا Grid اللازمة لملء نفسها وفق مواضع التمرير الحالية.
 
@@ -146,11 +148,12 @@ width={300}
 {Cell}
 </Grid>
 );
-ReactDOM.render(<Example />, document.getElementById('root'));```
+ReactDOM.render(<Example />, document.getElementById('root'));
+```
 
 يمكنك أيضًا تجربة `FixedSizeGrid` على [CodeSandbox](https://codesandbox.io/s/github/bvaughn/react-window/tree/master/website/sandboxes/fixed-size-grid).
 
-## أمثلة react-window الأكثر تفصيلًا
+## More in-depth react-window examples (أمثلة react-window الأكثر تفصيلًا)
 
 نفّذ [Scott Taylor](https://github.com/staylor) أداة [Pitchfork music reviews scraper](http://pitchfork.highforthis.com/) مفتوحة المصدر [(المصدر)](https://github.com/staylor/pitchfork-scraper) باستخدام `react-window` و`FixedSizeGrid`. وفيما يلي فيديو للتطبيق أثناء عمله:
 
@@ -187,7 +190,8 @@ ref={ref}
 </InfiniteLoader>
 );
 }
-}```
+}
+```
 
 قد تجد [الالتزام](https://github.com/staylor/pitchfork-scraper/commit/d9bff69e332ad9de8351c67f4848fc7968209eff) الذي نقل التطبيق من `react-virtualized` مفيدًا.
 
@@ -217,7 +221,8 @@ ref={ref}
 </section>
 )}
 </InfiniteLoader>
-);```
+);
+```
 
 ماذا كانت احتياجاتنا أكثر تعقيدًا لحل افتراضية شبكية؟ وجدنا [The Movie Database](https://www.themoviedb.org/) و[تطبيق العرض](https://tmdb-viewer.surge.sh/) الذي استخدم react-virtualized وInfinite Loader في الداخل.
 
@@ -242,9 +247,10 @@ ref={this.infiniteLoaderRef}
 ...
 {({onRowsRendered, registerChild}) => (
 <WindowScroller>
-{({height, scrollTop}) => (```
+{({height, scrollTop}) => (
+```
 
-## ما الذي ينقص react-window؟
+## What’s missing from react-window? (ما الذي ينقص react-window؟)
 
 لا يملك react-window بعد واجهة API الكاملة الخاصة بـ react-virtualized، لذا راجع [وثائق المقارنة](https://github.com/bvaughn/react-window#how-is-react-window-different-from-react-virtualized) إذا كنت تفكر فيه. ما الذي ينقص؟
 
@@ -254,13 +260,13 @@ ref={this.infiniteLoaderRef}
 
 ومع ذلك، وجدنا react-window كافيًا لمعظم احتياجاتنا بما يوفره افتراضيًا.
 
-## التحسينات في منصة الويب
+## Improvements in the web platform (التحسينات في منصة الويب)
 
 تدعم بعض المتصفحات الحديثة الآن خاصية [CSS content-visibility](https://web.dev/content-visibility/). تتيح `content-visibility:auto` تخطي عرض المحتوى خارج الشاشة ورسمه حتى الحاجة إليه. إذا كان لديك مستند HTML طويلًا مكلف العرض، فجرّب هذه الخاصية.
 
 لعرض القوائم ذات المحتوى الديناميكي، ما زلت أنصح باستخدام مكتبة مثل react-window. يصعب أن تتغلب نسخة تستخدم `content-visbility:hidden` على نسخة تستخدم `display:none` بشدة أو إزالة عُقد DOM خارج الشاشة كما تفعل مكتبات افتراضية القوائم اليوم.
 
-## قراءة إضافية
+## Further reading (قراءة إضافية)
 
 لمزيد من القراءة عن react-window وreact-virtualized، راجع:
 

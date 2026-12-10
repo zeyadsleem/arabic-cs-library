@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 17 وحلّه: صنف الدائرة"
 ---
 
-# التمرين القصير للمحاضرة 17 (Finger Exercises Lecture 17)
+# Finger Exercises Lecture 17 (التمرين القصير للمحاضرة 17)
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-17-python-classes/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex17_sol.pdf).
 
@@ -14,15 +14,15 @@ title: "تمرين المحاضرة 17 وحلّه: صنف الدائرة"
 
 كانت الأسئلة أدناه مستحقة يوم الأربعاء 9 نوفمبر 2022، الساعة 03:00:00 مساءً.
 
-## 1) السؤال 1 من 1
+## 1) Question 1 of 1 (السؤال 1 من 1)
 
-اكتب **Class (الصنف)** وفق المواصفات أدناه:
+اكتب **class (الصنف)** وفق المواصفات أدناه:
 
 - `__init__`: يهيّئ `self` بنصف القطر `radius`.
 - `get_radius`: يُرجع نصف قطر `self`.
 - `set_radius`: المعامل `radius` عدد؛ يغيّر نصف قطر `self` إلى `radius`.
 - `get_area`: يُرجع مساحة `self` باستخدام `pi = 3.14`.
-- `equal`: المعامل `c` **Object (كائن)** من الصنف `Circle`؛ يُرجع `True` إذا كانت قيمة نصف القطر متساوية في `self` و`c`.
+- `equal`: المعامل `c` **object (كائن)** من الصنف `Circle`؛ يُرجع `True` إذا كانت قيمة نصف القطر متساوية في `self` و`c`.
 - `bigger`: المعامل `c` كائن `Circle`؛ يُرجع `self` أو `c`، أي كائن الدائرة ذي نصف القطر الأكبر.
 
 ```python
@@ -61,7 +61,7 @@ class Circle():
 # your class here
 ```
 
-## إليك الحل الذي كتبناه
+## **Here is the solution we wrote (إليك الحل الذي كتبناه)**
 
 ```python
 class Circle():
@@ -84,6 +84,6 @@ class Circle():
 
 > **ملاحظة المترجم:** لا يعالج الحل المنشور تساوي نصفي القطر داخل `bigger`؛ في هذه الحالة يُرجع Python القيمة `None` ضمنيًا. أُبقي الحل الرسمي دون إضافة فرع جديد. استُعيدت المسافات البادئة من الأصل بدل ترتيب النص المستخرج المشوّه.
 
-## إشعار المصدر الختامي
+## **Closing source notice (إشعار المصدر الختامي)**
 
 MIT OpenCourseWare — <https://ocw.mit.edu>. مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022. لمعلومات الاستشهاد بهذه المواد وشروط الاستخدام: <https://ocw.mit.edu/terms>.

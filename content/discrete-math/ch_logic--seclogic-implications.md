@@ -4,7 +4,7 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html
 ---
 
-## 1.2 Implications (الاستلزامات)
+## 1.2 Implications (القسم 1.2 الاستلزامات)
 
 ### Objectives (الأهداف)
 
@@ -60,7 +60,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html
 
 إن كثيراً مما سنفعله في بقية هذا القسم إنما هو أن نُقنع أنفسنا بأن جدول الصدق هذا منطقي.
 
-#### Preview Activity (نشاط تمهيدي)
+#### Preview Activity (ورقة العمل: نشاط تمهيدي)
 #### 1.
 
 تأمّل العبارة: «إذا لم يأكل تومي البروكلي، فلن يحصل على أي مثلجات.» أيّ من العبارات التالية تعني الشيء ذاته (أي أنها تصدق في المواقف نفسها)؟ اختر كل ما ينطبق.
@@ -109,7 +109,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html
 - لا أشاهد فيلماً إلا إذا أكلت الفشار.
 - طريقة أخرى لقول ذلك هي: «لا أشاهد فيلماً إلا إذا أكلت الفشار.» وهذه مكافئة للعبارة الأصلية.
 
-### Understanding the Truth Table (فهم جدول الصدق)
+### Understanding the Truth Table (قسم فرعي: فهم جدول الصدق)
 
 تتحدد قيمة صدق الاستلزام بقيمتي صدق جزأيه. ويبيّن تعريفنا لشروط صدق الاستلزام أن هناك طريقة واحدة فقط لأن يكون الاستلزام خاطئاً: أن تكون الفرضية صحيحة والنتيجة خاطئة.
 
@@ -158,7 +158,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html
 
 وقد قدّمنا أشكالاً توضّح السطر 1 والسطر 3 والسطر 4 من جدول صدق الاستلزامات ([الشكل 1.2.2](#fig-implication-tt){.ref}). فما الشكل الذي يوضّح السطر 2؟ سيكون شكلاً كان مربعاً ولم يكن مستطيلاً.... وبالطبع لا يمكننا إيجاد مثل هذا الشكل، والسبب تحديداً هو أن العبارة صحيحة!
 
-### Related Statements (عبارات ذات صلة)
+### Related Statements (قسم فرعي: عبارات ذات صلة)
 
 الاستلزام طريقة للتعبير عن علاقة بين عبارتين. وكثيراً ما يكون من المثير للاهتمام أن نسأل: هل هناك علاقات أخرى بين هاتين العبارتين؟ وفيما يلي نقدّم بعض المصطلحات الشائعة لمعالجة هذا السؤال.
 
@@ -317,7 +317,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html
 
 ما الأسئلة التي تدور في ذهنك بعد قراءة هذا القسم؟ اكتب سؤالاً واحداً على الأقل عن محتوى هذا القسم يثير فضولك.
 
-### Practice Problems (مسائل تدريبية)
+### Practice Problems (تمارين: مسائل تدريبية)
 
 #### 1.
 
@@ -371,7 +371,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-implications.html
 4. يكفي الفوز باليانصيب كي تكون غنياً.
 5. إمّا ألّا تربح اليانصيب، وإمّا أن تكون غنياً.
 
-### Additional Exercises (تمارين إضافية)
+### Additional Exercises (تمارين: تمارين إضافية)
 
 #### 1.
 

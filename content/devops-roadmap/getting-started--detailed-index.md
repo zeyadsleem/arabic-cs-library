@@ -1,12 +1,12 @@
 ---
-title: "الفهرس التفصيلي"
+title: "Roadmap Index (الفهرس التفصيلي)"
 lang: ar
 source: https://devopsroadmap.io/getting-started
 ---
 
-# الفهرس التفصيلي
+# Roadmap Index (الفهرس التفصيلي)
 
-### [مقدّمة](/book/devops-roadmap/foundations/introduction)
+### [Introduction (مقدّمة)](/book/devops-roadmap/foundations/introduction)
 
 - [نظرة عامة](/book/devops-roadmap/foundations/introduction#overview)
 - [استراتيجية التعلّم](/book/devops-roadmap/foundations/introduction#learning-strategy)
@@ -14,7 +14,7 @@ source: https://devopsroadmap.io/getting-started
 - [طوبولوجيا DevOps](/book/devops-roadmap/foundations/introduction#devops-topology)
 - [المهارات الناعمة](/book/devops-roadmap/foundations/introduction#soft-skills)
 
-### [الوحدة 1: مرحبًا بك في عالم DevOps](/book/devops-roadmap/foundations/module-01)
+### [Module 1: Welcome to the DevOps World (الوحدة 1: مرحبًا بك في عالم DevOps)](/book/devops-roadmap/foundations/module-01)
 
 - [نظرة عامة على الوحدة](/book/devops-roadmap/foundations/module-01#module-overview)
 - [1.1 مقدّمة - ما DevOps ولماذا؟](/book/devops-roadmap/foundations/module-01#11-foreword---what-and-why-devops)
@@ -28,7 +28,7 @@ source: https://devopsroadmap.io/getting-started
 - [تطبيق عملي](/book/devops-roadmap/foundations/module-01#hands-on)
 - [أسئلة المقابلات](/book/devops-roadmap/foundations/module-01#interview-questions)
 
-### [الوحدة 2: الأساسيات - جوهر DevOps](/book/devops-roadmap/foundations/module-02)
+### [Module 2: Basics - DevOps Core (الوحدة 2: الأساسيات - جوهر DevOps)](/book/devops-roadmap/foundations/module-02)
 
 - [نظرة عامة على الوحدة](/book/devops-roadmap/foundations/module-02#module-overview)
 - [2.1 البرمجة - أساسيات Python](/book/devops-roadmap/foundations/module-02#21-code---python-fundamentals)
@@ -43,7 +43,7 @@ source: https://devopsroadmap.io/getting-started
 - [تطبيق عملي](/book/devops-roadmap/foundations/module-02#hands-on)
 - [أسئلة المقابلات](/book/devops-roadmap/foundations/module-02#interview-questions)
 
-### [الوحدة 3: الانطلاق - إرساء القاعدة](/book/devops-roadmap/foundations/module-03)
+### [Module 3: Start - Laying the Base (الوحدة 3: الانطلاق - إرساء القاعدة)](/book/devops-roadmap/foundations/module-03)
 
 - [نظرة عامة على الوحدة](/book/devops-roadmap/foundations/module-03#module-overview)
 - [3.1 التخطيط - تحديد الأهداف والمتطلّبات](/book/devops-roadmap/foundations/module-03#31-planning---define-goals-and-requirements)
@@ -58,7 +58,7 @@ source: https://devopsroadmap.io/getting-started
 - [تطبيق عملي](/book/devops-roadmap/foundations/module-03#hands-on)
 - [أسئلة المقابلات](/book/devops-roadmap/foundations/module-03#interview-questions)
 
-### [الوحدة 4: التوسّع - بناء القشرة](/book/devops-roadmap/foundations/module-04)
+### [Module 4: Expand - Constructing a Shell (الوحدة 4: التوسّع - بناء القشرة)](/book/devops-roadmap/foundations/module-04)
 
 - [نظرة عامة على الوحدة](/book/devops-roadmap/foundations/module-04#module-overview)
 - [4.1 التخطيط - مراجعة الأهداف والمتطلّبات](/book/devops-roadmap/foundations/module-04#41-planning---review-the-goals-and-requirements)
@@ -73,7 +73,7 @@ source: https://devopsroadmap.io/getting-started
 - [تطبيق عملي](/book/devops-roadmap/foundations/module-04#hands-on)
 - [أسئلة المقابلات](/book/devops-roadmap/foundations/module-04#interview-questions)
 
-### [الوحدة 5: التحوّل - إتمام البنية](/book/devops-roadmap/foundations/module-05)
+### [Module 5: Transform - Finishing the Structure (الوحدة 5: التحوّل - إتمام البنية)](/book/devops-roadmap/foundations/module-05)
 
 - [نظرة عامة على الوحدة](/book/devops-roadmap/foundations/module-05#module-overview)
 - [5.1 التخطيط - صقل الأهداف والمتطلّبات](/book/devops-roadmap/foundations/module-05#51-planning---refine-the-goals-and-requirements)
@@ -88,7 +88,7 @@ source: https://devopsroadmap.io/getting-started
 - [تطبيق عملي](/book/devops-roadmap/foundations/module-05#hands-on)
 - [أسئلة المقابلات](/book/devops-roadmap/foundations/module-05#interview-questions)
 
-### [الوحدة 6: التحسين - واصل التحسّن](/book/devops-roadmap/foundations/module-06)
+### [Module 6: Optimize - Keep Improving (الوحدة 6: التحسين - واصل التحسّن)](/book/devops-roadmap/foundations/module-06)
 
 - [نظرة عامة على الوحدة](/book/devops-roadmap/foundations/module-06#module-overview)
 - [6.1 التخطيط - المراجعة الاسترجاعية الرشيقة](/book/devops-roadmap/foundations/module-06#61-planning---agile-retrospective)
@@ -103,7 +103,7 @@ source: https://devopsroadmap.io/getting-started
 - [تطبيق عملي](/book/devops-roadmap/foundations/module-06#hands-on)
 - [أسئلة المقابلات](/book/devops-roadmap/foundations/module-06#interview-questions)
 
-### [الوحدة 7: مشروع التخرّج](/book/devops-roadmap/foundations/module-07)
+### [Module 7: Capstone Project (الوحدة 7: مشروع التخرّج)](/book/devops-roadmap/foundations/module-07)
 
 - [نظرة عامة على الوحدة](/book/devops-roadmap/foundations/module-07#module-overview)
 - [7.1 المتطلّبات](/book/devops-roadmap/foundations/module-07#71-requirements)
@@ -111,7 +111,7 @@ source: https://devopsroadmap.io/getting-started
 - [7.3 التنفيذ](/book/devops-roadmap/foundations/module-07#73-implementation)
 - [7.4 المراجعة](/book/devops-roadmap/foundations/module-07#74-review)
 
-### [الخطوات التالية](/book/devops-roadmap/foundations/next-steps)
+### [Next Steps (الخطوات التالية)](/book/devops-roadmap/foundations/next-steps)
 
 - [سيرتك الذاتية وخطاب التقدّم وملفك على LinkedIn](/book/devops-roadmap/foundations/next-steps#your-cvresume-cover-letter-and-linkedin-profile)
 - [مخطط مهاراتك](/book/devops-roadmap/foundations/next-steps#your-skills-chart)
@@ -119,8 +119,8 @@ source: https://devopsroadmap.io/getting-started
 - [التحضير للمقابلات](/book/devops-roadmap/foundations/next-steps#interview-preparation)
 - [النمو المهني](/book/devops-roadmap/foundations/next-steps#career-growth)
 
-### [مشاريع عملية](/book/devops-roadmap/projects/index)
+### [Hands-On Projects (مشاريع عملية)](/book/devops-roadmap/projects/index)
 
-### [التحضير للمقابلات](/book/devops-roadmap/interview/index)
+### [Interview Preparation (التحضير للمقابلات)](/book/devops-roadmap/interview/index)
 
-### [النمو المهني](/book/devops-roadmap/growth/index)
+### [Career Growth and Advanced Topics (النمو المهني)](/book/devops-roadmap/growth/index)

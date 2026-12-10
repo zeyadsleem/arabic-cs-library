@@ -1,10 +1,10 @@
 ---
-title: "مغلّف البيانات الخارجية"
+title: "Foreign Data Wrapper (مغلّف البيانات الخارجية)"
 lang: ar
 source: https://www.interdb.jp/pg/pgsql04/index.html
 ---
 
-# 4.1. نظرة عامة (Overview)
+# 4.1. Overview (نظرة عامة)
 
 لاستخدام ميزة FDW (مغلّف البيانات الخارجية)، يجب تثبيت الإضافة المناسبة، وتنفيذ أوامر الإعداد مثل [CREATE FOREIGN TABLE](https://www.postgresql.org/docs/current/static/sql-createforeigntable.html) و[CREATE SERVER](https://www.postgresql.org/docs/current/static/sql-createserver.html) و[CREATE USER MAPPING](https://www.postgresql.org/docs/current/static/sql-createusermapping.html). (لمزيد من التفاصيل، راجع [التوثيق الرسمي](https://www.postgresql.org/docs/current/static/postgres-fdw.html).)
 
@@ -14,7 +14,7 @@ source: https://www.interdb.jp/pg/pgsql04/index.html
 
 ![](/images/postgres-internals/pgsql04-fig-4-02.webp)
 
-#### الشكل 4.2. كيفية تنفيذ مغلّفات البيانات الخارجية.
+#### Figure 4.2. How FDWs perform. (الشكل 4.2. كيفية تنفيذ مغلّفات البيانات الخارجية.)
 
 - (1) **التحليل:** يُنشئ المحلّل شجرة استعلام من SQL المُدخَل.
 - (2) **الاتصال:** يُنشئ المخطِّط (أو المنفِّذ) اتصالًا بالخادم البعيد.
@@ -34,17 +34,17 @@ source: https://www.interdb.jp/pg/pgsql04/index.html
 - 4.1.4. فك التحليل
 - 4.1.5. التنفيذ واسترداد النتائج
 
-## 4.1.1. إنشاء شجرة استعلام
+## 4.1.1. Creation of a Query Tree (إنشاء شجرة استعلام)
 
 يُنشئ المحلّل شجرة استعلام SQL المُدخَل بالاستفادة من تعريفات الجداول الخارجية. وتُخزَّن هذه التعريفات في كتالوجي [pg_catalog.pg_class](https://www.postgresql.org/docs/current/static/catalog-pg-class.html) و[pg_catalog.pg_foreign_table](https://www.postgresql.org/docs/current/static/catalog-pg-foreign-table.html)، وهما يُملَآن عبر الأمرين [CREATE FOREIGN TABLE](https://www.postgresql.org/docs/current/static/sql-createforeigntable.html) أو [IMPORT FOREIGN SCHEMA](https://www.postgresql.org/docs/current/static/sql-importforeignschema.html).
 
-## 4.1.2. إنشاء اتصال بالخادم البعيد
+## 4.1.2. Establishing a Connection to the Remote Server (إنشاء اتصال بالخادم البعيد)
 
 لإنشاء اتصال، يستخدم المخطِّط (أو المنفِّذ) مكتبة خاصة بنوع قاعدة البيانات البعيدة. على سبيل المثال، يستخدم postgres_fdw مكتبة [libpq](https://www.postgresql.org/docs/current/static/libpq.html) للاتصال بخوادم PostgreSQL البعيدة. وبالمثل، تستخدم إضافة [mysql_fdw](https://github.com/EnterpriseDB/mysql_fdw) مكتبة libmysqlclient للاتصال بخوادم MySQL.
 
 وتُخزَّن معاملات الاتصال &mdash; بما في ذلك اسم المستخدم وعنوان IP للخادم ورقم المنفذ &mdash; في كتالوجي [pg_catalog.pg_user_mapping](https://www.postgresql.org/docs/current/static/catalog-pg-user-mapping.html) و[pg_catalog.pg_foreign_server](https://www.postgresql.org/docs/current/static/catalog-pg-foreign-server.html). وتُعرَّف هذه المعاملات باستخدام الأمرين [CREATE USER MAPPING](https://www.postgresql.org/docs/current/static/sql-createusermapping.html) و[CREATE SERVER](https://www.postgresql.org/docs/current/static/sql-createserver.html).
 
-## 4.1.3. تقدير الكلفة عبر EXPLAIN البعيد (اختياري)
+## 4.1.3. Cost Estimation via Remote EXPLAIN (Optional) (تقدير الكلفة عبر EXPLAIN البعيد (اختياري))
 
 تدعم ميزة FDW في PostgreSQL الحصول على إحصاءات من الجداول الخارجية لتحسين إنشاء خطة الاستعلام. وتستخدم عدة إضافات FDW، مثل postgres_fdw وmysql_fdw وtds_fdw وjdbc2_fdw، هذه الإحصاءات.
 
@@ -58,7 +58,7 @@ localdb=# ALTER SERVER remote_server_name OPTIONS (use_remote_estimate 'on');
 
 في المقابل، غالبًا ما يفتقر مخرَج EXPLAIN من أنواع أنظمة إدارة قواعد البيانات الأخرى إلى التفصيل الكافي لمتطلبات التخطيط في PostgreSQL. على سبيل المثال، يُعيد أمر EXPLAIN في MySQL أساسًا العدد المقدَّر للصفوف، بينما يحتاج مخطِّط PostgreSQL إلى معلومات الكلفة الأشمل الموصوفة في [الفصل 3](/book/postgres-internals/pgsql03/index).
 
-## 4.1.4. فك التحليل
+## 4.1.4. Deparesing (فك التحليل)
 
 أثناء إنشاء شجرة الخطة، يُنشئ المخطِّط عبارة SQL نصية من مسارات المسح المرتبطة بالجداول الخارجية.
 
@@ -74,11 +74,11 @@ localdb=# SELECT * FROM tbl_a AS a WHERE a.id < 10;
 
 ![](/images/postgres-internals/pgsql04-fig-4-03.webp)
 
-#### الشكل 4.3. مثال على شجرة الخطة التي تمسح جدولًا خارجيًا.
+#### Figure 4.3. Example of the plan tree that scans a foreign table. (الشكل 4.3. مثال على شجرة الخطة التي تمسح جدولًا خارجيًا.)
 
 وبالمثل، ينشئ mysql_fdw عبارة SELECT متوافقة مع MySQL من شجرة الاستعلام. وعند استخدام [redis_fdw](https://github.com/pg-redis-fdw/redis_fdw) أو [rw_redis_fdw](https://github.com/nahanni/rw_redis_fdw)، تُنشئ العملية أمر [SELECT](https://redis.io/commands/select) خاصًا بـ Redis.
 
-## 4.1.5. التنفيذ واسترداد النتائج
+## 4.1.5. Execution and Result Retrieval (التنفيذ واسترداد النتائج)
 
 بعد عملية فك التحليل، يرسل المنفِّذ عبارات SQL المُفكَّكة إلى الخادم البعيد ويستقبل النتائج.
 
@@ -86,7 +86,7 @@ localdb=# SELECT * FROM tbl_a AS a WHERE a.id < 10;
 
 ![](/images/postgres-internals/pgsql04-fig-4-04.webp)
 
-#### الشكل 4.4. التسلسل النموذجي لعبارات SQL لتنفيذ استعلام SELECT في mysql_fdw.
+#### Figure 4.4. Typical sequence of SQL statements to execute a SELECT query in mysql_fdw. (الشكل 4.4. التسلسل النموذجي لعبارات SQL لتنفيذ استعلام SELECT في mysql_fdw.)
 
 - (5-1) **التهيئة:** تضبط SQL_MODE على ‘ANSI_QUOTES’.
 - (5-2) **الإرسال:** ترسل عبارة SELECT إلى الخادم البعيد.
@@ -113,7 +113,7 @@ mysql> SELECT command_type,argument FROM mysql.general_log;
 
 ![](/images/postgres-internals/pgsql04-fig-4-05.webp)
 
-#### الشكل 4.5. التسلسل النموذجي لعبارات SQL لتنفيذ استعلام SELECT في postgres_fdw.
+#### Figure 4.5. Typical sequence of SQL statements to execute a SELECT query in postgres_fdw. (الشكل 4.5. التسلسل النموذجي لعبارات SQL لتنفيذ استعلام SELECT في postgres_fdw.)
 
 - (5-1) **بدء المعاملة:** تبدأ معاملة بعيدة. ومستوى العزل البعيد الافتراضي هو REPEATABLE READ. غير أنه إذا ضُبِط مستوى عزل المعاملة المحلية على SERIALIZABLE، تُضبَط المعاملة البعيدة أيضًا على SERIALIZABLE.
 - (5-2)-(5-4) **تعريف المؤشر:** يُعرَّف مؤشر لعبارة SQL. وتُنفَّذ الاستعلامات البعيدة عمومًا عبر المؤشرات لإدارة تدفق البيانات بكفاءة.
@@ -138,7 +138,7 @@ LOG:  statement: COMMIT TRANSACTION
 
 يشرح [التوثيق الرسمي](https://www.postgresql.org/docs/current/postgres-fdw.html#POSTGRES-FDW-TRANSACTION-MANAGEMENT) سبب كون REPEATABLE READ هو مستوى العزل الافتراضي للمعاملة البعيدة.
 
-# 4.2. كيفية عمل إضافة Postgres_fdw
+# 4.2. How the Postgres_fdw Extension Performs (كيفية عمل إضافة Postgres_fdw)
 
 إضافة postgres_fdw وحدة متخصصة تصونها رسميًا مجموعة تطوير PostgreSQL العالمية. وشيفرتها المصدرية مدمجة مباشرةً في شجرة الشيفرة المصدرية لـ PostgreSQL.
 
@@ -159,7 +159,7 @@ LOG:  statement: COMMIT TRANSACTION
 
 ورغم أن هذا القسم يركّز أساسًا على عبارات SELECT، فإن postgres_fdw يدعم أيضًا عمليات DML الأخرى، بما في ذلك INSERT وUPDATE وDELETE.
 
-#### ملاحظة: لا يكتشف FDW في PostgreSQL الجمود
+#### Note: PostgreSQL’s FDW does not detect deadlock (ملاحظة: لا يكتشف FDW في PostgreSQL الجمود)
 
 لا تدعم إضافة postgres_fdw وإطار FDW الأساسي إدارة الأقفال الموزَّعة واكتشاف الجمود الموزَّع. وبناءً على ذلك، قد يحدث جمود عبر الخوادم.
 
@@ -193,7 +193,7 @@ UPDATE 1
 - 4.2.2. عمليات الفرز
 - 4.2.3. الدوال التجميعية
 
-## 4.2.1. استعلام متعدد الجداول
+## 4.2.1. Multi-Table Query (استعلام متعدد الجداول)
 
 لتنفيذ استعلام متعدد الجداول، يجلب postgres_fdw عادةً كل جدول خارجي باستخدام عبارة SELECT أحادية الجدول ثم يُجري الربط على الخادم المحلي.
 
@@ -203,7 +203,7 @@ UPDATE 1
 
 وتُوصف تفاصيل التنفيذ أدناه.
 
-### 4.2.1.1. الإصدارات 9.5 أو أقدم
+### 4.2.1.1. Versions 9.5 or earlier (الإصدارات 9.5 أو أقدم)
 
 فيما يلي وصف لكيفية معالجة PostgreSQL لاستعلام يربط جدولين خارجيين، ’tbl_a’ و’tbl_b’.
 
@@ -255,7 +255,7 @@ localdb=# EXPLAIN SELECT * FROM tbl_a AS a, tbl_b AS b WHERE a.id = b.id AND a.i
 
 ![](/images/postgres-internals/pgsql04-fig-4-06.webp)
 
-#### الشكل 4.6. تسلسل عبارات SQL لتنفيذ الاستعلام متعدد الجداول في الإصدارات 9.5 أو الأقدم.
+#### Figure 4.6. Sequence of SQL statements to execute the Multi-Table Query in versions 9.5 or earlier. (الشكل 4.6. تسلسل عبارات SQL لتنفيذ الاستعلام متعدد الجداول في الإصدارات 9.5 أو الأقدم.)
 
 (5-1) **بدء المعاملة:** تبدأ معاملة بعيدة.
 
@@ -319,7 +319,7 @@ LOG:  statement: CLOSE c1
 LOG:  statement: COMMIT TRANSACTION
 ```
 
-### 4.2.1.2. الإصدارات 9.6 أو أحدث
+### 4.2.1.2. Versions 9.6 or later (الإصدارات 9.6 أو أحدث)
 
 إذا ضُبِط خيار use_remote_estimate على ‘on’ (القيمة الافتراضية ‘off’)، يرسل postgres_fdw عدة أوامر EXPLAIN للحصول على تقديرات الكلفة لجميع مسارات الخطط المتعلقة بالجداول الخارجية.
 
@@ -354,7 +354,7 @@ localdb=# EXPLAIN SELECT * FROM tbl_a AS a, tbl_b AS b WHERE a.id = b.id AND a.i
 
 ![](/images/postgres-internals/pgsql04-fig-4-07.webp)
 
-#### الشكل 4.7. تسلسل عبارات SQL لتنفيذ عملية الربط البعيد في الإصدارات 9.6 أو الأحدث.
+#### Figure 4.7. Sequence of SQL statements to execute the remote-join operation in versions 9.6 or later. (الشكل 4.7. تسلسل عبارات SQL لتنفيذ عملية الربط البعيد في الإصدارات 9.6 أو الأحدث.)
 
 - (3-1) **بدء المعاملة:** تبدأ معاملة بعيدة.
 - (3-2) **تقدير الكلفة:** تُنفَّذ أوامر EXPLAIN لتقدير كلفة كل مسار خطة محتمل.
@@ -393,9 +393,9 @@ LOG:  statement: COMMIT TRANSACTION
 
 ويجدر التنبيه إلى أنه إذا بقي خيار use_remote_estimate على ‘off’، فنادرًا ما يُختار استعلام ربط بعيد. لأن المخطِّط، دون تغذية راجعة من الخادم البعيد، يقدّر كلفة عمليات الربط البعيدة بقيمة ثابتة مضمَّنة كبيرة جدًا، ما يجعل عمليات الربط المحلية تبدو أفضل بالمقارنة.
 
-## 4.2.2. عمليات الفرز
+## 4.2.2. Sort Operations (عمليات الفرز)
 
-### 4.2.2.1. الإصدارات 9.5 أو أقدم
+### 4.2.2.1. Versions 9.5 or earlier (الإصدارات 9.5 أو أقدم)
 
 في هذه الإصدارات، تُعالَج عمليات الفرز &mdash; مثل تلك التي تُشغِّلها عبارة ORDER BY &mdash; حصريًا على الخادم المحلي. وبناءً على ذلك، على الخادم المحلي استرداد جميع الصفوف الهدف من الخادم البعيد قبل أن تبدأ عملية الفرز.
 
@@ -443,7 +443,7 @@ LOG:  statement: CLOSE c1
 LOG:  statement: COMMIT TRANSACTION
 ```
 
-### 4.2.2.2. الإصدارات 9.6 أو أحدث
+### 4.2.2.2. Versions 9.6 or later (الإصدارات 9.6 أو أحدث)
 
 بدءًا من الإصدار 9.6، يمكن لـ postgres_fdw تنفيذ عبارات SELECT ذات عبارة ORDER BY مباشرةً على الخادم البعيد عند الإمكان.
 
@@ -487,9 +487,9 @@ LOG:  statement: COMMIT TRANSACTION
 
 ويقلّل هذا التحسين عبء العمل الحسابي على الخادم المحلي وقد يقلّل زمن التنفيذ الإجمالي تقليلًا كبيرًا.
 
-## 4.2.3. الدوال التجميعية
+## 4.2.3. Aggregate Functions (الدوال التجميعية)
 
-### 4.2.3.1. الإصدارات 9.6 أو أقدم
+### 4.2.3.1. Versions 9.6 or earlier (الإصدارات 9.6 أو أقدم)
 
 على غرار عمليات الفرز الموصوفة في القسم الفرعي السابق، تُعالَج الدوال التجميعية مثل AVG() وCOUNT() **على الخادم المحلي**. وتتكوّن العملية من الخطوات التالية:
 
@@ -535,7 +535,7 @@ LOG:  statement: COMMIT TRANSACTION
 
 وهذه المقاربة غير كفؤة عند التعامل مع مجموعات بيانات كبيرة، لأن نقل حجم كبير من الصفوف يستهلك عرض نطاق شبكيًا كبيرًا ويزيد زمن التنفيذ.
 
-### 4.2.3.2. الإصدارات 10 أو أحدث
+### 4.2.3.2. Versions 10 or later (الإصدارات 10 أو أحدث)
 
 بدءًا من الإصدار 10، يمكن لـ postgres_fdw تنفيذ عبارات SELECT التي تحتوي على دوال تجميعية مباشرةً **على الخادم البعيد** عند الإمكان.
 

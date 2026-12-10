@@ -1,5 +1,5 @@
 ---
-title: البث مع العرض في جانب الخادم
+title: "Streaming Server-Side Rendering (البث مع العرض في جانب الخادم)"
 lang: ar
 source: https://www.patterns.dev/react/streaming-ssr/
 ---
@@ -9,7 +9,7 @@ source: https://www.patterns.dev/react/streaming-ssr/
 
 يبدأ المتصفح التحليل فور وصول البايتات. ينخفض TTFB لأن الخادم لا ينتظر. وينخفض LCP عادةً لأن المحتوى الرئيسي موجود في المقطع الأول. يرى المستخدم حركة — تتحول العناصر النائبة إلى محتوى حقيقي — بدلًا من التحديق في علامة تبويب فارغة.
 
-## واجهتا البث في React 18+
+## The two streaming APIs in React 18+ (واجهتا البث في React 18+)
 
 أعادت React 18 تصميم واجهات الخادم حول البث. وهناك واجهتان حسب بيئة التشغيل:
 
@@ -18,7 +18,7 @@ source: https://www.patterns.dev/react/streaming-ssr/
 
 أُزيلت `renderToNodeStream` الأقدم في React 19. إذا كنت تصون خادمًا ما زال يستخدمها، فهذه هي عملية الانتقال المطلوبة؛ لأنها لا تدعم `` أو أيًا من ضمانات البث الموضحة أدناه.
 
-## البث على Node باستخدام `renderToPipeableStream`
+## Streaming on Node with `renderToPipeableStream` (البث على Node باستخدام `renderToPipeableStream`)
 
 إليك إعدادًا كاملًا لـ SSR بالبث في صفحة لوحة معلومات تحليلية. يُعرض الهيكل فورًا، بينما يعلّق كل من الرسم البياني وخلاصة النشاط الأخير تنفيذه على عمليات الجلب الخاصة به ويُبث كل منهما بصورة مستقلة.
 
@@ -50,7 +50,8 @@ console.error(error);
 // Drop the connection if a client hangs for too long.
 setTimeout(abort, 10_000);
 });\n
-app.listen(3000);```
+app.listen(3000);
+```
 
 وها هي الصفحة نفسها، مع اعتمادَي بيانات يعلّقان التنفيذ:
 
@@ -76,7 +77,8 @@ return (
 </body>
 </html>
 );
-}```
+}
+```
 
 ما يراه المتصفح، بالترتيب:
 
@@ -108,9 +110,10 @@ onError(err) {
 didError = true;
 console.error(err);
 },
-});```
+});
+```
 
-## البث على الحافة (edge) باستخدام `renderToReadableStream`
+## Streaming on the edge with `renderToReadableStream` (البث على الحافة باستخدام `renderToReadableStream`)
 
 لا تملك بيئات الحافة تدفقات Node؛ بل تستخدم `Web Streams`. الشكل مشابه، لكن الواجهة قائمة على `Promise`:
 
@@ -137,11 +140,12 @@ status: didError ? 500 : 200,
 headers: { "content-type": "text/html" },
 });
 },
-};```
+};
+```
 
 تُحل Promise التي تعيدها `renderToReadableStream` فور جاهزية الهيكل. أما التدفق نفسه فيملك Promise اسمها `allReady` يمكنك انتظارها متى احتجت الشجرة كاملة، كما في حالة زاحف البحث. وإذا لم تنتظر أي شيء بعد Promise الأولية، يبدأ بث الاستجابة فورًا.
 
-## الترطيب مع البث
+## Hydration with streaming (الترطيب مع البث)
 
 الترطيب في عالم البث هو نظير العرض: فور وصول كل مقطع، يطابق React في العميل عقد DOM الجديدة بشيفرة المكوّنات ويربط مستمعي أحداثها. وهذه هي **الترطيب الانتقائي (selective hydration)**، ولها خاصيتان مهمتان:
 
@@ -154,11 +158,12 @@ headers: { "content-type": "text/html" },
 // client.jsx
 import { hydrateRoot } from "react-dom/client";
 import App from "./App";\n
-hydrateRoot(document, <App />);```
+hydrateRoot(document, <App />);
+```
 
 أُزيلت `ReactDOM.hydrate` في React 19. إذا ما زلت تستخدمها، فالتبديل إلى `hydrateRoot` هو مسار الترقية.
 
-## حدود الأخطاء ليست اختيارية مع البث
+## Error boundaries are not optional with streaming (حدود الأخطاء ليست اختيارية مع البث)
 
 بعد إرسال الهيكل، لا يستطيع خطأ في مكوّن أعمق تغيير رمز حالة HTTP. الخيارات المتاحة هي فقط: (أ) استبدال المنطقة المتأثرة بديل احتياطي في التدفق، أو (ب) ترك React تفككها في العميل أثناء الترطيب. ويتطلب الخياران Error Boundary.
 
@@ -167,13 +172,14 @@ hydrateRoot(document, <App />);```
 <Suspense fallback={<ReviewSkeleton />}>
 <Reviews productId={id} />
 </Suspense>
-</ErrorBoundary>```
+</ErrorBoundary>
+```
 
 النمط هو: لُف كل منطقة مبثوطة داخل *حد أخطاء* وحد Suspense معًا. يتولى حد Suspense حالة «ما زال قيد التحميل»، ويتولى حد الأخطاء حالة «اكتمل التحميل لكن فشل».
 
 لاسترجاع الأخطاء بأمان، خصّص `onError` في `renderToPipeableStream` مكان التسجيل؛ أما حد الأخطاء فهو المكان الذي تعرض فيه واجهة بديلة.
 
-## البث في Next.js
+## Streaming in Next.js (البث في Next.js)
 
 يتولى App Router كل ذلك نيابةً عنك. يتحول أي ملف `loading.tsx` في مقطع مسار تلقائيًا إلى حد ``، وأي مكوّن خادمي غير متزامن يعلّق التنفيذ يُبث عند حل بياناته.
 
@@ -185,11 +191,12 @@ page.tsx         <-- async, can fetch data
 @analytics/
 loading.tsx
 page.tsx       <-- parallel route, streams independently
-error.tsx        <-- error boundary```
+error.tsx        <-- error boundary
+```
 
 لا تكتب `renderToPipeableStream` مباشرة؛ فـ Next.js تستدعيه، أو تكافئه على الحافة، نيابةً عنك وتربط البث وفق اصطلاحات الملفات هذه. وتكون النتيجة هي نفسها: يُرسل التخطيط الساكن فورًا، وتُبث البيانات البطيئة، ويتولى الترطيب الانتقائي التفاعلية.
 
-## تكلفة البث
+## What streaming costs (تكلفة البث)
 
 البث ليس مجانيًا. وفيما يلي بعض الأمور التي ينبغي الانتباه إليها:
 
@@ -198,7 +205,7 @@ error.tsx        <-- error boundary```
 - **يبدو TTFB أقل من التجربة الفعلية.** تصل البايتة الأولى سريعًا، لكنها قد تكون الهيكل وحده. قارن SSR بالبث بـ SSR من دون بث عبر LCP وINP، لا TTFB وحده.
 - **يغير Suspense أنماط جلب البيانات.** يجب أن يستخدم المكوّن الذي يعلّق التنفيذ طبقة بيانات متوافقة مع Suspense، إما hook `use()` في React، أو وسيط إطار عمل مثل `fetch` في Next.js و`useLoaderData` في Remix، أو مكتبة تتكيف مثل `useSuspenseQuery` في TanStack Query. ولا يعلّق `useEffect` العادي التنفيذ.
 
-## متى يكون SSR بالبث الخيار الصحيح
+## When streaming SSR is the right call (متى يكون SSR بالبث الخيار الصحيح)
 
 | ملف الصفحة | هل تستخدم SSR بالبث؟ |
 | --- | --- |

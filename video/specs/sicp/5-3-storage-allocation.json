@@ -1,0 +1,207 @@
+{
+ "id": "sicp/5-3-storage-allocation",
+ "book": "sicp",
+ "title": "Storage Allocation and Garbage Collection (تخصيص الذاكرة وجمع القمامة)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 5.3 (القسم 5.3)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.5
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "kicker": "القسم 5.3 · الفصل الخامس",
+   "kicker_en": "Section 5.3 · Chapter 5",
+   "title": "أين تعيش البيانات",
+   "title_en": "Where the data lives",
+   "title_px": 76,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "أزواج في مصفوفة كبيرة",
+    "المؤشر رقم لا عنوان",
+    "من ينظّف ما لم نعد نستخدمه؟"
+   ],
+   "id": "sicp-5-3-p01",
+   "narration": "أين تعيش البيانات. بنينا آلة وسجلات ومكدسًا، ولم نسأل سؤالًا واحدًا: أين تُخزّن الأزواج نفسها؟ في هذا القسم نفتح الذاكرة وننظر داخلها، ونواجه سؤالًا يبدو ثانويًا وهو في الحقيقة جوهري: من ينظّف ما لم نعد نستخدمه؟",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "kicker": "التمثيل",
+   "kicker_en": "Representation",
+   "title": "الذاكرة كمصفوفة",
+   "title_en": "Memory as a vector",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "خانتان لكل زوج",
+    "الأولى car والثانية cdr",
+    "المؤشر موضع في المصفوفة"
+   ],
+   "id": "sicp-5-3-p02",
+   "narration": "الذاكرة كمصفوفة. الذاكرة في هذا النموذج مصفوفة كبيرة من الأزواج. كل زوج خانتان: الأولى للـ car والثانية للـ cdr. ومؤشر الزوج هو رقم موضعه في المصفوفة. لا شيء غير الأرقام، لا أسماء ولا أنواع.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "kicker": "التوزيع",
+   "kicker_en": "Allocation",
+   "title": "القائمة الحرة",
+   "title_en": "The free list",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "خُذ من رأس القائمة",
+    "أعِد الزوج إليها",
+    "توزيع بلا بحث"
+   ],
+   "id": "sicp-5-3-p03",
+   "narration": "القائمة الحرة. لا نوزّع عشوائيًا. نحتفظ بقائمة من الأزواج الحرة، وcons تأخذ رأسها وتعيد كتابته. وحين يفرغ الزوج من الاستخدام، يعود إلى رأس القائمة. التوزيع صار أخذًا من قائمة، لا بحثًا عن مكان.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "نفاد الذاكرة",
+   "title_en": "Running out of memory",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "القائمة الحرة تفرغ",
+    "الآلة تتوقف",
+    "السؤال: ما يمكن التخلّص منه"
+   ],
+   "id": "sicp-5-3-p04",
+   "narration": "نفاد الذاكرة. ماذا لو فرغت القائمة الحرة؟ الآلة تتوقف. هذا هو الخطأ الشهير الذي يرى كل مبرمج: نفاد الذاكرة. والسؤال الحقيقي ليس كيف نزيد المصفوفة، بل كيف نعرف ما يمكن التخلّص منه.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "الفكرة الأساسية",
+   "title_en": "The idea",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الحي ما يمكن الوصول إليه",
+    "من سجل أو مكدس أو زوج",
+    "ما لا طريق إليه لا يهمّنا"
+   ],
+   "id": "sicp-5-3-p05",
+   "narration": "الفكرة الأساسية. لا شيء يُستعمل إلا إذا كان يمكن الوصول إليه من مكان حقيقي: من سجل، أو من المكدس، أو من زوج نصل إليه. ما لا يمكن الوصول إليه من الجذور لا يمكن أن يهمّنا أبدًا، لأنه لا يوجد طريق إليه.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "kicker": "الجمع",
+   "kicker_en": "Collection",
+   "title": "النسخ والتوقف",
+   "title_en": "Stop and copy",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نصفان نتناوب عليهما",
+    "ننسخ الحي فقط",
+    "والباقي يُمحى دفعة"
+   ],
+   "id": "sicp-5-3-p06",
+   "narration": "النسخ والتوقف. أبسط طريقة: نقسم الذاكرة نصفين. نعمل في نصف، وحين يمتلئ نتوقف، وننسخ كل ما هو حي إلى النصف الآخر، ثم نبدأ من جديد. الحي فقط يُنسخ، والقمامة تُترك حيث هي وتُمحى دفعة واحدة.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "kicker": "التفصيل",
+   "kicker_en": "The detail",
+   "title": "القلوب المكسورة",
+   "title_en": "Broken hearts",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "زوج واحد، إشارتان",
+    "علامة تقول: نُسخ",
+    "والعنوان الجديد مكانه"
+   ],
+   "id": "sicp-5-3-p07",
+   "narration": "القلوب المكسورة. مشكلة: الزوج الواحد قد يُشار إليه من مكانين، فلا نريد نسخه مرتين. الحل أن نضع في الخانة الأولى علامة تقول: نُسخ، وهنا عنوانه الجديد. نسميها القلب المكسور. بها نحافظ على شكل البنية كما كانت.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "kicker": "البداية",
+   "kicker_en": "Where to start",
+   "title": "الجذور",
+   "title_en": "The roots",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "السجلات الحية والمكدس",
+    "منها نتبع كل مؤشر",
+    "وما لا نصل إليه ميت"
+   ],
+   "id": "sicp-5-3-p08",
+   "narration": "الجذور. من أين نبدأ النسخ؟ من الجذور: السجلات الحية والمكدس. منها نتبع كل مؤشر، وكل ما نصل إليه حي، وكل ما لا نصل إليه ميت. الجذور قليلة، والبنية كلها تُكتشف منها.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "kicker": "الثمن",
+   "kicker_en": "The cost",
+   "title": "الثمن",
+   "title_en": "The cost",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تتناسب مع الحي لا القمامة",
+    "الثمن هو التوقف",
+    "ولهذا نعرف التوقّفات"
+   ],
+   "id": "sicp-5-3-p09",
+   "narration": "الثمن. النسخ يتوقف عن العمل كلما امتلأ النصف، وكلفته تتناسب مع البيانات الحية، لا مع القمامة. هذا مكسب كبير: كلما كثرت القمامة صار الجمع أرخص نسبيًا. الثمن هو التوقف، وهو ما يفسّر كل ما نعرفه عن توقّفات جامع القمامة.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "الذاكرة جزء من الآلة",
+   "title_en": "Memory is part of the machine",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "ليست تفصيلًا تنفيذيًا",
+    "المقيّم يحتاجها ليعمل",
+    "ثم نوصلها به"
+   ],
+   "id": "sicp-5-3-p10",
+   "narration": "خلاصة القسم. إدارة الذاكرة ليست تفصيلًا تنفيذيًا، بل جزء من الآلة نفسها. المقيّم الذي كتبناه في الفصل الرابع يحتاج هذه الذاكرة، وبدونها لن يعمل إلا على برامج صغيرة. في القسم التالي نوصله بها.",
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c5-computing-with-register-machines/5-3.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
+}

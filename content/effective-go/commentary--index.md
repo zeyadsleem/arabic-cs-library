@@ -1,5 +1,5 @@
 ---
-title: التعليقات
+title: "Commentary (التعليقات)"
 lang: ar
 ---
 

@@ -4,11 +4,11 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_logic.html
 ---
 
-# المنطق والبراهين
+# Logic and Proofs (المنطق والبراهين)
 
 نتناول في هذا الفصل لغة المنطق، والعمليات التي تؤسس عليها، ثم قواعد الاستنتاج، ثم فنّ صياغة البرهان.
 
-## محتوى الفصل
+## Chapter Contents (محتوى الفصل)
 
 - [العبارات الرياضية](/book/discrete-math/ch_logic/seclogic-statements)
 - [الاستلزامات](/book/discrete-math/ch_logic/seclogic-implications)

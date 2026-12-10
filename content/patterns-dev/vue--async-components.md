@@ -1,5 +1,5 @@
 ---
-title: المكوّنات غير المتزامنة
+title: "Async Components (المكوّنات غير المتزامنة)"
 lang: ar
 source: https://www.patterns.dev/vue/async-components/
 ---
@@ -52,7 +52,8 @@ color: #42b983;
 .modal-default-button {
 float: right;
 }
-</style>```
+</style>
+```
 
 في المكوّن الأصل `App`، يمكننا عرض مكوّن النافذة المنبثقة مع زرّ يبدّل مرئية مكوّن النافذة المنبثقة عند النقر عليه، بمساعدة قيمة منطقية تفاعلية (`showModal`). يتم إظهار النافذة المنبثقة أو إخفاؤها بشكل مشروط بناءً على قيمة الخاصية التفاعلية `showModal`.
 
@@ -65,7 +66,8 @@ float: right;
 import { ref } from "vue";
 import Modal from "./components/Modal.vue";
 const showModal = ref(false);
-</script>```
+</script>
+```
 
 عند النقر على الزر `Show Modal`، تظهر النافذة المنبثقة على الصفحة.
 
@@ -88,7 +90,8 @@ return new Promise((resolve, reject) => {
 // ...load component from the server
 resolve(/* loaded component */);
 });
-});```
+});
+```
 
 تقبل الدالة `defineAsyncComponent()` دالة تحميل (loader function) تُعيد Promise يُحلّ إلى المكوّن المستورد. أمّا دالة `resolve` الخاصة بالـ Promise فيُفترض استدعاؤها عندما يكون المكوّن قد حُمِّل بنجاح، بينما تُستدعى دالة `reject` في حال وجود أي أخطاء أثناء عملية التحميل.
 
@@ -98,19 +101,22 @@ resolve(/* loaded component */);
 import { defineAsyncComponent } from "vue";
 export const AsyncComp = defineAsyncComponent(() =>
 import("./components/MyComponent.vue")
-);```
+);
+```
 
 لنرَ ذلك عمليًا في مثال النافذة المنبثقة لدينا. سننشئ ملفًا جديدًا بعنوان `AsyncModal.js`، وفي هذا الملف سنستورد الدالة `defineAsyncComponent()` من مكتبة `vue` ونُسند ثابتًا اسمه `AsyncModal` إلى استدعاء الدالة `defineAsyncComponent()`.
 
 ```javascript
 import { defineAsyncComponent } from "vue";
-export const AsyncModal = defineAsyncComponent();```
+export const AsyncModal = defineAsyncComponent();
+```
 
 في استدعاء الدالة `defineAsyncComponent()` لدينا، سنستخدم صيغة `import()` لاستيراد مكوّن `Modal` الذي أنشأناه في وقت سابق بشكل غير متزامن.
 
 ```javascript
 import { defineAsyncComponent } from "vue";
-export const AsyncModal = defineAsyncComponent(() => import("./Modal.vue"));```
+export const AsyncModal = defineAsyncComponent(() => import("./Modal.vue"));
+```
 
 وفي المكوّن الأصل `App` لدينا، سنستورد الآن مكوّن `AsyncModal` غير المتزامن ونستخدمه بدلًا من المكوّن `Modal`.
 
@@ -123,7 +129,8 @@ export const AsyncModal = defineAsyncComponent(() => import("./Modal.vue"));```
 import { ref } from "vue";
 import { AsyncModal } from "./components/AsyncModal";
 const showModal = ref(false);
-</script>```
+</script>
+```
 
 مع هذا التغيير البسيط، سيصبح مكوّن النافذة المنبثقة لدينا محمَّلًا بشكل غير متزامن! فعند تحميل صفحة التطبيق الأوّلي، سنلاحظ أن حزمة المكوّن `Modal` *لم تعد تُحمَّل تلقائيًا عند تحميل الصفحة*.
 
@@ -133,7 +140,7 @@ const showModal = ref(false);
 
 ![حزمة النافذة محمّلة بشكل غير متزامن](/images/patterns-dev/vue-async-components-3-modal_async_load.gif)
 
-## واجهة التحميل وواجهة الخطأ
+## Loading and error UI (واجهة التحميل وواجهة الخطأ)
 
 مع `defineAsyncComponent()`، لا يقدّم Vue للمطوّرين وسيلة لتحميل المكوّنات بشكل غير متزامن فحسب، بل يوفّر أيضًا إمكانات لعرض تغذية راجعة للمستخدم أثناء عملية التحميل وللتعامل مع أي أخطاء محتملة. ويضمن ذلك تجربة مستخدم سلسة حتى في ظروف الشبكة غير المثالية و/أو في حال وقوع أي أخطاء أثناء عملية التحميل غير المتزامن.
 
@@ -147,14 +154,16 @@ const showModal = ref(false);
 import { defineAsyncComponent } from "vue";
 export const AsyncModal = defineAsyncComponent({
 loader: () => import("./Modal.vue"),
-});```
+});
+```
 
 لنفترض لدينا قالب مكوّن تحميل بسيط معرّف في ملف مكوّن اسمه `Loading.vue` على النحو التالي:
 
 ```javascript
 <template>
 <p>Loading...</p>
-</template>```
+</template>
+```
 
 ويمكننا بعد ذلك تحديد مكوّن التحميل هذا كقيمة لخيار `loadingComponent` في دالتنا `defineAsyncComponent()`.
 
@@ -164,7 +173,8 @@ import Loading from "./Loading.vue";
 export const AsyncModal = defineAsyncComponent({
 loader: () => import("./Modal.vue"),
 loadingComponent: Loading,
-});```
+});
+```
 
 ومع أن يبدأ تحميل مكوّن النافذة المنبثقة بشكل غير متزامن، سيُعرض للمستخدم الآن رسالة `Loading...`. وقد يكون من الصعب رؤيتها على اتصالات الإنترنت السريعة، لذا سنحاكي شبكة `Slow 3G` في سجلّات الشبكة داخل المتصفّح حتى نلاحظ سلوك ظهور رسالة `Loading...` أثناء ما زالت حزمة مكوّن النافذة المنبثقة قيد التحميل.
 
@@ -179,7 +189,8 @@ loadingComponent: Loading,
 ```javascript
 <template>
 <p>Error!</p>
-</template>```
+</template>
+```
 
 ولدمج هذا المكوّن في إعداد النافذة المنبثقة غير المتزامنة لدينا، يمكننا تحديده كقيمة لخيار `errorComponent`.
 
@@ -191,7 +202,8 @@ export const AsyncModal = defineAsyncComponent({
 loader: () => import("./Modal.vue"),
 loadingComponent: Loading,
 errorComponent: Error,
-});```
+});
+```
 
 ولتصوير هذا عمليًا، يمكننا محاكاة وضع الشبكة `Offline` في أدوات مطوّر المتصفّح ومحاولة تشغيل النافذة المنبثقة. وسنلاحظ أنه عندما يفشل تحميل مكوّن النافذة المنبثقة، سيُعرض قالب المكوّن `Error`.
 
@@ -219,6 +231,6 @@ import { defineAsyncComponent } from "vue";
 
 ويمكن للدالة `defineAsyncComponent()` أن تساعد في تقسيم التحميل الأوّلي لتطبيق Vue إلى أجزاء قابلة للإدارة عبر تأجيل تحميل مكوّنات معيّنة حتى الحاجة إليها. ويمكن أن يساعد هذا في تحسين زمن تحميل الصفحة وفي الأداء العام للتطبيق، ولا سيما عندما يحتوي التطبيق على مكوّنات عديدة ذات أحجام حزم كبيرة.
 
-## مصادر مفيدة
+## Helpful Resources (مصادر مفيدة)
 
 - [المكوّنات غير المتزامنة | توثيق Vue](https://vuejs.org/guide/components/async.html#async-components)

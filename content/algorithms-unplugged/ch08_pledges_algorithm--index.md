@@ -1,10 +1,10 @@
 ---
-title: "خوارزمية Pledge — كيف نفرّ من متاهة مظلمة"
+title: "Pledge's Algorithm – How to Escape from a Dark Maze (خوارزمية Pledge — كيف نفرّ من متاهة مظلمة)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 8: خوارزمية Pledge — كيف نفرّ من متاهة مظلمة
+# Chapter 8: Pledge's Algorithm – How to Escape from a Dark Maze (الفصل 8: خوارزمية Pledge — كيف نفرّ من متاهة مظلمة)
 
 **Rolf Klein وTom Kamphans**
 
@@ -104,7 +104,7 @@ C_A(z′) = −1 + 4k > 0.
 
 ![لقطة شاشة لتطبيق PolyRobot Applet: نافذة فيها متاهة ومسار أحمر يطوف بها، ولوحة تحكّم استراتيجيتها مضبوطة على Pledge وعدّاد للزوايا وعدّاد لطول المسار](/images/algorithms-unplugged/fig-ch08-polyrobot-applet.png)
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 1. الفصل 7 (البحث بالعمق أولًا).
    يوضّح لك هذا الفصل كيف تستخدم أدوات إضافية مثل الخيوط أو الطباشير.
@@ -120,6 +120,6 @@ C_A(z′) = −1 + 4k > 0.
    http://web.informatik.uni-bonn.de/I/publications/bkl-lumow-07.pdf
    للأسف، لا تعمل خوارزمية Pledge إذا وُجدت ممرات يمكن اجتيازها في اتجاه واحد فقط (مثل الطرق أحادية الاتجاه). وتبيّن هذه الورقة كيف يمكن الفرار في هذه الحالة رغم ذلك.
 
-## شكر وتقدير
+## Acknowledgements (شكر وتقدير)
 
 يتقدّم المؤلفان بالشكر إلى Martin Dietzfelbinger على تعليقاته الكثيرة القيّمة.

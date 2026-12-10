@@ -14,6 +14,6 @@ source: https://devopsroadmap.io/growth/mlops
 
 ---
 
-## مصادر مفيدة
+## Useful Resources (مصادر مفيدة)
 
 - [Awesome MLOps](https://ml-ops.org/): قائمة منتقاة بموارد عمليات التعلّم الآلي (Machine Learning Operations) ([المستودع](https://github.com/visenger/awesome-mlops)).

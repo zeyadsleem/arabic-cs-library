@@ -158,14 +158,63 @@ export const arabicLetterRatio = (markdown) => {
  *
  * @param {string} markdown @returns {string[]}
  */
+/** The contents of the last balanced parenthetical group at the end of a line.
+ *
+ * Headings nest: `Deleting a resource (DELETE) (حذف مورد (DELETE))`. The Arabic
+ * half is the outer group, so the scan counts depth instead of matching the
+ * innermost one.
+ *
+ * @param {string} line @returns {string|null}
+ */
+export const trailingParenthetical = (line) => {
+  const trimmed = line.trimEnd();
+  if (!trimmed.endsWith(')')) return null;
+  let depth = 0;
+  for (let i = trimmed.length - 1; i >= 0; i -= 1) {
+    const char = trimmed[i];
+    if (char === ')') depth += 1;
+    else if (char === '(') {
+      depth -= 1;
+      if (depth === 0) return trimmed.slice(i + 1, -1);
+    }
+  }
+  return null;
+};
+
+/** The Latin tokens a bilingual heading shares between its two halves.
+ *
+ * The terminology standard writes headings as `English (عربي)`, and the Arabic
+ * half keeps product and protocol names in Latin. A Latin token that appears in
+ * the Arabic half is the term the heading is about, not a line left untranslated.
+ *
+ * @param {string} line @returns {string}
+ */
+export const withoutSharedHeadingTerms = (line) => {
+  const arabicHalf = trailingParenthetical(line);
+  if (!arabicHalf) return line;
+  const shared = new Set(
+    (arabicHalf.match(/[A-Za-z][A-Za-z'’-]*/g) || []).map((token) => token.toLowerCase())
+  );
+  if (!shared.size) return line;
+  return line.replace(/[A-Za-z][A-Za-z'’-]*/g, (token) => (shared.has(token.toLowerCase()) ? '' : token));
+};
+
 export const untranslatedLines = (markdown) => {
   const found = [];
   for (const line of withoutDestinations(markdown).split('\n')) {
-    const words = line.split(/\s+/).filter((token) => LATIN_WORD.test(token));
+    // A bilingual heading carries its technical terms in Latin inside the Arabic
+    // half too ("(تهيئة CORS على HTTP API)"). Those tokens are the term, not
+    // untranslated English, so they are set aside before the line is measured.
+    const measured = HEADING_LINE.test(line) ? withoutSharedHeadingTerms(line) : line;
+    if (HEADING_LINE.test(line)) {
+      const text = line.replace(/^#+\s*/, '').replace(/`/g, '').trim().toLowerCase();
+      if (UNTRANSLATABLE_HEADINGS.has(text)) continue;
+    }
+    const words = measured.split(/\s+/).filter((token) => LATIN_WORD.test(token));
     const threshold = HEADING_LINE.test(line) ? UNTRANSLATED_HEADING_MINIMUM_WORDS : UNTRANSLATED_MINIMUM_WORDS;
     if (words.length < threshold) continue;
-    const arabic = (line.match(/[\u0621-\u064A]/g) || []).length;
-    const latin = (line.match(/[A-Za-z]/g) || []).length;
+    const arabic = (measured.match(/[\u0621-\u064A]/g) || []).length;
+    const latin = (measured.match(/[A-Za-z]/g) || []).length;
     if (arabic + latin === 0 || arabic / (arabic + latin) >= UNTRANSLATED_ARABIC_SHARE) continue;
     found.push(line.trim());
   }
@@ -223,6 +272,10 @@ export const unrenderedTags = (markdown) => {
 
 /** Below this share of Arabic letters the page is not translated. */
 export const ARABIC_RATIO_MINIMUM = 0.5;
+/** Body prose, headings excluded, below which the Arabic ratio is not judged:
+ * a short index page is mostly headings, and bilingual headings are the house
+ * style, so the ratio would call a translated page untranslated. */
+const SHORT_PAGE_PROSE_WORDS = 150;
 /** Above this many Latin words in a row the page still carries English prose. */
 export const LATIN_RUN_MAXIMUM = 20;
 /** A source page shorter than this is too small for a useful word comparison. */
@@ -236,6 +289,16 @@ const UNTRANSLATED_MINIMUM_WORDS = 12;
 /** Headings are short, so they clear the prose threshold by accident: the English
  * `## Removing keys and values from a dictionary` sat below the 12-word rule. */
 const UNTRANSLATED_HEADING_MINIMUM_WORDS = 4;
+
+/** Headings that carry nothing to translate.
+ *
+ * A product or project name is the name, in every language: `Spring Cloud
+ * Contract` and `Create React App` are not untranslated English, and writing
+ * Arabic beside them to satisfy a checker is padding. The list is exact-match
+ * and deliberately tiny: anything with a word that could be translated is real
+ * work, not an entry here.
+ */
+const UNTRANSLATABLE_HEADINGS = new Set(['spring cloud contract', 'create react app']);
 const UNTRANSLATED_ARABIC_SHARE = 0.2;
 /** A markdown heading line. Blockquote prefixes are excluded on purpose: a
  * `> # comment` line is a Python comment inside a quoted code block, not a
@@ -340,8 +403,26 @@ export const validatePageTranslation = (key, source, translation) => {
       )}% of the source prose — the page was summarized or truncated`
     );
   }
-  const ratio = arabicLetterRatio(translation.body);
-  if (ratio < ARABIC_RATIO_MINIMUM) {
+  // The ratio exists to catch a page nobody translated. A page whose body is a
+  // few headings and a couple of sentences cannot clear it once its headings are
+  // bilingual, which is the shape the terminology standard asks for, so pages
+  // below this prose threshold are exempt. The threshold is deliberately low: a
+  // real page of untranslated prose is far above it.
+  const bodyWithoutHeadings = withoutCodeFences(translation.body)
+    .split('\n')
+    .filter((line) => !HEADING_LINE.test(line))
+    .join('\n');
+  const shortPage = proseWordCount(bodyWithoutHeadings) < SHORT_PAGE_PROSE_WORDS;
+  // Headings are bilingual by the terminology standard, so their English says
+  // nothing about whether the page was translated. A page counts as translated
+  // when either its prose alone or the whole body clears the minimum: prose-only
+  // keeps a heading-heavy page from failing on style, whole-body keeps a page
+  // whose Arabic sits mostly in headings from being called untranslated.
+  const ratio = Math.max(
+    arabicLetterRatio(translation.body),
+    arabicLetterRatio(bodyWithoutHeadings)
+  );
+  if (!shortPage && ratio < ARABIC_RATIO_MINIMUM) {
     problems.push(
       `${key}: only ${Math.round(ratio * 100)}% Arabic letters outside code — the text is still English`
     );

@@ -2,23 +2,23 @@
 title: "الحل"
 ---
 
-إليك السياسة الكاملة، وأوامر CLI لتوصيلها، وشرحًا لكل قرار. سأستعرض كل بيان حتى ترى المنطق، لا النتيجة النهائية فقط.
+إليك السياسة الكاملة، وأوامر CLI لتوصيلها، وشرحًا لكل قرار. سأستعرض كل statement حتى ترى المنطق، لا النتيجة النهائية فقط.
 
-## لماذا ينجح هذا
+## Why this works (لماذا ينجح هذا)
 
-- تفصل السياسة بين أذونات مستوى الحاوية وأذونات مستوى الكائن، وهي حيلة IAM الأساسية التي تجعل التحكّم في وصول S3 يبدو أقل اعتباطية.
-- إذن CloudFront محدّد النطاق بتوزيع واحد، لذا يستطيع روبوت النشر تحديث الذاكرة المؤقتة التي يملكها فعلًا فقط.
-- فحص `get-caller-identity` الأخير يثبت أنك لم تُنشئ JSON لسياسة فحسب، بل أنشأت أصلًا يمكنه المصادقة ضمن الحدود التي أردتها.
-
-> **نصيحة**
->
-> إن أردت نسخة AWS من آليات السياسات أثناء عملك، فأبقِ [مرجع سياسات IAM بصيغة JSON](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html) و[مرجع الأمر `aws iam create-policy`](https://docs.aws.amazon.com/cli/latest/reference/iam/create-policy.html) مفتوحين.
-
-## السياسة
+- تفصل policy بين أذونات مستوى bucket وأذونات مستوى objects، وهي حيلة IAM الأساسية التي تجعل التحكّم في وصول S3 يبدو أقل اعتباطية.
+- إذن CloudFront محدّد النطاق بتوزيع واحد، لذا يستطيع **deploy bot (روبوت النشر)** تحديث cache التي يملكها فعلًا فقط.
+- فحص `get-caller-identity` الأخير يثبت أنك لم تُنشئ JSON لـ policy فحسب، بل أنشأت **principal (أصلًا)** يمكنه المصادقة ضمن الحدود التي أردتها.
 
 > **نصيحة**
 >
-> هذه السياسة متاحة باسم [`deploy-bot-policy.json`](https://github.com/stevekinney/scratch-lab/blob/main/policies/iam-policies/deploy-bot-policy.json) في مستودع Scratch Lab.
+> إن أردت نسخة AWS من آليات policies أثناء عملك، فأبقِ [مرجع سياسات IAM بصيغة JSON](https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_elements.html) و[مرجع الأمر `aws iam create-policy`](https://docs.aws.amazon.com/cli/latest/reference/iam/create-policy.html) مفتوحين.
+
+## The policy (السياسة)
+
+> **نصيحة**
+>
+> هذه policy متاحة باسم [`deploy-bot-policy.json`](https://github.com/stevekinney/scratch-lab/blob/main/policies/iam-policies/deploy-bot-policy.json) في مستودع Scratch Lab.
 
 أنشئ ملفًا باسم `deploy-bot-policy.json`:
 
@@ -48,9 +48,9 @@ title: "الحل"
 }
 ```
 
-### لماذا ثلاثة بيانات بدلًا من بيان واحد؟
+### Why three statements instead of one? (لماذا ثلاثة بيانات بدلًا من بيان واحد؟)
 
-يمكنك دمج إجراءات S3 في بيان واحد مع كلا ARN للمورد، هكذا:
+يمكنك دمج S3 actions في statement واحد مع كلا resource ARNs، هكذا:
 
 ```json
 {
@@ -72,13 +72,13 @@ title: "الحل"
 }
 ```
 
-تعمل النسختان بشكل متطابق. تقيّم AWS كل إجراء مقابل كل مورد في المصفوفات—فـ`s3:ListBucket` يطابق ARN الحاوية، و`s3:PutObject`/`s3:DeleteObject` يطابقان ARN الكائنات. والنسخة المدمجة أكثر إيجازًا. أما النسخة المفصولة فتجعل من الواضح أي إجراءات تخص أي موارد. وكلا النهجين مقبول؛ اختر ما يراه فريقك أكثر قابلية للقراءة.
+تعمل النسختان بشكل متطابق. تقيّم AWS كل action مقابل كل resource في المصفوفات—فـ`s3:ListBucket` يطابق bucket ARN، و`s3:PutObject`/`s3:DeleteObject` يطابقان object ARN. والنسخة المدمجة أكثر إيجازًا. أما النسخة المفصولة فتجعل من الواضح أي actions تخص أي resources. وكلا النهجين مقبول؛ اختر ما يراه فريقك أكثر قابلية للقراءة.
 
-نسخة البيانات الثلاث أكثر توثيقًا لذاتها قليلًا: كل Sid يخبرك بالضبط بما يخصّه ذلك القسم. وعندما تنمو السياسة إلى عشرة أو خمسة عشر بيانًا، فإن الوضوح الإضافي يغطّي كلفته.
+نسخة statements الثلاث أكثر توثيقًا لذاتها قليلًا: كل Sid يخبرك بالضبط بما يخصّه ذلك القسم. وعندما تنمو policy إلى عشرة أو خمسة عشر statements، فإن الوضوح الإضافي يغطّي كلفته.
 
-## شرح البيان تلو البيان
+## Statement-by-statement breakdown (شرح البيان تلو البيان)
 
-### البيان 1: AllowS3ObjectSync
+### Statement 1: AllowS3ObjectSync (البيان 1)
 
 ```json
 {
@@ -90,12 +90,12 @@ title: "الحل"
 ```
 
 - **`s3:PutObject`**—يطلبه `aws s3 sync` لتحميل الملفات الجديدة أو المتغيّرة.
-- **`s3:DeleteObject`**—يطلبه `aws s3 sync --delete` لإزالة الملفات من S3 التي لم تعد موجودة في دليل البناء المحلي. وبدونه، تتراكم الملفات القديمة في حاويتك.
-- **المورد ينتهي بـ`/*`**—تعمل هذه الإجراءات على كائنات فردية داخل الحاوية، لا على الحاوية نفسها. ونمط البدل `/*` يطابق كل مفتاح كائن في الحاوية.
+- **`s3:DeleteObject`**—يطلبه `aws s3 sync --delete` لإزالة الملفات من S3 التي لم تعد موجودة في دليل البناء المحلي. وبدونه، تتراكم الملفات القديمة في bucket الخاص بك.
+- **resource ينتهي بـ`/*`**—تعمل هذه actions على objects فردية داخل bucket، لا على bucket نفسه. و**wildcard (نمط البدل)** `/*` يطابق كل object key في bucket.
 
-ما لا تسمح به: `s3:GetObject` (قراءة الملفات مرة أخرى)، أو `s3:DeleteBucket` (حذف الحاوية نفسها)، أو أي إجراء S3 آخر. يستطيع روبوت النشر دفع الملفات وإزالة القديم منها. هذا كل شيء.
+ما لا تسمح به: `s3:GetObject` (قراءة الملفات مرة أخرى)، أو `s3:DeleteBucket` (حذف الحاوية نفسها)، أو أي S3 action آخر. يستطيع deploy bot دفع الملفات وإزالة القديم منها. هذا كل شيء.
 
-### البيان 2: AllowS3ListBucket
+### Statement 2: AllowS3ListBucket (البيان 2)
 
 ```json
 {
@@ -106,12 +106,12 @@ title: "الحل"
 }
 ```
 
-- **`s3:ListBucket`**—يطلبه `aws s3 sync` لمقارنة الدليل المحلي بما هو موجود بالفعل في الحاوية. وبدون إذن السرد، لا يستطيع sync تحديد الملفات التي يجب تحميلها أو حذفها.
-- **المورد بلا `/*`**—`ListBucket` عملية على مستوى الحاوية، لا على مستوى الكائن. ويشير ARN إلى الحاوية نفسها.
+- **`s3:ListBucket`**—يطلبه `aws s3 sync` لمقارنة الدليل المحلي بما هو موجود بالفعل في bucket. وبدون إذن السرد، لا يستطيع sync تحديد الملفات التي يجب تحميلها أو حذفها.
+- **resource بلا `/*`**—`ListBucket` عملية على مستوى bucket، لا على مستوى object. ويشير ARN إلى bucket نفسه.
 
-هذا هو الفرق الذي يوقع الناس في الخطأ أكثر من غيره. وكما ورد في [كتابة أول سياسة IAM لك](https://stevekinney.com/courses/aws/writing-your-first-iam-policy)، فإن الخلط بين ARN الحاوية وARN الكائن هو السبب الأكثر شيوعًا لجلسات تصحيح «سياستي لا تعمل».
+هذا هو الفرق الذي يوقع الناس في الخطأ أكثر من غيره. وكما ورد في [كتابة أول سياسة IAM لك](https://stevekinney.com/courses/aws/writing-your-first-iam-policy)، فإن الخلط بين bucket ARN وobject ARN هو السبب الأكثر شيوعًا لجلسات تصحيح «policy لا تعمل».
 
-### البيان 3: AllowCloudFrontInvalidation
+### Statement 3: AllowCloudFrontInvalidation (البيان 3)
 
 ```json
 {
@@ -123,16 +123,16 @@ title: "الحل"
 ```
 
 - **`cloudfront:CreateInvalidation`**—يخبر CloudFront بإبطال النسخ المخزّنة مؤقتًا من ملفاتك في مواقع الحافة حول العالم حتى يرى المستخدمون أحدث نشر.
-- **المورد يستهدف توزيعًا واحدًا محدّدًا**—لا يستطيع روبوت النشر إبطال ذاكرة إلا هذا التوزيع، ولا أي توزيع آخر في الحساب.
-- **لا منطقة في ARN**—CloudFront خدمة عالمية، لذا فمقطع المنطقة في ARN فارغ (`::` بين `cloudfront` ومعرّف الحساب).
+- **resource يستهدف distribution واحدًا محدّدًا**—لا يستطيع deploy bot إبطال cache إلا هذا distribution، ولا أي distribution آخر في الحساب.
+- **لا region في ARN**—CloudFront خدمة عالمية، لذا فمقطع region في ARN فارغ (`::` بين `cloudfront` ومعرّف الحساب).
 
-ما لا تسمح به: `cloudfront:UpdateDistribution` (تغيير إعدادات التوزيع)، أو `cloudfront:DeleteDistribution` (إزالة التوزيع)، أو الإبطال على توزيعات أخرى. يستطيع روبوت النشر مسح الذاكرة المؤقتة. وانتهى الأمر.
+ما لا تسمح به: `cloudfront:UpdateDistribution` (تغيير إعدادات distribution)، أو `cloudfront:DeleteDistribution` (إزالة distribution)، أو الإبطال على distributions أخرى. يستطيع deploy bot مسح cache. وانتهى الأمر.
 
-## جولة كاملة في CLI
+## Full CLI walkthrough (جولة كاملة في CLI)
 
 إليك كل الأوامر بالتسلسل:
 
-### إنشاء المستخدم
+### Create the user (إنشاء المستخدم)
 
 ```bash
 aws iam create-user \
@@ -141,7 +141,7 @@ aws iam create-user \
   --output json
 ```
 
-### إنشاء مفاتيح الوصول
+### Create access keys (إنشاء مفاتيح الوصول)
 
 ```bash
 aws iam create-access-key \
@@ -152,7 +152,7 @@ aws iam create-access-key \
 
 احفظ `AccessKeyId` و`SecretAccessKey` من الاستجابة.
 
-### إنشاء السياسة
+### Create the policy (إنشاء السياسة)
 
 ```bash
 aws iam create-policy \
@@ -162,7 +162,7 @@ aws iam create-policy \
   --output json
 ```
 
-تتضمّن الاستجابة ARN الخاص بالسياسة:
+تتضمّن الاستجابة policy ARN:
 
 ```json
 {
@@ -179,7 +179,7 @@ aws iam create-policy \
 }
 ```
 
-### إرفاق السياسة بالمستخدم
+### Attach the policy to the user (إرفاق السياسة بالمستخدم)
 
 ```bash
 aws iam attach-user-policy \
@@ -189,15 +189,15 @@ aws iam attach-user-policy \
   --output json
 ```
 
-### تهيئة ملف تعريف CLI لروبوت النشر
+### Configure a CLI profile for the deploy bot (تهيئة ملف تعريف CLI لروبوت النشر)
 
 ```bash
 aws configure --profile deploy-bot
 ```
 
-أدخل معرّف مفتاح الوصول، ومفتاح الوصول السرّي، و`us-east-1`، و`json`.
+أدخل access key ID، وsecret access key، و`us-east-1`، و`json`.
 
-### التحقّق من الهوية
+### Verify the identity (التحقّق من الهوية)
 
 ```bash
 aws sts get-caller-identity \
@@ -216,7 +216,7 @@ aws sts get-caller-identity \
 }
 ```
 
-### اختبار رفض الإجراءات غير المصرّح بها
+### Test that unauthorized actions are denied (اختبار رفض الإجراءات غير المصرّح بها)
 
 ```bash
 aws iam list-users \
@@ -225,11 +225,11 @@ aws iam list-users \
   --output json
 ```
 
-المتوقّع: خطأ `AccessDenied`. وهذا سلوك صحيح—فروبوت النشر لا يملك أذونات IAM. والسياسة تفعل بالضبط ما ينبغي.
+المتوقّع: خطأ `AccessDenied`. وهذا سلوك صحيح—فـ deploy bot لا يملك أذونات IAM. والـ policy تفعل بالضبط ما ينبغي.
 
-## هدف إضافي: منع صريح على DeleteBucket
+## Stretch goal: explicit Deny on DeleteBucket (هدف إضافي: منع صريح على DeleteBucket)
 
-إن كنت قد حاولت الهدف الإضافي بإضافة منع صريح لـ`s3:DeleteBucket`، فهذا ما يبدو عليه:
+إن كنت قد حاولت الهدف الإضافي بإضافة **explicit deny (منع صريح)** لـ`s3:DeleteBucket`، فهذا ما يبدو عليه:
 
 ```json
 {
@@ -263,4 +263,4 @@ aws iam list-users \
 }
 ```
 
-بيان `DenyBucketDeletion` زائد تقنيًا هنا—فرُوبوت النشر لا يملك أي Allow لـ`s3:DeleteBucket`، فهو ممنوع ضمنًا بالفعل. لكن كما نوقش في [مبدأ أقل امتياز](https://stevekinney.com/courses/aws/principle-of-least-privilege)، تعمل بيانات المنع الصريح كـ**حواجز أمان**. فإن عدّل أحدهم هذه السياسة لاحقًا وأضاف `s3:*` إلى بيان Allow بالخطأ، فسيظل المنع الصريح يمنع حذف الحاوية. دفاع في العمق.
+statement `DenyBucketDeletion` زائد تقنيًا هنا—فـ deploy bot لا يملك أي Allow لـ`s3:DeleteBucket`، فهو ممنوع ضمنًا بالفعل. لكن كما نوقش في [مبدأ أقل امتياز](https://stevekinney.com/courses/aws/principle-of-least-privilege)، تعمل statements المنع الصريح كـ**guardrails (حواجز أمان)**. فإن عدّل أحدهم هذه السياسة لاحقًا وأضاف `s3:*` إلى statement Allow بالخطأ، فسيظل المنع الصريح يمنع حذف bucket. دفاع في العمق.

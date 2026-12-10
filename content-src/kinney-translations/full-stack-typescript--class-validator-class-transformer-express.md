@@ -2,13 +2,13 @@
 title: "التحقق بالأصناف وتحويل الكائنات"
 ---
 
-بينما يوفّر فحص الأنواع الأساسي ومكتبات مثل [Zod](https://www.npmjs.com/package/zod) تحققًا متينًا، قد تحتاج السيناريوهات المتقدّمة إلى تقنيات أكثر تطورًا. ويستعرض هذا الدليل استخدام [`class-validator`](https://www.npmjs.com/package/class-validator) و[`class-transformer`](https://www.npmjs.com/package/class-transformer) للتحقق الكائني، فضلًا عن صياغة حرّاس أنواع مخصّصين لمنطق معقّد.
+بينما يوفّر فحص الأنواع الأساسي ومكتبات مثل [Zod](https://www.npmjs.com/package/zod) تحققًا متينًا، قد تحتاج السيناريوهات المتقدّمة إلى تقنيات أكثر تطورًا. ويستعرض هذا الدليل استخدام [`class-validator`](https://www.npmjs.com/package/class-validator) و[`class-transformer`](https://www.npmjs.com/package/class-transformer) للتحقق الكائني، فضلًا عن صياغة **type guards (حرّاس أنواع)** مخصّصين لمنطق معقّد.
 
-## التحقق الكائني باستخدام `class-validator` و`class-transformer`
+## Object-oriented validation with `class-validator` and `class-transformer` (التحقق الكائني باستخدام `class-validator` و`class-transformer`)
 
 يعمل `class-validator` و`class-transformer` معًا بشكل تآزري لتوفير تحقق كائني قوي. ويستخدم `class-validator` المزيّنات (decorators) لتعريف قواعد التحقق، بينما يتولّى `class-transformer` تحويلات الكائنات.
 
-### التثبيت
+### Installation (التثبيت)
 
 ```bash
 npm install class-validator class-transformer reflect-metadata
@@ -18,9 +18,9 @@ npm install class-validator class-transformer reflect-metadata
 
 - [`class-validator`](https://www.npmjs.com/package/class-validator): للتحقق القائم على المزيّنات
 - [`class-transformer`](https://www.npmjs.com/package/class-transformer): لتحويل الكائنات
-- [`reflect-metadata`](https://www.npmjs.com/package/reflect-metadata): مطلوب لبيانات المزيّنات الوصفية
+- [`reflect-metadata`](https://www.npmjs.com/package/reflect-metadata): مطلوب لبيانات **decorator metadata (المزيّنات الوصفية)**
 
-### تفعيل بيانات المزيّنات الوصفية:
+### Enable decorator metadata: (تفعيل بيانات المزيّنات الوصفية:)
 
 تأكد من استيراد `reflect-metadata` في أعلى ملف الدخول لديك (مثل `index.ts`):
 
@@ -40,7 +40,7 @@ import 'reflect-metadata'; // Import reflect-metadata once in your app
 }
 ```
 
-### تعريف أصناف التحقق:
+### Define validation classes: (تعريف أصناف التحقق:)
 
 أنشئ أصنافًا تمثّل أجسام طلباتك، واستخدم المزيّنات من `class-validator` لتعريف قواعد التحقق.
 
@@ -67,7 +67,7 @@ export class CreateUserDto {
 }
 ```
 
-### وسيط التحقق:
+### Validation middleware: (وسيط التحقق:)
 
 أنشئ وسيطًا للتحقق من الطلبات الواردة باستخدام `class-validator` و`class-transformer`.
 
@@ -89,7 +89,7 @@ export async function validateDto(req: Request, res: Response, next: NextFunctio
 }
 ```
 
-### استخدام وسيط التحقق في المسارات:
+### Using validation middleware in routes: (استخدام وسيط التحقق في المسارات:)
 
 طبّق الوسيط على مساراتك.
 
@@ -109,11 +109,11 @@ app.post('/users', validateDto, (req: Request<{}, {}, CreateUserDto>, res: Respo
 });
 ```
 
-## حرّاس أنواع مخصّصون للتحقق المعقّد
+## Custom type guards for complex validation (حرّاس أنواع مخصّصون للتحقق المعقّد)
 
-لمنطق التحقق الذي يتجاوز المزيّنات البسيطة، يوفّر حرّاس الأنواع المخصّصون مرونة.
+لمنطق التحقق الذي يتجاوز المزيّنات البسيطة، يوفّر الـ type guards المخصّصون مرونة.
 
-### مثال: التحقق من صيغة تاريخ مخصّصة
+### Example: validating a custom date format (مثال: التحقق من صيغة تاريخ مخصّصة)
 
 ```typescript
 function isValidCustomDate(value: any): value is string {
@@ -145,9 +145,9 @@ app.post('/events', validateEventRequest, (req: Request<any, any, EventRequest>,
 });
 ```
 
-### الفوائد
+### Benefits (الفوائد)
 
 - **التحقق الكائني:** يوفّر `class-validator` و`class-transformer` مقاربة منظّمة للتحقق.
-- **قابلية إعادة الاستخدام:** يمكن إعادة استخدام أصناف التحقق والوسيط في أنحاء تطبيقك.
-- **المرونة:** يتعامل حرّاس الأنواع المخصّصون مع منطق تحقق معقّد.
-- **الوضوح:** تُحسّن المزيّنات وحرّاس الأنواع وضوح الشيفرة.
+- **قابلية إعادة الاستخدام:** يمكن إعادة استخدام **validation classes (أصناف التحقق)** والوسيط في أنحاء تطبيقك.
+- **المرونة:** يتعامل الـ type guards المخصّصون مع منطق تحقق معقّد.
+- **الوضوح:** تُحسّن المزيّنات والـ type guards وضوح الشيفرة.

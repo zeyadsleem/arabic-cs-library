@@ -73,7 +73,7 @@ print(account.balance) # This refers to the data attribute balance attached to t
 print(balance) # THIS CAUSES AN ERROR, as there is no such independent variable available, and the object reference is missing
 ```
 
-## إضافة باني
+## Adding a constructor (إضافة باني)
 
 رأينا في المثال أعلاه أنه يمكن إنشاء نسخة جديدة من صنف باستدعاء تابع باني الصنف هكذا: `NameOfClass()`. ثم أضفنا في ما سبق خصائص بيانية إلى الكائن منفصلًا، لكن من المريح أكثر غالبًا تمرير هذه القيم الأولية للخصائص مباشرة عند إنشاء الكائن. ففي المثال أعلاه كان لدينا أولًا كائن `BankAccount` بلا هذه الخصائص، ولم توجد الخصائص إلا بعد الإعلان عنها صريحًا.
 
@@ -262,7 +262,7 @@ The genre of the book High Adventure is autobiography
 - خاصية bidirectional (قيمة منطقية)
 
 
-## استخدام كائنات مكوَّنة من أصنافك الخاصة
+## Using objecs formed from your own classes (استخدام كائنات مكوَّنة من أصنافك الخاصة)
 
 لا تختلف الكائنات المكوَّنة من تعريفات أصنافك الخاصة عن أي كائنات Python أخرى. فيمكن تمريرها كوسائط وقيم مُعادة مثل أي كائن آخر. ويمكننا، مثلًا، كتابة بعض الدوال المساعدة للتعامل مع الحسابات المصرفية:
 

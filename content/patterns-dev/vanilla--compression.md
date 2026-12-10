@@ -1,5 +1,5 @@
 ---
-title: ضغط JavaScript (Compressing JavaScript)
+title: "Compressing JavaScript (ضغط JavaScript)"
 lang: ar
 source: https://www.patterns.dev/vanilla/compression/
 ---
@@ -16,7 +16,7 @@ JavaScript هو ثاني أكبر [مساهم في حجم الصفحة](https://
 - لاحظ Oyo انخفاضًا بنسبة **15–20%**، ولاحظت Wix انخفاضًا بنسبة **21–25%** في أحجام الملفات بعد الانتقال إلى **ضغط Brotli بدل Gzip**.
 - **compress(a + b) <= compress(a) + compress(b)** - تمنح الحزمة الكبيرة الواحدة ضغطًا أفضل من عدة حزم صغيرة. وهذا يسبب مقايضة الدقة، حيث تتعارض **إزالة التكرار والتخزين المؤقت** مع أداء المتصفح والضغط. ويمكن أن يساعد التقسيم الدقيق على التعامل مع هذه المقايضة.
 
-## ضغط HTTP
+## HTTP compression (ضغط HTTP)
 
 يقلل الضغط أحجام المستندات والملفات، فتستهلك مساحة قرص أقل ويمكن نقلها عبر الشبكة بسرعة. يستخدم ضغط HTTP هذا المفهوم البسيط لضغط محتوى المواقع، وتقليل [أوزان الصفحات](https://almanac.httparchive.org/en/2020/page-weight)، وخفض متطلبات النطاق الترددي، وتحسين الأداء.
 
@@ -28,7 +28,7 @@ JavaScript هو ثاني أكبر [مساهم في حجم الصفحة](https://
 
 لأنك تريد كل شيفرة JS صالحة في المتصفح، استخدم خوارزميات ضغط غير فاقد للبيانات لشيفرة JavaScript. وقبل ضغط JS، تساعد عملية التصغير على إزالة الصياغة غير الضرورية وتقليلها إلى الشيفرة المطلوبة للتنفيذ فقط.
 
-## التصغير
+## Minification (التصغير)
 
 لتقليل أحجام الحمولة، يمكنك تصغير JavaScript قبل الضغط. و[التصغير](https://web.dev/reduce-network-payloads-using-text-compression/#minification) يكمّل الضغط بإزالة المسافات والشيفرة غير الضرورية لإنشاء ملف أصغر صالح. نستخدم أثناء الكتابة فواصل أسطر ومسافات بادئة وأسماء متغيرات ذات دلالة وتعليقات لتحسين القراءة والصيانة، لكنها لا تلزم المتصفح للتنفيذ. ويقلل التصغير الشيفرة إلى الحد الأدنى اللازم.
 
@@ -36,7 +36,7 @@ JavaScript هو ثاني أكبر [مساهم في حجم الصفحة](https://
 
 تتوفر أدوات متعددة لتصغير موارد [HTML وCSS وJS](https://developers.google.com/speed/docs/insights/MinifyResources). و[Terser](https://github.com/terser-js/terser) أداة شائعة لضغط JavaScript لدعم ES6+، ويأتي [Webpack](https://webpack.js.org/) v4 مع إضافتها افتراضيًا لإنشاء ملفات بناء مصغرة. ويمكن استخدام `TerserWebpackPlugin` مع الإصدارات الأقدم أو Terser كأداة CLI دون أداة تجميع.
 
-## الضغط الساكن مقابل الديناميكي
+## Static vs. dynamic compression (الضغط الساكن مقابل الديناميكي)
 
 يساعد التصغير على تقليل أحجام الملفات بدرجة كبيرة، لكن ضغط JS قد يحقق مكاسب أكبر. يمكنك تنفيذ ضغط الخادم (server-side) بطريقتين.
 
@@ -46,7 +46,7 @@ JavaScript هو ثاني أكبر [مساهم في حجم الصفحة](https://
 
 يمكنك استخدام الضغط الساكن أو الديناميكي حسب نوع محتوى التطبيق. ويمكنك تمكين النوعين بخوارزميات شائعة، لكن مستويات الضغط الموصى بها تختلف في كل حالة. فلننظر إلى خوارزميات الضغط لفهم ذلك.
 
-## خوارزميات الضغط
+## Compression algorithms (خوارزميات الضغط)
 
 [Gzip](https://datatracker.ietf.org/doc/html/rfc1952) و[Brotli](https://opensource.googleblog.com/2015/09/introducing-brotli-new-compression.html) هما [الخوارزميتان الأكثر شيوعًا](https://almanac.httparchive.org/en/2020/compression#fig-5) المستخدمتان في ضغط بيانات HTTP اليوم.
 
@@ -70,7 +70,7 @@ JavaScript هو ثاني أكبر [مساهم في حجم الصفحة](https://
 
 حسّنت المواقع ذات قاعدة المستخدمين الكبيرة، مثل [OYO](https://tech.oyorooms.com/how-brotli-compression-gave-us-37-latency-improvement-14d41e50fee4) و[Wix](https://web.dev/wix/#brotli-compression-(vs.-gzip))، أدائها كثيرًا بعد استبدال Gzip بـ Brotli.
 
-### مقارنة Gzip وBrotli
+### Comparing Gzip and Brotli (مقارنة Gzip وBrotli)
 
 يعرض [الجدول التالي](https://paulcalvano.com/2018-07-25-brotli-compression-how-much-will-it-reduce-your-content/) مقارنة معيارية لنسب وسرعات ضغط Brotli وGzip عند مستويات مختلفة.
 
@@ -86,7 +86,7 @@ JavaScript هو ثاني أكبر [مساهم في حجم الصفحة](https://
 
 لننظر الآن إلى طريقة تواصل الخوادم والمتصفحات حول تنسيق الضغط المختار.
 
-## تمكين الضغط
+## Enabling compression (تمكين الضغط)
 
 يمكنك تمكين الضغط الساكن أثناء البناء. إذا استخدمت Webpack لتجميع الشيفرة، فيمكنك استخدام [CompressionPlugin](https://github.com/webpack-contrib/compression-webpack-plugin) لضغط Gzip أو [BrotliWebpackPlugin](https://github.com/mynameiswhm/brotli-webpack-plugin) لضغط Brotli. ويمكن إضافة الإضافة إلى ملف إعداد Webpack كما يلي.
 
@@ -97,7 +97,8 @@ plugins: [
 //...
 new CompressionPlugin(),
 ],
-};```
+};
+```
 
 يوفر Next.js [ضغط Gzip افتراضيًا](https://nextjs.org/docs/api-reference/next.config.js/compression)، لكنه يوصي بتمكينه على وكيل HTTP مثل Nginx. ويدعم كل من Gzip وBrotli على [منصة Vercel](https://vercel.com/docs/concepts/edge-network/compression) عند مستوى الوكيل.
 
@@ -107,7 +108,7 @@ new CompressionPlugin(),
 
 يُنصح بـ Brotli بدل خوارزميات الضغط الأخرى لأنه ينتج ملفات أصغر. يمكنك تمكين Gzip كبديل للمتصفحات التي لا تدعم Brotli. وإذا أعدت التهيئة بنجاح، سيعيد الخادم رأس استجابة HTTP [Content-Encoding](https://developer.mozilla.org/docs/Web/HTTP/Headers/Content-Encoding) للإشارة إلى الخوارزمية المستخدمة، مثل `Content-Encoding: br`.
 
-## تدقيق الضغط
+## Auditing compression (تدقيق الضغط)
 
 يمكنك التحقق مما إذا كان الخادم ضغط السكربتات أو النصوص التي نزلتها في Chrome -> DevTools -> network -> Headers. وتعرض DevTools ترميز المحتوى المستخدم في الاستجابة كما هو موضح أدناه.
 
@@ -119,7 +120,7 @@ new CompressionPlugin(),
 
 مصدر الصورة: [https://web.dev/uses-text-compression/#how-to-enable-text-compression-on-your-server](https://web.dev/uses-text-compression/#how-to-enable-text-compression-on-your-server)
 
-## ضغط JavaScript ودقة التحميل
+## JavaScript compression and loading granularity (ضغط JavaScript ودقة التحميل)
 
 لفهم تأثيرات ضغط JavaScript تمامًا، عليك أيضًا النظر في جوانب أخرى لتحسين JavaScript، مثل [التقسيم حسب المسار](https://www.patterns.dev/posts/route-based/) و[تقسيم الشيفرة](https://webpack.js.org/guides/code-splitting/) و[التجميع](https://www.patterns.dev/posts/bundle-splitting/).
 
@@ -127,7 +128,7 @@ new CompressionPlugin(),
 
 لنغطي بعض التعريفات الأساسية المتعلقة لتقسيم الشيفرة والتجميع قبل بيان كيفية تأثير ذلك في الضغط.
 
-### مصطلحات التجميع
+### Bundling terminology (مصطلحات التجميع)
 
 فيما يلي بعض المصطلحات المهمة المتعلقة بنقاشنا.
 
@@ -150,7 +151,7 @@ new CompressionPlugin(),
 
 بهذه الخلفية، لنناقش التفاعل بين دقة التحميل والضغط.
 
-### مقايضة الدقة
+### The granularity trade-off (مقايضة الدقة)
 
 في العالم المثالي، يجب أن تحقق استراتيجية الدقة والتقسيم الأهداف التالية، وهي أهداف متعارضة فيما بينها.
 
@@ -210,6 +211,6 @@ new CompressionPlugin(),
 
 طُبقت استراتيجية التقسيم الدقيق أيضًا في [Gatsby](https://github.com/gatsbyjs/gatsby/pull/22253) ولوحظت فوائد مماثلة.
 
-## الخاتمة
+## Conclusion (الخاتمة)
 
 لا يمكن للضغط وحده حل مشكلات أداء JavaScript كلها، لكن فهم طريقة عمل المتصفحات وأدوات التجميع في الخلفية يساعد على إنشاء استراتيجية تجميع أفضل تدعم ضغطًا أفضل. ويجب معالجة مشكلة دقة التحميل عبر منصات مختلفة في النظام البيئي. قد يكون التقسيم الدقيق خطوة في هذا الاتجاه، لكننا ما زلنا بعيدين عن الحل.

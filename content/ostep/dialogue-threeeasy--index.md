@@ -1,5 +1,5 @@
 ---
-title: "حوار: القطع الثلاث السهلة"
+title: "Chapter 1 Dialogue: The Three Easy Pieces (الفصل 1: حوار: القطع الثلاث السهلة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

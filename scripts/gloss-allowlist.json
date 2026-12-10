@@ -1,7 +1,398 @@
 [
   {
+    "course": "kinney",
     "page": "content/kinney/react-performance--index.md",
     "term": "Cumulative Layout Shift",
     "reason": "The source page misspells it as \"Cummulative Layout Shift\"; the gloss is right and the source is wrong."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-01--exercises.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-01--exercises.md",
+    "term": "6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022",
+    "reason": "Course-title line in the attribution sentence, not a term gloss."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-01--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-01--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-02--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-02--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-03--exercises.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-03--exercises.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-03--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-03--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-04--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-04--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-05--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-05--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-06--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-06--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-07--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-07--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-08--exercises.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-08--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-08--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-09--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-09--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-10--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-10--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-11--notes.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-11--notes.md",
+    "term": "خريف 2022",
+    "reason": "Semester label inside the attribution line, alongside the author byline."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-11--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-11--transcript.md",
+    "term": "طالب",
+    "reason": "Speaker label: an unnamed student, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-12--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-12--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-13--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-13--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-14--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-14--transcript.md",
+    "term": "طالب",
+    "reason": "Speaker label: an unnamed student, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-15--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-15--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-16--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-16--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-17--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-17--transcript.md",
+    "term": "طالب",
+    "reason": "Speaker label: an unnamed student, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-18--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-18--transcript.md",
+    "term": "طالب",
+    "reason": "Speaker label: an unnamed student, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-19--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-19--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-20--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-20--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-21--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-21--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-22--notes.md",
+    "term": "2+",
+    "reason": "Mathematical expression in bold, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-22--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-22--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-23--notes.md",
+    "term": "2 +",
+    "reason": "Mathematical expression in bold, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-23--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-23--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-24--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-24--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-25--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-25--transcript.md",
+    "term": "أحد الحضور",
+    "reason": "Speaker label: an unnamed audience member, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-26--transcript.md",
+    "term": "آنا بيل",
+    "reason": "Speaker label / author byline: a person's name, not a term."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-26--transcript.md",
+    "term": "طالب",
+    "reason": "Speaker label: an unnamed student, not a term."
+  },
+  {
+    "course": "mooc",
+    "page": "content/mooc/auxiliary--exam.md",
+    "term": "تبدأ في الساعة 6:00 مساءً",
+    "reason": "Exam start time in bold, not a term gloss: there is no English term to lead with."
+  },
+  {
+    "course": "mooc",
+    "page": "content/mooc/auxiliary--exam_adv.md",
+    "term": "تبدأ في الساعة 6:00 مساءً",
+    "reason": "Exam start time in bold, not a term gloss: there is no English term to lead with."
+  },
+  {
+    "course": "mooc",
+    "page": "content/mooc/auxiliary--exam_intro.md",
+    "term": "تبدأ في الساعة 6:00 مساءً",
+    "reason": "Exam start time in bold, not a term gloss: there is no English term to lead with."
+  },
+  {
+    "course": "mooc",
+    "page": "content/mooc/part-9--6-more-examples-with-classes.md",
+    "term": "2 +",
+    "reason": "Arithmetic fragment in bold inside an example, not a term gloss."
   }
 ]
