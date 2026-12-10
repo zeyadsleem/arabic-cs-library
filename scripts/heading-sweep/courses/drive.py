@@ -7,8 +7,9 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from headings import (iter_headings, clean, split_anchor, is_violation,
-                       md_headings, html_headings, url_headings, align,
+                       md_headings, html_headings, url_headings, arabic_part,
                        compose, similarity, ARA, LAT)
+from dpalign import align_dp
 
 
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'srcache')
@@ -174,8 +175,15 @@ def report(course, verbose=0):
             stats['no_english'] += len(bad)
             continue
         en = source_headings(spec)
-        arl = [(lvl, clean(t)) for idx, lvl, t in ar]
-        pairs, unmatched = align(arl, en)
+        # Same aligner apply.py uses. The positional align() this used to call is
+        # the one the README warns about: one missing source section shifts a
+        # whole page by a heading or more.
+        ars = []
+        for idx, lvl, t in ar:
+            core, anchor = split_anchor(clean(t))
+            _, gloss = arabic_part(core, '')
+            ars.append(dict(level=lvl, core=core, anchor=anchor, gloss=gloss))
+        pairs, unmatched = align_dp(ars, en) if en else ([], list(range(len(ars))))
         pairmap = {i: j for i, j in pairs}
         for i, (idx, lvl, t) in enumerate(ar):
             if not is_violation(t):

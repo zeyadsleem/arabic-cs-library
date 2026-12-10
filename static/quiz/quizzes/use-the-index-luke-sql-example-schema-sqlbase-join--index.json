@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-sqlbase-join/index",
+  "title": "سكربتات أمثلة SQLBase لـ«معامل الربط»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sqlbase-join",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لأيّ قاعدة بيانات كُتبت شيفرة `create` و`insert` في هذا القسم؟",
+      "options": [
+        "Gupta/Unify SQLBase",
+        "MySQL",
+        "PostgreSQL",
+        "SQL Server"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات Gupta/Unify SQLBase.»"
+    }
+  ]
+}

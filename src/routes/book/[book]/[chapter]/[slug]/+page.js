@@ -1,10 +1,5 @@
 import { error } from '@sveltejs/kit';
-import {
-  getBook,
-  getPrevNext,
-  loadSection,
-  sectionPath,
-} from '$lib/content.js';
+import { getBook, getPrevNext, sectionPath } from '$lib/content.js';
 
 export const entries = () =>
   import('$lib/content.js').then(({ books }) =>
@@ -34,7 +29,6 @@ export async function load({ params }) {
   if (!section) {
     throw error(404, 'القسم غير موجود');
   }
-  const content = await loadSection(params.book, params.chapter, params.slug);
   const { prev, next } = getPrevNext(params.book, params.chapter, params.slug);
-  return { book, chapter, section, content, prev, next, sectionPath };
+  return { book, chapter, section, prev, next, sectionPath };
 }

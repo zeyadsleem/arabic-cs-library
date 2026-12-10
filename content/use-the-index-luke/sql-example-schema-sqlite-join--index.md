@@ -1,10 +1,10 @@
 ---
-title: "سكربتات أمثلة SQLite لـ«عملية الربط»"
+title: "SQLite Example Scripts for “The Join Operation” (سكربتات أمثلة SQLite لـ«عملية الربط»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sqlite/join
 ---
 
-يحتوي هذا القسم على شيفرة `create` و`insert` لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات MySQL.
+يحتوي هذا القسم على شيفرة `create` و`insert` لتشغيل أمثلة [الفصل 4*عملية الربط*](/book/use-the-index-luke/sql-join/index) في قاعدة بيانات SQLite.
 
 ```sql
 CREATE TABLE sales (

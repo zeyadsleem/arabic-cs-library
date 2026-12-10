@@ -1,5 +1,5 @@
 ---
-title: "سكربتات SQL Server لـ«الإدراج والحذف والتحديث»"
+title: "SQL Server Scripts for “Insert, Delete and Update” (سكربتات SQL Server لـ«الإدراج والحذف والتحديث»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/dml
 ---

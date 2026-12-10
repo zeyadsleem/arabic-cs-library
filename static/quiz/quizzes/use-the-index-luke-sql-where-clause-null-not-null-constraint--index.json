@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-null-not-null-constraint/index",
+  "title": "فهرسة IS NULL",
+  "version": 1,
+  "questions": [
+    {
+      "id": "null-isnull",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يجب أن يحتويه الفهرس لفهرسة شرط `IS NULL` في Oracle؟",
+      "options": [
+        "عموداً لا يمكن أن يكون `NULL` أبداً",
+        "عمودين على الأقل",
+        "قيداً فريداً",
+        "جملة `where` في تعريفه"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لفهرسة شرط `IS NULL` في قاعدة بيانات Oracle، يجب أن يحتوي الفهرس على عمود لا يمكن أن يكون `NULL` أبداً.»"
+    },
+    {
+      "id": "null-drop-constraint",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث للفهرس عند إزالة قيد `NOT NULL`؟",
+      "options": [
+        "يصبح غير قابل للاستخدام في استعلام `IS NULL`",
+        "يُحذف تلقائياً",
+        "يزداد عمقه",
+        "لا يتأثر إطلاقاً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتؤدي إزالة قيد `NOT NULL` إلى جعل الفهرس غير قابل للاستخدام في هذا الاستعلام:»"
+    }
+  ]
+}

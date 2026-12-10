@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة PostgreSQL لـ«عملية الربط»"
+title: "PostgreSQL Example Scripts for “The Join Operation” (سكربتات أمثلة PostgreSQL لـ«عملية الربط»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/join
 ---

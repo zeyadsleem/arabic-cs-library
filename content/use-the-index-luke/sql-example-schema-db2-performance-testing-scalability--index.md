@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/example-schema/db2/performance-testin
 
 #### Warning (تحذير)
 
-ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من سجلات الإعادة (redo logs).
+ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من **redo logs (سجلات الإعادة)**.
 
 ```sql
 --#SET TERMINATOR ;

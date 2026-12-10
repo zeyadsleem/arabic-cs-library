@@ -38,7 +38,7 @@ Table Scan
 
 تعالج عمليات الربط عموماً جدولين في المرة الواحدة. وإذا كان للاستعلام عمليات ربط أكثر، نُفِّذت تتابعياً: الجدولان الأولان أولاً، ثم النتيجة الوسيطة مع الجدول التالي. وفي سياق الربط، قد يعني مصطلح «جدول» أيضاً «نتيجة وسيطة».
 
-Nested Loopsتربط جدولين بجلب النتيجة من جدول والاستعلام من الجدول الآخر مقابل كل صف من الأول. ويستخدم SQL Server عملية الحلقات المتداخلة أيضاً لاسترجاع بيانات الجدول بعد الوصول إلى الفهرس. انظر أيضاً [«*الحلقات المتداخلة*»](/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index).
+Nested Loops تربط جدولين بجلب النتيجة من جدول والاستعلام من الجدول الآخر مقابل كل صف من الأول. ويستخدم SQL Server عملية الحلقات المتداخلة أيضاً لاسترجاع بيانات الجدول بعد الوصول إلى الفهرس. انظر أيضاً [«*الحلقات المتداخلة*»](/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index).
 
 Hash Match
 
@@ -50,7 +50,7 @@ Merge Join
 
 ## Sorting and Grouping (الترتيب والتجميع)
 
-Sortترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
+Sort ترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
 Sort (Top N Sort)
 
@@ -66,6 +66,6 @@ Hash Match (Aggregate)
 
 ## Top-N Queries (استعلامات Top-N)
 
-Topتوقف العمليات الأساسية عند جلب عدد الصفوف المطلوب. انظر أيضاً [«*الاستعلام عن صفوف Top-N*»](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
+Top توقف العمليات الأساسية عند جلب عدد الصفوف المطلوب. انظر أيضاً [«*الاستعلام عن صفوف Top-N*»](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
 
 وتتوقف كفاءة استعلام Top-N على نمط تنفيذ العمليات الأساسية؛ وهو غير فعّال أبداً عند إيقاف عمليات غير متدفقة مثل `Sort`.

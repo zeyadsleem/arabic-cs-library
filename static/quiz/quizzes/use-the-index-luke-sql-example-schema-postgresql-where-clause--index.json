@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-postgresql-where-clause/index",
+  "title": "سكربتات أمثلة PostgreSQL لـ«جملة WHERE»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pg-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أيّ إصدارٍ اختُبرت سكربتات جملة WHERE في PostgreSQL، وما الجدول الذي تنشئه؟",
+      "options": [
+        "PostgreSQL 9، وجدول `EMPLOYEES` بألف مدخل",
+        "PostgreSQL 8، وجدول `SALES` بألف مدخل",
+        "PostgreSQL 9، وجدول `EMPLOYEES` بمئة مدخل",
+        "PostgreSQL 12، وجدول `PRODUCTS`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«جاهزة للتشغيل وقد اختُبرت على PostgreSQL 9.» و«ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.»"
+    }
+  ]
+}

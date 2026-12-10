@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/oracle/operations
 
 ## Index and Table Access (الوصول إلى الفهرس والجدول)
 
-INDEX UNIQUE SCANتنفّذ `INDEX UNIQUE SCAN` اجتياز شجرة B فحسب. وتستخدم قاعدة البيانات هذه العملية إذا ضمن قيد فريد أن معايير البحث لن تطابق أكثر من مدخل واحد. انظر أيضاً [الفصل 1، «*تشريح فهرس SQL*»](/book/use-the-index-luke/sql-anatomy/index).
+INDEX UNIQUE SCAN تنفّذ `INDEX UNIQUE SCAN` اجتياز شجرة B فحسب. وتستخدم قاعدة البيانات هذه العملية إذا ضمن قيد فريد أن معايير البحث لن تطابق أكثر من مدخل واحد. انظر أيضاً [الفصل 1، «*تشريح فهرس SQL*»](/book/use-the-index-luke/sql-anatomy/index).
 
 INDEX RANGE SCAN
 
@@ -40,7 +40,7 @@ TABLE ACCESS FULL
 
 تعالج عمليات الربط عموماً جدولين في المرة الواحدة. وإذا كان للاستعلام عمليات ربط أكثر، نُفِّذت تتابعياً: الجدولان الأولان أولاً، ثم النتيجة الوسيطة مع الجدول التالي. وفي سياق الربط، قد يعني مصطلح «جدول» أيضاً «نتيجة وسيطة».
 
-NESTED LOOPS JOINتربط جدولين بجلب النتيجة من جدول والاستعلام من الجدول الآخر مقابل كل صف من الأول. انظر أيضاً [«*الحلقات المتداخلة*»](/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index).
+NESTED LOOPS JOIN تربط جدولين بجلب النتيجة من جدول والاستعلام من الجدول الآخر مقابل كل صف من الأول. انظر أيضاً [«*الحلقات المتداخلة*»](/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index).
 
 HASH JOIN
 
@@ -52,7 +52,7 @@ MERGE JOIN
 
 ## Sorting and Grouping (الترتيب والتجميع)
 
-SORT ORDER BYترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
+SORT ORDER BY ترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
 SORT ORDER BY STOPKEY
 
@@ -74,7 +74,7 @@ HASH GROUP BY
 
 تتوقف كفاءة استعلامات Top-N على نمط تنفيذ العمليات الأساسية. وهي غير فعّالة أبداً عند إيقاف عمليات غير متدفقة مثل `SORT ORDER BY`.
 
-COUNT STOPKEYتوقف العمليات الأساسية عند جلب عدد الصفوف المطلوب. انظر أيضاً [*الاستعلام عن صفوف Top-N*](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
+COUNT STOPKEY توقف العمليات الأساسية عند جلب عدد الصفوف المطلوب. انظر أيضاً [*الاستعلام عن صفوف Top-N*](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
 
 WINDOW NOSORT STOPKEY
 

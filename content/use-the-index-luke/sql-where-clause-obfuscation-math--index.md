@@ -22,7 +22,7 @@ SELECT a, b
  WHERE 3*a + 5 = b
 ```
 
-لنضع هذين السؤالين في منظور مختلف؛ لو كنت تطوّر قاعدة بيانات (database) SQL، هل ستضيف حلال معادلات؟ معظم موردي قواعد البيانات يقولون ببساطة «لا!»، وبالتالي لا يستخدم أي من المثالين الفهرس.
+لنضع هذين السؤالين في منظور مختلف؛ لو كنت تطوّر **database (قاعدة بيانات)** SQL، هل ستضيف حلال معادلات؟ معظم موردي قواعد البيانات يقولون ببساطة «لا!»، وبالتالي لا يستخدم أي من المثالين الفهرس.
 
 #### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
@@ -36,7 +36,7 @@ SELECT numeric_number
  WHERE numeric_number + 0 = ?
 ```
 
-ومع ذلك يمكننا فهرسة هذه التعبيرات بـ[فهرس قائم على دالة](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index) إذا استخدمنا الحسابات بذكاء وحوّلنا عبارة `where` كما نحل معادلة:
+ومع ذلك يمكننا فهرسة هذه التعبيرات بـ[**function-based index (فهرس قائم على دالة)**](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index) إذا استخدمنا الحسابات بذكاء وحوّلنا عبارة `where` كما نحل معادلة:
 
 ```sql
 SELECT a, b
