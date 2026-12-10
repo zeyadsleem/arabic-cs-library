@@ -92,7 +92,7 @@ copy.deepcopy(example_list)  # this is a deepcopy
 
 - تذكير مفيد: لا تغيّر القوائم وأنت تمرّ عليها في حلقة.
 
-### `sort` مقابل `sorted`
+### `sort` vs `sorted` (`sort` مقابل `sorted`)
 
 - `sort`: يغيّر القائمة، ولا يُعيد شيئًا.
 - `sorted`: لا يغيّر القائمة، ويُعيد قائمة جديدة مرتّبة.

@@ -57,7 +57,7 @@ def count_letter_e(my_word):
 print(count_letter_e("hello, this is a test")
 ```
 
-### `print` مقابل `return`
+### `print` vs `return` (`print` مقابل `return`)
 
 - `print`: للمستخدم، ويعرض قيمة فحسب.
 - `return`: للحاسوب، ويتيح لك إرسال قيم من الدالة إلى أجزاء أخرى من شيفرتك. القيمة المُعادة الافتراضية في بايثون هي `None`، ولا يُنفَّذ شيء بعد عبارة `return`.
