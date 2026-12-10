@@ -99,7 +99,9 @@ If you find another generated course, add it to this list in the same pull reque
 
 CI decides this, not preference. `.github/workflows/ci.yml` runs the `content` script and then `git diff --exit-code` over the generated `content/` directories, their structure files, and all of `src/lib/generated`. Everything the generators produce therefore has to be committed and match exactly: `src/lib/generated/manifest.json`, `glossaries.json`, `english.json`, `search-index.json`, and every section JSON. A branch that leaves a generated file modified in the working tree fails CI, so reverting `manifest.json` to keep a diff small is not a shortcut, it is a red build.
 
-The last step before every push: run the `content` script (`pnpm content`, or `npm run content`), then commit everything `git status` reports under `src/lib/generated` and under the generated `content/` paths.
+The last step before every push is one command: `bash scripts/prepush.sh`. It runs `pnpm install --frozen-lockfile`, then the full content build (`npm run content`), then stages everything under `src/lib/generated` and under `content`, then prints exactly what it staged and stops without committing. Read that list, commit it with your own message, and push.
+
+The frozen install is the reason the script exists, not an incidental line in it. A stale `node_modules` regenerates other courses differently from the way CI's clean install does, so the diff it produces is not a real content change. A push carrying one fails CI's `git diff --exit-code` and takes every other course's deploy down with it. `--frozen-lockfile` makes the local dependency tree match the lockfile, so what you generate is what CI generates.
 
 While you are still building a branch, commit only the pages and generated files your own course produced, so you do not pick up another agent's half-built output. That is a mid-branch habit, not the push-time rule. At push time a full regenerate and a full commit of the generated tree is what CI expects.
 
@@ -148,6 +150,7 @@ A typo you notice while labelling goes into one defects file per course, `conten
 5. Mark exceptions with `<!-- EXC(a): … -->`.
 6. Run `node scripts/build-content.mjs` and confirm it exits 0.
 7. Commit the page and its regenerated `src/lib/generated/sections/*.json` together. One page, or one small group of pages, per commit.
+8. Before pushing, run `bash scripts/prepush.sh` and commit what it stages.
 
 ## Worked example: the chapter 1 page
 
