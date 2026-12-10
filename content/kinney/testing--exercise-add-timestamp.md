@@ -1,5 +1,5 @@
 ---
-title: "إضافة طابع زمني (Add Timestamp)"
+title: "Add Timestamp (إضافة طابع زمني)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/exercise-add-timestamp"
 ---

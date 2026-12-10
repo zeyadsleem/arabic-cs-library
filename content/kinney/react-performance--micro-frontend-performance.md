@@ -1,5 +1,5 @@
 ---
-title: "أداء الواجهات الأمامية المصغّرة (Micro-Frontend)"
+title: "Micro-Frontend Performance (أداء الواجهات الأمامية المصغّرة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/micro-frontend-performance"
 ---

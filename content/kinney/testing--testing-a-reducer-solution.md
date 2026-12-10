@@ -1,5 +1,5 @@
 ---
-title: "الحل: اختبار مخفّض (reducer) في Zod"
+title: "Solution: Testing a Reducer in Zod (الحل: اختبار مخفّض في Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-a-reducer-solution"
 ---

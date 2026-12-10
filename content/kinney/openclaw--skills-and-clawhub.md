@@ -1,5 +1,5 @@
 ---
-title: "المهارات وClawHub"
+title: "Skills and ClawHub (المهارات وClawHub)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/skills-and-clawhub"
 ---

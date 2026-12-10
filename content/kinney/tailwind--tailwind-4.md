@@ -1,5 +1,5 @@
 ---
-title: "الفروق في Tailwind 4"
+title: "Differences In Tailwind 4 (الفروق في Tailwind 4)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/tailwind-4"
 ---

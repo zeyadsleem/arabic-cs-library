@@ -1,5 +1,5 @@
 ---
-title: "اختبار القسمة على صفر في JavaScript"
+title: "Testing Division By Zero in JavaScript (اختبار القسمة على صفر في JavaScript)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-for-errors-exercise"
 ---

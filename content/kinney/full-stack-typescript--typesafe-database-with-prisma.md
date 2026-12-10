@@ -1,5 +1,5 @@
 ---
-title: "قاعدة بيانات آمنة الأنواع مع Prisma"
+title: "Prisma (قاعدة بيانات آمنة الأنواع مع Prisma)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/typesafe-database-with-prisma"
 ---

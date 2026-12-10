@@ -1,5 +1,5 @@
 ---
-title: "تقنيات تنقيح متقدّمة"
+title: "Advanced Debugging Techniques (تقنيات تنقيح متقدّمة)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/advanced-debugging-techniques"
 ---

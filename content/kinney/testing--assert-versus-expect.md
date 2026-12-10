@@ -1,5 +1,5 @@
 ---
-title: "الفرق الجوهري بين assert و expect"
+title: "The Key Difference Between assert and expect (الفرق الجوهري بين assert و expect)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/assert-versus-expect"
 ---

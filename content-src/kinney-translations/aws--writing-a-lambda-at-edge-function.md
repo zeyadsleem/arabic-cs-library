@@ -1,5 +1,5 @@
 ---
-title: "كتابة دالة Lambda@Edge"
+title: "Writing a Lambda@Edge Function (كتابة دالة Lambda@Edge)"
 ---
 
 تمثّل Lambda@Edge دالة Lambda كاملة تعمل في **regional edge caches (ذاكرات الحافة الإقليمية)** في CloudFront بدلًا من منطقة واحدة. فإن كانت CloudFront Functions أشبه بـ Vercel Edge Functions — صغيرة وسريعة ومقيّدة — فإن Lambda@Edge أشبه بـ Vercel Serverless Function نقلتها AWS أقرب إلى مستخدميك. فتحصل على وقت تشغيل Node.js كامل، وحزم npm، ووصول إلى الشبكة، وحتى 30 ثانية من وقت التنفيذ في أحداث الأصل.

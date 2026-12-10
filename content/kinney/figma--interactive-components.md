@@ -1,5 +1,5 @@
 ---
-title: "المكوّنات التفاعلية"
+title: "Interactive Components (المكوّنات التفاعلية)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/interactive-components"
 ---

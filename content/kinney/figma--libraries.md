@@ -1,5 +1,5 @@
 ---
-title: "العمل مع المكتبات في Figma"
+title: "Working with Libraries in Figma (العمل مع المكتبات في Figma)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/libraries"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "بناء بطاقة إحصاءات"
+title: "Building a Statistics Card (بناء بطاقة إحصاءات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-statistics-card"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "اختبار الأنواع (Type-Level Testing) في الممارسة"
+title: "Type-Level Testing in Practice (اختبار الأنواع في الممارسة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/type-level-testing-in-practice"
 ---

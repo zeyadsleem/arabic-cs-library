@@ -1,5 +1,5 @@
 ---
-title: "التصيير من جانب الخادم المتدفق مع TypeScript"
+title: "Streaming SSR with TypeScript (التصيير من جانب الخادم المتدفق مع TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/streaming-ssr-typescript"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "مكوّنات الخادم وإجراءات الخادم"
+title: "RSC Server Actions (مكوّنات الخادم وإجراءات الخادم)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/rsc-server-actions"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "حاويات التطوير وملفات Dockerfile"
+title: "Dev Containers and Dockerfiles (حاويات التطوير وملفات Dockerfile)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/dev-containers-and-dockerfiles"
 ---

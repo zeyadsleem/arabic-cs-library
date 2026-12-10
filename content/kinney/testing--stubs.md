@@ -1,5 +1,5 @@
 ---
-title: "البدائل (Stubs)"
+title: "Stubs (البدائل)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/stubs"
 ---

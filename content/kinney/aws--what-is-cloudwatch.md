@@ -1,5 +1,5 @@
 ---
-title: "ما الذي تفعله CloudWatch ولماذا تحتاج إليها"
+title: "What CloudWatch Does and Why You Need It (ما الذي تفعله CloudWatch ولماذا تحتاج إليها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/what-is-cloudwatch"
 ---

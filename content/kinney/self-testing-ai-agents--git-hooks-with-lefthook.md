@@ -1,5 +1,5 @@
 ---
-title: "خطّافات Git مع Lefthook"
+title: "Git Hooks with Lefthook (خطّافات Git مع Lefthook)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/git-hooks-with-lefthook"
 ---

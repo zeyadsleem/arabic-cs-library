@@ -1,5 +1,5 @@
 ---
-title: "حدود الأخطاء واتحاد الوحدات"
+title: "Error Boundaries and Module Federation (حدود الأخطاء واتحاد الوحدات)"
 ---
 
 إن أوقفت خادم تطوير **remote module (الوحدة البعيدة)** في [تمرين التركيب وقت التشغيل](https://stevekinney.com/courses/enterprise-ui/runtime-composition-exercise) وأعدت تحميل **host (المضيف)**، فسترى صفحة بيضاء فارغة. لا واجهة `<Suspense>` الاحتياطية، ولا واجهة حدّ الأخطاء الاحتياطية. لا شيء فحسب. وتخبرك الطرفية بما حدث: `ERR_CONNECTION_REFUSED` على `mf-manifest.json`، يتبعها خطأ `Federation Runtime`. فحدّ الأخطاء لم تسنح له أي فرصة.

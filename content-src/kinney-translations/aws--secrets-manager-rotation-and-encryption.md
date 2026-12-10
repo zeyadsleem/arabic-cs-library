@@ -1,5 +1,5 @@
 ---
-title: "Secrets Manager: التدوير والتشفير"
+title: "Secrets Manager: Rotation and Encryption (Secrets Manager: التدوير والتشفير)"
 ---
 
 **Secrets Manager** خدمة AWS مستقلة بُنيت لغرض واحد: تخزين بيانات الاعتماد الحساسة وتدويرها. صحيح أن Parameter Store يستطيع الاحتفاظ بقيم مشفّرة (SecureString)، لكن Secrets Manager يذهب أبعد من ذلك بتدوير مدمج، وتكامل بين الخدمات، وواجهة برمجية مصمّمة خصيصًا لإدارة دورة حياة بيانات الاعتماد.

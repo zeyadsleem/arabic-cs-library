@@ -1,5 +1,5 @@
 ---
-title: "مختبر: إضافة تغطية عبر المتصفحات"
+title: "Lab (مختبر: إضافة تغطية عبر المتصفحات)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-add-cross-browser-coverage"
 ---

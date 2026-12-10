@@ -1,5 +1,5 @@
 ---
-title: "التطوير الموجَّه بالاختبارات"
+title: "Test-Driven Development (التطوير الموجَّه بالاختبارات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/test-driven-development-with-claude"
 ---

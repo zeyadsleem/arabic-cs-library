@@ -1,5 +1,5 @@
 ---
-title: "عمّال الويب (Web Workers) مع React"
+title: "Web Workers with React (عمّال الويب مع React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/web-workers-with-react"
 ---

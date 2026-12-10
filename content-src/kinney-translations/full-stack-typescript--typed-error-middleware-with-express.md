@@ -1,5 +1,5 @@
 ---
-title: "وسيط أخطاء محدّد الأنواع مع Express"
+title: "Typed Error Middleware with Express (وسيط أخطاء محدّد الأنواع مع Express)"
 ---
 
 ### Typed error middleware (وسيط أخطاء محدّد الأنواع)

@@ -1,5 +1,5 @@
 ---
-title: "ربط الطلبات والاستجابات"
+title: "Request and Response Mapping (ربط الطلبات والاستجابات)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/request-and-response-mapping"
 ---

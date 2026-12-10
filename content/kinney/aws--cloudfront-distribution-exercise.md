@@ -1,5 +1,5 @@
 ---
-title: "تمرين: إعداد توزيع CloudFront"
+title: "Exercise: Set Up a CloudFront Distribution (تمرين: إعداد توزيع CloudFront)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cloudfront-distribution-exercise"
 ---

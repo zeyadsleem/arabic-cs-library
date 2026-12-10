@@ -1,5 +1,5 @@
 ---
-title: "مكوّنات الخادم والتصيير المتدفّق من الخادم"
+title: "Server Components and Streaming SSR (مكوّنات الخادم والتصيير المتدفّق من الخادم)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/server-components-and-streaming"
 ---

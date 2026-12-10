@@ -1,5 +1,5 @@
 ---
-title: "تمرين: إضافة دالة CloudFront"
+title: "Exercise: Add a CloudFront Function (تمرين: إضافة دالة CloudFront)"
 ---
 
 ستكتب وتنشر دالتَي CloudFront: واحدة تضيف **security headers (رؤوس أمان)** إلى كل استجابة، وأخرى تعيد توجيه عنوان URL قديم إلى مسار جديد. بنهاية هذا التمرين، سيفرض توزيع CloudFront لديك رؤوس الأمان على جميع الاستجابات ويعيد توجيه `/old-path` تلقائيًا إلى `/new-path`—دون لمس أصلك أو كود تطبيقك.

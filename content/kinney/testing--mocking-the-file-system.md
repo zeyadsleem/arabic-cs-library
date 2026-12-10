@@ -1,5 +1,5 @@
 ---
-title: "محاكاة قراءة الملفات وكتابتها"
+title: "Mocking Reading And Writing Files (محاكاة قراءة الملفات وكتابتها)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/mocking-the-file-system"
 ---

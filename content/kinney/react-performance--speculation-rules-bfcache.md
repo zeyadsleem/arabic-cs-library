@@ -1,5 +1,5 @@
 ---
-title: "قواعد التخمين وتحسين ذاكرة bfcache"
+title: "Speculation Rules & bfcache Optimization (قواعد التخمين وتحسين ذاكرة bfcache)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/speculation-rules-bfcache"
 ---

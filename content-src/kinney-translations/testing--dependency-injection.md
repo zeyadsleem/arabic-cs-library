@@ -1,5 +1,5 @@
 ---
-title: "حقن الاعتماديات (Dependency Injection)"
+title: "Dependency Injection (حقن الاعتماديات)"
 ---
 
 اسم كبير فاخر، وفكرة بسيطة: **dependency injection (حقن الاعتماديات)** في دالة أو صنف بدلًا من أن تنشئه الدالة أو الصنف بنفسه.

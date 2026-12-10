@@ -1,5 +1,5 @@
 ---
-title: "النمذجة الأولية (Prototyping)"
+title: "Prototyping (النمذجة الأولية)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/prototyping"
 ---

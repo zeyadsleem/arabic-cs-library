@@ -1,5 +1,5 @@
 ---
-title: "كيف يكتشف Tailwind الأصناف"
+title: "How Tailwind Detects Classes (كيف يكتشف Tailwind الأصناف)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/how-tailwind-detects-classes"
 ---

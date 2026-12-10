@@ -1,5 +1,5 @@
 ---
-title: "الاستعلام والمسح الضوئي في DynamoDB"
+title: "Querying and Scanning (الاستعلام والمسح الضوئي في DynamoDB)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/dynamodb-querying-and-scanning"
 ---

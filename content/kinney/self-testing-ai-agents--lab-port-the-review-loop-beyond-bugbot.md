@@ -1,5 +1,5 @@
 ---
-title: "تمرين تطبيقي"
+title: "Lab (تمرين تطبيقي)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-port-the-review-loop-beyond-bugbot"
 ---

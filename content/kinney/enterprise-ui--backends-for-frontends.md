@@ -1,5 +1,5 @@
 ---
-title: "خوادم الواجهات (Backends for Frontends)"
+title: "Backends for Frontends (خوادم الواجهات)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/backends-for-frontends"
 ---

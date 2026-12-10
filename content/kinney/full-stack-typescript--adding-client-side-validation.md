@@ -1,5 +1,5 @@
 ---
-title: "إضافة التحقق من جهة العميل"
+title: "Adding Client-Side Validation (إضافة التحقق من جهة العميل)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/adding-client-side-validation"
 ---

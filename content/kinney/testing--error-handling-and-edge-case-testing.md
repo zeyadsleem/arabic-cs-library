@@ -1,5 +1,5 @@
 ---
-title: "اختبار الحالات الحدّية"
+title: "Testing Edge Cases (اختبار الحالات الحدّية)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/error-handling-and-edge-case-testing"
 ---

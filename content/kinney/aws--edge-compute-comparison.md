@@ -1,5 +1,5 @@
 ---
-title: "الحوسبة على الحافة: Lambda@Edge مقابل CloudFront Functions"
+title: "Edge Compute: Lambda@Edge vs. CloudFront Functions (الحوسبة على الحافة: Lambda@Edge مقابل CloudFront Functions)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/edge-compute-comparison"
 ---

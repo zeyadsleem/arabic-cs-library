@@ -1,5 +1,5 @@
 ---
-title: "إضافة ACPX لبيئة التشغيل"
+title: "The ACPX Runtime Plugin (إضافة ACPX لبيئة التشغيل)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/acpx-runtime-plugin"
 ---

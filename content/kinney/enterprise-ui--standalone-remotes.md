@@ -1,5 +1,5 @@
 ---
-title: "الوحدات البعيدة المستقلة"
+title: "Standalone Remotes (الوحدات البعيدة المستقلة)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/standalone-remotes"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا تحتاج إلى تغطية شيفرة كاملة 100%"
+title: "Why You Don't Need 100% Code Coverage (لماذا لا تحتاج إلى تغطية شيفرة كاملة 100%)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/you-dont-need-perfect-code-coverage"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "إثبات أنه ينجح"
+title: "Proving It Works (إثبات أنه ينجح)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/patterns-for-proving-it-works"
 ---

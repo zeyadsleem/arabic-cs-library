@@ -1,5 +1,5 @@
 ---
-title: "تنفيذ مكوّن Callout"
+title: "Implementing a Calllout Component (تنفيذ مكوّن Callout)"
 ---
 
 > **هذا حل تمرين سابق**

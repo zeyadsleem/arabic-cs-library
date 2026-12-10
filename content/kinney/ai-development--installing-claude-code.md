@@ -1,5 +1,5 @@
 ---
-title: "التثبيت والتهيئة"
+title: "Installation and Configuration (التثبيت والتهيئة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/installing-claude-code"
 ---

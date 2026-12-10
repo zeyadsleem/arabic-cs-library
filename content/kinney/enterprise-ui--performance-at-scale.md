@@ -1,5 +1,5 @@
 ---
-title: "الأداء على نطاق واسع"
+title: "Performance at Scale (الأداء على نطاق واسع)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/performance-at-scale"
 ---

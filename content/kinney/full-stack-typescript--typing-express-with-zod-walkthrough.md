@@ -1,5 +1,5 @@
 ---
-title: "إضافة الأنواع إلى Express مع Zod"
+title: "Adding Types to Express with Zod (إضافة الأنواع إلى Express مع Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/typing-express-with-zod-walkthrough"
 ---

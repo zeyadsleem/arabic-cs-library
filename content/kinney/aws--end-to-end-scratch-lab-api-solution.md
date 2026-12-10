@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/end-to-end-scratch-lab-api-solution"
 ---

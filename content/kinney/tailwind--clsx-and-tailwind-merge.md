@@ -1,5 +1,5 @@
 ---
-title: "دمج أسماء الأصناف وإزالة التكرار منها"
+title: "Merging and Deduplicating Class Names (دمج أسماء الأصناف وإزالة التكرار منها)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/clsx-and-tailwind-merge"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "ضبط Bugbot على شيفرة مشروعك"
+title: "Tuning Bugbot for Your Codebase (ضبط Bugbot على شيفرة مشروعك)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/tuning-bugbot-for-your-codebase"
 ---

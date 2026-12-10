@@ -1,5 +1,5 @@
 ---
-title: "أوامر Claude Code ومهاراته"
+title: "Claude Code Commands and Skills (أوامر Claude Code ومهاراته)"
 ---
 
 صارت [مهارات Claude Code](https://code.claude.com/docs/en/skills) هي الطريقة الأساسية لتغليف سير العمل القابل لإعادة الاستخدام. لا تزال الأوامر المخصّصة في `.claude/commands/*.md` تعمل، لكن سير العمل الجديد الجوهري ينبغي أن يصير مهارة في العادة.

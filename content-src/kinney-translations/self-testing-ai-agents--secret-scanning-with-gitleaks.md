@@ -1,5 +1,5 @@
 ---
-title: "فحص الأسرار باستخدام Gitleaks"
+title: "Secret Scanning with Gitleaks (فحص الأسرار باستخدام Gitleaks)"
 ---
 
 درس قصير. درس مهم.

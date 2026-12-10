@@ -1,5 +1,5 @@
 ---
-title: "أنماط متقدّمة للتعامل مع الأخطاء"
+title: "Advanced Error Handling Patterns (أنماط متقدّمة للتعامل مع الأخطاء)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/advanced-error-handling-patterns"
 ---

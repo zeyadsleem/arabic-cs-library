@@ -1,5 +1,5 @@
 ---
-title: "OpenClaw: مساعدك الذكي الشخصي"
+title: "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw"
 ---

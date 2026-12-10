@@ -1,5 +1,5 @@
 ---
-title: "BroadcastChannel للتواصل عبر الحدود"
+title: "BroadcastChannel for Cross-Boundary Communication (BroadcastChannel للتواصل عبر الحدود)"
 ---
 
 تفترض معظم إدارة حالة الواجهة الأمامية صفحة واحدة بسياق JavaScript واحد. فـ React Context وZustand وnanostores وRedux تعيش كلها في مساحة ذاكرة واحدة، وشجرة مكوّنات واحدة، وحزمة واحدة. وينكسر هذا الافتراض في ثلاث حالات شائعة على الأقل: عندما تفتح التطبيق نفسه في عدة علامات تبويب، وعندما تركّب تطبيقًا من iframes أو remotes في Module Federation، وعندما تحتاج إلى التنسيق بين الخيط الرئيسي وService Worker أو Shared Worker.

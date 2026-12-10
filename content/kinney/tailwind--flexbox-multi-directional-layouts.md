@@ -1,5 +1,5 @@
 ---
-title: "التخطيطات متعددة الاتجاهات"
+title: "Multi-Directional Layouts (التخطيطات متعددة الاتجاهات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/flexbox-multi-directional-layouts"
 ---

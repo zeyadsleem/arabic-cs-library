@@ -1,5 +1,5 @@
 ---
-title: "التخطيط وعقود المهام"
+title: "Planning and Task Contracts (التخطيط وعقود المهام)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/planning-and-task-contracts"
 ---

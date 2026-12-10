@@ -1,5 +1,5 @@
 ---
-title: "المسار غير السعيد"
+title: "The Unhappy Path (المسار غير السعيد)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/unhappy-path"
 ---

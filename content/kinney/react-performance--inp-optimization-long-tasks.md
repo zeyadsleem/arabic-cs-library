@@ -1,5 +1,5 @@
 ---
-title: "تحسين INP والمهام الطويلة"
+title: "INP Optimization & Long Tasks (تحسين INP والمهام الطويلة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/inp-optimization-long-tasks"
 ---

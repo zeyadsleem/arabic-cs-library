@@ -1,5 +1,5 @@
 ---
-title: "المصادقة بحالة التخزين"
+title: "Storage State Authentication (المصادقة بحالة التخزين)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/storage-state-authentication"
 ---

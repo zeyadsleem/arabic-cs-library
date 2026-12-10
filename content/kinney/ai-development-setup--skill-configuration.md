@@ -1,5 +1,5 @@
 ---
-title: "تهيئة المهارات"
+title: "Configuring Skills (تهيئة المهارات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/skill-configuration"
 ---

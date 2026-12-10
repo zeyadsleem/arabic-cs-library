@@ -1,5 +1,5 @@
 ---
-title: "واجهة cache()"
+title: "The cache() API (واجهة cache())"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/react-cache-api"
 ---

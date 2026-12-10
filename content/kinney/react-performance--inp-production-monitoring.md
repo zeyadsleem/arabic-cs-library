@@ -1,5 +1,5 @@
 ---
-title: "مراقبة INP في الإنتاج"
+title: "INP Production Monitoring (مراقبة INP في الإنتاج)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/inp-production-monitoring"
 ---

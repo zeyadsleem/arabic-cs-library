@@ -1,5 +1,5 @@
 ---
-title: "تقنيات تنقيح متقدّمة"
+title: "Advanced Debugging Techniques (تقنيات تنقيح متقدّمة)"
 ---
 
 ## Conditional Breakpoints (نقاط التوقّف الشرطية)

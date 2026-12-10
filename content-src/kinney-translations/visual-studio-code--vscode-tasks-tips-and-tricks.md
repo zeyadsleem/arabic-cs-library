@@ -1,5 +1,5 @@
 ---
-title: "المهام: نصائح وحيل"
+title: "Tasks: Tips and Tricks (المهام: نصائح وحيل)"
 ---
 
 ## Custom Problem Matchers (مطابِقات مشكلات مخصّصة)

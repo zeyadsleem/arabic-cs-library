@@ -1,5 +1,5 @@
 ---
-title: "ميزانيات الأداء والمراقبة"
+title: "Performance Budgets and Monitoring (ميزانيات الأداء والمراقبة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/performance-budgets-and-monitoring"
 ---

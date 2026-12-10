@@ -1,5 +1,5 @@
 ---
-title: "OffscreenCanvas وWebGL في React"
+title: "OffscreenCanvas & WebGL for React (OffscreenCanvas وWebGL في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/offscreen-canvas-webgl"
 ---

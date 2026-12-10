@@ -1,5 +1,5 @@
 ---
-title: "تقسيم الشيفرة والتحميل الكسول"
+title: "Code Splitting and Lazy Loading (تقسيم الشيفرة والتحميل الكسول)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/code-splitting-and-lazy-loading"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/secrets-in-lambda-solution"
 ---

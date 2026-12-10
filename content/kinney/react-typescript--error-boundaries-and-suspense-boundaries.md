@@ -1,5 +1,5 @@
 ---
-title: "حدود الأخطاء وحدود Suspense"
+title: "Error Boundaries and Suspense Boundaries (حدود الأخطاء وحدود Suspense)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/error-boundaries-and-suspense-boundaries"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "أنظمة الألوان"
+title: "Color Schemes (أنظمة الألوان)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/tailwind-color-schemes"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تشغيل الاختبارات باستخدام Vitest"
+title: "Running Tests with Vitest (تشغيل الاختبارات باستخدام Vitest)"
 ---
 
 من داخل [المستودع المرافق](https://github.com/stevekinney/introduction-to-testing)، سننتقل إلى `examples/basic-math`. ستجد أن لدينا ملفين في `src`:

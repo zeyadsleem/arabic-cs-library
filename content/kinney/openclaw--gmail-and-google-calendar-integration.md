@@ -1,5 +1,5 @@
 ---
-title: "تكامل Gmail وGoogle Calendar"
+title: "Gmail and Google Calendar Integration (تكامل Gmail وGoogle Calendar)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/gmail-and-google-calendar-integration"
 ---

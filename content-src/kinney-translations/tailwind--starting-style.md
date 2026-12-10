@@ -1,5 +1,5 @@
 ---
-title: "بداية الأنماط (@starting-style)"
+title: "@starting-style (بداية الأنماط)"
 ---
 
 يتيح **variant (مُبدّل)** الـ `starting` (جديد في Tailwind 4) حركات سلسة عندما تظهر العناصر أول مرة أو تنتقل من `display: none`.

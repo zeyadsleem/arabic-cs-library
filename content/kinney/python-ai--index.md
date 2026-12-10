@@ -1,5 +1,5 @@
 ---
-title: "أساسيات الذكاء الاصطناعي بلغة Python"
+title: "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai"
 ---

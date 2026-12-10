@@ -1,5 +1,5 @@
 ---
-title: "الجداول ومفاتيح التقسيم ومفاتيح الفرز"
+title: "Tables, Partition Keys, and Sort Keys (الجداول ومفاتيح التقسيم ومفاتيح الفرز)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/dynamodb-tables-and-keys"
 ---

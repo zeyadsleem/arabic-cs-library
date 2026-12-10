@@ -1,5 +1,5 @@
 ---
-title: "التنسيق (Styling) باستخدام Csstype ووحدات CSS (CSS Modules)"
+title: "Styling Csstype And Css Modules (التنسيق باستخدام Csstype ووحدات CSS)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/styling-csstype-and-css-modules"
 ---

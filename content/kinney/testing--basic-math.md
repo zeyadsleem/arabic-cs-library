@@ -1,5 +1,5 @@
 ---
-title: "تنفيذ الاختبارات الأساسية"
+title: "Implementing Basic Tests (تنفيذ الاختبارات الأساسية)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/basic-math"
 ---

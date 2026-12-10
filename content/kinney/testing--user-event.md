@@ -1,5 +1,5 @@
 ---
-title: "FireEvent مقابل UserEvent في الاختبار"
+title: "FireEvent vs UserEvent in Testing (FireEvent مقابل UserEvent في الاختبار)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/user-event"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "سيَرات العمل الديناميكية (Dynamic Workflows)"
+title: "Dynamic Workflows (سيَرات العمل الديناميكية)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/dynamic-workflows"
 ---

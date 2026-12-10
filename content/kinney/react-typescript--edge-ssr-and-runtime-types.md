@@ -1,5 +1,5 @@
 ---
-title: "التصيير على الحافة وأنواع بيئات التشغيل"
+title: "Edge SSR and Runtime Types (التصيير على الحافة وأنواع بيئات التشغيل)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/edge-ssr-and-runtime-types"
 ---

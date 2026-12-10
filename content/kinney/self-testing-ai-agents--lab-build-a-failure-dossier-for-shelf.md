@@ -1,5 +1,5 @@
 ---
-title: "مختبر: بناء ملفّ فشل لـShelf"
+title: "Lab (مختبر: بناء ملفّ فشل لـShelf)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-build-a-failure-dossier-for-shelf"
 ---

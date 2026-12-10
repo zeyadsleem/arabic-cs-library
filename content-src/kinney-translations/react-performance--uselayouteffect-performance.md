@@ -1,5 +1,5 @@
 ---
-title: "خصائص الأداء في useLayoutEffect"
+title: "Performance Characteristics of useLayoutEffect (خصائص الأداء في useLayoutEffect)"
 ---
 
 يعمل `useLayoutEffect` تزامنيًا بعد كل تعديلات DOM لكن قبل رسم المتصفح. هذا التوقيت يجعله قويًا في منع العيوب البصرية، لكنه قد يكون مكلفًا للأداء. لنستكشف متى تحتاجه، ومتى لا تحتاجه، وكيف تقيس أثره على استجابة تطبيقك.

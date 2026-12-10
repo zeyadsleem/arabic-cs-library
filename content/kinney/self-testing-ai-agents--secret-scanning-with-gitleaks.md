@@ -1,5 +1,5 @@
 ---
-title: "فحص الأسرار باستخدام Gitleaks"
+title: "Secret Scanning with Gitleaks (فحص الأسرار باستخدام Gitleaks)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/secret-scanning-with-gitleaks"
 ---

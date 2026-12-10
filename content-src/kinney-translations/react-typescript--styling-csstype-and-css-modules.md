@@ -1,5 +1,5 @@
 ---
-title: "التنسيق (Styling) باستخدام Csstype ووحدات CSS (CSS Modules)"
+title: "Styling Csstype And Css Modules (التنسيق باستخدام Csstype ووحدات CSS)"
 ---
 
 التنسيق في React مع TypeScript لا يجب أن يشعر وكأنه معركة مستمرة مع مدقق الأنواع. سواء كنت تستخدم أنماط inline، أو وحدات CSS (CSS Modules)، أو تبني نظام تصميم (design system)، يمكن لـ TypeScript أن يجعل تنسيقك أكثر متانة وودية للمطوّر. لنتعرّف على كيفية كتابة أنماطك بشكل آمن الأنواع باستخدام `csstype`، ووحدات CSS، وأنماط inline styles التي تتوسّع.

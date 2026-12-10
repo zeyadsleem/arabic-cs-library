@@ -1,5 +1,5 @@
 ---
-title: "بناء واجهة برمجية مع Express Zod API"
+title: "Express Zod API (بناء واجهة برمجية مع Express Zod API)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/express-zod-api"
 ---

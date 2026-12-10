@@ -1,5 +1,5 @@
 ---
-title: "فحوصات التساوي المخصّصة عبر areEqual"
+title: "Custom Equality Checks with areEqual (فحوصات التساوي المخصّصة عبر areEqual)"
 ---
 
 **Memoization features (ميزات حفظ النتائج)** في React مثل `React.memo()` و`useMemo()` و`useCallback()` أدوات أداء قوية، لكنها لا تكون أذكى من فحوصات التساوي الخاصة بها. فافتراضيًا يستخدم React **shallow comparison (المقارنة السطحية)** — وهي تعمل على نحو ممتاز حتى تتوقف عن ذلك. وعندما تحتاج إلى تحكّم أكبر في موعد إعادة تصيير مكوّناتك، تتيح لك **custom equality functions (دوال التساوي المخصّصة)** مع `areEqual` كتابة **domain-specific logic (منطق خاص بمجال عملك)** يكون سريعًا وصحيحًا في آن واحد.

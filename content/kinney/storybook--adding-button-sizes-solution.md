@@ -1,5 +1,5 @@
 ---
-title: "الحل: إضافة متغيّرات أحجام الأزرار وأدوات التحكم"
+title: "Solution: Adding Button Size Variants and Controls (الحل: إضافة متغيّرات أحجام الأزرار وأدوات التحكم)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/adding-button-sizes-solution"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الخطّافات (Hooks)"
+title: "Hooks (الخطّافات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/hooks"
 ---

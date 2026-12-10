@@ -1,5 +1,5 @@
 ---
-title: "الأهداف والحلقات عمليًا (Goals and Loops in Practice)"
+title: "Goals and Loops in Practice (الأهداف والحلقات عمليًا)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/goals-and-loops-in-practice"
 ---

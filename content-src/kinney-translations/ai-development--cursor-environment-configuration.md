@@ -1,5 +1,5 @@
 ---
-title: "تهيئة بيئة Cursor"
+title: "Cursor Environment Configuration (تهيئة بيئة Cursor)"
 ---
 
 تحتاج [وكلاء سحابة Cursor](https://cursor.com/docs/cloud-agent) إلى بيئة قابلة لإعادة الإنتاج. وإذا اعتمدت التهيئة على حاسوبك المحمول، فسيفشل وكيل السحابة أو يختلق حلًا ملتويًا.

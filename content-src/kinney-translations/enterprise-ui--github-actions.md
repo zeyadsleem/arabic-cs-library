@@ -1,5 +1,5 @@
 ---
-title: "GitHub Actions: أتمتة المستودعات وخطوط CI/CD"
+title: "GitHub Actions (GitHub Actions: أتمتة المستودعات وخطوط CI/CD)"
 ---
 
 GitHub Actions هو نظام الأتمتة المدمج في GitHub للتكامل المستمر (CI)، والتسليم المستمر (CD)، وخطوط الإصدار، وتدبير شؤون **repository (المستودع)**، وسير عمل الأمان، وبقية الأعمال الشاقّة التي يظل البشر يحاولون إنجازها يدويًا. و[سير العمل](https://docs.github.com/actions/using-workflows/about-workflows) ملف YAML مخزّن في `.github/workflows`، ويعمل عند حدوث حدث مطابق في repository، أو وفق جدول زمني، أو حين يطلقه أحدهم يدويًا. ويمكن أن يكون للمستودع سير عمل كثيرة، كل منها موجّه إلى مهمة مختلفة.

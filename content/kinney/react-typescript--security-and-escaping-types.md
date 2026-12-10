@@ -1,5 +1,5 @@
 ---
-title: "الأمن وأنواع التهريب"
+title: "Security and Escaping Types (الأمن وأنواع التهريب)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/security-and-escaping-types"
 ---

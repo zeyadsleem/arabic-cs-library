@@ -1,5 +1,5 @@
 ---
-title: "إعدادات إدارة الملفات"
+title: "Settings for Managing Files (إعدادات إدارة الملفات)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-settings-for-managing-files"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "CI كحلقة الملاذ الأخير"
+title: "CI as the Loop of Last Resort (CI كحلقة الملاذ الأخير)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/ci-as-the-loop-of-last-resort"
 ---

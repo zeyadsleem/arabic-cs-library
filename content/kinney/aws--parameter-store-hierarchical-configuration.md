@@ -1,5 +1,5 @@
 ---
-title: "Parameter Store: التهيئة الهرمية"
+title: "Parameter Store: Hierarchical Configuration (Parameter Store: التهيئة الهرمية)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/parameter-store-hierarchical-configuration"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "ربط DynamoDB بـ Lambda"
+title: "Connecting DynamoDB to Lambda (ربط DynamoDB بـ Lambda)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/connecting-dynamodb-to-lambda"
 ---

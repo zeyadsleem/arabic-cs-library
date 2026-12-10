@@ -1,5 +1,5 @@
 ---
-title: "الدوم الافتراضي ومعمارية Fiber"
+title: "Virtual DOM and Fiber Architecture (الدوم الافتراضي ومعمارية Fiber)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/virtual-dom-fiber-architecture"
 ---

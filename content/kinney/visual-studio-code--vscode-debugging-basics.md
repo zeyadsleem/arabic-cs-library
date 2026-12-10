@@ -1,5 +1,5 @@
 ---
-title: "أساسيات التصحيح"
+title: "Debugging Basics (أساسيات التصحيح)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-debugging-basics"
 ---

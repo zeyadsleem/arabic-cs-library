@@ -1,5 +1,5 @@
 ---
-title: "معمارية الجزر (Island Architecture)"
+title: "Island Architecture (معمارية الجزر)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/island-architecture"
 ---

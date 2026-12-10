@@ -1,5 +1,5 @@
 ---
-title: "إضافة الأنواع إلى طلبات Express"
+title: "Adding Types to Express Requests (إضافة الأنواع إلى طلبات Express)"
 ---
 
 لم يُبنَ نظام **types (الأنواع)** في Express مع أخذ TypeScript في الحسبان. وتوفّر حزمة `@types/express` تعريفات أنواع أساسية، لكن استخدامها بفعالية يتطلب فهم دقائقها.

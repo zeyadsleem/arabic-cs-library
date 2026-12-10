@@ -1,5 +1,5 @@
 ---
-title: "مقدمة إلى الاختبارات"
+title: "Introduction to Testing (مقدمة إلى الاختبارات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing"
 ---

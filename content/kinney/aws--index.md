@@ -1,5 +1,5 @@
 ---
-title: "نشر تطبيقات الويب على AWS"
+title: "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)"
 lang: ar
 source: "https://stevekinney.com/courses/aws"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "التصيير على الخادم عبر أطر العمل"
+title: "Server Rendering Across Frameworks (التصيير على الخادم عبر أطر العمل)"
 ---
 
 غطت [المحاضرة السابقة](https://stevekinney.com/courses/enterprise-ui/server-components-and-streaming) إجابة React عن مجموعة أسئلة يجب أن يجيب عنها كل إطار تصيير على **server (الخادم)**. أين يقع حد server/العميل؟ وكيف تنتقل البيانات من server إلى **component (المكوّن)** الذي يحتاجها؟ وكيف يصل HTML إلى المتصفح؟ وكيف تتدفق الطفرات عائدةً؟ وإجابات React — حدود وحدات RSC، ومكوّنات server غير المتزامنة، و`renderToPipeableStream` مع Suspense، ودوال server — مجموعة واحدة متماسكة من المقايضات. لكنها ليست المجموعة الوحيدة.

@@ -1,5 +1,5 @@
 ---
-title: "استخدام Testing Library"
+title: "Using Testing Library (استخدام Testing Library)"
 ---
 
 [Testing Library](https://testing-library.com/) مصمّمة لمساعدتك في كتابة اختبارات تركّز على **user behavior (سلوك المستخدم)** بدلًا من **implementation details (تفاصيل التنفيذ)**. وهي توفّر **queries (أدوات للاستعلام)** عن DOM والتفاعل معه بطريقة تشبه ما يفعله المستخدمون.

@@ -1,5 +1,5 @@
 ---
-title: "تعريف أعمدة Grid وصفوفه"
+title: "Defining Grid Columns and Rows (تعريف أعمدة Grid وصفوفه)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/defining-grid-columns-and-rows"
 ---

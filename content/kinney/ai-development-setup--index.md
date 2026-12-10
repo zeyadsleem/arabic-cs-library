@@ -1,5 +1,5 @@
 ---
-title: "تهيئة بيئة التطوير بالذكاء الاصطناعي"
+title: "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup"
 ---

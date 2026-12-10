@@ -1,5 +1,5 @@
 ---
-title: "حِيَل الأنواع المتقدّمة في React"
+title: "Advanced Type Tricks for React (حِيَل الأنواع المتقدّمة في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/advanced-type-tricks-for-react"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "مُطابِقات Testing Library"
+title: "Testing Library's Matchers (مُطابِقات Testing Library)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-library-matchers"
 ---

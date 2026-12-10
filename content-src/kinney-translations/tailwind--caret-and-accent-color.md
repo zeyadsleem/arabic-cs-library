@@ -1,5 +1,5 @@
 ---
-title: "لون المؤشّر ولون التمييز"
+title: "Caret and Accent Color (لون المؤشّر ولون التمييز)"
 ---
 
 يوفّر Tailwind 4.0 **utilities (أصنافًا مساعدة)** للتحكّم في **caret color (لون المؤشّر)** و**accent color (لون التمييز)** مباشرةً داخل HTML لديك.

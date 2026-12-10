@@ -1,5 +1,5 @@
 ---
-title: "خيارات الصرامة في React"
+title: "Strictness Options for React (خيارات الصرامة في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/strictness-options-for-react"
 ---

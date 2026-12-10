@@ -1,5 +1,5 @@
 ---
-title: "دوال التشغيل (Play Functions)"
+title: "Play Functions (دوال التشغيل)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/play-functions"
 ---

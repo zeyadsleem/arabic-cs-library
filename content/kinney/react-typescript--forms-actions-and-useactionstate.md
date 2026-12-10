@@ -1,5 +1,5 @@
 ---
-title: "النماذج المحدَّدة الأنواع، والإجراءات (Actions)، وuseActionState"
+title: "Typed Forms, Actions, and useActionState (النماذج المحدَّدة الأنواع، والإجراءات، وuseActionState)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/forms-actions-and-useactionstate"
 ---

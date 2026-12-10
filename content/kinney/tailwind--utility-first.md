@@ -1,5 +1,5 @@
 ---
-title: "CSS القائم على الأدوات المساعدة (Utility-First)"
+title: "Utility-First CSS (CSS القائم على الأدوات المساعدة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/utility-first"
 ---

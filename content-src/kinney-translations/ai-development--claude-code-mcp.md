@@ -1,5 +1,5 @@
 ---
-title: "استخدام خوادم MCP"
+title: "Using MCP Servers (استخدام خوادم MCP)"
 ---
 
 يتصل [Claude Code](https://code.claude.com/docs/en/mcp) بخوادم [MCP](https://modelcontextprotocol.io/) للحصول على أدوات وبيانات خارجية. استخدمه عندما يحتاج الوكيل إلى سياق موثوق أو يجب أن يتفاعل مع نظام آخر عبر واجهة منظَّمة.

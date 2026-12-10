@@ -1,5 +1,5 @@
 ---
-title: "متغيّرات Tailwind المكتوبة (Typed) باستخدام CVA"
+title: "Tailwind Cva Typed Variants (متغيّرات Tailwind المكتوبة باستخدام CVA)"
 ---
 
 اقترن Tailwind بـ `class-variance-authority` (CVA) لإنشاء واجهات متغيّرات (variants) قابلة للاكتشاف وآمنة الأنواع — لا مزيد من «حساء» الأصناف stringly-typed.

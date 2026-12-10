@@ -1,5 +1,5 @@
 ---
-title: "التفاعل مع Cursor"
+title: "Interacting with Cursor (التفاعل مع Cursor)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/interacting-with-cursor"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "أساسيات خطوط الأنابيب (Hugging Face)"
+title: "Pipeline Basics (Hugging Face) (أساسيات خطوط الأنابيب)"
 ---
 
 > **النقاط الرئيسية**

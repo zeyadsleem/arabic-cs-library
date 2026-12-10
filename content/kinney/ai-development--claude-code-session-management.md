@@ -1,5 +1,5 @@
 ---
-title: "إدارة الجلسات"
+title: "Session Management (إدارة الجلسات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-session-management"
 ---

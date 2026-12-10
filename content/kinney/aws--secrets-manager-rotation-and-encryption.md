@@ -1,5 +1,5 @@
 ---
-title: "Secrets Manager: التدوير والتشفير"
+title: "Secrets Manager: Rotation and Encryption (Secrets Manager: التدوير والتشفير)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/secrets-manager-rotation-and-encryption"
 ---

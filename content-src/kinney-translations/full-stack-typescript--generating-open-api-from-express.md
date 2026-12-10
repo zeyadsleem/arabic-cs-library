@@ -1,5 +1,5 @@
 ---
-title: "توليد OpenAPI من Express"
+title: "Generating OpenAPI from Express (توليد OpenAPI من Express)"
 ---
 
 إنشاء عقد OpenAPI من واجهة Express (API) موجودة يمكن أن يكون طريقة قيمة لتوثيق واجهتك، وتحسين التعاون، وتوليد حزم تطوير برامج (SDK) للعملاء. يُوضّح هذا الدليل خطوات توليد مواصفة OpenAPI من مسارات Express الموجودة.

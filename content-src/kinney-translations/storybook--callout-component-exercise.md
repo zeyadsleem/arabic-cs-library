@@ -1,5 +1,5 @@
 ---
-title: "تنفيذ مكوّن Callout"
+title: "Implementing a Callout Component (تنفيذ مكوّن Callout)"
 ---
 
 حسنًا، جاء دورك لتجربة هذا. تأمّل [مكوّن Callout](https://www.figma.com/file/Qhb4PJucNK8bgvf4N65Jrm/Anthology?type=design&node-id=2-2372&mode=design). وتأمّل ما يلي. ويمكنك أن تختار تجاهل كونها بأيقونات مختلفة إن أردت.

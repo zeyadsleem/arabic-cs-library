@@ -1,5 +1,5 @@
 ---
-title: "أفضل الممارسات مع Zod"
+title: "Best Practices with Zod (أفضل الممارسات مع Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/zod-best-practices"
 ---

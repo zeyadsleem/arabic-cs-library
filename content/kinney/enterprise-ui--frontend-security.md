@@ -1,5 +1,5 @@
 ---
-title: "أمن الواجهة الأمامية وسلامة سلسلة التوريد"
+title: "Frontend Security and Supply Chain Safety (أمن الواجهة الأمامية وسلامة سلسلة التوريد)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/frontend-security"
 ---

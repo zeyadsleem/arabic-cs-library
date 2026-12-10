@@ -1,5 +1,5 @@
 ---
-title: "شبكات التخطيط"
+title: "Layout Grids (شبكات التخطيط)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/layout-grids"
 ---

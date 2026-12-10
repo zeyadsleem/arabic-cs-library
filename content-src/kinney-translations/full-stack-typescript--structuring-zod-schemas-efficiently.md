@@ -1,5 +1,5 @@
 ---
-title: "تنظيم مخططات Zod بكفاءة"
+title: "Structuring Zod Schemas Efficiently (تنظيم مخططات Zod بكفاءة)"
 ---
 
 ## Splitting schemas into modules by domain (تقسيم المخططات إلى وحدات حسب النطاق)

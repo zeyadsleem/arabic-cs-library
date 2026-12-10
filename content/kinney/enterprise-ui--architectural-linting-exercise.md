@@ -1,5 +1,5 @@
 ---
-title: "تمرين 6: التدقيق المعماري (Architectural Linting)"
+title: "Exercise 6: Architectural Linting (تمرين 6: التدقيق المعماري)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/architectural-linting-exercise"
 ---

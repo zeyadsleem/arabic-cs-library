@@ -1,5 +1,5 @@
 ---
-title: "وكلاء السحابة"
+title: "Cloud Agents (وكلاء السحابة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-background-agents"
 ---

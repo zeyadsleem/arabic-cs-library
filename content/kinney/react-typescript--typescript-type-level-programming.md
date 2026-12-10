@@ -1,5 +1,5 @@
 ---
-title: "البرمجة على مستوى الأنواع (Type-Level Programming)"
+title: "Type-Level Programming (البرمجة على مستوى الأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-type-level-programming"
 ---

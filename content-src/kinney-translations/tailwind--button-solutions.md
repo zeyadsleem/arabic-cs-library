@@ -1,5 +1,5 @@
 ---
-title: "الأزرار الثانوية والخطرة"
+title: "Secondary and Dangerous Buttons (الأزرار الثانوية والخطرة)"
 ---
 
 ## Secondary Button (الزر الثانوي)

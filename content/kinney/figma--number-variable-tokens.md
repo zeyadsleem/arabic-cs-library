@@ -1,5 +1,5 @@
 ---
-title: "استخدام المتغيّرات للرموز"
+title: "Using Variables for Tokens (استخدام المتغيّرات للرموز)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/number-variable-tokens"
 ---

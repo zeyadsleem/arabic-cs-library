@@ -1,5 +1,5 @@
 ---
-title: "أسلوب بديل للوضع الداكن"
+title: "An Alternative Approach to Dark Mode (أسلوب بديل للوضع الداكن)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/dark-mode-alternative"
 ---

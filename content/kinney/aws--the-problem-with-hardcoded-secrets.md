@@ -1,5 +1,5 @@
 ---
-title: "مشكلة الأسرار المضمّنة في الشيفرة"
+title: "The Problem with Hardcoded Secrets (مشكلة الأسرار المضمّنة في الشيفرة)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/the-problem-with-hardcoded-secrets"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "اختيار أداة التنسيق"
+title: "Choosing an Orchestration Tool (اختيار أداة التنسيق)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/choosing-an-orchestration-tool"
 ---

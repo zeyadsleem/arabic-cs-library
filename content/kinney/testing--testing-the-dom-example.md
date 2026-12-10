@@ -1,5 +1,5 @@
 ---
-title: "مثال أساسي"
+title: "A Basic Example (مثال أساسي)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-the-dom-example"
 ---

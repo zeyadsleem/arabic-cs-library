@@ -1,5 +1,5 @@
 ---
-title: "وضع المطوّر (Dev Mode)"
+title: "Dev Mode (وضع المطوّر)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/dev-mode"
 ---

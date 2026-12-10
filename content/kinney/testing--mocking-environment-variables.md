@@ -1,5 +1,5 @@
 ---
-title: "محاكاة متغيرات البيئة (Mocking Environment Variables)"
+title: "Mocking Environment Variables (محاكاة متغيرات البيئة)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/mocking-environment-variables"
 ---

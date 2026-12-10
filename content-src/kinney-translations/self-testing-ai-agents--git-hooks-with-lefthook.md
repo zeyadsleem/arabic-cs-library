@@ -1,5 +1,5 @@
 ---
-title: "خطّافات Git مع Lefthook"
+title: "Git Hooks with Lefthook (خطّافات Git مع Lefthook)"
 ---
 
 إن كنت قد جرّبت رقصة خطّافات git من قبل، فأنت تعرف كيف تسير عادةً: ثبّت [Husky](https://typicode.github.io/husky/)، وثبّت [lint-staged](https://github.com/lint-staged/lint-staged)، واربط سكربت صدفة `.husky/pre-commit` ينادي سكربتًا في `package.json` ينادي lint-staged الذي ينادي المُدقّق الفعلي. ثلاث حزم، وسطحا إعداد، وسكربت صدفة واحد، وخطّاف `prepare` يلصق كل ذلك معًا.

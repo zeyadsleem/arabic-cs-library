@@ -1,5 +1,5 @@
 ---
-title: "CSS القائم على الأدوات المساعدة (Utility-First)"
+title: "Utility-First CSS (CSS القائم على الأدوات المساعدة)"
 ---
 
 ها هو ذا `<button>`. بعد أن يزيل Tailwind معظم أنماط المتصفح المدمجة في إطار ما يسمّى [Preflight](https://tailwindcss.com/docs/preflight). في الواقع، بالكاد يبدو زرًا.

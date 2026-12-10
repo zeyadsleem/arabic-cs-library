@@ -1,5 +1,5 @@
 ---
-title: "تنويعات الحالة"
+title: "State Variants (تنويعات الحالة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/state-variants"
 ---

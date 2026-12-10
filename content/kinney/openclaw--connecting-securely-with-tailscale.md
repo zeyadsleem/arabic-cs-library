@@ -1,5 +1,5 @@
 ---
-title: "الاتصال بـ OpenClaw بأمان عبر Tailscale"
+title: "Connecting to Your OpenClaw Securely with Tailscale (الاتصال بـ OpenClaw بأمان عبر Tailscale)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/connecting-securely-with-tailscale"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "التثبيت والإعداد"
+title: "Installation and Configuration (التثبيت والإعداد)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/installing-cursor"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "النماذج والأحداث وحقول الأرقام"
+title: "Forms, Events, and Number Inputs (النماذج والأحداث وحقول الأرقام)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/forms-events-and-number-inputs"
 ---

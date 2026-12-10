@@ -1,5 +1,5 @@
 ---
-title: "CSS Grid: الأساسيات"
+title: "CSS Grid: The Basics (CSS Grid: الأساسيات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/css-grid-the-basics"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تشغيل الاختبارات بالتوازي باستخدام سياق الاختبار"
+title: "Parallelizing Tests Using Test Context (تشغيل الاختبارات بالتوازي باستخدام سياق الاختبار)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/parallelizing-tests"
 ---

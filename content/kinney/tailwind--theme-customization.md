@@ -1,5 +1,5 @@
 ---
-title: "تخصيص السمة (Theme)"
+title: "Theme Customization (تخصيص السمة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/theme-customization"
 ---

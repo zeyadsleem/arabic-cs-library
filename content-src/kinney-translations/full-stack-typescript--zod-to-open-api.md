@@ -1,5 +1,5 @@
 ---
-title: "من Zod إلى OpenAPI"
+title: "Zod to OpenAPI (من Zod إلى OpenAPI)"
 ---
 
 لنمرّ عبر عملية إضافة توثيق OpenAPI إلى خادم Express مكتوب بـ TypeScript يستخدم Zod للتحقق.

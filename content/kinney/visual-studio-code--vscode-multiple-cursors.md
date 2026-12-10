@@ -1,5 +1,5 @@
 ---
-title: "المؤشرات المتعددة"
+title: "Multiple Cursors (المؤشرات المتعددة)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-multiple-cursors"
 ---

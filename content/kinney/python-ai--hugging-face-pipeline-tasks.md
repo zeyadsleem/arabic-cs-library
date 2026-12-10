@@ -1,5 +1,5 @@
 ---
-title: "خطوط أنابيب Hugging Face"
+title: "Hugging Face Pipelines (خطوط أنابيب Hugging Face)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai/hugging-face-pipeline-tasks"
 ---

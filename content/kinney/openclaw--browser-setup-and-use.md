@@ -1,5 +1,5 @@
 ---
-title: "إعداد المتصفح واستخدامه"
+title: "Setting Up and Using the Browser (إعداد المتصفح واستخدامه)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/browser-setup-and-use"
 ---

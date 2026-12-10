@@ -1,5 +1,5 @@
 ---
-title: "إنشاء لوحة ألوان من سمة Tailwind لديك"
+title: "Creating a Color Palette from Your Tailwind Theme (إنشاء لوحة ألوان من سمة Tailwind لديك)"
 ---
 
 بدلًا من الرجوع إلى سمة Tailwind الافتراضية، يمكننا النظر في ملف تهيئة Tailwind لدينا. أضف ما يلي إلى `src/colors.mdx`.

@@ -1,5 +1,5 @@
 ---
-title: "طلب شهادة في ACM"
+title: "Requesting a Certificate in ACM (طلب شهادة في ACM)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/requesting-a-certificate-in-acm"
 ---

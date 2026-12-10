@@ -1,5 +1,5 @@
 ---
-title: "التوجيه والمعاملات المُنوَّعة النوع"
+title: "Routing and Typed URL Parameters (التوجيه والمعاملات المُنوَّعة النوع)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/routing-and-parameters-typing"
 ---

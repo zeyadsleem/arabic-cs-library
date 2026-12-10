@@ -1,5 +1,5 @@
 ---
-title: "قواعد ESLint"
+title: "ESLint Rules (قواعد ESLint)"
 ---
 
 Here is what each **rule (قاعدة)** does:

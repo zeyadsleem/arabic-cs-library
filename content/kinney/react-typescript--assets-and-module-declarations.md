@@ -1,5 +1,5 @@
 ---
-title: "الأصول وإقرارات الوحدات"
+title: "Assets and Module Declarations (الأصول وإقرارات الوحدات)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/assets-and-module-declarations"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Parameter Store: التهيئة الهرمية"
+title: "Parameter Store: Hierarchical Configuration (Parameter Store: التهيئة الهرمية)"
 ---
 
 **Parameter Store** جزء من AWS Systems Manager (SSM). إنه مخزن مفتاح-قيمة لبيانات التهيئة — نفس نوع البيانات التي كنت تضعها في متغيرات بيئة Lambda، لكن مع تشفير وتحكّم في الوصول وإصدارات وفضاء أسماء هرمي مدمج.

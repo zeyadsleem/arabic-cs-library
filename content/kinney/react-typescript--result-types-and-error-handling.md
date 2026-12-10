@@ -1,5 +1,5 @@
 ---
-title: "أنواع النتيجة ومعالجة الأخطاء في React"
+title: "Result/Either Patterns for React (أنواع النتيجة ومعالجة الأخطاء في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/result-types-and-error-handling"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "طلبات متصفح OpenClaw"
+title: "OpenClaw Browser Prompts (طلبات متصفح OpenClaw)"
 ---
 
 تفترض هذه الطلبات أن المتصفح مُهيّأ بالفعل. وإن لم تكن قد شغّلته بعد، فابدأ بـ[تهيئة المتصفح واستخدامه](https://stevekinney.com/courses/openclaw/browser-setup-and-use).

@@ -1,5 +1,5 @@
 ---
-title: "إنشاء مساحات عمل متعدّدة الجذور"
+title: "Creating Multi-Root Workspaces (إنشاء مساحات عمل متعدّدة الجذور)"
 ---
 
 1. **افتح Visual Studio Code:** شغّل Visual Studio Code.

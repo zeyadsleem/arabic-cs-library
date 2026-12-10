@@ -1,5 +1,5 @@
 ---
-title: "اختيار النموذج"
+title: "Model Selection (اختيار النموذج)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-model-selection"
 ---

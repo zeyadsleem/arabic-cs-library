@@ -1,5 +1,5 @@
 ---
-title: "مسار تحكّم الخطّافات"
+title: "Hook Control Flow (مسار تحكّم الخطّافات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-hook-control-flow"
 ---

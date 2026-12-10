@@ -1,5 +1,5 @@
 ---
-title: "أفضل ممارسات تكوين TypeScript"
+title: "TypeScript Configuration Best Practices (أفضل ممارسات تكوين TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/typescript-configuration-best-practices"
 ---

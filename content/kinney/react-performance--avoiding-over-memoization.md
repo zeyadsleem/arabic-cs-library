@@ -1,5 +1,5 @@
 ---
-title: "تجنّب الإفراط في حفظ النتائج"
+title: "Avoiding Over Memoization (تجنّب الإفراط في حفظ النتائج)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/avoiding-over-memoization"
 ---

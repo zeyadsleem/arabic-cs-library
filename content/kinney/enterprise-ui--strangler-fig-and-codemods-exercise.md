@@ -1,5 +1,5 @@
 ---
-title: "التمرين 9: شجرة الخنّاق التينيّ وأدوات التحويل البرمجي (Codemods)"
+title: "Exercise 9: Strangler Fig & Codemods (التمرين 9: شجرة الخنّاق التينيّ وأدوات التحويل البرمجي)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/strangler-fig-and-codemods-exercise"
 ---

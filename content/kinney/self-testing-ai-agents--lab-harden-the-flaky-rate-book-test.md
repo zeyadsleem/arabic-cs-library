@@ -1,5 +1,5 @@
 ---
-title: "مختبر: تحصين اختبار تقييم الكتاب المتذبذب"
+title: "Lab (مختبر: تحصين اختبار تقييم الكتاب المتذبذب)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-harden-the-flaky-rate-book-test"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "فرض الوضع الداكن"
+title: "Forcing Dark Mode (فرض الوضع الداكن)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/forcing-dark-mode"
 ---

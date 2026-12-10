@@ -1,5 +1,5 @@
 ---
-title: "ما هو Oxide؟"
+title: "What Is Oxide? (ما هو Oxide؟)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/tailwind-oxide"
 ---

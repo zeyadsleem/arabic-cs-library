@@ -1,5 +1,5 @@
 ---
-title: "Lint والأنواع كقضبان حماية"
+title: "Lint and Types as Guardrails (Lint والأنواع كقضبان حماية)"
 ---
 
 إعداد [ESLint](https://eslint.org/) الموصى به جيد. و[الوضع الصارم](https://www.typescriptlang.org/tsconfig/#strict) في [TypeScript](https://www.typescriptlang.org/) جيد. إن لم تفعل شيئًا آخر، فشغّل كليهما وستكون قد أغلقت الباب أمام فئات كاملة من أخطاء الوكيل. لن أضيع وقتًا في تبرير أي منهما — إن كنت هنا فأنت تؤمن بهما أصلًا.

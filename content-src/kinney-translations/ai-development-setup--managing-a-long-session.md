@@ -1,5 +1,5 @@
 ---
-title: "إدارة جلسة طويلة"
+title: "Managing a Long Session (إدارة جلسة طويلة)"
 ---
 
 [التخزين المؤقت للطلبات](https://stevekinney.com/courses/ai-development-setup/caching-and-cost) يتعلق بما *يكلّفه* السياق. أما السؤال الذي ستواجهه أكثر فهو ما تفعله بذلك السياق عندما تطول الجلسة أو تبدأ في الانحراف.

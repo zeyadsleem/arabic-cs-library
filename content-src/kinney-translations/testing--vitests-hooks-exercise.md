@@ -1,5 +1,5 @@
 ---
-title: "تمرين"
+title: "Exercise (تمرين)"
 ---
 
 هل يمكنك أخذ اختبارات `Character` من [الحل السابق](https://stevekinney.com/courses/testing/asymmetric-matchers-solution) واستخدام خطّاف `beforeEach` لإنشاء شخصية جديدة في كل مرة؟

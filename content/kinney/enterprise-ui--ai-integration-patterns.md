@@ -1,5 +1,5 @@
 ---
-title: "أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية (AI and LLM Integration Patterns)"
+title: "AI and LLM Integration Patterns (أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/ai-integration-patterns"
 ---

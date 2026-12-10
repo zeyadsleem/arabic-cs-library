@@ -1,5 +1,5 @@
 ---
-title: "استخدام Testing Library"
+title: "Using Testing Library (استخدام Testing Library)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-library"
 ---

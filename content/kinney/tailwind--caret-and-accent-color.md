@@ -1,5 +1,5 @@
 ---
-title: "لون المؤشّر ولون التمييز"
+title: "Caret and Accent Color (لون المؤشّر ولون التمييز)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 ---

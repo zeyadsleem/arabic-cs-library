@@ -1,5 +1,5 @@
 ---
-title: "المطابقات غير المتماثلة (asymmetric matchers)"
+title: "Asymmetric Matchers (المطابقات غير المتماثلة)"
 ---
 
 لماذا تُسمى **asymmetric matchers (المطابقات غير المتماثلة)**؟ لا أعرف. لكن هذه تسمية [توثيق Jest لها](https://jestjs.io/docs/expect#asymmetric-matchers)، لذا سأسميها كذلك. (توثيق Vitest لا يسميها شيئًا بعينه.)

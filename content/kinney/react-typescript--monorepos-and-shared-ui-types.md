@@ -1,5 +1,5 @@
 ---
-title: "المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة"
+title: "Install all dependencies (المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/monorepos-and-shared-ui-types"
 ---

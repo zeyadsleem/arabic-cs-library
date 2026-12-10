@@ -1,5 +1,5 @@
 ---
-title: "تهيئة بيئة Cursor"
+title: "Cursor Environment Configuration (تهيئة بيئة Cursor)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-environment-configuration"
 ---

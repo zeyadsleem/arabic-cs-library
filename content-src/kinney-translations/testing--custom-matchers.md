@@ -1,5 +1,5 @@
 ---
-title: "مطابِقات مخصّصة في Vitest"
+title: "Customer Matchers in Vitest (مطابِقات مخصّصة في Vitest)"
 ---
 
 لنفترض أنك لا تجد تابع `expect` الذي يُسعدك. يمكنك *بالفعل* أن توسّع المطابِقات في Vitest.

@@ -1,5 +1,5 @@
 ---
-title: "ما هو Oxide؟"
+title: "What Is Oxide? (ما هو Oxide؟)"
 ---
 
 [Oxide](https://medium.com/@bomber.marek/whats-tailwind-oxide-engine-the-next-evolution-of-tailwind-css-32e7ef8e19a1) هو محرك Tailwind 4 عالي الأداء — إعادة كتابة كاملة كان مخططًا لها في الأصل لـ Tailwind 3.x.

@@ -1,5 +1,5 @@
 ---
-title: "التفاعل مع Cursor"
+title: "Interacting with Cursor (التفاعل مع Cursor)"
 ---
 
 يمنحك [Cursor](https://cursor.com/) عدة أسطح تفاعل. وهي ليست واجهات مختلفة للطلب نفسه، بل لكل منها نطاق تأثير مختلف.

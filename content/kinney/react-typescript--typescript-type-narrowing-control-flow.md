@@ -1,5 +1,5 @@
 ---
-title: "تضييق الأنواع وتحليل تدفّق التحكم"
+title: "Type Narrowing and Control Flow (تضييق الأنواع وتحليل تدفّق التحكم)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-type-narrowing-control-flow"
 ---

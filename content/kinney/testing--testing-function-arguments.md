@@ -1,5 +1,5 @@
 ---
-title: "التجسس على وسائط الدوال (Spying on Function Arguments)"
+title: "Spying on Function Arguments (التجسس على وسائط الدوال)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-function-arguments"
 ---

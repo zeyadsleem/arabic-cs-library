@@ -1,5 +1,5 @@
 ---
-title: "المفكّكات وتوليد النص"
+title: "Decoders and Text Generation (المفكّكات وتوليد النص)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai/decoders"
 ---

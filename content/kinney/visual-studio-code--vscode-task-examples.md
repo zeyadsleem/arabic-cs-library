@@ -1,5 +1,5 @@
 ---
-title: "المهام: أمثلة"
+title: "Tasks: Examples (المهام: أمثلة)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-task-examples"
 ---

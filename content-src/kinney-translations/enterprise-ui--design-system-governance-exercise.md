@@ -1,5 +1,5 @@
 ---
-title: "التمرين السابع: حوكمة نظام التصميم"
+title: "Exercise 7: Design System Governance (التمرين السابع: حوكمة نظام التصميم)"
 ---
 
 ## What you'll do (ما الذي ستفعله)

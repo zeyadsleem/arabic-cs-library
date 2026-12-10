@@ -1,5 +1,5 @@
 ---
-title: "بناء إضافة بعرض ويب"
+title: "Building an Extension with a Web View (بناء إضافة بعرض ويب)"
 ---
 
 لدينا بعض الشيفرة القالبية الجاهزة في مجلد `regular-expressionist` في مستودع `vscode-examples`. ومهمّتنا هي تشغيل عرض ويب (web view) لتحميل واجهة مستخدم مخصّصة.

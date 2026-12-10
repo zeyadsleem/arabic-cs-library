@@ -1,5 +1,5 @@
 ---
-title: "تحرير الإعدادات عبر JSON"
+title: "Editing Settings via JSON (تحرير الإعدادات عبر JSON)"
 ---
 
 يوفّر محرّر الإعدادات واجهة مرئية مريحة، لكن تحرير ملف `settings.json` مباشرةً يمنحك تحكّمًا أكثر تقدمًا وهو ضروري لبعض التخصيصات. وملفات `settings.json` هي ملفات نصية عادية مصاغة بتنسيق JSON (JavaScript Object Notation).

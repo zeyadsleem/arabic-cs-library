@@ -1,5 +1,5 @@
 ---
-title: "استراتيجيات Service Worker في تطبيقات React"
+title: "Service Worker Strategies for React Apps (استراتيجيات Service Worker في تطبيقات React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/service-worker-strategies"
 ---

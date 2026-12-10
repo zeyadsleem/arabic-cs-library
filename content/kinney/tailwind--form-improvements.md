@@ -1,5 +1,5 @@
 ---
-title: "مزيد من تحسينات النماذج"
+title: "Further Form Improvements (مزيد من تحسينات النماذج)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/form-improvements"
 ---

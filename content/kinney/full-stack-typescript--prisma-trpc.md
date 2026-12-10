@@ -1,5 +1,5 @@
 ---
-title: "توليد tRPC من Prisma"
+title: "Generate tRPC with Prisma (توليد tRPC من Prisma)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/prisma-trpc"
 ---

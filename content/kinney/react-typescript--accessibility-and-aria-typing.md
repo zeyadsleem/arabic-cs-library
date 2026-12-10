@@ -1,5 +1,5 @@
 ---
-title: "الوصولية وتحديد أنواع ARIA"
+title: "Accessibility and ARIA Typing (الوصولية وتحديد أنواع ARIA)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/accessibility-and-aria-typing"
 ---

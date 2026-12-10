@@ -1,5 +1,5 @@
 ---
-title: "التحقق من المخطط باستخدام وسيط"
+title: "Validating Schema with Middleware (التحقق من المخطط باستخدام وسيط)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/validating-schema-with-middleware"
 ---

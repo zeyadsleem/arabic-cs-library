@@ -1,5 +1,5 @@
 ---
-title: "رفع الملفات وتنظيمها"
+title: "Uploading and Organizing Files (رفع الملفات وتنظيمها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/uploading-and-organizing-files"
 ---

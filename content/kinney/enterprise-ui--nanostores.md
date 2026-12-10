@@ -1,5 +1,5 @@
 ---
-title: "Nanostores: إدارة حالة محايدة تجاه الأطر"
+title: "Nanostores (Nanostores: إدارة حالة محايدة تجاه الأطر)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/nanostores"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "دليل الانتقال إلى مصرّف React"
+title: "React Compiler Migration Guide (دليل الانتقال إلى مصرّف React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/react-compiler-migration-guide"
 ---

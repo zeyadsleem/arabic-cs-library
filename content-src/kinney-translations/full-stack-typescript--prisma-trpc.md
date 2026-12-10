@@ -1,5 +1,5 @@
 ---
-title: "توليد tRPC من Prisma"
+title: "Generate tRPC with Prisma (توليد tRPC من Prisma)"
 ---
 
 حسنًا، حان وقت مكتبة أخرى! هذه المرة، سنستخدم قطعة تقنية أخرى مُسمّاة جيدًا: [prisma-trpc-generator](https://github.com/omar-dulaimi/prisma-trpc-generator).

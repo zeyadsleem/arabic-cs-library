@@ -1,5 +1,5 @@
 ---
-title: "تحسين التصيير على الخادم (SSR)"
+title: "Optimizing Server‑Side Rendering [تحسين التصيير على الخادم (SSR)]"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/optimizing-server-side-rendering"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "اختبارات الوحدات والتكامل ومن طرف إلى طرف"
+title: "Unit, Integration, and End-To-End Tests Explained (اختبارات الوحدات والتكامل ومن طرف إلى طرف)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/types-of-tests"
 ---

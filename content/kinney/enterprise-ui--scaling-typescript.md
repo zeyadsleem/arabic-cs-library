@@ -1,5 +1,5 @@
 ---
-title: "توسيع نطاق TypeScript"
+title: "Scaling TypeScript (توسيع نطاق TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/scaling-typescript"
 ---

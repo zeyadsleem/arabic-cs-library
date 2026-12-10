@@ -1,5 +1,5 @@
 ---
-title: "اختبار الوقت (Testing Time)"
+title: "Testing Time (اختبار الوقت)"
 ---
 
 كثير من واجهات المستخدم تميل إلى عرض أشياء مثل الوقت والتواريخ. وكما ناقشنا سابقًا، نريد أن تكون اختباراتنا متسقة. كما [كتب ستيف ميلر ذات مرة](https://www.youtube.com/watch?v=HlItAutxJzk&list=OLAK5uy_lRxgtVPfsBuzpgFdYdFi0Ej0J2mNwzz2A)، (ولكن لنكن صادقين، أنت تفكر في [نسخة سيل من موسيقى فيلم Space Jam](https://www.youtube.com/watch?v=gxbBp9SH81U)):

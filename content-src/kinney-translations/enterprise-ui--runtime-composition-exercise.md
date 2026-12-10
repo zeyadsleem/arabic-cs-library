@@ -1,5 +1,5 @@
 ---
-title: "تمرين 1: التركيب وقت التشغيل"
+title: "Exercise 1: Runtime Composition (تمرين 1: التركيب وقت التشغيل)"
 ---
 
 لنلقِ نظرة على إعداد واجهة مصغّرة **runtime (وقت التشغيل)**. سنربط قشرة مضيف ووحدة تحليلات بعيدة باستخدام [اتحاد الوحدات](https://stevekinney.com/courses/enterprise-ui/module-federation). فحمّل تطبيق **host (المضيف)** (المنفذ `3000`) لوحة التحليلات من وحدة بعيدة تُبنى وتُقدَّم بشكل منفصل (المنفذ `3001`) runtime. وعلى الطريق ستهيّئ تفاوض **shared dependencies (الاعتمادات المشتركة)**، وتكتشف أن [سياق React](https://react.dev/reference/react/createContext) لا يستطيع عبور حدود **federation (الاتحاد)**، وتحلّ مشكلة التواصل العابر للحدود باستخدام [nanostores](https://github.com/nanostores/nanostores).

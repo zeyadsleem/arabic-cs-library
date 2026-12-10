@@ -1,5 +1,5 @@
 ---
-title: "الترطيب الانتقائي في تطبيقات React الحديثة"
+title: "Selective Hydration in Modern React Apps (الترطيب الانتقائي في تطبيقات React الحديثة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/selective-hydration-react-19"
 ---

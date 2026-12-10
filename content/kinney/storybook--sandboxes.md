@@ -1,5 +1,5 @@
 ---
-title: "بيئات Storybook المعزولة (Sandboxes)"
+title: "Storybook Sandboxes (بيئات Storybook المعزولة)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/sandboxes"
 ---

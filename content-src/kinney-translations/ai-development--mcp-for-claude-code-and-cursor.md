@@ -1,5 +1,5 @@
 ---
-title: "MCP في Claude Code وCursor"
+title: "MCP in Claude Code and Cursor (MCP في Claude Code وCursor)"
 ---
 
 يدعم كلٌّ من [Cursor](https://cursor.com/docs/mcp) و[Claude Code](https://code.claude.com/docs/en/mcp) بروتوكول MCP، لكن نموذجَي إعدادهما وصلاحياتهما ليسا متطابقين.

@@ -1,5 +1,5 @@
 ---
-title: "التحقق من طبقة البيانات"
+title: "Validating the Data Layer (التحقق من طبقة البيانات)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/validating-the-data-layer"
 ---

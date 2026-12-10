@@ -1,5 +1,5 @@
 ---
-title: "تكامل متغيّرات CSS"
+title: "CSS Variable Integration (تكامل متغيّرات CSS)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/colors-and-css-variables"
 ---

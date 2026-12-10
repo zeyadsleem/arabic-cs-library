@@ -1,5 +1,5 @@
 ---
-title: "محدِّدات المواقع والتسلسل الهرمي لإمكانية الوصول"
+title: "Locators and the Accessibility Hierarchy (محدِّدات المواقع والتسلسل الهرمي لإمكانية الوصول)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/locators-and-the-accessibility-hierarchy"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "صيغ تفضيلات المستخدم"
+title: "User Preference Variants (صيغ تفضيلات المستخدم)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 ---

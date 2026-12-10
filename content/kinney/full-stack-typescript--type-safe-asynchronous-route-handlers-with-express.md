@@ -1,5 +1,5 @@
 ---
-title: "معالجات المسارات غير المتزامنة الآمنة الأنواع"
+title: "Type Safe Asynchronous Route Handlers (معالجات المسارات غير المتزامنة الآمنة الأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/type-safe-asynchronous-route-handlers-with-express"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تنظيم الاختبارات والتعليق عليها"
+title: "Organizing and Annotating Tests (تنظيم الاختبارات والتعليق عليها)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/organizing-and-annotating-tests"
 ---

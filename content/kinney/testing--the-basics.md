@@ -1,5 +1,5 @@
 ---
-title: "كتابة اختباراتك الأولى"
+title: "Writing Your First Tests (كتابة اختباراتك الأولى)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/the-basics"
 ---

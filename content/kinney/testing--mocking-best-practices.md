@@ -1,5 +1,5 @@
 ---
-title: "قائمة غير مكتملة بأفضل الممارسات للمحاكاة"
+title: "An Incomplete List of Best Practices for Mocking (قائمة غير مكتملة بأفضل الممارسات للمحاكاة)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/mocking-best-practices"
 ---

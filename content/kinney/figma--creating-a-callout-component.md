@@ -1,5 +1,5 @@
 ---
-title: "إنشاء مكوّن صندوق توضيحي (Callout)"
+title: "Creating a Callout Component (إنشاء مكوّن صندوق توضيحي)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/creating-a-callout-component"
 ---

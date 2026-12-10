@@ -1,5 +1,5 @@
 ---
-title: "React.memo في عصر React 19 والمُصرّف"
+title: "React.memo (React.memo في عصر React 19 والمُصرّف)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/react-memo-react-19-and-compiler-era"
 ---

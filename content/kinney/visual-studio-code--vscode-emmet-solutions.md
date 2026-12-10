@@ -1,5 +1,5 @@
 ---
-title: "Emmet في Visual Studio Code: الحلول"
+title: "Emmet in Visual Studio Code: Solutions (Emmet في Visual Studio Code: الحلول)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-emmet-solutions"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "REST APIs مقابل HTTP APIs"
+title: "REST APIs vs. HTTP APIs (REST APIs مقابل HTTP APIs)"
 ---
 
 توفّر API Gateway نوعين من واجهات API: **REST APIs** و**HTTP APIs**. إن حاولت يومًا إنشاء API في وحدة التحكّم، فقد رأيت الخيارين جنبًا إلى جنب دون إرشاد واضح عن أيّهما تختار. ولا تساعد التسمية — فكلاهما يستطيع تقديم نقاط نهاية RESTful، وكلاهما يتحدّث HTTP. والفرق فيما يتضمّنانه وفي كلفتهما.

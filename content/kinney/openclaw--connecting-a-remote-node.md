@@ -1,5 +1,5 @@
 ---
-title: "الاتصال بـ OpenClaw البعيد بوصفه عقدة مقترنة"
+title: "Connecting to a Remote OpenClaw as a Paired Node (الاتصال بـ OpenClaw البعيد بوصفه عقدة مقترنة)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/connecting-a-remote-node"
 ---

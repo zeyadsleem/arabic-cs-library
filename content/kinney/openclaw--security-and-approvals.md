@@ -1,5 +1,5 @@
 ---
-title: "الأمن والموافقات"
+title: "Security and Approvals (الأمن والموافقات)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/security-and-approvals"
 ---

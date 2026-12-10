@@ -1,5 +1,5 @@
 ---
-title: "الأعمدة الديناميكية"
+title: "Dynamic Columns (الأعمدة الديناميكية)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/grid-dynamic-columns"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "العمل مع حاويات التطوير"
+title: "Working with Dev Containers (العمل مع حاويات التطوير)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/working-with-dev-containers"
 ---

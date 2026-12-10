@@ -1,5 +1,5 @@
 ---
-title: "ComponentType والمكوّنات ذات الرتبة العليا وخصائص التصيير"
+title: "ComponentType, HOCs, and Render Props (ComponentType والمكوّنات ذات الرتبة العليا وخصائص التصيير)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/componenttype-hocs-render-props"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "أداة in-*"
+title: "In Utility (أداة in-*)"
 ---
 
 ينسّق **variant (تنويع)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**. لا حاجة إلى صنف `group`!

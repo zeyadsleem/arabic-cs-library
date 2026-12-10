@@ -1,5 +1,5 @@
 ---
-title: "الأنظمة الأحادية والواجهات المصغّرة والمستودعات الأحادية والمقايضات الحقيقية"
+title: "Monoliths, Microfrontends, Monorepos, and the Real Tradeoffs (الأنظمة الأحادية والواجهات المصغّرة والمستودعات الأحادية والمقايضات الحقيقية)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/monoliths-microfrontends-and-monorepos"
 ---

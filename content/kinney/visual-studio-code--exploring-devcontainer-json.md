@@ -1,5 +1,5 @@
 ---
-title: "استكشاف devcontainer.json"
+title: "Exploring devcontainer.json (استكشاف devcontainer.json)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/exploring-devcontainer-json"
 ---

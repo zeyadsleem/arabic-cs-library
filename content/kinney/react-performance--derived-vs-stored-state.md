@@ -1,5 +1,5 @@
 ---
-title: "الحالة المشتقّة مقابل الحالة المخزّنة (Derived vs Stored State)"
+title: "Derived vs Stored State (الحالة المشتقّة مقابل الحالة المخزّنة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/derived-vs-stored-state"
 ---

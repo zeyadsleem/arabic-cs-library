@@ -1,5 +1,5 @@
 ---
-title: "تمرين تطبيقي"
+title: "Lab (تمرين تطبيقي)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-translate-the-shelf-loop-to-your-stack"
 ---

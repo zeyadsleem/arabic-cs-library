@@ -1,5 +1,5 @@
 ---
-title: "أفضل الممارسات"
+title: "Best Practices (أفضل الممارسات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/tailwind-best-practices"
 ---

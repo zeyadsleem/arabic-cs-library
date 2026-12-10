@@ -1,5 +1,5 @@
 ---
-title: "التحقق بالأصناف وتحويل الكائنات"
+title: "Class Validator and Class Transformer (التحقق بالأصناف وتحويل الكائنات)"
 ---
 
 بينما يوفّر فحص الأنواع الأساسي ومكتبات مثل [Zod](https://www.npmjs.com/package/zod) تحققًا متينًا، قد تحتاج السيناريوهات المتقدّمة إلى تقنيات أكثر تطورًا. ويستعرض هذا الدليل استخدام [`class-validator`](https://www.npmjs.com/package/class-validator) و[`class-transformer`](https://www.npmjs.com/package/class-transformer) للتحقق الكائني، فضلًا عن صياغة **type guards (حرّاس أنواع)** مخصّصين لمنطق معقّد.

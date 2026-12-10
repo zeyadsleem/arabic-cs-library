@@ -1,5 +1,5 @@
 ---
-title: "لون currentColor"
+title: "currentColor (لون currentColor)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/current-color"
 ---

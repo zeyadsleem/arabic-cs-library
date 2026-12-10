@@ -1,5 +1,5 @@
 ---
-title: "التصيير على الخادم عبر أطر العمل"
+title: "Server Rendering Across Frameworks (التصيير على الخادم عبر أطر العمل)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/server-rendering-across-frameworks"
 ---

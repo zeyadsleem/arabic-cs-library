@@ -1,5 +1,5 @@
 ---
-title: "الألوان الدلالية"
+title: "Semantic Colors (الألوان الدلالية)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/semantic-colors"
 ---

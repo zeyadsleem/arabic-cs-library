@@ -1,5 +1,5 @@
 ---
-title: "سلوكات التخزين المؤقت وعمليات الإبطال"
+title: "Cache Behaviors and Invalidations (سلوكات التخزين المؤقت وعمليات الإبطال)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cache-behaviors-and-invalidations"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "التحقق من المدخلات باستخدام Zod"
+title: "Input Validation with Zod (التحقق من المدخلات باستخدام Zod)"
 ---
 
 أحد الأساليب الشائعة هو استخدام [React Hook Form](https://react-hook-form.com/) مع [Zod](https://zod.dev/). ويقدّم React Hook Form دعمًا رسميًا لـ Zod عبر محلّل (resolver). ويبدو الإعداد هكذا:

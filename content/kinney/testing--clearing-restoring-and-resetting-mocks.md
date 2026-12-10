@@ -1,5 +1,5 @@
 ---
-title: "مسح البدائل المُحاكاة واستعادتها وإعادة ضبطها"
+title: "Clearing, Restoring, and Resetting Mocks (مسح البدائل المُحاكاة واستعادتها وإعادة ضبطها)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/clearing-restoring-and-resetting-mocks"
 ---

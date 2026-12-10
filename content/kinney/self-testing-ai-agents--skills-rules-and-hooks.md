@@ -1,5 +1,5 @@
 ---
-title: "المهارات والقواعد والخطّافات"
+title: "Skills, Rules, and Hooks (المهارات والقواعد والخطّافات)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/skills-rules-and-hooks"
 ---

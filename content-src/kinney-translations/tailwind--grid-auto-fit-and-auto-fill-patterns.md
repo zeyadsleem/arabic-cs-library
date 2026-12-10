@@ -1,5 +1,5 @@
 ---
-title: "أنماط auto-fit وauto-fill"
+title: "Auto-Fit and Auto-Fill Patterns (أنماط auto-fit وauto-fill)"
 ---
 
 يتيح Tailwind CSS تحكمًا دقيقًا في تخطيطات **grid (الشبكة)**. ورغم أن أعداد الـ **columns (الأعمدة)** الثابتة (`grid-cols-4`) والـ **subgrids (الشبكات الفرعية)** (`grid-cols-subgrid`) مفيدة، فإن بعض التصاميم تحتاج إلى grids تعدّل عدد الـ columns تلقائيًا بحسب المساحة المتاحة وحجم المحتوى. وهنا تُستخدم نمطا `auto-fit` و`auto-fill` في CSS Grid.

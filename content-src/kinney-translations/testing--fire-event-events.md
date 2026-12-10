@@ -1,5 +1,5 @@
 ---
-title: "قائمة الأحداث التي يمكنك إطلاقها"
+title: "List of Events You Can Fire (قائمة الأحداث التي يمكنك إطلاقها)"
 ---
 
 إن كنت ترغب في رؤية قائمة كاملة بالأحداث التي يمكنك إطلاقها، فقد بحثت عنها [في الشيفرة المصدرية نيابةً عنك](https://raw.githubusercontent.com/testing-library/dom-testing-library/main/src/event-map.js).

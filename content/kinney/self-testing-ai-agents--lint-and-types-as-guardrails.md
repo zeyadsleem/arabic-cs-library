@@ -1,5 +1,5 @@
 ---
-title: "Lint والأنواع كقضبان حماية"
+title: "Lint and Types as Guardrails (Lint والأنواع كقضبان حماية)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lint-and-types-as-guardrails"
 ---

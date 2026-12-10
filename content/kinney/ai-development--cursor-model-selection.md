@@ -1,5 +1,5 @@
 ---
-title: "استراتيجية اختيار النموذج"
+title: "Model Selection Strategy (استراتيجية اختيار النموذج)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-model-selection"
 ---

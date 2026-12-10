@@ -1,5 +1,5 @@
 ---
-title: "البنية التحتية كشيفرة: متى تلجأ إلى CDK"
+title: "Infrastructure as Code: When to Reach for CDK (البنية التحتية كشيفرة: متى تلجأ إلى CDK)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/infrastructure-as-code-and-cdk"
 ---

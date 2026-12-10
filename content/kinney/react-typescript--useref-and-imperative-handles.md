@@ -1,5 +1,5 @@
 ---
-title: "`useRef` والمقابض الإجرائية"
+title: "useRef and Imperative Handles (`useRef` والمقابض الإجرائية)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/useref-and-imperative-handles"
 ---

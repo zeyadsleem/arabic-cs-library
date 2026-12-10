@@ -1,5 +1,5 @@
 ---
-title: "تغطية الشيفرة (Code Coverage)"
+title: "Code Coverage (تغطية الشيفرة)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/code-coverage"
 ---

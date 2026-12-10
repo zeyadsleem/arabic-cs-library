@@ -1,5 +1,5 @@
 ---
-title: "إعداد Storybook"
+title: "Setting Up Storybook (إعداد Storybook)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/setting-up"
 ---

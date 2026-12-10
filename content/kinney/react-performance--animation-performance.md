@@ -1,5 +1,5 @@
 ---
-title: "أداء الرسوم المتحركة في React"
+title: "Animation Performance in React (أداء الرسوم المتحركة في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/animation-performance"
 ---

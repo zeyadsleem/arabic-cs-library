@@ -1,5 +1,5 @@
 ---
-title: "نموذج IAM الذهني"
+title: "The IAM Mental Model (نموذج IAM الذهني)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/iam-mental-model"
 ---

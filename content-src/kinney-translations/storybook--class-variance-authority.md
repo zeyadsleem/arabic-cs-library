@@ -1,5 +1,5 @@
 ---
-title: "إنشاء المتغيّرات باستخدام Class Variance Authority"
+title: "Class Variance Authority (إنشاء المتغيّرات باستخدام Class Variance Authority)"
 ---
 
 [Class Variance Authority](https://cva.style/) أداة مستقلة عن إطار العمل، تُنشئ بها متغيّرات لمكوّن بأصناف مختلفة. وهي بسيطة جدًا، وربما *تستطيع* كتابتها بنفسك لو اضطررت—لكنك لا تحتاج إلى ذلك لأنها موجودة بالفعل.

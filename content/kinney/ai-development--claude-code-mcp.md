@@ -1,5 +1,5 @@
 ---
-title: "استخدام خوادم MCP"
+title: "Using MCP Servers (استخدام خوادم MCP)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-mcp"
 ---

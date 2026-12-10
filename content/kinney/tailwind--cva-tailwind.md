@@ -1,5 +1,5 @@
 ---
-title: "أداة Class Variance Authority"
+title: "Class Variance Authority (أداة Class Variance Authority)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/cva-tailwind"
 ---

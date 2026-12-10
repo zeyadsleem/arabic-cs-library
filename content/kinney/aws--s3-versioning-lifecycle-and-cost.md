@@ -1,5 +1,5 @@
 ---
-title: "الإصدارات وقواعد دورة الحياة والكلفة"
+title: "Versioning, Lifecycle Rules, and Cost (الإصدارات وقواعد دورة الحياة والكلفة)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/s3-versioning-lifecycle-and-cost"
 ---

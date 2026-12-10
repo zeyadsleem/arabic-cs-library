@@ -1,5 +1,5 @@
 ---
-title: "مكتبات المقتطفات وإضافاتها"
+title: "Snippets Libraries and Extensions (مكتبات المقتطفات وإضافاتها)"
 ---
 
 ## Snippet Libraries and Extensions (مكتبات المقتطفات وإضافاتها)

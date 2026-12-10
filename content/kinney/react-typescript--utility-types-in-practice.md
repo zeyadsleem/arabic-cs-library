@@ -1,5 +1,5 @@
 ---
-title: "أنواع الأدوات في التطبيق العملي"
+title: "Utility Types in Practice (أنواع الأدوات في التطبيق العملي)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/utility-types-in-practice"
 ---

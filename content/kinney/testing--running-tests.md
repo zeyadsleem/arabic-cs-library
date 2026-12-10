@@ -1,5 +1,5 @@
 ---
-title: "تشغيل الاختبارات باستخدام Vitest"
+title: "Running Tests with Vitest (تشغيل الاختبارات باستخدام Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/running-tests"
 ---

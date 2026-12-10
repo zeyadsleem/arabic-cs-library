@@ -1,5 +1,5 @@
 ---
-title: "إنشاء المتغيّرات باستخدام Class Variance Authority"
+title: "Class Variance Authority (إنشاء المتغيّرات باستخدام Class Variance Authority)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/class-variance-authority"
 ---

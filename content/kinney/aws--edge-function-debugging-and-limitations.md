@@ -1,5 +1,5 @@
 ---
-title: "تصحيح دوال الحافة وقيودها"
+title: "Debugging and Limitations (تصحيح دوال الحافة وقيودها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/edge-function-debugging-and-limitations"
 ---

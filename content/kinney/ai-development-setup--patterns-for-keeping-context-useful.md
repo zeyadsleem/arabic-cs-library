@@ -1,5 +1,5 @@
 ---
-title: "إبقاء السياق مفيدًا"
+title: "Keeping Context Useful (إبقاء السياق مفيدًا)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/patterns-for-keeping-context-useful"
 ---

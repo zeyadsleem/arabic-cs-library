@@ -1,5 +1,5 @@
 ---
-title: "استكشاف devcontainer.json"
+title: "Exploring devcontainer.json (استكشاف devcontainer.json)"
 ---
 
 خاصية **`image`:** تحدّد هذه الخاصية **صورة Docker** التي تُستخدم أساسًا لحاوية التطوير.

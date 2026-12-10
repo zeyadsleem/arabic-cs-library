@@ -1,5 +1,5 @@
 ---
-title: "React مع TypeScript"
+title: "React with TypeScript (React مع TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تثبيت OpenClaw"
+title: "Installing OpenClaw (تثبيت OpenClaw)"
 ---
 
 يمكنك تنزيل التطبيق من [موقع OpenClaw](https://openclaw.ai/).

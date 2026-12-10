@@ -1,5 +1,5 @@
 ---
-title: "سيَرات العمل الديناميكية (Dynamic Workflows)"
+title: "Dynamic Workflows (سيَرات العمل الديناميكية)"
 ---
 
 كلمة «سير العمل» تُستخدم لأشياء كثيرة. فقد تعني عملية فريقك، أو [مهارة](https://stevekinney.com/courses/ai-development-setup/skills) تمشي بالوكيل خلال خطوات، أو خط أنابيب CI. وهنا تعني شيئًا واحدًا محدّدًا، فلنثبّته.

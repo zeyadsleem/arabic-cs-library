@@ -1,5 +1,5 @@
 ---
-title: "المحاذاة والتوزيع"
+title: "Alignment and Justification (المحاذاة والتوزيع)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/grid-alignment-and-justification"
 ---

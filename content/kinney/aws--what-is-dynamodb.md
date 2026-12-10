@@ -1,5 +1,5 @@
 ---
-title: "ما هي DynamoDB ومتى تستخدمها"
+title: "What DynamoDB Is and When to Use It (ما هي DynamoDB ومتى تستخدمها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/what-is-dynamodb"
 ---

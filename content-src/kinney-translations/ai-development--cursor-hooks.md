@@ -1,5 +1,5 @@
 ---
-title: "خطّافات Cursor"
+title: "Cursor Hooks (خطّافات Cursor)"
 ---
 
 تتيح لك [خطّافات Cursor](https://cursor.com/docs/hooks) تشغيل منطق حول حلقة الوكيل. ويمكنها مراقبة الأحداث، أو حقن إرشاد، أو حجب إجراءات غير آمنة.

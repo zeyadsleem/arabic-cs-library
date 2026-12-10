@@ -1,5 +1,5 @@
 ---
-title: "جولة عملية: تمرين الرياضيات الأساسية"
+title: "Walkthrough: Basic Math Exercise (جولة عملية: تمرين الرياضيات الأساسية)"
 ---
 
 إليك جولة عملية لتمرين نهاية القسم الخاص بـ [تنفيذ بعض الاختبارات الأساسية](https://stevekinney.com/courses/testing/basic-math).

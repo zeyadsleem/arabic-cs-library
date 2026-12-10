@@ -1,5 +1,5 @@
 ---
-title: "ربط DynamoDB بـ Lambda"
+title: "Connecting DynamoDB to Lambda (ربط DynamoDB بـ Lambda)"
 ---
 
 لديك كل القطع: جدول DynamoDB لتخزين البيانات، ودالة Lambda لتشغيل الشيفرة، وAPI Gateway لعرضها عبر HTTP. الآن توصلها في الحلقة التي يحتاجها كل تطبيق أمامي متكامل: تطبيق React يجري طلب HTTP، ويوجّهه API Gateway إلى Lambda، فتقرأ Lambda من DynamoDB أو تكتب فيها، ثم تتدفق الاستجابة عائدة إلى المتصفح.

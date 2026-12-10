@@ -1,5 +1,5 @@
 ---
-title: "المتغيّر not-*"
+title: "not-* (المتغيّر not-*)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/not-utility"
 ---

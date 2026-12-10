@@ -1,5 +1,5 @@
 ---
-title: "تحديات has-*"
+title: "has-* Challenges (تحديات has-*)"
 ---
 
 هل يمكنك تنفيذ ما يلي؟

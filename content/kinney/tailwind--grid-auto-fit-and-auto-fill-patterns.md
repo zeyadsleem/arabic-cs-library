@@ -1,5 +1,5 @@
 ---
-title: "أنماط auto-fit وauto-fill"
+title: "Auto-Fit and Auto-Fill Patterns (أنماط auto-fit وauto-fill)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/grid-auto-fit-and-auto-fill-patterns"
 ---

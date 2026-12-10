@@ -1,5 +1,5 @@
 ---
-title: "بناء تخطيط مدوّنة"
+title: "Building a Blog Layout (بناء تخطيط مدوّنة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-blog-layout"
 ---

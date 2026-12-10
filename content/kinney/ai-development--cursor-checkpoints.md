@@ -1,5 +1,5 @@
 ---
-title: "نقاط استعادة Cursor"
+title: "Cursor Checkpoints (نقاط استعادة Cursor)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-checkpoints"
 ---

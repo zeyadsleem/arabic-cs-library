@@ -1,5 +1,5 @@
 ---
-title: "الحالة الحتمية وعزل الاختبارات"
+title: "Deterministic State and Test Isolation (الحالة الحتمية وعزل الاختبارات)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/deterministic-state-and-test-isolation"
 ---

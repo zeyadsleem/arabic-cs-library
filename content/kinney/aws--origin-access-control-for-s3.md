@@ -1,5 +1,5 @@
 ---
-title: "التحكّم في الوصول إلى الأصل في S3"
+title: "Origin Access Control for S3 (التحكّم في الوصول إلى الأصل في S3)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/origin-access-control-for-s3"
 ---

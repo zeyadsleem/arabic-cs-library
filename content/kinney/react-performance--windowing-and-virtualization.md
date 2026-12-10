@@ -1,5 +1,5 @@
 ---
-title: "التصيير النوافذي والافتراضي في القوائم الطويلة"
+title: "Windowing and Virtualization (التصيير النوافذي والافتراضي في القوائم الطويلة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/windowing-and-virtualization"
 ---

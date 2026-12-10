@@ -1,5 +1,5 @@
 ---
-title: "التخطيطات متعددة الأعمدة"
+title: "Multi-Column Layouts (التخطيطات متعددة الأعمدة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/grid-multi-column-layouts-columns-utility"
 ---

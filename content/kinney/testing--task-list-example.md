@@ -1,5 +1,5 @@
 ---
-title: "بناء قائمة مهام باستخدام Vitest"
+title: "Building a Task List with Vitest (بناء قائمة مهام باستخدام Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/task-list-example"
 ---

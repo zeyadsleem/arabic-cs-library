@@ -1,5 +1,5 @@
 ---
-title: "التمرين السابع: حوكمة نظام التصميم"
+title: "Exercise 7: Design System Governance (التمرين السابع: حوكمة نظام التصميم)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/design-system-governance-exercise"
 ---

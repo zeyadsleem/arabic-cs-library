@@ -1,5 +1,5 @@
 ---
-title: "توليد مخططات Zod من OpenAPI"
+title: "Generating Zod Schemas from OpenAPI (توليد مخططات Zod من OpenAPI)"
 ---
 
 يمكننا استخدام أداة تسمى [`orval`](https://npm.im/orval) لتوليد مخططات Zod من مواصفة OpenAPI. ويمكننا تهيئة Orval هكذا:

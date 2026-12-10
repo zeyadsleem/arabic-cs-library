@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/write-the-ci-workflow-from-scratch-solution"
 ---

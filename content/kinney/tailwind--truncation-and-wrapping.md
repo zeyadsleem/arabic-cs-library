@@ -1,5 +1,5 @@
 ---
-title: "الاقتطاع والالتفاف"
+title: "Truncation and Wrapping (الاقتطاع والالتفاف)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 ---

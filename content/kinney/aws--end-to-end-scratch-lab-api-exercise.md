@@ -1,5 +1,5 @@
 ---
-title: "المشروع الختامي: واجهة برمجية متكاملة من الطرف إلى الطرف لتطبيق Scratch Lab"
+title: "Capstone: End-to-End Scratch Lab API (المشروع الختامي: واجهة برمجية متكاملة من الطرف إلى الطرف لتطبيق Scratch Lab)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/end-to-end-scratch-lab-api-exercise"
 ---

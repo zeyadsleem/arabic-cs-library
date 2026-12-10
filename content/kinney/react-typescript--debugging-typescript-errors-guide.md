@@ -1,5 +1,5 @@
 ---
-title: "دليل تصحيح أخطاء TypeScript"
+title: "Debugging TypeScript Errors Guide (دليل تصحيح أخطاء TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/debugging-typescript-errors-guide"
 ---

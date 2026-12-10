@@ -1,5 +1,5 @@
 ---
-title: "سجلات Alias مقابل سجلات CNAME"
+title: "Alias Records vs. CNAME Records (سجلات Alias مقابل سجلات CNAME)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/alias-records-vs-cname-records"
 ---

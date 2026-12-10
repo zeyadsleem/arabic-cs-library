@@ -1,5 +1,5 @@
 ---
-title: "ما هو Hugging Face؟"
+title: "What is Hugging Face? (ما هو Hugging Face؟)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai/what-is-hugging-face"
 ---

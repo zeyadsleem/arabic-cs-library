@@ -1,5 +1,5 @@
 ---
-title: "اتحاد الوحدات (Module Federation)"
+title: "Module Federation (اتحاد الوحدات)"
 ---
 
 **module federation (اتحاد الوحدات)** (Module Federation) نموذج لمشاركة الشيفرة **runtime (وقت التشغيل)** في تطبيقات JavaScript. و[مفهوم webpack](https://webpack.js.org/concepts/module-federation/) الأصلي بسيط لكنه قوي: ينبغي أن تُشكّل **separate builds (عمليات بناء منفصلة)** عدة تطبيقًا واحدًا، حيث يستطيع كل بناء أن يعمل كـ **container (حاوية)**، ويكشف وحدات، ويستهلك وحدات من containers أخرى runtime. أما `ModuleFederationPlugin` العالي المستوى فهو الغلاف المُيسِّر فوق `ContainerPlugin` و`ContainerReferencePlugin` الأدنى مستوى في webpack.

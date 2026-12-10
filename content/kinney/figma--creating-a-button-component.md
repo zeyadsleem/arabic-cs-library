@@ -1,5 +1,5 @@
 ---
-title: "إنشاء مكوّن زرّ"
+title: "Creating a Button Component (إنشاء مكوّن زرّ)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/creating-a-button-component"
 ---

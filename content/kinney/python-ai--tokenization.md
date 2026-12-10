@@ -1,5 +1,5 @@
 ---
-title: "الترميز — من النص إلى الموتّرات"
+title: "Tokenization — From Text to Tensors (الترميز — من النص إلى الموتّرات)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai/tokenization"
 ---

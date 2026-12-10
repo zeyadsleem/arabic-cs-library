@@ -1,5 +1,5 @@
 ---
-title: "فرق الوكلاء (Agent Teams)"
+title: "Agent Teams (فرق الوكلاء)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/agent-teams"
 ---

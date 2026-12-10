@@ -1,5 +1,5 @@
 ---
-title: "تنظيم مخططات Zod بكفاءة"
+title: "Structuring Zod Schemas Efficiently (تنظيم مخططات Zod بكفاءة)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/structuring-zod-schemas-efficiently"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Storybook داخل Figma"
+title: "Storybook in Figma (Storybook داخل Figma)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/storybook-in-figma"
 ---

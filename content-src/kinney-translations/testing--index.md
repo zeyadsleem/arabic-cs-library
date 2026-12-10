@@ -1,5 +1,5 @@
 ---
-title: "مقدمة إلى الاختبارات"
+title: "Introduction to Testing (مقدمة إلى الاختبارات)"
 ---
 
 المواد في هذه الدورة معدّة لتُرافق دورة [مقدمة إلى الاختبارات](https://frontendmasters.com/courses/testing/?utm_source=kinney&utm_medium=social&code=kinney) مع [Frontend Masters](https://frontendmasters.com/?utm_source=kinney&utm_medium=social&code=kinney).

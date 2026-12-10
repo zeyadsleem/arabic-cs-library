@@ -1,5 +1,5 @@
 ---
-title: "التمرين 8: استراتيجيات الاختبار"
+title: "Exercise 8: Testing Strategies (التمرين 8: استراتيجيات الاختبار)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/testing-strategies-exercise"
 ---

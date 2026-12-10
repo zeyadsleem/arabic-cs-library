@@ -1,5 +1,5 @@
 ---
-title: "نمط الترتيب والتنفيذ والتحقق (AAA)"
+title: "Arrange-Act-Assert (AAA) Pattern (نمط الترتيب والتنفيذ والتحقق)"
 ---
 
 ## Arrange-Act-Assert (AAA) Pattern (نمط الترتيب والتنفيذ والتحقق (AAA))

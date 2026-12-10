@@ -1,5 +1,5 @@
 ---
-title: "تواصل الوكلاء (Agent Communication)"
+title: "Agent Communication (تواصل الوكلاء)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/agent-communication"
 ---

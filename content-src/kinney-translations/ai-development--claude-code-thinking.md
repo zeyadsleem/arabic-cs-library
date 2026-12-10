@@ -1,5 +1,5 @@
 ---
-title: "تشجيع التفكير"
+title: "Encouraging Thinking (تشجيع التفكير)"
 ---
 
 الهدف ليس أن «يفكّر [Claude Code](https://code.claude.com/docs/en/overview) أعمق» بشكل مجرّد. الهدف أن يُظهر الاستدلال الذي يؤثر في الإجراء التالي.

@@ -1,5 +1,5 @@
 ---
-title: "العمل عكسيًا من الأنواع مع Zod"
+title: "Working Backwards from Types with Zod (العمل عكسيًا من الأنواع مع Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/working-backwards-from-types-with-zod"
 ---

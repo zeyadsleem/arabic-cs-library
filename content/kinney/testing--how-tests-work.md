@@ -1,5 +1,5 @@
 ---
-title: "كيف تعمل الاختبارات"
+title: "How Tests Work (كيف تعمل الاختبارات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/how-tests-work"
 ---

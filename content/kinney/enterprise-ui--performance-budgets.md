@@ -1,5 +1,5 @@
 ---
-title: "موازنات الأداء"
+title: "Performance Budgets (موازنات الأداء)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/performance-budgets"
 ---

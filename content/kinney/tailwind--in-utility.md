@@ -1,5 +1,5 @@
 ---
-title: "أداة in-*"
+title: "In Utility (أداة in-*)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/in-utility"
 ---

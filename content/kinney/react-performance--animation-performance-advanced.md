@@ -1,5 +1,5 @@
 ---
-title: "تقنيات متقدّمة في أداء الرسوم المتحركة"
+title: "Advanced Animation Performance Techniques (تقنيات متقدّمة في أداء الرسوم المتحركة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/animation-performance-advanced"
 ---

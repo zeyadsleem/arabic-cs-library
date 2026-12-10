@@ -1,5 +1,5 @@
 ---
-title: "Parameter Store مقابل Secrets Manager"
+title: "Parameter Store vs. Secrets Manager (Parameter Store مقابل Secrets Manager)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/parameter-store-vs-secrets-manager"
 ---

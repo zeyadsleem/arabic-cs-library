@@ -1,5 +1,5 @@
 ---
-title: "قراءة تتبّع"
+title: "Reading a Trace (قراءة تتبّع)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/reading-a-trace"
 ---

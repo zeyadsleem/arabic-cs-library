@@ -1,5 +1,5 @@
 ---
-title: "إنشاء حساب AWS وتأمينه"
+title: "Creating and Securing an AWS Account (إنشاء حساب AWS وتأمينه)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/creating-and-securing-an-aws-account"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "أدوات نقاط التوقف"
+title: "Breakpoint Utilities (أدوات نقاط التوقف)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/breakpoint-utilities"
 ---

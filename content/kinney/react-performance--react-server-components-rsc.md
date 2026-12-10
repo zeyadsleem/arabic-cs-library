@@ -1,5 +1,5 @@
 ---
-title: "مكوّنات الخادم في React (React Server Components)"
+title: "React Server Components (مكوّنات الخادم في React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/react-server-components-rsc"
 ---

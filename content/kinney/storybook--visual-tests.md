@@ -1,5 +1,5 @@
 ---
-title: "الاختبارات البصرية"
+title: "Visual Tests (الاختبارات البصرية)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/visual-tests"
 ---

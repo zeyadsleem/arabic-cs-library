@@ -1,5 +1,5 @@
 ---
-title: "تكامل Gmail وGoogle Calendar"
+title: "Gmail and Google Calendar Integration (تكامل Gmail وGoogle Calendar)"
 ---
 
 هناك قدرتان منفصلتان:

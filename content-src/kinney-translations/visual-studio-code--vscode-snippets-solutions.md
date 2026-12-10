@@ -1,5 +1,5 @@
 ---
-title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
+title: "Visual Studio Code Snippet Exercise Solutions (حلول تمارين مقاطع الشيفرة في Visual Studio Code)"
 ---
 
 في ما يلي بعض الحلول الممكنة [لهذه التمارين حول إنشاء المقاطع في Visual Studio Code](https://stevekinney.com/courses/visual-studio-code/vscode-snippet-exercises).

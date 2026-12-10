@@ -1,5 +1,5 @@
 ---
-title: "أنواع القوالب النصّية"
+title: "Template Literal Types (أنواع القوالب النصّية)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-template-literal-types"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الحل: نشر موقع ثابت من البداية إلى النهاية"
+title: "Solution: End-to-End Static Site Deployment (الحل: نشر موقع ثابت من البداية إلى النهاية)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/static-site-deployment-solution"
 ---

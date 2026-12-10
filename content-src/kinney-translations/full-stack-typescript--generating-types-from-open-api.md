@@ -1,5 +1,5 @@
 ---
-title: "توليد الأنواع من مواصفة OpenAPI"
+title: "Generating Types from an OpenAPI Specification (توليد الأنواع من مواصفة OpenAPI)"
 ---
 
 بعد أن تصبح لديك مواصفة OpenAPI، يمكنك استخدام [`openapi-typescript`](https://npm.im/openapi-typescript) لتوليد الأنواع.

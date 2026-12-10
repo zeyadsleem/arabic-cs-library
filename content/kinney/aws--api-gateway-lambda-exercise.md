@@ -1,5 +1,5 @@
 ---
-title: "تمرين: بناء API باستخدام API Gateway وLambda"
+title: "Exercise: Build an API with API Gateway and Lambda (تمرين: بناء API باستخدام API Gateway وLambda)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/api-gateway-lambda-exercise"
 ---

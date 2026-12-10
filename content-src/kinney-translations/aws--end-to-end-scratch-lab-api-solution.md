@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 ---
 
 هذا هو الحل الكامل لـ[تمرين واجهة برمجة تطبيقات Scratch Lab من طرف إلى طرف](https://stevekinney.com/courses/aws/end-to-end-scratch-lab-api-exercise). كل أمر معروض مع مخرجاته المتوقّعة.

@@ -1,5 +1,5 @@
 ---
-title: "تشجيع التفكير"
+title: "Encouraging Thinking (تشجيع التفكير)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-thinking"
 ---

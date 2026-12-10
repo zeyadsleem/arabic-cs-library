@@ -1,5 +1,5 @@
 ---
-title: "نشر دالة Lambda واختبارها"
+title: "Deploying and Testing a Lambda Function (نشر دالة Lambda واختبارها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/deploying-and-testing-a-lambda-function"
 ---

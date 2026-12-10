@@ -1,5 +1,5 @@
 ---
-title: "لوحة الألوان"
+title: "Color Palette (لوحة الألوان)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/color-palette"
 ---

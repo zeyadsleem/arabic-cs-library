@@ -1,5 +1,5 @@
 ---
-title: "التخطيط التلقائي (Auto Layout)"
+title: "Auto Layout (التخطيط التلقائي)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/auto-layout"
 ---

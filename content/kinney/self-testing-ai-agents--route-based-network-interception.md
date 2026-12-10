@@ -1,5 +1,5 @@
 ---
-title: "اعتراض الشبكة القائم على المسارات"
+title: "Route-Based Network Interception (اعتراض الشبكة القائم على المسارات)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/route-based-network-interception"
 ---

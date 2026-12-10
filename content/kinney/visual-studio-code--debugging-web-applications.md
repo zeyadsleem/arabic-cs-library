@@ -1,5 +1,5 @@
 ---
-title: "تنقيح تطبيقات الويب"
+title: "Debugging Web Applications (تنقيح تطبيقات الويب)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/debugging-web-applications"
 ---

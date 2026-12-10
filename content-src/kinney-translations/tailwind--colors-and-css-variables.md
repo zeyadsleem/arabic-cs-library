@@ -1,5 +1,5 @@
 ---
-title: "تكامل متغيّرات CSS"
+title: "CSS Variable Integration (تكامل متغيّرات CSS)"
 ---
 
 ينقل Tailwind الإعداد من JavaScript إلى CSS باستخدام توجيه `@theme` ومتغيّرات CSS.

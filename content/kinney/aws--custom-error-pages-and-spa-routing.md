@@ -1,5 +1,5 @@
 ---
-title: "صفحات الأخطاء المخصّصة وتوجيه SPA"
+title: "Custom Error Pages and SPA Routing (صفحات الأخطاء المخصّصة وتوجيه SPA)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/custom-error-pages-and-spa-routing"
 ---

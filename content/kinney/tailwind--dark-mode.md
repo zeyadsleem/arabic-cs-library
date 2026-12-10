@@ -1,5 +1,5 @@
 ---
-title: "الوضع الداكن"
+title: "Dark Mode (الوضع الداكن)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/dark-mode"
 ---

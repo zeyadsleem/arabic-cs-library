@@ -1,5 +1,5 @@
 ---
-title: "إرسال البيانات"
+title: "Sending Data (إرسال البيانات)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/creating-todos-post-typescript"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الاختبارات عبر المتصفحات مع Playwright (Cross-Browser Tests with Playwright)"
+title: "Cross-Browser Tests with Playwright (الاختبارات عبر المتصفحات مع Playwright)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/cross-browser-testing-with-playwright"
 ---

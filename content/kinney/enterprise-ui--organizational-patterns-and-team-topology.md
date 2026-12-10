@@ -1,5 +1,5 @@
 ---
-title: "الأنماط التنظيمية وبنية الفرق"
+title: "Organizational Patterns and Team Topology (الأنماط التنظيمية وبنية الفرق)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/organizational-patterns-and-team-topology"
 ---

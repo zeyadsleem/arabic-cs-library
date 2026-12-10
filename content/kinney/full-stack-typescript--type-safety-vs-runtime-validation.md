@@ -1,5 +1,5 @@
 ---
-title: "أمان الأنواع مقابل التحقّق في وقت التشغيل"
+title: "Type Safety vs. Runtime Validation (أمان الأنواع مقابل التحقّق في وقت التشغيل)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/type-safety-vs-runtime-validation"
 ---

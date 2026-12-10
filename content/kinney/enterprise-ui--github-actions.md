@@ -1,5 +1,5 @@
 ---
-title: "GitHub Actions: أتمتة المستودعات وخطوط CI/CD"
+title: "GitHub Actions (GitHub Actions: أتمتة المستودعات وخطوط CI/CD)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/github-actions"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "إعادة هيكلة اختبار الزر"
+title: "Refactoring Our Button Test (إعادة هيكلة اختبار الزر)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-library-solution"
 ---

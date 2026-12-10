@@ -1,5 +1,5 @@
 ---
-title: "كتابة خُطّافات جيدة"
+title: "Writing Good Hooks (كتابة خُطّافات جيدة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/writing-good-hooks"
 ---

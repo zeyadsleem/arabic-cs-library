@@ -1,5 +1,5 @@
 ---
-title: "المحدِّدات الزائفة before وafter"
+title: "Before & After Pseudo-Selectors (المحدِّدات الزائفة before وafter)"
 ---
 
 ## Basic usage (الاستخدام الأساسي)

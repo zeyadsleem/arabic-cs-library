@@ -1,5 +1,5 @@
 ---
-title: "صيانة نظام التصميم على نطاق واسع"
+title: "Maintaining a Design System at Scale (صيانة نظام التصميم على نطاق واسع)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/maintaining-a-design-system"
 ---

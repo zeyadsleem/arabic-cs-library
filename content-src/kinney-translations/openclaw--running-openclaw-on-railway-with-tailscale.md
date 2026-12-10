@@ -1,5 +1,5 @@
 ---
-title: "تشغيل OpenClaw على Railway مع Tailscale"
+title: "Running OpenClaw on Railway with Tailscale (تشغيل OpenClaw على Railway مع Tailscale)"
 ---
 
 [Railway](https://railway.com/?referralCode=kinney) مكان مريح لتشغيل بوابة (Gateway) تعمل باستمرار: فأنت لا تدير خادمًا، وتحتفظ وحدات التخزين (volumes) بحالتك بين عمليات النشر. غير أن عملية نشر نمطية على Railway تمنح البوابة عنوان URL عامًا، وذلك نقيض ما نريده لشيء يستطيع قراءة ملفاتك واستخدام حساباتك.

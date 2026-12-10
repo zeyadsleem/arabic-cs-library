@@ -1,5 +1,5 @@
 ---
-title: "مكوّنات الشبكة المقصوصة"
+title: "Cropped Grid Components (مكوّنات الشبكة المقصوصة)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/cropped-grid-components"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "التمرين 4: إعداد المستودع الأحادي"
+title: "Exercise 4: Monorepo Setup (التمرين 4: إعداد المستودع الأحادي)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/monorepo-setup-exercise"
 ---

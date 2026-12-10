@@ -1,5 +1,5 @@
 ---
-title: "حلقة Ralph"
+title: "The Ralph Loop (حلقة Ralph)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/the-ralph-loop"
 ---

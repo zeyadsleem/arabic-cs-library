@@ -1,5 +1,5 @@
 ---
-title: "كتابة معالج Lambda في TypeScript"
+title: "Writing a Lambda Handler in TypeScript (كتابة معالج Lambda في TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/writing-a-lambda-handler"
 ---

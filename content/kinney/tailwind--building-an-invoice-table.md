@@ -1,5 +1,5 @@
 ---
-title: "إنشاء جدول فاتورة"
+title: "Creating an Invoice Table (إنشاء جدول فاتورة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-an-invoice-table"
 ---

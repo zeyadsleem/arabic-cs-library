@@ -1,5 +1,5 @@
 ---
-title: "الوضع التلقائي والمسارات الضمنية"
+title: "Auto-Placement and Implicit Tracks (الوضع التلقائي والمسارات الضمنية)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/grid-auto-placement-and-implicit-tracks"
 ---

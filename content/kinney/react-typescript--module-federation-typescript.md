@@ -1,5 +1,5 @@
 ---
-title: "اتحاد الوحدات بواسطة TypeScript"
+title: "Module Federation with TypeScript (اتحاد الوحدات بواسطة TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/module-federation-typescript"
 ---

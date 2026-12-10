@@ -1,5 +1,5 @@
 ---
-title: "نمطجة أحداث DOM وأحداث React"
+title: "Typing DOM and React Events (نمطجة أحداث DOM وأحداث React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typing-dom-and-react-events"
 ---

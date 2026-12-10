@@ -1,5 +1,5 @@
 ---
-title: "بناء مكوّن بطاقة"
+title: "Building a Card Component (بناء مكوّن بطاقة)"
 ---
 
 لنبدأ ببنية HTML الأساسية لدينا.

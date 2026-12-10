@@ -1,5 +1,5 @@
 ---
-title: "إضافة أدوات تحكم إلى قصة"
+title: "Adding Controls to a Story (إضافة أدوات تحكم إلى قصة)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/controls"
 ---

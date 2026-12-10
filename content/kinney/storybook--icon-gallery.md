@@ -1,5 +1,5 @@
 ---
-title: "معرض الأيقونات"
+title: "Icon Gallery (معرض الأيقونات)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/icon-gallery"
 ---

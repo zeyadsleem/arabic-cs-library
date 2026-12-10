@@ -1,5 +1,5 @@
 ---
-title: "حقن الاعتماديات (Dependency Injection)"
+title: "Dependency Injection (حقن الاعتماديات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/dependency-injection"
 ---

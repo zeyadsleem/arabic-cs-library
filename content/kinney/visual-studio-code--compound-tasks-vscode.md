@@ -1,5 +1,5 @@
 ---
-title: "المهام المركّبة"
+title: "Compound Tasks (المهام المركّبة)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/compound-tasks-vscode"
 ---

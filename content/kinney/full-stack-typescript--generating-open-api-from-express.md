@@ -1,5 +1,5 @@
 ---
-title: "توليد OpenAPI من Express"
+title: "Generating OpenAPI from Express (توليد OpenAPI من Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/generating-open-api-from-express"
 ---

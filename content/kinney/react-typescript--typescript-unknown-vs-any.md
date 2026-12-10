@@ -1,5 +1,5 @@
 ---
-title: "`unknown` مقابل `any`"
+title: "unknown vs any (`unknown` مقابل `any`)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-unknown-vs-any"
 ---

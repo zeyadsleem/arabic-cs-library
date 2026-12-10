@@ -1,5 +1,5 @@
 ---
-title: "أنماط React الخاصة بـ TypeScript"
+title: "React-Specific TypeScript Patterns (أنماط React الخاصة بـ TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-react-patterns"
 ---

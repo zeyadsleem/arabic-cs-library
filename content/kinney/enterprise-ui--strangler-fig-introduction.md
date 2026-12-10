@@ -1,5 +1,5 @@
 ---
-title: "نمط الشجرة الخانقة (Strangler Fig)"
+title: "The Strangler Fig Pattern (نمط الشجرة الخانقة)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/strangler-fig-introduction"
 ---

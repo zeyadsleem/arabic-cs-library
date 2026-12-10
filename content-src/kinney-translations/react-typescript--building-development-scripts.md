@@ -1,5 +1,5 @@
 ---
-title: "سكربتات البناء والتطوير"
+title: "Building and Development Scripts (سكربتات البناء والتطوير)"
 ---
 
 ## Build and dev scripts (سكربتات البناء والتطوير)

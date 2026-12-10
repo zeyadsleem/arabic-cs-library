@@ -1,5 +1,5 @@
 ---
-title: "حاويات التطوير الجاهزة في Visual Studio Code"
+title: "Prebuilt Dev Containers in Visual Studio Code (حاويات التطوير الجاهزة في Visual Studio Code)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/prebuilt-dev-containers-in-vscode"
 ---

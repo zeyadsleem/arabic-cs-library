@@ -1,5 +1,5 @@
 ---
-title: "صيانة اختبار اللقطات (Snapshot Test Maintenance)"
+title: "Snapshot Test Maintenance (صيانة اختبار اللقطات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/snapshot-test-maintenance"
 ---

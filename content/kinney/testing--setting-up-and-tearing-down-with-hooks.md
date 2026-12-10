@@ -1,5 +1,5 @@
 ---
-title: "خطّافات قبل وبعد"
+title: "Before and After Hooks (خطّافات قبل وبعد)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/setting-up-and-tearing-down-with-hooks"
 ---

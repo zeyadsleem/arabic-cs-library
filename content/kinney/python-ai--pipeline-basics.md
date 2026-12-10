@@ -1,5 +1,5 @@
 ---
-title: "أساسيات خطوط الأنابيب (Hugging Face)"
+title: "Pipeline Basics (Hugging Face) (أساسيات خطوط الأنابيب)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai/pipeline-basics"
 ---

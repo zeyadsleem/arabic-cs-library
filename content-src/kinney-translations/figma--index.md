@@ -1,5 +1,5 @@
 ---
-title: "Figma للمطوّرين"
+title: "Figma for Developers (Figma للمطوّرين)"
 ---
 
 المواد في هذه الدورة مُعدّة لتُرافق دورة [Figma, v2](https://frontendmasters.com/courses/figma-v2/?utm_source=kinney&utm_medium=social&code=kinney) مع [Frontend Masters](https://frontendmasters.com/?utm_source=kinney&utm_medium=social&code=kinney).

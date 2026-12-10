@@ -1,5 +1,5 @@
 ---
-title: "تثبيت OpenClaw"
+title: "Installing OpenClaw (تثبيت OpenClaw)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/installation"
 ---

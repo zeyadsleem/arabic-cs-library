@@ -1,5 +1,5 @@
 ---
-title: "Bugbot والمراجعة الأمنية"
+title: "Bugbot and Security Review (Bugbot والمراجعة الأمنية)"
 ---
 
 يضيف [Cursor Bugbot](https://cursor.com/docs/bugbot) و[وكلاء الأمان في Cursor](https://cursor.com/docs/security-agent) أسطح مراجعة آلية حول تغييرات الشيفرة. وهي مفيدة لأنها تنظر إلى الفرق بعينين مختلفتين. لكنها ليست بديلًا عن الملكية.

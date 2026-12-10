@@ -1,5 +1,5 @@
 ---
-title: "أنواع JSX: ReactNode وReactElement"
+title: "JSX Types: ReactNode, ReactElement (أنواع JSX: ReactNode وReactElement)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/jsx-types-reactnode-reactelement"
 ---

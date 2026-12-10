@@ -1,5 +1,5 @@
 ---
-title: "بناء قائمة تحقّق تفاعلية"
+title: "Building an Interactive Checklist (بناء قائمة تحقّق تفاعلية)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-an-interactive-checklist"
 ---

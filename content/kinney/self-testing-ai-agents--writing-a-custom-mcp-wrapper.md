@@ -1,5 +1,5 @@
 ---
-title: "كتابة غلاف MCP مخصّص"
+title: "Writing a Custom MCP Wrapper (كتابة غلاف MCP مخصّص)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/writing-a-custom-mcp-wrapper"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "استخدام المزيّنات (Decorators) للسياق"
+title: "Using Decorators for Context (استخدام المزيّنات للسياق)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/decorators"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الأنماط البديلة (Variants)"
+title: "Variants (الأنماط البديلة)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/variants"
 ---

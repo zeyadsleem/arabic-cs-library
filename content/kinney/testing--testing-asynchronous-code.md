@@ -1,5 +1,5 @@
 ---
-title: "اختبار الشيفرة غير المتزامنة"
+title: "Testing Asynchronous Code (اختبار الشيفرة غير المتزامنة)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-asynchronous-code"
 ---

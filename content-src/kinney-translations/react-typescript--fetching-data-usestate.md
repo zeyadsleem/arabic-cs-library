@@ -1,5 +1,5 @@
 ---
-title: "جلب البيانات باستخدام `useState` و`useEffect`"
+title: "Fetching Data with useState and useEffect (جلب البيانات باستخدام `useState` و`useEffect`)"
 ---
 
 جلب البيانات هو النقطة التي تلتقي فيها تطبيقات React بالعالم الحقيقي، وهو أيضًا حيث يبدع TypeScript حقًا. حين تجمع بين `useState` و`useEffect` لجلب البيانات، يساعدك TypeScript على التعامل مع جميع الحالات الحدّية: حالات التحميل، ومعالجة الأخطاء، وسباقات الطلبات (race conditions)، والتنظيف (cleanup). لا مزيد من أخطاء «Cannot read property 'title' of undefined» في بيئة الإنتاج.

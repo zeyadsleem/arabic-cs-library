@@ -1,5 +1,5 @@
 ---
-title: "Rspack وwebpack وVite: مقارنة أدوات التجميع"
+title: "Rspack, webpack, and Vite (Rspack وwebpack وVite: مقارنة أدوات التجميع)"
 ---
 
 [Rspack](https://rspack.rs/guide/start/introduction) مُجمِّع JavaScript عالي الأداء مكتوب بـRust، وعرضه كله في الأساس هذا: أبقِ نموذج webpack الذهني، وأبقِ قدرًا كبيرًا من نظام webpack البيئي، لكن اجعل الأداة أسرع بدرجة معتبرة. وهذا يخبرك من الآن بأين تقع. فمعماريًا، Rspack أقرب إلى webpack كثيرًا من قربه إلى Vite. و[webpack](https://webpack.js.org/concepts/) مُجمِّع وحدات ساكن يبني رسم اعتمادات ويُصدر حزمًا؛ أما قصة التطوير في Vite فمختلفة لأنه يخدم **code (الشيفرة)** المصدرية عبر ESM الأصلي ولا يحزم إلا للإنتاج.

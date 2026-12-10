@@ -1,5 +1,5 @@
 ---
-title: "Mock Service Worker: طبقة سلوك الشبكة"
+title: "Mock Service Worker (Mock Service Worker: طبقة سلوك الشبكة)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/mock-service-worker"
 ---

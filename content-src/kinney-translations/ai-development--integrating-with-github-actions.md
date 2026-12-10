@@ -1,5 +1,5 @@
 ---
-title: "التكامل مع GitHub Actions"
+title: "Integrating with GitHub Actions (التكامل مع GitHub Actions)"
 ---
 
 يستطيع [Claude Code GitHub Actions](https://code.claude.com/docs/en/github-actions) و[Cursor](https://cursor.com/docs/integrations/github) إدخال الوكلاء في سير عمل [GitHub](https://github.com/). والنمط الشائع بسيط: يمنح حدث أو تعليق الوكيل مهمة محدودة النطاق، ثم يعود الوكيل بالتقرير عبر طلب سحب أو تعليق.

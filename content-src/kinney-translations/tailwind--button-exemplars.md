@@ -1,5 +1,5 @@
 ---
-title: "نماذج الأزرار"
+title: "Button Exemplars (نماذج الأزرار)"
 ---
 
 ## Light Mode (الوضع الفاتح)

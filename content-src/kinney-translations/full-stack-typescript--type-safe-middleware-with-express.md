@@ -1,5 +1,5 @@
 ---
-title: "وسيط آمن الأنواع مع Express"
+title: "Type Safe Middleware with Express (وسيط آمن الأنواع مع Express)"
 ---
 
 ### Type-safe middleware chains (سلاسل وسيط آمنة الأنواع)

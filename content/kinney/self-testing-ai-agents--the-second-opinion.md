@@ -1,5 +1,5 @@
 ---
-title: "الرأي الثاني"
+title: "The Second Opinion (الرأي الثاني)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/the-second-opinion"
 ---

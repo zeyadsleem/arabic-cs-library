@@ -1,5 +1,5 @@
 ---
-title: "التهيئة"
+title: "The Setup (التهيئة)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-the-dom"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "استخدام useMemo وuseCallback"
+title: "useMemo and useCallback (استخدام useMemo وuseCallback)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/usememo-usecallback-in-react-19"
 ---

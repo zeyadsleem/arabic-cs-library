@@ -1,5 +1,5 @@
 ---
-title: "Suspense لجلب البيانات"
+title: "Suspense for Data Fetching (Suspense لجلب البيانات)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/suspense-for-data-fetching"
 ---

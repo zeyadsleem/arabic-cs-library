@@ -1,5 +1,5 @@
 ---
-title: "البحث والاستبدال"
+title: "Search and Replace (البحث والاستبدال)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/search-and-replace-vscode"
 ---

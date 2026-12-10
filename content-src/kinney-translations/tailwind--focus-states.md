@@ -1,5 +1,5 @@
 ---
-title: "حالات التركيز"
+title: "Focus States (حالات التركيز)"
 ---
 
 ## `focus`: always visible (`focus`: يظهر دائمًا)

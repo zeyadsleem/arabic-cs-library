@@ -1,5 +1,5 @@
 ---
-title: "تمرين: إضافة دالة CloudFront"
+title: "Exercise: Add a CloudFront Function (تمرين: إضافة دالة CloudFront)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cloudfront-function-exercise"
 ---

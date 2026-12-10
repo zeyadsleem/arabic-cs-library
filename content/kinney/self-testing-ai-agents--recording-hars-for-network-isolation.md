@@ -1,5 +1,5 @@
 ---
-title: "تسجيل ملفات HAR لعزل الشبكة"
+title: "Recording HARs for Network Isolation (تسجيل ملفات HAR لعزل الشبكة)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation"
 ---

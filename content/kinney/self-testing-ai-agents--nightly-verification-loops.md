@@ -1,5 +1,5 @@
 ---
-title: "حلقات التحقق الليلية"
+title: "Nightly Verification Loops (حلقات التحقق الليلية)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/nightly-verification-loops"
 ---

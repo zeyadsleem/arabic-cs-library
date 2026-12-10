@@ -1,5 +1,5 @@
 ---
-title: "ضبط الفحص الساكن والتنسيق"
+title: "Setting Up Linting and Formatting (ضبط الفحص الساكن والتنسيق)"
 ---
 
 ## Linting and formatting setup (ضبط الفحص الساكن والتنسيق)

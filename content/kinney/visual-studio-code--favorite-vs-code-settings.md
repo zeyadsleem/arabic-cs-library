@@ -1,5 +1,5 @@
 ---
-title: "إعدادات Steve المفضّلة وإعدادات شائعة أخرى"
+title: "Steve's Favorite and Other Popular Settings (إعدادات Steve المفضّلة وإعدادات شائعة أخرى)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/favorite-vs-code-settings"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "مُطابِقات Testing Library"
+title: "Testing Library's Matchers (مُطابِقات Testing Library)"
 ---
 
 تضمّن Testing Library أيضًا بعض **matchers (المُطابِقات)** المفيدة لإصدار توقّعات على عناصر DOM. وكإضافة ممتعة، سنستخدم React أيضًا—فقط لنُظهر لك كم الفرق ضئيل عندما يتعلّق الأمر باختبار واجهتك في DOM.

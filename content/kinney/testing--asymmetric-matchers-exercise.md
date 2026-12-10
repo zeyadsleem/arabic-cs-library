@@ -1,5 +1,5 @@
 ---
-title: "تمرين"
+title: "Exercise (تمرين)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/asymmetric-matchers-exercise"
 ---

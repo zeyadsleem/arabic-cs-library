@@ -1,5 +1,5 @@
 ---
-title: "أين تساعد التجهيزات فعلًا"
+title: "Where Fixtures Actually Help (أين تساعد التجهيزات فعلًا)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/where-fixtures-actually-help"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "سكربتات البناء والتطوير"
+title: "Building and Development Scripts (سكربتات البناء والتطوير)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/building-development-scripts"
 ---

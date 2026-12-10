@@ -1,5 +1,5 @@
 ---
-title: "استيراد الأنماط واستخدام Tailwind واستخدام السمات"
+title: "Importing Styles, Using Tailwind, and Using Themes (استيراد الأنماط واستخدام Tailwind واستخدام السمات)"
 ---
 
 > **هذا ليس خاصًّا بـ Tailwind بالضرورة**

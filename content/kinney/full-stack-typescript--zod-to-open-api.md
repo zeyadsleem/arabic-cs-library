@@ -1,5 +1,5 @@
 ---
-title: "من Zod إلى OpenAPI"
+title: "Zod to OpenAPI (من Zod إلى OpenAPI)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/zod-to-open-api"
 ---

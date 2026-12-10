@@ -1,5 +1,5 @@
 ---
-title: "اختبار مخطط Zod"
+title: "Testing Zod Schema (اختبار مخطط Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/testing-zod-schema"
 ---
