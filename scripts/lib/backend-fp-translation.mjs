@@ -76,6 +76,9 @@ shutdown startup liveness readiness probe probes autoscaling horizontal vertical
 sticky parity dev prod staging config configuration secret secrets vault environment variables
 codebase backing disposability disposable build release run commit observability isolation
 dependencies lockfile formation handle
+manifest immutable immutability ledger state scale web loop pid file boot fast drain
+streams tasks connection pool out
+snowflake software erosion platform revision control monorepo
 `.trim().split(/\s+/));
 
 const titleWords = (title) =>

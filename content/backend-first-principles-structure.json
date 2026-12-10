@@ -812,32 +812,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الاثنا عشر عاملاً: عقدٌ وقّعته خدمتك الخلفية مسبقًا",
+          "title": "twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا",
           "order": 0
         },
         {
           "slug": "codebase-and-dependencies",
-          "title": "قاعدة كود واحدة، وتبعيات مُعلنة ومعزولة",
+          "title": "codebase واحدة، وdependencies مُعلنة ومعزولة",
           "order": 1
         },
         {
           "slug": "config-and-backing-services",
-          "title": "التهيئة في البيئة، والخدمات المساندة تُعلَّق لا تُبنى",
+          "title": "config في البيئة، وbacking services تُعلَّق لا تُبنى",
           "order": 2
         },
         {
           "slug": "build-release-run",
-          "title": "ابنِ، ثم أطلق، ثم شغّل: ثلاث مراحل لا تُخلط",
+          "title": "build، ثم release، ثم run: ثلاث مراحل لا تُخلط",
           "order": 3
         },
         {
           "slug": "concurrency-and-disposability",
-          "title": "عمليات بلا ذاكرة، وقابلة للتخلّص منها في أي لحظة",
+          "title": "processes بلا ذاكرة، وdisposability في أي لحظة",
           "order": 4
         },
         {
           "slug": "logs-and-admin",
-          "title": "السجلّ تيّار لا ملف، والإدارة عمليات تُنفَّذ مرّة",
+          "title": "logs تيّار لا ملف، وadmin tasks تُنفَّذ مرّة",
           "order": 5
         }
       ]
