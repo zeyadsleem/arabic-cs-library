@@ -2911,9 +2911,15 @@
       },
       {
         "en": "executable",
+        "ar": "ملف تنفيذي",
+        "firstPage": "cpu-api--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "executable format",
         "ar": "صيغة تنفيذية",
         "firstPage": "cpu-intro--index",
-        "firstSection": "4.3"
+        "firstSection": ""
       },
       {
         "en": "exit status",
@@ -4136,7 +4142,7 @@
       },
       {
         "en": "scheduling",
-        "ar": "جدولة المهام",
+        "ar": "الجدولة",
         "firstPage": "intro--index",
         "firstSection": "2.6"
       },
@@ -4664,7 +4670,7 @@
       },
       {
         "en": "virtual machine monitors",
-        "ar": "مراقبات الآلة الافتراضية",
+        "ar": "مراقبات الآلات الافتراضية",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
