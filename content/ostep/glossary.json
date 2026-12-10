@@ -220,6 +220,18 @@
       "firstSection": "preface"
     },
     {
+      "en": "concurrent counter",
+      "ar": "عدّاد متزامن",
+      "firstPage": "threads-locks-usage--index",
+      "firstSection": "29.1"
+    },
+    {
+      "en": "concurrent hash table",
+      "ar": "جدول تجزئة متزامن",
+      "firstPage": "threads-locks-usage--index",
+      "firstSection": "29.4"
+    },
+    {
       "en": "condition variable",
       "ar": "متغيّر شرط",
       "firstPage": "threads-api--index",
@@ -977,6 +989,12 @@
       "firstSection": "7.4"
     },
     {
+      "en": "premature optimization",
+      "ar": "التحسين المبكر",
+      "firstPage": "threads-locks-usage--index",
+      "firstSection": "29.5"
+    },
+    {
       "en": "present bit",
       "ar": "بت الحضور",
       "firstPage": "vm-paging--index",
@@ -1217,6 +1235,12 @@
       "firstSection": "4"
     },
     {
+      "en": "scalable counting",
+      "ar": "العدّ المتوسّع",
+      "firstPage": "threads-locks-usage--index",
+      "firstSection": "29.1"
+    },
+    {
       "en": "scheduler",
       "ar": "مجدول",
       "firstPage": "cpu-intro--index",
@@ -1431,6 +1455,12 @@
       "ar": "كتلة تحكم بالخيط",
       "firstPage": "threads-intro--index",
       "firstSection": "26"
+    },
+    {
+      "en": "thread safe",
+      "ar": "آمن للخيوط",
+      "firstPage": "threads-locks-usage--index",
+      "firstSection": "29"
     },
     {
       "en": "threads",
