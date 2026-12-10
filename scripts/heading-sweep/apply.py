@@ -18,6 +18,9 @@ def clean_en(t):
     t = JUNK.sub('', t)
     t = re.sub(r'\s+', ' ', t).strip()
     t = strip_type(t)
+    # A source heading often ends with its own link target, e.g.
+    # "Installation (/docs/installation)"; that is not part of the term.
+    t = re.sub(r'\s*\((?:\s*)?(?:/|https?://)[^)]*\)\s*$', '', t)
     return JUNK.sub('', t).strip()
 
 
@@ -27,6 +30,8 @@ def words(s):
 
 def clean_ar(body, en):
     ar = strip_ar_chrome(body)
+    # A heading that ends with its own link target keeps it out of the gloss.
+    ar = re.sub(r'\s*\((?:\s*)?(?:/|https?://)[^)]*\)\s*$', '', ar).strip() or ar
     en_w = words(en)
 
     def drop(m):
