@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 25: الرسم البياني"
 ---
 
-# النص الكامل للمحاضرة 25: الرسم البياني
+# Full transcript of lecture 25: Plotting (النص الكامل للمحاضرة 25: الرسم البياني)
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1cvnthuuvW853odAxpelaAUZkddb8M-tf_transcript.pdf)، [صفحة المحاضرة الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-25-plotting/)، [فيديو المحاضرة الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-25-multi_mp4/).
 

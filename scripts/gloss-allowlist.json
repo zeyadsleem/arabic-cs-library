@@ -370,5 +370,29 @@
     "page": "content/mit-6100l/lecture-26--transcript.md",
     "term": "طالب",
     "reason": "Speaker label: an unnamed student, not a term."
+  },
+  {
+    "course": "mooc",
+    "page": "content/mooc/auxiliary--exam.md",
+    "term": "تبدأ في الساعة 6:00 مساءً",
+    "reason": "Exam start time in bold, not a term gloss: there is no English term to lead with."
+  },
+  {
+    "course": "mooc",
+    "page": "content/mooc/auxiliary--exam_adv.md",
+    "term": "تبدأ في الساعة 6:00 مساءً",
+    "reason": "Exam start time in bold, not a term gloss: there is no English term to lead with."
+  },
+  {
+    "course": "mooc",
+    "page": "content/mooc/auxiliary--exam_intro.md",
+    "term": "تبدأ في الساعة 6:00 مساءً",
+    "reason": "Exam start time in bold, not a term gloss: there is no English term to lead with."
+  },
+  {
+    "course": "mooc",
+    "page": "content/mooc/part-9--6-more-examples-with-classes.md",
+    "term": "2 +",
+    "reason": "Arithmetic fragment in bold inside an example, not a term gloss."
   }
 ]

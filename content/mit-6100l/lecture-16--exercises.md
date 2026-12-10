@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 16 وحلّه: تسطيح قائمة"
 ---
 
-# التمرين القصير للمحاضرة 16 (Finger Exercises Lecture 16)
+# Finger Exercises Lecture 16 (التمرين القصير للمحاضرة 16)
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-16-recursion-on-non-numerics/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex16_sol.pdf).
 
@@ -14,7 +14,7 @@ title: "تمرين المحاضرة 16 وحلّه: تسطيح قائمة"
 
 كانت الأسئلة أدناه مستحقة يوم الاثنين 7 نوفمبر 2022، الساعة 03:00:00 مساءً.
 
-## 1) السؤال 1 من 1
+## 1) Question 1 of 1 (السؤال 1 من 1)
 
 نفّذ الدالة التي تستوفي المواصفات التالية:
 
