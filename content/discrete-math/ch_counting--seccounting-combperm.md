@@ -4,7 +4,7 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html
 ---
 
-## 3.4 Combinations and Permutations (التوافيق والتباديل)
+## 3.4 Combinations and Permutations (القسم 3.4 التوافيق والتباديل)
 
 ### Objectives (الأهداف)
 
@@ -26,7 +26,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html
 
 وتُسمّى هذه الترتيبات التباديل (permutations). وسننظر أيضًا في تقنية عدّ أخرى نعدّ فيها التوافيق (combinations)، وهي وثيقة الصلة لكنّها تعدّ شيئًا مختلفًا. وسنستكشف كيف ترتبط هاتان التقنيتان العدّيتان ببعضهما، وكيف يمكن استخدامهما لحلّ طيف واسع من مسائل العدّ.
 
-#### Preview Activity (نشاط تمهيدي)
+#### Preview Activity (ورقة العمل: نشاط تمهيدي)
 لديك كومة من رقائق البوكر تأتي بخمسة ألوان مختلفة: الأحمر، والأزرق، والأخضر، والبنفسجي، والأصفر.
 
 #### 1.
@@ -101,7 +101,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html
 
 كم عدد الحصص المختلفة من الرقائق إذا أخذت أربع رقائق؟
 
-### Counting Sequences (عدّ التتابعات)
+### Counting Sequences (قسم فرعي: عدّ التتابعات)
 
 التبادل هو إعادة ترتيب (محتملة) لمجموعة من الأشياء. فمثلًا، هناك 6 تباديل للحروف *a, b, c*: \begin{equation*} abc, ~~ acb, ~~ bac, ~~bca, ~~ cab, ~~ cba\text{.} \end{equation*} وبعبارات بُنى المتقطعة، كلّ تبادل هو في الحقيقة *تتابع* أو *متعدّد* (tuple) بطول ثابت.
 
@@ -165,7 +165,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html
 
 وما تُظهره هذه الحالة على وجه العموم هو أنّ عدد الدوال الأحادية (injections) \(f:A \to B\text{,}\) حيث \(\card{A} = k\) و\(\card{B} = n\text{,}\) هو \(P(n,k)\text{.}\)
 
-### Counting Sets (عدّ المجموعات)
+### Counting Sets (قسم فرعي: عدّ المجموعات)
 
 لننظر في طريقة أخرى لعدّ التتابعات: أوّلًا نعدّ المجموعات، ثم نرتّبها.
 
@@ -265,7 +265,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html
 
 وباختصار، فإنّ سؤال ما إذا كان الترتيب يهمّ يمكن أن يقودنا إلى الزلل عند الاختيار بين توافيق وتبادل. وبدلًا من ذلك، علينا أن نقرّر ما إذا كانت النتائج التي نعدّها مجموعات أم تتابعات. إن كنّا نعدّ مجموعات، ففكّر في التوافيق. وإن كنّا نعدّ تتابعات، ففكّر في التباديل.
 
-### The Quotient Principle (مبدأ القسمة)
+### The Quotient Principle (قسم فرعي: مبدأ القسمة)
 
 لدينا طريقتان لكتابة العلاقة العددية بين أعداد التوافيق والتباديل. فباستعمال مبدأ الضرب، لدينا \begin{equation*} P(n,k) = \binom{n}{k} \cdot k! \end{equation*} ويمكن إعادة كتابتها على الصورة \begin{equation*} \binom{n}{k} = \frac{P(n,k)}{k!}\text{.} \end{equation*} وتوحي هذه الصيغة الثانية بأنّه قد يوجد *مبدأ قسمة* يمكننا استعماله لتبريرها.
 
@@ -319,7 +319,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html
 
 ما الأسئلة التي تدور في ذهنك بعد قراءة هذا القسم؟ اكتب سؤالًا واحدًا على الأقل عن محتوى هذا القسم يثير فضولك.
 
-### Practice Problems (مسائل تدريبية)
+### Practice Problems (تمارين: مسائل تدريبية)
 
 #### 1.
 
@@ -386,7 +386,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html
 2. كم عدد الدوال الأحادية؟
 3. كم عدد الدوال الأحادية *المتزايدة*؟ معنى أن تكون متزايدة أنّه إذا كان \(\renewcommand{\v}{\vtx{above}{}}a \lt b\) فإنّ \(\renewcommand{\v}{\vtx{above}{}}f(a) \lt f(b)\text{,}\) أو بكلمات أخرى، إنّ المخرجات تكبر عندما تكبر المدخلات.
 
-### Additional Exercises (تمارين إضافية)
+### Additional Exercises (تمارين: تمارين إضافية)
 
 #### 1.
 

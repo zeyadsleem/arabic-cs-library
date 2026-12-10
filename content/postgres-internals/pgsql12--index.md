@@ -1,12 +1,12 @@
 ---
-title: "النسخ المتماثل المنطقي"
+title: "Logical Replication (النسخ المتماثل المنطقي)"
 lang: ar
 source: https://www.interdb.jp/pg/pgsql12/index.html
 ---
 
-# 12.1. نظرة عامة ومفاهيم أساسية
+# 12.1. Overview and Key Concepts (نظرة عامة ومفاهيم أساسية)
 
-#### نسخة تجريبية: العمل قيد الإنجاز.
+#### Beta Version: Work in progress. (نسخة تجريبية: العمل قيد الإنجاز.)
 
 يقدّم هذا القسم المفاهيم الأساسية اللازمة لفهم الأقسام التالية.
 
@@ -19,7 +19,7 @@ source: https://www.interdb.jp/pg/pgsql12/index.html
 - 12.1.5. فتحة النسخ
 - 12.1.6. التعارضات
 
-## 12.1.1. العمليات ذات الصلة
+## 12.1.1. Related Processes (العمليات ذات الصلة)
 
 في النسخ المتماثل المنطقي، تعمل أربعة أنواع من العمليات تعاونيًا:
 
@@ -28,7 +28,7 @@ source: https://www.interdb.jp/pg/pgsql12/index.html
 - **عامل التطبيق** (apply worker) على المشترك يتصل بعملية walsender على الناشر، ويستقبل تدفقات التغييرات المنطقية، ويحلّل الرسائل، ويحدّث الجداول الهدف.
 - **عامل مزامنة الجدول** (table sync worker) على المشترك ينفّذ المزامنة الأولية للبيانات لجدول محدّد. وهو يلحق بتدفق النسخ المتماثل الرئيسي قبل تسليم التحديثات إلى عامل التطبيق. راجع القسم 12.2.2 للتفاصيل.
 
-## 12.1.2. مخطط النسخ المتماثل المنطقي
+## 12.1.2. Outline of Logical Replication (مخطط النسخ المتماثل المنطقي)
 
 النسخ المتماثل المنطقي في PostgreSQL **قائم على الصفوف**. فهو يلتقط التغييرات على الصفوف الفردية ويدفقها بتنسيق مُفكَّك الترميز. ولأن الرسائل المنطقية تحتوي على **نتائج العمليات المحسوبة مسبقًا**، يتجنّب النسخ المتماثل المنطقي حالات عدم الاتساق الناتجة عن الدوال غير الحتمية مثل random() أو now().
 
@@ -36,7 +36,7 @@ source: https://www.interdb.jp/pg/pgsql12/index.html
 
 ![](/images/postgres-internals/pgsql12-fig-12-02.webp)
 
-#### الشكل 12.2. مقارنة مفاهيمية لإرسال البيانات: النسخ المتماثل المتدفّق مقابل المنطقي.
+#### Figure 12.2. Conceptual comparison of data sending: Streaming vs. Logical Replication. (الشكل 12.2. مقارنة مفاهيمية لإرسال البيانات: النسخ المتماثل المتدفّق مقابل المنطقي.)
 
 تأمّل سيناريو تنفّذ فيه معاملتان متزامنتان (txid=99 و100) عبارات SQL تؤثر في *tbl_a* و*tbl_b*.
 
@@ -56,13 +56,13 @@ source: https://www.interdb.jp/pg/pgsql12/index.html
 
 ويحقّق عامل التطبيق على المشترك النسخ المتماثل بإعادة بناء المعاملات وتنفيذها استنادًا إلى الرسائل المستلمة. وترد تفاصيل إضافية في القسم 12.7.
 
-### 12.1.2.1. غير المتزامن مقابل المتزامن
+### 12.1.2.1. Asynchronous vs. Synchronous (غير المتزامن مقابل المتزامن)
 
 يدعم PostgreSQL وضعين للنسخ المتماثل المنطقي: **غير المتزامن** و**المتزامن**. والوضع غير المتزامن هو الافتراضي. انظر الشكل 12.3.
 
 ![](/images/postgres-internals/pgsql12-fig-12-03.webp)
 
-#### الشكل 12.3. مقارنة تدفق المعاملات في وضعي النسخ المتماثل المنطقي غير المتزامن والمتزامن.
+#### Figure 12.3. Comparison of transaction flow in asynchronous and synchronous logical replication modes. (الشكل 12.3. مقارنة تدفق المعاملات في وضعي النسخ المتماثل المنطقي غير المتزامن والمتزامن.)
 
 في **الوضع غير المتزامن**، تكتمل عبارة COMMIT على الناشر فورًا بعد دفع WAL المحلي، دون انتظار استجابة من المشترك.
 
@@ -75,17 +75,17 @@ source: https://www.interdb.jp/pg/pgsql12/index.html
 - في **الوضع غير المتزامن**، تزيد أحجام المعاملات الأكبر تأخّر النسخ المتماثل، ما يوسّع نافذة عدم اتساق البيانات.
 - في **الوضع المتزامن**، تزيد الأحجام الأكبر زمن الالتزام على الناشر، لأن العملية الخلفية يجب أن تنتظر اكتمال خط النسخ المتماثل بأكمله.
 
-### 12.1.2.2. إدارة المعاملات الكبيرة وتحسينها
+### 12.1.2.2. Management and Optimization of Large Transactions (إدارة المعاملات الكبيرة وتحسينها)
 
 يفحص هذا القسم سلوك «المعاملات الكبيرة» &mdash; أي تلك ذات أحجام التغييرات الكبيرة &mdash; وتطوّر تقنيات التحسين.
 
-#### [1] معالجة المعاملات القياسية (streaming = off)
+#### [1] Standard Transaction Processing (streaming = off) ([1] معالجة المعاملات القياسية)
 
 عندما يتجاوز حجم التغييرات سعة ReorderBuffer (المحددة بـ[logical_decoding_work_mem](https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-LOGICAL-DECODING-WORK-MEM))، يحفظ walsender البيانات في **ملفات انسكاب** (spill files) على القرص. ويوضّح الشكل 12.4 ذلك [1].
 
 ![](/images/postgres-internals/pgsql12-fig-12-04.webp)
 
-#### الشكل 12.4: سلوك المعاملات الكبيرة عند تعطيل streaming.
+#### Figure 12.4: Behavior of large transactions when streaming is disabled. (الشكل 12.4: سلوك المعاملات الكبيرة عند تعطيل streaming.)
 
 وتدفق المعالجة كما يلي:
 
@@ -100,13 +100,13 @@ source: https://www.interdb.jp/pg/pgsql12/index.html
 
 وفي هذا الإعداد، يرسل walsender تغييرات معاملة واحدة فقط في كل مرة لكل اتصال. ونتيجة لذلك، يسلسل المشترك تطبيق التغييرات، ما يؤدي غالبًا إلى تأخّر كبير في النسخ المتماثل (الشكل 12.4 [2]).
 
-#### [2] البث الجاري للمعاملات الكبيرة (الإصدار 14 وما بعده)
+#### [2] In-Progress Streaming of Large Transactions (Version 14 and Later) ([2] البث الجاري للمعاملات الكبيرة (الإصدار 14 وما بعده))
 
 قدّم الإصدار 14 (2021) الإرسال الاستباقي لبيانات التغييرات قبل التزام المعاملة. ويخفّف ذلك كلفة النقل ويقلّل تأخّر النسخ المتماثل. ويوضّح الشكل 12.5 ذلك [1].
 
 ![](/images/postgres-internals/pgsql12-fig-12-05.webp)
 
-#### الشكل 12.5: آلية البث الجاري للمعاملات الكبيرة.
+#### Figure 12.5: Mechanism of in-progress streaming for large transactions. (الشكل 12.5: آلية البث الجاري للمعاملات الكبيرة.)
 
 وتدفق التشغيل كما يلي:
 
@@ -123,13 +123,13 @@ source: https://www.interdb.jp/pg/pgsql12/index.html
 
 وتُزيل هذه الطريقة زمن النقل الذي يحدث عادةً بعد الالتزام. وحتى مع وجود معاملات كبيرة متزامنة، يضمن النقل الاستباقي بدء عملية التطبيق فورًا بعد الالتزام (الشكل 12.5 [2]).
 
-#### [3] التطبيق المتوازي للتغييرات المبثوثة (الإصدار 16 وما بعده)
+#### [3] Parallel Application of Streamed Changes (Version 16 and Later) ([3] التطبيق المتوازي للتغييرات المبثوثة (الإصدار 16 وما بعده))
 
 قدّم الإصدار 16 القدرة على **توزيع عملية التطبيق بالتوازي أثناء البث** قبل التزام المعاملة. ويتراكب ذلك مع نقل البيانات والتطبيق معًا. ويوضّح الشكل 12.6 ذلك [1].
 
 ![](/images/postgres-internals/pgsql12-fig-12-06.webp)
 
-#### الشكل 12.6: آلية وكفاءة عمال التطبيق المتوازيين أثناء البث.
+#### Figure 12.6: Mechanism and efficiency of parallel apply workers during streaming. (الشكل 12.6: آلية وكفاءة عمال التطبيق المتوازيين أثناء البث.)
 
 وتدفق البث المتوازي كما يلي:
 
@@ -147,7 +147,7 @@ source: https://www.interdb.jp/pg/pgsql12/index.html
 
 ومع ذلك، لا يُضمن التنفيذ المتوازي في كل سيناريو. فإذا بلغ العمال النشطون حدّ [max_parallel_apply_workers_per_subscription](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-MAX-PARALLEL-APPLY-WORKERS-PER-SUBSCRIPTION)، يعود المشترك إلى التطبيق التسلسلي عند الالتزام &ndash; مطابقًا لسلوك “streaming = on”. وتُناقش قيود أخرى في القسم 12.7.3.
 
-## 12.1.3. هوية النسخة
+## 12.1.3. Replica Identity (هوية النسخة)
 
 النسخ المتماثل المنطقي في PostgreSQL قائم على الصفوف ويعمل على صفوف البيانات المنطقية لا على تخطيطات التخزين الفيزيائية (مثل الكتل أو الإزاحات). ونتيجة لذلك، عندما ينفّذ المشترك عمليات UPDATE أو DELETE، يحتاج النظام إلى «مفتاح بحث» لتحديد الصف الذي يجب تعديله بالضبط. ويُعرف هذا الإعداد بـ**هوية النسخة** (Replica Identity).
 
@@ -159,7 +159,7 @@ ERROR:  cannot update table "tbl" because it does not have a replica identity an
 HINT:  To enable updating the table, set REPLICA IDENTITY using ALTER TABLE.
 ```
 
-### 12.1.3.1. أنواع هوية النسخة
+### 12.1.3.1. Types of Replica Identity (أنواع هوية النسخة)
 
 يوفّر PostgreSQL أربعة أوضاع لهوية النسخة، قابلة للضبط لكل جدول على حدة:
 
@@ -170,7 +170,7 @@ HINT:  To enable updating the table, set REPLICA IDENTITY using ALTER TABLE.
 | **FULL** | يسجّل **القيم القديمة لجميع الأعمدة** في الصف. | يُطلب هذا للجداول التي لا تحتوي على قيود فريدة. ويزيد هذا الوضع حجم الرسائل؛ انظر القسم 12.4.3 للتفاصيل. |
 | **NOTHING** | لا يسجّل أي معلومات هوية. | هذا هو الافتراضي للجداول التي لا تحتوي على مفتاح أساسي. وتُتابع عمليات INSERT، لكن لا يمكن نسخ UPDATE وDELETE. |
 
-### 12.1.3.2. الإعداد والتحقق
+### 12.1.3.2. Configuration and Verification (الإعداد والتحقق)
 
 يضبط أمر [ALTER TABLE &hellip; REPLICA IDENTITY](https://www.postgresql.org/docs/current/sql-altertable.html#SQL-ALTERTABLE-REPLICA-IDENTITY) هوية النسخة. وعند إنشاء مفتاح أساسي، يضبط النظام الوضع تلقائيًا على **DEFAULT**.
 
@@ -225,7 +225,7 @@ testdb=# SELECT rel.relname AS table_name, idx_rel.relname AS index_name
 (1 row)
 ```
 
-## 12.1.4. أصل النسخ المتماثل
+## 12.1.4. Replication Origin (أصل النسخ المتماثل)
 
 يحدّد **أصل النسخ المتماثل** (Replication Origin) مصدر تغيير البيانات. وهو يخدم غرضين رئيسيين:
 
@@ -245,13 +245,13 @@ testdb=# SELECT rel.relname AS table_name, idx_rel.relname AS index_name
 - **origin_id يساوي 0** يشير إلى تغييرات من معاملات نُفِّذت أصلًا على تلك العقدة.
 - **origin_id يساوي 1 أو أكبر** يشير إلى أن العقدة كانت تعيد تنفيذ تغييرات مستلمة من مصدر أعلى.
 
-### 12.1.4.1. منع حلقات النسخ المتماثل اللانهائية عبر أصل النسخ المتماثل
+### 12.1.4.1. Preventing Infinite Replication Loops via Replication Origin (منع حلقات النسخ المتماثل اللانهائية عبر أصل النسخ المتماثل)
 
 يتيح النسخ المتماثل المنطقي في PostgreSQL بقاء جداول جانب المشترك قابلة للكتابة. ويسمح ذلك لعقدتين بالعمل في الوقت نفسه كناشرَين ومشتركَين، محقّقًا **النسخ المتماثل النشط-النشط** (إعداد متعدد الأساسيين)، كما هو موضّح في الشكل 12.7 [1].
 
 ![](/images/postgres-internals/pgsql12-fig-12-07.webp)
 
-#### الشكل 12.7. النسخ المتماثل النشط-النشط وحلقة النسخ المتماثل اللانهائية.
+#### Figure 12.7. Active-Active replication and the infinite replication loop. (الشكل 12.7. النسخ المتماثل النشط-النشط وحلقة النسخ المتماثل اللانهائية.)
 
 قبل الإصدار 16، كان النسخ المتماثل المنطقي يعيد إرسال جميع التغييرات المُفكَّكة دون قيد. وفي إعداد ثنائي الاتجاه، كان تغيير ينشأ على العقدة 1 ينتقل إلى العقدة 2؛ ثم تعامله العقدة 2 كـ«تغيير محلي جديد» وترسله مرة أخرى إلى العقدة 1. وتُسمى هذه السلسلة التي لا تتوقف **حلقة نسخ متماثل لانهائية** (أو **نسخًا متماثلًا دائريًا**).
 
@@ -262,7 +262,7 @@ testdb=# SELECT rel.relname AS table_name, idx_rel.relname AS index_name
 
 وإعداد “origin” خيار إعداد في أمر [CREATE SUBSCRIPTION](https://www.postgresql.org/docs/current/sql-createsubscription.html).
 
-#### الآلية الداخلية وتسلسل الترشيح
+#### Internal Mechanism and Filtering Sequence (الآلية الداخلية وتسلسل الترشيح)
 
 ينسّق المشترك والناشر لتحديد الأصول وترشيحها:
 
@@ -274,7 +274,7 @@ testdb=# SELECT rel.relname AS table_name, idx_rel.relname AS index_name
 
 ![](/images/postgres-internals/pgsql12-fig-12-08.webp)
 
-#### الشكل 12.8. سلوك انتشار البيانات وفقًا لإعداد origin.
+#### Figure 12.8. Data propagation behavior based on the origin setting. (الشكل 12.8. سلوك انتشار البيانات وفقًا لإعداد origin.)
 
 **[1] الحالة: origin = ‘any’ (الانتشار عبر جميع العقد)**
 
@@ -290,7 +290,7 @@ testdb=# SELECT rel.relname AS table_name, idx_rel.relname AS index_name
 
 ويؤدي ضبط origin = “none” في إعدادات الاشتراك على جميع العقد المشاركة إلى منع حلقات النسخ المتماثل اللانهائية، ما يتيح طوبولوجيات نشط-نشط.
 
-## 12.1.5. فتحة النسخ
+## 12.1.5. Replication Slot (فتحة النسخ)
 
 تتضمن فتحات النسخ المنطقية خمس سمات إضافية مقارنة بالنسخ المتماثل المتدفّق الفيزيائي. والسمات الثلاث التالية أساسية للمناقشات في الأقسام اللاحقة:
 
@@ -300,7 +300,7 @@ testdb=# SELECT rel.relname AS table_name, idx_rel.relname AS index_name
 
 لاحظ أنه مع أن الفتحات المنطقية تتضمن أيضًا سمات مثل *catalog_xmin* و*two_phase*، فإن هذا التوثيق يحذف أوصافها. راجع [التوثيق الرسمي](https://www.postgresql.org/docs/current/view-pg-replication-slots.html) للتفاصيل.
 
-## 12.1.6. التعارضات
+## 12.1.6. Conflicts (التعارضات)
 
 لا ينسخ النسخ المتماثل المنطقي عمليات DDL ولا يتأثر بعمليات VACUUM على الناشر، خلافًا للنسخ المتماثل المتدفّق الفيزيائي. ونتيجة لذلك، لا تحدث أنواع التعارضات المرتبطة بالنسخ المتماثل المتدفّق.
 
@@ -310,9 +310,9 @@ testdb=# SELECT rel.relname AS table_name, idx_rel.relname AS index_name
 
 [^1]: في سجل WAL الخاص بالالتزام (أو الإلغاء)، يُضمَّن origin_id في الترويسة، بينما يُضاف “origin_commit_lsn” و“origin_commit_timestamp” إلى القسم الموسَّع.
 
-# 12.2. بدء النسخ المتماثل المنطقي
+# 12.2. Starting Logical Replication (بدء النسخ المتماثل المنطقي)
 
-#### نسخة تجريبية: العمل قيد الإنجاز.
+#### Beta Version: Work in progress. (نسخة تجريبية: العمل قيد الإنجاز.)
 
 قبل إعداد النسخ المتماثل المنطقي، يُفترض توافر الشروط التالية:
 
@@ -339,7 +339,7 @@ ALTER TABLE tbl_3 REPLICA IDENTITY FULL;
 - 12.2.1. إنشاء منشور
 - 12.2.2. إنشاء اشتراك
 
-## 12.2.1. إنشاء منشور
+## 12.2.1. Creating Publication (إنشاء منشور)
 
 ينشئ أمر [CREATE PUBLICATION](https://www.postgresql.org/docs/current/sql-createpublication.html) بيانات المنشور في كتالوجات النظام التالية ويحدّث [pg_class](https://www.postgresql.org/docs/current/catalog-pg-class.html) إذا لزم الأمر:
 
@@ -390,7 +390,7 @@ testdb=# SELECT * FROM pg_publication_tables;
 (3 rows)
 ```
 
-## 12.2.2. إنشاء اشتراك
+## 12.2.2. Creating Subscription (إنشاء اشتراك)
 
 ينشئ أمر [CREATE SUBSCRIPTION](https://www.postgresql.org/docs/current/sql-createsubscription.html) على المشترك اشتراكًا.
 
@@ -410,11 +410,11 @@ testdb=# CREATE SUBSCRIPTION mysub
 
 ![](/images/postgres-internals/pgsql12-fig-12-09.webp)
 
-#### الشكل 12.9. تسلسل تهيئة النسخ المتماثل المنطقي.
+#### Figure 12.9. Logical Replication Initializing Sequence. (الشكل 12.9. تسلسل تهيئة النسخ المتماثل المنطقي.)
 
 وتستكشف الأقسام الفرعية التالية هذه المراحل.
 
-### 12.2.2.1. المرحلة 1
+### 12.2.2.1. Phase 1 (المرحلة 1)
 
 تتضمن هذه المرحلة مهمتين رئيسيتين:
 
@@ -494,7 +494,7 @@ failover            | f
 synced              | f
 ```
 
-### 12.2.2.2. المرحلة 2
+### 12.2.2.2. Phase 2 (المرحلة 2)
 
 تبدأ هذه المرحلة العمليات الخلفية اللازمة للنسخ المتماثل المنطقي.
 
@@ -503,7 +503,7 @@ synced              | f
 
 وتواصل هاتان العمليتان &mdash; walsender على الناشر وعامل التطبيق على المشترك &mdash; العمل لتدفق التغييرات وتطبيقها.
 
-### 12.2.2.3. المرحلة 3
+### 12.2.2.3. Phase 3 (المرحلة 3)
 
 تزامن هذه المرحلة الجداول مع الجداول المقابلة على الناشر.
 
@@ -522,9 +522,9 @@ synced              | f
 
 يدعم الإصدار 17 أداة [pg_createsubscriber](https://www.postgresql.org/docs/current/app-pgcreatesubscriber.html).
 
-# 12.3. بنية ReorderBuffer
+# 12.3. ReorderBuffer Structure (بنية ReorderBuffer)
 
-#### نسخة تجريبية: العمل قيد الإنجاز.
+#### Beta Version: Work in progress. (نسخة تجريبية: العمل قيد الإنجاز.)
 
 تخصّص كل عملية walsender منطقة **ReorderBuffer**. وتحدّ معلمة الإعداد [logical_decoding_work_mem](https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-LOGICAL-DECODING-WORK-MEM) حجم هذه المنطقة (الافتراضي 64 ميغابايت).
 
@@ -536,7 +536,7 @@ synced              | f
 
 ![](/images/postgres-internals/pgsql12-fig-12-11.webp)
 
-#### الشكل 12.11. بنية ReorderBuffer.
+#### Figure 12.11. ReorderBuffer Structure. (الشكل 12.11. بنية ReorderBuffer.)
 
 العنصر المحوري في بنية `ReorderBuffer` هو جدول التجزئة *by_txn*، الذي يستخدم معرّف المعاملة (txid) مفتاحًا له. وكل مدخل في جدول التجزئة هذا هو بنية `ReorderBufferTXN`. وتخزّن هذه البنية البيانات الوصفية وبيانات WAL الفعلية المرتبطة بكل معاملة.
 
@@ -711,9 +711,9 @@ typedef struct ReorderBufferChange
 } ReorderBufferChange;
 ```
 
-# 12.4. ترشيح بيانات WAL وتخزينها مؤقتًا
+# 12.4. WAL Data Filtering and Buffering (ترشيح بيانات WAL وتخزينها مؤقتًا)
 
-#### نسخة تجريبية: العمل قيد الإنجاز.
+#### Beta Version: Work in progress. (نسخة تجريبية: العمل قيد الإنجاز.)
 
 يصف هذا القسم آلية ترشيح البيانات وتخزينها مؤقتًا داخل ReorderBuffer.
 
@@ -730,7 +730,7 @@ typedef struct ReorderBufferChange
 - 12.4.3. العلاقة بين هوية النسخة والصفوف المُفكَّكة
 - 12.4.4. إدارة ذاكرة ReorderBuffer وتسلسل المعاملات (الانسكاب إلى القرص)
 
-## 12.4.1. الترشيح
+## 12.4.1. Filtering (الترشيح)
 
 يقرّر walsender ما إذا كان سيفكّ ترميز سجل WAL ويسجّله في قائمة **changes** الخاصة بـReorderBuffer عبر بوابة ترشيح متعددة المراحل.
 
@@ -751,11 +751,11 @@ typedef struct ReorderBufferChange
 
 وفي هذه الإصدارات، كان walsender يقيّم الترشيح على مستوى الجدول بتكاسل. ونتيجة لذلك، استهلك ReorderBuffer ذاكرة دون داعٍ بتجميع تغييرات كان سيُتجاهلها في النهاية عند الالتزام.
 
-## 12.4.2. تخزين بيانات WAL مؤقتًا
+## 12.4.2. WAL Data Buffering (تخزين بيانات WAL مؤقتًا)
 
 لفهم كيفية إعادة بناء walsender للتغييرات المنطقية من بيانات WAL الخام، يفحص هذا القسم عملية التخزين المؤقت عبر سيناريو عملي لتداخل المعاملات.
 
-### 12.4.1.1. الإعداد: العلاقات الهدف
+### 12.4.1.1. Setup: Target Relations (الإعداد: العلاقات الهدف)
 
 يستخدم السيناريو جدولين، *tbl_a* و*tbl_b*. ويستخدم كلاهما مفتاحًا أساسيًا كـ**REPLICA IDENTITY** الافتراضية.
 
@@ -767,7 +767,7 @@ INSERT INTO tbl_a VALUES (1, 'Alice', 100);
 INSERT INTO tbl_b VALUES (10, 'Ken', 100);
 ```
 
-### 12.4.1.2. السيناريو: معالجة معاملات متداخلة
+### 12.4.1.2. Scenario: Interleaved Transaction Processing (السيناريو: معالجة معاملات متداخلة)
 
 يوضّح الخط الزمني أدناه توليد سجلات WAL بواسطة معاملتين متزامنتين (txid 840 وtxid 841)، والعملية التي يلتقط بها ReorderBuffer هذه التغييرات.
 
@@ -817,15 +817,15 @@ T8: COMMIT;
 
 وفيما يلي شرح لكيفية التقاط ReorderBuffer لبيانات WAL في كل خطوة.
 
-### 12.4.1.3. تغييرات الحالة التفصيلية
+### 12.4.1.3. Detailed State Changes (تغييرات الحالة التفصيلية)
 
-#### **T1:** إدراج في tbl_a بواسطة txid 840
+#### **T1:** INSERT on tbl_a by txid 840 (**T1:** إدراج في tbl_a بواسطة txid 840)
 
 تنشئ txid 840 بنية ReorderBufferTXN جديدة. ويُضبط حقلها first_lsn على LSN الخاص ببيانات WAL المكتوبة بهذا الإدراج، ويُضاف سجل التغيير إلى قائمة changes (انظر الشكل 12.12).
 
 ![](/images/postgres-internals/pgsql12-fig-12-12.webp)
 
-#### الشكل 12.12. حالة ReorderBuffer بعد T1.
+#### Figure 12.12. State of the ReorderBuffer after T1. (الشكل 12.12. حالة ReorderBuffer بعد T1.)
 
 تمثّل بنية ReorderBufferChange التغييرات الفردية. وهي تغلّف بيانات وصفية أساسية، تشمل LSN ونوع العملية (مثل INSERT) ومعرّفات OID للعلاقة الهدف (فضاء الجداول وقاعدة البيانات والعلاقة). كما تخزّن البنية بيانات الصف الفعلية.
 
@@ -835,25 +835,25 @@ T8: COMMIT;
 
 ويتيح ذلك لـwalsender تجاوز كتلة الصفحة أثناء استرجاع WAL. فيقرأ walsender بيانات الصف مباشرةً من قسم البيانات الرئيسية، ما يقلّل كلفة الاستخراج ويحسّن كفاءة فكّ الترميز.
 
-#### **T2:** إدراج في tbl_a بواسطة txid 841
+#### **T2:** INSERT on tbl_a by txid 841 (**T2:** إدراج في tbl_a بواسطة txid 841)
 
 تهيّئ txid 841 بنية ReorderBufferTXN جديدة (انظر الشكل 12.13).
 
 ![](/images/postgres-internals/pgsql12-fig-12-13.webp)
 
-#### الشكل 12.13. حالة ReorderBuffer بعد T2.
+#### Figure 12.13. State of the ReorderBuffer after T2. (الشكل 12.13. حالة ReorderBuffer بعد T2.)
 
 يجمع ReorderBuffer تغييرات txid 840 وtxid 841 في قوائم فرعية مستقلة لضمان العزل المعاملاتي داخل المخزن المؤقت.
 
-#### **T3:** إدراج في tbl_b بواسطة txid 840
+#### **T3:** INSERT on tbl_b by txid 840 (**T3:** إدراج في tbl_b بواسطة txid 840)
 
 يُلحق ReorderBuffer بيانات WAL الناتجة عن عملية الإدراج في txid 840 بقائمة `changes` الخاصة بها (انظر الشكل 12.14).
 
 ![](/images/postgres-internals/pgsql12-fig-12-14.webp)
 
-#### الشكل 12.14. حالة ReorderBuffer بعد T3.
+#### Figure 12.14. State of the ReorderBuffer after T3. (الشكل 12.14. حالة ReorderBuffer بعد T3.)
 
-#### **T4-T5:** تحديث tbl_a بواسطة txid 841
+#### **T4-T5:** UPDATE on tbl_a by txid 841 (**T4-T5:** تحديث tbl_a بواسطة txid 841)
 
 تنفّذ txid 841 عبارتي UPDATE متتاليتين على *tbl_a*.
 
@@ -861,7 +861,7 @@ T8: COMMIT;
 
 ![](/images/postgres-internals/pgsql12-fig-12-15.webp)
 
-#### الشكل 12.15. حالة ReorderBuffer بعد T4.
+#### Figure 12.15. State of the ReorderBuffer after T4. (الشكل 12.15. حالة ReorderBuffer بعد T4.)
 
 في إعداد REPLICA IDENTITY DEFAULT، يتضمّن سجل WAL العنصر *oldtuple* فقط إذا عُدّلت أعمدة المفتاح الأساسي.
 
@@ -873,25 +873,25 @@ T8: COMMIT;
 
 ![](/images/postgres-internals/pgsql12-fig-12-16.webp)
 
-#### الشكل 12.16. حالة ReorderBuffer بعد T5.
+#### Figure 12.16. State of the ReorderBuffer after T5. (الشكل 12.16. حالة ReorderBuffer بعد T5.)
 
-#### **T6:** حذف من tbl_b بواسطة txid 840
+#### **T6:** DELETE on tbl_b by txid 840 (**T6:** حذف من tbl_b بواسطة txid 840)
 
 عندما تحذف txid 840 صفًّا من *tbl_b*، يُلحق ReorderBuffer سجل التغيير بقائمة changes (انظر الشكل 12.17).
 
 ![](/images/postgres-internals/pgsql12-fig-12-17.webp)
 
-#### الشكل 12.17. حالة ReorderBuffer بعد T6.
+#### Figure 12.17. State of the ReorderBuffer after T6. (الشكل 12.17. حالة ReorderBuffer بعد T6.)
 
 ويخزّن هذا السجل بيانات المفتاح الأساسي فقط، التي تعمل كهوية نسخة (انظر الشكل 12.18).
 
 ![](/images/postgres-internals/pgsql12-fig-12-18.webp)
 
-#### الشكل 12.18. تفاصيل سجل تغيير DELETE الذي يحتوي على بيانات المفتاح الأساسي فقط.
+#### Figure 12.18. Details of the DELETE change record containing only Primary Key data. (الشكل 12.18. تفاصيل سجل تغيير DELETE الذي يحتوي على بيانات المفتاح الأساسي فقط.)
 
 لا يحتاج المشترك إلا إلى معلومات المفتاح لتحديد الصف الهدف وحذفه. وبحذف الأعمدة غير المفتاحية (مثل ’name’ و‘data’)، يقلّل PostgreSQL استهلاك الذاكرة في ReorderBuffer ويخفّض عرض النطاق الشبكي.
 
-#### **T7:** التزام بواسطة txid 840
+#### **T7:** COMMIT by txid 840 (**T7:** التزام بواسطة txid 840)
 
 عندما تلتزم txid 840، يمرّ ReorderBuffer على قائمة changes الخاصة ببنية ReorderBufferTXN المقابلة من الرأس. وتستقبل إضافة الخرج كل تغيير، وتنسّقه في رسالة نسخ متماثل، وترسله إلى المشترك.
 
@@ -899,17 +899,17 @@ T8: COMMIT;
 
 ![](/images/postgres-internals/pgsql12-fig-12-19.webp)
 
-#### الشكل 12.19. حالة ReorderBuffer بعد T7.
+#### Figure 12.19. State of the ReorderBuffer after T7. (الشكل 12.19. حالة ReorderBuffer بعد T7.)
 
-#### **T8:** التزام بواسطة txid 841
+#### **T8:** COMMIT by txid 841 (**T8:** التزام بواسطة txid 841)
 
 وبالمثل، عندما تلتزم txid 841، تُعاد بناء تغييراتها المتراكمة وتُرسل إلى المشترك بالطريقة نفسها.
 
-## 12.4.3. العلاقة بين هوية النسخة والصفوف المُفكَّكة
+## 12.4.3. Relation between Replica Identity and Decoded Tuples (العلاقة بين هوية النسخة والصفوف المُفكَّكة)
 
 تعتمد البيانات المسجَّلة في WAL لعمليات UPDATE وDELETE على **هوية النسخة** المضبوطة للجدول الهدف.
 
-### 12.4.3.1. عمليات UPDATE
+### 12.4.3.1. UPDATE Operations (عمليات UPDATE)
 
 يختلف سلوك عمليات UPDATE وفقًا لما إذا كانت هوية النسخة مضبوطة على مفتاح محدّد (مفتاح أساسي أو فهرس) أم على FULL.
 
@@ -926,7 +926,7 @@ T8: COMMIT;
 
 ![](/images/postgres-internals/pgsql12-fig-12-20.webp)
 
-#### الشكل 12.20. بنية الحمولة لعمليات UPDATE في ظل REPLICA IDENTITY القياسية.
+#### Figure 12.20. Payload structure for UPDATE operations under standard REPLICA IDENTITY. (الشكل 12.20. بنية الحمولة لعمليات UPDATE في ظل REPLICA IDENTITY القياسية.)
 
 عند تحديث أعمدة تشكّل هوية النسخة، يحتوي *oldtuple* على قيم المفتاح السابقة. ويتيح ذلك للمشترك **تحديد** الصف الهدف الموجود باستخدام هذه القيم الأصلية. وتوضّح شبه الشيفرة التالية هذا المنطق:
 
@@ -956,7 +956,7 @@ UPDATE tbl_a SET data = data + 100 WHERE id = 1;
 
 ![](/images/postgres-internals/pgsql12-fig-12-21.webp)
 
-#### الشكل 12.21. بنية الحمولة لعمليات UPDATE في ظل REPLICA IDENTITY FULL.
+#### Figure 12.21. Payload structure for UPDATE operations under REPLICA IDENTITY FULL. (الشكل 12.21. بنية الحمولة لعمليات UPDATE في ظل REPLICA IDENTITY FULL.)
 
 لتحديد الصف الهدف بشكل فريد في جدول بلا مفتاح رسمي، يجب على المشترك مطابقة قيم جميع الأعمدة في جملة WHERE الخاصة به.
 
@@ -965,7 +965,7 @@ UPDATE tbl_a SET data = data + 100 WHERE id = 1;
 UPDATE tbl_a SET data = data + 100 WHERE id = 1 AND name = 'Alice' AND data = 100;
 ```
 
-### 12.4.3.2. عمليات DELETE
+### 12.4.3.2. DELETE Operations (عمليات DELETE)
 
 في عمليات DELETE، يسجّل PostgreSQL العنصر *oldtuple* فقط، إذ لا توجد حالة لاحقة:
 
@@ -980,13 +980,13 @@ UPDATE tbl_a SET data = data + 100 WHERE id = 1 AND name = 'Alice' AND data = 10
 
 ![](/images/postgres-internals/pgsql12-fig-12-22.webp)
 
-#### الشكل 12.22. تحديد الصفوف لعمليات DELETE عبر بيانات oldtuple.
+#### Figure 12.22. Identification of tuples for DELETE operations via oldtuple data. (الشكل 12.22. تحديد الصفوف لعمليات DELETE عبر بيانات oldtuple.)
 
-## 12.4.4. إدارة ذاكرة ReorderBuffer وتسلسل المعاملات (الانسكاب إلى القرص)
+## 12.4.4. ReorderBuffer Memory Management and Transaction Serialization (Spill-to-Disk) (إدارة ذاكرة ReorderBuffer وتسلسل المعاملات (الانسكاب إلى القرص))
 
 لمنع استنفاد الذاكرة عند معالجة المعاملات الكبيرة، ينفّذ ReorderBuffer آلية **الانسكاب إلى القرص**. وتُطلَق هذه العملية كلما تجاوز الاستهلاك التراكمي للذاكرة لجميع المعاملات المخزّنة مؤقتًا الحدَّ الذي تحدّده معلمة [logical_decoding_work_mem](https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-LOGICAL-DECODING-WORK-MEM).
 
-### 12.4.4.1. خوارزمية الانسكاب
+### 12.4.4.1. The Spillover Algorithm (خوارزمية الانسكاب)
 
 وتوضّح الخطوات التالية كيفية إدارة ReorderBuffer لبصمته الذاكرية:
 
@@ -1002,7 +1002,7 @@ UPDATE tbl_a SET data = data + 100 WHERE id = 1 AND name = 'Alice' AND data = 10
 
 ![](/images/postgres-internals/pgsql12-fig-12-23.webp)
 
-#### الشكل 12.23. إدارة الذاكرة في ReorderBuffer والانسكاب إلى القرص.
+#### Figure 12.23. Memory management in the ReorderBuffer and spilling to disk. (الشكل 12.23. إدارة الذاكرة في ReorderBuffer والانسكاب إلى القرص.)
 
 1. يُلحق سجل WAL جديد من $\text{txid}_{2}$، لكن ReorderBuffer بلغ سعته بالفعل.
 2. يحدّد النظام $\text{txid}_{3}$ كالمعاملة الأكثر تراكمًا للتغييرات. فتُسلسَل تغييراتها في ملف انسكاب، وتُحرَّر الذاكرة المرتبطة بها.
@@ -1010,7 +1010,7 @@ UPDATE tbl_a SET data = data + 100 WHERE id = 1 AND name = 'Alice' AND data = 10
 
 يعطي PostgreSQL الأولوية لسكب المعاملة «الأثقل» بدلًا من دفع جميع المعاملات دفعة واحدة. ويقلّل هذا النهج إدخال/إخراج القرص مع إبقاء استهلاك الذاكرة ضمن الحدود المسموح بها بفعالية.
 
-### 12.4.4.2. بنية ملف الانسكاب واصطلاحات التسمية
+### 12.4.4.2. Spill File Structure and Naming Conventions (بنية ملف الانسكاب واصطلاحات التسمية)
 
 تُخزَّن ملفات الانسكاب داخل دليل فتحة النسخ:
 
@@ -1040,9 +1040,9 @@ total 68M
 -rw------- 1 postgres postgres 4.5M Mar 24 08:12 xid-856-lsn-0-8000000.spill
 ```
 
-# 12.5. إضافات خرج فكّ الترميز المنطقي: pgoutput
+# 12.5. Logical Decoding Output Plugins: pgoutput (إضافات خرج فكّ الترميز المنطقي: pgoutput)
 
-#### نسخة تجريبية: العمل قيد الإنجاز.
+#### Beta Version: Work in progress. (نسخة تجريبية: العمل قيد الإنجاز.)
 
 تُسلسِل إضافة الخرج أساسًا بيانات التغييرات &mdash; المنظّمة والمعاد ترتيبها بواسطة **ReorderBuffer** &mdash; إلى تنسيق متوافق مع المشترك.
 
@@ -1066,7 +1066,7 @@ total 68M
 - 12.5.3. لغة معالجة البيانات (DML)
 - 12.5.4. التحكم في البث
 
-## 12.5.1. TupleData (رسالة فرعية مشتركة)
+## 12.5.1. TupleData (shared sub-message) (TupleData (رسالة فرعية مشتركة))
 
 بنية TupleData رسالة فرعية مشتركة تُستخدم داخل عمليات DML لتمثيل محتويات الصفوف.
 
@@ -1086,9 +1086,9 @@ total 68M
 | **length** | Int32 | طول قيمة العمود بالبايتات. يوجد فقط عندما يكون kind هو ’t’ أو ‘b’. |
 | **value** | Byte*n* | قيمة العمود الفعلية. ويساوي *n* الطولَ السابق. ويوجد فقط عندما يكون kind هو ’t’ أو ‘b’. |
 
-## 12.5.2. التحكم في المعاملات
+## 12.5.2. Transaction Control (التحكم في المعاملات)
 
-### 12.5.2.1. البدء (‘B’)
+### 12.5.2.1. Begin (‘B’) (البدء)
 
 تحدّد بداية معاملة. وتوفّر LSN الخاص بالمعاملة والطابع الزمني للالتزام، ما يتيح للمشترك الحفاظ على الترتيب الزمني.
 
@@ -1103,7 +1103,7 @@ total 68M
 | **commit_timestamp** | Int64 (TimestampTz) | الطابع الزمني للالتزام بالميكروثانية منذ حقبة PostgreSQL (2000-01-01). |
 | **txid** | Int32 (TransactionId) | المعرّف XID (معرّف المعاملة) للمعاملة. |
 
-### 12.5.2.2. الالتزام (‘C’)
+### 12.5.2.2. Commit (‘C’) (الالتزام)
 
 تحدّد نهاية معاملة. وعند استقبالها، يطبّق المشترك التغييرات المتراكمة محليًا كوحدة ذرّية واحدة.
 
@@ -1119,9 +1119,9 @@ total 68M
 | **end_lsn** | Int64 (XLogRecPtr) | LSN النهائي للمعاملة. |
 | **commit_timestamp** | Int64 (TimestampTz) | الطابع الزمني للالتزام. |
 
-## 12.5.3. لغة معالجة البيانات (DML)
+## 12.5.3. DML (لغة معالجة البيانات)
 
-### 12.5.3.1. الأصل (‘O’)
+### 12.5.3.1. Origin (‘O’) (الأصل)
 
 تُستخدم في الإعدادات التي تتضمن نسخًا متماثلًا متعدد العقد. وهي تُعلم المشترك بالمكان الذي حدثت فيه المعاملة أصلًا لمنع حلقات النسخ المتماثل.
 
@@ -1135,7 +1135,7 @@ total 68M
 | origin_lsn | Int64 (XLogRecPtr) | LSN الخاص بالالتزام على الخادم الأصلي. |
 | origin_name | String | اسم الأصل. لاحظ أنه قد توجد رسائل أصل متعددة داخل معاملة واحدة. |
 
-### 12.5.3.2. العلاقة (‘R’)
+### 12.5.3.2. Relation (‘R’) (العلاقة)
 
 توفّر بيانات وصفية لجدول محدّد. وتُرسل هذه الرسالة عادةً قبل أول رسالة DML لجدول ما في جلسة، وتربط معرّفًا فريدًا بمخطط الجدول وأعمدته.
 
@@ -1160,7 +1160,7 @@ total 68M
 | type_oid | Int32 (Oid) | معرّف OID لنوع بيانات العمود. |
 | atttypmod | Int32 | مُعدِّل نوع العمود (atttypmod). |
 
-### 12.5.3.3. الإدراج (‘I’)
+### 12.5.3.3. Insert (‘I’) (الإدراج)
 
 تمثّل إدراج صف جديد. وتتضمّن معرّف العلاقة الهدف وTupleData الخاصة بالصف الجديد.
 
@@ -1175,7 +1175,7 @@ total 68M
 | ‘N’ | Byte1 | يحدّد TupleData التالية كصف جديد. |
 | new_tuple | TupleData | TupleData تمثّل محتويات الصف الجديد. |
 
-### 12.5.3.4. التحديث (‘U’)
+### 12.5.3.4. Update (‘U’) (التحديث)
 
 تمثّل تحديث صف موجود. ووفقًا لإعداد REPLICA IDENTITY وما إذا تغيّرت الأعمدة المفتاحية، قد تتضمّن قيم الصف القديم لمساعدة المشترك على تحديد السجل الصحيح الذي يجب تعديله.
 
@@ -1200,7 +1200,7 @@ total 68M
 | ‘N’ | Byte1 | يحدّد TupleData التالية كصف جديد. |
 | new_tuple | TupleData | TupleData تمثّل محتويات الصف الجديد. |
 
-### 12.5.3.5. الحذف (‘D’)
+### 12.5.3.5. Delete (‘D’) (الحذف)
 
 تمثّل حذف صف. ويستخدم المشترك بيانات المفتاح أو الصف القديم الموفَّرة لتحديد السجل وإزالته.
 
@@ -1220,7 +1220,7 @@ total 68M
 | ‘O’ | Byte1 | *(إما ‘K’ أو ‘O’، وليس كلتاهما)* يحدّد TupleData التالية كصف قديم. ويوجد إذا كان الجدول مضبوطًا على REPLICA IDENTITY FULL. |
 | old_key_tuple | TupleData | TupleData تمثّل محتويات الصف القديم أو المفتاح الأساسي، وفقًا للعلامة السابقة. |
 
-### 12.5.3.6. الاقتطاع (‘T’)
+### 12.5.3.6. Truncate (‘T’) (الاقتطاع)
 
 تمثّل إزالة جماعية لجميع الصفوف في جدول واحد أو أكثر.
 
@@ -1236,13 +1236,13 @@ total 68M
 | options | Int8 | بتات خيارات TRUNCATE: البت 0 (1) = CASCADE؛ البت 1 (2) = RESTART IDENTITY. |
 | rel_id | Int32 (Oid) | معرّف OID للعلاقة المقابلة للمعرّف في رسالة العلاقة. ويتكرر هذا الحقل num_relations مرة. |
 
-## 12.5.4. التحكم في البث
+## 12.5.4. Stream Control (التحكم في البث)
 
 تُستخدم الرسائل التالية عندما يرسل الناشر البيانات على شكل مقاطع لدعم **بث المعاملات الكبيرة**.
 
 للتفاصيل، راجع القسم 12.6.3.
 
-### 12.5.4.1. بدء البث (‘S’)
+### 12.5.4.1. Stream Start (‘S’) (بدء البث)
 
 تحدّد بداية **مقطع بث**. وتُستخدم عندما تُقسَّم معاملة كبيرة جارية إلى مقاطع متعددة.
 
@@ -1256,7 +1256,7 @@ total 68M
 | **txid** | Int32 (TransactionId) | المعرّف XID للمعاملة. |
 | **first_segment** | Int8 | يُضبط على 1 إذا كان هذا أول مقطع لهذا XID؛ وإلا 0. |
 
-### 12.5.4.2. إيقاف البث (‘E’)
+### 12.5.4.2. Stream Stop (‘E’) (إيقاف البث)
 
 تحدّد نهاية مقطع بث.
 
@@ -1268,7 +1268,7 @@ total 68M
 | --- | --- | --- |
 | **‘E’** | Byte1 | يحدّد الرسالة كرسالة إيقاف بث. |
 
-### 12.5.4.3. التزام البث (‘c’)
+### 12.5.4.3. Stream Commit (‘c’) (التزام البث)
 
 تحدّد التزام معاملة مبثوثة. وتحتوي على معلومات مشابهة لرسالة الالتزام القياسية (‘C’) لكنها تعمل في سياق البث.
 
@@ -1285,7 +1285,7 @@ total 68M
 | **end_lsn** | Int64 (XLogRecPtr) | LSN النهائي للمعاملة. |
 | **commit_timestamp** | Int64 (TimestampTz) | الطابع الزمني للالتزام. |
 
-### 12.5.4.4. إلغاء البث (‘A’)
+### 12.5.4.4. Stream Abort (‘A’) (إلغاء البث)
 
 تحدّد إلغاء (تراجع) معاملة مبثوثة. وتُستخدم أيضًا لإلغاء المعاملات الفرعية.
 
@@ -1301,9 +1301,9 @@ total 68M
 | **abort_lsn** | Int64 (XLogRecPtr) | LSN الخاص بعملية الإلغاء. ويوجد فقط إذا كان البث المتوازي مفعّلًا (البروتوكول v4+). |
 | **abort_timestamp** | Int64 (TimestampTz) | الطابع الزمني للإلغاء. ويوجد فقط إذا كان البث المتوازي مفعّلًا (البروتوكول v4+). |
 
-# 12.6. إعادة تجميع المعاملات وإرسال الرسائل
+# 12.6. Transaction Reassembly and Sending Message (إعادة تجميع المعاملات وإرسال الرسائل)
 
-#### نسخة تجريبية: العمل قيد الإنجاز.
+#### Beta Version: Work in progress. (نسخة تجريبية: العمل قيد الإنجاز.)
 
 يصف هذا القسم كيفية إعادة تجميع ReorderBuffer للتغييرات المتراكمة وإرسالها إلى عامل التطبيق على المشترك عبر إضافة خرج.
 
@@ -1313,7 +1313,7 @@ total 68M
 - 12.6.2. إرسال الرسائل
 - 12.6.3. بث المعاملات الكبيرة
 
-## 12.6.1. مخطط إعادة تجميع المعاملات
+## 12.6.1. Outline of Transaction Reassembly (مخطط إعادة تجميع المعاملات)
 
 عندما يكتشف walsender سجل **COMMIT** في WAL، يبدأ ReorderBuffer عملية إعادة التجميع. فينظّم التغييرات الملتقطة بترتيب LSN ويمرّرها إلى إضافة الخرج. وبعد أن تعالج الإضافة المعاملة، يحرّر `ReorderBuffer` الذاكرة بحذف سجلات التغيير ومدخل `ReorderBufferTXN`.
 
@@ -1330,13 +1330,13 @@ total 68M
 
 وإذا **أُلغيت** معاملة، يتجاهل ReorderBuffer فورًا ReorderBufferTXN المقابلة وجميع التغييرات المرتبطة بها دون تمريرها إلى الإضافة.
 
-### 12.6.1.1. أمثلة
+### 12.6.1.1. Examples (أمثلة)
 
 يمثّل الشكلان 12.24 و12.25، مع تسلسلات البايتات التالية، الرسائل التي تولّدها pgoutput خلال معاملات نموذجية تتضمن جداول وإجراءات متعددة.
 
 ![](/images/postgres-internals/pgsql12-fig-12-24.webp)
 
-#### الشكل 12.24. بنية ReorderBufferTXN وتغييراتها بالنسبة إلى txid 840.
+#### Figure 12.24. Structure of ReorderBufferTXN and changes for txid 840. (الشكل 12.24. بنية ReorderBufferTXN وتغييراتها بالنسبة إلى txid 840.)
 
 **تسلسل الرسائل المتولّد لـtxid 840:**
 
@@ -1352,7 +1352,7 @@ total 68M
 
 ![](/images/postgres-internals/pgsql12-fig-12-25.webp)
 
-#### الشكل 12.25. بنية ReorderBufferTXN وتغييراتها بالنسبة إلى txid 841.
+#### Figure 12.25. Structure of ReorderBufferTXN and changes for txid 841. (الشكل 12.25. بنية ReorderBufferTXN وتغييراتها بالنسبة إلى txid 841.)
 
 **تسلسل الرسائل المتولّد لـtxid 841:**
 
@@ -1367,13 +1367,13 @@ total 68M
 
 **ملاحظة حول رسائل العلاقة (‘R’):** لا تُرسل رسالة العلاقة إلا إذا لم تُرسل البيانات الوصفية للجدول المحدد خلال جلسة walsender الحالية، أو إذا تغيّر تعريف الجدول. ويقلّل ذلك نقل البيانات الوصفية الزائد.
 
-## 12.6.2. إرسال الرسائل
+## 12.6.2. Sending Messages (إرسال الرسائل)
 
 وبمجرد تسلسل هذه الرسائل بواسطة إضافة الخرج، تُغلَّف في بروتوكول النسخ المتماثل المنطقي وتُرسل عبر الشبكة. انظر الشكل 12.26.
 
 ![](/images/postgres-internals/pgsql12-fig-12-26.webp)
 
-#### الشكل 12.26. تسلسل الرسائل للمعاملات القياسية (غير المبثوثة).
+#### Figure 12.26. Message sequence for standard (non-streamed) transactions. (الشكل 12.26. تسلسل الرسائل للمعاملات القياسية (غير المبثوثة).)
 
 في معاملة قياسية (غير مبثوثة)، يستقبل عامل التطبيق على المشترك التسلسل كاملًا، من `Begin` إلى `Commit`، كتدفق متصل واحد فقط بعد أن يلتزم الناشر بالمعاملة.
 
@@ -1423,7 +1423,7 @@ table public.tbl_a: UPDATE: id[integer]:1 name[text]:'Alice' data[integer]:3
 COMMIT 841
 ```
 
-## 12.6.3. بث المعاملات الكبيرة
+## 12.6.3. Streaming of Large Transactions (بث المعاملات الكبيرة)
 
 عندما تُضبط *streaming* على *‘on’* أو *‘parallel’* ويبلغ ReorderBuffer حدّ ذاكرته، لا يكتب PostgreSQL التغييرات في ملفات انسكاب محلية. وبدلًا من ذلك، يرسل الناشر هذه التغييرات فورًا إلى المشترك &mdash; تحديدًا إلى عامل التطبيق أو عامل التطبيق القائد.
 
@@ -1431,13 +1431,13 @@ COMMIT 841
 
 ![](/images/postgres-internals/pgsql12-fig-12-27.webp)
 
-#### الشكل 12.27. تسلسل الرسائل للمعاملات المبثوثة.
+#### Figure 12.27. Message sequence for streamed transactions. (الشكل 12.27. تسلسل الرسائل للمعاملات المبثوثة.)
 
 إذا كانت txid 842 تستهلك أكبر قدر من الذاكرة عند فيضان المخزن المؤقت، يعيد الناشر ترتيب تغييراتها ويغلّفها بين علامتي **بدء البث (‘S’)** و**إيقاف البث (‘E’)** لتشكيل مقطع.
 
 والجدير بالذكر أن رسالة **بدء البث** تحلّ محل رسالة **البدء (‘B’)** في المقطع الأول من معاملة مبثوثة.
 
-### 12.6.3.1. المقطع الأول (txid=842)
+### 12.6.3.1. First Segment (txid=842) (المقطع الأول)
 
 ```json
 [S] txid=842  first_segment=1
@@ -1451,7 +1451,7 @@ COMMIT 841
 
 وتؤدي الفيضانات اللاحقة إلى مقاطع إضافية. وبما أن هذه ليست الإرسال الأول لهذه المعاملة، تُضبط علامة *first_segment* في أمر **بدء البث** على 0.
 
-### 12.6.3.2. المقطع الثاني (txid=842)
+### 12.6.3.2. Second Segment (txid=842) (المقطع الثاني)
 
 ```json
 [S] txid=842  first_segment=0
@@ -1463,7 +1463,7 @@ COMMIT 841
 
 وعندما تلتزم txid 842 في النهاية على الناشر، يرسل الناشر رسالة **التزام البث (‘c’)**.
 
-### 12.6.3.3. التزام البث
+### 12.6.3.3. Stream Commit (التزام البث)
 
 ```json
 [c] txid=842  flags=0  commit=0/1CB0000  end=0/1CB0100  ts=2026-03-28T17:10:00
@@ -1471,9 +1471,9 @@ COMMIT 841
 
 وإذا أُلغيت المعاملة بدلًا من ذلك، يرسل الناشر رسالة **إلغاء البث (‘A’)** لإبلاغ المشترك بتجاهل المقاطع المستلمة سابقًا.
 
-# 12.7. عامل التطبيق وإعادة تنفيذ المعاملات
+# 12.7. Apply Worker and Transaction Replay (عامل التطبيق وإعادة تنفيذ المعاملات)
 
-#### نسخة تجريبية: العمل قيد الإنجاز.
+#### Beta Version: Work in progress. (نسخة تجريبية: العمل قيد الإنجاز.)
 
 عامل التطبيق هو المكوّن الجوهري المسؤول عن إعادة تنفيذ التغييرات المنطقية المستلمة من الناشر على الجداول المحلية للمشترك.
 
@@ -1485,7 +1485,7 @@ COMMIT 841
 - 12.7.2. وضع البث (streaming = on)
 - 12.7.3. وضع عامل التطبيق المتوازي (streaming = parallel)
 
-## 12.7.1. نظرة عامة على العملية (streaming = off)
+## 12.7.1. Process Overview (streaming = off) (نظرة عامة على العملية)
 
 ينفّذ عامل التطبيق على عقدة المشترك المهام الأساسية التالية:
 
@@ -1494,13 +1494,13 @@ COMMIT 841
 - **التوزيع**: يوجّه الرسائل إلى معالجاتها المعنية وفقًا لنوع الرسالة، مثل INSERT أو UPDATE أو DELETE.
 - **اكتشاف التعارضات**: يحدّد التعارضات التشغيلية، مثل محاولة تحديث صف غير موجود. وافتراضيًا، يبلّغ العامل عن هذه التعارضات ويوقف النسخ المتماثل لمنع التباعد.
 
-### 12.7.1.1. ترشيح الأصل وتتبّع LSN
+### 12.7.1.1. Origin Filtering and LSN Tracking (ترشيح الأصل وتتبّع LSN)
 
 كما نوقش في القسم 12.1.4، يعتمد قرار تطبيق المعاملة على المعلمة *origin* ووجود *origin_id*.
 
 وفي التنفيذ الحالي، إذا كانت *origin* = *’none’* مضبوطة وكان *origin_id* أكبر من صفر، يُجهض عامل التطبيق إعادة التنفيذ؛ وإلا يواصل العامل.
 
-### 12.7.1.2. توزيع الرسائل وتدفق إعادة التنفيذ
+### 12.7.1.2. Message Dispatching and Replay Flow (توزيع الرسائل وتدفق إعادة التنفيذ)
 
 عند استقبال تدفق من رسائل فكّ الترميز المنطقي، يعالجها عامل التطبيق بالتسلسل وفقًا لنوعها. تأمّل سيناريو يُدرَج فيه صف واحد في tbl_a على الناشر:
 
@@ -1526,13 +1526,13 @@ COMMIT 841
 
 وكما ذُكر في القسم 12.4.3، تتضمن عمليات UPDATE وDELETE خطوة إضافية: يجب على عامل التطبيق تنفيذ عمليات بحث مباشرة عن الصفوف &mdash; باستخدام مسوح الفهارس أو المسوح التسلسلية عبر دوال مثل [RelationFindReplTupleByIndex](https://github.com/postgres/postgres/blob/3b28dad70e2fa57a973697d51242c284d475c7df/src/backend/executor/execReplication.c%23L182) &mdash; لتحديد البيانات الهدف بشكل فريد وتعديلها قبل تطبيق التغيير.
 
-### 12.7.1.3. تحسين REPLICA IDENTITY FULL
+### 12.7.1.3. Optimization for REPLICA IDENTITY FULL (تحسين REPLICA IDENTITY FULL)
 
 في الإصدار 15 أو أقدم، كانت الجداول المضبوطة على *REPLICA IDENTITY FULL* تتطلب مسحًا تسلسليًا لتحديد الصف الهدف لعمليات UPDATE أو DELETE، ما أدى إلى كلفة أداء كبيرة في الجداول الكبيرة.
 
 وابتداءً من الإصدار 16، يمكن لعامل التطبيق الاستفادة من الفهارس الموجودة لتحديد الصفوف حتى في ظل *REPLICA IDENTITY FULL*. وتحدّد الدالة [FindLogicalRepLocalIndex()](https://github.com/postgres/postgres/blob/32770ea03247bc42b38ccc53b84711e0c13d1498/src/backend/replication/logical/relation.c#L868) فهارس B-tree غير جزئية مناسبة يمكنها تحديد الصف بشكل فريد، ما يقلّل كثيرًا من الاعتماد على المسوح التسلسلية المكلفة.
 
-## 12.7.2. وضع البث (streaming = on)
+## 12.7.2. Streaming Mode (streaming = on) (وضع البث)
 
 عندما تُضبط المعلمة *streaming* على *on*، يستقبل عامل التطبيق معاملات جارية من الناشر على شكل مقاطع متعددة قبل الالتزام النهائي.
 
@@ -1540,7 +1540,7 @@ COMMIT 841
 
 ![](/images/postgres-internals/pgsql12-fig-12-28.webp)
 
-#### الشكل 12.28. عملية إعادة تنفيذ التغييرات المنطقية عند تفعيل streaming.
+#### Figure 12.28. Replay process of logical changes when streaming is 'on'. (الشكل 12.28. عملية إعادة تنفيذ التغييرات المنطقية عند تفعيل streaming.)
 
 وتسلسل المعالجة الموضّح في الشكل 12.28 كما يلي:
 
@@ -1551,7 +1551,7 @@ COMMIT 841
 
 وخلاصة القول، يعالج عامل التطبيق الرسائل القياسية فورًا بينما يخزّن مقاطع البث في مخزن مؤقت حتى تُطلق رسالة الالتزام إعادة تنفيذ المعاملة بأكملها.
 
-### 12.7.2.1. ضغط الذاكرة والانسكاب إلى القرص
+### 12.7.2.1. Memory Pressure and Spilling to Disk (ضغط الذاكرة والانسكاب إلى القرص)
 
 تحكم المعلمة [logical_decoding_work_mem](https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-LOGICAL-DECODING-WORK-MEM) الذاكرة المخصّصة لتخزين التغييرات المبثوثة مؤقتًا. وإذا تجاوز حجم التغييرات المتراكمة هذا الحد، يسكب عامل التطبيق البيانات إلى ملفات مؤقتة.
 
@@ -1569,7 +1569,7 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 
 وبمجرد أن تلتزم المعاملة أو تُلغى، يحذف PostgreSQL هذه الملفات المؤقتة تلقائيًا.
 
-## 12.7.3. وضع عامل التطبيق المتوازي (streaming = parallel)
+## 12.7.3. Parallel Apply Worker Mode (streaming = parallel) (وضع عامل التطبيق المتوازي)
 
 أُدخل **التطبيق المتوازي** في الإصدار 16، ويعزّز أداء النسخ المتماثل المنطقي بالسماح بإعادة تنفيذ معاملات متعددة بالتوازي على المشترك. وخلافًا لوضع `streaming = 'on'` القياسي الذي يخزّن التغييرات المبثوثة مؤقتًا حتى وصول الالتزام، يتيح التطبيق المتوازي للعمال المعيّنين البدء بإعادة تنفيذ التغييرات فور استلامها.
 
@@ -1586,13 +1586,13 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 
 وتوضّح الأقسام التالية نظرة عامة على معالجة عمال التطبيق المتوازيين باستخدام عدة سيناريوهات.
 
-### 12.7.3.1. تسلسل إعادة التنفيذ في الوضع المتوازي
+### 12.7.3.1. Replay Sequence in Parallel Mode (تسلسل إعادة التنفيذ في الوضع المتوازي)
 
 تأمّل أبسط سيناريو: معاملتان، txid 845 وtxid 846، وكلتاهما معاملة كبيرة تُدرج صفوفًا كثيرة في الجدولين tbl_a وtbl_b على الترتيب. انظر الشكل 12.29.
 
 ![](/images/postgres-internals/pgsql12-fig-12-29.webp)
 
-#### الشكل 12.29. تسلسل إعادة تنفيذ المعاملات في وضع التطبيق المتوازي.
+#### Figure 12.29. Transaction replay sequence in parallel apply mode. (الشكل 12.29. تسلسل إعادة تنفيذ المعاملات في وضع التطبيق المتوازي.)
 
 وكما هو موضّح في الشكل 12.29، يجري تدفق المعالجة كما يلي:
 
@@ -1611,7 +1611,7 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 - إذا لم يكن أي عامل معيّنًا وكان عدد عمال التطبيق المتوازيين النشطين دون حدّ [max_parallel_apply_workers_per_subscription](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-MAX-PARALLEL-APPLY-WORKERS-PER-SUBSCRIPTION)، يطلق عامل التطبيق القائد عاملًا جديدًا ويفوّض المعاملة إليه.
 - **آلية الرجوع الاحتياطي**: إذا بلغ حدّ عمال التطبيق المتوازيين، يعود عامل التطبيق القائد إلى سلوك *streaming = ‘on’*، فيراكم المقاطع الواردة في الذاكرة أو على القرص حتى تصل رسالة الالتزام.
 
-### 12.7.3.2. تجنّب الأعطال الناتجة عن تبعيات المعاملات
+### 12.7.3.2. Avoiding Failures Due to Transaction Dependencies (تجنّب الأعطال الناتجة عن تبعيات المعاملات)
 
 يشرح هذا القسم الفرعي سبب توقف عامل التطبيق القائد عن قراءة التغييرات الإضافية وتطبيقها أثناء إنهاء التزام معاملة جارية.
 
@@ -1625,7 +1625,7 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 
 ![](/images/postgres-internals/pgsql12-fig-12-30.webp)
 
-#### الشكل 12.30. توقف عامل التطبيق القائد للحفاظ على ترتيب المعاملات.
+#### Figure 12.30. Leader apply worker pausing to preserve transaction order. (الشكل 12.30. توقف عامل التطبيق القائد للحفاظ على ترتيب المعاملات.)
 
 على الناشر، تُدرج txid 851 صفوفًا وتلتزم؛ وعندها فقط تحدّث txid 852 تلك الصفوف في tbl_a.
 
@@ -1639,9 +1639,9 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 
 وبتوقّف استقبال الرسائل من لحظة استلام رسالة الالتزام حتى إنهاء الالتزام المحلي، يمنع عامل التطبيق القائد التنفيذ خارج الترتيب ويحافظ على تسلسل المعاملات المنشأ على الناشر.
 
-# 12.8. الآلية الداخلية لإعادة التشغيل واستعادة الانهيار
+# 12.8. Internal Mechanism of Restart and Crash Recovery (الآلية الداخلية لإعادة التشغيل واستعادة الانهيار)
 
-#### نسخة تجريبية: العمل قيد الإنجاز.
+#### Beta Version: Work in progress. (نسخة تجريبية: العمل قيد الإنجاز.)
 
 يقدّم هذا القسم نظرة عامة على إدارة بيانات التسجيل المسبق للكتابة (WAL) في النسخ المتماثل المنطقي. وبناءً على هذه الأساسيات، يفصّل بعد ذلك تسلسلات إعادة تشغيل المشترك واستعادة الانهيار.
 
@@ -1651,7 +1651,7 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 - 12.8.2. تسلسل إعادة التشغيل
 - 12.8.3. تسلسل الاستعادة
 
-## 12.8.1. إدارة بيانات WAL
+## 12.8.1. WAL Data Management (إدارة بيانات WAL)
 
 تُدار تقدّم النسخ المتماثل استنادًا إلى رقم تسلسل السجل (LSN) لبيانات WAL.
 
@@ -1659,16 +1659,16 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 
 وفي تنفيذ PostgreSQL، يتحمّل المشترك مسؤولية هذا الربط. فبينما يستخدم الناشر دائمًا معرّفات LSN الخاصة به، يحتفظ المشترك بسجل للتقابل بين معرّفات LSN المحلية لديه ومعرّفات LSN البعيدة المستلمة من الناشر.
 
-### 12.8.1.1. آليات إدارة LSN لدى الناشر والمشترك
+### 12.8.1.1. LSN Management Mechanisms for Publisher and Subscriber (آليات إدارة LSN لدى الناشر والمشترك)
 
-#### الناشر
+#### Publisher (الناشر)
 
 يدير الناشر *confirmed_flush_lsn* داخل فتحة النسخ الخاصة به:
 
 - **confirmed_flush_lsn**: هو LSN الذي أكّد مستهلك الفتحة المنطقية استلام البيانات حتى عنده. ولم تعد المعاملات الملتزمة قبل هذا LSN متاحة للنسخ المتماثل.
 - **التخزين**: تُحفظ معلومات فتحة النسخ في الذاكرة وتُثبَّت عادةً في وسيط التخزين عند كل نقطة تفتيش.
 
-#### المشترك
+#### Subscriber (المشترك)
 
 وكما ذُكر في القسم 12.7.1.2، تتضمن سجلات WAL المتولّدة عن عبارات COMMIT (وABORT) على المشترك بيانات وصفية من الناشر: *origin_id*، وLSN الالتزام على الناشر (*final_lsn*)، و*commit_timestamp*.
 
@@ -1682,17 +1682,17 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 
 **ملاحظة حول السلامة عند الانهيار**: إذا انهار المشترك على نحو غير متوقع، فقد يُفقد أحدث ربط في ملف `replorigin_checkpoint`. ومع ذلك، يعيد النظام تلقائيًا بناء أحدث ربط خلال عملية الاستعادة اللاحقة. وتُوصف التفاصيل في القسم 12.8.3.
 
-### 12.8.1.2. تدفق بيانات LSN في التسلسل الطبيعي
+### 12.8.1.2. LSN Data Flow in a Normal Sequence (تدفق بيانات LSN في التسلسل الطبيعي)
 
 يوضّح المثال التالي كيفية إدارة معرّفات LSN عندما ينفّذ الناشر أمر INSERT (انظر الشكل 12.31).
 
 ![مع أن هذا الشكل يوضّح origin_id وorigin_lsn داخل سجل WAL الخاص بالالتزام المكتوب بواسطة المشترك، فإن البنية الدقيقة كما يلي: في سجل WAL الخاص بالالتزام (أو الإلغاء)، يُضمَّن origin_id في جزء الترويسة، بينما يُلحق origin_commit_lsn (أو origin_abort_lsn) وorigin_commit_timestamp (أو origin_abort_timestamp) بالقسم الموسَّع.](/images/postgres-internals/pgsql12-fig-12-31.webp)
 
-#### الشكل 12.31. تدفق ربط LSN خلال معاملة عادية.
+#### Figure 12.31. LSN Mapping Flow during a Normal Transaction. (الشكل 12.31. تدفق ربط LSN خلال معاملة عادية.)
 
 مع أن هذا الشكل يوضّح origin_id وorigin_lsn داخل سجل WAL الخاص بالالتزام المكتوب بواسطة المشترك، فإن البنية الدقيقة كما يلي: في سجل WAL الخاص بالالتزام (أو الإلغاء)، يُضمَّن origin_id في جزء الترويسة، بينما يُلحق origin_commit_lsn (أو origin_abort_lsn) وorigin_commit_timestamp (أو origin_abort_timestamp) بالقسم الموسَّع.
 
-#### الشكل 12.31 [1]
+#### Figure 12.31 [1] (الشكل 12.31 [1])
 
 يعكس *confirmed_flush_lsn* لفتحة النسخ القيمة $\text{LSN}^{P}\_{0}$، مؤكّدًا أن المشترك قد طبّق ودفع تغييرات المعاملة السابقة بنجاح.
 
@@ -1703,7 +1703,7 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 - **B (البدء)**: *final_lsn* = $\text{LSN}^{P}\_{1}$
 - **C (الالتزام)**: *commit_lsn* = $\text{LSN}^{P}\_{1}$، *end_lsn* = $\text{LSN}^{P}\_{2}$
 
-#### الشكل 12.31 [2]
+#### Figure 12.31 [2] (الشكل 12.31 [2])
 
 تحتوي ذاكرة المشترك في البداية على *local_lsn* = $\text{LSN}^{S}\_{0}$ و*remote_lsn* = $\text{LSN}^{P}\_{0}$، بما يتسق مع ملف “replorigin_checkpoint”.
 
@@ -1711,7 +1711,7 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 
 لاحظ أن ملف *replorigin_checkpoint* يبقى دون تغيير حتى نقطة التفتيش التالية.
 
-#### الشكل 12.31 [3]
+#### Figure 12.31 [3] (الشكل 12.31 [3])
 
 عند اكتمال المعاملة، يرسل المشترك إشعار ACK يحتوي على *write_lsn* و*flush_lsn* و*apply_lsn*.
 
@@ -1719,13 +1719,13 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 
 ثم يحدّث الناشر *confirmed_flush_lsn* لفتحة نسخه إلى $\text{LSN}^{P}\_{1}$ استنادًا إلى هذا الإشعار.
 
-## 12.8.2. تسلسل إعادة التشغيل
+## 12.8.2. Restart Sequence (تسلسل إعادة التشغيل)
 
 بمجرد إعداد النسخ المتماثل المنطقي، يبدأ الناشر والمشترك عملية النسخ المتماثل. وإذا توقفت العملية &mdash; مثلًا بسبب إعادة تشغيل أي من الطرفين &mdash; فإنها تستأنف تلقائيًا. انظر الشكل 12.32.
 
 ![](/images/postgres-internals/pgsql12-fig-12-32.webp)
 
-#### الشكل 12.32. تسلسل إعادة تشغيل النسخ المتماثل المنطقي.
+#### Figure 12.32. Logical Replication Restart Sequence. (الشكل 12.32. تسلسل إعادة تشغيل النسخ المتماثل المنطقي.)
 
 - (1) **قراءة نقطة التفتيش**: يقرأ المشترك ملف “replorigin_checkpoint” لتهيئة *local_lsn* و*remote_lsn*.
 - (2) **إطلاق العامل**: يبدأ مُشغّل النسخ المتماثل المنطقي عامل تطبيق.
@@ -1735,7 +1735,7 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 - (6) **التفاوض على LSN**: يتفاوض عامل التطبيق وwalsender على نقطة البداية باستخدام *remote_lsn*. فيرسل المشترك *remote_lsn*، ويبدأ walsender فكّ ترميز WAL من ذلك الموضع على جانب الناشر.
 - (7) **استئناف النسخ المتماثل**: تستأنف العملية من LSN المحدد.
 
-## 12.8.3. تسلسل الاستعادة
+## 12.8.3. Recovery Sequence (تسلسل الاستعادة)
 
 يصف تسلسل الاستعادة العملية التي تلي انهيار المشترك.
 
@@ -1743,13 +1743,13 @@ base/pgsql_tmp/pgsql_tmp2212.0.fileset/16403-767.changes
 
 ![](/images/postgres-internals/pgsql12-fig-12-33.webp)
 
-#### الشكل 12.33. تسلسل استعادة النسخ المتماثل المنطقي.
+#### Figure 12.33. Logical Replication Recovery Sequence. (الشكل 12.33. تسلسل استعادة النسخ المتماثل المنطقي.)
 
-#### [1] مسح قطع WAL
+#### [1] Scanning WAL Segments ([1] مسح قطع WAL)
 
 أثناء استعادة الانهيار القياسية (راجع القسم 9.8)، يمسح النظام قطع WAL ويستخرج *origin_id* و*origin_lsn* من سجلات الالتزام الصادرة عن الناشر.
 
-#### [2] استعادة حالة الأصل
+#### [2] Restoring origin status ([2] استعادة حالة الأصل)
 
 بعد اكتمال الاستعادة، يستعيد النظام أحدث *origin_lsn* (نقطة الالتزام على الناشر) وLSN الالتزام المقابل له على المشترك إلى الذاكرة كـ*remote_lsn* و*local_lsn* على الترتيب. ويُستعاد ملف “replorigin_checkpoint” أيضًا.
 

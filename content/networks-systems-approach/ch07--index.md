@@ -4,7 +4,7 @@ lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# 7: End-to-End Data (البيانات بين الطرفين)
+# 7: End-to-End Data (الفصل 7: البيانات بين الطرفين)
 
 **Larry Peterson and Bruce Davie**
 

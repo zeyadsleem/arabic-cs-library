@@ -27,8 +27,12 @@ pnpm install --frozen-lockfile
 echo "==> npm run content (the full content build)"
 npm run content
 
-echo "==> staging src/lib/generated and content"
-git add -A src/lib/generated content
+echo "==> staging src/lib/generated, content and content-src"
+# content-src holds the authored side of every generated course. Staging only
+# content/ and the artifacts leaves the translations behind, CI rebuilds the
+# pages from unconverted sources, and the artifact check fails on a commit that
+# looked complete locally.
+git add -A src/lib/generated content content-src
 
 echo "==> heading gate (fatal for the courses this push touches)"
 # The library still carries unswept courses, so the library total is reported,
@@ -82,6 +86,22 @@ done
 echo
 echo "==> staged by this script:"
 git diff --cached --name-status
+
+echo
+echo "==> courses in this push:"
+staged_courses="$(git diff --cached --name-only | sed -n 's#^\(content\|content-src\)/\([^/]*\)/.*#\2#p' | sed 's/-translations$//' | sort -u)"
+for course in $staged_courses; do
+  if [ -f "scripts/build-$course.mjs" ]; then
+    echo "    $course (generated)"
+    # A generated course is committed as its sources and its built pages together.
+    if git diff --cached --name-only | grep -q "^content/$course/" \
+      && ! git diff --cached --name-only | grep -q "^content-src/\($course\|$course-translations\)/"; then
+      echo "      WARNING: its built pages are staged but no content-src change is: CI rebuilds from the sources and the pages will not match"
+    fi
+  else
+    echo "    $course"
+  fi
+done
 
 echo
 echo "==> still modified but not staged (yours to judge):"
