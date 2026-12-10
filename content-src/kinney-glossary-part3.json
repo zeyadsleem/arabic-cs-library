@@ -124,6 +124,11 @@
       "firstPage": "react-performance--image-and-asset-optimization"
     },
     {
+      "en": "assertion function",
+      "ar": "دالة التأكيد",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
       "en": "assets",
       "ar": "أصولك",
       "firstPage": "react-performance--index"
@@ -529,6 +534,11 @@
       "firstPage": "python-ai--attention-mechanism"
     },
     {
+      "en": "control flow analysis",
+      "ar": "تحليل تدفّق التحكم",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
       "en": "control methods",
       "ar": "أساليب التحكّم",
       "firstPage": "python-ai--image-to-image"
@@ -754,6 +764,11 @@
       "firstPage": "python-ai--image-to-image"
     },
     {
+      "en": "discriminated union",
+      "ar": "الاتحاد المميّز",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
       "en": "discriminated unions",
       "ar": "الاتحادات المتمايزة",
       "firstPage": "react-performance--useactionstate-performance"
@@ -829,6 +844,11 @@
       "firstPage": "python-ai--attention-mechanism"
     },
     {
+      "en": "emit",
+      "ar": "الإخراج",
+      "firstPage": "react-typescript--tsconfig-deep-dive-react"
+    },
+    {
       "en": "encoder models",
       "ar": "نماذج المشفّرات",
       "firstPage": "python-ai--attention-mechanism"
@@ -892,6 +912,11 @@
       "en": "excessive garbage collection",
       "ar": "جمع نفايات مفرط",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "exhaustiveness",
+      "ar": "الشمول",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
       "en": "expensive computation",
@@ -1309,6 +1334,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "linting",
+      "ar": "الفحص الساكن",
+      "firstPage": "react-typescript--setting-up-linting-and-formatting"
+    },
+    {
       "en": "local storage",
       "ar": "التخزين المحلي",
       "firstPage": "react-performance--derived-vs-stored-state"
@@ -1484,6 +1514,11 @@
       "firstPage": "python-ai--dreambooth"
     },
     {
+      "en": "module resolution",
+      "ar": "حلّ الوحدات",
+      "firstPage": "react-typescript--module-resolution-and-paths"
+    },
+    {
       "en": "monolithic component",
       "ar": "مكوّن متجانس ضخم",
       "firstPage": "react-performance--component-granularity-splitting"
@@ -1647,6 +1682,11 @@
       "en": "patch",
       "ar": "رقعة",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "path alias",
+      "ar": "مسار الاختصار",
+      "firstPage": "react-typescript--module-resolution-and-paths"
     },
     {
       "en": "pending updates",
@@ -2294,6 +2334,11 @@
       "firstPage": "python-ai--image-to-image"
     },
     {
+      "en": "strictness",
+      "ar": "الصرامة",
+      "firstPage": "react-typescript--strictness-options-for-react"
+    },
+    {
       "en": "style",
       "ar": "الأسلوب",
       "firstPage": "python-ai--image-generation"
@@ -2527,6 +2572,26 @@
       "en": "truncation",
       "ar": "البتر",
       "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "truthiness",
+      "ar": "الصحّة",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
+      "en": "tsconfig",
+      "ar": "ملف ضبط TypeScript",
+      "firstPage": "react-typescript--tsconfig-deep-dive-react"
+    },
+    {
+      "en": "type guard",
+      "ar": "حارس الأنواع",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
+      "en": "type narrowing",
+      "ar": "تضييق الأنواع",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
       "en": "unconditional predictions",
