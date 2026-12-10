@@ -1,0 +1,9 @@
+const e="frontend-architecture",t="implementing",n="التنفيذ",i="index",r="مقدمة وحدة التنفيذ",p=[{depth:2,id:"transcript",text:"التفريغ النصي"}],d=`<p>الدرس 27 من 38 · التنفيذ · 1 دقيقة و12 ثانية</p>
+<div class="lecture-video"><iframe src="https://player.vimeo.com/video/1006843933?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" title="مقدمة وحدة التنفيذ — الفيديو الأصلي" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<p>الفيديو الأصلي باللغة الإنجليزية. إذا تعذّر تشغيله هنا، <a href="https://frontendatscale.com/courses/frontend-architecture/implementing/module-introduction/" target="_blank" rel="noopener noreferrer">شاهده على موقع المؤلف</a>. التفريغ النصي العربي الكامل أدناه.</p>
+   <h2 id="transcript">التفريغ النصي</h2>
+<p><bdi dir="ltr">[00:03]</bdi> مرحبًا يا أصدقاء، أهلًا بكم في وحدة التنفيذ من الكورس، حيث سنتّسخ أيدينا أخيرًا ونكتب بعض الشيفرة. لكننا لن ننفّذ كل شيء، فـ FullSnack تطبيق كبير إلى حد ما وسيستغرق وقتًا طويلًا جدًا. سنرى من الشيفرة ما يكفي لترى كيف تترجم كل المفاهيم التي تحدثنا عنها في الفيديوهات الماضية إلى شيفرة.</p>
+<p><bdi dir="ltr">[00:26]</bdi> سنبدأ بأخذ الوحدات التي عرّفناها في القسم السابق وننفّذها في قاعدة الشيفرة، ثم نبدأ بتقسيم تلك الوحدات إلى مكونات. وسنرى تسلسلًا هرميًا بسيطًا جدًا للمكونات لنحافظ على تنظيم تلك المكونات في قاعدة الشيفرة أيضًا.</p>
+<p><bdi dir="ltr">[00:44]</bdi> وسنرى كيف نستطيع تنفيذ كيانات نظامنا في نماذج أو أنواع أو مجرد تراكيب شيفرة مختلفة في قاعدة الشيفرة. وللختام سنتحدث عن كيفية تنفيذ بعض القيود والضوابط لحماية المعمارية مع نمو قاعدة الشيفرة بمرور الوقت ومساهمة مزيد من الناس فيها.</p>
+<p><bdi dir="ltr">[01:04]</bdi> أنا متحمّس جدًا لهذه الوحدة، فهي على الأرجح وحدتي المفضّلة في الكورس، فأرجو أن تكونوا متحمّسين كذلك، وأراكم في الفيديو التالي.</p>   
+`,l={book:e,chapter:t,chapterTitle:n,slug:i,title:r,headings:p,html:d};export{e as book,t as chapter,n as chapterTitle,l as default,p as headings,d as html,i as slug,r as title};

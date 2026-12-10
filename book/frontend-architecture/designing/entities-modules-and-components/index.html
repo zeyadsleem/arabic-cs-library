@@ -29,26 +29,26 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.PUMkhyif.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BcU0fNT6.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.8S3oO3sw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgURbktq.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CymHbB46.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BbMKkCAZ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CtOPPyZU.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.BBLrWmkA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CdkVzf3q.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.B4R6aEtd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/qYiRIowc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7Oo21R1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/6n_ogjN5.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BPzMiziw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DLemjBkI.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DwwRHeIA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/onNXKMx9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DM59Obvu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CmQZkaqY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CQLXbBFj.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
@@ -65,21 +65,21 @@
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/slides/3.2%20Entities%2C%20Modules%2C%20and%20Components.pdf" target="_blank" rel="noopener noreferrer">شرائح الفيديو</a></li>
 </ul>
 <h2 id="transcript">التفريغ النصي</h2>
-<p><bdi dir="ltr">[00:03]</bdi> خلال بقية الدورة، سنتحدث عن هذه المفاهيم الثلاثة كثيرًا. لذلك فكرت في تسجيل فيديو قصير جدًا للحديث عما أعنيه بهم.</p>
-<p><bdi dir="ltr">[00:17]</bdi> أولا وقبل كل شيء، لدينا الكيانات والكيانات. وهي تمثل نوعًا من اللبنات الأساسية لمجالنا. في حالة FullSnack، على سبيل المثال، في حالة مجال مشكلة FullSnack، قد يكون لدينا كيان مطعم. قد يكون لدينا أيضًا كيان عميل. قد يكون لدينا أيضًا كيان سلع غذائية أو كيان عربة تسوق. وهذه الكيانات، لديهم أيضا سمات عادة داخلها. لذلك قد يكون للمطعم اسم وعنوان، وقد يكون له شعار، على سبيل المثال، ولديه عمليات وعلاقات مع كيانات أخرى أيضًا.</p>
-<p><bdi dir="ltr">[00:49]</bdi> الآن، الكيانات هي مفهوم تجريدي. إنهم موجودون فقط في رؤوسنا. لذلك يمكننا أن نرسم مخططا. قد نرسم مربعًا يقول إن هذا هو كياننا. ولكن مرة أخرى، فإنه يظهر مربع في الرسم البياني وأنه لا وجود لها في الحياة الحقيقية. ولكن عندما نبدأ فعليًا في تنفيذ التطبيق، سنرى كيف يمكننا تمثيل هذا الكيان في قطعة شفرة ملموسة فعلية.</p>
-<p><bdi dir="ltr">[01:13]</bdi> بعض الطرق الأكثر شيوعًا التي يمكننا من خلالها تمثيل الكيانات في نظامنا هي أن ترى هذا النموذج في حالة إطار MVC، على سبيل المثال، قد يكون لدينا نموذج ربما يجلب بعض البيانات من واجهة برمجة التطبيقات، ويحلل البيانات بطريقة أو بأخرى ولديه بعض العمليات المخصصة التي ترتبط جميعها بالمطاعم. طريقة أخرى لتمثيل الكيانات كشيفرة هي، على سبيل المثال، استخدام فئة أو واجهة أو نوع. في حالة TypeScript حيث عندما يكون لدينا نوع مطعم يحتوي على جميع سماته وعملياته وقد نراه أيضًا يمثله كخدمة في حالة React، على سبيل المثال، طرق شائعة لاستخدام خطاف مخصص قد يكون تحت غطاء محرك السيارة يجلب البيانات باستخدام استعلام React أو شيء من هذا القبيل، وربما تحديد بعض الوظائف لعمليات المطاعم.</p>
-<p><bdi dir="ltr">[02:01]</bdi> ثم لدينا الوحدات. وكما تمثّل الكيانات اللبنات الأساسية للمجال، تمثّل الوحدات اللبنات الأساسية للتطبيق. عندما نبدأ تقسيم التطبيق، وهو ما سنفعله مع FullSnack قريبًا، ستكون الوحدات هي المستوى الأول من التقسيم. فقد تكون لدينا وحدة للمطاعم، ووحدة للعملاء، وهكذا. أحيانًا توجد علاقة واحد إلى واحد بين كيان ووحدة، لكن ذلك ليس دائمًا؛ فهي ليست قاعدة صارمة يجب اتباعها.</p>
-<p><bdi dir="ltr">[02:37]</bdi> مرة أخرى، وهذا هو أيضا مفهوم مجردة ومجردة. الوحدة نفسها. ولكن بشكل ملموس قد نراها ممثلة كمجلد في، في قاعدة الشيفرة لدينا أو كطريق أو صفحة، اعتمادا على الإطار الذي نستخدمه.</p>
-<p><bdi dir="ltr">[02:50]</bdi> وأخيرًا، لدينا مكونات لا تحتوي حقًا على تمثيل مجرد. لذلك نراها عادة في الشيفرة كطريقة عرض، في حالة إطار MVC مثل Backbone أو شيء من هذا القبيل، أو مكون واجهة مستخدم. في حالة وجود إطار قاعدة مكون أكثر حداثة مثل React أو Svelt أو View.</p>
-<p><bdi dir="ltr">[03:08]</bdi> لذا في هذه الوحدة، في مرحلة التصميم، سنركز أكثر على المفاهيم المجردة. لذلك عندما نشير إلى الكيانات والوحدات، فإننا نتحدث عن المفاهيم وليس عن التنفيذ الملموس. هذه هي تلك التي سنراها. تخيل الرقم ثلاثة ثم تخيل الرقم أربعة. عندما نتحدث بالفعل عن التنفيذ، سنتحدث عن كل هذه المفاهيم من وجهة نظر تنفيذ ملموسة. لذلك كنا في الواقع ذاهبون لنرى كيف تبدو في الواقع في الشيفرة.</p>   
+<p><bdi dir="ltr">[00:03]</bdi> في بقية الكورس سنتحدث كثيرًا عن هذه المفاهيم الثلاثة، ففكّرت أن أسجّل فيديو قصيرًا جدًا أوضّح فيه ما أعنيه بها.</p>
+<p><bdi dir="ltr">[00:17]</bdi> أولًا لدينا الكيانات، وهي تُمثّل الوحدات البنائية الرئيسية لمجالنا. فمثلًا في حالة FullSnack، في مجال مشكلة FullSnack، قد يكون لدينا كيان المطعم، وقد يكون لدينا كيان العميل، وقد يكون لدينا كيان صنف الطعام أو كيان سلة الشراء. وهذه الكيانات لها عادةً سمات بداخلها: فالمطعم قد يكون له اسم وعنوان وشعار مثلًا، وله عمليات وعلاقات مع كيانات أخرى كذلك.</p>
+<p><bdi dir="ltr">[00:49]</bdi> والكيانات مفهوم مجرّد، فهي لا توجد إلا في أذهاننا. فقد نرسم مخططًا، وقد نرسم صندوقًا يقول إن هذا كياننا، لكنه في النهاية صندوق في مخطط ولا وجود له في الواقع. أما حين نبدأ فعليًا في تنفيذ التطبيق فسنرى كيف نُمثّل هذا الكيان في قطعة شيفرة ملموسة.</p>
+<p><bdi dir="ltr">[01:13]</bdi> ومن أكثر الطرق شيوعًا لتمثيل الكيانات في نظامنا: النموذج (model) في حالة إطار MVC مثلًا، فقد يكون لدينا نموذج يجلب بيانات من واجهة برمجة ويحلّلها بطريقة ما وله بعض العمليات المخصصة المرتبطة بالمطاعم. وطريقة أخرى لتمثيل الكيانات في الشيفرة هي استخدام فئة أو واجهة أو نوع، كما في حالة TypeScript حيث يكون لدينا نوع للمطعم فيه كل سماته وعملياته. وقد نراها أيضًا ممثّلة كخدمة، كما في حالة React مثلًا، حيث من الشائع استخدام خطاف مخصص يجلب البيانات داخليًا باستخدام React Query أو ما شابه، وقد يعرّف بعض الدوال لعمليات المطاعم.</p>
+<p><bdi dir="ltr">[02:01]</bdi> ثم لدينا الوحدات، وكما أن الكيانات هي الوحدات البنائية لمجالنا فالوحدات هي الوحدات البنائية لتطبيقنا. وحين نبدأ تقسيم التطبيق، وسنرى كيف نفعل ذلك في FullSnack قريبًا، سيكون المستوى الأول من التقسيم هو الوحدات: سنبدأ بتقسيم التطبيقات إلى وحدات أولًا. فقد يكون لدينا وحدة المطعم، ووحدة العميل وهكذا. وأحيانًا تكون هناك علاقة واحد لواحد بين الكيان والوحدة، لكن الأمر ليس دائمًا كذلك، فهذه ليست قاعدة صارمة علينا اتباعها.</p>
+<p><bdi dir="ltr">[02:37]</bdi> وهذا أيضًا مفهوم مجرّد، أي الوحدة نفسها. لكننا قد نراها على المستوى الملموس ممثّلة بمجلد في قاعدة شيفرتنا، أو بمسار أو صفحة، حسب الإطار الذي نستخدمه.</p>
+<p><bdi dir="ltr">[02:50]</bdi> وأخيرًا لدينا المكونات، وهي ليس لها تمثيل مجرّد فعلًا. فنراها عادةً في الشيفرة كواجهة عرض (view) في حالة إطار MVC مثل Backbone أو ما شابه، أو كمكوّن واجهة مستخدم في حالة إطار حديث مبني على المكونات مثل React أو Svelte أو Vue.</p>
+<p><bdi dir="ltr">[03:08]</bdi> لذلك في هذه الوحدة، في مرحلة التصميم، سنركّز أكثر على المفاهيم المجرّدة: فحين نشير إلى الكيانات والوحدات فإننا نتحدث عن المفاهيم لا عن التنفيذ الملموس. وهذه هي التي سنراها في الوحدة الثالثة ثم في الوحدة الرابعة، حيث سنتحدث عن كل هذه المفاهيم من منظور التنفيذ الملموس، فسنرى فعلًا كيف تبدو في الشيفرة.</p>   
 <!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/frontend-architecture/designing/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title">مقدمة وحدة التصميم</span></a><!--]--> <!--[0--><a href="../../../../book/frontend-architecture/designing/domain-modeling"><span class="prev-next__label">التالي</span> <span class="prev-next__title">نمذجة المجال</span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1yt7nmc = {
+					__sveltekit_5wdu2n = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -87,8 +87,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.PUMkhyif.js"),
-						import("../../../../_app/immutable/entry/app.CtOPPyZU.js")
+						import("../../../../_app/immutable/entry/start.8S3oO3sw.js"),
+						import("../../../../_app/immutable/entry/app.BBLrWmkA.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

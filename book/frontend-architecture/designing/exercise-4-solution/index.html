@@ -29,26 +29,26 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.PUMkhyif.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BcU0fNT6.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.8S3oO3sw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BgURbktq.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CymHbB46.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BbMKkCAZ.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CtOPPyZU.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.BBLrWmkA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CdkVzf3q.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.B4R6aEtd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/qYiRIowc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7Oo21R1.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/6n_ogjN5.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BPzMiziw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DLemjBkI.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DwwRHeIA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/onNXKMx9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DM59Obvu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CmQZkaqY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CQLXbBFj.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
@@ -65,17 +65,17 @@
 <li><a href="https://github.com/Charca/frontend-architecture-workshop/blob/main/exercise-solutions/sequence-diagram-2.md" target="_blank" rel="noopener noreferrer">مخطط التسلسل (الحل)</a></li>
 </ul>
 <h2 id="transcript">التفريغ النصي</h2>
-<p><bdi dir="ltr">[00:03]</bdi> حسنًا، إليك الحل لهذا التمرين. نبدأ تسلسل مع العميل وضع النظام من خلال تطبيق الويب. ثم نرسل طلبنا إلى واجهة برمجة التطبيقات الأساسية، والتي تعطينا معرف القناة الخلفية، ونستخدم معرف القناة من الويب للتسجيل، باستخدام السجل لعملاء موقع الويب باستخدام تلك القناة.</p>
-<p><bdi dir="ltr">[00:23]</bdi> ثم نبدأ الحلقة. هذا هو نوع من المفهوم الجديد الذي اعتقدت أنك يمكن أن تتعلم كيفية استخدامه. وأنا تسمية هذه الحلقة في الوقت الحقيقي. يمكنك تسمية كل ما تريد وبشكل أساسي طالما أننا اجتماع، حيث أننا متصلون بخادم في الوقت الفعلي، فإن خادم مقبس الويب سينبعث من الأحداث في الوقت الفعلي وسيتلقى العميل تلك التحديثات في الوقت الفعلي.</p>
-<p><bdi dir="ltr">[00:46]</bdi> ثم لدي هذا المفهوم الآخر هنا هو أنه إذا كان لسبب ما فشل الاتصال، وهذا واحد، ونحن الخروج من حلقة في الوقت الحقيقي ونبدأ عملية الاستعلام الدوري الطويلة التي شبكة الإنترنت حتى يتم التحقق دوريا حالة النظام إلى أبي الأساسية وإرسال العملاء التحديثات.</p>
-<p><bdi dir="ltr">[01:04]</bdi> وهذا كل شيء. آمل أن تكون قد قدمت هذا واحد لمحاولة وآمل حقا أن مخططات تسلسل مفيدة في المشاريع المستقبلية الخاصة بك.</p>   
+<p><bdi dir="ltr">[00:03]</bdi> حسنًا، هذا حلي لهذا التمرين. نبدأ التسلسل بأن يرسل العميل طلبًا عبر تطبيق الويب، ثم نرسل طلبنا إلى واجهة البرمجة الأساسية التي تعيد إلينا معرّف القناة، ونستخدم معرّف القناة من تطبيق الويب للتسجيل، أي نسجّل عملاء الموقع باستخدام تلك القناة.</p>
+<p><bdi dir="ltr">[00:23]</bdi> ثم نبدأ الحلقة، وهذا مفهوم جديد نوعًا ما ظننت أنكم تستطيعون تعلّم استخدامه. وأسميت هذه الحلقة «لحظي»، ويمكنك تسميتها ما شئت. وجوهرها أنه ما دمنا متصلين بخادم الوقت الحقيقي، فسيُصدر خادم WebSocket أحداثًا لحظية، وسيستقبل العميل هذه التحديثات اللحظية.</p>
+<p><bdi dir="ltr">[00:46]</bdi> ثم لديّ مفهوم آخر هنا: أنه إذا فشل الاتصال لسبب ما، نخرج من حلقة الوقت الحقيقي ونبدأ عملية الاستقصاء الطويل (long polling)، حيث يتحقق تطبيق الويب دوريًا من حالة الطلب لدى واجهة البرمجة الأساسية ويرسل التحديثات إلى العملاء.</p>
+<p><bdi dir="ltr">[01:04]</bdi> وهذا كل شيء. أرجو أن تكونوا جرّبتموه، وأرجو بصدق أن تكون مخططات التسلسل مفيدة في مشاريعكم القادمة.</p>   
 <!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/frontend-architecture/designing/exercise-4-sequence-diagram"><span class="prev-next__label">السابق</span> <span class="prev-next__title">التمرين 4: مخطط التسلسل</span></a><!--]--> <!--[0--><a href="../../../../book/frontend-architecture/designing/the-design-document"><span class="prev-next__label">التالي</span> <span class="prev-next__title">وثيقة التصميم</span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_1yt7nmc = {
+					__sveltekit_5wdu2n = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -83,8 +83,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.PUMkhyif.js"),
-						import("../../../../_app/immutable/entry/app.CtOPPyZU.js")
+						import("../../../../_app/immutable/entry/start.8S3oO3sw.js"),
+						import("../../../../_app/immutable/entry/app.BBLrWmkA.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
