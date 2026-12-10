@@ -12,6 +12,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ومن المقاربات التي برزت في هذا الشأن الـ **monitor (المراقب)**. وقد وصفه بير برنك هانسن [BH73] أول مرة، ثم هذّبه توني هور [H74] لاحقًا، والفكرة التي يقوم عليها المراقب بسيطة إلى حد بعيد. لننظر إلى المراقب التخيّلي التالي المكتوب بصيغة C++:
 
+```
 monitor class account { private:
 
 int balance = 0;
@@ -19,6 +20,7 @@ int balance = 0;
 public:
 
 void deposit(int amount) { balance = balance + amount; } void withdraw(int amount) { balance = balance - amount; } };
+```
 
 الشكل D.1: صنف مراقب تخيّلي
 
@@ -30,6 +32,7 @@ void deposit(int amount) { balance = balance + amount; } void withdraw(int amoun
 
 فكيف يفعل المراقب ذلك؟ ببساطة: بقفل. فحين يحاول خيط استدعاء روتين من روتينات المراقب، فإنه يحاول ضمنًا الحصول على قفل المراقب. فإن نجح، أمكنه الدخول إلى الروتين وتنفيذ الـ code الطريقة. وإن لم ينجح، تعطّل إلى أن ينتهي الخيط الموجود داخل المراقب مما يفعله. ومن ثمّ، لو كتبنا صنفًا في C++ على النحو التالي، لأنجز الهدف نفسه بالضبط الذي ينجزه صنف المراقب أعلاه:
 
+```
 class account { private:
 
 int balance = 0; pthread_mutex_t monitor;
@@ -37,6 +40,7 @@ int balance = 0; pthread_mutex_t monitor;
 public:
 
 void deposit(int amount) { pthread_mutex_lock(&monitor); balance = balance + amount; pthread_mutex_unlock(&monitor); } void withdraw(int amount) { pthread_mutex_lock(&monitor); balance = balance - amount; pthread_mutex_unlock(&monitor); };
+```
 
 الشكل D.2: صنف C++ يتصرّف كمراقب
 
@@ -48,6 +52,7 @@ void deposit(int amount) { pthread_mutex_lock(&monitor); balance = balance + amo
 
 ## D.2 Do We Get More Than Automatic Locking? (هل نحصل على أكثر من القفل التلقائي؟)
 
+```
 monitor class BoundedBuffer { private:
 
 int buffer[MAX]; int fill, use; int fullEntries = 0; cond_t empty; cond_t full;
@@ -57,6 +62,7 @@ public:
 void produce(int element) { if (fullEntries == MAX) // line P0 wait(&empty); // line P1 buffer[fill] = element; // line P2 fill = (fill + 1) % MAX; // line P3 fullEntries++; // line P4 signal(&full); // line P5 }
 
 int consume() { if (fullEntries == 0) // line C0 wait(&full); // line C1 int tmp = buffer[use]; // line C2 use = (use + 1) % MAX; // line C3 fullEntries--; // line C4 signal(&empty); // line C5 return tmp; // line C6 } }
+```
 
 الشكل D.3: المنتج/المستهلك بالمراقبات ودلالات هور
 
@@ -94,6 +100,7 @@ int consume() { if (fullEntries == 0) // line C0 wait(&full); // line C1 int tmp
 
 لكن يا هاوستن، لدينا مشكلة. هل تراها؟ تخيّل أن مستهلكًا آخر (المستهلك 2) يستدعي الآن روتين consume()؛ سيجد مخزنًا ممتلئًا، فيستهلكه ويعود، ضابطًا fullEntries على 0 في أثناء ذلك. هل ترى المشكلة بعد؟ حسنًا، ها هي ذي. صديقنا القديم المستهلك 1 يعمل أخيرًا الآن، ويعود من wait() وهو يتوقع أن المخزن ممتلئ (C1...)؛ لكن هذا لم يعد صحيحًا للأسف، فقد تسلّل المستهلك 2 واستهلك المخزن قبل أن تسنح للمستهلك 1 فرصة استهلاكه. ومن ثمّ لا تعمل الـ code، لأنه في الفترة بين signal() من المنتج والعودة من wait() لدى المستهلك 1 تغيّر الشرط. ويوضّح هذا الخط الزمني المشكلة:
 
+```
 Producer Consumer1 Consumer2 C0 (fullEnt=0)
 
 C1 (Con1: blocked) P0 (fullEnt=0) P2 P3 P4 (fullEnt=1) P5 (Con1: ready)
@@ -103,9 +110,11 @@ C0 (fullEnt=1)
 C2 C3 C4 (fullEnt=0)
 
 C5 C6 C2 (using a buffer, fullEnt=0!)
+```
 
 الشكل D.4: لماذا لا تعمل الـ code مع دلالات هور
 
+```
 public:
 
 void produce(int element) { while (fullEntries == MAX) // line P0 (CHANGED IF->WHILE)
@@ -115,6 +124,7 @@ wait(&empty); // line P1 buffer[fill] = element; // line P2 fill = (fill + 1) % 
 int consume() { while (fullEntries == 0) // line C0 (CHANGED IF->WHILE)
 
 wait(&full); // line C1 int tmp = buffer[use]; // line C2 use = (use + 1) % MAX; // line C3 fullEntries--; // line C4 signal(&empty); // line C5 return tmp; // line C6 } }
+```
 
 الشكل D.5: المنتج/المستهلك بالمراقبات ودلالات Mesa
 
@@ -138,6 +148,7 @@ wait(&full); // line C1 int tmp = buffer[use]; // line C2 use = (use + 1) % MAX;
 
 كما ترى من الخط الزمني، يتسلّل المستهلك 2 (Con2) ويستهلك البيانات المتاحة (t=9..14) قبل المستهلك 1 (Con1)، الذي كان
 
+```
 monitor class allocator { int available; // how much memory is available?
 
 cond_t c;
@@ -147,6 +158,7 @@ void *allocate(int size) { while (size > available)
 wait(&c); available -= size; // and then do whatever the allocator should do // and return a chunk of memory }
 
 void free(void *pointer, int size) { // free up some memory available += size; signal(&c); } };
+```
 
 الشكل D.7: مخصّص الـ **memory (الذاكرة)** بسيط
 
@@ -162,9 +174,11 @@ void free(void *pointer, int size) { // free up some memory available += size; s
 
 يقترح لامبسون وريدل حلًا بسيطًا لهذه المشكلة. فبدلًا من signal() التي توقظ خيطًا منتظرًا واحدًا، يستعملان الـ **broadcast() (البثّ)** التي توقظ جميع الخيوط المنتظرة. ومن ثمّ تُوقَظ جميع الخيوط
 
+```
 monitor class Semaphore { int s; // value of the semaphore Semaphore(int value) { s = value; } void wait() { while (s <= 0)
 
 wait(); s--; } void post() { s++; signal(); } };
+```
 
 الشكل D.8: تنفيذ سيمافور بالمراقبات
 
@@ -182,6 +196,7 @@ wait(); s--; } void post() { s++; signal(); } };
 
 ## D.8 Monitors in the Real World (المراقبات في العالم الواقعي)
 
+```
 class BoundedBuffer { private: int buffer[MAX]; int fill, use; int fullEntries; pthread_mutex_t monitor; // monitor lock pthread_cond_t empty; pthread_cond_t full;
 
 public: BoundedBuffer() { use = fill = fullEntries = 0; } void produce(int element) { pthread_mutex_lock(&monitor); while (fullEntries == MAX)
@@ -191,6 +206,7 @@ pthread_cond_wait(&empty, &monitor); buffer[fill] = element; fill = (fill + 1) %
 int consume() { pthread_mutex_lock(&monitor); while (fullEntries == 0)
 
 pthread_cond_wait(&full, &monitor); int tmp = buffer[use]; use = (use + 1) % MAX; fullEntries--; pthread_cond_signal(&empty); pthread_mutex_unlock(&monitor); return tmp; } }
+```
 
 الشكل D.9: منتج/مستهلك في C++ بـ«مراقب»
 
@@ -216,7 +232,9 @@ pthread_cond_wait(&full, &monitor); int tmp = buffer[use]; use = (use + 1) % MAX
 
 ولعلاج هذه المشكلة، يمكن المرء أن يستخدم حل البثّ مرة أخرى. ففي Java يستدعي المرء notifyAll() لإيقاظ جميع الخيوط المنتظرة. وفي هذه الحالة،
 
+```
 public class SynchronizedCounter { private int c = 0; public synchronized void increment() { c++; } public synchronized void decrement() { c--; } public synchronized int value() { return c; } }
+```
 
 الشكل D.10: صنف Java بسيط بطرائق متزامنة
 
