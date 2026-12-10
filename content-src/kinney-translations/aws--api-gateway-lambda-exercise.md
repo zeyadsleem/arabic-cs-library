@@ -10,11 +10,11 @@ title: "تمرين: بناء API باستخدام API Gateway وLambda"
 >
 > إذا أردت نسخة AWS من سير عمل المسارات والتكاملات وCORS مفتوحة أثناء عملك، فأبقِ [توثيق HTTP APIs](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api.html)، و[دليل تكامل Lambda](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-develop-integrations-lambda.html)، و[دليل CORS في HTTP API](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-cors.html) قريبًا منك.
 
-## لماذا يهمّ
+## Why It Matters (لماذا يهمّ)
 
 على Vercel، إنشاء نقطة نهاية API يعني إسقاط ملف في دليل `api/`. وعلى AWS، تبني كل طبقة بنفسك: الحوسبة (Lambda)، وطبقة HTTP (API Gateway)، والتوجيه، والأذونات، وإعداد CORS. يبدو ذلك عملًا أكثر — وهو كذلك — لكن حين ينكسر شيء في الثانية صباحًا، تعرف تمامًا أين تنظر لأنك بنيت كل قطعة. هذا هو المقايضة.
 
-## مهمّتك
+## Your Task (مهمّتك)
 
 ابنِ وانشر API بنقطتَي نهاية:
 
@@ -25,7 +25,7 @@ title: "تمرين: بناء API باستخدام API Gateway وLambda"
 
 استخدم معرّف الحساب `123456789012`، والمنطقة `us-east-1`، واسم الدالة `my-frontend-app-api`، و`--output json` في كل الأوامر.
 
-## كتابة معالج Lambda
+## Write the Lambda Handler (كتابة معالج Lambda)
 
 أنشئ (أو حدّث) `lambda/src/handler.ts` بمعالج:
 
@@ -37,11 +37,11 @@ title: "تمرين: بناء API باستخدام API Gateway وLambda"
 
 ابنِ المشروع وأنشئ ملف zip الخاص بالنشر.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 ينجح `npm run build` دون أخطاء TypeScript. ويحتوي `lambda/function.zip` على المعالج المترجم.
 
-## نشر دالة Lambda
+## Deploy the Lambda Function (نشر دالة Lambda إلى AWS)
 
 إذا كانت لديك بالفعل دالة `my-frontend-app-api` من تمرين Lambda، فحدّث شفرتها. وإن لم تكن، فأنشئ دالة جديدة بدور التنفيذ من [أدوار وأذونات تنفيذ Lambda](https://stevekinney.com/courses/aws/lambda-execution-roles-and-permissions).
 
@@ -55,21 +55,21 @@ aws lambda update-function-code \
   --output json
 ```
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 استدعِ الدالة مباشرةً بحدث اختبار GET وحدث اختبار POST. فحدث GET يُرجع 200 مع العناصر. وحدث POST يُرجع 201 مع العنصر المنشأ.
 
-## إنشاء HTTP API
+## Create the HTTP API (إنشاء واجهة HTTP API)
 
 أنشئ HTTP API باسم `my-frontend-app-api` ونوع بروتوكول `HTTP`.
 
 احفظ `ApiId` من الاستجابة — ستحتاجه في كل أمر لاحق.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 يُرجع `aws apigatewayv2 get-api --api-id YOUR_API_ID --region us-east-1 --output json` واجهة API بالاسم ونوع البروتوكول الصحيحين.
 
-## إنشاء التكامل
+## Create the Integration (إنشاء التكامل)
 
 أنشئ تكامل وكيل Lambda يشير إلى دالتك:
 
@@ -79,11 +79,11 @@ aws lambda update-function-code \
 
 احفظ `IntegrationId` من الاستجابة.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 يُظهر `aws apigatewayv2 get-integrations --api-id YOUR_API_ID --region us-east-1 --output json` تكاملًا واحدًا بنوع `AWS_PROXY` وARN الدالة الصحيح.
 
-## إنشاء المسارات
+## Create the Routes (إنشاء المسارات)
 
 أنشئ مسارين:
 
@@ -92,15 +92,15 @@ aws lambda update-function-code \
 
 تذكّر: قيمة `--target` هي `integrations/{IntegrationId}`، مع بادئة `integrations/`.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 يُظهر `aws apigatewayv2 get-routes --api-id YOUR_API_ID --region us-east-1 --output json` المسارين بمفاتيح المسارات والأهداف الصحيحة.
 
-## منح الإذن
+## Grant Permission (منح إذن الاستدعاء)
 
 أضف سياسة قائمة على الموارد إلى دالة Lambda تسمح لـ API Gateway باستدعائها. استخدم `apigateway.amazonaws.com` كأصل، واضبط ARN المصدر على `arn:aws:execute-api:us-east-1:123456789012:YOUR_API_ID/*`.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 ```bash
 curl https://YOUR_API_ID.execute-api.us-east-1.amazonaws.com/items
@@ -108,7 +108,7 @@ curl https://YOUR_API_ID.execute-api.us-east-1.amazonaws.com/items
 
 تُرجع استجابة 200 بمصفوفة العناصر. وإن حصلت على خطأ 500، فإذن Lambda مفقود.
 
-## تهيئة CORS
+## Configure CORS (تهيئة إعدادات CORS)
 
 حدّث API بإعداد CORS يسمح بـ:
 
@@ -117,7 +117,7 @@ curl https://YOUR_API_ID.execute-api.us-east-1.amazonaws.com/items
 - الترويسات: `Content-Type`
 - أقصى عمر: `86400`
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 اختبر استجابة preflight:
 
@@ -131,7 +131,7 @@ curl -i -X OPTIONS \
 
 تتضمّن الاستجابة `access-control-allow-origin: http://localhost:3000` و`access-control-allow-methods` يحتوي `GET` و`POST`.
 
-## استدعاء API من React
+## Call the API from React (استدعاء API من React)
 
 أنشئ مكوّن React أدنى (أو استخدم مشروع React موجودًا) يستدعي نقطتَي النهاية:
 
@@ -161,11 +161,11 @@ async function createItem(name: string, price: number) {
 2. طلب POST يُرجع العنصر المنشأ مع `id` مولّد
 3. لا أخطاء CORS تظهر في وحدة التحكّم
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 ينجح استدعاءا `fetch` من المتصفّح. ويُظهر تبويب Network استجابات 200/201 بأجسام JSON الصحيحة. ولا أخطاء CORS في وحدة التحكّم.
 
-## ملخّص نقاط التحقّق
+## Checkpoints Summary (ملخّص نقاط التحقّق)
 
 - معالج Lambda يُبنى ويتعامل مع GET وPOST
 - دالة Lambda منشورة وقابلة للاستدعاء من CLI
@@ -177,13 +177,13 @@ async function createItem(name: string, price: number) {
 - CORS مُعدّ وطلبات preflight تنجح
 - تطبيق React يستطيع استدعاء نقطتَي النهاية دون أخطاء CORS
 
-## تشخيص الفشل
+## Failure Diagnosis (تشخيص الفشل)
 
 - **`curl` يُرجع `{"message":"Internal Server Error"}`:** تستطيع API Gateway الوصول إلى المسار، لكن إذن Lambda مفقود أو معالجك رمى استثناءً. افحص `aws lambda add-permission` وسجلات CloudWatch.
 - **`curl` يُرجع `{"message":"Not Found"}`:** المسار غير موجود، أو يشير إلى التكامل الخاطئ، أو أنشأته تحت تركيبة طريقة/مسار مختلفة.
 - **ما زال المتصفّح يُظهر أخطاء CORS رغم أن CLI يعمل:** إعدادات CORS في API Gateway لا تتضمّن أصل الواجهة الأمامية أو الطرق أو الترويسات الدقيقة التي يطلبها المتصفّح.
 
-## أهداف إضافية
+## Stretch Goals (أهداف إضافية)
 
 - **أضف مسار `GET /items/{id}`.** أنشئ مسارًا ثالثًا بمعامل مسار. حدّث معالجك ليقرأ `event.pathParameters?.id` ويُرجع عنصرًا واحدًا. اختبره بـ`curl` ومن تطبيق React.
 - **أضف معالجة أخطاء لأجسام POST غير الصالحة.** أرسل طلب POST بجسم فارغ، وجسم غير JSON، وجسم JSON يفتقد حقولًا مطلوبة. تحقّق من أن معالجك يُرجع استجابات 400 مناسبة في كل حالة.
