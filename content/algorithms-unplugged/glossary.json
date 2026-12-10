@@ -1,0 +1,35 @@
+{
+  "course": "algorithms-unplugged",
+  "source": "Algorithms Unplugged",
+  "updated": "2026-12-10",
+  "terms": [
+    {
+      "en": "array",
+      "ar": "مصفوفة",
+      "firstPage": "ch01_binary_search--index",
+      "firstSection": "1",
+      "note": "the page glosses it inline as (array): a list of numbered data elements"
+    },
+    {
+      "en": "binary search",
+      "ar": "البحث الثنائي",
+      "firstPage": "ch01_binary_search--index",
+      "firstSection": "1",
+      "note": "the page glosses it inline as (binary search)"
+    },
+    {
+      "en": "recursion",
+      "ar": "التعاود",
+      "firstPage": "ch01_binary_search--index",
+      "firstSection": "1",
+      "note": "the page defines it in words, a function defined by or calling itself, and carries no English gloss of its own"
+    },
+    {
+      "en": "sequential search",
+      "ar": "البحث التسلسلي",
+      "firstPage": "ch01_binary_search--index",
+      "firstSection": "1",
+      "note": "the page glosses it as (sequential search) and gives البحث الخطي (linear search) as the other name in the same paragraph"
+    }
+  ]
+}
