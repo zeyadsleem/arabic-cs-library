@@ -214,6 +214,12 @@
       "firstSection": "5.1"
     },
     {
+      "en": "chunk size",
+      "ar": "حجم المقطع",
+      "firstPage": "file-raid--index",
+      "firstSection": "38.4"
+    },
+    {
       "en": "coalescing",
       "ar": "الالتئام",
       "firstPage": "vm-freespace--index",
@@ -476,6 +482,12 @@
       "ar": "العدالة",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.2"
+    },
+    {
+      "en": "fault tolerance",
+      "ar": "تحمّل الأعطال",
+      "firstPage": "file-raid--index",
+      "firstSection": "38.2"
     },
     {
       "en": "fetch-and-add",
@@ -790,6 +802,12 @@
       "firstSection": "7.2"
     },
     {
+      "en": "mirroring",
+      "ar": "النسخ المعكوس",
+      "firstPage": "file-raid--index",
+      "firstSection": "38.5"
+    },
+    {
       "en": "MLFQ",
       "ar": "قائمة الانتظار متعددة المستويات",
       "firstPage": "cpu-sched-mlfq--index",
@@ -993,6 +1011,12 @@
       "ar": "الأب",
       "firstPage": "cpu-api--index",
       "firstSection": "5.1"
+    },
+    {
+      "en": "parity",
+      "ar": "التكافؤ",
+      "firstPage": "file-raid--index",
+      "firstSection": "38.6"
     },
     {
       "en": "performance",
@@ -1227,6 +1251,12 @@
       "ar": "حالة تسابق",
       "firstPage": "threads-intro--index",
       "firstSection": "26.6"
+    },
+    {
+      "en": "RAID",
+      "ar": "المصفوفة المتكرّرة من الأقراص الرخيصة",
+      "firstPage": "file-raid--index",
+      "firstSection": "38"
     },
     {
       "en": "random seed",
@@ -1545,6 +1575,12 @@
       "ar": "الجدولة بالخطوة",
       "firstPage": "cpu-sched-lottery--index",
       "firstSection": "9.6"
+    },
+    {
+      "en": "striping",
+      "ar": "التخطيط",
+      "firstPage": "file-raid--index",
+      "firstSection": "38.4"
     },
     {
       "en": "superuser",
