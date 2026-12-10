@@ -90,6 +90,8 @@ f := float64(c) * 9 / 5 + 32
 
 الثالثة: التحويل بين الأعداد قد يفقد بيانات. تحويل عدد عشري إلى صحيح يحذف الكسر ولا يقرّبه، وتحويل عدد صحيح كبير إلى نوع أصغر يقتطع البتات الزائدة. والمواصفة تحذّر من هذا صراحةً، والمترجم لا يمنعك.
 
+![لقطة من الفيديو: التعبيرات والجمل](/images/go-production/spec-expressions.png)
+
 ## المراجع
 
 - الفيديو: [The GO programming language specification](https://www.youtube.com/watch?v=DlRXQNOK4m8&t=3718s) — أقسام «Selectors and expressions» و«Type assertions and calls» و«Operators and conversions»

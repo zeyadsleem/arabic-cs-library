@@ -63,6 +63,8 @@ a, b := swap("hello", "world")
 
 وهناك صيغة أخرى: تسمية قيم الإرجاع في التوقيع، فتُهيَّأ تلقائيًا بقيمها الصفرية، ثم تكتب `return` وحدها في النهاية. الفيديو يعرضها ثم ينصح بعدم استخدامها: في دالة طويلة، من يقرأ `return` المجرّدة يضطر إلى الرجوع إلى أول الدالة ليعرف ماذا تُعيد، ثم يتتبّع القيم في كل الجسم. الأوضح أن تُعلن الأنواع في التوقيع وتكتب `return x, y` صريحة.
 
+![لقطة من الفيديو: البناء والحزم والدوال](/images/go-production/build-packages-functions.png)
+
 ## المراجع
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=2683s) — أقسام «UTF-8» و«go build» و«packages» و«functions»

@@ -52,6 +52,8 @@ func (h *Handler) Docs(c echo.Context) error {
 
 الفيديو صريح: من يعمل في Go وحدها ولم يمسّ بيئة TypeScript سيجد هذا التصميم غريبًا وغير ضروري. والفكرة ليست أن هذا هو الحل الوحيد، بل أن مشكلة التوثيق في Go حقيقية، وأن من يجدها عائقًا أمام التقدّم يستحق أن يعرف أن حلًّا عمليًا موجود، ولو جاء من خارج عالم Go.
 
+![لقطة من الفيديو: OpenAPI وتوليد التوثيق](/images/go-production/openapi.png)
+
 ## المراجع
 
 - الفيديو: [Why Learning Go Feels Slow?](https://www.youtube.com/watch?v=wqL6h5n0tq0&t=114s) — قسمَا «Introduction» و«OpenAPI and doc generation»

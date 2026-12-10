@@ -7,147 +7,174 @@ title: "المعالج الأساسي والتركيب النهائي"
 كل معالج في المشروع يكرّر الخطوات نفسها: اقرأ الجسم، وحوّله إلى بنية، وتحقّق من الحقول، ونفّذ المنطق، وأعد الاستجابة. وكتابة هذه الخطوات في كل معالج تُنتج مئات الأسطر المتشابهة. الحل في القالب هو دالة واحدة عامّة تتولاها:
 
 ```go
-func Handle[Req Validatable, Res any](
-	h *Handler,
-	fn func(ctx context.Context, req Req) (Res, error),
-	status int,
+// HandlerFunc represents a typed handler function that processes a request and returns a response
+type HandlerFunc[Req validation.Validatable, Res any] func(c echo.Context, req Req) (Res, error)
+
+// Handle wraps a handler with validation, error handling, logging, metrics, and tracing
+func Handle[Req validation.Validatable, Res any](
+\th Handler,
+\thandler HandlerFunc[Req, Res],
+\tstatus int,
+\treq Req,
 ) echo.HandlerFunc {
-	return func(c echo.Context) error {
-		var req Req
-		if err := c.Bind(&req); err != nil {
-			return httperr.BadRequest("invalid payload", err)
-		}
-		if err := ValidateStruct(&req); err != nil {
-			return httperr.BadRequest("validation failed", err)
-		}
-		res, err := fn(c.Request().Context(), req)
-		if err != nil {
-			return err
-		}
-		return c.JSON(status, res)
-	}
+\treturn func(c echo.Context) error {
+\t\treturn handleRequest(c, req, func(c echo.Context, req Req) (interface{}, error) {
+\t\t\treturn handler(c, req)
+\t\t}, JSONResponseHandler{status: status})
+\t}
 }
 ```
 
-المعامل `Req` مقيّد بواجهة `Validatable`، أي أن كل بنية تُمرَّر يجب أن تملك دالة `Validate` خاصة بها. والتحقّق من ذلك يحدث وقت الترجمة لا وقت التشغيل. والنتيجة أن المعالج نفسه يصبح سطرًا أو سطرين:
+المعامل `Req` مقيّد بواجهة `Validatable`، أي أن كل بنية تُمرَّر يجب أن تملك دالة `Validate` خاصة بها. والتحقّق من ذلك يحدث وقت الترجمة لا وقت التشغيل. والدالة العامة تُغلّف `handleRequest`، وهي التي تنفّذ التحقّق والتسجيل والقياس والتتبّع كلها في مكان واحد، ثم تسلّم النتيجة إلى `ResponseHandler` يعرف كيف يكتبها.
+
+والنتيجة أن تسجيل المسار نفسه يصبح سطرًا واحدًا لكل مسار:
 
 ```go
-func (h *Handler) CreateUser(c echo.Context) error {
-	return Handle(h, h.svc.CreateUser, http.StatusCreated)(c)
+func registerSystemRoutes(r *echo.Echo, h *handler.Handlers) {
+\tr.GET("/status", h.Health.CheckHealth)
+
+\tr.Static("/static", "static")
+
+\tr.GET("/docs", h.OpenAPI.ServeOpenAPIUI)
 }
 ```
+
+وفي القالب ثلاث دوال تغليف بحسب شكل الاستجابة: `Handle` لما يعيد JSON، و`HandleNoContent` لما لا يعيد جسمًا، و`HandleFile` لما يعيد ملفًا يُنزَّل. كل واحدة تمرّ بالمسار نفسه، ويختلف المعالج الأخير فقط.
 
 ## التحقق كجزء من النوع
 
 ```go
 type Validatable interface {
-	Validate() error
+\tValidate() error
 }
 
-type FieldError struct {
-	Field   string `json:"field"`
-	Message string `json:"message"`
+type CustomValidationError struct {
+\tField   string
+\tMessage string
 }
 
-type ValidationErrors []FieldError
+type CustomValidationErrors []CustomValidationError
 
-func (v ValidationErrors) Error() string { return "validation failed" }
+func (c CustomValidationErrors) Error() string {
+\treturn "Validation failed"
+}
 ```
 
-دالة `Validate` على البنية تستخدم مكتبة `go-playground/validator` وتُعيد أخطاءً مترجمة إلى رسائل تُفهم:
+و`BindAndValidate` هي المدخل: تربط جسم الطلب بالبنية، ثم تتحقّق، ثم تُعيد خطأً من نوع `HTTPError` يحمل الحقول الفاشلة:
 
 ```go
-func (r CreateUserRequest) Validate() error {
-	if err := validate.Struct(r); err != nil {
-		return extractValidationErrors(err)
-	}
-	return nil
+func BindAndValidate(c echo.Context, payload Validatable) error {
+\tif err := c.Bind(payload); err != nil {
+\t\tmessage := strings.Split(strings.Split(err.Error(), ",")[1], "message=")[1]
+\t\treturn errs.NewBadRequestError(message, false, nil, nil, nil)
+\t}
+
+\tif msg, fieldErrors := validateStruct(payload); fieldErrors != nil {
+\t\treturn errs.NewBadRequestError(msg, true, nil, fieldErrors, nil)
+\t}
+
+\treturn nil
 }
 ```
 
-و`extractValidationErrors` تقرأ وسم الحقل الفاشل وتبني رسالة مناسبة: `required` تعني «مطلوب»، و`email` تعني «بريد غير صالح»، و`uuid` تعني «معرّف غير صالح». هذه الرسائل تصل إلى الواجهة الأمامية حقلًا بحقل، فيستطيع المستخدم إصلاح الخطأ بنفسه بدل أن يرى «حدث خطأ».
+هذه الرسائل تصل إلى الواجهة الأمامية حقلًا بحقل، فيستطيع المستخدم إصلاح الخطأ بنفسه بدل أن يرى «حدث خطأ». والقيمة الثانية في `NewBadRequestError` تُسمّى `override`: تسمح للرسالة العربية أن تحلّ محلّ النصّ الإنجليزي الافتراضي في الاستجابة.
 
 ## تركيب المسارات
 
 ```go
-func (s *Server) Router() *echo.Echo {
-	e := echo.New()
-	e.Validator = validator.New()
-	e.HTTPErrorHandler = errorHandler(s.Logger)
+func NewRouter(s *server.Server, h *handler.Handlers, services *service.Services) *echo.Echo {
+\tmiddlewares := middleware.NewMiddlewares(s)
 
-	e.Use(middleware.RequestID())
-	e.Use(middleware.Recover())
-	e.Use(echomw.RequestID())
+\trouter := echo.New()
 
-	sys := e.Group("/system")
-	sys.GET("/health", h.Health)
-	sys.GET("/docs", h.Docs)
+\trouter.HTTPErrorHandler = middlewares.Global.GlobalErrorHandler
 
-	v1 := e.Group("/v1")
-	v1.Use(auth.Authenticate)
-	v1.POST("/users", h.CreateUser)
+\t// global middlewares
+\trouter.Use(
+\t\techoMiddleware.RateLimiterWithConfig(echoMiddleware.RateLimiterConfig{
+\t\t\tStore: echoMiddleware.NewRateLimiterMemoryStore(rate.Limit(20)),
+\t\t\tDenyHandler: func(c echo.Context, identifier string, err error) error {
+\t\t\t\ts.Logger.Warn().
+\t\t\t\t\tStr("request_id", middleware.GetRequestID(c)).
+\t\t\t\t\tStr("identifier", identifier).
+\t\t\t\t\tStr("path", c.Path()).
+\t\t\t\t\tMsg("rate limit exceeded")
+\t\t\t\treturn echo.NewHTTPError(http.StatusTooManyRequests, "Rate limit exceeded")
+\t\t\t},
+\t\t}),
+\t\tmiddlewares.Global.CORS(),
+\t\tmiddlewares.Global.Secure(),
+\t\tmiddleware.RequestID(),
+\t\tmiddlewares.Tracing.NewRelicMiddleware(),
+\t\tmiddlewares.Tracing.EnhanceTracing(),
+\t\tmiddlewares.ContextEnhancer.EnhanceContext(),
+\t\tmiddlewares.Global.RequestLogger(),
+\t\tmiddlewares.Global.Recover(),
+\t)
 
-	return e
+\t// register system routes
+\tregisterSystemRoutes(router, h)
+
+\t// register versioned routes
+\trouter.Group("/api/v1")
+
+\treturn router
 }
 ```
 
-مسارا `/system` للاستخدام الداخلي: فحص الصحة الذي يسأله موازن الحمل، وتوثيق OpenAPI. وكل ما هو عام يقع تحت إصدار (`/v1`)، لأن تغيير الواجهة لاحقًا بلا كسر العملاء يحتاج رقم إصدار في المسار.
+الترتيب هنا ليس اعتباطيًا: حدّ المعدّل أولًا لأنه أرخص ما يُرفض به طلب مسيء، ثم الأمان وCORS، ثم معرّف الطلب لأن كل ما بعده يسجّله، ثم التتبّع، ثم السياق المسجَّل، ثم تسجيل الطلب واستعادة الذعر. والمسارا `/status` و`/docs` للاستخدام الداخلي: فحص الصحة الذي يسأله موازن الحمل، وتوثيق OpenAPI. وكل ما هو عام يقع تحت `/api/v1`، لأن تغيير الواجهة لاحقًا بلا كسر العملاء يحتاج رقم إصدار في المسار.
 
 ## main.go
 
+الملف `cmd/go-boilerplate/main.go` هو الذي يربط كل شيء بترتيب صارم: الإعدادات، ثم خدمة الرصد، ثم المسجّل، ثم الترحيلات إن لم نكن في بيئة محلية، ثم الخادم بقاعدة بياناته وRedis ومهامه، ثم المستودعات فالخدمات فالمعالجات، ثم الموجّه.
+
 ```go
 func main() {
-	cfg, err := config.Load()
-	if err != nil {
-		log.Fatal().Err(err).Msg("load config")
-	}
-	logger := logger.New(cfg)
-	loggerSvc := logger.NewService(cfg.Observability)
+\tcfg, err := config.LoadConfig()
+\tif err != nil {
+\t\tpanic("failed to load config: " + err.Error())
+\t}
 
-	srv, err := server.New(cfg, logger, loggerSvc)
-	if err != nil {
-		logger.Fatal().Err(err).Msg("init server")
-	}
-	if err := database.Migrate(context.Background(), srv.DB); err != nil {
-		logger.Fatal().Err(err).Msg("migrate")
-	}
-	if err := srv.SetUpHTTPServer(srv.Router()); err != nil {
-		logger.Fatal().Err(err).Msg("setup http")
-	}
+\tloggerService := logger.NewLoggerService(cfg.Observability)
+\tdefer loggerService.Shutdown()
 
-	go func() {
-		if err := srv.Start(); err != nil && !errors.Is(err, http.ErrServerClosed) {
-			logger.Fatal().Err(err).Msg("server stopped")
-		}
-	}()
+\tlog := logger.NewLoggerWithService(cfg.Observability, loggerService)
 
-	stop := make(chan os.Signal, 1)
-	signal.Notify(stop, syscall.SIGINT, syscall.SIGTERM)
-	<-stop
+\tif cfg.Primary.Env != "local" {
+\t\tif err := database.Migrate(context.Background(), &log, cfg); err != nil {
+\t\t\tlog.Fatal().Err(err).Msg("failed to migrate database")
+\t\t}
+\t}
 
-	ctx, cancel := context.WithTimeout(context.Background(), 20*time.Second)
-	defer cancel()
-	if err := srv.Shutdown(ctx); err != nil {
-		logger.Error().Err(err).Msg("graceful shutdown failed")
-	}
+\tsrv, err := server.New(cfg, &log, loggerService)
+\tif err != nil {
+\t\tlog.Fatal().Err(err).Msg("failed to initialize server")
+\t}
+
+\trepos := repository.NewRepositories(srv)
+\tservices, serviceErr := service.NewServices(srv, repos)
+\tif serviceErr != nil {
+\t\tlog.Fatal().Err(serviceErr).Msg("could not create services")
+\t}
+\thandlers := handler.NewHandlers(srv, services)
+
+\tr := router.NewRouter(srv, handlers, services)
+\tsrv.SetupHTTPServer(r)
+\t// ... start, wait for the interrupt signal, then Shutdown with a timeout
 }
 ```
 
-الملف قصير، ولا منطق عمل فيه: يقرأ الإعدادات، ويبني، ويطبّق الترحيلات، ويشغّل الخادم، وينتظر إشارة، ثم يُغلق بهدوء. كل ما عدا ذلك يعيش في `internal`.
+ترتيب الاعتماديات هو الخريطة نفسها: المستودع يحتاج الخادم (أي المجمّع)، والخدمة تحتاج المستودع، والمعالج يحتاج الخدمة، والموجّه يحتاج المعالج. ولأن كل وحدة تُبنى مرة في `main` وتُمرَّر، لا تحتاج أي حزمة أن تعرف كيف تُبنى الأخرى. والترحيلات تُشغَّل قبل الإقلاع في كل بيئة غير محلية، فتُطبَّق على الخادم نفسه بلا خطوة يدوية.
 
-## لماذا بنية المعالج مضمَّنة في الخادم
+## الإغلاق اللطيف
 
-بنية `Handler` لا تحمل سوى مؤشّر إلى `Server`، وكل ما تحتاجه من مسجّل وقاعدة بيانات وإعدادات يُقرأ من هناك. والسبب أن المعالج يحتاج إلى عدد من الاعتماديات يزيد مع كل ميزة، وتمريرها واحدة واحدة في كل دالة يعني تعديل التوقيع في كل مكان عند إضافة اعتمادية. أما التضمين فيجعل الإضافة موضعًا واحدًا.
+الإشارة التي توقف العملية (Ctrl+C أو إشارة من منسّق الحاويات) لا تُنهي البرنامج فورًا. تُلغى سياق الانتظار، ثم يُمنح الخادم مهلة محدودة (`DefaultContextTimeout = 30`) ليُتمّ الطلبات الجارية، ثم تُغلق قاعدة البيانات ومهام الخلفية. بلا هذا الترتيب تُقطع الطلبات في منتصفها في كل نشر، ويظهر للمستخدم خطأ في عملية كانت ستنجح.
 
-والثمن أن المعالج يعرف كل شيء عن التطبيق، وهذا مقبول في طبقة المعالجات تحديدًا لأنها آخر نقطة قبل الاستجابة، وليس مقبولًا في المستودعات أو الخدمات التي يجب أن تبقى ضيّقة الاعتماديات. وإذا وجدت نفسك تُضمّن الخادم في حزمة منطق عمل، فاعلم أن الحدّ بين الطبقتين اختلّ.
-
-## ما بعد القالب
-
-المستودع في هذه اللحظة جاهز للنسخ: انسخه، غيّر الاسم، واحذف ما لا تحتاجه، وابدأ بمنطق عملك. المخططات في `packages`، والتوثيق يُولَّد منها إلى `static/openapi.json` ويُقدَّم عبر `/docs`. والقالب الذي تكتبه مرة واحدة يوفّر عليك أسابيع الإعداد في كل مشروع لاحق.
+![لقطة من الفيديو: المعالج الأساسي والتركيب النهائي](/images/go-production/main-assembly.png)
 
 ## المراجع
 
-- الفيديو: [Production grade Go from scratch: Handlers and main](https://www.youtube.com/watch?v=E4CSP_KixPM&t=8900s)
-- [Go: Generics tutorial](https://go.dev/doc/tutorial/generics) و[Type parameters proposal](https://go.dev/blog/intro-generics)
-- [`os/signal`](https://pkg.go.dev/os/signal) و[`context`](https://pkg.go.dev/context)
-- [Echo: Request binding](https://echo.labstack.com/docs/binding) و[Error handling](https://echo.labstack.com/docs/error-handling)
+- الفيديو: [Production grade Go from scratch: Handlers, main](https://www.youtube.com/watch?v=E4CSP_KixPM&t=6800s)
+- [Echo: Routing](https://echo.labstack.com/docs/routing) و[Binding](https://echo.labstack.com/docs/binding)
+- [Go generics tutorial](https://go.dev/doc/tutorial/generics) و[go-playground/validator](https://github.com/go-playground/validator)
+- [Go: Graceful shutdown patterns](https://go.dev/doc/database/cancel-operations)

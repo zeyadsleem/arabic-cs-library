@@ -35,6 +35,8 @@ source: "https://www.youtube.com/watch?v=DlRXQNOK4m8&t=871s"
 
 لأن أخطاء Go الشائعة أخطاء أنواع. `int` و`int64` لا يتعايشان في عملية واحدة، و`NotificationChannel` ليست `int`، وقطاع من نوع ليس قطاعًا من نوع آخر. المترجم يرفض كل ذلك، والعلاج تحويل صريح أو تصميم أفضل. من يفهم هذا يقرأ رسائل المترجم بسرعة، ومن لا يفهمه يرى في كل رسالة خطأ لغزًا.
 
+![لقطة من الفيديو: النظام النوعي والأجناس](/images/go-production/spec-type-system.png)
+
 ## المراجع
 
 - الفيديو: [The GO programming language specification](https://www.youtube.com/watch?v=DlRXQNOK4m8&t=871s) — قسمَا «Declarations and types» و«Advanced type system»

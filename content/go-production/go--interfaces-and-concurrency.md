@@ -86,6 +86,8 @@ return c.JSON(http.StatusCreated, user)
 
 بعد وقت كافٍ من العمل، ومواقف حقيقية تفرض ذلك، ستصل إلى القنوات والـ `select` و`context` ومجاميع العمال وحدود المعدّل. هذه ليست أشياء تتعلّمها قبل أن تحتاجها، ولا شيئًا يُقاس به إتقانك للغة. معرفة أنها موجودة تكفي في البداية.
 
+![لقطة من الفيديو: متى تستخدم الواجهات، وفهم التزامن](/images/go-production/interfaces-and-concurrency.png)
+
 ## المراجع
 
 - الفيديو: [Why Learning Go Feels Slow?](https://www.youtube.com/watch?v=wqL6h5n0tq0&t=515s) — قسمَا «Interfaces» و«Concurrency»

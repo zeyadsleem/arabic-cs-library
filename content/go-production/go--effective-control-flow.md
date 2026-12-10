@@ -70,6 +70,8 @@ default:
 }
 ```
 
+![لقطة من الفيديو: بنى التحكّم في Go الفعّالة](/images/go-production/effective-control-flow.png)
+
 ## المراجع
 
 - الفيديو: [Effective GO](https://www.youtube.com/watch?v=pstmrHZeJd4&t=1144s) — أقسام «Semicolon insertion» و«Control structures» و«Redeclaration and reassignment» و«For loop variants» و«Switch and type switch»

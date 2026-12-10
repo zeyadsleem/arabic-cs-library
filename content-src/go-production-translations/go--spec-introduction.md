@@ -41,6 +41,8 @@ const Pi = 3.14159
 
 والمتغيّر غير المُسنَد يأخذ القيمة الصفرية لنوعه: صفر للأعداد، ونص فارغ، و`false` للبوليان، و`nil` للمراجع والواجهات. وبنية بلا تهيئة تُهيّأ حقولها واحدًا واحدًا بالقاعدة نفسها.
 
+![لقطة من الفيديو: المواصفة: المدخل والتصريحات](/images/go-production/spec-introduction.png)
+
 ## المراجع
 
 - الفيديو: [The GO programming language specification](https://www.youtube.com/watch?v=DlRXQNOK4m8&t=0s) — قسمَا «Introduction and syntax» و«Tokens and literals»

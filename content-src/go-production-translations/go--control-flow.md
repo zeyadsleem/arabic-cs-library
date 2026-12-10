@@ -76,6 +76,8 @@ default:
 
 الأمثلة في الفيديو تُقرأ من [Fider](https://github.com/getfider/fider) ومن المكتبة القياسية: حلقة تمرّ على عدد أنوية المعالج (`runtime.NumCPU`) وتفتح goroutine لكل نواة، وحلقة أخرى تبدأ من طول قائمة محسوب وقت التشغيل، وسلاسل `if/else if` لتصنيف المدخلات. القاعدة التي يكرّرها الفيديو أنّ هذه المفاهيم لا تتغيّر حين تنتقل من المثال إلى مشروع إنتاجي؛ الذي يتغيّر هو الأسماء والسياق.
 
+![لقطة من الفيديو: الحلقات والشروط والمفاتيح](/images/go-production/control-flow.png)
+
 ## المراجع
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=5824s) — أقسام «loops» و«conditions» و«switches»

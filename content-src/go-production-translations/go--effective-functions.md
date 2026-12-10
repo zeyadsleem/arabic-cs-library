@@ -81,6 +81,8 @@ func (m MyString) String() string {
 
 وهذه أول مرة ترى فيها فائدة عملية للواجهات في المكتبة القياسية: `fmt` كُتبت قبل نوعك، وتستدعي طريقتك إن وجدتها.
 
+![لقطة من الفيديو: الدوال والتخصيص](/images/go-production/effective-functions.png)
+
 ## المراجع
 
 - الفيديو: [Effective GO](https://www.youtube.com/watch?v=pstmrHZeJd4&t=1683s) — أقسام «Functions and return values» و«Allocation with new» و«Constructors» و«Allocation with make» و«Printing»

@@ -52,6 +52,8 @@ recv := make(<-chan int)   // استقبال فقط
 
 طقم طرائق النوع `T` هو كل الطرائق المعرَّفة بمستقبِل `T`. وطقم طرائق `*T` يشمل طرائق `T` وطرائق `*T` معًا. وهذا هو السبب الهندسي لما رأيناه في درس الواجهات: `*Vertex` يُحقّق واجهة فيها طريقة بمستقبِل مؤشر، و`Vertex` لا يُحقّقها. والفرق ليس تفصيلًا لغويًا، بل هو ما يحدّد أي القيم تصلح لمتغيّر واجهة.
 
+![لقطة من الفيديو: تطابق الأنواع والقنوات](/images/go-production/spec-types-and-channels.png)
+
 ## المراجع
 
 - الفيديو: [The GO programming language specification](https://www.youtube.com/watch?v=DlRXQNOK4m8&t=1802s) — أقسام «Maps and channels» و«Type identity and assignability» و«Method sets»

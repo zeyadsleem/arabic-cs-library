@@ -36,6 +36,8 @@ source: "https://www.youtube.com/watch?v=QTmck00dDoU&t=1321s"
 
 والفكرة الجامعة في الفيديو أنّ قراءة الشيفرة ليست خطوة إضافية في التعلّم، بل هي الخطوة التي تصنع الفرق بين من يعرف قواعد اللغة ومن يكتب شيفرة تُقرأ وتصان. من لا يقرأ شيفرة جيدة يبقى محصورًا في ما رآه في مشروعه الأول.
 
+![لقطة من الفيديو: خريطة التعلّم ودراسة الشيفرة](/images/go-production/learning-roadmap.png)
+
 ## المراجع
 
 - الفيديو: [Why and how to learn backend engineering with Go?](https://www.youtube.com/watch?v=QTmck00dDoU&t=1321s) — قسمَا «Learning roadmap» و«Studying Go code»

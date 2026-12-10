@@ -11,11 +11,25 @@ type multiTracer struct {
 	tracers []any
 }
 
-func (t *multiTracer) TraceQueryStart(ctx context.Context, conn *pgx.Conn, data pgx.TraceQueryStartData) context.Context {
-	for _, tracer := range t.tracers {
-		ctx = tracer.(pgx.QueryTracer).TraceQueryStart(ctx, conn, data)
+func (mt *multiTracer) TraceQueryStart(ctx context.Context, conn *pgx.Conn, data pgx.TraceQueryStartData) context.Context {
+	for _, tracer := range mt.tracers {
+		if t, ok := tracer.(interface {
+			TraceQueryStart(context.Context, *pgx.Conn, pgx.TraceQueryStartData) context.Context
+		}); ok {
+			ctx = t.TraceQueryStart(ctx, conn, data)
+		}
 	}
 	return ctx
+}
+
+func (mt *multiTracer) TraceQueryEnd(ctx context.Context, conn *pgx.Conn, data pgx.TraceQueryEndData) {
+	for _, tracer := range mt.tracers {
+		if t, ok := tracer.(interface {
+			TraceQueryEnd(context.Context, *pgx.Conn, pgx.TraceQueryEndData)
+		}); ok {
+			t.TraceQueryEnd(ctx, conn, data)
+		}
+	}
 }
 ```
 
@@ -26,12 +40,15 @@ func (t *multiTracer) TraceQueryStart(ctx context.Context, conn *pgx.Conn, data 
 اسم المستخدم وكلمة المرور لا يُوضعان في الرابط كما هما. كلمة المرور تُرمَّز أولًا:
 
 ```go
+hostPort := net.JoinHostPort(cfg.Database.Host, strconv.Itoa(cfg.Database.Port))
+
+encodedPassword := url.QueryEscape(cfg.Database.Password)
 dsn := fmt.Sprintf("postgres://%s:%s@%s/%s?sslmode=%s",
-	cfg.User,
-	url.QueryEscape(cfg.Password),
-	net.JoinHostPort(cfg.Host, strconv.Itoa(cfg.Port)),
-	cfg.Name,
-	sslMode,
+	cfg.Database.User,
+	encodedPassword,
+	hostPort,
+	cfg.Database.Name,
+	cfg.Database.SSLMode,
 )
 ```
 
@@ -40,33 +57,36 @@ dsn := fmt.Sprintf("postgres://%s:%s@%s/%s?sslmode=%s",
 ## المجمّع والمتتبّعات
 
 ```go
-poolCfg, err := pgxpool.ParseConfig(dsn)
-if err != nil {
-	return nil, fmt.Errorf("parse database config: %w", err)
+if loggerService != nil && loggerService.GetApplication() != nil {
+	pgxPoolConfig.ConnConfig.Tracer = nrpgx5.NewTracer()
 }
 
-tracers := []any{}
-if db.Logger != nil {
-	tracers = append(tracers, newPgxLogger(level))
+if cfg.Primary.Env == "local" {
+	pgxLogger := loggerConfig.NewPgxLogger(logger.GetLevel())
+	localTracer := &tracelog.TraceLog{
+		Logger:   pgxzero.NewLogger(pgxLogger),
+		LogLevel: tracelog.LogLevel(loggerConfig.GetPgxTraceLogLevel(logger.GetLevel())),
+	}
+	pgxPoolConfig.ConnConfig.Tracer = &multiTracer{
+		tracers: []any{pgxPoolConfig.ConnConfig.Tracer, localTracer},
+	}
 }
-if svc := loggerService.App(); svc != nil {
-	tracers = append(tracers, nrpgx5.NewTracer())
-}
-poolCfg.ConnConfig.Tracer = &multiTracer{tracers: tracers}
 
-pool, err := pgxpool.NewWithConfig(context.Background(), poolCfg)
+pool, err := pgxpool.NewWithConfig(context.Background(), pgxPoolConfig)
 ```
 
-الترتيب مقصود: متتبّع الرصد أولًا ثم متتبّع التسجيل المحلي، فلا يُكتب في الطرفية ما لا يصل إلى لوحة الرصد في الإنتاج.
+الترتيب مقصود: متتبّع الرصد أولًا ثم متتبّع التسجيل المحلي، فلا يُكتب في الطرفية ما لا يصل إلى لوحة الرصد في الإنتاج. والتسجيل المحلي لا يُركَّب إلّا في بيئة `local`.
 
 ثم يُختبر الاتصال فعليًا:
 
 ```go
-ctx, cancel := context.WithTimeout(context.Background(), pingTimeout)
+ctx, cancel := context.WithTimeout(context.Background(), DatabasePingTimeout*time.Second)
 defer cancel()
-if err := pool.Ping(ctx); err != nil {
-	return nil, fmt.Errorf("ping database: %w", err)
+if err = pool.Ping(ctx); err != nil {
+	return nil, fmt.Errorf("failed to ping database: %w", err)
 }
+
+logger.Info().Msg("connected to the database")
 ```
 
 `Ping` لا يتحقّق من الإعداد فقط: يفتح اتصالًا ويضعه في المجمّع، فيكون أول طلب جاهزًا. والتوقيت المحدود يمنع انتظارًا لا نهائيًا حين يكون الخادم مطفأً.
@@ -74,9 +94,9 @@ if err := pool.Ping(ctx); err != nil {
 والإغلاق له دالة صريحة تُستدعى من منطق الإغلاق اللطيف:
 
 ```go
-func (d *Database) Close() error {
-	d.Logger.Info().Msg("closing database connection pool")
-	d.Pool.Close()
+func (db *Database) Close() error {
+	db.log.Info().Msg("closing database connection pool")
+	db.Pool.Close()
 	return nil
 }
 ```
@@ -89,19 +109,21 @@ func (d *Database) Close() error {
 
 ```go
 //go:embed migrations/*.sql
-var migrationsFS embed.FS
+var migrations embed.FS
 
-func Migrate(ctx context.Context, db *Database) error {
-	migrator, err := migrate.NewMigrator(ctx, db.Pool, "schema_version")
+func Migrate(ctx context.Context, logger *zerolog.Logger, cfg *config.Config) error {
+	conn, err := pgx.Connect(ctx, dsn)
 	if err != nil {
-		return fmt.Errorf("create migrator: %w", err)
+		return err
 	}
-	if err := migrator.LoadMigrations(migrationsFS); err != nil {
-		return fmt.Errorf("load migrations: %w", err)
+	defer conn.Close(ctx)
+
+	m, err := tern.NewMigrator(ctx, conn, "schema_version")
+	if err != nil {
+		return fmt.Errorf("constructing database migrator: %w", err)
 	}
-	_, err = migrator.Migrate(ctx)
-	return err
-}
+	subtree, err := fs.Sub(migrations, "migrations")
+	// ... load the embedded migrations into m and run them
 ```
 
 `go:embed` تُضمّن محتوى المجلد في الملف التنفيذي وقت البناء، فيصل الترحيل مع النشر ويُطبَّق عند الإقلاع. ولا حاجة إلى اتصال SSH بالخادم ولا إلى تثبيت أداة عليه.
@@ -109,6 +131,8 @@ func Migrate(ctx context.Context, db *Database) error {
 ## صعود فقط، بلا نزول
 
 ملف الترحيل يحتوي قسمين: صعود (up) وهبوط (down). والملاحظة من التجربة أن قسم الهبوط قلّ استخدامه كثيرًا. فإن أردت التراجع عن تغيير، اكتب ترحيلًا جديدًا يُصلح ما أفسده السابق، بدل العودة خطوة إلى الوراء. هذا أسلم لأن حالة قاعدة الإنتاج لا تعود كما كانت بعد كتابات جديدة، والتراجع يفترض أنها عادت.
+
+![لقطة من الفيديو: التتبّع والمهام الخلفية والبريد](/images/go-production/tracing-jobs-email.png)
 
 ## المراجع
 

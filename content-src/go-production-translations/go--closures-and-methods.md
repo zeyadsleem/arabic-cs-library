@@ -98,6 +98,8 @@ func (v *Vertex) Scale(f float64) { // مؤشر: التعديل يصل
 
 القاعدة العملية في المشاريع: إن كانت الطريقة تعدّل الحالة فمستقبِل مؤشر، وإن كانت تقرأ فقط فالقيمة مقبولة، والأكثر شيوعًا أن تكون كل طرائق النوع الواحد على النوع نفسه من المستقبِل حتى لا يختلط على القارئ ما يعدّل وما لا يعدّل.
 
+![لقطة من الفيديو: الدوال المجهولة والإغلاقات والطرائق](/images/go-production/closures-and-methods.png)
+
 ## المراجع
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=12850s) — أقسام «anonymous functions» و«closure» و«methods»

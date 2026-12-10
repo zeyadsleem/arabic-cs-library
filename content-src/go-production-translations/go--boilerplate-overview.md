@@ -41,6 +41,8 @@ title: "مشروع القالب: الخطة والحزم"
 
 في نهاية السلسلة يصبح لديك مستودع كامل: `cmd`، و`internal` مقسّمة على نطاقات العمل، و`static` لملف OpenAPI، وقوالب البريد، وترحيلات SQL، واختبارات تعمل على حاوية. وهذا المستودع هو ما ستنسخه في كل مشروع تالٍ، لا ما تعيد بناءه.
 
+![لقطة من الفيديو: هدف المشروع واختيار التقنيات](/images/go-production/boilerplate-overview.png)
+
 ## المراجع
 
 - الفيديو: [Production grade Go from scratch: Introduction](https://www.youtube.com/watch?v=E4CSP_KixPM)

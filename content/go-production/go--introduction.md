@@ -37,6 +37,8 @@ source: "https://www.youtube.com/watch?v=inOiIpDHB-o&t=0s"
 - **مواصفة اللغة وEffective Go**: قراءتان منظّمتان للوثيقتين الرسميتين، لأنهما المرجع الذي يعود إليه أي سؤال عن السلوك الدقيق.
 - **بناء قالب إنتاجي**: مشروع كامل بـ Echo وPostgres وRedis وAsynq وZerolog وNew Relic، يُبنى سطرًا سطرًا.
 
+![لقطة من الفيديو: مقدمة السلسلة ومنهج التعلّم](/images/go-production/introduction.png)
+
 ## المراجع
 
 - الحلقة الأولى من السلسلة: [Fastest and best way to master Go backend development](https://www.youtube.com/watch?v=inOiIpDHB-o)

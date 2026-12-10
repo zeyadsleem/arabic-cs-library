@@ -4,7 +4,7 @@ title: "إعداد المستودع وبنية المجلدات"
 
 ## من مجلد فارغ
 
-يبدأ الإعداد بمجلد فارغ، ويُبنى في طبقتين: طبقة مستودع أحادي في الجذر، وطبقة وحدة Go في مجلد `backend`.
+يبدأ الإعداد بمجلد فارغ، ويُبنى في طبقتين: طبقة مستودع أحادي في الجذر، وطبقة وحدة Go في مجلد `apps/backend`.
 
 سبب المستودع الأحادي معلن من البداية: نريد استخدام أدوات من نظام TypeScript البيئي، وتحديدًا Zod وts-rest، لوصف عقود OpenAPI وتوليد عميل آمن الأنواع لواجهة أمامية لاحقًا. ولمّا كان الباك-إند والحزم والواجهة في مستودع واحد، صار من الممكن مشاركة المخططات بينها.
 
@@ -12,16 +12,14 @@ title: "إعداد المستودع وبنية المجلدات"
 go-boilerplate/
   package.json
   turbo.json
-  .gitignore
-  backend/
-    cmd/go-boilerplate/main.go
-    internal/
-    migrations/
-    static/
-    .env.sample
-    .golangci.yaml
-    Taskfile.yml
-    go.mod
+  apps/
+    backend/
+      cmd/go-boilerplate/main.go
+      internal/
+        database/migrations/
+      static/
+      Taskfile.yml
+      go.mod
   packages/
     zod/
     openapi/
@@ -44,9 +42,9 @@ bun add -d turbo typescript
 
 - **`cmd/go-boilerplate/`**: مجلد باسم المشروع، وفيه `main.go`. الاسم يتبع اسم الملف التنفيذي.
 - **`internal/`**: كل منطق التطبيق: التوجيه، والمعالجات، والخدمات، والمستودعات، وقاعدة البيانات، والإعدادات، والمسجّلات.
-- **`migrations/`**: ملفات SQL للترحيلات.
+- **`internal/database/migrations/`**: ملفات SQL للترحيلات، ومجلد الترحيلات داخل الحزمة نفسها التي تشغّلها.
 - **`static/`**: ملفات ثابتة، ومنها `openapi.json`.
-- **`.env`** و**`.env.sample`**: الأول لا يُرفع، والثاني يوثّق المتغيّرات لمن ينضم إلى المشروع.
+- **`.env`**: لا يُرفع، ويوثّق المتغيّرات لمن ينضم إلى المشروع إلى جانبه.
 - **`.golangci.yaml`**: إعداد التدقيق. التدقيق اختياري عمليًا، لكنه في قالب إنتاجي ضروري، ويمكن نسخ الإعداد الموصى به من التوثيق الرسمي بدل فهم كل خيار فيه.
 - **`Taskfile.yml`**: بديل حديث لـ Make، بصيغة أخفّ.
 
@@ -67,30 +65,32 @@ go mod init github.com/<username>/go-boilerplate
 version: '3'
 
 vars:
-  DSN: '{{.GO_BOILERPLATE_DB_DSN | default "postgres://localhost:5432/app?sslmode=disable"}}'
+  BOILERPLATE_DB_DSN: '{{.BOILERPLATE_DB_DSN | default ""}}'
 
 tasks:
   run:
-    desc: Start the API server
+    desc: run the cmd/go-boilerplate application
     cmds:
-      - go run ./cmd/go-boilerplate
+    - go run ./cmd/go-boilerplate
 
   migrations:new:
-    desc: Create a new migration
+    desc: create a new database migration
     cmds:
-      - tern new -m {{.CLI_ARGS}} ./migrations
+    - tern new -m ./internal/database/migrations {{.NAME}}
 
   migrations:up:
-    desc: Apply pending migrations
+    desc: apply all up database migrations
     cmds:
-      - tern migrate --migrations ./migrations --conn-string {{.DSN}}
+    - tern migrate -m ./internal/database/migrations --conn-string {{.BOILERPLATE_DB_DSN}}
 ```
 
-لاحظ `migrations:up`: أمره طويل، ويُنسى ترتيب وسائطه. ولهذا يُختصر، ولهذا أيضًا يُضاف تأكيد قبل تنفيذه، لأن تطبيق ترحيل خاطئ على قاعدة بيانات حقيقية لا رجعة فيه.
+لاحظ `migrations:up`: أمره طويل، ويُنسى ترتيب وسائطه. ولهذا يُختصر، ولهذا أيضًا يُضاف تأكيد قبل تنفيذه، لأن تطبيق ترحيل خاطئ على قاعدة بيانات حقيقية لا رجعة فيه. وفي القالب مهمة `confirm` داخلية تسأل قبل التنفيذ، تُستدعى قبل أي مهمة لا رجعة فيها.
 
 ## ما يُثبَّت الآن وما يُؤجَّل
 
 في هذه المرحلة لا شيفرة Go بعد. المستودع جاهز، والوحدة مهيّأة، والأوامر مختصرة. الحزم تُضاف عند الحاجة إليها في الدروس التالية، لا كلها في البداية، لأن كل حزمة تُضاف بلا سبب تصبح دَينًا تُدفعه في كل ترقية.
+
+![لقطة من الفيديو: بنية المشروع وإعداد القالب](/images/go-production/project-setup.png)
 
 ## المراجع
 

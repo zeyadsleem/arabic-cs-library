@@ -55,6 +55,8 @@ type Number interface {
 
 وهذا هو الفرق العملي بين الأداة والأخرى: الواجهة تفصل السلوك وتسمح لكل نوع أن ينفّذه بطريقته؛ والجنس يوحّد التنفيذ حين يكون التنفيذ واحدًا والنوع مختلفًا. ومن يخلط بينهما يكتب أجناسًا لا لزوم لها، أو واجهات تُجبره على تكرار شيفرة متطابقة.
 
+![لقطة من الفيديو: الأجناس (Generics)](/images/go-production/generics.png)
+
 ## المراجع
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=17200s) — قسم «generics»

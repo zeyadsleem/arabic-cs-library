@@ -119,7 +119,7 @@ export const validateLesson = (key, translation, { root, lesson }) => {
     problems.push(`${key}: references omit an official go.dev page`);
   }
 
-  for (const [alt, destination] of imageTargets(body)) {
+  for (const [alt, destination] of [...body.matchAll(/!\[([^\]]*)\]\(\s*([^)\s]+)(?:\s+"[^"\n]*")?\s*\)/g)].map((m) => [m[1], m[2]])) {
     if (!alt.trim()) problems.push(`${key}: image ${destination} has no alt text`);
     if (!destination.startsWith(IMAGE_DIRECTORY)) {
       problems.push(`${key}: image ${destination} is not under ${IMAGE_DIRECTORY}`);

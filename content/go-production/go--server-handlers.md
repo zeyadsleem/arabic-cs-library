@@ -10,38 +10,51 @@ source: "https://www.youtube.com/watch?v=E4CSP_KixPM&t=7510s"
 
 ```go
 type Server struct {
-	Config     *config.Config
-	Logger     zerolog.Logger
-	LoggerSvc  *logger.Service
-	DB         *database.Database
-	Redis      *redis.Client
-	HTTPServer *http.Server
-	Jobs       *jobs.Server
+	Config        *config.Config
+	Logger        *zerolog.Logger
+	LoggerService *loggerPkg.LoggerService
+	DB            *database.Database
+	Redis         *redis.Client
+	httpServer    *http.Server
+	Job           *job.JobService
 }
 ```
 
 هذا هو نمط حقن الاعتماديات الذي اخترناه: لا إطار ولا توليد شيفرة. البنية تُمرَّر كاملة إلى من يحتاجها، فيأخذ منها ما يلزمه. والتكرار مقصود: كل حزمة في المشروع تتبع النمط نفسه، بنية ثم دالة `New` تُعيد مؤشّرًا إليها.
 
 ```go
-func New(cfg *config.Config, logger zerolog.Logger, loggerSvc *logger.Service) (*Server, error) {
-	db, err := database.New(cfg, logger, loggerSvc)
+func New(cfg *config.Config, logger *zerolog.Logger, loggerService *loggerPkg.LoggerService) (*Server, error) {
+	db, err := database.New(cfg, logger, loggerService)
 	if err != nil {
-		return nil, fmt.Errorf("init database: %w", err)
+		return nil, fmt.Errorf("failed to initialize database: %w", err)
 	}
 
-	rdb := redis.NewClient(&redis.Options{Addr: cfg.Redis.Addr})
-	if loggerSvc.App() != nil {
-		// hook so redis events reach the observability platform
-	}
-	if err := rdb.Ping(context.Background()).Err(); err != nil {
-		logger.Error().Err(err).Msg("redis unreachable")
+	redisClient := redis.NewClient(&redis.Options{
+		Addr: cfg.Redis.Address,
+	})
+
+	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Second)
+	defer cancel()
+
+	if err := redisClient.Ping(ctx).Err(); err != nil {
+		logger.Error().Err(err).Msg("Failed to connect to Redis, continuing without Redis")
+		// Don't fail startup if Redis is unavailable
 	}
 
-	jobsServer := jobs.New(cfg, logger, rdb)
+	jobService := job.NewJobService(logger, cfg)
+	jobService.InitHandlers(cfg, logger)
+
+	if err := jobService.Start(); err != nil {
+		return nil, err
+	}
 
 	return &Server{
-		Config: cfg, Logger: logger, LoggerSvc: loggerSvc,
-		DB: db, Redis: rdb, Jobs: jobsServer,
+		Config:        cfg,
+		Logger:        logger,
+		LoggerService: loggerService,
+		DB:            db,
+		Redis:         redisClient,
+		Job:           jobService,
 	}, nil
 }
 ```
@@ -51,42 +64,35 @@ func New(cfg *config.Config, logger zerolog.Logger, loggerSvc *logger.Service) (
 ## تشغيل الخادم وإيقافه
 
 ```go
-func (s *Server) SetUpHTTPServer(handler http.Handler) error {
-	if s.HTTPServer != nil {
-		return errors.New("http server already configured")
+func (s *Server) SetupHTTPServer(handler http.Handler) {
+	s.httpServer = &http.Server{
+		Addr:         ":" + s.Config.Server.Port,
+		Handler:      handler,
+		ReadTimeout:  time.Duration(s.Config.Server.ReadTimeout) * time.Second,
+		WriteTimeout: time.Duration(s.Config.Server.WriteTimeout) * time.Second,
+		IdleTimeout:  time.Duration(s.Config.Server.IdleTimeout) * time.Second,
 	}
-	s.HTTPServer = &http.Server{
-		Addr:              fmt.Sprintf(":%d", s.Config.Server.Port),
-		Handler:           handler,
-		ReadHeaderTimeout: 5 * time.Second,
-		ReadTimeout:       15 * time.Second,
-		WriteTimeout:      30 * time.Second,
-		IdleTimeout:       60 * time.Second,
-	}
-	return nil
 }
 ```
 
-كل توقيت هنا يحمي من نمط هجوم معروف: طلب يفتح اتصالًا ويرسل ترويساته ببطء يشغل موارد الخادم بلا نهاية. الإطار لا يضبطها افتراضيًا، فيجب ضبطها صراحةً.
+كل توقيت هنا يأتي من الإعدادات ويحمي من نمط هجوم معروف: طلب يفتح اتصالًا ويرسل ترويساته ببطء يشغل موارد الخادم بلا نهاية. الإطار لا يضبطها افتراضيًا، فيجب ضبطها صراحةً.
 
 والإغلاق اللطيف يجمع كل الوحدات:
 
 ```go
 func (s *Server) Shutdown(ctx context.Context) error {
-	if s.HTTPServer != nil {
-		if err := s.HTTPServer.Shutdown(ctx); err != nil {
-			return fmt.Errorf("shutdown http server: %w", err)
-		}
+	if err := s.httpServer.Shutdown(ctx); err != nil {
+		return fmt.Errorf("failed to shutdown HTTP server: %w", err)
 	}
-	if s.Jobs != nil {
-		s.Jobs.Stop()
-	}
+
 	if err := s.DB.Close(); err != nil {
-		return fmt.Errorf("close database: %w", err)
+		return fmt.Errorf("failed to close database connection: %w", err)
 	}
-	if s.LoggerSvc != nil {
-		s.LoggerSvc.Shutdown()
+
+	if s.Job != nil {
+		s.Job.Stop()
 	}
+
 	return nil
 }
 ```
@@ -97,19 +103,21 @@ func (s *Server) Shutdown(ctx context.Context) error {
 
 ```go
 const (
-	requestIDHeader = "X-Request-ID"
-	requestIDKey    = "request_id"
+	RequestIDHeader = "X-Request-ID"
+	RequestIDKey    = "request_id"
 )
 
 func RequestID() echo.MiddlewareFunc {
 	return func(next echo.HandlerFunc) echo.HandlerFunc {
 		return func(c echo.Context) error {
-			id := c.Request().Header.Get(requestIDHeader)
-			if id == "" {
-				id = uuid.NewString()
+			requestID := c.Request().Header.Get(RequestIDHeader)
+			if requestID == "" {
+				requestID = uuid.New().String()
 			}
-			c.Set(requestIDKey, id)
-			c.Response().Header().Set(requestIDHeader, id)
+
+			c.Set(RequestIDKey, requestID)
+			c.Response().Header().Set(RequestIDHeader, requestID)
+
 			return next(c)
 		}
 	}
@@ -121,23 +129,31 @@ func RequestID() echo.MiddlewareFunc {
 ## وسيط المصادقة
 
 ```go
-func (m *AuthMiddleware) Authenticate(next echo.HandlerFunc) echo.HandlerFunc {
-	return func(c echo.Context) error {
-		session, err := m.clerk.Verify(c.Request())
-		if err != nil {
-			return &httperr.Error{Status: http.StatusUnauthorized, Code: "unauthorized", Message: "invalid or missing session"}
+func (auth *AuthMiddleware) RequireAuth(next echo.HandlerFunc) echo.HandlerFunc {
+	return echo.WrapMiddleware(
+		clerkhttp.WithHeaderAuthorization(
+			clerkhttp.AuthorizationFailureHandler(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+				w.Header().Set("Content-Type", "application/json")
+				w.WriteHeader(http.StatusUnauthorized)
+				// ... write the JSON error body and log it
+			}))))(func(c echo.Context) error {
+		claims, ok := clerk.SessionClaimsFromContext(c.Request().Context())
+		if !ok {
+			return errs.NewUnauthorizedError("Unauthorized", false)
 		}
-		c.Set("session", session)
+		// ... store the claims and continue
 		return next(c)
-	}
+	})
 }
 ```
 
-الوسيط يتحقّق فقط، ويرمي خطأً دلاليًا عند الفشل، ويتولّى المعالج المركزي تحويله إلى استجابة. ولا يعرف أي معالج ما الذي يجب أن يفعله عند انتهاء الجلسة، ولا تُكرَّر شيفرة التحقق في كل مسار محمي.
+الوسيط يتحقّق فقط عبر Clerk، ويرمي خطأً دلاليًا عند الفشل، ويتولّى المعالج المركزي تحويله إلى استجابة. ولا يعرف أي معالج ما الذي يجب أن يفعله عند انتهاء الجلسة، ولا تُكرَّر شيفرة التحقق في كل مسار محمي.
 
 ## إطار المهام القابل للتوسّع
 
 مهام الخلفية مبنية على Redis، ومنظّمة بحيث لا تتغيّر بنيتها مع كل مهمة جديدة. لإضافة نوع مهمة، تُضاف دالة معالجة في ملف جديد، وتُسجَّل في الخادم. قلب الإطار لا يُعدَّل. وهذه هي فائدة القالب: تصبح كل ميزة جديدة إضافة على بنية قائمة، لا إعادة بناء لها.
+
+![لقطة من الفيديو: الخادم والمسارات والمعالجات](/images/go-production/server-handlers.png)
 
 ## المراجع
 

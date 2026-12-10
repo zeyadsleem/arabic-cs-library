@@ -1000,7 +1000,7 @@
       "sourceUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPhxPWqrrIvr5ckMepIbMilJ",
       "repoUrl": "https://github.com/sriniously/go-boilerplate",
       "officialDocsUrl": "https://go.dev/doc/",
-      "license": "ترجمة غير رسمية وغير تجارية؛ حقوق الأصل محفوظة لصاحبها Sriniously",
+      "license": "ترجمة عربية غير رسمية وغير تجارية؛ جميع حقوق العمل الأصلي محفوظة لصاحبه ولقناة Sriniously على YouTube",
       "licenseUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPhxPWqrrIvr5ckMepIbMilJ",
       "languages": [
         "Go"
@@ -1011,7 +1011,7 @@
       "format": "video",
       "pages": 37,
       "completeCourse": true,
-      "note": "دورة على YouTube لقناة Sriniously. كل درس يقابل مقطعًا من الفيديو أو أكثر من فصوله، ومعه رابط المقطع والتوثيق الرسمي على go.dev. قالب الشيفرة الكامل: https://github.com/sriniously/go-boilerplate.",
+      "note": "دورة على YouTube لقناة Sriniously. كل درس يقابل مقطعًا من الفيديو أو أكثر من فصوله، ومعه رابط المقطع والتوثيق الرسمي على go.dev. قالب الشيفرة الكامل: https://github.com/sriniously/go-boilerplate. الفيديوهات تُشاهَد من قناته الأصلية، والترجمة لم تنشر العمل الأصلي من جديد.",
       "prerequisites": []
     },
     {

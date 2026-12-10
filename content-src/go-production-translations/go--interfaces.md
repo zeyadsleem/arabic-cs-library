@@ -136,6 +136,8 @@ func (e *MyError) Error() string {
 
 وهذه هي القاعدة التي بُنيت عليها معالجة الأخطاء كلها في Go، وسنعود إليها في دروس المشروع.
 
+![لقطة من الفيديو: الواجهات](/images/go-production/interfaces.png)
+
 ## المراجع
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=14534s) — قسم «interface»

@@ -65,6 +65,8 @@ func rename(u *User, name string) {
 
 ويبقى سؤال دائم: متى أستخدم المؤشر ومتى أستخدم القيمة؟ القاعدة العملية أن تستخدم القيمة حين تكون البيانات صغيرة ولا تحتاج إلى تعديلها في المكان، والمؤشر حين تحتاج إلى التعديل أو حين تكون البنية كبيرة أو حين تريد أن تعني `nil` شيئًا. والتفصيل الكامل يأتي في درس البنى والطرائق.
 
+![لقطة من الفيديو: defer والأنواع المرجعية](/images/go-production/defer-and-reference-types.png)
+
 ## المراجع
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=6600s) — قسمَا «defer» و«reference types»

@@ -45,6 +45,8 @@ type MyInt = int                 // اسم مستعار
 
 الفرق جوهري: النوع الجديد (`type X int`) نوع مستقل، لا يساوي `int`، ولا يرث طرائقها، ويمكن أن تُضاف إليه طرائق. والاسم المستعار (`type X = int`) ليس نوعًا جديدًا، بل اسم آخر للنوع نفسه، ويُستخدم للتوافق أو للقراءة. ومن لا يفرّق بينهما يقع في أخطاء إسناد لا يفهم سببها.
 
+![لقطة من الفيديو: النطاق والمعرّفات والتصريحات](/images/go-production/spec-scope.png)
+
 ## المراجع
 
 - الفيديو: [The GO programming language specification](https://www.youtube.com/watch?v=DlRXQNOK4m8&t=2606s) — أقسام «Declarations and scope» و«Identifiers and constants» و«Type declarations»

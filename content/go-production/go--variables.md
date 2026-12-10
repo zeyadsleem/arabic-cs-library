@@ -52,6 +52,8 @@ var (
 
 للطباعة المنسّقة تُستخدم `fmt.Printf` مع أفعال (verbs): `%v` للقيمة، و`%T` للنوع، و`%s` للنص، و`%q` للنص بين علامتي تنصيص. لا تُحفظ القائمة عن ظهر قلب؛ تُستخدم فتثبت.
 
+![لقطة من الفيديو: المتغيّرات](/images/go-production/variables.png)
+
 ## المراجع
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=4152s) — قسم «variables»

@@ -28,6 +28,8 @@ source: "https://www.youtube.com/watch?v=QTmck00dDoU&t=0s"
 
 السرعة والتزامن ليسا وهمًا؛ هما حقيقيان، لكنهما نتيجة لا دافعًا. من يبدأ بمشكلة حقيقية ويحلّها بأسلوب اللغة يصل إليهما دون أن يطاردهما، ويجد بعد أشهر أنه يكتب شيفرة أبسط وأسرع وأقل اعتمادية على المكتبات ممّا كان يكتبه في لغته السابقة.
 
+![لقطة من الفيديو: لماذا Go؟](/images/go-production/why-go.png)
+
 ## المراجع
 
 - الفيديو: [Why and how to learn backend engineering with Go?](https://www.youtube.com/watch?v=QTmck00dDoU&t=21s) — أقسام «Why learn Go?» و«Idiomatic Go vs other languages» و«Proper motivations for Go»

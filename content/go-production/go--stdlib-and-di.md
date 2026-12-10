@@ -67,6 +67,8 @@ func main() {
 
 حين تزيد الحزمة تعقيدًا بدل أن تنقصه، اكتبها بنفسك. وحين تنقص التعقيد المتكرر في مشروعك، استخدمها. والفرق بين الحالتين يُعرف بالتجربة، لا بالشعارات.
 
+![لقطة من الفيديو: المكتبة القياسية وحقن التبعيات](/images/go-production/stdlib-and-di.png)
+
 ## المراجع
 
 - الفيديو: [Why Learning Go Feels Slow?](https://www.youtube.com/watch?v=wqL6h5n0tq0&t=944s) — قسمَا «Standard library» و«Dependency injection»

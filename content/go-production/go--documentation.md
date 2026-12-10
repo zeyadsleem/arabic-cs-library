@@ -28,6 +28,8 @@ source: "https://www.youtube.com/watch?v=QTmck00dDoU&t=883s"
 
 هذه الصفحة ليست درسًا في اللغة، بل درس في تحديد التوقّعات: تعرف منها ما تنتظره من Go، وما لا تنتظره. ومن يدخل اللغة بتوقّعات صحيحة يتقدّم أسرع ممن يدخلها بحثًا عن ميزة سمع عنها فقط.
 
+![لقطة من الفيديو: التوثيق الرسمي: كيف تقرأه](/images/go-production/documentation.png)
+
 ## المراجع
 
 - الفيديو: [Why and how to learn backend engineering with Go?](https://www.youtube.com/watch?v=QTmck00dDoU&t=883s) — قسم «Exploring Go documentation»

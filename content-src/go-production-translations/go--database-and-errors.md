@@ -10,9 +10,12 @@ title: "الإعدادات وقاعدة البيانات والتسجيل"
 
 ```go
 type Config struct {
-	Env           string             `koanf:"env"`
-	Server        ServerConfig       `koanf:"server"`
-	Database      DatabaseConfig     `koanf:"database"`
+	Primary       Primary              `koanf:"primary" validate:"required"`
+	Server        ServerConfig         `koanf:"server" validate:"required"`
+	Database      DatabaseConfig       `koanf:"database" validate:"required"`
+	Auth          AuthConfig           `koanf:"auth" validate:"required"`
+	Redis         RedisConfig          `koanf:"redis" validate:"required"`
+	Integration   IntegrationConfig    `koanf:"integration" validate:"required"`
 	Observability *ObservabilityConfig `koanf:"observability"`
 }
 ```
@@ -25,14 +28,14 @@ type Config struct {
 
 ```go
 type Database struct {
-	Pool   *pgxpool.Pool
-	Logger zerolog.Logger
+	Pool *pgxpool.Pool
+	log  *zerolog.Logger
 }
 
-const pingTimeout = 10 * time.Second
+const DatabasePingTimeout = 10
 ```
 
-حقلان فقط: المجمّع، ومسجّل لتوثيق ما يحدث عند الاتصال. و`pingTimeout` يمنع انتظارًا لا نهائيًا حين تكون قاعدة البيانات غير متاحة؛ بعد عشر ثوانٍ يُبلَّغ عن الخطأ بدل أن يتعلّق الطلب.
+حقلان فقط: المجمّع، ومسجّل غير مُصدَّر (`log`) لتوثيق ما يحدث عند الاتصال. و`DatabasePingTimeout` ثابت بالثواني يمنع انتظارًا لا نهائيًا حين تكون قاعدة البيانات غير متاحة؛ بعد عشر ثوانٍ يُبلَّغ عن الخطأ بدل أن يتعلّق الطلب.
 
 ## التسجيل والرصد في ملف واحد
 
@@ -40,24 +43,29 @@ const pingTimeout = 10 * time.Second
 
 ```go
 type LoggerService struct {
-	nrApp newrelic.Application
+	nrApp *newrelic.Application
 }
 
-func NewLoggerService(cfg *ObservabilityConfig) *LoggerService {
+func NewLoggerService(cfg *config.ObservabilityConfig) *LoggerService {
 	service := &LoggerService{}
-	if cfg == nil || cfg.LicenseKey == "" {
+
+	if cfg.NewRelic.LicenseKey == "" {
 		return service
 	}
-	opts := []newrelic.ConfigOption{
+
+	var configOptions []newrelic.ConfigOption
+	configOptions = append(configOptions,
 		newrelic.ConfigAppName(cfg.ServiceName),
-		newrelic.ConfigLicense(cfg.LicenseKey),
-		newrelic.ConfigAppLogForwardingEnabled(true),
-		newrelic.ConfigDistributedTracerEnabled(true),
-	}
-	app, err := newrelic.NewApplication(opts...)
+		newrelic.ConfigLicense(cfg.NewRelic.LicenseKey),
+		newrelic.ConfigAppLogForwardingEnabled(cfg.NewRelic.AppLogForwardingEnabled),
+		newrelic.ConfigDistributedTracerEnabled(cfg.NewRelic.DistributedTracingEnabled),
+	)
+
+	app, err := newrelic.NewApplication(configOptions...)
 	if err != nil {
 		return service
 	}
+
 	service.nrApp = app
 	return service
 }
@@ -70,19 +78,45 @@ func NewLoggerService(cfg *ObservabilityConfig) *LoggerService {
 ## مسجّل التطبيق
 
 ```go
-func newLogger(cfg *ObservabilityConfig, svc *LoggerService) zerolog.Logger {
-	level := zerolog.DebugLevel
-	if cfg.Env == "production" {
-		level = zerolog.InfoLevel
+func NewLoggerWithService(cfg *config.ObservabilityConfig, loggerService *LoggerService) zerolog.Logger {
+	level := cfg.GetLogLevel()
+
+	var logLevel zerolog.Level
+	switch level {
+	case "debug":
+		logLevel = zerolog.DebugLevel
+	case "info":
+		logLevel = zerolog.InfoLevel
+	case "warn":
+		logLevel = zerolog.WarnLevel
+	case "error":
+		logLevel = zerolog.ErrorLevel
+	default:
+		logLevel = zerolog.InfoLevel
 	}
+
+	zerolog.TimeFieldFormat = "2006-01-02 15:04:05"
+	zerolog.ErrorStackMarshaler = pkgerrors.MarshalStack
+
 	var writer io.Writer
-	if cfg.Env == "production" && cfg.LogFormat == "json" {
-		writer = svc.App()
+	if cfg.IsProduction() && cfg.Logging.Format == "json" {
+		baseWriter := os.Stdout
+		if loggerService != nil && loggerService.nrApp != nil {
+			writer = zerologWriter.New(baseWriter, loggerService.nrApp)
+		} else {
+			writer = baseWriter
+		}
 	} else {
-		writer = zerolog.ConsoleWriter{Out: os.Stdout, TimeFormat: time.RFC3339}
+		writer = zerolog.ConsoleWriter{Out: os.Stdout, TimeFormat: "2006-01-02 15:04:05"}
 	}
-	return zerolog.New(writer).Level(level).With().Timestamp().
-		Str("service", cfg.ServiceName).Str("env", cfg.Env).Logger()
+
+	return zerolog.New(writer).
+		Level(logLevel).
+		With().
+		Timestamp().
+		Str("service", cfg.ServiceName).
+		Str("environment", cfg.Environment).
+		Logger()
 }
 ```
 
@@ -90,53 +124,93 @@ func newLogger(cfg *ObservabilityConfig, svc *LoggerService) zerolog.Logger {
 
 ## مسجّل لقاعدة البيانات
 
-قيمة عملية أكبر تأتي من مسجّل منفصل لمشغّل pgx: يُظهر الاستعلام المنفَّذ، ووسائطه، وزمن تنفيذه.
+البناء نفسه يستحق القراءة: عنوان الخادم يُجمَع بـ `net.JoinHostPort`، وكلمة المرور تُرمَّز قبل وضعها في الرابط، ثم يُبنى DSN ويُمرَّر إلى `pgxpool.ParseConfig`:
 
 ```go
-FormatFieldValue: func(i any, value []byte) []byte {
-	switch i {
-	case zerolog.StringType:
-		return []byte(truncate(string(value), 200))
-	case zerolog.BytesType:
-		var pretty bytes.Buffer
-		_ = json.Indent(&pretty, value, "", "  ")
-		return pretty.Bytes()
+func New(cfg *config.Config, logger *zerolog.Logger, loggerService *loggerConfig.LoggerService) (*Database, error) {
+	hostPort := net.JoinHostPort(cfg.Database.Host, strconv.Itoa(cfg.Database.Port))
+
+	encodedPassword := url.QueryEscape(cfg.Database.Password)
+	dsn := fmt.Sprintf("postgres://%s:%s@%s/%s?sslmode=%s",
+		cfg.Database.User,
+		encodedPassword,
+		hostPort,
+		cfg.Database.Name,
+		cfg.Database.SSLMode,
+	)
+
+	pgxPoolConfig, err := pgxpool.ParseConfig(dsn)
+	if err != nil {
+		return nil, fmt.Errorf("failed to parse pgx pool config: %w", err)
 	}
-	return value
-}
+
+	if loggerService != nil && loggerService.GetApplication() != nil {
+		pgxPoolConfig.ConnConfig.Tracer = nrpgx5.NewTracer()
+	}
+
+	if cfg.Primary.Env == "local" {
+		globalLevel := logger.GetLevel()
+		pgxLogger := loggerConfig.NewPgxLogger(globalLevel)
+		localTracer := &tracelog.TraceLog{
+			Logger:   pgxzero.NewLogger(pgxLogger),
+			LogLevel: tracelog.LogLevel(loggerConfig.GetPgxTraceLogLevel(globalLevel)),
+		}
+		if pgxPoolConfig.ConnConfig.Tracer != nil {
+			pgxPoolConfig.ConnConfig.Tracer = &multiTracer{
+				tracers: []any{pgxPoolConfig.ConnConfig.Tracer, localTracer},
+			}
+		} else {
+			pgxPoolConfig.ConnConfig.Tracer = localTracer
+		}
+	}
+	// ... pool creation, ping, and Close() follow
 ```
 
-الاقتطاع عند 200 حرف مقصود: استعلام بجُمَل ربط كثيرة يملأ الطرفية ويصبح غير مقروء. والوسائط تُنسَّق كـ JSON ليمكن قراءتها.
+ولاحظ ترتيب المتتبّعات: متتبّع الرصد أولًا، ثم متتبّع التسجيل المحلي مغلّفًا في `multiTracer`. والتسجيل المحلي مشروط بأن تكون البيئة `local`، فلا تُثقل الطرفية في الإنتاج بما يُرسَل أصلًا إلى لوحة الرصد.
 
 ## الأخطاء والوسطاء
 
 الخطأ في هذا القالب قيمة تحمل حالتها، لا نصًّا فقط:
 
 ```go
-type Error struct {
-	Status  int
-	Code    string
-	Message string
-	Err     error
+type HTTPError struct {
+	Code     string       `json:"code"`
+	Message  string       `json:"message"`
+	Status   int          `json:"status"`
+	Override bool         `json:"override"`
+	// field level errors
+	Errors []FieldError `json:"errors"`
+	// action to be taken
+	Action *Action `json:"action"`
 }
 
-func (e *Error) Error() string { return e.Message }
-func (e *Error) Unwrap() error { return e.Err }
+func (e *HTTPError) Error() string {
+	return e.Message
+}
 ```
 
 والمعالج المركزي في Echo يحوّل هذا الخطأ إلى استجابة HTTP واحدة الشكل، فيصبح كل ردّ خطأ في التطبيق بالبنية نفسها:
 
 ```go
-e.HTTPErrorHandler = func(err error, c echo.Context) {
-	var appErr *Error
-	if !errors.As(err, &appErr) {
-		appErr = &Error{Status: http.StatusInternalServerError, Code: "internal", Message: "unexpected error"}
+func (global *GlobalMiddlewares) GlobalErrorHandler(err error, c echo.Context) {
+	var httpErr *errs.HTTPError
+	if !errors.As(err, &httpErr) {
+		var echoErr *echo.HTTPError
+		if errors.As(err, &echoErr) {
+			if echoErr.Code == http.StatusNotFound {
+				err = errs.NewNotFoundError("Route not found", false, nil)
+			}
+		} else {
+			// sqlerr turns database errors into application errors
+			err = sqlerr.HandleError(err)
+		}
 	}
-	c.JSON(appErr.Status, map[string]string{"code": appErr.Code, "message": appErr.Message})
-}
+	// ... then render code, message, status and field errors
 ```
 
 والفائدة أن المعالج لا يعرف شكل الخطأ ولا كيف يُعرض، ولا يعيد كتابة الاستجابة في كل موضع: يرمي خطأ دلاليًا، ويتولّى الوسيط الباقي.
+
+![لقطة من الفيديو: قاعدة البيانات والأخطاء والوسطاء](/images/go-production/database-and-errors.png)
 
 ## المراجع
 

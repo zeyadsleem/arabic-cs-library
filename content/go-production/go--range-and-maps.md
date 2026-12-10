@@ -75,6 +75,8 @@ for key, value := range m {
 
 والقاعدة العملية: **البنية للتخزين، والقائمة للبحث**. البنية تصف شكل البيانات التي تعرف حقولها مسبقًا، وهي ما تُفكّ إليه استجابات JSON ذات الحقول المعروفة. والقائمة تُستخدم حين تكون المفاتيح غير معروفة سلفًا أو متغيّرة، مثل رؤوس HTTP، أو JSON لا تعرف مفاتيحه، أو فهرس تبحث فيه كثيرًا.
 
+![لقطة من الفيديو: المرور على القطاعات والقوائم](/images/go-production/range-and-maps.png)
+
 ## المراجع
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=11853s) — أقسام «loop over slices» و«maps» و«when to use maps and structs»
