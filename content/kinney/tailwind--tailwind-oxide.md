@@ -19,7 +19,7 @@ source: "https://stevekinney.com/courses/tailwind/tailwind-oxide"
 - **القوائم الآمنة:** استخدم `@source inline()` في CSS (لا JavaScript)
 - **استبعاد صريح:** `@source not inline()`
 
-## مقارنة بالطريقة الأقدم
+## Compared with the older approach (مقارنة بالطريقة الأقدم)
 
 - **الأداء:** بناءات كاملة أسرع 10 مرات (105ms مقابل 960ms)، وبناءات تزايدية أسرع 100 مرة
 - **تجربة المطوّر:** كشف بلا تهيئة، وتهيئة أولًا بـ CSS (دون `tailwind.config.js`)
