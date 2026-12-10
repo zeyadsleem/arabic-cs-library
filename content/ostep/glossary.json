@@ -100,6 +100,12 @@
       "firstSection": "5.1"
     },
     {
+      "en": "completely fair scheduler (CFS)",
+      "ar": "المجدول العادل تمامًا",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9.7"
+    },
+    {
       "en": "computer architecture",
       "ar": "معمارية الحواسيب",
       "firstPage": "preface--index",
@@ -406,6 +412,12 @@
       "firstSection": "4.1"
     },
     {
+      "en": "lottery scheduling",
+      "ar": "الجدولة باليانصيب",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9"
+    },
+    {
       "en": "mechanisms",
       "ar": "الآليات",
       "firstPage": "preface--index",
@@ -453,6 +465,12 @@
       "ar": "تعدّد البرمجة",
       "firstPage": "intro--index",
       "firstSection": "2.6"
+    },
+    {
+      "en": "niceness",
+      "ar": "اللطف",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9.7"
     },
     {
       "en": "non-determinism",
@@ -665,6 +683,12 @@
       "firstSection": "4.1"
     },
     {
+      "en": "proportional share",
+      "ar": "الحصة التناسبية",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9"
+    },
+    {
       "en": "protection",
       "ar": "الحماية",
       "firstPage": "intro--index",
@@ -687,6 +711,12 @@
       "ar": "جاهزة",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.4"
+    },
+    {
+      "en": "red-black tree",
+      "ar": "الشجرة الحمراء-السوداء",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9.7"
     },
     {
       "en": "redirecting",
@@ -857,6 +887,12 @@
       "firstSection": "7.7"
     },
     {
+      "en": "stride scheduling",
+      "ar": "الجدولة بالخطوة",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9.6"
+    },
+    {
       "en": "superuser",
       "ar": "المستخدم الخارق",
       "firstPage": "cpu-api--index",
@@ -879,6 +915,30 @@
       "ar": "الخيوط",
       "firstPage": "preface--index",
       "firstSection": "preface"
+    },
+    {
+      "en": "ticket",
+      "ar": "التذكرة",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "ticket currency",
+      "ar": "عملة التذاكر",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9.2"
+    },
+    {
+      "en": "ticket inflation",
+      "ar": "تضخّم التذاكر",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9.2"
+    },
+    {
+      "en": "ticket transfer",
+      "ar": "نقل التذاكر",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9.2"
     },
     {
       "en": "time sharing",
@@ -993,6 +1053,12 @@
       "ar": "نظام الذاكرة الافتراضية",
       "firstPage": "dialogue-threeeasy--index",
       "firstSection": "chapter 1 dialogue"
+    },
+    {
+      "en": "virtual runtime",
+      "ar": "زمن التشغيل الظاهري",
+      "firstPage": "cpu-sched-lottery--index",
+      "firstSection": "9.7"
     },
     {
       "en": "virtualization",
