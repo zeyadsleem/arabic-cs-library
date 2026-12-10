@@ -196,6 +196,12 @@
       "firstSection": "16.5"
     },
     {
+      "en": "compare-and-swap",
+      "ar": "المقارنة والتبديل",
+      "firstPage": "threads-locks--index",
+      "firstSection": "28.9"
+    },
+    {
       "en": "completely fair scheduler (CFS)",
       "ar": "المجدول العادل تمامًا",
       "firstPage": "cpu-sched-lottery--index",
@@ -368,6 +374,12 @@
       "ar": "العدالة",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.2"
+    },
+    {
+      "en": "fetch-and-add",
+      "ar": "الجلب والجمع",
+      "firstPage": "threads-locks--index",
+      "firstSection": "28.11"
     },
     {
       "en": "FIFO",
@@ -592,6 +604,12 @@
       "firstSection": "10.5"
     },
     {
+      "en": "load-linked",
+      "ar": "التحميل المرتبط",
+      "firstPage": "threads-locks--index",
+      "firstSection": "28.10"
+    },
+    {
       "en": "loading",
       "ar": "تحميل",
       "firstPage": "cpu-intro--index",
@@ -602,6 +620,12 @@
       "ar": "المتغيّرات المحلية",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.1"
+    },
+    {
+      "en": "lock",
+      "ar": "قفل",
+      "firstPage": "threads-locks--index",
+      "firstSection": "28"
     },
     {
       "en": "lottery scheduling",
@@ -959,6 +983,12 @@
       "firstSection": "8.3"
     },
     {
+      "en": "priority inversion",
+      "ar": "انقلاب الأولوية",
+      "firstPage": "threads-locks--index",
+      "firstSection": "28.14"
+    },
+    {
       "en": "privileged mode",
       "ar": "نمط امتياز",
       "firstPage": "cpu-mechanisms--index",
@@ -1259,6 +1289,12 @@
       "firstSection": "19.2"
     },
     {
+      "en": "spin lock",
+      "ar": "قفل دوران",
+      "firstPage": "threads-locks--index",
+      "firstSection": "28.8"
+    },
+    {
       "en": "splitting",
       "ar": "التقسيم",
       "firstPage": "vm-freespace--index",
@@ -1301,6 +1337,12 @@
       "firstSection": "7.7"
     },
     {
+      "en": "store-conditional",
+      "ar": "التخزين الشرطي",
+      "firstPage": "threads-locks--index",
+      "firstSection": "28.10"
+    },
+    {
       "en": "stride scheduling",
       "ar": "الجدولة بالخطوة",
       "firstPage": "cpu-sched-lottery--index",
@@ -1341,6 +1383,12 @@
       "ar": "المحلية الزمنية",
       "firstPage": "vm-tlbs--index",
       "firstSection": "19.2"
+    },
+    {
+      "en": "test-and-set",
+      "ar": "الاختبار والضبط",
+      "firstPage": "threads-locks--index",
+      "firstSection": "28.7"
     },
     {
       "en": "thrashing",
@@ -1491,6 +1539,12 @@
       "ar": "زمن الاستدارة",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.2"
+    },
+    {
+      "en": "two-phase lock",
+      "ar": "قفل ثنائي الطور",
+      "firstPage": "threads-locks--index",
+      "firstSection": "28.16"
     },
     {
       "en": "user",
