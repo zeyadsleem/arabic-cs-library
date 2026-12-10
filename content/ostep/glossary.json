@@ -1673,6 +1673,24 @@
       "firstSection": "37.2"
     },
     {
+      "en": "security enclave",
+      "ar": "معقل أمني",
+      "firstPage": "security-intro--index",
+      "firstSection": "53.2"
+    },
+    {
+      "en": "security goal",
+      "ar": "هدف أمني",
+      "firstPage": "security-intro--index",
+      "firstSection": "53.3"
+    },
+    {
+      "en": "security policy",
+      "ar": "سياسة أمنية",
+      "firstPage": "security-intro--index",
+      "firstSection": "53.3"
+    },
+    {
       "en": "seek time",
       "ar": "زمن البحث",
       "firstPage": "file-disks--index",
@@ -2169,6 +2187,12 @@
       "ar": "الافتراضية",
       "firstPage": "preface--index",
       "firstSection": "preface"
+    },
+    {
+      "en": "weakest link",
+      "ar": "الحلقة الأضعف",
+      "firstPage": "security-intro--index",
+      "firstSection": "53.5"
     },
     {
       "en": "wear leveling",
