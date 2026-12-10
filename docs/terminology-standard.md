@@ -121,6 +121,14 @@ A pull request that conflicts with `main` gets no checks at all. GitHub cannot b
 
 The rule: if a pull request's mergeable state stays `unknown` for more than a minute or two, treat it as conflicting. Merge `main` in, resolve, push the conflict-free head, and wait: the run appears within seconds. Never merge on the assumption that checks are coming.
 
+**CI never runs on a push to a feature branch.** The workflow triggers on
+`pull_request` and on a push to `main`, and on nothing else. A branch that is
+pushed and left without a pull request has no checks and never will, so waiting
+for one is waiting for something that cannot appear: the run exists only once the
+pull request does. Open the pull request first, then read the run on its head. An
+agent that spent an afternoon waiting on a green check for a branch with no pull
+request was waiting on a job that was never queued.
+
 While you are still building a branch, commit only the pages and generated files your own course produced, so you do not pick up another agent's half-built output. That is a mid-branch habit, not the push-time rule. At push time a full regenerate and a full commit of the generated tree is what CI expects.
 
 ## The acceptance check for a heading or terminology pass
@@ -143,6 +151,28 @@ and `src/lib/generated` matches what the generators produce, which is the invari
 enforces with `git diff --exit-code`. If the tree is dirty, the branch that landed last
 committed stale artifacts: regenerate and commit the result in the next pull request
 rather than leaving `main` broken for everyone else.
+
+### What a zero from the heading check covers
+
+`node scripts/check-headings.mjs <course> --against origin/main` on a branch head
+is the test for a pass: the branch's own diff against `main`, so the number is
+what that pass changed and nothing older. A `clipped-arabic 0` from it means the
+pass shortened no Arabic it touched. It does not mean the course is aligned.
+
+Alignment needs a source page to compare a heading against, and 43 of the 53
+courses have none: their pages are split per section
+(`ch_counting--secadvpie.md`) while `content-src/<course>/` holds one file per
+chapter (`ch_counting.md`). There the checker runs only the no-Latin scan; the
+lost-marker and shortened-Arabic checks never run, so a clean result is thinner
+than it looks. The checker prints those courses on stderr as `unaudited (N
+course(s), no source in content-src to align against)`, so the zero can be read
+for what it is.
+
+The gap is not closed by keeping a base commit per course. That was tried and
+dropped: one of the recorded bases was not an ancestor of `main`, so it compared
+the published Arabic against a shortened copy and reported 47 where the real
+count was 139. A reference that has to be maintained per course goes wrong
+quietly; `origin/main` cannot.
 
 ## Adding English never changes the Arabic that was already there
 
