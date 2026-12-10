@@ -116,6 +116,14 @@ const listCourses = () => fs.readdirSync(contentDir, { withFileTypes: true })
   .map((entry) => entry.name)
   .filter((name) => fs.readdirSync(path.join(contentDir, name)).some((file) => file.endsWith('.md')));
 
+// A gate handed nothing must refuse to report clean. Running with no course
+// and no --all used to sweep the library, which reads as a pass when the caller
+// meant to check one course and got the argument wrong.
+if (flags.gate && !courses.length && !flags.all) {
+  console.error('check-spans --gate needs a course name or --all: refusing to report a clean run on nothing.');
+  process.exit(2);
+}
+
 const selected = flags.all || !courses.length ? listCourses() : courses;
 const results = [];
 let total = 0;
@@ -160,6 +168,7 @@ if (flags.json) {
   }
   const clean = results.filter((r) => !r.hits.length).length;
   console.log(`${results.length} course(s): ${clean} clean, ${results.length - clean} with hits, ${total} hit(s)`);
+  if (flags.gate) console.log(`gate: ${total ? 'fail' : 'pass'} (${results.length} course(s) checked)`);
 }
 
 process.exitCode = flags.gate && total ? 1 : 0;
