@@ -19,8 +19,8 @@
           <td dir="ltr" class="en">{term.en}</td>
           <td dir="rtl" class="ar">{term.ar}</td>
           <td class="where">
-            {#if term.firstPage}
-              <a href="/book/{book.id}/{term.firstPage.split('--')[0]}/{term.firstPage.split('--')[1] || 'index'}">{term.firstSection || term.firstPage}</a>
+            {#if term.href}
+              <a href={term.href}>{term.firstSection || term.firstPage}</a>
             {:else}
               {term.firstSection || ''}
             {/if}

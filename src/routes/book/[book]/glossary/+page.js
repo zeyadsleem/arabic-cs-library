@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { books, getBook, getGlossary } from '$lib/content.js';
+import { books, getBook, getGlossary, sectionPath } from '$lib/content.js';
 
 export const entries = () =>
   import('$lib/content.js').then(({ books: all, getGlossary: gloss }) =>
@@ -12,5 +12,14 @@ export async function load({ params }) {
   if (!book || !glossary) {
     throw error(404, 'لا يوجد معجم لهذا الكتاب');
   }
-  return { book, glossary };
+  const terms = glossary.terms.map((term) => {
+    const [chapterKey, slug] = String(term.firstPage || '').split('--');
+    return {
+      ...term,
+      href: chapterKey
+        ? sectionPath(params.book, chapterKey, slug || 'index')
+        : null,
+    };
+  });
+  return { book, glossary: { ...glossary, terms } };
 }
