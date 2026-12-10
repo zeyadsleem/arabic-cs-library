@@ -16,6 +16,7 @@
     "check:kinney": "node scripts/check-kinney.mjs",
     "check:links": "node scripts/check-links.mjs",
     "check:glosses": "node scripts/check-glosses.mjs",
+    "check:headings": "node scripts/check-headings.mjs",
     "test:content": "node --test tests/generated-base-path.test.mjs tests/frontend-architecture.test.mjs tests/mit-6100l-content.test.mjs tests/tanstack.test.mjs tests/translation-rules.test.mjs tests/backend-first-principles.test.mjs tests/go-tasker.test.mjs",
     "test:import": "node --test tests/mit-6100l.test.mjs",
     "test:tour": "node --test tests/tour/*.test.js && playwright test",
