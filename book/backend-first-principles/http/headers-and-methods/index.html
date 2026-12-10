@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            if (prefs && prefs.font === 'naskh') {
+              document.documentElement.dataset.readingFont = 'naskh';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link href="../../../../_app/immutable/entry/start.05c0fCb-.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DbPcLvXY.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/ndcKfvAt.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.ckUxQSkO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CbEz2UFN.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CIZ7-Aep.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CwFC6G-9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dl08Th49.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.DRNm-3r2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dmz4soyV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="الرؤوس والطرق ومعنى انعدام الأثر — فهم HTTP: من هنا تبدأ هندسة الخلفية"/><!----><title>الرؤوس والطرق ومعنى انعدام الأثر | هندسة الخلفية من المبادئ الأولى</title>
+		<link href="../../../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/backend-first-principles">هندسة الخلفية من المبادئ الأولى</a> <span class="reader-bar__chapter">› فهم HTTP: من هنا تبدأ هندسة الخلفية</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 5 من 5">5 / 5</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/backend-first-principles/http/index">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/backend-first-principles/http/cors">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>خريطة الطريق إلى هندسة الخلفية</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/roadmap/index">خريطة هندسة الخلفية</a></li><li><a href="../../../../book/backend-first-principles/roadmap/request-lifecycle">رحلة الطلب داخل الخادم</a></li><li><a href="../../../../book/backend-first-principles/roadmap/running-in-production">النصف الثاني من الخريطة: التشغيل</a></li><!--]--></ul><h3>طريق مهندس الخلفية الحقيقي</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/path/index">طريق المهندس: ثلاث مراحل</a></li><!--]--></ul><h3>ما الخلفية وكيف تعمل ولماذا نحتاجها</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/what-is-backend/index">ما الخلفية، وكيف يصل إليها الطلب</a></li><li><a href="../../../../book/backend-first-principles/what-is-backend/why-frontends-need-one">لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية</a></li><!--]--></ul><h3>لماذا نتعلّم هندسة الخلفية من المبادئ الأولى</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/benefits/index">ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى</a></li><!--]--></ul><h3 class="active-chapter">فهم HTTP: من هنا تبدأ هندسة الخلفية</h3> <ul><!--[--><li><a href="../../../../book/backend-first-principles/http/index">ما HTTP، وكيف تطوّر، وكيف تبدو رسائله</a></li><li><a href="../../../../book/backend-first-principles/http/headers-and-methods" class="active">الرؤوس والطرق ومعنى انعدام الأثر</a></li><li><a href="../../../../book/backend-first-principles/http/cors">الطريقة OPTIONS وتدفّق CORS</a></li><li><a href="../../../../book/backend-first-principles/http/status-codes">رموز حالة الردّ</a></li><li><a href="../../../../book/backend-first-principles/http/caching-and-the-wire">التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>الرؤوس والطرق ومعنى انعدام الأثر</h1> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li><a href="#الرؤوس-أزواج-مفتاح-وقيمة">الرؤوس: أزواج مفتاح وقيمة</a></li><li><a href="#مثال-الطرد">مثال الطرد</a></li><li><a href="#أنواع-الرؤوس">أنواع الرؤوس</a></li><li><a href="#قابلية-الامتداد-والتحكم-عن-بعد">قابلية الامتداد والتحكم عن بعد</a></li><li><a href="#الطرق-نية-الطلب">الطرق: نيّة الطلب</a></li><li><a href="#انعدام-الأثر">انعدام الأثر</a></li><li><a href="#المراجع">المراجع</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="الرؤوس-أزواج-مفتاح-وقيمة">الرؤوس: أزواج مفتاح وقيمة</h2>
+<p>الرؤوس أكبر جزء من الرسالة، في الطلب وفي الردّ. وهي على مستوى عالٍ أزواج مفتاحٍ وقيمة، معطيات مختلفة تُرسل مع الطلب أو تُستقبل مع الردّ.</p>
+<p>والسؤال الذي يطرحه المؤلف: لماذا نحتاج إليها؟ لماذا لا نضع هذه القيم في العنوان أو في جسم الطلب، ولماذا ننشئ قسمًا مستقلًا لمعطياتٍ عن الطلب أو الردّ؟</p>
+<h2 id="مثال-الطرد">مثال الطرد</h2>
+<p>يشبّه المؤلف الرؤوس بما نكتبه على الطرد لا داخله. نرسل طرودًا ونستقبلها، وعليها عنوان المرسل والمستقبل ورقم الهاتف والرمز البريدي وغيرها. فهل نضع هذه المعلومات داخل الطرد أم نكتبها على سطحه؟ نكتبها على سطحه، لأن من ينقل الطرد من المرسل إلى المستقبل يحتاج أن يعرف معلوماتٍ ليمرّره عبر وسائل نقل مختلفة، ولو كانت في الداخل لاحتاج أن يفتح الطرد في كل محطة، وكل من أراد أن يعرف العنوان احتاج أن يفتحه.</p>
+<p>معطيات الطرد على سطحه تعطي طريقًا سريعًا لفحص ما يخصّه. ورؤوس <code>HTTP</code> شبيهة بذلك، لكن استعمالاتها أوسع.</p>
+<h2 id="أنواع-الرؤوس">أنواع الرؤوس</h2>
+<p><strong>رؤوس الطلب</strong> يرسلها العميل إلى الخادم ليعطي معلومات عن الطلب نفسه: <code>User-Agent</code> يعرّف نوع العميل، أمتصفح هو أم أداة مثل <code>Postman</code> أم خادم أم تطبيق هاتف؛ و<code>Authorization</code> يحمل بيانات الاعتماد، مثل رمز حامل، ليعرف الخادم المستخدم؛ و<code>Accept</code> يقول ما نوع المحتوى المنتظر، <code>JSON</code> أو نص أو ملف <code>HTML</code>. فائدة هذه الرؤوس أن الخادم يفهم بيئة العميل وتفضيلاته وقدراته.</p>
+<p><strong>الرؤوس العامة</strong> تُستعمل في الطلب والردّ معًا، وتحمل معطياتٍ عن الرسالة نفسها: تاريخ الرسالة، وآليات التخزين المؤقت مثل منع التخزين أو تحديد مدته، ومعلومات الاتصال، أيُبقى مفتوحًا أم يُغلق.</p>
+<p><strong>رؤوس التمثيل</strong> تخصّ تمثيل المورد المنقول، في جسم الطلب أو في الردّ: <code>Content-Type</code> يصف نوع الوسيط، <code>JSON</code> أو <code>HTML</code>؛ و<code>Content-Length</code> يصف حجم المورد بالبايت؛ و<code>Content-Encoding</code> يبيّن أي ترميز، مثل الضغط؛ و<code>ETag</code> معرّف فريد يُستعمل في التخزين المؤقت غالبًا. وغرضها أن يعرف الطرفان كيف يفسّران الجسم ويعالجانه.</p>
+<p><strong>رؤوس الأمان</strong> ترفع أمان الطلب والردّ بضبط سلوكيات تحميل المحتوى وملفات تعريف الارتباط والتشفير: <code>HSTS</code> يفرض أن يكون التواصل مع الخادم عبر <code>HTTPS</code> وحده فيمنع الهبوط إلى بروتوكول أقل أمانًا؛ وسياسة أمان المحتوى (<code>Content-Security-Policy</code>) تقيّد مصادر تحميل <code>JavaScript</code> و<code>CSS</code> والصور فتكبح هجمات الحقن عبر المواقع؛ و<code>X-Frame-Options</code> يمنع تضمين الصفحة في إطار فيحدّ من هجمات النقر المخفي؛ و<code>X-Content-Type-Options</code> يمنع المتصفح من تخمين نوع المحتوى فيمنع هجوم تخمين النوع؛ وملفات تعريف الارتباط تحمل رايتَي <code>HttpOnly</code> و<code>Secure</code> فتصير غير متاحة لـ<code>JavaScript</code> ولا تُرسل إلا عبر <code>HTTPS</code>.</p>
+<pre><code class="language-http"><span class="hljs-attribute">User-Agent</span><span class="hljs-punctuation">: </span>Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Safari/537.36
+<span class="hljs-attribute">Authorization</span><span class="hljs-punctuation">: </span>Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+<span class="hljs-attribute">Accept</span><span class="hljs-punctuation">: </span>application/json
+<span class="hljs-attribute">Content-Type</span><span class="hljs-punctuation">: </span>application/json
+<span class="hljs-attribute">Content-Length</span><span class="hljs-punctuation">: </span>123
+</code></pre>
+<p><img src="/arabic-cs-library/images/backend-first-principles/http--headers-and-methods--request-headers.jpg" alt="الرؤوس التي تُرسل مع الطلب كما عدّدها المؤلف: User-Agent وAuthorization وCookie وAccept"></p>
+<h2 id="قابلية-الامتداد-والتحكم-عن-بعد">قابلية الامتداد والتحكم عن بعد</h2>
+<p>فكرتان تلاحظهما في الرؤوس. الأولى قابلية الامتداد: <code>HTTP</code> بروتوكول قابل للامتداد لأن الرؤوس تُضاف أو تُخصّص دون تغيير البروتوكول نفسه، فيكفي أن تضيف معطىً فيتغيّر مسار التفاعل كله بحسبه. ويمكن تعريف رؤوس لأغراض مختلفة، منها تعزيز الأمان كما رأينا، ومنها رؤوس خاصة يبتكرها المطوّرون لتطبيقهم، ومنها تفاوض المحتوى حيث تتيح رؤوس <code>Accept</code> و<code>Accept-Language</code> و<code>Accept-Encoding</code> للخادم أن يقدّم نسخًا مختلفة من المحتوى بحسب تفضيل العميل.</p>
+<p>والثانية أن الرؤوس تعمل كجهاز تحكم عن بعد في الخادم: تتيح للعميل أن يرسل تعليمات وتفضيلات تؤثّر في كيفية معالجة الطلب والردّ. يطلب العميل صيغة <code>HTML</code> فيأتيه <code>HTML</code>، ويطلب <code>JSON</code> فيأتيه <code>JSON</code>؛ ويتحكم الخادم بمدة التخزين المؤقت عبر رؤوس مثل <code>Cache-Control</code> و<code>Expires</code>؛ ويُصادق العميل نفسه برأس <code>Authorization</code> فيؤثّر في قرارات التحكم في الوصول.</p>
+<h2 id="الطرق-نية-الطلب">الطرق: نيّة الطلب</h2>
+<p>الطرق موجودة لتمثّل أنواع الأفعال التي يطلبها العميل من الخادم، ليكون لكل طلب معناه بدل أن تفعل كل الطلبات الشيء نفسه. والكلمة المفتاحية هنا النيّة: الطريقة تعطي معنى دلاليًا واضحًا لكل فعل.</p>
+<p><code>GET</code> لجلب بيانات من الخادم، ولا ينبغي أن يغيّر شيئًا فيه. و<code>POST</code> لإنشاء بيانات في الخادم، وله جسم، إذ كيف ترسل بيانات المستخدم من دونه؟ و<code>PATCH</code> لتحديث بيانات، مثل صفحة ملف شخصي يحدّث فيها المستخدم اسمه، وله أيضًا جسم. و<code>PUT</code> للتحديث كذلك، لكن ما يأتي في جسمه يستبدل المورد السابق استبدالًا كاملًا، أما <code>PATCH</code> فاستبدال جزئي انتقائي. ويلفت المؤلف إلى أن مطوّرين كثيرين يستعملون <code>PUT</code> حيث يجب أن يستعملوا <code>PATCH</code>، فيخالفون الدلالة، والقاعدة العملية أن تستعمل <code>PATCH</code> إلا إذا كانت لك حاجة محددة إلى <code>PUT</code>. و<code>DELETE</code> لحذف مورد من الخادم.</p>
+<p><img src="/arabic-cs-library/images/backend-first-principles/http--headers-and-methods--methods.jpg" alt="الطرق الخمس كما كتبها المؤلف، وفي وسطها كلمة النيّة"></p>
+<h2 id="انعدام-الأثر">انعدام الأثر</h2>
+<p>في سياق الطرق تبرز فكرة انعدام الأثر: أن تُنادى الطريقة مرات متعددة ويُتوقّع الناتج نفسه. فـ<code>GET</code> بلا أثر لأن جلب البيانات لا يغيّرها أيًا كان عدد المرات. و<code>PUT</code> كذلك لأن الاستبدال الكامل يعطي النتيجة نفسها في كل مرة. و<code>DELETE</code> كذلك لأن المورد يُحذف مرة واحدة، والنتيجة في كل مرة أنه محذوف.</p>
+<p>أما <code>POST</code> فليس بلا أثر: لو أن مستخدمًا أنشأ ملاحظة بطلب <code>POST</code> نجح في المرة الأولى فأنشأ ملاحظة، ثم كرّر الطلب نفسه فأنشأ ملاحظة ثانية، فالعملية نفسها تعطي نتيجتين مختلفتين، ولهذا تُعدّ <code>POST</code> طريقة ذات أثر.</p>
+<h2 id="المراجع">المراجع</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=a3C1DMswClQ&amp;t=549s">الفيديو على يوتيوب</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP">رؤوس HTTP، MDN</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc9110.html">الطرق في مواصفة HTTP الدلالية، RFC 9110</a></li>
+</ul>
+<!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/backend-first-principles/http/index"><span class="prev-next__label">السابق</span> <span class="prev-next__title">ما HTTP، وكيف تطوّر، وكيف تبدو رسائله</span></a><!--]--> <!--[0--><a href="../../../../book/backend-first-principles/http/cors"><span class="prev-next__label">التالي</span> <span class="prev-next__title">الطريقة OPTIONS وتدفّق CORS</span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_167ha2 = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.05c0fCb-.js"),
+						import("../../../../_app/immutable/entry/app.ckUxQSkO.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
