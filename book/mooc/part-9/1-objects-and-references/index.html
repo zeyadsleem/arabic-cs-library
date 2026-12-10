@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.D_HU6EDW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DaQrKAog.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.CaF9R1zz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D93GRWir.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CHGkl6Rs.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DeqKDsq0.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.efWnguMn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CIKQcX26.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.fPrtyDZT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.VKLYA88J.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CVEeKLCA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DC1-vfnl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RkUqVh3Y.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dkn_WYNg.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.dM2xnpn6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/mQnH3E0n.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BqInAd8m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CW3Lzxpb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CYfOMNwn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BE6Gs0w8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -85,7 +85,7 @@
 <li>ستعرف كيف يمكن تمرير الكائنات بوصفها أوسيطًا</li>
 </ul>
 </blockquote>
-<p>كل قيمة في Python هي كائن. فأي كائن تنشئه بناءً على صنف (class) حدّدته بنفسك يعمل تمامًا مثل أي كائن «عادي» من Python. وعلى سبيل المثال، يمكن تخزين الكائنات في قائمة:</p>
+<p>كل قيمة في Python هي كائن. فأي كائن تنشئه بناءً على <strong>class (صنف)</strong> حدّدته بنفسك يعمل تمامًا مثل أي كائن «عادي» من Python. وعلى سبيل المثال، يمكن تخزين الكائنات في قائمة:</p>
 <pre><code class="language-python"><span class="hljs-keyword">from</span> datetime <span class="hljs-keyword">import</span> date
 
 <span class="hljs-keyword">class</span> <span class="hljs-title class_">CompletedCourse</span>:
@@ -261,7 +261,7 @@ True
 </code></pre>
 <p>يمكن لأداة <a href="http://www.pythontutor.com/visualize.html#mode=edit">التصوّر</a> أن تساعدك على فهم المثال أعلاه:</p>
 <p><img src="/arabic-cs-library/images/mooc/part-9/9_1_2.png" alt="9_1_2.png"></p>
-<h2 id="هل-نستخدم-self-أم-لا">هل نستخدم self أم لا؟</h2>
+<h2 id="self-or-no-self-هل-نستخدم-self-أم-لا"><bdi>Self or no self? </bdi>(هل نستخدم self أم لا؟)</h2>
 <p>حتى الآن لم نمس سوى السطح من استخدام اسم المعامل <code>self</code>. لننظر مليًّا في متى ينبغي استخدامه ومتى لا ينبغي.</p>
 <p>فيما يلي صنف بسيط يتيح لنا إنشاء كائن مفردات يحتوي على بعض الكلمات:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Vocabulary</span>:
@@ -354,7 +354,7 @@ python
 
         <span class="hljs-keyword">return</span> <span class="hljs-variable language_">self</span>.helper
 </code></pre>
-<p>قد تظن أن هذه المسألة تُحلّ بمجرد إعلان الخصائص حيث تُستخدَم، <em>خارج</em> تابع الإنشاء، لكن ذلك يُفضي إلى حالة تكون فيها الخصائص المتاحة عبر الكائن معتمدة على <em>التوابع التي نُفِّذت</em>. وفي الجزء السابق رأينا أن ميزة إعلان الخصائص في تابع الإنشاء هي أن جميع نسخ الصنف (instances) ستملك الخصائص ذاتها تمامًا. وإذا لم يكن هذا هو الحال، فإن استخدام نسخ مختلفة من الصنف يمكن أن يُفضي بسهولة إلى أخطاء.</p>
+<p>قد تظن أن هذه المسألة تُحلّ بمجرد إعلان الخصائص حيث تُستخدَم، <em>خارج</em> تابع الإنشاء، لكن ذلك يُفضي إلى حالة تكون فيها الخصائص المتاحة عبر الكائن معتمدة على <em>التوابع التي نُفِّذت</em>. وفي الجزء السابق رأينا أن ميزة إعلان الخصائص في تابع الإنشاء هي أن جميع <strong>instances (نسخ الصنف)</strong> ستملك الخصائص ذاتها تمامًا. وإذا لم يكن هذا هو الحال، فإن استخدام نسخ مختلفة من الصنف يمكن أن يُفضي بسهولة إلى أخطاء.</p>
 <p>وخلاصةً، إذا احتجت إلى متغيّرات مساعدة لاستخدامها داخل تابع واحد، فالطريقة الصحيحة لذلك هي <em>بدون</em> <code>self</code>. ولكي تجعل شيفرتك أسهل على الفهم، استخدم أيضًا أسماء متغيّرات دلّالة:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Vocabulary</span>:
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self</span>):
@@ -376,7 +376,7 @@ python
         <span class="hljs-keyword">return</span> longest
 </code></pre>
 <p>في التنفيذ أعلاه لا يمكن الوصول إلى المتغيّرات المساعدة إلا أثناء تنفيذ التابع. والقيم المخزّنة فيها لا يمكن أن تسبّب تعقيدات في أجزاء أخرى من البرنامج.</p>
-<h2 id="الكائنات-بوصفها-أوسيطا-للدوال">الكائنات بوصفها أوسيطًا للدوال</h2>
+<h2 id="objects-as-arguments-to-functions-الكائنات-بوصفها-أوسيطا-للدوال"><bdi>Objects as arguments to functions </bdi>(الكائنات بوصفها أوسيطًا للدوال)</h2>
 <p>الكائنات المنشأة بناءً على أصنافنا الخاصة قابلة للتغيير عادةً. قد تتذكّر أنه مثلًا قوائم Python قابلة للتغيير: فعند تمريرها بوصفها أوسيطًا إلى الدوال، يمكن أن يتغيّر محتواها نتيجة التنفيذ.</p>
 <p>لننظر إلى مثال بسيط تتلقّى فيه دالة مرجعًا إلى كائن من نوع <code>Student</code> بوصفه وسيطًا لها. ثم تغيّر الدالة اسم الطالب. وتصل الدالة والدالة الرئيسية التي تستدعيها معًا إلى الكائن نفسه، فيظهر التغيير في الدالة الرئيسية أيضًا.</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Student</span>:
@@ -444,7 +444,7 @@ Mike Pythons (70396)
 Mark Javanese (83307)
 Mary Pythons (45149)
 </code></pre>
-<h2 id="الكائنات-بوصفها-أوسيطا-للتوابع">الكائنات بوصفها أوسيطًا للتوابع</h2>
+<h2 id="objects-as-arguments-to-methods-الكائنات-بوصفها-أوسيطا-للتوابع"><bdi>Objects as arguments to methods </bdi>(الكائنات بوصفها أوسيطًا للتوابع)</h2>
 <p>وبالمثل، يمكن أن تعمل الكائنات بوصفها أوسيطًا للتوابع. لننظر إلى مثال من حديقة ملاهي:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Person</span>:
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, name: <span class="hljs-built_in">str</span>, height: <span class="hljs-built_in">int</span></span>):
@@ -485,7 +485,7 @@ Rollercoaster (1 visitors)
 <p><strong>تمرين برمجي: مركز الأطفال</strong></p>
 <p>يحتوي قالب التمرين على صنف اسمه <code>Person</code> وهيكل عظمي من التنفيذ للصنف <code>BabyCentre</code>. ويؤدّي كائن <code>BabyCentre</code> إجراءات مختلفة على كائن <code>Person</code>؛ فهو قد يزن الشخص مثلًا أو يُطعمه. وفي هذا التمرين ستنفّذ بقية الصنف <code>BabyCentre</code>. يُرجى عدم تغيير تعريف الصنف <code>Person</code> بأي شكل من الأشكال.</p>
 </blockquote>
-<h2 id="وزن-الأشخاص">وزن الأشخاص</h2>
+<h2 id="weighing-persons-وزن-الأشخاص"><bdi>Weighing persons </bdi>(وزن الأشخاص)</h2>
 <p>يحتوي تعريف الصنف <code>BabyCentre</code> على مخطط للدالة <code>weigh</code>:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">BabyCentre</span>:
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">weigh</span>(<span class="hljs-params">self, person: Person</span>):
@@ -505,7 +505,7 @@ peter = Person(<span class="hljs-string">&quot;Peter&quot;</span>, <span class="
 <pre><code>Eric weighs 7 kg
 Peter weighs 85 kg
 </code></pre>
-<h2 id="الإطعام">الإطعام</h2>
+<h2 id="feeding-الإطعام"><bdi>Feeding </bdi>(الإطعام)</h2>
 <p>من الممكن تغيير حالة كائن مُمرَّر بوصفه وسيطًا. يُرجى تنفيذ التابع <code>feed(person: Person)</code> الذي يزيد وزن الشخص المُمرَّر بوصفه وسيطًا بمقدار واحد.</p>
 <p>في المثال التالي يُوزَن شخصان، ثم يُطعَم أحدهما ثلاث مرات. ثم يُوزَن الشخصان مرة أخرى:</p>
 <pre><code class="language-python">baby_centre = BabyCentre()
@@ -531,7 +531,7 @@ Peter weighs 85 kg
 Eric weighs 10 kg
 Peter weighs 85 kg
 </code></pre>
-<h2 id="عد-عمليات-الوزن">عدّ عمليات الوزن</h2>
+<h2 id="counting-weigh-ins-عد-عمليات-الوزن"><bdi>Counting weigh-ins </bdi>(عدّ عمليات الوزن)</h2>
 <p>يُرجى تنفيذ التابع <code>weigh_ins()</code> الذي يُرجع العدد الإجمالي لعمليات الوزن التي نفّذها كائن <code>BabyCentre</code>. ملاحظة: ستحتاج إلى خاصية جديدة لتتبّع عدد عمليات الوزن. يمكنك استخدام الشيفرة التالية لاختبار تابعك:</p>
 <pre><code class="language-python">baby_centre = BabyCentre()
 
@@ -562,7 +562,7 @@ Total number of weigh-ins is 6
 </blockquote>
 <p>لكن الصنف <code>LunchCard</code> كما طُلب منك تنفيذه يحمل بعض المشاكل. فالبطاقة بحد ذاتها كانت تعرف أسعار خيارات الغداء المختلفة، وتعرف كيف تطرح المبلغ الصحيح من الرصيد بناءً على هذه الأسعار. لكن تخيّل أن الأسعار تغيّرت، أو أُضيفت عناصر جديدة إلى النظام، بينما كانت عدة بطاقات مسجّلة بالفعل في النظام. وهذا يعني أن كل البطاقات الموجودة يجب أن تُستبدل بإصدارات تعرف الأسعار الجديدة.</p>
 <p>والحلّ الأفضل هو جعل البطاقات «غبيّة»، جاهلة بأسعار المنتجات المختلفة. ومهمّة البطاقة تكون ببساطة تتبّع الرصيد المتاح. وكل الميزات الأكثر تعقيدًا ينبغي أن تكون ضمن صنف آخر: طرفية الدفع.</p>
-<h2 id="نسخة-أبسط-من-lunchcard">نسخة أبسط من LunchCard</h2>
+<h2 id="a-simpler-lunchcard-نسخة-أبسط-من-lunchcard"><bdi>A simpler LunchCard </bdi>(نسخة أبسط من LunchCard)</h2>
 <p>لنُنفّذ أولًا نسخة أبسط من الصنف <code>LunchCard</code>. ينبغي أن تتضمّن البطاقة وظائف فقط لمعرفة الرصيد الحالي، وإيداع المال في البطاقة، والطرح من الرصيد. يُرجى ملء التابع <code>subtract_from_balance(amount)</code> في قالب التمرين وفق التعليمات في التعليقات:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">LunchCard</span>:
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, balance: <span class="hljs-built_in">float</span></span>):
@@ -595,7 +595,7 @@ Balance 2
 Payment successful: False
 Balance 2
 </code></pre>
-<h2 id="طرفية-الدفع-والتعامل-مع-المدفوعات-النقدية">طرفية الدفع والتعامل مع المدفوعات النقدية</h2>
+<h2 id="the-payment-terminal-and-dealing-with-cash-payments-طرفية-الدفع-والتعامل-مع-المدفوعات-النقدية"><bdi>The payment terminal and dealing with cash payments </bdi>(طرفية الدفع والتعامل مع المدفوعات النقدية)</h2>
 <p>في مقهى الطلبة يمكن الدفع إما نقدًا أو ببطاقة LunchCard. وتُستخدَم طرفية الدفع للتعامل مع كلٍّ من المدفوعات النقدية ومدفوعات البطاقة. لنبدأ بالمدفوعات النقدية.</p>
 <p>هنا لدينا هيكل عظمي من التنفيذ لصنف <code>PaymentTerminal</code>. يُرجى تنفيذ التوابع كما هو موصوف في التعليقات:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">PaymentTerminal</span>:
@@ -644,7 +644,7 @@ Funds available at the terminal: 1009.3
 Regular lunches sold: 2
 Special lunches sold: 1
 </code></pre>
-<h2 id="التعامل-مع-معاملات-البطاقة">التعامل مع معاملات البطاقة</h2>
+<h2 id="dealing-with-card-transactions-التعامل-مع-معاملات-البطاقة"><bdi>Dealing with card transactions </bdi>(التعامل مع معاملات البطاقة)</h2>
 <p>والآن لنُنفّذ معاملات البطاقة. سنحتاج إلى توابع تأخذ <code>LunchCard</code> بوصفها وسيطًا، وتُقلّل رصيد البطاقة بسعر الغداء. فيما يلي مخططات هذه التوابع. يُرجى ملء التوابع كما هو موصوف في التعليقات:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">PaymentTerminal</span>:
     <span class="hljs-comment"># ...</span>
@@ -690,7 +690,7 @@ Funds available at the terminal: 1002.5
 Regular lunches sold: 2
 Special lunches sold: 1
 </code></pre>
-<h2 id="إيداع-المال-في-البطاقة">إيداع المال في البطاقة</h2>
+<h2 id="depositing-money-on-the-card-إيداع-المال-في-البطاقة"><bdi>Depositing money on the card </bdi>(إيداع المال في البطاقة)</h2>
 <p>أخيرًا، لنُضِف تابعًا يتيح لك إيداع المال في البطاقة. يدفع مالك البطاقة هذا نقدًا، فيُضاف المبلغ المودَع إلى الأموال المتاحة في الطرفية. وهذا مخطط للتابع:</p>
 <pre><code class="language-python"><span class="hljs-keyword">def</span> <span class="hljs-title function_">deposit_money_on_card</span>(<span class="hljs-params">self, card: LunchCard, amount: <span class="hljs-built_in">float</span></span>):
     <span class="hljs-keyword">pass</span>
@@ -724,7 +724,7 @@ Funds available at the terminal: 1100
 Regular lunches sold: 0
 Special lunches sold: 1
 </code></pre>
-<h2 id="نسخة-من-الصنف-نفسه-بوصفها-وسيطا-للتابع">نسخة من الصنف نفسه بوصفها وسيطًا للتابع</h2>
+<h2 id="an-instance-of-the-same-class-as-an-argument-to-a-method-نسخة-من-الصنف-نفسه-بوصفها-وسيطا-للتابع"><bdi>An instance of the same class as an argument to a method </bdi>(نسخة من الصنف نفسه بوصفها وسيطًا للتابع)</h2>
 <p>فيما يلي نسخة أخرى من الصنف <code>Person</code>:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Person</span>:
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, name: <span class="hljs-built_in">str</span>, year_of_birth: <span class="hljs-built_in">int</span></span>):
@@ -755,7 +755,7 @@ grace = Person(<span class="hljs-string">&quot;Grace Hopper&quot;</span>, <span 
 <pre><code>Muhammad ibn Musa al-Khwarizmi is older than Blaise Pascal
 Grace Hopper is not older than Blaise Pascal
 </code></pre>
-<p>إحدى مبادئ البرمجة الموجّهة بالكائنات (object oriented programming) هي تضمّن أي وظيفة تتعامل مع كائنات من نوع معين في تعريف الصنف، بوصفها توابع. وإذًا بدلًا من دالة يمكننا كتابة <em>تابع</em> يتيح لنا مقارنة عمر كائن Person مع كائن Person <em>آخر</em>:</p>
+<p>إحدى مبادئ <strong>object oriented programming (البرمجة الموجّهة بالكائنات)</strong> هي تضمّن أي وظيفة تتعامل مع كائنات من نوع معين في تعريف الصنف، بوصفها توابع. وإذًا بدلًا من دالة يمكننا كتابة <em>تابع</em> يتيح لنا مقارنة عمر كائن Person مع كائن Person <em>آخر</em>:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Person</span>:
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, name: <span class="hljs-built_in">str</span>, year_of_birth: <span class="hljs-built_in">int</span></span>):
         <span class="hljs-variable language_">self</span>.name = name
@@ -798,7 +798,7 @@ grace = Person(<span class="hljs-string">&quot;Grace Hopper&quot;</span>, <span 
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">older_than</span>(<span class="hljs-params">self, another: <span class="hljs-string">&quot;Person&quot;</span></span>):
         <span class="hljs-keyword">return</span> <span class="hljs-variable language_">self</span>.year_of_birth &lt; another.year_of_birth
 </code></pre>
-<p>كما ورد في التعليقات في الأمثلة أعلاه، إذا كان المعامل في تعريف تابع من النوع نفسه للصنف، فلا بدّ من إحاطة تلميح النوع (type hint) بعلامات تنصيص. وحذف علامات التنصيص يُسبّب خطأً، ستراه إذا جرّبت ما يلي:</p>
+<p>كما ورد في التعليقات في الأمثلة أعلاه، إذا كان المعامل في تعريف تابع من النوع نفسه للصنف، فلا بدّ من إحاطة <strong>type hint (تلميح النوع)</strong> بعلامات تنصيص. وحذف علامات التنصيص يُسبّب خطأً، ستراه إذا جرّبت ما يلي:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Person</span>:
     <span class="hljs-comment"># ...</span>
 
@@ -817,7 +817,7 @@ grace = Person(<span class="hljs-string">&quot;Grace Hopper&quot;</span>, <span 
         <span class="hljs-variable language_">self</span>.price_per_sqm = price_per_sqm
 </code></pre>
 <p>مهمتك تنفيذ توابع تتيح المقارنة بين العقارات المتاحة.</p>
-<h2 id="هل-هو-أكبر">هل هو أكبر؟</h2>
+<h2 id="is-it-bigger-هل-هو-أكبر"><bdi>Is it bigger? </bdi>(هل هو أكبر؟)</h2>
 <p>يُرجى كتابة تابع اسمه <code>bigger(self, compared_to)</code> يُرجع <code>True</code> إذا كان كائن <code>RealProperty</code> نفسه أكبر من الكائن الذي يُقارَن به.</p>
 <p>مثال على كيفية عمل الدالة:</p>
 <pre><code class="language-python">central_studio = RealProperty(<span class="hljs-number">1</span>, <span class="hljs-number">16</span>, <span class="hljs-number">5500</span>)
@@ -830,7 +830,7 @@ suburbs_three_bedroom = RealProperty(<span class="hljs-number">3</span>, <span c
 <pre><code>False
 True
 </code></pre>
-<h2 id="فرق-السعر">فرق السعر</h2>
+<h2 id="price-difference-فرق-السعر"><bdi>Price difference </bdi>(فرق السعر)</h2>
 <p>يُرجى كتابة تابع اسمه <code>price_difference(self, compared_to)</code> يُرجع فرق السعر بين كائن <code>RealProperty</code> نفسه والكائن الذي يُقارَن به. وفرق السعر هو القيمة المطلقة للفرق بين السعرين الإجماليين للعقارين. والسعر الإجمالي للعقار هو سعر المتر المربّع فيه مضروبًا في عدد أمتاره المربّعة.</p>
 <p>مثال على كيفية عمل الدالة:</p>
 <pre><code class="language-python">central_studio = RealProperty(<span class="hljs-number">1</span>, <span class="hljs-number">16</span>, <span class="hljs-number">5500</span>)
@@ -843,7 +843,7 @@ suburbs_three_bedroom = RealProperty(<span class="hljs-number">3</span>, <span c
 <pre><code>71600
 35400
 </code></pre>
-<h2 id="هل-هو-أغلى-ثمنا">هل هو أغلى ثمنًا؟</h2>
+<h2 id="is-it-more-expensive-هل-هو-أغلى-ثمنا"><bdi>Is it more expensive? </bdi>(هل هو أغلى ثمنًا؟)</h2>
 <p>يُرجى كتابة تابع اسمه <code>more_expensive(self, compared_to)</code> يُرجع <code>True</code> إذا كان كائن <code>RealProperty</code> نفسه أغلى ثمنًا من الكائن الذي يُقارَن به.</p>
 <p>مثال على كيفية عمل الدالة:</p>
 <pre><code class="language-python">central_studio = RealProperty(<span class="hljs-number">1</span>, <span class="hljs-number">16</span>, <span class="hljs-number">5500</span>)
@@ -862,7 +862,7 @@ True
 			
 			<script>
 				{
-					__sveltekit_14o1rj3 = {
+					__sveltekit_10ctmyk = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -870,8 +870,8 @@ True
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.D_HU6EDW.js"),
-						import("../../../../_app/immutable/entry/app.efWnguMn.js")
+						import("../../../../_app/immutable/entry/start.CaF9R1zz.js"),
+						import("../../../../_app/immutable/entry/app.CIKQcX26.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

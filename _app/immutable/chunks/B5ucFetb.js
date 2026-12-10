@@ -1,0 +1,21 @@
+const e="backend-first-principles",t="caching",i="التخزين المؤقت: السرّ الذي يقف خلف كل شيء",n="where-caches-live",s="أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد",r=[{depth:2,id:"three-levels-you-keep-meeting-ثلاثة-مستويات-تتكرر-أمامك",text:"Three levels you keep meeting (ثلاثة مستويات تتكرّر أمامك)"},{depth:2,id:"the-network-first-the-content-delivery-network-الشبكة-أولا-شبكة-توصيل-المحتوى",text:"The network first: the content delivery network (الشبكة أولًا: شبكة توصيل المحتوى)"},{depth:2,id:"the-name-system-is-a-cache-itself-نظام-الأسماء-نفسه-مخزن-مؤقت",text:"The name system is a cache itself (نظام الأسماء نفسه مخزن مؤقت)"},{depth:2,id:"the-hardware-from-main-memory-to-disk-العتاد-من-الذاكرة-الأولى-إلى-القرص",text:"The hardware: from main memory to disk (العتاد: من الذاكرة الأولى إلى القرص)"},{depth:2,id:"references-المراجع",text:"References (المراجع)"}],h=`<h2 id="three-levels-you-keep-meeting-ثلاثة-مستويات-تتكرر-أمامك"><bdi>Three levels you keep meeting </bdi>(ثلاثة مستويات تتكرّر أمامك)</h2>
+<p>كمهندس خلفية ستقابل ثلاثة مستويات من التخزين المؤقت أكثر من غيرها: مستوى الشبكة، ومستوى العتاد، ومستوى البرمجيات. والثالث ليس برمجيًا خالصًا، فهو يستعمل العتاد تحته، لكنه يُسمّى كذلك لأنك تتعامل معه عبر مكتبة أو برنامج.</p>
+<h2 id="the-network-first-the-content-delivery-network-الشبكة-أولا-شبكة-توصيل-المحتوى"><bdi>The network first: the content delivery network </bdi>(الشبكة أولًا: شبكة توصيل المحتوى)</h2>
+<p>الفكرة كلها أن يُحفظ المحتوى على خوادم أقرب جغرافيًا إلى المستخدمين. ولهذا تُسمّى خوادم الحافّة: كل كلمة «حافّة» تعني أن الخدمة تحدث قريبًا منك، لا في مركز واحد بعيد.</p>
+<p>والمسار كالتالي: مستخدم يطلب صورة أو صفحة، فيُرسل المتصفّح استعلام أسماء لتحويل النطاق إلى عنوان رقمي. ثم يوجّه نظام الأسماء الخاص بالشبكة الطلب إلى أقرب نقطة حضور، وهي ببساطة منطقة فيها عدة خوادم حافّة. ويُوجَّه الطلب بحسب موقع المستخدم وحالة شبكته أيضًا، فقد تُخدَم نسخة أخفّ لمن شبكته ضعيفة.</p>
+<p><img src="/arabic-cs-library/images/backend-first-principles/caching--where-caches-live--netflix-cdn.jpg" alt="رسم المؤلف يوضح توزيع نسخ المحتوى على مواقع متعددة بدل مركز واحد"></p>
+<p>ثم يفحص خادم الحافّة: هل هذا المحتوى موجود عنده؟ إن كان، يخدمه فورًا. وإن لم يكن، يجلبه من الخادم الأصلي ويحفظه ليخدم الطلبات التالية. وهنا تدخل مدة الصلاحية: كل محتوى يُحفظ لمدة متّفق عليها، وبعد انتهائها يُجلب من الأصل من جديد.</p>
+<h2 id="the-name-system-is-a-cache-itself-نظام-الأسماء-نفسه-مخزن-مؤقت"><bdi>The name system is a cache itself </bdi>(نظام الأسماء نفسه مخزن مؤقت)</h2>
+<p>تحويل النطاق إلى عنوان رقمي يمرّ بسلسلة: جهازك يسأل مخزّنًا عوديًا، وهذا يسأل خوادم الجذر، فخادم النطاق الأعلى، ثم الخادم المسؤول عن النطاق. سلسلة طويلة ومكلفة، ولا معنى لتكرارها مع كل طلب.</p>
+<p><img src="/arabic-cs-library/images/backend-first-principles/caching--where-caches-live--dns.jpg" alt="رسم المؤلف لمسار استعلام الأسماء من المستخدم إلى المخزّن العودي"></p>
+<p>ولهذا يُخزَّن الجواب في أكثر من طبقة: نظام التشغيل يحتفظ بذاكرة محلية، والمتصفّح كذلك، والمخزّن العودي عند مزوّد الخدمة يحتفظ بذاكرته أيضًا، وبعض الخوادم المسؤولة تفعل ذلك. وكل طبقة تُغنيك عن السؤال الذي تحتها.</p>
+<h2 id="the-hardware-from-main-memory-to-disk-العتاد-من-الذاكرة-الأولى-إلى-القرص"><bdi>The hardware: from main memory to disk </bdi>(العتاد: من الذاكرة الأولى إلى القرص)</h2>
+<p>داخل المعالج ذاكرات صغيرة متعدّدة المستويات، ثم الذاكرة الرئيسية، ثم القرص. وسبب وجودها أن الوصول إلى الذاكرة الرئيسية أسرع بكثير من الوصول إلى القرص، وأن المعالج يتوقّع ما سيُقرأ تاليًا فينقل كتلة كاملة إلى ذاكرة قريبة. ولهذا يكون المرور على مصفوفة بالترتيب أسرع من القفز فيها.</p>
+<p>وأهم طبقة لهندسة الخلفية هي الذاكرة الرئيسية، لأن أدوات التخزين المؤقت الشائعة تحفظ بياناتها فيها. وهي سريعة لأن الوصول إلى أي عنوان فيها يكلّف الزمن نفسه تقريبًا، بخلاف القرص الميكانيكي الذي يحرّك رأسًا ليجد الموضع.</p>
+<h2 id="references-المراجع"><bdi>References </bdi>(المراجع)</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=estH64OkwxU&amp;t=1020s">الفيديو على يوتيوب</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching">التخزين المؤقت في HTTP من توثيق MDN</a></li>
+<li><a href="https://redis.io/docs/latest/">توثيق Redis</a></li>
+</ul>
+`,a={book:e,chapter:t,chapterTitle:i,slug:n,title:s,headings:r,html:h};export{e as book,t as chapter,i as chapterTitle,a as default,r as headings,h as html,n as slug,s as title};

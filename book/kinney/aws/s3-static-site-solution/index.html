@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.D_HU6EDW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DaQrKAog.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.CaF9R1zz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D93GRWir.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CHGkl6Rs.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DeqKDsq0.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.efWnguMn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CIKQcX26.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.fPrtyDZT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.VKLYA88J.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CVEeKLCA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DC1-vfnl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RkUqVh3Y.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dkn_WYNg.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.dM2xnpn6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/mQnH3E0n.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BqInAd8m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CW3Lzxpb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CYfOMNwn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BE6Gs0w8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -82,13 +82,13 @@
 <p><strong>نصيحة</strong></p>
 <p>إن تحرّكت تسميات لوحة التحكم أثناء أدائك هذا التمرين، فأبقِ <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html">درس موقع S3 الثابت</a> و<a href="https://docs.aws.amazon.com/cli/latest/reference/s3/sync.html">مرجع أمر <code>aws s3 sync</code></a> مفتوحين. فـ AWS تغيّر واجهة المستخدم أكثر مما تغيّر المفاهيم الأساسية.</p>
 </blockquote>
-<h2 id="لماذا-يعمل-هذا">لماذا يعمل هذا</h2>
+<h2 id="why-this-works-لماذا-يعمل-هذا"><bdi>Why This Works </bdi>(لماذا يعمل هذا)</h2>
 <ul>
-<li>تحوّل استضافة المواقع في S3 حاوية مليئة بالكائنات إلى أصل HTTP له سلوك مستند الفهرسة ومستند الخطأ.</li>
-<li>سياسة الحاوية العامة للقراءة هي ما يجعل نقطة نهاية الموقع قابلة للاستخدام من متصفح؛ فالرفع وحده لا يكفي.</li>
-<li>تمنحك الإصدارات مسار استرداد في اللحظة التي تكتب فوق <code>index.html</code>، ولهذا تنتمي إلى التمرين نفسه الذي فيه أول عملية نشر.</li>
+<li>تحوّل <strong>static website hosting (استضافة المواقع)</strong> في S3 <strong>bucket (حاوية)</strong> مليئة بالكائنات إلى <strong>HTTP origin (أصل HTTP)</strong> له سلوك <strong>index document (مستند الفهرسة)</strong> و<strong>error document (مستند الخطأ)</strong>.</li>
+<li><strong>public read bucket policy (سياسة الحاوية العامة للقراءة)</strong> هي ما يجعل <strong>website endpoint (نقطة نهاية الموقع)</strong> قابلة للاستخدام من متصفح؛ فالرفع وحده لا يكفي.</li>
+<li>تمنحك <strong>versioning (الإصدارات)</strong> مسار استرداد في اللحظة التي تكتب فوق <code>index.html</code>، ولهذا تنتمي إلى التمرين نفسه الذي فيه أول عملية نشر.</li>
 </ul>
-<h2 id="إنشاء-ملفات-الموقع-الثابت">إنشاء ملفات الموقع الثابت</h2>
+<h2 id="create-the-static-site-files-إنشاء-ملفات-الموقع-الثابت"><bdi>Create the Static Site Files </bdi>(إنشاء ملفات الموقع الثابت)</h2>
 <blockquote>
 <p><strong>نصيحة</strong></p>
 <p>هذه الملفات متاحة أيضًا في <a href="https://github.com/stevekinney/scratch-lab/tree/main/playground/build">مستودع Scratch Lab</a> إن كنت تفضّل استنساخها بدلًا من إنشائها يدويًا.</p>
@@ -191,7 +191,7 @@
   <span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
 
 </code></pre>
-<h2 id="إنشاء-الحاوية">إنشاء الحاوية</h2>
+<h2 id="create-the-bucket-إنشاء-الحاوية"><bdi>Create the Bucket </bdi>(إنشاء الحاوية)</h2>
 <pre><code class="language-bash">aws s3 mb s3://my-frontend-app-assets \
   --region us-east-1
 </code></pre>
@@ -204,7 +204,7 @@
 <p>الناتج المتوقع (سيختلف التاريخ لديك):</p>
 <pre><code>2026-03-18 12:00:00 my-frontend-app-assets
 </code></pre>
-<h2 id="تعطيل-حجب-الوصول-العام">تعطيل حجب الوصول العام</h2>
+<h2 id="disable-block-public-access-تعطيل-حجب-الوصول-العام"><bdi>Disable Block Public Access </bdi>(تعطيل حجب الوصول العام)</h2>
 <pre><code class="language-bash">aws s3api put-public-access-block \
   --bucket my-frontend-app-assets \
   --public-access-block-configuration \
@@ -228,7 +228,7 @@
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span>
 </code></pre>
-<h2 id="تطبيق-سياسة-الحاوية">تطبيق سياسة الحاوية</h2>
+<h2 id="apply-the-bucket-policy-تطبيق-سياسة-الحاوية"><bdi>Apply the Bucket Policy </bdi>(تطبيق سياسة الحاوية)</h2>
 <pre><code class="language-bash">aws s3api put-bucket-policy \
   --bucket my-frontend-app-assets \
   --policy <span class="hljs-string">&#x27;{
@@ -257,7 +257,7 @@
   <span class="hljs-attr">&quot;Policy&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;{\&quot;Version\&quot;:\&quot;2012-10-17\&quot;,\&quot;Statement\&quot;:[{\&quot;Sid\&quot;:\&quot;PublicReadGetObject\&quot;,\&quot;Effect\&quot;:\&quot;Allow\&quot;,\&quot;Principal\&quot;:\&quot;*\&quot;,\&quot;Action\&quot;:\&quot;s3:GetObject\&quot;,\&quot;Resource\&quot;:\&quot;arn:aws:s3:::my-frontend-app-assets/*\&quot;}]}&quot;</span>
 <span class="hljs-punctuation">}</span>
 </code></pre>
-<h2 id="رفع-الملفات">رفع الملفات</h2>
+<h2 id="upload-files-رفع-الملفات"><bdi>Upload Files </bdi>(رفع الملفات)</h2>
 <pre><code class="language-bash">aws s3 <span class="hljs-built_in">sync</span> ./build s3://my-frontend-app-assets \
   --region us-east-1
 </code></pre>
@@ -277,7 +277,7 @@ upload: build/styles.css to s3://my-frontend-app-assets/styles.css
 2026-03-18 12:00:00        488 index.html
 2026-03-18 12:00:00        374 styles.css
 </code></pre>
-<h2 id="تمكين-استضافة-الموقع-الثابت">تمكين استضافة الموقع الثابت</h2>
+<h2 id="enable-static-website-hosting-تمكين-استضافة-الموقع-الثابت"><bdi>Enable Static Website Hosting </bdi>(تمكين استضافة الموقع الثابت)</h2>
 <pre><code class="language-bash">aws s3 website s3://my-frontend-app-assets/ \
   --index-document index.html \
   --error-document error.html
@@ -299,7 +299,7 @@ upload: build/styles.css to s3://my-frontend-app-assets/styles.css
   <span class="hljs-punctuation">}</span>
 <span class="hljs-punctuation">}</span>
 </code></pre>
-<h2 id="اعرض-موقعك">اعرض موقعك</h2>
+<h2 id="view-your-site-اعرض-موقعك"><bdi>View Your Site </bdi>(اعرض موقعك)</h2>
 <p>افتح عنوان URL هذا في متصفحك:</p>
 <pre><code>http://my-frontend-app-assets.s3-website-us-east-1.amazonaws.com
 </code></pre>
@@ -326,7 +326,7 @@ upload: build/styles.css to s3://my-frontend-app-assets/styles.css
   <span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
 
 </code></pre>
-<h2 id="تمكين-الإصدارات">تمكين الإصدارات</h2>
+<h2 id="enable-versioning-تمكين-الإصدارات"><bdi>Enable Versioning </bdi>(تمكين الإصدارات)</h2>
 <pre><code class="language-bash">aws s3api put-bucket-versioning \
   --bucket my-frontend-app-assets \
   --versioning-configuration Status=Enabled \
@@ -344,7 +344,7 @@ upload: build/styles.css to s3://my-frontend-app-assets/styles.css
   <span class="hljs-attr">&quot;Status&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-string">&quot;Enabled&quot;</span>
 <span class="hljs-punctuation">}</span>
 </code></pre>
-<h2 id="نشر-تحديث-والتحقق-من-الإصدارات">نشر تحديث والتحقق من الإصدارات</h2>
+<h2 id="deploy-an-update-and-verify-versioning-نشر-تحديث-والتحقق-من-الإصدارات"><bdi>Deploy an Update and Verify Versioning </bdi>(نشر تحديث والتحقق من الإصدارات)</h2>
 <p>عدّل <code>build/index.html</code> وغيّر وسم <code>&lt;h1&gt;</code>:</p>
 <pre><code class="language-html"><span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Hello from S3 (v2)<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
 </code></pre>
@@ -385,7 +385,7 @@ upload: build/styles.css to s3://my-frontend-app-assets/styles.css
 <span class="hljs-punctuation">}</span>
 </code></pre>
 <p>المدخل الأول (<code>IsLatest: true</code>) هو النسخة المحدّثة التي تحمل «Hello from S3 (v2)». أما المدخل الثاني فهو النسخة الأصلية.</p>
-<h2 id="هدف-إضافي-إضافة-قاعدة-دورة-حياة">هدف إضافي: إضافة قاعدة دورة حياة</h2>
+<h2 id="stretch-goal-add-a-lifecycle-rule-هدف-إضافي-إضافة-قاعدة-دورة-حياة"><bdi>Stretch Goal: Add a Lifecycle Rule </bdi>(هدف إضافي: إضافة قاعدة دورة حياة)</h2>
 <p>أنشئ ملفًا اسمه <code>lifecycle.json</code>:</p>
 <pre><code class="language-json"><span class="hljs-punctuation">{</span>
   <span class="hljs-attr">&quot;Rules&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span>
@@ -430,8 +430,8 @@ upload: build/styles.css to s3://my-frontend-app-assets/styles.css
   <span class="hljs-punctuation">]</span>
 <span class="hljs-punctuation">}</span>
 </code></pre>
-<h2 id="هدف-إضافي-اختبار-التراجع">هدف إضافي: اختبار التراجع</h2>
-<p>نزّل النسخة السابقة باستخدام معرّف إصدارها (استخدم معرّف الإصدار الفعلي من ناتج <code>list-object-versions</code>):</p>
+<h2 id="stretch-goal-test-a-rollback-هدف-إضافي-اختبار-التراجع"><bdi>Stretch Goal: Test a Rollback </bdi>(هدف إضافي: اختبار التراجع)</h2>
+<p>نزّل النسخة السابقة باستخدام <strong>version ID (معرّف الإصدار)</strong> (استخدم معرّف الإصدار الفعلي من ناتج <code>list-object-versions</code>):</p>
 <pre><code class="language-bash">aws s3api get-object \
   --bucket my-frontend-app-assets \
   --key <span class="hljs-string">&quot;index.html&quot;</span> \
@@ -444,8 +444,8 @@ upload: build/styles.css to s3://my-frontend-app-assets/styles.css
   --region us-east-1
 </code></pre>
 <p>حدّث المتصفح — ويجب أن ترى العنوان الأصلي «Hello from S3» (بلا «(v2)»).</p>
-<h2 id="هدف-إضافي-التحقق-من-أنواع-المحتوى">هدف إضافي: التحقق من أنواع المحتوى</h2>
-<p>افحص نوع محتوى ملف CSS لديك:</p>
+<h2 id="stretch-goal-verify-content-types-هدف-إضافي-التحقق-من-أنواع-المحتوى"><bdi>Stretch Goal: Verify Content Types </bdi>(هدف إضافي: التحقق من أنواع المحتوى)</h2>
+<p>افحص <strong>content type (نوع المحتوى)</strong> لملف CSS لديك:</p>
 <pre><code class="language-bash">aws s3api head-object \
   --bucket my-frontend-app-assets \
   --key <span class="hljs-string">&quot;styles.css&quot;</span> \
@@ -460,22 +460,22 @@ upload: build/styles.css to s3://my-frontend-app-assets/styles.css
 <span class="hljs-punctuation">}</span>
 </code></pre>
 <p>يجب أن تكون قيمة <code>ContentType</code> هي <code>text/css</code>. وافحص ملف JavaScript بالطريقة نفسها — ويجب أن تكون <code>text/javascript</code>.</p>
-<h2 id="الخلاصة">الخلاصة</h2>
+<h2 id="summary-الخلاصة"><bdi>Summary </bdi>(الخلاصة)</h2>
 <p>لقد نشرت موقعًا ثابتًا على S3 مع:</p>
 <ul>
-<li>حاوية متاحة للعموم بسياسة حاوية</li>
-<li>استضافة موقع ثابت بمستندي الفهرسة والخطأ</li>
-<li>إصدارات مُمكّنة للحماية بالتراجع</li>
-<li>قاعدة دورة حياة لتنظيف الإصدارات القديمة</li>
+<li><strong>bucket (حاوية)</strong> متاحة للعموم بـ <strong>bucket policy</strong></li>
+<li><strong>static website hosting</strong> بمستندي الفهرسة والخطأ</li>
+<li><strong>versioning</strong> مُمكّن للحماية بالتراجع</li>
+<li><strong>lifecycle rule (قاعدة دورة الحياة)</strong> لتنظيف الإصدارات القديمة</li>
 </ul>
-<p>هذا هو الأساس الذي يبني عليه بقية مسار الاستضافة. وبعد ذلك، ستنتقل إلى التحكم في النطاق وسلطة DNS لتتمكن من التحقق من شهادة ACM بنظافة، ثم تضع CloudFront أمام هذه الحاوية لإضافة HTTPS والتخزين المؤقت العالمي على الحافة وسير عمل نشر سليم.</p>
+<p>هذا هو الأساس الذي يبني عليه بقية مسار الاستضافة. وبعد ذلك، ستنتقل إلى التحكم في النطاق و<strong>DNS authority (سلطة DNS)</strong> لتتمكن من التحقق من شهادة ACM بنظافة، ثم تضع CloudFront أمام هذه الحاوية لإضافة HTTPS و<strong>edge caching (التخزين المؤقت على الحافة)</strong> العالمي وسير عمل نشر سليم.</p>
 <!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/kinney/aws/s3-static-site-exercise"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>تمرين: نشر موقع ثابت على S3</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/kinney/aws/what-is-a-cdn"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>ما تفعله شبكة توصيل المحتوى ولماذا تحتاج إليها</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_14o1rj3 = {
+					__sveltekit_10ctmyk = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -483,8 +483,8 @@ upload: build/styles.css to s3://my-frontend-app-assets/styles.css
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.D_HU6EDW.js"),
-						import("../../../../_app/immutable/entry/app.efWnguMn.js")
+						import("../../../../_app/immutable/entry/start.CaF9R1zz.js"),
+						import("../../../../_app/immutable/entry/app.CIKQcX26.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

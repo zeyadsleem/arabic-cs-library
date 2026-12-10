@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.D_HU6EDW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DaQrKAog.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.CaF9R1zz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D93GRWir.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CHGkl6Rs.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DeqKDsq0.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.efWnguMn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CIKQcX26.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.fPrtyDZT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.VKLYA88J.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CVEeKLCA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DC1-vfnl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RkUqVh3Y.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dkn_WYNg.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.dM2xnpn6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/mQnH3E0n.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BqInAd8m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CW3Lzxpb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CYfOMNwn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BE6Gs0w8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -85,7 +85,7 @@
 <li>ستكون قادرًا على كتابة التوابع الخاصة</li>
 </ul>
 </blockquote>
-<p>التوابع المُعرَّفة داخل صنف يمكن إخفاؤها بالطريقة نفسها تمامًا التي أُخفيت بها الخصائص في القسم السابق. فإذا بدأ التابع بشَرطتَي سفلية <code>__</code>، فإنه لا يتوافر للعميل (client) مباشرة.</p>
+<p>التوابع المُعرَّفة داخل صنف يمكن إخفاؤها بالطريقة نفسها تمامًا التي أُخفيت بها الخصائص في القسم السابق. فإذا بدأ التابع بشَرطتَي سفلية <code>__</code>، فإنه لا يتوافر لـ<strong>client (العميل)</strong> مباشرة.</p>
 <p>إذًا، فالتقنية واحدة في كلٍّ من التوابع والخصائص، لكن حالات الاستخدام تختلف عادةً قليلًا. فغالبًا ما تأتي الخصائص الخاصة مقترنةً بتوابع القراءة <code>getter</code> والكتابة <code>setter</code> للتحكم في الوصول إليها. أمّا التوابع الخاصة فإنها مخصّصة عادةً للاستخدام الداخلي فقط، بوصفها توابع مساعدة لعمليات لا يحتاج العميل إلى معرفتها.</p>
 <p>يمكن استخدام التابع الخاص داخل الصنف تمامًا كما يُستخدم أي تابع آخر، مع تذكّر إضافة بادئة <code>self</code> بالطبع. فيما يلي صنف بسيط يمثّل مستلِم رسائل البريد الإلكتروني. ويتضمّن تابع مساعدًا خاصًا للتحقّق من أن عنوان البريد الإلكتروني في صيغة صالحة:</p>
 <pre><code class="language-python"><span class="hljs-keyword">class</span> <span class="hljs-title class_">Recipient</span>:
@@ -134,12 +134,12 @@ peter.__check_email(<span class="hljs-string">&quot;someone@example.com&quot;</s
 </code></pre>
 <blockquote>
 <p><strong>نطاق Python ونطاق الأسماء</strong></p>
-<p>لقد واجهنا مصطلح <em>النطاق</em> (scope) سابقًا في <a href="/arabic-cs-library/book/mooc/part-6/4-scope-of-variables">الجزء 6</a> من هذه المادّة، وعرّفناه بأنه أجزاء البرنامج التي يكون فيها اسم (متغيّر) مرئيًا. وينظر إلى المصطلح من زاوية أخرى، فيشير أيضًا إلى ما يمكن رؤيته من نقطة معيّنة في شيفرة البرنامج. ومصطلح آخر مرتبط به هو <em>نطاق الأسماء</em> (namespace)، الذي يشير إلى الأسماء المتاحة تحديدًا داخل وحدة Python مُعرَّفة، مثل تعريف صنف أو تعريف دالة.</p>
+<p>لقد واجهنا مصطلح <strong>scope (النطاق)</strong> سابقًا في <a href="/arabic-cs-library/book/mooc/part-6/4-scope-of-variables">الجزء 6</a> من هذه المادّة، وعرّفناه بأنه أجزاء البرنامج التي يكون فيها اسم (متغيّر) مرئيًا. وينظر إلى المصطلح من زاوية أخرى، فيشير أيضًا إلى ما يمكن رؤيته من نقطة معيّنة في شيفرة البرنامج. ومصطلح آخر مرتبط به هو <strong>namespace (نطاق الأسماء)</strong>، الذي يشير إلى الأسماء المتاحة تحديدًا داخل وحدة Python مُعرَّفة، مثل تعريف صنف أو تعريف دالة.</p>
 <p>النطاق داخل التابع يختلف عن النطاق داخل الصنف، وهذا بدوره يختلف عن النطاق في شيفرة العميل التي تنشئ نسخة من الصنف. فالتابع يصل إلى متغيّراته المحلية، وكذلك إلى الخصائص والتوابع الأخرى في الصنف الذي ينتمي إليه، حتى لو كانت خاصة. والصنف يصل أيضًا إلى هذه الأعضاء التابعة له، لكنه لا يستطيع الوصول مباشرة إلى المتغيّرات المحلية داخل توابعه. أمّا شيفرة العميل فلا تصل إلا إلى التوابع والخصائص العامة المُعرَّفة في الصنف، لكنها بطبيعة الحال تصل أيضًا إلى بعض الأسماء الأخرى في البيئة التي توجد فيها.</p>
 <p>قد يبدو غير منطقي ألّا يكون للصنف الوصول إلى كل محتوياته، لكن ذلك ضروري لضمان التماسك. فمثلًا، قد يكون من المعقول استخدام اسم متغيّر محلي واحد في توابع مختلفة داخل الصنف نفسه، إذا كانت تلك التوابع تؤدي وظائف مشابهة بطريقة ما. ولو كان للصنف الوصول المباشر إلى كل المتغيّرات المحلية داخل التوابع، لوجبت تسميتها بأسماء مختلفة، وإلا لما كان من الواضح أي نسخة من المتغيّر يُقصَد في كل موضع. وقد رأينا سابقًا مع الخصائص المُعلَنة بـ<code>self</code> أن متغيّرات المساعدة ينبغي ألّا تُتاح خارج التابع، لذا فإن إضافة تلك المتغيّرات على هيئة خصائص أو متغيّرات عامة لا ينبغي أن تكون خيارًا. لا بدّ من وجود طريقة لإبقاء الأسماء في أجزاء البرنامج المختلفة منفصلة، وهذا ما وُجد من أجله نطاقات الأسماء.</p>
 <p>فكرة نطاق الأسماء تساعد على فهم كيف يمكن لنفس الاسم أن يتعايش بسلام في دوال أو أصناف أو وحدات مختلفة في الوقت نفسه. فإذا كان الاسم محدّدًا لنطاق أسماء معيّن، كتعريف تابع مثلًا، فلن يمكن الوصول إليه مباشرةً خارج ذلك النطاق، وبالتالي لا يوجد سبب يمنع نطاق أسماء آخر من استخدام نفس الاسم. وإتقان نطاقات الأسماء والنطاقات شرط أساسي لتصبح مبرمجًا متمكّنًا، وستحصل على تدريب كثير في هذه الدورة.</p>
 </blockquote>
-<h2 id="هل-أحتاج-إلى-تابع-خاص">هل أحتاج إلى تابع خاص؟</h2>
+<h2 id="do-i-need-a-private-method-هل-أحتاج-إلى-تابع-خاص"><bdi>Do I need a private method? </bdi>(هل أحتاج إلى تابع خاص؟)</h2>
 <p>في المثال التالي يمثّل الصنف <code>DeckOfCards</code> رزمة من 52 ورقة لعب. ويتضمّن تابع المساعدة <code>__reset_deck</code>، الذي ينشئ رزمة أوراق جديدة مخلوطة. ويُستدعى التابع الخاص حاليًّا فقط داخل تابع الباني، لذا يمكن القول إن التنفيذ يمكن وضعه مباشرةً في الباني. غير أن استخدام تابع منفصل يجعل الشيفرة أسهل قراءة، ويتيح أيضًا الوصول إلى هذه الوظيفة لاحقًا في توابع أخرى عند الاقتضاء.</p>
 <pre><code class="language-python"><span class="hljs-keyword">from</span> random <span class="hljs-keyword">import</span> shuffle
 
@@ -208,7 +208,7 @@ account.deposit(<span class="hljs-number">100</span>)
 			
 			<script>
 				{
-					__sveltekit_14o1rj3 = {
+					__sveltekit_10ctmyk = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -216,8 +216,8 @@ account.deposit(<span class="hljs-number">100</span>)
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.D_HU6EDW.js"),
-						import("../../../../_app/immutable/entry/app.efWnguMn.js")
+						import("../../../../_app/immutable/entry/start.CaF9R1zz.js"),
+						import("../../../../_app/immutable/entry/app.CIKQcX26.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

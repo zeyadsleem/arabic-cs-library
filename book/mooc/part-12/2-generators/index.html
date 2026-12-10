@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.D_HU6EDW.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DaQrKAog.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.CaF9R1zz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/D93GRWir.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CHGkl6Rs.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DeqKDsq0.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.efWnguMn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.CIKQcX26.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.fPrtyDZT.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.VKLYA88J.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CVEeKLCA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DC1-vfnl.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/RkUqVh3Y.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Dkn_WYNg.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.dM2xnpn6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/mQnH3E0n.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BqInAd8m.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CW3Lzxpb.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CYfOMNwn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BE6Gs0w8.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -81,7 +81,7 @@
 <p><strong>أهداف التعلّم</strong></p>
 <p>بعد هذا القسم</p>
 <ul>
-<li>ستعرف ما هو مولّد بايثون (generator)</li>
+<li>ستعرف ما هو <strong>generator (مولّد بايثون)</strong></li>
 <li>ستكون على دراية بالكلمة المفتاحية <code>yield</code></li>
 <li>ستكون قادرًا على كتابة دوال المولّد الخاصة بك</li>
 </ul>
@@ -89,7 +89,7 @@
 <p>لقد صادفنا بالفعل حالات نتعامل فيها مع سلسلة من العناصر، ونحتاج فيها إلى العنصر التالي أو العناصر التالية من السلسلة، لكننا لا نريد بالضرورة أن نبني السلسلة كاملة حتى تلك النقطة في كل مرة يُطلب فيها عنصر جديد. وبعض المتتاليات التعاودية، مثل متتالية فيبوناتشي، مثال جيد على هذه الحالة. فإذا كان كل نداء دالة يولّد السلسلة كاملة تعاوديًا حتى النقطة المطلوبة، فإننا ننتهي إلى توليد بداية السلسلة مرات عديدة.</p>
 <p>إن <em>المولّدات</em> في بايثون طريقة لإنتاج العنصر التالي فقط من السلسلة عند الحاجة إليه، فهي تشغّل عملية توليد السلسلة مرة واحدة فقط (بالنسبة لتنفيذ معيّن للبرنامج). وهي تعمل في معظم الأحيان مثل الدوال العادية، إذ يمكن نداؤها وستعيد قيمًا، لكن القيمة التي تعيدها دالة المولّد تختلف عن الدالة العادية. ينبغي للدالة العادية أن تعيد القيمة نفسها في كل مرة إذا أُعطيت الوسائط نفسها. أما دالة المولّد فينبغي لها أن تتذكّر حالتها الحالية وأن تعيد العنصر التالي من السلسلة، والذي قد يختلف عن العنصر السابق.</p>
 <p>وكما توجد طرق عديدة لحل أي مسألة برمجية تقريبًا، توجد طرق عديدة لتحقيق وظيفة مشابهة للمولّدات، لكن المولّدات يمكن أن تساعد في جعل البرنامج أسهل فهمًا، وأن توفّر في حالات معيّنة الذاكرة أو موارد حوسبية أخرى.</p>
-<h2 id="الكلمة-المفتاحية-yield">الكلمة المفتاحية yield</h2>
+<h2 id="the-keyword-yield-الكلمة-المفتاحية-yield"><bdi>The keyword yield </bdi>(الكلمة المفتاحية yield)</h2>
 <p>ينبغي أن تحتوي دالة المولّد على الكلمة المفتاحية <code>yield</code>، وهي التي تحدّد القيمة التي تعيدها الدالة. لنلقِ نظرة على دالة تولّد أعدادًا صحيحة، بدءًا من الصفر وانتهاءً بقيمة قصوى محدّدة سلفًا:</p>
 <pre><code class="language-python">
 <span class="hljs-keyword">def</span> <span class="hljs-title function_">counter</span>(<span class="hljs-params">max_value: <span class="hljs-built_in">int</span></span>):
@@ -202,7 +202,7 @@ ran out of numbers
 19
 </code></pre>
 <p><strong>تلميح:</strong> يمكنك استخدام حلقة للتحقق مما إذا كان العدد أوليًا. فإذا كنا نتحقق من العدد <code>x</code>، فستمر الحلقة على الأعداد من <code>2</code> إلى <code>x-1</code>. وإذا كان <code>x</code> يقبل القسمة على أيٍّ منها، فهو ليس عددًا أوليًا.</p>
-<h2 id="إدراكات-المولد">إدراكات المولّد</h2>
+<h2 id="generator-comprehensions-إدراكات-المولد"><bdi>Generator comprehensions </bdi>(إدراكات المولّد)</h2>
 <p>لا تحتاج بالضرورة إلى تعريف دالة لإنشاء مولّد. فيمكننا بدلًا من ذلك استخدام بنية مشابهة لإدراك القائمة. وهذه المرة نستخدم الأقواس <em>الدائرية</em> للدلالة على مولّد بدلًا من قائمة أو قاموس:</p>
 <pre><code class="language-python"><span class="hljs-comment"># This generator returns squares of integers</span>
 squares = (x ** <span class="hljs-number">2</span> <span class="hljs-keyword">for</span> x <span class="hljs-keyword">in</span> <span class="hljs-built_in">range</span>(<span class="hljs-number">1</span>, <span class="hljs-number">64</span>))
@@ -261,7 +261,7 @@ ccc
 			
 			<script>
 				{
-					__sveltekit_14o1rj3 = {
+					__sveltekit_10ctmyk = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -269,8 +269,8 @@ ccc
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.D_HU6EDW.js"),
-						import("../../../../_app/immutable/entry/app.efWnguMn.js")
+						import("../../../../_app/immutable/entry/start.CaF9R1zz.js"),
+						import("../../../../_app/immutable/entry/app.CIKQcX26.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
