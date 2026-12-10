@@ -4,13 +4,6 @@
   "updated": "2026-12-10",
   "terms": [
     {
-      "en": "Quicksort",
-      "ar": "الترتيب السريع",
-      "firstPage": "ch03_fast_sorting--index",
-      "firstSection": "3",
-      "note": "the page glosses it as (Quicksort), capitalised as the book does"
-    },
-    {
       "en": "array",
       "ar": "مصفوفة",
       "firstPage": "ch01_binary_search--index",
@@ -23,6 +16,13 @@
       "firstPage": "ch01_binary_search--index",
       "firstSection": "1",
       "note": "the page glosses it inline as (binary search)"
+    },
+    {
+      "en": "breadth-first search",
+      "ar": "البحث بالعرض أولًا",
+      "firstPage": "ch07_depth_first_search--index",
+      "firstSection": "7",
+      "note": "the counterpart the chapter closes with, the same search with a queue instead of a stack"
     },
     {
       "en": "comparator",
@@ -44,6 +44,13 @@
       "firstPage": "ch05_topological_sorting--index",
       "firstSection": "5",
       "note": "the page glosses it inline as (deadlock)"
+    },
+    {
+      "en": "depth-first search",
+      "ar": "البحث بالعمق أولًا",
+      "firstPage": "ch07_depth_first_search--index",
+      "firstSection": "7",
+      "note": "the page's own term for the search; DepthFirstSearch appears in its pseudocode"
     },
     {
       "en": "divide-and-conquer",
@@ -81,6 +88,20 @@
       "note": "the page glosses it inline as (pivot), with the article"
     },
     {
+      "en": "queue",
+      "ar": "الطابور",
+      "firstPage": "ch07_depth_first_search--index",
+      "firstSection": "7",
+      "note": "the page's Arabic for the queue the breadth-first variant uses"
+    },
+    {
+      "en": "Quicksort",
+      "ar": "الترتيب السريع",
+      "firstPage": "ch03_fast_sorting--index",
+      "firstSection": "3",
+      "note": "the page glosses it as (Quicksort), capitalised as the book does"
+    },
+    {
       "en": "recursion",
       "ar": "التعاود",
       "firstPage": "ch01_binary_search--index",
@@ -100,6 +121,13 @@
       "firstPage": "ch04_parallel_sorting--index",
       "firstSection": "4",
       "note": "the book's usual English term for this concept; this page says دوائر الترتيب, which reads as circuits, so the heading follows the page and says Sorting Circuits. If the Arabic is ever corrected to شبكات الترتيب, the heading becomes Sorting Networks and this row is the record of why."
+    },
+    {
+      "en": "stack",
+      "ar": "المكدس",
+      "firstPage": "ch07_depth_first_search--index",
+      "firstSection": "7",
+      "note": "the page's Arabic for the stack its pseudocode takes pairs off"
     },
     {
       "en": "topological sorting",
