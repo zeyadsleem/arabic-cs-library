@@ -158,14 +158,6 @@ export const arabicLetterRatio = (markdown) => {
  *
  * @param {string} markdown @returns {string[]}
  */
-/** The Latin tokens a bilingual heading shares between its two halves.
- *
- * The terminology standard writes headings as `English (عربي)`, and the Arabic
- * half keeps product and protocol names in Latin. A Latin token that appears in
- * the Arabic half is the term the heading is about, not a line left untranslated.
- *
- * @param {string} line @returns {string}
- */
 /** The contents of the last balanced parenthetical group at the end of a line.
  *
  * Headings nest: `Deleting a resource (DELETE) (حذف مورد (DELETE))`. The Arabic
@@ -189,6 +181,14 @@ export const trailingParenthetical = (line) => {
   return null;
 };
 
+/** The Latin tokens a bilingual heading shares between its two halves.
+ *
+ * The terminology standard writes headings as `English (عربي)`, and the Arabic
+ * half keeps product and protocol names in Latin. A Latin token that appears in
+ * the Arabic half is the term the heading is about, not a line left untranslated.
+ *
+ * @param {string} line @returns {string}
+ */
 export const withoutSharedHeadingTerms = (line) => {
   const arabicHalf = trailingParenthetical(line);
   if (!arabicHalf) return line;
@@ -211,10 +211,6 @@ export const untranslatedLines = (markdown) => {
       if (UNTRANSLATABLE_HEADINGS.has(text)) continue;
     }
     const words = measured.split(/\s+/).filter((token) => LATIN_WORD.test(token));
-    // A heading's floor is lower: `### S3` has nothing to translate, while
-    // `Getting Started With Kubernetes (Kubernetes)` repeats the term instead of
-    // translating it. Three English words and almost no Arabic is a repeated
-    // term; one or two is a name.
     const threshold = HEADING_LINE.test(line) ? UNTRANSLATED_HEADING_MINIMUM_WORDS : UNTRANSLATED_MINIMUM_WORDS;
     if (words.length < threshold) continue;
     const arabic = (measured.match(/[\u0621-\u064A]/g) || []).length;
@@ -292,7 +288,7 @@ export const SOURCE_COVERAGE_MINIMUM = 0.4;
 const UNTRANSLATED_MINIMUM_WORDS = 12;
 /** Headings are short, so they clear the prose threshold by accident: the English
  * `## Removing keys and values from a dictionary` sat below the 12-word rule. */
-const UNTRANSLATED_HEADING_MINIMUM_WORDS = 3;
+const UNTRANSLATED_HEADING_MINIMUM_WORDS = 4;
 
 /** Headings that carry nothing to translate.
  *

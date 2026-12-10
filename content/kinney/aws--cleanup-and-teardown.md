@@ -37,7 +37,7 @@ source: "https://stevekinney.com/courses/aws/cleanup-and-teardown"
 5. دوال Lambda وإصداراتها وطبقاتها المرتبطة.
 6. أدوار تنفيذ IAM وسياساتها (افصل أولًا، ثم احذف).
 7. جداول DynamoDB.
-8. مُعاملات Parameter Store وأسرار Secrets Manager.
+8. Parameter Store وأسرار Secrets Manager.
 9. مجموعات سجلات CloudWatch والإنذارات وموضوعات SNS.
 10. دلاء S3 (أفرغ كل الإصدارات، ثم احذف).
 11. الميزانيات وتنبيهات التكلفة.
@@ -171,7 +171,7 @@ aws dynamodb delete-table \
 
 إن كنت قد فعّلت الاستعادة إلى نقطة زمنية، فقد تبقى النسخ الاحتياطية النهائية خلال نافذة الاحتفاظ.
 
-## 8. Parameter Store and Secrets Manager (مخزن المعاملات وSecrets Manager)
+## 8. Parameter Store and Secrets Manager (Parameter Store وSecrets Manager)
 
 ```bash
 aws ssm delete-parameter \
