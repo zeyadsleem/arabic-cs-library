@@ -56,4 +56,4 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 > Alex Aiken
 
-> متاح: http://theory.stanford.edu/˜aiken/moss/
+> متاح: http://theory.stanford.edu/~aiken/moss/
