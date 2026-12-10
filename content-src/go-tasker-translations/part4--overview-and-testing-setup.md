@@ -2,11 +2,11 @@
 title: "الاختبارات التكاملية: الإعداد"
 ---
 
-## ما نختبره ولماذا
+## What we test, and why (ما نختبره ولماذا)
 
 الاختبارات هنا ليست للخدمة ولا للمعالجات، بل **للمستودع**: الطبقة التي تكتب SQL. وهي الطبقة التي لا يكشفها اختبار وهمي، لأنّ الخطأ فيها ليس في Go بل في الاستعلام نفسه: `WHERE` ناقص، أو `JOIN` يضاعف الصفوف، أو `NULL` لم يُتوقَّع.
 
-## أول اختبار
+## The first test (أول اختبار)
 
 ```go
 package repository_test
@@ -40,7 +40,7 @@ func TestTodoRepository_CreateTodo(t *testing.T) {
 
 **`require` و`assert`** مختلفتان في السلوك: `require.NoError` تُوقف الاختبار فورًا عند الفشل (لا معنى لمتابعة بقية التحقّقات بعد فشل الإنشاء)، و`assert.Equal` تسجّل الفشل وتكمل. الخلط بينهما يعطي تقارير مضلّلة.
 
-## الحالة الأولى
+## The first case (الحالة الأولى)
 
 ```go
 	_, testServer, cleanup := testing_pkg.SetupTest(t)
@@ -52,7 +52,7 @@ func TestTodoRepository_CreateTodo(t *testing.T) {
 
 هذه الأسطر الأربعة تفتح كل اختبار في الملف: خادم اختبار، وتنظيف مؤجّل، وسياق، ومستودع مبنيّ على ذلك الخادم. و`defer cleanup()` لا يُستدعى يدويًا في نهاية الدالة: لو فشل الاختبار في المنتصف أو توقّف بـ `require`، فإنّ `defer` يضمن التنظيف على كل مسار.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: الاختبارات التكاملية: الإعداد](https://www.youtube.com/watch?v=wdoIff5GjFc&t=16s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)
