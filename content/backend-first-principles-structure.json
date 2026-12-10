@@ -578,6 +578,45 @@
           "order": 3
         }
       ]
+    },
+    {
+      "key": "scaling-part-2",
+      "title": "Backend Scaling and Performance Engineering: Part 2",
+      "titleAr": "توسيع الخلفية وهندسة الأداء: الجزء الثاني",
+      "order": 21,
+      "sourceUrl": "https://www.youtube.com/watch?v=sOhAopEwjH4",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "لا شيء يعيش في نسخة واحدة",
+          "order": 0
+        },
+        {
+          "slug": "load-balancing",
+          "title": "موازن الحِمل: من يستلم الطلب التالي",
+          "order": 1
+        },
+        {
+          "slug": "database-scaling",
+          "title": "قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة",
+          "order": 2
+        },
+        {
+          "slug": "latency-and-cdn",
+          "title": "الزمن لا يُخترق: الكاش عند الحافّة",
+          "order": 3
+        },
+        {
+          "slug": "async-and-services",
+          "title": "ما لا يحتاج أن ينتظر",
+          "order": 4
+        },
+        {
+          "slug": "autoscaling-and-serverless",
+          "title": "الحجم المناسب: التوسيع التلقائي والدوال",
+          "order": 5
+        }
+      ]
     }
   ]
 }
