@@ -1,0 +1,156 @@
+# -*- coding: utf-8 -*-
+"""Stills to MP4: reveals, dips, the progress bar, and the voice.
+
+Rules that the kit proved and this keeps:
+
+- Between scenes the picture dips through the paper colour. Two blocks of
+  Arabic crossfading over each other look muddy, and a dip also makes the
+  join exact, so audio cannot drift.
+- The progress bar is an overlay of a colour strip, not a drawbox: drawbox's
+  `t` is thickness, not time, so an animated drawbox silently draws nothing.
+- Every segment is encoded with the same settings and a fixed keyframe
+  interval, so they concat with -c copy and no re-encode.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import subprocess
+
+FPS = 30
+CROSSFADE = 0.5
+DIP = 0.26
+PAPER = "0xf5efe3"
+BAR = "0xba544f"
+BAR_TRACK = "0xe3d7c0"
+SIZE = (1920, 1080)
+
+
+def _run(cmd, **kw):
+    return subprocess.run(cmd, capture_output=True, text=True, **kw)
+
+
+def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=None):
+    """One scene -> one mp4: A, crossfade to B at reveal_at, dips at both ends."""
+    sid = scene["id"]
+    out = os.path.join(workdir, f"seg-{sid}.mp4")
+    if os.path.exists(out) and os.path.getsize(out) > 10000:
+        return out          # resumable: a killed run picks up where it stopped
+    tmp = out + ".part.mp4"  # encode to a temp name so a killed run leaves no half file
+    a, b = scene["a_png"], scene.get("b_png")
+    dur = float(scene["duration"])
+    reveal = float(scene.get("reveal_at") or 0)
+    bar_h = 6
+
+    # Half a frame of slack so the segment can actually reach its target frame
+    # count: trim=-t at 30 fps otherwise truncates and the losses add up across
+    # a video until the whole thing is short of its planned length.
+    slack = 0.5 / fps
+    dur_x = dur + slack
+
+    inputs, filters = [], []
+    if b and reveal > 0:
+        reveal = min(max(reveal, CROSSFADE), dur - CROSSFADE)
+        inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{reveal + CROSSFADE / 2:.3f}", "-i", a]
+        inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{dur - reveal + CROSSFADE / 2:.3f}", "-i", b]
+        filters.append(f"[0:v]fps={fps},format=yuv420p,trim=duration={reveal + CROSSFADE / 2:.3f},setpts=PTS-STARTPTS[a]")
+        filters.append(f"[1:v]fps={fps},format=yuv420p,trim=duration={dur_x - reveal + CROSSFADE / 2:.3f},setpts=PTS-STARTPTS[b]")
+        filters.append(f"[a][b]xfade=transition=fade:duration={CROSSFADE}:offset={reveal - CROSSFADE / 2:.3f}[base]")
+    else:
+        inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{dur_x:.3f}", "-i", a]
+        filters.append(f"[0:v]fps={fps},format=yuv420p,trim=duration={dur_x:.3f},setpts=PTS-STARTPTS[base]")
+
+    filters.append(f"[base]fade=t=in:st=0:d={DIP}:color={PAPER},"
+                   f"fade=t=out:st={dur - DIP:.3f}:d={DIP}:color={PAPER}[faded]")
+
+    idx = 1 if not (b and reveal > 0) else 2
+    inputs += ["-f", "lavfi", "-i", f"color=c={BAR}:s={size[0]}x{bar_h}:r={fps}:d={dur + 1:.2f}"]
+    filters.append(f"[faded]drawbox=x=0:y={size[1] - bar_h}:w={size[0]}:h={bar_h}:color={BAR_TRACK}:t=fill[bg]")
+    filters.append(f"[bg][{idx}:v]overlay=x='{size[0]}*(1-(t+{offset})/{total})':y={size[1] - bar_h}:"
+                   f"shortest=1,format=yuv420p,"
+                   # the overlay can end a frame or two before the target count;
+                   # hold the last frame so -frames:v always reaches it
+                   f"tpad=stop_mode=clone:stop_duration=1[vout]")
+
+    graph = os.path.join(workdir, f"graph-{sid}.txt")
+    with open(graph, "w", encoding="utf-8") as fh:
+        fh.write(";\n".join(filters))
+
+    cmd = (["ffmpeg", "-y", "-v", "error", *inputs,
+            "-filter_complex_script", graph, "-map", "[vout]",
+            *( ["-frames:v", str(frames)] if frames else ["-t", f"{dur:.3f}"] ),
+            "-r", str(fps),
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
+            "-pix_fmt", "yuv420p",
+            "-x264-params", "keyint=60:min-keyint=60:scenecut=0", tmp])
+    res = _run(cmd)
+    if res.returncode != 0 or not os.path.exists(tmp):
+        raise SystemExit(f"encode failed for {sid}:\n{res.stderr[-1200:]}")
+    os.replace(tmp, out)
+    return out
+
+
+def measure_loudness(audio):
+    res = _run(["ffmpeg", "-v", "info", "-i", audio, "-af",
+                "loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"])
+    match = res.stderr[res.stderr.rfind("{"):res.stderr.rfind("}") + 1]
+    try:
+        return json.loads(match)
+    except json.JSONDecodeError:
+        return {}
+
+
+def concat_and_mux(segments, audio, out_mp4, workdir, total):
+    listing = os.path.join(workdir, "segments.txt")
+    with open(listing, "w", encoding="utf-8") as fh:
+        for seg in segments:
+            fh.write(f"file '{seg}'\n")
+    measured = measure_loudness(audio) if audio else {}
+    if audio:
+        af = ("loudnorm=I=-16:TP=-1.5:LRA=11"
+              + (f":measured_I={measured['input_i']}:measured_TP={measured['input_tp']}"
+                 f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
+                 f":offset={measured['target_offset']}" if measured.get("input_i") else ""))
+        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", listing,
+               "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+               "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+               "-t", f"{total:.3f}", "-movflags", "+faststart", out_mp4]
+    else:
+        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", listing,
+               "-map", "0:v", "-c", "copy", "-t", f"{total:.3f}",
+               "-movflags", "+faststart", out_mp4]
+    res = _run(cmd)
+    if res.returncode != 0 or not os.path.exists(out_mp4):
+        raise SystemExit(f"mux failed:\n{res.stderr[-1200:]}")
+    return out_mp4
+
+
+def poster(video, at, out_jpg):
+    res = _run(["ffmpeg", "-y", "-v", "error", "-ss", f"{at:.3f}", "-i", video,
+                "-frames:v", "1", "-q:v", "2", out_jpg])
+    if res.returncode != 0:
+        raise SystemExit(f"poster failed:\n{res.stderr[-600:]}")
+    return out_jpg
+
+
+def build(scenes, audio, out_mp4, workdir, poster_scene=None, poster_at=1.5):
+    """scenes: [{id, a_png, b_png, duration, reveal_at}] in play order."""
+    os.makedirs(workdir, exist_ok=True)
+    total = round(sum(float(s["duration"]) for s in scenes), 3)
+    offset, segments = 0.0, []
+    cum_frames = 0
+    cum_time = 0.0
+    for scene in scenes:
+        cum_time = round(cum_time + float(scene["duration"]), 3)
+        want = round(cum_time * FPS) - cum_frames
+        cum_frames += want
+        segments.append(encode_segment(scene, workdir, total, offset, frames=want))
+        offset = cum_time
+    concat_and_mux(segments, audio, out_mp4, workdir, total)
+
+    poster_path = None
+    if poster_scene is not None:
+        start = sum(float(s["duration"]) for s in scenes[:poster_scene])
+        poster_path = poster(out_mp4, start + poster_at, os.path.join(workdir, "poster.jpg"))
+    return {"video": out_mp4, "duration": total, "poster": poster_path, "segments": segments}

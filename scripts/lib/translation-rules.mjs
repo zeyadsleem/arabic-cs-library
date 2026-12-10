@@ -158,14 +158,36 @@ export const arabicLetterRatio = (markdown) => {
  *
  * @param {string} markdown @returns {string[]}
  */
+/** The Latin tokens a bilingual heading shares between its two halves.
+ *
+ * The terminology standard writes headings as `English (عربي)`, and the Arabic
+ * half keeps product and protocol names in Latin. A Latin token that appears in
+ * the Arabic half is the term the heading is about, not a line left untranslated.
+ *
+ * @param {string} line @returns {string}
+ */
+export const withoutSharedHeadingTerms = (line) => {
+  const arabicHalf = line.match(/\(([^()]*)\)\s*$/);
+  if (!arabicHalf) return line;
+  const shared = new Set(
+    (arabicHalf[1].match(/[A-Za-z][A-Za-z'’-]*/g) || []).map((token) => token.toLowerCase())
+  );
+  if (!shared.size) return line;
+  return line.replace(/[A-Za-z][A-Za-z'’-]*/g, (token) => (shared.has(token.toLowerCase()) ? '' : token));
+};
+
 export const untranslatedLines = (markdown) => {
   const found = [];
   for (const line of withoutDestinations(markdown).split('\n')) {
-    const words = line.split(/\s+/).filter((token) => LATIN_WORD.test(token));
+    // A bilingual heading carries its technical terms in Latin inside the Arabic
+    // half too ("(تهيئة CORS على HTTP API)"). Those tokens are the term, not
+    // untranslated English, so they are set aside before the line is measured.
+    const measured = HEADING_LINE.test(line) ? withoutSharedHeadingTerms(line) : line;
+    const words = measured.split(/\s+/).filter((token) => LATIN_WORD.test(token));
     const threshold = HEADING_LINE.test(line) ? UNTRANSLATED_HEADING_MINIMUM_WORDS : UNTRANSLATED_MINIMUM_WORDS;
     if (words.length < threshold) continue;
-    const arabic = (line.match(/[\u0621-\u064A]/g) || []).length;
-    const latin = (line.match(/[A-Za-z]/g) || []).length;
+    const arabic = (measured.match(/[\u0621-\u064A]/g) || []).length;
+    const latin = (measured.match(/[A-Za-z]/g) || []).length;
     if (arabic + latin === 0 || arabic / (arabic + latin) >= UNTRANSLATED_ARABIC_SHARE) continue;
     found.push(line.trim());
   }
