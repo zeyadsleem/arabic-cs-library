@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.TvyqSUN6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/La1P1nCl.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.D_HU6EDW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DaQrKAog.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CWt1cESQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CHGkl6Rs.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.C1sj5ZF9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.efWnguMn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.DN4BLVg7.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.fPrtyDZT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CCA22Oz_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CVEeKLCA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Bvid_NIH.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/jqkq4TyS.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BRohKlkZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7MpYSOQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RkUqVh3Y.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dkn_WYNg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.dM2xnpn6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/mQnH3E0n.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -92,7 +92,7 @@
 <p>الأكل -- الاستهلاك -- استعارة غريبة لفنٍّ إبداعي. لكن معظم العمليات البيولوجية
 المنتِجة لـ«مخرجات» أقلّ لطفاً بقليل،.</p>
 </aside>
-<h2 id="كائنات-الدوال">كائنات الدوال</h2>
+<h2 id="function-objects-كائنات-الدوال"><bdi>Function Objects </bdi>(كائنات الدوال)</h2>
 <p>أكثر التغييرات البنيوية إثارةً للاهتمام في الآلة الافتراضية تدور حول المكدّس. فنحن
 <em>لدينا</em> بالفعل مكدّس للمتغيّرات المحلّية والقيم المؤقتة، لذا فنحن في منتصف الطريق.
 لكن ليس لدينا مفهوم لـ<em>مكدّس استدعاءات</em>. وقبل أن نُحرز تقدّماً كبيراً، علينا معالجة
@@ -154,7 +154,7 @@ ObjFunction باستخدام هذا:</p>
 <p>^code as-function (2 before, 1 after)</p>
 <p>بهذا، يعرف نموذج كائناتنا كيفية تمثيل الدوال. أشعر بدفء الآن. أنت مستعدّ لشيء
 أصعب قليلاً؟</p>
-<h2 id="التصريف-إلى-كائنات-دوال">التصريف إلى كائنات دوال</h2>
+<h2 id="compiling-to-function-objects-التصريف-إلى-كائنات-دوال"><bdi>Compiling to Function Objects </bdi>(التصريف إلى كائنات دوال)</h2>
 <p>في الوقت الحالي، يفترض مصرّفنا أنه يصرّف دائماً إلى قطعة واحدة واحدة. ومع وجود شيفرة
 كل دالة في قطع منفصلة، يصبح ذلك أعقد. فعندما يصل المصرّف إلى إعلان دالة، عليه أن
 يُصدر شيفرة داخل chunk الخاصة بالدالة عند تصريف جسمها. وفي نهاية جسم الدالة، يحتاج
@@ -191,7 +191,7 @@ Chunk يكتب المصرّف فيها، أصبح لديه مرجع إلى كا�
 ذلك، نحتاج فعلاً إلى إنشاء تلك الدالة. في السابق، كانت الآلة الافتراضية تمرّر Chunk
 إلى المصرّف الذي يملؤها بالشيفرة. أما الآن، فالمصرّف سينشئ دالة ويُعيدها تحتوي على
 شيفرة المستوى الأعلى المصرَّفة -- وهي كل ما ندعمه حالياً -- لبرنامج المستخدم.</p>
-<h3 id="إنشاء-الدوال-وقت-التصريف">إنشاء الدوال وقت التصريف</h3>
+<h3 id="creating-functions-at-compile-time-إنشاء-الدوال-وقت-التصريف"><bdi>Creating functions at compile time </bdi>(إنشاء الدوال وقت التصريف)</h3>
 <p>نبدأ بتمرير هذا في <code>compile()</code>، وهي نقطة الدخول الرئيسية إلى المصرّف.</p>
 <p>^code call-init-compiler (1 before, 2 after)</p>
 <p>هناك مجموعة تغييرات في كيفية تهيئة المصرّف. أولاً، نهيّئ حقول Compiler الجديدة.</p>
@@ -256,11 +256,11 @@ Chunk يكتب المصرّف فيها، أصبح لديه مرجع إلى كا�
 تحوي شيفرة بايت غير صالحة.</p>
 <p>في النهاية، سنُحدّث <code>interpret()</code> للتعامل مع التصريح الجديد لـ <code>compile()</code>، لكن لدينا
 أولاً بعض التغييرات الأخرى لنُجريها.</p>
-<h2 id="إطارات-الاستدعاء">إطارات الاستدعاء</h2>
+<h2 id="call-frames-إطارات-الاستدعاء"><bdi>Call Frames </bdi>(إطارات الاستدعاء)</h2>
 <p>حان وقت القفزة المفاهيمية الكبيرة. وقبل أن نتمكن من تنفيذ إعلانات الدوال
 والاستدعاءات، نحتاج إلى تجهيز الآلة الافتراضية للتعامل معها. وهناك مشكلتان رئيسيّتان
 عليناقلق بشأنهما:</p>
-<h3 id="تخصيص-المتغيرات-المحلية">تخصيص المتغيّرات المحلّية</h3>
+<h3 id="allocating-local-variables-تخصيص-المتغيرات-المحلية"><bdi>Allocating local variables </bdi>(تخصيص المتغيّرات المحلّية)</h3>
 <p>يخصّص المصرّف خانات مكدّس للمتغيّرات المحلّية. فكيف ينبغي أن يعمل ذلك عندما تكون
 مجموعة المتغيّرات المحلّية في برنامج موزّعة على عدة دوال؟</p>
 <p>أحد الخيارات هو إبقاؤها منفصلة تماماً. فتحصل كل دالة على مجموعتها الخاصة من الخانات
@@ -353,7 +353,7 @@ first();
 متغيّرات الدالة.</p>
 <p>هذه هي أول قطعة بيانات نحتاج إلى تتبّعها. في كل مرة نستدعي دالة، تحدّد الآلة الافتراضية
 أول خانة مكدّس حيث تبدأ متغيّرات تلك الدالة.</p>
-<h3 id="عناوين-الإرجاع">عناوين الإرجاع</h3>
+<h3 id="return-addresses-عناوين-الإرجاع"><bdi>Return addresses </bdi>(عناوين الإرجاع)</h3>
 <p>في الوقت الحالي، تتقدّم الآلة الافتراضية في تدفّق التعليمات بزيادة الحقل <code>ip</code>. والسلوك
 الوحيد المثير للاهتمام هو حول تعليمات التحكّم في المسار التي تُزيح <code>ip</code> بمقادير أكبر.
 أما <em>استدعاء</em> دالة فبسيط إلى حدٍّ كبير -- اضبط <code>ip</code> فقط ليشير إلى أول تعليمة في chunk
@@ -371,7 +371,7 @@ first();
 القفز في نهاية الدالة لتقفز إلى مُناديها. وأحياناً ما يكون الخط الفاصل بين العبقرية
 والجنون شعرة رقيقة.</p>
 </aside>
-<h3 id="مكدس-الاستدعاءات">مكدّس الاستدعاءات</h3>
+<h3 id="the-call-stack-مكدس-الاستدعاءات"><bdi>The call stack </bdi>(مكدّس الاستدعاءات)</h3>
 <p>إذن لكل استدعاء دالة حيّ -- كل استدعاء لم يُعِد بعد -- نحتاج إلى تتبّع أين تبدأ متغيّرات
 تلك الدالة على المكدّس، وأين ينبغي للمُنادي أن يستأنف. وسنضع هذا، مع بعض الأشياء
 الأخرى، في بنية جديدة.</p>
@@ -476,7 +476,7 @@ CallFrame الجديد، نشير إلى الدالة، ونهيّئ <code>ip</c
 <p>بافتراض أننا أجرينا كل ذلك على نحو صحيح، فقد أعدنا clox إلى حالة قابلة للتشغيل. شغّله
 وسيفعل... بالضبط ما كان يفعله سابقاً. لم نضف أيّ ميزات جديدة بعد، لذا فهذا مخيب
 للآمال نوعاً ما. لكن كل البنية التحتية موجودة وجاهزة لنا الآن. فلنستثمرها.</p>
-<h2 id="إعلانات-الدوال">إعلانات الدوال</h2>
+<h2 id="function-declarations-إعلانات-الدوال"><bdi>Function Declarations </bdi>(إعلانات الدوال)</h2>
 <p>قبل أن نتمكن من فعل تعبيرات الاستدعاء، نحتاج إلى شيء نستدعيه، لذا لنُجرِ إعلانات الدوال
 أولاً. وتبدأ <span name="fun">fun</span> بكلمة مفتاحية.</p>
 <aside name="fun">
@@ -516,7 +516,7 @@ CallFrame الجديد، نشير إلى الدالة، ونهيّئ <code>ip</c
 <p>في الوقت الحالي، لا نهتمّ بالمعاملات. نحلّل زوج أقواس فارغاً يليه الجسم. ويبدأ الجسم
 بقوس فتح معقوف نحلّله هنا. ثم نستدعي دالتنا القائمة <code>block()</code> التي تعرف كيف تصرّف
 بقية الكتلة بما في ذلك قوس الإغلاق.</p>
-<h3 id="مكدس-من-المصرفات">مكدّس من المصرّفات</h3>
+<h3 id="a-stack-of-compilers-مكدس-من-المصرفات"><bdi>A stack of compilers </bdi>(مكدّس من المصرّفات)</h3>
 <p>الأجزاء المثيرة هي شيفرة المصرّف في الأعلى والأسفل. فبنية Compiler تخزّن بيانات مثل
 أيّ الخانات مملوكة لأيّ متغيّرات محلّية، وكم مستوى من التداخل نحن فيه حالياً، إلخ.
 كل ذلك خاص بدالة واحدة. لكن الآن يحتاج المقدّمة إلى التعامل مع تصريف عدة دوال
@@ -559,7 +559,7 @@ Compiler الجذر الخاصة بشيفرة المستوى الأعلى.</p>
 لأدوات مثل آلات JavaScript الافتراضية -- it'd be : إلى أن يحدّ مصرّفنا
 عدد تداخل الدوال الذي يسمح به.</p>
 </aside>
-<h3 id="معاملات-الدوال">معاملات الدوال</h3>
+<h3 id="function-parameters-معاملات-الدوال"><bdi>Function parameters </bdi>(معاملات الدوال)</h3>
 <p>الدوال ليست مفيدة كثيراً إن لم تستطع تمرير وسائط إليها، لذا لننتقل إلى المعاملات.</p>
 <p>^code parameters (1 before, 1 after)</p>
 <p>دلالياً، المعامل ليس سوى متغيّر محلّي معرَّف في النطاق المعجمي الأوسع لجسم الدالة. ولنا
@@ -586,7 +586,7 @@ print areWeHavingItYet;
 <aside name="useful">
 <p>يمكننا طباعتها! لكنني أظنّ أن ذلك ليس مفيداً جداً.</p>
 </aside>
-<h2 id="استدعاءات-الدوال">استدعاءات الدوال</h2>
+<h2 id="function-calls-استدعاءات-الدوال"><bdi>Function Calls </bdi>(استدعاءات الدوال)</h2>
 <p>بنهاية هذا القسم، سنبدأ في رؤية بعض السلوكيات المثيرة. والخطوة التالية هي استدعاء
 الدوال. لا نفكّر عادةً بهذه الطريقة، لكن تعبير استدعاء الدالة هو نوعٌ ما من مشغّل <code>(</code>
 ثنائي. لديك تعبير عالي الأولوية على اليسار للشيء المُستدعى -- عادةً مُعرِّف واحد فقط.
@@ -612,7 +612,7 @@ print areWeHavingItYet;
 <p>هذا هو المقدّمة. فلننتقل إلى الطرف الخلفي، مع توقف سريع في المنتصف لإعلان التعليمة
 الجديدة.</p>
 <p>^code op-call (1 before, 1 after)</p>
-<h3 id="ربط-الوسائط-بالمعاملات">ربط الوسائط بالمعاملات</h3>
+<h3 id="binding-arguments-to-parameters-ربط-الوسائط-بالمعاملات"><bdi>Binding arguments to parameters </bdi>(ربط الوسائط بالمعاملات)</h3>
 <p>قبل أن نصل إلى التنفيذ، يجدر بنا أن نفكّر في شكل المكدّس عند نقطة الاستدعاء وما نحتاج
 إلى فعله من هناك. فعند وصولنا إلى تعليمة الاستدعاء، يكون تعبير الدالة المُستدعاة قد
 نُفِّذ بالفعل، تليه وسائطها. لنفترض أن برنامجنا يبدو هكذا:</p>
@@ -693,7 +693,7 @@ notAFunction();
 إطار لتنفيذ شيفرة المستوى الأعلى.</p>
 <p>^code interpret (1 before, 2 after)</p>
 <p>حسناً، الآن نعود إلى الاستدعاءات...</p>
-<h3 id="فحص-الأخطاء-الزمنية">فحص الأخطاء الزمنية</h3>
+<h3 id="runtime-error-checking-فحص-الأخطاء-الزمنية"><bdi>Runtime error checking </bdi>(فحص الأخطاء الزمنية)</h3>
 <p>تعمل نوافذ المكدّس المتداخلة على أساس الافتراض بأن الاستدعاء يمرّر وسيطاً واحداً بالضبط
 لكل معامل من معاملات الدالة. لكن، ومرةً أخرى، لأن Lox ليست مكتوبة النوع ساكناً،&amp;
 يستطيع المستخدم الساذج أن يمرّر عدداً أكبر أو أصغر من الوسائط. وفي Lox، جعلنا ذلك خطأً
@@ -706,7 +706,7 @@ notAFunction();
 <p>^code check-overflow (2 before, 1 after)</p>
 <p>وفي الممارسة، إن وصل برنامج إلى ما يقارب هذا الحدّ، فغالباً ما يكون هناك خلل في شيفرة
 متناسبة تائهة.</p>
-<h3 id="طباعة-تتبعات-المكدس">طباعة تتبّعات المكدّس</h3>
+<h3 id="printing-stack-traces-طباعة-تتبعات-المكدس"><bdi>Printing stack traces </bdi>(طباعة تتبّعات المكدّس)</h3>
 <p>بينما نحن في موضوع الأخطاء الزمنية، فلنُنفق قليلاً من الوقت لجعلها أكثر نفعاً. فالتوقّف
 عند خطأ زمني مهمّ لمنع الآلة الافتراضية من الانهيار والاشتعال بطريقة غير محدّدة. لكن
 الإنهاء المجرّد لا يساعد المستخدم على إصلاح شيفرته التي <em>تسبّبت</em> ذلك الخطأ.</p>
@@ -750,7 +750,7 @@ a();
 [line 7] in script
 </code></pre>
 <p>ألا يبدو سيئاً جداً، أليس كذلك؟</p>
-<h3 id="الإرجاع-من-الدوال">الإرجاع من الدوال</h3>
+<h3 id="returning-from-functions-الإرجاع-من-الدوال"><bdi>Returning from functions </bdi>(الإرجاع من الدوال)</h3>
 <p>نحن نقترب. يمكننا استدعاء الدوال، وستنفّذها الآلة الافتراضية. لكننا لا نستطيع <em>الإرجاع</em>
 منها بعد. لقد كان لدينا تعليمة <code>OP_RETURN</code> منذ وقت طويل، لكنها كانت تحوي دائماً نوعاً
 ما من الشيفرة المؤقتة إخراجنا من حلقة شيفرة البايت. وقد حان وقت تنفيذ حقيقي.</p>
@@ -785,7 +785,7 @@ print noReturn(); // ???
 <p>يستدعي المصرّف <code>emitReturn()</code> لكتابة تعليمة <code>OP_RETURN</code> في نهاية جسم الدالة. والآن،
 قبل ذلك، يُصدر تعليمة لدفع <code>nil</code> على المكدّس. وبذلك، لدينا استدعاءات دوال عاملة! بل
 أنها تستطيع حتى أن تأخذ معاملات! يكاد يبدو أننا نعرف ما نفعله هنا.</p>
-<h2 id="جمل-الإرجاع">جمل الإرجاع</h2>
+<h2 id="return-statements-جمل-الإرجاع"><bdi>Return Statements </bdi>(جمل الإرجاع)</h2>
 <p>إن أردتَ دالة تُعيد شيئاً غير <code>nil</code> الضمني، فأنت بحاجة إلى جملة <code>return</code>. لنجعلها
 تعمل.</p>
 <p>^code match-return (1 before, 1 after)</p>
@@ -816,7 +816,7 @@ print noReturn(); // ???
 <p>لقد حدّدنا أن وجود جملة <code>return</code> خارج أيّ دالة خطأ تصريف، وننفّذ ذلك هكذا:</p>
 <p>^code return-from-script (1 before, 1 after)</p>
 <p>وهذا أحد الأسباب التي أضفنا بسببها تعداد FunctionType إلى المصرّف.</p>
-<h2 id="الدوال-الأصلية">الدوال الأصلية</h2>
+<h2 id="native-functions-الدوال-الأصلية"><bdi>Native Functions </bdi>(الدوال الأصلية)</h2>
 <p>آلتنا الافتراضية صارت أكثر قوة. لدينا دوال، واستدعاءات، ومعاملات، وإرجاعات.
 تعريف دوال كثيرة مختلفة تستدعي بعضها بطرق مثيرة. لكن، في النهاية، لا تستطيع حقاً
 <em>أن تفعل</em> أيّ شيء. الشيء الوحيد المرئي للمستخدم الذي يمكن لبرنامج Lox فعله، مهما كان
@@ -911,7 +911,7 @@ print clock() - start;
 يمكننا إجراءها في آلتنا الافتراضية.</p>
 </aside>
 <div class="challenges">
-<h2 id="التحديات">التحديات</h2>
+<h2 id="challenges-التحديات"><bdi>Challenges </bdi>(التحديات)</h2>
 <ol>
 <li>
 <p>قراءة حقل <code>ip</code> وكتابته من أكثر العمليات تكراراً داخل حلقة شيفرة البايت. نحن نصل
@@ -951,7 +951,7 @@ CallFrame الصحيح عند بداية استدعاءات الدوال ونه�
 			
 			<script>
 				{
-					__sveltekit_rvoopo = {
+					__sveltekit_14o1rj3 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -959,8 +959,8 @@ CallFrame الصحيح عند بداية استدعاءات الدوال ونه�
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.TvyqSUN6.js"),
-						import("../../../../_app/immutable/entry/app.C1sj5ZF9.js")
+						import("../../../../_app/immutable/entry/start.D_HU6EDW.js"),
+						import("../../../../_app/immutable/entry/app.efWnguMn.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

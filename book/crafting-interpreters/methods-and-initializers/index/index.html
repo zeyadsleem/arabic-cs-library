@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.TvyqSUN6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/La1P1nCl.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.D_HU6EDW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DaQrKAog.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CWt1cESQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CHGkl6Rs.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.C1sj5ZF9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.efWnguMn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.DN4BLVg7.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.fPrtyDZT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CCA22Oz_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CVEeKLCA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Bvid_NIH.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/jqkq4TyS.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BRohKlkZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7MpYSOQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RkUqVh3Y.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dkn_WYNg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.dM2xnpn6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/mQnH3E0n.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -87,10 +87,10 @@
 <p>كل هذا أرضٌ مألوفة عند جئنا من مفسّر jlox السابق. أمّا الجديد في هذه الرحلة الثانية
 فهو تحسينٌ مهمّ سننفّذه لتصبح استدعاءات الدوال أسرع بسبع مرّات من أداء خطّ الأساس.
 لكن قبل أن نصل إلى ذلك الممتع، علينا أوّلاً أن نجعل الأساسيات تعمل.</p>
-<h2 id="إعلانات-الدوال">إعلانات الدوال</h2>
+<h2 id="method-declarations-إعلانات-الدوال"><bdi>Method Declarations </bdi>(إعلانات الدوال)</h2>
 <p>لا يمكننا تحسين استدعاءات الدوال قبل أن تتوفّر لنا استدعاءات دوال، ولا يمكننا
 استدعاء دوال من غير أن تكون لدينا دوال نستدعيها، لذا سنبدأ بالإعلانات.</p>
-<h3 id="تمثيل-الدوال">تمثيل الدوال</h3>
+<h3 id="representing-methods-تمثيل-الدوال"><bdi>Representing methods </bdi>(تمثيل الدوال)</h3>
 <p>عادةً ما نبدأ في المُصرِّف (compiler)، لكن لنُنجِز نموذج الكائنات هذه المرة. التمثيل
 الزمني للدوال في clox يشبه ما هو عليه في jlox. يخزّن كل صنف (class) جدول تجزئة
 (hash table) للدوال. مفاتيحه هي أسماء الدوال، وكل قيمة هي ObjClosure لجسم الدالة.</p>
@@ -113,7 +113,7 @@
 <p>الآن، كلّ معلومة يريد المُصرِّف تمريرها إلى الزمن التشغيل يجب أن تتزحلق عبر واجهة
 سلسلة مسطّحة من تعليمات البايتكود. كيف نأخذ إعلان صنف، الذي قد يحتوي على مجموعة
 دوال كبيرة على أيّ حدّ، ونمثّله بالبايتكود؟ لننتقل إلى المُصرِّف لنكتشف ذلك.</p>
-<h3 id="تصريف-إعلانات-الدوال">تصريف إعلانات الدوال</h3>
+<h3 id="compiling-method-declarations-تصريف-إعلانات-الدوال"><bdi>Compiling method declarations </bdi>(تصريف إعلانات الدوال)</h3>
 <p>تركّنا الفصل السابق على مُصرِّفٍ يصرّف الأصناف لكنه يسمح بجسم فارغ فقط. الآن نُدرج
 قليلاً من الشيفرة لتصريف سلسلة من إعلانات الدوال بين القوسين المعقوفين.</p>
 <p>^code class-body (1 before, 1 after)</p>
@@ -206,7 +206,7 @@
 الزمن التشغيل:</p>
 <img src="/arabic-cs-library/images/crafting-interpreters/methods-and-initializers-1.webp" alt="سلسلة تعليمات شيفرة البايت لإعلان صنف يتضمّن دالتين." />
 <p>لم يبقَ أمامنا سوى تنفيذ الجزء الزمني لتلك التعليمة الجديدة <code>OP_METHOD</code>.</p>
-<h3 id="تنفيذ-إعلانات-الدوال">تنفيذ إعلانات الدوال</h3>
+<h3 id="executing-method-declarations-تنفيذ-إعلانات-الدوال"><bdi>Executing method declarations </bdi>(تنفيذ إعلانات الدوال)</h3>
 <p>أولاً، نُعرّف رمز العملية (opcode).</p>
 <p>^code method-op (1 before, 1 after)</p>
 <p>ونفكّها (disassemble) كما نفكّ التعليمات الأخرى ذات مُعاملات الثوابت النصّية.</p>
@@ -234,7 +234,7 @@ CPython فتقول إنّ الأمر يعود إلى المستخدم لضمان
 <p>بعد أن تكتمل سلسلة تعليمات <code>OP_METHOD</code> وتُفرغ <code>OP_POP</code> الصنف، سيكون لدينا صنفٌ
 ذو جدول دوال ممتلئ بشكل جيّد، جاهز للبدء في فعل الأشياء. والخطوة التالية هي
 استخراج تلك الدوال من جديد واستخدامها.</p>
-<h2 id="مراجع-الدوال">مراجع الدوال</h2>
+<h2 id="method-references-مراجع-الدوال"><bdi>Method References </bdi>(مراجع الدوال)</h2>
 <p>معظم الوقت، يُنفذ الوصول إلى الدوال ثم استدعاؤها فوراً، ما ينتج هذه الصيغة
 المألوفة:</p>
 <pre><code class="language-lox">instance.method(argument);
@@ -271,7 +271,7 @@ method(); // ?
 العالميّة</a> في جدول تجزئة، والمتغيّرات في الإغلاقات تستخدم
 <a href="/arabic-cs-library/book/crafting-interpreters/closures/index#%D8%A7%D9%84%D9%82%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7">القيم الملتقَطة</a>. ويفرض ذلك حلّاً أعقد قليلاً لتتبّع المستقبِل (receiver)
 الدالة في clox، ونوعاً زمنياً جديداً.</p>
-<h3 id="الدوال-المربوطة">الدوال المربوطة</h3>
+<h3 id="bound-methods-الدوال-المربوطة"><bdi>Bound methods </bdi>(الدوال المربوطة)</h3>
 <p>عندما ينفّذ المستخدم وصولاً إلى دالة، سنبحث عن إغلاق تلك الدالة ونغلّفه في كائن
 جديد هو <span name="bound">&quot;دالة مربوطة&quot;</span> يتتبّع النسخة التي تمّ الوصول إلى
 الدالة منها. ويمكن استدعاء هذا الكائن المربوط لاحقاً كدالة. وعند استدعائه، تقوم
@@ -322,7 +322,7 @@ method(); // ?
 <p>ارتدِ قبّعة <span name="party">حفلتك</span>، لأنّنا بلغنا للتو معالماً صغيراً. فـ
 <code>ObjBoundMethod</code> هو آخر نوع زمني نُضيفه إلى clox. وقد كتبت آخر ماكرروَي <code>IS_</code> و<code>AS_</code>.
 لم يبقَ إلّا فصول قليلة حتى نهاية الكتاب، ونقترب من آلة افتراضية مكتملة.</p>
-<h3 id="الوصول-إلى-الدوال">الوصول إلى الدوال</h3>
+<h3 id="accessing-methods-الوصول-إلى-الدوال"><bdi>Accessing methods </bdi>(الوصول إلى الدوال)</h3>
 <p>لنجعل نوع كائننا الجديد يفعل شيئاً. يُنفَّذ الوصول إلى الدوال باستخدام صيغة الخصائص
 &quot;النقطية&quot; نفسها التي نفّذناها في الفصل الأخير. فالمُصرِّف يصرّف بالفعل التعبيرات
 الصحيحة ويُصدر تعليمات <code>OP_GET_PROPERTY</code> لها. والتغييرات الوحيدة التي نحتاج إليها
@@ -358,7 +358,7 @@ var eggs = brunch.eggs;
 <img src="/arabic-cs-library/images/crafting-interpreters/methods-and-initializers-3.webp" alt="تغيّرات المكدّس الناتجة عن bindMethod()." />
 <p>هذه كميّة كبيرة من الآلات تحت الغطاء، لكن من منظور المستخدم، كلّ ما يحصل عليه هو
 دالة يستطيع استدعاؤها.</p>
-<h3 id="استدعاء-الدوال">استدعاء الدوال</h3>
+<h3 id="calling-methods-استدعاء-الدوال"><bdi>Calling methods </bdi>(استدعاء الدوال)</h3>
 <p>يستطيع المستخدمون تعريف الدوال على الأصناف، والوصول إليها على النسخ، والحصول على
 دوال مربوطة على المكدّس. لكنّهم ببساطة لا يستطيعون <span name="do"><em>فعل</em></span>
 شيء مفيد بتلك كائنات الدوال المربوطة. فالعملية الناقصة هي استدعاؤها. والاستدعاءات
@@ -458,7 +458,7 @@ Nested().method();
 <img src="/arabic-cs-library/images/crafting-interpreters/methods-and-initializers-4.webp" alt="التخطّي فوق خانات المكدّس المخصّصة للمُمعاملات للعثور على الخانة التي تحوي الإغلاق." />
 <p>يتخطّى <code>-argCount</code> المُعاملات، ويصحّح <code>- 1</code> الأمر بحيث إنّ <code>stackTop</code> يشير إلى ما
 <em>بعد</em> خانة المكدّس المستخدمة الأخيرة مباشرةً.</p>
-<h3 id="إساءة-استخدام-this">إساءة استخدام this</h3>
+<h3 id="misusing-this-إساءة-استخدام-this"><bdi>Misusing this </bdi>(إساءة استخدام this)</h3>
 <p>تدعم آلتنا الافتراضية الآن استخدام المستخدمين لـ <code>this</code> بشكل صحيح، لكنّنا نحتاج
 أيضاً إلى التأكّد من أنّها تتعامل على النحو الصحيح مع الاستخدام الخاطئ لـ <code>this</code>.
 تقول Lox إنّ ظهور تعبير <code>this</code> خارج جسم الدالة يُعدّ خطأ تصريف (compile error).
@@ -503,7 +503,7 @@ fun notMethod() {
 <p>ومع ذلك، أصبح <code>this</code> خارج الصنف ممنوعاً بشكل صحيح. الآن تصبح دوالنا تشبه فعلاً
 <em>الدوال</em> بالمعنى الكائني. فالوصول إلى المستقبِل يتيح لها التأثير في النسخة التي
 استدعيتَ الدالة عليها. إننا نقترب من الهدف!</p>
-<h2 id="مهيئات-النسخ">مُهيّئات النسخ</h2>
+<h2 id="instance-initializers-مهيئات-النسخ"><bdi>Instance Initializers </bdi>(مُهيّئات النسخ)</h2>
 <p>السبب في ربط اللغات الكائنية بين الحالة والسلوك -- وهو أحد المبادئ الجوهرية لهذا
 النمط -- هو ضمان بقاء الكائنات دائماً في حالة صالحة وذات معنى. فحين يكون الطريق
 الوحيد إلى حالة الكائن هو <span name="through">العبور عبر</span> دواله، يمكن
@@ -544,7 +544,7 @@ fun notMethod() {
 </aside>
 <p>الآن وبعد أن ندعم الدوال، لا نحتاج لإضافة المُهيّئات سوى تنفيذ تلك القواعد الثلاث
 الخاصة. وسنمرّ عليها بالترتيب.</p>
-<h3 id="استدعاء-المهيئات">استدعاء المُهيّئات</h3>
+<h3 id="invoking-initializers-استدعاء-المهيئات"><bdi>Invoking initializers </bdi>(استدعاء المُهيّئات)</h3>
 <p>أولاً، استدعاء <code>init()</code> تلقائياً على النسخ الجديدة:</p>
 <p>^code call-init (1 before, 1 after)</p>
 <p>بعد أن يخصيص الجزء الزمني النسخة الجديدة، نبحث عن دالة <code>init()</code> على الصنف. فإذا
@@ -586,7 +586,7 @@ CallFrame الجديد لدالة <code>init()</code> يتشارك تلك الن
 <p>ونُصفّر المؤشّر عند إيقاف الآلة الافتراضية، لأنّ السطر التالي سيحرّره.</p>
 <p>^code clear-init-string (1 before, 1 after)</p>
 <p>حسناً، هذا يتيح لنا استدعاء المُهيّئات.</p>
-<h3 id="قيم-الإرجاع-في-المهيئات">قيم الإرجاع في المُهيّئات</h3>
+<h3 id="initializer-return-values-قيم-الإرجاع-في-المهيئات"><bdi>Initializer return values </bdi>(قيم الإرجاع في المُهيّئات)</h3>
 <p>الخطوة التالية هي ضمان أنّ إنشاء نسخة من صنف له مُهيّئ يُعيد دائماً النسخة الجديدة،
 وليس <code>nil</code> أو أيّ ما يُعيده جسم المُهيّئ. فحتى الآن، إذا عرّف صنفٌ مُهيّئاً، فإنّه عند
 إنشاء نسخة، يدفع الـ VM استدعاءً لذلك المُهيّئ إلى مكدّس CallFrame. ثم يمضي الأمر
@@ -608,7 +608,7 @@ CallFrame الجديد لدالة <code>init()</code> يتشارك تلك الن
 تحتوي النسخة. ودالة <code>emitReturn()</code> هذه تُستدعى أيضاً عند تصريف تعليمة <code>return</code>
 بلا قيمة، لذا فإنّ هذا يتعامل أيضاً بشكل صحيح مع الحالات التي يُرجع فيها المستخدم
 مبكراً من داخل المُهيّئ.</p>
-<h3 id="إرجاعات-خاطئة-في-المهيئات">إرجاعات خاطئة في المُهيّئات</h3>
+<h3 id="incorrect-returns-in-initializers-إرجاعات-خاطئة-في-المهيئات"><bdi>Incorrect returns in initializers </bdi>(إرجاعات خاطئة في المُهيّئات)</h3>
 <p>الخطوة الأخيرة، وهي آخر بند في قائمة مزايا المُهيّئات الخاصّة، هي جعل محاولة إعادة
 شيء <em>آخر</em> من المُهيّئ خطأً. والآن بعد أن يتتبّع المُصرِّف نوع الدالة، أصبح هذا
 بسيطاً ومباشراً.</p>
@@ -639,7 +639,7 @@ maker.brew();
 <p>أقرّ بأنّ عبارة &quot;القرص المَرن&quot; قد لا تعود مرجعاً مفيداً للحجم مع أجيال المبرمجين
 الحاليين. ربما كان ينبغي لي أن أقول &quot;بضع تغريدات&quot; أو ما شابه.</p>
 </aside>
-<h2 id="استدعاءات-محسنة">استدعاءات محسَّنة</h2>
+<h2 id="optimized-invocations-استدعاءات-محسنة"><bdi>Optimized Invocations </bdi>(استدعاءات محسَّنة)</h2>
 <p>تنفّذ آلتنا الافتراضية بشكل صحيح دلالات اللغة الخاصة باستدعاءات الدوال والمُهيّئات.
 كان يمكننا التوقّف هنا. لكنّ السبب الرئيسي في بنينا تنفيذاً ثانياً كاملاً للغة Lox
 من الصفر هو التنفيذ أسرع من مُفسّرنا القديم المكتوب بـ Java. وحتى الآن، استدعاءات
@@ -741,7 +741,7 @@ name="juggle">لعب</span> أيّ شيء على المكدّس. فالمستق�
 فإجراء تخصيص في الذاكرة لكلّ استدعاء دالة على حدة لن يُفوز بأيّ سباق.</p>
 </aside>
 <img src="/arabic-cs-library/images/crafting-interpreters/methods-and-initializers-6.webp" alt="مخطط أعمدة يقارن نتيجتي القياس المرجعي." />
-<h3 id="استدعاء-الحقول">استدعاء الحقول</h3>
+<h3 id="invoking-fields-استدعاء-الحقول"><bdi>Invoking fields </bdi>(استدعاء الحقول)</h3>
 <p>العقيدة الأساسية للتحسين هي: &quot;لا تخرق الصحة.&quot; يحبّ المستخدمون أن يقدّم لهم تنفيذ اللغة
 إجابةً أسرع، لكن فقط إذا كانت تلك الإجابة هي الإجابة <em>الصحيحة</em>. وللأسف، فإنّ تنفيذنا
 لاستدعاءات الدوال الأسرع لا يلتزم بهذا المبدأ:</p>
@@ -811,7 +811,7 @@ oops.field();
 <p>لكنّنا يمكننا التوقّف هنا مؤقتاً. ومع ذلك، يدعم clox الآن معظم مزايا لغة برمجة
 موجّهة للكائنات، وبأداء لائق.</p>
 <div class="challenges">
-<h2 id="التحديات">التحديات</h2>
+<h2 id="challenges-التحديات"><bdi>Challenges </bdi>(التحديات)</h2>
 <ol>
 <li>
 <p>البحث في جدول التجزئة للعثور على دالة <code>init()</code> الخاصة بصنفٍ ما يستغرق وقتاً
@@ -838,7 +838,7 @@ oops.field();
 </ol>
 </div>
 <div class="design-note">
-<h2 id="ملاحظة-تصميم-ميزانية-الغرابة">ملاحظة تصميم: ميزانية الغرابة</h2>
+<h2 id="design-note-novelty-budget-ملاحظة-تصميم-ميزانية-الغرابة"><bdi>Design Note: Novelty Budget </bdi>(ملاحظة تصميم: ميزانية الغرابة)</h2>
 <p>لا أزالتُ إلى الحين ذاكرتي أول مرة كتبتُ فيها برنامج BASIC صغيراً على TRS-80 وجعلتُ
 حاسوباً يفعل شيئاً لم يكن يفعله من قبل. بدا ذلك كأنّه قوّة خارقة (superpower). في أول
 مرة جَمعتُ منها قدراً ضئيلاً من محلّل ومفسّر بما يكفي لأكتب برنامجاً صغيراً <em>بلغتي
@@ -928,7 +928,7 @@ oops.field();
 			
 			<script>
 				{
-					__sveltekit_rvoopo = {
+					__sveltekit_14o1rj3 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -936,8 +936,8 @@ oops.field();
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.TvyqSUN6.js"),
-						import("../../../../_app/immutable/entry/app.C1sj5ZF9.js")
+						import("../../../../_app/immutable/entry/start.D_HU6EDW.js"),
+						import("../../../../_app/immutable/entry/app.efWnguMn.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

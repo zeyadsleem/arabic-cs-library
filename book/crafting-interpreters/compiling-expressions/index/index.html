@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.TvyqSUN6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/La1P1nCl.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.D_HU6EDW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DaQrKAog.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CWt1cESQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CHGkl6Rs.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.C1sj5ZF9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.efWnguMn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.DN4BLVg7.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.fPrtyDZT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CCA22Oz_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CVEeKLCA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Bvid_NIH.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/jqkq4TyS.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BRohKlkZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7MpYSOQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RkUqVh3Y.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dkn_WYNg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.dM2xnpn6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/mQnH3E0n.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -141,7 +141,7 @@ Easy&quot;</a>.</p>
 على التقدّم نحو قلب المحلّل من الخارج ونغطي كل الأجزاء المحيطة قبل أن نصل إلى القلب
 اللذيذ. سيتطلّب هذا قدرًا أكبر من الصبر ومساحة ذهنية مؤقّتة مقارنةً بمعظم الفصول، لكنّه
 أفضل ما فعله.</p>
-<h2 id="التجميع-أحادي-التمريرة">التجميع أحادي التمريرة</h2>
+<h2 id="single-pass-compilation-التجميع-أحادي-التمريرة"><bdi>Single-Pass Compilation </bdi>(التجميع أحادي التمريرة)</h2>
 <p>لدى المصرّف عملان تقريبًا. فهو يحلّل شيفرة المستخدم الأصلية ليفهم معناها. ثم يأخذ تلك
 المعرفة ويُخرج تعليمات منخفضة المستوى تُنتج الدلالات نفسها. تقسّم كثير من اللغات هذين
 الدورين إلى <span name="passes">تمريرتين</span> منفصلتين في التنفيذ. فيُنتج المحلّل شجرة
@@ -173,7 +173,7 @@ name="lox">مناسبة تمامًا</span> لذلك.</p>
 اللاحقة.)</p>
 <p>سنبني أولًا نصفي التحليل وتوليد الشيفرة. ثم نخيطهما معًا بالشيفرة في الوسط التي تستخدم
 تقنية Pratt لتحليل قواعد Lox الخاصة وإخراج شيفرة البايت الصحيحة.</p>
-<h2 id="تحليل-الرموز">تحليل الرموز</h2>
+<h2 id="parsing-tokens-تحليل-الرموز"><bdi>Parsing Tokens </bdi>(تحليل الرموز)</h2>
 <p>أولًا، النصف الأمامي من المصرّف. ينبغي أن يبدو اسم هذه الدالة مألوفًا.</p>
 <p>^code advance (1 before)</p>
 <p>تمامًا كما في jlox، فهي تتقدّم خطوةً للأمام عبر تدفّق الرموز. تطلب من الماسح الرمز
@@ -187,7 +187,7 @@ name="lox">مناسبة تمامًا</span> لذلك.</p>
 <p>^code parser (1 before, 2 after)</p>
 <p>وكما فعلنا في الوحدات الأخرى، لدينا متغيّر عامّ واحد من هذا النوع من البنى، لذا لا
 نحتاج إلى تمرير الحالة من دالة إلى أخرى في المصرّف.</p>
-<h3 id="معالجة-أخطاء-الصياغة">معالجة أخطاء الصياغة</h3>
+<h3 id="handling-syntax-errors-معالجة-أخطاء-الصياغة"><bdi>Handling syntax errors </bdi>(معالجة أخطاء الصياغة)</h3>
 <p>إن سلّمنا الماسح رمز خطأ، فنحتاج فعلًا إلى إبلاغ المستخدم. ويحدث ذلك باستخدام هذا:</p>
 <p>^code error-at-current</p>
 <p>نستخرج الموضع من الرمز الحالي كي نخبر المستخدم أين وقع الخطأ ونمرّره إلى <code>errorAt()</code>.
@@ -235,7 +235,7 @@ name="setjmp">استثناءات</span> في C. وبدلًا من ذلك، سن�
 نوعًا متوقَّعًا. فإن لم يكن كذلك، فإنّها تُبلّغ عن خطأ. وهذه الدالة هي أساس معظم أخطاء
 الصياغة في المصرّف.</p>
 <p>حسنًا، يكفي من الواجهة الأمامية الآن.</p>
-<h2 id="إصدار-شيفرة-البايت">إصدار شيفرة البايت</h2>
+<h2 id="emitting-bytecode-إصدار-شيفرة-البايت"><bdi>Emitting Bytecode </bdi>(إصدار شيفرة البايت)</h2>
 <p>بعد أن نحلّل جزءًا من برنامج المستخدم ونفهمه، تتمثّل الخطوة التالية في ترجمته إلى سلسلة
 من تعليمات شيفرة البايت. وتبدأ بأبسط خطوة ممكنة: إلحاق بايت واحد بالقطعة.</p>
 <p>^code emit-byte</p>
@@ -263,7 +263,7 @@ name="setjmp">استثناءات</span> في C. وبدلًا من ذلك، سن�
 <p>^code emit-bytes</p>
 <p>مع الوقت، سيكون لدينا ما يكفي من الحالات التي نحتاج فيها إلى كتابة رمز تشغيل يتبعه
 مُعامل من بايت واحد، فتستحقّ هذه الدالة المساعِدة أن نعرّفها.</p>
-<h2 id="تحليل-التعبيرات-السابقة">تحليل التعبيرات السابقة</h2>
+<h2 id="parsing-prefix-expressions-تحليل-التعبيرات-السابقة"><bdi>Parsing Prefix Expressions </bdi>(تحليل التعبيرات السابقة)</h2>
 <p>جمّعنا دوالّ التحليل وتوليد الشيفرة الخاصة بنا. والقطعة الناقصة هي الشيفرة في الوسط
 التي تربط تلك معًا.</p>
 <img src="/arabic-cs-library/images/crafting-interpreters/compiling-expressions-3.webp" alt="دوالّ التحليل على اليسار، ودوالّ توليد شيفرة البايت على اليمين. فما الذي يوضع في المنتصف؟" />
@@ -279,7 +279,7 @@ name="setjmp">استثناءات</span> في C. وبدلًا من ذلك، سن�
 </ul>
 <p>بينما نعمل على الدوالّ التي تترجم كلًّا من تلك الأنواع من التعبيرات، سنجمع أيضًا
 المتطلّبات الخاصة بالمحلّل المبني على جدول الذي يستدعيها.</p>
-<h3 id="محللات-الرموز">محلّلات الرموز</h3>
+<h3 id="parsers-for-tokens-محللات-الرموز"><bdi>Parsers for tokens </bdi>(محلّلات الرموز)</h3>
 <p>في الوقت الحالي، لنركّز على تعبيرات Lox التي يتكوّن كلٌّ منها من رمز واحد فقط. في هذا
 الفصل، ليست سوى القيم العددية الحرفية، لكنّ هناك المزيد لاحقًا. وإليك كيف يمكننا
 ترجمتها:</p>
@@ -310,7 +310,7 @@ name="256">256</span> ثابتًا في القطعة.</p>
 <p>هذا كل ما يلزم في الأساس. شريطة وجود شيفرة مناسبة تستهلك رمز <code>TOKEN_NUMBER</code>، وتبحث
 عن <code>number()</code> في مصفوفة مؤشّرات الدوالّ، ثم تستدعيها، نستطيع الآن ترجمة القيم العددية
 الحرفية إلى شيفرة بايت.</p>
-<h3 id="الأقواس-للتجميع">الأقواس للتجميع</h3>
+<h3 id="parentheses-for-grouping-الأقواس-للتجميع"><bdi>Parentheses for grouping </bdi>(الأقواس للتجميع)</h3>
 <p>كان مصفوفة مؤشّرات دوالّ التحليل الخيالية لدينا رائعة لو كان كل تعبير بطول رمز واحد
 فحسب. للأسف، معظمها أطول. لكنّ تعبيرات كثيرة <em>تبدأ</em> برمز معيّن. نسمّي هذه تعبيرات
 <em>سابقة</em> (prefix). مثلًا، حين نحلّل تعبيرًا ويكون الرمز الحالي هو <code>(</code>، نعرف أنّنا ننظر
@@ -330,7 +330,7 @@ name="recursive">بشكل عودي</span> <code>expression()</code> لترجمة
 يتيح لك إدراج تعبير بأسبقية أقلّ حيث يُتوقَّع تعبير بأسبقية أعلى. إذن، لا دلالات وقت
 تشغيل له بذاته، ومن ثمّ لا يُصدر أيّ شيفرة بايت. والاستدعاء الداخلي لـ <code>expression()</code>
 يتولّى توليد شيفرة البايت للتعبير داخل الأقواس.</p>
-<h3 id="النفي-الأحادي">النفي الأحادي</h3>
+<h3 id="unary-negation-النفي-الأحادي"><bdi>Unary negation </bdi>(النفي الأحادي)</h3>
 <p>الجمع الناقص الأحادي هو أيضًا تعبير سابق، لذا فهو يعمل مع نموذجنا أيضًا.</p>
 <p>^code unary</p>
 <p>استُهلك رمز <code>-</code> الأولي وهو جالس في <code>parser.previous</code>. نأخذ نوع الرمز من هناك لندوّن
@@ -406,7 +406,7 @@ name="useful">متداخلة</span> مثل <code>!!doubleNegative</code>. وبم
 <p>ليس أنّ تداخل التعبيرات الأحادية مفيد بشكل خاص في Lox. لكنّ لغات أخرى تتيح لك ذلك،
 لذا نفعل نحن أيضًا.</p>
 </aside>
-<h2 id="تحليل-التعبيرات-الوسطية">تحليل التعبيرات الوسطية</h2>
+<h2 id="parsing-infix-expressions-تحليل-التعبيرات-الوسطية"><bdi>Parsing Infix Expressions </bdi>(تحليل التعبيرات الوسطية)</h2>
 <p>المعاملات الثنائية تختلف عن التعبيرات السابقة لأنّها <em>وسطية</em> (infix). أمّا التعبيرات
 الأخرى، فنعرف ما نحلّله من أول رمز. أمّا التعبيرات الوسطية، فلا نعرف أنّنا في منتصف
 معامل ثنائي إلا <em>بعد</em> أن نحلّل مُعاملها الأيسر ثم نصطدم برمز المعامل في الوسط.</p>
@@ -481,7 +481,7 @@ name="higher">بمستوى واحد</span> من أسبقيته. يمكننا أ�
 </aside>
 <p>بهذه الطريقة، يمكننا استخدام دالة <code>binary()</code> واحدة لكل المعاملات الثنائية رغم اختلاف
 أسبقياتها.</p>
-<h2 id="محلل-pratt">محلّل Pratt</h2>
+<h2 id="a-pratt-parser-محلل-pratt"><bdi>A Pratt Parser </bdi>(محلّل Pratt)</h2>
 <p>لدينا الآن جميع قطع وأجزاء المصرّف مرتّبة. لدينا دالة لكل إنتاج من إنتاجات القواعد:
 <code>number()</code> و<code>grouping()</code> و<code>unary()</code> و<code>binary()</code>. ولا يزال علينا تنفيذ
 <code>parsePrecedence()</code> و<code>getRule()</code>. كما نعرف أنّنا نحتاج إلى جدول يتيح لنا، بناءً على نوع
@@ -546,7 +546,7 @@ name="higher">بمستوى واحد</span> من أسبقيته. يمكننا أ�
 <p>^code forward-declarations (2 before, 1 after)</p>
 <p>إن كنت تتابع معي وتنفّذ clox بنفسك، فانتبه جيدًا للتعليقات الصغيرة التي تخبرك أين تضع
 مقتطفات الشيفرة هذه. لكن لا تقلق إن أخطأت، فمصرّف C سيكون سعيدًا بإخبارك.</p>
-<h3 id="التحليل-بالأسبقية">التحليل بالأسبقية</h3>
+<h3 id="parsing-with-precedence-التحليل-بالأسبقية"><bdi>Parsing with precedence </bdi>(التحليل بالأسبقية)</h3>
 <p>الآن أصبحنا نصل إلى الأشياء الممتعة. العازف الذي ينظّم جميع دوالّ التحليل التي عرّفناها
 هو <code>parsePrecedence()</code>. لنبدأ بتحليل التعبيرات السابقة.</p>
 <p>^code precedence-body (1 before, 1 after)</p>
@@ -587,7 +587,7 @@ name="higher">بمستوى واحد</span> من أسبقيته. يمكننا أ�
 <p>لاحقًا، سنحتاج إلى تعديل الشيفرة في هذا الفصل للتعامل مع الإسناد. لكن بخلاف ذلك، فإنّ
 ما كتبناه يغطي كل احتياجاتنا لتجميع التعبيرات لبقية الكتاب. سنُدرج دوالّ تحليل إضافية في
 الجدول حين نضيف أنواعًا جديدة من التعبيرات، لكنّ <code>parsePrecedence()</code> مكتملة.</p>
-<h2 id="تفريغ-القطع">تفريغ القطع</h2>
+<h2 id="dumping-chunks-تفريغ-القطع"><bdi>Dumping Chunks </bdi>(تفريغ القطع)</h2>
 <p>بما أنّنا هنا في قلب مصرّفنا، ينبغي أن نضيف بعض أدوات القياس. ولمساعدة تصحيح شيفرة
 البايت المولَّدة، سنضيف دعمًا لتفريغ القطعة بمجرّد أن ينتهي المصرّف. كان لدينا بعض
 التسجيل المؤقّت في وقت سابق حين كتبنا القطعة يدويًا. والآن سنضع شيفرة حقيقية كي
@@ -607,7 +607,7 @@ name="higher">بمستوى واحد</span> من أسبقيته. يمكننا أ�
 وتطبعها. لدينا الآن آلة حاسبة رياضية مفرطة في الهندسة. ولدينا الكثير من ميزات اللغة
 لنضيفها في الفصول القادمة، لكنّ الأساس في مكانه.</p>
 <div class="challenges">
-<h2 id="التحديات">التحدّيات</h2>
+<h2 id="challenges-التحديات"><bdi>Challenges </bdi>(التحدّيات)</h2>
 <ol>
 <li>
 <p>لفهم المحلّل فهمًا حقيقيًّا، عليك أن ترى كيف ينفّذ المسار عبر دوالّ التحليل المثيرة
@@ -633,7 +633,7 @@ name="higher">بمستوى واحد</span> من أسبقيته. يمكننا أ�
 </ol>
 </div>
 <div class="design-note">
-<h2 id="ملاحظة-تصميم-هذا-تحليل-فحسب">ملاحظة تصميم: هذا تحليل فحسب</h2>
+<h2 id="design-note-its-just-parsing-ملاحظة-تصميم-هذا-تحليل-فحسب"><bdi>Design Note: It's Just Parsing </bdi>(ملاحظة تصميم: هذا تحليل فحسب)</h2>
 <p>سأدّعي هنا أمرًا لن يكون محبوبًا لدى بعض أهل المصرّفات واللغات. لا بأس إن لم توافقني. أمّا
 أنا شخصيًّا، فأتعلّم أكثر من الآراء القوية التي لا أوافقها ممّا أتعلّمه من عدّة صفحات من
 التهوين والتلغيم. وادّعائي هو أنّ <em>التحليل لا يهمّ</em>.</p>
@@ -675,7 +675,7 @@ packrat، وأمور من كلّ هذا النوع. لأنّ، واضحًا، إ
 			
 			<script>
 				{
-					__sveltekit_rvoopo = {
+					__sveltekit_14o1rj3 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -683,8 +683,8 @@ packrat، وأمور من كلّ هذا النوع. لأنّ، واضحًا، إ
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.TvyqSUN6.js"),
-						import("../../../../_app/immutable/entry/app.C1sj5ZF9.js")
+						import("../../../../_app/immutable/entry/start.D_HU6EDW.js"),
+						import("../../../../_app/immutable/entry/app.efWnguMn.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

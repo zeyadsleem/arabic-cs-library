@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.TvyqSUN6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/La1P1nCl.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.D_HU6EDW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DaQrKAog.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CWt1cESQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CHGkl6Rs.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.C1sj5ZF9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.efWnguMn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.DN4BLVg7.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.fPrtyDZT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CCA22Oz_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CVEeKLCA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Bvid_NIH.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/jqkq4TyS.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BRohKlkZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7MpYSOQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RkUqVh3Y.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dkn_WYNg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.dM2xnpn6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/mQnH3E0n.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -106,7 +106,7 @@
 </li>
 </ol>
 <p>لنأخذهما واحداً تلو الآخر...</p>
-<h2 id="تمثيل-القيم">تمثيل القيم</h2>
+<h2 id="representing-values-تمثيل-القيم"><bdi>Representing Values </bdi>(تمثيل القيم)</h2>
 <p>في Lox، تُنشأ <span name="value">القيم</span> (values) بواسطة الحرفية، ويحسبها
 التعبيرات، وتُخزَّن في المتغيّرات. يرى المستخدم هذه كأنها كائنات <em>Lox</em>، لكنها منفَّذة
 في اللغة التي كُتب مفسّرنا بها. يعني ذلك الجسر بين الكتابة الديناميكية
@@ -166,7 +166,7 @@ Java الذي يمكن أن نستخدمه لتمثيل ذلك؟</p>
 <p>شيء آخر نحتاجه مع القيم هو إدارة ذاكرتها، وJava تفعل ذلك أيضاً. فتمثيل كائنات
 عملي ومُجمِّع قمامة رائع جداً هما السببان الرئيسيان لكتابة أول مفسّر لنا بلغة Java.</p>
 </aside>
-<h2 id="تقييم-التعبيرات">تقييم التعبيرات</h2>
+<h2 id="evaluating-expressions-تقييم-التعبيرات"><bdi>Evaluating Expressions </bdi>(تقييم التعبيرات)</h2>
 <p>بعد ذلك، نحتاج إلى قطع شيفرة تنفّذ منطق التقييم لكل نوع من التعبيرات التي يمكننا
 تحليلها. يمكننا حشر تلك الشيفرة في أصناف شجرة التركيب في شيء يشبه دالة
 <code>interpret()</code>.;- وبذلك يمكننا أن نقول لكل عقدة شجرة تركيب: «فسّر نفسك».
@@ -182,7 +182,7 @@ Java الذي يمكن أن نستخدمه لتمثيل ذلك؟</p>
 الذي نستخدمه للإشارة إلى قيمة Lox في شيفرة Java. ولكي نُرضي واجهة الزائر، نحتاج
 إلى تعريف دوال زيارة لكل صنف من أصناف أشجار التعبيرات الأربعة التي ينتجها محللنا.
 سنبدأ بالأسهل...</p>
-<h3 id="تقييم-الحرفية">تقييم الحرفية</h3>
+<h3 id="evaluating-literals-تقييم-الحرفية"><bdi>Evaluating literals </bdi>(تقييم الحرفية)</h3>
 <p>أوراق شجرة التعبير -- قطع الصياغة الذرّية التي تُركَّب منها كل التعبيرات الأخرى --
 هي <span name="leaf">الحرفية</span> (literals). الحرفية تكاد تكون قيماً بالفعل،
 لكن التمييز مهمّ. فالحرفية <em>قطعة صياغة</em> تنتج قيمة. والحرفية تظهر دائماً في مكان ما
@@ -199,7 +199,7 @@ Java الذي يمكن أن نستخدمه لتمثيل ذلك؟</p>
 <p>لقد أنتجنا قيمة الزمن التشغيل مبكراً أثناء المسح ووضعناها في
 الرمز. وأخذ المحلّل تلك القيمة ووضعها في عقدة الشجرة الحرفية، لذا لتقيم حرفية، فإننا
 نستخرجها ببساطة من جديد.</p>
-<h3 id="تقييم-الأقواس">تقييم الأقواس</h3>
+<h3 id="evaluating-parentheses-تقييم-الأقواس"><bdi>Evaluating parentheses </bdi>(تقييم الأقواس)</h3>
 <p>العقدة التالية الأبسط للتقييم هي التجميع (grouping) -- العقدة التي تحصل عليها نتيجة
 استخدام أقواس صريحة في تعبير.</p>
 <p>^code visit-grouping</p>
@@ -213,7 +213,7 @@ Java الذي يمكن أن نستخدمه لتمثيل ذلك؟</p>
 سنحتاجها لاحقاً للتعامل الصحيح مع الأطراف اليسرى لتعبيرات الإسناد.</p>
 </aside>
 <p>^code evaluate</p>
-<h3 id="تقييم-التعبيرات-الأحادية">تقييم التعبيرات الأحادية</h3>
+<h3 id="evaluating-unary-expressions-تقييم-التعبيرات-الأحادية"><bdi>Evaluating unary expressions </bdi>(تقييم التعبيرات الأحادية)</h3>
 <p>مثل التجميع، للتعبيرات الأحادية تعبير فرعي واحد يجب أن نقيّمه أولاً. والفرق هو أن
 التعبير الأحادي نفسه يقوم ببعض العمل بعدها.</p>
 <p>^code visit-unary</p>
@@ -234,7 +234,7 @@ Java الذي يمكن أن نستخدمه لتمثيل ذلك؟</p>
 <p>^code unary-bang (1 before, 1 after)</p>
 <p>التنفيذ بسيط، لكن ما هذا الأمر «الصحيح»؟ فنحن بحاجة إلى رحلة جانبية صغيرة إلى أحد
 أسئلة الفلسفة الغربية العظيمة: <em>ما هي الحقيقة؟</em></p>
-<h3 id="الصحة-والكاذبية">الصحة والكاذبية</h3>
+<h3 id="truthiness-and-falsiness-الصحة-والكاذبية"><bdi>Truthiness and falsiness </bdi>(الصحة والكاذبية)</h3>
 <p>حسناً، ربما لن نتعمّق حقاً في السؤال الكوني، لكننا على الأقل داخل عالم Lox نحتاج إلى
 تحديد ما يحدث حين تستخدم شيئاً غير <code>true</code> أو <code>false</code> في عملية منطقية مثل <code>!</code> أو في
 أيّ موضع آخر يُتوقَّع فيه قيمة منطقية.</p>
@@ -256,7 +256,7 @@ truthy.</p>
 <p>تتبع Lox قاعدة Ruby البسيطة: <code>false</code> و<code>nil</code> هما falsey، وكل ما عداهما truthy.
 ونفّذ ذلك هكذا:</p>
 <p>^code is-truthy</p>
-<h3 id="تقييم-المشغلات-الثنائية">تقييم المشغّلات الثنائية</h3>
+<h3 id="evaluating-binary-operators-تقييم-المشغلات-الثنائية"><bdi>Evaluating binary operators </bdi>(تقييم المشغّلات الثنائية)</h3>
 <p>إلى صنف شجرة التعبيرات الأخير، المشغّلات الثنائية. وهناك حفنة منها، وسنبدأ
 بالحسابية.</p>
 <p>^code visit-binary</p>
@@ -316,7 +316,7 @@ NullPointerException إن حاولنا استدعاء <code>equals()</code> عل
 <p>وهذا كل شيء! هذه كل الشيفرة التي نحتاجها لتفسير تعبير Lox صالح على نحو صحيح. لكن
 ماذا عن تعبير <em>غير صالح</em>؟ وتحديداً، ماذا يحدث حين يُقيَّم تعبير فرعي إلى كائن من
 النوع الخطأ للعملية الجاري تنفيذها؟</p>
-<h2 id="أخطاء-الزمن-التشغيلي">أخطاء الزمن التشغيلي</h2>
+<h2 id="runtime-errors-أخطاء-الزمن-التشغيلي"><bdi>Runtime Errors </bdi>(أخطاء الزمن التشغيلي)</h2>
 <p>كنتُ متهوّراً في حشر تحويلات الأنواع كلما أنتج تعبير فرعي كائناً Object واحتاج
 المشغّل إلى أن يكون عدداً أو نصّاً. وتحويلات النوع تلك قد تفشل. فحتى لو كانت شيفرة
 المستخدم خاطئة، فإن أردنا صنع لغة <span name="fail">صالحة للاستخدام</span>،
@@ -358,7 +358,7 @@ NullPointerException إن حاولنا استدعاء <code>equals()</code> عل
 الزمني يحتاج إلى إيقاف تقييم <em>التعبير</em>، فلا ينبغي أن يقتل <em>المفسّر</em>. فإذا كان
 المستخدم يشغّل REPL وأخطأ في سطر شيفرة، فينبغي أن يظلّ قادراً على متابعة الجلسة
 وإدخال مزيد من الشيفرة بعد ذلك.</p>
-<h3 id="كشف-أخطاء-الزمن-التشغيلي">كشف أخطاء الزمن التشغيلي</h3>
+<h3 id="detecting-runtime-errors-كشف-أخطاء-الزمن-التشغيلي"><bdi>Detecting runtime errors </bdi>(كشف أخطاء الزمن التشغيلي)</h3>
 <p>يقيّم مفسّرنا الذي يمشي على الشجرة التعبيرات المتداخلة باستخدام استدعاءات دوال
 متعاودة، ونحتاج إلى الانحلال خارجها جميعها. وإطلاق استثناء في Java طريقة جيدة
 لتحقيق ذلك. لكن بدلاً من استخدام فشل التحويل الخاص بـ Java، سنُعرّف استثناءً خاصاً
@@ -411,7 +411,7 @@ NullPointerException إن حاولنا استدعاء <code>equals()</code> عل
 <p>يؤدّي بنا ذلك إلى كشف أخطاء الزمن التشغيلي في أعماق المقيِّم. فالأخطاء تُلقى. والخطوة
 التالية هي كتابة الشيفرة التي تلتقطها. وللذلك نحتاج إلى توصيل صنف Interpreter
 بالصنف الرئيسي Lox الذي يقوده.</p>
-<h2 id="توصيل-المفسر">توصيل المفسّر</h2>
+<h2 id="hooking-up-the-interpreter-توصيل-المفسر"><bdi>Hooking Up the Interpreter </bdi>(توصيل المفسّر)</h2>
 <p>دوال الزيارة هي نوعاً ما أحشاء صنف Interpreter، حيث يحدث العمل الحقيقي. ونحتاج
 إلى لفّ جلد حولها لتتفاوق مع بقية البرنامج. وواجهة المفسّر العلنية هي ببساطة دالة واحدة.</p>
 <p>^code interpret</p>
@@ -435,7 +435,7 @@ name="number">نُصلحها</span> بطريقة.</p>
 <p>يعتمد المستخدمون على هذه التفاصيل -- سواء عن قصد أو بغير قصد -- وإذا لم تكن
 التنفيذات متسقة، فسينكسر برنامجهم حين يشغّلونه على مفسّرات مختلفة.</p>
 </aside>
-<h3 id="الإبلاغ-عن-أخطاء-الزمن-التشغيلي">الإبلاغ عن أخطاء الزمن التشغيلي</h3>
+<h3 id="reporting-runtime-errors-الإبلاغ-عن-أخطاء-الزمن-التشغيلي"><bdi>Reporting runtime errors </bdi>(الإبلاغ عن أخطاء الزمن التشغيلي)</h3>
 <p>إذا أُلقي خطأ زمن تشغيلي أثناء تقييم التعبير، فإن <code>interpret()</code> يلتقطه. وهذا
 يتيح لنا الإبلاغ عن الخطأ للمستخدم ثم المتابعة بأسلوب حسن. وكل شيفرة الإبلاغ عن
 الأخطاء موجودة في صنف Lox، لذا نضع هذه الدالة هناك أيضاً:</p>
@@ -455,7 +455,7 @@ name="number">نُصلحها</span> بطريقة.</p>
 <p>إذا كان المستخدم يشغّل REPL، فلا نكترث بتتبّع أخطاء الزمن التشغيلي. فبعد الإبلاغ
 عنها، نكتفي بأن ندور في الحلقة ونتركه يُدخل شيفرة جديدة ويستمر.</p>
 </aside>
-<h3 id="تشغيل-المفسر">تشغيل المفسّر</h3>
+<h3 id="running-the-interpreter-تشغيل-المفسر"><bdi>Running the interpreter </bdi>(تشغيل المفسّر)</h3>
 <p>الآن بما لدينا مفسّر، يستطيع صنف Lox أن يبدأ في استخدامه.</p>
 <p>^code interpreter-instance (1 before, 1 after)</p>
 <p>نجعل الحقل static حتى تعيد الاستدعاءات المتتالية لـ <code>run()</code> داخل جلسة REPL استخدام
@@ -472,7 +472,7 @@ name="number">نُصلحها</span> بطريقة.</p>
 لكنه حيّ!</p>
 <img src="/arabic-cs-library/images/crafting-interpreters/evaluating-expressions-3.webp" alt="هيكل عظمي يلوّح تحيّةً." />
 <div class="challenges">
-<h2 id="التحديات">التحديات</h2>
+<h2 id="challenges-التحديات"><bdi>Challenges </bdi>(التحديات)</h2>
 <ol>
 <li>
 <p>السماح بإجراء المقارنات على أنواع غير الأعداد قد يكون مفيداً. فلل مشغّلات تفسير
@@ -496,7 +496,7 @@ name="number">نُصلحها</span> بطريقة.</p>
 </ol>
 </div>
 <div class="design-note">
-<h2 id="ملاحظة-تصميم-الكتابة-الساكنة-والديناميكية">ملاحظة تصميم: الكتابة الساكنة والديناميكية</h2>
+<h2 id="design-note-static-and-dynamic-typing-ملاحظة-تصميم-الكتابة-الساكنة-والديناميكية"><bdi>Design Note: Static and Dynamic Typing </bdi>(ملاحظة تصميم: الكتابة الساكنة والديناميكية)</h2>
 <p>بعض اللغات مثل Java مكتوبة النوع ساكناً، ما يعني أن أخطاء النوع تُكتشف وتُبلَّغ عنها
 وقت التصريف قبل تشغيل أي شيفرة. وأخرى مثل Lox مكتوبة النوع ديناميكياً وتؤجّل فحص
 أخطاء النوع حتى الزمن التشغيل، قبيل محاولة تنفيذ العملية. نميل إلى اعتبار هذا خياراً
@@ -543,7 +543,7 @@ Haskell ستسمح لك بتشغيل شيفرة بمطابقات غير مستو
 			
 			<script>
 				{
-					__sveltekit_rvoopo = {
+					__sveltekit_14o1rj3 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -551,8 +551,8 @@ Haskell ستسمح لك بتشغيل شيفرة بمطابقات غير مستو
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.TvyqSUN6.js"),
-						import("../../../../_app/immutable/entry/app.C1sj5ZF9.js")
+						import("../../../../_app/immutable/entry/start.D_HU6EDW.js"),
+						import("../../../../_app/immutable/entry/app.efWnguMn.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

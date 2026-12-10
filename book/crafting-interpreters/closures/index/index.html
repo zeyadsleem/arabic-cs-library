@@ -47,28 +47,28 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.TvyqSUN6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/La1P1nCl.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.D_HU6EDW.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DaQrKAog.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBOnUoxy.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CWt1cESQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CHGkl6Rs.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cx4W6tc-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.C1sj5ZF9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.efWnguMn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BuY_zE1j.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DhRFr3KG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/fROYCKrb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DNWGqoaB.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.DN4BLVg7.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.fPrtyDZT.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWj4OKg9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C-Ha6TaZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CCA22Oz_.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CVEeKLCA.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DfnnDgYb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Bvid_NIH.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/jqkq4TyS.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BRohKlkZ.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/B7MpYSOQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/RkUqVh3Y.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dkn_WYNg.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.dM2xnpn6.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/mQnH3E0n.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bpn_pV7y.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CKDjneuu.js" rel="modulepreload">
@@ -150,7 +150,7 @@ name="lambda">الطرق</span> لتجميع الإغلاقات في تمثيل�
 طبيعيًا مع المصرّفات أحادية التمريرة (single-pass) التي يستخدمها كلٌّ من clox
 وLua. لكنه معقّد بعض الشيء. قد يستغرق الأمر وقتًا قبل أن تتّضح جميع القطع في
 ذهنك. سنبنيها خطوةً خطوة، وسأحاول أن أقدّم المفاهيم على مراحل.</p>
-<h2 id="كائنات-الإغلاق">كائنات الإغلاق</h2>
+<h2 id="closure-objects-كائنات-الإغلاق"><bdi>Closure Objects </bdi>(كائنات الإغلاق)</h2>
 <p>تمثّل آلتنا الافتراضية الدوال وقت التشغيل باستخدام ObjFunction. تُنشَأ هذه
 الكائنات من واجهة المستخدم الأمامية (front end) أثناء التجميع. أمّا وقت
 التشغيل، فكل ما تفعله الآلة هو تحميل كائن الدالة من جدول الثوابت (constant
@@ -229,7 +229,7 @@ ObjClosure جديدة. ولبنية هذه الأخيرة إشارةٌ إلى ا
 <p>تعرض تمامًا كما يفعل ObjFunction. من منظور المستخدم، الفرق بين ObjFunction
 وObjClosure تفصيلٌ تنفيذيٌّ مخفيٌّ بالكامل. وبانقضاء هذا الأمر، لدينا تمثيل
 عامل لكن فارغ للإغلاقات.</p>
-<h3 id="التجميع-إلى-كائنات-الإغلاق">التجميع إلى كائنات الإغلاق</h3>
+<h3 id="compiling-to-closure-objects-التجميع-إلى-كائنات-الإغلاق"><bdi>Compiling to closure objects </bdi>(التجميع إلى كائنات الإغلاق)</h3>
 <p>لدينا كائنات إغلاق، لكن آلتنا الافتراضية لا تنشئها أبدًا. والخطوة التالية هي
 أن نجعل المصرّف (compiler) يُصدر تعليمات تخبر وقت التشغيل متى يُنشئ
 ObjClosure جديدًا يغلّف ObjFunction معيّنًا. ويحدث هذا في نهاية تصريح الدالة
@@ -248,7 +248,7 @@ ObjClosure جديدًا يغلّف ObjFunction معيّنًا. ويحدث هذا
 <p>هناك المزيد ممّا اعتدنا عليه في المفكّك هنا. بنهاية الفصل، ستكتشف أنّ
 <code>OP_CLOSURE</code> تعليمة غير اعتيادية إلى حدٍّ كبير. فهي مباشرة الآن — مُعامل من
 بايت واحد فقط — لكننا سنضيف إليها. وهذه الشيفرة تستشرف ذلك المستقبل.</p>
-<h3 id="تفسير-إعلانات-الدوال">تفسير إعلانات الدوال</h3>
+<h3 id="interpreting-function-declarations-تفسير-إعلانات-الدوال"><bdi>Interpreting function declarations </bdi>(تفسير إعلانات الدوال)</h3>
 <p>معظم العمل الذي نحتاج إلى إنجازه يقع في وقت التشغيل. علينا بطبيعة الحال
 معالجة التعليمة الجديدة. لكننا نحتاج أيضًا إلى لمس كل جزء من شيفرة الآلة
 الافتراضية الذي يعمل مع ObjFunction وتغييره ليستخدم ObjClosure بدلًا منه —
@@ -307,7 +307,7 @@ name="naked">في الإغلاقات</span> قبل أن يراها أيّ شيء
 جديد. وأمّا بقية الآلة الافتراضية فتعالج الآن تلك ObjClosures الطافية هنا
 وهناك. هذا هو الجزء الممل، وقد تخلّصنا منه. والآن نحن مستعدون لجعل هذه
 الإغلاقات تفعل شيئًا <em>فعلًا</em>.</p>
-<h2 id="القيم-العليا">القيم العليا</h2>
+<h2 id="upvalues-القيم-العليا"><bdi>Upvalues </bdi>(القيم العليا)</h2>
 <p>تعليماتنا القائمة لقراءة المتغيّرات المحلّية وكتابتها محدودة بنافذة مكدّس دالة
 واحدة. أمّا متغيّرات الدالة المحيطة فهي خارج نافذة الدالة الداخلية. سنحتاج إلى
 بعض التعليمات الجديدة.</p>
@@ -358,7 +358,7 @@ name="naked">في الإغلاقات</span> قبل أن يراها أيّ شيء
 العليا تؤدّي دور طبقة الاستدلال اللازمة لمواصلة العثور على متغيّر محلّي
 ملتقَط حتى بعد أن ينتقل بعيدًا عن المكدّس. لكن قبل أن نصل إلى كل ذلك، لنركّز
 على تجميع المتغيّرات الملتقَطة.</p>
-<h3 id="تجميع-القيم-العليا">تجميع القيم العليا</h3>
+<h3 id="compiling-upvalues-تجميع-القيم-العليا"><bdi>Compiling upvalues </bdi>(تجميع القيم العليا)</h3>
 <p>كما جرت العادة، نريد أن ننفّذ أكبر قدر ممكن من العمل وقت التجميع لإبقاء
 التنفيذ بسيطًا وسريعًا. ولأنّ المتغيّرات المحلّية نطاقها معجميّ في Lox، لدينا من
 المعرفة وقت التجميع ما يكفي لحلّ أي المتغيّرات المحلّية المحيطة التي تصل إليها
@@ -451,7 +451,7 @@ name="undefined">عامًّا</span>، لذا نُرجِع ‎-1‎.</p>
 <p>^code upvalue-struct</p>
 <p>يخزّن الحقل <code>index</code> خانة المتغيّر المحلّي التي يلتقطها القيمة العليا. أمّا
 الحقل <code>isLocal</code> فيستحق قسمًا خاصًّا به، وسنصل إليه تاليًا.</p>
-<h3 id="تسطيح-القيم-العليا">تسطيح القيم العليا</h3>
+<h3 id="flattening-upvalues-تسطيح-القيم-العليا"><bdi>Flattening upvalues </bdi>(تسطيح القيم العليا)</h3>
 <p>في المثال الذي عرضته سابقًا، كان الإغلاق يصل إلى متغيّر معلَن في الدالة
 المحيطة مباشرة. ويدعم Lox أيضًا الوصول إلى متغيّرات محلّية معلَنة في <em>أيّ</em> نطاق
 محيط، كما في:</p>
@@ -609,7 +609,7 @@ name="outer">المتداخلة</span> وتُرجِع فهرس القيمة ال
 <p>بهذا يكون مصرّفنا حيث نريده. لكل تصريح دالة، يُخرج تعليمة <code>OP_CLOSURE</code> يليها
 سلسلة من أزواج بايتات المُعاملات لكل قيمة عليا يحتاج إلى التقاطها وقت التشغيل.
 حان الوقت القفز إلى ذلك الجانب من الآلة الافتراضية وتشغيل الأمور.</p>
-<h2 id="كائنات-القيم-العليا">كائنات القيم العليا</h2>
+<h2 id="upvalue-objects-كائنات-القيم-العليا"><bdi>Upvalue Objects </bdi>(كائنات القيم العليا)</h2>
 <p>أصبح كل تعليمة <code>OP_CLOSURE</code> متبوعةً بسلسلة البايتات التي تحدّد القيم العليا التي
 يجب أن يملكها ObjClosure. وقبل أن نعالج تلك المُعاملات، نحتاج إلى تمثيل وقت
 التشغيل للقيم العليا.</p>
@@ -653,7 +653,7 @@ outer();
 ذاكرة الآلة الافتراضية. وهي ليست قيمًا من الدرجة الأولى يمكن لمستخدم Lox
 الوصول إليها مباشرةً في برنامج. لذا لن تُنفَّذ هذه الشيفرة أبدًا... لكنها تمنع
 المصرّف من الصراخ في وجوهنا بسبب حالة switch غير معالجة، فها هي.</p>
-<h3 id="القيم-العليا-في-الإغلاقات">القيم العليا في الإغلاقات</h3>
+<h3 id="upvalues-in-closures-القيم-العليا-في-الإغلاقات"><bdi>Upvalues in closures </bdi>(القيم العليا في الإغلاقات)</h3>
 <p>حين قدّمت القيم العليا أول مرة، قلت إن لكل إغلاق مصفوفة منها. وقد وصلنا أخيرًا
 إلى تنفيذ ذلك.</p>
 <p>^code upvalue-fields (1 before, 1 after)</p>
@@ -733,7 +733,7 @@ outer();
 outer();
 </code></pre>
 <p>شغّل هذا، فيطبع &quot;outside&quot; بشكل صحيح.</p>
-<h2 id="القيم-العليا-المغلقة">القيم العليا المُغلَقة</h2>
+<h2 id="closed-upvalues-القيم-العليا-المغلقة"><bdi>Closed Upvalues </bdi>(القيم العليا المُغلَقة)</h2>
 <p>بالطبع، إحدى سمات الإغلاقات الأساسية هي أنّها تمسك بالمتغيّر طالما احتاجت
 إليه، حتى بعد أن تعود الدالة التي أعلنته. وإليك مثال آخر <em>ينبغي</em> أن يعمل:</p>
 <pre><code class="language-lox">fun outer() {
@@ -753,7 +753,7 @@ closure();
 جوهر المسألة هو أنّ متغيّرات الإغلاقات ليس لها دلالة المكدّس. هذا يعني علينا رفعها
 من المكدّس حين تعود الدالة التي أُعلنت فيها. وهذا القسم الأخير من الفصل يفعل
 ذلك.</p>
-<h3 id="القيم-والمتغيرات">القيم والمتغيّرات</h3>
+<h3 id="values-and-variables-القيم-والمتغيرات"><bdi>Values and variables </bdi>(القيم والمتغيّرات)</h3>
 <p>قبل أن نصل إلى كتابة الشيفرة، أودّ التعمّق في نقطة دلالية مهمّة. هل يغلق الإغلاق
 على <em>قيمة</em> أم على <em>متغيّر؟</em> وهذا ليس سؤالًا <span name="academic">أكاديميًّا</span>
 فحسب. ولستُ أعمل على تمييز التفرّقات الدقيقة بين المصطلحين. تأمّل:</p>
@@ -800,7 +800,7 @@ name="global">عامة</span> كي يعيشا أطول من تنفيذ <code>mai
 تعد على المكدّس. وحين ينتقل متغيّر إلى الكومة، نحرص على أن تحتفظ كل الإغلاقات
 التي تلتقط ذلك المتغيّر بإشارة إلى <em>موقعه</em> الجديد الوحيد. هكذا، حين يتغيّر
 المتغيّر، ترى كل الإغلاقات التغيير.</p>
-<h3 id="إغلاق-القيم-العليا">إغلاق القيم العليا</h3>
+<h3 id="closing-upvalues-إغلاق-القيم-العليا"><bdi>Closing upvalues </bdi>(إغلاق القيم العليا)</h3>
 <p>نعرف أنّ المتغيّرات المحلّية تبدأ دائمًا على المكدّس. هذا أسرع، ويتيح لمصرّفنا
 أحادي التمريرة أن يُصدر شيفرة قبل أن يكتشف أنّ المتغيّر التُقط. كما نعرف أنّ
 المتغيّرات المُغلَق عليها تحتاج إلى الانتقال إلى الكومة إذا كان الإغلاق يعيش أطول
@@ -876,7 +876,7 @@ ObjUpvalue مباشرةً. وبهذه الطريقة لا نحتاج إلى أي
 التي <em>يستخدمها</em> الإغلاق وتحتاج إلى هذه المعاملة الخاصة. وهذا يتّسق مع هدف الأداء
 العام لدينا وهو أن يدفع المستخدم ثمن الوظائف التي يستخدمها فقط. أمّا المتغيّرات
 التي لا تستخدمها الإغلاقات فتُولد وتموت على المكدّس بالكامل تمامًا كما كانت من قبل.</p>
-<h3 id="تتبع-القيم-العليا-المفتوحة">تتبّع القيم العليا المفتوحة</h3>
+<h3 id="tracking-open-upvalues-تتبع-القيم-العليا-المفتوحة"><bdi>Tracking open upvalues </bdi>(تتبّع القيم العليا المفتوحة)</h3>
 <p>لننتقل إلى جانب وقت التشغيل. قبل أن نتمكّن من تفسير تعليمات
 <code>OP_CLOSE_UPVALUE</code>، لدينا مسألة نحتاج إلى حلّها. في وقت سابق، حين تحدّثت عمّا إذا
 كانت الإغلاقات تلتقط متغيّرات أم قيمًا، قلت إنّه من المهمّ أن تنتهي الإغلاقات
@@ -998,7 +998,7 @@ name="double">خاصة</span> حين نُدرج قيمة عليا جديدة ع�
 <p>مع هذه الدالة المحدَّثة، تضمن الآلة الافتراضية الآن وجود ObjUpvalue واحد فقط لأي
 خانة محلّية معطاة. إذا التقط إغلاقان المتغيّر نفسه، فإنّهما سيحصلان على القيمة
 العليا نفسها. والآن نحن مستعدون لنقل تلك القيم العليا بعيدًا عن المكدّس.</p>
-<h3 id="إغلاق-القيم-العليا-وقت-التشغيل">إغلاق القيم العليا وقت التشغيل</h3>
+<h3 id="closing-upvalues-at-runtime-إغلاق-القيم-العليا-وقت-التشغيل"><bdi>Closing upvalues at runtime </bdi>(إغلاق القيم العليا وقت التشغيل)</h3>
 <p>يُصدر المصرّف بشكل مفيد تعليمة <code>OP_CLOSE_UPVALUE</code> لتخبر الآلة الافتراضية تحديدًا
 متى يجب رفع متغيّر محلّي إلى الكومة. وتنفيذ تلك التعليمة هي مسؤولية المفسّر.</p>
 <p>^code interpret-close-upvalue (1 before, 1 after)</p>
@@ -1074,7 +1074,7 @@ clox ما يفعله المستخدم ويحسّن لأجل استخداماته
 كومة clox، مع شبكة من المؤشّرات تربطها ببعضها. و[الخطوة التالية][] هي اكتشاف كيفية
 إدارة تلك الذاكرة حتى نتمكّن من تحرير بعض تلك الكائنات حين لم تعد هناك حاجة إليها.</p>
 <div class="challenges">
-<h2 id="التحديات">التحدّيات</h2>
+<h2 id="challenges-التحديات"><bdi>Challenges </bdi>(التحدّيات)</h2>
 <ol>
 <li>
 <p>تغليف كل ObjFunction داخل ObjClosure يُدخل مستوى من الاستدلال له تكلفة أداء.
@@ -1109,7 +1109,7 @@ clox ما يفعله المستخدم ويحسّن لأجل استخداماته
 </ol>
 </div>
 <div class="design-note">
-<h2 id="ملاحظة-تصميم-الإغلاق-على-متغير-الحلقة">ملاحظة تصميم: الإغلاق على متغيّر الحلقة</h2>
+<h2 id="design-note-closing-over-the-loop-variable-ملاحظة-تصميم-الإغلاق-على-متغير-الحلقة"><bdi>Design Note: Closing Over the Loop Variable </bdi>(ملاحظة تصميم: الإغلاق على متغيّر الحلقة)</h2>
 <p>الإغلاقات تلتقط متغيّرات. حين يلتقط إغلاقان المتغيّر نفسه، يتشاركان إشارةً إلى
 موضع التخزين الأساسي نفسه. تصبح هذه الحقيقة ظاهرة حين تُسنَد قيم جديدة إلى المتغيّر.
 ومن البديهي طبعًا، إذا التقط إغلاقان متغيّرين <em>مختلفين</em>، فلا مشاركة بينهما.</p>
@@ -1272,7 +1272,7 @@ C# 5، تنشئ كل دورة متغيّرًا جديدًا تمامًا.</p>
 			
 			<script>
 				{
-					__sveltekit_rvoopo = {
+					__sveltekit_14o1rj3 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -1280,8 +1280,8 @@ C# 5، تنشئ كل دورة متغيّرًا جديدًا تمامًا.</p>
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.TvyqSUN6.js"),
-						import("../../../../_app/immutable/entry/app.C1sj5ZF9.js")
+						import("../../../../_app/immutable/entry/start.D_HU6EDW.js"),
+						import("../../../../_app/immutable/entry/app.efWnguMn.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
