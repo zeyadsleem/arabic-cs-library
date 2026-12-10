@@ -217,7 +217,7 @@ double number = AS_NUMBER(value);
 
 <aside name="universe">
 
-<img src="/images/crafting-interpreters/types-of-values-4.webp" alt="فلك الـC الأرضي وفوقه سماوات Lox." />
+<img src="/images/crafting-interpreters/types-of-values-4.webp" alt="فلك الـ C الأرضي وفوقه سماوات Lox." />
 
 ترفع ماكروهات `_VAL` قيمة C إلى السماء. وتُنزلها ماكروهات `AS_`
 إلى الأسفل.
