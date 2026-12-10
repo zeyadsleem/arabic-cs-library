@@ -1,0 +1,1714 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:06.000
+In this series, for the next few videos, we are going to build a task manager,
+
+00:00:06.000 --> 00:00:13.000
+kind of a to-do management app. Now, it sounds a little too basic and there are
+
+00:00:13.000 --> 00:00:19.000
+already a lot of tutorials covering this kind of projects like basic CRUD API
+
+00:00:19.000 --> 00:00:29.000
+etc. But we are going to do this project a little differently because in the last video we built a production grade go
+
+00:00:29.000 --> 00:00:38.000
+boiler plate. I have pushed the GitHub repository here and this boiler plate has a go back end and a react front end.
+
+00:00:38.000 --> 00:00:45.000
+And in the back end we are trying to cover as many production use cases as possible. things like uh logging,
+
+00:00:45.000 --> 00:00:54.000
+monitoring, observability, transactional emails and background jobs using radius and authentication middleares, advanced
+
+00:00:54.000 --> 00:01:03.000
+database query patterns, config management, clean error handling and a lot of other patterns. On top of that, we have built this codebase as a
+
+00:01:03.000 --> 00:01:09.000
+monorreo and we have first class tooling support for TypeScript based tools.
+
+00:01:09.000 --> 00:01:18.000
+Tools like TS rest for our open API generation. By the time we finish this project, we'll have this very clean open
+
+00:01:18.000 --> 00:01:26.000
+API interface where we can test our APIs and a lot of other features that a typical production grade backend has.
+
+00:01:26.000 --> 00:01:33.000
+And that's why I think this project uh is very different from all the other existing projects in YouTube which shows
+
+00:01:33.000 --> 00:01:42.000
+you how to create a to-do management app basic CRUD app. But we'll try to cover all the other stuff surrounding a basic
+
+00:01:42.000 --> 00:01:50.000
+CRUD app which makes a project which you can call production grid. And next we built this boiler plate in the last
+
+00:01:50.000 --> 00:01:59.000
+video but we did not really see how all the different modules all the different features come together how they actually work why we did certain things the way
+
+00:01:59.000 --> 00:02:08.000
+we did it and because of that I thought of starting with a project which does not go too heavy on the business side on
+
+00:02:08.000 --> 00:02:16.000
+the business logic so that we can build something we build something useful we build something robust enough but the
+
+00:02:16.000 --> 00:02:23.000
+business logic is light enough and relatable enough that we understand our project structure better. We understand
+
+00:02:23.000 --> 00:02:30.000
+our boiler plate better how everything comes together so that from the next video we can pick up some advanced SAS
+
+00:02:30.000 --> 00:02:38.000
+backend or any complicated project once we have internalized all the different modules of this boiler plate. So what
+
+00:02:38.000 --> 00:02:47.000
+does this project have? This is the landing page. It a typical landing page of a to-do management app. And we have authentication using clerk. We can sign
+
+00:02:47.000 --> 00:02:55.000
+in with Google. After sign in, we'll land in the dashboard. And here we can see all our statistics. How many tasks
+
+00:02:55.000 --> 00:03:03.000
+we have created, how many tasks are active, how many are overdue, how many are completed. We can see all our created categories and all our created
+
+00:03:03.000 --> 00:03:12.000
+tasks. Here, if you go to view all, we'll land here, which is the to-dos page. And we can edit a particular
+
+00:03:12.000 --> 00:03:19.000
+created task. We can edit the name, description. We can change the status, change the priority and the category. We
+
+00:03:19.000 --> 00:03:27.000
+can also add files. For example, let's say we can upload the file. And then once the file is uploaded, we can click
+
+00:03:27.000 --> 00:03:34.000
+on it and view the file. Right? So that's about todos. We also have categories. We can create categories. We
+
+00:03:34.000 --> 00:03:43.000
+can see all the created categories. We can create a new category which will have a name, description and color. Also support for custom colors. Then we can
+
+00:03:43.000 --> 00:03:51.000
+also create a new task which will have a title, description. We can choose the priority, category, what is the due date of the task and we can add additional
+
+00:03:51.000 --> 00:03:58.000
+files. The files will be uploaded to S3 or at least an S3 compatible object storage. We'll be using Savala object
+
+00:03:58.000 --> 00:04:06.000
+storage for this project with an which is an S3 compatible object storage and behind the scenes it uses Cloudflare R2.
+
+00:04:06.000 --> 00:04:15.000
+Then we also have settings page which provides some features to manage your user account. And we will not be
+
+00:04:15.000 --> 00:04:22.000
+building the front end of this project in this series. We will just be focusing on the back end side. I'll go through
+
+00:04:22.000 --> 00:04:30.000
+all the modules step by step in the back end. But uh by the time I finish this project, I'll also add the front- end
+
+00:04:30.000 --> 00:04:36.000
+code in the repository since it is a monor repo and you can test it out in your own local. You can change things
+
+00:04:36.000 --> 00:04:44.000
+and you can enhance it or modify whatever you want. On top of all the features that we saw just now, we also
+
+00:04:44.000 --> 00:04:52.000
+have chrome processes. Chrome processes to send users emails about all their overdue tasks and also send them emails
+
+00:04:52.000 --> 00:05:00.000
+about their weekly reports. What how many tasks are completed? how many tasks are overdue etc. Right? So we also have transactional emails and chron based
+
+00:05:00.000 --> 00:05:08.000
+email setups a lot of interesting things to learn and lot of interesting features to build. So let's get started with this
+
+00:05:08.000 --> 00:05:17.000
+project and the reason I built this whole boiler plate I went through the different modules how we connected all
+
+00:05:17.000 --> 00:05:22.000
+the modules together. If you can watch the video in the description about building a production grid boiler plate.
+
+00:05:22.000 --> 00:05:30.000
+The reason I built it was because uh from the next time on uh like for this project, we can just clone the boiler
+
+00:05:30.000 --> 00:05:38.000
+plate and we can get started by building our back end instead of focusing hours on setting the project boiler plate like
+
+00:05:38.000 --> 00:05:46.000
+logging configs and observability and database connections etc. There are lot of components in a typical back end that
+
+00:05:46.000 --> 00:05:54.000
+we do repeatedly. That's why I have put together this boiler plate so that uh I can clone it and get started with all my
+
+00:05:54.000 --> 00:06:00.000
+future projects and you even you can do the same when you are starting either you are following along or you're
+
+00:06:00.000 --> 00:06:06.000
+watching the video and you want to build it on your own at later point of time.
+
+00:06:06.000 --> 00:06:14.000
+That's what I will do uh right now. I'll copy the cloning command and I'll clone it in my local and I'll get started with
+
+00:06:14.000 --> 00:06:22.000
+implementing all the features for our to-do management app. Now going back, let me open the terminal and let's clone
+
+00:06:22.000 --> 00:06:30.000
+it here. Then we'll write the project name. So for this I'm calling this project tasker for managing our tasks.
+
+00:06:30.000 --> 00:06:39.000
+And after the cloning is complete, let's cd into our project with this tasker and open cursor or VS code whatever you're
+
+00:06:39.000 --> 00:06:46.000
+using. Let me zoom in a little bit. I hope it's visible. This is the boiler plate. Uh in the last video I have uh
+
+00:06:46.000 --> 00:06:54.000
+completely explored how we built this backend boiler plate from end to end and also the packages the emails package,
+
+00:06:54.000 --> 00:07:00.000
+the open API package and the zord package. Right? Later on after the video I also pushed a front-end boiler plate
+
+00:07:00.000 --> 00:07:07.000
+which integrates nicely with our back end boiler plate. For example, we have this client which is called API client
+
+00:07:07.000 --> 00:07:16.000
+which takes our contract the open API contract and it consumes it so that we have a type safe client in our front end
+
+00:07:16.000 --> 00:07:23.000
+so that we don't have to manually manage all the URLs all the uh body params the path params query params whatever we'll
+
+00:07:23.000 --> 00:07:32.000
+see how this works in the end of the project but we'll not be building the front end part here okay and this is our backend boiler plate the first thing I
+
+00:07:32.000 --> 00:07:39.000
+want to do is let me run on install so that we install all our TypeScript packages that are in the packages folder
+
+00:07:39.000 --> 00:07:48.000
+and in the front end folder so that while developing we don't get any type errors and such install that will create a node modules here and after that let
+
+00:07:48.000 --> 00:07:57.000
+me also run so that uh it builds a couple of things and we don't get type errors while we are developing after
+
+00:07:57.000 --> 00:08:04.000
+that we have to rename stuff since we have named the project boiler plate here So everywhere if we search for the
+
+00:08:04.000 --> 00:08:12.000
+string boiler plate plate we'll see it everywhere because that's the name of our boiler plate project and what we
+
+00:08:12.000 --> 00:08:20.000
+want to do we want to change the name boiler plate to tasker because that's the current name of our project. So let
+
+00:08:20.000 --> 00:08:28.000
+me just do a universal replace. We'll select all the strings with the name boiler plate with and replace them with
+
+00:08:28.000 --> 00:08:37.000
+the name tasker and hoping it does not break anything. Right. So, let me just clear up this readme file since that was
+
+00:08:37.000 --> 00:08:45.000
+applicable for the boiler plate. And we'll keep this blank and we can refill it later on. Once we have replaced the
+
+00:08:45.000 --> 00:08:54.000
+small case boiler plate, let's just also look for the upperase boiler plate in case there are any. And it did find a
+
+00:08:54.000 --> 00:08:59.000
+couple of instances where we are using the uppercase boiler plate.
+
+00:08:59.000 --> 00:09:09.000
+Let's just replace that with uppercase tasker. Great. Now, how about this? I think this tasker replace that also.
+
+00:09:09.000 --> 00:09:17.000
+Okay, I think with that we have all the instances of boilerplate replaced with tasker. We have an error here. This
+
+00:09:17.000 --> 00:09:24.000
+tasker open API contacts. Let's check the package.json of this. Uh this is
+
+00:09:24.000 --> 00:09:33.000
+correctly resolved. I think uh the replacing messed up this part the package.json. So this should be / zord
+
+00:09:33.000 --> 00:09:42.000
+here. Let's also check the zord package if the package json is fine there. And the package dojson of our front end.
+
+00:09:42.000 --> 00:09:49.000
+This looks fine. And let's run one install once so that it can resolve all
+
+00:09:49.000 --> 00:09:57.000
+the renamed folders and files. Taskor not found. The name is fine to visual
+
+00:09:57.000 --> 00:10:06.000
+Zord. This looks fine. And inside open API. This also looks fine. So let's just go ahead and run a cleanup once so that
+
+00:10:06.000 --> 00:10:13.000
+we don't have any residue of the previous package names. For that we run bun cleaning. That will clean up all the
+
+00:10:13.000 --> 00:10:20.000
+node modules and ts config caches. And from the root also we can delete the
+
+00:10:20.000 --> 00:10:27.000
+burn.log file. Okay. After this, let's run one install again. And after that, if you run our development server,
+
+00:10:27.000 --> 00:10:31.000
+everything should be running fine. And we have renamed our project to task.
+
+00:10:31.000 --> 00:10:39.000
+Okay. And if we go inside back end and go inside apps/backend
+
+00:10:39.000 --> 00:10:46.000
+and try to run our server, I think we have to rename. We got this error because we have not renamed our folder
+
+00:10:46.000 --> 00:10:55.000
+which is still go boiler plate. Let's rename it to tasker. Let's try to run the command again. And we got this huge
+
+00:10:55.000 --> 00:11:03.000
+error which are basically all our validation errors for our config. So if we go inside this file config.go and
+
+00:11:03.000 --> 00:11:10.000
+here we are declaring some strcts for our different different use cases of different different features and we are
+
+00:11:10.000 --> 00:11:19.000
+validating them using required tags using our go validator library. So we have to create av file and provide all
+
+00:11:19.000 --> 00:11:27.000
+these different configs so that we can successfully run our server. And for a couple of them we have to sign up for
+
+00:11:27.000 --> 00:11:36.000
+some services. For example, for getting our secret key, we have to sign up for clerk. For getting recent API key, we have to sign up in resend.
+
+00:11:36.000 --> 00:11:44.000
+For radius, we'll be running a local radius instance for now when we are building our project. But when we deploy
+
+00:11:44.000 --> 00:11:52.000
+our project, we'll be using sealas uh radius database. Same for the database config. We'll be using a local Postgress
+
+00:11:52.000 --> 00:12:00.000
+server while we are developing. But while deploying, we'll be using sealas database provider. For server config, these are mostly static configs like
+
+00:12:00.000 --> 00:12:09.000
+ports and timeout values. Then we have our observability config which will require us to sign up to a new relic
+
+00:12:09.000 --> 00:12:19.000
+account and create a new application there. So those are pretty much all the accounts that we need to create first so that we can populate our envufully
+
+00:12:19.000 --> 00:12:27.000
+start our demo server. Then we'll start building our actual project. We can start with clerk and after signing in
+
+00:12:27.000 --> 00:12:35.000
+can go ahead with your Google account or GitHub account. Here I have already created an app which is called Alfred
+
+00:12:35.000 --> 00:12:42.000
+but let's create a new application and we can name it as task. We'll enable
+
+00:12:42.000 --> 00:12:49.000
+email and Google for now or different different authentication methods that we are allowing our users to use. Then this
+
+00:12:49.000 --> 00:12:59.000
+is the preview of how the authentication screen is going to look like. Let's create the application. After you create the application, you'll get your keys.
+
+00:12:59.000 --> 00:13:08.000
+This clerk publishable key and the clerk secret key. The publishable key will go in your front end where you're going to
+
+00:13:08.000 --> 00:13:16.000
+allow users to authenticate into your application and the secret key is going to go in the back end. Now let's create
+
+00:13:16.000 --> 00:13:26.000
+our NV files in both front end and back end so that we can paste our keys. In front end we'll create a file called env.lo.
+
+00:13:26.000 --> 00:13:36.000
+Sorry it should be local. And the content will be there will be three entries. The first one will be our public key. So let's just copy this part
+
+00:13:36.000 --> 00:13:44.000
+and paste it here. Then our API URL basically the URL where our back end is running and our environment which is
+
+00:13:44.000 --> 00:13:52.000
+local. In production it will be something like broad or in staging it will be like dev etc. Same way let's
+
+00:13:52.000 --> 00:13:59.000
+copy backend key also. And we'll need to create av file. So let's copy our
+
+00:13:59.000 --> 00:14:06.000
+env.ample sample and create a new file called EMBB and paste the sample here
+
+00:14:06.000 --> 00:14:15.000
+first. Now this is our secret key for back end. I'll be deleting all these applications and keys after this video.
+
+00:14:15.000 --> 00:14:23.000
+I'm fine with exposing it. Now this will go inside our secret key for authentication. And we are prefixing all
+
+00:14:23.000 --> 00:14:30.000
+the variables with our app's name so that they don't clash in a server environment. if we are hosting in our
+
+00:14:30.000 --> 00:14:37.000
+custom EC2 instance or something like that right and that is all with clerk
+
+00:14:37.000 --> 00:14:45.000
+after that we'll come back later on to test our o flow but for now that's all we need for our cler integration next
+
+00:14:45.000 --> 00:14:54.000
+we'll need our new reel license key for our logging monitoring and observability setup so I'll just sign up with Google
+
+00:14:54.000 --> 00:15:02.000
+and create an account using my Google account oh I accidentally went with sign in. It should be sign up. Select our
+
+00:15:02.000 --> 00:15:07.000
+Google account. And you can choose your region. Let's go with United States.
+
+00:15:07.000 --> 00:15:20.000
+After signing up, you will land in your dashboard. And the thing that we need is a license key. So let's select go. And here we will have to create a new key.
+
+00:15:20.000 --> 00:15:29.000
+And after this, you have to copy this key since it will be only available one time. So let's copy this and let's go to
+
+00:15:29.000 --> 00:15:40.000
+our app observability and our license key. Let's paste it here. Okay. Now going back. We don't need a user key now. Right. So we can close this now.
+
+00:15:40.000 --> 00:15:50.000
+Let's just crossverify if we have the key here. So this is the key that we created for ingesting data into our New Relic instance. And that's all we need.
+
+00:15:50.000 --> 00:15:58.000
+We can come back to this later. And when we click on APM and services, we'll find the name of our service here which is
+
+00:15:58.000 --> 00:16:05.000
+tasker. Once we start ingesting data into our application, we'll test that part at the end of our project. But for
+
+00:16:05.000 --> 00:16:17.000
+now, that's all we need. Now let's go to recent. We need resend for sending emails to our users. Go to sign in and let's log in with Google an account.
+
+00:16:17.000 --> 00:16:26.000
+Continue. After signing in into recent, you'll land in your dashboard. And since I had already uh used this account, I
+
+00:16:26.000 --> 00:16:35.000
+have some reports available. But for you, it will be blank. And you can go to here at the API key section. I have this
+
+00:16:35.000 --> 00:16:42.000
+key already created. So you can just go ahead and create a new key. Let's name it tasker permission. Let's give full
+
+00:16:42.000 --> 00:16:49.000
+permission and click on add. And let's copy this. Going back. Where is the recent key? All right, let's paste it
+
+00:16:49.000 --> 00:16:58.000
+here now. All right, that's all we need for our recent integration. Then we'll need access to an object storage. So
+
+00:16:58.000 --> 00:17:06.000
+we'll be using Seala's object storage for our document upload for our task attachments. Now after you sign up with
+
+00:17:06.000 --> 00:17:15.000
+your account in Savala, you'll land here in the dashboard and you can go to object storage. I already had an object storage created, but you can create a
+
+00:17:15.000 --> 00:17:22.000
+new storage. Let's name it tasker. The location I'm selecting Asia Pacific because I'm from India but depending on
+
+00:17:22.000 --> 00:17:30.000
+your location you can select whatever suits you best. Now let's create and let's go inside tasker and after this
+
+00:17:30.000 --> 00:17:37.000
+can go to settings and these are all the information that we need to connect to our instance our object storage instance
+
+00:17:37.000 --> 00:17:45.000
+so that we can upload files download files etc. So we'll need the bucket name. Um
+
+00:17:45.000 --> 00:17:55.000
+okay the keys are missing here. So let's just paste the keys first. These are the keys that we need for accessing our object storage or seala object storage.
+
+00:17:55.000 --> 00:18:04.000
+Now, Seala behind the scenes it uses Cloudflare R2 for its object storage needs and Cloudflare R2 is a S3
+
+00:18:04.000 --> 00:18:13.000
+compatible object storage which means that you can use the SDK provided by AWS and you can connect to your Cloudflare
+
+00:18:13.000 --> 00:18:21.000
+R2 instance and you can perform whatever upload download task that you want to perform which means that Cloudflare does
+
+00:18:21.000 --> 00:18:28.000
+not have to create its own SDK Since it is completely compatible with AWS SDK
+
+00:18:28.000 --> 00:18:36.000
+and since seala uses cloudlet R2 behind the scenes, its object storage instance is also compatible with S3's SDK. That's
+
+00:18:36.000 --> 00:18:44.000
+why we are using AWS SDK to interact with our seal object storage and we are also naming it AWS in case in the future
+
+00:18:44.000 --> 00:18:53.000
+you want to migrate to S3 or something it won't be a big huddle. So these are the keys that we'll need the region which will be ape and the bucket which
+
+00:18:53.000 --> 00:19:03.000
+we just and the bucket name just copy here and paste the endpoint URL just copy that paste the access key and the
+
+00:19:03.000 --> 00:19:11.000
+secret key this is the access key and this is the secret key and that's all the information that we need to connect
+
+00:19:11.000 --> 00:19:19.000
+to our object storage using AWS SDK to seal object storage that's pretty much all the accounts that we need to
+
+00:19:19.000 --> 00:19:29.000
+integrate with. So I think that pretty much wraps up all our needs. So let's just see what are the environments that we are using. The env field is local
+
+00:19:29.000 --> 00:19:36.000
+that is fine. We're running our server in 8080. These are good default time values. Allowed origin basically means
+
+00:19:36.000 --> 00:19:44.000
+where is our front-end URL so that we can allow cross origin requests from there. And this is our database config.
+
+00:19:44.000 --> 00:19:52.000
+Now if you are running posgress instance either in your native machine or through docker and you are exposing in 5432 uh
+
+00:19:52.000 --> 00:20:00.000
+I'll not covering the posgress installation and starting because it has different different installation methods depending on what operating system that
+
+00:20:00.000 --> 00:20:08.000
+you're using uh either Windows, Linux, Mac. So you can figure that out. You can just do a Google search how to install Postgress in your respective operating
+
+00:20:08.000 --> 00:20:15.000
+system. Now this is what your typical config will look like if you want to connect to your local posgress instance.
+
+00:20:15.000 --> 00:20:23.000
+But since my posgress instance runs in a different home server which is not the same machine that I am currently working
+
+00:20:23.000 --> 00:20:31.000
+in and it is a home server and I'm connected to it through tail skill right so I have to provide a different host
+
+00:20:31.000 --> 00:20:38.000
+name. This is the host name of my machine is running inside a docker container inside proxmox. So you don't need to worry about that for you. It
+
+00:20:38.000 --> 00:20:46.000
+will be local host but for me it will be this host name because the posgress instance is running in a different host
+
+00:20:46.000 --> 00:20:55.000
+and the rest of the fields we can keep as default. Secret key we already pasted recent secret key that's already done.
+
+00:20:55.000 --> 00:21:03.000
+Then comes the radius part again you can run radius in your local or your docker instance and once that is running you
+
+00:21:03.000 --> 00:21:12.000
+can connect to that using this URL. This is the default port of radius and this is the default URL assuming you are running in your local and since my
+
+00:21:12.000 --> 00:21:21.000
+radius instance is again running in a proxmox home server for me the host name will be a little different this part this is my host name and this is the
+
+00:21:21.000 --> 00:21:29.000
+port next we have already configured this sealas object storage uh configs for observability configuration the name
+
+00:21:29.000 --> 00:21:38.000
+of our service will be the name of our app which is the name tasker the environment is development the default logging level will be debug and we want
+
+00:21:38.000 --> 00:21:45.000
+to print whatever login information in our console instead of a file or sending to a different server right since it is
+
+00:21:45.000 --> 00:21:54.000
+our local environment slow query threshold threshold I don't think that we are using this so let me remove this then comes our new relic config these
+
+00:21:54.000 --> 00:22:02.000
+are license we are enabling log forwarding we are also enabling distributed tracing and debug logging is
+
+00:22:02.000 --> 00:22:10.000
+false because if you enable debug Bug logging for New Relic prints a lot of information that we don't really need
+
+00:22:10.000 --> 00:22:18.000
+until we are trying to debug something from the New Relic side and these are some health check configs. Health check is enabled interval every 30 seconds we
+
+00:22:18.000 --> 00:22:27.000
+want to check our health and this is the time out and we want to check the health of database in that's all our environment variables that we need to
+
+00:22:27.000 --> 00:22:35.000
+start our server. Now if we try to run the same command which is task space run. All right, it is giving an error
+
+00:22:35.000 --> 00:22:44.000
+that it is not able to ping to this particular database. The database named Tasker. For that, we actually have to create a database named Tasker. And I am
+
+00:22:44.000 --> 00:22:53.000
+using this database management software which is called table plus. It has a very neat user interface and it works in
+
+00:22:53.000 --> 00:22:59.000
+pretty much all the operating systems, Windows, Linux or Mac. You can explore that but you can of course go with other
+
+00:22:59.000 --> 00:23:08.000
+solutions like PG admin or whatever that you're used to right let me connect to my host which is the proxmox instance
+
+00:23:08.000 --> 00:23:17.000
+and here I'll create a new database these are the existing databases I'll create a new one and I'll name it as cluster let's connect to that since we
+
+00:23:17.000 --> 00:23:26.000
+have not created any tables or any functions or any kind of migrations this will be currently empty but we'll come back to it after we have created some
+
+00:23:26.000 --> 00:23:34.000
+data We have created some tables and we can see what are the populated data here. Now going back if we try to run
+
+00:23:34.000 --> 00:23:43.000
+our server you can see that connected to database our background job server has started. We are using async Q. If you have referred to the boiler plates video
+
+00:23:43.000 --> 00:23:51.000
+we are using the library async Q to run our background job processing server and this is coming from async Q. And finally
+
+00:23:51.000 --> 00:24:00.000
+our log that our server has started in the port 8080. Now if we try to go to our API docs, this is our open API
+
+00:24:00.000 --> 00:24:07.000
+testing platform. We are using a service called scalar and it provides a very nice user interface for testing our APIs
+
+00:24:07.000 --> 00:24:15.000
+as compared to swagger UI is a more famous option but scalar provides a modern UI using an open API document
+
+00:24:15.000 --> 00:24:24.000
+that we have generated. So our server is running and if we try to run our health check. Let's try to test this endpoint.
+
+00:24:24.000 --> 00:24:29.000
+And if we try to send this, we get this response back. The environment is local.
+
+00:24:29.000 --> 00:24:36.000
+Status is healthy. This is the current time stamp of the server. This is our database health. Response time is 6
+
+00:24:36.000 --> 00:24:44.000
+milliseconds. Database is healthy. Same for our radius. The response time is 4 milliseconds. And radius instance is also healthy. So our server is running.
+
+00:24:44.000 --> 00:24:53.000
+Our database is running and our radius instance is running fine and our server is successfully able to connect to our database and radius instance. With that
+
+00:24:53.000 --> 00:25:02.000
+amount of setup, I think we are ready to get started with our backend implementation. Now, as I've mentioned, we are building this to-do management
+
+00:25:02.000 --> 00:25:09.000
+application and I have already shown what are the different different features that we'll have in this. So the
+
+00:25:09.000 --> 00:25:16.000
+first thing that while building your back end application the first thing that you think about is what are the different features what are the different modules that you are
+
+00:25:16.000 --> 00:25:25.000
+providing. So from our demo we have seen that we have a couple of to-dos and the to-dos will have a couple of fields
+
+00:25:25.000 --> 00:25:32.000
+fields like priority name description and the due date. Similarly we have categories we can create categories
+
+00:25:32.000 --> 00:25:40.000
+fetch all categories and we can link to-dos with categories and similarly we'll have attachments. We'll come to the attachments later on once we have a
+
+00:25:40.000 --> 00:25:50.000
+basic to-do system ready. So that's all the basic features that we need for this backend system. The first thing that we'll do is design our database schema.
+
+00:25:50.000 --> 00:25:58.000
+Since it all starts with the structure of your data, we'll write our first migration, our database migration so that we can apply that migration and
+
+00:25:58.000 --> 00:26:06.000
+create what are all the needed tables for our to-do management app. So if we go to our database and migrations, this
+
+00:26:06.000 --> 00:26:12.000
+is an initial setup of how your migrations files are going to be stored.
+
+00:26:12.000 --> 00:26:20.000
+As I've already mentioned in the boil plate video that we will not be writing down migrations, we'll only be writing up migrations. So let's just clear this
+
+00:26:20.000 --> 00:26:26.000
+whole thing up. And for the first migration file, I want to create two functions. Functions that we are going
+
+00:26:26.000 --> 00:26:36.000
+to use repeatedly. I'll just paste it here. And I'll explain why we are creating it and why do we actually need it. This is one function called camel.
+
+00:26:36.000 --> 00:26:44.000
+And we have another function called trigger set updated. Now the first function camel. You don't have to understand this syntax. Even I did not
+
+00:26:44.000 --> 00:26:51.000
+write it myself. I took it from stack overflow or some cloud or something. But this function the whole purpose of this
+
+00:26:51.000 --> 00:27:00.000
+function is it will take a particular row from a table and it will convert all the eels of that row to camel case. So
+
+00:27:00.000 --> 00:27:08.000
+usually the style we follow while we are creating our database schema is lower snake case. So if we have a field called
+
+00:27:08.000 --> 00:27:16.000
+first name, this is how we will be storing it in our database. This is the name of the field. But when we actually
+
+00:27:16.000 --> 00:27:25.000
+send data to our front end to our client, the usual convention of JSON structure is we want to follow camel
+
+00:27:25.000 --> 00:27:34.000
+case because that is the standard structure we have in our JavaScript ecosystems. When we are sending it to front end or any client, we convert it
+
+00:27:34.000 --> 00:27:42.000
+to camel case. So it is going to look like this first name, right? And that is the whole reason we are creating this function called camel. When we are
+
+00:27:42.000 --> 00:27:49.000
+fetching rows, we will pass our particular row or a couple of rows into this function and it will take in this
+
+00:27:49.000 --> 00:27:53.000
+format all the fields and it will return in this format all the camel case.
+
+00:27:53.000 --> 00:28:00.000
+Right? That is the use of the first function. Then we have a second function called trigger set updated. Now this
+
+00:28:00.000 --> 00:28:08.000
+function is basically for creating a trigger for a particular table. Let's say we created our table called to-dos.
+
+00:28:08.000 --> 00:28:17.000
+Now for that table what we want to do we have a field called updated at and every time we update a particular row either
+
+00:28:17.000 --> 00:28:24.000
+the name of the to-do the description of the to-do we want to update the timestamp of the field updated at for
+
+00:28:24.000 --> 00:28:31.000
+that particular row to the current time stamp and we can of course do that in our code whenever we do some kind of
+
+00:28:31.000 --> 00:28:40.000
+update we also update the updated at field manually but if we create this particular trigger In case we forget to
+
+00:28:40.000 --> 00:28:44.000
+do in our code, it will be automatically managed by our Postgress database.
+
+00:28:44.000 --> 00:28:53.000
+That's the content of the first migration that I want to keep. Then let's go ahead and create a new migration. CD apps and back end again.
+
+00:28:53.000 --> 00:29:00.000
+And this is the command for creating new migration. By the way, for this to work, you will have to install this CLI tool
+
+00:29:00.000 --> 00:29:08.000
+called task. You can look that up. And also the CLI tool called turn. If we go to the task file, we are using this
+
+00:29:08.000 --> 00:29:16.000
+particular tool called turn which is a CLI tool and it is created by the same creator who has created the database
+
+00:29:16.000 --> 00:29:26.000
+driver called PGX that we are using in our project and this tool is used to manage uh migrations for a posgress database. It is limited to posgress.
+
+00:29:26.000 --> 00:29:33.000
+Since we are using Postgress, we can use this particular tool to create a new database migration file. We can write
+
+00:29:33.000 --> 00:29:40.000
+task migrations new and the name will be let's say todos and that in turn will
+
+00:29:40.000 --> 00:29:47.000
+create a new migration file which is called todossql. Let's clear that up and in this migration file we'll finally
+
+00:29:47.000 --> 00:29:56.000
+write all the database tables all the indices and everything that we need for our whole to-do management system. The
+
+00:29:56.000 --> 00:30:04.000
+first thing that we need is a to-dos table. But before that, we also need a to-do categories table. And since our
+
+00:30:04.000 --> 00:30:12.000
+to-dos table will have a field called category ID, which will store the category of the to-do, first we'll need
+
+00:30:12.000 --> 00:30:21.000
+to create the to-do categories table, which will be unique to each user. So each user will have their own set of categories for their to-dos, right? So
+
+00:30:21.000 --> 00:30:28.000
+this is what our to-do categories table is going to look like. Let me just disable my cursor suggestions. that is
+
+00:30:28.000 --> 00:30:36.000
+right now we are creating a new table called create table to-do categories now this is the style we are going to follow
+
+00:30:36.000 --> 00:30:44.000
+every time we create a table it will be plural and if it is multiple words we'll separate them using an underscore and
+
+00:30:44.000 --> 00:30:50.000
+these three fields are default fields which will be present in every table that's why we are keeping them
+
+00:30:50.000 --> 00:31:00.000
+separately the ID it will be a UU ID and UU ID this is what a UU ID looks Like if I just paste it here, this is what a
+
+00:31:00.000 --> 00:31:07.000
+sample UID looks like. And each row of our to-do categories will have an ID in the format of a UU ID which looks
+
+00:31:07.000 --> 00:31:16.000
+something like this which is unique universally. Right? So we are creating the first field with ID which is a UU ID and this is also the primary key for
+
+00:31:16.000 --> 00:31:25.000
+this table. And if we don't provide our own id when we are creating a new row then we are asking our database server
+
+00:31:25.000 --> 00:31:33.000
+to create a new uyu ID and assign the row that particular ID that's what this function does by default if no ID is
+
+00:31:33.000 --> 00:31:41.000
+provided default generate a UID and assign to that row same way we are creating two fields one created at and
+
+00:31:41.000 --> 00:31:48.000
+second is updated at. Now created at will be pretty much fixed. The first time that we create a new entry in a
+
+00:31:48.000 --> 00:31:54.000
+table, a new row. For that row, the created at will be taken as the current time stamp. The current time stamp when
+
+00:31:54.000 --> 00:32:02.000
+the row was created and that will be its value. So instead of writing like this what we can do we can select and we can
+
+00:32:02.000 --> 00:32:10.000
+write time EZ which basically means time stamp with time zone which we need if you want to appropriately format our
+
+00:32:10.000 --> 00:32:18.000
+times and dates as per different different users from different different regions. Now the second field updated at now this field will be updated every
+
+00:32:18.000 --> 00:32:27.000
+time we update a particular field for example name or color of a particular category. These are the default fields or default columns of our to-do
+
+00:32:27.000 --> 00:32:33.000
+categories table. Then comes the columns that we need. User ID which is going to
+
+00:32:33.000 --> 00:32:40.000
+be a user ID clerk and the data type we are providing is text and it is not
+
+00:32:40.000 --> 00:32:48.000
+nullable. We have to provide a user ID for each row. Then the name of the category again that is also not null.
+
+00:32:48.000 --> 00:32:52.000
+The color by default we are providing this gray kind of color for a category.
+
+00:32:52.000 --> 00:33:02.000
+then description which is optional which means it is nullable we can provide a description or we can completely skip it. Now let's just create two indices so
+
+00:33:02.000 --> 00:33:09.000
+that any kind of operations that we perform on these categories are more efficient. Indices help us query better
+
+00:33:09.000 --> 00:33:16.000
+and when we are performing different different joins inner joins left joins indices help improve the performance.
+
+00:33:16.000 --> 00:33:23.000
+The first index that we are creating is on user ID. We are just naming it something and it is created on the field
+
+00:33:23.000 --> 00:33:32.000
+user ID so that every time we join the to-do categories table using the field user ID or we fetch our to-do categories
+
+00:33:32.000 --> 00:33:38.000
+using the field user ID it is a little faster that's what we are creating this index for similarly we are creating a
+
+00:33:38.000 --> 00:33:46.000
+unique index so that a user can create only one category using a particular name right all the names of the
+
+00:33:46.000 --> 00:33:55.000
+categories have to be unique that's why you are creating a unique unique index on todo categories table using user id and name. After that as I have already
+
+00:33:55.000 --> 00:34:04.000
+mentioned we created this function called trigger set updated at and using which we can set a trigger on our
+
+00:34:04.000 --> 00:34:11.000
+updated at field so that every time we update a particular row the updated at field is automatically set to the
+
+00:34:11.000 --> 00:34:21.000
+current time stamp. For that we can use this particular statement which says this is the name of the trigger and it performs an operation which updates the
+
+00:34:21.000 --> 00:34:29.000
+updated at column to the current time stamp using the function that we wrote in the first migration. Now that we have our to-do categories table created, we
+
+00:34:29.000 --> 00:34:39.000
+can move on to our to-dos table. This table is also going to follow a similar structure. We have our default fields here. An ID created at and updated at.
+
+00:34:39.000 --> 00:34:41.000
+Let me update this with the same thing.
+
+00:34:41.000 --> 00:34:50.000
+True. This will be time. After our default fields, we have a couple of fields here. First is the user ID, the ID of the user, the clerk user ID of the
+
+00:34:50.000 --> 00:34:58.000
+user who created this to-do. Then title which is of data type text. The description which is nullable title and
+
+00:34:58.000 --> 00:35:04.000
+user ID mandatory fields that's why we have written not null here. Same way status will have different different
+
+00:35:04.000 --> 00:35:12.000
+status for example draft, active, archived etc. that we'll maintain in our own code. But for now we have given the
+
+00:35:12.000 --> 00:35:19.000
+data type as text. Same way priority will have medium, low, high. The default priority will be medium. We have two
+
+00:35:19.000 --> 00:35:28.000
+timestamp types for due date. When is this task due and the completed at every time we check the field completed it.
+
+00:35:28.000 --> 00:35:34.000
+For example, we have a to-do and we want to check the mark so that that to-do is marked as completed and we'll record
+
+00:35:34.000 --> 00:35:41.000
+when exactly we marked a particular task or to-do as completed. Same way we have created this field called parent to-do
+
+00:35:41.000 --> 00:35:49.000
+ID. In case one to-do can have multiple subtoddos. If you want to build a feature like that in the future, we have
+
+00:35:49.000 --> 00:35:58.000
+added this another field called parent to-do ID which is basically a foreign key of itself. Then we also have a field called category ID which references
+
+00:35:58.000 --> 00:36:05.000
+to-do categories. The table that we created first is a foreign key referring to the to-do categories table. Then we
+
+00:36:05.000 --> 00:36:13.000
+have a field called metadata and the data type is JSON B. Now JSON B is a binary JSON data type which is provided
+
+00:36:13.000 --> 00:36:20.000
+exclusively by Postgress which is a more efficient format of JSON when we are serializing and deserializing it. Then
+
+00:36:20.000 --> 00:36:28.000
+we have sort order. If we want to sort the to-dos in a particular order using drag and drop then using this particular
+
+00:36:28.000 --> 00:36:35.000
+field we can implement that feature. And after this, we'll also need a couple of indices for our to-dos table. And these
+
+00:36:35.000 --> 00:36:45.000
+are user ID. If you want to fetch our to-dos using user ID, that's why we have created an index on user ID, then using
+
+00:36:45.000 --> 00:36:52.000
+category ID or parent to-do ID or using a particular status or a particular priority or a particular due date etc
+
+00:36:52.000 --> 00:36:59.000
+etc. Right? Now I have created all these indices since it's not clear that what is the query type that we are going to
+
+00:36:59.000 --> 00:37:07.000
+use heavily. But once you are clear on your business requirements that using this particular field users are most
+
+00:37:07.000 --> 00:37:16.000
+likely to query their to-dos then you can optimize accordingly. You can drop a couple of indices and prioritize the indices that are used more frequently.
+
+00:37:16.000 --> 00:37:26.000
+Then in the end we'll also create a trigger for this so that every time a particular row of a to-do is updated we also update the updated at field using
+
+00:37:26.000 --> 00:37:34.000
+the current time stamp. Similarly we also need another table for our to-do comments. If we want to add comments to
+
+00:37:34.000 --> 00:37:40.000
+a particular to-do over the time that's why we are implementing this feature and this is what it is going to look like.
+
+00:37:40.000 --> 00:37:47.000
+We have a field we have this create table statements and we call this table to-do comments. These are the default
+
+00:37:47.000 --> 00:37:55.000
+fields ID created at updated at. Then it references to-do using this foreign key called to-do ID. And if a particular
+
+00:37:55.000 --> 00:38:03.000
+to-do is deleted, then all the comments related to that to-do will also be deleted. And that happens using this
+
+00:38:03.000 --> 00:38:11.000
+particular statement which says that this field refers to a particular row in the to-dos table. And if that row is
+
+00:38:11.000 --> 00:38:16.000
+deleted also delete all the rows related to to-do ID in this particular table.
+
+00:38:16.000 --> 00:38:24.000
+Then we also have user ID which user created this comment and also the content of the comment whatever text
+
+00:38:24.000 --> 00:38:31.000
+that we place inside the comment. And we create two indices one using to-do ID and another using user ID and a trigger
+
+00:38:31.000 --> 00:38:38.000
+for our updating needs. And that's pretty much all our tables that we need for our initial version of to-do
+
+00:38:38.000 --> 00:38:46.000
+management system. In the end, we also want to add a couple of constraints which is on the table to-dos. We want to
+
+00:38:46.000 --> 00:38:54.000
+add a constraint with the name no self parent which checks that a particular to-do cannot be its own parent. So every
+
+00:38:54.000 --> 00:39:02.000
+time we create an entry create an entry in the to-dos table or update a particular entry it will check this constraint will run and it will check
+
+00:39:02.000 --> 00:39:12.000
+that the parent to-do ID field and the ID field can never be the same so that a to-do cannot be its own parent. That is one safety check that we are adding.
+
+00:39:12.000 --> 00:39:24.000
+Another for hierarchical queries when we have parent to-dos and subtoddos we are creating an index so that we can retrieve all the to-dos of a particular parent using the sort order field.
+
+00:39:24.000 --> 00:39:32.000
+Similarly another composite index that we are creating for these three fields which is user ID, status and priority.
+
+00:39:32.000 --> 00:39:40.000
+Again these are the indices that you have to optimize after you are aware of your user interactions. So since we have
+
+00:39:40.000 --> 00:39:49.000
+already integrated our metrics integration which is the new relic integration using that you can learn more about your user behaviors your
+
+00:39:49.000 --> 00:39:57.000
+database query times and all these things and accordingly optimize your queries with different indices. You can drop these existing indices if you find
+
+00:39:57.000 --> 00:40:04.000
+out that these are not really useful for your use case and you can create new indices depending on your user behavior.
+
+00:40:04.000 --> 00:40:15.000
+With that all the migrations that we need are complete. And to apply this we need two things. Let's figure this. Make sure you are inside your backend folder.
+
+00:40:15.000 --> 00:40:23.000
+And there we need to run task migrations up. And we have a confirmation screen here. And when you run it, you'll get an
+
+00:40:23.000 --> 00:40:31.000
+error that a connection string is needed. So if you go to your task file and the migrations up command, it needs
+
+00:40:31.000 --> 00:40:39.000
+a environment variable which is called tasker dbdsn which we have declared here. So we need to expose an
+
+00:40:39.000 --> 00:40:47.000
+environment variable named tasker dbdsn which will contain our old database URL using which our tool which is the turn
+
+00:40:47.000 --> 00:40:55.000
+cli tool. It can apply all the migrations on our database. For that we can run this export. Now this is a
+
+00:40:55.000 --> 00:41:02.000
+command for Mac for your operating system. You need to figure out what works. This is what it is going to look
+
+00:41:02.000 --> 00:41:09.000
+like. The name of the database will be tasker and for you the host name will be different which will be something like
+
+00:41:09.000 --> 00:41:17.000
+local host. But here I have provided my host which is the prox host. Then the name we want to keep is alfred tasker.
+
+00:41:17.000 --> 00:41:22.000
+And this looks good. Let's enter. We have exposed our environment variable.
+
+00:41:22.000 --> 00:41:30.000
+Now let's go ahead and run this previous command again. And if you see this screen uh which is just printing all your migration statements and there are
+
+00:41:30.000 --> 00:41:39.000
+no errors here then that means that your migrations have been applied successfully. So if you go back to our table plus and we refresh we can see
+
+00:41:39.000 --> 00:41:47.000
+that we have created two functions camel and trigger set updated at and we have all these tables called schema version
+
+00:41:47.000 --> 00:41:54.000
+to-do categories to-do comments and todos. Schema version is the table using which our tool the turn migration tool
+
+00:41:54.000 --> 00:42:02.000
+it keeps track of what is the current migration schema that is applied since in our migration file if you go see the
+
+00:42:02.000 --> 00:42:11.000
+current schema the latest migration schema is the number two that's why we have the number two here now every time we apply a new migration it will check
+
+00:42:11.000 --> 00:42:19.000
+what is the current migration schema number and what is the latest one it if the current one is the lowest one then it will try to apply that That's how the
+
+00:42:19.000 --> 00:42:27.000
+whole migration thing works. And similarly, we have other tables. There are three tables. To-dos, to-do comments, and to-do categories. And these are all the fields. Since we don't
+
+00:42:27.000 --> 00:42:36.000
+have any data, it's empty now. But we'll come back when we are testing our modules. And with that, we have set up our database needs for our to-do
+
+00:42:36.000 --> 00:42:44.000
+management system. The next thing is after you have created your database schema, the next logical module that
+
+00:42:44.000 --> 00:42:52.000
+makes more sense to tackle is creating your models. Now models are your data structures are ghost trucks which will
+
+00:42:52.000 --> 00:42:59.000
+have a one toone mapping with our database tables. So each field in our database table will have a corresponding
+
+00:42:59.000 --> 00:43:06.000
+field in our go our model which we called model. For that let's go to our
+
+00:43:06.000 --> 00:43:14.000
+models folder. We already have a base file which has all the default fields so that we don't have to write ID created
+
+00:43:14.000 --> 00:43:21.000
+at and updated at every time in every model. That's why we have created a base model and which will have ID created at
+
+00:43:21.000 --> 00:43:29.000
+and updated at which we can embed inside other models. So the first model that we need is to-dos. So let's create a folder
+
+00:43:29.000 --> 00:43:38.000
+called todo and inside that we'll create a file called todo and the package name will automatically taken as to-do. Then
+
+00:43:38.000 --> 00:43:45.000
+we'll create a strct called todo which will have the mapping from our database to our go data structures. But before we
+
+00:43:45.000 --> 00:43:55.000
+create our to-do strct, we'll need to create two enum types. Since if you see here in our database migration in our to-dos table, we created these fields.
+
+00:43:55.000 --> 00:44:02.000
+One is status, one is priority. Status can have a couple of fields allowed inside it. And same for priority, it
+
+00:44:02.000 --> 00:44:10.000
+will have low, medium or high. So for that we have to create an enum type. The enum type is basically a data structure
+
+00:44:10.000 --> 00:44:18.000
+which can only hold a predefined set of values that you create beforehand. So that it is type safe. We cannot assign
+
+00:44:18.000 --> 00:44:27.000
+any random string to it. It can only be limited to a couple of values. So the first enum that we need is status and it
+
+00:44:27.000 --> 00:44:36.000
+will be of type string. Now this is a custom type that we have created and this is how you create enums with const
+
+00:44:36.000 --> 00:44:45.000
+and for each enum entry we write the name of the enum which is status draft and the type of that enum will be status
+
+00:44:45.000 --> 00:44:53.000
+which is just created right above it and then comes the string value for that which is draft. Similarly, we can go
+
+00:44:53.000 --> 00:45:01.000
+ahead and create the other three. This is status active, status completed, and status archived. And following the same pattern, we can also create our priority
+
+00:45:01.000 --> 00:45:06.000
+enum for the values low, medium, and high. Then we have the to-do strct file.
+
+00:45:06.000 --> 00:45:14.000
+As I have mentioned, this strct is a direct one to one mapping of the table that we declared here. Right? And the
+
+00:45:14.000 --> 00:45:27.000
+way we map it is all the fields that are mandatory in our database in our table will be of value type. For example, the user ID and title and status priority.
+
+00:45:27.000 --> 00:45:35.000
+These are all the fields. If we notice in our migration, user ID is not null, title is not null, status is not null,
+
+00:45:35.000 --> 00:45:43.000
+priority is not null. All the fields that have the constraint of not null will be of value type in our strcts. And
+
+00:45:43.000 --> 00:45:50.000
+all the fields that can be nullable which can have null values will have pointer types. And the reason for that
+
+00:45:50.000 --> 00:45:59.000
+is the zero value of a string type is an empty string. And the zero value of a number type is zero and etc. And the
+
+00:45:59.000 --> 00:46:07.000
+zero value of a slice or the zero value of a pointer. These are the reference types. For these the zero value is
+
+00:46:07.000 --> 00:46:17.000
+always nil. And because of that property we can differentiate between whether a particular value exists or a particular
+
+00:46:17.000 --> 00:46:25.000
+value exists but it has zero value. For example in description if we have an empty string because we have the type of
+
+00:46:25.000 --> 00:46:33.000
+description as a pointer to a string. We can differentiate between if the description is actually absent or the
+
+00:46:33.000 --> 00:46:42.000
+user has manually provided the description as an empty string. So that is the reason this is the pattern you'll notice everywhere. Different developers
+
+00:46:42.000 --> 00:46:51.000
+implement this in different ways. Some people like to use omit empty tag in JSON instructs but I don't like to do
+
+00:46:51.000 --> 00:47:00.000
+that because a nullable field makes more sense to me than an absent field. Now coming back to it that is the first
+
+00:47:00.000 --> 00:47:08.000
+pattern that we notice here. All the mandatory types will have value type and all the optional types will have pointer type. Apart from that in our database if
+
+00:47:08.000 --> 00:47:16.000
+the data type is text then we'll map it as string. If it is of something like enum type then that's what we did here
+
+00:47:16.000 --> 00:47:25.000
+for status and priority. We created our own custom type and that type can have three different types of values and we provide that here. Again this is a value
+
+00:47:25.000 --> 00:47:33.000
+type because it cannot be null. If it is any kind of time stamp then we provide time dot time. Now time comes from the
+
+00:47:33.000 --> 00:47:42.000
+time package provided by the standard library. Same for UU ID for all the fields that are of type UU ids. We use
+
+00:47:42.000 --> 00:47:47.000
+this package. This should be Google. We use this package which is from Google.
+
+00:47:47.000 --> 00:47:54.000
+And using that we can provide the type as UU ID. Again these are also pointers because parent to-do ID category ID can
+
+00:47:54.000 --> 00:48:01.000
+be null for a particular to-do. These are not mandatory fields. We are getting an error for metadata here because we
+
+00:48:01.000 --> 00:48:08.000
+have not defined the type for metadata yet. So metadata can be something like this. Even though in our database we
+
+00:48:08.000 --> 00:48:16.000
+have provided a type as JSON B which can be any kind of JSON but in our code we want to maintain a particular strict
+
+00:48:16.000 --> 00:48:24.000
+data type for metadata. So this can be the metadata. We can keep a couple of tags. Now ideally we should create a
+
+00:48:24.000 --> 00:48:31.000
+different table for tags but here we have just created a single field called tags which can be an array of tags for a
+
+00:48:31.000 --> 00:48:39.000
+particular to-do. Similarly, some kind of reminder, then the color of the to-do and the difficulty, etc. Random data that we want to associate for a
+
+00:48:39.000 --> 00:48:48.000
+particular to-do. Now, this error is gone. We have the particular data type for met. Now, coming back to the second important part are the strct tags. Now,
+
+00:48:48.000 --> 00:48:58.000
+as I've said in Go, we can use struck tags to provide different metadata for a particular field. So in this case for
+
+00:48:58.000 --> 00:49:07.000
+all our models we use two different kinds of strct tags. The first one is of JSON and the difference is in go we have
+
+00:49:07.000 --> 00:49:15.000
+to write the field names variable names in a particular format because of the community style guide. For example, for
+
+00:49:15.000 --> 00:49:24.000
+a field called user ID. In JavaScript, we write something like this user camel case. But in Go, we write it as upper
+
+00:49:24.000 --> 00:49:33.000
+camel case. But with one change that all the abbreviations, we do not make it small case after the first letter. So if
+
+00:49:33.000 --> 00:49:41.000
+we have something like ID, all the letters will be in caps. Right? So the first tag which is of JSON tag we are
+
+00:49:41.000 --> 00:49:49.000
+providing it because when we are sending data back to our front end all the strcts which look like this with the
+
+00:49:49.000 --> 00:49:56.000
+first letter uppercased and the abbreviations all caps they will be converted into this format the lower
+
+00:49:56.000 --> 00:50:05.000
+camel case format so that it aligns better with the JavaScript ecosystem and the JSON practices. Similarly, the
+
+00:50:05.000 --> 00:50:12.000
+second strruct tag that we see everywhere which is of DB. Now, this is for our database driver because when we
+
+00:50:12.000 --> 00:50:20.000
+are trying to read data, when we are trying to select data from our database, we will run our query. But after the
+
+00:50:20.000 --> 00:50:29.000
+query results some rows, those rows will have to be des serialized into some gors. And in those strcts how will the
+
+00:50:29.000 --> 00:50:36.000
+database driver know that which particular field from database will go in which field in our strct. So using
+
+00:50:36.000 --> 00:50:42.000
+this tag which is DB tag our database driver can derive that if a row has a
+
+00:50:42.000 --> 00:50:50.000
+field which is of this format user ID then that field should be loaded inside
+
+00:50:50.000 --> 00:50:57.000
+this field inside the strct which is user ID but in a different format and that is the use case of all these DB
+
+00:50:57.000 --> 00:51:06.000
+tags. The first one is for JSON serialization and des serialization either from reading data from front end or sending data to front end. And the
+
+00:51:06.000 --> 00:51:13.000
+second one is for database. Whenever we are trying to des serialize the data that we retrieved from our database to
+
+00:51:13.000 --> 00:51:22.000
+our goss tags to perform the d serialization without causing any mismatches or
+
+00:51:22.000 --> 00:51:30.000
+errors. And that's pretty much all there is to explain in this part. We covered all the one to1 mappings from our
+
+00:51:30.000 --> 00:51:41.000
+database table and the difference between using a value type and a pointer type and why are we using this truck tax. Right? That covers our to-do model.
+
+00:51:41.000 --> 00:51:43.000
+Now let's create a categories model.
+
+00:51:43.000 --> 00:51:51.000
+Create a new folder which will be called category. Inside that again we'll create a file name category. the package will
+
+00:51:51.000 --> 00:51:59.000
+be automatically category and inside that again we'll have to map whatever database table that we have all the
+
+00:51:59.000 --> 00:52:07.000
+fields to our go struct since I've already explained this part there is nothing much to discuss here this is what it will look like the category
+
+00:52:07.000 --> 00:52:16.000
+strct we have embedded our model dobbase which is coming from this base go file so that that particular strct will have
+
+00:52:16.000 --> 00:52:23.000
+all these three fields ID created at and updated at with just a single line right that's why we are embedding this
+
+00:52:23.000 --> 00:52:31.000
+particular struck inside this after this in category we had four fields in our database table which is user ID name
+
+00:52:31.000 --> 00:52:40.000
+color description since description can be null that's why we are using pointer here again we are using JSON tags with the camel case and DB tags with this
+
+00:52:40.000 --> 00:52:47.000
+style is a lower snake case format and that takes care of our category model and the last one is our comment model
+
+00:52:47.000 --> 00:52:54.000
+let's create a new folder comment then Inside comment will create a file comment and similarly the same patterns
+
+00:52:54.000 --> 00:53:03.000
+will repeat. This is what comment.go file will look like and this is what the model will look like. Let's replace this with Google. This is the wrong import.
+
+00:53:03.000 --> 00:53:10.000
+And with that we have fixed it. Again we have embedded our model.base which will take care of the default fields. Then we
+
+00:53:10.000 --> 00:53:17.000
+have to-do ID, user ID and content. None of them are null level fields. That's why we have used value instead of
+
+00:53:17.000 --> 00:53:26.000
+pointers. With that all our models are taken care of. After models the next thing in the hierarchy. So we are going
+
+00:53:26.000 --> 00:53:34.000
+from bottom to top. In the root level we have our database since that is the final source where all our data is going
+
+00:53:34.000 --> 00:53:42.000
+to and coming from. After that we have our models because using models we'll be able to des serialize whatever data that
+
+00:53:42.000 --> 00:53:49.000
+we fetch from our database into our go data structures. And after models, the next thing that comes in the hierarchy
+
+00:53:49.000 --> 00:53:57.000
+is repositories. Repositories are the point of contact between database and
+
+00:53:57.000 --> 00:54:05.000
+our business logic. And we create different different repository methods so that we can run different different types of queries. But we'll keep it as
+
+00:54:05.000 --> 00:54:13.000
+unit level. The service methods can call different different repository methods depending on our data needs. But we will
+
+00:54:13.000 --> 00:54:21.000
+try to keep our repository layer as unit layer as possible. So it should be doing one thing and only one thing. But before
+
+00:54:21.000 --> 00:54:31.000
+we start with our repository layer, the next thing that we should tackle is our DTO layer. Now DTO is also known as data
+
+00:54:31.000 --> 00:54:40.000
+transfer object. DTO we call basically everything that comes inside our app through either through body or path
+
+00:54:40.000 --> 00:54:47.000
+parameters or query parameters. and whatever that goes out of our app, whatever we send in response. And before
+
+00:54:47.000 --> 00:54:54.000
+we start with any feature or with any module, we should ideally think about what are the endpoints that we are going
+
+00:54:54.000 --> 00:55:01.000
+to expose and what are those endpoints are going to send. So we should know
+
+00:55:01.000 --> 00:55:08.000
+exactly the kind of data that we are expecting from our client and the kind of data that we want to send to our
+
+00:55:08.000 --> 00:55:16.000
+client before we actually implement that logic of sending or receiving data. We should clearly define our data types
+
+00:55:16.000 --> 00:55:23.000
+which gives you a very accurate mental model so that you can design your repository service and handler layer
+
+00:55:23.000 --> 00:55:31.000
+accordingly. Let's go ahead and finish all our DDS, all our input and output data types for all the endpoints. Then
+
+00:55:31.000 --> 00:55:38.000
+we can jump into our repository layer, implement, write our database queries and finish our business logic. Now let's
+
+00:55:38.000 --> 00:55:47.000
+get started with to-do details. All the API endpoints that we are going to expose in our to-do model. So let's
+
+00:55:47.000 --> 00:55:51.000
+create a file inside our to-do folder where we are going to keep our DTOS.
+
+00:55:51.000 --> 00:56:00.000
+Call it DTO.go. The package will again be todo and here we'll write all our input strcts whatever that we are
+
+00:56:00.000 --> 00:56:08.000
+expecting for each endpoint. Now the first one is obviously going to be our create to-do endpoint naturally. So let
+
+00:56:08.000 --> 00:56:15.000
+me just add this comment here so that we can separate different different details appropriately. And this is what our
+
+00:56:15.000 --> 00:56:23.000
+payload is going to look like which is called create to-do payload. Now let's go through it to understand what exactly
+
+00:56:23.000 --> 00:56:30.000
+are we doing it so that from the next time on all the details we can create quickly. Again the same logic applies
+
+00:56:30.000 --> 00:56:39.000
+here. This is exactly the structure that we are expecting from our front end from our client and since this is a create
+
+00:56:39.000 --> 00:56:47.000
+endpoint method is going to be post and in post naturally we send our data in our request body. So we are expecting
+
+00:56:47.000 --> 00:56:56.000
+all these fields in our request body and since this is a ghost strct and we have used JSON tags here. When we read
+
+00:56:56.000 --> 00:57:03.000
+whatever request body that is coming from our client and des serialize into our ghost truck the client will send us
+
+00:57:03.000 --> 00:57:12.000
+fields which look like this right which are lower camel case but when we access those fields we'll be accessing through
+
+00:57:12.000 --> 00:57:20.000
+our struck fields. So these JSON tags are important and they have to match the format the client is sending us data in.
+
+00:57:20.000 --> 00:57:22.000
+Next is the value versus pointer thing.
+
+00:57:22.000 --> 00:57:29.000
+Again we have the same logic here. All the fields which can be null which are
+
+00:57:29.000 --> 00:57:37.000
+optional for us. It does not matter the client sends us or not. Those we'll keep as pointer so that we can differentiate
+
+00:57:37.000 --> 00:57:46.000
+between whether the client sent us a null value, a null value or they sent us a zero value but they still send us some
+
+00:57:46.000 --> 00:57:55.000
+data. For example, in the description field, if the client sends us an empty string and we use a value type here,
+
+00:57:55.000 --> 00:58:02.000
+there is no way for us to know that whether the client intended the description to go empty or they just did
+
+00:58:02.000 --> 00:58:09.000
+not send anything and since go follows this zero value principle, the description field remained as empty
+
+00:58:09.000 --> 00:58:16.000
+string. Right? Because of those reasons, we are keeping it as pointer because it'll be easier for us to understand the
+
+00:58:16.000 --> 00:58:25.000
+intention of our client. Similarly, for all the other fields, priority, due date, parent to ID, category ID, and metadata. All these fields are not
+
+00:58:25.000 --> 00:58:32.000
+mandatory. The only thing that is mandatory for creating a to-do is the title of that to-do. And that takes care
+
+00:58:32.000 --> 00:58:39.000
+of this part and the JSON tag I have already explained. Then comes the validation. Since we are using this
+
+00:58:39.000 --> 00:58:48.000
+package called go validator which comes from this we can pass our validation rules using a tag which comes under
+
+00:58:48.000 --> 00:58:57.000
+validate and we can write our rules here. So for the title we are saying minimum it should be one character maximum it should be 255 characters.
+
+00:58:57.000 --> 00:59:04.000
+Same for description but before that we are adding one value here which is called omit empty which basically means
+
+00:59:04.000 --> 00:59:12.000
+that if the field is not present if the client has not sent this field in the first place then let's not validate that
+
+00:59:12.000 --> 00:59:22.000
+because obviously the validation will fail there since it's absent. That's why for all those fields which are of pointer types we also need to add this
+
+00:59:22.000 --> 00:59:31.000
+rule that leave this field from our validation pipeline if it is not present. Then comes our priority. We are using this rule called one-off. You can
+
+00:59:31.000 --> 00:59:39.000
+refer to the documentation of go playground validator to understand what are the different different types of rules that are available to us. But
+
+00:59:39.000 --> 00:59:47.000
+these are some of the common ones. The required which means that this field has to be present. Then comes the oneoff which basically an enum validation
+
+00:59:47.000 --> 00:59:58.000
+logic. You can provide a couple of values which are separated by space. And whatever the client sends in this field, it has to be one of these three values.
+
+00:59:58.000 --> 01:00:07.000
+It can be low, medium or high. If it is anything other than that, then they'll get a bad request error. For due date, we are not adding any validation rule.
+
+01:00:07.000 --> 01:00:15.000
+For parent ID and category ID, we are saying omit empty since this is a pointer type. And if it is present, then
+
+01:00:15.000 --> 01:00:23.000
+it should be a valid UU ID. For metadata, again, we are not providing any validation rules. After we create our input strct, this is a strct that we
+
+01:00:23.000 --> 01:00:32.000
+are expecting for the create to-do endpoint, the create to-do API. For each strct, we have to add a method, a
+
+01:00:32.000 --> 01:00:41.000
+receiver method. So that our utility function which I had explained in the boiler plate video. this util function
+
+01:00:41.000 --> 01:00:48.000
+any strct which has a method called validate then it can take that strct and it can call the method validate on top
+
+01:00:48.000 --> 01:00:57.000
+of that and whatever error is returned during that validation it will be formatted using this function and will be returned to our client because of
+
+01:00:57.000 --> 01:01:04.000
+that we have to declare a receiver method on this truck called validate and inside that we have to provide some
+
+01:01:04.000 --> 01:01:12.000
+validation executions so we'll write something like this for each step in our input we have to do this step which is
+
+01:01:12.000 --> 01:01:19.000
+basically a receiver method the name will always be validate inside this we are creating a new validator instance
+
+01:01:19.000 --> 01:01:27.000
+and we are validating this particular strct whatever we are getting from P and that takes care of our first DTO the
+
+01:01:27.000 --> 01:01:35.000
+create to-do API now that I have explained it thoroughly I can speed up it little and create all the other
+
+01:01:35.000 --> 01:01:44.000
+details quickly now the second one is update to-do This we'll use for our patch endpoint. If we want to update a
+
+01:01:44.000 --> 01:01:51.000
+particular value of a to-do then we can use this endpoint and we can provide any
+
+01:01:51.000 --> 01:01:59.000
+of these values. As you can notice all of these fields are of pointer types which means that we are not expecting
+
+01:01:59.000 --> 01:02:06.000
+any of them. None of them are mandatory and depending on presence of a field we'll be conditionally updating it. And
+
+01:02:06.000 --> 01:02:15.000
+we'll see that when we implement the repository method. But from the DTO we can see that all of them are optional fields except for this one field which
+
+01:02:15.000 --> 01:02:23.000
+we are not expecting in our request body. As you can see the tag here is not JSON. All the other fields have the tag
+
+01:02:23.000 --> 01:02:32.000
+JSON and validate. But the first field that we have declared here has the tag param. We are using echo native binding
+
+01:02:32.000 --> 01:02:39.000
+here. If we go inside the utils.go go file. Here in the first step you can see that we are calling this method called
+
+01:02:39.000 --> 01:02:45.000
+bind which comes from echo. In this particular method bind what it looks for? It looks for different different
+
+01:02:45.000 --> 01:02:54.000
+tags. For example, if a data is coming in the request body then it will try to take the information from the JSON tags.
+
+01:02:54.000 --> 01:03:02.000
+Similarly, if a data is coming inside a path parameter, then it will take param tags into account. Similarly, if a data
+
+01:03:02.000 --> 01:03:13.000
+is coming inside our query parameters, then we'll have to name the tag as query, right? So, there are three major tags for making our binding logic work.
+
+01:03:13.000 --> 01:03:20.000
+One is JSON for loading our JSON data, our request body data. Then param whatever is coming from our path
+
+01:03:20.000 --> 01:03:31.000
+parameters. Then we have query which we will see in the get all to-dos endpoint, get all to-dos API. That is the reason for the first field we have written as param because this is part of the URL.
+
+01:03:31.000 --> 01:03:40.000
+It is part of the path parameter. And the same way we have different different validation rules. The first one is required and it should be a valid UU ID.
+
+01:03:40.000 --> 01:03:48.000
+Then title and description if they are present then they should follow these rules. Minimum one maximum 255 for
+
+01:03:48.000 --> 01:03:56.000
+description maximum is 1,000. Status can be one of draft, active, completed or archived. priority, low, medium, high,
+
+01:03:56.000 --> 01:04:04.000
+due date. There is no such rule. And for parent to-do ID and category ID, there have to be a valid UU ID. And again for
+
+01:04:04.000 --> 01:04:13.000
+making our validation flow work, we have to declare a receiver method on top of it called validate. And inside that, we'll create a new validator instance
+
+01:04:13.000 --> 01:04:20.000
+and validate this particular strct that we get from here P. Since this is a receiver method, let's divide it
+
+01:04:20.000 --> 01:04:28.000
+appropriately so that file does not look very cluttered. The next endpoint that I can think of is get all to-dos. Right?
+
+01:04:28.000 --> 01:04:36.000
+We have created an API at least the DTO for create a to-do then update a to-do.
+
+01:04:36.000 --> 01:04:43.000
+Then we'll create an API for getting a list of all to-dos. Of course, every time we are thinking of creating a list
+
+01:04:43.000 --> 01:04:51.000
+endpoint which basically returns an array of any kind of data structure, the first thing that we should take into account is whether we should implement
+
+01:04:51.000 --> 01:05:00.000
+pagionation for that or not. And most of the cases we should apply pagenation because it reduces the size of the
+
+01:05:00.000 --> 01:05:09.000
+response and we don't overwhelm the client with sending all the data that we have in our database. So pagenation is
+
+01:05:09.000 --> 01:05:18.000
+mostly a good idea and because of that we'll be using pagenation for our get all to-dos API and this is what the DTO
+
+01:05:18.000 --> 01:05:26.000
+is going to look like. As I said, this is a get endpoint. That's why we don't have a request body. And all of the tags
+
+01:05:26.000 --> 01:05:35.000
+follow this particular name called query. Because this is a get endpoint and whatever data that we want to send will be coming from the query parameter
+
+01:05:35.000 --> 01:05:43.000
+and because of that all the tags have the name query. Again, none of them are mandatory. we can function even when
+
+01:05:43.000 --> 01:05:52.000
+client does not send us any query parameter even when they just call the API without any parameters we can still function that's why all of them are
+
+01:05:52.000 --> 01:05:59.000
+optional all of them are pointer types and we have different different validation rules for each of the fields now here something interesting is
+
+01:05:59.000 --> 01:06:07.000
+happening inside our validate method in the previous ones what we used to do we used to create a new validator instance
+
+01:06:07.000 --> 01:06:15.000
+and we used to return whatever the result of our validation back to the next middleware. Here what we are doing we are creating a new
+
+01:06:15.000 --> 01:06:22.000
+validator instance and we are validating our strct. If there is an error then we are returning from that point. If there
+
+01:06:22.000 --> 01:06:31.000
+are no errors then we are setting some defaults. If after getting data from our client, if either of these four fields
+
+01:06:31.000 --> 01:06:38.000
+are not provided to us, then we are setting some default values before forwarding this whole data, this whole
+
+01:06:38.000 --> 01:06:46.000
+strct to our repository layer. And what are the fields that we are setting? We are setting the page. If page is not provided, then by default we are setting
+
+01:06:46.000 --> 01:06:55.000
+the page number as one. The limit we are setting as 20. The sort parameter, the default sort parameter we are setting is created at and the default order of the
+
+01:06:55.000 --> 01:07:02.000
+sort is descending. Which basically means that if the client does not provide us any kind of pagenation
+
+01:07:02.000 --> 01:07:09.000
+parameters, we are sending maximum 20 values and the first page of those 20
+
+01:07:09.000 --> 01:07:17.000
+values and all those values will be sorted in descending order as per the created at field which means that we'll
+
+01:07:17.000 --> 01:07:26.000
+be sending the most recent to-dos on top in that order. The oldest to-dos will be on the bottom and that takes care of our
+
+01:07:26.000 --> 01:07:33.000
+get all to-dos API. And similarly, I'll go ahead and paste all the other details. Next one is get to-do by ID. If
+
+01:07:33.000 --> 01:07:38.000
+we want to fetch a single to-do, then we have to pass that in our path parameter.
+
+01:07:38.000 --> 01:07:47.000
+And here there is no query. There is no request body or anything. We are just providing the ID of the to-do. And we
+
+01:07:47.000 --> 01:07:55.000
+are returning the response. And this is how we are validating it. Again, same for delete to-do. We are just providing the ID of the to-do and we are
+
+01:07:55.000 --> 01:08:03.000
+validating it whether this particular ID is a valid UU ID or not. Then we have another API endpoint which is called get
+
+01:08:03.000 --> 01:08:11.000
+to-do stats which basically sends some overall data some statistics about how many to-dos that we have created, how
+
+01:08:11.000 --> 01:08:19.000
+many of them are in backlog and how many of them are completed. So in a single view because when we open our dashboard
+
+01:08:19.000 --> 01:08:26.000
+we can get an highle idea that these are the numbers that we have for this week or for this month etc. Right? That's
+
+01:08:26.000 --> 01:08:35.000
+what we are using for this particular API. And with that all our details for our to-do APIs are complete. Next up
+
+01:08:35.000 --> 01:08:47.000
+let's go ahead and create all the details that we need for our comment APIs. Right. So inside comment, let's create a new file called DTO.go.
+
+01:08:47.000 --> 01:08:51.000
+And we'll need a couple of APIs here.
+
+01:08:51.000 --> 01:08:57.000
+First to fetch all the comments of a particular to-do. Then to update a
+
+01:08:57.000 --> 01:09:05.000
+particular comment, then to delete a comment or to create a comment. So those
+
+01:09:05.000 --> 01:09:13.000
+are all the APIs that I can think of which is pretty straightforward. So let me just paste it here. The package will
+
+01:09:13.000 --> 01:09:22.000
+be comment and these will be the 10. So be 10 and these will be the all the details which is very straightforward.
+
+01:09:22.000 --> 01:09:30.000
+So I'll just go through them once. You can separate them out better here and right. Okay. So quickly let's just go
+
+01:09:30.000 --> 01:09:42.000
+through them. First we have the create comment payload. Again to-do ID. We need the ID of the to-do and this will be the path parameter that we'll be sending in.
+
+01:09:42.000 --> 01:09:50.000
+And we just need the content of the comment which will be a text field and the maximum number of characters can be
+
+01:09:50.000 --> 01:09:58.000
+a,000 characters. Pretty straightforward. Then we are applying our validation here. Similarly, to get all the comments of a particular to-do,
+
+01:09:58.000 --> 01:10:07.000
+we are using this particular DTO which will take the ID of the to-do and the path parameter. That's why we are providing param here. It should be a
+
+01:10:07.000 --> 01:10:15.000
+valid UU ID and it is a required and then the validation. Same way for updating a comment. We need the ID of
+
+01:10:15.000 --> 01:10:24.000
+the comment which we are taking in our path parameter using the param tag. Then the content of the updated comment. Then
+
+01:10:24.000 --> 01:10:34.000
+comes the validation. And lastly for deleting a particular comment, we need the ID of the comment which we are taking from the path parameter using the param tag. Then comes the validation.
+
+01:10:34.000 --> 01:10:46.000
+And that's pretty much all the APIs that we need for our comment APIs. And the last thing is category. So let's just go ahead and create a file called TTO.go.
+
+01:10:46.000 --> 01:10:56.000
+Package will be category. And me add a divider here. The first one that we need is creating a new category. For that, of course, this will be a post endpoint.
+
+01:10:56.000 --> 01:11:04.000
+And in post, we need to take data from a request body. So we'll need to keep everything inside JSON tags. And this is
+
+01:11:04.000 --> 01:11:11.000
+what it's going to look like. It's going to be 10. We need we are expecting three fields. Two of them are mandatory. We
+
+01:11:11.000 --> 01:11:18.000
+need the name of the category and the color of the category. And the description is optional for the category. That's why we are using the
+
+01:11:18.000 --> 01:11:27.000
+pointer type here. And again the validation rule for the name is minimum one character, maximum 100 characters. The color it should be a required field.
+
+01:11:27.000 --> 01:11:35.000
+And the format should be a hexadimal value of the color. Same a way description if it is not provided then
+
+01:11:35.000 --> 01:11:40.000
+we are leaving it out. If it is provided then the maximum characters can be 255.
+
+01:11:40.000 --> 01:11:48.000
+Then we apply the validation here using a receiver method. Same way let's apply the divider. We have the update category
+
+01:11:48.000 --> 01:11:57.000
+API. For updating a particular category of course we need to pass the ID of the category in the path parameter. So if
+
+01:11:57.000 --> 01:12:06.000
+you are not familiar with how we design our routes then you can watch the routing video in the back end from first
+
+01:12:06.000 --> 01:12:15.000
+principles playlist that should uh give you enough context about what we are talking about here query parameters path parameters and request bodies everything
+
+01:12:15.000 --> 01:12:23.000
+how to design routes what are the best practices everything surrounding routing now coming back we have our update endpoint here we are passing the ID of
+
+01:12:23.000 --> 01:12:31.000
+the category in the path then we We have three optional fields here. Name, color, description. If the client can pass any
+
+01:12:31.000 --> 01:12:39.000
+of these fields and all of these fields depending on the use case and we'll check the presence of each field and
+
+01:12:39.000 --> 01:12:46.000
+depending on that we'll conditionally update those fields and then we validate this as per these rules. We covered
+
+01:12:46.000 --> 01:12:53.000
+create category, update category. Then comes the get all categories. We need to send a list of all categories. Of
+
+01:12:53.000 --> 01:13:01.000
+course, again since this is a list API, we need to think of pagionation again. So this is going to be the structure.
+
+01:13:01.000 --> 01:13:09.000
+Let's add the divider here. Right now we have a strct here. Type get categories query. And these are all the query
+
+01:13:09.000 --> 01:13:16.000
+parameters that we are expecting. Now one thing to keep in mind is I did not think of mentioning this best practice
+
+01:13:16.000 --> 01:13:23.000
+in the earlier video but whenever you design get endpoints especially get endpoints which return an array of
+
+01:13:23.000 --> 01:13:30.000
+something or a pagenated data of something always try to keep your query parameters as optional. None of these
+
+01:13:30.000 --> 01:13:39.000
+fields should be mandatory. You cannot make the client that it has to pass a page parameter or a limit parameter or a
+
+01:13:39.000 --> 01:13:46.000
+sort parameter. All of these have to be optional. If they are not present then you can take your own same defaults
+
+01:13:46.000 --> 01:13:52.000
+which we did in the last API. For page we took by default the page is one. For
+
+01:13:52.000 --> 01:14:01.000
+limit we took as 20. For sort we took as created at and for the order we took as descend. Same logic applies for all
+
+01:14:01.000 --> 01:14:09.000
+different kinds of get end points. So for all the get APIs always try to keep all the parameters as optional. We
+
+01:14:09.000 --> 01:14:16.000
+should not throw validation errors from a get endpoint. Of course, if they are passing something wrong. If they have
+
+01:14:16.000 --> 01:14:24.000
+passed limit and value of that limit is more than 100, then if you send a bad request error saying that it cannot
+
+01:14:24.000 --> 01:14:30.000
+exceed 100 that makes sense. But us sending a bad request error a validation
+
+01:14:30.000 --> 01:14:38.000
+error because of an absence of a field that is a bad practice and you should avoid that. Now coming back we have a
+
+01:14:38.000 --> 01:14:47.000
+similar structure here. We're expecting page limit sort order and search. So if the user wants to search some categories
+
+01:14:47.000 --> 01:14:54.000
+they can pass that search query whatever the user has typed in this field and depending on that we'll return our
+
+01:14:54.000 --> 01:15:03.000
+results. Okay. Now this part is pretty clear. We have been covering it in every single dio. Then comes the validation. Again first we perform the validation.
+
+01:15:03.000 --> 01:15:10.000
+If we get some errors, we check if error is not nil, then we return the error. At this point, if there are no errors, then
+
+01:15:10.000 --> 01:15:17.000
+we set some defaults. As I said, if the client does not pass anything in these fields, then you can go ahead and set your own defaults. That's what we are
+
+01:15:17.000 --> 01:15:27.000
+doing here. If the client does not pass page, then you're setting it as one. It does not pass limit, we are setting limit as 50. If it does not pass sort by
+
+01:15:27.000 --> 01:15:34.000
+default, we are sorting by the name. And if it does not pass order, we are sorting by ascending. And with that all
+
+01:15:34.000 --> 01:15:40.000
+the details are covered for to-dos and for our comments and for our categories.
+
+01:15:40.000 --> 01:15:48.000
+So from the next video we can go ahead and we can work on our database queries and repository layer, our service layer
+
+01:15:48.000 --> 01:15:52.000
+and our handler

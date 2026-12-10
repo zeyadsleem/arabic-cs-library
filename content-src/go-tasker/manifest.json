@@ -1,0 +1,289 @@
+{
+  "source": "https://www.youtube.com/playlist?list=PLui3EUkuMTPgZl1uu9zG4y6hPavp6NeGe",
+  "author": "Sriniously",
+  "repo": "https://github.com/sriniously/tasker",
+  "videos": [
+    {
+      "key": "part1",
+      "videoId": "dfcyJQEckYU",
+      "title": "Part-1: Task Management App in Go (Database migrations, models and DTOs)",
+      "durationSeconds": 4550,
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Project overview",
+          "slug": "index"
+        },
+        {
+          "start": 281,
+          "title": "Cloning the boilerplate",
+          "slug": "cloning-the-boilerplate"
+        },
+        {
+          "start": 451,
+          "title": "Project renaming and setup",
+          "slug": "project-renaming"
+        },
+        {
+          "start": 643,
+          "title": "Environment configuration",
+          "slug": "environment-configuration"
+        },
+        {
+          "start": 885,
+          "title": "Observability and email",
+          "slug": "observability-and-email"
+        },
+        {
+          "start": 1015,
+          "title": "Object storage setup",
+          "slug": "object-storage-setup"
+        },
+        {
+          "start": 1163,
+          "title": "Database configuration",
+          "slug": "database-configuration"
+        },
+        {
+          "start": 1349,
+          "title": "API testing and docs",
+          "slug": "api-testing-and-docs"
+        },
+        {
+          "start": 1546,
+          "title": "Database schema design",
+          "slug": "database-schema-design"
+        },
+        {
+          "start": 2553,
+          "title": "Data model creation",
+          "slug": "data-models"
+        },
+        {
+          "start": 3230,
+          "title": "DTO and validation",
+          "slug": "dto-and-validation"
+        }
+      ]
+    },
+    {
+      "key": "part2",
+      "videoId": "KVEth4MlMLM",
+      "title": "Part-2: Task Management App in Go (Repositories, Services, Handlers and OpenAPI contract)",
+      "durationSeconds": 5540,
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Project overview",
+          "slug": "index"
+        },
+        {
+          "start": 71,
+          "title": "Repository pattern setup",
+          "slug": "repository-pattern"
+        },
+        {
+          "start": 213,
+          "title": "Create todo method",
+          "slug": "create-todo"
+        },
+        {
+          "start": 386,
+          "title": "SQL query implementation",
+          "slug": "sql-query"
+        },
+        {
+          "start": 966,
+          "title": "Finalizing create todo",
+          "slug": "finalizing-create-todo"
+        },
+        {
+          "start": 1007,
+          "title": "Get todo by id",
+          "slug": "get-todo-by-id"
+        },
+        {
+          "start": 1202,
+          "title": "Complex query logic",
+          "slug": "complex-query-logic"
+        },
+        {
+          "start": 1786,
+          "title": "Paginated list",
+          "slug": "paginated-list"
+        },
+        {
+          "start": 2390,
+          "title": "Update and delete",
+          "slug": "update-and-delete"
+        },
+        {
+          "start": 2622,
+          "title": "Stats and category repository",
+          "slug": "stats-and-category-repository"
+        },
+        {
+          "start": 2728,
+          "title": "Comment and category logic",
+          "slug": "comment-and-category-logic"
+        },
+        {
+          "start": 3274,
+          "title": "Service layer",
+          "slug": "service-layer"
+        },
+        {
+          "start": 4094,
+          "title": "Handlers and routes",
+          "slug": "handlers-and-routes"
+        },
+        {
+          "start": 4421,
+          "title": "Schema and API testing",
+          "slug": "schema-and-api-testing"
+        }
+      ]
+    },
+    {
+      "key": "part3",
+      "videoId": "ANSO2Y9szJI",
+      "title": "Part-3: Task Management App in Go (File Uploads, E-mails and Cron Jobs)",
+      "durationSeconds": 4152,
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Attachments models and DTOs",
+          "slug": "index"
+        },
+        {
+          "start": 300,
+          "title": "S3 client and pre-signed URLs",
+          "slug": "s3-presigned-urls"
+        },
+        {
+          "start": 885,
+          "title": "Attachment repository and service",
+          "slug": "attachment-repository"
+        },
+        {
+          "start": 1140,
+          "title": "Upload, download and delete endpoints",
+          "slug": "attachment-endpoints"
+        },
+        {
+          "start": 1620,
+          "title": "Email templates with React Email",
+          "slug": "email-templates"
+        },
+        {
+          "start": 1980,
+          "title": "Reminder email job",
+          "slug": "reminder-email-job"
+        },
+        {
+          "start": 2280,
+          "title": "Job queue and workers",
+          "slug": "job-queue-and-workers"
+        },
+        {
+          "start": 2700,
+          "title": "Cron module setup",
+          "slug": "cron-module-setup"
+        },
+        {
+          "start": 3000,
+          "title": "Reminder and overdue notification jobs",
+          "slug": "notification-jobs"
+        },
+        {
+          "start": 3360,
+          "title": "Cron entrypoint and registry",
+          "slug": "cron-entrypoint"
+        },
+        {
+          "start": 3660,
+          "title": "End-to-end run with the API tests",
+          "slug": "end-to-end-run"
+        }
+      ]
+    },
+    {
+      "key": "part4",
+      "videoId": "wdoIff5GjFc",
+      "title": "Deploy a Full Stack Task Management App Go + React (Backend, Frontend, Postgres, Redis, Cron, S3)",
+      "durationSeconds": 2695,
+      "chapters": [
+        {
+          "start": 0,
+          "title": "Introduction to the deployment",
+          "slug": "index"
+        },
+        {
+          "start": 16,
+          "title": "Overview and testing setup",
+          "slug": "overview-and-testing-setup"
+        },
+        {
+          "start": 96,
+          "title": "Frontend server launch",
+          "slug": "frontend-server-launch"
+        },
+        {
+          "start": 111,
+          "title": "Frontend feature demonstration",
+          "slug": "frontend-feature-demonstration"
+        },
+        {
+          "start": 286,
+          "title": "Frontend API contract benefits",
+          "slug": "frontend-api-contract-benefits"
+        },
+        {
+          "start": 626,
+          "title": "Todo repository integration tests",
+          "slug": "repository-integration-tests"
+        },
+        {
+          "start": 1085,
+          "title": "Testing remaining repository methods",
+          "slug": "remaining-repository-tests"
+        },
+        {
+          "start": 1193,
+          "title": "Deployment preparation",
+          "slug": "deployment-preparation"
+        },
+        {
+          "start": 1403,
+          "title": "Backend production settings",
+          "slug": "backend-production-settings"
+        },
+        {
+          "start": 1580,
+          "title": "Deploying on Sevalla",
+          "slug": "deploying-on-sevalla"
+        },
+        {
+          "start": 2043,
+          "title": "Verifying the deployment",
+          "slug": "verifying-the-deployment"
+        },
+        {
+          "start": 2215,
+          "title": "Post-deployment validation",
+          "slug": "post-deployment-validation"
+        },
+        {
+          "start": 2363,
+          "title": "Cron jobs in production",
+          "slug": "cron-jobs-in-production"
+        },
+        {
+          "start": 2473,
+          "title": "Observability and final review",
+          "slug": "observability-and-final-review"
+        }
+      ]
+    }
+  ]
+}
