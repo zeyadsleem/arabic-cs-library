@@ -2089,34 +2089,37 @@ html[dir='ltr'] .press-header__rule {
   }
 }
 
-/* ------------------------------------------------------------------
-   Video block — the course video that sits next to its book.
-   One per book entry, driven by the `video` field in content/library.json,
-   so the same component serves every course video as they are produced.
-   ------------------------------------------------------------------ */
+/* ==========================================================================
+   Video block
+   One course video per book, driven by the `video` field in
+   content/library.json, so every later course video drops in the same way.
+   The frame is a fixed 16:9 bed so the page never shifts while the poster
+   or the file loads; a taller video letterboxes inside it.
+   ========================================================================== */
+
 .video-block {
-  margin: 1.6rem 0 0;
-  max-width: 46rem;
+  margin: var(--space-5) 0 0;
+  max-width: var(--w-reading);
 }
 
 .video-block__label {
   display: block;
-  margin-bottom: .55rem;
-  font-family: var(--ui);
-  font-size: .82rem;
+  margin-bottom: var(--space-3);
+  color: var(--ink-3);
+  font-family: var(--font-ui);
+  font-size: var(--text-2xs);
   font-weight: 600;
-  letter-spacing: .01em;
-  color: var(--rubric);
+  line-height: var(--lh-ui);
 }
 
 .video-block__frame {
   position: relative;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius-sheet);
-  background: #0d0f13;
-  box-shadow: var(--shadow-lift);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--code-bg);
+  box-shadow: var(--shadow-1);
 }
 
 .video-block__player {
@@ -2124,60 +2127,83 @@ html[dir='ltr'] .press-header__rule {
   width: 100%;
   height: 100%;
   object-fit: contain;
-  background: #0d0f13;
+  background: var(--code-bg);
 }
 
 .video-block__fallback {
-  padding: 1rem;
-  font-size: .9rem;
-  color: var(--paper);
+  padding: var(--space-4);
+  color: var(--ink-inverse);
+  font-size: var(--text-s);
+  line-height: var(--lh-ui);
 }
 
 .video-block__foot {
   display: flex;
   flex-wrap: wrap;
-  gap: .35rem 1.1rem;
-  margin-top: .6rem;
-  font-family: var(--ui);
-  font-size: .78rem;
-  color: var(--ink-faint);
+  gap: var(--space-1) var(--space-4);
+  margin-top: var(--space-3);
+  color: var(--ink-3);
+  font-family: var(--font-ui);
+  font-size: var(--text-2xs);
+  line-height: var(--lh-ui);
+}
+
+.video-block__foot span {
+  font-variant-numeric: tabular-nums;
 }
 
 .video-block__foot a {
-  color: var(--jade);
+  color: var(--accent);
   text-decoration: underline;
-  text-underline-offset: .22em;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
 }
 
 .video-block__foot a:hover {
-  color: var(--rubric);
+  color: var(--accent-strong);
 }
 
-/* Arabic captions: the browser renders these over the picture, so they need
-   their own legible face and a scrim that survives both themes. */
+/* Arabic captions sit over the picture, so they carry their own face and a
+   scrim that survives both themes. The family is written out rather than
+   read from a custom property: engines disagree about var() inside ::cue,
+   so this stack is kept identical to --font-ui. */
 .video-block__player::cue {
-  font-family: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
-  font-size: 1.02rem;
+  font-family: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, 'Noto Sans Arabic',
+    system-ui, sans-serif;
+  font-size: 1.05rem;
   line-height: 1.5;
-  color: #f7f2e6;
-  background-color: rgba(10, 12, 16, 0.78);
+  color: #f6f4ee;
+  background-color: rgba(10, 12, 16, 0.8);
+}
+
+/* A video inside the reading column (a section video, rather than a book
+   overview) is part of the prose: no lift, a tighter radius. */
+.video-block--inset {
+  max-width: 100%;
+  margin-block: var(--space-5);
+}
+
+.video-block--inset .video-block__frame {
+  border-radius: var(--radius-s);
+  box-shadow: none;
 }
 
 @media (max-width: 48rem) {
   .video-block {
-    margin-top: 1.2rem;
+    margin-top: var(--space-4);
     max-width: none;
   }
 
-  .video-block__label {
-    font-size: .78rem;
+  .video-block__label,
+  .video-block__foot {
+    font-size: var(--text-3xs);
   }
 
   .video-block__foot {
-    font-size: .74rem;
+    gap: var(--space-1) var(--space-3);
   }
 
   .video-block__player::cue {
-    font-size: .82rem;
+    font-size: 0.85rem;
   }
 }
