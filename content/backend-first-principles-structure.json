@@ -729,6 +729,40 @@
           "order": 4
         }
       ]
+    },
+    {
+      "key": "real-time",
+      "title": "Real-Time Backends",
+      "titleAr": "الخلفية في الزمن الحقيقي",
+      "order": 25,
+      "sourceUrl": "https://www.youtube.com/watch?v=wUQryt697cs",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر",
+          "order": 0
+        },
+        {
+          "slug": "server-sent-events",
+          "title": "بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم",
+          "order": 1
+        },
+        {
+          "slug": "websocket-handshake",
+          "title": "قناة ذات اتجاهين: مصافحة الويب سوكيت",
+          "order": 2
+        },
+        {
+          "slug": "connection-limits",
+          "title": "حدود الاتصالات المفتوحة",
+          "order": 3
+        },
+        {
+          "slug": "fanout-and-reconnect",
+          "title": "التوزيع وإعادة الاتصال",
+          "order": 4
+        }
+      ]
     }
   ]
 }
