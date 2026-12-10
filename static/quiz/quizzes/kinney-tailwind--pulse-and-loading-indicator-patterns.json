@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/pulse-and-loading-indicator-patterns",
+  "title": "أنماط النبض ومؤشّرات التحميل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pl-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينشئ `animate-pulse`؟",
+      "options": [
+        "هياكل تحميل (skeleton screens)",
+        "قوائم منسدلة",
+        "تنبيهات",
+        "جداول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينشئ utility الـ `animate-pulse` في Tailwind **skeleton screens (هياكل تحميل)**»"
+    },
+    {
+      "id": "pl-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا مؤشّرات التحميل مهمة؟",
+      "options": [
+        "لأن التغذية الراجعة الفورية أثناء الجلب أمر بالغ الأهمية",
+        "لأنها تقلّل الحزمة",
+        "لأنها تسرّع الشبكة",
+        "لأنها تحسّن الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تقديم تغذية راجعة فورية أثناء جلب البيانات أو تحميل المحتوى أمر بالغ الأهمية.»"
+    }
+  ]
+}

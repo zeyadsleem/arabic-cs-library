@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/spacing-and-dividing-utilities",
+  "title": "أدوات التباعد والفصل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sdu-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تضيف أداة `space-`؟",
+      "options": [
+        "هوامش ثابتة بين العناصر التابعة",
+        "حدودًا بين العناصر",
+        "ألوانًا",
+        "ظلالًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تضيف أداة `space-` هوامش ثابتة بين العناصر التابعة.»"
+    },
+    {
+      "id": "sdu-dir",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الاتجاهان المذكوران؟",
+      "options": [
+        "`space-x-{n}` و`space-y-{n}`",
+        "`space-t-{n}` و`space-b-{n}`",
+        "`gap-x` و`gap-y`",
+        "`divide-x` و`divide-y`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«- **الاتجاه**: `space-x-{n}»"
+    }
+  ]
+}

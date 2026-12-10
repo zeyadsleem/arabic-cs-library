@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/tailwind-best-practices",
+  "title": "أفضل الممارسات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tbp-adopt",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتبنّى Tailwind بالكامل من الإصدار 4؟",
+      "options": [
+        "CSS الحديث: طبقات التسلسل وألوان OKLCH واستعلامات الحاويات",
+        "JavaScript",
+        "أدوات البناء",
+        "الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اعتبارًا من Tailwind 4 وما بعده، تتبنّى Tailwind بالكامل CSS الحديث — طبقات التسلسل، وألوان OKLCH، واستعلامات الحاويات، ومتغيّرات CSS الأ»"
+    },
+    {
+      "id": "tbp-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم طبقة يحقن `@import \"tailwindcss\";`؟",
+      "options": [
+        "أربع طبقات",
+        "ثلاث طبقات",
+        "طبقة واحدة",
+        "خمس طبقات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحقن `@import \"tailwindcss\";` الطبقات الأربع»"
+    }
+  ]
+}

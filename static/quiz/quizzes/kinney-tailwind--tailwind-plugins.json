@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/tailwind-plugins",
+  "title": "ملحقات Tailwind",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tp-forms",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وظيفة `@tailwindcss/forms`؟",
+      "options": [
+        "plugin يوفّر أنماطًا افتراضية للنماذج",
+        "plugin للطباعة",
+        "plugin للاختبار",
+        "plugin للألوان"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«[`@tailwindcss/forms`](https://github.com/tailwindlabs/tailwindcss-forms) — **plugin (مُلحق)** يوفّر أنماطًا افتراضية للنماذج»"
+    },
+    {
+      "id": "tp-typo",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وظيفة `@tailwindcss/typography`؟",
+      "options": [
+        "plugin يوفّر أنماطًا افتراضية لتنضيب النصوص",
+        "plugin للنماذج",
+        "plugin للرسوم",
+        "plugin للجداول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«[`@tailwindcss/typography`](https://github.com/tailwindlabs/tailwindcss-typography) — plugin يوفّر أنماطًا افتراضية لتنضيب النصوص»"
+    }
+  ]
+}

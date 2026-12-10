@@ -1,0 +1,23 @@
+{
+  "id": "kinney/tailwind/user-preference-variants",
+  "title": "صيغ تفضيلات المستخدم",
+  "version": 1,
+  "questions": [
+    {
+      "id": "upv-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يوفّر Tailwind للاستجابة لتفضيلات المستخدم؟",
+      "options": [
+        "صيغًا لتبقى الأنماط التكيفية داخل HTML",
+        "ملفات إعداد",
+        "مكوّنات جاهزة",
+        "أدوات اختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يوفّر Tailwind صيغًا للاستجابة إلى تفضيلات المستخدم وإعدادات النظام، لتبقى الأنماط التكيفية داخل HTML.»"
+    }
+  ]
+}

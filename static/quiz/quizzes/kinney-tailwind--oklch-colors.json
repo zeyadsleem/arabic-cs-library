@@ -1,0 +1,23 @@
+{
+  "id": "kinney/tailwind/oklch-colors",
+  "title": "لوحة ألوان OKLCH",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oc-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يستخدم Tailwind ألوان OKLCH؟",
+      "options": [
+        "لأنه فضاء لوني متسق إدراكيًا يتوافق مع الرؤية البشرية",
+        "لأنه أرخص",
+        "لأنه أسرع في التصيير",
+        "لأنه متوافق مع المتصفحات القديمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يستخدم Tailwind ألوان OKLCH للوحته الافتراضية — فضاء لوني متسق إدراكيًا يتوافق مع الرؤية البشرية.»"
+    }
+  ]
+}
