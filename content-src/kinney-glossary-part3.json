@@ -59,14 +59,34 @@
       "firstPage": "react-performance--react-server-components-rsc"
     },
     {
+      "en": "Service Worker",
+      "ar": "عامل الخدمة",
+      "firstPage": "react-performance--service-worker-strategies"
+    },
+    {
+      "en": "Speculation Rules",
+      "ar": "قواعد التخمين",
+      "firstPage": "react-performance--speculation-rules-bfcache"
+    },
+    {
       "en": "VAE",
       "ar": "المُرمِّز التلقائي التغايري",
       "firstPage": "python-ai--image-generation"
     },
     {
+      "en": "View Transitions",
+      "ar": "انتقالات العرض",
+      "firstPage": "react-performance--view-transitions-api"
+    },
+    {
       "en": "Web Animations API",
       "ar": "واجهة Web Animations",
       "firstPage": "react-performance--animation-performance-advanced"
+    },
+    {
+      "en": "WebAssembly",
+      "ar": "WebAssembly",
+      "firstPage": "react-performance--webassembly-integration"
     },
     {
       "en": "YAGNI",
@@ -167,6 +187,16 @@
       "en": "autoregressive generation",
       "ar": "التوليد الانحداري التلقائي",
       "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "back/forward cache",
+      "ar": "ذاكرة الرجوع والتقدم",
+      "firstPage": "react-performance--speculation-rules-bfcache"
+    },
+    {
+      "en": "background sync",
+      "ar": "المزامنة في الخلفية",
+      "firstPage": "react-performance--service-worker-strategies"
     },
     {
       "en": "backpressure",
@@ -749,6 +779,11 @@
       "firstPage": "python-ai--attention-mechanism"
     },
     {
+      "en": "double loading",
+      "ar": "التحميل المزدوج",
+      "firstPage": "react-performance--resource-preloading-apis"
+    },
+    {
       "en": "downsampling path",
       "ar": "مسار لتقليل الدقة",
       "firstPage": "python-ai--image-generation"
@@ -1209,6 +1244,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "layout shift",
+      "ar": "اهتزاز التخطيط",
+      "firstPage": "react-performance--uselayouteffect-performance"
+    },
+    {
       "en": "layout thrashing",
       "ar": "إرباك التخطيط",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
@@ -1559,6 +1599,11 @@
       "firstPage": "python-ai--image-generation"
     },
     {
+      "en": "overscan",
+      "ar": "عدد التجاوز",
+      "firstPage": "react-performance--windowing-and-virtualization"
+    },
+    {
       "en": "padding",
       "ar": "الحشو",
       "firstPage": "python-ai--tokenization"
@@ -1644,6 +1689,11 @@
       "firstPage": "python-ai--image-generation"
     },
     {
+      "en": "plugin ecosystem",
+      "ar": "منظومة الإضافات",
+      "firstPage": "react-performance--swc-speedy-web-compiler"
+    },
+    {
       "en": "position",
       "ar": "الموضع",
       "firstPage": "react-performance--understanding-reconciliation-react-19"
@@ -1677,6 +1727,16 @@
       "en": "precision",
       "ar": "الإحكام",
       "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "preinit",
+      "ar": "التهيئة المسبقة",
+      "firstPage": "react-performance--resource-preloading-apis"
+    },
+    {
+      "en": "preload",
+      "ar": "التحميل المسبق",
+      "firstPage": "react-performance--resource-preloading-apis"
     },
     {
       "en": "prerendering",
@@ -1777,6 +1837,11 @@
       "en": "provider",
       "ar": "مزوّد",
       "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "push notifications",
+      "ar": "إشعارات الدفع",
+      "firstPage": "react-performance--service-worker-strategies"
     },
     {
       "en": "q/K/V projections",
@@ -2069,6 +2134,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "shared elements",
+      "ar": "العناصر المشتركة",
+      "firstPage": "react-performance--view-transitions-api"
+    },
+    {
       "en": "sharing the same data",
       "ar": "مشاركة البيانات نفسها",
       "firstPage": "react-performance--lifting-state-intelligently"
@@ -2207,6 +2277,11 @@
       "en": "stop token",
       "ar": "رمز إيقاف",
       "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "streaming",
+      "ar": "التدفق",
+      "firstPage": "react-performance--streaming-ssr-optimization"
     },
     {
       "en": "streaming SSR",
@@ -2414,6 +2489,11 @@
       "firstPage": "python-ai--dreambooth"
     },
     {
+      "en": "transferables",
+      "ar": "الكائنات القابلة للنقل",
+      "firstPage": "react-performance--web-workers-with-react"
+    },
+    {
       "en": "transformation",
       "ar": "تحويل",
       "firstPage": "react-performance--derived-vs-stored-state"
@@ -2614,6 +2694,11 @@
       "firstPage": "react-performance--lifting-state-intelligently"
     },
     {
+      "en": "windowing",
+      "ar": "التصيير النوافذي",
+      "firstPage": "react-performance--windowing-and-virtualization"
+    },
+    {
       "en": "word embedding",
       "ar": "تضمين كلمة",
       "firstPage": "python-ai--attention-mechanism"
@@ -2627,6 +2712,11 @@
       "en": "worker",
       "ar": "العامل",
       "firstPage": "react-performance--offscreen-canvas-webgl"
+    },
+    {
+      "en": "worker pool",
+      "ar": "مجموعة العمّال",
+      "firstPage": "react-performance--web-workers-with-react"
     },
     {
       "en": "wrong max length",

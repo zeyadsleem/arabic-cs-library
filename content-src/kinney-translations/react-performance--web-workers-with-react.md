@@ -6,7 +6,7 @@ title: "عمّال الويب (Web Workers) مع React"
 
 تتيح لك Web Workers تشغيل JavaScript في خيوط خلفية، بالتوازي مع خيط تنفيذك الرئيسي. يعني هذا أن حساباتك المكلفة يمكن أن تعمل دون حجب تفاعلات المستخدم، فتبقى تطبيقات React سريعة الاستجابة حتى أثناء المعالجة الثقيلة. لكن دمج العمّال مع نموذج مكوّنات React يتطلب تعاملًا دقيقًا مع مزامنة الحالة وإدارة دورة الحياة وكتابة أنواع TypeScript. يوضح لك هذا الدليل كيف تفعل ذلك على نحو صحيح تمامًا.
 
-## فهم Web Workers في المتصفح
+## Web Workers in the browser (فهم العمّال)
 
 قبل الغوص في تكامل React، افهم ما يستطيع العمّال فعله وما لا يستطيعون:
 
@@ -42,11 +42,11 @@ interface WorkerCapabilities {
 }
 ```
 
-## إعداد Web Worker أساسي مع React
+## A basic Worker setup with React (الإعداد الأساسي)
 
 لنبدأ بتكامل بسيط مع Worker:
 
-### إنشاء Worker بـ TypeScript
+### A Worker in TypeScript (إنشاء عامل بـ TypeScript)
 
 ```typescript
 // worker/calculator.worker.ts
@@ -174,7 +174,7 @@ ctx.addEventListener('message', async (event: MessageEvent<WorkerMessage>) => {
 ctx.postMessage({ type: 'READY' });
 ```
 
-### خُطّاف React لإدارة Worker
+### A React hook for the Worker (خُطّاف مخصّص)
 
 ```typescript
 // hooks/useWebWorker.ts
@@ -304,7 +304,7 @@ export function useWebWorker<T = any>(workerPath: string, options: UseWebWorkerO
 }
 ```
 
-### استخدام Worker في مكوّن
+### Using the Worker (استخدام العامل في مكوّن)
 
 ```typescript
 // components/PrimeCalculator.tsx
@@ -371,9 +371,9 @@ function PrimeCalculator() {
 }
 ```
 
-## أنماط متقدمة للعمّال
+## Advanced worker patterns (أنماط متقدمة)
 
-### مجموعة عمّال للمعالجة المتوازية
+### A worker pool (مجموعة عمّال متوازية)
 
 ```typescript
 // utils/workerPool.ts
@@ -525,7 +525,7 @@ export function useWorkerPool<T = any>(workerPath: string, poolSize?: number) {
 }
 ```
 
-### كائنات قابلة للنقل للبيانات الكبيرة
+### Transferables for big data (كائنات قابلة للنقل)
 
 ```typescript
 // utils/transferableWorker.ts
@@ -661,7 +661,7 @@ export function useTransferableWorker(workerPath: string) {
 }
 ```
 
-### SharedArrayBuffer للتواصل في الزمن الحقيقي
+### SharedArrayBuffer (التواصل في الزمن الحقيقي)
 
 ```typescript
 // utils/sharedWorker.ts
@@ -747,9 +747,9 @@ function processSharedData() {
 }
 ```
 
-## حالات استخدام واقعية
+## Real use cases (حالات استخدام)
 
-### الحالة 1: معالجة تصور البيانات
+### Case 1: data visualization work (تصوّر البيانات)
 
 ```typescript
 // components/DataVisualizer.tsx
@@ -802,7 +802,7 @@ function DataVisualizer({ rawData }: { rawData: number[][] }) {
 }
 ```
 
-### الحالة 2: بحث في الزمن الحقيقي باستخدام Worker
+### Case 2: live search (بحث في الزمن الحقيقي)
 
 ```typescript
 // components/WorkerSearch.tsx
@@ -881,7 +881,7 @@ function WorkerSearch({ dataset }: { dataset: Item[] }) {
 }
 ```
 
-### الحالة 3: مزامنة وتخزين مؤقت في الخلفية
+### Case 3: background sync (مزامنة في الخلفية)
 
 ```typescript
 // utils/syncWorker.ts
@@ -1027,7 +1027,7 @@ export function useBackgroundSync() {
 }
 ```
 
-## مراقبة الأداء والتنقيح
+## Monitoring and debugging (المراقبة والتنقيح)
 
 ```typescript
 // utils/workerPerformance.ts
@@ -1133,7 +1133,7 @@ function WorkerDebugPanel() {
 }
 ```
 
-## أفضل الممارسات والمزالق
+## Best practices and pitfalls (المزالق)
 
 ```typescript
 // Common patterns and anti-patterns
@@ -1187,7 +1187,7 @@ useEffect(() => {
 }, []);
 ```
 
-## الختام
+## Closing (الختام)
 
 Web Workers هي مخرجك من قيود JavaScript أحادية الخيط. فهي تتيح لك تشغيل حسابات مكلفة دون تجميد واجهتك، ومعالجة البيانات على نحو متوازٍ على الأجهزة متعددة النوى، وبناء تطبيقات React سريعة الاستجابة حقًا حتى تحت الحمل الثقيل.
 
