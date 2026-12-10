@@ -352,6 +352,12 @@
       "firstSection": "26.6"
     },
     {
+      "en": "cylinder group",
+      "ar": "مجموعة الأسطوانة",
+      "firstPage": "file-ffs--index",
+      "firstSection": "41.3"
+    },
+    {
       "en": "data",
       "ar": "البيانات",
       "firstPage": "intro--index",
@@ -508,6 +514,12 @@
       "firstSection": "7.2"
     },
     {
+      "en": "fast file system (FFS)",
+      "ar": "نظام الملفات السريع",
+      "firstPage": "file-ffs--index",
+      "firstSection": "41"
+    },
+    {
       "en": "fault tolerance",
       "ar": "تحمّل الأعطال",
       "firstPage": "file-raid--index",
@@ -538,6 +550,12 @@
       "firstSection": "4.3"
     },
     {
+      "en": "file locality",
+      "ar": "محلّية الملفات",
+      "firstPage": "file-ffs--index",
+      "firstSection": "41.5"
+    },
+    {
       "en": "file system",
       "ar": "نظام الملفات",
       "firstPage": "intro--index",
@@ -560,6 +578,12 @@
       "ar": "الملاءمة الأولى",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.3"
+    },
+    {
+      "en": "fragmentation",
+      "ar": "التجزئة",
+      "firstPage": "file-ffs--index",
+      "firstSection": "41.1"
     },
     {
       "en": "frame pointer",
