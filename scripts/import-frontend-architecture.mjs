@@ -66,6 +66,9 @@ for(const lesson of lessons){
   pre.removeAttribute('style');pre.removeAttribute('class');
  }
  let body=dom.toString().replace(/<p>\[(\d\d:\d\d)\]/g,'<p><bdi dir="ltr">[$1]</bdi>');
+ // Arabic punctuation takes no space before it, but a code element followed by a
+ // period inherits one from the English source ("<code>constraints</code> branch.").
+ body=body.replace(/ ([.,،؛:])/g,'$1');
  const legendRows={
  'exercise-5-component-breakdown':[
   ['Shared','مشترك بين الوحدات'],['Screens','الشاشات'],['Features','الميزات'],['Components','المكونات'],['Header','الترويسة'],['RestaurantFilters','مرشّحات المطاعم'],['RestaurantCategoryCarousel','عارض فئات المطاعم'],['RestaurantAttributeFilter','مرشّح خصائص المطعم'],['FeaturedOffersCarousel','عارض العروض المميّزة'],['FeaturedOfferCard','بطاقة عرض مميّز'],['RestaurantCarousel','عارض المطاعم'],['RestaurantCard','بطاقة مطعم'],['Carousel','العارض الدوّار']
