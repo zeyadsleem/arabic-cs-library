@@ -210,6 +210,7 @@ def main(argv=None):
             "poster": qc.gate_poster(poster_path),
             "captions": qc.gate_captions(caps.qc_cues(cue_list, total)),
         },
+        "font_notes": qc.gate_fonts(probes),
         "skipped": [] if has_audio else ["audio gates (no narration clips supplied)"],
         "captions": {"vtt": vtt_path, "srt": srt_path, "cues": len(cue_list)},
         "poster_frame": poster_path,
@@ -229,6 +230,9 @@ def main(argv=None):
         print(f"  {gate}: {'pass' if not problems else 'FAIL'}")
         for problem in problems:
             print("    -", problem)
+    if report["font_notes"]:
+        print(f"  fonts: {len(report['font_notes'])} reported not loaded "
+              f"(not a failure; look at the frames)")
     if report["skipped"]:
         print("  skipped:", ", ".join(report["skipped"]))
     return 0 if (not failures or args.allow_fail) else 1

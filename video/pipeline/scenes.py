@@ -72,6 +72,7 @@ def _eyebrow_px(text: str, title_px: int) -> int:
 ARABIC = re.compile(r"[\u0600-\u06FF]")
 LATIN = re.compile(r"[A-Za-z]")
 SECTION_KICKER = re.compile(r"^القسم\s+([0-9][0-9.]*)\s*·\s*الفصل\s+(\S+)$")
+BARE_SECTION = re.compile(r"^القسم\s+([0-9][0-9.]*)$")
 
 
 def _bilingual(ar, en, field, scene_id):
@@ -111,6 +112,10 @@ def kicker_html(scene: dict) -> str:
             section = m.group(1)
             chapter = section.split(".")[0]
             en = f"Section {section} · Chapter {chapter}"
+        else:
+            m = BARE_SECTION.match(ar)
+            if m:
+                en = f"Section {m.group(1)}"
     return _bilingual(ar, en, "kicker", scene.get("id", "?"))
 
 

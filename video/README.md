@@ -160,9 +160,13 @@ not a missing font (video/fonts.css declares 8 faces for Reem Kufi and 12 for
 IBM Plex Sans Arabic), and not the text sample passed to `document.fonts.check`
 (Latin, Arabic and no sample all give the same answer).
 
-What it means in practice: the overflow half of the gate is sound and has been
-verified both ways (clean card reports zero, deliberately oversized card is
-caught). The font half may report a false failure when a page is probed outside
-a build, so a font complaint in that situation is unproven rather than a defect.
-Never delete the check for a font that is present in fonts.css; investigate the
-probe instead.
+The honest summary: the font probe does not work outside a build, and the visual
+check does. A font result is therefore reported as a line in the gate output and
+in qc.json (`font_notes`), never as a failure, and every section whose font map
+comes back False gets that line in the message that accompanies the render, so
+someone looks at the frames before the video goes near the site. The overflow
+half of `gate_render` stays enforced: it has been verified both ways, a clean
+card reports zero and a deliberately oversized card is caught. A card that was
+never checked at all still fails, because that is a different thing from a check
+that cannot tell. Never delete the check for a font that is present in
+fonts.css; investigate the probe instead.
