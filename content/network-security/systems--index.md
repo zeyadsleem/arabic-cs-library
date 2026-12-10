@@ -1,5 +1,5 @@
 ---
-title: "أمن الشبكات من منظور الأنظمة"
+title: "Chapter 7. Subsystem Security (أمن الشبكات من منظور الأنظمة)"
 lang: ar
 source: https://security.systemsapproach.org/systems.html
 ---

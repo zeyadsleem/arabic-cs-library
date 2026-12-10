@@ -16,6 +16,12 @@
 #
 # The script stops before committing on purpose: read the staged list, commit
 # it with your own message, then push.
+#
+# The last check gates the push on the staged pages only: a Latin fragment
+# welded to Arabic letters (no space between them) fails, because that is the
+# shape a terminology pass leaves behind when it edits inside an Arabic
+# sentence. Scoping to staged pages means a course's backlog cannot block
+# another course's push.
 
 set -euo pipefail
 
@@ -54,10 +60,15 @@ if [ -n "$touched" ]; then
   failed=0
   for course in $touched; do
     [ -d "$tmp/content/$course" ] || continue
-    node "$PWD/scripts/check-headings.mjs" --root "$tmp" "$course" \
-      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/base.txt"
-    node "$PWD/scripts/check-headings.mjs" "$course" \
-      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/now.txt"
+    # check-headings exits non-zero while a course still has violations, which is
+    # the normal case for a course that starts with debt, and the whole point of
+    # this comparison. Only the violation lists matter here, so the exit status
+    # must not end the script: under `set -e` with `pipefail` it did, and the
+    # comparison and the validity checks after it never ran.
+    node "$PWD/scripts/check-headings.mjs" --root "$tmp" "$course" 2>/dev/null \
+      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/base.txt" || true
+    node "$PWD/scripts/check-headings.mjs" "$course" 2>/dev/null \
+      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/now.txt" || true
     worse="$(comm -13 "$tmp/base.txt" "$tmp/now.txt")"
     if [ -n "$worse" ]; then
       echo
@@ -109,6 +120,13 @@ done
 echo
 echo "==> still modified but not staged (yours to judge):"
 git diff --name-status
+
+echo
+echo "==> foreign-token gate: the shapes it must see and the ones it must leave alone"
+node scripts/check-foreign-tokens.mjs --self-test
+
+echo "==> foreign tokens on the staged pages (a welded fragment fails the push)"
+node scripts/check-foreign-tokens.mjs --staged
 
 cat <<'MSG'
 

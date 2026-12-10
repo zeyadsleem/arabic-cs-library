@@ -1,5 +1,5 @@
 ---
-title: "التشفير في الشبكات"
+title: "Chapter 3. Cryptographic Primitives (التشفير في الشبكات)"
 lang: ar
 source: https://security.systemsapproach.org/crypto.html
 ---

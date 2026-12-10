@@ -1,5 +1,5 @@
 ---
-title: "جدران الحماية"
+title: "Chapter 9. Firewalls (جدران الحماية)"
 lang: ar
 source: https://security.systemsapproach.org/firewall.html
 ---
