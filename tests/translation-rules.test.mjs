@@ -190,3 +190,88 @@ Short intro.
   );
   assert.deepEqual(problems, []);
 });
+
+test('an English heading under Arabic prose is rejected', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+## Removing keys and values from a dictionary
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.ok(
+    problems.some((p) => p.includes('heading(s) still in English')),
+    `expected the English heading to be reported, got ${JSON.stringify(problems)}`
+  );
+});
+
+test('an all-headings page with no Arabic at all is rejected', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# Page title
+
+## First section
+
+## Second section
+`)
+  );
+  assert.ok(
+    problems.some((p) => p.includes('no Arabic letters')),
+    `expected the untranslated body to be reported, got ${JSON.stringify(problems)}`
+  );
+});
+
+/** A paragraph that sits under the ratio floor while carrying enough prose for
+ * the ratio to be judged at all: Arabic sentences loaded with English terms. */
+const EXCEPTION_UNIT =
+  'يستخدم الفريق ci runner و build pipeline و deploy step و release gate و rollback plan في كل خطوة من خطوات النشر.';
+
+const withConsole = (run) => {
+  const lines = [];
+  const original = console.log;
+  console.log = (line) => lines.push(String(line));
+  try {
+    return { problems: run(), lines };
+  } finally {
+    console.log = original;
+  }
+};
+
+test('the ratio exception is applied and printed for its page', () => {
+  const body = `# عنوان الصفحة\n\n${Array.from({ length: 14 }, () => EXCEPTION_UNIT).join(' ')}\n`;
+  const { problems, lines } = withConsole(() =>
+    validatePageTranslation('testing--task-list-example', SOURCE, translation(body))
+  );
+  assert.ok(
+    !problems.some((p) => p.includes('Arabic letters outside code')),
+    `the exception should absorb the ratio, got ${JSON.stringify(problems)}`
+  );
+  assert.ok(
+    lines.some((line) => line.includes('exception on file')),
+    `the exception must be printed, got ${JSON.stringify(lines)}`
+  );
+});
+
+test('a stale exception is reported when the page clears the ratio on its own', () => {
+  const arabic = Array.from(
+    { length: 14 },
+    () =>
+      'تشرح هذه الفقرة الفكرة بكلمات عربية خالصة تكفي لتجاوز حد الكلمات الذي يقاس عنده نسبة الحروف العربية في الصفحة.'
+  ).join(' ');
+  const { lines } = withConsole(() =>
+    validatePageTranslation('testing--task-list-example', SOURCE, translation(`# عنوان الصفحة\n\n${arabic}\n`))
+  );
+  assert.ok(
+    lines.some((line) => line.includes('stale')),
+    `a stale exception must be reported, got ${JSON.stringify(lines)}`
+  );
+});

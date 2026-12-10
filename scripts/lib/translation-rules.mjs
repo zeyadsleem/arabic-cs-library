@@ -176,6 +176,46 @@ export const untranslatedLines = (markdown) => {
   return found;
 };
 
+/** Headings that are still English: a Latin run, and almost no Arabic.
+ *
+ * A heading is where a half-converted page shows first, and the prose rules
+ * cannot see it: `untranslatedLines` and `longestLatinRun` skip heading lines by
+ * design, so without this rule a page of English headings over Arabic prose
+ * passes every check. Headings are short, so they clear the prose word
+ * threshold by accident — `## Removing keys and values from a dictionary` is
+ * five words — hence the lower `UNTRANSLATED_HEADING_MINIMUM_WORDS`.
+ *
+ * A short English heading is not flagged here: the house style keeps brand and
+ * tool names in English (`## SSH`), and a heading that carries no Latin at all
+ * is `check-headings`' `no-latin` defect, not this one.
+ *
+ * @param {string} markdown @returns {string[]}
+ */
+export const headingProblems = (markdown) => {
+  const found = [];
+  for (const line of withoutDestinations(markdown).split('\n')) {
+    if (!HEADING_LINE.test(line)) continue;
+    const latin = (line.match(/[A-Za-z]/g) || []).length;
+    if (!latin) continue;
+    // Any Arabic at all clears the heading: the house style puts brand and tool
+    // names in English inside the bilingual heading, and
+    // `## Setting Up TypeScript with React Testing Library (إعداد …)` is
+    // correctly translated with most of its letters Latin.
+    if (/[\u0621-\u064A]/.test(line)) continue;
+    // A heading that is only a name is house style, not untranslated prose:
+    // `### Jest`, `#### JSDOM`, `## jscodeshift`, `## map`. An English heading
+    // carries ordinary lowercase words, so two of those are what this rule looks
+    // for. One is not enough: `## jscodeshift` and `## map` are single names.
+    const prose = line
+      .replace(/`[^`]*`/g, ' ')
+      .split(/\s+/)
+      .filter((token) => /^[a-z][a-z'’-]{2,}$/.test(token));
+    if (prose.length < 2) continue;
+    found.push(line.trim());
+  }
+  return found;
+};
+
 /** Longest run of consecutive Latin words on a single line, code and link
  * destinations excluded. Arabic lines carry a term or two at most; untranslated
  * prose runs far longer.
@@ -355,6 +395,14 @@ export const validatePageTranslation = (key, source, translation) => {
     problems.push(`${key}: empty body`);
     return problems;
   }
+  // A page can be nothing but headings. The ratio is exempt below
+  // SHORT_PAGE_PROSE_WORDS, the line rules see no prose, and coverage has no
+  // words to compare, so a page carrying no Arabic letter anywhere would pass
+  // every other rule. That is the shape of an untranslated page, not a short one.
+  if (!ARABIC_LETTER.test(translation.body)) {
+    problems.push(`${key}: the body carries no Arabic letters — nothing on the page was translated`);
+    return problems;
+  }
   const leaked = leakedText(translation.body);
   if (leaked.length) {
     problems.push(`${key}: leaked non-page text: ${JSON.stringify(leaked[0])}`);
@@ -409,6 +457,14 @@ export const validatePageTranslation = (key, source, translation) => {
     problems.push(
       `${key}: ${untranslated.length} line(s) still in English, first: ${JSON.stringify(
         untranslated[0].slice(0, 90)
+      )}`
+    );
+  }
+  const headings = headingProblems(translation.body);
+  if (headings.length) {
+    problems.push(
+      `${key}: ${headings.length} heading(s) still in English, first: ${JSON.stringify(
+        headings[0].slice(0, 90)
       )}`
     );
   }
