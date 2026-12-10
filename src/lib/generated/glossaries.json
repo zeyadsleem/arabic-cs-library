@@ -1,638 +1,1527 @@
 {
-  "sicp": {
-    "course": "sicp",
-    "source": "Structure and Interpretation of Computer Programs",
+  "ostep": {
+    "course": "ostep",
+    "source": "Operating Systems: Three Easy Pieces",
     "updated": "2026-12-10",
     "terms": [
       {
-        "en": "Ackermann function",
-        "ar": "دالّة Ackermann",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "abstraction",
+        "ar": "تجريدًا",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
       },
       {
-        "en": "applicative-order evaluation",
-        "ar": "التقييم بالترتيب التطبيقيّ",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.5"
+        "en": "abstractions",
+        "ar": "التجريدات",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
       },
       {
-        "en": "argument",
-        "ar": "وسيطه",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "address",
+        "ar": "عنوان",
+        "firstPage": "intro--index",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "address space",
+        "ar": "فضاء عناوينها",
+        "firstPage": "intro--index",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "address spaces",
+        "ar": "فضاء عناوين",
+        "firstPage": "intro--index",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "address translation",
+        "ar": "ترجمة العناوين",
+        "firstPage": "vm-mechanism--index",
+        "firstSection": "15"
+      },
+      {
+        "en": "address-space identifier (ASID)",
+        "ar": "معرّف فضاء العناوين",
+        "firstPage": "vm-tlbs--index",
+        "firstSection": "19.5"
+      },
+      {
+        "en": "algorithm",
+        "ar": "الخوارزمية",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.3"
+      },
+      {
+        "en": "algorithms",
+        "ar": "خوارزميات",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4"
+      },
+      {
+        "en": "amortization",
+        "ar": "الإطفاء",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.7"
+      },
+      {
+        "en": "applications",
+        "ar": "التطبيقات",
+        "firstPage": "intro--index",
+        "firstSection": "2"
       },
       {
         "en": "arguments",
-        "ar": "المعطيات",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "ar": "الوسائط",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.3"
       },
       {
-        "en": "block structure",
-        "ar": "البنية الكتليّة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "en": "asides",
+        "ar": "استطرادات",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
       },
       {
-        "en": "broken heart",
-        "ar": "القلب المكسور",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "en": "automatic memory",
+        "ar": "الذاكرة التلقائية",
+        "firstPage": "vm-api--index",
+        "firstSection": "14.1"
       },
       {
-        "en": "bugs",
-        "ar": "العلل",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "B-trees",
+        "ar": "أشجار B",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
       },
       {
-        "en": "case analysis",
-        "ar": "تحليل الحالات",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.6"
+        "en": "base and bounds",
+        "ar": "القاعدة والحدود",
+        "firstPage": "vm-mechanism--index",
+        "firstSection": "15.3"
       },
       {
-        "en": "clauses",
-        "ar": "بنودًا",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.6"
+        "en": "base register",
+        "ar": "سجل القاعدة",
+        "firstPage": "vm-mechanism--index",
+        "firstSection": "15.3"
       },
       {
-        "en": "code",
-        "ar": "شيفرة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.6"
+        "en": "base/bounds",
+        "ar": "القاعدة/الحدود",
+        "firstPage": "dialogue-vm--index",
+        "firstSection": "12"
       },
       {
-        "en": "combinations",
-        "ar": "التركيبات",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "en": "batch processing",
+        "ar": "المعالجة بالدفعات",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
       },
       {
-        "en": "compacting",
-        "ar": "ضاغط",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "en": "Belady’s anomaly",
+        "ar": "مفارقة بيلادي",
+        "firstPage": "vm-beyondphys-policy--index",
+        "firstSection": "22.3"
       },
       {
-        "en": "compound procedure",
-        "ar": "إجراءٌ مركّب",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.4"
+        "en": "best fit",
+        "ar": "الملاءمة الأفضل",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.3"
       },
       {
-        "en": "compound procedures",
-        "ar": "إجراءات مركّبة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2"
+        "en": "blocked",
+        "ar": "محجوبة",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.4"
       },
       {
-        "en": "computational process",
-        "ar": "العمليّة الحسابيّة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "bounds register",
+        "ar": "سجل الحدود",
+        "firstPage": "vm-mechanism--index",
+        "firstSection": "15.3"
+      },
+      {
+        "en": "buddy allocation",
+        "ar": "التخصيص الرفيقي",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.4"
+      },
+      {
+        "en": "buffer",
+        "ar": "مخزن مؤقّت",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "5.6"
+      },
+      {
+        "en": "cache affinity",
+        "ar": "ألفة الذاكرة المخبئية",
+        "firstPage": "cpu-sched-multi--index",
+        "firstSection": "10.3"
+      },
+      {
+        "en": "cache coherence",
+        "ar": "تماسك الذاكرة المخبئية",
+        "firstPage": "cpu-sched-multi--index",
+        "firstSection": "10.1"
+      },
+      {
+        "en": "child",
+        "ar": "الابن",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.1"
+      },
+      {
+        "en": "coalescing",
+        "ar": "الالتئام",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.2"
+      },
+      {
+        "en": "coarse-grained",
+        "ar": "خشن",
+        "firstPage": "vm-segmentation--index",
+        "firstSection": "16.5"
+      },
+      {
+        "en": "completely fair scheduler (CFS)",
+        "ar": "المجدول العادل تمامًا",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9.7"
+      },
+      {
+        "en": "computer architecture",
+        "ar": "معمارية الحواسيب",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "concurrency",
+        "ar": "التزامن",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "context switch",
+        "ar": "تبديل السياق",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.3"
+      },
+      {
+        "en": "context switches",
+        "ar": "تبديلات السياق",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "convoy effect",
+        "ar": "أثر الرتل",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.3"
+      },
+      {
+        "en": "copy-on-write",
+        "ar": "النسخ عند الكتابة",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
       },
       {
         "en": "counter",
-        "ar": "عدّاد",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "ar": "عدّادًا",
+        "firstPage": "intro--index",
+        "firstSection": "2.3"
       },
       {
-        "en": "cube roots",
-        "ar": "الجذور التكعيبيّة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.7"
+        "en": "CPU",
+        "ar": "المعالج",
+        "firstPage": "intro--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "CPU counters",
+        "ar": "عدّادات المعالج",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.6"
+      },
+      {
+        "en": "CPU scheduler",
+        "ar": "مجدول المعالج",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.1"
+      },
+      {
+        "en": "CPU virtualization",
+        "ar": "افتراضية المعالج",
+        "firstPage": "intro--index",
+        "firstSection": "2.1"
       },
       {
         "en": "data",
         "ar": "البيانات",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "firstPage": "intro--index",
+        "firstSection": "2.2"
       },
       {
-        "en": "debug",
-        "ar": "يُصحّحون",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "data structures",
+        "ar": "بناه البيانية",
+        "firstPage": "intro--index",
+        "firstSection": "2.2"
       },
       {
-        "en": "declarative knowledge",
-        "ar": "المعرفة الإعلانيّة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.7"
+        "en": "device driver",
+        "ar": "سائق جهاز",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
       },
       {
-        "en": "deferred operations",
-        "ar": "العمليّات المؤجَّلة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "direct execution",
+        "ar": "التنفيذ المباشر",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.1"
       },
       {
-        "en": "definition",
-        "ar": "تعريف",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "dirty bit",
+        "ar": "بت الاتّساخ",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.3"
       },
       {
-        "en": "degenerate cases",
-        "ar": "الحالات المنحطّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.2"
+        "en": "disk",
+        "ar": "القرص",
+        "firstPage": "intro--index",
+        "firstSection": "2"
       },
       {
-        "en": "divisor",
-        "ar": "قاسم",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.6"
+        "en": "disks",
+        "ar": "الأقراص",
+        "firstPage": "dialogue-threeeasy--index",
+        "firstSection": "chapter 1 dialogue"
       },
       {
-        "en": "elements of programming",
-        "ar": "عناصر البرمجة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2"
+        "en": "distributed system",
+        "ar": "نظام موزّع",
+        "firstPage": "dialogue-threeeasy--index",
+        "firstSection": "chapter 1 dialogue"
       },
       {
-        "en": "environment",
-        "ar": "البيئة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.2"
+        "en": "dynamic relocation",
+        "ar": "إعادة التوطين الديناميكي",
+        "firstPage": "vm-mechanism--index",
+        "firstSection": "15.3"
       },
       {
-        "en": "Euclid's algorithm",
-        "ar": "خوارزميّة إقليدس",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.5"
+        "en": "eagerly",
+        "ar": "بتلهّف",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.3"
       },
       {
-        "en": "evaluating",
-        "ar": "تقييمه",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "en": "entry point",
+        "ar": "نقطة الدخول",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.3"
       },
       {
-        "en": "evaluation",
-        "ar": "تقييم",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "exception",
+        "ar": "الاستثناء",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.2"
       },
       {
-        "en": "expression",
-        "ar": "تعبيرًا",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "en": "executable",
+        "ar": "صيغة تنفيذية",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.3"
       },
       {
-        "en": "factorial function",
-        "ar": "دالّة العاملي",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "exit status",
+        "ar": "رمز عودة",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.1"
       },
       {
-        "en": "factors",
-        "ar": "عوامل",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.5"
+        "en": "external fragmentation",
+        "ar": "التجزئة الخارجية",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17"
       },
       {
-        "en": "Fermat's Little Theorem",
-        "ar": "المبرهنة الصغرى لفيرما",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.6"
+        "en": "fairness",
+        "ar": "العدالة",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.2"
+      },
+      {
+        "en": "FIFO",
+        "ar": "الوارد أولًا يخرج أولًا",
+        "firstPage": "vm-beyondphys-policy--index",
+        "firstSection": "22.3"
+      },
+      {
+        "en": "file descriptors",
+        "ar": "واصفات ملفات",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "file system",
+        "ar": "نظام الملفات",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
+      },
+      {
+        "en": "file systems",
+        "ar": "نظم الملفات",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
+      },
+      {
+        "en": "fine-grained",
+        "ar": "ناعم",
+        "firstPage": "vm-segmentation--index",
+        "firstSection": "16.5"
+      },
+      {
+        "en": "first fit",
+        "ar": "الملاءمة الأولى",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.3"
+      },
+      {
+        "en": "frame pointer",
+        "ar": "إطار التنشيط",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
       },
       {
         "en": "free list",
-        "ar": "قائمةٍ حرّة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "ar": "القائمة الحرة",
+        "firstPage": "vm-mechanism--index",
+        "firstSection": "15.4"
       },
       {
-        "en": "glitches",
-        "ar": "الخلل",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "free-space management",
+        "ar": "إدارة المساحة الحرة",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17"
       },
       {
-        "en": "global environment",
-        "ar": "البيئة العامّة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.2"
+        "en": "function arguments",
+        "ar": "وسائط الدوال",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
       },
       {
-        "en": "greatest common divisor",
-        "ar": "القاسم المشترك الأكبر، GCD",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.5"
+        "en": "Gantt chart",
+        "ar": "مخطّط جانت",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.5"
       },
       {
-        "en": "hierarchically structured data",
-        "ar": "بياناتٍ مهيكلةٍ هرميًّا",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.2"
+        "en": "hard disk",
+        "ar": "القرص الصلب",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
       },
       {
-        "en": "imperative knowledge",
-        "ar": "المعرفة الأمرة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.7"
+        "en": "hardware",
+        "ar": "العتاد",
+        "firstPage": "intro--index",
+        "firstSection": "2.1"
       },
       {
-        "en": "input",
-        "ar": "مدخلًا",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.2"
+        "en": "header",
+        "ar": "ترويسة",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.2"
       },
       {
-        "en": "inputs",
-        "ar": "مدخلَي",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.5"
+        "en": "heap",
+        "ar": "كومة",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.3"
       },
       {
-        "en": "interpreter",
-        "ar": "المفسّر",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "I/O",
+        "ar": "إدخال وإخراج",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
       },
       {
-        "en": "iterative process",
-        "ar": "عمليّة تكرارية",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "instruction pointer",
+        "ar": "مؤشّر التعليمات",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
       },
       {
-        "en": "lexical scoping",
-        "ar": "النطاق المعجميّ",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "en": "instructions",
+        "ar": "تعليمات",
+        "firstPage": "intro--index",
+        "firstSection": "2"
       },
       {
-        "en": "linear iteration",
-        "ar": "تكرار خطّيّ",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.2"
+        "en": "interludes",
+        "ar": "الاستراحات",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5"
       },
       {
-        "en": "linear iterative process",
-        "ar": "عمليّة تكرارية خطّيّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "internal fragmentation",
+        "ar": "التجزئة الداخلية",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.1"
       },
       {
-        "en": "linear recursive process",
-        "ar": "عمليّة تعاوديّة خطّيّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "interrupt",
+        "ar": "مقاطعة",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.3"
       },
       {
-        "en": "mark-sweep",
-        "ar": "الكي والمسح",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "en": "interrupt handler",
+        "ar": "معالج المقاطعة",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.3"
       },
       {
-        "en": "means of abstraction",
-        "ar": "وسائل التجريد",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "interrupts",
+        "ar": "المقاطعات",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
       },
       {
-        "en": "means of combination",
-        "ar": "وسائل التركيب",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "inverted page table",
+        "ar": "جدول صفحات معكوس",
+        "firstPage": "vm-smalltables--index",
+        "firstSection": "20.4"
+      },
+      {
+        "en": "isolation",
+        "ar": "العزل",
+        "firstPage": "intro--index",
+        "firstSection": "2.5"
+      },
+      {
+        "en": "journaling",
+        "ar": "السجلّات",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
+      },
+      {
+        "en": "journaling file system",
+        "ar": "نظام ملفات سجلّي",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "kernel",
+        "ar": "نواة",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "kernel mode",
+        "ar": "نمط النواة",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "kernel stack",
+        "ar": "مكدّس النواة",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.2"
+      },
+      {
+        "en": "lazily",
+        "ar": "بكسل",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "libraries",
+        "ar": "مكتبات",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "limited direct execution",
+        "ar": "التنفيذ المباشر المحدود",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "linear page table",
+        "ar": "جدول الصفحات الخطي",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.3"
+      },
+      {
+        "en": "load imbalance",
+        "ar": "اختلال الحمل",
+        "firstPage": "cpu-sched-multi--index",
+        "firstSection": "10.5"
+      },
+      {
+        "en": "loading",
+        "ar": "تحميل",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "local variables",
+        "ar": "المتغيّرات المحلية",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "lottery scheduling",
+        "ar": "الجدولة باليانصيب",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9"
+      },
+      {
+        "en": "LRU",
+        "ar": "الأقل استخدامًا مؤخرًا",
+        "firstPage": "vm-beyondphys-policy--index",
+        "firstSection": "22.5"
+      },
+      {
+        "en": "mechanisms",
+        "ar": "الآليات",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
       },
       {
         "en": "memory",
         "ar": "الذاكرة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "firstPage": "intro--index",
+        "firstSection": "2"
       },
       {
-        "en": "Miller-Rabin test",
-        "ar": "اختبار ميلر-رابين",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.6"
+        "en": "memory leak",
+        "ar": "تسرّب الذاكرة",
+        "firstPage": "vm-api--index",
+        "firstSection": "14.4"
       },
       {
-        "en": "module",
-        "ar": "وحدة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "en": "memory management unit (MMU)",
+        "ar": "وحدة إدارة الذاكرة",
+        "firstPage": "vm-mechanism--index",
+        "firstSection": "15"
       },
       {
-        "en": "nested",
-        "ar": "متداخلة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "en": "metric",
+        "ar": "المقياس",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.2"
       },
       {
-        "en": "nodes",
-        "ar": "العُقد",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.2"
+        "en": "MLFQ",
+        "ar": "قائمة الانتظار متعددة المستويات",
+        "firstPage": "cpu-sched-mlfq--index",
+        "firstSection": "8.1"
       },
       {
-        "en": "normal-order evaluation",
-        "ar": "التقييم بالترتيب الاعتياديّ",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.5"
+        "en": "multi-level feedback queue",
+        "ar": "قائمة الانتظار متعددة المستويات",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.10",
+        "note": "cpu-sched first rendered it قائمة التغذية الراجعة متعددة المستويات; the mlfq chapter wording قائمة الانتظار متعددة المستويات is settled and now appears on both pages"
       },
       {
-        "en": "operands",
-        "ar": "العوامل",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "en": "multi-level page table",
+        "ar": "جدول صفحات متعدد المستويات",
+        "firstPage": "vm-smalltables--index",
+        "firstSection": "20.3"
       },
       {
-        "en": "operator",
-        "ar": "المشغّل",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "en": "multi-level page tables",
+        "ar": "جداول الصفحات متعددة المستويات",
+        "firstPage": "dialogue-vm--index",
+        "firstSection": "12"
       },
       {
-        "en": "order of growth",
-        "ar": "رتبة النموّ",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.3"
+        "en": "multi-threaded",
+        "ar": "متعدّدة الخيوط",
+        "firstPage": "intro--index",
+        "firstSection": "2.3"
       },
       {
-        "en": "parameter",
-        "ar": "مُعاملًا",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.3"
+        "en": "multiprocessor scheduling",
+        "ar": "الجدولة على معالجات متعددة",
+        "firstPage": "cpu-sched-multi--index",
+        "firstSection": "10"
       },
       {
-        "en": "Pascal's triangle",
-        "ar": "مثلّث باسكال",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.2"
+        "en": "multiprocessors",
+        "ar": "المعالجات المتعدّدة",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.4"
       },
       {
-        "en": "predicate",
-        "ar": "مُسَيِّم",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.6"
+        "en": "multiprogramming",
+        "ar": "تعدّد البرمجة",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
       },
       {
-        "en": "prefix form",
-        "ar": "صيغةٍ سابقة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.6"
+        "en": "next fit",
+        "ar": "الملاءمة التالية",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.3"
       },
       {
-        "en": "prefix notation",
-        "ar": "الترميز البادئ",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "en": "niceness",
+        "ar": "اللطف",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9.7"
       },
       {
-        "en": "pretty-printing",
-        "ar": "الطبع الأنيق",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "en": "non-determinism",
+        "ar": "اللاحتمية",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.1"
       },
       {
-        "en": "primality",
-        "ar": "أوّليّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.6"
+        "en": "non-preemptive",
+        "ar": "غير الاستباقية",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.4"
       },
       {
-        "en": "prime numbers",
-        "ar": "الأعداد الأوّليّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.6"
+        "en": "offset",
+        "ar": "إزاحة",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.1"
       },
       {
-        "en": "primitive arithmetic operations",
-        "ar": "عمليّات حسابيّة أوّليّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2"
+        "en": "operating system",
+        "ar": "نظام التشغيل",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
       },
       {
-        "en": "primitive expressions",
-        "ar": "التعابير الأوّليّة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "operating systems",
+        "ar": "أنظمة التشغيل",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
       },
       {
-        "en": "primitive machine operations",
-        "ar": "عمليّات الآلة الأوّليّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.3"
+        "en": "optimal replacement policy",
+        "ar": "سياسة الإحلال المثلى",
+        "firstPage": "vm-beyondphys-policy--index",
+        "firstSection": "22.2"
       },
       {
-        "en": "primitive procedure",
-        "ar": "procedure الأوّليّ",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.4"
+        "en": "oracle",
+        "ar": "العرّاف",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.9"
       },
       {
-        "en": "probabilistic algorithms",
-        "ar": "الخوارزميات الاحتماليّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.6"
+        "en": "overheads",
+        "ar": "النفقات العامة",
+        "firstPage": "intro--index",
+        "firstSection": "2.5"
       },
       {
-        "en": "procedural abstraction",
-        "ar": "تجريدًا إجرائيًّا",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "en": "overlap",
+        "ar": "التداخل",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.7"
       },
       {
-        "en": "procedure definitions",
-        "ar": "تعريفات الإجراءات",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.4"
+        "en": "page",
+        "ar": "صفحة",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.1"
       },
       {
-        "en": "procedures",
-        "ar": "الإجراءات",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "page directory",
+        "ar": "دليل الصفحات",
+        "firstPage": "vm-smalltables--index",
+        "firstSection": "20.3"
+      },
+      {
+        "en": "page directory entry (PDE)",
+        "ar": "مدخل دليل الصفحات",
+        "firstPage": "vm-smalltables--index",
+        "firstSection": "20.3"
+      },
+      {
+        "en": "page fault",
+        "ar": "خطأ صفحة",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "page frame",
+        "ar": "إطار صفحة",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.1"
+      },
+      {
+        "en": "page replacement policy",
+        "ar": "سياسة إحلال الصفحات",
+        "firstPage": "vm-beyondphys-policy--index",
+        "firstSection": "22"
+      },
+      {
+        "en": "page table",
+        "ar": "جدول الصفحات",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18"
+      },
+      {
+        "en": "page table entry (PTE)",
+        "ar": "مدخل جدول الصفحات",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.2"
+      },
+      {
+        "en": "page-fault handler",
+        "ar": "معالج خطأ الصفحة",
+        "firstPage": "vm-beyondphys--index",
+        "firstSection": "21.3"
+      },
+      {
+        "en": "page-table base register (PTBR)",
+        "ar": "سجل قاعدة جدول الصفحات",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.4"
+      },
+      {
+        "en": "paging",
+        "ar": "الترقيم الصفحي",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "parent",
+        "ar": "الأب",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.1"
+      },
+      {
+        "en": "performance",
+        "ar": "الأداء",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.2"
+      },
+      {
+        "en": "persistence",
+        "ar": "الاستمرارية",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "persistent storage",
+        "ar": "أجهزة تخزين دائمة",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "personal computer",
+        "ar": "الحاسوب الشخصي",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "physical address",
+        "ar": "عنوان فيزيائي",
+        "firstPage": "dialogue-vm--index",
+        "firstSection": "12"
+      },
+      {
+        "en": "physical CPU",
+        "ar": "معالجًا ماديًا",
+        "firstPage": "dialogue-virtualization--index",
+        "firstSection": "chapter 3 dialogue"
+      },
+      {
+        "en": "physical frame number (PFN)",
+        "ar": "رقم الإطار المادي",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.3"
+      },
+      {
+        "en": "physical memory",
+        "ar": "الذاكرة المادية",
+        "firstPage": "intro--index",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "physical resource",
+        "ar": "موردًا ماديًا",
+        "firstPage": "intro--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "physical resources",
+        "ar": "موارد مادية",
+        "firstPage": "intro--index",
+        "firstSection": "2.5"
+      },
+      {
+        "en": "PID",
+        "ar": "معرّف العملية",
+        "firstPage": "intro--index",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "pipes",
+        "ar": "أنابيب",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.4"
+      },
+      {
+        "en": "policies",
+        "ar": "السياسات",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "policy",
+        "ar": "سياسة",
+        "firstPage": "intro--index",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "preemptive",
+        "ar": "الاستباقية",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.4"
+      },
+      {
+        "en": "present bit",
+        "ar": "بت الحضور",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.3"
+      },
+      {
+        "en": "priority",
+        "ar": "الأولوية",
+        "firstPage": "cpu-sched-mlfq--index",
+        "firstSection": "8.1"
+      },
+      {
+        "en": "priority boost",
+        "ar": "رفع الأولوية",
+        "firstPage": "cpu-sched-mlfq--index",
+        "firstSection": "8.3"
+      },
+      {
+        "en": "privileged mode",
+        "ar": "نمط امتياز",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.2"
+      },
+      {
+        "en": "privileged operation",
+        "ar": "عملية امتياز",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.2"
       },
       {
         "en": "process",
-        "ar": "عمليّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2"
+        "ar": "العملية",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "process API",
+        "ar": "واجهة برمجة عملية",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.2"
+      },
+      {
+        "en": "process groups",
+        "ar": "مجموعات عمليات",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.5"
+      },
+      {
+        "en": "process list",
+        "ar": "قائمة عمليات",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.5"
+      },
+      {
+        "en": "process states",
+        "ar": "حالات",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.4"
+      },
+      {
+        "en": "process structure",
+        "ar": "بنية العملية",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.3"
       },
       {
         "en": "program",
-        "ar": "البرنامج",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "ar": "برنامج",
+        "firstPage": "intro--index",
+        "firstSection": "2"
       },
       {
-        "en": "program variables",
-        "ar": "متغيّرات البرنامج",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "program counter",
+        "ar": "عدّاد البرنامج",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
       },
       {
-        "en": "programming languages",
-        "ar": "لغات البرمجة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "proportional share",
+        "ar": "الحصة التناسبية",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9"
       },
       {
-        "en": "read-eval-print loop",
-        "ar": "حلقة القراءة والتقييم والطباعة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.1"
+        "en": "protection",
+        "ar": "الحماية",
+        "firstPage": "intro--index",
+        "firstSection": "2.5"
       },
       {
-        "en": "recursion equations",
-        "ar": "معادلات التعاود",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1"
+        "en": "queue",
+        "ar": "الطابور",
+        "firstPage": "cpu-sched-mlfq--index",
+        "firstSection": "8.1"
       },
       {
-        "en": "recursive",
-        "ar": "تعاوديّة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.3"
+        "en": "random seed",
+        "ar": "بذرة عشوائية",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
       },
       {
-        "en": "recursive process",
-        "ar": "عمليّة تعاوديّة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "ready",
+        "ar": "جاهزة",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.4"
       },
       {
-        "en": "running product",
-        "ar": "جداء جارٍ",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "ready queue",
+        "ar": "قائمة الانتظار الجاهزة",
+        "firstPage": "vm-intro--index",
+        "firstSection": "13.2"
       },
       {
-        "en": "scope",
-        "ar": "نطاق",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "en": "red-black tree",
+        "ar": "الشجرة الحمراء-السوداء",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9.7"
       },
       {
-        "en": "smart compiler",
-        "ar": "مصرِّف ذكيّ",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.2"
+        "en": "redirecting",
+        "ar": "توجيه",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.4"
       },
       {
-        "en": "space",
-        "ar": "مساحة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "reference bit",
+        "ar": "بت المرجع",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.3"
       },
       {
-        "en": "special forms",
-        "ar": "الصيغ الخاصّة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.3"
+        "en": "register",
+        "ar": "سجل",
+        "firstPage": "intro--index",
+        "firstSection": "2.3"
       },
       {
-        "en": "state",
-        "ar": "حالتها",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "registers",
+        "ar": "السجلات",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
       },
       {
-        "en": "state transition",
-        "ar": "تحويل",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.4"
+        "en": "reliability",
+        "ar": "الموثوقية",
+        "firstPage": "intro--index",
+        "firstSection": "2.5"
       },
       {
-        "en": "state variables",
-        "ar": "متغيّرات الحالة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "replacement policy",
+        "ar": "سياسة الإحلال",
+        "firstPage": "vm-tlbs--index",
+        "firstSection": "19.6"
       },
       {
-        "en": "substitution model",
-        "ar": "نموذج الاستبدال",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "resource",
+        "ar": "مورد",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4"
       },
       {
-        "en": "successive squaring",
-        "ar": "التربيع المتكرّر",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.4"
+        "en": "resource manager",
+        "ar": "مدير الموارد",
+        "firstPage": "intro--index",
+        "firstSection": "2"
       },
       {
-        "en": "syntax",
-        "ar": "صياغة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.3"
+        "en": "resources",
+        "ar": "موارد",
+        "firstPage": "intro--index",
+        "firstSection": "2"
       },
       {
-        "en": "tagged architectures",
-        "ar": "ذات بنيةٍ موسومة",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.8"
+        "en": "response time",
+        "ar": "زمن الاستجابة",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.6"
       },
       {
-        "en": "tail recursion",
-        "ar": "التعاود الذَّيْليّ",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "return addresses",
+        "ar": "عناوين العودة",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
       },
       {
-        "en": "termination test",
-        "ar": "اختبار الانتهاء",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.6"
+        "en": "return-from-trap",
+        "ar": "العودة من الفخّ",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.2"
       },
       {
-        "en": "time and space",
-        "ar": "الزمن والمساحة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2"
+        "en": "root",
+        "ar": "الجذر",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.6"
       },
       {
-        "en": "tree",
-        "ar": "شجرة",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.2"
+        "en": "round robin",
+        "ar": "الجولة المستديرة",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.7"
       },
       {
-        "en": "tree accumulation",
-        "ar": "التراكم الشجريّ",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.3"
+        "en": "running",
+        "ar": "قيد التشغيل",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.4"
       },
       {
-        "en": "tree recursion",
-        "ar": "التعاود الشجريّ",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.2"
+        "en": "running program",
+        "ar": "برنامج قيد التشغيل",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4"
       },
       {
-        "en": "value",
-        "ar": "قيمتُهُ",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.2"
+        "en": "scheduler",
+        "ar": "مجدول",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.4"
       },
       {
-        "en": "values",
-        "ar": "قيم",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "scheduling",
+        "ar": "جدولة المهام",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
       },
       {
-        "en": "variable",
-        "ar": "متغيّر",
-        "firstPage": "c1-building-abstractions-with-procedures--index",
-        "firstSection": "1.1.2"
+        "en": "scheduling policy",
+        "ar": "سياسة جدولة",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4"
       },
       {
-        "en": "variables",
-        "ar": "المتغيّرات",
-        "firstPage": "c1-building-abstractions-with-procedures--1-2",
-        "firstSection": "1.2.1"
+        "en": "segment",
+        "ar": "مقطع",
+        "firstPage": "vm-segmentation--index",
+        "firstSection": "16.1"
+      },
+      {
+        "en": "segmentation",
+        "ar": "التقطيع",
+        "firstPage": "vm-segmentation--index",
+        "firstSection": "16"
+      },
+      {
+        "en": "segmentation fault",
+        "ar": "خطأ التقطيع",
+        "firstPage": "vm-segmentation--index",
+        "firstSection": "16.1"
+      },
+      {
+        "en": "segregated list",
+        "ar": "قائمة منفصلة",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.4"
+      },
+      {
+        "en": "semaphores",
+        "ar": "الإشارات",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "shell",
+        "ar": "صدفة",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.4"
+      },
+      {
+        "en": "signals",
+        "ar": "إشارات",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.5"
+      },
+      {
+        "en": "simulation",
+        "ar": "محاكاة",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "solid-state drives",
+        "ar": "أقراص الحالة الصلبة",
+        "firstPage": "intro--index",
+        "firstSection": "2.4"
+      },
+      {
+        "en": "solid-state storage",
+        "ar": "قرص الحالة الصلبة",
+        "firstPage": "vm-beyondphys--index",
+        "firstSection": "21"
+      },
+      {
+        "en": "space sharing",
+        "ar": "المشاركة المكانية",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4"
+      },
+      {
+        "en": "spatial locality",
+        "ar": "المحلية المكانية",
+        "firstPage": "vm-tlbs--index",
+        "firstSection": "19.2"
+      },
+      {
+        "en": "splitting",
+        "ar": "التقسيم",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.2"
+      },
+      {
+        "en": "stack",
+        "ar": "المكدّس",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "stack memory",
+        "ar": "ذاكرة المكدّس",
+        "firstPage": "vm-api--index",
+        "firstSection": "14.1"
+      },
+      {
+        "en": "stack pointer",
+        "ar": "مؤشّر المكدّس",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.1"
+      },
+      {
+        "en": "standard library",
+        "ar": "مكتبة قياسية",
+        "firstPage": "intro--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "standard output",
+        "ar": "المخرج القياسي",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.4"
+      },
+      {
+        "en": "starvation",
+        "ar": "التجويع",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.7"
+      },
+      {
+        "en": "stride scheduling",
+        "ar": "الجدولة بالخطوة",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9.6"
+      },
+      {
+        "en": "superuser",
+        "ar": "المستخدم الخارق",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.6"
+      },
+      {
+        "en": "swap space",
+        "ar": "مساحة التبديل",
+        "firstPage": "vm-beyondphys--index",
+        "firstSection": "21.1"
+      },
+      {
+        "en": "swapping",
+        "ar": "التبديل",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4.3"
+      },
+      {
+        "en": "synchronization",
+        "ar": "التزامن",
+        "firstPage": "cpu-sched-multi--index",
+        "firstSection": "10.2"
+      },
+      {
+        "en": "system calls",
+        "ar": "نداءات النظام",
+        "firstPage": "intro--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "temporal locality",
+        "ar": "المحلية الزمنية",
+        "firstPage": "vm-tlbs--index",
+        "firstSection": "19.2"
+      },
+      {
+        "en": "thrashing",
+        "ar": "التراجع",
+        "firstPage": "vm-beyondphys-policy--index",
+        "firstSection": "22.11"
+      },
+      {
+        "en": "threads",
+        "ar": "الخيوط",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "ticket",
+        "ar": "التذكرة",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "ticket currency",
+        "ar": "عملة التذاكر",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9.2"
+      },
+      {
+        "en": "ticket inflation",
+        "ar": "تضخّم التذاكر",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9.2"
+      },
+      {
+        "en": "ticket transfer",
+        "ar": "نقل التذاكر",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9.2"
+      },
+      {
+        "en": "time sharing",
+        "ar": "المشاركة الزمنية",
+        "firstPage": "cpu-intro--index",
+        "firstSection": "4"
+      },
+      {
+        "en": "time slice",
+        "ar": "شريحة زمنية",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.7"
+      },
+      {
+        "en": "time-space trade-off",
+        "ar": "مقايضة الزمن بالمساحة",
+        "firstPage": "vm-smalltables--index",
+        "firstSection": "20.3"
+      },
+      {
+        "en": "timer device",
+        "ar": "جهاز المؤقّت",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.3"
+      },
+      {
+        "en": "timer interrupt",
+        "ar": "مقاطعة المؤقّت",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.3"
+      },
+      {
+        "en": "timer interrupts",
+        "ar": "مقاطعات المؤقّت",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.5"
+      },
+      {
+        "en": "tips",
+        "ar": "نصائح",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "TLB",
+        "ar": "TLB",
+        "firstPage": "dialogue-vm--index",
+        "firstSection": "12"
+      },
+      {
+        "en": "TLB hit",
+        "ar": "إصابة في مخزن الترجمة المؤقت",
+        "firstPage": "vm-tlbs--index",
+        "firstSection": "19.1"
+      },
+      {
+        "en": "TLB miss",
+        "ar": "إخفاق في مخزن الترجمة المؤقت",
+        "firstPage": "vm-tlbs--index",
+        "firstSection": "19.1"
+      },
+      {
+        "en": "translation-lookaside buffer (TLB)",
+        "ar": "مخزن الترجمة المؤقت",
+        "firstPage": "vm-tlbs--index",
+        "firstSection": "19"
+      },
+      {
+        "en": "trap",
+        "ar": "فخًّا",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "trap handler",
+        "ar": "معالج فخّ",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "trap instruction",
+        "ar": "تعليمة الفخّ",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.2"
+      },
+      {
+        "en": "trap table",
+        "ar": "جدول الفخاخ",
+        "firstPage": "cpu-mechanisms--index",
+        "firstSection": "6.2"
+      },
+      {
+        "en": "traps",
+        "ar": "الفخاخ",
+        "firstPage": "cpu-dialogue--index",
+        "firstSection": "11"
+      },
+      {
+        "en": "turnaround time",
+        "ar": "زمن الاستدارة",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.2"
+      },
+      {
+        "en": "user",
+        "ar": "المستخدم",
+        "firstPage": "cpu-api--index",
+        "firstSection": "5.5"
+      },
+      {
+        "en": "user mode",
+        "ar": "نمط المستخدم",
+        "firstPage": "intro--index",
+        "firstSection": "2.6"
+      },
+      {
+        "en": "utilization",
+        "ar": "الاستغلال",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.7"
+      },
+      {
+        "en": "virtual address",
+        "ar": "عنوان افتراضي",
+        "firstPage": "dialogue-vm--index",
+        "firstSection": "12"
+      },
+      {
+        "en": "virtual CPUs",
+        "ar": "المعالجات الافتراضية",
+        "firstPage": "intro--index",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "virtual machine",
+        "ar": "آلة افتراضية",
+        "firstPage": "intro--index",
+        "firstSection": "2"
+      },
+      {
+        "en": "virtual machine monitors",
+        "ar": "مراقبات الآلة الافتراضية",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "virtual memory",
+        "ar": "الذاكرة الافتراضية",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "virtual memory manager",
+        "ar": "مدير ذاكرة افتراضية",
+        "firstPage": "dialogue-vm--index",
+        "firstSection": "12"
+      },
+      {
+        "en": "virtual memory system",
+        "ar": "نظام الذاكرة الافتراضية",
+        "firstPage": "dialogue-threeeasy--index",
+        "firstSection": "chapter 1 dialogue"
+      },
+      {
+        "en": "virtual page number (VPN)",
+        "ar": "رقم الصفحة الافتراضية",
+        "firstPage": "vm-paging--index",
+        "firstSection": "18.1"
+      },
+      {
+        "en": "virtual runtime",
+        "ar": "زمن التشغيل الظاهري",
+        "firstPage": "cpu-sched-lottery--index",
+        "firstSection": "9.7"
+      },
+      {
+        "en": "virtualization",
+        "ar": "الافتراضية",
+        "firstPage": "preface--index",
+        "firstSection": "preface"
+      },
+      {
+        "en": "work stealing",
+        "ar": "سرقة العمل",
+        "firstPage": "cpu-sched-multi--index",
+        "firstSection": "10.5"
+      },
+      {
+        "en": "working set",
+        "ar": "مجموعة العمل",
+        "firstPage": "vm-beyondphys-policy--index",
+        "firstSection": "22.10"
+      },
+      {
+        "en": "workload",
+        "ar": "حمل العمل",
+        "firstPage": "cpu-sched--index",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "worst fit",
+        "ar": "الملاءمة الأسوأ",
+        "firstPage": "vm-freespace--index",
+        "firstSection": "17.3"
       }
     ]
   }
