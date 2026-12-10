@@ -8,7 +8,7 @@ title: "المحاضرة 16: الاستدعاء الذاتي (Recursion) على 
 
 # Recursion on non-numerics (الاستدعاء الذاتي على غير الأعداد)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:
 

@@ -8,7 +8,7 @@ title: "المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والق
 
 # Lambda functions, tuples and lists (دوال Lambda والصفوف والقوائم)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 المادة الأصلية: **آنا بيل (Ana Bell)**، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
 

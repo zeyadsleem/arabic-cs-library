@@ -8,7 +8,7 @@ title: "المحاضرة 14: القواميس (Dictionaries)"
 
 # Dictionaries (القواميس)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:
 

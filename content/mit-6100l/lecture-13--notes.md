@@ -8,7 +8,7 @@ title: "المحاضرة 13: الاستثناءات والتأكيدات"
 
 # Exceptions, assertions (الاستثناءات والتأكيدات)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:
 

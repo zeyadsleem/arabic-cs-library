@@ -8,7 +8,7 @@ title: "المحاضرة 12: قوائم الفهم، والدوال ككائنا
 
 # List comprehensions, functions as objects, testing, debugging (قوائم الفهم والدوال ككائنات والاختبار وتصحيح الأخطاء)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:
 

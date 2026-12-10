@@ -329,7 +329,7 @@ import ps4b  # Importing your work from Part B
 - **4.3.2) الجزء B:** نفس الواجهة.
 - **4.3.3) الجزء C:** نفس الواجهة.
 
-## المصدر والنَّسب والترخيص
+## Sources, attribution and license (المصدر والنَّسب والترخيص)
 
 المصدر: [تعليمات PS 4 الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ps4_pdf/)، `extracted/mit6_100l_f22_ps4.txt`. ترجمة عربية لجميع التعليمات مع إبقاء الكود والمخرجات النموذجية دون ترجمة حتى تبقى نافعة للاختبار. المواعيد تاريخية. لم تُنشر الأشكال البيانية الأشجار وملفات البيانات الأصلية في `static/`.
 

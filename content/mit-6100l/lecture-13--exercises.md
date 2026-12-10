@@ -8,7 +8,7 @@ title: "المحاضرة 13: تمرين أطوال السلاسل النصية �
 
 # تمارين التطبيق القصيرة — المحاضرة 13
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 المصادر الأصلية الدقيقة: [صفحة المحاضرة ونص التمرين](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-13-exceptions-assertions/)، [صفحة التمارين](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/finger-exercises/)، [صفحة الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex13_sol_pdf/)، [ملف الحل الأصلي PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex13_sol.pdf).
 

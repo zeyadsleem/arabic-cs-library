@@ -8,7 +8,7 @@ title: "المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ث�
 
 # Big Oh and Theta (O الكبير وثيتا)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:
 

@@ -4,7 +4,7 @@ lang: ar
 ---
 
 # **Instructor Insights (حوار مع المدرّسة آنّا بيل)**
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 - صفحة الحوار الرسمية على OCW: [Instructor Insights](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/instructor-insights/)
 - الفيديو الأصلي: [YouTube — MIT OCW](https://www.youtube.com/watch?v=p8918BiV01c) (لم يُرفع إلى هذه المكتبة)

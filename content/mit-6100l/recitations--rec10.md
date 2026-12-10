@@ -8,7 +8,7 @@ title: "الجلسة التطبيقية 10: كفاءة البرامج والتع
 
 # **Recitation 10 (الجلسة التطبيقية 10)**
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 المادة الأصلية: ****Ana Bell (آنا بيل)****، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
 
@@ -20,7 +20,7 @@ title: "الجلسة التطبيقية 10: كفاءة البرامج والتع
 
 **ملاحظة المترجم:** المصدر ملف PDF. في الملف الأصلي مخطّط «Big-O Complexity Chart» لم يُضمَّنا لأنّ الصفحة نصّية، ووُصف محتواهما في موضعيهما. وعوّضت علامات التنصيص المنحنية « “ ” » و« ‘ ’ » وشرطة الطرح « – » بعلامات ASCII حتى تعمل الشيفرة كما كُتبت.
 
-## المحاضرة المرتبطة
+## Related lecture (المحاضرة المرتبطة)
 
 تُرافق هذه الجلسة التطبيقية [المحاضرة 23: أمثلة **Complexity Classes Examples (أصناف التعقيد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/). ويعرض ملخّصها مراجعةً لكتابة **Writing Efficient Programs (البرامج الكفؤة)** **Complexity (والتعقيد)** **Order of Growth (ورتبة النموّ)**.
 

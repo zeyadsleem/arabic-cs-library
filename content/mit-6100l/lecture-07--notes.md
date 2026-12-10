@@ -8,7 +8,7 @@ title: "المحاضرة 7: التفكيك والتجريد والدوال (Deco
 
 # Decomposition, abstraction, functions (التفكيك والتجريد والدوال)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 المادة الأصلية: **آنا بيل (Ana Bell)**، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
 

@@ -8,7 +8,7 @@ title: "المحاضرة 18: المزيد من دوال الأصناف في Pyth
 
 # More Python class methods (المزيد من دوال الأصناف في Python)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:
 

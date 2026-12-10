@@ -269,7 +269,7 @@ draw_kerb("img1.png", "timthebeaver)"
 
 اختر ملفًا: `Select File` — لم يُحدَّد أي ملف — `Submit` — «تبقّى لك عدد لا نهائي من مرات التسليم».
 
-## المصدر والنَّسب والترخيص
+## Sources, attribution and license (المصدر والنَّسب والترخيص)
 
 المصدر: [تعليمات PS 5 الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ps5_pdf/)، `extracted/mit6_100l_f22_ps5.txt`. ترجمة عربية لجميع التعليمات مع إبقاء الكود والمخرجات النموذجية دون ترجمة حتى تبقى نافعة للاختبار. المواعيد تاريخية.
 

@@ -8,7 +8,7 @@ title: "المحاضرة 20: مثال البرمجة كائنية التوجه: 
 
 # Fitness tracker: an OOP example (مثال البرمجة كائنية التوجه: متتبّع اللياقة)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:
 
