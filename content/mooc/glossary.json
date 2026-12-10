@@ -1,0 +1,121 @@
+{
+  "course": "mooc",
+  "source": "Programming 1 (University of Helsinki MOOC)",
+  "updated": "2026-12-10",
+  "terms": [
+    {
+      "en": "add",
+      "ar": "الجمع",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "Boolean",
+      "ar": "المنطقية",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "Boolean expression",
+      "ar": "تعبيرًا منطقيًا",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "Boolean value",
+      "ar": "قيمة منطقية",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "commands",
+      "ar": "أوامر",
+      "firstPage": "part-1--1-getting-started",
+      "firstSection": "part 1 · 1 getting started"
+    },
+    {
+      "en": "condition",
+      "ar": "شرط",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "conditional statement",
+      "ar": "جملة شرطية",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "f-strings",
+      "ar": "السلاسل النصية ذات البادئة f",
+      "firstPage": "part-1--3-more-about-variables",
+      "firstSection": "part 1 · 3 more about variables"
+    },
+    {
+      "en": "hard-coding",
+      "ar": "الترميز الثابت",
+      "firstPage": "part-1--3-more-about-variables",
+      "firstSection": "part 1 · 3 more about variables"
+    },
+    {
+      "en": "indented",
+      "ar": "مزاحًا",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "input",
+      "ar": "المُدخَل",
+      "firstPage": "part-1--2-information-from-the-user",
+      "firstSection": "part 1 · 2 information from the user"
+    },
+    {
+      "en": "integers",
+      "ar": "الأعداد الصحيحة",
+      "firstPage": "part-1--3-more-about-variables",
+      "firstSection": "part 1 · 3 more about variables"
+    },
+    {
+      "en": "module",
+      "ar": "الوحدة",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "multiply",
+      "ar": "الضرب",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "strings",
+      "ar": "السلاسل النصية",
+      "firstPage": "part-1--1-getting-started",
+      "firstSection": "part 1 · 1 getting started"
+    },
+    {
+      "en": "subtract",
+      "ar": "الطرح",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "tabulator",
+      "ar": "الجدولة",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "value",
+      "ar": "قيمة",
+      "firstPage": "part-1--2-information-from-the-user",
+      "firstSection": "part 1 · 2 information from the user"
+    },
+    {
+      "en": "variable",
+      "ar": "متغيّر",
+      "firstPage": "part-1--2-information-from-the-user",
+      "firstSection": "part 1 · 2 information from the user"
+    }
+  ]
+}
