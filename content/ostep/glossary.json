@@ -1031,6 +1031,12 @@
       "firstSection": "6.2"
     },
     {
+      "en": "traps",
+      "ar": "الفخاخ",
+      "firstPage": "cpu-dialogue--index",
+      "firstSection": "11"
+    },
+    {
       "en": "turnaround time",
       "ar": "زمن الاستدارة",
       "firstPage": "cpu-sched--index",
