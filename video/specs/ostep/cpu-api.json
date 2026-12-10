@@ -1,16 +1,22 @@
 {
   "id": "ostep/cpu-api",
   "book": "ostep",
-  "title": "استراحة: واجهة برمجة العمليات",
-  "head_left": "أنظمة التشغيل: ثلاث قطع سهلة",
-  "head_right": "فصلًا فصلًا · الفصل 5",
+  "title": "Interlude: Process API (استراحة: واجهة برمجة العمليات)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+  "head_right": "Chapter by chapter · Chapter 5 (فصلًا فصلًا · الفصل 5)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تقنية هادئة"
   },
   "fps": 30,
-  "size": [1920, 1080],
-  "poster": { "scene": 0, "at": 1.6 },
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
   "scenes": [
     {
       "template": "section",
