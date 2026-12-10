@@ -26,6 +26,7 @@ Rules that follow from Arabic grammar, and why this works:
 - A non-human plural takes feminine-singular agreement, so an English plural sits comfortably in an Arabic sentence: `والـ processes كائناتٌ مجرّدةٌ` · `والـ programs التي نستخدمها` · `فإنّ الـ processes الناتجة ستؤدّي`.
 - No tanwin, no case ending, no dual on a Latin word. If a sentence needs a case ending, restructure the sentence instead.
 - Don't stack: `الـ primitive procedures` is fine, `الـprimitive procedures` is not, and never two articles.
+- One or two English words after الـ is the limit. Three or more reads broken (`الـ visual regression testing`), so a longer term takes the bold bilingual form at first appearance, `**visual regression testing (الاختبار المرئي للانحدار)**`, and later mentions go back to Arabic. This is a word count, not a ban on the two-word case above.
 
 ## The two exceptions
 
