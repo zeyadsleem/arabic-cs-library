@@ -184,21 +184,21 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 > [A79] «Alto User's Handbook» لشركة Xerox. مركز أبحاث Xerox Palo Alto، سبتمبر 1979. متاح على: http://history-computer.com/Library/AltoUsersHandbook.pdf. نظام مذهل، سبق عصره بكثير. صار مشهورًا لأن ستيف جوبز زاره ودوّن ملاحظات، فبنى Lisa ثم ماك في النهاية.
 
-> [C+04] «Microreboot — A Technique for Cheap Recovery» لـG. Candea وS. Kawamoto وY. Fujiki وG. Friedman وA. Fox. OSDI '04، سان فرانسيسكو، كاليفورنيا، ديسمبر 2004. ورقة ممتازة تبيّن إلى أي حدّ يمكن المضيّ في إعادة الإقلاع لبناء أنظمة أكثر متانة.
+> [C+04] «Microreboot — A Technique for Cheap Recovery» لـ G. Candea وS. Kawamoto وY. Fujiki وG. Friedman وA. Fox. OSDI '04، سان فرانسيسكو، كاليفورنيا، ديسمبر 2004. ورقة ممتازة تبيّن إلى أي حدّ يمكن المضيّ في إعادة الإقلاع لبناء أنظمة أكثر متانة.
 
 > [I11] «Intel 64 and IA-32 Architectures Software Developer's Manual» للمجلدين 3A و3B: دليل برمجة الأنظمة. شركة Intel، يناير 2011. هذا مجرّد دليل مملّ، لكن تلك الأدلة مفيدة أحيانًا.
 
-> [K+61] «One-Level Storage System» لـT. Kilburn وD.B.G. Edwards وM.J. Lanigan وF.H. Sumner. IRE Transactions on Electronic Computers، أبريل 1962. Pioneered نظام Atlas كثيرًا مما تراه في الأنظمة الحديثة. لكن هذه الورقة ليست أفضل ما يُقرأ؛ فإن كنت ستقرأ واحدة فقط، فجرّب المنظور التاريخي أدناه [L78].
+> [K+61] «One-Level Storage System» لـ T. Kilburn وD.B.G. Edwards وM.J. Lanigan وF.H. Sumner. IRE Transactions on Electronic Computers، أبريل 1962. Pioneered نظام Atlas كثيرًا مما تراه في الأنظمة الحديثة. لكن هذه الورقة ليست أفضل ما يُقرأ؛ فإن كنت ستقرأ واحدة فقط، فجرّب المنظور التاريخي أدناه [L78].
 
-> [L78] «The Manchester Mark I and Atlas: A Historical Perspective» لـS. H. Lavington. Communications of the ACM، 21:1، يناير 1978. تاريخ التطوّر المبكّر للحواسيب والجهود الرائدة لنظام Atlas.
+> [L78] «The Manchester Mark I and Atlas: A Historical Perspective» لـ S. H. Lavington. Communications of the ACM، 21:1، يناير 1978. تاريخ التطوّر المبكّر للحواسيب والجهود الرائدة لنظام Atlas.
 
-> [M+63] «A Time-Sharing Debugging System for a Small Computer» لـJ. McCarthy وS. Boilen وE. Fredkin وJ. C. R. Licklider. AFIPS '63 (ربيع)، مايو 1963، نيويورك، الولايات المتحدة. ورقة مبكّرة عن المشاركة الزمنية تشير إلى استعمال مقاطعة مؤقّت؛ والاقتباس الذي يناقشها: «المهمة الأساسية لروتين ساعة القناة 17 هي أن يقرّر ما إذا كان سيزيل المستخدم الحالي من النواة، وإن كان كذلك فليقرّر أي برنامج مستخدم سيُبدّل مكانه عند خروجه.»
+> [M+63] «A Time-Sharing Debugging System for a Small Computer» لـ J. McCarthy وS. Boilen وE. Fredkin وJ. C. R. Licklider. AFIPS '63 (ربيع)، مايو 1963، نيويورك، الولايات المتحدة. ورقة مبكّرة عن المشاركة الزمنية تشير إلى استعمال مقاطعة مؤقّت؛ والاقتباس الذي يناقشها: «المهمة الأساسية لروتين ساعة القناة 17 هي أن يقرّر ما إذا كان سيزيل المستخدم الحالي من النواة، وإن كان كذلك فليقرّر أي برنامج مستخدم سيُبدّل مكانه عند خروجه.»
 
-> [MS96] «lmbench: Portable tools for performance analysis» للاري مكڤوي وكارل ستايلين. المؤتمر التقني السنوي لـUSENIX، يناير 1996. ورقة ممتعة عن كيفية قياس عدد من الأمور المختلفة في نظام التشغيل وأدائه. نزّل lmbench وجرّبه.
+> [MS96] «lmbench: Portable tools for performance analysis» للاري مكڤوي وكارل ستايلين. المؤتمر التقني السنوي لـ USENIX، يناير 1996. ورقة ممتعة عن كيفية قياس عدد من الأمور المختلفة في نظام التشغيل وأدائه. نزّل lmbench وجرّبه.
 
 > [M11] «Mac OS 9» لشركة Apple Computer. يناير 2011. متاح على العنوان: http://en.wikipedia.org/wiki/Mac OS 9 . ويمكنك على الأرجح أن تجد محاكيًا لنظام OS 9 إن أردت؛ جرّبه، فهو ماك صغير ممتع!
 
-> [O90] «Why Aren't Operating Systems Getting Faster as Fast as Hardware?» لـJ. Ousterhout. مؤتمر USENIX الصيفي، يونيو 1990. ورقة كلاسيكية عن طبيعة أداء أنظمة التشغيل.
+> [O90] «Why Aren't Operating Systems Getting Faster as Fast as Hardware?» لـ J. Ousterhout. مؤتمر USENIX الصيفي، يونيو 1990. ورقة كلاسيكية عن طبيعة أداء أنظمة التشغيل.
 
 > [P10] «The Single UNIX Specification, Version 3» لمجموعة The Open Group، مايو 2010. متاح على: http://www.unix.org/version3/. قراءته صعبة ومؤلمة، فتجنّبها على الأرجح إن استطعت. أي إن لم يكن أحد يدفع لك لتقرأها. أو إن كنت شديد الفضول بحيث لا تستطيع مقاومتها!
 

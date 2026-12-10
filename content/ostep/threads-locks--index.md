@@ -165,7 +165,7 @@ void unlock() {
 
 وما تفعله تعليمة الاختبار والضبط هو ما يلي. إنها تُعيد القيمة القديمة التي يشير إليها old_ptr، وتحدّث تلك القيمة في الوقت نفسه إلى new. والمفتاح، بطبيعة الحال، أن سلسلة العمليات هذه تُنفَّذ ذرّيًا. وسبب تسميتها «اختبار وضبط» أنها تتيح لك أن «تختبر» القيمة القديمة (وهي ما يُعاد) بينما «تضبط» موضع الذاكرة على قيمة جديدة في الوقت نفسه؛ وكما تبيّن، تكفي هذه التعليمة الأقوى قليلًا لبناء قفل دوران بسيط، كما نفحص الآن في الشكل 28.3. أو أفضل من ذلك: اكتشفه بنفسك أولًا!
 
-ولنتأكد من أننا نفهم لماذا يعمل هذا القفل. تخيّل أولًا حالة يستدعي فيها خيط الدالة lock() ولا يحمل أي خيط آخر القفل حاليًا؛ ومن ثمّ ينبغي أن تكون flag صفرًا. وحين يستدعي الخيط TestAndSet(flag, 1)، ستُعيد الدالة القيمة القديمة لـflag، وهي 0؛ ومن ثمّ فإن الخيط المستدعي، الذي يختبر قيمة flag، لن يُعلق في حلقة while وسيحصل على القفل. وسيضبط الخيط القيمة أيضًا على 1 ذرّيًا، دلالةً على أن القفل صار محمولًا. وحين ينتهي الخيط من قسمه الحرج، يستدعي unlock() ليعيد الراية إلى الصفر.
+ولنتأكد من أننا نفهم لماذا يعمل هذا القفل. تخيّل أولًا حالة يستدعي فيها خيط الدالة lock() ولا يحمل أي خيط آخر القفل حاليًا؛ ومن ثمّ ينبغي أن تكون flag صفرًا. وحين يستدعي الخيط TestAndSet(flag, 1)، ستُعيد الدالة القيمة القديمة لـ flag، وهي 0؛ ومن ثمّ فإن الخيط المستدعي، الذي يختبر قيمة flag، لن يُعلق في حلقة while وسيحصل على القفل. وسيضبط الخيط القيمة أيضًا على 1 ذرّيًا، دلالةً على أن القفل صار محمولًا. وحين ينتهي الخيط من قسمه الحرج، يستدعي unlock() ليعيد الراية إلى الصفر.
 
 والحالة الثانية التي يمكننا تخيّلها تنشأ حين يكون قفل محمولًا لدى خيط بالفعل (أي أن flag تساوي 1). وفي هذه الحالة سيستدعي هذا الخيط lock() ثم يستدعي TestAndSet(flag, 1) كذلك. وهذه المرة ستُعيد TestAndSet() القيمة القديمة في flag، وهي 1 (لأن القفل محمول)، بينما تضبطها على 1 مرة أخرى في الوقت نفسه. وما دام القفل محمولًا لدى خيط آخر، ستُعيد TestAndSet() القيمة 1 مرارًا، ومن ثمّ سيدور هذا الخيط ويدور إلى أن يُطلق القفل أخيرًا. وحين تُضبط الراية أخيرًا على 0 من خيط آخر، سيستدعي هذا الخيط TestAndSet() مرة أخرى، فتُعيد الآن 0 بينما تضبط القيمة على 1 ذرّيًا، فيحصل بذلك على القفل ويدخل القسم الحرج.
 
@@ -316,7 +316,7 @@ void unlock() {
 >
 > لنفترض أن ثمة خيطين في النظام. فالخيط 2 (T2) له أولوية جدولة عالية، والخيط 1 (T1) له أولوية أدنى. ولنفترض في هذا المثال أن مجدول المعالج سيشغّل T2 دائمًا بدلًا من T1، إن كان كلاهما قابلًا للعمل؛ فلا يعمل T1 إلا حين لا يستطيع T2 ذلك (مثلًا حين يكون T2 محجوبًا على الإدخال/الإخراج).
 >
-> والآن، المشكلة. افترض أن T2 محجوب لسبب ما. فيعمل T1، ويحصل على قفل دوران، ويدخل قسمًا حرجًا. ثم يصبح T2 غير محجوب (ربما لأن عملية إدخال/إخراج اكتملت)، فيجدوله مجدول المعالج فورًا (فيزيل الجدولة T1). ويحاول T2 الآن الحصول على القفل، ولأنه لا يستطيع (فـT1 يحمل القفل)، يظل يدور. ولأن القفل قفل دوران، يدور T2 إلى الأبد، فيتعلّق النظام.
+> والآن، المشكلة. افترض أن T2 محجوب لسبب ما. فيعمل T1، ويحصل على قفل دوران، ويدخل قسمًا حرجًا. ثم يصبح T2 غير محجوب (ربما لأن عملية إدخال/إخراج اكتملت)، فيجدوله مجدول المعالج فورًا (فيزيل الجدولة T1). ويحاول T2 الآن الحصول على القفل، ولأنه لا يستطيع (فـ T1 يحمل القفل)، يظل يدور. ولأن القفل قفل دوران، يدور T2 إلى الأبد، فيتعلّق النظام.
 >
 > غير أن تجنّب استخدام أقفال الدوران فحسب لا يجنّب مشكلة الانقلاب (للأسف). تخيّل ثلاثة خيوط، T1 وT2 وT3، بحيث T3 ذو الأولوية العليا وT1 الأدنى. تخيّل الآن أن T1 يحصل على قفل. ثم يبدأ T3، ولأن أولويته أعلى من T1، يعمل فورًا (فيقطع T1). ويحاول T3 الحصول على القفل الذي يحمله T1، لكنه يعلق في الانتظار لأن T1 ما يزال يحمله. وإن بدأ T2 بالعمل، فستكون أولويته أعلى من T1، ومن ثمّ سيعمل. وهكذا يبقى T3، وهو الأعلى أولوية من T2، معلقًا في انتظار T1، الذي قد لا يعمل أبدًا الآن وقد صار T2 يعمل. أليس محزنًا أن T3 الجبار لا يستطيع العمل بينما يسيطر T2 الوضيع على المعالج؟ فالأولوية العالية لم تعد كما كانت.
 >
@@ -346,7 +346,7 @@ void unlock() {
 
 رأينا حتى الآن نوعًا واحدًا من الدعم الذي يستطيع نظام التشغيل تقديمه لبناء قفل أكثر فعالية في مكتبة خيوط. وتوفّر أنظمة تشغيل أخرى دعمًا مشابهًا؛ والتفاصيل تختلف.
 
-فمثلًا يوفّر لينكس futex، وهو شبيه بواجهة Solaris لكنه يقدّم وظائف أكثر داخل النواة. وتحديدًا، لكل futex موضع ذاكرة مادية محدّد مرتبط به، وطابور داخل النواة خاص بذلك الـfutex. ويستطيع المستدعون استخدام نداءات futex (الموصوفة أدناه) للنوم والإيقاظ حسب الحاجة.
+فمثلًا يوفّر لينكس futex، وهو شبيه بواجهة Solaris لكنه يقدّم وظائف أكثر داخل النواة. وتحديدًا، لكل futex موضع ذاكرة مادية محدّد مرتبط به، وطابور داخل النواة خاص بذلك الـ futex. ويستطيع المستدعون استخدام نداءات futex (الموصوفة أدناه) للنوم والإيقاظ حسب الحاجة.
 
 ![الشكل 28.10](/images/ostep/fig-threads-locks-10.png)
 
@@ -374,37 +374,37 @@ void unlock() {
 
 ## References (المراجع)
 
-> [D91] «Just Win, Baby: Al Davis and His Raiders» لـGlenn Dickey. Harcourt، 1991. الكتاب الذي يدور حول آل ديفيس ومقولته الشهيرة. أو، نفترض، الكتاب يدور أكثر حول آل ديفيس وRaiders، وليس كثيرًا حول المقولة. ولنكن واضحين: نحن لا نوصي بهذا الكتاب، لكننا احتجنا إلى إحالة فحسب.
+> [D91] «Just Win, Baby: Al Davis and His Raiders» لـ Glenn Dickey. Harcourt، 1991. الكتاب الذي يدور حول آل ديفيس ومقولته الشهيرة. أو، نفترض، الكتاب يدور أكثر حول آل ديفيس وRaiders، وليس كثيرًا حول المقولة. ولنكن واضحين: نحن لا نوصي بهذا الكتاب، لكننا احتجنا إلى إحالة فحسب.
 
-> [D+13] «Everything You Always Wanted to Know about Synchronization but Were Afraid to Ask» لـTudor David وRachid Guerraoui وVasileios Trigonakis. SOSP '13، منتجع نيماكولين وودلاندز، بنسلفانيا، نوفمبر 2013. ورقة ممتازة تقارن طرقًا كثيرة مختلفة لبناء الأقفال باستخدام البدائيات العتادية. من الرائع أن ترى كم من الأفكار يعمل على العتاد الحديث.
+> [D+13] «Everything You Always Wanted to Know about Synchronization but Were Afraid to Ask» لـ Tudor David وRachid Guerraoui وVasileios Trigonakis. SOSP '13، منتجع نيماكولين وودلاندز، بنسلفانيا، نوفمبر 2013. ورقة ممتازة تقارن طرقًا كثيرة مختلفة لبناء الأقفال باستخدام البدائيات العتادية. من الرائع أن ترى كم من الأفكار يعمل على العتاد الحديث.
 
-> [D68] «Cooperating sequential processes» لـEdsger W. Dijkstra. 1968. متاح على الإنترنت هنا: http://www.cs.utexas.edu/users/EWD/ewd01xx/EWD123.PDF. من أوائل الأوراق المؤسِّسة. يناقش كيف طرح دايكسترا مشكلة التزامن الأصلية، وحل ديكر.
+> [D68] «Cooperating sequential processes» لـ Edsger W. Dijkstra. 1968. متاح على الإنترنت هنا: http://www.cs.utexas.edu/users/EWD/ewd01xx/EWD123.PDF. من أوائل الأوراق المؤسِّسة. يناقش كيف طرح دايكسترا مشكلة التزامن الأصلية، وحل ديكر.
 
-> [H93] «MIPS R4000 Microprocessor User's Manual» لـJoe Heinrich. Prentice-Hall، يونيو 1993. متاح: http://cag.csail.mit.edu/raw/documents/R4400 Uman book Ed2.pdf. دليل مستخدم MIPS القديم. نزّله ما دام موجودًا.
+> [H93] «MIPS R4000 Microprocessor User's Manual» لـ Joe Heinrich. Prentice-Hall، يونيو 1993. متاح: http://cag.csail.mit.edu/raw/documents/R4400 Uman book Ed2.pdf. دليل مستخدم MIPS القديم. نزّله ما دام موجودًا.
 
-> [H91] «Wait-free Synchronization» لـMaurice Herlihy. ACM TOPLAS، المجلد 13: 1، يناير 1991. ورقة معلَمة تقدّم مقاربة مختلفة لبناء بنى بيانات متزامنة. وبسبب التعقيد الكامن فيها، كان قبول بعض هذه الأفكار في النشر بطيئًا.
+> [H91] «Wait-free Synchronization» لـ Maurice Herlihy. ACM TOPLAS، المجلد 13: 1، يناير 1991. ورقة معلَمة تقدّم مقاربة مختلفة لبناء بنى بيانات متزامنة. وبسبب التعقيد الكامن فيها، كان قبول بعض هذه الأفكار في النشر بطيئًا.
 
-> [L81] «Observations on the Development of an Operating System» لـHugh Lauer. SOSP '81، باسيفيك غروف، كاليفورنيا، ديسمبر 1981. استذكار يجب قراءته عن تطوير نظام Pilot، وهو نظام تشغيل مبكر للحواسيب الشخصية. ممتع ومليء بالبصائر.
+> [L81] «Observations on the Development of an Operating System» لـ Hugh Lauer. SOSP '81، باسيفيك غروف، كاليفورنيا، ديسمبر 1981. استذكار يجب قراءته عن تطوير نظام Pilot، وهو نظام تشغيل مبكر للحواسيب الشخصية. ممتع ومليء بالبصائر.
 
 > [L09] «glibc 2.9 (include Linux pthreads implementation)» لمؤلفين كثُر. متاح هنا: http://ftp.gnu.org/gnu/glibc. وانظر خصوصًا المجلد الفرعي nptl حيث ستجد معظم دعم pthread في لينكس اليوم.
 
-> [M82] «The Architecture of the Burroughs B5000: 20 Years Later and Still Ahead of the Times?» لـA. Mayer. 1982. متاح: www.ajwm.net/amayer/papers/B5000.html. «إنها (RDLK) عملية غير قابلة للتجزئة تقرأ من موضع ذاكرة وتكتب فيه.» ومن ثمّ فإن RDLK اختبار وضبط! وقد أنشأ ديف داهم أقفال دوران («أقفال الطنين») وقفلًا ثنائي الطور يُسمّى «أقفال داهم».
+> [M82] «The Architecture of the Burroughs B5000: 20 Years Later and Still Ahead of the Times?» لـ A. Mayer. 1982. متاح: www.ajwm.net/amayer/papers/B5000.html. «إنها (RDLK) عملية غير قابلة للتجزئة تقرأ من موضع ذاكرة وتكتب فيه.» ومن ثمّ فإن RDLK اختبار وضبط! وقد أنشأ ديف داهم أقفال دوران («أقفال الطنين») وقفلًا ثنائي الطور يُسمّى «أقفال داهم».
 
-> [M15] «OSSpinLock Is Unsafe» لـJ. McCall. mjtsai.com/blog/2015/12/16/osspinlock-is-unsafe. استدعاء OSSpinLock على جهاز Mac غير آمن عند استخدام خيوط بأولويات مختلفة — فقد تدور إلى الأبد! فاحذر يا متعصبي Mac، فحتى نظامكم الجبار قد يكون أقل من كامل...
+> [M15] «OSSpinLock Is Unsafe» لـ J. McCall. mjtsai.com/blog/2015/12/16/osspinlock-is-unsafe. استدعاء OSSpinLock على جهاز Mac غير آمن عند استخدام خيوط بأولويات مختلفة — فقد تدور إلى الأبد! فاحذر يا متعصبي Mac، فحتى نظامكم الجبار قد يكون أقل من كامل...
 
-> [MS91] «Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors» لـJohn M. Mellor-Crummey وM. L. Scott. ACM TOCS، المجلد 9، العدد 1، فبراير 1991. مسح ممتاز وشامل لخوارزميات قفل مختلفة. غير أنه لا يُستخدم أي دعم من نظام التشغيل، بل تعليمات عتادية بارعة فحسب.
+> [MS91] «Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors» لـ John M. Mellor-Crummey وM. L. Scott. ACM TOCS، المجلد 9، العدد 1، فبراير 1991. مسح ممتاز وشامل لخوارزميات قفل مختلفة. غير أنه لا يُستخدم أي دعم من نظام التشغيل، بل تعليمات عتادية بارعة فحسب.
 
-> [P81] «Myths About the Mutual Exclusion Problem» لـG.L. Peterson. Information Processing Letters، 12(3)، الصفحتان 115–116، 1981. خوارزمية بيترسون مقدَّمة هنا.
+> [P81] «Myths About the Mutual Exclusion Problem» لـ G.L. Peterson. Information Processing Letters، 12(3)، الصفحتان 115–116، 1981. خوارزمية بيترسون مقدَّمة هنا.
 
-> [R97] «What Really Happened on Mars?» لـGlenn E. Reeves. متاح على موقعنا: https://pages.cs.wisc.edu/%7Eremzi/OSTEP/Citations/mars.html. وصف لانقلاب الأولوية على مسبار Mars Pathfinder. صحة الشيفرة المتزامنة تهمّ، خصوصًا في الفضاء!
+> [R97] «What Really Happened on Mars?» لـ Glenn E. Reeves. متاح على موقعنا: https://pages.cs.wisc.edu/%7Eremzi/OSTEP/Citations/mars.html. وصف لانقلاب الأولوية على مسبار Mars Pathfinder. صحة الشيفرة المتزامنة تهمّ، خصوصًا في الفضاء!
 
-> [S05] «Guide to porting from Solaris to Linux on x86» لـAjay Sood، 29 أبريل 2005. متاح: http://www.ibm.com/developerworks/linux/library/l-solar/.
+> [S05] «Guide to porting from Solaris to Linux on x86» لـ Ajay Sood، 29 أبريل 2005. متاح: http://www.ibm.com/developerworks/linux/library/l-solar/.
 
-> [S09] «OpenSolaris Thread Library» لـSun. الشيفرة: src.opensolaris.org/source/xref/onnv/onnv-gate/usr/src/lib/libc/port/threads/synch.c. مثير للاهتمام، وإن كان لا أحد يعرف ما سيحدث الآن وقد صارت Sun ملكًا لـOracle. شكرًا لمايك سويفت على الإشارة.
+> [S09] «OpenSolaris Thread Library» لـ Sun. الشيفرة: src.opensolaris.org/source/xref/onnv/onnv-gate/usr/src/lib/libc/port/threads/synch.c. مثير للاهتمام، وإن كان لا أحد يعرف ما سيحدث الآن وقد صارت Sun ملكًا لـ Oracle. شكرًا لمايك سويفت على الإشارة.
 
 > [W09] «Load-Link, Store-Conditional» لمؤلفين كثُر. en.wikipedia.org/wiki/Load-Link/Store-Conditional. هل تصدّق أننا أحلنا إلى ويكيبيديا؟ لكننا وجدنا المعلومات هناك، وشعرنا أنه خطأ ألا نفعل. ثم إنها كانت مفيدة، إذ سردت التعليمات المختلفة للمعماريات: ldl_l/stl_c وldq_l/stq_c (Alpha)، وlwarx/stwcx (PowerPC)، وll/sc (MIPS)، وldrex/strex (ARM). في الحقيقة إن ويكيبيديا مذهلة، فلا تكن قاسيًا جدًا، حسنًا؟
 
-> [WG00] «The SPARC Architecture Manual: Version 9» لـD. Weaver وT. Germond. SPARC International، 2000. http://www.sparc.org/standards/SPARCV9.pdf. وانظر الموقع: developers.sun.com/solaris/articles/atomic_sparc/ لمزيد عن العمليات الذرّية.
+> [WG00] «The SPARC Architecture Manual: Version 9» لـ D. Weaver وT. Germond. SPARC International، 2000. http://www.sparc.org/standards/SPARCV9.pdf. وانظر الموقع: developers.sun.com/solaris/articles/atomic_sparc/ لمزيد عن العمليات الذرّية.
 
 ## Homework (Simulation) (الواجب: محاكاة)
 

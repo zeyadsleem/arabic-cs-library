@@ -38,7 +38,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ## 49.2 On To NFS (نحو NFS)
 
-من أوائل الأنظمة الموزّعة وأكثرها نجاحًا نظام طوّرته صن ميكروسيستمز (Sun Microsystems)، ويُعرف بنظام صن لملفات الشبكة (Sun Network File System) أو NFS [S86]. وقد اختارت صن عند تعريف NFS مقاربة غير معتادة: فبدلًا من بناء نظام مغلق ومملوك، طوّرت بروتوكولًا مفتوحًا يحدّد ببساطة صيغ الرسائل الدقيقة التي سيستخدمها العملاء والخوادم للتواصل. وهكذا أمكن لجماعات مختلفة أن تطوّر خوادم NFS خاصة بها وتتنافس في سوق NFS مع الحفاظ على قابلية التشغيل البيني. وقد نجح ذلك: فاليوم شركات كثيرة تبيع خوادم NFS (ومنها Oracle/Sun وNetApp [HLM94] وEMC وIBM وغيرها)، والنجاح الواسع لـNFS يُعزى على الأرجح إلى هذه المقاربة «السوق المفتوحة».
+من أوائل الأنظمة الموزّعة وأكثرها نجاحًا نظام طوّرته صن ميكروسيستمز (Sun Microsystems)، ويُعرف بنظام صن لملفات الشبكة (Sun Network File System) أو NFS [S86]. وقد اختارت صن عند تعريف NFS مقاربة غير معتادة: فبدلًا من بناء نظام مغلق ومملوك، طوّرت بروتوكولًا مفتوحًا يحدّد ببساطة صيغ الرسائل الدقيقة التي سيستخدمها العملاء والخوادم للتواصل. وهكذا أمكن لجماعات مختلفة أن تطوّر خوادم NFS خاصة بها وتتنافس في سوق NFS مع الحفاظ على قابلية التشغيل البيني. وقد نجح ذلك: فاليوم شركات كثيرة تبيع خوادم NFS (ومنها Oracle/Sun وNetApp [HLM94] وEMC وIBM وغيرها)، والنجاح الواسع لـ NFS يُعزى على الأرجح إلى هذه المقاربة «السوق المفتوحة».
 
 ## 49.3 Focus: Simple And Fast Server Crash Recovery (التركيز: استعادة سريعة وبسيطة من عطل الخادم)
 
@@ -80,7 +80,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 يمكنك أن تتخيّل مقبض الملف بوصفه ثلاثة مكوّنات مهمة: معرّف وحدة تخزين (volume identifier)، ورقم عقدة (inode number)، ورقم جيل (generation number)؛ وهذه الثلاثة معًا تشكّل معرّفًا فريدًا لملف أو دليل يريد العميل الوصول إليه. فمعرّف وحدة التخزين يخبر الخادم أي نظام ملفات يعنيه الطلب (فخادم NFS يستطيع تصدير أكثر من نظام ملفات)؛ ورقم العقدة يخبر الخادم أي ملف داخل ذلك القسم يصل إليه الطلب. وأخيرًا، يلزم رقم الجيل عند إعادة استخدام رقم عقدة؛ فبزيادته كلما أُعيد استخدام رقم عقدة، يضمن الخادم أن عميلًا يحمل مقبض ملف قديمًا لا يستطيع أن يصل مصادفةً إلى الملف المُخصَّص حديثًا.
 
-وفيما يلي ملخّص لبعض الأجزاء المهمة من البروتوكول؛ والبروتوكول الكامل متاح في مكان آخر (انظر كتاب Callaghan للحصول على عرض ممتاز ومفصّل لـNFS [C00]).
+وفيما يلي ملخّص لبعض الأجزاء المهمة من البروتوكول؛ والبروتوكول الكامل متاح في مكان آخر (انظر كتاب Callaghan للحصول على عرض ممتاز ومفصّل لـ NFS [C00]).
 
 - `NFSPROC_GETATTR`: مقبض ملف؛ يعيد: السمات (attributes).
 - `NFSPROC_SETATTR`: مقبض ملف وسمات؛ يعيد: السمات.
@@ -205,7 +205,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ## 49.11 Implications On Server-Side Write Buffering (التبعات على التخزين المؤقت للكتابة في جهة الخادم)
 
-كان تركيزنا حتى الآن على التخزين المؤقت عند العميل، وهنا تنشأ معظم المسائل المثيرة. غير أن خوادم NFS تميل إلى أن تكون آلات مجهّزة تجهيزًا جيدًا وبmemory كبيرة أيضًا، ومن ثمّ لديها شواغل تخزين timer كذلك. فحين تُقرأ البيانات (والبيانات الوصفية) من الـ disk، يُبقيها خادم NFS في الـ memory، فلا تذهب القراءات اللاحقة لتلك البيانات (وتلك البيانات الوصفية) إلى الـ disk، وهو تعزيز (صغير) محتمل للـ performance.
+كان تركيزنا حتى الآن على التخزين المؤقت عند العميل، وهنا تنشأ معظم المسائل المثيرة. غير أن خوادم NFS تميل إلى أن تكون آلات مجهّزة تجهيزًا جيدًا وبـ memory كبيرة أيضًا، ومن ثمّ لديها شواغل تخزين timer كذلك. فحين تُقرأ البيانات (والبيانات الوصفية) من الـ disk، يُبقيها خادم NFS في الـ memory، فلا تذهب القراءات اللاحقة لتلك البيانات (وتلك البيانات الوصفية) إلى الـ disk، وهو تعزيز (صغير) محتمل للـ performance.
 
 والأكثر إثارة للاهتمام حالة التخزين المؤقت للكتابات. فخادم NFS لا يجوز له إطلاقًا أن يعيد نجاحًا على طلب بروتوكول WRITE قبل أن تُدفع الكتابة إلى تخزين مستقر (إلى الـ disk أو إلى أي جهاز دائم آخر مثلًا). فمع أن الخادم يستطيع وضع نسخة من البيانات في ذاكرته، فإن إعادة النجاح إلى العميل على طلب بروتوكول WRITE قد تؤدي إلى سلوك غير صحيح؛ أتستطيع أن تكتشف السبب؟
 
@@ -254,33 +254,33 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
 
 ## References (المراجع)
 
-> [AKW88] «The AWK Programming Language» لـAlfred V. Aho وBrian W. Kernighan وPeter
+> [AKW88] «The AWK Programming Language» لـ Alfred V. Aho وBrian W. Kernighan وPeter
 >
 > J. Weinberger. Pearson، 1988 (الطبعة الأولى). كتاب موجز وبديع عن awk. وقد تسنّت لنا مرة
 >
-> متعة لقاء Peter Weinberger؛ وحين عرّف بنفسه قال «أنا Peter Weinberger، كما تعرف، حرف W في awk؟» وبوصفنا من أشدّ المعجبين بـawk، كانت تلك لحظة تُتذوّق. فقال أحدنا (Remzi) حينها:
+> متعة لقاء Peter Weinberger؛ وحين عرّف بنفسه قال «أنا Peter Weinberger، كما تعرف، حرف W في awk؟» وبوصفنا من أشدّ المعجبين بـ awk، كانت تلك لحظة تُتذوّق. فقال أحدنا (Remzi) حينها:
 >
 > «أحبّ awk! وأحبّ خصوصًا الكتاب، فهو يجعل كل شيء واضحًا على نحو بديع». فأجاب Weinberger
 >
 > (بوجه كاسف): «آه، Kernighan هو من كتب الكتاب».
 
-> [C00] «NFS Illustrated» لـBrent Callaghan. Addison-Wesley Professional Computing Series،
+> [C00] «NFS Illustrated» لـ Brent Callaghan. Addison-Wesley Professional Computing Series،
 
-> [ES03] «New NFS Tracing Tools and Techniques for System Analysis» لـDaniel Ellard و
+> [ES03] «New NFS Tracing Tools and Techniques for System Analysis» لـ Daniel Ellard و
 >
-> Margo Seltzer. LISA '03، سان دييغو، كاليفورنيا. تحليل دقيق ومتقن لـNFS أُجري عبر
+> Margo Seltzer. LISA '03، سان دييغو، كاليفورنيا. تحليل دقيق ومتقن لـ NFS أُجري عبر
 >
 > التتبّع السلبي. فبمراقبة حركة الشبكة فحسب، يُظهر المؤلفان كيف يُستخرج قدر هائل
 >
 > من الفهم لـ file system.
 
-> [HLM94] «File System Design for an NFS File Server Appliance» لـDave Hitz وJames Lau و
+> [HLM94] «File System Design for an NFS File Server Appliance» لـ Dave Hitz وJames Lau و
 >
 > Michael Malcolm. USENIX Winter 1994، سان فرانسيسكو، كاليفورنيا، 1994. تأثّر Hitz وآخرون
 >
 > تأثيرًا كبيرًا بالأعمال السابقة على أنظمة الملفات ذات البنية السجلية.
 
-> [K86] «Vnodes: An Architecture for Multiple File System Types in Sun UNIX» لـSteve R.
+> [K86] «Vnodes: An Architecture for Multiple File System Types in Sun UNIX» لـ Steve R.
 >
 > Kleiman. USENIX Summer '86، أتلانتا، جورجيا. تُظهر هذه الورقة كيف تُبنى معمارية مرنة
 >
@@ -288,47 +288,47 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
 >
 > أن تتعايش. وهي الآن مستخدمة في كل نظام تشغيل حديث تقريبًا بشكل ما.
 
-> [NT94] «Kerberos: An Authentication Service for Computer Networks» لـB. Clifford Neu-
+> [NT94] «Kerberos: An Authentication Service for Computer Networks» لـ B. Clifford Neu-
 >
 > man وTheodore Ts'o. IEEE Communications، 32(9):33-38، سبتمبر 1994. Kerberos خدمة مصادقة
 >
 > مبكرة وشديدة التأثير. وربما ينبغي لنا أن نكتب فصلًا في كتاب عنها في وقت ما...
 
-> [O91] «The Role of Distributed State» لـJohn K. Ousterhout. 1991. متاح على هذا الموقع:
+> [O91] «The Role of Distributed State» لـ John K. Ousterhout. 1991. متاح على هذا الموقع:
 >
 > ftp://ftp.cs.berkeley.edu/ucb/sprite/papers/state.ps. مناقشة قليلة الإحالة
 >
 > للحالة الموزّعة؛ ومنظور أوسع للمشكلات والتحديات.
 
-> [P+94] «NFS Version 3: Design and Implementation» لـBrian Pawlowski وChet Juszczak وPeter
+> [P+94] «NFS Version 3: Design and Implementation» لـ Brian Pawlowski وChet Juszczak وPeter
 >
 > Staubach وCarl Smith وDiane Lebel وDave Hitz. USENIX Summer 1994، الصفحات 137-152. التعديلات
 >
 > الصغيرة التي يقوم عليها الإصدار 3 من NFS.
 
-> [P+00] «The NFS version 4 protocol» لـBrian Pawlowski وDavid Noveck وDavid Robinson و
+> [P+00] «The NFS version 4 protocol» لـ Brian Pawlowski وDavid Noveck وDavid Robinson و
 >
 > Robert Thurlow. المؤتمر الدولي الثاني لإدارة الأنظمة والشبكات (SANE)
 
-> [RO91] «The Design and Implementation of the Log-structured File System» لـMendel Rosen-
+> [RO91] «The Design and Implementation of the Log-structured File System» لـ Mendel Rosen-
 >
 > blum وJohn Ousterhout. Symposium on Operating Systems Principles (SOSP)، 1991. نظام LFS
 >
 > مرة أخرى. لا، لا يمكن للمرء أن يحصل على ما يكفيه من LFS أبدًا.
 
-> [S86] «The Sun Network File System: Design, Implementation and Experience» لـRussel
+> [S86] «The Sun Network File System: Design, Implementation and Experience» لـ Russel
 >
 > Sandberg. USENIX Summer 1986. ورقة NFS الأصلية؛ ومع أنها قراءة صعبة بعض الشيء،
 >
 > فمن الجدير أن ترى مصدر هذه الأفكار البديمة.
 
-> [Sun89] «NFS: Network File System Protocol Specification» لـSun Microsystems, Inc. طلب
+> [Sun89] «NFS: Network File System Protocol Specification» لـ Sun Microsystems, Inc. طلب
 >
 > التعليقات: 1094، مارس 1989. متاح على: http://www.ietf.org/rfc/rfc1094.txt.
 >
 > المواصفة المخيفة؛ اقرأها إن كان لا بدّ، أي إن كنت تُدفع لكي تقرأها. ونأمل أن تُدفع كثيرًا.
 
-> [V72] «La Begueule» لـFrancois-Marie Arouet المعروف بـVoltaire. نُشر في 1772. قال Voltaire
+> [V72] «La Begueule» لـ Francois-Marie Arouet المعروف بـ Voltaire. نُشر في 1772. قال Voltaire
 >
 > أشياء ذكية كثيرة، وهذا مثال واحد فحسب. فمثلًا قال Voltaire أيضًا «إن كان في أرضك دينان،
 >

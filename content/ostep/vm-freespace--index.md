@@ -292,17 +292,17 @@ head   10   15   20   NULL
 
 ## References (المراجع)
 
-> [B+00] «Hoard: A Scalable Memory Allocator for Multithreaded Applications» لـEmery D. Berger وKathryn S. McKinley وRobert D. Blumofe وPaul R. Wilson. ASPLOS-IX، نوفمبر 2000. مخصِّص بيرغر ورفاقه الممتاز للأنظمة متعددة المعالجات. فهو، إضافة إلى كونه ورقة ممتعة، يُستخدم في الممارسة العملية أيضًا!
+> [B+00] «Hoard: A Scalable Memory Allocator for Multithreaded Applications» لـ Emery D. Berger وKathryn S. McKinley وRobert D. Blumofe وPaul R. Wilson. ASPLOS-IX، نوفمبر 2000. مخصِّص بيرغر ورفاقه الممتاز للأنظمة متعددة المعالجات. فهو، إضافة إلى كونه ورقة ممتعة، يُستخدم في الممارسة العملية أيضًا!
 
-> [B94] «The Slab Allocator: An Object-Caching Kernel Memory Allocator» لـJeff Bonwick. USENIX '94. ورقة رائعة عن كيفية بناء مخصِّص لنواة نظام تشغيل، ومثال عظيم على كيفية التخصص لأحجام أجسام شائعة معيّنة.
+> [B94] «The Slab Allocator: An Object-Caching Kernel Memory Allocator» لـ Jeff Bonwick. USENIX '94. ورقة رائعة عن كيفية بناء مخصِّص لنواة نظام تشغيل، ومثال عظيم على كيفية التخصص لأحجام أجسام شائعة معيّنة.
 
-> [E06] «A Scalable Concurrent malloc(3) Implementation for FreeBSD» لـJason Evans. أبريل 2006. http://people.freebsd.org/~jasone/jemalloc/bsdcan2006/jemalloc.pdf. نظرة مفصلة إلى كيفية بناء مخصِّص حديث حقيقي للاستخدام في المعالجات المتعددة. ومخصِّص «jemalloc» مستخدم على نطاق واسع اليوم، في FreeBSD وNetBSD وMozilla Firefox وفيسبوك.
+> [E06] «A Scalable Concurrent malloc(3) Implementation for FreeBSD» لـ Jason Evans. أبريل 2006. http://people.freebsd.org/~jasone/jemalloc/bsdcan2006/jemalloc.pdf. نظرة مفصلة إلى كيفية بناء مخصِّص حديث حقيقي للاستخدام في المعالجات المتعددة. ومخصِّص «jemalloc» مستخدم على نطاق واسع اليوم، في FreeBSD وNetBSD وMozilla Firefox وفيسبوك.
 
-> [K65] «A Fast Storage Allocator» لـKenneth C. Knowlton. Communications of the ACM، المجلد 8:10، أكتوبر 1965. المرجع الشائع للتخصيص الرفيقي. حقيقة غريبة عشوائية: ينسب كنوث فكرةَ هذا لا إلى نوولتون بل إلى هاري ماركويتز، خبير اقتصادي حائز على جائزة نوبل. وحقيقة غريبة أخرى: يتواصل كنوث بكل رسائله الإلكترونية عبر سكرتيرة؛ فهو لا يرسل البريد الإلكتروني بنفسه، بل يخبر سكرتيرته بالرسالة التي يريد إرسالها ثم تقوم السكرتيرة بعمل إرسالها. والحقيقة الأخيرة عن كنوث: أنه أنشأ TeX، الأداة المستخدمة في تنضيد هذا الكتاب. إنه برنامج مذهل[^4].
+> [K65] «A Fast Storage Allocator» لـ Kenneth C. Knowlton. Communications of the ACM، المجلد 8:10، أكتوبر 1965. المرجع الشائع للتخصيص الرفيقي. حقيقة غريبة عشوائية: ينسب كنوث فكرةَ هذا لا إلى نوولتون بل إلى هاري ماركويتز، خبير اقتصادي حائز على جائزة نوبل. وحقيقة غريبة أخرى: يتواصل كنوث بكل رسائله الإلكترونية عبر سكرتيرة؛ فهو لا يرسل البريد الإلكتروني بنفسه، بل يخبر سكرتيرته بالرسالة التي يريد إرسالها ثم تقوم السكرتيرة بعمل إرسالها. والحقيقة الأخيرة عن كنوث: أنه أنشأ TeX، الأداة المستخدمة في تنضيد هذا الكتاب. إنه برنامج مذهل[^4].
 
-> [S15] «Understanding glibc malloc» لـSploitfun. فبراير 2015. sploitfun.wordpress.com/2015/02/10/understanding-glibc-malloc/. نظرة عميقة في كيفية عمل مخصِّص glibc. مفصل بشكل مذهل وقراءة رائعة جدًا.
+> [S15] «Understanding glibc malloc» لـ Sploitfun. فبراير 2015. sploitfun.wordpress.com/2015/02/10/understanding-glibc-malloc/. نظرة عميقة في كيفية عمل مخصِّص glibc. مفصل بشكل مذهل وقراءة رائعة جدًا.
 
-> [W+95] «Dynamic Storage Allocation: A Survey and Critical Review» لـPaul R. Wilson وMark S. Johnstone وMichael Neely وDavid Boles. ورشة العمل الدولية لإدارة الذاكرة، اسكتلندا، المملكة المتحدة، سبتمبر 1995. مسح ممتاز وبعيد المدى لجوانب كثيرة من تخصيص الذاكرة. تفاصيل أكثر بكثير مما يمكن الخوض فيه في هذا الفصل الصغير!
+> [W+95] «Dynamic Storage Allocation: A Survey and Critical Review» لـ Paul R. Wilson وMark S. Johnstone وMichael Neely وDavid Boles. ورشة العمل الدولية لإدارة الذاكرة، اسكتلندا، المملكة المتحدة، سبتمبر 1995. مسح ممتاز وبعيد المدى لجوانب كثيرة من تخصيص الذاكرة. تفاصيل أكثر بكثير مما يمكن الخوض فيه في هذا الفصل الصغير!
 
 ## Homework (Simulation) (الواجب: محاكاة)
 

@@ -194,17 +194,17 @@ strcpy(dst, src); // work properly
 
 ## References (المراجع)
 
-> [HJ92] «Purify: Fast Detection of Memory Leaks and Access Errors» لـR. Hastings وB. Joyce. USENIX Winter '92. الورقة التي تقف خلف أداة Purify الرائعة، التي صارت الآن منتجًا تجاريًا.
+> [HJ92] «Purify: Fast Detection of Memory Leaks and Access Errors» لـ R. Hastings وB. Joyce. USENIX Winter '92. الورقة التي تقف خلف أداة Purify الرائعة، التي صارت الآن منتجًا تجاريًا.
 
-> [KR88] «The C Programming Language» لـBrian Kernighan وDennis Ritchie. Prentice-Hall، 1988. كتاب سي، من مطوّري سي. اقرأه مرة، واكتب بعض البرامج، ثم اقرأه مرة أخرى، ثم أبقِه قريبًا من مكتبك أو حيثما تبرمج.
+> [KR88] «The C Programming Language» لـ Brian Kernighan وDennis Ritchie. Prentice-Hall، 1988. كتاب سي، من مطوّري سي. اقرأه مرة، واكتب بعض البرامج، ثم اقرأه مرة أخرى، ثم أبقِه قريبًا من مكتبك أو حيثما تبرمج.
 
-> [N+07] «Exterminator: Automatically Correcting Memory Errors with High Probability» لـG. Novark وE. D. Berger وB. G. Zorn. PLDI 2007، سان دييغو، كاليفورنيا. ورقة رائعة عن اكتشاف أخطاء الذاكرة وتصحيحها تلقائيًا، ونظرة عامة ممتازة على كثير من الأخطاء الشائعة في برامج سي وسي بلس بلس. وتتوافر نسخة موسّعة من هذه الورقة في CACM (المجلد 51، العدد 12، ديسمبر 2008).
+> [N+07] «Exterminator: Automatically Correcting Memory Errors with High Probability» لـ G. Novark وE. D. Berger وB. G. Zorn. PLDI 2007، سان دييغو، كاليفورنيا. ورقة رائعة عن اكتشاف أخطاء الذاكرة وتصحيحها تلقائيًا، ونظرة عامة ممتازة على كثير من الأخطاء الشائعة في برامج سي وسي بلس بلس. وتتوافر نسخة موسّعة من هذه الورقة في CACM (المجلد 51، العدد 12، ديسمبر 2008).
 
-> [SN05] «Using Valgrind to Detect Undefined Value Errors with Bit-precision» لـJ. Seward وN. Nethercote. USENIX '05. كيف تُستخدم valgrind لاكتشاف أنواع معيّنة من الأخطاء.
+> [SN05] «Using Valgrind to Detect Undefined Value Errors with Bit-precision» لـ J. Seward وN. Nethercote. USENIX '05. كيف تُستخدم valgrind لاكتشاف أنواع معيّنة من الأخطاء.
 
-> [SR05] «Advanced Programming in the UNIX Environment» لـW. Richard Stevens وStephen A. Rago. Addison-Wesley، 2005. قلناها من قبل وسنقولها مرة أخرى: اقرأ هذا الكتاب مرات كثيرة واستعمله مرجعًا كلما ارتبت في أمر. ويُدهش المؤلفان في كل مرة يقرآن فيها شيئًا في هذا الكتاب بأنهما يتعلمان شيئًا جديدًا، حتى بعد سنوات طويلة من البرمجة بسي.
+> [SR05] «Advanced Programming in the UNIX Environment» لـ W. Richard Stevens وStephen A. Rago. Addison-Wesley، 2005. قلناها من قبل وسنقولها مرة أخرى: اقرأ هذا الكتاب مرات كثيرة واستعمله مرجعًا كلما ارتبت في أمر. ويُدهش المؤلفان في كل مرة يقرآن فيها شيئًا في هذا الكتاب بأنهما يتعلمان شيئًا جديدًا، حتى بعد سنوات طويلة من البرمجة بسي.
 
-> [W06] «Survey on Buffer Overflow Attacks and Countermeasures» لـT. Werthman. متاح على: www.nds.rub.de/lehre/seminar/SS06/Werthmann BufferOverflow.pdf. مسح جيد لهجمات تجاوز المخزن المؤقّت وبعض المشكلات الأمنية التي تسبّبها. ويحيل إلى كثير من الاستغلالات الشهيرة.
+> [W06] «Survey on Buffer Overflow Attacks and Countermeasures» لـ T. Werthman. متاح على: www.nds.rub.de/lehre/seminar/SS06/Werthmann BufferOverflow.pdf. مسح جيد لهجمات تجاوز المخزن المؤقّت وبعض المشكلات الأمنية التي تسبّبها. ويحيل إلى كثير من الاستغلالات الشهيرة.
 
 ## Homework (Code) (الواجب: شيفرة)
 

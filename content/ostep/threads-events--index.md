@@ -123,7 +123,7 @@ int aio_read(struct aiocb *aiocbp);
 
 غير أن ثمة قطعة أخيرة من الأحجية يجب أن نحلّها. كيف نعرف متى يكتمل الإدخال/الإخراج، ومن ثمّ أن المخزن المؤقت (الذي تشير إليه aio_buf) صار يحوي البيانات المطلوبة؟
 
-ثمة واجهة أخيرة لازمة. وعلى جهاز Mac تُشار إليها (على نحو مربك بعض الشيء) بـaio_error(). والواجهة تبدو هكذا:
+ثمة واجهة أخيرة لازمة. وعلى جهاز Mac تُشار إليها (على نحو مربك بعض الشيء) بـ aio_error(). والواجهة تبدو هكذا:
 
 ```
 int aio_error(const struct aiocb *aiocbp);
@@ -206,21 +206,21 @@ rc = write(sd, buffer, size);
 
 ## References (المراجع)
 
-> [A+02] «Cooperative Task Management Without Manual Stack Management» لـAtul Adya وJon Howell وMarvin Theimer وWilliam J. Bolosky وJohn R. Douceur. USENIX ATC '02، مونتيري، كاليفورنيا، يونيو 2002. هذه الورقة الجوهرية أول من بيّن بوضوح بعض صعوبات التزامن القائم على الأحداث، واقترح بعض الحلول البسيطة، واستكشف أيضًا الفكرة الأكثر جنونًا بدمج نمطَي إدارة التزامن في تطبيق واحد!
+> [A+02] «Cooperative Task Management Without Manual Stack Management» لـ Atul Adya وJon Howell وMarvin Theimer وWilliam J. Bolosky وJohn R. Douceur. USENIX ATC '02، مونتيري، كاليفورنيا، يونيو 2002. هذه الورقة الجوهرية أول من بيّن بوضوح بعض صعوبات التزامن القائم على الأحداث، واقترح بعض الحلول البسيطة، واستكشف أيضًا الفكرة الأكثر جنونًا بدمج نمطَي إدارة التزامن في تطبيق واحد!
 
-> [FHK84] «Programming With Continuations» لـDaniel P. Friedman وChristopher T. Haynes وEugene E. Kohlbecker. في Program Transformation and Programming Environments، Springer Verlag، 1984. المرجع الكلاسيكي لهذه الفكرة القديمة من عالم لغات البرمجة. وهي صارت شائعة أكثر وأكثر في بعض اللغات الحديثة.
+> [FHK84] «Programming With Continuations» لـ Daniel P. Friedman وChristopher T. Haynes وEugene E. Kohlbecker. في Program Transformation and Programming Environments، Springer Verlag، 1984. المرجع الكلاسيكي لهذه الفكرة القديمة من عالم لغات البرمجة. وهي صارت شائعة أكثر وأكثر في بعض اللغات الحديثة.
 
 > [N13] «Node.js Documentation» لـالقائمين على بناء node.js. متاح: nodejs.org/api. واحد من الأطر الجديدة الرائعة الكثيرة التي تساعدك على بناء خدمات وتطبيقات ويب بسهولة. وعلى كل مخضرم أنظمة حديث أن يتقن أطرًا كهذه (وعلى الأرجح أكثر من واحد). خصّص الوقت وطوّر شيئًا في أحد هذه العوالم وكن خبيرًا.
 
-> [O96] «Why Threads Are A Bad Idea (for most purposes)» لـJohn Ousterhout. محاضرة بدعوة في USENIX '96، سان دييغو، كاليفورنيا، يناير 1996. محاضرة رائعة عن كيف أن الخيوط ليست ملائمة جدًا للتطبيقات ذات الواجهة الرسومية (لكن الأفكار أعمّ). وقد كوّن Ousterhout كثيرًا من هذه الآراء وهو يطوّر Tcl/Tk، وهي لغة برمجة وأدوات رائعة جعلت تطوير التطبيقات ذات الواجهة الرسومية أسهل مئة مرة مما كان عليه الحال وقتها. ومع أن أدوات Tk الرسومية ما تزال حيّة (في بايثون مثلًا)، يبدو أن Tcl يموت ببطء (للأسف).
+> [O96] «Why Threads Are A Bad Idea (for most purposes)» لـ John Ousterhout. محاضرة بدعوة في USENIX '96، سان دييغو، كاليفورنيا، يناير 1996. محاضرة رائعة عن كيف أن الخيوط ليست ملائمة جدًا للتطبيقات ذات الواجهة الرسومية (لكن الأفكار أعمّ). وقد كوّن Ousterhout كثيرًا من هذه الآراء وهو يطوّر Tcl/Tk، وهي لغة برمجة وأدوات رائعة جعلت تطوير التطبيقات ذات الواجهة الرسومية أسهل مئة مرة مما كان عليه الحال وقتها. ومع أن أدوات Tk الرسومية ما تزال حيّة (في بايثون مثلًا)، يبدو أن Tcl يموت ببطء (للأسف).
 
-> [PDZ99] «Flash: An Efficient and Portable Web Server» لـVivek S. Pai وPeter Druschel وWilly Zwaenepoel. USENIX '99، مونتيري، كاليفورنيا، يونيو 1999. ورقة رائدة عن كيفية بناء خوادم الويب في عصر الإنترنت الناشئ آنذاك. اقرأها لتفهم الأساسيات ولترى أيضًا أفكار المؤلفين عن بناء أنظمة هجينة حين يغيب دعم الإدخال/الإخراج اللامتزامن.
+> [PDZ99] «Flash: An Efficient and Portable Web Server» لـ Vivek S. Pai وPeter Druschel وWilly Zwaenepoel. USENIX '99، مونتيري، كاليفورنيا، يونيو 1999. ورقة رائدة عن كيفية بناء خوادم الويب في عصر الإنترنت الناشئ آنذاك. اقرأها لتفهم الأساسيات ولترى أيضًا أفكار المؤلفين عن بناء أنظمة هجينة حين يغيب دعم الإدخال/الإخراج اللامتزامن.
 
-> [SR05] «Advanced Programming in the UNIX Environment» لـW. Richard Stevens وStephen A. Rago. Addison-Wesley، 2005. مرة أخرى نُحيل إلى الكتاب الكلاسيكي الذي يجب أن يكون على رفّك في برمجة أنظمة يونكس. فإن كان ثمة تفصيل تحتاج إلى معرفته، فهو هنا.
+> [SR05] «Advanced Programming in the UNIX Environment» لـ W. Richard Stevens وStephen A. Rago. Addison-Wesley، 2005. مرة أخرى نُحيل إلى الكتاب الكلاسيكي الذي يجب أن يكون على رفّك في برمجة أنظمة يونكس. فإن كان ثمة تفصيل تحتاج إلى معرفته، فهو هنا.
 
-> [vB+03] «Capriccio: Scalable Threads for Internet Services» لـRob von Behren وJeremy Condit وFeng Zhou وGeorge C. Necula وEric Brewer. SOSP '03، بحيرة جورج، نيويورك، أكتوبر 2003. ورقة عن كيفية جعل الخيوط تعمل على نطاق هائل؛ وهي ردّ على كل العمل القائم على الأحداث الجاري آنذاك.
+> [vB+03] «Capriccio: Scalable Threads for Internet Services» لـ Rob von Behren وJeremy Condit وFeng Zhou وGeorge C. Necula وEric Brewer. SOSP '03، بحيرة جورج، نيويورك، أكتوبر 2003. ورقة عن كيفية جعل الخيوط تعمل على نطاق هائل؛ وهي ردّ على كل العمل القائم على الأحداث الجاري آنذاك.
 
-> [WCB01] «SEDA: An Architecture for Well-Conditioned, Scalable Internet Services» لـMatt Welsh وDavid Culler وEric Brewer. SOSP '01، بانف، كندا، أكتوبر 2001. لفّة جميلة على الخدمة القائمة على الأحداث تجمع الخيوط والطوابير والمعالجة القائمة على الأحداث في كلّ انسيابي واحد. وقد وجدت بعض هذه الأفكار طريقها إلى بنى تحتية لشركات مثل Google وAmazon وغيرهما.
+> [WCB01] «SEDA: An Architecture for Well-Conditioned, Scalable Internet Services» لـ Matt Welsh وDavid Culler وEric Brewer. SOSP '01، بانف، كندا، أكتوبر 2001. لفّة جميلة على الخدمة القائمة على الأحداث تجمع الخيوط والطوابير والمعالجة القائمة على الأحداث في كلّ انسيابي واحد. وقد وجدت بعض هذه الأفكار طريقها إلى بنى تحتية لشركات مثل Google وAmazon وغيرهما.
 
 ## Homework (Code) (الواجب: شيفرة)
 

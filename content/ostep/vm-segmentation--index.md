@@ -161,27 +161,27 @@ Segment                      Offset
 
 ## References (المراجع)
 
-> [CV65] «Introduction and Overview of the Multics System» لـF. J. Corbato وV. A. Vyssotsky. Fall Joint Computer Conference، 1965. واحدة من خمس أوراق قدّمت عن Multics في مؤتمر الحواسيب المشترك الخريفي؛ يا ليتني كنت ذبابة على جدار تلك الغرفة في ذلك اليوم!
+> [CV65] «Introduction and Overview of the Multics System» لـ F. J. Corbato وV. A. Vyssotsky. Fall Joint Computer Conference، 1965. واحدة من خمس أوراق قدّمت عن Multics في مؤتمر الحواسيب المشترك الخريفي؛ يا ليتني كنت ذبابة على جدار تلك الغرفة في ذلك اليوم!
 
-> [DD68] «Virtual Memory, Processes, and Sharing in Multics» لـRobert C. Daley وJack B. Dennis. Communications of the ACM، المجلد 11:5، مايو 1968. ورقة مبكرة عن كيفية إجراء الربط الديناميكي في Multics، وقد كانت متقدمة جدًا على عصرها. ولم يجد الربط الديناميكي طريقه إلى الأنظمة إلا بعد نحو عشرين عامًا، إذ اقتضته مكتبات X-windows الكبيرة. ويقول بعضهم إن هذه المكتبات الكبيرة لـX11 كانت انتقام معهد ماساتشوستس للتكنولوجيا لرفع دعم الربط الديناميكي من الإصدارات المبكرة من يونكس!
+> [DD68] «Virtual Memory, Processes, and Sharing in Multics» لـ Robert C. Daley وJack B. Dennis. Communications of the ACM، المجلد 11:5، مايو 1968. ورقة مبكرة عن كيفية إجراء الربط الديناميكي في Multics، وقد كانت متقدمة جدًا على عصرها. ولم يجد الربط الديناميكي طريقه إلى الأنظمة إلا بعد نحو عشرين عامًا، إذ اقتضته مكتبات X-windows الكبيرة. ويقول بعضهم إن هذه المكتبات الكبيرة لـ X11 كانت انتقام معهد ماساتشوستس للتكنولوجيا لرفع دعم الربط الديناميكي من الإصدارات المبكرة من يونكس!
 
-> [G62] «Fact Segmentation» لـM. N. Greenfield. Proceedings of the SJCC، المجلد 21، مايو 1962. ورقة مبكرة أخرى عن التقطيع؛ مبكرة إلى حد أنها لا تحوي مراجع لأعمال أخرى.
+> [G62] «Fact Segmentation» لـ M. N. Greenfield. Proceedings of the SJCC، المجلد 21، مايو 1962. ورقة مبكرة أخرى عن التقطيع؛ مبكرة إلى حد أنها لا تحوي مراجع لأعمال أخرى.
 
-> [H61] «Program Organization and Record Keeping for Dynamic Storage» لـA. W. Holt. Communications of the ACM، المجلد 4:10، أكتوبر 1961. ورقة مبكرة جدًا وصعبة القراءة عن التقطيع وبعض استخداماته.
+> [H61] «Program Organization and Record Keeping for Dynamic Storage» لـ A. W. Holt. Communications of the ACM، المجلد 4:10، أكتوبر 1961. ورقة مبكرة جدًا وصعبة القراءة عن التقطيع وبعض استخداماته.
 
-> [I09] «Intel 64 and IA-32 Architectures Software Developer's Manuals» لـIntel. 2009. متاحة على: http://www.intel.com/products/processor/manuals. جرّب أن تقرأ عن التقطيع هنا (الفصل 3 في المجلد 3a)؛ سيصدع رأسك، قليلًا على الأقل.
+> [I09] «Intel 64 and IA-32 Architectures Software Developer's Manuals» لـ Intel. 2009. متاحة على: http://www.intel.com/products/processor/manuals. جرّب أن تقرأ عن التقطيع هنا (الفصل 3 في المجلد 3a)؛ سيصدع رأسك، قليلًا على الأقل.
 
-> [K68] «The Art of Computer Programming: Volume I» لـDonald Knuth. Addison-Wesley، 1968. يشتهر Knuth لا بكتبه المبكرة عن فن برمجة الحاسوب فقط، بل بنظام التنضيد TeX الذي ما يزال أداة تنضيد قوية يستخدمها المحترفون اليوم، بل إنه نُضّع به هذا الكتاب نفسه. ومجلداته في الخوارزميات مرجع مبكر عظيم لكثير من الخوارزميات التي تقوم عليها أنظمة الحوسبة اليوم.
+> [K68] «The Art of Computer Programming: Volume I» لـ Donald Knuth. Addison-Wesley، 1968. يشتهر Knuth لا بكتبه المبكرة عن فن برمجة الحاسوب فقط، بل بنظام التنضيد TeX الذي ما يزال أداة تنضيد قوية يستخدمها المحترفون اليوم، بل إنه نُضّع به هذا الكتاب نفسه. ومجلداته في الخوارزميات مرجع مبكر عظيم لكثير من الخوارزميات التي تقوم عليها أنظمة الحوسبة اليوم.
 
-> [L83] «Hints for Computer Systems Design» لـButler Lampson. ACM Operating Systems Review، 15:5، أكتوبر 1983. كنز من النصائح الحكيمة عن كيفية بناء الأنظمة. صعبة القراءة في جلسة واحدة؛ خذها قليلًا قليلًا، كالنبيذ الجيد، أو كدليل مرجعي.
+> [L83] «Hints for Computer Systems Design» لـ Butler Lampson. ACM Operating Systems Review، 15:5، أكتوبر 1983. كنز من النصائح الحكيمة عن كيفية بناء الأنظمة. صعبة القراءة في جلسة واحدة؛ خذها قليلًا قليلًا، كالنبيذ الجيد، أو كدليل مرجعي.
 
-> [LL82] «Virtual Memory Management in the VAX/VMS Operating System» لـHenry M. Levy وPeter H. Lipman. IEEE Computer، المجلد 15:3، مارس 1982. نظام كلاسيكي لإدارة الذاكرة، فيه كثير من الحس السليم في تصميمه. وسندرسه بمزيد من التفصيل في فصل لاحق.
+> [LL82] «Virtual Memory Management in the VAX/VMS Operating System» لـ Henry M. Levy وPeter H. Lipman. IEEE Computer، المجلد 15:3، مارس 1982. نظام كلاسيكي لإدارة الذاكرة، فيه كثير من الحس السليم في تصميمه. وسندرسه بمزيد من التفصيل في فصل لاحق.
 
-> [RK68] «Dynamic Storage Allocation Systems» لـB. Randell وC.J. Kuehner. Communications of the ACM، المجلد 11:5، مايو 1968. نظرة عامة جيدة على الفروق بين التصفيح والتقطيع، مع بعض النقاش التاريخي لآلات متنوعة.
+> [RK68] «Dynamic Storage Allocation Systems» لـ B. Randell وC.J. Kuehner. Communications of the ACM، المجلد 11:5، مايو 1968. نظرة عامة جيدة على الفروق بين التصفيح والتقطيع، مع بعض النقاش التاريخي لآلات متنوعة.
 
-> [R69] «A note on storage fragmentation and program segmentation» لـBrian Randell. Communications of the ACM، المجلد 12:7، يوليو 1969. واحدة من أوائل الأوراق التي ناقشت التجزئة.
+> [R69] «A note on storage fragmentation and program segmentation» لـ Brian Randell. Communications of the ACM، المجلد 12:7، يوليو 1969. واحدة من أوائل الأوراق التي ناقشت التجزئة.
 
-> [W+95] «Dynamic Storage Allocation: A Survey and Critical Review» لـPaul R. Wilson وMark S. Johnstone وMichael Neely وDavid Boles. International Workshop on Memory Management، اسكتلندا، المملكة المتحدة، سبتمبر 1995. ورقة مسحية عظيمة عن مخصّصات الذاكرة.
+> [W+95] «Dynamic Storage Allocation: A Survey and Critical Review» لـ Paul R. Wilson وMark S. Johnstone وMichael Neely وDavid Boles. International Workshop on Memory Management، اسكتلندا، المملكة المتحدة، سبتمبر 1995. ورقة مسحية عظيمة عن مخصّصات الذاكرة.
 
 ## Homework (Simulation) (الواجب: محاكاة)
 

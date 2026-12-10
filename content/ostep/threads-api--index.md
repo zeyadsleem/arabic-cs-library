@@ -253,15 +253,15 @@ prompt> gcc -o main main.c -Wall -pthread
 
 ## References (المراجع)
 
-> [B89] «An Introduction to Programming with Threads» لـAndrew D. Birrell. DEC Technical Report، يناير 1989. متاح على: https://birrell.org/andrew/papers/035-Threads.pdf — مقدمة كلاسيكية لكنها قديمة لبرمجة الخيوط. وما تزال جديرة بالقراءة، وهي متاحة مجانًا.
+> [B89] «An Introduction to Programming with Threads» لـ Andrew D. Birrell. DEC Technical Report، يناير 1989. متاح على: https://birrell.org/andrew/papers/035-Threads.pdf — مقدمة كلاسيكية لكنها قديمة لبرمجة الخيوط. وما تزال جديرة بالقراءة، وهي متاحة مجانًا.
 
-> [B97] «Programming with POSIX Threads» لـDavid R. Butenhof. Addison-Wesley، مايو 1997. كتاب آخر من هذه الكتب عن الخيوط.
+> [B97] «Programming with POSIX Threads» لـ David R. Butenhof. Addison-Wesley، مايو 1997. كتاب آخر من هذه الكتب عن الخيوط.
 
-> [B+96] «PThreads Programming: by A POSIX Standard for Better Multiprocessing.» لـDick Buttlar وJacqueline Farrell وBradford Nichols. O'Reilly، سبتمبر 1996. كتاب معقول من دار النشر العملية الممتازة O'Reilly. ومن المؤكد أن رفوف كتبنا تحوي قدرًا كبيرًا من كتب هذه الشركة، ومنها عروض ممتازة عن Perl وPython وJavascript (وخصوصًا كتاب كروكفورد «Javascript: The Good Parts»).
+> [B+96] «PThreads Programming: by A POSIX Standard for Better Multiprocessing.» لـ Dick Buttlar وJacqueline Farrell وBradford Nichols. O'Reilly، سبتمبر 1996. كتاب معقول من دار النشر العملية الممتازة O'Reilly. ومن المؤكد أن رفوف كتبنا تحوي قدرًا كبيرًا من كتب هذه الشركة، ومنها عروض ممتازة عن Perl وPython وJavascript (وخصوصًا كتاب كروكفورد «Javascript: The Good Parts»).
 
-> [K+96] «Programming With Threads» لـSteve Kleiman وDevang Shah وBart Smaalders. Prentice Hall، يناير 1996. ربما يكون من أفضل الكتب في هذا المجال. احصل عليه من مكتبتك المحلية. أو اسرقه من أمك. وبجدية أكبر، اطلبه من أمك فحسب — ستسمح لك باستعارته، لا تقلق.
+> [K+96] «Programming With Threads» لـ Steve Kleiman وDevang Shah وBart Smaalders. Prentice Hall، يناير 1996. ربما يكون من أفضل الكتب في هذا المجال. احصل عليه من مكتبتك المحلية. أو اسرقه من أمك. وبجدية أكبر، اطلبه من أمك فحسب — ستسمح لك باستعارته، لا تقلق.
 
-> [X+10] «Ad Hoc Synchronization Considered Harmful» لـWeiwei Xiong وSoyeon Park وJiaqi Zhang وYuanyuan Zhou وZhiqiang Ma. OSDI 2010، فانكوفر، كندا. تُظهر هذه الورقة كيف يمكن لشيفرة مزامنة تبدو بسيطة أن تؤدي إلى عدد مفاجئ من الأخطاء. استخدم متغيّرات الشرط وأدِّ الإشارة على نحو صحيح!
+> [X+10] «Ad Hoc Synchronization Considered Harmful» لـ Weiwei Xiong وSoyeon Park وJiaqi Zhang وYuanyuan Zhou وZhiqiang Ma. OSDI 2010، فانكوفر، كندا. تُظهر هذه الورقة كيف يمكن لشيفرة مزامنة تبدو بسيطة أن تؤدي إلى عدد مفاجئ من الأخطاء. استخدم متغيّرات الشرط وأدِّ الإشارة على نحو صحيح!
 
 ## Homework (Code) (الواجب: شيفرة)
 
