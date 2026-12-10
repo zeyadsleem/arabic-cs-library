@@ -841,6 +841,40 @@
           "order": 5
         }
       ]
+    },
+    {
+      "key": "openapi",
+      "title": "OpenAPI: The universal contract between clients and servers",
+      "titleAr": "عقد يفتح للجميع: توصيف الواجهة بين العملاء والخوادم",
+      "order": 28,
+      "sourceUrl": "https://www.youtube.com/watch?v=CwKsU84jIWs",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا",
+          "order": 0
+        },
+        {
+          "slug": "schema-basics",
+          "title": "وصف المسارات والـ schemas والحقول المطلوبة",
+          "order": 1
+        },
+        {
+          "slug": "code-first-vs-design-first",
+          "title": "code-first أم design-first: أيّهما يسبق الآخر",
+          "order": 2
+        },
+        {
+          "slug": "versioning-and-evolution",
+          "title": "الإصدارات والتغييرات الكاسرة",
+          "order": 3
+        },
+        {
+          "slug": "contract-in-ci",
+          "title": "العقد كفحص في خط البناء",
+          "order": 4
+        }
+      ]
     }
   ]
 }
