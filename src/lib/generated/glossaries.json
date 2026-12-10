@@ -2346,6 +2346,12 @@
         "firstSection": "part 1 · 5 conditional statements"
       },
       {
+        "en": "constructor",
+        "ar": "الباني",
+        "firstPage": "part-8--2-classes-and-objects",
+        "firstSection": "part 8 · 2 classes and objects"
+      },
+      {
         "en": "data type",
         "ar": "نوع البيانات",
         "firstPage": "part-2--1-programming_terminology",
@@ -2556,10 +2562,22 @@
         "firstSection": "part 4 · 3 lists"
       },
       {
+        "en": "methods",
+        "ar": "التابعات",
+        "firstPage": "part-8--1-objects-and-methods",
+        "firstSection": "part 8 · 1 objects and methods"
+      },
+      {
         "en": "module",
         "ar": "الوحدة",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "modules",
+        "ar": "وحدات",
+        "firstPage": "part-7--1-modules",
+        "firstSection": "part 7 · 1 modules"
       },
       {
         "en": "multiply",
@@ -2572,6 +2590,18 @@
         "ar": "قابلة للتغيير",
         "firstPage": "part-4--3-lists",
         "firstSection": "part 4 · 3 lists"
+      },
+      {
+        "en": "non-transitive dice",
+        "ar": "النرد غير المتعدّي",
+        "firstPage": "part-7--2-randomness",
+        "firstSection": "part 7 · 2 randomness"
+      },
+      {
+        "en": "object",
+        "ar": "كائنًا",
+        "firstPage": "part-8--1-objects-and-methods",
+        "firstSection": "part 8 · 1 objects and methods"
       },
       {
         "en": "palindromes",
@@ -2598,6 +2628,18 @@
         "firstSection": "part 6 · 1 reading files"
       },
       {
+        "en": "PIC",
+        "ar": "رموز الهوية الشخصية الفنلندية",
+        "firstPage": "part-7--3-times-and-dates",
+        "firstSection": "part 7 · 3 times and dates"
+      },
+      {
+        "en": "pseudorandom",
+        "ar": "شبه عشوائية",
+        "firstPage": "part-7--2-randomness",
+        "firstSection": "part 7 · 2 randomness"
+      },
+      {
         "en": "pure functions",
         "ar": "دوال نقية",
         "firstPage": "part-5--2-references",
@@ -2610,6 +2652,12 @@
         "firstSection": "part 6 · 4 scope of variables"
       },
       {
+        "en": "seed value",
+        "ar": "قيمة البذرة",
+        "firstPage": "part-7--2-randomness",
+        "firstSection": "part 7 · 2 randomness"
+      },
+      {
         "en": "separator",
         "ar": "الفاصل",
         "firstPage": "part-4--5-print-statement-formatting",
@@ -2620,6 +2668,18 @@
         "ar": "أثرًا جانبيًا",
         "firstPage": "part-5--2-references",
         "firstSection": "part 5 · 2 references"
+      },
+      {
+        "en": "Spell checker",
+        "ar": "مدقّق الإملاء",
+        "firstPage": "part-7--4-data-processing",
+        "firstSection": "part 7 · 4 data processing"
+      },
+      {
+        "en": "standard library",
+        "ar": "المكتبة القياسية",
+        "firstPage": "part-7--1-modules",
+        "firstSection": "part 7 · 1 modules"
       },
       {
         "en": "string",
@@ -2644,6 +2704,12 @@
         "ar": "الجدولة",
         "firstPage": "part-1--5-conditional-statements",
         "firstSection": "part 1 · 5 conditional statements"
+      },
+      {
+        "en": "ternary operator",
+        "ar": "المعامل الثلاثي",
+        "firstPage": "part-7--6-more-features",
+        "firstSection": "part 7 · 6 more features"
       },
       {
         "en": "tuple",
