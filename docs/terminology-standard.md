@@ -132,6 +132,19 @@ enforces with `git diff --exit-code`. If the tree is dirty, the branch that land
 committed stale artifacts: regenerate and commit the result in the next pull request
 rather than leaving `main` broken for everyone else.
 
+## Adding English never changes the Arabic that was already there
+
+The English goes in front of the Arabic the heading already had; the Arabic
+stays word for word. A heading that gets too long keeps its Arabic intact and
+takes the English in front of it.
+
+This is the defect that reads as success to every check we have: an agent turned
+`لماذا نُرمِّز قيود الوصولية في الأنواع؟` into `لماذا نُرمِّز` and `أنواع قيود
+ARIA الأساسية` into `القيود الأساسية` while adding the English. The English
+leads, the gate passes, and the Arabic is now a fragment that says less than the
+page it titles, which is worse than the Arabic-first heading it replaced. A
+shorter Arabic is not a style choice; it is a lost sentence.
+
 ## Build rules that constrain a bilingual heading
 
 Three build rules in `scripts/lib/translation-rules.mjs` can refuse a page
