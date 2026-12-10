@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 12: استيعاب القوائم والدوال بوصفها كائنات والاختبار وتنقيح الأخطاء"
 ---
 
-# النص الكامل للمحاضرة 12: استيعاب القوائم والدوال بوصفها كائنات والاختبار وتنقيح الأخطاء
+# Full transcript of lecture 12: List Comprehension, Functions as Objects, Testing, Debugging (النص الكامل للمحاضرة 12: استيعاب القوائم والدوال بوصفها كائنات والاختبار وتنقيح الأخطاء)
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1yicNRax_Y6uXUq1RhogtauUcSorMMd66_transcript.pdf)، [المحاضرة والفيديو الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-12-list-comprehension-functions-as-objects-testing-debugging/).
 

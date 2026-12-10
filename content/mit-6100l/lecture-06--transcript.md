@@ -6,7 +6,7 @@ lang: ar
 title: "التفريغ الكامل للمحاضرة 6: البحث بالتنصيف"
 ---
 
-# التفريغ الكامل للمحاضرة 6: البحث بالتنصيف
+# Full transcript of lecture 6: Bisection Search (التفريغ الكامل للمحاضرة 6: البحث بالتنصيف)
 
 **المصدر الأصلي:** [التفريغ الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1ZzX65dND58Lig0K6fcjTbpA5FiKIhAcx_transcript.pdf)، المرتبط بـ[صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-6-bisection-search/) و[الفيديو الرسمي](https://www.youtube.com/watch?v=PJ_5VNvJGtA).
 

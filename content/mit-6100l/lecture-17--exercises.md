@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 17 وحلّه: صنف الدائرة"
 ---
 
-# التمرين القصير للمحاضرة 17 (Finger Exercises Lecture 17)
+# Finger Exercises Lecture 17 (التمرين القصير للمحاضرة 17)
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-17-python-classes/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex17_sol.pdf).
 
@@ -14,7 +14,7 @@ title: "تمرين المحاضرة 17 وحلّه: صنف الدائرة"
 
 كانت الأسئلة أدناه مستحقة يوم الأربعاء 9 نوفمبر 2022، الساعة 03:00:00 مساءً.
 
-## 1) السؤال 1 من 1
+## 1) Question 1 of 1 (السؤال 1 من 1)
 
 اكتب **class (الصنف)** وفق المواصفات أدناه:
 

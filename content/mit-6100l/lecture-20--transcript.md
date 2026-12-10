@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 20: متتبّع اللياقة مثالًا على البرمجة كائنية التوجه"
 ---
 
-# النص الكامل للمحاضرة 20: متتبّع اللياقة مثالًا على البرمجة كائنية التوجه
+# Full transcript of lecture 20: Fitness Tracker Object-Oriented Programming Example (النص الكامل للمحاضرة 20: متتبّع اللياقة مثالًا على البرمجة كائنية التوجه)
 
 **المصدر الأصلي:** [النص الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1l8mjRn1hi9LyjpsOLlLbZwxdsseNS_va_transcript.pdf)، [فيديو المحاضرة الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/6100l-lecture-20-version-2_360p_16_9.mp4)، [صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-20-fitness-tracker-object-oriented-programming-example/).
 
