@@ -1,10 +1,10 @@
 ---
-title: "الشيفرة بيانات والبيانات شيفرة { #codeanddatachap }"
+title: "Code as Data, Data as Code (الشيفرة بيانات والبيانات شيفرة { #codeanddatachap })"
 lang: ar
 source: https://introtcs.org/
 ---
 
-# الشيفرة بيانات والبيانات شيفرة { #codeanddatachap }
+# Code as data, data as code { #codeanddatachap } (الشيفرة بيانات والبيانات شيفرة { #codeanddatachap })
 
 
 
@@ -68,7 +68,7 @@ source: https://introtcs.org/
 
 
 
-## تمثيل البرامج كسلاسل {#representprogramsec }
+## Representing programs as strings {#representprogramsec } (تمثيل البرامج كسلاسل) {#representprogramsec }
 
 
 ![/images/introtcs/lec_04_code_and_data-3.webp](/images/introtcs/original-tapemarkI.webp){#markonerep .margin  }
@@ -113,7 +113,7 @@ $O(1) + O(\log s) = O(\log s)$ رمزاً، كلٌّ منها يمكن تمثي�
 
 
 
-## عدِّ البرامج، وحدودٌ دنيا لحجم برامج NAND-CIRC {#countingcircuitsec }
+## Counting programs, and lower bounds on the size of NAND-CIRC programs {#countingcircuitsec } (عدِّ البرامج، وحدودٌ دنيا لحجم برامج NAND-CIRC) {#countingcircuitsec }
 
 إحدى نتائج تمثيل البرامج كسلاسل هي أن عدد البرامج ذات طولٍ معيّن محدودٌ بعدد السلاسل التي تمثّلها.
 ولهذا الأمر نتائج على المجموعات $SIZE_{n,m}(s)$ التي عرّفناها في [secdefinesizeclasses](#secdefinesizeclasses){.ref}.
@@ -181,7 +181,7 @@ $$
 وباستعمال تمثيل _مصفوفة التجاور_ (_adjacency matrix_) لمثل هذه الرسوم البيانية، يمكننا تخفيض الثابت الضمني في [program-count](#program-count){.ref} ليقترب من $5$ إلى حدٍّ لا نهائي، انظر [efficientrepresentationex](#efficientrepresentationex){.ref}.
 
 
-### مبرهنة تدرّج الحجم (اختياري)
+### Size hierarchy theorem (optional) (مبرهنة تدرّج الحجم (اختياري))
 
 بـ[NAND-univ-thm-improved](#NAND-univ-thm-improved){.ref} يحتوي الصنف $SIZE_{n}(10 \cdot 2^n /n)$ على _كل_ الدوال من $\{0,1\}^n$ إلى $\{0,1\}$، بينما بـ[counting-lb](#counting-lb){.ref} هناك _بعضُ_ دالة $f:\{0,1\}^n \rightarrow \{0,1\}$ _ليست منتمية_ إلى $SIZE_{n}(0.1 \cdot 2^n / n)$. وبعبارة أخرى، لكل $n$ كبيرٍ بما يكفي،
 $$
@@ -247,7 +247,7 @@ $$
 بينما تُضمن مبرهنة تدرّج الحجم وجود _بعضِ_ دالة _يمكن_ حسابها، مثلاً، باستعمال $n^2$ بوابة لكن لا باستعمال $100n$ بوابة، فإنّنا لا نعرف أي مثالٍ صريحٍ لمثل هذه الدالة.
 ومع أنّنا نشتبه بأنّ ضرب الأعداد الصحيحة هو مثالٌ من هذا النوع، فإنّنا لا نملك أي برهان على أنّ الأمر كذلك.
 :::
-## تمثيل القوالب (tuples) { #listoftuplesrepsec }
+## The tuples representation { #listoftuplesrepsec } (تمثيل القوالب { #listoftuplesrepsec })
 
 ASCII هو عرضٍ جيّد للبرامج، لكن في بعض التطبيقات يكون من المفيد أن نملك تمثيلاً أكثر تجريداً لبرامج NAND-CIRC.
 في هذا القسم نصف اختياراً معيّناً، سيكون مريحاً لنا لاحقاً.
@@ -304,7 +304,7 @@ Y[0] = NAND(v,w)
 
 
 
-### من القوالب إلى السلاسل  {#stringrepresentationrpgoramsec }
+### From tuples to strings {#stringrepresentationrpgoramsec } (من القوالب إلى السلاسل) {#stringrepresentationrpgoramsec }
 
 إذا كان $P$ برنامجاً من الحجم $s$، فإنّ عدد المتغيّرات $t$ هو $3s$ على الأكثر (إذ إنّ كل سطرٍ يمسّ ثلاثة متغيّرات كحدٍّ أقصى).
 وعليه يمكننا ترميز كل فهرس متغيّر في $[t]$ كسلسلة من الطول $\ell = \ceil{\log (3s)}$، بإضافة أصفارٍ بادئة عند الحاجة.
@@ -325,7 +325,7 @@ $$
 
 
 
-## مُفسِّر NAND-CIRC بلغة NAND-CIRC
+## A NAND-CIRC interpreter in NAND-CIRC (مُفسِّر NAND-CIRC بلغة NAND-CIRC)
 
 بما أنّنا نستطيع تمثيل البرامج كسلاسل، فإنّنا نستطيع أيضاً أن نفكّر في البرنامج كمدخلٍ لدالة.
 وبشكلٍ خاص، لكل عددٍ طبيعي $s,n,m>0$ نُعرّف الدالة $EVAL_{s,n,m}:\{0,1\}^{S(s)+n} \rightarrow \{0,1\}^m$ على النحو التالي:
@@ -381,7 +381,7 @@ __ما يجب استخلاصه.__ التفاصيل الدقيقة لتعريف $
 
 
 
-### برامج كونية أكفأ
+### Efficient universal programs (برامج كونية أكفأ)
 
 [bounded-univ](#bounded-univ){.ref} تُثبت وجود برنامج NAND-CIRC لحساب $EVAL_{s,n,m}$، لكنها لا تقدّم أي حدٍّ صريح على حجم هذا البرنامج.
 و[NAND-univ-thm](#NAND-univ-thm){.ref}، التي استعملناها لإثبات [bounded-univ](#bounded-univ){.ref}، تضمن وجود برنامج NAND-CIRC قد يبلغ حجمه _أسّياً_ (exponential) في طول مدخله.
@@ -414,7 +414,7 @@ $EVAL_{s,n,m}:\{0,1\}^{S+n} \rightarrow \{0,1\}^m$ المعرَّفة أعلاه
 برامج NAND-CIRC (وعليه إلى الدوائر المنطقية أيضاً).
 
 
-### مُفسِّر NAND-CIRC بـ"الشيفرة الزائفة"
+### A NAND-CIRC interpeter in "pseudocode" (مُفسِّر NAND-CIRC بـ"الشيفرة الزائفة")
 
 لإثبات [eff-bounded-univ](#eff-bounded-univ){.ref} يكفي تقديم برنامج NAND-CIRC من $O(s^2 \log s)$ سطراً يستطيع تقييم برامج NAND-CIRC من $s$ سطراً.
 لنبدأ إذن بالتفكير في كيفية تقييمنا لمثل هذه البرامج لو كنا مقيدين بتنفيذ عمليات NAND فقط.
@@ -459,7 +459,7 @@ Return $y_0,\ldots,y_{m-1}$
 
 
 
-### مُفسِّر NAND بلغة Python { #nandevalpythonsec }
+### A NAND interpreter in Python { #nandevalpythonsec } (مُفسِّر NAND بلغة Python { #nandevalpythonsec })
 
 لنجعل الأمر أكثر تجريداً، ولنرَ كيف نُنفّذ [evalnandcircalg](#evalnandcircalg){.ref} في لغة البرمجة _Python_.
 (لا شيء خاص في Python؛ كان من اليسير أن نقدّم الدالة المقابلة في JavaScript أو C أو OCaml أو أيّ لغة برمجة أخرى.)
@@ -504,7 +504,7 @@ print(NANDEVAL(2,1,L,(1,1))) # XOR(1,1)
 الوصول إلى عنصر في المصفوفة `Vartable` عند فهرسٍ معيّن يستغرق عدداً ثابتاً من العمليات الأساسية.
 وعليه (بما أنّ $n,m \leq s$ و$t \leq 3s$)، فإنّ البرنامج أعلاه سيستعمل $O(s)$ عملية أساسية.^[لا تميّز Python بين القوائم والمصفوفات، لكنها تتيح وصولاً عشوائياً بعُرف زمنٍ ثابت إلى عناصر مفهرسة في كليهما. ويمكن القول إنّنا لو سمحنا ببرامج ذات طولٍ غير مقيَّد فعلاً (مثلاً أكبر من $2^{64}$) لف كان الثمن ثابتاً، بل لوغاريتمياً في طول المصفوفة/القائمة، لكنّ الفرق بين $O(s)$ و$O(s \log s)$ لن يكون مهمّاً في مناقشاتنا.]
 
-### بناء مُفسِّر NAND-CIRC بلغة NAND-CIRC
+### Constructing the NAND-CIRC interpreter in NAND-CIRC (بناء مُفسِّر NAND-CIRC بلغة NAND-CIRC)
 
 ننتقل الآن إلى وصف برهان [eff-bounded-univ](#eff-bounded-univ){.ref}.
 ولإثبات المبرهنة لا يكفي تقديم برنامج بايثون.
@@ -578,7 +578,7 @@ def UPDATE_ell(V,i,b):
 
 
 
-## مُفسِّر Python بلغة NAND-CIRC (نقاش)
+## A Python interpreter in NAND-CIRC (discussion) (مُفسِّر Python بلغة NAND-CIRC (نقاش))
 
 لإثبات [eff-bounded-univ](#eff-bounded-univ){.ref} قمنا بالأساس بترجمة كل سطرٍ في برنامج بايثون لـ`EVAL` إلى مقطع NAND-CIRC مكافئ.
 لكنّ أيّاً من استدلالاتنا لم يكن خاصّاً بالدالة $EVAL$ بعينها.
@@ -609,7 +609,7 @@ def UPDATE_ell(V,i,b):
 
 إنّ ما نراه مرّةً بعد أخرى هو مفهوم _كونية_ (_universality_) الحساب أو _الإحالة الذاتية_ (_self reference_)، أي أنّ كلّ نماذج الحساب الغنية بما يكفي تعبيريّةٌ بما يكفي لتتمكن من "محاكاة نفسها".
 ولا يمكن المبالغة في أهمية هذه الظاهرة بالنسبة لنظرية الحساب وممارسته، بل وللأبعد من ذلك بكثير، بما في ذلك أسس الرياضيات والمسائل الأساسية في العلم.
-## أطروحة كيرش-تورينغ الفيزيائية الموسّعة (نقاش) { #PECTTsec }
+## The physical extended Church-Turing thesis (discussion) { #PECTTsec } (أطروحة كيرش-تورينغ الفيزيائية الموسّعة (نقاش) { #PECTTsec })
 
 لقد رأينا أنّ بوابات NAND (وغيرها من العمليات المنطقية) يمكن تنفيذها باستعمال أنظمةٍ مختلفةٍ تماماً في العالم الفيزيائي.
 وماذا عن الاتجاه المعاكس؟
@@ -658,7 +658,7 @@ def UPDATE_ell(V,i,b):
 
 وثمّة بالطبع عدّة عقبات في وجه هذا الإبطال، إحداها أنّنا لا نستطيع في الواقع اختبار النظام على كلّ المدخلات الممكنة. لكنّ بيّّن أنّ بإمكاننا التخلّص من هذه المسألة باستعمال مفاهيم مثل _البراهين التفاعلية_ (_interactive proofs_) و_فحص البرامج_ (_program checking_) التي قد نصادفها لاحقاً في هذا الكتاب. وهناك مسألة أخرى،ربّما أوضح، وهي أنّه بينما نعرف وجود دوالٍ صعبة كثيرة، فإنّ في الوقت الحالي لا يوجد _دالةٌ صريحة واحدة_ $F:\{0,1\}^n \rightarrow \{0,1\}$ يمكننا أن _نبرهن_ لها حداً أدنى $\omega(n)$ (فلا يقل عن $\Omega(2^n/n)$) على عدد الأسطر التي يحتاجها برنامج NAND-CIRC لحسابها.
 :::
-### محاولات إبطال PECTT
+### Attempts at refuting the PECTT (محاولات إبطال PECTT)
 
 من إحدى صفات البشرية المُثيرة للإعجاب رفضهم قبول القيود.
 في أفضل الحالات يتجلّى ذلك في أشخاص يحقّقون تحدّيات "مستحيلة" منذ زمنٍ طويل، كالطيران أثقل من الهواء، أو إنزال إنسان على القمر، أو الدوران حول الأرض، بل أو حتى حلّ [نظرية فيرما الأخيرة](https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem).
@@ -730,7 +730,7 @@ def UPDATE_ell(V,i,b):
 ![/images/introtcs/lec_04_code_and_data-6.webp](/images/introtcs/original-finitecomprecap.webp){#finiterecapfig }
 
 
-## خلاصة الجزء الأول: الحوسبة المنتهية
+## Recap of Part I: Finite Computation (خلاصة الجزء الأول: الحوسبة المنتهية)
 
 يُختم هذا الفصل الجزء الأول من الكتاب الذي يتناول _الحوسبة المنتهية_ (_finite computation_) (أي حساب الدوال التي تُسقِط عدداً ثابتاً من المدخلات المنطقية إلى عددٍ ثابتٍ من المخرجات المنطقية).
 والخلاصات الرئيسة من [compchap](#compchap){.ref} و[finiteuniversalchap](#finiteuniversalchap){.ref} و[codeanddatachap](#codeanddatachap){.ref} هي كما يلي (انظر أيضاً [finiterecapfig](#finiterecapfig){.ref}):
@@ -748,7 +748,7 @@ def UPDATE_ell(V,i,b):
 __معاينة سريعة:__ في الجزء التالي سنتناول كيفية نمذجة المهامّ الحوسبية على _مدخلاتٍ غير مقيّدة_ (_unbounded_)، حيث تُصنَّف بدوال $F:\{0,1\}^* \rightarrow \{0,1\}^*$ (أو $F:\{0,1\}^* \rightarrow \{0,1\}$) تستطيع أن تأخذ عدداً غير مقيَّد من المدخلات المنطقية.
 
 
-## التمارين
+## Exercises (التمارين)
 
 
 ::: {.exercise #reading-comp}
@@ -828,7 +828,7 @@ $$|SIZE_{n,m}(s)| < 2^{(2+\epsilon)s \log s + n\log n + m\log s}\;.$$
 
 
 
-## ملاحظات مرجعية {#bibnotescodeasdata }
+## Bibliographical notes {#bibnotescodeasdata } (ملاحظات مرجعية) {#bibnotescodeasdata }
 
 
 
