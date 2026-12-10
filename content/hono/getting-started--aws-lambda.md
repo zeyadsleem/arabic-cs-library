@@ -177,7 +177,7 @@ app.get('/custom-context/', (c) => {
 export const handler = handle(app)
 ```
 
-### Before v3.10.0 (deprecated) (قبل الإصدار v3.10.0 (مهمل))
+### Before v3.10.0 (deprecated) [قبل الإصدار v3.10.0 (مهمل)]
 
 يمكنك الوصول إلى سياق طلب AWS Lambda (request context) عبر ربط `ApiGatewayRequestContext` النوع وباستخدام `c.env.`
 

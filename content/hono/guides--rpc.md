@@ -789,7 +789,7 @@ export const app = Hono<BlankEnv, BlankSchema, '/'>().get<
 
 كما في حالة [عدم تطابق إصدار Hono](#hono-version-mismatch)"، ستواجه مشكلات إذا كانت الواجهة الخلفية (backend) والواجهة الأمامية (frontend) منفصلتين. إذا كنت تريد الوصول إلى الكود من الواجهة الخلفية (`AppType`، على سبيل المثال) في الواجهة الأمامية، تحتاج إلى استخدام [مراجع المشروع](https://www.typescriptlang.org/docs/handbook/project-references.html). تسمح مراجع المشاريع (project references) في TypeScript لقاعدة كود TypeScript واحدة بالوصول إلى كود من قاعدة كود TypeScript أخرى واستخدامه. _(المصدر: [Hono RPC ومراجع مشروع TypeScript](https://catalins.tech/hono-rpc-in-monorepos/))_.
 
-#### Compile your code before using it (recommended) (ترجم الكود قبل استخدامه (مُوصى به))
+#### Compile your code before using it (recommended) [ترجم الكود قبل استخدامه (مُوصى به)]
 
 `tsc` يمكنه القيام بمهام ثقيلة مثل إنشاء الأنواع (type instantiation) في وقت الترجمة! ثم، `tsserver` لا تحتاج إلى إنشاء نسخ من جميع وسائط الأنواع في كل مرة تستخدمها. سيجعل ذلك بيئة التطوير (IDE) الخاصة بك أسرع بكثير!
 

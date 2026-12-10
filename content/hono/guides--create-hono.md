@@ -74,7 +74,7 @@ npm create hono@latest my-app -- --template vercel --pm npm --install
 
 يُنشئ هذا `my-app` باستخدام `vercel` القالب، يثبّت التبعيات باستخدام `npm`، ويتخطى المطالبات التفاعلية.
 
-### Use offline cache (no network) (استخدام التخزين المؤقت دون اتصال (بدون شبكة))
+### Use offline cache (no network) [استخدام التخزين المؤقت دون اتصال (بدون شبكة)]
 
 ```bash
 pnpm create hono@latest my-app --template deno --offline

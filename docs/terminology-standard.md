@@ -229,6 +229,26 @@ which is why the Arabic goes in whole. Here the same word is already standing in
 front of it in English, so the reader loses nothing, and the alternative is every
 agent inventing a workaround for the nested parenthesis.
 
+The same goes for a Latin word at the front of the Arabic half. `WebAssembly (w/
+WASI) (WebAssembly (مع WASI))` repeats the English half's own first word inside
+the Arabic; the word the Arabic repeats is already standing in front of it, so it
+goes and the heading reads `WebAssembly (w/ WASI) (مع WASI)`.
+
+**When the inner parenthetical carries Arabic, the outer pair takes square
+brackets.** The rule above cannot help there, because dropping the inner pair
+would delete Arabic words, and the nesting is still a rendering problem. The
+heading keeps every Arabic word, parenthesis included, and writes the gloss in
+brackets so the two pairs never nest:
+
+- `Before v3.10.0 (deprecated) [قبل الإصدار v3.10.0 (مهمل)]`
+- `Use offline cache (no network) [استخدام التخزين المؤقت دون اتصال (بدون شبكة)]`
+- `Compile your code before using it (recommended) [ترجم الكود قبل استخدامه (مُوصى به)]`
+
+The bracket is a rendering decision, not a change to the Arabic: what sits
+inside it is exactly what the page had. Use it only when the Arabic half itself
+contains a parenthetical. Every other heading keeps `English (عربي)`, and a
+heading whose Arabic half is a bare technical name keeps no gloss at all.
+
 A bilingual heading therefore legitimately repeats a structural label in both
 languages: `Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)` is
 correct, not duplication, because each reader sees the label once, in their own

@@ -1,5 +1,5 @@
 ---
-title: "WebAssembly (w/ WASI) (WebAssembly (مع WASI))"
+title: "WebAssembly (w/ WASI) (مع WASI)"
 book: hono
 chapter: getting-started
 slug: webassembly-wasi

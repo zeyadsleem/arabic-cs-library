@@ -141,8 +141,27 @@ const translateBody = (body) => {
   return { lines, headings };
 };
 
+/** `English (عربي)` for a pair, with the shape the standard carves out of it.
+ *
+ * When the Arabic half keeps a parenthetical of its own, the outer pair takes
+ * square brackets instead of nesting two sets of parentheses, which renders
+ * badly in a right-to-left line. The Arabic inside the brackets is word for
+ * word what the page had. The one thing that may go is a leading Latin word
+ * that is already the English half's own word and leaves the rest of the
+ * Arabic wrapped in that parenthetical, as in `WebAssembly (مع WASI)`.
+ */
+const composeGloss = (english, arabic) => {
+  let ar = arabic.trim();
+  const lead = ar.match(/^([A-Za-z][A-Za-z0-9.+#/-]*)\s+\(([^()]*)\)$/);
+  if (lead && english.toLowerCase().includes(lead[1].toLowerCase()) && ARABIC.test(lead[2])) ar = lead[2].trim();
+  // brackets only when the Arabic carries a parenthetical of its own; an empty
+  // pair inside a code span (`fire()`) is not one
+  const arabicParen = /\([^()]*[\u0600-\u06FF][^()]*\)/.test(ar);
+  return arabicParen ? `${english} [${ar}]` : `${english} (${ar})`;
+};
+
 /** `English (عربي)` for a heading, or the Arabic alone when there is no pair. */
-const bilingualHeading = (heading) => (heading.paired ? `${heading.english} (${heading.arabic})` : heading.arabic);
+const bilingualHeading = (heading) => (heading.paired ? composeGloss(heading.english, heading.arabic) : heading.arabic);
 
 const run = () => {
   fs.rmSync(outputDir, { recursive: true, force: true });
@@ -177,7 +196,7 @@ const run = () => {
     const translated = lines.join('\n');
     const arabicTitle = translateString(page.title);
     const title = language === 'ar' && arabicTitle !== page.title && ARABIC.test(arabicTitle)
-      ? `${page.title} (${arabicTitle})`
+      ? composeGloss(page.title, arabicTitle)
       : arabicTitle;
     fs.writeFileSync(
       path.join(outputDir, `${page.key}--${page.slug}.md`),
