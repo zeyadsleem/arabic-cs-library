@@ -117,6 +117,9 @@ echo "==> still modified but not staged (yours to judge):"
 git diff --name-status
 
 echo
+echo "==> foreign-token gate: the shapes it must see and the ones it must leave alone"
+node scripts/check-foreign-tokens.mjs --self-test
+
 echo "==> foreign tokens on the staged pages (a welded fragment fails the push)"
 node scripts/check-foreign-tokens.mjs --staged
 

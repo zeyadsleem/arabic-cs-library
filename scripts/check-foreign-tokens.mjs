@@ -181,7 +181,7 @@ function usage(message) {
 }
 
 const args = process.argv.slice(2);
-const flags = { all: false, json: false, summary: false, gate: false, staged: false, limit: 25 };
+const flags = { all: false, json: false, summary: false, gate: false, staged: false, selfTest: false, limit: 25 };
 const positional = [];
 for (let i = 0; i < args.length; i += 1) {
   const arg = args[i];
@@ -190,11 +190,14 @@ for (let i = 0; i < args.length; i += 1) {
   else if (arg === '--summary') flags.summary = true;
   else if (arg === '--gate') flags.gate = true;
   else if (arg === '--staged') flags.staged = true;
+  else if (arg === '--self-test') flags.selfTest = true;
   else if (arg === '--limit') flags.limit = Number(args[++i]);
   else if (arg.startsWith('-')) usage(`Unknown option ${arg}`);
   else positional.push(arg);
 }
-if (!flags.all && !flags.staged && positional.length !== 1) usage('Give one course name, --all, or --staged.');
+if (!flags.all && !flags.staged && !flags.selfTest && positional.length !== 1) {
+  usage('Give one course name, --all, --staged, or --self-test.');
+}
 
 // Words the page's source uses, cached per source file: the resolver can hand
 // back the same chapter file for several pages.
@@ -338,6 +341,62 @@ function coverageOf(lines, words) {
   return seen ? known / seen : 0;
 }
 
+const HYPHEN = /[\u002D\u2010\u2011]/;
+const TATWEEL = '\u0640';
+// The particles the standard allows to sit against a Latin word with a tatweel
+// and no space: بـ لـ كـ فـ.
+const JOINING_PARTICLES = new Set(['\u0628', '\u0644', '\u0643', '\u0641']);
+
+function arabicRunStart(text, endIndex) {
+  let i = endIndex;
+  while (i >= 0 && ARABIC_LETTER.test(text[i])) i -= 1;
+  return i + 1;
+}
+
+function arabicRunEnd(text, startIndex) {
+  let i = startIndex;
+  while (i < text.length && ARABIC_LETTER.test(text[i])) i += 1;
+  return i;
+}
+
+// One glued boundary as a reader sees it. The rule is about the boundary, not
+// about which dash was typed: ASCII hyphen, U+2010 and U+2011 all count, and so
+// does a hyphen with the Arabic on the left, which a token rule that starts at a
+// Latin letter would never reach. The tatweel follows the standard's own split:
+// the four particles stay exempt, and anything else against a Latin word with no
+// space is welded, the article الـ above all.
+function weldAt(text, match) {
+  const token = match[0];
+  const start = match.index;
+  const end = start + token.length;
+  const before = text[start - 1] || '';
+  const after = text[end] || '';
+
+  if (HYPHEN.test(after) && ARABIC_LETTER.test(text[end + 1] || '')) {
+    return { welded: true, label: text.slice(start, arabicRunEnd(text, end + 1)) };
+  }
+  if (HYPHEN.test(before) && ARABIC_LETTER.test(text[start - 2] || '')) {
+    return { welded: true, label: text.slice(arabicRunStart(text, start - 2), end) };
+  }
+
+  if (before === TATWEEL) {
+    // Read the whole run of Arabic before the tatweel, not one character: a
+    // particle may carry a conjunction (\u0648\u0643\u0640, \u0648\u0641\u0640), while the article does not
+    // become a particle by having a letter in front of it (\u0628\u0627\u0644\u0640 is \u0627\u0644\u0640).
+    const runStart = arabicRunStart(text, start - 2);
+    const run = text.slice(runStart, start - 1);
+    const particle = run.slice(-1);
+    const head = run.slice(0, -1);
+    const exempt = JOINING_PARTICLES.has(particle) && (head === '' || /^[\u0648\u0641]$/.test(head));
+    if (exempt) return { welded: false, label: token };
+    return { welded: true, label: text.slice(runStart, end) };
+  }
+
+  const wawPrefix = before === '\u0648' && !ARABIC_LETTER.test(text[start - 2] || '');
+  const glued = (ARABIC_LETTER.test(before) && !wawPrefix) || ARABIC_LETTER.test(after);
+  return { welded: glued, label: token };
+}
+
 function foreignTokensIn(pageFile, course) {
   const text = fs.readFileSync(pageFile, 'utf8');
   const { words, prefixes, found } = sourceWordsFor(course, pageFile);
@@ -372,18 +431,14 @@ function foreignTokensIn(pageFile, course) {
       // A hex literal (0x7fffffff written as x7fffffff by the token rule) is a
       // number, not a pasted word.
       if (/^x[0-9a-f]{5,}$/i.test(token)) continue;
-      const before = prose[match.index - 1] || '';
-      const after = prose[match.index + token.length] || '';
-      // An Arabic conjunction welded to a Latin term is correct Arabic, not a
-      // paste: "و.NET" is a waw prefix, "علىgazillions" is damage. Only count
-      // the waw as a separator when nothing Arabic precedes it.
-      const wawPrefix = before === '\u0648' && !ARABIC_LETTER.test(prose[match.index - 2] || '');
-      const glued = (ARABIC_LETTER.test(before) && !wawPrefix) || ARABIC_LETTER.test(after);
-      // A welded fragment has to match the source exactly, or the source word it
-      // was cut out of would excuse it. A free-standing word is allowed the
-      // inflected forms a gloss legitimately quotes ("modular" against
-      // "modularity").
-      const known = glued ? sourceUses(words, token) : sourceUsesLoosely(words, prefixes, token);
+      const weld = weldAt(prose, match);
+      const glued = weld.welded;
+      // A welded boundary is a defect of the boundary, not of the vocabulary:
+      // the source using the word does not make "GB-\u062b\u0627\u0646\u064a\u0629" read as two words, so the
+      // source never excuses one. A name or unit that belongs that way is
+      // excused in scripts/foreign-token-allowlist.json instead. A free-standing
+      // word is allowed the inflected forms a gloss legitimately quotes.
+      const known = glued ? false : sourceUsesLoosely(words, prefixes, token);
       // Without a source there is nothing to compare a free-standing word to,
       // so only a token welded to Arabic letters is reported.
       if (known) continue;
@@ -391,7 +446,7 @@ function foreignTokensIn(pageFile, course) {
       hits.push({
         page: path.relative(root, pageFile),
         line: index + 1,
-        token,
+        token: glued ? weld.label : token,
         glued,
         kind: glued ? 'welded' : 'free',
         excerpt: line.trim().slice(0, 160),
@@ -469,6 +524,57 @@ function pagesOf(course) {
   };
   walk(dir);
   return out;
+}
+
+// The shapes the gate has to see, and the ones it has to leave alone. Run by
+// prepush before the staged scan, so the rule is proved on every push rather
+// than asserted in a comment.
+const SELF_TEST = [
+  ['welded', '\u0639\u0644\u0649gazillions \u0645\u0646 \u0627\u0644\u0623\u062c\u0647\u0632\u0629'],
+  ['welded', '\u0625\u062c\u0631\u0627\u0621cedure \u0627\u0644\u062a\u0641\u062e\u064a\u0631'],
+  ['welded', '\u0643\u0644 GB-\u062b\u0627\u0646\u064a\u0629 \u0645\u0646 \u0627\u0644\u062d\u0648\u0633\u0628\u0629'],
+  ['welded', '\u0643\u0644 GB\u2011\u062b\u0627\u0646\u064a\u0629 \u0645\u0646 \u0627\u0644\u062d\u0648\u0633\u0628\u0629'],
+  ['welded', '\u0643\u0644 GB\u2010\u062b\u0627\u0646\u064a\u0629 \u0645\u0646 \u0627\u0644\u062d\u0648\u0633\u0628\u0629'],
+  ['welded', '\u0625\u0644\u0649 utility-\u064a\u0646 \u0645\u062e\u062a\u0644\u0641\u064a\u0646'],
+  ['welded', '\u0623\u062f\u0627\u0629-utility \u0648\u0627\u062d\u062f\u0629'],
+  ['welded', '\u0623\u062f\u0627\u0629\u2011utility \u0648\u0627\u062d\u062f\u0629'],
+  ['welded', '\u0627\u0644\u0640scanner \u064a\u0642\u0631\u0623 \u0627\u0644\u0634\u064a\u0641\u0631\u0629'],
+  ['welded', '\u0627\u0644\u0640VM \u064a\u0646\u0641\u0630'],
+  ['clean', '\u0627\u0644\u0640 scanner \u064a\u0642\u0631\u0623 \u0627\u0644\u0634\u064a\u0641\u0631\u0629'],
+  ['clean', '\u064a\u0646\u0628\u063a\u064a \u0644\u0640Adam \u0623\u0646 \u064a\u0642\u0627\u0631\u0628'],
+  ['clean', '\u0644\u0646 \u062a\u0647\u0631\u0628 \u0645\u0639 Brad \u2014 \u0641\u0640Brad \u0648Jen'],
+  ['clean', '\u0628\u0640Python \u0646\u0643\u062a\u0628 \u0648\u0643\u0640utility \u0623\u064a\u0636\u0627\u064b'],
+  ['clean', '\u0648.NET\u060c \u0648Python \u0648Ruby'],
+  ['clean', '\u0639\u0644\u0649 gazillions \u0645\u0646 \u0627\u0644\u0623\u062c\u0647\u0632\u0629'],
+];
+
+function weldedLabels(line) {
+  const prose = proseOnly(line);
+  const labels = [];
+  LATIN_TOKEN.lastIndex = 0;
+  let match;
+  while ((match = LATIN_TOKEN.exec(prose)) !== null) {
+    if (match[0].length < 2) continue;
+    const weld = weldAt(prose, match);
+    if (weld.welded) labels.push(weld.label);
+  }
+  return labels;
+}
+
+if (flags.selfTest) {
+  let failed = 0;
+  for (const [expected, line] of SELF_TEST) {
+    const labels = weldedLabels(line);
+    const got = labels.length ? 'welded' : 'clean';
+    if (got !== expected) {
+      failed += 1;
+      console.log(`FAIL expected ${expected}, got ${got}: ${line} ${labels.length ? '(' + labels.join(', ') + ')' : ''}`);
+    } else {
+      console.log(`ok   ${expected.padEnd(6)} ${line}`);
+    }
+  }
+  console.log(failed ? `${failed} of ${SELF_TEST.length} cases failed` : `all ${SELF_TEST.length} cases pass`);
+  process.exit(failed ? 1 : 0);
 }
 
 // The gate: only the pages this push touches, and only the welded shape.
