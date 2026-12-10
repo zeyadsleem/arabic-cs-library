@@ -230,7 +230,7 @@ aws lambda create-function \
 
 > **نصيحة**
 >
-> إذا ظهرت لك رسالة «The role defined for the function cannot be assumed by Lambda»، فانتظر 10-15 ثانية وحاول مرة أخرى. انتشار دور IAM يخضع لـ **eventual consistency (الاتساق النهائي)**—فالدور موجود، لكن نقطة نهاية Lambda ربما لم تره بعد.
+> إذا ظهرت لك رسالة «The role defined for the function cannot be assumed by Lambda»، فانتظر 10-15 ثانية وحاول مرة أخرى. انتشار دور IAM **eventually consistent (متسق في النهاية)**—فالدور موجود، لكن نقطة نهاية Lambda ربما لم تره بعد.
 
 ### Verify the function exists (التحقق من وجود الدالة)
 
