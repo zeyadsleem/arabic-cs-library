@@ -154,7 +154,9 @@ function sourceHeadings(course, relPath) {
 }
 
 function firstScript(text) {
-  const plain = text.replace(/`[^`]*`/g, ' ').replace(/[*_>\[\]()#]/g, ' ');
+  // A leading code span keeps its own text: `use()` starts with a Latin letter,
+  // so it is English-first even though the backtick comes before it.
+  const plain = text.replace(/`([^`]*)`/g, '$1').replace(/[*_>\[\]()#]/g, ' ');
   for (const char of plain) {
     if (/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(char)) return 'ar';
     if (/[A-Za-z\u00C0-\u024F]/.test(char)) return 'la';
