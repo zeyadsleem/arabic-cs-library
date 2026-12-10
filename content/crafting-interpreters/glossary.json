@@ -83,9 +83,9 @@
     },
     {
       "en": "assignment",
-      "ar": "الإسناد",
-      "firstPage": "methods-and-initializers--index",
-      "firstSection": "Methods and Initializers"
+      "ar": "إسناد",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
     },
     {
       "en": "associative arrays",
@@ -233,9 +233,9 @@
     },
     {
       "en": "boilerplate",
-      "ar": "شيفرة متكرّرة",
-      "firstPage": "classes-and-instances--index",
-      "firstSection": "Classes and Instances"
+      "ar": "شيفرة شكلية",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
     },
     {
       "en": "Boolean",
@@ -329,9 +329,9 @@
     },
     {
       "en": "call frame",
-      "ar": "إطار استدعاء",
-      "firstPage": "superclasses--index",
-      "firstSection": "Superclasses"
+      "ar": "إطار الاستدعاء",
+      "firstPage": "calls-and-functions--index",
+      "firstSection": "Calls and Functions"
     },
     {
       "en": "call frames",
@@ -359,9 +359,9 @@
     },
     {
       "en": "chunk",
-      "ar": "القطعة",
-      "firstPage": "types-of-values--index",
-      "firstSection": "Types of Values"
+      "ar": "قطعة",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
     },
     {
       "en": "chunks of bytecode",
@@ -743,9 +743,9 @@
     },
     {
       "en": "disassembler",
-      "ar": "أداة التفكيك",
-      "firstPage": "types-of-values--index",
-      "firstSection": "Types of Values"
+      "ar": "مفكّكًا",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
     },
     {
       "en": "dispatch",
@@ -845,9 +845,9 @@
     },
     {
       "en": "enum",
-      "ar": "تعداداً",
-      "firstPage": "types-of-values--index",
-      "firstSection": "Types of Values"
+      "ar": "تعداد",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
     },
     {
       "en": "environment",
@@ -894,8 +894,8 @@
     {
       "en": "exceptions",
       "ar": "استثناءات",
-      "firstPage": "scanning-on-demand--index",
-      "firstSection": "Scanning on Demand"
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
     },
     {
       "en": "exercises",
@@ -1109,9 +1109,9 @@
     },
     {
       "en": "generics",
-      "ar": "الأنواع العامة",
-      "firstPage": "scanning-on-demand--index",
-      "firstSection": "Scanning on Demand"
+      "ar": "الأصناف العامة",
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
     },
     {
       "en": "global variable",
@@ -1163,9 +1163,9 @@
     },
     {
       "en": "hash table",
-      "ar": "جدول التجزئة",
-      "firstPage": "scanning-on-demand--index",
-      "firstSection": "Scanning on Demand"
+      "ar": "جدول تجزئة",
+      "firstPage": "classes--index",
+      "firstSection": "Classes"
     },
     {
       "en": "hash tables",
@@ -1463,9 +1463,9 @@
     },
     {
       "en": "late bound",
-      "ar": "مربوطة ربطًا متأخرًا",
-      "firstPage": "local-variables--index",
-      "firstSection": "Local Variables"
+      "ar": "مرتبطة ربطًا متأخرًا",
+      "firstPage": "global-variables--index",
+      "firstSection": "Global Variables"
     },
     {
       "en": "latency",
@@ -1511,9 +1511,9 @@
     },
     {
       "en": "lexical scope",
-      "ar": "نطاق معجمي",
-      "firstPage": "superclasses--index",
-      "firstSection": "Superclasses"
+      "ar": "النطاق المعجمي",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
     },
     {
       "en": "lexical scoping",
@@ -1548,8 +1548,8 @@
     {
       "en": "linked list",
       "ar": "قائمة مرتبطة",
-      "firstPage": "methods-and-initializers--index",
-      "firstSection": "Methods and Initializers"
+      "firstPage": "strings--index",
+      "firstSection": "Strings"
     },
     {
       "en": "literal",
@@ -1565,9 +1565,9 @@
     },
     {
       "en": "literals",
-      "ar": "القيم الحرفية",
-      "firstPage": "types-of-values--index",
-      "firstSection": "Types of Values"
+      "ar": "الحرفية",
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
     },
     {
       "en": "little languages",
@@ -1590,8 +1590,8 @@
     {
       "en": "local variables",
       "ar": "المتغيّرات المحلّية",
-      "firstPage": "closures--index",
-      "firstSection": "Closures"
+      "firstPage": "local-variables--index",
+      "firstSection": "Local Variables"
     },
     {
       "en": "logical operators",
@@ -1619,9 +1619,9 @@
     },
     {
       "en": "macro",
-      "ar": "ماكروٍ",
-      "firstPage": "types-of-values--index",
-      "firstSection": "Types of Values"
+      "ar": "ماكرو",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
     },
     {
       "en": "macros",
@@ -1836,14 +1836,14 @@
     {
       "en": "offset",
       "ar": "إزاحة",
-      "firstPage": "classes-and-instances--index",
-      "firstSection": "Classes and Instances"
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
     },
     {
       "en": "opcode",
-      "ar": "رمز العملية",
-      "firstPage": "methods-and-initializers--index",
-      "firstSection": "Methods and Initializers"
+      "ar": "رمز التشغيل",
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
     },
     {
       "en": "open addressing",
@@ -1859,15 +1859,15 @@
     },
     {
       "en": "operand",
-      "ar": "معامل",
-      "firstPage": "classes-and-instances--index",
-      "firstSection": "Classes and Instances"
+      "ar": "مُعامل",
+      "firstPage": "jumping-back-and-forth--index",
+      "firstSection": "Jumping back and Forth"
     },
     {
       "en": "operands",
-      "ar": "المُعاملين",
-      "firstPage": "strings--index",
-      "firstSection": "Strings"
+      "ar": "مُعاملات",
+      "firstPage": "chunks-of-bytecode--index",
+      "firstSection": "Chunks of Bytecode"
     },
     {
       "en": "operation code",
@@ -1938,8 +1938,8 @@
     {
       "en": "panic mode",
       "ar": "وضع الذعر",
-      "firstPage": "statements-and-state--index",
-      "firstSection": "Statements and State"
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
     },
     {
       "en": "panic mode error recovery",
@@ -2196,8 +2196,8 @@
     {
       "en": "productions",
       "ar": "إنتاجات",
-      "firstPage": "scanning-on-demand--index",
-      "firstSection": "Scanning on Demand"
+      "firstPage": "representing-code--index",
+      "firstSection": "Representing Code"
     },
     {
       "en": "profiler",
@@ -2285,9 +2285,9 @@
     },
     {
       "en": "receiver",
-      "ar": "المستقبِل",
-      "firstPage": "methods-and-initializers--index",
-      "firstSection": "Methods and Initializers"
+      "ar": "مُستقبِل",
+      "firstPage": "functions--index",
+      "firstSection": "Functions"
     },
     {
       "en": "record type",
@@ -2495,9 +2495,9 @@
     },
     {
       "en": "sentinel",
-      "ar": "قيمةُ حارسٍ",
-      "firstPage": "scanning-on-demand--index",
-      "firstSection": "Scanning on Demand"
+      "ar": "قيمة حارسة",
+      "firstPage": "parsing-expressions--index",
+      "firstSection": "Parsing Expressions"
     },
     {
       "en": "separate chaining",
@@ -2507,9 +2507,9 @@
     },
     {
       "en": "setter",
-      "ar": "دالة ضبط",
-      "firstPage": "methods-and-initializers--index",
-      "firstSection": "Methods and Initializers"
+      "ar": "معيّن",
+      "firstPage": "global-variables--index",
+      "firstSection": "Global Variables"
     },
     {
       "en": "shadow",
@@ -2718,8 +2718,8 @@
     {
       "en": "statically typed",
       "ar": "المُنمَّطة ساكناً",
-      "firstPage": "types-of-values--index",
-      "firstSection": "Types of Values"
+      "firstPage": "statements-and-state--index",
+      "firstSection": "Statements and State"
     },
     {
       "en": "stop-the-world GC",
@@ -2759,9 +2759,9 @@
     },
     {
       "en": "string interning",
-      "ar": "دمج النصوص",
-      "firstPage": "classes-and-instances--index",
-      "firstSection": "Classes and Instances"
+      "ar": "تدويل النصوص",
+      "firstPage": "hash-tables--index",
+      "firstSection": "Hash Tables"
     },
     {
       "en": "string interpolation",
@@ -2790,8 +2790,8 @@
     {
       "en": "struct",
       "ar": "بنية",
-      "firstPage": "types-of-values--index",
-      "firstSection": "Types of Values"
+      "firstPage": "a-virtual-machine--index",
+      "firstSection": "A Virtual Machine"
     },
     {
       "en": "struct inheritance",
@@ -3119,9 +3119,9 @@
     },
     {
       "en": "union",
-      "ar": "اتّحاد",
-      "firstPage": "types-of-values--index",
-      "firstSection": "Types of Values"
+      "ar": "الاتّحاد",
+      "firstPage": "scanning-on-demand--index",
+      "firstSection": "Scanning on Demand"
     },
     {
       "en": "unityped",
@@ -3137,9 +3137,9 @@
     },
     {
       "en": "upvalue",
-      "ar": "قيمة ملتقَطة",
-      "firstPage": "methods-and-initializers--index",
-      "firstSection": "Methods and Initializers"
+      "ar": "القيمة العليا",
+      "firstPage": "closures--index",
+      "firstSection": "Closures"
     },
     {
       "en": "upvalues",
@@ -3240,8 +3240,8 @@
     {
       "en": "Visitor pattern",
       "ar": "نمط الزائر",
-      "firstPage": "statements-and-state--index",
-      "firstSection": "Statements and State"
+      "firstPage": "evaluating-expressions--index",
+      "firstSection": "Evaluating Expressions"
     },
     {
       "en": "VM",
