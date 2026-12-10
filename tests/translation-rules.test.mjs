@@ -388,6 +388,31 @@ const answer = 42;
   }
 });
 
+test('a heading with a long Latin run and a long Arabic half is still caught', () => {
+  // The share test accepts this heading, so only the Latin-run rule can catch it.
+  const heading =
+    '## Setting Up TypeScript React Testing Library Vitest Playwright Storybook Tailwind PostCSS ESLint Prettier Husky Lint Staged Commitlint Changesets Rollup Vite Esbuild Tsup Nx Turborepo Bazel (إعداد الأدوات لمشروع الواجهة بالكامل من الصفر حتى النشر)';
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+${heading}
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.ok(
+    problems.some((p) => p.includes('consecutive Latin words')),
+    `a twenty-two word Latin run in a heading must be reported, got ${JSON.stringify(problems)}`
+  );
+});
+
 test('a product name on the closed list stays quiet', () => {
   const problems = validatePageTranslation(
     'book--page',

@@ -250,11 +250,14 @@ export const headingProblems = (markdown) => {
  * @param {string} markdown @returns {number}
  */
 export const longestLatinRun = (markdown) => {
+  // A heading the heading rule already rejected is reported there, so its run is
+  // not counted twice. A heading that rule accepted is still a line of the page:
+  // a bilingual heading carrying twenty-one Latin words in a row passes the share
+  // test and has to be caught here, or it is caught nowhere.
+  const rejected = new Set(headingProblems(markdown));
   let longest = 0;
   for (const line of withoutDestinations(markdown).split('\n')) {
-    // Bilingual headings carry a Latin run of their own; that is the standard,
-    // not untranslated prose.
-    if (HEADING_LINE.test(line)) continue;
+    if (HEADING_LINE.test(line) && rejected.has(line.trim())) continue;
     let run = 0;
     for (const token of line.split(/[\s()[\].„“”,":;!?<>|=+*/\\_`{}]+/)) {
       if (LATIN_WORD.test(token)) {
