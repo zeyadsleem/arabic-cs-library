@@ -1,0 +1,39 @@
+{
+  "id": "ostep/dialogue-concurrency/index",
+  "title": "Chapter 25 Dialogue: Concurrency (الفصل 25: حوار: التزامن)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dc-pillar",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي عمود من أعمدة أنظمة التشغيل يبدأ به الحوار؟",
+      "options": [
+        "التزامن",
+        "الافتراضية",
+        "الاستمرارية",
+        "الأمن"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهكذا نصل إلى العمود الثاني من أعمدة أنظمة التشغيل الثلاثة: الـ **concurrency (التزامن)**.»"
+    },
+    {
+      "id": "dc-poem",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي قصيدة يُسأل الطالب عنها؟",
+      "options": [
+        "أغنية حب ج. ألفريد بروفروك",
+        "أرض اليباب",
+        "الغراب",
+        "أغنية نفسي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«قصيدة «أغنية حب ج.»"
+    }
+  ]
+}

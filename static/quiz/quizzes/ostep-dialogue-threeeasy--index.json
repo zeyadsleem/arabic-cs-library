@@ -1,0 +1,39 @@
+{
+  "id": "ostep/dialogue-threeeasy/index",
+  "title": "Chapter 1 Dialogue: The Three Easy Pieces (الفصل 1: حوار: القطع الثلاث السهلة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dt-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الكتاب كما يذكره الأستاذ؟",
+      "options": [
+        "أنظمة التشغيل في ثلاث قطع سهلة",
+        "أنظمة التشغيل الحديثة",
+        "مبادئ نظم التشغيل",
+        "القطع الثلاث الصعبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اسمه «أنظمة التشغيل في ثلاث قطع سهلة»، وأنا هنا لأعلّمك ما تحتاج إلى معرفته عن **operating systems (أنظمة التشغيل)**.»"
+    },
+    {
+      "id": "dt-student",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يقول الطالب عن نفسه؟",
+      "options": [
+        "إنه هنا مستعدّ للتعلّم",
+        "إنه يعرف كل شيء",
+        "إنه لا يريد التعلّم",
+        "إنه أستاذ أيضًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وأنا هنا مستعدّ للتعلّم!\n\n**الأستاذ:** يبدو ذلك جيدًا.»"
+    }
+  ]
+}

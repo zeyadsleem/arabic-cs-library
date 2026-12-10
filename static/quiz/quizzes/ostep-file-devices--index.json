@@ -1,0 +1,39 @@
+{
+  "id": "ostep/file-devices/index",
+  "title": "Chapter 36 I/O Devices (الفصل 36: أجهزة الإدخال والإخراج)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dev-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نقدّم أولًا قبل المتن الرئيسي لجزء الاستمرارية؟",
+      "options": [
+        "مفهوم جهاز الإدخال/الإخراج",
+        "نظم الملفات",
+        "الجدولة",
+        "الأقفال"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نقدّم أولًا مفهوم جهاز الإدخال/الإخراج، ونُظهر كيف يمكن لـ operating system أن يتفاعل مع كيان كهذا.»"
+    },
+    {
+      "id": "dev-crux",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سؤال جوهر المسألة في هذا الفصل؟",
+      "options": [
+        "كيف ندمج الإدخال/الإخراج في الأنظمة",
+        "كيف نخزّن البيانات على القرص",
+        "كيف نجدول العمليات",
+        "كيف نبني نظامًا موزّعًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«The Crux: How To Integrate I/O Into Systems (جوهر المسألة: كيف ندمج الإدخال/الإخراج في الأنظمة)**»"
+    }
+  ]
+}
