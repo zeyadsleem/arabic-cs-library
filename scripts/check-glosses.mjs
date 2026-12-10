@@ -1,0 +1,243 @@
+#!/usr/bin/env node
+// Checks that every bold English gloss on a page appears in that page's own
+// source text.
+//
+// The terminology standard asks for the English term the source actually uses,
+// not a synonym recalled from memory. A glossed term that never occurs in
+// content-src is therefore either a synonym the source does not use or a term
+// invented outright, and both read as confidently wrong labels to a reader who
+// knows the source.
+//
+// This is a reading aid, not a replacement for the reading: a hit only means
+// the words are there somewhere on the page's source. Word order, sense and
+// whether the term labels the right thing are still the reviewer's call.
+//
+// Usage:
+//   node scripts/check-glosses.mjs <course>          # e.g. crafting-interpreters
+//   node scripts/check-glosses.mjs --all             # every course, summary only
+//   node scripts/check-glosses.mjs <course> --file content/<course>/<page>.md
+//   node scripts/check-glosses.mjs <course> --json
+//
+// Exit code is 1 when a gloss does not appear in the source, so it can gate a
+// push. --strict also fails on Arabic-first bold terms.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const contentRoot = path.join(root, 'content');
+const sourceRoot = path.join(root, 'content-src');
+
+const ARABIC = /[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/;
+// Bold, or bold-italic (***term***), which the pages use for the same thing.
+const SPAN = /\*{2,3}([^*\n]+?)\*{2,3}/g;
+
+function usage(message) {
+  if (message) console.error(message + '\n');
+  console.error(`Usage: node scripts/check-glosses.mjs <course> [--file <page>] [--json] [--strict] [--limit N]
+       node scripts/check-glosses.mjs --all [--json]`);
+  process.exit(2);
+}
+
+const args = process.argv.slice(2);
+const flags = { json: false, strict: false, all: false, limit: 200, file: null };
+const positional = [];
+for (let i = 0; i < args.length; i += 1) {
+  const arg = args[i];
+  if (arg === '--json') flags.json = true;
+  else if (arg === '--strict') flags.strict = true;
+  else if (arg === '--all') flags.all = true;
+  else if (arg === '--limit') flags.limit = Number(args[++i]);
+  else if (arg === '--file') flags.file = args[++i];
+  else if (arg.startsWith('-')) usage(`Unknown option ${arg}`);
+  else positional.push(arg);
+}
+if (!flags.all && positional.length !== 1) usage('Give one course name, or --all.');
+
+// The same normalisation used by hand when auditing pages: case, quote and
+// dash style, markdown emphasis, HTML tags, inline code and punctuation all
+// vary between a page and its source without changing the term.
+function normalize(text) {
+  return text
+    .toLowerCase()
+    .replace(/[\u2018\u2019\u02BC]/g, "'")
+    .replace(/[\u201C\u201D]/g, '"')
+    .replace(/[\u2013\u2014]/g, ' ')
+    // Only real tags: a bare `<` in prose or code (a < b) would otherwise
+    // swallow the text up to the next `>` and hide whole passages of source.
+    .replace(/<\/?[a-zA-Z][^>]*>/g, ' ')
+    .replace(/[`*_[\](){}<>#]/g, ' ')
+    .replace(/[^a-z0-9'\-\s]/g, ' ')
+    .replace(/-/g, ' ')
+    .replace(/'/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function naturalCompare(a, b) {
+  return a.localeCompare(b, 'en', { numeric: true });
+}
+
+// A page and its source do not share a path shape across courses: some are
+// flat (content-src/<course>/<slug>.md), some nest (content-src/<course>/<chapter>/<section>.md).
+// Try the shapes that exist in the repo, and for a chapter index page also
+// read the chapter's first section file, which the build merges into it.
+function sourceFilesFor(course, pageFile) {
+  const rel = path.relative(path.join(contentRoot, course), pageFile).replace(/\\/g, '/');
+  const base = rel.replace(/\.md$/, '');
+  const parts = base.split('--');
+  const candidates = [];
+  const push = (candidate) => {
+    if (fs.existsSync(candidate) && !candidates.includes(candidate)) candidates.push(candidate);
+  };
+
+  push(path.join(sourceRoot, course, `${base}.md`));
+  for (let i = 1; i < parts.length; i += 1) {
+    const dir = parts.slice(0, i).join('/');
+    const rest = parts.slice(i).join('--');
+    push(path.join(sourceRoot, course, dir, `${rest}.md`));
+  }
+  if (parts.length > 1) {
+    push(path.join(sourceRoot, course, `${parts[0]}.md`));
+    const chapterDir = path.join(sourceRoot, course, parts.slice(0, -1).join('/'));
+    if (parts[parts.length - 1] === 'index' && fs.existsSync(chapterDir) && fs.statSync(chapterDir).isDirectory()) {
+      push(path.join(chapterDir, 'index.md'));
+      const sections = fs
+        .readdirSync(chapterDir)
+        .filter((name) => name.endsWith('.md') && name !== 'index.md')
+        .sort(naturalCompare);
+      if (sections.length) push(path.join(chapterDir, sections[0]));
+    }
+  }
+  return candidates;
+}
+
+function latinRatio(text) {
+  const latin = (text.match(/[A-Za-z]/g) || []).length;
+  const arabic = (text.match(/[\u0600-\u06FF\u0750-\u077F]/g) || []).length;
+  if (!latin && !arabic) return 0;
+  return latin / (latin + arabic);
+}
+
+// A gloss is bold text whose parenthetical partner is the other language: the
+// standard's `**English term (العربيّة)**`, or the same written the wrong way
+// round. Bold text with a parenthetical that is not a translation is emphasis
+// or a cross-reference and is skipped, so the check does not drown in noise.
+function glossesOf(pageText) {
+  const found = [];
+  SPAN.lastIndex = 0;
+  let match;
+  while ((match = SPAN.exec(pageText)) !== null) {
+    const content = match[1].trim();
+    let term = content;
+    let gloss = '';
+    const open = content.indexOf('(');
+    const close = content.lastIndexOf(')');
+    if (open > 0 && close > open) {
+      term = content.slice(0, open).trim();
+      gloss = content.slice(open + 1, close);
+    } else {
+      // **term** (gloss) with the parentheses just outside the bold.
+      const after = pageText.slice(match.index + match[0].length);
+      const paren = /^\s*\(([^)]{1,80})\)/.exec(after);
+      if (!paren) continue;
+      gloss = paren[1];
+    }
+    // Bold link text ([term][ref]) is a cross-reference, not a gloss.
+    if (!term || term.startsWith('[') || term.includes('][')) continue;
+    const line = pageText.slice(0, match.index).split('\n').length;
+    if (latinRatio(term) >= 0.8 && latinRatio(gloss) < 0.2) {
+      found.push({ term, line, arabicFirst: false });
+    } else if (latinRatio(term) < 0.2 && latinRatio(gloss) >= 0.8) {
+      found.push({ term, line, arabicFirst: true });
+    }
+  }
+  return found;
+}
+
+function pageFiles(course) {
+  const dir = path.join(contentRoot, course);
+  return fs
+    .readdirSync(dir)
+    .filter((name) => name.endsWith('.md'))
+    .sort(naturalCompare)
+    .map((name) => path.join(dir, name));
+}
+
+function checkCourse(course) {
+  const files = flags.file ? [path.resolve(flags.file)] : pageFiles(course);
+  const result = { course, pages: files.length, pagesWithoutSource: [], glosses: 0, misses: [], arabicFirst: [] };
+
+  for (const file of files) {
+    const sources = sourceFilesFor(course, file);
+    const page = path.relative(root, file);
+    if (!sources.length) {
+      result.pagesWithoutSource.push(page);
+      continue;
+    }
+    const sourceText = normalize(sources.map((s) => fs.readFileSync(s, 'utf8')).join('\n\n'));
+    for (const gloss of glossesOf(fs.readFileSync(file, 'utf8'))) {
+      result.glosses += 1;
+      if (gloss.arabicFirst) {
+        result.arabicFirst.push({ page, line: gloss.line, term: gloss.term });
+        continue;
+      }
+      if (!sourceText.includes(normalize(gloss.term))) {
+        result.misses.push({ page, line: gloss.line, term: gloss.term, source: path.relative(root, sources[0]) });
+      }
+    }
+  }
+  return result;
+}
+
+function printCourse(result, label) {
+  const { course, pages, pagesWithoutSource, glosses, misses, arabicFirst } = result;
+  console.log(
+    `${label}: ${pages} pages, ${glosses} glosses, ${misses.length} not in source, ${arabicFirst.length} Arabic-first` +
+      (pagesWithoutSource.length ? `, ${pagesWithoutSource.length} pages with no source file` : ''),
+  );
+  for (const miss of misses.slice(0, flags.limit)) {
+    console.log(`  ${miss.page}:${miss.line}  "${miss.term}"  (not in ${miss.source})`);
+  }
+  if (misses.length > flags.limit) console.log(`  ... ${misses.length - flags.limit} more`);
+  for (const page of pagesWithoutSource.slice(0, 5)) console.log(`  no source file found for ${page}`);
+  if (pagesWithoutSource.length > 5) console.log(`  ... ${pagesWithoutSource.length - 5} more without a source file`);
+  for (const item of arabicFirst.slice(0, flags.limit)) {
+    console.log(`  ${item.page}:${item.line}  Arabic-first bold: "${item.term}"`);
+  }
+}
+
+const courses = flags.all
+  ? fs.readdirSync(contentRoot).filter((name) => fs.statSync(path.join(contentRoot, name)).isDirectory()).sort(naturalCompare)
+  : positional;
+
+const results = courses.map((course) => {
+  if (!fs.existsSync(path.join(contentRoot, course))) usage(`No such course: ${course}`);
+  return checkCourse(course);
+});
+
+if (flags.json) {
+  console.log(JSON.stringify(flags.all ? results : results[0], null, 2));
+} else if (flags.all) {
+  const totals = results.reduce(
+    (acc, r) => ({
+      pages: acc.pages + r.pages,
+      glosses: acc.glosses + r.glosses,
+      misses: acc.misses + r.misses.length,
+      arabicFirst: acc.arabicFirst + r.arabicFirst.length,
+    }),
+    { pages: 0, glosses: 0, misses: 0, arabicFirst: 0 },
+  );
+  for (const result of results) {
+    if (result.misses.length || result.arabicFirst.length) printCourse(result, result.course);
+  }
+  console.log(
+    `\nAll courses: ${totals.pages} pages, ${totals.glosses} glosses, ${totals.misses} not in source, ${totals.arabicFirst} Arabic-first`,
+  );
+} else {
+  printCourse(results[0], results[0].course);
+}
+
+const failed = results.some((r) => r.misses.length || (flags.strict && r.arabicFirst.length));
+process.exit(failed ? 1 : 0);
