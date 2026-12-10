@@ -184,5 +184,11 @@
    "narration": "نخلص إلى أبسط صورة: العملية هي تجريد نظام التشغيل لبرنامج قيد التشغيل، وتصفها حالتها: ذاكرتها في فضاء عناوينها، وسجلاتها، وملفاتها المفتوحة. وهي في إحدى حالات: قيد التشغيل، أو جاهزة، أو محجوبة، وقائمة العمليات تتبّعها كلها. وبعد أن عرفنا التجريد، يأتي دور الآليات التي تنفّذه، ثم السياسات التي تجدوله بذكاء.",
    "eyebrow_en": "In summary"
   }
- ]
+ ],
+ "provenance": {
+  "page": "content-src/ostep/xml/cpu-intro.xml",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ },
+ "version": 2
 }

@@ -8,12 +8,12 @@ source: "https://stevekinney.com/courses/aws/connecting-api-gateway-to-lambda"
 
 إذا أردت أن تطّلع على نسخة AWS من آليات التكامل أثناء القراءة، فإن [دليل تكامل وكيل Lambda لواجهات HTTP](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-develop-integrations-lambda.html) هو المرجع الرسمي.
 
-## القطع الثلاث
+## The Three Pieces (القطع الثلاث)
 
 هكذا تترابط القطع:
 
-1. **التكامل** — يخبر API Gateway أي خلفية يستدعي (دالة Lambda لديك) وكيف يستدعيها (تكامل وكيل بصيغة الحمولة الإصدار 2.0).
-2. **المسار** — يربط طريقة HTTP ومسارًا (مثل `GET /items`) بذلك التكامل.
+1. **integration (التكامل)** — يخبر API Gateway أي خلفية يستدعي (دالة Lambda لديك) وكيف يستدعيها (تكامل وكيل بصيغة الحمولة الإصدار 2.0).
+2. **route (المسار)** — يربط طريقة HTTP ومسارًا (مثل `GET /items`) بذلك التكامل.
 3. **الإذن** — سياسة قائمة على المورد على دالة Lambda تسمح لـ `apigateway.amazonaws.com` باستدعائها.
 
 ```
@@ -39,7 +39,7 @@ flowchart LR
 >
 > ولكل ما تبقّى في هذه الدورة، ستلتزم بـ API Gateway — فأنت تريد المسارات وCORS والنطاق المخصّص.
 
-## إنشاء التكامل
+## Create the Integration (إنشاء التكامل)
 
 **التكامل** يربط واجهتك بخدمة خلفية. وفي هذه الدورة، تكون الخلفية دائمًا دالة Lambda، ما يجعله **تكامل وكيل Lambda** (Lambda proxy integration). وتعني كلمة «وكيل» أن API Gateway يمرّر طلب HTTP كاملًا إلى Lambda ويُرجع استجابة Lambda مباشرة إلى العميل — بلا تحويل للطلب أو الاستجابة.
 
@@ -86,7 +86,7 @@ INTEGRATION_ID="a1b2c3"
 >
 > إذا أغفلت `--payload-format-version`، فسيلجأ API Gateway إلى `1.0` في بعض إعدادات التكامل. وهذا يعني أن دالة Lambda تتلقى `APIGatewayProxyEvent` (الإصدار 1) بدلًا من `APIGatewayProxyEventV2` (الإصدار 2). وأشكال الأحداث مختلفة — فالحقول في مواضع مختلفة، وبعض الحقول ناقصة كليًا. فإن تعذّر على معالجك فجأة العثور على `event.requestContext.http.method`، فافحص إصدار صيغة الحمولة.
 
-## إنشاء المسارات
+## Create Routes (إنشاء المسارات)
 
 **المسار** يربط طريقة HTTP ومسارًا بتكامل. ويتبع مفتاح المسار الصيغة `METHOD /path`. أنشئ مسارًا لـ `GET /items`:
 
@@ -131,7 +131,7 @@ aws apigatewayv2 create-route \
 
 ![صفحة API Gateway Routes وهي تعرض شجرة المسارات مع مسار التقاط شامل $default وتكامل Lambda المرفق.](/images/kinney/3d3db919a58ef7fb.webp)
 
-### معاملات المسار
+### Path Parameters (معاملات المسار)
 
 تدعم المسارات معاملات المسار باستخدام الأقواس المعقوفة:
 
@@ -146,7 +146,7 @@ aws apigatewayv2 create-route \
 
 في معالج Lambda لديك، تتوفر قيمة معامل المسار عند `event.pathParameters.id`.
 
-### مسارات الالتقاط الشامل
+### Catch-All Routes (مسارات الالتقاط الشامل)
 
 يمكنك إنشاء مسار التقاط شامل باستخدام `$default` كمفتاح مسار:
 
@@ -161,7 +161,7 @@ aws apigatewayv2 create-route \
 
 يطابق مسار `$default` أي طلب لا يطابق مسارًا أكثر تحديدًا. وهذا مفيد عندما تريد دالة Lambda واحدة تتولى كل التوجيه داخليًا — على غرار طريقة عمل مسار الالتقاط الشامل في API الخاص بـ Next.js.
 
-## منح الإذن
+## Grant Permission (منح الإذن)
 
 هذه هي الخطوة التي توقع الجميع. فيمكن لـ API Gateway التوجيه إلى دالة Lambda، لكن دالة Lambda لم تأذن لـ API Gateway باستدعائها. ومن دون هذا الإذن، يُرجع كل طلب خطأ 500.
 
@@ -198,7 +198,7 @@ aws lambda add-permission \
 >
 > `--statement-id` مجرّد تسمية تعرّف بيان الإذن هذا. ويجب أن تكون فريدة داخل سياسة موارد الدالة. فإذا حاولت إضافة إذن بمعرّف بيان موجود بالفعل، فسيفشل الأمر. استخدم اسمًا وصفيًا مثل `apigateway-invoke` أو `apigateway-access`.
 
-## اختبار الاتصال
+## Testing the Connection (اختبار الاتصال)
 
 بوجود القطع الثلاث كلها، تصبح واجهتك حيّة. ولأن المرحلة `$default` مفعّلة فيها النشر التلقائي، فمساراتك متاحة فورًا. اختبر باستخدام `curl`:
 
@@ -219,7 +219,7 @@ aws lambda get-policy \
 
 فإذا أرجع هذا «No policy is associated with the given resource»، فأنت بحاجة إلى تشغيل `aws lambda add-permission` مرة أخرى.
 
-## سرد المسارات والتكاملات
+## Listing Routes and Integrations (سرد المسارات والتكاملات)
 
 لرؤية كل المسارات على واجهتك:
 
@@ -239,7 +239,7 @@ aws apigatewayv2 get-integrations \
   --output json
 ```
 
-## باستخدام SDK
+## With the SDK (باستخدام SDK)
 
 ```typescript
 import {
@@ -284,7 +284,7 @@ await lambda.send(
 );
 ```
 
-## أخطاء شائعة
+## Common Mistakes (أخطاء شائعة)
 
 **نسيان البادئة `integrations/` في `--target`.** يجب أن يكون الهدف `integrations/{IntegrationId}`، لا معرّف التكامل وحده. فمن دون البادئة، يُنشأ المسار لكن بلا هدف، وتطابق الطلبات المسار لكنها تُرجع 500.
 

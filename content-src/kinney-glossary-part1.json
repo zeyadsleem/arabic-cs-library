@@ -1,0 +1,1367 @@
+{
+  "course": "kinney",
+  "source": "converted from stevekinney.com course pages (slice 1 of 5, pages 1-173)",
+  "updated": "2026-12-10",
+  "terms": [
+    {
+      "en": "A bash loop",
+      "ar": "حلقة bash",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "A cap nobody enforces",
+      "ar": "سقف لا يفرضه أحد",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "A gate",
+      "ar": "البوابة",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "A handoff",
+      "ar": "التسليم",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "A human integration gate",
+      "ar": "بوابة دمج بشرية",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "A prose progress file",
+      "ar": "ملف تقدّم نثري",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "A repeated-failure stop",
+      "ar": "إيقاف عند تكرار الفشل",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "A second-model reviewer",
+      "ar": "مراجع بنموذج ثانٍ",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "A stop file",
+      "ar": "ملف إيقاف",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "A structured JSON payload",
+      "ar": "حُمولة JSON مهيكلة",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "access key",
+      "ar": "مفتاح وصول",
+      "firstPage": "aws--principle-of-least-privilege"
+    },
+    {
+      "en": "Access Key ID",
+      "ar": "معرّف مفتاح الوصول",
+      "firstPage": "aws--setting-up-the-aws-cli"
+    },
+    {
+      "en": "access keys",
+      "ar": "مفاتيح الوصول",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "access patterns",
+      "ar": "أنماط الوصول",
+      "firstPage": "aws--what-is-dynamodb"
+    },
+    {
+      "en": "account alias",
+      "ar": "الاسم المستعار للحساب",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "Account-level Block Public Access",
+      "ar": "حظر الوصول العام على مستوى الحساب",
+      "firstPage": "aws--bucket-policies-and-public-access"
+    },
+    {
+      "en": "ACLs",
+      "ar": "قوائم التحكم في الوصول",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "ACM validation",
+      "ar": "التحقق من ACM",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "actions",
+      "ar": "الإجراءات",
+      "firstPage": "aws--principle-of-least-privilege"
+    },
+    {
+      "en": "Agentic Jev",
+      "ar": "Jev الوكيلي",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "alias records",
+      "ar": "سجلات Alias",
+      "firstPage": "aws--index"
+    },
+    {
+      "en": "An empty marker",
+      "ar": "علامة فارغة",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "assume",
+      "ar": "تتبنّى",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "attack surface",
+      "ar": "سطح هجوم",
+      "firstPage": "aws--principle-of-least-privilege"
+    },
+    {
+      "en": "attributes",
+      "ar": "سمات",
+      "firstPage": "aws--what-is-dynamodb"
+    },
+    {
+      "en": "Authenticator app",
+      "ar": "تطبيق المصادقة",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "authoritative",
+      "ar": "مرجعًا موثوقًا",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "AWS CLI",
+      "ar": "واجهة سطر الأوامر",
+      "firstPage": "aws--setting-up-the-aws-cli"
+    },
+    {
+      "en": "AWS managed policies",
+      "ar": "السياسات المُدارة من AWS",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "AWS Management Console",
+      "ar": "وحدة تحكم إدارة AWS",
+      "firstPage": "aws--setting-up-the-aws-cli"
+    },
+    {
+      "en": "AWS WAF",
+      "ar": "جدار حماية تطبيقات الويب",
+      "firstPage": "aws--creating-a-cloudfront-distribution"
+    },
+    {
+      "en": "Batching",
+      "ar": "التجميع",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "billing alarm",
+      "ar": "إنذار فوترة",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "blast radius",
+      "ar": "نطاق الأثر",
+      "firstPage": "aws--principle-of-least-privilege"
+    },
+    {
+      "en": "break-glass",
+      "ar": "الزجاج المكسور",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "browser caching",
+      "ar": "التخزين المؤقت للمتصفح",
+      "firstPage": "aws--s3-static-site-exercise"
+    },
+    {
+      "en": "bucket",
+      "ar": "حاوية",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "bucket policy",
+      "ar": "سياسة حاوية",
+      "firstPage": "aws--uploading-and-organizing-files"
+    },
+    {
+      "en": "buckets",
+      "ar": "حاويات",
+      "firstPage": "aws--setting-up-the-aws-cli"
+    },
+    {
+      "en": "budget",
+      "ar": "ميزانية",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "build output",
+      "ar": "مخرجات البناء",
+      "firstPage": "aws--s3-static-site-exercise"
+    },
+    {
+      "en": "burst limit",
+      "ar": "حدّ الاندفاع",
+      "firstPage": "aws--api-gateway-stages-and-custom-domains"
+    },
+    {
+      "en": "Busy loops",
+      "ar": "حلقات مشغولة",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "cache",
+      "ar": "ذاكرة",
+      "firstPage": "aws--iam-policy-exercise"
+    },
+    {
+      "en": "cache behavior",
+      "ar": "سلوك التخزين المؤقت",
+      "firstPage": "aws--creating-a-cloudfront-distribution"
+    },
+    {
+      "en": "cache behaviors",
+      "ar": "سلوكات التخزين المؤقت",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "cache busting",
+      "ar": "إبطال التخزين المؤقت",
+      "firstPage": "aws--uploading-and-organizing-files"
+    },
+    {
+      "en": "cache control",
+      "ar": "التحكم في التخزين المؤقت",
+      "firstPage": "aws--static-website-hosting-on-s3"
+    },
+    {
+      "en": "cache hit",
+      "ar": "إصابة في الذاكرة المؤقتة",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "cache miss",
+      "ar": "غياب في الذاكرة المؤقتة",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "cache policy",
+      "ar": "سياسة تخزين مؤقت",
+      "firstPage": "aws--creating-a-cloudfront-distribution"
+    },
+    {
+      "en": "caching",
+      "ar": "تخزين مؤقت",
+      "firstPage": "aws--rest-apis-vs-http-apis"
+    },
+    {
+      "en": "capstone app",
+      "ar": "التطبيق الختامي",
+      "firstPage": "aws--index"
+    },
+    {
+      "en": "Cascades",
+      "ar": "الشلالات",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "catch-all route",
+      "ar": "مسار التقاط شامل",
+      "firstPage": "aws--creating-an-http-api"
+    },
+    {
+      "en": "CDN",
+      "ar": "شبكة توصيل المحتوى",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "certificate validation",
+      "ar": "التحقّق من الشهادة",
+      "firstPage": "aws--index"
+    },
+    {
+      "en": "Cheap reads",
+      "ar": "قراءات رخيصة",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "Choice",
+      "ar": "اختيار",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "CLAUDE.md",
+      "ar": "أو `AGENTS.md` في Codex",
+      "firstPage": "ai-development-setup--the-enforcement-ladder"
+    },
+    {
+      "en": "Clock skew",
+      "ar": "انحراف الساعة",
+      "firstPage": "aws--s3-sdk-examples"
+    },
+    {
+      "en": "CloudFront distributions",
+      "ar": "توزيعات CloudFront",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "CloudTrail trail",
+      "ar": "مسار CloudTrail",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "Code the validator rejects",
+      "ar": "شيفرة يرفضها المدقّق",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "Committing gate sentinels",
+      "ar": "إيداع علامات البوابة",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "compaction",
+      "ar": "الضغط",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "Compaction decisions",
+      "ar": "قرارات الضغط",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "Completion sentinel",
+      "ar": "علامة إتمام حارسة",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "composite primary key",
+      "ar": "مفتاح أساسي مركّب",
+      "firstPage": "aws--dynamodb-tables-and-keys"
+    },
+    {
+      "en": "condition",
+      "ar": "شرط",
+      "firstPage": "aws--origin-access-control-for-s3"
+    },
+    {
+      "en": "condition expression",
+      "ar": "تعبير شرط",
+      "firstPage": "aws--dynamodb-reading-and-writing-data"
+    },
+    {
+      "en": "console",
+      "ar": "وحدة التحكم",
+      "firstPage": "aws--index"
+    },
+    {
+      "en": "console access",
+      "ar": "الوصول إلى لوحة التحكم",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "content type",
+      "ar": "نوع المحتوى",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "content types",
+      "ar": "أنواع المحتوى",
+      "firstPage": "aws--uploading-and-organizing-files"
+    },
+    {
+      "en": "control loop",
+      "ar": "حلقة تحكّم",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "CORS",
+      "ar": "مشاركة الموارد عبر الأصول",
+      "firstPage": "aws--s3-sdk-examples"
+    },
+    {
+      "en": "credentials",
+      "ar": "بيانات الاعتماد",
+      "firstPage": "aws--principle-of-least-privilege"
+    },
+    {
+      "en": "custom domain",
+      "ar": "نطاق مخصّص",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "custom IAM policy",
+      "ar": "سياسة IAM مخصّصة",
+      "firstPage": "aws--iam-policy-exercise"
+    },
+    {
+      "en": "customer managed policies",
+      "ar": "السياسات المُدارة من العميل",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "default TTL",
+      "ar": "مدة صلاحية افتراضية",
+      "firstPage": "aws--creating-a-cloudfront-distribution"
+    },
+    {
+      "en": "delete marker",
+      "ar": "علامة حذف",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "deploy bot",
+      "ar": "بوت نشر",
+      "firstPage": "aws--iam-policy-exercise"
+    },
+    {
+      "en": "distribution",
+      "ar": "توزيع",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "distribution ARNs",
+      "ar": "أقواس ARN لتوزيعات CloudFront",
+      "firstPage": "aws--iam-policy-exercise"
+    },
+    {
+      "en": "DNS",
+      "ar": "نظام أسماء النطاقات",
+      "firstPage": "aws--dns-for-frontend-engineers"
+    },
+    {
+      "en": "DNS authority",
+      "ar": "سلطة DNS",
+      "firstPage": "aws--s3-static-site-solution"
+    },
+    {
+      "en": "document client",
+      "ar": "عميل المستندات",
+      "firstPage": "aws--dynamodb-reading-and-writing-data"
+    },
+    {
+      "en": "Dual condition",
+      "ar": "شرط مزدوج",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "edge caching",
+      "ar": "التخزين المؤقت على الحافة",
+      "firstPage": "aws--s3-static-site-solution"
+    },
+    {
+      "en": "edge locations",
+      "ar": "مواقع الحافة",
+      "firstPage": "aws--static-website-hosting-on-s3"
+    },
+    {
+      "en": "Editing the installed copy",
+      "ar": "تحرير النسخة المثبّتة",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "environment variable",
+      "ar": "متغيّر البيئة",
+      "firstPage": "aws--setting-up-the-aws-cli"
+    },
+    {
+      "en": "error document",
+      "ar": "مستند خطأ",
+      "firstPage": "aws--static-website-hosting-on-s3"
+    },
+    {
+      "en": "event history",
+      "ar": "سجل الأحداث",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "execution role",
+      "ar": "دور التنفيذ",
+      "firstPage": "aws--connecting-dynamodb-to-lambda"
+    },
+    {
+      "en": "exit conditions",
+      "ar": "شروط الخروج",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "expire",
+      "ar": "إبطال",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "explicit deny",
+      "ar": "المنع الصريح",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "Fail closed",
+      "ar": "أخفق مغلقًا",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "Failure modes",
+      "ar": "أنماط الفشل",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "Fallback approvals",
+      "ar": "موافقات احتياطية",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "File sentinel",
+      "ar": "علامة ملف حارسة",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "Files at scale",
+      "ar": "الملفات على نطاق واسع",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "FilterExpression",
+      "ar": "تعبير التصفية",
+      "firstPage": "aws--dynamodb-querying-and-scanning"
+    },
+    {
+      "en": "framework",
+      "ar": "إطار عمل",
+      "firstPage": "aws--s3-static-site-exercise"
+    },
+    {
+      "en": "Free Tier",
+      "ar": "الطبقة المجانية",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "gateways",
+      "ar": "البوابات",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "global condition key",
+      "ar": "مفتاح شرط عالمي",
+      "firstPage": "aws--writing-your-first-iam-policy"
+    },
+    {
+      "en": "global secondary index",
+      "ar": "GSI",
+      "firstPage": "aws--dynamodb-tables-and-keys"
+    },
+    {
+      "en": "governor",
+      "ar": "الحاكم",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "group",
+      "ar": "مجموعة",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "guardrail",
+      "ar": "حاجز أمان",
+      "firstPage": "aws--iam-policy-exercise"
+    },
+    {
+      "en": "guardrails",
+      "ar": "حواجز حماية",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "handler",
+      "ar": "المعالج",
+      "firstPage": "aws--dynamodb-lambda-solution"
+    },
+    {
+      "en": "harness",
+      "ar": "بيئة",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "headless flags",
+      "ar": "الأعلام بلا واجهة",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "high cardinality",
+      "ar": "تعدّدية عالية",
+      "firstPage": "aws--dynamodb-tables-and-keys"
+    },
+    {
+      "en": "hooks",
+      "ar": "الخُطّافات",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "HTTP origin",
+      "ar": "أصل HTTP",
+      "firstPage": "aws--s3-static-site-solution"
+    },
+    {
+      "en": "IAM",
+      "ar": "إدارة الهوية والوصول",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "IAM group",
+      "ar": "مجموعة IAM",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "IAM policies",
+      "ar": "سياسات IAM",
+      "firstPage": "aws--writing-your-first-iam-policy"
+    },
+    {
+      "en": "IAM policy",
+      "ar": "سياسة IAM",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "IAM role",
+      "ar": "دور IAM",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "IAM user",
+      "ar": "مستخدم IAM",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "IAM users",
+      "ar": "مستخدمو IAM",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "identity-based policies",
+      "ar": "السياسات القائمة على الهوية",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "implicit deny",
+      "ar": "منعًا ضمنيًا",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "index and error documents",
+      "ar": "مستندي الفهرس والخطأ",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "index document",
+      "ar": "مستند فهرس",
+      "firstPage": "aws--static-website-hosting-on-s3"
+    },
+    {
+      "en": "instruction file",
+      "ar": "ملف التعليمات",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "integration",
+      "ar": "تكامل",
+      "firstPage": "aws--creating-an-http-api"
+    },
+    {
+      "en": "invalidation",
+      "ar": "الإبطال",
+      "firstPage": "aws--creating-a-cloudfront-distribution"
+    },
+    {
+      "en": "issue tracker",
+      "ar": "متتبّع المشكلات",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "items",
+      "ar": "عناصر",
+      "firstPage": "aws--what-is-dynamodb"
+    },
+    {
+      "en": "iteration",
+      "ar": "تكرار",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "JWT authorizer",
+      "ar": "مُفوِّض JWT",
+      "firstPage": "aws--api-gateway-authentication"
+    },
+    {
+      "en": "key",
+      "ar": "مفتاح",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "key condition expression",
+      "ar": "تعبير شرط المفتاح",
+      "firstPage": "aws--dynamodb-querying-and-scanning"
+    },
+    {
+      "en": "key prefixes",
+      "ar": "بادئات المفاتيح",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "key-value and document model",
+      "ar": "نموذج المفتاح-القيمة والمستندات",
+      "firstPage": "aws--what-is-dynamodb"
+    },
+    {
+      "en": "Lambda authorizers",
+      "ar": "مُفوِّضات Lambda",
+      "firstPage": "aws--api-gateway-authentication"
+    },
+    {
+      "en": "Lambda execution role",
+      "ar": "دور تنفيذ Lambda",
+      "firstPage": "aws--principle-of-least-privilege"
+    },
+    {
+      "en": "Lambda function",
+      "ar": "دالة Lambda",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "Lambda functions",
+      "ar": "دوال Lambda",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "Lambda proxy integration",
+      "ar": "تكامل وكيل Lambda",
+      "firstPage": "aws--creating-an-http-api"
+    },
+    {
+      "en": "Layer the exits",
+      "ar": "طابق المخارج في طبقات",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "least privilege",
+      "ar": "مبدأ أقل الامتيازات",
+      "firstPage": "aws--bucket-policies-and-public-access"
+    },
+    {
+      "en": "lifecycle rule",
+      "ar": "قاعدة دورة الحياة",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "lifecycle rules",
+      "ar": "قواعد دورة الحياة",
+      "firstPage": "aws--static-website-hosting-on-s3"
+    },
+    {
+      "en": "Limits",
+      "ar": "الحدود",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "listing bucket contents",
+      "ar": "سرد محتويات الحاوية",
+      "firstPage": "aws--bucket-policies-and-public-access"
+    },
+    {
+      "en": "Make guards fail closed",
+      "ar": "اجعل الحرّاس يفشلون مغلقين",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "mapping",
+      "ar": "طبقة الترجمة",
+      "firstPage": "aws--request-and-response-mapping"
+    },
+    {
+      "en": "marker",
+      "ar": "علامة",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "MCP servers",
+      "ar": "خوادم MCP",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "metadata",
+      "ar": "بيانات وصفية",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "mod",
+      "ar": "التعديل",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "modifying the bucket policy",
+      "ar": "تعديل سياسة الحاوية",
+      "firstPage": "aws--bucket-policies-and-public-access"
+    },
+    {
+      "en": "named profile",
+      "ar": "ملف تعريف مسمّى",
+      "firstPage": "aws--iam-policy-exercise"
+    },
+    {
+      "en": "named profiles",
+      "ar": "ملفات تعريف مسماة",
+      "firstPage": "aws--setting-up-the-aws-cli"
+    },
+    {
+      "en": "noncurrent versions",
+      "ar": "الإصدارات غير الحالية",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "Note",
+      "ar": "ملاحظة",
+      "firstPage": "aws--index"
+    },
+    {
+      "en": "object",
+      "ar": "كائن",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "object keys",
+      "ar": "مفاتيح الكائنات",
+      "firstPage": "aws--s3-static-site-exercise"
+    },
+    {
+      "en": "object storage",
+      "ar": "تخزين الكائنات",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "objects",
+      "ar": "كائنات",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "Observability",
+      "ar": "الرصدية",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "OIDC-federated IAM role",
+      "ar": "دور IAM موحّد عبر OIDC",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "optimistic concurrency",
+      "ar": "التزامن المتفائل",
+      "firstPage": "aws--dynamodb-reading-and-writing-data"
+    },
+    {
+      "en": "origin",
+      "ar": "الأصل",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "Origin Access Control",
+      "ar": "التحكم في الوصول إلى الأصل",
+      "firstPage": "aws--creating-and-configuring-a-bucket"
+    },
+    {
+      "en": "origin access identity",
+      "ar": "OAI",
+      "firstPage": "aws--creating-a-cloudfront-distribution"
+    },
+    {
+      "en": "output format",
+      "ar": "صيغة إخراج",
+      "firstPage": "aws--setting-up-the-aws-cli"
+    },
+    {
+      "en": "parity harness",
+      "ar": "منصة تكافؤ",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "passkey",
+      "ar": "مفتاح المرور",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "password manager",
+      "ar": "مدير كلمات المرور",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "Per-attempt logs and diffs",
+      "ar": "سجلات وفروق لكل محاولة",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "pipeline",
+      "ar": "خط الأنابيب",
+      "firstPage": "aws--s3-static-site-exercise"
+    },
+    {
+      "en": "plugin",
+      "ar": "إضافة",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "plugins",
+      "ar": "الإضافات",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "policy",
+      "ar": "سياسة",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "policy evaluation logic",
+      "ar": "منطق تقييم السياسات",
+      "firstPage": "aws--bucket-policies-and-public-access"
+    },
+    {
+      "en": "policy language version",
+      "ar": "نسخة لغة السياسة",
+      "firstPage": "aws--writing-your-first-iam-policy"
+    },
+    {
+      "en": "pre-signed URLs",
+      "ar": "عناوين URL الموقّعة مسبقًا",
+      "firstPage": "aws--s3-sdk-examples"
+    },
+    {
+      "en": "prefix",
+      "ar": "البادئة",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "preflight request",
+      "ar": "طلب استباق",
+      "firstPage": "aws--api-gateway-cors-configuration"
+    },
+    {
+      "en": "price classes",
+      "ar": "فئات أسعار",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "principal",
+      "ar": "أصلًا",
+      "firstPage": "aws--iam-policy-solution"
+    },
+    {
+      "en": "principle of least privilege",
+      "ar": "مبدأ الامتياز الأقل",
+      "firstPage": "aws--principle-of-least-privilege"
+    },
+    {
+      "en": "private S3 bucket",
+      "ar": "حاوية S3 خاصة",
+      "firstPage": "aws--index"
+    },
+    {
+      "en": "profile",
+      "ar": "ملف التعريف",
+      "firstPage": "aws--setting-up-the-aws-cli"
+    },
+    {
+      "en": "promise string",
+      "ar": "نص وعد",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "prompt injection",
+      "ar": "حقن الطلبات",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "Proof-carrying markers",
+      "ar": "علامات تحمل إثباتًا",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "public access block",
+      "ar": "حجب الوصول العام",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "public read bucket policy",
+      "ar": "سياسة الحاوية العامة للقراءة",
+      "firstPage": "aws--s3-static-site-solution"
+    },
+    {
+      "en": "public S3 website",
+      "ar": "موقع S3 العام",
+      "firstPage": "aws--index"
+    },
+    {
+      "en": "queue",
+      "ar": "قائمة الانتظار",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "Queues",
+      "ar": "قوائم الانتظار",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "Rank your oracles",
+      "ar": "رتّب مُحكِّميك",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "rate limit",
+      "ar": "حدّ المعدّل",
+      "firstPage": "aws--api-gateway-stages-and-custom-domains"
+    },
+    {
+      "en": "Read defensively",
+      "ar": "اقرأ دفاعيًا",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "read-only access",
+      "ar": "وصولًا للقراءة فقط",
+      "firstPage": "aws--writing-your-first-iam-policy"
+    },
+    {
+      "en": "record",
+      "ar": "السجل",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "region",
+      "ar": "منطقة",
+      "firstPage": "aws--setting-up-the-aws-cli"
+    },
+    {
+      "en": "Reload $.state after /clear",
+      "ar": "أعِد تحميله بعد `/clear`",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "resource-based policies",
+      "ar": "السياسات القائمة على المورد",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "resource-level restrictions",
+      "ar": "القيود على مستوى المورد",
+      "firstPage": "aws--principle-of-least-privilege"
+    },
+    {
+      "en": "response headers policies",
+      "ar": "سياسات ترويسات الاستجابة",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "Reverse mode",
+      "ar": "الوضع العكسي",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "Rollout",
+      "ar": "الإطلاق التدريجي",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "root user",
+      "ar": "المستخدم الجذر",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "route",
+      "ar": "مسار",
+      "firstPage": "aws--creating-an-http-api"
+    },
+    {
+      "en": "S3 bucket",
+      "ar": "حاوية S3",
+      "firstPage": "aws--writing-your-first-iam-policy"
+    },
+    {
+      "en": "S3 buckets",
+      "ar": "حاويات S3",
+      "firstPage": "aws--creating-and-securing-an-aws-account"
+    },
+    {
+      "en": "S3 REST endpoint",
+      "ar": "نقطة نهاية S3 REST",
+      "firstPage": "aws--creating-a-cloudfront-distribution"
+    },
+    {
+      "en": "S3 website endpoint",
+      "ar": "نقطة نهاية موقع S3",
+      "firstPage": "aws--creating-a-cloudfront-distribution"
+    },
+    {
+      "en": "same-origin policy",
+      "ar": "سياسة الأصل نفسه",
+      "firstPage": "aws--api-gateway-cors-configuration"
+    },
+    {
+      "en": "score",
+      "ar": "نتيجة",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "SDK",
+      "ar": "مجموعة أدوات البرمجة",
+      "firstPage": "aws--dynamodb-lambda-exercise"
+    },
+    {
+      "en": "sentinel",
+      "ar": "شاهد",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "server-side encryption",
+      "ar": "تشفير من جانب الخادم",
+      "firstPage": "aws--creating-and-configuring-a-bucket"
+    },
+    {
+      "en": "service principal",
+      "ar": "المبدأ الخدمي",
+      "firstPage": "aws--origin-access-control-for-s3"
+    },
+    {
+      "en": "Set allowUnsandboxedCommands: false",
+      "ar": "اضبطه",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "shadow",
+      "ar": "الظل",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "short-lived credentials",
+      "ar": "بيانات اعتماد قصيرة الأجل",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "Signed headers must match",
+      "ar": "يجب أن تطابق الترويسات الموقّعة",
+      "firstPage": "aws--s3-sdk-examples"
+    },
+    {
+      "en": "simple primary key",
+      "ar": "مفتاح أساسي بسيط",
+      "firstPage": "aws--dynamodb-tables-and-keys"
+    },
+    {
+      "en": "Skill routing",
+      "ar": "توجيه المهارات",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "skills",
+      "ar": "المهارات",
+      "firstPage": "ai-development-setup--claude-code-mods"
+    },
+    {
+      "en": "SPA",
+      "ar": "تطبيق صفحة واحدة",
+      "firstPage": "aws--static-website-hosting-on-s3"
+    },
+    {
+      "en": "specs",
+      "ar": "مواصفات",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "Spin loops",
+      "ar": "حلقات الدوران",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "SSL certificate",
+      "ar": "شهادة SSL",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "stage",
+      "ar": "المرحلة",
+      "firstPage": "aws--api-gateway-stages-and-custom-domains"
+    },
+    {
+      "en": "Stall detection",
+      "ar": "كشف التعطّل",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "static hosting pipeline",
+      "ar": "خط أنابيب الاستضافة الثابتة",
+      "firstPage": "aws--index"
+    },
+    {
+      "en": "static hosting stack",
+      "ar": "مكدّس الاستضافة الثابتة",
+      "firstPage": "aws--what-is-s3"
+    },
+    {
+      "en": "static website hosting",
+      "ar": "استضافة موقع S3 الثابت",
+      "firstPage": "aws--bucket-policies-and-public-access"
+    },
+    {
+      "en": "Stop-hook plugin",
+      "ar": "إضافة خُطّاف الإيقاف",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "storage class",
+      "ar": "فئة تخزين",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "storage classes",
+      "ar": "فئات تخزين",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "strongly consistent read",
+      "ar": "قراءة متسقة بقوة",
+      "firstPage": "aws--dynamodb-reading-and-writing-data"
+    },
+    {
+      "en": "subagent",
+      "ar": "وكيلًا فرعيًا",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "Subagents",
+      "ar": "الوكلاء الفرعيون",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "tables",
+      "ar": "جداول",
+      "firstPage": "aws--what-is-dynamodb"
+    },
+    {
+      "en": "The four-outcomes trap",
+      "ar": "فخ المخرجات الأربع",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "The governor",
+      "ar": "الحاكم",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "The ralph-wiggum plugin",
+      "ar": "إضافة `ralph-wiggum`",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "Thresholds",
+      "ar": "العتبات",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "Tier guard",
+      "ar": "حارس الطبقات",
+      "firstPage": "ai-development-setup--jev"
+    },
+    {
+      "en": "TLS handshake",
+      "ar": "مصافحة TLS",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "transition",
+      "ar": "نقل",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "TTL",
+      "ar": "مدد الصلاحية",
+      "firstPage": "aws--what-is-a-cdn"
+    },
+    {
+      "en": "update expressions",
+      "ar": "تعبيرات التحديث",
+      "firstPage": "aws--dynamodb-reading-and-writing-data"
+    },
+    {
+      "en": "usage plans",
+      "ar": "خطط استخدام",
+      "firstPage": "aws--rest-apis-vs-http-apis"
+    },
+    {
+      "en": "Use distinct endings",
+      "ar": "استخدم نهايات متمايزة",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "Use typed exit codes",
+      "ar": "استخدم رموز خروج مصنّفة",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "validated artifact",
+      "ar": "مُخرَج مُتحقَّق منه",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "Validated artifacts",
+      "ar": "مخرجات متحقَّق منها",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "version ID",
+      "ar": "معرّف الإصدار",
+      "firstPage": "aws--s3-versioning-lifecycle-and-cost"
+    },
+    {
+      "en": "versioning",
+      "ar": "الإصدارات",
+      "firstPage": "aws--static-website-hosting-on-s3"
+    },
+    {
+      "en": "visitor passes",
+      "ar": "تصاريح زائر",
+      "firstPage": "aws--iam-mental-model"
+    },
+    {
+      "en": "website endpoint",
+      "ar": "نقطة نهاية موقع",
+      "firstPage": "aws--static-website-hosting-on-s3"
+    },
+    {
+      "en": "wildcard",
+      "ar": "نمط البدل",
+      "firstPage": "aws--iam-policy-solution"
+    },
+    {
+      "en": "wildcards",
+      "ar": "أحرف البدل",
+      "firstPage": "aws--writing-your-first-iam-policy"
+    },
+    {
+      "en": "worktrees",
+      "ar": "أشجار عمل",
+      "firstPage": "ai-development-setup--the-ralph-loop"
+    },
+    {
+      "en": "Write atomically",
+      "ar": "اكتب ذريًا",
+      "firstPage": "ai-development-setup--sentinels"
+    },
+    {
+      "en": "writer",
+      "ar": "الكاتب",
+      "firstPage": "ai-development-setup--sentinels"
+    }
+  ]
+}

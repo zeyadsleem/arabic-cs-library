@@ -217,5 +217,10 @@
    "narration": "في القسم التالي نستعمل هذا المقيّم كأداة تجريب: نغيّر قاعدة واحدة فيه ونرى لغة أخرى تولد. ترتيب التقييم، والتقييم الكسول، واللغة التي لا تُقيّم ما لا تحتاجه. المقيّم ليس وصفًا للغة، بل مختبر لتصميم اللغات.",
    "reveal_at": "auto"
   }
- ]
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c4-metalinguistic-abstraction/4-1.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
 }
