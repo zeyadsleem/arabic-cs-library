@@ -1,0 +1,55 @@
+{
+  "id": "sicp/c1-building-abstractions-with-procedures/index",
+  "title": "بناء التجريدات بالإجراءات (Chapter 1)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "language-elements",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ العناصر التالية يعدّه النصّ عنصرًا يجب أن يظهر في كلّ لغة برمجةٍ قويّة؟",
+      "options": [
+        "تداخل الـ combinations ليُوفّر وسيلةً لتركيب العمليّات",
+        "وجود مُصرِّفٍ يترجم الشيفرة إلى لغة الآلة",
+        "دعم الأعداد العشريّة والعمليّات عليها",
+        "وجود مُصحِّح أخطاءٍ تفاعليّ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تداخل الـ combinations يُوفّر وسيلةً لتركيب العمليّات.» وهو الثاني في قائمة العناصر التي «لقد حدّدنا في Lisp بعض العناصر التي يجب أن تظهر في كلّ لغة برمجةٍ قويّة»."
+    },
+    {
+      "id": "applicative-order",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "في الترتيب التطبيقيّ (applicative order)، ما الذي يفعله الـ interpreter قبل أن يطبّق الـ procedure؟",
+      "options": [
+        "يقيّم الـ operator والـ operands أوّلًا، ثم يطبّق الـ procedure الناتج على الـ arguments الناتجة",
+        "يستبدل تعبيرات الـ operands بالوسائط حتّى لا يبقى إلّا primitive operators",
+        "لا يقيّم أيّ operand إلّا إذا احتاجت قيمته",
+        "يقيّم الـ operands بعد تنفيذ جسم الـ procedure"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فبحسب وصف التقييم المعطى في [1.1.3](/book/sicp/c1-building-abstractions-with-procedures/index/)، يُقيّم الـ interpreter الـ operator والـ operands أوّلًا ثم يطبّق الـ procedure الناتج على الـ arguments الناتجة.» أمّا النموذج البديل فلا يقيّم الـ operands حتّى تحتاج قيمُها."
+    },
+    {
+      "id": "local-names",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المبدأ الذي يقرّره النصّ بشأن أسماء وسائط الإجراء؟",
+      "options": [
+        "معنى الـ procedure مستقلٌّ عن أسماء الوسائط التي استخدمها مؤلّفه",
+        "أسماء الوسائط يجب أن تُشتقّ من دورها في الحساب",
+        "أسماء الوسائط مرئيّةٌ في البرنامج كلّه",
+        "اسم الوسيط يجب أن يطابق اسم المتغيّر المستخدم عند النداء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهذا المبدأ — أنّ معنَى الـ procedure يجب أن يكون مستقلًّا عن أسماء الوسائط التي استخدمها مؤلّفه —» وأبسط نتائجه أنّ أسماء الوسائط محليّةٌ لجسم الـ procedure."
+    }
+  ]
+}

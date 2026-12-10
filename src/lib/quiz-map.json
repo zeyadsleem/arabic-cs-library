@@ -1,6 +1,20 @@
 {
   "host": ".reader-content",
   "quizzes": {
-    "/book/sicp/c1-building-abstractions-with-procedures/1-2/": "quizzes/sicp-c1-building-abstractions-with-procedures--1-2.json"
+    "/book/sicp/c0-frontmatter/index/": "quizzes/sicp-c0-frontmatter--index.json",
+    "/book/sicp/c0-frontmatter/tamhida-1st/": "quizzes/sicp-c0-frontmatter--tamhida-1st.json",
+    "/book/sicp/c0-frontmatter/tamhida-2nd/": "quizzes/sicp-c0-frontmatter--tamhida-2nd.json",
+    "/book/sicp/c0-frontmatter/taqdimah/": "quizzes/sicp-c0-frontmatter--taqdimah.json",
+    "/book/sicp/c1-building-abstractions-with-procedures/1-2/": "quizzes/sicp-c1-building-abstractions-with-procedures--1-2.json",
+    "/book/sicp/c1-building-abstractions-with-procedures/1-3/": "quizzes/sicp-c1-building-abstractions-with-procedures--1-3.json",
+    "/book/sicp/c1-building-abstractions-with-procedures/index/": "quizzes/sicp-c1-building-abstractions-with-procedures--index.json",
+    "/book/sicp/c2-building-abstractions-with-data/2-2/": "quizzes/sicp-c2-building-abstractions-with-data--2-2.json",
+    "/book/sicp/c2-building-abstractions-with-data/2-4/": "quizzes/sicp-c2-building-abstractions-with-data--2-4.json",
+    "/book/sicp/c2-building-abstractions-with-data/2-5/": "quizzes/sicp-c2-building-abstractions-with-data--2-5.json",
+    "/book/sicp/c2-building-abstractions-with-data/index/": "quizzes/sicp-c2-building-abstractions-with-data--index.json",
+    "/book/sicp/c6-backmatter/bayanta-nashr/": "quizzes/sicp-c6-backmatter--bayanta-nashr.json",
+    "/book/sicp/c6-backmatter/index/": "quizzes/sicp-c6-backmatter--index.json",
+    "/book/sicp/c6-backmatter/lista-ashkal/": "quizzes/sicp-c6-backmatter--lista-ashkal.json",
+    "/book/sicp/c6-backmatter/lista-tamrin/": "quizzes/sicp-c6-backmatter--lista-tamrin.json"
   }
 }
