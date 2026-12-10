@@ -5,9 +5,9 @@ lang: ar
 
 <p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/lTgLOuaQsvk" title="المحاضرة 14: القواميس (Dictionaries)" loading="lazy" allowfullscreen></iframe></p>
 
-## الموضوعات
+## Topics (الموضوعات)
 
-القواميس (Dictionaries): المفاتيح (Keys)، والقيم (Values)، وقابلية التغيير (Mutability)، والتكرار على قاموس، وأمثلة.
+**dictionaries (القواميس)**: الـ **keys (المفاتيح)**، والـ **values (القيم)**، والـ **mutability (قابلية التغيير)**، و**iteration (التكرار)** على قاموس، وأمثلة.
 
 ## مواد المحاضرة
 
@@ -17,7 +17,7 @@ lang: ar
 - [تمارين الإصبع وحلولها (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex14_sol_pdf/)
 - [الجلسة التطبيقية 7](/book/mit-6100l/recitations/rec7)
 
-## القراءة المرتبطة
+## Readings (القراءة المرتبطة)
 
 - الفصل ٥.٧ من كتاب John Guttag، *Introduction to Computation and Programming Using Python* (MIT Press). الكتاب ليس جزءًا من مادة MIT OpenCourseWare المرخّصة، لذا لم تُنشر هنا؛ الفصل والأرقام كما وردت في [صفحة القراءات الأصلية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/readings/).
 

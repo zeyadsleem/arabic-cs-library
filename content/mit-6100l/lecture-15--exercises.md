@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 15 وحلّه: القوة بالاستدعاء الذاتي"
 ---
 
-# التمرين القصير للمحاضرة 15 (Finger Exercises Lecture 15)
+# المحاضرة 15: **finger exercises (تمرين الإصبع)**
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-15-recursion/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex15_sol.pdf).
 
@@ -18,10 +18,10 @@ title: "تمرين المحاضرة 15 وحلّه: القوة بالاستدعا
 
 نفّذ الدالة التي تستوفي المواصفات التالية:
 
-- `base`: عدد صحيح (Integer) أو عدد ذو فاصلة عائمة (Float).
+- `base`: **Integer (عدد صحيح)** أو **Float (عدد ذو فاصلة عائمة)**.
 - `exp`: عدد صحيح أكبر من أو يساوي صفرًا.
-- تُرجع `base` مرفوعًا إلى القوة `exp` باستخدام الاستدعاء الذاتي (Recursion).
-- تلميح: الحالة الأساسية (Base case) عندما `exp = 0`. وإلا، في الحالة العودية (Recursive case)، تُرجع حاصل ضرب `base` في `base` مرفوعًا إلى القوة `exp-1`.
+- تُرجع `base` مرفوعًا إلى القوة `exp` باستخدام **Recursion (الاستدعاء الذاتي)**.
+- تلميح: **Base case (الحالة الأساسية)** عندما `exp = 0`. وإلا، في **Recursive case (الحالة العودية)**، تُرجع حاصل ضرب `base` في `base` مرفوعًا إلى القوة `exp-1`.
 
 ```python
 def recur_power(base, exp):
