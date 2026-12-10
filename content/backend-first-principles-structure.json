@@ -656,6 +656,45 @@
           "order": 5
         }
       ]
+    },
+    {
+      "key": "object-storage",
+      "title": "Object Storage: Everything You Need to Know, Part 1",
+      "titleAr": "تخزين الكائنات: ما تحتاج معرفته، الجزء الأول",
+      "order": 23,
+      "sourceUrl": "https://www.youtube.com/watch?v=Ie0TjKI9cDI",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "لماذا لا يكفي قرص الخادم",
+          "order": 0
+        },
+        {
+          "slug": "storage-types",
+          "title": "ثلاثة أنواع من التخزين",
+          "order": 1
+        },
+        {
+          "slug": "keys-and-prefixes",
+          "title": "مفاتيح لا مجلدات",
+          "order": 2
+        },
+        {
+          "slug": "consistency-and-durability",
+          "title": "المتانة والاتساق",
+          "order": 3
+        },
+        {
+          "slug": "conditional-writes",
+          "title": "الكتابة المشروطة تمنع المحو الصامت",
+          "order": 4
+        },
+        {
+          "slug": "presigned-uploads",
+          "title": "الرفع المباشر برابط موقّع",
+          "order": 5
+        }
+      ]
     }
   ]
 }
