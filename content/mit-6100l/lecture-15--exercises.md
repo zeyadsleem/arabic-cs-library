@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 15 وحلّه: القوة بالاستدعاء الذاتي"
 ---
 
-# 15: **finger exercises** (التمرين القصير للمحاضرة 15)
+# Finger Exercises Lecture 15 (المحاضرة 15: **finger exercises (تمرين الإصبع)**)
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-15-recursion/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex15_sol.pdf).
 
@@ -14,7 +14,7 @@ title: "تمرين المحاضرة 15 وحلّه: القوة بالاستدعا
 
 كانت الأسئلة أدناه مستحقة يوم الأربعاء 2 نوفمبر 2022، الساعة 03:00:00 مساءً.
 
-## 1) السؤال 1 من 1
+## 1) Question 1 of 1 (السؤال 1 من 1)
 
 نفّذ الدالة التي تستوفي المواصفات التالية:
 

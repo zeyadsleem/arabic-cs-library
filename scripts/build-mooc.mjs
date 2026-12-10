@@ -30,6 +30,7 @@ const sourceDirectory = path.join(root, 'content-src', 'mooc');
 const outputDirectory = path.join(root, 'content', 'mooc');
 const structurePath = path.join(root, 'content', 'mooc-structure.json');
 const translationsDirectoryPath = translationsDirectory(root);
+const glossarySourcePath = path.join(root, 'content-src', 'mooc-glossary.json');
 
 const FENCE_LINE = /^ {0,3}(`{3,}|~{3,})(.*)$/;
 const HEADING_LINE = /^(#{1,6})[ \t]+(.*?)[ \t]*$/;
@@ -272,6 +273,35 @@ const replaceMarker = (body, marker, replacement) => {
   return output.join('\n');
 };
 
+/** Write `content/mooc/glossary.json` from the authored source, when there is one.
+ *
+ * `content/mooc/` is wiped on every run, so the term pairs cannot live there, and
+ * `scripts/build-content.mjs` reads `content/<course>/glossary.json` to build
+ * `src/lib/generated/glossaries.json`. The authored pairs live in
+ * `content-src/mooc-glossary.json`, in the same shape the other courses use.
+ * No source file means no glossary file, and the build is otherwise unchanged.
+ */
+const writeGlossary = () => {
+  if (!fs.existsSync(glossarySourcePath)) return;
+  const source = JSON.parse(fs.readFileSync(glossarySourcePath, 'utf8'));
+  const terms = (Array.isArray(source.terms) ? source.terms : [])
+    .map((term) => ({
+      en: term.en,
+      ar: term.ar,
+      ...(term.firstPage ? { firstPage: term.firstPage } : {}),
+      ...(term.firstSection ? { firstSection: term.firstSection } : {}),
+    }))
+    .sort((a, b) => a.en.localeCompare(b.en));
+  const glossary = {
+    course: 'mooc',
+    ...(source.source ? { source: source.source } : {}),
+    ...(source.updated ? { updated: source.updated } : {}),
+    terms,
+  };
+  fs.writeFileSync(path.join(outputDirectory, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
+  console.log(`mooc: ${terms.length} glossary terms`);
+};
+
 const main = () => {
   const pages = stagedPages(sourceDirectory);
   const index = linkRoutes(pages);
@@ -289,6 +319,7 @@ const main = () => {
 
   fs.rmSync(outputDirectory, { recursive: true, force: true });
   fs.mkdirSync(outputDirectory, { recursive: true });
+  writeGlossary();
 
   const pending = [];
   const failures = [];

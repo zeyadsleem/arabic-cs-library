@@ -6,7 +6,7 @@ lang: ar
 title: "التفريغ الكامل للمحاضرة 3: التكرار"
 ---
 
-# التفريغ الكامل للمحاضرة 3: التكرار
+# Full transcript of lecture 3: Iteration (التفريغ الكامل للمحاضرة 3: التكرار)
 
 **المصدر الأصلي:** [التفريغ الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1jn58uDUTgM2Zg1YYoxK9CkiG-rAH9Fmh_transcript.pdf)، المرتبط بـ[صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-3-iteration/) و[الفيديو الرسمي](https://www.youtube.com/watch?v=lzYrMcI92kw).
 

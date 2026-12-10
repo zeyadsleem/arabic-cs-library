@@ -118,7 +118,7 @@ my_list.pop(2)  # pops 3rd element
 my_list.insert(1, 7)  # inserts 7 in the 2nd position - mutation
 ```
 
-### بنى البيانات غير القابلة للتغيير مقابل القابلة للتغيير
+### Immutable vs mutable data structures (بنى البيانات غير القابلة للتغيير مقابل القابلة للتغيير)
 
 **أنواع البيانات غير القابلة للتغيير:** لا يمكن تغيير قيمة العنصر بعد الإسناد.
 

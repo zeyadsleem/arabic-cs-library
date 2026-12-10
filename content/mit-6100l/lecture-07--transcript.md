@@ -6,7 +6,7 @@ lang: ar
 title: "التفريغ الكامل للمحاضرة 7: التفكيك والتجريد والدوال"
 ---
 
-# التفريغ الكامل للمحاضرة 7: التفكيك والتجريد والدوال
+# Full transcript of lecture 7: Decomposition, Abstraction, Functions (التفريغ الكامل للمحاضرة 7: التفكيك والتجريد والدوال)
 
 **المصدر الأصلي:** [التفريغ الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1NWsD4yStlMPsvHXGgvg0oT1zF13vXErk_transcript.pdf)، المرتبط بـ[صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-7-decomposition-abstraction-functions/) و[صفحة الفيديو](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-7-multi_mp4/).
 

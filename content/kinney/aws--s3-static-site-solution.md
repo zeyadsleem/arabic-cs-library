@@ -10,13 +10,13 @@ source: "https://stevekinney.com/courses/aws/s3-static-site-solution"
 >
 > إن تحرّكت تسميات لوحة التحكم أثناء أدائك هذا التمرين، فأبقِ [درس موقع S3 الثابت](https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html) و[مرجع أمر `aws s3 sync`](https://docs.aws.amazon.com/cli/latest/reference/s3/sync.html) مفتوحين. فـ AWS تغيّر واجهة المستخدم أكثر مما تغيّر المفاهيم الأساسية.
 
-## لماذا يعمل هذا
+## Why This Works (لماذا يعمل هذا)
 
-- تحوّل استضافة المواقع في S3 حاوية مليئة بالكائنات إلى أصل HTTP له سلوك مستند الفهرسة ومستند الخطأ.
-- سياسة الحاوية العامة للقراءة هي ما يجعل نقطة نهاية الموقع قابلة للاستخدام من متصفح؛ فالرفع وحده لا يكفي.
-- تمنحك الإصدارات مسار استرداد في اللحظة التي تكتب فوق `index.html`، ولهذا تنتمي إلى التمرين نفسه الذي فيه أول عملية نشر.
+- تحوّل **static website hosting (استضافة المواقع)** في S3 **bucket (حاوية)** مليئة بالكائنات إلى **HTTP origin (أصل HTTP)** له سلوك **index document (مستند الفهرسة)** و**error document (مستند الخطأ)**.
+- **public read bucket policy (سياسة الحاوية العامة للقراءة)** هي ما يجعل **website endpoint (نقطة نهاية الموقع)** قابلة للاستخدام من متصفح؛ فالرفع وحده لا يكفي.
+- تمنحك **versioning (الإصدارات)** مسار استرداد في اللحظة التي تكتب فوق `index.html`، ولهذا تنتمي إلى التمرين نفسه الذي فيه أول عملية نشر.
 
-## إنشاء ملفات الموقع الثابت
+## Create the Static Site Files (إنشاء ملفات الموقع الثابت)
 
 > **نصيحة**
 >
@@ -135,7 +135,7 @@ document.getElementById('timestamp').textContent =
 </html>
 ```
 
-## إنشاء الحاوية
+## Create the Bucket (إنشاء الحاوية)
 
 ```bash
 aws s3 mb s3://my-frontend-app-assets \
@@ -160,7 +160,7 @@ aws s3 ls --region us-east-1
 2026-03-18 12:00:00 my-frontend-app-assets
 ```
 
-## تعطيل حجب الوصول العام
+## Disable Block Public Access (تعطيل حجب الوصول العام)
 
 ```bash
 aws s3api put-public-access-block \
@@ -194,7 +194,7 @@ aws s3api get-public-access-block \
 }
 ```
 
-## تطبيق سياسة الحاوية
+## Apply the Bucket Policy (تطبيق سياسة الحاوية)
 
 ```bash
 aws s3api put-bucket-policy \
@@ -233,7 +233,7 @@ aws s3api get-bucket-policy \
 }
 ```
 
-## رفع الملفات
+## Upload Files (رفع الملفات)
 
 ```bash
 aws s3 sync ./build s3://my-frontend-app-assets \
@@ -265,7 +265,7 @@ aws s3 ls s3://my-frontend-app-assets/ \
 2026-03-18 12:00:00        374 styles.css
 ```
 
-## تمكين استضافة الموقع الثابت
+## Enable Static Website Hosting (تمكين استضافة الموقع الثابت)
 
 ```bash
 aws s3 website s3://my-frontend-app-assets/ \
@@ -297,7 +297,7 @@ aws s3api get-bucket-website \
 }
 ```
 
-## اعرض موقعك
+## View Your Site (اعرض موقعك)
 
 افتح عنوان URL هذا في متصفحك:
 
@@ -339,7 +339,7 @@ curl -s http://my-frontend-app-assets.s3-website-us-east-1.amazonaws.com | head 
 </html>
 ```
 
-## تمكين الإصدارات
+## Enable Versioning (تمكين الإصدارات)
 
 ```bash
 aws s3api put-bucket-versioning \
@@ -367,7 +367,7 @@ aws s3api get-bucket-versioning \
 }
 ```
 
-## نشر تحديث والتحقق من الإصدارات
+## Deploy an Update and Verify Versioning (نشر تحديث والتحقق من الإصدارات)
 
 عدّل `build/index.html` وغيّر وسم `<h1>`:
 
@@ -425,7 +425,7 @@ aws s3api list-object-versions \
 
 المدخل الأول (`IsLatest: true`) هو النسخة المحدّثة التي تحمل «Hello from S3 (v2)». أما المدخل الثاني فهو النسخة الأصلية.
 
-## هدف إضافي: إضافة قاعدة دورة حياة
+## Stretch Goal: Add a Lifecycle Rule (هدف إضافي: إضافة قاعدة دورة حياة)
 
 أنشئ ملفًا اسمه `lifecycle.json`:
 
@@ -483,9 +483,9 @@ aws s3api get-bucket-lifecycle-configuration \
 }
 ```
 
-## هدف إضافي: اختبار التراجع
+## Stretch Goal: Test a Rollback (هدف إضافي: اختبار التراجع)
 
-نزّل النسخة السابقة باستخدام معرّف إصدارها (استخدم معرّف الإصدار الفعلي من ناتج `list-object-versions`):
+نزّل النسخة السابقة باستخدام **version ID (معرّف الإصدار)** (استخدم معرّف الإصدار الفعلي من ناتج `list-object-versions`):
 
 ```bash
 aws s3api get-object \
@@ -505,9 +505,9 @@ aws s3 cp index-old.html s3://my-frontend-app-assets/index.html \
 
 حدّث المتصفح — ويجب أن ترى العنوان الأصلي «Hello from S3» (بلا «(v2)»).
 
-## هدف إضافي: التحقق من أنواع المحتوى
+## Stretch Goal: Verify Content Types (هدف إضافي: التحقق من أنواع المحتوى)
 
-افحص نوع محتوى ملف CSS لديك:
+افحص **content type (نوع المحتوى)** لملف CSS لديك:
 
 ```bash
 aws s3api head-object \
@@ -529,13 +529,13 @@ aws s3api head-object \
 
 يجب أن تكون قيمة `ContentType` هي `text/css`. وافحص ملف JavaScript بالطريقة نفسها — ويجب أن تكون `text/javascript`.
 
-## الخلاصة
+## Summary (الخلاصة)
 
 لقد نشرت موقعًا ثابتًا على S3 مع:
 
-- حاوية متاحة للعموم بسياسة حاوية
-- استضافة موقع ثابت بمستندي الفهرسة والخطأ
-- إصدارات مُمكّنة للحماية بالتراجع
-- قاعدة دورة حياة لتنظيف الإصدارات القديمة
+- **bucket (حاوية)** متاحة للعموم بـ **bucket policy**
+- **static website hosting** بمستندي الفهرسة والخطأ
+- **versioning** مُمكّن للحماية بالتراجع
+- **lifecycle rule (قاعدة دورة الحياة)** لتنظيف الإصدارات القديمة
 
-هذا هو الأساس الذي يبني عليه بقية مسار الاستضافة. وبعد ذلك، ستنتقل إلى التحكم في النطاق وسلطة DNS لتتمكن من التحقق من شهادة ACM بنظافة، ثم تضع CloudFront أمام هذه الحاوية لإضافة HTTPS والتخزين المؤقت العالمي على الحافة وسير عمل نشر سليم.
+هذا هو الأساس الذي يبني عليه بقية مسار الاستضافة. وبعد ذلك، ستنتقل إلى التحكم في النطاق و**DNS authority (سلطة DNS)** لتتمكن من التحقق من شهادة ACM بنظافة، ثم تضع CloudFront أمام هذه الحاوية لإضافة HTTPS و**edge caching (التخزين المؤقت على الحافة)** العالمي وسير عمل نشر سليم.

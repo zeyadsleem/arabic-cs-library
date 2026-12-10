@@ -38,7 +38,7 @@ title: "الجلسة التطبيقية 10: كفاءة البرامج والتع
 - حتى الآن تكلّمنا غالبًا **correctness (عن السلامة)**، لكنّنا نحتاج أيضًا إلى التفكير **efficiency (في الكفاءة)** عند كتابة البرامج.
 - حين نتكلّم عن تحسين الكفاءة، فإنّنا نعني عادةً كتابة البرنامج بطريقة مختلفة بحيث يُنفَّذ أسرع.
 
-### بعض طرق تقييم كفاءة البرامج
+### Some ways to evaluate program efficiency (بعض طرق تقييم كفاءة البرامج)
 
 **1. **timer (بمؤقّت)** وباستعمال وحدة `time`**
 
@@ -118,7 +118,7 @@ print(dt) # print time to run program
 | $O(n^2)$ و$O(n^3)$ إلخ… | **Polynomial (متعدّد الحدود)** | حلقتا `for` متداخلتان |
 | $O(2^n)$ و$O(3^n)$ إلخ… | **exponential (أُسّي)** | محاولة تخمين كلمة مرور من $n$ حرفًا |
 
-### تعقيد دوال بايثون وكائناتها ([Complexity of Python methods/objects](https://wiki.python.org/moin/TimeComplexity))
+### Complexity of Python methods/objects (تعقيد دوال بايثون وكائناتها ([Complexity of Python methods/objects](https://wiki.python.org/moin/TimeComplexity)))
 
 - عمليات ذات **Constant-time operations (زمن ثابت)**:
   - إسناد متغيّر (`x = 1`).
