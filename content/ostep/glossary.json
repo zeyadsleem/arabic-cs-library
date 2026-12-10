@@ -220,6 +220,12 @@
       "firstSection": "preface"
     },
     {
+      "en": "condition variable",
+      "ar": "متغيّر شرط",
+      "firstPage": "threads-api--index",
+      "firstSection": "27.4"
+    },
+    {
       "en": "context switch",
       "ar": "تبديل السياق",
       "firstPage": "cpu-mechanisms--index",
@@ -536,6 +542,12 @@
       "ar": "العزل",
       "firstPage": "intro--index",
       "firstSection": "2.5"
+    },
+    {
+      "en": "join",
+      "ar": "الضم",
+      "firstPage": "threads-api--index",
+      "firstSection": "27.2"
     },
     {
       "en": "journaling",
@@ -1067,6 +1079,12 @@
       "firstSection": "2.5"
     },
     {
+      "en": "pthread",
+      "ar": "pthread",
+      "firstPage": "threads-api--index",
+      "firstSection": "27"
+    },
+    {
       "en": "queue",
       "ar": "الطابور",
       "firstPage": "cpu-sched-mlfq--index",
@@ -1401,6 +1419,12 @@
       "ar": "خيط",
       "firstPage": "threads-intro--index",
       "firstSection": "26"
+    },
+    {
+      "en": "thread API",
+      "ar": "واجهة برمجة الخيوط",
+      "firstPage": "threads-api--index",
+      "firstSection": "27"
     },
     {
       "en": "thread control block (TCB)",
