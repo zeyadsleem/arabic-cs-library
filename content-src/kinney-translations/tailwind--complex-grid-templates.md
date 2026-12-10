@@ -28,17 +28,17 @@ title: "قوالب Grid المعقّدة"
 
 للتحكّم الدقيق، يوفّر Tailwind خيارات لقوالب grid المعقّدة عبر **arbitrary values (القيم التعسّفية)** و**custom properties (الخصائص المخصّصة)** في CSS.
 
-#### Using Arbitrary Values (استخدام الـ arbitrary values)
+#### Using Arbitrary Values (استخدام القيم التعسّفية)
 
 عرّف قوالب grid بـ arbitrary values داخل HTML باستخدام الأقواس المربّعة: `grid-cols-[<value>]` للأعمدة و`grid-rows-[<value>]` للصفوف. ويمكن أن تكون `<value>` أي CSS صالح لـ `grid-template-columns` أو `grid-template-rows` على التوالي. وهذا يسمح بمزج الوحدات (px وrem وfr)، أو **named lines (سطور مسمّاة)** في الـ grid، أو دوال مثل `repeat()` و`minmax()` و`fit-content()`.
 
 مثال: `grid-cols-[200px_1fr]` لشريط جانبي ثابت ومحتوى مرن، أو `grid-template-columns: [sidebar-start] 1fr [sidebar-end content-start] 2fr [content-end];` لـ named lines.
 
-#### Using Custom Properties (استخدام الـ custom properties)
+#### Using Custom Properties (استخدام الخصائص المخصّصة)
 
-عرّف قوالب grid معقّدة عبر الـ custom properties في CSS (المتغيّرات) وأشِر إليها في أصناف Tailwind: `grid-cols-(<custom-property>)` للأعمدة و`grid-rows-(<custom-property>)` للصفوف. فتُدار تعريفات grid المعقّدة في CSS وتُطبَّق عبر Tailwind.
+عرّف قوالب grid معقّدة عبر custom properties في CSS (المتغيّرات) وأشِر إليها في أصناف Tailwind: `grid-cols-(<custom-property>)` للأعمدة و`grid-rows-(<custom-property>)` للصفوف. فتُدار تعريفات grid المعقّدة في CSS وتُطبَّق عبر Tailwind.
 
-عرّف الـ custom properties في CSS لديك (مثلًا في `@theme` أو `:root`) وطبّقها عبر `grid-cols-(...)` أو `grid-rows-(...)`.
+عرّف custom properties في CSS لديك (مثلًا في `@theme` أو `:root`) وطبّقها عبر `grid-cols-(...)` أو `grid-rows-(...)`.
 
 ## Responsive Grid Templates (قوالب grid متجاوبة)
 
@@ -46,6 +46,6 @@ title: "قوالب Grid المعقّدة"
 
 مثال: ابدأ بتخطيط بعمود واحد، ثم انتقل إلى تعدّد الـ columns عند الـ **breakpoints (نقاط التوقّف)** الأكبر. فـ `grid-cols-1 md:grid-cols-2 lg:grid-cols-3` ينشئ عمودًا واحدًا افتراضيًا، وعمودين على الشاشات المتوسطة، وثلاثة أعمدة على الشاشات الكبيرة.
 
-وهذا ينطبق على جميع utilities قالب grid، بما فيها تلك ذات الـ arbitrary values أو الـ custom properties، ما يسمح ببنى grid معقّدة مختلفة عند الـ breakpoints المختلفة.
+وهذا ينطبق على جميع utilities قالب grid، بما فيها تلك ذات arbitrary values أو custom properties، ما يسمح ببنى grid معقّدة مختلفة عند الـ breakpoints المختلفة.
 
 وبعد تعريف قالب grid، ضع العناصر وحدّد مقاساتها عبر utilities مثل `col-span-*` و`row-span-*` و`col-start-*` وغيرها، وتحكّم في **gaps (المسافات)** عبر `gap-*`. وتعمل هذه الأدوات ضمن قالب grid المعرَّف.

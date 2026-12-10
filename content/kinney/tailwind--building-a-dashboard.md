@@ -48,7 +48,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-dashboard"
 
 ## Understanding Grid Template Areas (فهم مناطق قوالب الشبكة)
 
-بخلاف التموضع الرقمي للشبكة الذي استخدمناه في دروس سابقة مثل [جدول الفاتورة](https://stevekinney.com/courses/tailwind/building-an-invoice-table)، تتيح لنا الـ grid template areas تعريف **named areas (مناطق مسمّاة)** في الـ layout. فكّر في الأمر كأنك ترسم خريطة بصرية لتخطيطك بأسماء ذات معنى بدل الأرقام.
+بخلاف التموضع الرقمي للشبكة الذي استخدمناه في دروس سابقة مثل [جدول الفاتورة](https://stevekinney.com/courses/tailwind/building-an-invoice-table)، تتيح لنا grid template areas تعريف **named areas (مناطق مسمّاة)** في الـ layout. فكّر في الأمر كأنك ترسم خريطة بصرية لتخطيطك بأسماء ذات معنى بدل الأرقام.
 
 لنضع الهيكل الأساسي لشبكتنا مع named areas:
 
@@ -129,7 +129,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-dashboard"
 </div>
 ```
 
-إعداد الـ grid template areas:
+إعداد grid template areas:
 
 - `grid-template-areas: 'header header header' 'sidebar main stats'`: يعرّف خريطة بصرية تمتدّ فيها الترويسة عبر الصف العلوي، بثلاثة columns في الصف السفلي
 - `grid-area: header`: يضع كل **component (مكوّن)** في named area الخاصة به
@@ -228,7 +228,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-dashboard"
 
 صيغة الأقواس `[property:value]` تتيح لنا استخدام أي خاصية CSS مع Tailwind، وهي مثالية للميزات الأحدث مثل grid template areas.
 
-## Adding Container Query Responsiveness (إضافة الاستجابة عبر الـ container queries)
+## Adding Container Query Responsiveness (إضافة الاستجابة عبر container queries)
 
 الآن لنجعل لوحتنا مستجيبة بحق باستخدام **container queries (استعلامات الحاوية)**، انطلاقًا من التقنيات التي تعلّمناها في [درس بطاقة الإحصاءات](https://stevekinney.com/courses/tailwind/building-a-statistics-card):
 
@@ -494,7 +494,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-dashboard"
 
 ## Why This Approach is Revolutionary (لماذا هذا النهج ثوريّ)
 
-تنشئ grid template areas في CSS مع الـ container queries **layouts دلالية ومتكيّفة حقًا**:
+تنشئ grid template areas في CSS مع container queries **layouts دلالية ومتكيّفة حقًا**:
 
 **التخطيط كشيفرة**: سلسلة `grid-template-areas` هي تمثيل بصري حرفي لتخطيطك. ويستطيع المطوّرون الآخرون فهم البنية فورًا.
 

@@ -81,7 +81,7 @@ utilities الـ Tailwind الخاصة بخاصية `columns` في CSS تنشئ 
 </div>
 ```
 
-تطبّق utilities الـ `gap-*` خاصية `column-gap`. وفي الـ multi-column layouts، تتحكّم utilities `gap` أو `gap-x` في `column-gap`.
+تطبّق utilities الـ `gap-*` خاصية `column-gap`. وفي multi-column layouts، تتحكّم utilities `gap` أو `gap-x` في `column-gap`.
 
 ## Flexibility with Arbitrary Values (المرونة مع القيم العشوائية)
 
@@ -201,8 +201,8 @@ utilities الـ Tailwind الخاصة بخاصية `columns` في CSS تنشئ 
 - يجعل اكتشاف المحتوى بلا إعداد العملية أكثر بساطة.
 - التهيئة القائمة على CSS أولًا عبر `@theme` أكثر أصالة.
 
-- الـ arbitrary values لـ CSS variables تستخدم أحيانًا صيغة `-(...)`، مع بقاء `[<value>]` هي الأساسية.
+- arbitrary values لـ CSS variables تستخدم أحيانًا صيغة `-(...)`، مع بقاء `[<value>]` هي الأساسية.
 
 ## Conclusion (الخاتمة)
 
-يبسّط Tailwind CSS الـ multi-column layouts المستجيبة عبر utilities `columns` و`gap`. وهو يدعم الـ columns الثابتة أو القائمة على العرض والتعديلات المستجيبة. وتوفّر الـ arbitrary values والتهيئة القائمة على CSS أولًا في Tailwind 4 مرونة إضافية.
+يبسّط Tailwind CSS multi-column layouts المستجيبة عبر utilities `columns` و`gap`. وهو يدعم الـ columns الثابتة أو القائمة على العرض والتعديلات المستجيبة. وتوفّر arbitrary values والتهيئة القائمة على CSS أولًا في Tailwind 4 مرونة إضافية.

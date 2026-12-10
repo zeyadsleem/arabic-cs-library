@@ -67,7 +67,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-auto-fit-and-auto-fill-pa
 
 يصبح `grid-cols-[repeat(auto-fit,_minmax(200px,_1fr))]` هو `grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));`. وإذا لم تتّسع عدد أقل من العناصر عند العرض الأدنى، فإن `auto-fit` يطوي الـ tracks غير المستخدمة، ما يتيح للعناصر القائمة أن تنمو. وهو مفيد للبطاقات أو المعارض المستجيبة.
 
-### Flexibility with Arbitrary Values (المرونة مع الـ arbitrary values)
+### Flexibility with Arbitrary Values (المرونة باستخدام القيم التعسّفية)
 
 عرّف قيم `minmax` بأي وحدة في CSS أو متغيّرات CSS.
 
@@ -112,4 +112,4 @@ source: "https://stevekinney.com/courses/tailwind/grid-auto-fit-and-auto-fill-pa
 
 يساعدك امتداد Tailwind CSS IntelliSense لـVS Code مع تعريفات الـ grid العشوائية المعقّدة، إذ يوفّر الإكمال التلقائي وتلوين الصياغة ومعاينات عند التحويم.
 
-خلاصةً، ورغم أن Tailwind لا يملك أصناف `auto-fit` أو `auto-fill` صريحة، فإن صيغة الـ arbitrary values في `grid-cols` و`grid-rows` تتيح استخدام أنماط CSS Grid الأصلية هذه لتخطيطات ديناميكية ومستجيبة.
+خلاصةً، ورغم أن Tailwind لا يملك أصناف `auto-fit` أو `auto-fill` صريحة، فإن صيغة arbitrary values في `grid-cols` و`grid-rows` تتيح استخدام أنماط CSS Grid الأصلية هذه لتخطيطات ديناميكية ومستجيبة.

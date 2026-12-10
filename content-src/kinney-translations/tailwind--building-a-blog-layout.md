@@ -108,7 +108,7 @@ title: "بناء تخطيط مدوّنة"
 </div>
 ```
 
-إعداد الـ grid template areas:
+إعداد grid template areas:
 
 - `@container`: ينشئ سياق **container query (استعلام حاوية)** ليتكيّف الـ layout مع حجم حاويته لا مع إطار العرض
 - `[grid-template-areas:'header''sidebar''main']`: عمود واحد يبدأ بالجوال أولًا مع أسماء مناطق دلالية
@@ -120,7 +120,7 @@ title: "بناء تخطيط مدوّنة"
 
 ## Why Named Areas Beat Column Spans (لماذا تتفوّق المناطق المسمّاة على امتدادات الأعمدة)
 
-لنقارن النهج الدلالي الذي نستخدمه بالتموضع التقليدي للأعمدة، لنفهم لماذا تتفوّق الـ named areas.
+لنقارن النهج الدلالي الذي نستخدمه بالتموضع التقليدي للأعمدة، لنفهم لماذا تتفوّق named areas.
 
 **النهج الرقمي التقليدي:**
 
@@ -147,7 +147,7 @@ grid-template-areas:
   'sidebar main';
 ```
 
-يقدّم نهج الـ named areas عدّة مزايا:
+يقدّم نهج named areas عدّة مزايا:
 
 - **وضوح بصري**: يمكنك أن ترى بنية التخطيط حرفيًا في CSS
 - **توثيق ذاتي**: أسماء المناطق مثل «header» و«sidebar» مفهومة فورًا
@@ -263,7 +263,7 @@ grid-template-areas:
 
 ## Container-Responsive Layout Refinements (تحسينات على التخطيط المستجيب للحاوية)
 
-لنضف سلوكًا استجابيًا أكثر تطوّرًا باستخدام الـ container queries، انطلاقًا من التقنيات التي تعلّمناها في [درس بطاقة الإحصاءات](https://stevekinney.com/courses/tailwind/building-a-statistics-card).
+لنضف سلوكًا استجابيًا أكثر تطوّرًا باستخدام container queries، انطلاقًا من التقنيات التي تعلّمناها في [درس بطاقة الإحصاءات](https://stevekinney.com/courses/tailwind/building-a-statistics-card).
 
 *تحسينات إضافية على التخطيط المستجيب للحاوية — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/10b264281115f7ac53239e439fd74c70570827716f01393d6daa0e864282dc96.html)*
 
@@ -368,18 +368,18 @@ grid-template-areas:
 - `@md:text-2xl @lg:text-3xl`: تتكبّر الطباعة عبر container breakpoints
 - `prose-headings:scroll-mt-4`: يراعي التنقّل اللاصق عند التمرير إلى المراسي
 
-الفكرة المحورية هي أن الـ container queries تجعل الـ layout معياريًا حقًا — فهو يتكيّف مع حجم حاويته أينما وُضع في تطبيقك.
+الفكرة المحورية هي أن container queries تجعل الـ layout معياريًا حقًا — فهو يتكيّف مع حجم حاويته أينما وُضع في تطبيقك.
 
 ## Understanding Container vs Media Queries (فهم الفرق بين استعلامات الحاوية واستعلامات الوسائط)
 
-يبيّن هذا الـ layout الفرق الجوهري بين الـ container queries (`@md:` و`@lg:`) و**media queries (استعلامات الوسائط)** (`md:` و`lg:`):
+يبيّن هذا الـ layout الفرق الجوهري بين container queries (`@md:` و`@lg:`) و**media queries (استعلامات الوسائط)** (`md:` و`lg:`):
 
-**الـ media queries** تستجيب لحجم إطار العرض:
+**media queries** تستجيب لحجم إطار العرض:
 
 - «عندما يبلغ عرض نافذة المتصفح 768px، افعل هذا»
 - breakpoints عامة تؤثر في الصفحة كلها
 
-**الـ container queries** تستجيب لحجم الحاوية:
+**container queries** تستجيب لحجم الحاوية:
 
 - «عندما يبلغ عرض حاوية هذا المكوّن 512px، افعل هذا»
 - breakpoints محلية تجعل الـ **components (المكوّنات)** معيارية حقًا
