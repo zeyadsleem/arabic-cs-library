@@ -4,6 +4,24 @@
   "updated": "2026-12-10",
   "terms": [
     {
+      "en": "CSS selectors",
+      "ar": "محددات CSS",
+      "firstPage": "self-testing-ai-agents--approaches-to-har-recording",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "HAR file",
+      "ar": "ملف HAR",
+      "firstPage": "self-testing-ai-agents--recording-hars-for-network-isolation",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "HAR files",
+      "ar": "ملفات HAR",
+      "firstPage": "self-testing-ai-agents--recording-hars-for-network-isolation",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "Inspector",
       "ar": "المفتّش",
       "firstPage": "self-testing-ai-agents--playwright-codegen",
@@ -25,6 +43,12 @@
       "en": "actionability",
       "ar": "قابلية التنفيذ",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "actor",
+      "ar": "الفاعل",
+      "firstPage": "self-testing-ai-agents--api-request-context-beyond-storage-state",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -88,9 +112,21 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "cookie jar",
+      "ar": "جرّة ملفات تعريف ارتباط",
+      "firstPage": "self-testing-ai-agents--api-request-context-beyond-storage-state",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "cookies",
       "ar": "الكوكيز",
       "firstPage": "self-testing-ai-agents--playwright-codegen",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "credentials",
+      "ar": "بيانات الاعتماد",
+      "firstPage": "self-testing-ai-agents--recording-hars-for-network-isolation",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -136,6 +172,12 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "endpoints",
+      "ar": "نقاط نهاية",
+      "firstPage": "self-testing-ai-agents--approaches-to-har-recording",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "environment variable",
       "ar": "متغيّر بيئة",
       "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
@@ -145,6 +187,12 @@
       "en": "execution order",
       "ar": "ترتيب التنفيذ",
       "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "fake response",
+      "ar": "استجابة مزيفة",
+      "firstPage": "self-testing-ai-agents--route-based-network-interception",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -175,6 +223,18 @@
       "en": "graph",
       "ar": "الرسم البياني",
       "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "header",
+      "ar": "الترويسة",
+      "firstPage": "self-testing-ai-agents--route-based-network-interception",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "headers",
+      "ar": "الترويسات",
+      "firstPage": "self-testing-ai-agents--api-request-context-beyond-storage-state",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -298,6 +358,12 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "record mode",
+      "ar": "وضع التسجيل",
+      "firstPage": "self-testing-ai-agents--approaches-to-har-recording",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "redirect",
       "ar": "إعادة التوجيه",
       "firstPage": "self-testing-ai-agents--storage-state-authentication",
@@ -307,6 +373,12 @@
       "en": "regex",
       "ar": "التعبير النمطي",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "replay mode",
+      "ar": "وضع إعادة التشغيل",
+      "firstPage": "self-testing-ai-agents--approaches-to-har-recording",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -325,6 +397,18 @@
       "en": "role",
       "ar": "الدور",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "route",
+      "ar": "المسار",
+      "firstPage": "self-testing-ai-agents--route-based-network-interception",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "routes",
+      "ar": "المسارات",
+      "firstPage": "self-testing-ai-agents--route-based-network-interception",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -391,6 +475,12 @@
       "en": "stack trace",
       "ar": "تتبّع المكدّس",
       "firstPage": "self-testing-ai-agents--playwright-ui-mode",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "static HAR files",
+      "ar": "ملفات HAR ثابتة",
+      "firstPage": "self-testing-ai-agents--recording-hars-for-network-isolation",
       "firstSection": "self-testing-ai-agents"
     },
     {
