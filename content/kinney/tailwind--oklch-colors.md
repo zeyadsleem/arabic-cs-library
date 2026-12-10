@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/oklch-colors"
 
 يستخدم Tailwind ألوان OKLCH للوحته الافتراضية — فضاء لوني متسق إدراكيًا يتوافق مع الرؤية البشرية.
 
-## مكوّنات OKLCH
+## The OKLCH components (مكوّنات OKLCH)
 
 - **L (الإضاءة):** من 0 (أسود) إلى 1 (أبيض) — متسق إدراكيًا
 - **C (التشبّع اللوني):** من 0 (رمادي) فصاعدًا — شدة اللون
@@ -15,16 +15,16 @@ source: "https://stevekinney.com/courses/tailwind/oklch-colors"
 
 الصيغة: `oklch(L C H)` أو `oklch(L C H / alpha)`
 
-## لماذا OKLCH؟
+## Why OKLCH? (لماذا OKLCH؟)
 
 1. **الاتساق الإدراكي** - تغيّرات إضاءة يمكن التنبؤ بها
 2. **دعم نطاق P3** - ألوان أكثر حيوية على الشاشات الحديثة
 3. **إمكانية وصول أفضل** - حسابات تباين موثوقة
 4. **تدرّجات أكثر سلاسة** - بلا ألوان وسطية عكرة
 
-## استخدام OKLCH في Tailwind
+## Using OKLCH in Tailwind (استخدام OKLCH في Tailwind)
 
-### اللوحة الافتراضية
+### The default palette (اللوحة الافتراضية)
 
 تستخدم كل الألوان الافتراضية (الأحمر والأزرق والرمادي وما شابه) OKLCH داخليًا:
 
@@ -36,7 +36,7 @@ source: "https://stevekinney.com/courses/tailwind/oklch-colors"
 </div>
 ```
 
-### ألوان مخصصة
+### Custom colors (ألوان مخصصة)
 
 عرّف ألوان OKLCH في `@theme`:
 
@@ -62,7 +62,7 @@ source: "https://stevekinney.com/courses/tailwind/oklch-colors"
 <div class="bg-brand-500 text-midnight">...</div>
 ```
 
-## OKLCH والتدرّجات
+## OKLCH and gradients (OKLCH والتدرّجات)
 
 استيفاء أفضل باستخدام OKLCH:
 
@@ -76,7 +76,7 @@ source: "https://stevekinney.com/courses/tailwind/oklch-colors"
 <div class="bg-linear-to-r/oklch from-indigo-500 to-teal-400">Vibrant color transitions</div>
 ```
 
-## الوضع الداكن باستخدام OKLCH
+## Dark mode with OKLCH (الوضع الداكن باستخدام OKLCH)
 
 الإضاءة التي يمكن التنبؤ بها تسهّل الوضع الداكن:
 
@@ -92,13 +92,13 @@ source: "https://stevekinney.com/courses/tailwind/oklch-colors"
 }
 ```
 
-## نصائح إمكانية الوصول
+## Accessibility tips (نصائح إمكانية الوصول)
 
 1. **استخدم قيم L للتباين** - فروق L أكبر = تباين أفضل
 2. **تحقّق دائمًا بالأدوات** - فرق L وحده لا يكفي
 3. **اختبر السمتين** - يحتاج الوضعان الداكن والفاتح إلى فحوص منفصلة
 
-## دعم المتصفحات
+## Browser support (دعم المتصفحات)
 
 يتطلب OKLCH متصفحات حديثة:
 
@@ -108,7 +108,7 @@ source: "https://stevekinney.com/courses/tailwind/oklch-colors"
 
 > **يتضمن Tailwind 4.1+ بدائل احتياطية للمتصفحات الأقدم، لكن توقّع اختلافات.**
 
-## أمثلة عملية
+## Practical examples (أمثلة عملية)
 
 **زر عالي التباين:**
 
