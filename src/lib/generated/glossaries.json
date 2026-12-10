@@ -89,6 +89,20 @@
         "note": "the page's own term for the schoolbook method Karatsuba's method is measured against"
       },
       {
+        "en": "one-time pad",
+        "ar": "لوح المرة الواحدة",
+        "firstPage": "ch15_one_time_pad--index",
+        "firstSection": "15",
+        "note": "the page's own term for the cipher"
+      },
+      {
+        "en": "one-way function",
+        "ar": "دالة أحادية الاتجاه",
+        "firstPage": "ch14_one_way_functions--index",
+        "firstSection": "14",
+        "note": "the page's own term, the object the chapter is about"
+      },
+      {
         "en": "permutation",
         "ar": "تبديل",
         "firstPage": "ch04_parallel_sorting--index",
