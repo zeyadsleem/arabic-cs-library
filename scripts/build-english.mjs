@@ -131,7 +131,20 @@ function pickOptions(correct, pool, rng) {
     .sort((a, b) => a.key - b.key)
     .map((entry) => entry.value)
     .slice(0, 3);
-  return [correct, ...picks].sort(() => rng() - 0.5);
+  return shuffle([correct, ...picks], rng);
+}
+
+/**
+ * Fisher-Yates shuffle driven by the seeded rng. A comparator that returns
+ * rng() - 0.5 gives a different order depending on the engine's sort
+ * implementation, so the artifact could not be reproduced byte for byte.
+ */
+function shuffle(items, rng) {
+  for (let i = items.length - 1; i > 0; i--) {
+    const j = Math.floor(rng() * (i + 1));
+    [items[i], items[j]] = [items[j], items[i]];
+  }
+  return items;
 }
 
 const csvText = readFileSync(path.join(root, 'english-sentences.csv'), 'utf8');
@@ -218,7 +231,7 @@ if (sentenceCount !== rows.length) {
 
 writeFileSync(
   path.join(root, 'src', 'lib', 'generated', 'english.json'),
-  JSON.stringify({ generatedAt: new Date().toISOString().slice(0, 10), stages, courses }, null, 2) + '\n'
+  JSON.stringify({ stages, courses }, null, 2) + '\n'
 );
 
 console.log(`english: ${stages.length} stages, ${courses.length} book courses, ${courses.reduce((n, c) => n + c.lessons.length, 0)} lessons, ${sentenceCount} sentences`);
