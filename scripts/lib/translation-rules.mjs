@@ -166,11 +166,34 @@ export const arabicLetterRatio = (markdown) => {
  *
  * @param {string} line @returns {string}
  */
+/** The contents of the last balanced parenthetical group at the end of a line.
+ *
+ * Headings nest: `Deleting a resource (DELETE) (حذف مورد (DELETE))`. The Arabic
+ * half is the outer group, so the scan counts depth instead of matching the
+ * innermost one.
+ *
+ * @param {string} line @returns {string|null}
+ */
+export const trailingParenthetical = (line) => {
+  const trimmed = line.trimEnd();
+  if (!trimmed.endsWith(')')) return null;
+  let depth = 0;
+  for (let i = trimmed.length - 1; i >= 0; i -= 1) {
+    const char = trimmed[i];
+    if (char === ')') depth += 1;
+    else if (char === '(') {
+      depth -= 1;
+      if (depth === 0) return trimmed.slice(i + 1, -1);
+    }
+  }
+  return null;
+};
+
 export const withoutSharedHeadingTerms = (line) => {
-  const arabicHalf = line.match(/\(([^()]*)\)\s*$/);
+  const arabicHalf = trailingParenthetical(line);
   if (!arabicHalf) return line;
   const shared = new Set(
-    (arabicHalf[1].match(/[A-Za-z][A-Za-z'’-]*/g) || []).map((token) => token.toLowerCase())
+    (arabicHalf.match(/[A-Za-z][A-Za-z'’-]*/g) || []).map((token) => token.toLowerCase())
   );
   if (!shared.size) return line;
   return line.replace(/[A-Za-z][A-Za-z'’-]*/g, (token) => (shared.has(token.toLowerCase()) ? '' : token));
@@ -183,12 +206,13 @@ export const untranslatedLines = (markdown) => {
     // half too ("(تهيئة CORS على HTTP API)"). Those tokens are the term, not
     // untranslated English, so they are set aside before the line is measured.
     const measured = HEADING_LINE.test(line) ? withoutSharedHeadingTerms(line) : line;
-    const heading = HEADING_LINE.test(line);
-    // A heading is a handful of words, so a word count says nothing about it: a
-    // heading with one English word and one Arabic word is translated. The
-    // letter ratio is the test that fits it, so headings get no word floor.
     const words = measured.split(/\s+/).filter((token) => LATIN_WORD.test(token));
-    if (!heading && words.length < UNTRANSLATED_MINIMUM_WORDS) continue;
+    // A heading's floor is lower: `### S3` has nothing to translate, while
+    // `Getting Started With Kubernetes (Kubernetes)` repeats the term instead of
+    // translating it. Three English words and almost no Arabic is a repeated
+    // term; one or two is a name.
+    const threshold = HEADING_LINE.test(line) ? UNTRANSLATED_HEADING_MINIMUM_WORDS : UNTRANSLATED_MINIMUM_WORDS;
+    if (words.length < threshold) continue;
     const arabic = (measured.match(/[\u0621-\u064A]/g) || []).length;
     const latin = (measured.match(/[A-Za-z]/g) || []).length;
     if (arabic + latin === 0 || arabic / (arabic + latin) >= UNTRANSLATED_ARABIC_SHARE) continue;
@@ -264,7 +288,7 @@ export const SOURCE_COVERAGE_MINIMUM = 0.4;
 const UNTRANSLATED_MINIMUM_WORDS = 12;
 /** Headings are short, so they clear the prose threshold by accident: the English
  * `## Removing keys and values from a dictionary` sat below the 12-word rule. */
-const UNTRANSLATED_HEADING_MINIMUM_WORDS = 4;
+const UNTRANSLATED_HEADING_MINIMUM_WORDS = 3;
 const UNTRANSLATED_ARABIC_SHARE = 0.2;
 /** A markdown heading line. Blockquote prefixes are excluded on purpose: a
  * `> # comment` line is a Python comment inside a quoted code block, not a
