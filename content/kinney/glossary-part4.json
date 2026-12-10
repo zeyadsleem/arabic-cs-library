@@ -1,0 +1,313 @@
+{
+  "course": "kinney",
+  "source": "Steve Kinney courses (stevekinney.com/courses)",
+  "updated": "2026-12-10",
+  "terms": [
+    {
+      "en": "Inspector",
+      "ar": "المفتّش",
+      "firstPage": "self-testing-ai-agents--playwright-codegen",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "UI Mode",
+      "ar": "وضع واجهة المستخدم",
+      "firstPage": "self-testing-ai-agents--playwright-ui-mode",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "accessible name",
+      "ar": "الاسم المتاح",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "actionability",
+      "ar": "قابلية التنفيذ",
+      "firstPage": "self-testing-ai-agents--the-waiting-story",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "alert",
+      "ar": "التنبيه",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "anti-patterns",
+      "ar": "الأنماط المضادة",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "assertion",
+      "ar": "التأكيد",
+      "firstPage": "self-testing-ai-agents--the-waiting-story",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "assertions",
+      "ar": "التأكيدات",
+      "firstPage": "self-testing-ai-agents--the-waiting-story",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "attribute",
+      "ar": "السمة",
+      "firstPage": "self-testing-ai-agents--locator-challenges-solution",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "auto-retrying assertions",
+      "ar": "التأكيدات ذاتية الإعادة",
+      "firstPage": "self-testing-ai-agents--the-waiting-story",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "boolean probes",
+      "ar": "المجسّات المنطقية",
+      "firstPage": "self-testing-ai-agents--the-waiting-story",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "codegen",
+      "ar": "مولّد الشيفرة",
+      "firstPage": "self-testing-ai-agents--playwright-codegen",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "cookies",
+      "ar": "الكوكيز",
+      "firstPage": "self-testing-ai-agents--playwright-codegen",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "dependencies",
+      "ar": "الاعتماديات",
+      "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "dev server",
+      "ar": "خادم التطوير",
+      "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "dialog",
+      "ar": "النافذة الحوارية",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "emulated devices",
+      "ar": "أجهزة المحاكاة",
+      "firstPage": "self-testing-ai-agents--playwright-codegen",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "end-to-end",
+      "ar": "طرف إلى طرف",
+      "firstPage": "self-testing-ai-agents--the-waiting-story",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "execution order",
+      "ar": "ترتيب التنفيذ",
+      "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "fixtures",
+      "ar": "التجهيزات",
+      "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "flakiness",
+      "ar": "التقلّب",
+      "firstPage": "self-testing-ai-agents--the-waiting-story",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "graph",
+      "ar": "الرسم البياني",
+      "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "hierarchy",
+      "ar": "الهرم",
+      "firstPage": "self-testing-ai-agents--locator-challenges-solution",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "label",
+      "ar": "التسمية",
+      "firstPage": "self-testing-ai-agents--locator-challenges-solution",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "locator",
+      "ar": "المحدِّد",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "locator hierarchy",
+      "ar": "تدرّج المحدِّدات",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "locators",
+      "ar": "المحدِّدات",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "markup",
+      "ar": "الترميز",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "page object",
+      "ar": "كائن صفحة",
+      "firstPage": "self-testing-ai-agents--playwright-codegen",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "preview mode",
+      "ar": "وضع المعاينة",
+      "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "progress bar",
+      "ar": "شريط التقدّم",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "project",
+      "ar": "المشروع",
+      "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "regex",
+      "ar": "التعبير النمطي",
+      "firstPage": "self-testing-ai-agents--locator-challenges-solution",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "reporter",
+      "ar": "المُبلِّغ",
+      "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "role",
+      "ar": "الدور",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "runner",
+      "ar": "المشغّل",
+      "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "screenshots",
+      "ar": "لقطات الشاشة",
+      "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "selector",
+      "ar": "المحدِّد",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "setup project",
+      "ar": "مشروع التهيئة",
+      "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "stack trace",
+      "ar": "تتبّع المكدّس",
+      "firstPage": "self-testing-ai-agents--playwright-ui-mode",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "storage state",
+      "ar": "حالة التخزين",
+      "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "strict mode",
+      "ar": "الوضع الصارم",
+      "firstPage": "self-testing-ai-agents--playwright-ui-mode",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "teardown project",
+      "ar": "مشروع التفكيك",
+      "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "test id",
+      "ar": "معرّف الاختبار",
+      "firstPage": "self-testing-ai-agents--playwright-codegen",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "test runner",
+      "ar": "مُشغّل الاختبارات",
+      "firstPage": "self-testing-ai-agents--playwright-ui-mode",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "test suite",
+      "ar": "مجموعة الاختبارات",
+      "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "timeline",
+      "ar": "الخط الزمني",
+      "firstPage": "self-testing-ai-agents--playwright-ui-mode",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "traces",
+      "ar": "التتبّعات",
+      "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "viewport",
+      "ar": "منفذ العرض",
+      "firstPage": "self-testing-ai-agents--playwright-codegen",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "visual regression",
+      "ar": "الانحدار البصري",
+      "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "watch mode",
+      "ar": "وضع المراقبة",
+      "firstPage": "self-testing-ai-agents--playwright-ui-mode",
+      "firstSection": "self-testing-ai-agents"
+    }
+  ]
+}
