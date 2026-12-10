@@ -2,7 +2,7 @@
 title: "استضافة موقع ثابت على S3"
 ---
 
-لديك **S3 bucket (دلو S3)** يحتوي على ملفات، و**bucket policy (سياسة دلو)** تسمح بالقراءة العامة. لكن إذا انتقلت الآن إلى `https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/`، فستحصل على صفحة خطأ XML — لأن S3 لا يعرف أنك تريده أن يقدّم `index.html` عندما يصل أحدهم إلى عنوان الجذر. السبب أن السلوك الافتراضي لـ S3 هو تخزين objects، لا استضافة الويب. ولتحويل bucket إلى موقع فعلي، عليك تفعيل **static website hosting (استضافة الموقع الثابت)**.
+لديك **S3 bucket (حاوية S3)** يحتوي على ملفات، و**bucket policy (سياسة حاوية)** تسمح بالقراءة العامة. لكن إذا انتقلت الآن إلى `https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/`، فستحصل على صفحة خطأ XML — لأن S3 لا يعرف أنك تريده أن يقدّم `index.html` عندما يصل أحدهم إلى عنوان الجذر. السبب أن السلوك الافتراضي لـ S3 هو تخزين objects، لا استضافة الويب. ولتحويل bucket إلى موقع فعلي، عليك تفعيل **static website hosting (استضافة الموقع الثابت)**.
 
 إذا أردت نسخة AWS الدقيقة من سير عمل استضافة الموقع، فإن [درس S3 لاستضافة المواقع الثابتة](https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html) هو الدليل الرسمي.
 
@@ -68,7 +68,7 @@ aws s3api get-bucket-website \
 
 قبل التفعيل، يُظهر تبويب **Properties** أن **static website hosting** في حالة **معطّلة**.
 
-![يعرض تبويب Properties في دلو S3 استضافة الموقع الثابت معطّلة في أسفل الصفحة.](/images/kinney/94d36445f5bdcee0.webp)
+![يعرض تبويب Properties في حاوية S3 استضافة الموقع الثابت معطّلة في أسفل الصفحة.](/images/kinney/94d36445f5bdcee0.webp)
 
 في console، يعرض قسم **Static website hosting** في تبويب **Properties** نموذج التهيئة حيث تُدخل أسماء مستند الفهرس ومستند الخطأ.
 
@@ -76,7 +76,7 @@ aws s3api get-bucket-website \
 
 بعد الحفظ، يعرض القسم **Bucket website endpoint** الذي يمكنك فتحه في المتصفح.
 
-![يعرض تبويب Properties في دلو S3 استضافة الموقع الثابت مفعّلة، مع إظهار عنوان نقطة نهاية الموقع.](/images/kinney/ce7d1cc0be53c9f2.webp)
+![يعرض تبويب Properties في حاوية S3 استضافة الموقع الثابت مفعّلة، مع إظهار عنوان نقطة نهاية الموقع.](/images/kinney/ce7d1cc0be53c9f2.webp)
 
 ## The website endpoint URL (عنوان نقطة نهاية الموقع)
 
