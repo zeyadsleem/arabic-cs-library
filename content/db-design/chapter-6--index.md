@@ -1,9 +1,9 @@
 ---
-title: "تصنيف أنظمة قواعد البيانات"
+title: "Classification of Database Management Systems (تصنيف أنظمة قواعد البيانات)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-6-classification-of-database-systems/
 ---
-## المصطلحات الأساسية
+## Key Terms (المصطلحات الأساسية)
 
 - **نظام قاعدة بيانات مركزي (centralized database system):** يُخزَّن نظام إدارة قواعد البيانات وقاعدة البيانات في موقع واحد تستخدمه أنظمة أخرى عدة
 
@@ -24,14 +24,14 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-6-classification-of-dat
 
 يمكن تصنيف أنظمة إدارة قواعد البيانات (DBMS) وفق عدة معايير، مثل نموذج البيانات (data model) وعدد المستخدمين وتوزّع قاعدة البيانات، وكلها موصوفة أدناه.
 
-## تمارين
+## Exercises (تمارين)
 
 1. أعطِ ثلاثة أمثلة على أشهر قواعد البيانات العلائقية المستخدمة.
 2. ما الفرق بين أنظمة قواعد البيانات المركزية والموزّعة؟
 3. ما الفرق بين أنظمة قواعد البيانات الموزّعة المتجانسة وغير المتجانسة؟
 
 
-## التصنيف (classification) بحسب نموذج البيانات
+## Classification Based on Data Model (التصنيف بحسب نموذج البيانات)
 
 أكثر نماذج البيانات (data models) شيوعًا في الاستخدام اليوم هو نموذج البيانات العلائقي (relational data model). تدعم أنظمة إدارة قواعد البيانات (DBMS) المعروفة مثل Oracle وMS SQL Server وDB2 وMySQL هذا النموذج. ولا تزال النماذج التقليدية الأخرى، مثل نماذج البيانات الهرمية (hierarchical data models) ونماذج البيانات الشبكية (network data models)، مستخدمة في الصناعة خصوصًا على منصات الحاسوب المركزي (mainframe platforms). غير أنها لا تُستخدم على نطاق واسع بسبب تعقيدها. ويشار إلى جميع هذه النماذج بالنماذج التقليدية (traditional models) لأنها سبقت النموذج العلائقي.
 
@@ -39,15 +39,15 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-6-classification-of-dat
 
 لم تنل نماذج البيانات الموجّهة للكائنات القبول المتوقع، لذا فهي ليست مستخدمة على نطاق واسع. ومن أمثلة أنظمة إدارة قواعد البيانات الموجّهة للكائنات: O2 وObjectStore وJasmine.
 
-## التصنيف بحسب عدد المستخدمين
+## Classification Based on User Numbers (التصنيف بحسب عدد المستخدمين)
 
 يمكن تصنيف نظام إدارة قواعد البيانات (DBMS) بحسب عدد المستخدمين الذين يدعمهم. فقد يكون نظام قواعد بيانات لمستخدم واحد (single-user database system) يدعم مستخدمًا واحدًا في كل مرة، أو نظام قواعد بيانات متعدد المستخدمين (multiuser database system) يدعم عدة مستخدمين في الوقت نفسه.
 
-## التصنيف بحسب توزّع قاعدة البيانات
+## Classification Based on Database Distribution (التصنيف بحسب توزّع قاعدة البيانات)
 
 توجد أربعة أنظمة توزيع رئيسية لأنظمة قواعد البيانات، وهذه بدورها يمكن أن تُستخدم في تصنيف أنظمة إدارة قواعد البيانات.
 
-### الأنظمة المركزية (Centralized systems)
+### Centralized systems (الأنظمة المركزية)
 
 في نظام قواعد البيانات المركزي (centralized database system)، يُخزَّن نظام إدارة قواعد البيانات وقاعدة البيانات في موقع واحد تستخدمه عدة أنظمة أخرى أيضًا. ويوضح ذلك في الشكل 6.1.
 
@@ -55,17 +55,17 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-6-classification-of-dat
 
 في مطلع الثمانينيات من القرن الماضي، استخدمت كثير من المكتبات الكندية جهاز GEAC 8000 لتحويل فهارس البطاقات الورقية الخاصة بها إلى أنظمة فهرسة مركزية قابلة للقراءة الآلية. وكان لكل فهرس كتب حقل باركود مشابه لتلك الموجودة في منتجات محطات التسوق.
 
-### نظام قواعد البيانات الموزّع (Distributed database system)
+### Distributed database system (نظام قواعد البيانات الموزّع)
 
 في نظام قواعد البيانات الموزّع (distributed database system)، تُوزَّع قاعدة البيانات الفعلية وبرمجيات نظام إدارة قواعد البيانات من مواقع مختلفة ترتبط بشبكة حاسوبية، كما هو موضح في الشكل 6.2.
 
 ![صورة توضيحية من الكتاب: Diagram showing three circles, separately labelled Site 1-3, and each containing several computer monitors and a computer tower. A line connects each of these to a central oval marked Computer Network.](/images/db-design/chapter-6-1-Distributed_Systems_300x217.webp)
 
-### أنظمة قواعد البيانات الموزّعة المتجانسة (Homogeneous distributed database systems)
+### Homogeneous distributed database systems (أنظمة قواعد البيانات الموزّعة المتجانسة)
 
 تستخدم أنظمة قواعد البيانات الموزّعة المتجانسة (homogeneous distributed database systems) البرمجية نفسها لإدارة قواعد البيانات من مواقع متعددة. ويمكن التعامل مع تبادل البيانات بين هذه المواقع المختلفة بسهولة. فمثلًا، تستخدم أنظمة معلومات المكتبات الصادرة عن المورّد نفسه، مثل Geac Computer Corporation، البرمجية نفسها لإدارة قواعد البيانات، ما يسمح بتبادل البيانات بسهولة بين مواقع مكتبات Geac المختلفة.
 
-### أنظمة قواعد البيانات الموزّعة غير المتجانسة (Heterogeneous distributed database systems)
+### Heterogeneous distributed database systems (أنظمة قواعد البيانات الموزّعة غير المتجانسة)
 
 في نظام قواعد البيانات الموزّع غير المتجانس (heterogeneous distributed database system)، قد تستخدم المواقع المختلفة برمجيات مختلفة لإدارة قواعد البيانات، غير أنه توجد برمجيات مشتركة إضافية تدعم تبادل البيانات بين هذه المواقع. فمثلًا، تستخدم أنظمة قواعد بيانات المكتبات المختلفة صيغة الفهرسة المقروءة آليًا (MARC) نفسها لدعم تبادل بيانات سجلات المكتبات.
 
@@ -89,7 +89,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-6-classification-of-dat
 - ما الفرق بين أنظمة قواعد البيانات المركزية وأنظمة قواعد البيانات الموزّعة؟
 - ما الفرق بين أنظمة قواعد البيانات الموزّعة المتجانسة وأنظمة قواعد البيانات الموزّعة غير المتجانسة؟
 
-## الإسناد (Attribution)
+## Attribution (الإسناد)
 
 هذا الفصل من كتاب تصميم قواعد البيانات (Database Design)، بما في ذلك الصور باستثناء ما أُشير إليه خلاف ذلك، هو نسخة مشتقة من [Database System Concepts](http://cnx.org/contents/b57b8760-6898-469d-a0f7-06e0537f6817@1) بقلم Nguyen Kim Anh، وهو مرخَّص بموجب [رخصة المشاع الإبداعي: نسب العمل 3.0](http://creativecommons.org/licenses/by/3.0/)
 

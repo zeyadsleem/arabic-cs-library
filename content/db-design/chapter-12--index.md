@@ -1,5 +1,5 @@
 ---
-title: "التطبيع"
+title: "Normalization (التطبيع)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-12-normalization/
 ---
@@ -25,7 +25,7 @@ StudentCourse (StudentNo, CourseNo, CourseName, InstructorNo, InstructorName, In
 Student (StudentNo, StudentName, Major)
 ```
 
-## ما هو التطبيع؟
+## What Is Normalization? (ما هو التطبيع؟)
 
 ```sql
 CourseGrade (StudentNo, CourseNo, Grade)
@@ -50,7 +50,7 @@ Student (StudentNo, StudentName, Major)
 CourseGrade (StudentNo, CourseNo, Grade)
 ```
 
-## الصيغ العادية
+## Normal Forms (الصيغ العادية)
 
 ```sql
 Course (CourseNo, CourseName, InstructorNo)
@@ -67,7 +67,7 @@ Instructor (InstructorNo, InstructorName, InstructorLocation)
 - الصيغة العادية الثالثة (3NF)
 - صيغة بايس-كود العادية (BCNF)
 
-## المصطلحات الأساسية والاختصارات
+## Key Terms and Abbreviations (المصطلحات الأساسية والاختصارات)
 
 - **صيغة بويس-كود الطبيعية (Boyce-Codd normal form (BCNF)):** حالة خاصة من الصيغة الطبيعية الثالثة
 
@@ -84,7 +84,7 @@ Instructor (InstructorNo, InstructorName, InstructorLocation)
 
 نادرًا ما تُستخدم BCNF.
 
-## تمارين
+## Exercises (تمارين)
 
 1. أكمل الفصلين 11 و12 قبل حلّ هذه التمارين.
 2. ما التطبيع (normalization)؟
@@ -109,7 +109,7 @@ Instructor (InstructorNo, InstructorName, InstructorLocation)
 11. انظر أيضًا الملحق ب: تمارين نماذج ERD نموذجية.
 
 
-## الصيغة العادية الأولى (1NF)
+## First Normal Form (1NF) (الصيغة العادية الأولى)
 
 في الصيغة العادية الأولى، لا يُسمح إلا بقيم مفردة عند تقاطع كل صف مع كل عمود؛ ومن ثمّ لا توجد مجموعات متكرّرة (repeating groups).
 
@@ -117,7 +117,7 @@ Instructor (InstructorNo, InstructorName, InstructorLocation)
 
 المفتاح الأساسي للعلاقة الجديدة هو تركيبة من المفتاح الأساسي للعلاقة الأصلية مضافًا إليها خاصية من العلاقة المُنشأة حديثًا لأغراض التعريف الفريد.
 
-### عملية الصيغة العادية الأولى
+### Process for 1NF (عملية الصيغة العادية الأولى)
 
 سنستخدم جدول Student_Grade_Report أدناه، من قاعدة بيانات مدرسة (School)، كمثال لتشرح عملية الصيغة العادية الأولى.
 
@@ -133,7 +133,7 @@ Student_Grade_Report (StudentNo, StudentName, Major, CourseNo, CourseName, Instr
 
 Student (StudentNo, StudentName, Major) StudentCourse (StudentNo, CourseNo, CourseName, InstructorNo, InstructorName, InstructorLocation, Grade)
 
-### كيفية تحديث شواهد الصيغة العادية الأولى
+### How to update 1NF anomalies (كيفية تحديث شواهد الصيغة العادية الأولى)
 
 StudentCourse (StudentNo, CourseNo, CourseName, InstructorNo, InstructorName, InstructorLocation, Grade)
 
@@ -141,13 +141,13 @@ StudentCourse (StudentNo, CourseNo, CourseName, InstructorNo, InstructorName, In
 - وعندما يلزم تحديث معلومات المقرر، قد تنشأ حالات عدم اتساق.
 - ولحذف طالب، قد نحذف أيضًا معلومات جوهرية عن مقرر.
 
-## الصيغة العادية الثانية (2NF)
+## Second Normal Form (2NF) (الصيغة العادية الثانية)
 
 بالنسبة إلى الصيغة العادية الثانية، يجب أن تكون العلاقة في الصيغة العادية الأولى أولًا. وتكون العلاقة في الصيغة العادية الثانية تلقائيًا إذا، وإذا فقط، كان المفتاح الأساسي مكونًا من خاصية واحدة.
 
 وإذا كانت العلاقة ذات مفتاح أساسي مركّب (composite PK)، فيجب أن تعتمد كل خاصية غير مفتاحية اعتمادًا كاملًا على المفتاح الأساسي بالكامل لا على مجموعة جزئية منه (أي أنه يجب ألا توجد اعتمادية جزئية (partial dependency) أو توسعة).
 
-### عملية الصيغة العادية الثانية
+### Process for 2NF (عملية الصيغة العادية الثانية)
 
 للانتقال إلى الصيغة العادية الثانية، يجب أن يكون الجدول في الصيغة العادية الأولى أولًا.
 
@@ -159,17 +159,17 @@ StudentCourse (StudentNo, CourseNo, CourseName, InstructorNo, InstructorName, In
 
 Student (StudentNo, StudentName, Major) CourseGrade (StudentNo, CourseNo, Grade) CourseInstructor (CourseNo, CourseName, InstructorNo, InstructorName, InstructorLocation)
 
-### كيفية تحديث شواهد الصيغة العادية الثانية
+### How to update 2NF anomalies (كيفية تحديث شواهد الصيغة العادية الثانية)
 
 - عند إضافة مدرّس جديد، نحتاج إلى مقرر.
 - قد يؤدي تحديث معلومات المقرر إلى حالات عدم اتساق في معلومات المدرّس.
 - وقد يؤدي حذف مقرر أيضًا إلى حذف معلومات المدرّس.
 
-## الصيغة العادية الثالثة (3NF)
+## Third Normal Form (3NF) (الصيغة العادية الثالثة)
 
 كي تكون العلاقة في الصيغة العادية الثالثة، يجب أن تكون في الصيغة العادية الثانية. كما يجب إزالة جميع الاعتماديات المتعدّية (transitive dependencies)؛ فلا يجوز أن تعتمد خاصية غير مفتاحية اعتمادًا وظيفيًا على خاصية غير مفتاحية أخرى.
 
-### عملية الصيغة العادية الثالثة
+### Process for 3NF (عملية الصيغة العادية الثالثة)
 
 - أزل جميع الخصائص المعتمدة في العلاقة (العلاقات) المتعدّية من كل جدول له علاقة متعدّية.
 - أنشئ جدولًا (أو جداول) جديدًا بالاعتمادية المُزالة.
@@ -194,11 +194,11 @@ StudentCourse (StudentNo, CourseNo, CourseName, InstructorNo, InstructorName, In
 - TD: اعتمادية متعدّية
 - FD: اعتمادية كاملة (ملاحظة: يرمز FD عادةً إلى الاعتمادية الوظيفية. واستخدام FD كاختصار للاعتمادية الكاملة لا يظهر إلا في الشكل 12.1.)
 
-## صيغة بايس-كود العادية (BCNF)
+## Boyce-Codd Normal Form (BCNF) (صيغة بايس-كود العادية)
 
 عندما يكون في الجدول أكثر من مفتاح مرشّح (candidate key)، قد تنشأ شواهد حتى مع وجود العلاقة في الصيغة العادية الثالثة. وصيغة بايس-كود العادية هي حالة خاصة من الصيغة العادية الثالثة. وتكون العلاقة في BCNF إذا، وإذا فقط، كان كل محدِّد مفتاحًا مرشّحًا.
 
-### المثال 1 على BCNF
+### BCNF Example 1 (المثال 1 على BCNF)
 
 تأمّل الجدول التالي (St_Maj_Adv).
 
@@ -257,7 +257,7 @@ StudentCourse (StudentNo, CourseNo, CourseName, InstructorNo, InstructorName, In
 | Dobbs | Math |
 | White | Physics |
 
-### المثال 2 على BCNF
+### BCNF Example 2 (المثال 2 على BCNF)
 
 تأمّل الجدول التالي (Client_Interview).
 
@@ -295,7 +295,7 @@ FD4 – staffNo, interviewDate –> roomNo
 | SG37 | 13-May-02 | G102 |
 | SG5 | 1-July-02 | G102 |
 
-## التطبيع وتصميم قاعدة البيانات
+## Normalization and Database Design (التطبيع وتصميم قاعدة البيانات)
 
 خلال عملية التطبيع في تصميم قاعدة البيانات، تأكد من أن الكيانات المقترحة تستوفي الصيغة العادية المطلوبة قبل إنشاء هياكل الجداول. وقد جرت تصميم كثير من قواعد البيانات الواقعية تصميمًا رديئًا أو تراكمت عليها الشواهد بسبب تعديلات غير سليمة عبر مرور الوقت. وقد يُطلب منك إعادة تصميم قواعد البيانات القائمة وتعديلها. وقد يكون ذلك عملًا كبيرًا إذا لم تكن الجداول مُطبَّعة على نحو صحيح.
 
@@ -331,7 +331,7 @@ FD4 – staffNo, interviewDate –> roomNo
 
 انظر أيضًا الملحق B: تمارين ERD نموذجية
 
-## المراجع
+## Bibliography (المراجع)
 
 Nguyen Kim Anh، نظرية التصميم العلائقي (Relational Design Theory). OpenStax CNX. 8 يوليو 2009. تم الاسترجاع في يوليو 2014 من [http://cnx.org/contents/606cc532-0b1d-419d-a0ec-ac4e2e2d533b@1@1](http://cnx.org/contents/606cc532-0b1d-419d-a0ec-ac4e2e2d533b@1@1)
 
