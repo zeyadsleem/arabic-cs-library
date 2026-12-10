@@ -1,4 +1,5 @@
 import manifest from './generated/manifest.json';
+import glossaries from './generated/glossaries.json';
 import { withBasePath } from './html.js';
 
 export const library = manifest;
@@ -33,3 +34,7 @@ export const getPrevNext = (book, chapter, slug) => {
 };
 
 export const allSections = manifest.sections;
+
+export const getGlossary = (book) => glossaries[book] || null;
+
+export const glossaryPath = (book) => withBasePath(`/book/${book}/glossary`);
