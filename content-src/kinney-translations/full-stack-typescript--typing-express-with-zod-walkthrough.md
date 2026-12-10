@@ -2,7 +2,7 @@
 title: "إضافة الأنواع إلى Express مع Zod"
 ---
 
-لنضف بعض التحقق من المخطط إلى تطبيق Express لدينا. وسنبدأ برسم مخططاتنا.
+لنضف بعض **validation (التحقق)** من **schema (المخطط)** إلى تطبيق Express لدينا. وسنبدأ برسم مخططاتنا.
 
 ```typescript
 const TaskSchema = z.object({
@@ -16,7 +16,7 @@ const NewTaskSchema = TaskSchema.omit({ id: true, completed: true });
 const UpdateTaskSchema = TaskSchema.partial().omit({ id: true });
 ```
 
-## التحقق من المهام القادمة من قاعدة البيانات
+## Validating tasks coming from the database (التحقق من المهام القادمة من قاعدة البيانات)
 
 الخطوة الأولى هي التأكد من أن ما نسترجعه من قاعدة البيانات صالح.
 
@@ -44,7 +44,7 @@ const TaskSchema = z.object({
 const task = TaskSchema.or(z.undefined()).parse(await getTask.get([id]));
 ```
 
-### التحقق من كل المهام
+### Validating all tasks (التحقق من كل المهام)
 
 يمكننا فعل شيء مشابه للمسار `/tasks`.
 
@@ -68,7 +68,7 @@ app.get('/tasks', async (req: Request, res: Response) => {
 });
 ```
 
-## إضافة التحقق من المخطط إلى جسم الطلب
+## Adding schema validation to the request body (إضافة التحقق من المخطط إلى جسم الطلب)
 
 يمكننا استخدام `NewTaskSchema` هنا.
 
@@ -84,7 +84,7 @@ app.post('/tasks', async (req: Request, res: Response) => {
 });
 ```
 
-### تحديث المهام
+### Updating tasks (تحديث المهام)
 
 ومرة أخرى، لا مفاجآت هنا.
 
@@ -105,6 +105,6 @@ app.put('/tasks/:id', async (req: Request, res: Response) => {
 });
 ```
 
-## التالي
+## Next (التالي)
 
 - [التحقق من معاملات الطلب](https://stevekinney.com/courses/full-stack-typescript/express-zod-params)
