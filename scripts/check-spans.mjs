@@ -19,6 +19,11 @@
 //          an English plural left attached. "الـnonce" is not a hit: the Arabic
 //          side is the article and a tatweel, the library's own way of writing
 //          a Latin term, so tatweel and harakat do not count as letters.
+//   tatweel a tatweel followed by a space and then an Arabic word, the shape the
+//          weld-spacing pass left behind: "لـ عملية" where the tatweel belongs
+//          before a Latin token ("لـ MLFQ") and the Arabic word wants "لعملية".
+//          Nothing else looks at tatweels, so a later pass can re-add the space
+//          silently.
 //
 // Usage: node scripts/check-spans.mjs [--all | <course> ...] [--json] [--gate] [--limit N]
 import fs from 'node:fs';
@@ -47,6 +52,7 @@ const ARABIC_SCRIPT = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/;
 const ARABIC_LETTERS = '\\u0621-\\u063F\\u0641-\\u064A\\u066E-\\u06D3\\u06FA-\\u06FF';
 const MIXED = new RegExp(`(?:[${ARABIC_LETTERS}]{3,}[A-Za-z]{2,}|[A-Za-z]{2,}[${ARABIC_LETTERS}]{3,})`);
 const NON_ASCII = /[^\x00-\x7F]/;
+const SPACED_TATWEEL = new RegExp(`\\u0640\\s+[${ARABIC_LETTERS}]`, 'g');
 const URL_CHAR = /[A-Za-z0-9\-._~:/?#@!$&*+,;=%]/;
 // Closing and opening punctuation that belongs to the sentence, not the link.
 const PUNCTUATION = new Set([...'»،؛؟…»«)(][{}.,:;!?*‘’“”']);
@@ -106,6 +112,12 @@ function checkLine(line) {
     }
     for (const word of segment.split(/[\s`"'«»()\[\]{}<>،؛.,:;!?…]+/)) {
       if (MIXED.test(word)) found.push({ kind: 'word', text: word });
+    }
+    SPACED_TATWEEL.lastIndex = 0;
+    let spaced;
+    while ((spaced = SPACED_TATWEEL.exec(segment)) !== null) {
+      const from = Math.max(0, spaced.index - 20);
+      found.push({ kind: 'tatweel', text: segment.slice(from, spaced.index + spaced[0].length + 10) });
     }
   }
   return found;
