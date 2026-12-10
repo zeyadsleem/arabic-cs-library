@@ -1,1 +1,0 @@
-{"type":"data","nodes":[null,{"type":"data","data":[{"content":1},{"book":2,"chapter":3,"chapterTitle":4,"slug":5,"title":6,"headings":7,"html":8},"hono","guides","الأدلة","examples","أمثلة",[],"\u003Cp>انظر \u003Ca href=\"https://hono.dev/examples/\">قسم الأمثلة\u003C/a>.\u003C/p>\n"],"uses":{"params":["book","chapter","slug"]}}]}
