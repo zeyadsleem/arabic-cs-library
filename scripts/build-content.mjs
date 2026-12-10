@@ -524,6 +524,10 @@ const run = () => {
     // A committed report from an earlier build would otherwise outlive its cause.
     fs.rmSync(mathErrorReport);
   }
+  // Publish the generated lesson JSON for client navigation without importing it into Vite.
+  const publishedSections = path.join(root, 'static', 'lesson-payload');
+  fs.rmSync(publishedSections, { recursive: true, force: true });
+  fs.cpSync(path.join(generatedDir, 'sections'), publishedSections, { recursive: true });
 };
 
 run();

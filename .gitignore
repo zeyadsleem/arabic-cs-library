@@ -36,3 +36,6 @@ content-src/learn-ocaml/mimetype
 # Temporary translation batch lists
 .chunks/
 .kinney-batches/
+
+# Generated static lesson payloads, copied from the content build.
+/static/lesson-payload/

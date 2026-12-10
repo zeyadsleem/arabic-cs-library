@@ -1,4 +1,6 @@
+import { base } from '$app/paths';
 import { error } from '@sveltejs/kit';
+import { browser } from '$app/environment';
 import { getBook, getPrevNext, sectionPath } from '$lib/content.js';
 
 export const entries = () =>
@@ -16,7 +18,7 @@ export const entries = () =>
       )
   );
 
-export async function load({ params }) {
+export async function load({ params, fetch }) {
   const book = getBook(params.book);
   if (!book || !book.chapters) {
     throw error(404, 'الكتاب غير موجود');
@@ -30,5 +32,16 @@ export async function load({ params }) {
     throw error(404, 'القسم غير موجود');
   }
   const { prev, next } = getPrevNext(params.book, params.chapter, params.slug);
-  return { book, chapter, section, prev, next, sectionPath };
+  const key = `${params.book}__${params.chapter}--${params.slug}.json`;
+  let content;
+  if (!browser) {
+    // Server-side (including prerender): read the same bytes shipped to the browser, one lesson at a time.
+    const { readFile } = await import('node:fs/promises');
+    content = JSON.parse(await readFile(`src/lib/generated/sections/${key}`, 'utf8'));
+  } else {
+    const response = await fetch(`${base}/lesson-payload/${encodeURIComponent(key)}`);
+    if (!response.ok) throw error(response.status, 'تعذّر تحميل بيانات الدرس');
+    content = await response.json();
+  }
+  return { book, chapter, section, content, prev, next, sectionPath };
 }
