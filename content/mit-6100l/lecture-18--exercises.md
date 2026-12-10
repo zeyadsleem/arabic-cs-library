@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 18 وحلّه: جمع الدوائر وتمثيلها النصي"
 ---
 
-# التمرين القصير للمحاضرة 18 (Finger Exercises Lecture 18)
+# Finger Exercises Lecture 18 (التمرين القصير للمحاضرة 18)
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-18-more-python-class-methods/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex18_sol.pdf).
 
@@ -14,7 +14,7 @@ title: "تمرين المحاضرة 18 وحلّه: جمع الدوائر وتم�
 
 كانت الأسئلة أدناه مستحقة يوم الاثنين 14 نوفمبر 2022، الساعة 03:00:00 مساءً.
 
-## 1) السؤال 1 من 1
+## 1) Question 1 of 1 (السؤال 1 من 1)
 
 اكتب **class (الصنف)** وفق المواصفات أدناه:
 

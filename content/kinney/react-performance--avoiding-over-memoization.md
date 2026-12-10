@@ -58,7 +58,7 @@ function UserProfile({ user }: { user: User }) {
 }
 ```
 
-## When it helps (متى يفيد)
+## When it helps (متى يفيد حفظ النتائج فعلًا)
 
 يتألّق حفظ النتائج عندما تكون لديك **حسابات مكلفة** أو عندما تحتاج إلى **استقرار المراجع** لمنع إعادات التصيير غير الضرورية في المكوّنات التابعة. وهذه هي الحالات التي يفيد فيها فعلًا:
 
@@ -80,7 +80,7 @@ function DataAnalysis({ dataset }: { dataset: number[] }) {
 }
 ```
 
-### Preventing child re-renders (منع إعادة التصيير)
+### Preventing child re-renders (منع إعادة تصيير المكوّنات الأبناء)
 
 ```typescript
 // ✅ memo prevents unnecessary re-renders
@@ -117,7 +117,7 @@ function Parent({ items, selectedId }: Props) {
 }
 ```
 
-### Stable effect dependencies (مراجع مستقرة)
+### Stable effect dependencies (مراجع مستقرة لاعتمادات التأثيرات)
 
 ```typescript
 // ✅ Prevents infinite re-renders
@@ -139,7 +139,7 @@ function DataFetcher({ userId, filters }: Props) {
 }
 ```
 
-## Measure before optimizing (قِس قبل أن تحسّن)
+## Measure before optimizing (النموذج الذهني: قِس الأداء قبل أن تحسّن)
 
 بدلًا من حفظ النتائج بشكل دفاعي، قِس الأداء باستراتيجية. فمحلّل الأداء (profiler) المدمج في React (أو أدوات مثل React DevTools Profiler) سيريك:
 
@@ -154,9 +154,9 @@ function DataFetcher({ userId, filters }: Props) {
 3. **قِس قبل وبعد**: تأكّد من أن حفظ النتائج يفيد فعلًا
 4. **ركّز على الأداء الذي يراه المستخدم**: المكوّن الذي يُصيَّر في 0.1ms لا يحتاج إلى تحسين
 
-## Common over-memoization patterns (أنماط الإفراط)
+## Common over-memoization patterns (أنماط الإفراط الشائعة في حفظ النتائج التي يجب تجنّبها)
 
-### Primitive values and simple math (قيم أولية)
+### Primitive values and simple math (حفظ القيم الأولية والحسابات البسيطة)
 
 ```typescript
 // ❌ Not worth it
@@ -170,7 +170,7 @@ const message = `Hello ${name}`;
 const isEmpty = items.length === 0;
 ```
 
-### Functions that never re-render (دوال بلا إعادة تصيير)
+### Functions that never re-render (حفظ دوال لا تسبّب إعادة تصيير)
 
 ```typescript
 // ❌ Callback doesn't prevent any re-renders
@@ -186,7 +186,7 @@ return <form onSubmit={handleSubmit}>/* ... */</form>;
 
 إذا لم يكن النموذج ملفوفًا بـ `memo`، فتحسين دالة الاستدعاء بلا جدوى.
 
-### Memoizing each prop separately (خاصية تلو الأخرى)
+### Memoizing each prop separately (حفظ كل خاصية على حدة)
 
 ```typescript
 // ❌ Memoization overload
@@ -214,7 +214,7 @@ function TodoList({ todos, filter, sortBy }: Props) {
 
 لقد أنشأت سلسلة اعتمادات تعتمد فيها كل قيمة محفوظة على القيمة السابقة لها. وغالبًا ما يكون حساب هذه القيم مباشرة أو ربطها في `useMemo` واحد أنظف وأسرع.
 
-## Smarter strategies (استراتيجيات أذكى)
+## Smarter strategies (استراتيجيات ذكية لحفظ النتائج)
 
 ### Selective memoization (الحفظ الانتقائي)
 
@@ -237,7 +237,7 @@ function ProductList({ products, searchTerm, priceRange }: Props) {
 }
 ```
 
-### Memoize at the right level (المستوى الصحيح)
+### Memoize at the right level (احفظ النتائج في المستوى الصحيح)
 
 أحيانًا لا تكون المشكلة في أنك تحفظ أكثر من اللازم، بل في أنك تحفظ في المكان الخطأ:
 
@@ -261,7 +261,7 @@ function TodoItem({ todo }: { todo: Todo }) {
 }
 ```
 
-## React 19 and automatic optimization (التحسين التلقائي)
+## React 19 and automatic optimization (React 19 والتحسين التلقائي)
 
 للحصول على معلومات مفصّلة عن كيفية تغيير مترجم React 19 لاحتياجات حفظ النتائج، راجع [React.memo في React 19 وعصر المترجم](https://stevekinney.com/courses/react-performance/react-memo-react-19-and-compiler-era) و[useMemo وuseCallback في React 19](https://stevekinney.com/courses/react-performance/usememo-usecallback-in-react-19).
 

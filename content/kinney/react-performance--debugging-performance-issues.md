@@ -45,11 +45,11 @@ interface DebugWorkflow {
 }
 ```
 
-## Deep dive into the Profiler (غوص في أداة Profiler)
+## Deep dive into the Profiler (غوص عميق في أداة Profiler في React DevTools)
 
 أداة Profiler في React DevTools هي خطّ دفاعك الأول عن مشكلات الأداء على مستوى المكوّنات:
 
-### Setting up profiling (إعداد التنميط)
+### Setting up profiling (إعداد تنميط فعّال)
 
 ```typescript
 // Enable profiling in development
@@ -153,7 +153,7 @@ function DeeplyNested() {
 }
 ```
 
-### Spotting unnecessary re-renders (إعادة التصيير غير الضرورية)
+### Spotting unnecessary re-renders (تحديد عمليات إعادة التصيير غير الضرورية)
 
 استخدم ميزة **Highlight updates (إبراز التحديثات)** في أداة Profiler لرصد إعادة التصيير المفرطة:
 
@@ -196,7 +196,7 @@ function PotentiallyExpensiveComponent(props: Props) {
 }
 ```
 
-## Chrome Performance analysis (تحليل تبويب Performance)
+## Chrome Performance analysis (تحليل تبويب Performance في Chrome)
 
 حين لا تكفي React DevTools، يقدّم تبويب Performance في Chrome تحليلًا أعمق لوقت التشغيل:
 
@@ -232,7 +232,7 @@ function PerformanceRecorder() {
 }
 ```
 
-### Understanding the timeline (فهم الخط الزمني)
+### Understanding the timeline (فهم الخط الزمني للأداء)
 
 المجالات الرئيسية التي ينبغي التركيز عليها في تبويب Performance:
 
@@ -303,7 +303,7 @@ function LayoutThrashingExample() {
 
 كثيرًا ما تتخفّى مشكلات الذاكرة في صورة مشكلات أداء:
 
-### Heap snapshots (لقطات الكومة)
+### Heap snapshots (أخذ لقطات الكومة)
 
 ```typescript
 // Memory leak detection utility
@@ -371,11 +371,11 @@ function MemoryMonitor() {
 }
 ```
 
-## A real debugging session (جلسة من الواقع)
+## A real debugging session (جلسة تصحيح من الواقع)
 
 لنمضِ معًا في تصحيح مشكلة أداء حقيقية:
 
-### Scenario: a slow search (السيناريو)
+### Scenario: a slow search (السيناريو: مكوّن بحث بطيء)
 
 ```typescript
 // Initial problematic implementation
@@ -413,7 +413,7 @@ function SlowSearchComponent() {
 }
 ```
 
-### Step 1: profile and identify (الخطوة 1)
+### Step 1: profile and identify (الخطوة 1: تنميط الأداء وتحديد المشكلات)
 
 ```typescript
 // Add profiling to identify bottlenecks
@@ -431,7 +431,7 @@ function ProfiledSearch() {
 // - Main thread blocked during filtering
 ```
 
-### Step 2: targeted fixes (الخطوة 2)
+### Step 2: targeted fixes (الخطوة 2: تطبيق إصلاحات موجّهة)
 
 ```typescript
 // Optimized implementation
@@ -508,7 +508,7 @@ function OptimizedSearchComponent() {
 // - No main thread blocking
 ```
 
-## A debugging toolbox (صندوق أدوات التصحيح)
+## A debugging toolbox (صندوق أدوات تصحيح الأداء)
 
 ابنِ أدوات التصحيح الخاصة بك:
 
@@ -577,7 +577,7 @@ function DebuggedComponent() {
 }
 ```
 
-## Common performance patterns (أنماط شائعة)
+## Common performance patterns (أنماط أداء شائعة يجب الانتباه لها)
 
 ### The N+1 render problem (مشكلة التصيير N+1)
 
@@ -609,7 +609,7 @@ function N1Solution() {
 }
 ```
 
-### Hidden render cascades (سلسلة إعادة التصيير)
+### Hidden render cascades (سلسلة إعادة التصيير الخفيّة)
 
 ```typescript
 // Use this hook to trace re-render cascades
@@ -634,7 +634,7 @@ function useRenderTrace(componentName: string) {
 }
 ```
 
-## A validation checklist (قائمة تحقّق)
+## A validation checklist (قائمة تحقّق لتصحيح الأداء)
 
 قبل إعلان مشكلة الأداء «مُصلَحة»، تحقّق من:
 
@@ -667,7 +667,7 @@ interface ValidationChecklist {
 }
 ```
 
-## Quick debugging snippets (أوامر سريعة)
+## Quick debugging snippets (أوامر سريعة للتصحيح)
 
 احتفظ بهذه المقتطفات في متناول يدك لتصحيح سريع:
 

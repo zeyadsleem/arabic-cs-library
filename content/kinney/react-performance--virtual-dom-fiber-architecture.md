@@ -12,7 +12,7 @@ source: "https://stevekinney.com/courses/react-performance/virtual-dom-fiber-arc
 
 فهم Fiber ليس فضولًا أكاديميًا فحسب — بل يؤثّر مباشرة في كيفية كتابتك لشيفرة React عالية الأداء. فعندما تعرف كيف تجدول React العمل، وترتّب أولويات التحديثات، وتقرّر ما تصيّره ومتى، تستطيع بناء مكوّناتك وتحديثات حالتك لتعمل مع خوارزمية React لا ضدّها. يكشف هذا الغوص العميق الآليات الداخلية التي تُشغّل كل تطبيق React.
 
-## The virtual DOM (الدوم الافتراضي)
+## The virtual DOM (الدوم الافتراضي: أكثر من مجرّد شعور)
 
 ليس الـ virtual DOM مجرّد تحسين للأداء — بل **programming model (نموذج برمجي)** يتيح **declarative UI (واجهات مستخدم تصريحية)**:
 
@@ -147,7 +147,7 @@ class SimpleReconciler {
 }
 ```
 
-## Fiber architecture (معمارية Fiber)
+## Fiber architecture (معمارية Fiber: نقطة التحوّل)
 
 تُعيد Fiber تصوّر **reconciliation algorithm (خوارزمية المطابقة)** في React كعملية تدريجية قابلة للمقاطعة:
 

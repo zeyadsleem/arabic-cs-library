@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/core-web-vitals-for-r
 
 وبخلاف **synthetic performance metrics (مقاييس الأداء الاصطناعية)** التي تتذبذب بشدّة بين بيئات الاختبار، تعكس مؤشرات الويب الأساسية ما يختبره المستخدمون الفعليون على أجهزة فعلية وظروف شبكة فعلية. أتقن هذه المقاييس الثلاثة — LCP وFID (الذي حلّ محلّه INP الآن) وCLS — وستحصل على مستخدمين يبقون متفاعلين ومحرّكات بحث تحبّ موقعك.
 
-## Understanding the vitals (فهم المؤشرات)
+## Understanding the vitals (فهم مؤشرات الويب الأساسية)
 
 تقيس مؤشرات الويب الأساسية الثلاثة جوانب مختلفة من تجربة المستخدم:
 
@@ -69,7 +69,7 @@ function measureWebVitals() {
 
 يقيس LCP متى ينتهي تصيير أكبر عنصر في **viewport (إطار العرض)**. وفي تطبيقات React، يكون هذا غالبًا صورة رئيسية أو عنوانًا أو كتلة محتوى أساسية.
 
-### Finding your LCP element (تحديد عنصر LCP)
+### Finding your LCP element (تحديد عنصر LCP لديك)
 
 ```typescript
 // Hook to identify LCP element in development
@@ -105,9 +105,9 @@ function App() {
 }
 ```
 
-### LCP strategies (استراتيجيات التحسين)
+### LCP strategies (استراتيجيات تحسين LCP)
 
-#### Critical path assets (موارد المسار الحرج)
+#### Critical path assets (تحسين موارد المسار الحرج)
 
 ```typescript
 // Hero component optimized for LCP
@@ -217,7 +217,7 @@ function CriticalCSS() {
 }
 ```
 
-#### Image optimization (تحسين الصور)
+#### Image optimization (تقنيات تحسين الصور)
 
 ```typescript
 // Modern image optimization
@@ -271,7 +271,7 @@ function NextjsOptimizedHero() {
 
 يقيس INP (الذي حلّ محلّ FID) **how quickly the page responds (زمن استجابة)** جميع **user interactions (تفاعلات المستخدم)** على مدار دورة حياة الصفحة. وفي تطبيقات React، يعني هذا غالبًا تحسين معالجات الأحداث وتحديثات الحالة.
 
-### Common INP problems (مشكلات INP الشائعة)
+### Common INP problems (مشكلات INP الشائعة في React)
 
 ```typescript
 // ❌ Bad: Blocking the main thread with expensive work
@@ -484,7 +484,7 @@ function useThrottle<T extends (...args: any[]) => any>(callback: T, delay: numb
 }
 ```
 
-## Improving CLS (تحسين الانزلاق التراكمي)
+## Improving CLS (تحسين الانزلاق التراكمي للتخطيط (CLS))
 
 يقيس CLS مقدار تقافز المحتوى أثناء التحميل. وقد يتسبّب التصيير الديناميكي في React بسهولة في انزلاقات التخطيط إن لم يُعالَج بحذر.
 
@@ -528,7 +528,7 @@ function GoodImageGallery({ images }: { images: Image[] }) {
 }
 ```
 
-### Skeleton loading (التحميل الهيكلي)
+### Skeleton loading (أنماط التحميل الهيكلي)
 
 ```typescript
 // Skeleton component that matches final content size
@@ -585,7 +585,7 @@ function UserCard({ user }: { user: User | null }) {
 }
 ```
 
-### Font loading (تحميل الخطوط)
+### Font loading (تحسين تحميل الخطوط)
 
 ```typescript
 // Prevent font swap layout shifts
@@ -662,7 +662,7 @@ function TextWithFallback({
 }
 ```
 
-### Dynamic content and shifts (المحتوى الديناميكي)
+### Dynamic content and shifts (المحتوى الديناميكي وانزلاقات التخطيط)
 
 ```typescript
 // Reserve space for dynamic content
@@ -713,7 +713,7 @@ function AnimatedContent({ show }: { show: boolean }) {
 }
 ```
 
-## Monitoring in production (المراقبة في الإنتاج)
+## Monitoring in production (مراقبة مؤشرات الويب الأساسية في الإنتاج)
 
 ```typescript
 // Comprehensive Web Vitals monitoring
@@ -856,9 +856,9 @@ function WebVitalsDevTools() {
 }
 ```
 
-## Common pitfalls (مزالق شائعة)
+## Common pitfalls (مزالق شائعة وحلولها)
 
-### Lab-data-only tuning (الاعتماد على بيانات المختبر)
+### Lab-data-only tuning (المزلق: التحسين حسب بيانات المختبر فقط)
 
 ```typescript
 // ❌ Bad: Only testing with fast connections

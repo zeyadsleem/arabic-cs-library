@@ -26,7 +26,7 @@ const ExpensiveComponent = React.memo(({ data, onUpdate }) => {
 
 عندما يُعاد تصيير الأب، تتخطّى React إعادة تصيير `ExpensiveComponent` إن لم تتغيّر خصائصه. بسيط بما يكفي، أليس كذلك؟
 
-## The compiler era (عصر المُصرّف)
+## The compiler era (مُصرّف React 19 يغيّر كل شيء)
 
 يحدّد مُصرّف React (المعروف سابقًا بـ React Forget) فرص **memoization (حفظ النتائج)** تلقائيًا ويطبّقها خلف الكواليس. فهو يحلّل **dependency graph (مخطط اعتماديات)** مكوّنك ويُدرج التحسينات المناسبة في **build time (وقت البناء)**.
 
@@ -67,7 +67,7 @@ const UserCard = ({ user, theme }) => {
 
 حتى مع المُصرّف، توجد حالات يبقى فيها الاستخدام اليدوي لـ `React.memo` ذا قيمة:
 
-### Complex equality checks (مقارنات معقّدة)
+### Complex equality checks (مقارنات تساوٍ معقّدة)
 
 يستخدم المُصرّف **shallow comparison (المقارنة السطحية)** افتراضيًا، لكنك تحتاج أحيانًا إلى منطق مقارنة مخصّص:
 
@@ -112,7 +112,7 @@ const ProductCard = React.memo(
 >
 > احذر استخدام `JSON.stringify` لـ**deep equality (المقارنة العميقة)** — فهو مكلف ولا يتعامل مع المراجع الدائرية. فكّر في استخدام مكتبة مقارنة عميقة مناسبة مثل `isEqual` من Lodash للكائنات المعقّدة.
 
-### Third-party and legacy code (الطرف الثالث)
+### Third-party and legacy code (مكتبات الطرف الثالث والشيفرة القديمة)
 
 إذا كنت تعمل مع مكوّنات لم يعالجها المُصرّف (مكتبات طرف ثالث، شيفرة قديمة)، فلا يزال حفظ النتائج يدويًا يوفّر فوائد كبيرة:
 
@@ -157,11 +157,11 @@ const DataVisualization = React.memo(
 );
 ```
 
-## Writing areEqual (دوال areEqual)
+## Writing areEqual (كتابة دوال areEqual فعّالة)
 
 عندما تحتاج فعلًا إلى مقارنات تساوٍ مخصّصة، اتبع هذه الإرشادات:
 
-### Keep it simple (أبقِها بسيطة)
+### Keep it simple (أبقِها بسيطة وسريعة)
 
 تعمل **equality function (دالة التساوي)** في كل إعادة تصيير محتملة، فاجعلها خفيفة:
 
@@ -181,7 +181,7 @@ const areEqual = (prevProps, nextProps) => {
 };
 ```
 
-### Check what matters (ركّز على المهم)
+### Check what matters (ركّز على ما يهمّ فعلًا)
 
 لا تفحص خصائص لا تؤثّر في التصيير:
 
@@ -221,7 +221,7 @@ const TaskItem = React.memo(
 );
 ```
 
-### Handle function props carefully (خصائص الدوال)
+### Handle function props carefully (تعامل مع خصائص الدوال بحذر)
 
 خصائص الدوال مصدر شائع لإعادات التصيير غير الضرورية. تأكّد من أن فحص التساوي لديك يتعامل معها على النحو المناسب:
 
@@ -256,7 +256,7 @@ const FlexibleComponent = React.memo(
 
 ## When not to use it (متى لا تستخدمه)
 
-### Always re-rendering components (يُعاد تصييرها دائمًا)
+### Always re-rendering components (مكوّنات يُعاد تصييرها دائمًا)
 
 إذا تغيّرت خصائص مكوّنك في كل تصيير للأب، فحفظ النتائج يضيف حملًا بلا فائدة:
 
@@ -288,15 +288,15 @@ const SimpleLabel = ({ text, className }) => {
 };
 ```
 
-### Compiler already handles it (تحسينات المُصرّف)
+### Compiler already handles it (عندما تتوفّر لديك تحسينات المُصرّف)
 
 إذا كان مُصرّف React يتولّى مكوّنك، فقد يتعارض إضافة `React.memo` يدويًا مع تحسيناته أو ينشئ عملًا زائدًا.
 
-## Debugging memoization (تصحيح حفظ النتائج)
+## Debugging memoization (تصحيح مشكلات حفظ النتائج)
 
 عندما لا تسير الأمور كما هو متوقّع، فإن أداة Profiler في React DevTools هي صديقك المفضّل. لكن إليك بعض تقنيات التصحيح السريعة:
 
-### Log prop changes (سجّل التغييرات)
+### Log prop changes (سجّل تغييرات الخصائص)
 
 ```typescript
 const DebugMemo = React.memo(
@@ -319,7 +319,7 @@ const DebugMemo = React.memo(
 );
 ```
 
-### Use the Profiler (أداة Profiler)
+### Use the Profiler (استخدم أداة Profiler في React DevTools)
 
 فعّل «Record why each component rendered» في React DevTools لترى بالضبط لماذا تُعاد المكوّنات للتصيير، حتى مع حفظ النتائج.
 
@@ -329,7 +329,7 @@ const DebugMemo = React.memo(
 
 ## Real-world patterns (أنماط من الواقع)
 
-### Lists with stable keys (مفاتيح مستقرة)
+### Lists with stable keys (مكوّنات القوائم بمفاتيح مستقرة)
 
 ```typescript
 interface TodoListProps {
@@ -359,7 +359,7 @@ const TodoList = React.memo(
 );
 ```
 
-### Config-heavy components (كثيفة الإعدادات)
+### Config-heavy components (مكوّنات كثيفة الإعدادات)
 
 ```typescript
 interface ChartProps {
@@ -395,7 +395,7 @@ const Chart = React.memo(
 
 المفتاح هو فهم متى يدعمك المُصرّف ومتى تحتاج إلى التدخّل بتحسينات يدوية.
 
-## Best practices summary (أفضل الممارسات)
+## Best practices summary (ملخّص أفضل الممارسات)
 
 1. **اجعل الافتراضي أن يتولّى المُصرّف الأمر** إن كنت تستخدم React 19 مع تفعيل المُصرّف
 2. **استخدم `React.memo` لمنطق تساوٍ مخصّص** عندما لا تكفي المقارنة السطحية

@@ -101,6 +101,18 @@ CI decides this, not preference. `.github/workflows/ci.yml` runs the `content` s
 
 The last step before every push is one command: `bash scripts/prepush.sh`. It runs `pnpm install --frozen-lockfile`, then the full content build (`npm run content`), then stages everything under `src/lib/generated` and under `content`, then prints exactly what it staged and stops without committing. Read that list, commit it with your own message, and push.
 
+A generated course is committed as four things together, or not at all: the
+translation source under `content-src/` (or the course's translation catalogue),
+the built pages under `content/`, the generated artifacts under
+`src/lib/generated`, and the term or heading map where the course has one. The
+ostep agent lost a build on each of its two Go-course pull requests because the
+push carried the built pages and not the translations they come from: CI ran the
+course's own builder, rebuilt those pages from unconverted sources, and the
+artifact check failed on a commit that looked complete locally. `prepush.sh`
+therefore stages `content-src` along with the rest, and names the generated
+courses in the staged diff so a push that carries a generated course's pages
+without its sources says so before CI does.
+
 The frozen install is the reason the script exists, not an incidental line in it. A stale `node_modules` regenerates other courses differently from the way CI's clean install does, so the diff it produces is not a real content change. A push carrying one fails CI's `git diff --exit-code` and takes every other course's deploy down with it. `--frozen-lockfile` makes the local dependency tree match the lockfile, so what you generate is what CI generates.
 
 ### A pull request with no CI run
@@ -131,6 +143,114 @@ and `src/lib/generated` matches what the generators produce, which is the invari
 enforces with `git diff --exit-code`. If the tree is dirty, the branch that landed last
 committed stale artifacts: regenerate and commit the result in the next pull request
 rather than leaving `main` broken for everyone else.
+
+## Adding English never changes the Arabic that was already there
+
+The English goes in front of the Arabic the heading already had; the Arabic
+stays word for word. A heading that gets too long keeps its Arabic intact and
+takes the English in front of it.
+
+**The only permitted change to the Arabic is none.** That is the whole rule, and
+it is stronger than "do not shorten" because most of the damage is not
+shortening. An audit of 1,225 converted headings found four shapes, all from the
+same habit of editing the Arabic while adding the English:
+
+1. **Dropping the structural label.** `الشريحة 4: أهلًا وسهلًا!` became
+   `Slide 4: Welcome! (أهلًا وسهلًا!)` - the Arabic lost its label entirely.
+2. **Dropping half of a two-part heading.** `نطاق المتغيّرات — بعد تقييم def`
+   became `بعد تقييم def`.
+3. **Trimming a trailing clause.** A heading lost its last four words.
+4. **Retranslating words that were already correct.** `الدوال كائنات` for
+   `الدوال كائنات`, `من المحاضرة الماضية` for `من المحاضرة السابقة`.
+
+A bilingual heading therefore legitimately repeats a structural label in both
+languages: `Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)` is
+correct, not duplication, because each reader sees the label once, in their own
+language.
+
+This is the defect that reads as success to every check we have: the English
+leads, the gate passes, and the Arabic is now a fragment or a paraphrase that
+says something other than what the page said, which is worse than the
+Arabic-first heading it replaced.
+
+### The Arabic goes in whole, chrome included
+
+This supersedes the earlier rule that Arabic structural chrome comes off the
+gloss. That rule stripped a leading label before pairing, so
+`الفصل 1: اللغة الأساسية` was published as `The Core Language (اللغة الأساسية)`.
+The reason it gave - that the pair repeats itself - does not hold: the English
+is the source's own heading, which carries no chapter label, so nothing repeats.
+What the stripping actually did was drop "Chapter 1" from the page, and a reader
+who lands mid-page loses the only place it appears. The Arabic is now written
+exactly as it was, label and all. If a pair reads awkwardly that way, awkward
+and complete beats tidy and lossy.
+
+## Build rules that constrain a bilingual heading
+
+Three build rules in `scripts/lib/translation-rules.mjs` can refuse a page
+because of its headings. They were written to catch untranslated pages, so they
+were written before headings carried English, and each one has now cost an agent
+a rebuild to discover. The rules and the course that shows each:
+
+- **Minimum Arabic-letter ratio, 50%** (`ARABIC_RATIO_MINIMUM`). The share of
+  Arabic letters against Latin ones outside code. kinney: 30 of 157 pages in the
+  react dry run flipped to "not valid Arabic" and were published in English,
+  each set off by one or two headings that are mostly a Latin product name, like
+  `### Lighthouse CI Integration (تكامل Lighthouse CI)`.
+- **Maximum run of 20 consecutive Latin words** (`LATIN_RUN_MAXIMUM`). A long
+  English heading, or an English example sentence quoted in a heading, can pass
+  the ratio and still trip this one.
+- **A heading is still English when its Arabic is under a fifth of its letters**
+  (`UNTRANSLATED_ARABIC_SHARE`, with `UNTRANSLATED_HEADING_MINIMUM_WORDS` at 4).
+  A short heading clears the 12-word prose threshold by accident, so headings
+  are judged at four words: `## Removing keys and values from a dictionary` was
+  the line that forced this rule.
+
+The fix is always a fuller Arabic side, never a shorter English one. Give the
+gloss the words a reader needs:
+
+```markdown
+### Lighthouse CI Integration (تكامل Lighthouse CI مع خط النشر)
+```
+
+A page that flips to English is a failed conversion, not a style choice, and no
+heading count shows it: the gate reads headings, the build reads ratios, and the
+two never meet. So `scripts/prepush.sh` runs the course's own validity check for
+every course the push touches, and a page that flips fails the push.
+
+**When the heading rule and a build rule collide on a page with almost no
+prose, the build rule gets the exemption.** A page that is a title and two
+sentences cannot carry a 50% Arabic ratio once its headings are bilingual, and
+its purpose is not to prove translation. The exemption belongs in the builder,
+for genuinely short structural pages, not in a shortened English that drops what
+the source says.
+
+Courses with a validity check that can flip a page: `kinney`, `mooc`,
+`tanstack-router`, `tanstack-form` (all through `validatePageTranslation`). The
+rest publish whatever the translation says, so a heading conversion there cannot
+flip a page silently, but nothing checks their Arabic either: read the pages you
+change.
+
+## Pairing a heading with its source
+
+Two ways to pair, and both fail quietly when they are not constrained.
+
+**By anchor attribute** - reading a heading's `{#id}` and looking the same id up
+in the source. It has to be scoped to the page's own chapter directory. A
+near-miss on dive-into-systems: the pass looked the anchor up across the whole
+course, and because the chapters share anchor names, the x86-64 page silently
+took IA32's headings - the first match won. It was caught on a spot check before
+committing.
+
+**By position** - pairing the n-th heading of a page with the n-th heading of
+its source. This is safe only when the page's heading count equals its source's,
+which is the check that has made the scripted passes in this repo safe so far.
+
+Whichever method is used, run it first over one page whose headings are visibly
+different from its neighbour's, and read the result. A wrong pair is the worst
+outcome this work can produce, worse than an unconverted heading, because it is
+invisible to the gate: the heading is English-first and correctly formed, and it
+says the wrong thing.
 
 ## The glossary
 

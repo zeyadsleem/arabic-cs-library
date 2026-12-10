@@ -354,7 +354,7 @@ for lr in learning_rates:
         # Train and evaluate
 ```
 
-## Troubleshooting common problems (استكشاف المشكلات الشائعة)
+## Troubleshooting common problems (استكشاف المشكلات الشائعة وإصلاحها)
 
 > **Overfitting (الإفراط في التخصيص)**
 >

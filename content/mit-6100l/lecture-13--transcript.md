@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 13: الاستثناءات والتوكيدات"
 ---
 
-# النص الكامل للمحاضرة 13: الاستثناءات والتوكيدات
+# Full transcript of lecture 13: Exceptions, Assertions (النص الكامل للمحاضرة 13: الاستثناءات والتوكيدات)
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1tniTNqJJXR2M7JRpXHVinHY3MoCnxgyp_transcript.pdf)، [المحاضرة والفيديو الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-13-exceptions-assertions/).
 

@@ -6,7 +6,7 @@ lang: ar
 title: "التفريغ الكامل للمحاضرة 10: القوائم وقابلية التغيير"
 ---
 
-# التفريغ الكامل للمحاضرة 10: القوائم وقابلية التغيير
+# Full transcript of lecture 10: Lists, Mutability (التفريغ الكامل للمحاضرة 10: القوائم وقابلية التغيير)
 
 **المصدر الأصلي:** [التفريغ الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1thJR8x0QK8HpwQ3OqOE-MVtYg_P0QZ_T_transcript.pdf)، المرتبط بـ[صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-10-lists-mutability/) و[صفحة الفيديو](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-10-version-3_1_mp4/).
 

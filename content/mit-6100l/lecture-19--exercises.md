@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 19 وحلّه: الحاوية والمكدّس"
 ---
 
-# التمرين القصير للمحاضرة 19 (Finger Exercises Lecture 19)
+# Finger Exercises Lecture 19 (التمرين القصير للمحاضرة 19)
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-19-inheritance/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex19_sol.pdf).
 
@@ -14,7 +14,7 @@ title: "تمرين المحاضرة 19 وحلّه: الحاوية والمكدّ
 
 كانت الأسئلة أدناه مستحقة يوم الأربعاء 16 نوفمبر 2022، الساعة 03:00:00 مساءً.
 
-## 1) السؤال 1 من 1
+## 1) Question 1 of 1 (السؤال 1 من 1)
 
 في هذه المسألة، ستنفّذ صنفين وفق المواصفات أدناه: صنف الحاوية `Container` وصنف المكدّس `Stack`، وهو **subclass (صنف فرعي)** من `Container`.
 
