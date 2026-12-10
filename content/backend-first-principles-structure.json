@@ -695,6 +695,40 @@
           "order": 5
         }
       ]
+    },
+    {
+      "key": "object-storage-part-2",
+      "title": "Object Storage: Everything You Need to Know, Part 2",
+      "titleAr": "تخزين الكائنات: ما تحتاج معرفته، الجزء الثاني",
+      "order": 24,
+      "sourceUrl": "https://www.youtube.com/watch?v=iWrVCxexUWY",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "معرّف الرفع: خطوتان بدل خطوة",
+          "order": 0
+        },
+        {
+          "slug": "browser-uploads",
+          "title": "رفع الملفات الكبيرة من المتصفّح",
+          "order": 1
+        },
+        {
+          "slug": "downloads-and-cdn",
+          "title": "التنزيل: من يوقّع ومن يخدم",
+          "order": 2
+        },
+        {
+          "slug": "ranges-and-streaming",
+          "title": "الأجزاء والبثّ: الملف ليس كتلة واحدة",
+          "order": 3
+        },
+        {
+          "slug": "cost-and-recap",
+          "title": "الكلفة وخلاصة الجزء الثاني",
+          "order": 4
+        }
+      ]
     }
   ]
 }
