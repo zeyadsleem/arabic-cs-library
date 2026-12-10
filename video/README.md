@@ -177,3 +177,35 @@ The media gate allows the muxed duration to drift from the planned total by one
 frame per segment, because every segment rounds to the frame grid and those
 roundings add up. Without that budget a correct twelve-scene render fails by
 construction.
+
+## Provenance: which page and which pipeline made this file
+
+A delivered mp4 is only as fresh as the page text its cards were written from
+and the pipeline code that drew and cut it. Both move, so every render records
+both in `qc.json`:
+
+    "provenance": {
+      "spec": "video/specs/sicp/5-2-the-simulator.json",
+      "spec_commit": "3c4527899...",
+      "page": "content-src/sicp/c5-computing-with-register-machines/5-2.md",
+      "page_commit": "19e30c6b0...",
+      "narration_source": "Achird reading of the narration text in this spec; ...",
+      "pipeline_commit": "3aa9c23cd...",
+      "pipeline_dirty": false
+    }
+
+The spec declares the input half (`provenance.page` and
+`provenance.narration_source`); `build.py` fills in the commit of that page at
+render time, the pipeline commit, and whether `video/pipeline` had uncommitted
+changes. `narration_source` is declared, not derived: the words come from
+outside the repo, so the spec has to say where.
+
+Ask the tree which renders are stale:
+
+    python3 video/pipeline/provenance.py /tmp/pilot/*/
+    python3 video/pipeline/provenance.py --json /tmp/pilot/5-2/
+
+It reports a render as stale when the page has a newer commit than the one
+recorded, or when anything under `video/pipeline` changed after the recorded
+pipeline commit. A render whose `qc.json` predates this block reports "no
+pipeline commit recorded" and should be treated as stale until re-rendered.

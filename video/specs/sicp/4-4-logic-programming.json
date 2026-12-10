@@ -198,5 +198,10 @@
    "narration": "نهاية الفصل الرابع. رأينا مقيّمًا يقيّم، ومقيّمًا يؤجّل، ومقيّمًا يبحث، ومقيّمًا يستنتج. كلها نفس القلب بقواعد مختلفة. في الفصل الخامس ننزل درجة: كيف ننفّذ هذا كله بآلة، بسجلات ومسارات، بلا سحر.",
    "reveal_at": "auto"
   }
- ]
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c4-metalinguistic-abstraction/4-4.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
 }

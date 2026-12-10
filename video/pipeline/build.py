@@ -27,6 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import assemble          # noqa: E402
 import captions as caps  # noqa: E402
+import provenance        # noqa: E402
 import qc                # noqa: E402
 import render            # noqa: E402
 import scenes as scene_lib  # noqa: E402
@@ -243,6 +244,7 @@ def main(argv=None):
     }
     failures = {k: v for k, v in report["gates"].items() if v}
     report["status"] = "pass" if not failures else "fail"
+    report["provenance"] = provenance.collect(spec, args.spec)
 
     report_path = os.path.join(out_dir, "qc.json")
     with open(report_path, "w", encoding="utf-8") as fh:
@@ -259,6 +261,11 @@ def main(argv=None):
               f"(not a failure; look at the frames)")
     if report["skipped"]:
         print("  skipped:", ", ".join(report["skipped"]))
+    prov = report["provenance"]
+    print(f"  provenance: page {prov['page'] or '(none declared)'} @ "
+          f"{prov['page_commit'][:11] or 'untracked'}, pipeline "
+          f"{prov['pipeline_commit'][:11] or 'unknown'}"
+          f"{' (dirty)' if prov['pipeline_dirty'] else ''}")
     return 0 if (not failures or args.allow_fail) else 1
 
 

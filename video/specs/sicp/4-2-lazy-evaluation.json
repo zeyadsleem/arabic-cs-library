@@ -199,5 +199,10 @@
    "narration": "خلاصة القسم. غيّرنا سطرًا واحدًا في المقيّم، فحصلنا على لغة أخرى: معطيات لا تُقيّم، وبنى قد تكون لانهائية. المقيّم ليس وصفًا ثابتًا للغة، بل مختبر: كل قاعدة فيه قرار تصميم، ولكل قرار ثمن ومكسب.",
    "reveal_at": "auto"
   }
- ]
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c4-metalinguistic-abstraction/4-2.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
 }

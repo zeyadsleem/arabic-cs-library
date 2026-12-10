@@ -201,5 +201,10 @@
    "narration": "الخلاصة: حين تصبح الرموز بيانات، يستطيع البرنامج أن يقرأ تعبيرًا ويشتقّه ويحلّله، لا أن يحسب عددًا فقط. وهذا ما يفتح الباب لكل ما يأتي: التفاضل، والمجموعات، والترميز، ثم المفسّر نفسه في الفصل الرابع.",
    "reveal_at": "auto"
   }
- ]
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c2-building-abstractions-with-data/2-3.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
 }
