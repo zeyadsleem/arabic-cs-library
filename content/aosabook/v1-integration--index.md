@@ -6,7 +6,7 @@ source: https://aosabook.org/en/v1/integration.html
 
 معمارية تطبيقات المصادر المفتوحة (المجلد الأول)التكامل المستمر
 
-# The Architecture of Open Source Applications (Volume 1) Continuous Integration (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) التكامل المستمر)
+# The Architecture of Open Source Applications (Volume 1) Continuous Integration (معمارية تطبيقات المصادر المفتوحة، المجلد الأول: التكامل المستمر)
 
 C. Titus Brown وRosangela Canino-Koning
 

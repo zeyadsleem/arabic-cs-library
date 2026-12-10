@@ -6,7 +6,7 @@ source: https://aosabook.org/en/v1/graphite.html
 
 معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Graphite
 
-# The Architecture of Open Source Applications (Volume 1) Graphite (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Graphite)
+# The Architecture of Open Source Applications (Volume 1) Graphite (معمارية تطبيقات المصادر المفتوحة، المجلد الأول: Graphite)
 
 Chris Davis
 
