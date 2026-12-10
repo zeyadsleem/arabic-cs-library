@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/null/index
 ---
 
-لا تُدرج قاعدة بيانات Oracle الصفوف في الفهرس إذا كانت جميع الأعمدة المفهرسة `NULL`. ويعني ذلك أن كل فهرس هو [فهرس جزئي](/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index) — أشبه بوجود جملة `where`:
+لا تُدرج قاعدة بيانات Oracle الصفوف في الفهرس إذا كانت جميع الأعمدة المفهرسة `NULL`. ويعني ذلك أن كل فهرس هو [**partial index (فهرس جزئي)**](/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index) — أشبه بوجود جملة `where`:
 
 ```sql
 CREATE INDEX idx
@@ -32,7 +32,7 @@ SELECT first_name, last_name
  WHERE date_of_birth IS NULL
 ```
 
-ومع ذلك، يُدرَج السجل في فهرس مُدمج إذا كان عمود واحد على الأقل غير `NULL`:
+ومع ذلك، يُدرَج السجل في **concatenated index (فهرس مُدمج)** إذا كان عمود واحد على الأقل غير `NULL`:
 
 ```sql
 CREATE INDEX demo_null
@@ -48,7 +48,7 @@ SELECT first_name, last_name
    AND date_of_birth IS NULL
 ```
 
-لاحظ أن الفهرس يغطي جملة `where` بأكملها؛ فجميع المرشّحات تُستخدم كمُسندات وصول أثناء `INDEX RANGE SCAN`.
+لاحظ أن الفهرس يغطي جملة `where` بأكملها؛ فجميع المرشّحات تُستخدم كـ**access predicates (مُسندات وصول)** أثناء `INDEX RANGE SCAN`.
 
 #### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
@@ -66,7 +66,7 @@ DROP   INDEX emp_dob
 CREATE INDEX emp_dob ON employees (date_of_birth, 'X')
 ```
 
-من الناحية التقنية، هذا الفهرس [فهرس قائم على الدوال](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index). ويدحض هذا المثال أيضاً الخرافة القائلة إن قاعدة بيانات Oracle لا تستطيع فهرسة `NULL`.
+من الناحية التقنية، هذا الفهرس [**function-based index (فهرس قائم على الدوال)**](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index). ويدحض هذا المثال أيضاً الخرافة القائلة إن قاعدة بيانات Oracle لا تستطيع فهرسة `NULL`.
 
 #### Tip (نصيحة)
 

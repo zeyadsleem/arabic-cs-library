@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/obfuscation/concatenation
 ---
 
-يتناول هذا القسم تعتيماً شائعاً يؤثر في [الفهارس المُسلسلة](/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index).
+يتناول هذا القسم تعتيماً شائعاً يؤثر في [**concatenated indexes (الفهارس المُسلسلة)**](/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index).
 
 المثال الأول يتعلق مرة أخرى بأنواع [التاريخ والوقت](/book/use-the-index-luke/sql-where-clause-obfuscation-dates/index) لكن في الاتجاه المعاكس. فاستعلام MySQL التالي يدمج عمودي تاريخ ووقت لتطبيق مرشّح نطاق عليهما معاً.
 
@@ -15,7 +15,7 @@ SELECT ...
      > DATE_ADD(now(), INTERVAL -1 DAY)
 ```
 
-إنه يختار جميع السجلات من آخر 24 ساعة. ولا يستطيع الاستعلام استخدام فهرس مُسلسل على (`DATE_COLUMN`، `TIME_COLUMN`) استخداماً سليماً لأن البحث لا يجري على الأعمدة المفهرسة بل على بيانات مشتقة.
+إنه يختار جميع السجلات من آخر 24 ساعة. ولا يستطيع الاستعلام استخدام فهرس مُسلسل على (`DATE_COLUMN`، `TIME_COLUMN`) استخداماً سليماً لأن البحث لا يجري على الأعمدة المفهرسة بل على **derived data (بيانات مشتقة)**.
 
 #### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
@@ -34,7 +34,7 @@ SELECT ...
 
 والخيار التالي هو [فهرس قائم على دالة](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index) إذا كانت قاعدة البيانات تدعمه—رغم أن له كل العيوب [التي نوقشت سابقاً](/book/use-the-index-luke/sql-where-clause-obfuscation-dates/index). وعند استخدام MySQL، لا تكون الفهارس القائمة على الدوال خياراً على أي حال.
 
-لا يزال ممكناً كتابة الاستعلام بحيث تستطيع قاعدة البيانات استخدام فهرس مُسلسل على `DATE_COLUMN` و`TIME_COLUMN` مع [مُسند وصول](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index)—جزئياً على الأقل. ولذلك نضيف شرطاً إضافياً على `DATE_COLUMN`.
+لا يزال ممكناً كتابة الاستعلام بحيث تستطيع قاعدة البيانات استخدام فهرس مُسلسل على `DATE_COLUMN` و`TIME_COLUMN` مع [**access predicate (مُسند وصول)**](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index)—جزئياً على الأقل. ولذلك نضيف شرطاً إضافياً على `DATE_COLUMN`.
 
 ```
  WHERE ADDTIME(date_column, time_column)
@@ -49,7 +49,7 @@ SELECT ...
 
 استخدم شرطاً زائداً على العمود الأكثر أهمية عندما يجمع شرط نطاق بين عدة أعمدة.
 
-وبالنسبة لـPostgreSQL، يُفضَّل استخدام [صيغة قيم الصف](/book/use-the-index-luke/sql-partial-results-fetch-next-page/index).
+وبالنسبة لـPostgreSQL، يُفضَّل استخدام [**row values syntax (صيغة قيم الصف)**](/book/use-the-index-luke/sql-partial-results-fetch-next-page/index).
 
 يمكنك أيضاً استخدام هذه التقنية عند تخزين التاريخ والوقت في أعمدة نصية، لكن عليك استخدام تنسيقات تاريخ ووقت تعطي ترتيباً زمنياً عند الفرز معجمياً—مثل ما تقترحه [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) (`YYYY-MM-DD HH:MM:SS`). ويستخدم المثال التالي دالة `TO_CHAR` في قاعدة بيانات Oracle لهذا الغرض:
 
@@ -75,7 +75,7 @@ SELECT last_name, first_name, employee_id
 
 بافتراض وجود فهرس على `SUBSIDIARY_ID` وآخر على `LAST_NAME`، أيهما أفضل لهذا الاستعلام؟
 
-دون معرفة موضع المحرف البديل في مصطلح البحث، يستحيل تقديم جواب دقيق. ولا يملك المُحسِّن (optimizer) خياراً آخر سوى «التخمين». وإذا *كنت تعرف* أن هناك دائماً محرفاً بديلاً بادئاً، يمكنك تعتيم شرط `LIKE` عن قصد بحيث لا يستطيع المُحسِّن بعد ذلك اعتبار الفهرس على `LAST_NAME`.
+دون معرفة موضع المحرف البديل في مصطلح البحث، يستحيل تقديم جواب دقيق. ولا يملك **optimizer (المُحسِّن)** خياراً آخر سوى «التخمين». وإذا *كنت تعرف* أن هناك دائماً محرفاً بديلاً بادئاً، يمكنك تعتيم شرط `LIKE` عن قصد بحيث لا يستطيع المُحسِّن بعد ذلك اعتبار الفهرس على `LAST_NAME`.
 
 ```sql
 SELECT last_name, first_name, employee_id
