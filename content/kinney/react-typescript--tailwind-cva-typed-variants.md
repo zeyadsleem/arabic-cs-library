@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/react-typescript/tailwind-cva-typed-var
 
 اقترن Tailwind بـ `class-variance-authority` (CVA) لإنشاء واجهات متغيّرات (variants) قابلة للاكتشاف وآمنة الأنواع — لا مزيد من «حساء» الأصناف stringly-typed.
 
-## النمط الأساسي
+## The basic pattern (النمط الأساسي)
 
 ```typescript
 import { cva, type VariantProps } from 'class-variance-authority';
@@ -32,7 +32,7 @@ export function Button({
 }
 ```
 
-## Slots والتعدّد (Polymorphism)
+## Slots and polymorphism (التعدّد)
 
 استخدم CVA لكل slot وprop `as` متعدّد الأشكال (polymorphic) مع generics مقيدة للحفاظ على refs والخصائص مكتوبة.
 
@@ -61,7 +61,7 @@ const Card = forwardRef(
 );
 ```
 
-## المتغيّرات المركّبة (Compound Variants) والصرامة
+## Compound variants and strictness (المتغيّرات المركّبة)
 
 عرّف حالات متبادلة الاستبعاد أو مجمّعة مع أمان at compile-time.
 
@@ -76,7 +76,7 @@ const badge = cva('inline-flex items-center rounded px-2 py-0.5 text-xs', {
 });
 ```
 
-## نمط Slots للأصناف
+## The slots pattern (نمط الأصناف)
 
 استخدم record من CVAs لمكوّنات متعدّدة الأجزاء (مثل `input`، `label`، `helper`).
 

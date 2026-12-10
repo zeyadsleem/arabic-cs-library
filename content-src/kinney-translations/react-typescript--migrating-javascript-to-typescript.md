@@ -6,7 +6,7 @@ title: "ترحيل تطبيق React من JavaScript إلى TypeScript"
 
 الفكرة الأساسية هنا أن TypeScript صُمِّم لهذا السيناريو بالضبط. لا تحتاج إلى تحويل كل شيء دفعة واحدة، ولا تحتاج قطعًا إلى إيقاف تطوير الميزات أثناء ذلك.
 
-## لماذا الترحيل إلى TypeScript؟
+## Why migrate at all (لماذا الترحيل)
 
 قبل الغوص في الكيف، لنجمل تغطية السبب. يوفّر TypeScript مزايا عدّة تتزايد قيمتها كلما نما حجم شيفرتك:
 
@@ -20,11 +20,11 @@ title: "ترحيل تطبيق React من JavaScript إلى TypeScript"
 >
 > تزايد تبنّي TypeScript في شيفرات React تزايدًا كبيرًا. تُصدر أهم مكتبات React اليوم مع تعريفات TypeScript، فأصبح النظام البيئي أكثر ودًّا إلى TypeScript بمراحل مما كان قبل سنوات قليلة.
 
-## استراتيجية الترحيل المتدرّج
+## A gradual migration strategy (الترحيل المتدرّج)
 
 سر الترحيل الموفَّق هو أن تُخذه خطوةً خطوة. هذا هو النهج المُجرَّب:
 
-### المرحلة 1: تهيئة البنية التحتية لـ TypeScript
+### Phase 1: set up the basics (المرحلة الأولى)
 
 لنثبّت TypeScript ونضبطه أولًا دون تغيير أي شيفرة قائمة:
 
@@ -69,7 +69,7 @@ npm install --save-dev ts-loader
 - `strict: false` يعطّل التحقق النوعي الصارم في البداية
 - `skipLibCheck: true` يتجاهل أخطاء الأنواع في node_modules
 
-### المرحلة 2: البدء في تحويل الملفات
+### Phase 2: start converting files (المرحلة الثانية)
 
 ابدأ بالمكوّنات الطرفية — أي ما لا يستورد مكوّنات محلية أخرى. وهي عادة دوال مساعِدة وثوابت ومكوّنات عرض بسيطة.
 
@@ -137,7 +137,7 @@ export default Button;
 >
 > ابدأ بالمكوّنات ذات الخصائص الواضحة البسيطة. أمّا المكوّنات المركّبة ذات الحالات الحدّية العديدة فيمكنها الانتظار حتى تتأقلم مع الأنماط أكثر.
 
-### المرحلة 3: زيادة الصرامة تدريجيًا
+### Phase 3: raise strictness (المرحلة الثالثة)
 
 مع تحويل المزيد من الملفات يمكنك شدّ تهيئة TypeScript تدريجيًا. أضف خيارات المُصرِّف هذه واحدًا تِلو الآخر:
 
@@ -156,9 +156,9 @@ export default Button;
 
 فعّل خيارًا واحدًا، وأصلح الأخطاء التي يكشفها، ثم انتقل إلى الذي يليه. يقيك هذا المنهج التدريجي من الغرق في مئات أخطاء الأنواع دفعة واحدة.
 
-## أنماط الترحيل الشائعة
+## Common migration patterns (أنماط الترحيل)
 
-### تنويع الخصائص مع التفكيك (destructuring)
+### Props with destructuring (التفكيك)
 
 من أصعب جوانب ترحيل مكوّنات React التعامل السليم مع الخصائص. هذه أكثر الأنماط شيوعًا:
 
@@ -194,7 +194,7 @@ interface UserCardProps {
 }
 ```
 
-### التعامل مع معالجات الأحداث
+### Event handlers (معالجات الأحداث)
 
 تحمل معالجات أحداث React أنواعًا محددة يستحق تعلّمها:
 
@@ -223,7 +223,7 @@ const Form: React.FC<FormProps> = ({ onSubmit }) => {
 };
 ```
 
-### ترحيل إدارة الحالة
+### State management (إدارة الحالة)
 
 تحويل استدعاءات useState يسير عادة:
 
@@ -273,7 +273,7 @@ const reducer = (state: State, action: Action): State => {
 };
 ```
 
-### بيانات API والمكتبات الخارجية
+### API data and libraries (بيانات API)
 
 عند التعامل مع استجابات API، أنشئ واجهات للبيانات التي تتوقعها:
 
@@ -312,11 +312,11 @@ const useUsers = () => {
 >
 > لا تثق ببيانات API دون تحقّق. خُذ في الحسبان استخدام مكتبة تحقّق وقت التشغيل مثل [Zod](https://github.com/colinhacks/zod) لتضمن أن استجابات API تطابق أنواع TypeScript عندك.
 
-## التعامل مع مكتبات الأطراف الثالثة
+## Third-party libraries (الأطراف الثالثة)
 
 ليست كل المكتبات مصحوبة بتعريفات TypeScript. هكذا تتعامل مع الحالات المختلفة:
 
-### المكتبات ذات حزم @types
+### Libraries with @types (حزم الأنواع)
 
 الكثير من المكتبات الشائعة لها أنواع تصونها أوساطة المطورين:
 
@@ -324,7 +324,7 @@ const useUsers = () => {
 npm install --save-dev @types/lodash @types/uuid @types/classnames
 ```
 
-### المكتبات بلا أنواع
+### Libraries without types (بلا أنواع)
 
 أما المكتبات بلا أنواع فيمكنك إنشاء ملفات إعلانات (declaration files) لها:
 
@@ -351,7 +351,7 @@ declare module 'react-some-library' {
 }
 ```
 
-## الاختبار أثناء الترحيل
+## Testing during migration (الاختبار)
 
 من المفروض أن تستمر اختباراتك القائمة في العمل، لكنك قد ترغب في إضافة بعض أنماط الاختبار الخاصة بـ TypeScript:
 
@@ -384,9 +384,9 @@ const renderUserCard = (props: Partial<UserCardProps> = {}) => {
 };
 ```
 
-## فخاخ الترحيل وكيف تتجنبها
+## Migration traps (فخاخ الترحيل)
 
-### لا تحوّل كل شيء في وقت واحد
+### Do not convert everything at once (لا تحوّل كل شيء)
 
 ```typescript
 // ❌ Bad: Trying to perfectly type everything immediately
@@ -408,7 +408,7 @@ interface SuperComplexProps {
 }
 ```
 
-### تجنب any، لكن لا تخفه أثناء الترحيل
+### Avoid any (تجنب any ولا تخفه)
 
 ```typescript
 // ✅ Acceptable during migration
@@ -424,7 +424,7 @@ interface LegacyComponentProps {
 }
 ```
 
-### التعامل مع ترحيل defaultProps
+### Migrating defaultProps (ترحيل defaultProps)
 
 إن كنت تستخدم مكوّنات صنف (class components) مع defaultProps، فسيحتاج الترحيل بعض العناية:
 
@@ -457,9 +457,9 @@ const MyComponent: React.FC<MyComponentProps> = ({
 };
 ```
 
-## استراتيجيات وأنماط الترحيل
+## Strategies and patterns (استراتيجيات الترحيل)
 
-### عقلية الترحيل
+### The migration mindset (عقلية الترحيل)
 
 قبل أن نتعمّق أكثر، افهم هذا: **الترحيل ليست غايتُه الكمال**، بل التقدم. فكل ملف تحوّله يجعل شيفرتك أيسر صيانة، حتى لو لم تلمس البقية.
 
@@ -474,7 +474,7 @@ export function processUser(user: any): string {
 }
 ```
 
-### ابدأ بملفات الإعلانات النوعية
+### Start with declaration files (ملفات الإعلانات)
 
 أنشئ ملفات `.d.ts` للوحدات القائمة لديك قبل تحويلها. فيوفر لك ذلك منافع أمان الأنواع حتى قبل بدء الترحيل:
 
@@ -500,7 +500,7 @@ export declare function fetchUsers(): Promise<User[]>;
 export declare function createPost(data: Omit<Post, 'id' | 'createdAt'>): Promise<Post>;
 ```
 
-### استراتيجية باب الهروب `any`
+### The any escape hatch (باب الهروب)
 
 استخدم `any` بحكمة أثناء الترحيل:
 
@@ -518,7 +518,7 @@ interface UserListProps {
 }
 ```
 
-### صرامة ملفًا ملفًا
+### Strictness file by file (ملفًا ملفًا)
 
 استخدم توجيهات التعليقات للتحكم في مستوى الملف:
 
@@ -549,13 +549,13 @@ formatUser('Alice', '30'); // Error: Argument of type 'string' is not assignable
 const userData = api.getUserData(); // @ts-ignore - Will fix this later
 ```
 
-## أدوات تعينك في الترحيل
+## Tools that help (أدوات مساعدة)
 
-### مساعد الترحيل في TypeScript
+### The TS migration helper (مساعد الترحيل)
 
 يقدم VS Code دعمًا ممتازًا لـ TypeScript مع إصلاحات سريعة نافعة. ابحث عن أيقونة المصباح حين تقع أمام أخطاء أنواع — غالبًا ما يقترح الإصلاح تلقائيًا.
 
-### قواعد ESLint لـ TypeScript
+### ESLint rules (قواعد ESLint)
 
 أضف قواعد ESLint هذه لالتقاط المشاكل الشائعة أثناء الترحيل:
 
@@ -581,7 +581,7 @@ const userData = api.getUserData(); // @ts-ignore - Will fix this later
 }
 ```
 
-### الاستيرادات النوعية فقط
+### Type-only imports (الاستيرادات النوعية)
 
 استخدم الاستيراد النوعي (type-only imports) حين تستورد لأجل الإسناد النوعي وحده:
 
@@ -595,7 +595,7 @@ const UserProfile = ({ userId }: { userId: string }) => {
 };
 ```
 
-### سكربتات الترحيل
+### Migration scripts (سكربتات الترحيل)
 
 أنشئ سكربتات مساعدة تؤتمت مهام الترحيل الشائعة:
 
@@ -627,9 +627,9 @@ echo "2. Type event handlers"
 echo "3. Update imports in other files"
 ```
 
-## استراتيجية الترحيل للفريق
+## Team migration strategy (استراتيجية الفريق)
 
-### إرشادات مراجعة الشيفرة
+### Code review guidance (مراجعة الشيفرة)
 
 أنشئ قالب PR لأعمال الترحيل:
 
@@ -650,7 +650,7 @@ echo "3. Update imports in other files"
 - API endpoints typed: `___` / `___`
 ```
 
-### تتبّع تقدّمك
+### Tracking progress (تتبّع التقدّم)
 
 راقب ترحيلك بمقاييس بسيطة:
 
@@ -686,7 +686,7 @@ Total files: ${total}
 Progress: ${Math.round((tsFiles / total) * 100)}%`);
 ```
 
-## أهم الخلاصات
+## Key takeaways (أهم الخلاصات)
 
 الترحيل الناجح لـ TypeScript قائم على **التقدم لا الكمال**:
 

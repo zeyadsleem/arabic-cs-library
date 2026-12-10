@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/react-typescript/typescript-conditional
 
 إذا كان نظام أنواع TypeScript لغة برمجة، فإن الأنواع الشرطية والمنسوخة هي تدفق التحكم (control flow) والحلقات (loops) فيها. تتيح لك تحويل الأنواع، وإنشاء أنواع جديدة بناءً على موجودة، وبناء منطق على مستوى الأنواع (type-level) متطور بشكل لا يصدق. هذه الأدوات التي تجعل مكتبات مثل React Hook Form وtRPC ممكنة. لنتقنها.
 
-## الأنواع الشرطية (Conditional Types): `If-Then-Else` للأنواع
+## Conditional types (الأنواع الشرطية)
 
 الأنواع الشرطية تتبع النمط `T extends U ? X : Y`:
 
@@ -25,7 +25,7 @@ type Num = Flatten<number[]>; // number
 type Mixed = Flatten<(string | number)[]>; // string | number
 ```
 
-## الكلمة المفتاحية `infer`
+## The `infer` keyword (الكلمة المفتاحية)
 
 `infer` تتيح لك استخراج الأنواع من أنواع أخرى:
 
@@ -52,7 +52,7 @@ type StringElement = ElementType<string[]>; // string
 type NumberElement = ElementType<number[]>; // number
 ```
 
-## استخراج خصائص مكوّن React
+## Extracting component props (استخراج الخصائص)
 
 ```typescript
 // Extract props type from a component
@@ -76,7 +76,7 @@ type DivProps = PropsOf<'div'>;  // React.HTMLAttributes<HTMLDivElement>
 type CustomProps = PropsOf<typeof Button>;  // Button's props
 ```
 
-## الأنواع المنسوخة (Mapped Types): تحويل أنواع الكائنات
+## Mapped types (الأنواع المنسوخة)
 
 الأنواع المنسوخة تتيح لك إنشاء أنواع جديدة بتحويل خصائص أنواع موجودة:
 
@@ -108,7 +108,7 @@ type Required<T> = {
 };
 ```
 
-## إعادة تسمية المفاتيح (Key Remapping) مع قوالب النصوص (Template Literals)
+## Key remapping with template literals (إعادة التسمية)
 
 ```typescript
 // Getters and setters
@@ -141,7 +141,7 @@ type StateSetters = Setters<State>;
 // }
 ```
 
-## تصفية الخصائص (Filtering Properties)
+## Filtering properties (تصفية الخصائص)
 
 ```typescript
 // Pick only string properties
@@ -176,7 +176,7 @@ type ServiceMethods = Methods<Service>;
 // { get(): Promise<any>; post(data: any): Promise<any>; }
 ```
 
-## الأنواع الشرطية مع الأنواع المنسوخة
+## Conditional mapped types (مع الأنواع المنسوخة)
 
 ```typescript
 // Make specific properties optional
@@ -220,7 +220,7 @@ type PartialConfig = DeepPartial<Config>;
 // Everything is optional, including nested properties
 ```
 
-## أنواع نماذج React (Forms)
+## React form types (أنواع النماذج)
 
 ```typescript
 // Form field state
@@ -261,7 +261,7 @@ type LoginHandlers = FormHandlers<LoginModel>;
 // }
 ```
 
-## أنواع شرطية متقدمة (Advanced Conditional Types)
+## Advanced conditional types (أنواع متقدمة)
 
 ```typescript
 // Distribute over unions
@@ -293,7 +293,7 @@ type GreetParams = Parameters<typeof greet>;
 // [name: string] | [first: string, last: string]
 ```
 
-## الأنواع الشرطية التكرارية (Recursive Conditional Types)
+## Recursive conditional types (التكرارية)
 
 ```typescript
 // Deeply nested promise unwrapping
@@ -332,7 +332,7 @@ type PersonPaths = Path<Person>;
 // "address.country" | "address.country.code" | "address.country.name"
 ```
 
-## قالب (Template) لأنواع استجابة API
+## A template for API responses (قالب الاستجابة)
 
 ```typescript
 // API response wrapper
@@ -359,7 +359,7 @@ type AsyncUserService = AsyncApi<UserService>;
 // }
 ```
 
-## معالجة خصائص مكوّن React
+## Working with component props (معالجة الخصائص)
 
 ```typescript
 // Remove event handlers
@@ -388,7 +388,7 @@ type FlexibleButton = OptionalEvents<ButtonProps>;
 // { label: string; disabled: boolean; onClick?: () => void; onHover?: () => void; }
 ```
 
-## الوصول الآمن (Type-Safe) إلى مسارات الكائنات
+## Type-safe object paths (الوصول الآمن)
 
 ```typescript
 // Get type at path
@@ -428,7 +428,7 @@ function get<T, P extends Path<T>>(obj: T, path: P): GetPath<T, P> {
 }
 ```
 
-## الأنواع المُعلَّمة (Branded) مع الشرطية
+## Branded types with conditionals (الأنواع المُعلَّمة)
 
 ```typescript
 // Create branded types
@@ -452,7 +452,7 @@ if (isValidEmail(email)) {
 }
 ```
 
-## تحويلات أنواع مكوّن React
+## Component type transforms (تحويلات الأنواع)
 
 ```typescript
 // HOC type transformation
@@ -480,7 +480,7 @@ type ThemedComponent<C> =
   C extends React.ComponentType<infer P> ? React.ComponentType<InjectProps<P, ThemeProps>> : never;
 ```
 
-## تركيب أنواع الأدوات (Utility Type Combinations)
+## Combining utility types (تركيب الأنواع)
 
 ```typescript
 // Mutable (remove readonly)
@@ -520,7 +520,7 @@ const id2: Identifier = { id: 123 }; // ✅
 // const id3: Identifier = { name: 'Alice', id: 123 };  // ❌ Error
 ```
 
-## مثال واقعي: عميل API آمن الأنواع
+## A real typed API client (مثال واقعي: عميل API)
 
 ```typescript
 // API definition
@@ -560,9 +560,9 @@ type APIClient = {
 // client['/users/:id'].delete()
 ```
 
-## نصائح الأداء (Performance)
+## Performance tips (نصائح الأداء)
 
-### تجنّب التكرار (Recursion) العميق
+### Avoid deep recursion (التكرار العميق)
 
 ```typescript
 // ❌ Can hit recursion limit
@@ -578,7 +578,7 @@ type Keys<T, Depth extends number = 5> = [Depth] extends [0]
 type Prev = [never, 0, 1, 2, 3, 4];
 ```
 
-### استخدم aliases للأنواع المعقدة
+### Use aliases for complex types (الأسماء المستعارة)
 
 ```typescript
 // ✅ Good: Break down complex types
@@ -593,9 +593,9 @@ type FunctionKeys<T> = {
 }[keyof T];
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best practices (أفضل الممارسات) {#best-practices}
 
-### ابدأ ببساطة
+### Start simple (ابدأ ببساطة)
 
 ```typescript
 // Build up complexity gradually
@@ -604,7 +604,7 @@ type Medium<T> = T extends `${infer Prefix}_${infer Suffix}` ? [Prefix, Suffix] 
 type Complex<T> = T extends Record<infer K, infer V> ? /* ... */ : never;
 ```
 
-### وثّق الأنواع المعقدة
+### Document complex types (وثّق الأنواع)
 
 ```typescript
 /**
@@ -618,7 +618,7 @@ type DeepPartial<T> = {
 };
 ```
 
-### اختبر أنواعك
+### Test your types (اختبر الأنواع)
 
 ```typescript
 // Use type assertions to test
@@ -628,7 +628,7 @@ type Test1 = Assert<IsString<string> extends true ? true : false>; // ✅
 type Test2 = Assert<IsString<number> extends false ? true : false>; // ✅
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 الأنواع الشرطية والمنسوخة هي أدوات Power في TypeScript:
 

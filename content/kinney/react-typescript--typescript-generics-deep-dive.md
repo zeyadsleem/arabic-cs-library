@@ -8,11 +8,11 @@ source: "https://stevekinney.com/courses/react-typescript/typescript-generics-de
 
 فكّر في الأنواع العامة كقوالب أو مخططات. فكما يمكن لقالب البسكويت أن يصنع بسكويتًا من أي نوع من العجين مع الحفاظ على الشكل نفسه، تتيح لك الأنواع العامة كتابة أنماط شيفرة تعمل مع أي نوع مع الحفاظ على أمان الأنواع.
 
-## فهم الأنواع العامة: النموذج الذهني
+## Understanding generics (النموذج الذهني)
 
 قبل الغوص في الصياغة، دعنا نبني النموذج الذهني الصحيح للتفكير في الأنواع العامة.
 
-### المشكلة التي تحلها الأنواع العامة
+### The problem they solve (المشكلة)
 
 ```typescript
 // Without generics, we duplicate code for different types
@@ -44,7 +44,7 @@ const firstString = getFirst(['a', 'b', 'c']); // string | undefined
 const firstUser = getFirst([{ name: 'Alice' }]); // { name: string } | undefined
 ```
 
-### معاملات النوع تشبه معاملات الدالة
+### Type params are like function params (المقارنة)
 
 ```typescript
 // Regular function with value parameters
@@ -72,11 +72,11 @@ const numbers = createArray(3, 42); // number[]
 const defaultStrings = createArray(3, 'hello'); // string[] (uses default)
 ```
 
-## الدوال العامة
+## Generic functions (الدوال العامة)
 
 دعنا نستكشف أنماطًا مختلفة للدوال العامة.
 
-### الدوال العامة الأساسية
+### Basic generic functions (الأساسية)
 
 ```typescript
 // Simple generic function
@@ -103,7 +103,7 @@ const processList: <T>(items: T[]) => T[] = (items) => {
 };
 ```
 
-### قيود معاملات النوع
+### Type parameter constraints (القيود)
 
 ```typescript
 // Unconstrained generics accept any type
@@ -147,7 +147,7 @@ const age = getProperty(person, 'age'); // number
 const invalid = getProperty(person, 'height'); // ❌ Error: 'height' doesn't exist
 ```
 
-### استنتاج الأنواع العامة
+### Generic inference (الاستنتاج)
 
 ```typescript
 // TypeScript infers type parameters when possible
@@ -179,11 +179,11 @@ function partialInfer<T, U = string>(t: T, u: U): [T, U] {
 }
 ```
 
-## الواجهات والأنواع العامة
+## Generic interfaces and types (الواجهات)
 
 تعمل الأنواع العامة مع الواجهات والأسماء المستعارة للأنواع أيضًا.
 
-### الواجهات العامة
+### Generic interfaces (الواجهات العامة)
 
 ```typescript
 // Generic interface
@@ -229,7 +229,7 @@ interface SortedList<T extends Comparable<T>> {
 }
 ```
 
-### الأسماء المستعارة للأنواع العامة
+### Generic type aliases (الأسماء المستعارة)
 
 ```typescript
 // Generic type alias
@@ -260,11 +260,11 @@ type Mapper<T, U> = (value: T) => U;
 type Reducer<T, U> = (acc: U, value: T) => U;
 ```
 
-## الأصناف العامة
+## Generic classes (الأصناف العامة)
 
 يمكن أن تكون الأصناف عامة أيضًا، فتوفّر حاويات وهياكل بيانات آمنة نوعيًا.
 
-### الأصناف العامة الأساسية
+### Basic generic classes (الأصناف الأساسية)
 
 ```typescript
 // Generic class
@@ -304,7 +304,7 @@ const pair = new Pair('hello', 42);
 const swapped = pair.swap(); // Pair<number, string>
 ```
 
-### وراثة الأصناف العامة
+### Inheriting generic classes (الوراثة)
 
 ```typescript
 // Base generic class
@@ -341,7 +341,7 @@ class SearchableCollection<T> extends Collection<T> {
 }
 ```
 
-### الأعضاء الساكنة في الأصناف العامة
+### Static members (الأعضاء الساكنة)
 
 ```typescript
 class GenericClass<T> {
@@ -377,11 +377,11 @@ class Factory<T> {
 const factory = Factory.create('hello'); // Factory<string>
 ```
 
-## أنماط الأنواع العامة المتقدمة
+## Advanced generic patterns (أنماط متقدمة)
 
 دعنا نستكشف أنماطًا أكثر تطورًا للأنواع العامة.
 
-### الأنواع الشرطية مع الأنواع العامة
+### Conditional types with generics (الأنواع الشرطية)
 
 ```typescript
 // Basic conditional type
@@ -415,7 +415,7 @@ type T2 = TypeName<() => void>; // "function"
 type T3 = TypeName<string[]>; // "object"
 ```
 
-### الأنواع المعيَّنة مع الأنواع العامة
+### Mapped types with generics (الأنواع المعيَّنة)
 
 ```typescript
 // Make all properties optional
@@ -460,7 +460,7 @@ type DeepReadonly<T> = {
 };
 ```
 
-### قيود الأنواع العامة مع الأنواع الشرطية
+### Constraints with conditionals (القيود)
 
 ```typescript
 // Constrain based on type structure
@@ -488,11 +488,11 @@ type DeepUnwrapPromise<T> = T extends Promise<infer U> ? DeepUnwrapPromise<U> : 
 type Nested = DeepUnwrapPromise<Promise<Promise<string>>>; // string
 ```
 
-## التباين في الأنواع العامة
+## Variance in generics (التباين)
 
 فهم التباين أمر بالغ الأهمية للاستخدام المتقدم للأنواع العامة.
 
-### التباين المشترك والتباين المضاد
+### Covariance and contravariance (التباين المشترك)
 
 ```typescript
 // Covariance (outputs) - preserves subtype relationship
@@ -540,7 +540,7 @@ const animalProcessor: Processor<Animal> = {
 const dogProcessor: Processor<Dog> = animalProcessor; // ❌ Error
 ```
 
-### التباين الثنائي في معاملات الدوال
+### Bivariance in function params (التباين الثنائي)
 
 ```typescript
 // TypeScript is bivariant with method parameters by default
@@ -568,9 +568,9 @@ const reverseHandler: EventHandler<MouseEvent> = clickHandler; // Also OK
 // Use strictFunctionTypes for safer variance
 ```
 
-## أفضل ممارسات الأنواع العامة
+## Generic best practices (أفضل الممارسات)
 
-### استخدم أسماء وصفية لمعاملات النوع
+### Use descriptive type names (أسماء وصفية)
 
 ```typescript
 // ❌ Poor naming
@@ -591,7 +591,7 @@ function convert<TInput, TOutput>(input: TInput, converter: (value: TInput) => T
 // P - Property
 ```
 
-### ابدأ ببساطة، وأضف القيود عند الحاجة
+### Start simple, add constraints (ابدأ ببساطة)
 
 ```typescript
 // Start with unconstrained generic
@@ -621,7 +621,7 @@ function processRecord<T extends Identifiable & Timestamped>(record: T): T {
 }
 ```
 
-### تجنّب الإفراط في التعميم
+### Avoid over-generalizing (الإفراط في التعميم)
 
 ```typescript
 // ❌ Too generic - hard to understand
@@ -641,9 +641,9 @@ function addNumbers(a: number, b: number): number {
 }
 ```
 
-## أنماط الأنواع العامة في العالم الحقيقي
+## Real-world generic patterns (أنماط واقعية)
 
-### نمط المستودع
+### The repository pattern (نمط المستودع)
 
 ```typescript
 interface Entity {
@@ -693,7 +693,7 @@ class UserRepository extends Repository<User> {
 }
 ```
 
-### نمط باثّ الأحداث
+### The event emitter pattern (باثّ الأحداث)
 
 ```typescript
 type EventMap = Record<string, any>;
@@ -744,7 +744,7 @@ emitter.on('login', (data) => {
 emitter.emit('login', { user: 'Alice', timestamp: Date.now() });
 ```
 
-### نمط الباني
+### The builder pattern (نمط الباني)
 
 ```typescript
 class Builder<T> {
@@ -776,9 +776,9 @@ const config = new Builder<Config>()
   .build();
 ```
 
-## أدوات الأنواع العامة
+## Generic type utilities (أدوات الأنواع)
 
-### إنشاء أدوات الأنواع الخاصة بك
+### Building your own utilities (أدوات خاصة)
 
 ```typescript
 // DeepPartial - make all properties optional recursively
@@ -820,9 +820,9 @@ type FunctionKeys<T> = {
 }[keyof T];
 ```
 
-## المزالق الشائعة والحلول
+## Common pitfalls (المزالق الشائعة)
 
-### القيم الافتراضية لمعاملات النوع
+### Type parameter defaults (القيم الافتراضية)
 
 ```typescript
 // ❌ Problem: Forgetting to specify generic type
@@ -845,7 +845,7 @@ class StringContainer<T = string> {
 }
 ```
 
-### حراس الأنواع العامة
+### Generic type guards (حرّاس الأنواع)
 
 ```typescript
 // ❌ Problem: Type guards don't work with generics directly
@@ -866,11 +866,11 @@ function isArrayOf(value: unknown): boolean {
 }
 ```
 
-## الأنواع العامة في مكونات React
+## Generics in React components (في مكوّنات React)
 
 تستفيد مكونات React استفادة هائلة من الأنواع العامة. دعنا نستكشف الأنماط الأساسية.
 
-### خصائص المكوّن العام
+### Generic component props (خصائص المكوّن)
 
 يتبع تشريح مكوّن React العام نمطًا بسيطًا:
 
@@ -901,7 +901,7 @@ function List<T>({ items, renderItem, getKey }: ListProps<T>) {
 />
 ```
 
-### مكونات النماذج العامة
+### Generic form components (مكوّنات النماذج)
 
 ابنِ مكونات نماذج مرنة تعمل مع أي بنية بيانات:
 
@@ -945,7 +945,7 @@ interface User {
 />
 ```
 
-### مكوّن القائمة المنسدلة العام
+### A generic dropdown (القائمة المنسدلة)
 
 قائمة منسدلة قابلة لإعادة الاستخدام تعمل مع أي نوع بيانات:
 
@@ -998,7 +998,7 @@ function Dropdown<T>({
 />
 ```
 
-### الخطافات المخصصة العامة
+### Generic custom hooks (الخُطّافات المخصّصة)
 
 تستفيد الخطافات المخصصة استفادة كبيرة من الأنواع العامة لجلب البيانات القابل لإعادة الاستخدام:
 
@@ -1037,7 +1037,7 @@ function useFetch<T>(url: string): {
 const { data: users, loading, error } = useFetch<User[]>('/api/users');
 ```
 
-### نمط السياق العام
+### The generic context pattern (نمط السياق)
 
 أنشئ مزوّدات سياق قابلة لإعادة الاستخدام باستخدام الأنواع العامة:
 
@@ -1066,7 +1066,7 @@ interface AuthContextType {
 const [AuthProvider, useAuth] = createGenericContext<AuthContextType>();
 ```
 
-### مكوّن النافذة المنبثقة العام
+### A generic modal (النافذة المنبثقة)
 
 نافذة منبثقة مرنة تعمل مع أي نوع بيانات:
 
@@ -1117,7 +1117,7 @@ function Modal<T>({
 />
 ```
 
-## متى تستخدم الأنواع العامة
+## When to use generics (متى تستخدمها)
 
 **استخدم الأنواع العامة عندما لديك:**
 
@@ -1131,7 +1131,7 @@ function Modal<T>({
 - تستخدمه في مكان واحد فقط (تضيف الأنواع العامة تعقيدًا بلا فائدة)
 - تكون الأنواع غير مترابطة (لا تفرض الأنواع العامة حيث لا تنتمي)
 
-## خاتمة
+## Closing (خاتمة)
 
 الأنواع العامة هي مفتاح كتابة شيفرة TypeScript قابلة لإعادة الاستخدام حقًا. فهي تتيح لك إنشاء تجريدات مرنة مع الحفاظ على أمان كامل للأنواع. من معاملات النوع البسيطة إلى الأنواع الشرطية والمعيَّنة المعقدة، تمنحك الأنواع العامة القدرة على التعبير عن علاقات نوعية متطورة.
 

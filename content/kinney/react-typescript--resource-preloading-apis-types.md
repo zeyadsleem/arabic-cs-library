@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/resource-preloading-ap
 
 التحميل المسبق للمصادر في جوهره إرشادات للنطاري (browser): «سأعرف أنك ستحتاج هذا الخط بعد مللي ثوانٍ قليلة، فابدأَ جلبَه الآن» أو «ستُستخدم وحدةُ JavaScript هذه على الصفحة التالية قطعًا، فالتطُتها في لحظة فراغ». والتحدي هو تنسيق هذه الإرشادات عبر تطبيقك دون خلق طلبات مكررة أو أولويات متعارضة.
 
-## فهم واجهات التحميل المسبق
+## Understanding preload APIs (واجهات التحميل)
 
 قدّم React 19 ثلاث واجهات متكاملة لإدارة المصادر:
 
@@ -33,7 +33,7 @@ prefetch('/api/user/preferences');
 
 الجزء الشاق ليس نداءات الواجهات بحد ذاتها — بل إدارتها بانتظام عبر تطبيقك دون تعارض أو طلبات زائدة.
 
-## إنشاء تعريفات مصادر آمنة الأنواع
+## Typed resource definitions (تعريفات المصادر)
 
 لنبدأ بتعريف أنواع المصادر عندنا. نريد أمانًا عند وقت التصريف لعناوين URL للمصادر واستراتيجيات التحميل والأولويات:
 
@@ -82,7 +82,7 @@ type ResourceKey = keyof typeof RESOURCES;
 
 يجلب لنا هذا النهج مزايا عدّة: فمفهرس المصادر هو مصدر الحق الوحيد، ويمنع TypeScript الأخطاءَ المطبعية في مفاتيح المصادر، ويمكننا إلزام الاتساق في استراتيجيات التحميل.
 
-## بناء مدير مزالة الازدواج
+## A deduplication manager (مدير إزالة الازدواج)
 
 أكبر فخّ في واجهات التحميل المسبق هو تحميل المصدر نفسه مراتٍ عدّة. لنتكشف مديرًا يتتبّع ما حُمِّل:
 
@@ -168,7 +168,7 @@ class ResourceManager {
 export const resourceManager = new ResourceManager();
 ```
 
-## إنشاء خُطّافات React لتحميل المصادر
+## React hooks for resources (خُطّافات التحميل)
 
 الآن لفها في خُطّافات React تبدو طبيعية الاستعمال في المكوّنات:
 
@@ -236,7 +236,7 @@ export function useConditionalResources(condition: boolean, resources: ResourceK
 }
 ```
 
-## أنماط استعمال من الواقع
+## Real usage patterns (أنماط استعمال)
 
 هكذا تعمل هذه الخُطّافات عمليًا عبر سيناريوهات مكوّنة مختلفة:
 
@@ -300,7 +300,7 @@ function Navigation() {
 }
 ```
 
-## استراتيجيات متقدمة لتحميل المصادر
+## Advanced strategies (استراتيجيات متقدمة)
 
 أحيانًا تحتاج منطق تحميل أكثر تعقيدًا. هذه بعض الأنماط للتعامل مع السيناريوهات المركّبة:
 
@@ -368,7 +368,7 @@ function useConnectionAwareLoading(resources: ResourceKey[]) {
 }
 ```
 
-## التصحيح والاندماج في أدوات المطوّر
+## Debugging in devtools (التصحيح)
 
 قد يكون تصحيح التحميل المسبق للمصادر عسيرًا. لنضف بعض التحسينات لتجربة المطوّر:
 
@@ -458,11 +458,11 @@ class MonitoredResourceManager extends ResourceManager {
 }
 ```
 
-## اعتبارات الأداء وأفضل الممارسات
+## Performance and practices (اعتبارات الأداء)
 
 التحميل المسبق للمصادر قوي، لكنه يأتي بمفاضلاتٍ ينبغي أن تفهمها:
 
-### أثر الذاكرة وعرض النطاق
+### Memory and bandwidth (عرض النطاق)
 
 ```typescript
 // ❌ Aggressive preloading can hurt performance
@@ -502,7 +502,7 @@ function useSmartPreloading() {
 }
 ```
 
-### ترتيب أولوية المصادر الحرجة
+### Priority for critical resources (أولوية المصادر)
 
 ```typescript
 // Resource loading phases
@@ -542,7 +542,7 @@ function usePhaseBasedLoading() {
 >
 > قد يضر تحميل موارد كثيرة مسبقًا بالأداء فعلًا، إذ تتنافس على عرض النطاق مع المصادر الحرجة. قِس التأثير في مؤشرات الويب الحيوية (Core Web Vitals) دائمًا.
 
-## اختبار تحميل المصادر
+## Testing resource loading (اختبار التحميل)
 
 منطق التحميل المسبق للمصادر يحتاج اختبارًا، لكن محاكاة واجهات النطاري قد تكون دقيقة:
 
