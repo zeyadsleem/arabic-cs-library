@@ -34,8 +34,10 @@ Where the rule genuinely breaks Arabic, keep the Arabic and mark the spot in the
 **1. Verb slots.** An English verb cannot carry Arabic tense, person or gender.
 
 ```markdown
-فإنّهم *يُصحّحون (debug)* برامجهم. <!-- EXC(a): verb slot - an English verb cannot carry Arabic tense/agreement, so the Arabic verb stays and keeps its English gloss -->
+فإنّهم **debug (يُصحّحون)** برامجهم. <!-- EXC(a): verb slot -->
 ```
+
+English first here too, because the reference page does it that way and the page is the approved shape. The Arabic verb form sits in the parentheses as the gloss. The marker stays short: the reasoning belongs in the pull request, not in the page.
 
 **2. إضافة chains.** When the source's term is the second half of a possessive chain, English word order cannot express it without breaking the sentence.
 
@@ -80,6 +82,37 @@ Every agent commits **only its own course's** `src/lib/generated/sections/*.json
 
 Every term you settle goes into the course's one glossary file, `content/<course>/glossary.json`, in the shape defined in [glossary-format.md](glossary-format.md). Write it in the same pull request as the pages that settled the terms. Do not keep pairs in a PR body, in memory, or in a file of your own invention, and do not edit `src/lib/generated/glossaries.json` (generated). Each course's glossary renders at `/book/<course>/glossary/`.
 
+What the rows look like, as a reader sees them:
+
+| English | Arabic | Where it first appears |
+| --- | --- | --- |
+| computational process | العمليّة الحسابيّة | chapter 1, introduction |
+| primitive expressions | التعابير الأوّليّة | 1.1 |
+| operator | المشغّل | 1.1.1 |
+| operands | العوامل | 1.1.1 |
+| arguments | المعطيات | 1.1.1 |
+| predicate | المسند | 1.1.6 |
+
+Rules for the rows:
+
+- One row per English term, one Arabic spelling per term - the source decides. Where the translation uses two words for one term, settle it and note the decision in the PR.
+- The Arabic column carries the spelling the page uses after the pass, so the glossary and the pages never disagree.
+- The glossary is the only place the pairs are listed together; pages carry the gloss once and then English.
+
+## Build rules that fail silently
+
+These bit agents the hard way. Every course's builder probably behaves the same, and none of the failures announce themselves.
+
+**1. Exception markers have a length limit.** A long English sentence inside an `<!-- EXC(a): … -->` comment trips the builder's "N consecutive Latin words" rule and the page republishes in English. Keep the marker short: `<!-- EXC(a): noun for gerund slot -->`. The reasoning goes in the pull request body, never in the page.
+
+**2. Link targets must survive the conversion.** When a term is the text of a link, turning it into a bold English label drops the link and invalidates the page. Keep the link and put the gloss inside it: `[**expression (تعبير)**](…)`, not a bare bold label where the link was.
+
+**3. The build exiting 0 proves nothing.** In kinney, `build-kinney.mjs` exits 0 and publishes the page in English when a rule trips; only `scripts/check-kinney.mjs` catches it. Find that course's checker, run it after every batch, and read its report. The build exit code tells you nothing about whether the page is right.
+
+## Typos are not this pass
+
+A typo you notice while labelling goes into one defects file per course, `content/<course>/defects.md`, one line each with the page and the exact string. It gets fixed in a separate pass, not inside a terminology change: a labelling diff that also rewrites sentences cannot be reviewed.
+
 ## The process
 
 1. Pick one page: `content/<book>/<chapter>--<slug>.md`.
@@ -115,26 +148,6 @@ And the sentence that defines evaluation, before and after:
 
 وقيمة الـ combination تُحصَل بتطبيق الـ procedure الذي يُحدّده الـ operator على **arguments (المعطيات)** التي هي قيم الـ operands.
 ```
-
-## Glossary
-
-Each course gets one glossary page listing every term side by side. Build it from the reading, not from a script, and keep it in this shape:
-
-| English | Arabic | Where it first appears |
-| --- | --- | --- |
-| computational process | العمليّة الحسابيّة | chapter 1, introduction |
-| primitive expressions | التعابير الأوّليّة | 1.1 |
-| means of combination | وسائل التركيب | 1.1 |
-| operator | المشغّل | 1.1.1 |
-| operands | العوامل | 1.1.1 |
-| arguments | المعطيات | 1.1.1 |
-| predicate | المسند | 1.1.6 |
-
-Rules for the glossary:
-
-- One row per term, one Arabic spelling per term — the source decides. Where the translation uses two words for one term, settle it and note the decision in the PR.
-- The Arabic column carries the spelling used on the page after the pass, so the glossary and the pages never disagree.
-- The glossary is the only place the pairings are listed together; pages carry the gloss once and then English.
 
 ## Scope and size
 
