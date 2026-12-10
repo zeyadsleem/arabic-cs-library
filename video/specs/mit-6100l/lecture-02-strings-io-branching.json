@@ -193,8 +193,8 @@
       "title": "التفرّع في بايثون",
       "title_en": "Branching in Python",
       "title_px": 96,
-      "item_px": 36,
-      "item_pad": 20,
+      "item_px": 34,
+      "item_pad": 14,
       "items": [
         "if ينفّذ كتلته عندما يصدق الشرط",
         "elif يفحص بالترتيب وينفّذ أول صادق",
