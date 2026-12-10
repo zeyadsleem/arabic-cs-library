@@ -226,6 +226,12 @@
       "firstSection": "43.6"
     },
     {
+      "en": "checksum",
+      "ar": "المجموع الاختباري",
+      "firstPage": "file-integrity--index",
+      "firstSection": "45.3"
+    },
+    {
       "en": "child",
       "ar": "الابن",
       "firstPage": "cpu-api--index",
@@ -380,6 +386,12 @@
       "ar": "كتلة بيانات",
       "firstPage": "file-implementation--index",
       "firstSection": "40.2"
+    },
+    {
+      "en": "data integrity",
+      "ar": "سلامة البيانات",
+      "firstPage": "file-integrity--index",
+      "firstSection": "45"
     },
     {
       "en": "data journaling",
@@ -826,6 +838,12 @@
       "firstSection": "23.2"
     },
     {
+      "en": "latent sector error",
+      "ar": "خطأ قطاع كامن",
+      "firstPage": "file-integrity--index",
+      "firstSection": "45.2"
+    },
+    {
       "en": "lazily",
       "ar": "بكسل",
       "firstPage": "cpu-intro--index",
@@ -892,6 +910,12 @@
       "firstSection": "43"
     },
     {
+      "en": "lost write",
+      "ar": "كتابة مفقودة",
+      "firstPage": "file-integrity--index",
+      "firstSection": "45.6"
+    },
+    {
       "en": "lottery scheduling",
       "ar": "الجدولة باليانصيب",
       "firstPage": "cpu-sched-lottery--index",
@@ -950,6 +974,12 @@
       "ar": "النسخ المعكوس",
       "firstPage": "file-raid--index",
       "firstSection": "38.5"
+    },
+    {
+      "en": "misdirected write",
+      "ar": "كتابة موجّهة خطأً",
+      "firstPage": "file-integrity--index",
+      "firstSection": "45.5"
     },
     {
       "en": "MLFQ",
@@ -1575,6 +1605,12 @@
       "ar": "سياسة جدولة",
       "firstPage": "cpu-intro--index",
       "firstSection": "4"
+    },
+    {
+      "en": "scrubbing",
+      "ar": "الكشط",
+      "firstPage": "file-integrity--index",
+      "firstSection": "45.7"
     },
     {
       "en": "sector",
