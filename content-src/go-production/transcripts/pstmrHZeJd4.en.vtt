@@ -1,0 +1,1050 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:08.000
+next up we have effective go now this is a document that is written and
+
+00:00:08.000 --> 00:00:16.000
+maintained by the go team the people who have built the language and this document is all about all the
+
+00:00:16.000 --> 00:00:24.000
+conventions idioms and standards that one should follow while writing go code
+
+00:00:24.000 --> 00:00:31.000
+and the reason it is written is because a lot of people a lot of people from a lot of different ecosystems and language
+
+00:00:31.000 --> 00:00:37.000
+come to go they adopt go after some time because go is relatively a new language
+
+00:00:37.000 --> 00:00:46.000
+and it came around in the year 2009 right and and before that we already had
+
+00:00:46.000 --> 00:00:54.000
+a lot of languages we had Java JavaScript and C C++ a lot of languages a lot of system languages and a lot of
+
+00:00:54.000 --> 00:01:03.000
+high level Dynamic language etc etc and the team wrote this documentation this piece of article because people who were
+
+00:01:03.000 --> 00:01:10.000
+coming from other languages and other ecosystems they were trying to enforce standards and conventions of those
+
+00:01:10.000 --> 00:01:20.000
+ecosystems and those languages while they were writing go code and of course that resulted in a lot of bad code and
+
+00:01:20.000 --> 00:01:27.000
+eventually a lot of bad performance because of the bad writing style of the code and that is the reason the team
+
+00:01:27.000 --> 00:01:36.000
+wrote this document so that if you are new to the language or even if you're are intermediate go programmer and you've been writing the language for a
+
+00:01:36.000 --> 00:01:45.000
+while this document will help you consolidate all the conventions and all the right mindsets that one should have
+
+00:01:45.000 --> 00:01:54.000
+while writing go code this basically teaches you to write go programs the way they are supposed to be written that's
+
+00:01:54.000 --> 00:02:03.000
+that's that's why we are uh going through this document this is one of the most important document is one of the most important resource that you should
+
+00:02:03.000 --> 00:02:11.000
+follow while you are on your journey to learn the language uh because you can learn how to write go code from a lot of other
+
+00:02:11.000 --> 00:02:19.000
+tutorials and a lot of other resources right you can get started with the language instantly but you'll only learn how to write good idiomatic code through
+
+00:02:19.000 --> 00:02:26.000
+this document uh of course you can read it yourself and move on without watching this video and in fact I would suggest
+
+00:02:26.000 --> 00:02:34.000
+you either read the document first and watch the video or watch the video and read the documentation so that you have
+
+00:02:34.000 --> 00:02:42.000
+a comprehensive understanding in case I missed something of course uh it's not possible to go line by line and cover
+
+00:02:42.000 --> 00:02:49.000
+every single point that this document makes so it's definitely recommended
+
+00:02:49.000 --> 00:02:57.000
+that you either read it yourself and then watch the video or watch the video and then read it later okay now let's
+
+00:02:57.000 --> 00:03:04.000
+start this is just an introduction of how uh what what is the philosophy that you should have while starting with the
+
+00:03:04.000 --> 00:03:11.000
+go language it just says uh go borrows a lot of idea from a lot of existing languages but the conventions the
+
+00:03:11.000 --> 00:03:18.000
+standards the style of writing go code is unique as compared to other languages so if you're coming from other languages
+
+00:03:18.000 --> 00:03:25.000
+like C++ and Java then read this document and understand how you're supposed to write go programs don't try
+
+00:03:25.000 --> 00:03:33.000
+to enforce standards and conventions from other languages and other ecosystems inside go programs right that's all this
+
+00:03:33.000 --> 00:03:42.000
+mentions and there is a note here which says that this documentation is relatively old it was written during the
+
+00:03:42.000 --> 00:03:50.000
+release of Go version one in 2009 and it has not been significantly updated ever
+
+00:03:50.000 --> 00:03:59.000
+since okay it it it uh documents some of the conventions and standards uh which are pretty generic uh those those those
+
+00:03:59.000 --> 00:04:06.000
+those rules and those guidelines are still applicable to this date we are in 2025 right now and they are still
+
+00:04:06.000 --> 00:04:16.000
+applicable and I read this document at least every few months uh to revisit the original ideas so it is definitely not
+
+00:04:16.000 --> 00:04:25.000
+outdated but it is definitely old when it comes to all the new features and all the new uh modules and Etc a lot of
+
+00:04:25.000 --> 00:04:34.000
+features that were added to go over the time all of them are not uh documented here just some generic guidelines and
+
+00:04:34.000 --> 00:04:41.000
+standards are recorded here so you should not take this document as a comprehensive resource okay there are
+
+00:04:41.000 --> 00:04:49.000
+other resources for example we have already explored language specification the tour of go and soon we'll also explore this resource how to write go
+
+00:04:49.000 --> 00:04:57.000
+code right these all these resources together make your Learning Resource more comprehensive but this document
+
+00:04:57.000 --> 00:05:06.000
+itself is not very comprehensive and is it is relatively old okay and with that let's start the first thing is the first
+
+00:05:06.000 --> 00:05:13.000
+philosophy of go uh is the formatting the style of your go program and it it
+
+00:05:13.000 --> 00:05:21.000
+basically says that programmers programmers developers from other ecosystems other programming languages
+
+00:05:21.000 --> 00:05:29.000
+spend a significant amount of time deciding and debating over what style to choose for their team for their organ
+
+00:05:29.000 --> 00:05:38.000
+gation and for their company right we for example for JavaScript ecosystem we have prettier for python ecosystem we
+
+00:05:38.000 --> 00:05:46.000
+have different different formats like black formatter and we have Ruff etc etc right there are a lot of open source
+
+00:05:46.000 --> 00:05:55.000
+formatters and lot of uh Styles and guidelines and style guides that come into play in other ecosystems because of
+
+00:05:55.000 --> 00:06:03.000
+the diversity of different different teams and different different companies right and initially when go was
+
+00:06:03.000 --> 00:06:11.000
+originating the team decided that this should not happen people programmers and developers should not spend a lot of
+
+00:06:11.000 --> 00:06:20.000
+time deciding and debating over the formatting the style of the program and that's the reason go comes with a
+
+00:06:20.000 --> 00:06:28.000
+program called G fmt it is a CLI program but if you use an ID such as vs code or
+
+00:06:28.000 --> 00:06:36.000
+neovim or goand does not matter uh the G fmt program is a CLI program also comes
+
+00:06:36.000 --> 00:06:45.000
+in terms of ID integration uh in vs code it's an extension when you install the go programming language extension you
+
+00:06:45.000 --> 00:06:52.000
+also get the G fmt program inside your ID the same way for other IDs so inside
+
+00:06:52.000 --> 00:06:59.000
+your ID you can run formatting for your program and your ID will use the G fmt
+
+00:06:59.000 --> 00:07:06.000
+the G fmt program to format your go code right so it the formatter is inbuilt in
+
+00:07:06.000 --> 00:07:15.000
+the language that's the whole idea and not just the formatter but the style there is not a lot of customization
+
+00:07:15.000 --> 00:07:22.000
+available in the G fmt and that's the reason when you open a go program let's
+
+00:07:22.000 --> 00:07:31.000
+say we go back to we have around five open source repositories uh these are very famous ones figher focal board
+
+00:07:31.000 --> 00:07:38.000
+harness incubator answer etc etc right and on a high level does not matter
+
+00:07:38.000 --> 00:07:47.000
+which which code base or which part of the code base that you are opening if you take a look at it on a very high
+
+00:07:47.000 --> 00:07:55.000
+level let's say we are in this this codeb and when you take a look at it now we open another one does not matter
+
+00:07:55.000 --> 00:08:02.000
+which one the first thing you notice is pretty much all the programs in all the code bases and all the parts of code
+
+00:08:02.000 --> 00:08:11.000
+code bases pretty much look the same because of the standard formatting guidelines right the G fmt program
+
+00:08:11.000 --> 00:08:19.000
+formats your go code and since it does not have a lot of customization capability people writing go programs
+
+00:08:19.000 --> 00:08:27.000
+all over the world all their programs look similar and the advantage of this is developers don't have to exert a lot
+
+00:08:27.000 --> 00:08:36.000
+of mental overhead deciding or making sense of a program because admit it or not if you have been working in a
+
+00:08:36.000 --> 00:08:44.000
+particular code base which follows a particular standard let's say it has different standards for double codes single codes different standards for
+
+00:08:44.000 --> 00:08:51.000
+conventions like indentation etc etc and suddenly when you switch over to a different project and that follows a
+
+00:08:51.000 --> 00:08:59.000
+completely different set of styling guidelines now there is some amount of mental overhead that goes into it to
+
+00:08:59.000 --> 00:09:06.000
+make Mak sense of the program because humans perceive visual patterns everywhere so even when you're are
+
+00:09:06.000 --> 00:09:14.000
+reading normal text The Styling of the text the indentation the paragraphs the token semantics etc etc all of these
+
+00:09:14.000 --> 00:09:21.000
+things take some amount of toll to figure out and make sense of and this is a huge Advantage when you're writing go
+
+00:09:21.000 --> 00:09:28.000
+program does not matter which codebase you are in which company you are in which part of the codebase you are in
+
+00:09:28.000 --> 00:09:37.000
+everything will look similar because of the standard generic styling of the G fmt program right so if you want to take
+
+00:09:37.000 --> 00:09:45.000
+a look at it let's say we change the formatting right we just get and then
+
+00:09:45.000 --> 00:09:55.000
+when I run the formatting again everything goes back right so these kinds of things the formatting that a ID
+
+00:09:55.000 --> 00:10:04.000
+offers that a language ecosystem offers this is the styles are pred decided when it comes to the go ecosystem you don't
+
+00:10:04.000 --> 00:10:11.000
+have to come up with your own Styles okay that's all it mentions in the formatting section now moving on
+
+00:10:11.000 --> 00:10:21.000
+comments we have already explored uh different types of comments that go has one is Block Level comments that is used
+
+00:10:21.000 --> 00:10:28.000
+when you have a paragraph of content that you want to uh put inside a comment and then we have line level comments
+
+00:10:28.000 --> 00:10:37.000
+that is WR double slash and that line will be commented out we have already explored this in the previous go Basics video
+
+00:10:37.000 --> 00:10:46.000
+right in names that we already know the visibility of a variable of a type or any kind of identifier outside of a
+
+00:10:46.000 --> 00:10:55.000
+package depends on whether the first letter of that identifier is uppercase or not that's how go ecosystem works
+
+00:10:55.000 --> 00:11:03.000
+right and there are some styling guidelines when it comes to how to name things okay because in the whole world
+
+00:11:03.000 --> 00:11:10.000
+of programming right the hardest thing that you can come up with is how to name
+
+00:11:10.000 --> 00:11:19.000
+things and it sounds a little exaggerated but when you're writing huge programs when you're writing huge libraries at some point you will
+
+00:11:19.000 --> 00:11:28.000
+encounter this problem that your names are clashing or you are having a very hard time coming up coming up with new
+
+00:11:28.000 --> 00:11:34.000
+meaningful and short names right okay now the first thing to note here is your
+
+00:11:34.000 --> 00:11:42.000
+package names should be small case uh without any underscores or spaces or Etc
+
+00:11:42.000 --> 00:11:48.000
+this should be small case and as short as possible of course don't go
+
+00:11:48.000 --> 00:11:55.000
+abbreviating them like BS or yd etc etc but they should be meaningful and short
+
+00:11:55.000 --> 00:12:03.000
+and small case that's the guideline you should follow then the second thing is uh this is the important thing when
+
+00:12:03.000 --> 00:12:11.000
+you're naming things inside a package let's say you are naming some variable right or you are naming some type or you
+
+00:12:11.000 --> 00:12:19.000
+are naming some function etc etc always keep in mind how the consumer how the other part of the program that will be
+
+00:12:19.000 --> 00:12:27.000
+using your variables or types or functions Etc how they'll be using it this is how they use it the first part
+
+00:12:27.000 --> 00:12:34.000
+is the your package name then followed by a DOT the name of the variable or the name of the function or the name of the
+
+00:12:34.000 --> 00:12:44.000
+type right and the reason for mentioning this is when you're naming things inside your package don't uh try to pollute
+
+00:12:44.000 --> 00:12:51.000
+that with parts of your package names uh let's say we have a package
+
+00:12:51.000 --> 00:12:57.000
+called books we have package books and inside this we are deare declaring a
+
+00:12:57.000 --> 00:13:04.000
+variable type and it is of typee string now the point here is when you're naming
+
+00:13:04.000 --> 00:13:12.000
+things inside a package don't pollute the name of the identifier with the package information which means when
+
+00:13:12.000 --> 00:13:19.000
+you're naming a variable here don't name it as book type because the other
+
+00:13:19.000 --> 00:13:28.000
+package which will be using your books package will anyway import it like this right will anyway use it like this books
+
+00:13:28.000 --> 00:13:35.000
+Dot books. type and as you can see this is a little redundant right we already
+
+00:13:35.000 --> 00:13:44.000
+have a scope or a name Space by which we are referring the variables the identifiers the functions types whatever
+
+00:13:44.000 --> 00:13:54.000
+and polluting it with the package name just adds redundant information to the whole execution line so ideally this is
+
+00:13:54.000 --> 00:14:01.000
+how the call the X call should look like books do type and when we do this this
+
+00:14:01.000 --> 00:14:09.000
+does not lose any information when it comes to meaningfulness and it's not confusing and it also does not have any
+
+00:14:09.000 --> 00:14:16.000
+redundant information because this clearly states that we are trying to access the variable type from the
+
+00:14:16.000 --> 00:14:24.000
+package books so most likely it's a type of book right and this is how you should think about naming things when you are
+
+00:14:24.000 --> 00:14:32.000
+inside a package when you are naming identifiers inside a package then we have uh Getters and sets how you should
+
+00:14:32.000 --> 00:14:40.000
+name them so in other programming languages other ecosystems the object oriented or class- based ecosystems
+
+00:14:40.000 --> 00:14:47.000
+there we have the concept of gets and Setters which basically means you have a class and you you create an instance of
+
+00:14:47.000 --> 00:14:53.000
+the class which we call as an object and inside that we have Getters and Setters
+
+00:14:53.000 --> 00:15:01.000
+so that we can use them to get the value of a private variable and set the value of a private variable without exposing
+
+00:15:01.000 --> 00:15:09.000
+the variable itself to the other parts of the program that's why you use uh gets and Setters so the naming convention when it comes to get us and
+
+00:15:09.000 --> 00:15:17.000
+setus is if you have a variable called owner is small case is not accessible outside of the package then the getter
+
+00:15:17.000 --> 00:15:26.000
+of that identifier that variable should be the variable with the first letter as
+
+00:15:26.000 --> 00:15:34.000
+capital uh because we already have this capability that all the identifiers which have the first letter an uppercase
+
+00:15:34.000 --> 00:15:43.000
+first letter will be exposed outside of the package since we have that capability we can use that to construct or to name our
+
+00:15:43.000 --> 00:15:52.000
+Getters so this clearly states that uh this function basically fetches gets the value the current instance of the owner
+
+00:15:52.000 --> 00:16:00.000
+right in the same way you can name your Setter with the name of the identifier with a pre prefix of set okay
+
+00:16:00.000 --> 00:16:10.000
+and similarly when it comes to interface names uh the convention is you should suffix them with an ER and the reason
+
+00:16:10.000 --> 00:16:16.000
+for this is interfaces by their meaning they express a certain set of behaviors
+
+00:16:16.000 --> 00:16:25.000
+a certain set of actions that a particular type can perform right let's say we have an interface called
+
+00:16:25.000 --> 00:16:34.000
+formatter on a first look you can say that whatever type implements this interface has some kind of function
+
+00:16:34.000 --> 00:16:42.000
+called format right because this interface is a format whatever type that implements this interface uh of course
+
+00:16:42.000 --> 00:16:50.000
+in go you implement interfaces implicitly right through your behavior through your methods now whatever type
+
+00:16:50.000 --> 00:16:59.000
+that implements this interfaces has some kind of method called format etc etc same for close notifier on the first
+
+00:16:59.000 --> 00:17:08.000
+look you can tell that there is some kind of function called notify which implements this interface which is called close Notifier right is an ER
+
+00:17:08.000 --> 00:17:15.000
+prefix and because of this prefix on a first look you can tell that this is an
+
+00:17:15.000 --> 00:17:23.000
+interface so when you are importing interfaces and when you are using them in other places on a first look you can
+
+00:17:23.000 --> 00:17:32.000
+tell whether this is a struct or this is an interface judging by suffix if it has an ER prefix you don't
+
+00:17:32.000 --> 00:17:39.000
+have to explicitly click on that interface and go to the source where it is defined then find out that it is an
+
+00:17:39.000 --> 00:17:48.000
+interface on a first look if it is an it has an ER pre suffix then you can tell that this is an interface so it saves
+
+00:17:48.000 --> 00:17:56.000
+some amount of time when you're navigating code bases right now finally uh in go programs the convention when it
+
+00:17:56.000 --> 00:18:04.000
+comes to multiple WS is used either mixed Caps or this form of mixed Caps or this form of mixed caps when you are
+
+00:18:04.000 --> 00:18:13.000
+trying to expose an identifier outside of the package then of course you will uh use this form because the first letter is uppercase otherwise use this
+
+00:18:13.000 --> 00:18:20.000
+one this is basically camel case right either camel case this form of camel case or this form of camel case we don't
+
+00:18:20.000 --> 00:18:29.000
+have the convention of using underscores right like we do in Python and go we use camel case to write variable name which
+
+00:18:29.000 --> 00:18:38.000
+has multiple WS okay now the next section talks about semicolons and there is nothing new to understand here which
+
+00:18:38.000 --> 00:18:44.000
+basically states that in go programs you will not see semicolons explicitly
+
+00:18:44.000 --> 00:18:53.000
+inside your programs but uh when the compiler is compiling your program depending on the semantic break points
+
+00:18:53.000 --> 00:19:01.000
+it puts semicolons in convenient places so that it can make sense of the program so that's all there is to it uh there's
+
+00:19:01.000 --> 00:19:09.000
+nothing to understand semicolons then we have control structures when it comes to control statements go offers some of the
+
+00:19:09.000 --> 00:19:17.000
+constructs like if else which we have in other languages and when it comes to Loops go only has one kind of loop which
+
+00:19:17.000 --> 00:19:24.000
+is for Loop and depending on the kind of syntax that we are using we can Implement different types of Loops uh
+
+00:19:24.000 --> 00:19:33.000
+for example we can do a while loop and a do while loop etc etc different styles of Loops using the single construct is
+
+00:19:33.000 --> 00:19:42.000
+for same way we have switch and select for different use cases like multi Communications multiplexor etc etc that
+
+00:19:42.000 --> 00:19:50.000
+we have already seen in the go Basics video so in go a simple if looks like this we have the keyword if then we have
+
+00:19:50.000 --> 00:19:58.000
+a condition without any parenthesis etc etc then we have a mandatory braces right this braces is mandatory even if
+
+00:19:58.000 --> 00:20:05.000
+there is just one return statement inside this but still we have to put this braces the reason being it is more
+
+00:20:05.000 --> 00:20:13.000
+readable as compared to doing the whole thing in a single line okay in if statements also we have another uh
+
+00:20:13.000 --> 00:20:23.000
+capability which is we can declare a variable at the first part of the if condition and that variable will have
+
+00:20:23.000 --> 00:20:31.000
+the scope which is the if block and all the subsequent else if block another style to note here is when we are
+
+00:20:31.000 --> 00:20:38.000
+writing programs usually if we have a success condition and we have a failure
+
+00:20:38.000 --> 00:20:45.000
+condition so usually what we do we uh do the thing the operation which might
+
+00:20:45.000 --> 00:20:52.000
+result in an error or a successful response we perform that operation uh
+
+00:20:52.000 --> 00:21:00.000
+first then first we check all the error conditions right when we are checking here we check the error conditions if
+
+00:21:00.000 --> 00:21:08.000
+the error is true then we perform some additional error handling operations or we just return the error etc etc then we
+
+00:21:08.000 --> 00:21:16.000
+move on to our happy path whatever operations that we are supposed to execute when the program does not fail
+
+00:21:16.000 --> 00:21:23.000
+right we do not put this in an else block okay and this is the convention
+
+00:21:23.000 --> 00:21:31.000
+you handle all the errors in the first part of the program and you just omit the else block and continue with your
+
+00:21:31.000 --> 00:21:38.000
+happy path which is the all the operations that you're supposed to do when the program does not fail okay we
+
+00:21:38.000 --> 00:21:46.000
+should not use if else in all places especially when we have a return
+
+00:21:46.000 --> 00:21:53.000
+condition if we do not return it let's say we have a variable and if error is not nil we assign something to the
+
+00:21:53.000 --> 00:22:01.000
+variable otherwise we assign something else if we have a scenario like that then of course you can go with the if
+
+00:22:01.000 --> 00:22:09.000
+and else construct otherwise if you have a return condition or if the variable has some kind of initial state that you
+
+00:22:09.000 --> 00:22:18.000
+do not need to change if it does not fail then you can Amit the else block and continue with your happy path so that is one of the standard that uh you
+
+00:22:18.000 --> 00:22:26.000
+have to keep in your mind then it talks about redeclaration and reassignment when you are writing go programs often you will encounter this situation right
+
+00:22:26.000 --> 00:22:35.000
+you are doing some kind of operation and and that might result in some data and some error in the second position and
+
+00:22:35.000 --> 00:22:44.000
+some lines down you might encounter the same kind of situation again right you have a function call some kind of operation and it might return some data
+
+00:22:44.000 --> 00:22:53.000
+and some kind of error and if you notice this we already have a variable called ER and here we are using the short
+
+00:22:53.000 --> 00:23:02.000
+variable declaration form which basically creates a new variable it does not if we had to only assign a new value
+
+00:23:02.000 --> 00:23:09.000
+to the variable we use only the equal symbol but when we use the short declaration from the colon and equals it
+
+00:23:09.000 --> 00:23:16.000
+creates a new variable but this style is not wrong in go and in fact this
+
+00:23:16.000 --> 00:23:25.000
+encourag and the team has allowed this kind of things to happen so that you can have a single error variable which will
+
+00:23:25.000 --> 00:23:33.000
+keep getting reassigned every time you perform an new operation and you use this short declaration form so at this
+
+00:23:33.000 --> 00:23:41.000
+point this error has the error value that comes from this operation but at this point we don't create a new error
+
+00:23:41.000 --> 00:23:51.000
+variable but whatever error that is returned from this operation is reassigned to this variable assuming the
+
+00:23:51.000 --> 00:23:57.000
+fact that both of these are returning a variable which is of type error which is
+
+00:23:57.000 --> 00:24:06.000
+an pre-defined interface predefined error interface provided by the go run time okay that's what it talks about in
+
+00:24:06.000 --> 00:24:13.000
+the red declaration reassignment section now moving on we have for loops and as I
+
+00:24:13.000 --> 00:24:22.000
+mentioned uh we have different different kinds of for loops and depending on what style of the syntax that we are using we
+
+00:24:22.000 --> 00:24:28.000
+can Implement different different constructs like a traditional follow Loop which has an initial statement like
+
+00:24:28.000 --> 00:24:37.000
+condition and a post execution statement right same way we have a while loop we have the keyword for we have a condition
+
+00:24:37.000 --> 00:24:45.000
+and as long as this condition is true we execute all the statements that is inside this Loop and the same way if you
+
+00:24:45.000 --> 00:24:53.000
+just have one for this is an infinite Loop this will keep executing all the statements in different different
+
+00:24:53.000 --> 00:25:01.000
+iterations unless inside the statement something breaks out of the loop it calls the keyword break or return okay
+
+00:25:01.000 --> 00:25:09.000
+now this is what the traditional follow Loop looks like we have an initial statement then we have a condition and then have a post execution statement
+
+00:25:09.000 --> 00:25:18.000
+same way we can use the fall Loop to range over things here we are ranging over a map and with each iteration we'll
+
+00:25:18.000 --> 00:25:25.000
+have a key and the value for that iteration similarly if we only need the key then we can omit the second value
+
+00:25:25.000 --> 00:25:34.000
+and for each iteration we'll have the key of that map okay and the same way if we don't want the key part we only want
+
+00:25:34.000 --> 00:25:41.000
+the value then we can omit this by using the underscore syntax and then we can
+
+00:25:41.000 --> 00:25:50.000
+move on with just using the value then we have switch statement and go switch statement is pretty much similar to what
+
+00:25:50.000 --> 00:25:59.000
+we have in other languages we have a keyword switch then we have a evaluation parameter or some kind of initialization
+
+00:25:59.000 --> 00:26:08.000
+statement then with each case statement we check whether this condition is true if that is true then execute all the statements that follows in that block
+
+00:26:08.000 --> 00:26:17.000
+and similarly for other case statements now it is pretty much similar to other programming languages but it provides some other capabilities for example the
+
+00:26:17.000 --> 00:26:26.000
+this case where if you omit the initialized statement the first parameter of switch case then we can use
+
+00:26:26.000 --> 00:26:34.000
+this construct as an alter Al native to if El if chain because this is more readable and it is more easy to make
+
+00:26:34.000 --> 00:26:43.000
+sense of and similarly we have this construct where since go does not
+
+00:26:43.000 --> 00:26:50.000
+provide the capability of automatic fall through in switch statements so if you want to match multiple statements inside
+
+00:26:50.000 --> 00:26:57.000
+case what you can do is you can separate them with a comma and write all your different different statements in a
+
+00:26:57.000 --> 00:27:06.000
+single single case statement so in this case if C matches any of those characters then we will get inside this
+
+00:27:06.000 --> 00:27:13.000
+block and we'll return true and that's all about Switch and we also have a type switch which basically means if we have
+
+00:27:13.000 --> 00:27:21.000
+a variable which is of type interface and we want to type we want to find what is the what is the internal type of that
+
+00:27:21.000 --> 00:27:28.000
+interface what is the type that decides inside that interface which implements the interface we can find it out by
+
+00:27:28.000 --> 00:27:36.000
+using this construct which is called a type switch which basically means you type the name of the variable the
+
+00:27:36.000 --> 00:27:44.000
+interface variable and you write Dot and inside parenthesis you write type and in each case statement you can check
+
+00:27:44.000 --> 00:27:53.000
+whether the type of that interface variable matches bullion or integer or po to buan or po to in etc etc if none
+
+00:27:53.000 --> 00:28:01.000
+of these match then we get inside the default block and we EX execute this statement that's what we use type switch
+
+00:28:01.000 --> 00:28:09.000
+for now moving on we have functions and this is what the typical signature of a function looks like we
+
+00:28:09.000 --> 00:28:17.000
+even though this is a method now one capability of go is functions can return multiple values and the reason this
+
+00:28:17.000 --> 00:28:25.000
+capability was provided because uh in earlier languages like C and C++ etc etc
+
+00:28:25.000 --> 00:28:33.000
+if you want to indicate that this this function has failed you return something like a minus one or etc etc to indicate
+
+00:28:33.000 --> 00:28:41.000
+that this function has failed this function is returning an error so the developer has to jump a lot of Hoops to
+
+00:28:41.000 --> 00:28:50.000
+to execute to implement proper error handling for different different function calls and that is the reason the go team the team who created the go
+
+00:28:50.000 --> 00:28:57.000
+programming language they provide this capabilities of returning multiple values from a function so that one can
+
+00:28:57.000 --> 00:29:06.000
+be a data point and another can be an error value and depending on the existence of the error value you can decide which flow to follow from that
+
+00:29:06.000 --> 00:29:14.000
+point of time and similarly go provides a construct for named result parameters which basically means at the start of
+
+00:29:14.000 --> 00:29:22.000
+the function you can Define you can write names for the return values usually what we write we write int and
+
+00:29:22.000 --> 00:29:30.000
+error we don't give names to the return values but if you do it then at this point of time before anything executes
+
+00:29:30.000 --> 00:29:38.000
+in this function n will be initialized with the zero value of integer which is n which is zero and error will be
+
+00:29:38.000 --> 00:29:47.000
+initialized with the zero value of error which is nil and at the end of the program when you just write return you don't have to explicitly mention n and
+
+00:29:47.000 --> 00:29:54.000
+error you can just addite return and the program implicitly will return both these variables that's the use of uh
+
+00:29:54.000 --> 00:30:02.000
+name disol parameters even though I personally don't recommend recommend following this pattern because if you have a Long Function it becomes very
+
+00:30:02.000 --> 00:30:10.000
+hard to keep track of when we are returning which variables ET Etc right uh it might cause bugs and might cause
+
+00:30:10.000 --> 00:30:18.000
+readability issues so even though the capability is there uh we should try to avoid it next up we have defer uh defer
+
+00:30:18.000 --> 00:30:25.000
+we will ignore because there is nothing new here to understand we already covered differ in a pretty extensive way in the previous video The Go Basics
+
+00:30:25.000 --> 00:30:33.000
+video so we'll move on to the next topic which is allocation so overall go provides two different kinds of
+
+00:30:33.000 --> 00:30:42.000
+allocation methods One is using new and the second one is using make now what new does is if you provide a type to new
+
+00:30:42.000 --> 00:30:51.000
+let's say we have a type we have a type called book which is a struct and it has
+
+00:30:51.000 --> 00:30:58.000
+one field called name is of type string now if we have this type and new provide
+
+00:30:58.000 --> 00:31:06.000
+this type so we want to initialize a new variable and we are using the short declaration form and when you do this
+
+00:31:06.000 --> 00:31:15.000
+you provide this type new type book to new now what you get inside this variable this variable B is this book
+
+00:31:15.000 --> 00:31:22.000
+type is initialized with all the fields of zero values so since it is only one
+
+00:31:22.000 --> 00:31:27.000
+field called name it will be initialized with the zero value of string which is
+
+00:31:27.000 --> 00:31:36.000
+and empty string so B will now have a pointer to this type a pointer to the
+
+00:31:36.000 --> 00:31:43.000
+book type and the value will be inside the type the field name will have the
+
+00:31:43.000 --> 00:31:53.000
+value and mty string so this is how new works it takes a type it initializes to it zero value for struct all the fields
+
+00:31:53.000 --> 00:31:59.000
+of the struct will be initialized with the zero value same for slices but if it was a primary type like integer or
+
+00:31:59.000 --> 00:32:08.000
+Boolean or etc etc then integer it will be zero for bullan it will be false ET and it is initialized to its zero value
+
+00:32:08.000 --> 00:32:16.000
+and it will return a pointer to that value instead of returning the value it will return the pointer to that value that's how new works and because of how
+
+00:32:16.000 --> 00:32:24.000
+new works we can get rid of a lot of boiler plate because we are already getting a zero value state of a type and
+
+00:32:24.000 --> 00:32:32.000
+we are getting the pointer to it so that does get rid of some of the boiler plate in some kind of programs now for some
+
+00:32:32.000 --> 00:32:40.000
+situations a zero value state is not ideal that's why we have Constructors this is what a typical Constructor looks
+
+00:32:40.000 --> 00:32:47.000
+like for a type so let's say we have a type called file so the Constructor of that type will be something like this
+
+00:32:47.000 --> 00:32:53.000
+new file okay and we provide all the arguments and all the parameters that
+
+00:32:53.000 --> 00:33:00.000
+goes inside to construct this type and we we can initialize it like this and to
+
+00:33:00.000 --> 00:33:07.000
+make it a little shorter we can also do it like this we can take the name of the
+
+00:33:07.000 --> 00:33:16.000
+struct and we can pass all the values and we can return a pointer to it similarly how make works is first thing
+
+00:33:16.000 --> 00:33:25.000
+make is only used for three kinds of data types either slices or Maps or channels because these three types of
+
+00:33:25.000 --> 00:33:31.000
+data types are called reference types and they are called reference types because internally they depend on a
+
+00:33:31.000 --> 00:33:40.000
+different data structure for example slice internally uses an array a backing array to function properly similarly map
+
+00:33:40.000 --> 00:33:48.000
+has internally different types of buckets hash Maps etc etc and same for channels and since these are reference
+
+00:33:48.000 --> 00:33:55.000
+types make is used to initialize them and unlike new make does not initialize
+
+00:33:55.000 --> 00:34:04.000
+them with a zero value because a zero value of a slice is nil or a map is nil or a channel is nil and we cannot really
+
+00:34:04.000 --> 00:34:12.000
+use them right so initializing a slice or a map or Channel with new is pretty much useless because they'll be
+
+00:34:12.000 --> 00:34:19.000
+initialized with the zero state which is nil and we cannot really use them that's why we have make to initialize these
+
+00:34:19.000 --> 00:34:27.000
+data structures slices maps and channels and using make uh you can take a type let's say we here we are taking an slice
+
+00:34:27.000 --> 00:34:34.000
+of integers and here we are defining the length is 10 and here we are defining
+
+00:34:34.000 --> 00:34:41.000
+the capacity how much capacity the backing array the data structure that is
+
+00:34:41.000 --> 00:34:49.000
+being used in the background should have that is the capacity now make takes all these different data points and it
+
+00:34:49.000 --> 00:34:58.000
+returns you a slice of integer with a length of 10 and a capacity of 100 now the next three sections talk about array
+
+00:34:58.000 --> 00:35:06.000
+slices and append in the previous video we have pretty much covered all theas to array slices and how append Works etc
+
+00:35:06.000 --> 00:35:13.000
+etc in a very comprehensive way with examples and from references of different code bases and by looking at
+
+00:35:13.000 --> 00:35:21.000
+standard Library code so there is no point in repeating the same things so we can omit these three Maps also we have
+
+00:35:21.000 --> 00:35:28.000
+already covered no point in going through that again so moving on moving on okay print uh I think there is
+
+00:35:28.000 --> 00:35:38.000
+something that we can talk about so go provides uh different types of print functionality and some of those print
+
+00:35:38.000 --> 00:35:46.000
+functions are formatted printing which follows a similar style which C follows which means you can before printing it
+
+00:35:46.000 --> 00:35:54.000
+to the console or different different output streams you can format your data in different different ways as you can
+
+00:35:54.000 --> 00:36:02.000
+see we have different different verbs like we have percentage D we we also have percentage s we have percentage D Etc ET for different different
+
+00:36:02.000 --> 00:36:11.000
+functionalities uh for percentage D is usually for used for decimals integers basically so in this hello 23 will be
+
+00:36:11.000 --> 00:36:21.000
+printed in your console then we have FR print FR print basically takes an output stream it can be your standard output it
+
+00:36:21.000 --> 00:36:29.000
+can be some other file it can be some other log output in your server it can can be anything right in the first
+
+00:36:29.000 --> 00:36:36.000
+parameter it takes an output stream Where should it print it whatever you're providing it to that's why we use f
+
+00:36:36.000 --> 00:36:43.000
+print then we have print Ln which uh basically takes any number of parameters
+
+00:36:43.000 --> 00:36:50.000
+any number of arguments and prints them and adds an empty line so that uh
+
+00:36:50.000 --> 00:36:57.000
+whatever you print after that gets printed in the new line that's how use print Ln for in in
+
+00:36:57.000 --> 00:37:05.000
+the similar way if you are using S print it does not really print to any output stream for example your console or any
+
+00:37:05.000 --> 00:37:16.000
+other file etc etc it just returns it in a new string that's why when you're using it fmt dos print hello 23 this
+
+00:37:16.000 --> 00:37:24.000
+part will be returned to fmt do print Len and print Len will take that hello 23 and print it in your console okay
+
+00:37:24.000 --> 00:37:32.000
+that's how different different print functionalities work which are all all imported from the fmt package we have different different
+
+00:37:32.000 --> 00:37:39.000
+verbs for formatted printing but the default verb which is percentage V which is called a catchall format which
+
+00:37:39.000 --> 00:37:46.000
+basically means it can take any kind of data it can be uh array slice struct map
+
+00:37:46.000 --> 00:37:53.000
+and it will print it in whatever way it is defined in the language runtime right it will take some default formatting
+
+00:37:53.000 --> 00:38:03.000
+style and it will print it the person is V and and similarly if you use percentage plus v then it will annotate
+
+00:38:03.000 --> 00:38:11.000
+all the fields with the names annotate all the fields of the struct in a key value style printing right as you can
+
+00:38:11.000 --> 00:38:20.000
+see here we have the keys we have the values etc etc we have the verb percentage Q which basically before
+
+00:38:20.000 --> 00:38:26.000
+printing uh wraps the value inside quotes Okay similarly we have percentage
+
+00:38:26.000 --> 00:38:35.000
+d uh with the t is capital which takes a value and prints the type of it so if you provide it some variable it prints
+
+00:38:35.000 --> 00:38:43.000
+the type of that variable which in this case is a map of Key string and value integer let's say you want to customize
+
+00:38:43.000 --> 00:38:51.000
+how a certain type let's say you have a type which a custom type and it is of internally typed string and you have
+
+00:38:51.000 --> 00:38:58.000
+named it myam let's say you want to print this but you want to follow your own formatting when you pass this to a
+
+00:38:58.000 --> 00:39:06.000
+print function let's say s print or FR print F or print Ln any of the print functions you want to follow a
+
+00:39:06.000 --> 00:39:15.000
+particular style to print this particular type to do that what you can do you can define a method on this type
+
+00:39:15.000 --> 00:39:23.000
+and the method name should be exactly this the method name should be string and the signatur should also match it should also return a string and using
+
+00:39:23.000 --> 00:39:31.000
+this you can format this in whatever style you want so here what uh they are doing they're
+
+00:39:31.000 --> 00:39:38.000
+taking this type and before printing it what they they're adding a prefix called my string equals to percentage s to
+
+00:39:38.000 --> 00:39:46.000
+print a string and they are taking the variable M and converting it to string and printing it so using this construct
+
+00:39:46.000 --> 00:39:54.000
+you can customize how a particular type it it can be a string it can be an integer it can be struct any kind of
+
+00:39:54.000 --> 00:40:02.000
+custom struct etc etc and you can customize how the print should look like for that type okay now moving on append
+
+00:40:02.000 --> 00:40:10.000
+we have already seen initialization constants this part we have also explored nothing to see here nothing to
+
+00:40:10.000 --> 00:40:18.000
+see here variables you already know how variables work unit functions also we have explored but we can take a look at
+
+00:40:18.000 --> 00:40:24.000
+this again which basically says each file in it is a file level function so
+
+00:40:24.000 --> 00:40:33.000
+each source file can Define its own init function to set up whatever state is required so before anything runs in that
+
+00:40:33.000 --> 00:40:40.000
+file the init function will be executed so if you want to do some kind of operation some kind of set operation
+
+00:40:40.000 --> 00:40:48.000
+some kind of initialization statement or state setting operation we can Define that inside an init function and that
+
+00:40:48.000 --> 00:40:56.000
+will be executed before anything else executed executes in that file and init function is called after all the variable declarations in the package
+
+00:40:56.000 --> 00:41:04.000
+have evaluated they're initialized it and all the imported packages are initialized so the way it works is we
+
+00:41:04.000 --> 00:41:12.000
+have going back you want to take a look let's say we open this file and assuming
+
+00:41:12.000 --> 00:41:21.000
+this file has an init function the way it will work is all the import statements will be evaluated first so
+
+00:41:21.000 --> 00:41:28.000
+this all these files will be evaluated in whatever hierarchal structure that go follows then all the variable
+
+00:41:28.000 --> 00:41:36.000
+Declaration of the top level will be evaluated then the init functions will be executed okay that's the timeline it
+
+00:41:36.000 --> 00:41:44.000
+follows when a particular file in a go program is getting evaluated same way methods we have
+
+00:41:44.000 --> 00:41:52.000
+already covered pointers versus values this we have already discussed when to use value when to use pointers the
+
+00:41:52.000 --> 00:42:01.000
+previous video interface and other types interfaces also we have pretty much covered how to convert interfaces that's also
+
+00:42:01.000 --> 00:42:08.000
+done interface conversions and type assertions this part also we have pretty
+
+00:42:08.000 --> 00:42:17.000
+much covered so nothing new in this here so we already know how the blank identifier works right uh if you have
+
+00:42:17.000 --> 00:42:25.000
+some kind of uh function called some kind of expression and you want to emit some value because uh if a value if a
+
+00:42:25.000 --> 00:42:33.000
+variable is not used in the program after getting initialized the go compiler will throw an error and your
+
+00:42:33.000 --> 00:42:39.000
+program will break it won't let you compile the program and that's the reason we can use this blank identifier
+
+00:42:39.000 --> 00:42:47.000
+this underscore to say that we don't need this variable so you can ignore it safely okay that's what black identifier
+
+00:42:47.000 --> 00:42:55.000
+is for here import for side effect sometimes let's say we want to import an
+
+00:42:55.000 --> 00:43:02.000
+package because that package has some kind of initialization operation let's say this package uh in its init
+
+00:43:02.000 --> 00:43:12.000
+operation does some kind of state setting which is useful in our program life cycle but we don't really need this
+
+00:43:12.000 --> 00:43:20.000
+in this file but we want the side effect of importing it so in this scenario we can also use the blank identifier after
+
+00:43:20.000 --> 00:43:27.000
+writing import so that the compiler does not complain does not throw an error that this package is imported but it is
+
+00:43:27.000 --> 00:43:35.000
+not used same way interface checks uh this interface uh check uh this also we
+
+00:43:35.000 --> 00:43:42.000
+have already covered embedding also we have already covered if we have two interfaces then we can construct a new
+
+00:43:42.000 --> 00:43:50.000
+interface by embedding them so all the behaviors of these two interfaces will be available in the parent interface
+
+00:43:50.000 --> 00:43:58.000
+okay same works for structs also we can embed other structs inside inside a struct and we can get access to all the
+
+00:43:58.000 --> 00:44:05.000
+fields and all the uh methods of that struct in the parent struct this is also nothing new in embedding here
+
+00:44:05.000 --> 00:44:13.000
+concurrency concurrency this principle that we had discussed in the earlier video share by communicating then we
+
+00:44:13.000 --> 00:44:23.000
+have go routines go routines we have already covered each program runs in the main go routine and all the go routines
+
+00:44:23.000 --> 00:44:30.000
+that are spun from the main go routine run concurrent with the main one okay and when the main
+
+00:44:30.000 --> 00:44:39.000
+G routin returns all the other G routines are abandoned okay and channels we have already discussed that channels are used channels are some kind of
+
+00:44:39.000 --> 00:44:46.000
+tunnels so that we can send data from one point and receive data at another point and the best part is we can do
+
+00:44:46.000 --> 00:44:55.000
+that across different different go routines Moving On Moving On Moving On channels of channels the error interface
+
+00:44:55.000 --> 00:45:02.000
+that we have already covered go provides uh this particular interface called the error interface and whenever we want to
+
+00:45:02.000 --> 00:45:10.000
+indicate that a function is failing so we should return return this error interface and from the parent from the
+
+00:45:10.000 --> 00:45:16.000
+caller we can check whether the value of this error is nil or not and depending on that we can move on with our happy
+
+00:45:16.000 --> 00:45:26.000
+path or whatever program execution flow that we are following panic panic also we have covered pretty much in extensive
+
+00:45:26.000 --> 00:45:34.000
+way recover also so I don't know that's pretty much all there is to it uh I think 90% of the stuff that are already
+
+00:45:34.000 --> 00:45:43.000
+there in the previous two videos the TF go and the go language specification so this document effective go does not
+
+00:45:43.000 --> 00:45:51.000
+really add too much when it comes to adding new Concepts because I have personally already read this document a
+
+00:45:51.000 --> 00:46:01.000
+lot of times in the previous two videos the tour of go and the language specification I already included this material in an indirect way so there is
+
+00:46:01.000 --> 00:46:08.000
+nothing new here to discuss uh which we have not discuss already but I definitely recommend going through this
+
+00:46:08.000 --> 00:46:15.000
+document once uh reading it end to end so that you can consolidate your understanding from the previous two
+
+00:46:15.000 --> 00:46:24.000
+videos and this video which is just an outline of what all there is in the effective go Section and yeah move on to
+
+00:46:24.000 --> 00:46:25.000
+the next
