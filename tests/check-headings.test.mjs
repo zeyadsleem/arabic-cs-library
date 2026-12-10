@@ -129,3 +129,28 @@ test('an unchanged page reports no clipping against its own base', () => {
   const { json } = runAgainst(root, 'HEAD');
   assert.equal(json.courses[0].violations, 0);
 });
+
+test('an h1 quoted in an inline code span is not a heading, and the fence after it still closes', () => {
+  // The three-line shape: a sentence quoting `<h1>` in backticks, then a fenced
+  // block whose body happens to contain a closing tag. Read as an opening tag,
+  // the quoted one ran on to that closer, swallowed the fence, and reported the
+  // page's prose as one giant heading.
+  const root = fixture({
+    'content/demo/a.md': '---\ntitle: "Demo page (صفحة)"\n---\n\nUpdate `<h1>` in the page.\n\n```html\n</h1>\n```\n',
+  });
+  const { status, json } = run(root);
+  const course = json.courses[0];
+  assert.equal(course.headings, 0, 'the quoted tag is not structure');
+  assert.equal(course.violations, 0);
+  assert.equal(status, 0);
+});
+
+test('after a quoted h1, fence tracking still works for the rest of the page', () => {
+  const root = fixture({
+    'content/demo/a.md': '---\ntitle: "Demo page (صفحة)"\n---\n\nUpdate `<h1>` in the page.\n\n```html\n</h1>\n```\n\n## Topics (الموضوعات)\n\n```html\n<h2>الموارد</h2>\n```\n',
+  });
+  const { json } = run(root);
+  const course = json.courses[0];
+  assert.equal(course.headings, 1, 'only the real markdown heading counts');
+  assert.equal(course.violations, 0, 'the h2 inside the later fence stays out of it');
+});

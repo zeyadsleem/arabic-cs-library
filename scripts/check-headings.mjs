@@ -66,6 +66,33 @@ const HEADING = /^(#{1,6})[ \t]+(.+?)[ \t]*$/;
 // HTML headings, possibly more than one on a line.
 const HTML_HEADING = /<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi;
 const HTML_OPEN = /<h([1-6])\b([^>]*)>/i;
+
+// Inline code spans on one line, as [start, end) pairs. A tag written inside
+// backticks is being quoted, not used: `the <h1>` in a sentence about markup is
+// prose, and treating it as a heading makes the scan run on to a closing tag it
+// may never find, swallowing the rest of the page including the fences in it.
+function codeSpans(line) {
+  const spans = [];
+  let i = 0;
+  while (i < line.length) {
+    if (line[i] !== '`') {
+      i += 1;
+      continue;
+    }
+    let run = 0;
+    while (line[i + run] === '`') run += 1;
+    const fence = '`'.repeat(run);
+    const close = line.indexOf(fence, i + run);
+    if (close === -1) break;
+    spans.push([i, close + run]);
+    i = close + run;
+  }
+  return spans;
+}
+
+function insideCodeSpan(line, index) {
+  return codeSpans(line).some(([start, end]) => index >= start && index < end);
+}
 // A fence can sit at any indent: inside a list item it is four spaces in, and a
 // scan that only accepts up to three reads the code inside it as page structure.
 // mit-6100l alone carries hundreds of Python comments that way.
@@ -158,7 +185,7 @@ function scanText(text) {
     // so the scan runs to the closing tag rather than stopping at the newline,
     // and the `id` is kept: it is what pairs a heading with its base copy.
     const open = HTML_OPEN.exec(line);
-    if (open) {
+    if (open && !insideCodeSpan(line, open.index)) {
       const level = Number(open[1]);
       const idMatch = /\bid\s*=\s*["']([^"']+)["']/.exec(open[2] || '');
       const close = new RegExp(`</h${level}\\s*>`, 'i');
