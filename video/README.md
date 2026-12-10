@@ -131,3 +131,16 @@ quota is a few videos a day, not thousands.
 today. The first *pipeline* video should go to the R2 bucket, and the player
 already takes any URL in the book's `video.src`, so moving it later is a one-line
 change per book, not a redesign.
+
+## Rebuilding after a visual change
+
+`build.py` caches rendered cards in `work/png/` and per-scene video segments in
+`work/seg-<scene id>.mp4`. Editing the theme or a spec and re-running reuses the
+old cards and segments, so the video comes out byte-identical while every gate
+still passes: the render gate compares the video against the cached cards, so it
+cannot see a stale card. After any change that alters how a card looks, delete
+the cache first:
+
+    rm -rf <out>/work/png <out>/work/seg-*.mp4 <out>/work/segments.txt
+
+Narration clips under `work/clips/` and the staged WAVs can stay.
