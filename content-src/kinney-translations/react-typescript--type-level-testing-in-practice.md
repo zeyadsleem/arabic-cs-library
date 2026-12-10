@@ -4,7 +4,7 @@ title: "اختبار الأنواع (Type-Level Testing) في الممارسة"
 
 يمكن للأنواع أن تتدحرج (regress) بصمت. أضف اختبارات على مستوى الأنواع (type-level tests) للكشف عن الأعطال عند إعادة تشكيل الأنواع العامة (generics)، والتحميلات الزائدة (overloads)، والواجهات البرمجية العامة (public APIs).
 
-## `tsd` أو `expectTypeOf`
+## `tsd` or `expectTypeOf` (أدوات الفحص)
 
 ```typescript
 // vitest + expectTypeOf
@@ -20,13 +20,13 @@ describe('Foo', () => {
 });
 ```
 
-## التكامل المستمر (CI) وتغطية الأنواع
+## CI and type coverage (التكامل المستمر)
 
 - شغّل اختبارات الأنواع في CI تمامًا كما تفعل مع اختبارات الوحدة.
 - تتبّع ميزانيات «تغطية الأنواع»: امنع `any`، وفرض `noUncheckedIndexedAccess`.
 - اجعل إصدارات مكتبات المكوّنات مشروطة باجتياز تحقّقات الأنواع.
 
-## اختبار المكوّنات متعدّدة الأشكال (Polymorphic)
+## Testing polymorphic components (متعدّدة الأشكال)
 
 ```typescript
 import { expectTypeOf, it } from 'vitest';
@@ -42,7 +42,7 @@ it('infers correct props for anchor', () => {
 });
 ```
 
-## الحفاظ على خصائص مكوّنات higher-order (HOC)
+## Preserving HOC props (مكوّنات higher-order)
 
 ```typescript
 function withLogging<P>(Comp: React.ComponentType<P>) {
@@ -57,7 +57,7 @@ const LoggedInput = withLogging(Input);
 expectTypeOf<Parameters<typeof LoggedInput>[0]>().toEqualTypeOf<InputProps>();
 ```
 
-## إعداد `tsd` (بديل)
+## Setting up `tsd` (إعداد بديل)
 
 ```json
 // package.json
@@ -83,12 +83,12 @@ import { Button } from '../dist';
 expectType<JSX.Element>(<Button />);
 ```
 
-## حماية الواجهات البرمجية العامة (Public APIs) في المكتبات
+## Protecting public APIs (الواجهات العامة)
 
 - صدّر الأنواع (`export type { ButtonProps }`) وتحقّق منها في `test:types`.
 - ثبّت overloads والقيم الافتراضية (defaults) للـ generics بتحقّقات موجّهة.
 
-## لقطات (Snapshots) لأنواع مكوّنات public
+## Snapshots of public types (لقطات الأنواع)
 
 ثبّت واجهتك البرمجية public بأنواع type snapshots باستخدام `tsd` أو `expectTypeOf`.
 

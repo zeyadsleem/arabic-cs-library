@@ -6,7 +6,7 @@ title: "أنواع مكوّنات خادم React"
 
 سنستكشف كيف تنشئ عقودًا آمنة النوع بين مكوّنات الخادم والعميل، وتضمن أن يعمل التسلسل (serialization) للبيانات بشكل صحيح، وتلتقط مخالفات الحدود في وقت التصريف (compile time) بدلًا من وقت التشغيل. وفي النهاية، ستملك أنماطًا لبناء مكوّنات خادم React تكون سريعة ومتينة في آن واحد.
 
-## فهم حدود المكوّنات
+## Understanding the boundaries (حدود المكوّنات)
 
 تقدّم مكوّنات خادم React ثلاثة أنواع من المكوّنات:
 
@@ -39,7 +39,7 @@ export function AddToCartButton({ productId }: { productId: string }) {
 
 يظهر التحدي عند تمرير البيانات بين هذه الحدود. لنجعل ذلك آمنًا النوع.
 
-## إنشاء عقود أنواع قابلة للتسلسل
+## Serializable type contracts (عقود قابلة للتسلسل)
 
 أولًا، نحتاج إلى أنواع تمثّل البيانات القابلة للتسلسل فقط. إليك نوعًا مساعدًا يُزيل القيم غير القابلة للتسلسل:
 
@@ -82,7 +82,7 @@ type ValidProduct = EnsureSerializable<SerializableProduct>; // ✅ Compiles
 
 هذا النمط يلتقط مشكلات التسلسل في وقت التصريف بدلًا من وقت التشغيل.
 
-## حرّاس الأنواع الخاصة بالخادم والعميل
+## Server and client type guards (حرّاس الأنواع)
 
 يمكننا إنشاء حدود أقوى باستخدام حلّ الوحدات (module resolution) في TypeScript والأنواع الموسومة (branded types):
 
@@ -141,7 +141,7 @@ export async function getProductsForClient(): Promise<ClientSafeProduct[]> {
 }
 ```
 
-## فرض حدود المكوّنات عبر الخصائص (props)
+## Enforcing boundaries through props (عبر الخصائص)
 
 لننشئ أنواع غلاف تفرض الاستخدام الصحيح للخصائص:
 
@@ -198,7 +198,7 @@ export function ProductClientCard(
 }} />
 ```
 
-## التحقق في وقت التشغيل باستخدام Zod
+## Runtime checks with Zod (وقت التشغيل)
 
 للتطبيقات الإنتاج، ادمج TypeScript مع التحقق في وقت التشغيل باستخدام Zod:
 
@@ -245,9 +245,9 @@ export default async function ProductList() {
 
 يمنحك هذا أمانًا في وقت التصريف وفي وقت_runtime معًا لحدود المكوّنات لديك.
 
-## التعامل مع أنماط التسلسل المعقّدة
+## Complex serialization shapes (أنماط معقّدة)
 
-### الاتحاديات المُميَّزة (Discriminated Unions)
+### Discriminated unions (الاتحاديات المُميَّزة)
 
 عند تمرير حالة معقّدة، استخدم الاتحاديات المُميَّزة للحفاظ على أمان النوع:
 
@@ -272,7 +272,7 @@ export function ProductDisplay({
 }
 ```
 
-### هياكل البيانات المتداخلة
+### Nested data structures (هياكل متداخلة)
 
 للكائنات المتداخلة بعمق، أنشئ أدوات تسلسل تكرارية (recursive):
 
@@ -303,9 +303,9 @@ type SafeComplexData = DeepSerializable<ComplexServerData>;
 // Result: { user: { profile: { createdAt: string; preferences: { theme: string; notifications: boolean } } } }
 ```
 
-## الأخطاء الشائعة وحلولها
+## Common errors and fixes (أخطاء شائعة)
 
-### تمرير بيانات الخادم بالخطأ
+### Passing server data wrongly (بيانات الخادم)
 
 ```typescript
 // ❌ Common mistake - passing server objects directly
@@ -326,7 +326,7 @@ export default async function GoodExample() {
 }
 ```
 
-### استيرادات خاصة ببيئة معيّنة
+### Environment-specific imports (استيرادات خاصة)
 
 ```typescript
 // server-utils.ts - mark as server-only
@@ -348,7 +348,7 @@ export function trackUserInteraction(event: string) {
 >
 > دائمًا ثبّت حزمتَي `server-only` و`client-only` لفرض حدود البيئة في وقت البناء.
 
-## نمط تطبيق واقعي
+## A real app pattern (نمط تطبيق)
 
 إليك نمطًا كاملًا لتطبيق إنتاج:
 
@@ -418,7 +418,7 @@ export function UserProfileClient({
 - ✅ تحققًا في وقت التشغيل عند الحاجة
 - ✅ اختبارًا سهلًا لكل مكوّن على حدة
 
-## الخطوات التالية
+## Next steps (الخطوات التالية)
 
 الآن وقد كانت لديك حدود آمنة النوع بين مكوّنات الخادم والعميل، يمكنك:
 

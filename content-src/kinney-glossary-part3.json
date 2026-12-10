@@ -54,6 +54,11 @@
       "firstPage": "react-performance--micro-frontend-performance"
     },
     {
+      "en": "PropTypes",
+      "ar": "PropTypes",
+      "firstPage": "react-typescript--migrating-from-proptypes"
+    },
+    {
       "en": "React Compiler",
       "ar": "مُصرّف React",
       "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
@@ -67,6 +72,11 @@
       "en": "ReactNode",
       "ar": "ReactNode",
       "firstPage": "react-typescript--jsx-types-reactnode-reactelement"
+    },
+    {
+      "en": "Result pattern",
+      "ar": "نمط Result",
+      "firstPage": "react-typescript--advanced-error-handling-patterns"
     },
     {
       "en": "SEO ranking factor",
@@ -829,6 +839,11 @@
       "firstPage": "react-performance--useactionstate-performance"
     },
     {
+      "en": "display name",
+      "ar": "اسم العرض",
+      "firstPage": "react-typescript--dev-tools-and-type-driven-dx"
+    },
+    {
       "en": "displayName",
       "ar": "اسم العرض",
       "firstPage": "react-typescript--forwardref-memo-and-displayname"
@@ -942,6 +957,11 @@
       "en": "equality function",
       "ar": "دالة التساوي",
       "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
+    },
+    {
+      "en": "error boundary",
+      "ar": "حدّ الأخطاء",
+      "firstPage": "react-typescript--error-boundaries-and-suspense-boundaries"
     },
     {
       "en": "escape hatch",
@@ -1084,6 +1104,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "function overload",
+      "ar": "الحمل الزائد للدالة",
+      "firstPage": "react-typescript--function-overloads-in-react"
+    },
+    {
       "en": "garbage collector",
       "ar": "جامع المهملات",
       "firstPage": "react-performance--memory-management-deep-dive"
@@ -1212,6 +1237,11 @@
       "en": "immutable assets",
       "ar": "الأصول غير القابلة للتغيير",
       "firstPage": "react-performance--cdn-caching-immutable-assets"
+    },
+    {
+      "en": "imperative DOM",
+      "ar": "الـ DOM الأمْرِيّة",
+      "firstPage": "react-typescript--flushsync-and-imperative-dom"
     },
     {
       "en": "imperative handle",
@@ -1609,6 +1639,11 @@
       "firstPage": "python-ai--dreambooth"
     },
     {
+      "en": "module declaration",
+      "ar": "إقرار الوحدة",
+      "firstPage": "react-typescript--assets-and-module-declarations"
+    },
+    {
       "en": "module resolution",
       "ar": "حلّ الوحدات",
       "firstPage": "react-typescript--module-resolution-and-paths"
@@ -1627,6 +1662,16 @@
       "en": "multi-head attention",
       "ar": "الانتباه متعدد الرؤوس",
       "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "multi-runtime",
+      "ar": "تعدّد عوالم التشغيل",
+      "firstPage": "react-typescript--edge-ssr-and-runtime-types"
+    },
+    {
+      "en": "mutation",
+      "ar": "الطفرة",
+      "firstPage": "react-typescript--react-query-trpc"
     },
     {
       "en": "mutation phase",
@@ -1844,6 +1889,11 @@
       "firstPage": "react-performance--swc-speedy-web-compiler"
     },
     {
+      "en": "polymorphic",
+      "ar": "متعدد الأشكال",
+      "firstPage": "react-typescript--migrating-from-proptypes"
+    },
+    {
       "en": "polymorphic component",
       "ar": "المكوّن متعدد الأشكال",
       "firstPage": "react-typescript--polymorphic-components-and-as-prop"
@@ -1882,6 +1932,11 @@
       "en": "precision",
       "ar": "الإحكام",
       "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "prefetching",
+      "ar": "الجلب المسبق",
+      "firstPage": "react-typescript--react-query-trpc"
     },
     {
       "en": "preinit",
@@ -2194,6 +2249,11 @@
       "firstPage": "python-ai--image-to-image"
     },
     {
+      "en": "resource factory",
+      "ar": "مصنع الموارد",
+      "firstPage": "react-typescript--the-use-hook-and-suspense-typing"
+    },
+    {
       "en": "response time",
       "ar": "زمن استجابة",
       "firstPage": "react-performance--core-web-vitals-for-react"
@@ -2224,6 +2284,11 @@
       "firstPage": "python-ai--attention-mechanism"
     },
     {
+      "en": "runtime validation",
+      "ar": "التحقّق وقت التشغيل",
+      "firstPage": "react-typescript--data-fetching-and-runtime-validation"
+    },
+    {
       "en": "satisfies operator",
       "ar": "معامل satisfies",
       "firstPage": "react-typescript--advanced-type-tricks-for-react"
@@ -2242,6 +2307,11 @@
       "en": "schedulers",
       "ar": "المجدولات",
       "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "schema",
+      "ar": "المخطّط",
+      "firstPage": "react-typescript--data-fetching-and-runtime-validation"
     },
     {
       "en": "security vulnerabilities",
@@ -2289,9 +2359,19 @@
       "firstPage": "python-ai--attention-mechanism"
     },
     {
+      "en": "serializable",
+      "ar": "قابل للتسلسل",
+      "firstPage": "react-typescript--react-server-components-types"
+    },
+    {
       "en": "serialization",
       "ar": "تسلسل الخصائص",
       "firstPage": "react-performance--react-server-components-rsc"
+    },
+    {
+      "en": "server action",
+      "ar": "إجراء الخادم",
+      "firstPage": "react-typescript--rsc-server-actions"
     },
     {
       "en": "server-sent events",
@@ -2574,6 +2654,11 @@
       "firstPage": "python-ai--tokenization"
     },
     {
+      "en": "test factory",
+      "ar": "مصنع الاختبار",
+      "firstPage": "react-typescript--typescript-react-testing"
+    },
+    {
       "en": "test prompts",
       "ar": "أوامر الاختبار",
       "firstPage": "python-ai--dreambooth"
@@ -2627,6 +2712,11 @@
       "en": "time efficiency",
       "ar": "كفاءة الوقت",
       "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "time slicing",
+      "ar": "تقطيع الوقت",
+      "firstPage": "react-typescript--concurrent-features-typing-patterns"
     },
     {
       "en": "time-slicing",
@@ -2737,6 +2827,16 @@
       "en": "tsconfig",
       "ar": "ملف ضبط TypeScript",
       "firstPage": "react-typescript--tsconfig-deep-dive-react"
+    },
+    {
+      "en": "type assertion",
+      "ar": "تأكيد نوعي",
+      "firstPage": "react-typescript--debugging-typescript-errors-guide"
+    },
+    {
+      "en": "type coverage",
+      "ar": "تغطية الأنواع",
+      "firstPage": "react-typescript--type-level-testing-in-practice"
     },
     {
       "en": "type guard",

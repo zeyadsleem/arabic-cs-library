@@ -6,11 +6,11 @@ title: "دليل تصحيح أخطاء TypeScript"
 
 فكّر في أخطاء TypeScript على أنها صديقٌ مُفرط في المضاهرة إنما يحاول مساعدتك فعلًا. قد يكون كثير الكلام ومُزعجًا أحيانًا، لكنه يشير غالبًا بضبطٍ إلى ما الخطأ—كل ما تحتاجه أن تعرف كيف تُصغي.
 
-## فهم لغة أخطاء TypeScript
+## Reading TypeScript errors (فهم اللغة)
 
 قبل الخوض في أخطاء بعينها، لنفهم كيف يوصل TypeScript المشكلات إليك.
 
-### تشريح خطأ TypeScript
+### Anatomy of an error (تشريح الخطأ)
 
 ```typescript
 // Let's trigger a complex error
@@ -51,7 +51,7 @@ processUser(user);
 3. **لماذا وقع**: «Types of property 'role' are incompatible»
 4. **المشكلة بعينها**: النوع '«user»' غير قابل للإسناد إلى النوع '«admin»'
 
-### قراءة أخطاء الأنواع المعقّدة
+### Reading complex type errors (أخطاء معقّدة)
 
 ```typescript
 // A more complex example
@@ -89,7 +89,7 @@ updateConfig({} as Config, {
 
 **نصيحة محترفين**: ابدأ من أعمق خطأ وتقدّم نحو الخارج. هنا، `123` رقم، بينما `username` يتوقّع نصًّا (string).
 
-## الأخطاء الشائعة في React مع TypeScript
+## Common React errors (الأخطاء الشائعة)
 
 لنتعامل مع الأخطاء التي ستواجهها أكثر من غيرها في تطوير React.
 
@@ -209,7 +209,7 @@ type CardProps = {
 } & React.ComponentPropsWithoutRef<'div'>;
 ```
 
-## أخطاء معالجات الأحداث
+## Event handler errors (معالجات الأحداث)
 
 معالجات الأحداث مصدرٌ شائع لاستفزاز TypeScript.
 
@@ -253,7 +253,7 @@ function Button() {
 }
 ```
 
-### أخطاء أنواع أحداث النماذج
+### Form event type errors (أحداث النماذج)
 
 ```typescript
 // ❌ Common form errors
@@ -287,7 +287,7 @@ function Form() {
 }
 ```
 
-## أخطاء المكوّنات العامة
+## Generic component errors (المكوّنات العامة)
 
 قد تُنتج الأنواع العامة (generics) من أويلر الأخطاء أكثر إرباكًا.
 
@@ -358,7 +358,7 @@ function List({ items }: { items: ListItem[] }) {
 }
 ```
 
-## أخطاء الخُطّافات
+## Hook errors (أخطاء الخُطّافات)
 
 قد تُنتج الخُطّافات (hooks) المخصّصة أخطاء TypeScript فريدة من نوعها.
 
@@ -444,7 +444,7 @@ function useFormField(name?: string) {
 }
 ```
 
-## أخطاء `async` و `Promise`
+## async errors (أخطاء async و Promise)
 
 تحتاج العمليات غير المتزامنة (async) في مكوّنات React إلى معالجة خاصة.
 
@@ -481,11 +481,11 @@ const UserProfile = lazy(async () => {
 });
 ```
 
-## تقنيات التصحيح المتقدّمة
+## Advanced debugging techniques (تقنيات متقدّمة)
 
 حين لا تفشل الحلول البسيطة بل لا تكفي، استخدم هذه القنوات المتقدّمة.
 
-### التشخيص عبر التأكيدات النوعية
+### Diagnosing with type assertions (التأكيدات النوعية)
 
 ```typescript
 // Temporary type assertions for debugging
@@ -512,7 +512,7 @@ function ComplexComponent({ data }: { data: unknown }) {
 }
 ```
 
-### استخدام مُحدِّدات الأنواع للتشخيص
+### Type probes for diagnosis (مُحدِّدات الأنواع)
 
 ```typescript
 // Create detailed type guards
@@ -554,7 +554,7 @@ function UserCard({ data }: { data: unknown }) {
 }
 ```
 
-### استخراج الأنواع المعقّدة
+### Extracting complex types (استخراج الأنواع)
 
 ```typescript
 // When types get too complex, extract and simplify
@@ -571,7 +571,7 @@ const debugProps: ButtonProps = {
 };
 ```
 
-## فكّ تشفير رسائل الأخطاء
+## Decoding error messages (فكّ التشفير)
 
 إليك مُفكِّكًا للأنماط الشائعة من أخطاء TypeScript:
 
@@ -640,9 +640,9 @@ const doubled = numbers.map(n => parseInt(n.toString()));
 <button onClick={() => doSomething('arg')} />
 ```
 
-## أدوات لرسائل أخطاء أفضل
+## Tools for better messages (أدوات رسائل أفضل)
 
-### مترجم أخطاء TypeScript
+### An error translator (مترجم الأخطاء)
 
 ```typescript
 // Use the @typescript/error-translator
@@ -651,7 +651,7 @@ const doubled = numbers.map(n => parseInt(n.toString()));
 // Or use online: https://ts-error-translator.vercel.app/
 ```
 
-### مُبلِّغ أخطاء مخصّص
+### A custom reporter (مُبلِّغ مخصّص)
 
 ```typescript
 // Create your own error formatter
@@ -672,7 +672,7 @@ class TypeScriptErrorFormatter {
 }
 ```
 
-### إعداد IDE من أجل رسائل أخطاء أفضل
+### IDE setup (إعداد IDE)
 
 ```json
 // .vscode/settings.json
@@ -686,9 +686,9 @@ class TypeScriptErrorFormatter {
 }
 ```
 
-## مزالق شائعة وحلولها
+## Common traps (مزالق شائعة)
 
-### React.FC مقابل تعريف الدالة
+### React.FC versus functions (مقارنة React.FC)
 
 ```typescript
 // ❌ React.FC can cause issues
@@ -715,7 +715,7 @@ const colors = ['red', 'green', 'blue'] as const;
 type Color = (typeof colors)[number]; // 'red' | 'green' | 'blue'
 ```
 
-### توقيعات الفهارس
+### Index signatures (توقيعات الفهارس)
 
 ```typescript
 // ❌ Too permissive
@@ -735,7 +735,7 @@ type Data = Record<string, unknown>;
 type StrictData = Map<string, string>;
 ```
 
-## سير عمل التصحيح
+## A debugging workflow (سير العمل)
 
 إليك نهجًا منهجيًا لتصحيح أخطاء TypeScript:
 
@@ -769,7 +769,7 @@ function debuggingWorkflow() {
 }
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 قد تبدو أخطاء TypeScript مرهبةً في البداية، لكنها في الحقيقة أعزّ أصدقائك في التقاط الأعطال قبل بلوغها الإنتاج. والمفتاح هو تعلّم قراءتها منهجيًا، وفهم الأنماط الشائعة، ومعرفة الإصلاحات الصحيحة. وبالتقنيات في هذا الدليل، ستنتقل من اشمئزازك نحو أخطاء TypeScript إلى تقديرك للشبكة الأمنية التي توفّرها.
 

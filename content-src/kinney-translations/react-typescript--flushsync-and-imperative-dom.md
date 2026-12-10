@@ -6,7 +6,7 @@ title: "`flushSync` والـ DOM الأمْرِيّ مع الأنواع"
 
 يُجبِر `flushSync` React على تفريغ التحديثات تزامنيًّا بدلًا من تجميعها معًا، بينما تستخدم أنماط الـ DOM الأمْرِيّة مراجع (refs) لمعالجة عناصر DOM مباشرةً. وكلاهما مخارج هروب من النموذج الإعلاني لـ React—أدوات قوية ينبغي استخدامها باقتصاد ودواعٍ وجيهة.
 
-## فهم التحديثات غير المتزامنة في React
+## Async updates in React (فهم التحديثات)
 
 قبل الغوص في `flushSync`، لنفهم أولًا لماذا تُجمّع React التحديثات أصلًا. تجمع React تحديثات حالة متعددة معًا لتفادي إعادة التصيير (re-render) غير اللازمة، وهو ما يُحسّن الأداء لكنه قد يخلق تحديات توقيت:
 
@@ -33,7 +33,7 @@ function AsyncExample() {
 
 التجميع هو عادةً ما تريد، لكن أحيانًا تحتاج أن تجري التحديثات فورًا—وهنا يقطع `flushSync` عزمًا.
 
-## متى تستخدم `flushSync`
+## When to use `flushSync` (متى تستخدمه)
 
 يُجبِر `flushSync` React على تفريغ التحديثات إلى الـ DOM تزامنيًّا. فاستعمله باقتصاد في هذه الحالات بعينها:
 
@@ -46,7 +46,7 @@ function AsyncExample() {
 >
 > قد يُضرّ `flushSync` بالأداء بمنع تحسينات React. لا تستخدمه إلا إذا كان عندك شرط توقيت بعينه.
 
-## استخدام `flushSync` الأساسي مع الأنواع
+## Basic typed `flushSync` usage (الاستخدام الأساسي)
 
 هكذا تستخدم `flushSync` مع أنواع TypeScript سليمة:
 
@@ -109,7 +109,7 @@ function TodoList() {
 }
 ```
 
-## مثال واقعي: إدارة التركيز في النافذة المنبثقة
+## A real modal focus example (إدارة التركيز)
 
 هذا مثال تطبيقي يضمن فيه `flushSync` إدارة التركيز في نافذة منبثقة (modal):
 
@@ -179,11 +179,11 @@ function App() {
 }
 ```
 
-## أنماط الـ DOM الأمْرِيّة مع الأنواع
+## Typed imperative DOM patterns (أنماط الـ DOM)
 
 أحيانًا تحتاج معالجة عناصر DOM مباشرةً. وهذه أنماط شائعة بأنواع TypeScript سليمة:
 
-### خُطّاف مخصّص للتركيز على المدخلات
+### A focus hook (خُطّاف مخصّص)
 
 ```typescript
 import { useRef, useCallback, type RefObject } from 'react';
@@ -242,7 +242,7 @@ function SearchForm() {
 }
 ```
 
-### قياس DOM بالأنواع
+### Typed DOM measurement (قياس DOM)
 
 ```typescript
 import { useState, useRef, useCallback, type RefObject } from 'react';
@@ -318,7 +318,7 @@ function ResizableBox() {
 }
 ```
 
-## مثال عن التنسيق مع الحركات
+## Coordinating with animations (التنسيق مع الحركات)
 
 هكذا تنسّق بين تغيّرات حالة React ومكتبات الحركات (animation):
 
@@ -421,9 +421,9 @@ function TodoApp() {
 }
 ```
 
-## مزالق شائعة وأفضل الممارسات
+## Traps and best practices (مزالق شائعة)
 
-### ❌ سيّئ: الإفراط في استخدام `flushSync`
+### Bad: overusing `flushSync` (الإفراط)
 
 ```typescript
 // Don't do this - unnecessary flushSync usage
@@ -441,7 +441,7 @@ function BadCounter() {
 }
 ```
 
-### ✅ جيّد: استخدام `flushSync` استراتيجيًّا
+### Good: using it strategically (استراتيجيًّا)
 
 ```typescript
 // Do this - flushSync only when you need DOM coordination
@@ -481,14 +481,14 @@ function GoodInfiniteScroll() {
 }
 ```
 
-### نصائح سلامة الأنواع
+### Type safety tips (سلامة الأنواع)
 
 1. **استخدم أنواع عناصر محدّدة**: `RefObject<HTMLInputElement>` بدلًا من `RefObject<HTMLElement>`
 2. **افحص null**: افحص `ref.current` دومًا قبل استخدامها
 3. **حدّد نوع استدعاءات الحركات** (callbacks): استخدم أنواع أحداث مناسبة لأحداث الحركة
 4. **قيود الأنواع العامة**: استخدم قيودًا مثل `T extends HTMLElement` للخُطّافات (hooks) القابلة لإعادة الاستخدام
 
-## اعتبارات الأداء
+## Performance considerations (اعتبارات الأداء)
 
 يتجاوز `flushSync` تحسينات React للأداء، فاستخدمه بحكمة:
 
@@ -511,7 +511,7 @@ flushSync(() => setLoading(false));
 flushSync(() => setError(null));
 ```
 
-## متى تستخدم `useLayoutEffect` بدلًا منه
+## When to use `useLayoutEffect` instead (بدلًا منه)
 
 أحيانًا يكون `useLayoutEffect` خيارًا أفضل من `flushSync`:
 
@@ -543,11 +543,11 @@ function AutoResizeTextarea() {
 }
 ```
 
-## حالات استخدام في الواقع™
+## Real use cases (حالات الاستخدام)
 
 هذه بعض السيناريوهات المطبِّقة التي تلمع فيها هذه الأنماط:
 
-### التحقّق من النموذج مع التركيز
+### Form validation with focus (التحقّق من النموذج)
 
 ```typescript
 interface FormError {
@@ -604,7 +604,7 @@ function ValidatedForm() {
 }
 ```
 
-### محتوى ديناميكي مع الحفاظ على موضع التمرير
+### Dynamic content and scroll position (موضع التمرير)
 
 ```typescript
 function ChatMessages() {
@@ -657,7 +657,7 @@ function ChatMessages() {
 }
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 أنماط `flushSync` والـ DOM الأمْرِيّة مخارج هروب قويّة من النموذج الإعلاني في React. استخدمها حين تحتاج دقّة في التوقيت لإدارة التركيز، أو قياسات الـ DOM، أو تنسيق الحركات—لكن قِس أثر الأداء دومًا، وفكّر هل تعمل البدائل الإعلانية على غرارها.
 
