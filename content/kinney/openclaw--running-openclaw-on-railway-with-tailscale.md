@@ -29,7 +29,7 @@ source: "https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-wi
 >
 > في [الاتصال بـ OpenClaw بأمان عبر Tailscale](https://stevekinney.com/courses/openclaw/connecting-securely-with-tailscale)، تدير البوابة Tailscale بنفسها عبر `gateway.tailscale.mode: serve`. ويتطلب ذلك أن يعمل Tailscale على الجهاز نفسه الذي تعمل عليه البوابة. وهذا لا ينجح على Railway، لذا تحصل Tailscale على خدمة خاصة بها ويبقى تكامل OpenClaw المدمج معطّلًا. الأفكار واحدة، أما طريقة الربط فمختلفة.
 
-## لماذا خدمة Tailscale منفصلة؟
+## Why a Separate Tailscale Service? (لماذا خدمة Tailscale منفصلة؟)
 
 ثمة أمور قليلة تجعل Railway مختلفًا عن خادم VPS:
 
@@ -39,13 +39,13 @@ source: "https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-wi
 
 لذا تشغّل خدمة `tailscale` برنامج Tailscale في وضع **الشبكات في فضاء المستخدم (userspace networking)**، وتنضم إلى شبكة tailnet كجهاز قائم بذاته باسم `openclaw`، وتمرّر الاتصالات عبر شبكة Railway الخاصة إلى البوابة.
 
-### لماذا TCP الخام لا وسيط HTTP؟
+### Why raw TCP and not an HTTP proxy (لماذا TCP الخام لا وسيط HTTP؟)
 
 يستطيع Tailscale Serve التمرير بطريقتين. الطريقة البديهية هي وسيط عكسي (reverse proxy) لـ HTTP، لكنها تضيف ترويسات `X-Forwarded-*` و`Tailscale-User-*` إلى كل طلب. وترفض البوابة الطلبات التي تحمل تلك الترويسات إلا إذا جاءت من وسيط أُخبرت بالثقة به، كما أن عنوان IP الخاص بحاوية Tailscale يتغيّر مع كل عملية نشر. وستنتهي إلى الثقة بنطاق كامل من شبكة Railway، أو إلى الاصطدام بخطأ `Proxy client attribution is required`.
 
 هذا القالب يمرّر **TCP الخام** بدلًا من ذلك. فالبايتات تمر كما هي دون تغيير، لذا ترى البوابة عميلًا عاديًا على الشبكة الخاصة بلا أي ادعاءات ممرَّرة، ولا شيء موثوق يمكن تزويره. ولا يزال TLS يُعالج في Tailscale على المنفذ 443، باستخدام شهادة شبكة tailnet الحقيقية.
 
-## قبل أن تبدأ
+## Before You Start (قبل أن تبدأ)
 
 ستحتاج إلى:
 
@@ -57,7 +57,7 @@ source: "https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-wi
 >
 > لا تستطيع البوابة الارتباط إلا بـ IPv4، وبيئات Railway التي أُنشئت قبل 2025-10-16 تُحلّ أسماء المضيفين الخاصة فيها إلى IPv6 فقط. وبيئة `production` في مشروع جديد سليمة. أما بيئة قديمة فسيفشل اتصالها.
 
-## الخطوة 1: جهّز سياسة الوصول لشبكة tailnet
+## Step 1: Prepare Your Tailnet’s Access Policy (الخطوة 1: جهّز سياسة الوصول لشبكة tailnet)
 
 افعل ذلك قبل نشر أي شيء. في [وحدة تحكم الإدارة](https://login.tailscale.com/admin)، افتح **ضوابط الوصول (Access controls)** وأضف وسمًا (tag)، مع منح (grant) لا يسمح لأحد سواك بالوصول إلى البوابة. واستبدل `you@example.com` بتسجيل الدخول الخاص بك في Tailscale:
 
@@ -81,9 +81,9 @@ source: "https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-wi
 - إذا كانت سياستك لا تزال تحوي قاعدة السماح الشاملة الافتراضية (`"src": ["*"], "dst": ["*:*"]`)، فإن **كل عضو في شبكة tailnet يستطيع الوصول إلى البوابة**. فضيِّقها.
 - لا يحصل جهاز `openclaw` الجديد على أي منح خاص به، لذا حتى لو اختُرقت البوابة لما استطاعت فتح اتصالات بأي شيء آخر في شبكة tailnet.
 
-## الخطوة 2: ولّد مفتاح مصادقة
+## Step 2: Generate an Auth Key (الخطوة 2: ولّد مفتاح مصادقة)
 
-تحتاج خدمة `tailscale` إلى مفتاح يُستخدم مرة واحدة كي تنضم إلى شبكة tailnet دون أن يسجّل أحد الدخول يدويًا. اذهب إلى **الإعدادات (Settings) → المفاتيح (Keys) → توليد مفتاح مصادقة (Generate auth key)**.
+تحتاج خدمة `tailscale` إلى مفتاح يُستخدم مرة واحدة كي تنضم إلى شبكة tailnet دون أن يسجّل أحد الدخول يدويًا. اذهب إلى **الإعدادات (Settings) → المفاتيح (Keys) → توليد **auth key (مفتاح مصادقة)** (Generate auth key)**.
 
 ![مربّع الحوار Generate auth key في Tailscale وفيه مفاتيح تبديل الخيارات Reusable وEphemeral وTags.](/images/kinney/32fcd84b09c248cb.webp)
 
@@ -103,7 +103,7 @@ source: "https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-wi
 >
 > عامل المفتاح كأنه كلمة مرور. فمن يملكه يستطيع إضافة جهاز إلى شبكة tailnet. لا تلصقه في محادثة ولا تُثبّته في المستودع، واستخدم انتهاء الصلاحية ليوم واحد كي يصبح المفتاح المسرَّب عديم القيمة سريعًا.
 
-### تفضّل عدم الوسم؟ {#prefer-not-to-tag}
+### Prefer Not to Tag? (تفضّل عدم الوسم؟) {#prefer-not-to-tag}
 
 الوسم مستحسن، لكنه ليس مطلوبًا. وإن كنت تفضّل عدم تعديل `tagOwners` في سياستك، فاترك **Tags** معطّلًا في مربع الحوار وستنضم العقدة كجهاز عادي يملكه مستخدمك. وكل ما عدا ذلك في هذا الدرس يعمل. وثمة ثلاثة أشياء تتغير:
 
@@ -122,7 +122,7 @@ source: "https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-wi
 
 بالنسبة إلى بوابة تستطيع تشغيل الأوامر، الوسم تأمين رخيص. أما على شبكة tailnet شخصية صغيرة بسياسة محكمة، فالاستغناء عنه مقايضة معقولة.
 
-## الخطوة 3: انشر القالب
+## Step 3: Deploy the Template (الخطوة 3: انشر القالب)
 
 افتح [قالب بوابة OpenClaw الخاصة](https://railway.com/deploy/openclaw-private-gateway?referralCode=kinney) على Railway واملأ متغيرين:
 
@@ -141,7 +141,7 @@ source: "https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-wi
 >
 > يصف المستودع الخدمتين أيضًا بـ Railway Infrastructure as Code في `.railway/railway.ts`. استخدم ذلك إن كنت تنوي تغيير الشيفرة. ويشرح `DEPLOYMENT.md` في القالب ذلك خطوة بخطوة.
 
-## الخطوة 4: تحقق من جهة شبكة tailnet
+## Step 4: Check the Tailnet Side (الخطوة 4: تحقق من جهة شبكة tailnet)
 
 من جهاز على شبكة tailnet تسمح به سياستك:
 
@@ -152,11 +152,11 @@ curl -fsS https://openclaw.<your-tailnet>.ts.net/healthz
 
 ينبغي أن تحصل على رد من `tailscale ping`، وأن يطبع `curl` القيمة `{"ok":true,"status":"live"}`. وقد يستغرق أول طلب HTTPS بضع ثوانٍ بينما يصدر Tailscale الشهادة.
 
-ثم شغّل الأمر `curl` نفسه من جهاز **لا** تسمح به سياستك. ينبغي أن تنتهي المهلة. فذلك هو عمل سياسة الوصول؛ فتحقق منها بعناية تماثل عنايتك بحالة النجاح.
+ثم شغّل الأمر `curl` نفسه من جهاز **لا** تسمح به سياستك. ينبغي أن تنتهي المهلة. فذلك هو عمل **access policy (سياسة الوصول)**؛ فتحقق منها بعناية تماثل عنايتك بحالة النجاح.
 
 وأخيرًا، افتح لوحة تحكم Railway وانظر إلى **الإعدادات (Settings) → الشبكات (Networking)** في كل خدمة. لا ينبغي أن يوجد أي نطاق ولا أي وسيط TCP في أي منهما.
 
-## الخطوة 5: أكمل إعداد البوابة
+## Step 5: Finish Setting Up the Gateway (الخطوة 5: أكمل إعداد البوابة)
 
 في هذه المرحلة تعمل البوابة، لكن ليس لديها مزوّد نماذج بعد. اربط Railway CLI بالمشروع، وسجّل مفتاح SSH، وتأكد من قدرتك على الوصول إلى الحاوية:
 
@@ -191,7 +191,7 @@ railway ssh --service openclaw -- openclaw agent --agent main --message "Reply w
 
 لمزوّد غير Anthropic، اضبط متغير مفتاحه بدلًا من ذلك وغيّر `--auth-choice`. ويسرد `openclaw onboard --help` الخيارات.
 
-## الخطوة 6: صِل أجهزتك
+## Step 6: Connect Your Devices (الخطوة 6: صِل أجهزتك)
 
 كل شيء يستخدم عنوانًا واحدًا. استخدم العنوان الآمن `wss://`:
 
@@ -201,7 +201,7 @@ wss://openclaw.<your-tailnet>.ts.net
 
 وثمة بديل نصي صريح (plaintext) على `ws://openclaw.<your-tailnet>.ts.net:18789`. لا تزال حركة المرور مشفّرة بـ WireGuard داخل شبكة tailnet، لكن فضّل `wss://` إلا إذا كانت شبكة tailnet لا تستطيع إصدار شهادات HTTPS.
 
-### تطبيق macOS
+### The macOS app (تطبيق macOS)
 
 1. في شريط القوائم، افتح **الاتصال… (Connection…)**.
 2. تحت **OpenClaw runs**، اختر **بعيد (Remote — مضيف آخر)**.
@@ -211,7 +211,7 @@ wss://openclaw.<your-tailnet>.ts.net
 
 يبلّغ الاختبار الأول عن لزوم الاقتران (pairing). وهذا متوقع.
 
-### وافق على الجهاز
+### Approve the device (وافق على الجهاز)
 
 تُعدّ اتصالات شبكة tailnet اتصالات بعيدة، لذا لا يُوافق على شيء تلقائيًا. وافق على كل طلب معلّق من البوابة:
 
@@ -222,23 +222,23 @@ railway ssh --service openclaw -- openclaw devices approve <requestId>
 
 يرفع تطبيق Mac طلبين، أحدهما لدور المشغّل (operator) والآخر لدور العقدة (node). وافق على كليهما. ثم سيطلب إذنًا لكشف الأوامر على جهاز Mac، بما في ذلك تشغيل أوامر shell. اقرأ ذلك الطلب بعناية قبل الموافقة. ويشرح [درس العقدة المقترنة](https://stevekinney.com/courses/openclaw/connecting-a-remote-node) ما توافق عليه.
 
-### المتصفحات والهواتف
+### Browsers and phones (المتصفحات والهواتف)
 
 - **متصفح:** افتح `https://openclaw.<your-tailnet>.ts.net/` على جهاز في شبكة tailnet وسجّل الدخول برمز البوابة. كل ملف تعريف في المتصفح يُعدّ جهازًا منفصلًا، لذا وافق عليه بالطريقة نفسها.
 - **iOS وAndroid:** بعد وضع الهاتف على شبكة tailnet، شغّل `railway ssh --service openclaw -- openclaw qr` وامسح الرمز في تطبيق OpenClaw. أضف `--limited` لحجب الوصول الإداري عن الهاتف. ويحتوي الرمز على رمز قصير الأمد، فلا تنشره في أي مكان.
 
 تُخزَّن سجلات الاقتران على وحدة تخزين البوابة، لذا تبقى بعد عمليات إعادة النشر.
 
-## الخطوة 7: نظّف
+## Step 7: Clean Up (الخطوة 7: نظّف)
 
-- **أزل مفتاح المصادقة.** بعد انضمام الجهاز يمكنك حذف `TS_AUTHKEY` من خدمة `tailscale`. فالمفتاح المستخدم لمرة واحدة عديم الفائدة على أي حال.
+- **أزل الـ auth key.** بعد انضمام الجهاز يمكنك حذف `TS_AUTHKEY` من خدمة `tailscale`. فالمفتاح المستخدم لمرة واحدة عديم الفائدة على أي حال.
 - **تحقق من انتهاء صلاحية المفتاح.** إن وسمت المفتاح، فإن العقدة لا تنتهي صلاحيتها أبدًا. وإن لم تفعل، فعطّل انتهاء صلاحية المفتاح على جهاز `openclaw` في وحدة تحكم الإدارة، وإلا سقط الجهاز من شبكة tailnet بعد 180 يومًا.
 - **فعّل النسخ الاحتياطي.** في كل خدمة، افتح **النسخ الاحتياطي (Backups)** وفعّل النسخ الاحتياطي اليومي. فوحدة تخزين `openclaw` تحوي رموز OAuth وسجلات الاقتران وسجل المحادثات.
 - **التدقيق.** شغّل التدقيق الأمني وتأكد من أنه يعود نظيفًا: <code><span class="line"><span style="color:#82AAFF;font-style:italic">railway</span><span style="color:#ECC48D"> ssh</span><span style="color:#82AAFF"> --service</span><span style="color:#ECC48D"> openclaw</span><span style="color:#82AAFF"> --</span><span style="color:#ECC48D"> openclaw</span><span style="color:#ECC48D"> security</span><span style="color:#ECC48D"> audit</span></span></code>
 
 ثم تابع بقية الدورة: [أضف قناة](https://stevekinney.com/courses/openclaw/adding-telegram-as-a-channel) و[اختر سياسة رسائل مباشرة](https://stevekinney.com/courses/openclaw/choosing-a-dm-policy)، وشدّد ما يُسمح للوكيل بتشغيله.
 
-## كيف تعمل خدمة Tailscale
+## How the Tailscale Service Works (كيف تعمل خدمة Tailscale)
 
 لا تحتاج إلى لمس أي من هذا لاستخدام القالب، لكنه يفسّر السلوك. فخدمة `tailscale` تُبنى من ملف Dockerfile صغير فوق صورة Tailscale الرسمية، إضافة إلى إعداد Serve مضمَّن في الصورة لأن Railway لا يستطيع تركيب ملفات داخل خدمة:
 
@@ -276,7 +276,7 @@ railway ssh --service openclaw -- openclaw devices approve <requestId>
 
 ولأن هوية العقدة تعيش على وحدة تخزين، تحافظ عمليات إعادة النشر وإعادة التشغيل على الجهاز والعنوان والشهادة نفسها.
 
-## من يعرف من أنت؟
+## Who Knows Who You Are? (من يعرف من أنت؟)
 
 حين تتصل من جهاز Mac وهاتفك ومتصفح، فمن الطبيعي أن تفترض أن شيئًا ما يعرف أنها كلها أنت. وثمة ثلاث طبقات مختلفة تعرف كل منها شيئًا مختلفًا، ويستحق الأمر إبقاءها واضحة.
 
@@ -306,13 +306,13 @@ railway ssh --service openclaw -- openclaw devices approve <requestId>
 
 إعداد [الدرس السابق](https://stevekinney.com/courses/openclaw/connecting-securely-with-tailscale) يعمل بشكل مختلف. فحين يعمل Tailscale على مضيف البوابة، يستطيع OpenClaw أن يسأل الخادم الخفي المحلي لـ Tailscale عن هوية المتصل ويستخدم ذلك لتسجيل الدخول إلى واجهة التحكم (Control UI). وRailway لا يستطيع فعل ذلك، وهي المقايضة التي تقبلها لإبقاء البوابة خارج الإنترنت العام هناك.
 
-## مقايضات يجب معرفتها
+## Trade-offs to Know About (مقايضات يجب معرفتها)
 
 - **الجميع يتشاركون عنوان IP واحدًا.** فالبوابة ترى كل عميل على شبكة tailnet كعنوان IP الخاص بخدمة Tailscale. ولن تُظهر سجلاتها أي جهاز اتصل (ستُظهره سجلات Tailscale)، وتقييد محاولات تسجيل الدخول الفاشلة مشترك. فعشر محاولات سيئة في دقيقة تقفل **كل** أجهزتك خمس دقائق.
 - **من يملك وصولًا إلى Railway يملك صدفة جذر (root shell).** فأعضاء المشروع يستطيعون الدخول إلى الحاويات عبر `railway ssh`. ووحدة التخزين تحوي الرموز والسجل، فحدّد من يكون في المشروع.
 - **لا تفعّل Funnel لهذه العقدة أبدًا.** فاختبارات القالب تفشل إن فعّل إعداد Serve خاصية Funnel أو تحوّل إلى وسيط HTTP.
 
-## استكشاف الأخطاء وإصلاحها
+## Troubleshooting (استكشاف الأخطاء وإصلاحها)
 
 ابدأ بالسجلات:
 
@@ -333,7 +333,7 @@ railway logs --service openclaw
 | `Proxy client attribution is required` (403) | شيء ما يضيف ترويسات ممرَّرة، غالبًا لأن إعداد Serve غُيّر إلى وسيط HTTP. أعد تمرير TCP الخام. ولا تضف وكلاء موثوقين. |
 | `401 Unauthorized` في كل مكان | الرمز خاطئ أو بُدّل، أو أن تقييد المعدل أقفل الجميع. انتظر خمس دقائق. |
 
-### إن كانت Tailscale متوقفة
+### If Tailscale Is Down (إن كانت Tailscale متوقفة)
 
 توفّر بوابة SSH في Railway بديلًا للطوارئ. ويحتاج إلى حساب Railway في المشروع ومفتاح SSH مسجّل. انسخ معرّف نسخة خدمة `openclaw` (اضغط ⌘K في لوحة التحكم واختر **نسخ معرّف نسخة الخدمة (Copy Service Instance ID)**)، ثم مرّر منفذ البوابة:
 

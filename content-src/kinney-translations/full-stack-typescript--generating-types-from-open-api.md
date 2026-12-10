@@ -10,7 +10,7 @@ npx openapi-typescript ./openapi.json -o src/api.types.ts
 
 النتائج كبيرة ومتشابكة. ويمكنك إلقاء نظرة على المخرجات [هنا](https://gist.github.com/stevekinney/a43731e45e8822bc0b7b7d814938ab27).
 
-## توليد عميل من أنواع OpenAPI
+## Generating a client from OpenAPI types (توليد عميل من أنواع OpenAPI)
 
 الآن وقد صارت لدينا الأنواع، يمكننا توليد عميل تلقائيًا. بل لم نعد نحتاج إلى Zod!
 
@@ -22,7 +22,7 @@ npx openapi-typescript openapi.json -o src/api.types.ts
 
 وهذا ينشئ ملف TypeScript بتعريفات أنواع تطابق بنية API لديك.
 
-### إنشاء عميل API آمن الأنواع
+### Create a type-safe API client (إنشاء عميل API آمن الأنواع)
 
 لنُنفّذ الآن عميل API باستخدام الأنواع المولَّدة:
 
@@ -40,11 +40,11 @@ const API_URL = 'http://localhost:4001';
 const { GET, POST, PUT, DELETE } = createClient<paths>({ baseUrl: API_URL });
 ```
 
-## تنفيذ دوال API آمنة الأنواع
+## Implement type-safe API methods (تنفيذ دوال API آمنة الأنواع)
 
 لنستبدل نداءات fetch التقليدية بدوال API متنمّطة:
 
-### جلب مجموعة (GET)
+### Fetching a collection (GET) (جلب مجموعة (GET))
 
 ```typescript
 export const fetchTasks = async (showCompleted: boolean) => {
@@ -60,7 +60,7 @@ export const fetchTasks = async (showCompleted: boolean) => {
 };
 ```
 
-### جلب مورد واحد (GET مع معامل مسار)
+### Fetching a single resource (GET with path param) (جلب مورد واحد (GET مع معامل مسار))
 
 ```typescript
 export const getTask = async (id: string) => {
@@ -76,7 +76,7 @@ export const getTask = async (id: string) => {
 };
 ```
 
-### إنشاء مورد (POST)
+### Creating a resource (POST) (إنشاء مورد (POST))
 
 ```typescript
 export const createTask = async (task: { title: string; description?: string }) => {
@@ -88,7 +88,7 @@ export const createTask = async (task: { title: string; description?: string }) 
 };
 ```
 
-### تحديث مورد (PUT)
+### Updating a resource (PUT) (تحديث مورد (PUT))
 
 ```typescript
 export const updateTask = async (
@@ -108,7 +108,7 @@ export const updateTask = async (
 };
 ```
 
-### حذف مورد (DELETE)
+### Deleting a resource (DELETE) (حذف مورد (DELETE))
 
 ```typescript
 export const deleteTask = async (id: string) => {
@@ -122,7 +122,7 @@ export const deleteTask = async (id: string) => {
 };
 ```
 
-## فوائد هذا النهج
+## Benefits of this approach (فوائد هذا النهج)
 
 1. **سلامة الأنواع**: التقاط الأخطاء في وقت التصريف بدلًا من وقت التشغيل
 2. **تجربة المطوّر**:

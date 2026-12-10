@@ -22,7 +22,7 @@ pip install -U huggingface_hub
 
 بمجرد تثبيت `huggingface_hub`، يمكنك استخدام أوامر واجهة سطر الأوامر مثل `hugging face CLI login` للتفاعل مع Hugging Face Hub من الطرفية.
 
-## تسجيل الدخول
+## Logging in (تسجيل الدخول)
 
 بعد تثبيت واجهة سطر الأوامر، ستحتاج إلى [رمز وصول](https://huggingface.co/settings/tokens). ثم يمكنك تشغيل واجهة سطر الأوامر لتسجيل الدخول.
 
