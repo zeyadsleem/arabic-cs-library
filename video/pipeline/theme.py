@@ -62,10 +62,23 @@ DEFAULT_HEAD_RIGHT = "Section by section (فصلًا فصلًا)"
 HEAD = HEAD_TMPL.format(left=DEFAULT_HEAD_LEFT, right=DEFAULT_HEAD_RIGHT)
 
 
+
+def _require_latin(value, field):
+    """A running head with no Latin in it is the bug the user caught on 1.3:
+    the Arabic-only head ships silently because the Arabic renders fine."""
+    import re
+    if not re.search(r"[A-Za-z]", value or ""):
+        raise ValueError(f"{field} has no English: {value!r}. Heads are "
+                         f"'English (عربي)'; an Arabic-only head is not allowed.")
+    return value
+
+
 def page(body, state, extra="", head_right=DEFAULT_HEAD_RIGHT,
          head_left=DEFAULT_HEAD_LEFT, fonts_href=None):
     """The 1920x1080 stage. state "A" hides .late, state "B" shows it."""
     hide = ".late{visibility:hidden}" if state == "A" else ""
+    _require_latin(head_left, "head_left")
+    _require_latin(head_right, "head_right")
     head = HEAD_TMPL.format(left=head_left, right=head_right)
     if fonts_href is None:
         import os

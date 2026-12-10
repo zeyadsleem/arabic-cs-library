@@ -31,7 +31,7 @@ def _run(cmd, **kw):
     return subprocess.run(cmd, capture_output=True, text=True, **kw)
 
 
-def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE):
+def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=None):
     """One scene -> one mp4: A, crossfade to B at reveal_at, dips at both ends."""
     sid = scene["id"]
     out = os.path.join(workdir, f"seg-{sid}.mp4")
@@ -43,17 +43,23 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE):
     reveal = float(scene.get("reveal_at") or 0)
     bar_h = 6
 
+    # Half a frame of slack so the segment can actually reach its target frame
+    # count: trim=-t at 30 fps otherwise truncates and the losses add up across
+    # a video until the whole thing is short of its planned length.
+    slack = 0.5 / fps
+    dur_x = dur + slack
+
     inputs, filters = [], []
     if b and reveal > 0:
         reveal = min(max(reveal, CROSSFADE), dur - CROSSFADE)
         inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{reveal + CROSSFADE / 2:.3f}", "-i", a]
         inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{dur - reveal + CROSSFADE / 2:.3f}", "-i", b]
         filters.append(f"[0:v]fps={fps},format=yuv420p,trim=duration={reveal + CROSSFADE / 2:.3f},setpts=PTS-STARTPTS[a]")
-        filters.append(f"[1:v]fps={fps},format=yuv420p,trim=duration={dur - reveal + CROSSFADE / 2:.3f},setpts=PTS-STARTPTS[b]")
+        filters.append(f"[1:v]fps={fps},format=yuv420p,trim=duration={dur_x - reveal + CROSSFADE / 2:.3f},setpts=PTS-STARTPTS[b]")
         filters.append(f"[a][b]xfade=transition=fade:duration={CROSSFADE}:offset={reveal - CROSSFADE / 2:.3f}[base]")
     else:
-        inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{dur:.3f}", "-i", a]
-        filters.append(f"[0:v]fps={fps},format=yuv420p,trim=duration={dur:.3f},setpts=PTS-STARTPTS[base]")
+        inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{dur_x:.3f}", "-i", a]
+        filters.append(f"[0:v]fps={fps},format=yuv420p,trim=duration={dur_x:.3f},setpts=PTS-STARTPTS[base]")
 
     filters.append(f"[base]fade=t=in:st=0:d={DIP}:color={PAPER},"
                    f"fade=t=out:st={dur - DIP:.3f}:d={DIP}:color={PAPER}[faded]")
@@ -70,7 +76,8 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE):
 
     cmd = (["ffmpeg", "-y", "-v", "error", *inputs,
             "-filter_complex_script", graph, "-map", "[vout]",
-            "-t", f"{dur:.3f}", "-r", str(fps),
+            *( ["-frames:v", str(frames)] if frames else ["-t", f"{dur:.3f}"] ),
+            "-r", str(fps),
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
             "-pix_fmt", "yuv420p",
             "-x264-params", "keyint=60:min-keyint=60:scenecut=0", tmp])
@@ -129,9 +136,14 @@ def build(scenes, audio, out_mp4, workdir, poster_scene=None, poster_at=1.5):
     os.makedirs(workdir, exist_ok=True)
     total = round(sum(float(s["duration"]) for s in scenes), 3)
     offset, segments = 0.0, []
+    cum_frames = 0
+    cum_time = 0.0
     for scene in scenes:
-        segments.append(encode_segment(scene, workdir, total, offset))
-        offset = round(offset + float(scene["duration"]), 3)
+        cum_time = round(cum_time + float(scene["duration"]), 3)
+        want = round(cum_time * FPS) - cum_frames
+        cum_frames += want
+        segments.append(encode_segment(scene, workdir, total, offset, frames=want))
+        offset = cum_time
     concat_and_mux(segments, audio, out_mp4, workdir, total)
 
     poster_path = None

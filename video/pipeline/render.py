@@ -23,8 +23,12 @@ PROBE_JS = r"""
 window.addEventListener('load', async () => {
   try { await document.fonts.ready; } catch (e) {}
   const families = ['Reem Kufi', 'IBM Plex Sans Arabic', 'Noto Naskh Arabic', 'IBM Plex Mono'];
+  // Check each family against text it is actually meant to set. The Arabic
+  // faces are subsetted to Arabic only, so the default Latin sample reports
+  // them as not loaded even when they are.
+  const sample = { 'IBM Plex Mono': 'Aa 0123' };
   const fonts = {};
-  for (const f of families) fonts[f] = document.fonts.check('16px "' + f + '"');
+  for (const f of families) fonts[f] = document.fonts.check('16px "' + f + '"', sample[f] || 'أبج');
   const overflow = [];
   const nodes = document.querySelectorAll('h1, .eyebrow, .it .t, .naskh, pre, .head div, .stat .v, .k, .cap, .label, .cbody');
   nodes.forEach((el) => {
@@ -73,7 +77,10 @@ def render(html: str, out_png: str, workdir: str, name: str) -> dict:
     if not os.path.exists(shot):
         raise SystemExit(f"chrome produced no screenshot for {name}: {res.stderr[-400:]}")
 
-    dom = _chrome(["--dump-dom", "--virtual-time-budget=4000", f"file://{page_path}"])
+    dom = _chrome(["--dump-dom", "--virtual-time-budget=4000",
+                   f"--force-device-scale-factor={SCALE}",
+                   f"--window-size={STAGE[0]},{STAGE[1]}",
+                   f"file://{page_path}"])
     match = re.search(r'data-probe="([^"]*)"', dom.stdout)
     probe = {"fonts": {}, "overflow": []}
     if match:

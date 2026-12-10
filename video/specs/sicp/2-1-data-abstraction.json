@@ -1,9 +1,9 @@
 {
  "id": "sicp/2-1-data-abstraction",
  "book": "sicp",
- "title": "مقدّمة في تجريد البيانات",
- "head_left": "بنية وتفسير برامج الحاسوب",
- "head_right": "فصلًا فصلًا · القسم 2.1",
+ "title": "Data Abstraction (تجريد البيانات)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 2.1 (القسم 2.1)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -32,7 +32,8 @@
    ],
    "id": "sicp-2-1-p01",
    "narration": "في الفصل الأول كانت كل إجراءاتنا تعمل على أعداد. الآن ننتقل إلى بيانات أكثر تعقيدًا: كائنات لها أجزاء، تُركَّب وتُجرَّد كما جرّدنا الإجراءات. الفكرة نفسها تتكرّر على مستوى أعلى، وهي فكرة الفصل كلها.",
-   "reveal_at": "auto"
+   "reveal_at": "auto",
+   "title_en": "Data Abstraction"
   },
   {
    "template": "section",

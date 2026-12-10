@@ -1,9 +1,9 @@
 {
  "id": "sicp/2-2-hierarchical-data",
  "book": "sicp",
- "title": "البيانات الهرميّة وخاصّيّة الإغلاق",
- "head_left": "بنية وتفسير برامج الحاسوب",
- "head_right": "فصلًا فصلًا · القسم 2.2",
+ "title": "Hierarchical Data and the Closure Property (البيانات الهرمية وخاصية الإغلاق)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 2.2 (القسم 2.2)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -32,7 +32,8 @@
    ],
    "id": "sicp-2-2-p01",
    "narration": "بزوج واحد فقط يمكن بناء ما لا حدّ له. التسلسل سلسلة أزواج، والشجرة تسلسلٌ من أبناء، وكلٌّ منهما مبنيّ من الزوج نفسه. هذه هي خاصّيّة الإغلاق: عناصر البنية يمكن أن تكون بنًى من النوع نفسه.",
-   "reveal_at": "auto"
+   "reveal_at": "auto",
+   "title_en": "Hierarchical Data and the Closure Property"
   },
   {
    "template": "section",
