@@ -28,7 +28,7 @@ title: "المهام المركّبة"
 }
 ```
 
-- `"dependsOn": ["Task A", "Task B"]` : ستشغّل مهمة `Run A and B` المهام ذات الوسمين `Task A` و `Task B`.
+- `"dependsOn": ["Task A", "Task B"]` : ستشغّل مهمة `Run A and B` المهام ذات التسميتين `Task A` و `Task B`.
 - `"dependsOrder": "sequence"`: ستُشغَّل المهام بالترتيب المعرّف في مصفوفة `dependsOn`.
 
 ## Understanding Task Dependencies: `dependsOn` and `dependsOrder` (فهم اعتماديات المهام: `dependsOn` و `dependsOrder`)
