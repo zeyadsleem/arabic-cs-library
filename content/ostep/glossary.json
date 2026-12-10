@@ -604,6 +604,30 @@
       "firstSection": "17.3"
     },
     {
+      "en": "flash",
+      "ar": "الوميض",
+      "firstPage": "file-ssd--index",
+      "firstSection": "44"
+    },
+    {
+      "en": "flash block",
+      "ar": "كتلة وميض",
+      "firstPage": "file-ssd--index",
+      "firstSection": "44.3"
+    },
+    {
+      "en": "flash page",
+      "ar": "صفحة وميض",
+      "firstPage": "file-ssd--index",
+      "firstSection": "44.3"
+    },
+    {
+      "en": "flash translation layer (FTL)",
+      "ar": "طبقة ترجمة الوميض",
+      "firstPage": "file-ssd--index",
+      "firstSection": "44.6"
+    },
+    {
       "en": "fragmentation",
       "ar": "التجزئة",
       "firstPage": "file-ffs--index",
@@ -1943,6 +1967,12 @@
       "firstSection": "11"
     },
     {
+      "en": "TRIM",
+      "ar": "TRIM",
+      "firstPage": "file-ssd--index",
+      "firstSection": "44.8"
+    },
+    {
       "en": "turnaround time",
       "ar": "زمن الاستدارة",
       "firstPage": "cpu-sched--index",
@@ -2031,6 +2061,12 @@
       "ar": "الافتراضية",
       "firstPage": "preface--index",
       "firstSection": "preface"
+    },
+    {
+      "en": "wear leveling",
+      "ar": "موازنة البلى",
+      "firstPage": "file-ssd--index",
+      "firstSection": "44.10"
     },
     {
       "en": "work stealing",
