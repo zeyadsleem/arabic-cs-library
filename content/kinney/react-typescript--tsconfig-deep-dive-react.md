@@ -295,7 +295,7 @@ switch(action) {
 
 ## Code quality checks (جودة الشيفرة)
 
-### `"noUnusedLocals"` / `"noUnusedParameters"` (غير المستخدمة)
+### `"noUnusedLocals": false` / `"noUnusedParameters": false` (غير المستخدمة)
 
 **ما الذي يفعله:** يبلّغ عن أخطاء في المتغيّرات/المعاملات غير المستخدمة.
 
