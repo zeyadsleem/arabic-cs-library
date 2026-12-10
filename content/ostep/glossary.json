@@ -328,6 +328,12 @@
       "firstSection": "28.9"
     },
     {
+      "en": "compilation",
+      "ar": "الترجمة",
+      "firstPage": "lab-tutorial--index",
+      "firstSection": "F.2"
+    },
+    {
       "en": "completely fair scheduler (CFS)",
       "ar": "المجدول العادل تمامًا",
       "firstPage": "cpu-sched-lottery--index",
@@ -500,6 +506,12 @@
       "ar": "تجنّب الجمود",
       "firstPage": "threads-bugs--index",
       "firstSection": "32.3"
+    },
+    {
+      "en": "debugging",
+      "ar": "التنقيح",
+      "firstPage": "lab-tutorial--index",
+      "firstSection": "F.7"
     },
     {
       "en": "device driver",
@@ -1000,6 +1012,12 @@
       "firstSection": "2.6"
     },
     {
+      "en": "library",
+      "ar": "مكتبة",
+      "firstPage": "lab-tutorial--index",
+      "firstSection": "F.4"
+    },
+    {
       "en": "limited direct execution",
       "ar": "التنفيذ المباشر المحدود",
       "firstPage": "cpu-mechanisms--index",
@@ -1010,6 +1028,12 @@
       "ar": "جدول الصفحات الخطي",
       "firstPage": "vm-paging--index",
       "firstSection": "18.3"
+    },
+    {
+      "en": "linker",
+      "ar": "الرابط",
+      "firstPage": "lab-tutorial--index",
+      "firstSection": "F.4"
     },
     {
       "en": "load imbalance",
@@ -1070,6 +1094,12 @@
       "ar": "الأقل استخدامًا مؤخرًا",
       "firstPage": "vm-beyondphys-policy--index",
       "firstSection": "22.5"
+    },
+    {
+      "en": "makefile",
+      "ar": "ملف Makefile",
+      "firstPage": "lab-tutorial--index",
+      "firstSection": "F.6"
     },
     {
       "en": "mandatory access control",
