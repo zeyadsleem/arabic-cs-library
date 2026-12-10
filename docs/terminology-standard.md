@@ -137,7 +137,7 @@ These bit agents the hard way. Every course's builder probably behaves the same,
 
 ## Typos are not this pass
 
-A typo you notice while labelling goes into one defects file per course, `content/<course>/defects.md`, one line each with the page and the exact string. It gets fixed in a separate pass, not inside a terminology change: a labelling diff that also rewrites sentences cannot be reviewed.
+A typo you notice while labelling goes into one defects file per course, one line each with the page and the exact string. For an authored course the file is `content/<course>/defects.md`. For a generated course it is `content-src/<course>-defects.md`, because `scripts/build-<course>.mjs` wipes `content/<course>/` on every build: a defects file written there is deleted by the next build, and the notes it held are gone before anyone acts on them. It gets fixed in a separate pass, not inside a terminology change: a labelling diff that also rewrites sentences cannot be reviewed.
 
 ## The process
 
