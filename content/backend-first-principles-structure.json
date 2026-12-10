@@ -481,6 +481,35 @@
           "order": 3
         }
       ]
+    },
+    {
+      "key": "graceful-shutdown",
+      "title": "Graceful Shutdown",
+      "titleAr": "الإيقاف اللطيف للخادم",
+      "order": 18,
+      "sourceUrl": "https://www.youtube.com/watch?v=6rfBgphiCWM",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "ما يحدث فعلًا حين تُوقف خادمك",
+          "order": 0
+        },
+        {
+          "slug": "signals",
+          "title": "الإشارات: كيف يطلب النظام من العملية أن تتوقّف",
+          "order": 1
+        },
+        {
+          "slug": "draining",
+          "title": "أوقف الاستقبال أولًا ثم صرّف ما في الطريق",
+          "order": 2
+        },
+        {
+          "slug": "cleanup-and-timeouts",
+          "title": "التنظيف والمهل والإشارة الثانية",
+          "order": 3
+        }
+      ]
     }
   ]
 }
