@@ -2,7 +2,7 @@
 title: "Validating Schema with Middleware (التحقق من المخطط باستخدام وسيط)"
 ---
 
-يمكننا إنشاء وسيط يتيح لنا **validation (التحقق)** من جسم الطلب باستخدام مخطط Zod.
+يمكننا إنشاء وسيط يتيح لنا **validating (التحقق)** من جسم الطلب باستخدام مخطط Zod.
 
 ```typescript
 const validateBody =

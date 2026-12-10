@@ -44,7 +44,7 @@ title: "Caret and Accent Color (لون المؤشّر ولون التمييز)"
 
 ### Responsive Caret Color (لون مؤشّر استجابة)
 
-طَبِّق utilities الـ `caret-*` بشكل شرطي عند نقاط توقّف مختلفة باستخدام **responsive variants (بادئات الاستجابة)** (مثل `md:caret-lime-600`).
+طَبِّق utilities الـ `caret-*` بشكل شرطي عند نقاط توقّف مختلفة باستخدام **responsive prefixes (بادئات الاستجابة)** (مثل `md:caret-lime-600`).
 
 مثال:
 

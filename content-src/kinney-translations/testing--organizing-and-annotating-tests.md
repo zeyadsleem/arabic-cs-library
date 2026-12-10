@@ -33,8 +33,8 @@ title: "Organizing and Annotating Tests (تنظيم الاختبارات وال�
 
 ### Benefits of Using `describe` (فوائد استخدام `describe`)
 
-- **better readability (قراءة أفضل)**: التجميع المنطقي يسهّل فهم ما يُختبر.
-- **shared setup and cleanup (تهيئة وتنظيف مشتركان)**: استخدم خُطّافات مثل `beforeEach` و`afterEach` داخل كتلة `describe` للتهيئة المشتركة.
+- **Improved Readability (قراءة أفضل)**: التجميع المنطقي يسهّل فهم ما يُختبر.
+- **Shared Setup and Teardown (تهيئة وتنظيف مشتركان)**: استخدم خُطّافات مثل `beforeEach` و`afterEach` داخل كتلة `describe` للتهيئة المشتركة.
 - **selective execution (تنفيذ انتقائي)**: شغّل مجموعات اختبارات كاملة أو تجاوزها أثناء التطوير.
 - **hierarchical organization (تنظيم هرمي)**: اعكس بنية تطبيقك في اختباراتك.
 
