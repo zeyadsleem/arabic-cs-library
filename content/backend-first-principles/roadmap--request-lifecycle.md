@@ -44,6 +44,6 @@ source: "https://www.youtube.com/watch?v=0Rwb4Xmlcwc&t=433s"
 
 ## المراجع
 
-- [الفيديو: Roadmap for backend from first principles](https://www.youtube.com/watch?v=0Rwb4Xmlcwc&t=433s)
+- [الفيديو على يوتيوب](https://www.youtube.com/watch?v=0Rwb4Xmlcwc&t=433s)
 - [توثيق HTTP على MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP)
 - [مواصفة OpenAPI](https://spec.openapis.org)

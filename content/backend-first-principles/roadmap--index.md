@@ -46,7 +46,7 @@ source: "https://www.youtube.com/watch?v=0Rwb4Xmlcwc&t=0s"
 
 ## المراجع
 
-- [الفيديو: Roadmap for backend from first principles](https://www.youtube.com/watch?v=0Rwb4Xmlcwc&t=0s)
+- [الفيديو على يوتيوب](https://www.youtube.com/watch?v=0Rwb4Xmlcwc&t=0s)
 - [قائمة التشغيل الكاملة](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1)
 - [توثيق HTTP على MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP)
 - [The Twelve-Factor App](https://12factor.net)

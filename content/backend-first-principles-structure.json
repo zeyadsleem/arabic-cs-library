@@ -37,6 +37,20 @@
           "order": 0
         }
       ]
+    },
+    {
+      "key": "what-is-backend",
+      "title": "What is a Backend, how do they work and why do we need them?",
+      "titleAr": "ما الخلفية وكيف تعمل ولماذا نحتاجها",
+      "order": 2,
+      "sourceUrl": "https://www.youtube.com/watch?v=6Ss4dJD9Kzg",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "ما الخلفية، وكيف يصل إليها الطلب",
+          "order": 0
+        }
+      ]
     }
   ]
 }

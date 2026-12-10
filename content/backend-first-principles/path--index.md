@@ -34,5 +34,5 @@ source: "https://www.youtube.com/watch?v=3qFjZbFRSAU&t=0s"
 
 ## المراجع
 
-- [الفيديو: Walk the path of a true backend engineer](https://www.youtube.com/watch?v=3qFjZbFRSAU&t=0s)
+- [الفيديو على يوتيوب](https://www.youtube.com/watch?v=3qFjZbFRSAU&t=0s)
 - [قائمة التشغيل الكاملة](https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1)

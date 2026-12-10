@@ -18,6 +18,8 @@ title: "ما الخلفية، وكيف يصل إليها الطلب"
 
 والقفزة الأخيرة هي التي تُنسى عادةً: العملية نفسها. يستعمل المؤلف `pm2` لإدارة العمليات، فيرى عمليتين، واحدة للواجهة الأمامية وأخرى للخلفية. ولو ناديت `localhost:3001/users` من داخل الخادم لحصلت على الاستجابة نفسها التي حصلت عليها من الإنترنت.
 
+![مجموعة الأمان في AWS تعرض المنافذ المسموح بها: 22 و443 و80](/images/backend-first-principles/what-is-backend--index--security-group.jpg)
+
 ## لماذا يتعلّم المهندس هذا؟
 
 الجواب يظهر حين يخطئ شيء. من يعرف القفزات يعرف أين يبحث: خطأ `DNS` لا يشبه خطأ جدارٍ ناري، وخطأ `nginx` لا يشبه خطأ التطبيق، والاستجابة التي تصل من الإنترنت ولا تصل من `localhost` تعني أن المشكلة في الطبقات التي بينهما لا في الشيفرة.
@@ -30,5 +32,5 @@ title: "ما الخلفية، وكيف يصل إليها الطلب"
 
 ## المراجع
 
-- [الفيديو: What is a Backend, how do they work and why do we need them?](https://www.youtube.com/watch?v=6Ss4dJD9Kzg&t=0s)
+- [الفيديو على يوتيوب](https://www.youtube.com/watch?v=6Ss4dJD9Kzg&t=0s)
 - [نظرة عامة على نموذج العميل والخادم، MDN](https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Client-Server_overview)
