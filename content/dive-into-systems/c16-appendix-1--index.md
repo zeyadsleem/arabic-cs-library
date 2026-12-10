@@ -272,6 +272,8 @@ printf("this is a C string\n");
 
 ويعرض [الجدول 2](#TabNumericCTypes) عدد bytes التخزين، ونوع الـ values العددية المخزّنة، وكيفية إعلان variable لمجموعة متنوعة من أنواع C العددية الشائعة (لاحظ أن هذه أحجام نموذجية — إذ يعتمد العدد الدقيق للبايتات على معمارية العتاد).
 
+{#TabNumericCTypes}
+
 | اسم النوع | الحجم المعتاد | الـ values المخزّنة | كيفية الإعلان |
 | --- | --- | --- | --- |
 | `char` | byte واحد | أعداد صحيحة | `char x;` |
@@ -1466,6 +1468,8 @@ struct studentT student1, student2; // student1, student2 are struct studentT
 ```
 
 عند الوصول إلى البنى وحقولها، تأمّل بعناية أنواع الـ variables التي تستخدمها. فغالبًا ما يُدخل مبرمجو C المبتدئون أخطاءً في برامجهم لأنهم لا يراعون أنواع حقول البنى. ويعرض [الجدول 1](#TabCStructTypes) أنواع عدة expressions تتعلق بنوع `struct studentT` لدينا.
+
+{#TabCStructTypes}
 
 | الـ expression | type C |
 | --- | --- |

@@ -54,6 +54,8 @@ source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 
 تتألف أجهزة الـ storage الأساسي من **الـ memory ذات الـ access العشوائي** (RAM)، أي أن الوقت اللازم للـ access إلى الـ data لا يتأثر بموقع الـ data في الجهاز. وبعبارة أخرى، لا تحتاج RAM إلى القلق بشأن أمور مثل تحريك أجزاء إلى الموضع الصحيح أو إرجاع بكرات الشريط. وهناك نوعان شائعان من RAM، هما **الـ memory ذات الـ access العشوائي الساكنة** (SRAM) و**الـ memory ذات الـ access العشوائي الديناميكية** (DRAM)، وكلتاهما تؤدي دورًا مهمًا في الحواسيب الحديثة. ويوصّف [الجدول 1](#TabPrimaryStorage) مقاييس أداء أجهزة الـ storage الأساسي الشائعة وأنواع RAM التي تستخدمها.
 
+{#TabPrimaryStorage}
+
 | الجهاز | السعة | زمن الـ access التقريبي | نوع RAM |
 | --- | --- | --- | --- |
 | السجل | 4 - 8 bytes | < 1 نانوثانية | SRAM |
@@ -91,6 +93,8 @@ source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 والوسائط القابلة للإزالة مثل [الـ disks المرنة](https://en.wikipedia.org/wiki/Floppy_disk) و[الـ disks الضوئية](https://en.wikipedia.org/wiki/Optical_disc) شكل شائع آخر من الـ storage الثانوي. وتحتوي الـ disks المرنة مغزلًا من وسائط التسجيل المغناطيسية يدور فوق رأس قرص يقرأ محتوياته ويكتب فيها. ويعرض [الشكل 2](#FigStorageDevices) صورًا لبطاقة مثقّبة ومحرك شريط وقرص مرن. وتخزّن الـ disks الضوئية مثل CD وDVD وBlu-ray المعلومات عبر نقرات صغيرة على الـ disk. ويقرأ المشغّل الـ disk بتسليط ليزر عليه، ويؤدي وجود النقرات أو غيابها إلى انعكاس الحزمة (أو عدمه)، فيُرمَّز الصفر والواحد.
 
 #### Modern Secondary Storage (التخزين الثانوي الحديث) {#_modern_secondary_storage}
+
+{#TabSecondaryStorage}
 
 | الجهاز | السعة | زمن الـ access | معدل النقل |
 | --- | --- | --- | --- |

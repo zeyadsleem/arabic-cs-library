@@ -1526,6 +1526,8 @@ type   permissions  links  owner  group  size  modification date   name
 
 ولفهم معنى الأرقام، تأمّل كل رقم ممثّلًا كعدد ثنائي من ثلاث بتات، حيث تعني `1` منح الصلاحية وتعني `0` عدم منحها للمجموعة `rwx`. ويعرض [الجدول 1](#TabPermEncodings) بعض الأمثلة.
 
+{#TabPermEncodings}
+
 | الرقم | الثنائي | الصلاحية |
 | --- | --- | --- |
 | `7` | `111` | ضبط صلاحيات rwx |

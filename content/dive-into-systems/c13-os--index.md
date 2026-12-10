@@ -255,6 +255,8 @@ B:14
 
 وفي الواقع، قد تبدو مخرجات الـ program أيًّا من الخيارات الممكنة المعروضة في [الجدول 1](#TabParentChildOrderings) (وغالبًا ما سترى أكثر من ترتيب ممكن للمخرجات إذا شغّلت البرنامج عدة مرات). وفي [الجدول 1](#TabParentChildOrderings)، يطبع الأب `B:12` ويطبع الابن `B:14` في هذا المثال، لكن قيم PID الدقيقة ستتفاوت من تشغيل إلى آخر.
 
+{#TabParentChildOrderings}
+
 | الخيار 1 | الخيار 2 | الخيار 3 | الخيار 4 | الخيار 5 | الخيار 6 |
 | --- | --- | --- | --- | --- | --- |
 | `A` | `A` | `A` | `A` | `A` | `A` |
@@ -395,6 +397,8 @@ if (pid1 == 0 ) {       /* child 1 */
 ![الخط الزمني للتنفيذ لمثال fork-wait](https://diveintosystems.org/images/dive-into-systems/c13-os-6-forkwait.webp){#FigForkWait} الشكل 7. الخط الزمني لتنفيذ الـ program المثال، ويوضّح تسلسلاً ممكناً لاستدعاءات fork وexec وwait وexit من الـ processes الثلاث. تمثّل الخطوط المتصلة التبعيات في ترتيب التنفيذ بين الـ processes، والخطوط المتقطعة نقاط التنفيذ المتزامن. الـ process الأب هي الـ process الأم للprocess الابنة 1، والـ process الابنة 1 هي الـ process الأم للprocess الابنة 2.
 
 وبعد إجراء نداءات `fork` في هذا الـ program، تعمل الـ process الأب وprocess الابن الأولى بالتزامن، ولذلك يمكن أن يتشابك نداء `wait` في الأب مع أي instruction من instructions ابنه. فمثلًا، قد يستدعي الأب `wait` ويحجب قبل أن يستدعي ابنه `fork` لإنشاء process ابنه. ويسرد [الجدول 2](#TabOutputs) جميع المخرجات الممكنة لتشغيل الـ program المثال.
+
+{#TabOutputs}
 
 | الخيار 1 | الخيار 2 | الخيار 3 | الخيار 4 |
 | --- | --- | --- | --- |
@@ -548,6 +552,8 @@ movl $6, (%eax)        # store 6 at memory address 0x24100
 
 لنفترض أن جدول pages الـ process P1 في هذا النظام يبدو كما في [الجدول 1](#TabP1PageTable) (القيم مسرودة بالنظامين العشري والثنائي).
 
+{#TabP1PageTable}
+
 | المدخل | صالح | رقم الـ frame |
 | --- | --- | --- |
 | 0 (0b0000) | 1 | 23 (0b10111) |
@@ -583,6 +589,8 @@ movl $6, (%eax)        # store 6 at memory address 0x24100
 
 وكمثال، فكّر في نظام مثال بpages بحجم ثمانية bytes، و addresses افتراضية بسبع bits، و addresses فيزيائية بست bits.
 
+{#TabExampleProcessPageTable}
+
 | جدول pages P1 |  |  |  | جدول pages P2 |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | المدخل | صالح | رقم الـ frame |  | المدخل | صالح | رقم الـ frame |
@@ -612,6 +620,8 @@ P1: 1011001
 بعد ذلك، ولكل address افتراضي، استخدم bits رقم صفحته (p) للبحث في جدول pages الـ process عن مدخل جدول الـ pages الخاص بالـ page p. وإذا كان bit الصلاحية في المدخل مضبوطًا، فاستخدم رقم الـ frame (f) للـ bits العليا من الـ address الفيزيائي. أما الـ bits الدنيا من الـ address الفيزيائي فتأتي من bits إزاحة الـ byte (d) في الـ address الافتراضي.
 
 وتظهر النتائج في [الجدول 3](#TabAddressMappingsExample) (لاحظ أي جدول صفحات يُستخدم لترجمة كل عنوان).
+
+{#TabAddressMappingsExample}
 
 | الـ process | الـ address الافتراضي | p | d | مدخل جدول الـ pages | f | d | الـ address الفيزيائي |
 | --- | --- | --- | --- | --- | --- | --- | --- |
