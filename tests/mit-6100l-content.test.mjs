@@ -47,7 +47,7 @@ test('Every lecture ships its translated transcript before the course is labelle
     const name = `lecture-${String(lecture).padStart(2, '0')}--transcript.md`;
     const entry = texts.find(({ file }) => file === name);
     assert.ok(entry, name);
-    assert.match(entry.text, /^## صفحة المصدر 1$/mu, name);
+    assert.match(entry.text, /^## (?:Source page 1 \(صفحة المصدر 1\)|صفحة المصدر 1)$/mu, name);
   }
   assert.equal(course.status, 'translated');
   assert.equal(course.statusText, undefined);

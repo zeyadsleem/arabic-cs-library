@@ -6,13 +6,13 @@ source: "https://stevekinney.com/courses/tailwind/at-property"
 
 يستخدم Tailwind 4 قاعدة CSS `@property` داخليًا لتفعيل الميزات الحديثة وتحسينات الأداء.
 
-## ما هي `@property`؟
+## What is `@property`? (ما هي `@property`؟)
 
-تسجّل قاعدة `@property` خصائص CSS المخصّصة مع:
+تسجّل قاعدة `@property` **custom properties (خصائص CSS المخصّصة)** مع:
 
-- **تعريف النوع** (طول، لون، رقم، إلخ)
-- **القيمة الأولية**
-- **سلوك التوريث**
+- **type definition (تعريف النوع)** (طول، لون، رقم، إلخ)
+- **initial value (القيمة الأولية)**
+- **inheritance behavior (سلوك التوريث)**
 
 ```scss
 @property --my-color {
@@ -22,17 +22,17 @@ source: "https://stevekinney.com/courses/tailwind/at-property"
 }
 ```
 
-## كيف يستخدمها Tailwind
+## How Tailwind Uses It (كيف يستخدمها Tailwind)
 
 يستفيد Tailwind من `@property` داخليًا من أجل:
 
-1. **حركات التدرّجات اللونية** - انتقالات سلسة بين نقاط التدرّج
-2. **تحسين الأداء** - خاصةً في الصفحات الكبيرة
-3. **خصائص مخصّصة آمنة النوع** - تحسينات أفضل في المتصفح
+1. **gradient animations (حركات التدرّجات اللونية)** - انتقالات سلسة بين نقاط التدرّج
+2. **performance optimization (تحسين الأداء)** - خاصةً في الصفحات الكبيرة
+3. **type-safe custom properties (خصائص مخصّصة آمنة النوع)** - تحسينات أفضل في المتصفح
 
 أنت لا تكتب قواعد `@property` مباشرة - يتولّى Tailwind ذلك في الكواليس.
 
-## متطلبات المتصفح
+## Browser Requirements (متطلبات المتصفح)
 
 تعني هذه التبعية أن Tailwind 4 يتطلّب:
 
@@ -42,11 +42,11 @@ source: "https://stevekinney.com/courses/tailwind/at-property"
 
 **لا دعم للمتصفحات الأقدم.**
 
-## فروق جوهرية
+## Key Distinctions (فروق جوهرية)
 
-### `@theme` (أنت تستخدم هذا)
+### `@theme` (You use this) (أنت تستخدم هذا)
 
-عرّف رموز التصميم التي تولّد الأصناف المساعدة:
+عرّف **design tokens (رموز التصميم)** التي تولّد utilities:
 
 ```scss
 @theme {
@@ -55,13 +55,13 @@ source: "https://stevekinney.com/courses/tailwind/at-property"
 }
 ```
 
-### `@property` (Tailwind يستخدم هذا)
+### `@property` (Tailwind uses this) (Tailwind يستخدم هذا)
 
 تنفيذ داخلي للإطار يتيح ميزات CSS الحديثة.
 
-### متغيّرات `:root`
+### `:root` variables (متغيّرات `:root`)
 
-لا تزال مفيدة لمتغيّرات CSS غير المرتبطة بالأصناف المساعدة:
+لا تزال مفيدة لمتغيّرات CSS غير المرتبطة بالـ utilities:
 
 ```css
 :root {
@@ -69,7 +69,7 @@ source: "https://stevekinney.com/courses/tailwind/at-property"
 }
 ```
 
-## الأثر على شيفرتك
+## Impact on Your Code (الأثر على شيفرتك)
 
 بينما تعمل `@property` في الكواليس، فإنك تستفيد من:
 

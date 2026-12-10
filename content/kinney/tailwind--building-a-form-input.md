@@ -17,7 +17,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-form-input"
 
 إنه حقل نموذج أساسي، لكنه يبدو بسيطًا جدًا. لنحوّله إلى شيء يليق بتطبيق ويب حديث.
 
-## إضافة البنية والتخطيط
+## Adding structure and layout (إضافة البنية والتخطيط)
 
 أولًا، لنؤسس تسلسلًا بصريًا سليمًا عبر تنسيق التسمية وإضافة بعض التباعد الأساسي.
 
@@ -34,7 +34,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-form-input"
 - `font-medium`: يضيف وزن خط متوسطًا (500) لتسلسل هرمي أفضل
 - `text-slate-900`: لون شبه أسود لقراءة ممتازة
 
-## إنشاء فصل بصري
+## Creating visual separation (إنشاء فصل بصري)
 
 الآن لنضف بعض المساحة المتنفسة بين التسمية وحقل الإدخال.
 
@@ -49,7 +49,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-form-input"
 
 يمكنك إضافة هامش إلى أحد العنصرين أو كليهما، لكن يمكنك أيضًا استخدام [أدوات التباعد](https://stevekinney.com/courses/tailwind/spacing-and-dividing-utilities).
 
-## تنسيق حقل الإدخال
+## Styling the input field (تنسيق حقل الإدخال)
 
 حان وقت جعل حقل الإدخال يبدو احترافيًا بأبعاد وألوان وحدود مناسبة.
 
@@ -76,7 +76,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-form-input"
 - `py-1.5`: حشو رأسي 6px لأهداف لمس مناسبة
 - `text-slate-900`: لون نص غامق لتباين عالٍ
 
-## إضافة الحدود والمحيطات
+## Adding borders and outlines (إضافة الحدود والمحيطات)
 
 الآن لنضف حدًا مناسبًا وحالات تركيز باستخدام أدوات المحيط في Tailwind.
 
@@ -101,7 +101,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-form-input"
 
 استخدام `outline` بدلًا من `border` يمنع انزياح التخطيط ويوفر اتساقًا أفضل بين المتصفحات.
 
-## إضافة حالات التركيز
+## Adding focus states (إضافة حالات التركيز)
 
 لنضف حالة تركيز تفاعلية توفّر تغذية بصرية واضحة.
 
@@ -128,7 +128,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-form-input"
 
 سنتحدث أكثر عن [حالات التركيز](https://stevekinney.com/courses/tailwind/focus-states) بعد قليل.
 
-## تحسينات الخطوط
+## Type refinements (تحسينات الخطوط)
 
 لنحسّن الخطوط لكل من التسمية ونص حقل الإدخال، بما يشمل تنسيق النص النائب.
 

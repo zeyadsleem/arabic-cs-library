@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة PostgreSQL لـ«الترتيب والتجميع»"
+title: "PostgreSQL Example Scripts for “Sorting and Grouping” (سكربتات أمثلة PostgreSQL لـ«الترتيب والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/sorting-grouping
 ---
 
 يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات PostgreSQL.
 
-## `order by` المفهرس
+## Indexed Order By (`order by` المفهرس)
 
 ```sql
   DROP INDEX sales_date;
@@ -59,7 +59,7 @@ Sort  (cost=8.50..8.50 rows=1 width=32)
     Index Cond: (sale_date >= (now() - '1 day'::interval day))
 ```
 
-## فهرسة ASC وDESC وNULLS FIRST/LAST
+## Indexing ASC, DESC and NULLS FIRST/LAST (فهرسة ASC وDESC وNULLS FIRST/LAST)
 
 مسح الفهرس بالاتجاه المعاكس:
 
@@ -121,7 +121,7 @@ EXPLAIN
   ORDER BY sale_date ASC, product_id DESC NULLS LAST;
 ```
 
-## `group by` المفهرس
+## Indexed Group By (`group by` المفهرس)
 
 يبدو أن قاعدة بيانات PostgreSQL (من 9.0 إلى 13 على الأقل) فيها خلل صغير يجعل ما يلي لا يعمل كـ`order by` متدفق عندما يكون الفهرس بـ`NULLS LAST` كما أُنشئ أعلاه:
 

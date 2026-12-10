@@ -15,7 +15,7 @@ source: "https://stevekinney.com/courses/openclaw/gmail-and-google-calendar-inte
 >
 > يستخدم الوكيل `gog` عبر تشغيله على الجهاز الذي يستضيف البوابة، ويستخدم بيانات الاعتماد المخزّنة لمستخدم نظام التشغيل الذي يشغّل البوابة. لذا فإن كل أمر `gog` في هذا الدرس مكانه ذلك الجهاز، وبصفتك ذلك المستخدم. وإذا كانت البوابة تعمل على جهاز Mac، فالأمر مجرّد طرفيتك أنت. وإذا كانت تعمل على جهاز بعيد، فاتصل به أولًا (عبر SSH مثلًا) ونفّذ الأوامر هناك.
 
-## تثبيت gog
+## Install gog (تثبيت gog)
 
 على الجهاز الذي تشغّل عليه البوابة:
 
@@ -41,7 +41,7 @@ gog --version
 >
 > صورة قالب [Railway](https://railway.com/?referralCode=kinney) تتضمّن `gog` بالفعل، فلا شيء لتثبيته. وتشغّله عبر `railway ssh` باسم مستخدم البوابة، هكذا: `railway ssh --service openclaw -- as-node gog auth list`. ويخزّن رموزه أيضًا في ملف مشفّر يحتاج كلمة مرور تُحفظ في متغيّر Railway مغلق (`GOG_KEYRING_PASSWORD`)، وتنسخ ملف JSON لعميل OAuth إلى وحدة التخزين بدل استخدام مسار محلي. وتشير وثائق القالب إلى أن هذا التدفّق غير مُختبَر على نشر حيّ، لذا راجع `TOOLS.md` الخاص به قبل الاعتماد عليه.
 
-## إنشاء مشروع على Google Cloud
+## Create a Google Cloud project (إنشاء مشروع على Google Cloud)
 
 تحتاج إلى عميل OAuth خاص بك لتفويض الوصول إلى Google.
 
@@ -71,7 +71,7 @@ gog --version
 >
 > قد تنتهي صلاحية رموز التجديد (refresh tokens) في تطبيقات Google OAuth العاملة في وضع External/Testing بعد سبعة أيام. ولإعداد OpenClaw شخصي يعمل على المدى الطويل، ستحتاج عمومًا إلى نشر تطبيق OAuth إلى وضع In production. وهذا لا يجعله موثّقًا من Google أو مُدرجًا علنًا تلقائيًا؛ وقد تبقى قيود التطبيقات غير الموثّقة سارية.
 
-## تسجيل بيانات اعتماد OAuth
+## Register your OAuth credentials (تسجيل بيانات اعتماد OAuth)
 
 ```bash
 gog auth credentials ~/client_secret.json
@@ -79,11 +79,11 @@ gog auth credentials ~/client_secret.json
 
 يستورد هذا بيانات اعتماد عميل OAuth إلى إعدادات gog.
 
-## توثيق Gmail وCalendar
+## Authenticate Gmail and Calendar (توثيق الوصول إلى Gmail وCalendar)
 
 تعتمد طريقة التفويض على ما إذا كان الجهاز يحتوي على متصفح.
 
-### على جهاز يحتوي على متصفح
+### On a machine with a browser (على جهاز يحتوي على متصفح)
 
 إذا كانت البوابة تعمل على جهاز Mac أو حاسوب مكتبي آخر، ففوّض بالطريقة المعتادة:
 
@@ -95,7 +95,7 @@ gog auth add you@gmail.com \
 
 يأخذك gog خطوة بخطوة خلال تسجيل الدخول إلى Google والموافقة على الوصول. وإذا تصرّفت نسختك بشكل مختلف، فراجع `gog auth add --help`.
 
-### على جهاز بلا متصفح
+### On a machine without a browser (على جهاز بلا متصفح)
 
 على خادم أو داخل حاوية لا مكان لفتح صفحة تسجيل دخول، لذا استخدم تدفّق OAuth اليدوي في gog:
 
@@ -129,7 +129,7 @@ gog auth add you@gmail.com \
 
 وإذا كانت البوابة تعمل كخدمة في الخلفية، فتأكد من أن الخدمة قادرة على فتح مخزن اعتماد gog المشفّر دون طلب كلمة مرور تفاعلية. واحفظ أي كلمة مرور لسلسلة المفاتيح في مصدر أسرار محمي جيدًا.
 
-## اختبار الاتصال
+## Test the connection (اختبار الاتصال)
 
 تحقّق من المصادقة:
 
@@ -157,7 +157,7 @@ gog --readonly calendar events \
 
 ينبغي لكليهما أن يعيد JSON باستخدام حساب Google الموثّق لديك.
 
-## إتاحة التكامل لتطبيق OpenClaw
+## Make the integration available to OpenClaw (إتاحة التكامل لتطبيق OpenClaw)
 
 يحتاج OpenClaw إلى القدرة على تنفيذ `gog` وفهم واجهة أوامره.
 
@@ -206,7 +206,7 @@ Use the gog CLI to interact with Gmail and Google Calendar.
 
 تثبت هذه الاختبارات أن OpenClaw، لا طرفيتك وحدها، قادر على الوصول إلى الخدمتين.
 
-## إشعارات Gmail: خطوة تالية اختيارية
+## Gmail notifications: Optional next step (إشعارات Gmail: خطوة تالية اختيارية)
 
 بمجرد أن يعمل الوصول عند الطلب، يمكنك تهيئة إشعارات Gmail التلقائية باستخدام:
 
@@ -225,7 +225,7 @@ openclaw webhooks gmail setup \
 
 في الوقت الحالي، سأتخطّى الإشعارات الفورية. فإحاطة صباحية مجدولة يمكنها الاستعلام من Gmail وCalendar مباشرة دون إضافة خطافات ويب واردة.
 
-## Gmail مقابل Google Workspace
+## Gmail vs. Google Workspace (الفرق بين حساب Gmail العادي وGoogle Workspace)
 
 لحساب `@gmail.com` عادي، يكفي OAuth مع عميل Desktop.
 

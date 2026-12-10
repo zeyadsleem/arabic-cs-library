@@ -4,15 +4,15 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 ---
 
-يوفّر Tailwind 4.0 أصنافًا مساعِدة للتحكّم في `caret-color` (مؤشّر الإدخال النصي) و`accent-color` (عناصر التحكم في النماذج مثل مربّعات الاختيار وأزرار الاختيار) مباشرةً داخل HTML لديك.
+يوفّر Tailwind 4.0 **utilities (أصنافًا مساعدة)** للتحكّم في **caret color (لون المؤشّر)** و**accent color (لون التمييز)** مباشرةً داخل HTML لديك.
 
-## لون المؤشّر
+## Caret Color (لون المؤشّر)
 
-تنسّق `caret-color` المؤشّر الوامض في حقول الإدخال ومناطق النص. وتقابل أصناف Tailwind هذه الخاصية في CSS، مستخدمةً ألوان سمةتك أو قيمًا مخصّصة.
+تنسّق `caret-color` المؤشّر الوامض في حقول الإدخال ومناطق النص. وتقابل utilities الـ Tailwind هذه الخاصية في CSS، مستخدمةً ألوان سمةتك أو قيمًا مخصّصة.
 
-### ضبط لون المؤشّر بالأصناف المساعِدة
+### Setting Caret Color with Utilities (ضبط لون المؤشّر بالأصناف المساعِدة)
 
-استخدم أصناف `caret-*` (مثل `caret-blue-600`، `caret-sky-400`) لضبط لون المؤشّر.
+استخدم utilities الـ `caret-*` (مثل `caret-blue-600`، `caret-sky-400`) لضبط لون المؤشّر.
 
 مثال:
 
@@ -24,9 +24,9 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 
 يولّد هذا CSS على نحو `caret-color: var(--color-rose-500);`. كما أنّ أصنافًا مثل `caret-inherit` و`caret-current` و`caret-transparent` متاحة أيضًا.
 
-### استخدام القيم المخصّصة
+### Using Custom Values (استخدام القيم المخصّصة)
 
-للألوان المحدّدة غير الموجودة في سمتك، استخدم صيغة القيمة التعسّفية: `caret-[<value>]`.
+للألوان المحدّدة غير الموجودة في سمتك، استخدم صيغة **arbitrary value (القيمة التعسّفية)**: `caret-[<value>]`.
 
 ```css
 :root {
@@ -44,9 +44,9 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 <input type="text" class="border caret-[var(--custom-cursor-color)]" />
 ```
 
-### لون مؤشّر استجابة
+### Responsive Caret Color (لون مؤشّر استجابة)
 
-طَبِّق أصناف `caret-*` بشكل شرطي عند نقاط توقّف مختلفة باستخدام بادئات الاستجابة (مثل `md:caret-lime-600`).
+طَبِّق utilities الـ `caret-*` بشكل شرطي عند نقاط توقّف مختلفة باستخدام **responsive variants (بادئات الاستجابة)** (مثل `md:caret-lime-600`).
 
 مثال:
 
@@ -56,7 +56,7 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 <input type="text" class="border caret-rose-500 md:caret-lime-600" />
 ```
 
-### تخصيص مقياس لون المؤشّر
+### Customizing the Caret Color Scale (تخصيص مقياس لون المؤشّر)
 
 وسّع مقياس الألوان الافتراضي أو تجاوزه في ملف CSS الرئيسي باستخدام التوجيه `@theme` وفضاء الاسم `--color-*`.
 
@@ -72,13 +72,13 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 يجعل هذا `caret-midnight` و`caret-tahiti` متاحين. وهذان يصبحان متغيّرات CSS (مثل `--color-midnight: #1a1a2e;`).
 ولاستبدال المقياس الافتراضي، استخدم `--color-*: initial;` قبل تعريف القيم المخصّصة.
 
-## لون التمييز
+## Accent Color (لون التمييز)
 
 يخصّص `accent-color` لون عناصر التحكم في النماذج التي يولّدها المتصفّح.
 
-### ضبط لون التمييز بالأصناف المساعِدة
+### Setting Accent Color with Utilities (ضبط لون التمييز بالأصناف المساعِدة)
 
-استخدم أصناف `accent-*` (مثل `accent-indigo-500`) المشتقّة من لوحة ألوان سمةتك.
+استخدم utilities الـ `accent-*` (مثل `accent-indigo-500`) المشتقّة من لوحة ألوان سمةتك.
 
 مثال:
 
@@ -90,7 +90,7 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 
 يولّد هذا `accent-color: var(--color-rose-500);`. كما أنّ `accent-inherit` و`accent-current` و`accent-transparent` متاحة أيضًا.
 
-### تغيير العتامة
+### Changing Opacity (تغيير العتامة)
 
 اضبط عتامة لون التمييز بـ`/<number>` (مثل `accent-blue-500/50`). ودعم المتصفحات لعتامة لون التمييز محدود (في Firefox بشكل أساسي).
 
@@ -100,9 +100,9 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 <input type="checkbox" class="accent-blue-500/50" />
 ```
 
-### استخدام القيم المخصّصة
+### Using Custom Values (استخدام القيم المخصّصة)
 
-استخدم صيغة القيمة التعسّفية `accent-[<value>]` لألوان تمييز مخصّصة.
+استخدم صيغة arbitrary value `accent-[<value>]` لألوان تمييز مخصّصة.
 
 *استخدام القيم المخصّصة — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/a4bc8565d8676d670451894942469eb4e43316835a145efb71abb15d05507d84.html)[CSS](#playground-css-caret-vars)*
 
@@ -111,9 +111,9 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 <input type="checkbox" class="accent-[var(--brand-color)]" />
 ```
 
-### لون تمييز استجابة
+### Responsive Accent Color (لون تمييز استجابة)
 
-طَبِّق أصناف `accent-*` بشكل شرطي عند نقاط توقّف مختلفة (مثل `lg:accent-pink-500`).
+طَبِّق utilities الـ `accent-*` بشكل شرطي عند نقاط توقّف مختلفة (مثل `lg:accent-pink-500`).
 
 *لون تمييز استجابة — المثال 7 — [افتح المثال](https://stevekinney.com/generated/playgrounds/f73f6a474403f6c58cc3c307aab422716ef44c7d4a125c8b712c99896875752c.html)*
 
@@ -121,7 +121,7 @@ source: "https://stevekinney.com/courses/tailwind/caret-and-accent-color"
 <input type="checkbox" class="accent-blue-500 lg:accent-pink-500" />
 ```
 
-### تخصيص مقياس لون التمييز
+### Customizing the Accent Color Scale (تخصيص مقياس لون التمييز)
 
 خصّص مقياس ألوانك لألوان التمييز باستخدام `@theme` وفضاء الاسم `--color-*` في CSS لديك.
 

@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة Db2 (LUW) لـ«الاختبار وقابلية التوسع»"
+title: "Db2 (LUW) Example Scripts for “Testing and Scalability” (سكربتات أمثلة Db2 (LUW) لـ«الاختبار وقابلية التوسع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/db2/performance-testing-scalability
 ---
 
 يحتوي هذا القسم على شيفرة `create` و`insert` وPL/SQL لتشغيل اختبار قابلية التوسع من [الفصل 3*الأداء وقابلية التوسع*](/book/use-the-index-luke/sql-testing-scalability/index) في قاعدة بيانات Db2 (LUW).
 
-#### تحذير
+#### Warning (تحذير)
 
 ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من سجلات الإعادة (redo logs).
 

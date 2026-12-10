@@ -1,5 +1,5 @@
 ---
-title: "الدوال المعرّفة من المستخدم"
+title: "User-Defined Functions (الدوال المعرّفة من المستخدم)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/functions/user-defined-functions
 ---
@@ -28,7 +28,7 @@ SELECT first_name, last_name, get_age(date_of_birth)
 
 يسرد الاستعلام جميع الموظفين الذين عمرهم 42 سنة. واستخدام فهرس قائم على دالة فكرة بديهية لتحسين هذا الاستعلام، لكنك لا تستطيع استخدام الدالة `GET_AGE` في تعريف الفهرس لأنها ليست *حتمية* (deterministic). ويعني ذلك أن نتيجة نداء الدالة لا تحدّدها معاملاتها تحدّداً كاملاً. ولا يمكن فهرسة إلا الدوال التي تعيد النتيجة نفسها دائماً للمعاملات نفسها—أي الدوال الحتمية.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-user-defined&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -36,7 +36,7 @@ SELECT first_name, last_name, get_age(date_of_birth)
 
 وإلى جانب *كونها* حتمية، تشترط قاعدتا بيانات PostgreSQL وOracle أن تُعلَن الدوال *حتمية* عند استخدامها في فهرس، لذا عليك استخدام الكلمة المفتاحية `DETERMINISTIC` (في Oracle) أو `IMMUTABLE` (في PostgreSQL).
 
-#### تنبيه
+#### Caution (تنبيه)
 
 تثق قاعدتا بيانات PostgreSQL وOracle بإعلانَي `DETERMINISTIC` أو `IMMUTABLE`—أي أنها تثق بالمطوّر.
 
@@ -44,10 +44,10 @@ SELECT first_name, last_name, get_age(date_of_birth)
 
 ومن الأمثلة الأخرى على الدوال التي لا يمكن «فهرستها» مولّدات الأرقام العشوائية والدوال التي تعتمد على متغيّرات البيئة.
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 لا تستطيع Db2 (LUW) استخدام الدوال المعرّفة من المستخدم في الفهارس (ولا حتى إذا كانت حتمية).
 
-#### فكّر في الأمر
+#### Think About It (فكّر في الأمر)
 
 كيف يمكنك مع ذلك استخدام فهرس لتحسين استعلام عن جميع الموظفين الذين عمرهم 42 سنة؟

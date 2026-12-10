@@ -4,7 +4,7 @@ lang: ar
 ---
 
 # **Instructor Insights (حوار مع المدرّسة آنّا بيل)**
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 - صفحة الحوار الرسمية على OCW: [Instructor Insights](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/instructor-insights/)
 - الفيديو الأصلي: [YouTube — MIT OCW](https://www.youtube.com/watch?v=p8918BiV01c) (لم يُرفع إلى هذه المكتبة)
@@ -13,13 +13,13 @@ lang: ar
 
 **منهج الترجمة:** نُقل نص صفحة الحوار كاملًا دون اختصار ولا تلخيص، مع إبقاء المصطلح الإنجليزي أساسًا وإرداف المقابل العربي بين قوسين عند أول ورود في الصفحة. الفيديو الأصلي غير مرفوع هنا؛ يُشار إليه برابطه الرسمي فقط.
 
-## الفيديو
+## **Video (الفيديو)**
 
 <iframe width="640" height="360" src="https://www.youtube-nocookie.com/embed/p8918BiV01c" title="حوار مع المدرّسة آنّا بيل — Instructor Insights" frameborder="0" allowfullscreen></iframe>
 
 > **ملاحظة المترجم:** هذا هو المورد الوحيد من نوع الفيديو في هذه الصفحة، وهو فيديو من إنتاج MIT. لم يُرفع أيّ جزء منه إلى المكتبة؛ الرابط أعلاه يشير إلى المصدر الرسمي على OCW.
 
-## نص الحوار
+## **Dialogue transcript (نص الحوار)**
 
 تعرّف على بايثون، و**growth mindset (عقلية النمو)**، واستخدامات **rubber ducks (بطة المطاط)**، في هذا الحوار مع المدرّسة في MIT، ****Ana Bell (آنّا بيل)****، المضمَّن أدناه.
 

@@ -1,5 +1,5 @@
 ---
-title: "عبارة where"
+title: "The Where Clause (عبارة where)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause
 ---
@@ -10,7 +10,7 @@ source: https://use-the-index-luke.com/sql/where-clause
 
 يشرح هذا الفصل كيف تؤثر مختلف المعاملات في استخدام الفهرس، وكيف نضمن أن يكون الفهرس صالحاً لأكبر عدد ممكن من الاستعلامات. ويعرض القسم الأخير أنماطاً مضادة شائعة (anti-patterns) ويقدّم بدائل تحقق أداءً أفضل.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[معامل التساوي](/book/use-the-index-luke/sql-where-clause-the-equals-operator/index)* — بحث دقيق بالمفتاح*[المفاتيح الأساسية](/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/index)* — التحقق من استخدام الفهرس
 2. *[المفاتيح المُسلسلة](/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index)* — فهارس متعددة الأعمدة

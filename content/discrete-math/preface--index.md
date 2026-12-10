@@ -1,5 +1,5 @@
 ---
-title: "تصدير"
+title: "Preface Preface (تصدير)"
 lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/preface.html
 ---

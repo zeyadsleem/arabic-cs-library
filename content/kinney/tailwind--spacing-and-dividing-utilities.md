@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/spacing-and-dividing-utilities"
 ---
 
-## المسافة
+## Spacing (المسافة)
 
 تضيف أداة `space-` هوامش ثابتة بين العناصر التابعة.
 
@@ -15,7 +15,7 @@ source: "https://stevekinney.com/courses/tailwind/spacing-and-dividing-utilities
 - **الاتجاه**: `space-x-{n}` (أفقي)، `space-y-{n}` (رأسي)
 - **بلا حواف خارجية**: لا تؤثر على هوامش العنصر الأول أو الأخير
 
-### التباعد الرأسي
+### Vertical spacing (التباعد الرأسي)
 
 *التباعد الرأسي — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7e0f2e5e6889514a9d1a2b1fa8748eab558f05c6840d7f0ebf7865a87e8fcbc3.html)*
 
@@ -28,7 +28,7 @@ source: "https://stevekinney.com/courses/tailwind/spacing-and-dividing-utilities
 </div>
 ```
 
-### التباعد الأفقي
+### Horizontal spacing (التباعد الأفقي)
 
 *التباعد الأفقي — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/a94c30cee9d37fbb10d7bc364d9c499482f9a53727a290c017e62fffaef2821b.html)*
 
@@ -63,7 +63,7 @@ source: "https://stevekinney.com/courses/tailwind/spacing-and-dividing-utilities
 >
 > لكن بصراحة، على الأرجح أن الأمر لا يهم.
 
-## الفصل
+## Dividing (الفصل)
 
 تضيف أداة `divide` حدودًا بين العناصر التابعة بوصفها فواصل.
 
@@ -91,22 +91,22 @@ source: "https://stevekinney.com/courses/tailwind/spacing-and-dividing-utilities
 </div>
 ```
 
-## المقارنة والتباين
+## Comparing the two (المقارنة والتباين)
 
-### كل من space *و* divide
+### Both Space *and* Divide (المسافة والفواصل معًا)
 
 - تدير التباعد بين العناصر التابعة
 - تدعم المتغيّرات المتجاوبة
 - تمتلك اتجاهي `-x` و`-y`
 - قابلة للتخصيص عبر `@theme`
 
-### space
+### space (المسافة) {#space}
 
 - تضيف **هوامش** بين العناصر
 - تؤثر على كل العناصر التابعة (بما فيها الأول والأخير)
 - مثال: `space-x-4`
 
-### divide
+### divide (الفواصل) {#divide}
 
 - تضيف **حدودًا** بوصفها فواصل
 - تتخطى الحافتين الأولى والأخيرة تلقائيًا

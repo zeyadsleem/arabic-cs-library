@@ -1,5 +1,5 @@
 ---
-title: "آثار حجم البيانات في الأداء"
+title: "Performance Impacts of Data Volume (آثار حجم البيانات في الأداء)"
 lang: ar
 source: https://use-the-index-luke.com/sql/testing-scalability/data-volume
 ---
@@ -21,7 +21,7 @@ SELECT count(*)
 
 هناك فرق كبير في الأداء بين صيغتَي الفهرسة. وما زال زمن الاستجابة في الحالتين أقل بكثير من عُشر ثانية، لذا فالاستعلام الأبطأ على الأرجح سريع بما يكفي في معظم الحالات. غير أن مخطط الأداء يعرض نقطة اختبار واحدة فقط. ومناقشة قابلية التوسع تعني النظر في أثر الأداء عند تغيير المعاملات البيئية — مثل حجم البيانات.
 
-#### مهم
+#### Important (مهم)
 
 تُظهر قابلية التوسع اعتماد الأداء على عوامل مثل حجم البيانات.
 
@@ -29,11 +29,11 @@ SELECT count(*)
 
 ويعرض [الشكل 3.2](#fig-scale-data) زمن الاستجابة بدلالة رقم `SECTION` — أي مع حجم بيانات متنامٍ.
 
-## الشكل 3.2 قابلية التوسع حسب حجم البيانات
+## Figure 3.2 Scalability by Data Volume (الشكل 3.2 قابلية التوسع حسب حجم البيانات)
 
 يُظهر المخطط نمو زمن الاستجابة في الفهرسين. وفي الجهة اليمنى من المخطط، عندما يصبح حجم البيانات مئة ضعف، يحتاج الاستعلام الأسرع أكثر من ضعف زمنه الأصلي، بينما ارتفع زمن استجابة الاستعلام الأبطأ بمقدار 20 ضعفاً إلى أكثر من ثانية.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 في [الملحق ج، «*المخطط التوضيحي*»](/book/use-the-index-luke/sql-example-schema/index) السكربتات اللازمة لتكرار هذا الاختبار في قاعدة بيانات [Oracle](/book/use-the-index-luke/sql-example-schema-oracle-performance-testing-scalability/index) أو [PostgreSQL](/book/use-the-index-luke/sql-example-schema-postgresql-performance-testing-scalability/index) أو [SQL Server](/book/use-the-index-luke/sql-example-schema-sql-server-performance-testing-scalability/index).
 
@@ -130,13 +130,13 @@ SQL Server ![](https://use-the-index-luke.com/images/use-the-index-luke/sql-test
 
 يبدو أننا نواجه «[تجربة الفهرس البطيء](/book/use-the-index-luke/sql-anatomy-slow-indexes/index)»: فالاستعلام بطيء رغم استخدامه فهرساً. ومع ذلك لم نعد نصدّق خرافة «[الفهرس المتدهور](/book/use-the-index-luke/sql-myth-directory-indexes-can-degenerate/index)». وبدلاً من ذلك نتذكر المكوّنين اللذين يجعلان البحث في الفهرس بطيئاً: (1) الوصول إلى الجدول، (2) ومسح نطاق فهرس واسع.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-scale-data&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
 ولا تُظهر أي من خطتي التنفيذ عملية `TABLE ACCESS BY INDEX ROWID`، لذا لا بد أن إحداهما تمسح نطاق فهرس أوسع من الأخرى. فأين تُظهر خطة التنفيذ نطاق الفهرس الممسوح؟ في معلومات المُسندات طبعاً!
 
-#### نصيحة
+#### Tip (نصيحة)
 
 انتبه إلى معلومات المُسندات.
 
@@ -244,13 +244,13 @@ SQL Server ![](https://use-the-index-luke.com/images/use-the-index-luke/sql-test
 
 تشير مُسندات `WHERE` في خطة التنفيذ الأولى إلى مُسندات ترشيح الفهرس — فهي لا تضيّق نطاق الفهرس الممسوح. وتعرض خطة التنفيذ الثانية المُسندين معاً تحت `SEEK`، وهو مصطلح SQL Server لمُسندات الوصول.
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 بُسِّطت خطة التنفيذ للوضوح. ويشرح [الملحق](/book/use-the-index-luke/sql-explain-plan-oracle-filter-predicates/index) تفاصيل قسم «Predicate Information» في خطة تنفيذ Oracle.
 
 والفرق واضح الآن: لا يُعدّ من الشروط إلا الشرط على `SECTION` مُسند وصول عند استخدام فهرس `SCALE_SLOW`. وتقرأ قاعدة البيانات جميع صفوف القسم وتستبعد ما لا يطابق مُسند الترشيح على `ID2`، فينمو زمن الاستجابة مع عدد صفوف القسم. أما مع فهرس `SCALE_FAST` فتستخدم قاعدة البيانات جميع الشروط كمُسندات وصول، فينمو زمن الاستجابة مع عدد الصفوف المختارة.
 
-#### مهم
+#### Important (مهم)
 
 مُسندات الترشيح كأجهزة ذخيرة غير منفجرة؛ يمكن أن تنفجر في أي وقت.
 
@@ -272,7 +272,7 @@ CREATE INDEX scale_fast ON scale_data (section, id2, id1)
 
 أُضيف العمود `ID1` فقط ليكون لهذا الفهرس الحجم نفسه الذي لـ`SCALE_SLOW` — وإلا فقد يخطر لك أن الحجم هو سبب الفرق.
 
-#### روابط
+#### Links (روابط)
 
 - شرح مُسندات ترشيح الفهرس: [شروط أكبر من وأصغر من وBetween](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index)
 - العثور على مُسندات ترشيح الفهرس في [قاعدة بيانات Oracle](/book/use-the-index-luke/sql-explain-plan-oracle-filter-predicates/index) و[PostgreSQL](/book/use-the-index-luke/sql-explain-plan-postgresql-filter-predicates/index) و[SQL Server](/book/use-the-index-luke/sql-explain-plan-sql-server-filter-predicates/index).

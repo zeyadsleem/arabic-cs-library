@@ -1,10 +1,10 @@
 ---
-title: "أمثلة SQLite"
+title: "SQLite (أمثلة SQLite)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sqlite
 ---
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-sqlite-where-clause/index)*
 2. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-sqlite-join/index)*

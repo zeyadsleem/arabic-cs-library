@@ -1,10 +1,10 @@
 ---
-title: "تعريف الحوسبة {#compchap }"
+title: "Defining Computation (تعريف الحوسبة {#compchap })"
 lang: ar
 source: https://introtcs.org/
 ---
 
-# تعريف الحوسبة {#compchap }
+# Defining computation {#compchap } (تعريف الحوسبة) {#compchap }
 
 ># {.objectives  }
 * أن ترى كيف يمكن نمذجة الحوسبة بدقّة.
@@ -58,7 +58,7 @@ source: https://introtcs.org/
 :::
 
 
-## تعريف الحوسبة
+## Defining computation (تعريف الحوسبة)
 
 
 
@@ -124,7 +124,7 @@ __تعريف إجرائي للخوارزمية:__ _الخوارزمية_ (algori
 ![/images/introtcs/lec_03_computation-6.webp](/images/introtcs/original-compcharoverview.webp){#compchapoverviewfig  }
 
 
-## الحساب باستخدام AND وOR وNOT. { #andornotsec }
+## Computing using AND, OR, and NOT. { #andornotsec } (الحساب باستخدام AND وOR وNOT. { #andornotsec })
 
 
 تفكّك الخوارزمية الحسابَ _المعقّد_ إلى سلسلة من خطوات _أبسط_.
@@ -200,7 +200,7 @@ def MAJ(X[0],X[1],X[2]):
 <iframe src="https://trinket.io/embed/python/5ead2eab1b" width="100%" height="600" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe>
 
 
-### بعض خواص AND وOR
+### Some properties of AND and OR (بعض خواص AND وOR)
 
 كما في الجمع والضرب المعياريَّين، فإن الدالتين $AND$ و$OR$ تستوفيان خاصيتي _التبديل_ (commutativity): $a \vee b = b \vee a$ و$a \wedge b = b \wedge a$، وخاصية _التجميع_ (associativity): $(a \vee b) \vee c = a \vee (b \vee c)$ و$(a \wedge b) \wedge c = a \wedge (b \wedge c)$.
 وكما في حالة الجمع والضرب، فإننا نُسقط الأقواس غالبًا ونكتب $a \vee b \vee c \vee d$ بدلًا من $((a \vee b) \vee c) \vee d$، وكذلك في حالات OR وAND لأكثر من حدّ.
@@ -220,7 +220,7 @@ def MAJ(X[0],X[1],X[2]):
 
 
 
-### مثال موسّع: حساب $XOR$ من $AND$ و$OR$ و$NOT$ {#xoraonexample }
+### Extended example: Computing $XOR$ from $AND$, $OR$, and $NOT$ {#xoraonexample } (مثال موسّع: حساب $XOR$ من $AND$ و$OR$ و$NOT$) {#xoraonexample }
 
 لِنَرَ كيف يمكننا الحصول على دالة مختلفة من القوالب البناءية نفسها.
 لنُعرِّف $XOR:\{0,1\}^2 \rightarrow \{0,1\}$ لتكون الدالة $XOR(a,b)= a + b \mod 2$. أي أن $XOR(0,0)=XOR(1,1)=0$ و$XOR(1,0)=XOR(0,1)=1$.
@@ -331,7 +331,7 @@ print([f"XOR3({a},{b},{c})={XOR3(a,b,c)}" for a in [0,1] for b in [0,1] for c in
 حاول تعميم الأمثلة أعلاه للحصول على طريقة لحساب $XOR_n:\{0,1\}^n \rightarrow \{0,1\}$ لكل $n$ باستخدام $4n$ خطوة أساسية على الأكثر، وتكون تطبيقات لدالة من $\{ AND, OR , NOT \}$ على مُخرجات أو على قيم حُسبت سابقًا.
 
 
-### تعريف «العمليات الأساسية» و«الخوارزميات» إجرائيًا
+### Informally defining "basic operations" and "algorithms" (تعريف «العمليات الأساسية» و«الخوارزميات» إجرائيًا)
 
 لقد رأينا أننا يمكننا الحصول على بعض الأمثلة على الأقل من الدوال المهمة، عبر تركيب $AND$ و$OR$ و$NOT$ معًا.
 وهذا يوحي إلينا باستعمال $AND$ و$OR$ و$NOT$ بوصفها «عملياتنا الأساسية»، فنحصل على التعريف التالي لـ«الخوارزمية»:
@@ -371,7 +371,7 @@ __تعريف شبه رسمي للخوارزمية:__ تتألف _الخوارز�
 
 
 
-## الدوائر المنطقية  {#booleancircuitsec }
+## Boolean Circuits {#booleancircuitsec } (الدوائر المنطقية) {#booleancircuitsec }
 
 ![الرموز المعيارية للعمليات المنطقية أو «البوابات» $AND$ و$OR$ و$NOT$، فضلًا عن العملية $NAND$ التي نتناولها في [nandsec](#nandsec){.ref}.](/images/introtcs/original-logicgates.webp){#logicgatesfig .margin }
 
@@ -430,7 +430,7 @@ __تعريف شبه رسمي للخوارزمية:__ تتألف _الخوارز�
 
 ![/images/introtcs/lec_03_computation-9.webp](/images/introtcs/original-allequalcirc2.webp){#allequalfig .margin }
 
-### الدوائر المنطقية: تعريف رسمي
+### Boolean circuits: a formal definition (الدوائر المنطقية: تعريف رسمي)
 
 عرّفنا الدوائر المنطقية إجرائيًا بأنها ما يُحصل عليه بوصل بوابات _AND_ و_OR_ و_NOT_ بواسطة أسلاك لإنتاج مُخرج من مُدخل.
 غير أنه، لكي نتمكّن من إثبات مبرهنات حول وجود دوائر منطقية تحسب دوالّ متنوّعة أو عدم وجودها، نحتاج إلى:
@@ -506,7 +506,7 @@ __تعريف شبه رسمي للخوارزمية:__ تتألف _الخوارز�
 :::
 
 
-## البرامج المستقيمة { #starightlineprogramsec }
+## Straight-line programs { #starightlineprogramsec } (البرامج المستقيمة { #starightlineprogramsec })
 
 لقد رأينا طريقتين لوصف كيفية حساب دالة $f$ باستخدام _AND_ و_OR_ و_NOT_:
 
@@ -536,7 +536,7 @@ Y[0] = NOT(temp)
 
 
 
-### مواصفة لغة البرمجة AON-CIRC
+### Specification of the AON-CIRC programming language (مواصفة لغة البرمجة AON-CIRC)
 
 برنامج AON-CIRC هو تسلسل من النصوص، نسمّيها «أسطرًا»، يستوفي الشروط التالية: 
 
@@ -618,7 +618,7 @@ Y[0] = OR(temp_2,temp_6)
 
 
 
-### إثبات تكافؤ برامج AON-CIRC والدوائر المنطقية
+### Proving equivalence of AON-CIRC programs and Boolean circuits (إثبات تكافؤ برامج AON-CIRC والدوائر المنطقية)
 
 
 وسنثبت الآن رسميًا أن برامج AON-CIRC والدوائر المنطقية لهما القدرة نفسها تمامًا:
@@ -662,7 +662,7 @@ Y[0] = OR(temp_2,temp_6)
 ![/images/introtcs/lec_03_computation-11.webp](/images/introtcs/original-aoncircequiv.webp){#aoncircequivfig .margin  }
 
 
-## التنفيذات الفيزيائية لأجهزة الحوسبة (استطراد) {#physicalimplementationsec }
+## Physical implementations of computing devices (digression) {#physicalimplementationsec } (التنفيذات الفيزيائية لأجهزة الحوسبة (استطراد)) {#physicalimplementationsec }
 
 
 _الحوسبة_ مفهوم مجرد يختلف عن _تنفيذاته_ الفيزيائية.
@@ -677,7 +677,7 @@ _الحوسبة_ مفهوم مجرد يختلف عن _تنفيذاته_ الفي
 <blockquote class="twitter-tweet"><p lang="ar" dir="rtl">طريقة باردة جدًا لشرح البوابات المنطقية. <a href="https://t.co/6Wgu2ZKFCx">pic.twitter.com/6Wgu2ZKFCx</a></p>&mdash; Lionel Page (\@page_eco) <a href="https://twitter.com/page_eco/status/1188749430020698112?ref_src=twsrc%5Etfw">October 28, 2019</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 
-### الترانزستورات
+### Transistors (الترانزستورات)
 
 يمكن تصوّر الـ_ترانزستور_ (transistor) على أنه دائرة كهربائية لها مُدخلان يُعرفان بـ_المصدر_ (source) و_البوابة_ (gate)، ومُخرج يُعرف بـ_المصبّ_ (sink).
 تتحكّم البوابة في ما إذا كان التيار يفيض من المصدر إلى المصبّ.
@@ -708,7 +708,7 @@ _الحوسبة_ مفهوم مجرد يختلف عن _تنفيذاته_ الفي
 
 
 
-### البوابات المنطقية من الترانزستورات
+### Logical gates from transistors (البوابات المنطقية من الترانزستورات)
 
 يمكننا استعمال الترانزستورات لتنفيذ دوال منطقية متنوّعة مثل $AND$ و$OR$ و$NOT$.
 ولكل بوابة ذات مُدخلين $G:\{0,1\}^2 \rightarrow \{0,1\}$، يكون هذا التنفيذ نظامًا فيه سلكا مُدخل $x,y$ وسلك مُخرج واحد $z$، بحيث إذا طابقنا الجهد العالي بـ«$1$» والجهد المنخفض بـ«$0$»، فإن السلك $z$ يساوي «$1$» إذا ونحو فقط كان تطبيق $G$ على قيمتي السلكين $x$ و$y$ يساوي $1$ (انظر [logicgatestransistorsfig](#logicgatestransistorsfig){.ref} و[transistor-nand-fig](#transistor-nand-fig){.ref}).
@@ -722,7 +722,7 @@ _الحوسبة_ مفهوم مجرد يختلف عن _تنفيذاته_ الفي
 
 
 
-### الحوسبة البيولوجية
+### Biological computing (الحوسبة البيولوجية)
 
 يمكن أن تستند الحوسبة إلى [الأنظمة البيولوجية أو الكيميائية](http://www.nature.com/nrg/journal/v13/n7/full/nrg3197.html).
 فمثلًا، ينتج [_lac_ operon_](https://en.wikipedia.org/wiki/Lac_operon) الأنزيمات اللازمة لهضم اللاكتوز فقط إذا تحقّقت الشروط $x \wedge (\neg y)$، حيث $x$ تعني «اللاكتوز موجود» و$y$ تعني «الغلوكوز موجود».
@@ -734,7 +734,7 @@ _الحوسبة_ مفهوم مجرد يختلف عن _تنفيذاته_ الفي
 
 ![أداء البوابات المنطقية القائمة على الحمض النووي. الشكل مأخوذ من ورقة [Bonnet et al](http://science.sciencemag.org/content/early/2013/03/27/science.1232758.full)، Science، 2013.](/images/introtcs/original-transcriptor.webp){#transcriptorfig .margin  }
 
-### الأوتوماتا الخلوية ولعبة الحياة
+### Cellular automata and the game of life (الأوتوماتا الخلوية ولعبة الحياة)
 
 _الأوتوماتا الخلوية_ (cellular automata) نموذج لنظام مؤلَّف من تسلسل من _الخلايا_، لكل منها حالة متناهية محتملة.
 وفي كل خطوة تحدّث الخلية حالتها بناءً على حالات _خلاياها المجاورة_ وعلى قواعد بسيطة.
@@ -743,7 +743,7 @@ _الأوتوماتا الخلوية_ (cellular automata) نموذج لنظام 
 ![بوابة AND باستعمال إعداد من «لعبة الحياة». الشكل مأخوذ من [ورقة جان-فيليب رينار](http://www.rennard.org/alife/CollisionBasedRennard.pdf).](/images/introtcs/original-game_of_life_and.webp){#gameoflifefig .margin  }
 
 
-### الشبكات العصبية
+### Neural networks (الشبكات العصبية)
 
 أحد أجهزة الحوسبة التي نحملها جميعًا هو _دماغنا_ نفسه.
 وقد خدمت الأدمغة البشرية البشرية على مدى التاريخ، فأنجزت حسابات تمتدّ من التمييز بين الفرائس والمفترسات، مرورًا بالاكتشافات العلمية والتحفّرات الفنية، وصولًا إلى تأليف رسائل ذكية من 280 حرفًا.
@@ -765,7 +765,7 @@ $T_{w,t}:\{0,1\}^k \rightarrow \{0,1\}$ التي تُسقط $x\in \{0,1\}^k$ ع�
 ![دوال التنشيط الشائعة المستعملة في الشبكات العصبية، ومنها الوحدات الخطية المصحَّحة (ReLU) ودوال السيغمويد والظلّية. ويمكن اعتبار جميعها تقريبًا مستمرًا يبسّط دالة الخطوة. وكل هذه يمكن استعمالها لحساب بوابة NAND (انظر [NANDsfromActivationfunctionex](#NANDsfromActivationfunctionex){.ref}). وهذه الخاصية تمكّن الشبكات العصبية من حساب (تقريبًا) أي دالة يمكن حسابها بدائرة منطقية.](/images/introtcs/original-activationfuncs.webp){#activationfunctionsfig .margin }
 
 
-### حاسوب مصنوع من الكرات والأنابيب
+### A computer made from marbles and pipes (حاسوب مصنوع من الكرات والأنابيب)
 
 يمكننا تنفيذ الحوسبة بوسائط فيزيائية كثيرة أخرى، دون أي مكوّنات إلكترونية أو حيوية أو كيميائية. وقد تقدُّمت مقترحات كثيرة لحاسوبات _ميكانيكية_، يعود أقدمها على الأقل إلى آلات الحوسبة لغوتفريد لايبنتس في سبعينيات القرن السابع عشر، وإلى خطة تشارلز بابيج عام 1837 [_المحرك التحليلي_](https://en.wikipedia.org/wiki/Analytical_Engine) الميكانيكي.
 ومن الأمثلة، يوضّح [marblefig](#marblefig){.ref} تنفيذًا مبسّطًا لبوابة NAND (نفي AND، انظر [nandsec](#nandsec){.ref}) باستعمال كرات تمرّ في أنابيب. ونمثّل قيمة منطقية في $\{0,1\}$ بزوج من الأنابيب بحيث يمرّ في أحدهما كرة بالضبط.
@@ -784,7 +784,7 @@ $T_{w,t}:\{0,1\}^k \rightarrow \{0,1\}$ التي تُسقط $x\in \{0,1\}^k$ ع�
 
 
 
-## دالة NAND { #nandsec }
+## The NAND function { #nandsec } (دالة NAND { #nandsec })
 
 دالة $NAND$ هي دالة أخرى بسيطة بالغة النفع لتعريف الحوسبة.
 وهي الدالة التي تُسقط $\{0,1\}^2$ على $\{0,1\}$ والمعرَّفة بما يلي:
@@ -839,7 +839,7 @@ $$
 
 
 
-### دوائر NAND
+### NAND Circuits (دوائر NAND)
 
 نعرّف _دوائر NAND_ بأنها الدوائر التي كل بوابات فيها عمليات NAND.
 وتقابل هذه الدائرة أيضًا رسمًا بيانيًا موجَّهًا غير دوري (DAG)، إذ إن كل البوابات تقابل الدالة نفسها (أي NAND)، ولذلك لا نحتاج حتى إلى وسمها، وكل البوابات درجتها الداخلة اثنان بالضبط.
@@ -889,7 +889,7 @@ $$
 
 
 
-### أمثلة أخرى على دوائر NAND (اختياري)
+### More examples of NAND circuits (optional) (أمثلة أخرى على دوائر NAND (اختياري))
 
 إليك بعض الأمثلة الأكثر تعقيدًا على دوائر NAND:
 
@@ -966,7 +966,7 @@ $c_{i+1} \leftarrow MAJ_3(u_i,v_i,v_i)$، وقد رأينا في [majbynandex](#
 
 
 
-### لغة البرمجة NAND-CIRC { #nandcircsec }
+### The NAND-CIRC Programming language { #nandcircsec } (لغة البرمجة NAND-CIRC { #nandcircsec })
 
 تمامًا كما فعلنا مع الدوائر المنطقية، يمكننا تعريف نسخة بلغة برمجة تكافئ دوائر NAND.
 وهي أبسط حتى من لغة AON-CIRC لأن لدينا عملية واحدة فقط.
@@ -1029,7 +1029,7 @@ Y[0] = NAND(v,w)
 أما مصطلح «تامّة تورينج» فلا ينطبق إلا على لغات البرمجة الخاصة بالدوال _اللامتناهية_ التي تقبل مُدخلات بطول اعتباطي.
 وسنعود إلى هذا التمييز لاحقًا في هذا الكتاب.
 
-## تكافؤ كل هذه النماذج
+## Equivalence of all these models (تكافؤ كل هذه النماذج)
 
 
 إذا جمعنا بين [slcircuitequivthm](#slcircuitequivthm){.ref} و[NANDuniversamthm](#NANDuniversamthm){.ref} و[NANDcircslequivthm](#NANDcircslequivthm){.ref}، نحصل على النتيجة التالية:
@@ -1071,7 +1071,7 @@ Y[0] = NAND(v,w)
 فتقابل الدالةُ _مواصفةَ_ مهمة حسابية، وهي كائن مختلف جوهريًا عن البرنامج أو الدائرة التي تقابل _تنفيذَ_ تلك المهمة.
 
 
-### الدوائر بمجموعات بوابات أخرى  {#othergatessec }
+### Circuits with other gate sets {#othergatessec } (الدوائر بمجموعات بوابات أخرى) {#othergatessec }
 
 لا شيء خاص بـAND/OR/NOT أو NAND. فلكل مجموعة دوال $\mathcal{G} = \{ G_0,\ldots,G_{k-1} \}$ يمكننا تعريف فكرة الدوائر التي تستعمل عناصر $\mathcal{G}$ بوصفها بوابات، وفكرة «لغة برمجة $\mathcal{G}$» التي يكون فيها كل سطر إسنادًا إلى متغيّر `foo` نتيجة تطبيق $G_i \in \mathcal{G}$ ما على متغيّرات مُعرَّفة سابقًا أو على مُدخلات.
 وبالتحديد، يمكننا تقديم التعريف التالي:
@@ -1107,7 +1107,7 @@ $$
 وتغطي التمارين عدة أمثلة على مجموعات بوابات شاملة وغير شاملة.
 
 
-### المواصفة مقابل التنفيذ (مرة أخرى) {#specvsimplrem}
+### Specification vs. implementation (again) {#specvsimplrem} (المواصفة مقابل التنفيذ (مرة أخرى)) {#specvsimplrem}
 
 ![/images/introtcs/lec_03_computation-27.webp](/images/introtcs/original-specvsimpl.webp){#specvsimplfig }
 
@@ -1132,7 +1132,7 @@ $$
 * يمكننا تعريف رسميًا فكرة أن الدالة $F:\{0,1\}^n \rightarrow \{0,1\}^m$ قابلة للحساب باستعمال _لغة البرمجة NAND-CIRC_.
 * ولكل مجموعة عمليات أساسية، تتكافؤ فكرة القابلية للحساب بدائرة وفكرة القابلية للحساب ببرنامج مستقيم.
 
-## التمارين
+## Exercises (التمارين)
 
 
 ::: {.exercise title="مقارنة أعداد من $4$ بتات" #comparenumbersex}
@@ -1220,7 +1220,7 @@ $$
 تحسب $f$، فهناك دائرة منطقية $C'$ ذات $s$ بوابة على التوالي بحيث في التوزيع الطبقي الأدنى لـ$C'$، تكون بوابة خرج $C'$ موضوعة في الطبقة الأخيرة. انظر الحاشية للإرشاد.^[_إرشاد:_ يمكن إزالة الرؤوس الواقعة في طبقات بعد الخرج بأمان دون تغيير وظيفة الدائرة.]
 :::
 
-## ملاحظات سردية
+## Biographical notes (ملاحظات سردية)
 
 المقتطف من كتاب الخوارزمي مأخوذ من «جبر ابن موسى» لفريدريك روزن، 1831.
 

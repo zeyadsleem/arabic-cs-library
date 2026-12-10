@@ -29,7 +29,7 @@ title: "بناء مكوّن مربّع اختيار"
 
 يمكنك رؤيته أثناء العمل [هنا](https://www.figma.com/proto/k2WU0bJ53LG4Kl6hoBCITR/Curricula-Components?page-id=0%3A1&type=design&node-id=22-1009&viewport=-5532%2C-4146%2C5.6&t=AyXsLsPZMzFZrDNN-1&scaling=min-zoom&mode=design).
 
-## توسيع المكوّن
+## Extending the component (توسيع المكوّن)
 
 بعد ذلك، سنوسّع مربّع الاختيار لدينا ليصبح عنصر قائمة مهام. هذا ليس شيئًا لم نره من قبل. نحتاج فقط إلى إنشاء مكوّن يحوي أيضًا بعض النص و[التخطيط التلقائي](https://stevekinney.com/courses/figma/auto-layout).
 

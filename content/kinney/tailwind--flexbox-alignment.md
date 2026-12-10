@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-alignment"
 
 يوفّر Flexbox خيارات محاذاة قوية على المحورين الرئيسي والمتقاطع.
 
-## محاذاة المحور الرئيسي
+## Main-axis alignment (محاذاة المحور الرئيسي)
 
 تحكّم في التوزيع على المحور الرئيسي بأدوات `justify-*`:
 
@@ -35,7 +35,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-alignment"
 </div>
 ```
 
-## محاذاة المحور المتقاطع
+## Cross-axis alignment (محاذاة المحور المتقاطع)
 
 حاذِ العناصر عموديًا على المحور الرئيسي:
 
@@ -55,7 +55,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-alignment"
 </div>
 ```
 
-## المحاذاة الفردية
+## Aligning single items (المحاذاة الفردية)
 
 تجاوز محاذاة الحاوية لعناصر محددة:
 
@@ -75,7 +75,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-alignment"
 </div>
 ```
 
-## محاذاة متعددة الأسطر
+## Aligning multiple lines (محاذاة متعددة الأسطر)
 
 لعناصر flex الملتفة، حاذِ الأسطر كاملة:
 

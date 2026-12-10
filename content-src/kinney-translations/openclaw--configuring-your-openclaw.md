@@ -19,13 +19,13 @@ title: "تهيئة OpenClaw لديك"
 
 هذه الملفات ليست مجرد اصطلاحات تنظيمية. أغلبها يُدرَج تلقائيًا في سياق الوكيل، لذلك لكل فقرة زائدة كلفة على مستوى الرموز (tokens) والانتباه، وربما على مستوى تعليمات متعارضة.
 
-## `AGENTS.md`: دليل التشغيل
+## `AGENTS.md`: The operating manual (دليل التشغيل)
 
 يعرّف `AGENTS.md` كيف يتعامل الوكيل مع المهام، وكيف يتعامل مع عدم اليقين، وكيف يستخدم الأدوات، وكيف يطلب الإذن، وكيف يفوّض الأعمال، وكيف يحفظ المعلومات.
 
 فكّر فيه بوصفه أوامر الوكيل الدائمة.
 
-### ما الذي يندرج هنا
+### What belongs here (ما الذي يندرج هنا)
 
 - قواعد للتخطيط وتنفيذ المهام.
 - متى يطلب الإذن ومتى يتصرّف باستقلالية.
@@ -34,7 +34,7 @@ title: "تهيئة OpenClaw لديك"
 - ما الذي يُعدّ إتمامًا ناجحًا للمهمة.
 - اصطلاحات الأدوات الخاصة ببيئة التنفيذ.
 
-### مثال
+### Example (مثال)
 
 ```markdown
 # Operating Instructions
@@ -96,7 +96,7 @@ Use read-only operations when investigating unfamiliar systems.
 Verify the outcome of any state-changing action.
 ```
 
-### ما الذي لا يندرج هنا
+### What doesn’t belong here (ما الذي لا يندرج هنا)
 
 لا تضع هنا سيرتك الذاتية، ولا شخصية الوكيل، ولا ملاحظات تفصيلية عن المشاريع السابقة.
 
@@ -104,7 +104,7 @@ Verify the outcome of any state-changing action.
 
 تمييز مفيد: يُخبر `AGENTS.md` الوكيل متى وكيف يتعامل مع نوع من الأعمال، بينما توفر المهارة الإجراء التفصيلي لقدرة محددة.
 
-## `SOUL.md`: الشخصية والمبادئ السلوكية
+## `SOUL.md`: Personality and behavioral principles (الشخصية والمبادئ السلوكية)
 
 إذا شرح `AGENTS.md` ما الذي يجب فعله، فإن `SOUL.md` يشرح أيّ نوع من المساعدين تريد أن تكون.
 
@@ -112,7 +112,7 @@ Verify the outcome of any state-changing action.
 
 يعامل OpenClaw هذا الملف صراحةً بوصفه البيت للشخصية (persona) والنبرة والحدود.
 
-### ما الذي يندرج هنا
+### What belongs here (ما الذي يندرج هنا)
 
 - أسلوب التواصل والشخصية.
 - الموقف تجاه عدم اليقين.
@@ -120,7 +120,7 @@ Verify the outcome of any state-changing action.
 - كيف ينبغي أن يتعامل مع خلافات.
 - نوع العلاقة التي ينبغي أن تربطه بك.
 
-### مثال
+### Example (مثال)
 
 ```markdown
 # Personality
@@ -157,7 +157,7 @@ Identify opportunities, risks, and useful connections but do not take consequent
 - Be transparent about important limitations.
 ```
 
-### ما الذي لا يندرج هنا
+### What doesn’t belong here (ما الذي لا يندرج هنا)
 
 التفضيلات التقنية التفصيلية، أو تاريخ المشروع، أو جداول الأتمتة، أو تعليمات تشغيل الأدوات.
 
@@ -167,7 +167,7 @@ Identify opportunities, risks, and useful connections but do not take consequent
 
 أنا أفضّل أن أُبقي هذا الملف قصيرًا إلى حد كبير. فالشخصيات الطويلة قد تصير مجموعة مكلفة من الصفات التي لا تُحسّن السلوك تحسّنًا ذا معنى.
 
-## `USER.md`: سياق عملك الشخصي
+## `USER.md`: Your personal operating context (سياق عملك الشخصي)
 
 يشرح هذا الملف من أنت، وما الذي يهمّك، وكيف ينبغي للوكيل أن يتكيف معك.
 
@@ -175,7 +175,7 @@ Identify opportunities, risks, and useful connections but do not take consequent
 
 ينبغي أن يضمّ `USER.md` معلومات نسبيًا ثابتة عنك، مصاغة في صورة إرشادات تؤثر في سلوك الوكيل.
 
-### ما الذي يندرج هنا
+### What belongs here (ما الذي يندرج هنا)
 
 - تفضيلاتك التقنية.
 - خلفيتك المهنية ذات صلة بالمهام.
@@ -184,7 +184,7 @@ Identify opportunities, risks, and useful connections but do not take consequent
 - مجالات تركيزك الحالية.
 - تفضيلات شخصية ثابتة مرتبطة بالمساعدة.
 
-### مثال
+### Example (مثال)
 
 ```markdown
 # User Profile
@@ -230,7 +230,7 @@ Avoid introductory explanations of familiar software engineering concepts unless
 - Knowledge management and research.
 ```
 
-### ما الذي لا يندرج هنا
+### What doesn’t belong here (ما الذي لا يندرج هنا)
 
 سجلّ زمني لكل ما ناقشته.
 
@@ -244,13 +244,13 @@ Avoid introductory explanations of familiar software engineering concepts unless
 
 ويمنح OpenClaw حاليًا `USER.md` حدًّا منفصلًا للحقن قدره 4000 حرف، لذا إبقاؤه مركّزًا مهمّ جدًا.
 
-## `MEMORY.md`: المعرفة طويلة المدى
+## `MEMORY.md`: Long-term knowledge (المعرفة طويلة المدى)
 
 هنا يحتفظ الوكيل بالمعلومات التي تعلّمها والتي ينبغي أن تبقى بعد المحادثات الفردية.
 
 وعلى خلاف `USER.md` الذي يصف سمات وتفضيلات نسبيًا ثابتة عنك، يسجّل `MEMORY.md` حقائق وقرارات وسياقًا تراكمت جميعها عبر عملكم معًا.
 
-### ما الذي يندرج هنا
+### What belongs here (ما الذي يندرج هنا)
 
 - القرارات المعمارية وأسباب ومبرراتها.
 - حالة المشروع الجارية.
@@ -258,7 +258,7 @@ Avoid introductory explanations of familiar software engineering concepts unless
 - القرارات التي لا ينبغي استعراضها مرارًا وتكرارًا.
 - مراجع إلى معلومات أكثر تفصيلًا.
 
-### مثال
+### Example (مثال)
 
 ```markdown
 # Long-Term Memory
@@ -301,7 +301,7 @@ Status: Design and experimentation.
 Next consideration: Evaluate deterministic collection with agent-driven synthesis.
 ```
 
-### التمييز بين `MEMORY.md` والذاكرة اليومية
+### The distinction between `MEMORY.md` and daily memory (التمييز بين `MEMORY.md` والذاكرة اليومية)
 
 يستخدم OpenClaw أيضًا ملفات ذاكرة مؤرَّخة:
 

@@ -215,7 +215,7 @@ lang: ar
 
 **recitation:** لا توجد جلسة.
 
-## المصدر والنَّسب والترخيص
+## **Source, attribution and licence (المصدر والنَّسب والترخيص)**
 
 ترجمة عربية كاملة لصفحة [الجدول الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/calendar/)، من `extracted/pages/calendar/index.txt`، مع إعادة تنسيق الجدول إلى أسابيع دون تغيير التكليفات.
 

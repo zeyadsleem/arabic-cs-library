@@ -20,7 +20,7 @@ npm -D i msw msw-storybook-addon
 npx msw init public/
 ```
 
-## إضافة الملحق
+## Adding the addon (إضافة الملحق)
 
 ```typescript
 import { initialize, mswLoader } from 'msw-storybook-addon';

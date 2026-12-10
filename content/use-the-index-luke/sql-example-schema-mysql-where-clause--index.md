@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة MySQL لـ«جملة WHERE»"
+title: "MySQL Example Scripts for “The Where Clause” (سكربتات أمثلة MySQL لـ«جملة WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/mysql/where-clause
 ---
 
-## معامل المساواة
+## The Equals Operator (معامل المساواة)
 
-### المفاتيح البديلة
+### Surrogate Keys (المفاتيح البديلة)
 
 إنشاء جدول `EMPLOYEES` بألف صف.
 
@@ -83,7 +83,7 @@ ANALYZE TABLE employees;
 - تُملأ بيانات عشوائية في الجدول، باستثناء مدخلي أنا، الذي يُحدَّث بعد الإدراج.
 - تُجمع [إحصاءات](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) الجدول والفهرس ليعرف [المُحسِّن](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) شيئاً عن محتوى الجدول.
 
-### المفاتيح المُدمجة
+### Concatenated Keys (المفاتيح المُدمجة)
 
 ```sql
 -- add subsidiary_id and update existing records
@@ -179,7 +179,7 @@ ANALYZE TABLE employees;
 - يُسقط المفتاح الأساسي ويُعاد إنشاؤه بترتيب الأعمدة الجديد.
 - يُسقط الفهرس المؤقت، وكذلك الفهرس على معرّف الفرع الذي لم يعد لازماً.
 
-## الدوال
+## Functions (الدوال)
 
 يستخدم MySQL ترتيباً محرّفياً غير حسّاس لحالة الأحرف افتراضياً. علاوة على ذلك، لم تكن MySQL تدعم الفهارس القائمة على الدوال قبل الإصدار 5.7. وفي تلك الحالة لا تحتاج إلى فهرس قائم على الدوال؛ فالفهرس العادي يكفي:
 
