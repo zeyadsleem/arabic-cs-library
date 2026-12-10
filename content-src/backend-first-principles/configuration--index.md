@@ -1,0 +1,42 @@
+---
+title: "What configuration is, and what it is not"
+lang: en
+chapter: configuration
+slug: index
+order: 56
+source: "https://www.youtube.com/watch?v=GR9NtirPXyc&t=0s"
+---
+
+> **Lesson video**
+>
+> [17. Production-grade Configuration Management](https://www.youtube.com/watch?v=GR9NtirPXyc&t=0s)
+> — from 00:00:00 to 00:09:00 of the recording.
+
+[00:00] Config or configuration management. If we go by the definition then we can say that config management is the systematic approach to organize or store or access or basically maintaining all the settings. This is the key word here. All the settings of our backend app. So you
+[00:21] can think of this as a DNA of your application. It decides how your code runs in different different environments. When you say configuration management to most people then the first impression that we get the first idea that hits our mind is storing some kind
+[00:41] of database passwords the secure connection URL of our database or things like secure authentication keys secret keys for your JWT secrets etc etc or any API keys of external services like say your email delivery service storing API keys for external services like that. Those are the things that comes to our
+[01:04] mind whenever we talk about config management. But thinking like that misses a lot of scope in configuration management because that's like saying a car is just about the engine. Engine is definitely the most important part of a car but you're still missing out the 90%
+[01:21] of the other features of a car. So similarly configuration management it it has a lot of other things starting from how your application starts up, how it connects to external services, how it behaves depending on different different environments, what does it log, whether it logs or not and where it logs and
+[01:42] where does it send all the details about your metrics, the performance metrics, your business metrics and things like which features are we enabling for this version of the deployment and which features are going to be disabled and for which users we are enabling which
+[02:02] features etc. There is a lot of scope for config management and in this video I want to touch upon what are the different things we care about what are the different things we think about whenever we talk about config management it's not just limited to your database
+[02:20] URL or your secret keys it affects a lot of behaviors important behaviors of your backend application so definitely an important topic to discuss here so let's say you are building an e-commerce platform. You're building an e-commerce platform and if you are working on the
+[02:38] back end of an e-commerce platform then your configuration might include some of the things like what are the timeout details, what is the host, what is the port, what is the username, what is the password etc etc all the connection details of our database. It might also
+[02:55] have your payment processor API keys. Let's say you are using stripe then you might have your stripe API keys there. Also your feature flags. What are the feature flags that we are enabling for this deployment and what are the features that we are keeping disabled
+[03:13] for this deployment. And these feature flags let's say they control we built a new checkout flow in our e-commerce platform and using a particular feature flag we can control that whether we are still using the old checkout flow or we are using the new checkout flow and we
+[03:30] can also conditionally enable the new checkout flow for some users and the old checkout flow for some other users. So we use feature flags for these kinds of instances. You might also have performance tuning parameters like what are we keeping our connection pool size
+[03:48] connection pool that we use for our database connections. Also security settings like what is session timeouts whether it is 30 seconds 60 seconds and we can also store things like business rules. Business rules for an e-commerce. It might contain things like what is the
+[04:08] maximum amount of order for a user and each of these different configuration that we talked about starting from database connection details to payment processor API keys to feature flags to performance tuning parameters and security sessions security settings like session timeout settings and also business tools. All these different
+[04:31] different configurations have different different characteristics. Some of them are sensitive. Some of them are supposed to be kept in secret. We are not supposed to leak them and they might cause a lot of damage. They might cause a lot of loss. And some of them are not
+[04:48] secretive but they impact they control how our application behaves while it is running. Also some of them might change frequently and some of them let's say they change once a month or once a quarter etc. And some of the configurations may stay the same for all
+[05:10] our environments in our development environment in our staging environment and in our production environment and some of the configs they'll be different depending on which environment that we are running our application. In all of this there is one challenge which is distributed systems. Most of our modern
+[05:30] applications all our modern backends they don't run in isolation anymore. Most of them are now part of a complex distributed system. A system consisting of multiple services databases caches like radius etc or message cues or third party integrations or authentication or emails and a lot of things. And all
+[05:53] these different different integration points where we are connecting a separate service to our main back end. They all require configuration. Your back end obviously it needs to know how to connect to these services. But on top of that, it also needs to know how to
+[06:08] handle failures, how to optimize performance and how to maintain security depending on different environment, depending on different settings and depending on different configs that we can control from different different sources that we will soon talk about. And this is the reason the reason that
+[06:25] most of our modern backends they run on distributed systems. This is why configuration management becomes an important part of your application. And if you don't have a systematic approach, if you don't have a dedicated pipeline, if you don't have a dedicated strategy to manage your config, you will end up
+[06:44] with what we call as configuration chaos. Configuration chaos basically means that instead of controlling some configs from a centralized point, you have hard-coded values scattered throughout your codebase. And you also have inconsistent behavior across different different environments. You also have security vulnerabilities from exposed secrets and debugging your
+[07:08] application becomes a nightmare because you cannot really reproduce these issues because you don't have a centralized way of managing your config. So you don't really know what exactly happened and what particular config caused a particular issue, what particular config caused a particular break in production.
+[07:28] The stakes are pretty high for backend engineers these days since they handle the core business logic and data is pretty much the most important part of any platform any enterprise. So if you think about it, a misconfigured front end, it might show let's say a wrong
+[07:47] feature, a wrong dialogue which it's it's not supposed to show or it might redirect to a wrong route. But a misconfigured backend, it can cause a lot of damage. It can expose customer data. It can process payments incorrectly or it can bring down your
+[08:07] entire platform if some important part of it is affected by it. Since backend systems run in diverse environments, different cloud providers, different onremises servers and containers and serverless functions and edge functions and all have their own requirement of different different configurations. Since we are talking about cloud
+[08:29] providers, let me tell you a little bit about the sponsor of this video which is Savala, a platform as a service provider and you can deploy your applications, your databases and your object storage, your deployment pipelines and you name it. If your team is paying per seat
+[08:49] pricing in other platform as a service providers for your hosting needs, you are literally throwing your money away. I'll show you how you can save $300
