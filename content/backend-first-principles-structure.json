@@ -317,6 +317,35 @@
           "order": 6
         }
       ]
+    },
+    {
+      "key": "caching",
+      "title": "Caching, the secret behind it all",
+      "titleAr": "التخزين المؤقت: السرّ الذي يقف خلف كل شيء",
+      "order": 12,
+      "sourceUrl": "https://www.youtube.com/watch?v=estH64OkwxU",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "ما التخزين المؤقت ولماذا يقوم عليه الأداء",
+          "order": 0
+        },
+        {
+          "slug": "where-caches-live",
+          "title": "أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد",
+          "order": 1
+        },
+        {
+          "slug": "invalidation-and-tradeoffs",
+          "title": "الصلاحية والتخلّص من القديم: مقايضات الذاكرة المؤقتة",
+          "order": 2
+        },
+        {
+          "slug": "key-value-and-rate-limiting",
+          "title": "مخزن المفتاح والقيمة وحدّ الطلبات",
+          "order": 3
+        }
+      ]
     }
   ]
 }
