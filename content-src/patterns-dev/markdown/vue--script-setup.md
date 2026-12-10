@@ -64,7 +64,7 @@ The Composition API provides standalone functions representing Vue’s core capa
 
 > Be sure to read the [Composables](/vue/composables) guide for a deeper-dive into the advantages the Composition API provides over the traditional Options API syntax.
 
-## ``
+## `<script setup>`
 
 `` is compile-time syntactic sugar that allows for a more concise and efficient syntax in defining Vue options with the Composition API. According to the Vue documentation, it is the recommended syntax if [one is using both SFCs and the Composition API](https://vuejs.org/api/sfc-script-setup.html).
 
@@ -428,7 +428,7 @@ Like `defineProps`, `defineEmits` is a special keyword available only in `` and 
 </script>
 ```
 
-## `` vs. `setup()`
+## `<script setup>` vs. `setup()`
 
 For larger components that have a large number of returned options and many locally registered child components, the `` syntax helps remove a lot of boilerplate code which leads to cleaner and more focused component definitions that subsequently helps make the codebase more readable and maintainable.
 
