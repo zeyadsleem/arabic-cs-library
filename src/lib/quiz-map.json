@@ -1,0 +1,6 @@
+{
+  "host": ".reader-content",
+  "quizzes": {
+    "/book/sicp/c1-building-abstractions-with-procedures/1-2/": "quizzes/sicp-c1-building-abstractions-with-procedures--1-2.json"
+  }
+}
