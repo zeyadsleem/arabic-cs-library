@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 8 Advanced examples with classes and modules (أمثلة متقدّمة بالأصناف والوحدات)
+# 8 Advanced examples with classes and modules (الفصل 8: أمثلة متقدّمة بالأصناف والوحدات)
 
 *كتب هذا الفصل ديدييه ريمي*
 
