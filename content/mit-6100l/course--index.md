@@ -4,7 +4,7 @@ lang: ar
 ---
 
 # **Introduction to Computer Science and Programming Using Python (مقدمة إلى علوم الحاسوب والبرمجة باستخدام بايثون)**
-## بيانات المقرر
+## **Course data (بيانات المقرر)**
 
 | البيان | القيمة |
 | --- | --- |
@@ -40,7 +40,7 @@ lang: ar
 ## **Textbook (الكتاب الدراسي)**
 الـ textbook هو كتاب **John Guttag (جون غوتاغ)**، *Introduction to Computation and Programming Using Python, Third Edition, with Application to Computational Modeling and Understanding Data*، الصادر عن MIT Press. عنوانه بالعربية: «مقدمة إلى الحوسبة والبرمجة باستخدام بايثون، الطبعة الثالثة، مع تطبيقات على النمذجة الحاسوبية وفهم البيانات». الرقم الدولي المعياري للكتاب (ISBN): `9780262542364`.
 
-[شراء الكتاب من MIT Press](https://mitpress.mit.edu/9780262542364/introduction-to-computation-and-programming-using-python/). يسير الكتاب ومحاضرات المقرر بالتوازي، وإن كان الكتاب يقدم تفاصيل أكثر عن بعض الموضوعات. وهو متاح في نسخة ورقية وأخرى إلكترونية. راجع [أكواد **Code and Errata (الكتاب وتصويباته)**](https://github.com/guttag/Intro-to-Computation-and-Programming).
+[شراء الكتاب من MIT Press](https://mitpress.mit.edu/9780262542364/introduction-to-computation-and-programming-using-python/). يسير الكتاب ومحاضرات المقرر بالتوازي، وإن كان الكتاب يقدم تفاصيل أكثر عن بعض الموضوعات. وهو متاح في نسخة ورقية وأخرى إلكترونية. راجع [أكواد **code and errata (الكتاب وتصويباته)**](https://github.com/guttag/Intro-to-Computation-and-Programming).
 
 **ملاحظة المترجم:** هذه إحالة ببليوغرافية فقط؛ لا تتضمن الترجمة نسخًا من الكتاب أو أكواده الخارجية، ولا يفترض ترخيص المقرر شمولها.
 
@@ -51,7 +51,7 @@ lang: ar
 | إكمال **finger exercises (تمارين الإصبع)** الإلزامية | 10% |
 | **microquizzes (الاختبارات المصغرة)**، أفضل 7 اختبارات من أصل 10 | 45% |
 
-## المصدر والنَّسب والترخيص
+## **Source, attribution and licence (المصدر والنَّسب والترخيص)**
 
 ترجمة عربية لصفحة [**Syllabus (المنهج)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/syllabus/)، مع إضافة جدول البيانات وملاحظة حدود ترخيص الكتاب من المترجم. المصدر المؤرشف: `extracted/pages/syllabus/index.txt` وبيانات `manifest.json`.
 

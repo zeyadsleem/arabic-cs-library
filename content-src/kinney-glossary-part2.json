@@ -9,9 +9,59 @@
       "firstPage": "aws--route-53-dns-exercise"
     },
     {
+      "en": "access policy",
+      "ar": "سياسة الوصول",
+      "firstPage": "openclaw--running-openclaw-on-railway-with-tailscale"
+    },
+    {
+      "en": "AI",
+      "ar": "الذكاء الاصطناعي",
+      "firstPage": "enterprise-ui--ai-integration-patterns"
+    },
+    {
+      "en": "alias records",
+      "ar": "سجلات الاسم المستعار",
+      "firstPage": "aws--route-53-dns-solution"
+    },
+    {
+      "en": "approach",
+      "ar": "النهج",
+      "firstPage": "openclaw--syncing-cookies-to-a-remote-gateway"
+    },
+    {
+      "en": "approvals",
+      "ar": "الموافقات",
+      "firstPage": "openclaw--security-and-approvals"
+    },
+    {
       "en": "assets",
       "ar": "الأصول",
       "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "authentication",
+      "ar": "المصادقة",
+      "firstPage": "enterprise-ui--authentication-and-authorization"
+    },
+    {
+      "en": "authorization",
+      "ar": "التخويل",
+      "firstPage": "enterprise-ui--authentication-and-authorization"
+    },
+    {
+      "en": "auto layout",
+      "ar": "التخطيط التلقائي",
+      "firstPage": "figma--creating-a-callout-component"
+    },
+    {
+      "en": "backend",
+      "ar": "الخلفية",
+      "firstPage": "openclaw--acpx-runtime-plugin"
+    },
+    {
+      "en": "boundaries",
+      "ar": "الحدود",
+      "firstPage": "enterprise-ui--streaming-and-suspense-exercise"
     },
     {
       "en": "boundary",
@@ -19,9 +69,19 @@
       "firstPage": "enterprise-ui--comlink"
     },
     {
+      "en": "browser",
+      "ar": "المتصفح",
+      "firstPage": "enterprise-ui--mock-service-worker"
+    },
+    {
       "en": "bucket",
       "ar": "حاوية",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "budgets",
+      "ar": "الموازنات",
+      "firstPage": "enterprise-ui--performance-budgets"
     },
     {
       "en": "build plugin",
@@ -39,6 +99,11 @@
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
+      "en": "bundle",
+      "ar": "الحزمة",
+      "firstPage": "enterprise-ui--performance-at-scale"
+    },
+    {
       "en": "cache",
       "ar": "تخزين مؤقت",
       "firstPage": "aws--automating-deploys-with-aws-cli"
@@ -52,6 +117,12 @@
       "en": "cache behaviors",
       "ar": "سلوكيات ذاكرة التخزين المؤقت",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "cache hit",
+      "ar": "إصابة في الـ cache",
+      "firstPage": "aws--full-static-pipeline",
+      "note": "page pairs it with الزيارات اللاحقة (later requests), not a second rendering of the term"
     },
     {
       "en": "cache key",
@@ -89,9 +160,29 @@
       "firstPage": "enterprise-ui--rspack-webpack-and-vite"
     },
     {
+      "en": "columns",
+      "ar": "الأعمدة",
+      "firstPage": "figma--layout-grids"
+    },
+    {
+      "en": "compiler",
+      "ar": "المصرّف",
+      "firstPage": "enterprise-ui--scaling-typescript"
+    },
+    {
       "en": "component",
       "ar": "المكوّن",
       "firstPage": "enterprise-ui--error-boundaries-and-federation"
+    },
+    {
+      "en": "components",
+      "ar": "المكوّنات",
+      "firstPage": "enterprise-ui--streaming-and-suspense-exercise"
+    },
+    {
+      "en": "constraints",
+      "ar": "القيود",
+      "firstPage": "figma--constraints"
     },
     {
       "en": "consumer",
@@ -109,9 +200,64 @@
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
+      "en": "content security policy",
+      "ar": "سياسة أمان المحتوى",
+      "firstPage": "enterprise-ui--frontend-security"
+    },
+    {
+      "en": "context",
+      "ar": "السياق",
+      "firstPage": "full-stack-typescript--trpc-on-the-server"
+    },
+    {
+      "en": "contract tests",
+      "ar": "اختبارات العقود",
+      "firstPage": "enterprise-ui--api-contract-testing"
+    },
+    {
+      "en": "contracts",
+      "ar": "العقود",
+      "firstPage": "enterprise-ui--testing-strategies-exercise"
+    },
+    {
+      "en": "cookie sync",
+      "ar": "مزامنة الكوكيز",
+      "firstPage": "openclaw--syncing-cookies-to-a-remote-gateway"
+    },
+    {
+      "en": "cookies",
+      "ar": "ملفات تعريف الارتباط",
+      "firstPage": "full-stack-typescript--typing-headers-and-cookies-in-express"
+    },
+    {
       "en": "custom error responses",
       "ar": "استجابات الأخطاء المخصّصة",
       "firstPage": "aws--full-static-pipeline"
+    },
+    {
+      "en": "dark mode",
+      "ar": "الوضع الداكن",
+      "firstPage": "figma--variables"
+    },
+    {
+      "en": "data fetching",
+      "ar": "جلب البيانات",
+      "firstPage": "enterprise-ui--streaming-and-suspense-exercise"
+    },
+    {
+      "en": "decisions",
+      "ar": "القرارات",
+      "firstPage": "enterprise-ui--organizational-patterns-and-team-topology"
+    },
+    {
+      "en": "decorator metadata",
+      "ar": "المزيّنات الوصفية",
+      "firstPage": "full-stack-typescript--class-validator-class-transformer-express"
+    },
+    {
+      "en": "dependencies",
+      "ar": "الاعتماديات",
+      "firstPage": "enterprise-ui--architectural-linting-exercise"
     },
     {
       "en": "dependency",
@@ -124,14 +270,34 @@
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
+      "en": "deployment",
+      "ar": "النشر",
+      "firstPage": "enterprise-ui--deployment-and-release-patterns"
+    },
+    {
       "en": "deployment topology",
       "ar": "طوبولوجيا النشر",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
+      "en": "design specs",
+      "ar": "مواصفات التصميم",
+      "firstPage": "figma--dev-mode"
+    },
+    {
+      "en": "design system",
+      "ar": "نظام التصميم",
+      "firstPage": "enterprise-ui--design-system-governance"
+    },
+    {
       "en": "design systems",
       "ar": "أنظمة التصميم",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "Dev Mode",
+      "ar": "وضع المطوّر",
+      "firstPage": "figma--dev-mode"
     },
     {
       "en": "distribution",
@@ -169,9 +335,44 @@
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
     },
     {
+      "en": "endpoints",
+      "ar": "نقاط نهاية",
+      "firstPage": "full-stack-typescript--express-zod-api"
+    },
+    {
+      "en": "environment",
+      "ar": "البيئة",
+      "firstPage": "enterprise-ui--github-actions"
+    },
+    {
+      "en": "environments",
+      "ar": "البيئات",
+      "firstPage": "enterprise-ui--deployment-and-release-patterns"
+    },
+    {
+      "en": "error",
+      "ar": "الخطأ",
+      "firstPage": "enterprise-ui--observability"
+    },
+    {
+      "en": "error handling",
+      "ar": "معالجة الأخطاء",
+      "firstPage": "full-stack-typescript--express-zod-api"
+    },
+    {
+      "en": "errors",
+      "ar": "الأخطاء",
+      "firstPage": "enterprise-ui--framework-migration-patterns"
+    },
+    {
       "en": "federation",
       "ar": "الاتحاد",
       "firstPage": "enterprise-ui--runtime-composition-exercise"
+    },
+    {
+      "en": "frame",
+      "ar": "الإطار",
+      "firstPage": "figma--layers"
     },
     {
       "en": "framework bindings",
@@ -179,9 +380,39 @@
       "firstPage": "enterprise-ui--nanostores"
     },
     {
+      "en": "gateway",
+      "ar": "البوابة",
+      "firstPage": "openclaw--connecting-securely-with-tailscale"
+    },
+    {
+      "en": "generated",
+      "ar": "المولَّدة",
+      "firstPage": "full-stack-typescript--open-api-swagger-express"
+    },
+    {
+      "en": "grids",
+      "ar": "الشبكات",
+      "firstPage": "figma--layout-grids"
+    },
+    {
+      "en": "groups",
+      "ar": "المجموعات",
+      "firstPage": "figma--layers"
+    },
+    {
       "en": "headers",
       "ar": "ترويسات",
       "firstPage": "aws--automating-deploys-with-aws-cli"
+    },
+    {
+      "en": "Heartbeat",
+      "ar": "النبضة الدورية",
+      "firstPage": "openclaw--automation-ideas"
+    },
+    {
+      "en": "hooks",
+      "ar": "الخُطّافات",
+      "firstPage": "enterprise-ui--husky-and-lint-staged"
     },
     {
       "en": "host",
@@ -214,6 +445,26 @@
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
+      "en": "inbound webhooks",
+      "ar": "خطافات الويب الواردة",
+      "firstPage": "openclaw--choosing-an-orchestration-tool"
+    },
+    {
+      "en": "inference",
+      "ar": "الاستدلال",
+      "firstPage": "enterprise-ui--ai-integration-patterns"
+    },
+    {
+      "en": "instances",
+      "ar": "النُّسخ",
+      "firstPage": "figma--components"
+    },
+    {
+      "en": "interactions",
+      "ar": "التفاعلات",
+      "firstPage": "figma--creating-a-button-component"
+    },
+    {
       "en": "invalidation",
       "ar": "إبطال",
       "firstPage": "aws--automating-deploys-with-aws-cli"
@@ -222,6 +473,31 @@
       "en": "islands",
       "ar": "الجزر",
       "firstPage": "enterprise-ui--island-architecture"
+    },
+    {
+      "en": "jobs",
+      "ar": "المهام",
+      "firstPage": "enterprise-ui--github-actions"
+    },
+    {
+      "en": "keyboard",
+      "ar": "لوحة المفاتيح",
+      "firstPage": "figma--getting-started"
+    },
+    {
+      "en": "layers",
+      "ar": "الطبقات",
+      "firstPage": "figma--getting-started"
+    },
+    {
+      "en": "layout grids",
+      "ar": "شبكات التخطيط",
+      "firstPage": "figma--layout-grids"
+    },
+    {
+      "en": "libraries",
+      "ar": "المكتبات",
+      "firstPage": "figma--publishing-figma-libraries"
     },
     {
       "en": "lifecycle",
@@ -234,9 +510,19 @@
       "firstPage": "enterprise-ui--workspace-package-managers"
     },
     {
+      "en": "logs",
+      "ar": "السجلات",
+      "firstPage": "enterprise-ui--observability"
+    },
+    {
       "en": "messages",
       "ar": "الرسائل",
       "firstPage": "enterprise-ui--broadcast-channel"
+    },
+    {
+      "en": "metrics",
+      "ar": "المقاييس",
+      "firstPage": "enterprise-ui--observability"
     },
     {
       "en": "microfrontend",
@@ -249,6 +535,21 @@
       "firstPage": "enterprise-ui--build-time-microfrontends"
     },
     {
+      "en": "middleware",
+      "ar": "الوسيط",
+      "firstPage": "full-stack-typescript--adding-types-to-express"
+    },
+    {
+      "en": "migration",
+      "ar": "الترحيل",
+      "firstPage": "enterprise-ui--strangler-fig-introduction"
+    },
+    {
+      "en": "modes",
+      "ar": "الأوضاع",
+      "firstPage": "figma--variables"
+    },
+    {
       "en": "modular monolith",
       "ar": "نظام أحادي معياري",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
@@ -257,6 +558,11 @@
       "en": "module federation",
       "ar": "اتحاد الوحدات",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "monitoring",
+      "ar": "المراقبة",
+      "firstPage": "enterprise-ui--observability"
     },
     {
       "en": "monolith",
@@ -269,9 +575,39 @@
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
+      "en": "name servers",
+      "ar": "خوادم الأسماء",
+      "firstPage": "aws--route-53-dns-solution"
+    },
+    {
       "en": "nameservers",
       "ar": "خوادم أسماء",
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
+    },
+    {
+      "en": "network",
+      "ar": "الشبكة",
+      "firstPage": "enterprise-ui--mock-service-worker"
+    },
+    {
+      "en": "node",
+      "ar": "العقدة",
+      "firstPage": "openclaw--connecting-a-remote-node"
+    },
+    {
+      "en": "objects",
+      "ar": "الكائنات",
+      "firstPage": "figma--aligning-objects"
+    },
+    {
+      "en": "observability",
+      "ar": "الرصدية",
+      "firstPage": "enterprise-ui--observability"
+    },
+    {
+      "en": "orchestration",
+      "ar": "التنسيق",
+      "firstPage": "openclaw--subagents-and-orchestration"
     },
     {
       "en": "origin",
@@ -284,6 +620,16 @@
       "firstPage": "aws--pointing-a-domain-to-cloudfront"
     },
     {
+      "en": "overlays",
+      "ar": "التراكبات",
+      "firstPage": "figma--prototyping"
+    },
+    {
+      "en": "ownership",
+      "ar": "الملكية",
+      "firstPage": "enterprise-ui--organizational-patterns-and-team-topology"
+    },
+    {
       "en": "package",
       "ar": "الحزمة",
       "firstPage": "enterprise-ui--rsbuild-configuration"
@@ -294,9 +640,64 @@
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
+      "en": "padding",
+      "ar": "الحشو",
+      "firstPage": "figma--auto-layout"
+    },
+    {
+      "en": "performance",
+      "ar": "الأداء",
+      "firstPage": "enterprise-ui--performance-at-scale"
+    },
+    {
+      "en": "permissions",
+      "ar": "الأذونات",
+      "firstPage": "openclaw--security-and-approvals"
+    },
+    {
+      "en": "pipeline",
+      "ar": "خط الأنابيب",
+      "firstPage": "enterprise-ui--deployment-and-release-patterns"
+    },
+    {
+      "en": "pipelines",
+      "ar": "خطوط الأنابيب",
+      "firstPage": "python-ai--pipeline-basics"
+    },
+    {
       "en": "polyrepo",
       "ar": "تعدد المستودعات",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "profile",
+      "ar": "ملف التعريف",
+      "firstPage": "openclaw--browser-setup-and-use"
+    },
+    {
+      "en": "project references",
+      "ar": "مراجع المشاريع",
+      "firstPage": "enterprise-ui--scaling-typescript"
+    },
+    {
+      "en": "prompt",
+      "ar": "التوجيه",
+      "firstPage": "enterprise-ui--ai-integration-patterns"
+    },
+    {
+      "en": "properties",
+      "ar": "الخصائص",
+      "firstPage": "figma--creating-a-callout-component"
+    },
+    {
+      "en": "property",
+      "ar": "الخاصية",
+      "firstPage": "figma--component-properties"
+    },
+    {
+      "en": "query parameters",
+      "ar": "معاملات الاستعلام",
+      "firstPage": "full-stack-typescript--express-zod-api"
     },
     {
       "en": "query string",
@@ -329,6 +730,11 @@
       "firstPage": "enterprise-ui--nanostores"
     },
     {
+      "en": "repositories",
+      "ar": "المستودعات",
+      "firstPage": "enterprise-ui--index"
+    },
+    {
       "en": "repository",
       "ar": "المستودع",
       "firstPage": "enterprise-ui--turborepo-versus-nx"
@@ -339,9 +745,39 @@
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
+      "en": "request",
+      "ar": "الطلب",
+      "firstPage": "enterprise-ui--mock-service-worker"
+    },
+    {
+      "en": "request headers",
+      "ar": "ترويسات الطلب",
+      "firstPage": "full-stack-typescript--typing-headers-and-cookies-in-express"
+    },
+    {
       "en": "requests",
       "ar": "الطلبات",
       "firstPage": "enterprise-ui--backends-for-frontends"
+    },
+    {
+      "en": "response",
+      "ar": "الاستجابة",
+      "firstPage": "full-stack-typescript--adding-types-to-express-responses"
+    },
+    {
+      "en": "rows",
+      "ar": "الصفوف",
+      "firstPage": "figma--layout-grids"
+    },
+    {
+      "en": "rule",
+      "ar": "القاعدة",
+      "firstPage": "enterprise-ui--writing-eslint-rules"
+    },
+    {
+      "en": "rules",
+      "ar": "القواعد",
+      "firstPage": "enterprise-ui--architectural-linting-exercise"
     },
     {
       "en": "runtime",
@@ -364,6 +800,41 @@
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
     },
     {
+      "en": "runtime validation",
+      "ar": "التحقّق في وقت التشغيل",
+      "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
+    },
+    {
+      "en": "scheduled automation",
+      "ar": "أتمتة مجدولة",
+      "firstPage": "openclaw--automation-ideas"
+    },
+    {
+      "en": "schema",
+      "ar": "المخطط",
+      "firstPage": "full-stack-typescript--type-safety-vs-runtime-validation"
+    },
+    {
+      "en": "schemas",
+      "ar": "المخططات",
+      "firstPage": "full-stack-typescript--type-guards-vs-schema-validation"
+    },
+    {
+      "en": "sections",
+      "ar": "الأقسام",
+      "firstPage": "figma--layers"
+    },
+    {
+      "en": "security",
+      "ar": "الأمان",
+      "firstPage": "enterprise-ui--frontend-security"
+    },
+    {
+      "en": "semantic retrieval",
+      "ar": "الاسترجاع الدلالي",
+      "firstPage": "openclaw--demonstrating-openclaw-memory"
+    },
+    {
       "en": "separate builds",
       "ar": "عمليات بناء منفصلة",
       "firstPage": "enterprise-ui--module-federation"
@@ -377,6 +848,11 @@
       "en": "server-side composition",
       "ar": "التركيب على الخادم",
       "firstPage": "enterprise-ui--monoliths-microfrontends-and-monorepos"
+    },
+    {
+      "en": "session",
+      "ar": "الجلسة",
+      "firstPage": "enterprise-ui--authentication-and-authorization"
     },
     {
       "en": "share scopes",
@@ -394,9 +870,24 @@
       "firstPage": "enterprise-ui--module-federation"
     },
     {
+      "en": "skill",
+      "ar": "مهارة",
+      "firstPage": "openclaw--skills-and-clawhub"
+    },
+    {
       "en": "standalone mode",
       "ar": "النمط المستقل",
       "firstPage": "enterprise-ui--standalone-remotes"
+    },
+    {
+      "en": "standing intent",
+      "ar": "نية قائمة",
+      "firstPage": "openclaw--choosing-an-orchestration-tool"
+    },
+    {
+      "en": "standing intents",
+      "ar": "النوايا القائمة",
+      "firstPage": "openclaw--choosing-an-orchestration-tool"
     },
     {
       "en": "store",
@@ -409,9 +900,84 @@
       "firstPage": "enterprise-ui--runtime-composition-exercise"
     },
     {
+      "en": "streaming",
+      "ar": "البثّ",
+      "firstPage": "enterprise-ui--ai-integration-patterns"
+    },
+    {
+      "en": "styles",
+      "ar": "الأنماط",
+      "firstPage": "figma--styles"
+    },
+    {
+      "en": "subagent",
+      "ar": "وكيل فرعي",
+      "firstPage": "openclaw--subagents-and-orchestration"
+    },
+    {
+      "en": "suggestions",
+      "ar": "الاقتراحات",
+      "firstPage": "enterprise-ui--writing-eslint-rules"
+    },
+    {
+      "en": "swarm",
+      "ar": "سرب",
+      "firstPage": "openclaw--swarms"
+    },
+    {
       "en": "tabs",
       "ar": "علامات التبويب",
       "firstPage": "enterprise-ui--broadcast-channel"
+    },
+    {
+      "en": "task",
+      "ar": "المهمة",
+      "firstPage": "full-stack-typescript--adding-client-side-validation"
+    },
+    {
+      "en": "teams",
+      "ar": "الفرق",
+      "firstPage": "enterprise-ui--organizational-patterns-and-team-topology"
+    },
+    {
+      "en": "testing",
+      "ar": "الاختبار",
+      "firstPage": "enterprise-ui--testing-at-scale"
+    },
+    {
+      "en": "tests",
+      "ar": "الاختبارات",
+      "firstPage": "enterprise-ui--cicd-pipeline-exercise"
+    },
+    {
+      "en": "text styles",
+      "ar": "أنماط النص",
+      "firstPage": "figma--styles"
+    },
+    {
+      "en": "theming",
+      "ar": "السمات",
+      "firstPage": "figma--variables"
+    },
+    {
+      "en": "token",
+      "ar": "الرمز",
+      "firstPage": "enterprise-ui--authentication-and-authorization"
+    },
+    {
+      "en": "tokenization",
+      "ar": "الترميز",
+      "firstPage": "python-ai--pipeline-basics"
+    },
+    {
+      "en": "tokens",
+      "ar": "الرموز",
+      "firstPage": "figma--number-variable-tokens"
+    },
+    {
+      "en": "tracing",
+      "ar": "التتبّع",
+      "firstPage": "enterprise-ui--observability"
     },
     {
       "en": "traffic",
@@ -424,9 +990,54 @@
       "firstPage": "enterprise-ui--comlink"
     },
     {
+      "en": "transform",
+      "ar": "التحويل",
+      "firstPage": "enterprise-ui--codemods-at-scale"
+    },
+    {
+      "en": "transforms",
+      "ar": "التحويلات",
+      "firstPage": "full-stack-typescript--transforms-and-coercion-with-zod"
+    },
+    {
       "en": "tree shaking",
       "ar": "تقليم الشيفرة غير المستخدمة",
       "firstPage": "enterprise-ui--module-federation"
+    },
+    {
+      "en": "type guards",
+      "ar": "حرّاس أنواع",
+      "firstPage": "full-stack-typescript--class-validator-class-transformer-express"
+    },
+    {
+      "en": "type stripping",
+      "ar": "نزع الأنواع",
+      "firstPage": "full-stack-typescript--type-stripping"
+    },
+    {
+      "en": "types",
+      "ar": "الأنواع",
+      "firstPage": "full-stack-typescript--type-stripping"
+    },
+    {
+      "en": "typography system",
+      "ar": "نظام الطباعة",
+      "firstPage": "figma--typography"
+    },
+    {
+      "en": "unions",
+      "ar": "الاتحادات",
+      "firstPage": "full-stack-typescript--advanced-types-with-zod"
+    },
+    {
+      "en": "validation",
+      "ar": "التحقّق",
+      "firstPage": "full-stack-typescript--type-guards-vs-schema-validation"
+    },
+    {
+      "en": "validation classes",
+      "ar": "أصناف التحقق",
+      "firstPage": "full-stack-typescript--class-validator-class-transformer-express"
     },
     {
       "en": "validation record",
@@ -439,9 +1050,39 @@
       "firstPage": "aws--acm-certificate-exercise"
     },
     {
+      "en": "variables",
+      "ar": "المتغيّرات",
+      "firstPage": "figma--variables"
+    },
+    {
+      "en": "variant",
+      "ar": "النمط البديل",
+      "firstPage": "figma--variants"
+    },
+    {
+      "en": "variants",
+      "ar": "الأنماط البديلة",
+      "firstPage": "figma--creating-a-callout-component"
+    },
+    {
+      "en": "visual regression testing",
+      "ar": "اختبار الانحدار البصري",
+      "firstPage": "enterprise-ui--testing-at-scale"
+    },
+    {
+      "en": "Webhooks",
+      "ar": "خطافات الويب",
+      "firstPage": "openclaw--automation-ideas"
+    },
+    {
       "en": "workers",
       "ar": "العمال",
       "firstPage": "enterprise-ui--comlink"
+    },
+    {
+      "en": "workflow file",
+      "ar": "ملف سير عمل",
+      "firstPage": "openclaw--lobster-workflows"
     },
     {
       "en": "workspace",

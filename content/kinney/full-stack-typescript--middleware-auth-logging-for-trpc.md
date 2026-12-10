@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/middleware-auth-logging-for-trpc"
 ---
 
-### وسيط للمصادقة والتسجيل
+### Middleware for auth and logging (وسيط للمصادقة والتسجيل)
 
 يمكنك إنشاء وسيطات مخصّصة:
 

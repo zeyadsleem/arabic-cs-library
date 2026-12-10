@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة PostgreSQL لـ«الاختبار وقابلية التوسع»"
+title: "PostgreSQL Example Scripts for “Testing and Scalability” (سكربتات أمثلة PostgreSQL لـ«الاختبار وقابلية التوسع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/performance-testing-scalability
 ---
 
 يحتوي هذا القسم على شيفرة `CREATE` و`INSERT` وPL/pgSQL لتشغيل اختبار قابلية التوسع من [فصل الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-testing-scalability/index) في قاعدة بيانات PostgreSQL.
 
-#### تحذير
+#### Warning (تحذير)
 
 ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من سجلات المعاملات.
 

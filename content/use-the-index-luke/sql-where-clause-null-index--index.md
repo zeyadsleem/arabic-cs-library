@@ -1,5 +1,5 @@
 ---
-title: "فهرسة `NULL`"
+title: "Indexing `NULL` (فهرسة `NULL`)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/null/index
 ---
@@ -50,7 +50,7 @@ SELECT first_name, last_name
 
 لاحظ أن الفهرس يغطي جملة `where` بأكملها؛ فجميع المرشّحات تُستخدم كمُسندات وصول أثناء `INDEX RANGE SCAN`.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-indexingnull&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -68,6 +68,6 @@ CREATE INDEX emp_dob ON employees (date_of_birth, 'X')
 
 من الناحية التقنية، هذا الفهرس [فهرس قائم على الدوال](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index). ويدحض هذا المثال أيضاً الخرافة القائلة إن قاعدة بيانات Oracle لا تستطيع فهرسة `NULL`.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 أضف عموداً لا يمكن أن يكون `NULL` لفهرسة `NULL` مثل أي قيمة.

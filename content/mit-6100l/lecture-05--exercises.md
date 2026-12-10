@@ -12,7 +12,7 @@ title: "المحاضرة ٥: تمرين الأصابع وحلّه الرسمي"
 
 المصادر الدقيقة: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-5-floats-and-approximation-methods/)، [صفحة مورد الحل](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex05_sol_pdf/)، [PDF الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex05_sol.pdf).
 
-## صفحة المصدر 1: تمارين الأصابع للمحاضرة ٥
+## Source page 1: finger exercises for lecture ٥ (صفحة المصدر 1: تمارين الأصابع للمحاضرة ٥)
 
 موعد تسليم الأسئلة أدناه: الاثنين 26 سبتمبر 2022، الساعة 03:00:00 مساءً. هذا هو موعد المقرر الأصلي، وليس موعدًا جديدًا لهذه الترجمة.
 
@@ -39,7 +39,7 @@ print(s)
 
 ملاحظة تحريرية: نُسخت الشفرة من ملف PDF الرسمي مع الحفاظ على أسماء الـ **variables (المتغيّرات)** وعلامات الاقتباس والـ **indentation (المسافات البادئة)** والتعليق. ملف PDF لا يملك تسلسل بايتات لملف Python يمكن ادعاء مطابقته بايتًا ببايت.
 
-## صفحة المصدر 2: الإسناد
+## Source page 2: attribution (صفحة المصدر 2: الإسناد)
 
 MIT OpenCourseWare — https://ocw.mit.edu
 

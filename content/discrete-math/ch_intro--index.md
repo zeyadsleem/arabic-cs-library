@@ -1,5 +1,5 @@
 ---
-title: "مقدّمة"
+title: "0 Introduction and Preliminaries (مقدّمة)"
 lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_intro.html
 ---

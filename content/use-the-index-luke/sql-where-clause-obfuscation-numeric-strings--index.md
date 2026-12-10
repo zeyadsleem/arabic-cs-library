@@ -1,5 +1,5 @@
 ---
-title: "السلاسل الرقمية"
+title: "Numeric Strings (السلاسل الرقمية)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/obfuscation/numeric-strings
 ---
@@ -48,7 +48,7 @@ SELECT ...
 
 لا يمكن لقاعدة البيانات معرفة تنسيق الأرقام المستخدم في العمود `NUMERIC_STRING`، لذا تفعل العكس: تحوّل قاعدة البيانات السلاسل إلى أرقام—وهذا تحويل لا لبس فيه.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-numeric-strings&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -56,7 +56,7 @@ SELECT ...
 
 استخدام السلاسل الرقمية مشكِل عموماً: فالأهم أنه يسبب مشكلات أداء بسبب التحويل الضمني، كما يطرح خطر الوقوع في أخطاء تحويل بسبب الأرقام غير الصالحة. وحتى أبسط استعلام لا يستخدم أي دوال في عبارة `where` قد يتوقف بسبب خطأ تحويل إذا كان في الجدول رقم غير صالح واحد فقط.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 استخدم الأنواع الرقمية لتخزين الأرقام.
 

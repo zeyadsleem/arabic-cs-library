@@ -1,5 +1,5 @@
 ---
-title: "استخدام دوال النوافذ لترقيم فعّال"
+title: "Using Window Functions for Efficient Pagination (استخدام دوال النوافذ لترقيم فعّال)"
 lang: ar
 source: https://use-the-index-luke.com/sql/partial-results/window-functions
 ---
@@ -21,7 +21,7 @@ SELECT *
 
 تعدّد دالة `ROW_NUMBER` الصفوف وفق ترتيب الفرز المحدد في جملة `over`. وتستخدم جملة `where` الخارجية هذا الترقيم لقصر النتيجة على الصفحة الثانية (الصفوف 11 إلى 20).
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-window-functions&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -137,7 +137,7 @@ PostgreSQL
 
 غير أن قوة دوال النوافذ ليست في الترقيم، بل في الحسابات التحليلية. وإذا لم تكن قد استخدمت دوال النوافذ من قبل، فأنت بحاجة بالتأكيد إلى قضاء بضع ساعات في دراسة الوثائق المعنية.
 
-#### روابط
+#### Links (روابط)
 
 Oracle: [الدوال التحليلية في الإصدار 19](https://docs.oracle.com/en/database/oracle/oracle-database/19/sqlrf/Analytic-Functions.html)
 

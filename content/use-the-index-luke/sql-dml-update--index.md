@@ -1,5 +1,5 @@
 ---
-title: "التحديث"
+title: "Update (التحديث)"
 lang: ar
 source: https://use-the-index-luke.com/sql/dml/update
 ---
@@ -18,6 +18,6 @@ source: https://use-the-index-luke.com/sql/dml/update
 
 عند استخدام أدوات ORM، من الممارسات الجيدة تمكين تسجيل الاستعلامات (query logging) أحياناً في بيئة التطوير للتحقق من عبارات SQL المولَّدة. وتحتوي النصيحة المعنونة [«*تمكين تسجيل SQL*»](/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index) على نظرة موجزة عن كيفية تمكين تسجيل SQL في بعض أدوات ORM الشائعة الاستخدام.
 
-#### فكّر في الأمر
+#### Think About It (فكّر في الأمر)
 
 هل يمكنك التفكير في حالة لا تؤثر فيها عبارات `insert` أو `delete` في جميع فهارس الجدول؟

@@ -9,7 +9,7 @@ lang: ar
 
 **core elements of programs (العناصر الأساسية للبرامج)**: **strings (السلاسل النصية)**، و**input/output (الإدخال/الإخراج)**، و**f-strings (السلاسل المنسّقة)**، و**operators (المعاملات)**، و**branching (التفرّع)**، و**indentation (المسافة البادئة)**.
 
-## مواد المحاضرة
+## Lecture materials (مواد المحاضرة)
 
 - [صفحة المحاضرة على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-2-strings-inputoutput-branching/) — المحاضرة مسجّلة بالكامل على موقع MIT، ومعها النص الإنجليزي (Transcript) للمحاضرة.
 - [ملاحظات المحاضرة (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec02_pdf/)

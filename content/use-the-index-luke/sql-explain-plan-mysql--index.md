@@ -1,5 +1,5 @@
 ---
-title: "قاعدة بيانات MySQL"
+title: "MySQL (قاعدة بيانات MySQL)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/mysql
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/mysql
 
 http://dev.mysql.com/doc/refman/5.6/en/index-condition-pushdown-optimization.html (أي مُسندات ترشيح الفهرس)
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[الاسترجاع](/book/use-the-index-luke/sql-explain-plan-mysql-getting-an-execution-plan/index)*
 2. *[العمليات](/book/use-the-index-luke/sql-explain-plan-mysql-operations/index)*

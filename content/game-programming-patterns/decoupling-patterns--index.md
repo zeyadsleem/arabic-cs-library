@@ -1,5 +1,5 @@
 ---
-title: "أنماط فصل الترابط"
+title: "The Patterns (أنماط فصل الترابط)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
 ---
@@ -21,7 +21,7 @@ source: https://gameprogrammingpatterns.com/
 [محدّدات الخدمات](/book/game-programming-patterns/service-locator/index) للشيفرة الوصول إلى مرفق دون أن ترتبط
 بالشيفرة التي توفّره.
 
-## الأنماط
+## The Patterns (الأنماط)
 
 * [المكوّن](/book/game-programming-patterns/component/index)
 * [طابور الأحداث](/book/game-programming-patterns/event-queue/index)

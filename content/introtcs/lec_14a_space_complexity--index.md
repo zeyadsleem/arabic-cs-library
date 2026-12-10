@@ -1,19 +1,19 @@
 ---
-title: "الحساب المقيّد بالمساحة { #spacechap }"
+title: "Space bounded computation (الحساب المقيّد بالمساحة { #spacechap })"
 lang: ar
 source: https://introtcs.org/
 ---
 
-#  الحساب المقيّد بالمساحة { #spacechap }
+# Space bounded computation { #spacechap } (الحساب المقيّد بالمساحة { #spacechap })
 
 خطة: أمثلة على خوارزميات مقيّدة بالمساحة (space bounded algorithms)، وأهمية الحفاظ على المساحة. الصنفان L و PSPACE، ونظرية تدرّج المساحة (space hierarchy theorem)، و PSPACE=NPSPACE، والمساحة الثابتة = اللغات المنتظمة.
 
 
 
 
-## تمارين
+## Exercises (تمارين)
 
 
 
 
-## ملاحظات ببليوغرافية
+## Bibliographical notes (ملاحظات ببليوغرافية)

@@ -1,12 +1,12 @@
 ---
-title: "العمل مع خطط التنفيذ في Db2 (LUW)"
+title: "Working With Execution Plans in Db2 (LUW) (العمل مع خطط التنفيذ في Db2 (LUW))"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/db2
 ---
 
 يشرح هذا الملحق كيفية العمل مع خطط التنفيذ في Db2 (LUW). فالأدوات التي تقدّمها IBM تعيد خطة التنفيذ بصيغة غير مريحة إلى حد كبير. وللحصول على نتيجة مشابهة لما في قواعد البيانات الأخرى، نقدّم أداتنا الخاصة لعرض خطط التنفيذ.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[الاسترجاع](/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index)*
 2. *[العمليات](/book/use-the-index-luke/sql-explain-plan-db2-operations/index)*

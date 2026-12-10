@@ -1,5 +1,5 @@
 ---
-title: "البنى الجبرية"
+title: "5 Discrete Structures Revisited (البنى الجبرية)"
 lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_structures.html
 ---

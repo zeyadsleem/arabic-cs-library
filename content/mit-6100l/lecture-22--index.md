@@ -9,7 +9,7 @@ lang: ar
 
 **complexity (التعقيد)**: **big-Oh notation (ترميز O الكبير)**، و**big-Theta notation (ترميز ثيتا الكبير)**، و**complexity relations and classes (العلاقات وأصناف التعقيد)**، و**calc-complexity (حاسبة التعقيد)**.
 
-## مواد المحاضرة
+## Lecture materials (مواد المحاضرة)
 
 - [صفحة المحاضرة على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-22-big-oh-and-theta/) — المحاضرة مسجّلة بالكامل على موقع MIT، ومعها النص الإنجليزي (Transcript) للمحاضرة.
 - [ملاحظات المحاضرة (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec22_pdf/)

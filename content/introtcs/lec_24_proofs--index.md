@@ -1,10 +1,10 @@
 ---
-title: "البراهين والخوارزميات  { #chapproofs }"
+title: "Proofs and algorithms (البراهين والخوارزميات  { #chapproofs })"
 lang: ar
 source: https://introtcs.org/
 ---
 
-#  البراهين والخوارزميات  { #chapproofs }
+# Proofs and algorithms { #chapproofs } (البراهين والخوارزميات  { #chapproofs })
 
 >_«لن نحاول تعريف المعرفة، بل لنحاول تعريف المعرفة الصفرية (zero-knowledge).»_، شافي غولدواسر (Shafi Goldwasser).
 
@@ -25,8 +25,8 @@ _البراهين_ (proofs) شغلت خيالَ البشر لآلاف السني
 
 
 
-## التمارين
+## Exercises (التمارين)
 
 
 
-## ملاحظاتٌ مرجعية
+## Bibliographical notes (ملاحظاتٌ مرجعية)

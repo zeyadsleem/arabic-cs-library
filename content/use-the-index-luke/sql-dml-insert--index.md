@@ -1,5 +1,5 @@
 ---
-title: "الإدراج"
+title: "Insert (الإدراج)"
 lang: ar
 source: https://use-the-index-luke.com/sql/dml/insert
 ---
@@ -10,7 +10,7 @@ source: https://use-the-index-luke.com/sql/dml/insert
 
 إذا كانت هناك فهارس على الجدول، وجب على قاعدة البيانات أن تضمن العثور على المدخل الجديد عبر هذه الفهارس أيضاً. ولهذا السبب عليها إضافة المدخل الجديد إلى كل فهرس من فهارس ذلك الجدول دون استثناء. وعليه، فإن عدد الفهارس مضاعِف لكلفة عبارة `insert`.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-insert&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -20,15 +20,15 @@ source: https://use-the-index-luke.com/sql/dml/insert
 
 فصيانة الفهرس (index maintenance)، في نهاية المطاف، هي الجزء الأغلى في عملية `insert`. ويظهر ذلك أيضاً في [الشكل 8.1*أداء الإدراج حسب عدد الفهارس*](#fig_insert): فزمن التنفيذ لا يكاد يُرى إذا لم يكن للجدول أي فهارس. ومع ذلك، يكفي إضافة فهرس واحد لمضاعفة زمن التنفيذ مئة مرة. وكل فهرس إضافي يزيد التنفيذ إبطاءً.
 
-## الشكل 8.1 أداء الإدراج حسب عدد الفهارس
+## Figure 8.1 Insert Performance by Number of Indexes (الشكل 8.1 أداء الإدراج حسب عدد الفهارس)
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 الفهرس الأول يُحدث الفرق الأكبر.
 
 لتحسين أداء الإدراج، من المهم جداً الإبقاء على عدد الفهارس صغيراً.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 استخدم الفهارس عن قصد وباقتصاد، وتجنّب الفهارس المكرّرة كلما أمكن. وهذا مفيد أيضاً لعبارتَي `delete` و`update`.
 
@@ -36,7 +36,7 @@ source: https://use-the-index-luke.com/sql/dml/insert
 
 ومع ذلك، فإن الأداء بلا فهارس جيد إلى حد يجعل من المعقول إسقاط جميع الفهارس مؤقتاً أثناء تحميل كميات كبيرة من البيانات (bulk load) — بشرط ألا تحتاج إليها أي عبارات SQL أخرى في تلك الأثناء. ويمكن أن يطلق هذا تسريعاً هائلاً يظهر في المخطط، وهو في الواقع ممارسة شائعة في مستودعات البيانات.
 
-#### فكّر في الأمر
+#### Think About It (فكّر في الأمر)
 
 كيف سيتغير [الشكل 8.1](#fig_insert) عند استخدام [جدول منظَّم بالفهرس](/book/use-the-index-luke/sql-clustering-index-organized-clustered-index/index) أو [فهرس عنقودي](/book/use-the-index-luke/sql-clustering-index-organized-clustered-index/index)؟
 
