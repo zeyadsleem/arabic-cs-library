@@ -76,6 +76,12 @@
       "firstSection": "2.4"
     },
     {
+      "en": "base/bounds",
+      "ar": "القاعدة/الحدود",
+      "firstPage": "dialogue-vm--index",
+      "firstSection": "12"
+    },
+    {
       "en": "batch processing",
       "ar": "المعالجة بالدفعات",
       "firstPage": "intro--index",
@@ -467,6 +473,12 @@
       "note": "cpu-sched first rendered it قائمة التغذية الراجعة متعددة المستويات; the mlfq chapter wording قائمة الانتظار متعددة المستويات is settled and now appears on both pages"
     },
     {
+      "en": "multi-level page tables",
+      "ar": "جداول الصفحات متعددة المستويات",
+      "firstPage": "dialogue-vm--index",
+      "firstSection": "12"
+    },
+    {
       "en": "multi-threaded",
       "ar": "متعدّدة الخيوط",
       "firstPage": "intro--index",
@@ -579,6 +591,12 @@
       "ar": "الحاسوب الشخصي",
       "firstPage": "intro--index",
       "firstSection": "2.6"
+    },
+    {
+      "en": "physical address",
+      "ar": "عنوان فيزيائي",
+      "firstPage": "dialogue-vm--index",
+      "firstSection": "12"
     },
     {
       "en": "physical CPU",
@@ -1007,6 +1025,12 @@
       "firstSection": "preface"
     },
     {
+      "en": "TLB",
+      "ar": "TLB",
+      "firstPage": "dialogue-vm--index",
+      "firstSection": "12"
+    },
+    {
       "en": "trap",
       "ar": "فخًّا",
       "firstPage": "intro--index",
@@ -1061,6 +1085,12 @@
       "firstSection": "7.7"
     },
     {
+      "en": "virtual address",
+      "ar": "عنوان افتراضي",
+      "firstPage": "dialogue-vm--index",
+      "firstSection": "12"
+    },
+    {
       "en": "virtual CPUs",
       "ar": "المعالجات الافتراضية",
       "firstPage": "intro--index",
@@ -1083,6 +1113,12 @@
       "ar": "الذاكرة الافتراضية",
       "firstPage": "preface--index",
       "firstSection": "preface"
+    },
+    {
+      "en": "virtual memory manager",
+      "ar": "مدير ذاكرة افتراضية",
+      "firstPage": "dialogue-vm--index",
+      "firstSection": "12"
     },
     {
       "en": "virtual memory system",
