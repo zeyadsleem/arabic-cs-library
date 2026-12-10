@@ -10,7 +10,7 @@ source: https://diveintosystems.org/book/C10-asm_takeaways/index.html
 
 أيًا كانت الـ assembly language المحددة التي يتعلمها المرء، ثمة سمات مشتركة بين *جميع* الـ assembly languages تستحق الإبراز.
 
-The ISA defines the assembly language (تعريف معمارية مجموعة التعليمات)
+The ISA defines the assembly language (تعريف لغة التجميع)
 
 تُحدَّد الـ assembly language المحددة المتاحة على آلة ما بواسطة **instruction set architecture (معمارية مجموعة التعليمات، ISA)** لتلك الآلة. لتحديد الـ architecture الكامنة وراء آلة Linux معينة، استخدم الأمر `uname -m`.
 
