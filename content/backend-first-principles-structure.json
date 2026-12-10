@@ -70,6 +70,40 @@
           "order": 0
         }
       ]
+    },
+    {
+      "key": "http",
+      "title": "Understanding HTTP for backend engineers, where it all starts",
+      "titleAr": "فهم HTTP: من هنا تبدأ هندسة الخلفية",
+      "order": 4,
+      "sourceUrl": "https://www.youtube.com/watch?v=a3C1DMswClQ",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "ما HTTP، وكيف تطوّر، وكيف تبدو رسائله",
+          "order": 0
+        },
+        {
+          "slug": "headers-and-methods",
+          "title": "الرؤوس والطرق ومعنى انعدام الأثر",
+          "order": 1
+        },
+        {
+          "slug": "cors",
+          "title": "الطريقة OPTIONS وتدفّق CORS",
+          "order": 2
+        },
+        {
+          "slug": "status-codes",
+          "title": "رموز حالة الردّ",
+          "order": 3
+        },
+        {
+          "slug": "caching-and-the-wire",
+          "title": "التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات",
+          "order": 4
+        }
+      ]
     }
   ]
 }
