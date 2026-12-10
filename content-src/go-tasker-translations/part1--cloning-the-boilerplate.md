@@ -12,7 +12,7 @@ title: "نسخ المشروع الأساسي (Boilerplate)"
 
 الخطوة الأولى أمر نسخ واحد من صفحة المستودع على GitHub، ثم تسمية المشروع الجديد `tasker`، ثم فتح مجلّده في المحرّر. اسم المشروع هنا ليس تفصيلًا: سيتكرّر في أسماء الحزم، وفي متغيّرات البيئة، وفي مسار الأمر الذي يشغّل الخادم.
 
-![شجرة مشروع tasker بعد نسخه وفتحه في المحرّر: مجلّد apps وفيه backend وfrontend، ومجلّد packages وفيه emails وopenapi وzod، وملف Taskfile.yml في جذر الخادم](/images/go-tasker/part1--cloning-the-boilerplate--cloned-tree.png)
+![شجرة مشروع tasker بعد نسخه وفتحه في المحرّر: مجلّد apps وفيه backend وfrontend، ومجلّد packages وفيه emails وopenapi وzod، وملف Taskfile.yml في جذر الخادم](/images/go-tasker/part1--cloning-the-boilerplate--cloned-tree.webp)
 
 ## ما يفعله الأمر الذي يشغّل الخادم
 

@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=626s"
 ---
 
-![محرّر الشيفرة وفيه ملف اختبار المستودع، ودالة SetupTest التي تهيّئ خادم اختبار وترجع دالة تنظيف](/images/go-tasker/part4--repository-integration-tests--test-setup.png)
+![محرّر الشيفرة وفيه ملف اختبار المستودع، ودالة SetupTest التي تهيّئ خادم اختبار وترجع دالة تنظيف](/images/go-tasker/part4--repository-integration-tests--test-setup.webp)
 
 ## حالة كاملة داخل الاختبار
 

@@ -175,7 +175,7 @@
   "_images/MSIwrite.png": "/images/dive-into-systems/c11-memhierarchy-2-MSIwrite.webp",
   "_images/MSIread.png": "/images/dive-into-systems/c11-memhierarchy-3-MSIread.webp",
   "_images/os.png": "/images/dive-into-systems/c13-os-0-os.webp",
-  "_images/osinterfaces.png": "/images/dive-into-systems/c13-os-1-osinterfaces.webp",
+  "_images/osinterfaces.webp": "/images/dive-into-systems/c13-os-1-osinterfaces.webp",
   "_images/runprog.png": "/images/dive-into-systems/c13-os-0-runprog.webp",
   "_images/intersyscall.png": "/images/dive-into-systems/c13-os-1-intersyscall.webp",
   "_images/diskinter.png": "/images/dive-into-systems/c13-os-2-diskinter.webp",

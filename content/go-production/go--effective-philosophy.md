@@ -32,7 +32,7 @@ source: "https://www.youtube.com/watch?v=pstmrHZeJd4&t=0s"
 
 والحرف الكبير هو أداة التصدير، فاستُخدمت في التسمية بدلًا من كلمات مفتاحية: الحقل `owner` داخلي، والدالة `Owner()` هي القارئ المصدَّر له. ولذلك لا يوجد في Go `GetOwner`: اسم الدالة `Owner` يكفي، لأن «get» لا تضيف معلومة. أما المضيف فيُسمّى `SetOwner`، لأن `Set` هنا تحمل معنى.
 
-![لقطة من الفيديو: فلسفة Go وتنسيقها وأسماؤها](/images/go-production/effective-philosophy.png)
+![لقطة من الفيديو: فلسفة Go وتنسيقها وأسماؤها](/images/go-production/effective-philosophy.webp)
 
 ## المراجع
 

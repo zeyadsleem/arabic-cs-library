@@ -89,7 +89,7 @@ func (r *UserRepo) GetByID(ctx context.Context, id string) (*User, error) {
 
 سنستخدم في هذا الكورس PostgreSQL مع pgx وSQL مباشر، وترحيلات مكتوبة يدويًا. وليس في ذلك دعوة إلى إلغاء الـ ORM من العالم. من يجد نفسه أسرع معه، أو يعمل في فريق يفضّله، فليستخدمه. الشرط أن يكون القرار تجربة لا شعارًا.
 
-![لقطة من الفيديو: ORM مقابل SQL مباشر](/images/go-production/orms-vs-sql.png)
+![لقطة من الفيديو: ORM مقابل SQL مباشر](/images/go-production/orms-vs-sql.webp)
 
 ## المراجع
 

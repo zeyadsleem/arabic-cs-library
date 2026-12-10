@@ -93,7 +93,7 @@ func worker(in <-chan request) {
 
 هذا النمط هو أساس تجمّعات العمال (worker pools): طلبات تدخل، وكل طلب يحمل قناته الخاصة للرد. وسنستخدمه في مشروع القالب عند معالجة المهام الخلفية.
 
-![لقطة من الفيديو: التهيئة والطرائق والتزامن](/images/go-production/effective-methods-concurrency.png)
+![لقطة من الفيديو: التهيئة والطرائق والتزامن](/images/go-production/effective-methods-concurrency.webp)
 
 ## المراجع
 

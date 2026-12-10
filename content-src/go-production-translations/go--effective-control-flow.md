@@ -68,7 +68,7 @@ default:
 }
 ```
 
-![لقطة من الفيديو: بنى التحكّم في Go الفعّالة](/images/go-production/effective-control-flow.png)
+![لقطة من الفيديو: بنى التحكّم في Go الفعّالة](/images/go-production/effective-control-flow.webp)
 
 ## المراجع
 

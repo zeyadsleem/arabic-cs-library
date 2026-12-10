@@ -20,7 +20,7 @@ func NewTodoRepository(server *server.Server) *TodoRepository {
 
 الخادم (`server.Server`) هو حامل كل ما تحتاجه أي طبقة: اتصال قاعدة البيانات، والسجلّ (logger)، وخدمة المهام المؤجّلة، والإعدادات. بتضمينه داخل المستودع نحصل على كل ذلك دون استيراد عامّ (global) واحد، ودون متغيّرات مشتركة بين الملفات.
 
-![مجلّد المستودع في محرّر الشيفرة، وفيه ملف todo.go مفتوحًا على تعريف حزمة repository، وبقية مجلّدات المشروع إلى جانبه](/images/go-tasker/part2--repository-pattern--repository-folder.png)
+![مجلّد المستودع في محرّر الشيفرة، وفيه ملف todo.go مفتوحًا على تعريف حزمة repository، وبقية مجلّدات المشروع إلى جانبه](/images/go-tasker/part2--repository-pattern--repository-folder.webp)
 
 ودالة الإنشاء تأخذ الخادم صراحةً وتعيد المستودع:
 

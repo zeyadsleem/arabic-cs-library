@@ -54,7 +54,7 @@ func registerTodoRoutes(r *echo.Group, h *handler.TodoHandler, ch *handler.Comme
 
 **الأفعال HTTP بأسمائها.** `POST` للإنشاء، و`GET` للقراءة، و`PATCH` للتعديل الجزئي، و`DELETE` للحذف. والمسار `/todos/stats` مُسجَّل قبل `/:id` لأنّ Echo يطابق بالترتيب: لو جاء بعده لاعتُبر `stats` معرّفًا.
 
-![ملف router.go في محرّر الشيفرة عند دالة NewRouter، وفيها تسجيل الوسائط العامة ثم مجموعة المسارات /api/v1](/images/go-tasker/part2--schema-and-api-testing--router-registration.png)
+![ملف router.go في محرّر الشيفرة عند دالة NewRouter، وفيها تسجيل الوسائط العامة ثم مجموعة المسارات /api/v1](/images/go-tasker/part2--schema-and-api-testing--router-registration.webp)
 
 ## العقد والاختبار
 

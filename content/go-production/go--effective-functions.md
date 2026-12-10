@@ -83,7 +83,7 @@ func (m MyString) String() string {
 
 وهذه أول مرة ترى فيها فائدة عملية للواجهات في المكتبة القياسية: `fmt` كُتبت قبل نوعك، وتستدعي طريقتك إن وجدتها.
 
-![لقطة من الفيديو: الدوال والتخصيص](/images/go-production/effective-functions.png)
+![لقطة من الفيديو: الدوال والتخصيص](/images/go-production/effective-functions.webp)
 
 ## المراجع
 

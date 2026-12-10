@@ -2,7 +2,7 @@
 title: "اختبار إنشاء المهمة"
 ---
 
-![محرّر الشيفرة وفيه ملف اختبار المستودع، ودالة SetupTest التي تهيّئ خادم اختبار وترجع دالة تنظيف](/images/go-tasker/part4--repository-integration-tests--test-setup.png)
+![محرّر الشيفرة وفيه ملف اختبار المستودع، ودالة SetupTest التي تهيّئ خادم اختبار وترجع دالة تنظيف](/images/go-tasker/part4--repository-integration-tests--test-setup.webp)
 
 ## حالة كاملة داخل الاختبار
 

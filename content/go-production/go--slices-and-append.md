@@ -77,7 +77,7 @@ out := make([]string, 0, len(rows))
 
 القطاع هو البنية التي تحمل قوائم الصفوف والنتائج في أي خادم. وقراءة مشروع مثل [Fider](https://github.com/getfider/fider) تُظهر النمط نفسه: قطاع يُنشأ بـ `make` بسعة معروفة، ثم يُملأ بحلقة أو بـ `append`، ثم يُعاد كاستجابة. ومن يفهم الطول والسعة يقرأ هذه الشيفرة بسرعة، ومن لا يفهمهما يظنّ أن `append` عملية بسيطة بلا أثر.
 
-![لقطة من الفيديو: القطاعات ودالة append](/images/go-production/slices-and-append.png)
+![لقطة من الفيديو: القطاعات ودالة append](/images/go-production/slices-and-append.webp)
 
 ## المراجع
 

@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=0s"
 ---
 
-![شريحة عنوان الجزء الرابع من الدورة: اختبارات التكامل والنشر، ومعها شعارات الأدوات المستخدمة: Redis وNew Relic وClerk وSevalla وPostgres وResend](/images/go-tasker/part4--index--part-four-slide.png)
+![شريحة عنوان الجزء الرابع من الدورة: اختبارات التكامل والنشر، ومعها شعارات الأدوات المستخدمة: Redis وNew Relic وClerk وSevalla وPostgres وResend](/images/go-tasker/part4--index--part-four-slide.webp)
 
 ## آخر جزء
 

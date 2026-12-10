@@ -210,7 +210,7 @@ func (global *GlobalMiddlewares) GlobalErrorHandler(err error, c echo.Context) {
 
 والفائدة أن المعالج لا يعرف شكل الخطأ ولا كيف يُعرض، ولا يعيد كتابة الاستجابة في كل موضع: يرمي خطأ دلاليًا، ويتولّى الوسيط الباقي.
 
-![لقطة من الفيديو: قاعدة البيانات والأخطاء والوسطاء](/images/go-production/database-and-errors.png)
+![لقطة من الفيديو: قاعدة البيانات والأخطاء والوسطاء](/images/go-production/database-and-errors.webp)
 
 ## المراجع
 
