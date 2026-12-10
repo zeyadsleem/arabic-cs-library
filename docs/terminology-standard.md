@@ -47,6 +47,22 @@ English first here too, because the reference page does it that way and the page
 
 Every exception goes in the pull request description as a list, so the owner sees them instead of finding them buried in the text.
 
+## What converts, and what does not
+
+**Converts: terms of the discipline.** `function`, `array`, `matrix`, `loop`, `compiler`, `predicate`, `operand`, `closure`, `heap`, `stack`, `type`, `scope`. These are the words a reader comes to this library to learn in both languages, and they are the reason the pass exists.
+
+**Does not convert: plain nouns, academic disciplines, product names, person names.** Mathematics stays الرياضيات; a person called Knuth stays Knuth; a language called Scheme stays Scheme; "the design of the program" is prose, not terminology.
+
+The failure this prevents: an agent converts the technical words and leaves the core vocabulary in Arabic, so a page ends up with `الـ compiler` in one sentence and `مصفوفة رياضية` in the next. That mix is exactly the inconsistency the pass is meant to remove. Decide per term by asking what the source means by it, and be consistent on the page.
+
+## Acronyms
+
+One pair of parentheses holds the Arabic gloss and then the acronym, separated by an Arabic comma:
+
+`**instruction set architecture (معمارية مجموعة التعليمات، ISA)**`
+
+Not `**instruction set architecture (معمارية مجموعة التعليمات) (ISA)**`. After the first appearance, the acronym alone carries the sentence: `فالـ ISA هي...`.
+
 ## Do nots
 
 - **No mechanical replacement.** Do not run a find-and-replace over a page, a chapter or a course.
