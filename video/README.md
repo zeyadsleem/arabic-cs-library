@@ -144,3 +144,25 @@ the cache first:
     rm -rf <out>/work/png <out>/work/seg-*.mp4 <out>/work/segments.txt
 
 Narration clips under `work/clips/` and the staged WAVs can stay.
+
+## Known limitation: the font half of the render gate
+
+Unresolved as of 2026-12-10, bounded investigation stopped here on purpose.
+
+Symptom: probing a card page written to a scratch directory reports
+`Reem Kufi` and `IBM Plex Sans Arabic` as not loaded, while the same card
+rendered through `build.py` reports both loaded. `Noto Naskh Arabic` and
+`IBM Plex Mono` report loaded in both cases.
+
+What was ruled out: it is not the viewport (reproduced at 800x600 and
+1920x1080), not the virtual-time budget (reproduced at 2000, 4000 and 8000 ms),
+not a missing font (video/fonts.css declares 8 faces for Reem Kufi and 12 for
+IBM Plex Sans Arabic), and not the text sample passed to `document.fonts.check`
+(Latin, Arabic and no sample all give the same answer).
+
+What it means in practice: the overflow half of the gate is sound and has been
+verified both ways (clean card reports zero, deliberately oversized card is
+caught). The font half may report a false failure when a page is probed outside
+a build, so a font complaint in that situation is unproven rather than a defect.
+Never delete the check for a font that is present in fonts.css; investigate the
+probe instead.
