@@ -3,5 +3,6 @@
 # from it. Only the generated tree is skipped. `content/` and `content-src/` keep
 # being scanned, because that is where a real secret would live.
 version: 2
-paths-ignore:
-  - src/lib/generated
+secret:
+  ignored_paths:
+    - 'src/lib/generated/**'
