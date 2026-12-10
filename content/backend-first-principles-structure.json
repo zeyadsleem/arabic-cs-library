@@ -375,6 +375,25 @@
           "order": 3
         }
       ]
+    },
+    {
+      "key": "search",
+      "title": "Full text search using Elasticsearch for blazingly fast search",
+      "titleAr": "البحث النصّي الكامل باستخدام Elasticsearch",
+      "order": 14,
+      "sourceUrl": "https://www.youtube.com/watch?v=7_sovzAhRSM",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "لماذا لا تكون استعلامات قاعدة البيانات بحثًا",
+          "order": 0
+        },
+        {
+          "slug": "indexing-and-querying",
+          "title": "الفهرس المقلوب عمليًا: البناء والقياس",
+          "order": 1
+        }
+      ]
     }
   ]
 }
