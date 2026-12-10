@@ -1,0 +1,23 @@
+{
+  "id": "kinney/tailwind/current-color",
+  "title": "لون currentColor",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cc-meaning",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعني `currentColor` في CSS؟",
+      "options": [
+        "استخدم لون نص العنصر",
+        "استخدم لون الخلفية",
+        "استخدم لونًا عشوائيًا",
+        "استخدم لون الحدود"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«`currentColor` كلمة مفتاحية في CSS تعني ببساطة «استخدم لون نص العنصر».»"
+    }
+  ]
+}

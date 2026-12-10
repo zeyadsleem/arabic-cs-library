@@ -1,0 +1,23 @@
+{
+  "id": "kinney/tailwind/container-queries",
+  "title": "استعلامات الحاويات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cq-basis",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بحسب ماذا تنسّق استعلامات الحاويات العناصر؟",
+      "options": [
+        "حجم العنصر الأم لا إطار العرض",
+        "إطار العرض فقط",
+        "دقّة الشاشة",
+        "نوع المتصفح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتيح لك **container queries (استعلامات الحاويات)** تنسيق العناصر بحسب حجم العنصر الأم لا بحسب إطار العرض.»"
+    }
+  ]
+}

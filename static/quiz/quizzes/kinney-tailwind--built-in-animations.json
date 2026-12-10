@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/built-in-animations",
+  "title": "الحركات المدمجة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bia-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تضيف تحويلات CSS للواجهات؟",
+      "options": [
+        "حضورًا بصريًا",
+        "أنواعًا",
+        "سرعة",
+        "ألوانًا فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تضيف تحويلات CSS (الدوران، والتحجيم، والإمالة، والإزاحة) حضورًا بصريًا لواجهات المستخدم.»"
+    },
+    {
+      "id": "bia-props",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي دوال تحويل تُذكر؟",
+      "options": [
+        "`rotate()` و`scale()`",
+        "`translate()` فقط",
+        "`matrix()` فقط",
+        "`blur()` و`grayscale()`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تطبّق هذه الخاصية دوال التحويل (مثل `rotate()`، `scale()`). وتضبطها utilities الـ Tailwind، وغالبًا باستخدام متغيّرات CSS لدمج عدة تأثيرات.»"
+    }
+  ]
+}

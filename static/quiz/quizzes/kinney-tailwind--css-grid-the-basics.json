@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/css-grid-the-basics",
+  "title": "CSS Grid: الأساسيات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cgb-vs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ يتفوّق Grid على Flexbox؟",
+      "options": [
+        "في البُعدين",
+        "في المحاذاة أحادية البُعد",
+        "في الأداء",
+        "في التوافق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يوفّر CSS Grid مع Tailwind تحكّمًا دقيقًا في التخطيطات ثنائية الأبعاد. وFlexbox قوي في المحاذاة أحادية البُعد، لكنّ Grid يتفوّق في البُعدين.»"
+    },
+    {
+      "id": "cgb-class",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صنف في Tailwind يقابل `display: grid`؟",
+      "options": [
+        "`grid`",
+        "`flex`",
+        "`block`",
+        "`inline-grid`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لإنشاء تخطيط grid، عرّف أولًا حاوية grid. وفي CSS القياسية يكون ذلك `display: grid;`. ويستخدم Tailwind صنف الأداة `grid`.»"
+    }
+  ]
+}

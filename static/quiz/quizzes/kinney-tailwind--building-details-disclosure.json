@@ -1,0 +1,23 @@
+{
+  "id": "kinney/tailwind/building-details-disclosure",
+  "title": "بناء بطاقة كشف بالعنصر details",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bdd-shipping",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي خيارات شحن يذكر النص؟",
+      "options": [
+        "شحن عادي 5-7 أيام عمل وشحن سريع 2-3 أيام عمل",
+        "شحن عادي وشحن جوّي",
+        "شحن واحد فقط",
+        "لا شحن"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«We offer standard shipping (5-7 business days) and express shipping (2-3 business days).»"
+    }
+  ]
+}
