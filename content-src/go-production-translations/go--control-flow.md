@@ -2,7 +2,7 @@
 title: "الحلقات والشروط والمفاتيح"
 ---
 
-## حلقة واحدة تكفي
+## One loop is enough (حلقة واحدة تكفي)
 
 في Go حلقة واحدة: `for`. لا `while` ولا `do while`. وكل الأنماط تُبنى منها بتغيير الأجزاء الثلاثة:
 
@@ -30,7 +30,7 @@ for {
 
 والفيديو يعرض تشغيل الحلقة داخل المنقّح (debugger) في VS Code، خطوةً بخطوة، ليرى المشاهد كيف تتغيّر `i` و`sum` في كل دورة. القراءة وحدها لا تعطي الإحساس بالزمن، والمنقّح يعطيه.
 
-## الشروط، ونطاق صغير مفيد
+## Conditions, and a small scope that helps (الشروط، ونطاق صغير مفيد)
 
 ```go
 if v := compute(); v > 10 {
@@ -72,13 +72,13 @@ default:
 }
 ```
 
-## في مشروع حقيقي
+## In a real project (في مشروع حقيقي)
 
 الأمثلة في الفيديو تُقرأ من [Fider](https://github.com/getfider/fider) ومن المكتبة القياسية: حلقة تمرّ على عدد أنوية المعالج (`runtime.NumCPU`) وتفتح goroutine لكل نواة، وحلقة أخرى تبدأ من طول قائمة محسوب وقت التشغيل، وسلاسل `if/else if` لتصنيف المدخلات. القاعدة التي يكرّرها الفيديو أنّ هذه المفاهيم لا تتغيّر حين تنتقل من المثال إلى مشروع إنتاجي؛ الذي يتغيّر هو الأسماء والسياق.
 
 ![لقطة من الفيديو: الحلقات والشروط والمفاتيح](/images/go-production/control-flow.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [The LAST Go basics video you will ever watch](https://www.youtube.com/watch?v=tgGNwG_UxFo&t=5824s) — أقسام «loops» و«conditions» و«switches»
 - [A Tour of Go: For](https://go.dev/tour/flowcontrol/1) و[If](https://go.dev/tour/flowcontrol/5) و[Switch](https://go.dev/tour/flowcontrol/9)

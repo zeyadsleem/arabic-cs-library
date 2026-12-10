@@ -2,7 +2,7 @@
 title: "بنية الخادم والوسائط والمسارات"
 ---
 
-## بنية واحدة تحمل كل شيء
+## One struct that carries everything (بنية واحدة تحمل كل شيء)
 
 كل الخدمات التي بنيناها تُجمَع في بنية واحدة:
 
@@ -59,7 +59,7 @@ func New(cfg *config.Config, logger *zerolog.Logger, loggerService *loggerPkg.Lo
 
 لاحظ الفرق في التعامل مع الفشل: تعذّر الاتصال بقاعدة البيانات يوقف الإقلاع، لأن التطبيق بلا قاعدة بيانات لا يخدم شيئًا. وتعذّر الاتصال بـ Redis يُسجَّل ويُكمَل، لأن المهام الخلفية ميزة لا شرط. هذا القرار يتكرّر في كل خدمة تضيفها.
 
-## تشغيل الخادم وإيقافه
+## Starting and stopping the server (تشغيل الخادم وإيقافه)
 
 ```go
 func (s *Server) SetupHTTPServer(handler http.Handler) {
@@ -97,7 +97,7 @@ func (s *Server) Shutdown(ctx context.Context) error {
 
 الترتيب مقصود: يتوقف استقبال الطلبات أولًا، ثم تُنهى المهام الجارية، ثم تُغلق قاعدة البيانات، وأخيرًا يُغلق الرصد حتى تُرسل السجلات الأخيرة. لو أُغلقت قاعدة البيانات أولًا لسقطت الطلبات الجارية بأخطاء لا معنى لها.
 
-## وسيط معرّف الطلب
+## The request-id middleware (وسيط معرّف الطلب)
 
 ```go
 const (
@@ -124,7 +124,7 @@ func RequestID() echo.MiddlewareFunc {
 
 الفكرة أن الطلب قد يصل من موازن حمل أنشأ معرّفًا له بالفعل، فنحترمه بدل أن نُنشئ آخر. وإن لم يوجد، نُنشئ واحدًا بصيغة UUID. المعرّف يُخزَّن في سياق الطلب، فيظهر في كل سطر سجل يخصّ هذا الطلب، ويُعاد في الترويسة ليستطيع العميل الإبلاغ عنه عند حدوث مشكلة.
 
-## وسيط المصادقة
+## The authentication middleware (وسيط المصادقة)
 
 ```go
 func (auth *AuthMiddleware) RequireAuth(next echo.HandlerFunc) echo.HandlerFunc {
@@ -147,13 +147,13 @@ func (auth *AuthMiddleware) RequireAuth(next echo.HandlerFunc) echo.HandlerFunc 
 
 الوسيط يتحقّق فقط عبر Clerk، ويرمي خطأً دلاليًا عند الفشل، ويتولّى المعالج المركزي تحويله إلى استجابة. ولا يعرف أي معالج ما الذي يجب أن يفعله عند انتهاء الجلسة، ولا تُكرَّر شيفرة التحقق في كل مسار محمي.
 
-## إطار المهام القابل للتوسّع
+## A task framework that scales (إطار المهام القابل للتوسّع)
 
 مهام الخلفية مبنية على Redis، ومنظّمة بحيث لا تتغيّر بنيتها مع كل مهمة جديدة. لإضافة نوع مهمة، تُضاف دالة معالجة في ملف جديد، وتُسجَّل في الخادم. قلب الإطار لا يُعدَّل. وهذه هي فائدة القالب: تصبح كل ميزة جديدة إضافة على بنية قائمة، لا إعادة بناء لها.
 
 ![لقطة من الفيديو: الخادم والمسارات والمعالجات](/images/go-production/server-handlers.webp)
 
-## المراجع
+## References (المراجع)
 
 - الفيديو: [Production grade Go from scratch: Server, middlewares](https://www.youtube.com/watch?v=E4CSP_KixPM&t=5900s)
 - [`net/http` Server](https://pkg.go.dev/net/http#Server) و[Shutdown](https://pkg.go.dev/net/http#Server.Shutdown)
