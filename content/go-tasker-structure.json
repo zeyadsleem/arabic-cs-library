@@ -138,6 +138,68 @@
           "order": 13
         }
       ]
+    },
+    {
+      "key": "part3",
+      "title": "Part-3: Task Management App in Go (Attachments, email templates, job queue and cron jobs)",
+      "titleAr": "الجزء الثالث: المرفقات وقوالب البريد والطابور والمهام المجدولة",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "نظرة عامة على الجزء الثالث",
+          "order": 0
+        },
+        {
+          "slug": "s3-presigned-urls",
+          "title": "عميل S3 والروابط الموقّعة مسبقًا",
+          "order": 1
+        },
+        {
+          "slug": "attachment-repository",
+          "title": "مستودع المرفقات وخدمتها",
+          "order": 2
+        },
+        {
+          "slug": "attachment-endpoints",
+          "title": "نقاط الرفع والتنزيل والحذف",
+          "order": 3
+        },
+        {
+          "slug": "email-templates",
+          "title": "قوالب البريد بـ React Email",
+          "order": 4
+        },
+        {
+          "slug": "reminder-email-job",
+          "title": "مهمة بريد التذكير",
+          "order": 5
+        },
+        {
+          "slug": "job-queue-and-workers",
+          "title": "طابور المهام والعمّال",
+          "order": 6
+        },
+        {
+          "slug": "cron-module-setup",
+          "title": "تهيئة وحدة العمليات المجدولة",
+          "order": 7
+        },
+        {
+          "slug": "notification-jobs",
+          "title": "مهام التذكير والتنبيه بالمتأخرات",
+          "order": 8
+        },
+        {
+          "slug": "cron-entrypoint",
+          "title": "سطر الأوامر وسجلّ المهام",
+          "order": 9
+        },
+        {
+          "slug": "end-to-end-run",
+          "title": "تشغيل شامل عبر اختبارات الواجهة",
+          "order": 10
+        }
+      ]
     }
   ]
 }
