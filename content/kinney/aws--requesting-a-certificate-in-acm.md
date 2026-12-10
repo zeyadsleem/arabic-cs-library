@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/aws/requesting-a-certificate-in-acm"
 
 في هذه المرحلة من الدورة، لديك بالفعل المتطلّب المسبق الغائب الذي يتعثّر فيه معظم الناس: السيطرة على النطاق ومكان لنشر سجلات DNS. وهذا مهم لأن التحقّق في ACM ليس طقسًا مجرّدًا لشهادة. إنه مهمة DNS.
 
-## قبل أن تبدأ: مسألة المنطقة
+## Before You Start: The Region Question (قبل أن تبدأ: مسألة المنطقة)
 
 شهادات ACM موارد إقليمية. فالشهادة الموفَّرة في `us-west-2` متاحة فقط للخدمات العاملة في `us-west-2`. وهذا مهم لأن CloudFront — شبكة CDN التي ستستخدمها لاحقًا في مسار الاستضافة الثابتة لتقديم واجهتك الأمامية — خدمة عالمية تتطلّب أن تكون شهاداتها في **`us-east-1`** (الولايات المتحدة الشرقية، شمال فرجينيا).
 
@@ -20,7 +20,7 @@ source: "https://stevekinney.com/courses/aws/requesting-a-certificate-in-acm"
 
 أعددت AWS CLI بملفات تعريف مسمّاة في [إعداد AWS CLI](https://stevekinney.com/courses/aws/setting-up-the-aws-cli). تأكّد من أن أوامرك تحدّد `--region us-east-1` صراحةً.
 
-## طلب شهادة من وحدة التحكّم
+## Requesting a Certificate in the Console (طلب شهادة من وحدة التحكّم)
 
 يمنحك سير العمل في وحدة التحكّم صورة واضحة عمّا تفعله ACM تحت الغطاء.
 
@@ -34,7 +34,7 @@ source: "https://stevekinney.com/courses/aws/requesting-a-certificate-in-acm"
 
 تنشئ ACM الشهادة وتضبط حالتها على **Pending validation**. والشهادة غير قابلة للاستخدام بعد — إذ عليك إثبات أنك تملك النطاق. وتُغطّى خطوة التحقّق تلك في الدرس التالي.
 
-## طلب شهادة باستخدام CLI
+## Requesting a Certificate with the CLI (طلب شهادة باستخدام CLI)
 
 CLI أسرع وقابل للبرمجة النصية. وهذا مكافئ لما فعلته للتوّ في وحدة التحكّم:
 
@@ -72,7 +72,7 @@ aws acm request-certificate \
 >
 > يُرجع العلم `--output text` سلسلة ARN وحدها دون تنسيق JSON، وهو أسهل في الالتقاط داخل متغيّر.
 
-## باستخدام SDK
+## With the SDK (باستخدام SDK)
 
 ```typescript
 import {
@@ -109,7 +109,7 @@ await waitUntilCertificateValidated(
 
 الدالة المساعدة `waitUntilCertificateValidated` هي مكافئ SDK لـ`aws acm wait certificate-validated` — فأداة الانتظار في CLI والدالة المساعدة في SDK مولّدتان من مواصفة الانتظار نفسها التي تنشرها AWS، لذا سلوكهما متطابق.
 
-## دورة حياة الشهادة
+## The Certificate Lifecycle (دورة حياة الشهادة)
 
 بعد أن تطلب شهادة، تمرّ بسلسلة من الحالات. أنصحك بمسح هذه القائمة الآن لتعرف ما الذي ستتوقّعه:
 
@@ -170,7 +170,7 @@ aws acm describe-certificate \
 
 تحتوي مصفوفة `DomainValidationOptions` على سجلات DNS التي تحتاج إلى إضافتها. فكل نطاق (أو نطاق فرعي) في شهادتك يحصل على سجل تحقّق خاص به. وفي الدرس التالي، سنستعرض إضافة هذه السجلات وإكمال التحقّق.
 
-## أذونات IAM لـ ACM
+## IAM Permissions for ACM (أذونات IAM لـ ACM)
 
 لطلب شهادة، يحتاج مستخدم أو دور IAM لديك إلى الإذن `acm:RequestCertificate`. وإذا اتبعت إعداد الحساب في [إنشاء حساب AWS وتأمينه](https://stevekinney.com/courses/aws/creating-and-securing-an-aws-account) وكنت تستخدم مستخدمًا إداريًا، فلديك هذا الإذن بالفعل. ولإعدادات أكثر تقييدًا، هذه سياسة دنيا:
 
@@ -191,6 +191,6 @@ aws acm describe-certificate \
 >
 > لا تدعم ACM أذونات على مستوى المورد لـ`RequestCertificate` — إذ يجب أن يكون `Resource` هو `"*"`. يمكنك تقييد `DescribeCertificate` وغيرها من عمليات القراءة إلى ARNs شهادات محدّدة بعد وجود الشهادة، لكن الطلب الأول يتطلّب دائمًا موردًا شموليًا.
 
-## ما لديك حتى الآن
+## What You Have So Far (ما لديك حتى الآن)
 
 في هذه المرحلة، لديك شهادة في ACM حالتها **Pending validation**. إنها موجودة، ولها ARN، لكنها غير قابلة للاستخدام بعد. والخطوة التالية هي إثبات لـ ACM أنك تملك النطاق المذكور في الشهادة فعلًا — ولهذا تحتاج إلى فهم الفرق بين التحقّق عبر DNS والتحقّق عبر البريد.

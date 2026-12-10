@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية"
 ---
 
-# Finger exercises, lecture 3 (تمارين الإصبع وحلّها والشيفرة الأصلية)
+# Finger exercises, lecture 3 (المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 

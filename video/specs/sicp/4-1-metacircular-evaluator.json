@@ -1,0 +1,226 @@
+{
+ "id": "sicp/4-1-metacircular-evaluator",
+ "book": "sicp",
+ "title": "The Metacircular Evaluator (المقيّم الدائري)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 4.1 (القسم 4.1)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.5
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "title": "المقيّم الدائري",
+   "title_en": "The Metacircular Evaluator",
+   "title_px": 76,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "لغة داخل لغة",
+    "eval و apply",
+    "المقيّم بلسان نفسه"
+   ],
+   "id": "sicp-4-1-p01",
+   "narration": "نبدأ الفصل الرابع بسؤال جسور: هل نستطيع كتابة مقيّم للغة سكيم بسكيم نفسها؟ نسمّيه دائريًا لأنه يقيّم برنامجًا مكتوبًا باللغة التي يقيّمها. هذا ليس تمرينًا أكاديميًا: به نفهم ما تعنيه اللغة فعلًا.",
+   "reveal_at": "auto",
+   "kicker": "القسم 4.1 · الفصل الرابع",
+   "kicker_en": "Section 4.1 · Chapter 4"
+  },
+  {
+   "template": "section",
+   "title": "قلب المقيّم",
+   "title_en": "The core of the evaluator",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "eval: قيّم تعبيرًا في بيئة",
+    "apply: طبّق إجراءً على معطيات",
+    "كل واحد ينادي الآخر"
+   ],
+   "id": "sicp-4-1-p02",
+   "narration": "قلب المقيّم إجراؤان: eval تأخذ تعبيرًا وبيئة وتعيد قيمته، و apply تأخذ إجراءً ومعطيات وتنفّذه. وكل واحد منهما ينادي الآخر، وهذه الدائرة هي كل شيء. الباقي تفاصيل عن أنواع التعبيرات وكيف نمثّلها.",
+   "reveal_at": "auto",
+   "kicker": "القلب",
+   "kicker_en": "The core"
+  },
+  {
+   "template": "section",
+   "title": "حالات eval",
+   "title_en": "The cases of eval",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "عدد: هو نفسه",
+    "رمز: ابحث في البيئة",
+    "تعبير مركّب: apply"
+   ],
+   "id": "sicp-4-1-p03",
+   "narration": "eval تنظر إلى شكل التعبير: عدد يعيد نفسه، ورمز يبحث عن ارتباطه في البيئة، وتعبير مركّب يقيّم أجزاءه ثم ينادي apply. وهكذا تتحوّل اللغة كلها إلى قرار واحد متكرر: أي حالة أنا فيها الآن؟",
+   "reveal_at": "auto",
+   "kicker": "eval",
+   "kicker_en": "eval"
+  },
+  {
+   "template": "section",
+   "kicker": "الهيكل",
+   "kicker_en": "The shape",
+   "title": "هيكل eval",
+   "title_en": "The shape of eval",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 10,
+   "items": [
+    "سلسلة اختبارات نوع",
+    "الخطأ يمسك ما لم نفهمه"
+   ],
+   "code": "(define (eval exp env)\n  (cond ((self-evaluating? exp) exp)\n        ((variable? exp)\n         (lookup-variable-value exp env))\n        ((if? exp) (eval-if exp env))\n        ((application? exp)\n         (apply (eval (operator exp) env)\n                (list-of-values (operands exp) env)))\n        (else (error \"Unknown\" exp))))",
+   "code_caption": "من 4.1.1",
+   "id": "sicp-4-1-p04",
+   "narration": "وهذا هو الهيكل كاملًا: سلسلة اختبارات نوع، وكل فرع يعيد قرارًا واحدًا. لاحظ الفرع الأخير: تطبيق يقيّم الإجراء والمعطيات ثم ينادي apply. والخطأ في النهاية يمسك أي شكل لم نفهمه، وهذا ما يجعل المقيّم صادقًا حين يخطئ.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "title": "apply والإجراءات",
+   "title_en": "apply and procedures",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إجراء مركّب: قيّم الجسم",
+    "إجراء أوّلي: نفّذ",
+    "بيئة جديدة للإطار"
+   ],
+   "id": "sicp-4-1-p05",
+   "narration": "apply تفرّق بين نوعين من الإجراءات: إجراء مركّب نقيّمه بأن نصنع إطارًا نربط فيه المعاملات بالمعطيات ثم نقيّم الجسم، وإجراء أوّلي نطبّقه كما هو. هذا التفريق هو ما يجعل الإجراءات التي كتبناها في الفصول السابقة تعمل هنا أيضًا.",
+   "reveal_at": "auto",
+   "kicker": "apply",
+   "kicker_en": "apply"
+  },
+  {
+   "template": "section",
+   "title": "كيف نمثّل التعبير",
+   "title_en": "Representing expressions",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "قوائم ووسوم",
+    "اختبارات النوع",
+    "المشتقّات تُحوّل أولًا"
+   ],
+   "id": "sicp-4-1-p06",
+   "narration": "التمثيل هو النصف الآخر من العمل: تعبير if ليس شيئًا سحريًا، بل قائمة تبدأ بالرمز if. نكتب له اختبار نوع وبانٍ يبني مثيله، ثم نحوّله إلى تعبير شرطي عادي. وهكذا تختفي الصيغ الخاصة واحدة واحدة، ويبقى القلب صغيرًا.",
+   "reveal_at": "auto",
+   "kicker": "التمثيل",
+   "kicker_en": "Representation"
+  },
+  {
+   "template": "section",
+   "title": "الصيغ المشتقة",
+   "title_en": "Derived expressions",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "cond تصير if",
+    "let تصير lambda",
+    "الصيغة تختفي لا تُنفّذ"
+   ],
+   "id": "sicp-4-1-p07",
+   "narration": "cond و let ليستا عمليتين جديدتين، بل صيغتان مختصرتان. نكتب لهما محوّلًا يحوّل cond إلى if متداخلة، و let إلى lambda مطبّقة. بعد التحويل لا يحتاج المقيّم أن يعرف cond أصلًا. هذا هو معنى الصيغة المشتقة: تكتب للقارئ، وتزول قبل التنفيذ.",
+   "reveal_at": "auto",
+   "kicker": "التحويل",
+   "kicker_en": "Transformation"
+  },
+  {
+   "template": "section",
+   "title": "بيئة المقيّم",
+   "title_en": "The evaluator's environment",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إطار بمفتاح وقيمة",
+    "بحث عن أول ارتباط",
+    "تعريف يضيف إطارًا"
+   ],
+   "id": "sicp-4-1-p08",
+   "narration": "المقيّم يحتاج بنية للبيئة: جدول ارتباطات وإشارة إلى الإطار المحيط. البحث يتقدّم من الإطار الحالي إلى الخارج، والتعريف يضيف ارتباطًا في الإطار الحالي. أي أن البيئة التي شرحناها في الفصل الثالث تصير الآن بيانات حقيقية في البرنامج.",
+   "reveal_at": "auto",
+   "kicker": "البيانات",
+   "kicker_en": "Data"
+  },
+  {
+   "template": "section",
+   "title": "المقيّم كبرنامج",
+   "title_en": "The evaluator as a program",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حلقة قراءة وتقييم وطبع",
+    "المقيّم يُقيّم نفسه",
+    "التطبيق الذاتي"
+   ],
+   "id": "sicp-4-1-p09",
+   "narration": "ثم نشغّل المقيّم كبرنامج: حلقة تقرأ تعبيرًا وتقيّمه وتطبع النتيجة. وبما أن المقيّم مكتوب بسكيم، يمكن أن نعطيه المقيّم نفسه ليقيّمه. هذا هو التطبيق الذاتي، وهو الاختبار الذي يكشف كل افتراض خاطئ في فهمنا للغة.",
+   "reveal_at": "auto",
+   "kicker": "التشغيل",
+   "kicker_en": "Running"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "اللغة تفهم نفسها",
+   "title_en": "The language understands itself",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "eval و apply دائرة",
+    "التمثيل قرار تصميم",
+    "الصيغ المشتقة تزول"
+   ],
+   "id": "sicp-4-1-p10",
+   "narration": "الخلاصة: اللغة يمكن أن تصف نفسها بإجرائين متبادلين، والتمثيل قرار تصميم لا تفصيل، والصيغ المشتقة تُحوّل قبل التنفيذ. وفهمنا للغة صار قابلًا للاختبار: إن أخطأنا في فهم قاعدة، ظهر الخطأ في المقيّم نفسه.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "إلى الأمام",
+   "eyebrow_en": "What comes next",
+   "title": "ثم تأتي البدائل",
+   "title_en": "Then come alternatives",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "ترتيب التقييم",
+    "سكيم الكسولة",
+    "المقيّم أداة تجريب"
+   ],
+   "id": "sicp-4-1-p11",
+   "narration": "في القسم التالي نستعمل هذا المقيّم كأداة تجريب: نغيّر قاعدة واحدة فيه ونرى لغة أخرى تولد. ترتيب التقييم، والتقييم الكسول، واللغة التي لا تُقيّم ما لا تحتاجه. المقيّم ليس وصفًا للغة، بل مختبر لتصميم اللغات.",
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c4-metalinguistic-abstraction/4-1.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
+}

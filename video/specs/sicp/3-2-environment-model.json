@@ -1,0 +1,209 @@
+{
+ "id": "sicp/3-2-environment-model",
+ "book": "sicp",
+ "title": "The Environment Model of Evaluation (نموذج البيئة للتقييم)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 3.2 (القسم 3.2)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.5
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "title": "نموذج البيئة للتقييم",
+   "title_en": "The Environment Model of Evaluation",
+   "title_px": 80,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "الإطار والبيئة المحيطة",
+    "المتغيّر مكان لا اسم",
+    "كل استدعاء إطار جديد"
+   ],
+   "id": "sicp-3-2-p01",
+   "narration": "بعد أن دخل الإسناد إلى اللغة، لم يعد نموذج الاستبدال يفسّر شيئًا. البديل هو نموذج البيئة: المتغيّر ليس اسمًا لقيمة، بل مكان محفوظ في بنية. وهذه البنية هي التي تشرح الكائنات ذات الحالة، لا العكس.",
+   "reveal_at": "auto",
+   "kicker": "القسم 3.2 · الفصل الثالث",
+   "kicker_en": "Section 3.2 · Chapter 3"
+  },
+  {
+   "template": "section",
+   "title": "الإطار والبيئة المحيطة",
+   "title_en": "Frames and enclosure",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "البيئة سلسلة إطارات",
+    "كل إطار جدول ارتباطات",
+    "وإشارة إلى الإطار المحيط"
+   ],
+   "id": "sicp-3-2-p02",
+   "narration": "البيئة سلسلة من الإطارات. كل إطار جدول يربط الأسماء بالقيم، وله إشارة إلى الإطار المحيط به، إلا الإطار العام. وقيمة المتغيّر في بيئة ما هي أول ارتباط له في أول إطار يحتوي عليه، ونحن نبحث من الداخل إلى الخارج.",
+   "reveal_at": "auto",
+   "kicker": "البنية",
+   "kicker_en": "The structure",
+   "code": "frame I  : y = 10, x = 3\nframe II : z = 5,  x = 7\n\nx in frame I's environment  -> 3\nx inside frame II           -> 7   (shadows 3)",
+   "code_caption": "شكل 3.1 مبسّطًا"
+  },
+  {
+   "template": "section",
+   "title": "قاعدتان للتقييم",
+   "title_en": "Two rules",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الرمز: البحث في السلسلة",
+    "التعبير المركّب: قيّم ثم طبّق",
+    "الإسناد: غيّر الارتباط"
+   ],
+   "id": "sicp-3-2-p03",
+   "narration": "نموذج البيئة يقوم على قاعدتين. الأولى للرموز: ابحث عن الارتباط في سلسلة الإطارات. والثانية للتعبيرات المركّبة: قيّم الإجراء والمعطيات، ثم طبّق. ثم تأتي قاعدة ثالثة خاصة بالإسناد: غيّر الارتباط في الإطار الذي وجدته فيه.",
+   "reveal_at": "auto",
+   "kicker": "قاعدة التقييم",
+   "kicker_en": "The evaluation rule"
+  },
+  {
+   "template": "section",
+   "title": "إطار لكل استدعاء",
+   "title_en": "A frame per call",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إطار جديد عند كل تطبيق",
+    "معطيات مربوطة بالمعاملات",
+    "الإطار يشير إلى بيئة الإجراء"
+   ],
+   "id": "sicp-3-2-p04",
+   "narration": "عند تطبيق إجراء نصنع إطارًا جديدًا، نربط فيه المعاملات بالمعطيات، ويشير هذا الإطار إلى بيئة الإجراء نفسه لا إلى بيئة المتصل. هذا التفصيل هو كل شيء: منه يأتي النطاق المعجمي، ومنه يأتي إخفاء الأسماء، ومنه يأتي أن الإجراء يتذكّر بيئته.",
+   "reveal_at": "auto",
+   "kicker": "التطبيق",
+   "kicker_en": "Application"
+  },
+  {
+   "template": "section",
+   "title": "الإطار يحفظ الحالة",
+   "title_en": "Frames keep state",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "البيئة المحيطة تبقى حيّة",
+    "الإسناد يكتب في إطارها",
+    "الكائن بيئة محفوظة"
+   ],
+   "id": "sicp-3-2-p05",
+   "narration": "وهنا يصير الكائن مفهومًا: make-withdraw تصنع إطارًا يربط balance، والإجراء الناتج يشير إلى ذلك الإطار. عندما يُستدعى لاحقًا يجد الإطار نفسه ويكتب فيه. الإطار لا يموت، وهذا هو حفظ الحالة. الكائن، ببساطة، بيئة محفوظة بين الاستدعاءات.",
+   "reveal_at": "auto",
+   "kicker": "الحالة",
+   "kicker_en": "State"
+  },
+  {
+   "template": "section",
+   "title": "تتبّع نداء",
+   "title_en": "Tracing a call",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ارسم الإطارات قبل النداء",
+    "اربط المعاملات",
+    "قيّم الجسم في الإطار الجديد"
+   ],
+   "id": "sicp-3-2-p06",
+   "narration": "طريقة القراءة: ارسم الإطارات قبل النداء، ثم اربط المعاملات في الإطار الجديد، ثم قيّم الجسم هناك. كل إسناد يغيّر ارتباطًا في إطار تعرفه، وكل بحث يبدأ من الإطار الحالي ويصعد. الرسم، لا التخمين، هو ما يفسّر النتيجة.",
+   "reveal_at": "auto",
+   "kicker": "التتبّع",
+   "kicker_en": "Tracing"
+  },
+  {
+   "template": "section",
+   "title": "التعريفات الداخلية",
+   "title_en": "Internal definitions",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "let تعبير عن إطار",
+    "التعريفات الداخلية متبادلة",
+    "لا ترتيب بينها"
+   ],
+   "id": "sicp-3-2-p07",
+   "narration": "التعريفات الداخلية تشرح نفسها في هذا النموذج. كل تعريفات الجسم تُنفّذ في إطار واحد، فيصير بإمكانها أن تشير إلى بعضها البعض بلا ترتيب. و let ليست إلا صياغة مختصرة لصنع إطار وربط أسماء فيه، أي lambda مطبّقة على قيم.",
+   "reveal_at": "auto",
+   "kicker": "التعريفات",
+   "kicker_en": "Internal definitions"
+  },
+  {
+   "template": "section",
+   "title": "ما لا يفسّره النموذج",
+   "title_en": "What the model leaves out",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "النموذج يصف لا ينفّذ",
+    "الذاكرة والزمن خارج الصورة",
+    "التنفيذ يحتاج قرارات"
+   ],
+   "id": "sicp-3-2-p08",
+   "narration": "لكن هذا النموذج يصف المعنى، لا التنفيذ. لا يقول كيف تُخزّن الإطارات في الذاكرة، ولا كيف يُستعاد المتغيّر بسرعة، ولا كيف تتشارك الإطارات بين الإجراءات. هذه قرارات تنفيذ حقيقية، وسنراها في الفصل الخامس حين نبني آلة تقييم.",
+   "reveal_at": "auto",
+   "kicker": "الحدود",
+   "kicker_en": "The limits"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "البيئة هي القصة",
+   "title_en": "The environment is the story",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "إطار، ارتباط، إشارة للمحيط",
+    "الإسناد كتابة في مكان",
+    "الكائنات نتيجة لا أسلوب"
+   ],
+   "id": "sicp-3-2-p09",
+   "narration": "الخلاصة: البيئة سلسلة إطارات، والارتباط مكان، والإسناد كتابة في مكان، والتطبيق يصنع إطارًا. بهذه القواعد الأربع نفهم الكائنات والحالة والنطاق المعجمي. الكائنات ليست أسلوبًا مضافًا إلى اللغة، بل نتيجة طبيعية لطريقة تقييمها.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "إلى الأمام",
+   "eyebrow_en": "What comes next",
+   "title": "ثم تأتي الكائنات",
+   "title_en": "Then come objects",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "تمرير الرسائل",
+    "البرمجة الكائنية",
+    "البيئات المتعددة"
+   ],
+   "id": "sicp-3-2-p10",
+   "narration": "في القسم التالي نبني على هذا النموذج ما يشبه نظام كائنات: رسائل تُرسل إلى كائن فينفّذ، وإطارات متعددة تتشارك وتتعارض. وسنرى أن ما نسمّيه البرمجة الكائنية ليس شيئًا جديدًا، بل تنظيمًا لبيئات لها حالة.",
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c3-modularity-objects-and-state/3-2.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
+}

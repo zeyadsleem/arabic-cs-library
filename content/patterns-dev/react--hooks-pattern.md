@@ -1,9 +1,9 @@
 ---
-title: نمط الخطافات (Hooks Pattern)
+title: "Hooks Pattern (نمط الخطافات)"
 lang: ar
 source: https://www.patterns.dev/react/hooks-pattern/
 ---
-## لماذا أعادت الخطافات تشكيل React
+## Why hooks reshaped React (لماذا أعادت الخطافات تشكيل React)
 
 عندما أطلقت React 16.8 الخطافات في مطلع عام 2019، أنهت بهدوء معظم أنماط التصميم التي كان مطوّرو React يتجادلون بشأنها لسنوات. المكوّنات من رتبة عليا (higher-order components)، وخصائص العرض (render props)، والخلط، وفصل الحاوية/العرضية (container/presentational)، جميعها وُجدت أساسًا للإجابة عن سؤال واحد: *كيف أشارك منطقًا ذا حالة بين المكوّنات من دون إعادة كتابته؟*
 
@@ -13,7 +13,7 @@ source: https://www.patterns.dev/react/hooks-pattern/
 
 تغطي هذه المقالة الخطافات الأساسية التي ستستخدمها كل يوم، والقواعد التي تحكمها، وإضافات React 19، والأنماط التي تظهر عندما تبدأ في تركيب خطافاتك الخاصة.
 
-## القاعدةان اللتان تحكمان كل خطاف
+## The two rules that govern every hook (القاعدةان اللتان تحكمان كل خطاف)
 
 قبل أي واجهة برمجية، القواعد. كلتاهما مفروضة بواسطة حزمة [`eslint-plugin-react-hooks`](https://www.npmjs.com/package/eslint-plugin-react-hooks)، فثبّتها منذ اليوم الأول.
 
@@ -33,9 +33,10 @@ function Avatar({ user }) {
 if (user) {
 const [hovered, setHovered] = useState(false); // breaks rule 1
 }
-}```
+}
+```
 
-## الخطافات المدمجة، مصنّفة
+## The built-in hooks, organised (الخطافات المدمجة، مصنّفة)
 
 يوجد من الخطافات المدمجة عدد أكبر مما يتذكره معظم الناس. وييسّر تصنيفها حسب الغرض استخدامها:
 
@@ -52,7 +53,7 @@ const [hovered, setHovered] = useState(false); // breaks rule 1
 
 ربما تستخدم أربعة منها فقط في يوم عمل معيّن، وهي `useState` و`useEffect` و`useRef` وواحد من خطافات النماذج في React 19. أما البقية فموجودة لحل مشكلات محددة؛ فاستخدمها عند مواجهة تلك المشكلات.
 
-## الحالة من دون أصناف
+## State without classes (الحالة من دون أصناف)
 
 إضافة الحالة إلى مكوّن دالي سطران: ثنائي مُفكك بالقيمة الأولية.
 
@@ -65,7 +66,8 @@ return (
 Clicked {count} times
 </button>
 );
-}```
+}
+```
 
 هناك تفصيلان يستحقان الذكر:
 
@@ -90,9 +92,10 @@ case "failure": return { status: "error", error: action.error };
 function Orders() {
 const [state, dispatch] = useReducer(reducer, { status: "idle" });
 // ...
-}```
+}
+```
 
-## الآثار، ولماذا لا ينبغي لأن تكون معظم «الآثار» آثارًا
+## Effects, and why most “effects” shouldn’t be effects (الآثار، ولماذا لا ينبغي لأن تكون معظم «الآثار» آثارًا)
 
 يمثّل `useEffect` مخرجًا للتعامل مع العالم *خارج* React: الاشتراكات، وواجهات المتصفح، وتسجيل الشبكة، وقياسات DOM اليدوية. وتؤكد وثائق React على هذا بصراحة:
 
@@ -109,7 +112,8 @@ useEffect(() => {
 setFullName(`${first} ${last}`);
 }, [first, last]);
 // Fix: just compute it
-const fullName = `${first} ${last}`;```
+const fullName = `${first} ${last}`;
+```
 
 **2. إعادة تعيين الحالة عند تغيّر خاصية.**
 
@@ -118,7 +122,8 @@ const fullName = `${first} ${last}`;```
 useEffect(() => {
 setSelection(null);
 }, [list]);
-// Fix: use a `key` to remount the subtree, or store derived state with the prop value```
+// Fix: use a `key` to remount the subtree, or store derived state with the prop value
+```
 
 **3. معالجة أحداث المستخدم.**
 
@@ -131,7 +136,8 @@ if (justSubmitted) postOrder(values);
 const onSubmit = (e) => {
 e.preventDefault();
 postOrder(values);
-};```
+};
+```
 
 عندما *تحتاج فعلًا* إلى تأثير، يكون شكله شبه مطابق دائمًا: اشترك في جسم الدالة، ثم أعد دالة تنظيف.
 
@@ -139,11 +145,12 @@ postOrder(values);
 useEffect(() => {
 const id = setInterval(tick, 1000);
 return () => clearInterval(id);
-}, []);```
+}, []);
+```
 
 مصفوفة الاعتماديات ليست زينة اختيارية. كل ما تقرأه داخل التأثير ويأتي من الخصائص أو الحالة أو السياق يجب أن يظهر فيها، وإلا حصلت على إغلاق قديم (stale closures). وسيخبرك المدقّق بما ينقص منها.
 
-## الخطافات المخصصة: حيث يستحق النمط مكانه
+## Custom hooks: where the pattern earns its keep (الخطافات المخصصة: حيث يستحق النمط مكانه)
 
 الغرض من الخطافات ليس `useState`؛ بل القدرة على استخراج أي منطق ذي حالة إلى دالة وإعادة استخدامه. الخطاف المخصص مجرد دالة يبدأ اسمها بـ`use` ويُسمح له باستدعاء خطافات أخرى.
 
@@ -165,7 +172,8 @@ useEffect(() => {
 window.localStorage.setItem(key, JSON.stringify(value));
 }, [key, value]);
 return [value, setValue] as const;
-}```
+}
+```
 
 يقرأ استخدامُه تمامًا مثل `useState`:
 
@@ -177,7 +185,8 @@ return (
 Switch to {theme === "light" ? "dark" : "light"} mode
 </button>
 );
-}```
+}
+```
 
 > **هل ستنشر هذا؟** اشترك في حدث `"storage"` الخاص بـ`window` لمزامنة عدة تبويبات مفتوحة، وفكّر في استخدام [`useSyncExternalStore`](https://react.dev/reference/react/useSyncExternalStore) بدلًا من الثنائي اليدوي `useState` + `useEffect`. صُمّم هذا الخطاف تحديدًا للحالات التي «تعكس فيها هذا الشيء الخارجي في React».
 
@@ -203,7 +212,8 @@ return matches;
 function MotionAwareIntro() {
 const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
 return reduceMotion ? <StaticHero /> : <AnimatedHero />;
-}```
+}
+```
 
 هناك خطافات أخرى يسعدك أن تكون في متناول اليد: `useDebounce` و`useOnlineStatus` و`useClipboard` و`usePrevious` و`useIntersectionObserver`. بدلًا من كتابتها جميعًا بنفسك، تصفّح مجموعة مختارة:
 
@@ -233,7 +243,8 @@ return (
 <Comments commentsPromise={commentsPromise} />
 </Suspense>
 );
-}```
+}
+```
 
 داخل المكوّنات الخادمية (server components)، يتيح لك `use` إدخال بيانات غير متزامنة من دون رفعها إلى رحلة ذهاب وإياب منفصلة عبر `useEffect`.
 
@@ -264,7 +275,8 @@ return (
 {!state.ok && "error" in state && <p>{state.error}</p>}
 </form>
 );
-}```
+}
+```
 
 ### `useFormStatus` — قراءة حالة إرسال النموذج الأصل
 
@@ -279,7 +291,8 @@ return (
 {children}
 </button>
 );
-}```
+}
+```
 
 ### `useOptimistic` — تحديث متفائل (optimistic update) وواجهة فورية قبل تأكيد الخادم
 
@@ -305,9 +318,10 @@ await like(post.id);
 {optimisticLikes} likes
 </button>
 );
-}```
+}
+```
 
-## مصرّف React ونهاية التخزين المؤقت (memoization) اليدوي
+## The React Compiler and the end of manual memoization (مصرّف React ونهاية التخزين المؤقت اليدوي)
 
 طوال سنوات، كانت `useMemo` و`useCallback` و`React.memo` الأدوات القياسية لإبقاء عمليات العرض رخيصة. وهي كذلك مصدر دائم للأخطاء (الإغلاق القديم، والاعتماديات المفقودة) والفوضى (تغليف كل دالة استدعاء بـ`useCallback` احتياطًا).
 
@@ -319,7 +333,7 @@ await like(post.id);
 - **في المشاريع القائمة،** اترك التخزين المؤقت القائم في مكانه؛ فقد صُمّم المصرّف للعمل معه.
 - **اكتب شيفرة مألوفة.** يكون المصرّف أكثر فاعلية عندما تكون المكوّنات خالصة، وتوضع الآثار الجانبية في دوال التأثير، ولا تعدّل الخصائص أو الحالة.
 
-## إعادة هيكلة عملية: من الأصناف إلى الخطافات
+## A worked refactor: class to hooks (إعادة هيكلة عملية: من الأصناف إلى الخطافات)
 
 لجعل المقارنة ملموسة، إليك مكوّنًا صنفيًا صغيرًا يتتبع موضع تمرير المستخدم ويحفظه في تخزين الجلسة عند فك التركيب.
 
@@ -337,7 +351,8 @@ sessionStorage.setItem(`scroll:${this.props.pageId}`, String(this.state.y));
 render() {
 return <ScrollIndicator y={this.state.y} />;
 }
-}```
+}
+```
 
 وعند تحويله إلى مكوّن دالي مع خطاف مخصص، يُمنح *السلوك* اسمًا (`useScrollPosition`) ويصبح قابلًا لإعادة الاستخدام على نحو بديهي.
 
@@ -357,11 +372,12 @@ useEffect(() => {
 return () => sessionStorage.setItem(`scroll:${pageId}`, String(y));
 }, [pageId, y]);
 return <ScrollIndicator y={y} />;
-}```
+}
+```
 
 نسخة الخطاف أقصر، ولا تحتوي على `this`، ولا ربط لطرق، ولا طريقة دورة حياة عليك تذكرها، وأصبح منطق تتبّع التمرير وحدة يمكنك إدراجها في أي مكوّن.
 
-## المفاضلات والمخاطر
+## Trade-offs and gotchas (المفاضلات والمخاطر)
 
 الخطافات ليست بلا تكلفة. كانت الأنماط التي حلّت محلها (HOCs، وخصائص العرض، والأصناف) ذات فوائد حقيقية في ظروف معينة، وللخطافات أساليب فشل خاصة بها تستحق المعرفة.
 
@@ -370,7 +386,7 @@ return <ScrollIndicator y={y} />;
 - **قواعد الترتيب المخفية.** تبدو عبارة «استدع الخطافات في المستوى الأعلى فقط» بديهية، حتى تحاول العودة المبكرة قبل خطاف أو استدعاء واحد داخل `try/catch`. المدقّق صديقك؛ فثق به.
 - **سهولة الاختبار.** يجب استدعاء الخطافات داخل مكوّن. اختبرها عبر مكوّن أو عبر أداة `renderHook` في [`@testing-library/react`](https://testing-library.com/docs/react-testing-library/intro/)، ولا تحاول استدعاءها مباشرةً.
 
-## ما ينبغي تذكّره
+## What to remember (ما ينبغي تذكّره)
 
 - تتيح لك الخطافات استخراج أي منطق ذي حالة إلى دالة عادية يمكن للمكوّنات أو الخطافات الأخرى أن تركّبها.
 - قاعدتان: المستوى الأعلى فقط، ودوال React فقط. أداة التدقيق ستجعلك ملتزمًا بهما.
@@ -379,7 +395,7 @@ return <ScrollIndicator y={y} />;
 - يلغي مصرّف React معظم الحاجة إلى `useMemo` و`useCallback` يدويًا؛ اكتب مكوّنات نظيفة ودع المحسّن يتولى الباقي.
 - عندما يبدأ المكوّن في الشعور بالتشابك، ابحث عن الأفعال المخفية داخله (`useScrollPosition` و`useDebouncedSearch` و`useFeatureFlag`) وارفعها إلى خطافات.
 
-## المراجع
+## References (المراجع)
 
 - [مرجع الخطافات — react.dev](https://react.dev/reference/react/hooks)
 - [قواعد الخطافات](https://react.dev/reference/rules/rules-of-hooks)

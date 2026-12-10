@@ -1,5 +1,5 @@
 ---
-title: "تعديل البيانات"
+title: "Modifying data (تعديل البيانات)"
 lang: ar
 source: https://pgexercises.com/questions/updates/
 ---
@@ -10,7 +10,7 @@ source: https://pgexercises.com/questions/updates/
 
 إن واجهت صعوبة في هذه الأسئلة، فأنصح بشدة بكتاب [Learning SQL](http://shop.oreilly.com/product/9780596007270.do) لـ Alan Beaulieu.
 
-## 1. إدراج بعض البيانات في جدول
+## 1. Insert some data into a table (إدراج بعض البيانات في جدول)
 
 **السؤال**
 
@@ -53,7 +53,7 @@ insert into cd.facilities values (9, 'Spa', 20, 30, 100000, 800);
 
 **تلميح:** يمكن استخدام INSERT لإدراج بيانات في جدول.
 
-## 2. إدراج صفوف متعددة من البيانات في جدول
+## 2. Insert multiple rows of data into a table (إدراج صفوف متعددة من البيانات في جدول)
 
 **السؤال**
 
@@ -103,7 +103,7 @@ insert into cd.facilities
 
 **تلميح:** يمكن استخدام VALUES لتوليد أكثر من صف واحد.
 
-## 3. إدراج بيانات محسوبة في جدول
+## 3. Insert calculated data into a table (إدراج بيانات محسوبة في جدول)
 
 **السؤال**
 
@@ -140,7 +140,7 @@ insert into cd.facilities
 
 **تلميح:** يمكنك حساب البيانات التي تريد إدراجها باستخدام الاستعلامات الفرعية.
 
-## 4. تحديث بعض البيانات الموجودة
+## 4. Update some existing data (تحديث بعض البيانات الموجودة)
 
 **السؤال**
 
@@ -181,7 +181,7 @@ update cd.facilities
 
 **تلميح:** يمكنك تعديل البيانات الموجودة باستخدام بيان UPDATE.
 
-## 5. تحديث صفوف وأعمدة متعددة في الوقت نفسه
+## 5. Update multiple rows and columns at the same time (تحديث صفوف وأعمدة متعددة في الوقت نفسه)
 
 **السؤال**
 
@@ -215,7 +215,7 @@ update cd.facilities
 
 **تلميح:** يمكن لعبارة SET تحديث أعمدة متعددة.
 
-## 6. تحديث صف بناءً على محتوى صف آخر
+## 6. Update a row based on the contents of another row (تحديث صف بناءً على محتوى صف آخر)
 
 **السؤال**
 
@@ -258,7 +258,7 @@ update cd.facilities facs
 
 **تلميح:** ألقِ نظرة على UPDATE FROM في وثائق PostgreSQL.
 
-## 7. حذف كل الحجوزات
+## 7. Delete all bookings (حذف كل الحجوزات)
 
 **السؤال**
 
@@ -280,7 +280,7 @@ truncate cd.bookings;
 
 **تلميح:** ألقِ نظرة على بيان DELETE في وثائق PostgreSQL.
 
-## 8. حذف عضو من جدول cd.members
+## 8. Delete a member from the cd.members table (حذف عضو من جدول cd.members)
 
 **السؤال**
 
@@ -331,7 +331,7 @@ delete from cd.members where memid = 37;
 
 **تلميح:** ألقِ نظرة على بيان DELETE في وثائق PostgreSQL.
 
-## 9. الحذف بناءً على استعلام فرعي
+## 9. Delete based on a subquery (الحذف بناءً على استعلام فرعي)
 
 **السؤال**
 

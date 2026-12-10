@@ -16,6 +16,12 @@
 #
 # The script stops before committing on purpose: read the staged list, commit
 # it with your own message, then push.
+#
+# The last check gates the push on the staged pages only: a Latin fragment
+# welded to Arabic letters (no space between them) fails, because that is the
+# shape a terminology pass leaves behind when it edits inside an Arabic
+# sentence. Scoping to staged pages means a course's backlog cannot block
+# another course's push.
 
 set -euo pipefail
 
@@ -27,16 +33,100 @@ pnpm install --frozen-lockfile
 echo "==> npm run content (the full content build)"
 npm run content
 
-echo "==> staging src/lib/generated and content"
-git add -A src/lib/generated content
+echo "==> staging src/lib/generated, content and content-src"
+# content-src holds the authored side of every generated course. Staging only
+# content/ and the artifacts leaves the translations behind, CI rebuilds the
+# pages from unconverted sources, and the artifact check fails on a commit that
+# looked complete locally.
+git add -A src/lib/generated content content-src
+
+echo "==> heading gate (fatal for the courses this push touches)"
+# The library still carries unswept courses, so the library total is reported,
+# never enforced. What is enforced is that a course you touched does not get
+# worse than it was on the base commit: a conversion that adds an Arabic-first
+# heading, or a page edit that drops a heading's English half, stops the push.
+# It compares against the base count rather than zero, so a course that starts
+# with debt can still land progress, and it prints the headings that got worse
+# with page and line so the fix is obvious.
+base="$(git merge-base HEAD origin/main 2>/dev/null || git rev-parse HEAD)"
+touched="$(git diff --cached --name-only | sed -n 's#^content/\([^/]*\)/.*#\1#p' | sort -u)"
+# The library-wide run is a report, not a gate: `set -e` would otherwise end the
+# script here on the unswept courses that still have Arabic-first headings, before
+# the per-course comparison below ever runs.
+node scripts/check-headings.mjs || true
+if [ -n "$touched" ]; then
+  tmp="$(mktemp -d)"
+  git archive "$base" content 2>/dev/null | tar -x -C "$tmp"
+  failed=0
+  for course in $touched; do
+    [ -d "$tmp/content/$course" ] || continue
+    # check-headings exits non-zero while a course still has violations, which is
+    # the normal case for a course that starts with debt, and the whole point of
+    # this comparison. Only the violation lists matter here, so the exit status
+    # must not end the script: under `set -e` with `pipefail` it did, and the
+    # comparison and the validity checks after it never ran.
+    node "$PWD/scripts/check-headings.mjs" --root "$tmp" "$course" 2>/dev/null \
+      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/base.txt" || true
+    node "$PWD/scripts/check-headings.mjs" "$course" 2>/dev/null \
+      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/now.txt" || true
+    worse="$(comm -13 "$tmp/base.txt" "$tmp/now.txt")"
+    if [ -n "$worse" ]; then
+      echo
+      echo "FAIL $course: headings worse than $base:"
+      printf '%s\n' "$worse"
+      failed=1
+    fi
+  done
+  rm -rf "$tmp"
+  if [ "$failed" -ne 0 ]; then
+    echo
+    echo "Fix the headings above before pushing: each one is a heading whose English half is missing or whose Arabic half moved first."
+    exit 1
+  fi
+fi
+
+echo "==> course validity checks for the courses this push touches"
+# A heading conversion can push a page under its course's Arabic-ratio rule,
+# which publishes that page in English instead of Arabic. The reader then loses
+# the Arabic page entirely, and no heading count shows it. See
+# docs/terminology-standard.md, "A conversion must not flip a page to English".
+for course in $touched; do
+  if [ -f "scripts/check-$course.mjs" ]; then
+    echo "    check-$course"
+    node "scripts/check-$course.mjs" || exit 1
+  fi
+done
 
 echo
 echo "==> staged by this script:"
 git diff --cached --name-status
 
 echo
+echo "==> courses in this push:"
+staged_courses="$(git diff --cached --name-only | sed -n 's#^\(content\|content-src\)/\([^/]*\)/.*#\2#p' | sed 's/-translations$//' | sort -u)"
+for course in $staged_courses; do
+  if [ -f "scripts/build-$course.mjs" ]; then
+    echo "    $course (generated)"
+    # A generated course is committed as its sources and its built pages together.
+    if git diff --cached --name-only | grep -q "^content/$course/" \
+      && ! git diff --cached --name-only | grep -q "^content-src/\($course\|$course-translations\)/"; then
+      echo "      WARNING: its built pages are staged but no content-src change is: CI rebuilds from the sources and the pages will not match"
+    fi
+  else
+    echo "    $course"
+  fi
+done
+
+echo
 echo "==> still modified but not staged (yours to judge):"
 git diff --name-status
+
+echo
+echo "==> foreign-token gate: the shapes it must see and the ones it must leave alone"
+node scripts/check-foreign-tokens.mjs --self-test
+
+echo "==> foreign tokens on the staged pages (a welded fragment fails the push)"
+node scripts/check-foreign-tokens.mjs --staged
 
 cat <<'MSG'
 

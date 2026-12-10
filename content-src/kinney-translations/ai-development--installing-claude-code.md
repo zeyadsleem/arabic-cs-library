@@ -6,7 +6,7 @@ title: "التثبيت والتهيئة"
 
 مسار التثبيت الأساسي الحالي هو المثبّت الأصلي (native installer). فلا تُعلّم npm كمسار التثبيت الافتراضي للمستخدمين الجدد.
 
-## المثبّت الأصلي
+## Native Installer (المثبّت الأصلي)
 
 على macOS و Linux:
 
@@ -22,7 +22,7 @@ irm https://claude.ai/install.ps1 | iex
 
 يدعم المثبّت الأصلي التحديثات التلقائية وقنوات الإصدار. وهذا هو السبب الرئيسي لتفضيله على التثبيت عبر مديري الحزم عند معظم المطوّرين.
 
-## مديرو الحزم
+## Package Managers (مديرو الحزم)
 
 [Homebrew](https://brew.sh/) و[WinGet](https://learn.microsoft.com/windows/package-manager/winget/) بديلان مدعومان:
 
@@ -40,7 +40,7 @@ winget install Anthropic.ClaudeCode
 
 يدعم Claude Code التثبيت الأصلي على Windows. ولا يزال Windows Subsystem for Linux مفيدًا عندما يكون المستودع وسلسلة الأدوات موجّهين إلى Linux. فاختر البيئة التي تناسب المشروع، لا البيئة التي تجعل التثبيت يبدو أقصر.
 
-## تحقّق من الإعداد
+## Verify the Setup (تحقّق من الإعداد)
 
 شغّل:
 
@@ -51,6 +51,6 @@ claude doctor
 
 يفحص `claude doctor` مشكلات البيئة والمصادقة الشائعة. فاستخدمه قبل تشخيص فشل خاص بمستودع بعينه.
 
-## قنوات الإصدار
+## Release Channels (قنوات الإصدار)
 
 يدعم Claude Code قناتَي stable و latest عبر إعدادات مثل `autoUpdatesChannel`. ولأغراض التعليم وتهيئة الفريق، فضّل stable إلا إذا كان درس ما يعتمد صراحة على ميزة جديدة من قناة latest.

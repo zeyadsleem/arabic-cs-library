@@ -1,0 +1,211 @@
+{
+ "id": "sicp/2-4-multiple-representations",
+ "book": "sicp",
+ "title": "Multiple Representations of Abstract Data (تمثيلات متعددة للبيانات المجرّدة)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 2.4 (القسم 2.4)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.5
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "title": "تمثيلات متعددة للبيانات المجرّدة",
+   "title_en": "Multiple Representations of Abstract Data",
+   "title_px": 78,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "بيانات بأكثر من تمثيل",
+    "الوسوم والجدول",
+    "تمرير الرسائل"
+   ],
+   "id": "sicp-2-4-p01",
+   "narration": "حتى الآن كان لكل بيانات تمثيل واحد. الآن نريد بيانات لها أكثر من تمثيل في الوقت نفسه، ويعمل البرنامج معها كلها. سنرى هذا على الأعداد المركّبة: تمثيل مستطيل وتمثيل قطبي، ثم نتعلم كيف نتعامل مع الاثنين دون أن يتخاصم التمثيلان.",
+   "reveal_at": "auto",
+   "kicker": "القسم 2.4 · الفصل الثاني",
+   "kicker_en": "Section 2.4 · Chapter 2"
+  },
+  {
+   "template": "section",
+   "title": "تمثيلان للعدد المركّب",
+   "title_en": "Two representations",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مستطيل: الجزء الحقيقي والتخيّلي",
+    "قطبي: المقدار والزاوية",
+    "كل تمثيل يخدم عمليات معيّنة"
+   ],
+   "id": "sicp-2-4-p02",
+   "narration": "العدد المركّب يمكن أن يمثّل بجزئه الحقيقي والتخيّلي، ويمكن أن يمثّل بمقداره وزاويته. الجمع طبيعي في التمثيل الأول، والضرب والقسمة طبيعيان في الثاني. فلا تمثيل واحد يخدم كل العمليات، ولهذا نريد الاثنين معًا.",
+   "reveal_at": "auto",
+   "kicker": "لماذا",
+   "kicker_en": "Why"
+  },
+  {
+   "template": "section",
+   "title": "الواجهة واحدة",
+   "title_en": "One interface, two back ends",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "real-part و imag-part",
+    "magnitude و angle",
+    "الإجراء الأعلى لا يعرف التمثيل"
+   ],
+   "id": "sicp-2-4-p03",
+   "narration": "نكتب الواجهة كاملة: الجزء الحقيقي، والجزء التخيّلي، والمقدار، والزاوية. الإجراء الأعلى، مثل جمع عددين مركّبين، يستعمل هذه الأسماء ولا يعرف أي تمثيل تحتها. ثم لكل تمثيل تنفيذه الخاص.",
+   "reveal_at": "auto",
+   "kicker": "العمليات",
+   "kicker_en": "The operations"
+  },
+  {
+   "template": "section",
+   "title": "بناء العدد من أي تمثيل",
+   "title_en": "Building from either side",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 8,
+   "items": [
+    "make-from-real-imag و make-from-mag-ang",
+    "لا حاجة لتحويل صريح"
+   ],
+   "id": "sicp-2-4-p04",
+   "narration": "ولكل تمثيل بنّاؤه أيضًا: بناء من الجزأين، وبناء من المقدار والزاوية. وهكذا يمكن أن يُبنى العدد من أي جهة، ويُقرأ من أي جهة، دون أن يمرّ بخطوة تحويل صريحة. هذا هو أول مكسب من تعدد التمثيلات.",
+   "reveal_at": "auto",
+   "kicker": "البنّاؤون",
+   "kicker_en": "The constructors",
+   "code": "(define (add-complex z1 z2)\n  (make-from-real-imag\n   (+ (real-part z1) (real-part z2))\n   (+ (imag-part z1) (imag-part z2))))\n\n(define (mul-complex z1 z2)\n  (make-from-mag-ang\n   (* (magnitude z1) (magnitude z2))\n   (+ (angle z1) (angle z2))))",
+   "code_caption": "من 2.4.1"
+  },
+  {
+   "template": "section",
+   "title": "البيانات الموسومة",
+   "title_en": "Tagged data",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل تمثيل يحمل اسمه",
+    "type-tag و contents",
+    "الاسم يوجّه الاختيار"
+   ],
+   "id": "sicp-2-4-p05",
+   "narration": "لكن كيف نعرف أي تمثيل بين أيدينا؟ نضع على البيانات وسمًا: اسم التمثيل. فتصبح البيانات موسومة، ويمكن قراءة الوسم بـ type-tag والمحتوى بـ contents. الوسم هو الذي يوجّه البرنامج إلى التنفيذ الصحيح.",
+   "reveal_at": "auto",
+   "kicker": "الوسوم",
+   "kicker_en": "Tags"
+  },
+  {
+   "template": "section",
+   "title": "التوجيه بالوسم",
+   "title_en": "Dispatching on the tag",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "اختيار التنفيذ من الوسم",
+    "خطأ واضح عند وسم مجهول",
+    "كل تمثيل في ملفه"
+   ],
+   "id": "sicp-2-4-p06",
+   "narration": "صار عندنا جدول من نوع آخر: وسم يوجّه إلى تنفيذ. الإجراء العام يقرأ الوسم ثم ينادي التنفيذ المناسب، وإن كان الوسم مجهولًا يرفع خطأً واضحًا. وبذلك يعيش كل تمثيل في مكانه دون أن يعرف أحد عن الآخر شيئًا.",
+   "reveal_at": "auto",
+   "kicker": "التوجيه",
+   "kicker_en": "Dispatch",
+   "code": "(define (real-part z)\n  (cond ((eq? (type-tag z) 'rectangular)\n         (real-part-rectangular (contents z)))\n        ((eq? (type-tag z) 'polar)\n         (real-part-polar (contents z)))\n        (else (error \"unknown type\" (type-tag z)))))",
+   "code_caption": "من 2.4.2"
+  },
+  {
+   "template": "section",
+   "title": "البرمجة الموجّهة بالبيانات",
+   "title_en": "Data-directed programming",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "(put op type item) و (get op type)",
+    "التنفيذ يُسجَّل لا يُكتب في cond",
+    "إضافة تمثيل بلا تعديل القديم"
+   ],
+   "id": "sicp-2-4-p07",
+   "narration": "لكن سلسلة cond تطول مع كل تمثيل جديد. البديل أن نضع التنفيذات في جدول: نسجّل باسم العملية ونوع الوسم، ونقرأ بـ get. صار الاختيار بيانات لا شيفرة، وهذا هو جوهر البرمجة الموجّهة بالبيانات.",
+   "reveal_at": "auto",
+   "kicker": "الجدول",
+   "kicker_en": "The table"
+  },
+  {
+   "template": "section",
+   "title": "الإضافة",
+   "title_en": "Additivity",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حزمة لكل تمثيل",
+    "لا يمسّ أحد الحزم الأخرى",
+    "نظام يتوسّع بلا تعديل"
+   ],
+   "id": "sicp-2-4-p08",
+   "narration": "المكسب الأكبر أن النظام صار قابلًا للإضافة: كل تمثيل يأتي في حزمة تسجّل عملياتها في الجدول. إضافة تمثيل ثالث لا تمسّ الأول ولا الثاني ولا الإجراءات العامة. هذا ما نسمّيه الإضافة، وهي معيار جودة التصميم هنا.",
+   "reveal_at": "auto",
+   "kicker": "الإضافة",
+   "kicker_en": "Additivity"
+  },
+  {
+   "template": "section",
+   "title": "تمرير الرسائل",
+   "title_en": "Message passing",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الإجراء يقبل اسم العملية",
+    "الكائن يعرف نوعه بنفسه",
+    "بديل للتوجيه من الخارج"
+   ],
+   "id": "sicp-2-4-p09",
+   "narration": "هناك تنظيم ثالث للأمر نفسه: بدلًا من أن نوجّه من الخارج، نعطي البيانات نفسها القدرة على التنفيذ. يصبح العدد المركّب إجراءً يقبل اسم العملية ويعيد التنفيذ المناسب. هذا تمرير الرسائل، وهو الشكل الذي ستلتقي به مرة أخرى في الفصل الثالث.",
+   "reveal_at": "auto",
+   "kicker": "تمرير الرسائل",
+   "kicker_en": "Message passing"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "الواجهة تبقى والتمثيلات تتكاثر",
+   "title_en": "One interface, many representations",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الوسم يحمل نوع التمثيل",
+    "الجدول يوجّه التنفيذ",
+    "الإضافة معيار التصميم"
+   ],
+   "id": "sicp-2-4-p10",
+   "narration": "الخلاصة: حين تتعدد التمثيلات نحتاج وسمًا يقول أيها بين أيدينا، وجدولًا يوجّه إلى التنفيذ، وتصميمًا يسمح بإضافة تمثيل جديد دون لمس القديم. الواجهة تبقى ثابتة، والتمثيلات تتكاثر تحتها، وهذا هو التجريد في أقوى صوره.",
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c2-building-abstractions-with-data/2-4.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ },
+ "version": 2
+}

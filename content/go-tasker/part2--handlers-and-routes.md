@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=4094s"
 ---
 
-## بنية المعالج
+## The shape of the handler (بنية المعالج)
 
 ```go
 func NewTodoHandler(s *server.Server, todoService *service.TodoService) *TodoHandler {
@@ -17,7 +17,7 @@ func NewTodoHandler(s *server.Server, todoService *service.TodoService) *TodoHan
 
 هنا نجد التضمين مرة أخرى: `*Handler` هي بنية أساسية في `handler/base.go` تحمل الدوال المساعدة المشتركة، و`*service.TodoService` هو العمل نفسه. المعالج يجمع بينهما ولا يحمل منطقًا خاصًّا به.
 
-## معالج واحد كمثال
+## One handler as an example (معالج واحد كمثال)
 
 ```go
 func (h *TodoHandler) CreateTodo(c echo.Context) error {
@@ -39,13 +39,13 @@ func (h *TodoHandler) CreateTodo(c echo.Context) error {
 
 الفائدة أن كل معالجات المشروع تُقرأ بالشكل نفسه: `Handle` ثم دالة صغيرة ثم رمز الحالة. لا يختلف اثنان في مكان قراءة الجسم أو كتابة الخطأ.
 
-## القاعدة التي تحكم هذه الطبقة
+## The rule that governs this layer (القاعدة التي تحكم هذه الطبقة)
 
 المعالج يعرف HTTP: الرمز، والجسم، والمسار. ولا يعرف قاعدة البيانات ولا قواعد العمل. ولهذا يبدو نحيفًا: النحافة هنا علامة صحّة لا نقص.
 
 ولاحظ `middleware.GetUserID(c)`: المعالج لا يقرأ الرمز ولا يتحقّق منه، بل يأخذ النتيجة الجاهزة من الوسيط. المصادقة تحدث مرة واحدة في مكان واحد.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: المعالجات والمسارات](https://www.youtube.com/watch?v=KVEth4MlMLM&t=4094s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

@@ -1,9 +1,9 @@
 ---
-title: "بيانات النشر"
+title: "Colophon (بيانات النشر)"
 lang: ar
 ---
 
-## بيانات النشر
+## Colophon (بيانات النشر)
 
 يظهر على صفحة الغلاف آلية عجلة الكتب التي صمّمها أغوستينو راميلي عام 1588، ويمكن اعتبارها وسيلة مبكّرة للتنقّل التشعّبي. وتستضيف هذه الصورة للنقش جي. إي. جونسون من [New Gottland](http://newgottland.com/2012/02/09/before-the-ereader-there-was-the-wheelreader/ramelli_bookwheel_1032px/).
 

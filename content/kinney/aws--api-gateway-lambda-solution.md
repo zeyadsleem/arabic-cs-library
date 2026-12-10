@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/aws/api-gateway-lambda-solution"
 
 هذا هو الحل الكامل لكل خطوة، بما في ذلك كود المعالج، وكل أوامر CLI، والمخرجات المتوقعة في كل مرحلة.
 
-## لماذا ينجح هذا
+## Why This Works (لماذا ينجح هذا)
 
 - مسارات HTTP API تسلّم الطلب كاملًا إلى دالة Lambda واحدة، وهذا يُبقي تهيئة البوابة بسيطة ويدفع منطق التطبيق إلى كود TypeScript عادي.
 - إذن Lambda هو التبعية الخفيّة التي تجعل التكامل حقيقيًا. فبدونه توجد الواجهة البرمجية لكنها لا تستطيع استدعاء أي شيء.
@@ -16,7 +16,7 @@ source: "https://stevekinney.com/courses/aws/api-gateway-lambda-solution"
 >
 > إذا أردت إبقاء نسخة AWS من سير عمل المسار والتكامل وCORS مفتوحة أثناء عملك، فأبقِ [توثيق HTTP APIs](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api.html) و[دليل تكامل Lambda](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-develop-integrations-lambda.html) و[دليل CORS في HTTP API](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-cors.html) في متناول يدك.
 
-## المعالج
+## The Handler (المعالج)
 
 > **نصيحة**
 >
@@ -100,7 +100,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 
 *ملاحظة:* تُعاد هذه المصفوفة في الذاكرة إلى حالتها الأصلية عند كل بدء بارد. أما الواجهة البرمجية الحقيقية فستكتب إلى DynamoDB.
 
-### البناء والضغط
+### Build and Zip (البناء والضغط)
 
 ```bash
 cd lambda
@@ -110,9 +110,9 @@ cd dist && zip -r ../function.zip . && cd ..
 
 المتوقع: يُنشأ `dist/handler.js` بلا أخطاء. ويحتوي `function.zip` على المخرجات المُصرّفة.
 
-## نشر دالة Lambda
+## Deploy the Lambda Function (نشر دالة Lambda)
 
-### تحديث دالة موجودة
+### Update Existing Function (تحديث دالة موجودة)
 
 إذا كانت لديك الدالة من تمرين Lambda:
 
@@ -124,7 +124,7 @@ aws lambda update-function-code \
   --output json
 ```
 
-### إنشاء دالة جديدة
+### Create New Function (إنشاء دالة جديدة)
 
 إذا كنت تبدأ من الصفر، فأنشئ دور التنفيذ والدالة أولًا:
 
@@ -151,7 +151,7 @@ aws lambda create-function \
   --output json
 ```
 
-### التحقق بالاستدعاء المباشر
+### Verify with Direct Invocation (التحقق بالاستدعاء المباشر)
 
 اختبر GET:
 
@@ -203,7 +203,7 @@ cat response.json
 
 سيكون `id` قيمة UUID مختلفة في كل استدعاء.
 
-## إنشاء HTTP API
+## Create the HTTP API (إنشاء HTTP API)
 
 ```bash
 aws apigatewayv2 create-api \
@@ -232,7 +232,7 @@ aws apigatewayv2 create-api \
 API_ID="abc123def4"
 ```
 
-## إنشاء التكامل
+## Create the Integration (إنشاء التكامل)
 
 ```bash
 aws apigatewayv2 create-integration \
@@ -263,7 +263,7 @@ aws apigatewayv2 create-integration \
 INTEGRATION_ID="a1b2c3"
 ```
 
-## إنشاء المسارات
+## Create the Routes (إنشاء المسارات)
 
 ### GET /items
 
@@ -309,7 +309,7 @@ aws apigatewayv2 create-route \
 }
 ```
 
-### التحقق من المسارات
+### Verify routes (التحقق من المسارات)
 
 ```bash
 aws apigatewayv2 get-routes \
@@ -324,7 +324,7 @@ aws apigatewayv2 get-routes \
 
 ![تعرض صفحة Routes في API Gateway المسار ANY / المُنشأ لواجهة my-frontend-api من نوع HTTP API.](/images/kinney/6bf5325c96478758.webp)
 
-## منح الإذن
+## Grant Permission (منح الإذن)
 
 ```bash
 aws lambda add-permission \
@@ -345,7 +345,7 @@ aws lambda add-permission \
 }
 ```
 
-### الاختبار باستخدام curl
+### Test with curl (الاختبار باستخدام curl)
 
 ```bash
 curl https://$API_ID.execute-api.us-east-1.amazonaws.com/items
@@ -382,7 +382,7 @@ curl -X POST \
 >
 > إذا أعاد `curl` الرسالة `{"message":"Internal Server Error"}`، فإن إذن Lambda مفقود. شغّل أمر `add-permission` أعلاه. وإذا أعادت الواجهة البرمجية `{"message":"Not Found"}`، فلم تُنشأ المسارات بشكل صحيح — تحقّق من `get-routes`.
 
-## تهيئة CORS
+## Configure CORS (تهيئة CORS)
 
 ```bash
 aws apigatewayv2 update-api \
@@ -394,7 +394,7 @@ aws apigatewayv2 update-api \
 
 المتوقع: تتضمن الاستجابة كتلة `CorsConfiguration` بالقيم التي ضبطتها.
 
-### اختبار طلب الفحص المسبق
+### Test preflight (اختبار طلب الفحص المسبق)
 
 ```bash
 curl -i -X OPTIONS \
@@ -413,7 +413,7 @@ access-control-allow-origin: http://localhost:3000
 access-control-max-age: 86400
 ```
 
-## الاستدعاء من React
+## Call from React (الاستدعاء من React)
 
 إليك مكوّن React بسيطًا يستدعي نقطتَي النهاية معًا:
 
@@ -493,7 +493,7 @@ export default function Items() {
 
 ## هدف إضافي: `GET /items/{id}`
 
-### إضافة المسار
+### Add the route (إضافة المسار)
 
 ```bash
 aws apigatewayv2 create-route \
@@ -504,7 +504,7 @@ aws apigatewayv2 create-route \
   --output json
 ```
 
-### تحديث المعالج
+### Update the handler (تحديث المعالج)
 
 أضف هذه الكتلة **قبل** فحص `if (method === 'GET')` الموجود — فالمسار الأكثر تحديدًا يحتاج إلى المطابقة أولًا:
 
@@ -564,7 +564,7 @@ curl https://$API_ID.execute-api.us-east-1.amazonaws.com/items/999
 { "error": "Item not found" }
 ```
 
-## التنظيف
+## Cleanup (التنظيف)
 
 لإزالة كل ما أنشأته في هذا التمرين:
 

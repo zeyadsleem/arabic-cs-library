@@ -4,7 +4,7 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html
 ---
 
-## 4.6 Strong Induction (الاستدلال القوي)
+## 4.6 Strong Induction (القسم 4.6 الاستدلال القوي)
 
 ### Objectives (الأهداف)
 
@@ -39,7 +39,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html
 
 وهناك أيضًا أحيانٌ نودّ فيها أن نرجع إلى الوراء أكثر من ذلك، لنستعمل افتراضًا بأنّ \(P(j)\) صادقة عند \(j\) أصغر بكثير من \(k+1\text{.}\) وهذه هي الفكرة التي يقوم عليها الاستدلال القوي، وهي موضوع هذا القسم القصير.
 
-#### Preview Activity (نشاط تمهيدي)
+#### Preview Activity (ورقة العمل: نشاط تمهيدي)
 #### 1.
 
 نشاط فكّر في اللغز التالي:
@@ -83,7 +83,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html
 
 لكنّ ما هو \(a+b\text{?}\) لقد حصلنا على \(a\) و\(b\) بكسر المربّعات الـ \(n\) إلى قطعتين، إذن \(a+b =\). وهذا يعطينا عددًا إجماليًّا من الكسرات مقداره .
 
-### Divide and Conquer (القسمة والتغلب)
+### Divide and Conquer (قسم فرعي: القسمة والتغلب)
 
 تخيَّل التعريفات التعاودية بوصفها تعليماتٍ لبناء سُلّم. يمكنك بناء السلم بارتفاعٍ ما شئت، لأنّ لديك تعليمات لبناء العتبة التالية، ما دمت واقفًا على العتبة التي قبلها.
 
@@ -170,7 +170,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html
 
 ما الأسئلة التي لديك؟ اكتب سؤالًا واحدًا على الأقلّ عن محتوى هذا القسم قد يثير فضولك أو يثير فضول زميلٍ لك بعد قراءة هذا القسم.
 
-### Practice Problems (مسائل تدريبية)
+### Practice Problems (تمارين: مسائل تدريبية)
 
 #### 1.
 
@@ -206,7 +206,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html
 إذن، بمبدأ الاستدلال القوي، \(P(n)\) صادقة لكل \(n \ge 1\text{.}\)
 ```
 
-### Additional Exercises (تمارين إضافية)
+### Additional Exercises (تمارين: تمارين إضافية)
 
 #### 1.
 

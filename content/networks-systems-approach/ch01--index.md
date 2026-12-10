@@ -4,7 +4,7 @@ lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# 1: Foundation (الأساس)
+# 1: Foundation (الفصل 1: الأساس)
 
 **Larry Peterson and Bruce Davie**
 

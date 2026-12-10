@@ -1,5 +1,5 @@
 ---
-title: إعداد السكربت
+title: "<script setup> (إعداد السكربت)"
 lang: ar
 source: https://www.patterns.dev/vue/script-setup/
 ---
@@ -16,7 +16,8 @@ source: https://www.patterns.dev/vue/script-setup/
 </script>
 <style>
 /* CSS styles go here */
-</style>```
+</style>
+```
 
 يحتوي `` على ترميز المكوّن بصيغة HTML خالصة، ويصدّر `` كائن المكوّن الذي يتكون من كل منطق JS داخله، ويحتوي `` على جميع أنماط المكوّن.
 
@@ -32,7 +33,8 @@ setup() {
 },
 };
 </script>
-<!-- Styles -->```
+<!-- Styles -->
+```
 
 > تأكد من قراءة دليل [الدوال القابلة للتركيب (composables)](/book/patterns-dev/vue/composables) للاطلاع بمزيد من التفصيل على المزايا التي توفرها Composition API مقارنة بصيغة Options API التقليدية.
 
@@ -45,15 +47,16 @@ setup() {
 ```javascript
 <script setup>
 // ...
-</script>```
+</script>
+```
 
 لنتستكشف بعض الاختلافات الرئيسية في الصيغة التي توفرها ``.
 
-### لا توجد عبارة return
+### No return statement (لا توجد عبارة return)
 
 مع صيغة ``، لم نعد بحاجة إلى تعريف عبارة `return` في نهاية الكتلة. فالارتباطات المعلنة في المستوى الأعلى (الدوال والمتغيرات والاستيرادات وما إلى ذلك) تكون متاحة ويمكن استخدامها مباشرةً في القالب.
 
-#### قبل
+#### Before (قبل)
 
 ```javascript
 <template>
@@ -80,9 +83,10 @@ state,
 increment
 };
 },
-</script>```
+</script>
+```
 
-#### بعد
+#### After (بعد)
 
 ```javascript
 <template>
@@ -102,13 +106,14 @@ count.value++;
 onMounted(() => {
 console.log("Component mounted");
 });
-</script>```
+</script>
+```
 
-### لا توجد مكوّنات مسجلة محليًا
+### No locally registered components (لا توجد مكوّنات مسجلة محليًا)
 
 يتم التعرف على استيرادات المكوّنات وحلّها تلقائيًا داخل كتلة `` من دون الحاجة إلى تعريف المكوّن صراحةً ضمن خيار `components`.
 
-#### قبل
+#### Before (قبل)
 
 ```javascript
 <template>
@@ -124,9 +129,10 @@ components: {
 ButtonComponent,
 },
 };
-</script>```
+</script>
+```
 
-#### بعد
+#### After (بعد)
 
 ```javascript
 <template>
@@ -134,13 +140,14 @@ ButtonComponent,
 </template>
 <script setup>
 import { ButtonComponent } from "./components/Button";
-</script>```
+</script>
+```
 
 ### `defineProps()`
 
 يمكن الوصول إلى الخصائص (`props`) مباشرةً داخل كتلة `` باستخدام دالة `defineProps()`.
 
-#### قبل
+#### Before (قبل)
 
 ```javascript
 <template>
@@ -152,9 +159,10 @@ props: {
 buttonText: String,
 },
 };
-</script>```
+</script>
+```
 
-#### بعد
+#### After (بعد)
 
 ```javascript
 <template>
@@ -164,7 +172,8 @@ buttonText: String,
 const { buttonText } = defineProps({
 buttonText: String,
 });
-</script>```
+</script>
+```
 
 تتيح `defineProps()` أيضًا الإعلان عن شكل الخصائص باستخدام TypeScript خالصًا.
 
@@ -174,7 +183,8 @@ buttonText: String,
 </template>
 <script setup lang="ts">
 const { buttonText } = defineProps<{ buttonText: string }>();
-</script>```
+</script>
+```
 
 لتقديم قيم افتراضية للخصائص في الإعلان الذي يعتمد على النوع فقط أعلاه، يمكننا استخدام ماكرو المُجمِّع `withDefaults()` لتحقيق ذلك.
 
@@ -186,7 +196,8 @@ const { buttonText } = defineProps<{ buttonText: string }>();
 const { buttonText } = withDefaults(defineProps<{ buttonText: string }>(), {
 buttonText: "Initial button text",
 });
-</script>```
+</script>
+```
 
 `defineProps` متاح فقط في `` ويمكن استخدامه من دون الحاجة إلى استيراده.
 
@@ -194,7 +205,7 @@ buttonText: "Initial button text",
 
 مثل الخصائص، يمكن إحداث (emit) الأحداث المخصصة مباشرةً داخل كتلة `` باستخدام دالة `defineEmits()` في المكوّن.
 
-#### قبل
+#### Before (قبل)
 
 ```javascript
 <template>
@@ -210,9 +221,10 @@ closeButton,
 };
 },
 };
-</script>```
+</script>
+```
 
-#### بعد
+#### After (بعد)
 
 ```javascript
 <template>
@@ -221,7 +233,8 @@ closeButton,
 <script setup>
 const emit = defineEmits(["close"]);
 const closeButton = () => emit("close");
-</script>```
+</script>
+```
 
 مثل `defineProps`، فإن `defineEmits` كلمة خاصة متاحة فقط في `` ويمكن استخدامها أيضًا من دون الحاجة إلى استيرادها. كما تتيح لنا تمرير الأنواع مباشرةً عند العمل ضمن إعداد TypeScript.
 
@@ -232,7 +245,8 @@ const closeButton = () => emit("close");
 <script setup lang="ts">
 const emit = defineEmits<{ (e: "close"): void }>(["close"]);
 const closeButton = () => emit("close");
-</script>```
+</script>
+```
 
 ## `` مقابل `setup()`
 
@@ -244,6 +258,6 @@ const closeButton = () => emit("close");
 
 للاطلاع على القائمة الكاملة للتغييرات التي يجب وضعها في الاعتبار عند العمل مع صيغة ``، راجع توثيق Vue الرسمي أدناه.
 
-## موارد مفيدة
+## Helpful Resources (موارد مفيدة)
 
 - [`` — إعداد السكربت (script setup) | توثيق Vue](https://vuejs.org/api/sfc-script-setup.html)

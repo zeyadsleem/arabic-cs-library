@@ -1,0 +1,1404 @@
+lecture-01--notes.md:57
+  OLD الشريحة 4: مخطّط المقرر
+  NEW Slide 4: **Office hours, psets and Piazza (ساعات المكتب ومجموعات المسائل وبِياتزا)**
+lecture-01--notes.md:217
+  OLD الشرائح 18–24: تنفيذ التعليمات خطوة بخطوة
+  NEW Slides 18–24: **executing instructions step by step (تنفيذ التعليمات خطوة بخطوة)**
+lecture-01--notes.md:313
+  OLD الشريحة 34: الكائنات (تابع)
+  NEW Slide 34: **Objects, continued (الكائنات، تابع)**
+lecture-02--exercises.md:9
+  OLD المحاضرة ٢: تمرين الأصابع وحلّه الرسمي
+  NEW Finger exercises, lecture 2 (تمرين الإصبع وحلّه الرسمي)
+lecture-02--notes.md:385
+  OLD الشريحة 26: خوارزمية مهمّة: طريقة نيوتن (Newton’s Method)
+  NEW Slide 26: **An important algorithm (خوارزمية مهمّة: ’)**
+lecture-02--notes.md:640
+  OLD الشريحة 44: المسافة البادئة والتفريع المتداخل (Nested Branching)
+  NEW Slide 44: **Indentation and nested branching (الـ و التفريع المتداخل)**
+lecture-03--exercises.md:9
+  OLD المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية
+  NEW Finger exercises, lecture 3 (تمارين الإصبع وحلّها والشيفرة الأصلية)
+lecture-03--notes.md:9
+  OLD المحاضرة 3: شرائح التكرار (Iteration)
+  NEW Iteration (التكرار)
+lecture-03--notes.md:176
+  OLD الشريحة 9: مثال لحلقة while
+  NEW Slide 9: **while loop example (مثال على حلقة while)**
+lecture-03--notes.md:212
+  OLD الشريحة 11: مثال لحلقة while
+  NEW Slide 11: **while loop example, continued (مثال على حلقة while، تابع)**
+lecture-03--notes.md:223
+  OLD الشريحة 12: مثال لحلقة while
+  NEW Slide 12: **while loop example, continued (مثال على حلقة while، تابع)**
+lecture-03--notes.md:402
+  OLD الشريحة 24: range
+  NEW Slide 24: **range**
+lecture-04--exercises.md:9
+  OLD المحاضرة ٤: تمرين الأصابع وحلّه الرسمي
+  NEW Finger exercises, lecture 4 (تمارين الإصبع وحلّها الرسمي)
+lecture-04--notes.md:24
+  OLD الشريحة 1: التكرار على السلاسل النصية، والتخمين والاختبار، والثنائية
+  NEW Slide 1: **Loops over strings, guess-and-check, binary numbers (التكرار على السلاسل النصية، التخمين والاختبار، الأعداد الثنائية)**
+lecture-04--notes.md:288
+  OLD الشريحة 26: `while` loop أم `for` loop؟
+  NEW Slide 26: **while loop or for loop? (حلقة while أم حلقة for؟)**
+lecture-04--notes.md:295
+  OLD الشريحة 27: التخمين والاختبار — الجذر التكعيبي: مكعّبات موجبة
+  NEW Slide 27: **Guess-and-check: cube root, positive cubes (التخمين والاختبار: الجذر التكعيبي، المكعبات الموجبة)**
+lecture-04--notes.md:304
+  OLD الشريحة 28: التخمين والاختبار — الجذر التكعيبي: مكعّبات موجبة وسالبة
+  NEW Slide 28: **Guess-and-check: cube root, positive and negative cubes (التخمين والاختبار: الجذر التكعيبي، المكعبات الموجبة والسالبة)**
+lecture-04--notes.md:315
+  OLD الشريحة 29: التخمين والاختبار — الجذر التكعيبي: أسرع قليلًا
+  NEW Slide 29: **Guess-and-check: cube root, just a little faster (التخمين والاختبار: الجذر التكعيبي، أسرع قليلًا)**
+lecture-04--notes.md:341
+  OLD الشريحة 31: التخمين والاختبار مع مسائل الكلمات
+  NEW Slide 31: **Guess-and-check with word problems (التخمين والاختبار مع المسائل الكلامية)**
+lecture-04--notes.md:393
+  OLD الشريحة 37: دافعنا — احتفظ بهذا في ذهنك للشرائح القليلة التالية
+  NEW Slide 37: **Our motivation (دافعنا، احتفظ بهذا في ذهنك)**
+lecture-04--notes.md:469
+  OLD الشريحة 45: تنفيذ ذلك في بايثون مع معالجة الأعداد السالبة
+  NEW Slide 45: **Doing this in Python and handling negative numbers (تنفيذ ذلك في بايثون ومعالجة الأعداد السالبة)**
+lecture-05--exercises.md:9
+  OLD المحاضرة ٥: تمرين الأصابع وحلّه الرسمي
+  NEW Finger exercises, lecture 5 (تمارين الإصبع وحلّها الرسمي)
+lecture-05--notes.md:25
+  OLD الشريحة 1: الأعداد العشرية وطرق التقريب
+  NEW Slide 1: **Floats and approximation (الأعداد العشرية والتقريب)**
+lecture-05--notes.md:156
+  OLD الشريحة 12: تخزين الأعداد العشرية (Storing Floating Point Numbers)
+  NEW Slide 12: **Storing floating point numbers (تخزين أعداد الفاصلة العائمة)**
+lecture-05--notes.md:174
+  OLD الشريحة 13: استخدام مجموعة منتهية من البتات لتمثيل مجموعة محتملة اللانهائية من البتات
+  NEW Slide 13: **Use a finite set of bits to represent a potentially infinite set (استخدام مجموعة منتهية من البتات لتمثيل مجموعة غير منتهية)**
+lecture-05--notes.md:224
+  OLD الشريحة 19: أثر التقريب على خوارزمياتنا؟
+  NEW Slide 19: **Effect of approximation on our algorithms (أثر التقريب على خوارزمياتنا)**
+lecture-05--notes.md:282
+  OLD الشريحة 24: خوارزمية التقريب — أثر زيادة `epsilon`
+  NEW Slide 24: **Approximation algorithm, continued (خوارزمية التقريب، تابع)**
+lecture-06--exercises.md:9
+  OLD المحاضرة ٦: تمرين الأصابع وحلّه الرسمي
+  NEW Finger exercises, lecture 6 (تمارين الإصبع وحلّها الرسمي)
+lecture-06--notes.md:42
+  OLD الشريحة 3: مراجعة: إيجاد الجذر التربيعي مع شرط التوقّف وبزيادة كبيرة (0.01)
+  NEW Slide 3: **Recap: square root finding (مراجعة: إيجاد الجذر التربيعي)**
+lecture-06--notes.md:53
+  OLD الشريحة 4: مراجعة على طريقة التقريب لإيجاد جذر تربيعي «قريب كفاية»
+  NEW Slide 4: **Recap of the approximation method (مراجعة على طريقة التقريب)**
+lecture-06--notes.md:163
+  OLD الشريحة 17: الجذر التربيعي البطيء باستخدام طرق التقريب
+  NEW Slide 17: **Slow square root using approximation methods (الجذر التربيعي البطيء بطرق التقريب)**
+lecture-06--notes.md:324
+  OLD الشريحة 27: جرّب بنفسك: البحث بالتنصيف — الجذر التربيعي عند 0 < x < 1
+  NEW Slide 27: **You try it: bisection search for square root with 0 < x < 1 (جرّب بنفسك: البحث بالتنصيف للجذر التربيعي عندما 0 < x < 1)**
+lecture-06--notes.md:340
+  OLD الشريحة 28: البحث بالتنصيف — الجذر التربيعي لكل قيم x
+  NEW Slide 28: **Bisection search for square root for all x values (البحث بالتنصيف للجذر التربيعي لكل قيم x)**
+lecture-06--notes.md:394
+  OLD الشريحة 32: حدس — رابط (Intuition - LINK)
+  NEW Slide 32: **Intuition (حدس) — link**
+lecture-06--notes.md:452
+  OLD الشرائح 37–42: مقدّمة إلى المحاضرة التالية (التفكيك والتجريد)
+  NEW Slides 37–41: **Introduction to the next lecture: decomposition and abstraction (مقدّمة إلى المحاضرة التالية، التفكيك والتجريد)**
+lecture-06--notes.md:505
+  OLD الشريحة 43: MIT OpenCourseWare
+  NEW Slide 43: **MIT OpenCourseWare (بيانات النشر)**
+lecture-07--exercises.md:15
+  OLD صفحة المصدر ١ — السؤال ١ من ٢
+  NEW **Source page 1: question 1 of 2 (صفحة المصدر ١)**
+lecture-07--exercises.md:53
+  OLD صفحة المصدر ٢ — السؤال ٢ من ٢
+  NEW **Source page 2: question 2 of 2 (صفحة المصدر ٢)**
+lecture-07--exercises.md:96
+  OLD صفحة المصدر ٣ — بيانات النشر
+  NEW **Source page 3: publication data (صفحة المصدر ٣)**
+lecture-07--notes.md:39
+  OLD الشريحة 3: مثال: الهاتف الذكي — التجريد (Abstraction)
+  NEW Slide 3: **Example: the smartphone, abstraction (مثال: الهاتف الذكي، التجريد)**
+lecture-07--notes.md:99
+  OLD الشريحة 9: أنشئ البنية بالتفكيك (Create Structure with Decomposition)
+  NEW Slide 9: **Create structure with decomposition (أنشئ بنية بالتفكيك)**
+lecture-07--notes.md:129
+  OLD الشريحة 12: خصائص الدالة (Function Characteristics)
+  NEW Slide 12: **Function characteristics (خصائص الدوال)**
+lecture-07--notes.md:295
+  OLD الشريحة 26: نبتعد خطوة للخلف (Zooming Out) — بلا دوال
+  NEW Slide 26: **Zooming out (نبتعد خطوة للخلف)**
+lecture-07--notes.md:305
+  OLD الشريحة 27: نبتعد خطوة للخلف — هذا «الصندوق الأسود» لي
+  NEW Slide 27: **Zooming out: the black box (نبتعد خطوة للخلف: الصندوق الأسود)**
+lecture-07--notes.md:503
+  OLD الشريحة 38: اختر بنية الصورة الكبرى (Choose Big-Picture Structure)
+  NEW Slide 38: **Choose big-picture structure (اختر البنية العامة)**
+lecture-07--notes.md:519
+  OLD الشريحة 39: اكتب حلقة التكرار (Write the Loop) — لجمع كلّ الأعداد
+  NEW Slide 39: **Write the loop (اكتب الحلقة)**
+lecture-07--notes.md:532
+  OLD الشريحة 40: نفّذ الجمع (Do the Summing) — لجمع كلّ الأعداد
+  NEW Slide 40: **Do the summing (نفّذ الجمع)**
+lecture-07--notes.md:546
+  OLD الشريحة 41: هيّئ المجموع (Initialize the Sum) — لجمع كلّ الأعداد
+  NEW Slide 41: **Initialize the sum (هيّئ المجموع)**
+lecture-07--notes.md:560
+  OLD الشريحة 42: اختبر! (Test!) — لجمع كلّ الأعداد
+  NEW Slide 42: **Test! (اختبر!)**
+lecture-07--notes.md:575
+  OLD الشريحة 43: نتائج غريبة… (Weird Results…) — لجمع كلّ الأعداد
+  NEW Slide 43: **Weird results… (نتائج غريبة…)**
+lecture-07--notes.md:591
+  OLD الشريحة 44: صحّح! أي أضف تعليمات طباعة (Debug! aka Add Print Statements) — لجمع كلّ الأعداد
+  NEW Slide 44: **Debug! i.e. add print statements (صحّح! أضف تعليمات طباعة)**
+lecture-07--notes.md:616
+  OLD الشريحة 45: أصلح فهرس نهاية حلقة `for` (Fix for Loop End Index) — لجمع كلّ الأعداد
+  NEW Slide 45: **Fix the for loop end index (أصلح فهرس نهاية حلقة for)**
+lecture-07--notes.md:656
+  OLD الشريحة 48: جرّبها على مثال آخر (Try It on Another Example)
+  NEW Slide 48: **Try it on another example (جرّبه على مثال آخر)**
+lecture-07--notes.md:673
+  OLD الشريحة 49: Python Tutor
+  NEW Slide 49: **Python Tutor**
+lecture-07--notes.md:710
+  OLD الشريحة 53: MIT OpenCourseWare
+  NEW Slide 53: **MIT OpenCourseWare (بيانات النشر)**
+lecture-08--notes.md:25
+  OLD الشريحة 1: الدوال ككائنات (Functions as Objects)
+  NEW Slide 1: **Functions as objects (الدوال كائنات)**
+lecture-08--notes.md:31
+  OLD الشريحة 2: الدالة من المحاضرة السابقة (Function from last lecture)
+  NEW Slide 2: **Function from last lecture (الدالة من المحاضرة الماضية)**
+lecture-08--notes.md:45
+  OLD الشريحة 3: ماذا لو لم تكن هناك الكلمة المفتاحية `return`؟ (What if there is no `return` keyword)
+  NEW Slide 3: **What if there is no return keyword (ماذا لو لم تكن هناك كلمة return)**
+lecture-08--notes.md:62
+  OLD الشريحة 4: إضافة `return None` صراحةً
+  NEW Slide 4: **Adding `return None` explicitly (إضافة `return None` صراحة)**
+lecture-08--notes.md:119
+  OLD الشريحة 8: الدوال تدعم التعدُّد الوحداتي (Modularity)
+  NEW Slide 8: **Functions support modularity (الدوال تدعم التقسيم إلى وحدات)**
+lecture-08--notes.md:141
+  OLD الشريحة 9: استدعِها بقيم مختلفة
+  NEW Slide 9: **Functions support modularity, continued (الدوال تدعم التقسيم إلى وحدات، تابع)**
+lecture-08--notes.md:182
+  OLD الشريحة 11: التكبير (ZOOMING OUT) — هذا صندوقي الأسود
+  NEW Slide 11: **Zooming out (نبتعد خطوة للخلف)**
+lecture-08--notes.md:208
+  OLD الشريحة 12: التكبير (ZOOMING OUT)
+  NEW Slide 12: **Zooming out, continued (نبتعد خطوة للخلف، تابع)**
+lecture-08--notes.md:219
+  OLD الشريحة 13: التكبير (ZOOMING OUT)
+  NEW Slide 13: **Zooming out, continued (نبتعد خطوة للخلف، تابع)**
+lecture-08--notes.md:272
+  OLD الشريحة 18: نطاق المتغيّرات — بعد تقييم `def`
+  NEW Slide 18: **Variable scope: after evaluating `def` (بعد تقييم `def`)**
+lecture-08--notes.md:281
+  OLD الشريحة 19: نطاق المتغيّرات — بعد تنفيذ أول إسناد
+  NEW Slide 19: **Variable scope: after the first assignment (بعد تنفيذ أول إسناد)**
+lecture-08--notes.md:290
+  OLD الشريحة 20: نطاق المتغيّرات — بعد استدعاء `f`
+  NEW Slide 20: **Variable scope: after `f` is invoked (بعد استدعاء `f`)**
+lecture-08--notes.md:300
+  OLD الشريحة 21: نطاق المتغيّرات — بعد استدعاء `f` مع المتغيّر `y`
+  NEW Slide 21: **Variable scope: after `f` is invoked, continued (بعد استدعاء `f`، تابع)**
+lecture-08--notes.md:310
+  OLD الشريحة 22: نطاق المتغيّرات — تقييم جسم `f` في نطاق `f`
+  NEW Slide 22: **Variable scope: evaluating the body of `f` (تقييم جسم `f`)**
+lecture-08--notes.md:320
+  OLD الشريحة 23: نطاق المتغيّرات — أثناء `return`
+  NEW Slide 23: **Variable scope: during return (أثناء return)**
+lecture-08--notes.md:324
+  OLD الشريحة 24: نطاق المتغيّرات — بعد تنفيذ الإسناد الثاني
+  NEW Slide 24: **Variable scope: after the second assignment (بعد تنفيذ ثاني إسناد)**
+lecture-08--notes.md:380
+  OLD الشريحة 27: الدوال كوسائط (Functions as Arguments)
+  NEW Slide 27: **Functions as arguments (الدوال كمعاملات)**
+lecture-08--notes.md:384
+  OLD الشريحة 28: الإجراءات من الرتبة العليا (Higher Order Procedures)
+  NEW Slide 28: **Higher order procedures (الإجراءات عالية الرتبة)**
+lecture-08--notes.md:439
+  OLD الشريحة 32: نفّذ الشيفرة خطوة بخطوة (Step through the code)
+  NEW Slide 32: **Step through the code (تتبّع الشيفرة خطوة بخطوة)**
+lecture-08--notes.md:452
+  OLD الشريحة 33: أنشئ نطاق `calc` (Create calc scope)
+  NEW Slide 33: **Create `calc` scope (إنشاء نطاق `calc`)**
+lecture-08--notes.md:456
+  OLD الشريحة 34: طابِق المعاملات الصورية في `calc` (Match formal params in calc)
+  NEW Slide 34: **Match formal params in `calc` (مطابقة المعاملات الشكلية في `calc`)**
+lecture-08--notes.md:472
+  OLD الشريحة 36: أنشئ نطاق `add` (Create scope of add)
+  NEW Slide 36: **Create scope of `add` (إنشاء نطاق `add`)**
+lecture-08--notes.md:476
+  OLD الشريحة 37: طابِق المعاملات الصورية في `add` (Match formal params in add)
+  NEW Slide 37: **Match formal params in `add` (مطابقة المعاملات الشكلية في `add`)**
+lecture-08--notes.md:494
+  OLD الشريحة 39: استبدل استدعاء الدالة بقيمة `return` (Replace func call with return)
+  NEW Slide 39: **Replace function call with return (استبدل استدعاء الدالة بالقيمة المعادة)**
+lecture-08--notes.md:512
+  OLD الشريحة 41: استبدل استدعاء الدالة بقيمة `return`
+  NEW Slide 41: **Replace function call with return (استبدل استدعاء الدالة بالقيمة المعادة)**
+lecture-08--notes.md:562
+  OLD الشريحة 44: الدوال كمعاملات — النطاق العام (Functions as Parameters)
+  NEW Slide 44: **Functions as parameters (الدوال كمعاملات)**
+lecture-08--notes.md:572
+  OLD الشريحة 45: الدوال كمعاملات — نطاق `func_a`
+  NEW Slide 45: **Functions as parameters: `func_a` scope (نطاق `func_a`)**
+lecture-08--notes.md:578
+  OLD الشريحة 46: الدوال كمعاملات — إكمال تنفيذ `print(func_a())`
+  NEW Slide 46: **Functions as parameters: completing the trace (إكمال التتبّع)**
+lecture-08--notes.md:582
+  OLD الشريحة 47: الدوال كمعاملات — نطاق `func_b`
+  NEW Slide 47: **Functions as parameters: `func_b` scope (نطاق `func_b`)**
+lecture-08--notes.md:592
+  OLD الشريحة 48: الدوال كمعاملات — تنفيذ جسم `func_b`
+  NEW Slide 48: **Functions as parameters: executing `func_b` (تنفيذ `func_b`)**
+lecture-08--notes.md:596
+  OLD الشريحة 49: الدوال كمعاملات — `func_b` تُرجِع
+  NEW Slide 49: **Functions as parameters: `func_b` returns (عودة `func_b`)**
+lecture-08--notes.md:604
+  OLD الشريحة 50: الدوال كمعاملات — إكمال السطر
+  NEW Slide 50: **Functions as parameters: completing the trace (إكمال التتبّع)**
+lecture-08--notes.md:608
+  OLD الشريحة 51: الدوال كمعاملات — نطاق `func_c`
+  NEW Slide 51: **Functions as parameters: `func_c` scope (نطاق `func_c`)**
+lecture-08--notes.md:617
+  OLD الشريحة 52: الدوال كمعاملات — مطابقة المعاملات في `func_c`
+  NEW Slide 52: **Functions as parameters: matching formal params (مطابقة المعاملات الشكلية)**
+lecture-08--notes.md:627
+  OLD الشريحة 53: الدوال كمعاملات — تنفيذ جسم `func_c`
+  NEW Slide 53: **Functions as parameters: executing `func_c` (تنفيذ `func_c`)**
+lecture-08--notes.md:657
+  OLD الشريحة 56: MITOpenCourseWare
+  NEW Slide 56: **MIT OpenCourseWare (بيانات النشر)**
+lecture-09--notes.md:9
+  OLD المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم (Lists)
+  NEW Lambda functions, tuples and lists (دوال Lambda والصفوف والقوائم)
+lecture-09--notes.md:75
+  OLD الشريحة 4: الدوال المجهولة — الاستدعاء
+  NEW Slide 4: **anonymous functions: the call (الاستدعاء)**
+lecture-09--notes.md:102
+  OLD الشريحة 6: جرّب بنفسك! — البيئة العامة (Global environment)
+  NEW Slide 6: **you try it: global environment (البيئة العامة)**
+lecture-09--notes.md:110
+  OLD الشريحة 7: جرّب بنفسك! — بيئة `do_twice`
+  NEW Slide 7: **you try it: `do_twice` environment (بيئة `do_twice`)**
+lecture-09--notes.md:120
+  OLD الشريحة 8: جرّب بنفسك! — تنفيذ الاستدعاء الداخلي الأول
+  NEW Slide 8: **you try it: executing the first inner call (تنفيذ الاستدعاء الداخلي الأول)**
+lecture-09--notes.md:129
+  OLD الشريحة 9: جرّب بنفسك! — تغيّر قيمة `x`
+  NEW Slide 9: **you try it: `x` changes value (تغيّر قيمة `x`)**
+lecture-09--notes.md:141
+  OLD الشريحة 10: جرّب بنفسك! — عودة النتيجة الأولى
+  NEW Slide 10: **you try it: returning the first result (عودة النتيجة الأولى)**
+lecture-09--notes.md:154
+  OLD الشريحة 11: جرّب بنفسك! — النتيجة النهائية
+  NEW Slide 11: **you try it: the final result (النتيجة النهائية)**
+lecture-09--notes.md:164
+  OLD الشريحة 12: جرّب بنفسك! — ما الذي يُطبع؟
+  NEW Slide 12: **you try it: what gets printed? (ما الذي يُطبع؟)**
+lecture-09--notes.md:261
+  OLD الشريحة 17: الصفوف — تبديل قيم متغيّرين
+  NEW Slide 17: **tuples: swap variable values (تبديل قيم متغيّرين)**
+lecture-09--notes.md:283
+  OLD الشريحة 18: الصفوف — إرجاع أكثر من قيمة
+  NEW Slide 18: **tuples: returning more than one value (إرجاع أكثر من قيمة)**
+lecture-09--notes.md:376
+  OLD الشريحة 26: المرور على عناصر القائمة — داخل دالة
+  NEW Slide 26: **iterating over a list: inside a function (داخل دالة)**
+lecture-09--notes.md:432
+  OLD الشريحة 30: MITOpenCourseWare
+  NEW Slide 30: **MIT OpenCourseWare (بيانات النشر)**
+lecture-10--notes.md:65
+  OLD الشريحة 4: قابلية التغيير — مقارنة
+  NEW Slide 4: **mutability: a comparison (مقارنة)**
+lecture-10--notes.md:100
+  OLD الشريحة 6: عملية الإلحاق — خطوة ثانية
+  NEW Slide 6: **append: a second step (خطوة ثانية)**
+lecture-10--notes.md:116
+  OLD الشريحة 7: عملية الإلحاق — ما الذي حدث للقائمة؟
+  NEW Slide 7: **append: what happened to the list? (ما الذي حدث للقائمة؟)**
+lecture-10--notes.md:124
+  OLD الشريحة 8: عملية الإلحاق — القيمة `None`
+  NEW Slide 8: **append: the value `None` (القيمة `None`)**
+lecture-10--notes.md:132
+  OLD الشريحة 9: عملية الإلحاق — بإلحاقين منفصلين
+  NEW Slide 9: **append: with two separate appends (بإلحاقين منفصلين)**
+lecture-10--notes.md:164
+  OLD الشريحة 12: عملية الإلحاق — ما هي النقطة؟ (What is the dot?)
+  NEW Slide 12: **append: what does dot notation mean? (ما معنى الـ dot notation؟)**
+lecture-10--notes.md:293
+  OLD الشريحة 19: قابلية التغيير — المثال الأول (Mutability)
+  NEW Slide 19: **mutability: the first example (المثال الأول)**
+lecture-10--notes.md:310
+  OLD الشريحة 20: قابلية التغيير — تنفيذ `sort()`
+  NEW Slide 20: **mutability: executing `sort()` (تنفيذ `sort()`)**
+lecture-10--notes.md:318
+  OLD الشريحة 21: قابلية التغيير — تنفيذ `L.reverse()`
+  NEW Slide 21: **mutability: executing `L.reverse()` (تنفيذ `L.reverse()`)**
+lecture-10--notes.md:327
+  OLD الشريحة 22: قابلية التغيير — تنفيذ `a = sorted(L)`
+  NEW Slide 22: **mutability: executing `a = sorted(L)` (تنفيذ `a = sorted(L)`)**
+lecture-10--notes.md:372
+  OLD الشريحة 26: القوائم تدعم التكرار — الحل
+  NEW Slide 26: **lists support iteration: the solution (الحل)**
+lecture-10--notes.md:398
+  OLD الشريحة 28: تتبّع الشيفرة — طباعة القبل والبعد
+  NEW Slide 28: **trace the code: printing before and after (طباعة القبل والبعد)**
+lecture-10--notes.md:432
+  OLD الشريحة 32: المثال الصعب 1 — الإلحاق (append)
+  NEW Slide 32: **tricky example 1: append (المثال الصعب 1)**
+lecture-10--notes.md:460
+  OLD الشريحة 33: المثال الصعب 1 — الرسم البياني
+  NEW Slide 33: **tricky example 1: the diagram (الرسم البياني)**
+lecture-10--notes.md:473
+  OLD الشريحة 34: المثال الصعب 2 — الإلحاق (append)
+  NEW Slide 34: **tricky example 2: append (المثال الصعب 2)**
+lecture-10--notes.md:520
+  OLD الشريحة 36: دمج القوائم — استعمال `extend`
+  NEW Slide 36: **combining lists: using `extend` (استعمال `extend`)**
+lecture-10--notes.md:537
+  OLD الشريحة 37: دمج القوائم — قائمة داخل قائمة
+  NEW Slide 37: **combining lists: a list inside a list (قائمة داخل قائمة)**
+lecture-10--notes.md:554
+  OLD الشريحة 38: المثال الصعب 3 — الدمج (combining)
+  NEW Slide 38: **tricky example 3: combining (الدمج)**
+lecture-10--notes.md:572
+  OLD الشريحة 39: المثال الصعب 3 — الرسم البياني بعد التكرار الأول
+  NEW Slide 39: **tricky example 3: diagram after the first iteration (الرسم البياني بعد الـ iteration الأول)**
+lecture-10--notes.md:582
+  OLD الشريحة 40: المثال الصعب 3 — الرسم البياني بعد التكرار الثاني
+  NEW Slide 40: **tricky example 3: diagram after the second iteration (الرسم البياني بعد الـ iteration الثاني)**
+lecture-10--notes.md:593
+  OLD الشريحة 41: المثال الصعب 3 — الرسم البياني بعد التكرار الثالث
+  NEW Slide 41: **tricky example 3: diagram after the third iteration (الرسم البياني بعد الـ iteration الثالث)**
+lecture-10--notes.md:603
+  OLD الشريحة 42: المثال الصعب 3 — الرسم البياني بعد التكرار الرابع
+  NEW Slide 42: **tricky example 3: diagram after the fourth iteration (الرسم البياني بعد الـ iteration الرابع)**
+lecture-10--notes.md:645
+  OLD الشريحة 45: MITOpenCourseWare
+  NEW Slide 45: **MIT OpenCourseWare (بيانات النشر)**
+lecture-11--notes.md:66
+  OLD الشريحة 4: العمليات على القوائم — الإزالة (remove)
+  NEW Slide 4: **operations on lists: remove (العمليات على القوائم: remove)**
+lecture-11--notes.md:84
+  OLD الشريحة 5: تمرين باستخدام `remove` بدل النسخ والإفراغ (Exercise with Remove instead of Copy and Clear)
+  NEW Slide 5: **exercise with remove instead of copy and clear (تمرين باستخدام remove بدلًا من copy وclear)**
+lecture-11--notes.md:99
+  OLD الشريحة 6: تمرين باستخدام `remove` — ماذا لو كانت الشيفرة كالتالي؟
+  NEW Slide 6: **exercise with remove: what if the code looked like this (ماذا لو كانت الشيفرة كذا)**
+lecture-11--notes.md:118
+  OLD الشريحة 7: تمرين باستخدام `remove` — إضافة اسم `elem`
+  NEW Slide 7: **exercise with remove: adding the name `elem` (إضافة اسم `elem`)**
+lecture-11--notes.md:127
+  OLD الشريحة 8: تمرين باستخدام `remove` — الخطوة التالية
+  NEW Slide 8: **exercise with remove: the next step (الخطوة التالية)**
+lecture-11--notes.md:138
+  OLD الشريحة 9: تمرين باستخدام `remove` — الخطوة التالية
+  NEW Slide 9: **exercise with remove: the next step, continued (الخطوة التالية، تابع)**
+lecture-11--notes.md:145
+  OLD الشريحة 10: تمرين باستخدام `remove` — الخطوة التالية
+  NEW Slide 10: **exercise with remove: the next step, continued (الخطوة التالية، تابع)**
+lecture-11--notes.md:153
+  OLD الشريحة 11: تمرين باستخدام `remove` — النتيجة
+  NEW Slide 11: **exercise with remove: the result (النتيجة)**
+lecture-11--notes.md:191
+  OLD الشريحة 14: التغيير والتكرار بدون نسخة (Mutation and Iteration without Clone)
+  NEW Slide 14: **mutation and iteration without clone (التغيير والتكرار بلا استنساخ)**
+lecture-11--notes.md:211
+  OLD الشريحة 15: التغيير والتكرار بدون نسخة — بعد التنفيذ
+  NEW Slide 15: **mutation and iteration without clone: after the iteration (بعد التكرار)**
+lecture-11--notes.md:221
+  OLD الشريحة 16: التغيير والتكرار بدون نسخة — القيم نفسها
+  NEW Slide 16: **mutation and iteration without clone: the values now (القيم الآن)**
+lecture-11--notes.md:231
+  OLD الشريحة 17: التغيير والتكرار بدون نسخة — القيم نفسها
+  NEW Slide 17: **mutation and iteration without clone: the values now, continued (القيم الآن، تابع)**
+lecture-11--notes.md:241
+  OLD الشريحة 18: التغيير والتكرار مع نسخة (Mutation and Iteration with Clone)
+  NEW Slide 18: **mutation and iteration with clone (التغيير والتكرار مع الاستنساخ)**
+lecture-11--notes.md:257
+  OLD الشريحة 19: التغيير والتكرار مع نسخة — قبل التنفيذ
+  NEW Slide 19: **mutation and iteration with clone: before execution (قبل التنفيذ)**
+lecture-11--notes.md:278
+  OLD الشريحة 20: التغيير والتكرار مع نسخة — الخطوة الأولى
+  NEW Slide 20: **mutation and iteration with clone: the first step (الخطوة الأولى)**
+lecture-11--notes.md:287
+  OLD الشريحة 21: التغيير والتكرار مع نسخة — الخطوة نفسها
+  NEW Slide 21: **mutation and iteration with clone: the same step (الخطوة نفسها)**
+lecture-11--notes.md:296
+  OLD الشريحة 22: التغيير والتكرار مع نسخة — الخطوة الثانية
+  NEW Slide 22: **mutation and iteration with clone: the second step (الخطوة الثانية)**
+lecture-11--notes.md:305
+  OLD الشريحة 23: التغيير والتكرار مع نسخة — الخطوة نفسها
+  NEW Slide 23: **mutation and iteration with clone: the same step, continued (الخطوة نفسها، تابع)**
+lecture-11--notes.md:314
+  OLD الشريحة 24: التغيير والتكرار مع نسخة — بعد الانتهاء
+  NEW Slide 24: **mutation and iteration with clone: after finishing (بعد الانتهاء)**
+lecture-11--notes.md:336
+  OLD الشريحة 26: التغيير والتكرار مع اسم مستعار (Mutation and Iteration with Alias)
+  NEW Slide 26: **mutation and iteration with an alias (التغيير والتكرار مع الاسم المستعار)**
+lecture-11--notes.md:353
+  OLD الشريحة 27: التغيير والتكرار مع اسم مستعار — القيم
+  NEW Slide 27: **mutation and iteration with an alias: the values (القيم)**
+lecture-11--notes.md:379
+  OLD الشريحة 29: الأسماء المستعارة — في نداء الدالة
+  NEW Slide 29: **aliases: in a function call (في نداء الدالة)**
+lecture-11--notes.md:401
+  OLD الشريحة 30: الأسماء المستعارة والنسخ السطحية والنسخ العميقة مع عناصر قابلة للتغيير (Aliases, Shallow Copies, and Deep Copies with Mutable Elements)
+  NEW Slide 30: **aliases, shallow copies and deep copies (الأسماء المستعارة والنسخ السطحي والعميق)**
+lecture-11--notes.md:419
+  OLD الشريحة 32: التحكّم في النسخ — النسخ السطحي (Shallow Copying)
+  NEW Slide 32: **shallow copying (النسخ السطحي)**
+lecture-11--notes.md:437
+  OLD الشريحة 33: التحكّم في النسخ — شيفرة النسخ السطحي
+  NEW Slide 33: **control copying: shallow copy code (شيفرة النسخ السطحي)**
+lecture-11--notes.md:450
+  OLD الشريحة 34: التحكّم في النسخ — تغيير البنية الأعلى
+  NEW Slide 34: **control copying: changing the top-level structure (تغيير البنية الأعلى)**
+lecture-11--notes.md:465
+  OLD الشريحة 35: التحكّم في النسخ — النتيجة
+  NEW Slide 35: **control copying: the result (النتيجة)**
+lecture-11--notes.md:480
+  OLD الشريحة 36: التحكّم في النسخ — تغيير عنصر في بنية فرعية
+  NEW Slide 36: **control copying: changing an element in a substructure (تغيير عنصر في بنية فرعية)**
+lecture-11--notes.md:497
+  OLD الشريحة 37: التحكّم في النسخ — النتيجة
+  NEW Slide 37: **control copying: the result (النتيجة)**
+lecture-11--notes.md:513
+  OLD الشريحة 38: التحكّم في النسخ — النسخة العميقة (Deep Copy)
+  NEW Slide 38: **deep copy (النسخة العميقة)**
+lecture-11--notes.md:530
+  OLD الشريحة 39: التحكّم في النسخ — نتيجة النسخة العميقة
+  NEW Slide 39: **control copying: the deep copy result (نتيجة النسخة العميقة)**
+lecture-11--notes.md:611
+  OLD الشريحة 48: قوائم من قوائم من قوائم… (Lists of Lists of Lists of…)
+  NEW Slide 48: **lists of lists of lists of… (قوائم من قوائم…)**
+lecture-11--notes.md:617
+  OLD الشريحة 49: قوائم من قوائم من قوائم… (Lists of Lists of Lists of…)
+  NEW Slide 49: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+lecture-11--notes.md:623
+  OLD الشريحة 50: قوائم من قوائم من قوائم… (Lists of Lists of Lists of…)
+  NEW Slide 50: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+lecture-11--notes.md:629
+  OLD الشريحة 51: قوائم من قوائم من قوائم… (Lists of Lists of Lists of…)
+  NEW Slide 51: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+lecture-11--notes.md:635
+  OLD الشريحة 52: قوائم من قوائم من قوائم… (Lists of Lists of Lists of…)
+  NEW Slide 52: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+lecture-11--notes.md:641
+  OLD الشريحة 53: قوائم من قوائم من قوائم… (Lists of Lists of Lists of…)
+  NEW Slide 53: **lists of lists of lists of…, continued (قوائم من قوائم…، تابع)**
+lecture-11--notes.md:647
+  OLD الشريحة 54: MITOpenCourseWare
+  NEW Slide 54: **MIT OpenCourseWare (بيانات النشر)**
+lecture-11--transcript.md:9
+  OLD النص الكامل للمحاضرة 11: الأسماء البديلة والاستنساخ
+  NEW النص الكامل للمحاضرة 11: الأسماء المستعارة والاستنساخ
+lecture-12--notes.md:9
+  OLD المحاضرة 12: قوائم الفهم (List Comprehensions)، والدوال ككائنات (Functions as Objects)، والاختبار (Testing)، وتصحيح الأخطاء (Debugging)
+  NEW List comprehensions, functions as objects, testing, debugging (قوائم الفهم والدوال ككائنات والاختبار وتصحيح الأخطاء)
+lecture-12--notes.md:34
+  OLD الشريحة 2: عنوان القسم — قوائم الفهم (LIST COMPREHENSIONS)
+  NEW Slide 2: **section title: list comprehensions (قوائم الفهم)**
+lecture-12--notes.md:58
+  OLD الشريحة 4: قوائم الفهم — forma مختصرة بلا شرط
+  NEW Slide 4: **list comprehensions: the short form with no condition (صيغة مختصرة بلا شرط)**
+lecture-12--notes.md:76
+  OLD الشريحة 5: قوائم الفهم — إضافة الاختبار
+  NEW Slide 5: **list comprehensions: adding the test (إضافة الاختبار)**
+lecture-12--notes.md:89
+  OLD الشريحة 6: قوائم الفهم — صيغة الاختبار داخل الأقواس
+  NEW Slide 6: **list comprehensions: the test inside the brackets (صيغة الاختبار داخل الأقواس)**
+lecture-12--notes.md:97
+  OLD الشريحة 7: قوائم الفهم — تذكير الصيغة
+  NEW Slide 7: **list comprehensions: the form again (تذكير الصيغة)**
+lecture-12--notes.md:104
+  OLD الشريحة 8: قوائم الفهم — المعنى المكافئ كدالة
+  NEW Slide 8: **list comprehensions: the equivalent as a function (المعنى المكافئ كدالة)**
+lecture-12--notes.md:142
+  OLD الشريحة 10: عنوان القسم — الدوال: المعاملات الافتراضية (FUNCTIONS: DEFAULT PARAMETERS)
+  NEW Slide 10: **section title: functions, default parameters (الدوال: المعاملات الافتراضية)**
+lecture-12--notes.md:145
+  OLD الشريحة 11: الجذر التربيعي بالبحث بالتنصيف (SQUARE ROOT with BISECTION)
+  NEW Slide 11: **square root with bisection (الجذر التربيعي بالتنصيف)**
+lecture-12--notes.md:255
+  OLD الشريحة 17: عنوان القسم — الدوال التي تُعيد دوالًا (FUNCTIONS RETURNING FUNCTIONS)
+  NEW Slide 17: **section title: functions returning functions (الدوال التي تُعيد دوالًا)**
+lecture-12--notes.md:293
+  OLD الشريحة 20: تفاصيل النطاق للطريقة الأولى (SCOPE DETAILS FOR WAY 1)
+  NEW Slide 20: **scope details for way 1 (تفاصيل النطاق للطريقة 1)**
+lecture-12--notes.md:304
+  OLD الشريحة 21: تفاصيل النطاق للطريقة الأولى — النطاق العام
+  NEW Slide 21: **scope details for way 1: the global scope (النطاق العام)**
+lecture-12--notes.md:310
+  OLD الشريحة 22: تفاصيل النطاق للطريقة الأولى — نطاق make_prod
+  NEW Slide 22: **scope details for way 1: `make_prod` scope (نطاق `make_prod`)**
+lecture-12--notes.md:314
+  OLD الشريحة 23: تفاصيل النطاق للطريقة الأولى — g مرتبطة داخل نطاق make_prod
+  NEW Slide 23: **scope details for way 1: `g` bound inside `make_prod` scope (`g` مرتبطة داخل نطاق `make_prod`)**
+lecture-12--notes.md:322
+  OLD الشريحة 24: تفاصيل النطاق للطريقة الأولى — استدعاء make_prod(2) يُعيد دالة مجهولة
+  NEW Slide 24: **scope details for way 1: calling `make_prod(2)` (استدعاء `make_prod(2)`)**
+lecture-12--notes.md:326
+  OLD الشريحة 25: تفاصيل النطاق للطريقة الأولى — المؤشّر إلى شيفرة g
+  NEW Slide 25: **scope details for way 1: the pointer to `g`'s code (المؤشّر إلى شيفرة `g`)**
+lecture-12--notes.md:330
+  OLD الشريحة 26: تفاصيل النطاق للطريقة الأولى — نطاق g
+  NEW Slide 26: **scope details for way 1: `g` scope (نطاق `g`)**
+lecture-12--notes.md:337
+  OLD الشريحة 27: تفاصيل النطاق للطريقة الثانية (SCOPE DETAILS FOR WAY 2)
+  NEW Slide 27: **scope details for way 2 (تفاصيل النطاق للطريقة 2)**
+lecture-12--notes.md:353
+  OLD الشريحة 28: تفاصيل النطاق للطريقة الثانية — بعد `doubler = make_prod(2)`
+  NEW Slide 28: **scope details for way 2: after `doubler = make_prod(2)` (بعد `doubler = make_prod(2)`)**
+lecture-12--notes.md:360
+  OLD الشريحة 29: تفاصيل النطاق للطريقة الثانية — النطاق العام كاملًا
+  NEW Slide 29: **scope details for way 2: the full global scope (النطاق العام كاملًا)**
+lecture-12--notes.md:370
+  OLD الشريحة 30: تفاصيل النطاق للطريقة الثانية — نطاق doubler
+  NEW Slide 30: **scope details for way 2: `doubler` scope (نطاق `doubler`)**
+lecture-12--notes.md:376
+  OLD الشريحة 31: لماذا نُعيد الدوال أصلًا؟ (WHY BOTHER RETURNING FUNCTIONS?)
+  NEW Slide 31: **why bother returning functions? (لماذا نُعيد دوالًا؟)**
+lecture-12--notes.md:385
+  OLD الشريحة 32: عنوان القسم — الاختبار وتصحيح الأخطاء (TESTING and DEBUGGING)
+  NEW Slide 32: **section title: testing and debugging (الاختبار وتصحيح الأخطاء)**
+lecture-12--notes.md:388
+  OLD الشريحة 33: ثلاثة أعمدة: البرمجة الدفاعية، الاختبار/التحقّق، تصحيح الأخطاء
+  NEW Slide 33: **three pillars: defensive programming (ثلاثة أعمدة: البرمجة الدفاعية)**
+lecture-12--notes.md:405
+  OLD الشريحة 34: هيّئ نفسك لتسهيل الاختبار وتصحيح الأخطاء (SET YOURSELF UP FOR EASY TESTING AND DEBUGGING)
+  NEW Slide 34: **set yourself up for easy testing and debugging (هيّئ نفسك لاختبار وتصحيح سهلين)**
+lecture-12--notes.md:465
+  OLD الشريحة 39: الاختبار الصندوق الأسود — جدول الحالات
+  NEW Slide 39: **black box testing: the case table (جدول الحالات)**
+lecture-12--notes.md:492
+  OLD الشريحة 41: الاختبار الصندوق الزجاجي — اختبار كامل المسارات قد يفوّت خطأً
+  NEW Slide 41: **glass box testing: testing every path may fail (اختبار كامل المسارات قد يفشل)**
+lecture-12--notes.md:595
+  OLD الشريحة 47: MIT OpenCourseWare
+  NEW Slide 47: **MIT OpenCourseWare (بيانات النشر)**
+lecture-13--exercises.md:17
+  OLD الصفحة 1 — السؤال 1 من 1
+  NEW **Page 1: question 1 of 1 (الصفحة 1)**
+lecture-13--exercises.md:58
+  OLD الصفحة 2 — هذا هو الحل الذي كتبناه
+  NEW **Page 2: this is the solution we wrote (الصفحة 2)**
+lecture-13--exercises.md:79
+  OLD الصفحة 3 — بيانات النشر الأصلية
+  NEW **Page 3: the original publication data (الصفحة 3)**
+lecture-13--notes.md:32
+  OLD الشريحة 2: عنوان القسم — الاستثناءات (EXCEPTIONS)
+  NEW Slide 2: **section title: exceptions (الاستثناءات)**
+lecture-13--notes.md:243
+  OLD الشريحة 12: عنوان القسم — التأكيدات (ASSERTIONS)
+  NEW Slide 12: **section title: assertions (التأكيدات)**
+lecture-13--notes.md:410
+  OLD الشريحة 24: MIT OpenCourseWare
+  NEW Slide 24: **MIT OpenCourseWare**
+lecture-14--exercises.md:9
+  OLD المحاضرة 14: تمارين الأصابع وحلولها — المعاجم (Dictionaries)
+  NEW المحاضرة 14: تمارين الأصابع وحلولها — **Dictionaries (القواميس)**
+lecture-14--notes.md:158
+  OLD الشريحة 11: عمليات القاموس (DICTIONARY OPERATIONS) — الإضافة والتغيير والحذف
+  NEW Slide 11: **dictionary operations: add, change and delete (الإضافة والتغيير والحذف)**
+lecture-14--notes.md:182
+  OLD الشريحة 12: عمليات القاموس — الاختبار عن وجود مفتاح
+  NEW Slide 12: **dictionary operations: checking whether a key exists (الاختبار عن وجود مفتاح)**
+lecture-14--notes.md:214
+  OLD الشريحة 14: عمليات القاموس — المرور على القاموس
+  NEW Slide 14: **dictionary operations: iterating over the dictionary (المرور على القاموس)**
+lecture-14--notes.md:240
+  OLD الشريحة 15: عمليات القاموس — المرور على المُدخَلات (المفاتيح والقيم معًا)
+  NEW Slide 15: **dictionary operations: iterating over the entries (المرور على المُدخَلات، المفاتيح والقيم معًا)**
+lecture-14--notes.md:366
+  OLD الشريحة 20: دالة التجزئة — تغيير الاسم
+  NEW Slide 20: **hash function: changing the name (تغيير الاسم)**
+lecture-14--notes.md:402
+  OLD الشريحة 22: قاموس Python لدرجات الطلبة — كل مُدخَل يربط مفتاحًا بقيمة
+  NEW Slide 22: **a Python dictionary for student grades (كل مُدخَل يربط مفتاحًا بقيمة)**
+lecture-14--notes.md:417
+  OLD الشريحة 23: قاموس Python لدرجات الطلبة — قيم `grades` هي قواميس
+  NEW Slide 23: **a Python dictionary for student grades (قيم `grades` هي قواميس)**
+lecture-14--notes.md:428
+  OLD الشريحة 24: قاموس Python لدرجات الطلبة — الوصول عبر مستويات متعدّدة
+  NEW Slide 24: **a Python dictionary for student grades (الوصول عبر مستويات متعدّدة)**
+lecture-14--notes.md:512
+  OLD الشريحة 30: إيجاد الكلمات التي تكرارها أكبر من x=1
+  NEW Slide 30: **finding words with frequency greater than x=1**
+lecture-14--notes.md:521
+  OLD الشريحة 31: إيجاد الكلمات التي تكرارها أكبر من x=1
+  NEW Slide 31: **finding words with frequency greater than x=1**
+lecture-14--notes.md:529
+  OLD الشريحة 32: إيجاد الكلمات التي تكرارها أكبر من x=1
+  NEW Slide 32: **finding words with frequency greater than x=1**
+lecture-14--notes.md:551
+  OLD الشريحة 33: إيجاد الكلمات التي تكرارها أكبر من x=1
+  NEW Slide 33: **finding words with frequency greater than x=1**
+lecture-14--notes.md:567
+  OLD الشريحة 34: إيجاد الكلمات التي تكرارها أكبر من x=1
+  NEW Slide 34: **finding words with frequency greater than x=1**
+lecture-14--notes.md:583
+  OLD الشريحة 35: إيجاد الكلمات التي تكرارها أكبر من x=1
+  NEW Slide 35: **finding words with frequency greater than x=1**
+lecture-14--notes.md:607
+  OLD الشريحة 36: إيجاد الكلمات التي تكرارها أكبر من x=1
+  NEW Slide 36: **finding words with frequency greater than x=1**
+lecture-14--notes.md:662
+  OLD الشريحة 40: MIT OpenCourseWare
+  NEW Slide 40: **MIT OpenCourseWare**
+lecture-15--exercises.md:9
+  OLD التمرين القصير للمحاضرة 15 (Finger Exercises Lecture 15)
+  NEW المحاضرة 15: **finger exercises (تمرين الإصبع)**
+lecture-15--notes.md:9
+  OLD شرائح المحاضرة 15: الاستدعاء الذاتي (Recursion)
+  NEW Recursion (الاستدعاء الذاتي)
+lecture-15--notes.md:15
+  OLD الشريحة 1 — الاستدعاء الذاتي
+  NEW Slide 1: **recursion (الاستدعاء الذاتي)**
+lecture-15--notes.md:19
+  OLD الشريحة 2 — الخوارزميات التكرارية حتى الآن
+  NEW Slide 2: **iterative algorithms (الخوارزميات التكرارية)** حتى الآن
+lecture-15--notes.md:28
+  OLD الشريحة 3 — الضرب
+  NEW Slide 3: **multiplication (الضرب)**
+lecture-15--notes.md:38
+  OLD الشريحة 4 — الضرب: فكّر باستخدام التكرار
+  NEW Slide 4: **multiplication: فكّر باستخدام التكرار**
+lecture-15--notes.md:52
+  OLD الشريحة 5 — الضرب: حل تكراري آخر
+  NEW Slide 5: **multiplication: حل تكراري آخر**
+lecture-15--notes.md:70
+  OLD الشريحة 6 — الضرب: لاحظ الأنماط العودية
+  NEW Slide 6: **multiplication: لاحظ الأنماط العودية**
+lecture-15--notes.md:80
+  OLD الشريحة 7 — الضرب: ابحث عن نسخ أصغر من المسألة
+  NEW Slide 7: **multiplication: ابحث عن نسخ أصغر من المسألة**
+lecture-15--notes.md:94
+  OLD الشريحة 8 — الضرب: ابحث عن نسخ أصغر من المسألة
+  NEW Slide 8: **multiplication: ابحث عن نسخ أصغر من المسألة**
+lecture-15--notes.md:108
+  OLD الشريحة 9 — الضرب: ابحث عن نسخ أصغر من المسألة
+  NEW Slide 9: **multiplication: ابحث عن نسخ أصغر من المسألة**
+lecture-15--notes.md:122
+  OLD الشريحة 10 — الضرب: وصلنا إلى النهاية
+  NEW Slide 10: **multiplication: وصلنا إلى النهاية**
+lecture-15--notes.md:136
+  OLD الشريحة 11 — الضرب: أعد بناء النتيجة صعودًا
+  NEW Slide 11: **multiplication: أعد بناء النتيجة صعودًا**
+lecture-15--notes.md:150
+  OLD الشريحة 12 — الضرب: أعد بناء النتيجة صعودًا
+  NEW Slide 12: **multiplication: أعد بناء النتيجة صعودًا**
+lecture-15--notes.md:164
+  OLD الشريحة 13 — الضرب: أعد بناء النتيجة صعودًا
+  NEW Slide 13: **multiplication: أعد بناء النتيجة صعودًا**
+lecture-15--notes.md:178
+  OLD الشريحة 14 — الضرب: الخطوة العودية والحالة الأساسية
+  NEW Slide 14: **multiplication: **recursive step (الخطوة العودية)** و**base case (الحالة الأساسية)****
+lecture-15--notes.md:190
+  OLD الشريحة 15 — الضرب: الخطوة العودية والحالة الأساسية
+  NEW Slide 15: **multiplication: الخطوة العودية والحالة الأساسية**
+lecture-15--notes.md:205
+  OLD الشريحة 16 — الضرب: الكود العودي
+  NEW Slide 16: **multiplication: **recursive code (الكود العودي)****
+lecture-15--notes.md:220
+  OLD الشريحة 17 — مثال واقعي: استدعاء دالة واحد فقط
+  NEW Slide 17: **a real-world example (مثال واقعي)**: استدعاء دالة واحد فقط
+lecture-15--notes.md:233
+  OLD الشريحة 18 — مثال واقعي: استدعاءات دوال كثيرة
+  NEW Slide 18: **a real-world example: استدعاءات دوال كثيرة**
+lecture-15--notes.md:254
+  OLD الشريحة 19 — الفكرة الكبرى
+  NEW Slide 19: **big idea (الفكرة الكبرى)**
+lecture-15--notes.md:258
+  OLD الشريحة 20 — ما الاستدعاء الذاتي؟
+  NEW Slide 20: **what is recursion? (ما الاستدعاء الذاتي؟)**
+lecture-15--notes.md:267
+  OLD الشريحة 21 — جرّب بنفسك!
+  NEW Slide 21: **you try it (جرّب بنفسك!)**
+lecture-15--notes.md:281
+  OLD الشريحة 22 — المضروب (Factorial)
+  NEW Slide 22: **factorial (المضروب)**
+lecture-15--notes.md:301
+  OLD الشريحة 23 — مثال نطاق الدالة العودية (Scope)
+  NEW Slide 23: **scope example for the recursive function (مثال نطاق الدالة العودية)**
+lecture-15--notes.md:315
+  OLD الشريحة 24 — الفكرة الكبرى
+  NEW Slide 24: **big idea**
+lecture-15--notes.md:321
+  OLD الشريحة 25 — بعض الملاحظات
+  NEW Slide 25: **some observations (بعض الملاحظات)**
+lecture-15--notes.md:330
+  OLD الشريحة 26 — التكرار مقابل الاستدعاء الذاتي
+  NEW Slide 26: **iteration vs. recursion (التكرار مقابل الاستدعاء الذاتي)**
+lecture-15--notes.md:357
+  OLD الشريحة 27 — متى تستخدم الاستدعاء الذاتي؟
+  NEW Slide 27: **when to use recursion? (متى تستخدم الاستدعاء الذاتي؟)**
+lecture-15--notes.md:372
+  OLD الشريحة 28 — خلاصة الشريحة الأصلية
+  NEW Slide 28: **summary of the original slide (خلاصة الشريحة الأصلية)**
+lecture-15--notes.md:386
+  OLD الشريحة 29 — إشعار المصدر
+  NEW Slide 29: **source notice (إشعار المصدر)**
+lecture-15--transcript.md:9
+  OLD النص الكامل للمحاضرة 15: العودية
+  NEW النص الكامل للمحاضرة 15: الاستدعاء الذاتي
+lecture-16--notes.md:75
+  OLD الشريحة 5: رؤية عالية المستوى (HIGH-LEVEL VIEW) لفيبوناتشي مع الاستدعاء الذاتي — رابط PYTHON TUTOR
+  NEW Slide 5: **high-level view (رؤية عالية المستوى)** لفيبوناتشي مع الاستدعاء الذاتي — python tutor
+lecture-16--notes.md:125
+  OLD الشريحة 7: فيبوناتشي مع الحفظ المؤقّت (MEMOIZATION) — رابط PYTHON TUTOR
+  NEW Slide 7: **fibonacci with memoization (الحفظ المؤقّت)** — python tutor
+lecture-16--notes.md:185
+  OLD الشريحة 11: مثال أكثر عملية: رابط PYTHON TUTOR
+  NEW Slide 11: **a more practical example: python tutor**
+lecture-16--notes.md:306
+  OLD الشريحة 16: تمثيل القوائم على أنها عودية — القيمة الأولى
+  NEW Slide 16: **visualizing lists as recursive** — القيمة الأولى
+lecture-16--notes.md:312
+  OLD الشريحة 17: تمثيل القوائم على أنها عودية — المسألة نفسها بشكل أصغر
+  NEW Slide 17: **visualizing lists as recursive** — المسألة نفسها بشكل أصغر
+lecture-16--notes.md:318
+  OLD الشريحة 18: تمثيل القوائم على أنها عودية — القيمة الأولى
+  NEW Slide 18: **visualizing lists as recursive** — القيمة الأولى
+lecture-16--notes.md:324
+  OLD الشريحة 19: تمثيل القوائم على أنها عودية — المسألة نفسها مرة أخرى
+  NEW Slide 19: **visualizing lists as recursive** — المسألة نفسها مرة أخرى
+lecture-16--notes.md:330
+  OLD الشريحة 20: تمثيل القوائم على أنها عودية — القيمة الأولى
+  NEW Slide 20: **visualizing lists as recursive** — القيمة الأولى
+lecture-16--notes.md:336
+  OLD الشريحة 21: تمثيل القوائم على أنها عودية — أيضًا
+  NEW Slide 21: **visualizing lists as recursive** — أيضًا
+lecture-16--notes.md:342
+  OLD الشريحة 22: تمثيل القوائم على أنها عودية — أيضًا
+  NEW Slide 22: **visualizing lists as recursive** — أيضًا
+lecture-16--notes.md:348
+  OLD الشريحة 23: تمثيل القوائم على أنها عودية — حالة الأساس
+  NEW Slide 23: **visualizing lists as recursive** — حالة الأساس
+lecture-16--notes.md:354
+  OLD الشريحة 24: تمثيل القوائم على أنها عودية — إرجاع المجموع
+  NEW Slide 24: **visualizing lists as recursive** — إرجاع المجموع
+lecture-16--notes.md:358
+  OLD الشريحة 25: تمثيل القوائم على أنها عودية — إرجاع المجموع
+  NEW Slide 25: **visualizing lists as recursive** — إرجاع المجموع
+lecture-16--notes.md:362
+  OLD الشريحة 26: تمثيل القوائم على أنها عودية — إرجاع المجموع
+  NEW Slide 26: **visualizing lists as recursive** — إرجاع المجموع
+lecture-16--notes.md:366
+  OLD الشريحة 27: تمثيل القوائم على أنها عودية — إرجاع المجموع
+  NEW Slide 27: **visualizing lists as recursive** — إرجاع المجموع
+lecture-16--notes.md:370
+  OLD الشريحة 28: تمثيل القوائم على أنها عودية — إرجاع المجموع
+  NEW Slide 28: **visualizing lists as recursive** — إرجاع المجموع
+lecture-16--notes.md:374
+  OLD الشريحة 29: تمثيل القوائم على أنها عودية — إرجاع المجموع
+  NEW Slide 29: **visualizing lists as recursive** — إرجاع المجموع
+lecture-16--notes.md:393
+  OLD الشريحة 31: مجموع عناصر القائمة: حالة الأساس (خيار واحد)
+  NEW Slide 31: **sum of list elements: حالة الأساس (خيار واحد)**
+lecture-16--notes.md:413
+  OLD الشريحة 32: مجموع عناصر القائمة: حالة الأساس (خيار آخر)
+  NEW Slide 32: **sum of list elements: حالة الأساس (خيار آخر)**
+lecture-16--notes.md:435
+  OLD الشريحة 33: مجموع عناصر القائمة: الخطوة العودية
+  NEW Slide 33: **sum of list elements: الخطوة العودية**
+lecture-16--notes.md:462
+  OLD الشريحة 34: مجموع عناصر القائمة: الخطوة العودية ستنتهي في النهاية
+  NEW Slide 34: **sum of list elements: الخطوة العودية ستنتهي في النهاية**
+lecture-16--notes.md:482
+  OLD الشريحة 35: مجموع عناصر القائمة: الخلاصات — رابط PYTHON TUTOR
+  NEW Slide 35: **sum of list elements: الخلاصات** — python tutor
+lecture-16--notes.md:525
+  OLD الشريحة 38: مثال آخر: هل العنصر موجود في القائمة؟ (انتبه لهذه النسخة)
+  NEW Slide 38: **another example: is the element in the list? (انتبه لهذه النسخة)**
+lecture-16--notes.md:545
+  OLD الشريحة 39: مثال آخر: هل العنصر موجود في القائمة؟ (جرّبها) — PYTHON TUTOR
+  NEW Slide 39: **another example: is the element in the list? (جرّبها)** — python tutor
+lecture-16--notes.md:562
+  OLD الشريحة 40: مثال آخر: هل العنصر موجود في القائمة؟ (أصلح النسخة)
+  NEW Slide 40: **another example: is the element in the list? (أصلح النسخة)**
+lecture-16--notes.md:569
+  OLD الشريحة 41: مثال آخر: هل العنصر موجود في القائمة؟ (أصلح النسخة)
+  NEW Slide 41: **another example: is the element in the list? (أصلح النسخة)**
+lecture-16--notes.md:586
+  OLD الشريحة 42: مثال آخر: هل العنصر موجود في القائمة؟ (اختبر النسخة) — PYTHON TUTOR
+  NEW Slide 42: **another example: is the element in the list? (اختبر النسخة)** — python tutor
+lecture-16--notes.md:607
+  OLD الشريحة 43: مثال آخر: هل العنصر موجود في القائمة؟ (حسِّن النسخة)
+  NEW Slide 43: **another example: is the element in the list? (حسِّن النسخة)**
+lecture-16--notes.md:634
+  OLD الشريحة 46: تسطيح قائمة تحتوي قوائم من أعداد صحيحة
+  NEW Slide 46: **flattening a list containing قوائم من أعداد صحيحة**
+lecture-16--notes.md:651
+  OLD الشريحة 47: تسطيح قائمة تحتوي قوائم من أعداد صحيحة
+  NEW Slide 47: **flattening a list containing قوائم من أعداد صحيحة**
+lecture-16--notes.md:668
+  OLD الشريحة 48: تسطيح قائمة تحتوي قوائم من أعداد صحيحة
+  NEW Slide 48: **flattening a list containing قوائم من أعداد صحيحة**
+lecture-16--notes.md:682
+  OLD الشريحة 49: تسطيح قائمة تحتوي قوائم من أعداد صحيحة — رابط PYTHON TUTOR
+  NEW Slide 49: **flattening a list containing قوائم من أعداد صحيحة** — python tutor
+lecture-16--notes.md:751
+  OLD الشريحة 53: حدس متى نستخدم الاستدعاء الذاتي (مثال آخر)
+  NEW Slide 53: **intuition for when to use recursion (مثال آخر)**
+lecture-16--notes.md:782
+  OLD الشريحة 55: لنرَ كيف ننتقل من مستوى واحد إلى مستويات كثيرة (بشكل عودي)
+  NEW Slide 55: **how do we go from one level to many levels? recursion (كيف ننتقل من مستوى واحد إلى مستويات كثيرة؟)**
+lecture-16--notes.md:793
+  OLD الشريحة 56: نفس السؤال — القائمة بعد الإزالة الأولى
+  NEW Slide 56: **same question** — القائمة بعد الإزالة الأولى
+lecture-16--notes.md:802
+  OLD الشريحة 57: نفس السؤال
+  NEW Slide 57: **same question**
+lecture-16--notes.md:808
+  OLD الشريحة 58: نفس السؤال
+  NEW Slide 58: **same question**
+lecture-16--notes.md:814
+  OLD الشريحة 59: نفس السؤال
+  NEW Slide 59: **same question**
+lecture-16--notes.md:820
+  OLD الشريحة 60: نفس السؤال
+  NEW Slide 60: **same question**
+lecture-16--notes.md:826
+  OLD الشريحة 61: نفس السؤال
+  NEW Slide 61: **same question**
+lecture-16--notes.md:844
+  OLD الشريحة 63: عكس قائمة عناصر: المستوى الأعلى فقط
+  NEW Slide 63: **reversing a list: المستوى الأعلى فقط**
+lecture-16--notes.md:858
+  OLD الشريحة 64: عكس قائمة عناصر: المستوى الأعلى فقط
+  NEW Slide 64: **reversing a list: المستوى الأعلى فقط**
+lecture-16--notes.md:874
+  OLD الشريحة 65: عكس قائمة عناصر: المستوى الأعلى فقط
+  NEW Slide 65: **reversing a list: المستوى الأعلى فقط**
+lecture-16--notes.md:889
+  OLD الشريحة 66: عكس قائمة عناصر: المستوى الأعلى فقط — رابط PYTHON TUTOR
+  NEW Slide 66: **reversing a list: المستوى الأعلى فقط** — python tutor
+lecture-16--notes.md:922
+  OLD الشريحة 68: كل العناصر تُعكس
+  NEW Slide 68: **all elements get reversed**
+lecture-16--notes.md:932
+  OLD الشريحة 69: كل العناصر تُعكس
+  NEW Slide 69: **all elements get reversed**
+lecture-16--notes.md:942
+  OLD الشريحة 70: كل العناصر تُعكس
+  NEW Slide 70: **all elements get reversed**
+lecture-16--notes.md:952
+  OLD الشريحة 71: كل العناصر تُعكس
+  NEW Slide 71: **all elements get reversed**
+lecture-16--notes.md:962
+  OLD الشريحة 72: كل العناصر تُعكس
+  NEW Slide 72: **all elements get reversed**
+lecture-16--notes.md:972
+  OLD الشريحة 73: كل العناصر تُعكس
+  NEW Slide 73: **all elements get reversed**
+lecture-16--notes.md:982
+  OLD الشريحة 74: كل العناصر تُعكس
+  NEW Slide 74: **all elements get reversed**
+lecture-16--notes.md:992
+  OLD الشريحة 75: عكس قائمة عناصر: كل العناصر تُعكس
+  NEW Slide 75: **reversing a list: كل العناصر تُعكس**
+lecture-16--notes.md:1010
+  OLD الشريحة 76: عكس قائمة عناصر: كل العناصر تُعكس
+  NEW Slide 76: **reversing a list: كل العناصر تُعكس**
+lecture-16--notes.md:1028
+  OLD الشريحة 77: عكس قائمة عناصر: كل العناصر تُعكس
+  NEW Slide 77: **reversing a list: كل العناصر تُعكس**
+lecture-16--notes.md:1044
+  OLD الشريحة 78: عكس قائمة عناصر: كل العناصر تُعكس
+  NEW Slide 78: **reversing a list: كل العناصر تُعكس**
+lecture-16--notes.md:1065
+  OLD الشريحة 79: عكس قائمة عناصر: كل العناصر تُعكس
+  NEW Slide 79: **reversing a list: كل العناصر تُعكس**
+lecture-16--notes.md:1088
+  OLD الشريحة 80: عكس قائمة عناصر: كل العناصر تُعكس
+  NEW Slide 80: **reversing a list: كل العناصر تُعكس**
+lecture-16--notes.md:1155
+  OLD الشريحة 85: MIT OpenCourseWare
+  NEW Slide 85: **MIT OpenCourseWare**
+lecture-16--transcript.md:9
+  OLD النص الكامل للمحاضرة 16: العودية على القيم غير العددية
+  NEW النص الكامل للمحاضرة 16: الاستدعاء الذاتي على القيم غير العددية
+lecture-17--notes.md:50
+  OLD الشريحة 3: البرمجة الكينونية (OBJECT ORIENTED PROGRAMMING — OOP)
+  NEW Slide 3: **object oriented programming (البرمجة كائنية التوجه)** — OOP
+lecture-17--notes.md:64
+  OLD الشريحة 5: مثال: `list` من نوع `[1,2,3,4]`
+  NEW Slide 5: **example: a `list` like `[1,2,3,4]` (مثال)**
+lecture-17--notes.md:95
+  OLD الشريحة 7: مزايا البرمجة الكينونية (ADVANTAGES OF OOP)
+  NEW Slide 7: **advantages of oop (مزايا البرمجة كائنية التوجه)**
+lecture-17--notes.md:357
+  OLD الشريحة 26: تمثيل الاستدعاء (VISUALIZING INVOCATION)
+  NEW Slide 26: **visualizing invocation**
+lecture-17--notes.md:387
+  OLD الشريحة 29: قوة البرمجة الكينونية (THE POWER OF OOP)
+  NEW Slide 29: **the power of oop (قوة البرمجة كائنية التوجه)**
+lecture-17--notes.md:395
+  OLD الشريحة 30: MIT OpenCourseWare
+  NEW Slide 30: **MIT OpenCourseWare**
+lecture-18--notes.md:295
+  OLD الشريحة 20: المعاملات الخاصة نُنفَّذها بدوال «dunder»
+  NEW Slide 20: **special operators implemented with dunder methods**
+lecture-18--notes.md:437
+  OLD الشريحة 29: تنفيذ المعاملات `+ - * /` و `float()` (IMPLEMENTING `+ - * /` `float()`)
+  NEW Slide 29: **implementing `+ - * /` and `float()` (تنفيذ المعاملات الحسابية)**
+lecture-18--notes.md:629
+  OLD الشريحة 41: MIT OpenCourseWare
+  NEW Slide 41: **MIT OpenCourseWare**
+lecture-19--notes.md:32
+  OLD الشريحة 2: لماذا نستخدم البرمجة كائنية التوجه (OOP) وأصناف الكائنات؟
+  NEW Slide 2: **why OOP and object classes? (لماذا البرمجة كائنية التوجه وأصناف الكائنات؟)**
+lecture-19--notes.md:41
+  OLD الشريحة 3: لماذا نستخدم البرمجة كائنية التوجه (OOP) وأصناف الكائنات؟ (تكرار)
+  NEW Slide 3: **why OOP and object classes? (تكرار)**
+lecture-19--notes.md:86
+  OLD الشريحة 7: دوال الجلب ودوال التعيين (تتمة)
+  NEW Slide 7: **getter and setter methods, continued (تتمة)**
+lecture-19--notes.md:211
+  OLD الشريحة 13: استخدام صنفنا الجديد (تتمة)
+  NEW Slide 13: **using our new class (تتمة)**
+lecture-19--notes.md:234
+  OLD الشريحة 14: استخدام صنفنا الجديد (تتمة)
+  NEW Slide 14: **using our new class (تتمة)**
+lecture-19--notes.md:294
+  OLD الشريحة 18: التسلسلات الهرمية
+  NEW Slide 18: **hierarchies**
+lecture-19--notes.md:311
+  OLD الشريحة 19: الوراثة: صنف الأب
+  NEW Slide 19: **inheritance: **parent class (صنف الأب)****
+lecture-19--notes.md:339
+  OLD الشريحة 21: الوراثة: الصنف الابن
+  NEW Slide 21: **inheritance: child class**
+lecture-19--notes.md:362
+  OLD الشريحة 23: الصنف الابن `Person`
+  NEW Slide 23: **child class `Person`**
+lecture-19--notes.md:393
+  OLD الشريحة 25: جرّب بنفسك!
+  NEW Slide 25: **you try it**
+lecture-19--notes.md:419
+  OLD الشريحة 26: الفكرة الكبرى (BIG IDEA)
+  NEW Slide 26: **big idea**
+lecture-19--notes.md:424
+  OLD الشريحة 27: الصنف الابن `Student`
+  NEW Slide 27: **child class `Student`**
+lecture-19--notes.md:428
+  OLD الشريحة 28: تعريف `Student`
+  NEW Slide 28: **defining `Student`**
+lecture-19--notes.md:456
+  OLD الشريحة 29: الصنف الابن `Rabbit`
+  NEW Slide 29: **child class `Rabbit`**
+lecture-19--notes.md:478
+  OLD الشريحة 31: مراجعة لـ `__init__` في `Rabbit`
+  NEW Slide 31: **reviewing `__init__` in `Rabbit` (مراجعة)**
+lecture-19--notes.md:507
+  OLD الشريحة 32: مراجعة لـ `__init__` في `Rabbit` (تتمة)
+  NEW Slide 32: **reviewing `__init__` in `Rabbit` (تتمة)**
+lecture-19--notes.md:539
+  OLD الشريحة 33: مراجعة لـ `__init__` في `Rabbit` (تتمة)
+  NEW Slide 33: **reviewing `__init__` in `Rabbit` (تتمة)**
+lecture-19--notes.md:622
+  OLD الشريحة 36: مراجعة لـ `__init__` في `Rabbit` مع `+`
+  NEW Slide 36: **reviewing `__init__` in `Rabbit` مع `+`**
+lecture-19--notes.md:682
+  OLD الشريحة 38: الفكرة الكبرى (BIG IDEA)
+  NEW Slide 38: **big idea**
+lecture-19--notes.md:687
+  OLD الشريحة 39: البرمجة الكائنية التوجه (Object Oriented Programming)
+  NEW Slide 39: **object oriented programming (البرمجة كائنية التوجه)**
+lecture-19--notes.md:698
+  OLD الشريحة 40: MIT OpenCourseWare
+  NEW Slide 40: **MIT OpenCourseWare**
+lecture-20--notes.md:32
+  OLD الشريحة 2: تنفيذ الصنف مقابل استخدام الصنف
+  NEW Slide 2: **implementing vs. using a class (تنفيذ الصنف مقابل استخدامه)**
+lecture-20--notes.md:54
+  OLD الشريحة 4: Fitness Tracker
+  NEW Slide 4: **fitness tracker (متتبّع اللياقة)**
+lecture-20--notes.md:115
+  OLD الشريحة 7: دوال الجلب ودوال التعيين (مراجعة)
+  NEW Slide 7: **getters and setters (دوال الجلب والتعيين)** — مراجعة
+lecture-20--notes.md:147
+  OLD الشريحة 8: Demo — SELF PROVIDES ACCESS TO CLASS STATE
+  NEW Slide 8: **demo: self provides access to class state (عرض حي)**
+lecture-20--notes.md:202
+  OLD الشريحة 12: Demo — CHANGING THE CLASS IMPLEMENTATION
+  NEW Slide 12: **demo: changing the class implementation (عرض حي)**
+lecture-20--notes.md:224
+  OLD الشريحة 13: ملاحظة جانبية: كائنات `datetime` ومكتبات بايثون أخرى
+  NEW Slide 13: **aside (ملاحظة جانبية)**: كائنات `datetime` ومكتبات Python أخرى
+lecture-20--notes.md:287
+  OLD الشريحة 17: التالي: تسلسلات الأصناف (Class Hierarchies)
+  NEW Slide 17: **next: class hierarchies (تسلسلات الأصناف)**
+lecture-20--notes.md:350
+  OLD الشريحة 21: الوراثة: الصنف الابن
+  NEW Slide 21: **inheritance: **child class (الصنف الابن)****
+lecture-20--notes.md:423
+  OLD الشريحة 25: Demo — الأصناف الأبناء تعيد استخدام شيفرة الصنف الأب
+  NEW Slide 25: **demo: child classes reuse parent code**
+lecture-20--notes.md:434
+  OLD الشريحة 26: أين يمكنني استخدام نسخة من صنف؟
+  NEW Slide 26: **where can I use an instance? (أين يمكنني استخدام نسخة؟)**
+lecture-20--notes.md:456
+  OLD الشريحة 27: Demo — أين يمكنني استخدام نسخة من صنف؟
+  NEW Slide 27: **demo: where can I use an instance?**
+lecture-20--notes.md:483
+  OLD الشريحة 28: جرّب بنفسك!
+  NEW Slide 28: **you try it**
+lecture-20--notes.md:556
+  OLD الشريحة 32: Demo — اختبار التساوي مع الأصناف الأبناء
+  NEW Slide 32: **demo: testing equality with child classes (اختبار التساوي)**
+lecture-20--notes.md:578
+  OLD الشريحة 33: تصميم كائني التوجه: فنّ أكثر منه علم
+  NEW Slide 33: **OOP design is more art than science (تصميم كائني التوجه)**
+lecture-20--notes.md:589
+  OLD الشريحة 34: MIT OpenCourseWare
+  NEW Slide 34: **MIT OpenCourseWare**
+lecture-21--notes.md:9
+  OLD شرائح المحاضرة 21: توقيت البرامج وعدّ العمليات
+  NEW Timing programs, counting operations (توقيت البرامج وعدّ العمليات)
+lecture-21--notes.md:91
+  OLD الشريحة 8: توقيت `c_to_f`
+  NEW Slide 8: **timing `c_to_f`**
+lecture-21--notes.md:106
+  OLD الشريحة 9: توقيت `mysum`
+  NEW Slide 9: **timing `mysum`**
+lecture-21--notes.md:126
+  OLD الشريحة 10: توقيت `square`
+  NEW Slide 10: **timing `square`**
+lecture-21--notes.md:201
+  OLD الشريحة 14: عدّ عمليات `c_to_f`
+  NEW Slide 14: **counting operations of `c_to_f`**
+lecture-21--notes.md:214
+  OLD الشريحة 15: عدّ عمليات `mysum`
+  NEW Slide 15: **counting operations of `mysum`**
+lecture-21--notes.md:229
+  OLD الشريحة 16: عدّ عمليات `square`
+  NEW Slide 16: **counting operations of `square`**
+lecture-21--notes.md:255
+  OLD الشريحة 17: عدّ العمليات مستقل عن اختلافات الحواسيب، لكن…
+  NEW Slide 17: **counting operations is machine-independent, لكن…**
+lecture-21--notes.md:284
+  OLD ملحق: ملف كود المحاضرة الرسمي كاملًا دون تغيير
+  NEW **Appendix: the official lecture code file in full, unchanged (ملحق)**
+lecture-22--notes.md:9
+  OLD المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا (Theta)
+  NEW Big Oh and Theta (O الكبير وثيتا)
+lecture-22--notes.md:89
+  OLD الشريحة 7: قياس الزمن: `compound` بعدد متغيّر من الأشهر
+  NEW Slide 7: **timing: `compound` بعدد متغيّر من الأشهر**
+lecture-22--notes.md:116
+  OLD الشريحة 8: قياس الزمن: المجموع على قائمة `L`
+  NEW Slide 8: **timing: المجموع على قائمة `L`**
+lecture-22--notes.md:147
+  OLD الشريحة 9: قياس الزمن: البحث عن عنصر في قائمة
+  NEW Slide 9: **timing: البحث عن عنصر في قائمة**
+lecture-22--notes.md:173
+  OLD الشريحة 10: قياس الزمن: البحث عن عنصر في قائمة — النتائج
+  NEW Slide 10: **timing: البحث عن عنصر في قائمة** — النتائج
+lecture-22--notes.md:186
+  OLD الشريحة 11: قياس الزمن: البحث عن عنصر في قائمة (تتمة)
+  NEW Slide 11: **timing: البحث عن عنصر في قائمة (تتمة)**
+lecture-22--notes.md:192
+  OLD الشريحة 12: قياس الزمن: البحث عن عنصر في قائمة (تتمة)
+  NEW Slide 12: **timing: البحث عن عنصر في قائمة (تتمة)**
+lecture-22--notes.md:199
+  OLD الشريحة 13: قياس الزمن: البحث عن عنصر في قائمة (تتمة)
+  NEW Slide 13: **timing: البحث عن عنصر في قائمة (تتمة)**
+lecture-22--notes.md:207
+  OLD الشريحة 14: قياس الزمن: البحث عن عنصر في قائمة (تتمة)
+  NEW Slide 14: **timing: البحث عن عنصر في قائمة (تتمة)**
+lecture-22--notes.md:216
+  OLD الشريحة 15: قياس الزمن: ماذا رأينا حتى الآن؟
+  NEW Slide 15: **timing: ماذا رأينا حتى الآن؟**
+lecture-22--notes.md:263
+  OLD الشريحة 17: قياس الزمن: دالة القطر (تتمة)
+  NEW Slide 17: **timing: دالة القطر (تتمة)**
+lecture-22--notes.md:280
+  OLD الشريحة 18: قياس الزمن: دالة القطر (تتمة)
+  NEW Slide 18: **timing: دالة القطر (تتمة)**
+lecture-22--notes.md:295
+  OLD الشريحة 19: قياس الزمن: دالة القطر (تتمة)
+  NEW Slide 19: **timing: دالة القطر (تتمة)**
+lecture-22--notes.md:310
+  OLD الشريحة 20: قياس الزمن: دالة القطر (تتمة)
+  NEW Slide 20: **timing: دالة القطر (تتمة)**
+lecture-22--notes.md:325
+  OLD الشريحة 21: قياس الزمن: دالة القطر (تتمة)
+  NEW Slide 21: **timing: دالة القطر (تتمة)**
+lecture-22--notes.md:340
+  OLD الشريحة 22: قياس الزمن: دالة القطر (تتمة)
+  NEW Slide 22: **timing: دالة القطر (تتمة)**
+lecture-22--notes.md:354
+  OLD الشريحة 23: قياس الزمن: دالة القطر (تتمة)
+  NEW Slide 23: **timing: دالة القطر (تتمة)**
+lecture-22--notes.md:372
+  OLD الشريحة 24: رسم حجم المدخل مقابل زمن التشغيل
+  NEW Slide 24: **input size vs. running time (حجم المدخل مقابل زمن التشغيل)**
+lecture-22--notes.md:431
+  OLD الشريحة 29: عدّ العمليات: `is_in`
+  NEW Slide 29: **counting operations: `is_in`**
+lecture-22--notes.md:444
+  OLD الشريحة 30: عدّ العمليات: `is_in` (تتمة)
+  NEW Slide 30: **counting operations: `is_in` (تتمة)**
+lecture-22--notes.md:477
+  OLD الشريحة 32: عدّ العمليات — النتائج
+  NEW Slide 32: **counting operations** — النتائج
+lecture-22--notes.md:506
+  OLD الشريحة 33: رسم حجم المدخل مقابل عدد العمليات
+  NEW Slide 33: **input size vs. operation count (حجم المدخل مقابل عدد العمليات)**
+lecture-22--notes.md:528
+  OLD الشريحة 35: الكفاءة من حيث المدخل: الصورة الكبيرة
+  NEW Slide 35: **efficiency in terms of input: the big picture (الصورة الكبيرة)**
+lecture-22--notes.md:569
+  OLD الشريحة 39: أيّ مدخل نستخدم لقياس الكفاءة؟
+  NEW Slide 39: **which input do we use to measure efficiency? (أيّ مدخل؟)**
+lecture-22--notes.md:577
+  OLD الشريحة 40: المدخلات المختلفة تغيّر طريقة تشغيل البرنامج
+  NEW Slide 40: **different inputs change how the program runs (المدخلات المختلفة تغيّر طريقة التشغيل)**
+lecture-22--notes.md:592
+  OLD الشريحة 41: المدخلات المختلفة تغيّر طريقة تشغيل البرنامج (تتمة)
+  NEW Slide 41: **different inputs change how the program runs (تتمة)**
+lecture-22--notes.md:608
+  OLD الشريحة 42: المدخلات المختلفة تغيّر طريقة تشغيل البرنامج (تتمة)
+  NEW Slide 42: **different inputs change how the program runs (تتمة)**
+lecture-22--notes.md:623
+  OLD الشريحة 43: النمو القارب (Asymptotic Growth)
+  NEW Slide 43: **asymptotic growth (النمو التقاربي)**
+lecture-22--notes.md:886
+  OLD الشريحة 60: MIT OpenCourseWare
+  NEW Slide 60: **MIT OpenCourseWare**
+lecture-23--notes.md:64
+  OLD الشريحة 4: من أين تأتي الدالة؟ (طريقة أسرع)
+  NEW Slide 4: **where does the function come from? a faster way (طريقة أسرع)**
+lecture-23--notes.md:99
+  OLD الشريحة 8: التعقيد الثابت: مثال ١
+  NEW Slide 8: **constant complexity: example 1 (مثال ١)**
+lecture-23--notes.md:108
+  OLD الشريحة 9: التعقيد الثابت: مثال ٢
+  NEW Slide 9: **constant complexity: example 2 (مثال ٢)**
+lecture-23--notes.md:117
+  OLD الشريحة 10: التعقيد الثابت: مثال ٣
+  NEW Slide 10: **constant complexity: example 3 (مثال ٣)**
+lecture-23--notes.md:146
+  OLD الشريحة 13: مثال تعقيد صفر (بمفاجأة)
+  NEW Slide 13: **complexity example 0, with a twist (مثال تعقيد صفر، بمفاجأة)**
+lecture-23--notes.md:165
+  OLD الشريحة 15: التعقيد الخطّي: مثال ١
+  NEW Slide 15: **linear complexity: example 1 (مثال ١)**
+lecture-23--notes.md:180
+  OLD الشريحة 16: التعقيد الخطّي: مثال ٢
+  NEW Slide 16: **linear complexity: example 2 (مثال ٢)**
+lecture-23--notes.md:202
+  OLD الشريحة 18: التعقيد الخطّي: مثال ٣
+  NEW Slide 18: **linear complexity: example 3 (مثال ٣)**
+lecture-23--notes.md:218
+  OLD الشريحة 19: التعقيد الخطّي: مثال ٤
+  NEW Slide 19: **linear complexity: example 4 (مثال ٤)**
+lecture-23--notes.md:260
+  OLD الشريحة 22: التعقيد متعدّد الحدود (غالبًا تربيعي)
+  NEW Slide 22: **polynomial complexity, usually quadratic (غالبًا تربيعي)**
+lecture-23--notes.md:265
+  OLD الشريحة 23: التعقيد التربيعي: مثال ١
+  NEW Slide 23: **quadratic complexity: example 1 (مثال ١)**
+lecture-23--notes.md:284
+  OLD الشريحة 24: التعقيد التربيعي: مثال ٢
+  NEW Slide 24: **quadratic complexity: example 2 (مثال ٢)**
+lecture-23--notes.md:306
+  OLD الشريحة 25: التعقيد التربيعي: مثال ٢ (التحليل)
+  NEW Slide 25: **quadratic complexity: example 2, the analysis (التحليل)**
+lecture-23--notes.md:315
+  OLD الشريحة 26: التعقيد التربيعي: مثال ٣
+  NEW Slide 26: **quadratic complexity: example 3 (مثال ٣)**
+lecture-23--notes.md:338
+  OLD الشريحة 27: التعقيد التربيعي: مثال ٣ (التحليل)
+  NEW Slide 27: **quadratic complexity: example 3, the analysis (التحليل)**
+lecture-23--notes.md:431
+  OLD الشريحة 34: تعقيد فيبوناتشي الذاتي (شجرة الاستدعاء)
+  NEW Slide 34: **complexity of recursive fibonacci: the call tree (شجرة الاستدعاء)**
+lecture-23--notes.md:458
+  OLD الشريحة 35: التعقيد الأُسّي: توليد المجموعات الفرعية
+  NEW Slide 35: **exponential complexity: generating subsets (توليد المجموعات الفرعية)**
+lecture-23--notes.md:489
+  OLD الشريحة 37: تمثيل الخوارزمية — ما بعد الحالة الأساسية
+  NEW Slide 37: **representing the algorithm: after the base case (ما بعد الحالة الأساسية)**
+lecture-23--notes.md:497
+  OLD الشريحة 38: تمثيل الخوارزمية — بعد أول استدعاء ذاتي مكتمل
+  NEW Slide 38: **representing the algorithm: after the first completed recursive call (بعد أول استدعاء ذاتي مكتمل)**
+lecture-23--notes.md:509
+  OLD الشريحة 39: تمثيل الخوارزمية — الجانب الأيسر مكتمل
+  NEW Slide 39: **representing the algorithm: the left side is complete (الجانب الأيسر مكتمل)**
+lecture-23--notes.md:519
+  OLD الشريحة 40: تمثيل الخوارزمية — اكتمال الشجرة
+  NEW Slide 40: **representing the algorithm: the tree is complete (اكتمال الشجرة)**
+lecture-23--notes.md:534
+  OLD الشريحة 41: تمثيل الخوارزمية — الشكل النهائي للشجرة
+  NEW Slide 41: **representing the algorithm: the final shape of the tree (الشكل النهائي للشجرة)**
+lecture-23--notes.md:548
+  OLD الشريحة 42: التعقيد الأُسّي — توليد المجموعات الفرعية
+  NEW Slide 42: **exponential complexity: generating subsets (توليد المجموعات الفرعية)**
+lecture-23--notes.md:555
+  OLD الشريحة 43: التعقيد الأُسّي — توليد المجموعات الفرعية (الحساب)
+  NEW Slide 43: **exponential complexity: generating subsets, the count (الحساب)**
+lecture-23--notes.md:615
+  OLD الشريحة 49: تعقيد صعب (الحل)
+  NEW Slide 49: **a hard complexity: the solution (الحل)**
+lecture-23--notes.md:691
+  OLD الشريحة 55: البحث الخطّي على قائمة غير مرتّبة (نسخة ثانية)
+  NEW Slide 55: **linear search on an unsorted list, a second version (نسخة ثانية)**
+lecture-23--notes.md:752
+  OLD الشريحة 60: البحث بالتنصيف — التنفيذ ١
+  NEW Slide 60: **bisection search: implementation 1 (التنفيذ ١)**
+lecture-23--notes.md:768
+  OLD الشريحة 61: تعقيد bisect_search1 (حيث `n` هو `len(L)`)
+  NEW Slide 61: **complexity of `bisect_search1` (تعقيد `bisect_search1`)**
+lecture-23--notes.md:778
+  OLD الشريحة 62: تنفيذ بديل للبحث بالتنصيف
+  NEW Slide 62: **an alternative implementation of bisection search (تنفيذ بديل)**
+lecture-23--notes.md:785
+  OLD الشريحة 63: البحث بالتنصيف — التنفيذ ٢
+  NEW Slide 63: **bisection search: implementation 2 (التنفيذ ٢)**
+lecture-23--notes.md:808
+  OLD الشريحة 64: تعقيد bisect_search2 ودالة المساعِد (حيث `n` هو `len(L)`)
+  NEW Slide 64: **complexity of `bisect_search2` and the helper (تعقيد `bisect_search2` ودالة المساعِد)**
+lecture-23--notes.md:819
+  OLD الشريحة 66: البحث في قائمة مرتّبة — حيث `n` هو `len(L)`
+  NEW Slide 66: **searching in a sorted list (البحث في قائمة مرتّبة)**
+lecture-23--notes.md:830
+  OLD الشريحة 67: التكلفة المُطفَّرة (Amortized Cost) — حيث `n` هو `len(L)`
+  NEW Slide 67: **amortized cost (التكلفة المُطفَّرة)**
+lecture-23--notes.md:856
+  OLD الشريحة 69: MIT OpenCourseWare
+  NEW Slide 69: **MIT OpenCourseWare**
+lecture-24--notes.md:30
+  OLD الشريحة 2: البحث في قائمة مرتّبة — حيث `n` هو `len(L)`
+  NEW Slide 2: **searching a sorted list (البحث في قائمة مرتّبة)**
+lecture-24--notes.md:138
+  OLD الشريحة 11: نسخة مختلفة من الترتيب بالاختيار: لا تبدّل في كل مرّة
+  NEW Slide 11: **a different version of selection sort: not swapping every time (نسخة مختلفة: لا تبدّل في كل مرّة)**
+lecture-24--notes.md:152
+  OLD الشريحة 13: الترتيب بالدمج — «اقسم وانتصر»
+  NEW Slide 13: **merge sort: divide and conquer (اقسم وانتصر)**
+lecture-24--notes.md:166
+  OLD الشريحة 14: الترتيب بالدمج — «اقسم وانتصر» بعد أول عمليات الفرز
+  NEW Slide 14: **merge sort: divide and conquer, after the first sorts (بعد أول عمليات الفرز)**
+lecture-24--notes.md:179
+  OLD الشريحة 15: الترتيب بالدمج — «اقسم وانتصر» بعد الدمج الثاني
+  NEW Slide 15: **merge sort: divide and conquer, after the second merge (بعد الدمج الثاني)**
+lecture-24--notes.md:192
+  OLD الشريحة 16: الترتيب بالدمج — «اقسم وانتصر» بعد الدمج الثالث
+  NEW Slide 16: **merge sort: divide and conquer, after the third merge (بعد الدمج الثالث)**
+lecture-24--notes.md:202
+  OLD الشريحة 17: الترتيب بالدمج — «اقسم وانتصر»: انتهى
+  NEW Slide 17: **merge sort: divide and conquer, done (انتهى)**
+lecture-24--notes.md:208
+  OLD الشريحة 18: عرض توضيحي للترتيب بالدمج
+  NEW Slide 18: **a demonstration of merge sort (عرض توضيحي)**
+lecture-24--notes.md:214
+  OLD الشريحة 19: نظرة أوسع على خطوة الدمج (مثال)
+  NEW Slide 19: **a wider look at the merge step, an example (نظرة أوسع على خطوة الدمج)**
+lecture-24--notes.md:259
+  OLD الشريحة 22: خوارزمية الترتيب بالدمج كاملة — بالاستدعاء الذاتي
+  NEW Slide 22: **the full merge sort algorithm, with recursion (كاملة بالاستدعاء الذاتي)**
+lecture-24--notes.md:275
+  OLD الشريحة 23: شجرة الاستدعاء الذاتي في الترتيب بالدمج
+  NEW Slide 23: **the recursion tree of merge sort (شجرة الاستدعاء الذاتي)**
+lecture-24--notes.md:319
+  OLD الشريحة 25: خلاصة خوارزميات الترتيب — حيث `n` هو `len(L)`
+  NEW Slide 25: **summary of sorting algorithms (خلاصة خوارزميات الترتيب)**
+lecture-24--notes.md:346
+  OLD الشريحة 27: MIT OpenCourseWare
+  NEW Slide 27: **MIT OpenCourseWare**
+lecture-25--notes.md:641
+  OLD الشريحة 78: MIT OpenCourseWare
+  NEW Slide 78: **MIT OpenCourseWare**
+lecture-26--notes.md:9
+  OLD المحاضرة 26: الوصول إلى عناصر القائمة، والتجزئة (Hashing)، والمحاكاة، والختام
+  NEW List Access, Hashing, Simulations, and Wrap-Up (الوصول إلى عناصر القائمة والتجزئة والمحاكاة والختام)
+lecture-26--notes.md:72
+  OLD الشريحة 6: الوصول إلى عنصر القائمة في زمن ثابت (قائمة غير متجانسة)
+  NEW Slide 6: **accessing a list element in constant time, a heterogeneous list (قائمة غير متجانسة)**
+lecture-26--notes.md:97
+  OLD الشريحة 8: تعقيد بعض عمليات Python (القوائم والقواميس)
+  NEW Slide 8: **complexity of some Python operations: lists and dictionaries (القوائم والقواميس)**
+lecture-26--notes.md:217
+  OLD الشريحة 16: خصائص دالة التجزئة الجيّدة
+  NEW Slide 16: **properties of a good hash function (خصائص دالة تجزئة جيّدة)**
+lecture-26--notes.md:227
+  OLD الشريحة 17: دالة التجزئة (مع اسم إضافي)
+  NEW Slide 17: **the hash function, with an extra name (مع اسم إضافي)**
+lecture-26--notes.md:266
+  OLD الشريحة 18: دالة التجزئة (تغيّر الاسم)
+  NEW Slide 18: **the hash function, changing the name (تغيّر الاسم)**
+lecture-26--notes.md:299
+  OLD الشريحة 19: تعقيد بعض عمليات Python (القواميس)
+  NEW Slide 19: **complexity of some Python operations: dictionaries (القواميس)**
+lecture-26--notes.md:461
+  OLD الشريحة 30: رسم معدلات الملء العشوائية والزمن المقابل لملء الحوض (مرتّبة)
+  NEW Slide 30: **plotting random fill rates against the time to fill, sorted (مرتّبة)**
+lecture-26--notes.md:525
+  OLD الشريحة 40: MIT OpenCourseWare
+  NEW Slide 40: **MIT OpenCourseWare**
+problem-sets--ps1.md:42
+  OLD 2) الجزء A: الادخار لشراء منزل (Saving for a House)
+  NEW 2) Part A: **Saving for a House (الادخار لشراء منزل)**
+problem-sets--ps1.md:110
+  OLD 3) الجزء B: الادخار مع زيادة راتب (Saving with a Raise)
+  NEW 3) Part B: **Saving with a Raise (الادخار مع زيادة راتب)**
+problem-sets--ps1.md:164
+  OLD 4) الجزء C: اختيار معدل فائدة (Choosing an Interest Rate)
+  NEW 4) Part C: **Choosing an Interest Rate (اختيار معدل فائدة)**
+problem-sets--ps4.md:18
+  OLD 1) الجزء A: عمليات عودية على الأشجار (Recursive Operations on Trees)
+  NEW 1) Part A: **Recursive Operations on Trees (عمليات عودية على الأشجار)**
+problem-sets--ps4.md:116
+  OLD 2) الجزء B: التشفير بالوسادات ذات الاستخدام الواحد (Encryption with One Time Pads)
+  NEW 2) Part B: **Encryption with One Time Pads (التشفير بالوسادات ذات الاستخدام الواحد)**
+problem-sets--ps4.md:260
+  OLD 3) الجزء C: استخدام أصنافك (Using Your Classes)
+  NEW 3) Part C: **Using Your Classes (استخدام أصنافك)**
+recitations--index.md:21
+  OLD الأمور الإدارية: مجموعات المسائل (Problem Sets)
+  NEW **Administrative matters: problem sets (مجموعات المسائل)**
+recitations--index.md:35
+  OLD الأمور الإدارية: التمارين القصيرة (Finger Exercises)
+  NEW **Administrative matters: finger exercises (التمارين القصيرة)**
+recitations--index.md:41
+  OLD الأمور الإدارية: مناقشات الكود (Checkoffs)
+  NEW **Administrative matters: checkoffs (مناقشات الكود)**
+recitations--index.md:49
+  OLD مقدمة إلى بايثون: بايثون (Python)
+  NEW **Introduction to Python (مقدمة إلى بايثون)**
+recitations--index.md:57
+  OLD مراجعة المحاضرة 1: مقدمة إلى بايثون ومفاهيم البرمجة الأساسية
+  NEW **Lecture 1 recap: introduction to Python and basic programming concepts (مراجعة المحاضرة 1)**
+recitations--rec10.md:34
+  OLD مراجعة المحاضرة: كتابة البرامج الكفؤة والتعقيد
+  NEW **Lecture recap: writing efficient programs and complexity (مراجعة المحاضرة)**
+recitations--rec2.md:35
+  OLD مراجعة المحاضرة 2: النصوص، والإدخال/الإخراج، والتفريع
+  NEW **Lecture 2 recap: strings, input/output and branching (مراجعة المحاضرة 2)**
+recitations--rec2.md:109
+  OLD مراجعة المحاضرة 3: الحلقات وطرق التكرار
+  NEW **Lecture 3 recap: loops and iteration (مراجعة المحاضرة 3)**
+recitations--rec3.md:32
+  OLD مراجعة المحاضرة 4: برامج بسيطة، ومقدّمة إلى الأعداد الثنائية
+  NEW **Lecture 4 recap: simple programs and an introduction to binary numbers (مراجعة المحاضرة 4)**
+recitations--rec3.md:63
+  OLD مراجعة المحاضرة 5: الأعداد العشرية، والكسر، وخوارزميات التقريب
+  NEW **Lecture 5 recap: floats, fractions and approximation algorithms (مراجعة المحاضرة 5)**
+recitations--rec3.md:86
+  OLD مراجعة المحاضرة 6: البحث بالتنصيف، ونيوتن–رافسون
+  NEW **Lecture 6 recap: bisection search and Newton-Raphson (مراجعة المحاضرة 6)**
+recitations--rec4.md:91
+  OLD المحاضرة 9: دوال لامدا، ومقدّمة إلى الصفوف والقوائم
+  NEW **Lecture 9: lambda functions and an introduction to tuples and lists (المحاضرة 9)**
+recitations--rec5.md:35
+  OLD مراجعة المحاضرتين 9 و10: القوائم، والصفوف، وقابلية التغيير
+  NEW **Recap of lectures 9 and 10: lists, tuples and mutability (مراجعة المحاضرتين 9 و10)**
+recitations--rec6.md:34
+  OLD المحاضرة 11: التشارك بالاسم والاستنساخ
+  NEW **Lecture 11: aliasing and cloning (المحاضرة 11)**

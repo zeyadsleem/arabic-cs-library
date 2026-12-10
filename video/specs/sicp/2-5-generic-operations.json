@@ -1,0 +1,210 @@
+{
+ "id": "sicp/2-5-generic-operations",
+ "book": "sicp",
+ "title": "Systems with Generic Operations (أنظمة ذات عمليات عامة)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 2.5 (القسم 2.5)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.5
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "title": "أنظمة ذات عمليات عامة",
+   "title_en": "Systems with Generic Operations",
+   "title_px": 80,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "عملية واحدة لأنواع كثيرة",
+    "الإكراه وسلّم الأنواع",
+    "الجبر الرمزي"
+   ],
+   "id": "sicp-2-5-p01",
+   "narration": "القسم الأخير من هذا الفصل يجمع كل ما سبق: نريد عملية جمع واحدة تعمل مع الأعداد العادية والكسور والأعداد المركّبة. لا نكتب جمعًا لكل نوع، بل عملية عامة تُسجّل لكل نوع تنفيذه. ثم ننتقل إلى الإكراه، والجبر الرمزي.",
+   "reveal_at": "auto",
+   "kicker": "القسم 2.5 · الفصل الثاني",
+   "kicker_en": "Section 2.5 · Chapter 2"
+  },
+  {
+   "template": "section",
+   "title": "عملية عامة",
+   "title_en": "A generic operation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "add و sub و mul و div",
+    "تنفيذ لكل نوع في الجدول",
+    "الاسم واحد والتنفيذ يتغيّر"
+   ],
+   "id": "sicp-2-5-p02",
+   "narration": "الفكرة أن نسمّي العملية باسم واحد: add. وتحت الاسم جدول يحمل تنفيذًا لكل نوع: جمع عددين عاديين، وجمع كسرين، وجمع عددين مركّبين. المتصل يكتب add ولا يبالي بالنوع، والنظام يختار التنفيذ من الوسوم.",
+   "reveal_at": "auto",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea"
+  },
+  {
+   "template": "section",
+   "title": "تسجيل الحزم",
+   "title_en": "Installing a package",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "كل نوع في حزمة",
+    "put يسجّل العملية والنوع",
+    "لا تعديل في العملية العامة"
+   ],
+   "id": "sicp-2-5-p03",
+   "narration": "كل نوع يأتي في حزمة تسجّل عملياتها عند التحميل. إضافة نوع جديد تصير تحميل حزمة أخرى، لا تعديلًا في العملية العامة. وهكذا ينمو النظام بالإضافة، كما رأينا في القسم السابق، لكن هنا على مستوى العمليات الحسابية كلها.",
+   "reveal_at": "auto",
+   "kicker": "التسجيل",
+   "kicker_en": "Registration",
+   "code": "(define (install-complex-package)\n  (put 'add '(complex complex)\n       (lambda (z1 z2) (make-from-real-imag\n                        (+ (real-part z1) (real-part z2))\n                        (+ (imag-part z1) (imag-part z2)))))\n  (put 'mul '(complex complex) ...))",
+   "code_caption": "من 2.5.1"
+  },
+  {
+   "template": "section",
+   "title": "جمع أنواع مختلفة",
+   "title_en": "Adding different types",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عدد عادي مع كسر",
+    "لا تنفيذ مسجّل للزوج",
+    "الحل: الإكراه"
+   ],
+   "id": "sicp-2-5-p04",
+   "narration": "لكن ماذا لو جمعنا عددًا عاديًا وكسرًا؟ لا يوجد تنفيذ مسجّل للزوج المختلف. هنا يظهر السؤال الحقيقي في هذا القسم: كيف نتعامل مع أنواع مختلفة في العملية نفسها دون أن نكتب كل الأزواج الممكنة؟",
+   "reveal_at": "auto",
+   "kicker": "الخلط",
+   "kicker_en": "Mixing types"
+  },
+  {
+   "template": "section",
+   "title": "الإكراه",
+   "title_en": "Coercion",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تحويل نوع إلى آخر",
+    "scheme->number وغيرها",
+    "قاعدة: ارفع إلى الأعلى"
+   ],
+   "id": "sicp-2-5-p05",
+   "narration": "الحل الأول هو الإكراه: تحويل أحد النوعين إلى الآخر. العدد العادي يصبح كسرًا بمقام واحد، ثم تصير العملية جمع كسرين. نحتاج إجراءات تحويل مسجّلة أيضًا، وقاعدة تقول أي نوع يُرفع إلى أي.",
+   "reveal_at": "auto",
+   "kicker": "الإكراه",
+   "kicker_en": "Coercion"
+  },
+  {
+   "template": "section",
+   "title": "سلّم الأنواع",
+   "title_en": "Tower of types",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عدد صحيح، كسر، حقيقي، مركّب",
+    "الرفع خطوة خطوة",
+    "الترتيب هو البيانات"
+   ],
+   "id": "sicp-2-5-p06",
+   "narration": "نرتّب الأنواع في سلّم: صحيح، ثم كسر، ثم حقيقي، ثم مركّب. وعند الخلط نرفع الأدنى إلى الأعلى خطوة خطوة، حتى يلتقيا في نوع واحد. السلّم نفسه بيانات في البرنامج، وتغييره لا يمسّ العمليات.",
+   "reveal_at": "auto",
+   "kicker": "السلّم",
+   "kicker_en": "The tower"
+  },
+  {
+   "template": "section",
+   "title": "حين لا يكفي السلّم",
+   "title_en": "When the tower is not enough",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "سلّم واحد لا يكفي دائمًا",
+    "نوعان لا أحدهما فوق الآخر",
+    "التصميم يعترف بالحد"
+   ],
+   "id": "sicp-2-5-p07",
+   "narration": "لكن السلّم ليس حلًّا كاملًا. قد يكون عندنا نوعان لا أحدهما فوق الآخر: عدد مركّب وكثير حدود، مثلًا. ولا رفع بينهما. هنا يعترف النص بأن التصميم له حدود، وأن الأنواع المتعددة تحتاج أكثر من سلسلة واحدة.",
+   "reveal_at": "auto",
+   "kicker": "الحدود",
+   "kicker_en": "The limits"
+  },
+  {
+   "template": "section",
+   "title": "الجبر الرمزي",
+   "title_en": "Symbolic algebra",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كثيرات الحدود كبيانات",
+    "الحدود والقوائم",
+    "نفس العمليات العامة"
+   ],
+   "id": "sicp-2-5-p08",
+   "narration": "المثال الختامي يعود إلى الرموز: كثيرات الحدود. كثير الحدود قائمة حدود، وكل حد معامل وأُسّ. ونكتب عليه الجمع والضرب بالقواعد نفسها: عمليات عامة، وواجهة واحدة، وتمثيل تحتها. فتجتمع الرموز والعمليات العامة في مثال واحد.",
+   "reveal_at": "auto",
+   "kicker": "الجبر",
+   "kicker_en": "Symbolic algebra"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "العمومية ثمنها التعقيد",
+   "title_en": "Generality has a price",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "اسم واحد لعمليات كثيرة",
+    "الإكراه يخفّف الأزواج",
+    "السلّم حدود لا حلّ نهائي"
+   ],
+   "id": "sicp-2-5-p09",
+   "narration": "الخلاصة: العمليات العامة تعطينا اسمًا واحدًا لكل شيء، والإكراه يخفّف عدد الحالات، والسلّم يرتّب الأنواع. لكن كل ذلك يضيف طبقات، ولكل تصميم حدّ يعترف به. وهذا آخر ما في الفصل الثاني: بيانات مجرّدة، ثم أنظمة تبني عليها.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "إلى الفصل الثالث",
+   "eyebrow_en": "On to chapter three",
+   "title": "ما بعد البيانات",
+   "title_en": "Beyond data",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الحالة والتغيير",
+    "البيانات ككائنات",
+    "البيانات المحلّية"
+   ],
+   "id": "sicp-2-5-p10",
+   "narration": "بهذا ينتهي الفصل الثاني. كل ما بنيناه حتى الآن بلا حالة: بيانات تُبنى وتُقرأ ولا تتغيّر. في الفصل الثالث ندخل الحالة والتغيير: كائنات تتغيّر مع الزمن، وبيانات محلّية، وسؤال جديد عن معنى الهوية حين يتغيّر الشيء.",
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c2-building-abstractions-with-data/2-5.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ },
+ "version": 2
+}

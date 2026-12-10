@@ -1,5 +1,5 @@
 ---
-title: الدمج
+title: "Embedding (الدمج)"
 lang: ar
 ---
 

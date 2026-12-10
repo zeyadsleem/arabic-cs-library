@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=386s"
 ---
 
-## الاستعلام
+## The query (الاستعلام)
 
 هذا هو الاستعلام الذي يُنشئ الصفّ:
 
@@ -45,7 +45,7 @@ source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=386s"
 
 `pgx` يدعم أيضًا المعاملات الموضعية (`$1`, `$2`, …)، وهي آمنة بالقدر نفسه، لكن ترتيبها يجب أن يطابق ترتيب القيم، وخطأ واحد في الترتيب يعطي نتيجةً خاطئة بلا رسالة. الأسماء أوضح وأقلّ عرضةً للخطأ، ولهذا اختارها المؤلف.
 
-## تمرير القيم
+## Passing the values (تمرير القيم)
 
 ```go
 	rows, err := r.server.DB.Pool.Query(ctx, stmt, pgx.NamedArgs{
@@ -64,7 +64,7 @@ source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=386s"
 
 هذا الفصل بين تنفيذ الاستعلام وقراءة نتيجته هو ما يسمح بالتحقّق من الخطأ بينهما، كما سنرى في الدرس التالي.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: كتابة الاستعلام وإرجاع الصفّ](https://www.youtube.com/watch?v=KVEth4MlMLM&t=386s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

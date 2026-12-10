@@ -8,11 +8,11 @@ title: "Suspense لجلب البيانات"
 
 > انظر أيضًا: [خُطّاف use](https://stevekinney.com/courses/react-performance/the-use-hook) للأنماط الخاصة بـ `use()`، وتركيب Suspense الأساسي، ومعالجة الأخطاء. وتركّز هذه الصفحة على أنماط جلب البيانات المتمركزة حول Suspense، وميكانيكا التخزين المؤقت (رمي الوعود)، والمزالق الشائعة.
 
-## تهيئة حدود `Suspense`
+## Setting up `Suspense` boundaries (تهيئة حدود `Suspense`)
 
 يفترض هذا الدليل إلمامًا بتركيب الحدود الأساسي. ولمقدّمة وأمثلة على التحسين التدريجي، انظر [خُطّاف use](https://stevekinney.com/courses/react-performance/the-use-hook).
 
-## أنماط جلب البيانات مع `Suspense`
+## Data fetching patterns (أنماط جلب البيانات مع `Suspense`)
 
 لكي يعمل مع Suspense، يحتاج جلب بياناتك إلى اتّباع نمط «التصيير أثناء الجلب». وإليك كيفية تنفيذ خُطّاف جلب بيانات متوافق مع Suspense:
 
@@ -65,15 +65,15 @@ function useUser(userId: string): User {
 >
 > في الإنتاج، استخدم مكتبات مثل [SWR](https://swr.vercel.app/) أو [TanStack Query](https://tanstack.com/query) أو [Relay](https://relay.dev/) التي تدعم Suspense مدمجًا، بدل بناء ذاكرتك المؤقتة بنفسك.
 
-## حدود الأخطاء مع `Suspense`
+## Error boundaries (حدود الأخطاء مع `Suspense`)
 
 ارجع إلى [خُطّاف use](https://stevekinney.com/courses/react-performance/the-use-hook) لأنماط حدود الأخطاء التأسيسية مع Suspense و`use()`. وتركّز هذه الصفحة على التخزين المؤقت والتدفّق والمزالق لا على معالجة الأخطاء عمومًا.
 
-## نمط من الواقع العملي: تدفّق البيانات
+## A real data flow pattern (نمط من الواقع العملي: تدفّق البيانات)
 
 انظر أمثلة التركيب التدريجي في [خُطّاف use](https://stevekinney.com/courses/react-performance/the-use-hook). ونركّز فيما يلي على بدء الطلبات مبكرًا لتجنّب الشلالات.
 
-### بدء الطلبات مبكرًا
+### Start requests early (بدء الطلبات مبكرًا)
 
 مفتاح تجربة المستخدم الجيدة مع Suspense هو بدء طلبات البيانات قبل تصيير المكوّنات التي تحتاجها:
 
@@ -108,7 +108,7 @@ function warmCache(userId: string) {
 }
 ```
 
-## متقدّم: الميزات المتزامنة
+## Advanced: concurrent features (متقدّم: الميزات المتزامنة)
 
 تعمل الميزات المتزامنة في React 18 بشكل جيد خصوصًا مع Suspense. ويتيح لك `startTransition` تعليم تحديثات بأنها غير عاجلة، فتمنعها من حجب واجهة المستخدم:
 
@@ -141,9 +141,9 @@ function SearchResults() {
 
 يبقى حقل الإدخال مستجيبًا بينما تُحمَّل نتائج البحث في الخلفية.
 
-## مزالق شائعة وحلولها
+## Common pitfalls and fixes (مزالق شائعة وحلولها)
 
-### المشكلة: إبطال الذاكرة المؤقتة
+### The cache invalidation problem (المشكلة: إبطال الذاكرة المؤقتة)
 
 بلا إدارة سليمة للذاكرة المؤقتة، قد تعرض بيانات قديمة:
 
@@ -163,7 +163,7 @@ function updateUserMutation(userId: string, updates: Partial<User>) {
 }
 ```
 
-### المشكلة: وميض حالات التحميل
+### The loading flicker problem (المشكلة: وميض حالات التحميل)
 
 إذا حُمّلت البيانات سريعًا جدًا، فقد تومض مؤشرات التحميل بشكل مزعج:
 
@@ -188,7 +188,7 @@ function SearchResults({ query }: { query: string }) {
 }
 ```
 
-### المشكلة: التعليق عند التنقّل
+### The stuck navigation problem (المشكلة: التعليق عند التنقّل)
 
 احترس من تغليف تطبيقك كله بـ Suspense — إذ قد يُعلّق الواجهة كلها أثناء التنقّل:
 
@@ -234,7 +234,7 @@ function App() {
 }
 ```
 
-## متى تستخدم `Suspense`
+## When to use `Suspense` (متى تستخدم `Suspense`)
 
 يتألق Suspense في هذه السيناريوهات:
 

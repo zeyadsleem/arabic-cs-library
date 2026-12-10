@@ -1,5 +1,5 @@
 ---
-title: تحسين تطبيقات Next.js وفق Core Web Vitals
+title: "Optimize Next.js apps for the Core Web Vitals (تحسين تطبيقات Next.js وفق Core Web Vitals)"
 lang: ar
 source: https://www.patterns.dev/react/nextjs-vitals/
 ---
@@ -11,7 +11,7 @@ source: https://www.patterns.dev/react/nextjs-vitals/
 
 لنراجع ما يفعله كل مكوّن بمزيد من التفصيل.
 
-## مكوّن Image في Next.js
+## Next.js Image Component (مكوّن Image في Next.js)
 
 مكوّن Image في Next.js، أي [next/image](https://nextjs.org/docs/basic-features/image-optimization)، هو امتداد لعنصر HTML `&#x3C;img>`؛ فهو يوفر تحسينات للأداء (performance) تساعدك على تحقيق نتائج جيدة في [Core Web Vitals](https://web.dev/vitals). هذه الدرجات مؤشرات مهمة عن مدى جودة تجربة المستخدمين لموقعك، وقد تؤثر في ترتيب نتائج بحث Google.
 
@@ -22,7 +22,7 @@ source: https://www.patterns.dev/react/nextjs-vitals/
 - [مرجع واجهة `next/image`](https://nextjs.org/docs/api-reference/next/image)
 - [وثائق تحسين محركات البحث لـ `next/image`](https://nextjs.org/learn/seo/improve/images)
 
-### التحسينات المدمجة
+### Built-in Optimizations (التحسينات المدمجة)
 
 تشمل بعض التحسينات المدمجة في مكوّن Image ما يلي:
 
@@ -66,9 +66,10 @@ alt="Picture of the author"
 &#x3C;p>Welcome to my homepage!&#x3C;/p>
 &#x3C;/>
 );
-}```
+}
+```
 
-#### الصور البعيدة
+#### Remote Images (الصور البعيدة)
 
 لاستخدام صورة بعيدة، يجب أن تكون الخاصية `src` سلسلة URL، نسبية أو مطلقة. ولأن Next.js لا يمكنه الوصول إلى الملفات البعيدة أثناء عملية البناء، فستحتاج إلى توفير خصائص العرض والارتفاع و`blurDataURL` الاختيارية يدويًا:
 
@@ -87,7 +88,8 @@ height={500}
 &#x3C;p>Welcome to my homepage!&#x3C;/p>
 &#x3C;/>
 );
-}```
+}
+```
 
 **النطاقات**
 
@@ -123,7 +125,8 @@ aspectRatio={16 / 9}
 &#x3C;p>Welcome to my homepage!&#x3C;/p>
 &#x3C;/>
 );
-}```
+}
+```
 
 في هذا المثال، تُضبط الخاصية `layout` على `fill`، مما يطلب من Next.js ملء أبعاد الحاوية الأصل. وتُضبط الخاصية `objectFit` على `cover`، مما يحجم الصورة لتغطية الحاوية كاملة مع الحفاظ على نسبة أبعادها. وتُضبط الخاصية `aspectRatio` على `16 / 9`، وهي نسبة أبعاد الصورة.
 
@@ -159,17 +162,18 @@ height={500}
 &#x3C;p>Welcome to my homepage!&#x3C;/p>
 &#x3C;/>
 );
-}```
+}
+```
 
 في هذا المثال، تُضبط الخاصية `loader` على `myLoader`، وهي دالة مُحمِّل مخصصة تولّد عناوين URL للصور المخزّنة في AWS S3. وتُضبط الخاصية `src` على `my-image.jpg`، وهو اسم ملف الصورة. وتُضبط الخاصيتان `width` و`height` على `500`، وهو حجم الصورة.
 
-### الخلاصة
+### Conclusion (الخلاصة)
 
 باختصار، مكوّن Image في Next.js أداة قوية لتحسين الصور في تطبيق Next.js. فهو يتضمن مجموعة متنوعة من تحسينات الأداء المدمجة لمساعدتك على تحقيق نتائج جيدة في Core Web Vitals، مثل تحسين الأداء والاستقرار البصري وتحميل الصفحات بسرعة ومرونة الأصول.
 
 يمكنك استخدام مكوّن Image لإضافة صور محلية أو بعيدة إلى تطبيقك، وسيحدد Next.js تلقائيًا عرض الصورة وارتفاعها لمنع Cumulative Layout Shift أثناء تحميل الصورة. ويمكنك أيضًا استخدام مُحمِّلات مخصصة.
 
-## مكوّن Script في Next.js
+## Next.js Script Component (مكوّن Script في Next.js)
 
 الوثائق الرسمية:
 
@@ -199,7 +203,8 @@ dns-prefetch. This allows critical scripts to start downloading earlier.
 &#x3C;head>
 &#x3C;link rel="preconnect" href="http://PreconnThis.com" />
 &#x3C;link rel="dns-prefetch" href="http://PrefetchThis.com" />
-&#x3C;/head>```
+&#x3C;/head>
+```
 
 حمّل موارد وتضمينات الأطراف الثالثة كسولًا بعد انتهاء تحميل المحتوى الرئيسي للصفحة أو عندما يمرر المستخدم إلى الجزء الذي توجد فيه.
 
@@ -216,7 +221,8 @@ strategy="beforeInteractive"
 // Example for afterInteractive (default):
 &#x3C;script src="https://example.com/samplescript.js" />
 // Example for lazyonload:
-&#x3C;script src="https://connect.facebook.net/en_US/sdk.js" strategy="lazyOnload" />```
+&#x3C;script src="https://connect.facebook.net/en_US/sdk.js" strategy="lazyOnload" />
+```
 
 يمكن أن تأخذ الخاصية `strategy` ثلاث قيم:
 
@@ -228,11 +234,12 @@ strategy="beforeInteractive"
 
 ```javascript
 // Example for inlining a script:
-&#x3C;script inline src="https://example.com/inlinescript.js" />```
+&#x3C;script inline src="https://example.com/inlinescript.js" />
+```
 
 إلى جانب ما سبق، يوفر مكوّن Script ميزات أخرى مثل تخزين السكربتات مؤقتًا وإزالة تكرارها وإمداد البدائل الاحتياطية لها. ويمكن لتخزين السكربتات مؤقتًا أن يحسن زمن تحميل الصفحة، ولا سيما عندما يعود المستخدمون إلى موقع. ويمكن لإزالة تكرار السكربتات أن تقلل عدد الطلبات المرسلة إلى الخادم، بما يخفف الحمل عليه. وأخيرًا، يمكن استخدام بدائل السكربتات لتحميل سكربت مختلف إذا فشل تحميل السكربت الأساسي.
 
-## مكوّن Font في Next.js
+## The Next.js Font Component (مكوّن Font في Next.js)
 
 يعد تحسين الخطوط البديلة بالغ الأهمية لأداء الويب وإمكانية الوصول. فحين يزور المستخدم موقعًا، ينبغي أن يرى المحتوى في أقرب وقت ممكن، حتى لو لم يُحمّل الخط المخصص الذي يستخدمه الموقع بعد. سنستكشف في هذه المقالة مكوّن Font في Next.js وكيف يساعد في تحسين الخطوط البديلة.
 
@@ -258,7 +265,8 @@ font-weight: 700;
 }
 body {
 font-family: Roboto;
-}```
+}
+```
 
 للانتقال إلى مكوّن Font في Next.js، انقل تعريف خط Roboto إلى JavaScript عن طريق استيراد دالة `Roboto` من `next/font`. وستعيد الدالة اسم `class` يمكنك الاستفادة منه في قالب المكوّن. تذكر إضافة `display: swap` إلى كائن الإعداد لتفعيل الميزة.
 
@@ -268,7 +276,8 @@ const roboto = Roboto({
 weight: "400",
 subsets: ["latin"],
 display: "swap", // Using display swap automatically enables the feature
-});```
+});
+```
 
 في المكوّن، استخدم اسم `class` المولّد:
 
@@ -283,7 +292,8 @@ return (
 &#x3C;body>{children}&#x3C;/body>
 &#x3C;/html>
 );
-}```
+}
+```
 
 لاحظ أن مكوّن Font في Next.js مصمم لدعم خطي `Arial` و`Times New Roman` فقط كخطوط بديلة. ويرجع هذا الاختيار أساسًا إلى الدعم الواسع لهذين الخطين عبر المنصات.
 
@@ -314,7 +324,8 @@ return (
 &#x3C;h1>Hello World&#x3C;/h1>
 &#x3C;/div>
 );
-}```
+}
+```
 
 ```javascript
 // In your CSS
@@ -322,7 +333,8 @@ return (
 font-family: "MyCustomFont";
 font-weight: normal;
 src: url("/fonts/MyCustomFont.woff2") format("woff2");
-}```
+}
+```
 
 مع مكوّن `@next/font`، يمكنك أيضًا تحسين تحميل الخطوط بتحميل الخطوط المطلوبة في الصفحة فقط. ولأجل ذلك، يمكنك استخدام Font Observer API للكشف عند الحاجة إلى خط في الصفحة وتحميله بصورة ديناميكية.
 
@@ -345,7 +357,8 @@ return (
 )}
 &#x3C;/div>
 );
-}```
+}
+```
 
 في هذا المثال، يُستخدم خطاف `useFontObserver` للكشف عن الوقت الذي يحتاج فيه خط `Inter` بوزن 400 ومجموعة فرعية لاتينية إلى الاستخدام في الصفحة. ويعيد الخطاف قيمة منطقية تبين ما إذا كان الخط جاهزًا للاستخدام، واسم `class` للخط يمكن تطبيقه على المكوّن.
 
@@ -353,6 +366,6 @@ return (
 
 باختصار، يوفر مكوّن `@next/font` طريقة سهلة لتحسين الخطوط البديلة في تطبيق Next.js. وباستخدام هذا المكوّن، يمكنك تحسين الأداء وتجربة المستخدم في تطبيق الويب من خلال تحميل الخطوط الضرورية فقط وتقليل Cumulative Layout Shift الناتج عن تحميل الخطوط.
 
-## الخلاصة
+## Wrapping up (الخلاصة)
 
 يمكن لـ `next/image` و`next/script` و`next/font` أن يكون لها تأثير كبير في تحسين Core Web Vitals. فإذا كنت تبني تطبيق Next.js وتريد ضمان تجربة ممتازة للمستخدم، ففكر في الاستفادة منها.

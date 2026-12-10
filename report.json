@@ -1,0 +1,17 @@
+{
+  "courses": [
+    {
+      "course": "mit-6100l",
+      "pages": 120,
+      "headings": 2154,
+      "violations": 1385,
+      "noLatin": 160,
+      "h1": 41,
+      "deeper": 119,
+      "lostMarker": 0,
+      "clippedArabic": 1225,
+      "warnings": 0
+    }
+  ],
+  "total": 1385
+}

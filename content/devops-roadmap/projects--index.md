@@ -1,7 +1,7 @@
 ---
-title: "مشاريع عملية"
+title: "Hands-On Projects (مشاريع عملية)"
 lang: ar
 source: https://devopsroadmap.io/projects/
 ---
 
-# مشاريع عملية
+# Hands-On Projects (مشاريع عملية)

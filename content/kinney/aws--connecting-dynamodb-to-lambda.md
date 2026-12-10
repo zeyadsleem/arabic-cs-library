@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/aws/connecting-dynamodb-to-lambda"
 
 هذه هي اللحظة التي تنتقل فيها الدورة من «أستطيع نشر ملفات ثابتة» إلى «لدي واجهة خلفية عاملة».
 
-## حلقة الطلب الكاملة
+## The Full Request Loop (حلقة الطلب الكاملة)
 
 إليك ما يحدث عندما يستدعي متصفح المستخدم واجهتك:
 
@@ -31,9 +31,9 @@ flowchart LR
     APIGateway --> Frontend
 ```
 
-القطعة الوحيدة الناقصة: دالة Lambda لديك لا تملك إذنًا للتحدث إلى DynamoDB بعد. فدور التنفيذ الذي أنشأته في [أدوار تنفيذ Lambda وأذوناتها](https://stevekinney.com/courses/aws/lambda-execution-roles-and-permissions) يملك أذونات التسجيل فقط. وتحتاج إلى إضافة سياسة DynamoDB.
+القطعة الوحيدة الناقصة: دالة Lambda لديك لا تملك إذنًا للتحدث إلى DynamoDB بعد. فدور التنفيذ **execution role (دور التنفيذ)** الذي أنشأته في [أدوار تنفيذ Lambda وأذوناتها](https://stevekinney.com/courses/aws/lambda-execution-roles-and-permissions) يملك أذونات التسجيل فقط. وتحتاج إلى إضافة **policy (سياسة)** لـ DynamoDB.
 
-## تحديث دور التنفيذ
+## Updating the Execution Role (تحديث دور التنفيذ)
 
 تحتاج دالة Lambda إلى إذن لتنفيذ عمليات DynamoDB على جدول `my-frontend-app-data`. أنشئ سياسة تمنح العمليات التي يستخدمها معالجك بالضبط — لا أكثر.
 
@@ -113,7 +113,7 @@ aws iam list-attached-role-policies \
 >
 > إذا نسيت إضافة هذه السياسة، فستُطلق دالة Lambda استثناء `AccessDeniedException` عندما تحاول استدعاء DynamoDB. وستخبرك رسالة الخطأ بالضبط أي إجراء رُفض وعلى أي مورد — استخدم ذلك لإصلاح السياسة. لا تحلّ هذا بمنح `dynamodb:*` على `*`. فذلك يمنح دالتك وصولًا إلى كل جدول DynamoDB في حسابك.
 
-## المعالج الكامل
+## The Complete Handler (المعالج الكامل)
 
 هذا معالج Lambda كامل ينفّذ واجهة API لعمليات CRUD على العناصر المخزّنة في DynamoDB. وهو المعالج الذي ستنشره خلف API Gateway الذي أعددته سابقًا في الدورة.
 
@@ -247,9 +247,9 @@ function respond(statusCode: number, body: Record<string, unknown>) {
 - **الدالة المساعدة `respond`** تقلّل الشيفرة المتكررة. فكل استجابة تحتاج `statusCode` و`Content-Type` — ووضع ذلك في دالة يعني ألا تكرّره في كل فرع. ولـ HTTP APIs (وهي ما تستخدمه هذه الدورة)، تنتمي ترويسات CORS إلى إعداد API Gateway، لا إلى استجابة Lambda — راجع [إعداد CORS في API Gateway](https://stevekinney.com/courses/aws/api-gateway-cors-configuration).
 - **معالجة الأخطاء** تلتقط أخطاء DynamoDB وتُرجع 500. وفي الإنتاج، ستسجّل الخطأ كاملًا وتُرجع رسالة منظّفة إلى العميل.
 
-## ضبط اسم الجدول كمتغيّر بيئة
+## Setting the Table Name as an Environment Variable (ضبط اسم الجدول كمتغيّر بيئة)
 
-تضمين اسم الجدول مباشرة يعمل، لكن استخدام متغيّر بيئة يجعل دالتك قابلة للنقل بين البيئات (التطوير، والتهيئة، والإنتاج). حدّث إعداد الدالة:
+تضمين اسم الجدول مباشرة يعمل، لكن استخدام **environment variable (متغيّر بيئة)** يجعل دالتك قابلة للنقل بين البيئات (التطوير، والتهيئة، والإنتاج). حدّث إعداد الدالة:
 
 ```bash
 aws lambda update-function-configuration \
@@ -265,7 +265,7 @@ aws lambda update-function-configuration \
 
 نموذج Lambda Edit environment variables وهو يعرض TABLE_NAME مضبوطًا على frontend-items. لكن يمكنك الآن توجيه الشيفرة نفسها إلى جدول مختلف بتغيير متغيّر البيئة — وهذا مفيد عندما يكون لديك جدول `my-frontend-app-data-dev` للتطوير.
 
-## النشر والاختبار
+## Deploying and Testing (النشر والاختبار)
 
 ابنِ المعالج المحدّث وغلّفه وانشره:
 
@@ -319,7 +319,7 @@ aws lambda invoke \
 
 ينبغي أن تتضمن الاستجابة العنصر الذي أنشأته للتو في مصفوفة `items`.
 
-## استدعاؤها من الواجهة الأمامية
+## Calling It from the Frontend (استدعاؤها من الواجهة الأمامية)
 
 بمجرد أن تصبح واجهتك معروضة عبر API Gateway (وقد أعددته في [إنشاء HTTP API](https://stevekinney.com/courses/aws/creating-an-http-api) وأعددت CORS له في [إعداد CORS في API Gateway](https://stevekinney.com/courses/aws/api-gateway-cors-configuration))، تبدو شيفرة واجهتك الأمامية هكذا:
 
@@ -348,7 +348,7 @@ async function getItems(userId: string) {
 >
 > إذا كنت تحصل على أخطاء CORS عند استدعاء واجهتك من الواجهة الأمامية، فالإصلاح يقع على HTTP API في API Gateway، لا في استجابة Lambda. راجع [إعداد CORS في API Gateway](https://stevekinney.com/courses/aws/api-gateway-cors-configuration) للإعداد الدقيق — دع API Gateway يتولى CORS كي لا تكرّر الترويسات في كل فرع من فروع Lambda.
 
-## ما الذي بنيته
+## What You Have Built (ما الذي بنيته)
 
 خُذ خطوة إلى الوراء وانظر إلى ما يعمل:
 

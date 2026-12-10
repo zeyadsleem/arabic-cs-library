@@ -1,0 +1,209 @@
+{
+ "id": "sicp/3-1-local-state",
+ "book": "sicp",
+ "title": "Local State Variables (متغيّرات الحالة المحلّية)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 3.1 (القسم 3.1)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.5
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "title": "متغيّرات الحالة المحلّية",
+   "title_en": "Local State Variables",
+   "title_px": 80,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "set! يغيّر قيمة متغيّر",
+    "كائن له حالة تتغيّر",
+    "ثمن الحرية"
+   ],
+   "id": "sicp-3-1-p01",
+   "narration": "نبدأ الفصل الثالث بسؤال جديد. كل ما كتبناه حتى الآن بلا حالة: الإجراء يعطي النتيجة نفسها للمعطيات نفسها. الآن نريد كائنًا له حالة تتغيّر مع الزمن، مثل حساب بنكي. لهذا نحتاج عملية جديدة: set!، أي عيّن.",
+   "reveal_at": "auto",
+   "kicker": "القسم 3.1 · الفصل الثالث",
+   "kicker_en": "Section 3.1 · Chapter 3"
+  },
+  {
+   "template": "section",
+   "title": "السحب من الحساب",
+   "title_en": "Withdrawing from an account",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "withdraw تأخذ مبلغًا",
+    "تعيد الرصيد الباقي",
+    "أو رسالة: رصيد غير كافٍ"
+   ],
+   "id": "sicp-3-1-p02",
+   "narration": "مثال النص: إجراء withdraw للسحب من حساب. تأخذ مبلغًا، فإن كان الرصيد يكفي أعادت ما بقي، وإلا أعادت رسالة رصيد غير كافٍ. لاحظ أن استدعاءها مرتين بالمبلغ نفسه يعطي نتيجتين مختلفتين: خمسة وسبعون ثم خمسون. هذا سلوك جديد على الإجراءات.",
+   "reveal_at": "auto",
+   "kicker": "المثال",
+   "kicker_en": "The example"
+  },
+  {
+   "template": "section",
+   "title": "set! والعنوان",
+   "title_en": "set! and the environment",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 12,
+   "items": [
+    "balance متغيّر في بيئة الإجراء",
+    "set! يكتب في ذلك العنوان",
+    "الإجراء يقرأ منه"
+   ],
+   "id": "sicp-3-1-p03",
+   "narration": "التنفيذ يقوم على متغيّر balance في بيئة الإجراء، و set! تكتب فيه، والإجراء يقرأ منه في كل استدعاء. فالمتغيّر لم يعد اسمًا لقيمة، بل صار عنوانًا نقرأ منه ونكتب فيه. وهنا يبدأ كل شيء.",
+   "reveal_at": "auto",
+   "kicker": "التنفيذ",
+   "kicker_en": "The implementation",
+   "code": "(define balance 100)\n\n(define (withdraw amount)\n  (if (>= balance amount)\n      (begin (set! balance (- balance amount))\n             balance)\n      \"Insufficient funds\"))",
+   "code_caption": "من 3.1.1"
+  },
+  {
+   "template": "section",
+   "title": "make-withdraw",
+   "title_en": "make-withdraw",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل استدعاء يصنع كائنًا مستقلًّا",
+    "لكل كائن رصيده الخاص",
+    "البيئة المحيطة تحفظ الحالة"
+   ],
+   "id": "sicp-3-1-p04",
+   "narration": "ثم نغلق الباب: make-withdraw تصنع ساحبًا، ولكل ساحب بيئته المحيطة التي تحمل رصيده. ساحبان من مصنع واحد لا يتشاركان الرصيد، لأن لكل واحد متغيّره. وهكذا صار عندنا كائن، لا مجرّد دالة: حالة محفوظة بين الاستدعاءات.",
+   "reveal_at": "auto",
+   "kicker": "الكائن",
+   "kicker_en": "The object"
+  },
+  {
+   "template": "section",
+   "title": "لماذا نريد الحالة",
+   "title_en": "Why we want state",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عدد أقل من المعطيات",
+    "تصميم أكثر وحدات",
+    "rand كمثال"
+   ],
+   "id": "sicp-3-1-p05",
+   "narration": "المكسب أن التصميم يصير أكثر وحدات. مثال النص: إجراء rand الذي يعيد عددًا عشوائيًا في كل نداء، بحالة داخلية x تتقدّم بـ rand-update. المتصل لا يمرّر الحالة ولا يعرفها، وهذا هو المكسب: الحالة تُخفى داخل الكائن وتظهر فقط في سلوكه.",
+   "reveal_at": "auto",
+   "kicker": "المكسب",
+   "kicker_en": "The benefit"
+  },
+  {
+   "template": "section",
+   "title": "الثمن: ترتيب التقييم",
+   "title_en": "The cost: order of evaluation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "نموذج الاستبدال يسقط",
+    "نتيجة تعتمد على الترتيب",
+    "لا براءة بعد الآن"
+   ],
+   "id": "sicp-3-1-p06",
+   "narration": "لكن للحرية ثمنًا. نموذج الاستبدال الذي شرحناه في الفصل الأول لم يعد يصلح لتفسير البرنامج، لأن نتيجة تعبير صارت تعتمد على ترتيب تقييمه وعلى ما جرى قبله. البرمجة بلا إسناد تسمّى البرمجة الوظيفية، وقد انتهت هذه المرحلة الآن.",
+   "reveal_at": "auto",
+   "kicker": "الثمن",
+   "kicker_en": "The cost"
+  },
+  {
+   "template": "section",
+   "title": "التساوي والتغيّر",
+   "title_en": "Sameness and change",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "متى يكون الشيء هو نفسه",
+    "مرجعان إلى كائن واحد",
+    "التغيير يفسد المقارنة"
+   ],
+   "id": "sicp-3-1-p07",
+   "narration": "وهنا يظهر سؤال الهوية. إن كان للكائن حالة تتغيّر، فمتى نقول إن هذا هو ذاك الشيء؟ مقارنة كائنين بعد تغيّر أحدهما قد تعطي نتيجة مختلفة، ليس لأن الرقم تغيّر، بل لأن الكائن واحد ويُشار إليه من مكانين. الهوية تصير مسألة مرجع لا مسألة قيمة.",
+   "reveal_at": "auto",
+   "kicker": "الهوية",
+   "kicker_en": "Identity"
+  },
+  {
+   "template": "section",
+   "title": "مزالق البرمجة الأمرية",
+   "title_en": "Pitfalls of imperative programming",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الشيفرة تتعارض مع نفسها",
+    "الترتيب يصنع الفرق",
+    "الحفظ يعيد النتيجة نفسها"
+   ],
+   "id": "sicp-3-1-p08",
+   "narration": "ثم يعدّد النص المزالق: برنامجان متساويان رياضيًا قد يعطيان نتائج مختلفة إن كان فيهما إسناد، لأن الترتيب صار جزءًا من المعنى. والحل المؤقت هو الحفظ: نحفظ النتيجة بعد أول حساب، فتصير الدالة بلا إسناد. لكن هذا حلّ موضعي، لا مبدأ عام.",
+   "reveal_at": "auto",
+   "kicker": "المخاطر",
+   "kicker_en": "The pitfalls"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "الحالة تشترط الهوية",
+   "title_en": "State demands identity",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "set! يفتح باب الكائنات",
+    "المكسب وحدات، والثمن ترتيب",
+    "من هنا تبدأ الكائنات"
+   ],
+   "id": "sicp-3-1-p09",
+   "narration": "الخلاصة: set! تفتح باب الكائنات ذات الحالة، والمكسب وحدات في التصميم، والثمن أن الترتيب صار يعني شيئًا وأن الهوية صارت سؤالًا. ومن هنا يبدأ الفصل الثالث في بناء الكائنات، ثم البيئات، ثم البرمجة الكائنية التي نعرفها.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "إلى الأمام",
+   "eyebrow_en": "What comes next",
+   "title": "البيئة كمكان",
+   "title_en": "The environment as a place",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "البيئة بنية لها موضع",
+    "الإسناد يكتب في موضع",
+    "الكائن بيئة محفوظة"
+   ],
+   "id": "sicp-3-1-p10",
+   "narration": "في القسم التالي ننظر إلى البيئة نفسها كبنية لها موضع، ونرى أن الإسناد ليس إلا كتابة في موضع من هذه البنية. حينها يصبح الكائن بيئة محفوظة، والبرمجة الكائنية نتيجة طبيعية لطريقة تنفيذ البرنامج لا مجرّد أسلوب.",
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c3-modularity-objects-and-state/3-1.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
+}

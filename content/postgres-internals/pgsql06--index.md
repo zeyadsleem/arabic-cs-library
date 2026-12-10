@@ -1,10 +1,10 @@
 ---
-title: "معالجة التفريغ (Vacuum)"
+title: "Vacuum Processing (معالجة التفريغ (Vacuum))"
 lang: ar
 source: https://www.interdb.jp/pg/pgsql06/index.html
 ---
 
-# 6.1. نظرة عامة على معالجة VACUUM
+# 6.1. Outline of VACUUM Processing (نظرة عامة على معالجة VACUUM)
 
 تنفّذ معالجة التفريغ (vacuum) المهام التالية للجداول المحدّدة أو لجميع جداول قاعدة البيانات:
 
@@ -22,7 +22,7 @@ source: https://www.interdb.jp/pg/pgsql06/index.html
 
 يصف شبه الكود (pseudocode) التالي معالجة التفريغ.
 
-#### شبه الكود: VACUUM
+#### Pseudocode: VACUUM (شبه الكود: VACUUM)
 
 ```
        // Phase 1: initializing
@@ -100,7 +100,7 @@ testdb=# SELECT datname, relid, phase FROM pg_stat_progress_vacuum;
 (1 row)
 ```
 
-## 6.1.1. الكتلة الأولى
+## 6.1.1. First Block (الكتلة الأولى)
 
 تنفّذ هذه الكتلة عملية التجميد وتزيل صفوف الفهرس التي تشير إلى الصفوف الميتة.
 
@@ -110,23 +110,23 @@ testdb=# SELECT datname, relid, phase FROM pg_stat_progress_vacuum;
 
 ![](/images/postgres-internals/pgsql06-fig-6-01.webp)
 
-#### الشكل 6.1. تفريغ الفهارس.
+#### Figure 6.1. Vacuuming Indexes. (الشكل 6.1. تفريغ الفهارس.)
 
 إذا امتلأت maintenance_work_mem قبل اكتمال المسح، ينتقل PostgreSQL إلى المهام التالية (الخطوات 4 إلى 7). ثم يعود إلى الخطوة (3) لمواصلة ما تبقّى من المسح.
 
-## 6.1.2. الكتلة الثانية
+## 6.1.2. Second Block (الكتلة الثانية)
 
 تزيل هذه الكتلة الصفوف الميتة وتحدّث كلاً من FSM وVM صفحةً بصفحة. ويوضّح الشكل 6.2 مثالاً:
 
 ![](/images/postgres-internals/pgsql06-fig-6-02.webp)
 
-#### الشكل 6.2. تفريغ الكومة.
+#### Figure 6.2. Vacuuming Heap. (الشكل 6.2. تفريغ الكومة.)
 
 افترض أن الجدول يحتوي على ثلاث صفحات. وبالتركيز على الصفحة رقم 0، توجد ثلاثة صفوف، والصف Tuple_2 ميت (الشكل 6.2(1)). ويزيل PostgreSQL الصف Tuple_2 ويعيد ترتيب الصفوف المتبقية لمعالجة التشظّي. ثم يحدّث كلاً من FSM وVM لهذه الصفحة (الشكل 6.2(2)). ويواصل PostgreSQL هذه العملية حتى الصفحة الأخيرة.
 
 لاحظ أن مؤشرات الأسطر غير الضرورية لا تُزال؛ بل يُعاد استخدامها مستقبلاً. وذلك لأنه إذا أُزيلت مؤشرات الأسطر، وجب تحديث جميع صفوف الفهرس في الفهارس المرتبطة.
 
-## 6.1.3. الكتلة الثالثة
+## 6.1.3. Third Block (الكتلة الثالثة)
 
 تنفّذ الكتلة الثالثة التنظيف بعد حذف الفهرس وتحدّث الإحصاءات وكتالوجات النظام لكل جدول هدف.
 
@@ -134,13 +134,13 @@ testdb=# SELECT datname, relid, phase FROM pg_stat_progress_vacuum;
 
 ![](/images/postgres-internals/pgsql06-fig-6-03.webp)
 
-#### الشكل 6.3. بتر الصفحات.
+#### Figure 6.3. Truncating Pages. (الشكل 6.3. بتر الصفحات.)
 
 أثناء بتر الكومة، تُزال الصفحتان 4 و3 من ملف الجدول، ما يقلّل حجمه بمقدار 16 كيلوبايت (8 كيلوبايت $\times$ صفحتان).
 
 ومع أن الصفحة 1 لا تحتوي هي الأخرى على صفوف، فإنها لا تُزال[^1].
 
-## 6.1.4. المعالجة اللاحقة
+## 6.1.4. Post-processing (المعالجة اللاحقة)
 
 عند اكتمال معالجة التفريغ، يحدّث PostgreSQL جميع الإحصاءات وكتالوجات النظام. كما يزيل الأجزاء غير الضرورية من سجل الالتزام إن أمكن (القسم 6.4).
 
@@ -150,7 +150,7 @@ testdb=# SELECT datname, relid, phase FROM pg_stat_progress_vacuum;
 
 [^1]: لإزالة مثل هذه الصفحات الداخلية، استخدم الأمر REPACK (VACUUM FULL) كما هو موضّح في القسم 6.6.
 
-# 6.2. خريطة الظهور (Visibility Map)
+# 6.2. Visibility Map (خريطة الظهور)
 
 معالجة التفريغ مكلفة. لذلك قدّم PostgreSQL خريطة الظهور (Visibility Map, VM) في الإصدار 8.4 لتقليل هذه الكلفة.
 
@@ -164,7 +164,7 @@ testdb=# SELECT datname, relid, phase FROM pg_stat_progress_vacuum;
 
 ![](/images/postgres-internals/pgsql06-fig-6-04.webp)
 
-#### الشكل 6.4. كيفية استخدام VM.
+#### Figure 6.4. How the VM is used. (الشكل 6.4. كيفية استخدام VM.)
 
 افترض أن جدولاً يتكوّن من ثلاث صفحات. فإذا كانت الصفحتان 0 و2 تحتويان على صفوف ميتة بينما لا تحتوي الصفحة 1 عليها، تسجّل VM هذه الحالة. ثم تتخطّى معالجة التفريغ الصفحة 1 بالرجوع إلى VM.
 
@@ -178,11 +178,11 @@ $ ls -la base/16384/18751*
 -rw------- 1 postgres postgres  8192 Apr 21 10:18 base/16384/18751_vm
 ```
 
-## 6.2.1. تحسين خريطة VM
+## 6.2.1. Enhancement of VM (تحسين خريطة VM)
 
 حسّن PostgreSQL خريطة VM في الإصدار 9.6 لتحسين كفاءة عملية التجميد. وتتتبّع خريطة VM المحسّنة كلاً من ظهور الصفحة وما إذا كانت جميع الصفوف في الصفحة مجمَّدة (راجع القسم 6.3.3 للتفاصيل).
 
-# 6.3. عملية التجميد
+# 6.3. Freeze Processing (عملية التجميد)
 
 لعملية التجميد، الموضّحة في القسم 5.10.2، نمطان. وللتبسيط، يُشار إلى هذين النمطين بـ**النمط الكسول (lazy mode)** و**النمط المتلهّف (eager mode)**. وينفّذ PostgreSQL العملية بأحد النمطين حسب شروط معيّنة.
 
@@ -204,7 +204,7 @@ $ ls -la base/16384/18751*
 - 6.3.2. النمط المتلهّف
 - 6.3.3. تحسين عملية التجميد في النمط المتلهّف
 
-## 6.3.1. النمط الكسول
+## 6.3.1. Lazy Mode (النمط الكسول)
 
 يحسب PostgreSQL قيمة **freezeLimit_txid** في بداية عملية التجميد ويجمّد الصفوف التي تكون قيمة t_xmin فيها أقل من هذه القيمة.
 
@@ -220,7 +220,7 @@ $$ \begin{align*} \text{freezeLimit_txid} = (\text{OldestXmin} - \text{vacuum_fr
 
 ![](/images/postgres-internals/pgsql06-fig-6-05.webp)
 
-#### الشكل 6.5. تجميد الصفوف في النمط الكسول.
+#### Figure 6.5. Freezing tuples in lazy mode. (الشكل 6.5. تجميد الصفوف في النمط الكسول.)
 
 - **الصفحة 0:** يجمّد PostgreSQL الصفوف الثلاثة كلها لأن قيم t_xmin فيها أقل من freezeLimit_txid. بالإضافة إلى ذلك، تزيل عملية التفريغ هذه الصف Tuple_1 لأنه صف ميت.
 - **الصفحة 1:** تتخطّى عملية التفريغ هذه الصفحة بالرجوع إلى خريطة الظهور (VM).
@@ -230,7 +230,7 @@ $$ \begin{align*} \text{freezeLimit_txid} = (\text{OldestXmin} - \text{vacuum_fr
 
 وكما هو موضّح في المثال أعلاه، قد لا يجمّد النمط الكسول جميع الصفوف المؤهّلة لأنه قد يتخطّى صفحات.
 
-## 6.3.2. النمط المتلهّف
+## 6.3.2. Eager Mode (النمط المتلهّف)
 
 يعوّض النمط المتلهّف قيود النمط الكسول. فهو يمسح جميع الصفحات لفحص كل صف في الجدول، ويحدّث كتالوجات النظام المعنية، ويزيل الملفات والصفحات غير الضرورية من سجل الالتزام حيثما أمكن.
 
@@ -247,7 +247,7 @@ $$ \begin{align*} \text{pg_database.datfrozenxid} < (\text{OldestXmin} - \text{v
 
 ![](/images/postgres-internals/pgsql06-fig-6-06.webp)
 
-#### الشكل 6.6. تجميد الصفوف القديمة في النمط المتلهّف. (الإصدار 9.5 وما قبله)
+#### Figure 6.6. Freezing old tuples in eager mode. (versions 9.5 or earlier) (الشكل 6.6. تجميد الصفوف القديمة في النمط المتلهّف. (الإصدار 9.5 وما قبله))
 
 افترض أن قيمة pg_database.datfrozenxid هي 1821.
 
@@ -267,7 +267,7 @@ $$ \begin{align*} 1821 < (150002000 - 150000000) \end{align*} $$
 
 في هذا المثال، يُحدَّث pg_class.relfrozenxid الخاص بـ Table_1 إلى قيمة freezeLimit_txid الحالية (100,002,000). ويدل ذلك على أن جميع الصفوف ذات t_xmin الأقل من 100,002,000 في Table_1 مجمَّدة.
 
-### 6.3.2.1. تحديث pg_database.datfrozenxid
+### 6.3.2.1. Updating pg_database.datfrozenxid (تحديث pg_database.datfrozenxid)
 
 قبل اكتمال عملية التفريغ، يحدّث PostgreSQL **pg_database.datfrozenxid** عند الحاجة، وهو يحمل أدنى قيمة pg_class.relfrozenxid في قاعدة البيانات المقابلة.
 
@@ -277,7 +277,7 @@ $$ \begin{align*} 1821 < (150002000 - 150000000) \end{align*} $$
 
 ![](/images/postgres-internals/pgsql06-fig-6-07.webp)
 
-#### الشكل 6.7. العلاقة بين pg_database.datfrozenxid وقيم pg_class.relfrozenxid.
+#### Figure 6.7. Relationship between pg_database.datfrozenxid and pg_class.relfrozenxid(s). (الشكل 6.7. العلاقة بين pg_database.datfrozenxid وقيم pg_class.relfrozenxid.)
 
 ** كيفية عرض pg_class.relfrozenxid وpg_database.datfrozenxid.
 
@@ -321,7 +321,7 @@ testdb=# SELECT datname, datfrozenxid FROM pg_database WHERE datname = 'testdb';
 
 فمثلاً، إذا نفّذ المعرّف 5000 الأمر VACUUM FULL ولم تكن هناك معاملات أخرى تعمل، تُضبط OldestXmin على 5000 وتُجمَّد معرّفات المعاملات الأقل من 5000.
 
-## 6.3.3. تحسين عملية التجميد في النمط المتلهّف
+## 6.3.3. Improving Freeze Processing in Eager Mode (تحسين عملية التجميد في النمط المتلهّف)
 
 النمط المتلهّف في الإصدار 9.5 وما قبله غير كفء لأنه يمسح جميع الصفحات دائماً. فمثلاً، في المثال الوارد في القسم 6.3.2، تمسح العملية الصفحة 0 حتى لو كانت جميع الصفوف فيها مجمَّدة بالفعل.
 
@@ -331,9 +331,9 @@ testdb=# SELECT datname, datfrozenxid FROM pg_database WHERE datname = 'testdb';
 
 ![](/images/postgres-internals/pgsql06-fig-6-08.webp)
 
-#### الشكل 6.8. تجميد الصفوف القديمة في النمط المتلهّف (الإصدار 9.6 وما بعده).
+#### Figure 6.8. Freezing old tuples in eager mode (versions 9.6 or later). (الشكل 6.8. تجميد الصفوف القديمة في النمط المتلهّف (الإصدار 9.6 وما بعده).)
 
-# 6.4. إزالة ملفات سجل الالتزام غير الضرورية
+# 6.4. Removing Unnecessary Clog Files (إزالة ملفات سجل الالتزام غير الضرورية)
 
 يخزّن سجل الالتزام، الموضّح في القسم 5.4، حالات المعاملات. ويحاول PostgreSQL إزالة ملفات سجل الالتزام غير الضرورية كلما حدّث pg_database.datfrozenxid. لاحظ أن هذه العملية تزيل أيضاً صفحات سجل الالتزام المقابلة.
 
@@ -341,7 +341,7 @@ testdb=# SELECT datname, datfrozenxid FROM pg_database WHERE datname = 'testdb';
 
 ![](/images/postgres-internals/pgsql06-fig-6-09.webp)
 
-#### الشكل 6.9. إزالة ملفات وصفحات سجل الالتزام غير الضرورية.
+#### Figure 6.9. Removing unnecessary clog files and pages. (الشكل 6.9. إزالة ملفات وصفحات سجل الالتزام غير الضرورية.)
 
 ** pg_database.datfrozenxid وملف سجل الالتزام
 
@@ -367,7 +367,7 @@ drwx------ 20 postgres postgres 4.0K Dec 29 17:13 ..
 -rw-------  1 postgres postgres  56K Dec 29 17:15 0007
 ```
 
-# 6.5. خفير التفريغ التلقائي (Autovacuum Daemon)
+# 6.5. Autovacuum Daemon (خفير التفريغ التلقائي)
 
 يؤتمت PostgreSQL معالجة التفريغ باستخدام خفير التفريغ التلقائي (autovacuum daemon). وتُبسّط هذه الأتمتة صيانة قاعدة البيانات إلى حد كبير.
 
@@ -380,11 +380,11 @@ drwx------ 20 postgres postgres 4.0K Dec 29 17:13 ..
 - 6.5.1. شروط تشغيل التفريغ التلقائي
 - 6.5.2. نصائح للصيانة
 
-## 6.5.1. شروط تشغيل التفريغ التلقائي
+## 6.5.1. Conditions for autovacuum to run (شروط تشغيل التفريغ التلقائي)
 
 يعمل التفريغ التلقائي على جدول هدف إذا تحقّق أيٌّ من الشروط التالية:
 
-### 6.5.1.1. الشرط 1
+### 6.5.1.1. Condition 1 (الشرط 1)
 
 يتجاوز معرّف المعاملة الحالي الحدّ التالي:
 
@@ -397,7 +397,7 @@ $$ \begin{align*} \text{relfrozenxid} + \text{autovacuum_freeze_max_age} \end{al
 
 وعند تحقّق هذا الشرط، ينفّذ التفريغ التلقائي عملية التجميد للجدول الهدف.
 
-### 6.5.1.2. الشرط 2
+### 6.5.1.2. Condition 2 (الشرط 2)
 
 يتجاوز عدد الصفوف الميتة الحدّ التالي:
 
@@ -412,7 +412,7 @@ $$ \begin{align*} \text{autovacuum_vacuum_threshold} + \text{autovacuum_vacuum_s
 
 $$ \begin{align*} 2100 > 50 + 0.2 \times 10000. \end{align*} $$
 
-### 6.5.1.3. الشرط 3 (الإصدار 13 وما بعده)
+### 6.5.1.3. Condition 3 (version 13 or later) (الشرط 3 (الإصدار 13 وما بعده))
 
 يتجاوز عدد الصفوف المُدرجة في الجدول الهدف الحدّ التالي:
 
@@ -429,7 +429,7 @@ $$ \begin{align*} 3010 > 1000 + 0.2 \times 10000. \end{align*} $$
 
 أُضيف هذا الشرط في الإصدار 13.
 
-### 6.5.1.4. الشرط 4
+### 6.5.1.4. Condition 4 (الشرط 4)
 
 ينفّذ التفريغ التلقائي أيضاً عملية التحليل (analyze) إذا تحقّق الشرط التالي:
 
@@ -447,7 +447,7 @@ $$ \begin{align*} 1100 > 50 + 0.1 \times 10000. \end{align*} $$ ** معلوما�
 
 تحدّد الدالة [relation_needs_vacanalyze()](https://github.com/postgres/postgres/blob/master/src/backend/postmaster/autovacuum.c) ما إذا كانت الجداول الهدف تحتاج إلى عمليات تفريغ أو تحليل.
 
-## 6.5.2. نصائح للصيانة
+## 6.5.2. Maintenance tips (نصائح للصيانة)
 
 كما ذُكر مراراً، يُعدّ انتفاخ الجداول (table bloat) تحدياً كبيراً في إدارة PostgreSQL. وتسبّب هذه المشكلة عدة عوامل، والتفريغ التلقائي أحدها.
 
@@ -473,7 +473,7 @@ postgres=# ALTER TABLE pgbench_accounts SET (autovacuum_vacuum_scale_factor = 0.
 ALTER TABLE
 ```
 
-# 6.6. استعادة المساحة المنتفخة
+# 6.6. Reclaiming Bloated Space (استعادة المساحة المنتفخة)
 
 يزيل أمر VACUUM الصفوف الميتة ويمنع التفاف معرّف المعاملة. غير أنه لا يستطيع استعادة مساحة القرص الناتجة عن **انتفاخ الجدول (table bloat)**.
 
@@ -481,7 +481,7 @@ ALTER TABLE
 
 ![](/images/postgres-internals/pgsql06-fig-6-10.webp)
 
-#### الشكل 6.10. يبقى انتفاخ الجدول بعد VACUUM.
+#### Figure 6.10. Table bloat remains after VACUUM. (الشكل 6.10. يبقى انتفاخ الجدول بعد VACUUM.)
 
 افترض أن جدولاً يتكوّن من ثلاث صفحات، وتضمّ كل صفحة ستة صفوف. وتحذف الأوامر التالية معظم الصفوف ثم تزيل الصفوف الميتة الناتجة:
 
@@ -522,7 +522,7 @@ testdb=# VACUUM tbl;
 
 ![للتبسيط، تُحذف ملفات الفهرس.](/images/postgres-internals/pgsql06-fig-6-11.webp)
 
-#### الشكل 6.11. مخطط معالجة REPACK (VACUUM FULL).
+#### Figure 6.11. Outline of REPACK (VACUUM FULL) processing. (الشكل 6.11. مخطط معالجة REPACK.)
 
 للتبسيط، تُحذف ملفات الفهرس.
 
@@ -532,7 +532,7 @@ testdb=# VACUUM tbl;
 
 فيما يلي شبه الكود الخاص بـ REPACK (VACUUM FULL):
 
-#### شبه الكود: REPACK (VACUUM FULL)
+#### Pseudocode: REPACK (VACUUM FULL) (شبه الكود: REPACK)
 
 ```
 (1)  FOR each table
@@ -582,7 +582,7 @@ testdb=# VACUUM tbl;
 - الجداول التي لا تحتوي على REPLICA IDENTITY (“DEFAULT” أو “USING INDEX”)
 - كتالوجات النظام
 
-### 6.6.2.1. التقاط التغييرات المتزامنة وتطبيقها
+### 6.6.2.1. Capturing and Applying Concurrent Changes (التقاط التغييرات المتزامنة وتطبيقها)
 
 يبدأ repack_decoding_worker في كل مرة يُنفَّذ فيها الأمر REPACK CONCURRENTLY وينتهي بمجرد انتهاء العملية.
 
@@ -609,7 +609,7 @@ Indexes:
 
 ![للتبسيط، يُحذف ملف الفهرس القديم.](/images/postgres-internals/pgsql06-fig-6-12.webp)
 
-#### الشكل 6.12. نظرة عامة على REPACK CONCURRENTLY.
+#### Figure 6.12. Overview of REPACK CONCURRENTLY. (الشكل 6.12. نظرة عامة على REPACK CONCURRENTLY.)
 
 للتبسيط، يُحذف ملف الفهرس القديم.
 
@@ -630,7 +630,7 @@ Indexes:
 
 وبتطبيق التغييرات لاحقاً، يمكن إعادة بناء الجدول مع السماح للمستخدمين بإجراء عمليات بحث وتحديث متزامنة.
 
-### 6.6.2.2. المراحل الثلاث لـ REPACK CONCURRENTLY
+### 6.6.2.2. Three Phases of REPACK CONCURRENTLY (المراحل الثلاث لـ REPACK CONCURRENTLY)
 
 يصف هذا القسم الفرعي العملية وفق التنفيذ الفعلي.
 
@@ -640,7 +640,7 @@ Indexes:
 
 ![للتبسيط، يُحذف ملف الفهرس القديم.](/images/postgres-internals/pgsql06-fig-6-13.webp)
 
-#### الشكل 6.13. المراحل الثلاث لـ REPACK CONCURRENTLY.
+#### Figure 6.13. Three phases of REPACK CONCURRENTLY. (الشكل 6.13. المراحل الثلاث لـ REPACK CONCURRENTLY.)
 
 للتبسيط، يُحذف ملف الفهرس القديم.
 

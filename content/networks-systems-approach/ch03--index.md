@@ -4,7 +4,7 @@ lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# 3: Internetworking (التشبيك البيني)
+# 3: Internetworking (الفصل 3: التشبيك البيني)
 
 **Larry Peterson and Bruce Davie**
 

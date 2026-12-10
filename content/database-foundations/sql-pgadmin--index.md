@@ -8,7 +8,7 @@ source: https://df.webontwerp.ucll.be/EN/SQL_pgadmin/
 
 في هذا الفصل، ستثبّت pgadmin وتضبط الاتصالات بخادم قاعدة البيانات. ويتضمن ذلك قدرًا لا بأس به من الإعدادات. وكثير من الأمور يمكن أن تسوء (وستسوء)، لكن لا تقلق: نحن هنا للمساعدة.
 
-## الاتصال بخادم قاعدة البيانات
+## Connecting to the database server (الاتصال بخادم قاعدة البيانات)
 
 من الممكن تثبيت برمجيات قواعد البيانات على حاسوبك المحمول. غير أنه بالنسبة للتطبيقات الأكبر، يُستخدم عادةً *خادم قاعدة بيانات* يشغّل البرمجيات. وكل من يحتاج إلى استخدام قاعدة البيانات المخزّنة على الخادم (سواء كانوا بشرًا أو برمجيات...) يتصل حينئذ بالخادم باستخدام قطعة من البرمجيات. وفي هذه الدورة سنستخدم خادم PostgreSQL. وتتواصل مع الخادم عبر *عميل*. وهناك عشرات العملاء. وفي هذه الدورة سنستخدم اثنين منهما: pgAdmin وDBSchema. وفي الدروس الأولى سيكون pgAdmin كافيًا.
 
@@ -16,7 +16,7 @@ source: https://df.webontwerp.ucll.be/EN/SQL_pgadmin/
 
 ![العلاقة بين العميل والخادم في قواعد البيانات، المصدر: https://medium.datadriveninvestor.com/artificial-intelligence-series-part-5-data-analysis-using-sql-7e61bee24b85](https://df.webontwerp.ucll.be/images/database-foundations/sql-pgadmin-0-rdbms.webp)
 
-## تثبيت pgAdmin
+## Installation pgAdmin (تثبيت pgAdmin)
 
 اتبع الخطوات في المستند ["manual.pdf"](https://df.webontwerp.ucll.be/assets/PDF/manual.pdf). ويصف هذا الدليل بالتفصيل كيفية تثبيت pgAdmin وكيفية ضبط ثلاثة اتصالات بخادم قاعدة البيانات داخل pgAdmin. ويعرض الفيديو أدناه خطوات الدليل لسنة دراسية سابقة (لذا تختلف أرقام الاتصالات)، لكن الخطوات تبقى كما هي.
 

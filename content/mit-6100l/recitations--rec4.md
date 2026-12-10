@@ -57,7 +57,7 @@ def count_letter_e(my_word):
 print(count_letter_e("hello, this is a test")
 ```
 
-### `print` مقابل `return`
+### `print` vs `return` (`print` مقابل `return`)
 
 - `print`: للمستخدم، ويعرض قيمة فحسب.
 - `return`: للحاسوب، ويتيح لك إرسال قيم من الدالة إلى أجزاء أخرى من شيفرتك. القيمة المُعادة الافتراضية في بايثون هي `None`، ولا يُنفَّذ شيء بعد عبارة `return`.
@@ -88,7 +88,7 @@ def div(a,b):
 print(calc(add, 2, 3))
 ```
 
-## **Lecture 9: lambda functions and an introduction to tuples and lists (المحاضرة 9)**
+## **Lecture 9: lambda functions and an introduction to tuples and lists** (المحاضرة 9: دوال لامدا، ومقدّمة إلى الصفوف والقوائم)
 
 ### Additional notes on functions (ملاحظات إضافية على الدوال)
 
