@@ -26,7 +26,9 @@ Arabic marks definiteness with the article. Attach it to the English word with a
 Rules that follow from Arabic grammar, and why this works:
 
 - A non-human plural takes feminine-singular agreement, so an English plural sits comfortably in an Arabic sentence: `والـ processes كائناتٌ مجرّدةٌ` · `والـ programs التي نستخدمها` · `فإنّ الـ processes الناتجة ستؤدّي`.
-- No tanwin, no case ending, no dual on a Latin word. If a sentence needs a case ending, restructure the sentence instead.
+- No tanwin, no case ending, no dual on a Latin word.
+- The clitics بـ, لـ and كـ take the tatweel: `بـ Bugbot` · `لـ Bugbot` · `كـ Bugbot`. The conjunction does not: `و` and `ف` stay bare and glued to the word, no tatweel and no space, as in `وBugbot` or `فRSpec`. When the noun already carries the article the two combine normally: `والـ processes`. The corpus settles this rather than taste: in `main` the bare `و` form outnumbers `والـ` by more than a hundred to one, and the tatweel clitics outnumber `بالـ` and `للـ` by two orders of magnitude.
+ If a sentence needs a case ending, restructure the sentence instead.
 - Don't stack: `الـ primitive procedures` is fine, `الـprimitive procedures` is not, and never two articles.
 - One or two English words after الـ is the limit. Three or more reads broken (`الـ visual regression testing`), so a longer term takes the bold bilingual form at first appearance, `**visual regression testing (الاختبار المرئي للانحدار)**`, and later mentions go back to Arabic. This is a word count, not a ban on the two-word case above.
 
