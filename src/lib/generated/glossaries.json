@@ -2298,6 +2298,12 @@
         "firstSection": "part 4 · 2 more functions"
       },
       {
+        "en": "attributes",
+        "ar": "خصائص",
+        "firstPage": "part-10--3-oo-programming-techniques",
+        "firstSection": "part 10 · 3 oo programming techniques"
+      },
+      {
         "en": "boolean",
         "ar": "منطقي",
         "firstPage": "auxiliary--frontmatter-guide",
@@ -2326,6 +2332,18 @@
         "ar": "خلل",
         "firstPage": "part-2--1-programming_terminology",
         "firstSection": "part 2 · 1 programming terminology"
+      },
+      {
+        "en": "class",
+        "ar": "صنف",
+        "firstPage": "part-9--1-objects-and-references",
+        "firstSection": "part 9 · 1 objects and references"
+      },
+      {
+        "en": "client",
+        "ar": "العميل",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
       },
       {
         "en": "commands",
@@ -2364,6 +2382,12 @@
         "firstSection": "part 2 · 1 programming terminology"
       },
       {
+        "en": "dependency injection",
+        "ar": "حقن التبعيات",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
+      },
+      {
         "en": "dictionary",
         "ar": "القاموس",
         "firstPage": "part-5--3-dictionary",
@@ -2400,6 +2424,12 @@
         "firstSection": "part 6 · 1 reading files"
       },
       {
+        "en": "file handling",
+        "ar": "معالجة الملفات",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
+      },
+      {
         "en": "floor function",
         "ar": "دالة أرضية",
         "firstPage": "part-2--1-programming_terminology",
@@ -2424,6 +2454,24 @@
         "firstSection": "part 3 · 2 working with strings"
       },
       {
+        "en": "getter",
+        "ar": "توابع جلب",
+        "firstPage": "part-10--2-access-modifiers",
+        "firstSection": "part 10 · 2 access modifiers"
+      },
+      {
+        "en": "getter and setter",
+        "ar": "توابع الجلب والوضع",
+        "firstPage": "part-10--1-class-hierarchies",
+        "firstSection": "part 10 · 1 class hierarchies"
+      },
+      {
+        "en": "getters",
+        "ar": "دوال قارئة",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
+      },
+      {
         "en": "global",
         "ar": "عامة",
         "firstPage": "part-4--6-strings-and-lists",
@@ -2440,6 +2488,12 @@
         "ar": "تثبيت صريح",
         "firstPage": "part-2--1-programming_terminology",
         "firstSection": "part 2 · 1 programming terminology"
+      },
+      {
+        "en": "hard-coded",
+        "ar": "ترميزًا ثابتًا",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
       },
       {
         "en": "hard-coding",
@@ -2484,10 +2538,22 @@
         "firstSection": "part 1 · 5 conditional statements"
       },
       {
+        "en": "inheritance",
+        "ar": "الوراثة",
+        "firstPage": "part-10--1-class-hierarchies",
+        "firstSection": "part 10 · 1 class hierarchies"
+      },
+      {
         "en": "input",
         "ar": "المُدخَل",
         "firstPage": "part-1--2-information-from-the-user",
         "firstSection": "part 1 · 2 information from the user"
+      },
+      {
+        "en": "instances",
+        "ar": "نسخ الصنف",
+        "firstPage": "part-9--1-objects-and-references",
+        "firstSection": "part 9 · 1 objects and references"
       },
       {
         "en": "integer",
@@ -2506,6 +2572,12 @@
         "ar": "عناصر",
         "firstPage": "part-4--3-lists",
         "firstSection": "part 4 · 3 lists"
+      },
+      {
+        "en": "iterable",
+        "ar": "قابل للتكرار",
+        "firstPage": "part-10--3-oo-programming-techniques",
+        "firstSection": "part 10 · 3 oo programming techniques"
       },
       {
         "en": "iteration",
@@ -2592,6 +2664,12 @@
         "firstSection": "part 4 · 3 lists"
       },
       {
+        "en": "namespace",
+        "ar": "نطاق الأسماء",
+        "firstPage": "part-9--4-scope-of-methods",
+        "firstSection": "part 9 · 4 scope of methods"
+      },
+      {
         "en": "non-transitive dice",
         "ar": "النرد غير المتعدّي",
         "firstPage": "part-7--2-randomness",
@@ -2602,6 +2680,24 @@
         "ar": "كائنًا",
         "firstPage": "part-8--1-objects-and-methods",
         "firstSection": "part 8 · 1 objects and methods"
+      },
+      {
+        "en": "object oriented programming",
+        "ar": "البرمجة الموجّهة بالكائنات",
+        "firstPage": "part-9--1-objects-and-references",
+        "firstSection": "part 9 · 1 objects and references"
+      },
+      {
+        "en": "operators",
+        "ar": "المشغّلات",
+        "firstPage": "part-10--3-oo-programming-techniques",
+        "firstSection": "part 10 · 3 oo programming techniques"
+      },
+      {
+        "en": "overriding",
+        "ar": "إعادة التعريف",
+        "firstPage": "part-10--1-class-hierarchies",
+        "firstSection": "part 10 · 1 class hierarchies"
       },
       {
         "en": "palindromes",
@@ -2634,6 +2730,18 @@
         "firstSection": "part 7 · 3 times and dates"
       },
       {
+        "en": "private",
+        "ar": "خاصة",
+        "firstPage": "part-10--2-access-modifiers",
+        "firstSection": "part 10 · 2 access modifiers"
+      },
+      {
+        "en": "properties",
+        "ar": "الخصائص",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
+      },
+      {
         "en": "pseudorandom",
         "ar": "شبه عشوائية",
         "firstPage": "part-7--2-randomness",
@@ -2644,6 +2752,12 @@
         "ar": "دوال نقية",
         "firstPage": "part-5--2-references",
         "firstSection": "part 5 · 2 references"
+      },
+      {
+        "en": "raise",
+        "ar": "رفع استثناء",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
       },
       {
         "en": "scope",
@@ -2658,16 +2772,34 @@
         "firstSection": "part 7 · 2 randomness"
       },
       {
+        "en": "separation of concerns",
+        "ar": "فصل المخاوف",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
+      },
+      {
         "en": "separator",
         "ar": "الفاصل",
         "firstPage": "part-4--5-print-statement-formatting",
         "firstSection": "part 4 · 5 print statement formatting"
       },
       {
+        "en": "setters",
+        "ar": "دوال كاتبة",
+        "firstPage": "part-9--3-encapsulation",
+        "firstSection": "part 9 · 3 encapsulation"
+      },
+      {
         "en": "side effect",
         "ar": "أثرًا جانبيًا",
         "firstPage": "part-5--2-references",
         "firstSection": "part 5 · 2 references"
+      },
+      {
+        "en": "single-responsibility principle",
+        "ar": "مبدأ المسؤولية الواحدة",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
       },
       {
         "en": "Spell checker",
@@ -2712,10 +2844,22 @@
         "firstSection": "part 7 · 6 more features"
       },
       {
+        "en": "traits",
+        "ar": "السمات",
+        "firstPage": "part-9--5-class-attributes",
+        "firstSection": "part 9 · 5 class attributes"
+      },
+      {
         "en": "tuple",
         "ar": "الصف",
         "firstPage": "part-5--4-tuple",
         "firstSection": "part 5 · 4 tuple"
+      },
+      {
+        "en": "type hint",
+        "ar": "تلميح النوع",
+        "firstPage": "part-9--1-objects-and-references",
+        "firstSection": "part 9 · 1 objects and references"
       },
       {
         "en": "value",
@@ -2728,6 +2872,12 @@
         "ar": "متغيّر",
         "firstPage": "part-1--2-information-from-the-user",
         "firstSection": "part 1 · 2 information from the user"
+      },
+      {
+        "en": "visualisation tool",
+        "ar": "أداة التصوير المرئي",
+        "firstPage": "part-10--4-application-development",
+        "firstSection": "part 10 · 4 application development"
       }
     ]
   },
