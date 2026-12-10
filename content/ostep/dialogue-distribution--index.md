@@ -1,10 +1,10 @@
 ---
-title: "Chapter 47 A Dialogue on Distribution (الفصل 47: حوار حول الأنظمة الموزّعة)"
+title: "Chapter 47 A Dialogue on Distribution (الفصل 47: حوار: الأنظمة الموزّعة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 47 A Dialogue on Distribution (الفصل 47: حوار حول الأنظمة الموزّعة)
+# Chapter 47 A Dialogue on Distribution (الفصل 47: حوار: الأنظمة الموزّعة)
 
 ## A Dialogue On Distribution (حوار حول الأنظمة الموزّعة)
 
