@@ -11,7 +11,7 @@ source: https://craftinginterpreters.com/
 في [الفصل الأخير][scanning]، أخذنا الشيفرة المصدرية الخام في صورة
 سلسلة وحوّلناها إلى تمثيلٍ أعلى مستوى قليلاً: سلسلة من الـ**tokens (الرموز)**. أمّا
 الـ**parser (المحلّل النحوي)** الذي سنكتبه في [الفصل التالي][parsing] فيأخذ تلك
-الـtokens ويحوّلها مرّةً أخرى، إلى تمثيلٍ أغنى وأكثر تعقيداً.
+الـ tokens ويحوّلها مرّةً أخرى، إلى تمثيلٍ أغنى وأكثر تعقيداً.
 
 [scanning]: /book/crafting-interpreters/scanning/index
 [parsing]: /book/crafting-interpreters/parsing-expressions/index
