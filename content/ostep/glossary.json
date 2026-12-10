@@ -142,6 +142,12 @@
       "firstSection": "4.4"
     },
     {
+      "en": "bounded buffer",
+      "ar": "المخزن المؤقت المحدود",
+      "firstPage": "threads-cv--index",
+      "firstSection": "30.2"
+    },
+    {
       "en": "bounds register",
       "ar": "سجل الحدود",
       "firstPage": "vm-mechanism--index",
@@ -266,6 +272,12 @@
       "ar": "عدّادًا",
       "firstPage": "intro--index",
       "firstSection": "2.3"
+    },
+    {
+      "en": "covering condition",
+      "ar": "شرط شامل",
+      "firstPage": "threads-cv--index",
+      "firstSection": "30.3"
     },
     {
       "en": "CPU",
@@ -1073,6 +1085,12 @@
       "firstSection": "6.3"
     },
     {
+      "en": "producer/consumer",
+      "ar": "المنتج/المستهلك",
+      "firstPage": "threads-cv--index",
+      "firstSection": "30.2"
+    },
+    {
       "en": "program",
       "ar": "برنامج",
       "firstPage": "intro--index",
@@ -1293,6 +1311,12 @@
       "ar": "صدفة",
       "firstPage": "cpu-api--index",
       "firstSection": "5.4"
+    },
+    {
+      "en": "signal",
+      "ar": "الإشارة",
+      "firstPage": "threads-cv--index",
+      "firstSection": "30.1"
     },
     {
       "en": "signals",
