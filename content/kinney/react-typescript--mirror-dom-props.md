@@ -805,7 +805,7 @@ function Button({ variant = 'primary', className, ...props }: ButtonProps) {
 
 **التالي**: سنستكشف أنماط خصائص متقدّمة، بما في ذلك render props والمكوّنات المركّبة وتركيب معالِج الأحداث (event handlers) التي تعمل بسلاسة مع أساس خصائص DOM الذي أسّسناه هنا.
 
-## زر مُنمَّط بـ `as` ومراجع آمنة
+## Typed Button with `as` and Safe Refs (زر مُنمَّط بـ `as` ومراجع آمنة)
 
 ابنِ زرًّا واحدًا `Button` يحاكي الخصائص الأصلية، ويدعم `as="a" | "button"`، ويمرّر المراجع بأنواع صحيحة.
 

@@ -1005,7 +1005,7 @@ export type ButtonPropsCompat = ButtonPropsV1 | ButtonProps;
 
 ## Common problems and fixes (مشكلات شائعة)
 
-### خطأ «Cannot find module» مع ملفات CSS والصور
+### "Cannot find module" for CSS/Images (خطأ «Cannot find module» مع ملفات CSS والصور)
 
 ```typescript
 // Quick fix: Create declarations

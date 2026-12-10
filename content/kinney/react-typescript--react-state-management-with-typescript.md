@@ -361,7 +361,7 @@ interface FormState {
 }
 ```
 
-## نموذج مدفوع بالمخفّض مع أنواع Action وDispatch المشتقّة
+## Reducer-driven form with derived Action/Dispatch types (نموذج مدفوع بالمخفّض مع أنواع Action وDispatch المشتقّة)
 
 اشتقّ `Action` و`Dispatch` مباشرةً من دوال إنشاء الإجراءات حتى تبقى العناصر كلّها متزامنة، وتُثبت الشمول بالاستعانة بـ `never`.
 

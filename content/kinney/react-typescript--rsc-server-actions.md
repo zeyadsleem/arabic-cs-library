@@ -695,7 +695,7 @@ export default function PostManagement() {
 
 تفتح مكوّنات الخادم وإجراءاتُه فرصَ تحسينٍ جديدة، لكنها تُدخل اعتبارات جديدة كذلك:
 
-### التدفق و`Suspense`
+### Streaming and `Suspense` (التدفق و`Suspense`)
 
 اجمع بين مكوّنات الخادم وSuspense لأداءٍ مدركٍ أفضل:
 
