@@ -12,11 +12,11 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-translate-th
 >
 > أكمل [نقل حلقة Shelf إلى تقنية أخرى](https://stevekinney.com/courses/self-testing-ai-agents/porting-the-shelf-loop-to-another-stack) أولًا. يفترض هذا التمرين أنك تنقل مسؤوليات، لا أنك تنسخ أسماء ملفات على العمياء.
 
-## المهمة
+## The task (المهمة)
 
 أنشئ خريطة ترجمة ملموسة من حلقة ورشة Shelf إلى تقنية أخرى تهمك.
 
-## الخطوة 1: أنشئ وثيقة الترجمة
+## Step 1: create the porting document (الخطوة 1: أنشئ وثيقة الترجمة)
 
 أنشئ `LOOP_TRANSLATION.md` في جذر المستودع الهدف، أو في مجلد مؤقت إن كنت تفعل هذا كتمرين تخطيط.
 
@@ -34,7 +34,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-translate-th
 - فحوص الفحص السريع بعد النشر
 - حلقة المراجعة
 
-## الخطوة 2: املأ المسارات والأوامر الدقيقة
+## Step 2: fill in the exact paths and commands (الخطوة 2: املأ المسارات والأوامر الدقيقة)
 
 لا تتوقف عند التسميات المفاهيمية. اكتب مسارات الملفات والأوامر الفعلية.
 
@@ -51,7 +51,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-translate-th
 
 إن لم يكن في المستودع الهدف ذلك الجزء بعد، فاكتب الملف أو الأمر الناقص صراحةً كإضافة مقترحة.
 
-## الخطوة 3: حدّد أضعف حلقة
+## Step 3: name the weakest link (الخطوة 3: حدّد أضعف حلقة)
 
 اختر الفجوة التي يُرجَّح أكثر من غيرها أن تعيد الإنسان إلى دور المرحّل.
 
@@ -64,7 +64,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-translate-th
 
 اكتب أول تغيير ملموس من شأنه أن يضيّق تلك الفجوة.
 
-## الخطوة 4: أضف أمرًا واحدًا لإثبات الحياة
+## Step 4: add one proof-of-life command (الخطوة 4: أضف أمرًا واحدًا لإثبات الحياة)
 
 اختر حلقة واحدة من الخريطة وأثبت فعليًا أنها تستطيع العمل.
 
@@ -77,7 +77,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-translate-th
 
 هذا يمنع التمرين من أن يتحول إلى خيال معماري.
 
-## معايير القبول
+## Acceptance criteria (معايير القبول)
 
 - وجود `LOOP_TRANSLATION.md`
 - لكل حلقة أساسية في Shelf مسؤولية مربوطة في التقنية الهدف
@@ -86,23 +86,23 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-translate-th
 - تسمية الوثيقة تحسين أول ملموس واحد لتلك الحلقة الضعيفة
 - تشغيل أمر تحقق واحد مربوط على الأقل أو التحقق منه بتجربة جافة
 
-## استكشاف الأخطاء وإصلاحها
+## Troubleshooting (استكشاف الأخطاء وإصلاحها)
 
 - إن وجدت نفسك تنسخ أسماء الملفات آليًا، فارجع وترجم المسؤولية بدلًا من ذلك.
 - إن كان للتقنية الهدف موضعان محتملان لحلقة واحدة، فاختر واحدًا وبرّر اختياره. الغموض هو العدو هنا.
 - إن كان المستودع يفتقد نصف الحلقات، فلا بأس. المقصود هو جعل الأجزاء الناقصة صريحة ومرتبة.
 
-## أهداف إضافية
+## Extra goals (أهداف إضافية)
 
 - ترجم الحلقة مرتين: مرة لتقنية JavaScript ومرة لتقنية بنمط Rails.
 - أضف عمودًا ثانيًا إلى `LOOP_TRANSLATION.md` يبيّن أي الحلقات مؤتمتة بالفعل وأيها لا يزال يدويًا.
 - حوّل ملف الترجمة إلى قائمة أعمال للربع القادم من عمل التحقق.
 
-## الشيء الوحيد الذي يجب تذكّره
+## The one thing to remember (الشيء الوحيد الذي يجب تذكّره)
 
 خريطة الترجمة قيّمة عندما تخبر المهندس التالي بالضبط أين تعيش كل حلقة وأي أمر يثبتها. وأي شيء أكثر ضبابية من ذلك يبقى مجرد إحساس.
 
-## قراءة إضافية
+## Further reading (قراءة إضافية)
 
 - [الحل](https://stevekinney.com/courses/self-testing-ai-agents/translate-the-shelf-loop-to-your-stack-solution)
 - [نقل حلقة Shelf إلى تقنية أخرى](https://stevekinney.com/courses/self-testing-ai-agents/porting-the-shelf-loop-to-another-stack)
