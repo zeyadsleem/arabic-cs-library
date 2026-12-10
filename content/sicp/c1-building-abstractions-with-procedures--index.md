@@ -267,7 +267,7 @@ circumference
 
 #### 1.1.5 The substitution model for procedure application (نموذج الاستبدال لتطبيق الإجراء) {#sec-1-1-5}
 
-ولتقييم combination مشغّلها compound procedure، يتبع الـ interpreter العمليّةَ ذاتها التي يتبعها من أجل الـ combinations التي operatorsها primitive procedures، والتي وصفناها في [1.1.3](/book/sicp/c1-building-abstractions-with-procedures/index/#sec-1-1-3). أي أنّ الـ interpreter يقيّم عناصر الـ combination ثم يطبّق الـ procedure (وهو قيمة operator الـ combination) على الـ arguments (وهي قيم operands الـ combination).
+ولتقييم combination مشغّلها compound procedure، يتبع الـ interpreter العمليّةَ ذاتها التي يتبعها من أجل الـ combinations التي مشغّلاتها إجراءاتٌ أوّليّة (primitive procedures)، والتي وصفناها في [1.1.3](/book/sicp/c1-building-abstractions-with-procedures/index/#sec-1-1-3). أي أنّ الـ interpreter يقيّم عناصر الـ combination ثم يطبّق الـ procedure (وهو قيمة operator الـ combination) على الـ arguments (وهي قيم operands الـ combination).
 
 ويمكننا أن نفترض أنّ آليّة تطبيق الـ primitive procedures على الـ arguments مدمجةٌ في الـ interpreter. وأمّا بالنسبة للـ compound procedures، فعملية التطبيق تكون كما يلي:
 
@@ -469,7 +469,7 @@ circumference
 
 > **التمرين 1.3:**{#ex-1-3} عرّف procedure يأخذ ثلاثة أعداد كـ arguments ويعيد مجموع مربّعي العددين الأكبر.
 
-**التمرين 1.4:**{#ex-1-4} لاحِظ أنّ نموذجنا للتقييم يسمح بـ combinations operandsها expressions مركّبة. واستخدم هذه الملاحظة لوصف سلوك الـ procedure الآتي:
+**التمرين 1.4:**{#ex-1-4} لاحِظ أنّ نموذجنا للتقييم يسمح بـ combinations معطياتها expressions مركّبة. واستخدم هذه الملاحظة لوصف سلوك الـ procedure الآتي:
 
 ```scheme
 (define (a-plus-abs-b a b)
