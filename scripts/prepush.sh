@@ -94,7 +94,8 @@ for course in $staged_courses; do
   if [ -f "scripts/build-$course.mjs" ]; then
     echo "    $course (generated)"
     # A generated course is committed as its sources and its built pages together.
-    if git diff --cached --name-only | grep -q "^content/$course/" && ! git diff --cached --name-only | grep -q "^content-src/"; then
+    if git diff --cached --name-only | grep -q "^content/$course/" \
+      && ! git diff --cached --name-only | grep -q "^content-src/\($course\|$course-translations\)/"; then
       echo "      WARNING: its built pages are staged but no content-src change is: CI rebuilds from the sources and the pages will not match"
     fi
   else
