@@ -2,7 +2,7 @@
 title: "إعادة الهيكلة في Visual Studio Code"
 ---
 
-هناك مجموعة من اللمسات الجميلة في Visual Studio Code تجعل إعادة الهيكلة *أسهل بكثير*.
+هناك مجموعة من اللمسات الجميلة في Visual Studio Code تجعل **refactoring (إعادة الهيكلة)** *أسهل بكثير*.
 
 ## Rename Symbol (إعادة تسمية رمز)
 

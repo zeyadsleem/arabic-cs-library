@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/testing/user-event"
 ---
 
-`fireEvent` مفيدة في — همم — إطلاق الأحداث، لكن بشكل عام هناك أكثر من حدث واحد في تفاعل المستخدم. [تأمّل قائمة الأحداث](https://stevekinney.com/courses/testing/fire-event-events) التي تدعمها `fireEvent`. التي تدعمها `fireEvent`. لنلقِ نظرة على قائمة مبسّطة جدًا لما يحدث عندما يكتب مستخدم في حقل `input`:
+`fireEvent` مفيدة في — همم — إطلاق الأحداث، لكن بشكل عام هناك أكثر من حدث واحد في تفاعل المستخدم. [تأمّل قائمة الأحداث](https://stevekinney.com/courses/testing/fire-event-events) التي تدعمها `fireEvent`. لنلقِ نظرة على قائمة مبسّطة جدًا لما يحدث عندما يكتب مستخدم في حقل `input`:
 
 - قد ينقر المستخدم لتركيز الحقل (`click`، `focus`).
 - قد يضغط مفتاحًا (`keydown`، `keypress`).
