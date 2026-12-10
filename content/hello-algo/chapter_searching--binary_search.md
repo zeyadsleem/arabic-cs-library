@@ -1,5 +1,5 @@
 ---
-title: "البحث الثنائي"
+title: "Binary Search (البحث الثنائي)"
 book: hello-algo
 chapter: chapter_searching
 slug: binary_search
@@ -58,7 +58,7 @@ def binary_search(nums: list[int], target: int) -> int:
 
 **التعقيد المكاني $O(1)$**: يستخدم المؤشران $i$ و$j$ مساحة ثابتة الحجم.
 
-## طرق تمثيل المجالات
+## Interval Representation Methods (طرق تمثيل المجالات)
 
 بالإضافة إلى المجال المغلق المذكور أعلاه، ثمة تمثيل شائع آخر للمجال هو «مغلق من اليسار، مفتوح من اليمين»، ويُعرّف بـ $[0, n)$، أي أن الحد الأيسر مغلق بينما الحد الأيمن مفتوح. وفي ظل هذا التمثيل، يكون المجال $[i, j)$ فارغاً عندما $i = j$.
 
@@ -91,7 +91,7 @@ def binary_search_lcro(nums: list[int], target: int) -> int:
 
 ![تعريفا المجال](/images/hello-algo/chapter_searching--binary_search_ranges.png)
 
-## المزايا والقيود
+## Advantages and Limitations (المزايا والقيود)
 
 يقدّم البحث الثنائي أداءً جيداً في الزمن والمساحة كليهما.
 

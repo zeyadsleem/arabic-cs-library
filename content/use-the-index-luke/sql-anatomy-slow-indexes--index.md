@@ -1,5 +1,5 @@
 ---
-title: "الفهارس البطيئة، الجزء الأول"
+title: "Slow Indexes, Part I (الفهارس البطيئة، الجزء الأول)"
 lang: ar
 source: https://use-the-index-luke.com/sql/anatomy/slow-indexes
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/anatomy/slow-indexes
 
 المكوّن الأول لبطء البحث بالفهرس هو سلسلة عقد الأوراق. تأمّل البحث عن «57» في [الشكل 1.3](/book/use-the-index-luke/sql-anatomy-the-tree/index) مرة أخرى. من الواضح أن هناك مدخلين مطابقين في الفهرس. والأدق أن مدخلين على الأقل متماثلان: فقد تحتوي عقدة الورقة التالية مدخلات أخرى لـ«57». و*يجب* على قاعدة البيانات أن تقرأ عقدة الورقة التالية لترى إن كانت هناك مدخلات مطابقة إضافية. وهذا يعني أن البحث بالفهرس لا يحتاج إلى اجتياز الشجرة فحسب، بل يحتاج أيضاً إلى تتبّع سلسلة عقد الأوراق.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-slow-index&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 

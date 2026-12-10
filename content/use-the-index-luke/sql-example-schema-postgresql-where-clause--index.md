@@ -1,14 +1,14 @@
 ---
-title: "سكربتات أمثلة PostgreSQL لـ«جملة WHERE»"
+title: "PostgreSQL Example Scripts for “The Where Clause” (سكربتات أمثلة PostgreSQL لـ«جملة WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/where-clause
 ---
 
 السكربتات الواردة في هذا الملحق جاهزة للتشغيل وقد اختُبرت على PostgreSQL 9. وستعمل معظم الأمثلة على إصدارات أقدم أيضاً.
 
-## معامل المساواة
+## The Equals Operator (معامل المساواة)
 
-### المفاتيح البديلة
+### Surrogate Keys (المفاتيح البديلة)
 
 ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.
 
@@ -78,7 +78,7 @@ VACUUM ANALYZE employees;
 - تُملأ بيانات عشوائية في الجدول، باستثناء مدخلي أنا، الذي يُحدَّث بعد الإدراج.
 - تُجمع [إحصاءات](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) الجدول ليعرف [المُحسِّن](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) شيئاً عن محتوى الجدول.
 
-### المفاتيح المُدمجة
+### Concatenated Keys (المفاتيح المُدمجة)
 
 يغيّر هذا السكربت جدول `EMPLOYEES` ليعكس الحالة بعد الاندماج مع شركة Very Big Company:
 
@@ -153,9 +153,9 @@ DROP INDEX emp_sub_id;
 - وما إن يتوقف استخدام فهرس المفتاح الأساسي القديم بواسطة القيد، حتى يمكن إسقاطه وإعادة إنشائه بترتيب أعمدته الجديد.
 - ويُغيَّر القيد مرة أخرى لاستخدام فهرس المفتاح الأساسي الجديد، ويمكن إسقاط الفهرس المؤقت — وكذلك الفهرس على معرّف الفرع الذي لم يعد لازماً.
 
-## الدوال
+## Functions (الدوال)
 
-### البحث غير الحسّاس لحالة الأحرف
+### Case-Insensitive Search (البحث غير الحسّاس لحالة الأحرف)
 
 أُنشئت الأسماء العشوائية أصلاً بحالة الأحرف الصحيحة؛ حدّث سجل «ي» أنا فقط:
 
@@ -179,7 +179,7 @@ DROP INDEX emp_name;;
 VACUUM ANALYZE employees;;
 ```
 
-### الدوال المعرّفة من المستخدم
+### User-Defined Functions (الدوال المعرّفة من المستخدم)
 
 عرّف دالة PL/SQL تحسب العمر وحدّد محاولة استخدامها في فهرس:
 
@@ -198,7 +198,7 @@ CREATE INDEX invalid ON EMPLOYEES (get_age(date_of_birth));
 
 ينبغي أن تحصل على الخطأ «functions in index expression must be marked IMMUTABLE».
 
-## الفهارس الجزئية
+## Partial Indexes (الفهارس الجزئية)
 
 ```sql
 CREATE TABLE messages AS (

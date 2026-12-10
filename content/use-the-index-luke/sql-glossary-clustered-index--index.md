@@ -1,5 +1,5 @@
 ---
-title: "فهرس عنقودي / فهرس غير عنقودي"
+title: "Clustered Index / Non-Clustered Index (فهرس عنقودي / فهرس غير عنقودي)"
 lang: ar
 source: https://use-the-index-luke.com/sql/glossary/clustered-index
 ---
@@ -24,7 +24,7 @@ CREATE TABLE (
 
 ولقاعدة بيانات Oracle فهارس عنقودية اختيارية تسمى [الجداول المنظَّمة بالفهرس](/book/use-the-index-luke/sql-glossary-index-organized-table/index)، وهي تعمل على المفتاح الأساسي فقط.
 
-#### روابط
+#### Links (روابط)
 
 - قسم في الكتاب: [الجداول المنظَّمة بالفهرس](/book/use-the-index-luke/sql-clustering-index-organized-clustered-index/index)
 - المسرد: [جدول كومة](/book/use-the-index-luke/sql-glossary-heap-table/index) — جداول مخزّنة بترتيب غير منظم.

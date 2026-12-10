@@ -1,5 +1,5 @@
 ---
-title: "التمييز بين مُسندات الوصول والترشيح"
+title: "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/oracle/filter-predicates
 ---
@@ -18,7 +18,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/oracle/filter-predicates
 
 تُقيَّم المُسندات على الأعمدة غير الموجودة في الفهرس على مستوى الجدول. ولحدوث ذلك، يجب على قاعدة البيانات تحميل الصف من الجدول أولاً.
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 تعطي مُسندات ترشيح الفهرس إحساساً زائفاً بالأمان؛ فرغم استخدام الفهرس، يتدهور الأداء سريعاً مع نمو حجم البيانات أو حِمل النظام.
 
@@ -40,13 +40,13 @@ Predicate Information (identified by operation id):
 
 وتشير ترقيمات معلومات المُسندات إلى عمود «Id» في خطة التنفيذ. وهناك تُظهر قاعدة البيانات أيضاً نجمة لوسم العمليات التي لها معلومات مُسندات.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-explain-oracle-filter&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
 يعرض هذا المثال، المأخوذ من فصل «[الأداء وقابلية التوسع](/book/use-the-index-luke/sql-testing-scalability-data-volume/index)»، عملية `INDEX RANGE SCAN` لها مُسندات وصول وترشيح. ولقاعدة بيانات Oracle خصوصية أنها تُظهر بعض مُسندات الترشيح كمُسندات وصول أيضاً — مثل `ID2=:B` في خطة التنفيذ أعلاه.
 
-#### مهم
+#### Important (مهم)
 
 إذا ظهر شرط كمُسند ترشيح، فهو مُسند ترشيح — ولا يهم إن ظهر أيضاً كمُسند وصول.
 
@@ -60,7 +60,7 @@ Predicate Information (identified by operation id):
 
 وبعض الأدوات لا تعرض معلومات المُسندات إطلاقاً. تذكّر أنك تستطيع دائماً العودة إلى `DBMS_XPLAN` كما شُرح في «[الحصول على خطة تنفيذ](/book/use-the-index-luke/sql-explain-plan-oracle-getting-an-execution-plan/index)».
 
-#### نصيحة
+#### Tip (نصيحة)
 
 - يشرح قسم [«*أكبر من، وأصغر من، و`BETWEEN`*»](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index) الفرق بين مُسندات الوصول ومُسندات ترشيح الفهرس بمثال.
 - ويبيّن [الفصل 3، «*الأداء وقابلية التوسع*»](/book/use-the-index-luke/sql-testing-scalability/index) فرق الأداء الذي تُحدثه مُسندات الوصول والترشيح.

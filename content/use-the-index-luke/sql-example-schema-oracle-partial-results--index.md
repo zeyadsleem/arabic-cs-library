@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة Oracle لـ«النتائج الجزئية»"
+title: "Oracle Example Scripts for “Partial Results” (سكربتات أمثلة Oracle لـ«النتائج الجزئية»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/partial-results
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/example-schema/oracle/partial-results
 
 ونَهج اختبار قابلية التوسع في استعلامات Top-N هو نفسه المستخدم في فصل «[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-oracle-performance-testing-scalability/index)».
 
-## الاستعلام عن صفوف Top-N
+## Querying Top-N Rows (الاستعلام عن صفوف Top-N)
 
 أولاً، باستخدام Top-N متدفق مع فهرس يغطي جملة `order by`:
 
@@ -39,7 +39,7 @@ SELECT *
     || ' WHERE rownum <= 100', 10));
 ```
 
-## التنقّل عبر الصفحات في النتائج
+## Paging Through Results (التنقّل عبر الصفحات في النتائج)
 
 تستخدم الدالة التالية الطريقتين لجلب النتيجة صفحةً صفحة. أما عبارة `select` في النهاية فتحضّر الإحصاءات على الشاشة.
 

@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة SQL Server"
+title: "SQL Server Example Scripts (سكربتات أمثلة SQL Server)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server
 ---
 
 السكربتات الواردة في هذا الملحق جاهزة للتشغيل وقد اختُبرت على قاعدة بيانات SQL Server الإصدار 2008R2. وستعمل معظم الأمثلة على إصدارات أقدم أيضاً.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-sql-server-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-sql-server-performance-testing-scalability/index)*

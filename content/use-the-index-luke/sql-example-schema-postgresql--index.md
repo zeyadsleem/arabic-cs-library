@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة PostgreSQL"
+title: "PostgreSQL Example Scripts (سكربتات أمثلة PostgreSQL)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql
 ---
 
 السكربتات الواردة في هذا الملحق جاهزة للتشغيل وقد اختُبرت على قاعدة بيانات PostgreSQL الإصدار 9.0.3. وستعمل معظم الأمثلة على إصدارات أقدم أيضاً.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-postgresql-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-postgresql-performance-testing-scalability/index)*
