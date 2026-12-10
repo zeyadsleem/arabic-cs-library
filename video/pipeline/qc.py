@@ -94,6 +94,9 @@ def poster_stddev(jpg, w=32, h=18):
 def gate_render(probes):
     problems = []
     for name, probe_result in probes.items():
+        if probe_result.get("missing_probe"):
+            problems.append(f"{name}: card was not checked (cached without a probe "
+                            f"record); delete its PNG to re-render it")
         for family, ok in (probe_result.get("fonts") or {}).items():
             if not ok:
                 problems.append(f"{name}: font {family!r} did not load (text would fall back)")
