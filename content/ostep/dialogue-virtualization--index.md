@@ -1,18 +1,18 @@
 ---
-title: "Chapter 3 Dialogue: Virtualization (الفصل 3: حوار: المحاكاة الافتراضية)"
+title: "Chapter 3 Dialogue: Virtualization (الفصل 3: حوار: الافتراضية)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 3 Dialogue: Virtualization (الفصل 3: حوار: المحاكاة الافتراضية)
+# Chapter 3 Dialogue: Virtualization (الفصل 3: حوار: الافتراضية)
 
 ## Part I (الجزء الأول)
 
-## Virtualization (المحاكاة الافتراضية)
+## Virtualization (الافتراضية)
 
-## A Dialogue on Virtualization (حوار حول المحاكاة الافتراضية)
+## A Dialogue on Virtualization (حوار حول الافتراضية)
 
-**الأستاذ:** وهكذا نصل إلى أولى قطعنا الثلاث في **operating systems (أنظمة التشغيل)**: **virtualization (المحاكاة الافتراضية)**.
+**الأستاذ:** وهكذا نصل إلى أولى قطعنا الثلاث في **operating systems (أنظمة التشغيل)**: **virtualization (الافتراضية)**.
 
 **الطالب:** ولكن ما هي الـ virtualization، أيها الأستاذ النبيل؟
 
