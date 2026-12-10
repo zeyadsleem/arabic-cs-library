@@ -1,0 +1,205 @@
+{
+ "id": "sicp/2-3-symbolic-data",
+ "book": "sicp",
+ "title": "Symbolic Data (البيانات الرمزية)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 2.3 (القسم 2.3)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.5
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "title": "البيانات الرمزية",
+   "title_en": "Symbolic Data",
+   "title_px": 96,
+   "item_px": 40,
+   "item_pad": 24,
+   "items": [
+    "الرموز كبيانات",
+    "التعبير يصبح قائمة",
+    "الاشتقاق والمجموعات وهوفمان"
+   ],
+   "id": "sicp-2-3-p01",
+   "narration": "حتى الآن كانت بياناتنا أعدادًا. الآن نريد أن نتعامل مع الرموز نفسها: أسماء المتغيّرات، والعمليات، والتعبيرات كاملة. سنرى أن التعبير الجبري يمكن أن يكون بيانات، وأن نكتب إجراءً يشتقّه، ثم ننتقل إلى تمثيل المجموعات وترميز هوفمان.",
+   "reveal_at": "auto",
+   "kicker": "القسم 2.3 · الفصل الثاني",
+   "kicker_en": "Section 2.3 · Chapter 2"
+  },
+  {
+   "template": "section",
+   "title": "الاقتباس",
+   "title_en": "Quotation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "(quote a) يعطي الرمز a",
+    "الصيغة المختصرة: 'a",
+    "eq? تقارن الرموز"
+   ],
+   "id": "sicp-2-3-p02",
+   "narration": "لكي نتعامل مع الرموز نحتاج صيغة تقول للنظام: لا تقيّم هذا، خذه كما هو. هذه هي quote. فـ quote a يعطي الرمز a لا قيمة المتغيّر a، والصيغة المختصرة له فاصلة عليا قبل الاسم. وبالرمز نقارن بـ eq?.",
+   "reveal_at": "auto",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "code": "(define a 1)\n(define b (quote a))   ; b هو الرمز a\n(define c 'a)          ; نفس الشيء\n(eq? 'a 'a)            ; #t\n(eq? 'a 'b)            ; #f",
+   "code_caption": "من 2.3.1"
+  },
+  {
+   "template": "section",
+   "title": "الرمز مقابل النص",
+   "title_en": "Symbol versus string",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "eq? على الرموز، لا على النصوص",
+    "الرمز لا يُطبع ولا يُعدّل",
+    "المقارنة سريعة وواضحة"
+   ],
+   "id": "sicp-2-3-p03",
+   "narration": "الرمز ليس نصًّا. النص سلسلة محارف تُقارن محرفًا محرفًا، أما الرمز فشيء واحد يُقارن بالهوية. ولهذا نستعمل eq? مع الرموز، وهي المقارنة التي تبني عليها كل العمليات الرمزية في هذا القسم.",
+   "reveal_at": "auto",
+   "kicker": "الرمز ليس نصًّا",
+   "kicker_en": "A symbol is not a string"
+  },
+  {
+   "template": "section",
+   "title": "الاشتقاق الرمزي",
+   "title_en": "Symbolic differentiation",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 8,
+   "items": [
+    "قواعد الاشتقاق كإجراء",
+    "النتيجة تعبير لا عدد"
+   ],
+   "id": "sicp-2-3-p04",
+   "narration": "الآن المثال الأول: نكتب إجراءً يشتق تعبيرًا بالنسبة إلى متغيّر. الإجراء يفحص شكل التعبير: عدد، متغيّر، مجموع، حاصل ضرب. ولكل حالة قاعدة. والنتيجة تعبير جديد لا عدد.",
+   "reveal_at": "auto",
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "code": "(define (deriv exp var)\n  (cond ((number? exp) 0)\n        ((variable? exp)\n         (if (same-variable? exp var) 1 0))\n        ((sum? exp)\n         (make-sum (deriv (addend exp) var)\n                   (deriv (augend exp) var)))\n        ((product? exp) (make-product ...))\n        (else (error \"unknown type\" exp))))",
+   "code_caption": "من 2.3.2"
+  },
+  {
+   "template": "section",
+   "title": "التعبير كبيانات",
+   "title_en": "The expression as data",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "make-sum و addend و augend",
+    "الإجراء لا يفترض شكلًا للتمثيل",
+    "تغيير التمثيل لا يمسّ الاشتقاق"
+   ],
+   "id": "sicp-2-3-p05",
+   "narration": "لاحظ ما لم نفعله: لم نقل كيف يُمثَّل المجموع. اكتفينا بـ make-sum و addend و augend. أي أن الاشتقاق مكتوب فوق واجهة، ويمكن تغيير تمثيل التعبير تحته دون أن يتغيّر سطر واحد من الاشتقاق. هذا هو نفس فصل المستويات الذي تعلّمناه في تجريد البيانات.",
+   "reveal_at": "auto",
+   "kicker": "الفصل بين المستويين",
+   "kicker_en": "Separating the levels"
+  },
+  {
+   "template": "section",
+   "title": "تمثيل المجموعات",
+   "title_en": "Representing sets",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "الانتماء والإضافة",
+    "التمثيل يحدّد التكلفة",
+    "ثلاثة تمثيلات في هذا القسم"
+   ],
+   "id": "sicp-2-3-p06",
+   "narration": "المثال الثاني: المجموعات. نريد عمليتين فقط: هل العنصر في المجموعة، وأضف عنصرًا. ويبدو أن التمثيل تفصيل لا يهم، لكنه يهم: التمثيل هو الذي يحدّد تكلفة العملية، وسنرى ثلاثة تمثيلات لنفس الواجهة.",
+   "reveal_at": "auto",
+   "kicker": "المجموعات",
+   "kicker_en": "Sets"
+  },
+  {
+   "template": "section",
+   "title": "قائمة غير مرتّبة أو مرتّبة",
+   "title_en": "Unordered or ordered",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "غير المرتّبة: n خطوة",
+    "المرتّبة: نصفها في المتوسط",
+    "نفس الواجهة، ثمن مختلف"
+   ],
+   "id": "sicp-2-3-p07",
+   "narration": "في قائمة غير مرتّبة نفحص عنصرًا بعد عنصر حتى نجد أو ننتهي: n خطوة. فإن رتّبنا القائمة، أمكننا التوقف حين نتجاوز العنصر المطلوب، فيصير المتوسط نصف n. الواجهة لم تتغيّر، والثمن انخفض.",
+   "reveal_at": "auto",
+   "kicker": "التكلفة",
+   "kicker_en": "The cost"
+  },
+  {
+   "template": "section",
+   "title": "شجرة البحث الثنائية",
+   "title_en": "Binary search tree",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل عقدة تقسم الباقي",
+    "الارتفاع هو الثمن",
+    "الشجرة المتوازنة تعطي log n"
+   ],
+   "id": "sicp-2-3-p08",
+   "narration": "التمثيل الثالث أقوى: شجرة بحث ثنائية. كل عقدة تحمل عنصرًا، وما دونه في فرع، وما فوقه في الفرع الآخر. فكل مقارنة تُسقط نصف الشجرة، والثمن هو ارتفاع الشجرة. شجرة متوازنة تعطي لوغاريتم n.",
+   "reveal_at": "auto",
+   "kicker": "الأشجار",
+   "kicker_en": "Trees"
+  },
+  {
+   "template": "section",
+   "title": "ترميز هوفمان",
+   "title_en": "Huffman encoding",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ترميز متغيّر الطول",
+    "الرمز الأكثر تكرارًا أقصر",
+    "شجرة تُبنى من الأوزان"
+   ],
+   "id": "sicp-2-3-p09",
+   "narration": "المثال الثالث يعود إلى الرموز من جهة أخرى: ترميز حروف ملف نصّي. الفكرة أن الحرف الشائع يستحق ترميزًا قصيرًا، والنادر ترميزًا طويلًا، وأن الشجرة تُبنى من الأوزان: نضمّ الأخفّين في كل خطوة. والنتيجة ترميز بادئي لا يلتبس.",
+   "reveal_at": "auto",
+   "kicker": "هوفمان",
+   "kicker_en": "Huffman"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "الرمز يجعل البرنامج يقرأ",
+   "title_en": "Symbols let a program read",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "التعبير بيانات والبرنامج يشتقّه",
+    "الواجهة تفصل التمثيل عن الاستعمال",
+    "التمثيل يحدّد التكلفة لا الصحة"
+   ],
+   "id": "sicp-2-3-p10",
+   "narration": "الخلاصة: حين تصبح الرموز بيانات، يستطيع البرنامج أن يقرأ تعبيرًا ويشتقّه ويحلّله، لا أن يحسب عددًا فقط. وهذا ما يفتح الباب لكل ما يأتي: التفاضل، والمجموعات، والترميز، ثم المفسّر نفسه في الفصل الرابع.",
+   "reveal_at": "auto"
+  }
+ ]
+}

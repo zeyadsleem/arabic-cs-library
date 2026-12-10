@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 19: الوراثة (Inheritance)"
 ---
 
-# Inheritance (الوراثة)
+# Inheritance (المحاضرة 19: الوراثة)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -23,13 +23,13 @@ title: "المحاضرة 19: الوراثة (Inheritance)"
 
 **منهج الترجمة:** عنوان واحد وترجمة عربية لكل شريحة من شرائح الملف الأصلي (40 شريحة). المواضع التي يعرض فيها النص المستخرَج مخططًا هرميًا (Animal ← Person ← Student، وAnimal ← Rabbit) نُقلت إلى قوائم نصية. **docstrings (سلاسل التوثيق)** تُركت بالإنجليزية كما هي. الصور استُبعدت لأن تنويه حقوق النشر في ملف MIT نفسه يذكّر بأن مصادرها غير معروفة وأنها مستثناة من رخصة CC؛ انظر الشريحتين 2 و17.
 
-## Slide 1: **inheritance (عنوان المحاضرة)**
+## Slide 1: **inheritance** (الشريحة 1: عنوان المحاضرة)
 
 - INHERITANCE
 - (download slides and .py files to follow along)
 - 6.100L Lecture 19 — Ana Bell
 
-## Slide 2: **why OOP and object classes? (لماذا البرمجة كائنية التوجه وأصناف الكائنات؟)**
+## Slide 2: **why OOP and object classes?** (الشريحة 2: لماذا نستخدم البرمجة كائنية التوجه (OOP) وأصناف الكائنات؟)
 
 - نحاكي الحياة الواقعية
 - نجمّع كائنات مختلفة تنتمي إلى النوع نفسه
@@ -38,14 +38,14 @@ title: "المحاضرة 19: الوراثة (Inheritance)"
 > "Images © sources unknown. All rights reserved. This content is excluded from our Creative Commons license."
 > لذلك لم تُنشر الصور، ونُقلت قائمة النقاط النصية فقط. للمزيد: <https://ocw.mit.edu/help/faq-fair-use/>
 
-## Slide 3: **why OOP and object classes? (تكرار)**
+## Slide 3: **why OOP and object classes?** (الشريحة 3: لماذا نستخدم البرمجة كائنية التوجه (OOP) وأصناف الكائنات؟ (تكرار))
 
 - نحاكي الحياة الواقعية
 - نجمّع كائنات مختلفة تنتمي إلى النوع نفسه
 
 > **ملاحظة المترجم:** الشريحة نفسها بالصور ذات المصادر غير المعروفة، وهي مستثناة من رخصة CC كما في الشريحة السابقة. لم تُنشر الصور.
 
-## Slide 4: **object collections have attributes (مجموعات الكائنات لها سمات)** — مراجعة
+## Slide 4: **object collections have attributes** (الشريحة 4: مجموعات الكائنات لها سمات (مراجعة))
 
 - **Data attributes (سمات بيانات)**
   - كيف يمكن أن تمثّل كائنك ببيانات؟
@@ -58,7 +58,7 @@ title: "المحاضرة 19: الوراثة (Inheritance)"
     - لإحداثيَّين: إيجاد المسافة بين إحداثيين
     - لحيوان: طباعة كم مضى على ولادته
 
-## Slide 5: **how to define a class (كيف تُعرِّف صنفًا)** — مراجعة
+## Slide 5: **how to define a class** (الشريحة 5: كيف تُعرِّف صنفًا (مراجعة))
 
 ```python
 class Animal(object):
@@ -69,7 +69,7 @@ class Animal(object):
 myanimal = Animal(3)
 ```
 
-## Slide 6: **getters (دوال الجلب)** و**setters (دوال التعيين)**
+## Slide 6: **getters****setters** (الشريحة 6: دوال الجلب (Getters) ودوال التعيين)
 
 ```python
 class Animal(object):
@@ -83,7 +83,7 @@ class Animal(object):
 
 - يجب استخدام دوال الجلب ودوال التعيين خارج الصنف للوصول إلى سمات البيانات
 
-## Slide 7: **getter and setter methods, continued (تتمة)**
+## Slide 7: **getter and setter methods, continued** (الشريحة 7: دوال الجلب ودوال التعيين (تتمة))
 
 ```python
 class Animal(object):
@@ -109,7 +109,7 @@ class Animal(object):
 
 - يجب استخدام دوال الجلب ودوال التعيين خارج الصنف للوصول إلى سمات البيانات
 
-## Slide 8: **instance (النسخة)** و**dot notation (صيغة النقطة)** — مراجعة
+## Slide 8: **instance****dot notation** (الشريحة 8: النسخة (instance) وصيغة النقطة (مراجعة))
 
 - **instantiation (إنشاء نسخة)** يُنشئ نسخة من كائن:
 
@@ -124,7 +124,7 @@ a.age
 a.get_age()
 ```
 
-## Slide 9: **information hiding (إخفاء المعلومات)**
+## Slide 9: **information hiding** (الشريحة 9: إخفاء المعلومات)
 
 - قد يغيّر كاتب تعريف الصنف أسماء متغيّرات سمات البيانات:
 
@@ -144,7 +144,7 @@ class Animal(object):
   - شيفرة سهلة الصيانة
   - يمنع الأخطاء
 
-## Slide 10: **changing the internal representation (تغيير التمثيل الداخلي)**
+## Slide 10: **changing the internal representation** (الشريحة 10: تغيير التمثيل الداخلي)
 
 ```python
 class Animal(object):
@@ -169,7 +169,7 @@ a.age         # error
 
 > **ملاحظة المترجم:** السطر `return "animal:"+str(self.name)+":"+str(self.age)` في `__str__` هو منقول حرفيًّا من الملف الأصلي، وهو يُشير إلى `self.age` رغم إعادة تسمية السمة إلى `years`. هذا تعارض موجود في مادة MIT نفسها، ونُقل كما هو دون تصحيح؛ أي أن `__str__` في هذه النسخة يرفع `AttributeError`. (انظر exercise 19 في ملف الشيفرة.)
 
-## Slide 11: **Python is not good at information hiding (بايثون ليست متقنة في إخفاء المعلومات)**
+## Slide 11: **Python is not good at information hiding** (الشريحة 11: بايثون ليست متقنة في إخفاء المعلومات)
 
 - تتيح لك الوصول إلى البيانات من خارج تعريف الصنف:
 
@@ -191,7 +191,7 @@ a.size = "tiny"
 
 - ليس من الأسلوب الجيد أن تفعل أيًّا من هذه!
 
-## Slide 12: **using our new class (استخدام صنفنا الجديد)**
+## Slide 12: **using our new class** (الشريحة 12: استخدام صنفنا الجديد)
 
 ```python
 def animal_dict(L):
@@ -208,7 +208,7 @@ def animal_dict(L):
 L = [2,5,'a',-5,0]
 ```
 
-## Slide 13: **using our new class (تتمة)**
+## Slide 13: **using our new class** (الشريحة 13: استخدام صنفنا الجديد (تتمة))
 
 - بايثون لا تعرف كيف تنادي `print` **recursively (بصورة استدعائية)**
 
@@ -231,7 +231,7 @@ print(animals)
 
 > **ملاحظة المترجم:** لتنسيق النص المستخرَج، ظهر في وثيق الصنف في هذه الشريحة «A key in d is all non-negative ints n L» بينما في الشريحة السابقة «in L.» — النقص الأول خطأ في الأصل المطبوع، وقد نُقل كما هو.
 
-## Slide 14: **using our new class (تتمة)**
+## Slide 14: **using our new class** (الشريحة 14: استخدام صنفنا الجديد (تتمة))
 
 ```python
 def animal_dict(L):
@@ -251,7 +251,7 @@ for n,a in animals.items():
     print(f'key {n} with val {a}')
 ```
 
-## Slide 15: **you try it (جرّب بنفسك!)**
+## Slide 15: **you try it** (الشريحة 15: جرّب بنفسك!)
 
 - اكتب دالة تفي بهذه المواصفة
 
@@ -281,17 +281,17 @@ for i in animals:
 - لاحظ أن هذا يطبع قائمة من **animal objects (كائنات الحيوان)**
 - هذه الحلقة تطبع الحيوانات منفردة
 
-## Slide 16: **big idea (الفكرة الكبرى)**
+## Slide 16: **big idea** (الشريحة 16: الفكرة الكبرى)
 
 - الوصول إلى سمات البيانات (الأشياء المعرَّفة بـ `self.xxx`) **عن طريق الدوال** — هذا أسلوب أفضل.
 
-## Slide 17: **hierarchies (التسلسلات الهرمية)**
+## Slide 17: **hierarchies** (الشريحة 17: التسلسلات الهرمية)
 
 > **ملاحظة المترجم:** هذه الشريحة الخالصة رسم لمخطط هرمي، والمحتوى المرئي منها صور لمصادرها غير معروفة وهي مستثناة من رخصة CC حسب تنويه حقوق النشر:
 > "Images © sources unknown. All rights reserved. This content is excluded from our Creative Commons license."
 > لذلك لم تُنشر الصور، ولا يمكنني وصف المخطط المرئي. المحتويات النصية للشرائح المجاورة (18) تعطي التسلسل الهرمي نفسه: `Animal` ← `Person` ← `Student`، و`Animal` ← `Cat`، و`Animal` ← `Rabbit`.
 
-## Slide 18: **hierarchies**
+## Slide 18: **hierarchies** (الشريحة 18: التسلسلات الهرمية)
 
 - **Parent class (صنف الأب)** — أي **superclass (الصنف الأعلى)**
 - **Child class (صنف الابن)** — أي **subclass (الصنف الأدنى)**
@@ -308,7 +308,7 @@ for i in animals:
 - `Cat` — ابن `Animal`
 - `Rabbit` — ابن `Animal`
 
-## Slide 19: **inheritance: **parent class (صنف الأب)****
+## Slide 19: **inheritance: **parent class**** (الشريحة 19: الوراثة: صنف الأب)
 
 ```python
 class Animal(object):
@@ -332,11 +332,11 @@ class Animal(object):
         return "animal:"+str(self.name)+":"+str(self.age)
 ```
 
-## Slide 20: **child class (الصنف الابن)** `Cat`
+## Slide 20: **child class**`Cat` (الشريحة 20: الصنف الابن `Cat`)
 
 > **ملاحظة المترجم:** نص هذه الشريحة المستخرَج هو العنوان فقط: "SUBCLASS CAT". الكود المعروض على الشريحة (تعريف `class Cat(Animal)` مع `speak` و`__str__`) يظهر كاملًا على الشريحة التالية، وكُتب هنا إحالةً إليها.
 
-## Slide 21: **inheritance: child class**
+## Slide 21: **inheritance: child class** (الشريحة 21: الوراثة: الصنف الابن)
 
 ```python
 class Cat(Animal):
@@ -352,18 +352,18 @@ class Cat(Animal):
 - نسخة من نوع `Animal` ترفع خطأ إذا استُدعيت بالدالة الجديدة في `Cat`
 - `__init__` ليست مفقودة، بل يستخدم نسخة `Animal`
 
-## Slide 22: **which method gets used? (أي دالة تُستخدم؟)**
+## Slide 22: **which method gets used?** (الشريحة 22: أي دالة تُستخدم؟)
 
 - يمكن أن يحتوي الصنف الابن على دوال لها نفس اسم دوال الصنف الأعلى
 - لنسخة من صنف ما، ابحث عن اسم الدالة في تعريف الصنف الحالي
 - إذا لم يُعثر عليه، ابحث عن اسم الدالة صعودًا في التسلسل الهرمي (في الصنف الأب، ثم الجد، وهكذا)
 - استخدم أول دالة تصعد في التسلسل الهرمي وتجدها بهذا الاسم
 
-## Slide 23: **child class `Person`**
+## Slide 23: **child class `Person`** (الشريحة 23: الصنف الابن `Person`)
 
 > **ملاحظة المترجم:** نص هذه الشريحة المستخرَج هو العنوان فقط: "SUBCLASS PERSON". التعريف الكامل يظهر على الشريحة التالية.
 
-## Slide 24: **defining `Person` (تعريف Person)**
+## Slide 24: **defining `Person`** (الشريحة 24: تعريف `Person`)
 
 ```python
 class Person(Animal):
@@ -390,7 +390,7 @@ class Person(Animal):
         return "person:"+str(self.name)+":"+str(self.age)
 ```
 
-## Slide 25: **you try it**
+## Slide 25: **you try it** (الشريحة 25: جرّب بنفسك!)
 
 - اكتب دالة وفق هذه المواصفة
 
@@ -416,16 +416,16 @@ make_pets(d)
 james:fluffsphere
 ```
 
-## Slide 26: **big idea**
+## Slide 26: **big idea** (الشريحة 26: الفكرة الكبرى)
 
 - يمكن للصنف الابن أن يستخدم سمات الصنف الأب، أو يتجاوز سمات الصنف الأب، أو يعرّف سمات جديدة.
 - السمات إمّا بيانات وإمّا دوال.
 
-## Slide 27: **child class `Student`**
+## Slide 27: **child class `Student`** (الشريحة 27: الصنف الابن `Student`)
 
 > **ملاحظة المترجم:** نص هذه الشريحة المستخرَج هو العنوان فقط: "SUBCLASS STUDENT". التعريف الكامل يظهر على الشريحة التالية.
 
-## Slide 28: **defining `Student`**
+## Slide 28: **defining `Student`** (الشريحة 28: تعريف `Student`)
 
 ```python
 import random
@@ -453,11 +453,11 @@ class Student(Person):
         return "student:"+str(self.name)+":"+str(self.age)+":"+str(self.major)
 ```
 
-## Slide 29: **child class `Rabbit`**
+## Slide 29: **child class `Rabbit`** (الشريحة 29: الصنف الابن `Rabbit`)
 
 > **ملاحظة المترجم:** نص هذه الشريحة المستخرَج هو العنوان فقط: "SUBCLASS RABBIT". التعريف الكامل يظهر على الشريحة التالية.
 
-## Slide 30: **class variables (متغيّرات الصنف)** والصنف الابن `Rabbit`
+## Slide 30: **class variables**`Rabbit` (الشريحة 30: متغيّرات الصنف (Class Variables) والصنف الابن `Rabbit`)
 
 - **class variables (متغيّرات الصنف)** وقيمها مشتركة بين كل نسخ الصنف
 
@@ -475,7 +475,7 @@ class Rabbit(Animal):
 
 - استُخدم `tag` لإعطاء معرّف (id) فريد لكل نسخة جديدة من `Rabbit`
 
-## Slide 31: **reviewing `__init__` in `Rabbit` (مراجعة)**
+## Slide 31: **reviewing `__init__` in `Rabbit`** (الشريحة 31: مراجعة لـ `__init__` في `Rabbit`)
 
 ```python
 def __init__(self, age, parent1=None,parent2=None):
@@ -504,7 +504,7 @@ r1 = Rabbit(8)
 
 > **ملاحظة المترجم:** القيم `2` و`1` في هذا الجدول هي حالة `Rabbit.tag` بعد الزيادة، والمُسجَّلة في الملف الأصلي خارج جدول الذاكرة. رتّبتُها هنا في جدول واحد لإبراز العلاقة بينها؛ القيم نفسها منقولة كما هي.
 
-## Slide 32: **reviewing `__init__` in `Rabbit` (تتمة)**
+## Slide 32: **reviewing `__init__` in `Rabbit`** (الشريحة 32: مراجعة لـ `__init__` في `Rabbit` (تتمة))
 
 ```python
 def __init__(self, age, parent1=None,parent2=None):
@@ -536,7 +536,7 @@ r2 = Rabbit(6)
 | `r2` — Parent2 | `None` |
 | `r2` — Rid | `2` |
 
-## Slide 33: **reviewing `__init__` in `Rabbit` (تتمة)**
+## Slide 33: **reviewing `__init__` in `Rabbit`** (الشريحة 33: مراجعة لـ `__init__` في `Rabbit` (تتمة))
 
 ```python
 def __init__(self, age, parent1=None,parent2=None):
@@ -573,7 +573,7 @@ r3 = Rabbit(10)
 | `r3` — Parent2 | `None` |
 | `r3` — Rid | `3` |
 
-## Slide 34: **getters (دوال الجلب)** في `Rabbit`
+## Slide 34: **getters**`Rabbit` (الشريحة 34: دوال الجلب في `Rabbit`)
 
 ```python
 class Rabbit(Animal):
@@ -596,7 +596,7 @@ class Rabbit(Animal):
         return self.parent2
 ```
 
-## Slide 35: **working with your own types (العمل مع أنواعك الخاصة)**
+## Slide 35: **working with your own types** (الشريحة 35: العمل مع أنواعك الخاصة)
 
 ```python
 def __add__(self, other):
@@ -619,7 +619,7 @@ r4 = r1 + r2
 - في `r4` تكون `self` أحد الوالدين و`other` هو الوالد الآخر
 - في `__init__`، يكون `parent1` و`parent2` من نوع `Rabbit`
 
-## Slide 36: **reviewing `__init__` in `Rabbit` مع `+`**
+## Slide 36: **reviewing `__init__` in `Rabbit` `+`** (الشريحة 36: مراجعة لـ `__init__` في `Rabbit` مع `+`)
 
 ```python
 def __init__(self, age, parent1=None,parent2=None):
@@ -661,7 +661,7 @@ r4 = r1 + r2
 | `r4` — Parent2 | obj bound to r2 |
 | `r4` — Rid | `4` |
 
-## Slide 37: **special method to compare two rabbits (دالة خاصة لمقارنة أرنبين)**
+## Slide 37: **special method to compare two rabbits** (الشريحة 37: دالة خاصة لمقارنة أرنبين)
 
 - قرر أن الأرنبَين متساويَان إذا كان لهما الوالدان نفسهما
 
@@ -679,12 +679,12 @@ def __eq__(self, other):
 
 > **ملاحظة المترجم:** في الكود أعلاه يستعمل النص الأصلي `self.p1` و`oth.p1` بينما تعريف الصنف يستعمل `self.parent1` و`other`؛ وقد نُقل الكود كما هو في الأصل مع الإبقاء على `oth` دون تصحيح. (وفي ملفات الشيفرة المرافقة لهذه المحاضرة أُعيدت صياغة هذا التباين إلى `self.parent1` و`other.parent1`.)
 
-## Slide 38: **big idea**
+## Slide 38: **big idea** (الشريحة 38: الفكرة الكبرى)
 
 - متغيّرات الصنف (class variables) مشتركة بين كل النسخ.
 - إذا غيّرتها نسخة واحدة، فهي تتغيّر لكل النسخ.
 
-## Slide 39: **object oriented programming (البرمجة كائنية التوجه)**
+## Slide 39: **object oriented programming** (الشريحة 39: البرمجة الكائنية التوجه)
 
 - أنشئ مجموعات بياناتك الخاصة
 - نظّم المعلومات
@@ -695,7 +695,7 @@ def __eq__(self, other):
   - أصناف الأبناء ترث البيانات والدوال من أصناف الآباء
 - مثل الدوال تمامًا، الأصناف آلية **decomposition (التفكيك)** **abstraction (والتجريد)** في البرمجة
 
-## Slide 40: **MIT OpenCourseWare**
+## Slide 40: **MIT OpenCourseWare** (الشريحة 40: MIT OpenCourseWare)
 
 - <https://ocw.mit.edu>
 - 6.100L Introduction to Computer Science and Programming Using Python — Fall 2022

@@ -2,7 +2,7 @@
 title: "عقد الواجهة كما يراه العميل"
 ---
 
-## عميل مبنيّ على العقد
+## A client built on the contract (عميل مبنيّ على العقد)
 
 ```ts
 export const useApiClient = ({ isBlob = false }: { isBlob?: boolean } = {}) => {
@@ -27,13 +27,13 @@ export const useApiClient = ({ isBlob = false }: { isBlob?: boolean } = {}) => {
 
 **`api`** هي الدالة التي تنفّذ الطلب فعلًا. وهنا يظهر الرمز: `const token = await getToken()` من Clerk قبل كل طلب، ثم `Authorization: Bearer`. لا يكتب أي مكوّن في الواجهة كود مصادقة، ولا يعرف أحد من أين يأتي الرمز.
 
-## ما يعنيه هذا عمليًا
+## What this means in practice (ما يعنيه هذا عمليًا)
 
 لو تغيّر حقل في `CreateTodoPayload` في العقد، فالواجهة الأمامية لا تُبنى. هذا هو الفرق بين عقد يُكتب في وثيقة وعقد يُنفَّذ في المُصرِّف: الأول يُنسى، والثاني يمنع البناء.
 
 وهذا سبب وجود العقد في حزمة مستقلة داخل المستودع (`packages/openapi`) بدلًا من تعريفه في الخلفية وحدها: كل من الخلفية والواجهة يستورد نفس الملف.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: عقد الواجهة كما يراه العميل](https://www.youtube.com/watch?v=wdoIff5GjFc&t=286s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

@@ -64,11 +64,11 @@ FETCH FIRST 2 ROWS WITH TIES;
 
 ![تظهر أيضًا صفوف إضافية بالقيم نفسها](https://df.webontwerp.ucll.be/images/database-foundations/sql-limit-1-withties.webp)
 
-## تمارين
+## Exercises (تمارين)
 
 كم عدد النقاط التي ينسّقها كل منسّق؟ اسرد جميع المنسّقين الذين ينسّقون رابع أكبر عدد من النقاط.
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT coordinator, SUM(credits) AS number_of_credits_coordinated

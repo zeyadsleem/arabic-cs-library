@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=885s"
 ---
 
-## رفع مرفق
+## Uploading an attachment (رفع مرفق)
 
 ```go
 func (r *TodoRepository) UploadTodoAttachment(
@@ -66,7 +66,7 @@ func (r *TodoRepository) UploadTodoAttachment(
 
 `RETURNING *` هنا أيضًا، فيعود المرفق بمعرّفه وطوابع وقته كما استقرّا في الجدول.
 
-## قراءة مرفق واحد
+## Reading one attachment (قراءة مرفق واحد)
 
 ```go
 func (r *TodoRepository) GetTodoAttachment(
@@ -105,7 +105,7 @@ func (r *TodoRepository) GetTodoAttachment(
 }
 ```
 
-## قراءة مرفقات مهمة
+## Reading the attachments of a task (قراءة مرفقات مهمة)
 
 ```go
 func (r *TodoRepository) GetTodoAttachments(
@@ -144,7 +144,7 @@ func (r *TodoRepository) GetTodoAttachments(
 
 الترتيب `created_at DESC` لأنّ آخر ما رُفع هو ما يهمّ المستخدم أولًا.
 
-## حذف مرفق
+## Deleting an attachment (حذف مرفق)
 
 ```go
 func (r *TodoRepository) DeleteTodoAttachment(
@@ -178,7 +178,7 @@ func (r *TodoRepository) DeleteTodoAttachment(
 
 لاحظ الفرق عن `DeleteTodo`: هنا صفر صفوف متأثّرة يعني `attachment not found` كخطأ تطبيقي بالرمز نفسه الذي استُخدم في المهام. وهنا يظهر سبب إضافة `DeleteObject` في عميل S3: حذف الصفّ من قاعدة البيانات لا يحرّر بايتًا واحدًا في التخزين. الخدمة تنادي الاثنين: تُفرّغ التخزين ثم تحذف الصفّ، حتى لا يبقى ملف يتيم يدفع صاحبه ثمن تخزينه.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: مستودع المرفقات وخدمتها](https://www.youtube.com/watch?v=ANSO2Y9szJI&t=885s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

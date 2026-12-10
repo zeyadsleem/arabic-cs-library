@@ -1,10 +1,10 @@
 ---
-title: "النسخ المتماثل المتدفّق"
+title: "Streaming Replication (النسخ المتماثل المتدفّق)"
 lang: ar
 source: https://www.interdb.jp/pg/pgsql11/index.html
 ---
 
-# 11.1. بدء النسخ المتماثل المتدفّق
+# 11.1. Starting the Streaming Replication (بدء النسخ المتماثل المتدفّق)
 
 في النسخ المتماثل المتدفّق، تعمل ثلاثة أنواع من العمليات تعاونيًا:
 
@@ -18,7 +18,7 @@ source: https://www.interdb.jp/pg/pgsql11/index.html
 
 ![](/images/postgres-internals/pgsql11-fig-11-01.webp)
 
-#### الشكل 11.1. تسلسل بدء النسخ المتماثل المتدفّق.
+#### Figure 11.1. SR startup sequence. (الشكل 11.1. تسلسل بدء النسخ المتماثل المتدفّق.)
 
 - (1) تشغيل الخادمين الأساسي والاحتياطي.
 - (2) يبدأ الخادم الاحتياطي عملية startup.
@@ -50,7 +50,7 @@ testdb=# SELECT application_name,state FROM pg_stat_replication;
 
 كما هو موضّح أعلاه، تعمل عمليتا walsender لإرسال بيانات WAL لخادمي النسخ الاحتياطي المتصلين، وتعمل عملية أخرى لإرسال جميع ملفات تجمّع قاعدة البيانات من أجل أداة [pg_basebackup](http://www.postgresql.org/docs/current/static/app-pgbasebackup.html).
 
-## 11.1.1. ماذا يحدث عندما يُعاد تشغيل الخادم الاحتياطي بعد توقّف طويل؟
+## 11.1.1. What Happens When a Standby Server Restarts After a Long Downtime? (ماذا يحدث عندما يُعاد تشغيل الخادم الاحتياطي بعد توقّف طويل؟)
 
 في الإصدار 9.3 أو أقدم، لا يستطيع الخادم الاحتياطي اللحاق بالخادم الأساسي إذا كانت قطع WAL المطلوبة قد أُعيد تدويرها بالفعل على الخادم الأساسي.
 
@@ -58,7 +58,7 @@ testdb=# SELECT application_name,state FROM pg_stat_replication;
 
 وفي الإصدار 9.4 أو أحدث، يمكن لـ**فتحات النسخ** (replication slots) منع هذه المشكلة. وفتحة النسخ ميزة توسّع مرونة إرسال بيانات WAL. راجع القسم 11.4 للتفاصيل.
 
-# 11.2. كيفية تنفيذ النسخ المتماثل المتدفّق
+# 11.2. How to Conduct Streaming Replication (كيفية تنفيذ النسخ المتماثل المتدفّق)
 
 يتضمّن النسخ المتماثل المتدفّق جانبين رئيسيين: شحن السجلات ومزامنة قاعدة البيانات.
 
@@ -74,7 +74,7 @@ testdb=# SELECT application_name,state FROM pg_stat_replication;
 - 11.2.3. التعامل مع الأعطال في النسخ المتماثل المتزامن
 - 11.2.4. التعارضات
 
-## 11.2.1. التواصل بين الخادم الأساسي وخادم احتياطي متزامن
+## 11.2.1. Communication Between a Primary and a Synchronous Standby (التواصل بين الخادم الأساسي وخادم احتياطي متزامن)
 
 لنفترض أن الخادم الاحتياطي في وضع النسخ المتماثل المتزامن، وأن المعلمة [hot_standby](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-HOT-STANDBY) معطّلة، وأن [wal_level](https://www.postgresql.org/docs/current/runtime-config-wal.html#GUC-WAL-LEVEL) مضبوطة على ‘*replica*’. وإعداد الخادم الأساسي كما يلي:
 
@@ -90,7 +90,7 @@ wal_level = replica
 
 ![](/images/postgres-internals/pgsql11-fig-11-02.webp)
 
-#### الشكل 11.2. مخطط تسلسل التواصل في النسخ المتماثل المتدفّق.
+#### Figure 11.2. Streaming Replication's communication sequence diagram. (الشكل 11.2. مخطط تسلسل التواصل في النسخ المتماثل المتدفّق.)
 
 - (1) تكتب العملية الخلفية بيانات WAL وتدفعها إلى ملف قطعة WAL بتنفيذ XLogInsert() وXLogFlush().
 - (2) ترسل عملية walsender بيانات WAL من قطعة WAL إلى عملية walreceiver.
@@ -146,7 +146,7 @@ testdb=# SELECT application_name AS host,
 
 تُضبط فترة نَبْضة القلب بالمعلمة [wal_receiver_status_interval](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-WAL-RECEIVER-STATUS-INTERVAL) (الافتراضي: 10 ثوانٍ).
 
-## 11.2.2. اكتشاف أعطال خوادم النسخ الاحتياطي
+## 11.2.2. Detecting Failures of Standby Servers (اكتشاف أعطال خوادم النسخ الاحتياطي)
 
 يستخدم النسخ المتماثل المتدفّق إجراءين شائعين لاكتشاف الأعطال:
 
@@ -157,7 +157,7 @@ testdb=# SELECT application_name AS host,
 
 ولا يكون اكتشاف العطل فوريًا دائمًا، وقد يتضمن تأخرًا زمنيًا وفقًا لسبب العطل.
 
-## 11.2.3. التعامل مع الأعطال في النسخ المتماثل المتزامن
+## 11.2.3. Handling Failures in Synchronous Replication (التعامل مع الأعطال في النسخ المتماثل المتزامن)
 
 يكون سلوك الخادم الأساسي بالغ الأهمية عند تعطّل خادم احتياطي متزامن.
 
@@ -179,7 +179,7 @@ $ pg_ctl -D $PGDATA reload
 
 لا يؤثر هذا الإجراء في العملاء المتصلين. فيواصل الخادم الأساسي معالجة المعاملات، وتبقى جميع الجلسات بين العملاء وعملياتها الخلفية.
 
-## 11.2.4. التعارضات
+## 11.2.4. Conflicts (التعارضات)
 
 في النسخ المتماثل المتدفّق، يمكن للخوادم الاحتياطية تنفيذ أوامر SELECT بشكل مستقل عن الخادم الأساسي. ومع ذلك، قد تنشأ تعارضات بين الخادم الاحتياطي والخادم الأساسي في ظروف معينة، ما قد يؤدي إلى أخطاء.
 
@@ -187,7 +187,7 @@ $ pg_ctl -D $PGDATA reload
 
 ![](/images/postgres-internals/pgsql11-fig-11-03.webp)
 
-#### الشكل 11.3. تعارض ناتج عن DROP TABLE.
+#### Figure 11.3. Conflict caused by DROP TABLE. (الشكل 11.3. تعارض ناتج عن DROP TABLE.)
 
 - (1) يحدّد الخادم الاحتياطي جدولًا.
 - (2) يُسقط الخادم الأساسي الجدول الذي يحدّده الخادم الاحتياطي حاليًا.
@@ -253,7 +253,7 @@ DETAIL:  User query might have needed to see row versions that must be removed.
 
 تكون التعارضات الناتجة عن معالجة VACUUM مزعجة بشكل خاص لأنها تحدث أثناء أوامر VACUUM الصريحة وعمليات vacuum التلقائي أيضًا (الموصوفة في القسم 6.5).
 
-### 11.2.4.1. تخفيف التعارضات الناتجة عن الأقفال
+### 11.2.4.1. Mitigating Conflicts Caused by Locking (تخفيف التعارضات الناتجة عن الأقفال)
 
 على خوادم النسخ الاحتياطي، تقلّل زيادة قيمتي [max_standby_archive_delay](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-MAX-STANDBY-ARCHIVE-DELAY) و[max_standby_streaming_delay](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-MAX-STANDBY-STREAMING-DELAY) (الافتراضي: 30 ثانية) التعارضات. ويتيح هذان الإعدادان للخادم الاحتياطي تأخير إعادة تنفيذ بيانات WAL، ما يقلّل احتمال الأخطاء.
 
@@ -263,7 +263,7 @@ DETAIL:  User query might have needed to see row versions that must be removed.
 
 ويجب على المسؤولين ضبط هاتين المعلمتين مع الموازنة الدقيقة بين هذه المقايضات التشغيلية.
 
-### 11.2.4.2. تجنّب التعارضات الناتجة عن معالجة vacuum
+### 11.2.4.2. Avoiding Conflicts Caused by Vacuum Processing (تجنّب التعارضات الناتجة عن معالجة vacuum)
 
 على الخادم الأساسي، يؤدي ضبط المعلمة [hot_standby_feedback](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-HOT-STANDBY-FEEDBACK) (الافتراضي: معطّلة) على “on” إلى تجنّب التعارضات الناتجة عن vacuum. واستنادًا إلى حالة الخادم الاحتياطي، يؤخّر الخادم الأساسي حذف البيانات التي لا يزال الخادم الاحتياطي بحاجة إليها.
 
@@ -304,7 +304,7 @@ confl_active_logicalslot | 0
 
 [^1]: حالة التعارض هذه سمة تصميمية مقصودة لتوفير مهلة سماح تمنع أخطاء الاستعلامات الفورية على الخادم الاحتياطي. فعندما يُسقط الخادم الأساسي كائنات يصل إليها الخادم الاحتياطي حاليًا، يدخل النسخ المتماثل المتدفّق في حالة التعارض هذه. ولإعلام خوادم النسخ الاحتياطي بهذه الحالة، يسجّل PostgreSQL الحصول على أقفال الوصول الحصري في XLOG. ولاحظ أن هذه السجلات تُنشأ خصيصًا من أجل النسخ المتماثل وليس من أجل الاستعادة القياسية. ونتيجة لذلك، لا ينشئها PostgreSQL إذا كان wal_level مضبوطًا على minimal.
 
-# 11.3. إدارة خوادم احتياطية متعددة
+# 11.3. Managing Multiple-Standby Servers (إدارة خوادم احتياطية متعددة)
 
 يصف هذا القسم كيفية عمل النسخ المتماثل المتدفّق مع خوادم احتياطية متعددة.
 
@@ -314,7 +314,7 @@ confl_active_logicalslot | 0
 - 11.3.2. كيف يدير الخادم الأساسي خوادم احتياطية متعددة
 - 11.3.3. السلوك عند حدوث عطل
 
-## 11.3.1. أولوية النسخ المتماثل والحالات المتزامنة
+## 11.3.1. Replication Priority and Synchronous States (أولوية النسخ المتماثل والحالات المتزامنة)
 
 يصنّف الخادم الأساسي كل خادم احتياطي وفقًا لدوره وموثوقيته لإدارة خوادم احتياطية متعددة بكفاءة في بيئة نسخ متماثل متزامن. ويعتمد هذا التصنيف على سمتين داخليتين: **sync_priority** و**sync_state**.
 
@@ -357,7 +357,7 @@ testdb=# SELECT application_name AS host,
 (2 rows)
 ```
 
-## 11.3.2. كيف يدير الخادم الأساسي خوادم احتياطية متعددة
+## 11.3.2. How the Primary Manages Multiple-standbys (كيف يدير الخادم الأساسي خوادم احتياطية متعددة)
 
 ينتظر الخادم الأساسي استجابات ACK من الخادم الاحتياطي المتزامن وحده. فلا يؤكّد سوى كتابة الخادم الاحتياطي المتزامن لبيانات WAL ودفعها. ولذلك يضمن النسخ المتماثل المتدفّق أن يبقى الخادم الاحتياطي المتزامن وحده في حالة متسقة ومتزامنة مع الخادم الأساسي.
 
@@ -365,20 +365,20 @@ testdb=# SELECT application_name AS host,
 
 ![](/images/postgres-internals/pgsql11-fig-11-04.webp)
 
-#### الشكل 11.4. إدارة خوادم احتياطية متعددة.
+#### Figure 11.4. Managing multiple standby servers. (الشكل 11.4. إدارة خوادم احتياطية متعددة.)
 
 - (1) تواصل العملية الخلفية على الخادم الأساسي انتظار استجابة ACK من الخادم الاحتياطي المتزامن، حتى بعد استقبال ACK من الخادم المرشّح.
 - (2) بعد استقبال ACK من الخادم الاحتياطي المتزامن، تحرّر العملية الخلفية المزلاج وتُكمل المعاملة.
 
 وفي الحالة المعاكسة (وصول ACK من الخادم المتزامن قبل المرشّح)، يُكمل الخادم الأساسي الالتزام فورًا دون التحقق مما إذا كان الخادم المرشّح قد كتب بيانات WAL أو دفعها.
 
-### 11.3.2.1. النسخ المتماثل المتزامن القائم على النصاب
+### 11.3.2.1. Quorum-Based Synchronous Replication (النسخ المتماثل المتزامن القائم على النصاب)
 
 قدّم الإصدار 9.6 (2016) النسخ المتماثل المتزامن القائم على النصاب. وتتيح هذه الميزة اعتبار المعاملات ملتزمة بمجرد أن تؤكّدها مجموعة فرعية (نصاب) من خوادم النسخ الاحتياطي المتزامنة.
 
 وللنسخ المتماثل المتزامن القائم على النصاب وضعان: ANY وFIRST.
 
-#### وضع ANY
+#### ANY Mode (وضع ANY)
 
 تنسيق synchronous_standby_names في وضع ANY هو:
 
@@ -398,7 +398,7 @@ synchronous_standby_names = 'ANY 2 (standby1, standby2, standby3)'
 
 ![](/images/postgres-internals/pgsql11-fig-11-05.webp)
 
-#### الشكل 11.5. سلوك إعداد وضع ANY.
+#### Figure 11.5. Behavior of the ANY Mode Setting. (الشكل 11.5. سلوك إعداد وضع ANY.)
 
 وحالة *sync_priority* و*sync_state* لهذا الإعداد هي:
 
@@ -413,7 +413,7 @@ testdb=# SELECT application_name AS host,
 (3 rows)
 ```
 
-#### وضع FIRST
+#### FIRST Mode (وضع FIRST)
 
 تنسيق synchronous_standby_names في وضع FIRST هو:
 
@@ -433,7 +433,7 @@ synchronous_standby_names = 'FIRST 2 (standby1, standby2, standby3)'
 
 ![](/images/postgres-internals/pgsql11-fig-11-06.webp)
 
-#### الشكل 11.6. سلوك إعداد وضع FIRST.
+#### Figure 11.6. Behavior of the FIRST Mode Setting. (الشكل 11.6. سلوك إعداد وضع FIRST.)
 
 وفيما يلي حالة sync_priority وsync_state للإعداد أعلاه:
 
@@ -448,7 +448,7 @@ SELECT application_name AS host,
 (3 rows)
 ```
 
-## 11.3.3. السلوك عند حدوث عطل
+## 11.3.3. Behavior When a Failure Occurs (السلوك عند حدوث عطل)
 
 عندما يتعطّل خادم احتياطي مرشّح أو غير متزامن، ينهي الخادم الأساسي عملية walsender المتصلة بالخادم المتعطّل ويواصل كل المعالجة. وبعبارة أخرى، لا يؤثر عطل أي من نوعي الخوادم الاحتياطية في معالجة المعاملات على الخادم الأساسي.
 
@@ -456,13 +456,13 @@ SELECT application_name AS host,
 
 ![](/images/postgres-internals/pgsql11-fig-11-07.webp)
 
-#### الشكل 11.7. استبدال الخادم الاحتياطي المتزامن.
+#### Figure 11.7. Replacing of synchronous standby server. (الشكل 11.7. استبدال الخادم الاحتياطي المتزامن.)
 
 وخلافًا لعطل خادم مرشّح أو غير متزامن، يؤدي عطل خادم احتياطي متزامن إلى توقف معالجة الاستعلامات على الخادم الأساسي حتى تكتمل عملية الاستبدال. (لذلك، يُعدّ اكتشاف الأعطال وظيفة بالغة الأهمية لزيادة توافر نظام النسخ المتماثل. ويُوصف اكتشاف الأعطال في القسم التالي.)
 
 وفي كل الأحوال، إذا عمل خادم احتياطي واحد أو أكثر في الوضع المتزامن، يحتفظ الخادم الأساسي بخادم احتياطي متزامن واحد بالضبط في جميع الأوقات. ويبقى هذا الخادم الاحتياطي المتزامن في حالة متسقة ومتزامنة مع الخادم الأساسي.
 
-# 11.4. فتحات النسخ
+# 11.4. Replication Slots (فتحات النسخ)
 
 كما نوقش في القسم 11.1.1، تضمن فتحات النسخ (المُدخلة في الإصدار 9.4) الاحتفاظ بقطع WAL وإصدارات الصفوف القديمة حتى اكتمال النسخ المتماثل.
 
@@ -478,7 +478,7 @@ SELECT application_name AS host,
 - 11.4.4. بدء فتحة النسخ
 - 11.4.5. إدارة فتحات النسخ
 
-## 11.4.1. مزايا فتحات النسخ في النسخ المتماثل المتدفّق
+## 11.4.1. Advantages of Replication Slots in Streaming Replication (مزايا فتحات النسخ في النسخ المتماثل المتدفّق)
 
 في النسخ المتماثل المتدفّق، ومع أن فتحات النسخ ليست إلزامية، فإنها توفّر المزايا التالية مقارنة بـ[wal_keep_size](https://www.postgresql.org/docs/current/runtime-config-replication.html#GUC-WAL-KEEP-SIZE):
 
@@ -496,7 +496,7 @@ SELECT application_name AS host,
 - تحدّد max_slot_wal_keep_size حدًا أقصى للحجم مع السماح لفتحات النسخ بالاحتفاظ بالحد الأدنى المطلوب فقط.
 - تحدّد wal_keep_size كمية ثابتة من قطع WAL يُحتفظ بها، بصرف النظر عن الحاجة إليها.
 
-## 11.4.2. فتحات النسخ والعمليات والملفات ذات الصلة
+## 11.4.2. Replication Slots and Related Processes and Files (فتحات النسخ والعمليات والملفات ذات الصلة)
 
 تُخزَّن فتحات النسخ في منطقة الذاكرة المخصّصة ضمن الذاكرة المشتركة.
 
@@ -504,9 +504,9 @@ SELECT application_name AS host,
 
 ![](/images/postgres-internals/pgsql11-fig-11-08.webp)
 
-#### الشكل 11.8. فتحات النسخ والعمليات والملفات ذات الصلة.
+#### Figure 11.8. Replication Slots and Related Processes and Files. (الشكل 11.8. فتحات النسخ والعمليات والملفات ذات الصلة.)
 
-### 11.4.2.1. العمليات ذات الصلة
+### 11.4.2.1. Related Processes (العمليات ذات الصلة)
 
 العمليات المتعلقة بفتحات النسخ كما يلي:
 
@@ -514,14 +514,14 @@ SELECT application_name AS host,
 - **عملية نقاط التفتيش الخلفية**: تقرأ هذه العملية فتحات النسخ لتحديد ما إذا كان يمكن حذف قطع WAL أثناء نقطة التفتيش.
 - **العملية الخلفية لـPostgres**: تعرض هذه العملية معلومات الفتحة عبر عرض النظام [pg_replication_slots](https://www.postgresql.org/docs/current/view-pg-replication-slots.html).
 
-### 11.4.2.2. الملفات ذات الصلة
+### 11.4.2.2. Related Files (الملفات ذات الصلة)
 
 الملفات المتعلقة بفتحات النسخ كما يلي:
 
 - **ملفات الحالة** تحت دليل *pg_replslot*: تحفظ عمليات walsender بانتظام معلومات مفصّلة عن فتحات نسخها في ملفات الحالة في هذا الدليل. وأثناء إعادة تشغيل الخادم، يحمّل PostgreSQL هذه المعلومات مرة أخرى إلى الذاكرة لاستعادة حالة فتحات النسخ.
 - **ملفات قطع WAL** تحت دليل *pg_wal*.
 
-## 11.4.3. بنية البيانات
+## 11.4.3. Data Structure (بنية البيانات)
 
 تُعرَّف فتحات النسخ بالبنية `ReplicationSlot` في [slot.h](https://github.com/postgres/postgres/blob/master/src/include/replication/slot.h).
 
@@ -705,13 +705,13 @@ typedef struct ReplicationSlotPersistentData
 } ReplicationSlotPersistentData;
 ```
 
-## 11.4.4. بدء فتحة النسخ
+## 11.4.4. Starting Replication Slot (بدء فتحة النسخ)
 
 يوضّح الشكل 11.9 تسلسل بدء فتحة النسخ:
 
 ![](/images/postgres-internals/pgsql11-fig-11-09.webp)
 
-#### الشكل 11.9. تسلسل بدء فتحة النسخ.
+#### Figure 11.9. Starting Sequence of a Replication Slot. (الشكل 11.9. تسلسل بدء فتحة النسخ.)
 
 (1) إنشاء فتحة نسخ (فيزيائية) باستخدام الدالة [pg_create_physical_replication_slot()](https://www.postgresql.org/docs/current/functions-admin.html#FUNCTIONS-REPLICATION). وباستثناء اسم الفتحة، يضبط PostgreSQL البيانات في فتحة النسخ على قيمها الافتراضية.
 
@@ -750,7 +750,7 @@ $ pg_ctl -D $PGDATA_STANDBY reload
 
 (4) تحديث فتحة النسخ، بما في ذلك حقول مثل active_pid وrestart_lsn. (5) كتابة جزء من بيانات الفتحة المحدَّثة في الدليل pg_replslot.
 
-## 11.4.5. إدارة فتحات النسخ
+## 11.4.5. Managing Replication Slots (إدارة فتحات النسخ)
 
 بعد ضبط فتحات النسخ في الذاكرة المشتركة، تحدّث عمليات walsender الفتحات باستمرار لتعكس الحالات الحالية لخوادم النسخ الاحتياطي المقابلة.
 

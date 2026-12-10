@@ -4,11 +4,11 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_counting.html
 ---
 
-# العدّ
+# Counting (العدّ)
 
 يمل هذا الفصل موضوع العدّ: من جدول باسكال إلى التوافيق والتباديل، والنتائج غير المتباعدة، والمجموعات المتعدّدة، والبراهين التركيبيّة، ختاماً بمبدأ الاحتواء والاستبعاد.
 
-## محتوى الفصل
+## Chapter Contents (محتوى الفصل)
 
 - [مثلث باسكال الحسابي](/book/discrete-math/ch_counting/seccounting-pascal)
 - [دمج النتائج](/book/discrete-math/ch_counting/seccounting-combine-outcomes)
