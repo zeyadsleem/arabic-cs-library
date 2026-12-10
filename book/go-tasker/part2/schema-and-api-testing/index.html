@@ -29,26 +29,26 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.DID4L5Ov.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/1Gzboqvx.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.l8lXyH0O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DRBA2wwb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DrJ0Ap2r.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/vdLQJdE4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.BY3Fvemu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.DmDTxUfV.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BzK2Mh4a.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.KSlndHAV.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BlvE7cIp.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BifmVIVy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/e5tal439.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Yh9iMME1.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.8fbnYEzK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/kN7LsVKc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BtMoHQkn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BUHd1jZ3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.D0fgvcRV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdWHOUf2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
@@ -100,7 +100,7 @@
 <p><strong>المجموعة تحمل البادئة.</strong> <code>r.Group(&quot;/todos&quot;)</code> تعني أن كل ما بعدها يبدأ بـ <code>/todos</code> دون تكرار النصّ في كل سطر. والمجموعة الفرعية <code>dynamicTodo</code> تحمل <code>/:id</code>، فتصير المسارات <code>/todos/:id/comments</code> و<code>/todos/:id/attachments/:attachmentId/download</code>.</p>
 <p><strong>المصادقة على المجموعة لا على كل مسار.</strong> <code>todos.Use(auth.RequireAuth)</code> تعني أن كل نقطة تحتها محميّة، بما فيها النقاط التي ستُضاف بعد سنة. العكس، أي إضافة الوسيط مسارًا مسارًا، يجعل نسيان سطر واحد ثغرةً صامتة.</p>
 <p><strong>الأفعال HTTP بأسمائها.</strong> <code>POST</code> للإنشاء، و<code>GET</code> للقراءة، و<code>PATCH</code> للتعديل الجزئي، و<code>DELETE</code> للحذف. والمسار <code>/todos/stats</code> مُسجَّل قبل <code>/:id</code> لأنّ Echo يطابق بالترتيب: لو جاء بعده لاعتُبر <code>stats</code> معرّفًا.</p>
-<p><img src="/arabic-cs-library/images/go-tasker/part2--schema-and-api-testing--router-registration.png" alt="ملف router.go في محرّر الشيفرة عند دالة NewRouter، وفيها تسجيل الوسائط العامة ثم مجموعة المسارات /api/v1"></p>
+<p><img src="/arabic-cs-library/images/go-tasker/part2--schema-and-api-testing--router-registration.webp" alt="ملف router.go في محرّر الشيفرة عند دالة NewRouter، وفيها تسجيل الوسائط العامة ثم مجموعة المسارات /api/v1"></p>
 <h2 id="العقد-والاختبار">العقد والاختبار</h2>
 <p>بعد المسارات يُكتب عقد OpenAPI، وتُكتب مخطّطات zod التي تتحقّق من الشكل نفسه. ثم تُفتح المنصّة التفاعلية Scalar: كل نقطة تظهر بجسمها ومخطّطها، فتُجرَّب بالنداء مباشرةً بدل كتابة <code>curl</code> وتخمين سبب الرفض.</p>
 <p>هذا الترتيب مقصود: العقد لا يُكتب أولًا ثم يُطابَق الكود، بل يُشتقّ مما بُني فعلًا، ولهذا يبقى صادقًا.</p>
@@ -120,7 +120,7 @@
 			
 			<script>
 				{
-					__sveltekit_yvmm0g = {
+					__sveltekit_nuw4k5 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -128,8 +128,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DID4L5Ov.js"),
-						import("../../../../_app/immutable/entry/app.BY3Fvemu.js")
+						import("../../../../_app/immutable/entry/start.l8lXyH0O.js"),
+						import("../../../../_app/immutable/entry/app.DmDTxUfV.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],

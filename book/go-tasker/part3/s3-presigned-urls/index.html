@@ -29,26 +29,26 @@
         } catch (e) {}
       })();
     </script>
-    <link href="../../../../_app/immutable/entry/start.DID4L5Ov.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/1Gzboqvx.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.l8lXyH0O.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DRBA2wwb.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DrJ0Ap2r.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/vdLQJdE4.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.BY3Fvemu.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.DmDTxUfV.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BzK2Mh4a.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.KSlndHAV.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BlvE7cIp.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BifmVIVy.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/e5tal439.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Yh9iMME1.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.8fbnYEzK.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/kN7LsVKc.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BtMoHQkn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BUHd1jZ3.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.D0fgvcRV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DdWHOUf2.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
@@ -113,7 +113,7 @@
 }
 </code></pre>
 <p>قسمان يستحقّان الانتباه. الأول <strong>بيانات الاعتماد</strong>: المفتاح والسري يأتيان من الإعدادات (متغيّرات البيئة) لا من الكود. والثاني <strong>نقطة النهاية المخصّصة</strong>: المشروع لا يستخدم AWS فعلًا بل تخزينًا متوافقًا معه، فيُضاف <code>WithEndpointResolverWithOptions</code> ليوجّه الـ SDK إلى عنوان آخر مع توقيع للمنطقة نفسها.</p>
-<p><img src="/arabic-cs-library/images/go-tasker/part3--s3-presigned-urls--scalar-download-url.png" alt="منصّة Scalar وفيها نقطة الحصول على رابط تنزيل موقّع، مع رمز الدخول في الترويسة ومعرّفَي المهمة والمرفق"></p>
+<p><img src="/arabic-cs-library/images/go-tasker/part3--s3-presigned-urls--scalar-download-url.webp" alt="منصّة Scalar وفيها نقطة الحصول على رابط تنزيل موقّع، مع رمز الدخول في الترويسة ومعرّفَي المهمة والمرفق"></p>
 <h2 id="الرفع">الرفع</h2>
 <pre><code class="language-go"><span class="hljs-function"><span class="hljs-keyword">func</span> <span class="hljs-params">(s *S3Client)</span></span> UploadFile(ctx context.Context, bucket <span class="hljs-type">string</span>, fileName <span class="hljs-type">string</span>, file io.Reader) (<span class="hljs-type">string</span>, <span class="hljs-type">error</span>) {
 	fileKey := fmt.Sprintf(<span class="hljs-string">&quot;%s_%d&quot;</span>, fileName, time.Now().Unix())
@@ -177,7 +177,7 @@
 			
 			<script>
 				{
-					__sveltekit_yvmm0g = {
+					__sveltekit_nuw4k5 = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -185,8 +185,8 @@
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.DID4L5Ov.js"),
-						import("../../../../_app/immutable/entry/app.BY3Fvemu.js")
+						import("../../../../_app/immutable/entry/start.l8lXyH0O.js"),
+						import("../../../../_app/immutable/entry/app.DmDTxUfV.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
