@@ -16,6 +16,11 @@
           "slug": "request-lifecycle",
           "title": "رحلة الطلب داخل الخادم",
           "order": 1
+        },
+        {
+          "slug": "running-in-production",
+          "title": "النصف الثاني من الخريطة: التشغيل",
+          "order": 2
         }
       ]
     }
