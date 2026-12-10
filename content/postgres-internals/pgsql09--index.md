@@ -168,7 +168,7 @@ $$ \text{WAL segment file name} = \text{timelineId} + (\text{uint32}) \frac{\tex
 وفيما يلي مثال:
 
 ```
-testdb=# SELECT pg_xlogfile_name('1/00002D3E');  # In versions 10 or later, &#34;SELECT pg_walfile_name('1/00002D3E');&#34;
+testdb=# SELECT pg_xlogfile_name('1/00002D3E');  # In versions 10 or later, "SELECT pg_walfile_name('1/00002D3E');"
      pg_xlogfile_name
 --------------------------
  000000010000000100000000
@@ -336,8 +336,8 @@ typedef struct BkpBlock @ include/access/xlog_internal.h
   RelFileNode node;        /* relation containing block */
   ForkNumber  fork;        /* fork within the relation */
   BlockNumber block;       /* block number */
-  uint16      hole_offset; /* number of bytes before &#34;hole&#34; */
-  uint16      hole_length; /* number of bytes in &#34;hole&#34; */
+  uint16      hole_offset; /* number of bytes before "hole" */
+  uint16      hole_length; /* number of bytes in "hole" */
 
   /* ACTUAL BLOCK DATA FOLLOWS AT END OF STRUCT */
 } BkpBlock;
@@ -468,30 +468,30 @@ typedef struct XLogRecordBlockHeader
  * Additional header information when a full-page image is included
  * (i.e. when BKPBLOCK_HAS_IMAGE is set).
  *
- * The XLOG code is aware that PG data pages usually contain an unused &#34;hole&#34;
+ * The XLOG code is aware that PG data pages usually contain an unused "hole"
  * in the middle, which contains only zero bytes.  Since we know that the
- * &#34;hole&#34; is all zeros, we remove it from the stored data (and it's not counted
+ * "hole" is all zeros, we remove it from the stored data (and it's not counted
  * in the XLOG record's CRC, either).  Hence, the amount of block data actually
- * present is (BLCKSZ - <length of &#34;hole&#34; bytes>).
+ * present is (BLCKSZ - <length of "hole" bytes>).
  *
  * Additionally, when wal_compression is enabled, we will try to compress full
  * page images using one of the supported algorithms, after removing the
- * &#34;hole&#34;. This can reduce the WAL volume, but at some extra cost of CPU spent
- * on the compression during WAL logging. In this case, since the &#34;hole&#34;
+ * "hole". This can reduce the WAL volume, but at some extra cost of CPU spent
+ * on the compression during WAL logging. In this case, since the "hole"
  * length cannot be calculated by subtracting the number of page image bytes
  * from BLCKSZ, basically it needs to be stored as an extra information.
- * But when no &#34;hole&#34; exists, we can assume that the &#34;hole&#34; length is zero
+ * But when no "hole" exists, we can assume that the "hole" length is zero
  * and no such an extra information needs to be stored. Note that
  * the original version of page image is stored in WAL instead of the
  * compressed one if the number of bytes saved by compression is less than
  * the length of extra information. Hence, when a page image is successfully
  * compressed, the amount of block data actually present is less than
- * BLCKSZ - the length of &#34;hole&#34; bytes - the length of extra information.
+ * BLCKSZ - the length of "hole" bytes - the length of extra information.
  */
 typedef struct XLogRecordBlockImageHeader
 {
 	uint16		length;			/* number of page image bytes */
-	uint16		hole_offset;	/* number of bytes before &#34;hole&#34; */
+	uint16		hole_offset;	/* number of bytes before "hole" */
 	uint8		bimg_info;		/* flag bits, see below */
 
 	/*
@@ -501,7 +501,7 @@ typedef struct XLogRecordBlockImageHeader
 } XLogRecordBlockImageHeader;
 
 /* Information stored in bimg_info */
-#define BKPIMAGE_HAS_HOLE		0x01	/* page image has &#34;hole&#34; */
+#define BKPIMAGE_HAS_HOLE		0x01	/* page image has "hole" */
 #define BKPIMAGE_APPLY			0x02	/* page image should be restored
 										 * during replay */
 /* compression methods supported */
@@ -518,12 +518,12 @@ typedef struct XLogRecordBlockImageHeader
 
 ```
 /*
- * Extra header information used when page image has &#34;hole&#34; and
+ * Extra header information used when page image has "hole" and
  * is compressed.
  */
 typedef struct XLogRecordBlockCompressHeader
 {
-	uint16		hole_length;	/* number of bytes in &#34;hole&#34; */
+	uint16		hole_length;	/* number of bytes in "hole" */
 } XLogRecordBlockCompressHeader;
 ```
 
@@ -531,7 +531,7 @@ typedef struct XLogRecordBlockCompressHeader
 
 ```
 /*
- * XLogRecordDataHeaderShort/Long are used for the &#34;main data&#34; portion of
+ * XLogRecordDataHeaderShort/Long are used for the "main data" portion of
  * the record. If the length of the data is less than 256 bytes, the short
  * form is used, with a single byte to hold the length. Otherwise the long
  * form is used.
@@ -668,7 +668,7 @@ testdb=# INSERT INTO tbl VALUES ('A');
 exec_simple_query() @postgres.c
 
 (1) ExtendCLOG() @clog.c                  /* Write the state of this transaction
-                                           * &#34;IN_PROGRESS&#34; to the CLOG.
+                                           * "IN_PROGRESS" to the CLOG.
                                            */
 (2) heap_insert()@heapam.c                /* Insert a tuple, creates a XLOG record,
                                            * and invoke the function XLogInsert.
@@ -687,7 +687,7 @@ exec_simple_query() @postgres.c
                                            * the WAL buffer to WAL segment.
                                            */
 (6) TransactionIdCommitTree() @transam.c  /* Change the state of this transaction
-                                           * from &#34;IN_PROGRESS&#34; to &#34;COMMITTED&#34;
+                                           * from "IN_PROGRESS" to "COMMITTED"
                                            * on the CLOG.
                                            */
 ```

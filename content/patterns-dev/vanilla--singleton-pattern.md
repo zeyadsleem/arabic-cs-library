@@ -15,63 +15,34 @@ source: https://www.patterns.dev/vanilla/singleton-pattern/
 
 ```javascript
 class FeatureFlags {
-
 // Private static slot for the one instance
-
 static #instance = null;
-
 // Private state — invisible outside the class
-
 #flags = new Map();
-
 #loaded = false;
-
 constructor() {
-
 if (FeatureFlags.#instance) {
-
 return FeatureFlags.#instance;
-
 }
-
 FeatureFlags.#instance = this;
-
 }
-
 static getInstance() {
-
 return (FeatureFlags.#instance ??= new FeatureFlags());
-
 }
-
 async load(url) {
-
 if (this.#loaded) return;
-
 const res = await fetch(url);
-
 const data = await res.json();
-
 for (const [key, value] of Object.entries(data)) {
-
 this.#flags.set(key, value);
-
 }
-
 this.#loaded = true;
-
 }
-
 isEnabled(name) {
-
 return this.#flags.get(name) === true;
-
 }
-
 }
-
-export default FeatureFlags;
-```
+export default FeatureFlags;```
 
 هناك أمران يستحقان الانتباه. يستخدم الحقل `#instance` حقلًا ساكنًا خاصًا وفق ES2022، ولذلك لا يمكن لأي شيفرة خارجية استبداله. كما يبقي الإسناد المنطقي `??=` (ES2021) فرع التهيئة الكسولة في سطر واحد واضح — أما `getInstance()` فيعيد النسخة الموجودة أو ينشئها.
 
@@ -79,17 +50,11 @@ export default FeatureFlags;
 
 ```javascript
 import FeatureFlags from "./feature-flags.js";
-
 const flags = FeatureFlags.getInstance();
-
 await flags.load("/config/flags.json");
-
 if (flags.isEnabled("new-checkout")) {
-
 // render the new flow
-
-}
-```
+}```
 
 إذا استدعى مستدعٍ عنيد `new FeatureFlags()` مرتين، فإن الدالة المنشئة تختصر المسار وتعيد النسخة الموجودة — مع الحفاظ على هويتها وفق `===`. هذا الضمان هو جوهر النمط كله.
 
@@ -99,35 +64,20 @@ if (flags.isEnabled("new-checkout")) {
 
 ```javascript
 // feature-flags.js
-
 const flags = new Map();
-
 let loaded = false;
-
 export async function load(url) {
-
 if (loaded) return;
-
 const res = await fetch(url);
-
 const data = await res.json();
-
 for (const [key, value] of Object.entries(data)) {
-
 flags.set(key, value);
-
 }
-
 loaded = true;
-
 }
-
 export function isEnabled(name) {
-
 return flags.get(name) === true;
-
-}
-```
+}```
 
 تضمن مواصفة ESM تقييم الوحدة **مرة واحدة بالضبط** لكل نطاق واقع (realm). وكل ما يُعلن في المستوى الأعلى هو، بحكم التعريف، نسخة مفردة — تعيش المتغيرات طوال عمر سجل الوحدة، ويرى كل `import` من هذا الملف خريطة `flags` نفسها. لا توجد دالة منشئة ينبغي الدفاع عنها، ولا `getInstance` ينبغي تذكره، ولا خطر من استدعاء `new` عن طريق الخطأ.
 
@@ -150,29 +100,17 @@ return flags.get(name) === true;
 
 ```javascript
 import { container, singleton, inject } from "tsyringe";
-
 @singleton()
-
 class AnalyticsClient {
-
 track(event: string, props: Record<string, unknown>) { /* ... */ }
-
 }
-
 class CheckoutService {
-
 constructor(@inject(AnalyticsClient) private analytics: AnalyticsClient) {}
-
 complete(orderId: string) {
-
 this.analytics.track("order_completed", { orderId });
-
 }
-
 }
-
-const checkout = container.resolve(CheckoutService);
-```
+const checkout = container.resolve(CheckoutService);```
 
 توفر حاوية حقن التبعيات ضمان «نسخة واحدة في كل مكان» نفسه، لكنها تتيح للاختبارات تسجيل ربط وهمي قبل الحل. هذا التغيير الواحد يتيح اختبارات وحدات معزولة بطريقة لا يستطيع نمط مفرد مصنوع يدويًا تحقيقها.
 
@@ -182,29 +120,17 @@ const checkout = container.resolve(CheckoutService);
 
 ```javascript
 const FeatureFlagsContext = createContext(null);
-
 export function FeatureFlagsProvider({ client, children }) {
-
 return (
-
 <FeatureFlagsContext.Provider value={client}>
-
 {children}
-
 </FeatureFlagsContext.Provider>
-
 );
-
 }
-
 export function useFeatureFlag(name) {
-
 const client = useContext(FeatureFlagsContext);
-
 return client.isEnabled(name);
-
-}
-```
+}```
 
 ### المخازن الخفيفة: Zustand وJotai وValtio
 
@@ -212,17 +138,11 @@ return client.isEnabled(name);
 
 ```javascript
 import { create } from "zustand";
-
 export const useSession = create((set) => ({
-
 user: null,
-
 login: (user) => set({ user }),
-
 logout: () => set({ user: null }),
-
-}));
-```
+}));```
 
 يستطيع أي مكون قراءة الجلسة أو تحديثها من دون مزود أو استدعاء `getInstance`، كما يمكن محاكاة المخزن بسهولة في الاختبارات.
 
@@ -242,21 +162,13 @@ logout: () => set({ user: null }),
 
 ```javascript
 // Hidden dependency
-
 function processOrder(order) {
-
 Logger.getInstance().info("processing", order.id);
-
 }
-
 // Explicit — the contract is in the signature
-
 function processOrder(order, logger) {
-
 logger.info("processing", order.id);
-
-}
-```
+}```
 
 ### تسرّب الحالة على الخادم
 

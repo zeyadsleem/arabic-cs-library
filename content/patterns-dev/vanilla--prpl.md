@@ -34,25 +34,17 @@ PRPL — **الدفع، العرض، التخزين المسبق، التحمي�
 
 ```javascript
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-
-<link rel="modulepreload" href="/assets/app.js">
-```
+<link rel="modulepreload" href="/assets/app.js">```
 
 **`103 Early Hints` عبر HTTP** هو الوريث الحديث لدفع الخادم، وهو الحل الذي يعالج فعلاً مشكلة رحلات الذهاب والإياب التي كان PRPL يهتم بها. قبل أن ينتهي الخادم من إنشاء الاستجابة الكاملة، يمكنه إرسال استجابة مؤقتة `103` مع رؤوس `Link` تخبر المتصفح بما يبدأ في جلبه:
 
 ```javascript
 HTTP/1.1 103 Early Hints
-
 Link: </assets/app.js>; rel=preload; as=script
-
 Link: </assets/app.css>; rel=preload; as=style
-
 HTTP/1.1 200 OK
-
 Content-Type: text/html
-
-...
-```
+...```
 
 على عكس دفع الخادم، تترك Early Hints المتصفح مسؤولًا: يمكنه تجاهل التلميح إذا كان المورد مخزنًا بالفعل، فلا تهدر بايتات. وهي مدعومة في Chrome وEdge وFirefox، وتتاح عبر Cloudflare وFastly وVercel.
 
@@ -82,33 +74,19 @@ Content-Type: text/html
 
 ```javascript
 import { registerRoute } from "workbox-routing";
-
 import { StaleWhileRevalidate, CacheFirst } from "workbox-strategies";
-
 import { ExpirationPlugin } from "workbox-expiration";
-
 registerRoute(
-
 ({ request }) => request.destination === "script",
-
 new StaleWhileRevalidate({ cacheName: "scripts" })
-
 );
-
 registerRoute(
-
 ({ request }) => request.destination === "image",
-
 new CacheFirst({
-
 cacheName: "images",
-
 plugins: [new ExpirationPlugin({ maxEntries: 60, maxAgeSeconds: 30 * 24 * 60 * 60 })],
-
 })
-
-);
-```
+);```
 
 **الجلب المسبق للروابط على مستوى الإطار.** جلب Next.js وRemix وSvelteKit وNuxt حزم JavaScript للروابط الموجودة في إطار العرض (أو عند التحويم) كي يبدو التنقل فوريًا. لا تحتاج عادةً إلى إعداد ذلك؛ فهو مفعّل افتراضيًا. إذا كنت تبني يدويًا، فإن `` هي الأولية منخفضة المستوى.
 

@@ -35,61 +35,34 @@ source: https://www.patterns.dev/react/react-server-components/
 
 ```javascript
 // app/posts/page.tsx  -- Server Component (no directive)
-
 import LikeButton from "./LikeButton";\n
-
 export default async function Posts() {
-
 const posts = await db.posts.findMany({ orderBy: { createdAt: "desc" } });\n
-
 return (
-
 <ul>
-
 {posts.map((post) => (
-
 <li key={post.id}>
-
 <h2>{post.title}</h2>
-
 <p>{post.excerpt}</p>
-
 <LikeButton postId={post.id} initialCount={post.likes} />
-
 </li>
-
 ))}
-
 </ul>
-
 );
-
-}
-```
+}```
 
 ```javascript
 // app/posts/LikeButton.tsx
-
 "use client";
-
 import { useState } from "react";\n
-
 export default function LikeButton({ postId, initialCount }) {
-
 const [count, setCount] = useState(initialCount);
-
 return (
-
 <button onClick={() => setCount((c) => c + 1)}>
-
 Likes: {count}
-
 </button>
-
 );
-
-}
-```
+}```
 
 تُعرض القائمة بالكامل على الخادم. لا تظهر شيفرتها — استعلام قاعدة البيانات و`map` على المنشورات وJSX لكل `` — في حزمة العميل أبدًا. الشيفرة JavaScript الوحيدة التي تُرسَل هي `LikeButton` لأنها محددة بـ `'use client'`. وإذا كانت القائمة تضم 50 منشورًا، فلا ترسل إلا مقدار شيفرة زر واحد، لا خمسين.
 
@@ -114,57 +87,32 @@ Likes: {count}
 
 ```javascript
 // app/posts/actions.ts
-
 "use server";
-
 import { revalidateTag } from "next/cache";
-
 import { auth } from "@/lib/auth";\n
-
 export async function likePost(postId: string) {
-
 const user = await auth();
-
 if (!user) throw new Error("Not authenticated");\n
-
 await db.likes.create({ data: { postId, userId: user.id } });
-
 revalidateTag(\`post:\${postId}\`);
-
-}
-```
+}```
 
 ```javascript
 // app/posts/LikeButton.tsx
-
 "use client";
-
 import { useTransition } from "react";
-
 import { likePost } from "./actions";\n
-
 export default function LikeButton({ postId }) {
-
 const [isPending, startTransition] = useTransition();\n
-
 return (
-
 <button
-
 disabled={isPending}
-
 onClick={() => startTransition(() => likePost(postId))}
-
 >
-
 {isPending ? "Liking..." : "Like"}
-
 </button>
-
 );
-
-}
-```
+}```
 
 هناك أمور تحدث هنا تستحق التسمية:
 
@@ -176,39 +124,22 @@ onClick={() => startTransition(() => likePost(postId))}
 
 ```javascript
 // app/comments/CommentForm.tsx
-
 "use client";
-
 import { useActionState } from "react";
-
 import { postComment } from "./actions";\n
-
 export function CommentForm({ postId }) {
-
 const [state, formAction, isPending] = useActionState(postComment, null);\n
-
 return (
-
 <form action={formAction}>
-
 <input type="hidden" name="postId" value={postId} />
-
 <textarea name="body" required />
-
 <button disabled={isPending}>
-
 {isPending ? "Posting..." : "Post comment"}
-
 </button>
-
 {state?.error && <p>{state.error}</p>}
-
 </form>
-
 );
-
-}
-```
+}```
 
 `useActionState` أحد خطافات React 19 الجديدة، و`useFormStatus` خطاف آخر، وهو مفيد داخل زر الإرسال لمعرفة ما إذا كان النموذج الأب يرسل بياناته حاليًا.
 
@@ -224,75 +155,41 @@ return (
 
 ```javascript
 // Bad: ClientLayout imports a Server Component
-
 "use client";
-
 import ServerSidebar from "./ServerSidebar"; // ERROR\n
-
 export default function ClientLayout({ children }) {
-
 return (
-
 <div>
-
 <ServerSidebar />
-
 {children}
-
 </div>
-
 );
-
-}
-```
+}```
 
 ```python
 // Good: ClientLayout takes the Server Component as a child
-
 "use client";
-
 export default function ClientLayout({ sidebar, children }) {
-
 return (
-
 <div>
-
 {sidebar}
-
 {children}
-
 </div>
-
 );
-
 }\n
-
 // And the parent (a Server Component) composes them:
-
 // app/layout.tsx
-
 import ClientLayout from "./ClientLayout";
-
 import ServerSidebar from "./ServerSidebar";\n
-
 export default function RootLayout({ children }) {
-
 return (
-
 <html>
-
 <body>
-
 <ClientLayout sidebar={<ServerSidebar />}>{children}</ClientLayout>
-
 </body>
-
 </html>
-
 );
-
-}
-```
+}```
 
 ## حجم الحزمة في الواقع
 

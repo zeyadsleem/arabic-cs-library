@@ -17,25 +17,15 @@ source: https://www.patterns.dev/vanilla/prototype-pattern/
 
 ```javascript
 const widget = {
-
 render() {
-
 return `<div class="${this.theme}">${this.label}</div>`;
-
 },
-
 };
-
 const button = Object.create(widget);
-
 button.label = "Save";
-
 button.theme = "primary";
-
 button.render();             // "<div class=\"primary\">Save</div>"
-
-Object.getPrototypeOf(button) === widget; // true
-```
+Object.getPrototypeOf(button) === widget; // true```
 
 يمتلك `button` خاصيتين بالضبط: `label` و`theme`. توجد طريقة `render` على `widget`، لكن يستطيع `button` استدعاؤها لأن البحث يتسرب إلى أسفل السلسلة. هذا هو نمط النموذج الأولي كاملًا بصياغته في JavaScript — لا نسخة، ولا صنف، مجرد كائن يفوّض العمل إلى آخر.
 
@@ -43,31 +33,18 @@ Object.getPrototypeOf(button) === widget; // true
 
 ```javascript
 class Widget {
-
 render() {
-
 return `<div class="${this.theme}">${this.label}</div>`;
-
 }
-
 }
-
 class IconButton extends Widget {
-
 constructor({ label, theme, icon }) {
-
 super();
-
 this.label = label;
-
 this.theme = theme;
-
 this.icon = icon;
-
 }
-
-}
-```
+}```
 
 ... تستقر طريقة `render` على `Widget.prototype`، ولكل نسخة من `IconButton` سلسلة `[[Prototype]]` تنتهي بـ `IconButton.prototype → Widget.prototype → Object.prototype → null`. ويجري حل الاستدعاء `new IconButton(...).render()` عبر تلك السلسلة، تمامًا كما فعل المثال الحرفي باستخدام `Object.create`. إن `class` مجرد طريقة أكثر ملاءمة لكتابة الشيء نفسه.
 
@@ -83,17 +60,11 @@ this.icon = icon;
 
 ```javascript
 const baseConfig = {
-
 retries: 3,
-
 timeoutMs: 5000,
-
 headers: { "User-Agent": "patterns.dev" },
-
 };
-
-const prodConfig = { ...baseConfig, timeoutMs: 30_000 };
-```
+const prodConfig = { ...baseConfig, timeoutMs: 30_000 };```
 
 هذا هو النمط الذي تلجأ إليه في 90% من الوقت. تذكر فقط أن `prodConfig.headers === baseConfig.headers` — فعامل الانتشار يعمل على مستوى واحد. سيؤدي تعديل `prodConfig.headers["X-Trace"]` إلى تعديل `baseConfig.headers` أيضًا. وهذا مصدر حقيقي للأخطاء.
 
@@ -103,21 +74,13 @@ const prodConfig = { ...baseConfig, timeoutMs: 30_000 };
 
 ```javascript
 const config = {
-
 createdAt: new Date(),
-
 tags: new Set(["beta", "internal"]),
-
 endpoints: new Map([["read", "/r"], ["write", "/w"]]),
-
 };
-
 const copy = structuredClone(config);
-
 copy.tags.add("experimental");
-
-config.tags.has("experimental"); // false — independent
-```
+config.tags.has("experimental"); // false — independent```
 
 لا تنسخ الدوال أو عُقد DOM أو نسخ الأصناف؛ إذ تحصل على كائن عادي من دون نموذج أولي. تعامل معها بوصفها «نسخًا عميقًا لحالة قابلة للتسلسل»، لا «نسخًا عامًا لكائن».
 
@@ -127,13 +90,9 @@ config.tags.has("experimental"); // false — independent
 
 ```javascript
 function cloneInstance(instance) {
-
 const copy = Object.create(Object.getPrototypeOf(instance));
-
 return Object.assign(copy, structuredClone({ ...instance }));
-
-}
-```
+}```
 
 يمنحك `Object.create(proto)` كائنًا جديدًا على سلسلة النماذج الأولي الصحيحة، كي يستمر عمل `instanceof`. ويجري `structuredClone({ ...instance })` نسخًا عميقًا للخصائص الذاتية. وبدمجهما، تكون قد أعدت بناء الأصل. هذا أقرب ما يصل إليه JavaScript إلى فكرة «النموذج الأولي بوصفه قالبًا» في GoF، وهو مفيد للاحتفاظ به في جعبتك لأشياء مثل مكدسات التراجع في المحررات أو بانئات بيانات الاختبار.
 
@@ -143,35 +102,21 @@ return Object.assign(copy, structuredClone({ ...instance }));
 
 ```javascript
 <template id="card">
-
 <article class="card">
-
 <h3 class="card-title"></h3>
-
 <p class="card-body"></p>
-
 </article>
-
-</template>
-```
+</template>```
 
 ```javascript
 const cardTemplate = document.getElementById("card");
-
 function makeCard({ title, body }) {
-
 const node = cardTemplate.content.cloneNode(true);
-
 node.querySelector(".card-title").textContent = title;
-
 node.querySelector(".card-body").textContent = body;
-
 return node;
-
 }
-
-list.append(makeCard({ title: "Hello", body: "World" }));
-```
+list.append(makeCard({ title: "Hello", body: "World" }));```
 
 يُحلّل DOM للقالب مرة واحدة. وينتج `cloneNode(true)` نسخة عميقة من تلك الشجرة الفرعية من دون إعادة تحليل HTML أو تشغيل سكربتات جزء المستند. هذا هو النمط نفسه المستخدم في استنساخ كائن JavaScript — القالب هو النموذج الأولي، والعُقد الحية هي النسخ — وهو أسرع بكثير من `innerHTML = "..."` داخل حلقة.
 
@@ -181,27 +126,16 @@ list.append(makeCard({ title: "Hello", body: "World" }));
 
 ```javascript
 function buildUser(overrides = {}) {
-
 return {
-
 id: crypto.randomUUID(),
-
 email: "user@example.com",
-
 role: "viewer",
-
 createdAt: new Date(),
-
 ...overrides,
-
 };
-
 }
-
 const admin = buildUser({ role: "admin" });
-
-const banned = buildUser({ role: "viewer", bannedAt: new Date() });
-```
+const banned = buildUser({ role: "viewer", bannedAt: new Date() });```
 
 الكائن الأساسي هو النموذج الأولي. يدمج كل استدعاء الاستبدالات فوقه بعمق، أو يوزعها سطحيًا. وهذا أكثر قابلية للصيانة بصورة هائلة من إنشاء الكائن الكامل مباشرة داخل كل اختبار.
 
@@ -211,11 +145,8 @@ const banned = buildUser({ role: "viewer", bannedAt: new Date() });
 
 ```javascript
 const headers = Object.create(null);
-
 headers.toString = "I'm just a header value, not the toString method";
-
-headers["__proto__"] = "and this is just a string, not a security hole";
-```
+headers["__proto__"] = "and this is just a string, not a security hole";```
 
 يكتسب هذا الأمر أهمية كلما أتت المفاتيح من إدخال غير موثوق. مع كائن `{}` عادي، يستطيع المهاجم الذي يمكنه الكتابة إلى `__proto__` أو `constructor` أن يفسد سلسلة النماذج الأولية العالمية — وهي عائلة الأخطاء المعروفة بـ**تلوث النموذج الأولي (prototype pollution)** (وقد ظهرت ثغرات CVE حقيقية في `lodash.merge` و`set-value` و`dot-prop` ووسائط Express). و`Object.create(null)` تزيل سطح الهجوم تمامًا، إذ لا يوجد نموذج أولي يمكن تلويثه. أما إدخال المستخدم العشوائي، فالأفضل استخدام `Map`، التي لا تحمل مشكلات مفاتيح النموذج الأولي من الأساس.
 

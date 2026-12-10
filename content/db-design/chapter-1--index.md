@@ -3,54 +3,42 @@ title: "قبل ظهور أنظمة قواعد البيانات"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-1-before-the-advent-of-database-systems/
 ---
-النص الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **التزامن (concurrency):** قدرة قاعدة البيانات على السماح لعدة مستخدمين بالوصول إلى السجل نفسه دون التأثير سلبًا في معالجة المعاملات
 
-concurrency: the ability of the database to allow multiple users access to the same record without adversely affecting transaction processing
+- **عنصر البيانات (data element):** حقيقة واحدة أو قطعة معلومات واحدة
 
-data element: a single fact or piece of information
+- **عدم اتساق البيانات (data inconsistency):** حالة تتعارض فيها نسخ متعددة من البيانات نفسها
 
-data inconsistency: a situation where various copies of the same data are conflicting
+- **عزل البيانات (data isolation):** خاصية تحدد متى وكيف تصبح التغييرات التي تُجريها عملية ما مرئية للمستخدمين والأنظمة الأخرى المتزامنة
 
-data isolation: a property that determines when and how changes made by one operation become visible to other concurrent users and systems
+- **سلامة البيانات (data integrity):** المحافظة على صحة البيانات في قاعدة البيانات واتساقها وضمان ذلك
 
-data integrity: refers to the maintenance and assurance that the data in a database are correct and consistent
+- **تكرار البيانات (data redundancy):** حالة تحدث في قاعدة البيانات عندما يحتاج حقل إلى التحديث في أكثر من جدول واحد
 
-data redundancy: a situation that occurs in a database when a field needs to be updated in more than one table
+- **نهج قاعدة البيانات (database approach):** يتيح إدارة كميات كبيرة من معلومات المؤسسة
 
-database approach: allows the management of large amounts of organizational information
+- **برمجيات إدارة قواعد البيانات (database management software):** أداة برمجية قوية تتيح تخزين البيانات ومعالجتها واسترجاعها بطرق متنوعة
 
-database management software: a powerful software tool that allows you to store, manipulate and retrieve data in a variety of ways
+- **نظام الملفات (file-based system):** برنامج تطبيقي مصمَّم لمعالجة ملفات البيانات
 
-file-based system: an application program designed to manipulate data files
-```
 
 لقد قطع الطريق الذي تُدار به الحواسيب البيانات (data) مسافة طويلة خلال العقود القليلة الماضية. يعتبر مستخدمو اليوم المزاياَ العديدة لنظام قاعدة البيانات (database system) أمرًا مفروغًا منه. غير أنه لم يمض وقت طويل حتى اعتمدت الحواسيب على نهج أقل أناقة وأكثر تكلفة بكثير في إدارة البيانات، يُسمى نظام الملفات (file-based system).
 
-```sql
-Exercises
+## تمارين
 
-Discuss each of the following terms:
+1. ناقش كلًّا من المصطلحات التالية: البيانات (data)، والحقل (field)، والسجل (record)، والملف (file).
+2. ما تكرار البيانات (data redundancy)؟
+3. ناقش عيوب أنظمة الملفات.
+4. اشرح الفرق بين البيانات والمعلومات.
+5. استعن بالشكل 1.2 (أدناه) للإجابة عن الأسئلة التالية:
+   - في الجدول، كم سجلًا يحتوي الملف؟
+   - كم حقلًا في كل سجل؟
+   - ما المشكلة التي ستواجهها إن أردت إنتاج قائمة حسب المدينة؟
+   - كيف تحلّ هذه المشكلة بتعديل بنية الملف؟
+   ![الشكل 1.2. جدول التمرين 5، بقلم A. Watt.](/images/db-design/chapter-1-1-Ch1_Exercises_Figure1_1_e1409149351851.webp)
 
-data
-field
-record
-file
-
-What is data redundancy?
-Discuss the disadvantages of file-based systems.
-Explain the difference between data and information.
-Use Figure 1.2 (below) to answer the following questions.
-
-In the table, how many records does the file contain?
-How many fields are there per record?
-What problem would you encounter if you wanted to produce a listing by city?
-How would you solve this problem by altering the file structure?
-
- IMAGE1END Figure 1.2. Table for exercise #5, by A. Watt.
-```
 
 ## نظام الملفات (file-based system)
 

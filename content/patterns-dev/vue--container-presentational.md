@@ -33,21 +33,13 @@ source: https://www.patterns.dev/vue/container-presentational/
 
 ```javascript
 <!-- DogImages.vue -->
-
 <template>
-
 <img v-for="(dog, index) in dogs" :src="dog" :key="index" alt="Dog" />
-
 </template>
-
 <script setup>
-
 import { defineProps } from "vue";
-
 const { dogs } = defineProps(["dogs"]);
-
-</script>
-```
+</script>```
 
 يمكن اعتبار مكوّن `DogImages` مكوّنًا عرضيًا. والمكوّنات العرضية عادةً عديمة الحالة (stateless): فهي لا تحتوي على حالتها الخاصة، إلا إذا احتاجت إلى حالة لأغراض الواجهة. والبيانات التي تتلقّاها لا يغيّرها المكوّنات العرضية نفسها.
 
@@ -61,37 +53,21 @@ const { dogs } = defineProps(["dogs"]);
 
 ```javascript
 <!-- DogImagesContainer.vue -->
-
 <template>
-
 <DogImages :dogs="dogs" />
-
 </template>
-
 <script setup>
-
 import { ref, onMounted } from "vue";
-
 import DogImages from "./DogImages.vue";
-
 const dogs = ref([]);
-
 onMounted(async () => {
-
 const response = await fetch(
-
 "https://dog.ceo/api/breed/labrador/images/random/6"
-
 );
-
 const { message } = await response.json();
-
 dogs.value = message;
-
 });
-
-</script>
-```
+</script>```
 
 يجمع هذان المكوّنان معًا بين جعل معالجة منطق التطبيق مفصولة عن العرض ممكنة.
 
@@ -133,49 +109,29 @@ onMounted(async () => {
 
 ```javascript
 import { ref, onMounted } from "vue";
-
 export default function useDogImages() {
-
 const dogs = ref([]);
-
 onMounted(async () => {
-
 const response = await fetch(
-
 "https://dog.ceo/api/breed/labrador/images/random/6"
-
 );
-
 const { message } = await response.json();
-
 dogs.value = message;
-
 });
-
 return { dogs };
-
-}
-```
+}```
 
 باستخدام هذا الخطّاف، لم نعد بحاجة إلى مكوّن الحاوية `DogImagesContainer` المغلِّف لجلب البيانات وإرسالها إلى المكوّن العرضي `DogImages`. وبدلًا من ذلك، يمكننا استخدام هذا الخطّاف مباشرةً داخل مكوّننا العرضي `DogImages`!
 
 ```javascript
 <template>
-
 <img v-for="(dog, index) in dogs" :src="dog" :key="index" alt="Dog" />
-
 </template>
-
 <script setup>
-
 import useDogImages from "../composables/useDogImages";
-
 /* eslint-disable-next-line no-unused-vars */
-
 const { dogs } = useDogImages();
-
-</script>
-```
+</script>```
 
 باستخدام الخطّاف `useDogImages()`، فإننا ما زلنا نفصل منطق التطبيق عن العرض. فنحن نكتفي باستخدام البيانات المُعادة من الخطّاف `useDogImages`، دون تعديل تلك البيانات داخل مكوّن `DogImages`.
 

@@ -18,29 +18,17 @@ source: https://www.patterns.dev/vanilla/module-pattern/
 
 ```javascript
 // inventory.js
-
 const cache = new Map();
-
 export function get(sku) {
-
 return cache.get(sku);
-
 }
-
 export async function refresh() {
-
 const response = await fetch("/api/inventory");
-
 const items = await response.json();
-
 cache.clear();
-
 for (const item of items) cache.set(item.sku, item);
-
 }
-
-export const ready = refresh(); // top-level await also works in modules
-```
+export const ready = refresh(); // top-level await also works in modules```
 
 هناك أمران لاحظتهما. أولًا، لا يمكن بلوغ `cache` من خارج هذا الملف. لا حاجة إلى `Object.freeze` ولا حيلة إغلاق ولا اصطلاح تسمية؛ فاللغة تمنحك الخصوصية مجانًا. ثانيًا، `ready` هي نتيجة تعبير `await` على المستوى الأعلى، وهي ميزة من ES2022: إذا أراد المستورد انتظار الجلب الأولي، فيمكنه تنفيذ `await` على التصدير.
 
@@ -48,13 +36,9 @@ export const ready = refresh(); // top-level await also works in modules
 
 ```javascript
 // app.js
-
 import { get, refresh, ready } from "./inventory.js";
-
 await ready;
-
-console.log(get("ABC-123"));
-```
+console.log(get("ABC-123"));```
 
 تعد الصادرات المسماة الأسلوب الافتراضي منذ عام 2024 فصاعدًا. ولا تزال الصادرات الافتراضية موجودة (`export default Foo`) ولها مكانها، وهي أكثر نفعًا عندما يمثل الملف شيئًا واحدًا، مثل مكون React أو صنف أو نقطة دخول مكتبة. أما ملفات الأدوات متعددة الدوال، فصادراتها المسماة أسهل في إعادة الهيكلة وإزالة الشيفرة الميتة (tree shaking).
 
@@ -70,53 +54,31 @@ console.log(get("ABC-123"));
 
 ```json
 {
-
 "name": "@example/inventory",
-
 "version": "1.0.0",
-
 "type": "module",
-
 "exports": {
-
 ".": "./dist/index.js",
-
 "./schema": "./dist/schema.js",
-
 "./package.json": "./package.json"
-
 },
-
 "imports": {
-
 "#config": "./src/config.js",
-
 "#test/*": "./test/helpers/*.js"
-
 }
-
-}
-```
+}```
 
 حقل `exports` هو البديل الحديث للحقل `main`. وهو يؤدي أمرين مهمين: يتحكم في **المسارات الفرعية التي يمكن للمستهلكين استيرادها** (كل ما لم يُدرج خاص بالحزمة)، ويمكنه تعيين المسار الفرعي نفسه إلى ملفات مختلفة حسب البيئة (`import` مقابل `require`، والمتصفح مقابل node، والتطوير مقابل الإنتاج).
 
 ```javascript
 "exports": {
-
 ".": {
-
 "types":  "./dist/index.d.ts",
-
 "browser": "./dist/index.browser.js",
-
 "node":    "./dist/index.node.js",
-
 "default": "./dist/index.js"
-
 }
-
-}
-```
+}```
 
 هذه **صادرات مشروطة**. يختار وقت التشغيل أول شرط مطابق من الأعلى إلى الأسفل — لذا يهم الترتيب، وينبغي أن يأتي `"types"` أولًا لأن TypeScript يقرأه.
 
@@ -134,17 +96,11 @@ console.log(get("ABC-123"));
 
 ```javascript
 "exports": {
-
 ".": {
-
 "import": "./dist/index.mjs",
-
 "require": "./dist/index.cjs"
-
 }
-
-}
-```
+}```
 
 تؤتمت أدوات البناء (tsup وunbuild وrollup) إنشاء الحزمتين تلقائيًا.
 
@@ -154,9 +110,7 @@ console.log(get("ABC-123"));
 
 ```javascript
 <script type="module" src="/app.js"></script>
-
-<script nomodule src="/legacy-bundle.js"></script>
-```
+<script nomodule src="/legacy-bundle.js"></script>```
 
 تُعد `nomodule` خطة بديلة للمتصفحات التي لا تدعم الوحدات، وهي أقل عددًا يومًا بعد يوم؛ ويمكن لمعظم المشاريع الاستغناء عن الحزمة (bundle) القديمة تمامًا.
 
@@ -166,35 +120,20 @@ console.log(get("ABC-123"));
 
 ```javascript
 <script type="importmap">
-
 {
-
 "imports": {
-
 "lit": "https://cdn.jsdelivr.net/npm/lit@3/index.js",
-
 "@app/": "/src/app/"
-
 },
-
 "scopes": {
-
 "/legacy/": { "lit": "https://cdn.jsdelivr.net/npm/lit@2/index.js" }
-
 }
-
 }
-
 </script>
-
 <script type="module">
-
 import { LitElement } from "lit";
-
 import { Router } from "@app/router.js";
-
-</script>
-```
+</script>```
 
 تتيح لك `scopes` تجاوز التعيينات تحت بادئات URL محددة، وهو أمر مفيد عندما يحتاج جزء من تطبيقك إلى إصدار أقدم من تبعية. تتوفر خرائط الاستيراد في كل متصفح حديث منذ عام 2023.
 
@@ -204,11 +143,8 @@ import { Router } from "@app/router.js";
 
 ```javascript
 <link rel="modulepreload" href="/app.js">
-
 <link rel="modulepreload" href="/router.js">
-
-<link rel="modulepreload" href="/inventory.js">
-```
+<link rel="modulepreload" href="/inventory.js">```
 
 يجلب المتصفح الوحدات المدرجة ويحللها ويصرّفها بالتوازي مع بقية الصفحة. وحين تعمل `app.js`، تكون تبعياتها موجودة بالفعل في الذاكرة.
 
@@ -218,25 +154,15 @@ import { Router } from "@app/router.js";
 
 ```javascript
 // Route-based: load the editor only when the user navigates to /edit
-
 router.on("/edit/:id", async ({ id }) => {
-
 const { mount } = await import("./editor.js");
-
 mount(document.querySelector("#root"), { id });
-
 });
-
 // Interaction-based: load a heavy library only when the user clicks
-
 button.addEventListener("click", async () => {
-
 const { default: confetti } = await import("canvas-confetti");
-
 confetti();
-
-});
-```
+});```
 
 تعرف أدوات التجميع استدعاءات `import()` وتقسم الهدف تلقائيًا إلى حزمة (chunk) خاصة به. فكل أداة تجميع حديثة، من Vite وesbuild وRollup وwebpack وRspack، تفعل ذلك من دون إعداد.
 
@@ -244,21 +170,15 @@ confetti();
 
 ```javascript
 const [{ default: heavy }, { utils }] = await Promise.all([
-
 import("./heavy.js"),
-
 import("./utils.js"),
-
-]);
-```
+]);```
 
 كما تقبل متغيرات، ما يتيح لك حساب المسار في وقت التشغيل:
 
 ```javascript
 const lang = navigator.language.split("-")[0];
-
-const { messages } = await import(`./i18n/${lang}.js`);
-```
+const { messages } = await import(`./i18n/${lang}.js`);```
 
 كن حذرًا هنا: ستضم معظم أدوات التجميع كل ملف يطابق النمط في البناء، لأنها لا تستطيع التنبؤ بالقيمة ثابتًا. قيّد النمط، مثل استخدام مجلد معروف أو امتداد ثابت، لإبقاء عدد الحزم منطقيًا.
 
@@ -268,9 +188,7 @@ const { messages } = await import(`./i18n/${lang}.js`);
 
 ```javascript
 import config from "./config.json" with { type: "json" };
-
-import sheet  from "./styles.css"   with { type: "css" };
-```
+import sheet  from "./styles.css"   with { type: "css" };```
 
 الصيغة الديناميكية تأخذ السمات كوسيط ثانٍ:
 
@@ -313,29 +231,17 @@ const data = await import("./data.json", { with: { type: "json" } });
 
 ```javascript
 // some-feature.js
-
 export function mount(root) { /* ... */ }
-
 if (import.meta.hot) {
-
 import.meta.hot.accept((newModule) => {
-
 // Re-run with the updated implementation
-
 newModule?.mount(document.querySelector("#root"));
-
 });
-
 import.meta.hot.dispose(() => {
-
 // Tear down state before the new module takes over
-
 document.querySelector("#root").innerHTML = "";
-
 });
-
-}
-```
+}```
 
 `import.meta` هو كائن البيانات الوصفية لكل وحدة — وهو أيضًا المكان الذي تجد فيه `import.meta.url` (عنوان URL للوحدة الحالية)، وفي Node تجد `import.meta.dirname` / `import.meta.filename` (أُضيفت في Node 21+).
 
@@ -347,19 +253,12 @@ document.querySelector("#root").innerHTML = "";
 
 ```javascript
 // counter.js
-
 export let count = 0;
-
 export function inc() { count++; }
-
 // app.js
-
 import { count, inc } from "./counter.js";
-
 inc();
-
-console.log(count); // 1, not 0
-```
+console.log(count); // 1, not 0```
 
 عادةً ما يكون هذا هو السلوك الذي تريده، لكنه قد يفاجئ القادمين من CommonJS.
 

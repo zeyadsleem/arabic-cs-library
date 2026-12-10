@@ -3,37 +3,33 @@ title: "تصنيف أنظمة قواعد البيانات"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-6-classification-of-database-systems/
 ---
-المتن الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **نظام قاعدة بيانات مركزي (centralized database system):** يُخزَّن نظام إدارة قواعد البيانات وقاعدة البيانات في موقع واحد تستخدمه أنظمة أخرى عدة
 
-centralized database system: the DBMS and database are stored at a single site that is used by several other systems too
+- **نظام قاعدة بيانات موزّع (distributed database system):** تُوزَّع قاعدة البيانات نفسها وبرمجيات نظام إدارة قواعد البيانات على مواقع مختلفة متصلة بشبكة حاسوبية
 
-distributed database system: the actual database and the DBMS software are distributed from various sites that are connected by a computer network
+- **نظام قاعدة بيانات موزّع غير متجانس (heterogeneous distributed database system):** قد تستخدم المواقع المختلفة برمجيات إدارة قواعد بيانات مختلفة، لكن هناك برمجيات مشتركة إضافية تدعم تبادل البيانات بين هذه المواقع
 
-heterogeneous distributed database system: different sites might use different DBMS software, but there is additional common software to support data exchange between these sites
+- **أنظمة قواعد بيانات موزّعة متجانسة (homogeneous distributed database systems):** تستخدم برمجيات إدارة قواعد البيانات نفسها في مواقع متعددة
 
-homogeneous distributed database systems: use the same DBMS software at multiple sites
+- **نظام قاعدة بيانات متعدد المستخدمين (multiuser database system):** نظام إدارة قواعد بيانات يدعم مستخدمين عدة في الوقت نفسه
 
-multiuser database system: a database management system which supports multiple users concurrently
+- **نموذج البيانات الكائني (object-oriented data model):** نظام إدارة قواعد بيانات تُمثَّل فيه المعلومات في صورة كائنات كما تُستخدم في البرمجة الكائنية
 
-object-oriented data model: a database management system in which information is represented in the form of objects as used in object-oriented programming
+- **نظام قاعدة بيانات أحادي المستخدم (single-user database system):** نظام إدارة قواعد بيانات يدعم مستخدمًا واحدًا في كل مرة
 
-single-user database system: a database management system which supports one user at a time
+- **النماذج التقليدية (traditional models):** نماذج بيانات سبقت النموذج العلائقي
 
-traditional models: data models that preceded the relational model
-```
 
 يمكن تصنيف أنظمة إدارة قواعد البيانات (DBMS) وفق عدة معايير، مثل نموذج البيانات (data model) وعدد المستخدمين وتوزّع قاعدة البيانات، وكلها موصوفة أدناه.
 
-```sql
-Exercises
+## تمارين
 
-Provide three examples of the most popular relational databases used.
-What is the difference between centralized and distributed database systems?
-What is the difference between homogenous distributed database systems and heterogeneous distributed database systems?
-```
+1. أعطِ ثلاثة أمثلة على أشهر قواعد البيانات العلائقية المستخدمة.
+2. ما الفرق بين أنظمة قواعد البيانات المركزية والموزّعة؟
+3. ما الفرق بين أنظمة قواعد البيانات الموزّعة المتجانسة وغير المتجانسة؟
+
 
 ## التصنيف (classification) بحسب نموذج البيانات
 

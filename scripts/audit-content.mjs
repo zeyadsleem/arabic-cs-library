@@ -41,6 +41,12 @@ for (const filename of fs.readdirSync(directory).filter((file) => file.endsWith(
   summary.sections += 1;
   const document = parse(section.html);
   const text = visibleText(document);
+  // Code blocks and inline code are already dropped by visibleText(). A quoted
+  // span is the other place CJK or Cyrillic belongs: a chapter on character
+  // encoding has to print 算法, and a Go lesson quotes a Japanese string. Only
+  // unquoted prose is checked, so a stray foreign run in the text still fails.
+  const quotedSpan = /"[^"\n]{0,200}"|“[^”\n]{0,200}”|«[^»\n]{0,200}»|`[^`\n]{0,200}`/g;
+  const unquotedText = text.replace(quotedSpan, ' ');
   const patterns = {
     replacementCharacter: /\ufffd/g,
     privateUseCharacter: /[\ue000-\uf8ff]/g,
@@ -51,8 +57,9 @@ for (const filename of fs.readdirSync(directory).filter((file) => file.endsWith(
     foreignScript: /[\u3400-\u9fff\u0400-\u04ff]/g
   };
   for (const [kind, pattern] of Object.entries(patterns)) {
-    const hits = [...text.matchAll(pattern)];
-    if (hits.length) summary.issues.push({ file: filename, kind, count: hits.length, examples: hits.slice(0, 3).map((hit) => text.slice(Math.max(0, hit.index - 70), hit.index + 150).replace(/\s+/g, ' ')) });
+    const haystack = kind === 'foreignScript' ? unquotedText : text;
+    const hits = [...haystack.matchAll(pattern)];
+    if (hits.length) summary.issues.push({ file: filename, kind, count: hits.length, examples: hits.slice(0, 3).map((hit) => haystack.slice(Math.max(0, hit.index - 70), hit.index + 150).replace(/\s+/g, ' ')) });
   }
   const errors = document.querySelectorAll('.katex-error, .math-unrendered');
   summary.mathErrors += errors.length;

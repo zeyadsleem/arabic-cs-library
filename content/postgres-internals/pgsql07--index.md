@@ -18,13 +18,13 @@ source: https://www.interdb.jp/pg/pgsql07/index.html
 
 ```
 testdb=# \d tbl
-                Table &#34;public.tbl&#34;
+                Table "public.tbl"
  Column |  Type   | Collation | Nullable | Default
 --------+---------+-----------+----------+---------
  id     | integer |           | not null |
  data   | text    |           |          |
 Indexes:
-    &#34;tbl_pkey&#34; PRIMARY KEY, btree (id)
+    "tbl_pkey" PRIMARY KEY, btree (id)
 ```
 
 يحتوي الجدول ’tbl’ على 1,000 صف. ويُخزَّن الصف الأخير (id = 1000) في الصفحة الخامسة من الجدول. ويشير صف الفهرس المقابل (key = 1000) إلى هذا الصف بمعرّف TID هو ‘(5, 1)’. انظر الشكل 7.1(أ).
@@ -116,14 +116,14 @@ testdb=# UPDATE tbl SET data = 'B' WHERE id = 1000;
 
 ```
 testdb=# \d tbl
-      Table &#34;public.tbl&#34;
+      Table "public.tbl"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |
  name   | text    |
  data   | text    |
 Indexes:
-    &#34;tbl_idx&#34; btree (id, name)
+    "tbl_idx" btree (id, name)
 ```
 
 **الفهرس:** يتكوّن الفهرس ’tbl_idx’ من عمودين: ‘id’ و’name’.

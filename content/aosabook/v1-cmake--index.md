@@ -197,6 +197,4 @@ virtual const char* GetFullDocumentation()
 
 ## الحواشي
 
-1. `http://www.itk.org/`
-
 [^1]: `http://www.itk.org/`

@@ -47,15 +47,9 @@ source: https://opendatastructures.org/ods-java/8_Scapegoat_Trees.html
 
 يستغرق استدعاء $ \mathtt{rebuild(u)}$ زمنًا مقداره $ O(\ensuremath{\mathtt{size(u)}})$ . أمّا الشجرة الفرعية الناتجة فإنّ لها أصغر ارتفاع ممكن؛ إذ لا توجد شجرة ذات ارتفاع أصغر تحوي $ \mathtt{size(u)}$ عقدة.
 
-**الأقسام الفرعية**
-
 [opendatastructures.org](http://opendatastructures.org/)
 
 ## 8.1 ScapegoatTree: شجرة بحث ثنائية مع إعادة بناء جزئية
-
-**الأقسام الفرعية**
-
-# 8.1 ScapegoatTree: شجرة بحث ثنائية مع إعادة بناء جزئية
 
 إنّ ScapegoatTree هي BinarySearchTree، وهي إضافةً إلى تتبّع العدد $ \mathtt{n}$ للعقد في الشجرة، تحتفظ بعدّاد $ \mathtt{q}$ يحافظ على حدّ أعلى (upper bound) لعدد العقد.
 

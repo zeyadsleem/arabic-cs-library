@@ -3,41 +3,37 @@ title: "خصائص قاعدة البيانات وفوائدها"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-3-characteristics-and-benefits-of-a-database/
 ---
-النص الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **استراتيجيات التحكم في التزامن (concurrency control strategies):** سمات في قاعدة البيانات تتيح لعدة مستخدمين الوصول إلى العنصر نفسه من البيانات في الوقت نفسه
 
-concurrency control strategies: features of a database that allow several users access to the same data item at the same time
+- **نوع البيانات (data type):** يحدد نوع البيانات المسموح به في حقل، مثل الأعداد فقط
 
-data type: determines the sort of data permitted in a field, for example numbers only
+- **وحدانية البيانات (data uniqueness):** تضمن عدم إدخال أي تكرارات
 
-data uniqueness: ensures that no duplicates are entered
+- **قيد قاعدة البيانات (database constraint):** قيد يحدد ما يُسمح بإدخاله أو تعديله في جدول
 
-database constraint: a restriction that determines what is allowed to be entered or edited in a table
+- **البيانات الوصفية (metadata):** تعرّف البيانات والعلاقات بين الجداول في قاعدة البيانات وتصفها
 
-metadata: defines and describes the data and relationshipsbetween tables in the database
+- **صلاحيات القراءة والكتابة (read and write privileges):** القدرة على قراءة ملف وتعديله معًا
 
-read and write privileges: the ability to both read and modify a file
+- **الوصول للقراءة فقط (read-only access):** القدرة على قراءة ملف دون إجراء تغييرات
 
-read-only access: the ability to read a file but not make changes
+- **واصف لنفسه (self-describing):** يوصف نظام قاعدة البيانات بأنه «واصف لنفسه» لأنه لا يحتوي قاعدة البيانات وحدها، بل يحتوي أيضًا البيانات الوصفية (metadata) التي تعرّف البيانات والعلاقات بين الجداول في قاعدة البيانات وتصفها
 
-self-describing: a database system is referred to as self-describing because it not only contains the database itself, but also metadatawhich defines and describes the data and relationships between tables in the database
+- **العرض (view):** مجموعة جزئية من قاعدة البيانات
 
-view: a subset of the database
-```
 
 تعني إدارة المعلومات العناية بها بحيث تعمل لصالحنا وتكون مفيدة للمهام التي نؤديها. ومن خلال استخدام نظام إدارة قواعد البيانات (DBMS)، لم تعد المعلومات التي نجمعها ونضيفها إلى قاعدة بياناته عرضة للفوضى العرضية. بل تصبح أكثر إتاحةً ومندمجةً مع بقية أعمالنا. وإدارة المعلومات باستخدام قاعدة البيانات (database) تتيح لنا أن نصبح مستخدمين استراتيجيين للبيانات (data) التي لدينا.
 
-```sql
-Exercises
+## تمارين
 
-How is a DBMS distinguished from a file-based system?
-What is data independence and why is it important?
-What is the purpose of managing information?
-Discuss the uses of databases in a business environment.
-What is metadata?
-```
+1. بمَ يتميّز نظام إدارة قواعد البيانات عن نظام الملفات؟
+2. ما استقلالية البيانات (data independence) ولماذا هي مهمة؟
+3. ما الغرض من إدارة المعلومات؟
+4. ناقش استخدامات قواعد البيانات في بيئة الأعمال.
+5. ما البيانات الوصفية (metadata)؟
+
 
 غالبًا ما نحتاج إلى الوصول إلى البيانات وإعادة فرزها لمختلف الاستخدامات. وقد تشمل ذلك:
 

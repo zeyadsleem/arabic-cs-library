@@ -51,7 +51,7 @@ typedef struct SelectStmt
 	NodeTag		type;
 
 	/*
-	 * These fields are used only in &#34;leaf&#34; SelectStmts.
+	 * These fields are used only in "leaf" SelectStmts.
 	 */
 	List	   *distinctClause; /* NULL, list of DISTINCT ON exprs, or
 								 * lcons(NIL,NIL) for all (SELECT DISTINCT) */
@@ -65,7 +65,7 @@ typedef struct SelectStmt
 	List	   *windowClause;	/* WINDOW window_name AS (...), ... */
 
 	/*
-	 * In a &#34;leaf&#34; node representing a VALUES list, the above fields are all
+	 * In a "leaf" node representing a VALUES list, the above fields are all
 	 * null, and instead this field is set.  Note that the elements of the
 	 * sublists are just expressions, without ResTarget decoration. Also note
 	 * that a list element can be DEFAULT (represented as a SetToDefault
@@ -75,7 +75,7 @@ typedef struct SelectStmt
 	List	   *valuesLists;	/* untransformed list of expression lists */
 
 	/*
-	 * These fields are used in both &#34;leaf&#34; SelectStmts and upper-level
+	 * These fields are used in both "leaf" SelectStmts and upper-level
 	 * SelectStmts.
 	 */
 	List	   *sortClause;		/* sort clause (a list of SortBy's) */
@@ -226,7 +226,7 @@ typedef struct Query
 	 * The following three fields describe the contents of the RETURNING list
 	 * for INSERT/UPDATE/DELETE/MERGE. returningOldAlias and returningNewAlias
 	 * are the alias names for OLD and NEW, which may be user-supplied values,
-	 * the defaults &#34;old&#34; and &#34;new&#34;, or NULL (if the default &#34;old&#34;/&#34;new&#34; is
+	 * the defaults "old" and "new", or NULL (if the default "old"/"new" is
 	 * already in use as the alias for some other relation).
 	 */
 	char	   *returningOldAlias pg_node_attr(query_jumble_ignore);
@@ -268,11 +268,11 @@ typedef struct Query
 	 * The following two fields identify the portion of the source text string
 	 * containing this query.  They are typically only populated in top-level
 	 * Queries, not in sub-queries.  When not set, they might both be zero, or
-	 * both be -1 meaning &#34;unknown&#34;.
+	 * both be -1 meaning "unknown".
 	 */
 	/* start location, or -1 if unknown */
 	ParseLoc	stmt_location;
-	/* length in bytes; 0 means &#34;rest of string&#34; */
+	/* length in bytes; 0 means "rest of string" */
 	ParseLoc	stmt_len pg_node_attr(query_jumble_ignore);
 } Query;
 ```
@@ -425,14 +425,14 @@ testdb=# CREATE INDEX tbl_data_idx ON tbl (data);
 testdb=# INSERT INTO tbl SELECT generate_series(1,10000),generate_series(1,10000);
 testdb=# ANALYZE;
 testdb=# \d tbl
-      Table &#34;public.tbl&#34;
+      Table "public.tbl"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer | not null
  data   | integer |
 Indexes:
-    &#34;tbl_pkey&#34; PRIMARY KEY, btree (id)
-    &#34;tbl_data_idx&#34; btree (data)
+    "tbl_pkey" PRIMARY KEY, btree (id)
+    "tbl_data_idx" btree (data)
 ```
 
 محتويات القسم
@@ -1076,17 +1076,17 @@ CREATE INDEX idx_continent ON countries USING btree (continent);
 
 ```
 testdb=# \d countries
-   Table &#34;public.countries&#34;
+   Table "public.countries"
   Column   | Type | Modifiers
 -----------+------+-----------
  country   | text |
  continent | text |
 Indexes:
-    &#34;continent_idx&#34; btree (continent)
+    "continent_idx" btree (continent)
 
-testdb=# SELECT continent, count(*) AS &#34;number of countries&#34;,
-testdb-#     (count(*)/(SELECT count(*) FROM countries)::real) AS &#34;number of countries / all countries&#34;
-testdb-#       FROM countries GROUP BY continent ORDER BY &#34;number of countries&#34; DESC;
+testdb=# SELECT continent, count(*) AS "number of countries",
+testdb-#     (count(*)/(SELECT count(*) FROM countries)::real) AS "number of countries / all countries"
+testdb-#       FROM countries GROUP BY continent ORDER BY "number of countries" DESC;
    continent   | number of countries | number of countries / all countries
 ---------------+---------------------+-------------------------------------
  Africa        |                  53 |                   0.274611398963731
@@ -1112,7 +1112,7 @@ Expanded display is on.
 testdb=# SELECT most_common_vals, most_common_freqs FROM pg_stats
 testdb-#                  WHERE tablename = 'countries' AND attname='continent';
 -[ RECORD 1 ]-----+-------------------------------------------------------------
-most_common_vals  | {Africa,Europe,Asia,&#34;North America&#34;,Oceania,&#34;South America&#34;}
+most_common_vals  | {Africa,Europe,Asia,"North America",Oceania,"South America"}
 most_common_freqs | {0.274611,0.243523,0.227979,0.119171,0.0725389,0.0621762}
 ```
 
@@ -1202,7 +1202,7 @@ $$ \begin{align} \text{'run cost'} = (1.8 + 2.4) + (4.0 + 5.0) = 13.2 \tag{3-14}
 
 ```
 testdb=# \d tbl_corr
-    Table &#34;public.tbl_corr&#34;
+    Table "public.tbl_corr"
   Column  |  Type   | Modifiers
 ----------+---------+-----------
  col      | text    |
@@ -1211,9 +1211,9 @@ testdb=# \d tbl_corr
  col_rand | integer |
  data     | text    |
 Indexes:
-    &#34;tbl_corr_asc_idx&#34; btree (col_asc)
-    &#34;tbl_corr_desc_idx&#34; btree (col_desc)
-    &#34;tbl_corr_rand_idx&#34; btree (col_rand)
+    "tbl_corr_asc_idx" btree (col_asc)
+    "tbl_corr_desc_idx" btree (col_desc)
+    "tbl_corr_rand_idx" btree (col_rand)
 ```
 
 والتوزيع المنطقي للبيانات كما يلي:
@@ -1408,7 +1408,7 @@ testdb=# CREATE TABLE residents (id int, name text, license license, age age);
 CREATE TABLE
 
 testdb=# \d residents
-Table &#34;public.residents&#34;
+Table "public.residents"
  Column  |  Type   | Collation | Nullable | Default
 ---------+---------+-----------+----------+---------
  id      | integer |           |          |
@@ -1754,7 +1754,7 @@ typedef struct Path
  * PlannerInfo
  *		Per-query information for planning/optimization
  *
- * This struct is conventionally called &#34;root&#34; in all the planner routines.
+ * This struct is conventionally called "root" in all the planner routines.
  * It holds links to all of the planner's working state, in addition to the
  * original Query.  Note that at present the planner extensively modifies
  * the passed-in Query data structure; someday that should stop.
@@ -1806,7 +1806,7 @@ struct PlannerInfo
 	Bitmapset  *outer_params;
 
 	/*
-	 * simple_rel_array holds pointers to &#34;base rels&#34; and &#34;other rels&#34; (see
+	 * simple_rel_array holds pointers to "base rels" and "other rels" (see
 	 * comments for RelOptInfo for more info).  It is indexed by rangetable
 	 * index (so entry 0 is always wasted).  Entries can be NULL when an RTE
 	 * does not correspond to a base relation, such as a join RTE or an
@@ -1835,7 +1835,7 @@ struct PlannerInfo
 
 	/*
 	 * all_baserels is a Relids set of all base relids (but not joins or
-	 * &#34;other&#34; rels) in the query.  This is computed in deconstruct_jointree.
+	 * "other" rels) in the query.  This is computed in deconstruct_jointree.
 	 */
 	Relids		all_baserels;
 
@@ -1847,7 +1847,7 @@ struct PlannerInfo
 
 	/*
 	 * all_query_rels is a Relids set of all base relids and outer join relids
-	 * (but not &#34;other&#34; relids) in the query.  This is the Relids identifier
+	 * (but not "other" relids) in the query.  This is the Relids identifier
 	 * of the final join we need to form.  This is computed in
 	 * deconstruct_jointree.
 	 */
@@ -1901,7 +1901,7 @@ struct PlannerInfo
 	/* set true once ECs are canonical */
 	bool		ec_merging_done;
 
-	/* list of &#34;canonical&#34; PathKeys */
+	/* list of "canonical" PathKeys */
 	List	   *canon_pathkeys;
 
 	/*
@@ -2196,7 +2196,7 @@ typedef enum RelOptKind
 } RelOptKind;
 
 /*
- * Is the given relation a simple relation i.e a base or &#34;other&#34; member
+ * Is the given relation a simple relation i.e a base or "other" member
  * relation?
  */
 #define IS_SIMPLE_REL(rel) \
@@ -2213,7 +2213,7 @@ typedef enum RelOptKind
 	((rel)->reloptkind == RELOPT_UPPER_REL || \
 	 (rel)->reloptkind == RELOPT_OTHER_UPPER_REL)
 
-/* Is the given relation an &#34;other&#34; relation? */
+/* Is the given relation an "other" relation? */
 #define IS_OTHER_REL(rel) \
 	((rel)->reloptkind == RELOPT_OTHER_MEMBER_REL || \
 	 (rel)->reloptkind == RELOPT_OTHER_JOINREL || \
@@ -2329,7 +2329,7 @@ typedef struct RelOptInfo
 	Oid			userid;
 	/* join is only valid for current user */
 	bool		useridiscurrent;
-	/* use &#34;struct FdwRoutine&#34; to avoid including fdwapi.h here */
+	/* use "struct FdwRoutine" to avoid including fdwapi.h here */
 	struct FdwRoutine *fdwroutine pg_node_attr(read_write_ignore);
 	void	   *fdw_private pg_node_attr(read_write_ignore);
 
@@ -2431,7 +2431,7 @@ typedef struct RelOptInfo
 
 ```
 testdb=# \d tbl_1
-     Table &#34;public.tbl_1&#34;
+     Table "public.tbl_1"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |
@@ -2480,14 +2480,14 @@ typedef struct SortPath
 
 ```
 testdb=# \d tbl_2
-     Table &#34;public.tbl_2&#34;
+     Table "public.tbl_2"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer | not null
  data   | integer |
 Indexes:
-    &#34;tbl_2_pkey&#34; PRIMARY KEY, btree (id)
-    &#34;tbl_2_data_idx&#34; btree (data)
+    "tbl_2_pkey" PRIMARY KEY, btree (id)
+    "tbl_2_data_idx" btree (data)
 
 testdb=# SELECT * FROM tbl_2 WHERE id < 240;
 ```
@@ -2784,7 +2784,7 @@ typedef struct PlannedStmt
 	/* statement location in source string (copied from Query) */
 	/* start location, or -1 if unknown */
 	ParseLoc	stmt_location;
-	/* length in bytes; 0 means &#34;rest of string&#34; */
+	/* length in bytes; 0 means "rest of string" */
 	ParseLoc	stmt_len;
 } PlannedStmt;
 ```
@@ -2808,7 +2808,7 @@ typedef struct PlannedStmt
 /* ----------------
  *		Plan node
  *
- * All plan nodes &#34;derive&#34; from the Plan structure by having the
+ * All plan nodes "derive" from the Plan structure by having the
  * Plan structure as the first field.  This ensures that everything works
  * when nodes are cast to Plan's.  (node pointers are frequently cast to Plan*
  * when passed around generically in the executor)
@@ -2999,7 +2999,7 @@ typedef struct Sort
  * and indexorderbyops are used for amcanorderbyop cases, not amcanorder.)
  *
  * indexorderdir specifies the scan ordering, for indexscans on amcanorder
- * indexes (for other indexes it should be &#34;don't care&#34;).
+ * indexes (for other indexes it should be "don't care").
  * ----------------
  */
 typedef struct Scan
@@ -3229,8 +3229,8 @@ for x in d:
     N += 1
     S += x
 
-print(&#34;Sum=&#34;, S)
-print(&#34;Avg=&#34;, S/N)
+print("Sum=", S)
+print("Avg=", S/N)
 ```
 
 ### 3.4.2.2. التباين
@@ -3289,9 +3289,9 @@ for x in d:
 
 V = X2 - S**2/N
 
-print(&#34;V=&#34;, V)
-print(&#34;Var_samp=&#34;, V/(N-1))
-print(&#34;Var_pop=&#34;, V/N)
+print("V=", V)
+print("Var_samp=", V/(N-1))
+print("Var_pop=", V/N)
 ```
 
 ** إعادة كتابة طريقة المرورين إلى طريقة المرور الواحد
@@ -3326,9 +3326,9 @@ for x in d:
     if 1 < N:
         V += (x * N - S)**2 / (N * (N-1))
 
-print(&#34;V=&#34;, V)
-print(&#34;Var_samp=&#34;, V/(N-1))
-print(&#34;Var_pop=&#34;, V/N)
+print("V=", V)
+print("Var_samp=", V/(N-1))
+print("Var_pop=", V/N)
 ```
 
 ## 3.4.3. القيود
@@ -3452,8 +3452,8 @@ INSERT INTO tbl_child VALUES (1, 'test');
 
 ```sql
 SELECT 1
-FROM ONLY &#34;public&#34;.&#34;tbl_parent&#34; x
-WHERE &#34;id&#34; OPERATOR(pg_catalog.=) $1
+FROM ONLY "public"."tbl_parent" x
+WHERE "id" OPERATOR(pg_catalog.=) $1
 FOR KEY SHARE OF x;
 ```
 
@@ -3566,16 +3566,16 @@ testdb=# SELECT * FROM tbl_a AS a, tbl_b as b WHERE a.id = b.id;
 
 ```
 testdb=# \d tbl_a
-     Table &#34;public.tbl_a&#34;
+     Table "public.tbl_a"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer | not null
  data   | integer |
 Indexes:
-    &#34;tbl_a_pkey&#34; PRIMARY KEY, btree (id)
+    "tbl_a_pkey" PRIMARY KEY, btree (id)
 
 testdb=# \d tbl_b
-     Table &#34;public.tbl_b&#34;
+     Table "public.tbl_b"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |
@@ -3657,27 +3657,27 @@ testdb=# EXPLAIN  SELECT * FROM tbl_b AS b, tbl_c AS c WHERE c.id = b.id AND b.d
 
 ```
 testdb=# \d tbl_a
-     Table &#34;public.tbl_a&#34;
+     Table "public.tbl_a"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |
  data   | integer |
 
 testdb=# \d tbl_b
-     Table &#34;public.tbl_b&#34;
+     Table "public.tbl_b"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer |
  data   | integer |
 
 testdb=# \d tbl_c
-     Table &#34;public.tbl_c&#34;
+     Table "public.tbl_c"
  Column |  Type   | Modifiers
 --------+---------+-----------
  id     | integer | not null
  data   | integer |
 Indexes:
-    &#34;tbl_c_pkey&#34; PRIMARY KEY, btree (id)
+    "tbl_c_pkey" PRIMARY KEY, btree (id)
 
 testdb=# SELECT * FROM tbl_a AS a, tbl_b AS b, tbl_c AS c
 testdb-#                WHERE a.id = b.id AND b.id = c.id AND a.data < 40;
@@ -3935,16 +3935,16 @@ CREATE TABLE
 testdb=# INSERT INTO f SELECT i::double precision, (random()*1000)::int FROM generate_series(1, 10000000) AS i;
 INSERT 0 10000000
 testdb=# \d d
-                      Table &#34;public.d&#34;
+                      Table "public.d"
  Column |       Type       | Collation | Nullable | Default
 --------+------------------+-----------+----------+---------
  id     | double precision |           |          |
  data   | integer          |           |          |
 Indexes:
-    &#34;d_id_idx&#34; btree (id)
+    "d_id_idx" btree (id)
 
 testdb=# \d f
-                      Table &#34;public.f&#34;
+                      Table "public.f"
  Column |       Type       | Collation | Nullable | Default
 --------+------------------+-----------+----------+---------
  id     | double precision |           |          |

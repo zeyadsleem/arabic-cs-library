@@ -3,8 +3,6 @@ title: "لغة الاستعلامات البنيوية"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/sql-structured-query-language/
 ---
-المتن الرئيسي
-
 ```sql
 CREATE TABLE <tablename>
 
@@ -355,63 +353,42 @@ DROP TABLE tblHotel
 
 Smallint – بيانات عدد صحيح من 2^15 (-32,768) إلى 2^15 – 1 (32,767)
 
-```sql
-Key Terms
+## المصطلحات الأساسية
 
-DDL: abbreviation for data definition language
+- **DDL:** اختصار لغة تعريف البيانات (data definition language)
 
-DML: abbreviation for data manipulation language
+- **DML:** اختصار لغة معالجة البيانات (data manipulation language)
 
-SEQUEL: acronym for Structured English Query Language; designed to manipulate and retrieve data stored in IBM’s quasi-relational database management system, System R
+- **SEQUEL:** اختصار «لغة الاستعلام الإنجليزية البنيوية»؛ صُمّمت لمعالجة البيانات المخزَّنة في نظام R، نظام إدارة قواعد البيانات شبه العلائقي من IBM، واسترجاعها
 
-Structured Query Language (SQL): a database language designed for managing data held in a relational database management system
-```
+- **لغة الاستعلام البنيوية (Structured Query Language (SQL)):** لغة قواعد بيانات صُمّمت لإدارة البيانات المخزَّنة في نظام إدارة قواعد بيانات علائقية
+
 
 Tinyint – بيانات عدد صحيح من 0 إلى 255
 
-```sql
-Exercises
+## تمارين
 
-Using the information for the Chapter 9 exercise, implement the schema using Transact SQL (show SQL statements for each table). Implement the constraints as well.
-Create the table shown here in SQL Server and show the statements you used.
+1. استعن بالمعلومات الواردة في تمرين الفصل 9، ونفّذ المخطط باستخدام Transact SQL (أظهر عبارات SQL لكل جدول). ونفّذ القيود أيضًا.
+2. أنشئ الجدول الموضّح هنا في SQL Server وأظهر العبارات التي استخدمتها.
+   - الجدول: Employee
+   - اسم السمة (الحقل): EMP_NUM — تعريف البيانات: CHAR(3)
+   - EMP_LNAME — VARCHAR(15)
+   - EMP_FNAME — VARCHAR(15)
+   - EMP_INITIAL — CHAR(1)
+   - EMP_HIREDATE — DATE
+   - JOB_CODE — CHAR(3)
+3. بعد إنشاء بنية الجدول في السؤال 2، اكتب شيفرة SQL لإدخال صفوف الجدول الموضّح في الشكل 15.1.
+   ![الشكل 15.2. جدول الموظفين مع بيانات للأسئلة 4-10، بقلم A. Watt.](/images/db-design/chapter-sql-1-Ch15_Exercise_Fig15.1.webp)
+4. استعن بالشكل 15.2 للإجابة عن الأسئلة 4 إلى 10.
+   - اكتب شيفرة SQL لتغيير رمز الوظيفة إلى 501 للشخص الذي رقمه الوظيفي 107. وبعد إتمام المهمة، افحص النتائج ثم أعد رمز الوظيفة إلى قيمته الأصلية.
+   - بافتراض أن البيانات الموضّحة في جدول الموظفين قد أُدخلت، اكتب شيفرة SQL التي تسرد كل السمات لرمز وظيفة 502.
+   - اكتب شيفرة SQL لحذف صف الشخص المسمّى William Smithfield، الذي عُيّن في 22 يونيو 2004، ورمز تصنيف وظيفته 500. (تلميح: استخدم المعاملات المنطقية لتشمل كل المعلومات المعطاة في هذه المسألة.)
+   - أضف السمتين EMP_PCT وPROJ_NUM إلى جدول الموظفين. وEMP_PCT هي نسبة المكافأة التي تُدفع لكل موظف.
+   - باستخدام أمر واحد، اكتب شيفرة SQL التي تُدخل رقم المشروع (PROJ_NUM) = 18 لكل الموظفين الذين تصنيف وظيفتهم (JOB_CODE) هو 500.
+   - باستخدام أمر واحد، اكتب شيفرة SQL التي تُدخل رقم المشروع (PROJ_NUM) = 25 لكل الموظفين الذين تصنيف وظيفتهم (JOB_CODE) هو 502 أو أعلى.
+   - اكتب شيفرة SQL التي تغيّر PROJ_NUM إلى 14 للموظفين الذين عُيّنوا قبل 1 يناير 1994 وكان رمز وظيفتهم 501 على الأقل. (يمكنك افتراض أن الجدول سيُعاد إلى حالته الأصلية قبل هذا السؤال.)
+5. انظر أيضًا الملحق ج: مختبر SQL مع الحل.
 
-Table: Employee
-
-ATTRIBUTE (FIELD) NAME
-DATA DECLARATION
-
-EMP_NUM
-CHAR(3)
-
-EMP_LNAME
-VARCHAR(15)
-
-EMP_FNAME
-VARCHAR(15)
-
-EMP_INITIAL
-CHAR(1)
-
-EMP_HIREDATE
-DATE
-
-JOB_CODE
-CHAR(3)
-
-Having created the table structure in question 2, write the SQL code to enter the rows for the table shown in Figure 15.1.
-
- IMAGE1END Figure 15.2. Employee table with data for questions 4-10, by A. Watt.
-Use Figure 15.2 to answer questions 4 to 10.
-Write the SQL code to change the job code to 501 for the person whose personnel number is 107. After you have completed the task, examine the results, and then reset the job code to its original value.
-Assuming that the data shown in the Employee table have been entered, write the SQL code that lists all attributes for a job code of 502.
-Write the SQL code to delete the row for the person named William Smithfield, who was hired on June 22, 2004, and whose job code classification is 500. (Hint: Use logical operators to include all the information given in this problem.)
-Add the attributes EMP_PCT and PROJ_NUM to the Employee table. The EMP_PCT is the bonus percentage to be paid to each employee.
-Using a single command, write the SQL code that will enter the project number (PROJ_NUM) = 18 for all employees whose job classification (JOB_CODE) is 500.
-Using a single command, write the SQL code that will enter the project number (PROJ_NUM) = 25 for all employees whose job classification (JOB_CODE) is 502 or higher.
-Write the SQL code that will change the PROJ_NUM to 14 for those employees who were hired before January 1, 1994, and whose job code is at least 501. (You may assume that the table will be restored to its original condition preceding this question.)
-
-Also see  Appendix C: SQL Lab with Solution
-```
 
 Decimal – بيانات عددية ذات دقة ومقياس ثابتين من -10^38 -1 إلى 10^38
 

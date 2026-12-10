@@ -3,34 +3,30 @@ title: "أنواع نماذج قواعد البيانات"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-4-types-of-database-models/
 ---
-النص الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **النموذج الهرمي (hierarchical model):** يمثّل البيانات بوصفها بنية شجرية هرمية
 
-hierarchical model: represents data as a hierarchical tree structure
+- **النسخة (instance):** سجل داخل جدول
 
-instance: a record within a table
+- **نموذج الشبكة (network model):** يمثّل البيانات بوصفها أنواعًا من السجلات
 
-network model: represents data as record types
+- **العلاقة (relation):** مصطلح آخر للجدول
 
-relation: another term for table
+- **النموذج العلائقي (relational model):** يمثّل البيانات بوصفها علاقات أو جداول
 
-relational model: represents data as relations or tables
+- **نوع المجموعة (set type):** نوع محدود من علاقة واحد إلى متعدد
 
-set type: a limited type of one to many relationship 
-```
 
 ## نماذج البيانات المفاهيمية عالية المستوى
 
-```sql
-Exercises
+## تمارين
 
-What is a data model?
-What is a high-level conceptual data model?
-What is an entity? An attribute? A relationship?
-List and briefly describe the common record-based logical data models.
-```
+1. ما نموذج البيانات (data model)؟
+2. ما نموذج البيانات المفاهيمي عالي المستوى؟
+3. ما الكيان (entity)؟ وما السمة (attribute)؟ وما العلاقة (relationship)؟
+4. اسرد نماذج البيانات المنطقية الشائعة القائمة على السجلات وصفها بإيجاز.
+
 
 توفّر نماذج البيانات المفاهيمية عالية المستوى مفاهيم لعرض البيانات بطرق قريبة من الطريقة التي يدرك بها الناس البيانات. ومن الأمثلة النموذجية نموذج الكيانات والعلاقات (entity relationship model)، الذي يستخدم مفاهيم رئيسية مثل الكيانات (entities) والخصائص (attributes) والعلاقات (relationships). ويمثّل الكيان (entity) كائنًا من العالم الحقيقي مثل موظف أو مشروع. ويمتلك الكيان خصائص (attributes) تمثّل صفات مثل اسم الموظف وعنوانه وتاريخ ميلاده. أما العلاقة (relationship) فتمثّل ترابطًا بين الكيانات؛ فعلى سبيل المثال، يعمل موظف على العديد من المشاريع. وهناك علاقة بين الموظف وكل مشروع.
 

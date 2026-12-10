@@ -7,9 +7,7 @@ source: https://www.patterns.dev/vanilla/prefetch/
 
 ```javascript
 <link rel="prefetch" href="/pages/next-page.html" />
-
-<link rel="prefetch" href="/js/emoji-picker.js" />
-```
+<link rel="prefetch" href="/js/emoji-picker.js" />```
 
 ## الجلب المسبق
 
@@ -63,25 +61,17 @@ export default ChatInput;
 
 ```javascript
  Asset                             Size       Chunks                          Chunk Names
-
 emoji-picker.bundle.js         1.49 KiB   emoji-picker [emitted]          emoji-picker
-
 vendors~emoji-picker.bundle.js 171 KiB    vendors~emoji-picker [emitted]  vendors~emoji-picker
-
 main.bundle.js                 1.34 MiB   main  [emitted]                 main
-
 Entrypoint main = main.bundle.js
-
-(prefetch: vendors~emoji-picker.bundle.js emoji-picker.bundle.js)
-```
+(prefetch: vendors~emoji-picker.bundle.js emoji-picker.bundle.js)```
 
 يظهر الناتج الفعلي على شكل وسم `link` يحمل `rel="prefetch"` في `head` الخاص بمستندنا.
 
 ```javascript
 <link rel="prefetch" href="emoji-picker.bundle.js" as="script" />
-
-<link rel="prefetch" href="vendors~emoji-picker.bundle.js" as="script" />
-```
+<link rel="prefetch" href="vendors~emoji-picker.bundle.js" as="script" />```
 
 الوحدات التي يتم جلبها مسبقًا يطلبها المتصفح ويحمّلها **قبل أن يطلب المستخدم المورد**. وعندما يكون المتصفح خاملًا ويحتسب أنه يملك عرض نطاق كافيًا، فإنه سيُصدر طلبًا من أجل تحميل المورد وتخزينه مؤقتًا (cache). وتؤدي وجود المورد في ذاكرة المؤقتة إلى تقليل زمن التحميل بشكل كبير، إذ لا نحتاج إلى انتظار انتهاء الطلب بعد أن ينقر المستخدم على الزر. يمكننا ببساطة الحصول على المورد المحمَّل من الذاكرة المؤقتة.
 

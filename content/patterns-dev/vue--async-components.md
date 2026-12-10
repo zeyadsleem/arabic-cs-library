@@ -13,109 +13,59 @@ source: https://www.patterns.dev/vue/async-components/
 
 ```javascript
 <template>
-
 <div class="modal-mask">
-
 <div class="modal-container">
-
 <div class="modal-body">
-
 <h3>This is the modal!</h3>
-
 </div>
-
 <div class="modal-footer">
-
 <button class="modal-default-button" @click="$emit('close')">OK</button>
-
 </div>
-
 </div>
-
 </div>
-
 </template>
-
 <style>
-
 .modal-mask {
-
 position: fixed;
-
 z-index: 9998;
-
 top: 0;
-
 left: 0;
-
 width: 100%;
-
 height: 100%;
-
 background-color: rgba(0, 0, 0, 0.5);
-
 display: flex;
-
 transition: opacity 0.3s ease;
-
 }
-
 .modal-container {
-
 width: 300px;
-
 margin: auto;
-
 padding: 20px 30px;
-
 background-color: #fff;
-
 border-radius: 2px;
-
 box-shadow: 0 2px 8px rgba(0, 0, 0, 0.33);
-
 transition: all 0.3s ease;
-
 }
-
 .modal-body h3 {
-
 margin-top: 0;
-
 color: #42b983;
-
 }
-
 .modal-default-button {
-
 float: right;
-
 }
-
-</style>
-```
+</style>```
 
 في المكوّن الأصل `App`، يمكننا عرض مكوّن النافذة المنبثقة مع زرّ يبدّل مرئية مكوّن النافذة المنبثقة عند النقر عليه، بمساعدة قيمة منطقية تفاعلية (`showModal`). يتم إظهار النافذة المنبثقة أو إخفاؤها بشكل مشروط بناءً على قيمة الخاصية التفاعلية `showModal`.
 
 ```javascript
 <template>
-
 <button id="show-modal" @click="showModal = true">Show Modal</button>
-
 <Modal v-if="showModal" :show="showModal" @close="showModal = false" />
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 import Modal from "./components/Modal.vue";
-
 const showModal = ref(false);
-
-</script>
-```
+</script>```
 
 عند النقر على الزر `Show Modal`، تظهر النافذة المنبثقة على الصفحة.
 
@@ -133,19 +83,12 @@ const showModal = ref(false);
 
 ```javascript
 import { defineAsyncComponent } from "vue";
-
 const AsyncComp = defineAsyncComponent(() => {
-
 return new Promise((resolve, reject) => {
-
 // ...load component from the server
-
 resolve(/* loaded component */);
-
 });
-
-});
-```
+});```
 
 تقبل الدالة `defineAsyncComponent()` دالة تحميل (loader function) تُعيد Promise يُحلّ إلى المكوّن المستورد. أمّا دالة `resolve` الخاصة بالـ Promise فيُفترض استدعاؤها عندما يكون المكوّن قد حُمِّل بنجاح، بينما تُستدعى دالة `reject` في حال وجود أي أخطاء أثناء عملية التحميل.
 
@@ -153,51 +96,34 @@ resolve(/* loaded component */);
 
 ```javascript
 import { defineAsyncComponent } from "vue";
-
 export const AsyncComp = defineAsyncComponent(() =>
-
 import("./components/MyComponent.vue")
-
-);
-```
+);```
 
 لنرَ ذلك عمليًا في مثال النافذة المنبثقة لدينا. سننشئ ملفًا جديدًا بعنوان `AsyncModal.js`، وفي هذا الملف سنستورد الدالة `defineAsyncComponent()` من مكتبة `vue` ونُسند ثابتًا اسمه `AsyncModal` إلى استدعاء الدالة `defineAsyncComponent()`.
 
 ```javascript
 import { defineAsyncComponent } from "vue";
-
-export const AsyncModal = defineAsyncComponent();
-```
+export const AsyncModal = defineAsyncComponent();```
 
 في استدعاء الدالة `defineAsyncComponent()` لدينا، سنستخدم صيغة `import()` لاستيراد مكوّن `Modal` الذي أنشأناه في وقت سابق بشكل غير متزامن.
 
 ```javascript
 import { defineAsyncComponent } from "vue";
-
-export const AsyncModal = defineAsyncComponent(() => import("./Modal.vue"));
-```
+export const AsyncModal = defineAsyncComponent(() => import("./Modal.vue"));```
 
 وفي المكوّن الأصل `App` لدينا، سنستورد الآن مكوّن `AsyncModal` غير المتزامن ونستخدمه بدلًا من المكوّن `Modal`.
 
 ```javascript
 <template>
-
 <button id="show-modal" @click="showModal = true">Show Modal</button>
-
 <AsyncModal v-if="showModal" :show="showModal" @close="showModal = false" />
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 import { AsyncModal } from "./components/AsyncModal";
-
 const showModal = ref(false);
-
-</script>
-```
+</script>```
 
 مع هذا التغيير البسيط، سيصبح مكوّن النافذة المنبثقة لدينا محمَّلًا بشكل غير متزامن! فعند تحميل صفحة التطبيق الأوّلي، سنلاحظ أن حزمة المكوّن `Modal` *لم تعد تُحمَّل تلقائيًا عند تحميل الصفحة*.
 
@@ -219,39 +145,26 @@ const showModal = ref(false);
 
 ```javascript
 import { defineAsyncComponent } from "vue";
-
 export const AsyncModal = defineAsyncComponent({
-
 loader: () => import("./Modal.vue"),
-
-});
-```
+});```
 
 لنفترض لدينا قالب مكوّن تحميل بسيط معرّف في ملف مكوّن اسمه `Loading.vue` على النحو التالي:
 
 ```javascript
 <template>
-
 <p>Loading...</p>
-
-</template>
-```
+</template>```
 
 ويمكننا بعد ذلك تحديد مكوّن التحميل هذا كقيمة لخيار `loadingComponent` في دالتنا `defineAsyncComponent()`.
 
 ```javascript
 import { defineAsyncComponent } from "vue";
-
 import Loading from "./Loading.vue";
-
 export const AsyncModal = defineAsyncComponent({
-
 loader: () => import("./Modal.vue"),
-
 loadingComponent: Loading,
-
-});
-```
+});```
 
 ومع أن يبدأ تحميل مكوّن النافذة المنبثقة بشكل غير متزامن، سيُعرض للمستخدم الآن رسالة `Loading...`. وقد يكون من الصعب رؤيتها على اتصالات الإنترنت السريعة، لذا سنحاكي شبكة `Slow 3G` في سجلّات الشبكة داخل المتصفّح حتى نلاحظ سلوك ظهور رسالة `Loading...` أثناء ما زالت حزمة مكوّن النافذة المنبثقة قيد التحميل.
 
@@ -265,31 +178,20 @@ loadingComponent: Loading,
 
 ```javascript
 <template>
-
 <p>Error!</p>
-
-</template>
-```
+</template>```
 
 ولدمج هذا المكوّن في إعداد النافذة المنبثقة غير المتزامنة لدينا، يمكننا تحديده كقيمة لخيار `errorComponent`.
 
 ```javascript
 import { defineAsyncComponent } from "vue";
-
 import Loading from "./Loading.vue";
-
 import Error from "./Error.vue";
-
 export const AsyncModal = defineAsyncComponent({
-
 loader: () => import("./Modal.vue"),
-
 loadingComponent: Loading,
-
 errorComponent: Error,
-
-});
-```
+});```
 
 ولتصوير هذا عمليًا، يمكننا محاكاة وضع الشبكة `Offline` في أدوات مطوّر المتصفّح ومحاولة تشغيل النافذة المنبثقة. وسنلاحظ أنه عندما يفشل تحميل مكوّن النافذة المنبثقة، سيُعرض قالب المكوّن `Error`.
 

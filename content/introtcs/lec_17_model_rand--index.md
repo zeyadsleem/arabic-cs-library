@@ -7,9 +7,9 @@ source: https://introtcs.org/
 #  نمذجة الحساب الاحتمالي  { #chapmodelrand }
 
 > ### { .objectives }
-* تعريفٌ رسميٌّ لزمنٍ متعدّد الحدود احتماليّ (probabilistic polynomial time): الصنف  $\mathbf{BPP}$. \
-* برهانُ أنّ كلَّ دالةٍ في $\mathbf{BPP}$ يمكن حسابُها ببرامجِ/دوائرَ NAND-CIRC ذاتِ حجم $poly(n)$. \
-* العلاقاتُ بين $\mathbf{BPP}$ و$\mathbf{NP}$. \
+* تعريفٌ رسميٌّ لزمنٍ متعدّد الحدود احتماليّ (probabilistic polynomial time): الصنف  $\mathbf{BPP}$.
+* برهانُ أنّ كلَّ دالةٍ في $\mathbf{BPP}$ يمكن حسابُها ببرامجِ/دوائرَ NAND-CIRC ذاتِ حجم $poly(n)$.
+* العلاقاتُ بين $\mathbf{BPP}$ و$\mathbf{NP}$.
 * المولِّداتُ شبه العشوائية (pseudorandom generators)
 
 

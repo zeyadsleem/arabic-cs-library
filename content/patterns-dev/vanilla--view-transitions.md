@@ -15,25 +15,15 @@ source: https://www.patterns.dev/vanilla/view-transitions/
 
 ```javascript
 if (document.startViewTransition) {
-
 // (check for browser support)
-
 document.addEventListener("click", function (event) {
-
 if (event.target.matches("summary")) {
-
 event.preventDefault(); // (we'll toggle the element ourselves)
-
 const details = event.target.closest("details");
-
 document.startViewTransition(() => details.toggleAttribute("open"));
-
 }
-
 });
-
-}
-```
+}```
 
 يأخذ `document.startViewTransition` لقطة شاشة من DOM الحالي قبل استدعاء `callback`. وفي مثالنا، لا يفعل `callback` سوى تبديل السمة `open`. وبعد الاكتمال، يستطيع المتصفح الانتقال بين لقطة الشاشة الأولية والإصدار الجديد.
 
@@ -41,13 +31,9 @@ document.startViewTransition(() => details.toggleAttribute("open"));
 
 ```javascript
 ::view-transition-old(root),
-
 ::view-transition-new(root) {
-
 animation-duration: 2s;
-
-}
-```
+}```
 
 يمكن أيضًا لانتقالات العرض تحريك تغييرات متعددة بحركات أكثر تقدمًا تتجاوز التلاشي المتبادل الافتراضي. ومنح عناصر محددة اسم CSS خاصًا بـ`view-transition-name`، مع `containment` بقيمة `layout` أو `paint`، يمنح المطوّرين تحكمًا دقيقًا في كيفية انتقال العناصر، بما في ذلك عرضها وارتفاعها وموضعها. ويمكن لهذه الانتقالات المتقدمة أن تساعد فعليًا في توضيح التدفق من صفحة إلى أخرى.
 
@@ -61,49 +47,29 @@ animation-duration: 2s;
 
 ```javascript
 figcaption h2 {
-
 contain: layout;
-
 view-transition-name: photo-heading;
-
 }
-
 figcaption div {
-
 contain: layout;
-
 view-transition-name: photo-location-time;
-
 }
-
 figcaption dl {
-
 contain: layout;
-
 view-transition-name: photo-meta;
-
-}
-```
+}```
 
 يولّد ذلك *مجموعات انتقال* لكل منطقة، وهي مثل لقطات الشاشة الجديدة والقديمة التي ذُكرت سابقًا، لكنها تغطي جزءًا من الصفحة بدل المستند بأكمله. ومثلما يمكن استهداف عناصر انتقال المستند كاملًا باستخدام `::view-transition-old(root)` و`::view-transition-new(root)`، يمكن استهداف مجموعات الانتقال هذه باستخدام `::view-transition-old(NAME)` و`::view-transition-new(NAME)`. لاحظ أن نص التفاصيل غير موجود في صفحة شبكة الصور، لذلك عند الانتقال من الشبكة إلى صفحة الصورة، سيوجد فقط `::view-transition-new(NAME)`، *ولا يوجد* `::view-transition-old(NAME)`، والعكس عند الانتقال بالاتجاه الآخر. يمكننا استهداف هذه الحالات باستخدام الصنف الزائف `:only-child` وتخصيص الحركة. وبالنسبة إلى مجموعة `photo-heading`:
 
 ```javascript
 /* Enter */
-
 ::view-transition-new(photo-heading):only-child {
-
 animation: 300ms ease 50ms both fade-in, 300ms ease 50ms both slide-up;
-
 }
-
 /* Exit */
-
 ::view-transition-old(photo-heading):only-child {
-
 animation: 200ms ease 150ms both fade-out, 200ms ease 150ms both slide-down;
-
-}
-```
+}```
 
 هذه أساسيات الواجهة. يغطي [مقال Jake Archibald الرائع عن انتقال العرض](https://developer.chrome.com/docs/web-platform/view-transitions) التفاصيل جيدًا. للآن، لنرَ كيف يمكننا تنفيذ انتقالات تنقل الصفحات كاملة.
 
@@ -135,57 +101,31 @@ animation: 200ms ease 150ms both fade-out, 200ms ease 150ms both slide-down;
 
 ```javascript
 import { Component } from "react";
-
 export default class ViewTransition extends Component {
-
 shouldComponentUpdate() {
-
 if (!document.startViewTransition) return true; // skip when not supported
-
 document.startViewTransition(() => this.#updateDOM());
-
 return false; // don't update the component, we'll do this manually
-
 }
-
 #updateDOM() {
-
 // now we know the screenshot has been taken, we can force render
-
 // (which skips `shouldComponentUpdate`)
-
 this.forceUpdate();
-
 // set up a promise that will resolve when the component renders
-
 return new Promise((resolve) => {
-
 this.#rendered = resolve;
-
 });
-
 }
-
 render() {
-
 return this.props.children;
-
 }
-
 #rendered = () => {};
-
 componentDidUpdate() {
-
 // resolve the `updateDOM` promise to notify the View Transition API
-
 // that the DOM has been updated
-
 this.#rendered();
-
 }
-
-}
-```
+}```
 
 **ملاحظة:** كان [Next.js App Router](https://beta.nextjs.org/docs/app-directory-roadmap) في نسخة تجريبية وقت كتابة هذا المقال، وقد تتغير أفضل الممارسات المحيطة به وبمجلد pages.
 
@@ -193,45 +133,27 @@ this.#rendered();
 
 ```javascript
 // next.config.js
-
 const nextConfig = {
-
 reactStrictMode: false,
-
 };
-
-module.exports = nextConfig;
-```
+module.exports = nextConfig;```
 
 بعد ذلك، في `pages/_app.js`، سنغلّف `Component` بمكونات `ViewTransition` و`StrictMode`، ونبدأ برؤية انتقالات متحركة:
 
 ```javascript
 // pages/_app.js
-
 import "@/styles/globals.css";
-
 import { StrictMode } from "react";
-
 import ViewTransition from "@/components/ViewTransition";
-
 export default function App({ Component, pageProps }) {
-
 return (
-
 <ViewTransition>
-
 <StrictMode>
-
 <Component {...pageProps} />
-
 </StrictMode>
-
 </ViewTransition>
-
 );
-
-}
-```
+}```
 
 شاهد [عرض Next.js التوضيحي](https://frolicking-dusk-29be0a.netlify.app/)، و[عرض Next.js المباشر](https://photography-view-transitions-nextjs.vercel.app/)، و[مصدره](https://github.com/domchristie/photography-view-transitions-nextjs).
 
@@ -264,57 +186,31 @@ return (
 
 ```javascript
 html.turn-exit [data-turn-exit] {
-
 animation-name: fade-out;
-
 animation-duration: 0.3s;
-
 animation-fill-mode: forwards;
-
 }
-
 html.turn-enter [data-turn-enter] {
-
 animation-name: fade-in;
-
 animation-duration: 0.6s;
-
 animation-fill-mode: forwards;
-
 }
-
 @keyframes fade-out {
-
 0% {
-
 opacity: 1;
-
 }
-
 100% {
-
 opacity: 0;
-
 }
-
 }
-
 @keyframes fade-in {
-
 0% {
-
 opacity: 0;
-
 }
-
 100% {
-
 opacity: 1;
-
 }
-
-}
-```
+}```
 
 استورد مكتبة `Turn` إلى JavaScript في تطبيقك، ثم استدعِ `Turn.start()`.
 

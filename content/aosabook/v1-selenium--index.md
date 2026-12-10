@@ -541,11 +541,6 @@ public String getAttribute(String name) {
 
 ## الحواشي
 
-1. `http://fit.c2.com`
-2. هذا قريب جدًّا من FIT، ويشرح James Shore، أحد منسّقي ذلك المشروع، بعض عيوبه في `http://jamesshore.com/Blog/The-Problems-With-Acceptance-Testing.html`.
-3. فمثلًا، يُعيد الخادم البعيد لقطة شاشة مرمّزة بـ base64 مع كل استثناء كمعين على التنقيح، لكن مشغّل Firefox لا يفعل ذلك.
-4. أي أنها تُعيد النتيجة نفسها دائمًا.
-
 [^1]: `http://fit.c2.com`
 [^2]: هذا قريب جدًّا من FIT، ويشرح James Shore، أحد منسّقي ذلك المشروع، بعض عيوبه في `http://jamesshore.com/Blog/The-Problems-With-Acceptance-Testing.html`.
 [^3]: فمثلًا، يُعيد الخادم البعيد لقطة شاشة مرمّزة بـ base64 مع كل استثناء كمعين على التنقيح، لكن مشغّل Firefox لا يفعل ذلك.

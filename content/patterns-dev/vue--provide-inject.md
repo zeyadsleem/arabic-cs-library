@@ -25,47 +25,28 @@ source: https://www.patterns.dev/vue/provide-inject/
 
 ```javascript
 <template>
-
 <div id="app">
-
 <ChildComponent />
-
 </div>
-
 </template>
-
 <script setup>
-
 import { provide } from "vue";
-
 import ChildComponent from "./components/ChildComponent";
-
 provide("data", "Data from parent!");
-
-</script>
-```
+</script>```
 
 يمكننا عندها الوصول إلى هذه البيانات الموفَّرة في `ChildComponent` بفضل الدالة `inject()`.
 
 ```javascript
 <template>
-
 <div>
-
 <p>{{ data }}</p>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { inject } from "vue";
-
 const data = inject("data");
-
-</script>
-```
+</script>```
 
 بتحديد `inject("data")` في المكوّن الفرعي (`ChildComponent`)، فإننا نصل مباشرةً إلى قيمة `data` الموفَّرة من المكوّن الأب. ثم نربط `data` بالقالب لعرض قيمتها.
 
@@ -92,115 +73,60 @@ provide("data", "Data from parent!");
 
 ```javascript
 <!-- ChildComponent5 -->
-
 <template>
-
 <div>
-
 <p>{{ data }}</p>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { inject } from "vue";
-
 const data = inject("data");
-
 </script>
-
 <!--  ------------- -->
-
 <!-- ChildComponent4 -->
-
 <template>
-
 <ChildComponent5 />
-
 </template>
-
 <script setup>
-
 import ChildComponent5 from "./ChildComponent5";
-
 </script>
-
 <!--  ------------- -->
-
 <!-- ChildComponent3 -->
-
 <template>
-
 <ChildComponent4 />
-
 </template>
-
 <script setup>
-
 import ChildComponent4 from "./ChildComponent4";
-
 </script>
-
 <!--  ------------- -->
-
 <!-- ChildComponent2 -->
-
 <template>
-
 <ChildComponent3 />
-
 </template>
-
 <script setup>
-
 import ChildComponent3 from "./ChildComponent3";
-
 </script>
-
 <!--  ------------- -->
-
 <!-- ChildComponent -->
-
 <template>
-
 <ChildComponent2 />
-
 </template>
-
 <script setup>
-
 import ChildComponent2 from "./ChildComponent2";
-
 </script>
-
 <!--  ------------- -->
-
 <!-- App -->
-
 <template>
-
 <div id="app">
-
 <ChildComponent />
-
 </div>
-
 </template>
-
 <script setup>
-
 import { provide } from "vue";
-
 import ChildComponent from "./components/ChildComponent";
-
 provide("data", "Data from parent!");
-
 </script>
-
-<!--  ------------- -->
-```
+<!--  ------------- -->```
 
 ستُعرض البيانات القادمة من المكوّن الأب `` في المكوّن `` دون الحاجة إلى حَفْر الخصائص عبر كل مكوّن في الشجرة، وذلك بفضل provide/inject!
 
@@ -227,19 +153,12 @@ provide("data", "Data from parent!");
 
 ```javascript
 import { createApp } from "vue";
-
 import App from "./App.vue";
-
 import "./styles.css";
-
 const app = createApp(App);
-
 // app-level provide
-
 app.provide("data", "Data from parent!");
-
-app.mount("#app");
-```
+app.mount("#app");```
 
 وبما أن عمليات التوفير على مستوى التطبيق تجعل البيانات متاحة لـ*جميع* المكوّنات، فإنها غالبًا مفيدة عند إنشاء [الإضافة (plugins)](https://vuejs.org/guide/reusability/plugins.html) — وهي شيفرة مكتفية بذاتها تضيف وظائف إلى تطبيق Vue بأكمله.
 

@@ -24,109 +24,59 @@ source: https://www.patterns.dev/react/streaming-ssr/
 
 ```javascript
 // server.jsx
-
 import express from "express";
-
 import { renderToPipeableStream } from "react-dom/server";
-
 import Dashboard from "./Dashboard";\n
-
 const app = express();\n
-
 app.get("/", (req, res) => {
-
 let didError = false;\n
-
 const { pipe, abort } = renderToPipeableStream(<Dashboard />, {
-
 bootstrapModules: ["/static/client.js"],
-
 onShellReady() {
-
 res.statusCode = didError ? 500 : 200;
-
 res.setHeader("Content-Type", "text/html");
-
 pipe(res);
-
 },
-
 onShellError(error) {
-
 res.statusCode = 500;
-
 res.setHeader("Content-Type", "text/html");
-
 res.send("<h1>Dashboard unavailable</h1>");
-
 },
-
 onError(error) {
-
 didError = true;
-
 console.error(error);
-
 },
-
 });\n
-
 // Drop the connection if a client hangs for too long.
-
 setTimeout(abort, 10_000);
-
 });\n
-
-app.listen(3000);
-```
+app.listen(3000);```
 
 وها هي الصفحة نفسها، مع اعتمادَي بيانات يعلّقان التنفيذ:
 
 ```javascript
 // Dashboard.jsx
-
 import { Suspense } from "react";
-
 import ChartCard from "./ChartCard";
-
 import ActivityFeed from "./ActivityFeed";\n
-
 export default function Dashboard() {
-
 return (
-
 <html>
-
 <body>
-
 <header>
-
 <h1>Analytics</h1>
-
 <nav>{/* always-fast nav */}</nav>
-
 </header>\n
-
 <Suspense fallback={<ChartCardSkeleton />}>
-
 <ChartCard /> {/* fetches a slow time series */}
-
 </Suspense>\n
-
 <Suspense fallback={<ActivityFeedSkeleton />}>
-
 <ActivityFeed /> {/* fetches the last 50 events */}
-
 </Suspense>
-
 </body>
-
 </html>
-
 );
-
-}
-```
+}```
 
 ما يراه المتصفح، بالترتيب:
 
@@ -147,31 +97,18 @@ return (
 
 ```javascript
 const isCrawler = /bot|crawler|spider|crawling/i.test(req.headers["user-agent"] || "");\n
-
 const { pipe } = renderToPipeableStream(<App />, {
-
 bootstrapModules: ["/static/client.js"],
-
 [isCrawler ? "onAllReady" : "onShellReady"]() {
-
 res.statusCode = didError ? 500 : 200;
-
 res.setHeader("Content-Type", "text/html");
-
 pipe(res);
-
 },
-
 onError(err) {
-
 didError = true;
-
 console.error(err);
-
 },
-
-});
-```
+});```
 
 ## البث على الحافة (edge) باستخدام `renderToReadableStream`
 
@@ -179,51 +116,28 @@ console.error(err);
 
 ```python
 // edge-handler.jsx
-
 import { renderToReadableStream } from "react-dom/server";
-
 import App from "./App";\n
-
 export default {
-
 async fetch(request) {
-
 let didError = false;\n
-
 const stream = await renderToReadableStream(<App />, {
-
 bootstrapModules: ["/static/client.js"],
-
 onError(err) {
-
 didError = true;
-
 console.error(err);
-
 },
-
 });\n
-
 // Wait for the shell before responding — analogous to onShellReady.
-
 await stream.allReady; // omit this to flush as early as possible
-
 // Or, for crawlers, wait for the whole tree:
-
 // await stream.allReady;\n
-
 return new Response(stream, {
-
 status: didError ? 500 : 200,
-
 headers: { "content-type": "text/html" },
-
 });
-
 },
-
-};
-```
+};```
 
 تُحل Promise التي تعيدها `renderToReadableStream` فور جاهزية الهيكل. أما التدفق نفسه فيملك Promise اسمها `allReady` يمكنك انتظارها متى احتجت الشجرة كاملة، كما في حالة زاحف البحث. وإذا لم تنتظر أي شيء بعد Promise الأولية، يبدأ بث الاستجابة فورًا.
 
@@ -238,13 +152,9 @@ headers: { "content-type": "text/html" },
 
 ```javascript
 // client.jsx
-
 import { hydrateRoot } from "react-dom/client";
-
 import App from "./App";\n
-
-hydrateRoot(document, <App />);
-```
+hydrateRoot(document, <App />);```
 
 أُزيلت `ReactDOM.hydrate` في React 19. إذا ما زلت تستخدمها، فالتبديل إلى `hydrateRoot` هو مسار الترقية.
 
@@ -254,15 +164,10 @@ hydrateRoot(document, <App />);
 
 ```javascript
 <ErrorBoundary fallback={<p>Could not load reviews.</p>}>
-
 <Suspense fallback={<ReviewSkeleton />}>
-
 <Reviews productId={id} />
-
 </Suspense>
-
-</ErrorBoundary>
-```
+</ErrorBoundary>```
 
 النمط هو: لُف كل منطقة مبثوطة داخل *حد أخطاء* وحد Suspense معًا. يتولى حد Suspense حالة «ما زال قيد التحميل»، ويتولى حد الأخطاء حالة «اكتمل التحميل لكن فشل».
 
@@ -274,21 +179,13 @@ hydrateRoot(document, <App />);
 
 ```javascript
 app/dashboard/
-
 layout.tsx       <-- always renders, flushed first
-
 loading.tsx      <-- Suspense fallback for the page
-
 page.tsx         <-- async, can fetch data
-
 @analytics/
-
 loading.tsx
-
 page.tsx       <-- parallel route, streams independently
-
-error.tsx        <-- error boundary
-```
+error.tsx        <-- error boundary```
 
 لا تكتب `renderToPipeableStream` مباشرة؛ فـ Next.js تستدعيه، أو تكافئه على الحافة، نيابةً عنك وتربط البث وفق اصطلاحات الملفات هذه. وتكون النتيجة هي نفسها: يُرسل التخطيط الساكن فورًا، وتُبث البيانات البطيئة، ويتولى الترطيب الانتقائي التفاعلية.
 

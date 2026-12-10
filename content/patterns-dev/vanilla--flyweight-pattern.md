@@ -24,23 +24,14 @@ source: https://www.patterns.dev/vanilla/flyweight-pattern/
 
 ```javascript
 // Naive: each message owns a full copy of the author info
-
 const messages = history.map((m) => ({
-
 body: m.body,
-
 timestamp: m.timestamp,
-
 authorName: m.user.name,
-
 authorAvatar: m.user.avatarUrl,
-
 authorColor: m.user.color,
-
 authorRole: m.user.role,
-
-}));
-```
+}));```
 
 إذا كتب 30 مستخدمًا تلك الرسائل الخمسين ألفًا، تتكرر سلاسل الاسم/الصورة الرمزية/اللون نفسها عشرات الآلاف من المرات. ويضطر جامع القمامة إلى المرور على كل ذلك. كما يجب أن يقارنه التحليل في قائمة افتراضية.
 
@@ -48,53 +39,29 @@ authorRole: m.user.role,
 
 ```javascript
 // A WeakMap-backed pool keyed by user id.
-
 // We use a plain Map here because user ids are primitives.
-
 const authorPool = new Map();
-
 function getAuthor(user) {
-
 let flyweight = authorPool.get(user.id);
-
 if (flyweight) return flyweight;
-
 flyweight = Object.freeze({
-
 id: user.id,
-
 name: user.name,
-
 avatarUrl: user.avatarUrl,
-
 color: user.color,
-
 role: user.role,
-
 });
-
 authorPool.set(user.id, flyweight);
-
 return flyweight;
-
 }
-
 // Each message is now mostly extrinsic state plus a pointer to a shared author.
-
 function makeMessage(raw) {
-
 return {
-
 author: getAuthor(raw.user),
-
 body: raw.body,
-
 timestamp: raw.timestamp,
-
 };
-
-}
-```
+}```
 
 الاستخدام التفصيلي لـ `Object.freeze` مهم؛ فهو يوضح النية بأن لا يعدّل شيء وزنًا خفيفًا مشتركًا، وستتخطى معظم المحركات بعض الفحوص للكائنات المجمدة.
 
@@ -124,27 +91,16 @@ timestamp: raw.timestamp,
 
 ```javascript
 const formatterPool = new Map();
-
 function currency(locale, currency) {
-
 const key = `${locale}:${currency}`;
-
 let f = formatterPool.get(key);
-
 if (!f) {
-
 f = new Intl.NumberFormat(locale, { style: "currency", currency });
-
 formatterPool.set(key, f);
-
 }
-
 return f;
-
 }
-
-currency("en-US", "USD").format(42); // "$42.00"
-```
+currency("en-US", "USD").format(42); // "$42.00"```
 
 ينبغي لأي عرض قائمة منسق أرقام أن يفعل شيئًا مثل هذا. معظمها لا يفعل، ويمثل ذلك سبب بطئها.
 

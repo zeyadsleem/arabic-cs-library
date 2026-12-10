@@ -11,13 +11,13 @@ lang: ar
 
    <h2 id="resources">الموارد</h2>
 <ul>
-<li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>..... تحقق من ال <code>constraints</code> فرع.</li>
+<li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>..... راجع فرع <code>constraints</code>.</li>
 <li><a href="https://github.com/sverweij/dependency-cruiser" target="_blank" rel="noopener noreferrer">أداة Dependency Cruiser</a></li>
-<li><a href="https://www.commonality.co/" target="_blank" rel="noopener noreferrer">القواسم المشتركة</a></li>
-<li><a href="https://www.npmjs.com/package/bundlesize" target="_blank" rel="noopener noreferrer">حجم الباقة</a></li>
+<li><a href="https://www.commonality.co/" target="_blank" rel="noopener noreferrer">Commonality</a></li>
+<li><a href="https://www.npmjs.com/package/bundlesize" target="_blank" rel="noopener noreferrer">Bundlesize</a></li>
 <li><strong>المادة:</strong> <a href="https://www.speedcurve.com/blog/performance-budgets/" target="_blank" rel="noopener noreferrer">ميزانيات الأداء</a></li>
 <li><a href="https://marketplace.visualstudio.com/items?itemName=SonarSource.sonarlint-vscode" target="_blank" rel="noopener noreferrer">سونارلينت</a></li>
-<li><strong>حديث:</strong> <a href="https://gitnation.com/contents/conquering-complexity-refactoring-javascript-projects?timecode" target="_blank" rel="noopener noreferrer">تعقيد القهر</a> بواسطة فيل ناش</li>
+<li><strong>حديث:</strong> <a href="https://gitnation.com/contents/conquering-complexity-refactoring-javascript-projects?timecode" target="_blank" rel="noopener noreferrer">Conquering Complexity</a> — فيل ناش</li>
 </ul>
 <h2 id="transcript">التفريغ النصي</h2>
 <p><bdi dir="ltr">[00:02]</bdi> قد يكون للنسخة الأولية من مشروعنا بنية نظيفة للغاية وتصميم محدد جيدًا. ولكن مع استمرار نمو قاعدة الشيفرة وزيادة عدد الأشخاص الذين يساهمون فيها، فمن المحتمل جدًا أن تنمو قاعدة الشيفرة فوضوية وتزيد من التعقيد أيضًا. لذلك من المهم قضاء بعض الوقت في تحديد بعض الحواجز والقيود، خاصة في بداية المشروع إذا استطعت. بهذه الطريقة يمكننا حمايتها لأنها تنمو مع مرور الوقت.</p>

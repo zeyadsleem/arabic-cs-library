@@ -25,55 +25,32 @@ source: https://www.patterns.dev/vue/renderless-components/
 
 ```javascript
 import { ref } from "vue";
-
 export function useCheckboxToggle() {
-
 const checkbox = ref(false);
-
 const toggleCheckbox = () => {
-
 checkbox.value = !checkbox.value;
-
 };
-
 return {
-
 checkbox,
-
 toggleCheckbox,
-
 };
-
-}
-```
+}```
 
 **مكوّن تبديل**:
 
 ```javascript
 <template>
-
 <div class="comp">
-
 <label class="switch">
-
 <input type="checkbox" :value="checkbox" @click="toggleCheckbox" />
-
 <div class="slider rounded" :class="checkbox ? 'active' : ''"></div>
-
 </label>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { useCheckboxToggle } from "./composables/useCheckboxToggle";
-
 const { checkbox, toggleCheckbox } = useCheckboxToggle();
-
-</script>
-```
+</script>```
 
 ورغم أن ما سبق يعمل جيّدًا جدًا لحالة الاستخدام لدينا، فإن Vue يقدّم لنا نمطًا آخر يوضّح كيف يمكننا إعادة استخدام منطق ذي حالة مع إبقائه منفصلًا عن العرض.
 
@@ -89,67 +66,40 @@ const { checkbox, toggleCheckbox } = useCheckboxToggle();
 
 ```javascript
 <script setup>
-
 import { ref } from "vue";
-
 const checkbox = ref(false);
-
 const toggleCheckbox = () => {
-
 checkbox.value = !checkbox.value;
-
 };
-
-</script>
-```
+</script>```
 
 وفي قسم `` من المكوّن، سنستخدم عنصر `` الخاص لنقرّر أن هذا هو المكان الذي سيوضع فيه محتوى القالب الذي يوفّره المكوّن الأصل.
 
 ```javascript
 <template>
-
 <slot></slot>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 const checkbox = ref(false);
-
 const toggleCheckbox = () => {
-
 checkbox.value = !checkbox.value;
-
 };
-
-</script>
-```
+</script>```
 
 سنحتاج إلى إتاحة الخصائص `checkbox` و`toggleCheckbox()` في المكوّن الأصل عندما نصرّح بالقالب الذي نريد عرضه في المكوّن الفرعي. ولتحقيق ذلك، يمكننا تمرير هاتين الخاصيتين إلى مخرج `` تمامًا كما نمرّر الخصائص إلى مكوّن.
 
 ```javascript
 <template>
-
 <slot :checkbox="checkbox" :toggleCheckbox="toggleCheckbox"></slot>
-
 </template>
-
 <script setup>
-
 import { ref } from "vue";
-
 const checkbox = ref(false);
-
 const toggleCheckbox = () => {
-
 checkbox.value = !checkbox.value;
-
 };
-
-</script>
-```
+</script>```
 
 في المكوّن الأصل، يمكننا الآن الإشارة إلى السمتين `checkbox` و`toggleCheckbox()` بينما نقرّر كيف نريد أن يُعرض المكوّن الفرعي.
 
@@ -159,85 +109,51 @@ checkbox.value = !checkbox.value;
 
 ```javascript
 <script setup>
-
 import ToggleComponent from "./components/ToggleComponent";
-
-</script>
-```
+</script>```
 
 الآن يمكننا محاولة عرض `` وأي ما نضعه داخل العناصر الفرعية للمكوّن سيكون هو محتوى فتحة القالب المُعرَض.
 
 ```javascript
 <template>
-
 <ToggleComponent>
-
 <!-- slot content -->
-
 <!-- (i.e. what gets rendered as the ToggleComponent template) -->
-
 </ToggleComponent>
-
 </template>
-
 <script setup>
-
 import ToggleComponent from "./components/ToggleComponent";
-
-</script>
-```
+</script>```
 
 وحين نعرض محتوى فتحة المكوّن، سنحتاج إلى الوصول إلى الخصائص الموجودة في نطاق المكوّن الفرعي (`checkbox` و`toggleCheckbox()`). ولأننا مرّرنا هاتين السمتين إلى مخرج الفتحة (``) في وقت سابق، يمكننا استخدام التوجيه `v-slot` لاستلام خصائص الفتحة هذه.
 
 ```javascript
 <template>
-
 <ToggleComponent v-slot="{ checkbox, toggleCheckbox }">
-
 <!-- slot content -->
-
 <!-- (i.e. what gets rendered as the ToggleComponent template) -->
-
 </ToggleComponent>
-
 </template>
-
 <script setup>
-
 import ToggleComponent from "./components/ToggleComponent";
-
-</script>
-```
+</script>```
 
 بعد أن صارت خصائص الفتحة ذات الصلة متاحة لنا، يمكننا الآن عرض عنصر التبديل الأول. وسيكون هذا العنصر مفتاح تحويل (switch) ينتقل من الحالة الخاملة إلى الحالة النشطة اعتمادًا على قيمة الخاصية `checkbox`.
 
 ```javascript
 <template>
-
 <ToggleComponent v-slot="{ checkbox, toggleCheckbox }">
-
 <div class="comp">
-
 <label class="switch">
-
 <input type="checkbox" :value="checkbox" @click="toggleCheckbox" />
-
 <div class="slider rounded" :class="checkbox ? 'active' : ''"></div>
-
 </label>
-
 </div>
-
 </ToggleComponent>
-
 </template>
-
 <script setup>
-
 import ToggleComponent from "./components/ToggleComponent";
-
-</script>
-```
+</script>```
 
 عند حفظ تغييراتنا، سيُعرض لنا مفتاح التحويل في تطبيقنا.
 
@@ -247,131 +163,70 @@ import ToggleComponent from "./components/ToggleComponent";
 
 ```javascript
 <template>
-
 <!-- Toggle element 1 -->
-
 <ToggleComponent v-slot="{ checkbox, toggleCheckbox }">
-
 <div class="comp">
-
 <label class="switch">
-
 <input type="checkbox" :value="checkbox" @click="toggleCheckbox" />
-
 <div class="slider rounded" :class="checkbox ? 'active' : ''"></div>
-
 </label>
-
 </div>
-
 </ToggleComponent>
-
 <!-- Toggle element 2 -->
-
 <ToggleComponent v-slot="{ checkbox, toggleCheckbox }">
-
 <div class="comp">
-
 <button class="toggle-button" @click="toggleCheckbox">
-
 Toggle | <span>{{ checkbox ? "Yes 😀" : "No 😔" }}</span>
-
 </button>
-
 </div>
-
 </ToggleComponent>
-
 </template>
-
 <script setup>
-
 import ToggleComponent from "./components/ToggleComponent";
-
-</script>
-```
+</script>```
 
 وأخيرًا، سيكون عنصر التبديل الثالث زرَّي تبويب، وعند النقر على أيٍّ منهما تتبدّل الحالة النشطة للزرّين معًا.
 
 ```javascript
 <template>
-
 <!-- Toggle element 1 -->
-
 <ToggleComponent v-slot="{ checkbox, toggleCheckbox }">
-
 <div class="comp">
-
 <label class="switch">
-
 <input type="checkbox" :value="checkbox" @click="toggleCheckbox" />
-
 <div class="slider rounded" :class="checkbox ? 'active' : ''"></div>
-
 </label>
-
 </div>
-
 </ToggleComponent>
-
 <!-- Toggle element 2 -->
-
 <ToggleComponent v-slot="{ checkbox, toggleCheckbox }">
-
 <div class="comp">
-
 <button class="toggle-button" @click="toggleCheckbox">
-
 Toggle | <span>{{ checkbox ? "Yes 😀" : "No 😔" }}</span>
-
 </button>
-
 </div>
-
 </ToggleComponent>
-
 <!-- Toggle element 3 -->
-
 <ToggleComponent v-slot="{ checkbox, toggleCheckbox }">
-
 <div class="comp">
-
 <button
-
 :class="['tab-button', { active: checkbox }]"
-
 @click="toggleCheckbox"
-
 >
-
 On
-
 </button>
-
 <button
-
 :class="['tab-button', { active: !checkbox }]"
-
 @click="toggleCheckbox"
-
 >
-
 Off
-
 </button>
-
 </div>
-
 </ToggleComponent>
-
 </template>
-
 <script setup>
-
 import ToggleComponent from "./components/ToggleComponent";
-
-</script>
-```
+</script>```
 
 بعد حفظ هذه التغييرات، سيُعرض لنا عناصر التبديل الثلاثة التي تبدو مختلفة لكنها تشترك في المنطق الأساسي نفسه.
 

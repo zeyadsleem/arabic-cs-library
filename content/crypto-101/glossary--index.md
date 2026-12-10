@@ -17,7 +17,7 @@ source: https://www.crypto101.io/
       تبادل المفاتيح الموثَّق (authenticated key exchange)
 
    ARX
-      جمع وإزاحة والاو الحصري (add, rotate, XOR)
+      جمع وإزاحة والأو الحصري (add, rotate, XOR)
 
    BEAST
       استغلال المتصفّح ضد SSL/TLS (Browser Exploit Against SSL/TLS)
@@ -125,7 +125,7 @@ source: https://www.crypto101.io/
 
    CBC mode
       وضع CBC: تسلسل كتل الشيفرة (Cipher Block Chaining)؛ طريقة تشغيل
-      شائعة يُطبَّق فيها الاو الحصري على الكتلة المشفّرة السابقة مع
+      شائعة يُطبَّق فيها الأو الحصري على الكتلة المشفّرة السابقة مع
       الكتلة الصريحة أثناء التعمية. ويأخذ متجه تهيئة
       (initialization vector)، الذي يتولّى دور «الكتلة التي تسبق الكتلة
       الأولى»

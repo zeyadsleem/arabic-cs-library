@@ -67,9 +67,7 @@ export default App;
 
 ```javascript
 Asset           Size      Chunks            Chunk Names
-
-main.bundle.js  1.5 MiB    main  [emitted]  main
-```
+main.bundle.js  1.5 MiB    main  [emitted]  main```
 
 يتم تجميع الشيفرة المصدرية لتطبيق الدردشة الخاص بنا في حزمة واحدة: `main.bundle.js`. ويمكن لحجم الحزمة الكبير أن يؤثر بشكل كبير في زمن تحميل تطبيقنا، وذلك يعتمد على جهاز المستخدم واتصاله بالشبكة. وقبل أن يتمكّن مكوّن `App` من عرض محتوياته على شاشة المستخدم، عليه أولًا أن يحمّل جميع الوحدات ويحللها.
 

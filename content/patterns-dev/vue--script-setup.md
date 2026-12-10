@@ -9,23 +9,14 @@ source: https://www.patterns.dev/vue/script-setup/
 
 ```javascript
 <template>
-
 <!-- HTML template goes here -->
-
 </template>
-
 <script>
-
 // JavaScript logic goes here
-
 </script>
-
 <style>
-
 /* CSS styles go here */
-
-</style>
-```
+</style>```
 
 يحتوي `` على ترميز المكوّن بصيغة HTML خالصة، ويصدّر `` كائن المكوّن الذي يتكون من كل منطق JS داخله، ويحتوي `` على جميع أنماط المكوّن.
 
@@ -33,25 +24,15 @@ source: https://www.patterns.dev/vue/script-setup/
 
 ```javascript
 <!-- Template -->
-
 <script>
-
 export default {
-
 name: "MyComponent",
-
 setup() {
-
 // the setup function
-
 },
-
 };
-
 </script>
-
-<!-- Styles -->
-```
+<!-- Styles -->```
 
 > تأكد من قراءة دليل [الدوال القابلة للتركيب (composables)](/book/patterns-dev/vue/composables) للاطلاع بمزيد من التفصيل على المزايا التي توفرها Composition API مقارنة بصيغة Options API التقليدية.
 
@@ -63,11 +44,8 @@ setup() {
 
 ```javascript
 <script setup>
-
 // ...
-
-</script>
-```
+</script>```
 
 لنتستكشف بعض الاختلافات الرئيسية في الصيغة التي توفرها ``.
 
@@ -79,95 +57,52 @@ setup() {
 
 ```javascript
 <template>
-
 <div>
-
 <p>Count: {{ count }}</p>
-
 <p>Username: {{ state.username }}</p>
-
 <button @click="increment">Increment Count</button>
-
 </div>
-
 </template>
-
 <script>
-
 import { ref, reactive, onMounted } from "vue";
-
 setup() {
-
 const count = ref(0);
-
 const state = reactive({username: "John"});
-
 const increment = () => {
-
 count.value++;
-
 };
-
 onMounted(() => {
-
 console.log("Component mounted");
-
 });
-
 return {
-
 count,
-
 state,
-
 increment
-
 };
-
 },
-
-</script>
-```
+</script>```
 
 #### بعد
 
 ```javascript
 <template>
-
 <div>
-
 <p>Count: {{ count }}</p>
-
 <p>Username: {{ state.username }}</p>
-
 <button @click="increment">Increment Count</button>
-
 </div>
-
 </template>
-
 <script setup>
-
 import { ref, reactive, onMounted } from "vue";
-
 const count = ref(0);
-
 const state = reactive({ username: "John" });
-
 const increment = () => {
-
 count.value++;
-
 };
-
 onMounted(() => {
-
 console.log("Component mounted");
-
 });
-
-</script>
-```
+</script>```
 
 ### لا توجد مكوّنات مسجلة محليًا
 
@@ -177,49 +112,29 @@ console.log("Component mounted");
 
 ```javascript
 <template>
-
 <ButtonComponent />
-
 </template>
-
 <script>
-
 import ButtonComponent from "./components/ButtonComponent.vue";
-
 export default {
-
 setup() {
-
 // the setup function
-
 },
-
 components: {
-
 ButtonComponent,
-
 },
-
 };
-
-</script>
-```
+</script>```
 
 #### بعد
 
 ```javascript
 <template>
-
 <ButtonComponent />
-
 </template>
-
 <script setup>
-
 import { ButtonComponent } from "./components/Button";
-
-</script>
-```
+</script>```
 
 ### `defineProps()`
 
@@ -229,81 +144,49 @@ import { ButtonComponent } from "./components/Button";
 
 ```javascript
 <template>
-
 <button>{{ buttonText }}</button>
-
 </template>
-
 <script>
-
 export default {
-
 props: {
-
 buttonText: String,
-
 },
-
 };
-
-</script>
-```
+</script>```
 
 #### بعد
 
 ```javascript
 <template>
-
 <button>{{ buttonText }}</button>
-
 </template>
-
 <script setup>
-
 const { buttonText } = defineProps({
-
 buttonText: String,
-
 });
-
-</script>
-```
+</script>```
 
 تتيح `defineProps()` أيضًا الإعلان عن شكل الخصائص باستخدام TypeScript خالصًا.
 
 ```javascript
 <template>
-
 <button>{{ buttonText }}</button>
-
 </template>
-
 <script setup lang="ts">
-
 const { buttonText } = defineProps<{ buttonText: string }>();
-
-</script>
-```
+</script>```
 
 لتقديم قيم افتراضية للخصائص في الإعلان الذي يعتمد على النوع فقط أعلاه، يمكننا استخدام ماكرو المُجمِّع `withDefaults()` لتحقيق ذلك.
 
 ```javascript
 <template>
-
 <button>{{ buttonText }}</button>
-
 </template>
-
 <script setup lang="ts">
-
 const { buttonText } = withDefaults(defineProps<{ buttonText: string }>(), {
-
 buttonText: "Initial button text",
-
 });
-
-</script>
-```
+</script>```
 
 `defineProps` متاح فقط في `` ويمكن استخدامه من دون الحاجة إلى استيراده.
 
@@ -315,69 +198,41 @@ buttonText: "Initial button text",
 
 ```javascript
 <template>
-
 <button @click="closeButton">Button Text</button>
-
 </template>
-
 <script>
-
 export default {
-
 emits: ["close"],
-
 setup(props, { emit }) {
-
 const closeButton = () => emit("close");
-
 return {
-
 closeButton,
-
 };
-
 },
-
 };
-
-</script>
-```
+</script>```
 
 #### بعد
 
 ```javascript
 <template>
-
 <button @click="closeButton">Button Text</button>
-
 </template>
-
 <script setup>
-
 const emit = defineEmits(["close"]);
-
 const closeButton = () => emit("close");
-
-</script>
-```
+</script>```
 
 مثل `defineProps`، فإن `defineEmits` كلمة خاصة متاحة فقط في `` ويمكن استخدامها أيضًا من دون الحاجة إلى استيرادها. كما تتيح لنا تمرير الأنواع مباشرةً عند العمل ضمن إعداد TypeScript.
 
 ```javascript
 <template>
-
 <button @click="closeButton">Button Text</button>
-
 </template>
-
 <script setup lang="ts">
-
 const emit = defineEmits<{ (e: "close"): void }>(["close"]);
-
 const closeButton = () => emit("close");
-
-</script>
-```
+</script>```
 
 ## `` مقابل `setup()`
 

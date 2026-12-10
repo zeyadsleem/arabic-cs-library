@@ -70,33 +70,19 @@ Next.js متعدد الاستخدامات: يمكنك نشره بلا خادم،
 
 ```javascript
 import { createRootRoute, createRoute, createRouter, RouterProvider } from '@tanstack/react-router';
-
 // Define a root route and a child route
-
 const rootRoute = createRootRoute();
-
 const indexRoute = createRoute({
-
 getParentRoute: () => rootRoute,
-
 path: '/',
-
 component: () => <div>Hello, world!</div>,  // component to render at this route
-
 });
-
 // Compose the route tree and create the router
-
 const routeTree = rootRoute.addChildren([indexRoute]);
-
 const router = createRouter({ routeTree });
-
 export default function App() {
-
 return <RouterProvider router={router} />;  // provide the router to the app
-
-}
-```
+}```
 
 في المقتطف أعلاه، أنشأنا برمجيًا موجّهًا بمسار فهرس واحد. ويبرز هذا *نهجًا مركزًا على الشيفرة* لدى TanStack Router (يمكنك أيضًا استخدام الملفات كما ذُكر). وهو مكتوب بأنواع بالكامل؛ فإذا حاولت إضافة رابط إلى `/nonexistent`، فسيشتكي TypeScript. وبالمقارنة، قد يعرّف React Router المسارات عبر JSX، مثل `} />`، وهذا مقبول لكنه لا يوفر فحصًا للأنواع وقت الترجمة لمسارات الصفحة.
 
@@ -119,19 +105,12 @@ return <RouterProvider router={router} />;  // provide the router to the app
 
 ```javascript
 import { useQuery } from '@tanstack/react-query';
-
 function TodoList() {
-
 const { data: todos, error, isLoading } = useQuery(['todos'], fetchTodos);
-
 if (isLoading) return <div>Loading...</div>;
-
 if (error) return <div>Error: {error.message}</div>;
-
 return <ul>{todos.map(t => <li key={t.id}>{t.title}</li>)}</ul>;
-
-}
-```
+}```
 
 يضبط هذا المقتطف البسيط استعلامًا لجلب البيانات من الدالة `fetchTodos` ويخزن النتيجة تحت المفتاح `['todos']`. ويتولى React Query التحديث في الخلفية والتخزين المؤقت (فإذا انتقلت بعيدًا وعُدت، فيستطيع استخدام البيانات المخزنة)، ويوفر حالتي `isLoading` و`error` المريحتين. وهو مكسب إنتاجي كبير ويمنع أخطاء مثل نسيان معالجة التحميل أو إعادة الجلب. وهناك بدائل: **SWR** (من Vercel) مكتبة خطافات شائعة أخرى لجلب البيانات بهدف مماثل، و**Apollo Client** إذا كنت تستخدم GraphQL (Apollo أثقل لكنه يوفر ذاكرة مؤقتة مُطبَّعة لاستعلامات GraphQL). وحتى Redux Toolkit يوفر **RTK Query**، وهو مشابه في الروح لـReact Query لكنه مدمج في Redux (فإذا كنت تستخدم Redux، فقد تستخدمه لجلب البيانات لتجنب مكتبة إضافية).
 

@@ -359,24 +359,6 @@ Memcached[^14] مثالٌ على نظامٍ لا يوفّر أيّ ديمومة�
 
 ## الحواشي
 
-1. `http://hbase.apache.org/`
-2. `http://project-voldemort.com/`
-3. `http://cassandra.apache.org/`
-4. `http://code.google.com/p/protobuf/`
-5. `http://thrift.apache.org/`
-6. `http://avro.apache.org/`
-7. `http://www.oracle.com/technetwork/database/berkeleydb/overview/index.html`
-8. `http://redis.io/`
-9. `http://couchdb.apache.org/`
-10. `http://www.mongodb.org/`
-11. `http://www.basho.com/products_riak_overview.php`
-12. `http://www.hypergraphdb.org/index`
-13. `http://neo4j.org/`
-14. `http://memcached.org/`
-15. `http://hadoop.apache.org/hdfs/`
-16. `http://github.com/twitter/gizzard`
-17. `http://hadoop.apache.org/zookeeper/`
-
 [^1]: `http://hbase.apache.org/`
 [^2]: `http://project-voldemort.com/`
 [^3]: `http://cassandra.apache.org/`

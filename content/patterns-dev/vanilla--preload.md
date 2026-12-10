@@ -72,25 +72,17 @@ export default ChatInput;
 
 ```javascript
  Asset                             Size       Chunks                          Chunk Names
-
 emoji-picker.bundle.js         1.49 KiB   emoji-picker [emitted]          emoji-picker
-
 vendors~emoji-picker.bundle.js 171 KiB    vendors~emoji-picker [emitted]  vendors~emoji-picker
-
 main.bundle.js                 1.34 MiB   main  [emitted]                 main
-
 Entrypoint main = main.bundle.js
-
-(preload: vendors~emoji-picker.bundle.js emoji-picker.bundle.js)
-```
+(preload: vendors~emoji-picker.bundle.js emoji-picker.bundle.js)```
 
 يظهر الناتج الفعلي على شكل وسم `link` يحمل `rel="preload"` في `head` الخاص بمستندنا.
 
 ```javascript
 <link rel="prefetch" href="emoji-picker.bundle.js" as="script" />
-
-<link rel="prefetch" href="vendors~emoji-picker.bundle.js" as="script" />
-```
+<link rel="prefetch" href="vendors~emoji-picker.bundle.js" as="script" />```
 
 يمكن تحميل `EmojiPicker` المحمَّل مسبقًا بالتوازي مع حزمة التحميل الأولية. وبخلاف `prefetch`، حيث كان للمتصفح دور في تحديد ما إذا كان يظن أنه يملك اتصال إنترنت وعرض نطاق كافيين لجلب المورد فعليًا، فإن المورد **المحمَّل مسبقًا** سيُحمَّل مسبقًا في كل الأحوال.
 
@@ -102,9 +94,7 @@ Entrypoint main = main.bundle.js
 
 ```javascript
 <link rel="preload" href="emoji-picker.js" as="script">
-
-<script src="emoji-picker.js" async>
-```
+<script src="emoji-picker.js" async>```
 
 ## التحميل المسبق في Chrome 95+
 

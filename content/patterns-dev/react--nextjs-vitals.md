@@ -50,41 +50,23 @@ import profilePic from "../public/me.png";
 
 ```javascript
 import Image from "next/image";
-
 import profilePic from "../public/me.png";
-
 function Home() {
-
 return (
-
 &#x3C;>
-
 &#x3C;h1>My Homepage&#x3C;/h1>
-
 &#x3C;Image
-
 src={profilePic}
-
 alt="Picture of the author"
-
 // width={500} automatically provided
-
 // height={500} automatically provided
-
 // blurDataURL="data:..." automatically provided
-
 // placeholder="blur" // Optional blur-up while loading
-
 />
-
 &#x3C;p>Welcome to my homepage!&#x3C;/p>
-
 &#x3C;/>
-
 );
-
-}
-```
+}```
 
 #### الصور البعيدة
 
@@ -92,35 +74,20 @@ alt="Picture of the author"
 
 ```javascript
 import Image from "next/image";
-
 export default function Home() {
-
 return (
-
 &#x3C;>
-
 &#x3C;h1>My Homepage&#x3C;/h1>
-
 &#x3C;Image
-
 src="/me.png"
-
 alt="Picture of the author"
-
 width={500}
-
 height={500}
-
 />
-
 &#x3C;p>Welcome to my homepage!&#x3C;/p>
-
 &#x3C;/>
-
 );
-
-}
-```
+}```
 
 **النطاقات**
 
@@ -140,41 +107,23 @@ height={500}
 
 ```javascript
 import Image from "next/image";
-
 function Home() {
-
 return (
-
 &#x3C;>
-
 &#x3C;h1>My Homepage&#x3C;/h1>
-
 &#x3C;div style={{ width: "100%", height: "50vh" }}>
-
 &#x3C;Image
-
 src="https://example.com/my-image.jpg"
-
 alt="My Image"
-
 layout="fill"
-
 objectFit="cover"
-
 aspectRatio={16 / 9}
-
 />
-
 &#x3C;/div>
-
 &#x3C;p>Welcome to my homepage!&#x3C;/p>
-
 &#x3C;/>
-
 );
-
-}
-```
+}```
 
 في هذا المثال، تُضبط الخاصية `layout` على `fill`، مما يطلب من Next.js ملء أبعاد الحاوية الأصل. وتُضبط الخاصية `objectFit` على `cover`، مما يحجم الصورة لتغطية الحاوية كاملة مع الحفاظ على نسبة أبعادها. وتُضبط الخاصية `aspectRatio` على `16 / 9`، وهي نسبة أبعاد الصورة.
 
@@ -193,43 +142,24 @@ aspectRatio={16 / 9}
 
 ```javascript
 import Image from "next/image";
-
 function myLoader({ src, width, quality }) {
-
 return `https://example.com/images/${src}?w=${width}&#x26;q=${quality || 75}`;
-
 }
-
 function Home() {
-
 return (
-
 &#x3C;>
-
 &#x3C;h1>My Homepage&#x3C;/h1>
-
 &#x3C;Image
-
 loader={myLoader}
-
 src="my-image.jpg"
-
 alt="My Image"
-
 width={500}
-
 height={500}
-
 />
-
 &#x3C;p>Welcome to my homepage!&#x3C;/p>
-
 &#x3C;/>
-
 );
-
-}
-```
+}```
 
 في هذا المثال، تُضبط الخاصية `loader` على `myLoader`، وهي دالة مُحمِّل مخصصة تولّد عناوين URL للصور المخزّنة في AWS S3. وتُضبط الخاصية `src` على `my-image.jpg`، وهو اسم ملف الصورة. وتُضبط الخاصيتان `width` و`height` على `500`، وهو حجم الصورة.
 
@@ -263,21 +193,13 @@ height={500}
 
 ```javascript
 &#x3C;script src="https://example.com/script1.js" defer>&#x3C;/script>
-
 &#x3C;script src="https://example.com/script2.js" async>&#x3C;/script>
-
 Establish early connections to required origins using preconnect and
-
 dns-prefetch. This allows critical scripts to start downloading earlier.
-
 &#x3C;head>
-
 &#x3C;link rel="preconnect" href="http://PreconnThis.com" />
-
 &#x3C;link rel="dns-prefetch" href="http://PrefetchThis.com" />
-
-&#x3C;/head>
-```
+&#x3C;/head>```
 
 حمّل موارد وتضمينات الأطراف الثالثة كسولًا بعد انتهاء تحميل المحتوى الرئيسي للصفحة أو عندما يمرر المستخدم إلى الجزء الذي توجد فيه.
 
@@ -287,23 +209,14 @@ dns-prefetch. This allows critical scripts to start downloading earlier.
 
 ```javascript
 // Example for beforeInteractive:
-
 &#x3C;script
-
 src="https://polyfill.io/v3/polyfill.min.js?features=IntersectionObserverEntry%2CIntersectionObserver"
-
 strategy="beforeInteractive"
-
 />
-
 // Example for afterInteractive (default):
-
 &#x3C;script src="https://example.com/samplescript.js" />
-
 // Example for lazyonload:
-
-&#x3C;script src="https://connect.facebook.net/en_US/sdk.js" strategy="lazyOnload" />
-```
+&#x3C;script src="https://connect.facebook.net/en_US/sdk.js" strategy="lazyOnload" />```
 
 يمكن أن تأخذ الخاصية `strategy` ثلاث قيم:
 
@@ -315,9 +228,7 @@ strategy="beforeInteractive"
 
 ```javascript
 // Example for inlining a script:
-
-&#x3C;script inline src="https://example.com/inlinescript.js" />
-```
+&#x3C;script inline src="https://example.com/inlinescript.js" />```
 
 إلى جانب ما سبق، يوفر مكوّن Script ميزات أخرى مثل تخزين السكربتات مؤقتًا وإزالة تكرارها وإمداد البدائل الاحتياطية لها. ويمكن لتخزين السكربتات مؤقتًا أن يحسن زمن تحميل الصفحة، ولا سيما عندما يعود المستخدمون إلى موقع. ويمكن لإزالة تكرار السكربتات أن تقلل عدد الطلبات المرسلة إلى الخادم، بما يخفف الحمل عليه. وأخيرًا، يمكن استخدام بدائل السكربتات لتحميل سكربت مختلف إذا فشل تحميل السكربت الأساسي.
 
@@ -339,67 +250,40 @@ strategy="beforeInteractive"
 
 ```javascript
 @font-face {
-
 font-family: "Roboto";
-
 font-display: swap;
-
 src: url("/fonts/Roboto.woff2") format("woff2"), url("/fonts/Roboto.woff")
-
 format("woff");
-
 font-weight: 700;
-
 }
-
 body {
-
 font-family: Roboto;
-
-}
-```
+}```
 
 للانتقال إلى مكوّن Font في Next.js، انقل تعريف خط Roboto إلى JavaScript عن طريق استيراد دالة `Roboto` من `next/font`. وستعيد الدالة اسم `class` يمكنك الاستفادة منه في قالب المكوّن. تذكر إضافة `display: swap` إلى كائن الإعداد لتفعيل الميزة.
 
 ```javascript
 import { Roboto } from "@next/font/google";
-
 const roboto = Roboto({
-
 weight: "400",
-
 subsets: ["latin"],
-
 display: "swap", // Using display swap automatically enables the feature
-
-});
-```
+});```
 
 في المكوّن، استخدم اسم `class` المولّد:
 
 ```javascript
 export default function RootLayout({
-
 children,
-
 }: {
-
 children: React.ReactNode,
-
 }) {
-
 return (
-
 &#x3C;html lang="en" className={roboto.className}>
-
 &#x3C;body>{children}&#x3C;/body>
-
 &#x3C;/html>
-
 );
-
-}
-```
+}```
 
 لاحظ أن مكوّن Font في Next.js مصمم لدعم خطي `Arial` و`Times New Roman` فقط كخطوط بديلة. ويرجع هذا الاختيار أساسًا إلى الدعم الواسع لهذين الخطين عبر المنصات.
 
@@ -419,45 +303,26 @@ return (
 
 ```javascript
 // In your component
-
 import { MyCustomFont } from "@next/font/local";
-
 const myCustomFont = MyCustomFont({
-
 weight: "normal",
-
 src: 'url("/fonts/MyCustomFont.woff2") format("woff2")',
-
 });
-
 export default function MyComponent() {
-
 return (
-
 &#x3C;div className={myCustomFont.className}>
-
 &#x3C;h1>Hello World&#x3C;/h1>
-
 &#x3C;/div>
-
 );
-
-}
-```
+}```
 
 ```javascript
 // In your CSS
-
 @font-face {
-
 font-family: "MyCustomFont";
-
 font-weight: normal;
-
 src: url("/fonts/MyCustomFont.woff2") format("woff2");
-
-}
-```
+}```
 
 مع مكوّن `@next/font`، يمكنك أيضًا تحسين تحميل الخطوط بتحميل الخطوط المطلوبة في الصفحة فقط. ولأجل ذلك، يمكنك استخدام Font Observer API للكشف عند الحاجة إلى خط في الصفحة وتحميله بصورة ديناميكية.
 
@@ -465,39 +330,22 @@ src: url("/fonts/MyCustomFont.woff2") format("woff2");
 
 ```javascript
 // In your component
-
 import { useFontObserver } from "@next/font";
-
 export default function MyComponent() {
-
 const [isFontReady, fontClassName] = useFontObserver("Inter", {
-
 weight: "400",
-
 subsets: ["latin"],
-
 });
-
 return (
-
 &#x3C;div className={fontClassName}>
-
 {isFontReady ? (
-
 &#x3C;h1>Hello World&#x3C;/h1>
-
 ) : (
-
 &#x3C;h1 style={{ fontFamily: "sans-serif" }}>Hello World&#x3C;/h1>
-
 )}
-
 &#x3C;/div>
-
 );
-
-}
-```
+}```
 
 في هذا المثال، يُستخدم خطاف `useFontObserver` للكشف عن الوقت الذي يحتاج فيه خط `Inter` بوزن 400 ومجموعة فرعية لاتينية إلى الاستخدام في الصفحة. ويعيد الخطاف قيمة منطقية تبين ما إذا كان الخط جاهزًا للاستخدام، واسم `class` للخط يمكن تطبيقه على المكوّن.
 

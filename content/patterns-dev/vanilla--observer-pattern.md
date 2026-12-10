@@ -13,33 +13,19 @@ source: https://www.patterns.dev/vanilla/observer-pattern/
 
 ```javascript
 class Subject {
-
 #observers = new Set();
-
 subscribe(observer) {
-
 this.#observers.add(observer);
-
 // Hand back an unsubscribe function — easier than asking
-
 // the caller to hold onto the reference they passed in.
-
 return () => this.#observers.delete(observer);
-
 }
-
 notify(payload) {
-
 for (const observer of this.#observers) {
-
 observer(payload);
-
 }
-
 }
-
-}
-```
+}```
 
 القيمة التي تعيدها `subscribe` تمثل مكسبًا صغيرًا في سهولة الاستخدام يغطي تكلفته أول مرة تنسى فيها ما مررته. يخزن المستدعي الدالة المعادة ويستدعيها عند انتهائه — من دون بحث أو مقارنة مساواة أو وجود دالة `unsubscribe` على الموضوع أصلًا.
 
@@ -49,67 +35,36 @@ observer(payload);
 
 ```javascript
 const ticker = new Subject();
-
 // A chart that buffers ticks and redraws every animation frame.
-
 const chartQueue = [];
-
 let pending = false;
-
 const drawChart = (tick) => {
-
 chartQueue.push(tick);
-
 if (pending) return;
-
 pending = true;
-
 requestAnimationFrame(() => {
-
 renderChart(chartQueue);
-
 chartQueue.length = 0;
-
 pending = false;
-
 });
-
 };
-
 // A watchlist row that flashes when its symbol updates.
-
 const flashRow = ({ symbol, price, previous }) => {
-
 if (symbol !== "AAPL") return;
-
 document
-
 .querySelector('[data-symbol="AAPL"]')
-
 ?.classList.toggle("up", price > previous);
-
 };
-
 // A logger that records every tick for replay.
-
 const logTick = (tick) => console.debug("[tick]", tick);
-
 const unsubChart = ticker.subscribe(drawChart);
-
 const unsubRow   = ticker.subscribe(flashRow);
-
 const unsubLog   = ticker.subscribe(logTick);
-
 // Somewhere else, the WebSocket pushes new prices in:
-
 socket.addEventListener("message", (event) => {
-
 const tick = JSON.parse(event.data);
-
 ticker.notify(tick);
-
-});
-```
+});```
 
 كل مستهلك دالة صغيرة ومركزة. لا يعرف مؤشر الأسعار أيًا منها بالاسم. وإذا قررت لاحقًا أن صف قائمة المتابعة ينبغي أن يستخدم تأخير التجميع (debounce)، أو أن المسجل ينبغي أن يلتقط حركة واحدة من كل عشر، فستغير المستهلك — ويبقى مؤشر الأسعار دون مساس. هذا الفصل هو المكسب الكامل للنمط.
 
@@ -119,39 +74,24 @@ ticker.notify(tick);
 
 ```javascript
 class Ticker extends EventTarget {
-
 push(tick) {
-
 this.dispatchEvent(new CustomEvent("tick", { detail: tick }));
-
 }
-
 }
-
 const ticker = new Ticker();
-
 ticker.addEventListener("tick", (e) => drawChart(e.detail));
-
-ticker.addEventListener("tick", (e) => flashRow(e.detail));
-```
+ticker.addEventListener("tick", (e) => flashRow(e.detail));```
 
 يوفر لك هذا آلية نشر/اشتراك (pub/sub) جاهزة مع ميزة مهمة: **التكامل مع `AbortSignal`**. يصبح التنظيف سطرًا واحدًا مهما كان عدد المستمعين الذين سجلتهم.
 
 ```javascript
 const controller = new AbortController();
-
 const { signal } = controller;
-
 ticker.addEventListener("tick", drawChart, { signal });
-
 ticker.addEventListener("tick", flashRow,  { signal });
-
 ticker.addEventListener("tick", logTick,   { signal });
-
 // Later, when the dashboard unmounts:
-
-controller.abort(); // every listener attached with `signal` is removed
-```
+controller.abort(); // every listener attached with `signal` is removed```
 
 إذا نسيت يومًا إزالة مستمع وتتبعت تسريب ذاكرة عبر لقطات الذاكرة في Chrome DevTools، سيبدو هذا كمعجزة صغيرة. تحوّل الإشارة عبارة «تذكر كل اشتراك كي تنظفه» إلى استدعاء `abort()` واحد.
 
@@ -172,27 +112,16 @@ controller.abort(); // every listener attached with `signal` is removed
 
 ```javascript
 class EventBus {
-
 #target = new EventTarget();
-
 publish(topic, data) {
-
 this.#target.dispatchEvent(new CustomEvent(topic, { detail: data }));
-
 }
-
 subscribe(topic, handler, { signal } = {}) {
-
 const listener = (e) => handler(e.detail);
-
 this.#target.addEventListener(topic, listener, { signal });
-
 return () => this.#target.removeEventListener(topic, listener);
-
 }
-
-}
-```
+}```
 
 ## الصيغ الحديثة التي ينبغي معرفتها
 
@@ -202,31 +131,18 @@ return () => this.#target.removeEventListener(topic, listener);
 
 ```javascript
 async function* watchTicks(socket, { signal }) {
-
 while (!signal.aborted) {
-
 const message = await new Promise((resolve, reject) => {
-
 socket.addEventListener("message", resolve, { once: true, signal });
-
 socket.addEventListener("error",   reject,  { once: true, signal });
-
 });
-
 yield JSON.parse(message.data);
-
 }
-
 }
-
 const controller = new AbortController();
-
 for await (const tick of watchTicks(socket, { signal: controller.signal })) {
-
 drawChart(tick);
-
-}
-```
+}```
 
 يتألف هذا جيدًا مع `AsyncIterator.prototype.map` وأمثالها — مقترحات تتقدم عبر TC39 وتعمل بالفعل في المحركات الحديثة عبر مكتبات مساعدة.
 
@@ -236,19 +152,12 @@ drawChart(tick);
 
 ```javascript
 import { signal, computed, effect } from "@preact/signals-core";
-
 const price    = signal(100);
-
 const quantity = signal(2);
-
 const total    = computed(() => price.value * quantity.value);
-
 effect(() => console.log(`Total: $${total.value}`));
-
 price.value = 110;   // logs "Total: $220"
-
-quantity.value = 3;  // logs "Total: $330"
-```
+quantity.value = 3;  // logs "Total: $330"```
 
 الاشتراك غير مرئي — فـ`effect` يعيد التشغيل ببساطة عند تغير أي إشارة قرأها. وتحت السطح، لا يزال هذا مراقبًا: الإشارة هي الموضوع، والتأثير هو المراقب.
 
@@ -258,25 +167,15 @@ quantity.value = 3;  // logs "Total: $330"
 
 ```javascript
 import { fromEvent, switchMap, debounceTime, distinctUntilChanged, map } from "rxjs";
-
 const input = document.querySelector("#search");
-
 fromEvent(input, "input").pipe(
-
 map((e) => e.target.value.trim()),
-
 debounceTime(250),
-
 distinctUntilChanged(),
-
 switchMap((q) =>
-
 q ? fetch(`/api/search?q=${encodeURIComponent(q)}`).then((r) => r.json()) : []
-
 )
-
-).subscribe(renderResults);
-```
+).subscribe(renderResults);```
 
 يلغي `switchMap` تلقائيًا الجلب السابق عند وصول استعلام جديد — وهو السلوك المطلوب تمامًا في البحث الفوري. ويمكن تنفيذ ذلك يدويًا فوق مراقب عادي، لكنه مرهق؛ تجعل RxJS الأمر تصريحيًا.
 

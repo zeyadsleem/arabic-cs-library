@@ -240,7 +240,7 @@ testdb=# SELECT lp as tuple, t_xmin, t_xmax, t_field3 as t_cid, t_ctid
 testdb=# CREATE EXTENSION pg_freespacemap;
 CREATE EXTENSION
 
-testdb=# SELECT *, round(100 * avail/8192 ,2) as &#34;freespace ratio&#34;
+testdb=# SELECT *, round(100 * avail/8192 ,2) as "freespace ratio"
                 FROM pg_freespace('accounts');
  blkno | avail | freespace ratio
 -------+-------+-----------------

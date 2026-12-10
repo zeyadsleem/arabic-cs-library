@@ -4,8 +4,6 @@ lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-14-database-users/
 ---
 
-المتن الرئيسي
-
 ## المستخدمون النهائيون
 
 المستخدمون النهائيون (end users) هم الأشخاص الذين تتطلب وظائفهم الوصول إلى قاعدة البيانات للاستعلام عنها وتحديثها وإنتاج التقارير.
@@ -38,16 +36,15 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-14-database-users/
 
 لا توجد تمارين مقدَّمة لهذا الفصل.
 
-```sql
-Key Terms
+## المصطلحات الأساسية
 
-application programmer: user who implements specific application programs to access the stored data
+- **مبرمج التطبيقات (application programmer):** المستخدم الذي ينفّذ برامج تطبيقية معيّنة للوصول إلى البيانات المخزَّنة
 
-application user: accesses an existing application program to perform daily tasks.
+- **مستخدم التطبيق (application user):** يستخدم برنامجًا تطبيقيًّا قائمًا لأداء المهام اليومية
 
-database administrator (DBA): responsible for authorizing access to the database, monitoring its use and managing all the resources to support the use of the entire database system
+- **مدير قاعدة البيانات (database administrator (DBA)):** مسؤول عن تخويل الوصول إلى قاعدة البيانات، ومراقبة استخدامها، وإدارة كل الموارد اللازمة لدعم استخدام نظام قاعدة البيانات بأكمله
 
-end user: people whose jobs require access to a database for querying, updating and generating reports
+- **المستخدم النهائي (end user):** أشخاص تتطلب وظائفهم الوصول إلى قاعدة بيانات للاستعلام والتحديث وإنتاج التقارير
 
-sophisticated user: those who use other methods, other than the application program, to access the database
-```
+- **المستخدم المتقدّم (sophisticated user):** من يستخدمون طرقًا أخرى غير البرنامج التطبيقي للوصول إلى قاعدة البيانات
+

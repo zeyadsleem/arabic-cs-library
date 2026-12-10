@@ -21,23 +21,14 @@ source: https://www.patterns.dev/react/compound-pattern/
 
 ```javascript
 const FlyOutContext = createContext();
-
 function FlyOut(props) {
-
 const [open, toggle] = useState(false);
-
 return (
-
 <FlyOutContext.Provider value={{ open, toggle }}>
-
 {props.children}
-
 </FlyOutContext.Provider>
-
 );
-
-}
-```
+}```
 
 لدينا الآن مكوّن `FlyOut` ذو حالة يمرّر قيمتَي `open` و`toggle` إلى أبنائه!
 
@@ -45,189 +36,107 @@ return (
 
 ```javascript
 function Toggle() {
-
 const { open, toggle } = useContext(FlyOutContext);
-
 return (
-
 <div onClick={() => toggle(!open)}>
-
 <Icon />
-
 </div>
-
 );
-
-}
-```
+}```
 
 ولكي نمنح `Toggle` فعليًا وصولًا إلى مزوّد `FlyOutContext`، علينا عرضه كابن للمكوّن `FlyOut`! -*يمكننا* ببساطة عرضه كابن للمكوّن. لكن يمكننا أيضًا جعل المكوّن `Toggle` خاصية (property) من المكوّن `FlyOut`!*
 
 ```javascript
 const FlyOutContext = createContext();
-
 function FlyOut(props) {
-
 const [open, toggle] = useState(false);
-
 return (
-
 <FlyOutContext.Provider value={{ open, toggle }}>
-
 {props.children}
-
 </FlyOutContext.Provider>
-
 );
-
 }
-
 function Toggle() {
-
 const { open, toggle } = useContext(FlyOutContext);
-
 return (
-
 <div onClick={() => toggle(!open)}>
-
 <Icon />
-
 </div>
-
 );
-
 }
-
-FlyOut.Toggle = Toggle;
-```
+FlyOut.Toggle = Toggle;```
 
 هذا يعني أنه إذا أردنا استخدام المكوّن `FlyOut` في أي ملف، فلن نضطر إلا إلى استيراد `FlyOut`!
 
 ```javascript
 import React from "react";
-
 import { FlyOut } from "./FlyOut";
-
 export default function FlyoutMenu() {
-
 return (
-
 <FlyOut>
-
 <FlyOut.Toggle />
-
 </FlyOut>
-
 );
-
-}
-```
+}```
 
 مجرد زر تبديل لا يكفي. نحتاج أيضًا إلى `List` تحتوي على عناصر قائمة، تُفتح وتُغلق بناءً على قيمة `open`.
 
 ```javascript
 function List({ children }) {
-
 const { open } = React.useContext(FlyOutContext);
-
 return open && <ul>{children}</ul>;
-
 }
-
 function Item({ children }) {
-
 return <li>{children}</li>;
-
-}
-```
+}```
 
 يعرض مكوّن `List` أبناءه بناءً على ما إذا كانت قيمة `open` هي `true` أو `false`. لنجعل `List` و`Item` خاصيتين من المكوّن `FlyOut`، تمامًا كما فعلنا مع المكوّن `Toggle`.
 
 ```javascript
 const FlyOutContext = createContext();
-
 function FlyOut(props) {
-
 const [open, toggle] = useState(false);
-
 return (
-
 <FlyOutContext.Provider value={{ open, toggle }}>
-
 {props.children}
-
 </FlyOutContext.Provider>
-
 );
-
 }
-
 function Toggle() {
-
 const { open, toggle } = useContext(FlyOutContext);
-
 return (
-
 <div onClick={() => toggle(!open)}>
-
 <Icon />
-
 </div>
-
 );
-
 }
-
 function List({ children }) {
-
 const { open } = useContext(FlyOutContext);
-
 return open && <ul>{children}</ul>;
-
 }
-
 function Item({ children }) {
-
 return <li>{children}</li>;
-
 }
-
 FlyOut.Toggle = Toggle;
-
 FlyOut.List = List;
-
-FlyOut.Item = Item;
-```
+FlyOut.Item = Item;```
 
 يمكننا الآن استخدامها كخصائص على المكوّن `FlyOut`! وفي حالتنا هذه نريد عرض خيارين للمستخدم: **تعديل (Edit)** و**حذف (Delete)**. لنُنشئ `FlyOut.List` يعرض مكوّنَي `FlyOut.Item`، أحدهما لخيار **تعديل (Edit)** والآخر لخيار **حذف (Delete)**.
 
 ```javascript
 import React from "react";
-
 import { FlyOut } from "./FlyOut";
-
 export default function FlyoutMenu() {
-
 return (
-
 <FlyOut>
-
 <FlyOut.Toggle />
-
 <FlyOut.List>
-
 <FlyOut.Item>Edit</FlyOut.Item>
-
 <FlyOut.Item>Delete</FlyOut.Item>
-
 </FlyOut.List>
-
 </FlyOut>
-
 );
-
-}
-```
+}```
 
 ممتاز! لقد أنشأنا للتو مكوّن `FlyOut` كاملًا من دون إضافة أي حالة (state) في `FlyOutMenu` نفسه!
 
@@ -261,25 +170,15 @@ export default function FlyoutMenu() {
 
 ```javascript
 export function FlyOut(props) {
-
 const [open, toggle] = React.useState(false);
-
 return (
-
 <div>
-
 {React.Children.map(props.children, (child) =>
-
 React.cloneElement(child, { open, toggle })
-
 )}
-
 </div>
-
 );
-
-}
-```
+}```
 
 يتم استنساخ جميع المكوّنات الفرعية، ويُمرَّر إليها قيمتا `open` و`toggle`. وبدلًا من الحاجة إلى استخدام واجهة Context API كما في المثال السابق، أصبح بإمكاننا الوصول إلى هاتين القيمتين عبر `props`.
 
@@ -339,29 +238,17 @@ FlyOut.Item = Item;
 
 ```javascript
 import { FlyOut } from "./FlyOut";
-
 export default function FlyoutMenu() {
-
 return (
-
 <FlyOut>
-
 <FlyOut.Toggle />
-
 <FlyOut.List>
-
 <FlyOut.Item>Edit</FlyOut.Item>
-
 <FlyOut.Item>Delete</FlyOut.Item>
-
 </FlyOut.List>
-
 </FlyOut>
-
 );
-
-}
-```
+}```
 
 ## العيوب
 
@@ -369,33 +256,19 @@ return (
 
 ```javascript
 export default function FlyoutMenu() {
-
 return (
-
 <FlyOut>
-
 {/* This breaks */}
-
 <div>
-
 <FlyOut.Toggle />
-
 <FlyOut.List>
-
 <FlyOut.Item>Edit</FlyOut.Item>
-
 <FlyOut.Item>Delete</FlyOut.Item>
-
 </FlyOut.List>
-
 </div>
-
 </FlyOut>
-
 );
-
-}
-```
+}```
 
 استنساخ عنصر عبر `React.cloneElement` يقوم بدمج سطحي. فالخصائص الموجودة أصلًا ستُدمج مع الخصائص الجديدة التي نمرّرها. وقد ينتهي هذا إلى تعارض في التسمية إذا كانت خاصية موجودة بالفعل تحمل الاسم نفسه مثل الخصائص التي نمرّرها إلى الدالة `React.cloneElement`. وبما أن الدمج سطحي، فإن قيمة تلك الخاصية ستُستبدل بأحدث قيمة نمرّرها.
 

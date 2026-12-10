@@ -3,8 +3,6 @@ title: "التطبيع"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-12-normalization/
 ---
-المتن الرئيسي
-
 ```sql
 Student_Grade_Report (StudentNo, StudentName, Major, CourseNo, CourseName, InstructorNo, InstructorName, InstructorLocation, Grade)
 ```
@@ -69,61 +67,47 @@ Instructor (InstructorNo, InstructorName, InstructorLocation)
 - الصيغة العادية الثالثة (3NF)
 - صيغة بايس-كود العادية (BCNF)
 
-```sql
-Key Terms and Abbrevations
+## المصطلحات الأساسية والاختصارات
 
-Boyce-Codd normal form (BCNF):  a special case of 3rd NF
+- **صيغة بويس-كود الطبيعية (Boyce-Codd normal form (BCNF)):** حالة خاصة من الصيغة الطبيعية الثالثة
 
-first normal form (1NF): only single values are permitted at the intersection of each row and column so there are no repeating groups
+- **الصيغة الطبيعية الأولى (first normal form (1NF)):** لا يُسمح عند تقاطع كل صف وعمود إلا بقيم مفردة، فلا توجد مجموعات متكرّرة
 
-normalization: the process of determining how much redundancy exists in a table
+- **التطبيع (normalization):** عملية تحديد مقدار التكرار الموجود في جدول
 
-second normal form (2NF): the relation must be in 1NF and the PK comprises a single attribute
+- **الصيغة الطبيعية الثانية (second normal form (2NF)):** يجب أن تكون العلاقة في الصيغة الطبيعية الأولى وأن يتكوّن المفتاح الأساسي من سمة واحدة
 
-semantic rules: business rules applied to the database
+- **القواعد الدلالية (semantic rules):** قواعد الأعمال المطبَّقة على قاعدة البيانات
 
-third normal form (3NF): the relation must be in 2NF and all transitive dependencies must be removed; a non-key attribute may not be functionally dependent on another non-key attribute
-```
+- **الصيغة الطبيعية الثالثة (third normal form (3NF)):** يجب أن تكون العلاقة في الصيغة الطبيعية الثانية وأن تُزال كل الاعتماديات المتعدية؛ فلا يجوز أن تعتمد سمة غير مفتاحية اعتمادًا داليًّا على سمة غير مفتاحية أخرى
+
 
 نادرًا ما تُستخدم BCNF.
 
-```sql
-Exercises
+## تمارين
 
-Complete chapters 11 and 12 before doing these exercises.
+1. أكمل الفصلين 11 و12 قبل حلّ هذه التمارين.
+2. ما التطبيع (normalization)؟
+3. متى يكون الجدول في الصورة الطبيعية الأولى (1NF)؟
+4. متى يكون الجدول في الصورة الطبيعية الثانية (2NF)؟
+5. متى يكون الجدول في الصورة الطبيعية الثالثة (3NF)؟
+6. حدّد كل اعتمادية من الاعتماديات المشار إليها في مخطط الاعتماديات في الشكل 12.2 وناقشها.
+   ![الشكل 12.2. مخطط الاعتماديات للسؤال 5، بقلم A. Watt.](/images/db-design/chapter-12-1-Ch11_Exercises_Fig11_1_e1409835870943.webp)
+7. لتحتفظ كلية جديدة بسجلات الطلاب والمقررات، تستخدم بنية الجدول في الشكل 12.3. ارسم مخطط الاعتماديات لهذا الجدول.
+   ![الشكل 12.3. بنية جدول للسؤال 6، بقلم A. Watt.](/images/db-design/chapter-12-2-Ch11_Exercises_Fig11_2_e1409836100289.webp)
+8. استعن بمخطط الاعتماديات الذي رسمته للتو، وبيّن الجداول (في صورتها الطبيعية الثالثة) التي ستنشئها لإصلاح المشكلات التي واجهتها. وارسم مخطط الاعتماديات للجدول المصحَّح.
+9. تقدّم وكالة تُدعى Instant Cover موظفين بدوام جزئي أو مؤقتين لفنادق في اسكتلندا. ويسرد الشكل 12.4 الوقت الذي أمضاه موظفو الوكالة في العمل في فنادق مختلفة. ورقم التأمين الوطني (NIN) فريد لكل عضو من أعضاء الفريق. استعن بالشكل 12.4 للإجابة عن السؤالين (أ) و(ب).
+   ![الشكل 12.4. بيانات السؤال 8، بقلم A. Watt.](/images/db-design/chapter-12-3-Ch12_Exercises_Fig12_1_e1409836269456.webp)
+   - هذا الجدول عرضة لشذوذ التحديث. أعطِ أمثلة على شذوذ الإدخال والحذف والتحديث.
+   - طبّع هذا الجدول إلى الصورة الطبيعية الثالثة. واذكر أي افتراضات.
+10. أكمل الفراغات:
+   - ____________________ يُنتج صورة طبيعية أدنى.
+   - كل سمة تحدد قيمتها قيمًا أخرى داخل الصف نفسه تُسمّى ____________________.
+   - السمة التي لا يمكن تجزئتها أكثر من ذلك يُقال إنها تُظهر ____________________.
+   - ____________________ يشير إلى مستوى التفصيل الذي تمثّله القيم المخزَّنة في صف الجدول.
+   - لا يجوز أن يحتوي الجدول العلائقي على مجموعات ____________________.
+11. انظر أيضًا الملحق ب: تمارين نماذج ERD نموذجية.
 
-What is normalization?
-When is a table in 1NF?
-When is a table in 2NF?
-When is a table in 3NF?
- Identify and discuss each of the indicated dependencies in the dependency diagram shown in Figure 12.2.
-
- IMAGE1END Figure 12.2 For question 5, by A. Watt.
-
-To keep track of students and courses, a new college uses the table structure in Figure 12.3.
-
-Draw the dependency diagram for this table.
-
- IMAGE2END Figure 12.3 For question 6, by A. Watt.
-
-Using the dependency diagram you just drew, show the tables (in their third normal form) you would create to fix the problems you encountered. Draw the dependency diagram for the fixed table.
-An agency called Instant Cover supplies part-time/temporary staff to hotels in Scotland. Figure 12.4 lists the time spent by agency staff working at various hotels. The national insurance number (NIN) is unique for every member of staff. Use Figure 12.4 to answer questions (a) and (b).
-
- IMAGE3END Figure 12.4 For question 8, by A. Watt.
-
-This table is susceptible to update anomalies. Provide examples of insertion, deletion and update anomalies.
-Normalize this table to third normal form. State any assumptions.
-
-Fill in the blanks:
-
-____________________ produces a lower normal form.
-Any attribute whose value determines other values within a row is called a(n) ____________________.
-An attribute that cannot be further divided is said to display ____________________.
-____________________ refers to the level of detail represented by the values stored in a table’s row.
-A relational table must not contain ____________________ groups.
-
-Also see Appendix B: Sample ERD Exercises
-```
 
 ## الصيغة العادية الأولى (1NF)
 

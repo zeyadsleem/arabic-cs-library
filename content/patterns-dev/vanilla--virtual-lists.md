@@ -39,69 +39,37 @@ source: https://www.patterns.dev/vanilla/virtual-lists/
 
 ```javascript
 import React from "react";
-
 import ReactDOM from "react-dom";
-
 const itemsArray = [
-
 { name: "Drake" },
-
 { name: "Halsey" },
-
 { name: "Camillo Cabello" },
-
 { name: "Travis Scott" },
-
 { name: "Bazzi" },
-
 { name: "Flume" },
-
 { name: "Nicki Minaj" },
-
 { name: "Kodak Black" },
-
 { name: "Tyga" },
-
 { name: "Buno Mars" },
-
 { name: "Lil Wayne" }, ...
-
 ]; // our data
-
 const Row = ({ index, style }) => (
-
 <div className={index % 2 ? "ListItemOdd" : "ListItemEven"} style={style}>
-
 {itemsArray[index].name}
-
 </div>
-
 );
-
 const Example = () => (
-
 <div
-
 style={{
-
 height: 150,
-
 width: 300
-
 }}
-
 class="List"
-
 >
-
 {itemsArray.map((item, index) => Row({ index }))}
-
 </div>
-
 );
-
-ReactDOM.render(<Example />, document.getElementById("root"));
-```
+ReactDOM.render(<Example />, document.getElementById("root"));```
 
 **عرض قائمة باستخدام react-window**
 
@@ -109,47 +77,26 @@ ReactDOM.render(<Example />, document.getElementById("root"));
 
 ```javascript
 import React from "react";
-
 import ReactDOM from "react-dom";
-
 import { FixedSizeList as List } from "react-window";
-
 const itemsArray = [...]; // our data
-
 const Row = ({ index, style }) => (
-
 <div className={index % 2 ? "ListItemOdd" : "ListItemEven"} style={style}>
-
 {itemsArray[index].name}
-
 </div>
-
 );
-
 const Example = () => (
-
 <List
-
 className="List"
-
 height={150}
-
 itemCount={itemsArray.length}
-
 itemSize={35}
-
 width={300}
-
 >
-
 {Row}
-
 </List>
-
 );
-
-ReactDOM.render(<Example />, document.getElementById("root"));
-```
+ReactDOM.render(<Example />, document.getElementById("root"));```
 
 يمكنك تجربة `FixedSizeList` على [CodeSandbox](https://codesandbox.io/s/github/bvaughn/react-window/tree/master/website/sandboxes/fixed-size-list-vertical).
 
@@ -162,83 +109,44 @@ ReactDOM.render(<Example />, document.getElementById("root"));
 
 ```javascript
 import React from 'react';
-
 import ReactDOM from 'react-dom';
-
 import { FixedSizeGrid as Grid } from 'react-window';
-
 const itemsArray = [
-
 [{},{},{},...],
-
 [{},{},{},...],
-
 [{},{},{},...],
-
 [{},{},{},...],
-
 ];
-
 const Cell = ({ columnIndex, rowIndex, style }) => (
-
 <div
-
 className={
-
 columnIndex % 2
-
 ? rowIndex % 2 === 0
-
 ? 'GridItemOdd'
-
 : 'GridItemEven'
-
 : rowIndex % 2
-
 ? 'GridItemOdd'
-
 : 'GridItemEven'
-
 }
-
 style={style}
-
 >
-
 {itemsArray[rowIndex][columnIndex].name}
-
 </div>
-
 );
-
 const Example = () => (
-
 <Grid
-
 className="Grid"
-
 columnCount={5}
-
 columnWidth={100}
-
 height={150}
-
 rowCount={5}
-
 rowHeight={35}
-
 width={300}
-
 >
-
 {Cell}
-
 </Grid>
-
 );
-
-ReactDOM.render(<Example />, document.getElementById('root'));
-```
+ReactDOM.render(<Example />, document.getElementById('root'));```
 
 يمكنك أيضًا تجربة `FixedSizeGrid` على [CodeSandbox](https://codesandbox.io/s/github/bvaughn/react-window/tree/master/website/sandboxes/fixed-size-grid).
 
@@ -252,63 +160,34 @@ ReactDOM.render(<Example />, document.getElementById('root'));
 
 ```javascript
 import React, { Component } from 'react';
-
 import { FixedSizeGrid as Grid } from 'react-window';
-
 import InfiniteLoader from 'react-window-infinite-loader';
-
 ...
-
 render() {
-
 return (
-
 <InfiniteLoader
-
 isItemLoaded={this.isItemLoaded}
-
 loadMoreItems={this.loadMoreItems}
-
 itemCount={this.state.count + 1}
-
 >
-
 {({ onItemsRendered, ref }) => (
-
 <Grid
-
 onItemsRendered={this.onItemsRendered(onItemsRendered)}
-
 columnCount={COLUMN_SIZE}
-
 columnWidth={180}
-
 height={800}
-
 rowCount={Math.max(this.state.count / COLUMN_SIZE)}
-
 rowHeight={220}
-
 width={1024}
-
 ref={ref}
-
 >
-
 {this.renderCell}
-
 </Grid>
-
 )}
-
 </InfiniteLoader>
-
 );
-
 }
-
-}
-```
+}```
 
 قد تجد [الالتزام](https://github.com/staylor/pitchfork-scraper/commit/d9bff69e332ad9de8351c67f4848fc7968209eff) الذي نقل التطبيق من `react-virtualized` مفيدًا.
 
@@ -318,49 +197,27 @@ ref={ref}
 
 ```javascript
 return (
-
 <InfiniteLoader
-
 isItemLoaded={this.isItemLoaded}
-
 loadMoreItems={this.loadMoreItems}
-
 itemCount={this.state.count}
-
 >
-
 {({ onItemsRendered, ref }) => (
-
 <section>
-
 <FixedSizeList
-
 itemCount={this.state.count}
-
 itemSize={ROW_HEIGHT}
-
 onItemsRendered={onItemsRendered}
-
 height={this.state.height}
-
 width={this.state.width}
-
 ref={ref}
-
 >
-
 {this.renderCell}
-
 </FixedSizeList>
-
 </section>
-
 )}
-
 </InfiniteLoader>
-
-);
-```
+);```
 
 ماذا كانت احتياجاتنا أكثر تعقيدًا لحل افتراضية شبكية؟ وجدنا [The Movie Database](https://www.themoviedb.org/) و[تطبيق العرض](https://tmdb-viewer.surge.sh/) الذي استخدم react-virtualized وInfinite Loader في الداخل.
 
@@ -372,35 +229,20 @@ ref={ref}
 
 ```javascript
 ...
-
 return (
-
 <section>
-
 <AutoSizer disableHeight>
-
 {({width}) => {
-
 const {movies, hasMore} = this.props;
-
 const rowCount = getRowsAmount(width, movies.length, hasMore);
-
 ...
-
 return (
-
 <InfiniteLoader
-
 ref={this.infiniteLoaderRef}
-
 ...
-
 {({onRowsRendered, registerChild}) => (
-
 <WindowScroller>
-
-{({height, scrollTop}) => (
-```
+{({height, scrollTop}) => (```
 
 ## ما الذي ينقص react-window؟
 

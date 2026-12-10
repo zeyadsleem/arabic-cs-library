@@ -92,23 +92,14 @@ render() {
 
 ```javascript
 export default function useDogImages() {
-
 const [dogs, setDogs] = useState([]);
-
 useEffect(() => {
-
 fetch("https://dog.ceo/api/breed/labrador/images/random/6")
-
 .then((res) => res.json())
-
 .then(({ message }) => setDogs(message));
-
 }, []);
-
 return dogs;
-
-}
-```
+}```
 
 باستخدام هذا الخطّاف، لم نعد بحاجة إلى مكوّن الحاوية `DogImagesContainer` الغالب ليجلب البيانات ويمرّرها إلى المكوّن التقديمي `DogImages`. وبدلًا من ذلك، يمكننا استخدام هذا الخطّاف مباشرةً في المكوّن التقديمي `DogImages` لدينا!
 

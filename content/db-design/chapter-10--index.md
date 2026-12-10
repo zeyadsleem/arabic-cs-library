@@ -3,48 +3,35 @@ title: "النمذجة باستخدام نموذج الكيانات والعلا
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-10-er-modelling/
 ---
-المتن الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **شذوذ الحذف (deletion anomaly):** يحدث عندما تحذف سجلًا قد يحتوي سمات لا ينبغي حذفها
 
-deletion anomaly: occurs when you delete a record that may contain attributes that shouldn’t be deleted
+- **الاعتمادية الدالية (functional dependency (FD)):** تصف كيفية ارتباط السمات بعضها ببعض
 
-functional dependency (FD): describes how individual attributes are related
+- **شذوذ الإدخال (insertion anomaly):** يحدث عندما تُدخل معلومات غير متسقة في جدول
 
-insertion anomaly: occurs when you are inserting inconsistent information into a table
+- **الدمج (join):** يُستخدم عندما تحتاج إلى الحصول على معلومات استنادًا إلى جدولين مترابطين
 
-join: used when you need to obtain information based on two related tables
+- **شذوذ التحديث (update anomaly):** تغيير معلومات قائمة على نحو خاطئ
 
-update anomaly: changing existing information incorrectly
-```
 
 تتمحور إحدى أهم النظريات المطوَّرة لنموذج الكيانات والعلاقات (entity relational model) حول مفهوم الاعتمادية الوظيفية (functional dependency, FD). والهدف من دراسة هذا المفهوم هو تعميق فهمك للعلاقات بين البيانات، واكتساب القدر الكافي من الصرامة المنطقية لمساعدتك في التصميم العملي لقواعد البيانات.
 
-```sql
-Exercises
+## تمارين
 
-Normalize Figure 10.9.
+1. طبّع الشكل 10.9.
+   ![الشكل 10.9. جدول السؤال 1، بقلم A. Watt.](/images/db-design/chapter-10-8-Ch10_Exercises_Fig10_1_e1409190793977.webp)
+2. أنشئ مخطط ERD منطقيًّا لخدمة تأجير أفلام عبر الإنترنت (بلا علاقات متعدد إلى متعدد). استعن بالوصف التالي للعمليات الذي يجب أن تقوم عليه قواعد أعمالك: تصنّف خدمة تأجير الأفلام عبر الإنترنت عناوين الأفلام بحسب نوعها: كوميدي، وغربي، وكلاسيكي، وخيال علمي، ورسوم متحركة، وأكشن، وموسيقي، وإصدار جديد. ويحتوي كل نوع على عناوين ممكنة كثيرة، ومعظم العناوين داخل النوع الواحد متوفرة في نسخ متعددة. ولاحظ، على سبيل المثال، الملخّص التالي:
+   - النوع: موسيقي — العنوان: My Fair Lady (نسخة 1)
+   - My Fair Lady (نسخة 2)
+   - Oklahoma (نسخة 1)
+   - Oklahoma (نسخة 2)
+   - Oklahoma (نسخة 3)
+   - وهكذا.
+3. ما أشكال الشذوذ الثلاثة في البيانات التي يُرجَّح أن تنجم عن تكرار البيانات؟ وكيف يمكن إزالة هذا الشذوذ؟
+4. انظر أيضًا الملحق ب: تمارين نماذج ERD نموذجية.
 
- IMAGE8END Figure 10.9. Table for question 1, by A. Watt.
-
-Create a logical ERD for an online movie rental service (no many to many relationships). Use the following description of operations on which your business rules must be based:The online movie rental service classifies movie titles according to their type: comedy, western, classical, science fiction, cartoon, action, musical, and new release. Each type contains many possible titles, and most titles within a type are available in multiple copies. For example, note the following summary:TYPE TITLE
-
-Musical My Fair Lady (Copy 1)
-
-My Fair Lady (Copy 2)
-
-Oklahoma (Copy 1)
-
-Oklahoma (Copy 2)
-
-Oklahoma (Copy 3)
-
-etc. 
-What three data anomalies are likely to be the result of data redundancy? How can such anomalies be eliminated?
-
-Also see  Appendix B: Sample ERD Exercises
-```
 
 كما هي الحال مع القيود (constraints)، فإن الاعتماديات الوظيفية مستمدّة من دلالات مجال التطبيق. وبصفة جوهرية، تصف الاعتمادية الوظيفية كيفية ترابط الخصائص (attributes) الفردية. وهي نوع من القيود بين الخصائص داخل علاقة (relation)، وتسهم في إنتاج تصميم مخطط علائقي جيد. وفي هذا الفصل سننظر إلى:
 

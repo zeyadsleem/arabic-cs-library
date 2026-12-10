@@ -3,142 +3,119 @@ title: "نموذج الكيانات والعلاقات"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-model/
 ---
-المتن الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **المفتاح البديل (alternate key):** كل المفاتيح المرشّحة التي لم تُختَر مفتاحًا أساسيًا
 
-alternate key: all candidate keys not chosen as the primary keycandidate key: a simple or composite key that is unique (no two rows in a table may have the same value) and minimal (every column is necessary)
+- **المفتاح المرشّح (candidate key):** مفتاح بسيط أو مركّب يتّسم بالوحدانية (لا يمكن أن يحمل صفّان في جدول القيمة نفسها) وبالحدّ الأدنى (كل عمود ضروري)
 
-characteristic entities: entities that provide more information about another table
+- **الكيانات الوصفية (characteristic entities):** كيانات تقدّم معلومات إضافية عن جدول آخر
 
-composite attributes: attributes that consist of a hierarchy of attributes
+- **السمات المركّبة (composite attributes):** سمات تتكون من هرمية من السمات
 
-composite key: composed of two or more attributes, but it must be minimal
+- **المفتاح المركّب (composite key):** يتكوّن من سمتين أو أكثر، لكن يجب أن يكون في حدّه الأدنى
 
-dependent entities: these entities depend on other tables for their meaning
+- **الكيانات المعتمدة (dependent entities):** كيانات تعتمد على جداول أخرى لمعناها
 
-derived attributes: attributes that contain values calculated from other attributes
+- **السمات المشتقّة (derived attributes):** سمات تحتوي قيمًا محسوبة من سمات أخرى
 
-derived entities: see dependent entities
+- **الكيانات المشتقّة (derived entities):** انظر: الكيانات المعتمدة
 
-EID: employee identification (ID)
+- **EID:** معرّف الموظف (ID)
 
-entity: a thing or object in the real world with an independent existence that can be differentiated from other objects
+- **الكيان (entity):** شيء أو كائن في العالم الحقيقي له وجود مستقل ويمكن تمييزه عن غيره
 
-entity relationship (ER) data model: also called an ER schema, are represented by ER diagrams. These are well suited to data modelling for use with databases.
+- **نموذج بيانات الكيان والعلاقة (entity relationship (ER) data model):** يُسمّى أيضًا مخطط ER، ويُمثَّل بمخططات ER. وهو ملائم جدًّا لنمذجة البيانات في قواعد البيانات
 
-entity relationship schema: see entity relationship data model
+- **مخطط الكيان والعلاقة (entity relationship schema):** انظر: نموذج بيانات الكيان والعلاقة
 
-entity set:a collection of entities of an entity type at a point of time
+- **مجموعة الكيانات (entity set):** مجموعة كيانات من نوع كيان ما في لحظة زمنية
 
-entity type: a collection of similar entities
+- **نوع الكيان (entity type):** مجموعة كيانات متشابهة
 
-foreign key (FK): an attribute in a table that references the primary key in another table OR it can be null
+- **المفتاح الأجنبي (foreign key (FK)):** سمة في جدول تحيل إلى المفتاح الأساسي في جدول آخر، أو قد تكون فارغة (null)
 
-independent entity: as the building blocks of a database, these entities are what other tables are based on
+- **الكيان المستقل (independent entity):** لبنات بناء قاعدة البيانات، وهي الكيانات التي تُبنى عليها الجداول الأخرى
 
-kernel: see independent entity
+- **النواة (kernel):** انظر: الكيان المستقل
 
-key: an attribute or group of attributes whose values can be used to uniquely identify an individual entity in an entity set
+- **المفتاح (key):** سمة أو مجموعة سمات يمكن استخدام قيمها لتحديد كيان بعينه تحديدًا فريدًا في مجموعة كيانات
 
-multivalued attributes: attributes that have a set of values for each entity
+- **السمات متعددة القيم (multivalued attributes):** سمات لها مجموعة قيم لكل كيان
 
-n-ary: multiple tables in a relationship
+- **n-ary:** جداول متعددة في علاقة واحدة
 
-null: a special symbol, independent of data type, which means either unknown or inapplicable; it does not mean zero or blank
+- **القيمة الفارغة (null):** رمز خاص مستقل عن نوع البيانات، يعني إما مجهولًا وإما غير منطبق؛ ولا يعني صفرًا ولا فراغًا
 
-recursive relationship: see unary relationship
+- **العلاقة التعاودية (recursive relationship):** انظر: العلاقة الأحادية
 
-relationships: the associations or interactions between entities; used to connect related information between tables
+- **العلاقات (relationships):** الارتباطات أو التفاعلات بين الكيانات؛ تُستخدم لربط المعلومات المترابطة بين الجداول
 
-relationship strength:  based on how the primary key of a related entity is defined
+- **قوة العلاقة (relationship strength):** تحدد بناءً على كيفية تعريف المفتاح الأساسي للكيان المرتبط
 
-secondary key an attribute used strictly for retrieval purposes 
+- **المفتاح الثانوي (secondary key):** سمة تُستخدم لأغراض الاسترجاع فقط
 
-simple attributes: drawn from the atomic value domains
+- **السمات البسيطة (simple attributes):** مأخوذة من نطاقات القيم الذرية
 
-SIN: social insurance number
+- **SIN:** رقم التأمين الاجتماعي
 
-single-valued attributes: see simple attributes
+- **السمات أحادية القيمة (single-valued attributes):** انظر: السمات البسيطة
 
-stored attribute: saved physically to the database
+- **السمة المخزَّنة (stored attribute):** محفوظة فعليًّا في قاعدة البيانات
 
-ternary relationship: a relationship type that involves many to many relationships between three tables.
+- **العلاقة الثلاثية (ternary relationship):** نوع علاقة يشمل علاقات متعدد إلى متعدد بين ثلاثة جداول
 
-unary relationship: one in which a relationship exists between occurrences of the same entity set.
-```
+- **العلاقة الأحادية (unary relationship):** علاقة توجد بين تكرارات مجموعة الكيانات نفسها
+
 
 نموذج بيانات الكيانات والعلاقات (entity relationship - ER) موجود منذ أكثر من 35 عامًا. وهو مناسب جدًا لنمذجة البيانات (data modelling) للاستخدام مع قواعد البيانات لأنه مجرّد إلى حد كبير وسهل المناقشة والشرح. كما تُترجَم نماذج ER بسهولة إلى علاقات (relations). وتُمثَّل نماذج ER، التي تُسمَّى أيضًا مخطط ER (ER schema)، بواسطة مخططات ER.
 
-```sql
-Exercises
+## تمارين
 
-What two concepts are ER modelling based on?
-The database in Figure 8.11 is composed of two tables. Use this figure to answer questions 2.1 to 2.5.
+1. على أي مفهومين يقوم تصميم الكيانات والعلاقات (ER)؟
+2. تتكوّن قاعدة البيانات في الشكل 8.11 من جدولين. استعن بهذا الشكل للإجابة عن الأسئلة 2.1 إلى 2.5.
+   ![الشكل 8.11. جدولا Director وPlay للسؤال 2، بقلم A. Watt.](/images/db-design/chapter-8-10-Ch8_Exercises_Fig8_1_e1409188616109.webp)
+   - حدّد المفتاح الأساسي لكل جدول.
+   - حدّد المفتاح الأجنبي في جدول PLAY.
+   - حدّد المفاتيح المرشّحة في الجدولين.
+   - ارسم نموذج ER.
+   - هل يحقق جدول PLAY السلامة المرجعية؟ ولماذا؟
+3. عرّف المصطلحات التالية (قد تحتاج إلى الإنترنت في بعضها):
+   - المخطط (schema)
+   - لغة المضيف (host language)
+   - لغة فرعية للبيانات (data sublanguage)
+   - لغة تعريف البيانات (data definition language)
+   - علاقة أحادية (unary relation)
+   - مفتاح أجنبي (foreign key)
+   - علاقة افتراضية (virtual relation)
+   - الترابط (connectivity)
+   - مفتاح مركّب (composite key)
+   - جدول ربط (linking table)
+4. تضم قاعدة بيانات شركة RRE Trucking الجداول الثلاثة في الشكل 8.12. استعن بالشكل 8.12 للإجابة عن الأسئلة 4.1 إلى 4.5.
+   ![الشكل 8.12. جداول Truck وBase وType للسؤال 4، بقلم A. Watt.](/images/db-design/chapter-8-11-Ch8_Exercises_Fig8_2_e1409189722961.webp)
+   - حدّد المفتاح الأساسي والمفاتيح الأجنبية لكل جدول.
+   - هل يحقق جدول TRUCK سلامة الكيان والسلامة المرجعية؟ ولماذا؟ فسّر إجابتك.
+   - أي نوع من العلاقات يوجد بين جدولي TRUCK وBASE؟
+   - كم كيانًا يحتوي جدول TRUCK؟
+   - حدّد المفاتيح المرشّحة في جدول TRUCK.
+5. لنفترض أنك تستخدم قاعدة البيانات في الشكل 8.13 المكوّنة من الجدولين. استعن بالشكل 8.13 للإجابة عن الأسئلة 5.1 إلى 5.6.
+   ![الشكل 8.13. جدولا Customer وBookOrders للسؤال 5، بقلم A. Watt.](/images/db-design/chapter-8-12-Ch8_Exercises_Fig8_3_e1409189789204.webp)
+   - حدّد المفتاح الأساسي في كل جدول.
+   - حدّد المفتاح الأجنبي في جدول BookOrders.
+   - هل توجد أي مفاتيح مرشّحة في أي من الجدولين؟
+   - ارسم نموذج ER.
+   - هل يحقق جدول BookOrders السلامة المرجعية؟ ولماذا؟
+   - هل يحتوي الجدولان بيانات مكرّرة؟ وإن كان الأمر كذلك، فأي الجدولين وما البيانات المكرّرة؟
+6. بالنظر إلى جدول الطلاب في الشكل 8.14، اسرد كل المفاتيح المرشّحة الممكنة. ولماذا اخترتها؟
+   ![الشكل 8.14. جدول الطلاب للسؤال 6، بقلم A. Watt.](/images/db-design/chapter-8-13-Ch8_Exercises_No6_Student.webp)
+   ![الشكل 8.15. مخطط ERD لقاعدة بيانات مدرسة للأسئلة 7-10، بقلم A. Watt.](/images/db-design/chapter-8-14-Ch8_Exercises_No7_School_Database_1024x640.webp)
+7. استعن بمخطط ERD لقاعدة بيانات مدرسة في الشكل 8.15 للإجابة عن الأسئلة 7 إلى 10.
+   - حدّد كل النوى والكيانات المعتمدة والوصفية في المخطط.
+   - أي الجداول تسهم في العلاقات الضعيفة؟ والعلاقات القوية؟
+   - بالنظر إلى كل جدول في قاعدة بيانات المدرسة في الشكل 8.15، أي سمة يمكن أن تحمل القيمة الفارغة (NULL)؟ ولماذا؟
+   - أي الجداول أُنشئت نتيجة علاقات متعدد إلى متعدد؟
+8. انظر أيضًا الملحق ب: تمارين نماذج ERD نموذجية.
 
- IMAGE10END Figure 8.11. Director and Play tables for question 2, by A. Watt.
-
-Identify the primary key for each table.
-Identify the foreign key in the PLAY table.
-Identify the candidate keys in both tables.
-Draw the ER model.
-Does the PLAY table exhibit referential integrity? Why or why not?
-
-Define the following terms (you may need to use the Internet for some of these):
-
-schema
-
-host language
-
-data sublanguage
-
-data definition language
-
-unary relation
-
-foreign key
-
-virtual relation
-
-connectivity
-
-composite key
-
-linking table
-The RRE Trucking Company database includes the three tables  in Figure 8.12. Use Figure 8.12 to answer questions 4.1 to 4.5.
-
- IMAGE11END Figure 8.12. Truck, Base and Type tables for question 4, by A. Watt.
-
-Identify the primary and foreign key(s) for each table.
-Does the TRUCK table exhibit entity and referential integrity? Why or why not? Explain your answer.
-What kind of relationship exists between the TRUCK and BASE tables?
-How many entities does the TRUCK table contain ?
-Identify the TRUCK table candidate key(s).
-
- IMAGE12END Figure 8.13. Customer and BookOrders tables for question 5, by A. Watt.
-
-Suppose you are using the database in Figure 8.13, composed of the two tables. Use Figure 8.13 to answer questions 5.1 to 5.6.
-
-Identify the primary key in each table.
-Identify the foreign key in the BookOrders table.
-Are there any candidate keys in either table?
-Draw the ER model.
-Does the BookOrders table exhibit referential integrity? Why or why not?
-Do the tables contain redundant data? If so which table(s) and what is the redundant data?
-
-Looking at the student table in Figure 8.14, list all the possible candidate keys. Why did you select these?
-
- IMAGE13END Figure 8.14. Student table for question 6, by A. Watt.
- IMAGE14END Figure 8.15. ERD of school database for questions 7-10, by A. Watt.
-Use the ERD of a school database in Figure 8.15 to answer questions 7 to 10.
-Identity all the kernels and dependent and characteristic entities in the ERD.
-Which of the tables contribute to weak relationships? Strong relationships?
-Looking at each of the tables in the school database in Figure 8.15, which attribute could have a NULL value?  Why?
-Which of the tables were created as a result of many to many relationships?
-
-Also see Appendix B: Sample ERD Exercises
-```
 
 يرتكز نمذجة ER على مفهومين:
 

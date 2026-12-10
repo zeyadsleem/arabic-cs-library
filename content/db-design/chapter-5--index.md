@@ -3,66 +3,61 @@ title: "نمذجة البيانات"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-5-data-modelling/
 ---
-النص الرئيسي
+## المصطلحات الأساسية
 
-```sql
-Key Terms
+- **النموذج المفاهيمي (conceptual model):** البنية المنطقية لقاعدة البيانات بأكملها
 
-conceptual model: the logical structure of the entire database
+- **المخطط المفاهيمي (conceptual schema):** مصطلح آخر للمخطط المنطقي
 
-conceptual schema: another term for logical schema
+- **استقلالية البيانات (data independence):** مناعة تطبيقات المستخدم أمام التغييرات في تعريف البيانات وتنظيمها
 
-data independence: the immunity of user applications to changes made in the definition and organization of data
+- **نموذج البيانات (data model):** مجموعة من المفاهيم أو الرموز لوصف البيانات وعلاقاتها ودلالاتها وقيودها
 
-data model:a collection of concepts or notations for describing data, data relationships, data semantics and data constraints
+- **نمذجة البيانات (data modelling):** الخطوة الأولى في عملية تصميم قاعدة البيانات
 
-data modelling: the first step in the process of database design
+- **التصميم المنطقي لقاعدة البيانات (database logical design):** يعرّف قاعدة البيانات في نموذج بيانات خاص بنظام إدارة قواعد بيانات معيّن
 
-database logical design:  defines a database in a data model of a specific database management system
+- **التصميم المادي لقاعدة البيانات (database physical design):** يعرّف بنية التخزين الداخلية لقاعدة البيانات أو تنظيم الملفات أو تقنيات الفهرسة
 
-database physical design: defines the internal database storage structure, file organization or indexing techniques
+- **مخطط الكيانات والعلاقات (entity relationship diagram (ERD)):** نموذج بيانات يصف قاعدة البيانات عارضًا الجداول والسمات والعلاقات
 
-entity relationship diagram (ERD): a data model describing the database showing tables, attributes and relationships
+- **النموذج الخارجي (external model):** يمثّل رؤية المستخدم لقاعدة البيانات
 
-external model:  represents the user’s view of the database
+- **المخطط الخارجي (external schema):** رؤية المستخدم
 
-external schema: user view
+- **النموذج الداخلي (internal model):** تمثيل لقاعدة البيانات كما يراها نظام إدارة قواعد البيانات
 
-internal model: a representation of the database as seen by the DBMS
+- **استقلالية البيانات المنطقية (logical data independence):** القدرة على تغيير المخطط المنطقي دون تغيير المخطط الخارجي
 
-logical data independence: the ability to change the logical schema without changing the external schema
+- **التصميم المنطقي (logical design):** المرحلة التي تُنشأ فيها كل الجداول والقيود والمفاتيح والقواعد وما إلى ذلك
 
-logical design: where you create all the tables, constraints, keys, rules, etc.
+- **المخطط المنطقي (logical schema):** تصميم مفاهيمي لقاعدة البيانات يُنجز على ورق أو على سبورة، أشبه بمخططات معمارية لبيت
 
-logical schema: a conceptual design of the database done on paper or a whiteboard, much like architectural drawings for a house
+- **نظام التشغيل (operating system (OS)):** يدير المستوى المادي للنموذج المادي
 
-operating system (OS): manages the physical level of the physical model
+- **استقلالية البيانات المادية (physical data independence):** مناعة النموذج الداخلي أمام التغييرات في النموذج المادي
 
-physical data independence: the immunity of the internal model to changes in the physical model
+- **النموذج المادي (physical model):** التمثيل المادي لقاعدة البيانات
 
-physical model: the physical representation of the database
+- **المخطط (schema):** وصف شامل لقاعدة البيانات
 
-schema: an overall description of a database
-```
 
 نمذجة البيانات (data modelling) هي الخطوة الأولى في عملية تصميم قاعدة البيانات (database). وتُعد هذه الخطوة في بعض الأحيان مرحلة تصميم عالية المستوى ومجرَّدة، تُشار إليها أيضًا باسم التصميم المفاهيمي. وهدف هذه المرحلة هو وصف:
 
-```sql
-Exercises
+## تمارين
 
-Describe the purpose of a conceptual design.
-How is a conceptual design different from a logical design?
-What is an external model?
-What is a conceptual model?
-What is an internal model?
-What is a physical model?
-Which model does the database administrator work with?
-Which model does the end user work with?
-What is logical data independence?
-What is physical data independence?
+1. صف الغرض من التصميم المفاهيمي.
+2. كيف يختلف التصميم المفاهيمي عن التصميم المنطقي؟
+3. ما النموذج الخارجي؟
+4. ما النموذج المفاهيمي؟
+5. ما النموذج الداخلي؟
+6. ما النموذج المادي؟
+7. مع أي نموذج يعمل مدير قاعدة البيانات؟
+8. مع أي نموذج يعمل المستخدم النهائي؟
+9. ما استقلالية البيانات المنطقية؟
+10. ما استقلالية البيانات المادية؟
+11. انظر أيضًا الملحق أ: مثال على نموذج بيانات تسجيل الجامعة.
 
-Also see Appendix A: University Registration Data Model Example
-```
 
 - البيانات (data) المضمَّنة في قاعدة البيانات (مثل: الكيانات (entities): الطلاب والمحاضرون والمقررات والمواد الدراسية)
 - العلاقات (relationships) بين عناصر البيانات (مثل: يشرف المحاضرون على الطلاب؛ ويقوم المحاضرون بتدريس المقررات)

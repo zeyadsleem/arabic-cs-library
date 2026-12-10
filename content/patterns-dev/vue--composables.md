@@ -9,57 +9,31 @@ source: https://www.patterns.dev/vue/composables/
 
 ```javascript
 <!-- Template -->
-
 <script>
-
 export default {
-
 name: "MyComponent",
-
 props: {
-
 // props
-
 },
-
 data() {
-
 // data
-
 },
-
 computed: {
-
 // computed properties
-
 },
-
 watch: {
-
 // properties to watch
-
 },
-
 methods: {
-
 // methods
-
 },
-
 created() {
-
 // lifecyle methods like created
-
 },
-
 // ...
-
 };
-
 </script>
-
-<!-- Styles -->
-```
+<!-- Styles -->```
 
 رغم أن هذا النهج يؤدّي غرضه ولا يزال قابلًا للتطبيق في Vue v3، إلا أنه قد يصبح صعب الإدارة والصيانة مع نمو المكوّنات وتعقيدها. فتعريف منطق المكوّن ضمن خيارات محدّدة يجعل قراءة الشيفرة وفهمها أصعب، خصوصًا عند التعامل مع مكوّنات كبيرة. كما يصبح استخراج المنطق المشترك وإعادة استخدامه بين المكوّنات صعبًا في هذا الإعداد.
 
@@ -67,89 +41,47 @@ created() {
 
 ```javascript
 <template>
-
 <div class="App">
-
 <Count :count="count" :increment="increment" :decrement="decrement" />
-
 <div id="divider" />
-
 <Width :width="width" />
-
 </div>
-
 </template>
-
 <script>
-
 import Count from "./components/Count.vue";
-
 import Width from "./components/Width.vue";
-
 export default {
-
 name: "App",
-
 data() {
-
 return {
-
 count: 0,
-
 width: 0,
-
 };
-
 },
-
 mounted() {
-
 this.handleResize();
-
 window.addEventListener("resize", this.handleResize);
-
 },
-
 beforeUnmount() {
-
 window.removeEventListener("resize", this.handleResize);
-
 },
-
 methods: {
-
 increment() {
-
 this.count++;
-
 },
-
 decrement() {
-
 this.count--;
-
 },
-
 handleResize() {
-
 this.width = window.innerWidth;
-
 },
-
 },
-
 components: {
-
 Count,
-
 Width,
-
 },
-
 };
-
-</script>
-```
+</script>```
 
 يمثّل مقتطف الشيفرة أعلاه مكوّن Vue أحادي الملف (SFC) باسم `App`.
 
@@ -235,25 +167,15 @@ Width,
 
 ```javascript
 <!-- Template -->
-
 <script>
-
 export default {
-
 name: "MyComponent",
-
 setup() {
-
 // the setup function
-
 },
-
 };
-
 </script>
-
-<!-- Styles -->
-```
+<!-- Styles -->```
 
 تُنفَّذ الدالة `setup()` قبل إنشاء المكوّن، وحين تكون خصائص المكوّن متاحة.
 
@@ -261,95 +183,50 @@ setup() {
 
 ```javascript
 <template>
-
 <div class="App">
-
 <Count :count="count" :increment="increment" :decrement="decrement" />
-
 <div id="divider" />
-
 <Width :width="width" />
-
 </div>
-
 </template>
-
 <script>
-
 import { ref, onMounted, onBeforeUnmount } from "vue";
-
 import Count from "./components/Count.vue";
-
 import Width from "./components/Width.vue";
-
 export default {
-
 name: "App",
-
 setup() {
-
 const count = ref(0);
-
 const width = ref(0);
-
 const increment = () => {
-
 count.value++;
-
 };
-
 const decrement = () => {
-
 count.value--;
-
 };
-
 const handleResize = () => {
-
 width.value = window.innerWidth;
-
 };
-
 onMounted(() => {
-
 handleResize();
-
 window.addEventListener("resize", handleResize);
-
 });
-
 onBeforeUnmount(() => {
-
 window.removeEventListener("resize", handleResize);
-
 });
-
 return {
-
 count,
-
 width,
-
 increment,
-
 decrement,
-
 };
-
 },
-
 components: {
-
 Count,
-
 Width,
-
 },
-
 };
-
-</script>
-```
+</script>```
 
 يبقى قسم `` لمكوّننا كما هو، لكن في قسم `` من مكوّننا نستخدم الآن Composition API مع الدالة `setup()`.
 
@@ -434,137 +311,75 @@ return {
 
 ```javascript
 import { ref } from "vue";
-
 export function useCounter(initialCount = 0) {
-
 const count = ref(initialCount);
-
 function increment() {
-
 count.value++;
-
 }
-
 function decrement() {
-
 count.value--;
-
 }
-
 return {
-
 count,
-
 increment,
-
 decrement,
-
 };
-
-}
-```
+}```
 
 وبالمثل، يمكننا إنشاء دالة تركيب اسمها `useWidth()` تُغلّف وظيفة العرض في تطبيقنا.
 
 ```javascript
 import { ref, onMounted, onBeforeUnmount } from "vue";
-
 export function useWidth() {
-
 const width = ref(0);
-
 function handleResize() {
-
 width.value = window.innerWidth;
-
 }
-
 onMounted(() => {
-
 handleResize();
-
 window.addEventListener("resize", handleResize);
-
 });
-
 onBeforeUnmount(() => {
-
 window.removeEventListener("resize", handleResize);
-
 });
-
 return {
-
 width,
-
 };
-
-}
-```
+}```
 
 في مكوّن `App` لدينا، يمكننا الآن استخدام دوال التركيب لتحقيق النتيجة نفسها:
 
 ```javascript
 <template>
-
 <div class="App">
-
 <Count :count="count" :increment="increment" :decrement="decrement" />
-
 <div id="divider" />
-
 <Width :width="width" />
-
 </div>
-
 </template>
-
 <script>
-
 import Count from "./components/Count.vue";
-
 import Width from "./components/Width.vue";
-
 import { useCounter } from "./composables/useCounter";
-
 import { useWidth } from "./composables/useWidth";
-
 export default {
-
 name: "App",
-
 components: {
-
 Count,
-
 Width,
-
 },
-
 setup() {
-
 const { count, increment, decrement } = useCounter(0);
-
 const { width } = useWidth();
-
 return {
-
 count,
-
 increment,
-
 decrement,
-
 width,
-
 };
-
 },
-
 };
-
-</script>
-```
+</script>```
 
 مع هذه التغييرات، سيعمل تطبيقنا كما كان عليه من قبل، لكن ضمن إعداد أكثر قابلية للتركيب.
 

@@ -3,8 +3,6 @@ title: "معالجة البيانات في SQL"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-sql-dml/
 ---
-المتن الرئيسي
-
 ```sql
 SELECT  FirstName, LastName, phone
 
@@ -627,73 +625,72 @@ FROM Authors CROSS JOIN Publishers
 
 وفيما يلي مثال يستخدم العبارة أعلاه.
 
-```sql
-Key Terms
+## المصطلحات الأساسية
 
-aggregate function: returns summary valuesASC: ascending order
+- **الدالة التجميعية (aggregate function):** تُعيد قيمًا تلخيصية
 
-conversion function: transforms one data type to another
+- **ASC:** الترتيب التصاعدي
 
-cross join: a product combining two tables
+- **دالة التحويل (conversion function):** تحوّل نوع بيانات إلى آخر
 
-date function: displays information about dates and times
+- **الدمج التقاطعي (cross join):** حاصل ضرب يجمع جدولين
 
-DELETE statement: removes rows from a record set
+- **دالة التاريخ (date function):** تعرض معلومات عن التواريخ والأوقات
 
-DESC: descending order
+- **عبارة DELETE (DELETE statement):** تحذف صفوفًا من مجموعة سجلات
 
-full outer join: specifies that if a row from either table does not match the selection criteria
+- **DESC:** الترتيب التنازلي
 
-GROUP BY: used to create one output row per each group and produces summary values for the selected columns
+- **الدمج الخارجي الكامل (full outer join):** ينص على إرجاع الصفوف حتى إن لم يستوفِ صف من أي من الجدولين معايير الاختيار
 
-inner join: connects two tables on a column with the same data type
+- **GROUP BY:** يُستخدم لإنشاء صف مخرَج واحد لكل مجموعة، وينتج قيمًا تلخيصية للأعمدة المختارة
 
-INSERT statement: adds rows to a table
+- **الدمج الداخلي (inner join):** يربط جدولين على عمود من نوع البيانات نفسه
 
-left outer join: specifies that all left outer rows be returned
+- **عبارة INSERT (INSERT statement):** تضيف صفوفًا إلى جدول
 
-mathematical function: performs operations on numeric data
+- **الدمج الخارجي الأيسر (left outer join):** ينص على إرجاع كل الصفوف الخارجية اليسرى
 
-right outer join: includes all rows from the right table that did not meet the condition specified
+- **الدالة الرياضية (mathematical function):** تنفّذ عمليات على بيانات عددية
 
-SELECT statement: used to query data in the database
+- **الدمج الخارجي الأيمن (right outer join):** يشمل كل الصفوف من الجدول الأيمن التي لم تستوفِ الشرط المحدَّد
 
-string function: performs operations on character strings, binary data or expressions
+- **عبارة SELECT (SELECT statement):** تُستخدم للاستعلام عن البيانات في قاعدة البيانات
 
-system function: returns a special piece of information from the database
+- **دالة النصوص (string function):** تنفّذ عمليات على سلاسل المحارف أو البيانات الثنائية أو التعبيرات
 
-text and image functions: performs operations on text and image data
+- **دالة النظام (system function):** تُعيد قطعة معلومات خاصة من قاعدة البيانات
 
-UPDATE statement: changes data in existing rows either by adding new data or modifying existing data
+- **دوال النصوص والصور (text and image functions):** تنفّذ عمليات على بيانات النصوص والصور
 
-wildcard:  allows the user to match fields that contain certain letters.
-```
+- **عبارة UPDATE (UPDATE statement):** تغيّر البيانات في الصفوف القائمة إما بإضافة بيانات جديدة وإما بتعديل بيانات قائمة
+
+- **المحرف البديل (wildcard):** يتيح للمستخدم مطابقة الحقول التي تحتوي حروفًا معيّنة
+
 
 SELECT type AS ‘Type’, MIN(price) AS ‘Minimum Price’ FROM Books WHERE royalty > 10 GROUP BY type
 
-```sql
-Exercises
+## تمارين
 
-For questions 1 to 18 use the PUBS sample database created by Microsoft. To download the script to generate this database please go to the following site: http://www.microsoft.com/en-ca/download/details.aspx?id=23654.
+1. استخدم في الأسئلة 1 إلى 18 قاعدة البيانات النموذجية PUBS التي أنشأتها Microsoft. ولتنزيل النص البرمجي اللازم لتوليد هذه قاعدة البيانات، انتقل إلى الموقع التالي: http://www.microsoft.com/en-ca/download/details.aspx?id=23654.
+2. اعرض قائمة بتواريخ النشر والعناوين (الكتب) التي نُشرت في 2011.
+3. اعرض قائمة بالعناوين التي صُنّفت إما في الطبخ التقليدي وإما في الطبخ الحديث. واستخدم جدول Books.
+4. اعرض كل المؤلفين الذين تتكوّن أسماؤهم الأولى من خمسة حروف.
+5. اعرض من جدول Books: النوع، والسعر، وpub_id، والعنوان، للكتب التي أصدرها كل ناشر. وأعد تسمية عمود النوع إلى ”Book Category“. ثم رتّب حسب النوع (تنازليًّا) ثم حسب السعر (تصاعديًّا).
+6. اعرض title_id وpubdate وpubdate زائد ثلاثة أيام، باستخدام جدول Books.
+7. باستخدام الدالتين datediff وgetdate، حدّد مقدار الوقت المنقضي بالأشهر منذ نشر كتب جدول Books.
+8. اسرد معرّفات العناوين وكمية كل الكتب التي بيع منها أكثر من 30 نسخة.
+9. اعرض قائمة بكل الأسماء الأخيرة للمؤلفين الذين يعيشون في أونتاريو (ON) والمدن التي يعيشون فيها.
+10. اعرض كل الصفوف التي تحتوي 60 في حقل payterms. واستخدم جدول Sales.
+11. اعرض كل المؤلفين الذين تتكوّن أسماؤهم الأولى من خمسة حروف وتنتهي بـ O أو A وتبدأ بـ M أو P.
+12. اعرض كل العناوين التي يزيد سعرها على 30 دولارًا وتبدأ بـ T أو معرّف ناشرها 0877.
+13. اعرض من جدول Employees الأعمدة: الاسم الأول (fname)، والاسم الأخير (lname)، ومعرّف الموظف (emp_id)، ومستوى الوظيفة (job_lvl) للموظفين الذين مستوى وظيفتهم أعلى من 200؛ وأعد تسمية رؤوس الأعمدة إلى: “First Name” و“Last Name” و“IDENTIFICATION#” و“Job Level”.
+14. اعرض الأتاوة، والأتاوة زائد 50% تحت اسم “royalty plus 50”، وtitle_id. واستخدم جدول Roysched.
+15. باستخدام الدالة STUFF، أنشئ السلسلة “12xxxx567” من السلسلة “1234567”.
+16. اعرض أول 40 محرفًا من كل عنوان، مع متوسط المبيعات الشهرية لذلك العنوان حتى تاريخه (ytd_sales/12). واستخدم جدول Title.
+17. بيّن كم كتابًا له سعر محدَّد.
+18. اعرض قائمة بكتب الطبخ مع متوسط تكلفة كل الكتب من كل نوع. واستخدم GROUP BY.
 
-Display a list of publication dates and titles (books) that were published in 2011.
-Display a list of titles that have been categorized as either traditional or modern cooking. Use the Books table.
-Display all authors whose first names are five letters long.
-Display from the Books table: type, price, pub_id, title about the books put out by each publisher. Rename the column type with ”Book Category.” Sort by type (descending) and then price (ascending).
-Display title_id, pubdate and pubdate plus three days, using the Books table.
-Using the datediff and getdate function determine how much time has elapsed in months since the books in the Books table were published.
-List the title IDs and quantity of all books that sold more than 30 copies.
-Display a list of all last names of the authors who live in Ontario (ON) and the cities where they live.
-Display all rows that contain a 60 in the payterms field. Use the Sales table.
-Display all authors whose first names are five letters long , end in O or A, and start with M or P.
-Display all titles that cost more than $30 and either begin with T or have a publisher ID of  0877.
-Display from the Employees table the first name (fname), last name (lname), employe ID(emp_id) and job level (job_lvl) columns for those employees with a job level greater than 200; and rename the column headings to:  “First Name,” “Last Name,” “IDENTIFICATION#” and “Job Level.”
-Display the royalty, royalty plus 50% as “royalty plus 50” and title_id. Use the Roysched table.
-Using the STUFF function create a string “12xxxx567” from the string “1234567.”
-Display the first 40 characters of each title, along with the average monthly sales for that title to date (ytd_sales/12). Use the Title table.
-Show how many books have assigned prices.
-Display a list of cookbooks with the average cost for all of the books of each type. Use the GROUP BY.
-```
 
 وإذا كانت عبارة SELECT تتضمن معيار WHERE يكون فيه price ليس فارغًا (not null)،
 

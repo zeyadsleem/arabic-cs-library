@@ -11,7 +11,7 @@ lang: ar
 
    <h2 id="resources">الموارد</h2>
 <ul>
-<li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>..... تحقق من ال <code>restaurant-entities</code> فرع.</li>
+<li><a href="https://github.com/Charca/fullsnack" target="_blank" rel="noopener noreferrer">مستودع المشروع</a>..... راجع فرع <code>restaurant-entities</code>.</li>
 </ul>
 <h2 id="transcript">التفريغ النصي</h2>
 <p><bdi dir="ltr">[00:03]</bdi> دعونا نتحدث عن كيف يمكننا تمثيل كيانات نطاقنا في قاعدة الشيفرة. لذلك كما ناقشنا سابقًا، فإن الكيانات هي اللبنات الأساسية لمجالك. في حالة نطاق FullSnack، تشمل بعض كياناتنا المطاعم والعملاء وبطاقات التسوق وعناصر القائمة وما إلى ذلك. وبما أن هذه هي جوهر المجال بأكمله، فإنها تظهر في النظام بأكمله، ليس فقط في واجهة المستخدم الخاصة بك، ولكن أيضا في قواعد البيانات الخاصة بك، جداول قاعدة البيانات، على سبيل المثال. وفي نقاط نهاية API الخاصة بك.</p>
