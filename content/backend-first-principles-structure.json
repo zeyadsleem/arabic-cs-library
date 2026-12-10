@@ -452,6 +452,35 @@
           "order": 3
         }
       ]
+    },
+    {
+      "key": "observability",
+      "title": "Logging, Monitoring and Observability",
+      "titleAr": "السجلات والمراقبة وقابلية فهم النظام",
+      "order": 17,
+      "sourceUrl": "https://www.youtube.com/watch?v=5PEuwgLOQQM",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "السجلات والمقاييس والتتبّعات تجيب أسئلة مختلفة",
+          "order": 0
+        },
+        {
+          "slug": "monitoring-and-alerting",
+          "title": "لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا",
+          "order": 1
+        },
+        {
+          "slug": "structured-logging",
+          "title": "سجلات مهيكلة على طول دورة حياة الطلب",
+          "order": 2
+        },
+        {
+          "slug": "levels-and-context",
+          "title": "المستويات والسياق الذي يحمله كل سطر",
+          "order": 3
+        }
+      ]
     }
   ]
 }
