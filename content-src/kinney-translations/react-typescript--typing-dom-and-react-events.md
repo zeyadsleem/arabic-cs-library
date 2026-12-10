@@ -759,7 +759,7 @@ function Modal({ isOpen, onClose, children }: ModalProps) {
 
 ## Diagnosing common issues (تشخيص المشكلات الشائعة)
 
-### «الخاصية غير موجودة على النوع EventTarget»
+### “Property does not exist on type ‘EventTarget’” («الخاصية غير موجودة على النوع EventTarget»)
 
 ```typescript
 // ❌ This will cause TypeScript errors
