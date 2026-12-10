@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/api-contract-testing",
+  "title": "اختبار عقود الـ API (API Contract Testing)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ct-openapi",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أحدث مواصفة رسمية لـ OpenAPI؟",
+      "options": [
+        "3.2.0",
+        "3.1.0",
+        "3.0.3",
+        "2.0"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أحدث مواصفة رسمية لـ OpenAPI هي 3.2.0، وأضاف OpenAPI 3.1 توافقًا كاملًا مع JSON Schema 2020-12»"
+    },
+    {
+      "id": "ct-proto",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عقد المخطط لأنظمة gRPC وProtobuf؟",
+      "options": [
+        "ملف `.proto`",
+        "ملف `openapi.yaml`",
+        "مخطط GraphQL",
+        "ملف `asyncapi.json`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بالنسبة إلى أنظمة gRPC وProtobuf، يكون عقد المخطط هو ملف `.proto`.»"
+    }
+  ]
+}

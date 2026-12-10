@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/route-53-dns-exercise",
+  "title": "تمرين: تهيئة DNS لموقعك",
+  "version": 1,
+  "questions": [
+    {
+      "id": "r53-id",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما شكل معرّف المنطقة المستضافة المطلوب؟",
+      "options": [
+        "`/hostedzone/Z1234567890ABC`",
+        "`Z2FDTNDATAQYW2`",
+        "`d111111abcdef8.cloudfront.net`",
+        "`E1A2B3C4D5E6F7`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**معرّف الـ hosted zone** (مثل `/hostedzone/Z1234567890ABC`).»"
+    },
+    {
+      "id": "r53-part",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ جزء من المعرّف تستخدمه في الأوامر اللاحقة؟",
+      "options": [
+        "`Z1234567890ABC`",
+        "`hostedzone`",
+        "النطاق الكامل بلا تغيير",
+        "اسم النطاق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ستستخدم جزء المعرّف (`Z1234567890ABC`) في الأوامر اللاحقة.»"
+    }
+  ]
+}

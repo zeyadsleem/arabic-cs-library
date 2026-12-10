@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/ai-integration-patterns",
+  "title": "أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية (AI and LLM Integration Patterns)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ai-live",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `aria-live=\"assertive\"` أثناء بث الرموز؟",
+      "options": [
+        "يقاطع المستخدم عند كل رمز تقريبًا",
+        "لا يعلن شيئًا",
+        "يعلن عند اكتمال الرد فقط",
+        "يعطّل قارئ الشاشة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما `aria-live=\"assertive\"` فسيقاطع المستخدم عند كل رمز — أي نحو مرة كل 50 مللي ثانية.»"
+    },
+    {
+      "id": "ai-model",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ معرّف نموذج يظهر في مثال الاستدعاء؟",
+      "options": [
+        "`claude-sonnet-4-5-20250929`",
+        "`claude-opus-4`",
+        "`gpt-4o`",
+        "`claude-haiku-3`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«claude-sonnet-4-5-20250929»"
+    }
+  ]
+}

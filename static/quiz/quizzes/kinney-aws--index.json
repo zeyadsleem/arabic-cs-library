@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/index",
+  "title": "نشر تطبيقات الويب على AWS",
+  "version": 1,
+  "questions": [
+    {
+      "id": "idx-alias",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يوجّه نطاقك إلى التوزيع في Route 53؟",
+      "options": [
+        "سجلات Alias",
+        "سجلات TXT",
+        "سجلات MX",
+        "سجلات CAA"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**alias records (سجلات Alias)** في Route 53 توجّه نطاقك إلى الـ distribution.»"
+    },
+    {
+      "id": "idx-public",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تُنجز أيضًا نسخة موقع S3 عام في هذا الفصل؟",
+      "options": [
+        "لأنها أنظف طريقة لرؤية الأجزاء المتحركة بمعزل عن بعضها",
+        "لأنها أرخص",
+        "لأن CloudFront يتطلّبها",
+        "لأنها أسرع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«على طول الطريق، ستنجز أيضًا نسخة **public S3 website (موقع S3 العام)** لأنها أنظف طريقة لرؤية الأجزاء المتحركة»"
+    }
+  ]
+}

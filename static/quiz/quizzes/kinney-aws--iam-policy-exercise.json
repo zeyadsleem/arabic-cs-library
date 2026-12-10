@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/iam-policy-exercise",
+  "title": "تمرين: سياسة IAM لبوت النشر",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pol-list",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا يحتوي resource ARN الخاص بـ `s3:ListBucket` على `/*`؟",
+      "options": [
+        "لأنه يعمل على مستوى الحاوية نفسها",
+        "لأنه يعمل على مستوى الكائنات",
+        "لأنه إجراء إداري عالمي",
+        "لأنه لا يحتاج ARN"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تعمل على **bucket**، لذا لا يحتوي resource ARN على `/*`.»"
+    },
+    {
+      "id": "pol-dist",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي معرّف يجب أن تشير distribution ARNs؟",
+      "options": [
+        "إلى `E1A2B3C4D5E6F7` في الحساب `123456789012`",
+        "إلى `Z2FDTNDATAQYW2`",
+        "إلى اسم الحاوية",
+        "إلى `us-east-1` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«distribution ARNs تحذف مقطع region ويجب أن تشير إلى `E1A2B3C4D5E6F7` في الحساب `123456789012`.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cloudwatch-metrics-and-dashboards",
+  "title": "المقاييس ولوحات المعلومات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "met-rate",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُحسب معدّل الأخطاء من `Invocations` و`Errors`؟",
+      "options": [
+        "بنسبة الأخطاء إلى الاستدعاءات، فـ 50 من 1000 تعني 5%",
+        "بطرح الأخطاء من الاستدعاءات",
+        "بضرب الأخطاء في 1000",
+        "لا يمكن حسابه"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فإذا كانت `Invocations` تساوي 1,000 و`Errors` تساوي 50، فمعدّل أخطائك 5%.»"
+    },
+    {
+      "id": "met-latency",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني أن `Latency` أكبر من `IntegrationLatency`؟",
+      "options": [
+        "أن API Gateway يضيف زمنًا قد يشير إلى بدء بارد أو حمل إضافي من التفويض",
+        "أن Lambda فشلت",
+        "أن الشبكة معطّلة",
+        "أن الإنذار خاطئ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فإذا كانت `IntegrationLatency` تساوي 50 مللي ثانية بينما `Latency` تساوي 200 مللي ثانية، فإن API Gateway يضيف 150 مللي ثانية — وقد يشير ذلك إلى بدء بارد أو حمل إضافي من التفويض.»"
+    }
+  ]
+}

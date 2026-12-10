@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/backends-for-frontends",
+  "title": "خوادم الواجهات (Backends for Frontends)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bff-auth0",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تقول إرشادات Auth0 عن كوكي جلسة الـ BFF؟",
+      "options": [
+        "يجب أن يكون موسومًا بـ `Secure` و`HttpOnly` ومرتبطًا بمجموعة الرموز ويحتاج حماية من CSRF",
+        "يكفي `Secure`",
+        "يُخزَّن في `localStorage`",
+        "لا يحتاج أي وسوم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تقول إرشادات Auth0 الخاصة بـ BFF إن كوكي الجلسة ينبغي أن يكون موسومًا بـ `Secure` و`HttpOnly`، وأن يرتبط بمجموعة الرموز، وأن يتطلب حماية من CSRF.»"
+    },
+    {
+      "id": "bff-work",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني BFF عمليًا؟",
+      "options": [
+        "تنسيق وتجميع وقيم ترقيم افتراضية وتقليم حِزم وإخفاء طوبولوجيا الخادم",
+        "استبدال كل الخدمات بخدمة واحدة",
+        "إلغاء طبقة API",
+        "تجميد الواجهة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يعني ذلك عادةً مزيجًا من التنسيق والتجميع وقيم الترقيم الافتراضية وتقليم الحِزم وإعادة تشكيل الاستجابات وإخفاء طوبولوجيا server عن العميل.»"
+    }
+  ]
+}

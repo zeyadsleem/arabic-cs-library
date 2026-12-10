@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/spa-status-codes-with-lambda-edge",
+  "title": "رموز حالة تطبيقات SPA باستخدام Lambda@Edge",
+  "version": 1,
+  "questions": [
+    {
+      "id": "spa-fake",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعيد المسار الوهمي `/totally-fake-path` في التطبيق؟",
+      "options": [
+        "200",
+        "404",
+        "403",
+        "500"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فـ `/notes/abc123` يعيد 200، و`/totally-fake-path` يعيد 200، و`/admin/secret/please` يعيد 200.»"
+    },
+    {
+      "id": "spa-arn",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا ينتهي ARN المنسوخ من الاستجابة؟",
+      "options": [
+        "بـ `:1`",
+        "بـ `:LATEST`",
+        "بـ `:prod`",
+        "بـ `:v2`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«احفظ ARN المنسوخ من الاستجابة (ينتهي بـ `:1`).»"
+    }
+  ]
+}

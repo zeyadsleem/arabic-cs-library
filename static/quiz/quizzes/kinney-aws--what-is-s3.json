@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/what-is-s3",
+  "title": "ما هو S3؟",
+  "version": 1,
+  "questions": [
+    {
+      "id": "s3-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُخزَّن الكائنات عند إنشاء حاوية في `us-east-1`؟",
+      "options": [
+        "في مراكز بيانات في شمال فرجينيا",
+        "في سيدني",
+        "في فرانكفورت",
+        "في كل المناطق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وحين تنشئ bucket في `us-east-1`، تُخزَّن objects في تلك bucket في مراكز بيانات في شمال فرجينيا.»"
+    },
+    {
+      "id": "s3-key",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الـ key في S3؟",
+      "options": [
+        "المعرّف الفريد للكائن داخل الحاوية",
+        "اسم الحاوية",
+        "المنطقة",
+        "اسم الحساب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**key** — المعرّف الفريد داخل bucket (مثل `index.html` أو `assets/main.js`»"
+    }
+  ]
+}
