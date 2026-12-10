@@ -106,7 +106,7 @@ source: "https://stevekinney.com/courses/tailwind/state-variants"
 
 **قابلة لإعادة الاستخدام:** تُعرَّف بـ `@custom-variant` في CSS
 
-##تغييرات Tailwind 4
+## Tailwind 4 Changes (تغييرات Tailwind 4)
 
 - `hover` لا يُطبَّق إلا عندما يدعم الجهاز التمرير
 - تنويعات `nth-*` تقبل أي رقم افتراضيًا
