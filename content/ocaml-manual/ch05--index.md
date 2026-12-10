@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 5 Polymorphic variants (المتغيّرات متعدّدة الأشكال)
+# 5 Polymorphic variants (الفصل 5: المتغيّرات متعدّدة الأشكال)
 
 *كتب هذا الفصل جاك غاريغ*
 

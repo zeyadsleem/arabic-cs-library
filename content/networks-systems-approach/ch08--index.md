@@ -4,7 +4,7 @@ lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# 8: Network Security (أمن الشبكات)
+# 8: Network Security (الفصل 8: أمن الشبكات)
 
 **Larry Peterson and Bruce Davie**
 
