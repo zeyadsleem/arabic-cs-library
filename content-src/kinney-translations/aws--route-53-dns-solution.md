@@ -8,13 +8,13 @@ title: "الحل"
 >
 > إذا بدت وحدة تحكم Route 53 مختلفة قليلًا عند تنفيذك، فأبقِ [دليل تهيئة DNS في Route 53](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/dns-configuring.html) و[مرجع أمر `aws route53 change-resource-record-sets`](https://docs.aws.amazon.com/cli/latest/reference/route53/change-resource-record-sets.html) مفتوحين.
 
-## لماذا ينجح هذا
+## Why this works (لماذا ينجح هذا)
 
-- سجلات الاسم المستعار تتيح لنطاق الجذر أن يشير إلى CloudFront دون خرق قواعد DNS المعتادة بشأن سجلات CNAME عند جذر المنطقة.
-- لا يصبح Route 53 موثوقًا (authoritative) إلا بعد أن يفوّض المسجّل النطاق إلى خوادم أسمائه، ولهذا فإن تغييرات خوادم الأسماء تهمّ بقدر ما يهمّ إنشاء السجلات.
+- **alias records (سجلات الاسم المستعار)** تتيح لنطاق الجذر أن يشير إلى CloudFront دون خرق قواعد DNS المعتادة بشأن records CNAME عند جذر المنطقة.
+- لا يصبح Route 53 موثوقًا (authoritative) إلا بعد أن يفوّض المسجّل النطاق إلى خوادم أسمائه، ولهذا فإن تغييرات **name servers (خوادم الأسماء)** تهمّ بقدر ما يهمّ إنشاء الـ records.
 - التحقّق بـ `dig` والمتصفح معًا يثبت أن المكدّس من DNS إلى TLS إلى CloudFront يعمل فعلًا، لا أنه مُعدّ على الورق فقط.
 
-## تأكيد المنطقة المستضافة
+## Confirming the hosted zone (تأكيد المنطقة المستضافة)
 
 ```bash
 aws route53 list-hosted-zones-by-name \
@@ -39,7 +39,7 @@ aws route53 list-hosted-zones-by-name \
 }
 ```
 
-احفظ معرّف المنطقة المستضافة لاستخدامه لاحقًا:
+احفظ معرّف **hosted zone (المنطقة المستضافة)** لاستخدامه لاحقًا:
 
 ```bash
 HOSTED_ZONE_ID="Z1234567890ABC"
@@ -59,9 +59,9 @@ echo "$HOSTED_ZONE_ID"
 **إذا حدث خطأ ما:**
 
 - يعيد الاستعلام قائمة فارغة: ليس لديك منطقة مستضافة فعلًا بعد. ارجع إلى [المناطق المستضافة وأنواع السجلات](https://stevekinney.com/courses/aws/hosted-zones-and-record-types)، وأنشئ واحدة، وتأكّد من أن المسجّل يشير إلى خوادم أسمائها قبل المتابعة.
-- المنطقة المستضافة موجودة لكن DNS العام يفشل لاحقًا: المسجّل ما زال يستخدم خوادم الأسماء الخطأ.
+- hosted zone موجودة لكن DNS العام يفشل لاحقًا: المسجّل ما زال يستخدم name servers الخطأ.
 
-### تأكيد خوادم الأسماء (للمسجّل الخارجي فقط)
+### Confirming name servers (external registrar only) (تأكيد خوادم الأسماء (للمسجّل الخارجي فقط))
 
 إذا كان نطاقك مسجّلًا خارج Route 53، فتأكّد من أن المسجّل يستخدم خوادم أسماء Route 53 بالفعل:
 
@@ -72,7 +72,7 @@ ns-890.awsdns-34.co.uk
 ns-123.awsdns-78.com
 ```
 
-استخدم خوادم الأسماء الفعلية من منطقتك المستضافة، لا هذه الأمثلة. وبعد التحديث، تحقّق من أن التفويض يعمل:
+استخدم name servers الفعلية من منطقتك المستضافة، لا هذه الأمثلة. وبعد التحديث، تحقّق من أن التفويض يعمل:
 
 ```bash
 dig example.com NS +short
@@ -87,9 +87,9 @@ ns-890.awsdns-34.co.uk.
 ns-123.awsdns-78.com.
 ```
 
-إذا كنت لا تزال ترى خوادم الأسماء القديمة، فالانتشار لم يكتمل. وقد يستغرق ذلك حتى 48 ساعة، لكنه ينتهي عادةً في غضون ساعات قليلة.
+إذا كنت لا تزال ترى name servers القديمة، فالانتشار لم يكتمل. وقد يستغرق ذلك حتى 48 ساعة، لكنه ينتهي عادةً في غضون ساعات قليلة.
 
-## إنشاء سجل A مستعار لنطاق الجذر
+## Creating an alias A record for the root domain (إنشاء سجل A مستعار لنطاق الجذر)
 
 احصل على اسم نطاق توزيع CloudFront لديك إن لم تكن قد حفظته:
 
@@ -104,7 +104,7 @@ aws cloudfront get-distribution \
 "d111111abcdef8.cloudfront.net"
 ```
 
-أنشئ سجل A المستعار:
+أنشئ سجل A مستعار:
 
 ```bash
 aws route53 change-resource-record-sets \
@@ -143,10 +143,10 @@ aws route53 change-resource-record-sets \
 **إذا حدث خطأ ما:**
 
 - `InvalidChangeBatch: Alias target name does not lie within the target zone`: لا يطابق `DNSName` في هدف الاسم المستعار لديك توزيع CloudFront صالحًا. تحقّق مرتين من اسم نطاق التوزيع.
-- `InvalidChangeBatch: RRSet with DNS name example.com. is not permitted in zone`: الأرجح أنك تحاول إنشاء السجل في المنطقة المستضافة الخطأ. تحقّق من أن المنطقة المستضافة خاصة بـ `example.com`.
-- `NoSuchHostedZone`: معرّف المنطقة المستضافة خطأ. شغّل `aws route53 list-hosted-zones --output json` للعثور على المعرّف الصحيح.
+- `InvalidChangeBatch: RRSet with DNS name example.com. is not permitted in zone`: الأرجح أنك تحاول إنشاء السجل في hosted zone الخطأ. تحقّق من أن hosted zone خاصة بـ `example.com`.
+- `NoSuchHostedZone`: معرّف hosted zone خطأ. شغّل `aws route53 list-hosted-zones --output json` للعثور على المعرّف الصحيح.
 
-## إنشاء سجل AAAA مستعار لـ IPv6
+## Creating an alias AAAA record for IPv6 (إنشاء سجل AAAA مستعار لـ IPv6)
 
 ```bash
 aws route53 change-resource-record-sets \
@@ -184,7 +184,7 @@ aws route53 change-resource-record-sets \
 
 المخرجات متطابقة في البنية مع سجل A. والفرق الوحيد هو `"Type": "AAAA"` في الطلب.
 
-## إنشاء سجلات لـ www
+## Creating records for www (إنشاء سجلات لـ www)
 
 أنشئ سجلي الاسم المستعار A وAAAA معًا لـ `www.example.com` في استدعاء واحد:
 
@@ -241,7 +241,7 @@ aws route53 change-resource-record-sets \
 <span class="line"><span style="color:#82AAFF"> --output</span><span style="color:#ECC48D"> json</span><span style="color:#F78C6C"> \</span></span>
 <span class="line"><span style="color:#82AAFF"> --query</span><span style="color:#D9F5DD"> "</span><span style="color:#ECC48D">DistributionConfig.Aliases</span><span style="color:#D9F5DD">"</span></span></code> ينبغي أن تتضمن المخرجات كلا الاسمين `example.com` و`www.example.com`. وإذا كان `www.example.com` مفقودًا، فحدّث التوزيع لإضافته.
 
-## التحقق من تحليل DNS
+## Verifying DNS resolution (التحقق من تحليل DNS)
 
 انتظر نحو 60 ثانية، ثم تحقّق:
 
@@ -277,7 +277,7 @@ dig example.com AAAA +short
 dig example.com A @ns-1234.awsdns-56.org +short
 ```
 
-إذا أعاد الاستعلام المباشر نتائج بينما لا يعيدها الاستعلام العام، فانتشار DNS الناتج عن تغيير خوادم الأسماء لدى المسجّل لا يزال جاريًا.
+إذا أعاد الاستعلام المباشر نتائج بينما لا يعيدها الاستعلام العام، فانتشار DNS الناتج عن تغيير name servers لدى المسجّل لا يزال جاريًا.
 
 أما النطاق الفرعي www:
 
@@ -287,7 +287,7 @@ dig www.example.com A +short
 
 ينبغي أن ترى النمط نفسه من عناوين IP الخاصة بـ CloudFront.
 
-### التحقق في المتصفح
+### Verifying in the browser (التحقق في المتصفح)
 
 افتح `https://example.com` في متصفح. ينبغي أن ترى:
 
@@ -295,9 +295,9 @@ dig www.example.com A +short
 - شهادة SSL صالحة (انقر أيقونة القفل للتحقّق من أنها صادرة عن Amazon)
 - عنوان URL يعرض `https://example.com` (لا نطاق CloudFront)
 
-وإذا أنشأت سجلات www، فينبغي أن يعرض `https://www.example.com` المحتوى نفسه.
+وإذا أنشأت records www، فينبغي أن يعرض `https://www.example.com` المحتوى نفسه.
 
-## سرد كل السجلات
+## Listing all the records (سرد كل السجلات)
 
 ```bash
 aws route53 list-resource-record-sets \
@@ -371,12 +371,12 @@ aws route53 list-resource-record-sets \
 
 الأمور الأساسية التي يجب تأكيدها:
 
-- سجلات **NS وSOA** موجودة لـ `example.com` (أُنشئت تلقائيًا، فلا تحذفها).
-- سجلات **A وAAAA المستعارة** موجودة لـ `example.com`، وكلاهما يشير إلى توزيع CloudFront لديك.
-- سجلات **A وAAAA المستعارة** موجودة لـ `www.example.com` (إن أنشأتها للنطاق الفرعي www).
-- كل سجلات الاسم المستعار تعرض `"HostedZoneId": "Z2FDTNDATAQYW2"` واسم نطاق توزيع CloudFront لديك.
+- records **NS وSOA** موجودة لـ `example.com` (أُنشئت تلقائيًا، فلا تحذفها).
+- records **A وAAAA المستعارة** موجودة لـ `example.com`، وكلاهما يشير إلى توزيع CloudFront لديك.
+- records **A وAAAA المستعارة** موجودة لـ `www.example.com` (إن أنشأتها للنطاق الفرعي www).
+- كل records الاسم المستعار تعرض `"HostedZoneId": "Z2FDTNDATAQYW2"` واسم نطاق توزيع CloudFront لديك.
 
-## الملخّص
+## Summary (الملخّص)
 
 التدفق الكامل، مكثّفًا:
 
