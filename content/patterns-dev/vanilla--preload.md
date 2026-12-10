@@ -1,5 +1,5 @@
 ---
-title: التحميل المسبق (Preload)
+title: "Preload (التحميل المسبق)"
 lang: ar
 source: https://www.patterns.dev/vanilla/preload/
 ---
@@ -24,7 +24,7 @@ HTML5 iconindex.html
 
 إذا كنت تحاول تحسين تحميل JavaScript الخاص بالطرف الأول، فيمكنك أيضًا التفكير في استخدام `` في المستند `` مقابل `` للمساعدة في اكتشاف هذه الموارد مبكرًا.
 
-## التحميل المسبق في تطبيقات الصفحة الواحدة
+## Preload in single-page apps (التحميل المسبق في تطبيقات الصفحة الواحدة)
 
 في حين أن **الجلب المسبق** (prefetch) طريقة ممتازة لتخزين الموارد مؤقتًا (cache) التي قد يُطلب قريبًا، يمكننا **التحميل المسبق** للموارد التي يلزم استخدامها فورًا. ربما يكون خطًا معيّنًا يُستخدم في العرض الأولي، أو صورًا معيّنة يراها المستخدم على الفور.
 
@@ -76,27 +76,30 @@ emoji-picker.bundle.js         1.49 KiB   emoji-picker [emitted]          emoji-
 vendors~emoji-picker.bundle.js 171 KiB    vendors~emoji-picker [emitted]  vendors~emoji-picker
 main.bundle.js                 1.34 MiB   main  [emitted]                 main
 Entrypoint main = main.bundle.js
-(preload: vendors~emoji-picker.bundle.js emoji-picker.bundle.js)```
+(preload: vendors~emoji-picker.bundle.js emoji-picker.bundle.js)
+```
 
 يظهر الناتج الفعلي على شكل وسم `link` يحمل `rel="preload"` في `head` الخاص بمستندنا.
 
 ```javascript
 <link rel="prefetch" href="emoji-picker.bundle.js" as="script" />
-<link rel="prefetch" href="vendors~emoji-picker.bundle.js" as="script" />```
+<link rel="prefetch" href="vendors~emoji-picker.bundle.js" as="script" />
+```
 
 يمكن تحميل `EmojiPicker` المحمَّل مسبقًا بالتوازي مع حزمة التحميل الأولية. وبخلاف `prefetch`، حيث كان للمتصفح دور في تحديد ما إذا كان يظن أنه يملك اتصال إنترنت وعرض نطاق كافيين لجلب المورد فعليًا، فإن المورد **المحمَّل مسبقًا** سيُحمَّل مسبقًا في كل الأحوال.
 
 بدلًا مناضطرارنا إلى انتظار تحميل `EmojiPicker` بعد العرض الأولي، سيكون المورد متاحًا لنا فورًا! ولأننا نحمّل الأصول بترتيب أذكى، فإن زمن التحميل الأولي قد يزداد بدرجة كبيرة اعتمادًا على جهاز المستخدم واتصاله بالإنترنت. لا تُحمِّل مسبقًا إلا الموارد التي يلزم أن تكون مرئية بعد نحو ثانية واحدة من العرض الأولي.
 
-## التحميل المسبق مع حيلة `async`
+## Preload + the `async` hack (التحميل المسبق مع حيلة `async`)
 
 إذا أردت أن تقوم المتصفحات بتنزيل سكربت بأولوية عالية، من دون أن تعيق المحلل (parser) في انتظار السكربت، فيمكنك الاستفادة من حيلة التحميل المسبق مع async أدناه. وسيؤدي التحميل المسبق في هذه الحالة إلى تأخير تنزيل الموارد الأخرى، لكن هذه مفاضلة على المطوّر أن يجريها:
 
 ```javascript
 <link rel="preload" href="emoji-picker.js" as="script">
-<script src="emoji-picker.js" async>```
+<script src="emoji-picker.js" async>
+```
 
-## التحميل المسبق في Chrome 95+
+## Preload in Chrome 95+ (التحميل المسبق في Chrome 95+)
 
 بفضل بعض [الإصلاحات](https://twitter.com/patmeenan/status/1436374668450177026) لسلوك [العبور في قائمة الانتظار](https://docs.google.com/document/d/1ZEi-XXhpajrnq8oqs5SiW-CXR3jMc20jWIzN5QRy1QA/edit?usp=sharing) الخاص بالتحميل المسبق في Chrome 95+، أصبحت هذه الخاصية أكثر أمانًا قليلًا في الاستخدام على نطاق أوسع. وتوصيات Pat Meenan في توصيات Chrome الجديدة للتحميل المسبق تقترح:
 
@@ -106,7 +109,7 @@ Entrypoint main = main.bundle.js
 - ينبغي أن يتم التحميل المسبق للاستيرادات بعد وسم السكربت الذي يحتاج إلى الاستيراد (حتى يتم تحميل السكربت الفعلي وتحليله أولًا)
 - سيكون للتحميل المسبق للصور أولوية منخفضة، وينبغي أن يُرتَّب بالنسبة إلى السكربتات غير المتزامنة والوسوم الأخرى ذات الأولوية المنخفضة أو الأدنى
 
-## الخلاصات
+## Conclusions (الخلاصات)
 
 مرة أخرى، استخدم التحميل المسبق باعتدال وقِس دائمًا أثره في بيئة الإنتاج. إذا كان التحميل المسبق لصورتك يسبق موضعها في المستند، فقد يساعد ذلك المتصفحات على اكتشافها (وترتيبها بالنسبة إلى الموارد الأخرى). وعند استخدامه بشكل خاطئ، يمكن أن يؤدي التحميل المسبق إلى تأخير صورتك لـ First Contentful Paint (مثل CSS والخطوط) — وهو عكس ما تريده. ولاحظ أيضًا أن فاعلية إجراءات إعادة ترتيب الأولويات هذه تعتمد بدورها على [الخوادم التي تعطي الأولوية للطلبات](https://github.com/andydavies/http2-prioritization-issues#cdns--cloud-hosting-services) بشكل صحيح.
 
