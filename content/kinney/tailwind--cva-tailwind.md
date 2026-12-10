@@ -4,22 +4,22 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/cva-tailwind"
 ---
 
-[Class Variance Authority](https://cva.style/) هي أداة محايدة تجاه الأطر لإنشاء تنويعات المكوّن بأصناف مختلفة. إنها بسيطة جدًا، ومن المرجّح أنك *تستطيع* كتابتها بنفسك إن اضطررت — لكنك لست مضطرًا لذلك لأنها موجودة بالفعل.
+[Class Variance Authority](https://cva.style/) هي أداة **framework-agnostic (محايدة تجاه الأطر)** لإنشاء variants المكوّن بأصناف مختلفة. إنها بسيطة جدًا، ومن المرجّح أنك *تستطيع* كتابتها بنفسك إن اضطررت — لكنك لست مضطرًا لذلك لأنها موجودة بالفعل.
 
 تتيح لك CVA أن:
 
 1. تعرّف مجموعة من الأنماط الأساسية للمكوّن.
-2. تعرّف الأنماط الفريدة لكل تنويع.
-3. تتيح لك تعريف تنويعات افتراضية حين لا يُحدَّد أحدها صراحةً.
-4. تتيح لك إنشاء تنويعات مركّبة.
+2. تعرّف الأنماط الفريدة لكل variant.
+3. تتيح لك تعريف variants افتراضية حين لا يُحدَّد أحدها صراحةً.
+4. تتيح لك إنشاء variants مركّبة.
 
-تعمل *بشكل ممتاز* مع Tailwind، لكنك لا تحتاج إلى استخدام Tailwind لاستخدام CVA. يمكنك استخدام أي أصناف مساعدة تريدها، أو حتى مجرد الأصناف من وحدات CSS الخاصة بنا كما فعلنا في وقت سابق.
+تعمل *بشكل ممتاز* مع Tailwind، لكنك لا تحتاج إلى استخدام Tailwind لاستخدام CVA. يمكنك استخدام أي utilities تريدها، أو حتى مجرد الأصناف من **CSS modules (وحدات CSS)** الخاصة بنا كما فعلنا في وقت سابق.
 
 > **استخدام IntelliSense الخاص بـ Tailwind مع Class Variance Authority**
 >
 > إن كنت تستخدم Tailwind وVisual Studio Code وCVA و[امتداد Tailwind CSS IntelliSense](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)، فقد ترغب في إجراء [هذا](https://cva.style/docs/getting-started/installation#tailwind-css) التعديل على ملف `settings.json` في مشروعك.
 
-## مثال
+## Example (مثال)
 
 ```typescript
 import type { ComponentProps } from 'preact';

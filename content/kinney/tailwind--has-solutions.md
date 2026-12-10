@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/has-solutions"
 ---
 
-## التحدي 1: حاوية مربع الاختيار
+## Challenge 1: Checkbox Container (التحدي 1: حاوية مربع الاختيار)
 
 لنبدأ بشيء كهذا:
 
@@ -24,7 +24,7 @@ source: "https://stevekinney.com/courses/tailwind/has-solutions"
 </div>
 ```
 
-**الخطوة 2**: أضف أداة `has-*` لتغيير الخلفية عندما يكون مربع الاختيار محدَّدًا
+**الخطوة 2**: أضف utility الـ `has-*` لتغيير الخلفية عندما يكون مربع الاختيار محدَّدًا
 
 ```html
 <div
@@ -46,9 +46,9 @@ source: "https://stevekinney.com/courses/tailwind/has-solutions"
 </div>
 ```
 
-تستهدف البادئة `has-[input:checked]:` الحالة التي تكون فيها الحاوية تحتوي على عنصر إدخال محدَّد. يمكنك تطبيق أدوات `has-*` متعددة لتغييرات بصرية مختلفة.
+تستهدف **prefix (البادئة)** `has-[input:checked]:` الحالة التي تكون فيها الحاوية تحتوي على عنصر إدخال محدَّد. يمكنك تطبيق utilities الـ `has-*` متعددة لتغييرات بصرية مختلفة.
 
-## التحدي 2: تغذية راجعة للتحقق من النماذج
+## Challenge 2: Form Validation Feedback (التحدي 2: تغذية راجعة للتحقق من النماذج)
 
 **الهدف**: إنشاء حاوية حقل نموذج تعرض اللون الأخضر للإدخال الصحيح والأحمر للإدخال غير الصحيح.
 
@@ -107,9 +107,9 @@ source: "https://stevekinney.com/courses/tailwind/has-solutions"
 </div>
 ```
 
-تعمل حالات التحقق في HTML5 (`:valid` و`:invalid`) تلقائيًا مع `required` و`type="email"`. تستجيب الحاوية لحالة التحقق في الإدخال دون أي JavaScript.
+تعمل **HTML5 validation states (حالات التحقق في HTML5)** (`:valid` و`:invalid`) تلقائيًا مع `required` و`type="email"`. تستجيب الحاوية لحالة التحقق في الإدخال دون أي JavaScript.
 
-## التحدي 3: محتوى شرطي
+## Challenge 3: Conditional Content (التحدي 3: محتوى شرطي)
 
 **الهدف**: بناء سؤال في استبيان يكشف حقل نص عندما يُختار خيار «سيّئ».
 
@@ -180,9 +180,9 @@ source: "https://stevekinney.com/courses/tailwind/has-solutions"
 </div>
 ```
 
-يمكنك استهداف قيم نماذج معيّنة باستخدام محدّدات الخصائص مثل `input[value='poor']`. يصنع الصنف `hidden` المقترن مع `has-*:block` سلوك إظهار وإخفاء دون أي JavaScript.
+يمكنك استهداف قيم نماذج معيّنة باستخدام **attribute selectors (محدّدات الخصائص)** مثل `input[value='poor']`. يصنع الصنف `hidden` المقترن مع `has-*:block` سلوك إظهار وإخفاء دون أي JavaScript.
 
-## التحدي 4: استجابة متعدّدة العناصر
+## Challenge 4: Multi-Element Response (التحدي 4: استجابة متعدّدة العناصر)
 
 **الهدف**: تصميم حاوية لنموذج اتصال تستجيب باللون الأزرق عند تركيز حقل النص، وباللون الأخضر عند تركيز حقل النص متعدّد الأسطر.
 
@@ -233,9 +233,9 @@ source: "https://stevekinney.com/courses/tailwind/has-solutions"
 </div>
 ```
 
-يمكنك استهداف أنواع عناصر مختلفة (`input` مقابل `textarea`) بأدوات `has-*` مختلفة. ستستجيب الحاوية بصورة تختلف حسب العنصر التابع الذي يحمل التركيز.
+يمكنك استهداف أنواع عناصر مختلفة (`input` مقابل `textarea`) بـ utilities الـ `has-*` مختلفة. ستستجيب الحاوية بصورة تختلف حسب العنصر التابع الذي يحمل التركيز.
 
-## التحدي 5: استهداف الخصائص المعقّدة
+## Challenge 5: Complex Attribute Targeting (التحدي 5: استهداف الخصائص المعقّدة)
 
 **الهدف**: إنشاء منطقة رفع ملفات تستجيب لحالات التركيز *و* تُظهر حدًا متقطّعًا حقول الملفات.
 
