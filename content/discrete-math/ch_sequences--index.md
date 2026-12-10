@@ -4,11 +4,11 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_sequences.html
 ---
 
-# المتتاليات
+# Sequences (المتتاليات)
 
 نتعرّف في هذا الفصل على المتتاليات، نناقش معدل نموها، وصيغها المغلقة، والمتتاليات الأسية، ثم الاستدلال، ثم الاستدلال القوي.
 
-## محتوى الفصل
+## Chapter Contents (محتوى الفصل)
 
 - [وصف المتتاليات](/book/discrete-math/ch_sequences/secseqintro)
 - [معدل النمو](/book/discrete-math/ch_sequences/secseq-growth)
