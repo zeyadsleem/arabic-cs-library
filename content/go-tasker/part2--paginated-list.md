@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=1786s"
 ---
 
-## التوقيع
+## Signing (التوقيع)
 
 ```go
 func (r *TodoRepository) GetTodos(ctx context.Context, userID string, query *todo.GetTodosQuery) (*model.PaginatedResponse[todo.PopulatedTodo], error) {
@@ -14,7 +14,7 @@ func (r *TodoRepository) GetTodos(ctx context.Context, userID string, query *tod
 
 المخرج نوع عام: `model.PaginatedResponse[todo.PopulatedTodo]`. أي بنية استجابة تحمل أربعة أرقام يعرفها العميل: `page` و`limit` و`total` و`total_pages`، مع البيانات نفسها. النوع العام يعني أن الصفحات في بقية الوحدات (التعليقات، التصنيفات) تستخدم البنية نفسها بلا تكرار.
 
-## بناء الشروط ديناميكيًا
+## Building the conditions dynamically (بناء الشروط ديناميكيًا)
 
 الاستعلام الأساسي هو نفسه استعلام الدرس السابق. الجديد هو جزء `WHERE`، وهو يُبنى بحسب ما وصل:
 
@@ -54,13 +54,13 @@ func (r *TodoRepository) GetTodos(ctx context.Context, userID string, query *tod
 2. **القيم تُجمع في `pgx.NamedArgs` بالاسم نفسه**، فالشرط `t.status = @status` معه مفتاح `status` في الخريطة. لا ترتيب يجب حفظه، ولا تسلسل قيم يمكن أن يختلّ.
 3. **الافتراضي قرار عمل**: إن لم يُرسل `parent_todo_id` تُعرض المهام الجذرية وحدها (`t.parent_todo_id IS NULL`). صفحة القائمة تعرض المشروع كلّه لا كل مهمة فرعية منفصلة.
 
-## العدّ قبل الصفحة
+## Counting before the page (العدّ قبل الصفحة)
 
 يُبنى استعلام عدّ من الشروط نفسها: `SELECT COUNT(*) FROM todos t` مع نفس `WHERE`. ولا يُعاد استخدام استعلام البيانات لأنّ `GROUP BY` و`LIMIT` يفسدان العدّ.
 
 لاحظ أنّ نفس خريطة المعاملات تُمرَّر إلى العدّ، ومعها مفاتيح لا يستخدمها (`limit`، `offset` لم تُضف بعد). هذا آمن في `pgx` مع المعاملات المسمّاة: ما لا يظهر في النصّ لا يُرسل.
 
-## الترتيب والحدّ
+## Ordering and limiting (الترتيب والحدّ)
 
 ```go
 	if query.Sort != nil {
@@ -83,7 +83,7 @@ func (r *TodoRepository) GetTodos(ctx context.Context, userID string, query *tod
 
 ثم `LIMIT @limit OFFSET @offset`، و`offset = (page - 1) * limit`. ولهذا يحتاج العميل `total_pages`: يعرف من `total` و`limit` كم صفحة تبقّى.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: قائمة مُصفَّحة بالصفحات](https://www.youtube.com/watch?v=KVEth4MlMLM&t=1786s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

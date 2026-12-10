@@ -8,23 +8,23 @@ source: "https://stevekinney.com/courses/aws/cloudfront-headers-cors-and-securit
 
 إذا أردت أن تطّلع على نسخة AWS من آليات ترويسات الاستجابة أثناء القراءة، فإن [دليل سياسة ترويسات استجابة CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/modifying-response-headers.html) هو المرجع الرسمي.
 
-على Vercel، تضبط هذه الترويسات في `vercel.json` أو `next.config.js`. وعلى Netlify، تستخدم `_headers`. وعلى AWS، تستخدم **سياسة ترويسات استجابة** (response headers policy) في CloudFront.
+على Vercel، تضبط هذه الترويسات في `vercel.json` أو `next.config.js`. وعلى Netlify، تستخدم `_headers`. وعلى AWS، تستخدم **response headers policy (سياسة ترويسات استجابة)** في CloudFront.
 
-## لماذا تهم ترويسات الأمان
+## Why Security Headers Matter (لماذا تهم ترويسات الأمان)
 
 ترويسات الأمان هي ترويسات استجابة HTTP توجّه المتصفح إلى التصرف بطرق تحمي مستخدميك. وهي لا تحلّ محل الأمان على جانب الخادم، لكنها تسدّ نواقل هجوم شائعة:
 
-- **`Strict-Transport-Security` (HSTS)**: تخبر المتصفح بأن يتصل بموقعك عبر HTTPS فقط، حتى لو كتب المستخدم `http://`. وتمنع هجمات تخفيض البروتوكول وتجريد SSL.
-- **`X-Content-Type-Options: nosniff`**: تمنع المتصفح من استنتاج نوع استجابة يخالف `Content-Type` المعلن عبر استنشاق MIME. وتمنع المهاجم من خداع المتصفح لتنفيذ ملف بوصفه JavaScript بينما كان يُفترض أن يكون صورة.
-- **`X-Frame-Options`**: تمنع تضمين موقعك داخل `<iframe>` في نطاق آخر. وتسدّ هجمات النقر المخادع (clickjacking). القيمة `DENY` تمنع كل تأطير؛ و`SAMEORIGIN` (وهي ما ترسله سياسة `SecurityHeadersPolicy` المُدارة) تسمح لنطاقك بتأطير نفسه. اختر `DENY` ما لم يكن لديك سبب محدّد لتأطير موقعك بنفسه.
-- **`Referrer-Policy: strict-origin-when-cross-origin`**: تتحكم في مقدار معلومات المُحيل (referrer) التي تُضمّن في الطلبات إلى مواقع أخرى. وتمنع تسريب مسارات URL الحساسة.
+- **`Strict-Transport-Security` (HSTS)**: تخبر المتصفح بأن يتصل بموقعك عبر HTTPS فقط، حتى لو كتب المستخدم `http://`. وتمنع **protocol downgrade (تخفيض البروتوكول)** و**SSL stripping (تجريد SSL)**.
+- **`X-Content-Type-Options: nosniff`**: تمنع المتصفح من استنتاج نوع استجابة يخالف `Content-Type` المعلن عبر **MIME sniffing (استنشاق MIME)**. وتمنع المهاجم من خداع المتصفح لتنفيذ ملف بوصفه JavaScript بينما كان يُفترض أن يكون صورة.
+- **`X-Frame-Options`**: تمنع تضمين موقعك داخل `<iframe>` في نطاق آخر. وتسدّ **clickjacking (هجمات النقر المخادع)**. القيمة `DENY` تمنع كل تأطير؛ و`SAMEORIGIN` (وهي ما ترسله سياسة `SecurityHeadersPolicy` المُدارة) تسمح لنطاقك بتأطير نفسه. اختر `DENY` ما لم يكن لديك سبب محدّد لتأطير موقعك بنفسه.
+- **`Referrer-Policy: strict-origin-when-cross-origin`**: تتحكم في مقدار **referrer (المُحيل)** التي تُضمّن في الطلبات إلى مواقع أخرى. وتمنع تسريب مسارات URL الحساسة.
 - **`Content-Security-Policy`**: الترويسة الكبرى. تحدّد المصادر المسموح لها بتحميل السكربتات والأنماط والصور والموارد الأخرى. وسياسة CSP مضبوطة جيدًا هي أفضل دفاع فعّال ضد هجمات XSS.
 
 من دون هذه الترويسات، موقعك ليس خطرًا — لكنه ليس محصّنًا أيضًا. وأي تدقيق أمني سيسجّل غيابها.
 
-## السياسات المُدارة مقابل سياسات ترويسات الاستجابة المخصّصة
+## Managed vs. Custom Response Headers Policies (السياسات المُدارة مقابل سياسات ترويسات الاستجابة المخصّصة)
 
-تقدّم CloudFront **سياسات ترويسات استجابة مُدارة** تغطّي إعدادات شائعة، ويمكنك أيضًا إنشاء **سياسات مخصّصة** لمزيد من التحكم.
+تقدّم CloudFront **managed response headers policies (سياسات ترويسات استجابة مُدارة)** تغطّي إعدادات شائعة، ويمكنك أيضًا إنشاء **custom policies (سياسات مخصّصة)** لمزيد من التحكم.
 
 السياسات المُدارة الجديرة بالمعرفة:
 
@@ -32,7 +32,7 @@ source: "https://stevekinney.com/courses/aws/cloudfront-headers-cors-and-securit
 | --- | --- | --- |
 | **SecurityHeadersPolicy** | `67f7725c-6f97-4210-82d7-5512b31e9d03` | HSTS وX-Content-Type-Options وX-Frame-Options وX-XSS-Protection وReferrer-Policy |
 | **SimpleCORS** | `60669652-455b-4ae9-85a4-c4c02393f86c` | `Access-Control-Allow-Origin: *` على كل الاستجابات |
-| **CORS-with-preflight** | `5cc3b908-e619-4b99-88e5-2cf7f45965bd` | CORS كامل مع دعم التحقق المسبق (`Access-Control-Allow-Origin` و`Access-Control-Allow-Methods` و`Access-Control-Allow-Headers`) |
+| **CORS-with-preflight** | `5cc3b908-e619-4b99-88e5-2cf7f45965bd` | CORS كامل مع دعم **preflight (التحقق المسبق)** (`Access-Control-Allow-Origin` و`Access-Control-Allow-Methods` و`Access-Control-Allow-Headers`) |
 | **CORS-with-preflight-and-SecurityHeadersPolicy** | `eaab4381-ed33-4a86-88ca-d9558dc6cd63` | كل ما في CORS-with-preflight إضافة إلى كل ترويسات الأمان |
 
 لموقع ثابت لا يقدّم استجابات API ولا يحتاج CORS (فالواجهة الأمامية وأصولك على النطاق نفسه)، تعدّ **SecurityHeadersPolicy** نقطة البداية الصحيحة. وإذا كانت واجهتك الأمامية تستدعي واجهات API على نطاق مختلف وتُقدَّم تلك الواجهات عبر توزيع CloudFront نفسه، فاستخدم **CORS-with-preflight-and-SecurityHeadersPolicy**.
@@ -41,7 +41,7 @@ source: "https://stevekinney.com/courses/aws/cloudfront-headers-cors-and-securit
 
 ![صفحة CloudFront Policies وهي تعرض تبويب Response headers مع سياسات مُدارة تشمل SecurityHeadersPolicy وCORS-With-Preflight وCORS-and-SecurityHeadersPolicy.](/images/kinney/7e90e9fcd5a89d90.webp)
 
-## إرفاق سياسة مُدارة
+## Attaching a Managed Policy (إرفاق سياسة مُدارة)
 
 أسرع طريقة لإضافة ترويسات الأمان هي إرفاق سياسة مُدارة بسلوك التخزين المؤقت الافتراضي لديك. اجلب إعدادات التوزيع الحالية، وأضف `ResponseHeadersPolicyId`، ثم حدّث.
 
@@ -105,7 +105,7 @@ referrer-policy: strict-origin-when-cross-origin
 >
 > يمكنك التحقق من الترويسات باستخدام `curl -I https://d1234abcdef.cloudfront.net`. فإن لم ترَ ترويسات الأمان، فانتظر حتى يكتمل نشر التوزيع وحاول مرة أخرى. وقد تحتاج أيضًا إلى تفريغ ذاكرة الحافة المؤقتة بإنشاء إبطال (invalidation).
 
-## إنشاء سياسة ترويسات استجابة مخصّصة
+## Creating a Custom Response Headers Policy (إنشاء سياسة ترويسات استجابة مخصّصة)
 
 تغطّي السياسات المُدارة الحالات الشائعة، لكنك قد تحتاج إلى إعداد مخصّص — ربما تريد HSTS بـ `max-age` أطول، أو تحتاج ترويسة `Content-Security-Policy` مصمّمة لتطبيقك. لذلك أنشئ سياسة ترويسات استجابة مخصّصة.
 
@@ -198,7 +198,7 @@ aws cloudfront create-response-headers-policy \
 
 استخدم هذا المعرّف في حقل `ResponseHeadersPolicyId` في سلوك التخزين المؤقت لديك، بالطريقة نفسها التي أرفقت بها السياسة المُدارة.
 
-## تفكيك السياسة المخصّصة
+## Breaking Down the Custom Policy (تفكيك السياسة المخصّصة)
 
 ### SecurityHeadersConfig
 
@@ -223,7 +223,7 @@ aws cloudfront create-response-headers-policy \
 - **`Permissions-Policy`** (المعروفة سابقًا باسم `Feature-Policy`) تتحكم في ميزات المتصفح التي يمكن لموقعك استخدامها — فتعطّل الوصول إلى الكاميرا والميكروفون والموقع الجغرافي إن لم يكن موقعك بحاجة إليها.
 - **`Content-Security-Policy`** هي الدفاع الحقيقي ضد XSS. والمثال هنا نقطة بداية محكمة: السكربتات والأنماط من أصلك فقط، والصور من أصلك ومن عناوين `data:` المضمّنة، وXHR/fetch إلى `https://api.example.com` فقط. والقيمة `frame-ancestors 'none'` تكرّر `X-Frame-Options: DENY` للمتصفحات التي تحترم CSP بدلًا من الترويسة القديمة. ومن شبه المؤكد أنك ستحتاج إلى إرخائها بعد ربط تطبيق حقيقي — ابدأ صارمًا وأضف المصادر كلما اشتكت وحدة تحكم المتصفح.
 
-## CORS لاستدعاءات API
+## CORS for API Calls (CORS لاستدعاءات API)
 
 إذا كانت واجهتك الأمامية تستدعي API على أصل مختلف (مثلًا تطبيق React على `example.com` يستدعي `api.example.com`)، فأنت تحتاج ترويسات CORS على استجابات API. وهناك سيناريوهان:
 
@@ -233,7 +233,7 @@ aws cloudfront create-response-headers-policy \
 
 لواجهة أمامية ثابتة نموذجية تُقدَّم بالكامل عبر توزيع CloudFront واحد على نطاق واحد، لن تحتاج عمومًا إلى ترويسات CORS على أصولك الثابتة. فالمتصفح لا يفرض CORS إلا على الطلبات عبر الأصول المختلفة، وأصولك من الأصل نفسه.
 
-## التحقق من ترويساتك
+## Verifying Your Headers (التحقق من ترويساتك)
 
 بعد تحديث التوزيع، افحص ترويسات الاستجابة:
 

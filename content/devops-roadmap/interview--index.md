@@ -1,7 +1,7 @@
 ---
-title: "التحضير للمقابلات"
+title: "Interview Preparation (التحضير للمقابلات)"
 lang: ar
 source: https://devopsroadmap.io/interview/
 ---
 
-# التحضير للمقابلات
+# Interview Preparation (التحضير للمقابلات)

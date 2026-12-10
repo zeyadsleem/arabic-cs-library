@@ -6,7 +6,7 @@ source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=1140s"
 
 ![منصّة Scalar وفيها نقطة رفع مرفق إلى مهمة، مع حقل الملف المختار في جسم الطلب متعدّد الأجزاء](/images/go-tasker/part3--attachment-endpoints--scalar-upload.webp)
 
-## الرفع
+## Upload (الرفع)
 
 ```go
 func (h *TodoHandler) UploadTodoAttachment(c echo.Context) error {
@@ -41,7 +41,7 @@ func (h *TodoHandler) UploadTodoAttachment(c echo.Context) error {
 
 ولاحظ `form.File["file"]`: الاسم `file` هو المفتاح الذي يجب أن يستخدمه العميل في النموذج. ولاحظ أيضًا أنّ الحِمل الموصوف لا يحمل الملف نفسه بل معرّف المهمة فقط؛ الملف يمرّ من `c.MultipartForm()` إلى الخدمة مباشرةً، لأنّ قراءته في بنية JSON مستحيلة.
 
-## التنزيل
+## Download (التنزيل)
 
 ```go
 func (h *TodoHandler) GetAttachmentPresignedURL(c echo.Context) error {
@@ -68,7 +68,7 @@ func (h *TodoHandler) GetAttachmentPresignedURL(c echo.Context) error {
 
 المخرج بنية مجهولة (anonymous struct) بحقل واحد `URL` موسوم `json:"url"`. لا حاجة إلى نوع مسمّى لاستجابة من حقل واحد، ولا معنى لتسريب تفاصيل التوقيع إلى العميل.
 
-## الحذف
+## Deletion (الحذف)
 
 ```go
 func (h *TodoHandler) DeleteTodoAttachment(c echo.Context) error {
@@ -86,11 +86,11 @@ func (h *TodoHandler) DeleteTodoAttachment(c echo.Context) error {
 
 هنا `HandleNoContent` لا `Handle`: الحذف الناجح لا يعيد جسمًا، ورمزه `204`. إعادة جسم فارغ مع `200` تجعل العميل يتساءل هل عاد شيء أم لا.
 
-## ما يجعل هذا المعالج مختلفًا
+## What makes this handler different (ما يجعل هذا المعالج مختلفًا)
 
 بقية معالجات المهام لا تلمس الملفات. هنا يظهر الفرق بين ما يُقرأ من JSON وما يُقرأ من نموذج متعدّد الأجزاء، وما يُعاد كـ JSON وما يُعاد كعنوان، وما يُعاد بجسم وما يُعاد بلا جسم. الطبقات تحته لم تتغيّر.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: نقاط الرفع والتنزيل والحذف](https://www.youtube.com/watch?v=ANSO2Y9szJI&t=1140s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

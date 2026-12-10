@@ -3,7 +3,7 @@
     {
       "key": "vanilla",
       "title": "أنماط JavaScript",
-      "titleAr": "أنماط JavaScript",
+      "titleAr": "Introduction (أنماط JavaScript)",
       "sections": [
         {
           "slug": "index",
@@ -135,7 +135,7 @@
     {
       "key": "react",
       "title": "أنماط React وNext.js",
-      "titleAr": "أنماط React وNext.js",
+      "titleAr": "Overview of React.js (أنماط React وNext.js)",
       "sections": [
         {
           "slug": "index",
@@ -222,7 +222,7 @@
     {
       "key": "vue",
       "title": "أنماط Vue",
-      "titleAr": "أنماط Vue",
+      "titleAr": "Introduction (أنماط Vue)",
       "sections": [
         {
           "slug": "index",

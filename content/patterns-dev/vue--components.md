@@ -1,5 +1,5 @@
 ---
-title: المكوّنات
+title: "Components (المكوّنات)"
 lang: ar
 source: https://www.patterns.dev/vue/components/
 ---
@@ -15,7 +15,8 @@ source: https://www.patterns.dev/vue/components/
 export default {
 props: ["name"],
 template: `<h1>Hello, my name is {{ name }}</h1>`,
-};```
+};
+```
 
 يحتوي المكوّن على خاصية `props` معرّفة، وهي تقبل خاصية واحدة اسمها `name`. والخصائص (props) هي وسيلة لتمرير البيانات إلى مكوّن من مكوّنه الأصل.
 
@@ -31,11 +32,12 @@ template: `<h1>Hello, my name is {{ name }}</h1>`,
 </template>
 <script setup>
 const { name } = defineProps(["name"]);
-</script>```
+</script>
+```
 
 > ملاحظة: المكوّنات أحادية الملف في Vue ممكنة بفضل أدوات البناء مثل [Vite](https://vitejs.dev/). فهذه الأدوات تساعد على ترجمة مكوّنات `.vue` إلى وحدات JavaScript عادية يمكن للمتصفحات فهمها.
 
-## المكوّنات = لبنات البناء
+## Components = building blocks (المكوّنات = لبنات البناء)
 
 سنمرّ على تمرين بسيط لتوضيح كيف يمكن تقسيم المكوّنات إلى مكوّنات أصغر. خذ المكوّن الخيالي `Tweet` التالي:
 
@@ -60,7 +62,8 @@ const { name } = defineProps(["name"]);
 </template>
 <script setup>
 // ...
-</script>```
+</script>
+```
 
 يمكن النظر إلى المكوّن أعلاه والاعتبار أنه صعب التعديل بسبب مدى ازدحام محتواه، كما قد يكون الأمر صعبًا أيضًا عند إعادة استخدام أجزاء منه على حدة. ولجعل الأمور أكثر قابلية للتركيب (composable)، يمكننا استخراج بضعة مكوّنات من هذا المكوّن الواحد.
 
@@ -78,7 +81,8 @@ const { name } = defineProps(["name"]);
 </template>
 <script setup>
 // ...
-</script>```
+</script>
+```
 
 و بعدها يمكننا إنشاء المكوّن `TweetUser` الذي يعرض المكوّن `TweetAvatar` ومعلومات المستخدم ذات الصلة.
 
@@ -91,7 +95,8 @@ const { name } = defineProps(["name"]);
 </template>
 <script setup>
 import { TweetAvatar } from "./TweetAvatar.vue";
-</script>```
+</script>
+```
 
 و يمكننا إنشاء المكوّن `TweetDetails` لعرض بقية المعلومات الموجودة في التغريدة.
 
@@ -105,7 +110,8 @@ import { TweetAvatar } from "./TweetAvatar.vue";
 </template>
 <script setup>
 // ...
-</script>```
+</script>
+```
 
 وأخيرًا، يمكننا استخدام هذه المكوّنات الفرعية المُنشأة حديثًا لتبسيط قالب المكوّن الأصل `Tweet`.
 
@@ -119,11 +125,12 @@ import { TweetAvatar } from "./TweetAvatar.vue";
 </template>
 <script setup>
 // ...
-</script>```
+</script>
+```
 
 يبدو استخراج المكوّنات عملًا مملًّا، لكن وجود مكوّنات قابلة لإعادة الاستخدام يجعل الأمور أسهل عند كتابة الشيفرة لتطبيقات أكبر. والمعيار الجيّد الذي يمكن نفكّره فيه عند تبسيط المكوّنات هو هذا — إذا كان جزء من واجهة المستخدم لديك يُستخدم عدّة مرّات (`Button`، `Panel`، `Avatar`)، أو كان معقّدًا بما يكفي بمفرده (`App`، `FeedStory`، `Comment`)، فإنّه مرشّح جيّد لاستخراجه في مكوّن منفصل.
 
-## الحالة التفاعلية
+## Reactive state (الحالة التفاعلية)
 
 الحالة التفاعلية (reactive state) هي مفهوم أساسي في مكوّنات Vue يتيح واجهات مستخدم ديناميكية ومتجاوبة. وهو يتيح للمكوّنات **أن تُحدِّث بيانات وتعكس تغييراتها تلقائيًا**.
 
@@ -146,7 +153,8 @@ count.value++;
 const decrement = () => {
 count.value--;
 };
-</script>```
+</script>
+```
 
 في المثال أعلاه، نعرّف خاصية تفاعلية اسمها `count` ونهيّئها بقيمة 0. ثم يستخدم القالب الأقواس المعقوفة المزدوجة `{{ }}` لعرض القيمة الحالية لـ `count`.
 
@@ -184,7 +192,7 @@ const decrement = () => {
 
 [Open CodeSandbox](https://codesandbox.io/embed/components-1-lkx35t)
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 يهدف هذا المقال إلى تقديم مقدّمة بسيطة لمفهوم المكوّنات. وفي المقالات والأدلة الأخرى، سنغوص أعمق في فهم الأنماط الشائعة والمهمة عند العمل مع Vue ومكوّنات Vue. ويشمل ذلك على سبيل المثال لا الحصر:
 
@@ -196,7 +204,7 @@ const decrement = () => {
 - [عرض قوالب المكوّنات باستخدام JSX](/book/patterns-dev/vue/render-functions)
 - وغيرها الكثير.
 
-## مصادر مفيدة
+## Helpful Resources (مصادر مفيدة)
 
 - [أساسيات المكوّنات | توثيق Vue](https://vuejs.org/guide/essentials/component-basics.html#components-basics)
 - [أساسيات التفاعلية | توثيق Vue](https://vuejs.org/guide/essentials/reactivity-fundamentals.html)

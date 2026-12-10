@@ -1,12 +1,12 @@
 ---
-title: "التحسين - واصل التحسّن"
+title: "Module 6: Optimize - Keep Improving (التحسين - واصل التحسّن)"
 lang: ar
 source: https://devopsroadmap.io/foundations/module-06
 ---
 
-# التحسين - واصل التحسّن
+# Module 6: Optimize - Keep Improving (التحسين - واصل التحسّن)
 
-## نظرة عامة على الوحدة {#module-overview}
+## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - إجراء مراجعات رشيقة (Agile retrospectives) لتحليل مجالات التحسين.
 - تحسين أداء الشيفرة وتأمين سلسلة توريد البرمجيات.
@@ -18,13 +18,13 @@ source: https://devopsroadmap.io/foundations/module-06
 التخطيط (12.5%)، البرمجة (12.5%)، البنية التحتية (12.5%)، الحاويات (12.5%)، التكامل المستمر (CI) (12.5%)، التسليم المستمر (CD) (12.5%)، النشر المستمر (25%)
 :::
 
-## 6.1 التخطيط - المراجعة الرشيقة {#61-planning---agile-retrospective}
+## 6.1 Planning - Agile Retrospective (التخطيط - المراجعة الرشيقة) {#61-planning---agile-retrospective}
 
-### الجمهور {#61-audience}
+### Audience (الجمهور) {#61-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#61-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#61-what-you-need-to-know}
 
 - بحكم تصميمه، صُمّم أجايل ليكون تكراريًّا. لذا من الضروري مراجعة `ما سار على نحو جيد` و`ما يمكن تحسينه`.
 - هنا تأتي `المراجعة` (Retrospective، وتُختصر أحيانًا بـ `retro`) بعد كل تكرار (أو بضعة تكرارات) للتعلّم من الماضي وتحسين المستقبل.
@@ -34,17 +34,17 @@ source: https://devopsroadmap.io/foundations/module-06
 - في نهاية المراجعة، ينبغي أن تكون هناك `نتائج قابلة للتنفيذ`؛ فبدون التوصل إلى تحسينات محدّدة، تكون المراجعة كلها بلا قيمة!
 وأخيرًا، تذكّر أنّ المراجعة لا تتعلّق بالأمور السيئة فقط؛ بل هي أيضًا وقت للاحتفال بالنجاحات والإشادة بالإنجازات والسلوكات الإيجابية.
 
-### المصادر {#61-resources}
+### Resources (المصادر) {#61-resources}
 
 - [Sprint Retrospective: How to Hold an Effective Meeting - Atlassian](https://www.atlassian.com/team-playbook/plays/retrospective)
 
-## 6.2 البرمجة - تحسين الأداء {#62-code---performance-optimization}
+## 6.2 Code - Performance Optimization (البرمجة - تحسين الأداء) {#62-code---performance-optimization}
 
-### الجمهور {#62-audience}
+### Audience (الجمهور) {#62-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#62-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#62-what-you-need-to-know}
 
 - بصراحة، في معظم الأحيان لا يحتاج مهندسو DevOps إلى كتابة شيفرة فائقة التحسين. ينبغي أن تكون الشيفرة عالية الجودة، لكننا في الغالب لا نحتاج إلى استنفاد كل جزء منها، لذا لن نتعمّق في «ترميز Big O» هنا. في المقابل، الشيفرة غير الفعّالة غير مرغوبة، لذا عليك تعلّم أساسيات تحسين الأداء.
 - أولًا وقبل كل شيء، تجنّب `التحسين المبكّر` (Premature Optimization)! فتحسين الشيفرة مبكرًا جدًّا يؤدّي عادةً إلى حلول معقّدة غير ضرورية وإهدار الكثير من الوقت دون عائد جيد. ركّز أولًا على حالات الاستخدام الحرجة فقط، ثم حسّن بناءً على مشكلات الأداء الفعلية كلما تقدّمت.
@@ -54,18 +54,18 @@ source: https://devopsroadmap.io/foundations/module-06
 - تجنّب العمليات المملّة مثل نداء دالة بشكل متكرّر بينما يمكن نداؤها مرة واحدة خارج الحلقة. وكقاعدة عامة، ينبغي أن يكون أي شيفرة لا تتغيّر بين التكرارات خارج الحلقة.
 - أخيرًا، إن احتجت إلى التعمّق أكثر وتحسين شيفرتك (مجددًا، إن لزم الأمر)، فإنّ أدوات التحليل (Profiling) هي أفضل صديق لك.
 
-### المصادر {#62-resources}
+### Resources (المصادر) {#62-resources}
 
 - [Optimizing Performance: Tips for Speeding Up Your Applications - SkillReactor](https://www.skillreactor.io/blog/optimizing-performance-tips-for-speeding-up-your-applications/)
 - [Programming Optimization - Codecademy](https://www.codecademy.com/resources/docs/general/programming-optimization)
 
-## 6.3 التكامل المستمر - أمن سلسلة توريد البرمجيات {#63-continuous-integration---software-supply-chain-security}
+## 6.3 Continuous Integration - Software Supply Chain Security (التكامل المستمر - أمن سلسلة توريد البرمجيات) {#63-continuous-integration---software-supply-chain-security}
 
-### الجمهور {#63-audience}
+### Audience (الجمهور) {#63-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#63-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#63-what-you-need-to-know}
 
 - كما ذُكر في بداية خارطة الطريق هذه، فإنّ الأمان مدمج في كل قسم ولا يُعامَل كموضوع منفصل. ومع ذلك، فإنّ أمن سلسلة توريد البرمجيات من أكبر التهديدات للبرمجيات الحديثة. لذا من المهم تناوله بمزيد من التفصيل، خاصةً من منظور الأمان المستمر.
 - يشير أمن سلسلة توريد البرمجيات (Software Supply Chain Security) إلى المخاطر والثغرات التي تُدخَل عبر البرمجيات الخارجية والاعتماديات والأدوات والعمليات المتضمّنة في تطوير البرمجيات وبنائها ونشرها وصيانتها.
@@ -85,18 +85,18 @@ source: https://devopsroadmap.io/foundations/module-06
 عمومًا، تبنَّ `أمن الإزاحة إلى اليسار` (Shift Left Security) بحيث تشغّل فحوصات الأمان مبكرًا في عملية التطوير لاكتشاف الثغرات في أقرب وقت ممكن.
 - أخيرًا، احرص دائمًا على أن يكون جميع أعضاء الفريق على دراية بأفضل ممارسات الأمان؛ فعادةً ما يكون العامل البشري هو الحلقة الأضعف في سلسلة الأمان!
 
-### المصادر {#63-resources}
+### Resources (المصادر) {#63-resources}
 
 - [What is software supply chain security? - Red Hat](https://www.redhat.com/en/topics/security/what-is-software-supply-chain-security)
 - [The Complete Guide to Software Supply Chain Security - FOSSA](https://fossa.com/learn/software-supply-chain-security)
 
-## 6.4 البنية التحتية - معمارية متعدّدة البيئات {#64-infrastructure---multi-environment-architecture}
+## 6.4 Infrastructure - Multi-environment Architecture (البنية التحتية - معمارية متعدّدة البيئات) {#64-infrastructure---multi-environment-architecture}
 
-### الجمهور {#64-audience}
+### Audience (الجمهور) {#64-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#64-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#64-what-you-need-to-know}
 
 - ما لم تختبر في بيئة الإنتاج (وهو أمر سيئ حقًّا)، فإنّ واحدة من المهام الشائعة لمهندس DevOps هي بناء بيئات متعدّدة لحلك. وعادةً ما تكون بين 2 و4 بيئات مثل التطوير والاختبار والتهيئة (staging) والإنتاج.
 - بدءًا من إدارة المصدر، توجد للشيفرة أنماط كثيرة لإدارة معمارية متعدّدة البيئات. والنمط الشهير (لكنه يُعدّ الآن قديمًا) هو `Gitflow`، والآن [التطوير القائم على الجذع](https://trunkbaseddevelopment.com/) (Trunk-based development)، حيث يكون لديك فرع واحد طويل الأجل (`main`) وفروع ميزات قصيرة الأجل كثيرة. من المهم أن تقرّر أيّ نموذج تفريع ستستخدمه لأنّه سيؤثّر في كيفية بنائك للمعمارية متعدّدة البيئات.
@@ -112,19 +112,19 @@ source: https://devopsroadmap.io/foundations/module-06
 - ينبغي أن تنشئ تنبيهًا للتكلفة لدى مزوّد السحابة لديك! وإن لم تفعل، فستندم عاجلًا أو آجلًا.
 إعداد البيئات المتعدّدة موضوع غير تافه، لكن مثل أيّ شيء آخر، فإنّ تنفيذه تدريجيًّا سيساعدك على تحقيق نتائج سريعة والتحسّن مع الوقت.
 
-### المصادر {#64-resources}
+### Resources (المصادر) {#64-resources}
 
 - [Comparing Git workflows: What you should know - Atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows)
 - [How to Manage Multiple Terraform Environments Efficiently - Spacelift](https://spacelift.io/blog/terraform-environments)
 - [Multi-tenancy - Kubernetes](https://kubernetes.io/docs/concepts/security/multi-tenancy/)
 
-## 6.5 الحاويات - مشغّلات Kubernetes {#65-containers---kubernetes-operators}
+## 6.5 Containers - Kubernetes Operators (الحاويات - مشغّلات Kubernetes) {#65-containers---kubernetes-operators}
 
-### الجمهور {#65-audience}
+### Audience (الجمهور) {#65-audience}
 
 **الجمهور المستهدف:** أدوار DevOps
 
-### ما تحتاج إلى معرفته {#65-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#65-what-you-need-to-know}
 
 - كما ذُكر في الوحدات السابقة، يُعدّ Kubernetes من أفضل الاختراعات التقنية في العقد الأخير، إذ أعاد تشكيل المشهد التقني بأكمله. قبل Kubernetes، كانت عمليات البنية التحتية غير موحّدة وشهدت إعادة اختراع كثيرة للعجلة.
 - يأتي Kubernetes بمجموعة من الأوليات المدمجة مثل `Pod` و`Deployment` و`ConfigMap`، والأهم من ذلك `StatefulSet`. ومع ذلك، فإنّ دعم Kubernetes للحالة (Stateful) عام، لذا يصعب تشغيل التطبيقات التي تحتفظ بحالة والتطبيقات المعقّدة مثل قواعد البيانات والأنظمة الموزّعة دون عمل إضافي كثير.
@@ -146,20 +146,20 @@ source: https://devopsroadmap.io/foundations/module-06
 - ستستخدم غالبًا مشغّلًا موجودًا. ولست بحاجة إلى تطوير مشغّل بنفسك. ومن المشغّلات الشائعة [Prometheus](https://github.com/prometheus-operator/prometheus-operator) و[ExternalDNS](https://github.com/kubernetes-sigs/external-dns) و[Cert-Manager](https://github.com/cert-manager/cert-manager).
 - أخيرًا، لا تحتاج في البداية إلى معرفة كثير عن التفاصيل الداخلية لمشغّلات Kubernetes، لكن ينبغي بالتأكيد أن يكون لديك فهم جيد لهذا المفهوم لأنها ستعمل في عنقودك.
 
-### المصادر {#65-resources}
+### Resources (المصادر) {#65-resources}
 
 - [What is an Operator? - OperatorHub](https://operatorhub.io/what-is-an-operator)
 - [How to explain Kubernetes Operators in plain English - The Enterprisers Project](https://enterprisersproject.com/article/2019/2/kubernetes-operators-plain-english)
 - [Operator pattern - Kubernetes Docs](https://kubernetes.io/docs/concepts/extend-kubernetes/operator/)
 - [Operator Capability Levels - Operator SDK](https://sdk.operatorframework.io/docs/overview/operator-capabilities/)
 
-## 6.6 التسليم المستمر - أتمتة الإصدار من البداية إلى النهاية {#66-continuous-delivery---end-to-end-release-automation}
+## 6.6 Continuous Delivery - End-to-End Release Automation (التسليم المستمر - أتمتة الإصدار من البداية إلى النهاية) {#66-continuous-delivery---end-to-end-release-automation}
 
-### الجمهور {#66-audience}
+### Audience (الجمهور) {#66-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#66-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#66-what-you-need-to-know}
 
 - قبل الغوص في النشر المستمر، نحتاج إلى إلقاء نظرة على أتمتة الإصدار من البداية إلى النهاية في التسليم المستمر، وهي عملية إنتاج منتجات جاهزة للنشر.
 - في الواقع، هناك أنواع كثيرة للإصدار، لكن يمكن حصرها في نوعين: `الإصدار المُرقَّم` (Versioned release) و`الإصدار المتدحرج` (Rolling release).
@@ -176,19 +176,19 @@ source: https://devopsroadmap.io/foundations/module-06
   - للأمان، وقّع المُخرَجات باستخدام [Sigstore/Cosign](https://github.com/sigstore/cosign) عبر `التوقيع بلا مفاتيح` (keyless signing) السهل.
   - حاول دائمًا استخدام صيغة مُخرَج حديثة مثل [OCI](https://opencontainers.org/) (حيث تُخزَّن جميع المُخرَجات بصيغة صورة حاوية)، خاصةً في البنية التحتية كشيفرة مثل مخططات Helm ووحدات Terraform. وهناك أدوات كثيرة لذلك، مثل [ORAS](https://github.com/oras-project/oras).
 
-### المصادر {#66-resources}
+### Resources (المصادر) {#66-resources}
 
 - [Continuous integration vs. delivery vs. deployment - Atlassian](https://www.atlassian.com/continuous-delivery/principles/continuous-integration-vs-delivery-vs-deployment)
 - [Building an Efficient Release Management Process - Split](https://www.split.io/blog/building-an-efficient-release-management-process/)
 - [Helm chart keyless signing with Sigstore/Cosign - Ahmed AbouZaid](https://tech.aabouzaid.com/2023/08/helm-chart-keyless-signing-with-sigstore-cosign.html)
 
-## 6.7 النشر المستمر - مقدّمة وحلول في السوق {#67-continuous-deployment---introduction-and-solutions-in-the-market}
+## 6.7 Continuous Deployment - Introduction and Solutions in the Market (النشر المستمر - مقدّمة وحلول في السوق) {#67-continuous-deployment---introduction-and-solutions-in-the-market}
 
-### الجمهور {#67-audience}
+### Audience (الجمهور) {#67-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#67-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#67-what-you-need-to-know}
 
 - بعبارة بسيطة، `النشر المستمر` (Continuous Deployment) ممارسة جزء من خط أنابيب CI/CD يُنشر فيه مُخرَج الشيفرة بانتظام إلى بيئات مختلفة تلقائيًّا أو شبه تلقائي.
 - لا تخلط بين `النشر المستمر` و`التسليم المستمر`؛ فقد غُطّي جزء التسليم في الأقسام/الوحدات السابقة.
@@ -201,18 +201,18 @@ source: https://devopsroadmap.io/foundations/module-06
 - توجد أنظمة نشر مستمر مختلفة مثل [Argo CD](https://argo-cd.readthedocs.io/en/stable/) و[Flux CD](https://fluxcd.io/) وغيرها.
 - من الأفضل استخدام نظام نشر مستمر أصلي للسحابة (Cloud-Native)، لكن عمومًا لا يهمّ النظام ما دمت تفهم مبادئ النشر المستمر وممارساته.
 
-### المصادر {#67-resources}
+### Resources (المصادر) {#67-resources}
 
 - [Continuous integration vs. delivery vs. deployment - Atlassian](https://www.atlassian.com/continuous-delivery/principles/continuous-integration-vs-delivery-vs-deployment)
 - [Continuous Delivery vs Continuous Deployment: Core Differences - BrowserStack](https://www.browserstack.com/guide/continuous-delivery-vs-continuous-deployment)
 
-## 6.8 النشر المستمر - أساسيات GitOps وArgo CD {#68-continuous-deployment---gitops-and-argo-cd-essentials}
+## 6.8 Continuous Deployment - GitOps and Argo CD Essentials (النشر المستمر - أساسيات GitOps وArgo CD) {#68-continuous-deployment---gitops-and-argo-cd-essentials}
 
-### الجمهور {#68-audience}
+### Audience (الجمهور) {#68-audience}
 
 **الجمهور المستهدف:** أدوار DevOps
 
-### ما تحتاج إلى معرفته {#68-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#68-what-you-need-to-know}
 
 - مع نموّ شعبية CI/CD وتحوّله إلى معيار صناعي، ظهرت حلول نشر مستمر أكثر تخصّصًا (مثل Argo CD)، واستُحدثت ممارسات حديثة (مثل GitOps).
 - لنبدأ بـ `GitOps`:
@@ -232,17 +232,17 @@ source: https://devopsroadmap.io/foundations/module-06
 لا تخلط بين «Argo CD» و[مشاريع Argo](https://argoproj.github.io/) الأخرى مثل «Argo Workflows» و«Argo Rollouts» و«Argo Events»! فهي مشاريع مختلفة تمامًا تخدم أغراضًا مختلفة.
 :::
 
-### المصادر {#68-resources}
+### Resources (المصادر) {#68-resources}
 
 - [GitOps Continuous Deployment for cloud native applications - GitOps.tech](https://www.gitops.tech/)
 - [Argo CD Best Practices - Argo CD Docs](https://argo-cd.readthedocs.io/en/stable/user-guide/best_practices/)
 
-## الاختبار {#quiz}
+## Quiz (الاختبار) {#quiz}
 
-## التطبيق العملي {#hands-on}
+## Hands-on (التطبيق العملي) {#hands-on}
 
 اتبع التعليمات في [المرحلة 6 من مشروع HiveBox](/book/devops-roadmap/projects/hivebox#phase-6).
 
-## أسئلة المقابلات {#interview-questions}
+## Interview Questions (أسئلة المقابلات) {#interview-questions}
 
 راجع أسئلة المقابلات المتعلّقة بـ [الوحدة 6](/book/devops-roadmap/interview/common-questions#module-6).

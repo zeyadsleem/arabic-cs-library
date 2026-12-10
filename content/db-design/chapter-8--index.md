@@ -1,9 +1,9 @@
 ---
-title: "نموذج الكيانات والعلاقات"
+title: "The Entity Relationship Data Model (نموذج الكيانات والعلاقات)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-model/
 ---
-## المصطلحات الأساسية
+## Key Terms (المصطلحات الأساسية)
 
 - **المفتاح البديل (alternate key):** كل المفاتيح المرشّحة التي لم تُختَر مفتاحًا أساسيًا
 
@@ -70,7 +70,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 
 نموذج بيانات الكيانات والعلاقات (entity relationship - ER) موجود منذ أكثر من 35 عامًا. وهو مناسب جدًا لنمذجة البيانات (data modelling) للاستخدام مع قواعد البيانات لأنه مجرّد إلى حد كبير وسهل المناقشة والشرح. كما تُترجَم نماذج ER بسهولة إلى علاقات (relations). وتُمثَّل نماذج ER، التي تُسمَّى أيضًا مخطط ER (ER schema)، بواسطة مخططات ER.
 
-## تمارين
+## Exercises (تمارين)
 
 1. على أي مفهومين يقوم تصميم الكيانات والعلاقات (ER)؟
 2. تتكوّن قاعدة البيانات في الشكل 8.11 من جدولين. استعن بهذا الشكل للإجابة عن الأسئلة 2.1 إلى 2.5.
@@ -131,7 +131,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 - لكل موظف اسم ورقم تعريف وعنوان وراتب وتاريخ ميلاد. ويُسند الموظف إلى إدارة واحدة لكنه يمكن أن ينضم إلى عدة مشاريع. ونحتاج إلى تسجيل تاريخ بداية الموظف في كل مشروع. كما نحتاج إلى معرفة المشرف المباشر لكل موظف.
 - نرغب في متابعة المعالين لكل موظف. ولكل معيل اسم وتاريخ ميلاد وصلة القرابة بالموظف.
 
-## الكيان ومجموعة الكيانات ونوع الكيان
+## Entity, Entity Set and Entity Type (الكيان ومجموعة الكيانات ونوع الكيان)
 
 الكيان (entity) هو شيء أو كائن (object) في العالم الحقيقي له وجود مستقل يمكن تمييزه عن الكائنات الأخرى. وقد يكون الكيان:
 
@@ -152,15 +152,15 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 
 ![صورة توضيحية من الكتاب: A yellow rectangle with e1, e2 and en inside. There is an arrow from the yellow box to a blue rectangle with the work EMPLOYEE in capitals. Over the arrow are the words Represent in ER diagram. To the far left it says Entity set.](/images/db-design/chapter-8-0-EntitySet_300x86.webp)
 
-### الاعتماد على الوجود (Existence dependency)
+### Existence dependency (الاعتماد على الوجود)
 
 وجود الكيان معتمد على وجود الكيان المرتبط به. وهو معتمد الوجود (existence-dependent) إذا كان لديه مفتاح أجنبي إلزامي (أي سمة مفتاح أجنبي لا يمكن أن تكون NULL). فمثلًا، في قاعدة بيانات COMPANY، يكون كيان Spouse معتمدًا في وجوده على كيان Employee.
 
-## أنواع الكيانات
+## Kinds of Entities (أنواع الكيانات)
 
 ينبغي أيضًا أن تكون على دراية بأنواع مختلفة من الكيانات، بما فيها الكيانات المستقلة (independent entities) والكيانات المعتمدة (dependent entities) والكيانات الوصفية (characteristic entities). وهي موصوفة أدناه.
 
-### الكيانات المستقلة
+### Independent entities (الكيانات المستقلة)
 
 الكيانات المستقلة (independent entities)، ويشار إليها أيضًا بالنوى (kernels)، هي العمود الفقري لقاعدة البيانات. فهي الأساس الذي تُبنى عليه الجداول الأخرى. وتتميز النوى بما يلي:
 
@@ -171,7 +171,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 
 وإذا عدنا إلى قاعدة بيانات COMPANY، فإن أمثلة الكيان المستقل تشمل جدول Customer أو جدول Employee أو جدول Product.
 
-### الكيانات المعتمدة
+### Dependent entities (الكيانات المعتمدة)
 
 الكيانات المعتمدة (dependent entities)، ويشار إليها أيضًا بالكيانات المشتقّة (derived entities)، تعتمد على جداول أخرى في معناها. وتتميز هذه الكيانات بما يلي:
 
@@ -184,7 +184,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 - استخدم مركّبًا من المفاتيح الأجنبية وعمودًا مميِّزًا
 - أنشئ مفتاحًا أساسيًا بسيطًا جديدًا
 
-### الكيانات الوصفية
+### Characteristic entities (الكيانات الوصفية)
 
 توفّر الكيانات الوصفية (characteristic entities) معلومات أكثر عن جدول آخر. وتتميز هذه الكيانات بما يلي:
 
@@ -196,7 +196,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 - أنشئ مفتاحًا أساسيًا بسيطًا جديدًا. وفي قاعدة بيانات COMPANY، قد تشمل هذه: Employee (EID, Name, Address, Age, Salary) – حيث EID هو المفتاح الأساسي البسيط.
 - EmployeePhone (EID, Phone) – حيث EID جزء من مفتاح أساسي مركّب. وهنا أيضًا يكون EID مفتاحًا أجنبيًا.
 
-## السمات
+## Attributes (السمات)
 
 يصف كل كيان بمجموعة من السمات (attributes) (مثل: Employee = (Name, Address, Birthdate (Age), Salary).
 
@@ -206,41 +206,41 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 
 ![صورة توضيحية من الكتاب: One blue rectangle with the word EMPLOYEE. This is connected with a line to four separate yellow ovals. Each has a different word inside it: Name, Address, Birthdate, Salary.](/images/db-design/chapter-8-1-Attributes_300x106.webp)
 
-## أنواع السمات
+## Types of Attributes (أنواع السمات)
 
 هناك بضعة أنواع من السمات ينبغي أن تكون على دراية بها. بعضها يُترك كما هو، لكن بعضها يحتاج إلى تعديل لتسهيل تمثيله في النموذج العلائقي. ويتناول هذا القسم الأول أنواع السمات. وسنناقش لاحقًا تعديل السمات لتلائم النموذج العلائقي على نحو صحيح.
 
-### السمات البسيطة
+### Simple attributes (السمات البسيطة)
 
 السمات البسيطة (simple attributes) هي المأخوذة من نطاقات القيم الذرّية؛ وتُسمَّى أيضًا سمات أحادية القيمة (single-valued attributes). وفي قاعدة بيانات COMPANY، يكون مثال على ذلك: Name = {John} ; Age = {23}
 
-### السمات المركّبة
+### Composite attributes (السمات المركّبة)
 
 السمات المركّبة (composite attributes) هي التي تتألف من تسلسل هرمي من السمات. وباستخدام مثال قاعدة البيانات لدينا، والموضح في الشكل 8.3، قد تتألف Address من Number وStreet وSuburb. وهكذا يُكتب ذلك → Address = {59 + ‘Meek Street’ + ‘Kingsford’}
 
 ![صورة توضيحية من الكتاب: Blue rectangle with the word EMPLOYEE. Under this are four yellow ovals with the words Name, Address, Birthdate, Salary. There are lines between the rectangle and yellow ovals. Under the Address oval are three white ovals with the words Number, Street, Suburb.](/images/db-design/chapter-8-2-Simple_and_Composite_Attributes_300x133.webp)
 
-### السمات متعدّدة القيم
+### Multivalued attributes (السمات متعدّدة القيم)
 
 السمات متعدّدة القيم (multivalued attributes) هي سمات لدى كل كيان مجموعة قيم. ومثال على سمة متعدّدة القيم من قاعدة بيانات COMPANY، كما هو ظاهر في الشكل 8.4، هو الدرجات العلمية للموظف: BSc، MIT، PhD.
 
 ![صورة توضيحية من الكتاب: Blue rectangle with the word EMPLOYEE. A line connects this to each of five yellow ovals with these words inside the ovals: Degrees, Name, Address, Birthdate, Salary](/images/db-design/chapter-8-3-Multivalued_Attribute_300x131.webp)
 
-### السمات المشتقّة
+### Derived attributes (السمات المشتقّة)
 
 السمات المشتقّة (derived attributes) هي سمات تحتوي على قيم محسوبة من سمات أخرى. ويمكن رؤية مثال على ذلك في الشكل 8.5. فالعمر (Age) يمكن اشتقاقه من سمة تاريخ الميلاد (Birthdate). وفي هذه الحالة، تُسمَّى Birthdate سمة مخزَّنة (stored attribute)، وهي محفوظة فعليًا في قاعدة البيانات.
 
 ![صورة توضيحية من الكتاب: Blue rectangle with the word EMPLOYEE, and connected by a line to five different yellow ovals with the words: Age, Name, Address, Birthdate, Salary.](/images/db-design/chapter-8-4-Derived_Attribute_300x154.webp)
 
-## المفاتيح
+## Keys (المفاتيح)
 
 من القيود المهمة على الكيان هو المفتاح (key). والمفتاح هو سمة أو مجموعة من السمات يمكن لقيمها أن تُستخدم لتحديد كيان فردي بشكل فريد ضمن مجموعة كيانات.
 
-## أنواع المفاتيح
+## Types of Keys (أنواع المفاتيح)
 
 هناك عدة أنواع من المفاتيح. وهي موصوفة أدناه.
 
-### المفتاح المرشّح
+### Candidate key (المفتاح المرشّح)
 
 المفتاح المرشّح (candidate key) هو مفتاح بسيط أو مركّب يكون فريدًا ودنيًا. وهو فريد لأن لا يصحّ أن يكون لصفّين في الجدول أن يكون لهما القيمة نفسها في أي وقت. وهو دني لأن كل عمود ضروري لتحقيق التفرّد.
 
@@ -250,7 +250,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 - First Name وLast Name – مع الافتراض أنه لا يوجد شخص آخر في الشركة الاسم نفسه
 - Last Name وDepartmentID – مع الافتراض أن شخصين باللقب نفسه لا يعملان في الإدارة نفسها
 
-### المفتاح المركّب
+### Composite key (المفتاح المركّب)
 
 المفتاح المركّب (composite key) يتألف من سمة واحدة أو أكثر، ويجب أن يكون دنيًا.
 
@@ -259,7 +259,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 - First Name وLast Name – مع الافتراض أنه لا يوجد شخص آخر في الشركة الاسم نفسه
 - Last Name وDepartment ID – مع الافتراض أن شخصين باللقب نفسه لا يعملان في الإدارة نفسها
 
-### المفتاح الأساسي
+### Primary key (المفتاح الأساسي)
 
 المفتاح الأساسي (primary key) هو مفتاح مرشّح يختاره مصمّم قاعدة البيانات ليُستخدَم كآلية تعريف لمجموعة الكيانات بأكملها. ويجب أن يحدّد tuples في الجدول تعريفًا فريدًا وألا يكون NULL. ويُشار إلى المفتاح الأساسي في نموذج ER بوضع خط تحت السمة.
 
@@ -270,15 +270,15 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-8-entity-relationship-m
 
 Employee(EID, First Name, Last Name, SIN, Address, Phone, BirthDate, Salary, DepartmentID)
 
-### المفتاح الثانوي
+### Secondary key (المفتاح الثانوي)
 
 المفتاح الثانوي (secondary key) هو سمة تُستخدم حصرًا لأغراض الاسترجاع (ويمكن أن يكون مركّبًا)، مثل: Phone وLast Name.
 
-### المفتاح البديل
+### Alternate key (المفتاح البديل)
 
 المفاتيح البديلة (alternate keys) هي جميع المفاتيح المرشّحة التي لم تختر كمفتاح أساسي.
 
-### المفتاح الأجنبي
+### Foreign key (المفتاح الأجنبي)
 
 المفتاح الأجنبي (foreign key - FK) هو سمة في جدول تشير إلى المفتاح الأساسي في جدول آخر أو يمكن أن تكون NULL. ويجب أن يكون المفتاحان الأجنبي والأساسي من نوع البيانات نفسه.
 
@@ -286,7 +286,7 @@ Employee(EID, First Name, Last Name, SIN, Address, Phone, BirthDate, Salary, Dep
 
 Employee(EID, First Name, Last Name, SIN, Address, Phone, BirthDate, Salary, DepartmentID)
 
-## قيم NULL
+## Nulls (قيم NULL)
 
 NULL هي رمز خاص، مستقل عن نوع البيانات، يعني إما «غير معروف» أو «غير منطبق». وهي لا تعني الصفر أو الفراغ. وتتشمل خصائص NULL ما يلي:
 
@@ -301,7 +301,7 @@ NULL هي رمز خاص، مستقل عن نوع البيانات، يعني إ�
 
 ملاحظة: تكون نتيجة عملية المقارنة NULL إذا كان أحد مُعامليه NULL. وتكون نتيجة عملية حسابية NULL إذا كان أحد مُعامليه NULL (ما عدا الدوال التي تتجاهل قيم NULL).
 
-### مثال على كيفية استخدام NULL
+### Example of how null can be used (مثال على كيفية استخدام NULL)
 
 استخدم جدول الرواتب (Salary_tbl) في الشكل 8.6 لاتباع مثال على كيفية استخدام NULL.
 
@@ -321,7 +321,7 @@ NULL هي رمز خاص، مستقل عن نوع البيانات، يعني إ�
 - salary > 30000 OR
 - (commission + salary) > 30,000 –>E10 and E12 and E13
 
-## العلاقات
+## Relationships (العلاقات)
 
 العلاقات (relationships) هي الغراء الذي يُمسك الجداول معًا. وتُستخدم لربط المعلومات المترابطة بين الجداول.
 
@@ -335,23 +335,23 @@ NULL هي رمز خاص، مستقل عن نوع البيانات، يعني إ�
 - Course(CrsCode, DeptCode, Description)
 - Class(CrsCode, Section, ClassTime…)
 
-## أنواع العلاقات
+## Types of Relationships (أنواع العلاقات)
 
 فيما يلي وصف لأنواع العلاقات المختلفة.
 
-### علاقة واحد إلى متعدد (1:M)
+### One to many (1:M) relationship (علاقة واحد إلى متعدد)
 
 ينبغي أن تكون العلاقة واحد إلى متعدد (one to many - 1:M) هي القاعدة في أي تصميم لقاعدة بيانات علائقية، وهي موجودة في جميع بيئات قواعد البيانات العلائقية. فمثلًا، لدى القسم الواحد موظفون كثيرون. ويوضح الشكل 8.7 علاقة أحد هؤلاء الموظفين بالقسم.
 
 ![صورة توضيحية من الكتاب: A light blue diamond in the middle connected on either side to a blue rectangle. The rectangle on the left says EMPLOYEE and is connected with a line to five yellow ovals with the words Birthdate, Name, Address, Salary, EID. The diamond is also connected to a blue rectangle on its right with the word DEPARTMENT and that is connected with lines to three yellow ovals with the words Name, Office, DeptID.](/images/db-design/chapter-8-6-One_to_Many_Relationships_300x137.webp)
 
-### علاقة واحد إلى واحد (1:1)
+### One to one (1:1) relationship (علاقة واحد إلى واحد 1:1)
 
 علاقة واحد إلى واحد (one to one - 1:1) هي علاقة كيان واحد مع كيان واحد فقط، والعكس صحيح. وينبغي أن تكون نادرة في أي تصميم لقاعدة بيانات علائقية. وفي الواقع، قد تشير إلى أن الكيانين ينتميان في الواقع إلى الجدول نفسه.
 
 ومن أمثلة قاعدة بيانات COMPANY أن موظفًا واحدًا مرتبط بزوج أو زوجة واحدة، وأن الزوج أو الزوجة الواحدة مرتبطة بموظف واحد.
 
-### علاقات متعدد إلى متعدد (M:N)
+### Many to many (M:N) relationships (علاقات متعدد إلى متعدد)
 
 فيما يلي نقاط يجبأخذها في الحسبان في علاقة متعدد إلى متعدد (many to many):
 
@@ -377,7 +377,7 @@ NULL هي رمز خاص، مستقل عن نوع البيانات، يعني إ�
 - تحتاج S إلى أن تحتوي على PK لكل من A وB. ويمكن أن يكون هذان معًا هو PK في الجدول S، أو يمكن أن يكونا معًا مع سمة بسيطة أخرى في الجدول الجديد R هو PK.
 - سيشكّل تركيب المفاتيح الأساسية (A وB) المفتاح الأساسي لـ S.
 
-### العلاقة الأحادية (متكررة)
+### Unary relationship (recursive) (العلاقة الأحادية متكررة)
 
 العلاقة الأحادية (unary relationship)، وتُسمَّى أيضًا المتكررة (recursive)، هي علاقة تقوم بين ظهورات من مجموعة الكيانات نفسها. وفي هذه العلاقة، يكون المفتاح الأساسي والمفتاح الأجنبي متطابقين، لكنهما يمثّلان كيانين لهما دوران مختلفان. انظر الشكل 8.9 لمثال على ذلك.
 
@@ -385,7 +385,7 @@ NULL هي رمز خاص، مستقل عن نوع البيانات، يعني إ�
 
 ![صورة توضيحية من الكتاب: image](/images/db-design/chapter-8-8-Unary_Relationships_300x168.webp)
 
-### العلاقات الثلاثية
+### Ternary Relationships (العلاقات الثلاثية)
 
 العلاقة الثلاثية (ternary relationship) هي نوع علاقة ينطوي على علاقات متعدد إلى متعدد بين ثلاثة جداول.
 
@@ -493,7 +493,7 @@ SIN: رقم التأمين الاجتماعي
 
 استخدم مخطط ERD لقاعدة بيانات مدرسة في الشكل 8.15 للإجابة عن الأسئلة من 7 إلى 10. حدّد جميع النوى والكيانات المعتمدة والوصفية في مخطط ERD. أي الجداول تسهم في العلاقات الضعيفة؟ وفي العلاقات القوية؟ وبالنظر إلى كل جدول في قاعدة بيانات المدرسة في الشكل 8.15، ما السمة التي يمكن أن تحمل قيمة NULL؟ ولماذا؟ أي الجداول أُنشئت نتيجة علاقات متعدد إلى متعدد؟ انظر أيضًا الملحق B: تمارين ERD نموذجية
 
-## الإسناد (Attribution)
+## Attribution (الإسناد)
 
 هذا الفصل من كتاب تصميم قواعد البيانات (Database Design)، بما في ذلك الصور باستثناء ما أُشير إليه خلاف ذلك، هو نسخة مشتقة من [Data Modeling Using Entity-Relationship Model](http://cnx.org/contents/68cd9551-e453-420e-a906-d8e7e71260bb@1) بقلم Nguyen Kim Anh، وهو مرخَّص بموجب [رخصة المشاع الإبداعي: نسب العمل 3.0](http://creativecommons.org/licenses/by/3.0/)
 

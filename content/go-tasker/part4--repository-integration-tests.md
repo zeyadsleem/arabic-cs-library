@@ -6,7 +6,7 @@ source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=626s"
 
 ![محرّر الشيفرة وفيه ملف اختبار المستودع، ودالة SetupTest التي تهيّئ خادم اختبار وترجع دالة تنظيف](/images/go-tasker/part4--repository-integration-tests--test-setup.webp)
 
-## حالة كاملة داخل الاختبار
+## A complete case inside the test (حالة كاملة داخل الاختبار)
 
 ```go
 	t.Run("create todo successfully", func(t *testing.T) {
@@ -45,11 +45,11 @@ source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=626s"
 
 **`testing_pkg.AssertTimestampsValid`** دالة مساعدة تتحقّق من أنّ `created_at` و`updated_at` مضبوطان. هذا النوع من التحقّق يُنسى عادةً، ووجود دالة واحدة له يعني أن يُطبّق في كل اختبار بنفس المعيار.
 
-## لماذا `t.Run`؟
+## Why `t.Run`? (لماذا `t.Run`؟)
 
 كل حالة داخل `t.Run` تظهر باسمها في التقرير. حين يفشل اختبار واحد من عشرة، يخبرك الاسم أيّها بلا عدّ أسطر. وهذا ما يجعل مجموعة اختبارات كبيرة قابلة للقراءة.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: اختبار إنشاء المهمة](https://www.youtube.com/watch?v=wdoIff5GjFc&t=626s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

@@ -1,5 +1,5 @@
 ---
-title: نمط الوحدة (module)
+title: "Module Pattern (نمط الوحدة)"
 lang: ar
 source: https://www.patterns.dev/vanilla/module-pattern/
 ---
@@ -14,7 +14,7 @@ source: https://www.patterns.dev/vanilla/module-pattern/
 
 تمسك بهذه النقاط الأربع؛ فكل ما عداها مجرد تنويعات عليها.
 
-## الصادرات والاستيرادات، الصيغة الحديثة
+## Exports and imports, the modern shape (الصادرات والاستيرادات، الصيغة الحديثة)
 
 ```javascript
 // inventory.js
@@ -28,7 +28,8 @@ const items = await response.json();
 cache.clear();
 for (const item of items) cache.set(item.sku, item);
 }
-export const ready = refresh(); // top-level await also works in modules```
+export const ready = refresh(); // top-level await also works in modules
+```
 
 هناك أمران لاحظتهما. أولًا، لا يمكن بلوغ `cache` من خارج هذا الملف. لا حاجة إلى `Object.freeze` ولا حيلة إغلاق ولا اصطلاح تسمية؛ فاللغة تمنحك الخصوصية مجانًا. ثانيًا، `ready` هي نتيجة تعبير `await` على المستوى الأعلى، وهي ميزة من ES2022: إذا أراد المستورد انتظار الجلب الأولي، فيمكنه تنفيذ `await` على التصدير.
 
@@ -38,11 +39,12 @@ export const ready = refresh(); // top-level await also works in modules```
 // app.js
 import { get, refresh, ready } from "./inventory.js";
 await ready;
-console.log(get("ABC-123"));```
+console.log(get("ABC-123"));
+```
 
 تعد الصادرات المسماة الأسلوب الافتراضي منذ عام 2024 فصاعدًا. ولا تزال الصادرات الافتراضية موجودة (`export default Foo`) ولها مكانها، وهي أكثر نفعًا عندما يمثل الملف شيئًا واحدًا، مثل مكون React أو صنف أو نقطة دخول مكتبة. أما ملفات الأدوات متعددة الدوال، فصادراتها المسماة أسهل في إعادة الهيكلة وإزالة الشيفرة الميتة (tree shaking).
 
-## وحدات ESM في Node.js
+## ESM in Node.js (وحدات ESM في Node.js)
 
 يقرر Node ما إذا كان الملف وحدة بالنظر إلى ثلاثة أمور، بالترتيب:
 
@@ -66,7 +68,8 @@ console.log(get("ABC-123"));```
 "#config": "./src/config.js",
 "#test/*": "./test/helpers/*.js"
 }
-}```
+}
+```
 
 حقل `exports` هو البديل الحديث للحقل `main`. وهو يؤدي أمرين مهمين: يتحكم في **المسارات الفرعية التي يمكن للمستهلكين استيرادها** (كل ما لم يُدرج خاص بالحزمة)، ويمكنه تعيين المسار الفرعي نفسه إلى ملفات مختلفة حسب البيئة (`import` مقابل `require`، والمتصفح مقابل node، والتطوير مقابل الإنتاج).
 
@@ -78,13 +81,14 @@ console.log(get("ABC-123"));```
 "node":    "./dist/index.node.js",
 "default": "./dist/index.js"
 }
-}```
+}
+```
 
 هذه **صادرات مشروطة**. يختار وقت التشغيل أول شرط مطابق من الأعلى إلى الأسفل — لذا يهم الترتيب، وينبغي أن يأتي `"types"` أولًا لأن TypeScript يقرأه.
 
 يوفّر حقل `imports` ميزة **للاستيراد بمسارات فرعية داخل حزمتك**. في أي مكان داخل الحزمة، يحل `import config from "#config"` إلى كل ما تعين إليه `imports["#config"]`. وهو بديل أنظف من مسارات مثل `../../../../config.js`، ويمنحك مكانًا واحدًا لتبديل التنفيذ أثناء الاختبار.
 
-## التوافق بين ESM وCJS، باختصار
+## ESM/CJS interop, briefly (التوافق بين ESM وCJS، باختصار)
 
 ستصادف هذا الأمر. القواعد هي:
 
@@ -100,21 +104,23 @@ console.log(get("ABC-123"));```
 "import": "./dist/index.mjs",
 "require": "./dist/index.cjs"
 }
-}```
+}
+```
 
 تؤتمت أدوات البناء (tsup وunbuild وrollup) إنشاء الحزمتين تلقائيًا.
 
-## وحدات ESM في المتصفح
+## ESM in the browser (وحدات ESM في المتصفح)
 
 يخبر `` المتصفح بأن يحلل الملف كوحدة. تُؤجل الوحدات افتراضيًا، وتُنفذ بالترتيب، وتُجلب باستخدام CORS:
 
 ```javascript
 <script type="module" src="/app.js"></script>
-<script nomodule src="/legacy-bundle.js"></script>```
+<script nomodule src="/legacy-bundle.js"></script>
+```
 
 تُعد `nomodule` خطة بديلة للمتصفحات التي لا تدعم الوحدات، وهي أقل عددًا يومًا بعد يوم؛ ويمكن لمعظم المشاريع الاستغناء عن الحزمة (bundle) القديمة تمامًا.
 
-### خرائط الاستيراد (import maps)
+### Import maps (خرائط الاستيراد)
 
 أهم تحسين في جانب المتصفح هو **خرائط الاستيراد**. تتيح لك استخدام المواصفات المجردة (`import { x } from "lodash-es"`) في المتصفح من دون أداة تجميع، إذ تعطي المتصفح تعيين JSON من الاسم إلى عنوان URL.
 
@@ -133,22 +139,24 @@ console.log(get("ABC-123"));```
 <script type="module">
 import { LitElement } from "lit";
 import { Router } from "@app/router.js";
-</script>```
+</script>
+```
 
 تتيح لك `scopes` تجاوز التعيينات تحت بادئات URL محددة، وهو أمر مفيد عندما يحتاج جزء من تطبيقك إلى إصدار أقدم من تبعية. تتوفر خرائط الاستيراد في كل متصفح حديث منذ عام 2023.
 
-### التحميل المسبق للوحدات
+### Module preload (التحميل المسبق للوحدات)
 
 يوقف `import` الثابت التنفيذ بينما تُجلب التبعية. وللوحدات الحرجة، تُستخدم `` لتسخين ذاكرة المتصفح المؤقتة (cache) حتى يُحل الاستيراد فورًا:
 
 ```javascript
 <link rel="modulepreload" href="/app.js">
 <link rel="modulepreload" href="/router.js">
-<link rel="modulepreload" href="/inventory.js">```
+<link rel="modulepreload" href="/inventory.js">
+```
 
 يجلب المتصفح الوحدات المدرجة ويحللها ويصرّفها بالتوازي مع بقية الصفحة. وحين تعمل `app.js`، تكون تبعياتها موجودة بالفعل في الذاكرة.
 
-## الاستيرادات الديناميكية
+## Dynamic imports (الاستيرادات الديناميكية)
 
 تعيد `import()`، التي تشبه الدوال، وعدًا باسم مساحة الوحدة. وهي الأداة الأساسية لتقسيم الشيفرة (code splitting) حسب المسارات وتحميل الميزات عند الحاجة.
 
@@ -162,7 +170,8 @@ mount(document.querySelector("#root"), { id });
 button.addEventListener("click", async () => {
 const { default: confetti } = await import("canvas-confetti");
 confetti();
-});```
+});
+```
 
 تعرف أدوات التجميع استدعاءات `import()` وتقسم الهدف تلقائيًا إلى حزمة (chunk) خاصة به. فكل أداة تجميع حديثة، من Vite وesbuild وRollup وwebpack وRspack، تفعل ذلك من دون إعداد.
 
@@ -172,23 +181,26 @@ confetti();
 const [{ default: heavy }, { utils }] = await Promise.all([
 import("./heavy.js"),
 import("./utils.js"),
-]);```
+]);
+```
 
 كما تقبل متغيرات، ما يتيح لك حساب المسار في وقت التشغيل:
 
 ```javascript
 const lang = navigator.language.split("-")[0];
-const { messages } = await import(`./i18n/${lang}.js`);```
+const { messages } = await import(`./i18n/${lang}.js`);
+```
 
 كن حذرًا هنا: ستضم معظم أدوات التجميع كل ملف يطابق النمط في البناء، لأنها لا تستطيع التنبؤ بالقيمة ثابتًا. قيّد النمط، مثل استخدام مجلد معروف أو امتداد ثابت، لإبقاء عدد الحزم منطقيًا.
 
-## سمات الاستيراد
+## Import attributes (سمات الاستيراد)
 
 ميزة من عام 2024 (في المرحلة 3، وشائعة في V8 وJavaScriptCore) هي **سمات الاستيراد (import attributes)**، التي تتيح لك استيراد موارد غير مكتوبة بلغة JavaScript عبر تحديد نوعها:
 
 ```javascript
 import config from "./config.json" with { type: "json" };
-import sheet  from "./styles.css"   with { type: "css" };```
+import sheet  from "./styles.css"   with { type: "css" };
+```
 
 الصيغة الديناميكية تأخذ السمات كوسيط ثانٍ:
 
@@ -200,7 +212,7 @@ const data = await import("./data.json", { with: { type: "json" } });
 
 تمثل وحدات JSON حالة الاستخدام الأبرز، لكن الصيغة نفسها تتوسع نحو CSS Module Scripts، وفي المقترحات نحو وحدات WebAssembly.
 
-## أدوات التجميع وإزالة الشيفرة الميتة ومخرجات البناء
+## Bundlers, tree-shaking, and build output (أدوات التجميع وإزالة الشيفرة الميتة ومخرجات البناء)
 
 توفر ESM الأصلية تجربة تطوير رائعة لكنها تشحن ملفات صغيرة كثيرة. في الإنتاج، تدمج أدوات التجميع الوحدات وتحذف ما لا يستخدم. تتمثل خطوة التقليم — **إزالة الشيفرة الميتة (tree shaking)** — في بعض ثوابت مستوى الوحدة:
 
@@ -241,13 +253,14 @@ import.meta.hot.dispose(() => {
 // Tear down state before the new module takes over
 document.querySelector("#root").innerHTML = "";
 });
-}```
+}
+```
 
 `import.meta` هو كائن البيانات الوصفية لكل وحدة — وهو أيضًا المكان الذي تجد فيه `import.meta.url` (عنوان URL للوحدة الحالية)، وفي Node تجد `import.meta.dirname` / `import.meta.filename` (أُضيفت في Node 21+).
 
-## المزالق الشائعة
+## Common pitfalls (المزالق الشائعة)
 
-### الارتباطات الحية تفاجئ الناس
+### Live bindings catch people out (الارتباطات الحية تفاجئ الناس)
 
 صادرات ESM هي **ارتباطات حية (live bindings)**، لا نسخ قيم. إذا صدّرت وحدة قيمة `let`، فسيرى المستوردون القيمة الحالية، لا قيمة وقت الاستيراد. ويعمل CommonJS بصورة معاكسة:
 
@@ -258,23 +271,24 @@ export function inc() { count++; }
 // app.js
 import { count, inc } from "./counter.js";
 inc();
-console.log(count); // 1, not 0```
+console.log(count); // 1, not 0
+```
 
 عادةً ما يكون هذا هو السلوك الذي تريده، لكنه قد يفاجئ القادمين من CommonJS.
 
-### الدورات الدائرية تعمل، مع تحذيرات
+### Cycles work, with caveats (الدورات الدائرية تعمل، مع تحذيرات)
 
 تستورد A الوحدة B، وتستورد B الوحدة A. تتعامل ESM مع هذا — فكلتا الوحدتين تُقوَّمان جزئيًا قبل أن تكتمل أي منهما — لكن إذا أشرت إلى تصدير من الوحدة الشريكة **أثناء التهيئة** (لا داخل دالة)، فقد ترى `undefined` لارتباطات لم تُسنَد بعد. أعد الهيكلة لتجنب الوصول عبر دورة دائرية وقت التهيئة.
 
-### اختلاف حل المسارات عن CommonJS
+### Path resolution differs from CommonJS (اختلاف حل المسارات عن CommonJS)
 
 حل ESM في Node أكثر صرامة: الامتدادات مطلوبة (`./foo.js` لا `./foo`)، وفهارس المجلدات ليست ضمنية، وقواعد مواصفة الوحدة تتبع مواصفة WHATWG URL. يضبط خيار TypeScript `moduleResolution: "bundler"` أو `"node16"` المُصرّف ليطابق ما سيفعله حل وقت التشغيل فعلًا.
 
-### انتظار المستوى الأعلى يعيق المستوردين
+### Top-level await blocks importers (انتظار المستوى الأعلى يعيق المستوردين)
 
 يوقف `await` في أعلى الوحدة اكتمالها، ما يعني أن كل مستورد ينتظر أيضًا. ويكون أنيقًا عند استخدامه بحكمة (تحميل الإعدادات، وكشف القدرات)، لكنه يسرّل بدء التطبيق بعناية (استدعاء شبكة في أعلى كل وحدة طرفية).
 
-## متى تقسم إلى وحدة جديدة
+## When to split into a new module (متى تقسم إلى وحدة جديدة)
 
 الوحدة هي الوحدة المناسبة عندما تملك جزءًا من الحالة أو السلوك له واجهة برمجية نظيفة. وفيما يلي بعض القواعد العملية:
 
@@ -283,7 +297,7 @@ console.log(count); // 1, not 0```
 - **لا تقسم مقدمًا.** يمكن أن تعيش ثلاث دوال مترابطة في ملف واحد. وتقسيمها يزيد المساحة من دون أن يشتري لك أي شيء.
 - **قسّم عندما يكون إعادة الاستخدام واقعية**، لا نظرية. فالوحدات المبكرة مكلفة تمامًا مثل التجريد المبكر.
 
-## المراجع
+## References (المراجع)
 
 - [وحدات JavaScript — MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
 - [وحدات ECMAScript — Node.js](https://nodejs.org/api/esm.html)
