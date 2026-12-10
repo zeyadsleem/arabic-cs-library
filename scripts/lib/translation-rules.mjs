@@ -218,6 +218,14 @@ export const headingProblems = (markdown) => {
       found.push(line.trim());
       continue;
     }
+    // Main's floor, kept: four Latin words with no Arabic behind them is an
+    // English heading whatever its shape. The shape test below is what catches
+    // the shorter ones, which a word count alone misses.
+    const latinWords = line.split(/\s+/).filter((token) => LATIN_WORD.test(token)).length;
+    if (latinWords >= UNTRANSLATED_HEADING_MINIMUM_WORDS) {
+      found.push(line.trim());
+      continue;
+    }
     // A heading that is only a name is house style, not untranslated prose:
     // `### Jest`, `#### JSDOM`, `## jscodeshift`, `## map`. Three paths catch the
     // English ones: two ordinary lowercase words, a Latin function word (what
@@ -393,6 +401,7 @@ export const HEADING_NAME_EXEMPTIONS = new Map([
 const headingKey = (line) =>
   line
     .replace(/^\s*#+\s*/, '')
+    .replace(/\{#[^}]*\}/g, ' ')
     .replace(/`[^`]*`/g, ' ')
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim()

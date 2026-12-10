@@ -337,6 +337,57 @@ const answer = 42;
   assert.deepEqual(problems, []);
 });
 
+test('an exempt product name stays exempt when it carries an anchor', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+## Create React App {#create-react-app}
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.deepEqual(problems, []);
+});
+
+test('a four-word English heading with no function word is reported', () => {
+  const headings = [
+    '## API Integration or SDK Upgrade',
+    '## A Good TDD Prompt',
+    '## Shipping it as a plugin',
+    '## Creating a JWT Authorizer',
+    "## Security Isn't a One-Time Task",
+    '## BFF Versus API Gateway',
+  ];
+  for (const heading of headings) {
+    const problems = validatePageTranslation(
+      'book--page',
+      SOURCE,
+      translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+${heading}
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+    );
+    assert.ok(
+      problems.some((p) => p.includes('heading(s) still in English')),
+      `${heading} should be reported, got ${JSON.stringify(problems)}`
+    );
+  }
+});
+
 test('a product name on the closed list stays quiet', () => {
   const problems = validatePageTranslation(
     'book--page',
