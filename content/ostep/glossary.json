@@ -34,6 +34,12 @@
       "firstSection": "2.2"
     },
     {
+      "en": "address translation",
+      "ar": "ترجمة العناوين",
+      "firstPage": "vm-mechanism--index",
+      "firstSection": "15"
+    },
+    {
       "en": "algorithm",
       "ar": "الخوارزمية",
       "firstPage": "cpu-sched--index",
@@ -82,6 +88,18 @@
       "firstSection": "2.4"
     },
     {
+      "en": "base and bounds",
+      "ar": "القاعدة والحدود",
+      "firstPage": "vm-mechanism--index",
+      "firstSection": "15.3"
+    },
+    {
+      "en": "base register",
+      "ar": "سجل القاعدة",
+      "firstPage": "vm-mechanism--index",
+      "firstSection": "15.3"
+    },
+    {
       "en": "base/bounds",
       "ar": "القاعدة/الحدود",
       "firstPage": "dialogue-vm--index",
@@ -98,6 +116,12 @@
       "ar": "محجوبة",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.4"
+    },
+    {
+      "en": "bounds register",
+      "ar": "سجل الحدود",
+      "firstPage": "vm-mechanism--index",
+      "firstSection": "15.3"
     },
     {
       "en": "buffer",
@@ -238,6 +262,12 @@
       "firstSection": "chapter 1 dialogue"
     },
     {
+      "en": "dynamic relocation",
+      "ar": "إعادة التوطين الديناميكي",
+      "firstPage": "vm-mechanism--index",
+      "firstSection": "15.3"
+    },
+    {
       "en": "eagerly",
       "ar": "بتلهّف",
       "firstPage": "cpu-intro--index",
@@ -296,6 +326,12 @@
       "ar": "إطار التنشيط",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.1"
+    },
+    {
+      "en": "free list",
+      "ar": "القائمة الحرة",
+      "firstPage": "vm-mechanism--index",
+      "firstSection": "15.4"
     },
     {
       "en": "function arguments",
@@ -464,6 +500,12 @@
       "ar": "تسرّب الذاكرة",
       "firstPage": "vm-api--index",
       "firstSection": "14.4"
+    },
+    {
+      "en": "memory management unit (MMU)",
+      "ar": "وحدة إدارة الذاكرة",
+      "firstPage": "vm-mechanism--index",
+      "firstSection": "15"
     },
     {
       "en": "metric",
