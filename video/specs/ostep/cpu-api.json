@@ -167,5 +167,11 @@
    "narration": "خلاصة الاستراحة ثلاثة نداءات: fork و exec و wait. بها تنشئ البرامج العمليات وتتحكّم فيها، وبها تعمل الصدفة. والجمع بينها بسيط وقوي إلى حدّ بعيد، ولهذا صمد كل هذه السنوات. لكن التصميم ليس موضع إجماع: ثمّة ورقة حديثة تسرد مشكلات fork وتدعو إلى واجهات أبسط مثل spawn. فاقرأها، وتذكّر أن للمؤلفين آراءً أيضًا.",
    "eyebrow_en": "In summary"
   }
- ]
+ ],
+ "provenance": {
+  "page": "content-src/ostep/xml/cpu-api.xml",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ },
+ "version": 2
 }

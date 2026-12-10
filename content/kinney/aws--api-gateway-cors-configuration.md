@@ -19,15 +19,15 @@ sequenceDiagram
     API-->>Browser: API response + Access-Control-Allow-Origin
 ```
 
-## لماذا يوجد CORS
+## Why CORS Exists (لماذا يوجد CORS)
 
-يعمل تطبيق React لديك على `http://localhost:3000` أثناء التطوير. ونقطة نهاية API Gateway لديك على `https://abc123def4.execute-api.us-east-1.amazonaws.com`. أصلان مختلفان. تحجب **سياسة الأصل نفسه** في المتصفح الطلبات بين أصول مختلفة ما لم يسمح بها الخادم صراحةً عبر ترويسات CORS.
+يعمل تطبيق React لديك على `http://localhost:3000` أثناء التطوير. ونقطة نهاية API Gateway لديك على `https://abc123def4.execute-api.us-east-1.amazonaws.com`. أصلان مختلفان. تحجب **same-origin policy (سياسة الأصل نفسه)** في المتصفح الطلبات بين أصول مختلفة ما لم يسمح بها الخادم صراحةً عبر ترويسات CORS.
 
 CORS ليس مفهومًا خاصًا بـ API Gateway — إنه آلية أمان في المتصفح. صادفته أول مرة عندما هيّأت ترويسات CORS على S3 في [سياسات الدلاء والوصول العام](https://stevekinney.com/courses/aws/bucket-policies-and-public-access)، ثم مرة أخرى عند إعداد ترويسات استجابة CloudFront في [ترويسات CloudFront وCORS والأمان](https://stevekinney.com/courses/aws/cloudfront-headers-cors-and-security). الآلية نفسها هنا: يجب أن يعيد الخادم ترويسات تخبر المتصفح «نعم، هذا الأصل مسموح له باستدعائي».
 
-## كيف تعمل طلبات الاستباق
+## How Preflight Requests Work (كيف تعمل طلبات الاستباق)
 
-لا يطلق كل طلب عبر الأصول طلب استباق. طلبات GET البسيطة ذات الترويسات القياسية تمرّ مباشرة — يرسل المتصفح الطلب ويفحص ترويسات CORS في الاستجابة. لكن طلبات POST ذات `Content-Type: application/json`، أو أي طلب بترويسات مخصّصة مثل `Authorization`، يطلق **طلب استباق**: يرسل المتصفح طلب `OPTIONS` إلى عنوان URL نفسه أولًا، سائلًا «هل هذا مسموح؟»
+لا يطلق كل طلب عبر الأصول طلب استباق. طلبات GET البسيطة ذات الترويسات القياسية تمرّ مباشرة — يرسل المتصفح الطلب ويفحص ترويسات CORS في الاستجابة. لكن طلبات POST ذات `Content-Type: application/json`، أو أي طلب بترويسات مخصّصة مثل `Authorization`، يطلق **preflight request (طلب استباق)**: يرسل المتصفح طلب `OPTIONS` إلى عنوان URL نفسه أولًا، سائلًا «هل هذا مسموح؟»
 
 تسلسل الطلب الاستباقي:
 
@@ -39,7 +39,7 @@ CORS ليس مفهومًا خاصًا بـ API Gateway — إنه آلية أم�
 
 تتعامل HTTP APIs مع طلبات الاستباق تلقائيًا عندما تهيّئ CORS على واجهة API. لا تحتاج إلى إنشاء مسار OPTIONS أو كتابة شيفرة Lambda للرد على طلبات الاستباق. هذه إحدى ميزات HTTP APIs على REST APIs، حيث تتطلّب تهيئة CORS ضبط أساليب OPTIONS على كل مورد.
 
-## تهيئة CORS على HTTP API
+## Configuring CORS on Your HTTP API (تهيئة CORS على HTTP API)
 
 افتراضيًا، لا تحتوي HTTP API لديك على أي تهيئة CORS. في وحدة التحكم، الانتقال إلى **CORS** في الشريط الجانبي الأيسر يعرض جميع الحقول فارغة — لا أصول مسموحة، ولا أساليب، ولا ترويسات.
 
@@ -76,7 +76,7 @@ aws apigatewayv2 update-api \
 
 ![تعرض صفحة تهيئة CORS في API Gateway الحقول Access-Control-Allow-Origin وAccess-Control-Allow-Methods وغيرها من حقول CORS مع قيمها الحالية.](/images/kinney/9c44de355dbd58f6.webp)
 
-### ما الذي يفعله كل حقل
+### What Each Field Does (ما الذي يفعله كل حقل)
 
 **`AllowOrigins`** — الأصول المسموح لها باستدعاء واجهة API. يجب أن تتضمّن كل قيمة المخطّط (`http://` أو `https://`) واسم المضيف والمنفذ (إن كان غير قياسي). أثناء التطوير، تُدرج عادةً `http://localhost:3000` (أو أي منفذ يستخدمه خادم التطوير لديك). في الإنتاج، هذا هو نطاقك: `https://example.com`.
 
@@ -104,7 +104,7 @@ aws apigatewayv2 update-api \
 >
 > يرفض المتصفح ضبط `AllowCredentials=true` مع `AllowOrigins="*"`. إذا كنت تحتاج إلى بيانات الاعتماد، فيجب أن تحدّد أصولًا دقيقة. هذه قاعدة يفرضها المتصفح، وليست قيدًا من API Gateway.
 
-## باستخدام SDK
+## With the SDK (باستخدام SDK)
 
 ```typescript
 import { ApiGatewayV2Client, UpdateApiCommand } from '@aws-sdk/client-apigatewayv2';
@@ -126,7 +126,7 @@ await apigw.send(
 );
 ```
 
-## اختبار CORS
+## Testing CORS (اختبار CORS)
 
 بعد تهيئة CORS، اختبر باستخدام `curl` لرؤية الترويسات التي يعيدها API Gateway:
 
@@ -150,7 +150,7 @@ access-control-max-age: 86400
 
 حالة 204 مع الترويسات الصحيحة تعني أن CORS مهيّأ بشكل سليم. إذا رأيت 403 أو ترويسات مفقودة، فتحقّق جيدًا من `AllowOrigins` — يجب أن يطابق الأصل في الطلب أحد الأصول المسموحة مطابقة تامة (بما في ذلك المخطّط والمنفذ).
 
-## CORS في شيفرة واجهتك الأمامية
+## CORS in Your Frontend Code (CORS في شيفرة واجهتك الأمامية)
 
 مع تهيئة CORS على جانب API، تعمل استدعاءات `fetch` في واجهتك الأمامية دون أي تهيئة خاصة:
 
@@ -170,7 +170,7 @@ const data = await response.json();
 >
 > أثناء التطوير المحلي، قد تفضّل استخدام وسيط في خادم التطوير Vite أو Next.js لتجنّب CORS تمامًا. هذا يعمل بشكل جيد للتطوير لكنه يخفي مشكلات تهيئة CORS التي ستظهر في الإنتاج. اختبر مقابل نقطة نهاية API Gateway الحقيقية مرة واحدة على الأقل قبل النشر.
 
-## أصول التطوير مقابل أصول الإنتاج
+## Development vs. Production Origins (أصول التطوير مقابل أصول الإنتاج)
 
 من الأنماط الشائعة تضمين أصل التطوير المحلي ونطاق الإنتاج معًا. داخل كتلة JSON الخاصة بـ `--cors-configuration`، يبدو ذلك هكذا:
 
@@ -182,7 +182,7 @@ const data = await response.json();
 
 في إعداد أكثر تطورًا، ستستخدم مراحل API Gateway (المغطاة في [مراحل API Gateway والنطاقات المخصّصة](https://stevekinney.com/courses/aws/api-gateway-stages-and-custom-domains)) لفصل تهيئة التطوير والإنتاج، مع أصول CORS مختلفة لكل مرحلة. لكن للبدء، فإن إدراج جميع أصولك على واجهة API واحدة يعمل بشكل جيد.
 
-## أخطاء شائعة
+## Common Mistakes (أخطاء شائعة)
 
 **إدراج شرطة مائلة نهائية في الأصل.** `https://example.com/` ليس هو `https://example.com`. يجب أن يطابق الأصل مطابقة تامة، ويرسل المتصفح الأصول دون شرطة مائلة نهائية.
 

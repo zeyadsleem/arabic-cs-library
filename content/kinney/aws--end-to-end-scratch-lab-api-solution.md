@@ -6,11 +6,11 @@ source: "https://stevekinney.com/courses/aws/end-to-end-scratch-lab-api-solution
 
 هذا هو الحل الكامل لـ[تمرين واجهة برمجة تطبيقات Scratch Lab من طرف إلى طرف](https://stevekinney.com/courses/aws/end-to-end-scratch-lab-api-exercise). كل أمر معروض مع مخرجاته المتوقّعة.
 
-## لماذا ينجح هذا
+## Why This Works (لماذا ينجح هذا)
 
 لكل قطعة مهمة واحدة. جدول DynamoDB يخزّن البيانات. ومعالج Lambda يوجّه الطلبات ويتحدّث إلى الجدول. وAPI Gateway يستقبل HTTP ويمرّرها إلى Lambda. ودور التنفيذ يمنح الأذونات التي تحتاجها Lambda بالضبط، ولا شيء أكثر. ويخزّن السر مفتاح API الخاص بطرف ثالث خارج الشيفرة وخارج البيئة معًا. وهذا الفصل هو ما يجعل كل خدمة قابلة للاستبدال دون تمزيق بقية الأجزاء.
 
-## 1. إنشاء جدول DynamoDB
+## 1. Create the DynamoDB Table (1. إنشاء جدول DynamoDB)
 
 ```bash
 aws dynamodb create-table \
@@ -30,7 +30,7 @@ aws dynamodb wait table-exists \
   --region us-east-1
 ```
 
-## 2. تخزين مفتاح API الخاص بالبحث
+## 2. Store the Search API Key (2. تخزين مفتاح API الخاص بالبحث)
 
 باستخدام Parameter Store كـ`SecureString`:
 
@@ -43,7 +43,7 @@ aws ssm put-parameter \
   --output json
 ```
 
-## 3. سياسة دور التنفيذ
+## 3. Execution Role Policy (3. سياسة دور التنفيذ)
 
 احفظها باسم `scratch-lab-api-policy.json` (وهي متاحة أيضًا باسم [`scratch-lab-api.json`](https://github.com/stevekinney/scratch-lab/blob/main/policies/iam-policies/scratch-lab-api.json) في مستودع Scratch Lab):
 
@@ -79,7 +79,7 @@ aws iam put-role-policy \
   --policy-document file://scratch-lab-api-policy.json
 ```
 
-## 4. معالج Lambda
+## 4. The Lambda Handler (4. معالج Lambda)
 
 `lambda/src/handler.ts`:
 
@@ -221,7 +221,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 
 ابنِ الشيفرة وضمّنها وانشرها باستخدام النمط نفسه `npm run build` + `zip` + `aws lambda update-function-code` من [نشر دالة Lambda واختبارها](https://stevekinney.com/courses/aws/deploying-and-testing-a-lambda-function).
 
-## 5. مسارات API Gateway
+## 5. API Gateway Routes (5. مسارات API Gateway)
 
 بافتراض وجود HTTP API قائمة بمعرّف `abc123def4`:
 
@@ -261,7 +261,7 @@ aws apigatewayv2 update-api \
   --region us-east-1
 ```
 
-## 6. اختبار دخاني
+## 6. Smoke Test (6. اختبار دخاني)
 
 ```bash
 # Create
@@ -287,7 +287,7 @@ curl -sS -X DELETE https://api.example.com/notes/note-1 \
 
 ينبغي أن تُرجع الأوامر الأربعة كلها رمز 2xx مع JSON المتوقّع.
 
-## 7. ربط الواجهة الأمامية
+## 7. Connect the Frontend (7. ربط الواجهة الأمامية)
 
 استنسخ Scratch Lab ووجّهه إلى الـAPI الخاص بك:
 
@@ -302,7 +302,7 @@ VITE_API_URL=https://api.example.com npm run dev
 
 ![تطبيق المفكّرة Scratch Lab يعمل على CloudFront مع ملاحظة منشأة، عارضًا الرحلة الكاملة عبر المكدّس من المتصفّح إلى DynamoDB والعودة.](/images/kinney/634119f21216e8a2.webp)
 
-## ملخّص الموارد المنشأة
+## Summary of Resources Created (ملخّص الموارد المنشأة)
 
 | المورد | المعرّف |
 | --- | --- |

@@ -6,7 +6,7 @@ title: "تشغيل العمل بلا إشراف"
 
 وهي تفترض أن أنماط [إثبات أنه ينجح](https://stevekinney.com/courses/ai-development-setup/patterns-for-proving-it-works) قائمة. فالحلقة بلا إشراف مع فحص «إنجاز» ضعيف لا توفر وقتك، بل تنتج عملًا خاطئًا واثقًا بسرعة أكبر.
 
-## حلقة Ralph
+## Ralph loop (حلقة Ralph)
 
 **ما هو:** ابدأ وكيلًا جديدًا، وأعطه مهمة صغيرة واحدة، وأبقِ كل التقدّم على القرص، ثم افحص النتيجة، وكرّر حتى يقول فحص خارجي إن العمل انتهى أو تنفد الميزانية.
 
@@ -18,7 +18,7 @@ title: "تشغيل العمل بلا إشراف"
 
 وعندما يحتاج الفحص الخارجي إلى حكم، يستطيع [حَكَم](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#referee) أن يقرر عند نهاية كل دورة. و[مهارة تهيئة المشروع](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#project-initializer) تهيّئ قائمة الميزات وملف التقدّم الذي تقرؤه كل دورة أولًا، و[مهارة تسليم الجلسة](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#session-handoff) تكتب المدخل الذي تتركه كل دورة.
 
-## قاطع الدائرة
+## Circuit breaker (قاطع الدائرة)
 
 **ما هو:** حُدّ كل حلقة بشيء لا يتحكم به الوكيل: عدد تكرارات، أو مبلغ بالدولار، أو حدّ زمني، أو انعدام تقدّم.
 
@@ -37,7 +37,7 @@ title: "تشغيل العمل بلا إشراف"
 
 ويغطي [الحدود عليك](https://stevekinney.com/courses/ai-development-setup/goals-and-loops#limits-are-on-you) أي الحدود تفرضها لك Claude Code وأيها عليك أن تبنيه.
 
-## استقلالية ببوابات بشرية
+## Human-gated autonomy (استقلالية ببوابات بشرية)
 
 **ما هو:** ضع البشر عند القرارات القليلة الصعبة التراجع، ودع الصلاحيات والعزل الرملي يتولّيان كل ما عداها.
 
@@ -55,7 +55,7 @@ title: "تشغيل العمل بلا إشراف"
 
 ويغطي [سلّم الفرض](https://stevekinney.com/courses/ai-development-setup/the-enforcement-ladder) أي حدّ ينتمي إلى أي آلية. وحين يضطر الوكيل إلى قراءة شيء غير موثوق، مثل مشكلة أو صفحة ويب، فاجعل [قارئًا نهِمًا](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#bookworm) بلا أدوات تتصرّف يستخلص الحقائق أولًا. وعند بوابة الخطة، يخبرك [مهندس مبتدئ](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#junior-engineer) بما تتركه الخطة للوكيل ليخمّنه. و[مهارة راعي طلب السحب](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#pull-request-shepherd) مثال جيد على بوابة موضوعة جيدًا: تتعامل مع CI والتعارضات وتعليقات المراجعة بنفسها، وتتوقف عند «جاهز للدمج».
 
-## سرب worktrees متوازٍ
+## Parallel worktree swarm (سرب worktrees متوازٍ)
 
 **ما هو:** أعطِ كل وكيل [worktree](https://stevekinney.com/courses/ai-development-setup/worktrees) وفرعًا خاصًا به، فيعمل عدة وكلاء في وقت واحد دون تشابك تحريراتهم، ثم ادمج النتائج واحدة تلو الأخرى.
 

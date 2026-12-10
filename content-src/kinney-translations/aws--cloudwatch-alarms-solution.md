@@ -8,13 +8,13 @@ title: "الحل"
 >
 > إذا أردت إبقاء نسخة AWS من تدفّق الإنذار مفتوحة أثناء عملك، فأبقِ [نظرة CloudWatch العامة](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html) قريبة. فهي أسرع طريقة للتحقق من تسميات لوحة التحكم ومصطلحات الإنذار عندما تتغيّر الواجهة.
 
-## لماذا ينجح هذا
+## Why This Works (لماذا ينجح هذا)
 
 - تفصل SNS تسليم الإشعارات عن تعريفات الإنذارات، فيمكن لعدة إنذارات أن تتفرّع إلى مسار تنبيه واحد دون تكرار الإعداد.
 - لا تهم حدود الإنذار إلا إذا كانت تراقب المقياس والإحصاءة والأبعاد الصحيحة، ولهذا يحظى ربط المقياس بالعناية نفسها التي تحظى بها قيمة الحد.
 - فرض حالة إنذار هو أسرع طريقة للتحقق من مسار الإشعارات قبل أن تثق به أثناء انقطاع حقيقي.
 
-## إنشاء موضوع SNS
+## Create the SNS Topic (إنشاء موضوع SNS)
 
 ```bash
 aws sns create-topic \
@@ -31,7 +31,7 @@ aws sns create-topic \
 }
 ```
 
-### التحقق
+### Verify (التحقق)
 
 ```bash
 aws sns list-topics \
@@ -51,7 +51,7 @@ aws sns list-topics \
 }
 ```
 
-## الاشتراك ببريدك الإلكتروني
+## Subscribe Your Email (الاشتراك ببريدك الإلكتروني)
 
 ```bash
 aws sns subscribe \
@@ -101,7 +101,7 @@ aws sns list-subscriptions-by-topic \
 >
 > إذا كان `SubscriptionArn` لا يزال يعرض `pending confirmation`، فأنت لم تنقر رابط التأكيد في البريد. افحص مجلد الرسائل غير المرغوب فيها. لن تسلّم SNS إشعارات الإنذار حتى يُؤكَّد الاشتراك.
 
-## إنشاء إنذار عدد الأخطاء
+## Create the Error Count Alarm (إنشاء إنذار عدد الأخطاء)
 
 ```bash
 aws cloudwatch put-metric-alarm \
@@ -161,7 +161,7 @@ aws cloudwatch describe-alarms \
 
 قيمة `StateValue` وهي `INSUFFICIENT_DATA` متوقعة لإنذار جديد — فـ CloudWatch لم تقيّمه بعد.
 
-## إنشاء إنذار المدة
+## Create the Duration Alarm (إنشاء إنذار المدة)
 
 ```bash
 aws cloudwatch put-metric-alarm \
@@ -219,7 +219,7 @@ aws cloudwatch describe-alarms \
 
 يحتوي هذا الإنذار على `AlarmActions` فقط (دون `OKActions`). وإضافة إجراءات OK هي أحد الأهداف الإضافية.
 
-## اختبار إنذار الأخطاء
+## Test the Error Alarm (اختبار إنذار الأخطاء)
 
 افرض على الإنذار الانتقال إلى الحالة `ALARM`:
 
@@ -245,9 +245,9 @@ aws cloudwatch set-alarm-state \
 >
 > إذا لم تتلقَّ البريد، فافحص ثلاثة أمور: (1) أن اشتراك SNS مؤكّد، (2) أن البريد ليس في مجلد الرسائل غير المرغوب فيها، (3) أن ARN في `--alarm-actions` يطابق ARN موضوع SNS لديك تمامًا.
 
-## إطلاق إنذار حقيقي (اختياري)
+## Trigger a Real Alarm (Optional) (إطلاق إنذار حقيقي (اختياري))
 
-### نشر معالج فاشل
+### Deploy a Failing Handler (نشر معالج فاشل)
 
 أنشئ ملفًا باسم `failing-handler.ts`:
 
@@ -273,7 +273,7 @@ aws lambda update-function-code \
   --output json
 ```
 
-### الاستدعاء المتكرر لتوليد أخطاء
+### Invoke Repeatedly to Generate Errors (الاستدعاء المتكرر لتوليد أخطاء)
 
 ```bash
 for i in {1..5}; do
@@ -300,7 +300,7 @@ done
 
 تشير القيمة `FunctionError: "Unhandled"` إلى أن الدالة أطلقت استثناءً غير معالَج. ومع ذلك تُرجع Lambda `StatusCode: 200` على مستوى الاستدعاء — فقيمة 200 تعني أن Lambda *استدعت* الدالة بنجاح، لا أن الدالة نجحت.
 
-### انتظار الإنذار
+### Wait for the Alarm (انتظار الإنذار)
 
 الإنذار مهيّأ بفترة مدتها 5 دقائق وفترتَي تقييم، لذا تحتاج إلى انتظار حتى 10 دقائق حتى ينتقل الإنذار من `INSUFFICIENT_DATA` إلى `ALARM`. يمكنك مراقبة الحالة:
 
@@ -314,7 +314,7 @@ aws cloudwatch describe-alarms \
 
 بمجرد انطلاق الإنذار، ستتلقى إشعار بريد إلكتروني.
 
-### إعادة نشر المعالج العامل
+### Redeploy the Working Handler (إعادة نشر المعالج العامل)
 
 لا تترك الدالة المعطّلة منشورة. أعد نشر معالجك العامل الأصلي:
 
@@ -332,7 +332,7 @@ aws lambda update-function-code \
 
 بعد بضع استدعاءات ناجحة (أو فترة بلا أخطاء)، ينتقل الإنذار عائدًا إلى `OK` وتتلقى إشعارًا آخر.
 
-## سرد كل الإنذارات
+## List All Alarms (سرد كل الإنذارات)
 
 ```bash
 aws cloudwatch describe-alarms \
@@ -368,7 +368,7 @@ aws cloudwatch describe-alarms \
 }
 ```
 
-## هدف إضافي: إنذار 5XX في API Gateway
+## Stretch Goal: API Gateway 5XX Alarm (هدف إضافي: إنذار 5XX في API Gateway)
 
 اعثر على معرّف API الخاص بـ API Gateway:
 
@@ -400,7 +400,7 @@ aws cloudwatch put-metric-alarm \
 
 يستخدم هذا الإنذار فترة تقييم واحدة وحدًّا صفريًا — أي خطأ 5XX يطلقه فورًا.
 
-## هدف إضافي: إضافة إجراءات OK إلى إنذار المدة
+## Stretch Goal: Add OK Actions to Duration Alarm (هدف إضافي: إضافة إجراءات OK إلى إنذار المدة)
 
 أعد تشغيل `put-metric-alarm` بالمعاملات نفسها مع `--ok-actions`:
 
@@ -424,7 +424,7 @@ aws cloudwatch put-metric-alarm \
 
 يحدّث `put-metric-alarm` إنذارًا موجودًا إذا كان هناك إنذار بالاسم نفسه — فلست بحاجة إلى حذفه أولًا.
 
-## هدف إضافي: سجل الإنذار
+## Stretch Goal: Alarm History (هدف إضافي: سجل الإنذار)
 
 ```bash
 aws cloudwatch describe-alarm-history \
@@ -458,7 +458,7 @@ aws cloudwatch describe-alarm-history \
 
 يعرض هذا الجدول الزمني الكامل لانتقالات الحالة — وهو مفيد لفهم مدى تكرار انطلاق إنذارك وما إذا كان حساسًا أكثر من اللازم أو هادئًا أكثر من اللازم.
 
-## التنظيف
+## Cleanup (التنظيف)
 
 إذا انتهيت من التجربة ولا تريد إنذارات شاردة تزعجك (أو اشتراك بريد إلكتروني عالقًا نسيت أمره)، ففكّك كل شيء بالترتيب العكسي لما بنيته.
 

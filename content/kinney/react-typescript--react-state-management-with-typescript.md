@@ -6,11 +6,11 @@ source: "https://stevekinney.com/courses/react-typescript/react-state-management
 
 خُطّافات إدارة الحالة في React بسيطةً إلى حدّ الجمال في JavaScript، لكنّ TypeScript يحوّلها إلى أدواتٍ دقيقّة تلتقط الأخطاء قبل وقوعها. فبدلًا من أن تقطب أصابعك وتمنّي أن تعمل تحديثات حالتك كما ينبغي، يمكنك نمذجة حالتك بأنواع اتحادية مُميَّزة، واستخدام حرّاس أنواع (type guards) صحيحة، وبناء مخفّضات (reducers) تجعل الحالات المستحيلة مستحيلةَ التمثيل حرفيًا. فلنستكشف كيف تُوظّف هذه الخُطّافات بكامل قوّة نظام أنواع TypeScript.
 
-## `useState`: الاستنتاج والأنماط والمزالق
+## `useState`: inference and pitfalls (`useState`: الاستنتاج والأنماط والمزالق)
 
 يتبع استنتاج TypeScript مع `useState` أنماطًا يمكن التنبّؤ بها، لكنّ هناك حالات حدّية قد تفاجئك. وفهم هذه الأنماط يساعدك على كتابة شيفرة إدارة حالة أكثر موثوقية وتجنّب المفاجآت وقت التشغيل.
 
-### كيف يعمل استنتاج `useState`
+### How `useState` infers (كيف يعمل استنتاج `useState`)
 
 يستنتج TypeScript نوع الحالة من القيمة الابتدائية التي تمرّرها إلى `useState`. وهذا يعمل بإتقان في الحالات المباشرة:
 
@@ -31,7 +31,7 @@ const [theme, setTheme] = useState('light'); // inferred as string, not 'light'
 
 هذا هو ما تريده عادةً، لكنّك أحيانًا تحتاج إلى دقّة أكبر.
 
-### العمل مع الأنواع الاتحادية
+### Working with unions (العمل مع الأنواع الاتحادية)
 
 حين تريد تقييد الحالة بقيم معيّنة، عليك أن توجّه استنتاج TypeScript. وأشيع نهج هو التحديد الصريح للنوع:
 
@@ -66,7 +66,7 @@ type LoadingStatus = 'idle' | 'loading' | 'success' | 'error';
 const [status, setStatus] = useState<LoadingStatus>('idle');
 ```
 
-### فخّ المصفوفة الفارغة والكائن
+### The empty array and object trap (فخّ المصفوفة الفارغة والكائن)
 
 هنا يقع كثير من المطوّرين في الفخّ: تهيئة الحالة بمصفوفة أو كائن فارغ.
 
@@ -118,7 +118,7 @@ const [filters, setFilters] = useState<FilterState>({
 const [filters, setFilters] = useState<Partial<FilterState>>({});
 ```
 
-### نمط الحالة الابتدائية null/undefined
+### null initial state (نمط الحالة الابتدائية null/undefined)
 
 سيناريو شائع آخر هو البدء بـ `null` أو `undefined` حين لا تكون البيانات قد حُمِّلت بعد:
 
@@ -154,11 +154,11 @@ useEffect(() => {
 }, []);
 ```
 
-## `useReducer`: حالة متقدّمة بأمان في الأنواع
+## `useReducer`: type-safe state (`useReducer`: حالة متقدّمة بأمان في الأنواع)
 
 يتألّق `useReducer` حين يصبح منطق حالتك معقّدًا. ومع التحديد الصحيح للأنواع، تحصل على ضمانات وقت التصريف بشأن أفعالك وانتقالات حالتك.
 
-### التحديد الأساسي بأنواع `useReducer`
+### Basic `useReducer` typing (التحديد الأساسي بأنواع `useReducer`)
 
 أبسط حالة لـ `useReducer` مع TypeScript:
 
@@ -213,7 +213,7 @@ function Counter() {
 
 النوع `never` في الحالة الافتراضية حيلةٌ أنيقة — إن أضفت نوع إجراء جديد ونسيتَ معالجته، لصاحبت TypeScript في وجهك.
 
-### الأنواع الاتحادية المُميَّزة للحالة المعقّدة
+### Discriminated unions for state (الأنواع الاتحادية المُميَّزة للحالة المعقّدة)
 
 بدلًا من نمذجة حالات التحميل بأعلام منطقية منفصلة (وهو ما قد يؤدي إلى تركيبات مستحيلة)، استخدم أنواعًا اتحادية مُميَّزة تجعل الحالات غير الصالحة غير قابلة للتمثيل:
 
@@ -256,11 +256,11 @@ function useAsyncData<T>(fetchFn: () => Promise<T>) {
 
 يفرض هذا النهج عليك معالجة كل حالة صراحةً ويمنع أخطاءً مثل إظهار مؤشّرات التحميل مع عرض رسائل الخطأ في الوقت نفسه.
 
-## أنماط متقدّمة في تحديد أنواع الإجراءات
+## Advanced action typing (أنماط متقدّمة في تحديد أنواع الإجراءات)
 
 عند بناء تطبيقات معقّدة، تصبح أنواع أفعالك حيويةً للصيانة. وهذه أنماط مجرَّبة في الميدان لتوسيع منطق مخفّض الحالة.
 
-### الحل القائم على النوع الاتحادي
+### The union-based approach (الحل القائم على النوع الاتحادي)
 
 بدلًا من ثوابت نصّية، عرّف أفعالك كنوع اتحادي مُميَّز. هذا يمنحك أمانًا وقت التصريف لكلٍّ من دوال إنشاء الإجراءات ومنطق المخفّض:
 
@@ -292,7 +292,7 @@ function counterReducer(state: number, action: CounterAction): number {
 }
 ```
 
-### دوال إنشاء الإجراءات بأنواع آمنة
+### Typed action creators (دوال إنشاء الإجراءات بأنواع آمنة)
 
 أنشئ دوال إنشاء إجراءات آمنةً من حيث الأنواع تمنع الأفعال المشوّهة:
 
@@ -320,7 +320,7 @@ function Counter() {
 }
 ```
 
-### إجراءات عامة للأنماط الشائعة
+### Generic actions (إجراءات عامة للأنماط الشائعة)
 
 للأفعال التي تتبع أنماطًا متشابهة، يمكنك إنشاء أنواع إجراءات عامة:
 
@@ -344,7 +344,7 @@ type UserAction = AsyncAction<'FETCH_USER', User> | AsyncAction<'DELETE_USER'>;
 // | { type: 'DELETE_USER_REJECTED'; error: string }
 ```
 
-## مثال واقعي: حالة نموذج معقّدة
+## A real example: complex form state (مثال واقعي: حالة نموذج معقّدة)
 
 إليك مثالًا عمليًا يستعرض أنماط تحديد متقدّمة للأنواع في إدارة النماذج:
 
@@ -361,7 +361,7 @@ interface FormState {
 }
 ```
 
-## نموذج مدفوع بالمخفّض مع أنواع Action وDispatch المشتقّة
+## Reducer-driven form with derived Action/Dispatch types (نموذج مدفوع بالمخفّض مع أنواع Action وDispatch المشتقّة)
 
 اشتقّ `Action` و`Dispatch` مباشرةً من دوال إنشاء الإجراءات حتى تبقى العناصر كلّها متزامنة، وتُثبت الشمول بالاستعانة بـ `never`.
 
@@ -523,7 +523,7 @@ return { state, updateField, validateAndSubmit, dispatch };
 }
 ```
 
-## التحديثات الوظيفية وأمان الأنواع
+## Functional updates and type safety (التحديثات الوظيفية وأمان الأنواع)
 
 يتألّق استنتاج TypeScript مع التحديثات الوظيفية للحالة. فمعامل الاستدعاء يأخذ نوعه الصحيح تلقائيًا:
 
@@ -556,7 +556,7 @@ setForm((prev) => ({
 >
 > احذر أن تعدّل الحالة مباشرة، حتى مع التحديثات الوظيفية. أعِد دائمًا كائنًا أو مصفوفة جديدة.
 
-## خُطّافات مخصّصة مع إدارة الحالة
+## Custom hooks for state (خُطّافات مخصّصة مع إدارة الحالة)
 
 الخُطّافات المخصّصة التي تستخدم `useState` في داخلها تستفيد من التحديد العام للأنواع لتصبح قابلة لإعادة الاستخدام:
 
@@ -592,7 +592,7 @@ const [settings, setSettings] = useLocalStorage('userSettings', {
 });
 ```
 
-## اعتبارات الأداء
+## Performance considerations (اعتبارات الأداء)
 
 لا يقتصر التحديد الصحيح للأنواع على منع الأخطاء — بل يمكنه أن يوجّه تحسينات الأداء أيضًا. فحين تنمذج حالتك بدقّة، تتمكّن من استخدام خُطّافات تحسين React بفاعلية أكبر:
 
@@ -627,9 +627,9 @@ function useOptimizedState() {
 }
 ```
 
-## الأخطاء الشائعة وأفضل الممارسات
+## Mistakes and best practices (الأخطاء الشائعة وأفضل الممارسات)
 
-### تحديد الأنواع العامة أكثر من اللازم
+### Over-typing generics (تحديد الأنواع العامة أكثر من اللازم)
 
 ```typescript
 // ❌ Unnecessary - TypeScript can infer this
@@ -642,7 +642,7 @@ const [name, setName] = useState('');
 const [user, setUser] = useState<User | null>(null);
 ```
 
-### عدم استنفاد الأنواع الاتحادية المُميَّزة
+### Non-exhaustive unions (عدم استنفاد الأنواع الاتحادية المُميَّزة)
 
 ```typescript
 type Status = 'loading' | 'success' | 'error' | 'idle';
@@ -664,7 +664,7 @@ function handleStatus(status: Status) {
 }
 ```
 
-### النسيان للإغلاقات القديمة
+### Forgetting stale closures (النسيان للإغلاقات القديمة)
 
 ```typescript
 function Timer() {
@@ -681,7 +681,7 @@ function Timer() {
 }
 ```
 
-## ملخّص أفضل الممارسات
+## Best practices summary (ملخّص أفضل الممارسات)
 
 1. **دع الاستنتاج يعمل مع الأنواع الأولية**: `useState(0)` و`useState('')` و`useState(false)`
 2. **كن صريحًا مع الأنواع الاتحادية**: `useState<Status>('idle')`

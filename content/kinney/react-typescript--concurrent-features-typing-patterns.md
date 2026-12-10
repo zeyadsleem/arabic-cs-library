@@ -8,11 +8,11 @@ source: "https://stevekinney.com/courses/react-typescript/concurrent-features-ty
 
 فكّر في الخصائص التزامنية على أنها تمنح React قدرةً على تعدّد المهام. تمامًا كما قد تتوقّف عن كتابة بريد إلكتروني لتجيب عن اتصال عاجل، يستطيع React أن يوقف تصيير قائمة كبيرة ليعالج نقرة زرٍّ من المستخدم. ويحرص TypeScript على صحّة استخدامك لهذه الخصائص القوية.
 
-## فهم التصيير التزامني
+## Understanding concurrent rendering (فهم التصيير التزامني)
 
 قبل الغوص في الشيفرة، لنفهم ماذا يعني التصيير التزامني فعلًا، ولماذا يهمّ مطوّري TypeScript.
 
-### النموذج الذهني التزامني
+### The concurrent mental model (النموذج الذهني التزامني)
 
 ```typescript
 // Traditional rendering: All or nothing
@@ -54,11 +54,11 @@ function ConcurrentComponent({ items }: { items: Item[] }) {
 }
 ```
 
-## `useTransition`: انتقالات آمنة الأنواع
+## `useTransition` with types (`useTransition`: انتقالات آمنة الأنواع)
 
 يتيح لك الخُطّاف (hook) `useTransition` وسمَ تحديثاتك بأنها غير عاجلة. ويساعدك TypeScript على ضمان صحّة استخدامك له.
 
-### أنماط الانتقال الأساسية
+### Basic transition patterns (أنماط الانتقال الأساسية)
 
 ```typescript
 import { useTransition, useState, TransitionStartFunction } from 'react';
@@ -119,7 +119,7 @@ function DataExplorer() {
 }
 ```
 
-### أنماط انتقال متقدّمة
+### Advanced patterns (أنماط انتقال متقدّمة)
 
 ```typescript
 // Transition with error handling
@@ -180,7 +180,7 @@ function SearchableList() {
 }
 ```
 
-### انتقالات منسّقة
+### Coordinated transitions (انتقالات منسّقة)
 
 ```typescript
 // Multiple transitions with priority
@@ -257,11 +257,11 @@ function Dashboard({ userId }: { userId: string }) {
 }
 ```
 
-## `useDeferredValue`: التحديثات المؤجَّلة مع الأنواع
+## `useDeferredValue` with types (`useDeferredValue`: التحديثات المؤجَّلة مع الأنواع)
 
 يتيح لك `useDeferredValue` تأجيل تحديث جزءٍ من الواجهة. ويضمن TypeScript أنّ القيمة المؤجَّلة تطابق النوع الأصلي.
 
-### القيم المؤجَّلة الأساسية
+### Basic deferred values (القيم المؤجَّلة الأساسية)
 
 ```typescript
 import { useDeferredValue, useState, memo } from 'react';
@@ -295,7 +295,7 @@ function SearchableTable({ data }: SearchProps) {
 }
 ```
 
-### أنماط تأجيل متقدّمة
+### Advanced deferral patterns (أنماط تأجيل متقدّمة)
 
 ```typescript
 // Deferred value with custom comparison
@@ -341,7 +341,7 @@ function ComplexFilter() {
 }
 ```
 
-### جمع القيم المؤجَّلة مع `Suspense`
+### Combining with `Suspense` (جمع القيم المؤجَّلة مع `Suspense`)
 
 ```typescript
 // Type-safe deferred suspense pattern
@@ -376,11 +376,11 @@ function AsyncDataView({ query }: { query: string }) {
 }
 ```
 
-## أنماط التصيير التزامني
+## Concurrent rendering patterns (أنماط التصيير التزامني)
 
 لنستكشف أنماطًا تستفيد من التصيير التزامني لتجربة مستخدمٍ أفضل.
 
-### نمط تقطيع الوقت
+### Time slicing (نمط تقطيع الوقت)
 
 ```typescript
 // Break large renders into chunks
@@ -426,7 +426,7 @@ function TimeSlicedList<T extends { id: string }>({
 }
 ```
 
-### الفرز القابل للمقاطعة
+### Interruptible sorting (الفرز القابل للمقاطعة)
 
 ```typescript
 // Type-safe interruptible sorting
@@ -497,7 +497,7 @@ function useInterruptibleSort<T>(
 }
 ```
 
-### التحسين التدريجي مع الخصائص التزامنية
+### Progressive enhancement (التحسين التدريجي مع الخصائص التزامنية)
 
 ```typescript
 // Gradually enhance UI based on interaction
@@ -537,11 +537,11 @@ function ProgressiveList<T extends { id: string }>({
 }
 ```
 
-## قوائم `Suspense` وحدود `Suspense` التزامنيّة
+## `SuspenseList` and boundaries (قوائم `Suspense` وحدود `Suspense` التزامنيّة)
 
 أنماط TypeScript لتنسيق حدود `Suspense` المتعددة.
 
-### أنماط `SuspenseList`
+### `SuspenseList` patterns (أنماط `SuspenseList`)
 
 ```typescript
 import { SuspenseList, Suspense } from 'react';
@@ -591,7 +591,7 @@ function ProfilePage({ userId }: { userId: string }) {
 }
 ```
 
-### الحدود التزامنية المتداخلة
+### Nested boundaries (الحدود التزامنية المتداخلة)
 
 ```typescript
 // Type-safe nested suspense configuration
@@ -661,11 +661,11 @@ const pageStructure: SuspenseNode = {
 };
 ```
 
-## إدارة الأنشطة والأولويات
+## Activities and priorities (إدارة الأنشطة والأولويات)
 
 إدارة أولويات الواجهة بواسطة TypeScript لتصييرٍ تزامنيّ مثالي.
 
-### مدير الأنشطة
+### An activity manager (مدير الأنشطة)
 
 ```typescript
 // Track and prioritize UI activities
@@ -754,11 +754,11 @@ function getPriorityForType(type: Activity['type']): number {
 }
 ```
 
-## رصد الأداء للخصائص التزامنية
+## Performance monitoring (رصد الأداء للخصائص التزامنية)
 
 تتبّع أثر الخصائص التزامنية بواسطة TypeScript.
 
-### المقاييس التزامنية
+### The metrics (المقاييس التزامنية)
 
 ```typescript
 interface ConcurrentMetrics {
@@ -852,9 +852,9 @@ function useConcurrentMetrics() {
 }
 ```
 
-## أفضل الممارسات والأنماط
+## Best practices (أفضل الممارسات والأنماط)
 
-### ما تفعله وما تتجنّبه
+### What to do and avoid (ما تفعله وما تتجنّبه)
 
 ```typescript
 // ✅ DO: Use transitions for non-urgent updates
@@ -926,7 +926,7 @@ function CombinedPattern({ data }: { data: Item[] }) {
 }
 ```
 
-### اختبار الخصائص التزامنية
+### Testing concurrent features (اختبار الخصائص التزامنية)
 
 ```typescript
 // Test utilities for concurrent features
@@ -967,7 +967,7 @@ describe('Concurrent Features', () => {
 });
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 تمنحك الخصائص التزامنية في React 19 مع TypeScript تحكّمًا دقيقًا في أولويات التصيير وفي تجربة المستخدم. وبفهمك الانتقالات، والقيم المؤجَّلة، والأنماط التزامنية، تستطيع بناء تطبيقات تبقى متجاوبة حتى تحت ضغطٍ ثقيل.
 

@@ -5,75 +5,74 @@ source: https://craftinginterpreters.com/
 ---
 
 لمنفعة القارئ، هاهو الشيفرة التي يُنتجها [السكربت الصغير الذي بنيناه][generator]
-لأتمتة توليد أصناف شجرة التحليل الخاصّة بـ jlox.
+لأتمتة توليد **syntax tree classes (أصناف شجرة التحليل)** الخاصّة بـ jlox.
 
 [generator]: /book/crafting-interpreters/representing-code/index#البرمجة-البينية-للأشجار
 
 ## Expressions (التعبيرات)
 
 التعبيرات هي أوّل عُقد شجرة التحليل التي نراها، وهي مُقدَّمة في "[تمثيل
-الشيفرة](/book/crafting-interpreters/representing-code/index)". ويُعرّف صنف `Expr` الرئيسي (class) واجهة الزائر
-(visitor interface) المستخدَمة للتوجيه نحو أنواع التعبيرات المحدّدة، ويحتوي الأصناف
+الشيفرة](/book/crafting-interpreters/representing-code/index)". ويُعرّف **class (صنف)** `Expr` الرئيسي واجهة الـ **visitor interface (واجهة الزائر)** المستخدَمة للتوجيه نحو أنواع التعبيرات المحدّدة، ويحتوي الأصناف
 الفرعية لتلك التعبيرات الأخرى كأصناف متداخلة.
 
 ^code expr
 
 ### Assign expression (تعبير الإسناد)
 
-إسناد (assignment) المتغيّرات مُقدَّم في "[الجمل والحالة](/book/crafting-interpreters/statements-and-state/index#الإسناد)".
+**assignment (إسناد)** المتغيّرات مُقدَّم في "[الجمل والحالة](/book/crafting-interpreters/statements-and-state/index#الإسناد)".
 
 ^code expr-assign
 
 ### Binary expression (تعبير ثنائي)
 
-المعاملات الثنائية مُقدَّمة في "[تمثيل
+**binary operators (المعاملات الثنائية)** مُقدَّمة في "[تمثيل
 الشيفرة](/book/crafting-interpreters/representing-code/index)".
 
 ^code expr-binary
 
 ### Call expression (تعبير استدعاء)
 
-تعبيرات استدعاء الدوال مُقدَّمة في
+**function call expressions (تعبيرات استدعاء الدوال)** مُقدَّمة في
 "[الدوال](/book/crafting-interpreters/functions/index#استدعاءات-الدوال)".
 
 ^code expr-call
 
-### Get expression (تعبير الجلب (get))
+### Get expression (تعبير الجلب)
 
-الوصول إلى الخصائص، أو تعبيرات "get"، مُقدَّمة في
+**property access (الوصول إلى الخصائص)**، أو تعبيرات "get"، مُقدَّمة في
 "[الأصناف](/book/crafting-interpreters/classes/index#الخصائص-على-النسخ)".
 
 ^code expr-get
 
 ### Grouping expression (تعبير تجميع)
 
-استخدام الأقواس لتجميع التعبيرات مُقدَّم في "[تمثيل
+**grouping (تجميع)** التعبيرات بالأقواس مُقدَّم في "[تمثيل
 الشيفرة](/book/crafting-interpreters/representing-code/index)".
 
 ^code expr-grouping
 
 ### Literal expression (تعبير قيمة حرفية)
 
-تعبيرات القيم الحرفية مُقدَّمة في "[تمثيل
+**literal value expressions (تعبيرات القيم الحرفية)** مُقدَّمة في "[تمثيل
 الشيفرة](/book/crafting-interpreters/representing-code/index)".
 
 ^code expr-literal
 
 ### Logical expression (تعبير منطقي)
 
-معاملا `and` و`or` المنطقيان مُقدَّمان في "[التحكّم في
+**logical operators (المعاملات المنطقية)** `and` و`or` مُقدَّمة في "[التحكّم في
 المسار](/book/crafting-interpreters/control-flow/index#المشغلات-المنطقية)".
 
 ^code expr-logical
 
-### Set expression (تعبير الضبط (set))
+### Set expression (تعبير الضبط)
 
-إسناد الخصائص، أو تعبيرات "set"، مُقدَّمة في
+**property assignment (إسناد الخصائص)**، أو تعبيرات "set"، مُقدَّمة في
 "[الأصناف](/book/crafting-interpreters/classes/index#الخصائص-على-النسخ)".
 
 ^code expr-set
 
-### Super expression (تعبير الاستدعاء الفائق (super))
+### Super expression (تعبير الاستدعاء الفائق)
 
 تعبير `super` مُقدَّم في
 "[الوراثة](/book/crafting-interpreters/inheritance/index#استدعاء-دوال-الصنف-الأب)".
@@ -88,35 +87,35 @@ source: https://craftinginterpreters.com/
 
 ### Unary expression (تعبير أحادي)
 
-المعاملات الأحادية مُقدَّمة في "[تمثيل الشيفرة](/book/crafting-interpreters/representing-code/index)".
+**unary operators (المعاملات الأحادية)** مُقدَّمة في "[تمثيل الشيفرة](/book/crafting-interpreters/representing-code/index)".
 
 ^code expr-unary
 
 ### Variable expression (تعبير متغيّر)
 
-تعبيرات الوصول إلى المتغيّرات (variables) مُقدَّمة في "[البيانات
+**variable access expressions (تعبيرات الوصول إلى المتغيّرات)** مُقدَّمة في "[البيانات
 والحالة](/book/crafting-interpreters/statements-and-state/index#صياغة-المتغيرات)".
 
 ^code expr-variable
 
 ## Statements (الجمل)
 
-تشكّل الجمل تسلسلاً ثانياً من عُقد شجرة التحليل مستقلاً عن
+تشكّل **statements (الجمل)** تسلسلاً ثانياً من عُقد شجرة التحليل مستقلاً عن
 التعبيرات. وقد أضفنا أول عبارتين منها في "[البيانات
 والحالة](/book/crafting-interpreters/statements-and-state/index)".
 
 ^code stmt
 
-### Block statement (جملة الكتلة (block))
+### Block statement (جملة الكتلة)
 
-جملة الكتلة بأقواسها المعقوفة التي تُعرّف نطاقاً (scope) محلياً مُقدَّمة في
+جملة الكتلة بأقواسها المعقوفة التي تُعرّف **scope (نطاقاً)** محلياً مُقدَّمة في
 "[الجمل والحالة](/book/crafting-interpreters/statements-and-state/index#صياغة-الكتل-ودلالتها)".
 
 ^code stmt-block
 
-### Class statement (جملة الصنف (class))
+### Class statement (جملة الصنف)
 
-إعلانات الأصناف مُقدَّمة -- ومن المتوقّع تماماً -- في
+**class declarations (إعلانات الأصناف)** مُقدَّمة -- ومن المتوقّع تماماً -- في
 "[الأصناف](/book/crafting-interpreters/classes/index#إعلانات-الأصناف)".
 
 ^code stmt-class
@@ -130,7 +129,7 @@ source: https://craftinginterpreters.com/
 
 ### Function statement (جملة دالة)
 
-إعلانات الدوال مُقدَّمة -- وقد خمّنت ذلك -- في
+**function declarations (إعلانات الدوال)** مُقدَّمة -- وقد خمّنت ذلك -- في
 "[الدوال](/book/crafting-interpreters/functions/index#إعلانات-الدوال)".
 
 ^code stmt-function

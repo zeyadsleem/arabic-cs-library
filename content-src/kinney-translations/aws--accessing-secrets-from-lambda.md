@@ -16,7 +16,7 @@ flowchart LR
     Warm -- "No" --> Fetch
 ```
 
-## القراءة من Parameter Store
+## Reading from Parameter Store (القراءة من Parameter Store)
 
 ثبّت حزمة عميل SSM في مشروع Lambda لديك:
 
@@ -70,7 +70,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 
 تعمل الدالة `loadConfig` في أول استدعاء. وفي الاستدعاءات الدافئة اللاحقة يكون `apiKey` مضبوطًا بالفعل ويُتخطّى استدعاء SDK. هذا يعني أنك تجري استدعاءً واحدًا لكل بدء بارد، لا استدعاءً لكل طلب.
 
-## القراءة من Secrets Manager
+## Reading from Secrets Manager (القراءة من Secrets Manager)
 
 ثبّت حزمة عميل Secrets Manager:
 
@@ -124,11 +124,11 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 
 *ملاحظة:* يعيد Secrets Manager القيمة بعد فكّ تشفيرها تلقائيًا. فلا حاجة إلى خيار `WithDecryption`.
 
-## أذونات IAM
+## IAM Permissions (أذونات IAM)
 
 يحتاج دور تنفيذ دالة Lambda إلى إذن لقراءة المعاملات أو الأسرار المحددة التي يستخدمها. تذكّر من [أدوار تنفيذ Lambda وأذوناتها](https://stevekinney.com/courses/aws/lambda-execution-roles-and-permissions) أن دور التنفيذ يتحكم في خدمات AWS التي يمكن للدالة الوصول إليها.
 
-### من أجل Parameter Store
+### For Parameter Store (من أجل Parameter Store)
 
 ```json
 {
@@ -154,7 +154,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 >
 > ARN المعامل في سياسات IAM **لا** يتضمن شرطة مائلة بادئة قبل اسم المعامل. فالمعامل المسمّى `/my-frontend-app/production/api-key` له ARN بالشكل `arn:aws:ssm:us-east-1:123456789012:parameter/my-frontend-app/production/api-key` — لاحظ الشرطة المائلة الواحدة بين `parameter` و`my-frontend-app`. هذا ما يوقع الناس في الخطأ، لأن اسم المعامل يبدأ بـ `/` لكن مسار ARN لا يضاعفها.
 
-### من أجل Secrets Manager
+### For Secrets Manager (من أجل Secrets Manager)
 
 ```json
 {
@@ -171,7 +171,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 
 يتولّى Secrets Manager فكّ التشفير داخليًا عندما تستدعي `GetSecretValue`، فلا تحتاج إلى إذن `kms:Decrypt` منفصل — إلا إذا استخدمت مفتاح KMS مُدارًا من العميل. في تلك الحالة، أضف عبارة `kms:Decrypt` لذلك المفتاح.
 
-### إرفاق السياسة
+### Attaching the Policy (إرفاق السياسة)
 
 أرفق هذه الأذونات بدور تنفيذ Lambda باستخدام سياسة مضمّنة:
 
@@ -185,7 +185,7 @@ aws iam put-role-policy \
 
 أو أنشئ سياسة مُدارة وأرفقها — وهو النهج الذي تعلمته في [كتابة أول سياسة IAM لك](https://stevekinney.com/courses/aws/writing-your-first-iam-policy). في الحالتين ينطبق مبدأ الامتياز الأدنى: امنح الوصول إلى المعاملات المحددة التي تحتاجها دالتك، لا إلى كل المعاملات في حسابك.
 
-## استراتيجيات التخزين المؤقت
+## Caching Strategies (استراتيجيات التخزين المؤقت)
 
 نمط الجلب في وقت التهيئة الموضّح أعلاه يعمل جيدًا للأسرار التي لا تتغير أثناء تشغيل الدالة. لكن إذا استخدمت التدوير التلقائي في Secrets Manager، فقد يتغيّر السر بينما بيئة تنفيذ Lambda لديك لا تزال دافئة. عندها تصبح القيمة المخزّنة مؤقتًا قديمة.
 
@@ -229,7 +229,7 @@ const getParameter = async (name: string): Promise<string> => {
 
 مدة صلاحية 5 دقائق تعني أن دالتك تعيد جلب السر مرة واحدة كل 5 دقائق لكل بيئة تنفيذ على الأكثر. وقد وجدت أن هذا توازن جيد لمعظم التطبيقات بين حداثة القيمة وتكلفة استدعاءات الواجهة البرمجية.
 
-## إضافة Lambda لمعاملات وأسرار AWS
+## The AWS Parameters and Secrets Lambda Extension (إضافة Lambda لمعاملات وأسرار AWS)
 
 توفّر AWS إضافة Lambda تتولّى التخزين المؤقت نيابةً عنك. فبدلًا من إجراء استدعاءات SDK من كودك، تضيف طبقة Lambda تشغّل ذاكرة مؤقتة محلية عبر HTTP. وتستعيد دالتك المعاملات باستدعاء `localhost:2773` بدلًا من واجهة SSM أو Secrets Manager البرمجية.
 
@@ -295,7 +295,7 @@ const getSecretFromExtension = async (secretId: string): Promise<string> => {
 >
 > يقايض نهج الإضافة تبعيات SDK باستدعاءات HTTP. وهو مفيد عندما تريد تخزينًا مؤقتًا دون كتابة منطق التخزين المؤقت، أو عندما تريد إبقاء حزمة النشر صغيرة بعدم تضمين حزم SDK الخاصة بـ SSM أو Secrets Manager. أما حالات الاستخدام البسيطة التي فيها أسرار قليلة، فنهج SDK المباشر مناسب تمامًا.
 
-## جمع كل ذلك معًا
+## Putting It All Together (جمع كل ذلك معًا)
 
 إليك دالة Lambda كاملة تقرأ اسم جدول DynamoDB من متغيّر بيئة (غير حساس، ولا يتغيّر)، ومفتاح واجهة برمجية من Parameter Store (حساس، ونادرًا ما يتغيّر)، وتستخدم الاثنين:
 

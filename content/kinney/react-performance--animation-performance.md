@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/animation-performance
 
 التحدّي ليس مجرّد تحريك الأشياء، بل تحريكها بسلاسة مع الحفاظ على نموذج React التصريحي. فكل رسم متحرك سلسلة من تغييرات الحالة المتسارعة التي قد تحرّض عمليات إعادة تصيير مكلفة، وإعادات حساب للتخطيط، وتحديثات للأنماط. أتقن أداء الرسوم المتحركة، وستنشئ واجهات تبدو سلسة ومتجاوبة حتى على الأجهزة المتواضعة.
 
-## فهم خط تصيير المتصفح
+## The browser rendering pipeline (فهم خط تصيير المتصفح)
 
 قبل تحسين الرسوم المتحركة، افهم ما يحدث عندما يصيّر المتصفح إطارًا واحدًا:
 
@@ -66,9 +66,9 @@ const animationCosts = {
 
 القاعدة الذهبية: حرّك الخصائص التي تحرّض التركيب (compositing) وحده. فتغييرات transform وopacity تحدث على وحدة معالجة الرسوميات (GPU) وتتجاوز معظم خط التصيير.
 
-## رسوم متحركة قائمة على transform في CSS
+## CSS transform animations (رسوم متحركة قائمة على transform في CSS)
 
-### انتقالات مسرَّعة بالعتاد
+### Hardware-accelerated transitions (انتقالات مسرَّعة بالعتاد)
 
 ```typescript
 // Performant modal animation using transforms
@@ -156,7 +156,7 @@ const modalStyles = `
 `;
 ```
 
-### تحريك القوائم باستخدام transform
+### Animating lists with transform (تحريك القوائم باستخدام transform)
 
 ```typescript
 // Performant list animations avoiding layout thrashing
@@ -270,9 +270,9 @@ const listAnimationStyles = `
 `;
 ```
 
-## React Spring للرسوم المتحركة المعقّدة
+## React Spring (React Spring للرسوم المتحركة المعقّدة)
 
-### رسوم متحركة قائمة على الفيزياء
+### Physics-based animation (رسوم متحركة قائمة على الفيزياء)
 
 ```typescript
 // High-performance spring animations with react-spring
@@ -407,9 +407,9 @@ function DraggableCard({ onDismiss }: { onDismiss: () => void }) {
 }
 ```
 
-## مراقبة معدّل الإطارات وتحسينه
+## Frame rate monitoring and tuning (مراقبة معدّل الإطارات وتحسينه)
 
-### مراقبة أداء الرسوم المتحركة
+### Monitoring animation performance (مراقبة أداء الرسوم المتحركة)
 
 ```typescript
 // Animation performance monitor
@@ -579,7 +579,7 @@ function MonitoredAnimation({ children }: { children: React.ReactNode }) {
 }
 ```
 
-### إدارة ميزانية الإطار
+### Managing the frame budget (إدارة ميزانية الإطار)
 
 ```typescript
 // Frame budget manager for complex animations
@@ -702,9 +702,9 @@ function ComplexAnimationComponent() {
 }
 ```
 
-## أنماط مضادّة شائعة في الرسوم المتحركة
+## Common anti-patterns (أنماط مضادّة شائعة في الرسوم المتحركة)
 
-### تجنّب إرباك التخطيط
+### Avoiding layout thrashing (تجنّب إرباك التخطيط)
 
 ```typescript
 // ❌ Bad: Animating layout properties
@@ -819,7 +819,7 @@ function GoodAccordion({ isExpanded }: { isExpanded: boolean }) {
 }
 ```
 
-### منع حجب الرسوم المتحركة
+### Preventing animation jank (منع حجب الرسوم المتحركة)
 
 ```typescript
 // ❌ Bad: Synchronous state updates during animation
@@ -930,7 +930,7 @@ function CSSAnimatedCounter({ target }: { target: number }) {
 }
 ```
 
-## تقنيات متقدّمة {#advanced-techniques}
+## Advanced techniques (تقنيات متقدّمة {#advanced-techniques})
 
 لمزيد من أنماط الرسوم المتحركة المتطوّرة، بما في ذلك تحسين Intersection Observer، والدمج مع Web Animations API، واستراتيجيات اختبار الأداء الشاملة، راجع [تقنيات متقدّمة في أداء الرسوم المتحركة](https://stevekinney.com/courses/react-performance/animation-performance-advanced).
 

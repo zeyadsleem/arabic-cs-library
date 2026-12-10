@@ -201,5 +201,11 @@
    "narration": "الخلاصة: حين تتعدد التمثيلات نحتاج وسمًا يقول أيها بين أيدينا، وجدولًا يوجّه إلى التنفيذ، وتصميمًا يسمح بإضافة تمثيل جديد دون لمس القديم. الواجهة تبقى ثابتة، والتمثيلات تتكاثر تحتها، وهذا هو التجريد في أقوى صوره.",
    "reveal_at": "auto"
   }
- ]
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c2-building-abstractions-with-data/2-4.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ },
+ "version": 2
 }

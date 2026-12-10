@@ -6,11 +6,11 @@ source: "https://stevekinney.com/courses/react-typescript/typescript-react-testi
 
 اختبار مكوّنات React مع TypeScript يضيف طبقة إضافية من الثقة إلى مجموعة اختباراتك. لا تتحقق من السلوك فحسب، بل تضمن أيضًا سلامة الأنواع طوال الاختبارات. يغطي هذا الدليل الأنماط الأساسية لاختبار مكوّنات React مع TypeScript، من اختبارات المكوّنات الأساسية إلى سيناريوهات المحاكاة (mocking) المعقدة.
 
-## إعداد TypeScript لاختبار React
+## TypeScript setup (إعداد TypeScript لاختبار React)
 
 أولاً، لنضع الأساس لاختبار React آمن الأنواع.
 
-### تعريفات الأنواع والتهيئة
+### Type definitions and config (تعريفات الأنواع والتهيئة)
 
 ```typescript
 // test-utils.tsx
@@ -61,7 +61,7 @@ export function getByTestId<T extends HTMLElement = HTMLElement>(
 }
 ```
 
-### تهيئة Jest مع TypeScript
+### Jest with TypeScript (تهيئة Jest مع TypeScript للاختبارات)
 
 ```typescript
 // jest.config.ts
@@ -91,9 +91,9 @@ const config: Config.InitialOptions = {
 export default config;
 ```
 
-## أنماط اختبار المكوّنات
+## Component test patterns (أنماط اختبار المكوّنات)
 
-### اختبار مكوّن أساسي
+### A basic component test (اختبار مكوّن أساسي)
 
 ```typescript
 import { render, screen, fireEvent } from '../test-utils';
@@ -130,7 +130,7 @@ describe('Button Component', () => {
 });
 ```
 
-### اختبار الخصائص (Props) والأنواع
+### Testing props and types (اختبار الخصائص (Props) والأنواع)
 
 ```typescript
 // Type-safe prop testing
@@ -190,9 +190,9 @@ describe('Card Component', () => {
 });
 ```
 
-## اختبار الخُطّافات (Hooks)
+## Testing hooks (اختبار الخُطّافات (Hooks))
 
-### اختبار الخُطّافات المخصّصة
+### Testing custom hooks (اختبار الخُطّافات المخصّصة)
 
 ```typescript
 import { renderHook, act, waitFor } from '@testing-library/react';
@@ -270,7 +270,7 @@ describe('useFetch Hook', () => {
 });
 ```
 
-### اختبار تغيّرات حالة الخُطّاف
+### Testing state changes (اختبار تغيّرات حالة الخُطّاف)
 
 ```typescript
 interface UseFormReturn<T> {
@@ -346,9 +346,9 @@ describe('useForm Hook', () => {
 });
 ```
 
-## أنماط المحاكاة (Mocking)
+## Mocking patterns (أنماط المحاكاة (Mocking))
 
-### المحاكاة (Mock) آمنة الأنواع للوحدات (Modules)
+### Type-safe module mocks (المحاكاة (Mock) آمنة الأنواع للوحدات (Modules))
 
 ```typescript
 // __mocks__/api.ts
@@ -391,7 +391,7 @@ describe('UserProfile Component', () => {
 });
 ```
 
-### المحاكاة (Mock) مكوّنات React
+### Mocking React components (المحاكاة (Mock) مكوّنات React)
 
 ```typescript
 // Type-safe component mocks
@@ -424,7 +424,7 @@ describe('Parent Component', () => {
 });
 ```
 
-### المحاكاة (Mock) الخُطّافات (Hooks)
+### Mocking hooks (المحاكاة (Mock) الخُطّافات (Hooks))
 
 ```typescript
 // Mock a custom hook
@@ -464,9 +464,9 @@ describe('ProtectedComponent', () => {
 });
 ```
 
-## اختبار الأحداث (Events)
+## Testing events (اختبار الأحداث (Events))
 
-### محاكاة الأحداث آمنة الأنواع
+### Type-safe event simulation (محاكاة الأحداث آمنة الأنواع)
 
 ```typescript
 import { fireEvent, userEvent } from '@testing-library/react';
@@ -543,9 +543,9 @@ describe('LoginForm', () => {
 });
 ```
 
-## اختبار غير المتزامن (Async)
+## Testing async code (اختبار غير المتزامن (Async))
 
-### اختبار مكوّنات غير متزامنة
+### Testing async components (اختبار مكوّنات غير متزامنة)
 
 ```typescript
 interface AsyncListProps<T> {
@@ -630,9 +630,9 @@ describe('AsyncList', () => {
 });
 ```
 
-## مطابقات مخصّصة (Custom Matchers)
+## Custom matchers (مطابقات مخصّصة (Custom Matchers))
 
-### مطابقات مخصّصة آمنة الأنواع
+### Type-safe custom matchers (مطابقات مخصّصة آمنة الأنواع)
 
 ```typescript
 // custom-matchers.ts
@@ -711,9 +711,9 @@ describe('Custom Matchers', () => {
 });
 ```
 
-## أنماط المصنع (Factory Patterns)
+## Factory patterns (أنماط المصنع (Factory Patterns))
 
-### مصانع اختبار المكوّنات
+### Component test factories (مصانع اختبار المكوّنات)
 
 ```typescript
 // test-factories.ts
@@ -771,7 +771,7 @@ describe('UserProfile with Factory', () => {
 });
 ```
 
-### بناة بيانات الاختبار (Test Data Builders)
+### Test data builders (بناة بيانات الاختبار (Test Data Builders))
 
 ```typescript
 // test-builders.ts
@@ -840,9 +840,9 @@ describe('User Components', () => {
 });
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best practices (أفضل الممارسات {#best-practices})
 
-### ما يُنصح به ✅
+### What to do (ما يُنصح به ✅)
 
 ```typescript
 // ✅ Use type-safe test utilities
@@ -861,7 +861,7 @@ await user.click(submitButton);
 await waitFor(() => expect(mockApi).toHaveBeenCalled());
 ```
 
-### ما يُتجنّب ❌
+### What to avoid (ما يُتجنّب ❌)
 
 ```typescript
 // ❌ Don't use any in tests
@@ -881,6 +881,6 @@ container.querySelector('.btn-primary');
 expect(invalidCall()).toBe(true);
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 الاختبار آمن الأنواع في React يضمن أن اختباراتك قوية بقدر شفرة تطبيقك. من خلال الاستفادة من نظام أنواع TypeScript في اختباراتك، تكتشف الأخطاء مبكرًا، وتُحسّن قابلية صيانة الاختبارات، وتُنشئ مجموعات اختبار أكثر موثوقية. تذكّر: الاختبارات الجيدة تركز على سلوك المستخدم، لا على تفاصيل التنفيذ، وTypeScript يساعد على ضمان أنك تختبر الأشياء الصحيحة بالطرق الصحيحة.

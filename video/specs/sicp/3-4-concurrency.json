@@ -217,5 +217,10 @@
    "narration": "بهذا نكون قد رأينا الحالة، والبيئة، والبنى المتغيّرة، والتزامن. في القسم التالي ننظر إلى هذه كلها كنموذج واحد: كائنات تستقبل رسائل، وحالة محمية داخلها. وسنرى أن البرمجة الكائنية ليست بديلًا عن هذه الأفكار، بل تنظيمًا لها.",
    "reveal_at": "auto"
   }
- ]
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c3-modularity-objects-and-state/3-4.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
 }

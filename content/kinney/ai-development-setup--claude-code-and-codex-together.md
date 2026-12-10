@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/claude-code-and-co
 
 النسخة المختصرة: كل مسار تقريبًا يستدعي الوضع بلا واجهة للوكيل الآخر—`claude -p "…"` أو `codex exec`، وكل منهما يشغّل جلسة واحدة غير تفاعلية ثم يخرج. وحتى الإضافات تغلّف ذلك النداء. والاستثناء الحقيقي الوحيد هو `claude mcp serve`، المشروح أدناه. والعمل الحقيقي هو احتواء مخرجات الوكيل الآخر، وصندوق رماله (sandbox)، وفاتورته.
 
-## نداء Codex من Claude Code {#calling-codex-from-claude-code}
+## Calling Codex from Claude Code (نداء Codex من Claude Code) {#calling-codex-from-claude-code}
 
 هناك مساران.
 
@@ -36,13 +36,13 @@ cat "$verdict_file"
 - **تحكّم في التهيئة**: يعطّل `--ephemeral` استمرارية الجلسة فقط. أضِف `--ignore-user-config` حين يجب أن تستبعد المراجعة تهيئة المستخدم وخوادم MCP الخاصة بها أيضًا، كما يصف [مرجع الوضع غير التفاعلي](https://learn.chatgpt.com/docs/non-interactive-mode#permissions-and-safety). راجع أي تهيئة مشروع متبقية والأدوات الممكّنة بشكل منفصل؛ فصندوق رمل الصدفة لا يقيّد خدمة MCP خارجية.
 - **احتوِه**: استدعِه من [وكيل فرعي](https://stevekinney.com/courses/ai-development-setup/subagents) (وكيل مساعد بسياقه الجديد الخاص) أو من [مهارة](https://stevekinney.com/courses/ai-development-setup/skills) تعمل بـ `context: fork`، فيبقى ناتج Codex خارج سياقك الرئيسي. والمهارة العادية تُحمَّل في محادثتك الحالية، فلا تفعل ذلك.
 
-## نداء Claude Code من Codex
+## Calling Claude Code from Codex (نداء Claude Code من Codex)
 
 - **لرأي ثانٍ**: شغّل `claude -p "…" --permission-mode plan --output-format json --max-turns 5 --max-budget-usd 1`. وضع الخطة يمنعه من التحرير. والحدود تمنعه من التشعّب: يحسب `--max-turns` دورات الوكيل (كل طلب نموذج ونداءات الأدوات التي يجريها)، ويحدّ `--max-budget-usd` الإنفاق. أضِف `--json-schema` للحصول على إجابة متحقَّق منها، وتعود في `.structured_output`.
 - **لأدوات Claude Code، لا لحكمه**: `codex mcp add claude-code -- claude mcp serve`، وهذا يشغّل Claude Code كخادم MCP (برنامج يضيف أدوات إلى إطار). فيحصل Codex على أدوات Claude Code، بما فيها Bash و Edit و Write، لكن لا على حكمه. وهذه قوة كبيرة تُعرّضها، فحدّد نطاقها عن قصد.
 - **كإضافة**: لا توجد إضافة رسمية وجدتها. وإضافة المجتمع [`cc-plugin-codex`](https://github.com/sendbird/cc-plugin-codex) من Sendbird تحاكي إضافة OpenAI (`$cc:review`, `$cc:rescue`) وتبدأ `claude -p` جديدًا لكل نداء.
 
-## أمور ستُزعجك {#things-that-will-bite-you}
+## Things that will bite you (أمور ستُزعجك) {#things-that-will-bite-you}
 
 - **صناديق الرمل لا تتعشّش**: صندوق الرمل عزل على مستوى نظام التشغيل لما تستطيع أوامر صدفة الوكيل الوصول إليه. على macOS، لا يستطيع Codex بدء صندوق رماله الخاص داخل صندوق Claude Code (`sandbox_apply: Operation not permitted`). أخرِج نداء Codex بـ `sandbox.excludedCommands` ودع Codex يصنع صندوق رمل نفسه.
 - **إعادة التوجيه تُبقي النداء داخل صندوق الرمل**: استبعاد أمر من صندوق رمل Claude Code لا ينجح إن كان الأمر يحوي إعادة توجيه، حتى `< /dev/null`. لذا مثال `codex exec … < /dev/null` أعلاه ينجح من الطرفية أو سكربت، لكنه يبقى داخل صندوق الرمل ويفشل حين يشغّله Claude Code مباشرة. ضع إعادة التوجيه في سكربت غلاف صغير خارج المستودع، فلا يغيّر شيء يحرّره الوكيل ما يُشغَّل بلا قيود، واستبعد الغلاف.

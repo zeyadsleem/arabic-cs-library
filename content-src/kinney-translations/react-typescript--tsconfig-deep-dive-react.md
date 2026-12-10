@@ -11,7 +11,7 @@ title: "غوص أعمق في tsconfig.json"
 
 في مشروع React + Vite، لا يترجم TypeScript شيفرتك فعليًا — بل يتولّى ذلك Vite. وبدلًا من ذلك، يوفّر TypeScript فحص الأنواع فقط. ولهذا نستخدم `noEmit: true`.
 
-## الضبط الكامل
+## The full config (الضبط الكامل)
 
 لنبنِ ملف `tsconfig.json` الأمثل خطوة بخطوة:
 
@@ -81,9 +81,9 @@ title: "غوص أعمق في tsconfig.json"
 }
 ```
 
-## ضبط الهدف والمكتبات
+## Target and libraries (ضبط الهدف والمكتبات)
 
-### `"target": "ES2022"`
+### `"target": "ES2022"` (الهدف)
 
 **ما الذي يفعله:** يحدّد إصدار JavaScript الذي يترجم إليه TypeScript.
 
@@ -98,7 +98,7 @@ title: "غوص أعمق في tsconfig.json"
 - `"ESNext"`: أحدث الميزات دائمًا (أقلّ قابلية للتنبّؤ)
 - `"ES2020": أكثر تحفّظًا، لكنه يفوّت ميزات جميلة
 
-### `"lib": ["DOM", "DOM.Iterable", "ES2022"]`
+### `"lib": ["DOM", "DOM.Iterable", "ES2022"]` (المكتبات)
 
 **ما الذي يفعله:** يخبر TypeScript بواجهات API المدمجة المتاحة.
 
@@ -110,7 +110,7 @@ title: "غوص أعمق في tsconfig.json"
 
 **يمكن إضافة:** `"WebWorker"` إذا كنت تستخدم web workers، و`"ES2022.Array"` لميزات محدّدة
 
-### `"module": "ESNext"`
+### `"module": "ESNext"` (نظام الوحدات)
 
 **ما الذي يفعله:** يحدّد نظام الوحدات للشيفرة الناتجة.
 
@@ -120,7 +120,7 @@ title: "غوص أعمق في tsconfig.json"
 - `await` على المستوى الأعلى
 - تأكيدات الاستيراد
 
-### `"moduleResolution": "bundler"`
+### `"moduleResolution": "bundler"` (حلّ الوحدات)
 
 **ما الذي يفعله:** كيف يحلّ TypeScript عبارات الاستيراد.
 
@@ -132,7 +132,7 @@ title: "غوص أعمق في tsconfig.json"
 
 **الخيار القديم:** `"node"` - لا يزال شائعًا لكنه أقل دقّة مع أدوات التجميع الحديثة
 
-### `"allowImportingTsExtensions": true`
+### `"allowImportingTsExtensions": true` (استيراد امتدادات TS)
 
 **ما الذي يفعله:** يتيح لك استيراد ملفات TypeScript بامتدادات صريحة.
 
@@ -146,9 +146,9 @@ import { Button } from '../components/Button.tsx';
 
 وهذا ذو قيمة خاصة في المستودعات الأحادية حيث قد تكون مخرجات البناء مختلفة لكل حزمة
 
-## دعم JavaScript
+## JavaScript support (دعم JavaScript)
 
-### `"allowJs": true`
+### `"allowJs": true` (دعم JavaScript)
 
 **ما الذي يفعله:** يتيح لـ TypeScript معالجة ملفات JavaScript.
 
@@ -158,7 +158,7 @@ import { Button } from '../components/Button.tsx';
 - شيفرة JS من طرف ثالث في مصدرك
 - ملفات الضبط غالبًا بصيغة JS
 
-### `"checkJs": false`
+### `"checkJs": false` (فحص JavaScript)
 
 **ما الذي يفعله:** يفحص أنواع ملفات JavaScript.
 
@@ -170,9 +170,9 @@ import { Button } from '../components/Button.tsx';
 
 **🔒 خيار أكثر صرامة:** اضبطه على `true` لفحص أنواع كامل في ملفات JS
 
-## ضبط الإخراج (Emit)
+## Emit settings (ضبط الإخراج (Emit))
 
-### `"noEmit": true`
+### `"noEmit": true` (بلا إخراج)
 
 **ما الذي يفعله:** يمنع TypeScript من توليد ملفات الإخراج.
 
@@ -182,7 +182,7 @@ import { Button } from '../components/Button.tsx';
 - تعارضات الترجمة
 - عمليات بناء أبطأ
 
-### `"sourceMap": true`
+### `"sourceMap": true` (خرائط المصدر)
 
 **ما الذي يفعله:** يولّد خرائط المصدر (source maps) لأغراض التصحيح.
 
@@ -190,7 +190,7 @@ import { Button } from '../components/Button.tsx';
 
 **ملاحظة:** لا يهم إلا إذا كان `noEmit: false`
 
-### `"jsx": "react-jsx"`
+### `"jsx": "react-jsx"` (تحويل JSX)
 
 **ما الذي يفعله:** كيف يُحوَّل JSX.
 
@@ -200,9 +200,9 @@ import { Button } from '../components/Button.tsx';
 - `"react"`: القديم، ويتطلّب `import React from 'react'`
 - `"preserve"`: يترك JSX دون تغيير (لتتولّاه أدوات أخرى)
 
-## عائلة الصرامة
+## The strictness family (عائلة الصرامة)
 
-### `"strict": true`
+### `"strict": true` (الصرامة)
 
 **ما الذي يفعله:** يفعّل جميع خيارات فحص الأنواع الصارمة:
 
@@ -217,7 +217,7 @@ import { Button } from '../components/Button.tsx';
 
 **هذا غير قابل للتفاوض** في أي مشروع TypeScript جاد.
 
-### `"noImplicitOverride": true`
+### `"noImplicitOverride": true` (منع التجاوز الضمني)
 
 **ما الذي يفعله:** يتطلّب كلمة المفتاح `override` عند تجاوز توابع الصنف الأساسي.
 
@@ -233,7 +233,7 @@ class Dog extends Animal {
 }
 ```
 
-### `"noPropertyAccessFromIndexSignature": false`
+### `"noPropertyAccessFromIndexSignature": false` (الوصول عبر الفهرس)
 
 **ما الذي يفعله:** عند تفعيله، يفرض استخدام صيغة الأقواس المربّعة لتوقيعات الفهرسة.
 
@@ -255,7 +255,7 @@ config.name; // Allowed - better DX
 
 **🔒 خيار أكثر صرامة:** فعّله لأنماط الوصول إلى الفهرس الصريحة
 
-### `"exactOptionalPropertyTypes": false`
+### `"exactOptionalPropertyTypes": false` (الخصائص الاختيارية)
 
 **ما الذي يفعله:** يميّز بين الخصائص غير المعرّفة (undefined) والخصائص الغائبة.
 
@@ -277,7 +277,7 @@ const user: User = { name: undefined }; // Error!
 
 **🔒 خيار أكثر صرامة:** فعّله للتعامل الدقيق مع الخصائص الاختيارية
 
-### `"noFallthroughCasesInSwitch": true`
+### `"noFallthroughCasesInSwitch": true` (منع السقوط في switch)
 
 **ما الذي يفعله:** يبلّغ عن أخطاء سقوط الحالات في عبارات switch.
 
@@ -291,9 +291,9 @@ switch(action) {
 }
 ```
 
-## فحوص جودة الشيفرة
+## Code quality checks (فحوص جودة الشيفرة)
 
-### `"noUnusedLocals": false` / `"noUnusedParameters": false`
+### `"noUnusedLocals": false` / `"noUnusedParameters": false` (غير المستخدمة)
 
 **ما الذي يفعله:** يبلّغ عن أخطاء في المتغيّرات/المعاملات غير المستخدمة.
 
@@ -305,7 +305,7 @@ switch(action) {
 
 **🔒 خيار أكثر صرامة:** فعّلهما معًا من أجل شيفرة أنظف
 
-### `"noImplicitReturns": true`
+### `"noImplicitReturns": true` (الإرجاع الضمني)
 
 **ما الذي يفعله:** يجب أن تُعيد جميع مسارات الشيفرة قيمة صراحةً.
 
@@ -318,7 +318,7 @@ function calculate(n: number): number {
 }
 ```
 
-### `"allowUnreachableCode": false`
+### `"allowUnreachableCode": false` (الشيفرة غير القابلة للوصول)
 
 **ما الذي يفعله:** يبلّغ عن أخطاء في الشيفرة التالية لعبارة return أو throw أو break.
 
@@ -329,9 +329,9 @@ function example() {
 }
 ```
 
-## خيارات حلّ الوحدات
+## Module resolution options (خيارات حلّ الوحدات)
 
-### `"esModuleInterop": true`
+### `"esModuleInterop": true` (التوافق مع الوحدات)
 
 **ما الذي يفعله:** يصلح التشغيل البيني بين CommonJS ووحدات ES.
 
@@ -345,13 +345,13 @@ import * as React from 'react';
 import React from 'react';
 ```
 
-### `"allowSyntheticDefaultImports": true`
+### `"allowSyntheticDefaultImports": true` (الاستيرادات الافتراضية)
 
 **ما الذي يفعله:** يتيح الاستيراد الافتراضي من وحدات ليس لها تصدير افتراضي.
 
 **ملاحظة:** مفترَض ضمن `esModuleInterop`، لكن الصراحة أوضح.
 
-### `"resolveJsonModule": true`
+### `"resolveJsonModule": true` (استيراد JSON)
 
 **ما الذي يفعله:** استيراد ملفات JSON كوحدات.
 
@@ -359,7 +359,7 @@ import React from 'react';
 import config from './config.json';
 ```
 
-### `"isolatedModules": true`
+### `"isolatedModules": true` (الوحدات المعزولة)
 
 **ما الذي يفعله:** يضمن أن كل ملف يمكن تحويله بشكل مستقل.
 
@@ -368,7 +368,7 @@ import config from './config.json';
 - ملفات بلا استيرادات أو تصديرات
 - استيرادات من نوع type فقط غير موسومة بذلك
 
-### `"moduleDetection": "force"`
+### `"moduleDetection": "force"` (كشف الوحدات)
 
 **ما الذي يفعله:** يتعامل مع جميع الملفات كوحدات (لا كسكربتات).
 
@@ -378,7 +378,7 @@ import config from './config.json';
 - تعامل متسق مع الملفات
 - مطلوب لـ `await` على المستوى الأعلى
 
-### `"verbatimModuleSyntax": true`
+### `"verbatimModuleSyntax": true` (صياغة الوحدات الحرفية)
 
 **ما الذي يفعله:** يتطلّب المُعدِّل `type` الصريح للاستيرادات من نوع type فقط.
 
@@ -392,13 +392,13 @@ import type { User } from './types';
 
 **لماذا؟** تستطيع أدوات التجميع إجراء tree-shaking بشكل أفضل، والنية أوضح.
 
-## خرائط المسارات
+## Path mapping (خرائط المسارات)
 
-### `"baseUrl": "."`
+### `"baseUrl": "."` (المسار الأساسي)
 
 **ما الذي يفعله:** المجلد الأساسي للاستيرادات غير النسبية.
 
-### `"paths"`
+### `"paths"` (المسارات)
 
 **ما الذي يفعله:** مسارات حلّ وحدات مخصّصة.
 
@@ -416,9 +416,9 @@ import Button from '@components/Button';
 - طابق بنية مجلداتك
 - لا تبالغ في ذلك (كثرة الأسماء المستعارة = ارتباك)
 
-## الأداء
+## Performance (الأداء)
 
-### `"skipLibCheck": true`
+### `"skipLibCheck": true` (تخطّي فحص المكتبات)
 
 **ما الذي يفعله:** يتخطّى فحص أنواع ملفات التعريف (.d.ts).
 
@@ -430,19 +430,19 @@ import Button from '@components/Button';
 
 **🔒 خيار أكثر صرامة:** عطّله لالتقاط كل مشكلات الأنواع
 
-### `"incremental": true`
+### `"incremental": true` (البناء التدريجي)
 
 **ما الذي يفعله:** يحفظ معلومات الترجمة ليجعل عمليات البناء اللاحقة أسرع.
 
-### `"tsBuildInfoFile"`
+### `"tsBuildInfoFile"` (ملف معلومات البناء)
 
 **ما الذي يفعله:** أين تُخزَّن معلومات الترجمة التزايدة.
 
 **أفضل ممارسة:** استخدم node_modules/.cache لإبقاء المشروع نظيفًا.
 
-## أنواع البيئة
+## Ambient types (أنواع البيئة)
 
-### `"types": ["vite/client"]`
+### `"types": ["vite/client"]` (أنواع البيئة)
 
 **ما الذي يفعله:** أي حزم أنواع تُضمَّن بشكل عام.
 
@@ -457,13 +457,13 @@ import Button from '@components/Button';
 ]
 ```
 
-## متقدّم: استراتيجية الضبط المتعدّد
+## Advanced: multi-config strategy (متقدّم: استراتيجية الضبط المتعدّد)
 
-### الضبط الأساسي (`tsconfig.json`)
+### The base config (الضبط الأساسي (`tsconfig.json`))
 
 ضبطك الرئيسي (المُبيَّن أعلاه)
 
-### ضبط Node (`tsconfig.node.json`)
+### The Node config (ضبط Node (`tsconfig.node.json`) في الإعدادات)
 
 لإعداد Vite وسكربتات Node.js:
 
@@ -479,7 +479,7 @@ import Button from '@components/Button';
 }
 ```
 
-### ضبط البناء (`tsconfig.build.json`)
+### The build config (ضبط البناء (`tsconfig.build.json`))
 
 أكثر صرامة للإنتاج:
 
@@ -494,7 +494,7 @@ import Button from '@components/Button';
 }
 ```
 
-### ضبط مكوّنات الخادم (`tsconfig.server.json`)
+### The server config (ضبط مكوّنات الخادم (`tsconfig.server.json`))
 
 إن كنت تستخدم مكوّنات خادم React:
 
@@ -509,7 +509,7 @@ import Button from '@components/Button';
 }
 ```
 
-### إعدادات التطوير مقابل الإنتاج
+### Dev versus production (إعدادات التطوير مقابل الإنتاج)
 
 قد ترغب في مستويات صرامة مختلفة أثناء التطوير:
 
@@ -537,7 +537,7 @@ import Button from '@components/Button';
 }
 ```
 
-## حيث اخترنا تجربة المطور على الصرامة
+## Where we chose developer experience (حيث اخترنا تجربة المطور على الصرامة)
 
 ### `noUncheckedIndexedAccess` (غير مُضمَّن)
 
@@ -571,19 +571,19 @@ function getUser(users: User[], id: string) {
 
 في رأيي المتواضع، هذا يمثّل احتكاكًا كبيرًا لمعظم تطبيقات React. فكّر فيه للتطبيقات عالية الموثوقية. في كل مرة أحاول فيها أن أكون شخصًا صالحًا وأستخدم هذا، أنتهي إلى إطفائه *بسرعة كبيرة*.
 
-### `noPropertyAccessFromIndexSignature: false`
+### `noPropertyAccessFromIndexSignature: false` (الوصول عبر الفهرس)
 
 يسمح بالوصول الطبيعي إلى الخصائص في توقيعات الفهرسة.
 
-### `exactOptionalPropertyTypes: false`
+### `exactOptionalPropertyTypes: false` (الخصائص الاختيارية)
 
 لا يميّز بين undefined وغياب الخاصية - يطابق معظم أنماط React.
 
-### `noUnusedLocals/Parameters: false`
+### `noUnusedLocals/Parameters: false` (غير المستخدمة)
 
 يتولّى ESLint ذلك بشكل أفضل بمرونة أكبر.
 
-## إطار القرار
+## A decision framework (إطار القرار)
 
 **فعّلها لأجل السلامة:**
 
@@ -609,14 +609,14 @@ function getUser(users: User[], id: string) {
 - `noEmit: true`
 - `moduleResolution: "bundler"`
 
-## الأخطاء الشائعة
+## Common mistakes (الأخطاء الشائعة)
 
 1. **لا تستخدم `"moduleResolution": "node"`** - إنها قديمة
 2. **لا تعطّل `strict`** - إنها صفقة متكاملة
 3. **لا تنسَ `isolatedModules`** - مطلوبة لـ Vite
 4. **لا تخلط بين أدوات البناء** - دع Vite يبني و TypeScript يفحص
 
-## فحص ضبطك
+## Checking your config (فحص ضبطك)
 
 شغّل هذه الأوامر للتحقق:
 
@@ -631,9 +631,9 @@ npx tsc --showConfig
 npx tsc --noEmit --explain-files | grep "yourfile.tsx"
 ```
 
-## React 19 وميزات React الحديثة
+## React 19 features (React 19 وميزات React الحديثة)
 
-### دعم خُطّاف `use`
+### `use` hook support (دعم خُطّاف `use`)
 
 يتطلّب خُطّاف `use` في React 19 كتابة أنواع غير متزامنة صحيحة:
 
@@ -652,7 +652,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### أمان أنواع الميزات المتزامنة
+### Concurrent type safety (أمان أنواع الميزات المتزامنة)
 
 تستفيد الميزات المتزامنة في React 19 من الأنماط غير المتزامنة الصارمة. ويضمن الضبط أعلاه:
 
@@ -660,7 +660,7 @@ function UserProfile({ userId }: { userId: string }) {
 - أن حدود اللاتزامن واضحة
 - أن حدود Suspense تعمل بشكل صحيح مع TypeScript
 
-## التحقق من ضبطك
+## Verifying your config (التحقق من ضبطك)
 
 أنشئ ملف اختبار بسيطًا للتحقق من أن ضبطك يعمل:
 
@@ -684,7 +684,7 @@ console.log(maybeUser.name); // Should error with strict checks
 
 شغّل `tsc --noEmit` للتأكد من أن كل شيء يُفحص بأنواعه بشكل صحيح، ثم احذف ملف الاختبار.
 
-## إبقاء ضبطك محدَّثًا
+## Keeping config current (إبقاء ضبطك محدَّثًا)
 
 يتطوّر React و TypeScript بسرعة. إليك كيف تبقى على اطّلاع:
 

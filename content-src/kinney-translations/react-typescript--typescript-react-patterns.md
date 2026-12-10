@@ -4,11 +4,11 @@ title: "أنماط React الخاصة بـ TypeScript"
 
 TypeScript وReact خُلِقا لبعضهما، لكن هناك أنماطًا واصطلاحات محددة يمكن أن تصنع أو تكسر تجربة تطويرك. يغطّي هذا الدليل الأنماط الأساسية لـ TypeScript الخاصة بـ React التي يجب على كل مطوّر React إتقانها.
 
-## تحسينات TypeScript في React 19
+## React 19 TS improvements (تحسينات TypeScript في React 19)
 
 يجلب React 19 أنماط TypeScript أنظف تقلّل من كمّ الشيفرة (boilerplate) وتُحسّن استنتاج الأنواع. تجعل هذه التحسينات تطوير React أكثر بديهية.
 
-### تبسيط تحديد أنواع المكوّنات
+### Simpler component typing (تبسيط تحديد أنواع المكوّنات)
 
 يتبنّى React 19 أنماط مكوّنات أبسط، مبتعدًا عن التعليقات التوضيحية (annotations) البارزة:
 
@@ -24,7 +24,7 @@ const UserCard: React.FC<{ user: User }> = ({ user }) => {
 };
 ```
 
-### تحسين استنتاج نوع Ref
+### Better ref inference (تحسين استنتاج نوع Ref)
 
 يعمل نظام ref في React 19 بشكل أكثر طبيعية مع TypeScript:
 
@@ -49,7 +49,7 @@ const FancyInput = forwardRef<HTMLInputElement, { placeholder: string }>(
 FancyInput.displayName = 'FancyInput'; // TypeScript helps remind you
 ```
 
-### رسائل خطأ أفضل
+### Better error messages (رسائل خطأ أفضل)
 
 يوفر React 19 مع TypeScript 5+ رسائل خطأ أكثر فائدة للأخطاء الشائعة:
 
@@ -66,11 +66,11 @@ function BadComponent(): number {
 }
 ```
 
-## إعلانات أنواع المكوّنات: FC مقابل إعلانات الدوال
+## FC versus function declarations (إعلانات أنواع المكوّنات: FC مقابل إعلانات الدوال)
 
 أحد أول القرارات التي ستواجهك هو كيفية تحديد أنواع مكوّنات React. لنتعرّف على المفاضلات.
 
-### React.FC: المقاربة التقليدية
+### React.FC, the classic approach (React.FC: المقاربة التقليدية)
 
 ```typescript
 import { FC, ReactNode } from 'react';
@@ -95,7 +95,7 @@ const Button: FC<ButtonProps> = ({ variant = 'primary', onClick, children }) => 
 // ✅ displayName, defaultProps, propTypes are typed
 ```
 
-### إعلانات الدوال: المقاربة الحديثة
+### Function declarations, the modern way (إعلانات الدوال: المقاربة الحديثة)
 
 ```typescript
 interface ButtonProps {
@@ -123,7 +123,7 @@ const Button = ({ variant = 'primary', onClick, children }: ButtonProps) => {
 };
 ```
 
-### أيهما يجب استخدامه؟
+### Which one to use (أيهما يجب استخدامه؟)
 
 ```typescript
 // ✅ Prefer function declarations or typed arrow functions
@@ -144,11 +144,11 @@ const Card: FC<CardProps> = ({ title, children }) => {
 };
 ```
 
-## خاصية children: إصابتها بالشكل الصحيح
+## Typing children (خاصية children: إصابتها بالشكل الصحيح)
 
 فهم كيفية تحديد أنواع children أمر بالغ الأهمية لتكوين المكوّنات.
 
-### أنواع children المختلفة
+### The children types (أنواع children المختلفة)
 
 ```typescript
 import { ReactNode, ReactElement, JSX } from 'react';
@@ -186,7 +186,7 @@ interface IconProps {
 }
 ```
 
-### تقييد children
+### Constraining children (تقييد children)
 
 ```typescript
 // Only allow specific components as children
@@ -220,11 +220,11 @@ function Tabs({ children }: TabsProps) {
 </Tabs>
 ```
 
-## تمرير Ref مع TypeScript
+## Forwarding refs (تمرير Ref مع TypeScript)
 
 المرجعات (refs) معقدة في TypeScript. إليك كيفية التعامل معها بشكل صحيح.
 
-### تمرير Ref أساسي
+### Basic ref forwarding (تمرير Ref أساسي)
 
 ```typescript
 import { forwardRef, InputHTMLAttributes } from 'react';
@@ -255,7 +255,7 @@ function Form() {
 }
 ```
 
-### تمرير Ref عام
+### Generic ref forwarding (تمرير Ref عام)
 
 ```typescript
 // Generic component with ref forwarding
@@ -284,7 +284,7 @@ const List = typedForwardRef<HTMLUListElement, ListProps<any>>(
 );
 ```
 
-### نمط المقبض (Imperative Handle)
+### The imperative handle (نمط المقبض (Imperative Handle))
 
 ```typescript
 import { forwardRef, useImperativeHandle, useRef } from 'react';
@@ -336,11 +336,11 @@ function App() {
 }
 ```
 
-## React.memo مع TypeScript
+## React.memo with TypeScript (React.memo مع TypeScript)
 
 تحسين المكوّنات باستخدام memo يتطلب تحديد أنواع صحيح.
 
-### استخدام Memo الأساسي
+### Basic memo usage (استخدام Memo الأساسي)
 
 ```typescript
 interface ExpensiveListProps {
@@ -377,7 +377,7 @@ const ExpensiveList = memo<ExpensiveListProps>(
 );
 ```
 
-### Memo مع المكوّنات العامة
+### Memo with generics (Memo مع المكوّنات العامة)
 
 ```typescript
 // Generic memoized component
@@ -411,11 +411,11 @@ function ListComponent<T>({ items, renderItem, keyExtractor }: ListProps<T>) {
 const MemoizedList = typedMemo(ListComponent);
 ```
 
-## أنماط مكوّنات الترتيب الأعلى (HOC)
+## HOC patterns (أنماط مكوّنات الترتيب الأعلى (HOC))
 
 مكوّنات HOC معقدة للتحديد لكنها تتبع أنماطًا قابلة للتنبؤ.
 
-### نمط HOC أساسي
+### A basic HOC (نمط HOC أساسي)
 
 ```typescript
 // HOC that adds loading state
@@ -451,7 +451,7 @@ const UserWithLoading = withLoading(User);
 <UserWithLoading name="Alice" age={30} loading={false} />
 ```
 
-### HOC مع خصائص محقونة
+### HOCs with injected props (HOC مع خصائص محقونة)
 
 ```typescript
 // HOC that injects props
@@ -480,11 +480,11 @@ const ProfileWithAuth = withAuth(Profile);
 <ProfileWithAuth /> // No user prop needed!
 ```
 
-## أنماط معالجات الأحداث
+## Event handler patterns (أنماط معالجات الأحداث)
 
 تتطلب أحداث React اهتمامًا خاصًا في TypeScript.
 
-### معالجات الأحداث المحددة الأنواع
+### Typed handlers (معالجات الأحداث المحددة الأنواع)
 
 ```typescript
 import { MouseEvent, ChangeEvent, FormEvent, KeyboardEvent } from 'react';
@@ -544,7 +544,7 @@ function SearchBar() {
 }
 ```
 
-### معالجات الأحداث العامة
+### Generic handlers (معالجات الأحداث العامة)
 
 ```typescript
 // Generic click handler for any element
@@ -579,9 +579,9 @@ function Clickable<T = HTMLElement>({
 </Clickable>
 ```
 
-## أنماط خصائص المكوّنات
+## Prop patterns (أنماط خصائص المكوّنات)
 
-### توسيع خصائص عناصر HTML
+### Extending HTML props (توسيع خصائص عناصر HTML)
 
 ```typescript
 import { ButtonHTMLAttributes, AnchorHTMLAttributes } from 'react';
@@ -622,7 +622,7 @@ function ButtonOrLink(props: ButtonOrLinkProps) {
 }
 ```
 
-### خصائص Union مميّزة
+### Union props (خصائص Union مميّزة)
 
 ```typescript
 // Component with mutually exclusive props
@@ -657,7 +657,7 @@ function Alert(props: AlertProps) {
 }
 ```
 
-## أنماط المكوّنات المركّبة
+## Compound component patterns (أنماط المكوّنات المركّبة)
 
 ```typescript
 // Compound components with TypeScript
@@ -741,9 +741,9 @@ Tabs.Panel = function TabPanel({ value, children }: TabPanelProps) {
 </Tabs>
 ```
 
-## أفضل الممارسات
+## Best practices (أفضل الممارسات {#best-practices})
 
-### Do’s ✅
+### Do (ما يُنصح به)
 
 ```typescript
 // ✅ Explicitly type children when needed
@@ -772,7 +772,7 @@ const handleClick = (e: MouseEvent<HTMLButtonElement>) => {
 };
 ```
 
-### Don’ts ❌
+### Don't (ما يُتجنّب)
 
 ```typescript
 // ❌ Don't use React.FC unnecessarily
@@ -792,6 +792,6 @@ const element = document.getElementById('id') as HTMLInputElement; // Dangerous!
 // @ts-ignore // Never do this in components!
 ```
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 تشكل أنماط TypeScript الخاصة بـ React هذه أساس تطوير React آمن الأنواع. أتقن هذه الأنماط وستكتب مكوّنات ليست آمنة الأنواع (type-safe) فحسب، بل أكثر قابلية للصيانة وأسهل في إعادة الهيكلة. تذكّر: الهدف ليس إضافة الأنواع إلى كل مكان، بل إضافة الأنواع الصحيحة في الأماكن الصحيحة لالتقاط الأخطاء مبكرًا وتحسين تجربة تطويرك.

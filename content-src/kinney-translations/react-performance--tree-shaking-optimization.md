@@ -6,7 +6,7 @@ title: "تحسين اهتزاز الشجرة"
 
 والمخاطر عالية: استيراد مكتبة واحدة سيئ التحسين قد يضخّم حزمتك بمئات الكيلوبايتات. أتستورد مكتبة Lodash كاملة وأنت لا تحتاج إلا `debounce`؟ ذاك 70KB من الشيفرة غير المستخدمة. أتستورد كل أيقونات Material-UI وأنت لا تستخدم إلا خمسًا؟ ذاك أكثر من 500KB من الهدر. أتقن اهتزاز الشجرة، ولن تُرسل إلا الشيفرة التي يحتاجها مستخدموك فعلًا.
 
-## كيف يعمل اهتزاز الشجرة
+## How tree shaking works (كيف يعمل اهتزاز الشجرة)
 
 يعتمد اهتزاز الشجرة على التحليل الساكن لوحدات ES6. فتحلّل أدوات التجميع مثل Webpack وRollup وVite عبارات الاستيراد والتصدير لديك لبناء رسم بياني للاعتمادات، ثم تحذف أي تصديرات لا تُستورد في أي موضع.
 
@@ -34,7 +34,7 @@ console.log(add(2, 3));
 
 يعمل اهتزاز الشجرة لأن وحدات ES6 ذات **بنية ساكنة** — إذ يمكن تحديد الاستيرادات والتصديرات وقت الترجمة دون تنفيذ الشيفرة.
 
-### عملية التحليل الساكن
+### Static analysis (عملية التحليل الساكن)
 
 ```typescript
 // Bundler analysis process:
@@ -64,9 +64,9 @@ const eliminatedExports = [
 >
 > لا يعمل اهتزاز الشجرة إلا مع وحدات ES6 (import/export). أما وحدات CommonJS (require/module.exports) فلا يمكن تحليلها ساكنًا، فتُضمَّن دائمًا كاملة.
 
-## إخفاقات شائعة في اهتزاز الشجرة
+## Common failures (إخفاقات شائعة في اهتزاز الشجرة)
 
-### المشكلة 1: استيرادات الآثار الجانبية
+### Problem 1: side-effect imports (المشكلة 1: استيرادات الآثار الجانبية)
 
 ```typescript
 // ❌ This prevents tree shaking of the entire module
@@ -84,7 +84,7 @@ import 'some-library/styles.css'; // Specific side effect
 import { specificFunction } from 'some-library';
 ```
 
-### المشكلة 2: التصديرات الافتراضية وملفات البرميل
+### Problem 2: default exports and barrels (المشكلة 2: التصديرات الافتراضية وملفات البرميل)
 
 ```typescript
 // ❌ Barrel files can prevent tree shaking
@@ -108,7 +108,7 @@ export { Modal } from './Modal';
 export { DataTable } from './DataTable';
 ```
 
-### المشكلة 3: إنشاء نسخ الأصناف
+### Problem 3: class instance copies (المشكلة 3: إنشاء نسخ الأصناف)
 
 ```typescript
 // ❌ Class instantiation can pull in entire classes
@@ -122,9 +122,9 @@ import { utilityFunction } from 'big-library';
 const result = utilityFunction(); // Only the function included
 ```
 
-## تحسين استيرادات مكتبات الأطراف الثالثة
+## Third-party import tuning (تحسين استيرادات مكتبات الأطراف الثالثة)
 
-### تحسين Lodash
+### Optimizing Lodash (تحسين Lodash)
 
 ```typescript
 // ❌ Imports entire Lodash library (~70KB)
@@ -146,7 +146,7 @@ import { debounce, throttle } from 'lodash-es';
 import { debounce } from 'es-toolkit'; // Modern, smaller alternative
 ```
 
-### تحسين Material-UI / MUI
+### Optimizing MUI (تحسين Material-UI / MUI)
 
 ```typescript
 // ❌ Imports entire component library
@@ -182,7 +182,7 @@ import SettingsIcon from '@mui/icons-material/Settings';
 import UserIcon from '@mui/icons-material/User';
 ```
 
-### تحسين React Icons
+### Optimizing React Icons (تحسين React Icons لتصغير حجم الحزمة)
 
 ```typescript
 // ❌ Bad: Imports all icon sets
@@ -218,9 +218,9 @@ export function Icon({ name, ...props }: { name: keyof typeof iconMap }) {
 }
 ```
 
-## تهيئة متقدّمة لاهتزاز الشجرة
+## Advanced configuration (تهيئة متقدّمة لاهتزاز الشجرة)
 
-### تحسين Webpack
+### Webpack tuning (تحسين Webpack)
 
 ```javascript
 // webpack.config.js
@@ -289,7 +289,7 @@ module.exports = {
 };
 ```
 
-### إعلان الآثار الجانبية في package.json
+### Declaring side effects (إعلان الآثار الجانبية في package.json)
 
 ```json
 {
@@ -329,9 +329,9 @@ module.exports = {
 }
 ```
 
-## اختبار فعالية اهتزاز الشجرة
+## Testing effectiveness (اختبار فعالية اهتزاز الشجرة)
 
-### تحليل الحزمة لأجل اهتزاز الشجرة
+### Bundle analysis for tree shaking (تحليل الحزمة لأجل اهتزاز الشجرة)
 
 ```typescript
 // analyze-tree-shaking.js
@@ -455,7 +455,7 @@ async function analyzeTreeShaking() {
 }
 ```
 
-### التحقق من اهتزاز الشجرة وقت التشغيل
+### Runtime verification (التحقق من اهتزاز الشجرة وقت التشغيل)
 
 ```typescript
 // Development utility to detect unused imports
@@ -536,9 +536,9 @@ module.exports = function ({ types: t }) {
 };
 ```
 
-## تحسينات خاصة بكل مكتبة
+## Per-library optimizations (تحسينات خاصة بكل مكتبة)
 
-### مكتبات التواريخ
+### Date libraries (مكتبات التواريخ)
 
 ```typescript
 // ❌ Moment.js - not tree-shakeable, includes all locales
@@ -554,7 +554,7 @@ import dayjs from 'dayjs';
 const formatted = dayjs().format('YYYY-MM-DD');
 ```
 
-### مكتبات الأيقونات
+### Icon libraries (مكتبات الأيقونات)
 
 ```typescript
 // Custom tree-shakeable icon solution
@@ -598,7 +598,7 @@ function App() {
 }
 ```
 
-### مكتبات الأدوات المساعدة
+### Utility libraries (مكتبات الأدوات المساعدة)
 
 ```typescript
 // Create your own tree-shakeable utility library
@@ -625,7 +625,7 @@ export function debounce<T extends (...args: any[]) => any>(
 import { debounce, formatCurrency } from './utils';
 ```
 
-## مراقبة اهتزاز الشجرة في CI/CD
+## Monitoring in CI/CD (مراقبة اهتزاز الشجرة في CI/CD)
 
 ```javascript
 // ci/check-tree-shaking.js
@@ -763,7 +763,7 @@ const monitor = new TreeShakingMonitor({
 monitor.checkTreeShaking().catch(console.error);
 ```
 
-## الدمج مع تحليل الحزمة
+## Combining with bundle analysis (الدمج مع تحليل الحزمة)
 
 عند استخدام webpack-bundle-analyzer مع اهتزاز الشجرة، ركّز على:
 
@@ -773,9 +773,9 @@ monitor.checkTreeShaking().catch(console.error);
 
 لتقنيات تحليل الحزمة المفصّلة، انظر [تحليل الحزم بعمق](https://stevekinney.com/courses/react-performance/bundle-analysis-deep-dive).
 
-## مزالق شائعة وحلولها
+## Common pitfalls and fixes (مزالق شائعة وحلولها)
 
-### مَزلق: الآثار الجانبية في الدوال النقية
+### Pitfall: side effects in pure functions (مَزلق: الآثار الجانبية في الدوال النقية)
 
 ```typescript
 // ❌ This looks pure but has side effects
@@ -798,7 +798,7 @@ export function createCounter(initialValue = 0) {
 }
 ```
 
-### مَزلق: الاستيرادات الديناميكية تكسر التحليل الساكن
+### Pitfall: dynamic imports break analysis (مَزلق: الاستيرادات الديناميكية تكسر التحليل الساكن)
 
 ```typescript
 // ❌ Dynamic require breaks tree shaking
@@ -811,7 +811,7 @@ import { add, subtract } from './utils';
 const result = someCondition ? add(a, b) : subtract(a, b);
 ```
 
-### مَزلق: إعادة التصدير دون اهتزاز الشجرة
+### Pitfall: re-exports that block shaking (مَزلق: إعادة التصدير دون اهتزاز الشجرة)
 
 ```typescript
 // ❌ This might export everything from lodash
@@ -827,6 +827,6 @@ import { throttle } from 'lodash/throttle';
 export { debounce, throttle };
 ```
 
-## الخطوات التالية
+## Next steps (الخطوات التالية)
 
 يتطلّب اهتزاز الشجرة الفعّال ما يلي:

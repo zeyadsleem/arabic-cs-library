@@ -1,5 +1,5 @@
 ---
-title: "أمن طبقة النقل (TLS)"
+title: "Chapter 6. Transport Security (أمن طبقة النقل (TLS))"
 lang: ar
 source: https://security.systemsapproach.org/tls.html
 ---

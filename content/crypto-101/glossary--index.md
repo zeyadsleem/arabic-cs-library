@@ -4,7 +4,7 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-# المسرد
+# Glossary (المسرد)
 
    AEAD
       التشفير الموثَّق مع بيانات مرتبطة (Authenticated Encryption with

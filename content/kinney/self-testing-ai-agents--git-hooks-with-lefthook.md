@@ -14,7 +14,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/git-hooks-with-l
 
 أغطّيه مبكرًا في اليوم لأن بقية الورشة تفترض أن لديك طبقة خطّافات تعمل. تشحن نسخة Shelf الأولية إعداد lefthook، ومختبر الطبقة الثابتة لاحقًا في اليوم يفترض أن هذا ما تربطه. إن كان Husky مربوطًا بالفعل في مشروعك وكنت راضيًا عنه، فلا بأس — المفاهيم أدناه تنتقل إليه مباشرة. لكن إن كنت تبدأ من جديد، فـ Lefthook هو ما سأمدّ يدي إليه الآن.
 
-## التثبيت
+## Installing (التثبيت)
 
 ```bash
 npm install --save-dev lefthook
@@ -37,7 +37,7 @@ npx lefthook install
 >
 > أمر `install` في Lefthook عديم الأثر عند التكرار. تشغيله مرتين لا يفعل شيئًا ضارًا. إن كان فريقك كله يعرف أنه يشغّل `npx lefthook install` بعد الاستنساخ، فيمكنك تخطّي خطّاف `prepare` تمامًا. أضيفه من العادة لأن هناك دائمًا من ينسى.
 
-## ملف الإعداد
+## The config file (ملف الإعداد)
 
 يقرأ Lefthook ملف `lefthook.yml` في جذر مستودعك. إليك إعدادًا أدنى يغطّي الأرضية نفسها التي تغطّيها تركيبة Husky + lint-staged:
 
@@ -61,7 +61,7 @@ pre-commit:
 >
 > يدعم Lefthook أيضًا مفتاح `jobs:` الأحدث (بصيغة قائمة) وقد تراه في وثائق Lefthook وأمثلتها الحالية. كل من `commands:` و`jobs:` صالح ومدعوم؛ ويستخدم هذا الدرس `commands:` لأن المفاتيح الفرعية المسمّاة (`lint:`، `format:`) أسهل قراءة. اختر نمطًا واحدًا لكل مستودع والتزم به.
 
-## إضافة خطّاف pre-push
+## Adding a pre-push hook (إضافة خطّاف pre-push)
 
 بعض الفحوص بطيئة جدًا على pre-commit ومهمة جدًا بحيث لا تُتخطّى كليًا. وهنا مكان pre-push.
 
@@ -76,7 +76,7 @@ pre-push:
 
 القاعدة التي أستخدمها: يستغرق pre-commit أقل من عشر ثوانٍ، ويستغرق pre-push أقل من دقيقتين. وكل ما هو أبطأ مكانه CI.
 
-## فحص الأسرار في الخطّاف
+## Secret scanning in the hook (فحص الأسرار في الخطّاف)
 
 هذا هو ما يهمّني أكثر. أضف [Gitleaks](https://github.com/gitleaks/gitleaks) إلى خطّاف pre-commit كي لا تغادر بيانات الاعتماد جهازك أبدًا:
 
@@ -98,7 +98,7 @@ pre-commit:
 
 سأتعمّق في Gitleaks في درس [فحص الأسرار باستخدام Gitleaks](https://stevekinney.com/courses/self-testing-ai-agents/secret-scanning-with-gitleaks). الآن، اعرف فقط أن مكانه pre-commit.
 
-## لماذا يهمّ ملف واحد
+## Why one file matters (لماذا يهمّ ملف واحد)
 
 ما يعجبني في Lefthook أن إعداد الخطّافات كله يعيش في مكان واحد. عندما يسأل عضو جديد في الفريق «ما الذي يعمل عند الالتزام؟»، يكون الجواب «اقرأ `lefthook.yml`». وعندما يحتاج الوكيل إلى معرفة البوابات التي عليه عبورها، يمكنك توجيه قواعد الوكيل إلى ملف واحد.
 
@@ -106,7 +106,7 @@ pre-commit:
 
 هذا ليس انتقاصًا من Husky. فـ Husky موثوق، ومجرّب في المعارك، ويستخدمه نصف منظومة JavaScript. إن كنت تستخدمه بالفعل، فلا سبب للهجرة. لكن إن كنت تُعِدّ مشروعًا جديدًا وتريد أجزاء متحركة أقل، فـ Lefthook هو الأداة الأبسط.
 
-## أحداث دورة الحياة التي يدعمها Lefthook
+## Lifecycle events Lefthook supports (أحداث دورة الحياة التي يدعمها Lefthook)
 
 يتّصل Lefthook بكل [خطّاف Git](https://git-scm.com/docs/githooks) يدعمه Git. وتلك التي أستخدمها فعلًا:
 
@@ -118,7 +118,7 @@ pre-commit:
 
 يمكنك *بالفعل* الاتّصال بـ `pre-rebase` و`post-rewrite` وعشرة غيرها. لم أحتج إلى ذلك قط. وإن راودتك الرغبة في وضع منطق داخل `pre-rebase`، فأنت على الأرجح تحلّ مشكلة عملية بأداة تقنية.
 
-## تخطّي الخطّافات
+## Skipping hooks (تخطّي الخطّافات)
 
 كما هو الحال مع Husky: `git commit --no-verify` يتخطّى الخطّاف. وتنطبق القواعد نفسها: استخدمه في الطوارئ الحقيقية، لا كردّ فعل تلقائي. إن بدأ الفريق يمدّ يده إلى `--no-verify` بانتظام، فالخطّاف صارم أكثر من اللازم. اضبطه. لا تصارع الفريق.
 
@@ -135,11 +135,11 @@ pre-commit:
 
 هذه التعليمات مكانها في تعليمات وكيلك، سواء كان ذلك الملف `AGENTS.md` أو `CLAUDE.md` أو `.cursor/rules`، لكن إن أردت حدًّا تنفيذيًا فعليًا، فاستخدم نظام الخطّافات أو الأذونات في الوكيل. ويختلف التنفيذ اختلافًا كبيرًا بين الأدوات.
 
-## إيقاف `--no-verify`
+## Disabling `--no-verify` (إيقاف `--no-verify`)
 
 الهدف هنا بسيط: إن حاول وكيل تشغيل `git commit --no-verify`، فاحجب الأمر وأخبره أن يصلح الخطّاف الفاشل بدلًا من ذلك.
 
-### Claude
+### Claude (أداة Claude)
 
 [خطّافات Claude Code](https://docs.claude.com/en/docs/claude-code/hooks) هي الخيار الأنظف لأن خطّاف `PreToolUse` يستطيع فحص أمر Bash كاملًا *قبل* تشغيله وإرجاع `permissionDecision: "deny"`.
 
@@ -191,7 +191,7 @@ process.exit(0);
 
 لأن الخطّاف يرى سلسلة الأمر كاملة، فهو يلتقط `--no-verify` حتى عندما لا يكون المُعلَم الأول.
 
-### Cursor
+### Cursor (محرّر Cursor)
 
 ما تزال أذونات CLI في [Cursor](https://www.cursor.com/) تعيش في `.cursor/cli.json`، لكن الأذونات ليست الأداة المناسبة لسياسة ضيّقة من نوع «احجب فقط `git commit --no-verify`». لذلك استخدم نظام [Hooks](https://cursor.com/docs/hooks) الأصلي في Cursor. بحسب واجهة Cursor Hooks الحالية، يستطيع خطّاف `beforeShellExecution` فحص أمر الصدفة كاملًا ورفضه قبل أن يصل إلى الطرفية.
 
@@ -369,7 +369,7 @@ else:
 
 هذا يُبقي مهام Git العامة للقراءة فقط مثل `git status` و`git diff` متاحة، ويحجب في الوقت نفسه التخطّي الذي يهمّك فعلًا، بما في ذلك `git commit --no-verify` و`git commit -n` والصيغ الشائعة مثل `git -C path commit --no-verify`.
 
-### Codex
+### Codex (أداة Codex)
 
 تستطيع [خطّافات Codex](https://developers.openai.com/codex/hooks) اعتراض `Bash` في `PreToolUse`، وهذا يجعلها الأداة الصحيحة لسياسة على مستوى المُعلَم كهذه. [`prefix_rule`](https://developers.openai.com/codex/rules) رائع لسياسة خارج الصندوق الرملي مبنية على البادئة، لكن `--no-verify` قد يظهر لاحقًا في قائمة الوسائط، فالخطّاف هو الحل الدقيق.
 
@@ -428,11 +428,11 @@ process.exit(0);
 
 إن أردت سياسة Codex أوسع، فاستخدم ملف `.rules` لمنع `git commit` خارج الصندوق الرملي كليًا، واحتفظ بالخطّافات للحالة الأدق «التقط هذا المُعلَم في أي موضع من الأمر».
 
-## الشيء الوحيد الذي يجب تذكّره
+## The one thing to remember (الشيء الوحيد الذي يجب تذكّره)
 
 يستبدل Lefthook Husky وlint-staged بملف YAML واحد. ملف واحد، وأداة واحدة، وكل أحداث دورة الحياة. pre-commit للأشياء السريعة—lint والتنسيق وفحص الأسرار. وpre-push للأشياء المتوسطة—فحص الأنواع والشيفرة الميتة والاختبارات. وكل ما عدا ذلك يذهب إلى CI. الخطّاف الذي لا يشغّله أحد أسوأ من الخطّاف الأبطأ الذي ما يزال يلتقط الأشياء، فاحرص على أن يبقى سريعًا وأن يبقى محدود النطاق.
 
-## قراءات إضافية
+## Further reading (قراءات إضافية)
 
 - [lint والأنواع كدرابزين](https://stevekinney.com/courses/self-testing-ai-agents/lint-and-types-as-guardrails)
 - [فحص الأسرار باستخدام Gitleaks](https://stevekinney.com/courses/self-testing-ai-agents/secret-scanning-with-gitleaks)
