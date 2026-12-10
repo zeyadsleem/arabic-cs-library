@@ -78,5 +78,5 @@ Access-Control-Max-Age: 86400
 ## المراجع
 
 - [الفيديو على يوتيوب](https://www.youtube.com/watch?v=a3C1DMswClQ&t=1207s)
-- [CORS، MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP)
+- [CORS في توثيق MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP)
 - [المواصفة الدلالية لـ HTTP، RFC 9110](https://www.rfc-editor.org/rfc/rfc9110.html)
