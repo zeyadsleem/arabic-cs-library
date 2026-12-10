@@ -23,13 +23,13 @@ title: "المحاضرة 20: مثال البرمجة كائنية التوجه: 
 
 **منهج الترجمة:** عنوان واحد وترجمة عربية لكل شريحة من شرائح الملف الأصلي (34 شريحة). المواضع التي يعرض فيها النص المستخرَج مخططًا لكائن وصنف في الذاكرة، أو مخططًا هرميًا، نُقلت إلى جداول أو قوائم. **docstrings (الشيفرة وسلاسل التوثيق)** تُركت بالإنجليزية كما هي. صور شاشات الأجهزة والمُصنِّعين (Apple وFitbit وGarmin) مستثناة من رخصة CC حسب تنويه حقوق النشر في ملف MIT نفسه، فلم تُنشر.
 
-## الشريحة 1: عنوان المحاضرة
+## Slide 1: **fitness tracker, object oriented programming (عنوان المحاضرة)**
 
 - FITNESS TRACKER — OBJECT ORIENTED PROGRAMMING EXAMPLE
 - (download slides and .py files to follow along)
 - 6.100L Lecture 20 — Ana Bell
 
-## الشريحة 2: **implementing vs. using a class (تنفيذ الصنف مقابل استخدامه)**
+## Slide 2: **implementing vs. using a class (تنفيذ الصنف مقابل استخدامه)**
 
 مقابل: **Implementing the class (تنفيذ الصنف)** ⟷ **Using the class (استخدام الصنف)**
 
@@ -42,7 +42,7 @@ title: "المحاضرة 20: مثال البرمجة كائنية التوجه: 
 - الصنف يلتقط بشكل مجرّد الخصائص والسلوكيات المشتركة
 - منظوران مختلفان لكتابة الشيفرة
 
-## الشريحة 3: **workout tracker example (مثال متتبّع التمارين)**
+## Slide 3: **workout tracker example (مثال متتبّع التمارين)**
 
 - نشكر Sam Maynard على هذا مثال البرمجة الكائنية التوجه (شرائحه جرى تعديلها)
 - نفترض أننا نكتب برنامجًا يتتبّع التمارين الرياضية، مثلًا **smart watch (ساعة ذكية)**
@@ -51,7 +51,7 @@ title: "المحاضرة 20: مثال البرمجة كائنية التوجه: 
 > "Watch and fitness tracker screens © Apple. Fitbit © Fitbit Inc. Different kinds of workouts. Apple Garmin watch © Garmin. All rights reserved. This content is excluded from our Creative Commons license."
 > لذلك لم تُنشر الصور، ونُقلت النقاط النصية فقط. للمزيد: <https://ocw.mit.edu/help/faq-fair-use/>
 
-## الشريحة 4: **fitness tracker (متتبّع اللياقة)**
+## Slide 4: **fitness tracker (متتبّع اللياقة)**
 
 أنواع مختلفة من التمارين الرياضية:
 
@@ -81,7 +81,7 @@ title: "المحاضرة 20: مثال البرمجة كائنية التوجه: 
 
 > **ملاحظة المترجم:** صور الشاشة في هذه الشريحة © Apple ومستثناة من رخصة CC، فلم تُنشر؛ ونُقلت القوائم النصية أعلاه.
 
-## الشريحة 5: **object collections have attributes (مجموعات الكائنات لها سمات)** — مراجعة
+## Slide 5: **object collections have attributes (مجموعات الكائنات لها سمات)** — مراجعة
 
 - **Data attributes (سمات بيانات)**
   - كيف يمكن أن تمثّل كائنك ببيانات؟
@@ -96,7 +96,7 @@ title: "المحاضرة 20: مثال البرمجة كائنية التوجه: 
 
 > **ملاحظة المترجم:** صورة الشاشة في هذه الشريحة © Apple ومستثناة من رخصة CC، فلم تُنشر.
 
-## الشريحة 6: **define a simple class (عرّف صنفًا بسيطًا)** — مراجعة
+## Slide 6: **define a simple class (عرّف صنفًا بسيطًا)** — مراجعة
 
 ```python
 class Workout(object):
@@ -112,7 +112,7 @@ my_workout = Workout('9/30/2021 1:35 PM', 9/30/2021 1:57 PM', 200)
 
 > **ملاحظة المترجم:** السطر الأخير في الملف الأصلي فيه خطأ مطبعي (علامتا اقتباس مفردتان ناقصتان في الوسيط); نُقل كما هو.
 
-## الشريحة 7: **getters and setters (دوال الجلب والتعيين)** — مراجعة
+## Slide 7: **getters and setters (دوال الجلب والتعيين)** — مراجعة
 
 ```python
 class Workout(object):
@@ -144,7 +144,7 @@ class Workout(object):
 
 - تُستخدم دوال الجلب ودوال التعيين خارج الصنف للوصول إلى سمات البيانات
 
-## الشريحة 8: **demo: self provides access to class state (عرض حي)**
+## Slide 8: **demo: self provides access to class state (عرض حي)**
 
 ```python
 my_workout = Workout('9/30/2021 1:35 PM', 9/30/2021 1:57 PM', 200)
@@ -167,7 +167,7 @@ my_workout = Workout('9/30/2021 1:35 PM', 9/30/2021 1:57 PM', 200)
 
 > **ملاحظة المترجم:** هذا المخطط في الأصل رسم يربط كل دالة أو سمة في الصنف بما يقابلها في النسخة عبر أسهم. الأسهم لا تظهر في طبقة النص، لذا نُقلت القائمة الاثنتين كما وردت من اليسار إلى اليمين، والربط بينها هو: `__init__` ينشئ سمات النسخة `start` و`end` و`calories` و`icon` و`kind`، ودوال الجلب/التعيين تقرأ وتكتب هذه السمات.
 
-## الشريحة 9: **instance (النسخة)** و**dot notation (صيغة النقطة)** — مراجعة
+## Slide 9: **instance (النسخة)** و**dot notation (صيغة النقطة)** — مراجعة
 
 - **instantiation (إنشاء نسخة)** يُنشئ نسخة من كائن:
 
@@ -183,7 +183,7 @@ my_workout.calories
 my_workout.get_calories()
 ```
 
-## الشريحة 10: **why hide information? (لماذا نخفي المعلومات؟)**
+## Slide 10: **why hide information? (لماذا نخفي المعلومات؟)**
 
 - أبقِ واجهة صنفك أبسط ما يمكن
 - استخدم دوال الجلب ودوال التعيين، لا السمات مباشرة
@@ -192,14 +192,14 @@ my_workout.get_calories()
 - قد يبدو تافهًا في البرامج الصغيرة، لكن في البرامج الكبيرة تزيد الواجهات المعقّدة احتمال حدوث الأخطاء
 - إذا كنت تكتب صنفًا ليستخدمه آخرون، فأنت تلتزم بصيانة واجهته!
 
-## الشريحة 11: **changing the class implementation (تغيير تنفيذ الصنف)**
+## Slide 11: **changing the class implementation (تغيير تنفيذ الصنف)**
 
 - قد يغيّر كاتب تعريف الصنف التمثيل الداخلي أو طريقة التنفيذ
 - استخدم **class variable (متغيّر صنف)**
 - الآن تقدّر `get_calories` السعرات الحرارية بناءً على مدة التمرين إذا لم تُمرَّر سعرات
 - إذا كنت تصل إلى سمات البيانات خارج الصنف وتغيّر تنفيذ الصنف، فقد تحصل على أخطاء
 
-## الشريحة 12: **demo: changing the class implementation (عرض حي)**
+## Slide 12: **demo: changing the class implementation (عرض حي)**
 
 ```python
 class Workout:
@@ -221,7 +221,7 @@ class Workout:
 
 > **ملاحظة المترجم:** الشرط `if (calories == None)` في الملف الأصلي يشير إلى `calories` غير المعرَّفة بدل `self.calories`، وهو خطأ في الأصل المطبوع؛ نُقل كما هو. (وفي ملفات الشيفرة المرافقة صُحّح إلى `self.calories`.)
 
-## الشريحة 13: **aside (ملاحظة جانبية)**: كائنات `datetime` ومكتبات Python أخرى
+## Slide 13: **aside (ملاحظة جانبية)**: كائنات `datetime` ومكتبات Python أخرى
 
 - تأخذ السلسلة التي تمثّل التاريخ والوقت وتحوّلها إلى كائن `datetime`:
 
@@ -242,7 +242,7 @@ print((end_date-start_date).total_seconds())
 
 > **ملاحظة المترجم:** عنوان الشريحة في الأصل «ASIDE: datetime OBJECTS / OTHER PYTON LIBRARIES»، وفيه خطأ مطبعي (`PYTON` بدل `PYTHON`)؛ نُقل العنوان مع تصحيح الهجاء، والكلمة `ASIDE` تُترجم هنا بـ «ملاحظة جانبية».
 
-## الشريحة 14: **class variables live in the class state dictionary (متغيّرات الصنف تعيش في قاموس حالة الصنف)**
+## Slide 14: **class variables live in the class state dictionary (متغيّرات الصنف تعيش في قاموس حالة الصنف)**
 
 | الصنف (Class State Dictionary) | النسخة (Instance State Dictionary) |
 | --- | --- |
@@ -259,7 +259,7 @@ print((end_date-start_date).total_seconds())
 
 > **ملاحظة المترجم:** هذا هو المخطط نفسه الذي في الشريحة 8 مع إضافة اسم واحد. في النص المستخرَج يتشابك ترتيب عمودَي القائمة، لذا نُقل إلى جدولين. والإضافة هي `cal_per_hr`: هي **متغيّر صنف (class variable)**، ولذلك تقع في قاموس حالة الصنف لا في قاموس حالة النسخة.
 
-## الشريحة 15: **class variables (متغيّرات الصنف)**
+## Slide 15: **class variables (متغيّرات الصنف)**
 
 - اربط متغيّر صنف مع كل نسخ الصنف
 - **تحذير:** إذا غيّرت نسخة واحدة متغيّر الصنف، فهو يتغيّر لكل النسخ
@@ -278,15 +278,15 @@ Workout.cal_per_hr = 250
 print(w.cal_per_hr)
 ```
 
-## الشريحة 16: **you try it (جرّب بنفسك!)**
+## Slide 16: **you try it (جرّب بنفسك!)**
 
 - اكتب أسطر شيفرة لإنشاء كائني `Workout`
 - كائن `Workout` واحد يُحفظ في المتغيّر `w_one`، من 1 يناير 2021 الساعة 3:30 مساءً حتى 4 مساءً. تريد تقدير السعرات الحرارية من هذا التمرين. اطبع عدد السعرات الحرارية لـ `w_one`.
 - كائن `Workout` آخر يُحفظ في `w_two`، من 1 يناير 2021 الساعة 3:35 مساءً حتى 4 مساءً. أنت تعرف أنك حرقت 300 سعرة حرارية في هذا التمرين. اطبع عدد السعرات الحرارية لـ `w_two`.
 
-## الشريحة 17: التالي: **class hierarchies (تسلسلات الأصناف)**
+## Slide 17: **next: class hierarchies (تسلسلات الأصناف)**
 
-## الشريحة 18: **hierarchies (التسلسلات الهرمية)**
+## Slide 18: **hierarchies (التسلسلات الهرمية)**
 
 - **Parent class (صنف الأب)** — أي **superclass (الصنف الأعلى)**
 - **Child class (صنف الابن)** — أي **subclass (الصنف الأدنى)**
@@ -305,7 +305,7 @@ print(w.cal_per_hr)
 - `Treadmill` — ابن `Indoor Workout`
 - `Weights` — ابن `Indoor Workout`
 
-## الشريحة 19: fitness tracker — أنواع مختلفة من التمارين
+## Slide 19: **fitness tracker** — أنواع مختلفة من التمارين
 
 **خصائص مشتركة:**
 
@@ -334,7 +334,7 @@ print(w.cal_per_hr)
 
 > **ملاحظة المترجم:** صور الشاشة في هذه الشريحة © Apple ومستثناة من رخصة CC، فلم تُنشر. ولاحظ أن هذه القائمة تختلف قليلًا عن الشريحة 4: هنا يظهر «Time» و«Start» منفصلين بدل «Start Time» فقط.
 
-## الشريحة 20: **inheritance (الوراثة)**: **parent class (صنف الأب)**
+## Slide 20: **inheritance (الوراثة)**: **parent class (صنف الأب)**
 
 ```python
 class Workout(object):
@@ -347,7 +347,7 @@ class Workout(object):
 - كل شيء كائن
 - كائن الصنف ينفّذ العمليات الأساسية في بايثون، مثل ربط المتغيّرات
 
-## الشريحة 21: inheritance: **child class (الصنف الابن)**
+## Slide 21: **inheritance: **child class (الصنف الابن)****
 
 ```python
 class RunWorkout(Workout):
@@ -368,7 +368,7 @@ class RunWorkout(Workout):
 - يمكن استدعاء الدوال الجديدة على نسخة من نوع `RunWorkout`
 - تستخدم `__init__` الدالة `super()` لإعداد النسخة الأساسية من `Workout` (ويمكن أيضًا استدعاء `Workout.__init__(start,end,calories)` مباشرة)
 
-## الشريحة 22: **demo: inheritance in memory (تمثيل الوراثة في الذاكرة)**
+## Slide 22: **demo: inheritance in memory (تمثيل الوراثة في الذاكرة)**
 
 | صنف `Workout` (Class State) | صنف `RunWorkout` (Class State) | النسخة (Instance State) |
 | --- | --- | --- |
@@ -385,7 +385,7 @@ class RunWorkout(Workout):
 
 > **ملاحظة المترجم:** في النص المستخرَج تتشابك أسماء العناصر الثلاثة، لذا نُقلت إلى جدول بثلاثة أعمدة. الترتيب الحرفي للأسماء كما ورد: `Workout`، `Class`، `get_start()`، `get_end()`، `RunWorkout`، `set_calories()`، `instance`، `set_start()`، `super()`، `RunWorkout`، `Class`، `start`، `end`، `set_end()`، `calories`، `__init__()`، `icon`، `cal_per_hr`، `kind`، `elev`، `get_elev()`، `set_elev()`، `Accessed via "self" keyword`، `Instance State`، `Class State`.
 
-## الشريحة 23: **why use inheritance? (لماذا نستخدم الوراثة؟)**
+## Slide 23: **why use inheritance? (لماذا نستخدم الوراثة؟)**
 
 - **تحسين الوضوح**
   - أوجه التشابه صريحة في صنف الأب
@@ -394,7 +394,7 @@ class RunWorkout(Workout):
 - **Modularity (تعزيز الوحدوية)**
   - يمكن تمرير الأصناف الأبناء إلى أي دالة تستخدم الصنف الأب
 
-## الشريحة 24: **child classes reuse parent code (الأصناف الأبناء تعيد استخدام شيفرة الصنف الأب)**
+## Slide 24: **child classes reuse parent code (الأصناف الأبناء تعيد استخدام شيفرة الصنف الأب)**
 
 - دالة طباعة معقّدة مشتركة بين كل الأصناف الأبناء
 
@@ -420,7 +420,7 @@ class Workout(object):
         return retstr
 ```
 
-## الشريحة 25: demo: child classes reuse parent code
+## Slide 25: **demo: child classes reuse parent code**
 
 ```python
 w=Workout(…)
@@ -431,7 +431,7 @@ print(rw)
 print(sw)
 ```
 
-## الشريحة 26: **where can I use an instance? (أين يمكنني استخدام نسخة؟)**
+## Slide 26: **where can I use an instance? (أين يمكنني استخدام نسخة؟)**
 
 - يمكننا استخدام نسخة من `RunWorkout` في أي مكان يمكن فيه استخدام `Workout`
 - العكس غير صحيح (لا يمكنك استخدام `Workout` في أي مكان يُستخدم فيه `RunWorkout`)
@@ -453,7 +453,7 @@ def total_elevation(run_workouts):
     return elev
 ```
 
-## الشريحة 27: demo: where can I use an instance?
+## Slide 27: **demo: where can I use an instance?**
 
 ```python
 def total_calories(workouts):
@@ -480,7 +480,7 @@ total_elevation([rw1,rw2])          # (2)  # elev = 100+200
 total_elevation([w1,rw1])           # (3)  # err! w1 has no elev method
 ```
 
-## الشريحة 28: you try it
+## Slide 28: **you try it**
 
 - لكل سطر ينشئ كائنًا أدناه، أخبرني:
   - ما قيمة السعرات الحرارية عبر `get_calories()`؟
@@ -496,7 +496,7 @@ rw3 = RunWorkout('9/30/2021 2:20 PM','9/30/2021 2:50 PM',calories=300)
 
 > **ملاحظة المترجم:** سطرا `rw2` و`rw3` في نص الشريحة المستخرَج مختصران عند نهاية السطر في الملف الأصلي؛ نُقلا كما هما.
 
-## الشريحة 29: **demo: overriding superclass methods (تجاوز دوال الصنف الأعلى)**
+## Slide 29: **demo: overriding superclass methods (تجاوز دوال الصنف الأعلى)**
 
 - تجاوز الصنف الأعلى — إضافة حساب للسعرات الحرارية اعتمادًا على المسافة
 
@@ -519,7 +519,7 @@ class RunWorkout(Workout):
 
 > **ملاحظة المترجم:** اسم السمة في شرط `if` هو `self.route_gps_points` بينما يُستعمل في بقية الدالة `self.routeGpsPoints`؛ هذا التعارض موجود في الأصل المطبوع وقد نُقل كما هو.
 
-## الشريحة 30: **overridden methods in memory (الدوال المُتجاوَزة في الذاكرة)**
+## Slide 30: **overridden methods in memory (الدوال المُتجاوَزة في الذاكرة)**
 
 | صنف `Workout` (Class State) | صنف `RunWorkout` (Class State) | النسخة (Instance State) |
 | --- | --- | --- |
@@ -536,7 +536,7 @@ class RunWorkout(Workout):
 
 > **ملاحظة المترجم:** في هذه الشريحة يظهر `get_calories()` مرتين: مرة في صنف `Workout` (الأصل) ومرة في صنف `RunWorkout` (الدالة المُتجاوَزة، وبداخلها `super()`). هذا هو جوهر الشريحة.
 
-## الشريحة 31: **which method gets called? (أي دالة ستُنادى؟)**
+## Slide 31: **which method gets called? (أي دالة ستُنادى؟)**
 
 - **Overriding (التجاوز)**:** دوال في الصنف الابن لها نفس اسم دوال في الصنف الأعلى
 - لنسخة من صنف ما، ابحث عن اسم الدالة في تعريف الصنف الحالي
@@ -553,7 +553,7 @@ class RunWorkout(Workout):
 - `Weights`
 - `Treadmill`
 
-## الشريحة 32: **demo: testing equality with child classes (اختبار التساوي)**
+## Slide 32: **demo: testing equality with child classes (اختبار التساوي)**
 
 - مع الأصناف الأبناء، غالبًا ما نريد ضمان تساوي الصنف الأساسي، إضافةً إلى الخصائص الجديدة في الصنف الابن
 
@@ -575,7 +575,7 @@ class RunWorkout(Workout):
         return super().__eq__(other) and self.elev == other.elev
 ```
 
-## الشريحة 33: **OOP design is more art than science (تصميم كائني التوجه)**
+## Slide 33: **OOP design is more art than science (تصميم كائني التوجه)**
 
 - البرمجة الكائنية التوجه أداة قويّة لتجزئة شيفرتك وتجميع الحالة مع الدوال
 - **لكن**
@@ -586,7 +586,7 @@ class RunWorkout(Workout):
 - لأن الدالة التي ستُنادى ضمنية داخل التسلسل الهرمي للأصناف، قد يصعب أحيانًا استدلال تدفّق التحكّم
 - الإنترنت مليء بالآراء حول البرمجة الكائنية التوجه و«تصميم الشيفرة الجيد» — عليك أن تبني ذوقك الخاص من خلال الخبرة!
 
-## الشريحة 34: MIT OpenCourseWare
+## Slide 34: **MIT OpenCourseWare**
 
 - <https://ocw.mit.edu>
 - 6.100L Introduction to Computer Science and Programming Using Python — Fall 2022

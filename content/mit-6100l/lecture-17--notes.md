@@ -23,13 +23,13 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
 
 **منهج الترجمة:** عنوان واحد وترجمة عربية لكل شريحة من شرائح الملف الأصلي (30 شريحة). المواضع التي يعرض فيها النص المستخرَج قائمة بيانات على يسار الشريحة نُقلت إلى جداول أو إلى صيغة `code`، والرسوم التخطيطية للذاكرة نُقلت إلى جداول. الشيفرة تُركت بالإنجليزية كما هي. الأشكال لم تُضمَّن، وحيث توجد صورة غير مشمولة بالرخصة أُشير إلى ذلك صراحةً.
 
-## الشريحة 1: عنوان المحاضرة
+## Slide 1: **python classes (عنوان المحاضرة)**
 
 - PYTHON CLASSES
 - (download slides and .py files to follow along)
 - 6.100L Lecture 17 — Ana Bell
 
-## الشريحة 2: **objects (الكائنات)**
+## Slide 2: **objects (الكائنات)**
 يدعم Python أنواعًا كثيرة مختلفة من البيانات:
 
 ```text
@@ -47,7 +47,7 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
   - `1234` نسخة من `int`
   - `"hello"` نسخة من `str`
 
-## الشريحة 3: **object oriented programming (البرمجة كائنية التوجه)** — OOP
+## Slide 3: **object oriented programming (البرمجة كائنية التوجه)** — OOP
 - **كل شيء في Python كائن** (وله نوع)
 - يمكن إنشاء كائنات جديدة من نوع ما
 - يمكن التعامل مع الكائنات
@@ -55,13 +55,13 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
   - إمّا صراحةً باستخدام `del` أو بمجرد «نسيانها»
 - سيستعيد نظام Python الكائنات المدمَّرة أو التي لا يمكن الوصول إليها — ويُسمّى ذلك **garbage collection (جمع القمامة)**
 
-## الشريحة 4: **what are objects? (ما هي الكائنات؟)**
+## Slide 4: **what are objects? (ما هي الكائنات؟)**
 - الكائنات هي **data abstraction (تجريد البيانات)** يلتقط:
   1. **تمثيلًا داخليًا** — عبر **data attributes (سمات بيانات)**
   2. **interface (واجهة)** للتفاعل مع الكائن — عبر **methods (الدوال)** (أي procedures/functions)
 - **behaviors (يعرّف السلوك)** لكن **implementation (يُخفي التنفيذ)**
 
-## الشريحة 5: مثال: `list` من نوع `[1,2,3,4]`
+## Slide 5: **example: a `list` like `[1,2,3,4]` (مثال)**
 
 - (1) كيف تُمثَّل القوائم داخليًا؟
   - لا يهمّنا الأمر كثيرًا بصفتنا مستخدمين (**private representation (تمثيل خاص)**)
@@ -75,7 +75,7 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
 
 > **ملاحظة المترجم:** رُسم في الشريحة الأصلية تمثيلان محتملان للقائمة نفسها (`L = 1 -> 2 -> 3` و`L = 1 -> 2 -> 3 ->`)، بغرض الإشارة إلى أنّ الشكل الداخلي لا يهمّ المستخدم. الأشكال غير قابلة للاسترجاع من طبقة النص، لذلك نُصَّ على المعنى ولم يُرسم شيء.
 
-## الشريحة 6: **real-life examples (أمثلة من الحياة الواقعية)**
+## Slide 6: **real-life examples (أمثلة من الحياة الواقعية)**
 - **Elevator (المصعد)**: صندوق يمكنه تغيير الطوابق
   - يمثَّل بـ `length`، `width`، `height`، `max_capacity`، `current_floor`
   - ينقل موقعه إلى طابق مختلف، ويضيف أشخاصًا، ويزيل أشخاصًا
@@ -92,7 +92,7 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
   - يمثَّل المكدّس كقائمة `str`
   - تُضاف الفطيرة إلى النهاية وتُزال من النهاية
 
-## الشريحة 7: **advantages of oop (مزايا البرمجة كائنية التوجه)**
+## Slide 7: **advantages of oop (مزايا البرمجة كائنية التوجه)**
 - تجميع البيانات في حزم مع الإجراءات التي تعمل عليها عبر واجهات محدّدة بوضوح
 - تطوير على مبدأ «قسِّم وغلب» (divide-and-conquer)
   - ننفّذ ونختبر سلوك كل صنف على حدة
@@ -102,12 +102,12 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
   - لكل صنف بيئة منفصلة (لا تعارض في أسماء الدوال)
   - **inheritance (الوراثة)** تتيح للأصناف الفرعية (subclasses) أن تُعيد تعريف سلوك محدّد من صنف أب أو توسّعه
 
-## الشريحة 8: **big idea (الفكرة الكبرى)**
+## Slide 8: **big idea (الفكرة الكبرى)**
 - أنت تكتب الصنف، وأنت من يتّخذ القرارات التصميمية.
 - أنت تقرّر أي بيانات تمثّل الصنف.
 - أنت تقرّر ما العمليات التي يستطيع المستخدم إجراؤها على الصنف.
 
-## الشريحة 9: **creating and using your own types with classes (إنشاء أنواعك الخاصة واستخدامها بالأصناف)**
+## Slide 9: **creating and using your own types with classes (إنشاء أنواعك الخاصة واستخدامها بالأصناف)**
 نميّز بين **class (إنشاء صنف)** و**instance (استخدام نسخة)** من ذلك الصنف.
 
 - إنشاء الصنف ينطوي على:
@@ -119,7 +119,7 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
   - إجراء عمليات على تلك النسخ
   - مثال: `L=[1,2]` و `len(L)`
 
-## الشريحة 10: **a parallel with functions (تناظر مع الدوال)**
+## Slide 10: **a parallel with functions (تناظر مع الدوال)**
 - تعريف صنف يشبه تعريف دالة (defining a class is like defining a function)
   - مع الدوال، نخبر Python أنّ هذا الإجراء موجود
   - مع الأصناف، نخبر Python عن **blueprint (مخطّط)** لهذا النوع الجديد من البيانات
@@ -130,7 +130,7 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
   - مع الأصناف، نُنشئ كائنات جديدة من هذا النوع في الذاكرة
   - `L1 = [1,2,3]` / `L2 = [5,6,7]`
 
-## الشريحة 11: **coordinate type design decisions (قرارات تصميم نوع الإحداثيات)**
+## Slide 11: **coordinate type design decisions (قرارات تصميم نوع الإحداثيات)**
 - نقرّر ما عناصر البيانات التي تُكوِّن كائنًا
   - في مستوٍى ثنائي الأبعاد (2D plane)
   - الإحداثيّ يُعرَّف بقيمة `x` وقيمة `y`
@@ -149,7 +149,7 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
 
 يمكن إنشاء نسخ من كائن `Coordinate`.
 
-## الشريحة 12: **define your own types (عرّف أنواعك الخاصة)**
+## Slide 12: **define your own types (عرّف أنواعك الخاصة)**
 - استخدم الكلمة المفتاحية `class` لتعريف نوع جديد
 
 ```python
@@ -160,7 +160,7 @@ class Coordinate(object):
 - مشابهة لـ `def`: **indentation (شفّر الكود)** لتبيّن أيّ الجمل تنتمي إلى تعريف الصنف
 - كلمة `object` تعني أنّ `Coordinate` هو كائن في Python وأنّه يرث كل سماته (سنرى ذلك في محاضرات لاحقة)
 
-## الشريحة 13: **what are attributes? (ما هي السمات؟)**
+## Slide 13: **what are attributes? (ما هي السمات؟)**
 - بيانات وإجراءات «تنتمي» إلى الصنف
 
 - **سمات البيانات (data attributes)**
@@ -172,7 +172,7 @@ class Coordinate(object):
   - كيف تتفاعل مع الكائن
   - مثال: يمكنك تعريف مسافة بين كائنَي إحداثيّ، لكن لا معنى لمسافة بين كائنَي قائمة
 
-## الشريحة 14: **defining how to create an instance of a class (تعريف كيفية إنشاء نسخة من صنف)**
+## Slide 14: **defining how to create an instance of a class (تعريف كيفية إنشاء نسخة من صنف)**
 - أوّلًا يجب أن نعرّف كيفية إنشاء نسخة من الصنف
 - استخدم دالة خاصة اسمها `__init__` لتهيئة بعض سمات البيانات أو لتنفيذ عمليات تهيئة
 
@@ -186,7 +186,7 @@ class Coordinate(object):
 - تتيح لك `self` إنشاء متغيّرات تنتمي إلى هذا الكائن
 - بدون `self`، أنت لا تنشئ سوى متغيّرات عادية!
 
-## الشريحة 15: **what is self? room example (ما هي `self`؟ مثال الغرفة)**
+## Slide 15: **what is self? room example (ما هي `self`؟ مثال الغرفة)**
 - الآن عندما تنشئ نسخة واحدة (سمِّها `living_room`)، تصبح `self` هي هذا الكائن الفعلي
 - تخيّل تعريف الصنف كمخطّط (blueprint) فيه أماكن فارغة لعناصر فعلية
   - لدى `self` كرسيّ
@@ -199,11 +199,11 @@ class Coordinate(object):
 
 > **ملاحظة المترجم:** في أسفل هذه الشريحة في الأصل إشعار حقوق: «Image © source unknown. All rights reserved. This content is excluded from our Creative Commons license. For more information, see https://ocw.mit.edu/help/faq-fair-use/». الصورة من طرف ثالث مصدرها مجهول وغير مشمولة برخصة CC، لذلك حُذفت ولم تُنشر، واقتصرت الترجمة على النص أعلاه.
 
-## الشريحة 16: **big idea (الفكرة الكبرى)**
+## Slide 16: **big idea (الفكرة الكبرى)**
 - عند تعريف صنف، لا يوجد هنا كائن ملموس فعلي.
 - هذا تعريف فقط.
 
-## الشريحة 17: **actually creating an instance of a class (إنشاء نسخة من صنف فعليًا)**
+## Slide 17: **actually creating an instance of a class (إنشاء نسخة من صنف فعليًا)**
 تذكّر دالة `__init__` في تعريف الصنف:
 
 ```python
@@ -225,7 +225,7 @@ print(origin.x)
 - عُرِّفت سمات البيانات بـ `self.XXX` وهي قابلة للوصول عبر **dot notation (ترميز النقطة)** طوال عمر الكائن
 - كل النسخ لها سمات البيانات هذه، لكن بقيم مختلفة!
 
-## الشريحة 18: **visualizing instances (تمثيل النسخ)**
+## Slide 18: **visualizing instances (تمثيل النسخ)**
 - لنفترض أنّنا أنشأنا نسخة من إحداثيّ
 
 ```python
@@ -239,7 +239,7 @@ c = Coordinate(3,4)
 - تخيّل هذا كأنّنا ننشئ **structure (بنية)** في الذاكرة
 - ثم إن قِسْنا `c.x` فإننا نبحث عن البنية التي يشير إليها `c`، ثم نبحث عن **binding (الربط)** لـ `x` داخل تلك البنية
 
-## الشريحة 19: **visualizing instances: in memory (تمثيل النسخ: في الذاكرة)**
+## Slide 19: **visualizing instances: in memory (تمثيل النسخ: في الذاكرة)**
 - اصنع نسخة أخرى باستخدام متغيّر
 
 ```python
@@ -256,7 +256,7 @@ orig = Coordinate(a,a)
 - كل هذه مجرّد كائنات في الذاكرة!
 - نحن لا نتعامل سوى مع سمات هذه الكائنات
 
-## الشريحة 20: **visualizing instances: draw it (تمثيل النسخ: ارسمها)**
+## Slide 20: **visualizing instances: draw it (تمثيل النسخ: ارسمها)**
 ```python
 class Coordinate(object):
     def __init__(self, xval, yval):
@@ -274,13 +274,13 @@ print(origin.x)
 | `c` | `Coordinate` | 3 | 4 |
 | `origin` | `Coordinate` | 0 | 0 |
 
-## الشريحة 21: **what is a method? (ما هي الدالة؟)**
+## Slide 21: **what is a method? (ما هي الدالة؟)**
 - **procedural attribute (سمة إجرائية)**
 - تخيّلها كدالة تعمل مع هذا الصنف وحده
 - يمرّر Python دائمًا **argument (الكائن كالمُدخَل)** الأول
 - العُرف أن نستخدم `self` كاسم المُدخَل الأول لكل الدوال
 
-## الشريحة 22: **define a method for the coordinate class (عرّف دالة لصنف `Coordinate`)**
+## Slide 22: **define a method for the coordinate class (عرّف دالة لصنف `Coordinate`)**
 ```python
 class Coordinate(object):
     def __init__(self, xval, yval):
@@ -295,7 +295,7 @@ class Coordinate(object):
 
 - بخلاف `self` وترميز النقطة، تتصرّف الدوال تمامًا كالدوال العادية (تأخذ مُدخَلات، وتنفّذ عمليات، وتُعيد قيمة)
 
-## الشريحة 23: **how to call a method? (كيف تُستدعى الدالة؟)**
+## Slide 23: **how to call a method? (كيف تُستدعى الدالة؟)**
 - يُستخدم معامل `.` للوصول إلى أي سمة
   - سمة بيانات لكائن (رأينا `c.x`)
   - دالة لكائن
@@ -312,7 +312,7 @@ my_list.append(4)
 my_list.sort()
 ```
 
-## الشريحة 24: **how to use a method (كيف تستخدم دالة)**
+## Slide 24: **how to use a method (كيف تستخدم دالة)**
 تذكّر تعريف دالة `distance`:
 
 ```python
@@ -332,7 +332,7 @@ print(c.distance(orig))
 
 - لاحظ أنّ `self` تصبح الكائن الذي تستدعي عليه الدالة (الشيء الذي قبل النقطة!)
 
-## الشريحة 25: **visualizing invocation (تمثيل الاستدعاء)**
+## Slide 25: **visualizing invocation (تمثيل الاستدعاء)**
 - صنف `Coordinate` كائن في الذاكرة، قادمٌ من تعريف الصنف
 
 | العنصر | القيمة |
@@ -354,7 +354,7 @@ orig = Coordinate(0,0)
 | `c` | `Coordinate` | 3 | 4 |
 | `orig` | `Coordinate` | 0 | 0 |
 
-## الشريحة 26: visualizing invocation
+## Slide 26: **visualizing invocation**
 - قِسْ استدعاء الدالة `c.distance(orig)`
   1) الكائن هو ما قبل النقطة
   2) نبحث عن نوع `c`
@@ -362,7 +362,7 @@ orig = Coordinate(0,0)
   4) نبحث عن الربط (binding) لـ `distance` في صنف الكائن ذلك
   5) نُنادي تلك الدالة بحيث `c` هي `self` و `orig` هي `other`
 
-## الشريحة 27: **how to use a method (طريقة استخدام الدالة)**
+## Slide 27: **how to use a method (طريقة استخدام الدالة)**
 - الطريقة المعتادة
 
 ```python
@@ -379,12 +379,12 @@ zero = Coordinate(0,0)
 Coordinate.distance(c, zero)
 ```
 
-## الشريحة 28: **big idea (الفكرة الكبرى)**
+## Slide 28: **big idea (الفكرة الكبرى)**
 - معامل `.` يصل إمّا إلى سمات بيانات وإمّا إلى دوال.
 - سمات البيانات تُعرَّف بـ `self.something`
 - الدوال هي دوال مُعرَّفة داخل الصنف مع `self` كأول مُدخَل.
 
-## الشريحة 29: **the power of oop (قوة البرمجة كائنية التوجه)**
+## Slide 29: **the power of oop (قوة البرمجة كائنية التوجه)**
 - نجمع معًا كائنات تتشارك:
   - سمات مشتركة
   - إجراءات تعمل على تلك السمات
@@ -392,7 +392,7 @@ Coordinate.distance(c, zero)
 - نبني طبقات من تجريدات الكائنات ترث سلوكًا من أصناف كائنات أخرى
 - ننشئ أصنافنا الخاصة من الكائنات فوق الأصناف الأساسية في Python
 
-## الشريحة 30: MIT OpenCourseWare
+## Slide 30: **MIT OpenCourseWare**
 
 - <https://ocw.mit.edu>
 - 6.100L Introduction to Computer Science and Programming Using Python — Fall 2022

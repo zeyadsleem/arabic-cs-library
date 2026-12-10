@@ -23,13 +23,13 @@ title: "المحاضرة 16: الاستدعاء الذاتي (Recursion) على 
 
 **منهج الترجمة:** عنوان واحد وترجمة عربية لكل شريحة من شرائح الملف الأصلي (85 شريحة)، مع الحفاظ على ترتيب الشرائح كلّها بما فيها شرائح البناء التدريجي المتكرّرة. **pseudocode (الشيفرة والشفرة الوهمية)** تُركت بالإنجليزية كما هي. الأشكال لم تُضمَّن. وحيث لا يسمح نصّ الملف المستخرَج بإعادة بناء تفصيلة بعينها (أسهم الرسم، وأرقام `id` في الذاكرة، ووسوم `id` unlabeled في أمثلة الدوال) نُصَّ على ذلك صراحةً في «ملاحظة المترجم» بدل التخمين.
 
-## الشريحة 1: عنوان المحاضرة
+## Slide 1: **recursion on non-numerics (عنوان المحاضرة)**
 
 - RECURSION ON NONNUMERICS
 - (download slides and .py files to follow along)
 - 6.100L Lecture 16 — Ana Bell
 
-## الشريحة 2: **review of recursion from last lecture, with an example (مراجعة الاستدعاء الذاتي (Recursion) من المحاضرة السابقة، مع مثال)**
+## Slide 2: **review of recursion from last lecture, with an example (مراجعة الاستدعاء الذاتي (Recursion) من المحاضرة السابقة، مع مثال)**
 - **Fibonacci numbers (أعداد فيبوناتشي)** (حوالي عام 1202)
 - ليوناردو بيزا (aka Fibonacci) صوّر تكاثر الأرانب (تحت افتراضات معيّنة) على هيئة متسلسلة فيبوناتشي
 - زوجٌ من الأرانب حديثي الولادة (أنثى وذكر) يوضع في حظيرة
@@ -52,14 +52,14 @@ $$females(n) = females(n-1) + females(n-2)$$
 | 6 | 8 |
 | 7 | 13 |
 
-## الشريحة 3: **fibonacci (فيبوناتشي)**
+## Slide 3: **fibonacci (فيبوناتشي)**
 - **Base cases (الحالات الأساس)**:
   - `Females(1) = 1`
   - `Females(2) = 1`
 - **Recursive case (الحالة العودية)**
   - `Females(n) = Females(n-1) + Females(n-2)`
 
-## الشريحة 4: **fibonacci recursive code (شيفرة فيبوناتشي العودية)** — **multiple base cases (حالات أساس متعدّدة)**
+## Slide 4: **fibonacci recursive code (شيفرة فيبوناتشي العودية)** — **multiple base cases (حالات أساس متعدّدة)**
 ```python
 def fib(x):
     if x == 1 or x == 2:
@@ -72,7 +72,7 @@ def fib(x):
 - تنادي نفسها مرّتين (Calls itself twice)
 - لكن! عليها أن تصل إلى حالة الأساس في الاستدعاء الأول لـ `fib` قبل أن يُكمل الاستدعاء الثاني لـ `fib`
 
-## الشريحة 5: **high-level view (رؤية عالية المستوى)** لفيبوناتشي مع الاستدعاء الذاتي — python tutor
+## Slide 5: **high-level view (رؤية عالية المستوى)** لفيبوناتشي مع الاستدعاء الذاتي — python tutor
 
 ```python
 def fib(x):
@@ -116,13 +116,13 @@ def fib(x):
         - `Fib(2)`
         - `Fib(1)`
 
-## الشريحة 6: **inefficient fibonacci (فيبوناتشي غير الكفؤ)**
+## Slide 6: **inefficient fibonacci (فيبوناتشي غير الكفؤ)**
 نفس الشجرة السابقة تمامًا، لكنّ مؤشّر الشريحة في الأصل يشير إلى إعادة الحساب:
 
 - نُعيد حساب القيم نفسها مرّات كثيرة! (Recalculating the same values many times!)
 - يمكننا تتبّع القيم التي حُسبت بالفعل
 
-## الشريحة 7: فيبوناتشي مع **memoization (الحفظ المؤقّت)** — python tutor
+## Slide 7: **fibonacci with memoization (الحفظ المؤقّت)** — python tutor
 
 ```python
 def fib_efficient(n, d):
@@ -140,7 +140,7 @@ print(fib_efficient(6, d))
 - **lookup (بحث أولًا)** تحسّبًا لأن تكون القيمة قد حُسبت بالفعل
 - نُعدّل القاموس أثناء تقدّمنا في استدعاءات الدالة
 
-## الشريحة 8: **efficient fibonacci checks the dict first (فيبوناتشي الكفؤ يتحقّق من القاموس أولًا)**
+## Slide 8: **efficient fibonacci checks the dict first (فيبوناتشي الكفؤ يتحقّق من القاموس أولًا)**
 | n | fib(n) |
 |---|---|
 | 1 | 1 |
@@ -153,13 +153,13 @@ print(fib_efficient(6, d))
 - لم نَعُد نُعيد الحساب، بل نتحقّق من القاموس قبل الحساب!
 - نضيف إلى القاموس كي نتمكّن من البحث عنه في المرة القادمة التي نراه فيها
 
-## الشريحة 9: **efficiency gains (مكاسب الكفاءة)**
+## Slide 9: **efficiency gains (مكاسب الكفاءة)**
 - استدعاء `fib(34)` يُنتج 11,405,773 استدعاءً عوديًا للإجراء
 - استدعاء `fib_efficient(34)` يُنتج 65 استدعاءً عوديًا للإجراء
 - استخدام القواميس لالتقاط النتائج الوسيطة قد يكون كفؤًا جدًا
 - لكن لاحظ أن هذا لا ينفع إلا مع **side effects (الإجراءات الخالية من الآثار الجانبية)**، أي أن الإجراء يُنتج دائمًا النتيجة نفسها في مُدخَل معيّن، مستقلًا عن أي عمليات حسابية أخرى تقع بين الاستدعاءات
 
-## الشريحة 10: **a more practical example (مثال أكثر عملية)**
+## Slide 10: **a more practical example (مثال أكثر عملية)**
 ما كل الطرق التي يمكن بها تسجيل score بقيمة x في كرة السلة؟
 
 ```python
@@ -182,7 +182,7 @@ def score_count(x):
 - يمكنك تسجيل 2 بـ 1+1 أو 2+0 (تلك طرقتان)
 - يمكنك تسجيل 3 بـ 1+1+1 أو 2+1 أو 3+0 (تلك ثلاث طرق)
 
-## الشريحة 11: a more practical example: python tutor
+## Slide 11: **a more practical example: python tutor**
 
 ما كل الطرق التي يمكن بها تسجيل score بقيمة x في كرة السلة؟
 
@@ -211,7 +211,7 @@ def score_count(x):
 - إن سجّلتَ score بقيمة x-2 يمكنك ببساطة إضافة 2 إليه لتصنع score بقيمة x.
 - إن سجّلتَ score بقيمة x-3 يمكنك ببساطة إضافة 3 إليه لتصنع score بقيمة x.
 
-## الشريحة 12: **high-level view (رؤية عالية المستوى)** لـ score_count
+## Slide 12: **high-level view (رؤية عالية المستوى)** لـ score_count
 
 ```python
 def score_count(x):
@@ -275,10 +275,10 @@ def score_count(x):
         - `score(2)`
           - `score(1)`
 
-## الشريحة 13: **sum of list elements (مجموع عناصر القائمة)**
+## Slide 13: **sum of list elements (مجموع عناصر القائمة)**
 فاصل: ننتقل الآن من الأعداد إلى القوائم.
 
-## الشريحة 14: **lists are naturally recursive (القوائم عودية بطبيعتها)**
+## Slide 14: **lists are naturally recursive (القوائم عودية بطبيعتها)**
 ```python
 def total_iter(L):
     result = 0
@@ -291,7 +291,7 @@ test = [30, 40, 50]
 print(total_iter(test))
 ```
 
-## الشريحة 15: **visualizing lists as recursive (تمثيل القوائم على أنها عودية)** — ابدأ
+## Slide 15: **visualizing lists as recursive (تمثيل القوائم على أنها عودية)** — ابدأ
 
 القائمة الأصلية:
 
@@ -303,79 +303,79 @@ print(total_iter(test))
 
 > **ملاحظة المترجم:** الشرائح من 15 إلى 29 تبني الفكرة نفسها خطوةً خطوة: تُزال القيمة الأولى من القائمة في كل شريحة، ثم يُكتب «الحلّ هو `L[0]` + مجموع القائمة الجديدة». الأسهم والأقواس في الرسم الأصلي لا يمكن استرجاعها من طبقة النص، لذا نُصّ على ما تعنيه كل شريحة بصياغتنا، ولم يُخمَّن شيء.
 
-## الشريحة 16: visualizing lists as recursive — القيمة الأولى
+## Slide 16: **visualizing lists as recursive** — القيمة الأولى
 
 القائمة بعد إزالة أول عنصر: `[20, 30, 40, 50, 60]`
 
 - `L[0]` + مجموع القائمة الجديدة
 
-## الشريحة 17: visualizing lists as recursive — المسألة نفسها بشكل أصغر
+## Slide 17: **visualizing lists as recursive** — المسألة نفسها بشكل أصغر
 
 القائمة: `[20, 30, 40, 50, 60]`
 
 - حُلَّت المسألة نفسها، بشكل مختلف قليلًا (طولها أصغر) (Solve the same problem, slightly changed (its length is smaller))
 
-## الشريحة 18: visualizing lists as recursive — القيمة الأولى
+## Slide 18: **visualizing lists as recursive** — القيمة الأولى
 
 القائمة بعد إزالة أول عنصر: `[30, 40, 50, 60]`
 
 - `L[0]` + مجموع القائمة الجديدة
 
-## الشريحة 19: visualizing lists as recursive — المسألة نفسها مرة أخرى
+## Slide 19: **visualizing lists as recursive** — المسألة نفسها مرة أخرى
 
 القائمة: `[30, 40, 50, 60]`
 
 - حُلَّت المسألة نفسها مرة أخرى، بشكل مختلف قليلًا (Solve the same problem again, slightly changed)
 
-## الشريحة 20: visualizing lists as recursive — القيمة الأولى
+## Slide 20: **visualizing lists as recursive** — القيمة الأولى
 
 القائمة بعد إزالة أول عنصر: `[40, 50, 60]`
 
 - `L[0]` + مجموع القائمة الجديدة
 
-## الشريحة 21: visualizing lists as recursive — أيضًا
+## Slide 21: **visualizing lists as recursive** — أيضًا
 
 القائمة: `[40, 50, 60]`
 
 - نواصل التكرار، متناقصين حتى حالة الأساس (Keep repeating, decreasing until a base case)
 
-## الشريحة 22: visualizing lists as recursive — أيضًا
+## Slide 22: **visualizing lists as recursive** — أيضًا
 
 القائمة: `[50, 60]`
 
 - نواصل التكرار، متناقصين حتى حالة الأساس (Keep repeating, decreasing until a base case)
 
-## الشريحة 23: visualizing lists as recursive — حالة الأساس
+## Slide 23: **visualizing lists as recursive** — حالة الأساس
 
 القائمة: `[60]`
 
 - حالة الأساس (The base case)
 
-## الشريحة 24: visualizing lists as recursive — إرجاع المجموع
+## Slide 24: **visualizing lists as recursive** — إرجاع المجموع
 
 - نُمرِّر المجموع عائدًا إلى أعلى السلسلة (Pass the sum back up the chain)
 
-## الشريحة 25: visualizing lists as recursive — إرجاع المجموع
+## Slide 25: **visualizing lists as recursive** — إرجاع المجموع
 
 - نُمرِّر المجموع عائدًا إلى أعلى السلسلة
 
-## الشريحة 26: visualizing lists as recursive — إرجاع المجموع
+## Slide 26: **visualizing lists as recursive** — إرجاع المجموع
 
 - نُمرِّر المجموع عائدًا إلى أعلى السلسلة
 
-## الشريحة 27: visualizing lists as recursive — إرجاع المجموع
+## Slide 27: **visualizing lists as recursive** — إرجاع المجموع
 
 - نُمرِّر المجموع عائدًا إلى أعلى السلسلة
 
-## الشريحة 28: visualizing lists as recursive — إرجاع المجموع
+## Slide 28: **visualizing lists as recursive** — إرجاع المجموع
 
 - نُمرِّر المجموع عائدًا إلى أعلى السلسلة
 
-## الشريحة 29: visualizing lists as recursive — إرجاع المجموع
+## Slide 29: **visualizing lists as recursive** — إرجاع المجموع
 
 - نُمرِّر المجموع عائدًا إلى أعلى السلسلة
 
-## الشريحة 30: **sum of list elements: the pieces (مجموع عناصر القائمة: القطع)**
+## Slide 30: **sum of list elements: the pieces (مجموع عناصر القائمة: القطع)**
 ```python
 def total_recur(L):
     # Base case
@@ -390,7 +390,7 @@ print(total_recur(test))
 - **Base case (حالة الأساس)**
 - **Recursive step (الخطوة العودية)**
 
-## الشريحة 31: sum of list elements: حالة الأساس (خيار واحد)
+## Slide 31: **sum of list elements: حالة الأساس (خيار واحد)**
 
 ```python
 def total_recur(L):
@@ -410,7 +410,7 @@ print(total_recur(test))
 - ما هي حالة الأساس؟ (What is the base case?)
 - خيار واحد: قائمة فارغة مجموعها 0
 
-## الشريحة 32: sum of list elements: حالة الأساس (خيار آخر)
+## Slide 32: **sum of list elements: حالة الأساس (خيار آخر)**
 
 ```python
 def total_recur(L):
@@ -432,7 +432,7 @@ print(total_recur(test))
 - مثال: `L = [50]`
 - تُعيد: `50`
 
-## الشريحة 33: sum of list elements: الخطوة العودية
+## Slide 33: **sum of list elements: الخطوة العودية**
 
 ```python
 def total_recur(L):
@@ -459,7 +459,7 @@ print(total_recur(test))
 - مثال: `L = [30, 40, 50]`
 - تُعيد: `30 + <something>`
 
-## الشريحة 34: sum of list elements: الخطوة العودية ستنتهي في النهاية
+## Slide 34: **sum of list elements: الخطوة العودية ستنتهي في النهاية**
 
 ```python
 def total_recur(L):
@@ -479,7 +479,7 @@ print(total_recur(test))
 
 - استدعاء الدالة يجد مجموع عناصر القائمة المتبقّية
 
-## الشريحة 35: sum of list elements: الخلاصات — python tutor
+## Slide 35: **sum of list elements: الخلاصات** — python tutor
 
 ```python
 def total_recur(L):
@@ -503,7 +503,7 @@ print(total_recur(test))
   - الخطوة العودية تُعيد `int`
 - يجب أن نثق بأن الاستدعاءات العودية ستؤدّي في النهاية العمل الصحيح
 
-## الشريحة 36: **you try it! (جرّب بنفسك)**
+## Slide 36: **you try it! (جرّب بنفسك)**
 - عدّل الشيفرة التي كتبناها لتُعيد الطول الكلي لكل **strings (السلاسل النصّية)** داخل `L`:
 
 ```python
@@ -519,10 +519,10 @@ print(total_recur(test))
 # prints 8
 ```
 
-## الشريحة 37: **looking for an element in a list (البحث عن عنصر في قائمة)**
+## Slide 37: **looking for an element in a list (البحث عن عنصر في قائمة)**
 فاصل: ننتقل الآن من «المجموع» إلى «البحث».
 
-## الشريحة 38: another example: is the element in the list? (انتبه لهذه النسخة)
+## Slide 38: **another example: is the element in the list? (انتبه لهذه النسخة)**
 
 ```python
 def in_list(L, e):
@@ -542,7 +542,7 @@ def in_list(L, e):
 - الخطوة العودية تنظر إلى العناصر المتبقّية
 - خذ القائمة من المؤشر 1 فما بعد وابحث عن `e` فيها
 
-## الشريحة 39: another example: is the element in the list? (جرّبها) — python tutor
+## Slide 39: **another example: is the element in the list? (جرّبها)** — python tutor
 ```python
 def in_list(L, e):
     if len(L) == 1:
@@ -559,14 +559,14 @@ print(in_list(test, 1))
 - `test = [2,1,5,8]` و `e=1` تعطي `False` — ليست صحيحة!
 - هي تتحقّق فقط ممّا إذا كان العنصر الأخير هو العنصر الذي نبحث عنه!
 
-## الشريحة 40: another example: is the element in the list? (أصلح النسخة)
+## Slide 40: **another example: is the element in the list? (أصلح النسخة)**
 
 ملاحظتان على النسخة السابقة:
 
 - ما زلنا نريد النظر إلى العناصر واحدًا تلو الآخر
 - يجب أن نتحقّق عند كل استدعاء للدالة ممّا إذا كان العنصر الذي استخرجناه هو العنصر الذي نبحث عنه
 
-## الشريحة 41: another example: is the element in the list? (أصلح النسخة)
+## Slide 41: **another example: is the element in the list? (أصلح النسخة)**
 
 ```python
 def in_list(L, e):
@@ -583,7 +583,7 @@ def in_list(L, e):
 - ما زلنا نريد النظر إلى العناصر واحدًا تلو الآخر
 - أضِف التحقّق في الخطوة العودية، قبل النظر في بقيّة القائمة
 
-## الشريحة 42: another example: is the element in the list? (اختبر النسخة) — python tutor
+## Slide 42: **another example: is the element in the list? (اختبر النسخة)** — python tutor
 ```python
 def in_list(L, e):
     # Test it now
@@ -604,7 +604,7 @@ def in_list(L, e):
 - `test = [2,1,5,8]` و `e=1` تعطي `True` — حسنًا
 - `test = [2,5,8]` و `e=1` تعطي `False` — حسنًا
 
-## الشريحة 43: another example: is the element in the list? (حسِّن النسخة)
+## Slide 43: **another example: is the element in the list? (حسِّن النسخة)**
 
 ```python
 def in_list(L, e):
@@ -622,16 +622,16 @@ def in_list(L, e):
 - أضِف حالة عندما تكون `L` فارغة
 - بسِّط الشيفرة لتفحص العنصر الأول كحالة أساس أخرى
 
-## الشريحة 44: **big idea (الفكرة الكبرى)**
+## Slide 44: **big idea (الفكرة الكبرى)**
 - كل حالة (حالات الأساس، الخطوة العودية) يجب أن تُعيد **النوع نفسه** من الكائن.
 - تذكّر أن قيم `return` للدوال تُبنى فوق بعضها!
 - إذا أعادت حالة الأساس قيمة `bool` وأعادت الخطوة العودية قيمة `int`، فإن هذا يُنتج **خطأ عدم تطابق في النوع** (type mismatch error) وقت التشغيل.
 
-## الشريحة 45: **flatten (تسطيح)** قائمة تحتوي مستوى واحدًا فقط من عناصر القوائم
+## Slide 45: **flatten (تسطيح)** قائمة تحتوي مستوى واحدًا فقط من عناصر القوائم
 
 فاصل: ننتقل الآن إلى القوائم التي عناصرها قوائم.
 
-## الشريحة 46: flattening a list containing قوائم من أعداد صحيحة
+## Slide 46: **flattening a list containing قوائم من أعداد صحيحة**
 
 مثال: `[[1, 2],[3, 4],[9, 8, 7]]` تعطي `[1, 2, 3, 4, 9, 8, 7]`
 
@@ -648,7 +648,7 @@ def flatten(L):
 - لا يوجد سوى عنصر واحد في `L`
 - مثال: `[[2,3,4]]`
 
-## الشريحة 47: flattening a list containing قوائم من أعداد صحيحة
+## Slide 47: **flattening a list containing قوائم من أعداد صحيحة**
 
 ```python
 def flatten(L):
@@ -665,7 +665,7 @@ def flatten(L):
 - تُعيد ذلك العنصر
 - تُعيد: `[2,3,4]`
 
-## الشريحة 48: flattening a list containing قوائم من أعداد صحيحة
+## Slide 48: **flattening a list containing قوائم من أعداد صحيحة**
 
 ```python
 def flatten(L):
@@ -679,7 +679,7 @@ def flatten(L):
 - تذكّر أن `+` بين قائمتين يُلحق عناصرهما في قائمة جديدة
 - اصنع قائمة جديدة تحتوي العنصر الأول و…
 
-## الشريحة 49: flattening a list containing قوائم من أعداد صحيحة — python tutor
+## Slide 49: **flattening a list containing قوائم من أعداد صحيحة** — python tutor
 
 ```python
 def flatten(L):
@@ -694,7 +694,7 @@ def flatten(L):
 - مثال: `[[1,2],[3,4],[9,8,7]]`
 - تُعيد: `[1,2] + flatten([[3,4], [9,8,7]])`
 
-## الشريحة 50: **you try it (جرّب بنفسك)**
+## Slide 50: **you try it (جرّب بنفسك)**
 - اكتب دالة عودية وفق المواصفات التالية.
 
 ```python
@@ -718,13 +718,13 @@ print(in_list_of_lists(test, 3))
 # prints True
 ```
 
-## الشريحة 51: **when to use recursion (متى نستخدم الاستدعاء الذاتي)**
+## Slide 51: **when to use recursion (متى نستخدم الاستدعاء الذاتي)**
 - إلى الآن ينبغي أن تكون لديك حدس ما عن كيفية كتابة دوال عودية
 - المشكلة أنّك إلى الآن كنت تكتب النسخة العودية من دوال عادةً ما يكون تنفيذها **أسهل بدون استدعاء ذاتي** :(
 - إذًا لماذا نتعلّم الاستدعاء الذاتي؟
 - بعض المسائل صعبة جدًّا في الحل **iteration (بالتكرار)**
 
-## الشريحة 52: **intuition for when to use recursion (حدس متى نستخدم الاستدعاء الذاتي)**
+## Slide 52: **intuition for when to use recursion (حدس متى نستخدم الاستدعاء الذاتي)**
 - تذكّر حين تعلّمنا حلقات `while`؟
 - تذكّر حين حاولنا كتابة برنامج يواصل سؤال المستخدم عن أي طريق يختار في «الغابات المفقودة» (the Lost Woods of Zelda)؟
 - لم نكن نعرف مسبقًا كم مرّة نحتاج أن نكرّر الحلقة! (أي كم مستوى من `if/else` نحتاج)
@@ -748,7 +748,7 @@ else:
 
 > **ملاحظة المترجم:** في أسفل هذه الشريحة في الأصل إشعار حقوق: «© Nintendo. All rights reserved. This content is excluded from our Creative Commons license. For more information, see https://ocw.mit.edu/help/faq-fair-use/». هذه المادة من طرف ثالث غير مشمولة برخصة CC، لذلك حُذف الرسم المرتبط بها ولم يُنشر، واقتصرت الترجمة على النص أعلاه.
 
-## الشريحة 53: intuition for when to use recursion (مثال آخر)
+## Slide 53: **intuition for when to use recursion (مثال آخر)**
 
 - في أمثلة الاستدعاء الذاتي على القوائم حتى الآن، كنّا نعرف كم مستوى نحتاج أن نكرّر فيه.
   - إمّا النظر إلى العناصر مباشرةً أو النظر إليها في مستوى واحد أعمق
@@ -773,13 +773,13 @@ for i in L:
 # done with the loop over L and all its elements
 ```
 
-## الشريحة 54: **problems that are naturally recursive (مسائل عودية بطبيعتها)**
+## Slide 54: **problems that are naturally recursive (مسائل عودية بطبيعتها)**
 - **A file system (نظام الملفات)**
 - ترتيب العمليات في آلة حاسبة (Order of operations in a calculator)
 - طاقم سكوبي-doo يبحث في قلعة مسكونة (Scooby Doo gang searching a haunted castle)
 - **Bureaucracy (البيروقراطية)**
 
-## الشريحة 55: لنرَ كيف ننتقل من مستوى واحد إلى مستويات كثيرة (بشكل عودي)
+## Slide 55: **how do we go from one level to many levels? recursion (كيف ننتقل من مستوى واحد إلى مستويات كثيرة؟)**
 
 - مثال: عكس عناصر قائمة (reverse a list's elements)
 - كيف نقسّم المسألة إلى نسخة أصغر من المسألة نفسها؟
@@ -790,7 +790,7 @@ for i in L:
 [1, 2, 3, 4]
 ```
 
-## الشريحة 56: same question — القائمة بعد الإزالة الأولى
+## Slide 56: **same question** — القائمة بعد الإزالة الأولى
 
 ```text
 [2, 3, 4, 1]
@@ -799,31 +799,31 @@ for i in L:
 - مثال: عكس عناصر قائمة
 - كيف نقسّم المسألة إلى نسخة أصغر من المسألة نفسها؟
 
-## الشريحة 57: same question
+## Slide 57: **same question**
 
 ```text
 [2, 3, 4, 1]
 ```
 
-## الشريحة 58: same question
+## Slide 58: **same question**
 
 ```text
 [3, 4, 2, 1]
 ```
 
-## الشريحة 59: same question
+## Slide 59: **same question**
 
 ```text
 [3, 4, 2, 1]
 ```
 
-## الشريحة 60: same question
+## Slide 60: **same question**
 
 ```text
 [4, 3, 2, 1]
 ```
 
-## الشريحة 61: same question
+## Slide 61: **same question**
 
 ```text
 [4, 3, 2, 1]
@@ -831,7 +831,7 @@ for i in L:
 
 > **ملاحظة المترجم:** الشرائح من 55 إلى 61 تكرّر السؤال نفسه («كيف نقسّم المسألة إلى نسخة أصغر؟») بينما تُظهر القائمة في حالة مختلفة، ولا يمكن استرجاع الأسهم أو الأرقام الترتيبية من طبقة النص؛ لذلك نُصّ على محتواها النصّي فقط.
 
-## الشريحة 62: **top-level only (عكس قائمة عناصر: المستوى الأعلى فقط)**
+## Slide 62: **top-level only (عكس قائمة عناصر: المستوى الأعلى فقط)**
 ```python
 def my_rev(L):
     # Base case
@@ -841,7 +841,7 @@ def my_rev(L):
 
 - حالة الأساس (Base case)
 
-## الشريحة 63: reversing a list: المستوى الأعلى فقط
+## Slide 63: **reversing a list: المستوى الأعلى فقط**
 
 ```python
 def my_rev(L):
@@ -855,7 +855,7 @@ def my_rev(L):
 - حالة الأساس
 - عكس قائمة ذات عنصر واحد هو تلك القائمة نفسها.
 
-## الشريحة 64: reversing a list: المستوى الأعلى فقط
+## Slide 64: **reversing a list: المستوى الأعلى فقط**
 
 ```python
 def my_rev(L):
@@ -871,7 +871,7 @@ def my_rev(L):
 - مثال: `[10,20,30,40]`
 - تُعيد: `<something> + [10]`
 
-## الشريحة 65: reversing a list: المستوى الأعلى فقط
+## Slide 65: **reversing a list: المستوى الأعلى فقط**
 
 ```python
 def my_rev(L):
@@ -886,7 +886,7 @@ def my_rev(L):
 - مثال: `[10,20,30,40]`
 - تُعيد: `my_rev([20,30,40]) + [10]`
 
-## الشريحة 66: reversing a list: المستوى الأعلى فقط — python tutor
+## Slide 66: **reversing a list: المستوى الأعلى فقط** — python tutor
 
 ```python
 def my_rev(L):
@@ -907,7 +907,7 @@ print(my_rev(test))
 
 - اختبرها
 
-## الشريحة 67: **all elements get reversed (كل العناصر تُعكس)**
+## Slide 67: **all elements get reversed (كل العناصر تُعكس)**
 - مثال: عكس كل العناصر في كل القوائم الفرعية
 - يجب أن نعرف ممّا إذا كان لدينا عنصر أم قائمة
 
@@ -919,7 +919,7 @@ print(my_rev(test))
 
 - العناصر (غير القوائم) تُوضع في النهاية، والقوائم تُعكس بذاتها
 
-## الشريحة 68: all elements get reversed
+## Slide 68: **all elements get reversed**
 
 القائمة في هذه الشريحة:
 
@@ -929,7 +929,7 @@ print(my_rev(test))
 
 - إن كانت قائمة، …
 
-## الشريحة 69: all elements get reversed
+## Slide 69: **all elements get reversed**
 
 القائمة في هذه الشريحة:
 
@@ -939,7 +939,7 @@ print(my_rev(test))
 
 - إن كانت قائمة، …
 
-## الشريحة 70: all elements get reversed
+## Slide 70: **all elements get reversed**
 
 القائمة في هذه الشريحة:
 
@@ -949,7 +949,7 @@ print(my_rev(test))
 
 - إن لم تكن قائمة …
 
-## الشريحة 71: all elements get reversed
+## Slide 71: **all elements get reversed**
 
 القائمة في هذه الشريحة:
 
@@ -959,7 +959,7 @@ print(my_rev(test))
 
 - وهكذا.
 
-## الشريحة 72: all elements get reversed
+## Slide 72: **all elements get reversed**
 
 القائمة في هذه الشريحة:
 
@@ -969,7 +969,7 @@ print(my_rev(test))
 
 - القوائم داخل القوائم تُعكس كل واحدة منها
 
-## الشريحة 73: all elements get reversed
+## Slide 73: **all elements get reversed**
 
 القائمة في هذه الشريحة:
 
@@ -979,7 +979,7 @@ print(my_rev(test))
 
 - القوائم داخل القوائم تُعكس كل واحدة منها
 
-## الشريحة 74: all elements get reversed
+## Slide 74: **all elements get reversed**
 
 القائمة في هذه الشريحة:
 
@@ -989,7 +989,7 @@ print(my_rev(test))
 
 - القوائم داخل القوائم تُعكس كل واحدة منها
 
-## الشريحة 75: reversing a list: كل العناصر تُعكس
+## Slide 75: **reversing a list: كل العناصر تُعكس**
 
 ```python
 def deep_rev(L):
@@ -1007,7 +1007,7 @@ def deep_rev(L):
 - حالة الأساس **ليست** نفسها
 - العنصر الواحد قد يكون إمّا
 
-## الشريحة 76: reversing a list: كل العناصر تُعكس
+## Slide 76: **reversing a list: كل العناصر تُعكس**
 
 ```python
 def deep_rev(L):
@@ -1025,7 +1025,7 @@ def deep_rev(L):
 - غير قائمة: إنها القائمة نفسها، كما في السابق
 - قائمة: لا بدّ من عكسها!
 
-## الشريحة 77: reversing a list: كل العناصر تُعكس
+## Slide 77: **reversing a list: كل العناصر تُعكس**
 
 ```python
 def deep_rev(L):
@@ -1041,7 +1041,7 @@ def deep_rev(L):
 - غير قائمة: إنها القائمة نفسها، كما في السابق
 - قائمة: لا بدّ من عكسها!
 
-## الشريحة 78: reversing a list: كل العناصر تُعكس
+## Slide 78: **reversing a list: كل العناصر تُعكس**
 
 ```python
 def deep_rev(L):
@@ -1062,7 +1062,7 @@ def deep_rev(L):
 - الخطوة العودية
 - استخرج العنصر الأول. قد يكون إمّا
 
-## الشريحة 79: reversing a list: كل العناصر تُعكس
+## Slide 79: **reversing a list: كل العناصر تُعكس**
 
 ```python
 def deep_rev(L):
@@ -1085,7 +1085,7 @@ def deep_rev(L):
 - غير قائمة: اعكس العناصر المتبقّية وألحق الناتج بالعنصر الأول
 - قائمة:
 
-## الشريحة 80: reversing a list: كل العناصر تُعكس
+## Slide 80: **reversing a list: كل العناصر تُعكس**
 
 ```python
 def deep_rev(L):
@@ -1110,7 +1110,7 @@ def deep_rev(L):
 - غير قائمة: اعكس العناصر المتبقّية وألحق الناتج بالعنصر الأول
 - قائمة: اعكس العناصر المتبقّية وألحق الناتج بالعنصر الأول **معكوسًا** (إنه قائمة أيضًا!)
 
-## الشريحة 81: **cleaned up code (عكس قائمة عناصر: كل العناصر تُعكس — الشيفرة المنظّفة)**
+## Slide 81: **cleaned up code (عكس قائمة عناصر: كل العناصر تُعكس — الشيفرة المنظّفة)**
 ```python
 def deep_rev(L):
     # Extract out the empty list
@@ -1125,12 +1125,12 @@ def deep_rev(L):
 - استخرج حالة القائمة الفارغة
 - استخرج `L[0]`
 
-## الشريحة 82: **big idea (الفكرة الكبرى)**
+## Slide 82: **big idea (الفكرة الكبرى)**
 - إجراء الاستدعاء الذاتي في هذه المحاضرة يمكن تطبيقه على **أي تسلسل مرتَّب قابل للفهرسة** (any indexable ordered sequence).
 - الفكرة نفسها ستنجح في مسائل تتضمّن سلاسل نصّية (strings).
 - الفكرة نفسها ستنجح في مسائل تتضمّن صفوفًا (tuples).
 
-## الشريحة 83: **major recursion takeaways (أهم الخلاصات حول الاستدعاء الذاتي)**
+## Slide 83: **major recursion takeaways (أهم الخلاصات حول الاستدعاء الذاتي)**
 - معظم المسائل تُحلّ بشكل حدسيّ أكثر بالتكرار (iteration)
 - نُظهر الاستدعاء الذاتي على هذه المسائل من أجل:
   - أن نُريك طريقة تفكير أخرى في المسألة نفسها (**Algorithm (الخوارزمية)**)
@@ -1146,13 +1146,13 @@ def deep_rev(L):
 - من المقبول أن تقسّم المسألة إلى كثير من `if`/`elif` (It's ok to break down the problem into many if/elifs)
 - ما دام أنك تتقدّم عوديًا نحو حالة أساس
 
-## الشريحة 84: **you try it! (جرّب بنفسك)**
+## Slide 84: **you try it! (جرّب بنفسك)**
 - أضفتُ أسئلة تدريب كثيرة على الاستدعاء الذاتي في ملف `.py` المرتبط بهذه المحاضرة، للتحضير للاختبار القصير (quiz).
 - 1) تمرين لتنفيذ دالة عودية (من غير قوائم داخل قوائم إلخ)
 - 2) تمرين لتنفيذ دالة عودية (بقوائم داخل قوائم داخل قوائم إلخ)
 - 3) ثلاثة تطبيقات عودية فيها أخطاء لإصلاحها (Three buggy recursion implementations to fix).
 
-## الشريحة 85: MIT OpenCourseWare
+## Slide 85: **MIT OpenCourseWare**
 
 - <https://ocw.mit.edu>
 - 6.100L Introduction to Computer Science and Programming Using Python — Fall 2022
