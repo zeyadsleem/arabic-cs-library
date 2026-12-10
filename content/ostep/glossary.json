@@ -112,6 +112,12 @@
       "firstSection": "2.6"
     },
     {
+      "en": "best fit",
+      "ar": "الملاءمة الأفضل",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.3"
+    },
+    {
       "en": "blocked",
       "ar": "محجوبة",
       "firstPage": "cpu-intro--index",
@@ -122,6 +128,12 @@
       "ar": "سجل الحدود",
       "firstPage": "vm-mechanism--index",
       "firstSection": "15.3"
+    },
+    {
+      "en": "buddy allocation",
+      "ar": "التخصيص الرفيقي",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.4"
     },
     {
       "en": "buffer",
@@ -146,6 +158,12 @@
       "ar": "الابن",
       "firstPage": "cpu-api--index",
       "firstSection": "5.1"
+    },
+    {
+      "en": "coalescing",
+      "ar": "الالتئام",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.2"
     },
     {
       "en": "coarse-grained",
@@ -304,6 +322,12 @@
       "firstSection": "5.1"
     },
     {
+      "en": "external fragmentation",
+      "ar": "التجزئة الخارجية",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17"
+    },
+    {
       "en": "fairness",
       "ar": "العدالة",
       "firstPage": "cpu-sched--index",
@@ -334,6 +358,12 @@
       "firstSection": "16.5"
     },
     {
+      "en": "first fit",
+      "ar": "الملاءمة الأولى",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.3"
+    },
+    {
       "en": "frame pointer",
       "ar": "إطار التنشيط",
       "firstPage": "cpu-intro--index",
@@ -344,6 +374,12 @@
       "ar": "القائمة الحرة",
       "firstPage": "vm-mechanism--index",
       "firstSection": "15.4"
+    },
+    {
+      "en": "free-space management",
+      "ar": "إدارة المساحة الحرة",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17"
     },
     {
       "en": "function arguments",
@@ -368,6 +404,12 @@
       "ar": "العتاد",
       "firstPage": "intro--index",
       "firstSection": "2.1"
+    },
+    {
+      "en": "header",
+      "ar": "ترويسة",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.2"
     },
     {
       "en": "heap",
@@ -398,6 +440,12 @@
       "ar": "الاستراحات",
       "firstPage": "cpu-api--index",
       "firstSection": "5"
+    },
+    {
+      "en": "internal fragmentation",
+      "ar": "التجزئة الداخلية",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.1"
     },
     {
       "en": "interrupt",
@@ -567,6 +615,12 @@
       "ar": "تعدّد البرمجة",
       "firstPage": "intro--index",
       "firstSection": "2.6"
+    },
+    {
+      "en": "next fit",
+      "ar": "الملاءمة التالية",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.3"
     },
     {
       "en": "niceness",
@@ -953,6 +1007,12 @@
       "firstSection": "16.1"
     },
     {
+      "en": "segregated list",
+      "ar": "قائمة منفصلة",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.4"
+    },
+    {
       "en": "semaphores",
       "ar": "الإشارات",
       "firstPage": "preface--index",
@@ -987,6 +1047,12 @@
       "ar": "المشاركة المكانية",
       "firstPage": "cpu-intro--index",
       "firstSection": "4"
+    },
+    {
+      "en": "splitting",
+      "ar": "التقسيم",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.2"
     },
     {
       "en": "stack",
@@ -1245,6 +1311,12 @@
       "ar": "حمل العمل",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.1"
+    },
+    {
+      "en": "worst fit",
+      "ar": "الملاءمة الأسوأ",
+      "firstPage": "vm-freespace--index",
+      "firstSection": "17.3"
     }
   ]
 }
