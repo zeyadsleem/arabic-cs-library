@@ -285,7 +285,7 @@ print(f1 * f2)
 | `print(f1 * f2)` | `Error!` |
 
 ## Slide 19: **special operators implemented with dunder methods (معاملات خاصة نُنفَّذها بدوال «dunder»)**
-- رموز مثل `+`، `-`، `==`، `<`، `>`، `len()`، `print` وغيرها الكثير هي **ترميزات مختصرة** (shorthand notations)
+- رموز مثل `+`، `-`، `==`، `<`، `>`، `len()`، `print` وغيرها الكثير هي **shorthand notations (ترميزات مختصرة)**
 - في الكواليس، تُستبدل هذه بدالة!
 
 <https://docs.python.org/3/reference/datamodel.html#basic-customization>

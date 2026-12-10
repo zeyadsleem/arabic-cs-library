@@ -445,7 +445,7 @@ plt.grid()
 
 ![الشريحة 56: تكرار كل خانة](/images/mit-6100l/lecture-25-slide-56.webp)
 
-**قانون بنفورد (Benford's Law):**
+**Benford's Law (قانون بنفورد):**
 
 $$P_d = \log_{10}\left(1 + \frac{1}{d}\right)$$
 

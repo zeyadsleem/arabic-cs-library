@@ -271,7 +271,10 @@ function checkCourse(course) {
     for (const gloss of glossesOf(fs.readFileSync(file, 'utf8'))) {
       result.glosses += 1;
       if (gloss.arabicFirst) {
-        result.arabicFirst.push({ page, line: gloss.line, term: gloss.term });
+        const key = `${page.split(path.sep).join('/')}::${normalize(gloss.term)}`;
+        const reason = allowlist.get(key);
+        if (reason) result.excused.push({ page, line: gloss.line, term: gloss.term, reason });
+        else result.arabicFirst.push({ page, line: gloss.line, term: gloss.term });
         continue;
       }
       if (!sourceText.includes(normalize(gloss.term))) {
@@ -292,7 +295,7 @@ function checkCourse(course) {
 function printCourse(result, label) {
   const { course, pages, pagesWithoutSource, glosses, misses, excused, arabicFirst } = result;
   console.log(
-    `${label}: ${pages} pages, ${glosses} glosses, ${misses.length} not in source, ${arabicFirst.length} Arabic-first` +
+    `${label}: ${pages} pages, ${glosses} glosses, ${misses.length} not in source, ${arabicFirst.length} Arabic-first bold terms` +
       (excused.length ? `, ${excused.length} excused by scripts/gloss-allowlist.json` : '') +
       (pagesWithoutSource.length ? `, ${pagesWithoutSource.length} pages with no source file` : ''),
   );

@@ -259,7 +259,7 @@ assert <statement that should be true>, "message if not true"
 - يمكن أن تجعل تحديد **bug (مصدر الخطأ)** أسهل.
 
 ## Slide 14: **example with something you’ve already seen (مثال على شيفرة رأيتها من قبل)**
-- دالة تجمع أرقامًا في سلسلة **غير فارغة** (NON-EMPTY).
+- دالة تجمع أرقامًا في سلسلة **NON-EMPTY (غير فارغة)**.
 - إيقاف التنفيذ يعني أن النتيجة السيّئة لا تنتشر.
 
 ```python

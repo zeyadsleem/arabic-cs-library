@@ -41,7 +41,7 @@ title: "المحاضرة 17: الأصناف في Python (Python Classes)"
 ```
 
 - كل واحد منها **object (كائن)**، وكل كائن له:
-  - **تمثيل داخلي للبيانات** (internal data representation) — **primitive (أولي)** **composite (مركّب)**
+  - **internal data representation (تمثيل داخلي للبيانات)** — **primitive (أولي)** **composite (مركّب)**
   - **procedures (مجموعة من الإجراءات)** للتفاعل مع الكائن
 - الكائن هو **instance (نسخة)** من **type (نوع)**
   - `1234` نسخة من `int`
@@ -163,7 +163,7 @@ class Coordinate(object):
 ## Slide 13: **what are attributes? (ما هي السمات؟)**
 - بيانات وإجراءات «تنتمي» إلى الصنف
 
-- **سمات البيانات (data attributes)**
+- **data attributes (سمات البيانات)**
   - تخيّل البيانات ككائنات/متغيّرات أخرى تُكوِّن الصنف
   - مثال: الإحداثيّ يتكوّن من عددين
 
