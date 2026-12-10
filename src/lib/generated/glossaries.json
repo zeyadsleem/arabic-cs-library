@@ -1,0 +1,321 @@
+{
+  "sicp": {
+    "course": "sicp",
+    "source": "Structure and Interpretation of Computer Programs",
+    "updated": "2026-12-10",
+    "terms": [
+      {
+        "en": "applicative-order evaluation",
+        "ar": "التقييم بالترتيب التطبيقيّ",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.5"
+      },
+      {
+        "en": "arguments",
+        "ar": "المعطيات",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "block structure",
+        "ar": "البنية الكتليّة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "broken heart",
+        "ar": "القلب المكسور",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "bugs",
+        "ar": "العلل",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "case analysis",
+        "ar": "تحليل الحالات",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.6"
+      },
+      {
+        "en": "clauses",
+        "ar": "بنودًا",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.6"
+      },
+      {
+        "en": "combinations",
+        "ar": "التركيبات",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "compacting",
+        "ar": "ضاغط",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "compound procedure",
+        "ar": "إجراءٌ مركّب",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.4"
+      },
+      {
+        "en": "computational process",
+        "ar": "العمليّة الحسابيّة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "cube roots",
+        "ar": "الجذور التكعيبيّة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.7"
+      },
+      {
+        "en": "data",
+        "ar": "البيانات",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "debug",
+        "ar": "يُصحّحون",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "declarative knowledge",
+        "ar": "المعرفة الإعلانيّة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.7"
+      },
+      {
+        "en": "environment",
+        "ar": "البيئة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.2"
+      },
+      {
+        "en": "evaluating",
+        "ar": "تقييمه",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "expression",
+        "ar": "تعبيرًا",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "free list",
+        "ar": "قائمةٍ حرّة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "glitches",
+        "ar": "الخلل",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "global environment",
+        "ar": "البيئة العامّة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.2"
+      },
+      {
+        "en": "imperative knowledge",
+        "ar": "المعرفة الأمرة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.7"
+      },
+      {
+        "en": "interpreter",
+        "ar": "المفسّر",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "lexical scoping",
+        "ar": "النطاق المعجميّ",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "mark-sweep",
+        "ar": "الكي والمسح",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "means of abstraction",
+        "ar": "وسائل التجريد",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "means of combination",
+        "ar": "وسائل التركيب",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "module",
+        "ar": "وحدة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "nested",
+        "ar": "متداخلة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "normal-order evaluation",
+        "ar": "التقييم بالترتيب الاعتياديّ",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.5"
+      },
+      {
+        "en": "operands",
+        "ar": "العوامل",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "operator",
+        "ar": "المشغّل",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "predicate",
+        "ar": "مُسَيِّم",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.6"
+      },
+      {
+        "en": "prefix form",
+        "ar": "صيغةٍ سابقة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.6"
+      },
+      {
+        "en": "prefix notation",
+        "ar": "الترميز البادئ",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "pretty-printing",
+        "ar": "الطبع الأنيق",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "primitive expressions",
+        "ar": "التعابير الأوّليّة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "procedural abstraction",
+        "ar": "تجريدًا إجرائيًّا",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "procedure definitions",
+        "ar": "تعريفات الإجراءات",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.4"
+      },
+      {
+        "en": "procedures",
+        "ar": "الإجراءات",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "program",
+        "ar": "البرنامج",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "programming languages",
+        "ar": "لغات البرمجة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "read-eval-print loop",
+        "ar": "حلقة القراءة والتقييم والطباعة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.1"
+      },
+      {
+        "en": "recursion equations",
+        "ar": "معادلات التعاود",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "recursive",
+        "ar": "تعاوديّة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.3"
+      },
+      {
+        "en": "scope",
+        "ar": "نطاق",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "special forms",
+        "ar": "الصيغ الخاصّة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.3"
+      },
+      {
+        "en": "syntax",
+        "ar": "صياغة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.3"
+      },
+      {
+        "en": "tagged architectures",
+        "ar": "ذات بنيةٍ موسومة",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.8"
+      },
+      {
+        "en": "tree accumulation",
+        "ar": "التراكم الشجريّ",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.3"
+      },
+      {
+        "en": "value",
+        "ar": "قيمتُهُ",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.2"
+      },
+      {
+        "en": "variable",
+        "ar": "متغيّر",
+        "firstPage": "c1-building-abstractions-with-procedures--index",
+        "firstSection": "1.1.2"
+      }
+    ]
+  }
+}
