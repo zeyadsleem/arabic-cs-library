@@ -90,7 +90,7 @@ print(calc(add, 2, 3))
 
 ## **Lecture 9: lambda functions and an introduction to tuples and lists (المحاضرة 9)**
 
-### ملاحظات إضافية على الدوال
+### Additional notes on functions (ملاحظات إضافية على الدوال)
 
 - للدوال نوع خاص بها.
 - يمكن **arguments (تمريرها كوسائط)** إلى دوال أخرى.
@@ -121,7 +121,7 @@ print(y(4))  # this prints 9 to the console
 - يمكن أن تكون الكائنات من أي نوع.
 - وهي **mutable (قابلة للتغيير)** — أي يمكن تغييرها بعد إنشائها.
 
-### عمليات شائعة على القوائم والصفوف
+### Common operations on lists and tuples (عمليات شائعة على القوائم والصفوف)
 
 ****Indexing (الفهرسة)**:**
 

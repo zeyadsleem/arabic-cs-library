@@ -6,7 +6,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 # Chapter 24 Dialogue: Virtual Memory (Summary) (الفصل 24: حوار: الذاكرة الافتراضية، خلاصة)
 
-## Summary Dialogue on Memory Virtualization (حوار ختامي حول المحاكاة الافتراضية للذاكرة)
+## Summary Dialogue on Memory Virtualization (حوار ختامي حول افتراضية الذاكرة)
 
 **الطالب:** (يجرع ريقًا) يا للهول، كانت هذه مادة كثيرة.
 
