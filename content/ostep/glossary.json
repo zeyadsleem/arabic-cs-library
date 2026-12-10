@@ -88,6 +88,12 @@
       "firstSection": "26.4"
     },
     {
+      "en": "atomicity violation",
+      "ar": "انتهاك الذرّية",
+      "firstPage": "threads-bugs--index",
+      "firstSection": "32.2"
+    },
+    {
       "en": "automatic memory",
       "ar": "الذاكرة التلقائية",
       "firstPage": "vm-api--index",
@@ -332,6 +338,12 @@
       "ar": "الجمود",
       "firstPage": "threads-sema--index",
       "firstSection": "31.4"
+    },
+    {
+      "en": "deadlock avoidance",
+      "ar": "تجنّب الجمود",
+      "firstPage": "threads-bugs--index",
+      "firstSection": "32.3"
     },
     {
       "en": "device driver",
@@ -682,6 +694,12 @@
       "firstSection": "28"
     },
     {
+      "en": "lock ordering",
+      "ar": "ترتيب الأقفال",
+      "firstPage": "threads-bugs--index",
+      "firstSection": "32.3"
+    },
+    {
       "en": "lottery scheduling",
       "ar": "الجدولة باليانصيب",
       "firstPage": "cpu-sched-lottery--index",
@@ -837,6 +855,12 @@
       "ar": "العرّاف",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.9"
+    },
+    {
+      "en": "order violation",
+      "ar": "انتهاك الترتيب",
+      "firstPage": "threads-bugs--index",
+      "firstSection": "32.2"
     },
     {
       "en": "overheads",
