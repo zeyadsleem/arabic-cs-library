@@ -17,7 +17,7 @@ source: "https://stevekinney.com/courses/openclaw/connecting-a-remote-node"
 >
 > بعد الموافقة على عقدة، تستطيع بوابة مخترقة أن تطلب منها فعل كل ما سمحت به. فوضع gateway على خادم يحسّن التوفّر، لكنه لا يحمي جهاز Mac. أبقِ مجموعة القدرات الموافَق عليها صغيرة.
 
-## قبل أن تبدأ
+## Before You Start (قبل أن تبدأ)
 
 ستحتاج إلى:
 
@@ -33,7 +33,7 @@ source: "https://stevekinney.com/courses/openclaw/connecting-a-remote-node"
 | هل يُسمح لهذا الجهاز بالاتصال؟ | المصادقة |
 | ما الذي يُسمح له بفعله فعليًا؟ | سياسة الأدوات والتنفيذ |
 
-## الخطوة 1: تأكد من أن البوابة سليمة وخاصة
+## Step 1: Confirm the Gateway Is Healthy and Private (الخطوة 1: تأكد من أن البوابة سليمة وخاصة)
 
 على الجهاز الذي يشغّل gateway، تحقق من أنها تعمل وتستمع على الواجهة المحلية (loopback) فقط، وأن Tailscale Serve ينشرها بشكل خاص:
 
@@ -55,7 +55,7 @@ tailscale serve status
 https://gateway-host.your-tailnet.ts.net
 ```
 
-## الخطوة 2: اضبط سياسة تنفيذ على جهاز Mac أولًا
+## Step 2: Set an Execution Policy on the Mac First (الخطوة 2: اضبط سياسة تنفيذ على جهاز Mac أولًا)
 
 **افعل هذا قبل الاقتران.** فبشكل افتراضي، تكون موافقات التنفيذ المحلية للعقدة مضبوطة على `full` مع إيقاف `ask`. وـ node التي تتصل قبل كتابة سياستها ستشغّل الأوامر دون سؤال.
 
@@ -89,7 +89,7 @@ openclaw approvals get
 - سياسة الموافقات ليست صندوقًا رمليًا لنظام الملفات. فالأمر الموافَق عليه يعمل بكل ما يملكه حساب macOS لديك من وصول.
 - لمعرفة معاني `security` و`ask` و`askFallback`، وكيف تصل إليك الموافقات، راجع [الأمان والموافقات](https://stevekinney.com/courses/openclaw/security-and-approvals#layer-3-exec-approvals).
 
-## الخطوة 3: اختر كيف توصل جهاز Mac
+## Step 3: Choose How to Connect the Mac (الخطوة 3: اختر كيف توصل جهاز Mac)
 
 اختر **واحدًا** من هذه. فتطبيق سطح المكتب يتضمّن بيئة تشغيل node أصلًا، لذا فإن تشغيل عقدة منفصلة بلا واجهة إلى جانبه يمنح جهازًا واحدًا هويتين.
 
@@ -106,7 +106,7 @@ openclaw approvals get
 >   openclaw@gateway-host
 > ```
 
-### الخيار أ: تطبيق macOS
+### Option A: The macOS App (الخيار أ: تطبيق macOS)
 
 1. افتح تطبيق OpenClaw وانتقل إلى **الإعدادات → الاتصال**.
 2. اختر **بعيد (مضيف آخر)**.
@@ -117,7 +117,7 @@ openclaw approvals get
 
 استخدم **الاتصال البعيد الأساسي** لعلاقة node. أما إضافة لوحة تحكم محفوظة للبوابة فأمر مختلف؛ فهي تحفظ واجهة التحكم (Control UI) في المفضلة فقط ولا تجعل جهاز Mac عقدة.
 
-### الخيار ب: عقدة بلا واجهة
+### Option B: A Headless Node (الخيار ب: عقدة بلا واجهة)
 
 1. ثبّت أداة سطر الأوامر (CLI) دون تشغيل التهيئة الأولية. فأنت تثبّت مضيف عقدة، لا بوابة ثانية: <code><span class="line"><span style="color:#82AAFF;font-style:italic">curl</span><span style="color:#82AAFF"> -fsSL</span><span style="color:#82AAFF"> -o</span><span style="color:#ECC48D"> openclaw-install.sh</span><span style="color:#ECC48D"> https://openclaw.ai/install.sh</span></span>
 <span class="line"><span style="color:#82AAFF;font-style:italic">less</span><span style="color:#ECC48D"> openclaw-install.sh</span></span>
@@ -130,7 +130,7 @@ openclaw approvals get
 
 اترك `--commands` معطّلًا في الوقت الحالي. فهو يضيّق مجموعة الأوامر المعلنة، لكنه يعطّل أيضًا نشر المهارات وأدوات الإضافات وخوادم MCP واستخدام الحاسوب واستضافة العمال.
 
-## الخطوة 4: وافق على العقدة
+## Step 4: Approve the Node (الخطوة 4: وافق على العقدة)
 
 الاتصال ليس كالثقة. فهناك موافقتان منفصلتان:
 
@@ -164,7 +164,7 @@ openclaw nodes approve "<node-request-id>"
 
 بعض مسارات التسجيل توافق على المرحلتين نيابة عنك، فلا تتفاجأ إن رأيت مطالبة واحدة فقط. وإن طلبت node لاحقًا قدرات إضافية، فتوقع أن يُطلب منك الموافقة مرة أخرى.
 
-## الخطوة 5: تحقق من الاتصال
+## Step 5: Verify the Connection (الخطوة 5: تحقق من الاتصال)
 
 على gateway، تأكد من أن node متصلة، وانظر فيما وُوفق عليه:
 
@@ -188,7 +188,7 @@ openclaw nodes invoke --node "<node-id>" --command system.which \
 
 إن اخترت التطبيق وأردت ميزات أصلية، فسيطلب macOS أيضًا أذوناته الخاصة لميزات مثل التقاط الشاشة. امنح فقط ما تنوي استخدامه. فالاتصال السليم لا يقول شيئًا عن مدى توفّر تلك الميزات.
 
-## الخطوة 6: أرسل العمل إلى العقدة عن قصد
+## Step 6: Send Work to the Node on Purpose (الخطوة 6: أرسل العمل إلى العقدة عن قصد)
 
 اقتران عقدة **لا** يرسل الأوامر إليها. فبشكل افتراضي، لن يختار `host=auto` node نيابة عنك. لتشغيل شيء على جهاز Mac، صرّح بذلك:
 
@@ -204,7 +204,7 @@ openclaw nodes invoke --node "<node-id>" --command system.which \
 >
 > node المقترنة لا تجعل ACP يعمل عليها. فأُطر ACP تعمل على مضيف gateway. أما Codex الأصلي فيستطيع استخدام عقدة، ويغطي [ACP وعقد Mac](https://stevekinney.com/courses/openclaw/acpx-runtime-plugin#acp-and-mac-nodes) ما ينجح وما لا ينجح.
 
-## الخطوة 7: شغّل اختبار قبول
+## Step 7: Run an Acceptance Test (الخطوة 7: شغّل اختبار قبول)
 
 فحص الاتصال لا يكفي. أثبت أن نمط الفشل يعمل أيضًا:
 
@@ -215,7 +215,7 @@ openclaw nodes invoke --node "<node-id>" --command system.which \
 
 سجل اقتران محفوظ لا يعني أن node متصلة الآن، لذا صمّم سير عملك ليبلّغ عن عقدة مفقودة بدلًا من افتراض وجودها.
 
-## استكشاف الأخطاء وإصلاحها
+## Troubleshooting (استكشاف الأخطاء وإصلاحها)
 
 | العرَض | أول ما تتحقق منه |
 | --- | --- |
@@ -234,7 +234,7 @@ openclaw nodes pending
 openclaw logs --follow
 ```
 
-## إزالة عقدة
+## Removing a Node (إزالة عقدة)
 
 لإبطال عقدة، شغّل هذا على gateway:
 

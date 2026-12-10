@@ -17,7 +17,7 @@ title: "الاتصال بـ OpenClaw بأمان عبر Tailscale"
 >
 > لا يستطيع [Railway](https://railway.com/?referralCode=kinney) تشغيل Tailscale إلى جانب gateway، لذا يحتاج إلى ترتيب مختلف. راجع [تشغيل OpenClaw على Railway مع Tailscale](https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-with-tailscale).
 
-## Serve مقابل Funnel
+## Serve vs. Funnel (Serve مقابل Funnel)
 
 يملك Tailscale طريقتين لنشر خدمة، والخلط بينهما هو الخطأ الأكثر شيوعًا.
 
@@ -31,7 +31,7 @@ title: "الاتصال بـ OpenClaw بأمان عبر Tailscale"
 >
 > يضع Funnel واجهة التحكم (Control UI) في بوابتك على الإنترنت العام خلف كلمة مرور مشتركة واحدة. ومن يملك تلك الكلمة يحصل على صلاحية مشغّل كاملة. وكل ما في هذا الدرس يستخدم Serve.
 
-## قبل أن تبدأ
+## Before You Start (قبل أن تبدأ)
 
 ستحتاج إلى:
 
@@ -39,7 +39,7 @@ title: "الاتصال بـ OpenClaw بأمان عبر Tailscale"
 - [حساب Tailscale](https://login.tailscale.com/).
 - Tailscale مثبّت على **كلٍّ** من مضيف gateway وكل جهاز تريد الاتصال منه.
 
-## الخطوة 1: ثبّت Tailscale على مضيف البوابة
+## Step 1: Install Tailscale on the Gateway Host (الخطوة 1: ثبّت Tailscale على مضيف البوابة)
 
 يجب تثبيت Tailscale **وتسجيل الدخول إليه** على الجهاز الذي تشغّل عليه gateway. على مضيف Linux:
 
@@ -59,14 +59,14 @@ sudo tailscale up --ssh --hostname=openclaw
 
 على جهاز Mac، ثبّت تطبيق Tailscale وسجّل الدخول. يجد OpenClaw أداة سطر الأوامر داخل حزمة التطبيق (app bundle) بنفسه، فلا حاجة إلى إضافتها إلى `PATH` لديك.
 
-## الخطوة 2: فعّل MagicDNS وشهادات HTTPS
+## Step 2: Turn On MagicDNS and HTTPS Certificates (الخطوة 2: فعّل MagicDNS وشهادات HTTPS)
 
 في [وحدة تحكم إدارة Tailscale](https://login.tailscale.com/admin)، تأكد من أن كليهما مفعّل:
 
 1. **MagicDNS**، لتحصل الأجهزة على أسماء مثل `openclaw.your-tailnet.ts.net`.
 2. **HTTPS certificates (شهادات HTTPS)**، تحت **DNS → HTTPS certificates**. يستخدمها Tailscale لمنح gateway شهادة حقيقية.
 
-## الخطوة 3: تأكد من أن البوابة تتطلب المصادقة
+## Step 3: Make Sure the Gateway Requires Authentication (الخطوة 3: تأكد من أن البوابة تتطلب المصادقة)
 
 لا يمكن الجمع بين Serve و`gateway.auth.mode: "none"`. تحقق من أن لديك رمزًا (وهو الافتراضي)، أو كلمة مرور، أو مصادقة عبر وسيط موثوق مضبوطة. وإن لم يكن لديك رمز بعد، فولّد واحدًا:
 
@@ -84,7 +84,7 @@ openssl rand -hex 32
 
 فضّل متغير البيئة `OPENCLAW_GATEWAY_TOKEN` على كتابة السر في ملف الإعدادات، حتى لا ينتهي به الأمر في مستودع أبدًا.
 
-## الخطوة 4: وجّه البوابة إلى Tailscale Serve
+## Step 4: Point the Gateway at Tailscale Serve (الخطوة 4: وجّه البوابة إلى Tailscale Serve)
 
 على مضيف gateway:
 
@@ -111,7 +111,7 @@ openclaw gateway restart
 >
 > قد يستغرق أول طلب HTTPS بعد تفعيل Serve بعض الوقت لأن الشهادة قيد الإصدار. دعه يكتمل ثم حاول مجددًا.
 
-## الخطوة 5: اسمح لأجهزتك بالوصول إلى البوابة
+## Step 5: Allow Your Devices to Reach the Gateway (الخطوة 5: اسمح لأجهزتك بالوصول إلى البوابة)
 
 يطيع Serve سياسة الوصول في شبكة tailnet لديك. وإن لم تسمح سياستك بذلك، يعمل العنوان على مضيف gateway **بينما تنتهي المهلة بصمت في كل مكان آخر**. وهذا هو السبب الأول وراء عبارة «لا يعمل».
 
@@ -130,7 +130,7 @@ openclaw gateway restart
 
 يعني `autogroup:member` كل من على شبكة tailnet لديك. وإن شاركها آخرون، فضيِّق `src` إلى مستخدم أو مجموعة أو وسم محدّد يغطي فقط الأجهزة التي ينبغي أن تملك الوصول.
 
-## الخطوة 6: تحقق من نجاح الأمر
+## Step 6: Verify It Worked (الخطوة 6: تحقق من نجاح الأمر)
 
 أولًا، على مضيف gateway، تحقق من وجود المسار:
 
@@ -160,7 +160,7 @@ lsof -nP -iTCP:18789 -sTCP:LISTEN
 sudo ss -tlnp | grep -v '127.0.0.1\|::1'
 ```
 
-## الخطوة 7: صِل أجهزتك
+## Step 7: Connect Your Devices (الخطوة 7: صِل أجهزتك)
 
 كل شيء يستخدم العنوان نفسه. افتحه في متصفح للوصول إلى واجهة التحكم (Control UI):
 
@@ -180,7 +180,7 @@ wss://<host>.<tailnet>.ts.net
 
 ما زال كل جهاز جديد يحتاج إلى هويته الخاصة وإلى موافقة. فالشبكة الخاصة توصل الجهاز إلى الباب الأمامي، لكنها لا تتخطى القفل.
 
-## اختياري: سجّل الدخول بهوية Tailscale
+## Optional: Sign In with Your Tailscale Identity (اختياري: سجّل الدخول بهوية Tailscale)
 
 مع Serve، يستطيع OpenClaw أن يتعرّف على هويتك من Tailscale نفسه بدل طلب الرمز المشترك في كل مرة. فهو يفحص الطلب مقابل الخادم الخفي المحلي لـ Tailscale (`tailscale whois`)، لذا لا يستطيع أي عميل تزوير الهوية.
 
@@ -196,7 +196,7 @@ wss://<host>.<tailnet>.ts.net
 openclaw config set gateway.auth.allowTailscale false
 ```
 
-## دقّق في مدى تعرّضك
+## Audit Your Exposure (دقّق في مدى تعرّضك)
 
 شغّل التدقيق المدمج، ثم تحقق مجددًا من جهة Tailscale:
 
@@ -208,7 +208,7 @@ lsof -nP -iTCP:18789 -sTCP:LISTEN
 
 ينبغي أن يُبلّغ `openclaw status` عن تعرّض Tailscale بالقيمة `serve` (أو `off`)، وليس `funnel` أبدًا. ووجود Funnel عام أو ربط على شبكة محلية (LAN) نتيجة يطلب منك التدقيق إصلاحها فورًا.
 
-## استكشاف الأخطاء وإصلاحها
+## Troubleshooting (استكشاف الأخطاء وإصلاحها)
 
 | العرَض | أول ما تفحصه |
 | --- | --- |

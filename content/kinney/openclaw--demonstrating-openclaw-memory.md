@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/openclaw/demonstrating-openclaw-memory"
 
 إليك عرضًا توضيحيًا بسيطًا للذاكرة الدائمة في OpenClaw. والهدف هو تعليمه شيئًا في جلسة واحدة، والتحقّق من أنه حفظ المعلومة، ثم اختبار ما إذا كان يتذكّرها في جلسة جديدة تمامًا.
 
-## الخطوة 1: اطلب من OpenClaw أن يتذكّر شيئًا
+## Step 1: Tell OpenClaw to remember something (الخطوة 1: اطلب من OpenClaw أن يتذكّر شيئًا)
 
 الصق هذا في دردشة OpenClaw:
 
@@ -33,7 +33,7 @@ After saving it, tell me:
 
 يمنحنا المشروع الخيالي اختبارًا سهل التمييز دون خلط معلومات تجريبية في تفضيلاتك الحقيقية.
 
-## الخطوة 2: تحقّق من كتابة الذاكرة
+## Step 2: Verify that the memory was written (الخطوة 2: تحقّق من كتابة الذاكرة)
 
 لا تقبل «سأتذكّر ذلك» دليلًا. فالنماذج اللغوية بارعة بشكل استثنائي في الإبلاغ بثقة عن إنجازها أمورًا.
 
@@ -53,7 +53,7 @@ Do not answer based solely on our conversation history. If you cannot access or 
 
 حسب تهيئة وكيلك، قد يخزّن المعلومة في `MEMORY.md`، أو في ملف Markdown بتاريخ ضمن `memory/`، أو في خلفية ذاكرة أخرى مُهيّأة.
 
-## الخطوة 3: ابدأ جلسة جديدة تمامًا
+## Step 3: Start a completely new session (الخطوة 3: ابدأ جلسة جديدة تمامًا)
 
 في OpenClaw، اكتب:
 
@@ -87,7 +87,7 @@ Use your persistent memory, not previous conversation history. Tell me which mem
 
 ![جلسة جديدة تجيب عن أسئلة Project Magpie وتسمّي MEMORY.md وUSER.md كمصدرين لها](/images/kinney/5c2c085666a78303.webp)
 
-## الخطوة 4: اختبر الاسترجاع الدلالي من الذاكرة
+## Step 4: Test semantic memory retrieval (الخطوة 4: اختبر الاسترجاع الدلالي من الذاكرة)
 
 هذا هو الاختبار الأكثر إثارة للاهتمام لأنه يفحص ما إذا كان OpenClaw قادرًا على استرجاع المعلومة حين يستخدم سؤالك صياغة مختلفة.
 
@@ -103,7 +103,7 @@ Search your persistent memory for relevant information. Don't guess if you can't
 
 يمكن لـ `memory_search` في OpenClaw استرجاع الذكريات ذات الصلة دلاليًا، بينما يمكن لـ `memory_get` قراءة محتواها الأصلي.
 
-## الخطوة 5: افحص الذاكرة بشكل مستقل
+## Step 5: Inspect memory independently (الخطوة 5: افحص الذاكرة بشكل مستقل)
 
 إذا كان لديك وصول طرفية إلى الجهاز الذي يستضيف OpenClaw، فافحص الملفات الأساسية:
 
@@ -115,7 +115,7 @@ grep -Rni "Project Magpie" ~/.openclaw/workspace/memory/
 
 تفترض هذه المسارات مساحة العمل الافتراضية للوكيل. وإذا كان وكيلك يستخدم مساحة عمل مخصّصة، فاستبدل ذلك الموقع.
 
-## ما الذي يُعدّ نجاحًا؟
+## What counts as success? (ما الذي يُعدّ نجاحًا؟)
 
 | الاختبار | النتيجة المتوقعة |
 | --- | --- |
