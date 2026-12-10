@@ -1,4 +1,5 @@
 import { error } from '@sveltejs/kit';
+import { building } from '$app/environment';
 import { getBook, getPrevNext, sectionPath } from '$lib/content.js';
 
 export const entries = () =>
@@ -30,5 +31,16 @@ export async function load({ params }) {
     throw error(404, 'القسم غير موجود');
   }
   const { prev, next } = getPrevNext(params.book, params.chapter, params.slug);
-  return { book, chapter, section, prev, next, sectionPath };
+  const data = { book, chapter, section, prev, next, sectionPath };
+  if (building) {
+    const { readFile } = await import('node:fs/promises');
+    try {
+      data.content = JSON.parse(
+        await readFile(`src/lib/generated/sections/${params.book}__${params.chapter}--${params.slug}.json`, 'utf8'),
+      );
+    } catch {
+      /* the server load reports the missing section at runtime */
+    }
+  }
+  return data;
 }
