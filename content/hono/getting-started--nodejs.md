@@ -20,7 +20,7 @@ lang: ar
 
 بشكل أساسي، يمكنك ببساطة استخدام أحدث إصدار من كل إصدار رئيسي (major release).
 
-## 1. الإعداد
+## 1. Setup (1. الإعداد)
 
 يتوفر قالب بداية لـ Node.js.
 ابدأ مشروعك باستخدام الأمر "create-hono".
@@ -71,7 +71,7 @@ bun i
 ```
 
 
-## 2. مرحبًا بالعالم
+## 2. Hello World (2. مرحبًا بالعالم)
 
 تعديل `src/index.ts`:
 
@@ -108,7 +108,7 @@ process.on('SIGTERM', () => {
 
 على `Node.js`، `serve()` يلفّ `node:http` الوحدة ويُرجع مثيل الخادم الأساسي، لذا فإن إغلاقه يعود إليك. يقدم Bun و Deno معالجات Fetch أصليًا (natively) ويديران الخادم بأنفسهما، ولهذا لا تتضمن أدلتهما هذه الخطوة.
 
-## 3. تشغيل
+## 3. Run (3. تشغيل)
 
 شغّل خادم التطوير محليًا. ثم، ادخل إلى `http://localhost:3000` في متصفح الويب الخاص بك.
 
@@ -126,7 +126,7 @@ pnpm dev
 ```
 
 
-## تغيير رقم المنفذ
+## Change port number (تغيير رقم المنفذ)
 
 يمكنك تحديد رقم المنفذ باستخدام `port` خيار.
 
@@ -167,7 +167,7 @@ serve({
 })
 ```
 
-## الوصول إلى واجهات Node.js الخام
+## Access the raw Node.js APIs (الوصول إلى واجهات Node.js الخام)
 
 يمكنك الوصول إلى واجهات Node.js من `c.env.incoming` و `c.env.outgoing`.
 
@@ -191,7 +191,7 @@ app.get('/', (c) => {
 serve(app)
 ```
 
-## تقديم الملفات الثابتة
+## Serve static files (تقديم الملفات الثابتة)
 
 يمكنك استخدام `serveStatic` لتقديم الملفات الثابتة من نظام الملفات المحلي. على سبيل المثال، افترض أن بنية الدليل هي كما يلي:
 
@@ -258,7 +258,7 @@ app.get(
 
 يمكنك تشغيل hono على [خادم http2 في Node.js](https://nodejs.org/api/http2.html).
 
-### http2 غير المشفّر
+### unencrypted http2 (http2 غير المشفّر)
 
 ```ts
 import { createServer } from 'node:http2'
@@ -269,7 +269,7 @@ const server = serve({
 })
 ```
 
-### http2 المشفّر
+### encrypted http2 (http2 المشفّر)
 
 ```ts
 import { createSecureServer } from 'node:http2'
@@ -285,7 +285,7 @@ const server = serve({
 })
 ```
 
-## البناء والنشر
+## Building & Deployment (البناء والنشر)
 
 
 ```sh [npm]

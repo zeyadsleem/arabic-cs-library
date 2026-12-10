@@ -13,7 +13,7 @@ AWS Lambda هي منصة بلا خوادم (serverless) من Amazon Web Services
 
 يعمل Hono على AWS Lambda مع بيئة Node.js 18+.
 
-## 1. الإعداد
+## 1. Setup (1. الإعداد)
 
 عند إنشاء التطبيق على AWS Lambda،
 [`CDK`](https://docs.aws.amazon.com/cdk/v2/guide/home.html)
@@ -63,7 +63,7 @@ touch lambda/index.ts
 ```
 
 
-## 2. مرحبًا بالعالم
+## 2. Hello World (2. مرحبًا بالعالم)
 
 تعديل `lambda/index.ts`.
 
@@ -78,7 +78,7 @@ app.get('/', (c) => c.text('Hello Hono!'))
 export const handler = handle(app)
 ```
 
-## 3. النشر
+## 3. Deploy (3. النشر)
 
 تعديل `lib/my-app-stack.ts`.
 
@@ -113,7 +113,7 @@ export class MyAppStack extends cdk.Stack {
 cdk deploy
 ```
 
-## تقديم البيانات الثنائية
+## Serve Binary data (تقديم البيانات الثنائية)
 
 يدعم Hono البيانات الثنائية كاستجابة.
 في Lambda، يلزم ترميز base64 لإرجاع بيانات ثنائية (binary).
@@ -128,7 +128,7 @@ app.get('/binary', async (c) => {
 })
 ```
 
-## الوصول إلى كائن AWS Lambda
+## Access AWS Lambda Object (الوصول إلى كائن AWS Lambda)
 
 في Hono، يمكنك الوصول إلى أحداث (Events) وسياق (Context) AWS Lambda عن طريق ربط `LambdaEvent`, `LambdaContext` النوع وباستخدام `c.env`
 
@@ -154,7 +154,7 @@ app.get('/aws-lambda-info/', (c) => {
 export const handler = handle(app)
 ```
 
-## الوصول إلى RequestContext
+## Access RequestContext (الوصول إلى RequestContext)
 
 في Hono، يمكنك الوصول إلى سياق طلب AWS Lambda عن طريق ربط `LambdaEvent` النوع وباستخدام `c.env.event.requestContext`.
 
@@ -177,7 +177,7 @@ app.get('/custom-context/', (c) => {
 export const handler = handle(app)
 ```
 
-### قبل الإصدار v3.10.0 (مهمل)
+### Before v3.10.0 (deprecated) (قبل الإصدار v3.10.0 (مهمل))
 
 يمكنك الوصول إلى سياق طلب AWS Lambda (request context) عبر ربط `ApiGatewayRequestContext` النوع وباستخدام `c.env.`
 
@@ -200,7 +200,7 @@ app.get('/custom-context/', (c) => {
 export const handler = handle(app)
 ```
 
-## بث استجابات Lambda
+## Lambda response streaming (بث استجابات Lambda)
 
 عبر تغيير وضع الاستدعاء (invocation mode) في AWS Lambda، يمكنك تحقيق [استجابة البث](https://aws.amazon.com/blogs/compute/introducing-aws-lambda-response-streaming/).
 

@@ -1,5 +1,5 @@
 ---
-title: "وسيط تخزين السياق"
+title: "Context Storage Middleware (وسيط تخزين السياق)"
 book: hono
 chapter: middleware-builtin
 slug: context-storage
@@ -25,7 +25,7 @@ import {
 } from 'hono/context-storage'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 الـ `getContext()` سيُعيد كائن السياق الحالي إذا `contextStorage()` يُطبَّق كوسيط (middleware).
 

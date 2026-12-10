@@ -12,7 +12,7 @@
         },
         {
           "slug": "basic",
-          "title": "البدء",
+          "title": "Getting Started (البدء)",
           "order": 1
         },
         {
@@ -97,7 +97,7 @@
         },
         {
           "slug": "webassembly-wasi",
-          "title": "WebAssembly (مع WASI)",
+          "title": "WebAssembly (w/ WASI) (WebAssembly (مع WASI))",
           "order": 18
         },
         {
@@ -119,32 +119,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الفلسفة",
+          "title": "Philosophy (الفلسفة)",
           "order": 21
         },
         {
           "slug": "routers",
-          "title": "الموجِّهات",
+          "title": "Routers (الموجِّهات)",
           "order": 22
         },
         {
           "slug": "benchmarks",
-          "title": "معايير الأداء",
+          "title": "Benchmarks (معايير الأداء)",
           "order": 23
         },
         {
           "slug": "web-standard",
-          "title": "معايير الويب",
+          "title": "Web Standards (معايير الويب)",
           "order": 24
         },
         {
           "slug": "middleware",
-          "title": "الوسيط",
+          "title": "Middleware (الوسيط)",
           "order": 25
         },
         {
           "slug": "developer-experience",
-          "title": "تجربة المطور",
+          "title": "Developer Experience (تجربة المطور)",
           "order": 26
         },
         {
@@ -161,127 +161,127 @@
       "sections": [
         {
           "slug": "index",
-          "title": "البرمجية الوسيطة Basic Auth",
+          "title": "Basic Auth Middleware (البرمجية الوسيطة Basic Auth)",
           "order": 28
         },
         {
           "slug": "bearer-auth",
-          "title": "البرمجية الوسيطة Bearer Auth",
+          "title": "Bearer Auth Middleware (البرمجية الوسيطة Bearer Auth)",
           "order": 29
         },
         {
           "slug": "body-limit",
-          "title": "البرمجية الوسيطة Body Limit",
+          "title": "Body Limit Middleware (البرمجية الوسيطة Body Limit)",
           "order": 30
         },
         {
           "slug": "cache",
-          "title": "برمجية وسيطة للتخزين المؤقت",
+          "title": "Cache Middleware (برمجية وسيطة للتخزين المؤقت)",
           "order": 31
         },
         {
           "slug": "combine",
-          "title": "دمج البرمجيات الوسيطة",
+          "title": "Combine Middleware (دمج البرمجيات الوسيطة)",
           "order": 32
         },
         {
           "slug": "compress",
-          "title": "البرمجية الوسيطة Compress",
+          "title": "Compress Middleware (البرمجية الوسيطة Compress)",
           "order": 33
         },
         {
           "slug": "context-storage",
-          "title": "وسيط تخزين السياق",
+          "title": "Context Storage Middleware (وسيط تخزين السياق)",
           "order": 34
         },
         {
           "slug": "cors",
-          "title": "برمجية وسيطة CORS",
+          "title": "CORS Middleware (برمجية وسيطة CORS)",
           "order": 35
         },
         {
           "slug": "csrf",
-          "title": "حماية CSRF",
+          "title": "CSRF Protection (حماية CSRF)",
           "order": 36
         },
         {
           "slug": "etag",
-          "title": "برمجية وسيطة ETag",
+          "title": "ETag Middleware (برمجية وسيطة ETag)",
           "order": 37
         },
         {
           "slug": "ip-restriction",
-          "title": "وسيط تقييد IP",
+          "title": "IP Restriction Middleware (وسيط تقييد IP)",
           "order": 38
         },
         {
           "slug": "jsx-renderer",
-          "title": "البرمجية الوسيطة JSX Renderer",
+          "title": "JSX Renderer Middleware (البرمجية الوسيطة JSX Renderer)",
           "order": 39
         },
         {
           "slug": "jwk",
-          "title": "البرمجية الوسيطة JWK Auth",
+          "title": "JWK Auth Middleware (البرمجية الوسيطة JWK Auth)",
           "order": 40
         },
         {
           "slug": "jwt",
-          "title": "البرمجية الوسيطة JWT Auth",
+          "title": "JWT Auth Middleware (البرمجية الوسيطة JWT Auth)",
           "order": 41
         },
         {
           "slug": "logger",
-          "title": "برمجية وسيطة للتسجيل",
+          "title": "Logger Middleware (برمجية وسيطة للتسجيل)",
           "order": 42
         },
         {
           "slug": "language",
-          "title": "البرمجية الوسيطة Language",
+          "title": "Language Middleware (البرمجية الوسيطة Language)",
           "order": 43
         },
         {
           "slug": "method-not-allowed",
-          "title": "وسيط Method Not Allowed",
+          "title": "Method Not Allowed Middleware (وسيط Method Not Allowed)",
           "order": 44
         },
         {
           "slug": "method-override",
-          "title": "وسيط تجاوز الطريقة (Method Override)",
+          "title": "Method Override Middleware (وسيط تجاوز الطريقة (Method Override))",
           "order": 45
         },
         {
           "slug": "mount",
-          "title": "تركيب البرمجية الوسيطة",
+          "title": "Mount Middleware (تركيب البرمجية الوسيطة)",
           "order": 46
         },
         {
           "slug": "pretty-json",
-          "title": "البرمجية الوسيطة Pretty JSON",
+          "title": "Pretty JSON Middleware (البرمجية الوسيطة Pretty JSON)",
           "order": 47
         },
         {
           "slug": "request-id",
-          "title": "البرمجية الوسيطة Request ID",
+          "title": "Request ID Middleware (البرمجية الوسيطة Request ID)",
           "order": 48
         },
         {
           "slug": "secure-headers",
-          "title": "وسيط الرؤوس الآمنة",
+          "title": "Secure Headers Middleware (وسيط الرؤوس الآمنة)",
           "order": 49
         },
         {
           "slug": "timeout",
-          "title": "برمجية وسيطة للمهلة",
+          "title": "Timeout Middleware (برمجية وسيطة للمهلة)",
           "order": 50
         },
         {
           "slug": "timing",
-          "title": "البرمجية الوسيطة Server-Timing",
+          "title": "Server-Timing Middleware (البرمجية الوسيطة Server-Timing)",
           "order": 51
         },
         {
           "slug": "trailing-slash",
-          "title": "وسيط الشرطة المائلة اللاحقة",
+          "title": "Trailing Slash Middleware (وسيط الشرطة المائلة اللاحقة)",
           "order": 52
         }
       ]
@@ -293,7 +293,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "برمجيات وسيطة من طرف ثالث",
+          "title": "Third-party Middleware (برمجيات وسيطة من طرف ثالث)",
           "order": 53
         }
       ]
@@ -305,77 +305,77 @@
       "sections": [
         {
           "slug": "index",
-          "title": "مساعد `Accepts`",
+          "title": "Accepts Helper (مساعد `Accepts`)",
           "order": 54
         },
         {
           "slug": "adapter",
-          "title": "مساعد `Adapter`",
+          "title": "Adapter Helper (مساعد `Adapter`)",
           "order": 55
         },
         {
           "slug": "conninfo",
-          "title": "مُساعد ConnInfo",
+          "title": "ConnInfo Helper (مُساعد ConnInfo)",
           "order": 56
         },
         {
           "slug": "cookie",
-          "title": "مساعد `Cookie`",
+          "title": "Cookie Helper (مساعد `Cookie`)",
           "order": 57
         },
         {
           "slug": "css",
-          "title": "مساعد css",
+          "title": "css Helper (مساعد css)",
           "order": 58
         },
         {
           "slug": "dev",
-          "title": "مساعد التطوير",
+          "title": "Dev Helper (مساعد التطوير)",
           "order": 59
         },
         {
           "slug": "factory",
-          "title": "مساعد `Factory`",
+          "title": "Factory Helper (مساعد `Factory`)",
           "order": 60
         },
         {
           "slug": "html",
-          "title": "مساعد `html`",
+          "title": "html Helper (مساعد `html`)",
           "order": 61
         },
         {
           "slug": "jwt",
-          "title": "مساعد مصادقة JWT",
+          "title": "JWT Authentication Helper (مساعد مصادقة JWT)",
           "order": 62
         },
         {
           "slug": "proxy",
-          "title": "مساعد `Proxy`",
+          "title": "Proxy Helper (مساعد `Proxy`)",
           "order": 63
         },
         {
           "slug": "route",
-          "title": "مساعد `Route`",
+          "title": "Route Helper (مساعد `Route`)",
           "order": 64
         },
         {
           "slug": "ssg",
-          "title": "مساعد SSG",
+          "title": "SSG Helper (مساعد SSG)",
           "order": 65
         },
         {
           "slug": "streaming",
-          "title": "مُساعد البث",
+          "title": "Streaming Helper (مُساعد البث)",
           "order": 66
         },
         {
           "slug": "testing",
-          "title": "مساعد الاختبار",
+          "title": "Testing Helper (مساعد الاختبار)",
           "order": 67
         },
         {
           "slug": "websocket",
-          "title": "مُساعد WebSocket",
+          "title": "WebSocket Helper (مُساعد WebSocket)",
           "order": 68
         }
       ]
@@ -387,7 +387,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الترحيل إلى v5",
+          "title": "Migrating to v5 (الترحيل إلى v5)",
           "order": 69
         },
         {
@@ -397,17 +397,17 @@
         },
         {
           "slug": "examples",
-          "title": "أمثلة",
+          "title": "Examples (أمثلة)",
           "order": 71
         },
         {
           "slug": "middleware",
-          "title": "الوسيط",
+          "title": "Middleware (الوسيط)",
           "order": 72
         },
         {
           "slug": "helpers",
-          "title": "المساعدات",
+          "title": "Helpers (المساعدات)",
           "order": 73
         },
         {
@@ -417,17 +417,17 @@
         },
         {
           "slug": "jsx-dom",
-          "title": "مكوّنات العميل",
+          "title": "Client Components (مكوّنات العميل)",
           "order": 75
         },
         {
           "slug": "testing",
-          "title": "الاختبار",
+          "title": "Testing (الاختبار)",
           "order": 76
         },
         {
           "slug": "validation",
-          "title": "التحقق",
+          "title": "Validation (التحقق)",
           "order": 77
         },
         {
@@ -437,17 +437,17 @@
         },
         {
           "slug": "best-practices",
-          "title": "أفضل الممارسات",
+          "title": "Best Practices (أفضل الممارسات)",
           "order": 79
         },
         {
           "slug": "others",
-          "title": "متفرقات",
+          "title": "Miscellaneous (متفرقات)",
           "order": 80
         },
         {
           "slug": "faq",
-          "title": "الأسئلة الشائعة",
+          "title": "Frequently Asked Questions (الأسئلة الشائعة)",
           "order": 81
         }
       ]
@@ -469,12 +469,12 @@
         },
         {
           "slug": "routing",
-          "title": "التوجيه",
+          "title": "Routing (التوجيه)",
           "order": 84
         },
         {
           "slug": "context",
-          "title": "السياق",
+          "title": "Context (السياق)",
           "order": 85
         },
         {
@@ -489,7 +489,7 @@
         },
         {
           "slug": "presets",
-          "title": "الإعدادات المسبقة",
+          "title": "Presets (الإعدادات المسبقة)",
           "order": 88
         }
       ]
@@ -501,7 +501,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "Hono لوكلاء البرمجة",
+          "title": "Hono for Coding Agents (Hono لوكلاء البرمجة)",
           "order": 89
         },
         {

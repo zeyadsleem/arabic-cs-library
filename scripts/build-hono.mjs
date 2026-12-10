@@ -38,6 +38,8 @@ const tally = { done: 0, total: 0 };
 /** Only fragments that actually carry prose are counted: a bare `:::` or `1.` has
  * nothing to translate, so it must not keep a page marked English forever. */
 const TRANSLATABLE = /[a-zA-Z]{2}/;
+const ARABIC = /[\u0600-\u06FF]/;
+const HEADING = /^(#{1,6})\s+(.*)$/;
 const translateText = (text) => {
   const trimmed = text.trim();
   if (!trimmed || !TRANSLATABLE.test(trimmed)) return text;
@@ -90,9 +92,18 @@ function translateLine(line) {
   return out + translateText(line.slice(cursor));
 }
 
-/** Translate every line except the inside of a fenced code block. */
+/**
+ * Translate every line except the inside of a fenced code block.
+ *
+ * Headings come back separately so the caller can decide whether to write them
+ * bilingual: the terminology standard asks for `English (عربي)` on a heading, and
+ * the English here is the source line the page was built from, which this build
+ * already has in hand. A heading is only paired once every prose node in it has a
+ * translation, so a page still in progress never mixes the two languages.
+ */
 const translateBody = (body) => {
   const lines = [];
+  const headings = [];
   let fence = null;
   for (const line of body.split('\n')) {
     const marker = line.match(FENCE);
@@ -107,10 +118,31 @@ const translateBody = (body) => {
       continue;
     }
     if (CONTAINER.test(line)) continue;
+    const heading = line.match(HEADING);
+    if (heading) {
+      // The catalogue keys a whole line, prefix included, so the heading is
+      // translated as it stands and only the markers come off afterwards.
+      const before = tally.done;
+      const translatedLine = translateLine(line);
+      const english = heading[2].trim();
+      const arabic = translatedLine.replace(/^#{1,6}\s*/, '').trim();
+      lines.push(translatedLine);
+      headings.push({
+        index: lines.length - 1,
+        level: heading[1],
+        english,
+        arabic,
+        paired: tally.done > before && arabic !== english && ARABIC.test(arabic),
+      });
+      continue;
+    }
     lines.push(translateLine(line));
   }
-  return lines.join('\n');
+  return { lines, headings };
 };
+
+/** `English (عربي)` for a heading, or the Arabic alone when there is no pair. */
+const bilingualHeading = (heading) => (heading.paired ? `${heading.english} (${heading.arabic})` : heading.arabic);
 
 const run = () => {
   fs.rmSync(outputDir, { recursive: true, force: true });
@@ -119,6 +151,7 @@ const run = () => {
   const structure = HONO_CHAPTERS.map((chapter) => ({ key: chapter.key, title: chapter.title, titleAr: chapter.titleAr, sections: [] }));
   const chapters = new Map(structure.map((chapter) => [chapter.key, chapter]));
   let arabic = 0;
+  let paired = 0;
 
   for (const page of pages) {
     const chapter = chapters.get(page.key);
@@ -129,13 +162,23 @@ const run = () => {
     const [, head, body] = parts;
     const beforeDone = tally.done;
     const beforeTotal = tally.total;
-    const translated = translateBody(body);
+    const { lines, headings } = translateBody(body);
     const done = tally.done - beforeDone;
     const pending = tally.total - beforeTotal - done;
     const language = pending === 0 ? 'ar' : 'en';
     if (language === 'ar') arabic += 1;
     else console.log(`hono: ${page.key}--${page.slug} translated ${done} text nodes, ${pending} still to translate`);
-    const title = translateString(page.title);
+    // Only a page that is Arabic throughout carries the bilingual headings, so an
+    // English page in progress stays plain English.
+    if (language === 'ar') {
+      for (const heading of headings) lines[heading.index] = `${heading.level} ${bilingualHeading(heading)}`;
+      paired += headings.filter((heading) => heading.paired).length;
+    }
+    const translated = lines.join('\n');
+    const arabicTitle = translateString(page.title);
+    const title = language === 'ar' && arabicTitle !== page.title && ARABIC.test(arabicTitle)
+      ? `${page.title} (${arabicTitle})`
+      : arabicTitle;
     fs.writeFileSync(
       path.join(outputDir, `${page.key}--${page.slug}.md`),
       `---\n${head
@@ -146,7 +189,7 @@ const run = () => {
   }
 
   fs.writeFileSync(structurePath, `${JSON.stringify({ chapters: structure }, null, 2)}\n`);
-  console.log(`hono: ${pages.length} pages built (${arabic} Arabic, ${pages.length - arabic} still English), ${tally.done}/${tally.total} text nodes translated`);
+  console.log(`hono: ${pages.length} pages built (${arabic} Arabic, ${pages.length - arabic} still English), ${tally.done}/${tally.total} text nodes translated, ${paired} headings paired`);
 };
 
 run();

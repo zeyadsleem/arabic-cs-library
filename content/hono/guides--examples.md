@@ -1,5 +1,5 @@
 ---
-title: "أمثلة"
+title: "Examples (أمثلة)"
 book: hono
 chapter: guides
 slug: examples

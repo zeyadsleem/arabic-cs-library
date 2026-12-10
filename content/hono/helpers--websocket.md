@@ -1,5 +1,5 @@
 ---
-title: "مُساعد WebSocket"
+title: "WebSocket Helper (مُساعد WebSocket)"
 book: hono
 chapter: helpers
 slug: websocket
@@ -105,11 +105,11 @@ const client = hc<WebSocketApp>('http://localhost:8787')
 const socket = client.ws.$ws() // A WebSocket object for a client
 ```
 
-## أمثلة
+## Examples (أمثلة)
 
 اطّلع على الأمثلة التي تستخدم WebSocket Helper.
 
-### الخادم والعميل
+### Server and Client (الخادم والعميل)
 
 ```ts
 // server.ts
@@ -145,7 +145,7 @@ ws.addEventListener('open', () => {
 })
 ```
 
-### Bun مع JSX
+### Bun with JSX (Bun مع JSX)
 
 ```tsx
 import { Hono } from 'hono'

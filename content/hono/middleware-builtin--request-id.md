@@ -1,5 +1,5 @@
 ---
-title: "البرمجية الوسيطة Request ID"
+title: "Request ID Middleware (البرمجية الوسيطة Request ID)"
 book: hono
 chapter: middleware-builtin
 slug: request-id
@@ -19,7 +19,7 @@ import { Hono } from 'hono'
 import { requestId } from 'hono/request-id'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 يمكنك الوصول إلى معرّف الطلب (Request ID) عبر `requestId` متغير داخل المعالجات والوسائط التي تُطبَّق عليها وسيطة معرف الطلب (Request ID Middleware).
 
@@ -43,7 +43,7 @@ const app = new Hono<{
 }>()
 ```
 
-### تعيين معرّف الطلب
+### Set Request ID (تعيين معرّف الطلب)
 
 تعيّن معرّف طلب مخصّصًا في الترويسة (الافتراضي: `X-Request-Id`)، سيستخدم الوسيط (middleware) تلك القيمة بدلًا من توليد قيمة جديدة:
 
@@ -66,7 +66,7 @@ console.log(await res.text()) // your-custom-id
 
 إذا كنت تريد تعطيل هذه الميزة، اضبط [`headerName` خيار](#headername-string) إلى سلسلة نصية فارغة.
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> `limitLength`: `number`
 
@@ -80,7 +80,7 @@ console.log(await res.text()) // your-custom-id
 
 دالة توليد معرّف الطلب (request ID). افتراضياً، تستخدم `crypto.randomUUID()`.
 
-## معرّفات الطلبات الخاصة بكل منصة
+## Platform specific Request IDs (معرّفات الطلبات الخاصة بكل منصة)
 
 بعض المنصات (مثل AWS Lambda) تولّد بالفعل معرفات الطلبات الخاصة بها لكل طلب.
 بدون أي إعداد إضافي، لا تدرك هذه الوسيطة معرفات الطلبات المحددة هذه
@@ -88,7 +88,7 @@ console.log(await res.text()) // your-custom-id
 
 توحيد هذه المعرّفات، استخدم `generator` دالة لالتقاط معرف الطلب الخاص بالمنصة واستخدامه في هذه الوسيطة.
 
-### روابط خاصة بالمنصّة
+### Platform specific links (روابط خاصة بالمنصّة)
 
 - AWS Lambda
   - [وثائق AWS: كائن Context](https://docs.aws.amazon.com/lambda/latest/dg/nodejs-context.html)

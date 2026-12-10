@@ -1,5 +1,5 @@
 ---
-title: "مُساعد البث"
+title: "Streaming Helper (مُساعد البث)"
 book: hono
 chapter: helpers
 slug: streaming
@@ -89,7 +89,7 @@ app.get('/sse', async (c) => {
 })
 ```
 
-## معالجة الأخطاء
+## Error Handling (معالجة الأخطاء)
 
 الوسيطة الثالثة لمساعد البث (streaming helper) هي معالج الأخطاء (error handler).
 هذه الوسيطة اختيارية؛ إذا لم تحددها، فسيتم إخراج الخطأ كخطأ في وحدة التحكم (console).

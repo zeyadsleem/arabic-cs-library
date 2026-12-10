@@ -1,5 +1,5 @@
 ---
-title: "وسيط الشرطة المائلة اللاحقة"
+title: "Trailing Slash Middleware (وسيط الشرطة المائلة اللاحقة)"
 book: hono
 chapter: middleware-builtin
 slug: trailing-slash
@@ -22,7 +22,7 @@ import {
 } from 'hono/trailing-slash'
 ```
 
-## الاستخدام
+## Usage (الاستخدام)
 
 مثال على إعادة توجيه طلب GET لـ `/about/me` إلى `/about/me/`.
 
@@ -48,7 +48,7 @@ app.use(trimTrailingSlash())
 app.get('/about/me', (c) => c.text('Without Trailing Slash'))
 ```
 
-## الخيارات
+## Options (الخيارات)
 
 ### <Badge type="info" text="optional" /> alwaysRedirect: `boolean`
 
@@ -77,6 +77,6 @@ app.use(
 
 هذا الخيار متاح لكلٍّ من `trimTrailingSlash` و `appendTrailingSlash`.
 
-## ملاحظة
+## Note (ملاحظة)
 
 سيُفعّل عندما تكون طريقة الطلب `GET` وحالة الاستجابة هي `404`.
