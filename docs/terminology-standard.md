@@ -163,6 +163,15 @@ same habit of editing the Arabic while adding the English:
 4. **Retranslating words that were already correct.** `الدوال كائنات` for
    `الدوال كائنات`, `من المحاضرة الماضية` for `من المحاضرة السابقة`.
 
+**The one exception: a correction.** The Arabic may change when the change fixes
+a mistranslation or applies a term the library has agreed on, and then the reason
+goes in the commit message so the change is auditable. OSTEP chapter 21 is
+"Beyond Physical Memory: Mechanisms"; the Arabic said `التبديل: الآليات`, which
+means "Swapping". Restoring that under the rule above would be putting an error
+back, which is not fidelity. What the rule forbids is the Arabic changing as a
+side effect of putting English in front. A correction is a decision someone makes
+and records; a side effect is what nobody noticed.
+
 A bilingual heading therefore legitimately repeats a structural label in both
 languages: `Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)` is
 correct, not duplication, because each reader sees the label once, in their own
@@ -205,6 +214,15 @@ a rebuild to discover. The rules and the course that shows each:
   A short heading clears the 12-word prose threshold by accident, so headings
   are judged at four words: `## Removing keys and values from a dictionary` was
   the line that forced this rule.
+
+**A heading line is judged by the heading rule alone.** The prose checks and the
+Arabic-letter ratio both run with heading lines dropped, so an English heading in
+front of its Arabic never reads as an untranslated line and never drags a page
+toward the ratio floor. That is one rule for the whole library, kept in
+`scripts/lib/translation-rules.mjs`, not an exemption a course arranges for
+itself: `tanstack-router` and `tanstack-form` found it first and fixed it inside
+their own validator, and once the shared rule lands their local copy is
+redundant.
 
 The fix is always a fuller Arabic side, never a shorter English one. Give the
 gloss the words a reader needs:
