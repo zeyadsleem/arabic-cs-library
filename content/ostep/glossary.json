@@ -106,6 +106,12 @@
       "firstSection": "33.6"
     },
     {
+      "en": "at-rest encryption",
+      "ar": "تشفير البيانات في حالة السكون",
+      "firstPage": "security-crypto--index",
+      "firstSection": "56.7"
+    },
+    {
       "en": "atomic",
       "ar": "ذرّي",
       "firstPage": "threads-intro--index",
@@ -286,6 +292,12 @@
       "firstSection": "38.4"
     },
     {
+      "en": "cipher",
+      "ar": "شيفرة",
+      "firstPage": "security-crypto--index",
+      "firstSection": "56.2"
+    },
+    {
       "en": "client-side caching",
       "ar": "التخزين المؤقت في جهة العميل",
       "firstPage": "dist-nfs--index",
@@ -416,6 +428,18 @@
       "ar": "القسم الحرج",
       "firstPage": "threads-intro--index",
       "firstSection": "26.6"
+    },
+    {
+      "en": "cryptographic hash",
+      "ar": "تجزئة تشفيرية",
+      "firstPage": "security-crypto--index",
+      "firstSection": "56.4"
+    },
+    {
+      "en": "cryptography",
+      "ar": "التعمية",
+      "firstPage": "security-crypto--index",
+      "firstSection": "56"
     },
     {
       "en": "cylinder group",
@@ -902,6 +926,12 @@
       "ar": "مكدّس النواة",
       "firstPage": "cpu-mechanisms--index",
       "firstSection": "6.2"
+    },
+    {
+      "en": "key",
+      "ar": "مفتاح",
+      "firstPage": "security-crypto--index",
+      "firstSection": "56.5"
     },
     {
       "en": "large page",
@@ -1527,6 +1557,12 @@
       "ar": "pthread",
       "firstPage": "threads-api--index",
       "firstSection": "27"
+    },
+    {
+      "en": "public key cryptography",
+      "ar": "التعمية بالمفتاح العام",
+      "firstPage": "security-crypto--index",
+      "firstSection": "56.3"
     },
     {
       "en": "queue",
