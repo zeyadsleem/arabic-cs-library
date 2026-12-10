@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/react-typescript-menta
 
 لنبُنِ هذه النماذج الذهنية من القاع، بدءًا من التحول الأساسي الذي يغيّر طريقة تفكيرك في مكوّنات React (components) إلى الأبد.
 
-## JSX ليست إلا استدعاءات دوال
+## JSX is just function calls (استدعاءات دوال)
 
 هذه الحقيقة التي تغيّر كل شيء: JSX ليست وسومًا سحرية، بل هي سكر نحوي (syntactic sugar) لاستدعاءات دوال. حين تستوعب هذا، تبدأ مكوّنات React في أن تصبح مفهومة بطريقة جديدة كليًا.
 
@@ -37,7 +37,7 @@ const getWelcomeMessage = (isLoggedIn: boolean) => {
 };
 ```
 
-### المكوّنات ليست إلا دوال
+### Components are just functions (المكوّنات دوال)
 
 بما أن JSX تُترجَم إلى استدعاءات دوال، فمكوّنات React حرفيًا دوال تُعيد ما تتوقعه `React.createElement`:
 
@@ -58,11 +58,11 @@ const profile = UserProfile({ name: 'Alice', email: 'alice@example.com' });
 
 لهذا تعمل الخصائص (props) على النحو الذي تعمل به — فهي مجرّد وسائط دوال. ولذلك يستطيع TypeScript أن يمنحك تلميحات IntelliSense دقيقة للغاية: فهو يعرف تمامًا ما تتوقعه كل دالة من وسائط.
 
-## واقع وقت التصريف مقابل وقت التشغيل
+## Compile time versus runtime (وقت التصريف)
 
 توجد أنواع TypeScript في عالم موازٍ يختفي عند تشغيل شيفرتك. يخلق هذا ثنائيةً عجيبة تُحيّر مطوّرين كثيرين، لكن حين تفهمها ستكتب شيفرة React أفضل.
 
-### الأنواع تختفي عند وقت التشغيل
+### Types vanish at runtime (تختفي عند التشغيل)
 
 ```typescript
 // ✅ At compile time, TypeScript knows about these types
@@ -111,7 +111,7 @@ const fetchUser = async (id: number): Promise<User> => {
 type User = z.infer<typeof UserSchema>;
 ```
 
-### خصائص المكوّنات تعيش في العالمين
+## Props live in both worlds (الخصائص)
 
 الخصائص ممتعة لأنها موجودة عند وقت التصريف (من أجل TypeScript) وعند وقت التشغيل (من أجل React):
 
@@ -135,11 +135,11 @@ function Button({ variant, disabled = false, onClick }: ButtonProps) {
 }
 ```
 
-## الأنواع بوصفها توثيقًا للتصميم
+## Types as design docs (توثيق التصميم)
 
 أفضل شيفرة React مع TypeScript تعامل أنواعَها بوصفها توثيقًا للتصميم قابلًا للتنفيذ. يجب أن تروي أنواعك قصة غرض مكوّنك وقيوده وعلاقاته.
 
-### أنواع تروي القصة
+### Types that tell a story (تروي القصة)
 
 ```typescript
 // ❌ Vague types that don't communicate intent
@@ -162,11 +162,11 @@ interface UserListProps {
 }
 ```
 
-## حلقة التغذية الراجعة بين TypeScript وReact
+## The feedback loop (حلقة التغذية)
 
 أقوى جانب في العمل بـ React مع TypeScript هو حلقة التغذية الراجعة الوثيقة بين أنواعك وتنفيذك. يبثّ التغيير في موضعٍ واحد أثره عبر شيفرتك كاملةً، فيلتقط الأخطاء قبل أن تتحوّل إلى عللًا (bugs).
 
-### إعادة البناء بثقة
+### Refactoring with confidence (إعادة البناء)
 
 عندما تغيّر واجهةً، يُظهر لك TypeScript كل موضعٍ يحتاج إلى تحديث:
 
@@ -195,7 +195,7 @@ function UserCard({ user }: { user: User }) {
 }
 ```
 
-### الأنواع توجّه التنفيذ
+### Types guide the build (توجّه التنفيذ)
 
 يمكن للأنواع المصمّمة بعناية أن توجّهك نحو بنية مكوّنات أفضل:
 
@@ -224,7 +224,7 @@ function ProductItem({ product, displayMode, onAddToCart, onToggleWishlist }: Pr
 }
 ```
 
-## تجميع كل شيء
+## Putting it together (تجميع كل شيء)
 
 تعمل هذه النماذج الذهنية معًا لخلق تجربة تطوير قوية. فهمُ JSX بوصفها استدعاءات دوال يساعدك في فهم تركيب المكوّنات. والوعي بالفرق بين وقت التصريف ووقت التشغيل يبقيك آمنًا أمام البيانات الخارجية. والأنواع بوصفها توثيقًا تجعل شيفرتك تشرح نفسها بنفسها. وتحسينات React 19 تجعل كل شيء أكثر سلاسة. وحلقة التغذية الراجعة تساعدك في بناء برمجيات أفضل.
 

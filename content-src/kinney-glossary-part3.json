@@ -19,6 +19,11 @@
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
+      "en": "ComponentPropsWithoutRef",
+      "ar": "ComponentPropsWithoutRef",
+      "firstPage": "react-typescript--mirror-dom-props"
+    },
+    {
       "en": "ControlNet",
       "ar": "شبكة التحكّم",
       "firstPage": "python-ai--image-to-image"
@@ -97,6 +102,11 @@
       "en": "Speculation Rules",
       "ar": "قواعد التخمين",
       "firstPage": "react-performance--speculation-rules-bfcache"
+    },
+    {
+      "en": "SyntheticEvent",
+      "ar": "SyntheticEvent",
+      "firstPage": "react-typescript--typing-dom-and-react-events"
     },
     {
       "en": "VAE",
@@ -249,6 +259,11 @@
       "firstPage": "python-ai--dreambooth"
     },
     {
+      "en": "barrel export",
+      "ar": "التصدير البرميلي",
+      "firstPage": "react-typescript--monorepos-and-shared-ui-types"
+    },
+    {
       "en": "barrel files",
       "ar": "ملفات البرميل",
       "firstPage": "react-performance--tree-shaking-optimization"
@@ -337,6 +352,11 @@
       "en": "bottleneck",
       "ar": "عنق زجاجة",
       "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "build pipeline",
+      "ar": "خط البناء",
+      "firstPage": "react-typescript--build-pipeline-tsc-swc"
     },
     {
       "en": "build time",
@@ -484,6 +504,11 @@
       "firstPage": "react-performance--understanding-reconciliation-react-19"
     },
     {
+      "en": "compile time",
+      "ar": "وقت التصريف",
+      "firstPage": "react-typescript--react-typescript-mental-models"
+    },
+    {
       "en": "compiler",
       "ar": "المترجم",
       "firstPage": "react-performance--usememo-usecallback-in-react-19"
@@ -507,6 +532,11 @@
       "en": "composition",
       "ar": "التكوين",
       "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "composition event",
+      "ar": "حدث التركيب",
+      "firstPage": "react-typescript--typing-dom-and-react-events"
     },
     {
       "en": "compositor",
@@ -567,6 +597,11 @@
       "en": "connection preconnect",
       "ar": "الاتصال المسبق",
       "firstPage": "react-performance--priority-hints-resource-loading"
+    },
+    {
+      "en": "content security policy",
+      "ar": "سياسة أمن المحتوى",
+      "firstPage": "react-typescript--security-and-escaping-types"
     },
     {
       "en": "context",
@@ -704,6 +739,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "debounced validation",
+      "ar": "التحقّق المؤجَّل",
+      "firstPage": "react-typescript--forms-actions-and-useactionstate"
+    },
+    {
       "en": "debouncing",
       "ar": "تهدئة التكرار",
       "firstPage": "react-performance--derived-vs-stored-state"
@@ -737,6 +777,11 @@
       "en": "decoding strategy",
       "ar": "طريقة فك الترميز",
       "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "decorator",
+      "ar": "مزخرف",
+      "firstPage": "react-typescript--build-pipeline-tsc-swc"
     },
     {
       "en": "deep comparison",
@@ -967,6 +1012,11 @@
       "en": "escape hatch",
       "ar": "مخرج طوارئ",
       "firstPage": "react-performance--react-compiler-migration-guide"
+    },
+    {
+      "en": "escaping",
+      "ar": "التهريب",
+      "firstPage": "react-typescript--security-and-escaping-types"
     },
     {
       "en": "evaluation prompts",
@@ -1209,6 +1259,11 @@
       "firstPage": "react-performance--optimizing-server-side-rendering"
     },
     {
+      "en": "hydration payload",
+      "ar": "حمولة الترطيب",
+      "firstPage": "react-typescript--edge-ssr-hydration"
+    },
+    {
       "en": "hypotheses",
       "ar": "فرضيات",
       "firstPage": "python-ai--decoders"
@@ -1304,6 +1359,11 @@
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
     },
     {
+      "en": "intrinsic elements",
+      "ar": "عناصر JSX المدمجة",
+      "firstPage": "react-typescript--mirror-dom-props"
+    },
+    {
       "en": "jank",
       "ar": "حجب الرسوم المتحركة",
       "firstPage": "react-performance--animation-performance"
@@ -1392,6 +1452,11 @@
       "en": "layout thrashing",
       "ar": "إرباك التخطيط",
       "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "lazy loading",
+      "ar": "التحميل الكسول",
+      "firstPage": "react-typescript--code-splitting-lazy-types"
     },
     {
       "en": "learned embeddings",
@@ -1659,6 +1724,11 @@
       "firstPage": "react-performance--lifting-state-intelligently"
     },
     {
+      "en": "monorepo",
+      "ar": "المستودع الموحّد",
+      "firstPage": "react-typescript--monorepos-and-shared-ui-types"
+    },
+    {
       "en": "multi-head attention",
       "ar": "الانتباه متعدد الرؤوس",
       "firstPage": "python-ai--attention-mechanism"
@@ -1687,6 +1757,11 @@
       "en": "named entity recognition",
       "ar": "التعرّف على الكيانات المسمّاة",
       "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "named export",
+      "ar": "التصدير المسمّى",
+      "firstPage": "react-typescript--code-splitting-lazy-types"
     },
     {
       "en": "necessary",
@@ -2007,6 +2082,11 @@
       "en": "progressive loading",
       "ar": "التحميل التدريجي",
       "firstPage": "react-performance--image-and-asset-optimization"
+    },
+    {
+      "en": "project references",
+      "ar": "مراجع المشاريع",
+      "firstPage": "react-typescript--monorepos-and-shared-ui-types"
     },
     {
       "en": "prompt",
@@ -2382,6 +2462,11 @@
       "en": "servers",
       "ar": "الخوادم",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "service layer",
+      "ar": "طبقة الخدمة",
+      "firstPage": "react-typescript--full-crud-todo-app"
     },
     {
       "en": "shallow comparison",

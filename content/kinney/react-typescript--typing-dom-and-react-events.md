@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/typing-dom-and-react-e
 
 تلفّ React أحداث DOM الأصلية داخل كائنات `SyntheticEvent` لتوفّر التوافق بين المتصفحات ووظائف إضافية. ورغم أن هذا التجريد غير مرئي غالبًا أثناء التطوير، إلا أنه يظهر بوضوح تام حين تحاول إرضاء مدقّق أنواع TypeScript. والخبر الجيد؟ حين تتعلّم الأنماط، تصبح نمطجة الأحداث أمرًا بديهيًا.
 
-## الأساس: فهم SyntheticEvent
+## Understanding SyntheticEvent (الأساس)
 
 يستقبل كل معالِج أحداث في React كائن `SyntheticEvent` — وهو غلاف React لأحداث DOM الأصلية. لهذه الأحداث الاصطناعية الواجهة نفسها التي للأحداث الأصلية لكن باتّساق مضمون بين المتصفحات.
 
@@ -30,7 +30,7 @@ function Button() {
 
 رغم أن `SyntheticEvent` يصلح للحالات الأساسية، فغالبًا ما ستحتاج إلى أنواع أدقّ للوصول إلى الخصائص الخاصة بالحدث والحصول على IntelliSense أفضل.
 
-## أحداث الفأرة: نقرات وتحوّمات والمزيد
+## Mouse events (أحداث الفأرة)
 
 أحداث الفأرة على الأرجح أكثر الأحداث التي ستتعامل معها. توفّر React أنواعًا محدّدة للتفاعلات المختلفة مع الفأرة:
 
@@ -72,7 +72,7 @@ function InteractiveButton() {
 >
 > استخدم `event.currentTarget` بدلًا من `event.target` حين تحتاج إلى العنصر الذي مُرفق به معالِج الحدث. أما `event.target` فيعطيك العنصر الذي أطلق الحدث (قد يكون عنصرًا فرعيًا).
 
-## أحداث لوحة المفاتيح: ما هو أبعد من مجرد «اضغط Enter»
+## Keyboard events (لوحة المفاتيح)
 
 أحداث لوحة المفاتيح أساسية لإمكانية الوصول (accessibility) ولمسارات عمل المستخدمين المحترفين. يساعدك TypeScript على التعامل معها بشكل صحيح:
 
@@ -122,7 +122,7 @@ function KeyboardInput() {
 >
 > `onKeyPress` مهجور لصالح `onKeyDown` في معظم حالات الاستخدام. استخدم `onKeyDown` لكشف المفاتيح و`onKeyUp` للإجراءات التي ينبغي أن تحدث عند إفلات المفاتيح.
 
-## أحداث النماذج: الخبز والزبدة
+## Form events (أحداث النماذج)
 
 التعامل مع النماذج هو حيث تبرز نمطجة الأحداث الصحيحة. ستتعامل بانتظام مع إرسال النماذج وتغيّر حقول الإدخال وأحداث التركيز:
 
@@ -200,7 +200,7 @@ function LoginForm() {
 }
 ```
 
-## التعامل مع عناصر النماذج المختلفة
+## Different form elements (عناصر النماذج)
 
 لكل عنصر في النماذج أنواع أحداث مختلفة. إليك كيفية التعامل مع العناصر الشائعة بشكل صحيح:
 
@@ -243,7 +243,7 @@ function FormElementExamples() {
 }
 ```
 
-## متقدّم: معالِج أحداث عامة
+## Advanced: generic handlers (معالِج عامة)
 
 أحيانًا تريد كتابة معالِج أحداث قابل لإعادة الاستخدام يعمل مع عدة أنواع من العناصر. المعاملات العامة (generics) في TypeScript تجعل ذلك ممكنًا:
 
@@ -389,11 +389,11 @@ function EventDelegationExample() {
 }
 ````
 
-## الأنماط الشائعة وأفضل الممارسات
+## Patterns and practices (أفضل الممارسات)
 
 إليك بعض الأنماط التي ستستخدمها بانتظام عند نمطجة أحداث React:
 
-### استخراج معالِج الأحداث لإعادة الاستخدام
+### Extracting reusable handlers (إعادة الاستخدام)
 
 ```typescript
 // ✅ Extract handlers into custom hooks or separate functions
@@ -426,7 +426,7 @@ function MyForm() {
 }
 ```
 
-### نمطج معالِج الأحداث داخل السطر عند البساطة
+### Inline handlers for simple cases (داخل السطر)
 
 ```typescript
 function SimpleComponent() {
@@ -446,7 +446,7 @@ function SimpleComponent() {
 }
 ```
 
-### التعامل الآمن مع العمليات غير المتزامنة
+### Safe async handling (العمليات غير المتزامنة)
 
 ```typescript
 import { FormEvent } from 'react';
@@ -490,7 +490,7 @@ async function submitFormData(data: FormData): Promise<void> {
 }
 ```
 
-## أحداث التركيب (Composition): دعم الإدخال الدولي
+## Composition events (أحداث التركيب)
 
 بالنسبة إلى التطبيقات التي تحتاج إلى دعم المستخدمين الدوليين، تكون أحداث التركيب (composition events) حيوية للتعامل الصحيح مع إدخال النص، ولا سيما للغات التي تستخدم محرّكات الإدخال المنهجي (IMEs):
 
@@ -544,7 +544,7 @@ function InternationalInput() {
 >
 > تحقّق دائمًا من حالة `isComposing` قبل معالجة تغيّرات الإدخال في التطبيقات الدولية تفاديًا للتداخل مع طرق إدخال IME.
 
-## أحداث السحب والإفلات: رفع الملفات ببساطة
+## Drag and drop events (السحب والإفلات)
 
 أحداث السحب والإفلات مثالية لإنشاء واجهات رفع ملفات بديهية:
 
@@ -620,11 +620,11 @@ function FileDropZone() {
 }
 ```
 
-## حالات استخدام من العالم الحقيقي™
+## Real use cases (حالات الاستخدام)
 
 لننظر إلى بعض السيناريوهات العملية التي تنقذ فيها نمطجة الأحداث الصحيحة الموقف:
 
-### بناء مكوّن بحث بإدخال مؤجَّل
+### A debounced search component (مكوّن بحث)
 
 ```typescript
 import { ChangeEvent, KeyboardEvent } from 'react';
@@ -678,7 +678,7 @@ function SearchInput({ onSearch, placeholder = 'Search...', debounceMs = 300 }: 
 }
 ```
 
-### نافذة منبثقة مع معالجة صحيحة لمفتاح Escape
+### A modal that handles Escape (النافذة المنبثقة)
 
 ```typescript
 import { KeyboardEvent, MouseEvent } from 'react';
@@ -744,7 +744,7 @@ function Modal({ isOpen, onClose, children }: ModalProps) {
 }
 ```
 
-## مرجع أنواع الأحداث
+## Event type reference (مرجع الأنواع)
 
 إليك مرجعًا سريعًا لأشهر أنواع أحداث React:
 
@@ -759,7 +759,7 @@ function Modal({ isOpen, onClose, children }: ModalProps) {
 | `DragEvent<T>` | عمليات السحب والإفلات | أي عنصر |
 | `SyntheticEvent<T>` | بديل عام | أي عنصر |
 
-## تشخيص المشكلات الشائعة
+## Diagnosing common issues (تشخيص المشكلات)
 
 ### «الخاصية غير موجودة على النوع EventTarget»
 
@@ -778,7 +778,7 @@ function goodHandler(event: MouseEvent<HTMLInputElement>) {
 }
 ```
 
-### عدم تطابق أنواع معالِج الأحداث
+### Handler type mismatches (عدم التطابق)
 
 ```typescript
 // ❌ Wrong element type
@@ -797,7 +797,7 @@ const handleButtonClick = (event: MouseEvent<HTMLButtonElement>) => {
 <button onClick={handleButtonClick}>Click</button>
 ```
 
-## الخطوات التالية
+## Next steps (الخطوات التالية)
 
 مع نمطجة الأحداث الصحيحة ضمن عُدّة أدواتك، يمكنك:
 

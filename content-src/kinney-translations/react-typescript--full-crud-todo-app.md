@@ -6,7 +6,7 @@ title: "تطبيق مهام كامل بعمليات CRUD — تجميع كل ش�
 
 هذه ذروة كل ما تعلمناه — تطبيق واقعي يضم كل الميزات التي يتوقعها المستخدمون.
 
-## إعداد المشروع والأنواع
+## Project setup and types (إعداد المشروع)
 
 أولاً، دعونا نعرّف نظام الأنواع الشامل الخاص بنا:
 
@@ -59,7 +59,7 @@ interface AppState {
 }
 ```
 
-## طبقة خدمة الـ API
+## The API service layer (طبقة الخدمة)
 
 أنشئ طبقة خدمة لجميع عمليات الـ API:
 
@@ -104,7 +104,7 @@ class TodoAPI {
 const todoAPI = new TodoAPI();
 ```
 
-## المكوّن الرئيسي لتطبيق المهام
+## The main todo component (المكوّن الرئيسي)
 
 والآن التطبيق الرئيسي مع جميع عمليات CRUD:
 
@@ -409,9 +409,9 @@ function TodoApp() {
 }
 ```
 
-## المكوّنات الأساسية
+## Core components (المكوّنات الأساسية)
 
-### نموذج إنشاء المهمة
+### The create form (نموذج الإنشاء)
 
 ```typescript
 interface CreateTodoFormProps {
@@ -459,7 +459,7 @@ function CreateTodoForm({ onSubmit }: CreateTodoFormProps) {
 }
 ```
 
-### عنصر قائمة المهام
+### The todo item (عنصر القائمة)
 
 ```typescript
 interface TodoListItemProps {
@@ -549,7 +549,7 @@ function TodoListItem({
 }
 ```
 
-### شريط التصفية
+### The filter bar (شريط التصفية)
 
 ```typescript
 interface FilterBarProps {
@@ -619,7 +619,7 @@ function FilterBar({ filters, onFilterChange, todoCount }: FilterBarProps) {
 }
 ```
 
-## الخُطّافات المخصّصة
+## Custom hooks (الخُطّافات المخصّصة)
 
 ### خُطّاف useTodoState
 
@@ -652,7 +652,7 @@ function useTodoState() {
 }
 ```
 
-### خُطّاف useDebounce
+### The useDebounce hook (خُطّاف التأجيل)
 
 ```typescript
 function useDebounce<T>(value: T, delay: number): T {
@@ -672,7 +672,7 @@ function useDebounce<T>(value: T, delay: number): T {
 }
 ```
 
-## التنسيق (CSS Modules)
+## Styling with CSS Modules (التنسيق)
 
 ```css
 /* TodoApp.module.css */
@@ -743,7 +743,7 @@ function useDebounce<T>(value: T, delay: number): T {
 }
 ```
 
-## الاختبارات
+## Tests (الاختبارات)
 
 ```typescript
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
@@ -793,7 +793,7 @@ describe('TodoApp', () => {
 });
 ```
 
-## تحسينات الأداء
+## Performance tuning (تحسينات الأداء)
 
 ```typescript
 // Memoize expensive computations
@@ -828,7 +828,7 @@ function VirtualTodoList({ todos }: { todos: LocalTodo[] }) {
 }
 ```
 
-## اعتبارات النشر
+## Deployment notes (اعتبارات النشر)
 
 1. **متغيرات البيئة**: استخدم ملف `.env` لعناوين URL الخاصة بالـ API
 2. **تتبّع الأخطاء**: ادمج Sentry لالتقاط أخطاء بيئة الإنتاج
@@ -836,7 +836,7 @@ function VirtualTodoList({ todos }: { todos: LocalTodo[] }) {
 4. **PWA**: أضف service worker للعمل دون اتصال
 5. **SEO**: أضف وسوم meta وبيانات منظّمة
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 لقد بنينا تطبيق مهام كاملاً جاهزاً للإنتاج يتضمن:
 
@@ -855,7 +855,7 @@ function VirtualTodoList({ todos }: { todos: LocalTodo[] }) {
 
 يستعرض هذا التطبيق تطوير React الواقعي مع TypeScript، ويوضح كيفية التعامل مع إدارة الحالة المعقّدة والعمليات غير المتزامنة وتفاعلات المستخدم بطريقة آمنة من ناحية الأنواع.
 
-## ما تعلمته
+## What I learned (ما تعلمته)
 
 من خلال هذه السلسلة، أتقنت:
 
@@ -867,7 +867,7 @@ function VirtualTodoList({ todos }: { todos: LocalTodo[] }) {
 6. **إدارة الحالة** - حالة معقّدة مع TypeScript
 7. **أنماط العالم الواقعي** - بنية برمجية جاهزة للإنتاج
 
-## الخطوات التالية
+## Next steps (الخطوات التالية)
 
 - إضافة مصادقة ومهام خاصة بمستخدم معيّن
 - تنفيذ تحديثات فورية (real-time) باستخدام WebSockets
