@@ -40,7 +40,7 @@ For specific colors not in your theme, use arbitrary value syntax: `caret-[<valu
 
 Example:
 
-*Using Custom Values — Example 2 — [Open example](https://stevekinney.com/generated/playgrounds/2b8a51608e058a33fc019f2c9bcfa7432d9a7462bef80c3f84cc9d164b612194.html)[CSS](#playground-css-caret-vars)*
+*Using Custom Values — Example 2 — [Open example](https://stevekinney.com/generated/playgrounds/2b8a51608e058a33fc019f2c9bcfa7432d9a7462bef80c3f84cc9d164b612194.html)*
 
 ```html
 <input type="text" class="border caret-[#123456]" />
@@ -107,7 +107,7 @@ Adjust accent color opacity with `/<number>` (e.g., `accent-blue-500/50`). Brows
 
 Use arbitrary value syntax `accent-[<value>]` for custom accent colors.
 
-*Using Custom Values — Example 6 — [Open example](https://stevekinney.com/generated/playgrounds/a4bc8565d8676d670451894942469eb4e43316835a145efb71abb15d05507d84.html)[CSS](#playground-css-caret-vars)*
+*Using Custom Values — Example 6 — [Open example](https://stevekinney.com/generated/playgrounds/a4bc8565d8676d670451894942469eb4e43316835a145efb71abb15d05507d84.html)*
 
 ```html
 <input type="checkbox" class="accent-[#abcdef]" />

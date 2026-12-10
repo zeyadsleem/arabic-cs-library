@@ -63,7 +63,7 @@ title: "Before & After Pseudo-Selectors (المحدِّدات الزائفة bef
 }
 ```
 
-*متغيّرات CSS — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2942481221914fbfcf5c237c08673f4b24c884740158050add17eb41ee0261ff.html)[CSS](#playground-css-label)*
+*متغيّرات CSS — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2942481221914fbfcf5c237c08673f4b24c884740158050add17eb41ee0261ff.html)*
 
 ```html
 <div class="before:content-[var(--label)]">...</div>

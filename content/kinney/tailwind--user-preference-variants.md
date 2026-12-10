@@ -22,7 +22,7 @@ source: "https://stevekinney.com/courses/tailwind/user-preference-variants"
 
 **تبديل السمة يدويًا:** اضبط الوضع الداكن ليستخدم محدِّدًا بدلًا من تفضيل النظام:
 
-*الوضع الداكن — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/b9a2067bac77deaa8a280078ac50f67272408214c2c40f8cbd213b47f7d00377.html)[CSS](#playground-css-manual-dark)*
+*الوضع الداكن — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/b9a2067bac77deaa8a280078ac50f67272408214c2c40f8cbd213b47f7d00377.html)*
 
 ```html
 <div data-theme="dark">

@@ -42,7 +42,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/skill-configuratio
 - `disable-model-invocation: true`: تعمل المهارة *فقط* حين تكتب أمر الشرطة المائلة الخاص بها. استخدمه لكل ما هو مكلف أو ذو أثر جانبي، مثل خط أنابيب إصدار. كما لا يمكن تحميلها مسبقًا في [الوكلاء الفرعيين](https://stevekinney.com/courses/ai-development-setup/subagents) ولا استخدامها كطلب لـ[مهمة مجدولة على سطح المكتب](https://code.claude.com/docs/en/scheduled-tasks)، وهو طلب يشغّله تطبيق Claude على سطح المكتب وفق جدول. والمكافئ في Codex، في `agents/openai.yaml`، هو `policy.allow_implicit_invocation: false`.
 - `user-invocable: false`: العكس. فالوكيل *وحده* يستطيع تحميل المهارة، وهذا يناسب المعرفة الخلفية التي لا ينبغي أن تزدحم بها قائمة أوامر الشرطة المائلة.
 
-## How `context: fork` works (كيف يعمل `context: fork`)
+## How `context: fork` works (كيف يعمل `context: fork`) {#how-context-fork-works}
 
 الاسم مضلّل. فالمهارة ذات `context: fork` لا تعمل في تفرّع من محادثتك. بل يصبح متنها طلب المهمة لـ[وكيل فرعي](https://stevekinney.com/courses/ai-development-setup/subagents) جديد تمامًا بسياق *فارغ* (كل ما يستطيع النموذج رؤيته حين يقرّر خطوته التالية). وهذا ما يترتب على ذلك:
 

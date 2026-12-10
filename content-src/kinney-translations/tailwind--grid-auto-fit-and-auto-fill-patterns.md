@@ -69,7 +69,7 @@ title: "Auto-Fit and Auto-Fill Patterns (أنماط auto-fit وauto-fill)"
 
 عرّف قيم `minmax` بأي وحدة في CSS أو متغيّرات CSS.
 
-*المرونة مع القيم العشوائية — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/b95e3ff4811bb0c88e936daa0f7ec74ac93810346a0d17c3ddd3f1e346d404ac.html)[CSS](#playground-css-grid-vars)*
+*المرونة مع القيم العشوائية — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/b95e3ff4811bb0c88e936daa0f7ec74ac93810346a0d17c3ddd3f1e346d404ac.html)*
 
 ```html
 <div
@@ -94,7 +94,7 @@ title: "Auto-Fit and Auto-Fill Patterns (أنماط auto-fit وauto-fill)"
 }
 ```
 
-*القيم العشوائية والاختصار الخاص بمتغيّرات CSS — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/9c81b8417b82f54365c20909b494c5e336d708732f5c989b7df9ac005ab275ab.html)[CSS](#playground-css-grid-vars)*
+*القيم العشوائية والاختصار الخاص بمتغيّرات CSS — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/9c81b8417b82f54365c20909b494c5e336d708732f5c989b7df9ac005ab275ab.html)*
 
 ```html
 <div class="grid grid-cols-(--auto-grid-cols) gap-4 rounded-lg bg-gray-100 p-4">

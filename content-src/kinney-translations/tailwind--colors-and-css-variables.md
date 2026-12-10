@@ -68,7 +68,7 @@ title: "CSS Variable Integration (تكامل متغيّرات CSS)"
 
 ### In arbitrary values (في القيم العشوائية)
 
-*في القيم العشوائية — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/d5c13ff05aa9a0a53809fa2fd70f3d8548a7e37e8a84cff1345d2d296c587de9.html)[CSS](#playground-css-brand)*
+*في القيم العشوائية — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/d5c13ff05aa9a0a53809fa2fd70f3d8548a7e37e8a84cff1345d2d296c587de9.html)*
 
 ```html
 <!-- Long form -->
@@ -82,7 +82,7 @@ title: "CSS Variable Integration (تكامل متغيّرات CSS)"
 
 تعمل مع كل تعريفات الألوان:
 
-*معدِّلات العتامة — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/68bb03605d4c610f22189796c340538dbfd9cbe782c4ec90b0918c4a75ad39c7.html)[CSS](#playground-css-brand)*
+*معدِّلات العتامة — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/68bb03605d4c610f22189796c340538dbfd9cbe782c4ec90b0918c4a75ad39c7.html)*
 
 ```html
 <div class="bg-brand/50">50% opacity</div>
@@ -147,7 +147,7 @@ title: "CSS Variable Integration (تكامل متغيّرات CSS)"
 }
 ```
 
-*السمات الديناميكية — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/6e0c04076282d461c8b93f19216dacf1d924b00bba8f656686e4a89524cbb60e.html)[CSS](#playground-css-brand)*
+*السمات الديناميكية — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/6e0c04076282d461c8b93f19216dacf1d924b00bba8f656686e4a89524cbb60e.html)*
 
 ```html
 <body data-theme="dark">
