@@ -41,9 +41,9 @@ half matching the scope of the Arabic half, and the reason written down.
 The page title on `backmatter--index` was Arabic alone (`ملاحق`) and now carries
 the same English.
 
-## Still open on this course
+## A typo fixed alongside
 
-`frontmatter--index`'s title reads `Discrete MathematicsAn Open Introduction, 4th
-Edition (الرياضيات المتقطعة: مقدمة مفتوحة)`: a space is missing between
-"Mathematics" and "An". Not touched here, because the title is already bilingual
-and fixing it is a separate one-character change to another pass's line.
+`frontmatter--index`'s title read `Discrete MathematicsAn Open Introduction, 4th
+Edition`: a space was missing between "Mathematics" and "An", left by the pass
+that made the title bilingual. Fixed here, in its own commit, because a reader
+sees it on the page and it would otherwise wait for a pass that was not coming.
