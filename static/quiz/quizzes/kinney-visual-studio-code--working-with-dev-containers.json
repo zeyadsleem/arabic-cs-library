@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/working-with-dev-containers",
+  "title": "العمل مع حاويات التطوير",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dc-docker",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل Visual Studio Code إن لم يكن Docker مثبّتًا؟",
+      "options": [
+        "سيحاول تثبيته",
+        "يتجاهل الأمر",
+        "يطلب منك تثبيته يدويًا",
+        "يوقف العمل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن لم يكن Docker مثبّتًا، فسيحاول Visual Studio Code تثبيته.»"
+    },
+    {
+      "id": "dc-output",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين ترى سجلات بناء الحاوية؟",
+      "options": [
+        "في لوحة Output",
+        "في الطرفية",
+        "في الإشعارات",
+        "في ملف README"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**بناء الحاوية — عند الحاجة:** إذا كانت صورة الحاوية المحدّدة (أو Dockerfile) بحاجة إلى بناء، فسيُطلق Visual Studio Code عملية بناء Docker. وسترى سجلات البناء في لوحة Output»"
+    }
+  ]
+}

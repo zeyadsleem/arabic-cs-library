@@ -1017,6 +1017,22 @@
     "/book/kinney/visual-studio-code/vscode-emmet-solutions/": "quizzes/kinney-visual-studio-code--vscode-emmet-solutions.json",
     "/book/kinney/visual-studio-code/vscode-emmet/": "quizzes/kinney-visual-studio-code--vscode-emmet.json",
     "/book/kinney/visual-studio-code/vscode-extension-scaffold/": "quizzes/kinney-visual-studio-code--vscode-extension-scaffold.json",
-    "/book/kinney/visual-studio-code/vscode-integrated-terminal/": "quizzes/kinney-visual-studio-code--vscode-integrated-terminal.json"
+    "/book/kinney/visual-studio-code/vscode-integrated-terminal/": "quizzes/kinney-visual-studio-code--vscode-integrated-terminal.json",
+    "/book/kinney/react-typescript/jsx-types-reactnode-reactelement/": "quizzes/kinney-react-typescript--jsx-types-reactnode-reactelement.json",
+    "/book/kinney/visual-studio-code/navigating-vscode/": "quizzes/kinney-visual-studio-code--navigating-vscode.json",
+    "/book/kinney/visual-studio-code/search-and-replace-vscode/": "quizzes/kinney-visual-studio-code--search-and-replace-vscode.json",
+    "/book/kinney/visual-studio-code/vscode-keyboard-shortcuts/": "quizzes/kinney-visual-studio-code--vscode-keyboard-shortcuts.json",
+    "/book/kinney/visual-studio-code/vscode-multiple-cursors/": "quizzes/kinney-visual-studio-code--vscode-multiple-cursors.json",
+    "/book/kinney/visual-studio-code/vscode-regular-expressionist/": "quizzes/kinney-visual-studio-code--vscode-regular-expressionist.json",
+    "/book/kinney/visual-studio-code/vscode-settings-for-managing-files/": "quizzes/kinney-visual-studio-code--vscode-settings-for-managing-files.json",
+    "/book/kinney/visual-studio-code/vscode-snippet-exercises/": "quizzes/kinney-visual-studio-code--vscode-snippet-exercises.json",
+    "/book/kinney/visual-studio-code/vscode-snippets-solutions/": "quizzes/kinney-visual-studio-code--vscode-snippets-solutions.json",
+    "/book/kinney/visual-studio-code/vscode-snippets/": "quizzes/kinney-visual-studio-code--vscode-snippets.json",
+    "/book/kinney/visual-studio-code/vscode-source-control/": "quizzes/kinney-visual-studio-code--vscode-source-control.json",
+    "/book/kinney/visual-studio-code/vscode-task-examples/": "quizzes/kinney-visual-studio-code--vscode-task-examples.json",
+    "/book/kinney/visual-studio-code/vscode-tasks-tips-and-tricks/": "quizzes/kinney-visual-studio-code--vscode-tasks-tips-and-tricks.json",
+    "/book/kinney/visual-studio-code/vscode-tasks/": "quizzes/kinney-visual-studio-code--vscode-tasks.json",
+    "/book/kinney/visual-studio-code/working-with-dev-containers/": "quizzes/kinney-visual-studio-code--working-with-dev-containers.json",
+    "/book/kinney/web-security/index/": "quizzes/kinney-web-security--index.json"
   }
 }
