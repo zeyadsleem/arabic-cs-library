@@ -192,7 +192,7 @@ prompt>
 
 > [L83] «Hints for Computer Systems Design» لبتلر لامبسون. ACM Operating Systems Review، المجلد 15:5، أكتوبر 1983. *نصائح لامبسون الشهيرة عن كيفية تصميم أنظمة الحاسوب. ينبغي أن تقرأها في مرحلة ما من حياتك، وربما في مراحل كثيرة منها.*
 
-> [QI15] «With Great Power Comes Great Responsibility» لمحقّق الاقتباسات. متاح على: https://quoteinvestigator.com/2015/07/23/great-power. *يخلص محقّق الاقتباسات إلى أن أقدم ذكر لهذا المفهوم يعود إلى 1793، في مجموعة مراسيم صدرت عن المؤتمر الوطني الفرنسي. والاقتباس المحدّد: «Ils doivent envisager qu'une grande responsabilité est la suite inséparable d'un grand pouvoir»، ويُترجم تقريبًا إلى: «عليهم أن يعتبروا أن المسؤولية الكبيرة نتيجة لا تنفصل عن القدرة الكبيرة.» ولم تظهر العبارة التالية إلا في 1962 في الرجل العنكبوت: «…مع القدرة الكبيرة لا بدّ أن تأتي أيضًا مسؤولية كبيرة!» فيبدو أن الثورة الفرنسية هي من يستحقّ الفضل في هذه، لا ستان لي. آسفون يا ستان.*
+> [QI15] «With Great Power Comes Great Responsibility» لمحقّق الاقتباسات. متاح على: https://quoteinvestigator.com/2015/07/23/great-power.
 
 > [SR05] «Advanced Programming in the UNIX Environment» لو. ريتشارد ستيفنز وستيفن أ. راغو. Addison-Wesley، 2005. *هنا تجد كل الفروق الدقيقة والتفاصيل الخفية في استعمال واجهات UNIX. اشترِ هذا الكتاب! اقرأه! والأهم من ذلك، عِشه.*
 
