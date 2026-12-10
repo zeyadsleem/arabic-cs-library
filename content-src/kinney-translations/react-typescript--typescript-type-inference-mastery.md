@@ -581,7 +581,7 @@ const TaskList = ({ initialTasks = [], onTaskComplete }: TaskListProps) => {
 
 ## Guidance summary (خلاصة الإرشادات)
 
-### متى تدع TypeScript يستنتج:
+### When to let TypeScript infer (متى تدع TypeScript يستنتج)
 
 1. تهيئة المتغيّرات بقيم
 2. أنواع إرجاع الدوال البسيطة

@@ -458,7 +458,7 @@ rules: {
 >
 > يمكنك الاطّلاع على تلك القائمة [هنا](https://stevekinney.com/courses/react-typescript/typescript-react-eslint-rules).
 
-## سكربتات `package,json`
+## Package Scripts in `package.json` (سكربتات `package.json`)
 
 أضف هذه السكربتات إلى ملف `package.json` الخاص بك:
 

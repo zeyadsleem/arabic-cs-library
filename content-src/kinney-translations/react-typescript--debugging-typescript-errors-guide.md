@@ -93,7 +93,7 @@ updateConfig({} as Config, {
 
 لنتعامل مع الأخطاء التي ستواجهها أكثر من غيرها في تطوير React.
 
-### الخطأ: «نوع عنصر JSX '…' لا يحتوي على أي توقيعات بناء أو استدعاء»
+### Error: JSX element type '…' does not have any construct or call signatures (الخطأ: «نوع عنصر JSX '…' لا يحتوي على أي توقيعات بناء أو استدعاء»)
 
 ```typescript
 // ❌ This causes the error
@@ -140,7 +140,7 @@ function SafeRender({ componentKey }: { componentKey: string }) {
 }
 ```
 
-### الخطأ: «الخاصية 'children' غير موجودة في النوع»
+### Error: Property 'children' does not exist on type (الخطأ: «الخاصية 'children' غير موجودة في النوع»)
 
 ```typescript
 // ❌ This causes the error
@@ -176,7 +176,7 @@ interface ButtonProps {
 }
 ```
 
-### الخطأ: «النوع '…' غير قابل للإسناد إلى نوع 'IntrinsicAttributes & …'»
+### Error: Type '…' is not assignable to type 'IntrinsicAttributes & …' (الخطأ: «النوع '…' غير قابل للإسناد إلى نوع 'IntrinsicAttributes & …'»)
 
 ```typescript
 // ❌ This causes the error
@@ -213,7 +213,7 @@ type CardProps = {
 
 معالجات الأحداث مصدرٌ شائع لاستفزاز TypeScript.
 
-### الخطأ: «النوع '…' غير قابل للإسناد إلى نوع 'MouseEventHandler'»
+### Error: Type '…' is not assignable to type 'MouseEventHandler' (الخطأ: «النوع '…' غير قابل للإسناد إلى نوع 'MouseEventHandler'»)
 
 ```typescript
 // ❌ This causes the error
@@ -291,7 +291,7 @@ function Form() {
 
 قد تُنتج الأنواع العامة (generics) من أويلر الأخطاء أكثر إرباكًا.
 
-### الخطأ: «النوع 'T' لا يحقّق القيد»
+### Error: Type 'T' does not satisfy the constraint (الخطأ: «النوع 'T' لا يحقّق القيد»)
 
 ```typescript
 // ❌ This causes the error
@@ -362,7 +362,7 @@ function List({ items }: { items: ListItem[] }) {
 
 قد تُنتج الخُطّافات (hooks) المخصّصة أخطاء TypeScript فريدة من نوعها.
 
-### الخطأ: «الخُطّاف '…' في React يُستدعى بشكل شرطي»
+### Error: React Hook '…' is called conditionally (الخطأ: «الخُطّاف '…' في React يُستدعى بشكل شرطي»)
 
 ```typescript
 // ❌ This causes the error (TypeScript AND React error)
@@ -404,7 +404,7 @@ function useMaybeFetch<T>(url: string | null): T | null {
 }
 ```
 
-### الخطأ: «النوع 'undefined' لا يصلح نوعًا للفهرس»
+### Error: Type 'undefined' cannot be used as an index type (الخطأ: «النوع 'undefined' لا يصلح نوعًا للفهرس»)
 
 ```typescript
 // ❌ This causes the error
@@ -448,7 +448,7 @@ function useFormField(name?: string) {
 
 تحتاج العمليات غير المتزامنة (async) في مكوّنات React إلى معالجة خاصة.
 
-### الخطأ: «النوع 'Promise<…>' غير قابل للإسناد إلى نوع 'ReactElement'»
+### Error: Type 'Promise<…>' is not assignable to type 'ReactElement' (الخطأ: «النوع 'Promise<…>' غير قابل للإسناد إلى نوع 'ReactElement'»)
 
 ```typescript
 // ❌ This causes the error
@@ -575,7 +575,7 @@ const debugProps: ButtonProps = {
 
 إليك مُفكِّكًا للأنماط الشائعة من أخطاء TypeScript:
 
-### «النوع '…' غير قابل للإسناد إلى نوع 'never'»
+### Type '…' is not assignable to type 'never' (النوع '…' غير قابل للإسناد إلى نوع 'never')
 
 ```typescript
 // This usually means impossible state
@@ -597,7 +597,7 @@ function handleStatus(status: Status) {
 }
 ```
 
-### «الكائن قد يكون 'null' أو 'undefined'»
+### Object is possibly 'null' or 'undefined' (الكائن قد يكون 'null' أو 'undefined')
 
 ```typescript
 // ❌ Causes error
@@ -623,7 +623,7 @@ function DisplayUser({ user }: { user: User | null }) {
 }
 ```
 
-### «كان يُتوقّع X من المعاملات، لكن وصل Y»
+### Expected X arguments, but got Y (كان يُتوقّع X من المعاملات، لكن وصل Y)
 
 ```typescript
 // ❌ Common with array methods
@@ -702,7 +702,7 @@ function Component({ children }: PropsWithChildren<Props>) {
 }
 ```
 
-### تأكيدات `const`
+### Const Assertions (تأكيدات `const`)
 
 ```typescript
 // ❌ Type is string[]
