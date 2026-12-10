@@ -220,6 +220,12 @@
       "firstSection": "10.1"
     },
     {
+      "en": "cache consistency",
+      "ar": "اتساق ذاكرة التخزين المؤقت",
+      "firstPage": "dist-nfs--index",
+      "firstSection": "49.9"
+    },
+    {
       "en": "checkpoint region",
       "ar": "منطقة نقاط التحقّق",
       "firstPage": "file-lfs--index",
@@ -242,6 +248,12 @@
       "ar": "حجم المقطع",
       "firstPage": "file-raid--index",
       "firstSection": "38.4"
+    },
+    {
+      "en": "client-side caching",
+      "ar": "التخزين المؤقت في جهة العميل",
+      "firstPage": "dist-nfs--index",
+      "firstSection": "49.8"
     },
     {
       "en": "coalescing",
@@ -724,6 +736,12 @@
       "firstSection": "2.4"
     },
     {
+      "en": "idempotent operation",
+      "ar": "عملية جموحية التكرار",
+      "firstPage": "dist-nfs--index",
+      "firstSection": "49.7"
+    },
+    {
       "en": "indeterminate",
       "ar": "غير محدّد",
       "firstPage": "threads-intro--index",
@@ -1053,6 +1071,12 @@
       "ar": "الاستبعاد المتبادل",
       "firstPage": "threads-intro--index",
       "firstSection": "26.6"
+    },
+    {
+      "en": "network file system (NFS)",
+      "ar": "نظام ملفات الشبكة",
+      "firstPage": "dist-nfs--index",
+      "firstSection": "49"
     },
     {
       "en": "next fit",
@@ -1773,6 +1797,12 @@
       "ar": "إدارة الحالة",
       "firstPage": "threads-events--index",
       "firstSection": "33.7"
+    },
+    {
+      "en": "stateless protocol",
+      "ar": "بروتوكول بلا حالة",
+      "firstPage": "dist-nfs--index",
+      "firstSection": "49.4"
     },
     {
       "en": "store-conditional",
