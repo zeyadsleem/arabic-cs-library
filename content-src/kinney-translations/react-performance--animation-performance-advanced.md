@@ -4,9 +4,9 @@ title: "تقنيات متقدّمة في أداء الرسوم المتحركة"
 
 بعد أن تتقن أساسيات أداء الرسوم المتحركة في React، ستساعدك هذه التقنيات المتقدّمة على إنشاء رسوم متحركة بالغة الرقي وعالية الأداء تتوسّع مع التطبيقات المعقّدة. هذه الأنماط ضرورية للتطبيقات ذات المتطلبات الكثيفة من الرسوم المتحركة أو التفاعلات الحسّاسة للأداء.
 
-## تقنيات الرسوم المتحركة المتقدّمة
+## Advanced animation techniques (تقنيات متقدّمة)
 
-### استخدام Intersection Observer لتحسين الأداء
+### Using Intersection Observer (مراقب التقاطع)
 
 ```typescript
 // Performance-conscious animation with Intersection Observer
@@ -80,7 +80,7 @@ const lazyAnimationStyles = `
 `;
 ```
 
-### الدمج مع Web Animations API
+### The Web Animations API (الدمج مع الواجهة)
 
 ```typescript
 // High-performance animations with Web Animations API
@@ -176,7 +176,7 @@ function WebAnimatedButton({
 }
 ```
 
-## اختبار أداء الرسوم المتحركة
+## Testing animation performance (اختبار الأداء)
 
 ```typescript
 // Animation performance testing utilities

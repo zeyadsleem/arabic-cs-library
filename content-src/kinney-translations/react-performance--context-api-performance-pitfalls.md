@@ -4,9 +4,9 @@ title: "مزالق أداء Context API"
 
 يبدو Context حلًّا مثاليًا لتمرير الخصائص عبر الطبقات (prop drilling) — إلى أن يُعاد تصيير تطبيقك كاملًا في كل مرة يكتب فيها أحدهم في مربّع بحث. فـ Context API ميزة من أكثر ميزات React فائدة، وفي الوقت نفسه من أكبر مزالق الأداء فيها. فإن استخدمته بشكل خاطئ، أطلقت سلاسل إعادات تصيير تجعل تطبيقك يبدو وكأنه يعمل على جهاز عتيق. وإن أحسنت استخدامه، حصلت على شجرة مكوّنات نظيفة بتحديثات فعّالة.
 
-المشكلة ليست في Context نفسه، بل في طريقة استخدامنا له. فإلقاء كل شيء في سياق واحد، وعدم فصل الحالة عن الإجراءات، وتجاهل حدود الحفظ، وسوء فهم متى يُطلق Context إعادات التصيير — كلها الأسباب الحقيقية. يكشف هذا الدليل كل مزلق من مزالق أداء Context، والأهم من ذلك يريك بالضبط كيف تتجنّبها مع الاستفادة من قوة Context لشيفرة نظيفة قابلة للصيانة.
+المشكلة ليست في **Context** نفسه، بل في طريقة استخدامنا له. فإلقاء كل شيء في سياق واحد، وعدم فصل الحالة عن الإجراءات، وتجاهل **memoization boundaries (حدود الحفظ)**، وسوء فهم متى يُطلق Context **re-renders (إعادات التصيير)** — كلها الأسباب الحقيقية. يكشف هذا الدليل كل مزلق من مزالق أداء Context، والأهم من ذلك يريك بالضبط كيف تتجنّبها مع الاستفادة من قوة Context لشيفرة نظيفة قابلة للصيانة.
 
-## كيف يعمل Context حقًا
+## How Context really works (كيف يعمل Context)
 
 أولًا، لنُزل الغموض عن ما يفعله Context فعلًا ومتى يُطلق إعادات التصيير:
 
@@ -66,9 +66,9 @@ function CountConsumer() {
 }
 ```
 
-## المزالق الكلاسيكية
+## The classic pitfalls (المزالق الكلاسيكية)
 
-### المزلق الأول: السياق العملاق
+### Pitfall one: the giant context (السياق العملاق)
 
 ```typescript
 // ❌ Bad: Everything in one context
@@ -131,7 +131,7 @@ function Sidebar() {
 }
 ```
 
-### المزلق الثاني: قيم سياق غير مستقرة
+### Pitfall two: unstable values (قيم غير مستقرة)
 
 ```typescript
 // ❌ Bad: Creating new objects/arrays/functions on every render
@@ -173,7 +173,7 @@ function StableProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-### المزلق الثالث: عدم فصل الحالة عن الإجراءات
+### State and actions mixed (عدم الفصل)
 
 ```typescript
 // ❌ Bad: State and actions in same context
@@ -225,9 +225,9 @@ function OptimizedIncrementButton() {
 }
 ```
 
-## أنماط متقدّمة للسياق
+## Advanced patterns (أنماط متقدّمة)
 
-### النمط الأول: تركيب السياقات
+### Composing contexts (تركيب السياقات)
 
 ```typescript
 // Split contexts by concern and compose them
@@ -273,7 +273,7 @@ function composeProviders(...providers: React.FC<{ children: ReactNode }>[]) {
 const AppProvider = composeProviders(AuthProvider, ThemeProvider, UIProvider, DataProvider);
 ```
 
-### النمط الثاني: نمط المحدِّد مع `useSyncExternalStore`
+### A selector with `useSyncExternalStore` (نمط المحدِّد)
 
 ```typescript
 // Create a context with selector support
@@ -370,7 +370,7 @@ function NotificationBell() {
 }
 ```
 
-### النمط الثالث: نمط المصنع لعدة نُسخ
+### The factory pattern (نمط المصنع)
 
 ```typescript
 // Create multiple instances of the same context type
@@ -416,9 +416,9 @@ function FormsPage() {
 }
 ```
 
-## تقنيات التحسين
+## Optimization techniques (تقنيات التحسين)
 
-### التقنية الأولى: حدود الحفظ
+### Memo boundaries (حدود الحفظ)
 
 ```typescript
 // Use memo to prevent context changes from propagating
@@ -461,7 +461,7 @@ const MemoizedRareUpdates = memo(function RareUpdates({ value }: { value: any })
 });
 ```
 
-### التقنية الثانية: وسيط سياق مع Zustand
+### A context store with Zustand (وسيط سياق مع Zustand)
 
 ```typescript
 // Use Zustand for complex state, Context for DI
@@ -526,7 +526,7 @@ function ThemeToggle() {
 }
 ```
 
-### التقنية الثالثة: تهيئة السياق بتحميل كسول
+### Lazy initialization (تحميل كسول)
 
 ```typescript
 // Defer expensive context initialization
@@ -567,7 +567,7 @@ function LazyProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-## مراقبة الأداء
+## Monitoring performance (مراقبة الأداء)
 
 ```typescript
 // Monitor context performance
@@ -635,7 +635,7 @@ function findChanges(prev: any, next: any): string[] {
 }
 ```
 
-## Context مقابل إدارة الحالة الأخرى
+## Context versus other state tools (المقارنة)
 
 ```typescript
 // When to use Context vs alternatives
@@ -683,7 +683,7 @@ function URLStateExample() {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best practices checklist (قائمة الممارسات)
 
 ```typescript
 interface ContextBestPractices {

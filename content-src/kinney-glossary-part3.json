@@ -29,6 +29,11 @@
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
+      "en": "Intersection Observer",
+      "ar": "مراقب التقاطع",
+      "firstPage": "react-performance--animation-performance-advanced"
+    },
+    {
       "en": "LCP",
       "ar": "أكبر رسم محتوى",
       "firstPage": "react-performance--core-web-vitals-for-react"
@@ -49,6 +54,11 @@
       "firstPage": "python-ai--image-generation"
     },
     {
+      "en": "Web Animations API",
+      "ar": "واجهة Web Animations",
+      "firstPage": "react-performance--animation-performance-advanced"
+    },
+    {
       "en": "YAGNI",
       "ar": "لن تحتاج إليه",
       "firstPage": "react-performance--lifting-state-intelligently"
@@ -57,6 +67,11 @@
       "en": "accuracy",
       "ar": "الدقة",
       "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "actions",
+      "ar": "الإجراءات",
+      "firstPage": "react-performance--separating-actions-from-state-two-contexts"
     },
     {
       "en": "aliases",
@@ -139,6 +154,11 @@
       "firstPage": "python-ai--dreambooth"
     },
     {
+      "en": "barrel files",
+      "ar": "ملفات البرميل",
+      "firstPage": "react-performance--tree-shaking-optimization"
+    },
+    {
       "en": "base model",
       "ar": "النموذج الأساسي",
       "firstPage": "python-ai--fine-tuning"
@@ -147,6 +167,11 @@
       "en": "base models",
       "ar": "النماذج الأساسية",
       "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "baseline",
+      "ar": "خط الأساس",
+      "firstPage": "react-performance--performance-budgets-and-automation"
     },
     {
       "en": "batch",
@@ -162,6 +187,11 @@
       "en": "batching",
       "ar": "الدفعات",
       "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "batching (React)",
+      "ar": "تجميع الدفعات",
+      "firstPage": "react-performance--flushsync-in-react-dom"
     },
     {
       "en": "batching updates",
@@ -234,6 +264,11 @@
       "firstPage": "python-ai--tokenization"
     },
     {
+      "en": "cache invalidation",
+      "ar": "إبطال الذاكرة المؤقتة",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
+    },
+    {
       "en": "caching",
       "ar": "التخزين المؤقت",
       "firstPage": "python-ai--decoders"
@@ -277,6 +312,11 @@
       "en": "children",
       "ar": "أبناء",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "chunking",
+      "ar": "تقسيم القطع",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
     },
     {
       "en": "chunks",
@@ -559,6 +599,11 @@
       "firstPage": "react-performance--identity-stability-props"
     },
     {
+      "en": "deferred values",
+      "ar": "القيم المؤجَّلة",
+      "firstPage": "react-performance--concurrent-react-scheduling"
+    },
+    {
       "en": "denoising",
       "ar": "إزالة التشويش",
       "firstPage": "python-ai--image-to-image"
@@ -634,6 +679,11 @@
       "firstPage": "python-ai--image-to-image"
     },
     {
+      "en": "discriminated unions",
+      "ar": "الاتحادات المتمايزة",
+      "firstPage": "react-performance--useactionstate-performance"
+    },
+    {
       "en": "distinct app state",
       "ar": "قطعة مميزة من حالة التطبيق",
       "firstPage": "react-performance--derived-vs-stored-state"
@@ -667,6 +717,11 @@
       "en": "early stopping",
       "ar": "الإيقاف المبكر",
       "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "edge functions",
+      "ar": "دوال الحافة",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
     },
     {
       "en": "editing",
@@ -799,6 +854,11 @@
       "firstPage": "react-performance--measuring-performance-with-real-tools"
     },
     {
+      "en": "flushSync",
+      "ar": "التحديث الفوري المتزامن",
+      "firstPage": "react-performance--flushsync-in-react-dom"
+    },
+    {
       "en": "formatting",
       "ar": "تنسيقها",
       "firstPage": "python-ai--fine-tuning"
@@ -807,6 +867,11 @@
       "en": "forward process",
       "ar": "العملية الأمامية",
       "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "frame budget",
+      "ar": "ميزانية الإطار",
+      "firstPage": "react-performance--animation-performance"
     },
     {
       "en": "frozen weights",
@@ -849,6 +914,11 @@
       "firstPage": "python-ai--attention-mechanism"
     },
     {
+      "en": "granularity",
+      "ar": "دقّة التقسيم",
+      "firstPage": "react-performance--component-granularity-splitting"
+    },
+    {
       "en": "greedy search",
       "ar": "البحث الجشع",
       "firstPage": "python-ai--decoders"
@@ -867,6 +937,11 @@
       "en": "handling special characters",
       "ar": "التعامل مع الأحرف الخاصة",
       "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "hardware acceleration",
+      "ar": "التسريع بالعتاد",
+      "firstPage": "react-performance--animation-performance"
     },
     {
       "en": "high temperature",
@@ -924,6 +999,11 @@
       "firstPage": "python-ai--image-to-image"
     },
     {
+      "en": "immutable assets",
+      "ar": "الأصول غير القابلة للتغيير",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
+    },
+    {
       "en": "impure components",
       "ar": "المكوّنات غير النقية",
       "firstPage": "react-performance--index"
@@ -972,6 +1052,11 @@
       "en": "interruptible rendering",
       "ar": "التصيير القابل للمقاطعة",
       "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "jank",
+      "ar": "حجب الرسوم المتحركة",
+      "firstPage": "react-performance--animation-performance"
     },
     {
       "en": "key",
@@ -1219,6 +1304,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "memoization boundaries",
+      "ar": "حدود الحفظ",
+      "firstPage": "react-performance--context-api-performance-pitfalls"
+    },
+    {
       "en": "memoization features",
       "ar": "ميزات حفظ النتائج",
       "firstPage": "react-performance--custom-equality-checks-areequal"
@@ -1269,6 +1359,11 @@
       "firstPage": "python-ai--dreambooth"
     },
     {
+      "en": "monolithic component",
+      "ar": "مكوّن متجانس ضخم",
+      "firstPage": "react-performance--component-granularity-splitting"
+    },
+    {
       "en": "monolithic state object",
       "ar": "كائن حالة واحد متضخّم",
       "firstPage": "react-performance--lifting-state-intelligently"
@@ -1282,6 +1377,11 @@
       "en": "mutation phase",
       "ar": "مرحلة التحوير",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "mutations",
+      "ar": "الطفرات",
+      "firstPage": "react-performance--apollo-client-optimization"
     },
     {
       "en": "named entity recognition",
@@ -1337,6 +1437,11 @@
       "en": "on success",
       "ar": "عند النجاح",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "optimistic updates",
+      "ar": "التحديثات التفاؤلية",
+      "firstPage": "react-performance--concurrent-react-scheduling"
     },
     {
       "en": "optimization hooks",
@@ -1412,6 +1517,11 @@
       "en": "pending updates",
       "ar": "التحديثات المعلّقة",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "performance budget",
+      "ar": "ميزانية الأداء",
+      "firstPage": "react-performance--performance-budgets-and-automation"
     },
     {
       "en": "performance model",
@@ -1589,6 +1699,11 @@
       "firstPage": "python-ai--attention-mechanism"
     },
     {
+      "en": "race conditions",
+      "ar": "حالات التسابق",
+      "firstPage": "react-performance--useactionstate-performance"
+    },
+    {
       "en": "random noise",
       "ar": "ضوضاء عشوائية",
       "firstPage": "python-ai--image-to-image"
@@ -1622,6 +1737,11 @@
       "en": "re-renders",
       "ar": "إعادات تصيير",
       "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "real user monitoring",
+      "ar": "المراقبة الحقيقية للمستخدمين",
+      "firstPage": "react-performance--production-performance-monitoring"
     },
     {
       "en": "recall",
@@ -1677,6 +1797,11 @@
       "en": "render storms",
       "ar": "عواصف التصيير",
       "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "rendering pipeline",
+      "ar": "خط تصيير المتصفح",
+      "firstPage": "react-performance--animation-performance"
     },
     {
       "en": "renders",
@@ -1774,6 +1899,11 @@
       "firstPage": "python-ai--attention-and-pipeline-checklist"
     },
     {
+      "en": "selector",
+      "ar": "المحدِّد",
+      "firstPage": "react-performance--context-api-performance-pitfalls"
+    },
+    {
       "en": "self-attention",
       "ar": "الانتباه الذاتي",
       "firstPage": "python-ai--attention-mechanism"
@@ -1807,6 +1937,11 @@
       "en": "sharing the same data",
       "ar": "مشاركة البيانات نفسها",
       "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "side effects",
+      "ar": "الآثار الجانبية",
+      "firstPage": "react-performance--tree-shaking-optimization"
     },
     {
       "en": "signs of overfitting",
@@ -1879,6 +2014,11 @@
       "firstPage": "python-ai--decoders"
     },
     {
+      "en": "stale closures",
+      "ar": "الإغلاقات القديمة",
+      "firstPage": "react-performance--usetransition-and-starttransition"
+    },
+    {
       "en": "start with derived state",
       "ar": "ابدأ بالحالة المشتقّة",
       "firstPage": "react-performance--derived-vs-stored-state"
@@ -1907,6 +2047,11 @@
       "en": "state update",
       "ar": "تحديث حالة",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "static analysis",
+      "ar": "تحليل ساكن",
+      "firstPage": "react-performance--react-19-compiler-guide"
     },
     {
       "en": "static embeddings",
@@ -1967,6 +2112,11 @@
       "en": "subwords",
       "ar": "كلمات فرعية",
       "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "surrogate keys",
+      "ar": "المفاتيح البديلة",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
     },
     {
       "en": "synchronous",
@@ -2137,6 +2287,11 @@
       "en": "transition updates",
       "ar": "تحديثات الانتقال",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "transitions",
+      "ar": "الانتقالات",
+      "firstPage": "react-performance--concurrent-react-scheduling"
     },
     {
       "en": "tree shaking",
