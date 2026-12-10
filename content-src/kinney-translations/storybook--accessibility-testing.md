@@ -14,7 +14,7 @@ npx storybook@latest add @storybook/addon-a11y
 
 > باستخدام axe-core، يمكنك اكتشاف 57% من مشكلات WCAG تلقائيًا في المتوسط. وإضافة إلى ذلك، يعيد axe-core العناصر بحالة «غير مكتمل» حيث لا يستطيع الجزم، فتحتاج إلى مراجعة يدوية.
 
-## تشغيل تدقيقات إمكانية الوصول ضمن مجموعة اختباراتك
+## Running accessibility audits in your test suite (تشغيل تدقيقات إمكانية الوصول ضمن مجموعة اختباراتك)
 
 توجد تكاملة بين [Axe](https://www.deque.com/axe/) و[Playwright](https://playwright.dev/) تُسمّى—بلا مفاجأة—[`axe-playwright`](https://npm.im/axe-playwright). والرائع جدًا أن Storybook يستطيع تشغيل Playwright وتنفيذ هذه الاختبارات لك عبر [مشغّل الاختبارات](https://stevekinney.com/courses/storybook/test-runner) الخاص به.
 

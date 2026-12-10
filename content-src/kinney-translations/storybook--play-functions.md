@@ -34,7 +34,7 @@ export const MaxLength: Story = {
 };
 ```
 
-## الوصول إلى الوسائط
+## Accessing the args (الوصول إلى الوسائط)
 
 بل إن لدينا وصولًا إلى `args`.
 
