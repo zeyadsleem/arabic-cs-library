@@ -94,6 +94,18 @@
       "firstSection": "5.6"
     },
     {
+      "en": "cache affinity",
+      "ar": "ألفة الذاكرة المخبئية",
+      "firstPage": "cpu-sched-multi--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "cache coherence",
+      "ar": "تماسك الذاكرة المخبئية",
+      "firstPage": "cpu-sched-multi--index",
+      "firstSection": "10.1"
+    },
+    {
       "en": "child",
       "ar": "الابن",
       "firstPage": "cpu-api--index",
@@ -400,6 +412,12 @@
       "firstSection": "6.1"
     },
     {
+      "en": "load imbalance",
+      "ar": "اختلال الحمل",
+      "firstPage": "cpu-sched-multi--index",
+      "firstSection": "10.5"
+    },
+    {
       "en": "loading",
       "ar": "تحميل",
       "firstPage": "cpu-intro--index",
@@ -453,6 +471,12 @@
       "ar": "متعدّدة الخيوط",
       "firstPage": "intro--index",
       "firstSection": "2.3"
+    },
+    {
+      "en": "multiprocessor scheduling",
+      "ar": "الجدولة على معالجات متعددة",
+      "firstPage": "cpu-sched-multi--index",
+      "firstSection": "10"
     },
     {
       "en": "multiprocessors",
@@ -905,6 +929,12 @@
       "firstSection": "4.3"
     },
     {
+      "en": "synchronization",
+      "ar": "التزامن",
+      "firstPage": "cpu-sched-multi--index",
+      "firstSection": "10.2"
+    },
+    {
       "en": "system calls",
       "ar": "نداءات النظام",
       "firstPage": "intro--index",
@@ -1065,6 +1095,12 @@
       "ar": "الافتراضية",
       "firstPage": "preface--index",
       "firstSection": "preface"
+    },
+    {
+      "en": "work stealing",
+      "ar": "سرقة العمل",
+      "firstPage": "cpu-sched-multi--index",
+      "firstSection": "10.5"
     },
     {
       "en": "workload",
