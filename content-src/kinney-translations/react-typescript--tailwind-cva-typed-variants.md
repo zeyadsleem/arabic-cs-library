@@ -4,7 +4,7 @@ title: "متغيّرات Tailwind المكتوبة (Typed) باستخدام CVA"
 
 اقترن Tailwind بـ `class-variance-authority` (CVA) لإنشاء واجهات متغيّرات (variants) قابلة للاكتشاف وآمنة الأنواع — لا مزيد من «حساء» الأصناف stringly-typed.
 
-## النمط الأساسي
+## Core Pattern (النمط الأساسي)
 
 ```typescript
 import { cva, type VariantProps } from 'class-variance-authority';
@@ -59,7 +59,7 @@ const Card = forwardRef(
 );
 ```
 
-## المتغيّرات المركّبة (Compound Variants) والصرامة
+## Compound Variants and Strictness (المتغيّرات المركّبة (Compound Variants) والصرامة)
 
 عرّف حالات متبادلة الاستبعاد أو مجمّعة مع أمان at compile-time.
 
@@ -74,7 +74,7 @@ const badge = cva('inline-flex items-center rounded px-2 py-0.5 text-xs', {
 });
 ```
 
-## نمط Slots للأصناف
+## Slot Classes Pattern (نمط Slots للأصناف)
 
 استخدم record من CVAs لمكوّنات متعدّدة الأجزاء (مثل `input`، `label`، `helper`).
 

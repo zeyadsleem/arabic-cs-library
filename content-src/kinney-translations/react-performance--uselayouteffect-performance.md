@@ -6,7 +6,7 @@ title: "خصائص الأداء في useLayoutEffect"
 
 الفكرة الجوهرية: يجبر `useLayoutEffect` React على حجب عملية رسم المتصفح حتى ينتهي تأثيرك. قد يكون هذا بالضبط ما تحتاجه — أو بالضبط ما يقتل معدل الإطارات لديك.
 
-## فهم فرق التوقيت
+## Understanding the Timing Difference (فهم فرق التوقيت)
 
 يوفر React خُطّافين للتأثيرات الجانبية التي تعمل بعد التصيير: `useEffect` و`useLayoutEffect`. الفرق يكمن في علاقتهما بخط أنابيب التصيير في المتصفح.
 
@@ -38,11 +38,11 @@ function TimingDemo() {
 
 هذا التنفيذ التزامني هو القوة الخارقة لـ `useLayoutEffect` ومزلق أدائه في الوقت نفسه.
 
-## متى تحتاج `useLayoutEffect` فعلًا
+## When You Actually Need `useLayoutEffect` (متى تحتاج `useLayoutEffect` فعلًا)
 
 استخدم `useLayoutEffect` عندما تحتاج إلى القراءة من DOM أو الكتابة إليه قبل أن يرسم المتصفح — عادةً لمنع الوميض البصري أو قياس العناصر.
 
-### قياس عناصر DOM
+### Measuring DOM Elements (قياس عناصر DOM)
 
 أكثر حالة استخدام مشروعة شيوعًا هي قياس عناصر تعتمد على محتوى ديناميكي:
 
@@ -75,7 +75,7 @@ function AutoResizingTextarea() {
 }
 ```
 
-### منع اهتزاز التخطيط
+### Preventing Layout Thrashing (منع اهتزاز التخطيط)
 
 عندما تحتاج إلى قراءة خصائص التخطيط وكتابتها فورًا:
 
@@ -106,11 +106,11 @@ function ScrollSyncedHeader() {
 }
 ```
 
-## خصائص الأداء والتكاليف
+## Performance Characteristics and Costs (خصائص الأداء والتكاليف)
 
 لـ `useLayoutEffect` آثار أداء قابلة للقياس لأنه يحجب الخيط الرئيسي خلال مسار التصيير الحرج.
 
-### حجب عملية الرسم
+### Blocking the Paint Process (حجب عملية الرسم)
 
 كل جزء من الثانية يُنفق داخل `useLayoutEffect` يؤخّر مباشرة متى يرى المستخدمون تحديثاتك:
 
@@ -140,7 +140,7 @@ function ExpensiveLayoutEffect() {
 }
 ```
 
-### الأثر على الميزات التزامنية
+### Impact on Concurrent Features (الأثر على الميزات التزامنية)
 
 يعمل `useLayoutEffect` تزامنيًا حتى في الوضع التزامني (Concurrent Mode) في React، ما قد يتعارض مع ميزات مثل تقطيع الوقت:
 
@@ -162,7 +162,7 @@ function ConcurrentUnfriendly() {
 }
 ```
 
-## قياس أثر الأداء
+## Measuring Performance Impact (قياس أثر الأداء)
 
 استخدم React DevTools Profiler وأدوات أداء المتصفح لقياس التكلفة الفعلية:
 
@@ -191,9 +191,9 @@ function MeasuredLayoutEffect() {
 >
 > استخدم `performance.mark()` و`performance.measure()` لتنميط أكثر تطورًا يتكامل مع أدوات مطوّري المتصفح.
 
-## استراتيجيات التحسين
+## Optimization Strategies (استراتيجيات التحسين)
 
-### تجميع عمليات DOM
+### Batch DOM Operations (تجميع عمليات DOM)
 
 عندما تضطر إلى استخدام `useLayoutEffect`، جمّع عمليات DOM لتقليل اهتزاز التخطيط:
 
@@ -227,7 +227,7 @@ function BatchedLayoutOperations() {
 }
 ```
 
-### استخدم ResizeObserver عند الاقتضاء
+### Use ResizeObserver When Appropriate (استخدم ResizeObserver عند الاقتضاء)
 
 لقياس العناصر، فكّر في `ResizeObserver` كبديل لتأثيرات التخطيط:
 
@@ -258,9 +258,9 @@ function ResizeObserverExample() {
 }
 ```
 
-## أنماط مضادة شائعة يجب تجنّبها
+## Common Anti-Patterns to Avoid (أنماط مضادة شائعة يجب تجنّبها)
 
-### استخدام `useLayoutEffect` لتأثيرات جانبية غير متعلقة بـ DOM
+### Using `useLayoutEffect` for Non-DOM Side Effects (استخدام `useLayoutEffect` لتأثيرات جانبية غير متعلقة بـ DOM)
 
 ```typescript
 // ❌ Bad - doesn't need to block paint
@@ -280,7 +280,7 @@ useEffect(() => {
 }, [userId]);
 ```
 
-### الإفراط في استخدامه بذريعة «يبدو أسرع»
+### Overusing for “Feels Faster” (الإفراط في استخدامه بذريعة «يبدو أسرع»)
 
 ```typescript
 function OverEngineeredComponent() {
@@ -299,7 +299,7 @@ function OverEngineeredComponent() {
 }
 ```
 
-## اعتبارات React 19
+## React 19 Considerations (اعتبارات React 19)
 
 تجعل الميزات التزامنية في React 19 استخدام `useLayoutEffect` أكثر أهمية بأن يكون بحكمة. فالنموذج الجديد للتصيير يجعل العمل التزامني الحاجب أكثر وضوحًا للمستخدمين.
 
@@ -328,7 +328,7 @@ function React19Aware() {
 }
 ```
 
-## اختبار أداء تأثير التخطيط
+## Testing Layout Effect Performance (اختبار أداء تأثير التخطيط)
 
 أنشئ معايير أداء للتحقق من صحة استخدامك لـ `useLayoutEffect`:
 

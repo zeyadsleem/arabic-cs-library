@@ -4,7 +4,7 @@ title: "تضييق الأنواع وتحليل تدفّق التحكم"
 
 يمتلك TypeScript قدرة مذهلة على فهم منطق شيفرتك وتضييق الأنواع بناءً على الفحوص التي تجريها. فهو كمساعد ذكي جدًا يتابعك أثناء كتابة الشروط ويساعدك على ضمان سلامة الأنواع. ولنتعمّق في كيفية جعل تحليل تدفّق التحكم في TypeScript لشيفرة React أكثر أمانًا وقابلية للتنبؤ.
 
-## ما هو تضييق الأنواع؟
+## What is Type Narrowing? (ما هو تضييق الأنواع؟)
 
 تضييق الأنواع هو أن يصقل TypeScript نوعًا ليصبح أكثر تحديدًا بناءً على تدفّق التحكم في الشيفرة. فكّر فيه كأن TypeScript يتتبّع منطقك:
 
@@ -22,9 +22,9 @@ function processValue(value: string | number) {
 }
 ```
 
-## حرّاس الأنواع: أدواتك للتضييق
+## Type Guards: Your Narrowing Tools (حرّاس الأنواع: أدواتك للتضييق)
 
-### حرّاس الأنواع عبر typeof
+### typeof Type Guards (حرّاس الأنواع عبر typeof)
 
 معامل `typeof` هو خط دفاعك الأول أمام الأنواع الأولية:
 
@@ -58,7 +58,7 @@ const DisplayValue = ({ value }: { value: string | number | null }) => {
 };
 ```
 
-### حرّاس الأنواع عبر instanceof
+### instanceof Type Guards (حرّاس الأنواع عبر instanceof)
 
 للنسخ الخارجة من الأصناف وللكائنات المدمجة:
 
@@ -94,7 +94,7 @@ function processDate(value: Date | string) {
 }
 ```
 
-### حرّاس الأنواع عبر المعامل in
+### in Operator Type Guards (حرّاس الأنواع عبر المعامل in)
 
 تحقّق من وجود الخاصية لتضييق أنواع الكائنات:
 
@@ -147,7 +147,7 @@ const DynamicRender = (props: TextProps | ComponentProps) => {
 };
 ```
 
-## التضييق بالصحّة (truthiness)
+## Truthiness Narrowing (التضييق بالصحّة (truthiness))
 
 يفهم TypeScript صحّة القيم في JavaScript:
 
@@ -185,7 +185,7 @@ function processItems<T>(items: T[] | null | undefined) {
 }
 ```
 
-## التضييق بالمساواة
+## Equality Narrowing (التضييق بالمساواة)
 
 يضيّق TypeScript الأنواع بناءً على فحوص المساواة:
 
@@ -238,7 +238,7 @@ function reducer(state: number, action: Action): number {
 }
 ```
 
-## حرّاس أنواع مخصّصة
+## Custom Type Guards (حرّاس أنواع مخصّصة)
 
 أنشئ دوال حرّاس أنواع خاصة بك:
 
@@ -282,7 +282,7 @@ function processData(data: unknown) {
 }
 ```
 
-## حرّاس الأنواع للمصفوفات
+## Array Type Guards (حرّاس الأنواع للمصفوفات)
 
 يتطلب التعامل مع المصفوفات عناية خاصة:
 
@@ -311,7 +311,7 @@ const strings = mixedArray.filter(isString);
 // strings is string[]
 ```
 
-## تحليل تدفّق التحكم
+## Control Flow Analysis (تحليل تدفّق التحكم)
 
 يتبع TypeScript منطق شيفرتك:
 
@@ -412,7 +412,7 @@ function reducer(state: State, action: Action): State {
 }
 ```
 
-## دوال التأكيد (assertion functions)
+## Assertion Functions (دوال التأكيد (assertion functions))
 
 أنشئ دوال تؤكّد شروطًا:
 
@@ -449,7 +449,7 @@ const UserProfile = ({ userId }: { userId: string | null }) => {
 };
 ```
 
-## السلسلة الاختيارية والتضييق
+## Optional Chaining and Narrowing (السلسلة الاختيارية والتضييق)
 
 يفهم TypeScript السلسلة الاختيارية:
 
@@ -483,9 +483,9 @@ function getDisplayName(user: User | null) {
 }
 ```
 
-## تضييق الأنواع في React
+## Type Narrowing in React (تضييق الأنواع في React)
 
-### خصائص المكوّنات
+### Component Props (خصائص المكوّنات)
 
 ```typescript
 type ButtonProps =
@@ -526,7 +526,7 @@ const Button = (props: ButtonProps) => {
 };
 ```
 
-### التصيير الشرطي
+### Conditional Rendering (التصيير الشرطي)
 
 ```typescript
 interface DataState<T> {
@@ -554,7 +554,7 @@ function DataDisplay<T>({ state }: { state: DataState<T> }) {
 }
 ```
 
-### التحقّق من النماذج
+### Form Validation (التحقّق من النماذج)
 
 ```typescript
 type ValidationResult =
@@ -594,9 +594,9 @@ const EmailInput = () => {
 };
 ```
 
-## أنماط متقدّمة
+## Advanced Patterns (أنماط متقدّمة)
 
-### الاتحادات المميّزة (discriminated unions) ذات الحقول المتعدّدة
+### Discriminated Unions with Multiple Fields (الاتحادات المميّزة (discriminated unions) ذات الحقول المتعدّدة)
 
 ```typescript
 type Response<T> =
@@ -621,7 +621,7 @@ function handleResponse<T>(response: Response<T>) {
 }
 ```
 
-### دمج حرّاس الأنواع
+### Combining Type Guards (دمج حرّاس الأنواع)
 
 ```typescript
 interface Admin {
@@ -655,7 +655,7 @@ function hasPermission(person: Person, permission: string): boolean {
 }
 ```
 
-### التضييق مع الأنواع العامة
+### Narrowing with Generics (التضييق مع الأنواع العامة)
 
 ```typescript
 function processValue<T>(value: T | null, processor: (value: T) => void): void {
@@ -675,7 +675,7 @@ function filterDefined<T>(items: (T | undefined)[]): T[] {
 }
 ```
 
-## مثال من العالم الحقيقي: معالج نموذج
+## Real-World Example: Form Handler (مثال من العالم الحقيقي: معالج نموذج)
 
 ```typescript
 type FieldValue = string | number | boolean | Date | null;
@@ -768,9 +768,9 @@ const FormComponent = ({ form }: { form: Form }) => {
 };
 ```
 
-## أفضل الممارسات
+## Best Practices (أفضل الممارسات)
 
-### استخدم الاتحادات المميّزة
+### Use Discriminated Unions (استخدم الاتحادات المميّزة)
 
 ```typescript
 // ✅ Good - Easy to narrow
@@ -784,7 +784,7 @@ interface Result<T> {
 }
 ```
 
-### اجعل الحالات غير الصالحة غير قابلة للتمثيل
+### Make Invalid States Unrepresentable (اجعل الحالات غير الصالحة غير قابلة للتمثيل)
 
 ```typescript
 // ✅ Good - Can't have both data and error
@@ -802,7 +802,7 @@ interface State<T> {
 }
 ```
 
-### استخدم الفحوص الشاملة
+### Use Exhaustive Checks (استخدم الفحوص الشاملة)
 
 ```typescript
 // ✅ Always include exhaustive checks
@@ -821,7 +821,7 @@ function handle(value: 'a' | 'b' | 'c') {
 }
 ```
 
-### فضّل حرّاس الأنواع على تأكيدات الأنواع
+### Prefer Type Guards Over Type Assertions (فضّل حرّاس الأنواع على تأكيدات الأنواع)
 
 ```typescript
 // ✅ Good - Safe type narrowing
@@ -837,7 +837,7 @@ if (isString(value)) {
 console.log((value as string).toUpperCase());
 ```
 
-## الخلاصة
+## Summary (الخلاصة)
 
 تضييق الأنواع وتحليل تدفّق التحكم أساسيان في كتابة شيفرة TypeScript آمنة. وهما يتيحان لك:
 

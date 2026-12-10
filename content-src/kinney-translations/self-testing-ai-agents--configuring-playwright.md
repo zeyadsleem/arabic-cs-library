@@ -8,7 +8,7 @@ title: "تهيئة Playwright"
 
 سنمرّ أولًا على ما يوفّره المشروع الابتدائي فعلًا، ثم ننظر في بضعة طرق واقعية قد توسّع بها الإعداد عندما تكبر المجموعة.
 
-## `testDir` و`testIgnore`
+## `testDir` and `testIgnore` (`testDir` و`testIgnore`)
 
 ```typescript
 testDir: 'tests',

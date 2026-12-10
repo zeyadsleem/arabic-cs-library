@@ -6,7 +6,7 @@ title: "تصحيح مشكلات أداء React"
 
 مفتاح تصحيح مشكلات الأداء بفعالية ليس مجرّد معرفة الأدوات، بل امتلاك عملية قابلة للتكرار تضيّق مساحة المشكلة بمنهجية. عليك أن تفرّق بين مشكلات الأداء الفعلية والبطء المُتوهَّم، وأن تحدّد عنق الزجاجة المحدّد، وأن تتحقّق من أن إصلاحك يحسّن الأمور فعلًا. يقدّم لك هذا الدليل ذلك المنهج المنظّم، متتبّعًا جلسات تصحيح حقيقية تُظهر بالضبط كيف تتعقّب مشكلات الأداء وتقضي عليها.
 
-## سير عمل تصحيح الأداء
+## The Performance Debugging Workflow (سير عمل تصحيح الأداء)
 
 قبل الغوص في الأدوات، أرسِ سير عمل منهجيًا:
 
@@ -43,11 +43,11 @@ interface DebugWorkflow {
 }
 ```
 
-## غوص عميق في أداة Profiler في React DevTools
+## React DevTools Profiler Deep Dive (غوص عميق في أداة Profiler في React DevTools)
 
 أداة Profiler في React DevTools هي خطّ دفاعك الأول عن مشكلات الأداء على مستوى المكوّنات:
 
-### إعداد تنميط فعّال
+### Setting Up Effective Profiling (إعداد تنميط فعّال)
 
 ```typescript
 // Enable profiling in development
@@ -89,7 +89,7 @@ function SuspectComponent() {
 }
 ```
 
-### قراءة مخطط اللهب
+### Reading the Flame Graph (قراءة مخطط اللهب)
 
 يُظهر لك مخطط اللهب بالضبط أين يُستهلَك الوقت:
 
@@ -151,7 +151,7 @@ function DeeplyNested() {
 }
 ```
 
-### تحديد عمليات إعادة التصيير غير الضرورية
+### Identifying Unnecessary Re-renders (تحديد عمليات إعادة التصيير غير الضرورية)
 
 استخدم ميزة «Highlight updates» في أداة Profiler لرصد إعادة التصيير المفرطة:
 
@@ -194,11 +194,11 @@ function PotentiallyExpensiveComponent(props: Props) {
 }
 ```
 
-## تحليل تبويب Performance في Chrome
+## Chrome Performance Tab Analysis (تحليل تبويب Performance في Chrome)
 
 حين لا تكفي React DevTools، يقدّم تبويب Performance في Chrome تحليلًا أعمق لوقت التشغيل:
 
-### تسجيل ملفّات الأداء
+### Recording Performance Profiles (تسجيل ملفّات الأداء)
 
 ```typescript
 // Programmatically trigger performance recording
@@ -230,7 +230,7 @@ function PerformanceRecorder() {
 }
 ```
 
-### فهم الخط الزمني للأداء
+### Understanding the Performance Timeline (فهم الخط الزمني للأداء)
 
 المجالات الرئيسية التي ينبغي التركيز عليها في تبويب Performance:
 
@@ -297,11 +297,11 @@ function LayoutThrashingExample() {
 }
 ```
 
-## تنميط الذاكرة وكشف التسريبات
+## Memory Profiling and Leak Detection (تنميط الذاكرة وكشف التسريبات)
 
 كثيرًا ما تتخفّى مشكلات الذاكرة في صورة مشكلات أداء:
 
-### أخذ لقطات الكومة
+### Taking Heap Snapshots (أخذ لقطات الكومة)
 
 ```typescript
 // Memory leak detection utility
@@ -369,11 +369,11 @@ function MemoryMonitor() {
 }
 ```
 
-## جلسة تصحيح من الواقع
+## Real-World Debugging Session (جلسة تصحيح من الواقع)
 
 لنمضِ معًا في تصحيح مشكلة أداء حقيقية:
 
-### السيناريو: مكوّن بحث بطيء
+### Scenario: Slow Search Component (السيناريو: مكوّن بحث بطيء)
 
 ```typescript
 // Initial problematic implementation
@@ -411,7 +411,7 @@ function SlowSearchComponent() {
 }
 ```
 
-### الخطوة 1: تنميط الأداء وتحديد المشكلات
+### Step 1: Profile and Identify Issues (الخطوة 1: تنميط الأداء وتحديد المشكلات)
 
 ```typescript
 // Add profiling to identify bottlenecks
@@ -429,7 +429,7 @@ function ProfiledSearch() {
 // - Main thread blocked during filtering
 ```
 
-### الخطوة 2: تطبيق إصلاحات موجّهة
+### Step 2: Apply Targeted Fixes (الخطوة 2: تطبيق إصلاحات موجّهة)
 
 ```typescript
 // Optimized implementation
@@ -506,7 +506,7 @@ function OptimizedSearchComponent() {
 // - No main thread blocking
 ```
 
-## صندوق أدوات تصحيح الأداء
+## Performance Debugging Toolkit (صندوق أدوات تصحيح الأداء)
 
 ابنِ أدوات التصحيح الخاصة بك:
 
@@ -575,9 +575,9 @@ function DebuggedComponent() {
 }
 ```
 
-## أنماط أداء شائعة يجب الانتباه لها
+## Common Performance Patterns to Watch For (أنماط أداء شائعة يجب الانتباه لها)
 
-### مشكلة التصيير N+1
+### The N+1 Rendering Problem (مشكلة التصيير N+1)
 
 ```typescript
 // ❌ Bad: Each state update triggers cascade of renders
@@ -607,7 +607,7 @@ function N1Solution() {
 }
 ```
 
-### سلسلة إعادة التصيير الخفيّة
+### The Hidden Re-render Cascade (سلسلة إعادة التصيير الخفيّة)
 
 ```typescript
 // Use this hook to trace re-render cascades
@@ -632,7 +632,7 @@ function useRenderTrace(componentName: string) {
 }
 ```
 
-## قائمة تحقّق لتصحيح الأداء
+## Performance Debugging Checklist (قائمة تحقّق لتصحيح الأداء)
 
 قبل إعلان مشكلة الأداء «مُصلَحة»، تحقّق من:
 
@@ -665,7 +665,7 @@ interface ValidationChecklist {
 }
 ```
 
-## أوامر سريعة للتصحيح
+## Quick Debugging Commands (أوامر سريعة للتصحيح)
 
 احتفظ بهذه المقتطفات في متناول يدك لتصحيح سريع:
 

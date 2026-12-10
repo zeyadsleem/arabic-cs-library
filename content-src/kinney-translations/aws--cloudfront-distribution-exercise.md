@@ -4,7 +4,7 @@ title: "تمرين: إعداد توزيع CloudFront"
 
 لديك حاوية S3 تحتوي ملفات موقع ثابت. ومهمّتك أن تضع CloudFront أمامها: أنشئ توزيعًا، وأحكِم إغلاق الحاوية بـ«التحكّم في الوصول إلى الأصل»، وهيئ توجيه SPA. وبحلول النهاية، ينبغي أن تكون لديك واجهة أمامية موزّعة عالميًا ومؤمّنة بـHTTPS على نطاق `*.cloudfront.net` تقدّم تطبيق SPA الخاص بك بشكل صحيح على كل المسارات.
 
-## لماذا يهمّ هذا
+## Why It Matters (لماذا يهمّ هذا)
 
 بلا CloudFront، موقعك حاوية S3 في منطقة واحدة بلا HTTPS، وبلا تخزين مؤقت على الحافة، وبلا ترويسات أمان. أما مع CloudFront، فلديك شبكة CDN موزّعة عالميًا تقدّم المحتوى من مواقع حافة قريبة من مستخدميك، وتفرض HTTPS، وتتعامل مع توجيه SPA، وتضيف ترويسات أمان—وهي البنية نفسها التي تمنحك إياها Vercel وNetlify جاهزة. هذا التمرين هو الجسر من «ملفات في حاوية» إلى «نشر إنتاجي».
 
@@ -12,14 +12,14 @@ title: "تمرين: إعداد توزيع CloudFront"
 >
 > إن تغيّرت مخرجات وحدة التحكّم أو سطر الأوامر أثناء تنفيذك، فأبقِ [دليل مطوّر CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html) و[دليل إعداد OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html) مفتوحين.
 
-## المتطلّبات المسبقة
+## Prerequisites (المتطلّبات المسبقة)
 
 قبل أن تبدأ، تأكّد من أن لديك:
 
 - حاوية S3 (`my-frontend-app-assets`) تحتوي على الأقل ملف `index.html` محمّلًا. راجع [تحميل الملفات وتنظيمها](https://stevekinney.com/courses/aws/uploading-and-organizing-files) إن كنت بحاجة إلى إعداد ذلك.
 - AWS CLI الإصدار 2 مهيّأ ببيانات اعتماد تملك أذونات CloudFront وS3.
 
-## إنشاء تحكّم بالوصول إلى الأصل
+## Create an Origin Access Control (إنشاء تحكّم بالوصول إلى الأصل)
 
 أنشئ OAC سيستخدمه CloudFront لمصادقة الطلبات إلى حاوية S3 لديك.
 
@@ -27,11 +27,11 @@ title: "تمرين: إعداد توزيع CloudFront"
 - اضبط `SigningProtocol` على `sigv4`، و`SigningBehavior` على `always`، و`OriginAccessControlOriginType` على `s3`.
 - احفظ `Id` الخاص بـOAC من الاستجابة—فأنت تحتاجه لتهيئة التوزيع.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 شغّل `aws cloudfront list-origin-access-controls --region us-east-1 --output json` وتأكّد من ظهور OAC الخاص بك في القائمة.
 
-## إنشاء التوزيع
+## Create the Distribution (إنشاء التوزيع)
 
 أنشئ توزيع CloudFront بهذه الإعدادات:
 
@@ -47,7 +47,7 @@ title: "تمرين: إعداد توزيع CloudFront"
 
 اكتب تهيئة التوزيع الكاملة بصيغة JSON واستخدم `aws cloudfront create-distribution --distribution-config file://distribution-config.json`.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 يعيد أمر `create-distribution` معرّف توزيع `Id` و`DomainName`. احفظ كليهما. وينبغي أن تكون `Status` هي `"InProgress"`. انتظر النشر:
 
@@ -57,7 +57,7 @@ aws cloudfront wait distribution-deployed \
   --region us-east-1
 ```
 
-## تحديث سياسة حاوية S3
+## Update the S3 Bucket Policy (تحديث سياسة حاوية S3)
 
 استبدل سياسة حاويتك الحالية بأخرى تسمح لـCloudFront فقط بالقراءة منها:
 
@@ -68,7 +68,7 @@ aws cloudfront wait distribution-deployed \
 
 طبّق السياسة عبر `aws s3api put-bucket-policy`.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 اختبر أن CloudFront يقدّم محتواك:
 
@@ -84,7 +84,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 
 ينبغي أن تحصل على `403 Forbidden`.
 
-## إعادة تفعيل حجب الوصول العام
+## Re-enable Block Public Access (إعادة تفعيل حجب الوصول العام)
 
 لم تعد حاويتك بحاجة إلى أن تكون متاحة للعامة. أعد تفعيل إعدادات حجب الوصول العام الأربعة كلها:
 
@@ -96,7 +96,7 @@ aws s3api put-public-access-block \
   --region us-east-1
 ```
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 تحقّق من أن CloudFront لا يزال يعمل بعد إعادة تفعيل حجب الوصول العام:
 
@@ -106,7 +106,7 @@ curl -I https://YOUR_DISTRIBUTION_DOMAIN/index.html
 
 لا يزال `200 OK`. فسياسة أصل خدمة CloudFront لا تتأثّر بحجب الوصول العام.
 
-## اختبار توجيه SPA
+## Test SPA Routing (اختبار توجيه SPA)
 
 انتقل إلى مسار لا يقابل ملفًا حقيقيًا في حاوية S3 لديك:
 
@@ -116,11 +116,11 @@ curl -I https://YOUR_DISTRIBUTION_DOMAIN/dashboard/settings
 
 ينبغي أن تحصل على `200 OK` مع `content-type: text/html`. وهذا يؤكّد أن استجابة الخطأ المخصّصة تعمل—فـCloudFront يقدّم `index.html` للمسارات المفقودة.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 افتح نطاق توزيعك في متصفّح وانتقل إلى مسار SPA. ينبغي أن تُحمّل الصفحة بشكل صحيح، وألّا يُنتج التحديث خطأ 403 أو 404.
 
-## إرفاق سياسة ترويسات الاستجابة
+## Attach a Response Headers Policy (إرفاق سياسة ترويسات الاستجابة)
 
 أرفق السياسة المُدارة `SecurityHeadersPolicy` (`67f7725c-6f97-4210-82d7-5512b31e9d03`) بسلوك التخزين المؤقت الافتراضي:
 
@@ -128,7 +128,7 @@ curl -I https://YOUR_DISTRIBUTION_DOMAIN/dashboard/settings
 - أضف `ResponseHeadersPolicyId` إلى `DefaultCacheBehavior`.
 - حدّث التوزيع عبر `aws cloudfront update-distribution`، مستخدمًا `ETag` من الجلب.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 بعد نشر التوزيع، تحقّق من ترويسات الأمان:
 
@@ -144,7 +144,7 @@ x-content-type-options: nosniff
 x-frame-options: SAMEORIGIN
 ```
 
-## التحقّق النهائي
+## Final Verification (التحقّق النهائي)
 
 في هذه المرحلة، ينبغي أن يكون توزيع CloudFront لديك:
 
@@ -174,13 +174,13 @@ curl -I https://YOUR_DISTRIBUTION_DOMAIN/any/spa/route
 curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 ```
 
-## تشخيص الأعطال
+## Failure Diagnosis (تشخيص الأعطال)
 
 - **يعيد CloudFront الخطأ `403 Forbidden` لملفات موجودة:** سياسة حاوية S3 لا تثق بتحكّم الوصول إلى الأصل الخاص بتوزيعك، أو أن الأصل لا يزال مهيّأً لاستخدام الحاوية بشكل غير صحيح.
 - **يعيد `/dashboard/settings` رمز 403 أو 404 بدلًا من هيكل تطبيقك:** استجابات الأخطاء المخصّصة لتوجيه SPA مفقودة أو تشير إلى المسار الخطأ.
 - **لا يزال الوصول المباشر إلى S3 يعمل بعد تهيئة CloudFront:** أعد تفعيل حجب الوصول العام وتأكّد من أن سياسة الحاوية تمنح صلاحية القراءة لـCloudFront فقط، ولم تعد تمنحها لـ`Principal: "*"`.
 
-## أهداف إضافية
+## Stretch Goals (أهداف إضافية)
 
 - **سياسة ترويسات استجابة مخصّصة**: أنشئ سياسة مخصّصة بـ`max-age` لـHSTS مدّته سنتان، مع `includeSubDomains` و`preload`. وأضف ترويسة `Permissions-Policy` تعطّل الكاميرا والميكروفون وتحديد الموقع الجغرافي.
 - **ترويسات Cache-Control على كائنات S3**: أعد تحميل أصولك بترويسات `Cache-Control` متباينة: مدة قصيرة لـ`index.html`، ومدة طويلة مع `immutable` للأصول المُجزَّأة.

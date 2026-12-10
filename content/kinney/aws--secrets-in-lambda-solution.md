@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/aws/secrets-in-lambda-solution"
 
 هذا هو الحل الكامل لـ[تمرين: تخزين سرّ واسترجاعه في Lambda](https://stevekinney.com/courses/aws/secrets-in-lambda-exercise). إذا وقعت في مشكلة، فلا تقلق — ثمة بعض المزالق هنا يتعثّر فيها الجميع في المرة الأولى.
 
-## لماذا ينجح هذا
+## Why This Works (لماذا ينجح هذا)
 
 - يصبح Parameter Store مصدر الحقيقة للسرّ، ما يُخرج القيمة من نظام التحكّم بالمصادر ومن إعدادات Lambda.
 - تُحمّل الدالة السرّ في وقت التهيئة، فتدفع كلفة البحث مرة واحدة لكل بيئة دافئة بدلًا من كل استدعاء.
@@ -14,7 +14,7 @@ source: "https://stevekinney.com/courses/aws/secrets-in-lambda-solution"
 
 إذا أردت نسخة AWS من سير عمل تخزين الأسرار مفتوحة أثناء عملك، فأبقِ [نظرة عامة على AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html) و[توثيق Parameter Store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html) قريبًا منك.
 
-## تخزين السرّ
+## Store the Secret (تخزين السرّ)
 
 ```bash
 aws ssm put-parameter \
@@ -54,7 +54,7 @@ aws ssm get-parameter \
 
 ![عرض تفاصيل Parameter Store وهو يُظهر معامل SecureString مع ARN الخاص به ونوعه وطبقته وقيمته المقنّعة.](/images/kinney/fdaed0203b072c70.webp)
 
-## كتابة المعالج
+## Write the Handler (كتابة المعالج)
 
 إعداد المشروع:
 
@@ -154,7 +154,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 npm run build
 ```
 
-## تحديث دور التنفيذ
+## Update the Execution Role (تحديث دور التنفيذ)
 
 أنشئ `parameter-store-policy.json` (وهو متاح أيضًا باسم [`parameter-store.json`](https://github.com/stevekinney/scratch-lab/blob/main/policies/iam-policies/parameter-store.json) في مستودع Scratch Lab):
 
@@ -211,7 +211,7 @@ aws iam get-role-policy \
   --output json
 ```
 
-## النشر والاستدعاء
+## Deploy and Invoke (النشر والاستدعاء)
 
 حزّم الدالة. تُضمّن بيئة التشغيل `nodejs22.x` حزمة AWS SDK v3، لكن احزم `node_modules` على أي حال — إذ تثبّت AWS إصدارًا فرعيًا محدّدًا في بيئة التشغيل، لا الأحدث، وهو يتفاوت حسب المنطقة. وحزم نسختك الخاصة يعني أنك تتحكّم في الإصدار ولا تفاجئك تحديثات بيئة التشغيل:
 
@@ -282,7 +282,7 @@ cat response.json
 
 قيمة `keyPrefix` هي `sk_test` — أول 7 أحرف من `sk_test_exercise_abc123`.
 
-## التحقّق من أن السرّ ليس في متغيّرات البيئة
+## Verify the Secret Isn’t in Environment Variables (التحقّق من أن السرّ ليس في متغيّرات البيئة)
 
 ```bash
 aws lambda get-function-configuration \
@@ -294,7 +294,7 @@ aws lambda get-function-configuration \
 
 إذا كانت لديك متغيّرات بيئة من تمرين سابق (مثل `TABLE_NAME`)، فستظهر هنا. أما مفتاح API فلا يظهر. فهو موجود في Parameter Store فقط.
 
-## استكشاف الأخطاء وإصلاحها
+## Troubleshooting (استكشاف الأخطاء وإصلاحها)
 
 **«AccessDeniedException» عند استدعاء الدالة.** دور التنفيذ تفتقده أذونات `ssm:GetParameter` أو `kms:Decrypt`. راجع مستند السياسة وتحقّق من إرفاقه بالدور الصحيح. وتحقّق أيضًا من أن ARN المعامل في السياسة يطابق اسم المعامل تمامًا — وتذكّر أن مسار ARN لا يضاعف الشرطة المائلة البادئة.
 
@@ -312,7 +312,7 @@ aws lambda update-function-configuration \
 
 **«Cannot find module '@aws-sdk/client-ssm'»** لم يُضمَّن دليل `node_modules` في ملف zip الخاص بالنشر. تتضمّن بيئة التشغيل `nodejs22.x` حزمة AWS SDK v3، لكن هذا التمرين يحزم نسخته الخاصة للتحكّم في الإصدار. تأكّد من نسخ `node_modules` إلى دليل `dist/` قبل الضغط.
 
-## حل الهدف الإضافي: GetParametersByPath
+## Stretch Goal Solution: GetParametersByPath (حل الهدف الإضافي: GetParametersByPath)
 
 خزّن معاملًا ثانيًا:
 
@@ -401,7 +401,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 
 تتضمّن الاستجابة الآن المعاملين، محمّلين في استدعاء API واحد.
 
-## التنظيف
+## Cleanup (التنظيف)
 
 احذف معاملات Parameter Store عندما تنتهي:
 

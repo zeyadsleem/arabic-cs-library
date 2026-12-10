@@ -19,7 +19,7 @@ flowchart LR
     Logs --> Insights["Logs Insights query by correlation ID"]
 ```
 
-## المشكلة: سجلات غير مترابطة
+## The Problem: Disconnected Logs (المشكلة: سجلات غير مترابطة)
 
 الآن، ينتج تطبيقك سجلات في أماكن متعددة:
 
@@ -29,7 +29,7 @@ flowchart LR
 
 التحدي: هذه السجلات تعيش في مجموعات سجلات منفصلة بلا رابط بينها. عالج API Gateway طلبًا، وشغّلت Lambda دالة، وخزّن DynamoDB عنصرًا—لكن لا شيء يربط هذه الأحداث الثلاثة معًا. وإذا فشلت دالة Lambda، فلا يمكنك معرفة طلب API Gateway الذي أطلقها أو عملية DynamoDB التي كانت تحاولها.
 
-## معرّفات الترابط: الخيط الرابط
+## Correlation IDs: The Connecting Thread (معرّفات الترابط: الخيط الرابط)
 
 **معرّف الترابط** معرّف فريد يتبع الطلب عبر كل خدمة يلمسها. ويولّد API Gateway واحدًا لكل طلب وارد—وهو `requestId` في كائن الحدث الذي تتلقاه Lambda. وبإدراج هذا المعرّف في كل مدخل سجل تكتبه دالة Lambda، تُنشئ خيطًا يربط كل شيء معًا.
 
@@ -159,7 +159,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 
 كل مدخل سجل يتضمن `requestId` نفسه. فالطلب الواحد ينتج مدخلات سجل متعددة—`Request started` و`DynamoDB read completed` وربما `Request failed`—كلها مرتبطة بمعرّف الترابط.
 
-## الاستعلام بمعرّف الترابط
+## Querying by Correlation ID (الاستعلام بمعرّف الترابط)
 
 عندما تحتاج إلى تتبع طلب محدد، تشغّل استعلام Logs Insights يصفّي حسب `requestId`:
 
@@ -177,7 +177,7 @@ fields @timestamp, level, message, requestId, operation, dynamoDuration, error
 4. كم استغرقت DynamoDB
 5. هل فشل الطلب ولماذا
 
-### تشغيل الاستعلام من CLI
+### Running the Query from the CLI (تشغيل الاستعلام من CLI)
 
 ```bash
 aws logs start-query \
@@ -198,11 +198,11 @@ aws logs get-query-results \
   --output json
 ```
 
-## استعلامات تتبّع شائعة
+## Common Tracing Queries (استعلامات تتبّع شائعة)
 
 إلى جانب البحث عن طلب واحد، تساعدك استعلامات Insights على اكتشاف الأنماط.
 
-### إيجاد أبطأ عمليات DynamoDB
+### Find the Slowest DynamoDB Operations (إيجاد أبطأ عمليات DynamoDB)
 
 ```
 fields @timestamp, requestId, operation, dynamoDuration, itemId
@@ -213,7 +213,7 @@ fields @timestamp, requestId, operation, dynamoDuration, itemId
 
 يُظهر لك هذا الطلبات التي كانت تفاعلاتها مع قاعدة البيانات هي الأبطأ. وإذا رأيت عمليات `GetItem` تستغرق 200+ مللي ثانية بانتظام، فقد يكون لديك مفتاح قسم ساخن—راجع [جداول ومفاتيح DynamoDB](https://stevekinney.com/courses/aws/dynamodb-tables-and-keys) لتصميم المفاتيح.
 
-### إيجاد كل الطلبات الفاشلة في الساعة الأخيرة
+### Find All Failed Requests in the Last Hour (إيجاد كل الطلبات الفاشلة في الساعة الأخيرة)
 
 ```
 fields @timestamp, requestId, message, error
@@ -222,7 +222,7 @@ fields @timestamp, requestId, message, error
 | limit 50
 ```
 
-### ربط الأخطاء بعمليات محددة
+### Correlate Errors with Specific Operations (ربط الأخطاء بعمليات محددة)
 
 ```
 fields @timestamp, requestId, operation, error
@@ -232,7 +232,7 @@ fields @timestamp, requestId, operation, error
 
 يُظهر لك هذا إخفاقات الكتابة فقط—ربما لا تملك دالة Lambda أذونات كافية للكتابة إلى DynamoDB (تحقق من دور التنفيذ الذي أعددته في [أدوار وأذونات تنفيذ Lambda](https://stevekinney.com/courses/aws/lambda-execution-roles-and-permissions)).
 
-### حساب نسب زمن استجابة DynamoDB المئوية
+### Calculate DynamoDB Latency Percentiles (حساب نسب زمن استجابة DynamoDB المئوية)
 
 ```
 filter message = "DynamoDB read completed"
@@ -244,7 +244,7 @@ filter message = "DynamoDB read completed"
 
 يمنحك هذا عرضًا لسلاسل زمنية لزمن استجابة القراءة من قاعدة بياناتك، مقسّمًا إلى حزم من 5 دقائق. وإذا كان p99 يرتفع مع الوقت، فشيء ما يتغير—ربما حجم جدول متزايد، وربما تحوّل في أنماط الوصول.
 
-## تجميع مسار الطلب الكامل
+## Piecing Together the Full Request Path (تجميع مسار الطلب الكامل)
 
 إليك كيف يبدو طلب متتبَّع عندما تجمع كل شيء. يستدعي مستخدم واجهة API الخاصة بك، فتعيد بناء المسار الكامل من السجلات:
 
@@ -274,7 +274,7 @@ fields @timestamp, level, message, operation, dynamoDuration, error
 
 ثلاثة مدخلات سجل، و50 مللي ثانية إجمالًا، منها 42 قضتها DynamoDB. ولو فشل هذا الطلب، لاستُبدل مدخل `Request completed` بمدخل `Request failed` مع رسالة خطأ وتتبّع مكدس.
 
-## أبعد من التتبع اليدوي
+## Beyond Manual Tracing (أبعد من التتبع اليدوي)
 
 ما بنيته هنا—معرّفات الترابط مع التسجيل المهيكل مع استعلامات Insights—هو أساس تتبّع الطلبات. وتقدّم AWS تتبعًا أكثر تطورًا عبر **AWS X-Ray**، الذي يزوّد استدعاءات SDK بالقياس تلقائيًا وينتج خرائط خدمة مرئية. فـ X-Ray هي البنية التحتية الأساسية، و**CloudWatch Application Signals** (متاحة عمومًا في يوليو 2024) هي واجهة وحدة التحكم الحديثة التي تعرض فيها التتبعات الموزعة وخرائط الخدمة واتفاقيات مستوى الخدمة (SLOs). والمسار مفتوح المصدر هو **AWS Distro for OpenTelemetry (ADOT)**—توزيعة OpenTelemetry المدعومة من AWS، التي تتيح لك إرسال التتبعات إلى X-Ray *وإلى* خلفيات خارجية متوافقة مع OTLP (Datadog وHoneycomb وGrafana Tempo). وإذا صادفت وصفًا وظيفيًا يطلب «OpenTelemetry on AWS»، فـ ADOT هي المقصودة. وكل الثلاثة خارج نطاق هذه الدورة، لكن أنماط التسجيل المهيكل التي تعلمتها هنا تعمل إلى جانبها—فمعرّفات الترابط والسجلات المهيكلة هي الحد الأدنى القابل للتطبيق من القابلية للملاحظة لأي تطبيق إنتاجي.
 

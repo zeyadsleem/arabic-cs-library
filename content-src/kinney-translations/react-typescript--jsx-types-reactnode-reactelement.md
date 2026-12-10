@@ -6,7 +6,7 @@ title: "أنواع JSX: ReactNode وReactElement"
 
 المفتاح يكمن في فهم ثلاثة أنواع أساسية: `ReactNode` و`ReactElement` و`JSX.Element`. قد تبدو متشابهة، لكن اختيار الخطأ منها سيكسر مرونة مكوّنك أو يمنح مستهلكيه رسائل خطأ نوعية مربكة. وما إن تفهم تسلسلها الهرمي وغرضها حتى لا تشكّ في خصائص العناصر الفرعية مرة أخرى.
 
-## الصورة الكبيرة
+## The Big Picture (الصورة الكبيرة)
 
 قبل الغوص في التفاصيل، إليك النموذج الذهني الذي تحتاجه:
 
@@ -67,11 +67,11 @@ function Card({ children }: CardProps) {
 >
 > عند الشك في خصائص العناصر الفرعية، استخدم `ReactNode`. فهو يمنح مستهلكي المكوّن أقصى قدر من المرونة مع ضمان أمان الأنواع في الوقت نفسه.
 
-## أنماط العناصر الفرعية في العالم الحقيقي
+## Children Patterns in the Wild (أنماط العناصر الفرعية في العالم الحقيقي)
 
 الآن بعد أن فهمت `ReactNode`، دعنا نطّلع على أكثر أنماط العناصر الفرعية شيوعًا التي ستصادفها، وكيف تُكتَب أنواعها بشكل صحيح.
 
-### الحاوية الأساسية
+### The Basic Container (الحاوية الأساسية)
 
 تحتاج معظم مكوّنات التفاف إلى قبول أي محتوى قابل للتصيير:
 
@@ -96,7 +96,7 @@ function Card({ children, className }: CardProps) {
 <Card>{items.map(item => <Item key={item.id} item={item} />)}</Card>
 ```
 
-### العناصر الفرعية الاختيارية
+### Optional Children (العناصر الفرعية الاختيارية)
 
 أحيانًا تكون العناصر الفرعية اختيارية، وتريد عندها تصيير عناصر التفاف شرطيًا:
 
@@ -122,7 +122,7 @@ function Section({ title, children }: SectionProps) {
 </Section>
 ```
 
-### خانات متعدّدة للعناصر الفرعية
+### Multiple Children Slots (خانات متعدّدة للعناصر الفرعية)
 
 تستخدم أنماط React الحديثة غالبًا «خانات» متعدّدة لأنواع مختلفة من المحتوى:
 
@@ -157,7 +157,7 @@ function Layout({ header, sidebar, children, footer }: LayoutProps) {
 </Layout>;
 ```
 
-### دوال التصيير مع العناصر الفرعية
+### Render Props with Children (دوال التصيير مع العناصر الفرعية)
 
 حين تبني مكوّنات تستخدم دوال التصيير (render props)، تُبقي `ReactNode` الأمور مرنة:
 
@@ -193,7 +193,7 @@ function DataFetcher({ url, children }: DataFetcherProps) {
 </DataFetcher>;
 ```
 
-### التصيير الشرطي للعناصر الفرعية
+### Conditional Children Rendering (التصيير الشرطي للعناصر الفرعية)
 
 من أكثر الأنماط شيوعًا هو تصيير العناصر الفرعية شرطًا استنادًا إلى الحالة:
 
@@ -226,7 +226,7 @@ function Collapsible({ title, children, defaultOpen = false }: CollapsibleProps)
 </Collapsible>;
 ```
 
-## التعامل مع العناصر الفرعية: دوال مساعدة من React
+## Working with Children: React’s Helper Functions (التعامل مع العناصر الفرعية: دوال مساعدة من React)
 
 حين تحتاج إلى معالجة العناصر الفرعية أو فحصها، يوفّر React عدة دوال مساعدة. إليك كيفية استخدامها مع كتابة أنواع TypeScript صحيحة:
 
@@ -317,7 +317,7 @@ function SingleChildWrapper({ children }: SingleChildProps) {
 </SingleChildWrapper>
 ```
 
-### حرّاس الأنواع للعناصر الفرعية
+### Type Guards for Children (حرّاس الأنواع للعناصر الفرعية)
 
 أحيانًا تحتاج إلى التمييز بين أنواع مختلفة من العناصر الفرعية:
 
@@ -496,7 +496,7 @@ const typedElement: ReactElement<ButtonProps> = <Button variant="primary">Click<
 type ExtractedProps = typeof typedElement.props; // ButtonProps
 ```
 
-### التسلسل الهرمي للأنواع
+### The Type Hierarchy (التسلسل الهرمي للأنواع)
 
 إليك العلاقة الجوهرية التي ينبغي فهمها:
 
@@ -519,7 +519,7 @@ type JSXElement = ReactElement<any, any>;
 // ReactNode > ReactElement > JSX.Element
 ```
 
-### متى تستخدم كل نوع: شجرة قرار
+### When to Use Each: A Decision Tree (متى تستخدم كل نوع: شجرة قرار)
 
 ```typescript
 // Question 1: Are you typing children props?
@@ -565,7 +565,7 @@ function processElement(element: ReactElement<{ className?: string }>) {
 }
 ```
 
-### مثال من العالم الحقيقي: خانات مكوّنات آمنة من ناحية الأنواع
+### Real-World Example: Type-Safe Component Slots (مثال من العالم الحقيقي: خانات مكوّنات آمنة من ناحية الأنواع)
 
 إليك نمطًا يوضّح الفروق العملية:
 

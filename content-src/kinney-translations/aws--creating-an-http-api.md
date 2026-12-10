@@ -8,7 +8,7 @@ title: "إنشاء HTTP API"
 
 الخبر السار: إنشاء HTTP API من CLI يتطلب أمرًا واحدًا.
 
-## إنشاء API
+## Creating the API (إنشاء API)
 
 استخدم `aws apigatewayv2 create-api` لإنشاء HTTP API جديدة:
 
@@ -50,7 +50,7 @@ aws apigatewayv2 create-api \
 > API_ID="abc123def4"
 > ```
 
-## المرحلة `$default`
+## The `$default` Stage (المرحلة `$default`)
 
 عندما تنشئ HTTP API باستخدام لوحة التحكم أو الإنشاء السريع (`--target`)، تنشئ API Gateway تلقائيًا **مرحلة `$default`**. وعندما تبني API خطوة بخطوة من CLI (وهو ما نفعله في هذه الدورة)، فأنت بحاجة إلى إنشائها بنفسك:
 
@@ -99,13 +99,13 @@ aws apigatewayv2 get-stages \
 
 ![صفحة تفاصيل مرحلة API Gateway وهي تعرض اسم المرحلة $default وعنوان URL للاستدعاء في منطقة us-east-1.](/images/kinney/a7d91278d57741d1.webp)
 
-## تعبير اختيار المسار
+## The Route Selection Expression (تعبير اختيار المسار)
 
 كان `RouteSelectionExpression` في مخرجات API هو `${request.method} ${request.path}`. وهذا يخبر API Gateway كيف يطابق الطلبات الواردة مع المسارات. ولـ HTTP APIs، يكون هذا دائمًا `${request.method} ${request.path}` — طريقة HTTP يتبعها المسار. ولا يمكنك تغييره، ولست بحاجة إلى ذلك.
 
 عندما يأتي طلب، تقيّم API Gateway الطريقة والمسار مقابل مساراتك المعرّفة. فمفتاح مسار مثل `GET /items` يطابق طلبات GET إلى `/items`. ومفتاح مسار مثل `POST /items` يطابق طلبات POST إلى المسار نفسه. وإن لم يطابق أي مسار، يحصل الطلب على 404.
 
-## الإنشاء السريع: الاختصار
+## Quick Create: The Shortcut (الإنشاء السريع: الاختصار)
 
 إذا كان لديك دالة Lambda بالفعل وتريد تخطّي خطوتَي التكامل والمسار المنفصلتين (اللتين سنغطّيهما في الدرس التالي)، فيمكنك استخدام علم `--target` لإنشاء كل شيء بأمر واحد:
 
@@ -126,7 +126,7 @@ aws apigatewayv2 create-api \
 >
 > لا يمنح الإنشاء السريع API Gateway إذنًا لاستدعاء دالة Lambda تلقائيًا. فلا تزال بحاجة إلى تشغيل `aws lambda add-permission` بشكل منفصل، وهو ما نغطّيه في الدرس التالي. ومن دون ذلك الإذن، يُرجع كل طلب خطأ 500 برسالة «Internal Server Error» وبلا تفاصيل مفيدة.
 
-## باستخدام SDK
+## With the SDK (باستخدام SDK)
 
 ```typescript
 import {
@@ -153,7 +153,7 @@ const created = await apigw.send(
 console.log(created.ApiId, created.ApiEndpoint);
 ```
 
-## التحقق من واجهتك
+## Verifying Your API (التحقق من واجهتك)
 
 تحقّق من وجود API وافحص إعداداته في أي وقت:
 
@@ -174,7 +174,7 @@ aws apigatewayv2 get-apis \
 
 في هذه المرحلة، لديك HTTP API بمرحلة `$default` وعنوان URL مولّد تلقائيًا. ولا تملك واجهة API أي مسارات أو تكاملات بعد، لذا فإن الوصول إلى عنوان URL يُرجع استجابة `{"message":"Not Found"}`. وهذا صحيح — فأنت لم تخبر API Gateway إلى أين يرسل الطلبات.
 
-## التنظيف
+## Cleaning Up (التنظيف)
 
 إذا احتجت إلى البدء من جديد أو حذف واجهة API أنشأتها للاختبار:
 

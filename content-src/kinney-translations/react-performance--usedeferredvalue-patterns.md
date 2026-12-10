@@ -8,7 +8,7 @@ title: "أنماط useDeferredValue"
 
 وخلافًا للتخميد (debouncing) الذي يؤجّل التحديثات مدة زمنية ثابتة، فإن `useDeferredValue` متكيّف — لا يؤجّل التحديثات إلا عندما يكون React مشغولًا بعمل أهم. وحين يكون تطبيقك خاملًا، تتحدّث القيم المؤجَّلة فورًا. أما حين يكون React غارقًا في العمل، فإنها تتنحّى بأناقة.
 
-## النمط الأساسي
+## The Basic Pattern (النمط الأساسي)
 
 لنبدأ بمثال بسيط يوضّح المفهوم الجوهري:
 
@@ -55,7 +55,7 @@ function App() {
 >
 > اقترن `useDeferredValue` دائمًا بـ `useMemo` أو `useCallback` — وإلا فستظل مكوّناتك تُعاد للتصيير مع كل تغيير، فتذهب الفائدة سدًى.
 
-## واجهة بحث واقعية
+## Real-World Search Interface (واجهة بحث واقعية)
 
 لنبنِ واجهة بحث أكمل تُظهر عدة أنماط تعمل معًا:
 
@@ -154,7 +154,7 @@ function ProductList({ products, isStale }: { products: Product[]; isStale: bool
 - **استجابة بصرية** عندما تصبح النتائج قديمة (لاحظ خاصية `isStale`)
 - **حساب محفوظ النتائج** لمنع الترشيح غير الضروري
 
-## نمط متقدّم: التأجيلات المتتابعة
+## Advanced Pattern: Cascading Deferrals (نمط متقدّم: التأجيلات المتتابعة)
 
 أحيانًا تكون لديك مستويات متعددة من الحسابات المكلفة. إليك نمطًا للتعامل مع التأجيلات المتتابعة:
 
@@ -194,7 +194,7 @@ function DataDashboard() {
 
 يحمي كل مستوى من التأجيل التحديثات الأكثر إلحاحًا فوقه. فغييرات نطاق التاريخ لن تحجب تحديثات المرشّحات، وغييرات المرشّحات لن تحجب تصيير الرسم البياني.
 
-## التعامل مع حالات التحميل
+## Handling Loading States (التعامل مع حالات التحميل)
 
 من تحديات `useDeferredValue` إدارة حالات التحميل. وإليك نمطًا نظيفًا لتوضيح للمستخدمين متى تصبح النتائج قديمة:
 
@@ -231,7 +231,7 @@ function SearchWithLoadingState() {
 
 فحص `isStale` صديقك — فهو يخبرك عندما تعرض واجهة المستخدم نتائج قديمة بينما تُحسب نتائج جديدة.
 
-## متى لا تستخدم `useDeferredValue`
+## When NOT to Use `useDeferredValue` (متى لا تستخدم `useDeferredValue`)
 
 ليست كل عملية مكلفة تستفيد من `useDeferredValue`. وإليك بعض الحالات التي لا تكون فيها الأداة المناسبة:
 
@@ -282,7 +282,7 @@ function AnalyticsDashboard() {
 }
 ```
 
-## الدمج مع الميزات المتزامنة
+## Combining with Concurrent Features (الدمج مع الميزات المتزامنة)
 
 يعمل `useDeferredValue` بانسجام مع بقية ميزات React المتزامنة:
 
@@ -322,11 +322,11 @@ function ModernSearchApp() {
 }
 ```
 
-## نصائح للأداء
+## Performance Tips (نصائح للأداء)
 
 إليك بعض النصائح العملية للاستفادة القصوى من `useDeferredValue`:
 
-### قِس قبل أن تُحسّن
+### Measure Before Optimizing (قِس قبل أن تُحسّن)
 
 ```typescript
 // Use React DevTools Profiler to identify actual bottlenecks
@@ -344,7 +344,7 @@ function ExpensiveComponent({ data }: { data: string }) {
 }
 ```
 
-### تأجيلات دقيقة
+### Granular Deferrals (تأجيلات دقيقة)
 
 أحيانًا يكون من الأفضل تأجيل أجزاء محددة بدلًا من كائنات كاملة:
 
@@ -359,7 +359,7 @@ const deferredCategory = useDeferredValue(filters.category);
 const sortOrder = filters.sortOrder;
 ```
 
-### خُطّافات مخصّصة للأنماط الشائعة
+### Custom Hooks for Common Patterns (خُطّافات مخصّصة للأنماط الشائعة)
 
 أنشئ خُطّافات قابلة لإعادة الاستخدام لأنماط التأجيل الشائعة:
 
@@ -396,9 +396,9 @@ function ProductSearch() {
 }
 ```
 
-## مزالق شائعة
+## Common Gotchas (مزالق شائعة)
 
-### المزلق 1: حفظ نتائج مفقود
+### Gotcha #1: Missing Memoization (المزلق 1: حفظ نتائج مفقود)
 
 ```typescript
 // ❌ Still re-renders on every change
@@ -423,7 +423,7 @@ function GoodExample({ query }: { query: string }) {
 }
 ```
 
-### المزلق 2: تأجيل الشيء الخطأ
+### Gotcha #2: Deferring the Wrong Thing (المزلق 2: تأجيل الشيء الخطأ)
 
 ```typescript
 // ❌ Deferring the final result instead of the input
@@ -446,6 +446,6 @@ function GoodExample({ items, query }: { items: Item[]; query: string }) {
 }
 ```
 
-## الخلاصة
+## Wrapping Up (الخلاصة)
 
 ‏`useDeferredValue` أداة قوية لبناء واجهات مستجيبة تتعامل مع العمليات المكلفة بسلاسة. وأهم المبادئ التي يجب تذكّرها:

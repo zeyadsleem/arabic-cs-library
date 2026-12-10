@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/react-performance/cdn-caching-immutable
 
 لنصلح ذلك. لنحوّل CDN لديك إلى مضاعف أداء يقدّم الأصول غير القابلة للتغيير بسرعة الضوء، مع إبقاء عمليات النشر بسيطة ومعدلات إصابة الذاكرة المؤقتة مرتفعة.
 
-## فهم أساسيات التخزين المؤقت في CDN
+## Understanding CDN Caching Fundamentals (فهم أساسيات التخزين المؤقت في CDN)
 
 قبل أن نحسّن، لنفهم كيف تخزّن CDN تطبيق React لديك مؤقتًا:
 
@@ -44,7 +44,7 @@ interface CacheHeaders {
 }
 ```
 
-## تنفيذ استراتيجية الأصول غير القابلة للتغيير
+## Implementing Immutable Asset Strategy (تنفيذ استراتيجية الأصول غير القابلة للتغيير)
 
 أصول غير قابلة للتغيير + تجزئة المحتوى = تخزين مؤقت مثالي:
 
@@ -104,7 +104,7 @@ const serveImmutableAssets = (app: Express) => {
 };
 ```
 
-## استراتيجيات تقسيم القطع المتقدمة
+## Advanced Chunking Strategies (استراتيجيات تقسيم القطع المتقدمة)
 
 حسّن تقسيم القطع (chunks) لأقصى كفاءة في التخزين المؤقت:
 
@@ -172,9 +172,9 @@ const smartChunking = {
 };
 ```
 
-## أنماط تهيئة CDN
+## CDN Configuration Patterns (أنماط تهيئة CDN)
 
-### استراتيجية التخزين المؤقت متعددة المستويات
+### Multi-Tier Caching Strategy (استراتيجية التخزين المؤقت متعددة المستويات)
 
 ```typescript
 class CDNCacheStrategy {
@@ -249,7 +249,7 @@ interface Headers {
 }
 ```
 
-### إدارة ذاكرة التخزين المؤقت في دوال الحافة
+### Edge Function Cache Management (إدارة ذاكرة التخزين المؤقت في دوال الحافة)
 
 استخدم دوال الحافة (edge functions) لتخزين مؤقت ذكي:
 
@@ -319,9 +319,9 @@ const shouldCacheResponse = (path: string, contentType: string, status: number):
 };
 ```
 
-## استراتيجيات إبطال الذاكرة المؤقتة
+## Cache Invalidation Strategies (استراتيجيات إبطال الذاكرة المؤقتة)
 
-### التنظيف الذكي بالمفاتيح البديلة (surrogate keys)
+### Smart Purging with Surrogate Keys (التنظيف الذكي بالمفاتيح البديلة (surrogate keys))
 
 ```typescript
 class SurrogateKeyManager {
@@ -394,7 +394,7 @@ app.get('/products/:id', (req, res) => {
 });
 ```
 
-### التسخين التدريجي للذاكرة المؤقتة
+### Progressive Cache Warming (التسخين التدريجي للذاكرة المؤقتة)
 
 سخّن الذاكرة المؤقتة بعد عمليات النشر:
 
@@ -493,7 +493,7 @@ interface WarmResult {
 }
 ```
 
-## مراقبة أداء CDN
+## Monitoring CDN Performance (مراقبة أداء CDN)
 
 تتبّع أداء التخزين المؤقت وحسّنه:
 
@@ -582,7 +582,7 @@ const useCDNMetrics = () => {
 };
 ```
 
-## تحسين التوزيع الجغرافي
+## Geographic Distribution Optimization (تحسين التوزيع الجغرافي)
 
 حسّن توصيل الأصول بناءً على موقع المستخدم:
 
@@ -676,7 +676,7 @@ interface CacheStrategy {
 }
 ```
 
-## استراتيجيات ترحيل الإصدارات
+## Version Migration Strategies (استراتيجيات ترحيل الإصدارات)
 
 تعامل مع انتقالات الإصدارات بسلاسة:
 
@@ -747,7 +747,7 @@ class VersionMigrationManager {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best Practices Checklist (قائمة أفضل الممارسات)
 
 ✅ **نفّذ الأصول غير القابلة للتغيير:**
 

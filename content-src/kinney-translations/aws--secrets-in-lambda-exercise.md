@@ -8,11 +8,11 @@ title: "تمرين: تخزين سرّ واسترجاعه في Lambda"
 
 إن أردت نسخة AWS من سير عمل تخزين الأسرار مفتوحة أمامك أثناء العمل، فأبقِ [نظرة عامة على AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html) و[وثائق Parameter Store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html) قريبين منك.
 
-## لماذا يهمّ هذا
+## Why It Matters (لماذا يهمّ هذا)
 
 على Vercel، الأسرار هي متغيّرات بيئة—تضبطها في لوحة التحكم وتثق بالمنصّة. أما على AWS، فأنت تختار أين تعيش الأسرار ومن يستطيع الوصول إليها. وهذا الخيار له عواقب: فالسرّ الموجود في متغيّر بيئة Lambda مرئي لأي شخص يستطيع وصف الدالة. أما السرّ في Parameter Store فمشفَّر بـ KMS، ومحدَّد النطاق بـ IAM، ومُدقَّق في CloudTrail. يجعل هذا التمرين ذلك الفرق ملموسًا.
 
-## مهمتك
+## Your Task (مهمتك)
 
 1. خزّن مفتاح API لطرف ثالث في Parameter Store على هيئة SecureString
 2. اكتب دالة Lambda تقرأ السرّ عند التهيئة وتستخدمه في الاستجابات
@@ -22,7 +22,7 @@ title: "تمرين: تخزين سرّ واسترجاعه في Lambda"
 
 استخدم معرّف الحساب `123456789012`، والمنطقة `us-east-1`، وبيئة التشغيل `nodejs22.x`.
 
-## تخزين السرّ في Parameter Store
+## Store the Secret in Parameter Store (تخزين السرّ في Parameter Store)
 
 أنشئ مُعامل SecureString في المسار `/my-frontend-app/production/third-party-api-key`. استخدم أي قيمة تريدها للسرّ—شيء مثل `sk_test_exercise_abc123` كافٍ.
 
@@ -35,11 +35,11 @@ title: "تمرين: تخزين سرّ واسترجاعه في Lambda"
 
 بعد إنشائه، تحقّق من وجود المُعامل باسترجاعه بـ`aws ssm get-parameter`. واحرص على تضمين العلم الذي يفكّ تشفير القيمة—فبدونه سترى نصًا مشفّرًا بدلًا من مفتاحك.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 `aws ssm get-parameter --name "/my-frontend-app/production/third-party-api-key" --with-decryption --region us-east-1 --output json` يعيد مُعاملك مع القيمة مفكوكة التشفير.
 
-## كتابة معالج Lambda
+## Write the Lambda Handler (كتابة معالج Lambda)
 
 أنشئ مشروع Lambda (أو أعد استخدام المشروع من [تمرين دالة Lambda](https://stevekinney.com/courses/aws/lambda-function-exercise)) بالاعتماديات التالية:
 
@@ -61,11 +61,11 @@ npm install -D typescript @types/aws-lambda @types/node
 
 ابنِ المشروع وتحقّق من أنه يُترجَم بلا أخطاء.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 تشغيل `npm run build` ينتج `dist/handler.js` دون أخطاء TypeScript.
 
-## تحديث دور التنفيذ
+## Update the Execution Role (تحديث دور التنفيذ)
 
 يحتاج دور تنفيذ Lambda الخاص بك (`my-frontend-app-lambda-role`) إلى صلاحيتين جديدتين:
 
@@ -76,11 +76,11 @@ npm install -D typescript @types/aws-lambda @types/node
 
 تحقّق من إرفاق السياسة بسرد سياسات الدور.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 لدور التنفيذ سياسة تمنح `ssm:GetParameter` على ARN المُعامل المحدد و`kms:Decrypt` على مفتاح KMS.
 
-## النشر والاستدعاء
+## Deploy and Invoke (النشر والاستدعاء)
 
 حزّم دالة Lambda وانشرها:
 
@@ -106,21 +106,21 @@ aws lambda invoke \
 
 اقرأ ملف الاستجابة وتحقّق من أن الدالة أعادت أول 7 أحرف من مفتاح API الخاص بك.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 يحتوي ملف الاستجابة على رمز حالة 200 وجسم يحمل رسالة تؤكد تحميل السرّ. وتطابق بادئة المفتاح أول 7 أحرف من القيمة التي خزّنتها.
 
-## الاختبار عبر API Gateway
+## Test Through API Gateway (الاختبار عبر API Gateway)
 
 إن كانت لديك واجهة HTTP API في API Gateway من [توصيل API Gateway بـ Lambda](https://stevekinney.com/courses/aws/connecting-api-gateway-to-lambda)، فأضف مسارًا يشير إلى هذه الدالة—أو استدعِ نقطة النهاية الموجودة إن كانت الدالة موصولة بالفعل.
 
 وإن لم يكن لديك API Gateway مُعدّ، فيمكنك الاختبار باستدعاء سطر الأوامر من القسم السابق. وتكامل API Gateway هدف إضافي.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 طلب `curl` إلى نقطة نهاية API Gateway يعيد استجابة JSON وقد حُمّل السرّ بنجاح.
 
-## التحقق من أن السرّ ليس في متغيّرات البيئة
+## Verify the Secret Isn’t in Environment Variables (التحقق من أن السرّ ليس في متغيّرات البيئة)
 
 شغّل `get-function-configuration` وتأكد من أن مفتاح API **ليس** ضمن متغيّرات البيئة:
 
@@ -134,11 +134,11 @@ aws lambda get-function-configuration \
 
 ينبغي أن يُظهر الناتج إعدادك غير الحساس (مثل `TABLE_NAME`) دون مفتاح API. فمفتاح API يعيش في Parameter Store، ولا يمكن الوصول إليه إلا عبر SDK بصلاحيات IAM مناسبة.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 متغيّرات بيئة الدالة لا تحتوي على مفتاح API. فالمفتاح موجود في Parameter Store فقط.
 
-## ملخص نقاط التحقق
+## Checkpoints Summary (ملخص نقاط التحقق)
 
 - مُعامل SecureString موجود في `/my-frontend-app/production/third-party-api-key`
 - `aws ssm get-parameter` مع `--with-decryption` يعيد القيمة الصحيحة
@@ -147,13 +147,13 @@ aws lambda get-function-configuration \
 - استدعاء الدالة يعيد أول 7 أحرف من مفتاح API
 - مفتاح API **لا** يظهر في متغيّرات بيئة الدالة
 
-## تشخيص الأعطال
+## Failure Diagnosis (تشخيص الأعطال)
 
 - **المعالج يرمي خطأ وصول عند قراءة المُعامل:** دور التنفيذ تفتقده إما `ssm:GetParameter` لمسار المُعامل أو `kms:Decrypt` للمفتاح الذي يحمي SecureString.
 - **النشر ينجح لكن الدالة تعيد `undefined` أو قيمة قديمة:** اسم المُعامل في الشيفرة لا يطابق المسار المخزّن، أو أنك حدّثت المُعامل لكنك لم تعِد نشر الشيفرة التي تشير إليه.
 - **السرّ لا يزال يظهر في إعداد الدالة:** لقد أصلحت مسار الجلب لكنك أبقيت متغيّر البيئة القديم في مكانه. أزل السرّ من إعداد Lambda كليًا حتى يكون Parameter Store المصدر الوحيد للحقيقة.
 
-## أهداف إضافية
+## Stretch Goals (أهداف إضافية)
 
 - **جلب عدة مُعاملات باستخدام `GetParametersByPath`.** خزّن مُعاملًا ثانيًا في `/my-frontend-app/production/api-endpoint` على هيئة `String` عادي. عدّل المعالج ليستخدم `GetParametersByPathCommand` لتحميل كل المُعاملات تحت `/my-frontend-app/production/` في استدعاء واحد. تحقّق من ظهور القيمتين في الاستجابة.
 - **أضف مدة صلاحية للتخزين المؤقت.** عدّل دالة `loadConfig` لتعيد جلب المُعامل بعد 5 دقائق بدلًا من تخزينه مؤقتًا إلى ما لا نهاية. اختبر ذلك بتحديث قيمة المُعامل في Parameter Store ثم استدعاء الدالة بعد انتهاء مدة الصلاحية.

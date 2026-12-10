@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/loading-states-error-h
 
 في هذا الدليل سنستكشف أنماطًا لتمثيل الحالات غير المتزامنة تُزيل فئات كاملة من الأخطاء، وتوفّر تجربة مستخدم أفضل، وتجعل شيفرتك أكثر قابلية للصيانة.
 
-## المشكلة مع الأعلام المنطقية
+## The Problem with Boolean Flags (المشكلة مع الأعلام المنطقية)
 
 لنبدأ بما لا ينبغي فعله. هذه هي الطريقة التي يقترب بها كثير من المطوّرين من الحالة غير المتزامنة في البداية:
 
@@ -41,7 +41,7 @@ function BadTodoList() {
 
 المشكلة؟ إنك تستطيع تمثيل حالات مستحيلة، وفي النهاية ستقوم بذلك.
 
-## الاتحادات المُميَّزة: جعل الحالات المستحيلة مستحيلة
+## Discriminated Unions: Making Impossible States Impossible (الاتحادات المُميَّزة: جعل الحالات المستحيلة مستحيلة)
 
 إليك طريقة أفضل باستخدام الاتحادات المُميَّزة في TypeScript:
 
@@ -121,7 +121,7 @@ function GoodTodoList() {
 
 الآن أصبح من المستحيل أن تكون الحالة في تحميل وفي الوقت نفسه هناك خطأ. لن يسمح لك TypeScript بالوصول إلى `data` ما لم تكن الحالة `success`. رائع!
 
-## نوع عام للحالة غير المتزامنة
+## Generic Async State Type (نوع عام للحالة غير المتزامنة)
 
 لنجعل هذا النمط قابلًا لإعادة الاستخدام:
 
@@ -207,7 +207,7 @@ function TodoListWithHook() {
 }
 ```
 
-## معالجة الأخطاء المحسّنة بأنواع الأخطاء
+## Enhanced Error Handling with Error Types (معالجة الأخطاء المحسّنة بأنواع الأخطاء)
 
 الأخطاء المختلفة تحتاج معالجة مختلفة:
 
@@ -367,7 +367,7 @@ function TodoListWithEnhancedErrors() {
 }
 ```
 
-## التحديثات المتفائلة مع التراجع
+## Optimistic Updates with Rollback (التحديثات المتفائلة مع التراجع)
 
 تعامل مع التحديثات المتفائلة التي قد تفشل:
 
@@ -479,7 +479,7 @@ function TodoListWithOptimisticUpdates() {
 }
 ```
 
-## حالات التحميل الهيكلية
+## Skeleton Loading States (حالات التحميل الهيكلية)
 
 وفّر أداءً إدراكيًا أفضل باستخدام شاشات الهيكل (skeleton):
 
@@ -582,7 +582,7 @@ function TodoListWithSkeleton() {
 }
 ```
 
-## حدود الأخطاء للأخطاء غير المتوقعة
+## Error Boundaries for Unexpected Errors (حدود الأخطاء للأخطاء غير المتوقعة)
 
 التقط الأخطاء التي تحدث أثناء التصيير (render):
 
@@ -658,7 +658,7 @@ function App() {
 }
 ```
 
-## دمج عدة حالات غير متزامنة
+## Combining Multiple Async States (دمج عدة حالات غير متزامنة)
 
 حين تكون لديك عدة عمليات غير متزامنة:
 
@@ -758,9 +758,9 @@ function DashboardWithMultipleStates() {
 }
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best Practices (أفضل الممارسات) {#best-practices}
 
-### 1. استخدم دائمًا الاتحادات المُميَّزة للحالة غير المتزامنة
+### 1. Always Use Discriminated Unions for Async State (1. استخدم دائمًا الاتحادات المُميَّزة للحالة غير المتزامنة)
 
 ```typescript
 // ✅ Good: Impossible states are impossible
@@ -775,7 +775,7 @@ interface State {
 }
 ```
 
-### 2. قدّم رسائل أخطاء مفهومة للمستخدم
+### 2. Provide User-Friendly Error Messages (2. قدّم رسائل أخطاء مفهومة للمستخدم)
 
 ```typescript
 // ✅ Good: Helpful error message with action
@@ -789,7 +789,7 @@ interface State {
 <div>Error: NetworkError: Failed to fetch</div>
 ```
 
-### 3. تعامل مع جميع انتقالات الحالة
+### 3. Handle All State Transitions (3. تعامل مع جميع انتقالات الحالة)
 
 ```typescript
 // ✅ Good: Clear state flow
@@ -802,7 +802,7 @@ loading -> loading (what happened?)
 success -> error (without loading?)
 ```
 
-### 4. خذ بعين الاعتبار البيانات القديمة (stale data)
+### 4. Consider Stale Data (4. خذ بعين الاعتبار البيانات القديمة (stale data))
 
 ```typescript
 type DataState<T> =
@@ -811,7 +811,7 @@ type DataState<T> =
   | { status: 'error'; error: Error; lastValidData?: T };
 ```
 
-## الخلاصة
+## Summary (الخلاصة)
 
 حالات التحميل ومعالجة الأخطاء السليمة أمران حاسمان لتطبيقات React الإنتاجية. أهم ما تأخذه معك:
 
@@ -822,6 +822,6 @@ type DataState<T> =
 5. **فكّر في التحديثات المتفائلة** — لكن عالج التراجع دائمًا
 6. **استخدم حدود الأخطاء** — التقط أخطاء التصيير غير المتوقعة
 
-## ما التالي؟
+## What’s Next? (ما التالي؟)
 
 الآن وقد استطعنا التعامل مع التحميل والأخطاء على النحو الصحيح، لنبدأ بتنفيذ عمليات CRUD. يغطي الدليل التالي إنشاء المهام عبر طلبات POST.

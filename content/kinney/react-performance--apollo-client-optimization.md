@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/react-performance/apollo-client-optimiz
 
 يوفّر Apollo Client أدوات قوية لتحسين أداء GraphQL، لكنها تتطلّب تهيئة دقيقة للوصول إلى أفضل النتائج. يغطّي هذا الدليل تقنيات Apollo Client المتقدّمة في التخزين المؤقت، والتجميع في دفعات، والتحديثات المتفائلة، وإدارة الاشتراكات، وهي تقنيات يمكن أن تحسّن أداء تطبيق React لديك تحسّنًا هائلًا.
 
-## تحسين الذاكرة المؤقتة في Apollo Client
+## Optimizing Apollo Client Cache (تحسين الذاكرة المؤقتة في Apollo Client)
 
 الذاكرة المؤقتة المعيارية في Apollo قوية، لكنها تحتاج إلى تهيئة صحيحة:
 
@@ -127,7 +127,7 @@ async function setupCache() {
 }
 ```
 
-## تجميع الاستعلامات وإزالة تكرارها
+## Query Batching and Deduplication (تجميع الاستعلامات وإزالة تكرارها)
 
 قلّل طلبات الشبكة عبر التجميع في دفعات:
 
@@ -223,7 +223,7 @@ class UserLoader {
 }
 ```
 
-## التحديثات المتفائلة والطفرات
+## Optimistic Updates and Mutations (التحديثات المتفائلة والطفرات)
 
 اجعل الطفرات تبدو فورية عبر التحديثات المتفائلة:
 
@@ -371,7 +371,7 @@ function useOptimisticFollow() {
 }
 ```
 
-## أداء الاشتراكات
+## Subscription Performance (أداء الاشتراكات)
 
 نفّذ تحديثات فورية فعّالة:
 

@@ -12,7 +12,7 @@ source: "https://stevekinney.com/courses/react-typescript/module-federation-type
 >
 > وإنما وُجد هذا المضمون كي، إذا سألني أحدٌ عنه، أحيلَه إلى هذه الصفحة، وعسى أن يقرأ صندوق التحذير هذا.
 
-## فهم اتحاد الوحدات
+## Understanding Module Federation (فهم اتحاد الوحدات)
 
 يسمح لك اتحاد الوحدات بـ:
 
@@ -41,9 +41,9 @@ const App = () => {
 
 والتحدي؟ TypeScript لا يعلم شيئًا عن هذه الوحدات البعيدة عند وقت البناء.
 
-## تهيئة الأساس
+## Setting Up the Foundation (تهيئة الأساس)
 
-### تهيئة التطبيق المُضيّف (host)
+### Host Application Configuration (تهيئة التطبيق المُضيّف (host))
 
 ```typescript
 // webpack.config.js (Host)
@@ -94,7 +94,7 @@ module.exports = {
 };
 ```
 
-### تهيئة التطبيق البعيد (remote)
+### Remote Application Configuration (تهيئة التطبيق البعيد (remote))
 
 ```typescript
 // webpack.config.js (Remote)
@@ -145,9 +145,9 @@ module.exports = {
 };
 ```
 
-## تعريفات الأنواع للوحدات البعيدة
+## Type Definitions for Remote Modules (تعريفات الأنواع للوحدات البعيدة)
 
-### الإعلانات النوعية اليدوية
+### Manual Type Declarations (الإعلانات النوعية اليدوية)
 
 أنشئ تعريفات أنواعٍ للوحدات البعيدة:
 
@@ -231,9 +231,9 @@ declare module 'remoteApp/types' {
 }
 ```
 
-## التوليد الآلي للأنواع
+## Automated Type Generation (التوليد الآلي للأنواع)
 
-### سكربت استخلاص الأنواع
+### Type Extraction Script (سكربت استخلاص الأنواع)
 
 ```typescript
 // scripts/extract-types.ts
@@ -369,9 +369,9 @@ const types = extractor.extractTypes(exposedModules);
 fs.writeFileSync('./types/remote-types.d.ts', types);
 ```
 
-## أمان الأنواع عند وقت التشغيل
+## Runtime Type Safety (أمان الأنواع عند وقت التشغيل)
 
-### حرّاس الأنواع للمكوّنات البعيدة
+### Type Guards for Remote Components (حرّاس الأنواع للمكوّنات البعيدة)
 
 ```typescript
 // utils/typeGuards.ts
@@ -400,7 +400,7 @@ export function validateRemoteProps<T>(props: unknown, validator: (props: any) =
 }
 ```
 
-### محمّلٌ آمن للمكوّنات البعيدة
+### Safe Remote Component Loader (محمّلٌ آمن للمكوّنات البعيدة)
 
 ```typescript
 // components/RemoteComponentLoader.tsx
@@ -508,9 +508,9 @@ export function RemoteComponentLoader<T = any>({
 }
 ```
 
-## خُطّافاتٌ بعيدةٌ آمنة الأنواع
+## Type-Safe Remote Hooks (خُطّافاتٌ بعيدةٌ آمنة الأنواع)
 
-### محمّل الخُطّافات البعيد
+### Remote Hook Loader (محمّل الخُطّافات البعيد)
 
 ```typescript
 // hooks/useRemoteHook.ts
@@ -598,9 +598,9 @@ const UserProfileWithRemoteData: React.FC<{ userId: string }> = ({ userId }) => 
 };
 ```
 
-## تعريفات أنواع مشتركة
+## Shared Type Definitions (تعريفات أنواع مشتركة)
 
-### حزمة أنواع مركزية
+### Centralized Type Package (حزمة أنواع مركزية)
 
 أنشئ حزمة مشتركة للأنواع الشائعة:
 
@@ -663,7 +663,7 @@ export type UserEvent =
   | AppEvent<{ userId: string; profile: Partial<User>; action: 'profile_update' }>;
 ```
 
-### تهيئة الحزمة
+### Package Configuration (تهيئة الحزمة)
 
 ```json
 // packages/shared-types/package.json
@@ -701,9 +701,9 @@ export type UserEvent =
 }
 ```
 
-## التواصل المحرَّك بالأحداث
+## Event-Driven Communication (التواصل المحرَّك بالأحداث)
 
-### ناقل أحداثٍ آمن الأنواع
+### Type-Safe Event Bus (ناقل أحداثٍ آمن الأنواع)
 
 ```typescript
 // utils/eventBus.ts
@@ -778,7 +778,7 @@ class TypedEventBus {
 export const eventBus = new TypedEventBus();
 ```
 
-### خُطّاف React للأحداث
+### React Hook for Events (خُطّاف React للأحداث)
 
 ```typescript
 // hooks/useEventBus.ts
@@ -832,9 +832,9 @@ export function useUserEvents() {
 }
 ```
 
-## التطوير والاختبار
+## Development and Testing (التطوير والاختبار)
 
-### مكوّنات بعيدة مُحاكاةً للتطوير
+### Mock Remote Components for Development (مكوّنات بعيدة مُحاكاةً للتطوير)
 
 ```typescript
 // __mocks__/remoteComponents.tsx
@@ -935,7 +935,7 @@ export function createMockModule(moduleName: string) {
 }
 ```
 
-### اختبار المكوّنات الاتحادية
+### Testing Federated Components (اختبار المكوّنات الاتحادية)
 
 ```typescript
 // __tests__/RemoteComponentLoader.test.tsx
@@ -1051,9 +1051,9 @@ describe('Federated App Integration', () => {
 });
 ```
 
-## اعتبارات الإنتاج
+## Production Considerations (اعتبارات الإنتاج)
 
-### تهيئة خاصة بكل بيئة
+### Environment-Specific Configuration (تهيئة خاصة بكل بيئة)
 
 ```typescript
 // config/federation.ts
@@ -1116,7 +1116,7 @@ export const getFederationConfig = (): FederationConfig => {
 };
 ```
 
-### استرداد الأخطاء والبدائل الاحتياطية
+### Error Recovery and Fallbacks (استرداد الأخطاء والبدائل الاحتياطية)
 
 ```typescript
 // utils/resilientLoader.ts
@@ -1183,7 +1183,7 @@ export class ResilientRemoteLoader {
 export const resilientLoader = new ResilientRemoteLoader();
 ```
 
-### المراقبة والتحليلات
+### Monitoring and Analytics (المراقبة والتحليلات)
 
 ```typescript
 // utils/federationMonitoring.ts
@@ -1246,9 +1246,9 @@ class FederationMonitor {
 export const federationMonitor = new FederationMonitor();
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best Practices (أفضل الممارسات) {#best-practices}
 
-### أمان الأنواع أولًا
+### Type Safety First (أمان الأنواع أولًا)
 
 ```typescript
 // ✅ Always define types for remote modules
@@ -1269,7 +1269,7 @@ if (!isValidComponent(RemoteComponent)) {
 const validatedProps = validateRemoteProps(props, isValidProps);
 ```
 
-### حدود أخطاء في كل مكان
+### Error Boundaries Everywhere (حدود أخطاء في كل مكان)
 
 ```typescript
 // ✅ Wrap remote components in error boundaries
@@ -1285,7 +1285,7 @@ const FallbackComponent = () => (
 );
 ```
 
-### تحسين الأداء
+### Performance Optimization (تحسين الأداء)
 
 ```typescript
 // ✅ Lazy load remote components
@@ -1306,7 +1306,7 @@ useEffect(() => {
 </Suspense>
 ```
 
-### إدارة الإصدارات
+### Version Management (إدارة الإصدارات)
 
 ```typescript
 // ✅ Use semantic versioning in shared dependencies
@@ -1324,7 +1324,7 @@ if (remoteVersion !== hostVersion) {
 }
 ```
 
-## الخلاصة
+## Summary (الخلاصة)
 
 يتيح اتحاد الوحدات مع TypeScript:
 

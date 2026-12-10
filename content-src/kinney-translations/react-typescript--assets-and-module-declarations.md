@@ -6,7 +6,7 @@ title: "الأصول وإقرارات الوحدات"
 
 وهنا يأتي دور **إقرارات الوحدات (module declarations)**—طريقة TypeScript في القول: «أعرف ما هذا الامتداد الغريب للملف، وهذه هي الطريقة التي ينبغي أن تتعامل معه بها». فبكتابة إقرارات وحدات مخصّصة، يمكنك أن تجعل TypeScript يفهم أصولك، ويحصل على إكمال تلقائي صحيح، ويتخلّص من أخطاء «Cannot find module» المزعجة التي تلاحق كل مشروع React في وقت ما.
 
-## لماذا يلتبس TypeScript
+## Why TypeScript Gets Confused (لماذا يلتبس TypeScript)
 
 لنبدأ بالمشكلة. لقد رأيت على الأرجح شيئًا كهذا في تطبيق React لديك:
 
@@ -35,7 +35,7 @@ export function Button() {
 
 السبب بسيط: لا يفهم TypeScript افتراضيًا سوى ملفات JavaScript وTypeScript. وحين يصادف ملف `.css` أو `.png` أو `.svg` فلا فكرة لديه عمّا ينبغي أن تكون هذه الملفات أو كيف ينبغي أن تتصرّف في شيفرتك.
 
-## إنشاء ملف إقرارات الوحدات الأول
+## Creating Your First Module Declaration File (إنشاء ملف إقرارات الوحدات الأول)
 
 تعيش إقرارات الوحدات في ملفات `.d.ts` (الحرف «d» اختصارًا لكلمة «declaration»). يمكنك وضعها في أي مكان يعثر عليه TypeScript، لكن الأسلوب المتّبع هو إنشاء مجلّد `types` أو إضافتها إلى ملفات تعريف الأنواع الموجودة لديك.
 
@@ -78,7 +78,7 @@ declare module '*.webp' {
 >
 > تأكّد من أنّ `tsconfig.json` يتضمّن مجلّد `types` أو من أنّ ملفات الإقرارات هذه في مكان يعثر عليه TypeScript تلقائيًا.
 
-## التعامل مع أنواع الأصول المختلفة
+## Handling Different Asset Types (التعامل مع أنواع الأصول المختلفة)
 
 ### CSS والتنسيق
 
@@ -114,7 +114,7 @@ declare module './Button.module.css' {
 }
 ```
 
-### ملفات SVG: الحالة الصعبة
+### SVG Files: The Tricky Case (ملفات SVG: الحالة الصعبة)
 
 تُعدّ ملفات SVG مثيرة للاهتمام بصفة خاصة لأن حُزّام الملفات (bundlers) غالبًا ما تتعامل معها بطرق مختلفة. فبعضها يتعامل معها كروابط صور، وبعضها يتيح لك استيرادها كمكوّنات React. إليك كيفية التعامل مع الحالتين معًا:
 
@@ -163,9 +163,9 @@ import iconUrl from './icon.svg?url'; // URL string
 <img src={iconUrl} alt="Icon" />
 ```
 
-## إقرارات الأصول المتقدّمة
+## Advanced Asset Declarations (إقرارات الأصول المتقدّمة)
 
-### الخطوط والملفات الأخرى
+### Fonts and Other Files (الخطوط والملفات الأخرى)
 
 لا تنسَ الأصول الأخرى التي قد يستخدمها تطبيقك:
 
@@ -199,7 +199,7 @@ declare module '*.txt' {
 }
 ```
 
-### ملفات الوسائط
+### Media Files (ملفات الوسائط)
 
 بالنسبة إلى الصوت والفيديو:
 
@@ -225,7 +225,7 @@ declare module '*.wav' {
 }
 ```
 
-## الإقرارات الخاصة بكل بيئة
+## Environment-Specific Declarations (الإقرارات الخاصة بكل بيئة)
 
 أحيانًا تحتاج إلى إقرارات مختلفة لكل بيئة. يمكنك استخدام تحسين الوحدات (module augmentation) في TypeScript لهذا الغرض:
 
@@ -242,7 +242,7 @@ declare module '*.png' {
 import logoSrc, { width, height } from './logo.png';
 ```
 
-## مثال واقعي: إعداد الأصول الكامل
+## Real-World Example: Complete Asset Setup (مثال واقعي: إعداد الأصول الكامل)
 
 إليك ملف `src/types/assets.d.ts` شاملًا يغطّي معظم حالات الاستخدام الشائعة:
 
@@ -366,7 +366,7 @@ declare module '*.txt' {
 }
 ```
 
-## استخدام إقراراتك
+## Using Your Declarations (استخدام إقراراتك)
 
 بعد أن تُنشئ إقرارات وحداتك، يصبح استيراد الأصول أمرًا يسيرًا:
 
@@ -390,7 +390,7 @@ export function Hero() {
 }
 ```
 
-## اعتبارات خاصة بكل إطار عمل
+## Framework-Specific Considerations (اعتبارات خاصة بكل إطار عمل)
 
 ### Create React App
 
@@ -429,9 +429,9 @@ declare module '*.mdx' {
 }
 ```
 
-## الأخطاء الشائعة وكيف تتجنّبها
+## Common Pitfalls and How to Avoid Them (الأخطاء الشائعة وكيف تتجنّبها)
 
-### جذور الأنواع المفقودة
+### Missing Type Roots (جذور الأنواع المفقودة)
 
 إذا لم تكن إقراراتك قد التُقطت، فافحص `tsconfig.json`:
 
@@ -444,11 +444,11 @@ declare module '*.mdx' {
 }
 ```
 
-### إقرارات متعارضة
+### Conflicting Declarations (إقرارات متعارضة)
 
 إذا كانت لديك عدّة ملفات إقرارات تعرّف أنماط الوحدات نفسها، فسيشتكي TypeScript. تأكّد من أنّ كل نمط معرَّف مرّة واحدة فقط عبر كل ملفات `.d.ts` لديك.
 
-### أكثر عمومية من اللازم أو أكثر تحديدًا من اللازم
+### Too Generic vs. Too Specific (أكثر عمومية من اللازم أو أكثر تحديدًا من اللازم)
 
 ```typescript
 // ❌ Too generic - loses type information
@@ -474,7 +474,7 @@ declare module './specific-file.css' {
 }
 ```
 
-## اختبار إقرارات وحداتك
+## Testing Your Module Declarations (اختبار إقرارات وحداتك)
 
 يمكنك التحقّق من عمل إقراراتك عبر استيراد أصل ومطابقة الأنواع المستنتجة:
 
@@ -491,7 +491,7 @@ const imageSrc = image; // string
 // const alsoInvalid: number = image; // Should error
 ```
 
-## حين لا تكفي إقرارات الوحدات
+## When Module Declarations Aren’t Enough (حين لا تكفي إقرارات الوحدات)
 
 أحيانًا تحتاج إلى ما هو أكثر من إقرارات الوحدات الأساسية. في السيناريوهات المعقّدة، فكّر في:
 

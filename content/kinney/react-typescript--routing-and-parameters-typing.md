@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/routing-and-parameters
 
 تدعم مكتبات التوجيه الحديثة في React كلٌّ من [React Router v6.4+](https://reactrouter.com/) و[TanStack Router](https://tanstack.com/router) و[Next.js 13+ App Router](https://nextjs.org/docs/app) شكلًا ما من التوجيه الآمن الأنواع. سنتكشف كيف تقيّد معاملات المسار، وتتحقق من معاملات البحث (search parameters)، وتضمن ألا تتلقى محمّلات بياناتك (data loaders) أنواعًا غير متوقعة أبدًا — لأن أحدًا لا يريد في الثانية فجرًا تصحيح سبب إرجاع `parseInt("banana")` قيمة `NaN`.
 
-## مشكلة التوجيه القائم على السلاسل النصية
+## The Problem with String-Based Routing (مشكلة التوجيه القائم على السلاسل النصية)
 
 يتعامل التوجيه التقليدي مع كل شيء بوصفه سلاسل نصية. تأمّل هذه التهيئة النمطية من React Router:
 
@@ -33,7 +33,7 @@ function UserProfile() {
 - لا ضمانًا عند وقت التصريف بوجود معامل المسار
 - ومعاملات البحث فهي «غرب بريّ»™ بمعنى الحرف
 
-## تهيئة مسارات مُنوَّعة الأنواع بواسطة React Router
+## Setting Up Typed Routes with React Router (تهيئة مسارات مُنوَّعة الأنواع بواسطة React Router)
 
 لنبدأ بـ React Router لأنه الأوسع استخدامًا. سنستخدم [Zod](https://zod.dev/) للتحقّق وقت التشغيل والاستنتاج النوعي (type inference) — اتحاد مثالي بين أمان التصريف وأمان التشغيل.
 
@@ -106,7 +106,7 @@ function PostDetail() {
 }
 ```
 
-## التعامل مع معاملات البحث
+## Handling Search Parameters (التعامل مع معاملات البحث)
 
 معاملات البحث (سلاسل الاستعلام) أصعب تصرّفًا لأنها اختيارية وقد تحمل قيمًا عدّة. لنبنِ حلًّا مُنوَّع النوع:
 
@@ -191,7 +191,7 @@ function PostsList() {
 }
 ```
 
-## تعريفات مسارات مُنوَّعة الأنواع
+## Typed Route Definitions (تعريفات مسارات مُنوَّعة الأنواع)
 
 لمزيد من أمان الأنواع، لنبنِ نظامًا تضم فيه تعريفاتُ المسارات مخططات معاملاتها:
 
@@ -264,7 +264,7 @@ function SomeComponent() {
 }
 ```
 
-## محمّلات بيانات مُنوَّعة النوع
+## Typed Data Loaders (محمّلات بيانات مُنوَّعة النوع)
 
 إن كنت تستخدم ميزات تحميل البيانات في React Router، فيمكنك أن تُنوّع محمّلاتك أيضًا:
 
@@ -297,7 +297,7 @@ function UserProfile() {
 >
 > لمزيد من الاستنتاج النوعي مع المحمّلات، خُذ في الحسبان مكتبات مثل [Remix](https://remix.run/) أو [TanStack Router](https://tanstack.com/router)، فهي تقدّم دعمًا من الطبقة الأولى لـ TypeScript في تحميل البيانات.
 
-## الأمان النوعي الكامل بواسطة TanStack Router
+## Going Full Type-Safe with TanStack Router (الأمان النوعي الكامل بواسطة TanStack Router)
 
 إن أردت ذروة أمان الأنواع في التوجيه، فإن TanStack Router يقدّم أمانًا نوعيًا من الطرف إلى الطرف (end-to-end) جاهزًا مباشرة:
 
@@ -329,9 +329,9 @@ function UserProfile() {
 
 يولّد TanStack Router الأنواع تلقائيًا ويلتقط أخطاء التوجيه عند وقت التصريف. وهو أقوى ما يكون في التطبيقات المركّبة التي يكون أمان الأنواع فيها جوهريًا.
 
-## اعتبارات من الواقع العملي
+## Real-World Considerations (اعتبارات من الواقع العملي)
 
-### أثر الأداء
+### Performance Implications (أثر الأداء)
 
 يطرأ التحقق من المعاملات عند كل تغييرٍ للمسار، فأبقِ المخططات خفيفة الوزن:
 
@@ -347,7 +347,7 @@ const heavySchema = z.object({
 });
 ```
 
-### حدود الأخطاء (Error Boundaries)
+### Error Boundaries (حدود الأخطاء (Error Boundaries))
 
 غلّف مكوّنات توجيهك بحدود أخطاء لتتعامل مع إخفاقات التحقق برفق:
 
@@ -367,7 +367,7 @@ function RouteErrorBoundary({ children }: { children: React.ReactNode }) {
 }
 ```
 
-### التوافق مع الإصدارات السابقة
+### Backward Compatibility (التوافق مع الإصدارات السابقة)
 
 إن كنت تضيف أمان الأنواع إلى تطبيق قائم، فاستخدم التحسين التدريجي (progressive enhancement):
 
@@ -387,7 +387,7 @@ function useTypedParamsWithFallback<T>(schema: z.ZodSchema<T>) {
 }
 ```
 
-## اختبار المسارات المُنوَّعة
+## Testing Typed Routes (اختبار المسارات المُنوَّعة)
 
 المسارات الآمنة الأنواع أسهل اختبارًا لأنك تعرف تمامًا شكل البيانات الذي تتوقعه:
 
@@ -433,7 +433,7 @@ test('handles invalid user ID', () => {
 });
 ```
 
-## الخطوات التالية
+## Next Steps (الخطوات التالية)
 
 يحوّل التوجيه المُنوَّع عناوين URL من سلاسل نصية كثير الغلط إلى عقود بيانات موثوقة مُتحقَّقة. ابدأ بالصغير — أضف التحقق من المعاملات أولًا إلى مساراتك الأكثر جوهرية، ثم وسّع النظام كلما رأيت المنافع.
 

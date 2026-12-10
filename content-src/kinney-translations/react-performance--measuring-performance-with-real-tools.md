@@ -6,11 +6,11 @@ title: "قياس الأداء"
 
 كان تنقيح أداء React في السابق مزيجًا من سجلات console وشيفرة قياس الوقت وتخمينات مدروسة. لم يعد الأمر كذلك. فبين أداة Profiler في React DevTools وتبويب Performance في Chrome وأدوات مخططات اللهب (flamegraph) الحديثة، يمكنك تحديد الموضع الذي يستهلك فيه تطبيقك الوقت بدقة — والأهم من ذلك، الموضع الذي يهدره فيه.
 
-## أداة Profiler في React DevTools: محطتك الأولى
+## The React DevTools Profiler: Your First Stop (أداة Profiler في React DevTools: محطتك الأولى)
 
 صُمّمت [أداة Profiler في React Developer Tools](https://react.dev/learn/react-developer-tools) خصيصًا لتطبيقات React، وينبغي أن تكون أداتك المفضّلة لفهم سلوك المكوّنات. فهي تُظهر لك أيّ المكوّنات صُيّرت، ولماذا صُيّرت، وكم استغرقت.
 
-### البدء مع أداة Profiler
+### Getting Started with the Profiler (البدء مع أداة Profiler)
 
 أولًا، ثبّت [إضافة المتصفّح React Developer Tools](https://react.dev/learn/react-developer-tools). بعد التثبيت، سترى تبويب «Profiler» في أدوات تطوير المتصفّح عندما تعرض تطبيق React.
 
@@ -53,7 +53,7 @@ const ExpensiveList = ({ items, filter }: { items: Item[]; filter: string }) => 
 3. تفاعل مع تطبيقك (اكتب في عامل التصفية، ومرّر، وانقر الأزرار)
 4. انقر لإيقاف التسجيل
 
-### قراءة نتائج Profiler
+### Reading Profiler Results (قراءة نتائج Profiler)
 
 تعرض أداة Profiler مخطط لهب (flamegraph) لشجرة مكوّناتك. يمثّل كل شريط مكوّنًا، ويُظهر العرض مدّة تصييره. إليك ما ينبغي أن تبحث عنه:
 
@@ -67,7 +67,7 @@ const ExpensiveList = ({ items, filter }: { items: Item[]; filter: string }) => 
 
 تعرض أداة Profiler أيضًا طريقة العرض «Ranked»، التي تُدرج المكوّنات بحسب مدّة التصيير. هذه كنز للعثور على أسوأ المذنبين لديك.
 
-### فهم سبب تصيير المكوّنات
+### Understanding Why Components Rendered (فهم سبب تصيير المكوّنات)
 
 لكل مكوّن، تخبرك أداة Profiler بدقة لماذا صُيّر:
 
@@ -99,11 +99,11 @@ const UserProfile = () => {
 
 في أداة Profiler، سترى `ProfileButton` يُصيَّر والسبب «Props changed» — مع أن `user` لم يتغيّر فعليًا. فمن الجاني؟ دالة `handleEdit` التي يُعاد إنشاؤها عند كل عملية تصيير.
 
-## تبويب Performance في Chrome: الغوص العميق
+## Chrome Performance Tab: The Deep Dive (تبويب Performance في Chrome: الغوص العميق)
 
 عندما تُظهر لك أداة Profiler في React DevTools *ما* هو بطيء لكنك تحتاج إلى فهم *لماذا*، يمنحك تبويب Performance في Chrome الصورة الكاملة. فهو يُظهر تنفيذ JavaScript، والتصيير، والرسم، وكل ما يجري في المتصفّح.
 
-### تسجيل ملف تعريف للأداء
+### Recording a Performance Profile (تسجيل ملف تعريف للأداء)
 
 1. افتح Chrome DevTools (‏F12 أو Cmd+Option+I)
 2. انتقل إلى تبويب «Performance»
@@ -115,7 +115,7 @@ const UserProfile = () => {
 >
 > قد تكون ملفات تعريف الأداء ضخمة. أبقِ التسجيلات قصيرة (3-10 ثوانٍ) وركّز على تفاعلات محدّدة.
 
-### قراءة المخطط الزمني
+### Reading the Timeline (قراءة المخطط الزمني)
 
 يعرض تبويب Performance عدة مسارات:
 
@@ -130,7 +130,7 @@ const UserProfile = () => {
 - **إرباك التخطيط (layout thrashing)**: حسابات تخطيط متكرّرة
 - **جمع نفايات مفرط**: ضغط على الذاكرة
 
-### العثور على عمل React في المخطط الزمني
+### Finding React Work in the Timeline (العثور على عمل React في المخطط الزمني)
 
 يظهر عمل React في المخطط الزمني للخيط الرئيسي. ابحث عن:
 
@@ -161,7 +161,7 @@ const SlowComponent = ({ data }: { data: number[] }) => {
 
 في المخطط الزمني لأداة Performance، سترى كتلة طويلة من تنفيذ JavaScript عند النقر على زر الترتيب، مع ظهور `SlowComponent` بارزًا في مكدّس الاستدعاءات.
 
-## واجهة User Timing API: علامات أداء مخصّصة
+## User Timing API: Custom Performance Markers (واجهة User Timing API: علامات أداء مخصّصة)
 
 تحتاج أحيانًا إلى قياس عمليات محدّدة لا تتماشى مع دورات تصيير React. تتيح لك واجهة User Timing API إضافة علامات مخصّصة إلى المخطط الزمني.
 
@@ -213,11 +213,11 @@ const DataProcessor = ({ rawData }: { rawData: RawData[] }) => {
 
 تظهر هذه العلامات والقياسات المخصّصة في تبويب Performance في Chrome وفي React DevTools معًا، ما يمنحك توقيتًا دقيقًا لعملياتك الخاصة.
 
-## تنقيح الأداء في الواقع العملي
+## Real World Performance Debugging (تنقيح الأداء في الواقع العملي)
 
 لنمضِ خطوة بخطوة في تنقيح مشكلة أداء حقيقية. تخيّل أن لديك لوحة معلومات فيها عدة عناصر واجهة تشعر بأنها بطيئة.
 
-### الخطوة 1: حدّد منطقة المشكلة
+### Step 1: Identify the Problem Area (الخطوة 1: حدّد منطقة المشكلة)
 
 ابدأ بأداة Profiler في React DevTools:
 
@@ -239,7 +239,7 @@ const Dashboard = () => {
 
 سجّل ملف تعريف أثناء تحديد عناصر واجهة مختلفة. قد ترى `WidgetChart` يستغرق 500 مللي ثانية في التصيير في كل مرة — حتى عندما لا يؤثّر عنصر الواجهة المحدّد في بيانات المخطط.
 
-### الخطوة 2: افهم لماذا يُصيَّر
+### Step 2: Understand Why It’s Rendering (الخطوة 2: افهم لماذا يُصيَّر)
 
 انظر إلى معلومات «Why did this render?» في أداة Profiler. قد تكتشف ما يلي:
 
@@ -247,7 +247,7 @@ const Dashboard = () => {
 - يُصيَّر `Dashboard` لأن حالة `selectedWidget` تتغيّر
 - لا يستخدم `WidgetChart` فعليًا بيانات `selectedWidget`
 
-### الخطوة 3: استخدم أداة Performance في Chrome للتفاصيل
+### Step 3: Use Chrome Performance for Details (الخطوة 3: استخدم أداة Performance في Chrome للتفاصيل)
 
 انتقل إلى تبويب Performance في Chrome لترى ما يفعله `WidgetChart` فعليًا خلال تلك الـ 500 مللي ثانية:
 
@@ -257,7 +257,7 @@ const Dashboard = () => {
 
 قد تجد أنه يعيد حساب بيانات مخطط لم تتغيّر.
 
-### الخطوة 4: حسّن وتحقّق
+### Step 4: Optimize and Verify (الخطوة 4: حسّن وتحقّق)
 
 طبّق تحسينات مثل `React.memo` أو `useMemo` أو `useCallback`:
 
@@ -290,7 +290,7 @@ const Dashboard = () => {
 };
 ```
 
-### الخطوة 5: قِس مرة أخرى
+### Step 5: Measure Again (الخطوة 5: قِس مرة أخرى)
 
 سجّل ملف تعريف آخر لتتأكّد أن تحسيناتك نجحت. ينبغي أن ترى:
 
@@ -298,9 +298,9 @@ const Dashboard = () => {
 - انخفاض زمن التفاعل الإجمالي
 - يُظهر مخطط اللهب عملًا أقل
 
-## تقنيات تحليل متقدّمة
+## Advanced Profiling Techniques (تقنيات تحليل متقدّمة)
 
-### محاكاة أجهزة أبطأ
+### Simulating Slower Devices (محاكاة أجهزة أبطأ)
 
 يتيح لك Chrome خفض أداء المعالج لمحاكاة أجهزة أبطأ:
 
@@ -310,7 +310,7 @@ const Dashboard = () => {
 
 يكشف هذا عن مشكلات أداء قد لا تكون واضحة على جهاز التطوير لديك.
 
-### التحليل في بيئة الإنتاج
+### Profiling in Production (التحليل في بيئة الإنتاج)
 
 تعمل أداة Profiler في React DevTools مع عمليات البناء الإنتاجية، لكن عليك تمكينها صراحةً:
 
@@ -332,7 +332,7 @@ if (shouldProfile) {
 >
 > يضيف التحليل عبئًا إضافيًا. لا تُبقِه ممكّنًا في بيئة الإنتاج إلا إذا كنت تنقّح بنشاط.
 
-### تحليل الذاكرة
+### Memory Profiling (تحليل الذاكرة)
 
 الأداء ليس مسألة سرعة تصيير فقط — فتسريبات الذاكرة قد تجعل تطبيقك أبطأ تدريجيًا. استخدم تبويب Memory في Chrome من أجل:
 
@@ -357,7 +357,7 @@ const LeakyComponent = () => {
 };
 ```
 
-## اختبار الأداء في CI/CD
+## Performance Testing in CI/CD (اختبار الأداء في CI/CD)
 
 لا تنتظر أن يبلّغ المستخدمون عن تراجع في الأداء. ادمج اختبار الأداء في عملية البناء لديك:
 
@@ -386,7 +386,7 @@ const performanceTest = async () => {
 };
 ```
 
-## الخلاصات الرئيسية
+## Key Takeaways (الخلاصات الرئيسية)
 
 تحسين الأداء عملية تكرارية: قِس، حسّن، تحقّق، ثم كرّر. إليك صندوق أدواتك:
 

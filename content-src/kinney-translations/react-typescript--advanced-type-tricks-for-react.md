@@ -6,7 +6,7 @@ title: "حِيَل الأنواع المتقدّمة في React"
 
 وفي نهاية هذا، ستفهم كيف تستخدم `satisfies` لتأكيدات أنواع لا تستسلم فيها للاستنتاج، وتأكيدات const لتثبيت واجهات مكوّناتك ثبات الصخر، والأنواع الشرطية والمُسقطة التي تتكيّف مع أي بيانات تُلقيها عليها.
 
-## معامل `satisfies`: أمان أنواع بلا قيود
+## The `satisfies` Operator: Type Safety Without the Handcuffs (معامل `satisfies`: أمان أنواع بلا قيود)
 
 معامل `satisfies` (المُقدَّم في TypeScript 4.9) يتيح لك التحقّق من أن شيئًا يطابق نوعًا ما دون تغيير نوعه المستنتج فعليًا. فهو كأن لديك حرّاس أنواع لا يسرق معلومات نوعك.
 
@@ -73,7 +73,7 @@ function Button({ variant, size }: ButtonVariants) {
 >
 > استخدم `satisfies` حين تريد التحقّق من قيد نوعي دون فقدان النوع المستنتج المحدّد. وهو مفيد بصفة خاصة لكائنات الإعداد وجداول البحث.
 
-## تأكيدات const: واجهات مكوّنات لا تُخترق
+## Const Assertions: Making Component APIs Bulletproof (تأكيدات const: واجهات مكوّنات لا تُخترق)
 
 تحوّل تأكيدات const (لاحقة `as const`) القيم القابلة للتغيير إلى أنواع للقراءة فقط وأنواع حرفية. وبالنسبة لمكوّنات React، يجعل هذا واجهاتك أكثر قابلية للتنبؤ ويجعل الإكمال التلقائي أكثر نفعًا بكثير.
 
@@ -148,7 +148,7 @@ function StatusBadge({ status }: { status: StatusType }) {
 }
 ```
 
-## الأنواع الشرطية: مكوّنات تتكيّف مع بياناتك
+## Conditional Types: Components That Adapt to Your Data (الأنواع الشرطية: مكوّنات تتكيّف مع بياناتك)
 
 تتيح لك الأنواع الشرطية إنشاء مكوّنات تغيّر سلوكها بناءً على الأنواع التي تتلقّاها. فكّر فيها كأنها جمل if على مستوى الأنواع.
 
@@ -243,7 +243,7 @@ function Button<T extends 'button' | 'link'>(props: ButtonProps<T>) {
 >
 > يمكن أن تتعقّد الأنواع الشرطية بسرعة. ابدأ ببساطة، ولا تضف التعقيد إلا حين تبرّر فوائد أمان الأنواع كلفة التفكير الإضافي.
 
-## الأنواع المُسقطة: حوِّل الأنواع كالمحترفين
+## Mapped Types: Transforming Types Like a Pro (الأنواع المُسقطة: حوِّل الأنواع كالمحترفين)
 
 تتيح لك الأنواع المُسقطة إنشاء أنواع جديدة عبر تحويل خصائص أنواع موجودة. فهي مثل `Array.map()` لكن لتعريفات الأنواع.
 
@@ -377,11 +377,11 @@ emitter.emit('user:login', {
 });
 ```
 
-## أنواع الأدوات (utility types) التي تجعل كل شيء ينضبط
+## Utility Types That Make Everything Click (أنواع الأدوات (utility types) التي تجعل كل شيء ينضبط)
 
 يأتي TypeScript بأنواع أدوات مدمجة تعمل بشكل رائع مع أنماط React. ولنتعرّف على كيفية استخدامها بفاعلية:
 
-### `Pick` و `Omit` لتكوين المكوّنات
+### `Pick` and `Omit` for Component Composition (`Pick` و `Omit` لتكوين المكوّنات)
 
 ```typescript
 interface User {
@@ -415,7 +415,7 @@ function UserProfile(props: Omit<User, 'isAdmin'>) {
 }
 ```
 
-### `Partial` لدوال التحديث المرنة
+### `Partial` for Flexible Update Functions (`Partial` لدوال التحديث المرنة)
 
 ```typescript
 interface UserSettings {
@@ -451,7 +451,7 @@ function SettingsForm({
 }
 ```
 
-## جمع كل ذلك معًا: خُطّاف آمن النوع لجلب البيانات
+## Putting It All Together: A Type-Safe Data Fetching Hook (جمع كل ذلك معًا: خُطّاف آمن النوع لجلب البيانات)
 
 لنجمع كل هذه التقنيات في مثال عملي — خُطّاف لجلب البيانات يتكيّف مع استجابات API المختلفة:
 
@@ -551,9 +551,9 @@ function UserDetail({ userId }: { userId: string }) {
 }
 ```
 
-## الأخطاء الشائعة وكيف تتجنّبها
+## Common Pitfalls and How to Avoid Them (الأخطاء الشائعة وكيف تتجنّبها)
 
-### لا تُعقّد الأمور في البداية
+### Don’t Overcomplicate Early (لا تُعقّد الأمور في البداية)
 
 ابدأ بأنواع بسيطة وأضف التعقيد فقط حين تحتاجه:
 
@@ -576,7 +576,7 @@ interface ButtonProps {
 }
 ```
 
-### انتبه للتداخل المفرط
+### Watch Out for Excessive Nesting (انتبه للتداخل المفرط)
 
 تصبح الأنواع الشرطية المتداخلة بعمق صعبة في التنقيح:
 
@@ -597,7 +597,7 @@ type ActionPrefix = 'user' | 'admin';
 type ActionType<T extends string> = T extends `${ActionPrefix}:${infer Action}` ? Action : never;
 ```
 
-### اعتبارات الأداء
+### Performance Considerations (اعتبارات الأداء)
 
 يمكن للأنواع المعقّدة أن تُبطئ تصريف TypeScript. فإذا لاحظت بطئًا في فحص الأنواع:
 
@@ -605,7 +605,7 @@ type ActionType<T extends string> = T extends `${ActionPrefix}:${infer Action}` 
 - فكّر في استخدام `any` أو `unknown` لواجهات API الخارجية المتداخلة بعمق
 - قسّم الأنواع المعقّدة إلى أجزاء أصغر قابلة لإعادة الاستخدام
 
-## إلى أين ننتقل من هنا
+## Where to Go From Here (إلى أين ننتقل من هنا)
 
 تفتح حِيَل الأنواع المتقدّمة هذه قدرات كثيرة، لكنها أدوات لا أهداف. فركّز على استخدامها لحلّ مشكلات حقيقية:
 

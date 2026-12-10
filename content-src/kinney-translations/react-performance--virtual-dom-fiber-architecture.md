@@ -10,7 +10,7 @@ title: "الدوم الافتراضي ومعمارية Fiber"
 
 فهم Fiber ليس فضولًا أكاديميًا فحسب — بل يؤثّر مباشرة في كيفية كتابتك لشيفرة React عالية الأداء. فعندما تعرف كيف تجدول React العمل، وترتّب أولويات التحديثات، وتقرّر ما تصيّره ومتى، تستطيع بناء مكوّناتك وتحديثات حالتك لتعمل مع خوارزمية React لا ضدّها. يكشف هذا الغوص العميق الآليات الداخلية التي تُشغّل كل تطبيق React.
 
-## الدوم الافتراضي: أكثر من مجرّد شعور
+## The Virtual DOM: More Than a Feeling (الدوم الافتراضي: أكثر من مجرّد شعور)
 
 ليس DOM الافتراضي مجرّد تحسين للأداء — بل نموذج برمجي يتيح واجهات مستخدم تصريحية (declarative):
 
@@ -54,7 +54,7 @@ const ComponentVDOM = createElement(
 );
 ```
 
-### عملية المطابقة
+### The Reconciliation Process (عملية المطابقة)
 
 ```typescript
 // Simplified reconciliation algorithm
@@ -145,7 +145,7 @@ class SimpleReconciler {
 }
 ```
 
-## معمارية Fiber: نقطة التحوّل
+## Fiber Architecture: The Game Changer (معمارية Fiber: نقطة التحوّل)
 
 تُعيد Fiber تصوّر خوارزمية المطابقة في React كعملية تدريجية قابلة للمقاطعة:
 
@@ -221,7 +221,7 @@ enum Flags {
 }
 ```
 
-### حلقة عمل Fiber
+### The Fiber Work Loop (حلقة عمل Fiber)
 
 ```typescript
 // Simplified Fiber work loop
@@ -358,7 +358,7 @@ class FiberScheduler {
 }
 ```
 
-## الأولوية والجدولة
+## Priority and Scheduling (الأولوية والجدولة)
 
 تقدّم Fiber جدولة قائمة على الأولوية لتضمن ألا تعيق الأعمال منخفضة الأولوية التحديثات عالية الأولوية (مثل إدخال المستخدم):
 
@@ -523,7 +523,7 @@ class PriorityScheduler {
 }
 ```
 
-## ميزات الوضع المتزامن (Concurrent Mode)
+## Concurrent Mode Features (ميزات الوضع المتزامن (Concurrent Mode))
 
 يستفيد الوضع المتزامن من معمارية Fiber لتمكين ميزات قوية:
 
@@ -582,9 +582,9 @@ function AsyncComponent() {
 }
 ```
 
-## كيف تؤثّر Fiber في الأداء
+## How Fiber Impacts Performance (كيف تؤثّر Fiber في الأداء)
 
-### التجميع والتجميع التلقائي
+### Batching and Auto-batching (التجميع والتجميع التلقائي)
 
 ```typescript
 // React 18+ automatic batching
@@ -630,7 +630,7 @@ function AutoBatchingExample() {
 }
 ```
 
-### التحسين من أجل خوارزمية Fiber
+### Optimizing for Fiber’s Algorithm (التحسين من أجل خوارزمية Fiber)
 
 ```typescript
 // Component structured for Fiber optimization
@@ -691,7 +691,7 @@ const ExpensiveChild = memo(() => {
 });
 ```
 
-## تنقيح داخلية Fiber
+## Debugging Fiber Internals (تنقيح داخلية Fiber)
 
 ```typescript
 // Accessing Fiber internals (development only)
@@ -755,7 +755,7 @@ function measureFiberPhases() {
 }
 ```
 
-## تحسينات عملية باستخدام Fiber
+## Practical Fiber Optimizations (تحسينات عملية باستخدام Fiber)
 
 ```typescript
 // 1. Structure components for efficient reconciliation
@@ -845,20 +845,20 @@ function SuspenseBoundaries() {
 }
 ```
 
-## الختام
+## Wrapping Up (الختام)
 
 يمثّل DOM الافتراضي ومعمارية Fiber القلب النابض لقصة أداء React. فـ DOM الافتراضي يوفّر النموذج البرمجي التصريحي الذي نحبّه، بينما تحوّل Fiber ذلك النموذج إلى آلة تصيير كفؤة قابلة للمقاطعة وواعية بالأولويات. وفهم هذه الآليات الداخلية ليس أمرًا أكاديميًا فحسب — بل يوجّه مباشرة كيفية بناء مكوّناتك وإدارتك للحالة وتحسينك للأداء.
 
 الرؤى الجوهرية: تستطيع React مقاطعة العمل واستئنافه، وللتحديثات المختلفة أولويات مختلفة، وتُكافئ خوارزمية المطابقة المفاتيح الثابتة وأشجار المكوّنات المسطّحة. اكتب شيفرة React لديك واضعًا هذه المبادئ في الحسبان، وستعمل مع الاتجاه الطبيعي للإطار لا ضدّه.
 
-## المتطلّبات المسبقة
+## Prerequisites (المتطلّبات المسبقة)
 
 - فهم متين لأساسيات React
 - معرفة بحلقة أحداث المتصفّح (event loop) والخيط الرئيسي
 - خبرة بمفاهيم تحسين أداء React
 - فهم أساسي لخوارزميات علم الحاسوب
 
-## أمثلة عملية
+## Practical Examples (أمثلة عملية)
 
 معرفة المعمارية مطبّقة على سيناريوهات حقيقية:
 

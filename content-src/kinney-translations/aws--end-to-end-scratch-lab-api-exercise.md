@@ -6,13 +6,13 @@ title: "المشروع الختامي: واجهة برمجية متكاملة م
 
 هذا هو المشروع الختامي للجزء الثاني—النظير المقابل لـ[تمرين: نشر موقع ثابت من الطرف إلى الطرف](https://stevekinney.com/courses/aws/static-site-deployment-exercise) الذي ختم الجزء الأول. بنهاية هذا التمرين، يجب أن يستطيع تطبيق المفكّرة [Scratch Lab](https://github.com/stevekinney/scratch-lab) أن ينفّذ `fetch()` على واجهة برمجية حقيقية على نطاقك أنت، تصل إلى دالة Lambda حقيقية، تقرأ من جدول DynamoDB حقيقي وتكتب فيه، باستخدام بيانات اعتماد تُجلب من Parameter Store (أو Secrets Manager). كل طبقة تعرّفت عليها، مكدّسة فوق بعضها.
 
-## لماذا يهمّ هذا
+## Why It Matters (لماذا يهمّ هذا)
 
 كل خدمة بمفردها لعبة. أما حين تُوصَل ببعضها فإنها تصبح واجهة خلفية. السبب في أن الدورة تعلّم Lambda وAPI Gateway وDynamoDB وSecrets Manager كلًا على حدة هو أن الأجزاء المتحركة أسهل في التفكير فيها بمعزل عن غيرها—لكن شحن البرمجيات يعني جمعها معًا والتعايش مع الحواف الخشنة عند نقاط الالتحام. تلك هي المهارة التي يبنيها هذا المشروع الختامي.
 
 ![مخطط لسلسلة طلب الواجهة الخلفية كاملة: يستدعي المتصفح Route 53، ثم API Gateway، ثم Lambda التي تقرأ من DynamoDB وParameter Store وتكتب في CloudWatch.](/images/kinney/699d71bfcaf946d8.svg)
 
-## مهمتك
+## Your Task (مهمتك)
 
 ابنِ واجهة خلفية للملاحظات من أجل [Scratch Lab](https://github.com/stevekinney/scratch-lab) تقوم بما يلي:
 
@@ -29,7 +29,7 @@ title: "المشروع الختامي: واجهة برمجية متكاملة م
 
 يملك Scratch Lab بالفعل طبقة تخزين عبر واجهة برمجية مدمجة فيه. استنسخ المستودع، واضبط متغيّر البيئة `VITE_API_URL` على نقطة نهاية API Gateway الخاصة بك، وسينادي التطبيق واجهتك الخلفية تلقائيًا. ترسل الواجهة الأمامية ترويسة `x-notepad-user-id` مع كل طلب لتحديد هوية المستخدم.
 
-## المتطلبات المسبقة
+## Prerequisites (المتطلبات المسبقة)
 
 يجب أن تكون قد أكملت الجزء الأول (الموقع الثابت على CloudFront) وكل دروس الجزء الثاني حتى هذه النقطة. ينبغي أن يكون لديك بالفعل:
 
@@ -41,9 +41,9 @@ title: "المشروع الختامي: واجهة برمجية متكاملة م
 
 لا شيء في هذا التمرين يقدّم خدمة لم تستخدمها من قبل. الهدف هو التوصيل، لا الاكتشاف.
 
-## الخطوات التفصيلية
+## Step-by-Step (الخطوات التفصيلية)
 
-### 1. إنشاء جدول DynamoDB
+### 1. Create the DynamoDB Table (1. إنشاء جدول DynamoDB)
 
 أنشئ `scratch-lab-notes` بما يلي:
 
@@ -53,7 +53,7 @@ title: "المشروع الختامي: واجهة برمجية متكاملة م
 
 عُد إلى [الجداول ومفاتيح التقسيم ومفاتيح الترتيب](https://stevekinney.com/courses/aws/dynamodb-tables-and-keys) إن كانت صيغة أعلام `aws dynamodb create-table` غامضة عليك.
 
-### 2. تخزين مفتاح واجهة البحث البرمجية
+### 2. Store the Search API Key (2. تخزين مفتاح واجهة البحث البرمجية)
 
 اختر واحدة من الخدمتين اللتين تعلمتهما:
 
@@ -62,7 +62,7 @@ title: "المشروع الختامي: واجهة برمجية متكاملة م
 
 استخدم ما تشعر معه براحة أكبر. درس [Parameter Store مقابل Secrets Manager](https://stevekinney.com/courses/aws/parameter-store-vs-secrets-manager) هو شجرة القرار.
 
-### 3. تحديث دور تنفيذ Lambda
+### 3. Update the Lambda Execution Role (3. تحديث دور تنفيذ Lambda)
 
 يحتاج دور التنفيذ الخاص بك إلى:
 
@@ -72,7 +72,7 @@ title: "المشروع الختامي: واجهة برمجية متكاملة م
 
 اجعل نطاق كل ARN لمورد محددًا للجدول أو المُعامل أو السرّ المعني. لا تستخدم `*`.
 
-### 4. كتابة معالج Lambda
+### 4. Write the Lambda Handler (4. كتابة معالج Lambda)
 
 على المعالج أن:
 
@@ -84,7 +84,7 @@ title: "المشروع الختامي: واجهة برمجية متكاملة م
 
 ثمة تفصيل يستحق أن تُحسنه: يجب أن يعيد `GET /notes` مصفوفة `Note[]` مسطّحة، لا كائنًا يغلّفها مثل `{ notes: [...] }`. تنادي واجهة Scratch Lab الأمامية `response.json()` وتتوقع المصفوفة مباشرة.
 
-### 5. توصيل مسارات API Gateway
+### 5. Wire API Gateway Routes (5. توصيل مسارات API Gateway)
 
 أنشئ خمسة مسارات على HTTP API الموجود لديك، ويكون `scratch-lab-api` هدف التكامل مع Lambda في كل منها:
 
@@ -98,11 +98,11 @@ DELETE /notes/{noteId}
 
 فعّل CORS على الواجهة البرمجية مع نطاق CloudFront الخاص بك كأصل مسموح. تأكد من أن الطرق المسموحة تتضمن `PUT` وأن الترويسات المسموحة تتضمن `x-notepad-user-id`. ثم انشر إلى مرحلتك.
 
-### 6. إضافة نطاق مخصص (اختياري لكنه واقعي)
+### 6. Add a Custom Domain (Optional but Realistic) (6. إضافة نطاق مخصص (اختياري لكنه واقعي))
 
 وجّه `api.example.com` إلى مرحلة API Gateway باستخدام النمط الوارد في [المراحل والنشر والنطاقات المخصصة](https://stevekinney.com/courses/aws/api-gateway-stages-and-custom-domains). يتيح لك ذلك أن تنادي الواجهة الأمامية `fetch('https://api.example.com/notes')` بدلًا من عنوان `*.execute-api.amazonaws.com`.
 
-### 7. النداء من الواجهة الأمامية
+### 7. Call It From the Frontend (7. النداء من الواجهة الأمامية)
 
 استنسخ [Scratch Lab](https://github.com/stevekinney/scratch-lab) واضبط متغيّر البيئة `VITE_API_URL` على نقطة نهاية API Gateway الخاصة بك:
 
@@ -112,7 +112,7 @@ VITE_API_URL=https://api.example.com npm run dev
 
 يتحوّل التطبيق من localStorage إلى الواجهة الخلفية البرمجية تلقائيًا عند ضبط `VITE_API_URL`. أنشئ ملاحظة، وحرّرها، وتحقق من أن الرحلة الكاملة تعمل من الطرف إلى الطرف: المتصفح → Route 53 → API Gateway → Lambda → DynamoDB → الاستجابة → المتصفح.
 
-## نقاط التحقق
+## Checkpoints (نقاط التحقق)
 
 - طلب `POST /notes` بجسم JSON يحفظ عنصرًا جديدًا يمكنك رؤيته في وحدة تحكم DynamoDB.
 - يعيد `GET /notes` كل الملاحظات الخاصة بقيمة ترويسة `x-notepad-user-id` على هيئة مصفوفة JSON مسطّحة.
@@ -123,14 +123,14 @@ VITE_API_URL=https://api.example.com npm run dev
 - يستطيع المتصفح نداء الواجهة البرمجية من أصل CloudFront الخاص بك دون خطأ CORS في طلب الفحص المسبق.
 - كل ARN لمورد في IAM على دور التنفيذ يشير إلى جدول أو مُعامل أو سرّ محدد، لا إلى `*`.
 
-## تشخيص الأعطال
+## Failure Diagnosis (تشخيص الأعطال)
 
 - **`AccessDeniedException: User is not authorized to perform: dynamodb:...`** — دور التنفيذ تفتقده صلاحية DynamoDB أو أن ARN المورد لا يطابق ARN الجدول الفعلي. نفّذ `aws dynamodb describe-table --table-name scratch-lab-notes --query 'Table.TableArn'` وقارن.
 - **خطأ CORS في المتصفح، وLambda لا يسجّل أي وصول** — طلب الفحص المسبق `OPTIONS` يفشل عند API Gateway، لا عند دالة Lambda. أصلح CORS على مستوى الواجهة البرمجية (وجّه `OPTIONS` أو فعّل CORS على الواجهة)، لا داخل المعالج.
 - **البدء البارد يستغرق 3 ثوانٍ أو أكثر** — أنت تجلب السرّ وتتصل بـ DynamoDB داخل المعالج بدلًا من نطاق الوحدة. انقل الاثنين إلى `const` على مستوى الوحدة.
 - **`ValidationException` عند الكتابة إلى DynamoDB** — أنت تمرّر أنواع JavaScript الأصلية إلى عميل DynamoDB منخفض المستوى بدلًا من Document Client. انتقل إلى `@aws-sdk/lib-dynamodb`.
 
-## أهداف إضافية
+## Stretch Goals (أهداف إضافية)
 
 - **مصادقة حقيقية.** استبدل ترويسة `x-notepad-user-id` بمُوثِّق JWT على API Gateway، باستخدام مصدر رموز تُصدره مسبقًا. يغطي درس [المصادقة باستخدام API Gateway](https://stevekinney.com/courses/aws/api-gateway-authentication) شكل ذلك.
 - **القابلية للملاحظة.** أضف سجلات منظّمة من [مجموعات السجلات وتدفقاتها والتسجيل المنظّم](https://stevekinney.com/courses/aws/cloudwatch-log-groups-and-structured-logging) مع `awsRequestId` في كل سطر سجل، ثم إنذارًا من [الإنذارات والإشعارات باستخدام SNS](https://stevekinney.com/courses/aws/cloudwatch-alarms-and-sns) على معدل استجابات 5xx.

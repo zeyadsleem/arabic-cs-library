@@ -8,7 +8,7 @@ title: "واجهة انتقالات العرض (View Transitions API) في React
 
 لنحوّل تنقل تطبيق React لديك من وظيفي إلى ممتع، باستخدام واجهة انتقالات العرض لإنشاء انتقالات ليست سلسة فحسب — بل ذات معنى.
 
-## فهم واجهة انتقالات العرض
+## Understanding View Transitions API (فهم واجهة انتقالات العرض)
 
 تلتقط واجهة انتقالات العرض لقطات وتحرّك الانتقال بينها:
 
@@ -32,9 +32,9 @@ if (document.startViewTransition) {
 }
 ```
 
-## أنماط التكامل مع React
+## React Integration Patterns (أنماط التكامل مع React)
 
-### التكامل الأساسي مع React Router
+### Basic React Router Integration (التكامل الأساسي مع React Router)
 
 ```typescript
 import { useNavigate, useLocation } from 'react-router-dom';
@@ -73,7 +73,7 @@ const NavigationLink: React.FC<{ to: string; children: React.ReactNode }> = ({
 };
 ```
 
-### مدير انتقالات متقدم
+### Advanced Transition Manager (مدير انتقالات متقدم)
 
 ```typescript
 class ViewTransitionManager {
@@ -158,9 +158,9 @@ const useTransitionManager = () => {
 };
 ```
 
-## انتقالات العرض المسماة
+## Named View Transitions (انتقالات العرض المسماة)
 
-### تنفيذ انتقالات العناصر المشتركة
+### Implementing Shared Element Transitions (تنفيذ انتقالات العناصر المشتركة)
 
 ```typescript
 // Mark elements for shared transitions
@@ -221,7 +221,7 @@ const ProductDetail: React.FC<{ id: string }> = ({ id }) => {
 };
 ```
 
-### أسماء انتقالات عرض ديناميكية
+### Dynamic View Transition Names (أسماء انتقالات عرض ديناميكية)
 
 ```typescript
 const useDynamicTransitionName = (baseName: string, isActive: boolean) => {
@@ -261,9 +261,9 @@ const MorphingCard: React.FC<{ id: string; expanded: boolean }> = ({
 };
 ```
 
-## حركات CSS المخصصة
+## Custom CSS Animations (حركات CSS المخصصة)
 
-### تعريف حركات الانتقال
+### Defining Transition Animations (تعريف حركات الانتقال)
 
 ```css
 /* Default cross-fade animation */
@@ -324,7 +324,7 @@ const MorphingCard: React.FC<{ id: string; expanded: boolean }> = ({
 }
 ```
 
-### تحكم برمجي في الحركة
+### Programmatic Animation Control (تحكم برمجي في الحركة)
 
 ```typescript
 const useAnimatedTransition = () => {
@@ -412,9 +412,9 @@ const CustomTransition: React.FC = () => {
 };
 ```
 
-## تحسين الأداء
+## Performance Optimization (تحسين الأداء)
 
-### تقليل تعقيد الرسم
+### Reducing Paint Complexity (تقليل تعقيد الرسم)
 
 ```typescript
 const OptimizedTransition: React.FC = () => {
@@ -463,7 +463,7 @@ const OptimizedTransition: React.FC = () => {
 };
 ```
 
-### انتقالات شرطية حسب الجهاز
+### Conditional Transitions Based on Device (انتقالات شرطية حسب الجهاز)
 
 ```typescript
 const useAdaptiveTransitions = () => {
@@ -523,9 +523,9 @@ const useAdaptiveTransitions = () => {
 };
 ```
 
-## استراتيجيات التبديل الاحتياطي
+## Fallback Strategies (استراتيجيات التبديل الاحتياطي)
 
-### التحسين التدريجي
+### Progressive Enhancement (التحسين التدريجي)
 
 ```typescript
 class TransitionFallback {
@@ -628,9 +628,9 @@ class TransitionFallback {
 }
 ```
 
-## التكامل مع إدارة الحالة
+## Integration with State Management (التكامل مع إدارة الحالة)
 
-### التكامل مع Redux
+### Redux Integration (التكامل مع Redux)
 
 ```typescript
 const useReduxTransition = () => {
@@ -682,7 +682,7 @@ const TodoList: React.FC = () => {
 };
 ```
 
-## قائمة أفضل الممارسات
+## Best Practices Checklist (قائمة أفضل الممارسات)
 
 ✅ **صمّم انتقالات ذات معنى:**
 

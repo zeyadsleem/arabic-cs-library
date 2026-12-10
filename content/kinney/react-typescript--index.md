@@ -12,7 +12,7 @@ source: "https://stevekinney.com/courses/react-typescript"
 >
 > كذلك، في بعض المواضع، قد نقفز إلى [ساحة TypeScript التجريبية](https://www.typescriptlang.org/play).
 
-## الفوائد الأساسية
+## Key Benefits (الفوائد الأساسية)
 
 بنهاية هذه الدورة، ستكون قادرًا على:
 
@@ -23,7 +23,7 @@ source: "https://stevekinney.com/courses/react-typescript"
 - تهيئة بيئات تطوير مُحسّنة لتطوير React مع TypeScript
 - كتابة شيفرة قابلة للصيانة تتوسّع مع فريقك وحجم تطبيقك
 
-## ملحق
+## Appendix (ملحق)
 
 - [أساسيات نظام الأنواع](https://stevekinney.com/courses/react-typescript/typescript-type-system-fundamentals)
 - [البرمجة على مستوى الأنواع](https://stevekinney.com/courses/react-typescript/typescript-type-level-programming)
@@ -49,7 +49,7 @@ source: "https://stevekinney.com/courses/react-typescript"
 - [TypeScript من دون محاولة](https://stevekinney.com/courses/react-typescript/typescript-without-trying)
 - [النماذج الذهنية لـ React و TypeScript](https://stevekinney.com/courses/react-typescript/react-typescript-mental-models)
 
-### أدلة الترحيل
+### Migration Guides (أدلة الترحيل)
 
 - [ترحيل JavaScript إلى TypeScript](https://stevekinney.com/courses/react-typescript/migrating-javascript-to-typescript)
 - [الترحيل من PropTypes](https://stevekinney.com/courses/react-typescript/migrating-from-proptypes)

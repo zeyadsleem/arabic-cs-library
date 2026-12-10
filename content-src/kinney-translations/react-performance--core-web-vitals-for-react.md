@@ -6,7 +6,7 @@ title: "مؤشرات الويب الأساسية (Core Web Vitals) لـ React"
 
 وبخلاف مقاييس الأداء الاصطناعية التي تتذبذب بشدّة بين بيئات الاختبار، تعكس مؤشرات الويب الأساسية ما يختبره المستخدمون الفعليون على أجهزة فعلية وظروف شبكة فعلية. أتقن هذه المقاييس الثلاثة — LCP وFID (الذي حلّ محلّه INP الآن) وCLS — وستحصل على مستخدمين يبقون متفاعلين ومحرّكات بحث تحبّ موقعك.
 
-## فهم مؤشرات الويب الأساسية
+## Understanding Core Web Vitals (فهم مؤشرات الويب الأساسية)
 
 تقيس مؤشرات الويب الأساسية الثلاثة جوانب مختلفة من تجربة المستخدم:
 
@@ -63,11 +63,11 @@ function measureWebVitals() {
 >
 > ثبّت مكتبة [web-vitals](https://github.com/GoogleChrome/web-vitals) لقياس هذه المقاييس بدقة في الإنتاج. لا تعتمد على نتائج Lighthouse وحدها — فبيانات المستخدمين الحقيقيين أهم.
 
-## تحسين أكبر رسم محتوى (LCP)
+## Optimizing Largest Contentful Paint (LCP) (تحسين أكبر رسم محتوى (LCP))
 
 يقيس LCP متى ينتهي تصيير أكبر عنصر في إطار العرض. وفي تطبيقات React، يكون هذا غالبًا صورة رئيسية أو عنوانًا أو كتلة محتوى أساسية.
 
-### تحديد عنصر LCP لديك
+### Identifying Your LCP Element (تحديد عنصر LCP لديك)
 
 ```typescript
 // Hook to identify LCP element in development
@@ -103,9 +103,9 @@ function App() {
 }
 ```
 
-### استراتيجيات تحسين LCP
+### LCP Optimization Strategies (استراتيجيات تحسين LCP)
 
-#### تحسين موارد المسار الحرج
+#### Optimize Critical Path Resources (تحسين موارد المسار الحرج)
 
 ```typescript
 // Hero component optimized for LCP
@@ -169,7 +169,7 @@ function DocumentHead() {
 }
 ```
 
-#### التصيير من الخادم والبثّ
+#### Server-Side Rendering and Streaming (التصيير من الخادم والبثّ)
 
 ```typescript
 // Optimize initial HTML delivery
@@ -215,7 +215,7 @@ function CriticalCSS() {
 }
 ```
 
-#### تقنيات تحسين الصور
+#### Image Optimization Techniques (تقنيات تحسين الصور)
 
 ```typescript
 // Modern image optimization
@@ -265,11 +265,11 @@ function NextjsOptimizedHero() {
 }
 ```
 
-## تحسين التفاعل إلى الرسم التالي (INP)
+## Optimizing Interaction to Next Paint (INP) (تحسين التفاعل إلى الرسم التالي (INP))
 
 يقيس INP (الذي حلّ محلّ FID) زمن استجابة جميع تفاعلات المستخدم على مدار دورة حياة الصفحة. وفي تطبيقات React، يعني هذا غالبًا تحسين معالجات الأحداث وتحديثات الحالة.
 
-### مشكلات INP الشائعة في React
+### Common INP Problems in React (مشكلات INP الشائعة في React)
 
 ```typescript
 // ❌ Bad: Blocking the main thread with expensive work
@@ -315,7 +315,7 @@ function ResponsiveButton({ items }: { items: Item[] }) {
 }
 ```
 
-### تحسين INP المتقدّم
+### Advanced INP Optimization (تحسين INP المتقدّم)
 
 ```typescript
 // Time slicing for large lists
@@ -430,7 +430,7 @@ self.onmessage = function(e) {
 */
 ```
 
-### تحسين معالجات الأحداث
+### Optimizing Event Handlers (تحسين معالجات الأحداث)
 
 ```typescript
 // Debounce frequent events
@@ -482,11 +482,11 @@ function useThrottle<T extends (...args: any[]) => any>(callback: T, delay: numb
 }
 ```
 
-## تحسين الانزلاق التراكمي للتخطيط (CLS)
+## Optimizing Cumulative Layout Shift (CLS) (تحسين الانزلاق التراكمي للتخطيط (CLS))
 
 يقيس CLS مقدار تقافز المحتوى أثناء التحميل. وقد يتسبّب التصيير الديناميكي في React بسهولة في انزلاقات التخطيط إن لم يُعالَج بحذر.
 
-### مشكلات CLS الشائعة
+### Common CLS Problems (مشكلات CLS الشائعة)
 
 ```typescript
 // ❌ Bad: Images without dimensions cause layout shift
@@ -526,7 +526,7 @@ function GoodImageGallery({ images }: { images: Image[] }) {
 }
 ```
 
-### أنماط التحميل الهيكلي
+### Skeleton Loading Patterns (أنماط التحميل الهيكلي)
 
 ```typescript
 // Skeleton component that matches final content size
@@ -583,7 +583,7 @@ function UserCard({ user }: { user: User | null }) {
 }
 ```
 
-### تحسين تحميل الخطوط
+### Font Loading Optimization (تحسين تحميل الخطوط)
 
 ```typescript
 // Prevent font swap layout shifts
@@ -660,7 +660,7 @@ function TextWithFallback({
 }
 ```
 
-### المحتوى الديناميكي وانزلاقات التخطيط
+### Dynamic Content and Layout Shifts (المحتوى الديناميكي وانزلاقات التخطيط)
 
 ```typescript
 // Reserve space for dynamic content
@@ -711,7 +711,7 @@ function AnimatedContent({ show }: { show: boolean }) {
 }
 ```
 
-## مراقبة مؤشرات الويب الأساسية في الإنتاج
+## Monitoring Core Web Vitals in Production (مراقبة مؤشرات الويب الأساسية في الإنتاج)
 
 ```typescript
 // Comprehensive Web Vitals monitoring
@@ -793,7 +793,7 @@ class WebVitalsMonitor {
 const webVitalsMonitor = new WebVitalsMonitor();
 ```
 
-## الاختبار والتصحيح
+## Testing and Debugging (الاختبار والتصحيح)
 
 ```typescript
 // Development tools for Web Vitals debugging
@@ -854,9 +854,9 @@ function WebVitalsDevTools() {
 }
 ```
 
-## مزالق شائعة وحلولها
+## Common Pitfalls and Solutions (مزالق شائعة وحلولها)
 
-### المزلق: التحسين حسب بيانات المختبر فقط
+### Pitfall: Optimizing for Lab Data Only (المزلق: التحسين حسب بيانات المختبر فقط)
 
 ```typescript
 // ❌ Bad: Only testing with fast connections
@@ -890,7 +890,7 @@ async function testRealWorldConditions() {
 }
 ```
 
-## الخطوات التالية
+## Next Steps (الخطوات التالية)
 
 تحسين مؤشرات الويب الأساسية عملية مستمرة، وليس إصلاحًا لمرّة واحدة. أهم الاستنتاجات:
 

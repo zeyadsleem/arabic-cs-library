@@ -2,7 +2,7 @@
 title: "ضبط الفحص الساكن والتنسيق"
 ---
 
-## ضبط الفحص الساكن والتنسيق
+## Setting Up Linting and Formatting (ضبط الفحص الساكن والتنسيق)
 
 لا يكتمل أي إعداد لـ TypeScript دون فحص ساكن سليم. إليك إعدادًا متينًا لـ ESLint مع React 19 و TypeScript:
 

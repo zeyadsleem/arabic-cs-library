@@ -4,7 +4,7 @@ title: "دليل أنواع الأدوات (Utility Types)"
 
 يوفر TypeScript كنزًا من أنواع الأدوات المدمجة التي تجنبك كتابة تحويلات الأنواع (type transformations). اعتبرها المكتبة القياسية على مستوى الأنواع — أدوات جاهزة للتعاملات الشائعة. لنتعرف على كل نوع أداة ونتعلم كيفية إنشاء أنواعنا الخاصة.
 
-## أدوات التعامل مع الكائنات
+## Object Manipulation Utilities (أدوات التعامل مع الكائنات)
 
 ### Partial&lt;T&gt;
 
@@ -112,7 +112,7 @@ const userCache: Cache<User> = {
 };
 ```
 
-## أدوات اختيار الخصائص
+## Property Selection Utilities (أدوات اختيار الخصائص)
 
 ### Pick<T, K>
 
@@ -157,7 +157,7 @@ function sanitizeUser(user: User): Omit<User, 'password'> {
 }
 ```
 
-## أدوات التعامل مع الاتحادات
+## Union Manipulation Utilities (أدوات التعامل مع الاتحادات)
 
 ### Exclude<T, U>
 
@@ -224,7 +224,7 @@ function processValue<T>(value: T | null | undefined): NonNullable<T> {
 }
 ```
 
-## أدوات الدوال
+## Function Utilities (أدوات الدوال)
 
 ### Parameters&lt;T&gt;
 
@@ -330,7 +330,7 @@ function factory<T extends new (...args: any[]) => any>(Constructor: T): Instanc
 }
 ```
 
-## أدوات التعامل مع السلاسل
+## String Manipulation Utilities (أدوات التعامل مع السلاسل)
 
 ### Uppercase&lt;T&gt;
 
@@ -376,7 +376,7 @@ type LowerPropertyNames = Uncapitalize<PropertyNames>;
 // 'name' | 'age' | 'email'
 ```
 
-## أدوات Promise
+## Promise Utilities (أدوات Promise)
 
 ### Awaited&lt;T&gt;
 
@@ -401,9 +401,9 @@ type FetchedUser = Awaited<ReturnType<typeof fetchUser>>;
 // User
 ```
 
-## أنماط الأدوات الخاصة بـ React
+## React-Specific Utility Patterns (أنماط الأدوات الخاصة بـ React)
 
-### أدوات خصائص المكوّن
+### Component Props Utilities (أدوات خصائص المكوّن)
 
 ```typescript
 // Extract props from any component
@@ -422,7 +422,7 @@ type FlexibleButton = Optional<ButtonProps, 'disabled' | 'onClick'>;
 // { label: string; disabled?: boolean; onClick?: () => void; }
 ```
 
-### أنواع معالجات الأحداث
+### Event Handler Types (أنواع معالجات الأحداث)
 
 ```typescript
 // Extract event type from handler
@@ -437,7 +437,7 @@ type Handler<E> = (event: E) => void;
 type MouseHandler = Handler<React.MouseEvent>;
 ```
 
-## أنواع الأدوات المخصصة
+## Custom Utility Types (أنواع الأدوات المخصصة)
 
 ### DeepPartial
 
@@ -548,7 +548,7 @@ type ColorValue = ValueOf<Colors>;
 // '#ff0000' | '#00ff00' | '#0000ff'
 ```
 
-## توليفات متقدمة
+## Advanced Combinations (توليفات متقدمة)
 
 ### API Response Types
 
@@ -635,7 +635,7 @@ type ThemedButton = WithTheme<ButtonProps>;
 // { label: string; onClick: () => void; theme?: ThemeProps['theme']; }
 ```
 
-## حارسات الأنواع مع الأدوات
+## Type Guards with Utilities (حارسات الأنواع مع الأدوات)
 
 ```typescript
 // Create type guards for utility types
@@ -660,9 +660,9 @@ function processUser(user: Partial<User> | User) {
 }
 ```
 
-## اعتبارات الأداء
+## Performance Considerations (اعتبارات الأداء)
 
-### تجنّب التداخل العميق
+### Avoid Deep Nesting (تجنّب التداخل العميق)
 
 ```typescript
 // ❌ Can be slow
@@ -678,7 +678,7 @@ type LimitedDepth<T, D extends number = 3> = D extends 0
 type Prev = [never, 0, 1, 2, 3];
 ```
 
-### استخدم أسماء الأنواع (Aliases)
+### Use Type Aliases (استخدم أسماء الأنواع (Aliases))
 
 ```typescript
 // ✅ Good: Reusable and clear
@@ -690,9 +690,9 @@ function update(data: Partial<Omit<User, 'id'>>) {}
 function display(user: Pick<User, 'id' | 'name' | 'email'>) {}
 ```
 
-## أفضل الممارسات
+## Best Practices (أفضل الممارسات)
 
-### اجمع من أجل الوضوح
+### Combine for Clarity (اجمع من أجل الوضوح)
 
 ```typescript
 // Instead of complex inline types
@@ -706,7 +706,7 @@ type UserFormData2 = {
 };
 ```
 
-### أنشئ أدوات خاصة بالمجال
+### Create Domain-Specific Utilities (أنشئ أدوات خاصة بالمجال)
 
 ```typescript
 // Project-specific utilities
@@ -726,7 +726,7 @@ type Identifiable<T> = T & {
 };
 ```
 
-### وثّق الأدوات المعقدة
+### Document Complex Utilities (وثّق الأدوات المعقدة)
 
 ```typescript
 /**
@@ -738,7 +738,7 @@ type Identifiable<T> = T & {
 type PartialBy<T, K extends keyof T> = Omit<T, K> & Partial<Pick<T, K>>;
 ```
 
-## ملخص
+## Summary (ملخص)
 
 أنواع الأدوات هي أدوات أساسية في صندوق أدوات TypeScript الخاص بك:
 

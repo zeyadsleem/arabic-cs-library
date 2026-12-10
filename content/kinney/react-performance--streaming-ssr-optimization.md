@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/streaming-ssr-optimiz
 
 تحوّل قدرات التدفق في React 18 التصيير البطيء على الخادم من عبء إلى ميزة تنافسية. يرى المستخدمون محتوى أعلى الشاشة فورًا بينما تتدفق الأقسام الأسفل تدريجيًا. والنتيجة؟ تحسّن جذري في زمن الوصول إلى البايت الأول (TTFB)، ونتائج أفضل لمؤشرات الويب الأساسية، ومستخدمون يبقون متفاعلين بدلًا من الهروب إلى منافسين أسرع.
 
-## فهم التدفق في التصيير على الخادم
+## Understanding Streaming SSR (فهم التدفق في التصيير على الخادم)
 
 التصيير التقليدي على الخادم متزامن — يجب على الخادم إكمال الصفحة كاملة قبل إرسال أي HTML:
 
@@ -67,9 +67,9 @@ app.get('/', (req, res) => {
 // Result: Sub-100ms TTFB, immediate visual feedback
 ```
 
-## تنفيذ التدفق في التصيير على الخادم
+## Implementing Streaming SSR (تنفيذ التدفق في التصيير على الخادم)
 
-### إعداد التدفق الأساسي
+### Basic Streaming Setup (إعداد التدفق الأساسي)
 
 ```typescript
 // server/streaming-ssr.ts
@@ -183,7 +183,7 @@ app.get('*', (req, res) => {
 });
 ```
 
-### حدود `Suspense` من أجل التدفق
+### `Suspense` Boundaries for Streaming (حدود `Suspense` من أجل التدفق)
 
 ```typescript
 // components/StreamingApp.tsx
@@ -270,7 +270,7 @@ export function StreamingApp() {
 }
 ```
 
-### جلب البيانات من أجل التدفق
+### Data Fetching for Streaming (جلب البيانات من أجل التدفق)
 
 ```typescript
 // utils/streaming-data.ts
@@ -382,9 +382,9 @@ function StreamingErrorBoundary({
 }
 ```
 
-## أنماط تدفق متقدمة
+## Advanced Streaming Patterns (أنماط تدفق متقدمة)
 
-### التدفق القائم على الأولوية
+### Priority-Based Streaming (التدفق القائم على الأولوية)
 
 ```typescript
 // Priority-based streaming for optimal user experience
@@ -449,7 +449,7 @@ function StreamingBoundary({
 }
 ```
 
-### التدفق مع تحديثات الزمن الحقيقي
+### Streaming with Real-Time Updates (التدفق مع تحديثات الزمن الحقيقي)
 
 ```typescript
 // Combine streaming SSR with real-time updates
@@ -502,7 +502,7 @@ function LiveDataStream() {
 }
 ```
 
-## الترطيب التدريجي
+## Progressive Hydration (الترطيب التدريجي)
 
 ```typescript
 // Progressive hydration for streaming SSR
@@ -656,9 +656,9 @@ hydrator.hydrateOnVisible('recommendations', Recommendations, recommendationsPro
 hydrator.hydrateOnVisible('footer', Footer, footerProps);
 ```
 
-## تحسين الأداء
+## Performance Optimization (تحسين الأداء)
 
-### مراقبة أداء التدفق
+### Streaming Performance Monitoring (مراقبة أداء التدفق)
 
 ```typescript
 // Monitor streaming SSR performance
@@ -772,7 +772,7 @@ class ServerStreamingMonitor {
 }
 ```
 
-### تدفق صديق لذاكرة التخزين المؤقت
+### Cache-Friendly Streaming (تدفق صديق لذاكرة التخزين المؤقت)
 
 ```typescript
 // Implement caching for streaming components
@@ -888,9 +888,9 @@ setInterval(() => {
 }, 60000); // Every minute
 ```
 
-## الحالات الطرفية ومعالجة الأخطاء
+## Edge Cases and Error Handling (الحالات الطرفية ومعالجة الأخطاء)
 
-### استرداد أخطاء التدفق
+### Streaming Error Recovery (استرداد أخطاء التدفق)
 
 ```typescript
 // Robust error handling for streaming SSR
@@ -980,7 +980,7 @@ class StreamingErrorHandler {
 }
 ```
 
-## اختبار التدفق في التصيير على الخادم
+## Testing Streaming SSR (اختبار التدفق في التصيير على الخادم)
 
 ```typescript
 // Testing utilities for streaming SSR

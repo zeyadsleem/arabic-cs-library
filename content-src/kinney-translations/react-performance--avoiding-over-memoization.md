@@ -6,7 +6,7 @@ title: "تجنّب الإفراط في حفظ النتائج"
 
 للاطلاع على تفاصيل الواجهة البرمجية، راجع [useMemo وuseCallback في React 19](https://stevekinney.com/courses/react-performance/usememo-usecallback-in-react-19). وللاطلاع على حفظ نتائج المكوّنات، راجع [React.memo في React 19 وعصر المترجم](https://stevekinney.com/courses/react-performance/react-memo-react-19-and-compiler-era).
 
-## ضريبة حفظ النتائج
+## The Memoization Tax (ضريبة حفظ النتائج)
 
 في كل مرة تستخدم فيها `useMemo` أو `useCallback`، فأنت تطلب من React أن:
 
@@ -56,11 +56,11 @@ function UserProfile({ user }: { user: User }) {
 }
 ```
 
-## متى يفيد حفظ النتائج فعلًا
+## When Memoization Actually Helps (متى يفيد حفظ النتائج فعلًا)
 
 يتألّق حفظ النتائج عندما تكون لديك **حسابات مكلفة** أو عندما تحتاج إلى **استقرار المراجع** لمنع إعادات التصيير غير الضرورية في المكوّنات التابعة. وهذه هي الحالات التي يفيد فيها فعلًا:
 
-### الحسابات المكلفة
+### Expensive Calculations (الحسابات المكلفة)
 
 ```typescript
 // ✅ Good use of useMemo
@@ -78,7 +78,7 @@ function DataAnalysis({ dataset }: { dataset: number[] }) {
 }
 ```
 
-### منع إعادة تصيير المكوّنات الأبناء
+### Preventing Child Re-renders (منع إعادة تصيير المكوّنات الأبناء)
 
 ```typescript
 // ✅ memo prevents unnecessary re-renders
@@ -115,7 +115,7 @@ function Parent({ items, selectedId }: Props) {
 }
 ```
 
-### مراجع مستقرة لاعتمادات التأثيرات
+### Stable References for Effect Dependencies (مراجع مستقرة لاعتمادات التأثيرات)
 
 ```typescript
 // ✅ Prevents infinite re-renders
@@ -137,7 +137,7 @@ function DataFetcher({ userId, filters }: Props) {
 }
 ```
 
-## النموذج الذهني: قِس الأداء قبل أن تحسّن
+## The Mental Model: Profile Before You Optimize (النموذج الذهني: قِس الأداء قبل أن تحسّن)
 
 بدلًا من حفظ النتائج بشكل دفاعي، قِس الأداء باستراتيجية. فمحلّل الأداء (profiler) المدمج في React (أو أدوات مثل React DevTools Profiler) سيريك:
 
@@ -152,9 +152,9 @@ function DataFetcher({ userId, filters }: Props) {
 3. **قِس قبل وبعد**: تأكّد من أن حفظ النتائج يفيد فعلًا
 4. **ركّز على الأداء الذي يراه المستخدم**: المكوّن الذي يُصيَّر في 0.1ms لا يحتاج إلى تحسين
 
-## أنماط الإفراط الشائعة في حفظ النتائج التي يجب تجنّبها
+## Common Over-Memoization Patterns to Avoid (أنماط الإفراط الشائعة في حفظ النتائج التي يجب تجنّبها)
 
-### حفظ القيم الأولية والحسابات البسيطة
+### Memoizing Primitives and Simple Computations (حفظ القيم الأولية والحسابات البسيطة)
 
 ```typescript
 // ❌ Not worth it
@@ -168,7 +168,7 @@ const message = `Hello ${name}`;
 const isEmpty = items.length === 0;
 ```
 
-### حفظ دوال لا تسبّب إعادة تصيير
+### Memoizing Functions That Don’t Cause Re-renders (حفظ دوال لا تسبّب إعادة تصيير)
 
 ```typescript
 // ❌ Callback doesn't prevent any re-renders
@@ -184,7 +184,7 @@ return <form onSubmit={handleSubmit}>/* ... */</form>;
 
 إذا لم يكن النموذج ملفوفًا بـ `memo`، فتحسين دالة الاستدعاء بلا جدوى.
 
-### حفظ كل خاصية على حدة
+### Memoizing Every Single Prop (حفظ كل خاصية على حدة)
 
 ```typescript
 // ❌ Memoization overload
@@ -212,9 +212,9 @@ function TodoList({ todos, filter, sortBy }: Props) {
 
 لقد أنشأت سلسلة اعتمادات تعتمد فيها كل قيمة محفوظة على القيمة السابقة لها. وغالبًا ما يكون حساب هذه القيم مباشرة أو ربطها في `useMemo` واحد أنظف وأسرع.
 
-## استراتيجيات ذكية لحفظ النتائج
+## Smart Memoization Strategies (استراتيجيات ذكية لحفظ النتائج)
 
-### الحفظ الانتقائي
+### Selective Memoization (الحفظ الانتقائي)
 
 ركّز على الأجزاء المكلفة:
 
@@ -235,7 +235,7 @@ function ProductList({ products, searchTerm, priceRange }: Props) {
 }
 ```
 
-### احفظ النتائج في المستوى الصحيح
+### Memoize at the Right Level (احفظ النتائج في المستوى الصحيح)
 
 أحيانًا لا تكون المشكلة في أنك تحفظ أكثر من اللازم، بل في أنك تحفظ في المكان الخطأ:
 
@@ -265,7 +265,7 @@ function TodoItem({ todo }: { todo: Todo }) {
 
 والخلاصة الأساسية: سيتولّى مترجم React كثيرًا من التحسينات تلقائيًا، ما يقلّل الحاجة إلى الحفظ اليدوي بمرور الوقت.
 
-## قياس الأثر
+## Measuring the Impact (قياس الأثر)
 
 إليك طريقة بسيطة لقياس ما إذا كان حفظ النتائج يفيدك:
 
@@ -285,7 +285,7 @@ function ExpensiveComponent({ data }: Props) {
 
 إذا أظهر المؤقّت باستمرار قيمًا أقل من 1-2ms، فأنت على الأرجح لا تحتاج إلى حفظ النتائج. وإذا كان يُظهر 10ms أو أكثر على الأجهزة الأبطأ، فأبقِ عليه.
 
-## المنهج العملي
+## The Pragmatic Approach (المنهج العملي)
 
 بدلًا من إضافة `useMemo` و`useCallback` في كل مكان، جرّب هذا المنهج:
 

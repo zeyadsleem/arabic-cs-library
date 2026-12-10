@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/compound-components-an
 
 الفكرة المحورية في المكوّنات المركّبة أن المكوّن الأصل يدير الحالة المشتركة بينما تتولّى المكوّنات الفرعية منطق تصييرها الخاص. ويساعدنا TypeScript على التأكّد من نمذجة هذه العلاقات على نحو صحيح وأن تدفّق البيانات بين المكوّنات يسير بطرق يمكن التنبّؤ بها.
 
-## فهم المكوّنات المركّبة
+## Understanding Compound Components (فهم المكوّنات المركّبة)
 
 قبل الغوص في تفاصيل TypeScript، لنثبّت ما الذي يجعل المكوّن مركّبًا. في جوهره، هو مجموعة مكوّنات مصمّمة للعمل معًا، حيث:
 
@@ -50,7 +50,7 @@ function MenuItem({ id, children, selectedId, onSelect }) {
 
 هذا يعمل، لكن من دون أمان أنواع. فالمكوّن الأصل يمكنه تمرير أي شيء إلى الأبناء، وقد لا يتلقّى الأبناء الخصائص التي يتوقّعونها، ولا تتوفّر لدينا أي ضمانات بشأن شكل بياناتنا. لنصلح ذلك.
 
-## بناء مكوّن Menu آمن الأنواع
+## Building a Type-Safe Menu Component (بناء مكوّن Menu آمن الأنواع)
 
 لنبدأ بمكوّن Menu يوضّح المفاهيم الأساسية. نريد التأكّد من أن مكوّنات MenuItem تتلقّى الخصائص الصحيحة وأن Menu لا يمكن أن يحوي إلا أبناء صالحين.
 
@@ -161,7 +161,7 @@ function App() {
 >
 > استخدام React Context يُغني عن الحاجة إلى `React.cloneElement`، وهي قد تسبّب مشكلات مع TypeScript ولا تحافظ على توجيه المراجع (ref forwarding).
 
-## قائمة Menu متقدّمة مع خصائص الخانات
+## Advanced Menu with Slot Props (قائمة Menu متقدّمة مع خصائص الخانات)
 
 أحيانًا تريد تحكّمًا أكبر في العرض. لنوسّع Menu لدينا ليدعم خصائص التصيير (render props) (المعروفة أيضًا بـ«خصائص الخانات» (slot props) في بعض الأطر):
 
@@ -212,7 +212,7 @@ Menu.ItemSlot = MenuItemSlot;
 </Menu>
 ```
 
-## بناء مكوّنات Tab آمنة الأنواع
+## Building Type-Safe Tab Components (بناء مكوّنات Tab آمنة الأنواع)
 
 تبقى Tab حالة استخدام ممتازة أخرى للمكوّنات المركّبة. لنبنِ نظام Tab مرنًا:
 
@@ -366,7 +366,7 @@ function App() {
 >
 > لاحظ كيف يسجّل TabPanel نفسه تلقائيًا لدى الحاوية. هذا يمنع المشكلة الشائعة بإضافة التبويب إلى قائمة التبويبات.
 
-## مكوّنات List عامة مع قيود على العناصر
+## Generic List Components with Item Constraints (مكوّنات List عامة مع قيود على العناصر)
 
 في مثالنا الأخير، لنبنِ مكوّن List عامًا يمكنه العمل مع أي نوع من البيانات مع الحفاظ على أمان الأنواع:
 
@@ -510,9 +510,9 @@ function UserList({ users }: { users: User[] }) {
 >
 > كن حذرًا مع السياق العام (generic context). فقد يجد TypeScript صعوبة أحيانًا في الاستنتاج عبر حدود المكوّنات، لذا قد تحتاج إلى تعليقات نوع صريحة.
 
-## المَطبّات الشائعة وحلولها
+## Common Pitfalls and Solutions (المَطبّات الشائعة وحلولها)
 
-### المطبّة: تأكيد نوع السياق بشكل خاطئ
+### Pitfall: Context Type Assertion Gone Wrong (المطبّة: تأكيد نوع السياق بشكل خاطئ)
 
 ```typescript
 // ❌ Bad: Unsafe type assertion
@@ -528,7 +528,7 @@ function useSomeContext() {
 }
 ```
 
-### المطبّة: مكوّنات عامة ذات استنتاج ضعيف
+### Pitfall: Generic Components with Poor Inference (المطبّة: مكوّنات عامة ذات استنتاج ضعيف)
 
 ```typescript
 // ❌ Bad: TypeScript can't infer the type
@@ -542,7 +542,7 @@ function useSomeContext() {
 </List>
 ```
 
-### المطبّة: نسيان `readonly` في الخصائص
+### Pitfall: Forgetting readonly for Props (المطبّة: نسيان `readonly` في الخصائص)
 
 ```typescript
 // ❌ Bad: Arrays are mutable
@@ -556,7 +556,7 @@ interface ListProps<T> {
 }
 ```
 
-## اعتبارات الأداء
+## Performance Considerations (اعتبارات الأداء)
 
 قد تُنشئ المكوّنات المركّبة أحيانًا إعادة تصيير غير ضرورية. إليك بعض استراتيجيات التحسين:
 
@@ -587,7 +587,7 @@ const MenuItem = memo(({ id, disabled = false, children }: MenuItemProps) => {
 });
 ```
 
-## حالات الاستخدام الواقعية™
+## Real-World Use Cases™ (حالات الاستخدام الواقعية™)
 
 الأنماط التي استكشفناها تعمل بشكل ممتاز بشكل خاص مع:
 
@@ -597,7 +597,7 @@ const MenuItem = memo(({ id, disabled = false, children }: MenuItemProps) => {
 4. **مكوّنات التنقّل**: مسارات التنقّل (breadcrumbs) والأشرطة الجانبية والقوائم متعدّدة المستويات
 5. **أنظمة النوافذ المنبثقة**: حيث تعمل مكوّنات الزر والمحتوى والإجراءات معًا
 
-## الخطوات التالية
+## Next Steps (الخطوات التالية)
 
 أصبح لديك الآن الأدوات لبناء مكوّنات مركّبة متينة مع TypeScript. إليك بعض المجالات التي تستحق الاستكشاف أكثر:
 

@@ -4,7 +4,7 @@ title: "أنواع النتيجة ومعالجة الأخطاء في React"
 
 يصعب الاستثناءات تمثيلها بالأنواع، والاختبار أصدَر منها. تجعل أنواع النتيجة/إما-أو (Result/Either) الإخفاقات صريحةً وتُبسّط المكوّنات (components).
 
-## أساسيات neverthrow
+## neverthrow Basics (أساسيات neverthrow)
 
 ```typescript
 import { ok, err, Result } from 'neverthrow';
@@ -23,7 +23,7 @@ async function getUser(id: string): Promise<Result<User, UserError>> {
 }
 ```
 
-## أريحية الاستخدام في المكوّنات
+## Component Ergonomics (أريحية الاستخدام في المكوّنات)
 
 ```typescript
 function UserCard({ result }: { result: Result<User, UserError> }) {
@@ -34,7 +34,7 @@ function UserCard({ result }: { result: Result<User, UserError> }) {
 }
 ```
 
-## اتحادات أخطاء الإجراءات
+## Action Error Unions (اتحادات أخطاء الإجراءات)
 
 استعمِل أنواعًا اتحادية قابلة للتمييز (discriminated unions) لنمذجة نتائج إجراء الخادم (server action) فيتبسّط فروع واجهة المستخدم ويضمن الشمولية (exhaustiveness).
 
@@ -85,7 +85,7 @@ function CreateUserForm() {
 }
 ```
 
-## تحويل الاستثناءات إلى نتائج
+## Converting Exceptions to Results (تحويل الاستثناءات إلى نتائج)
 
 ```typescript
 import { Result, err, ok } from 'neverthrow';
@@ -99,7 +99,7 @@ export async function wrap<T>(fn: () => Promise<T>): Promise<Result<T, Error>> {
 }
 ```
 
-## التحويل والتسلسل بالـ map
+## Mapping and Chaining (التحويل والتسلسل بالـ map)
 
 ```typescript
 const res = await getUser('123')

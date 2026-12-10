@@ -12,11 +12,11 @@ source: "https://stevekinney.com/courses/aws/lambda-function-exercise"
 >
 > إن بدت مخرجات وحدة التحكّم أو سطر الأوامر مختلفة قليلًا عند تنفيذك، فأبقِ [مرجع الأمر `aws lambda create-function`](https://docs.aws.amazon.com/cli/latest/reference/lambda/create-function.html) و[مرجع الأمر `aws lambda update-function-code`](https://docs.aws.amazon.com/cli/latest/reference/lambda/update-function-code.html) مفتوحين.
 
-## لماذا يهمّ هذا
+## Why It Matters (لماذا يهمّ هذا)
 
 على Vercel، يعني نشر دالة بلا خادم دفع الشيفرة إلى Git وانتظار المنصّة لتتدبّر الباقي. أما على AWS، فأنت تملك كل خطوة: كتابة المعالج، وإنشاء دور التنفيذ، وتضمين الشيفرة، ونشرها، والتحقّق من أنها تعمل. يبدو هذا عملًا إضافيًا—وهو كذلك—لكنه يعني أنك تفهم بالضبط ما الذي يعمل، وبأي أذونات، وأين تنظر حين ينكسر شيء.
 
-## مهمّتك
+## Your Task (مهمّتك)
 
 ابنِ دالة Lambda باسم `my-frontend-app-api` وانشرها، بحيث:
 
@@ -27,7 +27,7 @@ source: "https://stevekinney.com/courses/aws/lambda-function-exercise"
 
 استخدم معرّف الحساب `123456789012`، والمنطقة `us-east-1`، وبيئة التشغيل `nodejs22.x`.
 
-## إعداد المشروع
+## Set Up the Project (إعداد المشروع)
 
 أنشئ بنية المشروع:
 
@@ -40,11 +40,11 @@ npm install -D typescript @types/aws-lambda @types/node
 
 أنشئ `tsconfig.json` في دليل `lambda/` بهدف وحدة `commonjs`، وهدف `ES2022`، والوضع الصارم مُفعّلًا، والمخرجات إلى `dist/`.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 أصبح لديك دليل `lambda/` يحتوي `package.json` و`tsconfig.json` و`node_modules/` ودليل `src/` فارغ.
 
-## كتابة المعالج
+## Write the Handler (كتابة المعالج)
 
 أنشئ `src/handler.ts` بمعالج يقوم بما يلي:
 
@@ -55,11 +55,11 @@ npm install -D typescript @types/aws-lambda @types/node
 
 أضف سكربت بناء إلى `package.json` يشغّل `tsc`، ثم ابنِ المشروع.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 تشغيل `npm run build` يُنتج `dist/handler.js` بلا أخطاء TypeScript.
 
-## إنشاء دور التنفيذ
+## Create the Execution Role (إنشاء دور التنفيذ)
 
 أنشئ ملف سياسة ثقة (`trust-policy.json`) يسمح لخدمة Lambda (`lambda.amazonaws.com`) بافتراض الدور.
 
@@ -74,11 +74,11 @@ npm install -D typescript @types/aws-lambda @types/node
 - ARN الخاص بالسياسة المُدارة هو `arn:aws:iam::aws:policy/service-role/AWSLambdaBasicExecutionRole`
 - لقد غطّيت العلاقة بين الأدوار وسياسات الثقة وسياسات الأذونات في [النموذج الذهني لـIAM](https://stevekinney.com/courses/aws/iam-mental-model) و[كتابة أول سياسة IAM لك](https://stevekinney.com/courses/aws/writing-your-first-iam-policy)
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 يعيد `aws iam get-role --role-name my-frontend-app-lambda-role` الدور بسياسة الثقة الصحيحة. ويعرض `aws iam list-attached-role-policies --role-name my-frontend-app-lambda-role` السياسة `AWSLambdaBasicExecutionRole`.
 
-## التضمين والنشر
+## Package and Deploy (التضمين والنشر)
 
 أنشئ ملف zip الخاص بالنشر من المخرجات المُصرّفة:
 
@@ -88,11 +88,11 @@ npm install -D typescript @types/aws-lambda @types/node
 
 ينبغي أن يكون مسار المعالج `handler.handler`—فكلمة `handler` الأولى هي اسم الملف (بدون `.js`)، والثانية هي اسم الدالة المُصدَّرة.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 يعيد `aws lambda get-function --function-name my-frontend-app-api --region us-east-1` تهيئة الدالة عارضًا `nodejs22.x` كبيئة تشغيل وARN دور التنفيذ لديك.
 
-## استدعاء الدالة
+## Invoke the Function (استدعاء الدالة)
 
 أنشئ ملف حدث اختبار (`test-event.json`) يحاكي طلب GET مع معامل الاستعلام `name=Lambda`:
 
@@ -112,19 +112,19 @@ npm install -D typescript @types/aws-lambda @types/node
 
 استدعِ الدالة باستخدام سطر الأوامر واقرأ ملف الاستجابة.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 يحتوي ملف الاستجابة على كائن JSON فيه `statusCode: 200` وجسم يتضمّن، عند تحليله، `greeting: "Hello, Lambda!"` و`timestamp` صالحًا.
 
-## الاستدعاء دون معامل اسم
+## Invoke Without a Name Parameter (الاستدعاء دون معامل اسم)
 
 أنشئ حدث اختبار ثانيًا بلا `queryStringParameters` (أو احذف الحقل كليًا) واستدعِ الدالة مرة أخرى.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 تتضمّن الاستجابة `greeting: "Hello, World!"`—أي أن قيمتك الافتراضية تعمل بشكل صحيح.
 
-## قراءة السجلات
+## Read the Logs (قراءة السجلات)
 
 بعد استدعاء الدالة، تحقّق من أن السجلات تتدفق إلى CloudWatch. وتأكّد من وجود مجموعة السجلات `/aws/lambda/my-frontend-app-api`:
 
@@ -135,11 +135,11 @@ aws logs describe-log-groups \
   --output json
 ```
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 مجموعة السجلات موجودة وتحتوي على تدفّق سجلات واحد على الأقل مع أحداث من استدعاءاتك.
 
-## ملخّص نقاط التحقّق
+## Checkpoints Summary (ملخّص نقاط التحقّق)
 
 - مشروع `lambda/` يُبنى بـ`npm run build` ويُنتج `dist/handler.js`
 - دور IAM باسم `my-frontend-app-lambda-role` موجود بسياسة الثقة الصحيحة
@@ -149,13 +149,13 @@ aws logs describe-log-groups \
 - الاستدعاء دون اسم يعيد `"Hello, World!"`
 - مجموعة سجلات CloudWatch `/aws/lambda/my-frontend-app-api` موجودة ولديها أحداث سجل
 
-## تشخيص الأعطال
+## Failure Diagnosis (تشخيص الأعطال)
 
 - **يفشل `create-function` لأن Lambda لا تستطيع افتراض الدور:** سياسة الثقة خاطئة. يجب أن يثق الدور بأصل الخدمة `lambda.amazonaws.com`.
 - **يفشل الاستدعاء بخطأ `Runtime.ImportModuleError` أو `Cannot find module`:** بنية ملف zip خاطئة، أو مسار المعالج لا يطابق الملف المنشور، أو أن `dist/handler.js` لم يُبنَ قبل التضمين.
 - **تعمل الدالة لكن لا تظهر سجلات في CloudWatch:** دور التنفيذ يفتقد `AWSLambdaBasicExecutionRole`، أو أنك فحصت السجلات قبل أن يُنشئ أول استدعاء ناجح التدفّق.
 
-## أهداف إضافية
+## Stretch Goals (أهداف إضافية)
 
 - **أضف متغيّر بيئة.** اضبط متغيّر بيئة `GREETING_PREFIX` (مثل `"Howdy"`) واستخدمه في معالجك بدلًا من تثبيت `"Hello"` في الشيفرة. تحقّق من التغيير باستدعاء الدالة وفحص الاستجابة.
 - **افحص مدة البدء البارد.** استدعِ الدالة مع `--log-type Tail` وفكّ ترميز مخرجات السجل بصيغة base64. وابحث عن حقل `Init Duration`. ثم استدعِها مرة أخرى وتأكّد من أن الاستدعاء الثاني لا يحتوي `Init Duration`—فهو بدء دافئ. هذا من الأمور التي تكون رؤيتها بنفسك أكثر إشباعًا بكثير من القراءة عنها.

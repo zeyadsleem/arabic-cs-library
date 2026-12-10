@@ -246,7 +246,7 @@ react: { singleton: true, eager: true },
 
 والمقايضة هي حجم package. فالمشاركة المتلهفة تسحب الاعتماد إلى الجزء الأولي، ما يضخّم حزمة المدخل. وهذا مقبول لبضع حزم مشتركة. أما مع العشرات، فيبدأ الأمر بالتراكم. و[توثيقات MF 2.0](https://module-federation.io/configure/shared) تحذّر من ذلك صراحةً — استخدم `eager` عندما تريد عمدًا توفرًا متزامنًا، لا كافتراضي لكل شيء.
 
-#### `requiredVersion` و`strictVersion`
+#### `requiredVersion` and `strictVersion` (`requiredVersion` و`strictVersion`)
 
 لا تظهر هذه في إعداد التمرين المُودَع، لكن التمرين يطلب منك تجربتها:
 

@@ -10,7 +10,7 @@ title: "مجموعات السجلات وتدفقاتها والتسجيل الم
 
 ![مخطط يوضح مجموعة سجلات Lambda تحتوي عدة تدفقات سجلات، ومدخلًا بصيغة JSON، واستعلام Logs Insights يقرأ الحقول المنظّمة.](/images/kinney/21d6189da68b72ce.svg)
 
-## مجموعات السجلات وتدفقاتها
+## Log Groups and Log Streams (مجموعات السجلات وتدفقاتها)
 
 تنظّم CloudWatch السجلات في مستويين: **مجموعات السجلات** (log groups) و**تدفقات السجلات** (log streams).
 
@@ -39,7 +39,7 @@ aws logs describe-log-streams \
   --output json
 ```
 
-## إعدادات الاحتفاظ
+## Retention Settings (إعدادات الاحتفاظ)
 
 افتراضيًا، تحتفظ CloudWatch Logs بسجلاتك **إلى الأبد**. وهذا ليس ما تريده غالبًا. تتراكم السجلات، وتنمو تكاليف التخزين، ولا أحد يقرأ مخرجات تصحيح عمرها ستة أشهر.
 
@@ -61,7 +61,7 @@ aws logs put-retention-policy \
 
 يعيش الاحتفاظ على مجموعة السجلات، لا على الدالة. فإذا حذفت الدالة وأعدت نشرها، تنشئ Lambda مجموعة سجلات جديدة باحتفاظ لا نهائي — ويضيع إعداد الاحتفاظ لديك. لذلك كوّد الاحتفاظ في البنية التحتية كشيفرة (IaC) لديك (فبنية `Function` في CDK تكشف `logRetention`)، أو أنشئ مجموعة السجلات مسبقًا مع ضبط الاحتفاظ قبل نشر الدالة.
 
-### باستخدام SDK
+### With the SDK (باستخدام SDK)
 
 ```typescript
 import {
@@ -101,7 +101,7 @@ do {
 console.log(result.results);
 ```
 
-## مشكلة `console.log`
+## The Problem with `console.log` (مشكلة `console.log`)
 
 هكذا يسجّل معظم المطورين في دوال Lambda:
 
@@ -115,7 +115,7 @@ console.log('Error:', error.message);
 
 المشكلة الجوهرية: يُنتج `console.log` سلاسل نصية. والسلاسل النصية يصعب تصفيتها وتجميعها والاستعلام عنها برمجيًا.
 
-## تسجيل JSON المهيكل
+## Structured JSON Logging (تسجيل JSON المهيكل)
 
 **التسجيل المهيكل** (structured logging) يعني كتابة إدخالات السجل كائنات JSON بدلًا من سلاسل نصية عادية. ويمكن لـ CloudWatch Logs Insights تحليل JSON تلقائيًا، ما يعني أن كل حقل في JSON يصبح عمودًا قابلًا للبحث والتصفية.
 
@@ -201,11 +201,11 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 >
 > لست بحاجة إلى مكتبة تسجيل. فدالة مساعدة بسيطة باسم `log` تستدعي `console.log(JSON.stringify(entry))` هي كل ما تحتاجه في Lambda. ومكتبات مثل `pino` أو `winston` تضيف ميزات لا تحتاجها عمومًا في سياق بلا خوادم — فالمبتغى هو مخرجات JSON مهيكلة، و`JSON.stringify` توصلك إلى ذلك.
 
-## الاستعلام باستخدام CloudWatch Logs Insights
+## Querying with CloudWatch Logs Insights (الاستعلام باستخدام CloudWatch Logs Insights)
 
 **CloudWatch Logs Insights** لغة استعلام للبحث في بيانات السجلات وتحليلها. فإن كنت قد استخدمت SQL، فستبدو الصياغة مألوفة. وإن كنت قد استخدمت أدوات مطوّري المتصفح لتصفية مخرجات وحدة التحكم، فهذه هي النسخة الصناعية القوية.
 
-### الاستعلامات الأساسية
+### Basic Queries (الاستعلامات الأساسية)
 
 اعثر على أحدث 25 إدخال سجل:
 
@@ -232,7 +232,7 @@ fields @timestamp, level, message, userId, duration
 | sort @timestamp desc
 ```
 
-### استعلامات التجميع
+### Aggregation Queries (استعلامات التجميع)
 
 احسب الأخطاء لكل ساعة:
 
@@ -259,7 +259,7 @@ filter level = "INFO" and message = "Request completed"
 | limit 10
 ```
 
-### تشغيل استعلامات Insights من CLI
+### Running Insights Queries from the CLI (تشغيل استعلامات Insights من CLI)
 
 يمكنك تشغيل استعلامات Insights من سطر الأوامر باستخدام `aws logs start-query` و`aws logs get-query-results`. يعمل الاستعلام بشكل غير متزامن — فتبدأه، وتحصل على معرّف استعلام، ثم تستعلم عن النتائج.
 
@@ -304,7 +304,7 @@ aws logs get-query-results \
 >
 > يتوقع المعاملان `--start-time` و`--end-time` طوابع زمنية بنظام epoch (الثواني منذ 1 يناير 1970). على macOS، يعطيك `date -v-1H +%s` «قبل ساعة» كطابع زمني بنظام epoch. وعلى Linux، استخدم `date -d '1 hour ago' +%s`.
 
-### مرجع صياغة استعلامات Insights
+### Insights Query Syntax Reference (مرجع صياغة استعلامات Insights)
 
 | الأمر | الغرض | مثال |
 | --- | --- | --- |
@@ -317,7 +317,7 @@ aws logs get-query-results \
 
 تشير البادئة `@` إلى حقول نظام تضيفها CloudWatch تلقائيًا: `@timestamp` و`@message` و`@logStream` و`@log`. أما حقول JSON المهيكلة لديك (مثل `level` و`requestId` و`duration`) فتُشار إليها دون البادئة `@`.
 
-## التسجيل المهيكل مقابل النص العادي: العائد
+## Structured Logging vs. Plain Text: The Payoff (التسجيل المهيكل مقابل النص العادي: العائد)
 
 إليك سيناريو التصحيح نفسه بالطريقتين.
 

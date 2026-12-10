@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/react-typescript/typescript-react-hooks
 
 أكثر الخُطّافات شيوعًا يحتاج إلى تحديد دقيق للأنواع من أجل الحالات المعقّدة.
 
-### الأنماط الأساسية لـ useState
+### Basic useState Patterns (الأنماط الأساسية لـ useState)
 
 ```typescript
 import { useState } from 'react';
@@ -41,7 +41,7 @@ function Component() {
 }
 ```
 
-### أنماط الحالة المعقّدة
+### Complex State Patterns (أنماط الحالة المعقّدة)
 
 ```typescript
 // Union types for state
@@ -88,7 +88,7 @@ function Counter() {
 }
 ```
 
-### أنماط تهيئة الحالة
+### State Initialization Patterns (أنماط تهيئة الحالة)
 
 ```typescript
 // Lazy initial state for expensive computations
@@ -130,7 +130,7 @@ function useStateWithStorage<T>(
 
 لمعالجة منطق الحالة المعقّد، يوفّر useReducer مع TypeScript أمانًا ممتازًا في الأنواع.
 
-### النمط الأساسي لـ useReducer
+### Basic useReducer Pattern (النمط الأساسي لـ useReducer)
 
 ```typescript
 import { useReducer } from 'react';
@@ -185,7 +185,7 @@ function Counter() {
 }
 ```
 
-### أنماط useReducer المتقدّمة
+### Advanced useReducer Patterns (أنماط useReducer المتقدّمة)
 
 ```typescript
 // Generic reducer for CRUD operations
@@ -257,7 +257,7 @@ function UserManager() {
 
 ولـ useRef استخدامات متعدّدة، لكلٍّ منها متطلّبات خاصّة في تحديد الأنواع.
 
-### مراجع عناصر DOM
+### DOM Element References (مراجع عناصر DOM)
 
 ```typescript
 import { useRef, useEffect } from 'react';
@@ -296,7 +296,7 @@ function MediaPlayer() {
 }
 ```
 
-### القيم القابلة للتغيير مع useRef
+### Mutable Values with useRef (القيم القابلة للتغيير مع useRef)
 
 ```typescript
 // Storing mutable values that don't trigger re-renders
@@ -350,7 +350,7 @@ function Timer() {
 
 تحتاج هذه الخُطّافات إلى تحديد دقيق لأنواع اعتمادياتها وقيمها المعادة.
 
-### أنماط useCallback
+### useCallback Patterns (أنماط useCallback)
 
 ```typescript
 import { useCallback, useState } from 'react';
@@ -416,7 +416,7 @@ function SearchBar() {
 }
 ```
 
-### أنماط useMemo
+### useMemo Patterns (أنماط useMemo)
 
 ```typescript
 import { useMemo } from 'react';
@@ -462,11 +462,11 @@ function DataProcessor({ items }: { items: DataItem[] }) {
 }
 ```
 
-## أنماط الخُطّافات المخصّصة
+## Custom Hook Patterns (أنماط الخُطّافات المخصّصة)
 
 إنشاء خُطّافات مخصّصة قابلة لإعادة الاستخدام وآمنة الأنواع.
 
-### خُطّاف مخصّص أساسي
+### Basic Custom Hook (خُطّاف مخصّص أساسي)
 
 ```typescript
 // Simple custom hook with proper return type
@@ -496,7 +496,7 @@ function useToggle(initialValue = false): [boolean, () => void, (value: boolean)
 }
 ```
 
-### خُطّافات مخصّصة عامة
+### Generic Custom Hooks (خُطّافات مخصّصة عامة)
 
 ```typescript
 // Generic fetch hook
@@ -552,7 +552,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### أنماط الخُطّافات المخصّصة المتقدّمة
+### Advanced Custom Hook Patterns (أنماط الخُطّافات المخصّصة المتقدّمة)
 
 ```typescript
 // Hook with configuration options
@@ -789,7 +789,7 @@ const [ThemeProvider, useTheme] = createContextWithHook<{
 }>('Theme');
 ```
 
-## أنماط تركيب الخُطّافات
+## Hook Composition Patterns (أنماط تركيب الخُطّافات)
 
 تركيب الخُطّافات للحصول على وظائف معقّدة.
 
@@ -840,9 +840,9 @@ function useConditionalFeature(enabled: boolean) {
 }
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best Practices (أفضل الممارسات) {#best-practices}
 
-### ما ينبغي فعله ✅
+### Do’s ✅ (ما ينبغي فعله ✅)
 
 ```typescript
 // ✅ Type state explicitly when needed
@@ -863,7 +863,7 @@ function useAsync<T>(asyncFn: () => Promise<T>) {}
 function useApi(): { data: Data | null; loading: boolean } {}
 ```
 
-### ما ينبغي تجنّبه ❌
+### Don’ts ❌ (ما ينبغي تجنّبه ❌)
 
 ```typescript
 // ❌ Don't use any for hook state
@@ -887,6 +887,6 @@ useEffect(() => {
 }, []);
 ```
 
-## الخلاصة
+## Summary (الخلاصة)
 
 تقدّم خُطّافات React مع TypeScript أساسًا قويًا لبناء منطق آمن الأنواع وقابل لإعادة الاستخدام. والمفتاح هو فهم متى تكون صريحًا في الأنواع ومتى تترك الاستدلال في TypeScript يقوم بالعمل. ركّز على إنشاء خُطّافات آمنة الأنواع ومريحة في الاستخدام معًا، وتذكّر أنّ تحديد الأنواع الجيّد يساعد في منع الأخطاء قبل وقوعها.

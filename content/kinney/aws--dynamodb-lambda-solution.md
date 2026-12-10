@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/aws/dynamodb-lambda-solution"
 
 هذا هو الحل الكامل لكل خطوة، بما في ذلك إنشاء جدول DynamoDB، وسياسة IAM، وكود المعالج، وأوامر النشر، والمخرجات المتوقعة في كل مرحلة.
 
-## لماذا ينجح هذا
+## Why This Works (لماذا ينجح هذا)
 
 - يتماشى مخطط الجدول مع نمط الوصول في المعالج: يجمّع `userId` عناصر مستخدم واحد معًا، ويحدّد `itemId` كل سجل بشكل فريد داخل ذلك القسم.
 - دور Lambda محدود بجدول واحد، فتحصل الواجهة البرمجية على وصول البيانات الذي تحتاجه بالضبط دون أن يتحوّل إلى `dynamodb:*` على `*`.
@@ -16,7 +16,7 @@ source: "https://stevekinney.com/courses/aws/dynamodb-lambda-solution"
 >
 > إذا أردت إبقاء نسخة AWS من سلوك الجدول والاستعلام مفتوحة أثناء عملك، فأبقِ [مرجع الأمر `aws dynamodb create-table`](https://docs.aws.amazon.com/cli/latest/reference/dynamodb/create-table.html) و[دليل DynamoDB Query](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.html) و[دليل DynamoDB Scan](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Scan.html) في متناول يدك.
 
-## إنشاء جدول DynamoDB
+## Create the DynamoDB Table (إنشاء جدول DynamoDB)
 
 ```bash
 aws dynamodb create-table \
@@ -77,7 +77,7 @@ aws dynamodb describe-table \
 
 المخرجات المتوقعة: `"ACTIVE"`
 
-## إضافة أذونات DynamoDB إلى دور Lambda
+## Add DynamoDB Permissions to the Lambda Role (إضافة أذونات DynamoDB إلى دور Lambda)
 
 ### `lambda-dynamodb-policy.json`
 
@@ -97,7 +97,7 @@ aws dynamodb describe-table \
 }
 ```
 
-### إنشاء السياسة وإرفاقها
+### Create and attach the policy (إنشاء السياسة وإرفاقها)
 
 ```bash
 aws iam create-policy \
@@ -115,7 +115,7 @@ aws iam attach-role-policy \
   --output json
 ```
 
-### التحقق
+### Verify (التحقق)
 
 ```bash
 aws iam list-attached-role-policies \
@@ -141,7 +141,7 @@ aws iam list-attached-role-policies \
 }
 ```
 
-## تثبيت SDK وتحديث المعالج
+## Install SDK and Update the Handler (تثبيت SDK وتحديث المعالج)
 
 ```bash
 cd lambda
@@ -269,7 +269,7 @@ function respond(statusCode: number, body: Record<string, unknown>) {
 
 *ملاحظة:* يُنشأ العميل خارج المعالج كي يبقى عبر الاستدعاءات الدافئة.
 
-### البناء
+### Build (البناء)
 
 ```bash
 cd lambda
@@ -278,9 +278,9 @@ npm run build
 
 المتوقع: يُنشأ `dist/handler.js` بلا أي أخطاء TypeScript.
 
-## تعيين متغيّر البيئة والنشر
+## Set Environment Variable and Deploy (تعيين متغيّر البيئة والنشر)
 
-### تعيين متغيّر البيئة
+### Set the environment variable (تعيين متغيّر البيئة)
 
 ```bash
 aws lambda update-function-configuration \
@@ -290,7 +290,7 @@ aws lambda update-function-configuration \
   --output json
 ```
 
-### الحزم والنشر
+### Package and deploy (الحزم والنشر)
 
 ```bash
 cd lambda/dist
@@ -304,7 +304,7 @@ aws lambda update-function-code \
   --output json
 ```
 
-### التحقق من متغيّر البيئة
+### Verify the environment variable (التحقق من متغيّر البيئة)
 
 ```bash
 aws lambda get-function-configuration \
@@ -324,7 +324,7 @@ aws lambda get-function-configuration \
 }
 ```
 
-## اختبار إنشاء عنصر
+## Test Creating an Item (اختبار إنشاء عنصر)
 
 احفظ الملف باسم `test-create.json`:
 
@@ -375,7 +375,7 @@ cat response.json
 
 ![يعرض تبويب Test في Lambda نتيجة التنفيذ بحالة Succeeded، مع إظهار جسم الاستجابة عنصر DynamoDB أُنشئ حديثًا.](/images/kinney/4fac9aa0efe62bc5.webp)
 
-### إنشاء عنصر ثانٍ
+### Create a second item (إنشاء عنصر ثانٍ)
 
 احفظ الملف باسم `test-create-2.json`:
 
@@ -406,7 +406,7 @@ aws lambda invoke \
 cat response.json
 ```
 
-## اختبار سرد العناصر
+## Test Listing Items (اختبار سرد العناصر)
 
 احفظ الملف باسم `test-list.json`:
 
@@ -461,7 +461,7 @@ cat response.json
 }
 ```
 
-## اختبار حذف عنصر
+## Test Deleting an Item (اختبار حذف عنصر)
 
 استخدم `itemId` من العنصر الأول الذي أنشأته. احفظ الملف باسم `test-delete.json`:
 
@@ -496,7 +496,7 @@ cat response.json
 
 المتوقع: `statusCode: 200` مع الجسم `{"deleted":true}`.
 
-### التحقق من اختفاء العنصر
+### Verify the item is gone (التحقق من اختفاء العنصر)
 
 أعد تشغيل اختبار السرد:
 
@@ -514,9 +514,9 @@ cat response.json
 
 المتوقع: تحتوي مصفوفة `items` الآن على عنصر واحد فقط — عنصر «Deploy to production».
 
-## اختبار حالات الخطأ
+## Test Error Cases (اختبار حالات الخطأ)
 
-### معامل userId المفقود
+### Missing userId (معامل userId المفقود)
 
 احفظ الملف باسم `test-no-user.json`:
 
@@ -546,7 +546,7 @@ cat response.json
 
 المتوقع: `statusCode: 400` مع الجسم `{"error":"Missing userId parameter"}`.
 
-### طريقة غير مدعومة
+### Unsupported method (طريقة غير مدعومة)
 
 احفظ الملف باسم `test-put.json`:
 
@@ -578,7 +578,7 @@ cat response.json
 
 المتوقع: `statusCode: 405` مع الجسم `{"error":"Method not allowed"}`.
 
-## هدف إضافي: نقطة نهاية التحديث
+## Stretch Goal: Update Endpoint (هدف إضافي: نقطة نهاية التحديث)
 
 للتعامل مع طلبات PATCH الخاصة بتحديث الحالة، أضف هذه الحالة إلى عبارة switch:
 
@@ -661,7 +661,7 @@ aws iam put-role-policy \
   --output json
 ```
 
-## التنظيف
+## Cleanup (التنظيف)
 
 إذا أردت حذف الجدول بعد الاختبار:
 

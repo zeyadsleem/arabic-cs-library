@@ -6,7 +6,7 @@ title: "`useRef` والمقابض الإجرائية"
 
 إذا سبق لك أن وجدت نفسك تقول «دعني فقط آخذ ذلك العنصر من DOM»، فالمراجع في صفّك. لكن مثل كل أداة قوية، لها حوافّ حادة — ولا سيما في TypeScript حيث تحتاج إلى مصارعة الأنواع الخاصة بعناصر DOM وكائنات المراجع القابلة للتغيير وواجهات المكوّنات.
 
-## ملعب `useRef`
+## The `useRef` Playground (ملعب `useRef`)
 
 لنبدأ بأشيع نمط مراجع: `useRef` للوصول إلى عناصر DOM. يحتاج TypeScript إلى أن يعرف ما الذي تخزّنه، وعناصر DOM لها أنواع محدّدة.
 
@@ -66,7 +66,7 @@ export function DOMReferences() {
 }
 ```
 
-## تخزين القيم باستخدام `useRef`
+## Storing Values with `useRef` (تخزين القيم باستخدام `useRef`)
 
 `useRef` ليس مخصّصًا لعناصر DOM فحسب — بل مثالي أيضًا لتخزين القيم القابلة للتغيير التي تبقى بين التصييرات (renders) دون أن تسبّب تصييرات جديدة. فكّر فيه كـ«صندوق» يمكنك وضع أي شيء بداخله.
 
@@ -126,7 +126,7 @@ export function TimerComponent() {
 >
 > عند تخزين قيم غير مرتبطة بـ DOM داخل المراجع، نمّطها صراحةً في كل مرة. فـ`useRef<number>()` دون قيمة أولية ينشئ `MutableRefObject<number | undefined>`، وهو ما تريده عادةً لمعرّفات المؤقّتات (timers) أو غيرها من القيم الاختيارية.
 
-## مراجع الاستدعاء: حين لا يكفي `useRef`
+## Callback Refs: When `useRef` Isn’t Enough (مراجع الاستدعاء: حين لا يكفي `useRef`)
 
 أحيانًا يبدو `useRef` مرهقًا — مثلًا حين تحتاج إلى تشغيل شيفرة فور توفّر عنصر DOM، أو حين تعمل مع عناصر ديناميكية. تتيح لك مراجع الاستدعاء تمرير دالة بدل كائن مرجع، ويستدعيها React مع العنصر.
 
@@ -212,7 +212,7 @@ export function DynamicListRefs() {
 }
 ```
 
-## تمرير المراجع: تفويض المسؤولية
+## Forwarding Refs: Passing the Buck (تمرير المراجع: تفويض المسؤولية)
 
 عندما تنشئ مكوّنات قابلة لإعادة الاستخدام، فغالبًا ما تريد للمكوّنات الأب أن تصل إلى عناصر DOM الداخلية. يتيح لك `forwardRef` «تمرير» مرجع عبر مكوّنك إلى العنصر في داخله.
 
@@ -288,7 +288,7 @@ export function ParentWithForwardedRef() {
 >
 > عند استخدام `forwardRef`، تستقبل دالة المكوّن `props` أولًا ثم `ref` ثانيًا. ويختلف هذا عن النمط المعتاد حيث يكون `ref` جزءًا من `props`.
 
-## المقابض الإجرائية: واجهات منتقاة
+## Imperative Handles: Curated APIs (المقابض الإجرائية: واجهات منتقاة)
 
 أحيانًا لا تريد كشف عنصر DOM بالكامل — بل تريد إنشاء واجهة إجرائية منتقاة. يتيح لك `useImperativeHandle` تخصيص ما يُكشف عندما يصل المكوّن الأب إلى مرجعك.
 
@@ -396,9 +396,9 @@ export function VideoController() {
 }
 ```
 
-## الأنماط الشائعة والمزالق
+## Common Patterns and Pitfalls (الأنماط الشائعة والمزالق)
 
-### رقصة التحقّق من القيم الفارغة
+### The Null Check Dance (رقصة التحقّق من القيم الفارغة)
 
 تبدأ مراجع DOM بقيمة `null`، لذا ستجري تحقّقات من `null` باستمرار. إليك بعض الأنماط التي تجعل ذلك أقل إزعاجًا:
 
@@ -446,7 +446,7 @@ export function NullCheckPatterns() {
 }
 ```
 
-### مزالق التوقيت في المراجع
+### Ref Timing Gotchas (مزالق التوقيت في المراجع)
 
 المراجع غير متاحة أثناء أول تصيير — تُضبط في مرحلة الالتزام (commit). إذا احتجت إلى تشغيل شيفرة عند توفّر المرجع، فاستخدم `useEffect`:
 
@@ -474,7 +474,7 @@ export function RefTimingExample() {
 }
 ```
 
-### الجمع بين عدة مراجع
+### Combining Multiple Refs (الجمع بين عدة مراجع)
 
 أحيانًا تحتاج إلى استخدام مرجع مُمرَّر ومرجع داخلي خاص بك في الوقت نفسه. إليك كيفية التعامل مع ذلك:
 
@@ -523,7 +523,7 @@ export const EnhancedButton = forwardRef<EnhancedButtonHandle, EnhancedButtonPro
 EnhancedButton.displayName = 'EnhancedButton';
 ```
 
-## متى تستخدم ماذا
+## When to Use What (متى تستخدم ماذا)
 
 إليك شجرة قرار سريعة لاختيار نهج المرجع المناسب:
 
@@ -534,9 +534,9 @@ EnhancedButton.displayName = 'EnhancedButton';
 - **هل تبني مكوّنًا قابلًا لإعادة الاستخدام ينبغي أن يكشف عنصره؟** → `forwardRef`
 - **هل تريد كشف واجهة منتقاة بدل العنصر الخام؟** → `forwardRef` + `useImperativeHandle`
 
-## حالات استخدام من العالم الحقيقي™
+## Real World Use Cases™ (حالات استخدام من العالم الحقيقي™)
 
-### إدارة التركيز (Focus Management)
+### Focus Management (إدارة التركيز (Focus Management))
 
 ```typescript
 import { useRef, useEffect } from 'react';
@@ -583,7 +583,7 @@ export function FocusTrap({ children, active }: FocusTrapProps) {
 }
 ```
 
-### تنسيق حقول النماذج
+### Form Field Coordination (تنسيق حقول النماذج)
 
 ```typescript
 import { forwardRef, useImperativeHandle, useRef } from 'react';
@@ -639,7 +639,7 @@ export const FormField = forwardRef<FormFieldHandle, FormFieldProps>(
 FormField.displayName = 'FormField';
 ```
 
-## الخلاصة
+## Wrapping Up (الخلاصة)
 
 تربط المراجع عالم React التصريحي بواجهات DOM الإجرائية التي تحتاجها أحيانًا. يجعلها TypeScript أكثر أمانًا عبر التقاط عدم تطابق الأنواع وقت التصريف (compilation)، لكنك ما زلت بحاجة إلى معالجة واقع التشغيل لمراجع `null` وإدارة دورة الحياة بشكل صحيح.
 

@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/fetching-data-usestate
 
 في هذا الدليل سنبني أنماطًا متينة لجلب البيانات باستخدام واجهة مهام JSONPlaceholder، بدءًا من الجلب الأساسي وصولًا إلى أنماط جاهزة للإنتاج مع معالجة أخطاء سليمة ومنع سباقات الطلبات.
 
-## النمط الأساسي للجلب
+## The Basic Fetch Pattern (النمط الأساسي للجلب)
 
 لنبدأ بجلب بسيط يجلب كل المهام:
 
@@ -62,7 +62,7 @@ function TodoList() {
 
 هذا يعمل، لكن هناك عدة تحسينات يمكننا إجراءها لشيفرة الإنتاج.
 
-## نمط async/await مع معالجة أخطاء سليمة
+## Async/Await Pattern with Proper Error Handling (نمط async/await مع معالجة أخطاء سليمة)
 
 صياغة async/await أنظف تجعل معالجة الأخطاء أكثر وضوحًا:
 
@@ -120,7 +120,7 @@ function ImprovedTodoList() {
 }
 ```
 
-## منع سباقات الطلبات عبر التنظيف
+## Preventing Race Conditions with Cleanup (منع سباقات الطلبات عبر التنظيف)
 
 حين تجلب البيانات اعتمادًا على الخصائص (props) أو الحالة، عليك التعامل مع الحالة التي يُحدَّث فيها المكوّن قبل اكتمال الطلب السابق:
 
@@ -186,7 +186,7 @@ function UserTodos({ userId }: { userId: number }) {
 }
 ```
 
-## استخدام AbortController للإلغاء الحقيقي
+## Using AbortController for True Cancellation (استخدام AbortController للإلغاء الحقيقي)
 
 للتحكم الأفضل، استخدم AbortController لإلغاء طلب الشبكة فعليًا:
 
@@ -249,7 +249,7 @@ function CancellableTodoList() {
 }
 ```
 
-## خُطّاف جلب عام لإعادة الاستخدام
+## Generic Fetch Hook for Reusability (خُطّاف جلب عام لإعادة الاستخدام)
 
 لنصنع خُطّافًا قابلًا لإعادة الاستخدام يتولى كل الشيفرة المتكرّرة (boilerplate):
 
@@ -319,7 +319,7 @@ function TodoListWithHook() {
 }
 ```
 
-## التعامل مع عدة حالات غير متزامنة
+## Handling Multiple Async States (التعامل مع عدة حالات غير متزامنة)
 
 حين تحتاج إلى تنسيق عدة عمليات جلب:
 
@@ -400,7 +400,7 @@ function TodoWithUserInfo({ todoId }: { todoId: number }) {
 }
 ```
 
-## الجلب المتوازي عبر Promise.all
+## Parallel Fetching with Promise.all (الجلب المتوازي عبر Promise.all)
 
 حين لا تعتمد عمليات الجلب بعضها على بعض، شغّلها بالتوازي:
 
@@ -474,7 +474,7 @@ function DashboardData() {
 }
 ```
 
-## الترقيم الصفحي والتمرير اللانهائي
+## Pagination and Infinite Scroll (الترقيم الصفحي والتمرير اللانهائي)
 
 التعامل مع البيانات المقسّمة إلى صفحات باستخدام TypeScript:
 
@@ -554,7 +554,7 @@ function PaginatedTodos() {
 }
 ```
 
-## البحث المؤجَّل (Debounced)
+## Debounced Search (البحث المؤجَّل (Debounced))
 
 في ميزة البحث، أجّل استدعاءات الواجهة البرمجية (debounce):
 
@@ -633,7 +633,7 @@ function TodoSearch() {
 }
 ```
 
-## منطق إعادة المحاولة للطلبات الفاشلة
+## Retry Logic for Failed Requests (منطق إعادة المحاولة للطلبات الفاشلة)
 
 أضف إعادة محاولة تلقائية للأعطال العابرة:
 
@@ -720,9 +720,9 @@ function TodosWithRetry() {
 }
 ```
 
-## أفضل الممارسات والأخطاء الشائعة
+## Best Practices and Common Pitfalls (أفضل الممارسات والأخطاء الشائعة)
 
-### تعامل دائمًا مع حالة التحميل
+### Always Handle the Loading State (تعامل دائمًا مع حالة التحميل)
 
 ```typescript
 // ❌ Bad: No loading state
@@ -758,7 +758,7 @@ function GoodExample() {
 }
 ```
 
-### لا تنسَ التنظيف
+### Don’t Forget Cleanup (لا تنسَ التنظيف)
 
 ```typescript
 // ❌ Bad: No cleanup, can cause memory leaks
@@ -794,7 +794,7 @@ function GoodCleanup({ id }: { id: number }) {
 }
 ```
 
-### صرّح بأنواع استجابات الواجهة البرمجية
+### Type Your API Responses (صرّح بأنواع استجابات الواجهة البرمجية)
 
 ```typescript
 // ❌ Bad: Using 'any' type
@@ -811,7 +811,7 @@ const data = await response.json();
 const validatedData = TodoSchema.parse(data); // Using Zod
 ```
 
-## الخلاصة
+## Summary (الخلاصة)
 
 جلب البيانات باستخدام `useState` و`useEffect` يتطلب عناية دقيقة بما يلي:
 
@@ -823,6 +823,6 @@ const validatedData = TodoSchema.parse(data); // Using Zod
 
 بهذه الأنماط تستطيع بناء جلب بيانات متين يتعامل مع جميع الحالات الحدّية التي سيواجهها المستخدمون في بيئة الإنتاج.
 
-## ما التالي؟
+## What’s Next? (ما التالي؟)
 
 في الدليل التالي، سنغوص أعمق في أنماط حالات التحميل ومعالجة الأخطاء، بما في ذلك الاتحادات المُميَّزة لتمثيل الحالات غير المتزامنة، وحدود الأخطاء، ورسائل الأخطاء المفهومة للمستخدم.

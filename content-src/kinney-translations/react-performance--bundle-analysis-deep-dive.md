@@ -6,7 +6,7 @@ title: "تحليل الحزم بعمق"
 
 الفرق بين تطبيق React سريع وآخر بطيء يعود غالبًا إلى ما داخل الحزمة. فكل كيلوبايت مهم، خصوصًا على شبكات الهاتف حيث قد يستغرق 200KB ثلاث ثوانٍ للتنزيل. أتقن تحليل الحزمة، وستلتقط تراجع الأداء قبل المستخدمين، وتحدّد فرص تحسين لا يكشفها حدسك أبدًا، وتتخذ قرارات مدروسة بشأن كل اعتماد تضيفه.
 
-## فهم بنية حزمتك
+## Understanding Your Bundle Structure (فهم بنية حزمتك)
 
 تُنتج تطبيقات React الحديثة عادةً ملفات حزمة متعددة عبر تقسيم الشيفرة:
 
@@ -42,7 +42,7 @@ const bundleBreakdown = {
 
 يُعدّ webpack-bundle-analyzer المعيار الذهبي لتصوّر محتوى الحزمة:
 
-### الإعداد والتهيئة
+### Setup and Configuration (الإعداد والتهيئة)
 
 ```javascript
 // webpack.config.js
@@ -86,7 +86,7 @@ module.exports = {
 }
 ```
 
-### قراءة مخرجات المحلّل
+### Reading the Analyzer Output (قراءة مخرجات المحلّل)
 
 يعرض محلّل الحزمة ثلاثة مقاييس رئيسية لكل وحدة:
 
@@ -139,7 +139,7 @@ const analysisFindings = {
 };
 ```
 
-### تقنيات تحليل متقدّمة
+### Advanced Analysis Techniques (تقنيات تحليل متقدّمة)
 
 ```javascript
 // Custom webpack plugin to analyze bundle composition
@@ -220,7 +220,7 @@ class BundleCompositionAnalyzer {
 }
 ```
 
-## تحليل خرائط المصدر
+## Source Map Analysis (تحليل خرائط المصدر)
 
 تكشف خرائط المصدر التركيب الحقيقي لحزمك المصغَّرة:
 
@@ -306,9 +306,9 @@ async function analyzeSourceMaps() {
 }
 ```
 
-## تدقيق الاعتمادات
+## Dependency Auditing (تدقيق الاعتمادات)
 
-### تحليل الاعتمادات الآلي
+### Automated Dependency Analysis (تحليل الاعتمادات الآلي)
 
 ```javascript
 // package.json analyzer
@@ -499,9 +499,9 @@ async function generateDependencyReport() {
 }
 ```
 
-## استراتيجيات تحسين الحزمة
+## Bundle Optimization Strategies (استراتيجيات تحسين الحزمة)
 
-### تعزيز اهتزاز الشجرة
+### Tree Shaking Enhancement (تعزيز اهتزاز الشجرة)
 
 يزيل اهتزاز الشجرة الشيفرة غير المستخدمة من حزمتك. وعند تحليل الحزم، ابحث عن:
 
@@ -511,7 +511,7 @@ async function generateDependencyReport() {
 
 لتفاصيل تهيئة اهتزاز الشجرة وتحسينه، انظر [تحسين اهتزاز الشجرة](https://stevekinney.com/courses/react-performance/tree-shaking-optimization).
 
-### تحسين تقسيم الشيفرة
+### Code Splitting Optimization (تحسين تقسيم الشيفرة)
 
 ```typescript
 // React component with optimized code splitting
@@ -577,7 +577,7 @@ function NavigationLink({ to, children }: { to: string; children: React.ReactNod
 }
 ```
 
-## دمج اختبارات الأداء
+## Performance Testing Integration (دمج اختبارات الأداء)
 
 ```javascript
 // Bundle size regression testing
@@ -710,7 +710,7 @@ async function runBundleTests() {
 }
 ```
 
-## المراقبة المستمرة
+## Continuous Monitoring (المراقبة المستمرة)
 
 ```typescript
 // Bundle monitoring dashboard data

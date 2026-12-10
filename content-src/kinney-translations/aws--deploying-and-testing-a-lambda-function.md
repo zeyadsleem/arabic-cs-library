@@ -6,7 +6,7 @@ title: "نشر دالة Lambda واختبارها"
 
 إذا أردت سطح الأوامر الدقيق في AWS أثناء عملك، فأبقِ [مرجع أمر `aws lambda create-function`](https://docs.aws.amazon.com/cli/latest/reference/lambda/create-function.html)، و[مرجع أمر `aws lambda update-function-code`](https://docs.aws.amazon.com/cli/latest/reference/lambda/update-function-code.html)، و[مرجع أمر `aws lambda invoke`](https://docs.aws.amazon.com/cli/latest/reference/lambda/invoke.html) مفتوحة.
 
-## بناء حزمة النشر
+## Building the Deployment Package (بناء حزمة النشر)
 
 تتوقع Lambda ملف zip يحتوي JavaScript المُجمّع وأي اعتمادات. ابدأ بجمع TypeScript وإنشاء ملف zip:
 
@@ -29,7 +29,7 @@ cd ..
 >
 > إذا كانت دالتك تستخدم اعتمادات `node_modules` (خارج ما يوفّره وقت تشغيل Lambda)، فتحتاج إلى تضمينها في zip. انسخ `node_modules` إلى دليل `dist/` قبل التغليف. وفي هذا الدرس، لا يملك المعالج أي اعتمادات وقت تشغيل — فـ `@types/aws-lambda` اعتماد تطوير يُستخدم فقط أثناء التجميع.
 
-### مشكلة حجم الحزمة
+### The Bundle Size Problem (مشكلة حجم الحزمة)
 
 يعمل نهج `tsc` + zip مع المعالجات البسيطة التي بلا اعتمادات وقت تشغيل. لكن بمجرد أن تستورد AWS SDK — `@aws-sdk/client-dynamodb` أو `@aws-sdk/lib-dynamodb` أو `@aws-sdk/client-ssm` — ينتفخ ملف zip إلى **37 MB** لأن `tsc` ينسخ كل ملف ولا يمكنه إزالة الشيفرة غير المستخدمة (tree-shaking).
 
@@ -52,7 +52,7 @@ npx esbuild src/handler.ts \
 >
 > استخدم `tsc --noEmit` للتحقق من الأنواع وesbuild للبناء الفعلي. فهما يتكاملان: يلتقط TypeScript أخطاء الأنواع، وينتج esbuild أثر النشر. ويحتوي [مستودع Scratch Lab](https://github.com/stevekinney/scratch-lab) على هذا معدًّا كـ `npm run build:check` (tsc) و`npm run build` (esbuild) في دليل `lambda/`.
 
-## إنشاء الدالة
+## Creating the Function (إنشاء الدالة)
 
 استخدم `aws lambda create-function` لنشر دالتك لأول مرة:
 
@@ -105,7 +105,7 @@ aws lambda create-function \
 
 ![تبويب Lambda Configuration وهو يعرض General configuration بذاكرة 128 MB ومهلة 10 ثوانٍ وتخزين مؤقت 512 MB.](/images/kinney/0ad6f3884a352490.webp)
 
-## استدعاء الدالة
+## Invoking the Function (استدعاء الدالة)
 
 الآن اختبرها. أمر `aws lambda invoke` يستدعي دالتك مباشرة، دون المرور بـ API Gateway:
 
@@ -160,7 +160,7 @@ cat response.json
 >
 > العلم `--cli-binary-format raw-in-base64-out` مطلوب عند تمرير `--payload` مع AWS CLI v2. فمن دونه، تحاول CLI ترميز حمولتك بـ base64، وهو ما لا تريده لأحداث اختبار JSON.
 
-## استخدام ملفات أحداث الاختبار
+## Using Test Event Files (استخدام ملفات أحداث الاختبار)
 
 تكتب حمولات JSON على سطر الأوامر تصبح مرهقة سريعًا. احفظ حدث اختبارك في ملف بدلًا من ذلك:
 
@@ -195,7 +195,7 @@ aws lambda invoke \
 
 استخدام `file://` (لا `fileb://` — فالحمولات نصية لا ثنائية) يحمّل الحدث من ملف. واحتفظ بمجموعة أحداث اختبار في مشروعك لسيناريوهات مختلفة: معاملات ناقصة، وطلبات POST، وأجسام JSON مشوّهة.
 
-## تحديث شيفرة الدالة
+## Updating the Function Code (تحديث شيفرة الدالة)
 
 لن تنشئ دالة جديدة كلما غيّرت شيفرتك. بعد `create-function` الأولي، استخدم `update-function-code` لنشر التغييرات:
 
@@ -213,7 +213,7 @@ aws lambda update-function-code \
 
 يستبدل هذا شيفرة الدالة مع الحفاظ على كل الإعدادات (وقت التشغيل والذاكرة والمهلة ومتغيّرات البيئة ودور التنفيذ). والتحديث ذرّي — تقدّم Lambda الشيفرة القديمة حتى تجهز الجديدة، ثم تنتقل إليها.
 
-## قراءة السجلات
+## Reading the Logs (قراءة السجلات)
 
 في لوحة التحكم، يعرض تبويب **Monitor** مقاييس الاستدعاء والمدة ومعدّلات الأخطاء بنظرة واحدة. ويربط أيضًا مباشرة بمجموعة سجلات CloudWatch لدالتك.
 
@@ -254,7 +254,7 @@ aws logs get-log-events \
 >
 > يمكنك أيضًا تضمين `--log-type Tail` في أمر `aws lambda invoke`. ويُرجع هذا آخر 4 KB من مخرجات السجل كسلسلة مرمّزة بـ base64 في الاستجابة، ويمكنك فكّ ترميزها باستخدام `base64 --decode`. وهو أسرع من الاستعلام عن CloudWatch في التصحيح البسيط.
 
-## سكربت النشر الكامل
+## The Full Deployment Script (سكربت النشر الكامل)
 
 إليك سير عمل البناء والنشر الكامل في سكربت واحد. وستشغّل نسخة منه كلما حدّثت دالتك:
 
@@ -289,7 +289,7 @@ cat response.json
 
 هذه هي النسخة اليدوية. لاحقًا في الدورة، ستؤتمت هذا في سير عمل GitHub Actions، كما أتمتت نشر الواجهات الأمامية الثابتة في قسم النشر.
 
-## باستخدام SDK
+## With the SDK (باستخدام SDK)
 
 غالبًا ما تريد سكربتات النشر البقاء في JavaScript بدلًا من استدعاء `aws lambda` عبر الصدفة. وهذا مكافئ SDK:
 
@@ -334,7 +334,7 @@ console.log(JSON.parse(body));
 
 ثمة مزلقان خاصان بالإصدار v3: يجب أن تكون `Payload` في الطلب `Uint8Array` (لا سلسلة نصية)، و`Payload` في الاستجابة أيضًا `Uint8Array` — و`TextDecoder` هي طريقة قراءتها. أما SDK v2 فكان يخزّنها مؤقتًا نيابة عنك.
 
-## أخطاء شائعة
+## Common Mistakes (أخطاء شائعة)
 
 **مسار معالج خاطئ.** إذا حصلت على «Runtime.HandlerNotFound» عند الاستدعاء، فقيمة `--handler` لديك لا تطابق اسم الملف والتصدير داخل zip. تحقّق مرتين من أن `handler.js` في جذر zip (لا في دليل فرعي) وأن الدالة المصدّرة اسمها `handler`.
 
@@ -344,7 +344,7 @@ console.log(JSON.parse(body));
 
 دالتك منشورة ويمكنك استدعاؤها مباشرة. لكن الاستدعاء المباشر ليس طريقة استدعاء واجهة أمامية لواجهة API. فأنت تحتاج إلى نقطة نهاية HTTP. وقبل أن تصل إلى قسم API Gateway، ثمة موضوعان آخران عن Lambda يجب تغطيتهما: متغيّرات البيئة، للإعدادات التي لا ينبغي تضمينها مباشرة، والبدايات الباردة، وهي خاصية الأداء الأهم لزمن استجابة API.
 
-## التنظيف
+## Cleanup (التنظيف)
 
 > **ملاحظة**
 >

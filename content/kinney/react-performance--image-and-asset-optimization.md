@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/image-and-asset-optim
 
 والخبر السار أن تحسين الصور في React لم يكن يومًا أقوى مما هو الآن. يمكن للصيغ الحديثة مثل WebP وAVIF خفض أحجام الملفات بنسبة 50% أو أكثر. وتضمن الصور المتجاوبة (responsive images) ألا ينزّل مستخدمو الجوال أصولًا بحجم سطح المكتب. ويُبقي التحميل الكسول أوقات التحميل الأولى سريعة. ومع تهيئة CDN الصحيحة، تُحمَّل صورك من خوادم قريبة من مستخدميك، لا من عبر الكرة الأرضية. يوضّح هذا الدليل كيفية تنفيذ كل هذه التقنيات في تطبيقات React لديك.
 
-## فهم أثر أداء الصور
+## Understanding Image Performance Impact (فهم أثر أداء الصور)
 
 قبل التحسين، افهم كيف تؤثر الصور في أداء تطبيقك:
 
@@ -41,9 +41,9 @@ interface ImagePerformanceImpact {
 }
 ```
 
-## صيغ الصور الحديثة ومتى تستخدمها
+## Modern Image Formats and When to Use Them (صيغ الصور الحديثة ومتى تستخدمها)
 
-### مقارنة الصيغ واختيارها
+### Format Comparison and Selection (مقارنة الصيغ واختيارها)
 
 ```typescript
 // utils/imageFormat.ts
@@ -121,7 +121,7 @@ export function selectOptimalFormat(
 }
 ```
 
-### مكوّن React مع بدائل احتياطية للصيغ
+### React Component with Format Fallbacks (مكوّن React مع بدائل احتياطية للصيغ)
 
 ```typescript
 // components/OptimizedImage.tsx
@@ -280,9 +280,9 @@ function supportsWebP(): boolean {
 }
 ```
 
-## تنفيذ الصور المتجاوبة
+## Responsive Images Implementation (تنفيذ الصور المتجاوبة)
 
-### خُطّاف الصور المتجاوبة
+### Responsive Image Hook (خُطّاف الصور المتجاوبة)
 
 ```typescript
 // hooks/useResponsiveImage.ts
@@ -403,7 +403,7 @@ function generateSizes(breakpoints: any): string {
 }
 ```
 
-### التوجيه الفني بعنصر picture
+### Art Direction with Picture Element (التوجيه الفني بعنصر picture)
 
 ```typescript
 // components/ArtDirectedImage.tsx
@@ -462,9 +462,9 @@ export function ArtDirectedImage({ sources, alt, className }: ArtDirectedImagePr
 }
 ```
 
-## استراتيجيات التحميل الكسول المتقدمة
+## Advanced Lazy Loading Strategies (استراتيجيات التحميل الكسول المتقدمة)
 
-### التحميل التدريجي للصور
+### Progressive Image Loading (التحميل التدريجي للصور)
 
 ```typescript
 // components/ProgressiveImage.tsx
@@ -550,7 +550,7 @@ export function ProgressiveImage({
 }
 ```
 
-### التحميل الكسول الأصلي مع بديل احتياطي
+### Native Lazy Loading with Fallback (التحميل الكسول الأصلي مع بديل احتياطي)
 
 ```typescript
 // components/LazyImage.tsx
@@ -619,7 +619,7 @@ export function LazyImage({
 }
 ```
 
-## تحسين الصور المتقدّم
+## Advanced Image Optimization (تحسين الصور المتقدّم)
 
 للحصول على تحسين متقدّم وشامل للصور يشمل التكامل مع CDN، والمعالجة وقت البناء، ومراقبة الأداء، وخطوط التحسين المؤتمتة، راجع [تقنيات تحسين الصور المتقدمة](https://stevekinney.com/courses/react-performance/image-optimization-advanced).
 
@@ -631,7 +631,7 @@ export function LazyImage({
 - **التحميل التكيّفي**: تحميل واعٍ بالشبكة باستراتيجيات قائمة على الأولوية
 - **تحسين الذاكرة المؤقتة**: استراتيجيات تخزين مؤقت متقدمة للصور والتحويلات
 
-## قائمة التحقق لتحسين الصور
+## Image Optimization Checklist (قائمة التحقق لتحسين الصور)
 
 ```typescript
 interface ImageOptimizationChecklist {

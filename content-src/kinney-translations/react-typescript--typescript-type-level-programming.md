@@ -4,7 +4,7 @@ title: "البرمجة على مستوى الأنواع (Type-Level Programming)
 
 مرحبًا بك في العمق (deep end) of TypeScript. إذا جعلك أي شيء في هذا الدرس ترغب في البكاء، فذلك على الأرجح ردّ فعل طبيعي. هذه أشياء مهووسة (nerdy). البرمجة على مستوى الأنواع (type-level programming) تعني كتابة «شيفرة» تعمل في وقت الترجمة (compile time) باستخدام نظام أنواع TypeScript. إنها كأنك تملك لغة برمجة داخل لغة برمجة. هنا يتحوّل TypeScript من مُتحقق من الأنواع (type checker) إلى أداة meta-programming قوية. لنتعرّف كيف نحسب الأنواع ونتحقّق منها ونحوّلها في وقت الترجمة.
 
-## نظام الأنواع كلغة برمجة
+## The Type System as a Programming Language (نظام الأنواع كلغة برمجة)
 
 نظام أنواع TypeScript كامل (Turing complete)، مما يعني أنه يمكنك نظريًا حساب أي شيء على مستوى الأنواع — ضمن حدود التكرار (recursion limits)، بالطبع.
 
@@ -34,7 +34,7 @@ type Or<A extends boolean, B extends boolean> = A extends true
 type Not<A extends boolean> = A extends true ? false : true;
 ```
 
-## معالجة السلاسل (Strings) على مستوى الأنواع
+## String Manipulation at Type Level (معالجة السلاسل (Strings) على مستوى الأنواع)
 
 ```typescript
 // Split string into characters
@@ -65,7 +65,7 @@ type Reverse<S extends string> = S extends `${infer Head}${infer Tail}`
 type Reversed = Reverse<'hello'>; // 'olleh'
 ```
 
-## آلات الحالة (State Machines) على مستوى الأنواع
+## Type-Level State Machines (آلات الحالة (State Machines) على مستوى الأنواع)
 
 ```typescript
 // Traffic light state machine
@@ -110,7 +110,7 @@ type PersonalStep = CurrentStep<'personal'>;
 // }
 ```
 
-## التحقق (Validation) على مستوى الأنواع
+## Type-Level Validation (التحقق (Validation) على مستوى الأنواع)
 
 ```typescript
 // Email validation at type level
@@ -140,7 +140,7 @@ type ValidUrl = IsHttpUrl<'https://example.com/path'>; // true
 type InvalidUrl = IsHttpUrl<'ftp://example.com'>; // false
 ```
 
-## الرياضيات (Math) على مستوى الأنواع
+## Type-Level Math (الرياضيات (Math) على مستوى الأنواع)
 
 ```typescript
 // Compare numbers
@@ -180,7 +180,7 @@ type Fibonacci<
 type Fib5 = Fibonacci<5>; // 8
 ```
 
-## هياكل البيانات (Data Structures) على مستوى الأنواع
+## Type-Level Data Structures (هياكل البيانات (Data Structures) على مستوى الأنواع)
 
 ```typescript
 // Type-level linked list
@@ -222,7 +222,7 @@ type InOrder<T extends Tree<any>> =
     : [];
 ```
 
-## بناة خصائص (Props) المكوّنات (Components) في React
+## React Component Type Builders (بناة خصائص (Props) المكوّنات (Components) في React)
 
 ```typescript
 // Build component props from a schema
@@ -254,7 +254,7 @@ type GeneratedProps = SchemaToProps<PropSchema>;
 // { name: string; onClick: () => void; age?: number; }
 ```
 
-## محلّل JSON (JSON Parser) على مستوى الأنواع
+## Type-Level JSON Parser (محلّل JSON (JSON Parser) على مستوى الأنواع)
 
 ```typescript
 // Parse JSON string types
@@ -293,7 +293,7 @@ type Parsed = ParseJSON<'{"name": "Alice", "age": 30}'>;
 // { name: "Alice"; age: number }
 ```
 
-## مطابقة المسارات (Route Matching) على مستوى الأنواع
+## Type-Level Route Matching (مطابقة المسارات (Route Matching) على مستوى الأنواع)
 
 ```typescript
 // Express-style route pattern matching
@@ -326,7 +326,7 @@ type Matched = MatchRoute<'/users/:id', '/users/123'>;
 // { id: '123' }
 ```
 
-## باني استعلامات SQL (SQL Query Builder) على مستوى الأنواع
+## Type-Level SQL Query Builder (باني استعلامات SQL (SQL Query Builder) على مستوى الأنواع)
 
 ```typescript
 // SQL query type builder
@@ -361,7 +361,7 @@ const result = query
   .execute(); // Promise<{ id: number; name: string }[]>
 ```
 
-## التحقق من النماذج (Form Validation) على مستوى الأنواع
+## Type-Level Form Validation (التحقق من النماذج (Form Validation) على مستوى الأنواع)
 
 ```typescript
 // Validation rule types
@@ -410,7 +410,7 @@ type FormFields<S> = {
 type LoginForm = FormFields<FormSchema>;
 ```
 
-## نظام الأحداث (Event System) على مستوى الأنواع
+## Type-Level Event System (نظام الأحداث (Event System) على مستوى الأنواع)
 
 ```typescript
 // Event emitter with type-safe events
@@ -437,7 +437,7 @@ emitter.emit('user:login', { userId: '123', timestamp: new Date() }); // ✅
 // emitter.emit('user:login', { userId: 123 });  // ❌ Error: userId must be string
 ```
 
-## اختبار (Testing) على مستوى الأنواع
+## Type-Level Testing (اختبار (Testing) على مستوى الأنواع)
 
 ```typescript
 // Type-level test framework
@@ -464,7 +464,7 @@ type TestNumberComparison = [
 type RunTests = [...TestStringUtilities, ...TestNumberComparison];
 ```
 
-## تحسينات الأداء (Performance Optimizations)
+## Performance Optimizations (تحسينات الأداء (Performance Optimizations))
 
 ```typescript
 // Tail recursion optimization pattern
@@ -500,7 +500,7 @@ type SafeRecursive<T, Depth extends number = 0> = Depth extends MaxDepth
   : /* recursive logic here */;
 ```
 
-## تطبيق واقعي: GraphQL آمن الأنواع (Type-Safe)
+## Real-World Application: Type-Safe GraphQL (تطبيق واقعي: GraphQL آمن الأنواع (Type-Safe))
 
 ```typescript
 // GraphQL schema to TypeScript types
@@ -536,9 +536,9 @@ const user = await client.query.user({ id: '123' }); // Promise<User>
 const users = await client.query.users({ limit: 10 }); // Promise<User[]>
 ```
 
-## أنماط تصميم (Design Patterns) على مستوى الأنواع
+## Type-Level Design Patterns (أنماط تصميم (Design Patterns) على مستوى الأنواع)
 
-### نمط Builder (Builder Pattern)
+### Builder Pattern (نمط Builder (Builder Pattern))
 
 ```typescript
 type Builder<T, Built = {}> = {
@@ -568,7 +568,7 @@ const user = createBuilder<User>()
   .build(); // Only available when all required fields are set
 ```
 
-### نمط Visitor (Visitor Pattern)
+### Visitor Pattern (نمط Visitor (Visitor Pattern))
 
 ```typescript
 type Visitor<T> = T extends { kind: infer K }
@@ -590,9 +590,9 @@ type ASTVisitor = Visitor<AST>;
 // }
 ```
 
-## أفضل الممارسات (Best Practices)
+## Best Practices (أفضل الممارسات (Best Practices))
 
-### استخدم أسماء الأنواع (Type Aliases) للحسابات المعقدة
+### Use Type Aliases for Complex Computations (استخدم أسماء الأنواع (Type Aliases) للحسابات المعقدة)
 
 ```typescript
 // ✅ Good: Break down complex types
@@ -610,7 +610,7 @@ type ComplexType<T> = T extends any[]
   : false;
 ```
 
-### وفّر مخرجات بديلة (Escape Hatches)
+### Provide Escape Hatches (وفّر مخرجات بديلة (Escape Hatches))
 
 ```typescript
 // Allow opting out of type-level validation
@@ -623,7 +623,7 @@ function validateEmail(email: string): email is Email {
 }
 ```
 
-### وثّق الأنواع المعقدة
+### Document Complex Types (وثّق الأنواع المعقدة)
 
 ```typescript
 /**
@@ -634,7 +634,7 @@ function validateEmail(email: string): email is Email {
 type DeepFlatten<T> = T extends readonly (infer U)[] ? DeepFlatten<U> : T;
 ```
 
-## الخلاصة (Summary)
+## Summary (الخلاصة (Summary))
 
 البرمجة على مستوى الأنواع (type-level programming) في TypeScript تتيح:
 

@@ -6,7 +6,7 @@ title: "فحوصات التساوي المخصّصة عبر areEqual"
 
 وإن فهم متى تكتب فحوصات التساوي المخصّصة وكيفية كتابتها أمر حاسم لبناء تطبيقات React تبقى سريعة مع نموّها. وسنستكشف المقايضات والأنماط الشائعة والتقنيات العملية لتنفيذ دوال `areEqual` التي تتجنّب فخ الأداء الناتج عن المقارنة العميقة مع الحفاظ على اتساق واجهتك.
 
-## لماذا لا يكفي التساوي الافتراضي دائمًا
+## Why Default Equality Isn’t Always Enough (لماذا لا يكفي التساوي الافتراضي دائمًا)
 
 تعمل المقارنة السطحية الافتراضية في React بشكل مثالي مع القيم الأولية ومراجع الكائنات البسيطة:
 
@@ -40,7 +40,7 @@ const settings = { theme: 'dark', notifications: true };
 
 وهنا تتألّق دوال التساوي المخصّصة — فهي تتيح لك تحديد معنى «التساوي» بدقة لحالة استخدامك الخاصة.
 
-## توقيع دالة areEqual
+## The areEqual Function Signature (توقيع دالة areEqual)
 
 عند استخدام `React.memo()` مع دالة تساوي مخصّصة، فأنت تنفّذ نمط `areEqual`:
 
@@ -57,9 +57,9 @@ const MemoizedComponent = React.memo(Component, areEqual);
 >
 > قيمة الإرجاع معكوسة عمّا قد تتوقّع: فالقيمة `true` تعني «لا تُعِد التصيير» والقيمة `false` تعني «أعِد التصيير».
 
-## أنماط عملية لـ areEqual
+## Practical areEqual Patterns (أنماط عملية لـ areEqual)
 
-### مقارنة خصائص محدّدة من الكائن
+### Comparing Specific Object Properties (مقارنة خصائص محدّدة من الكائن)
 
 بدلًا من المقارنة العميقة لكائنات بأكملها، ركّز على الخصائص التي تهمّ فعلًا:
 
@@ -99,7 +99,7 @@ const UserProfile = React.memo(
 
 لن يُعاد تصيير هذا المكوّن عند تغيّر `lastLogin` أو `preferences`، لكنه سيُحدَّث عند تغيّر معلومات العرض الخاصة بالمستخدم.
 
-### مقارنة محتوى المصفوفات
+### Array Content Comparison (مقارنة محتوى المصفوفات)
 
 للمصفوفات التي يهمّ فيها الترتيب لكنك تريد تجنّب إعادات التصيير غير الضرورية:
 
@@ -141,7 +141,7 @@ const TaskList = React.memo(({ tasks, filter }) => {
 }, areEqual);
 ```
 
-### أنماط كائنات التهيئة
+### Configuration Object Patterns (أنماط كائنات التهيئة)
 
 عند التعامل مع كائنات الإعدادات أو التهيئة، غالبًا ما يهمّك التساوي المنطقي بدلًا من تساوي المراجع:
 
@@ -188,9 +188,9 @@ const Chart = React.memo(({ data, options }) => {
 }, areEqual);
 ```
 
-## تقنيات متقدّمة لـ areEqual
+## Advanced areEqual Techniques (تقنيات متقدّمة لـ areEqual)
 
-### استخدام WeakMap من أجل الأداء
+### Using WeakMap for Performance (استخدام WeakMap من أجل الأداء)
 
 للكائنات المعقّدة التي تقارنها كثيرًا، فكّر في تخزين نتائج المقارنة مؤقتًا:
 
@@ -221,7 +221,7 @@ const areEqual = (prev: ComplexProps, next: ComplexProps): boolean => {
 };
 ```
 
-### تساوٍ تقريبي للبيانات الرقمية
+### Fuzzy Equality for Numeric Data (تساوٍ تقريبي للبيانات الرقمية)
 
 أحيانًا يكون التساوي التام صارمًا أكثر من اللازم — خصوصًا مع الأعداد العشرية أو الخصائص البصرية:
 
@@ -261,9 +261,9 @@ const AnimatedElement = React.memo(
 );
 ```
 
-## مزالق شائعة وكيفية تجنّبها
+## Common Pitfalls and How to Avoid Them (مزالق شائعة وكيفية تجنّبها)
 
-### فخ التساوي العميق
+### The Deep Equality Trap (فخ التساوي العميق)
 
 ```typescript
 // ❌ Don't do this - it's slow and defeats the purpose
@@ -274,7 +274,7 @@ const areEqual = (prev: Props, next: Props): boolean => {
 
 قد تكون فحوصات التساوي العميق أبطأ من إعادة التصيير نفسها. فكن انتقائيًا في ما تقارنه بدلًا من ذلك.
 
-### نسيان مراجع الدوال
+### Forgetting Function References (نسيان مراجع الدوال)
 
 ```typescript
 // ❌ Missing function comparison
@@ -288,7 +288,7 @@ const areEqual = (prev: Props, next: Props): boolean => {
 };
 ```
 
-### الإفراط في التحسين
+### Over-Optimizing (الإفراط في التحسين)
 
 ليست كل مكوّن بحاجة إلى تساوٍ مخصّص. قِس الأداء أولًا، وحسّن ثانيًا:
 
@@ -303,9 +303,9 @@ const SimpleButton = React.memo(
 const SimpleButton = React.memo(({ label, onClick }) => <button onClick={onClick}>{label}</button>);
 ```
 
-## حالات استخدام واقعية™
+## Real World Use Cases™ (حالات استخدام واقعية™)
 
-### تحسين حقول النماذج
+### Form Field Optimization (تحسين حقول النماذج)
 
 تستفيد النماذج ذات الحقول الكثيرة من فحوصات التساوي الدقيقة:
 
@@ -344,7 +344,7 @@ const FormField = React.memo(
 );
 ```
 
-### مكوّنات تصوير البيانات
+### Data Visualization Components (مكوّنات تصوير البيانات)
 
 غالبًا ما تحتاج الرسوم البيانية والمنحنيات إلى تساوٍ مخصّص من أجل الأداء:
 
@@ -384,7 +384,7 @@ const areEqual = (prev: DataVisualizationProps, next: DataVisualizationProps): b
 };
 ```
 
-## اختبار دوال areEqual
+## Testing Your areEqual Functions (اختبار دوال areEqual)
 
 ينبغي اختبار دوال التساوي المخصّصة مثل أي منطق عمل آخر:
 
@@ -422,9 +422,9 @@ describe('UserProfile areEqual', () => {
 });
 ```
 
-## اعتبارات الأداء
+## Performance Considerations (اعتبارات الأداء)
 
-### متى تستخدم areEqual
+### When to Use areEqual (متى تستخدم areEqual)
 
 استخدم التساوي المخصّص عندما:
 
@@ -433,7 +433,7 @@ describe('UserProfile areEqual', () => {
 - يكون تصيير المكوّن مكلفًا
 - تكون لديك متطلبات تساوٍ خاصة بمجال عملك
 
-### متى لا تستخدم areEqual
+### When NOT to Use areEqual (متى لا تستخدم areEqual)
 
 تخطَّ التساوي المخصّص عندما:
 
@@ -446,7 +446,7 @@ describe('UserProfile areEqual', () => {
 >
 > قِس أداء تطبيقك بـ React DevTools Profiler قبل التحسين. فأحيانًا يكون فحص التساوي نفسه أكثر تكلفة من مجرد إعادة التصيير.
 
-## التكامل مع الخُطّافات الأخرى
+## Integration with Other Hooks (التكامل مع الخُطّافات الأخرى)
 
 لا يقتصر التساوي المخصّص على `React.memo()`. فيمكنك تطبيق أنماط مشابهة مع خُطّافات أخرى:
 

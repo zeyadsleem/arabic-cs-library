@@ -10,11 +10,11 @@ title: "تمرين: بناء واجهة API للبيانات باستخدام Dy
 >
 > إذا أردت أن تُبقي نسخة AWS من سلوك الجدول والاستعلام مفتوحة أثناء عملك، فأبقِ [مرجع أمر `aws dynamodb create-table`](https://docs.aws.amazon.com/cli/latest/reference/dynamodb/create-table.html)، و[دليل DynamoDB Query](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Query.html)، و[دليل DynamoDB Scan](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Scan.html) قريبة منك.
 
-## لماذا يهم ذلك
+## Why It Matters (لماذا يهم ذلك)
 
 على Vercel أو Netlify، قد تستخدم قاعدة بيانات مستضافة مثل PlanetScale أو Supabase وتستدعيها من دالة بلا خادم. على AWS، تبني المكافئ — لكنك تملك كل قطعة. الجدول، والدالة، وطبقة HTTP، والأذونات. عندما يتعطل شيء، تعرف بالضبط أين تنظر. وعندما يكلفك شيء مالًا، تعرف بالضبط السبب.
 
-## مهمتك
+## Your Task (مهمتك)
 
 ابنِ واجهة API بيانات:
 
@@ -25,7 +25,7 @@ title: "تمرين: بناء واجهة API للبيانات باستخدام Dy
 
 استخدم معرّف الحساب `123456789012`، والمنطقة `us-east-1`، وأسماء الجدول والدور من أعراف الدورة.
 
-## إنشاء جدول DynamoDB
+## Create the DynamoDB Table (إنشاء جدول DynamoDB)
 
 أنشئ جدول `my-frontend-app-data` بـ:
 
@@ -39,11 +39,11 @@ title: "تمرين: بناء واجهة API للبيانات باستخدام Dy
 
 ![قائمة جداول DynamoDB تعرض جدول frontend-items بالحالة Active.](/images/kinney/6cfa6c9fcac2fdb3.webp)
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 تشغيل `aws dynamodb describe-table --table-name my-frontend-app-data --region us-east-1 --output json --query "Table.TableStatus"` يُرجع `"ACTIVE"`.
 
-## إضافة أذونات DynamoDB إلى دور Lambda
+## Add DynamoDB Permissions to the Lambda Role (إضافة أذونات DynamoDB إلى دور Lambda)
 
 دور تنفيذ Lambda لديك (`my-frontend-app-lambda-role`) يملك حاليًا أذونات التسجيل فقط. أنشئ سياسة وأرفقها تمنح:
 
@@ -56,11 +56,11 @@ title: "تمرين: بناء واجهة API للبيانات باستخدام Dy
 
 تذكّر مبدأ الامتياز الأدنى من [مبدأ الامتياز الأدنى](https://stevekinney.com/courses/aws/principle-of-least-privilege)—لا تمنح `dynamodb:*` ولا تستخدم `*` كمورد.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 `aws iam list-attached-role-policies --role-name my-frontend-app-lambda-role --region us-east-1 --output json` يعرض كلا من `AWSLambdaBasicExecutionRole` وسياستك الجديدة لـ DynamoDB.
 
-## تثبيت SDK وتحديث المعالج
+## Install the SDK and Update the Handler (تثبيت SDK وتحديث المعالج)
 
 أضف حزم SDK الخاصة بـ DynamoDB إلى مشروع Lambda لديك:
 
@@ -83,11 +83,11 @@ npm install @aws-sdk/client-dynamodb @aws-sdk/lib-dynamodb
 
 ابنِ المشروع وتحقق من أنه يُصرّف دون أخطاء.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 `npm run build` يكتمل دون أخطاء TypeScript. و`dist/handler.js` موجود.
 
-## تعيين متغير البيئة والنشر
+## Set the Environment Variable and Deploy (تعيين متغير البيئة والنشر)
 
 عيّن متغير البيئة `TABLE_NAME` على دالة Lambda لديك:
 
@@ -101,11 +101,11 @@ aws lambda update-function-configuration \
 
 حزّم وانشر شيفرة المعالج المحدثة.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 `aws lambda get-function-configuration --function-name my-frontend-app-api --region us-east-1 --output json --query "Environment"` يعرض `TABLE_NAME` مضبوطًا على `my-frontend-app-data`.
 
-## اختبار إنشاء عنصر
+## Test Creating an Item (اختبار إنشاء عنصر)
 
 استدعِ الدالة بحدث POST:
 
@@ -126,11 +126,11 @@ aws lambda update-function-configuration \
 
 احفظ هذا باسم `test-create.json` واستدعِ الدالة. تحقق من الاستجابة.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 تحتوي الاستجابة على `statusCode: 201` ويتضمن الجسم `userId` و`itemId` و`title` و`status` و`createdAt`.
 
-## اختبار سرد العناصر
+## Test Listing Items (اختبار سرد العناصر)
 
 أنشئ عنصرًا ثانيًا بعنوان مختلف (استخدم `userId` نفسه)، ثم استدعِ بحدث GET يتضمن `userId` فقط — دون `itemId`:
 
@@ -148,11 +148,11 @@ aws lambda update-function-configuration \
 }
 ```
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 تحتوي الاستجابة على `statusCode: 200` ويتضمن الجسم مصفوفة `items` بالعنصرين اللذين أنشأتهما.
 
-## اختبار حذف عنصر
+## Test Deleting an Item (اختبار حذف عنصر)
 
 استخدم `itemId` من أحد العناصر التي أنشأتها. استدعِ بحدث DELETE:
 
@@ -173,19 +173,19 @@ aws lambda update-function-configuration \
 
 استبدل `item-1234567890` بـ `itemId` الفعلي من إحدى استجابات POST لديك. ثم اسرد العناصر مجددًا عبر GET للتأكد من زوال العنصر.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 استجابة DELETE تحتوي على `statusCode: 200` و`{ "deleted": true }`. واستجابة GET اللاحقة للمستخدم نفسه تعرض عنصرًا واحدًا فقط.
 
-## اختبار حالات الخطأ
+## Test Error Cases (اختبار حالات الخطأ)
 
 استدعِ الدالة مع فقدان المعامل `userId` وتأكد من حصولك على استجابة 400. واستدعِ بطريقة غير مدعومة (مثل PUT) وتأكد من حصولك على 405.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 فقدان `userId` يُرجع `statusCode: 400`. والطريقة غير المدعومة تُرجع `statusCode: 405`.
 
-## ملخص نقاط التحقق
+## Checkpoints Summary (ملخص نقاط التحقق)
 
 - جدول DynamoDB `my-frontend-app-data` موجود وحالته `ACTIVE`
 - دور Lambda لديه `AWSLambdaBasicExecutionRole` وسياسة DynamoDB مرفقتان
@@ -197,13 +197,13 @@ aws lambda update-function-configuration \
 - المعلمات المفقودة تُرجع 400
 - الطرق غير المدعومة تُرجع 405
 
-## تشخيص الفشل
+## Failure Diagnosis (تشخيص الفشل)
 
 - **يفشل استدعاء Lambda بـ `AccessDeniedException`:** دور التنفيذ تفتقد أذونات DynamoDB، أو تشير السياسة إلى ARN جدول خاطئ.
 - **تحصل على أخطاء تحقق أو قراءات فارغة حتى بعد كتابة ناجحة:** متغير البيئة `TABLE_NAME` أو أسماء مفاتيح التقسيم والفرز في شيفرتك لا تطابق مخطط الجدول الفعلي.
 - **DELETE ينجح لكن العنصر يظهر مجددًا في GET التالي:** أعدت استخدام `itemId` خاطئ، أو لم يتضمن طلب الحذف مفتاح التقسيم `userId` نفسه للعنصر الأصلي.
 
-## أهداف إضافية
+## Stretch Goals (أهداف إضافية)
 
 - **وصّلها عبر API Gateway.** إذا أكملت تمرين API Gateway، فاربط دالتك بمسار HTTP API واستدعها من `curl` أو المتصفح بدل استخدام `aws lambda invoke`.
 - **أضف نقطة نهاية تحديث.** تعامل مع طلبات PATCH التي تحدّث حقل `status` لعنصر موجود باستخدام `UpdateCommand` مع `UpdateExpression`. أرجع العنصر المحدّث بـ `ReturnValues: 'ALL_NEW'`.

@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/creating-todos-post-ty
 
 في هذا الدليل سنبني إنشاء مهام متينًا بأنواع TypeScript سليمة، مع تحديثات متفائلة لتجربة مستخدم سريعة، ومعالجة أخطاء متيمة.
 
-## تدفّق إنشاء المهمة
+## The Todo Creation Flow (تدفّق إنشاء المهمة)
 
 إليك ما يحدث عندما ينشئ المستخدم مهمة:
 
@@ -21,7 +21,7 @@ source: "https://stevekinney.com/courses/react-typescript/creating-todos-post-ty
 
 لنبنِ ذلك خطوة بخطوة.
 
-## النمط الأساسي لطلب POST
+## Basic POST Request Pattern (النمط الأساسي لطلب POST)
 
 أولًا، لنعرّف أنواعنا وتدفّق الإنشاء الأساسي:
 
@@ -116,7 +116,7 @@ function TodoCreator() {
 }
 ```
 
-## الإنشاء المتفائل
+## Optimistic Creation (الإنشاء المتفائل)
 
 لتجربة مستخدم أفضل، اعرض المهمة فورًا أثناء تنفيذ الطلب:
 
@@ -257,7 +257,7 @@ function OptimisticTodoCreator() {
 }
 ```
 
-## التحقق من النماذج باستخدام TypeScript
+## Form Validation with TypeScript (التحقق من النماذج باستخدام TypeScript)
 
 لنضف تحققًا سليمًا قبل الإرسال إلى الخادم:
 
@@ -437,7 +437,7 @@ function ValidatedTodoForm() {
 }
 ```
 
-## الإنشاء الدفعي
+## Batch Creation (الإنشاء الدفعي)
 
 أحيانًا تحتاج إلى إنشاء عدة مهام دفعة واحدة:
 
@@ -563,7 +563,7 @@ function BatchTodoCreator() {
 }
 ```
 
-## خُطّاف مخصّص للإنشاء
+## Custom Hook for Creation (خُطّاف مخصّص للإنشاء)
 
 لنغلّف منطق الإنشاء في خُطّاف قابل لإعادة الاستخدام:
 
@@ -680,7 +680,7 @@ function TodoFormWithHook() {
 }
 ```
 
-## التعامل مع التحقق من جانب الخادم
+## Handling Server-Side Validation (التعامل مع التحقق من جانب الخادم)
 
 أحيانًا يرفض الخادم مهمتك:
 
@@ -778,7 +778,7 @@ function TodoFormWithServerValidation() {
 }
 ```
 
-## مثال كامل بكل المزايا
+## Complete Example with All Features (مثال كامل بكل المزايا)
 
 إليك كل شيء مجتمعةً في مكوّن جاهز للإنتاج:
 
@@ -941,7 +941,7 @@ function CompleteTodoCreator() {
 }
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best Practices (أفضل الممارسات) {#best-practices}
 
 1. **تحقّق دائمًا قبل الإرسال** — لا تعتمد على التحقق من الخادم وحده
 2. **استخدم التحديثات المتفائلة** — لكن عالج التراجع دائمًا
@@ -949,7 +949,7 @@ function CompleteTodoCreator() {
 4. **تعامل مع الحالات الحدّية** — أعطال الشبكة وأخطاء الخادم وأخطاء التحقق
 5. **أبقِ النماذج في متناول الجميع** — استخدم تسميات (labels) سليمة وخصائص ARIA ودعم لوحة المفاتيح
 
-## الخلاصة
+## Summary (الخلاصة)
 
 إنشاء المهام باستخدام TypeScript ينطوي على:
 
@@ -959,6 +959,6 @@ function CompleteTodoCreator() {
 - معالجة أخطاء سليمة واستعادة
 - التعامل مع استجابات الخادم
 
-## ما التالي؟
+## What’s Next? (ما التالي؟)
 
 الآن وقد استطعنا إنشاء المهام، لنستكشف قراءتها وعرضها مع ترقيم صفحي سليم وتصفية وبحث.

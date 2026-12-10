@@ -8,7 +8,7 @@ title: "إدارة الذاكرة بعمق"
 
 لنغصّ في أعماق كيفية عمل الذاكرة في JavaScript وReact، وكيفية تحديد التسرّبات وإصلاحها، وكيفية بناء تطبيقات تعمل أيامًا دون تدهور.
 
-## فهم إدارة الذاكرة في JavaScript
+## Understanding JavaScript Memory Management (فهم إدارة الذاكرة في JavaScript)
 
 قبل أن نصلح مشكلات الذاكرة، علينا أن نفهم كيف تدير JavaScript الذاكرة.
 
@@ -29,7 +29,7 @@ let data = { large: 'dataset' };
 data = null; // Original object can now be garbage collected
 ```
 
-### جامع المهملات
+### The Garbage Collector (جامع المهملات)
 
 تستخدم JavaScript جمع المهملات بالتحديد والكنس (mark-and-sweep):
 
@@ -55,11 +55,11 @@ function createLeak() {
 }
 ```
 
-## مصادر تسرّبات الذاكرة في معمارية React
+## Memory Leak Sources in React Architecture (مصادر تسرّبات الذاكرة في معمارية React)
 
 تُنشئ دورة حياة مكوّنات React وخُطّافاتها أنماطًا محدّدة تحدث فيها تسرّبات الذاكرة عادةً. ولمعرفة سير عمل الكشف والتنقيح العملي، راجع [كشف تسرّبات الذاكرة](https://stevekinney.com/courses/react-performance/memory-leak-detection).
 
-### اعتبارات ذاكرة خاصة بـ React
+### React-Specific Memory Considerations (اعتبارات ذاكرة خاصة بـ React)
 
 ```typescript
 // React's reference management challenges
@@ -90,7 +90,7 @@ const MemoryPatterns: React.FC = () => {
 };
 ```
 
-### أنماط ذاكرة الإغلاقات
+### Closure Memory Patterns (أنماط ذاكرة الإغلاقات)
 
 فهم كيفية تفاعل الإغلاقات مع دورات التصيير في React:
 
@@ -120,7 +120,7 @@ const ClosureMemoryExample: React.FC<{ data: LargeDataset }> = ({ data }) => {
 };
 ```
 
-## أنماط متقدّمة لتحسين الذاكرة
+## Advanced Memory Optimization Patterns (أنماط متقدّمة لتحسين الذاكرة)
 
 ### WeakMap لبيانات المكوّن الوصفية
 
@@ -148,7 +148,7 @@ const TrackedComponent: React.FC<Props> = (props) => {
 };
 ```
 
-### تجميع الكائنات للتخصيصات المتكرّرة
+### Object Pooling for Frequent Allocations (تجميع الكائنات للتخصيصات المتكرّرة)
 
 أعد استخدام الكائنات بدل إنشاء كائنات جديدة:
 
@@ -199,7 +199,7 @@ const ParticleSystem: React.FC = () => {
 };
 ```
 
-### إدارة حالة فعّالة في استهلاك الذاكرة
+### Memory-Efficient State Management (إدارة حالة فعّالة في استهلاك الذاكرة)
 
 قلّل البصمة الذاكرية للحالة:
 
@@ -224,9 +224,9 @@ const EfficientState: React.FC = () => {
 };
 ```
 
-## تنميط الذاكرة وكشفها
+## Memory Profiling and Detection (تنميط الذاكرة وكشفها)
 
-### استخدام مُنمِّط ذاكرة Chrome DevTools
+### Using Chrome DevTools Memory Profiler (استخدام مُنمِّط ذاكرة Chrome DevTools)
 
 ```typescript
 // Mark important operations for profiling
@@ -252,7 +252,7 @@ const ProfiledOperation: React.FC = () => {
 };
 ```
 
-### الكشف الآلي عن تسرّبات الذاكرة
+### Automated Memory Leak Detection (الكشف الآلي عن تسرّبات الذاكرة)
 
 ابنِ مراقبة الذاكرة في تطبيقك:
 
@@ -320,7 +320,7 @@ const App: React.FC = () => {
 };
 ```
 
-### لقطات الذاكرة للاختبار
+### Memory Snapshots for Testing (لقطات الذاكرة للاختبار)
 
 ادمج اختبار الذاكرة في مجموعة اختباراتك:
 
@@ -367,9 +367,9 @@ test('should not leak memory on navigation', async ({ page }) => {
 });
 ```
 
-## إدارة الذاكرة في الإنتاج
+## Production Memory Management (إدارة الذاكرة في الإنتاج)
 
-### تنفيذ التعامل مع ضغط الذاكرة
+### Implementing Memory Pressure Handling (تنفيذ التعامل مع ضغط الذاكرة)
 
 استجب لضغط الذاكرة في المتصفّح:
 
@@ -426,7 +426,7 @@ const AdaptiveComponent: React.FC = () => {
 };
 ```
 
-### تخزين مؤقت واعٍ بالذاكرة
+### Memory-Aware Caching (تخزين مؤقت واعٍ بالذاكرة)
 
 نفّذ ذاكرات مؤقتة تستجيب لضغط الذاكرة:
 
@@ -494,7 +494,7 @@ class MemoryAwareCache<K, V> {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best Practices Checklist (قائمة أفضل الممارسات)
 
 ✅ **نظّف دائمًا في useEffect:**
 
@@ -527,7 +527,7 @@ class MemoryAwareCache<K, V> {
 - شغّل اختبارات تسرّبات الذاكرة
 - راقب الجلسات الطويلة
 
-## الخلاصة
+## Summary (الخلاصة)
 
 تتطلّب إدارة الذاكرة في React فهم جمع مهملات JavaScript وأنماط React الخاصة معًا:
 

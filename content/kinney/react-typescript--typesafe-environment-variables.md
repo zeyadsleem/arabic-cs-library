@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typesafe-environment-variables"
 ---
 
-## متغيّرات بيئة آمنة الأنواع (Type-Safe Environment Variables)
+## Type-Safe Environment Variables (متغيّرات بيئة آمنة الأنواع (Type-Safe Environment Variables))
 
 إليك نمطًا للتعامل مع متغيّرات البيئة (environment variables) يجنّبك المفاجآت عند وقت التشغيل:
 

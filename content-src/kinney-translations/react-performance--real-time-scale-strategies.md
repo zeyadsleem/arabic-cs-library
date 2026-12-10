@@ -8,7 +8,7 @@ title: "استراتيجيات الزمن الحقيقي على نطاق واس�
 
 فلنبنِ تطبيقات React زمنية حقيقية قادرة على التعامل مع تدفقات بيانات هائلة من دون عناء، باستخدام استراتيجيات الضغط العكسي، والتجميع الذكي، وتحسين المطابقة.
 
-## فهم تحديات الزمن الحقيقي على نطاق واسع
+## Understanding Real-Time Scale Challenges (فهم تحديات الزمن الحقيقي على نطاق واسع)
 
 فيزياء التصيير في الزمن الحقيقي داخل المتصفحات:
 
@@ -29,9 +29,9 @@ interface RealTimeBottlenecks {
 // Result: Frozen UI and memory explosion
 ```
 
-## إدارة الضغط العكسي
+## Backpressure Management (إدارة الضغط العكسي)
 
-### تنفيذ التحكّم في التدفّق
+### Implementing Flow Control (تنفيذ التحكّم في التدفّق)
 
 ```typescript
 class BackpressureManager {
@@ -135,7 +135,7 @@ interface Message {
 }
 ```
 
-### خُطّاف React للضغط العكسي
+### React Hook for Backpressure (خُطّاف React للضغط العكسي)
 
 ```typescript
 const useBackpressure = <T>(
@@ -218,9 +218,9 @@ const RealTimeDisplay: React.FC = () => {
 };
 ```
 
-## استراتيجيات التجميع الذكي
+## Intelligent Batching Strategies (استراتيجيات التجميع الذكي)
 
-### التجميع بنوافذ زمنية
+### Time-Window Batching (التجميع بنوافذ زمنية)
 
 ```typescript
 class TimeBatcher<T> {
@@ -316,7 +316,7 @@ interface BatcherOptions {
 }
 ```
 
-### التجميع الذكي للبيانات
+### Smart Aggregation (التجميع الذكي للبيانات)
 
 ```typescript
 class DataAggregator<T> {
@@ -456,9 +456,9 @@ interface Tick {
 }
 ```
 
-## تحسين المطابقة
+## Reconciliation Optimization (تحسين المطابقة)
 
-### عزل اللقطات
+### Snapshot Isolation (عزل اللقطات)
 
 ```typescript
 class SnapshotIsolation<T> {
@@ -578,7 +578,7 @@ interface OrderBookState {
 }
 ```
 
-### التحديثات الافتراضية
+### Virtualized Updates (التحديثات الافتراضية)
 
 ```typescript
 class VirtualizedUpdater<T> {
@@ -727,7 +727,7 @@ interface Item {
 }
 ```
 
-## مراقبة الأداء في الزمن الحقيقي
+## Monitoring Real-Time Performance (مراقبة الأداء في الزمن الحقيقي)
 
 ```typescript
 class RealTimeMetrics {
@@ -832,7 +832,7 @@ const useRealTimeMetrics = () => {
 };
 ```
 
-## قائمة أفضل الممارسات
+## Best Practices Checklist (قائمة أفضل الممارسات)
 
 ✅ **نفّذ الضغط العكسي:**
 

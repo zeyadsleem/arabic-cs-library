@@ -6,7 +6,7 @@ title: "استخدام useMemo وuseCallback"
 
 في هذا الدليل، سنستكشف متى يفيد حفظ النتائج فعلًا، ومتى يضرّ، وكيف يغيّر React 19 قواعد اللعبة. وبحلول النهاية، ستعرف تمامًا متى تلجأ إلى هذين الخُطّافين ومتى تترك تحسينات React المدمجة تقوم بالعمل الشاق.
 
-## ما الذي يحلّه حفظ النتائج فعلًا
+## What Memoization Actually Solves (ما الذي يحلّه حفظ النتائج فعلًا)
 
 قبل الغوص في الخُطّافين أنفسهما، لنوضّح المشكلات التي يعالجها حفظ النتائج في React:
 
@@ -20,11 +20,11 @@ title: "استخدام useMemo وuseCallback"
 >
 > حفظ النتائج ليس مجانيًا. فكل قيمة محفوظة تحتاج إلى ذاكرة لتخزينها ومنطق مقارنة لفحص الاعتمادات. لا تلجأ إلى حفظ النتائج إلا إذا كنت تعالج مشكلة أداء حقيقية.
 
-## `useMemo`: تخزين الحسابات المكلفة مؤقتًا
+## `useMemo`: Caching Expensive Calculations (`useMemo`: تخزين الحسابات المكلفة مؤقتًا)
 
 يخزّن `useMemo` نتيجة عملية حسابية، ولا يعيد حسابها إلا عندما تتغيّر اعتماداته.
 
-### النمط الأساسي
+### The Basic Pattern (النمط الأساسي)
 
 ```typescript
 import { useMemo } from 'react';
@@ -49,7 +49,7 @@ function ExpensiveComponent({ items, searchTerm }: Props) {
 
 لولا `useMemo`، لجرى هذا الترشيح والترتيب في كل تصيير — حتى لو لم يتغيّر `items` و`searchTerm`. ومع وجود آلاف العناصر، يكون ذلك إسرافًا.
 
-### متى يفيد `useMemo` فعلًا
+### When `useMemo` Actually Helps (متى يفيد `useMemo` فعلًا)
 
 هذه هي الحالات التي يقدّم فيها `useMemo` قيمة حقيقية:
 
@@ -137,7 +137,7 @@ const ExpensiveChart = React.memo(({ data, config }: ChartProps) => {
 });
 ```
 
-### متى لا يفيد `useMemo` (وقد يضرّ)
+### When `useMemo` Doesn’t Help (and Can Hurt) (متى لا يفيد `useMemo` (وقد يضرّ))
 
 **1. الحسابات البسيطة**
 
@@ -189,11 +189,11 @@ function Counter({ count }: { count: number }) {
 }
 ```
 
-## `useCallback`: تثبيت مراجع الدوال
+## `useCallback`: Stabilizing Function References (`useCallback`: تثبيت مراجع الدوال)
 
 يحفظ `useCallback` تعريف دالة — لا نتيجتها. وهذا مفيد بالأساس لمنع إعادة التصيير غير الضرورية في المكوّنات الأبناء التي تعتمد على تساوي مراجع الدوال.
 
-### النمط الأساسي
+### The Basic Pattern (النمط الأساسي)
 
 ```typescript
 function TodoList({ todos }: { todos: Todo[] }) {
@@ -232,7 +232,7 @@ const TodoItem = React.memo(({ todo, onToggleEdit, isEditing }: TodoItemProps) =
 
 لولا `useCallback`، لكان `handleToggleEdit` دالة جديدة في كل تصيير، ما يؤدي إلى إعادة تصيير جميع مكوّنات `TodoItem` حتى عندما لا تتغيّر خاصية `todo` الخاصة بها.
 
-### أنماط `useCallback` الواقعية
+### Real-World `useCallback` Patterns (أنماط `useCallback` الواقعية)
 
 **1. معالجات الأحداث للمكوّنات المحفوظة**
 
@@ -304,7 +304,7 @@ function SearchResults({ searchTerm, onResultClick }: Props) {
 }
 ```
 
-### متى يصبح `useCallback` بلا جدوى
+### When `useCallback` Becomes Pointless (متى يصبح `useCallback` بلا جدوى)
 
 **1. لا توجد مكوّنات أبناء محفوظة**
 
@@ -345,7 +345,7 @@ function BadCounter() {
 
 يقدّم React 19 تغييرات جوهرية تؤثّر في متى تحتاج إلى هذين الخُطّافين:
 
-### تحسينات مترجم React
+### React Compiler Optimizations (تحسينات مترجم React)
 
 يستطيع مترجم React في الإصدار 19 أن يحسّن تلقائيًا حالات كثيرة كنت تحتاج فيها سابقًا إلى حفظ النتائج يدويًا:
 
@@ -372,7 +372,7 @@ function AutoOptimized({ items, filter }: Props) {
 }
 ```
 
-### متى لا يزال الحفظ اليدوي مفيدًا
+### When to Still Use Manual Memoization (متى لا يزال الحفظ اليدوي مفيدًا)
 
 حتى مع تحسينات React 19، يبقى حفظ النتائج اليدوي قيّمًا في حالات محددة:
 
@@ -403,7 +403,7 @@ function ChartComponent({ data }: { data: ChartData }) {
 }
 ```
 
-## قياس أثر الأداء
+## Measuring Performance Impact (قياس أثر الأداء)
 
 قبل إضافة حفظ النتائج، قِس أثر الأداء. ويُعدّ React DevTools Profiler أفضل صديق لك هنا:
 
@@ -426,9 +426,9 @@ function ProfiledComponent({ data }: Props) {
 >
 > استخدم React DevTools Profiler لتسجيل أزمنة تصيير المكوّنات قبل إضافة حفظ النتائج وبعده. إذا كان التحسّن ضئيلًا (< 16ms لـ 60fps)، فتخطَّ حفظ النتائج.
 
-## أفضل الممارسات والإرشادات
+## Best Practices and Guidelines (أفضل الممارسات والإرشادات)
 
-### شجرة قرار حفظ النتائج
+### The Memoization Decision Tree (شجرة قرار حفظ النتائج)
 
 1. **هل الحساب مكلف فعلًا؟** (> 5ms باستمرار) إن كان لا: لا تلجأ إلى الحفظ، وإن كان نعم: تابع
    - إن كان لا: لا تلجأ إلى الحفظ
@@ -440,7 +440,7 @@ function ProfiledComponent({ data }: Props) {
    - إن كان لا: لا تُحسّن قبل الأوان
    - وإن كان نعم: احفظ النتائج
 
-### أفضل ممارسات مصفوفة الاعتمادات
+### Dependency Array Best Practices (أفضل ممارسات مصفوفة الاعتمادات)
 
 ```typescript
 function GoodExample({ user, settings }: Props) {
@@ -460,7 +460,7 @@ function GoodExample({ user, settings }: Props) {
 }
 ```
 
-### المزالق الشائعة
+### Common Gotchas (المزالق الشائعة)
 
 **1. الاعتمادات الناقصة**
 
@@ -495,7 +495,7 @@ function TrickyComponent({ config }: { config: Config }) {
 }
 ```
 
-## اختبار المكوّنات المحفوظة
+## Testing Memoized Components (اختبار المكوّنات المحفوظة)
 
 تتطلّب المكوّنات المحفوظة اعتبارات خاصة عند اختبارها:
 
@@ -525,7 +525,7 @@ describe('MemoizedComponent', () => {
 });
 ```
 
-## متى لا تقلق بشأن حفظ النتائج
+## When Not to Worry About Memoization (متى لا تقلق بشأن حفظ النتائج)
 
 تعني تحسينات React 19 أنه يمكنك غالبًا تخطّي التحسين اليدوي في هذه الحالات:
 
@@ -537,4 +537,4 @@ describe('MemoizedComponent', () => {
 
 تذكّر: **التحسين قبل الأوان أصل كل الشرور**. ابدأ بشيفرة نظيفة ومقروءة. وأضف حفظ النتائج عندما تواجه مشكلات أداء فعلية، لا مشكلات متخيَّلة.
 
-## الخلاصة
+## Wrapping Up (الخلاصة)

@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/context-api-performan
 
 المشكلة ليست في Context نفسه، بل في طريقة استخدامنا له. فإلقاء كل شيء في سياق واحد، وعدم فصل الحالة عن الإجراءات، وتجاهل حدود الحفظ، وسوء فهم متى يُطلق Context إعادات التصيير — كلها الأسباب الحقيقية. يكشف هذا الدليل كل مزلق من مزالق أداء Context، والأهم من ذلك يريك بالضبط كيف تتجنّبها مع الاستفادة من قوة Context لشيفرة نظيفة قابلة للصيانة.
 
-## كيف يعمل Context حقًا
+## How Context Really Works (كيف يعمل Context حقًا)
 
 أولًا، لنُزل الغموض عن ما يفعله Context فعلًا ومتى يُطلق إعادات التصيير:
 
@@ -68,9 +68,9 @@ function CountConsumer() {
 }
 ```
 
-## المزالق الكلاسيكية
+## The Classic Pitfalls (المزالق الكلاسيكية)
 
-### المزلق الأول: السياق العملاق
+### Pitfall 1: The Mega Context (المزلق الأول: السياق العملاق)
 
 ```typescript
 // ❌ Bad: Everything in one context
@@ -133,7 +133,7 @@ function Sidebar() {
 }
 ```
 
-### المزلق الثاني: قيم سياق غير مستقرة
+### Pitfall 2: Unstable Context Values (المزلق الثاني: قيم سياق غير مستقرة)
 
 ```typescript
 // ❌ Bad: Creating new objects/arrays/functions on every render
@@ -175,7 +175,7 @@ function StableProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-### المزلق الثالث: عدم فصل الحالة عن الإجراءات
+### Pitfall 3: Not Splitting State and Actions (المزلق الثالث: عدم فصل الحالة عن الإجراءات)
 
 ```typescript
 // ❌ Bad: State and actions in same context
@@ -227,9 +227,9 @@ function OptimizedIncrementButton() {
 }
 ```
 
-## أنماط متقدّمة للسياق
+## Advanced Context Patterns (أنماط متقدّمة للسياق)
 
-### النمط الأول: تركيب السياقات
+### Pattern 1: Context Composition (النمط الأول: تركيب السياقات)
 
 ```typescript
 // Split contexts by concern and compose them
@@ -275,7 +275,7 @@ function composeProviders(...providers: React.FC<{ children: ReactNode }>[]) {
 const AppProvider = composeProviders(AuthProvider, ThemeProvider, UIProvider, DataProvider);
 ```
 
-### النمط الثاني: نمط المحدِّد مع `useSyncExternalStore`
+### Pattern 2: Selector Pattern with `useSyncExternalStore` (النمط الثاني: نمط المحدِّد مع `useSyncExternalStore`)
 
 ```typescript
 // Create a context with selector support
@@ -372,7 +372,7 @@ function NotificationBell() {
 }
 ```
 
-### النمط الثالث: نمط المصنع لعدة نُسخ
+### Pattern 3: Factory Pattern for Multiple Instances (النمط الثالث: نمط المصنع لعدة نُسخ)
 
 ```typescript
 // Create multiple instances of the same context type
@@ -418,9 +418,9 @@ function FormsPage() {
 }
 ```
 
-## تقنيات التحسين
+## Optimization Techniques (تقنيات التحسين)
 
-### التقنية الأولى: حدود الحفظ
+### Technique 1: Memo Boundaries (التقنية الأولى: حدود الحفظ)
 
 ```typescript
 // Use memo to prevent context changes from propagating
@@ -463,7 +463,7 @@ const MemoizedRareUpdates = memo(function RareUpdates({ value }: { value: any })
 });
 ```
 
-### التقنية الثانية: وسيط سياق مع Zustand
+### Technique 2: Context Proxy with Zustand (التقنية الثانية: وسيط سياق مع Zustand)
 
 ```typescript
 // Use Zustand for complex state, Context for DI
@@ -528,7 +528,7 @@ function ThemeToggle() {
 }
 ```
 
-### التقنية الثالثة: تهيئة السياق بتحميل كسول
+### Technique 3: Lazy Context Initialization (التقنية الثالثة: تهيئة السياق بتحميل كسول)
 
 ```typescript
 // Defer expensive context initialization
@@ -569,7 +569,7 @@ function LazyProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-## مراقبة الأداء
+## Performance Monitoring (مراقبة الأداء)
 
 ```typescript
 // Monitor context performance
@@ -685,7 +685,7 @@ function URLStateExample() {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best Practices Checklist (قائمة أفضل الممارسات)
 
 ```typescript
 interface ContextBestPractices {
