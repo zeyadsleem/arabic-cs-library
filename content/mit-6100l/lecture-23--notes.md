@@ -143,7 +143,7 @@ def loop(x):
   - `L1 == L2`
   - `del(L[5])`
 
-## Slide 13: **an example of zero complexity, a surprise (مثال تعقيد صفر، بمفاجأة)**
+## Slide 13: **complexity example 0, with a twist (مثال تعقيد صفر، بمفاجأة)**
 
 اضرب `x` في `y`.
 
