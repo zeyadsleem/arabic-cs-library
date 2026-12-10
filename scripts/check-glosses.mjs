@@ -19,7 +19,10 @@
 //   node scripts/check-glosses.mjs <course> --json
 //
 // Exit code is 1 when a gloss does not appear in the source, so it can gate a
-// push. --strict also fails on Arabic-first bold terms.
+// push. --strict also fails on Arabic-first bold terms. A course that resolves
+// no source file, or turns up no gloss at all, also exits 1: a checker that
+// passes vacuously is worse than no checker. In --all mode those courses are
+// listed and only a miss fails the run.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -88,18 +91,27 @@ function sourceFilesFor(course, pageFile) {
   const base = rel.replace(/\.md$/, '');
   const parts = base.split('--');
   const candidates = [];
+  // Some courses keep their source as HTML (xv6), so try the same path with
+  // that extension before giving up on it.
   const push = (candidate) => {
-    if (fs.existsSync(candidate) && !candidates.includes(candidate)) candidates.push(candidate);
+    const variants = candidate.endsWith('.md') ? [candidate, `${candidate.slice(0, -3)}.html`] : [candidate];
+    for (const variant of variants) {
+      if (fs.existsSync(variant) && !candidates.includes(variant)) candidates.push(variant);
+    }
   };
 
   push(path.join(sourceRoot, course, `${base}.md`));
+  // ostep keeps its English under content-src/<course>/src/<slug>.en.md.
+  push(path.join(sourceRoot, course, 'src', `${base}.en.md`));
   for (let i = 1; i < parts.length; i += 1) {
     const dir = parts.slice(0, i).join('/');
     const rest = parts.slice(i).join('--');
     push(path.join(sourceRoot, course, dir, `${rest}.md`));
+    push(path.join(sourceRoot, course, 'src', dir, `${rest}.en.md`));
   }
   if (parts.length > 1) {
     push(path.join(sourceRoot, course, `${parts[0]}.md`));
+    push(path.join(sourceRoot, course, 'src', `${parts[0]}.en.md`));
     const chapterDir = path.join(sourceRoot, course, parts.slice(0, -1).join('/'));
     if (parts[parts.length - 1] === 'index' && fs.existsSync(chapterDir) && fs.statSync(chapterDir).isDirectory()) {
       push(path.join(chapterDir, 'index.md'));
@@ -188,6 +200,10 @@ function checkCourse(course) {
       }
     }
   }
+  // A course that resolves no source, or yields no gloss at all, has not been
+  // checked, and must not look as if it passed.
+  if (result.pagesWithoutSource.length === result.pages) result.vacuous = 'resolved no source files';
+  else if (result.glosses === 0) result.vacuous = 'found no glosses';
   return result;
 }
 
@@ -201,6 +217,7 @@ function printCourse(result, label) {
     console.log(`  ${miss.page}:${miss.line}  "${miss.term}"  (not in ${miss.source})`);
   }
   if (misses.length > flags.limit) console.log(`  ... ${misses.length - flags.limit} more`);
+  if (result.vacuous) console.log(`  NOT CHECKED: ${result.vacuous} - nothing was verified on this course`);
   for (const page of pagesWithoutSource.slice(0, 5)) console.log(`  no source file found for ${page}`);
   if (pagesWithoutSource.length > 5) console.log(`  ... ${pagesWithoutSource.length - 5} more without a source file`);
   for (const item of arabicFirst.slice(0, flags.limit)) {
@@ -239,5 +256,16 @@ if (flags.json) {
   printCourse(results[0], results[0].course);
 }
 
-const failed = results.some((r) => r.misses.length || (flags.strict && r.arabicFirst.length));
+// A single course must actually have been checked: no source resolved, or no
+// gloss found, is a failure, not a pass. A library-wide sweep reports those
+// courses but only fails on a miss, since untouched courses are expected there.
+const vacuous = results.filter((r) => r.vacuous);
+const failed = flags.all
+  ? results.some((r) => r.misses.length) || (flags.strict && results.some((r) => r.arabicFirst.length))
+  : Boolean(results[0].vacuous) ||
+    results[0].misses.length > 0 ||
+    (flags.strict && results[0].arabicFirst.length > 0);
+if (flags.all && vacuous.length) {
+  console.log(`\n${vacuous.length} courses were not checked: ${vacuous.map((r) => `${r.course} (${r.vacuous})`).join(', ')}`);
+}
 process.exit(failed ? 1 : 0);
