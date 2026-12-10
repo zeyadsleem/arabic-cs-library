@@ -133,6 +133,9 @@ export const validateLesson = (key, translation, { root, lesson }) => {
       problems.push(`${key}: code block ${index + 1} uses unsupported language ${JSON.stringify(fence.lang)}`);
     }
     if (!fence.body.trim()) problems.push(`${key}: code block ${index + 1} is empty`);
+    if (/\\t|\\u003[cе]/i.test(fence.body)) {
+      problems.push(`${key}: code block ${index + 1} contains a literal escape sequence (\\t or \\u003c)`);
+    }
   }
 
   const prose = withoutCodeFences(body);

@@ -12,16 +12,16 @@ type HandlerFunc[Req validation.Validatable, Res any] func(c echo.Context, req R
 
 // Handle wraps a handler with validation, error handling, logging, metrics, and tracing
 func Handle[Req validation.Validatable, Res any](
-\th Handler,
-\thandler HandlerFunc[Req, Res],
-\tstatus int,
-\treq Req,
+	h Handler,
+	handler HandlerFunc[Req, Res],
+	status int,
+	req Req,
 ) echo.HandlerFunc {
-\treturn func(c echo.Context) error {
-\t\treturn handleRequest(c, req, func(c echo.Context, req Req) (interface{}, error) {
-\t\t\treturn handler(c, req)
-\t\t}, JSONResponseHandler{status: status})
-\t}
+	return func(c echo.Context) error {
+		return handleRequest(c, req, func(c echo.Context, req Req) (interface{}, error) {
+			return handler(c, req)
+		}, JSONResponseHandler{status: status})
+	}
 }
 ```
 
@@ -31,11 +31,11 @@ func Handle[Req validation.Validatable, Res any](
 
 ```go
 func registerSystemRoutes(r *echo.Echo, h *handler.Handlers) {
-\tr.GET("/status", h.Health.CheckHealth)
+	r.GET("/status", h.Health.CheckHealth)
 
-\tr.Static("/static", "static")
+	r.Static("/static", "static")
 
-\tr.GET("/docs", h.OpenAPI.ServeOpenAPIUI)
+	r.GET("/docs", h.OpenAPI.ServeOpenAPIUI)
 }
 ```
 
@@ -45,18 +45,18 @@ func registerSystemRoutes(r *echo.Echo, h *handler.Handlers) {
 
 ```go
 type Validatable interface {
-\tValidate() error
+	Validate() error
 }
 
 type CustomValidationError struct {
-\tField   string
-\tMessage string
+	Field   string
+	Message string
 }
 
 type CustomValidationErrors []CustomValidationError
 
 func (c CustomValidationErrors) Error() string {
-\treturn "Validation failed"
+	return "Validation failed"
 }
 ```
 
@@ -64,16 +64,16 @@ func (c CustomValidationErrors) Error() string {
 
 ```go
 func BindAndValidate(c echo.Context, payload Validatable) error {
-\tif err := c.Bind(payload); err != nil {
-\t\tmessage := strings.Split(strings.Split(err.Error(), ",")[1], "message=")[1]
-\t\treturn errs.NewBadRequestError(message, false, nil, nil, nil)
-\t}
+	if err := c.Bind(payload); err != nil {
+		message := strings.Split(strings.Split(err.Error(), ",")[1], "message=")[1]
+		return errs.NewBadRequestError(message, false, nil, nil, nil)
+	}
 
-\tif msg, fieldErrors := validateStruct(payload); fieldErrors != nil {
-\t\treturn errs.NewBadRequestError(msg, true, nil, fieldErrors, nil)
-\t}
+	if msg, fieldErrors := validateStruct(payload); fieldErrors != nil {
+		return errs.NewBadRequestError(msg, true, nil, fieldErrors, nil)
+	}
 
-\treturn nil
+	return nil
 }
 ```
 
@@ -83,42 +83,42 @@ func BindAndValidate(c echo.Context, payload Validatable) error {
 
 ```go
 func NewRouter(s *server.Server, h *handler.Handlers, services *service.Services) *echo.Echo {
-\tmiddlewares := middleware.NewMiddlewares(s)
+	middlewares := middleware.NewMiddlewares(s)
 
-\trouter := echo.New()
+	router := echo.New()
 
-\trouter.HTTPErrorHandler = middlewares.Global.GlobalErrorHandler
+	router.HTTPErrorHandler = middlewares.Global.GlobalErrorHandler
 
-\t// global middlewares
-\trouter.Use(
-\t\techoMiddleware.RateLimiterWithConfig(echoMiddleware.RateLimiterConfig{
-\t\t\tStore: echoMiddleware.NewRateLimiterMemoryStore(rate.Limit(20)),
-\t\t\tDenyHandler: func(c echo.Context, identifier string, err error) error {
-\t\t\t\ts.Logger.Warn().
-\t\t\t\t\tStr("request_id", middleware.GetRequestID(c)).
-\t\t\t\t\tStr("identifier", identifier).
-\t\t\t\t\tStr("path", c.Path()).
-\t\t\t\t\tMsg("rate limit exceeded")
-\t\t\t\treturn echo.NewHTTPError(http.StatusTooManyRequests, "Rate limit exceeded")
-\t\t\t},
-\t\t}),
-\t\tmiddlewares.Global.CORS(),
-\t\tmiddlewares.Global.Secure(),
-\t\tmiddleware.RequestID(),
-\t\tmiddlewares.Tracing.NewRelicMiddleware(),
-\t\tmiddlewares.Tracing.EnhanceTracing(),
-\t\tmiddlewares.ContextEnhancer.EnhanceContext(),
-\t\tmiddlewares.Global.RequestLogger(),
-\t\tmiddlewares.Global.Recover(),
-\t)
+	// global middlewares
+	router.Use(
+		echoMiddleware.RateLimiterWithConfig(echoMiddleware.RateLimiterConfig{
+			Store: echoMiddleware.NewRateLimiterMemoryStore(rate.Limit(20)),
+			DenyHandler: func(c echo.Context, identifier string, err error) error {
+				s.Logger.Warn().
+					Str("request_id", middleware.GetRequestID(c)).
+					Str("identifier", identifier).
+					Str("path", c.Path()).
+					Msg("rate limit exceeded")
+				return echo.NewHTTPError(http.StatusTooManyRequests, "Rate limit exceeded")
+			},
+		}),
+		middlewares.Global.CORS(),
+		middlewares.Global.Secure(),
+		middleware.RequestID(),
+		middlewares.Tracing.NewRelicMiddleware(),
+		middlewares.Tracing.EnhanceTracing(),
+		middlewares.ContextEnhancer.EnhanceContext(),
+		middlewares.Global.RequestLogger(),
+		middlewares.Global.Recover(),
+	)
 
-\t// register system routes
-\tregisterSystemRoutes(router, h)
+	// register system routes
+	registerSystemRoutes(router, h)
 
-\t// register versioned routes
-\trouter.Group("/api/v1")
+	// register versioned routes
+	router.Group("/api/v1")
 
-\treturn router
+	return router
 }
 ```
 
@@ -130,37 +130,37 @@ func NewRouter(s *server.Server, h *handler.Handlers, services *service.Services
 
 ```go
 func main() {
-\tcfg, err := config.LoadConfig()
-\tif err != nil {
-\t\tpanic("failed to load config: " + err.Error())
-\t}
+	cfg, err := config.LoadConfig()
+	if err != nil {
+		panic("failed to load config: " + err.Error())
+	}
 
-\tloggerService := logger.NewLoggerService(cfg.Observability)
-\tdefer loggerService.Shutdown()
+	loggerService := logger.NewLoggerService(cfg.Observability)
+	defer loggerService.Shutdown()
 
-\tlog := logger.NewLoggerWithService(cfg.Observability, loggerService)
+	log := logger.NewLoggerWithService(cfg.Observability, loggerService)
 
-\tif cfg.Primary.Env != "local" {
-\t\tif err := database.Migrate(context.Background(), &log, cfg); err != nil {
-\t\t\tlog.Fatal().Err(err).Msg("failed to migrate database")
-\t\t}
-\t}
+	if cfg.Primary.Env != "local" {
+		if err := database.Migrate(context.Background(), &log, cfg); err != nil {
+			log.Fatal().Err(err).Msg("failed to migrate database")
+		}
+	}
 
-\tsrv, err := server.New(cfg, &log, loggerService)
-\tif err != nil {
-\t\tlog.Fatal().Err(err).Msg("failed to initialize server")
-\t}
+	srv, err := server.New(cfg, &log, loggerService)
+	if err != nil {
+		log.Fatal().Err(err).Msg("failed to initialize server")
+	}
 
-\trepos := repository.NewRepositories(srv)
-\tservices, serviceErr := service.NewServices(srv, repos)
-\tif serviceErr != nil {
-\t\tlog.Fatal().Err(serviceErr).Msg("could not create services")
-\t}
-\thandlers := handler.NewHandlers(srv, services)
+	repos := repository.NewRepositories(srv)
+	services, serviceErr := service.NewServices(srv, repos)
+	if serviceErr != nil {
+		log.Fatal().Err(serviceErr).Msg("could not create services")
+	}
+	handlers := handler.NewHandlers(srv, services)
 
-\tr := router.NewRouter(srv, handlers, services)
-\tsrv.SetupHTTPServer(r)
-\t// ... start, wait for the interrupt signal, then Shutdown with a timeout
+	r := router.NewRouter(srv, handlers, services)
+	srv.SetupHTTPServer(r)
+	// ... start, wait for the interrupt signal, then Shutdown with a timeout
 }
 ```
 

@@ -862,6 +862,13 @@
   max-width: 100%;
   white-space: pre;
   overflow-wrap: normal;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
 }
 
 .reader-content code:not(pre code) {
