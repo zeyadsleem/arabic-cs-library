@@ -364,6 +364,12 @@
       "firstSection": "2.4"
     },
     {
+      "en": "device register",
+      "ar": "سجل الجهاز",
+      "firstPage": "file-devices--index",
+      "firstSection": "36.3"
+    },
+    {
       "en": "dining philosophers",
       "ar": "فلاسفة المائدة",
       "firstPage": "threads-sema--index",
@@ -398,6 +404,12 @@
       "ar": "نظام موزّع",
       "firstPage": "dialogue-threeeasy--index",
       "firstSection": "chapter 1 dialogue"
+    },
+    {
+      "en": "DMA",
+      "ar": "الوصول المباشر إلى الذاكرة",
+      "firstPage": "file-devices--index",
+      "firstSection": "36.5"
     },
     {
       "en": "dynamic relocation",
@@ -1061,6 +1073,12 @@
       "firstSection": "2.1"
     },
     {
+      "en": "polling",
+      "ar": "الاستقصاء",
+      "firstPage": "file-devices--index",
+      "firstSection": "36.3"
+    },
+    {
       "en": "preemptive",
       "ar": "الاستباقية",
       "firstPage": "cpu-sched--index",
@@ -1167,6 +1185,12 @@
       "ar": "عدّاد البرنامج",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.1"
+    },
+    {
+      "en": "programmed I/O (PIO)",
+      "ar": "الإدخال/الإخراج المبرمج",
+      "firstPage": "file-devices--index",
+      "firstSection": "36.5"
     },
     {
       "en": "proportional share",
