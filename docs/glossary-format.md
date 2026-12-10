@@ -33,6 +33,8 @@ Fields, all required except `note`:
 
 Rules:
 
+- **The glossary carries what the book calls the thing, not what a textbook would call it.** SICP calls one construction a "broken heart"; that row belongs in the glossary. Filtering the source's own phrases out makes the glossary wrong about the book. Clean textbook terms can be added alongside as extra rows, never instead of the book's phrase.
+
 - One entry per English term. If a course's translation genuinely uses two Arabic words for one English term on different pages, keep the one the pages use most and put the other in `note`; do not add a second row.
 - A term enters the glossary when a page is converted, not before. The glossary is a record of what the site says, not a wish list.
 - Sort `terms` by `en`, so two agents editing the same file produce the same diff.
