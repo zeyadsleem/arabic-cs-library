@@ -39,7 +39,7 @@ blue-green يضمن الأمرين: بلا توقّف وبنسخة واحدة ف
 
 والـ canary يشبه اختبار A/B: انشر الجديدة على pod واحد من عشرة، ووجّه إليه 10% من الحركة، وراقب معدّل الأخطاء والكمون مقارنة بالقديمة، فإن كانت الأرقام طبيعية وسّع إلى 20% ثم 50% ثم 100%، وإن ساءت أعد التوجيه. و progressive delivery أتمتة ذلك: controller يوسّع الجدول ويقارن الأرقام برمجيًّا ويرجع عند الفشل.
 
-![لقطة من الفيديو تظهر عملية rolling update أثناء التنفيذ: النسخة القديمة تنقص واحدة والجديدة تزيد واحدة، مع حالة كل pod في اللحظة نفسها](/images/backend-first-principles/devops--deployment-strategies--rolling-update.jpg)
+![لقطة من الفيديو تظهر الفرق بين المرحلتين: continuous delivery تعني أن كل كوميت يمرّ بكل الفحوص وأن إنسانًا يضغط الزرّ، و continuous deployment تعني أن الـ pipeline نفسه يضغطه؛ فالتحقق تقني والقرار قرار منتج](/images/backend-first-principles/devops--deployment-strategies--delivery-vs-deployment.jpg)
 
 ## GitOps
 

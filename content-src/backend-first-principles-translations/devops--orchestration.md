@@ -20,7 +20,7 @@ title: "الجدولة والدخول وتوزيع الحمل"
 
 والفكرة أنه لا يُخبَر بما يفعل بل بما يريد: تكتب مستندًا يقول «أريد ثلاث نسخ من هذه الصورة على هذا المنفذ وبهذه الذاكرة»، فيخزّنه API server، وتراقب مجموعة برامج اسمها controllers ذلك المخزن، ووظيفة الـ controller مقارنة المطلوب بالموجود: المطلوب ثلاث والموجود اثنتان فيبدأ ثالثة، وماتت آلة فصار الموجود اثنتين فيبدأ بديلًا. والمخزن نفسه etcd، وهو key-value موزّع، و scheduler يختار آلة لكل pod جديد، و kubelet على كل آلة يسأل الـ API server عمّا يجب أن يعمل عليها، و kube-proxy يتولّى الشبكة.
 
-![لقطة من الفيديو تظهر مخطّط مجموعة Kubernetes: control plane فيه API server وetcd وscheduler وcontroller manager، وnodes عليها kubelet وkube-proxy، وتحتها الـ pods](/images/backend-first-principles/devops--orchestration--control-plane.jpg)
+![لقطة من الفيديو تظهر سؤال «من أين تأتي كلمة ready؟»: خدمتنا تعرض endpoint مثل /health، و kubelet يسأله دوريًّا، وهذا هو الـ probe الذي يقرّر هل يدخل الـ pod قائمة الـ service أم لا](/images/backend-first-principles/devops--orchestration--readiness-probe.jpg)
 
 ## الـ pod والـ service والـ ingress
 

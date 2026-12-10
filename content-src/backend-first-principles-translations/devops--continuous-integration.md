@@ -44,7 +44,7 @@ jobs:
 
 أما النسخة فليست للعملاء هنا: العملاء مجرد HTTP clients لا يهمّهم رقم النشرة. فالنسخة لنا، وعلامتها هي hash الكوميت مع build ID، تُختم في الـ artifact وفي tag الـ image، وتُعرض من endpoint فحص صحة الخدمة بعد النشر لتعرف أي كود يعمل الآن.
 
-![لقطة من الفيديو تظهر تشغيل workflow بعد دفع: ثلاثة jobs متتابعة — test ثم build ثم image — وتحتها الـ artifact الناتج بحجمه وبصمته](/images/backend-first-principles/devops--continuous-integration--pipeline.jpg)
+![لقطة من الفيديو تظهر مراحل الـ deployment pipeline مرتّبة من الأرخص إلى الأغلى: ترجمة واختبارات وحدة، ثم اختبارات تكامل مع قاعدة بيانات، ثم staging، ثم الإنتاج](/images/backend-first-principles/devops--continuous-integration--pipeline.jpg)
 
 ## المراجع
 
