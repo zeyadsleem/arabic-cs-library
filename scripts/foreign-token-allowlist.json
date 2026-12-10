@@ -123,5 +123,15 @@
     "page": "ch_logic--seclogic-statements",
     "token": "Comics",
     "reason": "part of DC Comics, a proper name"
+  },
+  {
+    "page": "sql-join-hash-join-partial-objects--index",
+    "token": "الـDTO",
+    "reason": "the tatweel clitic the standard requires before a Latin acronym in Arabic prose"
+  },
+  {
+    "page": "sql-join-hash-join-partial-objects--index",
+    "token": "وللـDTO",
+    "reason": "the same clitic with the conjunction: \"and to the DTOs\""
   }
 ]

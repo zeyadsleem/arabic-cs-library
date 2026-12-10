@@ -105,7 +105,7 @@ Index Scan using emp_up_name on employees
 
 تفترض معظم قواعد البيانات عند تحسين شرط `LIKE` بوسيط ربط أنه لا يوجد محرف بديل في البداية، لكن هذا الافتراض خاطئ إذا كان تعبير `LIKE` مستخدماً لـ**full-text search (البحث النصي الكامل)**. ولا توجد، للأسف، طريقة مباشرة لوسم شرط `LIKE` بأنه بحث نصي كامل. ويعرض المربع [«*وسم تعبيرات `LIKE` للبحث النصي الكامل*»](#sb-static-like-prefix) محاولة لا تنجح. وتحديد قيمة البحث دون وسيط ربط هو الحل الأوضح، لكنه يزيد كلفة التحسين ويفتح ثغرة حقن SQL (SQL injection). وهناك حل فعّال وآمن وقابل للنقل في الوقت نفسه: تشويش شرط `LIKE` عمداً. ويشرح [«*دمج الأعمدة*»](/book/use-the-index-luke/sql-where-clause-obfuscation-concatenation/index) ذلك بالتفصيل.
 
-## Labeling Full-Text `LIKE` Expressions (وسم تعبيرات `LIKE` للبحث النصي الكامل)
+## Labeling Full-Text `LIKE` Expressions (وسم تعبيرات `LIKE` للبحث النصي الكامل) {#sb-static-like-prefix}
 
 عند استخدام المعامل `LIKE` للبحث النصي الكامل، يمكننا فصل المحارف البديلة عن قيمة البحث:
 

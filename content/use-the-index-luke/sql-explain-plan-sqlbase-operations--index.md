@@ -16,7 +16,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/sqlbase/operations
 
 وتقدّم القائمة التالية جدولاً مرجعياً مختصراً للعمليات الفيزيائية المعروفة في SQLBase مقابل نظيراتها في Oracle. وللأسف لا تظهر أسماء هذه العمليات الفيزيائية في خطة تنفيذ SQLBase:
 
-Index leaf scanتقابل `INDEX FULL SCAN` في Oracle: تقرأ الفهرس بترتيبه. ويشمل `Index leaf scan` أيضاً الوصول اللاحق إلى الجدول عند الحاجة.
+Index leaf scan تقابل `INDEX FULL SCAN` في Oracle: تقرأ الفهرس بترتيبه. ويشمل `Index leaf scan` أيضاً الوصول اللاحق إلى الجدول عند الحاجة.
 
 Matching index scan
 

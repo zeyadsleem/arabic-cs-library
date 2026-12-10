@@ -14,7 +14,7 @@ source: https://use-the-index-luke.com/sql/join/nested-loops-join-n1-problem
 
 تعرض الأمثلة التالية عمليات الربط هذه «بالاستعلامات المتداخلة العَرَضية» الناتجة عن أدوات ORM مختلفة. وتبحث الأمثلة عن موظفين يبدأ اسم عائلتهم بـ`'WIN'` وتجلب جميع `SALES` لهؤلاء الموظفين.
 
-Javaيستخدم مثال JPA واجهة [CriteriaBuilder](https://docs.oracle.com/javaee/6/api/javax/persistence/criteria/CriteriaBuilder.html).
+Java يستخدم مثال JPA واجهة [CriteriaBuilder](https://docs.oracle.com/javaee/6/api/javax/persistence/criteria/CriteriaBuilder.html).
 
 ```
 CriteriaBuilder queryBuilder = em.getCriteriaBuilder();
@@ -203,7 +203,7 @@ CREATE INDEX sales_emp ON sales (subsidiary_id, employee_id)
 
 وللأداء الأمثل، تحتاج إلى تحكم كامل في عمليات الربط. وتعرض الأمثلة التالية كيفية الحصول على أقصى مرونة بالتحكم في سلوك الربط في زمن التشغيل.
 
-Javaتوفّر واجهة JPA ‏[`CriteriaBuilder`](https://docs.oracle.com/javaee/6/api/javax/persistence/criteria/CriteriaBuilder.html) الدالة `Root<>.fetch()` للتحكم في عمليات الربط، وتتيح تحديد متى وكيف تُربط الكائنات المشار إليها بالاستعلام الرئيسي. وفي هذا المثال نستخدم ربطاً أيسر لاسترجاع جميع الموظفين حتى لو لم يكن لبعضهم مبيعات.
+Java توفّر واجهة JPA ‏[`CriteriaBuilder`](https://docs.oracle.com/javaee/6/api/javax/persistence/criteria/CriteriaBuilder.html) الدالة `Root<>.fetch()` للتحكم في عمليات الربط، وتتيح تحديد متى وكيف تُربط الكائنات المشار إليها بالاستعلام الرئيسي. وفي هذا المثال نستخدم ربطاً أيسر لاسترجاع جميع الموظفين حتى لو لم يكن لبعضهم مبيعات.
 
 #### Warning (تحذير)
 
