@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/validating-schema-with-middleware"
 ---
 
-يمكننا إنشاء وسيط يتيح لنا **validation (التحقق)** من جسم الطلب باستخدام مخطط Zod.
+يمكننا إنشاء وسيط يتيح لنا **validating (التحقق)** من جسم الطلب باستخدام مخطط Zod.
 
 ```typescript
 const validateBody =
