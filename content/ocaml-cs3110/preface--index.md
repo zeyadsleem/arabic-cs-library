@@ -4,7 +4,7 @@ lang: ar
 source: https://cs3110.github.io/textbook/chapters/preface/about.html
 ---
 
-## عن هذا الكتاب {#about-this-book}
+## About This Book (عن هذا الكتاب) {#about-this-book}
 
 **الإبلاغ عن الأخطاء.** إذا وجدت خطأً، فيرجى الإبلاغ عنه! أو إذا كانت لديك اقتراح حول كيفية إعادة كتابة جزء من الكتاب، فأخبرنا بذلك. ما عليك سوى الانتقال إلى صفحة الكتاب التي تريد تقديم اقتراح بشأنها، والنقر على أيقونة GitHub (التي تبدو كقطة) قرب أعلى يمين الصفحة، ثم النقر على «فتح مسألة» (open issue) أو «اقتراح تعديل» (suggest edit). الخيار الأخير أثقل قليلًا، لأنه يتطلب منك تفرّع مستودع الكتاب (fork) على GitHub. لكن بالنسبة للتعديلات الطفيفة فسيُقدَّر ذلك وسيؤدي إلى تبنّي الاقتراحات بسرعة أكبر.
 
@@ -60,7 +60,7 @@ Hello world!
 
 **PDF.** يتوفر [إصدار PDF كامل من هذا الكتاب](https://cs3110.github.io/textbook/ocaml_programming.pdf). وهو لا يحتوي على الفيديوهات المضمّنة أو التعليقات أو الميزات الأخرى التي يتمتع بها إصدار HTML. وقد يحتوي أيضًا على أخطاء في التنضيد. في الوقت الحالي، لا يتوفر إصدار للأجهزة اللوحية (ePub، إلخ)، لكن معظم الأجهزة اللوحية تتيح لك استيراد ملفات PDF.
 
-## تثبيت OCaml {#installing-ocaml}
+## Installing OCaml (تثبيت OCaml) {#installing-ocaml}
 
 إذا كانت كل حاجتك هي متابعة أمثلة الشيفرة في هذا الكتاب، فلست مضطرًا فعليًا إلى تثبيت OCaml! فالشيفرة في كل صفحة قابلة للتنفيذ في متصفحك، كما ورد سابقًا في هذا [التصدير](https://cs3110.github.io/book/ocaml-cs3110/preface/index).
 
@@ -83,7 +83,7 @@ Hello world!
 
 لنبدأ!
 
-### بيئة تطوير Unix {#unix-development-environment}
+### Unix Development Environment (بيئة تطوير Unix) {#unix-development-environment}
 
 مهم
 
@@ -172,7 +172,7 @@ sudo apt install -y zip unzip build-essential
 
 نوصي بتخزين أعمال تطوير OCaml في دليلك الرئيسي في Ubuntu، لا في دليلك الرئيسي في Windows. وضمنيًا، توصي Microsoft بذلك أيضًا في الدليل المشار إليه للتو.
 
-### تثبيت OPAM {#install-opam}
+### Install OPAM (تثبيت OPAM) {#install-opam}
 
 **Mac.** إذا كنت تستخدم Homebrew، فنفّذ هذا الأمر:
 
@@ -194,7 +194,7 @@ sudo apt install opam
 
 **Linux.** اتبع [التعليمات الخاصة بتوزيعتك](https://opam.ocaml.org/doc/Install.html).
 
-### تهيئة OPAM {#initialize-opam}
+### Initialize OPAM (تهيئة OPAM) {#initialize-opam}
 
 تحذير
 
@@ -222,7 +222,7 @@ opam init --bare -a -y --disable-sandboxing
 
 من الضروري تعطيل العزل الرملي (sandboxing) بسبب [مشكلة تتعلق بـ OPAM وWSL1](https://github.com/ocaml/opam-repository/issues/12050).
 
-### إنشاء تبديل OPAM {#create-an-opam-switch}
+### Create an OPAM Switch (إنشاء تبديل OPAM) {#create-an-opam-switch}
 
 *التبديل* (switch) هو تثبيت مسمّى لـ OCaml بإصدار معيّن من المصرّف ومجموعة معيّنة من الحزم. يمكنك امتلاك العديد من التبديلات، وحسنًا، التبديل بينها — ومن هنا جاءت التسمية. أنشئ تبديلًا لمقرر CS 3110 لهذا الفصل الدراسي بتنفيذ هذا الأمر:
 
@@ -296,7 +296,7 @@ utop
 
 طريقة أسرع للخروج هي كتابة Control+D.
 
-### التحقق المزدوج من OCaml {#double-check-ocaml}
+### Double-Check OCaml (التحقق المزدوج من OCaml) {#double-check-ocaml}
 
 إذا واجهت أي مشكلة في التثبيت، فاتبع تعليمات التحقق المزدوج هذه. بعضها يكرر الملاحظات التي قدمناها أعلاه، لكننا جمعناها كلها هنا في مكان واحد للمساعدة في تشخيص أي مشكلات.
 
@@ -343,7 +343,7 @@ utop
 
 الإضافات المسماة ببساطة «OCaml» أو «OCaml and Reason IDE» ليست هي الصحيحة. فكلتاهما قديمة ولم يعد مطوروها يصونونها.
 
-### التحقق المزدوج من VS Code {#double-check-vs-code}
+### Double-Check VS Code (التحقق المزدوج من VS Code) {#double-check-vs-code}
 
 لنتأكد من أن دعم OCaml في VS Code يعمل.
 
@@ -386,7 +386,7 @@ let x : int = 3110
 
 أثناء استكشاف أي مشكلات في VS Code، **لا تكتب أي مسارات كتابةً صريحة** في ملف إعدادات VS Code، بغض النظر عن أي نصائح قد تجدها على الإنترنت. فتلك مسكّن مؤقت، لا علاج للمشكلة الجوهرية الحقيقية. والأرجح بكثير أن المشكلة الحقيقية تتعلق ببيئة OCaml، ويمكنك التحقيق فيها باستخدام تعليمات التحقق المزدوج من OCaml أعلاه.
 
-### إعدادات VS Code {#vs-code-settings}
+### VS Code Settings (إعدادات VS Code) {#vs-code-settings}
 
 نوصي بتعديل بعض إعدادات المحرر. افتح ملف إعدادات المستخدم بصيغة JSON عبر (i) الانتقال إلى View → Command Palette، و(ii) كتابة «user settings json»، و(iii) اختيار Open User Settings (JSON). سترى ملف JSON قد يحتوي بالفعل على بعض الإعدادات. وإذا كان كذلك، فسيبدو هكذا:
 
@@ -411,7 +411,7 @@ let x : int = 3110
 
 احفظ الملف وأغلق التبويب.
 
-### استخدام VS Code تعاونيًا {#using-vs-code-collaboratively}
+### Using VS Code Collaboratively (استخدام VS Code تعاونيًا) {#using-vs-code-collaboratively}
 
 تجعل إضافة Live Share في VS Code التعاون على الشيفرة مع أشخاص آخرين أمرًا سهلًا وممتعًا. يمكنكم تحرير الشيفرة معًا كالتعاون داخل مستند Google. وهي تدعم حتى قناة صوتية مشتركة، فلا حاجة إلى بدء مكالمة Zoom منفصلة. لتثبيت Live Share واستخدامها، اتبع [البرنامج التعليمي من Microsoft](https://learn.microsoft.com/en-us/visualstudio/liveshare/).
 
