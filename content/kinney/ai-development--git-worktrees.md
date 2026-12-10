@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/ai-development/git-worktrees"
 
 تتيح [أشجار عمل Git](https://git-scm.com/docs/git-worktree) لمستودع واحد أن يملك عدة أدلة عمل مُستخرَجة عند فروع مختلفة. وهي مفيدة مع الوكلاء لأن الوكلاء يُنتجون تغييرات في الملفات، وتغييرات الملفات تحتاج إلى عزل.
 
-## لماذا تساعد أشجار العمل
+## Why Worktrees Help (لماذا تساعد أشجار العمل)
 
 استخدم أشجار العمل عندما:
 
@@ -15,7 +15,7 @@ source: "https://stevekinney.com/courses/ai-development/git-worktrees"
 - تحتاج فرعًا نظيفًا للمراجعة بينما يستمر العمل المحلي في مكان آخر.
 - تريد مقارنة مسارَي تنفيذ دون استخدام stash.
 
-## الأوامر الأساسية
+## Basic Commands (الأوامر الأساسية)
 
 ```bash
 git worktree add ../project-feature feature/agent-experiment
@@ -36,7 +36,7 @@ claude
 agent
 ```
 
-## انضباط المراجعة
+## Review Discipline (انضباط المراجعة)
 
 تعزل شجرة العمل الملفات. لكنها لا تُثبت الصحّة. قبل دمج العمل القادم من أي فرع أنشأه وكيل:
 
