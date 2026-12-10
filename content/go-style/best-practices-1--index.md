@@ -4,17 +4,17 @@ lang: ar
 source: https://google.github.io/styleguide/go/best-practices
 ---
 
-## نبذة
+## About (نبذة)
 
 يوثّق هذا الملف **إرشادات حول كيفية تطبيق دليل أسلوب Go على أفضل وجه**. هذه الإرشادات موجّهة إلى المواقف الشائعة التي تتكرّر كثيرًا، لكنها قد لا تنطبق في كل الظروف. وحيثما أمكن، تُناقَش عدة مقاربات بديلة إلى جانب الاعتبارات التي تدخل في قرار متى نطبّقها ومتى لا نطبّقها.
 
 راجع [النظرة العامة](https://google.github.io/styleguide/go/index#about) للاطلاع على المجموعة الكاملة من وثائق دليل الأسلوب.
 
-## التسمية {#naming}
+## Naming (التسمية) {#naming}
 
-### أسماء الدوال والطرائق
+### Function and method names (أسماء الدوال والطرائق)
 
-#### تجنّب التكرار
+#### Avoid repetition (تجنّب التكرار)
 
 عند اختيار اسم لدالة أو طريقة، ضع في اعتبارك السياق الذي سيُقرأ فيه الاسم. خذ بعين الاعتبار التوصيات التالية لتجنّب [التكرار](/book/go-style/decisions-2/index) المفرط في موضع الاستدعاء:
 
@@ -80,7 +80,7 @@ func (c *Config) WriteTextTo(w io.Writer) (int64, error)
 func (c *Config) WriteBinaryTo(w io.Writer) (int64, error)
 ```
 
-#### اصطلاحات التسمية
+#### Naming conventions (اصطلاحات التسمية)
 
 هناك بعض الاصطلاحات الشائعة الأخرى عند اختيار أسماء الدوال والطرائق:
 
@@ -123,7 +123,7 @@ func (c *Config) Marshal() ([]byte, error)
 func (c *Config) MarshalText() (string, error)
 ```
 
-### حزم البدائل الاختبارية والدوال المساعدة {#naming-doubles}
+### Test double and helper packages (حزم البدائل الاختبارية والدوال المساعدة) {#naming-doubles}
 
 هناك عدة مناهج يمكنك تطبيقها على [تسمية](/book/go-style/guide/index#naming) الحزم والأنواع التي توفّر دوال اختبار مساعدة، وبخاصة [البدائل الاختبارية](https://abseil.io/resources/swe-book/html/ch13.html#basic_concepts). قد يكون البديل الاختباري بديلًا صوريًا (stub) أو مزيّفًا (fake) أو محاكيًا (mock) أو جاسوسًا (spy).
 
@@ -152,7 +152,7 @@ type Service struct {
 func (s *Service) Charge(c *Card, amount money.Money) error { /* omitted */ }
 ```
 
-#### إنشاء حزم مساعدة للاختبار {#naming-doubles-helper-package}
+#### Creating test helper packages (إنشاء حزم مساعدة للاختبار) {#naming-doubles-helper-package}
 
 افترض أنك تريد إنشاء حزمة تحتوي على بدائل اختبارية لأخرى. سنستخدم `package creditcard` (من الأعلى) في هذا المثال:
 
@@ -165,7 +165,7 @@ package creditcardtest
 
 ما لم يُذكر خلاف ذلك صراحةً، فإن جميع الأمثلة في الأقسام التالية موجودة في `package creditcardtest`.
 
-#### الحالة البسيطة
+#### Simple case (الحالة البسيطة)
 
 تريد إضافة مجموعة من البدائل الاختبارية لـ `Service`. ولأن `Card` نوع بيانات بسيط فعليًا، شبيه برسالة Protocol Buffer، فلا يحتاج إلى معالجة خاصة في الاختبارات، ومن ثمّ لا حاجة إلى بديل له. وإذا كنت تتوقّع بدائل اختبارية لنوع واحد فقط (مثل `Service`)، فيمكنك اتباع مقاربة موجزة في تسمية البدائل:
 
@@ -203,7 +203,7 @@ go_library(
 
 - [Go Tip #42: Authoring a Stub for Testing](https://google.github.io/styleguide/go/index.html#gotip)
 
-#### سلوكيات متعددة للبديل الاختباري
+#### Multiple test double behaviors (سلوكيات متعددة للبديل الاختباري)
 
 عندما لا يكفي نوع واحد من البدائل الصورية (مثلًا، تحتاج أيضًا إلى بديل يفشل دائمًا)، نوصي بتسمية البدائل وفقًا للسلوك الذي تحاكيه. هنا نعيد تسمية `Stub` إلى `AlwaysCharges` ونقدّم بديلًا صوريًا جديدًا باسم `AlwaysDeclines`:
 
@@ -219,7 +219,7 @@ func (AlwaysDeclines) Charge(*creditcard.Card, money.Money) error {
 }
 ```
 
-#### بدائل متعددة لأنواع متعددة
+#### Multiple doubles for multiple types (بدائل متعددة لأنواع متعددة)
 
 لكن افترض الآن أن `package creditcard` يحتوي على أنواع متعددة يستحق كل منها إنشاء بديل له، كما يظهر أدناه مع `Service` و`StoredValue`:
 
@@ -251,7 +251,7 @@ type StubStoredValue struct{}
 func (StubStoredValue) Credit(*creditcard.Card, money.Money) error { return nil }
 ```
 
-#### المتغيّرات المحلية في الاختبارات
+#### Local variables in tests (المتغيّرات المحلية في الاختبارات)
 
 عندما تشير متغيّرات في اختباراتك إلى بدائل، فاختر اسمًا يميّز البديل تمييزًا واضحًا عن أنواع الإنتاج الأخرى بناءً على السياق. تأمّل بعض الشيفرة الإنتاجية التي تريد اختبارها:
 
@@ -320,7 +320,7 @@ func TestProcessor(t *testing.T) {
 }
 ```
 
-### التظليل
+### Shadowing (التظليل)
 
 **ملاحظة:** يستخدم هذا الشرح مصطلحين غير رسميين هما *الدوس* (stomping) و*التظليل* (shadowing). وهما ليسا مفهومين رسميين في مواصفة لغة Go.
 
@@ -401,7 +401,7 @@ func LongFunction() {
 }
 ```
 
-### حزم الأدوات المساعدة
+### Util packages (حزم الأدوات المساعدة)
 
 تمتلك حزم Go اسمًا محدَّدًا في تصريح `package`، منفصلًا عن مسار الاستيراد. واسم الحزمة أهمّ للقابلية للقراءة من المسار.
 
@@ -425,7 +425,7 @@ _, err := f.Seek(0, common.SeekStart)
 b := helper.Marshal(curve, x, y)
 ```
 
-## حجم الحزمة {#package-size}
+## Package size (حجم الحزمة) {#package-size}
 
 إذا كنت تتساءل عن الحجم الذي ينبغي أن تكون عليه حزم Go لديك، وعمّا إذا كان ينبغي وضع الأنواع المرتبطة في الحزمة نفسها أم تقسيمها إلى حزم مختلفة، فإن نقطة انطلاق جيدة هي [تدوينة Go حول أسماء الحزم](https://go.dev/blog/package-names). فرغم عنوان التدوينة، فهي ليست عن التسمية وحدها. إذ تحتوي على بعض التلميحات المفيدة وتستشهد بعدة مقالات ومحاضرات نافعة.
 
@@ -461,9 +461,9 @@ b := helper.Marshal(curve, x, y)
 - [Organizing Go Code (Blog Post)](https://go.dev/blog/organizing-go-code)
 - [Organizing Go Code (Presentation)](https://go.dev/talks/2014/organizeio.slide)
 
-## الاستيراد
+## Imports (الاستيراد)
 
-### رسائل Protocol Buffer والبدائل الصورية
+### Protocol Buffer Messages and Stubs (رسائل Protocol Buffer والبدائل الصورية)
 
 تُعامَل استيرادات مكتبة Proto بشكل مختلف عن استيرادات Go القياسية نظرًا لطبيعتها العابرة للغات. ويستند اصطلاح إعادة تسمية استيرادات proto إلى القاعدة التي أنشأت الحزمة:
 
@@ -491,11 +491,11 @@ import (
 
 **ملاحظة:** شجّعت الإرشادات السابقة على أسماء قصيرة جدًا مثل «xpb» أو حتى «pb» فقط. وينبغي أن تفضّل الشيفرة الجديدة أسماء أكثر وصفًا. أما الشيفرة الموجودة التي تستخدم أسماء قصيرة فلا ينبغي استخدامها كمثال، لكنها لا تحتاج إلى تغيير.
 
-### ترتيب الاستيراد
+### Import ordering (ترتيب الاستيراد)
 
 راجع [قرارات أسلوب Go: تجميع الاستيراد](/book/go-style/decisions-2/index).
 
-## معالجة الأخطاء
+## Error handling (معالجة الأخطاء)
 
 في Go، [الأخطاء قيم](https://go.dev/blog/errors-are-values)؛ تُنشئها الشيفرة وتستهلكها الشيفرة. ويمكن أن تكون الأخطاء:
 
@@ -523,7 +523,7 @@ import (
 - [GoTip #48: Error Sentinel Values](https://google.github.io/styleguide/go/index.html#gotip)
 - [GoTip #13: Designing Errors for Checking](https://google.github.io/styleguide/go/index.html#gotip)
 
-### بنية الخطأ {#error-structure}
+### Error structure (بنية الخطأ) {#error-structure}
 
 إذا كان على المستدعين استجواب الخطأ (مثل التمييز بين حالات خطأ مختلفة)، فامنح قيمة الخطأ بنية تتيح القيام بذلك برمجيًا بدلًا من أن يقوم المستدعي بمطابقة السلاسل النصية. وتنطبق هذه النصيحة على شيفرة الإنتاج وكذلك على الاختبارات التي تهتم بحالات خطأ مختلفة.
 
@@ -596,7 +596,7 @@ func handlePet(...) {
 
 يمكن استخدام بنى أخطاء أخرى حسب الاقتضاء، مثل بنية خاصة بالمشروع تحتوي على رمز خطأ وسلسلة تفاصيل. وتُعدّ [الحزمة `status`](https://pkg.go.dev/google.golang.org/grpc/status) تغليفًا شائعًا؛ وإذا اخترت هذه المقاربة (ولستَ ملزمًا بها)، فاستخدم [رموزًا قياسية](https://pkg.go.dev/google.golang.org/grpc/codes). راجع [Go Tip #89: When to Use Canonical Status Codes as Errors](https://google.github.io/styleguide/go/index.html#gotip) لمعرفة ما إذا كان استخدام رموز الحالة هو الخيار الصحيح.
 
-### إضافة معلومات إلى الأخطاء {#error-extra-info}
+### Adding information to errors (إضافة معلومات إلى الأخطاء) {#error-extra-info}
 
 عند إضافة معلومات إلى الأخطاء، تجنّب المعلومات الزائدة التي يوفّرها الخطأ الأساسي بالفعل. فمثلًا، تتضمّن حزمة `os` بالفعل معلومات المسار في أخطائها.
 
@@ -696,7 +696,7 @@ func (s *Server) internalFunction(ctx context.Context) error {
 - [اصطلاحات توثيق الأخطاء](#documentation-conventions-errors)
 - [Blog post on error wrapping](https://blog.golang.org/go1.13-errors)
 
-### موضع %w في الأخطاء
+### Placement of %w in errors (موضع %w في الأخطاء)
 
 فضّل وضع `%w` في نهاية سلسلة الخطأ *إذا* كنت ستستخدم [تغليف الخطأ](https://go.dev/blog/go1.13-errors) مع صيغة التنسيق `%w`.
 
@@ -752,7 +752,7 @@ fmt.Println(err3) // err3-1 err2-1 err1 err2-2 err3-2
 
 لذلك، ولكي يعكس نصّ الخطأ بنية سلسلة الأخطاء، فضّل وضع صيغة `%w` في النهاية بالشكل `[...]: %w`.
 
-#### موضع الخطأ العلامي
+#### Sentinel error placement (موضع الخطأ العلامي)
 
 وثمّة استثناء لهذه القاعدة عند تغليف الأخطاء العلامية. فالخطأ العلامي (sentinel error) هو خطأ يعمل كتصنيف أساسي لفشل ما. ويساعد ذلك الملاحظين على فهم طبيعة الفشل بسرعة (مثل «not found» أو «invalid argument») دون الحاجة إلى تحليل رسالة الخطأ بأكملها. ومن المفيد تحديد نوع الخطأ في أقرب موضع ممكن في سلسلة الخطأ.
 
@@ -796,7 +796,7 @@ err2 := fmt.Errorf("couldn't find fortune database: %v: %w", err, ErrInternal)
 - [Go Tip #48: Error Sentinel Values](https://google.github.io/styleguide/go/index.html#gotip)
 - [Go Tip #106: Error Naming Conventions](https://google.github.io/styleguide/go/index.html#gotip)
 
-### تسجيل الأخطاء {#error-logging}
+### Logging errors (تسجيل الأخطاء) {#error-logging}
 
 تحتاج الدوال أحيانًا إلى إخبار نظام خارجي بخطأ ما دون نشره إلى مستدعيها. ويُعدّ التسجيل خيارًا واضحًا هنا؛ لكن كن واعيًا بما تسجّله من أخطاء وكيفية تسجيلها.
 
@@ -806,7 +806,7 @@ err2 := fmt.Errorf("couldn't find fortune database: %v: %w", err, ErrInternal)
 - استخدم `log.Error` باعتدال. فتسجيل مستوى ERROR يسبّب تفريغًا (flush) وهو أكثر كلفة من مستويات التسجيل الأدنى. وقد يكون لذلك تأثير أداء خطير على شيفرتك. وعند الاختيار بين مستويي error وwarning، ضع في اعتبارك أفضل ممارسة تقول إن الرسائل عند مستوى error ينبغي أن تكون قابلة للتنفيذ وليست «أكثر خطورة» من التحذير فحسب.
 - داخل Google، لدينا أنظمة مراقبة يمكن إعدادها لتنبيه أكثر فعالية من الكتابة إلى ملف سجلّ والأمل في أن يلاحظه أحدهم. وهذا مشابه لكنه ليس مطابقًا لـ[الحزمة `expvar`](https://pkg.go.dev/expvar) في المكتبة القياسية.
 
-#### مستويات الإسهاب المخصّصة
+#### Custom verbosity levels (مستويات الإسهاب المخصّصة)
 
 استفد من التسجيل المُسهب ([`log.V`](https://pkg.go.dev/github.com/golang/glog#V)). ويمكن أن يكون التسجيل المُسهب مفيدًا في التطوير والتتبّع. وقد يكون وضع اصطلاح لمستويات الإسهاب مفيدًا. على سبيل المثال:
 
@@ -833,11 +833,11 @@ for _, sql := range queries {
 log.V(2).Infof("Handling %v", sql.Explain())
 ```
 
-### تهيئة البرنامج
+### Program initialization (تهيئة البرنامج)
 
 ينبغي نشر أخطاء تهيئة البرنامج (مثل الأعلام والإعدادات غير الصحيحة) إلى الأعلى نحو `main`، التي ينبغي أن تستدعي `log.Exit` مع خطأ يشرح كيفية إصلاح الخطأ. وفي هذه الحالات، لا ينبغي عمومًا استخدام `log.Fatal`، لأن تتبّع المكدّس الذي يشير إلى موضع الفحص ليس مرجّحًا أن يكون مفيدًا مثل رسالة قابلة للتنفيذ من صنع الإنسان.
 
-### فحوص البرنامج وحالات الذعر {#checks-and-panics}
+### Program checks and panics (فحوص البرنامج وحالات الذعر) {#checks-and-panics}
 
 كما ورد في [القرار ضد استخدام الذعر](https://google.github.io/styleguide/go/decisions#dont-panic)، ينبغي أن تُبنى معالجة الأخطاء القياسية حول قيم الأخطاء المُعادة. وينبغي أن تفضّل المكتبات إعادة خطأ إلى المستدعي بدلًا من إجهاض البرنامج، وبخاصة في الأخطاء العابرة.
 
@@ -847,7 +847,7 @@ log.V(2).Infof("Handling %v", sql.Explain())
 
 **ملاحظة:** يخالف [خادم `net/http`](https://pkg.go.dev/net/http#Server) القياسي هذه النصيحة ويستعيد حالات الذعر من معالِجات الطلبات. ويُجمع المهندسون ذوو الخبرة في Go على أن ذلك كان خطأً تاريخيًا. وإذا أخذت عيّنة من سجلّات الخوادم في تطبيقات مكتوبة بلغات أخرى، فمن الشائع أن تجد تتبّعات مكدّس كبيرة تُركت دون معالجة. تجنّب هذا المطبّ في خوادمك.
 
-### متى نستخدم الذعر
+### When to panic (متى نستخدم الذعر)
 
 تُصدر المكتبة القياسية حالات ذعر عند إساءة استخدام الواجهة البرمجية. فمثلًا، يُصدر [`reflect`](https://pkg.go.dev/reflect) حالة ذعر في كثير من الحالات التي يُوصَل فيها إلى قيمة بطريقة تدلّ على أنها أُسيء تفسيرها. وهذا مشابه لحالات الذعر الناتجة عن أخطاء جوهرية في اللغة مثل الوصول إلى عنصر في شريحة خارج الحدود. وينبغي أن تكتشف مراجعة الشيفرة والاختبارات مثل هذه العلل، التي لا يُتوقّع ظهورها في شيفرة الإنتاج. وتعمل حالات الذعر هذه كفحوص ثوابت لا تعتمد على مكتبة، لأن المكتبة القياسية لا تملك وصولًا إلى [حزمة `log` متعددة المستويات](/book/go-style/decisions-2/index) التي تستخدمها قاعدة شيفرة Google.
 
@@ -908,15 +908,15 @@ func answer(i int) string {
 - [Defer, Panic, and Recover](https://go.dev/blog/defer-panic-and-recover)
 - [On the uses and misuses of panics in Go](https://eli.thegreenplace.net/2018/on-the-uses-and-misuses-of-panics-in-go/)
 
-## التوثيق {#documentation}
+## Documentation (التوثيق) {#documentation}
 
-### الاصطلاحات {#documentation-conventions}
+### Conventions (الاصطلاحات) {#documentation-conventions}
 
 يوسّع هذا القسم قسم [التعليقات](/book/go-style/decisions-2/index) في وثيقة القرارات.
 
 شيفرة Go الموثّقة بأسلوب مألوف أسهل قراءةً وأقل عرضة لسوء الاستخدام من شيفرة موثّقة توثيقًا خاطئًا أو غير موثّقة على الإطلاق. وتظهر [الأمثلة](/book/go-style/decisions-2/index) القابلة للتشغيل في Godoc وCode Search، وهي طريقة ممتازة لشرح كيفية استخدام شيفرتك.
 
-#### المعاملات والإعدادات
+#### Parameters and configuration (المعاملات والإعدادات)
 
 لا يلزم تعداد كل معامل في التوثيق. وينطبق ذلك على:
 
@@ -959,7 +959,7 @@ func Sprintf(format string, data ...any) string
 - [GoTip #41: Identify Function Call Parameters](https://google.github.io/styleguide/go/index.html#gotip)
 - [GoTip #51: Patterns for Configuration](https://google.github.io/styleguide/go/index.html#gotip)
 
-#### السياقات {#contexts}
+#### Contexts (السياقات) {#contexts}
 
 من المفهوم ضمنًا أن إلغاء وسيط السياق يقطع الدالة التي مُرِّر إليها. وإذا كان بإمكان الدالة إعادة خطأ، فمن المتعارف عليه أن يكون `ctx.Err()`.
 
@@ -1023,7 +1023,7 @@ func Principal(ctx context.Context) (name string, ok bool)
 
 **تحذير:** تجنّب تصميم واجهات برمجية تفرض مثل هذه المطالب على مستدعيها (مثل ألّا يكون للسياق موعد نهائي). وما سبق مجرد مثال على كيفية توثيق ذلك إذا لم يمكن تجنّبه، وليس تأييدًا للنمط.
 
-#### التزامن
+#### Concurrency (التزامن)
 
 يفترض مستخدمو Go أن العمليات القرائية مفهوميًا آمنة للاستخدام المتزامن ولا تتطلّب مزامنة إضافية.
 
@@ -1097,7 +1097,7 @@ type Watcher interface {
 
 لماذا؟ لأن كون الواجهة البرمجية آمنة للاستخدام من عدة كوروتينات هو جزء من عقدها.
 
-#### التنظيف
+#### Cleanup (التنظيف)
 
 وثّق أي متطلبات تنظيف صريحة تتضمّنها الواجهة البرمجية. وإلا فلن يستخدم المستدعون الواجهة استخدامًا صحيحًا، ما يؤدي إلى تسرّبات الموارد وعلل أخرى محتملة.
 
@@ -1135,7 +1135,7 @@ func (c *Client) Get(url string) (resp *Response, err error)
 
 - [GoTip #110: Don’t Mix Exit With Defer](https://google.github.io/styleguide/go/index.html#gotip)
 
-#### الأخطاء {#documentation-conventions-errors}
+#### Errors (الأخطاء) {#documentation-conventions-errors}
 
 وثّق قيم الأخطاء العلامية المهمة أو أنواع الأخطاء التي تُعيدها دوالك إلى المستدعين، حتى يتوقّع المستدعون أنواع الحالات التي يمكنهم معالجتها في شيفرتهم.
 
@@ -1190,11 +1190,11 @@ package os
 - [Go Tip #106: Error Naming Conventions](https://google.github.io/styleguide/go/index.html#gotip)
 - [Go Tip #89: When to Use Canonical Status Codes as Errors](https://google.github.io/styleguide/go/index.html#gotip)
 
-### المعاينة
+### Preview (المعاينة)
 
 تتضمّن Go [خادم توثيق](https://pkg.go.dev/golang.org/x/pkgsite/cmd/pkgsite). ويُنصَح بمعاينة التوثيق الذي تنتجه شيفرتك قبل عملية مراجعة الشيفرة وأثناءها. ويساعد ذلك على التحقق من أن [تنسيق godoc](#godoc-formatting) يُعرض عرضًا صحيحًا.
 
-### تنسيق godoc {#godoc-formatting}
+### Godoc formatting (تنسيق godoc) {#godoc-formatting}
 
 يوفّر [Godoc](https://pkg.go.dev/) بعض الصيغ المحددة [لتنسيق التوثيق](https://go.dev/doc/comment).
 
@@ -1262,7 +1262,7 @@ func ExampleConfig_WriteTo() {
 // Headings come with autogenerated anchor tags for easy linking.
 ```
 
-### تعزيز الإشارة
+### Signal boosting (تعزيز الإشارة)
 
 أحيانًا يبدو سطر من الشيفرة كشيء مألوف، لكنه في الحقيقة ليس كذلك. ومن أفضل الأمثلة على ذلك فحص `err == nil` (لأن `err != nil` أكثر شيوعًا بكثير). والفحصان الشرطيان التاليان يصعب تمييزهما:
 
@@ -1291,9 +1291,9 @@ if err := doSomething(); err == nil { // if NO error
 
 فيلفت التعليق الانتباه إلى الفرق في الشرط.
 
-## تصريحات المتغيّرات
+## Variable declarations (تصريحات المتغيّرات)
 
-### التهيئة
+### Initialization (التهيئة)
 
 من أجل الاتساق، فضّل `:=` على `var` عند تهيئة متغيّر جديد بقيمة غير صفرية.
 
@@ -1307,7 +1307,7 @@ i := 42
 var i = 42
 ```
 
-### تصريح المتغيّرات بقيم صفرية {#vardeclzero}
+### Declaring variables with zero values (تصريح المتغيّرات بقيم صفرية) {#vardeclzero}
 
 تستخدم التصريحات التالية [القيمة الصفرية](https://golang.org/ref/spec#The_zero_value):
 
@@ -1388,7 +1388,7 @@ var msg = pb.Bar{}
 > **مهم:** يجب تهيئة أنواع الخرائط تهيئةً صريحة قبل أن يمكن تعديلها. غير أن القراءة من خرائط ذات قيمة صفرية أمر لا بأس به إطلاقًا.
 > > بالنسبة إلى أنواع الخرائط والشرائح، إذا كانت الشيفرة حساسة للأداء بشكل خاص وإذا كنت تعرف الأحجام مسبقًا، فراجع قسم [تلميحات الحجم](#vardeclsize).
 
-### المركّبات الحرفية {#vardeclcomposite}
+### Composite literals (المركّبات الحرفية) {#vardeclcomposite}
 
 التصريحات التالية هي تصريحات [مركّبات حرفية](https://golang.org/ref/spec#Composite_literals):
 
@@ -1416,7 +1416,7 @@ var (
 )
 ```
 
-### تلميحات الحجم {#vardeclsize}
+### Size hints (تلميحات الحجم) {#vardeclsize}
 
 التصريحات التالية تستفيد من تلميحات الحجم لتخصيص السعة مسبقًا:
 
@@ -1438,7 +1438,7 @@ var (
 
 **تحذير:** قد يؤدي تخصيص ذاكرة أكثر من حاجتك إلى إهدار الذاكرة في الأسطول (fleet) أو حتى الإضرار بالأداء. وعند الشك، راجع [GoTip #3: Benchmarking Go Code](https://google.github.io/styleguide/go/index.html#gotip) وارجع افتراضيًا إلى [تهيئة صفرية](#vardeclzero) أو [تصريح بمركّب حرفي](#vardeclcomposite).
 
-### اتجاه القناة
+### Channel direction (اتجاه القناة)
 
 حدّد [اتجاه القناة](https://go.dev/ref/spec#Channel_types) حيث أمكن.
 
