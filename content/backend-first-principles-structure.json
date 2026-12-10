@@ -510,6 +510,45 @@
           "order": 3
         }
       ]
+    },
+    {
+      "key": "security",
+      "title": "Backend Security: Everything You Need to Know",
+      "titleAr": "أمن الخلفية: ما تحتاج معرفته كله",
+      "order": 19,
+      "sourceUrl": "https://www.youtube.com/watch?v=xB1C1xZZW4k",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "الأمن طريقة تفكير لا قائمة تحقّق",
+          "order": 0
+        },
+        {
+          "slug": "injection",
+          "title": "حين يصير المدخل شيفرة: الحقن",
+          "order": 1
+        },
+        {
+          "slug": "passwords",
+          "title": "تخزين كلمات المرور: التجزئة وكلفتها",
+          "order": 2
+        },
+        {
+          "slug": "sessions-and-tokens",
+          "title": "الجلسات والتوكنات وكم تعيش",
+          "order": 3
+        },
+        {
+          "slug": "authorization",
+          "title": "الصلاحيات: الملكية والأدوار والمنع افتراضيًّا",
+          "order": 4
+        },
+        {
+          "slug": "browser-and-config",
+          "title": "سطح المتصفّح وسوء الإعداد والدفاع بالطبقات",
+          "order": 5
+        }
+      ]
     }
   ]
 }
