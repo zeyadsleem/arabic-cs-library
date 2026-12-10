@@ -70,6 +70,12 @@
       "firstSection": "preface"
     },
     {
+      "en": "automatic memory",
+      "ar": "الذاكرة التلقائية",
+      "firstPage": "vm-api--index",
+      "firstSection": "14.1"
+    },
+    {
       "en": "B-trees",
       "ar": "أشجار B",
       "firstPage": "intro--index",
@@ -452,6 +458,12 @@
       "ar": "الذاكرة",
       "firstPage": "intro--index",
       "firstSection": "2"
+    },
+    {
+      "en": "memory leak",
+      "ar": "تسرّب الذاكرة",
+      "firstPage": "vm-api--index",
+      "firstSection": "14.4"
     },
     {
       "en": "metric",
@@ -909,6 +921,12 @@
       "ar": "المكدّس",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.1"
+    },
+    {
+      "en": "stack memory",
+      "ar": "ذاكرة المكدّس",
+      "firstPage": "vm-api--index",
+      "firstSection": "14.1"
     },
     {
       "en": "stack pointer",
