@@ -763,6 +763,45 @@
           "order": 4
         }
       ]
+    },
+    {
+      "key": "testing",
+      "title": "Testing for Backend Engineers: mocks, TDD and coverage",
+      "titleAr": "الاختبار لمهندسي الخلفية: البدائل والتطوير المدفوع بالاختبار والتغطية",
+      "order": 26,
+      "sourceUrl": "https://www.youtube.com/watch?v=HgVrfHX92y4",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "غاية الاختبار: منع الارتداد",
+          "order": 0
+        },
+        {
+          "slug": "unit-and-integration",
+          "title": "الوحدة والتكامل والطرفان",
+          "order": 1
+        },
+        {
+          "slug": "fakes-and-mocks",
+          "title": "البدائل الخمسة والتحقّق من الحالة",
+          "order": 2
+        },
+        {
+          "slug": "injection-db-and-time",
+          "title": "حقن التبعيات وقاعدة البيانات والزمن",
+          "order": 3
+        },
+        {
+          "slug": "tdd",
+          "title": "التطوير المدفوع بالاختبار",
+          "order": 4
+        },
+        {
+          "slug": "coverage-and-mutation",
+          "title": "التغطية واختبار الطفرات والتعقيد",
+          "order": 5
+        }
+      ]
     }
   ]
 }
