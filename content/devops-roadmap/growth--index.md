@@ -1,9 +1,9 @@
 ---
-title: "النمو المهني والمواضيع المتقدّمة"
+title: "Career Growth and Advanced Topics (النمو المهني والمواضيع المتقدّمة)"
 lang: ar
 source: https://devopsroadmap.io/growth
 ---
 
-# النمو المهني والمواضيع المتقدّمة
+# Career Growth and Advanced Topics (النمو المهني والمواضيع المتقدّمة)
 
 أنت الآن مهندس DevOps، فما المسارات المهنية الأخرى المتقدّمة أو الواعدة؟

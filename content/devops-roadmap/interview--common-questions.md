@@ -1,12 +1,12 @@
 ---
-title: "أسئلة المقابلات الشائعة في DevOps"
+title: "DevOps Common Interview Questions (أسئلة المقابلات الشائعة في DevOps)"
 lang: ar
 source: https://devopsroadmap.io/interview/common-questions
 ---
 
-# أسئلة المقابلات الشائعة في DevOps
+# DevOps Common Interview Questions (أسئلة المقابلات الشائعة في DevOps)
 
-## المقاربة
+## Approach (المقاربة)
 
 التحضير للمقابلة لا يقلّ أهمية عن المعرفة العملية. لذا عليك أن تكون مستعدًّا.
 باتّباع أسلوب MVP الرشيق، ترتبط كل وحدة بأسئلة مقابلات شائعة، لذا ينبغي أن تكون مستعدًّا للمقابلة في أي مرحلة.
@@ -17,7 +17,7 @@ source: https://devopsroadmap.io/interview/common-questions
 أسئلة المقابلات الشائعة أساسية وتُستخدم عادةً في مرحلة المقابلة الفرزية (الترشيح). حالما تنتهي منها، تابع إلى [أسئلة المقابلات القائمة على السيناريو](/book/devops-roadmap/interview/scenario-questions).
 :::
 
-## الوحدة 1 {#module-1}
+## Module 1 (الوحدة 1) {#module-1}
 
 وحدة خارطة الطريق: [مرحبًا بك في عالم DevOps](/book/devops-roadmap/foundations/module-01)
 
@@ -34,7 +34,7 @@ source: https://devopsroadmap.io/interview/common-questions
 - ما العمليات الجوهرية في DevOps من حيث التطوير والبنية التحتية؟
 - ما الفرق بين مهندس DevOps وSRE وCloud وPlatform؟
 
-### المصادر
+### Resources (المصادر)
 
 - [أسئلة مقابلات Turing - Turing](https://www.turing.com/interview-questions/devops)
 - [أسئلة مقابلات Edureka - Edureka](https://www.edureka.co/blog/interview-questions/top-devops-interview-questions/)
@@ -42,7 +42,7 @@ source: https://devopsroadmap.io/interview/common-questions
 
 ---
 
-## الوحدة 2 {#module-2}
+## Module 2 (الوحدة 2) {#module-2}
 
 وحدة خارطة الطريق: [الأساسيات - جوهر DevOps](/book/devops-roadmap/foundations/module-02)
 
@@ -87,7 +87,7 @@ source: https://devopsroadmap.io/interview/common-questions
 - ما الفرق بين الحاويات والمحاكاة الافتراضية (virtualization)؟
 - كيف تبدأ حاوية وتوقفها وتقتلها؟
 
-### المصادر
+### Resources (المصادر)
 
 - [أسئلة مقابلات DevOps - GeeksforGeeks](https://www.geeksforgeeks.org/devops-interview-questions/)
 - [أسئلة مقابلات Linux - GeeksforGeeks](https://www.geeksforgeeks.org/linux-interview-questions/)
@@ -97,7 +97,7 @@ source: https://devopsroadmap.io/interview/common-questions
 
 ---
 
-## الوحدة 3 {#module-3}
+## Module 3 (الوحدة 3) {#module-3}
 
 وحدة خارطة الطريق: [الانطلاق - إرساء القاعدة](/book/devops-roadmap/foundations/module-03)
 
@@ -121,7 +121,7 @@ source: https://devopsroadmap.io/interview/common-questions
 - كيف تمرّر متغيّرات البيئة بين المهام؟
 - كيف تحدّد إصدار مُشغِّل معيّن؟
 
-### المصادر
+### Resources (المصادر)
 
 - [أسئلة مقابلات Turing - Turing](https://www.turing.com/interview-questions/devops)
 - [أسئلة مقابلات Razorops حول GitHub Actions - Razorops](https://razorops.com/blog/top-50-github-actions-interview-question-and-answers/)
@@ -129,7 +129,7 @@ source: https://devopsroadmap.io/interview/common-questions
 
 ---
 
-## الوحدة 4 {#module-4}
+## Module 4 (الوحدة 4) {#module-4}
 
 وحدة خارطة الطريق: [التوسّع - بناء القشرة](/book/devops-roadmap/foundations/module-04)
 
@@ -159,7 +159,7 @@ source: https://devopsroadmap.io/interview/common-questions
 - ما مزايا وعيوب استخدام سحابة عامة مقابل سحابة خاصة؟
 - هل يمكنك وصف دور المحاكاة الافتراضية في الحوسبة السحابية؟
 
-### المصادر
+### Resources (المصادر)
 
 - [أسئلة مقابلات GeeksforGeeks حول Kubernetes - GeeksforGeeks](https://www.geeksforgeeks.org/kubernetes-interview-questions/)
 - [أسئلة مقابلات Razorops حول المراقبة والقابلية للملاحظة - Razorops](https://razorops.com/blog/top-50-monitoring-and-observality-interview-questions-and-answers/)
@@ -167,7 +167,7 @@ source: https://devopsroadmap.io/interview/common-questions
 
 ---
 
-## الوحدة 5 {#module-5}
+## Module 5 (الوحدة 5) {#module-5}
 
 وحدة خارطة الطريق: [التحوّل - إتمام البنية](/book/devops-roadmap/foundations/module-05)
 
@@ -206,7 +206,7 @@ source: https://devopsroadmap.io/interview/common-questions
 - كيف تنفّذ تسجيلًا مركزيًّا؟
 - ما هو التسليم المستمر (Continuous Delivery)؟
 
-### المصادر
+### Resources (المصادر)
 
 - [أسئلة مقابلات DevOps - Simplilearn](https://www.simplilearn.com/tutorials/devops-tutorial/devops-interview-questions)
 - [أسئلة وأجوبة مقابلات Terraform - Simplilearn](https://www.simplilearn.com/terraform-interview-questions-and-answers-article)
@@ -216,7 +216,7 @@ source: https://devopsroadmap.io/interview/common-questions
 
 ---
 
-## الوحدة 6 {#module-6}
+## Module 6 (الوحدة 6) {#module-6}
 
 وحدة خارطة الطريق: [التحسين - واصل التحسّن](/book/devops-roadmap/foundations/module-06)
 
@@ -277,7 +277,7 @@ source: https://devopsroadmap.io/interview/common-questions
 - اشرح كيف يعمل ArgoCD | اشرح خط أنابيب GitOps.
 - كيف يختلف ArgoCD عن أدوات CD الأخرى؟
 
-### المصادر
+### Resources (المصادر)
 
 - [أسئلة مقابلات اختبار الأمن في CI/CD - Razorops](https://razorops.com/blog/top-50-security-testing-in-cicd-interview-questions-and-answers/)
 - [أسئلة مقابلات أمن سلسلة توريد البرمجيات - Practical DevSecOps](https://www.practical-devsecops.com/software-supply-chain-security-interview-questions-and-answers/)
@@ -287,7 +287,7 @@ source: https://devopsroadmap.io/interview/common-questions
 
 ---
 
-## الوحدة 7 {#module-7}
+## Module 7 (الوحدة 7) {#module-7}
 
 وحدة خارطة الطريق: [مشروع التخرّج](/book/devops-roadmap/foundations/module-07)
 
