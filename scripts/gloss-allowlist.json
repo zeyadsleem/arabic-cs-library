@@ -412,5 +412,11 @@
     "page": "content/kinney/figma--dev-mode.md",
     "term": "design specs",
     "reason": "The page labels the hand-off artefacts design specs; the source describes \"detailed information about the design, such as measurements, color codes, font properties\" and never uses the term."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/testing--how-tests-work.md",
+    "term": "expectation library",
+    "reason": "The page glosses the term the source intends, but the source misspells it as \"expectation libary\", so the string is genuinely absent and the page is right."
   }
 ]
