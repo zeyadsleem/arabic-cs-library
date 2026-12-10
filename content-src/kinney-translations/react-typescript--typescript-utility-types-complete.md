@@ -4,9 +4,9 @@ title: "دليل أنواع الأدوات (Utility Types)"
 
 يوفر TypeScript كنزًا من أنواع الأدوات المدمجة التي تجنبك كتابة تحويلات الأنواع (type transformations). اعتبرها المكتبة القياسية على مستوى الأنواع — أدوات جاهزة للتعاملات الشائعة. لنتعرف على كل نوع أداة ونتعلم كيفية إنشاء أنواعنا الخاصة.
 
-## أدوات التعامل مع الكائنات
+## Object utilities (أدوات التعامل مع الكائنات)
 
-### Partial&lt;T&gt;
+### Partial&lt;T&gt; (كل الخصائص اختيارية)
 
 يجعل جميع الخصائص اختيارية:
 
@@ -36,7 +36,7 @@ updateUser('123', { name: 'Alice' }); // ✅ Only updating name
 updateUser('123', {}); // ✅ No updates
 ```
 
-### Required&lt;T&gt;
+### Required&lt;T&gt; (كل الخصائص مطلوبة)
 
 يجعل جميع الخصائص مطلوبة:
 
@@ -61,7 +61,7 @@ function initialize(config: Required<Config>) {
 }
 ```
 
-### Readonly&lt;T&gt;
+### Readonly&lt;T&gt; (للقراءة فقط)
 
 يجعل جميع الخصائص للقراءة فقط:
 
@@ -84,7 +84,7 @@ function processState(state: Readonly<State>) {
 }
 ```
 
-### Record<K, T>
+### Record&lt;K, T&gt; (خريطة مفاتيح)
 
 ينشئ نوع كائن بمفاتيح K وقيم T:
 
@@ -112,9 +112,9 @@ const userCache: Cache<User> = {
 };
 ```
 
-## أدوات اختيار الخصائص
+## Property picking utilities (أدوات اختيار الخصائص)
 
-### Pick<T, K>
+### Pick&lt;T, K&gt; (اختيار خصائص)
 
 يختار خصائص محددة من نوع:
 
@@ -139,7 +139,7 @@ function displayUser(user: Pick<User, 'name' | 'email'>) {
 }
 ```
 
-### Omit<T, K>
+### Omit&lt;T, K&gt; (استبعاد خصائص)
 
 يحذف خصائص محددة من نوع:
 
@@ -157,9 +157,9 @@ function sanitizeUser(user: User): Omit<User, 'password'> {
 }
 ```
 
-## أدوات التعامل مع الاتحادات
+## Union utilities (أدوات التعامل مع الاتحادات)
 
-### Exclude<T, U>
+### Exclude&lt;T, U&gt; (استبعاد من الاتحاد)
 
 يستبعد أنواعًا من اتحاد:
 
@@ -178,7 +178,7 @@ type NonFormEvents = Exclude<Events, 'change' | 'submit'>;
 // 'click' | 'focus' | 'blur'
 ```
 
-### Extract<T, U>
+### Extract&lt;T, U&gt; (استخراج من الاتحاد)
 
 يستخرج أنواعًا من اتحاد:
 
@@ -202,7 +202,7 @@ type Functions = Extract<Mixed, Function>;
 // (() => void) | (() => string)
 ```
 
-### NonNullable&lt;T&gt;
+### NonNullable&lt;T&gt; (إزالة null)
 
 يزيل null و undefined:
 
@@ -224,9 +224,9 @@ function processValue<T>(value: T | null | undefined): NonNullable<T> {
 }
 ```
 
-## أدوات الدوال
+## Function utilities (أدوات الدوال)
 
-### Parameters&lt;T&gt;
+### Parameters&lt;T&gt; (معاملات الدالة)
 
 يستخرج معاملات الدالة:
 
@@ -255,7 +255,7 @@ function applyFunction<F extends (...args: any[]) => any>(
 }
 ```
 
-### ReturnType&lt;T&gt;
+### ReturnType&lt;T&gt; (نوع الإرجاع)
 
 يستخرج نوع إرجاع الدالة:
 
@@ -284,7 +284,7 @@ type StringIdentity = ReturnType<typeof identity<string>>;
 // string
 ```
 
-### ConstructorParameters&lt;T&gt;
+### ConstructorParameters&lt;T&gt; (معاملات المنشئ)
 
 يستخرج معاملات المُنشئ:
 
@@ -309,7 +309,7 @@ function createInstance<T extends new (...args: any[]) => any>(
 }
 ```
 
-### InstanceType&lt;T&gt;
+### InstanceType&lt;T&gt; (نوع النسخة)
 
 يحصل على نوع المثيل للمُنشئ:
 
@@ -330,9 +330,9 @@ function factory<T extends new (...args: any[]) => any>(Constructor: T): Instanc
 }
 ```
 
-## أدوات التعامل مع السلاسل
+## String utilities (أدوات التعامل مع السلاسل)
 
-### Uppercase&lt;T&gt;
+### Uppercase&lt;T&gt; (أحرف كبيرة)
 
 ```typescript
 type Shout = Uppercase<'hello'>;
@@ -343,7 +343,7 @@ type UpperMethods = Uppercase<Methods>;
 // 'GET' | 'POST' | 'PUT' | 'DELETE'
 ```
 
-### Lowercase&lt;T&gt;
+### Lowercase&lt;T&gt; (أحرف صغيرة)
 
 ```typescript
 type Whisper = Lowercase<'HELLO'>;
@@ -354,7 +354,7 @@ type LowerMethods = Lowercase<HTTPMethods>;
 // 'get' | 'post' | 'put' | 'delete'
 ```
 
-### Capitalize&lt;T&gt;
+### Capitalize&lt;T&gt; (أول حرف كبير)
 
 ```typescript
 type Title = Capitalize<'hello world'>;
@@ -365,7 +365,7 @@ type HandlerNames = `on${Capitalize<EventNames>}`;
 // 'onClick' | 'onFocus' | 'onBlur'
 ```
 
-### Uncapitalize&lt;T&gt;
+### Uncapitalize&lt;T&gt; (أول حرف صغير)
 
 ```typescript
 type Normal = Uncapitalize<'Hello World'>;
@@ -376,9 +376,9 @@ type LowerPropertyNames = Uncapitalize<PropertyNames>;
 // 'name' | 'age' | 'email'
 ```
 
-## أدوات Promise
+## Promise utilities (أدوات Promise)
 
-### Awaited&lt;T&gt;
+### Awaited&lt;T&gt; (ناتج الوعود)
 
 يفك أنواع Promise:
 
@@ -401,9 +401,9 @@ type FetchedUser = Awaited<ReturnType<typeof fetchUser>>;
 // User
 ```
 
-## أنماط الأدوات الخاصة بـ React
+## React-specific utilities (أنماط الأدوات الخاصة بـ React)
 
-### أدوات خصائص المكوّن
+### Component prop utilities (أدوات خصائص المكوّن)
 
 ```typescript
 // Extract props from any component
@@ -422,7 +422,7 @@ type FlexibleButton = Optional<ButtonProps, 'disabled' | 'onClick'>;
 // { label: string; disabled?: boolean; onClick?: () => void; }
 ```
 
-### أنواع معالجات الأحداث
+### Handler types (أنواع معالجات الأحداث)
 
 ```typescript
 // Extract event type from handler
@@ -437,9 +437,9 @@ type Handler<E> = (event: E) => void;
 type MouseHandler = Handler<React.MouseEvent>;
 ```
 
-## أنواع الأدوات المخصصة
+## Custom utility types (أنواع الأدوات المخصصة)
 
-### DeepPartial
+### DeepPartial (جزئي متداخل)
 
 ```typescript
 type DeepPartial<T> = {
@@ -461,7 +461,7 @@ type PartialConfig = DeepPartial<Config>;
 // Everything is optional, including nested properties
 ```
 
-### DeepReadonly
+### DeepReadonly (للقراءة فقط متداخل)
 
 ```typescript
 type DeepReadonly<T> = {
@@ -472,7 +472,7 @@ type ImmutableConfig = DeepReadonly<Config>;
 // Everything is readonly, including nested properties
 ```
 
-### Mutable
+### Mutable (قابل للتغيير)
 
 ```typescript
 type Mutable<T> = {
@@ -488,7 +488,7 @@ type MutableUser = Mutable<ReadonlyUser>;
 // { id: string; name: string; }
 ```
 
-### PickByValue
+### PickByValue (اختيار حسب القيمة)
 
 ```typescript
 type PickByValue<T, V> = {
@@ -510,7 +510,7 @@ type NumberFields = PickByValue<Mixed, number>;
 // { id: number; count: number; }
 ```
 
-### OmitByValue
+### OmitByValue (استبعاد حسب القيمة)
 
 ```typescript
 type OmitByValue<T, V> = {
@@ -521,7 +521,7 @@ type NonStringFields = OmitByValue<Mixed, string>;
 // { id: number; isActive: boolean; count: number; }
 ```
 
-### Nullable
+### Nullable (يقبل null)
 
 ```typescript
 type Nullable<T> = T | null;
@@ -533,7 +533,7 @@ type OptionalNumber = Optional<number>; // number | undefined
 type MaybeUser = Maybe<User>; // User | null | undefined
 ```
 
-### ValueOf
+### ValueOf (قيم النوع)
 
 ```typescript
 type ValueOf<T> = T[keyof T];
@@ -548,9 +548,9 @@ type ColorValue = ValueOf<Colors>;
 // '#ff0000' | '#00ff00' | '#0000ff'
 ```
 
-## توليفات متقدمة
+## Advanced combinations (توليفات متقدمة)
 
-### API Response Types
+### API Response Types (أنواع استجابات API)
 
 ```typescript
 // Combine multiple utilities
@@ -571,7 +571,7 @@ type UserData = ApiResponseData<User>;
 type UserMetadata = ApiMetadata<User>;
 ```
 
-### Form State Management
+### Form State Management (إدارة حالة النماذج)
 
 ```typescript
 // Form field state
@@ -602,7 +602,7 @@ interface LoginData {
 type LoginForm = ValidatedForm<LoginData>;
 ```
 
-### React HOC Types
+### React HOC Types (أنواع مكوّنات HOC في React)
 
 ```typescript
 // HOC that adds loading state
@@ -635,7 +635,7 @@ type ThemedButton = WithTheme<ButtonProps>;
 // { label: string; onClick: () => void; theme?: ThemeProps['theme']; }
 ```
 
-## حارسات الأنواع مع الأدوات
+## Type guards with utilities (حارسات الأنواع مع الأدوات)
 
 ```typescript
 // Create type guards for utility types
@@ -660,9 +660,9 @@ function processUser(user: Partial<User> | User) {
 }
 ```
 
-## اعتبارات الأداء
+## Performance considerations (اعتبارات الأداء)
 
-### تجنّب التداخل العميق
+### Avoid deep nesting (تجنّب التداخل العميق)
 
 ```typescript
 // ❌ Can be slow
@@ -678,7 +678,7 @@ type LimitedDepth<T, D extends number = 3> = D extends 0
 type Prev = [never, 0, 1, 2, 3];
 ```
 
-### استخدم أسماء الأنواع (Aliases)
+### Use type aliases (استخدم أسماء الأنواع (Aliases))
 
 ```typescript
 // ✅ Good: Reusable and clear
@@ -690,9 +690,9 @@ function update(data: Partial<Omit<User, 'id'>>) {}
 function display(user: Pick<User, 'id' | 'name' | 'email'>) {}
 ```
 
-## أفضل الممارسات
+## Best practices (أفضل الممارسات {#best-practices})
 
-### اجمع من أجل الوضوح
+### Compose for clarity (اجمع من أجل الوضوح)
 
 ```typescript
 // Instead of complex inline types
@@ -706,7 +706,7 @@ type UserFormData2 = {
 };
 ```
 
-### أنشئ أدوات خاصة بالمجال
+### Domain-specific utilities (أنشئ أدوات خاصة بالمجال)
 
 ```typescript
 // Project-specific utilities
@@ -726,7 +726,7 @@ type Identifiable<T> = T & {
 };
 ```
 
-### وثّق الأدوات المعقدة
+### Document complex utilities (وثّق الأدوات المعقدة)
 
 ```typescript
 /**
@@ -738,7 +738,7 @@ type Identifiable<T> = T & {
 type PartialBy<T, K extends keyof T> = Omit<T, K> & Partial<Pick<T, K>>;
 ```
 
-## ملخص
+## Summary (ملخص)
 
 أنواع الأدوات هي أدوات أساسية في صندوق أدوات TypeScript الخاص بك:
 

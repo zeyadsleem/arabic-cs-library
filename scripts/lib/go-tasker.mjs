@@ -142,6 +142,10 @@ export const latinDrift = (markdown, extraAllowed = []) => {
   const found = [];
   for (const line of withoutCodeAndLinks(markdown).split('\n')) {
     if (!ARABIC_LETTER.test(line)) continue;
+    // A heading is `English (عربي)` by the terminology standard, so the Latin in
+    // it is required rather than drift. Skipping heading lines is what makes this
+    // check mean something on a course whose headings have been converted.
+    if (/^\s{0,3}#{1,6}\s/.test(line)) continue;
     const words = line
       .split(/[^\p{L}\p{N}'’-]+/u)
       .filter(

@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=213s"
 ---
 
-## توقيع الدالة
+## The function signature (توقيع الدالة)
 
 أوّل عملية في المستودع تقابل أوّل نقطة في الـ DTO: `CreateTodoPayload`، وهو ما يرسله العميل لإنشاء مهمة. وهذه دالة الاستقبال كما كُتبت:
 
@@ -24,7 +24,7 @@ func (r *TodoRepository) CreateTodo(ctx context.Context, userID string, payload 
 
 والمخرجان: مؤشّر إلى المهمة المنشأة، وخطأ اختياري. عند الفشل نُعيد `nil` والخطأ، وعند النجاح نُعيد المهمة و`nil`.
 
-## القيمة الافتراضية للأولوية
+## The default value for priority (القيمة الافتراضية للأولوية)
 
 الأولوية في الـ DTO حقل اختياري، فإذا لم يرسلها العميل نضع لها قيمةً افتراضية بدل أن تصل `NULL` إلى العمود:
 
@@ -37,7 +37,7 @@ func (r *TodoRepository) CreateTodo(ctx context.Context, userID string, payload 
 
 كان يمكن وضع الافتراضي في تعريف الـ DTO، لكن وضعه هنا يجعل قاعدة البيانات محميّة أيًّا كان مصدر النداء: مستودعٌ واحد يقرّر أن «بلا أولوية» تعني «متوسطة»، ولا يُكرَّر هذا القرار في كل مكان.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: إنشاء مهمة: من الخدمة إلى الاستعلام](https://www.youtube.com/watch?v=KVEth4MlMLM&t=213s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

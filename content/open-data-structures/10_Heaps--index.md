@@ -1,5 +1,5 @@
 ---
-title: "10. الأكوام"
+title: "10. Heaps (10. الأكوام)"
 lang: ar
 source: https://opendatastructures.org/ods-java/10_Heaps.html
 ---
@@ -197,7 +197,7 @@ $$
 
 [موقع opendatastructures.org](http://opendatastructures.org/)
 
-## 10.3 مناقشة والتمارين
+## 10.3 Discussion and Exercises (مناقشة والتمارين)
 
 يبدو أنّ التمثيل الضمني للشجرة الثنائية الكاملة بوصفه مصفوفةً (أو قائمةً) أوّل ما اقترحه Eytzinger [27]. وقد استعمل هذا التمثيل في كتبٍ تحتوي على أشجار نسبية (pedigree) للعائلات النبيلة. وأما بنية البيانات BinaryHeap الموصوفة هنا فقد أدخلها أوّلًا Williams [78]. ويبدو أنّ بنية البيانات العشوائية MeldableHeap الموصوفة هنا أوّل ما اقترحها Gambin وMalinowski [34]. وهناك تنفيذاتٌ أخرى للكومات القابلة للدمج (meldable heaps)، منها الكومات اليسارية (leftist heaps) [16,48, القسم 5.3.2]، والكومات الثنائية (binomial heaps) [75]، وكومات فيبوناتشي (Fibonacci heaps) [30]، وكومات الأزواج (pairing heaps) [29]، والكومات المائلة (skew heaps) [72]، وإنّما لم يكن أيٌّ منها بسيطًا بقدر بنية MeldableHeap. وتدعم بعض البنى المذكورة أعلاه أيضًا عملية $ \mathtt{decreaseKey(u,y)}$ التي تُنقص فيها القيمة المخزَّنة عند العقدة $ \mathtt{u}$ إلى $ \mathtt{y}$ . (ويُشترط سلفًا أن يكون $ \ensuremath{\mathtt{y}}\le\ensuremath{\mathtt{u.x}}$ .) وفي معظم البنى السابقة، يمكن دعم هذه العملية في زمن $ O(\log \ensuremath{\mathtt{n}})$ بإزالة العقدة $ \mathtt{u}$ وإضافة $ \mathtt{y}$ . غير أنّ بعض هذه البنى يمكنها تنفيذ $ \mathtt{decreaseKey(u,y)}$ بكفاءةٍ أعلى. وتحديدًا، تستغرق $ \mathtt{decreaseKey(u,y)}$ زمنًا مُطفَّأ (amortized) قدره $ O(1)$ في كومات فيبوناتشي، وزمنًا مُطفَّأ قدره $ O(\log\log \ensuremath{\mathtt{n}})$ في نسخةٍ خاصة من كومات الأزواج [25]. ولهذه العملية الأكفأ $ \mathtt{decreaseKey(u,y)}$ تطبيقاتٌ في تسريع عدة خوارزميات رسمٍ بياني (graph)، ومنها خوارزمية أقصر مسار في Dijkstra [30]. **التمرين 10.1** بيّن إضافة القيمة 7 ثمّ القيمة 3 إلى BinaryHeap المبيَّن في نهاية الشكل 10.2.
 

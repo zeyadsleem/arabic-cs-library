@@ -6,7 +6,7 @@ title: "أساسيات نظام أنواع TypeScript"
 
 لنبنِ أساسًا متينًا في نظام أنواع TypeScript. متى فهمت هذه المفاهيم الأساسية، كل نمط في React سيصبح أكثر وضوحًا، وكل رسالة خطأ ستكون أوضح، وستكتب أنواعًا تساعد فعلًا بدل أن تعيق.
 
-## التصنيف البنيوي: الأساس
+## Structural typing, the base (التصنيف البنيوي: الأساس)
 
 TypeScript لا يهتم بالأسماء أو التصريحات — يهتم بالشكل. هذا أهم مفهوم يجب استيعابه. على عكس اللغات مُسمّاة التصنيف مثل Java أو C#، يستخدم TypeScript التصنيف البنيوي حيث يُحدَّد توافق الأنواع ببنية الأنواع، لا بأسمائها.
 
@@ -18,7 +18,7 @@ TypeScript لا يهتم بالأسماء أو التصريحات — يهتم �
 - قواعد توافق الأصناف (class compatibility rules)
 - أنماط واقعية وأفضل الممارسات
 
-## استنتاج الأنواع: دع TypeScript يعمل
+## Type inference (استنتاج الأنواع: دع TypeScript يعمل)
 
 TypeScript ممتاز في معرفة الأنواع. فهم متى تترك الاستنتاج يعمل ومتى تكون صريحًا هو مفتاح كتابة شيفرة نظيفة وقابلة للصيانة مع كمية أقل من الكود المعياري (boilerplate).
 
@@ -30,7 +30,7 @@ TypeScript ممتاز في معرفة الأنواع. فهم متى تترك ا�
 - أنماط الاستنتاج الخاصة بـ React
 - اعتبارات الأداء
 
-## تضييق الأنواع: تحسين تدريجي للنوع
+## Type narrowing (تضييق الأنواع: تحسين تدريجي للنوع)
 
 TypeScript يفهم تدفق التحكم ويضيّق الأنواع بناءً على منطق شيفرتك. هذا يمكّنك من كتابة شيفرة أكثر أمانًا مع فحص أنواع دقيق.
 
@@ -42,7 +42,7 @@ TypeScript يفهم تدفق التحكم ويضيّق الأنواع بناءً
 - الاتحادات المميّزة (discriminated unions) وفحص الاستنفاد (exhaustiveness checking)
 - أنماط التضييق الخاصة بـ React
 
-## أمان الأنواع مع `unknown` و`any`
+## `unknown` and `any` (أمان الأنواع مع `unknown` و`any`)
 
 فهم الفرق بين `unknown` و`any` أساسي لسلامة الأنواع. بينما `any` يعطّل فحص الأنواع، `unknown` يتطلب منك التحقّق من الأنواع قبل الاستخدام.
 
@@ -54,7 +54,7 @@ TypeScript يفهم تدفق التحكم ويضيّق الأنواع بناءً
 - استراتيجيات الترحيل من `any` إلى `unknown`
 - أنماط واقعية لمعالجة API بأمان الأنواع
 
-## الأسماء المستعارة للأنواع مقابل الواجهات
+## Type aliases versus interfaces (الأسماء المستعارة للأنواع مقابل الواجهات)
 
 متى تستخدم `type` مقابل `interface` سؤال شائع في TypeScript. بينما كلاهما يمكن أن يصف شكلاً لكائن، لكل منهما قدرات فريدة.
 
@@ -83,7 +83,7 @@ type Nullable<T> = T | null;
 - **[الاتحادات والتقاطعات والحرّاس](https://stevekinney.com/courses/react-typescript/typescript-unions-intersections-guards)** لأنماط الاتحاد والتقاطع
 - **[أنواع الأدوات (Utility Types)](https://stevekinney.com/courses/react-typescript/typescript-utility-types-complete)** لتحويلات الأنواع المتقدمة
 
-## الأنواع الحرفيّة والقوالب الحرفيّة
+## Literal and template literal types (الأنواع الحرفيّة والقوالب الحرفيّة)
 
 الأنواع الحرفيّة في TypeScript تسمح لك بتحديد قيم exact كأنواع، مما يمكّن فحص أنواع دقيق وأنماط manipulation للسلاسل الفعّالة.
 
@@ -95,7 +95,7 @@ type Nullable<T> = T | null;
 - أسماء خصائص ديناميكية ومعالجات الأحداث
 - أنماط React واقعية
 
-## تأكيدات الأنواع والتحويل (Casting)
+## Type assertions and casting (تأكيدات الأنواع والتحويل (Casting))
 
 أحيانًا تعرف أكثر من TypeScript عن نوع قيمة. تأكيدات الأنواع تسمح لك بتجاوز النوع المُستنتَج من TypeScript، لكن استخدمها بحذر — فهي تتجاوز سلامة الأنواع.
 
@@ -112,7 +112,7 @@ type Nullable<T> = T | null;
 - دوال التأكيد مع فحوصات وقت التشغيل
 - تحليل تدفق التحكم للتضييق التلقائي
 
-## أنواع الدوال والتحميل (Overloads)
+## Function types and overloads (أنواع الدوال والتحميل (Overloads))
 
 الدوال في TypeScript تدعم أنماط typing قوية تتضمن التحميل (overloads)، المعاملات الاختيارية، والواجهات القابلة للاستدعاء.
 
@@ -137,7 +137,7 @@ function parse(value: string | number): object | string {
 }
 ```
 
-## الدوال العامة (Generic Functions) ومعاملات الأنواع
+## Generic functions (الدوال العامة (Generic Functions) ومعاملات الأنواع)
 
 العموميات (generics) تمكّن من كتابة دوال قابلة لإعادة الاستخدام وأمن الأنواع تعمل مع أي نوع مع الحفاظ على علاقات الأنواع.
 
@@ -149,7 +149,7 @@ function parse(value: string | number): object | string {
 - أنماط متقدمة مع معاملات أنواع متعددة
 - تطبيقات واقعية وأفضل الممارسات
 
-## توقيعات الفهرس (Index Signatures) والأنواع الديناميكية
+## Index signatures (توقيعات الفهرس (Index Signatures) والأنواع الديناميكية)
 
 TypeScript يوفّر عدة طرق للعمل مع كائنات لها أسماء خصائص ديناميكية.
 
@@ -178,7 +178,7 @@ const messages: StatusMessages = {
 };
 ```
 
-## أنظمة الوحدات (Module Systems) وتصريحات الأنواع
+## Module systems (أنظمة الوحدات (Module Systems) وتصريحات الأنواع)
 
 فهم نظام وحدات TypeScript أساسي لتنظيم الشيفرة والعمل مع المكتبات الخارجية.
 
@@ -190,9 +190,9 @@ const messages: StatusMessages = {
 - أنماط augmentation للوحدات
 - تصريحات أنواع namespace والعالمية (global)
 
-## أفضل الممارسات والنمذجة الذهنية
+## Practices and mental models (أفضل الممارسات والنمذجة الذهنية)
 
-### ابدأ محددًا، ووسّع عند الحاجة
+### Start narrow, widen as needed (ابدأ محددًا، ووسّع عند الحاجة)
 
 ```typescript
 // ❌ Too wide initially
@@ -211,7 +211,7 @@ function processEntity<T extends { id: string }>(entity: T) {
 }
 ```
 
-### استخدم أنواع Union للحالات
+### Union types (استخدم أنواع Union للحالات)
 
 ```typescript
 // ❌ Multiple booleans
@@ -229,7 +229,7 @@ type GoodState =
   | { status: 'success'; data: Data };
 ```
 
-### فضّل استنتاج الأنواع
+### Prefer inference (فضّل استنتاج الأنواع)
 
 ```typescript
 // ❌ Unnecessary annotations
@@ -243,7 +243,7 @@ const age = 30;
 const user = { name, age };
 ```
 
-### اجعل الحالات غير الصالحة غير قابلة للتمثيل
+### Make invalid states impossible (اجعل الحالات غير الصالحة غير قابلة للتمثيل)
 
 ```typescript
 // ❌ Invalid states possible
@@ -261,7 +261,7 @@ type GoodForm =
   | { status: 'error'; error: string };
 ```
 
-## خاتمة
+## Closing (خاتمة)
 
 هذه الأسس تشكّل bedrock فهم TypeScript. التصنيف البنيوي (structural typing) يعلّمك التفكير بالأشكال، لا الأسماء. استنتاج الأنواع يوضح متى تكتب الأنواع ومتى تترك TypeScript يعمل. تضييق الأنواع يكشف كيف يفهم TypeScript تدفق شيفرتك. والفرق بين `unknown` و`any` يبقي شيفرتك آمنة.
 

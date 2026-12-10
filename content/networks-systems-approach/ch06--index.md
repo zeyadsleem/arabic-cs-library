@@ -4,7 +4,7 @@ lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# 6: Congestion Control (التحكّم في الازدحام)
+# 6: Congestion Control (الفصل 6: التحكّم في الازدحام)
 
 **Larry Peterson and Bruce Davie**
 

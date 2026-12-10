@@ -12,11 +12,11 @@ source: "https://stevekinney.com/courses/aws/cloudwatch-alarms-exercise"
 
 هذا هو إعداد المراقبة نفسه الذي ستستخدمه لأي دالة Lambda في الإنتاج. اجعله يعمل هنا، وستستطيع تكراره لكل دالة تنشرها.
 
-## لماذا يهم هذا
+## Why It Matters (لماذا يهم هذا)
 
 تتطلب لوحات المعلومات منك أن تنظر إليها. وتتطلب السجلات منك أن تبحث فيها. ولا يوقظك أي منهما عندما يتعطّل شيء في الساعة 2 صباحًا. الإنذارات هي القطعة التي تُغلق الحلقة — فهي تراقب مقاييسك باستمرار وتُبلغك في اللحظة التي يتجاوز فيها شيء حدًّا. ومن دون إنذارات، تكون الفجوة بين «شيء ما تعطّل» و«شخص ما لاحظ» هي المدة التي يستغرقها مستخدم لتقديم شكوى. لقد كنت على طرفَي تلك الفجوة، وجانب الإنذار *بلا شك* أفضل.
 
-## مهمتك
+## Your Task (مهمتك)
 
 أعدّ مسار مراقبة لـ `my-frontend-app-api` يقوم بما يلي:
 
@@ -27,23 +27,23 @@ source: "https://stevekinney.com/courses/aws/cloudwatch-alarms-exercise"
 
 استخدم معرّف الحساب `123456789012` والمنطقة `us-east-1`.
 
-## إنشاء موضوع SNS
+## Create an SNS Topic (إنشاء موضوع SNS)
 
 أنشئ موضوع SNS باسم `my-frontend-app-alerts` ليكون قناة الإشعارات لإنذاراتك.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 يعرض `aws sns list-topics --region us-east-1 --output json` موضوعًا بالـ ARN `arn:aws:sns:us-east-1:123456789012:my-frontend-app-alerts`.
 
-## الاشتراك ببريدك الإلكتروني
+## Subscribe Your Email (الاشتراك ببريدك الإلكتروني)
 
 اشترك بعنوان بريدك الإلكتروني في الموضوع. بعد تشغيل أمر الاشتراك، افحص صندوق الوارد بحثًا عن رسالة التأكيد وانقر رابط التأكيد.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 يعرض `aws sns list-subscriptions-by-topic --topic-arn arn:aws:sns:us-east-1:123456789012:my-frontend-app-alerts --region us-east-1 --output json` اشتراكك بـ ARN حقيقي (وليس `pending confirmation`).
 
-## إنشاء إنذار عدد الأخطاء
+## Create the Error Count Alarm (إنشاء إنذار عدد الأخطاء)
 
 أنشئ إنذار CloudWatch باسم `my-frontend-app-api-error-count` يقوم بما يلي:
 
@@ -56,7 +56,7 @@ source: "https://stevekinney.com/courses/aws/cloudwatch-alarms-exercise"
 
 فكّر في أي `--comparison-operator` تحتاج. فـ«أكبر من 3» ليس مثل «أكبر من أو يساوي 3».
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 يُرجع `aws cloudwatch describe-alarms --alarm-names my-frontend-app-api-error-count --region us-east-1 --output json` الإنذار مع:
 
@@ -66,7 +66,7 @@ source: "https://stevekinney.com/courses/aws/cloudwatch-alarms-exercise"
 - `Period` بقيمة `300`
 - `EvaluationPeriods` بقيمة `2`
 
-## إنشاء إنذار المدة
+## Create the Duration Alarm (إنشاء إنذار المدة)
 
 أنشئ إنذار CloudWatch باسم `my-frontend-app-api-high-duration` يقوم بما يلي:
 
@@ -79,7 +79,7 @@ source: "https://stevekinney.com/courses/aws/cloudwatch-alarms-exercise"
 
 تذكّر: يُقاس `Duration` في Lambda بالمللي ثانية.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 يُرجع `aws cloudwatch describe-alarms --alarm-names my-frontend-app-api-high-duration --region us-east-1 --output json` الإنذار مع:
 
@@ -87,7 +87,7 @@ source: "https://stevekinney.com/courses/aws/cloudwatch-alarms-exercise"
 - `Statistic` بقيمة `Average`
 - `Threshold` بقيمة `2000.0`
 
-## اختبار إنذار الأخطاء
+## Test the Error Alarm (اختبار إنذار الأخطاء)
 
 يمكنك اختبار مسار الإشعارات دون انتظار أخطاء حقيقية بضبط حالة الإنذار يدويًا:
 
@@ -95,12 +95,12 @@ source: "https://stevekinney.com/courses/aws/cloudwatch-alarms-exercise"
 2. افحص بريدك الإلكتروني بحثًا عن إشعار SNS
 3. انتظر بضع دقائق — سيعود الإنذار إلى حالته الفعلية في التقييم التالي
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 - تلقّيت بريدًا إلكترونيًا من SNS يتضمن تفاصيل الإنذار
 - يتضمن البريد اسم الإنذار والسبب وانتقال الحالة
 
-## إطلاق إنذار حقيقي (اختياري)
+## Trigger a Real Alarm (Optional) (إطلاق إنذار حقيقي (اختياري))
 
 إذا أردت رؤية الإنذار ينطلق من مقاييس حقيقية بدلًا من تغيير حالة يدوي، يمكنك تعطيل دالة Lambda عمدًا:
 
@@ -121,13 +121,13 @@ export const handler: APIGatewayProxyHandlerV2 = async () => {
 
 بعد التحقق من انطلاق الإنذار، **أعد نشر المعالج العامل**. لا تترك دالة معطّلة منشورة.
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 - انتقل الإنذار من `INSUFFICIENT_DATA` (أو `OK`) إلى `ALARM`
 - تلقّيت إشعار بريد إلكتروني من SNS
 - بعد إعادة نشر المعالج العامل، يعود الإنذار إلى `OK` (قد يستغرق هذا حتى 10 دقائق)
 
-## سرد كل الإنذارات والتحقق منها
+## List and Verify All Alarms (سرد كل الإنذارات والتحقق منها)
 
 اسرد كل إنذاراتك ذات البادئة `my-frontend-app` وتأكد من أن كليهما مهيّأ بشكل صحيح:
 
@@ -138,11 +138,11 @@ aws cloudwatch describe-alarms \
   --output json
 ```
 
-### نقطة تحقق
+### Checkpoint (نقطة تحقق)
 
 تُسرد إنذاران، وكلاهما يشير إلى موضوع SNS نفسه، مع المقاييس والحدود وفترات التقييم الصحيحة.
 
-## ملخّص نقاط التحقق
+## Checkpoints Summary (ملخّص نقاط التحقق)
 
 - موضوع SNS `my-frontend-app-alerts` موجود
 - اشتراك البريد الإلكتروني مؤكّد (وليس `pending confirmation`)
@@ -151,13 +151,13 @@ aws cloudwatch describe-alarms \
 - اختبار حالة الإنذار اليدوي أنتج إشعار بريد إلكتروني
 - يظهر الإنذاران في `describe-alarms` بإعداد صحيح
 
-## تشخيص الفشل
+## Failure Diagnosis (تشخيص الفشل)
 
 - **الإنذار موجود لكنك لا تتلقى بريدًا أبدًا:** لا يزال اشتراك SNS في حالة `PendingConfirmation`، أو وصل البريد إلى مجلد الرسائل غير المرغوب فيها ولم يُؤكَّد قط.
 - **لا يخرج الإنذار من `INSUFFICIENT_DATA` أبدًا:** لا تطابق مساحة أسماء المقياس أو الأبعاد أو الإحصاءة المورد الذي يصدر البيانات فعلًا.
 - **يبقى الإنذار في `ALARM` بعد إصلاح المشكلة:** تنتظر CloudWatch نوافذ التقييم التالية. امنحها وقتًا كافيًا لرؤية نقاط بيانات سليمة جديدة قبل افتراض أن الإعداد خاطئ.
 
-## أهداف إضافية
+## Stretch Goals (أهداف إضافية)
 
 - **أضف إنذار 5XX لـ API Gateway.** أنشئ إنذارًا ثالثًا يراقب مقياس `5XXError` في مساحة الأسماء `AWS/ApiGateway`. استخدم حدًّا صفريًا وفترة تقييم واحدة — أي خطأ خادم يجب أن يطلقه فورًا.
 - **أضف إجراء OK إلى إنذار المدة.** حدّث إنذار المدة ليُبلغك أيضًا عند عودته إلى `OK`. استخدم `aws cloudwatch put-metric-alarm` بالمعاملات نفسها مع `--ok-actions`.

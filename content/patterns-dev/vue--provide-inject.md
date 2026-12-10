@@ -1,5 +1,5 @@
 ---
-title: التوفير/الحقن
+title: "Provide/Inject (التوفير/الحقن)"
 lang: ar
 source: https://www.patterns.dev/vue/provide-inject/
 ---
@@ -15,7 +15,7 @@ source: https://www.patterns.dev/vue/provide-inject/
 
 لكن Vue توفّر أيضًا نمطًا معيّنًا يساعد على تجنّب الحاجة إلى حَفْر الخصائص (prop drilling) المعقّد في تطبيق Vue، ويُعرف بـ provide/inject.
 
-## التوفير/الحقن (Provide/Inject)
+## Provide/Inject (التوفير/الحقن)
 
 تتيح لنا الدالة `provide()` في Vue تمرير البيانات عبر شجرة مكوّنات دون الحاجة إلى *حَفْر الخصائص* (أي تمرير الخصائص يدويًا في كل مستوى). ومن جهة أخرى، يُستخدم الخيار `inject()` في المكوّنات الفرعية للوصول إلى البيانات أو الدوال الموفَّرة من المكوّن الأب أو أيّ مكوّن سلف (ancestor).
 
@@ -33,7 +33,8 @@ source: https://www.patterns.dev/vue/provide-inject/
 import { provide } from "vue";
 import ChildComponent from "./components/ChildComponent";
 provide("data", "Data from parent!");
-</script>```
+</script>
+```
 
 يمكننا عندها الوصول إلى هذه البيانات الموفَّرة في `ChildComponent` بفضل الدالة `inject()`.
 
@@ -46,7 +47,8 @@ provide("data", "Data from parent!");
 <script setup>
 import { inject } from "vue";
 const data = inject("data");
-</script>```
+</script>
+```
 
 بتحديد `inject("data")` في المكوّن الفرعي (`ChildComponent`)، فإننا نصل مباشرةً إلى قيمة `data` الموفَّرة من المكوّن الأب. ثم نربط `data` بالقالب لعرض قيمتها.
 
@@ -126,7 +128,8 @@ import { provide } from "vue";
 import ChildComponent from "./components/ChildComponent";
 provide("data", "Data from parent!");
 </script>
-<!--  ------------- -->```
+<!--  ------------- -->
+```
 
 ستُعرض البيانات القادمة من المكوّن الأب `` في المكوّن `` دون الحاجة إلى حَفْر الخصائص عبر كل مكوّن في الشجرة، وذلك بفضل provide/inject!
 
@@ -158,20 +161,21 @@ import "./styles.css";
 const app = createApp(App);
 // app-level provide
 app.provide("data", "Data from parent!");
-app.mount("#app");```
+app.mount("#app");
+```
 
 وبما أن عمليات التوفير على مستوى التطبيق تجعل البيانات متاحة لـ*جميع* المكوّنات، فإنها غالبًا مفيدة عند إنشاء [الإضافة (plugins)](https://vuejs.org/guide/reusability/plugins.html) — وهي شيفرة مكتفية بذاتها تضيف وظائف إلى تطبيق Vue بأكمله.
 
-## الخصائص مقابل التوفير/الحقن (Props vs. provide/inject)
+## Props vs. provide/inject (الخصائص مقابل التوفير/الحقن)
 
 متى نختار بين الخصائص ونمط provide/inject؟ كلا النهجين له مزاياه وعيوبه.
 
-### مع الخصائص (props):
+### With props: (مع الخصائص:)
 
 - نتبع نمطًا واضحًا يمرّر البيانات تدريجيًا من مستوى إلى آخر (ميزة).
 - لكن إذا احتوت شجرة التسلسل الهرمي لمكوّناتنا على عدد كبير من المكوّنات، فإن عملية تمرير بيانات الخصائص مستوى بعد مستوى قد تصبح مرهقة (عيب).
 
-### مع التوفير/الحقن (provide/inject)
+### With provide/inject (مع التوفير/الحقن)
 
 - يمكن للمكوّنات الفرعية الوصول مباشرةً إلى بيانات المكوّنات الأمّية التي تقع عدة مستويات أعلى، مما يلغي الحاجة إلى تمرير البيانات في كل مستوى (ميزة).
 - لكن عند ظهور الأخطاء،قد يصبح التصحيح (debugging) أصعب مع provide/inject. ويصبح هذا التحدي أكثر وضوحًا في التطبيقات واسعة النطاق التي تحتوي على مزوّدين (providers) مختلفين كثيرين (عيب).
@@ -180,6 +184,6 @@ app.mount("#app");```
 
 ومن جهة أخرى، تكون الخصائص (props) مثالية عندما تحتاج البيانات إلى أن تبقى معزولة ضمن مجموعة محدّدة من المكوّنات فقط.
 
-## مصادر مفيدة
+## Helpful resources (مصادر مفيدة)
 
 - [Provide / Inject | توثيق Vue](https://vuejs.org/guide/components/provide-inject.html)

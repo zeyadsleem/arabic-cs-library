@@ -1,5 +1,5 @@
 ---
-title: التنسيق
+title: "Formatting (التنسيق)"
 lang: ar
 ---
 

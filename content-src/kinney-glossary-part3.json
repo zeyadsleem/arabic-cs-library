@@ -1,0 +1,3266 @@
+{
+  "course": "kinney",
+  "source": "Steve Kinney course notes (kinney)",
+  "updated": "2026-12-10",
+  "terms": [
+    {
+      "en": "AbortController",
+      "ar": "AbortController",
+      "firstPage": "react-typescript--fetching-data-usestate"
+    },
+    {
+      "en": "Babel plugin",
+      "ar": "إضافة Babel",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "CLS",
+      "ar": "الانزلاق التراكمي للتخطيط",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "ComponentPropsWithoutRef",
+      "ar": "ComponentPropsWithoutRef",
+      "firstPage": "react-typescript--mirror-dom-props"
+    },
+    {
+      "en": "ControlNet",
+      "ar": "شبكة التحكّم",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "Domain adaptation",
+      "ar": "التكيّف مع المجال",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "ESLint rule",
+      "ar": "قاعدة ESLint",
+      "firstPage": "react-typescript--typescript-react-eslint-rules"
+    },
+    {
+      "en": "FID / INP",
+      "ar": "تأخّر أول إدخال / التفاعل إلى الرسم التالي",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "HMR",
+      "ar": "الاستبدال الساخن للوحدات",
+      "firstPage": "react-typescript--vite-react-typescript-optimization"
+    },
+    {
+      "en": "Intersection Observer",
+      "ar": "مراقب التقاطع",
+      "firstPage": "react-performance--animation-performance-advanced"
+    },
+    {
+      "en": "JSDoc",
+      "ar": "JSDoc",
+      "firstPage": "react-typescript--component-props-complete-guide"
+    },
+    {
+      "en": "LCP",
+      "ar": "أكبر رسم محتوى",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "Module Federation",
+      "ar": "اتحاد الوحدات",
+      "firstPage": "react-performance--micro-frontend-performance"
+    },
+    {
+      "en": "PropTypes",
+      "ar": "PropTypes",
+      "firstPage": "react-typescript--migrating-from-proptypes"
+    },
+    {
+      "en": "React Compiler",
+      "ar": "مُصرّف React",
+      "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
+    },
+    {
+      "en": "ReactElement",
+      "ar": "ReactElement",
+      "firstPage": "react-typescript--jsx-types-reactnode-reactelement"
+    },
+    {
+      "en": "ReactNode",
+      "ar": "ReactNode",
+      "firstPage": "react-typescript--jsx-types-reactnode-reactelement"
+    },
+    {
+      "en": "Result pattern",
+      "ar": "نمط Result",
+      "firstPage": "react-typescript--advanced-error-handling-patterns"
+    },
+    {
+      "en": "SEO ranking factor",
+      "ar": "عامل ترتيب SEO",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "Server Components",
+      "ar": "مكوّنات الخادم",
+      "firstPage": "react-performance--react-server-components-rsc"
+    },
+    {
+      "en": "Service Worker",
+      "ar": "عامل الخدمة",
+      "firstPage": "react-performance--service-worker-strategies"
+    },
+    {
+      "en": "Speculation Rules",
+      "ar": "قواعد التخمين",
+      "firstPage": "react-performance--speculation-rules-bfcache"
+    },
+    {
+      "en": "SyntheticEvent",
+      "ar": "SyntheticEvent",
+      "firstPage": "react-typescript--typing-dom-and-react-events"
+    },
+    {
+      "en": "VAE",
+      "ar": "المُرمِّز التلقائي التغايري",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "View Transitions",
+      "ar": "انتقالات العرض",
+      "firstPage": "react-performance--view-transitions-api"
+    },
+    {
+      "en": "Web Animations API",
+      "ar": "واجهة Web Animations",
+      "firstPage": "react-performance--animation-performance-advanced"
+    },
+    {
+      "en": "WebAssembly",
+      "ar": "WebAssembly",
+      "firstPage": "react-performance--webassembly-integration"
+    },
+    {
+      "en": "YAGNI",
+      "ar": "لن تحتاج إليه",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "acceptance criteria",
+      "ar": "معايير القبول",
+      "firstPage": "self-testing-ai-agents--lab-rewrite-the-bad-claude-md"
+    },
+    {
+      "en": "accuracy",
+      "ar": "الدقة",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "actions",
+      "ar": "الإجراءات",
+      "firstPage": "react-performance--separating-actions-from-state-two-contexts"
+    },
+    {
+      "en": "agent",
+      "ar": "الوكيل",
+      "firstPage": "self-testing-ai-agents--index"
+    },
+    {
+      "en": "aliases",
+      "ar": "استعارات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "anti-pattern",
+      "ar": "نمطًا مضادًا",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "appendix",
+      "ar": "ملحق",
+      "firstPage": "self-testing-ai-agents--index"
+    },
+    {
+      "en": "architecture",
+      "ar": "معماريتها",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "art direction",
+      "ar": "التوجيه الفني",
+      "firstPage": "react-performance--image-and-asset-optimization"
+    },
+    {
+      "en": "assertion function",
+      "ar": "دالة التأكيد",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
+      "en": "assets",
+      "ar": "أصولك",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "async state",
+      "ar": "الحالة غير المتزامنة",
+      "firstPage": "react-typescript--loading-states-error-handling"
+    },
+    {
+      "en": "attention",
+      "ar": "الانتباه",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "attention maps",
+      "ar": "خرائط الانتباه",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "attention masks",
+      "ar": "أقنعة الانتباه",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "attention scores",
+      "ar": "درجات الانتباه",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "attention slicing",
+      "ar": "تقطيع الانتباه",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "attention visualization",
+      "ar": "تصوير الانتباه",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "attribution",
+      "ar": "إسناد الإجراءات",
+      "firstPage": "react-performance--inp-production-monitoring"
+    },
+    {
+      "en": "auditing",
+      "ar": "تدقيق",
+      "firstPage": "react-performance--avoiding-unnecessary-dependencies"
+    },
+    {
+      "en": "automatic batching",
+      "ar": "التجميع التلقائي",
+      "firstPage": "react-performance--understanding-reconciliation-react-19"
+    },
+    {
+      "en": "autoregressive",
+      "ar": "توليدًا انحداريًا تلقائيًا",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "autoregressive decoders",
+      "ar": "فاكّات الترميز الانحدارية التلقائية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "autoregressive generation",
+      "ar": "التوليد الانحداري التلقائي",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "back/forward cache",
+      "ar": "ذاكرة الرجوع والتقدم",
+      "firstPage": "react-performance--speculation-rules-bfcache"
+    },
+    {
+      "en": "background sync",
+      "ar": "المزامنة في الخلفية",
+      "firstPage": "react-performance--service-worker-strategies"
+    },
+    {
+      "en": "backpressure",
+      "ar": "الضغط العكسي",
+      "firstPage": "react-performance--real-time-scale-strategies"
+    },
+    {
+      "en": "backpropagation",
+      "ar": "انتشار التدرّجات عكسيًا",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "barrel export",
+      "ar": "التصدير البرميلي",
+      "firstPage": "react-typescript--monorepos-and-shared-ui-types"
+    },
+    {
+      "en": "barrel files",
+      "ar": "ملفات البرميل",
+      "firstPage": "react-performance--tree-shaking-optimization"
+    },
+    {
+      "en": "base model",
+      "ar": "النموذج الأساسي",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "base models",
+      "ar": "النماذج الأساسية",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "baseline",
+      "ar": "خط الأساس",
+      "firstPage": "react-performance--performance-budgets-and-automation"
+    },
+    {
+      "en": "batch",
+      "ar": "دفعةً واحدة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "batches",
+      "ar": "دفعات",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "batching",
+      "ar": "الدفعات",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "batching (React)",
+      "ar": "تجميع الدفعات",
+      "firstPage": "react-performance--flushsync-in-react-dom"
+    },
+    {
+      "en": "batching updates",
+      "ar": "تجميع التحديثات",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "beam search",
+      "ar": "البحث الشُّعاعي",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "beams",
+      "ar": "شُعب",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "before-mutation phase",
+      "ar": "مرحلة ما قبل التحوير",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "bias",
+      "ar": "التحيّز",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "bidirectional attention",
+      "ar": "الأقنعة ثنائية الاتجاه",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "bitmasks",
+      "ar": "أقنعة البتات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "bloat",
+      "ar": "التضخّم",
+      "firstPage": "react-performance--avoiding-unnecessary-dependencies"
+    },
+    {
+      "en": "boolean",
+      "ar": "منطقية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "bottleneck",
+      "ar": "عنق زجاجة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "build pipeline",
+      "ar": "خط البناء",
+      "firstPage": "react-typescript--build-pipeline-tsc-swc"
+    },
+    {
+      "en": "build time",
+      "ar": "وقت البناء",
+      "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
+    },
+    {
+      "en": "bundle size",
+      "ar": "حجم الحزمة",
+      "firstPage": "react-performance--avoiding-unnecessary-dependencies"
+    },
+    {
+      "en": "byte-level tokenization",
+      "ar": "ترميزًا على مستوى البايت",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "byte-pair encoding",
+      "ar": "BPE، ترميز أزواج البايتات",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "cache invalidation",
+      "ar": "إبطال الذاكرة المؤقتة",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
+    },
+    {
+      "en": "caching",
+      "ar": "التخزين المؤقت",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "call stack",
+      "ar": "مكدّس استدعاءات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "callback ref",
+      "ar": "مرجع الاستدعاء",
+      "firstPage": "react-typescript--useref-and-imperative-handles"
+    },
+    {
+      "en": "callbacks",
+      "ar": "دوال الاستدعاء المرتد",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "cascading delete",
+      "ar": "الحذف المتتالي",
+      "firstPage": "react-typescript--deleting-todos-state-cleanup"
+    },
+    {
+      "en": "causal attention",
+      "ar": "الانتباه السببي",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "causal attention mask",
+      "ar": "قناع الانتباه السببي",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "causal masks",
+      "ar": "الأقنعة السببية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "cheap computation",
+      "ar": "حساب رخيص",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "checkpoints",
+      "ar": "نقاط التحقق",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "children",
+      "ar": "أبناء",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "chunking",
+      "ar": "تقسيم القطع",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
+    },
+    {
+      "en": "chunks",
+      "ar": "أجزاء",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "class images",
+      "ar": "صور الصف",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "classification",
+      "ar": "التصنيف",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "classification models",
+      "ar": "نماذج التصنيف",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "classifier-free guidance",
+      "ar": "التوجيه بلا مصنّف",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "clean, well-labelled data",
+      "ar": "البيانات النظيفة جيدة التوسيم",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "client islands",
+      "ar": "جزر العميل",
+      "firstPage": "react-performance--react-server-components-rsc"
+    },
+    {
+      "en": "colocation of state",
+      "ar": "إبقاء الحالة قريبة من موضع استخدامها",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "color palettes",
+      "ar": "لوحات الألوان",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "color shift",
+      "ar": "انزياح الألوان",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "color transfer",
+      "ar": "نقل الألوان",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "commit phase",
+      "ar": "مرحلة الإيداع",
+      "firstPage": "react-performance--understanding-reconciliation-react-19"
+    },
+    {
+      "en": "compile time",
+      "ar": "وقت التصريف",
+      "firstPage": "react-typescript--react-typescript-mental-models"
+    },
+    {
+      "en": "compiler",
+      "ar": "المترجم",
+      "firstPage": "react-performance--usememo-usecallback-in-react-19"
+    },
+    {
+      "en": "component tree",
+      "ar": "شجرة المكوّنات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "components",
+      "ar": "المكوّنات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "compositing layers",
+      "ar": "طبقات التركيب",
+      "firstPage": "react-performance--gpu-acceleration-patterns"
+    },
+    {
+      "en": "composition",
+      "ar": "التكوين",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "composition event",
+      "ar": "حدث التركيب",
+      "firstPage": "react-typescript--typing-dom-and-react-events"
+    },
+    {
+      "en": "compositor",
+      "ar": "المُركِّب",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "compound component",
+      "ar": "المكوّن المركّب",
+      "firstPage": "react-typescript--compound-components-and-slots-typing"
+    },
+    {
+      "en": "compound components",
+      "ar": "المكوّنات المركّبة",
+      "firstPage": "react-performance--understanding-reconciliation-react-19"
+    },
+    {
+      "en": "compressed latent space",
+      "ar": "فضاء كامن مدمج",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "computable from state",
+      "ar": "قابلة للحساب",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "compute shaders",
+      "ar": "تظليلات مخصّصة",
+      "firstPage": "react-performance--gpu-acceleration-patterns"
+    },
+    {
+      "en": "compute time",
+      "ar": "وقت الحساب",
+      "firstPage": "react-performance--avoiding-over-memoization"
+    },
+    {
+      "en": "concurrent Mode",
+      "ar": "الوضع المتزامن",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "concurrent renderer",
+      "ar": "مُصيّر React 19 المتزامن",
+      "firstPage": "react-performance--understanding-reconciliation-react-19"
+    },
+    {
+      "en": "conditional",
+      "ar": "المشروطة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "conditional types",
+      "ar": "الأنواع الشرطية",
+      "firstPage": "react-typescript--advanced-type-tricks-for-react"
+    },
+    {
+      "en": "conflict resolution",
+      "ar": "حل التضارب",
+      "firstPage": "react-typescript--useoptimistic-typed-optimism"
+    },
+    {
+      "en": "connection preconnect",
+      "ar": "الاتصال المسبق",
+      "firstPage": "react-performance--priority-hints-resource-loading"
+    },
+    {
+      "en": "content security policy",
+      "ar": "سياسة أمن المحتوى",
+      "firstPage": "react-typescript--security-and-escaping-types"
+    },
+    {
+      "en": "context",
+      "ar": "السياق",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "context window",
+      "ar": "نافذة السياق",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "context-aware representations",
+      "ar": "تمثيلات واعية بالسياق",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "context-free embeddings",
+      "ar": "التضمينات الخالية من السياق",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "contextual typing",
+      "ar": "الكتابة السياقية",
+      "firstPage": "react-typescript--typescript-type-inference-mastery"
+    },
+    {
+      "en": "control flow analysis",
+      "ar": "تحليل تدفّق التحكم",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
+      "en": "control methods",
+      "ar": "أساليب التحكّم",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "controlled input",
+      "ar": "المكوّن المُتحكَّم به",
+      "firstPage": "react-typescript--forms-events-and-number-inputs"
+    },
+    {
+      "en": "controlling boundaries",
+      "ar": "التحكّم في الحدود",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "cooperatively scheduled",
+      "ar": "مُجدول تعاونيًا",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "coordinating behavior",
+      "ar": "تنسيق السلوك",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "core Web Vitals",
+      "ar": "مؤشرات الويب الأساسية",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "core components",
+      "ar": "مكوّنات أساسية",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "cost of comparing props",
+      "ar": "كلفة مقارنة الخصائص",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "cross-attention",
+      "ar": "الانتباه المتقاطع",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "cumulative Layout Shift",
+      "ar": "CLS، الانزياح التراكمي للتخطيط",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "current state",
+      "ar": "الحالة الحالية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "custom Dataset classes",
+      "ar": "أصناف Dataset مخصّصة",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "custom equality functions",
+      "ar": "دوال التساوي المخصّصة",
+      "firstPage": "react-performance--custom-equality-checks-areequal"
+    },
+    {
+      "en": "custom equality logic",
+      "ar": "منطق مساواة مخصّص",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "custom hooks",
+      "ar": "خُطّافات مخصّصة",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "custom marks",
+      "ar": "علامات مخصّصة",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "customization",
+      "ar": "تخصيص",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "dashboard",
+      "ar": "لوحة تحكّم",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "data efficiency",
+      "ar": "كفاءة البيانات",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "data-testid",
+      "ar": "data-testid",
+      "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
+    },
+    {
+      "en": "dead code elimination",
+      "ar": "إزالة الشيفرة الميتة",
+      "firstPage": "react-performance--avoiding-unnecessary-dependencies"
+    },
+    {
+      "en": "debounce",
+      "ar": "إزالة الاهتزاز",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "debounced validation",
+      "ar": "التحقّق المؤجَّل",
+      "firstPage": "react-typescript--forms-actions-and-useactionstate"
+    },
+    {
+      "en": "debouncing",
+      "ar": "تهدئة التكرار",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "declarative UIs",
+      "ar": "واجهات مستخدم تصريحية",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "decoder blocks",
+      "ar": "كتل مفكّك",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "decoder-only",
+      "ar": "المفكّك فقط",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "decoding",
+      "ar": "فك الترميز",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "decoding parameters",
+      "ar": "معاملات فك الترميز",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "decoding strategy",
+      "ar": "طريقة فك الترميز",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "decorator",
+      "ar": "مزخرف",
+      "firstPage": "react-typescript--build-pipeline-tsc-swc"
+    },
+    {
+      "en": "deep comparison",
+      "ar": "المقارنة العميقة",
+      "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
+    },
+    {
+      "en": "deep equality",
+      "ar": "التساوي العميق",
+      "firstPage": "react-performance--identity-stability-props"
+    },
+    {
+      "en": "deferred values",
+      "ar": "القيم المؤجَّلة",
+      "firstPage": "react-performance--concurrent-react-scheduling"
+    },
+    {
+      "en": "denoising",
+      "ar": "إزالة التشويش",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "dense vector embedding",
+      "ar": "تضمين متجهي كثيف",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "dependency",
+      "ar": "اعتماد",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "dependency array",
+      "ar": "مصفوفة اعتمادات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "dependency graph",
+      "ar": "مخطط اعتماديات",
+      "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
+    },
+    {
+      "en": "dependency stability",
+      "ar": "استقرار الاعتمادات",
+      "firstPage": "react-performance--usememo-usecallback-in-react-19"
+    },
+    {
+      "en": "dependency-driven closures",
+      "ar": "الإغلاقات المدفوعة بالاعتمادات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "details",
+      "ar": "التفاصيل",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "deterministic baseline",
+      "ar": "خط أساس حتمي",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "development build",
+      "ar": "نسخة التطوير",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "diffing",
+      "ar": "المقارنة",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "diffing algorithm",
+      "ar": "خوارزمية فرق",
+      "firstPage": "react-performance--understanding-reconciliation-react-19"
+    },
+    {
+      "en": "diffusion models",
+      "ar": "نماذج الانتشار",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "diffusion step",
+      "ar": "خطوة انتشار",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "diffusion trajectory",
+      "ar": "مسار الانتشار",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "discriminated union",
+      "ar": "الاتحاد المميّز",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
+      "en": "discriminated unions",
+      "ar": "الاتحادات المتمايزة",
+      "firstPage": "react-performance--useactionstate-performance"
+    },
+    {
+      "en": "display name",
+      "ar": "اسم العرض",
+      "firstPage": "react-typescript--dev-tools-and-type-driven-dx"
+    },
+    {
+      "en": "displayName",
+      "ar": "اسم العرض",
+      "firstPage": "react-typescript--forwardref-memo-and-displayname"
+    },
+    {
+      "en": "distinct app state",
+      "ar": "قطعة مميزة من حالة التطبيق",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "diverse images",
+      "ar": "صور متنوّعة",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "domain-specific logic",
+      "ar": "منطق خاص بمجال عملك",
+      "firstPage": "react-performance--custom-equality-checks-areequal"
+    },
+    {
+      "en": "dot products",
+      "ar": "مضاريب النقاط",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "double loading",
+      "ar": "التحميل المزدوج",
+      "firstPage": "react-performance--resource-preloading-apis"
+    },
+    {
+      "en": "downsampling path",
+      "ar": "مسار لتقليل الدقة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "downscaling factor",
+      "ar": "عامل تقليل الدقة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "early stopping",
+      "ar": "الإيقاف المبكر",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "edge functions",
+      "ar": "دوال الحافة",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
+    },
+    {
+      "en": "editing",
+      "ar": "التحرير",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "efficient attention",
+      "ar": "انتباه فعّال",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "efficient transformers",
+      "ar": "المحوّلات الفعّالة",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "embedding",
+      "ar": "تضمين",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "embeddings",
+      "ar": "تضمينات",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "emit",
+      "ar": "الإخراج",
+      "firstPage": "react-typescript--tsconfig-deep-dive-react"
+    },
+    {
+      "en": "encoder models",
+      "ar": "نماذج المشفّرات",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "encoder stacks",
+      "ar": "مكدّسات المشفّرات",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "encoding",
+      "ar": "الترميز",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "end-of-sequence token",
+      "ar": "EOS، رمز نهاية المتتالية",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "end-to-end",
+      "ar": "من طرف إلى طرف",
+      "firstPage": "self-testing-ai-agents--index"
+    },
+    {
+      "en": "epochs",
+      "ar": "الحقب",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "equality comparisons",
+      "ar": "مقارنات تساوٍ",
+      "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
+    },
+    {
+      "en": "equality function",
+      "ar": "دالة التساوي",
+      "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
+    },
+    {
+      "en": "error boundary",
+      "ar": "حدّ الأخطاء",
+      "firstPage": "react-typescript--error-boundaries-and-suspense-boundaries"
+    },
+    {
+      "en": "escape hatch",
+      "ar": "مخرج طوارئ",
+      "firstPage": "react-performance--react-compiler-migration-guide"
+    },
+    {
+      "en": "escaping",
+      "ar": "التهريب",
+      "firstPage": "react-typescript--security-and-escaping-types"
+    },
+    {
+      "en": "evaluation prompts",
+      "ar": "أوامر التقييم",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "evaluation strategy",
+      "ar": "استراتيجية التقييم",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "event delegation",
+      "ar": "تفويض الأحداث",
+      "firstPage": "react-performance--inp-optimization-long-tasks"
+    },
+    {
+      "en": "event loop",
+      "ar": "حلقة أحداث المتصفّح",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "excess property checks",
+      "ar": "فحص الخصائص الزائدة",
+      "firstPage": "react-typescript--typescript-structural-typing"
+    },
+    {
+      "en": "excessive garbage collection",
+      "ar": "جمع نفايات مفرط",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "exhaustiveness",
+      "ar": "الشمول",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
+      "en": "expensive computation",
+      "ar": "عملية حسابية مكلفة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "expensive computations",
+      "ar": "الحسابات المكلفة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "external sources",
+      "ar": "مصادر خارجية",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "extractive answering",
+      "ar": "الإجابة الاستخراجية",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "fast refresh",
+      "ar": "التحديث السريع",
+      "firstPage": "react-typescript--vite-react-typescript-optimization"
+    },
+    {
+      "en": "fast tokenizers",
+      "ar": "المُرمِّزات السريعة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "feed-forward networks",
+      "ar": "شبكات تغذية أمامية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "feedback loop",
+      "ar": "حلقة التغذية الراجعة",
+      "firstPage": "self-testing-ai-agents--index"
+    },
+    {
+      "en": "fine-tuning",
+      "ar": "الضبط الدقيق",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "first Input Delay",
+      "ar": "FID، تأخّر أول إدخال",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "fixed vocabulary",
+      "ar": "مفردات ثابتة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "flamegraph",
+      "ar": "مخططات اللهب",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "flushSync",
+      "ar": "التحديث الفوري المتزامن",
+      "firstPage": "react-performance--flushsync-in-react-dom"
+    },
+    {
+      "en": "form builder",
+      "ar": "باني النماذج",
+      "firstPage": "react-typescript--forms-events-and-number-inputs"
+    },
+    {
+      "en": "formatting",
+      "ar": "تنسيقها",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "forward process",
+      "ar": "العملية الأمامية",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "forwardRef",
+      "ar": "تمرير المراجع",
+      "firstPage": "react-typescript--forwardref-memo-and-displayname"
+    },
+    {
+      "en": "fragment colocation",
+      "ar": "تجاور الشظايا",
+      "firstPage": "react-performance--graphql-react-performance"
+    },
+    {
+      "en": "frame budget",
+      "ar": "ميزانية الإطار",
+      "firstPage": "react-performance--animation-performance"
+    },
+    {
+      "en": "frozen weights",
+      "ar": "الأوزان المجمّدة",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "full fine-tuning",
+      "ar": "الضبط الكامل",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "function definition",
+      "ar": "تعريف دالة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "function overload",
+      "ar": "الحمل الزائد للدالة",
+      "firstPage": "react-typescript--function-overloads-in-react"
+    },
+    {
+      "en": "garbage collector",
+      "ar": "جامع المهملات",
+      "firstPage": "react-performance--memory-management-deep-dive"
+    },
+    {
+      "en": "generation",
+      "ar": "التوليد",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "generative answering",
+      "ar": "الإجابة التوليدية",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "generator",
+      "ar": "المولّد",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "global store",
+      "ar": "مخزن عام",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "gradient checkpointing",
+      "ar": "نقاط التفتيش التدرّجية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "granularity",
+      "ar": "دقّة التقسيم",
+      "firstPage": "react-performance--component-granularity-splitting"
+    },
+    {
+      "en": "greedy search",
+      "ar": "البحث الجشع",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "guidance scale",
+      "ar": "مقياس التوجيه",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "hallucination",
+      "ar": "الهلوسة",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "handling special characters",
+      "ar": "التعامل مع الأحرف الخاصة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "hardware acceleration",
+      "ar": "التسريع بالعتاد",
+      "firstPage": "react-performance--animation-performance"
+    },
+    {
+      "en": "heap snapshot",
+      "ar": "لقطة الذاكرة",
+      "firstPage": "react-performance--memory-leak-detection"
+    },
+    {
+      "en": "high temperature",
+      "ar": "الحرارة المرتفعة، 1.5",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "higher-order component",
+      "ar": "مكوّن أعلى رتبة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "highlight updates",
+      "ar": "إبراز التحديثات",
+      "firstPage": "react-performance--debugging-performance-issues"
+    },
+    {
+      "en": "hints",
+      "ar": "تلميحات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "hook",
+      "ar": "خُطّاف",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "hook changed",
+      "ar": "تغيّر خُطّاف",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "hydration",
+      "ar": "الترطيب",
+      "firstPage": "react-performance--optimizing-server-side-rendering"
+    },
+    {
+      "en": "hydration payload",
+      "ar": "حمولة الترطيب",
+      "firstPage": "react-typescript--edge-ssr-hydration"
+    },
+    {
+      "en": "hypotheses",
+      "ar": "فرضيات",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "identity",
+      "ar": "هوية",
+      "firstPage": "react-performance--identity-stability-props"
+    },
+    {
+      "en": "identity drift",
+      "ar": "انزياح الهوية",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "identity stability",
+      "ar": "استقرار الهوية",
+      "firstPage": "react-performance--identity-stability-props"
+    },
+    {
+      "en": "iframe",
+      "ar": "الإطار المدمج",
+      "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
+    },
+    {
+      "en": "image-to-image",
+      "ar": "التوليد من صورة إلى صورة",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "immutable assets",
+      "ar": "الأصول غير القابلة للتغيير",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
+    },
+    {
+      "en": "imperative DOM",
+      "ar": "الـ DOM الأمْرِيّة",
+      "firstPage": "react-typescript--flushsync-and-imperative-dom"
+    },
+    {
+      "en": "imperative handle",
+      "ar": "المقبض الإجرائي",
+      "firstPage": "react-typescript--useref-and-imperative-handles"
+    },
+    {
+      "en": "impure components",
+      "ar": "المكوّنات غير النقية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "in our time",
+      "ar": "في زمننا",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "index signature",
+      "ar": "توقيع الفهرس",
+      "firstPage": "react-typescript--typescript-structural-typing"
+    },
+    {
+      "en": "induction heads",
+      "ar": "رؤوس الاستقراء",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "inference step",
+      "ar": "خطوة استدلال",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "instance",
+      "ar": "الموضوع",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "instruction fine-tuning",
+      "ar": "الضبط الدقيق بالتعليمات",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "integer token IDs",
+      "ar": "معرّفات عددية صحيحة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "interaction to Next Paint",
+      "ar": "INP، مدة التفاعل حتى الرسم التالي",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "interpretability",
+      "ar": "قابلية التفسير",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "interruptible rendering",
+      "ar": "التصيير القابل للمقاطعة",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "intrinsic elements",
+      "ar": "عناصر JSX المدمجة",
+      "firstPage": "react-typescript--mirror-dom-props"
+    },
+    {
+      "en": "jank",
+      "ar": "حجب الرسوم المتحركة",
+      "firstPage": "react-performance--animation-performance"
+    },
+    {
+      "en": "key",
+      "ar": "مفتاح",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "key/value tensors",
+      "ar": "موترات المفتاح/القيمة",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "keys",
+      "ar": "المفاتيح",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "lab data",
+      "ar": "بيانات المختبر",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "lanes",
+      "ar": "المسارات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "language modeling head",
+      "ar": "رأس نمذجة اللغة",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "largest Contentful Paint",
+      "ar": "LCP، أكبر رسم للمحتوى",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "latent",
+      "ar": "التمثيل الكامن",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "latent diffusion",
+      "ar": "عملية انتشار كامنة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "latent diffusion models",
+      "ar": "نماذج الانتشار الكامن",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "latent space",
+      "ar": "فضاء الكوامن",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "latents",
+      "ar": "الكوامن",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "layout",
+      "ar": "التخطيط",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "layout effects",
+      "ar": "تأثيرات التخطيط",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "layout phase",
+      "ar": "مرحلة التخطيط",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "layout shift",
+      "ar": "اهتزاز التخطيط",
+      "firstPage": "react-performance--uselayouteffect-performance"
+    },
+    {
+      "en": "layout thrashing",
+      "ar": "إرباك التخطيط",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "lazy loading",
+      "ar": "التحميل الكسول",
+      "firstPage": "react-typescript--code-splitting-lazy-types"
+    },
+    {
+      "en": "learned embeddings",
+      "ar": "التضمينات المتعلَّمة",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "learned linear transformations",
+      "ar": "تحويلات خطية متعلَّمة",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "learning rate/warmup",
+      "ar": "معدل التعلّم/التسخين",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "learning rates",
+      "ar": "معدّلات تعلّم",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "library interfaces",
+      "ar": "واجهات المكتبات",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "lift state up",
+      "ar": "ارفع الحالة إلى أعلى",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "lifting",
+      "ar": "رفع",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "lighting",
+      "ar": "الإضاءة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "lightweight composable adapters",
+      "ar": "مُوصِّلات خفيفة قابلة للتركيب",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "linear attention approximations",
+      "ar": "تقريبات الانتباه الخطي",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "linked list tree",
+      "ar": "شجرة قائمة مترابطة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "linting",
+      "ar": "الفحص الساكن",
+      "firstPage": "react-typescript--setting-up-linting-and-formatting"
+    },
+    {
+      "en": "local storage",
+      "ar": "التخزين المحلي",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "locator",
+      "ar": "محدِّد الموقع",
+      "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
+    },
+    {
+      "en": "logits processors وwarpers",
+      "ar": "المعالجات والمحوّلات",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "long tasks",
+      "ar": "المهام الطويلة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "loss",
+      "ar": "الفقد",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "lost detail",
+      "ar": "فقدان التفاصيل",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "low temperature",
+      "ar": "الحرارة المنخفضة، 0.2",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "low-Rank Adaptation",
+      "ar": "LoRA، التكيّف منخفض الرتبة",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "low-rank adapters",
+      "ar": "محوّلات منخفضة الرتبة",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "low-temperature beam",
+      "ar": "beam منخفض الحرارة",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "main thread",
+      "ar": "الخيط الرئيسي",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "maintenance burden",
+      "ar": "عبء الصيانة",
+      "firstPage": "react-performance--avoiding-unnecessary-dependencies"
+    },
+    {
+      "en": "manual memoization",
+      "ar": "حفظ النتائج يدويًا",
+      "firstPage": "react-performance--react-memo-react-19-and-compiler-era"
+    },
+    {
+      "en": "mapped types",
+      "ar": "الأنواع المُسقطة",
+      "firstPage": "react-typescript--advanced-type-tricks-for-react"
+    },
+    {
+      "en": "masked language modeling",
+      "ar": "نمذجة اللغة المقنّعة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "masked multi-head self-attention",
+      "ar": "الانتباه الذاتي متعدد الرؤوس المقنّع",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "masking",
+      "ar": "إخفاء",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "masks",
+      "ar": "الأقنعة",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "matrices",
+      "ar": "مصفوفتين",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "max length",
+      "ar": "الطول الأقصى",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "max tokens",
+      "ar": "عدد رموز أقصى",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "measure in production",
+      "ar": "قِس في الإنتاج",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "measurement",
+      "ar": "قياس",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "memo boundary",
+      "ar": "حدّ الحفظ",
+      "firstPage": "react-typescript--react-performance-with-typescript"
+    },
+    {
+      "en": "memoization",
+      "ar": "الحفظ في الذاكرة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "memoization boundaries",
+      "ar": "حدود الحفظ",
+      "firstPage": "react-performance--context-api-performance-pitfalls"
+    },
+    {
+      "en": "memoization features",
+      "ar": "ميزات حفظ النتائج",
+      "firstPage": "react-performance--custom-equality-checks-areequal"
+    },
+    {
+      "en": "memoization hooks",
+      "ar": "خُطّافات حفظ النتائج",
+      "firstPage": "react-performance--avoiding-over-memoization"
+    },
+    {
+      "en": "memoize",
+      "ar": "احفظ الأمور في الذاكرة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "memoizing expensive computations",
+      "ar": "حفظ الحسابات المكلفة في الذاكرة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "memory",
+      "ar": "الذاكرة",
+      "firstPage": "react-performance--avoiding-over-memoization"
+    },
+    {
+      "en": "memory leak",
+      "ar": "تسرّب الذاكرة",
+      "firstPage": "react-performance--memory-leak-detection"
+    },
+    {
+      "en": "memory problems",
+      "ar": "مشكلات الذاكرة",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "micro-frontend",
+      "ar": "الواجهة الأمامية المصغّرة",
+      "firstPage": "react-performance--micro-frontend-performance"
+    },
+    {
+      "en": "min/max length",
+      "ar": "الحد الأدنى/الأقصى للطول",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "mixed precision",
+      "ar": "الدقة المختلطة، fp16/bf16",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "model ID",
+      "ar": "معرّف النموذج",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "model weights",
+      "ar": "أوزان النموذج",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "module declaration",
+      "ar": "إقرار الوحدة",
+      "firstPage": "react-typescript--assets-and-module-declarations"
+    },
+    {
+      "en": "module resolution",
+      "ar": "حلّ الوحدات",
+      "firstPage": "react-typescript--module-resolution-and-paths"
+    },
+    {
+      "en": "monolithic component",
+      "ar": "مكوّن متجانس ضخم",
+      "firstPage": "react-performance--component-granularity-splitting"
+    },
+    {
+      "en": "monolithic state object",
+      "ar": "كائن حالة واحد متضخّم",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "monorepo",
+      "ar": "المستودع الموحّد",
+      "firstPage": "react-typescript--monorepos-and-shared-ui-types"
+    },
+    {
+      "en": "multi-head attention",
+      "ar": "الانتباه متعدد الرؤوس",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "multi-runtime",
+      "ar": "تعدّد عوالم التشغيل",
+      "firstPage": "react-typescript--edge-ssr-and-runtime-types"
+    },
+    {
+      "en": "mutation",
+      "ar": "الطفرة",
+      "firstPage": "react-typescript--react-query-trpc"
+    },
+    {
+      "en": "mutation phase",
+      "ar": "مرحلة التحوير",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "mutations",
+      "ar": "الطفرات",
+      "firstPage": "react-performance--apollo-client-optimization"
+    },
+    {
+      "en": "named entity recognition",
+      "ar": "التعرّف على الكيانات المسمّاة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "named export",
+      "ar": "التصدير المسمّى",
+      "firstPage": "react-typescript--code-splitting-lazy-types"
+    },
+    {
+      "en": "necessary",
+      "ar": "ضرورية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "network",
+      "ar": "الشبكة",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "next-token probabilities",
+      "ar": "احتمالات الرمز التالي",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "noise",
+      "ar": "التشويش",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "noise injection",
+      "ar": "إضافة الضوضاء",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "noise schedule",
+      "ar": "جدول الضوضاء",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "object pooling",
+      "ar": "تجميع الكائنات",
+      "firstPage": "react-performance--memory-management-deep-dive"
+    },
+    {
+      "en": "offset mapping",
+      "ar": "ربط الإزاحات",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "offsets",
+      "ar": "الإزاحات",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "on failure",
+      "ar": "عند الفشل",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "on success",
+      "ar": "عند النجاح",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "optimistic state",
+      "ar": "الحالة المتفائلة",
+      "firstPage": "react-typescript--useoptimistic-typed-optimism"
+    },
+    {
+      "en": "optimistic update",
+      "ar": "التحديث المتفائل",
+      "firstPage": "react-typescript--updating-todos-optimistic"
+    },
+    {
+      "en": "optimistic updates",
+      "ar": "التحديثات التفاؤلية",
+      "firstPage": "react-performance--concurrent-react-scheduling"
+    },
+    {
+      "en": "optimization hooks",
+      "ar": "خُطّافا تحسين للأداء",
+      "firstPage": "react-performance--usememo-usecallback-in-react-19"
+    },
+    {
+      "en": "optimized attention kernels",
+      "ar": "نوى الانتباه المُحسَّنة",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "optimized kernels",
+      "ar": "نوى مُحسَّنة",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "overfitting",
+      "ar": "الإفراط في التخصيص",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "overloads",
+      "ar": "التحميلات الزائدة",
+      "firstPage": "react-typescript--prop-combinations-and-unions"
+    },
+    {
+      "en": "oversaturation",
+      "ar": "الإفراط في التشبّع",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "overscan",
+      "ar": "عدد التجاوز",
+      "firstPage": "react-performance--windowing-and-virtualization"
+    },
+    {
+      "en": "padding",
+      "ar": "الحشو",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "padding mask",
+      "ar": "قناع الحشو",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "pagination",
+      "ar": "الترقيم الصفحي",
+      "firstPage": "react-typescript--fetching-data-usestate"
+    },
+    {
+      "en": "parameter-efficient",
+      "ar": "فعّالة من حيث المعاملات",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "parameters",
+      "ar": "المعاملات",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "parent",
+      "ar": "مكوّنه الأب",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "parent rendered",
+      "ar": "صُيّر المكوّن الأب",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "passes",
+      "ar": "ممرات",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "passive effects phase",
+      "ar": "مرحلة التأثيرات السلبية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "patch",
+      "ar": "رقعة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "path alias",
+      "ar": "مسار الاختصار",
+      "firstPage": "react-typescript--module-resolution-and-paths"
+    },
+    {
+      "en": "pending updates",
+      "ar": "التحديثات المعلّقة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "performance budget",
+      "ar": "ميزانية الأداء",
+      "firstPage": "react-performance--performance-budgets-and-automation"
+    },
+    {
+      "en": "performance model",
+      "ar": "نموذج أداء",
+      "firstPage": "react-performance--identity-stability-props"
+    },
+    {
+      "en": "periodic samples",
+      "ar": "عيّنات دورية",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "perplexity",
+      "ar": "الحيرة",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "pipeline",
+      "ar": "الأنبوب",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "pixel space",
+      "ar": "فضاء البكسل",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "pixels",
+      "ar": "بكسلات",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "plugin ecosystem",
+      "ar": "منظومة الإضافات",
+      "firstPage": "react-performance--swc-speedy-web-compiler"
+    },
+    {
+      "en": "polymorphic",
+      "ar": "متعدد الأشكال",
+      "firstPage": "react-typescript--migrating-from-proptypes"
+    },
+    {
+      "en": "polymorphic component",
+      "ar": "المكوّن متعدد الأشكال",
+      "firstPage": "react-typescript--polymorphic-components-and-as-prop"
+    },
+    {
+      "en": "position",
+      "ar": "الموضع",
+      "firstPage": "react-performance--understanding-reconciliation-react-19"
+    },
+    {
+      "en": "positional encodings",
+      "ar": "ترميزات المواضع",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "positional heads",
+      "ar": "الرؤوس الموضعية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "positional settings",
+      "ar": "إعدادات المواضع",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "positive/negative prompts",
+      "ar": "أوامر إيجابية/سلبية",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "pre-push hook",
+      "ar": "خطّاف pre-push",
+      "firstPage": "self-testing-ai-agents--git-hooks-with-lefthook"
+    },
+    {
+      "en": "pre-tokens",
+      "ar": "مقاطع أولية",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "precision",
+      "ar": "الإحكام",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "prefetching",
+      "ar": "الجلب المسبق",
+      "firstPage": "react-typescript--react-query-trpc"
+    },
+    {
+      "en": "preinit",
+      "ar": "التهيئة المسبقة",
+      "firstPage": "react-performance--resource-preloading-apis"
+    },
+    {
+      "en": "preload",
+      "ar": "التحميل المسبق",
+      "firstPage": "react-performance--resource-preloading-apis"
+    },
+    {
+      "en": "prerendering",
+      "ar": "التصيير المسبق",
+      "firstPage": "react-performance--priority-hints-resource-loading"
+    },
+    {
+      "en": "preserving referential equality",
+      "ar": "الحفاظ على المساواة المرجعية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "prior preservation",
+      "ar": "الحفاظ على المقدّمات",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "priority",
+      "ar": "الأولوية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "priority hints",
+      "ar": "تلميحات الأولوية",
+      "firstPage": "react-performance--priority-hints-resource-loading"
+    },
+    {
+      "en": "priority scheduling",
+      "ar": "جدولة الأولويات",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "priority-based scheduling",
+      "ar": "جدولة قائمة على الأولوية",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "probability distribution",
+      "ar": "التوزيع الاحتمالي",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "production build",
+      "ar": "نسخة الإنتاج",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "profile",
+      "ar": "ملف تعريف للأداء",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "programming model",
+      "ar": "نموذج برمجي",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "progressive loading",
+      "ar": "التحميل التدريجي",
+      "firstPage": "react-performance--image-and-asset-optimization"
+    },
+    {
+      "en": "project references",
+      "ar": "مراجع المشاريع",
+      "firstPage": "react-typescript--monorepos-and-shared-ui-types"
+    },
+    {
+      "en": "prompt",
+      "ar": "مطالبة",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "prompt ignored",
+      "ar": "تجاهل الأمر",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "prompts",
+      "ar": "الأوامر",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "prop drilling",
+      "ar": "تمرير الخصائص المتشعّب",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "props",
+      "ar": "خصائصه",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "props changed",
+      "ar": "تغيّرت الخصائص",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "props objects",
+      "ar": "كائنا الخصائص",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "provider",
+      "ar": "مزوّد",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "push notifications",
+      "ar": "إشعارات الدفع",
+      "firstPage": "react-performance--service-worker-strategies"
+    },
+    {
+      "en": "q/K/V projections",
+      "ar": "إسقاطات Q/K/V",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "quadratic blow-up",
+      "ar": "الانفجار التربيعي",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "quality modifiers",
+      "ar": "محدّدات الجودة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "quantization",
+      "ar": "التكميم",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "query",
+      "ar": "استعلامك",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "query complexity",
+      "ar": "تعقيد الاستعلامات",
+      "firstPage": "react-performance--graphql-react-performance"
+    },
+    {
+      "en": "race conditions",
+      "ar": "حالات التسابق",
+      "firstPage": "react-performance--useactionstate-performance"
+    },
+    {
+      "en": "random noise",
+      "ar": "ضوضاء عشوائية",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "random seeds",
+      "ar": "البذور العشوائية",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "randomness",
+      "ar": "العشوائية",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "ranked",
+      "ar": "المرتّبة",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "raw bytes",
+      "ar": "بايتات خام",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "re-render",
+      "ar": "إعادة تصيير المكوّن",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "re-renders",
+      "ar": "إعادات تصيير",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "readonly",
+      "ar": "للقراءة فقط",
+      "firstPage": "react-typescript--react-performance-with-typescript"
+    },
+    {
+      "en": "real user monitoring",
+      "ar": "المراقبة الحقيقية للمستخدمين",
+      "firstPage": "react-performance--production-performance-monitoring"
+    },
+    {
+      "en": "recall",
+      "ar": "الاستدعاء",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "reconciliation",
+      "ar": "عملية المطابقة",
+      "firstPage": "react-performance--understanding-reconciliation-react-19"
+    },
+    {
+      "en": "reconciliation algorithm",
+      "ar": "خوارزمية المطابقة",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "reference equality",
+      "ar": "تساوي المراجع",
+      "firstPage": "react-performance--identity-stability-props"
+    },
+    {
+      "en": "reference equality problems",
+      "ar": "تساوي المراجع",
+      "firstPage": "react-performance--usememo-usecallback-in-react-19"
+    },
+    {
+      "en": "reference images",
+      "ar": "صور المرجع",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "referential stability",
+      "ar": "استقرار المرجعية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "regression",
+      "ar": "انحدار الأداء",
+      "firstPage": "react-performance--performance-testing-implementation"
+    },
+    {
+      "en": "remounts",
+      "ar": "إعادات تركيب",
+      "firstPage": "react-performance--key-stability-in-lists"
+    },
+    {
+      "en": "render boundaries",
+      "ar": "حدود للتصيير",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "render phase",
+      "ar": "مرحلة التصيير",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "render props",
+      "ar": "خصائص التصيير",
+      "firstPage": "react-typescript--render-props-and-hoc-alternatives"
+    },
+    {
+      "en": "render storms",
+      "ar": "عواصف التصيير",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "rendering pipeline",
+      "ar": "خط تصيير المتصفح",
+      "firstPage": "react-performance--animation-performance"
+    },
+    {
+      "en": "renders",
+      "ar": "عمليات التصيير",
+      "firstPage": "react-performance--understanding-reconciliation-react-19"
+    },
+    {
+      "en": "repeatable process",
+      "ar": "عملية قابلة للتكرار",
+      "firstPage": "react-performance--debugging-performance-issues"
+    },
+    {
+      "en": "repeated patterns",
+      "ar": "الأنماط المتكرّرة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "repetition",
+      "ar": "التكرار",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "repetition penalties",
+      "ar": "العقوبات",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "repetition penalty",
+      "ar": "عقوبة تكرار",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "reproducibility",
+      "ar": "قابلية إعادة الإنتاج",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "residual connections",
+      "ar": "الوصلات المتبقية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "resolution artifacts",
+      "ar": "شوائب الدقة",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "resource factory",
+      "ar": "مصنع الموارد",
+      "firstPage": "react-typescript--the-use-hook-and-suspense-typing"
+    },
+    {
+      "en": "response time",
+      "ar": "زمن استجابة",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "responsive images",
+      "ar": "الصور المتجاوبة",
+      "firstPage": "react-performance--image-and-asset-optimization"
+    },
+    {
+      "en": "retry",
+      "ar": "إعادة محاولة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "reverse process",
+      "ar": "العملية العكسية",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "revision",
+      "ar": "إصدارًا",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "rotary position embeddings",
+      "ar": "RoPE، تضمينات المواضع الدورانية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "runtime validation",
+      "ar": "التحقّق وقت التشغيل",
+      "firstPage": "react-typescript--data-fetching-and-runtime-validation"
+    },
+    {
+      "en": "satisfies operator",
+      "ar": "معامل satisfies",
+      "firstPage": "react-typescript--advanced-type-tricks-for-react"
+    },
+    {
+      "en": "scales",
+      "ar": "مقاييس",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "scheduler",
+      "ar": "مُجدول",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "schedulers",
+      "ar": "المجدولات",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "schema",
+      "ar": "المخطّط",
+      "firstPage": "react-typescript--data-fetching-and-runtime-validation"
+    },
+    {
+      "en": "secret scanning",
+      "ar": "فحص الأسرار",
+      "firstPage": "self-testing-ai-agents--git-hooks-with-lefthook"
+    },
+    {
+      "en": "security vulnerabilities",
+      "ar": "ثغرات الأمان",
+      "firstPage": "react-performance--avoiding-unnecessary-dependencies"
+    },
+    {
+      "en": "seeds",
+      "ar": "البذور",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "selective hydration",
+      "ar": "الترطيب الانتقائي",
+      "firstPage": "react-performance--optimizing-server-side-rendering"
+    },
+    {
+      "en": "selector",
+      "ar": "المحدِّد",
+      "firstPage": "react-performance--context-api-performance-pitfalls"
+    },
+    {
+      "en": "selector pattern",
+      "ar": "نمط المحدِّد",
+      "firstPage": "react-typescript--context-and-selectors-typing"
+    },
+    {
+      "en": "self-attention",
+      "ar": "الانتباه الذاتي",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "semantic heads",
+      "ar": "الرؤوس الدلالية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "separate adapters",
+      "ar": "مُوصِّلات منفصلة",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "sequence-to-sequence models",
+      "ar": "نماذج متتالية-إلى-متتالية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "serializable",
+      "ar": "قابل للتسلسل",
+      "firstPage": "react-typescript--react-server-components-types"
+    },
+    {
+      "en": "serialization",
+      "ar": "تسلسل الخصائص",
+      "firstPage": "react-performance--react-server-components-rsc"
+    },
+    {
+      "en": "server action",
+      "ar": "إجراء الخادم",
+      "firstPage": "react-typescript--rsc-server-actions"
+    },
+    {
+      "en": "server-sent events",
+      "ar": "أحداث الخادم المرسلة",
+      "firstPage": "react-performance--real-time-data-performance"
+    },
+    {
+      "en": "servers",
+      "ar": "الخوادم",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "service layer",
+      "ar": "طبقة الخدمة",
+      "firstPage": "react-typescript--full-crud-todo-app"
+    },
+    {
+      "en": "shallow comparison",
+      "ar": "المقارنة السطحية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "shared elements",
+      "ar": "العناصر المشتركة",
+      "firstPage": "react-performance--view-transitions-api"
+    },
+    {
+      "en": "sharing the same data",
+      "ar": "مشاركة البيانات نفسها",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "side effects",
+      "ar": "الآثار الجانبية",
+      "firstPage": "react-performance--tree-shaking-optimization"
+    },
+    {
+      "en": "signs of overfitting",
+      "ar": "مؤشرات فرط التأقلم",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "single tokens",
+      "ar": "رموزًا مفردة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "sinusoidal encodings",
+      "ar": "الترميزات الجيبية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "skeleton loaders",
+      "ar": "هياكل التحميل",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "skill",
+      "ar": "المهارة",
+      "firstPage": "self-testing-ai-agents--skills-rules-and-hooks"
+    },
+    {
+      "en": "slicing",
+      "ar": "التقطيع",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "sliding windows",
+      "ar": "النوافذ المنزلقة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "slot",
+      "ar": "الخانة",
+      "firstPage": "react-typescript--compound-components-and-slots-typing"
+    },
+    {
+      "en": "smart upscaling",
+      "ar": "تكبير ذكي",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "soft delete",
+      "ar": "الحذف الناعم",
+      "firstPage": "react-typescript--deleting-todos-state-cleanup"
+    },
+    {
+      "en": "source images",
+      "ar": "صور مصدر",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "sparse attention",
+      "ar": "الانتباه المتناثر",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "special tokens",
+      "ar": "الرموز الخاصة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "special vectors",
+      "ar": "متجهات خاصة",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "stable callback identities",
+      "ar": "هويات ثابتة لدوال الاستدعاء المرتد",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "stack",
+      "ar": "كومة",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "stacked transformer blocks",
+      "ar": "كتل المحوّلات المكدّسة",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "stale closures",
+      "ar": "الإغلاقات القديمة",
+      "firstPage": "react-performance--usetransition-and-starttransition"
+    },
+    {
+      "en": "start with derived state",
+      "ar": "ابدأ بالحالة المشتقّة",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "state",
+      "ar": "حالته",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "state changed",
+      "ar": "تغيّرت الحالة",
+      "firstPage": "react-performance--measuring-performance-with-real-tools"
+    },
+    {
+      "en": "state management",
+      "ar": "إدارة الحالة",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "state management library",
+      "ar": "مكتبة إدارة حالة",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "state update",
+      "ar": "تحديث حالة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "static analysis",
+      "ar": "تحليل ساكن",
+      "firstPage": "react-performance--react-19-compiler-guide"
+    },
+    {
+      "en": "static embeddings",
+      "ar": "التضمينات الساكنة",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "stop conditions",
+      "ar": "شروط إيقاف",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "stop sequences",
+      "ar": "متتاليات إيقاف",
+      "firstPage": "python-ai--attention-and-pipeline-checklist"
+    },
+    {
+      "en": "stop token",
+      "ar": "رمز إيقاف",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "streaming",
+      "ar": "التدفق",
+      "firstPage": "react-performance--streaming-ssr-optimization"
+    },
+    {
+      "en": "streaming SSR",
+      "ar": "SSR المتدفق",
+      "firstPage": "react-performance--optimizing-server-side-rendering"
+    },
+    {
+      "en": "strength",
+      "ar": "معامل القوة",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "strictness",
+      "ar": "الصرامة",
+      "firstPage": "react-typescript--strictness-options-for-react"
+    },
+    {
+      "en": "structural typing",
+      "ar": "الأنواع البنيوية",
+      "firstPage": "react-typescript--typescript-structural-typing"
+    },
+    {
+      "en": "style",
+      "ar": "الأسلوب",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "style transfer",
+      "ar": "نقل الأسلوب",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "subject",
+      "ar": "الموضوع",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "subject class",
+      "ar": "صفّ الموضوع",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "subword algorithms",
+      "ar": "خوارزميات الكلمات الفرعية",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "subword tokenization",
+      "ar": "ترميز الكلمات الفرعية، BPE/WordPiece/SentencePiece",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "subwords",
+      "ar": "كلمات فرعية",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "surrogate keys",
+      "ar": "المفاتيح البديلة",
+      "firstPage": "react-performance--cdn-caching-immutable-assets"
+    },
+    {
+      "en": "synchronous",
+      "ar": "متزامنًا",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "syncing changes",
+      "ar": "مزامنة التغييرات",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "syntactic heads",
+      "ar": "الرؤوس النحوية",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "syntactically and conceptually",
+      "ar": "نحويًا ومفاهيميًا",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "synthetic metrics",
+      "ar": "مقاييس الأداء الاصطناعية",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "task performance",
+      "ar": "الأداء الخاص بالمهمة",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "temperature",
+      "ar": "الحرارة",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "template literal types",
+      "ar": "القوالب النصّية",
+      "firstPage": "react-typescript--typescript-template-literal-types"
+    },
+    {
+      "en": "tensors",
+      "ar": "موتّرات",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "test factory",
+      "ar": "مصنع الاختبار",
+      "firstPage": "react-typescript--typescript-react-testing"
+    },
+    {
+      "en": "test prompts",
+      "ar": "أوامر الاختبار",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "test pyramid",
+      "ar": "هرم الاختبار",
+      "firstPage": "react-performance--performance-testing-strategy"
+    },
+    {
+      "en": "testing complexity",
+      "ar": "تعقيد الاختبار",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "text encoder",
+      "ar": "مُرمِّز نصي",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "text prompts",
+      "ar": "أوامر نصية",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "text-to-image",
+      "ar": "التوليد من نص إلى صورة",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "third-party compatibility",
+      "ar": "التوافق مع أطراف ثالثة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "throttle",
+      "ar": "الخنق",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "throws a promise",
+      "ar": "يرمي وعدًا",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "tight coupling",
+      "ar": "الاقتران المحكم",
+      "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "time efficiency",
+      "ar": "كفاءة الوقت",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "time slicing",
+      "ar": "تقطيع الوقت",
+      "firstPage": "react-typescript--concurrent-features-typing-patterns"
+    },
+    {
+      "en": "time-slicing",
+      "ar": "تقسيم الوقت",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "token IDs",
+      "ar": "معرّفات رموز",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "token embeddings",
+      "ar": "تضمينات الرموز",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "token type IDs",
+      "ar": "معرّفات نوع الرمز",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "tokenization",
+      "ar": "الترميز",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "tokenizer",
+      "ar": "مُرمِّز",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "tokenizers mismatch",
+      "ar": "عدم توافق المُرمِّزات",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "tokens",
+      "ar": "رموز",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "top-K sampling",
+      "ar": "أخذ العيّنات Top-K",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "top-P (nucleus) sampling",
+      "ar": "أخذ العيّنات Top-P",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "training loop",
+      "ar": "حلقة التدريب",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "training parameters",
+      "ar": "معاملات التدريب",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "transferables",
+      "ar": "الكائنات القابلة للنقل",
+      "firstPage": "react-performance--web-workers-with-react"
+    },
+    {
+      "en": "transformation",
+      "ar": "تحويل",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "transformer models",
+      "ar": "نماذج المحوّلات",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "transition",
+      "ar": "انتقال",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "transition updates",
+      "ar": "تحديثات الانتقال",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "transitions",
+      "ar": "الانتقالات",
+      "firstPage": "react-performance--concurrent-react-scheduling"
+    },
+    {
+      "en": "tree shaking",
+      "ar": "إزالة الشيفرة غير المستخدمة",
+      "firstPage": "react-performance--avoiding-unnecessary-dependencies"
+    },
+    {
+      "en": "truncation",
+      "ar": "البتر",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "truthiness",
+      "ar": "الصحّة",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
+      "en": "tsconfig",
+      "ar": "ملف ضبط TypeScript",
+      "firstPage": "react-typescript--tsconfig-deep-dive-react"
+    },
+    {
+      "en": "type assertion",
+      "ar": "تأكيد نوعي",
+      "firstPage": "react-typescript--debugging-typescript-errors-guide"
+    },
+    {
+      "en": "type coverage",
+      "ar": "تغطية الأنواع",
+      "firstPage": "react-typescript--type-level-testing-in-practice"
+    },
+    {
+      "en": "type guard",
+      "ar": "حارس الأنواع",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
+      "en": "type inference",
+      "ar": "استنتاج الأنواع",
+      "firstPage": "react-typescript--typescript-type-inference-mastery"
+    },
+    {
+      "en": "type narrowing",
+      "ar": "تضييق الأنواع",
+      "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
+    },
+    {
+      "en": "type-level programming",
+      "ar": "البرمجة على مستوى الأنواع",
+      "firstPage": "react-typescript--typescript-type-level-programming"
+    },
+    {
+      "en": "unconditional predictions",
+      "ar": "غير المشروطة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "unconditional prompt",
+      "ar": "الأمر غير المشروط",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "uncontrolled input",
+      "ar": "المكوّن غير المُتحكَّم به",
+      "firstPage": "react-typescript--forms-events-and-number-inputs"
+    },
+    {
+      "en": "underfitting",
+      "ar": "القصور في التخصيص",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "unique ID",
+      "ar": "معرّف فريد",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "unique IDs",
+      "ar": "معرّفات فريدة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "unique identifier token",
+      "ar": "رمز معرّف فريدًا",
+      "firstPage": "python-ai--dreambooth"
+    },
+    {
+      "en": "unique token",
+      "ar": "رمز فريد",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "unknown",
+      "ar": "غير معروفة",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "unnecessary",
+      "ar": "غير ضرورية",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "update rule",
+      "ar": "قاعدة التحديث",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "upsampling path",
+      "ar": "مسار لزيادة الدقة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "upscaling",
+      "ar": "التكبير",
+      "firstPage": "python-ai--image-to-image"
+    },
+    {
+      "en": "urgent updates",
+      "ar": "التحديثات العاجلة",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "user input",
+      "ar": "مدخل من المستخدم",
+      "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "user input event",
+      "ar": "حدث إدخال مستخدم",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "user interactions",
+      "ar": "تفاعلات المستخدم",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "utility type",
+      "ar": "نوع أداة",
+      "firstPage": "react-typescript--typescript-utility-types-complete"
+    },
+    {
+      "en": "utility types",
+      "ar": "أنواع الأدوات",
+      "firstPage": "react-typescript--utility-types-in-practice"
+    },
+    {
+      "en": "valid dimensions",
+      "ar": "الأبعاد الصالحة",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "valid latent resolutions",
+      "ar": "دقّات كامنة صالحة، مضاعفات",
+      "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "values",
+      "ar": "القيم",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "viewport",
+      "ar": "إطار العرض",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "virtual DOM",
+      "ar": "دومًا افتراضيًا",
+      "firstPage": "react-performance--virtual-dom-fiber-architecture"
+    },
+    {
+      "en": "virtual scrolling",
+      "ar": "التمرير الافتراضي",
+      "firstPage": "react-performance--understanding-reconciliation-react-19"
+    },
+    {
+      "en": "virtualization",
+      "ar": "المحاكاة الافتراضية",
+      "firstPage": "react-performance--real-time-data-performance"
+    },
+    {
+      "en": "visual regression",
+      "ar": "الانحدار البصري",
+      "firstPage": "self-testing-ai-agents--index"
+    },
+    {
+      "en": "visual stability",
+      "ar": "الاستقرار البصري",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "vocabulary",
+      "ar": "مفردات",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "warpers",
+      "ar": "المحوّلات",
+      "firstPage": "python-ai--decoders"
+    },
+    {
+      "en": "watch for regressions",
+      "ar": "راقب الانتكاسات",
+      "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "web Workers",
+      "ar": "عمّال الويب",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "weight decay",
+      "ar": "اضمحلال الأوزان",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "weights",
+      "ar": "الأوزان",
+      "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "when not to use",
+      "ar": "موانع الاستخدام",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "when to use",
+      "ar": "التبرير",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "widening",
+      "ar": "التوسيع",
+      "firstPage": "react-typescript--typescript-type-inference-mastery"
+    },
+    {
+      "en": "widgets",
+      "ar": "أدوات مصغّرة",
+      "firstPage": "react-performance--lifting-state-intelligently"
+    },
+    {
+      "en": "windowing",
+      "ar": "التصيير النوافذي",
+      "firstPage": "react-performance--windowing-and-virtualization"
+    },
+    {
+      "en": "word embedding",
+      "ar": "تضمين كلمة",
+      "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "work in progress",
+      "ar": "العمل الجاري",
+      "firstPage": "react-performance--index"
+    },
+    {
+      "en": "worker",
+      "ar": "العامل",
+      "firstPage": "react-performance--offscreen-canvas-webgl"
+    },
+    {
+      "en": "worker pool",
+      "ar": "مجموعة العمّال",
+      "firstPage": "react-performance--web-workers-with-react"
+    },
+    {
+      "en": "wrong max length",
+      "ar": "طول أقصى خاطئ",
+      "firstPage": "python-ai--tokenization"
+    },
+    {
+      "en": "yielding",
+      "ar": "التنازل",
+      "firstPage": "react-performance--index"
+    }
+  ],
+  "notes": [
+    {
+      "ar": "الترميز",
+      "en": [
+        "tokenization",
+        "encoding"
+      ],
+      "decision": "One Arabic word covers both senses on purpose: الترميز is the established Arabic term for tokenization in ML writing, and also the standard rendering of encoding (as in BPE and فك الترميز for decoding). Kept as one gloss rather than inventing التقطيع for tokenization.",
+      "pages": [
+        "python-ai--tokenization",
+        "python-ai--attention-mechanism"
+      ]
+    }
+  ]
+}

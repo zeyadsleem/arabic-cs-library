@@ -1,5 +1,5 @@
 ---
-title: نمط النموذج الأولي (prototype)
+title: "Prototype Pattern (نمط النموذج الأولي)"
 lang: ar
 source: https://www.patterns.dev/vanilla/prototype-pattern/
 ---
@@ -9,7 +9,7 @@ source: https://www.patterns.dev/vanilla/prototype-pattern/
 
 يستعرض هذا المقال جانبَي النمط: النموذج الأولي بوصفه تفويضًا (الشكل الأصلي في JavaScript)، والنموذج الأولي بوصفه قالبًا (شكل الاستنساخ)، مع واجهات برمجية حديثة ستستخدمها فعليًا في عام 2025.
 
-## التفويض: كل كائن يشير إلى كائن آخر
+## Delegation: every object points at another one (التفويض: كل كائن يشير إلى كائن آخر)
 
 كل كائن JavaScript له خانة داخلية، `[[Prototype]]`، تكون إما `null` أو مرجعًا إلى كائن آخر. عندما تقرأ خاصية، يفحص المحرك الكائن نفسه أولًا؛ وإذا لم يجد تطابقًا، يتبع `[[Prototype]]` ويحاول مجددًا، ماشيًا في السلسلة حتى يجد الخاصية أو يصل إلى `null`.
 
@@ -25,7 +25,8 @@ const button = Object.create(widget);
 button.label = "Save";
 button.theme = "primary";
 button.render();             // "<div class=\"primary\">Save</div>"
-Object.getPrototypeOf(button) === widget; // true```
+Object.getPrototypeOf(button) === widget; // true
+```
 
 يمتلك `button` خاصيتين بالضبط: `label` و`theme`. توجد طريقة `render` على `widget`، لكن يستطيع `button` استدعاؤها لأن البحث يتسرب إلى أسفل السلسلة. هذا هو نمط النموذج الأولي كاملًا بصياغته في JavaScript — لا نسخة، ولا صنف، مجرد كائن يفوّض العمل إلى آخر.
 
@@ -44,19 +45,20 @@ this.label = label;
 this.theme = theme;
 this.icon = icon;
 }
-}```
+}
+```
 
 ... تستقر طريقة `render` على `Widget.prototype`، ولكل نسخة من `IconButton` سلسلة `[[Prototype]]` تنتهي بـ `IconButton.prototype → Widget.prototype → Object.prototype → null`. ويجري حل الاستدعاء `new IconButton(...).render()` عبر تلك السلسلة، تمامًا كما فعل المثال الحرفي باستخدام `Object.create`. إن `class` مجرد طريقة أكثر ملاءمة لكتابة الشيء نفسه.
 
 النتيجة العملية: توجد الطرق *مرة واحدة* لكل صنف، لا مرة واحدة لكل نسخة. تتشارك عشرة آلاف نسخة من `IconButton` مرجعًا واحدًا لوظيفة `render`. هذه هي الميزة في الذاكرة التي كانت مجموعة الأربعة (GoF) تهتم بها، لكنك تحصل عليها مجانًا في JavaScript ما دمت تحتفظ بالطرائق على النموذج الأولي، أي معرفتها داخل جسم `class` لا تعيينها داخل الدالة المنشئة.
 
-## الاستنساخ: متى لا يكون التفويض هو الحل
+## Cloning: when delegation isn’t the answer (الاستنساخ: متى لا يكون التفويض هو الحل)
 
 التفويض رائع لمشاركة *السلوك*. لكنه الأداة الخطأ لمشاركة *الحالة*. إذا احتاج كائنان إلى نسختيهما المستقلتين من تكوين متداخل، فيجب عليك فعليًا نسخه.
 
 هناك ثلاثة خيارات تزايدًا مع درجة الدقة.
 
-### 1. عامل الانتشار (spread) للنسخ السطحي مع الاستبدالات
+### 1. Spread for shallow copy plus overrides (عامل الانتشار للنسخ السطحي مع الاستبدالات)
 
 ```javascript
 const baseConfig = {
@@ -64,7 +66,8 @@ retries: 3,
 timeoutMs: 5000,
 headers: { "User-Agent": "patterns.dev" },
 };
-const prodConfig = { ...baseConfig, timeoutMs: 30_000 };```
+const prodConfig = { ...baseConfig, timeoutMs: 30_000 };
+```
 
 هذا هو النمط الذي تلجأ إليه في 90% من الوقت. تذكر فقط أن `prodConfig.headers === baseConfig.headers` — فعامل الانتشار يعمل على مستوى واحد. سيؤدي تعديل `prodConfig.headers["X-Trace"]` إلى تعديل `baseConfig.headers` أيضًا. وهذا مصدر حقيقي للأخطاء.
 
@@ -80,11 +83,12 @@ endpoints: new Map([["read", "/r"], ["write", "/w"]]),
 };
 const copy = structuredClone(config);
 copy.tags.add("experimental");
-config.tags.has("experimental"); // false — independent```
+config.tags.has("experimental"); // false — independent
+```
 
 لا تنسخ الدوال أو عُقد DOM أو نسخ الأصناف؛ إذ تحصل على كائن عادي من دون نموذج أولي. تعامل معها بوصفها «نسخًا عميقًا لحالة قابلة للتسلسل»، لا «نسخًا عامًا لكائن».
 
-### 3. استنساخ نسخة صنف
+### 3. Class instance cloning (استنساخ نسخة صنف)
 
 يتطلب استنساخ نسخة من صنف مع إبقاء النموذج الأولي سليمًا مساعدة صغيرة:
 
@@ -92,11 +96,12 @@ config.tags.has("experimental"); // false — independent```
 function cloneInstance(instance) {
 const copy = Object.create(Object.getPrototypeOf(instance));
 return Object.assign(copy, structuredClone({ ...instance }));
-}```
+}
+```
 
 يمنحك `Object.create(proto)` كائنًا جديدًا على سلسلة النماذج الأولي الصحيحة، كي يستمر عمل `instanceof`. ويجري `structuredClone({ ...instance })` نسخًا عميقًا للخصائص الذاتية. وبدمجهما، تكون قد أعدت بناء الأصل. هذا أقرب ما يصل إليه JavaScript إلى فكرة «النموذج الأولي بوصفه قالبًا» في GoF، وهو مفيد للاحتفاظ به في جعبتك لأشياء مثل مكدسات التراجع في المحررات أو بانئات بيانات الاختبار.
 
-## عنصر HTML `` هو نمط النموذج الأولي في DOM
+## HTML `` is the DOM’s prototype pattern (عنصر HTML `` هو نمط النموذج الأولي في DOM)
 
 يأتي المتصفح بنمط نموذج أولي مدمج لعُقد DOM. ضع ترميزًا خاملًا داخل ``، واستنسخه كلما احتجت نسخة جديدة، ثم أدرجه في الشجرة الحية:
 
@@ -106,7 +111,8 @@ return Object.assign(copy, structuredClone({ ...instance }));
 <h3 class="card-title"></h3>
 <p class="card-body"></p>
 </article>
-</template>```
+</template>
+```
 
 ```javascript
 const cardTemplate = document.getElementById("card");
@@ -116,11 +122,12 @@ node.querySelector(".card-title").textContent = title;
 node.querySelector(".card-body").textContent = body;
 return node;
 }
-list.append(makeCard({ title: "Hello", body: "World" }));```
+list.append(makeCard({ title: "Hello", body: "World" }));
+```
 
 يُحلّل DOM للقالب مرة واحدة. وينتج `cloneNode(true)` نسخة عميقة من تلك الشجرة الفرعية من دون إعادة تحليل HTML أو تشغيل سكربتات جزء المستند. هذا هو النمط نفسه المستخدم في استنساخ كائن JavaScript — القالب هو النموذج الأولي، والعُقد الحية هي النسخ — وهو أسرع بكثير من `innerHTML = "..."` داخل حلقة.
 
-## بيانات الاختبار وبانئات الكائنات
+## Test fixtures and object builders (بيانات الاختبار وبانئات الكائنات)
 
 كمية كبيرة بشكل مفاجئ من شيفرة الاختبار هي نمط النموذج الأولي بارتداء قبعة مختلفة. تتبع مكتبات مثل `fishery` و`factory-bot` وأنماط `createBuilder` في Vitest الشكل نفسه:
 
@@ -135,7 +142,8 @@ createdAt: new Date(),
 };
 }
 const admin = buildUser({ role: "admin" });
-const banned = buildUser({ role: "viewer", bannedAt: new Date() });```
+const banned = buildUser({ role: "viewer", bannedAt: new Date() });
+```
 
 الكائن الأساسي هو النموذج الأولي. يدمج كل استدعاء الاستبدالات فوقه بعمق، أو يوزعها سطحيًا. وهذا أكثر قابلية للصيانة بصورة هائلة من إنشاء الكائن الكامل مباشرة داخل كل اختبار.
 
@@ -146,15 +154,16 @@ const banned = buildUser({ role: "viewer", bannedAt: new Date() });```
 ```javascript
 const headers = Object.create(null);
 headers.toString = "I'm just a header value, not the toString method";
-headers["__proto__"] = "and this is just a string, not a security hole";```
+headers["__proto__"] = "and this is just a string, not a security hole";
+```
 
 يكتسب هذا الأمر أهمية كلما أتت المفاتيح من إدخال غير موثوق. مع كائن `{}` عادي، يستطيع المهاجم الذي يمكنه الكتابة إلى `__proto__` أو `constructor` أن يفسد سلسلة النماذج الأولية العالمية — وهي عائلة الأخطاء المعروفة بـ**تلوث النموذج الأولي (prototype pollution)** (وقد ظهرت ثغرات CVE حقيقية في `lodash.merge` و`set-value` و`dot-prop` ووسائط Express). و`Object.create(null)` تزيل سطح الهجوم تمامًا، إذ لا يوجد نموذج أولي يمكن تلويثه. أما إدخال المستخدم العشوائي، فالأفضل استخدام `Map`، التي لا تحمل مشكلات مفاتيح النموذج الأولي من الأساس.
 
-## السجلات والمجموعات (TC39)
+## Records and Tuples (TC39) (السجلات والمجموعات)
 
 يقدّم [اقتراح Records and Tuples](https://github.com/tc39/proposal-record-tuple) (في المرحلة 2 وقت كتابة هذا المقال) أنواعًا أولية غير قابلة للتغيير بعمق — `#{ x: 1 }` للسجل و`#[1, 2]` للمجموعة. تقارَن بنيويًا (`#{ x: 1 } === #{ x: 1 }` يعطي `true`)، و«استنساخها» لا معنى له لأنها قيم بالفعل. وعندما تصل هذه الأنواع، ستبسّط كثير من شيفرة النسخ العميق مع الاستبدال الموجودة اليوم. من المفيد معرفتها كي لا تكتب الآن شيفرة تندم عليها بعد عامين.
 
-## متى يناسب النمط
+## When the pattern fits (متى يناسب النمط)
 
 | الاستخدام | الأسلوب |
 | --- | --- |
@@ -165,7 +174,7 @@ headers["__proto__"] = "and this is just a string, not a security hole";```
 | إنشاء قاموس آمن للمفتاح والقيمة | `Object.create(null)` أو `Map` |
 | تكرار نسخة من صنف | `Object.create(getPrototypeOf(x))` + نسخ عميق للخصائص الذاتية |
 
-## المراجع
+## References (المراجع)
 
 - [الوراثة وسلسلة النموذج الأولي](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain) - MDN
 - [structuredClone](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone) - MDN

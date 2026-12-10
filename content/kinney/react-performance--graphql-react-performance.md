@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/graphql-react-perform
 
 لكن أحسِن تنفيذه، يصبح GraphQL قوة خارقة في الأداء. يضمن تجاور الشظايا (fragment colocation) ألا تطلب المكوّنات إلا البيانات التي تحتاجها. ويلغي التخزين المؤقت المُعيّر (normalized caching) الطلبات الشبكية المكرّرة. وتجعل التحديثات المتفائلة واجهتك تبدو فورية. وتُبقي تحديثات الوقت الحقيقي القائمة على الاشتراكات تطبيقك متزامنًا بلا استقصاء دوري. يوضّح هذا الدليل كيف تستفيد من نقاط قوة GraphQL مع تجنّب مزالقه ومطباته في تطبيقات React.
 
-## فهم أساسيات أداء GraphQL
+## GraphQL performance basics (فهم أساسيات أداء GraphQL)
 
 تختلف خصائص أداء GraphQL جذريًا عن REST:
 
@@ -75,7 +75,7 @@ const USER_QUERY = gql`
 `;
 ```
 
-## نمط تجاور الشظايا
+## Fragment colocation (نمط تجاور الشظايا)
 
 يضمن تجاور الشظايا (fragment colocation) أن تعلن المكوّنات متطلباتها الخاصة من البيانات:
 
@@ -199,7 +199,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-## تحسين Apollo Client
+## Apollo Client tuning (تحسين Apollo Client في التطبيق)
 
 للحصول على تحسين شامل لأداء Apollo Client يشمل تهيئة الذاكرة المؤقتة، وتجميع الاستعلامات في دفعات، والتحديثات المتفائلة، وإدارة الاشتراكات، راجع [تحسين أداء Apollo Client](https://stevekinney.com/courses/react-performance/apollo-client-optimization).
 
@@ -210,7 +210,7 @@ function UserProfile({ userId }: { userId: string }) {
 - **التحديثات المتفائلة**: جعل الطفرات (mutations) تبدو فورية باستجابات متفائلة
 - **إدارة الاشتراكات**: تحديثات فورية فعّالة مع تحسين WebSocket
 
-## تعقيد الاستعلامات والأداء
+## Query complexity (تعقيد الاستعلامات والأداء)
 
 امنع الاستعلامات المكلفة من القضاء على الأداء:
 
@@ -304,7 +304,7 @@ const complexityLink = new ApolloLink((operation, forward) => {
 });
 ```
 
-## التحميل الكسول للاستعلامات
+## Lazy queries (التحميل الكسول للاستعلامات)
 
 حمّل الاستعلامات عند الطلب:
 
@@ -379,7 +379,7 @@ function LazySection() {
 }
 ```
 
-## مراقبة الأداء
+## Monitoring performance (مراقبة الأداء)
 
 تتبّع مقاييس أداء GraphQL:
 
@@ -464,7 +464,7 @@ function useQueryPerformance() {
 }
 ```
 
-## تحسين حجم الحزمة
+## Bundle size tuning (تحسين حجم الحزمة)
 
 قلّل حجم حزمة عميل GraphQL:
 
@@ -525,7 +525,7 @@ generates:
       immutableTypes: true
 ```
 
-## قائمة أفضل الممارسات
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ```typescript
 interface GraphQLPerformanceBestPractices {

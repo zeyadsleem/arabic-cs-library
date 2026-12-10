@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/ai-development/referencing-files-in-cla
 
 يستطيع [Claude Code](https://code.claude.com/docs/en/overview) البحث في المستودع، لكن الإشارات الصريحة إلى الملفات ما زالت مفيدة؛ فهي تخبر Claude أي الملفات تحدّد الصواب، لا مجرد أي الملفات تصادف وجودها قريبًا.
 
-## استخدم إشارات @path
+## Use @path References (استخدم إشارات @path)
 
 استخدم `@` للإشارة إلى الملفات والمجلدات:
 
@@ -24,7 +24,7 @@ Inspect @src/routes/api/ for existing error response conventions.
 
 لا تُرفق المستودع بأكمله حين يكفي ملفان واختبار واحد لتحديد المهمة.
 
-## الاستيرادات في ملفات الذاكرة
+## Imports in Memory Files (الاستيرادات في ملفات الذاكرة)
 
 يستطيع `CLAUDE.md` استيراد ملفات أخرى بإشارات `@path`:
 
@@ -35,7 +35,7 @@ Inspect @src/routes/api/ for existing error response conventions.
 
 استخدم الاستيرادات لإبقاء التعليمات المشتركة في مكان واحد. ولا تكرّر الإرشادات الطويلة عبر `CLAUDE.md` والقواعد والمهارات.
 
-## الصور والسياق غير البرمجي
+## Images and Non-Code Context (الصور والسياق غير البرمجي)
 
 يستطيع Claude Code العمل بالصور وسياق آخر عندما يدعم سطح الأداة ذلك. استخدم ذلك لعلل واجهة المستخدم والمخططات وأعمال الانحدار البصري، لكن اربط الطلب دائمًا بالملفات والتحقق:
 
@@ -44,7 +44,7 @@ Compare this screenshot to @src/lib/components/checkout-form.svelte.
 Fix the spacing regression and run the component test.
 ```
 
-## اطلب الاستشهادات
+## Ask for Citations (اطلب الاستشهادات)
 
 في أعمال التحقيق، اشترط إشارات الملفات:
 

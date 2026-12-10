@@ -1,0 +1,209 @@
+{
+ "id": "sicp/3-5-streams",
+ "book": "sicp",
+ "title": "Streams (المسارات)",
+ "head_left": "Structure and Interpretation of Computer Programs (بنية وتفسير برامج الحاسوب)",
+ "head_right": "Section by section · Section 3.5 (القسم 3.5)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.5
+ },
+ "scenes": [
+  {
+   "template": "section",
+   "title": "المسارات",
+   "title_en": "Streams",
+   "title_px": 90,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "بديل عن الحالة والإسناد",
+    "تأخير التقييم",
+    "تسلسلات لا نهائية"
+   ],
+   "id": "sicp-3-5-p01",
+   "narration": "رأينا الحالة والإسناد، ورأينا ما تجلبه من مشاكل. الآن نسأل: هل يمكن نمذجة التغيّر بلا إسناد؟ الجواب هو المسارات: تسلسلات تمثّل تاريخ القيمة في الزمن. المسار فكرة قديمة بلباس جديد، لكنه يحتاج أداة جديدة: تأخير التقييم.",
+   "reveal_at": "auto",
+   "kicker": "القسم 3.5 · الفصل الثالث",
+   "kicker_en": "Section 3.5 · Chapter 3"
+  },
+  {
+   "template": "section",
+   "title": "الزمن كتسلسل",
+   "title_en": "Time as a sequence",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "القيمة دالة في الزمن",
+    "التاريخ كله تسلسل",
+    "لا تغيير، بل وصف"
+   ],
+   "id": "sicp-3-5-p02",
+   "narration": "بدل أن ننظر إلى الكمية لحظة بلحظة، ننظر إلى تاريخها كله. الدالة x من الزمن تصف كل القيم مرة واحدة، وهي نفسها لا تتغيّر. فبدل أن نعدّل متغيّرًا، ننتج تسلسلًا يمثّل التاريخ. التغيير صار وصفًا، لا فعلًا.",
+   "reveal_at": "auto",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea"
+  },
+  {
+   "template": "section",
+   "title": "delay و force",
+   "title_en": "delay and force",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المسار زوج: رأس وذيل مؤجّل",
+    "delay لا يقيّم الآن",
+    "force يقيّم مرة واحدة"
+   ],
+   "id": "sicp-3-5-p03",
+   "narration": "المسار زوج من رأس وذيل، لكن الذيل لا يُقيّم عند البناء. delay تحفظ تعبيرًا لا قيمة، و force تنفّذه عند الحاجة. بهذا يمكن لمسار أن يمثّل تسلسلًا لا نهائيًا: لن نحسب منه إلا ما نطلب، وعند الطلب فقط.",
+   "reveal_at": "auto",
+   "kicker": "الأداة",
+   "kicker_en": "The tool"
+  },
+  {
+   "template": "section",
+   "title": "بناء المسار",
+   "title_en": "cons-stream",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 10,
+   "items": [
+    "cons-stream يبني",
+    "stream-car يقرأ الرأس",
+    "stream-cdr يفتح الذيل"
+   ],
+   "id": "sicp-3-5-p04",
+   "narration": "cons-stream تبني مسارًا، و stream-car تقرأ رأسه، و stream-cdr تفتح ذيله فيصير مسارًا جاهزًا. الشكل يشبه القوائم، لكن الذيل مؤجّل. وهذا التأجيل هو كل الفرق: قائمة لا نهائية مستحيلة، ومسار لا نهائي ممكن.",
+   "reveal_at": "auto",
+   "kicker": "البناء",
+   "kicker_en": "Construction",
+   "code": "(define (integers-starting-from n)\n  (cons-stream n\n               (integers-starting-from (+ n 1))))\n\n(stream-car (integers-starting-from 1))    ; 1\n(stream-car (stream-cdr (integers-starting-from 1)))  ; 2",
+   "code_caption": "من 3.5.2"
+  },
+  {
+   "template": "section",
+   "title": "كيف يعمل التأجيل",
+   "title_en": "How delay works",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "delay يلفّ في إجراء",
+    "force ينادي الإجراء",
+    "أو memo-proc يحفظ"
+   ],
+   "id": "sicp-3-5-p05",
+   "narration": "التنفيذ بسيط: delay تعيد إجراءً بلا معطيات، و force تناديه. وإن أردنا ألا يُحسب الشيء مرتين، نلفّه بـ memo-proc الذي يحفظ النتيجة بعد أول نداء. المسار إذن مبنيّ من إجراءات، لا من بنية جديدة في اللغة.",
+   "reveal_at": "auto",
+   "kicker": "التنفيذ",
+   "kicker_en": "Implementation"
+  },
+  {
+   "template": "section",
+   "title": "مسارات لا نهائية",
+   "title_en": "Infinite streams",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ones و integers",
+    "add-streams تدمج مسارين",
+    "scale-stream تضرب"
+   ],
+   "id": "sicp-3-5-p06",
+   "narration": "هنا تظهر القوة: ones مسار لا نهائي من الآحاد، و integers كل الأعداد. ونبني عليها بعمليات تدمج مسارين عنصرًا بعنصر، مثل add-streams و scale-stream. التعريفات تصير ضمنية: نعرّف المسار بما يساوي، لا بحلقة تحسبه.",
+   "reveal_at": "auto",
+   "kicker": "اللانهاية",
+   "kicker_en": "Infinity"
+  },
+  {
+   "template": "section",
+   "title": "التكرار كمسار",
+   "title_en": "Iteration as a stream",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تكرير نيوتن كمسار تقريبات",
+    "stream-map للتقدّم",
+    "التقارب بلا إسناد"
+   ],
+   "id": "sicp-3-5-p07",
+   "narration": "ثم نستغل الفكرة: تكرير نيوتن للجذر التربيعي يصير مسار تقريبات، كل عنصر نتيجة تحسين السابق. نبحث عن أول عنصر يقبل التسامح، فنأخذ منه فقط. نفس الحساب الذي كتبناه بحلقة، مكتوب الآن بلا إسناد ولا حالة.",
+   "reveal_at": "auto",
+   "kicker": "الاستغلال",
+   "kicker_en": "Exploitation"
+  },
+  {
+   "template": "section",
+   "title": "المسارات كإشارات",
+   "title_en": "Streams as signals",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إشارة في الزمن",
+    "تأخير في التغذية الراجعة",
+    "الحلقة تحتاج delay"
+   ],
+   "id": "sicp-3-5-p08",
+   "narration": "ويمكن قراءة المسار كإشارة: قيمة عند كل لحظة. ولأن الإشارات تتغذّى راجعة، نحتاج delay في الحلقة، وإلا دار الحساب على نفسه بلا نهاية. هذا هو الثمن الحقيقي للتأخير: يقطع الحلقة، لكنه يفرض ترتيبًا على الزمن.",
+   "reveal_at": "auto",
+   "kicker": "الإشارات",
+   "kicker_en": "Signals"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "الحالة بديل لا حتمية",
+   "title_en": "State is a choice",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "المسار وصف للتاريخ",
+    "التأجيل يفتح اللانهاية",
+    "والتزامن يصير أبسط"
+   ],
+   "id": "sicp-3-5-p09",
+   "narration": "الخلاصة: المسارات تنمذج التغيّر بلا إسناد، والتأخير يجعل اللانهاية ممكنة، والبرنامج يصير وصفًا لدوال لا لتعديل متغيّرات. ولهذا يقلّ خطر التزامن: لا شيء يتغيّر في مكان مشترك. لكن الثمن أن الزمن يصير ضمنيًا في التأخير، لا صريحًا في الإسناد.",
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "إلى الأمام",
+   "eyebrow_en": "What comes next",
+   "title": "ثم تأتي الآلة",
+   "title_en": "Then comes the machine",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "الفصل الرابع: مقيّم",
+    "لغة داخل لغة",
+    "ثم آلة الفصل الخامس"
+   ],
+   "id": "sicp-3-5-p10",
+   "narration": "بهذا ينتهي الفصل الثالث. في الفصل الرابع ننتقل إلى شيء آخر: نبني مقيّمًا للغة، أي لغة داخل لغة. وحينها سنجد أن كل ما بنيناه هنا، البيئات والإطارات والإجراءات، صار قابلًا للتنفيذ بأيدينا لا للتفسير فقط.",
+   "reveal_at": "auto"
+  }
+ ],
+ "provenance": {
+  "page": "content-src/sicp/c3-modularity-objects-and-state/3-5.md",
+  "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+  "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+ }
+}

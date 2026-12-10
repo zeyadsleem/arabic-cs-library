@@ -6,13 +6,13 @@ title: "التنظيف وإزالة كل شيء"
 
 إن أردت النسخة المعتمدة من AWS لأي من أوامر الحذف، فـ[مرجع أوامر AWS CLI](https://docs.aws.amazon.com/cli/latest/reference/) هو المكان الذي تبحث فيه. وسأضع روابط للأوامر المحددة في موضعها حين تكون الأعلام دقيقة وصعبة.
 
-## مبدأ الهدم
+## The Teardown Principle (مبدأ الهدم)
 
 لموارد AWS تبعيات. لا يمكنك حذف دور بينما لا تزال دالة Lambda تستخدمه؛ ولا يمكنك حذف حاوية S3 يحتوي على كائنات؛ ولا يمكنك حذف توزيع CloudFront لا يزال في حالة `Enabled`. والقاعدة دائمًا تقريبًا: **احذف الأشياء التي تعتمد على المورد قبل حذف المورد نفسه.**
 
 الترتيب أدناه هو الترتيب الذي يعمل فعلًا. أما القفز هنا وهناك فسينتج أخطاء `ResourceInUseException` و`DependencyViolation` حتى تستسلم وتعود إليه.
 
-## ما يستمر في إصدار الفواتير
+## What Keeps Charging (ما يستمر في إصدار الفواتير)
 
 قبل أن تبدأ، قائمة قصيرة بالخدمات التي تستمر في تقاضي المال منك سواء استخدمها أحد أم لا:
 
@@ -24,7 +24,7 @@ title: "التنظيف وإزالة كل شيء"
 - **عناوين IP المرنة (Elastic IPs)** (غير مستخدمة في هذه الدورة، لكن: احذفها دائمًا).
 - **دلاء S3 مع تمكين الإصدارات.** كل نسخة من كل كائن لا تزال تكلّفك. أفرغ *كل* الإصدارات قبل الحذف.
 
-## ترتيب العمليات
+## Order of Operations (ترتيب العمليات)
 
 التسلسل الآمن لبصمة هذه الدورة، من الأعلى إلى الأسفل:
 
@@ -35,7 +35,7 @@ title: "التنظيف وإزالة كل شيء"
 5. دوال Lambda وإصداراتها وطبقاتها المرتبطة.
 6. أدوار تنفيذ IAM وسياساتها (افصل أولًا، ثم احذف).
 7. جداول DynamoDB.
-8. مُعاملات Parameter Store وأسرار Secrets Manager.
+8. Parameter Store وأسرار Secrets Manager.
 9. مجموعات سجلات CloudWatch والإنذارات وموضوعات SNS.
 10. دلاء S3 (أفرغ كل الإصدارات، ثم احذف).
 11. الميزانيات وتنبيهات التكلفة.
@@ -101,7 +101,7 @@ aws route53 delete-hosted-zone --id "$ZONE_ID"
 >
 > إن سجّلت النطاق عبر Route 53، فلا **تحذف النطاق المستضاف** إلا إذا كنت ستنقل النطاق أو تتخلى عنه أيضًا. فالنطاقات المسجّلة تتوقع وجود نطاقها المستضاف.
 
-## 3. شهادات ACM
+## 3. ACM Certificates (3. شهادات ACM)
 
 لا يمكن حذف الشهادات وهي مرتبطة بتوزيع CloudFront أو بنطاق مخصص في API Gateway. أنجز CloudFront وAPI Gateway أولًا؛ ثم:
 
@@ -135,7 +135,7 @@ aws lambda delete-function --function-name scratch-lab-api --region us-east-1
 aws lambda delete-function --function-name my-frontend-app-api --region us-east-1
 ```
 
-## 6. أدوار وسياسات IAM
+## 6. IAM Roles and Policies (6. أدوار وسياسات IAM)
 
 لا يمكنك حذف دور ما دامت هناك سياسات مرتبطة به. افصلها أولًا.
 
@@ -169,7 +169,7 @@ aws dynamodb delete-table \
 
 إن كنت قد فعّلت الاستعادة إلى نقطة زمنية، فقد تبقى النسخ الاحتياطية النهائية خلال نافذة الاحتفاظ.
 
-## 8. Parameter Store وSecrets Manager
+## 8. Parameter Store and Secrets Manager (Parameter Store وSecrets Manager)
 
 ```bash
 aws ssm delete-parameter \
@@ -221,7 +221,7 @@ aws s3api delete-objects --bucket "$BUCKET" --delete file://versions.json
 aws s3api delete-bucket --bucket "$BUCKET" --region us-east-1
 ```
 
-## 11. الميزانيات وتنبيهات التكلفة
+## 11. Budgets and Cost Alerts (11. الميزانيات وتنبيهات التكلفة)
 
 ```bash
 aws budgets delete-budget \
@@ -229,7 +229,7 @@ aws budgets delete-budget \
   --budget-name my-frontend-app-monthly
 ```
 
-## 12. مستخدمو IAM
+## 12. IAM Users (12. مستخدمو IAM)
 
 إن كنت قد أنشأت `deploy-bot` أو أي مستخدم خدمة آخر خصيصًا للدورة، فاحذفه بعد أن يزول عمل CloudFront/S3 الخاص به. ويجب حذف مفاتيح الوصول أولًا.
 
@@ -249,7 +249,7 @@ done
 aws iam delete-user --user-name "$USER"
 ```
 
-## التحقق من عدم بقاء شيء
+## Verifying Nothing Is Left (التحقق من عدم بقاء شيء)
 
 بعض الفحوص السريعة:
 

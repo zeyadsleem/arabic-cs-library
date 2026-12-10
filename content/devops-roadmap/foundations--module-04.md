@@ -1,12 +1,12 @@
 ---
-title: "التوسّع - بناء القشرة"
+title: "Module 4: Expand - Constructing a Shell (التوسّع - بناء القشرة)"
 lang: ar
 source: https://devopsroadmap.io/foundations/module-04
 ---
 
-# التوسّع - بناء القشرة
+# Module 4: Expand - Constructing a Shell (التوسّع - بناء القشرة)
 
-## نظرة عامة على الوحدة {#module-overview}
+## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - مراجعة الأهداف في مرحلة التخطيط والمتطلّبات.
 - تطبيق منهجية التطبيق ذي العوامل الاثني عشر (Twelve-Factor App) وأفضل ممارسات REST API.
@@ -19,13 +19,13 @@ source: https://devopsroadmap.io/foundations/module-04
 التخطيط (12.5%)، البرمجة (25%)، الحاويات (12.5%)، الرصد (12.5%)، التكامل المستمر (CI)، التسليم المستمر (CD) (25%)، البنية التحتية (12.5%)
 :::
 
-## 4.1 التخطيط - مراجعة الأهداف والمتطلّبات {#41-planning---review-the-goals-and-requirements}
+## 4.1 Planning - Review the Goals and Requirements (التخطيط - مراجعة الأهداف والمتطلّبات) {#41-planning---review-the-goals-and-requirements}
 
-### الجمهور {#41-audience}
+### Audience (الجمهور) {#41-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#41-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#41-what-you-need-to-know}
 
 - في الوحدة السابقة، كان ينبغي أن تحدّد منهجية أجايل التي ستستخدمها. كما ينبغي أن تنشئ نوعًا من اللوحات لاستخدامها (سنستخدم [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)).
 - في هذه المرحلة، تحتاج إلى مراجعة الأهداف والمتطلّبات. بعبارة أخرى، ما الذي تحقّق وما الذي تريد تحقيقه من هذه المرحلة؟
@@ -35,18 +35,18 @@ source: https://devopsroadmap.io/foundations/module-04
 - ينبغي أن يكون من السهل على أيّ قادم جديد فهم الخطّة ومعرفة اتجاهاتها الرئيسية.
 - والخطوة التالية هي البدء في العمل على الخطّة.
 
-### المصادر {#41-resources}
+### Resources (المصادر) {#41-resources}
 
 - [تحديد أهداف أجايل: كيف تبدأ - Insights for Professionals](https://www.insightsforprofessionals.com/management/leadership/agile-goal-setting-how-to-get-started)
 - [التخطيط الرشيق: دليل خطوة بخطوة مع أمثلة - Businessmap](https://businessmap.io/agile/project-management/planning)
 
-## 4.2 البرمجة - منهجية التطبيق ذي العوامل الاثني عشر {#42-code---twelve-factor-app-methodology}
+## 4.2 Code - Twelve-Factor App Methodology (البرمجة - منهجية التطبيق ذي العوامل الاثني عشر) {#42-code---twelve-factor-app-methodology}
 
-### الجمهور {#42-audience}
+### Audience (الجمهور) {#42-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#42-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#42-what-you-need-to-know}
 
 - في عام 2011، ظهر بيان يُسمّى [منهجية التطبيق ذي العوامل الاثني عشر](https://12factor.net/) (Twelve-Factor App methodology) كمجموعة من أفضل الممارسات لبناء تطبيقات ويب حديثة وقابلة للتوسّع وسهلة الصيانة.
 - تهدف منهجية التطبيق ذي العوامل الاثني عشر إلى توحيد طريقة تطوير التطبيقات للاستفادة الكاملة من البيئات السحابية.
@@ -66,18 +66,18 @@ source: https://devopsroadmap.io/foundations/module-04
   12. **عمليات الإدارة (Admin processes)**: نفّذ مهام الإدارة/التسيير كعمليات لمرّة واحدة.
 - تذكّر أنّ هذه هي الحدّ الأدنى فحسب، وهناك نقاط أخرى كثيرة ينبغي مراعاتها.
 
-### المصادر {#42-resources}
+### Resources (المصادر) {#42-resources}
 
 - [منهجية التطبيق ذي العوامل الاثني عشر](https://12factor.net/)
 - [ما بعد العوامل الاثني عشر: تطبيقات Java السحابية الأصلية بعامل 15 - IBM Developer](https://developer.ibm.com/articles/15-factor-applications/) (وهناك أيضًا كتاب صغير بعنوان [ما بعد التطبيق ذي العوامل الاثني عشر](https://www.oreilly.com/library/view/beyond-the-twelve-factor/9781492042631/) لمزيد من القراءة).
 
-## 4.3 البرمجة - أفضل ممارسات REST API {#43-code---rest-api-best-practices}
+## 4.3 Code - REST API Best Practices (البرمجة - أفضل ممارسات REST API) {#43-code---rest-api-best-practices}
 
-### الجمهور {#43-audience}
+### Audience (الجمهور) {#43-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#43-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#43-what-you-need-to-know}
 
 - في Linux/Unix، سمعت على الأرجح أنّ `كل شيء ملفّ` (`Everything is a file`). وفي Kubernetes والكثير من البرمجيات الحديثة الأخرى، `كل شيء واجهة برمجية` (`Everything is an API`)!
 - بصفتك مهندس DevOps، لن تكتب الشيفرة يوميًّا على الأرجح. لكن من الضروري فهم مفهوم الواجهة البرمجية (API) وكيفية عملها، لأنّه حين تكتب شيفرة، فالأرجح أن تكون واجهة REST API.
@@ -85,19 +85,19 @@ source: https://devopsroadmap.io/foundations/module-04
 - التفكير بمبدأ الواجهة أولًا (`API First`) سيساعدك على كتابة شيفرة أفضل. عرّف الواجهة أولًا، ثم طوّر تنفيذها.
 - يحتوي قسم المصادر على تفاصيل أكثر عن الواجهات البرمجية، ومشروع الشيفرة في خارطة الطريق كلّه يدور حول الواجهات البرمجية.
 
-### المصادر {#43-resources}
+### Resources (المصادر) {#43-resources}
 
 - [أفضل الممارسات في تصميم REST API - Stack Overflow](https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/)
 - [أفضل الممارسات في تصميم الواجهات البرمجية - Swagger](https://swagger.io/resources/articles/best-practices-in-api-design/)
 - [إرشادات واجهات RESTful والأحداث - Zalando](https://opensource.zalando.com/restful-api-guidelines) (قراءة ممتعة)
 
-## 4.4 التكامل المستمر - أفضل ممارسات CI {#44-continuous-integration---ci-best-practices}
+## 4.4 Continuous Integration - CI Best Practices (التكامل المستمر - أفضل ممارسات CI) {#44-continuous-integration---ci-best-practices}
 
-### الجمهور {#44-audience}
+### Audience (الجمهور) {#44-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#44-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#44-what-you-need-to-know}
 
 - غُطّي التكامل المستمر (Continuous Integration) في الوحدة السابقة. والآن حان وقت التعرّف على أفضل ممارساته.
 - يهدف التكامل المستمر إلى مساعدتك على إنتاج برمجيات عالية الجودة، لذا ينبغي تنفيذه على نحو صحيح.
@@ -112,18 +112,18 @@ source: https://devopsroadmap.io/foundations/module-04
   - حاول دائمًا جعل بيئة التكامل المستمر (وبيئة الاختبار عمومًا) أقرب ما يمكن إلى الإنتاج. فأنت تريد اختبار برمجياتك كما ستعمل في الإنتاج.
   - راجع عمليات التكامل المستمر وحسّنها بانتظام بناءً على التغيّرات في العمل والمتطلّبات. فإنشاء خطوط أنابيب التكامل المستمر ليس أمرًا لمرّة واحدة.
 
-### المصادر {#44-resources}
+### Resources (المصادر) {#44-resources}
 
 - [أفضل ممارسات التكامل المستمر - GitLab](https://about.gitlab.com/topics/ci-cd/continuous-integration-best-practices/)
 - [11 من أفضل ممارسات CI/CD لنجاح DevOps - Codefresh](https://codefresh.io/learn/ci-cd/11-ci-cd-best-practices-for-devops-success/)
 
-## 4.5 الحاويات - نظرة عامة على Kubernetes ومفاهيمه الأساسية {#45-containers---kubernetes-overview-and-core-concepts}
+## 4.5 Containers - Kubernetes Overview and Core Concepts (الحاويات - نظرة عامة على Kubernetes ومفاهيمه الأساسية) {#45-containers---kubernetes-overview-and-core-concepts}
 
-### الجمهور {#45-audience}
+### Audience (الجمهور) {#45-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#45-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#45-what-you-need-to-know}
 
 - يمكن القول إنّ Kubernetes من أفضل الابتكارات التقنية في السنوات العشر الأخيرة، إذ أعاد تشكيل المشهد التقني بأكمله. لكن أوّلًا، علينا معرفة المشكلة التي يحاول Kubernetes حلّها.
 - أظهر [استبيان CNCF السنوي 2022](https://www.cncf.io/reports/cncf-annual-survey-2022/) زيادة كبيرة عامًا بعد عام (YOY) في استخدام Kubernetes في الإنتاج. وأظهر [استبيان CNCF السنوي 2023](https://www.cncf.io/reports/cncf-annual-survey-2023/) تبنّيًا أسرع لـ Kubernetes.
@@ -153,19 +153,19 @@ source: https://devopsroadmap.io/foundations/module-04
   - **الحاضنة (Pod):** مضيف منطقي يضمّ مجموعة من حاوية واحدة أو أكثر، وهي أصغر وحدة حاسوبية في Kubernetes.
 - في الوحدة التالية، سنتعمّق أكثر في Kubernetes وكيفية استخدامه.
 
-### المصادر {#45-resources}
+### Resources (المصادر) {#45-resources}
 
 - [Kubernetes في 5 دقائق - VMware Cloud Native Apps](https://www.youtube.com/watch?v=PH-2FfFD2PU)
 - [تعلّم أساسيات Kubernetes - وثائق Kubernetes](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
 - [مقدمة إلى دورة Kubernetes - Linux Foundation](https://training.linuxfoundation.org/training/introduction-to-kubernetes/).
 
-## 4.6 الرصد - مراقبة التطبيق والبنية التحتية {#46-observability---monitoring-application-and-infrastructure}
+## 4.6 Observability - Monitoring Application and Infrastructure (الرصد - مراقبة التطبيق والبنية التحتية) {#46-observability---monitoring-application-and-infrastructure}
 
-### الجمهور {#46-audience}
+### Audience (الجمهور) {#46-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#46-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#46-what-you-need-to-know}
 
 - قال حكيم ذات مرّة: "**لا يمكنك إدارة ما لا يمكنك قياسه.**" ربّما لا يكون هذا صحيحًا دائمًا، لكن في عالم DevOps يلعب الرصد دورًا كبيرًا. ببساطة، إن لم تراقب مواردك المُدارة، فأنت تسير في الظلام!
 - في البداية، تحتاج إلى معرفة ركائز الرصد الثلاث وهي `السجلات` (logs) و`المقاييس` (metrics) و`التتبّعات` (traces). كلّ واحدة منها تعمل بشكل مختلف وتخدم غرضًا مختلفًا.
@@ -175,20 +175,20 @@ source: https://devopsroadmap.io/foundations/module-04
 - وكما هو الحال في كل شيء في خارطة الطريق هذه، ابدأ صغيرًا ثم توسّع. ابدأ بمراقبة المقاييس الأساسية والتنبيهات البسيطة، ثم أضف المزيد من مكوّنات الرصد.
 - أشهر الأدوات مفتوحة المصدر في هذا المجال هي [Prometheus](https://prometheus.io/) و[Grafana](https://grafana.com/).
 
-### المصادر {#46-resources}
+### Resources (المصادر) {#46-resources}
 
 - [ما هو الرصد؟ - Grafana](https://grafana.com/docs/grafana-cloud/introduction/what-is-observability/)
 - [السجلات مقابل المقاييس مقابل التتبّعات - Engineering Fundamentals Playbook](https://microsoft.github.io/code-with-engineering-playbook/observability/log-vs-metric-vs-trace/)
 - [ركائز الرصد الثلاث - Sematext](https://sematext.com/glossary/three-pillars-of-observability/)
 - [كتاب موثوقية الموقع - الفصل 4 - المراقبة](https://sre.google/workbook/monitoring/)
 
-## 4.7 التسليم المستمر - مقدمة وحلول في السوق {#47-continuous-delivery---introduction-and-solutions-in-the-market}
+## 4.7 Continuous Delivery - Introduction and Solutions in the Market (التسليم المستمر - مقدمة وحلول في السوق) {#47-continuous-delivery---introduction-and-solutions-in-the-market}
 
-### الجمهور {#47-audience}
+### Audience (الجمهور) {#47-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#47-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#47-what-you-need-to-know}
 
 - بعبارات بسيطة، `التسليم المستمر` (Continuous Delivery) ممارسة تُجهَّز فيها تغييرات الشيفرة تلقائيًّا للنشر إلى بيئات متعدّدة، وخاصة الإنتاج. ويشمل ذلك نشر جميع تغييرات الشيفرة إلى بيئة اختبار ثم إلى بيئة شبيهة بالإنتاج بعد اجتياز الاختبارات الآلية، بما يضمن أن تكون البرمجيات دائمًا في حالة قابلة للنشر.
 - يسمح اتّباع ممارسات التسليم المستمر للفرق بتقديم ميزات وإصلاحات جديدة بأمان وسرعة أكبر للمستخدمين، مع تقليل خطر أخطاء النشر.
@@ -201,18 +201,18 @@ source: https://devopsroadmap.io/foundations/module-04
 يُغطّى النشر المستمر (Continuous Deployment) في الوحدة 6.
 :::
 
-### المصادر {#47-resources}
+### Resources (المصادر) {#47-resources}
 
 - [أساسيات النشر المستمر في DevOps - GitHub](https://github.com/resources/articles/devops/ci-cd-deployment)
 - [مبادئ التسليم المستمر - Atlassian](https://www.atlassian.com/continuous-delivery/principles)
 
-## 4.8 البنية التحتية - الحوسبة السحابية والتطبيقات السحابية الأصلية {#48-infrastructure---cloud-computing-and-cloud-native-applications}
+## 4.8 Infrastructure - Cloud Computing and Cloud Native Applications (البنية التحتية - الحوسبة السحابية والتطبيقات السحابية الأصلية) {#48-infrastructure---cloud-computing-and-cloud-native-applications}
 
-### الجمهور {#48-audience}
+### Audience (الجمهور) {#48-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#48-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#48-what-you-need-to-know}
 
 - يشير مصطلح `الحوسبة السحابية` (Cloud Computing) إلى نموذج تقديم خدمة تُتاح فيه البرمجيات والتخزين والقدرة الحاسوبية للمستخدمين عبر الإنترنت عند الطلب. وفي هذا النموذج، لا يملك المستخدمون البنية التحتية المادية التي تدعم هذه الموارد ولا يديرونها، بل يصلون إليها كخدمة مرفق (utility) يقدّمها مزوّد خدمة خارجي.
 - يمكن تصنيف الحوسبة السحابية إلى ثلاث مجموعات:
@@ -226,18 +226,18 @@ source: https://devopsroadmap.io/foundations/module-04
 - يشير مصطلح `السحابية الأصلية` (Cloud-Native) إلى معمارية وتصميم تطبيق بُني خصيصًا للاستفادة من نموذج الحوسبة السحابية. بعبارة أخرى، صُمّم التطبيق السحابي الأصلي ليكون قابلًا للتوسّع ومرنًا ويستفيد من التزويد التلقائي بالموارد الذي تقدّمه المنصّات السحابية.
 - بشكل عام، تعمل البرمجيات السحابية الأصلية على أفضل وجه على المنصّات السحابية الأصلية مثل Kubernetes، وهي منصّة مفتوحة المصدر لأتمتة نشر التطبيقات المحزّمة وتوسيعها وإدارتها.
 
-### المصادر {#48-resources}
+### Resources (المصادر) {#48-resources}
 
 - [ما هي الحوسبة السحابية؟ - AWS](https://aws.amazon.com/what-is-cloud-computing/)
 - [ما هي السحابية الأصلية؟ - AWS](https://aws.amazon.com/what-is/cloud-native/)
 - [Floci](https://github.com/floci-io/floci) - محاكي AWS محلي مجاني ومفتوح المصدر للتطوير والاختبار والتكامل المستمر.
 
-## اختبار {#quiz}
+## Quiz (اختبار) {#quiz}
 
-## التطبيق العملي {#hands-on}
+## Hands-on (التطبيق العملي) {#hands-on}
 
 اتّبع التعليمات في [المرحلة 4 من مشروع HiveBox](/book/devops-roadmap/projects/hivebox#phase-4).
 
-## أسئلة المقابلات {#interview-questions}
+## Interview Questions (أسئلة المقابلات) {#interview-questions}
 
 راجع أسئلة المقابلة المتعلّقة بـ [الوحدة 4](/book/devops-roadmap/interview/common-questions#module-4).

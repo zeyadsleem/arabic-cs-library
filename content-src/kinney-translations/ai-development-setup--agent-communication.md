@@ -6,7 +6,7 @@ title: "تواصل الوكلاء (Agent Communication)"
 
 لقد أضافت الإصدارات الحديثة من كثير من الأُطُر (harnesses، وهي البرامج التي تُغلّف النموذج، مثل Claude Code و Codex) أمرين: إمكانية وصول الأحداث الخارجية إلى وكيل يعمل بالفعل، وإمكانية تبادل الوكلاء الرسائل فيما بينهم. وهذا أنفع ما يكون حين يحتاج منسّق (orchestrator) إلى إبلاغ وكيل فرعي يعمل بأمر جديد بعد أن تكون المهمة قد بدأت.
 
-## ثلاثة أنواع من التواصل
+## Three kinds of communication (ثلاثة أنواع من التواصل)
 
 - **بين الوكلاء (Cross-agent)**: يتبادل المنسّق والعاملون المهام والأدلة.
 - **القناة (Channel)**: يدفع نظام خارجي حدثًا إلى جلسة قيد التشغيل.
@@ -24,7 +24,7 @@ title: "تواصل الوكلاء (Agent Communication)"
 
 والمتتبّع أو الطابور ليس مستوى، لأن لا شيء يُدفع إليه، بل يقرؤه الوكلاء وفق جدولهم الخاص. وأنت تبني ذلك بنفسك، ويغطّي [أين تعيش الحالة](https://stevekinney.com/courses/ai-development-setup/where-state-lives) و [الحرّاس](https://stevekinney.com/courses/ai-development-setup/sentinels) كيفية ذلك.
 
-## بناء قناة
+## Building a channel (بناء قناة)
 
 **القناة** خادم MCP (برنامج يضيف أدوات إلى الإطار عبر [Model Context Protocol](https://modelcontextprotocol.io/)) بقدرة إضافية واحدة. يُشغّله Claude Code عبر stdio (المدخل والمخرج القياسيان)، وبدلًا من انتظار النداء عليه، فإنه *يدفع* الأحداث إلى الجلسة المفتوحة لديك بالفعل.
 
@@ -58,7 +58,7 @@ await mcp.notification({
 
 [وثائق القنوات](https://code.claude.com/docs/en/channels) تحوي المرجع الكامل.
 
-### شحنه كإضافة
+### Shipping it as a plugin (شحنه كإضافة)
 
 الإضافة (plugin) هي وسيلتك لحزم هذا لآخرين، أو لآلاتك الأخرى. [وثائق الإضافات](https://code.claude.com/docs/en/plugins) تغطّي الأساسيات. أما القناة:
 
@@ -66,7 +66,7 @@ await mcp.notification({
 - أضِف مدخل `channels` مرتبطًا بذلك الخادم. يطلب بيانات الاعتماد عند تمكين الإضافة، و `sensitive: true` يبقيها خارج `settings.json`.
 - اختبرها بـ `claude --dangerously-load-development-channels plugin:<name>@<marketplace>`، أو بـ `server:<name>` قبل أن تغلّفها.
 
-### أمور ستُزعجك
+### Things that will bite you (أمور ستُزعجك)
 
 - **قناتك ليست في قائمة السماح**: لن يسجّل `--channels` المجرّد قناة مخصّصة. فتبقى على علم التطوير، أو يضيفها مسؤول إلى `allowedChannelPlugins`، وهذا *يستبدل* قائمة Anthropic بدلًا من أن يوسّعها.
 - **لا شيء يُقرّ بالاستلام**: إن لم تشترك الجلسة، أو حجبت المؤسسة القنوات، اختفت الأحداث بلا خطأ.

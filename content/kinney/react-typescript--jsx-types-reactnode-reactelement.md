@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/jsx-types-reactnode-re
 
 المفتاح يكمن في فهم ثلاثة أنواع أساسية: `ReactNode` و`ReactElement` و`JSX.Element`. قد تبدو متشابهة، لكن اختيار الخطأ منها سيكسر مرونة مكوّنك أو يمنح مستهلكيه رسائل خطأ نوعية مربكة. وما إن تفهم تسلسلها الهرمي وغرضها حتى لا تشكّ في خصائص العناصر الفرعية مرة أخرى.
 
-## الصورة الكبيرة
+## The big picture (الصورة الكبيرة)
 
 قبل الغوص في التفاصيل، إليك النموذج الذهني الذي تحتاجه:
 
@@ -18,7 +18,7 @@ source: "https://stevekinney.com/courses/react-typescript/jsx-types-reactnode-re
 
 في أغلب الأوقات، ستستخدم `ReactNode` لخصائص العناصر الفرعية، و`ReactElement` أو `JSX.Element` لأنواع عائدات المكوّنات. لكن دعنا نرِ لماذا.
 
-## ReactNode: السكين السويسري
+## ReactNode, the Swiss army knife (ReactNode: السكين السويسري)
 
 `ReactNode` هو أوسع الأنواع تسامحًا — إذ يمثّل أي شيء يستطيع React تصييره. ويشمل ذلك النصوص والأرقام والعناصر والمصفوفات والأجزاء، وحتى `null` أو `undefined`.
 
@@ -69,11 +69,11 @@ function Card({ children }: CardProps) {
 >
 > عند الشك في خصائص العناصر الفرعية، استخدم `ReactNode`. فهو يمنح مستهلكي المكوّن أقصى قدر من المرونة مع ضمان أمان الأنواع في الوقت نفسه.
 
-## أنماط العناصر الفرعية في العالم الحقيقي
+## Real children patterns (أنماط العناصر الفرعية في العالم الحقيقي)
 
 الآن بعد أن فهمت `ReactNode`، دعنا نطّلع على أكثر أنماط العناصر الفرعية شيوعًا التي ستصادفها، وكيف تُكتَب أنواعها بشكل صحيح.
 
-### الحاوية الأساسية
+### The basic wrapper (الحاوية الأساسية)
 
 تحتاج معظم مكوّنات التفاف إلى قبول أي محتوى قابل للتصيير:
 
@@ -98,7 +98,7 @@ function Card({ children, className }: CardProps) {
 <Card>{items.map(item => <Item key={item.id} item={item} />)}</Card>
 ```
 
-### العناصر الفرعية الاختيارية
+### Optional children (العناصر الفرعية الاختيارية)
 
 أحيانًا تكون العناصر الفرعية اختيارية، وتريد عندها تصيير عناصر التفاف شرطيًا:
 
@@ -124,7 +124,7 @@ function Section({ title, children }: SectionProps) {
 </Section>
 ```
 
-### خانات متعدّدة للعناصر الفرعية
+### Multiple children slots (خانات متعدّدة للعناصر الفرعية)
 
 تستخدم أنماط React الحديثة غالبًا «خانات» متعدّدة لأنواع مختلفة من المحتوى:
 
@@ -159,7 +159,7 @@ function Layout({ header, sidebar, children, footer }: LayoutProps) {
 </Layout>;
 ```
 
-### دوال التصيير مع العناصر الفرعية
+### Render functions as children (دوال التصيير مع العناصر الفرعية)
 
 حين تبني مكوّنات تستخدم دوال التصيير (render props)، تُبقي `ReactNode` الأمور مرنة:
 
@@ -195,7 +195,7 @@ function DataFetcher({ url, children }: DataFetcherProps) {
 </DataFetcher>;
 ```
 
-### التصيير الشرطي للعناصر الفرعية
+### Conditional children (التصيير الشرطي للعناصر الفرعية)
 
 من أكثر الأنماط شيوعًا هو تصيير العناصر الفرعية شرطًا استنادًا إلى الحالة:
 
@@ -228,11 +228,11 @@ function Collapsible({ title, children, defaultOpen = false }: CollapsibleProps)
 </Collapsible>;
 ```
 
-## التعامل مع العناصر الفرعية: دوال مساعدة من React
+## Children helpers from React (التعامل مع العناصر الفرعية: دوال مساعدة من React)
 
 حين تحتاج إلى معالجة العناصر الفرعية أو فحصها، يوفّر React عدة دوال مساعدة. إليك كيفية استخدامها مع كتابة أنواع TypeScript صحيحة:
 
-### React.Children.map
+### React.Children.map (تحويل الأبناء)
 
 حين تحتاج إلى تحويل كل عنصر فرعي:
 
@@ -261,7 +261,7 @@ function AddClassToChildren({ children }: WrapperProps) {
 }
 ```
 
-### React.Children.count
+### React.Children.count (عدّ الأبناء)
 
 يعدّ العناصر الفرعية القابلة للتصيير (يتجاهل `null` و`undefined` والقيم المنطقية):
 
@@ -285,7 +285,7 @@ function List({ children, showCount }: ListProps) {
 }
 ```
 
-### React.Children.only
+### React.Children.only (ابن واحد فقط)
 
 حين تحتاج إلى عنصر فرعي واحد بالضبط:
 
@@ -319,7 +319,7 @@ function SingleChildWrapper({ children }: SingleChildProps) {
 </SingleChildWrapper>
 ```
 
-### حرّاس الأنواع للعناصر الفرعية
+### Type guards for children (حرّاس الأنواع للعناصر الفرعية)
 
 أحيانًا تحتاج إلى التمييز بين أنواع مختلفة من العناصر الفرعية:
 
@@ -372,7 +372,7 @@ function SmartList({ children }: SmartListProps) {
 >
 > كن حذرًا مع `React.Children.only` — فهو يرمي خطأً إن لم يكن لديك عنصر فرعي واحد بالضبط. استخدمه دائمًا حين تحتاج إلى هذا القيد تحديدًا، لا كمعالج عام للعناصر الفرعية.
 
-## ReactElement: ناتج JSX
+## ReactElement, the JSX output (ReactElement: ناتج JSX)
 
 يمثّل `ReactElement` الكائنات التي تنشئها تعبيرات JSX — أي عقد DOM الافتراضية التي يستخدمها React داخليًا. وهو أكثر تحديدًا من `ReactNode` وأكثر مرونة من `JSX.Element`.
 
@@ -447,11 +447,11 @@ function Modal({ trigger, children }: ModalProps) {
 </Modal>;
 ```
 
-## ReactElement مقابل JSX.Element مقابل ReactNode: الصورة الكاملة
+## ReactElement versus JSX.Element versus ReactNode (ReactElement مقابل JSX.Element مقابل ReactNode: الصورة الكاملة)
 
 الآن بعد أن فهمت الأساسيات، دعنا نتعمّق في متى ولماذا تختار كل نوع. هذه الأنواع الثلاثة تشكّل تسلسلًا هرميًا، ومعرفة فروقها الدقيقة ستجعلك مستخدمًا متقدمًا لـ TypeScript مع React.
 
-### JSX.Element: موقف TypeScript
+### JSX.Element: the TypeScript view (JSX.Element: موقف TypeScript)
 
 `JSX.Element` هو نوع TypeScript الخاص بتعبيرات JSX. وهو في الأساس اسم بديل (alias) لـ `ReactElement<any, any>`، لكنه ما يستنتجه TypeScript حين تكتب JSX:
 
@@ -477,7 +477,7 @@ function createJSXElement(): JSX.Element {
 }
 ```
 
-### ReactElement: الحل الوسط
+### ReactElement: the middle ground (ReactElement: الحل الوسط)
 
 يمثّل `ReactElement` الكائنات التي تنشئها تعبيرات JSX — أي عقد DOM الافتراضية التي يستخدمها React داخليًا. وهو أكثر تحديدًا من `ReactNode` وأكثر مرونة من `JSX.Element`:
 
@@ -498,7 +498,7 @@ const typedElement: ReactElement<ButtonProps> = <Button variant="primary">Click<
 type ExtractedProps = typeof typedElement.props; // ButtonProps
 ```
 
-### التسلسل الهرمي للأنواع
+### The type hierarchy (التسلسل الهرمي للأنواع)
 
 إليك العلاقة الجوهرية التي ينبغي فهمها:
 
@@ -521,7 +521,7 @@ type JSXElement = ReactElement<any, any>;
 // ReactNode > ReactElement > JSX.Element
 ```
 
-### متى تستخدم كل نوع: شجرة قرار
+### When to use each type (متى تستخدم كل نوع: شجرة قرار)
 
 ```typescript
 // Question 1: Are you typing children props?
@@ -567,7 +567,7 @@ function processElement(element: ReactElement<{ className?: string }>) {
 }
 ```
 
-### مثال من العالم الحقيقي: خانات مكوّنات آمنة من ناحية الأنواع
+### A real example: typed slots (مثال من العالم الحقيقي: خانات مكوّنات آمنة من ناحية الأنواع)
 
 إليك نمطًا يوضّح الفروق العملية:
 
@@ -640,7 +640,7 @@ const boolChild: ReactChild = true;        // ❌ Booleans not included
 >
 > صار `ReactChild` مهملًا (deprecated) في أنواع React الأحدث. ينبغي أن تستخدم `ReactNode` أو أن تكون أكثر تحديدًا باستخدام `ReactElement | string | number` بدلًا منه.
 
-### ReactFragment: المصفوفات والعناصر الفرعية ذات المفاتيح
+### ReactFragment: arrays and keyed children (ReactFragment: المصفوفات والعناصر الفرعية ذات المفاتيح)
 
 يمثّل `ReactFragment` قدرة React على تصيير عدة عناصر فرعية دون عنصر التفاف:
 
@@ -697,7 +697,7 @@ const fragment1: ReactFragment = ['Array', 'of', 'items'];
 const fragment2: ReactFragment = new Set([1, 2, 3]); // Any iterable works
 ```
 
-### ReactPortal: التصيير خارج الشجرة
+### ReactPortal: rendering outside the tree (ReactPortal: التصيير خارج الشجرة)
 
 `ReactPortal` هو النوع الذي تعيده `ReactDOM.createPortal`، ويتيح لك تصيير العناصر الفرعية داخل شجرة DOM مختلفة:
 
@@ -737,7 +737,7 @@ function PortalManager({ portals }: { portals: ReactPortal[] }) {
 }
 ```
 
-### فهم نوع ReactNode الاتحادي الكامل
+### The full ReactNode union (فهم نوع ReactNode الاتحادي الكامل)
 
 الآن يمكنك أن ترى كيف يُبنى `ReactNode` من هذه القطع:
 
@@ -769,7 +769,7 @@ function FlexibleComponent({ content }: { content: ReactNode }) {
 <FlexibleComponent content={true && <div>Conditional</div>} />
 ```
 
-### متى تستخدم هذه الأنواع المحددة
+### When to use these specific types (متى تستخدم هذه الأنواع المحددة)
 
 بينما ستستخدم `ReactNode` في 95% من الوقت، فإن معرفة هذه الأنواع المحددة تساعد في سيناريوهات بعينها:
 
@@ -806,11 +806,11 @@ function TextDisplay({ content }: TextDisplayProps) {
 >
 > عمليًا، التزم بـ `ReactNode` ما لم يكن لديك سبب محدد لتكون أكثر تقييدًا. فهذه الأنواع المحددة مفيدة أساسًا لمؤلفي المكتبات أو حين تبني مكوّنات شديدة التخصص.
 
-## إرشادات من العالم الحقيقي
+## Real-world guidance (إرشادات من العالم الحقيقي)
 
 إليك كيفية الاختيار بين هذه الأنواع في السيناريوهات الشائعة:
 
-### خصائص العناصر الفرعية: ReactNode في أغلب الحالات
+### Children props: usually ReactNode (خصائص العناصر الفرعية: ReactNode في أغلب الحالات)
 
 ```typescript
 // ✅ Good: Flexible children prop
@@ -824,7 +824,7 @@ interface Props {
 }
 ```
 
-### دوال التصيير: ReactNode عادةً
+### Render functions: ReactNode (دوال التصيير: ReactNode عادةً)
 
 ```typescript
 interface Props {
@@ -849,7 +849,7 @@ function Layout({ renderHeader, renderFooter }: Props) {
 />;
 ```
 
-### خصائص العناصر: ReactElement حين تحتاج إلى المعالجة
+### Element props: ReactElement for processing (خصائص العناصر: ReactElement حين تحتاج إلى المعالجة)
 
 ```typescript
 interface Props {
@@ -874,7 +874,7 @@ function Dropdown({ trigger, icon }: Props) {
 }
 ```
 
-### أنواع عائدات المكوّنات: دع TypeScript يستنتج
+### Return types: let TypeScript infer (أنواع عائدات المكوّنات: دع TypeScript يستنتج)
 
 ```typescript
 // ✅ Let TypeScript infer JSX.Element
@@ -894,9 +894,9 @@ function ConditionalButton({ show }: { show: boolean }): ReactNode {
 }
 ```
 
-## الأخطاء الشائعة والحلول
+## Common mistakes and fixes (الأخطاء الشائعة والحلول)
 
-### الخطأ 1: استخدام ReactElement للعناصر الفرعية
+### Mistake 1: ReactElement for children (الخطأ 1: استخدام ReactElement للعناصر الفرعية)
 
 ```typescript
 // ❌ This breaks with strings, numbers, arrays
@@ -910,7 +910,7 @@ interface Props {
 }
 ```
 
-### الخطأ 2: نسيان التصيير الشرطي
+### Mistake 2: forgetting conditionals (الخطأ 2: نسيان التصيير الشرطي)
 
 ```typescript
 // ❌ This can return null, but JSX.Element doesn't allow it
@@ -926,7 +926,7 @@ function ConditionalComponent({ show }: { show: boolean }): ReactNode {
 }
 ```
 
-### الخطأ 3: تقييد دوال التصيير أكثر من اللازم
+### Mistake 3: over-typing render props (الخطأ 3: تقييد دوال التصيير أكثر من اللازم)
 
 ```typescript
 // ❌ Too restrictive—breaks with conditional rendering
@@ -940,7 +940,7 @@ interface Props {
 }
 ```
 
-## شجرة قرار لكتابة أنواع العناصر الفرعية
+## A children typing decision tree (شجرة قرار لكتابة أنواع العناصر الفرعية)
 
 إليك دليلك المعتمد لكتابة أنواع العناصر الفرعية والخصائص المرتبطة بها:
 
@@ -1000,7 +1000,7 @@ interface Props {
 }
 ```
 
-## الخلاصة النهائية
+## Final summary (الخلاصة النهائية)
 
 حين تكتب أنواع العناصر الفرعية، فكّر بهذا الترتيب:
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 37 Recently removed or moved libraries (Graphics, Bigarray, Num, LablTk) (المكتبات المُزالة أو المنقولة حديثًا (Graphics وBigarray وNum وLablTk))
+# 37 Recently removed or moved libraries (Graphics, Bigarray, Num, LablTk) (الفصل 37: المكتبات المُزالة أو المنقولة حديثًا (Graphics وBigarray وNum وLablTk))
 
 يصف هذا الفصل ثلاث مكتبات كانت في السابق جزءًا من توزيعة OCaml (Graphics وNum وLablTk)، ومكتبة أصبحت الآن جزءًا من المكتبة القياسية لـ OCaml وتُوثَّق فيها (Bigarray).
 

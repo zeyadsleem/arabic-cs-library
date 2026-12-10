@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/performance-budgets-a
 
 يوضّح لك هذا الدليل كيف تضع ميزانيات أداء واقعية لتطبيقات React، وكيف تنفّذ اختبارات آلية تفرض هذه الميزانيات في خط CI/CD لديك، وكيف تنشئ ثقافة يكون فيها الأداء ميزة، لا فكرة متأخّرة. وستتعلّم كيف تلتقط إضافة مكتبة بحجم 50KB في مراجعة طلب السحب، وكيف تمنع خوارزمية بترتيب O(n²) من الوصول إلى الفرع main، وكيف تنام مطمئنًا لأن تطبيقك لن يصير بطيئًا فجأة.
 
-## فهم ميزانيات الأداء
+## Understanding performance budgets (فهم ميزانيات الأداء)
 
 ميزانيات الأداء قيود تفرضها على مقاييس متنوّعة تؤثّر في تجربة المستخدم:
 
@@ -51,9 +51,9 @@ interface PerformanceBudgets {
 }
 ```
 
-## وضع ميزانيات واقعية
+## Setting realistic budgets (وضع ميزانيات واقعية)
 
-### قياس خط الأساس
+### Measuring a baseline (قياس خط الأساس)
 
 ```typescript
 // utils/performanceBaseline.ts
@@ -199,9 +199,9 @@ async function generateBaseline() {
 }
 ```
 
-## تحليل الحزم والميزانيات في Webpack
+## Bundle analysis and budgets in Webpack (تحليل الحزم والميزانيات في Webpack)
 
-### تهيئة Webpack
+### Webpack configuration (تهيئة Webpack)
 
 ```javascript
 // webpack.config.js
@@ -251,7 +251,7 @@ module.exports = {
 };
 ```
 
-### إضافة مخصّصة لفرض الميزانيات
+### A custom plugin to enforce budgets (إضافة مخصّصة لفرض الميزانيات)
 
 ```javascript
 // webpack/bundleBudgetPlugin.js
@@ -365,9 +365,9 @@ class BundleBudgetPlugin {
 module.exports = { BundleBudgetPlugin };
 ```
 
-## التكامل مع CI/CD
+## CI/CD integration (التكامل مع CI/CD)
 
-### سير عمل GitHub Actions
+### A GitHub Actions workflow (سير عمل GitHub Actions في التكامل المستمر)
 
 ```yaml
 # .github/workflows/performance.yml
@@ -447,7 +447,7 @@ jobs:
             });
 ```
 
-### تهيئة Lighthouse CI
+### Lighthouse CI configuration (تهيئة Lighthouse CI داخل خط الأنابيب)
 
 ```javascript
 // lighthouserc.js
@@ -485,7 +485,7 @@ module.exports = {
 };
 ```
 
-## مراقبة الأداء أثناء التشغيل
+## Runtime monitoring (مراقبة الأداء أثناء التشغيل)
 
 تندمج مراقبة الأداء أثناء التشغيل مع أتمتة CI لفرض الميزانيات أثناء التطوير. ولتفاصيل تنفيذ مراقبة الإنتاج، راجع [production-performance-monitoring.md](https://stevekinney.com/courses/react-performance/production-performance-monitoring).
 
@@ -511,11 +511,11 @@ export function setupBudgetWatcher(budgets: RuntimeBudgets) {
 }
 ```
 
-## اختبار الأداء الآلي
+## Automated performance testing (اختبار الأداء الآلي)
 
 ينبغي دمج اختبارات الأداء في خط فرض الميزانيات لديك. ولاستراتيجيات الاختبار وأنماطه الشاملة، راجع [performance-testing-strategy.md](https://stevekinney.com/courses/react-performance/performance-testing-strategy).
 
-### اختبارات الأداء باستخدام Jest
+### Performance tests with Jest (اختبارات الأداء باستخدام Jest)
 
 ```typescript
 // __tests__/performance.test.ts
@@ -599,7 +599,7 @@ export async function measureRender(component: ReactElement) {
 }
 ```
 
-### اختبارات الأداء من طرف إلى طرف باستخدام Playwright
+### End-to-end tests with Playwright (اختبارات الأداء من طرف إلى طرف باستخدام Playwright)
 
 ```typescript
 // e2e/performance.spec.ts
@@ -689,9 +689,9 @@ test.describe('Performance E2E Tests', () => {
 });
 ```
 
-## تتبّع حجم الحزمة
+## Tracking bundle size (تتبّع حجم الحزمة)
 
-### تهيئة حدّ الحجم
+### Size limit configuration (تهيئة حدّ الحجم)
 
 ```json
 // .size-limit.json
@@ -720,7 +720,7 @@ test.describe('Performance E2E Tests', () => {
 ]
 ```
 
-### سكربتات NPM
+### NPM scripts (سكربتات NPM)
 
 ```json
 // package.json
@@ -749,6 +749,6 @@ test.describe('Performance E2E Tests', () => {
 }
 ```
 
-## دمج لوحة معلومات الأداء
+## Wiring up a dashboard (دمج لوحة معلومات الأداء)
 
 ينبغي دمج لوحات معلومات الأداء وأنظمة التنبيه مع خط الأتمتة لديك لتوفير رؤية واضحة لمدى الالتزام بالميزانيات عبر الزمن. ولتنفيذ لوحة معلومات شاملة وتنبيهات في الإنتاج، راجع [production-performance-monitoring.md](https://stevekinney.com/courses/react-performance/production-performance-monitoring).

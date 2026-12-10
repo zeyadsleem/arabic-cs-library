@@ -10,7 +10,7 @@ title: "رموز حالة تطبيقات SPA باستخدام Lambda@Edge"
 
 الإصلاح هو دالة Lambda@Edge تتحقق من عنوان URL الأصلي مقابل مسارات تطبيقك المعروفة وتعيد 404 لأي شيء لا يطابقها—مع الاستمرار في تقديم HTML كي يعرض SPA واجهة «غير موجود».
 
-## البنية
+## The Architecture (البنية)
 
 يتطلب هذا دالتين على الحافة تعملان معًا:
 
@@ -34,12 +34,12 @@ sequenceDiagram
     Edge-->>Browser: 404 + HTML (SPA renders NotFound)
 ```
 
-1. **CloudFront Function (viewer-request):** تخزّن URI الأصلي في ترويسة مخصصة قبل إعادة الكتابة إلى `/index.html`.
+1. **CloudFront Function (viewer-request):** تخزّن URI الأصلي في **custom header (ترويسة مخصصة)** قبل إعادة الكتابة إلى `/index.html`.
 2. **Lambda@Edge (viewer-response):** تقرأ URI الأصلي من الترويسة، وتتحقق منه مقابل أنماط المسارات المعروفة، وتضبط رمز الحالة على 404 إن لم يطابق.
 
 لماذا Lambda@Edge وليس CloudFront Function لحدث viewer-response؟ يمكنك إجراء مطابقة أنماط بسيطة في CloudFront Function. لكن Lambda@Edge تصبح أكثر منطقية عندما تكون أنماط المسارات معقدة، أو عندما تريد تحميلها من بيان بناء، أو عندما تحتاج إلى وقت تشغيل Node.js الكامل لمنطق المطابقة. وهي أيضًا فرصة جيدة لرؤية Lambda@Edge في عملها على مشكلة حقيقية بعد تعلّم الآلية في [كتابة دالة Lambda@Edge](https://stevekinney.com/courses/aws/writing-a-lambda-at-edge-function).
 
-## الخطوة 1: تحديث دالة CloudFront
+## Step 1: Update the CloudFront Function (الخطوة 1: تحديث دالة CloudFront)
 
 تحتاج دالة CloudFront Function الخاصة بك إلى حفظ URI الأصلي قبل إعادة كتابته. فبدون ذلك، لا ترى دالة Lambda@Edge إلا `/index.html`—الـ URI المُعاد كتابته—ولا سبيل لها إلى معرفة ما طلبه المشاهد فعلًا.
 
@@ -62,7 +62,7 @@ function handler(event) {
 }
 ```
 
-تنتقل ترويسة `x-original-uri` مع الطلب عبر خط أنابيب CloudFront. وتقرأها دالة Lambda@Edge من كائن الطلب في حدث viewer-response.
+تنتقل ترويسة `x-original-uri` مع الطلب عبر **pipeline (خط أنابيب)** CloudFront. وتقرأها دالة Lambda@Edge من كائن الطلب في حدث **viewer-response (استجابة المشاهد)**.
 
 حدّث الدالة وأعد نشرها باستخدام سير العمل من [كتابة CloudFront Function](https://stevekinney.com/courses/aws/writing-a-cloudfront-function):
 
@@ -86,7 +86,7 @@ aws cloudfront publish-function \
   --output json
 ```
 
-## الخطوة 2: كتابة دالة Lambda@Edge
+## Step 2: Write the Lambda@Edge Function (الخطوة 2: كتابة دالة Lambda@Edge)
 
 أنشئ دالة Lambda@Edge تعمل على أحداث **viewer-response**. فهي تقرأ URI الأصلي من الترويسة المخصصة وتتحقق منه مقابل أنماط المسارات التي يتعرف عليها موجّه Scratch Lab من جهة العميل.
 
@@ -131,7 +131,7 @@ export const handler: CloudFrontResponseHandler = async (event) => {
 - **`response.status` سلسلة نصية.** هذه غرابة Lambda@Edge من [كتابة دالة Lambda@Edge](https://stevekinney.com/courses/aws/writing-a-lambda-at-edge-function)—`'404'` وليس `404`.
 - **طلبات الملفات الثابتة تتجاوز الفحص.** إذا لم تضبط CloudFront Function الترويسة `x-original-uri`، فالطلب كان لملف بامتداد (CSS أو JS أو صور). وينبغي أن تحتفظ تلك الملفات برمز الحالة الذي أعادته S3.
 
-## الخطوة 3: نشر دالة Lambda@Edge
+## Step 3: Deploy the Lambda@Edge Function (الخطوة 3: نشر دالة Lambda@Edge)
 
 ابنِ الدالة وحزمها بالطريقة نفسها التي فعلتها في [كتابة دالة Lambda@Edge](https://stevekinney.com/courses/aws/writing-a-lambda-at-edge-function):
 
@@ -140,7 +140,7 @@ npx tsc --outDir dist
 cd dist && zip -r ../function.zip . && cd ..
 ```
 
-### إنشاء دور التنفيذ
+### Create the execution role (إنشاء دور التنفيذ)
 
 إن لم يكن لديك دور بالفعل من درس Lambda@Edge، فأنشئ دورًا يثق بـ `lambda.amazonaws.com` و`edgelambda.amazonaws.com`:
 
@@ -173,7 +173,7 @@ aws iam attach-role-policy \
   --output json
 ```
 
-### النشر إلى us-east-1
+### Deploy to us-east-1 (النشر إلى us-east-1)
 
 ```bash
 aws lambda create-function \
@@ -186,7 +186,7 @@ aws lambda create-function \
   --output json
 ```
 
-### نشر نسخة مرقّمة
+### Publish a numbered version (نشر نسخة مرقّمة)
 
 تتطلب Lambda@Edge نسخة منشورة—لا يمكنك استخدام `$LATEST`:
 
@@ -200,7 +200,7 @@ aws lambda publish-version \
 
 احفظ ARN المنسوخ من الاستجابة (ينتهي بـ `:1`).
 
-## الخطوة 4: الربط بتوزيعك
+## Step 4: Associate with Your Distribution (الخطوة 4: الربط بتوزيعك)
 
 استرجع إعداد توزيعك وأضف دالة Lambda@Edge إلى `LambdaFunctionAssociations` في السلوك الافتراضي:
 
@@ -240,7 +240,7 @@ aws cloudfront wait distribution-deployed \
   --region us-east-1
 ```
 
-## الخطوة 5: اختبار رموز الحالة
+## Step 5: Test the Status Codes (الخطوة 5: اختبار رموز الحالة)
 
 بعد نشر التوزيع، تحقق من رموز الحالة:
 
@@ -268,16 +268,16 @@ curl -s -o /dev/null -w "%{http_code}" https://YOUR_CLOUDFRONT_DOMAIN/favicon.sv
 
 افتح نطاق CloudFront في متصفح وانتقل إلى `/totally-fake-path`. ينبغي أن يعرض SPA واجهة «غير موجود»—التجربة البصرية نفسها كما كانت. لكن رمز حالة HTTP الآن 404، وهو ما ستراه محركات البحث وأدوات المراقبة وسجلات CloudWatch الخاصة بك.
 
-## إبقاء المسارات متزامنة
+## Keeping Routes in Sync (إبقاء المسارات متزامنة)
 
 يجب أن تطابق أنماط المسارات في دالة Lambda@Edge موجّهك من جهة العميل. فإذا أضفت مسارًا جديدًا إلى تطبيق Scratch Lab (مثلًا `/settings`)، فعليك إضافة نمط إلى دالة Lambda@Edge ونشر نسخة جديدة.
 
 ولتطبيق صغير مثل Scratch Lab، صيانة القائمة يدويًا أمر مقبول. أما لتطبيق أكبر، فلديك بضعة خيارات:
 
 - **توليد قائمة الأنماط وقت البناء.** استخرج أنماط المسارات من إعداد الموجّه واكتبها في مصدر دالة Lambda قبل التحزيم.
-- **استخدام CloudFront KeyValueStore.** خزّن أنماط المسارات في نسخة KVS تقرأها الدالة وقت التشغيل، وحدّث الأنماط دون إعادة نشر الدالة.
+- **استخدام **CloudFront KeyValueStore (مخزن القيم المفتاحية)**.** خزّن أنماط المسارات في نسخة KVS تقرأها الدالة وقت التشغيل، وحدّث الأنماط دون إعادة نشر الدالة.
 - **قبول المقايضة.** إذا أعاد مسار غير معروف رمز 200 لفترة وجيزة قبل تحديث الدالة، فذلك مقبول عادةً. فالهدف الأساسي هو منع رموز 200 الدائمة على مسارات النفايات.
 
-## التنظيف
+## Cleanup (التنظيف)
 
 لإزالة دالة Lambda@Edge، افصلها أولًا عن التوزيع، وانتظر حتى يصل التوزيع إلى حالة `Deployed`، ثم احذف الدالة. وتستغرق نسخ Lambda@Edge وقتًا في التنظيف—راجع [كتابة دالة Lambda@Edge](https://stevekinney.com/courses/aws/writing-a-lambda-at-edge-function) لتسلسل التنظيف الكامل.
