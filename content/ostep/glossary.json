@@ -394,6 +394,12 @@
       "firstSection": "2"
     },
     {
+      "en": "disk scheduling",
+      "ar": "جدولة القرص",
+      "firstPage": "file-disks--index",
+      "firstSection": "37.5"
+    },
+    {
       "en": "disks",
       "ar": "الأقراص",
       "firstPage": "dialogue-threeeasy--index",
@@ -1331,6 +1337,12 @@
       "firstSection": "5.6"
     },
     {
+      "en": "rotational delay",
+      "ar": "تأخير الدوران",
+      "firstPage": "file-disks--index",
+      "firstSection": "37.3"
+    },
+    {
       "en": "round robin",
       "ar": "الجولة المستديرة",
       "firstPage": "cpu-sched--index",
@@ -1371,6 +1383,18 @@
       "ar": "سياسة جدولة",
       "firstPage": "cpu-intro--index",
       "firstSection": "4"
+    },
+    {
+      "en": "sector",
+      "ar": "قطاع",
+      "firstPage": "file-disks--index",
+      "firstSection": "37.2"
+    },
+    {
+      "en": "seek time",
+      "ar": "زمن البحث",
+      "firstPage": "file-disks--index",
+      "firstSection": "37.3"
     },
     {
       "en": "segment",
@@ -1689,6 +1713,12 @@
       "ar": "إخفاق في مخزن الترجمة المؤقت",
       "firstPage": "vm-tlbs--index",
       "firstSection": "19.1"
+    },
+    {
+      "en": "track",
+      "ar": "مسار",
+      "firstPage": "file-disks--index",
+      "firstSection": "37.2"
     },
     {
       "en": "translation-lookaside buffer (TLB)",
