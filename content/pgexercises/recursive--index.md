@@ -1,5 +1,5 @@
 ---
-title: "الاستعلامات التعاودية"
+title: "Recursive Queries (الاستعلامات التعاودية)"
 lang: ar
 source: https://pgexercises.com/questions/recursive/
 ---
@@ -8,7 +8,7 @@ source: https://pgexercises.com/questions/recursive/
 
 تعرض لك هذه الفئة بعض الاستعلامات التعاودية الأساسية الممكنة باستخدام مجموعة بياناتنا.
 
-## 1. إيجاد سلسلة التوصيات الصاعدة للعضو ذي المعرّف 27
+## 1. Find the upward recommendation chain for member ID 27 (إيجاد سلسلة التوصيات الصاعدة للعضو ذي المعرّف 27)
 
 **السؤال**
 
@@ -71,7 +71,7 @@ select * from increment;
 
 **تلميح:** اقرأ عن WITH RECURSIVE.
 
-## 2. إيجاد سلسلة التوصيات النازلة للعضو ذي المعرّف 1
+## 2. Find the downward recommendation chain for member ID 1 (إيجاد سلسلة التوصيات النازلة للعضو ذي المعرّف 1)
 
 **السؤال**
 
@@ -114,7 +114,7 @@ order by memid
 
 **تلميح:** اقرأ عن WITH RECURSIVE.
 
-## 3. إنتاج تعبير CTE يمكنه إرجاع سلسلة التوصيات الصاعدة لأي عضو
+## 3. Produce a CTE that can return the upward recommendation chain for any member (إنتاج تعبير CTE يمكنه إرجاع سلسلة التوصيات الصاعدة لأي عضو)
 
 **السؤال**
 

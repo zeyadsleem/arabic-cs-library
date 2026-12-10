@@ -1,5 +1,5 @@
 ---
-title: "3. القوائم المترابطة"
+title: "3. Linked Lists (3. القوائم المترابطة)"
 lang: ar
 source: https://opendatastructures.org/ods-java/3_Linked_Lists.html
 ---
@@ -58,7 +58,7 @@ source: https://opendatastructures.org/ods-java/3_Linked_Lists.html
 
 من الواضح أن عمليتَي $ \mathtt{push(x)}$ و$ \mathtt{pop()}$ تعملان في زمن $ O(1)$ .
 
-## 3.1.1 عمليات الطابور
+## 3.1.1 Queue Operations (عمليات الطابور)
 
 تستطيع SLList كذلك تنفيذ عمليتَي الطابور من نوع FIFO، وهما $ \mathtt{add(x)}$ و$ \mathtt{remove()}$ ، في زمن ثابت. يتم الحذف من رأس القائمة، وهو مطابق تمامًا لعملية $ \mathtt{pop()}$ :
 
@@ -153,9 +153,9 @@ source: https://opendatastructures.org/ods-java/3_Linked_Lists.html
 
 ويُهيمن على زمن تنفيذ هذه العمليات الوقت اللازم للعثور على العقدة $ \mathtt{i}$ ، ويكون $ O(1+\min\{\ensuremath{\mathtt{i}},\ensuremath{\mathtt{n}}-\ensuremath{\mathtt{i}}\})$ .
 
-## 3.2.1 الإضافة والحذف
+## 3.2.1 Adding and Removing (الإضافة والحذف)
 
-إذا كان لدينا مرجع إلى عقدة $ \mathtt{w}$ في DLList أردنا إدراج عقدة $ \mathtt{u}$ قبل $ \mathtt{w}$ ، فلا{amsر سوى ضبط $ \ensuremath{\mathtt{u.next}}=\ensuremath{\mathtt{w}}$ و$ \ensuremath{\mathtt{u.prev}}=\ensuremath{\mathtt{w.prev}}$ ثم تعديل $ \mathtt{u.prev.next}$ و$ \mathtt{u.next.prev}$ . (انظر الشكل 3.3.) وبفضل عقدة dummy، لا حاجة للقلق بشأن غياب $ \mathtt{w.prev}$ أو $ \mathtt{w.next}$ .
+إذا كان لدينا مرجع إلى عقدة $ \mathtt{w}$ في DLList أردنا إدراج عقدة $ \mathtt{u}$ قبل $ \mathtt{w}$ ، فلا أمرَ سوى ضبط $ \ensuremath{\mathtt{u.next}}=\ensuremath{\mathtt{w}}$ و$ \ensuremath{\mathtt{u.prev}}=\ensuremath{\mathtt{w.prev}}$ ثم تعديل $ \mathtt{u.prev.next}$ و$ \mathtt{u.next.prev}$ . (انظر الشكل 3.3.) وبفضل عقدة dummy، لا حاجة للقلق بشأن غياب $ \mathtt{w.prev}$ أو $ \mathtt{w.next}$ .
 
 ```
     Node addBefore(Node w, T x) {
@@ -240,7 +240,7 @@ $$
 
 كتلة كحد أقصى. يحتوي BDeque الخاص بكل كتلة على مصفوفة طولها $ \ensuremath{\mathtt{b}}+1$ ، لكن في كل كتلة عدا الأخيرة، لا يُهدَر في هذه المصفوفة سوى قدر ثابت من المساحة. والذاكرة المتبقية المستخدَمة بواسطة الكتلة هي أيضًا ثابتة. وهذا يعني أن المساحة المهدرة في SEList هي $ O(\ensuremath{\mathtt{b}}+\ensuremath{\mathtt{n}}/\ensuremath{\mathtt{b}})$ فقط. وباختيار قيمة لـ $ \mathtt{b}$ ضمن معامل ثابت من $ \sqrt{\ensuremath{\mathtt{n}}}$ ، يمكننا أن نجعل الحمل الزائد للمساحة في SEList يقترب من الحدّ الأدنى $ \sqrt{\ensuremath{\mathtt{n}}}$ المذكور في القسم 2.6.2.
 
-## 3.3.2 العثور على العناصر
+## 3.3.2 Finding Elements (العثور على العناصر)
 
 التحدّي الأول الذي نواجهه مع SEList هو العثور على عنصر القائمة ذي الفهرس $ \mathtt{i}$ . ولاحظ أن موقع العنصر يتكوّن من جزأين:
 
@@ -300,7 +300,7 @@ $$
 
 ويُهيمن على زمن تنفيذ هذه العمليات الوقت اللازم لتحديد موقع العنصر، لذا فهي تعمل أيضًا في زمن $ O(1+\min\{\ensuremath{\mathtt{i}},\ensuremath{\mathtt{n}}-\ensuremath{\mathtt{i}}\}/\ensuremath{\mathtt{b}})$ .
 
-## 3.3.3 إضافة عنصر
+## 3.3.3 Adding an Element (إضافة عنصر)
 
 إضافة العناصر إلى SEList أعقد قليلًا. وقبل النظر في الحالة العامة، نبحث عن العملية الأسهل، وهي $ \mathtt{add(x)}$ ، حيث يُضاف $ \mathtt{x}$ إلى نهاية القائمة. وإذا كانت الكتلة الأخيرة ممتلئة (أو غير موجودة لعدم وجود كتل بعد)، فإننا نخصّص كتلة جديدة أولًا ونُلحقها بقائمة الكتل. وبمجرد أن نتيقّن من وجود الكتلة الأخيرة وعدم امتلائها، نُلحق $ \mathtt{x}$ بالكتلة الأخيرة.
 
@@ -359,7 +359,7 @@ $$
 
 يعتمد زمن تنفيذ عملية $ \mathtt{add(i,x)}$ على أيّ من الحالات الثلاث السابقة تحدث. وتتضمّن الحالتان 1 و2 فحص العناصر وإزاحتها عبر $ \mathtt{b}$ كتل كحد أقصى وتستغرقان زمن $ O(\ensuremath{\mathtt{b}})$ . أما الحالة 3 فتتضمّن استدعاء الطريقة $ \mathtt{spread(u)}$ ، التي تحرّك $ \ensuremath{\mathtt{b}}(\ensuremath{\mathtt{b}}+1)$ عنصرًا وتستغرق زمن $ O(\ensuremath{\mathtt{b}}^2)$ . وإذا تجاهلنا تكلفة الحالة 3 (والتي سنحسبها لاحقًا بالتحليل المُلبَّد) فإن هذا يعني أن زمن التنفيذ الكلي لتحديد موقع $ \mathtt{i}$ وإدراج $ \mathtt{x}$ هو $ O(\ensuremath{\mathtt{b}}+\min\{\ensuremath{\mathtt{i}},\ensuremath{\mathtt{n}}-\ensuremath{\mathtt{i}}\}/\ensuremath{\mathtt{b}})$ .
 
-## 3.3.4 حذف عنصر
+## 3.3.4 Removing an Element (حذف عنصر)
 
 حذف عنصر من SEList شبيه بإضافة عنصر. فنحن أولًا نحدّد موقع العقدة $ \mathtt{u}$ التي تحتوي على العنصر ذي الفهرس $ \mathtt{i}$ . والآن علينا الاستعداد للحالة التي لا يمكننا فيها حذف عنصر من $ \mathtt{u}$ دون أن تصبح كتلة $ \mathtt{u}$ أصغر من $ \ensuremath{\mathtt{b}}-1$ . ومرة أخرى، لنرمز بـ $ \ensuremath{\mathtt{u}}_0,\ensuremath{\mathtt{u}}_1,\ensuremath{\mathtt{u}}_2,\ldots$ إلى $ \mathtt{u}$ و$ \mathtt{u.next}$ و$ \mathtt{u.next.next}$ وهكذا. ونفحص $ \ensuremath{\mathtt{u}}_0,\ensuremath{\mathtt{u}}_1,\ensuremath{\mathtt{u}}_2,\ldots$ بالترتيب بحثًا عن عقدة نستطيع أن نستعير منها عنصرًا لجعل حجم كتلة $ \ensuremath{\mathtt{u}}_0$ على الأقل $ \ensuremath{\mathtt{b}}-1$ . وهناك ثلاث حالات يجب اعتبارها (انظر الشكل 3.5):
 
@@ -400,7 +400,7 @@ $$
 
 وكما في عملية $ \mathtt{add(i,x)}$ ، فإن زمن تنفيذ عملية $ \mathtt{remove(i)}$ هو $ O(\ensuremath{\mathtt{b}}+\min\{\ensuremath{\mathtt{i}},\ensuremath{\mathtt{n}}-\ensuremath{\mathtt{i}}\}/\ensuremath{\mathtt{b}})$ إذا تجاهلنا تكلفة الطريقة $ \mathtt{gather(u)}$ التي تحدث في الحالة 3.
 
-## 3.3.5 التحليل المُلبَّد للتوزيع والجمع
+## 3.3.5 Amortized Analysis of Spreading and Gathering (التحليل المُلبَّد للتوزيع والجمع)
 
 بعد ذلك، نبحث في تكلفة الطريقتين $ \mathtt{gather(u)}$ و$ \mathtt{spread(u)}$ اللتين قد تنفَّذان بواسطة الطريقتين $ \mathtt{add(i,x)}$ و$ \mathtt{remove(i)}$ . ولأجل الاكتمال، إليك إياهما:
 
@@ -441,11 +441,11 @@ $$
 
 إن SEList هو حلّ وسط (trade-off) بين ArrayList وDLList، حيث يعتمد المزيج النسبي بين هذين البنيتين على حجم الكتلة $ \mathtt{b}$ . وفي الطرف المتطرّف $ \ensuremath{\mathtt{b}}=2$ ، تخزّن كل عقدة في SEList ثلاث قيم كحد أقصى، وهو ما لا يختلف كثيرًا عن DLList. وفي الطرف المتطرّف الآخر، $ \ensuremath{\mathtt{b}}>\ensuremath{\mathtt{n}}$ ، تُخزَّن جميع العناصر في مصفوفة واحدة، تمامًا كما في ArrayList. وبين هذين الطرفين المتطرفين يقع حلّ وسط بين الزمن اللازم لإضافة عنصر قائمة أو حذفه والزمن اللازم لتحديد موقع عنصر قائمة معيّن.
 
-#### الحواشي
+#### Footnotes (الحواشي)
 
 ... words)3.1 راجع القسم 1.4 لمناقشة كيفية قياس الذاكرة. [opendatastructures.org](http://opendatastructures.org/)
 
-## 3.4 مناقشة والتمارين
+## 3.4 Discussion and Exercises (مناقشة والتمارين)
 
 كلتا القائمتين المترابطتين أحادية الوصل وثنائية الوصل هما أسلوبان راسخان، استُخدما في البرامج لأكثر من 40 عامًا. وقد ناقشهما، على سبيل المثال، نوت [46، الأقسام 2.2.3-2.2.5]. وحتى بنية بيانات SEList تبدو تمرينًا معروفًا في بنى البيانات. ويُشار إلى SEList أحيانًا بأنه قائمة مترابطة غير ملفوفة (unrolled linked list) [69]. وطريقة أخرى لتوفير المساحة في قائمة مترابطة ثنائية الوصل هي استخدام ما يُعرف بقوائم XOR. في قائمة XOR، تحتوي كل عقدة، $ \mathtt{u}$ ، على مؤشر واحد فقط، يُدعى $ \mathtt{u.nextprev}$ ، يحمل قيمة OR الحصري على مستوى البِتّات (bitwise exclusive-or) لـ $ \mathtt{u.prev}$ و$ \mathtt{u.next}$ . وتحتاج القائمة نفسها إلى تخزين مؤشرين، أحدهما إلى عقدة $ \mathtt{dummy}$ والآخر إلى $ \mathtt{dummy.next}$ (العقدة الأولى، أو $ \mathtt{dummy}$ إذا كانت القائمة فارغة). وتستخدم هذه التقنية الحقيقة التالية: إذا كان لدينا مؤشرات إلى $ \mathtt{u}$ و$ \mathtt{u.prev}$ ، يمكننا استخراج $ \mathtt{u.next}$ باستخدام الصيغة
 

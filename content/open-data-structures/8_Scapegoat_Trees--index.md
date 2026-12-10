@@ -1,5 +1,5 @@
 ---
-title: "8. أشجار الكبش الفداء"
+title: "8. Scapegoat Trees (8. أشجار الكبش الفداء)"
 lang: ar
 source: https://opendatastructures.org/ods-java/8_Scapegoat_Trees.html
 ---
@@ -194,7 +194,7 @@ $$
 
 [opendatastructures.org](http://opendatastructures.org/)
 
-## 8.2 مناقشة والتمارين
+## 8.2 Discussion and Exercises (مناقشة والتمارين)
 
 مصطلح «شجرة كبش الفداء» يعود إلى Galperin وRivest [33] اللذين عرّفا هذه الأشجار وحلّلاها. غير أنّ البنية ذاتها اكتشفها في وقتٍ أسبق Andersson [5,7]، وسمّاها أشجارًا متوازنة عامّة (general balanced trees) لأنّها يمكن أن تأخذ أيّ شكل ما دام ارتفاعها صغيرًا. وستُظهر التجارب مع تنفيذ ScapegoatTree أنّه كثيرًا ما يكون أبطأ بدرجةٍ كبيرة من عمليات SSet الأخرى في هذا الكتاب. وقد يبدو هذا مثيرًا للدهشة إلى حدٍّ ما، لأنّ حدّ الارتفاع
 

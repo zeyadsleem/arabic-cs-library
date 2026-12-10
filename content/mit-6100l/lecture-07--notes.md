@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 7: التفكيك والتجريد والدوال (Decomposition, Abstraction, Functions)"
 ---
 
-# Decomposition, abstraction, functions (التفكيك والتجريد والدوال)
+# Decomposition, abstraction, functions (المحاضرة 7: التفكيك والتجريد والدوال)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -22,13 +22,13 @@ title: "المحاضرة 7: التفكيك والتجريد والدوال (Deco
 
 **منهج الترجمة:** لكل صفحة في ملف الشرائح عنوان مستقل ورقم مطابق. الشرائح التي تبني الشيفرة تدريجيًّا نُقلت إلى جداول تحافظ على تسلسلها. الشيفرة والشفرة الوهمية محفوظة بالإنجليزية. لم تُضمَّن صور أو صفحات PDF.
 
-## Slide 1: **Decomposition, abstraction, functions (التفكيك والتجريد والدوال)**
+## Slide 1: **Decomposition, abstraction, functions** (الشريحة 1: التفكيك والتجريد والدوال)
 
 (نزّل الشرائح وملفات `.py` لمتابعة الشرح).
 
 6.100L، المحاضرة 7 — آنا بيل (Ana Bell).
 
-## Slide 2: **Example: the smartphone (مثال: الهاتف الذكي)**
+## Slide 2: **Example: the smartphone** (الشريحة 2: مثال: الهاتف الذكي)
 
 - **black box (صندوق أسود)**، ويمكن النظر إليه في **terms (مصطلحات)**:
   - **inputs (مدخلاته)**.
@@ -36,7 +36,7 @@ title: "المحاضرة 7: التفكيك والتجريد والدوال (Deco
   - كيف relate المخرجات بالمدخلات، دون أيّ معرفة بتفاصيله الداخلية.
 - الـ **implementation (التنفيذ)** «معتم» (**opaque**) أو أسود.
 
-## Slide 3: **Example: the smartphone, abstraction (مثال: الهاتف الذكي، التجريد)**
+## Slide 3: **Example: the smartphone, abstraction** (الشريحة 3: مثال: الهاتف الذكي — التجريد)
 
 - المستخدم لا يعرف تفاصيل كيفية عمله.
 - لسنا بحاجة إلى معرفة كيفية عمل شيء كي نعرف كيف نستخدمه.
@@ -44,7 +44,7 @@ title: "المحاضرة 7: التفكيك والتجريد والدوال (Deco
 - الجهاز يحوّل سلسلة من اللمسات والأصوات على الشاشة إلى وظائف مفيدة متوقّعة.
 - نعرف العلاقة بين المدخل والمخرج.
 
-## Slide 4: **Abstraction enables decomposition (التجريد يتيح التفكيك)**
+## Slide 4: **Abstraction enables decomposition** (الشريحة 4: التجريد يتيح التفكيك)
 
 - مئات الأجزاء المتمايزة.
 - صُمّمت وصُنعت من شركات مختلفة.
@@ -55,11 +55,11 @@ title: "المحاضرة 7: التفكيك والتجريد والدوال (Deco
 - يستطيع كلّ صانع جزء حلّ المسائل الجزئية بمعزل عن بقية الأجزاء، ما دام يقدّم المدخلات الموصوفة.
 - هذا صحيح في العتاد وفي البرمجيات معًا.
 
-## Slide 5: **Big idea (الفكرة الكبرى)**
+## Slide 5: **Big idea** (الشريحة 5: الفكرة الكبرى)
 
 طبّق **التجريد** (الصندوق الأسود) و**التفكيك** (القسمة إلى أجزاء مكتفية ذاتيًا) على البرمجة!
 
-## Slide 6: **Suppress details with abstraction (أخفِ التفاصيل بالتجريد)**
+## Slide 6: **Suppress details with abstraction** (الشريحة 6: أخفِ التفاصيل بالتجريد)
 
 - في البرمجة نريد أن نفكّر في قطعة شيفرة كأنّها صندوق أسود.
   - أخفِ تفاصيل الكتابة المملّة عن المستخدم.
@@ -68,7 +68,7 @@ title: "المحاضرة 7: التفكيك والتجريد والدوال (Deco
 - المبرمج ينشئ التفاصيل، ويصمّم الواجهة.
 - المستخدم لا يحتاج إلى رؤية التفاصيل ولا يريد ذلك.
 
-## Slide 7: **Suppress details with abstraction, continued (أخفِ التفاصيل بالتجريد، تابع)**
+## Slide 7: **Suppress details with abstraction, continued** (الشريحة 7: أخفِ التفاصيل بالتجريد)
 
 - المبرمج يحقّق التجريد بواسطة الـ **function (الدالة)** أو الـ **procedure (الإجراء)**.
 - لقد استخدمت الدوال من قبل!
@@ -83,7 +83,7 @@ abs(-3)
 len("mom's spaghetti")
 ```
 
-## Slide 8: **Suppress details with abstraction, continued (أخفِ التفاصيل بالتجريد، تابع)**
+## Slide 8: **Suppress details with abstraction, continued** (الشريحة 8: أخفِ التفاصيل بالتجريد)
 
 - للدالة **specifications (مواصفات)** تُلتقط في الـ **docstrings (سلاسل التوثيق)**.
 - فكّر في الـ docstring كـ**contract (عقد)** بين المبرمج والمستخدم:
@@ -96,7 +96,7 @@ len("mom's spaghetti")
 abs(-3)
 ```
 
-## Slide 9: **Create structure with decomposition (أنشئ بنية بالتفكيك)**
+## Slide 9: **Create structure with decomposition** (الشريحة 9: أنشئ البنية بالتفكيك)
 
 - بعد فهم فكرة التجريد كصندوق أسود، نستخدمها لتقسيم الشيفرة إلى **modules (وحدات)** تكون:
   - مكتفية ذاتيًا.
@@ -111,13 +111,13 @@ abs(-3)
 - وبعد محاضرات قليلة نحقّق التفكيك بالأصناف (**classes**).
 - يعتمد التفكيك على التجريد ليتيح بناء وحدات معقّدة من وحدات أبسط.
 
-## Slide 10: **Functions (الدوال)**
+## Slide 10: **Functions** (الشريحة 10: الدوال)
 
 - قطع شيفرة قابلة لإعادة الاستخدام، تُسمّى دوالًّا (**functions**) أو إجراءات (**procedures**).
 - تلتقط خطوات حسابٍ ما كي نتمكن من استخدامها مع أيّ مدخل.
 - الدالة ليست سوى شيفرة مكتوبة بطريقة خاصة قابلة لإعادة الاستخدام.
 
-## Slide 11: **Functions, continued (الدوال، تابع)**
+## Slide 11: **Functions, continued** (الشريحة 11: الدوال)
 
 - تعريف دالة يُخبر Python بأنّ شيفرة ما صارت موجودة الآن في الذاكرة.
 - الدوال لا تكون نافعة إلاّ حين تُنفَّذ («تُستدعى» أو «تُنادى»).
@@ -126,7 +126,7 @@ abs(-3)
   - لا تعمل الشيفرة حين تحمّل الملف.
   - تعمل حين تضغط زر التشغيل.
 
-## Slide 12: **Function characteristics (خصائص الدوال)**
+## Slide 12: **Function characteristics** (الشريحة 12: خصائص الدالة)
 
 - لها اسم.
   - (فكّر: متغيّر مربوط بكائن دالة).
@@ -138,7 +138,7 @@ abs(-3)
 - تُعيد شيئًا (**returns something**).
   - الكلمة المفتاحية `return`.
 
-## Slide 13: **How to write a function (كيف تكتب دالة)**
+## Slide 13: **How to write a function** (الشريحة 13: كيف تكتب دالة)
 
 ```python
 def is_even( i ):
@@ -152,7 +152,7 @@ def is_even( i ):
         return False
 ```
 
-## Slide 14: **How to think about writing a function (كيف تفكّر في كتابة دالة)**
+## Slide 14: **How to think about writing a function** (الشريحة 14: كيف تفكّر في كتابة دالة)
 
 - ما المسألة؟
 
@@ -168,7 +168,7 @@ def is_even( i ):
     """
 ```
 
-## Slide 15: **How to think about writing a function, continued (كيف تفكّر في كتابة دالة، تابع)**
+## Slide 15: **How to think about writing a function, continued** (الشريحة 15: كيف تفكّر في كتابة دالة)
 
 - كيف نحلّ المسألة؟
   - يمكننا أن نتحقّق أنّ الباقي عند القسمة على 2 يساوي 0.
@@ -186,7 +186,7 @@ def is_even( i ):
         return False
 ```
 
-## Slide 16: **How to think about writing a function, continued (كيف تفكّر في كتابة دالة، تابع)**
+## Slide 16: **How to think about writing a function, continued** (الشريحة 16: كيف تفكّر في كتابة دالة)
 
 - هل تستطيع أن تجعل الشيفرة أنظف؟
   - `i%2` **boolean (قيمة منطقية)** تُقيَّم إلى `True`/`False` أصلًا.
@@ -200,11 +200,11 @@ def is_even( i ):
     return i%2 == 0
 ```
 
-## Slide 17: **Big idea (الفكرة الكبرى)**
+## Slide 17: **Big idea** (الشريحة 17: الفكرة الكبرى)
 
 حتى هذه اللحظة، كلّ ما فعلناه هو إنشاء **function object (كائن دالة)**.
 
-## Slide 18: **How to call (invoke) a function (كيف تستدعي دالة)**
+## Slide 18: **How to call a function** (الشريحة 18: كيف تستدعي دالة (How to Call (Invoke) a Function))
 
 ```python
 is_even(3)
@@ -213,7 +213,7 @@ is_even(8)
 
 - هذا كلّ شيء!
 
-## Slide 19: **How to call (invoke) a function, continued (كيف تستدعي دالة، تابع)**
+## Slide 19: **How to call a function, continued** (الشريحة 19: كيف تستدعي دالة)
 
 ```python
 is_even(3)
@@ -222,7 +222,7 @@ is_even(8)
 
 - هذا كلّ شيء!
 
-## Slide 20: **All together in a file (كلّ ذلك في ملف واحد)**
+## Slide 20: **All together in a file** (الشريحة 20: كلّ ذلك في ملف واحد)
 
 - قد تكون هذه الشيفرة في ملف واحد.
 
@@ -233,7 +233,7 @@ def is_even( i ):
 is_even(3)
 ```
 
-## Slide 21: **What happens when you call a function? (ماذا يحدث حين تستدعي دالة؟)**
+## Slide 21: **What happens when you call a function?** (الشريحة 21: ماذا يحدث حين تستدعي دالة؟)
 
 - يستبدل Python الـ formal parameters في تعريف الدالة بقيم من استدعاء الدالة.
 
@@ -246,7 +246,7 @@ def is_even( i ):
 is_even(3)
 ```
 
-## Slide 22: **What happens when you call a function? continued (ماذا يحدث حين تستدعي دالة؟، تابع)**
+## Slide 22: **What happens when you call a function? continued** (الشريحة 22: ماذا يحدث حين تستدعي دالة؟)
 
 - يستبدل Python المعاملات الرسمية في تعريف الدالة بقيم من استدعاء الدالة: `i` ← `3`.
 - ينفّذ Python التعبيرات في جسم الدالة:
@@ -260,7 +260,7 @@ def is_even( i ):
 is_even(3)
 ```
 
-## Slide 23: **What happens when you call a function? continued (ماذا يحدث حين تستدعي دالة؟، تابع)**
+## Slide 23: **What happens when you call a function? continued** (الشريحة 23: ماذا يحدث حين تستدعي دالة؟)
 
 - يستبدل Python المعاملات الرسمية في تعريف الدالة بقيم من استدعاء الدالة: `i` ← `3`.
 
@@ -273,11 +273,11 @@ is_even(3)
 print(is_even(3))
 ```
 
-## Slide 24: **Big idea (الفكرة الكبرى)**
+## Slide 24: **Big idea** (الشريحة 24: الفكرة الكبرى)
 
 شيفرة الدالة **لا تعمل إلاّ حين تستدعي الدالة** (وتُسمّى أيضًا استدعاءً أو نداءً).
 
-## Slide 25: **You try it! (جرّب بنفسك!)**
+## Slide 25: **You try it!** (الشريحة 25: جرّب بنفسك!)
 
 - اكتب شيفرة تحقّق المواصفات التالية:
 
@@ -292,7 +292,7 @@ def div_by(n, d):
 - `n = 10` و `d = 3`
 - `n = 195` و `d = 13`
 
-## Slide 26: **Zooming out (نبتعد خطوة للخلف)**
+## Slide 26: **Zooming out** (الشريحة 26: نبتعد خطوة للخلف (Zooming Out) — بلا دوال)
 
 **program scope (نطاق البرنامج):**
 
@@ -302,7 +302,7 @@ b = 4
 c = a+b
 ```
 
-## Slide 27: **Zooming out: the black box (نبتعد خطوة للخلف: الصندوق الأسود)**
+## Slide 27: **Zooming out: the black box** (الشريحة 27: نبتعد خطوة للخلف — هذا «الصندوق الأسود» لي)
 
 ```python
 def is_even( i ):
@@ -324,7 +324,7 @@ b = is_even(10)
 c = is_even(123456)
 ```
 
-## Slide 28: **Zooming out, continued (نبتعد خطوة للخلف، تابع)**
+## Slide 28: **Zooming out, continued** (الشريحة 28: نبتعد خطوة للخلف)
 
 ```python
 def is_even( i ):
@@ -344,7 +344,7 @@ c = is_even(123456)
 |---|---|
 | `a` | `False` |
 
-## Slide 29: **Zooming out, continued (نبتعد خطوة للخلف، تابع)**
+## Slide 29: **Zooming out, continued** (الشريحة 29: نبتعد خطوة للخلف)
 
 ```python
 def is_even( i ):
@@ -365,7 +365,7 @@ c = is_even(123456)
 | `a` | `False` |
 | `b` | `True` |
 
-## Slide 30: **Zooming out, continued (نبتعد خطوة للخلف، تابع)**
+## Slide 30: **Zooming out, continued** (الشريحة 30: نبتعد خطوة للخلف)
 
 ```python
 def is_even( i ):
@@ -387,7 +387,7 @@ c = is_even(123456)
 | `b` | `True` |
 | `c` | `True` |
 
-## Slide 31: **Inserting functions in code (إدراج الدوال في الشيفرة)**
+## Slide 31: **Inserting functions in code** (الشريحة 31: إدراج الدوال في الشيفرة)
 
 - تذكّر كيف كان الـ **expression (التعبير)** يُستبدل بقيمته؟
 - استدعاء الدالة يُستبدل بقيمة `return`!
@@ -401,7 +401,7 @@ for i in range(1,10):
         print(i, "odd")
 ```
 
-## Slide 32: **Another example (مثال آخر)**
+## Slide 32: **Another example** (الشريحة 32: مثال آخر)
 
 - لنفرض أنّنا نريد جمع كلّ الأعداد الصحيحة الفردية بين a و b (شاملةً الطرفين).
 
@@ -424,11 +424,11 @@ def sum_odd(a, b):
 - ما المخرج؟
 - المجموع `sum_of_odds`.
 
-## Slide 33: **Big idea (الفكرة الكبرى)**
+## Slide 33: **Big idea** (الشريحة 33: الفكرة الكبرى)
 
 لا تكتب الشيفرة فورًا!
 
-## Slide 34: **Paper first (الورق أولًا)**
+## Slide 34: **Paper first** (الشريحة 34: الورق أولًا)
 
 - لنفرض أنّنا نريد جمع كلّ الأعداد الصحيحة الفردية بين a و b (شاملةً الطرفين).
 
@@ -444,7 +444,7 @@ def sum_odd(a, b):
     return sum_of_odds
 ```
 
-## Slide 35: **Simple test case (حالة اختبار بسيطة)**
+## Slide 35: **Simple test case** (الشريحة 35: حالة اختبار بسيطة)
 
 - لنفرض أنّنا نريد جمع كلّ الأعداد الصحيحة الفردية بين a و b (شاملةً الطرفين).
 
@@ -464,7 +464,7 @@ def sum_odd(a, b):
 
 على خطّ الأعداد: من `a = 2` إلى `b = 4`، والأعداد 2 و 3 و 4.
 
-## Slide 36: **More complex test case (حالة اختبار أعقد)**
+## Slide 36: **More complex test case** (الشريحة 36: حالة اختبار أعقد)
 
 - لنفرض أنّنا نريد جمع كلّ الأعداد الصحيحة الفردية بين a و b (شاملةً الطرفين).
 
@@ -484,7 +484,7 @@ def sum_odd(a, b):
 
 على خطّ الأعداد: من `a = 2` إلى `b = 7`، والأعداد 2 و 3 و 4 و 5 و 6 و 7.
 
-## Slide 37: **Solve a similar problem (حلّ مسألة مشابهة)**
+## Slide 37: **Solve a similar problem** (الشريحة 37: حلّ مسألة مشابهة)
 
 على خطّ الأعداد: `a = 2`، ثم 3، ثم 4، ثم `b`.
 
@@ -500,7 +500,7 @@ def sum_odd(a, b):
     return sum_of_odds
 ```
 
-## Slide 38: **Choose big-picture structure (اختر البنية العامة)**
+## Slide 38: **Choose big-picture structure** (الشريحة 38: اختر بنية الصورة الكبرى)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم `b`.
 
@@ -516,7 +516,7 @@ def sum_odd(a, b):
 
 - `while` أم `for`؟ — خيارك.
 
-## Slide 39: **Write the loop (اكتب الحلقة)**
+## Slide 39: **Write the loop** (الشريحة 39: اكتب حلقة التكرار (Write the Loop) — لجمع كلّ الأعداد)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم `b`.
 
@@ -529,7 +529,7 @@ def sum_odd(a, b):
 | | `        i += 1` |
 | `    return sum_of_odds` | `    return sum_of_odds` |
 
-## Slide 40: **Do the summing (نفّذ الجمع)**
+## Slide 40: **Do the summing** (الشريحة 40: نفّذ الجمع (Do the Summing) — لجمع كلّ الأعداد)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم `b`.
 
@@ -543,7 +543,7 @@ def sum_odd(a, b):
 | | `        i += 1` |
 | | `    return sum_of_odds` |
 
-## Slide 41: **Initialize the sum (هيّئ المجموع)**
+## Slide 41: **Initialize the sum** (الشريحة 41: هيّئ المجموع (Initialize the Sum) — لجمع كلّ الأعداد)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم `b`.
 
@@ -557,7 +557,7 @@ def sum_odd(a, b):
 | | `        i += 1` |
 | | `    return sum_of_odds` |
 
-## Slide 42: **Test! (اختبر!)**
+## Slide 42: **Test!** (الشريحة 42: اختبر! (Test!) — لجمع كلّ الأعداد)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم `b`.
 
@@ -572,7 +572,7 @@ def sum_odd(a, b):
 | | `    return sum_of_odds` |
 | | `    print(sum_odd(2,4))` |
 
-## Slide 43: **Weird results… (نتائج غريبة…)**
+## Slide 43: **Weird results…** (الشريحة 43: نتائج غريبة… (Weird Results…) — لجمع كلّ الأعداد)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم `b`.
 
@@ -588,7 +588,7 @@ def sum_odd(a, b):
 | | `    print(sum_odd(2,4))` |
 | الناتج | `5` |
 
-## Slide 44: **Debug! i.e. add print statements (صحّح! أضف تعليمات طباعة)**
+## Slide 44: **Debug! i.e. add print statements** (الشريحة 44: صحّح! أي أضف تعليمات طباعة (Debug! aka Add Print Statements) — لجمع كلّ الأعداد)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم `b`.
 
@@ -613,7 +613,7 @@ def sum_odd(a, b):
 
 **ملاحظة المترجم:** الشريحة تُظهر القيمَين اللتين طُبعتا عند كلّ دورة (`i` والمجموع التراكمي) للتأكّد من مسار التنفيذ، وتكشف أنّ حلقة `for` في `range(a, b)` لا تشمل `b`.
 
-## Slide 45: **Fix the for loop end index (أصلح فهرس نهاية حلقة for)**
+## Slide 45: **Fix the for loop end index** (الشريحة 45: أصلح فهرس نهاية حلقة `for` (Fix for Loop End Index) — لجمع كلّ الأعداد)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم `b`.
 
@@ -631,7 +631,7 @@ def sum_odd(a, b):
 | | `    print(sum_odd(2,4))` |
 | | الناتج: `9` |
 
-## Slide 46: **Add in the odd part! (أضف الجزء الخاص بالأعداد الفردية)**
+## Slide 46: **Add in the odd part!** (الشريحة 46: أضف الجزء الخاص بالأعداد الفردية!)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم `b`.
 
@@ -649,11 +649,11 @@ def sum_odd(a, b):
 | | `    print(sum_odd(2,4))` |
 | | الناتج `3` |
 
-## Slide 47: **Big idea (الفكرة الكبرى)**
+## Slide 47: **Big idea** (الشريحة 47: الفكرة الكبرى)
 
 حلّ مسألة أبسط أولًا. أضِف الوظيفة الجديدة إلى الشيفرة لاحقًا.
 
-## Slide 48: **Try it on another example (جرّبه على مثال آخر)**
+## Slide 48: **Try it on another example** (الشريحة 48: جرّبها على مثال آخر)
 
 على خطّ الأعداد: `a = 2` ثم 3 ثم 4 ثم 5 ثم 6 ثم `b = 7`.
 
@@ -670,15 +670,15 @@ def sum_odd(a, b):
 | | `    print(sum_odd(2,7))` |
 | | الناتج `15` |
 
-## Slide 49: **Python Tutor**
+## Slide 49: **Python Tutor** (الشريحة 49: Python Tutor)
 
 - أيضًا أداة ممتازة لتنقيح الأخطاء (**debugging**).
 
-## Slide 50: **Big idea (الفكرة الكبرى)**
+## Slide 50: **Big idea** (الشريحة 50: الفكرة الكبرى)
 
 اختبر الشيفرة كثيرًا. استخدم تعليمات الطباعة لتنقيح الأخطاء.
 
-## Slide 51: **You try it! (جرّب بنفسك!)**
+## Slide 51: **You try it!** (الشريحة 51: جرّب بنفسك!)
 
 - اكتب شيفرة تحقّق المواصفات التالية:
 
@@ -695,7 +695,7 @@ def is_palindrome(s):
 - إذا كان `s = "2222"` يُعيد `True`
 - إذا كان `s = "abc"` يُعيد `False`
 
-## Slide 52: **Summary (الخلاصة)**
+## Slide 52: **Summary** (الشريحة 52: الخلاصة)
 
 - تتيح لنا الدوال إخفاء التفاصيل عن المستخدم.
 - تلتقط الدوال حسابًا داخل صندوق أسود.
@@ -707,7 +707,7 @@ def is_palindrome(s):
 - يُستبدل استدعاء الدالة كاملًا بقيمة `return`.
 - فكّر في التعبيرات! وكيف تستبدل تعبيرًا كاملًا بالقيمة التي يُقيَّم إليها.
 
-## Slide 53: **MIT OpenCourseWare (بيانات النشر)**
+## Slide 53: **MIT OpenCourseWare** (الشريحة 53: MIT OpenCourseWare)
 
 - [MIT OpenCourseWare](https://ocw.mit.edu)
 - 6.100L Introduction to Computer Science and Programming Using Python — Fall 2022.

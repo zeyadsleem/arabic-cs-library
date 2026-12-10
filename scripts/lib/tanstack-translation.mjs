@@ -118,6 +118,23 @@ export const LESSON_CODE_LANGUAGES = new Set(['tsx', 'ts', 'js', 'jsx', 'json', 
 /** One `##`-level heading whose text contains this is the references section. */
 export const REFERENCES_HEADING = 'المراجع';
 
+/** A heading line: a `#`-level marker followed by text. */
+const HEADING_LINE = /^#{1,6}[ \t]+\S/;
+
+/** Markdown with every heading line removed.
+ *
+ * A heading in this library is bilingual by rule: the English label first and
+ * the Arabic gloss in parentheses. The prose rules below read Latin letters in
+ * an Arabic line as drift and a near-pure Latin line as untranslated English,
+ * which is exactly what a correct heading now looks like. Headings therefore
+ * answer to their own rule and stay out of those two.
+ */
+const withoutHeadings = (markdown) =>
+  markdown
+    .split('\n')
+    .filter((line) => !HEADING_LINE.test(line))
+    .join('\n');
+
 /** Latin words an Arabic lesson may keep in prose: product and library names.
  *
  * Every other Latin word in an Arabic sentence is drift — a half-translated
@@ -237,6 +254,20 @@ export const validateLessonPage = (key, translation, { root, bookId, lesson }) =
   const headings = [...body.matchAll(/^#{2,3}[ \t]+\S/gm)];
   if (headings.length < 2) problems.push(`${key}: needs at least two section headings, found ${headings.length}`);
 
+  // Every heading carries both languages, English first: `English (عربي)`.
+  for (const line of body.split('\n')) {
+    if (!HEADING_LINE.test(line)) continue;
+    const text = line.replace(/^#{1,6}[ \t]+/, '').trim();
+    if (!ARABIC_LETTER.test(text)) {
+      problems.push(`${key}: heading has no Arabic gloss: ${JSON.stringify(text.slice(0, 60))}`);
+      continue;
+    }
+    const firstLetter = text.match(/[\p{L}]/u);
+    if (firstLetter && ARABIC_LETTER.test(firstLetter[0])) {
+      problems.push(`${key}: heading leads with Arabic instead of English: ${JSON.stringify(text.slice(0, 60))}`);
+    }
+  }
+
   if (!body.split('\n').some((line) => /^#{2,4}[ \t]+/.test(line) && line.includes(REFERENCES_HEADING))) {
     problems.push(`${key}: missing a "${REFERENCES_HEADING}" section`);
   }
@@ -283,7 +314,7 @@ export const validateLessonPage = (key, translation, { root, bookId, lesson }) =
   }
   const latinRun = longestLatinRun(body);
   if (latinRun > 20) problems.push(`${key}: line of ${latinRun} consecutive Latin words outside code`);
-  const untranslated = untranslatedLines(body);
+  const untranslated = untranslatedLines(withoutHeadings(body));
   if (untranslated.length) {
     problems.push(
       `${key}: ${untranslated.length} line(s) still in English, first: ${JSON.stringify(untranslated[0].slice(0, 90))}`
@@ -295,7 +326,7 @@ export const validateLessonPage = (key, translation, { root, bookId, lesson }) =
     problems.push(`${key}: unrendered component ${names}${tags.length > 4 ? ` (+${tags.length - 4})` : ''}`);
   }
 
-  const drift = latinDrift(body, titleWords(lesson?.title ?? translation.title));
+  const drift = latinDrift(withoutHeadings(body), titleWords(lesson?.title ?? translation.title));
   if (drift.length) {
     problems.push(
       `${key}: ${drift.length} Arabic line(s) keep untranslated Latin words, first: ${JSON.stringify(

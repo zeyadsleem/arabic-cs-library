@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 12 Language extensions (امتدادات اللغة)
+# 12 Language extensions (الفصل 12: امتدادات اللغة)
 
 يصف هذا الفصل امتدادات اللغة والميزات المريحة التي تنفّذها OCaml ولكن الفصل 11 لا يعرضها.
 
