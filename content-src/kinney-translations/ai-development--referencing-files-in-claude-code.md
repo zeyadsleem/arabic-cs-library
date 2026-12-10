@@ -2,11 +2,11 @@
 title: "الإشارة إلى الملفات"
 ---
 
-يستطيع [Claude Code](https://code.claude.com/docs/en/overview) البحث في المستودع، لكن الإشارات الصريحة إلى الملفات ما زالت مفيدة؛ فهي تخبر Claude أي الملفات تحدّد الصواب، لا مجرد أي الملفات تصادف وجودها قريبًا.
+يستطيع [Claude Code](https://code.claude.com/docs/en/overview) البحث في الـ repository، لكن **explicit file references (الإشارات الصريحة إلى الملفات)** ما زالت مفيدة؛ فهي تخبر Claude أي الملفات تحدّد الـ **correctness (الصواب)**، لا مجرد أي الملفات تصادف وجودها قريبًا.
 
-## استخدم إشارات @path
+## Use @path references (استخدم إشارات @path)
 
-استخدم `@` للإشارة إلى الملفات والمجلدات:
+استخدم `@` للإشارة إلى الـ files والـ **directories (المجلدات)**:
 
 ```
 Read @src/lib/server/invitations.ts and
@@ -14,41 +14,41 @@ Read @src/lib/server/invitations.ts and
 test before editing production code.
 ```
 
-واستخدم المجلدات عندما يهمّ النمط:
+واستخدم الـ directories عندما يهمّ **pattern (النمط)**:
 
 ```
 Inspect @src/routes/api/ for existing error response conventions.
 ```
 
-لا تُرفق المستودع بأكمله حين يكفي ملفان واختبار واحد لتحديد المهمة.
+لا تُرفق الـ repository بأكمله حين يكفي **two files (ملفان)** و**one test (اختبار واحد)** لتحديد الـ task.
 
-## الاستيرادات في ملفات الذاكرة
+## Imports in memory files (الاستيرادات في ملفات الذاكرة)
 
-يستطيع `CLAUDE.md` استيراد ملفات أخرى بإشارات `@path`:
+يستطيع `CLAUDE.md` استيراد ملفات أخرى بـ**@path references (إشارات @path)**:
 
 ```markdown
 @AGENTS.md
 @docs/testing.md
 ```
 
-استخدم الاستيرادات لإبقاء التعليمات المشتركة في مكان واحد. ولا تكرّر الإرشادات الطويلة عبر `CLAUDE.md` والقواعد والمهارات.
+استخدم الـ imports لإبقاء **shared instructions (التعليمات المشتركة)** في مكان واحد. ولا تكرّر **long guidance (الإرشادات الطويلة)** عبر `CLAUDE.md` والـ rules والـ skills.
 
-## الصور والسياق غير البرمجي
+## Images and non-code context (الصور والسياق غير البرمجي)
 
-يستطيع Claude Code العمل بالصور وسياق آخر عندما يدعم سطح الأداة ذلك. استخدم ذلك لعلل واجهة المستخدم والمخططات وأعمال الانحدار البصري، لكن اربط الطلب دائمًا بالملفات والتحقق:
+يستطيع Claude Code العمل بالصور و**other context (سياق آخر)** عندما يدعم **tool surface (سطح الأداة)** ذلك. استخدم ذلك لـ**user interface bugs (علل واجهة المستخدم)** و**diagrams (المخططات)** و**visual regression work (أعمال الانحدار البصري)**، لكن اربط الـ request دائمًا بالـ files والـ verification:
 
 ```
 Compare this screenshot to @src/lib/components/checkout-form.svelte.
 Fix the spacing regression and run the component test.
 ```
 
-## اطلب الاستشهادات
+## Ask for citations (اطلب الاستشهادات)
 
-في أعمال التحقيق، اشترط إشارات الملفات:
+في **investigation work (أعمال التحقيق)**، اشترط **file references (إشارات الملفات)**:
 
 ```
 Explain where billing webhooks are handled. Cite the files and functions you
 used. Do not edit files.
 ```
 
-وإذا لم تستطع الإجابة الاستشهاد بالملفات المعنية، فالخطوة التالية هي مزيد من السياق لا التنفيذ.
+وإذا لم تستطع الإجابة الاستشهاد بالـ **relevant files (الملفات المعنية)**، فالخطوة التالية هي **more context (مزيد من السياق)** لا **implementation (التنفيذ)**.
