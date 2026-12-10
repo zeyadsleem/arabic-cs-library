@@ -4,13 +4,13 @@ title: "أمثلة على SDK الخاص بـ S3"
 
 أنماط شائعة للعمل مع Amazon S3 باستخدام AWS SDK لـ JavaScript الإصدار v3 (`@aws-sdk/client-s3`).
 
-## التثبيت
+## Installation (التثبيت)
 
 ```bash
 npm install @aws-sdk/client-s3 @aws-sdk/s3-request-presigner
 ```
 
-## تهيئة العميل
+## Client setup (تهيئة العميل)
 
 ```typescript
 import { S3Client } from '@aws-sdk/client-s3';
@@ -22,7 +22,7 @@ const s3 = new S3Client({
 });
 ```
 
-## رفع كائن (`PutObject`)
+## Upload an object, `PutObject` (رفع كائن)
 
 ```typescript
 import { PutObjectCommand } from '@aws-sdk/client-s3';
@@ -40,7 +40,7 @@ await s3.send(
 );
 ```
 
-## تنزيل كائن (`GetObject`)
+## Download an object, `GetObject` (تنزيل كائن)
 
 ```typescript
 import { GetObjectCommand } from '@aws-sdk/client-s3';
@@ -56,7 +56,7 @@ const text = await Body!.transformToString();
 console.log(text);
 ```
 
-## سرد الكائنات (`ListObjectsV2`)
+## List objects, `ListObjectsV2` (سرد الكائنات)
 
 ```typescript
 import { ListObjectsV2Command } from '@aws-sdk/client-s3';
@@ -79,7 +79,7 @@ do {
 } while (ContinuationToken);
 ```
 
-## حذف كائن
+## Delete an object (حذف كائن)
 
 ```typescript
 import { DeleteObjectCommand } from '@aws-sdk/client-s3';
@@ -92,7 +92,7 @@ await s3.send(
 );
 ```
 
-## نسخ كائن
+## Copy an object (نسخ كائن)
 
 ```typescript
 import { CopyObjectCommand } from '@aws-sdk/client-s3';
@@ -106,7 +106,7 @@ await s3.send(
 );
 ```
 
-## التحقّق من الوجود (`HeadObject`)
+## Check existence, `HeadObject` (التحقّق من الوجود)
 
 ```typescript
 import { HeadObjectCommand, NotFound } from '@aws-sdk/client-s3';
@@ -122,11 +122,11 @@ async function exists(Bucket: string, Key: string) {
 }
 ```
 
-## عناوين URL الموقّعة مسبقًا
+## Pre-signed URLs (عناوين URL الموقّعة مسبقًا)
 
-تتيح عناوين URL الموقّعة مسبقًا للعميل رفع كائن أو تنزيله مباشرة من S3 دون أن يمرّر خادمك الخلفي البايتات. ويحمل عنوان URL توقيعًا محدود النطاق وقصير الأجل — فلا يحتاج العميل إلى بيانات اعتماد AWS.
+تتيح الـ **pre-signed URLs (عناوين URL الموقّعة مسبقًا)** للعميل رفع كائن أو تنزيله مباشرة من S3 دون أن يمرّر خادمك الخلفي البايتات. ويحمل عنوان URL توقيعًا محدود النطاق وقصير الأجل — فلا يحتاج العميل إلى بيانات اعتماد AWS.
 
-### عنوان URL موقّع مسبقًا للتنزيل (`GetObject`)
+### Pre-signed URL for download, `GetObject` (عنوان URL موقّع مسبقًا للتنزيل)
 
 ```typescript
 import { GetObjectCommand } from '@aws-sdk/client-s3';
@@ -144,7 +144,7 @@ const url = await getSignedUrl(
 // Hand `url` to the browser — plain GET, no auth headers.
 ```
 
-### عنوان URL موقّع مسبقًا للرفع (`PutObject`)
+### Pre-signed URL for upload, `PutObject` (عنوان URL موقّع مسبقًا للرفع)
 
 ```typescript
 import { PutObjectCommand } from '@aws-sdk/client-s3';
@@ -173,7 +173,7 @@ await fetch(url, {
 
 يجب أن تطابق ترويسة `Content-Type` في طلب `PUT` ما وُقّع، وإلا رفض S3 الطلب بـ `SignatureDoesNotMatch`.
 
-## الرفع متعدّد الأجزاء (للملفات الكبيرة)
+## Multipart upload (الرفع متعدّد الأجزاء، للملفات الكبيرة)
 
 ```typescript
 import { Upload } from '@aws-sdk/lib-storage';
@@ -198,7 +198,7 @@ upload.on('httpUploadProgress', (p) => {
 await upload.done();
 ```
 
-## مثال Express: الرفع عبر عنوان URL موقّع مسبقًا
+## Express example: upload via pre-signed URL (الرفع عبر عنوان URL موقّع مسبقًا)
 
 تطبيق Express بسيط يمنح العميل عنوان URL موقّعًا مسبقًا للرفع، ثم يقرأ الكائن مرة أخرى لاحقًا.
 
@@ -257,9 +257,9 @@ app.listen(3000);
 
 يضرب العميل `POST /uploads` للحصول على عنوان URL موقّع، ويرفع الملف مباشرة إلى S3 بـ `PUT`، ويمكنه لاحقًا جلبه عبر `GET /uploads/:key`. ولا يلمس خادمك بايتات الرفع إطلاقًا — فـ S3 تتولّى العمل الشاق.
 
-## المزالق الشائعة
+## Common gotchas (المزالق الشائعة)
 
-- **CORS**: عمليات الرفع من المتصفح عبر عنوان URL موقّع مسبقًا تحتاج إلى تهيئة CORS في الحاوية للسماح بـ `PUT` من أصلك.
-- **انحراف الساعة**: عناوين URL الموقّعة مسبقًا مرتبطة بالوقت. والعميل الذي انحرفت ساعته بشدة قد يحصل على `RequestTimeTooSkewed`.
-- **يجب أن تطابق الترويسات الموقّعة**: أي ترويسة أُدرجت عند التوقيع (مثل `ContentType` و`ACL` و`x-amz-meta-*`) يجب أن يرسلها العميل حرفيًا.
-- **المنطقة**: يجب أن تطابق منطقة العميل منطقة الحاوية، وإلا حصلت على `PermanentRedirect` / 301.
+- **CORS (مشاركة الموارد عبر الأصول)**: عمليات الرفع من المتصفح عبر pre-signed URL تحتاج إلى تهيئة CORS في الـ bucket للسماح بـ `PUT` من أصلك.
+- **Clock skew (انحراف الساعة)**: عناوين URL الموقّعة مسبقًا مرتبطة بالوقت. والعميل الذي انحرفت ساعته بشدة قد يحصل على `RequestTimeTooSkewed`.
+- **Signed headers must match (يجب أن تطابق الترويسات الموقّعة)**: أي ترويسة أُدرجت عند التوقيع (مثل `ContentType` و`ACL` و`x-amz-meta-*`) يجب أن يرسلها العميل حرفيًا.
+- **Region (المنطقة)**: يجب أن تطابق منطقة العميل منطقة الـ bucket، وإلا حصلت على `PermanentRedirect` / 301.
