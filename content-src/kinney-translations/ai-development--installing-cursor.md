@@ -2,27 +2,27 @@
 title: "التثبيت والإعداد"
 ---
 
-لا يزال أسهل شرح لـ [Cursor](https://cursor.com/) أنه محرّر شيفرة له وكيل مدمج في سير العمل. والتحديث المهم هو أن المحرّر لم يعد المنتج بأكمله. فـ Cursor الحالي يتضمّن أيضًا وكلاء سحابيين، وأتمتات، ووكلاء فرعيين، وخطّافات، ومهارات، وBugbot، ووكلاء أمن، وواجهة طرفية.
+لا يزال أسهل شرح لـ [Cursor](https://cursor.com/) أنه **code editor (محرّر شيفرة)** له **agent (وكيل)** مدمج في سير العمل. والتحديث المهم هو أن المحرّر لم يعد المنتج بأكمله. فـ Cursor الحالي يتضمّن أيضًا **cloud agents (وكلاء سحابيين)**، و**automations (أتمتات)**، و**subagents (وكلاء فرعيين)**، و**hooks (خطّافات)**، و**skills (مهارات)**، وBugbot، و**Security Agents (وكلاء أمن)**، و**terminal interface (واجهة طرفية)**.
 
-ابدأ بتطبيق سطح المكتب لأن حلقة التغذية الراجعة اليومية تكون أقوى هناك.
+ابدأ بـ**desktop application (تطبيق سطح المكتب)** لأن **feedback loop (حلقة التغذية الراجعة)** اليومية تكون أقوى هناك.
 
-## ثبّت تطبيق سطح المكتب
+## Install the desktop application (ثبّت تطبيق سطح المكتب)
 
-نزّل Cursor من [cursor.com](https://cursor.com/). وأثناء التهيئة الأولية، يستطيع Cursor استيراد الإضافات والإعدادات واختصارات لوحة المفاتيح والسمات من [Visual Studio Code](https://code.visualstudio.com/). وهذه الهجرة مفيدة لأن Cursor مألوف بما يكفي بحيث لا ينبغي أن يكون المحرّر هو الشيء الجديد الذي تتعلّمه، بل سير عمل الوكيل.
+نزّل Cursor من [cursor.com](https://cursor.com/). وأثناء الـ **onboarding (التهيئة الأولية)**، يستطيع Cursor استيراد الـ **extensions (الإضافات)** والـ **settings (الإعدادات)** والـ **keybindings (اختصارات لوحة المفاتيح)** والـ **themes (السمات)** من [Visual Studio Code](https://code.visualstudio.com/). وهذه الـ **migration (الهجرة)** مفيدة لأن Cursor مألوف بما يكفي بحيث لا ينبغي أن يكون المحرّر هو الشيء الجديد الذي تتعلّمه، بل سير عمل الـ agent.
 
-بعد التثبيت، تحقّق من هذه الإعدادات قبل أن تسلّمه مستودعًا حقيقيًا:
+بعد التثبيت، تحقّق من هذه الـ settings قبل أن تسلّمه **repository (مستودعًا)** حقيقيًا:
 
-- فعّل [**وضع الخصوصية**](https://cursor.com/help/security-and-privacy/privacy) إذا كان المستودع يحتوي على شيفرة مملوكة.
-- قرّر ما إذا كانت طلبات النموذج يمكنها استخدام نماذج مميّزة (premium) أو نماذج [Max Mode](https://cursor.com/docs/models-and-pricing).
-- أضف قواعد المستخدم (User Rules) فقط للتفضيلات التي ينبغي أن تلازمك عبر كل مستودع.
-- أبقِ القواعد الخاصة بالمستودع في `.cursor/rules/*.mdc`.
-- اضبط خوادم [MCP](https://modelcontextprotocol.io/) الموثوقة في `.cursor/mcp.json` أو `~/.cursor/mcp.json`.
+- فعّل [**Privacy Mode (وضع الخصوصية)**](https://cursor.com/help/security-and-privacy/privacy) إذا كان الـ repository يحتوي على **proprietary code (شيفرة مملوكة)**.
+- قرّر ما إذا كانت الـ **model requests (طلبات النموذج)** يمكنها استخدام نماذج **premium (مميّزة)** أو نماذج [Max Mode](https://cursor.com/docs/models-and-pricing).
+- أضف **User Rules (قواعد المستخدم)** فقط للتفضيلات التي ينبغي أن تلازمك عبر كل repository.
+- أبقِ الـ **repository-specific rules (القواعد الخاصة بالمستودع)** في `.cursor/rules/*.mdc`.
+- اضبط [**MCP servers (خوادم MCP)**](https://modelcontextprotocol.io/) الموثوقة في `.cursor/mcp.json` أو `~/.cursor/mcp.json`.
 
-القاعدة المبدئية بسيطة: الإعدادات الشخصية الافتراضية توضع في إعدادات المستخدم، وسلوك المستودع يوضع في المستودع، وينبغي أن تكون الأدوات الخارجية صريحة بما يكفي ليستطيع أحد أعضاء الفريق تدقيقها.
+**rule of thumb (القاعدة المبدئية)** بسيطة: **personal defaults (الإعدادات الشخصية الافتراضية)** توضع في **user settings (إعدادات المستخدم)**، و**repository behavior (سلوك المستودع)** يوضع في الـ repository، وينبغي أن تكون الـ **external tools (الأدوات الخارجية)** صريحة بما يكفي ليستطيع **teammate (أحد أعضاء الفريق)** تدقيقها.
 
-## ثبّت واجهة سطر الأوامر
+## Install the command line interface (ثبّت واجهة سطر الأوامر)
 
-يشحن Cursor أيضًا وكيلًا للطرفية. ثبّته بالمثبّت الرسمي:
+يشحن Cursor أيضًا **terminal agent (وكيلًا للطرفية)**. ثبّته بـ**official installer (المثبّت الرسمي)**:
 
 ```bash
 curl https://cursor.com/install -fsS | bash
@@ -34,17 +34,17 @@ curl https://cursor.com/install -fsS | bash
 irm 'https://cursor.com/install?win32=true' | iex
 ```
 
-الأمر هو `agent` وليس `cursor`. شغّل `agent` داخل مستودع لجلسة تفاعلية، أو استخدم وضع الطباعة (print mode) للأتمتة:
+الأمر هو `agent` وليس `cursor`. شغّل `agent` داخل repository لـ**interactive session (جلسة تفاعلية)**، أو استخدم **print mode (وضع الطباعة)** للـ automation:
 
 ```bash
 agent -p "Review the staged changes for correctness."
 ```
 
-يتطلّب تعديل الملفات من [وضع الطباعة](https://cursor.com/docs/cli/headless) علامة صريحة مثل `--force` أو `--yolo`، وهو اسم صادق على الأقل بشأن القرار المصيري الذي تتّخذه. عامل ذلك كقرار صلاحيات حقيقي، لا كمفتاح راحة.
+يتطلّب **file modification (تعديل الملفات)** من [**print mode (وضع الطباعة)**](https://cursor.com/docs/cli/headless) **flag (علامة)** صريحة مثل `--force` أو `--yolo`، وهو اسم صادق على الأقل بشأن **life choice (القرار المصيري)** الذي تتّخذه. عامل ذلك كـ**permission decision (قرار صلاحيات)** حقيقي، لا كـ**convenience switch (مفتاح راحة)**.
 
-## إعداد المشروع الأول
+## First project setup (إعداد المشروع الأول)
 
-لمستودع جادّ، أنشئ الملفات على مستوى المشروع قبل أن تطلب من الوكيل تعديل الشيفرة:
+لمستودع جادّ، أنشئ الـ **project-level files (الملفات على مستوى المشروع)** قبل أن تطلب من الـ agent تعديل الشيفرة:
 
 ```
 .cursor/
@@ -54,7 +54,7 @@ agent -p "Review the staged changes for correctness."
   mcp.json
 ```
 
-أضف المهارات فقط عندما يحتاج سير عمل إلى بنية أكبر مما تستطيع قاعدة توفيره:
+أضف الـ skills فقط عندما يحتاج سير عمل إلى **structure (بنية)** أكبر مما تستطيع **rule (قاعدة)** توفيره:
 
 ```
 .cursor/
@@ -63,15 +63,15 @@ agent -p "Review the staged changes for correctness."
       SKILL.md
 ```
 
-إذا كان المستودع يحتوي بالفعل على [`AGENTS.md`](https://agents.md/)، فسيقرؤه Cursor كمصدر تعليمات. وما زلت أفضّل وضع السلوك الخاص بـ Cursor في ملفات Cursor ليعرف القارئ أي أداة تملك أي تعليمة.
+إذا كان الـ repository يحتوي بالفعل على [`AGENTS.md`](https://agents.md/)، فسيقرؤه Cursor كـ**instruction source (مصدر تعليمات)**. وما زلت أفضّل وضع **Cursor-specific behavior (السلوك الخاص بـ Cursor)** في ملفات Cursor ليعرف القارئ أي أداة تملك أي **instruction (تعليمة)**.
 
-## قائمة التحقق
+## Verification checklist (قائمة التحقق)
 
-قبل أن تثق بإعداد جديد، اطلب من Cursor إجراء جولة تعريفية للقراءة فقط:
+قبل أن تثق بـ**setup (إعداد)** جديد، اطلب من Cursor إجراء **read-only orientation (جولة تعريفية للقراءة فقط)**:
 
 ```
 Read this repository and summarize the build, test, lint, and release commands.
 Do not edit files. Cite the files you used.
 ```
 
-ثم قارن إجابته بنصوص المستودع. وإذا اختلق أوامر، فأصلح القواعد أو السياق قبل أن تستخدم وضع الوكيل (Agent mode) لإجراء تغييرات.
+ثم قارن إجابته بـ**repository scripts (نصوص المستودع)**. وإذا اختلق **commands (أوامر)**، <!-- EXC(a): verb slot, noun term --> فأصلح الـ rules أو الـ context قبل أن تستخدم **Agent mode (وضع الوكيل)** لإجراء تغييرات.
