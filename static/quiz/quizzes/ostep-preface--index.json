@@ -1,0 +1,39 @@
+{
+  "id": "ostep/preface/index",
+  "title": "Preface (تمهيد)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pf-title",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عنوان الكتاب؟",
+      "options": [
+        "أنظمة التشغيل: ثلاث قطع سهلة",
+        "أنظمة التشغيل الحديثة",
+        "مبادئ الأنظمة",
+        "القطع الثلاث"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عنوان الكتاب «Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)» (متاح على http://ostep.»"
+    },
+    {
+      "id": "pf-three",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى ماذا تشير «القطع الثلاث السهلة»؟",
+      "options": [
+        "الافتراضية والتزامن والاستمرارية",
+        "الذاكرة والقرص والشبكة",
+        "المعالج والقرص والملف",
+        "الجدولة والأقفال والخيوط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تشير «القطع الثلاث السهلة» إلى العناصر الموضوعية الكبرى الثلاثة التي يقوم عليها الكتاب: **virtualization (الافتراضية)**، و**concurrency (التزامن)**، و**persistence (الاستمرارية)**.»"
+    }
+  ]
+}

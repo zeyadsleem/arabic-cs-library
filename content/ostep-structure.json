@@ -275,8 +275,8 @@
     },
     {
       "key": "vm-smalltables",
-      "title": "Advanced Page Tables",
-      "titleAr": "جداول صفحات متقدّمة",
+      "title": "Paging: Smaller Tables",
+      "titleAr": "الترقيم الصفحي: جداول أصغر",
       "sections": [
         {
           "slug": "index",
@@ -639,8 +639,8 @@
     },
     {
       "key": "dist-intro",
-      "title": "A Dialogue on Distributed Systems",
-      "titleAr": "حوار حول الأنظمة الموزّعة",
+      "title": "Distributed Systems",
+      "titleAr": "الأنظمة الموزّعة",
       "sections": [
         {
           "slug": "index",

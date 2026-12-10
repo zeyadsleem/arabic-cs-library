@@ -228,9 +228,9 @@ inum | reclen | strlen | name
 
 فكل الاجتيازات تبدأ عند جذر الـ file system، في دليل الجذر الذي يُسمّى ببساطة /. ومن ثمّ فأول ما يقرأه الـ file system من الـ disk هو عقدة دليل الجذر الفهرسة. لكن أين هذه العقدة؟ لإيجاد عقدة فهرسة، علينا أن نعرف رقم i الخاص بها. ونحن نجد عادةً رقم i لملف أو دليل في دليله الأصل؛ والجذر لا أصل له (بالتعريف). ومن ثمّ فعلى رقم عقدة الجذر الفهرسة أن يكون «معروفًا جيدًا»؛ فعلى الـ file system أن يعرف ما هو حين يُركّب الـ file system. وفي معظم نظم ملفات UNIX، رقم عقدة الجذر الفهرسة هو 2. ومن ثمّ، لبدء الـ process، يقرأ الـ file system الكتلة التي تحوي العقدة الفهرسة رقم 2 (أول كتلة عقد).
 
-وما إن تُقرأ العقدة، يستطيع الـ file system أن ينظر في داخلها ليجد مؤشرات إلى كتل بيانات تحتوي محتويات دليل الجذر. وسيستخدم الـ file system هذه المؤشرات على الـ disk ليقرأ الدليل، باحثًا في هذه الحالة عن إدخال لـfoo. وبقراءة كتلة أو أكثر من كتل بيانات الدليل، سيجد إدخال foo؛ وما إن يجده، يكون قد وجد أيضًا رقم العقدة الفهرسة لـfoo (قل إنه 44) الذي سيحتاجه بعد ذلك.
+وما إن تُقرأ العقدة، يستطيع الـ file system أن ينظر في داخلها ليجد مؤشرات إلى كتل بيانات تحتوي محتويات دليل الجذر. وسيستخدم الـ file system هذه المؤشرات على الـ disk ليقرأ الدليل، باحثًا في هذه الحالة عن إدخال لـ foo. وبقراءة كتلة أو أكثر من كتل بيانات الدليل، سيجد إدخال foo؛ وما إن يجده، يكون قد وجد أيضًا رقم العقدة الفهرسة لـ foo (قل إنه 44) الذي سيحتاجه بعد ذلك.
 
-والخطوة التالية هي اجتياز المسار عوديًا إلى أن تُوجد العقدة المطلوبة. في هذا المثال، يقرأ الـ file system الكتلة التي تحوي عقدة foo الفهرسة ثم بيانات دليلها، فيجد أخيرًا رقم العقدة الفهرسة لـbar. والخطوة الأخيرة في open() هي قراءة عقدة bar الفهرسة إلى الـ memory؛ ثم يُجري الـ file system فحص أذونات أخيرًا، ويحجز واصف ملف لهذه الـ process في جدول الملفات المفتوحة الخاص بالـ process، ويعيده إلى الـ user.
+والخطوة التالية هي اجتياز المسار عوديًا إلى أن تُوجد العقدة المطلوبة. في هذا المثال، يقرأ الـ file system الكتلة التي تحوي عقدة foo الفهرسة ثم بيانات دليلها، فيجد أخيرًا رقم العقدة الفهرسة لـ bar. والخطوة الأخيرة في open() هي قراءة عقدة bar الفهرسة إلى الـ memory؛ ثم يُجري الـ file system فحص أذونات أخيرًا، ويحجز واصف ملف لهذه الـ process في جدول الملفات المفتوحة الخاص بالـ process، ويعيده إلى الـ user.
 
 وما إن يُفتح الملف، يستطيع الـ **program (البرنامج)** أن يصدر system call read() للقراءة منه. فالقراءة الأولى (عند الإزاحة 0 ما لم يُستدعَ lseek()) ستقرأ أول كتلة في الملف، مستشيرة العقدة الفهرسة لإيجاد موضع تلك الكتلة؛ وقد تحدّث العقدة أيضًا بختم وقت الوصول الأخير. وستحدّث القراءة كذلك جدول الملفات المفتوحة في الـ memory لهذا الواصف، بتحديث إزاحة الملف بحيث تقرأ القراءة التالية كتلة الملف الثانية، وهكذا.
 
@@ -306,23 +306,23 @@ inum | reclen | strlen | name
 
 ## References (المراجع)
 
-> [A+07] «A Five-Year Study of File-System Metadata» لـNitin Agrawal وWilliam J. Bolosky وJohn R. Douceur وJacob R. Lorch. FAST '07، سان خوسيه، كاليفورنيا، فبراير 2007. تحليل ممتاز وحديث لكيفية استخدام نظم الملفات فعليًا. استخدم ثبت المراجع داخله لتتتبّع أثر أوراق تحليل نظم الملفات عودًا إلى أوائل الثمانينيات.
+> [A+07] «A Five-Year Study of File-System Metadata» لـ Nitin Agrawal وWilliam J. Bolosky وJohn R. Douceur وJacob R. Lorch. FAST '07، سان خوسيه، كاليفورنيا، فبراير 2007. تحليل ممتاز وحديث لكيفية استخدام نظم الملفات فعليًا. استخدم ثبت المراجع داخله لتتتبّع أثر أوراق تحليل نظم الملفات عودًا إلى أوائل الثمانينيات.
 
-> [B07] «ZFS: The Last Word in File Systems» لـJeff Bonwick وBill Moore. متاح من: http://www.ostep.org/Citations/zfs_last.pdf. من أهم نظم الملفات الحديثة، مليء بالميزات والروعة. كان ينبغي أن يكون لدينا فصل عنه، وربما سيكون قريبًا.
+> [B07] «ZFS: The Last Word in File Systems» لـ Jeff Bonwick وBill Moore. متاح من: http://www.ostep.org/Citations/zfs_last.pdf. من أهم نظم الملفات الحديثة، مليء بالميزات والروعة. كان ينبغي أن يكون لدينا فصل عنه، وربما سيكون قريبًا.
 
-> [B02] «The FAT File System» لـAndries Brouwer. سبتمبر 2002. متاح على الإنترنت على: http://www.win.tue.nl/%7eaeb/linux/fs/fat/fat.html. وصف نظيف ولطيف لـFAT. النوع الخاص بنظام الملفات، لا نوع لحم الخنزير المقدّد. وإن كان عليك أن تعترف بأن دهن الخنزير المقدّد ألذّ على الأرجح.
+> [B02] «The FAT File System» لـ Andries Brouwer. سبتمبر 2002. متاح على الإنترنت على: http://www.win.tue.nl/%7eaeb/linux/fs/fat/fat.html. وصف نظيف ولطيف لـ FAT. النوع الخاص بنظام الملفات، لا نوع لحم الخنزير المقدّد. وإن كان عليك أن تعترف بأن دهن الخنزير المقدّد ألذّ على الأرجح.
 
-> [C94] «Inside the Windows NT File System» لـHelen Custer. Microsoft Press، 1994. كتاب قصير عن NTFS؛ وثمة على الأرجح كتب أخرى فيها تفاصيل تقنية أكثر.
+> [C94] «Inside the Windows NT File System» لـ Helen Custer. Microsoft Press، 1994. كتاب قصير عن NTFS؛ وثمة على الأرجح كتب أخرى فيها تفاصيل تقنية أكثر.
 
-> [H+88] «Scale and Performance in a Distributed File System» لـJohn H. Howard وMichael L. Kazar وSherri G. Menees وDavid A. Nichols وM. Satyanarayanan وRobert N. Sidebotham وMichael J. West. ACM TOCS، المجلد 6:1، فبراير 1988. نظام ملفات موزّع كلاسيكي؛ وسنتعلّم عنه أكثر لاحقًا، لا تقلق.
+> [H+88] «Scale and Performance in a Distributed File System» لـ John H. Howard وMichael L. Kazar وSherri G. Menees وDavid A. Nichols وM. Satyanarayanan وRobert N. Sidebotham وMichael J. West. ACM TOCS، المجلد 6:1، فبراير 1988. نظام ملفات موزّع كلاسيكي؛ وسنتعلّم عنه أكثر لاحقًا، لا تقلق.
 
-> [P09] «The Second Extended File System: Internal Layout» لـDave Poirier. 2009. متاح: http://www.nongnu.org/ext2-doc/ext2.html. بعض التفاصيل عن ext2، وهو نظام ملفات لينكس بسيط جدًا مبني على FFS، نظام الملفات السريع من بيركلي. وسنقرأ عنه في الفصل القادم.
+> [P09] «The Second Extended File System: Internal Layout» لـ Dave Poirier. 2009. متاح: http://www.nongnu.org/ext2-doc/ext2.html. بعض التفاصيل عن ext2، وهو نظام ملفات لينكس بسيط جدًا مبني على FFS، نظام الملفات السريع من بيركلي. وسنقرأ عنه في الفصل القادم.
 
-> [RT74] «The UNIX Time-Sharing System» لـDennis M. Ritchie وKen Thompson. CACM المجلد 17:7، 1974. الورقة الأصلية عن UNIX. اقرأها لترى الأسس التي يقوم عليها كثير من أنظمة التشغيل الحديثة. من المدهش كم من الأمور أصابوا فيها ببساطة!
+> [RT74] «The UNIX Time-Sharing System» لـ Dennis M. Ritchie وKen Thompson. CACM المجلد 17:7، 1974. الورقة الأصلية عن UNIX. اقرأها لترى الأسس التي يقوم عليها كثير من أنظمة التشغيل الحديثة. من المدهش كم من الأمور أصابوا فيها ببساطة!
 
-> [S00] «UBC: An Efficient Unified I/O and Memory Caching Subsystem for NetBSD» لـChuck Silvers. FREENIX، 2000. ورقة لطيفة عن دمج NetBSD لتخزين نظام الملفات المؤقت مع ذاكرة صفحات الذاكرة الافتراضية. وأنظمة أخرى كثيرة تفعل النوع نفسه من الأشياء.
+> [S00] «UBC: An Efficient Unified I/O and Memory Caching Subsystem for NetBSD» لـ Chuck Silvers. FREENIX، 2000. ورقة لطيفة عن دمج NetBSD لتخزين نظام الملفات المؤقت مع ذاكرة صفحات الذاكرة الافتراضية. وأنظمة أخرى كثيرة تفعل النوع نفسه من الأشياء.
 
-> [S+96] «Scalability in the XFS File System» لـAdan Sweeney وDoug Doucette وWei Hu وCurtis Anderson وMike Nishimoto وGeoff Peck. USENIX '96، يناير 1996، سان دييغو، كاليفورنيا. أول محاولة تجعل قابلية توسّع العمليات، ومنها وجود ملايين الملفات في دليل، محورًا أساسيًا. مثال رائع على دفع فكرة إلى أقصاها. والفكرة المفتاحية خلف نظام الملفات هذا: كل شيء شجرة. كان ينبغي أن يكون لدينا فصل عن نظام الملفات هذا أيضًا.
+> [S+96] «Scalability in the XFS File System» لـ Adan Sweeney وDoug Doucette وWei Hu وCurtis Anderson وMike Nishimoto وGeoff Peck. USENIX '96، يناير 1996، سان دييغو، كاليفورنيا. أول محاولة تجعل قابلية توسّع العمليات، ومنها وجود ملايين الملفات في دليل، محورًا أساسيًا. مثال رائع على دفع فكرة إلى أقصاها. والفكرة المفتاحية خلف نظام الملفات هذا: كل شيء شجرة. كان ينبغي أن يكون لدينا فصل عن نظام الملفات هذا أيضًا.
 
 ## Homework (Simulation) (الواجب: محاكاة)
 

@@ -1,0 +1,39 @@
+{
+  "id": "ostep/cpu-mechanisms/index",
+  "title": "Chapter 6: Mechanism: Limited Direct Execution (الفصل 6: الآلية: التنفيذ المباشر المحدود)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mech-challenges",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التحدّيان اللذان ينطوي عليهما بناء آلة محاكاة؟",
+      "options": [
+        "الأداء والتحكّم",
+        "الأمان والتشفير",
+        "الذاكرة والقرص",
+        "الشبكة والتخزين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الأول الأداء: كيف ننفّذ الـ virtualization دون إضافة نفقات عامة مفرطة إلى النظام؟ والثاني التحكّم: كيف نشغّل الـ **processes (العمليات)** بكفاءة مع الاحتفاظ بالتحكّم في الـ CPU؟ والت»"
+    },
+    {
+      "id": "mech-lde",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم التقنية التي جعلت البرنامج يعمل بالسرعة المتوقّعة؟",
+      "options": [
+        "التنفيذ المباشر المحدود",
+        "الترقيم الصفحي",
+        "تبديل السياق",
+        "الجدولة باليانصيب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تقنية نسمّيها الـ **limited direct execution (التنفيذ المباشر المحدود)**.»"
+    }
+  ]
+}

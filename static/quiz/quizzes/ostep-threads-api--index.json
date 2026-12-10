@@ -1,0 +1,39 @@
+{
+  "id": "ostep/threads-api/index",
+  "title": "Chapter 27 Interlude: Thread API (الفصل 27: استراحة: واجهة برمجة الخيوط)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ta-covers",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يغطّي هذا الفصل؟",
+      "options": [
+        "الأجزاء الرئيسية من واجهة برمجة الخيوط",
+        "بناء المعالجات",
+        "نظم الملفات",
+        "الشبكات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يغطّي هذا الفصل الأجزاء الرئيسية من واجهة برمجة الخيوط بإيجاز.»"
+    },
+    {
+      "id": "ta-crux",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سؤال جوهر المسألة في هذا الفصل؟",
+      "options": [
+        "كيف ننشئ الخيوط ونتحكم بها",
+        "كيف نجدول العمليات",
+        "كيف ندير الذاكرة",
+        "كيف نخزّن الملفات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«The Crux: How To Create And Control Threads (جوهر المسألة: كيف ننشئ الخيوط ونتحكم بها)**»"
+    }
+  ]
+}

@@ -97,7 +97,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 لأننا مهتمون ببناء جهاز تخزين من شرائح وميض خام، يجدر أن نفهم خصائص أدائها الأساسية. ويعرض الشكل 44.2 خلاصة تقريبية لبعض الأرقام الواردة في الصحافة الشائعة [V12]. ويعرض المؤلف هناك زمن كمون العمليات الأساسية من القراءات والبرمجات وعمليات المحو عبر وميض SLC وMLC وTLC، الذي يخزّن 1 و2 و3 بتّات من المعلومات في الخلية على الترتيب.
 
-وكما نرى من الجدول، فإن أزمنة كمون القراءة جيدة جدًا، إذ تستغرق عشرات الميكروثانية فحسب. أما كمون البرمجة فأعلى وأكثر تفاوتًا، يبلغ 200 ميكروثانية لـSLC، لكنه يزيد كلما حشوت بتّات أكثر في كل خلية؛ وللحصول على أداء كتابة جيد، سيكون عليك استخدام شرائح وميض متعددة على التوازي. وأخيرًا، فإن عمليات المحو مكلفة جدًا، وتستغرق بضعة ميلي ثانية عادةً. والتعامل مع هذه الكلفة محوري في تصميم تخزين الوميض الحديث.
+وكما نرى من الجدول، فإن أزمنة كمون القراءة جيدة جدًا، إذ تستغرق عشرات الميكروثانية فحسب. أما كمون البرمجة فأعلى وأكثر تفاوتًا، يبلغ 200 ميكروثانية لـ SLC، لكنه يزيد كلما حشوت بتّات أكثر في كل خلية؛ وللحصول على أداء كتابة جيد، سيكون عليك استخدام شرائح وميض متعددة على التوازي. وأخيرًا، فإن عمليات المحو مكلفة جدًا، وتستغرق بضعة ميلي ثانية عادةً. والتعامل مع هذه الكلفة محوري في تصميم تخزين الوميض الحديث.
 
 ولننظر الآن في موثوقية شرائح الوميض. فخلافًا للأقراص الميكانيكية، التي قد تتعطّل لأسباب متنوعة كثيرة (منها ارتطام الرأس البشع والمادي جدًا، حيث يلامس رأس المحرّك سطح التسجيل فعلًا)، فإن شرائح الوميض سيليكون خالص، ومن هذه الناحية لها مشكلات موثوقية أقلّ. والقلق الأساسي هو البلى؛ فحين تُمحى كتلة وميض وتُبرمج، تكتسب ببطء قليلًا من الشحنة الزائدة. ومع الوقت، وكلما تراكمت تلك الشحنة الزائدة، صار التمييز بين 0 و1 أصعب وأصعب. وعند النقطة التي يصير فيها مستحيلًا، تصبح الكتلة غير قابلة للاستخدام.
 
@@ -129,7 +129,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ## 44.6 FTL Organization: A Bad Approach (تنظيم FTL: مقاربة سيئة)
 
-إن أبسط تنظيم لـFTL هو ما نسمّيه التعيين المباشر. ففي هذه المقاربة، تُعيَّن القراءة إلى الصفحة المنطقية N مباشرةً إلى قراءة الصفحة المادية N. أما الكتابة إلى الصفحة المنطقية N فأعقد؛ إذ على FTL أولًا أن تقرأ الكتلة بأكملها التي تحتوي الصفحة N؛ ثم عليها أن تمحو الكتلة؛ وأخيرًا تبرمج FTL الصفحات القديمة مع الصفحة الجديدة.
+إن أبسط تنظيم لـ FTL هو ما نسمّيه التعيين المباشر. ففي هذه المقاربة، تُعيَّن القراءة إلى الصفحة المنطقية N مباشرةً إلى قراءة الصفحة المادية N. أما الكتابة إلى الصفحة المنطقية N فأعقد؛ إذ على FTL أولًا أن تقرأ الكتلة بأكملها التي تحتوي الصفحة N؛ ثم عليها أن تمحو الكتلة؛ وأخيرًا تبرمج FTL الصفحات القديمة مع الصفحة الجديدة.
 
 وكما تستطيع أن تخمّن، فإن FTL ذات التعيين المباشر فيها مشكلات كثيرة، من حيث الـ performance والموثوقية معًا. فمشكلات الـ performance تأتي عند كل كتابة: على الجهاز أن يقرأ الكتلة بأكملها (مكلف)، ويمحوها (مكلف جدًا)، ثم يبرمجها (مكلف). والنتيجة النهائية تضخيم كتابة شديد (يتناسب مع عدد صفحات الكتلة)، ومن ثمّ الـ performance كتابة فظيع، أبطأ حتى من محرّكات الأقراص النمطية ببحثها الميكانيكي وتأخيراتها الدورانية.
 
@@ -290,7 +290,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 وفي FTL قائمة على الكتل، القراءة سهلة. فأولًا تستخرج FTL رقم المقطع من عنوان الكتلة المنطقية الذي يقدّمه العميل، بأخذ البتّات العليا من العنوان. ثم تبحث FTL عن تعيين رقم المقطع إلى الصفحة المادية في الجدول. وأخيرًا تحسب FTL عنوان صفحة الوميض المطلوبة بإضافة الإزاحة من العنوان المنطقي إلى العنوان المادي للكتلة.
 
-فمثلًا، إن أصدر العميل قراءة إلى العنوان المنطقي 2002، يستخرج الجهاز رقم المقطع المنطقي (500)، ويبحث عن الترجمة في جدول التعيين (فيجد 4)، ويضيف الإزاحة من العنوان المنطقي (2) إلى الترجمة (4). فيكون عنوان الصفحة المادية الناتج (6) هو موضع البيانات؛ ويمكن لـFTL عندئذ أن تصدر القراءة إلى ذلك العنوان المادي وتحصل على البيانات المطلوبة (c).
+فمثلًا، إن أصدر العميل قراءة إلى العنوان المنطقي 2002، يستخرج الجهاز رقم المقطع المنطقي (500)، ويبحث عن الترجمة في جدول التعيين (فيجد 4)، ويضيف الإزاحة من العنوان المنطقي (2) إلى الترجمة (4). فيكون عنوان الصفحة المادية الناتج (6) هو موضع البيانات؛ ويمكن لـ FTL عندئذ أن تصدر القراءة إلى ذلك العنوان المادي وتحصل على البيانات المطلوبة (c).
 
 لكن ماذا لو كتب العميل إلى الكتلة المنطقية 2002 (بمحتويات c')؟ في هذه الحالة على FTL أن تقرأ 2000 و2001 و2003، ثم تكتب الكتل المنطقية الأربع كلها في موضع جديد، وتحدّث جدول التعيين وفقًا لذلك. ويمكن بعد ذلك محو الكتلة 1 (التي كانت البيانات تقيم فيها) وإعادة استخدامها، كما يُظهر هنا.
 
@@ -309,7 +309,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 لتمكين الكتابة المرنة مع تقليل كلفة التعيين أيضًا، تستخدم كثير من أقراص FTL الحديثة تقنية تعيين هجينة. وفي هذه المقاربة، تُبقي FTL بضع كتل محوّة وتوجّه كل الكتابات إليها؛ وتُسمّى كتل السجل. ولأن FTL تريد أن تستطيع كتابة أي صفحة في أي موضع داخل كتلة السجل دون كل النسخ الذي يقتضيه التعيين الصرف على مستوى الكتل، فإنها تحتفظ بتعيينات على مستوى الصفحة لكتل السجل هذه.
 
-ومن ثمّ لـFTL منطقيًا نوعان من جداول التعيين في ذاكرتها: مجموعة صغيرة من التعيينات على مستوى الصفحة فيما سنسمّيه جدول السجل، ومجموعة أكبر من التعيينات على مستوى الكتل في جدول البيانات. وحين تبحث عن كتلة منطقية معيّنة، تراجع FTL أولًا جدول السجل؛ فإن لم تجد موضع الكتلة المنطقية هناك، راجعت FTL جدول البيانات لتجد موضعها ثم تصل إلى البيانات المطلوبة.
+ومن ثمّ لـ FTL منطقيًا نوعان من جداول التعيين في ذاكرتها: مجموعة صغيرة من التعيينات على مستوى الصفحة فيما سنسمّيه جدول السجل، ومجموعة أكبر من التعيينات على مستوى الكتل في جدول البيانات. وحين تبحث عن كتلة منطقية معيّنة، تراجع FTL أولًا جدول السجل؛ فإن لم تجد موضع الكتلة المنطقية هناك، راجعت FTL جدول البيانات لتجد موضعها ثم تصل إلى البيانات المطلوبة.
 
 ومفتاح استراتيجية التعيين الهجين إبقاء عدد كتل السجل صغيرًا. ولإبقاء عدد كتل السجل صغيرًا، على FTL أن تفحص كتل السجل دوريًا (وهي التي لها مؤشّر لكل صفحة) وتحوّلها إلى كتل يمكن أن يشير إليها مؤشّر كتلة واحد فقط. ويُنجَز هذا التحويل بواحدة من ثلاث تقنيات رئيسية، بناءً على محتويات الكتلة [KK+02].
 
@@ -349,7 +349,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
        State:   V V V V i       i   i i  i  i   i i
 ```
 
-ودمج التبديل هذا هو الحالة الأفضل لـFTL هجينة. وللأسف، أحيانًا لا تكون FTL بهذا الحظ. تخيّل الحالة التي تكون فيها الشروط الابتدائية نفسها (الكتل المنطقية 1000 ... 1003 مخزّنة في الكتلة المادية 2) لكن العميل يستكتب بعد ذلك الكتلتين المنطقيتين 1000 و1001.
+ودمج التبديل هذا هو الحالة الأفضل لـ FTL هجينة. وللأسف، أحيانًا لا تكون FTL بهذا الحظ. تخيّل الحالة التي تكون فيها الشروط الابتدائية نفسها (الكتل المنطقية 1000 ... 1003 مخزّنة في الكتلة المادية 2) لكن العميل يستكتب بعد ذلك الكتلتين المنطقيتين 1000 و1001.
 
 فما رأيك بما يحدث في هذه الحالة؟ ولماذا معالجتها أصعب؟ (فكّر قبل أن تنظر إلى النتيجة في الصفحة التالية)
 
@@ -409,7 +409,7 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 وثمة خبر سيئ: هذا الفصل (مثل كثير في هذا الكتاب) مجرّد الخطوة الأولى في فهم أحدث ما وصلت إليه التقنية. وثمة مواضع يمكنك أن تحصل منها على مزيد من المعلومات عن التقنية الخام، منها الأبحاث في الـ performance الأجهزة الفعلي (مثل عمل تشن وزملائه [CK+09] وغروب وزملائه [GC+09])، ومسائل تصميم FTL (بما في ذلك أعمال أغراوال وزملائه [A+08]، وغوبتا وزملائه [GY+09]، وهوانغ وزملائه [H+14]، وكيم وزملائه [KK+02]، ولي وزملائه [L+07]، وتشانغ وزملائه [Z+12])، بل والأنظمة الموزّعة المكوّنة من الوميض (ومنها Gordon [CG+09] وCORFU [B+12]). وإن سمح لنا القول، فإن نظرة عامة جيدة حقًا إلى كل ما تحتاج فعله لاستخراج الـ performance عالٍ من الـ disk الحالة الصلبة موجودة في ورقة عن «العقد غير المكتوب» [HK+17].
 
-لا تقرأ الأوراق الأكاديمية فحسب؛ بل اقرأ أيضًا عن التقدّم الحديث في الصحافة الشائعة (مثل [V12]). وستتعلّم هناك معلومات أكثر process (لكنها مفيدة) مثل استخدام سامسونغ خلايا TLC وSLC معًا داخل الـ disk نفسه لتعظيم الـ performance (فـSLC تستطيع توسيط الكتابات سريعًا) والسعة معًا (فـTLC تخزّن بتّات أكثر في الخلية). وهذا، كما يقولون، مجرّد قمة الجبل الجليدي. انغمس وتعلّم أكثر عن «جبل الجليد» البحثي هذا بنفسك، وربما ابدأ بمسح ما وزملائه الممتاز (والحديث) [M+14]. لكن احذر؛ فجبال الجليد قد تُغرق حتى أعتى السفن [W15].
+لا تقرأ الأوراق الأكاديمية فحسب؛ بل اقرأ أيضًا عن التقدّم الحديث في الصحافة الشائعة (مثل [V12]). وستتعلّم هناك معلومات أكثر process (لكنها مفيدة) مثل استخدام سامسونغ خلايا TLC وSLC معًا داخل الـ disk نفسه لتعظيم الـ performance (فـ SLC تستطيع توسيط الكتابات سريعًا) والسعة معًا (فـ TLC تخزّن بتّات أكثر في الخلية). وهذا، كما يقولون، مجرّد قمة الجبل الجليدي. انغمس وتعلّم أكثر عن «جبل الجليد» البحثي هذا بنفسك، وربما ابدأ بمسح ما وزملائه الممتاز (والحديث) [M+14]. لكن احذر؛ فجبال الجليد قد تُغرق حتى أعتى السفن [W15].
 
 > **Aside: Key SSD Terms (استطراد: مصطلحات أقراص الحالة الصلبة الأساسية)**
 >
@@ -427,51 +427,51 @@ source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 
 ## References (المراجع)
 
-> [A+08] «Design Tradeoffs for SSD Performance» لـN. Agrawal وV. Prabhakaran وT. Wobber وJ. D. Davis وM. Manasse وR. Panigrahy. USENIX '08، سان دييغو، كاليفورنيا، يونيو 2008. نظرة عامة ممتازة لما يدخل في تصميم أقراص الحالة الصلبة.
+> [A+08] «Design Tradeoffs for SSD Performance» لـ N. Agrawal وV. Prabhakaran وT. Wobber وJ. D. Davis وM. Manasse وR. Panigrahy. USENIX '08، سان دييغو، كاليفورنيا، يونيو 2008. نظرة عامة ممتازة لما يدخل في تصميم أقراص الحالة الصلبة.
 
-> [AD14a] «Operating Systems: Three Easy Pieces» لـChapters: Crash Consistency: FSCK and Journaling and Log-Structured File Systems. Remzi Arpaci-Dusseau وAndrea Arpaci-Dusseau. مزيد من التفاصيل هنا عن كيفية استخدام التسجيل في أنظمة الملفات؛ وبعض الأفكار نفسها يمكن تطبيقها داخل الأجهزة أيضًا عند الحاجة.
+> [AD14a] «Operating Systems: Three Easy Pieces» لـ Chapters: Crash Consistency: FSCK and Journaling and Log-Structured File Systems. Remzi Arpaci-Dusseau وAndrea Arpaci-Dusseau. مزيد من التفاصيل هنا عن كيفية استخدام التسجيل في أنظمة الملفات؛ وبعض الأفكار نفسها يمكن تطبيقها داخل الأجهزة أيضًا عند الحاجة.
 
-> [AD14a] «Operating Systems: Three Easy Pieces» لـChapters: Locality and the Fast File System and File System Implementation. Remzi Arpaci-Dusseau وAndrea Arpaci-Dusseau. تتناول هذه الفصول كيفية بناء نظام ملفات أساسي لمحرّك أقراص. ومن المدهش أن بعض هذه الأفكار يعمل عملًا ممتازًا على أقراص الحالة الصلبة! انظر هل تستطيع أن تكتشف أي تقنيات التصميم مناسبة وأيها أقلّ حاجة.
+> [AD14a] «Operating Systems: Three Easy Pieces» لـ Chapters: Locality and the Fast File System and File System Implementation. Remzi Arpaci-Dusseau وAndrea Arpaci-Dusseau. تتناول هذه الفصول كيفية بناء نظام ملفات أساسي لمحرّك أقراص. ومن المدهش أن بعض هذه الأفكار يعمل عملًا ممتازًا على أقراص الحالة الصلبة! انظر هل تستطيع أن تكتشف أي تقنيات التصميم مناسبة وأيها أقلّ حاجة.
 
-> [A15] «Amazon Pricing Study» لـRemzi Arpaci-Dusseau. فبراير 2015. هذه ليست ورقة فعلية، بل أحد المؤلفين يذهب إلى أمازون وينظر في أسعار محرّكات الأقراص وأقراص الحالة الصلبة الحالية. ويمكنك أنت أيضًا أن تكرّر هذه الدراسة وترى ما هي الكلفة اليوم. افعلها!
+> [A15] «Amazon Pricing Study» لـ Remzi Arpaci-Dusseau. فبراير 2015. هذه ليست ورقة فعلية، بل أحد المؤلفين يذهب إلى أمازون وينظر في أسعار محرّكات الأقراص وأقراص الحالة الصلبة الحالية. ويمكنك أنت أيضًا أن تكرّر هذه الدراسة وترى ما هي الكلفة اليوم. افعلها!
 
-> [B+12] «CORFU: A Shared Log Design for Flash Clusters» لـM. Balakrishnan وD. Malkhi وV. Prabhakaran وT. Wobber وM. Wei وJ. D. Davis. NSDI '12، سان خوسيه، كاليفورنيا، أبريل 2012. طريقة جديدة للتفكير في تصميم سجل مكرّر عالي الأداء للعناقيد باستخدام الوميض.
+> [B+12] «CORFU: A Shared Log Design for Flash Clusters» لـ M. Balakrishnan وD. Malkhi وV. Prabhakaran وT. Wobber وM. Wei وJ. D. Davis. NSDI '12، سان خوسيه، كاليفورنيا، أبريل 2012. طريقة جديدة للتفكير في تصميم سجل مكرّر عالي الأداء للعناقيد باستخدام الوميض.
 
-> [BD10] «Write Endurance in Flash Drives: Measurements and Analysis» لـSimona Boboila وPeter Desnoyers. FAST '10، سان خوسيه، كاليفورنيا، فبراير 2010. ورقة بارعة تعيد هندسة أعمار أجهزة الوميض عكسيًا. فالتحمّل يتجاوز أحيانًا تقديرات المصنّعين تجاوزًا كبيرًا، يبلغ 100 ضعف.
+> [BD10] «Write Endurance in Flash Drives: Measurements and Analysis» لـ Simona Boboila وPeter Desnoyers. FAST '10، سان خوسيه، كاليفورنيا، فبراير 2010. ورقة بارعة تعيد هندسة أعمار أجهزة الوميض عكسيًا. فالتحمّل يتجاوز أحيانًا تقديرات المصنّعين تجاوزًا كبيرًا، يبلغ 100 ضعف.
 
-> [B07] «ZFS: The Last Word in File Systems» لـJeff Bonwick وBill Moore. متاح هنا: http://www.ostep.org/Citations/zfs_last.pdf. وهل كانت هذه الكلمة الأخيرة في أنظمة الملفات؟ لا، لكنها ربما قريبة.
+> [B07] «ZFS: The Last Word in File Systems» لـ Jeff Bonwick وBill Moore. متاح هنا: http://www.ostep.org/Citations/zfs_last.pdf. وهل كانت هذه الكلمة الأخيرة في أنظمة الملفات؟ لا، لكنها ربما قريبة.
 
-> [CG+09] «Gordon: Using Flash Memory to Build Fast, Power-efficient Clusters for Data-intensive Applications» لـAdrian M. Caulfield وLaura M. Grupp وSteven Swanson. ASPLOS '09، واشنطن العاصمة، مارس 2009. بحث مبكر في تجميع الوميض في عناقيد أوسع نطاقًا؛ جدير بالقراءة بلا شك.
+> [CG+09] «Gordon: Using Flash Memory to Build Fast, Power-efficient Clusters for Data-intensive Applications» لـ Adrian M. Caulfield وLaura M. Grupp وSteven Swanson. ASPLOS '09، واشنطن العاصمة، مارس 2009. بحث مبكر في تجميع الوميض في عناقيد أوسع نطاقًا؛ جدير بالقراءة بلا شك.
 
-> [CK+09] «Understanding Intrinsic Characteristics and System Implications of Flash Memory based Solid State Drives» لـFeng Chen وDavid A. Koufaty وXiaodong Zhang. SIGMETRICS/Performance '09، سياتل، واشنطن، يونيو 2009. نظرة عامة ممتازة على مشكلات أداء أقراص الحالة الصلبة نحو 2009 (وإن كانت قديمة قليلًا الآن).
+> [CK+09] «Understanding Intrinsic Characteristics and System Implications of Flash Memory based Solid State Drives» لـ Feng Chen وDavid A. Koufaty وXiaodong Zhang. SIGMETRICS/Performance '09، سياتل، واشنطن، يونيو 2009. نظرة عامة ممتازة على مشكلات أداء أقراص الحالة الصلبة نحو 2009 (وإن كانت قديمة قليلًا الآن).
 
-> [G14] «The SSD Endurance Experiment» لـGeoff Gasior. The Tech Report، 19 سبتمبر 2014. متاح: http://techreport.com/review/27062. مجموعة طيبة من التجارب البسيطة التي تقيس أداء أقراص الحالة الصلبة مع الوقت. وثمة دراسات أخرى مشابهة كثيرة؛ استخدم google لتجد المزيد.
+> [G14] «The SSD Endurance Experiment» لـ Geoff Gasior. The Tech Report، 19 سبتمبر 2014. متاح: http://techreport.com/review/27062. مجموعة طيبة من التجارب البسيطة التي تقيس أداء أقراص الحالة الصلبة مع الوقت. وثمة دراسات أخرى مشابهة كثيرة؛ استخدم google لتجد المزيد.
 
-> [GC+09] «Characterizing Flash Memory: Anomalies, Observations, and Applications» لـL. M. Grupp وA. M. Caulfield وJ. Coburn وS. Swanson وE. Yaakobi وP. H. Siegel وJ. K. Wolf. IEEE MICRO '09، نيويورك، ديسمبر 2009. توصيف ممتاز آخر لأداء الوميض.
+> [GC+09] «Characterizing Flash Memory: Anomalies, Observations, and Applications» لـ L. M. Grupp وA. M. Caulfield وJ. Coburn وS. Swanson وE. Yaakobi وP. H. Siegel وJ. K. Wolf. IEEE MICRO '09، نيويورك، ديسمبر 2009. توصيف ممتاز آخر لأداء الوميض.
 
-> [GY+09] «DFTL: a Flash Translation Layer Employing Demand-Based Selective Caching of Page-Level Address Mappings» لـAayush Gupta وYoungjae Kim وBhuvan Urgaonkar. ASPLOS '09، واشنطن العاصمة، مارس 2009. تقدّم هذه الورقة نظرة عامة ممتازة على استراتيجيات التنظيف المختلفة داخل أقراص الحالة الصلبة الهجينة، ومخططًا جديدًا يوفّر مساحة جدول التعيين ويحسّن الأداء في أحمال كثيرة.
+> [GY+09] «DFTL: a Flash Translation Layer Employing Demand-Based Selective Caching of Page-Level Address Mappings» لـ Aayush Gupta وYoungjae Kim وBhuvan Urgaonkar. ASPLOS '09، واشنطن العاصمة، مارس 2009. تقدّم هذه الورقة نظرة عامة ممتازة على استراتيجيات التنظيف المختلفة داخل أقراص الحالة الصلبة الهجينة، ومخططًا جديدًا يوفّر مساحة جدول التعيين ويحسّن الأداء في أحمال كثيرة.
 
-> [HK+17] «The Unwritten Contract of Solid State Drives» لـJun He وSudarsun Kannan وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. EuroSys '17، بلغراد، صربيا، أبريل 2017. ورقتنا التي تسرد خمس قواعد ينبغي أن يتّبعها العملاء للحصول على أفضل أداء من أقراص الحالة الصلبة الحديثة. والقواعد هي مقياس الطلب، والمحلّية، والتتابعية المحاذية، والتجميع حسب وقت الموت، والعمر المتساوي. اقرأ الورقة للتفاصيل!
+> [HK+17] «The Unwritten Contract of Solid State Drives» لـ Jun He وSudarsun Kannan وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. EuroSys '17، بلغراد، صربيا، أبريل 2017. ورقتنا التي تسرد خمس قواعد ينبغي أن يتّبعها العملاء للحصول على أفضل أداء من أقراص الحالة الصلبة الحديثة. والقواعد هي مقياس الطلب، والمحلّية، والتتابعية المحاذية، والتجميع حسب وقت الموت، والعمر المتساوي. اقرأ الورقة للتفاصيل!
 
-> [H+14] «An Aggressive Worn-out Flash Block Management Scheme To Alleviate SSD Performance Degradation» لـPing Huang وGuanying Wu وXubin He وWeijun Xiao. EuroSys '14، 2014. عمل حديث يبيّن كيف تُستخرج أقصى فائدة من كتل الوميض البالية فعلًا؛ بديع!
+> [H+14] «An Aggressive Worn-out Flash Block Management Scheme To Alleviate SSD Performance Degradation» لـ Ping Huang وGuanying Wu وXubin He وWeijun Xiao. EuroSys '14، 2014. عمل حديث يبيّن كيف تُستخرج أقصى فائدة من كتل الوميض البالية فعلًا؛ بديع!
 
 > [J10] «Failure Mechanisms and Models for Semiconductor Devices» لمؤلف مجهول. التقرير JEP122F، نوفمبر 2010. متاح على الإنترنت في هذا الموقع المثير المسمّى الشبكة العنكبوتية: http://www.jedec.org/sites/default/files/docs/JEP122F.pdf. مناقشة شديدة التفصيل لما يجري على مستوى الجهاز وكيف تتعطّل هذه الأجهزة. لمن لا يخاف القلب فقط. أو للفيزيائيين. أو لكليهما.
 
-> [KK+02] «A Space-Efficient Flash Translation Layer For Compact Flash Systems» لـJesung Kim وJong Min Kim وSam H. Noh وSang Lyul Min وYookun Cho. IEEE Transactions on Consumer Electronics، المجلد 48، العدد 2، مايو 2002. من أوائل المقترحات التي اقترحت التعيينات الهجينة.
+> [KK+02] «A Space-Efficient Flash Translation Layer For Compact Flash Systems» لـ Jesung Kim وJong Min Kim وSam H. Noh وSang Lyul Min وYookun Cho. IEEE Transactions on Consumer Electronics، المجلد 48، العدد 2، مايو 2002. من أوائل المقترحات التي اقترحت التعيينات الهجينة.
 
-> [L+07] «A Log Buffer-Based Flash Translation Layer by Using Fully-Associative Sector Translation.» لـSang-won Lee وTae-Sun Chung وDong-Ho Lee وSangwon Park وHa-Joo Song. ACM Transactions on Embedded Computing Systems، المجلد 6، العدد 3، يوليو 2007. ورقة رائعة عن كيفية بناء تعيينات هجينة للسجل والكتل.
+> [L+07] «A Log Buffer-Based Flash Translation Layer by Using Fully-Associative Sector Translation.» لـ Sang-won Lee وTae-Sun Chung وDong-Ho Lee وSangwon Park وHa-Joo Song. ACM Transactions on Embedded Computing Systems، المجلد 6، العدد 3، يوليو 2007. ورقة رائعة عن كيفية بناء تعيينات هجينة للسجل والكتل.
 
-> [M+14] «A Survey of Address Translation Technologies for Flash Memories» لـDongzhe Ma وJianhua Feng وGuoliang Li. ACM Computing Surveys، المجلد 46، العدد 3، يناير 2014. ربما أفضل مسح حديث للوميض والتقنيات المتصلة به.
+> [M+14] «A Survey of Address Translation Technologies for Flash Memories» لـ Dongzhe Ma وJianhua Feng وGuoliang Li. ACM Computing Surveys، المجلد 46، العدد 3، يناير 2014. ربما أفضل مسح حديث للوميض والتقنيات المتصلة به.
 
-> [S13] «The Seagate 600 and 600 Pro SSD Review» لـAnand Lal Shimpi. AnandTech، 7 مايو 2013. متاح: http://www.anandtech.com/show/6935/seagate-600-ssd-review. واحد من قياسات أداء كثيرة لأقراص الحالة الصلبة متاحة على الإنترنت. ألم تسمع بالإنترنت؟ لا مشكلة. اذهب فقط إلى مستعرض الويب واكتب «internet» في أداة البحث. ستُدهش مما يمكنك تعلّمه.
+> [S13] «The Seagate 600 and 600 Pro SSD Review» لـ Anand Lal Shimpi. AnandTech، 7 مايو 2013. متاح: http://www.anandtech.com/show/6935/seagate-600-ssd-review. واحد من قياسات أداء كثيرة لأقراص الحالة الصلبة متاحة على الإنترنت. ألم تسمع بالإنترنت؟ لا مشكلة. اذهب فقط إلى مستعرض الويب واكتب «internet» في أداة البحث. ستُدهش مما يمكنك تعلّمه.
 
-> [T15] «Performance Charts Hard Drives» لـTom's Hardware. يناير 2015. متاح هنا: http://www.tomshardware.com/charts/enterprise-hdd-charts. موقع آخر فيه بيانات أداء، وهو هذه المرة يركّز على محرّكات الأقراص.
+> [T15] «Performance Charts Hard Drives» لـ Tom's Hardware. يناير 2015. متاح هنا: http://www.tomshardware.com/charts/enterprise-hdd-charts. موقع آخر فيه بيانات أداء، وهو هذه المرة يركّز على محرّكات الأقراص.
 
-> [V12] «Understanding TLC Flash» لـKristian Vatto. AnandTech، سبتمبر 2012. متاح: http://www.anandtech.com/show/5067/understanding-tlc-nand. وصف قصير لوميض TLC وخصائصه.
+> [V12] «Understanding TLC Flash» لـ Kristian Vatto. AnandTech، سبتمبر 2012. متاح: http://www.anandtech.com/show/5067/understanding-tlc-nand. وصف قصير لوميض TLC وخصائصه.
 
 > [W15] «List of Ships Sunk by Icebergs» لمؤلفين كثُر. متاح في هذا الموضع على «الشبكة»: http://en.wikipedia.org/wiki/List of ships sunk by icebergs. نعم، ثمة صفحة ويكيبيديا عن السفن التي أغرقتها جبال الجليد. إنها صفحة مملّة حقًا ويعرف الجميع تقريبًا أن السفينة الوحيدة التي تهمّ مافيا إغراق الجبال الجليدية هي Titanic.
 
-> [Z+12] «De-indirection for Flash-based SSDs with Nameless Writes» لـYiying Zhang وLeo Prasath Arulraj وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. FAST '13، سان خوسيه، كاليفورنيا، فبراير 2013. بحثنا في فكرة جديدة لتقليل مساحة جدول التعيين؛ والمفتاح إعادة استخدام المؤشّرات في نظام الملفات الأعلى لتخزين مواضع الكتل، بدلًا من إضافة مستوى آخر من الإحالة غير المباشرة.
+> [Z+12] «De-indirection for Flash-based SSDs with Nameless Writes» لـ Yiying Zhang وLeo Prasath Arulraj وAndrea C. Arpaci-Dusseau وRemzi H. Arpaci-Dusseau. FAST '13، سان خوسيه، كاليفورنيا، فبراير 2013. بحثنا في فكرة جديدة لتقليل مساحة جدول التعيين؛ والمفتاح إعادة استخدام المؤشّرات في نظام الملفات الأعلى لتخزين مواضع الكتل، بدلًا من إضافة مستوى آخر من الإحالة غير المباشرة.
 
 ## Homework (Simulation) (الواجب: محاكاة)
 

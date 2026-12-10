@@ -96,7 +96,7 @@ VPN            offset
 
 ![الشكل 18.4](/images/ostep/fig-vm-paging-4.png)
 
-**الشكل 18.4:** مثال: جدول الصفحات في الـ physical memory للـ **kernel (النواة)**
+**الشكل 18.4:** مثال: جدول الصفحات في الـ physical memory للنواة
 
 ## 18.3 What's Actually In The Page Table? (ماذا يوجد فعليًا في جدول الصفحات؟)
 
@@ -219,11 +219,11 @@ prompt> ./array
 
 ## References (المراجع)
 
-> [KE+62] «One-level Storage System» لـT. Kilburn وD.B.G. Edwards وM.J. Lanigan وF.H. Sumner. IRE Trans. EC-11، العدد 2، 1962. أُعيد نشره في Bell وNewell، «Computer Structures: Readings and Examples». McGraw-Hill، نيويورك، 1971. كان نظام أطلس رائدًا في فكرة تقسيم الذاكرة إلى صفحات ثابتة الحجم، وكان بصورة من الصور شكلًا مبكّرًا من أفكار إدارة الذاكرة التي نراها في أنظمة الحاسوب الحديثة.
+> [KE+62] «One-level Storage System» لـ T. Kilburn وD.B.G. Edwards وM.J. Lanigan وF.H. Sumner. IRE Trans. EC-11، العدد 2، 1962. أُعيد نشره في Bell وNewell، «Computer Structures: Readings and Examples». McGraw-Hill، نيويورك، 1971. كان نظام أطلس رائدًا في فكرة تقسيم الذاكرة إلى صفحات ثابتة الحجم، وكان بصورة من الصور شكلًا مبكّرًا من أفكار إدارة الذاكرة التي نراها في أنظمة الحاسوب الحديثة.
 
 > [I09] «Intel 64 and IA-32 Architectures Software Developer's Manuals» إنتل، 2009. متاح على: http://www.intel.com/products/processor/manuals. واعتنِ بوجه خاص بـ«Volume 3A: System Programming Guide Part 1» و«Volume 3B: System Programming Guide Part 2».
 
-> [L78] «The Manchester Mark I and Atlas: A Historical Perspective» لـS. H. Lavington. Communications of the ACM، المجلد 21:1، يناير 1978. هذه الورقة استعراض رائع لبعض تاريخ تطوير بعض أنظمة الحاسوب المهمة. وكما ننسى أحيانًا في الولايات المتحدة، فقد جاءت كثير من هذه الأفكار الجديدة من ما وراء البحار.
+> [L78] «The Manchester Mark I and Atlas: A Historical Perspective» لـ S. H. Lavington. Communications of the ACM، المجلد 21:1، يناير 1978. هذه الورقة استعراض رائع لبعض تاريخ تطوير بعض أنظمة الحاسوب المهمة. وكما ننسى أحيانًا في الولايات المتحدة، فقد جاءت كثير من هذه الأفكار الجديدة من ما وراء البحار.
 
 ## Homework (Simulation) (الواجب: محاكاة)
 
