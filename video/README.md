@@ -84,7 +84,7 @@ writes the outputs anyway for inspection.
 |---|---|
 | render | a font that did not load (silent fallback), text that leaves its box |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture |
-| audio | loudness off -16 LUFS, true peak clipping, a track that is barely there, silence longer than 3 s |
+| audio | loudness off -16 LUFS, true peak above -1.5 dBTP, a track that is barely there, silence longer than 3 s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM) |
 | poster | a missing or flat poster frame |
 | captions | cues out of order, past the end, too long, or too fast to read |
@@ -166,3 +166,14 @@ The rule stays as it was: a font result is a line in the gate output and in
 qc.json (`font_notes`), never a failure, because the visual check is what
 decides. The overflow half stays enforced, and a card that was never checked at
 all still fails.
+
+Audio is normalised with `loudnorm` and then limited with `alimiter` at -1.5 dBFS.
+`loudnorm` in linear mode does not enforce true peak, so a clip whose peak shape
+overshoots lands above the ceiling; the limiter is what makes the -1.5 dBTP
+number above the number that is actually delivered, and the gate checks the same
+-1.5 rather than a looser one.
+
+The media gate allows the muxed duration to drift from the planned total by one
+frame per segment, because every segment rounds to the frame grid and those
+roundings add up. Without that budget a correct twelve-scene render fails by
+construction.
