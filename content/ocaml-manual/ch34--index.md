@@ -1,10 +1,10 @@
 ---
-title: "مكتبة runtime_events"
+title: "34 The runtime_events library (مكتبة runtime_events)"
 lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# الفصل 34: مكتبة runtime_events
+# 34 The runtime_events library (مكتبة runtime_events)
 
 توفّر مكتبة `runtime_events` واجهة برمجية لاستهلاك معلومات تتبّع زمن التشغيل ومقاييسه. انظر الفصل 26 لمزيد من المعلومات.
 
