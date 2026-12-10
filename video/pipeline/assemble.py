@@ -68,7 +68,10 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
     inputs += ["-f", "lavfi", "-i", f"color=c={BAR}:s={size[0]}x{bar_h}:r={fps}:d={dur + 1:.2f}"]
     filters.append(f"[faded]drawbox=x=0:y={size[1] - bar_h}:w={size[0]}:h={bar_h}:color={BAR_TRACK}:t=fill[bg]")
     filters.append(f"[bg][{idx}:v]overlay=x='{size[0]}*(1-(t+{offset})/{total})':y={size[1] - bar_h}:"
-                   f"shortest=1,format=yuv420p[vout]")
+                   f"shortest=1,format=yuv420p,"
+                   # the overlay can end a frame or two before the target count;
+                   # hold the last frame so -frames:v always reaches it
+                   f"tpad=stop_mode=clone:stop_duration=1[vout]")
 
     graph = os.path.join(workdir, f"graph-{sid}.txt")
     with open(graph, "w", encoding="utf-8") as fh:

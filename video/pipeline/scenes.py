@@ -12,6 +12,8 @@ for a one-off card.
 
 from __future__ import annotations
 
+import re
+
 import html as _html
 
 DEFAULT_CHAPTERS = [
@@ -67,6 +69,52 @@ def _eyebrow_px(text: str, title_px: int) -> int:
     return max(18, min(want, fit))
 
 
+ARABIC = re.compile(r"[\u0600-\u06FF]")
+LATIN = re.compile(r"[A-Za-z]")
+SECTION_KICKER = re.compile(r"^القسم\s+([0-9][0-9.]*)\s*·\s*الفصل\s+(\S+)$")
+
+
+def _bilingual(ar, en, field, scene_id):
+    """English first, Arabic in parentheses. A line that carries Arabic and no
+    English fails the build: an Arabic-only label is the defect the user caught,
+    and a warning nobody reads is how it ships."""
+    ar = (ar or "").strip()
+    en = (en or "").strip()
+    if en and ar:
+        return f"{en} ({ar})"
+    if en:
+        return en
+    if ar and ARABIC.search(ar) and not LATIN.search(ar):
+        raise ValueError(f"{scene_id}: {field} is Arabic only ({ar!r}); "
+                         f"add {field}_en to the scene")
+    return ar
+
+
+def eyebrow_html(scene: dict) -> str:
+    return _bilingual(scene.get("eyebrow"), scene.get("eyebrow_en"), "eyebrow",
+                      scene.get("id", "?"))
+
+
+def kicker_html(scene: dict) -> str:
+    """The small rubric line above the h1, English first.
+
+    A card whose kicker is Arabic only is the same defect the user caught on
+    the 1.3 title, so a section kicker is composed here from its number rather
+    than trusted from the spec: "Section 2.2 · Chapter 2 (القسم 2.2 · الفصل الثاني)".
+    A spec may override with kicker_en for the sub-topic kickers.
+    """
+    ar = (scene.get("kicker") or "").strip()
+    en = (scene.get("kicker_en") or "").strip()
+    if not en:
+        m = SECTION_KICKER.match(ar)
+        if m:
+            section = m.group(1)
+            chapter = section.split(".")[0]
+            en = f"Section {section} · Chapter {chapter}"
+    return _bilingual(ar, en, "kicker", scene.get("id", "?"))
+
+
+
 def section(scene: dict) -> str:
     """Kicker + title, then the 3-5 lines of what the section covers."""
     body = ""
@@ -75,7 +123,7 @@ def section(scene: dict) -> str:
     title_px = scene.get("title_px", 88)
     body += f"""
 <div class="cbody">
-  <div class="kicker"><div class="eyebrow rubric">{esc(scene["kicker"])}</div><div class="line"></div></div>
+  <div class="kicker"><div class="eyebrow rubric">{esc(kicker_html(scene))}</div><div class="line"></div></div>
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
   <h1 style="font-size:{title_px}px">{esc(scene["title"])}</h1>
   <div class="late">
@@ -90,7 +138,7 @@ def takeaway(scene: dict) -> str:
     """Eyebrow + heading, then the lines that should survive the video."""
     return f"""
 <div class="zone">
-  <div class="eyebrow jade">{esc(scene["eyebrow"])}</div>
+  <div class="eyebrow jade">{esc(eyebrow_html(scene))}</div>
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], scene.get("title_px", 92))}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
   <h1 style="font-size:{scene.get("title_px", 92)}px;margin-top:{6 if scene.get("title_en") else 22}px;margin-bottom:40px">{esc(scene["title"])}</h1>
   <div class="late">
@@ -111,7 +159,7 @@ def title(scene: dict) -> str:
     return f"""
 <div class="zone" style="flex-direction:row;align-items:center">
   <div style="width:1200px">
-    <div class="eyebrow">{esc(scene.get("eyebrow", ""))}</div>
+    <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
     <h1 style="font-size:{scene.get("title_px", 118)}px;margin-top:26px;line-height:1.16">{esc(scene["title"])}</h1>
     <div style="height:1px;background:#b9a98d;margin:38px 0 22px"></div>
     <div class="en" style="font-size:27px;text-align:right">{esc(scene.get("title_en", ""))}</div>
@@ -126,7 +174,7 @@ def closing(scene: dict) -> str:
     """Last card: where the reader goes next, and the attribution."""
     return f"""
 <div class="zone">
-  <div class="eyebrow">{esc(scene.get("eyebrow", ""))}</div>
+  <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
   <h1 style="font-size:{scene.get("title_px", 112)}px;margin-top:30px;width:1450px">{esc(scene["title"])}</h1>
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div style="font-size:34px;font-weight:500">{esc(scene.get("byline", ""))}</div>
