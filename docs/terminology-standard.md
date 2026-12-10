@@ -15,6 +15,8 @@ Read this page before touching any course. It is written so that two people (or 
 5. **Headings carry both.** A heading becomes English with the Arabic in parentheses:
    `#### 1.1.6 Conditional expressions and predicates (التعابير الشرطيّة والمسندات)`
 
+   This is library-wide and it has no exceptions: a heading is always `English (عربي)` with the English term first, never Arabic alone. The same holds for video titles and running heads, because they are headings a reader sees rather than prose. `ostep` already conforms. SICP did not, and the gap showed up on a rendered video before anyone caught it in the source.
+
 ## How الـ attaches
 
 Arabic marks definiteness with the article. Attach it to the English word with a tatweel, no space:
