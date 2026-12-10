@@ -23,6 +23,20 @@
           "order": 2
         }
       ]
+    },
+    {
+      "key": "path",
+      "title": "Walk the path of a true backend engineer",
+      "titleAr": "طريق مهندس الخلفية الحقيقي",
+      "order": 1,
+      "sourceUrl": "https://www.youtube.com/watch?v=3qFjZbFRSAU",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "طريق المهندس: ثلاث مراحل",
+          "order": 0
+        }
+      ]
     }
   ]
 }
