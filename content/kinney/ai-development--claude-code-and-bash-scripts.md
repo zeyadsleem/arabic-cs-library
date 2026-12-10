@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/ai-development/claude-code-and-bash-scr
 
 وهذا يجعل مخرَج الطرفية جزءًا من المحادثة. فتعامل معه كدليل.
 
-## فضّل سكربتات المستودع
+## Prefer Repository Scripts (فضّل سكربتات المستودع)
 
 اطلب من Claude تشغيل السكربتات الموثّقة بدلًا من سلاسل أوامر مرتجلة:
 
@@ -21,7 +21,7 @@ and failure before editing files.
 
 السكربتات الجيدة قابلة للتكرار. أما خطوط أنابيب الصدفة الطويلة ذات الاستخدام الواحد فمراجعتها أصعب، والخطأ فيها أسهل.
 
-## اجعل الأوامر محدودة
+## Make Commands Bounded (اجعل الأوامر محدودة)
 
 تجنّب الأوامر التي قد تتوقف بلا نهاية، أو تكتب إلى الإنتاج، أو تغيّر حالة واسعة. وللتحقيق، فضّل:
 
@@ -38,7 +38,7 @@ Before running any command that deletes files, changes branches, or writes to an
 external service, explain the command and wait for approval.
 ```
 
-## حوّل عمل الصدفة المتكرر إلى سكربتات
+## Turn Repeated Shell Work into Scripts (حوّل عمل الصدفة المتكرر إلى سكربتات)
 
 إذا صار تسلسل أوامر جزءًا من سير العمل، فأودعه سكربتًا باسم واضح. عندئذٍ تستطيع القواعد والمهارات والخطّافات والبشر أن تنادي الشيء نفسه.
 

@@ -1,5 +1,5 @@
 ---
-title: تنظيم الشيفرة
+title: "Code organization (تنظيم الشيفرة)"
 lang: ar
 ---
 

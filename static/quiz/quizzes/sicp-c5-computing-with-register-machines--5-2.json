@@ -1,0 +1,55 @@
+{
+  "id": "sicp/c5-computing-with-register-machines/5-2",
+  "title": "5.2 محاكي آلة المسجّلات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "machine-model",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُمثَّل نموذج الآلة الذي يولّده `make-machine`؟",
+      "options": [
+        "بإجراءٍ ذي حالة محلّيّة، بتقنيّات تمرير الرسائل",
+        "بجدولٍ ثنائيّ الأبعاد",
+        "بقائمةٍ من الأعداد",
+        "بملفٍّ نصّيّ للتعليمات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نموذج الآلة الذي يولّده `make-machine` مُمثَّلٌ بإجراءٍ ذي حالة محلّيّة»، ثم يمدّه `make-machine` ليشمل مسجّلات الآلة وعمليّاتها ومتحكّمها."
+    },
+    {
+      "id": "register-rep",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُمثَّل المسجّل في المحاكي؟",
+      "options": [
+        "بإجراءٍ ذي حالة محلّيّة، ينشئه `make-register`",
+        "بمتغيّرٍ عامّ",
+        "بعنصرٍ في المكدس",
+        "بعقدةٍ في شجرةٍ ثنائيّة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وسنمثّل المسجّل بإجراءٍ ذي حالة محلّيّة، كما في [الفصل 3](https://sarabander.github.io/sicp/html/Chapter-3.xhtml#Chapter-3)»."
+    },
+    {
+      "id": "stack-ops",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ الطلبات يقبلها المكدس؟",
+      "options": [
+        "`push` لإدراج عنصرٍ، و`pop` لإعادة العنصر الأعلى، و`initialize` لتفريغه",
+        "`car` و`cdr` و`cons`",
+        "`get` و`put`",
+        "`read` و`display`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويقبل المكدس طلبات `push` عنصرًا إلى المكدس، و`pop` العنصر الأعلى من المكدس وإعادته، و`initialize` المكدس ليصبح فارغًا.»"
+    }
+  ]
+}

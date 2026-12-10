@@ -1,5 +1,5 @@
 ---
-title: "توزيع المفاتيح"
+title: "Chapter 4. Key Distribution (توزيع المفاتيح)"
 lang: ar
 source: https://security.systemsapproach.org/key-distro.html
 ---

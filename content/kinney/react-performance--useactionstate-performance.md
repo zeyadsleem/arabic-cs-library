@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/useactionstate-perfor
 
 `useActionState` هو جواب React 19 على النمط الشائع لتغليف العمليات غير المتزامنة بحالات التحميل ومعالجة الأخطاء والتحديثات المتفائلة. فهو يستبدل الرقصة المطوّلة لخُطّافات `useState` المتعددة بواجهة برمجية ميسّرة تنسّق إجراءات الخادم وإرسالات النماذج والطفرات غير المتزامنة. اعتبره `useState` بقوى خارقة مصمَّمة خصيصًا للإجراءات التي تغيّر البيانات.
 
-## الأسلوب التقليدي (ولماذا هو مؤلم)
+## The old approach and its pain (الأسلوب التقليدي (ولماذا هو مؤلم))
 
 قبل الغوص في `useActionState`، لننظر إلى ما كنّا نفعله سابقًا. إليك النمط النموذجي لمعالجة إرسال نموذج مع حالتي التحميل والخطأ:
 
@@ -50,7 +50,7 @@ function UserForm() {
 3. **حالات تسابق**: يمكن للمستخدمين السريعين إطلاق إرسالات متعددة
 4. **تجربة مستخدم غير متسقة**: حالات تحميل مختلفة في أنحاء تطبيقك
 
-## ظهور `useActionState`
+## The arrival of `useActionState` (ظهور `useActionState`)
 
 يجمع `useActionState` هذا النمط كله في خُطّاف واحد يدير دورة حياة الإجراء كاملة:
 
@@ -98,9 +98,9 @@ async function createUserAction(
 }
 ```
 
-## مكاسب الأداء
+## Performance gains (مكاسب الأداء)
 
-### تصيير أقل وتجربة مستخدم أفضل
+### Fewer renders, better UX (تصيير أقل وتجربة مستخدم أفضل)
 
 يُطلق الأسلوب التقليدي عمليات تصيير متعددة لكل طفرة:
 
@@ -111,7 +111,7 @@ async function createUserAction(
 
 يجمع `useActionState` هذه التحديثات في دورة تصيير واحدة. يعرف React أن `state.pending` مُدارة تلقائيًا، فيستطيع تحسين متى وكم مرة يُعيد تصيير مكوّنك.
 
-### منع حالات التسابق المدمج
+### Built-in race protection (منع حالات التسابق المدمج)
 
 عندما ينقر المستخدمون أزرار الإرسال بسرعة (فقد مرّ بها جميعًا)، يمنع `useActionState` تلقائيًا التنفيذ المتزامن للإجراء نفسه. لا مزيد من الشيفرة الدفاعية أو التهدئة المخصّصة:
 
@@ -120,7 +120,7 @@ async function createUserAction(
 const [state, formAction] = useActionState(slowNetworkAction, initialState);
 ```
 
-### إمكانية وصول تلقائية
+### Automatic accessibility (إمكانية وصول تلقائية)
 
 يوفّر الخُطّاف ميزات إمكانية وصول مدمجة عبر حالة `pending`. يمكن لقارئات الشاشة الإعلان عن حالات التحميل، وتحصل عناصر التحكم في النماذج تلقائيًا على خصائص `aria-*` المناسبة:
 
@@ -130,9 +130,9 @@ const [state, formAction] = useActionState(slowNetworkAction, initialState);
 </button>
 ```
 
-## أنماط من الواقع العملي
+## Patterns from practice (أنماط من الواقع العملي)
 
-### التحسين التدريجي مع إجراءات الخادم
+### Progressive enhancement with server actions (التحسين التدريجي مع إجراءات الخادم)
 
 يعمل `useActionState` بشكل رائع مع مكوّنات خادم React وإجراءات الخادم، فيوفّر التحسين التدريجي جاهزًا:
 
@@ -195,7 +195,7 @@ function ProfileForm({ initialProfile }: { initialProfile: Profile }) {
 >
 > تعمل إجراءات الخادم تلقائيًا دون JavaScript — وتظل نماذجك صالحة للعمل حتى لو فشل تحميل حزمة العميل.
 
-### التحديثات المتفائلة
+### Optimistic updates (التحديثات المتفائلة)
 
 بالنسبة إلى الإجراءات التي يُرجَّح نجاحها (مثل تبديل مفضَّلة أو زيادة عدّاد)، يمكنك تنفيذ التحديثات المتفائلة بتحديث حالتك المحلية فورًا:
 
@@ -245,7 +245,7 @@ function FavoriteButton({ postId, initialFavorited }: FavoriteProps) {
 }
 ```
 
-### انتقالات حالة معقدة
+### Complex state transitions (انتقالات حالة معقدة)
 
 لسير عمل أكثر تطورًا، يمكن لإجرائك أن يُعيد حالة مفصّلة تقود حالات واجهة مختلفة:
 
@@ -290,9 +290,9 @@ async function processCheckoutAction(
 }
 ```
 
-## أنماط شائعة وأفضل الممارسات
+## Patterns and best practices (أنماط شائعة وأفضل الممارسات)
 
-### أمان الأنواع مع الاتحادات المتمايزة
+### Type safety with discriminated unions (أمان الأنواع مع الاتحادات المتمايزة)
 
 هيكل حالة إجرائك كاتحاد متمايز (discriminated union) لأمان أنواع أفضل وانتقالات حالة أوضح:
 
@@ -316,7 +316,7 @@ async function createUserAction(prevState: ActionState, formData: FormData): Pro
 }
 ```
 
-### الدمج مع `useTransition`
+### Combining with `useTransition` (الدمج مع `useTransition`)
 
 للإجراءات التي لا تتضمن نماذج، ادمج `useActionState` مع `useTransition` لمزيد من التحكم:
 
@@ -351,7 +351,7 @@ function UserList() {
 >
 > لا تفرط في استخدام `useActionState` لتحديثات الحالة التزامنية البسيطة. التزم بـ `useState` العادي للحالة الخاصة بالعميل وحدها التي لا تتضمن عمليات غير متزامنة.
 
-### اختبار الإجراءات
+### Testing actions (اختبار الإجراءات)
 
 اختبار `useActionState` مباشر، لأن الإجراءات مجرّد دوال غير متزامنة:
 
@@ -386,11 +386,11 @@ describe('createUserAction', () => {
 });
 ```
 
-## استراتيجية الترحيل
+## Migration strategy (استراتيجية الترحيل)
 
 يمكن الانتقال من الأنماط التقليدية إلى `useActionState` تدريجيًا:
 
-### الخطوة 1: تحديد مكوّنات الإجراءات
+### Step 1: find the action components (الخطوة 1: تحديد مكوّنات الإجراءات)
 
 ابحث عن المكوّنات ذات هذا النمط:
 
@@ -398,7 +398,7 @@ describe('createUserAction', () => {
 - دوال غير متزامنة تحدّث متغيّرات حالة متعددة
 - إرسالات نماذج مع حالات تحميل
 
-### الخطوة 2: استخلاص دوال الإجراءات
+### Step 2: extract action functions (الخطوة 2: استخلاص دوال الإجراءات)
 
 انقل منطقك غير المتزامن إلى دوال إجراءات مستقلة:
 
@@ -428,7 +428,7 @@ async function createUserAction(prevState, formData) {
 }
 ```
 
-### الخطوة 3: استبدال إدارة الحالة
+### Step 3: replace state management (الخطوة 3: استبدال إدارة الحالة)
 
 استبدل خُطّافات `useState` المتعددة بخُطّاف `useActionState` واحد:
 
@@ -445,9 +445,9 @@ const [state, formAction] = useActionState(createUserAction, {
 });
 ```
 
-## اعتبارات الأداء
+## Performance considerations (اعتبارات الأداء)
 
-### متى تستخدم `useActionState`
+### When to use `useActionState` (متى تستخدم `useActionState`)
 
 يبدع `useActionState` في:
 
@@ -456,7 +456,7 @@ const [state, formAction] = useActionState(createUserAction, {
 - **الطفرات** التي تؤثر في حالة الخادم
 - **الإجراءات** ذات انتقالات الحالة المعقدة
 
-### متى تلتزم بـ `useState`
+### When to stick with `useState` (متى تلتزم بـ `useState`)
 
 أبقِ على استخدام `useState` من أجل:
 
@@ -464,6 +464,6 @@ const [state, formAction] = useActionState(createUserAction, {
 - **الحالة الخاصة بالعميل** التي لا تتضمن طلبات شبكة
 - **التحديثات عالية التكرار** التي لا تستحق فيها كلفة الإجراء الزائدة
 
-### الذاكرة وحجم الحزمة
+### Memory and bundle size (الذاكرة وحجم الحزمة)
 
 يضيف `useActionState` كلفة زائدة ضئيلة — فهو في جوهره `useReducer` متخصص مع معالجة غير متزامنة مدمجة. وعادةً تفوق مكاسب الأداء الناتجة عن تقليل عمليات التصيير الزيادة الصغيرة في حجم الحزمة.

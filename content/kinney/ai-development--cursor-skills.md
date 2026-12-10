@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/ai-development/cursor-skills"
 
 تُغلّف [مهارات Cursor](https://cursor.com/docs/skills) سلوك الوكيل القابل لإعادة الاستخدام. استخدم مهارة عندما يحتاج سير عمل إلى أكثر من قاعدة قصيرة: خطوات، وأمثلة، وسكربتات، ومراجع، وموجودات.
 
-## شكل الدليل
+## Folder Shape (شكل الدليل)
 
 يمكن لمهارة مشروع أن تسكن تحت `.cursor/skills`:
 
@@ -22,7 +22,7 @@ source: "https://stevekinney.com/courses/ai-development/cursor-skills"
 
 يفهم Cursor أيضًا المهارات في `.agents/skills` و`.claude/skills` و`.codex/skills`. وهذه التوافقية مهمة عندما يستخدم مستودع أكثر من وكيل.
 
-## مهارة دنيا
+## Minimal Skill (مهارة دنيا)
 
 ```markdown
 ---
@@ -37,7 +37,7 @@ command fails.
 
 أبقِ نقطة الدخول قصيرة. ضع الأمثلة الطويلة في `references/`، والأوامر القابلة لإعادة الاستخدام في `scripts/`، والمدخلات المرئية أو الثنائية في `assets/`.
 
-## القواعد مقابل المهارات
+## Rules Versus Skills (القواعد مقابل المهارات)
 
 استخدم القواعد للقيود:
 
@@ -53,7 +53,7 @@ Run the release readiness process and produce the shipping checklist.
 
 إذا كانت التعليمة لها مراحل وملفات لفحصها وإشارة إتمام، فالأرجح أنها مهارة.
 
-## نظافة المهارات
+## Skill Hygiene (نظافة المهارات)
 
 المهارات سياق قابل للتنفيذ. عاملها كشيفرة مصدر:
 

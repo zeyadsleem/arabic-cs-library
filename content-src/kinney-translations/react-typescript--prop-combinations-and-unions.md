@@ -6,7 +6,7 @@ title: "تركيبات الخصائص والأنواع الاتحادية"
 
 وفي نهاية هذا الدليل ستصبح تعرف كيف تصمّم واجهات مكوّنات تسمح بالتركيبات الصالحة، وتقيّد المشكلة منها، وتشترط المجموعات الضرورية — كل ذلك مع توفير تجربة مطوّرين ممتازة عبر IntelliSense وأمان وقت الترجمة (compile-time).
 
-## المشكلة مع الخصائص المتساهلة
+## The permissive props problem (المشكلة مع الخصائص المتساهلة)
 
 تأمّل سيناريو شائعًا: مكوّن `Dialog` يمكن التحكم به أو يمكن أن يكون غير محكوم، بسلوكات مختلفة حسب طريقة استخدامه:
 
@@ -40,7 +40,7 @@ function Dialog({ open, defaultOpen, onOpenChange, children }: DialogProps) {
 <Dialog onOpenChange={setOpen} /> {/* Handler but no way to control */}
 ```
 
-## النمط 1: السماح بتركيبات محدّدة
+## Pattern 1: allowed combinations (النمط 1: السماح بتركيبات محدّدة)
 
 يتعلق النمط الأول بإنشاء صيغ واضحة ومتبادلة الحصرية. إليك كيف تصمّم مكوّنًا يسمح بأنماط التحكم وعدم التحكم الصالحة فقط:
 
@@ -119,7 +119,7 @@ function Dialog(props: DialogProps) {
 >
 > استخدم النوع `never` لمنع خصائص معيّنة صراحةً في صيغ بعينها. هذا يجعل التنافر المتبادل واضحًا لكل من TypeScript والمطوّرين القارئين للشيفرة.
 
-## النمط 2: التقييد بحسب الشروط
+## Pattern 2: conditional constraints (النمط 2: التقييد بحسب الشروط)
 
 أحيانًا تريد تقييد بعض تركيبات الخصائص بحسب السياق. إليك مكوّن `Button` يتكيّف خصائصه المتاحة بحسب صيغته:
 
@@ -206,7 +206,7 @@ function Button(props: ButtonProps) {
 <Button variant="link" onClick={handleClick} /> {/* onClick not allowed */}
 ```
 
-## النمط 3: اشتراط الخصائص المترابطة
+## Pattern 3: related props together (النمط 3: اشتراط الخصائص المترابطة)
 
 بعض الخصائص لا معنى لها إلا إذا استُعملت مع بعضها. إليك نمطًا لاشتراط التركيبات المترابطة باستخدام الأنواع الشرطية:
 
@@ -271,7 +271,7 @@ function IconButton(props: IconButtonProps) {
 <IconButton icon="search" onClick={handleSearch} /> {/* Missing aria-label */}
 ```
 
-## مثال من العالم الحقيقي: تركيبات حقول النماذج
+## A real example: form field combos (مثال من العالم الحقيقي: تركيبات حقول النماذج)
 
 لنبنِ مكوّن حقول نموذج شاملًا يوضّح الأنماط الثلاثة جميعها:
 
@@ -445,7 +445,7 @@ function Field(props: FieldProps) {
 <Field type="select" placeholder="Choose" /> {/* placeholder not allowed on select */}
 ```
 
-## النمط المتقدم: التحميلات الزائدة للدوال
+## Advanced: function overloads (النمط المتقدم: التحميلات الزائدة للدوال)
 
 للتحكم الأدقّ من ذلك، يمكنك استخدام التحميلات الزائدة للدوال (overloads) لتعريف تركيبات الخصائص بدقّة:
 
@@ -501,7 +501,7 @@ function Toast(props: {
 }
 ```
 
-## التحقق وقت التشغيل باستخدام Zod
+## Runtime validation with Zod (التحقق وقت التشغيل باستخدام Zod)
 
 للمكوّنات التي تستقبل خصائصها من مصادر خارجية، اجمع أنماط TypeScript مع التحقق وقت التشغيل:
 
@@ -541,7 +541,7 @@ function Dialog(props: DialogProps) {
 }
 ```
 
-## متى تستخدم كل نمط
+## When to use each pattern (متى تستخدم كل نمط)
 
 **أنماط السماح** تعمل بشكل أفضل حين:
 
@@ -561,7 +561,7 @@ function Dialog(props: DialogProps) {
 - للخصائص اعتماديات قويّة (مثل قواعد التحقق)
 - تريد توجيه المطوّرين نحو أفضل الممارسات
 
-## الأداء وقابلية الصيانة
+## Performance and maintenance (الأداء وقابلية الصيانة)
 
 هذه الأنماط بنى وقت ترجمة (compile-time) — فهي تضيف عبئًا صفريًا وقت التشغيل. لكن راعِ هذه المفاضلات:
 
@@ -571,9 +571,9 @@ function Dialog(props: DialogProps) {
 
 الهدف هو استخدام هذه الأنماط بحكمة — حين تمنع أخطاءً حقيقية وتحسّن تجربة المطوّر، لا لمجرد أنك تستطيع.
 
-## الأخطاء الشائعة
+## Common mistakes (الأخطاء الشائعة)
 
-### تقييد الحالات البسيطة أكثر من اللازم
+### Over-constraining simple cases (تقييد الحالات البسيطة أكثر من اللازم)
 
 ```typescript
 // ❌ Overkill for a simple optional prop
@@ -583,7 +583,7 @@ type OverEngineered = { showIcon: true; iconName: string } | { showIcon: false; 
 type Simple = { showIcon?: boolean; iconName?: string };
 ```
 
-### نسيان التطبيق الجزئي
+### Forgetting partial application (نسيان التطبيق الجزئي)
 
 ```typescript
 // ❌ This breaks when props are spread or partially applied
@@ -593,7 +593,7 @@ type StrictProps = { a: string } & { b: string };
 type FlexibleProps = { a: string; b?: string } | { a?: string; b: string };
 ```
 
-### جعل الصيانة أصعب
+### Making maintenance harder (جعل الصيانة أصعب)
 
 ```typescript
 // ❌ Brittle - adding new variants requires touching everything
@@ -608,7 +608,7 @@ type ButtonProps = Variant extends 'primary'
 type ButtonProps = PrimaryProps | SecondaryProps | DangerProps;
 ```
 
-## الخطوات التالية
+## Next steps (الخطوات التالية)
 
 الآن وقد أصبحت قادرًا على تصميم واجهات مكوّنات دقيقة، فكّر في استكشاف:
 
@@ -617,4 +617,4 @@ type ButtonProps = PrimaryProps | SecondaryProps | DangerProps;
 - **الأنواع المُحوَّلة (mapped types)** لتحويل الواجهات القائمة
 - **الأنواع المُعلَّمة (branded types)** لضمانات أقوى
 
-تذكّر: أفضل واجهة برمجية لمكوّن هي التي تجعل الاستخدام الصحيح سهلًا والاستخدام الخاطئ مستحيلًا. تساعدك هذه الأنماط على بناء واجهة من هذا النوع مصفولة — استخدمها حين تضيف قيمة، لا حين تضيف تعقيدًا.
+تذكّر: أفضل واجهة برمجية لمكوّن هي التي تجعل الاستخدام الصحيح سهلًا والاستخدام الخاطئ مستحيلًا. تساعدك هذه الأنماط على بناء واجهة من هذا النوع حصينة — استخدمها حين تضيف قيمة، لا حين تضيف تعقيدًا.

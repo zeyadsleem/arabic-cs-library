@@ -6,7 +6,7 @@ title: "وضع الخطة"
 
 استخدمه عندما تكون المهمة غير واضحة أو محفوفة بالمخاطر أو واسعة.
 
-## ما ينبغي أن ينتجه وضع الخطة
+## What Plan Mode Should Produce (ما ينبغي أن ينتجه وضع الخطة)
 
 تتضمن الخطة المفيدة:
 
@@ -24,7 +24,7 @@ Enter plan mode. Research the smallest safe way to add refresh-token rotation.
 Compare at most two implementation paths. Do not edit files.
 ```
 
-## الموافقة على الخطة
+## Approving the Plan (الموافقة على الخطة)
 
 قبل الانتقال من التخطيط إلى التنفيذ، تحقّق من قائمة الملفات وأمر التحقق. وإذا كان أحدهما مفقودًا، فالخطة غير جاهزة.
 
@@ -35,6 +35,6 @@ Implement option B only. Write the regression test first. Run the targeted test
 and bun run lint. Stop on unrelated failures.
 ```
 
-## وضع الخطة مقابل خطة Opus
+## Plan Mode Versus Opus Plan (وضع الخطة مقابل خطة Opus)
 
 يتحكم وضع الخطة بالصلاحيات. أما `opusplan` فيتحكم بتوجيه النموذج. وهما يجتمعان جيدًا للمهام المعقّدة، لكنهما يحلّان مشكلتين مختلفتين. فوضع الخطة يقول «لا تعدّل بعد». و`opusplan` يقول «استخدم نموذجًا أقوى للتخطيط».

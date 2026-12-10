@@ -1,9 +1,9 @@
 ---
-title: "الملاحق والمصطلحات"
+title: "References (الملاحق والمصطلحات)"
 lang: ar
 ---
 
-## المراجع
+## References (المراجع)
 
 1. هارولد أبيلسون، وأندرو برلين، وجاكوب كاتزنلسون، وويليام مكاليستر، وغييرمو روزاس، وجيرالد جاي سوسمان، وجاك ويزدم. 1992. «The Supercomputer Toolkit: A general framework for special-purpose computing». International Journal of High-Speed Electronics 3(3): 337-361 [–›](http://www.hpl.hp.com/techreports/94/HPL-94-30.html)
 
