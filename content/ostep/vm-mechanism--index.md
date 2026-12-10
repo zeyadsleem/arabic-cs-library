@@ -194,7 +194,7 @@ void func() {
 
 > [SS74] «The Protection of Information in Computer Systems» لـ J. Saltzer وM. Schroeder. CACM، يوليو 1974. ومن هذا البحث: «The concepts of base-and-bound register and hardware-interpreted descriptors appeared, apparently independently, between 1957 and 1959 on three projects with diverse goals. At M.I.T., McCarthy suggested the base-and-bound idea as part of the memory protection system necessary to make time-sharing feasible. IBM independently developed the base-and-bound register as a mechanism to permit reliable multiprogramming of the Stretch (7030) computer system. At Burroughs, R. Barton suggested that hardware-interpreted descriptors would provide direct support for the naming scope rules of higher level languages in the B5000 computer system.» وجدنا هذا الاقتباس في صفحات مارك سمذرمان الرائعة عن التاريخ [S04]؛ انظرها لمزيد من المعلومات.
 
-> [S04] «System Call Support» لـ Mark Smotherman. مايو 2004. people.cs.clemson.edu/˜mark/syscall.html. تاريخ أنيق لدعم استدعاء النظام. وقد جمع سمذرمان أيضًا بعض التاريخ المبكر لأمور كالمقاطعات وجوانب طريفة أخرى من تاريخ الحوسبة. انظر صفحاته على الويب لمزيد من التفاصيل.
+> [S04] «System Call Support» لـ Mark Smotherman. مايو 2004. people.cs.clemson.edu/~mark/syscall.html. تاريخ أنيق لدعم استدعاء النظام. وقد جمع سمذرمان أيضًا بعض التاريخ المبكر لأمور كالمقاطعات وجوانب طريفة أخرى من تاريخ الحوسبة. انظر صفحاته على الويب لمزيد من التفاصيل.
 
 > [WL+93] «Efficient Software-based Fault Isolation» لـ Robert Wahbe وSteven Lucco وThomas E. Anderson وSusan L. Graham. SOSP '93. بحث بديع عن كيفية استخدام دعم المترجم لتقييد مراجع البرنامج إلى الذاكرة، من دون دعم العتاد. وقد أثار البحث اهتمامًا متجدّدًا بالتقنيات البرمجية لعزل مراجع الذاكرة.
 

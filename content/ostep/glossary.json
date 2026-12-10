@@ -161,7 +161,7 @@
     },
     {
       "en": "address space",
-      "ar": "فضاء عناوينها",
+      "ar": "فضاء عناوين",
       "firstPage": "intro--index",
       "firstSection": "2.2"
     },
@@ -521,7 +521,7 @@
     },
     {
       "en": "counter",
-      "ar": "عدّادًا",
+      "ar": "عدّاد",
       "firstPage": "intro--index",
       "firstSection": "2.3"
     },
@@ -1175,7 +1175,7 @@
     },
     {
       "en": "lottery scheduling",
-      "ar": "الجدولة باليانصيب",
+      "ar": "الجدولة بالقرعة",
       "firstPage": "cpu-sched-lottery--index",
       "firstSection": "9"
     },
@@ -1554,7 +1554,7 @@
     },
     {
       "en": "physical resource",
-      "ar": "موردًا ماديًا",
+      "ar": "مورد مادي",
       "firstPage": "intro--index",
       "firstSection": "2"
     },
@@ -2316,7 +2316,7 @@
     },
     {
       "en": "trap",
-      "ar": "فخًّا",
+      "ar": "فخّ",
       "firstPage": "intro--index",
       "firstSection": "2.6"
     },
