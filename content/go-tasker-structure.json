@@ -3,7 +3,7 @@
     {
       "key": "part1",
       "title": "Part-1: Task Management App in Go (Database migrations, models and DTOs)",
-      "titleAr": "الجزء الأول: قاعدة البيانات والنماذج وDTOS",
+      "titleAr": "الجزء الأول: قاعدة البيانات والنماذج وكائنات النقل",
       "sections": [
         {
           "slug": "index",
@@ -58,6 +58,145 @@
         {
           "slug": "dto-and-validation",
           "title": "كائنات النقل والتحقّق (DTOs)",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "key": "part2",
+      "title": "Part-2: Task Management App in Go (Repositories, Services, Handlers and OpenAPI contract)",
+      "titleAr": "الجزء الثاني: المستودعات والخدمات والمعالجات وعقد OpenAPI",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "نظرة عامة على الجزء الثاني",
+          "order": 0
+        },
+        {
+          "slug": "repository-pattern",
+          "title": "نمط المستودع: الطبقات والمسؤوليات",
+          "order": 1
+        },
+        {
+          "slug": "create-todo",
+          "title": "إنشاء مهمة: من الخدمة إلى الاستعلام",
+          "order": 2
+        },
+        {
+          "slug": "sql-query",
+          "title": "كتابة الاستعلام وإرجاع الصفّ",
+          "order": 3
+        },
+        {
+          "slug": "finalizing-create-todo",
+          "title": "إتمام الإنشاء وربط المرفقات",
+          "order": 4
+        },
+        {
+          "slug": "get-todo-by-id",
+          "title": "جلب مهمة واحدة بمعرّفها",
+          "order": 5
+        },
+        {
+          "slug": "complex-query-logic",
+          "title": "استعلام مركّب للمهمة المكتملة",
+          "order": 6
+        },
+        {
+          "slug": "paginated-list",
+          "title": "قائمة مُصفَّحة بالصفحات",
+          "order": 7
+        },
+        {
+          "slug": "update-and-delete",
+          "title": "التعديل والحذف",
+          "order": 8
+        },
+        {
+          "slug": "stats-and-category-repository",
+          "title": "الإحصاءات ومستودع التصنيفات",
+          "order": 9
+        },
+        {
+          "slug": "comment-and-category-logic",
+          "title": "التعليقات ومنطق التصنيفات",
+          "order": 10
+        },
+        {
+          "slug": "service-layer",
+          "title": "طبقة الخدمة ومنطق العمل",
+          "order": 11
+        },
+        {
+          "slug": "handlers-and-routes",
+          "title": "المعالجات (Handlers)",
+          "order": 12
+        },
+        {
+          "slug": "schema-and-api-testing",
+          "title": "المسارات، عقد OpenAPI واختبار الواجهة",
+          "order": 13
+        }
+      ]
+    },
+    {
+      "key": "part3",
+      "title": "Part-3: Task Management App in Go (Attachments, email templates, job queue and cron jobs)",
+      "titleAr": "الجزء الثالث: المرفقات وقوالب البريد والطابور والمهام المجدولة",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "نظرة عامة على الجزء الثالث",
+          "order": 0
+        },
+        {
+          "slug": "s3-presigned-urls",
+          "title": "عميل S3 والروابط الموقّعة مسبقًا",
+          "order": 1
+        },
+        {
+          "slug": "attachment-repository",
+          "title": "مستودع المرفقات وخدمتها",
+          "order": 2
+        },
+        {
+          "slug": "attachment-endpoints",
+          "title": "نقاط الرفع والتنزيل والحذف",
+          "order": 3
+        },
+        {
+          "slug": "email-templates",
+          "title": "قوالب البريد بـ React Email",
+          "order": 4
+        },
+        {
+          "slug": "reminder-email-job",
+          "title": "مهمة بريد التذكير",
+          "order": 5
+        },
+        {
+          "slug": "job-queue-and-workers",
+          "title": "طابور المهام والعمّال",
+          "order": 6
+        },
+        {
+          "slug": "cron-module-setup",
+          "title": "تهيئة وحدة العمليات المجدولة",
+          "order": 7
+        },
+        {
+          "slug": "notification-jobs",
+          "title": "مهام التذكير والتنبيه بالمتأخرات",
+          "order": 8
+        },
+        {
+          "slug": "cron-entrypoint",
+          "title": "سطر الأوامر وسجلّ المهام",
+          "order": 9
+        },
+        {
+          "slug": "end-to-end-run",
+          "title": "تشغيل شامل عبر اختبارات الواجهة",
           "order": 10
         }
       ]
