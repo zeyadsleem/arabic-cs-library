@@ -8330,5 +8330,438 @@
         "firstSection": "1.2.1"
       }
     ]
+  },
+  "use-the-index-luke": {
+    "course": "use-the-index-luke",
+    "source": "Use The Index, Luke! by Markus Winand",
+    "updated": "2026-12-10",
+    "terms": [
+      {
+        "en": "anti-patterns",
+        "ar": "أنماطاً مضادة شائعة",
+        "firstPage": "sql-where-clause",
+        "firstSection": "2"
+      },
+      {
+        "en": "B-tree",
+        "ar": "شجرة B",
+        "firstPage": "sql-anatomy-the-tree",
+        "firstSection": "1.2"
+      },
+      {
+        "en": "B-tree index",
+        "ar": "فهرس شجرة B",
+        "firstPage": "sql-preface",
+        "firstSection": "preface"
+      },
+      {
+        "en": "balanced search tree",
+        "ar": "شجرة بحث متوازنة",
+        "firstPage": "sql-anatomy-the-tree",
+        "firstSection": "1.2"
+      },
+      {
+        "en": "bind parameters",
+        "ar": "معاملات الربط",
+        "firstPage": "sql-where-clause-bind-parameters",
+        "firstSection": "2.3"
+      },
+      {
+        "en": "cardinality estimate",
+        "ar": "تقدير العلاقة الأساسية",
+        "firstPage": "sql-where-clause-functions-case-insensitive-search",
+        "firstSection": "2.2.1"
+      },
+      {
+        "en": "clustered indexes",
+        "ar": "فهارس عنقودية",
+        "firstPage": "sql-anatomy",
+        "firstSection": "1"
+      },
+      {
+        "en": "clustering factor",
+        "ar": "عامل التجميع",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "collation",
+        "ar": "ترتيب أبجدي",
+        "firstPage": "sql-where-clause-functions-case-insensitive-search",
+        "firstSection": "2.2.1"
+      },
+      {
+        "en": "compile time",
+        "ar": "زمن الترجمة",
+        "firstPage": "sql-where-clause-functions-case-insensitive-search",
+        "firstSection": "2.2.1"
+      },
+      {
+        "en": "compiler",
+        "ar": "المترجم",
+        "firstPage": "sql-where-clause-bind-parameters",
+        "firstSection": "2.3"
+      },
+      {
+        "en": "compiling",
+        "ar": "الترجمة",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "computed columns",
+        "ar": "الأعمدة المحسوبة",
+        "firstPage": "sql-where-clause-functions",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "concatenated index",
+        "ar": "فهرساً مُسلسلاً",
+        "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys",
+        "firstSection": "2.1.2"
+      },
+      {
+        "en": "concatenated indexes",
+        "ar": "الفهارس المُسلسلة",
+        "firstPage": "sql-where-clause-the-equals-operator",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "cost",
+        "ar": "تكلفة",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "cost-based optimizers",
+        "ar": "المُحسِّنات القائمة على التكلفة، CBO",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "database",
+        "ar": "قاعدة بيانات",
+        "firstPage": "sql-preface",
+        "firstSection": "preface"
+      },
+      {
+        "en": "database administrators",
+        "ar": "مديري قواعد البيانات، DBAs",
+        "firstPage": "sql-preface",
+        "firstSection": "preface"
+      },
+      {
+        "en": "database block",
+        "ar": "كتلة قاعدة بيانات",
+        "firstPage": "sql-anatomy-the-leaf-nodes",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "deferrable constraints",
+        "ar": "القيود القابلة للتأجيل",
+        "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
+        "firstSection": "2.1.1"
+      },
+      {
+        "en": "degenerated index",
+        "ar": "الفهرس المتدهور",
+        "firstPage": "sql-anatomy-slow-indexes",
+        "firstSection": "1.3"
+      },
+      {
+        "en": "deterministic",
+        "ar": "حتمية",
+        "firstPage": "sql-where-clause-functions-user-defined-functions",
+        "firstSection": "2.2.2"
+      },
+      {
+        "en": "doubly linked list",
+        "ar": "قائمة مترابطة مزدوجة",
+        "firstPage": "sql-anatomy",
+        "firstSection": "1"
+      },
+      {
+        "en": "equality operator",
+        "ar": "معامل التساوي",
+        "firstPage": "sql-where-clause-the-equals-operator",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "execution plan",
+        "ar": "خطة التنفيذ",
+        "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
+        "firstSection": "2.1.1"
+      },
+      {
+        "en": "execution plan cache",
+        "ar": "ذاكرة مؤقتة لخطط التنفيذ",
+        "firstPage": "sql-where-clause-bind-parameters",
+        "firstSection": "2.3"
+      },
+      {
+        "en": "fourth-generation programming language",
+        "ar": "لغة برمجة من الجيل الرابع، 4GL",
+        "firstPage": "sql-preface",
+        "firstSection": "preface"
+      },
+      {
+        "en": "full table scan",
+        "ar": "مسح كامل للجدول",
+        "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys",
+        "firstSection": "2.1.2"
+      },
+      {
+        "en": "function based indexes",
+        "ar": "الفهارس القائمة على الدوال",
+        "firstPage": "sql-where-clause-functions",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "function-based index",
+        "ar": "فهرساً قائماً على دالة، FBI",
+        "firstPage": "sql-where-clause-functions-case-insensitive-search",
+        "firstSection": "2.2.1"
+      },
+      {
+        "en": "function-based indexing",
+        "ar": "الفهرسة القائمة على الدوال",
+        "firstPage": "sql-where-clause-functions-user-defined-functions",
+        "firstSection": "2.2.2"
+      },
+      {
+        "en": "generated columns",
+        "ar": "الأعمدة المولّدة",
+        "firstPage": "sql-where-clause-functions",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "heap",
+        "ar": "كومة",
+        "firstPage": "sql-anatomy-the-leaf-nodes",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "heap table",
+        "ar": "جدول الكومة",
+        "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys",
+        "firstSection": "2.1.2"
+      },
+      {
+        "en": "histogram",
+        "ar": "مدرج تكراري",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "index",
+        "ar": "الفهرس",
+        "firstPage": "sql-anatomy",
+        "firstSection": "1"
+      },
+      {
+        "en": "index entry",
+        "ar": "مدخل فهرس",
+        "firstPage": "sql-anatomy-the-leaf-nodes",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "index range scan",
+        "ar": "مسح نطاق الفهرس",
+        "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys",
+        "firstSection": "2.1.2"
+      },
+      {
+        "en": "index scan",
+        "ar": "مسح فهرس",
+        "firstPage": "sql-anatomy-slow-indexes",
+        "firstSection": "1.3"
+      },
+      {
+        "en": "index usage",
+        "ar": "استخدام الفهرس",
+        "firstPage": "sql-where-clause-the-equals-operator",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "index-organized tables",
+        "ar": "جداول منظَّمة بالفهرس، IOT",
+        "firstPage": "sql-anatomy",
+        "firstSection": "1"
+      },
+      {
+        "en": "indexing",
+        "ar": "الفهرسة",
+        "firstPage": "sql-preface",
+        "firstSection": "preface"
+      },
+      {
+        "en": "leaf node chain",
+        "ar": "سلسلة عقد الأوراق",
+        "firstPage": "sql-anatomy-slow-indexes",
+        "firstSection": "1.3"
+      },
+      {
+        "en": "leaf nodes",
+        "ar": "العقد الورقية",
+        "firstPage": "sql-anatomy-the-leaf-nodes",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "multi block read",
+        "ar": "قراءة متعددة الكتل",
+        "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys",
+        "firstSection": "2.1.2"
+      },
+      {
+        "en": "optimizer",
+        "ar": "المُحسِّن",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "optimizer hint",
+        "ar": "تلميح مُحسِّن",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "page",
+        "ar": "صفحة",
+        "firstPage": "sql-anatomy-the-leaf-nodes",
+        "firstSection": "1.1"
+      },
+      {
+        "en": "parameterized queries",
+        "ar": "الاستعلامات ذات المعاملات",
+        "firstPage": "sql-where-clause-bind-parameters",
+        "firstSection": "2.3"
+      },
+      {
+        "en": "parsing",
+        "ar": "التحليل",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "primary key constraint",
+        "ar": "قيد المفتاح الأساسي",
+        "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
+        "firstSection": "2.1.1"
+      },
+      {
+        "en": "primary key lookup",
+        "ar": "البحث بالمفتاح الأساسي",
+        "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
+        "firstSection": "2.1.1"
+      },
+      {
+        "en": "query optimizer",
+        "ar": "مُحسِّن الاستعلام",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "query planner",
+        "ar": "مخطِّط الاستعلام",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "redundant indexes",
+        "ar": "الفهارس المكرّرة",
+        "firstPage": "sql-where-clause-functions-over-indexing",
+        "firstSection": "2.2.3"
+      },
+      {
+        "en": "root and branch nodes",
+        "ar": "العقدة الجذرية والعقد الفرعية",
+        "firstPage": "sql-anatomy-the-tree",
+        "firstSection": "1.2"
+      },
+      {
+        "en": "rule-based optimizers",
+        "ar": "المُحسِّنات القائمة على القواعد، RBO",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "search condition",
+        "ar": "شرط البحث",
+        "firstPage": "sql-where-clause",
+        "firstSection": "2"
+      },
+      {
+        "en": "search tree",
+        "ar": "شجرة بحث",
+        "firstPage": "sql-anatomy",
+        "firstSection": "1"
+      },
+      {
+        "en": "selectivity",
+        "ar": "انتقائية",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "slow query",
+        "ar": "استعلاماً بطيئاً",
+        "firstPage": "sql-where-clause-the-equals-operator",
+        "firstSection": "2.1"
+      },
+      {
+        "en": "SQL injection",
+        "ar": "حقن SQL",
+        "firstPage": "sql-where-clause-bind-parameters",
+        "firstSection": "2.3"
+      },
+      {
+        "en": "statistics",
+        "ar": "إحصاءات",
+        "firstPage": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+        "firstSection": "2.1.3"
+      },
+      {
+        "en": "transaction",
+        "ar": "المعاملة",
+        "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
+        "firstSection": "2.1.1"
+      },
+      {
+        "en": "tree traversal",
+        "ar": "اجتياز الشجرة",
+        "firstPage": "sql-anatomy-the-tree",
+        "firstSection": "1.2"
+      },
+      {
+        "en": "trigger",
+        "ar": "مُشغِّل",
+        "firstPage": "sql-where-clause-functions",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "unique constraint",
+        "ar": "قيد التفرّد",
+        "firstPage": "sql-anatomy-slow-indexes",
+        "firstSection": "1.3"
+      },
+      {
+        "en": "unique index",
+        "ar": "فهرس فريد",
+        "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
+        "firstSection": "2.1.1"
+      },
+      {
+        "en": "user-defined functions",
+        "ar": "الدوال المعرّفة من المستخدم",
+        "firstPage": "sql-where-clause-functions",
+        "firstSection": "2.2"
+      },
+      {
+        "en": "virtual columns",
+        "ar": "الأعمدة الافتراضية",
+        "firstPage": "sql-where-clause-functions",
+        "firstSection": "2.2"
+      }
+    ]
   }
 }
