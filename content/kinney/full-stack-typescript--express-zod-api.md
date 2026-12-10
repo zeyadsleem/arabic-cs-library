@@ -4,9 +4,9 @@ lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/express-zod-api"
 ---
 
-[`express-zod-api`](https://www.npmjs.com/package/express-zod-api) مكتبة قوية تجمع أمان الأنواع الذي يوفّره Zod مع مرونة Express، وتمكّنك من تعريف نقاط نهاية واجهتك البرمجية والتحقق منها بسهولة. وسيرشدك هذا الدليل خلال إعداد واستخدام `express-zod-api` لبناء واجهات برمجية متينة وآمنة الأنواع.
+[`express-zod-api`](https://www.npmjs.com/package/express-zod-api) مكتبة قوية تجمع أمان الأنواع الذي يوفّره Zod مع مرونة Express، وتمكّنك من تعريف **endpoints (نقاط نهاية)** واجهتك البرمجية والتحقق منها بسهولة. وسيرشدك هذا الدليل خلال إعداد واستخدام `express-zod-api` لبناء واجهات برمجية متينة وآمنة الأنواع.
 
-## التثبيت
+## Installation (التثبيت)
 
 ثبّت `express-zod-api` واعتماداتها النظيرة:
 
@@ -14,11 +14,11 @@ source: "https://stevekinney.com/courses/full-stack-typescript/express-zod-api"
 npm install express-zod-api zod express
 ```
 
-## تعريف نقاط نهاية الواجهة البرمجية
+## Defining API endpoints (تعريف نقاط نهاية الواجهة البرمجية)
 
 يدور `express-zod-api` حول تعريف نقاط نهاية الواجهة البرمجية كائناتٍ تحدّد المسار والتابع (method) والتحقق من المدخلات (باستخدام Zod) ومخطط الخرج.
 
-### مثال: إنشاء نقطة نهاية لمستخدم
+### Example: creating a user endpoint (مثال: إنشاء نقطة نهاية لمستخدم)
 
 ```typescript
 import express from 'express';
@@ -71,19 +71,19 @@ app.listen(3000, () => {
 });
 ```
 
-### مفاهيم أساسية
+### Key concepts (مفاهيم أساسية)
 
 - **`method`:** تابع HTTP المُستخدم في الطلب (مثل ‘get’ و‘post’ و‘put’ و‘delete’).
-- **`path`:** مسار نقطة النهاية في واجهتك البرمجية.
+- **`path`:** مسار الـ endpoint في واجهتك البرمجية.
 - **`request`:** يعرّف التحقق من المدخلات باستخدام مخططات Zod لكل من `body` و`query` و`params`.
 - **`response`:** يعرّف مخطط الخرج باستخدام Zod.
 - **`handler`:** دالة غير متزامنة تستقبل `input` و`res` بعد التحقق منهما (كائن استجابة Express).
 
-## التعامل مع معاملات الاستعلام والمسار
+## Handling query and path parameters (التعامل مع معاملات الاستعلام والمسار)
 
-يجعل `express-zod-api` التعامل مع معاملات الاستعلام والمسار أمرًا سهلًا.
+يجعل `express-zod-api` التعامل مع **query parameters (معاملات الاستعلام)** والمسار أمرًا سهلًا.
 
-### مثال: جلب مستخدم بالمعرّف
+### Example: get user by ID (مثال: جلب مستخدم بالمعرّف)
 
 ```typescript
 const getUserEndpoint = {
@@ -112,7 +112,7 @@ const getUserEndpoint = {
 };
 ```
 
-### مثال: البحث عن مستخدمين بمعاملات استعلام
+### Example: search users with query parameters (مثال: البحث عن مستخدمين بمعاملات استعلام)
 
 ```typescript
 const searchUsersEndpoint = {
@@ -147,11 +147,11 @@ const searchUsersEndpoint = {
 };
 ```
 
-## معالجة الأخطاء
+## Error handling (معالجة الأخطاء)
 
 يتعامل `express-zod-api` تلقائيًا مع أخطاء تحقّق Zod، فيعيد حالة 400 مع تفاصيل الخطأ. ويمكنك أيضًا معالجة أخطاء مخصّصة داخل معالجاتك.
 
-### مثال: معالجة أخطاء مخصّصة
+### Example: custom error handling (مثال: معالجة أخطاء مخصّصة)
 
 ```typescript
 const exampleEndpoint = {
@@ -171,11 +171,11 @@ const exampleEndpoint = {
 };
 ```
 
-## فوائد `express-zod-api`
+## Benefits of `express-zod-api` (فوائد `express-zod-api`)
 
 - **أمان الأنواع:** يضمن Zod التحقق من مدخلات واجهتك البرمجية ومخرجاتها وتحديد أنواعها.
 - **تعريف مبسّط للواجهة البرمجية:** عرّف نقاط نهاية واجهتك البرمجية كائنات، ما يجعلها سهلة القراءة والصيانة.
 - **تحقّق تلقائي:** يُطبَّق تحقّق Zod تلقائيًا على الطلبات الواردة.
-- **تقليل الشيفرة المتكرّرة:** يقلّل `express-zod-api` مقدار الشيفرة التي تحتاج إلى كتابتها للتحقق ومعالجة الأخطاء.
-- **توثيق واضح:** تعمل مخططات Zod كتوثيق واضح لنقاط نهاية واجهتك البرمجية.
+- **تقليل الشيفرة المتكرّرة:** يقلّل `express-zod-api` مقدار الشيفرة التي تحتاج إلى كتابتها للتحقق وـ **error handling (معالجة الأخطاء)**.
+- **توثيق واضح:** تعمل مخططات Zod كتوثيق واضح لـ endpoints في واجهتك البرمجية.
 - **تجربة مطوّر محسّنة:** تعزّز المكتبة تجربة التطوير بتوفير أنواع قوية وتحقق سليم.

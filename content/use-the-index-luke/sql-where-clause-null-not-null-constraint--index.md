@@ -1,5 +1,5 @@
 ---
-title: "قيود `NOT NULL`"
+title: "`NOT NULL` Constraints (قيود `NOT NULL`)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/null/not-null-constraint
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/where-clause/null/not-null-constraint
 
 ومع ذلك، لا يكفي ألا توجد مدخلات `NULL`؛ إذ يجب أن تتأكد قاعدة البيانات من أنه لا يمكن أن يوجد مدخل `NULL` أبداً، وإلا وجب عليها أن تفترض أن الجدول يحتوي صفوفاً غير موجودة في الفهرس.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-knowingnotnull&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -41,7 +41,7 @@ SELECT *
  WHERE date_of_birth IS NULL
 ```
 
-#### نصيحة
+#### Tip (نصيحة)
 
 قد يمنع غياب قيد `NOT NULL` استخدام الفهرس في قاعدة بيانات Oracle — وبخاصة في استعلامات `count(*)`.
 

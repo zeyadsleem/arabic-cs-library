@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة SQLBase لـ«جملة WHERE»"
+title: "SQLBase Example Scripts for “The Where Clause” (سكربتات أمثلة SQLBase لـ«جملة WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sqlbase/where-clause
 ---
 
-## معامل المساواة
+## The Equals Operator (معامل المساواة)
 
-### المفاتيح البديلة
+### Surrogate Keys (المفاتيح البديلة)
 
 إنشاء جدول `EMPLOYEES` بألف صف.
 
@@ -84,7 +84,7 @@ UPDATE STATISTICS ON INDEX employees_pk;
 
 - نستخدم 200 محرف لنكون في الجانب الآمن فيما يخص حد SQLBase لطول المفتاح (المجموع < 255، بما في ذلك الكلفة الإضافية).
 
-### المفاتيح المُدمجة
+### Concatenated Keys (المفاتيح المُدمجة)
 
 ```sql
 -- add subsidiary_id and update existing records
@@ -136,7 +136,7 @@ DROP INDEX emp_sub_id;
 UPDATE STATISTICS ON INDEX employees_pk;
 ```
 
-## الدوال
+## Functions (الدوال)
 
 ```sql
 CREATE INDEX emp_name_up ON employees (@upper(last_name));

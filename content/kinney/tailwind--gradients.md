@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 
 يعزّز Tailwind 4 التدرّجات باستيفاء OKLCH لانتقالات أكثر سلاسة والقدرة على تحريك مواضع التدرّج.
 
-## التدرّجات الخطية
+## Linear gradients (التدرّجات الخطية)
 
 تدرّجات قائمة على الاتجاه:
 
@@ -24,7 +24,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 
 الاتجاهات: `to-t` و`to-tr` و`to-r` و`to-br` و`to-b` و`to-bl` و`to-l` و`to-tl`
 
-## التدرّجات الشعاعية
+## Radial gradients (التدرّجات الشعاعية)
 
 تدرّجات دائرية/إهليلجية من المركز:
 
@@ -38,7 +38,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 <div class="bg-radial-[circle_at_top_left] from-pink-300 to-purple-400">Circle from top-left</div>
 ```
 
-## التدرّجات المخروطية
+## Conic gradients (التدرّجات المخروطية)
 
 مسح لوني حول المركز:
 
@@ -52,9 +52,9 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 <div class="bg-conic-90 from-blue-500 to-purple-500">Start at 90 degrees</div>
 ```
 
-## مواضع التدرّج
+## Gradient stops (مواضع التدرّج)
 
-### تدرّجات بلونين
+### Two-color gradients (تدرّجات بلونين)
 
 *تدرّجات بلونين — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/73c4d97f71ab12381c2db6cdcece05f54ce3ada3f6af3f603b7711b581c2a83f.html)*
 
@@ -62,7 +62,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 <div class="bg-linear-to-r from-indigo-500 to-purple-500">Simple gradient</div>
 ```
 
-### ثلاثة ألوان باستخدام via
+### Three colors with `via` (ثلاثة ألوان باستخدام `via`)
 
 *ثلاثة ألوان باستخدام via — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/1077beba09ec412e8ecab72e5cf50ce9dfacf81a4a2d768a91bb12409058d1b1.html)*
 
@@ -70,7 +70,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 <div class="bg-linear-to-r from-red-500 via-yellow-500 to-green-500">Rainbow effect</div>
 ```
 
-### مواضع مخصصة
+### Custom stops (مواضع مخصصة)
 
 *مواضع مخصصة — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/6ce2d58fe3d342f8f8324f86c2a1eff12eeebb216ddb7b2d36ccb54ee6c9b24f.html)*
 
@@ -80,7 +80,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 </div>
 ```
 
-## استيفاء OKLCH
+## OKLCH interpolation (استيفاء OKLCH)
 
 يستخدم الإصدار v4 OKLCH افتراضيًا لتدرّجات حيوية وسلسة:
 
@@ -103,7 +103,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 <div class="bg-linear-to-r/srgb from-red-500 to-blue-500">Duller purple middle</div>
 ```
 
-## تدرّجات متحركة
+## Animated gradients (تدرّجات متحركة)
 
 جديد في Tailwind 4 — حرّك مواضع التدرّج:
 
@@ -119,9 +119,9 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 
 يعمل هذا لأن Tailwind 4 يستخدم `@property` لتسجيل متغيّرات التدرّج كقابلة للتحريك.
 
-## أمثلة معقدة
+## Complex examples (أمثلة معقدة)
 
-### تأثير تدرّج شبكي
+### The mesh-gradient effect (تأثير تدرّج شبكي)
 
 *تأثير تدرّج شبكي — المثال 10 — [افتح المثال](https://stevekinney.com/generated/playgrounds/78939883f40b72c6449fe29b9c45774e4db0b04831ccb8743d65a53f4e43ae51.html)*
 
@@ -133,7 +133,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 </div>
 ```
 
-### تدرّجات النص
+### Text gradients (تدرّجات النص)
 
 *تدرّجات النص — المثال 11 — [افتح المثال](https://stevekinney.com/generated/playgrounds/1af4fc830a1195012b89e1df055fb6c8fc4cfdaa325600cb19c3925aa089e885.html)*
 
@@ -143,7 +143,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 </h1>
 ```
 
-### حدود متدرّجة
+### Gradient borders (حدود متدرّجة)
 
 *حدود متدرّجة — المثال 12 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7d431f9209dc1f5340df0d41a6fda0b96577fc1e381b1a290acc72ce5091d031.html)*
 
@@ -153,7 +153,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 </div>
 ```
 
-## مع العتامة
+## With opacity (مع العتامة)
 
 ادمجها مع معدِّلات العتامة:
 
@@ -163,7 +163,7 @@ source: "https://stevekinney.com/courses/tailwind/gradients"
 <div class="bg-linear-to-r from-red-500/50 to-blue-500/50">Semi-transparent gradient</div>
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best practices (أفضل الممارسات) {#best-practices}
 
 1. **استخدم استيفاء OKLCH** للحصول على تدرّجات حيوية
 2. **حدّ من مواضع التدرّج** - عادةً تعمل لونان أو ثلاثة أفضل

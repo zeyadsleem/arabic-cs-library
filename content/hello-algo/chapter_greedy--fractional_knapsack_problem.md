@@ -1,5 +1,5 @@
 ---
-title: "مسألة الحقيبة الكسرية"
+title: "Fractional Knapsack Problem (مسألة الحقيبة الكسرية)"
 book: hello-algo
 chapter: chapter_greedy
 slug: fractional_knapsack_problem
@@ -23,7 +23,7 @@ lang: ar
 
 ![قيمة العناصر لكل وحدة وزن](/images/hello-algo/chapter_greedy--fractional_knapsack_unit_value.png)
 
-### تحديد الاستراتيجية الجشعة
+### Greedy Strategy Determination (تحديد الاستراتيجية الجشعة)
 
 إن تعظيم القيمة الإجمالية في الحقيبة **يعني جوهرياً إعطاء الأولوية للعناصر ذات القيمة الأعلى لكل وحدة وزن**. ومن هذه الملاحظة يمكننا استخلاص الاستراتيجية الجشعة الموضحة في الشكل أدناه.
 
@@ -33,7 +33,7 @@ lang: ar
 
 ![الاستراتيجية الجشعة لمسألة الحقيبة الكسرية](/images/hello-algo/chapter_greedy--fractional_knapsack_greedy_strategy.png)
 
-### تنفيذ الشيفرة
+### Code Implementation (تنفيذ الشيفرة)
 
 نعرّف صنف `Item` بحيث يمكن ترتيب العناصر حسب القيمة الوحدية. ثم نجتاز العناصر المرتبة جشعاً، ونتوقف بمجرد امتلاء الحقيبة ونعيد النتيجة:
 
@@ -69,7 +69,7 @@ def fractional_knapsack(wgt: list[int], val: list[int], cap: int) -> int:
 
 وبما أنه تُهيَّأ قائمة من كائنات `Item`، **فإن التعقيد المكاني هو $O(n)$**.
 
-### إثبات الصحة
+### Correctness Proof (إثبات الصحة)
 
 نستخدم البرهان بالتناقض. لنفترض أن العنصر $x$ ذو القيمة الوحدية الأعلى، وأن خوارزمية ما تنتج قيمة مثلى `res`، لكن الحل الناتج لا يتضمن العنصر $x$.
 

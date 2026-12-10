@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/storybook/callout-component-exercise"
 
 ![تصميمات مكوّن Callout](/images/kinney/4e82532f86431ad7.webp)
 
-## الألوان
+## The colors (الألوان)
 
 يستخدم مكوّن Callout الألوان التالية من سمتنا.
 
@@ -39,12 +39,12 @@ source: "https://stevekinney.com/courses/storybook/callout-component-exercise"
 | الحد | Slate/500 | Slate/900 |
 | النص | Slate/900 | Slate/50 |
 
-### ملاحظات تذوّق أخرى
+### Other taste notes (ملاحظات تذوّق أخرى)
 
 - الخطوط هي الخط الأساسي، لكن عنوان مكوّن Callout بوزن شبه عريض.
 - الزوايا مستديرة باستخدام صنف `rounded` في Tailwind.
 
-## بعض الشيفرة الابتدائية
+## Some starter code (بعض الشيفرة الابتدائية)
 
 إليك بعض الشيفرة لتبدأ إن كان ذلك مفيدًا. لنبدأ بالمكوّن.
 

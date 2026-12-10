@@ -13,7 +13,7 @@ source: "https://programming-26.mooc.fi/part-8/5-more-examples-of-classes"
 
 
 
-## المثال 1: صنف Rectangle
+## Example 1: the Rectangle class (المثال 1: صنف Rectangle)
 
 لننظر إلى صنف يمثّل مستطيلًا في فضاء ثنائي الأبعاد:
 
@@ -73,7 +73,7 @@ print(rectangle.right_lower)
 ```
 
 
-## طباعة كائن
+## Printing an object (طباعة كائن)
 
 حين يكون لديك كائن أُنشئ من صنف عرّفته بنفسك، لا تكون الاستجابة الافتراضية لاستدعاء الأمر `print` بذلك الكائن كوسيط له مفيدة كثيرًا:
 
@@ -221,7 +221,7 @@ print(clock)
 
 في هذا التمرين ستكتب صنفًا اسمه `LunchCard`، غرضه محاكاة الوظائف التي توفّرها بطاقة السحب الخاصة بالمقصف.
 
-### بنية الصنف الجديد
+### The structure of the new class (بنية الصنف الجديد)
 
 يُرجى إنشاء صنف جديد اسمه `LunchCard`.
 
@@ -255,7 +255,7 @@ The balance is 50.0 euros
 ```
 
 
-### الدفع مقابل الغداء
+### Paying for lunch (الدفع مقابل الغداء)
 
 يُرجى تنفيذ التوابع التالية في صنفك LunchCard:
 
@@ -309,7 +309,7 @@ The balance is 1.4 euros
 
 وإذا لم يكن على البطاقة مال كافٍ للدفع مقابل الغداء، فينبغي ألّا يُطرح ثمن الغداء من الرصيد.
 
-### إيداع المال على البطاقة
+### Depositing money on the card (إيداع المال على البطاقة)
 
 نفّذ التابع `deposit_money` في صنفك `LunchCard`.
 
@@ -351,7 +351,7 @@ ValueError: You cannot deposit an amount of money less than zero
 
 **ملاحظة:** ينبغي أن _يرفع_ هذا التابع استثناءً. وراجع تعليمات رفع الاستثناءات في [الجزء 6](/book/mooc/part-6/3-errors#raising-exceptions). ولا ينبغي تحت أي ظرف أن يطبع التابع نفسه أي شيء — فالمثال أعلاه مخرجات مطبوعة من مفسّر Python حين صادف الاستثناء.
 
-### عدّة بطاقات
+### Multiple cards (عدّة بطاقات)
 
 يُرجى كتابة دالة رئيسية تحتوي على تسلسل الأحداث التالي:
 
@@ -389,7 +389,7 @@ Grace: The balance is 72.8 euros
 ```
 
 
-## المثال 2: قائمة المهام
+## Example 2: Task list (المثال 2: قائمة المهام)
 
 يمثّل الصنف `TaskList` التالي قائمة بالمهام:
 
@@ -486,7 +486,7 @@ Crime, Drama, Mystery, Thriller
 ```
 
 
-### إضافة تقييمات
+### Adding reviews (إضافة تقييمات)
 
 يُرجى تنفيذ التابع `rate(rating: int)` الذي يتيح لك إضافة تقييم بين 0 و5 إلى أي كائن مسلسل. وستحتاج أيضًا إلى تعديل التابع `__str__` بحيث يطبع عدد التقييمات المُضافة ومتوسطها مقرّبًا إلى منزلة عشرية واحدة، في حال وجود تقييمات.
 
@@ -508,7 +508,7 @@ genres: Crime, Drama, Mystery, Thriller
 ```
 
 
-### البحث عن مسلسلات
+### Searching for series (البحث عن مسلسلات)
 
 يُرجى تنفيذ هاتين الدالتين اللتين تتيحان لك البحث في قائمة مسلسلات: `minimum_grade(rating: float, series_list: list)` و`includes_genre(genre: str, series_list: list)`.
 

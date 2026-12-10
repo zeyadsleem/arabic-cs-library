@@ -2,9 +2,9 @@
 title: "تحديد أنواع الترويسات وملفات تعريف الارتباط"
 ---
 
-تؤدّي ترويسات الطلب والاستجابة دورًا حاسمًا في تواصل HTTP. ويمكن لـ TypeScript أن يساعد في ضمان تحديد أنواعها تحديدًا سليمًا.
+تؤدّي **request headers (ترويسات الطلب)** والاستجابة دورًا حاسمًا في تواصل HTTP. ويمكن لـ TypeScript أن يساعد في ضمان تحديد أنواعها تحديدًا سليمًا.
 
-## تحديد أنواع ترويسات الطلب
+## Typing request headers (تحديد أنواع ترويسات الطلب)
 
 تصل الترويسات كنصوص أو بلا قيمة (undefined):
 
@@ -58,9 +58,9 @@ app.get('/protected', requireHeader('authorization'), (req: Request, res: Respon
 });
 ```
 
-## تعيين ترويسات الاستجابة
+## Setting response headers (تعيين ترويسات الاستجابة)
 
-في شأن ترويسات الاستجابة، تساعدك TypeScript بقدر أكثر محدودية لأن الترويسات تُعيَّن إجرائيًا:
+في شأن response headers، تساعدك TypeScript بقدر أكثر محدودية لأن الترويسات تُعيَّن إجرائيًا:
 
 ```typescript
 app.get('/api/data', (req: Request, res: Response) => {
@@ -120,9 +120,9 @@ app.get('/api/data', (req: Request, res: Response) => {
 });
 ```
 
-## العمل بملفات تعريف الارتباط
+## Working with cookies (العمل بملفات تعريف الارتباط)
 
-تضيف ملفات تعريف الارتباط (cookies) طبقة أخرى من التعقيد. ويوسّع وسيط `cookie-parser` الشائع كائن الطلب:
+تضيف **cookies (ملفات تعريف الارتباط)** طبقة أخرى من التعقيد. ويوسّع وسيط `cookie-parser` الشائع كائن الطلب:
 
 ```typescript
 import cookieParser from 'cookie-parser';

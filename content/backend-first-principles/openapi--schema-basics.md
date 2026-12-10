@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=650s"
 ---
 
-## أصغر ملف صالح
+## The smallest valid file (أصغر ملف صالح)
 
 الملف يبدأ بثلاثة حقول: `openapi` الذي يقول أي إصدار من المواصفة يتبع الملف، و`info` وفيه عنوان وإصدار، و`paths` الذي يسرد endpoints الخدمة. وفي الجذر ثلاثة حقول إلزامية هي `openapi` و`info` وواحد على الأقل من `paths` أو `components` أو `webhooks`، ثم اختياريًا `servers` و`security` و`tags`.
 
@@ -51,7 +51,7 @@ paths:
 
 والـ schema هو قلب الملف: يصف نوع الحقل، ويكون نصًّا أو عددًا أو عددًا صحيحًا أو قيمة منطقية أو مصفوفة أو كائنًا أو عدمًا. وللنص طول أدنى وأقصى ونمط، أو قائمة قيم مسموحة `enum`. وللعدد حدّان. وللمصفوفة `items` لكل عنصر schema خاص. وبتركيب هذه الخصائص يُوصف أي شكل بيانات تريده.
 
-## المراجع
+## References (المراجع)
 
 - [الفيديو على يوتيوب](https://www.youtube.com/watch?v=CwKsU84jIWs&t=650s)
 - [مواصفة OpenAPI](https://spec.openapis.org/oas/latest.html)

@@ -6,7 +6,7 @@ title: "تنفيذ مكوّن Callout"
 >
 > يمكنك رؤية إعداد هذا التمرين [هنا](https://stevekinney.com/courses/storybook/callout-component-exercise)—أو يمكنك ببساطة المتابعة.
 
-## تهيئة المتغيّرات
+## Setting up the variants (تهيئة المتغيّرات)
 
 أول شيء سأفعله هو ملء المتغيّرات، فهذا سهل جدًا.
 
@@ -39,7 +39,7 @@ export const Callout = ({ title, children, type }: CalloutProps) => (
 );
 ```
 
-## إضافة أصناف الوضع الداكن
+## Adding dark-mode classes (إضافة أصناف الوضع الداكن)
 
 يمكن القول إن هذا تكرار لِما سبق، لكني أردت إجراء فحص سريع على الجزء الأول قبل الغوص بعيدًا. فالأمر حقًا مجرّد لعبة إضافة أصناف أكثر.
 
@@ -105,7 +105,7 @@ const variants = cva(['p-4', 'rounded', 'border', 'shadow-md', 'space-y-4'], {
 
 يُفترض أنني الآن أدعم الوضع الداكن جاهزًا.
 
-## إضافة قصص أكثر
+## Adding more stories (إضافة قصص أكثر)
 
 أريد قصة لكل واحد من هذه.
 
@@ -143,7 +143,7 @@ export const Danger: Story = {
 };
 ```
 
-## تحسين القصص
+## Polishing the stories (تحسين القصص)
 
 يمكنني العبث بـ [`argTypes`](https://stevekinney.com/courses/storybook/arg-types) لإنشاء تجربة أجمل.
 
@@ -181,7 +181,7 @@ const meta = {
 } satisfies Meta<typeof Callout>;
 ```
 
-## جولة إضافية: إضافة صفحة توثيق
+## Bonus round: adding a docs page (جولة إضافية: إضافة صفحة توثيق)
 
 في `src/components/callout/callout.mdx`:
 

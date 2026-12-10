@@ -12,11 +12,11 @@ title: "المحاضرة ٦: تمرين الأصابع وحلّه الرسمي"
 
 المصادر الدقيقة: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-6-bisection-search/)، [صفحة مورد الحل](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex06_sol_pdf/)، [PDF الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex06_sol.pdf).
 
-## صفحة المصدر 1: تمارين الأصابع للمحاضرة ٦
+## Source page 1: finger exercises for lecture ٦ (صفحة المصدر 1: تمارين الأصابع للمحاضرة ٦)
 
 موعد تسليم الأسئلة أدناه: الأربعاء 28 سبتمبر 2022، الساعة 03:00:00 مساءً. هذا هو موعد المقرر الأصلي، وليس موعدًا جديدًا لهذه الترجمة.
 
-### 1) السؤال 1 من 1
+### 1) Question 1 of 1 (السؤال 1 من 1)
 
 افترض أنك أُعطيت عددًا صحيحًا بحيث $0 \le N \le 1000$. اكتب قطعة من شيفرة بايثون تستخدم **bisection search (البحث بالتنصيف)** للتخمين على `N`. تطبع الشيفرة سطرين: `count:` مع عدد التخمينات التي استغرقها إيجاد `N`، و`answer:` مع قيمة `N`.
 
@@ -51,7 +51,7 @@ print("answer:",guess)
 
 ملاحظة تحريرية: نُسخت الشفرة من ملف PDF الرسمي مع الحفاظ على أسماء الـ **variables (المتغيّرات)** وعلامات الاقتباس والـ **indentation (المسافات البادئة)** والتعليق. ملف PDF لا يملك تسلسل بايتات لملف Python يمكن ادعاء مطابقته بايتًا ببايت.
 
-## صفحة المصدر 2: الإسناد
+## Source page 2: attribution (صفحة المصدر 2: الإسناد)
 
 MIT OpenCourseWare — https://ocw.mit.edu
 

@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 16 وحلّه: تسطيح قائمة"
 ---
 
-# التمرين القصير للمحاضرة 16 (Finger Exercises Lecture 16)
+# Finger Exercises Lecture 16 (التمرين القصير للمحاضرة 16)
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-16-recursion-on-non-numerics/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex16_sol.pdf).
 
@@ -14,12 +14,12 @@ title: "تمرين المحاضرة 16 وحلّه: تسطيح قائمة"
 
 كانت الأسئلة أدناه مستحقة يوم الاثنين 7 نوفمبر 2022، الساعة 03:00:00 مساءً.
 
-## 1) السؤال 1 من 1
+## 1) Question 1 of 1 (السؤال 1 من 1)
 
 نفّذ الدالة التي تستوفي المواصفات التالية:
 
 - `L`: **List (قائمة)**.
-- تُرجع نسخة من `L` تكون **Flattened version (نسخة مسطّحة)** منها.
+- تُرجع نسخة من `L` تكون **flattened version (نسخة مسطّحة)** منها.
 
 ```python
 def flatten(L):
@@ -44,7 +44,7 @@ print(flatten(L)) # prints the list [1,4,6,2,3,2,4,5]
 
 لديك عدد غير محدود من محاولات التسليم المتبقية.
 
-## إليك الحل الذي كتبناه
+## **Here is the solution we wrote (إليك الحل الذي كتبناه)**
 
 ```python
 def flatten(L):
@@ -59,6 +59,6 @@ def flatten(L):
 
 > **ملاحظة المترجم:** استُعيدت المسافات البادئة من ترتيب الكود في PDF، لا من الأعمدة المشوّهة في النص المستخرج؛ لم يُغيَّر منطق الحل.
 
-## إشعار المصدر الختامي
+## **Closing source notice (إشعار المصدر الختامي)**
 
 MIT OpenCourseWare — <https://ocw.mit.edu>. مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022. لمعلومات الاستشهاد بهذه المواد وشروط الاستخدام: <https://ocw.mit.edu/terms>.

@@ -4,13 +4,13 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 ---
 
-سلوك النص داخل الحاويات أمر أساسي للواجهات المهيكلة جيدًا. ويوفّر Tailwind أصنافًا مساعِدة للتحكّم في التفاف النص واقتطاعه.
+سلوك النص داخل الحاويات أمر أساسي للواجهات المهيكلة جيدًا. ويوفّر Tailwind **utilities (أصنافًا مساعدة)** للتحكّم في **wrapping (التفاف النص)** و**truncation (اقتطاعه)**.
 
-## التحكّم في التفاف النص
+## Controlling Text Wrapping (التحكّم في التفاف النص)
 
-يوفّر Tailwind أصنافًا مساعِدة للتحكّم في كيفية تدفّق النص وانقطاعه عبر الأسطر.
+يوفّر Tailwind utilities للتحكّم في كيفية تدفّق النص وانقطاعه عبر الأسطر.
 
-### قطع الكلمات (`word-break`)
+### Word Breaks (`word-break`) (قطع الكلمات (`word-break`))
 
 تتحكّم الخاصية `word-break` في كيفية قطع الكلمات لمنع الفيض.
 
@@ -18,7 +18,7 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 - **`break-all`**: يقطع عند أي نقطة، حتى داخل الكلمات
 - **`break-keep`**: يمنع القطع في النصوص الصينية أو اليابانية أو الكورية (CJK). ومع النصوص غير الـCJK يتصرّف مثل `break-normal`
 
-طَبِّقه بشكل شرطي مع نقاط التوقّف:
+طَبِّقه بشكل شرطي مع الـ **breakpoints (نقاط التوقّف)**:
 
 *قطع الكلمات (word-break) — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/f0ea3e97a6104d70c722a9f5f585b595afec3d23560fd55b7347999dae3ca39a.html)*
 
@@ -26,7 +26,7 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 <p class="break-all md:break-normal">Thisisasuperlongwordthatwillbreakanywherenecessary.</p>
 ```
 
-### الالتفاف عند الفيض (`overflow-wrap`)
+### Overflow Wrapping (`overflow-wrap`) (الالتفاف عند الفيض (`overflow-wrap`))
 
 تحدّد الخاصية `overflow-wrap` ما إذا كان على المتصفحات قطع الأسطر داخل الكلمات لمنع الفيض.
 
@@ -42,7 +42,7 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 </div>
 ```
 
-### التحكّم في المسافات البيضاء (`white-space`)
+### Whitespace Control (`white-space`) (التحكّم في المسافات البيضاء (`white-space`))
 
 تتحكّم الخاصية `white-space` في كيفية التعامل مع المسافات البيضاء وفواصل الأسطر.
 
@@ -62,11 +62,11 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 <p class="whitespace-pre-wrap">This text preserves newlines and spaces, and wraps normally.</p>
 ```
 
-### التحكّم في القطع داخل الأعمدة والصفحات
+### Controlling Breaks in Columns and Pages (التحكّم في القطع داخل الأعمدة والصفحات)
 
 تحكّم في مواضع قطع المحتوى في التخطيطات متعددة الأعمدة أو أنماط الطباعة.
 
-#### القطع بعد (`break-after`)
+#### Break After (`break-after`) (القطع بعد (`break-after`))
 
 تتحكّم في قطع الأعمدة أو الصفحات *بعد* العنصر.
 
@@ -82,7 +82,7 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 </div>
 ```
 
-#### القطع قبل (`break-before`)
+#### Break Before (`break-before`) (القطع قبل (`break-before`))
 
 تتحكّم في قطع الأعمدة أو الصفحات *قبل* العنصر.
 
@@ -97,7 +97,7 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 </div>
 ```
 
-#### القطع داخل (`break-inside`)
+#### Break Inside (`break-inside`) (القطع داخل (`break-inside`))
 
 تتحكّم في قطع الأعمدة أو الصفحات *داخل* العنصر.
 
@@ -113,7 +113,7 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 </div>
 ```
 
-### الوصل بالخط (`hyphens`)
+### Hyphenation (`hyphens`) (الوصل بالخط (`hyphens`))
 
 تتحكّم الخاصية `hyphens` في ما إذا كان ينبغي وصل الكلمات بالشرطة عند التفاف النص.
 
@@ -127,7 +127,7 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 <p class="hyphens-auto">This word-processing example demonstrates automatic hyphenation.</p>
 ```
 
-### الالتفاف العام للنص (`text-wrap`)
+### General Text Wrapping (`text-wrap`) (الالتفاف العام للنص (`text-wrap`))
 
 توفّر الخاصية `text-wrap` تحكّمًا حديثًا في التفاف النص.
 
@@ -145,19 +145,19 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 </p>
 ```
 
-## إدارة اقتطاع النص
+## Managing Text Truncation (إدارة اقتطاع النص)
 
 قيّد النص في مساحات محدّدة وأَشِر إلى ما إذا كان المحتوى مقتطعًا.
 
-### الاقتطاع في سطر واحد (`text-overflow`)
+### Single-line Truncation (`text-overflow`) (الاقتطاع في سطر واحد (`text-overflow`))
 
 امنع التفاف النص وأَشِر إلى الفيض.
 
-- **`truncate`**: صنف مساعد مركّب يضبط `overflow: hidden` و`text-overflow: ellipsis` و`white-space: nowrap`. يمنع الالتفاف ويقتطع بعلامة حذف (…) الاقتطاع في سطر واحد (text-overflow) — المثال 9[افتح المثال](https://stevekinney.com/generated/playgrounds/767919740663dbe3f3edbca75d825b2a4eb016d083f100d4779d3783c6b88e38.html) <code><span class="line"><span style="color:#7FDBCA"><</span><span style="color:#CAECE6">p</span><span style="color:#C5E478;font-style:italic"> class</span><span style="color:#7FDBCA">=</span><span style="color:#D9F5DD">"</span><span style="color:#ECC48D">w-32 truncate</span><span style="color:#D9F5DD">"</span><span style="color:#7FDBCA">></span><span style="color:#D6DEEB">هذا النص طويل جدًّا وسيُقتطع.</span><span style="color:#7FDBCA"></</span><span style="color:#CAECE6">p</span><span style="color:#7FDBCA">></span></span></code>
+- **`truncate`**: utility مركّب يضبط `overflow: hidden` و`text-overflow: ellipsis` و`white-space: nowrap`. يمنع الالتفاف ويقتطع بعلامة حذف (…) الاقتطاع في سطر واحد (text-overflow) — المثال 9[افتح المثال](https://stevekinney.com/generated/playgrounds/767919740663dbe3f3edbca75d825b2a4eb016d083f100d4779d3783c6b88e38.html) <code><span class="line"><span style="color:#7FDBCA"><</span><span style="color:#CAECE6">p</span><span style="color:#C5E478;font-style:italic"> class</span><span style="color:#7FDBCA">=</span><span style="color:#D9F5DD">"</span><span style="color:#ECC48D">w-32 truncate</span><span style="color:#D9F5DD">"</span><span style="color:#7FDBCA">></span><span style="color:#D6DEEB">هذا النص طويل جدًّا وسيُقتطع.</span><span style="color:#7FDBCA"></</span><span style="color:#CAECE6">p</span><span style="color:#7FDBCA">></span></span></code>
 - **`text-ellipsis`**: يضبط `text-overflow: ellipsis`. واستخدمه مع `overflow: hidden` و`white-space: nowrap` لإضافة علامة حذف (…) إلى النص الفائض
 - **`text-clip`**: يضبط `text-overflow: clip`. ويقتطع النص عند حدّ منطقة المحتوى من دون مؤشّر. وهو الافتراضي في المتصفّح
 
-### التقييد متعدّد الأسطر (`line-clamp`)
+### Multi-line Clamping (`line-clamp`) (التقييد متعدّد الأسطر (`line-clamp`))
 
 اقتطع النص متعدّد الأسطر بعد عدد محدّد من الأسطر.
 
@@ -181,4 +181,4 @@ source: "https://stevekinney.com/courses/tailwind/truncation-and-wrapping"
 <p class="line-clamp-[5] lg:line-clamp-[8]">This text uses arbitrary line counts.</p>
 ```
 
-وتوفّر أصناف Tailwind المساعِدة للالتفاف والاقتطاع تحكّمًا شاملًا في تدفّق النص مباشرةً داخل HTML، فيصبح من السهل إدارة التخطيطات المعقّدة والتعامل مع حالات الفيض على نحو متّسق.
+وتوفّر utilities Tailwind للالتفاف والاقتطاع تحكّمًا شاملًا في تدفّق النص مباشرةً داخل HTML، فيصبح من السهل إدارة التخطيطات المعقّدة والتعامل مع حالات الفيض على نحو متّسق.

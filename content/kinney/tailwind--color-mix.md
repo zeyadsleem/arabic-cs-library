@@ -4,9 +4,9 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/color-mix"
 ---
 
-`color-mix()` هي دالة CSS لخلط الألوان. يستخدم Tailwind 4 داخليًا لكل مُعدِّلات الشفافية.
+`color-mix()` هي دالة CSS لخلط الألوان. يستخدم Tailwind 4 داخليًا لكل **opacity modifiers (مُعدِّلات الشفافية)**.
 
-## كيف تعمل
+## How It Works (كيف تعمل)
 
 الصيغة الأساسية:
 
@@ -15,7 +15,7 @@ color-mix(in srgb, red 50%, blue 50%)
 /* Results in purple */
 ```
 
-## مُعدِّلات الشفافية في Tailwind
+## Tailwind’s Opacity Modifiers (مُعدِّلات الشفافية في Tailwind)
 
 عندما تستخدم صيغة شفافية مثل `/50`:
 
@@ -32,11 +32,11 @@ background-color: color-mix(in srgb, var(--color-blue-500) 50%, transparent);
 ```
 
 - تعمل مع أي قيمة لون
-- تدعم متغيّرات CSS
+- تدعم **CSS variables (متغيّرات CSS)**
 - تتعامل مع `currentColor`
 - أداء أفضل
 
-## جميع خصائص الألوان تدعمها
+## All Color Properties Support It (جميع خصائص الألوان تدعمها)
 
 *جميع خصائص الألوان تدعمها — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/5ea2ab76cdf1d9dd86a80b3144d5981a76b85f6975d836d80f928e9dfcd87ba1.html)*
 
@@ -54,7 +54,7 @@ background-color: color-mix(in srgb, var(--color-blue-500) 50%, transparent);
 <div class="border border-current/50 text-blue-600">50% current color</div>
 ```
 
-## الاستخدام المباشر في CSS المخصّص
+## Direct Usage in Custom CSS (الاستخدام المباشر في CSS المخصّص)
 
 استخدم `color-mix()` في أنماطك الخاصة:
 
@@ -70,7 +70,7 @@ background-color: color-mix(in srgb, var(--color-blue-500) 50%, transparent);
 }
 ```
 
-## في القيم العشوائية
+## In Arbitrary Values (في القيم العشوائية)
 
 *في القيم العشوائية — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/8bb5ddd20f219abb76fcede0796c73e635e975bc564828f4134e750134b96aa1.html)*
 
@@ -79,7 +79,7 @@ background-color: color-mix(in srgb, var(--color-blue-500) 50%, transparent);
 <div class="bg-[color-mix(in_srgb,theme(colors.blue.500)_60%,white)]">Custom mixed background</div>
 ```
 
-## فضاءات الألوان
+## Color Spaces (فضاءات الألوان)
 
 تدعم `color-mix()` فضاءات ألوان مختلفة:
 
@@ -96,9 +96,9 @@ color-mix(in hsl, red, blue)
 
 يستخدم Tailwind `srgb` افتراضيًا من أجل التوافق.
 
-## أمثلة عملية
+## Practical Examples (أمثلة عملية)
 
-### خلفيات مُلوَّنة
+### Tinted Backgrounds (خلفيات مُلوَّنة)
 
 *خلفيات مُلوَّنة — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2a3f2eb98ffe44a5f4e536b246ab9026742ba3dbe2e1b27167c820ac9f24c881.html)*
 
@@ -106,7 +106,7 @@ color-mix(in hsl, red, blue)
 <div class="bg-blue-500/10">Very light blue tint</div>
 ```
 
-### حالات التمرير
+### Hover States (حالات التمرير)
 
 *حالات التمرير — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/bf300387c3a3ecb2684b58a2b9c746c98294e64da342aa2d69b6a38fd76a593a.html)*
 
@@ -114,7 +114,7 @@ color-mix(in hsl, red, blue)
 <button class="bg-purple-600 hover:bg-purple-600/80">Hover for transparency</button>
 ```
 
-### تأثيرات متدرّجة الطبقات
+### Layered Effects (تأثيرات متدرّجة الطبقات)
 
 *تأثيرات متدرّجة الطبقات — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2f0528a3106675f30d4099e670a024097047ee43c27016c6008c2a280a72685f.html)*
 
@@ -122,7 +122,7 @@ color-mix(in hsl, red, blue)
 <div class="bg-gradient-to-r from-red-500/50 to-blue-500/50">Semi-transparent gradient</div>
 ```
 
-## دعم المتصفحات
+## Browser Support (دعم المتصفحات)
 
 - Chrome 111+
 - Safari 16.4+

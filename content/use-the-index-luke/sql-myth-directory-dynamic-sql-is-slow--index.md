@@ -1,5 +1,5 @@
 ---
-title: "SQL الديناميكي بطيء"
+title: "Dynamic SQL is Slow (SQL الديناميكي بطيء)"
 lang: ar
 source: https://use-the-index-luke.com/sql/myth-directory/dynamic-sql-is-slow
 ---
@@ -34,7 +34,7 @@ ResultSet rs = con.executeQuery(sql);
 
 هل هذا SQL ديناميكي؟ بحسب التعريف أعلاه، نعم؛ فعبارة SQL تُحضَّر كسلسلة نصية وتُمرَّر إلى طبقة قاعدة البيانات. لكن هل هو SQL ساكن أيضاً؟ بافتراض أن قيمة المتغير `employeeId` تتغير، فهو ليس SQL ساكناً لأن سلسلة SQL تتغير في زمن التشغيل. وهو مثال على SQL ديناميكي سيضرّ بالأداء فعلاً. والمشكلة ليست أنه SQL ديناميكي بل أنه لا يستخدم [وسائط ربط](/book/use-the-index-luke/sql-where-clause-bind-parameters/index). ووسائط الربط في SQL — مثل علامة الاستفهام `?` أو `:name` — عناصر نائبة عن قيم تتغير أثناء التنفيذ. ويعني ذلك أن المثال يمكن تحويله إلى SQL ساكن باستخدام وسيط ربط بدلاً من القيمة الفعلية للمتغير `employeeId`.
 
-#### مهم
+#### Important (مهم)
 
 عدم استخدام [وسائط الربط](/book/use-the-index-luke/sql-where-clause-bind-parameters/index) هو SQL ديناميكي مساء استخدامه.
 
@@ -64,7 +64,7 @@ String SQL = "SELECT employee_id, first_name, last_name "
 
 تبني الشيفرة عبارة SQL لجلب الموظفين بناءً على أي توليفة من معايير ترشيح ثلاثة. ومع أنها غير أنيقة إلى حد ما، يمكن تنفيذ SQL المبني باستخدام أفضل فهرس متاح. ومع ذلك، هذا النهج مزعج بسبب [ثغرة حقن SQL](https://en.wikipedia.org/wiki/SQL_injection#Forms_of_vulnerability) المحتملة وبسبب كلفة التحسين المرتفعة: إذ يجب على قاعدة البيانات إعادة إنشاء خطة التنفيذ في كل مرة، لأن قيم البحث — التي قد تختلف في كل مرة — تمنع التخزين المؤقت. ويشرح [*الاستعلامات ذات الوسائط*](/book/use-the-index-luke/sql-where-clause-bind-parameters/index) كلفة التحسين بالتفصيل. ومرة أخرى، ليست المشكلة في SQL الديناميكي نفسه بل في عدم استخدام وسائط الربط.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=myth-dynamic-sql&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -198,7 +198,7 @@ SELECT e0_.employee_id AS employee_id0,
  WHERE UPPER(e0_.last_name) = ?
 ```
 
-#### نصيحة
+#### Tip (نصيحة)
 
 نزّل [الشيفرة النموذجية الكاملة](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip) وجرّب بنفسك.
 
@@ -244,7 +244,7 @@ pSQL.close();
 
 ومع أن حيلة «التحضير قبل الحلقة» نادراً ما تُستخدم صراحةً، فهي شائعة جداً في الإجراءات المخزنة — لكنها ضمنية. فاللغات مثل PL/SQL — مع SQL الساكن الحقيقي — تحضّر SQL عند ترجمة الإجراء أو مرة واحدة لكل تنفيذ على الأكثر. وتحويل ذلك إلى SQL ديناميكي قد يقتل الأداء بسهولة.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 - [الاستخدام الصحيح لوسائط الربط](/book/use-the-index-luke/sql-where-clause-bind-parameters/index)
 - مقال: «[التخطيط لإعادة الاستخدام](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index)» حول تخزين خطط التنفيذ مؤقتاً

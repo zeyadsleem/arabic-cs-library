@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة SQLite لـ«جملة WHERE»"
+title: "SQLite Example Scripts for “The Where Clause” (سكربتات أمثلة SQLite لـ«جملة WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sqlite/where-clause
 ---
 
-## معامل المساواة
+## The Equals Operator (معامل المساواة)
 
-### المفاتيح البديلة
+### Surrogate Keys (المفاتيح البديلة)
 
 إنشاء جدول `EMPLOYEES` بألف صف.
 
@@ -96,7 +96,7 @@ ANALYZE employees;
 - تُملأ بيانات عشوائية في الجدول، باستثناء مدخلي أنا، الذي يُحدَّث بعد الإدراج.
 - تُجمع [إحصاءات](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) الجدول والفهرس ليعرف [المُحسِّن](/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index) شيئاً عن محتوى الجدول.
 
-### المفاتيح المُدمجة
+### Concatenated Keys (المفاتيح المُدمجة)
 
 ```
 DROP TABLE employees;
@@ -293,7 +293,7 @@ ANALYZE employees;
 
 - يُعاد إنشاء كل شيء مرة أخرى، لأن SQLite لا يدعم تعديل المفتاح الأساسي.
 
-## الدوال
+## Functions (الدوال)
 
 لا يدعم SQLite صيغة `create function`، ولذلك نحتاج إلى استخدام التعبير لحساب العمر الحالي مباشرةً في الاستعلام.
 

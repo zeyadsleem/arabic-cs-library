@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/tailwind/build-process-and-tooling"
 
 يوفّر Tailwind CSS طرق تثبيت متعدّدة تناسب إعدادات المشاريع ومتطلباتها المختلفة. سنغطّي الأكثر شيوعًا: استخدام Vite لسير عمل البناء الحديث، وTailwind CLI للإعدادات الأبسط.
 
-## تكامل Vite
+## Vite integration (تكامل Vite)
 
 > **هذه هي الطريقة التي أستخدمها في الغالب.**
 >
@@ -27,7 +27,7 @@ export default defineConfig({
 });
 ```
 
-### إضافة Tailwind إلى CSS
+### Adding Tailwind to your CSS (إضافة Tailwind إلى ملف الأنماط الخاص بك)
 
 ما عليك سوى استيراد Tailwind في ملف CSS:
 

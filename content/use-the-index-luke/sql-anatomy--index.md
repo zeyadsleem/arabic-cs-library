@@ -1,5 +1,5 @@
 ---
-title: "تشريح فهرس SQL"
+title: "Anatomy of an SQL Index (تشريح فهرس SQL)"
 lang: ar
 source: https://use-the-index-luke.com/sql/anatomy
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/anatomy
 
 الفهرس بنية مستقلة في قاعدة البيانات تُبنى باستخدام عبارة `create index`. وهو يحتاج مساحة قرص خاصة به ويحتفظ بنسخة من بيانات الجدول المفهرس. ويعني ذلك أن الفهرس تكرار محض؛ فليست الفهرسة عملية تغيّر بيانات الجدول، بل عملية تُنشئ بنية بيانات جديدة تشير إلى الجدول. وما فهرس قاعدة البيانات، في نهاية المطاف، إلا شبيه جداً بفهرس نهاية الكتاب: فهو يشغل مساحته الخاصة، وهو شديد التكرار، ويشير إلى المعلومات الفعلية المخزنة في مكان آخر.
 
-## الفهارس العنقودية (SQL Server وMySQL/InnoDB)
+## Clustered Indexes (SQL Server, MySQL/InnoDB) (الفهارس العنقودية (SQL Server وMySQL/InnoDB))
 
 تنظر SQL Server وMySQL (عند استخدام InnoDB) إلى معنى «*الفهرس*» نظرة أوسع؛ فهما تسميان الجداول التي تتكون من بنية الفهرس وحدها *فهارس عنقودية (clustered indexes)*. أما في قاعدة بيانات Oracle فتُسمى هذه الجداول جداول منظَّمة بالفهرس (index-organized tables — IOT).
 
@@ -16,7 +16,7 @@ source: https://use-the-index-luke.com/sql/anatomy
 
 البحث في فهرس قاعدة بيانات شبيه بالبحث في دليل هاتف مطبوع؛ فالفكرة الأساسية أن جميع المدخلات مرتبة ترتيباً محدداً جيداً. والعثور على البيانات في مجموعة بيانات مرتبة سريع وسهل لأن ترتيب الفرز يحدد موضع كل مدخل.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ch-anatomy&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -24,7 +24,7 @@ source: https://use-the-index-luke.com/sql/anatomy
 
 وتجمع قاعدة البيانات بين بنيتَي بيانات لمواجهة هذا التحدي: قائمة مترابطة مزدوجة وشجرة بحث. وهاتان البنيتان تفسّران معظم خصائص أداء قاعدة البيانات.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[العقد الورقية](/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index)* — قائمة مترابطة مزدوجة
 2. *[شجرة B](/book/use-the-index-luke/sql-anatomy-the-tree/index)* — إنها شجرة متوازنة

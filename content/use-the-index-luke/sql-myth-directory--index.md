@@ -1,12 +1,12 @@
 ---
-title: "مسرد الخرافات"
+title: "Myth Directory (مسرد الخرافات)"
 lang: ar
 source: https://use-the-index-luke.com/sql/myth-directory
 ---
 
 محاولةً لتخفيف غابة خرافات أداء قواعد البيانات الكثيفة، أسرد هنا وأشرح بعض أكثر الخرافات والمعتقدات الخاطئة شيوعاً.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[يمكن أن تتدهور الفهارس](/book/use-the-index-luke/sql-myth-directory-indexes-can-degenerate/index)*
 2. *[الأكثر انتقائية أولاً](/book/use-the-index-luke/sql-myth-directory-most-selective-first/index)*

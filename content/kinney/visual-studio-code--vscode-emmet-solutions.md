@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-emmet-solutio
 
 إليك بعض الحلول الممكنة [لهذه التمارين](https://stevekinney.com/courses/visual-studio-code/vscode-emmet-exercises).
 
-## فقرة أساسية
+## Basic Paragraph (فقرة أساسية)
 
 ```css
 p{Hello, world!}
@@ -14,7 +14,7 @@ p{Hello, world!}
 
 عبارة كلاسيكية — يمكنك استبدال النص بأي شيء يروق لك.
 
-## قائمة غير مرتّبة بسيطة
+## Simple Unordered List (قائمة غير مرتّبة بسيطة)
 
 ```css
 ul>li{Item}*3
@@ -22,7 +22,7 @@ ul>li{Item}*3
 
 يمنحك هذا ثلاثة عناصر قائمة تهتف «Item» — مثالي عندما تحتاج إلى تكرار بسيط.
 
-## عنصر صورة مع خصائص
+## Image Element with Attributes (عنصر صورة مع خصائص)
 
 ```css
 img[src='image.jpg'][alt='Placeholder Image']
@@ -30,7 +30,7 @@ img[src='image.jpg'][alt='Placeholder Image']
 
 لا زخرفة هنا: وسم صورة مع المصدر والنص البديل. إنه مثل الزيّ الأساسي لصور HTML.
 
-## بنية div متداخلة
+## Nested Div Structure (بنية div متداخلة)
 
 ```css
 div>div
@@ -38,7 +38,7 @@ div>div
 
 div أب يحوي div ابنًا. الأمر بسيط كتداخل آمالك في حلم.
 
-## ترويسة مع تنقّل
+## Header with Navigation (ترويسة مع تنقّل)
 
 ```css
 header>nav>ul>li*2

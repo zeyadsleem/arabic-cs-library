@@ -1,10 +1,10 @@
 ---
-title: "مولّد التبعيات (ocamldep)"
+title: "18 Dependency generator (ocamldep) (مولّد التبعيات (ocamldep))"
 lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# الفصل 18: مولّد التبعيات (ocamldep)
+# 18 Dependency generator (ocamldep) (مولّد التبعيات)
 
 يقرأ الأمر `ocamldep` مجموعة من ملفات المصدر في OCaml (ملفات `.ml` و`.mli`)، ويبحث فيها عن الإشارات إلى وحدات ترجمة خارجية، ثم يُخرج أسطر التبعيات في صيغة تناسب أداة `make`. يضمن ذلك أن يترجم `make` ملفات المصدر بالترتيب الصحيح، وأن يعيد ترجمة الملفات التي تحتاج إلى ذلك عند تعديل أحد ملفات المصدر.
 
@@ -18,7 +18,7 @@ source: https://ocaml.org/manual/5.5/
 
 وتُولَّد التبعيات للترجمة بمترجم الشيفرة البايتية `ocamlc` وبمترجم الشيفرة الأصلية `ocamlopt` معًا.
 
-## 18.1 الخيارات
+## 18.1 Options (الخيارات)
 
 يتعرّف `ocamldep` على خيارات سطر الأوامر التالية.
 
@@ -134,7 +134,7 @@ source: https://ocaml.org/manual/5.5/
 
 عرض ملخّص قصير لطريقة الاستعمال والخروج.
 
-## 18.2 ملف Makefile نمطي
+## 18.2 A typical Makefile (ملف Makefile نمطي)
 
 هذا قالب `Makefile` لبرنامج OCaml.
 

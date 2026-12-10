@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-growing-and-shrinking"
 
 تحكّم في كيفية نمو عناصر flex لملء المساحة المتاحة أو انكماشها عندما تكون المساحة محدودة.
 
-## نمو flex
+## Flex growth (نمو flex)
 
 استخدم أدوات `grow` للتحكم في كيفية توسّع العناصر:
 
@@ -25,7 +25,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-growing-and-shrinking"
 </div>
 ```
 
-## انكماش flex
+## Flex shrinking (انكماش flex)
 
 استخدم أدوات `shrink` للتحكم في كيفية تقلّص العناصر:
 
@@ -51,7 +51,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-growing-and-shrinking"
 </div>
 ```
 
-## أنماط شائعة
+## Common patterns (أنماط شائعة)
 
 *أنماط شائعة — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/15ce1dbe609fcb235857b83bd1d2a3baf9d59987ffa585e38cb2402ccbbaf225.html)*
 

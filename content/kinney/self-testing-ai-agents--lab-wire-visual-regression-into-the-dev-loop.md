@@ -10,13 +10,13 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-wire-visual-
 >
 > أكمل [الانحدار البصري كحلقة تغذية راجعة](https://stevekinney.com/courses/self-testing-ai-agents/visual-regression-as-a-feedback-loop) أولًا. يفترض هذا المختبر إرشادات الحجب والحالة الثابتة وإعداد اللقطات من ذلك الدرس.
 
-## الإعداد
+## Setup (الإعداد)
 
 تأكّد أنك على نسخة Shelf المحصّنة من [مختبر: تحصين اختبار Rate-Book المتقلّب](https://stevekinney.com/courses/self-testing-ai-agents/lab-harden-the-flaky-rate-book-test). ستحتاج إلى مصادقة حالة التخزين والزرع مهيّأين في مكانهما. والانحدار البصري بلا هذين كابوس.
 
 لا تشحن نسخة Shelf الأولية مواصفات انحدار بصري ولا ربط المشاريع. هذا المختبر هو حيث تضيفها. إن كان مستودعك ما يزال يحمل إعداد الدخان العام الأدنى فقط، فابدأ باللقطة العامة أولًا، ثم وجّه اللقطة الموثّقة عبر مشروع `authenticated` الذي بنيته في مختبر Rate-Book.
 
-## الجزء الأول: ربط بوابة اللقطات
+## Part one: wire the screenshot gate (الجزء الأول: ربط بوابة اللقطات)
 
 وزّع الفحوص البصرية على ملفين كي يعمل كل منها في مشروع Playwright الذي تتطابق مصادقته وزرعه مع الصفحة تحت الاختبار:
 
@@ -90,7 +90,7 @@ npm run test -- --update-snapshots
 
 أودِع ملفات PNG للأساسات في `tests/visual.spec.ts-snapshots/` و`tests/visual-authenticated.spec.ts-snapshots/`. نعم، تودع ملفات PNG في git. هذا هو الاتفاق.
 
-## معايير قبول الجزء الأول
+## Part one acceptance criteria (معايير قبول الجزء الأول)
 
 - أن يوجد كل من `visual.spec.ts` (العام) و`visual-authenticated.spec.ts` (الموثّق)، ويحتوي كل منهما على تأكيد `toHaveScreenshot` واحد على الأقل.
 - أن يضبط `playwright.config.ts` القيم `animations: 'disabled'` و`caret: 'hide'` و`scale: 'css'` و`maxDiffPixelRatio: 0.01` تحت `expect.toHaveScreenshot`.
@@ -99,13 +99,13 @@ npm run test -- --update-snapshots
 - أن يوجد كلا ملفَي اللقطات الأساسية (`ls tests/visual.spec.ts-snapshots/ tests/visual-authenticated.spec.ts-snapshots/` يطبع ملفات PNG المودعة).
 - أن لا يتجاهل `.gitignore` ملفات PNG للقطات.
 
-## هدف اللقطة في Shelf
+## The screenshot target in Shelf (هدف اللقطة في Shelf)
 
 بمجرد أن تُربط المجموعة بشكل صحيح، ينبغي أن يبدو أساس صفحة Shelf شيئًا كهذا:
 
 ![الأساس البصري لـ Shelf مرسومًا من لقطة Playwright المودعة](/images/kinney/5931137c35aa95e1.webp)
 
-## الجزء الثاني: اكسر شيئًا، وراقبها تنطلق
+## Part two: break something and watch it fire (الجزء الثاني: اكسر شيئًا، وراقبها تنطلق)
 
 الآن سنحاكي الحلقة. افتح `src/lib/components/button.svelte`. اعثر على التعبير المشتق `classes` وغيّر الحشوة الأساسية:
 
@@ -142,7 +142,7 @@ npx playwright show-report playwright-report/html
 
 ![الفرق البصري لصفحة Shelf بعد توسيع حشوة الزر](/images/kinney/02499d1258b63ca0.webp)
 
-## معايير قبول الجزء الثاني
+## Part two acceptance criteria (معايير قبول الجزء الثاني)
 
 - أن ينتج تغيير حشوة الزر تأكيد `toHaveScreenshot` فاشلًا.
 - أن يحتوي `playwright-report/` صورة فرق للاختبار الفاشل.
@@ -150,18 +150,18 @@ npx playwright show-report playwright-report/html
 - أن تكون إمّا (أ) تراجعت عن تغيير الزر وأعدت التشغيل حتى الأخضر، أو (ب) شغّلت `--update-snapshots` كتحديث أساس مقصود وأودعت الأساسات الجديدة في التزام منفصل.
 - أن يُظهر سجل git لديك التجربة كالتزامات منفصلة كي يبقى التسلسل مقروءًا لاحقًا.
 
-## أهداف إضافية
+## Extra goals (أهداف إضافية)
 
 - أضف مسار `design-system` يمرّن كل مكوّن في كل حالة، إن لم يكن لدى Shelf واحد بالفعل. وأضف اختبار لقطة واحدًا للمسار كله. اعتبر هذا [Chromatic](https://www.chromatic.com/) نسخة الفقراء.
 - أعدّ مشروع Playwright ثانيًا لحجم عرض مختلف (مثلًا `iPhone 13` من إعدادات أجهزة Playwright) وأعد توليد الأساسات له. الآن يغطّي انحدارك البصري الهاتف المحمول أيضًا.
 - جرّب التدفّق نفسه مع [Chromatic](https://www.chromatic.com/) بدلًا من اللقطات المدمجة، فقط لترى الفرق في تجربة المراجعة. لا تودع إعداد Chromatic بشكل دائم ما لم يكن الفريق كله موافقًا—فالمدمج هو النمط طويل الأمد لهذه الورشة.
 - أدخل تغييرًا دقيقًا عمدًا (مثلًا تغيير وزن خط من 500 إلى 600) وانظر إن كان هامش التفاوت `maxDiffPixelRatio: 0.01` يلتقطه. اضبط التفاوت إن لزم.
 
-## الشيء الوحيد الذي يجب تذكّره
+## The one thing to remember (الشيء الوحيد الذي يجب تذكّره)
 
 اختبار اللقطة الفاشل بادرة حوار. وصورة الفرق هي الرسالة. وبمجرد أن يستطيع الوكيل قراءة الفرق، تُغلق الحلقة نفسها.
 
-## قراءات إضافية
+## Additional reading (قراءات إضافية)
 
 - [الحل](https://stevekinney.com/courses/self-testing-ai-agents/wire-visual-regression-into-the-dev-loop-solution)
 - [الانحدار البصري كحلقة تغذية راجعة](https://stevekinney.com/courses/self-testing-ai-agents/visual-regression-as-a-feedback-loop)

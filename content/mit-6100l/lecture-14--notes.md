@@ -8,7 +8,7 @@ title: "المحاضرة 14: القواميس (Dictionaries)"
 
 # Dictionaries (القواميس)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:
 
@@ -23,13 +23,13 @@ title: "المحاضرة 14: القواميس (Dictionaries)"
 
 **منهج الترجمة:** عنوان واحد وترجمة عربية لكل شريحة من شرائح الملف الأصلي (40 شريحة). المواضع التي يعرض فيها النص المستخرَج عمودين متجاورين (القائمة والقاموس) نُقلت إلى جداول. شرائح مخططات الذاكرة (memory block) نُقلت إلى جداول، وعمودا «المفتاح» و«القيمة» في جدول المقارنة أُعيد إقرانهما وفق ترتيب الشرائح. الأشكال لم تُضمَّن.
 
-## الشريحة 1: عنوان المحاضرة
+## Slide 1: **dictionaries (عنوان المحاضرة)**
 
 - DICTIONARIES
 - (download slides and .py files to follow along)
 - 6.100L Lecture 14 — Ana Bell
 
-## الشريحة 2: **how to store student info (كيف نخزّن معلومات الطلبة؟)**
+## Slide 2: **how to store student info (كيف نخزّن معلومات الطلبة؟)**
 - لنفترض أننا نريد تخزين معلومات درجات مجموعة من الطلبة واستخدامها.
 - يمكننا التخزين باستخدام **قوائم منفصلة لكل نوع من المعلومات**:
 
@@ -43,7 +43,7 @@ psets = ...
 - تُخزَّن المعلومات موزّعة على قوائم عند **index (المؤشر)** نفسه**، وكل مؤشر يشير إلى معلومات شخص مختلف.
 - الوصول إلى المعلومات غير مباشر: تجد الموضع في القوائم المقابل للشخص، ثم تستخرج.
 
-## الشريحة 3: **how to access student info (كيف نصل إلى معلومات الطلبة؟)**
+## Slide 3: **how to access student info (كيف نصل إلى معلومات الطلبة؟)**
 ```python
 def get_grade(student, name_list, grade_list):
     i = name_list.index(student)
@@ -56,7 +56,7 @@ def get_grade(student, name_list, grade_list):
 - يجب دائمًا الفهرسة باستخدام أعداد صحيحة.
 - يجب تذكّر تغيير عدّة قوائم عند إضافة معلومات أو تحديثها.
 
-## الشريحة 4: **how to store and access student info (كيف نخزّن معلومات الطلبة ونصل إليها؟)**
+## Slide 4: **how to store and access student info (كيف نخزّن معلومات الطلبة ونصل إليها؟)**
 - البديل هو استخدام **قائمة من القوائم**:
 
 ```python
@@ -80,10 +80,10 @@ print(get_grades('eric', 'mq', grades))
 print(get_grades('ana', 'ps', grades))
 ```
 
-## الشريحة 5: **a better and cleaner way – a dictionary (طريقة أفضل وأنظف — قاموس)**
+## Slide 5: **a better and cleaner way – a dictionary (طريقة أفضل وأنظف — قاموس)**
 - من الجيد أن نستخدم **بنية بيانات واحدة**، بلا قوائم منفصلة.
 - من الجيد أن نفهرس العنصر الذي يهمّنا مباشرةً.
-- **dictionary (قاموس)** في Python يحتوي على **entries (مُدخَلات)** تربط **مفتاحًا بقيمة (key:value)**.
+- **dictionary (قاموس)** في Python يحتوي على **entries (مُدخَلات)** تربط **key:value (مفتاحًا بقيمة)**.
 
 مقارنة تخطيطية بين قائمة وقاموس:
 
@@ -95,11 +95,11 @@ print(get_grades('ana', 'ps', grades))
 | `3` → Elem 4 | Key 4 → Val 4 |
 | … | … |
 
-## الشريحة 6: **big idea (الفكرة الكبرى)**
+## Slide 6: **big idea (الفكرة الكبرى)**
 - **Dict value (قيمة القاموس)** تشير إلى القيمة المرتبطة **key (بمفتاح)**.
 - قد تختلط هذه المصطلحات أحيانًا مع **regular value (القيمة العادية)** لمتغيّر ما.
 
-## الشريحة 7: **a python dictionary (قاموس في Python)**
+## Slide 7: **a python dictionary (قاموس في Python)**
 - نخزّن أزواج البيانات في مُدخَل واحد:
   - **key (مفتاح)**: أي كائن غير قابل للتغيير (any immutable object):
     - `str` و `int` و `float` و `bool` و `tuple` وغيرها.
@@ -124,7 +124,7 @@ grades = {'Ana':'B', 'Matt':'A', 'John':'B', 'Katy':'A'}
 | `'John'` | `'B'` |
 | `'Katy'` | `'A'` |
 
-## الشريحة 8: **dictionary lookup (البحث في القاموس)**
+## Slide 8: **dictionary lookup (البحث في القاموس)**
 - شبيهة بالفهرسة في قائمة:
 
 ```python
@@ -138,7 +138,7 @@ grades['Grace']  # → يعطي KeyError
 - إذا لم يُعثر على المفتاح، تحصل على خطأ.
 - لا يوجد تعبير بسيط يُعيد المفتاح انطلاقًا من قيمة ما!
 
-## الشريحة 9: **you try it (جربها بنفسك!)**
+## Slide 9: **you try it (جربها بنفسك!)**
 - اكتب دالة وفق هذه المواصفة:
 
 ```python
@@ -151,11 +151,11 @@ def find_grades(grades, students):
     print(find_grades(d, ['Matt', 'Katy']))  # returns ['C', 'A']
 ```
 
-## الشريحة 10: **big idea (الفكرة الكبرى)**
+## Slide 10: **big idea (الفكرة الكبرى)**
 - الحصول على قيمة من القاموس مسألة **indexing with a key (فهرسة بمفتاح)** فقط.
 - **لا حاجة** إلى **loop (حلقة)**.
 
-## الشريحة 11: **dictionary operations (عمليات القاموس)** — الإضافة والتغيير والحذف
+## Slide 11: **dictionary operations: add, change and delete (الإضافة والتغيير والحذف)**
 
 ```python
 grades = {'Ana':'B', 'Matt':'A', 'John':'B', 'Katy':'A'}
@@ -179,7 +179,7 @@ grades['Grace'] = 'C'
 del(grades['Ana'])
 ```
 
-## الشريحة 12: dictionary operations — الاختبار عن وجود مفتاح
+## Slide 12: **dictionary operations: checking whether a key exists (الاختبار عن وجود مفتاح)**
 
 ```python
 grades = {'Ana':'B', 'Matt':'A', 'John':'B', 'Katy':'A'}
@@ -195,7 +195,7 @@ grades = {'Ana':'B', 'Matt':'A', 'John':'B', 'Katy':'A'}
 
 لاحظ أن `'B'` هي **قيمة** لا مفتاح، لذا النتيجة `False`.
 
-## الشريحة 13: **you try it (جربها بنفسك!)**
+## Slide 13: **you try it (جربها بنفسك!)**
 - اكتب دالة وفق هذه المواصفات:
 
 ```python
@@ -211,7 +211,7 @@ def find_in_L(Ld, k):
     print(find_in_L([d1, d2, d3], 25)  # returns False
 ```
 
-## الشريحة 14: dictionary operations — المرور على القاموس
+## Slide 14: **dictionary operations: iterating over the dictionary (المرور على القاموس)**
 
 - يمكن المرور على القواميس، لكن **افترض أنه **no guaranteed order (لا يوجد ترتيب مضمون)**.
 
@@ -237,7 +237,7 @@ grades.values()
 list(grades.values())  # → يُعيد ['B', 'A', 'B', 'A']
 ```
 
-## الشريحة 15: dictionary operations — المرور على المُدخَلات (المفاتيح والقيم معًا)
+## Slide 15: **dictionary operations: iterating over the entries (المرور على المُدخَلات، المفاتيح والقيم معًا)**
 
 هذه **أنفع طريقة** للمرور على مُدخَلات القاموس (كل من المفاتيح والقيم).
 
@@ -264,7 +264,7 @@ for k,v in grades.items():
     print(f"key {k} has value {v}")
 ```
 
-## الشريحة 16: **you try it (جربها بنفسك!)**
+## Slide 16: **you try it (جربها بنفسك!)**
 - اكتب دالة تحقّ هذه المواصفة:
 
 ```python
@@ -283,7 +283,7 @@ def count_matches(d):
     # prints 2
 ```
 
-## الشريحة 17: **dictionary keys & values (مفاتيح القاموس وقيمه)**
+## Slide 17: **dictionary keys & values (مفاتيح القاموس وقيمه)**
 - القواميس كائنات **mutable (قابلة للتغيير)**، لذا تنطبق قواعد **aliasing (الأسماء المستعارة)** و**cloning (الاستنساخ)**.
 - استخدم علامة `=` لإنشاء **alias (اسم مستعار)**.
 - استخدم `d.copy()` لإنشاء نسخة.
@@ -300,7 +300,7 @@ def count_matches(d):
 - في الحقيقة نحتاج كائنًا يكون **hashable (قابلًا للتجزئة)**، لكن فكّر فيها على أنها غير قابلة للتغيير لأن كل الأنواع غير القابلة للتغيير قابلة للتجزئة.
 - كن حذرًا عند استخدام نوع `float` كمفتاح.
 
-## الشريحة 18: **why immutable/hashable keys? (لماذا المفاتيح غير القابلة للتغيير/القابلة للتجزئة؟)**
+## Slide 18: **why immutable/hashable keys? (لماذا المفاتيح غير القابلة للتغيير/القابلة للتجزئة؟)**
 - يُخزَّن القاموس في الذاكرة بطريقة خاصة (الشرائح التالية تعرض مثالًا).
 - **الخطوة 1:** تُشغَّل دالة (دالة التجزئة — hash function) على مفتاح القاموس:
   - الدالة تُسقِط أي كائن إلى **int (عدد صحيح)**.
@@ -311,7 +311,7 @@ def count_matches(d):
   - إذا كان الكائن غير قابل للتغيير/قابل للتجزئة، تحصل على العدد الصحيح نفسه.
   - إذا تغيّر الكائن، فإن الدالة تُعيد عددًا صحيحًا مختلفًا!
 
-## الشريحة 19: **hash function (دالة التجزئة)**
+## Slide 19: **hash function (دالة التجزئة)**
 قواعد دالة التجزئة في هذا المثال:
 1. نجمع (نُجموع) قيم الحروف.
 2. نأخذ الباقي عند القسمة على 16 (`mod 16`) (حتى يناسب كتلة ذاكرة من 16 مُدخَلًا).
@@ -363,7 +363,7 @@ def count_matches(d):
 
 **ملاحظة المترجم:** يلاحظ أن `John` و`[K, a, t, e]` يُسقطان إلى الموضع نفسه (5)، فتخزّنان في الخانة نفسها. هذا هو **collision (التصادم)** الذي تنبّه إليه الشريحة التالية.
 
-## الشريحة 20: hash function — تغيير الاسم
+## Slide 20: **hash function: changing the name (تغيير الاسم)**
 
 القواعد نفسها: اجمع قيم الحروف، ثم خذ الباقي عند القسمة على 16.
 
@@ -390,7 +390,7 @@ def count_matches(d):
 
 **ملاحظة المترجم:** جدول الذاكرة أعلاه بيّن المواضع التي تخصّ الأمثلة؛ أما بقية الخانات (1، 2، 4، …) فهي فارغة في الشريحة.
 
-## الشريحة 21: **a python dictionary for student grades (قاموس Python لدرجات الطلبة)**
+## Slide 21: **a python dictionary for student grades (قاموس Python لدرجات الطلبة)**
 - كل طالب منفصل هو مُدخَل منفصل في القاموس.
 - تُفصل المُدخَالات بفاصلة.
 
@@ -399,7 +399,7 @@ grades = {'Ana':{'mq':[5,4,4], 'ps': [10,9,9], 'fin': 'B'},
 'Bob':{'mq':[6,7,8], 'ps': [8,9,10], 'fin': 'A'}}
 ```
 
-## الشريحة 22: a Python dictionary for student grades — كل مُدخَل يربط مفتاحًا بقيمة
+## Slide 22: **a Python dictionary for student grades (كل مُدخَل يربط مفتاحًا بقيمة)**
 
 - كل مُدخَل في القاموس يربط مفتاحًا بقيمة.
 - يتم الربط بواسطة المحرف `:`.
@@ -414,7 +414,7 @@ grades = {'Ana':{'mq':[5,4,4], 'ps': [10,9,9], 'fin': 'B'},
 | `[10,9,9]` | `[8,9,10]` |
 | `'B'` | `'A'` |
 
-## الشريحة 23: a Python dictionary for student grades — قيم `grades` هي قواميس
+## Slide 23: **a Python dictionary for student grades (قيم `grades` هي قواميس)**
 
 - قيم `grades` هي **dicts (قواميس)**.
 - كل قيمة تربط… (الباقي في الشريحة على الرسم التخطيطي).
@@ -425,7 +425,7 @@ grades = {'Ana':{'mq':[5,4,4], 'ps': [10,9,9], 'fin': 'B'},
 | `'ps'` | `str:list` → `[10,9,9]` | `str:list` → `[8,9,10]` |
 | `'fin'` | `str:str` → `'B'` | `str:str` → `'A'` |
 
-## الشريحة 24: a Python dictionary for student grades — الوصول عبر مستويات متعدّدة
+## Slide 24: **a Python dictionary for student grades (الوصول عبر مستويات متعدّدة)**
 
 - قيم `grades` هي **dicts (قواميس)**.
 - كل قيمة تربط مفتاحًا (`'mq'`) بقائمة، ومفتاحًا (`'fin'`) بسلسلة.
@@ -437,7 +437,7 @@ grades = {'Ana':{'mq':[5,4,4], 'ps': [10,9,9], 'fin': 'B'},
 grades['Ana']['mq'][0]  # يُعيد 5
 ```
 
-## الشريحة 25: **you try it (جربها بنفسك!)**
+## Slide 25: **you try it (جربها بنفسك!)**
 ```python
 my_d ={'Ana':{'mq':[10], 'ps':[10,10]},
 'Bob':{'ps':[7,8], 'mq':[8]},
@@ -457,7 +457,7 @@ def get_average(data, what):
 - C) `all_data = all_data + data[stud[what]]`
 - D) `all_data.append(data[stud[what]])`
 
-## الشريحة 26: **list vs dict (قائمة مقابل قاموس)**
+## Slide 26: **list vs dict (قائمة مقابل قاموس)**
 | القائمة | القاموس |
 |---|---|
 | تتلسل مرتَّب من العناصر | يطابق «المفاتيح» بـ«القيم» |
@@ -466,7 +466,7 @@ def get_average(data, what):
 | الفهرس عدد صحيح | المفتاح قد يكون أي نوع غير قابل للتغيير |
 | القيمة قد تكون أي نوع | القيمة قد تكون أي نوع |
 
-## الشريحة 27: **example: find most common words in a song’s lyrics (مثال: إيجاد الكلمات الأكثر تكرارًا في كلمات أغنية)**
+## Slide 27: **example: find most common words in a song’s lyrics (مثال: إيجاد الكلمات الأكثر تكرارًا في كلمات أغنية)**
 1. أنشئ **frequency dictionary (قاموس تكرارات)** يربط `str` بـ `int`.
 2. ابحث عن الكلمة الأكثر تكرارًا وعدد مراتها:
    - استخدم **قائمة**، تحسّبًا لأن أكثر من كلمة قد تتساوى في التكرار.
@@ -476,7 +476,7 @@ def get_average(data, what):
    - أرجع قائمة من المجموعات، كل مجموعة منها `(list, int)` تحتوي على قائمة الكلمات مرتّبة حسب تكرارها.
    - **IDEA (الفكرة)**: من قاموس الأغنية، ابحث عن الكلمة الأكثر تكرارًا. احذف الكلمة الأكثر شيوعًا. كرّر. تعمل هذه الطريقة لأنك تُعدّل (mutate) قاموس الأغنية.
 
-## الشريحة 28: **creating a dictionary (إنشاء قاموس)**
+## Slide 28: **creating a dictionary (إنشاء قاموس)**
 مع رابط إلى Python Tutor:
 
 ```python
@@ -494,7 +494,7 @@ def generate_word_dict(song):
     return word_dict
 ```
 
-## الشريحة 29: **using the dictionary (استخدام القاموس)**
+## Slide 29: **using the dictionary (استخدام القاموس)**
 مع رابط إلى Python Tutor:
 
 ```python
@@ -509,7 +509,7 @@ def find_frequent_word(word_dict):
     return (words, highest)
 ```
 
-## الشريحة 30: finding words with frequency greater than x=1
+## Slide 30: **finding words with frequency greater than x=1**
 
 - كرّر الخطوات التالية طالما كان أعلى تكرار أكبر من `x`.
 - **ابحث عن أعلى تكرار.**
@@ -518,7 +518,7 @@ def find_frequent_word(word_dict):
 word_dict = {'rah':2, 'ah':3, 'rom':1, 'mah':3, 'ro':1}
 ```
 
-## الشريحة 31: finding words with frequency greater than x=1
+## Slide 31: **finding words with frequency greater than x=1**
 
 - استخدم الدالة `find_frequent_word` للحصول على الكلمات ذات أعلى تكرار.
 
@@ -526,7 +526,7 @@ word_dict = {'rah':2, 'ah':3, 'rom':1, 'mah':3, 'ro':1}
 word_dict = {'rah':2, 'ah':3, 'rom':1, 'mah':3, 'ro':1}
 ```
 
-## الشريحة 32: finding words with frequency greater than x=1
+## Slide 32: **finding words with frequency greater than x=1**
 
 - **احذف المُدخَلات** المقابلة لهذه الكلمات من القاموس **by mutation (عن طريق التعديل)**:
 
@@ -548,7 +548,7 @@ word_dict = {'rah':2,
 freq_list = [(['ah','mah'],3)]
 ```
 
-## الشريحة 33: finding words with frequency greater than x=1
+## Slide 33: **finding words with frequency greater than x=1**
 
 - **ابحث عن أعلى تكرار في القاموس بعد تعديله.**
 
@@ -564,7 +564,7 @@ word_dict = {'rah':2,
 freq_list = [(['ah','mah'],3)]
 ```
 
-## الشريحة 34: finding words with frequency greater than x=1
+## Slide 34: **finding words with frequency greater than x=1**
 
 - **استخدم الدالة `find_frequent_word`** للحصول على الكلمات التي لها ذلك التكرار.
 
@@ -580,7 +580,7 @@ word_dict = {'rah':2,
 freq_list = [(['ah','mah'],3)]
 ```
 
-## الشريحة 35: finding words with frequency greater than x=1
+## Slide 35: **finding words with frequency greater than x=1**
 
 - **احذف المُدخَلات** المقابلة لهذه الكلمات من القاموس **عن طريق التعديل**.
 
@@ -604,7 +604,7 @@ word_dict = {
 freq_list = [(['ah','mah'],3), (['rah'],2)]
 ```
 
-## الشريحة 36: finding words with frequency greater than x=1
+## Slide 36: **finding words with frequency greater than x=1**
 
 - أعلى تكرار صار الآن أصغر من `x=2`، فتوقّف.
 
@@ -622,7 +622,7 @@ freq_list = [(['ah','mah'],3), (['rah'],2)]
 
 **ملاحظة المترجم:** الشرائح من 30 إلى 36 تعرض حالة القاموس قبل وبعد كل خطوة؛ النص المستخرَج من الملف يضع سطور القاموس المتبقّية في نهاية الشريحة بعد رقمها، وقد رُتّبت هنا لتُقرأ في تسلسلها المنطقي.
 
-## الشريحة 37: **leveraging dict properties (الاستفادة من خواص القاموس)**
+## Slide 37: **leveraging dict properties (الاستفادة من خواص القاموس)**
 مع رابط إلى Python Tutor:
 
 ```python
@@ -639,7 +639,7 @@ def occurs_often(word_dict, x):
     return freq_list
 ```
 
-## الشريحة 38: **some observations (بعض الملاحظات)**
+## Slide 38: **some observations (بعض الملاحظات)**
 - تحويل **string (السلسلة)** إلى قائمة كلمات يتيح استخدام دوال القوائم:
   - استُخدم `words_list = song_words.split()`.
 - المرور على القائمة يمرّ بشكل طبيعي من بنية القوائم:
@@ -651,7 +651,7 @@ def occurs_often(word_dict, x):
   - استُخدم `del(word_dict[word])`.
 - أعدنا استخدام دوال كتبناها من قبل!
 
-## الشريحة 39: **summary (الخلاصة)**
+## Slide 39: **summary (الخلاصة)**
 - القواميس تحتوي مُدخَلات تربط مفتاحًا بقيمة.
 - المفاتيح كائنات **immutable/hashable (غير قابلة للتغيير/قابلة للتجزئة)** و**unique (فريدة)**.
 - القيم يمكن أن تكون أي كائن.
@@ -659,7 +659,7 @@ def occurs_often(word_dict, x):
   - **Implementation-wise (من ناحية التنفيذ)**.
   - **Runtime-wise (من ناحية زمن التشغيل)**.
 
-## الشريحة 40: MIT OpenCourseWare
+## Slide 40: **MIT OpenCourseWare**
 
 شريحة الختام: شعار MIT OpenCourseWare مع الروابط الرسمية:
 

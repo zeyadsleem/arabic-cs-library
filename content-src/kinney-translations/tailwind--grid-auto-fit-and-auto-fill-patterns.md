@@ -2,22 +2,22 @@
 title: "أنماط auto-fit وauto-fill"
 ---
 
-يتيح Tailwind CSS تحكمًا دقيقًا في تخطيطات الشبكة. ورغم أن أعداد الأعمدة الثابتة (`grid-cols-4`) والشبكات الفرعية (`grid-cols-subgrid`) مفيدة، فإن بعض التصاميم تحتاج إلى شبكات تعدّل عدد الأعمدة تلقائيًا بحسب المساحة المتاحة وحجم المحتوى. وهنا تُستخدم نمطا `auto-fit` و`auto-fill` في CSS Grid.
+يتيح Tailwind CSS تحكمًا دقيقًا في تخطيطات **grid (الشبكة)**. ورغم أن أعداد الـ **columns (الأعمدة)** الثابتة (`grid-cols-4`) والـ **subgrids (الشبكات الفرعية)** (`grid-cols-subgrid`) مفيدة، فإن بعض التصاميم تحتاج إلى grids تعدّل عدد الـ columns تلقائيًا بحسب المساحة المتاحة وحجم المحتوى. وهنا تُستخدم نمطا `auto-fit` و`auto-fill` في CSS Grid.
 
-## تحديد أحجام المسارات ديناميكيًا بـ`auto-fill` و`auto-fit`
+## Dynamic Grid Track Sizing with `auto-fill` and `auto-fit` (تحديد أحجام مسارات الـ grid ديناميكيًا)
 
-تعرّف دالة `repeat()` في CSS Grid، مع الكلمتين المفتاحيتين `auto-fill` و`auto-fit`، قوائم مسارات ديناميكية. وبخلاف أعداد الأعمدة الثابتة (مثل `repeat(4, 1fr)`)، تنشئ هاتان الكلمتان بقدر ما يتّسع في الحاوية من أعمدة، انطلاقًا من حجم مسار محدّد.
+تعرّف دالة `repeat()` في CSS Grid، مع الكلمتين المفتاحيتين `auto-fill` و`auto-fit`، قوائم **tracks (مسارات)** ديناميكية. وبخلاف أعداد الـ columns الثابتة (مثل `repeat(4, 1fr)`)، تنشئ هاتان الكلمتان بقدر ما يتّسع في الحاوية من columns، انطلاقًا من حجم مسار محدّد.
 
-### فهم `auto-fill` و`auto-fit`
+### Understanding `auto-fill` and `auto-fit` (فهم النمطين)
 
-- **`auto-fill`**: يملأ الصف بقدر ما يتّسع من أعمدة. تبقى المساحة المتبقّية فارغة، لكن المسارات تُنشأ، وقد ينتج عن ذلك أعمدة فارغة إذا لم تملأها العناصر.
-- **`auto-fit`**: يشبه `auto-fill`، لكنه بعد وضع العناصر يطوي المسارات الفارغة إن تبقّى مساحة. وهذا يسمح للعناصر بالتمدد وملء عرض الحاوية، حتى مع وجود عناصر أقل من الحد الأقصى الممكن للمسارات.
+- **`auto-fill`**: يملأ الصف بقدر ما يتّسع من columns. تبقى المساحة المتبقّية فارغة، لكن الـ tracks تُنشأ، وقد ينتج عن ذلك أعمدة فارغة إذا لم تملأها العناصر.
+- **`auto-fit`**: يشبه `auto-fill`، لكنه بعد وضع العناصر يطوي الـ tracks الفارغة إن تبقّى مساحة. وهذا يسمح للعناصر بالتمدد وملء عرض الحاوية، حتى مع وجود عناصر أقل من الحد الأقصى الممكن للمسارات.
 
-يُستخدم كلاهما غالبًا مع `minmax(<min>, <max>)` لتحديد أحجام المسارات. والنمط الشائع هو `minmax(<min-width>, 1fr)`، إذ ينشئ مسارات عرضها `<min-width>` على الأقل، وهي تنمو لتتقاسم المساحة المتبقّية بالتساوي (`1fr`).
+يُستخدم كلاهما غالبًا مع `minmax(<min>, <max>)` لتحديد أحجام الـ tracks. والنمط الشائع هو `minmax(<min-width>, 1fr)`، إذ ينشئ tracks عرضها `<min-width>` على الأقل، وهي تنمو لتتقاسم المساحة المتبقّية بالتساوي (`1fr`).
 
-## تنفيذ auto-fit وauto-fill في Tailwind CSS
+## Implementing Auto-fit and Auto-fill in Tailwind CSS (تنفيذ النمطين في Tailwind)
 
-لا توفّر Tailwind أدوات مخصّصة باسم `grid-cols-auto-fit` أو `grid-cols-auto-fill`. لكنها تدعم قيم CSS المخصّصة عبر صيغة القيم العشوائية: `grid-cols-[<value>]` و`grid-rows-[<value>]`.
+لا توفّر Tailwind **utilities (أدوات)** مخصّصة باسم `grid-cols-auto-fit` أو `grid-cols-auto-fill`. لكنها تدعم قيم CSS المخصّصة عبر صيغة **arbitrary values (القيم العشوائية)**: `grid-cols-[<value>]` و`grid-rows-[<value>]`.
 
 ```css
 @theme {
@@ -28,7 +28,7 @@ title: "أنماط auto-fit وauto-fill"
 
 تتيح هذه الصيغة استخدام `repeat()` الأصلية في CSS مع `auto-fill` أو `auto-fit`.
 
-### استخدام `auto-fill`
+### Using `auto-fill` (استخدام `auto-fill`)
 
 لإنشاء شبكة تملأ المساحة بالعناصر، مع احتمال ترك مساحة فارغة:
 
@@ -46,11 +46,11 @@ title: "أنماط auto-fit وauto-fill"
 </div>
 ```
 
-يصبح `grid-cols-[repeat(auto-fill,_minmax(200px,_1fr))]` هو `grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));`. ويكون عرض الأعمدة `200px` على الأقل، وهي تنمو لتملأ المساحة. وقد تترك العناصر الأقل من عدد الأعمدة المتّسع لها فجوات بصرية.
+يصبح `grid-cols-[repeat(auto-fill,_minmax(200px,_1fr))]` هو `grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));`. ويكون عرض الـ columns `200px` على الأقل، وهي تنمو لتملأ المساحة. وقد تترك العناصر الأقل من عدد الـ columns المتّسع لها **gaps (فجوات)** بصرية.
 
-### استخدام `auto-fit`
+### Using `auto-fit` (استخدام `auto-fit`)
 
-للشبكات التي تتمدّد فيها العناصر لتملأ عرض الحاوية عبر طي المسارات الفارغة:
+للشبكات التي تتمدّد فيها العناصر لتملأ عرض الحاوية عبر طي الـ tracks الفارغة:
 
 *استخدام auto-fit — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/9ffc3c243e73418cc2a55e0e25101abc7aa2ee4c1a541fd7cf093d16dbe70ddf.html)*
 
@@ -63,9 +63,9 @@ title: "أنماط auto-fit وauto-fill"
 </div>
 ```
 
-يصبح `grid-cols-[repeat(auto-fit,_minmax(200px,_1fr))]` هو `grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));`. وإذا لم تتّسع عدد أقل من العناصر عند العرض الأدنى، فإن `auto-fit` يطوي المسارات غير المستخدمة، ما يتيح للعناصر القائمة أن تنمو. وهو مفيد للبطاقات أو المعارض المستجيبة.
+يصبح `grid-cols-[repeat(auto-fit,_minmax(200px,_1fr))]` هو `grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));`. وإذا لم تتّسع عدد أقل من العناصر عند العرض الأدنى، فإن `auto-fit` يطوي الـ tracks غير المستخدمة، ما يتيح للعناصر القائمة أن تنمو. وهو مفيد للبطاقات أو المعارض المستجيبة.
 
-### المرونة مع القيم العشوائية
+### Flexibility with Arbitrary Values (المرونة باستخدام القيم التعسّفية)
 
 عرّف قيم `minmax` بأي وحدة في CSS أو متغيّرات CSS.
 
@@ -81,11 +81,11 @@ title: "أنماط auto-fit وauto-fill"
 </div>
 ```
 
-يتيح هذا التحكم الديناميكي في الحد الأدنى لعرض العمود عبر متغيّرات CSS (المضبوطة في CSS أو في `@theme` الخاص بـTailwind 4+).
+يتيح هذا التحكم الديناميكي في الحد الأدنى لعرض الـ column عبر CSS **variables (متغيّرات)** (المضبوطة في CSS أو في `@theme` الخاص بـTailwind 4+).
 
-### القيم العشوائية والاختصار الخاص بمتغيّرات CSS
+### Arbitrary Values and CSS Variables Shorthand (القيم العشوائية واختصار متغيّرات CSS)
 
-تقدّم Tailwind الاختصار `grid-cols-(<custom-property>)` للقيم العشوائية التي هي متغيّرات CSS فحسب. فإذا احتوى متغيّر CSS على دالة `repeat()` كاملة، فيمكن استخدام هذا الاختصار.
+تقدّم Tailwind الاختصار `grid-cols-(<custom-property>)` للـ arbitrary values التي هي CSS variables فحسب. فإذا احتوى CSS variable على دالة `repeat()` كاملة، فيمكن استخدام هذا الاختصار.
 
 ```css
 /* In main CSS, potentially within @theme */
@@ -104,10 +104,10 @@ title: "أنماط auto-fit وauto-fill"
 </div>
 ```
 
-يعتمد هذا على وجود `--auto-grid-cols` معرَّفًا،ربما في سمة Tailwind لديك عبر `@theme`. وتصبح متغيّرات السمة متغيّرات CSS عادية.
+يعتمد هذا على وجود `--auto-grid-cols` معرَّفًا،ربما في سمة Tailwind لديك عبر `@theme`. وتصبح متغيّرات السمة CSS variables عادية.
 
-### الدعم في المحرّر
+### Editor Support (الدعم في المحرّر)
 
-يساعدك امتداد Tailwind CSS IntelliSense لـVS Code مع تعريفات الشبكات العشوائية المعقّدة، إذ يوفّر الإكمال التلقائي وتلوين الصياغة ومعاينات عند التحويم.
+يساعدك امتداد Tailwind CSS IntelliSense لـVS Code مع تعريفات الـ grid العشوائية المعقّدة، إذ يوفّر الإكمال التلقائي وتلوين الصياغة ومعاينات عند التحويم.
 
-خلاصةً، ورغم أن Tailwind لا يملك أصناف `auto-fit` أو `auto-fill` صريحة، فإن صيغة القيم العشوائية في `grid-cols` و`grid-rows` تتيح استخدام أنماط CSS Grid الأصلية هذه لتخطيطات ديناميكية ومستجيبة.
+خلاصةً، ورغم أن Tailwind لا يملك أصناف `auto-fit` أو `auto-fill` صريحة، فإن صيغة arbitrary values في `grid-cols` و`grid-rows` تتيح استخدام أنماط CSS Grid الأصلية هذه لتخطيطات ديناميكية ومستجيبة.

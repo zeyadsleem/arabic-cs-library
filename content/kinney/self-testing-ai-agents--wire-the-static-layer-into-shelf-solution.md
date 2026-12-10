@@ -6,9 +6,9 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/wire-the-static-
 
 هذا أطول مختبر وأطول حل. مشروع Shelf الأولي الحالي أصغر عمدًا، لذا هذا الحل هو النسخة القابلة للنسخ من الطبقة الساكنة التي تضيفها أثناء المختبر. سأستعرض كل جزء بالترتيب، وأعرض الملف الذي يجب إنشاؤه أو توسيعه، وأشرح السبب، وأعطيك الأوامر التي تثبت أنه يعمل.
 
-## ما يجب إضافته
+## What to add (ما يجب إضافته)
 
-### الجزء 1: قواعد ESLint المخصصة
+### Part 1: custom ESLint rules (الجزء 1: قواعد ESLint المخصصة)
 
 افتح `eslint.config.js`. بعد كتل إعداد Svelte/TypeScript/Prettier القياسية، توجد كتلتان من `no-restricted-syntax`.
 
@@ -78,7 +78,7 @@ npm run lint 2>&1 | grep "waitForTimeout is banned"
 git checkout tests/smoke.spec.ts
 ```
 
-### الجزء 2: الوضع الصارم في TypeScript
+### Part 2: strict mode in TypeScript (الجزء 2: الوضع الصارم في TypeScript)
 
 افتح `tsconfig.json`. كتلة `compilerOptions`:
 
@@ -106,7 +106,7 @@ git checkout tests/smoke.spec.ts
 npm run typecheck
 ```
 
-### الجزء 3: كشف الشيفرة الميتة باستخدام knip
+### Part 3: dead-code detection with knip (الجزء 3: كشف الشيفرة الميتة باستخدام knip)
 
 افتح `knip.json`:
 
@@ -135,7 +135,7 @@ npm run typecheck
 npm run knip
 ```
 
-### الجزء 4: Lefthook
+### Part 4: Lefthook (الجزء 4: Lefthook)
 
 ملف واحد. افتح `lefthook.yml` في جذر المستودع:
 
@@ -176,7 +176,7 @@ npx lefthook run pre-commit
 npx lefthook run pre-push
 ```
 
-### الجزء 5: فحص الأسرار باستخدام gitleaks
+### Part 5: secret scanning with gitleaks (الجزء 5: فحص الأسرار باستخدام gitleaks)
 
 افتح `scripts/run-gitleaks-staged.ts`. بحسب إصدار gitleaks المثبّت لديك، قد يفوت `gitleaks git --staged` الملفات المضافة حديثًا؛ وهذا السكربت الغلافي يزيل ذلك الغموض. فهو يُجسّد فهرس git المرحّل في دليل مؤقت، ويشغّل `gitleaks dir` عليه، ثم ينظّف.
 
@@ -211,11 +211,11 @@ npx tsx scripts/run-gitleaks-staged.ts
 # A real secret is caught (stage a file with a secret-shaped string, run the script, unstage)
 ```
 
-### الجزء 6: تحديث CLAUDE.md
+### Part 6: updating CLAUDE.md (الجزء 6: تحديث CLAUDE.md)
 
 ملف `CLAUDE.md` الأولي في Shelf يسرد فقط حلقة المشروع الأولي الأصغر: `npm run typecheck` و`npm run lint` و`npm run test`. وهذا المختبر هو حيث توسّعه. أضف أقسام الطبقة الساكنة الآن: سمِّ `knip.json` و`lefthook.yml` و`.gitleaks.toml` و`scripts/run-gitleaks-staged.ts` صراحةً، وأضف `npm run knip` / `npm run pre-push` إلى قصة «تم»، وأبقِ قسم «لا تفعل» يحظر `@ts-expect-error` و`eslint-disable` و`--no-verify`.
 
-## ما لا يزال عليك تشغيله
+## What you still need to run (ما لا يزال عليك تشغيله)
 
 كل أمر تحقق، جزءًا بجزء:
 
@@ -251,7 +251,7 @@ npm run typecheck && npm run lint && npm run knip && npm run test
 
 يجب أن تخرج الأربعة جميعًا بالرمز صفر بمجرد أن تنتهي من مرور الطبقة الساكنة.
 
-## أنماط تستحق الاحتفاظ بها
+## Patterns worth keeping (أنماط تستحق الاحتفاظ بها)
 
 - **رمّز القرارات كقواعد، لا كتعليقات.** محدِّد ESLint الذي يحظر `waitForTimeout` يُفعَّل عند كل حفظ. أما تعليق في `CLAUDE.md` يقول «لا تستخدم `waitForTimeout`» فيُفعَّل عندما يصادف أن يقرأه الوكيل. كلاهما مفيد. لكن قاعدة التحقق النصي *موثوقة*.
 - **حدّد نطاق الحظر.** قاعدة `waitForTimeout` تنطبق على ملفات الاختبار فقط. وقاعدة `networkidle` تنطبق عالميًا. وقاعدة `userId` تنطبق عالميًا. فكل حظر محصور حيث يكون النمط خطيرًا فعلًا، لا حيث يكون ممكنًا نظريًا.
@@ -260,7 +260,7 @@ npm run typecheck && npm run lint && npm run knip && npm run test
 - **الخطافات تأمين رخيص.** كتلة ما قبل الإيداع في Lefthook تعمل في أقل من ثانيتين في إيداع نموذجي — ESLint وPrettier وفحص الأسرار كلها تعمل على التوازي على الملفات المرحّلة. ويضيف خطاف ما قبل الدفع نحو خمس عشرة ثانية لفحص الأنواع وknip واختبارات الوحدة. والتكلفة ضئيلة. أما البديل — اكتشاف خطأ التحقق النصي في CI بعد عشر دقائق — فليس كذلك.
 - **سكربت gitleaks حل وسط عملي.** تجسيد الفهرس المرحّل في دليل مؤقت أكثر موثوقية من أي من أعلام الملفات المرحّلة التي قدّمها gitleaks عبر الإصدارات. وعندما يستقر سلوك المنبع، يمكنك التبسيط. وحتى ذلك الحين، السكربت يعمل.
 
-## قراءات إضافية
+## Additional reading (قراءات إضافية)
 
 - [مختبر: توصيل الطبقة الساكنة بـ Shelf](https://stevekinney.com/courses/self-testing-ai-agents/lab-wire-the-static-layer-into-shelf)
 - [الطبقة الساكنة كطبقة أساس](https://stevekinney.com/courses/self-testing-ai-agents/the-static-layer-as-underlayment)

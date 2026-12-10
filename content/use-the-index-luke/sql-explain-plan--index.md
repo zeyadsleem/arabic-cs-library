@@ -1,5 +1,5 @@
 ---
-title: "خطط التنفيذ"
+title: "Execution Plans (خطط التنفيذ)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/explain-plan
 
 وخطة التنفيذ هي أول ما تبحث فيه عند البحث عن سبب بطء العبارات. وتشرح الأقسام التالية كيفية استرجاع خطة تنفيذ وقراءتها لتحسين الأداء في قواعد بيانات مختلفة.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[Db2 (LUW)](/book/use-the-index-luke/sql-explain-plan-db2/index)* : *[الاسترجاع](/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index)* • *[العمليات](/book/use-the-index-luke/sql-explain-plan-db2-operations/index)* • *[مُسندات الوصول مقابل الترشيح](/book/use-the-index-luke/sql-explain-plan-db2-filter-predicates/index)*
 2. *[MySQL](/book/use-the-index-luke/sql-explain-plan-mysql/index)* : *[الاسترجاع](/book/use-the-index-luke/sql-explain-plan-mysql-getting-an-execution-plan/index)* • *[العمليات](/book/use-the-index-luke/sql-explain-plan-mysql-operations/index)* • *[مُسندات الوصول مقابل الترشيح](/book/use-the-index-luke/sql-explain-plan-mysql-access-filter-predicates/index)*

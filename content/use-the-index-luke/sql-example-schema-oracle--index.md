@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة Oracle"
+title: "Oracle Example Scripts (سكربتات أمثلة Oracle)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle
 ---
 
 السكربتات الواردة في هذا الملحق جاهزة للتشغيل وقد اختُبرت على قاعدة بيانات Oracle الإصدار 11gR2. وستعمل معظم الأمثلة على 10g أيضاً.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-oracle-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-oracle-performance-testing-scalability/index)*

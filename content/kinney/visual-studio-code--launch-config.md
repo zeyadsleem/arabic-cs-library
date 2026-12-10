@@ -17,7 +17,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 
 يحتوي كل كائن إعداد داخل مصفوفة `configurations` على مجموعة خصائص تتحكّم في عملية التنقيح. وهذه تفصيلات لأهمّها:
 
-## `type` (مطلوب)
+## `type` (Required) (مطلوب)
 
 تحدّد نوع المُنقّح المستخدَم. ويتحدّد ذلك عادةً عبر الإضافة التي ثبّتها للغة البرمجة التي تعمل بها.
 
@@ -37,7 +37,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "type": "node"
 ```
 
-## `request` (مطلوب)
+## `request` (Required) (مطلوب)
 
 تحدّد ما إذا كان Visual Studio Code سـ*يشغّل* عملية جديدة أم *سيرفق* بعملية قائمة قيد التشغيل.
 
@@ -48,7 +48,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "request": "launch" // Or "attach"
 ```
 
-## `name` (مطلوب)
+## `name` (Required) (مطلوب)
 
 اسم ودّي لهذا الإعداد. ويظهر هذا الاسم في القائمة المنسدلة في عرض Debug، ليتيح لك اختيار الإعداد الذي تريد تشغيله. فاختر أسماءً وصفية!
 
@@ -56,7 +56,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "name": "Run Main Script"
 ```
 
-## `program` (مطلوب غالبًا مع `launch`)
+## `program` (Often Required for `launch`) (مطلوب غالبًا مع `launch`)
 
 يحدّد *نقطة الدخول* لتطبيقك — أي الملف الذي ينبغي أن يشغّله Visual Studio Code عند بدء التنقيح. وهو عادةً مسار نسبي من جذر مساحة العمل.
 
@@ -66,7 +66,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 
 **ملاحظة:** متغيّر `${workspaceFolder}` يُحلّ تلقائيًا إلى الدليل الجذر لمشروعك.
 
-## `args` (اختياري)
+## `args` (Optional) (اختياري)
 
 مصفوفة من الوسائط النصية التي تُمرَّر إلى تطبيقك عند تشغيله. وهي الوسائط نفسها التي كنت ستقدّمها على سطر الأوامر.
 
@@ -74,7 +74,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "args": ["--config", "config.json", "--verbose"]
 ```
 
-## `cwd` (اختياري)
+## `cwd` (Optional) (اختياري)
 
 يحدّد *دليل العمل الحالي* لتطبيقك عند تشغيله. وإن لم يُحدَّد، فالقيمة الافتراضية هي `${workspaceFolder}`. وهذا مهم إذا كان تطبيقك يعتمد على مسارات نسبية للوصول إلى الملفات.
 
@@ -82,7 +82,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "cwd": "${workspaceFolder}/data"
 ```
 
-## `env` (اختياري)
+## `env` (Optional) (اختياري)
 
 كائن يعرّف *متغيّرات البيئة* التي تُضبط لعملية تطبيقك. وهذا بالغ الأهمية لضبط سلوك تطبيقك أثناء التنقيح.
 
@@ -93,7 +93,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 }
 ```
 
-## `envFile` (اختياري)
+## `envFile` (Optional) (اختياري)
 
 يحدّد مسار ملف `.env` لتحميل متغيّرات البيئة من ملف.
 
@@ -101,7 +101,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "envFile": "${workspaceFolder}/.env"
 ```
 
-## `console` (اختياري)
+## `console` (Optional) (اختياري)
 
 يحدّد أين يظهر مخرَج تطبيقك (مثل عبارات `console.log`).
 
@@ -114,7 +114,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "console": "integratedTerminal"
 ```
 
-## `preLaunchTask` (اختياري)
+## `preLaunchTask` (Optional) (اختياري)
 
 يحدّد اسم مهمة في Visual Studio Code (معرّفة في `tasks.json`) تُنفَّذ *قبل* بدء المُنقّح. وهذا مفيد جدًا لأتمتة خطوات البناء، أو ترجمة الشيفرة، أو تشغيل الخدمات التي يعتمد عليها التطبيق.
 
@@ -124,7 +124,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 
 - **ملاحظة:** يجب أن تكون لديك مهمة مقابلة معرّفة في ملف `.vscode/tasks.json`.
 
-## `postDebugTask` (اختياري)
+## `postDebugTask` (Optional) (اختياري)
 
 يشبه `preLaunchTask`، لكنه ينفّذ مهمة *بعد* انتهاء جلسة التنقيح. ويمكن استخدامه للتنظيف، أو إيقاف الخدمات، وما إلى ذلك.
 
@@ -132,7 +132,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "postDebugTask": "stop-server"
 ```
 
-## `sourceMaps` (اختياري، لكنه *مُوصى به بشدة* مع كثير من اللغات)
+## `sourceMaps` (Optional, But *highly* Recommended for Many languages) (اختياري، لكنه *مُوصى به بشدة* مع كثير من اللغات)
 
 يتحكّم في ما إذا كان Visual Studio Code يستخدم *خرائط المصدر* (source maps) للربط بين شيفرتك المصدرية والشيفرة التي تُنفَّذ فعليًا. وخرائط المصدر *ضرورية* لتنقيح اللغات التي تُترجَم أو تُحوَّل (مثل TypeScript، وJavaScript مع Babel، وSass، وغيرها). فعند ترجمة TypeScript إلى JavaScript، يمكن للمترجم أن يُنشئ ملف `.js.map` (وهو خريطة المصدر) إلى جانب ملف `.js`. وتخبر هذه الخريطة المُنقّح كيف يربط أسطر الشيفرة في JavaScript المترجَمة بشيفرة TypeScript الأصلية.
 
@@ -143,7 +143,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "sourceMaps": true
 ```
 
-## `skipFiles` (اختياري)
+## `skipFiles` (Optional) (اختياري)
 
 مصفوفة من أنماط glob تحدّد الملفات أو المجلدات التي ينبغي أن *يتخطّاها* المُنقّح عند التقدّم سطرًا بسطر في الشيفرة. وهذا مفيد للغاية لتجنّب الدخول إلى شيفرة المكتبات (مثل وحدات Node.js الأساسية أو مكتبات الطرف الثالث).
 
@@ -156,7 +156,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 
 النمط `"<node_internals>/**"` نمط خاص يطابق الملفات الداخلية في Node.js.
 
-## `outFiles` (اختياري)
+## `outFiles` (Optional) (اختياري)
 
 مصفوفة من أنماط glob تخبر المُنقّح بمكان الملفات *المُولَّدة* (مثل ملفات JavaScript المترجَمة من TypeScript). ويُستخدم هذا غالبًا مع `sourceMaps`.
 
@@ -166,7 +166,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 
 **ملاحظة:** كثيرًا ما تضبط إضافات اللغات خاصية `outFiles` تلقائيًا استنادًا إلى إعدادات مشروعك (مثل `tsconfig.json` في TypeScript).
 
-## `runtimeExecutable` (اختياري)
+## `runtimeExecutable` (Optional) (اختياري)
 
 يحدّد المسار المطلق إلى ملف تنفيذي ينبغي استخدامه. فمثلًا، إذا احتجت إلى استخدام إصدار محدّد من Node.
 
@@ -174,7 +174,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 "runtimeExecutable": "/Users/me/.nvm/versions/node/v16.14.0/bin/node"
 ```
 
-## نوع الطلب `attach` (خصائص خاصة)**
+## `attach` Request Type (Specific Properties)** (نوع الطلب `attach` (خصائص خاصة)**)
 
 عند استخدام `request: "attach"`، تختلف بعض الخصائص أو يتغيّر معناها:
 
@@ -185,11 +185,11 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 - **`localRoot` (اختياري):** جذر المصدر المحلي للتنقيح عن بُعد. ويساعد هذا Visual Studio Code في العثور على ملفات المصدر إذا كانت المسارات على الجهاز البعيد مختلفة.
 - **`remoteRoot` (اختياري):** جذر المصدر البعيد للتنقيح عن بُعد.
 
-## أمثلة على الإعدادات
+## Example Configurations (أمثلة على الإعدادات)
 
 فيما يلي بعض إعدادات `launch.json` الشائعة لسيناريوهات مختلفة:
 
-### Node.js (تشغيل)
+### Node.js (Launch) (تشغيل)
 
 ```json
 {
@@ -208,7 +208,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 }
 ```
 
-### Node.js (الإرفاق بعملية)
+### Node.js (Attach To Process) (الإرفاق بعملية)
 
 ```json
 {
@@ -225,7 +225,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 }
 ```
 
-### Python (تشغيل)
+### Python (Launch) (تشغيل)
 
 ```json
 {
@@ -242,7 +242,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 }
 ```
 
-## Chrome (تشغيل — تنقيح JavaScript على جهة العميل)
+## Chrome (Launch - Debugging Client-Side JavaScript) (تشغيل — تنقيح JavaScript على جهة العميل)
 
 ```json
 {
@@ -259,7 +259,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 }
 ```
 
-## الإعدادات المركّبة
+## Compound Configurations (الإعدادات المركّبة)
 
 تتيح لك الإعدادات المركّبة تشغيل عدّة إعدادات تنقيح في آنٍ واحد. وهذا مفيد بشكل خاص في السيناريوهات المعقّدة، مثل تشغيل خادم للجهة الخلفية وتطبيق للجهة الأمامية في الوقت نفسه. وتعريف الإعداد المركّب يكون بإضافة مصفوفة `compounds` في جذر ملف `launch.json`. ويحدّد كل إعداد مركّب اسمًا ومصفوفة من الإعدادات التي تُشغَّل معًا.
 
@@ -274,7 +274,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 
 > **استخدم الإعدادات المركّبة لتبسيط سير عمل تنقيح العمليات المتعدّدة من دون الحاجة إلى تشغيل كل إعداد يدويًا.**
 
-## استخدام متغيّرات التنقيح
+## Using Debug Variables (استخدام متغيّرات التنقيح)
 
 يدعم Visual Studio Code مجموعة من المتغيّرات المعرّفة مسبقًا داخل `launch.json`، مثل `${workspaceFolder}` و`${file}` و`${env:VARIABLE_NAME}`. وتتيح لك هذه المتغيّرات كتابة إعدادات ديناميكية تتلاءم مع بيئتك. فمثلًا، يُحلّ `${workspaceFolder}` دائمًا إلى جذر مشروعك، مما يجعل إعدادك قابلًا للنقل بين الأجهزة المختلفة.
 
@@ -284,7 +284,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 
 > **استفد من هذه المتغيّرات لإنشاء إعدادات تشغيل مرنة تتكيّف تلقائيًا مع تغيّرات بنية مساحة عملك.**
 
-## إجراء جاهزية الخادم
+## Server Ready Action (إجراء جاهزية الخادم)
 
 عند تنقيح تطبيقات الويب، يلزمك غالبًا انتظار أن يصبح خادم التطوير جاهزًا للعمل بالكامل قبل إرفاق المُنقّح. وتتيح لك خاصية `serverReadyAction` تحديد نمط تراقبه في المخرَج. وما إن يُكتشف النمط حتى يمكن لـ VS Code أن يفتح عنوان URL تلقائيًا أو يرفق المُنقّح.
 

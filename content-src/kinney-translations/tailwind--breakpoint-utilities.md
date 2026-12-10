@@ -2,9 +2,9 @@
 title: "أدوات نقاط التوقف"
 ---
 
-تستخدم Tailwind نهج «الجوال أولًا»: الأدوات بلا بادئة تنطبق على كل المقاسات، والأدوات ذات البادئة تنطبق من نقطة التوقف تلك فصاعدًا.
+تستخدم Tailwind نهج «الجوال أولًا»: الـ **utilities (الأدوات)** بلا بادئة تنطبق على كل المقاسات، والـ utilities ذات البادئة تنطبق من **breakpoint (نقطة التوقف)** تلك فصاعدًا.
 
-## نقاط التوقف الافتراضية
+## Default Breakpoints (نقاط التوقف الافتراضية)
 
 - `sm`: من 640px وما فوق
 - `md`: من 768px وما فوق
@@ -12,7 +12,7 @@ title: "أدوات نقاط التوقف"
 - `xl`: من 1280px وما فوق
 - `2xl`: من 1536px وما فوق
 
-## الاستخدام الأساسي
+## Basic Usage (الاستخدام الأساسي)
 
 *الاستخدام الأساسي — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/a6c7ba15ac0f1fb23100cf9b826687f4d73c8c64a73c68430d69ac460e6b6e92.html)*
 
@@ -27,11 +27,11 @@ title: "أدوات نقاط التوقف"
 <div class="block lg:hidden">Hidden on large screens</div>
 ```
 
-## استهداف النطاقات
+## Targeting Ranges (استهداف النطاقات)
 
-### صيغ الحد الأقصى للعرض
+### Maximum Width Variants (صيغ الحد الأقصى للعرض)
 
-استخدم `max-*` لتطبيق الأنماط دون نقطة توقف:
+استخدم `max-*` لتطبيق الأنماط دون breakpoint:
 
 *صيغ الحد الأقصى للعرض — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7c688b6a5bfcad03184b34e10cc0e9c6d5431765f56cf9926afe17f2441647e4.html)*
 
@@ -43,7 +43,7 @@ title: "أدوات نقاط التوقف"
 <div class="hidden max-lg:hidden md:block">Visible between 768px-1024px</div>
 ```
 
-### التكديس للنطاقات
+### Stacking for Ranges (التكديس للنطاقات)
 
 *التكديس للنطاقات — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/a71b4079ae617b7def170a51956da3a391c2b2538b6959259b811c1f917469ad.html)*
 
@@ -52,9 +52,9 @@ title: "أدوات نقاط التوقف"
 <div class="md:max-lg:bg-blue-500">Blue background on medium screens only</div>
 ```
 
-## نقاط توقف عشوائية
+## Arbitrary Breakpoints (نقاط توقف عشوائية)
 
-نقاط توقف مخصّصة تُستخدم مرة واحدة:
+breakpoints مخصّصة تُستخدم مرة واحدة:
 
 *نقاط توقف عشوائية — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/cc56ebb0bce5b4f74c352a2aa0d7286606b37dec342d9c645859df6f4f86f8a1.html)*
 
@@ -69,9 +69,9 @@ title: "أدوات نقاط التوقف"
 <div class="min-[600px]:max-[900px]:bg-gray-100">Gray between 600-900px</div>
 ```
 
-## تخصيص نقاط التوقف
+## Customizing Breakpoints (تخصيص نقاط التوقف)
 
-عرّف نقاط توقف مخصّصة داخل `@theme`:
+عرّف breakpoints مخصّصة داخل `@theme`:
 
 ```css
 @import 'tailwindcss';
@@ -89,11 +89,11 @@ title: "أدوات نقاط التوقف"
 }
 ```
 
-## استعلامات الحاويات
+## Container Queries (استعلامات الحاويات)
 
 نسّق بحسب حجم الحاوية الأم لا بحسب إطار العرض:
 
-### استعلامات الحاويات الأساسية
+### Basic Container Queries (استعلامات الحاويات الأساسية)
 
 *استعلامات الحاويات الأساسية — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/0764db1c435470de16ea36bce5c4a4cbeefcffc1ad213cf9d332d462ab4ea66f.html)*
 
@@ -107,7 +107,7 @@ title: "أدوات نقاط التوقف"
 </div>
 ```
 
-### الحاويات المسمّاة
+### Named Containers (الحاويات المسمّاة)
 
 *الحاويات المسمّاة — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/77a4fc681bf6d3b786b9366f569db29c848cb325c365acddca7f879f1e8468dd.html)*
 
@@ -123,9 +123,9 @@ title: "أدوات نقاط التوقف"
 </div>
 ```
 
-### أحجام الحاويات
+### Container Sizes (أحجام الحاويات)
 
-نقاط توقف الحاويات الافتراضية تطابق نقاط توقف إطار العرض:
+container breakpoints الافتراضية تطابق breakpoints إطار العرض:
 
 - `@sm`: حاوية بعرض 640px
 - `@md`: حاوية بعرض 768px
@@ -140,7 +140,7 @@ title: "أدوات نقاط التوقف"
 }
 ```
 
-### استعلامات حاويات عشوائية
+### Arbitrary Container Queries (استعلامات حاويات عشوائية)
 
 *استعلامات حاويات عشوائية — المثال 7 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7b2008710754ff6269158c4af09ac0c6680ee80343055acbb6a1f25e4f518efb.html)*
 
@@ -150,9 +150,9 @@ title: "أدوات نقاط التوقف"
 </div>
 ```
 
-## أنماط استجابة معقّدة
+## Complex Responsive Patterns (أنماط استجابة معقّدة)
 
-### الدمج مع صيغ أخرى
+### Combining with Other Variants (الدمج مع صيغ أخرى)
 
 *الدمج مع صيغ أخرى — المثال 8 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7a2b468ecff5d64542dc0d8d1e130934f22c329515c01ea17a92fdc6834d2504.html)*
 
@@ -165,7 +165,7 @@ title: "أدوات نقاط التوقف"
 </button>
 ```
 
-### الطباعة المستجيبة
+### Responsive Typography (الطباعة المستجيبة)
 
 *الطباعة المستجيبة — المثال 9 — [افتح المثال](https://stevekinney.com/generated/playgrounds/0dd673cd2806f56d6da2f3a3a019524643de28fe03a4d84dbdafdea6f2db1a30.html)*
 
@@ -177,10 +177,10 @@ title: "أدوات نقاط التوقف"
 </div>
 ```
 
-## أفضل الممارسات
+## Best Practices (أفضل الممارسات)
 
 1. **ابدأ بالجوال أولًا** — ابنِ للشاشات الصغيرة وطوّر للأكبر
-2. **استخدم نقاط توقف دلالية** — طابق نقاط الانكسار الطبيعية في تصميمك
-3. **استخدم استعلامات الحاويات للمكوّنات** — أكثر قابلية للنقل من استعلامات إطار العرض
-4. **اختبر عند كل المقاسات** — لا تختبر عند نقاط التوقف الدقيقة فقط
-5. **تجنّب كثرة نقاط التوقف** — ثلاث أو أربع نقاط تكفي عادةً
+2. **استخدم breakpoints دلالية** — طابق نقاط الانكسار الطبيعية في تصميمك
+3. **استخدم container queries للمكوّنات** — أكثر قابلية للنقل من viewport queries
+4. **اختبر عند كل المقاسات** — لا تختبر عند الـ breakpoints الدقيقة فقط
+5. **تجنّب كثرة الـ breakpoints** — ثلاث أو أربع نقاط تكفي عادةً

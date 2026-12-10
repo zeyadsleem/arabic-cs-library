@@ -4,9 +4,9 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/in-utility"
 ---
 
-ينسّق تنويع `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* سلف. لا حاجة إلى صنف `group`!
+ينسّق **variant (تنويع)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**. لا حاجة إلى صنف `group`!
 
-## الاستخدام الأساسي {#basic-usage}
+## Basic Usage (الاستخدام الأساسي) {#basic-usage}
 
 *الاستخدام الأساسي — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/626687c96f03213893ec6242ce64858f1228f399bfb3eb7680e8018fab709830.html)*
 
@@ -19,9 +19,9 @@ source: "https://stevekinney.com/courses/tailwind/in-utility"
 </div>
 ```
 
-## الأنماط الشائعة
+## Common Patterns (الأنماط الشائعة)
 
-### تأثيرات التمرير المتداخلة
+### Nested hover effects (تأثيرات التمرير المتداخلة)
 
 *تأثيرات التمرير المتداخلة — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/85103b389955a8491e59c55d0c6911443b635666e5406aa32420cad9acc4257b.html)*
 
@@ -32,7 +32,7 @@ source: "https://stevekinney.com/courses/tailwind/in-utility"
 </article>
 ```
 
-### حالات تركيز حقول النماذج
+### Form field focus states (حالات تركيز حقول النماذج)
 
 *حالات تركيز حقول النماذج — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/686fc35f43b517b850ec9ec6c8fe9f00ab14792a39c5587faec0b473b7d47b3a.html)*
 
@@ -43,7 +43,7 @@ source: "https://stevekinney.com/courses/tailwind/in-utility"
 </label>
 ```
 
-## الفروق الجوهرية مقارنة بـ `group`
+## Key Differences from `group` (الفروق الجوهرية مقارنة بـ `group`)
 
 | الميزة | `group` | `in-*` |
 | --- | --- | --- |
@@ -51,13 +51,13 @@ source: "https://stevekinney.com/courses/tailwind/in-utility"
 | استهداف أب معيّن | نعم (بأسماء) | لا (أي أب) |
 | التحكّم الدقيق | أكثر دقّة | أقلّ دقّة |
 
-## متى تستخدم كلًا منهما
+## When to Use Each (متى تستخدم كلًا منهما)
 
 استخدم `in-*` عندما:
 
 - تريد تفاعلات بسيطة مع حالة الأب
 - لا تحتاج إلى التمييز بين آباء مختلفين
-- تريد ترميزًا (markup) أنظف
+- تريد **markup (ترميزًا)** أنظف
 
 استخدم `group` عندما:
 
@@ -65,9 +65,9 @@ source: "https://stevekinney.com/courses/tailwind/in-utility"
 - لديك عناصر تفاعلية متداخلة
 - تحتاج إلى مجموعات مسمّاة من أجل الوضوح
 
-## قابلية التركيب
+## Composability (قابلية التركيب)
 
-اجمعه مع تنويعات أخرى:
+اجمعه مع variants أخرى:
 
 *قابلية التركيب — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/9f564618d5f7ddd0f249fc6dbcb74021d815a748f8b6054a5892f15d81ec52e7.html)*
 

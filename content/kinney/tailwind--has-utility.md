@@ -19,7 +19,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 
 إنه مربع اختيار وتسمية أساسيان، لكن بأدوات `has-*` يمكننا جعل الحاوية كلها تستجيب بذكاء لحالة مربع الاختيار.
 
-## استجابة الحاوية الأساسية
+## The basic container response (استجابة الحاوية الأساسية)
 
 أولًا، لنجعل الحاوية تستجيب لحالة مربع الاختيار التابع لها.
 
@@ -42,7 +42,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 
 هذا مختلف جوهريًا عن أدوات `peer-*` — فبدلًا من أن يؤثر الأشقاء في بعضهم، يستجيب الآباء للأبناء.
 
-## حاويات التحقق من النماذج
+## Form validation containers (حاويات التحقق من النماذج)
 
 *حاويات التحقق من النماذج — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/139e27eb57f558a2d13c894608b86ad5234450e8a11535ebb280bf6456fdec87.html)*
 
@@ -78,7 +78,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 
 توفّر حاوية حقل النموذج كلها تغذية بصرية، لا حقل الإدخال وحده.
 
-## أنماط اختيار البطاقات
+## Card selection styles (أنماط اختيار البطاقات)
 
 لنبنِ بطاقات تفاعلية تستجيب لعناصر تحكم النماذج المتداخلة، وهي مثالية لجداول الأسعار أو اختيار الخيارات.
 
@@ -129,7 +129,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 
 مثالية لجداول الأسعار أو مقارنات الميزات أو أي واجهة اختيار متعددة الخيارات.
 
-## المحدّدات المركّبة والاستهداف
+## Compound selectors and targeting (المحدّدات المركّبة والاستهداف)
 
 تدعم أدوات `has-*` محدّدات CSS المركّبة لعلاقات أب-ابن متطورة.
 
@@ -187,7 +187,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 
 يوضّح هذا كيف يمكنك إنشاء حاويات واعية بالسياق تستجيب لعناصر تابعة مختلفة بشكل مختلف.
 
-## كشف حالة التنقل
+## Detecting navigation state (كشف حالة التنقل)
 
 تتفوّق أدوات `has-*` في إنشاء أنظمة تنقل ذكية تستجيب لتفاعل المستخدم.
 
@@ -225,7 +225,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 
 ينشئ هذا تنقلًا تستجيب فيه الأقسام كلها لحالات تفاعل المستخدم.
 
-## اختيار صفوف جدول البيانات
+## Selecting data-table rows (اختيار صفوف جدول البيانات)
 
 مثالي لواجهات الإدارة حيث تحتاج الصفوف كلها إلى الاستجابة لحالات الاختيار.
 
@@ -271,7 +271,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 
 ينشئ هذا واجهات اختيار بديهية توفّر فيها الصفوف كلها تغذية بصرية.
 
-## لوحة الإجراءات المجمّعة
+## The bulk-actions panel (لوحة الإجراءات المجمّعة)
 
 أنشئ لوحات إجراءات تظهر عند اختيار العناصر.
 
@@ -325,14 +325,14 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 - تعمل عبر عدة عناصر تابعة تلقائيًا
 - مثالية لواجهات التجارة الإلكترونية والإدارة
 
-## لماذا هذا أمر مهم حقًا™
+## Why this really matters (لماذا هذا أمر مهم حقًا)
 
 تمثّل أدوات `has-*` تحولًا جوهريًا في قدرات CSS:
 
 - **قبل `:has()`**: كانت علاقات الحالة بين الأب والابن تتطلب معالجة أحداث JavaScript وإدارة الأصناف يدويًا.
 - **مع `has-*`**: تعمل الأنماط التفاعلية المتطورة بـ CSS خالص.
 
-### المزايا الرئيسية
+### The main advantages (المزايا الرئيسية)
 
 - **الأداء**: لا حاجة إلى عبء JavaScript
 - **إمكانية الوصول**: تعمل بسلاسة مع عناصر تحكم النماذج الأصلية
@@ -341,7 +341,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 
 **دعم المتصفحات**: مدعومة في جميع المتصفحات الحديثة (Chrome 105+، Firefox 121+، Safari 15.4+).
 
-### تحديات
+### Challenges (تحديات)
 
 جرّب بناء هذه الاختلافات:
 
@@ -350,9 +350,9 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 
 تفتح أدوات `has-*` إمكانات جديدة قوية لإنشاء واجهات ذكية متجاوبة مع الحفاظ على HTML الدلالي والأداء الممتاز.
 
-## أمثلة
+## Examples (أمثلة)
 
-### حسب المحتوى
+### By content (حسب المحتوى)
 
 *حسب المحتوى — المثال 9 — [افتح المثال](https://stevekinney.com/generated/playgrounds/3d14dd57bce115859ae084370b72d5e03cec944faef1150447525523c3eb1643.html)*
 
@@ -367,7 +367,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 </article>
 ```
 
-## أنماط شائعة
+## Common patterns (أنماط شائعة)
 
 **مؤشرات التحقق من النماذج:**
 
@@ -385,7 +385,7 @@ source: "https://stevekinney.com/courses/tailwind/has-utility"
 </label>
 ```
 
-## فروق أساسية
+## Key differences (فروق أساسية)
 
 - **`has-*`** - ينسّق العنصر الذي يحتوي على الهدف
 - **`group-has-*`** - ينسّق العنصر التابع عندما يحتوي السلف على الهدف

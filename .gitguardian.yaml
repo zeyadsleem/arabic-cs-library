@@ -1,0 +1,8 @@
+# Generated JSON repeats its source page verbatim, so a string that looks like a
+# secret is reported twice: once where it lives and once in the build output made
+# from it. Only the generated tree is skipped. `content/` and `content-src/` keep
+# being scanned, because that is where a real secret would live.
+version: 2
+secret:
+  ignored_paths:
+    - 'src/lib/generated/**'
