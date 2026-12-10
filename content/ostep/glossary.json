@@ -4,6 +4,132 @@
   "updated": "2026-12-10",
   "terms": [
     {
+      "en": "B-trees",
+      "ar": "أشجار B",
+      "firstPage": "intro--index",
+      "firstSection": "2.4"
+    },
+    {
+      "en": "Belady’s anomaly",
+      "ar": "مفارقة بيلادي",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22.3"
+    },
+    {
+      "en": "CPU",
+      "ar": "المعالج",
+      "firstPage": "intro--index",
+      "firstSection": "2"
+    },
+    {
+      "en": "CPU counters",
+      "ar": "عدّادات المعالج",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.6"
+    },
+    {
+      "en": "CPU scheduler",
+      "ar": "مجدول المعالج",
+      "firstPage": "cpu-api--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "CPU virtualization",
+      "ar": "افتراضية المعالج",
+      "firstPage": "intro--index",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "DMA",
+      "ar": "الوصول المباشر إلى الذاكرة",
+      "firstPage": "file-devices--index",
+      "firstSection": "36.5"
+    },
+    {
+      "en": "FIFO",
+      "ar": "الوارد أولًا يخرج أولًا",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22.3"
+    },
+    {
+      "en": "Gantt chart",
+      "ar": "مخطّط جانت",
+      "firstPage": "cpu-sched--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "Hoare semantics",
+      "ar": "دلالات هور",
+      "firstPage": "threads-monitors--index",
+      "firstSection": "D.2"
+    },
+    {
+      "en": "I/O",
+      "ar": "إدخال وإخراج",
+      "firstPage": "intro--index",
+      "firstSection": "2.4"
+    },
+    {
+      "en": "LRU",
+      "ar": "الأقل استخدامًا مؤخرًا",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22.5"
+    },
+    {
+      "en": "MLFQ",
+      "ar": "قائمة الانتظار متعددة المستويات",
+      "firstPage": "cpu-sched-mlfq--index",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "Mesa semantics",
+      "ar": "دلالات Mesa",
+      "firstPage": "threads-monitors--index",
+      "firstSection": "D.4"
+    },
+    {
+      "en": "PID",
+      "ar": "معرّف العملية",
+      "firstPage": "intro--index",
+      "firstSection": "2.2"
+    },
+    {
+      "en": "RAID",
+      "ar": "المصفوفة المتكرّرة من الأقراص الرخيصة",
+      "firstPage": "file-raid--index",
+      "firstSection": "38"
+    },
+    {
+      "en": "SSL/TLS",
+      "ar": "SSL/TLS",
+      "firstPage": "security-distributed--index",
+      "firstSection": "57.5"
+    },
+    {
+      "en": "TLB",
+      "ar": "TLB",
+      "firstPage": "dialogue-vm--index",
+      "firstSection": "12"
+    },
+    {
+      "en": "TLB hit",
+      "ar": "إصابة في مخزن الترجمة المؤقت",
+      "firstPage": "vm-tlbs--index",
+      "firstSection": "19.1"
+    },
+    {
+      "en": "TLB miss",
+      "ar": "إخفاق في مخزن الترجمة المؤقت",
+      "firstPage": "vm-tlbs--index",
+      "firstSection": "19.1"
+    },
+    {
+      "en": "TRIM",
+      "ar": "TRIM",
+      "firstPage": "file-ssd--index",
+      "firstSection": "44.8"
+    },
+    {
       "en": "abstraction",
       "ar": "تجريدًا",
       "firstPage": "preface--index",
@@ -136,12 +262,6 @@
       "firstSection": "14.1"
     },
     {
-      "en": "B-trees",
-      "ar": "أشجار B",
-      "firstPage": "intro--index",
-      "firstSection": "2.4"
-    },
-    {
       "en": "base and bounds",
       "ar": "القاعدة والحدود",
       "firstPage": "vm-mechanism--index",
@@ -164,12 +284,6 @@
       "ar": "المعالجة بالدفعات",
       "firstPage": "intro--index",
       "firstSection": "2.6"
-    },
-    {
-      "en": "Belady’s anomaly",
-      "ar": "مفارقة بيلادي",
-      "firstPage": "vm-beyondphys-policy--index",
-      "firstSection": "22.3"
     },
     {
       "en": "best fit",
@@ -418,30 +532,6 @@
       "firstSection": "30.3"
     },
     {
-      "en": "CPU",
-      "ar": "المعالج",
-      "firstPage": "intro--index",
-      "firstSection": "2"
-    },
-    {
-      "en": "CPU counters",
-      "ar": "عدّادات المعالج",
-      "firstPage": "cpu-api--index",
-      "firstSection": "5.6"
-    },
-    {
-      "en": "CPU scheduler",
-      "ar": "مجدول المعالج",
-      "firstPage": "cpu-api--index",
-      "firstSection": "5.1"
-    },
-    {
-      "en": "CPU virtualization",
-      "ar": "افتراضية المعالج",
-      "firstPage": "intro--index",
-      "firstSection": "2.1"
-    },
-    {
       "en": "crash consistency",
       "ar": "الاتساق بعد الانهيار",
       "firstPage": "file-journaling--index",
@@ -592,12 +682,6 @@
       "firstSection": "57"
     },
     {
-      "en": "DMA",
-      "ar": "الوصول المباشر إلى الذاكرة",
-      "firstPage": "file-devices--index",
-      "firstSection": "36.5"
-    },
-    {
       "en": "dynamic relocation",
       "ar": "إعادة التوطين الديناميكي",
       "firstPage": "vm-mechanism--index",
@@ -641,9 +725,15 @@
     },
     {
       "en": "executable",
+      "ar": "ملف تنفيذي",
+      "firstPage": "cpu-api--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "executable format",
       "ar": "صيغة تنفيذية",
       "firstPage": "cpu-intro--index",
-      "firstSection": "4.3"
+      "firstSection": ""
     },
     {
       "en": "exit status",
@@ -692,12 +782,6 @@
       "ar": "الجلب والجمع",
       "firstPage": "threads-locks--index",
       "firstSection": "28.11"
-    },
-    {
-      "en": "FIFO",
-      "ar": "الوارد أولًا يخرج أولًا",
-      "firstPage": "vm-beyondphys-policy--index",
-      "firstSection": "22.3"
     },
     {
       "en": "file descriptor",
@@ -808,12 +892,6 @@
       "firstSection": "4.1"
     },
     {
-      "en": "Gantt chart",
-      "ar": "مخطّط جانت",
-      "firstPage": "cpu-sched--index",
-      "firstSection": "7.5"
-    },
-    {
       "en": "garbage collection",
       "ar": "جمع القمامة",
       "firstPage": "file-lfs--index",
@@ -850,22 +928,10 @@
       "firstSection": "4.3"
     },
     {
-      "en": "Hoare semantics",
-      "ar": "دلالات هور",
-      "firstPage": "threads-monitors--index",
-      "firstSection": "D.2"
-    },
-    {
       "en": "hypervisor",
       "ar": "المراقب الفائق",
       "firstPage": "vmm-intro--index",
       "firstSection": "B.1"
-    },
-    {
-      "en": "I/O",
-      "ar": "إدخال وإخراج",
-      "firstPage": "intro--index",
-      "firstSection": "2.4"
     },
     {
       "en": "idempotent operation",
@@ -1114,12 +1180,6 @@
       "firstSection": "9"
     },
     {
-      "en": "LRU",
-      "ar": "الأقل استخدامًا مؤخرًا",
-      "firstPage": "vm-beyondphys-policy--index",
-      "firstSection": "22.5"
-    },
-    {
       "en": "makefile",
       "ar": "ملف Makefile",
       "firstPage": "lab-tutorial--index",
@@ -1168,12 +1228,6 @@
       "firstSection": "23.2"
     },
     {
-      "en": "Mesa semantics",
-      "ar": "دلالات Mesa",
-      "firstPage": "threads-monitors--index",
-      "firstSection": "D.4"
-    },
-    {
       "en": "metadata journaling",
       "ar": "تسجيل البيانات الوصفية",
       "firstPage": "file-journaling--index",
@@ -1196,12 +1250,6 @@
       "ar": "كتابة موجّهة خطأً",
       "firstPage": "file-integrity--index",
       "firstSection": "45.5"
-    },
-    {
-      "en": "MLFQ",
-      "ar": "قائمة الانتظار متعددة المستويات",
-      "firstPage": "cpu-sched-mlfq--index",
-      "firstSection": "8.1"
     },
     {
       "en": "monitor",
@@ -1481,16 +1529,16 @@
       "firstSection": "2.6"
     },
     {
-      "en": "physical address",
-      "ar": "عنوان فيزيائي",
-      "firstPage": "dialogue-vm--index",
-      "firstSection": "12"
-    },
-    {
       "en": "physical CPU",
       "ar": "معالجًا ماديًا",
       "firstPage": "dialogue-virtualization--index",
       "firstSection": "chapter 3 dialogue"
+    },
+    {
+      "en": "physical address",
+      "ar": "عنوان فيزيائي",
+      "firstPage": "dialogue-vm--index",
+      "firstSection": "12"
     },
     {
       "en": "physical frame number (PFN)",
@@ -1515,12 +1563,6 @@
       "ar": "موارد مادية",
       "firstPage": "intro--index",
       "firstSection": "2.5"
-    },
-    {
-      "en": "PID",
-      "ar": "معرّف العملية",
-      "firstPage": "intro--index",
-      "firstSection": "2.2"
     },
     {
       "en": "pipes",
@@ -1703,12 +1745,6 @@
       "firstSection": "26.6"
     },
     {
-      "en": "RAID",
-      "ar": "المصفوفة المتكرّرة من الأقراص الرخيصة",
-      "firstPage": "file-raid--index",
-      "firstSection": "38"
-    },
-    {
       "en": "random seed",
       "ar": "بذرة عشوائية",
       "firstPage": "preface--index",
@@ -1866,7 +1902,7 @@
     },
     {
       "en": "scheduling",
-      "ar": "جدولة المهام",
+      "ar": "الجدولة",
       "firstPage": "intro--index",
       "firstSection": "2.6"
     },
@@ -2013,12 +2049,6 @@
       "ar": "التقسيم",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.2"
-    },
-    {
-      "en": "SSL/TLS",
-      "ar": "SSL/TLS",
-      "firstPage": "security-distributed--index",
-      "firstSection": "57.5"
     },
     {
       "en": "stack",
@@ -2273,24 +2303,6 @@
       "firstSection": "preface"
     },
     {
-      "en": "TLB",
-      "ar": "TLB",
-      "firstPage": "dialogue-vm--index",
-      "firstSection": "12"
-    },
-    {
-      "en": "TLB hit",
-      "ar": "إصابة في مخزن الترجمة المؤقت",
-      "firstPage": "vm-tlbs--index",
-      "firstSection": "19.1"
-    },
-    {
-      "en": "TLB miss",
-      "ar": "إخفاق في مخزن الترجمة المؤقت",
-      "firstPage": "vm-tlbs--index",
-      "firstSection": "19.1"
-    },
-    {
       "en": "track",
       "ar": "مسار",
       "firstPage": "file-disks--index",
@@ -2333,12 +2345,6 @@
       "firstSection": "11"
     },
     {
-      "en": "TRIM",
-      "ar": "TRIM",
-      "firstPage": "file-ssd--index",
-      "firstSection": "44.8"
-    },
-    {
       "en": "turnaround time",
       "ar": "زمن الاستدارة",
       "firstPage": "cpu-sched--index",
@@ -2369,16 +2375,16 @@
       "firstSection": "7.7"
     },
     {
-      "en": "virtual address",
-      "ar": "عنوان افتراضي",
-      "firstPage": "dialogue-vm--index",
-      "firstSection": "12"
-    },
-    {
       "en": "virtual CPUs",
       "ar": "المعالجات الافتراضية",
       "firstPage": "intro--index",
       "firstSection": "2.1"
+    },
+    {
+      "en": "virtual address",
+      "ar": "عنوان افتراضي",
+      "firstPage": "dialogue-vm--index",
+      "firstSection": "12"
     },
     {
       "en": "virtual machine",
@@ -2394,7 +2400,7 @@
     },
     {
       "en": "virtual machine monitors",
-      "ar": "مراقبات الآلة الافتراضية",
+      "ar": "مراقبات الآلات الافتراضية",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },
