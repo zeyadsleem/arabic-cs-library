@@ -6,23 +6,23 @@ source: "https://stevekinney.com/courses/tailwind/grid-arbitrary-column-counts"
 
 يتيح CSS Grid في Tailwind CSS بناء تخطيطات متجاوبة ومعقّدة داخل HTML. ويترجم Tailwind ميزات CSS الأصلية مثل `grid-template-columns` إلى أصناف موجزة.
 
-## تعريف أعمدة Grid
+## Defining grid columns (تعريف أعمدة Grid)
 
 يوفّر Tailwind أدوات لبنية أعمدة grid. والأصناف مثل `grid-cols-1` إلى `grid-cols-12` (وما فوقها عبر الإعداد) تنشئ شبكات بعدد ثابت من الأعمدة المتساوية. و`grid-cols-none` تحدّد عدم وجود أعمدة grid.
 
 وتُنتج أدوات مثل `grid-cols-4` CSS من الشكل `grid-template-columns: repeat(4, minmax(0, 1fr));`، فتُنشئ أعمدة مرنة متساوية العرض.
 
-### تطبيق شبكة فرعية للأعمدة
+### Applying a column subgrid (تطبيق شبكة فرعية للأعمدة)
 
 للعناصر grid المتداخلة التي تحتاج إلى محاذاة مع مسارات أعمدة الأب، يدعم Tailwind خاصية CSS `subgrid`. وتجعل أداة `grid-cols-subgrid` عنصر grid يتبنّى مسارات أعمدة أبيه، مما يضمن المحاذاة عبر مستويات التداخل.
 
-### استخدام تعريفات أعمدة تعسّفية
+### Using arbitrary column definitions (استخدام تعريفات أعمدة تعسّفية)
 
 لتعريفات أعمدة مخصّصة لا تغطيها الأنماط القياسية، يكون دعم Tailwind للقيم التعسّفية مفيدًا. استخدم `grid-cols-[<value>]` لضبط `grid-template-columns` على أي قيمة CSS صالحة.
 
 وتتيح هذه الصيغة `[]` مقاسات مسارات مخصّصة أو دوال تكرار أو متغيّرات CSS، فتخرج عن قيود السمة المُعرَّفة مسبقًا.
 
-#### تعريف قوائم مسارات مخصّصة
+#### Defining custom track lists (تعريف قوائم مسارات مخصّصة)
 
 قدّم نص قائمة المسارات المخصّصة بين أقواس مربّعة.
 
@@ -44,7 +44,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-arbitrary-column-counts"
 
 هذا يمنحك تحكّمًا دقيقًا، فيسمح بمقاسات مسارات تجمع بين الثابت والمرن والقائم على المحتوى (`min-content` و`max-content` و`auto`).
 
-#### استخدام `repeat()` مع القيم التعسّفية
+#### Using `repeat()` with arbitrary values (استخدام `repeat()` مع القيم التعسّفية)
 
 استخدم دالة CSS `repeat()` داخل القيم التعسّفية لأنماط مثل عدد ديناميكي من الأعمدة أو أعمدة متكرّرة غير متساوية العرض.
 
@@ -66,7 +66,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-arbitrary-column-counts"
 
 يمكن التحكّم في `--col-count` عبر متغيّرات CSS (وقد تُضبط بواسطة JavaScript أو CSS أخرى). وبالنسبة إلى متغيّرات CSS كقيم تعسّفية، يدعم Tailwind أيضًا `grid-cols-(--col-definition)`.
 
-#### أعداد أعمدة ديناميكية عبر القيم التعسّفية
+#### Dynamic column counts with arbitrary values (أعداد أعمدة ديناميكية عبر القيم التعسّفية)
 
 يتيح دمج القيم التعسّفية مع متغيّرات CSS أعداد أعمدة ديناميكية. عرّف متغيّر CSS (مثلًا عبر `@theme` أو CSS قياسية) يحمل قيمة `grid-template-columns`، ثم أشِر إليه بـ `grid-cols-(<custom-property>)`.
 

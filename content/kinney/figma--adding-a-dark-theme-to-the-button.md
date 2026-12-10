@@ -20,7 +20,7 @@ source: "https://stevekinney.com/courses/figma/adding-a-dark-theme-to-the-button
 
 ![متغيّرات Figma للوضع الداكن](/images/kinney/08132a52ee6d9ace.webp)
 
-## وراثة وضع
+## Mode inheritance (وراثة وضع)
 
 الأمر الرائع في الأوضاع في Figma أنك تستطيع وراثة الوضع من أي طبقة أب. ومن الأمور التي أحبّ فعلها أن أصنع بعض الحاويات ثم أرى كيف تتغيّر الأوضاع بينما أنقل مكوّناتي هنا وهناك.
 

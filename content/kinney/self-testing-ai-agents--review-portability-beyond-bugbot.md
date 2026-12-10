@@ -14,7 +14,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/review-portabili
 >
 > ابدأ بـ[الرأي الثاني](https://stevekinney.com/courses/self-testing-ai-agents/the-second-opinion) و[ضبط Bugbot ليناسب قاعدة شيفرتك](https://stevekinney.com/courses/self-testing-ai-agents/tuning-bugbot-for-your-codebase). يفترض هذا الملحق أنك تفهم بالفعل لماذا تهمّ حلقة الرأي الثاني. والشيء الوحيد الذي يتغيّر هنا هو المساحة السطحية الخاصة بكل مورّد.
 
-## الأجزاء القابلة للنقل من الحلقة
+## The portable parts of the loop (الأجزاء القابلة للنقل من الحلقة)
 
 حين أنتقل من أداة مراجعة إلى أخرى، هذه هي الأشياء التي أضع لها خريطة أولًا:
 
@@ -26,7 +26,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/review-portabili
 
 هذه هي الواجهة الحقيقية. وكل ما عدا ذلك زخرفة منتج.
 
-## نماذج المُشغِّلات
+## Runner models (نماذج المُشغِّلات)
 
 بعض الأدوات تراجع تلقائيًا عند فتح طلب السحب. وبعضها يعيد المراجعة مع كل دفعة. وبعضها يحتاج إلى تعليق أو إلى إجراء صريح.
 
@@ -34,7 +34,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/review-portabili
 
 فإن كان المراجع لا يعمل إلا حين يكتب أحدهم عبارة سحرية، فهذا ليس اختبارًا ذاتيًا. بل طقس.
 
-## أسطح التعليمات تتفاوت أكثر مما يتوقّع الناس
+## Instruction surfaces vary more than people expect (أسطح التعليمات تتفاوت أكثر مما يتوقّع الناس)
 
 هذا هو الجزء الذي يلسع الفرق.
 
@@ -44,7 +44,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/review-portabili
 
 لذا، حين تنقل الحلقة، لا تبدأ بـ«أي زر أنقر؟». ابدأ بـ«من أين يقرأ هذا المراجع القواعد؟».
 
-## وحّد الملاحظات، لا الأداة
+## Unify the findings, not the tool (وحّد الملاحظات، لا الأداة)
 
 أسرع طريقة لجعل أدوات المراجعة قابلة للنقل هي توحيد كيفية تفسير الملاحظات.
 
@@ -56,7 +56,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/review-portabili
 
 إن صنّفت الملاحظات على هذا النحو، صار المورّد أقل أهمية. فوكيل التأليف أو الإنسان يعرف الآن كيف يستجيب حتى لو جاء التعليق من منتج مختلف. وللنسخة الميكانيكية من هذا التوحيد، فإن مخطط JSON مشتركًا يُمرَّر إلى `claude -p --json-schema` أو `codex exec --output-schema` يفرض على كل أداة مراجعة الشكل الناتج نفسه — انظر [مخرجات سطر الأوامر المهيكلة كغراء للخط الأنابيب](https://stevekinney.com/courses/self-testing-ai-agents/structured-cli-output-as-pipeline-glue).
 
-## قاعدة الثلاثة ما زالت تنطبق
+## The rule of three still applies (قاعدة الثلاثة ما زالت تنطبق)
 
 هذا الجزء لا يتغيّر لمجرد أن الشعار تغيّر.
 
@@ -70,7 +70,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/review-portabili
 
 والمهم أن تعيش سياسة التصعيد في المستودع. وإلا فإن كل انتقال بين الأدوات يعيد الفريق إلى الحكايات الشفهية.
 
-## مصفوفة مراجعة قابلة للنقل
+## A portable review matrix (مصفوفة مراجعة قابلة للنقل)
 
 هذه هي المصفوفة التي أريدها مكتوبة فعلًا:
 
@@ -87,7 +87,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/review-portabili
 >
 > يتغيّر توفّر أدوات المراجعة المستضافة وأسعارها وخطوات إعدادها بالضبط بسرعة. أعد التحقق من وثائق المنتج الحالية قبل أن تجعل أي أداة واحدة بوابة دمج إلزامية.
 
-## ما يوضع في المستودع
+## What goes in the repository (ما يوضع في المستودع)
 
 إن أردت لهذه الحلقة أن تصمد أمام تقلّب الأدوات، فأنا أبقي ثلاثة آثار في المستودع:
 
@@ -97,7 +97,7 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/review-portabili
 
 هذا يكفي ليبقى العملية قابلة للنقل حتى لو لم يبق المنتج ساكنًا.
 
-### كيف يبدو دليل المراجعة
+### What the review guide looks like (كيف يبدو دليل المراجعة)
 
 دليل المراجعة هو الأثر المحايد تجاه المورّد. ومهمته أن يصف الحلقة بمصطلحات يستطيع أي مراجع (إنسان، Bugbot، Copilot، Codex) أن يطبّقها. دليل Shelf سيعيش في `docs/review-loop-playbook.md` — وهذا الملف هو ما سينشئه المختبر — وله هذا الشكل:
 
@@ -148,7 +148,7 @@ file.
 
 قصير. صريح. ميكانيكي. الملف كله يتّسع في صفحة واحدة، وكل مراجع يتبع تصنيف السلال الثلاث نفسه بصرف النظر عن الأداة الجالسة في مقعد المراجع.
 
-## كيف تعرف أن حلقة المراجعة تنتقل معك
+## How you know the review loop travels with you (كيف تعرف أن حلقة المراجعة تنتقل معك)
 
 تكون لديك حلقة مراجعة قابلة للنقل عندما:
 
@@ -156,11 +156,11 @@ file.
 - يعرّف المستودع الملاحظات الحاجزة والاستشارية تعريفًا صريحًا
 - يكون للملاحظات المتكررة مسار متفق عليه للعودة إلى قواعد المنبع
 
-## الشيء الوحيد الذي يجب تذكّره
+## The one thing to remember (الشيء الوحيد الذي يجب تذكّره)
 
 علامة روبوت المراجعة ليست هي الحلقة. الحلقة هي «عين ثانية تجد ما فات المؤلف، والملاحظات المتكررة تصبح قواعد في المستودع». اكتب *ذلك*، فيمكن أن تتغيّر الأدوات دون أن تأخذ عمليتك معها.
 
-## قراءات إضافية
+## Additional reading (قراءات إضافية)
 
 - [الرأي الثاني](https://stevekinney.com/courses/self-testing-ai-agents/the-second-opinion)
 - [مختبر: انقل حلقة المراجعة إلى ما هو أبعد من Bugbot](https://stevekinney.com/courses/self-testing-ai-agents/lab-port-the-review-loop-beyond-bugbot)

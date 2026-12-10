@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/debugging-web-applic
 
 يمكنك أيضًا الإرفاق بتطبيقات الويب قيد التشغيل بسهولة عبر Visual Studio Code.
 
-## إضافة الإعداد
+## Add the Configuration (إضافة الإعداد)
 
 **أضف إعداد تشغيل للتنقيح إلى `.vscode/launch.json`:** إن لم يكن مجلد `.vscode` موجودًا فأنشئه، ثم أنشئ ملف `launch.json`.
 
@@ -25,37 +25,37 @@ source: "https://stevekinney.com/courses/visual-studio-code/debugging-web-applic
 }
 ```
 
-## تشغيل التطبيق
+## Run the application (تشغيل التطبيق)
 
 - في الطرفية، شغّل `npm run dev`.
 - في عرض Debug في Visual Studio Code، اختر “Launch Chrome against localhost” (أو “Launch Edge against localhost”) واضغط F5.
 
-## أمثلة على سيناريوهات التنقيح
+## Example Debugging Scenarios (أمثلة على سيناريوهات التنقيح)
 
-### تنقيح `addItem`
+### Debugging `addItem` (تنقيح `addItem`)
 
 - ضع نقطة توقّف داخل دالة `addItem`.
 - أضف عنصرًا إلى القائمة.
 - تقدّم في الشيفرة سطرًا بسطر وافحص المتغيّرات `newItem` و`items` و`setItems`.
 
-### تنقيح `calculateTotal`
+### Debugging `calculateTotal` (تنقيح `calculateTotal`)
 
 - ضع نقطة توقّف داخل دالة `calculateTotal`.
 - أضف عناصر أو احذفها لتحفيز إعادة الحساب.
 - افحص المتغيّرات `sum` و`items` و`total`.
 
-### تنقيح `removeItem`
+### Debugging `removeItem` (تنقيح `removeItem`)
 
 - ضع نقطة توقّف داخل دالة removeItem.
 - احذف عنصرًا من القائمة.
 - تحقّق من محتوى المصفوفة `newItems`.
 
-### تنقيح useEffect
+### Debugging the useEffect (تنقيح useEffect)
 
 - ضع نقطة توقّف داخل دالة الاستدعاء الخاصة بـ useEffect.
 - أضف عناصر إلى القائمة أو احذفها، وتحقق من استدعاء useEffect.
 - تحقّق من تحديث المجموع بشكل صحيح.
 
-### فحص حالة مكوّنات React
+### Inspecting React component state (فحص حالة مكوّنات React)
 
 - استخدم إضافة React Developer Tools في Chrome أو Edge لفحص حالة المكوّن وخصائصه. وهذا يتيح لك ملاحظة كيف تتغيّر الحالة بمرور الوقت.

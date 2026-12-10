@@ -1,0 +1,1441 @@
+{
+  "course": "kinney",
+  "source": "Steve Kinney course library",
+  "updated": "2026-12-10",
+  "terms": [
+    {
+      "en": "A framework-specific flavor of helper methods",
+      "ar": "نسخة خاصة بإطار معيّن من التوابع المساعدة",
+      "firstPage": "testing--testing-library",
+      "firstSection": "testing"
+    },
+    {
+      "en": "abbreviations",
+      "ar": "اختصارات",
+      "firstPage": "visual-studio-code--vscode-emmet",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "accent color",
+      "ar": "لون التمييز",
+      "firstPage": "tailwind--caret-and-accent-color",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "accessible queries",
+      "ar": "استعلامات سهلة الوصول",
+      "firstPage": "testing--testing-library",
+      "firstSection": "testing"
+    },
+    {
+      "en": "ancestor",
+      "ar": "عنصر سلف",
+      "firstPage": "tailwind--dark-mode",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "anchor",
+      "ar": "مرساة",
+      "firstPage": "tailwind--building-a-popover",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "API styles",
+      "ar": "أنماط الواجهة",
+      "firstPage": "testing--assert-versus-expect",
+      "firstSection": "testing"
+    },
+    {
+      "en": "arbitrary value",
+      "ar": "القيمة التعسّفية",
+      "firstPage": "tailwind--caret-and-accent-color",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "arbitrary values",
+      "ar": "القيم التعسّفية",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "arrange-act-assert pattern",
+      "ar": "نمط الترتيب-التنفيذ-التحقق",
+      "firstPage": "testing--mocking-best-practices",
+      "firstSection": "testing"
+    },
+    {
+      "en": "assertion",
+      "ar": "التحقّق",
+      "firstPage": "testing--testing-asynchronous-code",
+      "firstSection": "testing"
+    },
+    {
+      "en": "assertion library",
+      "ar": "مكتبة تحقّق",
+      "firstPage": "testing--the-basics",
+      "firstSection": "testing"
+    },
+    {
+      "en": "asymmetric matchers",
+      "ar": "المطابقات غير المتماثلة",
+      "firstPage": "testing--asymmetric-matchers",
+      "firstSection": "testing"
+    },
+    {
+      "en": "async handling",
+      "ar": "التعامل غير المتزامن",
+      "firstPage": "testing--accident-counter-with-user-event",
+      "firstSection": "testing"
+    },
+    {
+      "en": "asynchronous code",
+      "ar": "الشيفرة غير المتزامنة",
+      "firstPage": "testing--testing-asynchronous-code",
+      "firstSection": "testing"
+    },
+    {
+      "en": "asynchrony",
+      "ar": "اللاتزامن",
+      "firstPage": "testing--how-tests-work",
+      "firstSection": "testing"
+    },
+    {
+      "en": "attribute selectors",
+      "ar": "محدّدات الخصائص",
+      "firstPage": "tailwind--has-solutions",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "avoid over-mocking",
+      "ar": "تجنّب الإفراط في المحاكاة",
+      "firstPage": "testing--mocking-best-practices",
+      "firstSection": "testing"
+    },
+    {
+      "en": "avoiding duplicated code",
+      "ar": "تجنّب تكرار الشيفرة",
+      "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "avoiding implementation details",
+      "ar": "تجنّب تفاصيل التنفيذ",
+      "firstPage": "testing--testing-library",
+      "firstSection": "testing"
+    },
+    {
+      "en": "benefit",
+      "ar": "الفائدة",
+      "firstPage": "testing--snapshot-testing",
+      "firstSection": "testing"
+    },
+    {
+      "en": "better readability",
+      "ar": "قراءة أفضل",
+      "firstPage": "testing--organizing-and-annotating-tests",
+      "firstSection": "testing"
+    },
+    {
+      "en": "better test reliability",
+      "ar": "تحسين موثوقية الاختبارات",
+      "firstPage": "testing--testing-library",
+      "firstSection": "testing"
+    },
+    {
+      "en": "boundary conditions",
+      "ar": "شروط حدّية",
+      "firstPage": "testing--unhappy-path",
+      "firstSection": "testing"
+    },
+    {
+      "en": "branch coverage",
+      "ar": "تغطية الفروع",
+      "firstPage": "testing--code-coverage",
+      "firstSection": "testing"
+    },
+    {
+      "en": "breakpoint",
+      "ar": "نقطة توقف",
+      "firstPage": "tailwind--building-a-dashboard",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "breakpoints",
+      "ar": "نقاط التوقّف",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "brittle",
+      "ar": "هشة",
+      "firstPage": "testing--asymmetric-matchers",
+      "firstSection": "testing"
+    },
+    {
+      "en": "built-in snippets",
+      "ar": "المقتطفات المدمجة",
+      "firstPage": "visual-studio-code--snippets-libraries-and-extensions",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "call stacks",
+      "ar": "مكدّسات الاستدعاء",
+      "firstPage": "visual-studio-code--vscode-debugging-basics",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "callbacks",
+      "ar": "بردود النداء",
+      "firstPage": "testing--testing-asynchronous-code",
+      "firstSection": "testing"
+    },
+    {
+      "en": "caret color",
+      "ar": "لون المؤشّر",
+      "firstPage": "tailwind--caret-and-accent-color",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "clarity",
+      "ar": "الوضوح",
+      "firstPage": "testing--structure-of-a-unit-test",
+      "firstSection": "testing"
+    },
+    {
+      "en": "class instance",
+      "ar": "نسخة صنف",
+      "firstPage": "testing--beyond-strict-equality",
+      "firstSection": "testing"
+    },
+    {
+      "en": "cleanup",
+      "ar": "التنظيف",
+      "firstPage": "testing--spies",
+      "firstSection": "testing"
+    },
+    {
+      "en": "clearing",
+      "ar": "المسح",
+      "firstPage": "testing--clearing-restoring-and-resetting-mocks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "color palette",
+      "ar": "لوحة الألوان",
+      "firstPage": "tailwind--dark-mode",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "columns",
+      "ar": "الأعمدة",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "command history",
+      "ar": "سجل الأوامر",
+      "firstPage": "visual-studio-code--vscode-command-palette",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "component",
+      "ar": "مكوّن",
+      "firstPage": "tailwind--building-a-dashboard",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "components",
+      "ar": "المكوّنات",
+      "firstPage": "tailwind--building-a-blog-layout",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "compound tasks",
+      "ar": "المهام المركّبة",
+      "firstPage": "visual-studio-code--compound-tasks-vscode",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "configurable behavior",
+      "ar": "سلوك قابل للتهيئة",
+      "firstPage": "testing--mocks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "configuration objects",
+      "ar": "كائنات التهيئة",
+      "firstPage": "testing--overriding-object-properties",
+      "firstSection": "testing"
+    },
+    {
+      "en": "consistency",
+      "ar": "الاتساق",
+      "firstPage": "testing--testing-with-mock-service-worker",
+      "firstSection": "testing"
+    },
+    {
+      "en": "container queries",
+      "ar": "استعلامات الحاوية",
+      "firstPage": "tailwind--building-a-dashboard",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "container query",
+      "ar": "استعلام حاوية",
+      "firstPage": "tailwind--building-a-blog-layout",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "container query variants",
+      "ar": "مُبدّلات استعلامات الحاوية",
+      "firstPage": "tailwind--tailwind-transform",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "context",
+      "ar": "السياق",
+      "firstPage": "testing--spies",
+      "firstSection": "testing"
+    },
+    {
+      "en": "control",
+      "ar": "التحكم",
+      "firstPage": "testing--mocking-dependencies",
+      "firstSection": "testing"
+    },
+    {
+      "en": "CSS Anchor Positioning",
+      "ar": "التموضع بالمرساة",
+      "firstPage": "tailwind--building-a-popover",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "CSS modules",
+      "ar": "وحدات CSS",
+      "firstPage": "tailwind--cva-tailwind",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "CSS variables",
+      "ar": "متغيّرات CSS",
+      "firstPage": "tailwind--color-mix",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "custom properties",
+      "ar": "الخصائص المخصّصة",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "custom property",
+      "ar": "خاصية مخصّصة",
+      "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "custom variant",
+      "ar": "صيغة مخصّصة",
+      "firstPage": "tailwind--aria-integration",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "dashboard",
+      "ar": "لوحة معلومات",
+      "firstPage": "tailwind--building-a-dashboard",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "data attribute",
+      "ar": "سمة بيانات",
+      "firstPage": "tailwind--dark-mode",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "debugging",
+      "ar": "التصحيح",
+      "firstPage": "visual-studio-code--index",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "debugging efficiency",
+      "ar": "كفاءة التنقيح",
+      "firstPage": "testing--structure-of-a-unit-test",
+      "firstSection": "testing"
+    },
+    {
+      "en": "dependencies",
+      "ar": "اعتماديات",
+      "firstPage": "testing--unhappy-path",
+      "firstSection": "testing"
+    },
+    {
+      "en": "dependency injection",
+      "ar": "حقن الاعتماديات",
+      "firstPage": "testing--dependency-injection",
+      "firstSection": "testing"
+    },
+    {
+      "en": "descriptive names",
+      "ar": "أسماء وصفية",
+      "firstPage": "testing--mocking-best-practices",
+      "firstSection": "testing"
+    },
+    {
+      "en": "design tokens",
+      "ar": "رموز التصميم",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "dev containers",
+      "ar": "حاويات التطوير",
+      "firstPage": "visual-studio-code--vscode-dev-containers",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "discrete properties",
+      "ar": "الخصائص المتقطّعة",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "dynamic properties",
+      "ar": "الخصائص الديناميكية",
+      "firstPage": "testing--overriding-object-properties",
+      "firstSection": "testing"
+    },
+    {
+      "en": "edge case",
+      "ar": "الحالة الحدّية",
+      "firstPage": "testing--strategies-for-testing-conditional-logic",
+      "firstSection": "testing"
+    },
+    {
+      "en": "edge cases",
+      "ar": "الحالات الحدّية",
+      "firstPage": "testing--the-basics",
+      "firstSection": "testing"
+    },
+    {
+      "en": "end-to-end testing",
+      "ar": "اختبار شامل من طرف إلى طرف",
+      "firstPage": "testing--testing-the-dom",
+      "firstSection": "testing"
+    },
+    {
+      "en": "enforcing validation",
+      "ar": "فرض التحقّق",
+      "firstPage": "testing--error-handling-and-edge-case-testing",
+      "firstSection": "testing"
+    },
+    {
+      "en": "ensure isolation",
+      "ar": "اضمن العزل",
+      "firstPage": "testing--mocking-best-practices",
+      "firstSection": "testing"
+    },
+    {
+      "en": "ensuring correct use of external services",
+      "ar": "ضمان الاستخدام الصحيح للخدمات الخارجية",
+      "firstPage": "testing--testing-function-arguments",
+      "firstSection": "testing"
+    },
+    {
+      "en": "environment",
+      "ar": "بيئة",
+      "firstPage": "testing--testing-the-dom",
+      "firstSection": "testing"
+    },
+    {
+      "en": "environment variables",
+      "ar": "متغيّرات البيئة",
+      "firstPage": "testing--overriding-object-properties",
+      "firstSection": "testing"
+    },
+    {
+      "en": "error handling",
+      "ar": "معالجة الأخطاء",
+      "firstPage": "testing--unhappy-path",
+      "firstSection": "testing"
+    },
+    {
+      "en": "ESM",
+      "ar": "وحدات EcmaScript",
+      "firstPage": "testing--differences-between-jest-and-vitest",
+      "firstSection": "testing"
+    },
+    {
+      "en": "event history",
+      "ar": "سجل أحداث",
+      "firstPage": "testing--asymmetric-matching-example",
+      "firstSection": "testing"
+    },
+    {
+      "en": "events",
+      "ar": "أحداث",
+      "firstPage": "testing--asymmetric-matching-example",
+      "firstSection": "testing"
+    },
+    {
+      "en": "exact match",
+      "ar": "تطابقًا تامًا",
+      "firstPage": "testing--asymmetric-matchers",
+      "firstSection": "testing"
+    },
+    {
+      "en": "exceptions",
+      "ar": "استثناءات",
+      "firstPage": "testing--unhappy-path",
+      "firstSection": "testing"
+    },
+    {
+      "en": "expectation library",
+      "ar": "مكتبة توقّع",
+      "firstPage": "testing--how-tests-work",
+      "firstSection": "testing"
+    },
+    {
+      "en": "extensions",
+      "ar": "الإضافات",
+      "firstPage": "visual-studio-code--index",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "fake timers",
+      "ar": "مؤقتات Sinon المزيفة",
+      "firstPage": "testing--mocking-time",
+      "firstSection": "testing"
+    },
+    {
+      "en": "filter",
+      "ar": "الفلتر",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "filters",
+      "ar": "الفلاتر",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "flaky tests",
+      "ar": "الاختبارات المتذبذبة",
+      "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "font family",
+      "ar": "عائلة الخط",
+      "firstPage": "tailwind--text-styles-and-font-families",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "font sizes",
+      "ar": "أحجام الخطوط",
+      "firstPage": "tailwind--text-styles-and-font-families",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "font weight",
+      "ar": "وزن الخط",
+      "firstPage": "tailwind--text-styles-and-font-families",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "framework-agnostic",
+      "ar": "محايدة تجاه الأطر",
+      "firstPage": "tailwind--cva-tailwind",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "function coverage",
+      "ar": "تغطية الدوال",
+      "firstPage": "testing--code-coverage",
+      "firstSection": "testing"
+    },
+    {
+      "en": "future-proofing",
+      "ar": "الاستعداد للمستقبل",
+      "firstPage": "testing--accident-counter-with-user-event",
+      "firstSection": "testing"
+    },
+    {
+      "en": "fuzzy-search",
+      "ar": "بحث تقريبي",
+      "firstPage": "visual-studio-code--vscode-command-palette",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "gap",
+      "ar": "فاصلًا",
+      "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "gaps",
+      "ar": "المسافات",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "global objects",
+      "ar": "الكائنات العامة",
+      "firstPage": "testing--overriding-object-properties",
+      "firstSection": "testing"
+    },
+    {
+      "en": "gradient animations",
+      "ar": "حركات التدرّجات اللونية",
+      "firstPage": "tailwind--at-property",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "grid",
+      "ar": "الشبكة",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "grid template",
+      "ar": "قالب الشبكة",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "grid template areas",
+      "ar": "مناطق قوالب الشبكة",
+      "firstPage": "tailwind--building-a-dashboard",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "grid tracks",
+      "ar": "مسارات الشبكة",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "guaranteeing proper error handling",
+      "ar": "ضمان معالجة الأخطاء السليمة",
+      "firstPage": "testing--error-handling-and-edge-case-testing",
+      "firstSection": "testing"
+    },
+    {
+      "en": "happy path",
+      "ar": "المسار السعيد",
+      "firstPage": "testing--unhappy-path",
+      "firstSection": "testing"
+    },
+    {
+      "en": "hierarchical organization",
+      "ar": "تنظيم هرمي",
+      "firstPage": "testing--organizing-and-annotating-tests",
+      "firstSection": "testing"
+    },
+    {
+      "en": "hooks",
+      "ar": "الخطّافات",
+      "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "HTML5 validation states",
+      "ar": "حالات التحقق في HTML5",
+      "firstPage": "tailwind--has-solutions",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "ID",
+      "ar": "المعرّف",
+      "firstPage": "tailwind--building-a-popover",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "implementation",
+      "ar": "تنفيذًا",
+      "firstPage": "testing--basic-math",
+      "firstSection": "testing"
+    },
+    {
+      "en": "implementation details",
+      "ar": "تفاصيل التنفيذ",
+      "firstPage": "testing--testing-library",
+      "firstSection": "testing"
+    },
+    {
+      "en": "in-source testing",
+      "ar": "الاختبار داخل المصدر",
+      "firstPage": "testing--in-source-testing",
+      "firstSection": "testing"
+    },
+    {
+      "en": "inheritance behavior",
+      "ar": "سلوك التوريث",
+      "firstPage": "tailwind--at-property",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "initial value",
+      "ar": "القيمة الأولية",
+      "firstPage": "tailwind--at-property",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "integration tests",
+      "ar": "اختبارات التكامل",
+      "firstPage": "testing--index",
+      "firstSection": "testing"
+    },
+    {
+      "en": "isolation",
+      "ar": "العزل",
+      "firstPage": "testing--mocking-dependencies",
+      "firstSection": "testing"
+    },
+    {
+      "en": "keyframes",
+      "ar": "إطارات مفاتيح",
+      "firstPage": "tailwind--pulse-and-loading-indicator-patterns",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "layout",
+      "ar": "تخطيط",
+      "firstPage": "tailwind--building-a-dashboard",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "letter spacing",
+      "ar": "تباعد الأحرف",
+      "firstPage": "tailwind--line-spacing-and-letter-spacing",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "lifecycle",
+      "ar": "دورة حياة",
+      "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "line coverage",
+      "ar": "تغطية الأسطر",
+      "firstPage": "testing--code-coverage",
+      "firstSection": "testing"
+    },
+    {
+      "en": "line height",
+      "ar": "ارتفاع السطر",
+      "firstPage": "tailwind--text-styles-and-font-families",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "maintainability",
+      "ar": "القابلية للصيانة",
+      "firstPage": "testing--structure-of-a-unit-test",
+      "firstSection": "testing"
+    },
+    {
+      "en": "markup",
+      "ar": "ترميزًا",
+      "firstPage": "tailwind--in-utility",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "matchers",
+      "ar": "المُطابِقات",
+      "firstPage": "testing--testing-library-matchers",
+      "firstSection": "testing"
+    },
+    {
+      "en": "media queries",
+      "ar": "استعلامات الوسائط",
+      "firstPage": "tailwind--building-a-blog-layout",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "media query",
+      "ar": "استعلام الوسائط",
+      "firstPage": "tailwind--dark-mode",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "microtask",
+      "ar": "مهمة صغيرة",
+      "firstPage": "testing--mocking-time",
+      "firstSection": "testing"
+    },
+    {
+      "en": "mock",
+      "ar": "البديل المُحاكى",
+      "firstPage": "testing--stubs",
+      "firstSection": "testing"
+    },
+    {
+      "en": "mock external dependencies",
+      "ar": "حاكِ الاعتمادات الخارجية",
+      "firstPage": "testing--mocking-best-practices",
+      "firstSection": "testing"
+    },
+    {
+      "en": "mocking",
+      "ar": "المضاهاة",
+      "firstPage": "testing--unhappy-path",
+      "firstSection": "testing"
+    },
+    {
+      "en": "mocking network requests",
+      "ar": "محاكاة طلبات الشبكة",
+      "firstPage": "testing--mocking-fetch-and-network-requests",
+      "firstSection": "testing"
+    },
+    {
+      "en": "mocks",
+      "ar": "البدائل المُحاكاة",
+      "firstPage": "testing--testing-local-storage",
+      "firstSection": "testing"
+    },
+    {
+      "en": "modal dialog",
+      "ar": "نافذة منبثقة",
+      "firstPage": "tailwind--building-a-modal",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "multi-column layouts",
+      "ar": "التخطيطات متعددة الأعمدة",
+      "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "multi-root workspaces",
+      "ar": "مساحات العمل متعدّدة الجذور",
+      "firstPage": "visual-studio-code--index",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "named areas",
+      "ar": "مناطق مسمّاة",
+      "firstPage": "tailwind--building-a-dashboard",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "named grid areas",
+      "ar": "مناطق شبكة مسمّاة",
+      "firstPage": "tailwind--building-a-blog-layout",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "named lines",
+      "ar": "سطور مسمّاة",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "native popover api",
+      "ar": "واجهة Popover الأصلية",
+      "firstPage": "tailwind--building-a-popover",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "nested snippets",
+      "ar": "المقتطفات المتداخلة",
+      "firstPage": "visual-studio-code--advanced-snippet-techniques-vscode",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "network requests",
+      "ar": "طلبات الشبكة",
+      "firstPage": "testing--mocking-fetch-and-network-requests",
+      "firstSection": "testing"
+    },
+    {
+      "en": "network-level mocking",
+      "ar": "المحاكاة على مستوى الشبكة",
+      "firstPage": "testing--testing-with-mock-service-worker",
+      "firstSection": "testing"
+    },
+    {
+      "en": "non-intrusive",
+      "ar": "غير تدخّلية",
+      "firstPage": "testing--spies",
+      "firstSection": "testing"
+    },
+    {
+      "en": "object literal",
+      "ar": "كائن حرفي",
+      "firstPage": "testing--beyond-strict-equality",
+      "firstSection": "testing"
+    },
+    {
+      "en": "opacity modifiers",
+      "ar": "مُعدِّلات الشفافية",
+      "firstPage": "tailwind--color-mix",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "panels",
+      "ar": "اللوحات",
+      "firstPage": "visual-studio-code--vscode-editor-layout",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "performance",
+      "ar": "الأداء",
+      "firstPage": "testing--mocking-dependencies",
+      "firstSection": "testing"
+    },
+    {
+      "en": "performance optimization",
+      "ar": "تحسين الأداء",
+      "firstPage": "tailwind--at-property",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "plugin",
+      "ar": "مُلحق",
+      "firstPage": "tailwind--tailwind-plugins",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "prefix",
+      "ar": "البادئة",
+      "firstPage": "tailwind--has-solutions",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "preventing silent failures",
+      "ar": "منع الإخفاقات الصامتة",
+      "firstPage": "testing--error-handling-and-edge-case-testing",
+      "firstSection": "testing"
+    },
+    {
+      "en": "problem matchers",
+      "ar": "مطابِقات مشكلات",
+      "firstPage": "visual-studio-code--built-in-problem-matchers",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "promise",
+      "ar": "وعدًا",
+      "firstPage": "testing--how-tests-work",
+      "firstSection": "testing"
+    },
+    {
+      "en": "promises",
+      "ar": "الوعود",
+      "firstPage": "testing--testing-asynchronous-code",
+      "firstSection": "testing"
+    },
+    {
+      "en": "pseudo-element utilities",
+      "ar": "أدوات العنصر الزائف",
+      "firstPage": "tailwind--building-a-modal",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "pure functions",
+      "ar": "دوال خالصة",
+      "firstPage": "testing--basic-math",
+      "firstSection": "testing"
+    },
+    {
+      "en": "queries",
+      "ar": "أدوات للاستعلام",
+      "firstPage": "testing--testing-library",
+      "firstSection": "testing"
+    },
+    {
+      "en": "raw events",
+      "ar": "أحداثًا خامًا",
+      "firstPage": "testing--testing-library",
+      "firstSection": "testing"
+    },
+    {
+      "en": "readability",
+      "ar": "تحسين القراءة",
+      "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "realism",
+      "ar": "الواقعية",
+      "firstPage": "testing--accident-counter-with-user-event",
+      "firstSection": "testing"
+    },
+    {
+      "en": "Recording Calls",
+      "ar": "تسجيل الاستدعاءات",
+      "firstPage": "testing--mocks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "refactor",
+      "ar": "أعد هيكلة",
+      "firstPage": "testing--basic-math",
+      "firstSection": "testing"
+    },
+    {
+      "en": "refactoring",
+      "ar": "إعادة البناء",
+      "firstPage": "visual-studio-code--index",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "reference",
+      "ar": "المرجع",
+      "firstPage": "testing--beyond-strict-equality",
+      "firstSection": "testing"
+    },
+    {
+      "en": "regression checks",
+      "ar": "فحوص انحدار سريعة",
+      "firstPage": "testing--snapshot-test-maintenance",
+      "firstSection": "testing"
+    },
+    {
+      "en": "regular expressions",
+      "ar": "التعبيرات النمطية",
+      "firstPage": "testing--asymmetric-matchers",
+      "firstSection": "testing"
+    },
+    {
+      "en": "render",
+      "ar": "تصيير",
+      "firstPage": "testing--testing-library-matchers",
+      "firstSection": "testing"
+    },
+    {
+      "en": "repeatability",
+      "ar": "قابلية التكرار",
+      "firstPage": "testing--mocking-dependencies",
+      "firstSection": "testing"
+    },
+    {
+      "en": "reporters",
+      "ar": "المُبلِّغون",
+      "firstPage": "testing--vitest-reporters",
+      "firstSection": "testing"
+    },
+    {
+      "en": "resetting",
+      "ar": "إعادة الضبط",
+      "firstPage": "testing--clearing-restoring-and-resetting-mocks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "responsive variants",
+      "ar": "المتغيّرات المتجاوبة",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "restore global objects",
+      "ar": "أعِد الكائنات العامة",
+      "firstPage": "testing--mocking-best-practices",
+      "firstSection": "testing"
+    },
+    {
+      "en": "restoring",
+      "ar": "الاستعادة",
+      "firstPage": "testing--clearing-restoring-and-resetting-mocks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "robustness",
+      "ar": "المتانة",
+      "firstPage": "testing--unhappy-path",
+      "firstSection": "testing"
+    },
+    {
+      "en": "rotate",
+      "ar": "الدوران",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "rows",
+      "ar": "الصفوف",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "runtime",
+      "ar": "زمن تشغيل",
+      "firstPage": "testing--testing-the-dom",
+      "firstSection": "testing"
+    },
+    {
+      "en": "scale",
+      "ar": "التحجيم",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "security",
+      "ar": "الأمان",
+      "firstPage": "testing--unhappy-path",
+      "firstSection": "testing"
+    },
+    {
+      "en": "selective execution",
+      "ar": "تنفيذ انتقائي",
+      "firstPage": "testing--organizing-and-annotating-tests",
+      "firstSection": "testing"
+    },
+    {
+      "en": "settings profiles",
+      "ar": "ملفات تعريف الإعدادات",
+      "firstPage": "visual-studio-code--settings-profiles-vscode",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "setup",
+      "ar": "التهيئة",
+      "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "setup and teardown",
+      "ar": "التهيئة والتفكيك",
+      "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "shades",
+      "ar": "درجات",
+      "firstPage": "tailwind--dark-mode",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "shared setup and cleanup",
+      "ar": "تهيئة وتنظيف مشتركان",
+      "firstPage": "testing--organizing-and-annotating-tests",
+      "firstSection": "testing"
+    },
+    {
+      "en": "single responsibility",
+      "ar": "المسؤولية الواحدة",
+      "firstPage": "testing--structure-of-a-unit-test",
+      "firstSection": "testing"
+    },
+    {
+      "en": "skeleton screens",
+      "ar": "هياكل تحميل",
+      "firstPage": "tailwind--pulse-and-loading-indicator-patterns",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "snapshot testing",
+      "ar": "اختبار اللقطات",
+      "firstPage": "testing--snapshot-testing",
+      "firstSection": "testing"
+    },
+    {
+      "en": "snippet",
+      "ar": "المقتطف",
+      "firstPage": "visual-studio-code--snippets-regex",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "snippets",
+      "ar": "المقتطفات",
+      "firstPage": "visual-studio-code--index",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "source control",
+      "ar": "التحكّم في الإصدارات",
+      "firstPage": "visual-studio-code--index",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "spy",
+      "ar": "الجاسوس",
+      "firstPage": "testing--spies",
+      "firstSection": "testing"
+    },
+    {
+      "en": "stat cards",
+      "ar": "بطاقات إحصاءات",
+      "firstPage": "tailwind--building-a-statistics-card",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "state variants",
+      "ar": "تنويعات الحالة",
+      "firstPage": "tailwind--state-variants",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "statement coverage",
+      "ar": "تغطية العبارات",
+      "firstPage": "testing--code-coverage",
+      "firstSection": "testing"
+    },
+    {
+      "en": "strict equality",
+      "ar": "المساواة الصارمة",
+      "firstPage": "testing--beyond-strict-equality",
+      "firstSection": "testing"
+    },
+    {
+      "en": "stub",
+      "ar": "البديل",
+      "firstPage": "testing--stubs",
+      "firstSection": "testing"
+    },
+    {
+      "en": "stubs",
+      "ar": "البدائل",
+      "firstPage": "testing--testing-local-storage",
+      "firstSection": "testing"
+    },
+    {
+      "en": "subgrids",
+      "ar": "الشبكات الفرعية",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "tasks",
+      "ar": "المهام المخصّصة",
+      "firstPage": "visual-studio-code--keybindings-for-snippets-vscode",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "TDD",
+      "ar": "التطوير الموجّه بالاختبارات",
+      "firstPage": "testing--authentication-example",
+      "firstSection": "testing"
+    },
+    {
+      "en": "teardown",
+      "ar": "التفكيك",
+      "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "template literals",
+      "ar": "القوالب النصية",
+      "firstPage": "tailwind--clsx-and-tailwind-merge",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "test context",
+      "ar": "سياق الاختبار",
+      "firstPage": "testing--test-context",
+      "firstSection": "testing"
+    },
+    {
+      "en": "test doubles",
+      "ar": "البدائل الاختبارية",
+      "firstPage": "testing--stubs",
+      "firstSection": "testing"
+    },
+    {
+      "en": "test isolation",
+      "ar": "عزل الاختبارات",
+      "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "test runner",
+      "ar": "مُشغّل الاختبارات",
+      "firstPage": "testing--index",
+      "firstSection": "testing"
+    },
+    {
+      "en": "test runners",
+      "ar": "مشغّلات الاختبارات",
+      "firstPage": "testing--running-tests",
+      "firstSection": "testing"
+    },
+    {
+      "en": "test suite",
+      "ar": "مجموعة اختباراتنا",
+      "firstPage": "testing--the-basics",
+      "firstSection": "testing"
+    },
+    {
+      "en": "text decoration",
+      "ar": "زخرفة النص",
+      "firstPage": "tailwind--text-styles-and-font-families",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "top layer",
+      "ar": "الطبقة العلوية",
+      "firstPage": "tailwind--building-a-popover",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "tracks",
+      "ar": "مسارات",
+      "firstPage": "tailwind--grid-auto-fit-and-auto-fill-patterns",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "transform",
+      "ar": "التحويل",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "transformations",
+      "ar": "التحويلات",
+      "firstPage": "visual-studio-code--placeholders-and-variables-in-vscode-snippets",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "transforms",
+      "ar": "التحويلات",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "transitions",
+      "ar": "الانتقالات",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "translate",
+      "ar": "الإزاحة",
+      "firstPage": "tailwind--tailwind-transition",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "truncation",
+      "ar": "اقتطاعه",
+      "firstPage": "tailwind--truncation-and-wrapping",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "type definition",
+      "ar": "تعريف النوع",
+      "firstPage": "tailwind--at-property",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "type-safe custom properties",
+      "ar": "خصائص مخصّصة آمنة النوع",
+      "firstPage": "tailwind--at-property",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "typography",
+      "ar": "التنضيب",
+      "firstPage": "tailwind--dark-mode",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "unit testing",
+      "ar": "اختبار الوحدات",
+      "firstPage": "testing--testing-function-arguments",
+      "firstSection": "testing"
+    },
+    {
+      "en": "unit tests",
+      "ar": "اختبارات الوحدة",
+      "firstPage": "testing--index",
+      "firstSection": "testing"
+    },
+    {
+      "en": "usage patterns",
+      "ar": "أنماط الاستخدام",
+      "firstPage": "testing--assert-versus-expect",
+      "firstSection": "testing"
+    },
+    {
+      "en": "use case",
+      "ar": "حالة الاستخدام",
+      "firstPage": "testing--snapshot-testing",
+      "firstSection": "testing"
+    },
+    {
+      "en": "user behavior",
+      "ar": "سلوك المستخدم",
+      "firstPage": "testing--testing-library",
+      "firstSection": "testing"
+    },
+    {
+      "en": "user experience",
+      "ar": "تجربة المستخدم",
+      "firstPage": "testing--unhappy-path",
+      "firstSection": "testing"
+    },
+    {
+      "en": "user-centric testing",
+      "ar": "اختبار محوره المستخدم",
+      "firstPage": "testing--testing-library",
+      "firstSection": "testing"
+    },
+    {
+      "en": "utilities",
+      "ar": "أدوات",
+      "firstPage": "tailwind--complex-grid-templates",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "variables",
+      "ar": "متغيّرات",
+      "firstPage": "tailwind--grid-auto-fit-and-auto-fill-patterns",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "variant",
+      "ar": "مُبدّل",
+      "firstPage": "tailwind--starting-style",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "variants",
+      "ar": "صيغ",
+      "firstPage": "tailwind--inert-utility",
+      "firstSection": "tailwind"
+    },
+    {
+      "en": "verifying correct data flow",
+      "ar": "التحقق من تدفق البيانات الصحيح",
+      "firstPage": "testing--testing-function-arguments",
+      "firstSection": "testing"
+    },
+    {
+      "en": "Versatile",
+      "ar": "متعددة الاستخدامات",
+      "firstPage": "testing--mocks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "views",
+      "ar": "العروض",
+      "firstPage": "visual-studio-code--vscode-editor-layout",
+      "firstSection": "visual-studio-code"
+    },
+    {
+      "en": "watch mode",
+      "ar": "وضع المراقبة",
+      "firstPage": "testing--debugging-vitest-tests",
+      "firstSection": "testing"
+    },
+    {
+      "en": "when not to mock",
+      "ar": "متى لا تُحاكي",
+      "firstPage": "testing--mocking-best-practices",
+      "firstSection": "testing"
+    },
+    {
+      "en": "workflows",
+      "ar": "سير العمل",
+      "firstPage": "testing--asymmetric-matching-example",
+      "firstSection": "testing"
+    },
+    {
+      "en": "wrapping",
+      "ar": "التفاف النص",
+      "firstPage": "tailwind--truncation-and-wrapping",
+      "firstSection": "tailwind"
+    }
+  ]
+}

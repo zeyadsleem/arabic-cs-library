@@ -28,7 +28,7 @@ title: "توليد لوحة ألوان"
 - **التحذير (Warning)**: البرتقالي أو الأصفر، للدلالة على الحذر دون خطر وشيك.
 - **المعلومات/الإجراءات الخطرة (Dangerous Information/Actions)**: الأحمر، لأنه يشير عالميًا إلى التوقّف أو الخطأ.
 
-## توليد متغيّرات الألوان
+## Generating Color Variables (توليد متغيّرات الألوان)
 
 هناك *الكثير* من الأدوات لتوليد لوحة ألوان. ويعجبني حقًا [uicolors.app](https://uicolors.app/). فلديهم [إضافة رائعة حقًا لـ Figma](https://www.figma.com/community/plugin/1242548152689430610/tailwind-css-color-generator) تتيح لك توليد لوحة ألوان تتوافق مع دلالات [Tailwind](https://tailwindcss.com/). ولست مضطرًا لاستخدام Tailwind كي تستعملها. إنها بالتأكيد نقطة انطلاق جيدة للبدء.
 
@@ -36,7 +36,7 @@ title: "توليد لوحة ألوان"
 
 وكما ترى، تُنشئ فورًا [الأنماط](https://stevekinney.com/courses/figma/styles) و[المتغيّرات](https://stevekinney.com/courses/figma/variables) في أثناء ذلك. ويمكنك أيضًا تحديد **Generate a color guide** لإنشاء مكوّن يتيح لك رؤية لوحة ألوانك بسهولة.
 
-## تمرين
+## Exercise (تمرين)
 
 لنولّد لوحة ألوان بالألوان الدلالية التالية:
 
@@ -50,7 +50,7 @@ title: "توليد لوحة ألوان"
 
 ![لوحة ألوان مولَّدة باستخدام وظيفة Tailwind CSS Color Generator](/images/kinney/d65a9470e22b6263.webp)
 
-## استخدام الألوان في الشيفرة
+## Using Colors in Code (استخدام الألوان في الشيفرة)
 
 يمكنك ربط هذه الألوان بـ [dev-mode](https://stevekinney.com/courses/figma/dev-mode) أو تصدير المتغيّرات، لكن يمكنك أيضًا استخدام [**UI Colors**](https://uicolors.app/) لإنشاء سمة Tailwind أو متغيّرات CSS تستخدمها في شيفرتك الفعلية.
 

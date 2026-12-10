@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks"
 ---
 
-`tasks.json` ملف تهيئة في Visual Studio Code يعرّف مهامًا مؤتمتة يمكنك تشغيلها من المحرّر. فبدلًا من كتابة أوامر البناء أو الاختبار نفسها يدويًا في الطرفية (أواه، من يريد إجهادًا متكرّرًا؟)، يمكنك النقر على زر، أو الضغط على اختصار، أو ترك Visual Studio Code يشغّل هذه المهام تلقائيًا.
+`tasks.json` ملف تهيئة في Visual Studio Code يعرّف **tasks (مهامًا مؤتمتة)** يمكنك تشغيلها من المحرّر. فبدلًا من كتابة أوامر البناء أو الاختبار نفسها يدويًا في الطرفية (أواه، من يريد إجهادًا متكرّرًا؟)، يمكنك النقر على زر، أو الضغط على اختصار، أو ترك Visual Studio Code يشغّل هذه المهام تلقائيًا.
 
 ويقع داخل مجلد `.vscode`، عادةً في:
 
@@ -14,14 +14,14 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks"
 
 وفي [مساحات العمل متعددة الجذور](https://stevekinney.com/courses/visual-studio-code/multi-root-workspaces)، يمكن لكل مجلد أن يحتفظ بملف `tasks.json` الخاص به، أو يمكنك ضبط ملف مهام شامل واحد لمساحة عملك.
 
-## لماذا تستخدم المهام في Visual Studio Code؟
+## Why Use Tasks in Visual Studio Code? (لماذا تستخدم المهام في Visual Studio Code؟)
 
 1. **الاتساق**: يمكن لكل أعضاء الفريق مشاركة الأوامر والمعاملات نفسها، فلا يستطيع أحد أن يقول: «لكنها تعمل على جهازي…»
 2. **السرعة**: مع المهام، ما عليك إلا الضغط على مجموعة مفاتيح (`Ctrl+Shift+B` على Windows/Linux أو `Cmd+Shift+B` على macOS افتراضيًا) أو اختيار مهمة من لوحة الأوامر لتشغيل كل شيء من سكربتات البناء إلى أوامر Docker.
 3. **الأتمتة**: اربط المهام لتبني وتختبر وتفحص وتنشر دفعة واحدة.
 4. **التكامل**: تنسجم المهام جيدًا مع التصحيح ومطابِقات المشكلات في Visual Studio Code (كشف الأخطاء المدمج في شيفرتك).
 
-## البنية الأساسية
+## Basic Structure (البنية الأساسية)
 
 وإليك مثالًا مبسّطًا لملف `tasks.json`:
 
@@ -44,7 +44,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks"
 }
 ```
 
-### ملاحظات توضيحية
+### Tasting Notes (ملاحظات توضيحية)
 
 - **version**: يجب أن يكون `"2.0.0"` في كل الاستخدامات الحديثة.
 - **tasks**: مصفوفة من الكائنات، يصف كل منها مهمة محدّدة.
@@ -54,9 +54,9 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks"
 - **problemMatcher**: يخبر Visual Studio Code كيف يحلّل أخطاء المصرّف أو الاختبارات أو أداة فحص الشيفرة وتحذيراتها. ويطابق `$tsc` مخرجات مصرّف TypeScript، و `$eslint-stylish` مخرجات ESLint، وهكذا.
 - **group**: يمكن تجميع المهام تحت `"build"` أو `"test"` أو مجموعات مخصّصة.
 
-## أنواع المهام الشائعة
+## Common Task Types (أنواع المهام الشائعة)
 
-### مهام الصدفة
+### Shell Tasks (مهام الصدفة)
 
 السيناريو الأكثر شيوعًا: تشغيل سكربت أو أمر في صدفة نظامك. وهو ممتاز للبناءات والاختبارات السريعة.
 
@@ -68,7 +68,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks"
 }
 ```
 
-### مهام العمليات
+### Process Tasks (مهام العمليات)
 
 يشغّل الأمر كعملية فرعية دون توسّعات الصدفة المعتادة. وقد تحتاج إلى تحديد `command` و `args` بشكل أكثر صراحةً:
 
@@ -81,7 +81,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks"
 }
 ```
 
-### مهام Gulp و Grunt و MSBuild و Make
+### Gulp, Grunt, MSBuild, and Make (مهام أدوات البناء Gulp وGrunt وMSBuild وMake)
 
 يستطيع Visual Studio Code اكتشاف بعض المهام تلقائيًا من تعريفات مشروع gulp أو grunt أو MSBuild. ومع ذلك، يمكنك تعريفها يدويًا في tasks.json إن أردت تحكّمًا أكبر أو أسلوبًا مخصّصًا.
 

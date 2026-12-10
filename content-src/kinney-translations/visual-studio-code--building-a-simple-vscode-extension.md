@@ -62,7 +62,7 @@ module.exports = {
 - تستدعي `setDecorations` لتُضاء كل حالة كشجرة الأعياد.
 - تشترك في الأحداث ذات الصلة لإبقاء التزيينات محدَّثة.
 
-## ربط ملف `package.json`
+## Wire Up `package.json` (ربط ملف `package.json`)
 
 ينبغي أن يحتوي `package.json` على شيء مثل هذا في قسم `contributes` أو على هذه الحقول على الأقل، ليقرّر VS Code *متى* يُفعّل إضافتك:
 

@@ -4,13 +4,13 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/state-variants"
 ---
 
-تطبّق تنويعات الحالة أصناف Tailwind المساعد شرطًا اعتمادًا على حالة العنصر أو سياقه. بادِئ أي صنف مساعد باسم التنويع متبوعًا بنقطتين: `hover:bg-blue-500`، `md:text-lg`.
+تطبّق **state variants (تنويعات الحالة)** utilities Tailwind شرطًا اعتمادًا على حالة العنصر أو سياقه. بادِئ أي utility باسم الـ variant متبوعًا بنقطتين: `hover:bg-blue-500`، `md:text-lg`.
 
-الفرق الأساسي عن CSS: يستخدم Tailwind أصنافًا منفصلة لكل حالة بدلًا من تجميع عدة حالات في صنف واحد. لا يُطبَّق صنف التنويع إلا أثناء تلك الحالة تحديدًا.
+الفرق الأساسي عن CSS: يستخدم Tailwind utilities منفصلة لكل حالة بدلًا من تجميع عدة حالات في utility واحد. لا يُطبَّق variant إلا أثناء تلك الحالة تحديدًا.
 
-## أنواع تنويعات الحالة
+## Types of State Variants (أنواع تنويعات الحالة)
 
-### الأصناف الزائفة
+### Pseudo-classes (الأصناف الزائفة)
 
 **تفاعلية:** `hover`، `focus`، `active`، `visited`، `focus-within`، `focus-visible`
 
@@ -20,7 +20,7 @@ source: "https://stevekinney.com/courses/tailwind/state-variants"
 
 **خاصة:** `target`، `placeholder-shown`، `details-content`، `autofill`
 
-### العناصر الزائفة
+### Pseudo-elements (العناصر الزائفة)
 
 - `before` و`after`
 - `placeholder` (حقول إدخال النماذج)
@@ -30,11 +30,11 @@ source: "https://stevekinney.com/courses/tailwind/state-variants"
 - `first-line` و`first-letter`
 - `backdrop` (الحوارات)
 
-### استعلامات الوسائط والميزات
+### Media and Feature Queries (استعلامات الوسائط والميزات)
 
 **متجاوبة:** `sm`، `md`، `lg`، `xl`، `2xl` (عروض إطار العرض)
 
-**استعلامات الحاويات:** `@sm`، `@md`، `@max-sm`، `@max-md` (حجم حاوية الأصل)
+**container queries (استعلامات الحاويات):** `@sm`، `@md`، `@max-sm`، `@max-md` (حجم حاوية الأصل)
 
 - الحاويات المسمّاة: `@sm/{name}`
 
@@ -50,21 +50,21 @@ source: "https://stevekinney.com/courses/tailwind/state-variants"
 
 **المؤشّر:** `pointer-fine`، `pointer-coarse`، `pointer-none`
 
-**كشف الميزات:** `supports-[...]`، `not-supports-[...]`
+**feature detection (كشف الميزات):** `supports-[...]`، `not-supports-[...]`
 
-### محدّدات الخصائص
+### Attribute Selectors (محدّدات الخصائص)
 
 - **ARIA:** `aria-*` (مثل `aria-checked`)
 - **البيانات:** `data-*` (مثل `data-active`)
 - **الاتجاه:** `rtl`، `ltr`
 - **الحالة:** `open` (details/dialog)، `inert`
 
-### محدّدات الأبناء
+### Child Selectors (محدّدات الأبناء)
 
 - `*` - الأبناء المباشرون فقط
 - `**` - جميع الأبناء
 
-## أنماط التنويعات الخاصة
+## Special Variant Patterns (أنماط التنويعات الخاصة)
 
 **`group-*`** - التنسيق حسب حالة الأصل (يحتاج الأصل إلى الصنف `group`)
 
@@ -94,19 +94,19 @@ source: "https://stevekinney.com/courses/tailwind/state-variants"
 
 **`in-*`** - التنسيق حسب حالة أي من الأبناء (لا حاجة إلى صنف)
 
-## تراكم التنويعات
+## Stacking Variants (تراكم التنويعات)
 
 اجمع بين عدة شروط: `dark:md:hover:bg-blue-500`
 
 **تغيّر في v4:** أصبح ترتيب التراكم من اليسار إلى اليمين (كان من اليمين إلى اليسار في v3)
 
-## تنويعات مخصّصة
+## Custom Variants (تنويعات مخصّصة)
 
 **عشوائية:** `[&.is-dragging]:cursor-grabbing`
 
 **قابلة لإعادة الاستخدام:** تُعرَّف بـ `@custom-variant` في CSS
 
-##تغييرات Tailwind 4
+## Tailwind 4 Changes (تغييرات Tailwind 4)
 
 - `hover` لا يُطبَّق إلا عندما يدعم الجهاز التمرير
 - تنويعات `nth-*` تقبل أي رقم افتراضيًا

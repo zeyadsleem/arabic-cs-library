@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/testing/testing-local-storage"
 ---
 
-لنفترض أن لدينا شيفرة تلمس `localStorage`. عادةً تعمل اختباراتنا في Node، لكن `localStorage` ليست في Node. صحيح أننا *نستطيع* استخدام [البدائل المُحاكاة](https://stevekinney.com/courses/testing/mocks) أو [البدائل](https://stevekinney.com/courses/testing/stubs)، لكن يمكننا أيضًا أن نحاكي بيئة المتصفح فحسب.
+لنفترض أن لدينا شيفرة تلمس `localStorage`. عادةً تعمل اختباراتنا في Node، لكن `localStorage` ليست في Node. صحيح أننا *نستطيع* استخدام [**mocks (البدائل المُحاكاة)**](https://stevekinney.com/courses/testing/mocks) أو [**stubs (البدائل)**](https://stevekinney.com/courses/testing/stubs)، لكن يمكننا أيضًا أن نحاكي بيئة المتصفح فحسب.
 
 ```javascript
 it('should properly assign to localStorage', () => {
@@ -16,7 +16,7 @@ it('should properly assign to localStorage', () => {
 });
 ```
 
-## مرة أخرى: مع بعض التفاعل مع DOM
+## One More Time: With Some DOM Interaction (مرة أخرى: مع بعض التفاعل مع DOM)
 
 تأمّل هذه الدالة التي تُنشئ بعض العناصر لتخزين سرّ في `localStorage`. يمكنك العثور على هذا المثال في `examples/element-factory/src/secret-input.js`.
 
