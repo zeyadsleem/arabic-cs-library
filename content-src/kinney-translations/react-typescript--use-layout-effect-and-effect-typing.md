@@ -6,7 +6,7 @@ title: "استخدام useLayoutEffect وتحديد أنواع التأثيرا�
 
 إن فهم متى تلجأ إلى `useLayoutEffect` بدلًا من `useEffect` أمر بالغ الأهمية لبناء تطبيقات React عالية الأداء. الفرق الجوهري ليس فقط *متى* يعمل كل منهما—بل يتعلق بمنع التفاوتات البصرية التي تجعل تطبيقك يبدو معطوبًا في نظر المستخدمين.
 
-## الفرق الجوهري
+## The core difference (الفرق الجوهري)
 
 يتبع كلا الخطافين الواجهة البرمجية نفسها، لكن توقيت تنفيذهما مختلف تمامًا:
 
@@ -30,7 +30,7 @@ useLayoutEffect(() => {
 >
 > لكلا الخطافين توقيعان متطابقان في TypeScript، لكن آثار التوقيت لديهما تؤثر في كيفية تحديد أنواع اعتمادياتهما ودوال التنظيف.
 
-## متى تستخدم `useLayoutEffect`
+## When to use `useLayoutEffect` (متى تستخدمه)
 
 استخدم `useLayoutEffect` عندما تحتاج إلى:
 
@@ -87,7 +87,7 @@ function useMeasure<T extends HTMLElement>(): [React.RefObject<T>, ElementDimens
 >
 > تساعد فحوصات null الصارمة في TypeScript على التقاط أخطاء الوصول إلى ref. تحقق دائمًا من وجود `ref.current` قبل استخدامه، حتى في تأثيرات التخطيط.
 
-## تحديد أنواع اعتماديات التأثيرات
+## Typing effect dependencies (اعتماديات التأثيرات)
 
 يتطلب كلا التأثيرين تحديد أنواع اعتمادياته بعناية. إليك كيفية تجنب المزالق الشائعة في TypeScript:
 
@@ -155,7 +155,7 @@ function GoodExample({ userId }: { userId: string | undefined }) {
 }
 ```
 
-## تحديد أنواع دوال التنظيف
+## Typing cleanup functions (دوال التنظيف)
 
 يمكن لكلا التأثيرين إرجاع دوال تنظيف، ويساعد TypeScript على ضمان تحديد أنواعها بشكل صحيح:
 
@@ -200,7 +200,7 @@ useEffect(() => {
 }, []);
 ```
 
-## اعتبارات الأداء وتحديد الأنواع
+## Performance and typing (اعتبارات الأداء)
 
 `useLayoutEffect` متزامن ويعطّل الرسم، لذلك يمكن أن يساعدنا TypeScript على أن نكون أكثر وعيًا بالعمليات المكلفة:
 
@@ -258,9 +258,9 @@ function GoodPerformance() {
 }
 ```
 
-## مزالق TypeScript الشائعة
+## Common TypeScript traps (مزالق شائعة)
 
-### الإغلاقات القديمة مع معالجات الأحداث
+### Stale closures in handlers (الإغلاقات القديمة)
 
 ```typescript
 // ❌ Bad: Stale closure captures old count value
@@ -308,7 +308,7 @@ function FreshClosureExample() {
 }
 ```
 
-### حراس الأنواع على ref.current
+### Type guards on ref.current (حراس الأنواع)
 
 ```typescript
 // ❌ Bad: Not checking ref.current exists
@@ -349,7 +349,7 @@ function SafeRefAccess() {
 }
 ```
 
-## مثال من العالم الحقيقي: تحديد موضع التلميح
+## A real tooltip position example (موضع التلميح)
 
 إليك مثالًا عمليًا يجمع بين تحديد الأنواع الصحيح و`useLayoutEffect` لتحديد موضع التلميح:
 
@@ -433,7 +433,7 @@ function Tooltip({ children, content, isVisible }: TooltipProps) {
 
 استخدام `useEffect` هنا سيجعل التلميح يظهر لفترة وجيزة في الموضع الخاطئ قبل أن يقفز إلى المكان الصحيح.
 
-## اختبار تأثيرات التخطيط
+## Testing layout effects (اختبار التأثيرات)
 
 يتطلب اختبار المكوّنات التي تستخدم `useLayoutEffect` اعتبارًا خاصًا لأنها تعمل بشكل متزامن:
 
@@ -476,7 +476,7 @@ test('measures element dimensions synchronously', () => {
 >
 > غلّف دائمًا عمليات الرسم التي تشغّل تأثيرات التخطيط داخل `act()` لتضمن اكتمالها قبل تنفيذ التحققات.
 
-## النقاط الرئيسية
+## Key points (النقاط الرئيسية)
 
 - **استخدم `useLayoutEffect`** عندما تحتاج إلى قياسات DOM متزامنة أو تحديثات أنماط تمنع الوميض البصري
 - **استخدم `useEffect`** للعمليات غير المتزامنة واستدعاءات API والآثار الجانبية التي لا تحتاج إلى تعطيل الرسم

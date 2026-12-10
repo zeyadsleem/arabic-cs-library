@@ -2,7 +2,7 @@
 title: "قواعد ESLint"
 ---
 
-إليك ما تفعله كل قاعدة:
+Here is what each **rule (قاعدة)** does:
 
 - **`react/display-name`: 2**: تتطلّب أن تمتلك مكوّنات React خاصية `displayName` (مفيدة أثناء تصحيح الأخطاء وReact DevTools). أما المكوّنات مجهولة الهوية في React.memo() أو React.forwardRef() فستُطلق هذا الخطأ.
 - **`react/jsx-key`: 2**: تُلزم بأن للعناصر داخل المصفوفات والمكرِّرات خاصية `key` فريدة. وهي تمنع مشكلات تصيير React ومشاكل الأداء.

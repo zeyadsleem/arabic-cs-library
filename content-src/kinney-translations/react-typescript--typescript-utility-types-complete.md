@@ -4,7 +4,7 @@ title: "دليل أنواع الأدوات (Utility Types)"
 
 يوفر TypeScript كنزًا من أنواع الأدوات المدمجة التي تجنبك كتابة تحويلات الأنواع (type transformations). اعتبرها المكتبة القياسية على مستوى الأنواع — أدوات جاهزة للتعاملات الشائعة. لنتعرف على كل نوع أداة ونتعلم كيفية إنشاء أنواعنا الخاصة.
 
-## أدوات التعامل مع الكائنات
+## Object utilities (أدوات الكائنات)
 
 ### Partial&lt;T&gt;
 
@@ -112,7 +112,7 @@ const userCache: Cache<User> = {
 };
 ```
 
-## أدوات اختيار الخصائص
+## Property picking utilities (اختيار الخصائص)
 
 ### Pick<T, K>
 
@@ -157,7 +157,7 @@ function sanitizeUser(user: User): Omit<User, 'password'> {
 }
 ```
 
-## أدوات التعامل مع الاتحادات
+## Union utilities (أدوات الاتحادات)
 
 ### Exclude<T, U>
 
@@ -224,7 +224,7 @@ function processValue<T>(value: T | null | undefined): NonNullable<T> {
 }
 ```
 
-## أدوات الدوال
+## Function utilities (أدوات الدوال)
 
 ### Parameters&lt;T&gt;
 
@@ -330,7 +330,7 @@ function factory<T extends new (...args: any[]) => any>(Constructor: T): Instanc
 }
 ```
 
-## أدوات التعامل مع السلاسل
+## String utilities (أدوات السلاسل)
 
 ### Uppercase&lt;T&gt;
 
@@ -376,7 +376,7 @@ type LowerPropertyNames = Uncapitalize<PropertyNames>;
 // 'name' | 'age' | 'email'
 ```
 
-## أدوات Promise
+## Promise utilities (أدوات Promise)
 
 ### Awaited&lt;T&gt;
 
@@ -401,9 +401,9 @@ type FetchedUser = Awaited<ReturnType<typeof fetchUser>>;
 // User
 ```
 
-## أنماط الأدوات الخاصة بـ React
+## React-specific utilities (أنماط React)
 
-### أدوات خصائص المكوّن
+### Component prop utilities (خصائص المكوّن)
 
 ```typescript
 // Extract props from any component
@@ -422,7 +422,7 @@ type FlexibleButton = Optional<ButtonProps, 'disabled' | 'onClick'>;
 // { label: string; disabled?: boolean; onClick?: () => void; }
 ```
 
-### أنواع معالجات الأحداث
+### Handler types (معالجات الأحداث)
 
 ```typescript
 // Extract event type from handler
@@ -437,7 +437,7 @@ type Handler<E> = (event: E) => void;
 type MouseHandler = Handler<React.MouseEvent>;
 ```
 
-## أنواع الأدوات المخصصة
+## Custom utility types (أدوات مخصّصة)
 
 ### DeepPartial
 
@@ -548,9 +548,9 @@ type ColorValue = ValueOf<Colors>;
 // '#ff0000' | '#00ff00' | '#0000ff'
 ```
 
-## توليفات متقدمة
+## Advanced combinations (توليفات متقدمة)
 
-### API Response Types
+### API response types (أنواع الاستجابة)
 
 ```typescript
 // Combine multiple utilities
@@ -571,7 +571,7 @@ type UserData = ApiResponseData<User>;
 type UserMetadata = ApiMetadata<User>;
 ```
 
-### Form State Management
+### Form state management (حالة النماذج)
 
 ```typescript
 // Form field state
@@ -602,7 +602,7 @@ interface LoginData {
 type LoginForm = ValidatedForm<LoginData>;
 ```
 
-### React HOC Types
+### React HOC types (أنواع HOC)
 
 ```typescript
 // HOC that adds loading state
@@ -635,7 +635,7 @@ type ThemedButton = WithTheme<ButtonProps>;
 // { label: string; onClick: () => void; theme?: ThemeProps['theme']; }
 ```
 
-## حارسات الأنواع مع الأدوات
+## Type guards with utilities (حارسات الأنواع)
 
 ```typescript
 // Create type guards for utility types
@@ -660,9 +660,9 @@ function processUser(user: Partial<User> | User) {
 }
 ```
 
-## اعتبارات الأداء
+## Performance considerations (اعتبارات الأداء)
 
-### تجنّب التداخل العميق
+### Avoid deep nesting (التداخل العميق)
 
 ```typescript
 // ❌ Can be slow
@@ -678,7 +678,7 @@ type LimitedDepth<T, D extends number = 3> = D extends 0
 type Prev = [never, 0, 1, 2, 3];
 ```
 
-### استخدم أسماء الأنواع (Aliases)
+### Use type aliases (أسماء الأنواع)
 
 ```typescript
 // ✅ Good: Reusable and clear
@@ -690,9 +690,9 @@ function update(data: Partial<Omit<User, 'id'>>) {}
 function display(user: Pick<User, 'id' | 'name' | 'email'>) {}
 ```
 
-## أفضل الممارسات
+## Best practices (أفضل الممارسات)
 
-### اجمع من أجل الوضوح
+### Compose for clarity (اجمع للوضوح)
 
 ```typescript
 // Instead of complex inline types
@@ -706,7 +706,7 @@ type UserFormData2 = {
 };
 ```
 
-### أنشئ أدوات خاصة بالمجال
+### Domain-specific utilities (أدوات المجال)
 
 ```typescript
 // Project-specific utilities
@@ -726,7 +726,7 @@ type Identifiable<T> = T & {
 };
 ```
 
-### وثّق الأدوات المعقدة
+### Document complex utilities (وثّق الأدوات)
 
 ```typescript
 /**
@@ -738,7 +738,7 @@ type Identifiable<T> = T & {
 type PartialBy<T, K extends keyof T> = Omit<T, K> & Partial<Pick<T, K>>;
 ```
 
-## ملخص
+## Summary (ملخص)
 
 أنواع الأدوات هي أدوات أساسية في صندوق أدوات TypeScript الخاص بك:
 

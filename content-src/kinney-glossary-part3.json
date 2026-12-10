@@ -34,9 +34,19 @@
       "firstPage": "python-ai--fine-tuning"
     },
     {
+      "en": "ESLint rule",
+      "ar": "قاعدة ESLint",
+      "firstPage": "react-typescript--typescript-react-eslint-rules"
+    },
+    {
       "en": "FID / INP",
       "ar": "تأخّر أول إدخال / التفاعل إلى الرسم التالي",
       "firstPage": "react-performance--core-web-vitals-for-react"
+    },
+    {
+      "en": "HMR",
+      "ar": "الاستبدال الساخن للوحدات",
+      "firstPage": "react-typescript--vite-react-typescript-optimization"
     },
     {
       "en": "Intersection Observer",
@@ -134,6 +144,11 @@
       "firstPage": "react-performance--lifting-state-intelligently"
     },
     {
+      "en": "acceptance criteria",
+      "ar": "معايير القبول",
+      "firstPage": "self-testing-ai-agents--lab-rewrite-the-bad-claude-md"
+    },
+    {
       "en": "accuracy",
       "ar": "الدقة",
       "firstPage": "python-ai--fine-tuning"
@@ -144,6 +159,11 @@
       "firstPage": "react-performance--separating-actions-from-state-two-contexts"
     },
     {
+      "en": "agent",
+      "ar": "الوكيل",
+      "firstPage": "self-testing-ai-agents--index"
+    },
+    {
       "en": "aliases",
       "ar": "استعارات",
       "firstPage": "react-performance--index"
@@ -152,6 +172,11 @@
       "en": "anti-pattern",
       "ar": "نمطًا مضادًا",
       "firstPage": "react-performance--colocation-of-state"
+    },
+    {
+      "en": "appendix",
+      "ar": "ملحق",
+      "firstPage": "self-testing-ai-agents--index"
     },
     {
       "en": "architecture",
@@ -594,6 +619,11 @@
       "firstPage": "react-typescript--advanced-type-tricks-for-react"
     },
     {
+      "en": "conflict resolution",
+      "ar": "حل التضارب",
+      "firstPage": "react-typescript--useoptimistic-typed-optimism"
+    },
+    {
       "en": "connection preconnect",
       "ar": "الاتصال المسبق",
       "firstPage": "react-performance--priority-hints-resource-loading"
@@ -727,6 +757,11 @@
       "en": "data efficiency",
       "ar": "كفاءة البيانات",
       "firstPage": "python-ai--fine-tuning"
+    },
+    {
+      "en": "data-testid",
+      "ar": "data-testid",
+      "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
     },
     {
       "en": "dead code elimination",
@@ -989,6 +1024,11 @@
       "firstPage": "python-ai--decoders"
     },
     {
+      "en": "end-to-end",
+      "ar": "من طرف إلى طرف",
+      "firstPage": "self-testing-ai-agents--index"
+    },
+    {
       "en": "epochs",
       "ar": "الحقب",
       "firstPage": "python-ai--fine-tuning"
@@ -1074,6 +1114,11 @@
       "firstPage": "python-ai--decoders"
     },
     {
+      "en": "fast refresh",
+      "ar": "التحديث السريع",
+      "firstPage": "react-typescript--vite-react-typescript-optimization"
+    },
+    {
       "en": "fast tokenizers",
       "ar": "المُرمِّزات السريعة",
       "firstPage": "python-ai--tokenization"
@@ -1082,6 +1127,11 @@
       "en": "feed-forward networks",
       "ar": "شبكات تغذية أمامية",
       "firstPage": "python-ai--attention-mechanism"
+    },
+    {
+      "en": "feedback loop",
+      "ar": "حلقة التغذية الراجعة",
+      "firstPage": "self-testing-ai-agents--index"
     },
     {
       "en": "fine-tuning",
@@ -1282,6 +1332,11 @@
       "en": "identity stability",
       "ar": "استقرار الهوية",
       "firstPage": "react-performance--identity-stability-props"
+    },
+    {
+      "en": "iframe",
+      "ar": "الإطار المدمج",
+      "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
     },
     {
       "en": "image-to-image",
@@ -1522,6 +1577,11 @@
       "en": "local storage",
       "ar": "التخزين المحلي",
       "firstPage": "react-performance--derived-vs-stored-state"
+    },
+    {
+      "en": "locator",
+      "ar": "محدِّد الموقع",
+      "firstPage": "self-testing-ai-agents--locators-and-the-accessibility-hierarchy"
     },
     {
       "en": "logits processors وwarpers",
@@ -1819,6 +1879,11 @@
       "firstPage": "react-performance--index"
     },
     {
+      "en": "optimistic state",
+      "ar": "الحالة المتفائلة",
+      "firstPage": "react-typescript--useoptimistic-typed-optimism"
+    },
+    {
       "en": "optimistic update",
       "ar": "التحديث المتفائل",
       "firstPage": "react-typescript--updating-todos-optimistic"
@@ -1997,6 +2062,11 @@
       "en": "positive/negative prompts",
       "ar": "أوامر إيجابية/سلبية",
       "firstPage": "python-ai--image-generation"
+    },
+    {
+      "en": "pre-push hook",
+      "ar": "خطّاف pre-push",
+      "firstPage": "self-testing-ai-agents--git-hooks-with-lefthook"
     },
     {
       "en": "pre-tokens",
@@ -2394,6 +2464,11 @@
       "firstPage": "react-typescript--data-fetching-and-runtime-validation"
     },
     {
+      "en": "secret scanning",
+      "ar": "فحص الأسرار",
+      "firstPage": "self-testing-ai-agents--git-hooks-with-lefthook"
+    },
+    {
       "en": "security vulnerabilities",
       "ar": "ثغرات الأمان",
       "firstPage": "react-performance--avoiding-unnecessary-dependencies"
@@ -2507,6 +2582,11 @@
       "en": "skeleton loaders",
       "ar": "هياكل التحميل",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "skill",
+      "ar": "المهارة",
+      "firstPage": "self-testing-ai-agents--skills-rules-and-hooks"
     },
     {
       "en": "slicing",
@@ -2939,6 +3019,11 @@
       "firstPage": "react-typescript--typescript-type-narrowing-control-flow"
     },
     {
+      "en": "type-level programming",
+      "ar": "البرمجة على مستوى الأنواع",
+      "firstPage": "react-typescript--typescript-type-level-programming"
+    },
+    {
       "en": "unconditional predictions",
       "ar": "غير المشروطة",
       "firstPage": "python-ai--image-generation"
@@ -3024,6 +3109,11 @@
       "firstPage": "react-performance--core-web-vitals-for-react"
     },
     {
+      "en": "utility type",
+      "ar": "نوع أداة",
+      "firstPage": "react-typescript--typescript-utility-types-complete"
+    },
+    {
       "en": "utility types",
       "ar": "أنواع الأدوات",
       "firstPage": "react-typescript--utility-types-in-practice"
@@ -3062,6 +3152,11 @@
       "en": "virtualization",
       "ar": "المحاكاة الافتراضية",
       "firstPage": "react-performance--real-time-data-performance"
+    },
+    {
+      "en": "visual regression",
+      "ar": "الانحدار البصري",
+      "firstPage": "self-testing-ai-agents--index"
     },
     {
       "en": "visual stability",
