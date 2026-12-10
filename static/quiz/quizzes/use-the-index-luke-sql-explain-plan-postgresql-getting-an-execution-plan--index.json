@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-postgresql-getting-an-execution-plan/index",
+  "title": "الحصول على خطة تنفيذ من PostgreSQL",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pg-92",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "منذ أيّ إصدارٍ يؤجّل PostgreSQL إنشاء خطة التنفيذ إلى وقت التنفيذ؟",
+      "options": [
+        "9.2",
+        "8.4",
+        "12",
+        "16"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«منذ PostgreSQL 9.2، تأجّل إنشاء خطة التنفيذ إلى وقت التنفيذ، فيأخذ القيم الفعلية لوسائط الربط في الحسبان.»"
+    }
+  ]
+}

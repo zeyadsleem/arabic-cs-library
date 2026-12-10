@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-postgres-concrete-planning/index",
+  "title": "التخطيط الملموس في PostgreSQL",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pg-cache",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما خصوصية ذاكرة خطط الاستعلام المؤقتة في PostgreSQL؟",
+      "options": [
+        "اختيارية وخاصة بالعبارات المحضَّرة، وتُسقط عند إغلاق العبارة",
+        "مشتركة بين جميع الاتصالات ودائمة",
+        "تُحفظ على القرص دائماً",
+        "لا توجد إطلاقاً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكنه يملك ذاكرة مؤقتة *اختيارية* لخطط الاستعلام الخاصة بالعبارات المحضَّرة.»"
+    }
+  ]
+}

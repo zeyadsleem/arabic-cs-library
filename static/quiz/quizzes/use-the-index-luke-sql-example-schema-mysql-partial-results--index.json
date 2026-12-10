@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-mysql-partial-results/index",
+  "title": "سكربتات أمثلة MySQL لـ«النتائج الجزئية»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mysql-filesort",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا لا يُظهره استعلام Top-N المفهرس في عمود Extras؟",
+      "options": [
+        "عملية filesort",
+        "مسح الفهرس فقط",
+        "مُسند ترشيح",
+        "قراءة الجدول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يُظهر استعلام Top-N المفهرس عملية» `filesort` في عمود Extras."
+    }
+  ]
+}

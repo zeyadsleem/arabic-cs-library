@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-oracle-partial-results/index",
+  "title": "سكربتات أمثلة Oracle لـ«النتائج الجزئية»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oracle-topn",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين يأتي نهج اختبار قابلية التوسّع في استعلامات Top-N؟",
+      "options": [
+        "من فصل الاختبار وقابلية التوسّع نفسه",
+        "من فصل الربط",
+        "من فصل جملة WHERE",
+        "من ملحق المصطلحات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ونَهج اختبار قابلية التوسع في استعلامات Top-N هو نفسه المستخدم في فصل «[الاختبار وقابلية التوسع»"
+    }
+  ]
+}

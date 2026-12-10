@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-oracle-getting-an-execution-plan/index",
+  "title": "الحصول على خطة تنفيذ من Oracle",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oracle-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم خطوة يتضمنها عرض خطة تنفيذ مع القياسات الفعلية في Oracle؟",
+      "options": [
+        "ثلاث خطوات",
+        "خطوة واحدة",
+        "خطوتان",
+        "خمس خطوات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتضمن عرض خطة تنفيذ، مع القياسات الفعلية، في قاعدة بيانات Oracle ثلاث خطوات:»"
+    }
+  ]
+}

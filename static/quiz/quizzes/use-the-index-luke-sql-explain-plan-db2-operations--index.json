@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-db2-operations/index",
+  "title": "عمليات خطة التنفيذ في Db2",
+  "version": 1,
+  "questions": [
+    {
+      "id": "db2-fetch",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تسترجع عملية `FETCH` صفاً من الجدول؟",
+      "options": [
+        "باستخدام `RID` المسترجع من بحث الفهرس السابق",
+        "بمسح الجدول كاملاً",
+        "بإعادة بناء الفهرس",
+        "بقراءة سجل المعاملات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تسترجع صفاً من الجدول باستخدام `RID` المسترجع من بحث الفهرس السابق.»"
+    }
+  ]
+}

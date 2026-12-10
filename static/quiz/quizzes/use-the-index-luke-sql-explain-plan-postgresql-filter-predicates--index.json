@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-postgresql-filter-predicates/index",
+  "title": "مُسندات الترشيح في PostgreSQL",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pg-indexcond",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تظهر مُسندات الوصول والترشيح في خطط PostgreSQL؟",
+      "options": [
+        "كلتاهما باسم «Index Cond»",
+        "باسمين منفصلين",
+        "لا تظهران إطلاقاً",
+        "باسم «Filter» فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تعرض خطط تنفيذ PostgreSQL مُسندات وصول الفهرس وترشيحه منفصلةً — بل يظهر كلاهما كـ«Index Cond».»"
+    }
+  ]
+}

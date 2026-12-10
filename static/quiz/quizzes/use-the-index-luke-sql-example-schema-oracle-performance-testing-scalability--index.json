@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-oracle-performance-testing-scalability/index",
+  "title": "سكربتات أمثلة Oracle لـ«الاختبار وقابلية التوسع»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oracle-scale-warning",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُنتجه سكربتات اختبار قابلية التوسّع في Oracle؟",
+      "options": [
+        "كائنات كبيرة وكمية هائلة من سجلات الإعادة",
+        "جداول صغيرة مؤقّتة",
+        "نسخًا احتياطية فقط",
+        "لا شيء يُذكر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من سجلات الإعادة (redo logs)»"
+    }
+  ]
+}

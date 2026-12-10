@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sqlite-operations/index",
+  "title": "عمليات خطة التنفيذ في SQLite",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sqlite-nesting",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى ماذا تشير التداخلات في خرج خطة استعلام SQLite؟",
+      "options": [
+        "إلى استعلامات متداخلة وليس إلى عمليات ربط",
+        "إلى عمليات ربط فقط",
+        "إلى فهارس مغطّية",
+        "إلى أخطاء في الخطة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولا تشير التداخلات في خرج خطة الاستعلام إلى عمليات ربط بل إلى استعلامات متداخلة»"
+    }
+  ]
+}

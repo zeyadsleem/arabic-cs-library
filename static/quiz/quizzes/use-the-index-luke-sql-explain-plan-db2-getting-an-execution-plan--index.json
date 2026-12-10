@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index",
+  "title": "الحصول على خطة تنفيذ من Db2",
+  "version": 1,
+  "questions": [
+    {
+      "id": "db2-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم خطوة يتطلبها الحصول على خطة تنفيذ من Db2 (LUW)؟",
+      "options": [
+        "ثلاث خطوات",
+        "خطوة واحدة",
+        "خطوتان",
+        "أربع خطوات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الحصول على خطة تنفيذ من Db2 (LUW) إجراء من ثلاث خطوات»"
+    }
+  ]
+}

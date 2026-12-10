@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sql-server-operations/index",
+  "title": "عمليات خطة التنفيذ في SQL Server",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-keylookup",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تسترجع عملية `Key Lookup`؟",
+      "options": [
+        "صفاً واحداً من فهرس عنقودي",
+        "الجدول بأكمله",
+        "الفهرس بأكمله",
+        "نتيجة وسيطة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تسترجع صفاً واحداً من فهرس عنقودي.»"
+    }
+  ]
+}

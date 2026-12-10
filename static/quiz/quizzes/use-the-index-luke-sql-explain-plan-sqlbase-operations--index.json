@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sqlbase-operations/index",
+  "title": "عمليات خطة التنفيذ في SQLBase",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sqlbase-index-col",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في أيّ عمود يُعرض الفهرس المستخدم في خطة SQLBase؟",
+      "options": [
+        "عمود `INDEX`",
+        "عمود `TYPE`",
+        "عمود `Extra`",
+        "عمود `key_len`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سيُعرض الفهرس المستخدم أيضاً في عمود `INDEX`.»"
+    }
+  ]
+}

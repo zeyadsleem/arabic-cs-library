@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sqlite-getting-an-execution-plan/index",
+  "title": "الحصول على خطة تنفيذ من SQLite",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sqlite-levels",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما مستويا خطط التنفيذ في SQLite؟",
+      "options": [
+        "شيفرة الآلة للآلة الافتراضية، وخطة استعلام عالية المستوى",
+        "خطة رسومية وخطة جدولية",
+        "خطة واحدة فقط",
+        "خطة الخادم وخطة العميل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يقدّم SQLite مستويين مختلفين لخطط التنفيذ: (1) شيفرة الآلة للآلة الافتراضية؛ (2) **query plan (خطة الاستعلام)** عالية المستوى.»"
+    }
+  ]
+}
