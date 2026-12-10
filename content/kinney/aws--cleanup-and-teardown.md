@@ -171,7 +171,7 @@ aws dynamodb delete-table \
 
 إن كنت قد فعّلت الاستعادة إلى نقطة زمنية، فقد تبقى النسخ الاحتياطية النهائية خلال نافذة الاحتفاظ.
 
-## 8. Parameter Store وSecrets Manager
+## 8. Parameter Store and Secrets Manager (مخزن المعاملات وSecrets Manager)
 
 ```bash
 aws ssm delete-parameter \
