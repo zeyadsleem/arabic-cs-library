@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة ٧: التمارين القصيرة وحلولها"
 ---
 
-# المحاضرة ٧: التمارين القصيرة وحلولها
+# Finger exercises, lecture 7 (التمارين القصيرة وحلولها)
 
 المصدران: [مطالب التمارين في صفحة المحاضرة الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-7-decomposition-abstraction-functions/)، و[حلول التمارين الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex07_sol.pdf) ([صفحة المورد](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex07_sol_pdf/)).
 
@@ -14,11 +14,11 @@ title: "المحاضرة ٧: التمارين القصيرة وحلولها"
 
 ## صفحة المصدر ١ — السؤال ١ من ٢
 
-**تمارين المحاضرة ٧ القصيرة (Finger Exercises Lecture 7).** موعد تسليم الأسئلة أدناه، كما ورد في المصدر التاريخي: الاثنين ٣ أكتوبر ٢٠٢٢، الساعة 03:00:00 مساءً.
+**finger exercises, lecture 7 (تمارين المحاضرة ٧ القصيرة).** موعد تسليم الأسئلة أدناه، كما ورد في المصدر التاريخي: الاثنين ٣ أكتوبر ٢٠٢٢، الساعة 03:00:00 مساءً.
 
 نفّذ الدالة التي تحقق المواصفات أدناه:
 
-- `a, b, c`: قيم عددية لمعاملات معادلة تربيعية (Quadratic Equation).
+- `a, b, c`: قيم عددية لمعاملات **quadratic equation (معادلة تربيعية)**.
 - `x`: القيمة العددية التي تُحسب عندها التربيعية.
 - تُرجع قيمة التربيعية `a×x² + b×x + c`.
 
