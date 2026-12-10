@@ -16,6 +16,12 @@
       "firstSection": "2.4"
     },
     {
+      "en": "access control",
+      "ar": "التحكّم في الوصول",
+      "firstPage": "security-access--index",
+      "firstSection": "55"
+    },
+    {
       "en": "access control list (ACL)",
       "ar": "قائمة التحكّم في الوصول",
       "firstPage": "file-intro--index",
@@ -250,6 +256,12 @@
       "firstSection": "50.4"
     },
     {
+      "en": "capability",
+      "ar": "قدرة",
+      "firstPage": "security-access--index",
+      "firstSection": "55.4"
+    },
+    {
       "en": "checkpoint region",
       "ar": "منطقة نقاط التحقّق",
       "firstPage": "file-lfs--index",
@@ -482,6 +494,12 @@
       "ar": "بت الاتّساخ",
       "firstPage": "vm-paging--index",
       "firstSection": "18.3"
+    },
+    {
+      "en": "discretionary access control",
+      "ar": "التحكّم التقديري في الوصول",
+      "firstPage": "security-access--index",
+      "firstSection": "55.5"
     },
     {
       "en": "disk",
@@ -982,6 +1000,12 @@
       "firstSection": "22.5"
     },
     {
+      "en": "mandatory access control",
+      "ar": "التحكّم الإلزامي في الوصول",
+      "firstPage": "security-access--index",
+      "firstSection": "55.5"
+    },
+    {
       "en": "mechanisms",
       "ar": "الآليات",
       "firstPage": "preface--index",
@@ -1401,6 +1425,12 @@
       "ar": "انقلاب الأولوية",
       "firstPage": "threads-locks--index",
       "firstSection": "28.14"
+    },
+    {
+      "en": "privilege escalation",
+      "ar": "تصعيد الامتيازات",
+      "firstPage": "security-access--index",
+      "firstSection": "55.6"
     },
     {
       "en": "privileged mode",
