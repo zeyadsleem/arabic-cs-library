@@ -5,10 +5,22 @@
     "updated": "2026-12-10",
     "terms": [
       {
+        "en": "Ackermann function",
+        "ar": "دالّة Ackermann",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
         "en": "applicative-order evaluation",
         "ar": "التقييم بالترتيب التطبيقيّ",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.5"
+      },
+      {
+        "en": "argument",
+        "ar": "وسيطه",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
       },
       {
         "en": "arguments",
@@ -47,6 +59,12 @@
         "firstSection": "1.1.6"
       },
       {
+        "en": "code",
+        "ar": "شيفرة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.6"
+      },
+      {
         "en": "combinations",
         "ar": "التركيبات",
         "firstPage": "c1-building-abstractions-with-procedures--index",
@@ -65,10 +83,22 @@
         "firstSection": "1.1.4"
       },
       {
+        "en": "compound procedures",
+        "ar": "إجراءات مركّبة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2"
+      },
+      {
         "en": "computational process",
         "ar": "العمليّة الحسابيّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
+      },
+      {
+        "en": "counter",
+        "ar": "عدّاد",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
       },
       {
         "en": "cube roots",
@@ -95,10 +125,46 @@
         "firstSection": "1.1.7"
       },
       {
+        "en": "deferred operations",
+        "ar": "العمليّات المؤجَّلة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "definition",
+        "ar": "تعريف",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "degenerate cases",
+        "ar": "الحالات المنحطّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.2"
+      },
+      {
+        "en": "divisor",
+        "ar": "قاسم",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.6"
+      },
+      {
+        "en": "elements of programming",
+        "ar": "عناصر البرمجة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2"
+      },
+      {
         "en": "environment",
         "ar": "البيئة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.2"
+      },
+      {
+        "en": "Euclid's algorithm",
+        "ar": "خوارزميّة إقليدس",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.5"
       },
       {
         "en": "evaluating",
@@ -107,10 +173,34 @@
         "firstSection": "1.1.1"
       },
       {
+        "en": "evaluation",
+        "ar": "تقييم",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
         "en": "expression",
         "ar": "تعبيرًا",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
+      },
+      {
+        "en": "factorial function",
+        "ar": "دالّة العاملي",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "factors",
+        "ar": "عوامل",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.5"
+      },
+      {
+        "en": "Fermat's Little Theorem",
+        "ar": "المبرهنة الصغرى لفيرما",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.6"
       },
       {
         "en": "free list",
@@ -131,10 +221,34 @@
         "firstSection": "1.1.2"
       },
       {
+        "en": "greatest common divisor",
+        "ar": "القاسم المشترك الأكبر، GCD",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.5"
+      },
+      {
+        "en": "hierarchically structured data",
+        "ar": "بياناتٍ مهيكلةٍ هرميًّا",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.2"
+      },
+      {
         "en": "imperative knowledge",
         "ar": "المعرفة الأمرة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.7"
+      },
+      {
+        "en": "input",
+        "ar": "مدخلًا",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.2"
+      },
+      {
+        "en": "inputs",
+        "ar": "مدخلَي",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.5"
       },
       {
         "en": "interpreter",
@@ -143,10 +257,34 @@
         "firstSection": "1.1"
       },
       {
+        "en": "iterative process",
+        "ar": "عمليّة تكرارية",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
         "en": "lexical scoping",
         "ar": "النطاق المعجميّ",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
+      },
+      {
+        "en": "linear iteration",
+        "ar": "تكرار خطّيّ",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.2"
+      },
+      {
+        "en": "linear iterative process",
+        "ar": "عمليّة تكرارية خطّيّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "linear recursive process",
+        "ar": "عمليّة تعاوديّة خطّيّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
       },
       {
         "en": "mark-sweep",
@@ -167,6 +305,18 @@
         "firstSection": "1.1"
       },
       {
+        "en": "memory",
+        "ar": "الذاكرة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "Miller-Rabin test",
+        "ar": "اختبار ميلر-رابين",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.6"
+      },
+      {
         "en": "module",
         "ar": "وحدة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
@@ -177,6 +327,12 @@
         "ar": "متداخلة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
+      },
+      {
+        "en": "nodes",
+        "ar": "العُقد",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.2"
       },
       {
         "en": "normal-order evaluation",
@@ -195,6 +351,24 @@
         "ar": "المشغّل",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.1"
+      },
+      {
+        "en": "order of growth",
+        "ar": "رتبة النموّ",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.3"
+      },
+      {
+        "en": "parameter",
+        "ar": "مُعاملًا",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.3"
+      },
+      {
+        "en": "Pascal's triangle",
+        "ar": "مثلّث باسكال",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.2"
       },
       {
         "en": "predicate",
@@ -221,10 +395,46 @@
         "firstSection": "1.1.1"
       },
       {
+        "en": "primality",
+        "ar": "أوّليّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.6"
+      },
+      {
+        "en": "prime numbers",
+        "ar": "الأعداد الأوّليّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.6"
+      },
+      {
+        "en": "primitive arithmetic operations",
+        "ar": "عمليّات حسابيّة أوّليّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2"
+      },
+      {
         "en": "primitive expressions",
         "ar": "التعابير الأوّليّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
+      },
+      {
+        "en": "primitive machine operations",
+        "ar": "عمليّات الآلة الأوّليّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.3"
+      },
+      {
+        "en": "primitive procedure",
+        "ar": "procedure الأوّليّ",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.4"
+      },
+      {
+        "en": "probabilistic algorithms",
+        "ar": "الخوارزميات الاحتماليّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.6"
       },
       {
         "en": "procedural abstraction",
@@ -245,10 +455,22 @@
         "firstSection": "1.1"
       },
       {
+        "en": "process",
+        "ar": "عمليّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2"
+      },
+      {
         "en": "program",
         "ar": "البرنامج",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1"
+      },
+      {
+        "en": "program variables",
+        "ar": "متغيّرات البرنامج",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
       },
       {
         "en": "programming languages",
@@ -275,16 +497,70 @@
         "firstSection": "1.1.3"
       },
       {
+        "en": "recursive process",
+        "ar": "عمليّة تعاوديّة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "running product",
+        "ar": "جداء جارٍ",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
         "en": "scope",
         "ar": "نطاق",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
       {
+        "en": "smart compiler",
+        "ar": "مصرِّف ذكيّ",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.2"
+      },
+      {
+        "en": "space",
+        "ar": "مساحة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
         "en": "special forms",
         "ar": "الصيغ الخاصّة",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.3"
+      },
+      {
+        "en": "state",
+        "ar": "حالتها",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "state transition",
+        "ar": "تحويل",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.4"
+      },
+      {
+        "en": "state variables",
+        "ar": "متغيّرات الحالة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "substitution model",
+        "ar": "نموذج الاستبدال",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "successive squaring",
+        "ar": "التربيع المتكرّر",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.4"
       },
       {
         "en": "syntax",
@@ -299,10 +575,40 @@
         "firstSection": "1.1.8"
       },
       {
+        "en": "tail recursion",
+        "ar": "التعاود الذَّيْليّ",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
+        "en": "termination test",
+        "ar": "اختبار الانتهاء",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.6"
+      },
+      {
+        "en": "time and space",
+        "ar": "الزمن والمساحة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2"
+      },
+      {
+        "en": "tree",
+        "ar": "شجرة",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.2"
+      },
+      {
         "en": "tree accumulation",
         "ar": "التراكم الشجريّ",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.3"
+      },
+      {
+        "en": "tree recursion",
+        "ar": "التعاود الشجريّ",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.2"
       },
       {
         "en": "value",
@@ -311,10 +617,22 @@
         "firstSection": "1.1.2"
       },
       {
+        "en": "values",
+        "ar": "قيم",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
+      },
+      {
         "en": "variable",
         "ar": "متغيّر",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.2"
+      },
+      {
+        "en": "variables",
+        "ar": "المتغيّرات",
+        "firstPage": "c1-building-abstractions-with-procedures--1-2",
+        "firstSection": "1.2.1"
       }
     ]
   }
