@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/typed-error-middleware-with-express"
 ---
 
-### وسيط أخطاء محدّد الأنواع
+### Typed error middleware (وسيط أخطاء محدّد الأنواع)
 
 لوسيط الأخطاء في Express توقيع مميّز:
 

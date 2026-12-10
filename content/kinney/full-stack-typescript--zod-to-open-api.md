@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/zod-to-open-api"
 
 لنمرّ عبر عملية إضافة توثيق OpenAPI إلى خادم Express مكتوب بـ TypeScript يستخدم Zod للتحقق.
 
-## توسيع مخططات Zod ببيانات OpenAPI الوصفية
+## Extend Zod schemas with OpenAPI metadata (توسيع مخططات Zod ببيانات OpenAPI الوصفية)
 
 أنشئ ملفًا جديدًا `openapi.ts` سيحوّل مخططات Zod لديك إلى صيغة OpenAPI:
 
@@ -51,7 +51,7 @@ const UpdateTaskSchema = schemas.UpdateTaskSchema.openapi({
 });
 ```
 
-## تعريف مستند OpenAPI
+## Define the OpenAPI document (تعريف مستند OpenAPI)
 
 أضف مواصفة OpenAPI الكاملة إلى ملف `openapi.ts` لديك:
 
@@ -311,7 +311,7 @@ export async function createServer() {
 }
 ```
 
-## الوصول إلى التوثيق
+## Accessing the documentation (الوصول إلى التوثيق)
 
 بعد التنفيذ، يمكنك الوصول إلى:
 

@@ -2,7 +2,7 @@
 title: "استخدام tRPC على الخادم"
 ---
 
-## تثبيت الاعتمادات
+## Install dependencies (تثبيت الاعتمادات)
 
 ```bash
 npm install express @trpc/server zod sqlite3
@@ -15,11 +15,11 @@ npm install -D typescript ts-node nodemon @types/node @types/express
 - [`sqlite3`](https://npm.im/sqlite3): مشغّل قاعدة البيانات في مثالنا (لأن «SQLite أو لا شيء» في الأمثلة السريعة).
 - [`typescript`](https://npm.im/typescript): أنت تعرف السبب.
 
-## تعريف واجهة tRPC البرمجية
+## Defining the tRPC API (تعريف واجهة tRPC البرمجية)
 
 يعمل tRPC حول **الموجّهات (routers)** (مجموعات من الإجراءات) و**الإجراءات (procedures)** (دوال يمكن أن تكون استعلامات أو تعديلات أو اشتراكات).
 
-### إنشاء قاعدة tRPC
+### Create the tRPC base (إنشاء قاعدة tRPC)
 
 أنشئ ملف `trpc.ts` يهيّئ الوظائف الأساسية لـ tRPC:
 
@@ -91,9 +91,9 @@ export const appRouter = router({
 export type AppRouter = typeof appRouter;
 ```
 
-### إعداد السياق
+### Set up context (إعداد السياق)
 
-أنشئ ملف `trpc-context.ts` لتزويد كل إجراءات tRPC بالسياق اللازم:
+أنشئ ملف `trpc-context.ts` لتزويد كل إجراءات tRPC بـ **context (السياق)** اللازم:
 
 ```typescript
 import { inferAsyncReturnType } from '@trpc/server';
@@ -117,7 +117,7 @@ export async function createContext() {
 export type Context = inferAsyncReturnType<typeof createContext>;
 ```
 
-### إنشاء محوّل لـ Express
+### Create an Express adapter (إنشاء محوّل لـ Express)
 
 أنشئ ملف `trpc-adapter.ts` لدمج tRPC مع Express:
 
@@ -146,7 +146,7 @@ export function createTRPCRouter() {
 }
 ```
 
-### إضافة tRPC إلى تطبيق Express لديك
+### Add tRPC to your Express app (إضافة tRPC إلى تطبيق Express لديك)
 
 حدّث ملف `server.ts` الرئيسي لديك ليتضمّن موجّه tRPC:
 
@@ -165,7 +165,7 @@ export async function createServer(database: Database) {
 }
 ```
 
-## استخدام tRPC
+## Using tRPC (استخدام tRPC)
 
 بعد تنفيذ هذه الخطوات، ستكون واجهة tRPC البرمجية متاحة على:
 
@@ -181,7 +181,7 @@ export async function createServer(database: Database) {
 - `POST /api/trpc/task.updateTask` - تحديث مهمة
 - `POST /api/trpc/task.deleteTask` - حذف مهمة
 
-## فوائد tRPC
+## Benefits of tRPC (فوائد tRPC)
 
 1. **أمان الأنواع**: أمان كامل للأنواع من طرف إلى طرف بين العميل والخادم
 2. **التحقق من المخططات**: تحقّق تلقائي من المدخلات باستخدام مخططات Zod
@@ -189,7 +189,7 @@ export async function createServer(database: Database) {
 4. **توثيق الواجهة البرمجية**: تعمل تعريفات الأنواع كتوثيق لواجهتك البرمجية
 5. **الأداء**: يستخدم tRPC تقنية WebSockets للاشتراكات ونقلًا فعّالًا للبيانات
 
-## الخطوات التالية
+## Next steps (الخطوات التالية)
 
 - أنشئ عميل tRPC في تطبيق الواجهة الأمامية لديك لاستهلاك نقاط النهاية هذه
 - أضف وسيطًا للمصادقة والتفويض

@@ -97,7 +97,7 @@ test('the published book matches the authored lessons', () => {
   if (!authored.length) return;
   assert.ok(book, 'library.json has no entry for a book that has authored lessons');
   assert.equal(book.pages, authored.length, 'library.json page count differs from the authored lessons');
-  const expectedStatus = authored.length === lessons.length ? 'complete' : 'in-progress';
+  const expectedStatus = authored.length === lessons.length ? 'translated' : 'in-progress';
   assert.equal(
     book.status,
     expectedStatus,
@@ -105,7 +105,7 @@ test('the published book matches the authored lessons', () => {
   );
   assert.equal(
     book.completeCourse,
-    expectedStatus === 'complete',
+    expectedStatus === 'translated',
     'completeCourse follows the authored state of the book'
   );
   for (const chapter of structure.chapters) {

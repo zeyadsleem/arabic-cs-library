@@ -8,7 +8,8 @@ vite.config.js.timestamp-*
 test-results/
 playwright-report/
 .playwright-mcp/
-content-src/mit-6100l/
+content-src/mit-6100l/*
+!content-src/mit-6100l/source-map.json
 
 # The Mathematics for CS source PDF is kept out of the repository; the imported
 # pages under content/mathematics-for-cs/ are the tracked artefact.
