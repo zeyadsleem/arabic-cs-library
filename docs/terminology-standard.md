@@ -212,6 +212,21 @@ back, which is not fidelity. What the rule forbids is the Arabic changing as a
 side effect of putting English in front. A correction is a decision someone makes
 and records; a side effect is what nobody noticed.
 
+**A Latin parenthetical inside the Arabic half that the English half already says
+may be dropped.** Some headings carry an English gloss inside the Arabic, as in
+`Differencing (قسم فرعي: أخذ الفروق (Differencing))`, which nests one parenthesis
+in another and renders badly. Where every word of that inner Latin gloss already
+stands in the English half of the same heading, the gloss adds nothing and may be
+deleted. The test is lossless and it is word by word: every word of the inner
+Latin gloss must appear in the English half, or the gloss stays. Nothing else in
+the Arabic may change, ever.
+
+This is not the same as dropping a structural label (`قسم فرعي:`, `الفصل 1:`) or
+half of a two-part heading. There the Arabic loses information a reader needed,
+which is why the Arabic goes in whole. Here the same word is already standing in
+front of it in English, so the reader loses nothing, and the alternative is every
+agent inventing a workaround for the nested parenthesis.
+
 A bilingual heading therefore legitimately repeats a structural label in both
 languages: `Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)` is
 correct, not duplication, because each reader sees the label once, in their own
