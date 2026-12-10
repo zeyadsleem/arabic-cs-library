@@ -71,6 +71,12 @@
         "firstSection": "7.7"
       },
       {
+        "en": "andrew file system (AFS)",
+        "ar": "نظام ملفات أندرو",
+        "firstPage": "dist-afs--index",
+        "firstSection": "50"
+      },
+      {
         "en": "applications",
         "ar": "التطبيقات",
         "firstPage": "intro--index",
@@ -225,6 +231,12 @@
         "ar": "اتساق ذاكرة التخزين المؤقت",
         "firstPage": "dist-nfs--index",
         "firstSection": "49.9"
+      },
+      {
+        "en": "callback",
+        "ar": "الاستدعاء المرتد",
+        "firstPage": "dist-afs--index",
+        "firstSection": "50.4"
       },
       {
         "en": "checkpoint region",
@@ -1618,6 +1630,12 @@
         "ar": "برنامج قيد التشغيل",
         "firstPage": "cpu-intro--index",
         "firstSection": "4"
+      },
+      {
+        "en": "scalability",
+        "ar": "قابلية التوسّع",
+        "firstPage": "dist-afs--index",
+        "firstSection": "50.3"
       },
       {
         "en": "scalable counting",
