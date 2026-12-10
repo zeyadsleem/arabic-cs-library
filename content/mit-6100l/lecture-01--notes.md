@@ -597,7 +597,7 @@ meters = 200
 
 ## الشريحة 55: جرّب بنفسك!
 
-- بدّل قيمتَي `x` و`y` دون ربط الأرقام مباشرة. *صحّح (debug)* هذه الشيفرة: <!-- EXC(a): verb slot - an English verb cannot carry Arabic tense/agreement, so the Arabic verb stays and keeps its English gloss -->
+- بدّل قيمتَي `x` و`y` دون ربط الأرقام مباشرة. **debug (صحّح)** هذه الشيفرة: <!-- EXC(a): verb slot -->
 
 ```python
 x = 1
