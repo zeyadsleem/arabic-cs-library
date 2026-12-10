@@ -4,7 +4,7 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html
 ---
 
-## 2.1 Problems and Definitions (المسائل والتعريفات)
+## 2.1 Problems and Definitions (القسم 2.1 المسائل والتعريفات)
 
 ### Objectives (الأهداف)
 
@@ -32,7 +32,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html
 
 وسنعود في [القسم 2.4](/book/discrete-math/ch_graphtheory/secgt-paths) إلى مسألة إيجاد المسارات في الرسوم البيانية. وفي هذا القسم، سنستكشف الطرق المختلفة التي يمكن بها استخدام الرسوم البيانية لتمثيل مسائل العالم الحقيقي، أو *نمذجتها*. وفي أثناء ذلك، سنُعرّف بعض التعريفات والمصطلحات والرموز الأساسية التي ستُستعمل في بقية الفصل.
 
-#### Preview Activity (نشاط تمهيدي)
+#### Preview Activity (ورقة العمل: نشاط تمهيدي)
 كي نتعرّف على الرسوم البيانية وعلى أنواع الأسئلة التي نريد طرحها عنها، فلنستكشف أربعة أمثلة على رسوم بيانية.
 
 \(G_1\text{:}\)
@@ -380,7 +380,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html
 
 ما الأسئلة التي تدور في ذهنك بعد قراءة هذا القسم؟ اكتب سؤالًا واحدًا على الأقل عن محتوى هذا القسم يثير فضولك.
 
-### Practice Problems (مسائل تدريبية)
+### Practice Problems (تمارين: مسائل تدريبية)
 
 #### 1.
 
@@ -431,7 +431,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_gt-intro.html
 
 تلميح. تذكّر أن \(P_n\) هو المسار الذي يضمّ \(n\) حافةً و \(n+1\) رأسًا.
 
-### Additional Exercises (تمارين إضافية)
+### Additional Exercises (تمارين: تمارين إضافية)
 
 #### 1.
 

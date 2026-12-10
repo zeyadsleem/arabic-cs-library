@@ -1,10 +1,10 @@
 ---
-title: "معالجة الاستعلامات"
+title: "Query Processing (معالجة الاستعلامات)"
 lang: ar
 source: https://www.interdb.jp/pg/pgsql03/index.html
 ---
 
-# 3.1. نظرة عامة (Overview)
+# 3.1. Overview (نظرة عامة)
 
 في PostgreSQL، تتولى عملية خلفية واحدة عادةً معالجة جميع الاستعلامات التي يصدرها عميل متصل.
 
@@ -18,7 +18,7 @@ source: https://www.interdb.jp/pg/pgsql03/index.html
 
 ![](/images/postgres-internals/pgsql03-fig-3-01.webp)
 
-#### الشكل 3.1. معالجة الاستعلامات.
+#### Figure 3.1. Query Processing. (الشكل 3.1. معالجة الاستعلامات.)
 
 يقدّم هذا القسم نظرة عامة على هذه الأنظمة الفرعية. ولأن المخطِّط والمنفِّذ بالغي التعقيد، تُشرح وظائفهما بالتفصيل في الأقسام اللاحقة.
 
@@ -29,7 +29,7 @@ source: https://www.interdb.jp/pg/pgsql03/index.html
 - 3.1.3. المُعيد الكتابة
 - 3.1.4. المخطِّط والمنفِّذ
 
-## 3.1.1. المحلّل النحوي
+## 3.1.1. Parser (المحلّل النحوي)
 
 يُنشئ المحلّل النحوي شجرة تحليل من عبارة SQL نصية يمكن للأنظمة الفرعية اللاحقة معالجتها. وفيما يلي مثال محدد يوضّح هذه العملية.
 
@@ -98,7 +98,7 @@ typedef struct SelectStmt
 
 ![](/images/postgres-internals/pgsql03-fig-3-02.webp)
 
-#### الشكل 3.2. مثال على شجرة تحليل.
+#### Figure 3.2. An example of a parse tree. (الشكل 3.2. مثال على شجرة تحليل.)
 
 تُقابل عناصر استعلام SELECT عُقدًا مقابلة في شجرة التحليل، ويُشار إليها بالأرقام المتطابقة في الشكل 3.2. على سبيل المثال:
 
@@ -109,7 +109,7 @@ typedef struct SelectStmt
 
 ولا يجري المحلّل النحوي فحوصًا دلالية؛ فعلى سبيل المثال، لن يُعيد خطأً حتى إذا أشار الاستعلام إلى جدول غير موجود. وتتولى جميع عمليات التحقق الدلالي وظيفة المحلّل (analyzer/analyser).
 
-## 3.1.2. المحلّل (Analyzer/Analyser)
+## 3.1.2. Analyzer/Analyser (المحلّل)
 
 يجري المحلّل تحليلًا دلاليًا لشجرة التحليل التي أنشأها المحلّل النحوي، ويُنتج شجرة استعلام.
 
@@ -281,7 +281,7 @@ typedef struct Query
 
 ![](/images/postgres-internals/pgsql03-fig-3-03.webp)
 
-#### الشكل 3.3. شجرة استعلام استعلام SELECT في الشكل 3.2.
+#### Figure 3.3. The Query Tree of the SELECT query in Figure 3.2. (الشكل 3.3. شجرة استعلام استعلام SELECT في الشكل 3.2.)
 
 وتُلخَّص شجرة الاستعلام الموضّحة أعلاه كما يلي:
 
@@ -292,13 +292,13 @@ typedef struct Query
 
 ويصف [التوثيق الرسمي](http://www.postgresql.org/docs/current/static/querytree.html) تفاصيل أشجار الاستعلام بإيجاز.
 
-## 3.1.3. المُعيد الكتابة
+## 3.1.3. Rewriter (المُعيد الكتابة)
 
 المُعيد الكتابة هو النظام الفرعي القائم على [نظام القواعد](http://www.postgresql.org/docs/current/static/rules.html). وهو يحوّل شجرة الاستعلام وفقًا للقواعد المخزَّنة في كتالوج النظام [pg_rules](http://www.postgresql.org/docs/current/static/view-pg-rules.html)، عند الاقتضاء.
 
 ورغم أن المُعيد الكتابة ونظام القواعد ميزتان قويتان، يركّز هذا القسم على كيفية تنفيذهما لـ [طرق العرض](https://www.postgresql.org/docs/current/static/rules-views.html)، باستخدام مثال محدد.
 
-### 3.1.3.1. طرق العرض
+### 3.1.3.1. Views (طرق العرض)
 
 عند تعريف طريقة عرض بالأمر [CREATE VIEW](http://www.postgresql.org/docs/current/static/sql-createview.html)، تُنشأ قاعدة مقابلة تلقائيًا وتُخزَّن في كتالوج النظام.
 
@@ -320,13 +320,13 @@ sampledb=# SELECT * FROM employees_list;
 
 ![](/images/postgres-internals/pgsql03-fig-3-04.webp)
 
-#### الشكل 3.4. مثال على مرحلة إعادة الكتابة.
+#### Figure 3.4. An example of the rewriter stage. (الشكل 3.4. مثال على مرحلة إعادة الكتابة.)
 
 ** معلومة
 
 ولأن PostgreSQL ينفّذ طرق العرض باستخدام هذه الآلية، لم تكن قابلة للتحديث قبل الإصدار 9.2 (عام 2012). ورغم أن طرق العرض القابلة للتحديث أُدخلت في الإصدار 9.3 (عام 2013)، فلا تزال هناك عدة قيود. لمزيد من التفاصيل، راجع [التوثيق الرسمي](https://www.postgresql.org/docs/current/static/sql-createview.html#SQL-CREATEVIEW-UPDATABLE-VIEWS).
 
-## 3.1.4. المخطِّط والمنفِّذ
+## 3.1.4. Planner and Executor (المخطِّط والمنفِّذ)
 
 يستقبل المخطِّط شجرة استعلام من المُعيد الكتابة ويُنشئ شجرة خطة (استعلام) مُحسَّنة للتنفيذ الفعّال بواسطة المنفِّذ.
 
@@ -366,7 +366,7 @@ testdb=# EXPLAIN SELECT * FROM tbl_a WHERE id < 300 ORDER BY data;
 
 ![](/images/postgres-internals/pgsql03-fig-3-05.webp)
 
-#### الشكل 3.5. شجرة خطة بسيطة والعلاقة بين شجرة الخطة ونتيجة الأمر EXPLAIN.
+#### Figure 3.5. A simple plan tree and the relationship between the plan tree and the result of the EXPLAIN command. (الشكل 3.5. شجرة خطة بسيطة والعلاقة بين شجرة الخطة ونتيجة الأمر EXPLAIN.)
 
 تتكوّن شجرة الخطة من عناصر تُسمى **عُقد الخطة** (plan nodes)، وهي مرتبطة بقائمة plantree في بنية `PlannedStmt`. وهذه العناصر معرَّفة في [plannodes.h](https://github.com/postgres/postgres/blob/master/src/include/nodes/plannodes.h). لمزيد من التفاصيل، راجع القسم 3.3.3 والقسم 3.5.4.2.
 
@@ -378,12 +378,12 @@ testdb=# EXPLAIN SELECT * FROM tbl_a WHERE id < 300 ORDER BY data;
 
 ![](/images/postgres-internals/pgsql03-fig-3-06.webp)
 
-#### الشكل 3.6. العلاقة بين المنفِّذ ومدير المخازن المؤقتة والملفات المؤقتة.
+#### Figure 3.6. The relationship among the executor, buffer manager and temporary files. (الشكل 3.6. العلاقة بين المنفِّذ ومدير المخازن المؤقتة والملفات المؤقتة.)
 
 علاوة على ذلك، عند الوصول إلى الصفوف، يستخدم PostgreSQL آلية تحكّم بالتزامن للحفاظ على ذرّية وعزل المعاملات النشطة. وتُفصَّل هذه الآلية في [الفصل 5](/book/postgres-internals/pgsql05/index).
 
 [^1]: من منظور تدفق التحكّم بدلًا من تدفق البيانات، يعالج المنفِّذ شجرة الخطة من الأعلى إلى الأسفل. فمثلًا، في هذا المثال، يستدعي المنفِّذ عقدة Sort، التي تُشغِّل بدورها عقدة المسح التسلسلي.
-# 3.2. تقدير الكلفة في استعلام ذي جدول واحد
+# 3.2. Cost Estimation in Single-Table Query (تقدير الكلفة في استعلام ذي جدول واحد)
 
 يستخدم PostgreSQL نموذج تحسين استعلامات **قائمًا على الكلفة**. والكلف قيم بلا أبعاد؛ فهي لا تعمل كمؤشرات أداء مطلقة، بل تُستخدم لمقارنة الأداء النسبي لعمليات مختلفة.
 
@@ -442,7 +442,7 @@ Indexes:
 - 3.2.3. الفرز
 - 3.2.4. تقدير العدد الأساسي
 
-## 3.2.1. المسح التسلسلي
+## 3.2.1. Sequential Scan (المسح التسلسلي)
 
 تُقدَّر كلفة المسح التسلسلي بواسطة الدالة cost_seqscan(). ويستكشف هذا القسم الفرعي تقدير الكلفة للاستعلام التالي:
 
@@ -504,7 +504,7 @@ testdb=# EXPLAIN SELECT * FROM tbl WHERE id <= 8000;
 
 كما يظهر في تقدير كلفة التشغيل، يفترض PostgreSQL أنه يجب قراءة جميع الصفحات من التخزين. ولا يأخذ المحسِّن في الاعتبار ما إذا كانت الصفحات الممسوحة مقيمة حاليًا في المخازن المؤقتة المشتركة.
 
-## 3.2.2. مسح الفهرس
+## 3.2.2. Index Scan (مسح الفهرس)
 
 رغم أن PostgreSQL يدعم [أساليب فهرسة](https://www.postgresql.org/docs/current/static/indexes-types.html) متنوعة &mdash; مثل B-Tree و[GiST](https://www.postgresql.org/docs/current/static/gist.html) و[GIN](https://www.postgresql.org/docs/current/static/gin.html) و[BRIN](https://www.postgresql.org/docs/current/static/brin.html) &mdash; فإن كلفة مسح الفهرس تُقدَّر باستخدام دالة الكلفة المشتركة [cost_index()](https://github.com/postgres/postgres/blob/ef6e028f05b3e4ab23c5edfdfff457e0d2a649f6/src/backend/optimizer/path/costsize.c#L549).
 
@@ -528,7 +528,7 @@ testdb=# SELECT relpages, reltuples FROM pg_class WHERE relname = 'tbl_data_idx'
 
 $$ \begin{align} N_{\text{index,tuple}} &= 10000 \tag{3-3} \\ N_{\text{index,page}} &= 30 \tag{3-4} \end{align} $$
 
-### 3.2.2.1. كلفة البدء
+### 3.2.2.1. Start-Up Cost (كلفة البدء)
 
 تمثّل كلفة بدء مسح الفهرس الكلفة المتكبَّدة من قراءة صفحات الفهرس للوصول إلى أول صف في الجدول الهدف. وتُعرَّف بالمعادلة التالية:
 
@@ -540,7 +540,7 @@ $$ \begin{align*} \text{'start-up cost'} = \{\mathrm{ceil}(\log_2 (N_{\text{inde
 
 $$ \begin{align} \text{'start-up cost'} = \{\mathrm{ceil}(\log_2(10000)) + (1 + 1) \times 50\} \times 0.0025 = 0.285 \tag{3-5} \end{align} $$
 
-### 3.2.2.2. كلفة التشغيل
+### 3.2.2.2. Run Cost (كلفة التشغيل)
 
 كلفة تشغيل مسح الفهرس هي مجموع كلفتي المعالج ومدخلات/مخرجات الجدول والفهرس معًا:
 
@@ -569,7 +569,7 @@ $$ \begin{align*} \text{'index cpu cost'} &= \text{Selectivity} \times N_{\text{
 
 وفيما يلي وصف موجز لحساب الانتقائية بأمثلة محددة. لمزيد من التفاصيل، راجع [التوثيق الرسمي](https://www.postgresql.org/docs/current/static/row-estimation-examples.html).
 
-#### القيم الأكثر شيوعًا (MCV)
+#### Most Common Values (MCV) (القيم الأكثر شيوعًا)
 
 تُخزَّن قيم MCV لكل عمود في عرض pg_stats في عمودين مرتبطين:
 
@@ -1118,7 +1118,7 @@ most_common_freqs | {0.274611,0.243523,0.227979,0.119171,0.0725389,0.0621762}
 
 وكما هو موضّح أعلاه، فإن التكرار في most_common_freqs المقابل لـ ‘Asia’ في most_common_vals هو $0.227979$. وبناءً على ذلك، تُعتمد هذه القيمة انتقائيةً لتقدير الكلفة.
 
-#### حدود المدرج التكراري (histogram_bounds)
+#### Histogram Bounds (حدود المدرج التكراري)
 
 إذا لم تكن قيم MCV متاحة &mdash; على سبيل المثال، عند التعامل مع أنواع صحيحة أو عشرية مزدوجة الدقة فريدة أو شديدة التنوّع &mdash; تُستخدم حدود المدرج التكراري (histogram_bounds).
 
@@ -1148,7 +1148,7 @@ testdb=# SELECT histogram_bounds FROM pg_stats WHERE tablename = 'tbl' AND attna
 
 ![](/images/postgres-internals/pgsql03-fig-3-07.webp)
 
-#### الشكل 3.7. الدلاء وhistogram_bounds.
+#### Figure 3.7. Buckets and histogram_bounds. (الشكل 3.7. الدلاء وhistogram_bounds.)
 
 يُحسَب انتقائية الاستعلام **WHERE** $\text{data} <= 240$ كما يلي. وبما أن القيمة $240$ تقع في الدلو الثاني (بين الحدين $200$ و$300$)، يُطبَّق الاستقراء الخطي:
 
@@ -1268,11 +1268,11 @@ testdb=# SELECT * FROM tbl_corr WHERE col_rand BETWEEN 2 AND 4;
 
 ![](/images/postgres-internals/pgsql03-fig-3-08.webp)
 
-#### الشكل 3.8. مثالان على ارتباط الفهرس.
+#### Figure 3.8. Two Examples of Index correlation. (الشكل 3.8. مثالان على ارتباط الفهرس.)
 
 وفي النهاية، ارتباط الفهرس مقياس إحصائي يُستخدم أثناء تقدير الكلفة ليعكس تأثير الوصول العشوائي إلى الإدخال/الإخراج. وهو يراعي التباين بين ترتيب الفهرس والترتيب الفيزيائي للصفوف داخل الجدول.
 
-### 3.2.2.3. الكلفة الإجمالية
+### 3.2.2.3. Total Cost (الكلفة الإجمالية)
 
 بناءً على المعادلتين (3-5) و(3-14)، تُحسَب الكلفة الإجمالية كما يلي:
 
@@ -1312,7 +1312,7 @@ testdb=# EXPLAIN SELECT id, data FROM tbl WHERE data <= 240;
 
 وتُوثَّق آثار الإعدادات غير المناسبة لـ random_page_cost على أداء الاستعلام في [هذه المدونة](https://web.archive.org/web/20171123101558/https://amplitude.engineering/how-a-single-postgresql-config-change-improved-slow-query-performance-by-50x-85593b8991b0?gi=15341f11d527).
 
-## 3.2.3. الفرز
+## 3.2.3. Sort (الفرز)
 
 يُستخدم مسار الفرز في عمليات مثل ORDER BY والمعالجة المسبقة لعمليات الربط بالدمج ووظائف داخلية أخرى. وتُقدَّر كلف الفرز بواسطة الدالة cost_sort().
 
@@ -1376,11 +1376,11 @@ testdb=# EXPLAIN SELECT id, data FROM tbl WHERE data <= 240 ORDER BY id;
 
 في السطر 4، تُعرض كلفة البدء والكلفة الإجمالية بالقيمتين $22.97$ و$23.57$ على التوالي.
 
-## 3.2.4. تقدير العدد الأساسي (Cardinality Estimation)
+## 3.2.4. Cardinality Estimation (تقدير العدد الأساسي)
 
 افترضت المناقشات السابقة أن الانتقائية يمكن تحديدها بدقة مطلقة. لكن في الواقع، كان تقدير الانتقائية واحدًا من أكثر المشكلات إلحاحًا وصعوبة في أنظمة قواعد البيانات منذ نشأتها.
 
-### 3.2.4.1. الانتقائية مقابل العدد الأساسي
+### 3.2.4.1. Selectivity vs. Cardinality (الانتقائية مقابل العدد الأساسي)
 
 بينما يستخدم PostgreSQL داخليًا الانتقائية، يركّز مجال قواعد البيانات الأوسع عمومًا على **العدد الأساسي** (Cardinality). ويُمثَّل العدد الأساسي بعدد صحيح، وتُعرَّف العلاقة بين الانتقائية والعدد الأساسي كما يلي:
 
@@ -1388,13 +1388,13 @@ $$ \text{Selectivity} = \frac{\text{Cardinality}}{N_{\text{tuple}}} $$
 
 حيث $N_{\text{tuple}}$ هو العدد الإجمالي للصفوف (rows) في الجدول. وسيُستخدم مصطلح العدد الأساسي في ما يلي بشكل أساسي.
 
-### 3.2.4.2. بيان صعوبة تقدير العدد الأساسي
+### 3.2.4.2. Demonstrating the Difficulty of Cardinality Estimation (بيان صعوبة تقدير العدد الأساسي)
 
 يوضّح مثال ملموس صعوبة تقدير العدد الأساسي.
 
 لنتأمل قاعدة بيانات تمثّل **100 قروي**. ويسجّل جدول `residents` فئة *العمر* (under18 وyoung وmiddle وelder) وحالة *رخصة* القيادة (none وstandard وgold). (وهنا، «رخصة gold» مصطلح يُستخدم في اليابان لرخصة تُمنح للسائقين الذين لم يتسبّبوا بحوادث أو مخالفات لمدة خمس سنوات.)
 
-#### **إعداد قاعدة البيانات**
+#### **Database Setup** (**إعداد قاعدة البيانات**)
 
 تُعرَّف بنية الجدول كما يلي:
 
@@ -1532,7 +1532,7 @@ testdb=# ANALYZE;
 ANALYZE
 ```
 
-#### **توزيع التكرارات**
+#### **Frequency Distribution** (**توزيع التكرارات**)
 
 تُستردّ **القيم الأكثر شيوعًا (MCVs)** وتكراراتها لعمودي age وlicense من pg_stats:
 
@@ -1569,7 +1569,7 @@ testdb=# SELECT most_common_vals, most_common_freqs FROM pg_stats WHERE tablenam
 | **standard** | 0.55 | 55 شخصًا |
 | **gold** | 0.05 | 5 أشخاص |
 
-#### **فشل التقدير الأولي (دون إدراك الارتباط)**
+#### **Initial Estimation Failure (Without Correlation Awareness)** (**فشل التقدير الأولي (دون إدراك الارتباط)**)
 
 يُنفَّذ بيان SELECT لاسترداد القرويين الذين تقل أعمارهم عن 18 عامًا ولا يمتلكون رخصة (none). ويقارن EXPLAIN ANALYZE القيمة المقدَّرة من المخطِّط بنتيجة التنفيذ الفعلية:
 
@@ -1590,13 +1590,13 @@ testdb-# 	 	  SELECT * FROM residents WHERE age = 'under18' AND license = 'none'
 
 وتعكس هذه القيمة الفعلية القيد الواقعي القائل إن من تقل أعمارهم عن 18 عامًا لا يمكنهم الحصول على رخصة قيادة (بموجب قانون هذه القرية أو القانون الياباني). وبناءً على ذلك، تنتمي مجموعة من تقل أعمارهم عن 18 عامًا بأكملها بالضرورة إلى فئة الرخصة «none»، ما يؤدي إلى $20$ صفًا مطابقًا بالضبط.
 
-#### **السبب الجذري: افتراض الاستقلال**
+#### **The Root Cause: Assuming Independence** (**السبب الجذري: افتراض الاستقلال**)
 
 يحسب مخطِّط PostgreSQL التقدير $8$ بضرب نسبة under18 ($0.2$) في نسبة none ($0.4$)، بافتراض أن العمودين مستقلان: $(0.2 \times 0.4) \times 100 = 0.08 \times 100 = 8$.
 
 تحسب مخطِّطات معظم أنظمة إدارة قواعد البيانات العلائقية العدد الأساسي بافتراض أن الأعمدة مستقلة بعضها عن بعض ما لم يُنص على خلاف ذلك. وهذا يتجاهل الارتباطات المحتملة بين البيانات. وبناءً على ذلك، كلما قوي الارتباط بين الأعمدة، تراجعت دقة تقدير المخطِّط. ولا يزال تقدير العدد الأساسي مجال بحث نشطًا.
 
-### 3.2.4.3. حل جزئي: الإحصاءات الموسَّعة
+### 3.2.4.3. A Partial Solution: Extended Statistics (حل جزئي: الإحصاءات الموسَّعة)
 
 لمعالجة ذلك، أدخل PostgreSQL دعم الإحصاءات الموسَّعة في الإصدار 13. وباستخدام عبارة [CREATE STATISTICS](https://www.postgresql.org/docs/current/sql-createstatistics.html)، يمكن التقاط الارتباط بين عمودي age وlicense في كائن إحصاءات جديد.
 
@@ -1664,7 +1664,7 @@ testdb-# 	 	  SELECT * FROM residents WHERE age = 'under18' AND license = 'gold'
 
 وبناءً على ذلك، لا يزال تقدير العدد الأساسي لعمليات JOIN يمثّل تحدّيًا كبيرًا. ورغم استمرار البحوث المكثفة، لم يتحقق بعد حل عملي قابل للتطبيق عالميًا لتقدير العدد الأساسي عبر الجداول.
 
-# 3.3. إنشاء شجرة الخطة لاستعلام ذي جدول واحد
+# 3.3. Creating the Plan Tree of a Single-Table Query (إنشاء شجرة الخطة لاستعلام ذي جدول واحد)
 
 ولأن معالجة المخطِّط بالغة التعقيد، يوضّح هذا القسم الحالة الأكثر أساسية: إنشاء شجرة خطة لاستعلام ذي جدول واحد. وتُغطّى العملية الأكثر تعقيدًا لإنشاء أشجار الخطط للاستعلامات متعددة الجداول في القسم 3.6.
 
@@ -2158,7 +2158,7 @@ struct PlannerInfo
 - 3.3.2. تحديد مسار الوصول الأقل كلفة
 - 3.3.3. إنشاء شجرة الخطة
 
-## 3.3.1. المعالجة المسبقة
+## 3.3.1. Preprocessing (المعالجة المسبقة)
 
 قبل إنشاء شجرة الخطة، يجري المخطِّط معالجة مسبقة لشجرة الاستعلام المخزَّنة في بنية `PlannerInfo`.
 
@@ -2174,9 +2174,9 @@ struct PlannerInfo
 
 ![](/images/postgres-internals/pgsql03-fig-3-09.webp)
 
-#### الشكل 3.9. مثال على تسطيح تعبيرات AND/OR.
+#### Figure 3.9. An example of flattening AND/OR expressions. (الشكل 3.9. مثال على تسطيح تعبيرات AND/OR.)
 
-## 3.3.2. تحديد مسار الوصول الأقل كلفة
+## 3.3.2. Determining the Cheapest Access Path (تحديد مسار الوصول الأقل كلفة)
 
 لتحديد مسار الوصول الأقل كلفة، يقدّر المخطِّط كلف جميع مسارات الوصول الممكنة ويختار المسار ذا الكلفة الأدنى. وتحديدًا، ينفّذ المخطِّط العمليات التالية:
 
@@ -2425,7 +2425,7 @@ typedef struct RelOptInfo
 
 ويوضّح المثالان التاليان هذه العملية بالتفصيل.
 
-### 3.3.2.1. المثال الأول
+### 3.3.2.1. Example 1 (المثال الأول)
 
 يستكشف هذا المثال استعلامًا بسيطًا ذا جدول واحد بلا فهارس. ويتضمّن الاستعلام عبارتي WHERE وORDER BY معًا:
 
@@ -2444,7 +2444,7 @@ testdb=# SELECT * FROM tbl_1 WHERE id < 300 ORDER BY data;
 
 ![](/images/postgres-internals/pgsql03-fig-3-10.webp)
 
-#### الشكل 3.10. كيفية تحديد المسار الأقل كلفة في المثال الأول
+#### Figure 3.10. How to identify the cheapest path of Example 1 (الشكل 3.10. كيفية تحديد المسار الأقل كلفة في المثال الأول)
 
 - (1) **إنشاء بنية RelOptInfo:** يُنشئ المخطِّط بنية RelOptInfo ويخزّنها في simple_rel_array ضمن PlannerInfo.
 - (2) **إضافة عبارة WHERE إلى baserestrictinfo:** تُضاف العبارة «id < 300» إلى baserestrictinfo بواسطة الدالة distribute_restrictinfo_to_rels() (المعرَّفة في [initsplan.c](https://github.com/postgres/postgres/blob/master/src/backend/optimizer/plan/initsplan.c)). ولأن الجدول الهدف لا يحتوي على فهارس، يبقى indexlist في RelOptInfo بالقيمة NULL.
@@ -2455,7 +2455,7 @@ testdb=# SELECT * FROM tbl_1 WHERE id < 300 ORDER BY data;
 
 ![](/images/postgres-internals/pgsql03-fig-3-11.webp)
 
-#### الشكل 3.11. كيفية تحديد المسار الأقل كلفة في المثال الأول. (تابع من الشكل 3.10)
+#### Figure 3.11. How to identify the cheapest path of Example 1. (continued from Figure 3.10) (الشكل 3.11. كيفية تحديد المسار الأقل كلفة في المثال الأول. (تابع من الشكل 3.10))
 
 - (5) **إنشاء RelOptInfo جديدة للفرز:** تُنشأ بنية RelOptInfo جديدة خصيصًا لمعالجة إجراء ORDER BY. ولاحظ أن هذه البنية الجديدة لا تحتوي على baserestrictinfo (معلومات عبارة WHERE).
 - (6) **إنشاء SortPath وربطه:** تُنشأ بنية `SortPath` وتُضاف إلى RelOptInfo الجديدة. ويتكوّن SortPath من مكوّنين رئيسيين: المسار نفسه (الذي يخزّن البيانات الوصفية لعملية الفرز) ومسار فرعي (يشير إلى مسار الوصول الأساسي الأقل كلفة).
@@ -2474,7 +2474,7 @@ typedef struct SortPath
 
 وتُنشأ شجرة الخطة النهائية بناءً على مسار الوصول الأقل كلفة المحدَّد هنا. وتُقدَّم تفاصيل هذا التحويل في القسم 3.3.3.
 
-### 3.3.2.2. المثال الثاني
+### 3.3.2.2. Example 2 (المثال الثاني)
 
 يفحص هذا المثال استعلامًا ذا جدول واحد على جدول يحتوي على فهرسين. ويتضمّن الاستعلام عبارة WHERE:
 
@@ -2496,7 +2496,7 @@ testdb=# SELECT * FROM tbl_2 WHERE id < 240;
 
 ![](/images/postgres-internals/pgsql03-fig-3-12.webp)
 
-#### الشكل 3.12. كيفية تحديد المسار الأقل كلفة في المثال الثاني.
+#### Figure 3.12. How to identify the cheapest path of Example 2. (الشكل 3.12. كيفية تحديد المسار الأقل كلفة في المثال الثاني.)
 
 - (1) **إنشاء بنية RelOptInfo:** يهيّئ المخطِّط بنية RelOptInfo للجدول الهدف.
 - (2) **إضافة baserestrictinfo وindexlist:** تُضاف عبارة WHERE «id < 240» إلى baserestrictinfo. وفي الوقت نفسه، تُضاف البيانات الوصفية للفهرسين &ndash; tbl_2_pkey وtbl_2_data_idx &ndash; إلى indexlist.
@@ -2504,7 +2504,7 @@ testdb=# SELECT * FROM tbl_2 WHERE id < 240;
 
 ![](/images/postgres-internals/pgsql03-fig-3-13.webp)
 
-#### الشكل 3.13. كيفية تحديد المسار الأقل كلفة في المثال الثاني. (تابع من الشكل 3.12)
+#### Figure 3.13. How to identify the cheapest path of Example 2. (continued from Figure 3.12) (الشكل 3.13. كيفية تحديد المسار الأقل كلفة في المثال الثاني. (تابع من الشكل 3.12))
 
 - (4) **إنشاء أول IndexPath وتقييمه:** يعالج المخطِّط الفهارس في indexlist تسلسليًا. أولًا، ينشئ `IndexPath` الخاص بـ tbl_2_pkey. ولأن tbl_2_pkey معرَّف على العمود ‘id’ وتصفّي عبارة WHERE بواسطة العمود نفسه، تُخزَّن العبارة في حقل indexclauses في IndexPath. ثم تقيّم الدالة add_path() هذا المسار. وإذا كانت كلفته الإجمالية أقل من مسار المسح التسلسلي القائم، فإنه يُدرَج في بداية pathlist.
 - (5) **إنشاء مسارات IndexPath اللاحقة وتقييمها:** بعد ذلك، يُنشأ IndexPath الخاص بـ tbl_2_data_idx. غير أنه لأن الاستعلام لا يحتوي على عامل تصفية متعلق بالعمود ‘data’، يبقى indexclauses في هذا المسار بالقيمة NULL. وتُقدَّر الكلفة، ويُمرَّر المسار إلى add_path().
@@ -2670,7 +2670,7 @@ struct IndexOptInfo
 
 ![](/images/postgres-internals/pgsql03-fig-3-14.webp)
 
-#### الشكل 3.14. كيفية تحديد المسار الأقل كلفة في المثال الثاني. (تابع من الشكل 3.13)
+#### Figure 3.14. How to identify the cheapest path of Example 2. (continued from Figure 3.13) (الشكل 3.14. كيفية تحديد المسار الأقل كلفة في المثال الثاني. (تابع من الشكل 3.13))
 
 - (6) **إنشاء بنية RelOptInfo جديدة:** تُهيَّأ بنية RelOptInfo جديدة لإتمام عملية الاختيار.
 - (7) **اختيار المسار الأقل كلفة وتخزينه:** في هذا المثال، يُختار مسح الفهرس باستخدام tbl_2_pkey بوصفه المسار الأقل كلفة. وبناءً على ذلك، يُضاف هذا المسار إلى pathlist في RelOptInfo الجديدة بوصفه الخطة المثلى.
@@ -2679,7 +2679,7 @@ struct IndexOptInfo
 
 لا تضيف الدالة add_path() بالضرورة كل مسار تستقبله. فقد تُهمل مسارًا جديدًا إذا كان أغلى بكثير من مسار قائم له ترتيب فرز (pathkeys) مماثل أو أفضل. ونظرًا لتعقيد منطق التقليم هذا، راجع تعليقات الشيفرة المصدرية الخاصة بالدالة add_path() لمزيد من التفاصيل.
 
-## 3.3.3. إنشاء شجرة الخطة
+## 3.3.3. Creating a Plan Tree (إنشاء شجرة الخطة)
 
 في المرحلة الأخيرة، يُنشئ المخطِّط شجرة خطة بناءً على المسار الأقل كلفة المحدَّد.
 
@@ -2917,7 +2917,7 @@ typedef struct SeqScan
 
 تصف الأقسام التالية شجرتي الخطة المنشأتين من المسارين الأقل كلفة المحدَّدين في المثالين السابقين.
 
-### 3.3.3.1. المثال الأول
+### 3.3.3.1. Example 1 (المثال الأول)
 
 يصف هذا القسم شجرة الخطة المنشأة للاستعلام في القسم 3.3.2.1.
 
@@ -2956,8 +2956,8 @@ typedef struct Sort
 
 ![](/images/postgres-internals/pgsql03-fig-3-15.webp)
 
-#### الشكل 3.15. أمثلة على أشجار الخطط.
-### 3.3.3.2. المثال الثاني
+#### Figure 3.15. Examples of plan trees. (الشكل 3.15. أمثلة على أشجار الخطط.)
+### 3.3.3.2. Example 2 (المثال الثاني)
 
 يصف المثال الثاني شجرة الخطة للاستعلام في القسم 3.3.2.2.
 
@@ -3032,7 +3032,7 @@ typedef struct IndexScan
 
 في هذا المثال، تعمل عبارة WHERE «id < 240» كمُسند وصول. وبناءً على ذلك، تُخزَّن في حقل indexqual في IndexScanNode، بدلًا من حقل qual العام.
 
-# 3.4. أداء المنفِّذ
+# 3.4. Executor Performance (أداء المنفِّذ)
 
 يصف هذا القسم العملية الأساسية للمنفِّذ أثناء معالجة الاستعلامات.
 
@@ -3044,7 +3044,7 @@ typedef struct IndexScan
 - 3.4.2. الدوال التجميعية
 - 3.4.3. القيود
 
-## 3.4.1. كيفية عمل المنفِّذ
+## 3.4.1. How the Executor Performs (كيفية عمل المنفِّذ)
 
 يستخدم PostgreSQL نموذج البركان (المعروف أيضًا بنموذج المكرِّر) لتنفيذ الاستعلامات.
 
@@ -3089,9 +3089,9 @@ testdb=# EXPLAIN SELECT * FROM tbl_1 WHERE id < 300 ORDER BY data;
 
 ![](/images/postgres-internals/pgsql03-fig-3-16.webp)
 
-#### الشكل 3.16. معالجة الفرز في المنفِّذ.
+#### Figure 3.16. Sort Processing in the Executor. (الشكل 3.16. معالجة الفرز في المنفِّذ.)
 
-### 3.4.1.1. دوال المسح
+### 3.4.1.1. Scanning Functions (دوال المسح)
 
 كما ذُكر في القسم 1.3، تُخزَّن صفوف البيانات في كتل فيزيائية بحجم 8 كيلوبايت. وللوصول إلى صف بيانات واحد، على المنفِّذ أن يجتاز طبقات عديدة، مثل مدير المخازن المؤقتة (انظر [الفصل 8](/book/postgres-internals/pgsql08/index)) والتحكّم بالتزامن (انظر [الفصل 5](/book/postgres-internals/pgsql05/index)). علاوة على ذلك، تختلف طريقة الوصول حسب ما إذا كانت كتلة البيانات تنتمي إلى جدول أو فهرس.
 
@@ -3099,7 +3099,7 @@ testdb=# EXPLAIN SELECT * FROM tbl_1 WHERE id < 300 ORDER BY data;
 
 فعلى سبيل المثال، في حالة المسح التسلسلي، يمكن الوصول إلى صفوف جدول تسلسليًا مع مراعاة المعاملات عبر استدعاء الدالة [SeqNext()](https://github.com/postgres/postgres/blob/6ba9892f5cb8c2f1c2592198d938cc8f5cf52edc/src/backend/executor/nodeSeqscan.c#L50) مرارًا. وفي حالة مسح الفهرس، يمكن تنفيذ مسح فهرس عبر استدعاء الدالة [IndexNext()](https://github.com/postgres/postgres/blob/6ba9892f5cb8c2f1c2592198d938cc8f5cf52edc/src/backend/executor/nodeIndexscan.c#L80) مرارًا.
 
-### 3.4.1.2. الملفات المؤقتة
+### 3.4.1.2. Temporary Files (الملفات المؤقتة)
 
 يستخدم المنفِّذ الذاكرة work_mem والمخازن المؤقتة temp_buffers المخصَّصة في الذاكرة لمعالجة الاستعلامات. غير أنه إذا تجاوزت مهمة &ndash; مثل الفرز أو التجميع بالتجزئة &mdash; الذاكرة المتاحة، يتحوّل المنفِّذ إلى ملفات مؤقتة على القرص.
 
@@ -3144,7 +3144,7 @@ $ ls -la $PGDATA/base/pgsql_tmp*
 -rw-------  1 postgres  postgres  10240000 12  4 14:18 pgsql_tmp8903.5
 ```
 
-## 3.4.2. الدوال التجميعية
+## 3.4.2. Aggregate Functions (الدوال التجميعية)
 
 عمليًا، يُعدّ الحساب الفعّال للدوال التجميعية دورًا حاسمًا لأنظمة قواعد البيانات. ويصف هذا القسم كيفية تعامل المنفِّذ مع الدوال التجميعية &mdash; مثل sum وaverage وvariance.
 
@@ -3169,7 +3169,7 @@ testdb=# SELECT sum(x) FROM d;
 
 ![](/images/postgres-internals/pgsql03-fig-3-17.webp)
 
-#### الشكل 3.17. شجرة خطة لدالة sum.
+#### Figure 3.17. A Plan Tree for the Sum Function. (الشكل 3.17. شجرة خطة لدالة sum.)
 
 وتظهر نتيجة الأمر EXPLAIN لهذا الاستعلام أدناه:
 
@@ -3198,11 +3198,11 @@ testdb=# EXPLAIN SELECT sum(x) FROM d;
 
 ![](/images/postgres-internals/pgsql03-fig-3-18.webp)
 
-#### الشكل 3.18. معالجة الدوال التجميعية في المنفِّذ.
+#### Figure 3.18. Aggregate Function Processing in the Executor. (الشكل 3.18. معالجة الدوال التجميعية في المنفِّذ.)
 
 وتستكشف الأقسام الفرعية التالية المعالجة الداخلية للدوال التجميعية بأمثلة محددة.
 
-### 3.4.2.1. المجموع والمتوسط
+### 3.4.2.1. Sum and Average (المجموع والمتوسط)
 
 صيغتا المجموع $S_{n}$ والمتوسط $A_{n}$ هما:
 
@@ -3233,7 +3233,7 @@ print("Sum=", S)
 print("Avg=", S/N)
 ```
 
-### 3.4.2.2. التباين
+### 3.4.2.2. Variance (التباين)
 
 لأغراض التبسيط، يُعرَّف التباين $V_{n}$ بناءً على مجموع مربعات الانحرافات عن المتوسط:
 
@@ -3260,7 +3260,7 @@ testdb=# SELECT var_pop(x) FROM d;
 (1 row)
 ```
 
-#### 3.4.2.2.1. حساب التباين بمرور واحد (الإصدارات 11 أو أقدم)
+#### 3.4.2.2.1. One-Pass Variance Calculation (Versions 11 or earlier) (حساب التباين بمرور واحد (الإصدارات 11 أو أقدم))
 
 يتطلب التنفيذ الساذج لصيغة التباين (3-18) مرورين على البيانات: الأول لحساب المتوسط والثاني لحساب مجموع مربعات الفروق.
 
@@ -3298,7 +3298,7 @@ print("Var_pop=", V/N)
 
 $$ \begin{align*} V_{n} &= \sum_{i=1}^{n} (x_{i} - A_{n})^{2} = \sum_{i=1}^{n} (x_{i}^{2} - 2 A_{n} x_{i} + (A_{n})^{2}) = \sum_{i=1}^{n} x_{i}^{2} - 2 A_{n} \sum_{i=1}^{n} x_{i} + \sum_{i=1}^{n} (A_{n})^{2} \\ &= \sum_{i=1}^{n} x_{i}^{2} - 2 \frac{S_{n}}{n} \sum_{i=1}^{n} x_{i} + \sum_{i=1}^{n} \left( \frac{S_{n}}{n} \right)^{2} = \sum_{i=1}^{n} x_{i}^{2} - 2 \frac{S_{n}}{n} S_{n} + n \cdot \left( \frac{S_{n}}{n} \right)^{2} \\ &= \sum_{i=1}^{n} x_{i}^{2} - \frac{2}{n} (S_{n})^{2} + \frac{1}{n} (S_{n})^{2} \\ &= \sum_{i=1}^{n} x_{i}^{2} - \frac{1}{n} (S_{n})^{2} \end{align*} $$
 
-#### 3.4.2.2.2. طريقة Youngs وCramer (الإصدارات 12 أو أحدث)
+#### 3.4.2.2.2. Youngs and Cramer method (Versions 12 or later) (طريقة Youngs وCramer (الإصدارات 12 أو أحدث))
 
 في عام 2016، سلّطت ورقة بحثية بعنوان «[A Closer Look at Variance ImplementationsIn Modern Database Systems](https://sigmodrecord.org/publications/sigmodRecord/1612/pdfs/05_vision_Kamat.pdf)» الضوء على قيود الدقة في حساب التباين في PostgreSQL.
 
@@ -3331,7 +3331,7 @@ print("Var_samp=", V/(N-1))
 print("Var_pop=", V/N)
 ```
 
-## 3.4.3. القيود
+## 3.4.3. Constraints (القيود)
 
 عندما ينفّذ PostgreSQL عبارة INSERT أو UPDATE أو DELETE، يتحقق المنفِّذ من القيود المعرَّفة على الجدول الهدف.
 
@@ -3400,7 +3400,7 @@ ExecInsert() @ nodeModifyTable.c
 
 وتشرح الأقسام التالية كل نوع من أنواع القيود بمزيد من التفصيل.
 
-### 3.4.3.1. قيود NOT NULL وCHECK
+### 3.4.3.1. NOT NULL and CHECK Constraints (قيود NOT NULL وCHECK)
 
 يتحقق PostgreSQL من هذين القيدين في **الكتلة 1**.
 
@@ -3410,7 +3410,7 @@ ExecInsert() @ nodeModifyTable.c
 
 وتنطبق الآلية نفسها على عبارات UPDATE.
 
-### 3.4.3.2. قيود PRIMARY KEY وUNIQUE
+### 3.4.3.2. PRIMARY KEY and UNIQUE Constraints (قيود PRIMARY KEY وUNIQUE)
 
 يتحقق PostgreSQL من قيود **PRIMARY KEY** و**UNIQUE** في **الكتلة 3**.
 
@@ -3420,7 +3420,7 @@ ExecInsert() @ nodeModifyTable.c
 
 وتنطبق الآلية نفسها على عبارات UPDATE.
 
-### 3.4.3.3. قيود FOREIGN KEY
+### 3.4.3.3. FOREIGN KEY Constraints (قيود FOREIGN KEY)
 
 يتحقق PostgreSQL من قيود **FOREIGN KEY** في **الكتلة 4**.
 
@@ -3465,7 +3465,7 @@ FOR KEY SHARE OF x;
 
 وبناءً على ذلك، يؤدي إدراج صف واحد في الجدول الابن إلى تنفيذ استعلام SELECT داخلي إضافي.
 
-#### التحقق المباشر من FOREIGN KEY في PostgreSQL 19
+#### Direct FOREIGN KEY Validation in PostgreSQL 19 (التحقق المباشر من FOREIGN KEY في PostgreSQL 19)
 
 يقدّم الإصدار 19 من PostgreSQL (عام 2026) مسار تنفيذ جديدًا للتحقق من FOREIGN KEY.
 
@@ -3480,7 +3480,7 @@ FOR KEY SHARE OF x;
 
 [^1]: تحسب هذه الطريقة التباين تكراريًا دون الحاجة إلى مجموع المربعات، ما يقلّل خطر الإلغاء الكارثي في الحساب العشري العائم.
 
-# 3.5. عمليات الربط (Join Operations)
+# 3.5. Join Operations (عمليات الربط)
 
 يدعم PostgreSQL ثلاث عمليات ربط: الربط بالحلقة المتداخلة، والربط بالدمج، والربط بالتجزئة. وللربط بالحلقة المتداخلة والربط بالدمج في PostgreSQL عدة صور مختلفة.
 
@@ -3504,7 +3504,7 @@ FOR KEY SHARE OF x;
 
 لاحظ أن أساليب الربط الثلاثة المدعومة في PostgreSQL يمكنها تنفيذ جميع عمليات الربط، ليس INNER JOIN فقط، بل أيضًا LEFT/RIGHT OUTER JOIN وFULL OUTER JOIN وغيرها. غير أننا نركّز في هذا الفصل على NATURAL INNER JOIN لأغراض التبسيط.
 
-# 3.6. إنشاء شجرة الخطة لاستعلام متعدد الجداول
+# 3.6. Creating the Plan Tree of Multiple-Table Query (إنشاء شجرة الخطة لاستعلام متعدد الجداول)
 
 يُشرح في هذا القسم عملية إنشاء شجرة خطة لاستعلام متعدد الجداول.
 
@@ -3514,7 +3514,7 @@ FOR KEY SHARE OF x;
 - 3.6.2. تحديد المسار الأقل كلفة
 - 3.6.3. تحديد المسار الأقل كلفة لاستعلام بثلاثة جداول
 
-## 3.6.1. المعالجة المسبقة
+## 3.6.1. Preprocessing (المعالجة المسبقة)
 
 تستدعي الدالة subquery_planner()، المعرَّفة في [planner.c](https://github.com/postgres/postgres/blob/master/src/backend/optimizer/plan/planner.c)، مرحلة المعالجة المسبقة.
 
@@ -3538,7 +3538,7 @@ testdb=# SELECT * FROM tbl_a AS a, tbl_b as b WHERE a.id = b.id;
 
 **تحويل عمليات الربط الخارجي إلى ربط داخلي:** يحوّل المخطِّط عملية ربط خارجي إلى ربط داخلي كلما سمحت شروط الربط أو قيود عبارة WHERE بتنفيذ ربط داخلي أكثر كفاءة دون تغيير مجموعة النتائج.
 
-## 3.6.2. تحديد المسار الأقل كلفة
+## 3.6.2. Determining the Cheapest Path (تحديد المسار الأقل كلفة)
 
 لتحديد شجرة الخطة المثلى، على المخطِّط أن ينظر في جميع توليفات الفهارس وأساليب الربط. وهذه عملية مكلفة للغاية وتصبح مستحيلة إذا زاد عدد الجداول بسبب الانفجار التوليفي.
 
@@ -3558,7 +3558,7 @@ testdb=# SELECT * FROM tbl_a AS a, tbl_b as b WHERE a.id = b.id;
 
 ![](/images/postgres-internals/pgsql03-fig-3-34.webp)
 
-#### الشكل 3.34. كيفية تحديد مسار الوصول الأقل كلفة باستخدام البرمجة الديناميكية.
+#### Figure 3.34. How to identify the cheapest access path using dynamic programming. (الشكل 3.34. كيفية تحديد مسار الوصول الأقل كلفة باستخدام البرمجة الديناميكية.)
 
 وبإعادة استخدام المسارات الأقل كلفة للمسائل الجزئية في كل مستوى، يمكن للمخطِّط تحديد شجرة الخطة المثلى بكفاءة.
 
@@ -3584,13 +3584,13 @@ testdb=# \d tbl_b
 testdb=# SELECT * FROM tbl_a AS a, tbl_b AS b WHERE a.id = b.id AND b.data < 400;
 ```
 
-### 3.6.2.1. المعالجة في المستوى 1
+### 3.6.2.1. Processing in Level 1 (المعالجة في المستوى 1)
 
 في المستوى 1، يُنشئ المخطِّط بنية RelOptInfo ويقدّر أقل الكلف لكل علاقة في الاستعلام. وتُضاف بنى RelOptInfo هذه إلى simple_rel_array داخل بنية PlannerInfo الخاصة بالاستعلام (راجع الشكل 3.35).
 
 ![](/images/postgres-internals/pgsql03-fig-3-35.webp)
 
-#### الشكل 3.35. PlannerInfo وRelOptInfo بعد المعالجة في المستوى 1.
+#### Figure 3.35. The PlannerInfo and RelOptInfo after processing in Level 1. (الشكل 3.35. PlannerInfo وRelOptInfo بعد المعالجة في المستوى 1.)
 
 يحتوي RelOptInfo الخاص بالجدول tbl_a على ثلاثة مسارات وصول، تُضاف إلى قائمة pathlist الخاصة به. وترتبط كل بنية RelOptInfo بأقل مسارات الكلف لديها:
 
@@ -3600,13 +3600,13 @@ testdb=# SELECT * FROM tbl_a AS a, tbl_b AS b WHERE a.id = b.id AND b.data < 400
 
 وفي المقابل، لا يحتوي RelOptInfo الخاص بالجدول tbl_b إلا على مسار وصول واحد بالمسح التسلسلي لأن tbl_b لا يملك فهرسًا مرتبطًا به.
 
-### 3.6.2.2. المعالجة في المستوى 2
+### 3.6.2.2. Processing in Level 2 (المعالجة في المستوى 2)
 
 في المستوى 2، تُنشأ بنية RelOptInfo لعلاقة الربط وتُضاف إلى join_rel_list في PlannerInfo (راجع الشكل 3.36 [1]).
 
 ![](/images/postgres-internals/pgsql03-fig-3-36.webp)
 
-#### الشكل 3.36. PlannerInfo وRelOptInfo بعد المعالجة في المستوى 2.
+#### Figure 3.36. The PlannerInfo and RelOptInfo after processing in Level 2. (الشكل 3.36. PlannerInfo وRelOptInfo بعد المعالجة في المستوى 2.)
 
 ثم يقدّر المخطِّط كلف جميع مسارات الربط الممكنة ويحدّد أفضل مسار وصول &mdash; ذاك ذا الكلفة الإجمالية الأقل. وتخزّن RelOptInfo هذه النتيجة كمسار الكلفة الإجمالية الأقل لديها.
 
@@ -3651,7 +3651,7 @@ testdb=# EXPLAIN  SELECT * FROM tbl_b AS b, tbl_c AS c WHERE c.id = b.id AND b.d
 (6 rows)
 ```
 
-## 3.6.3. تحديد المسار الأقل كلفة لاستعلام بثلاثة جداول
+## 3.6.3. Determining the Cheapest Path of a Triple-Table Query (تحديد المسار الأقل كلفة لاستعلام بثلاثة جداول)
 
 عملية تحديد المسار الأقل كلفة لاستعلام يشمل ثلاثة جداول هي كما يلي:
 
@@ -3741,7 +3741,7 @@ testdb-#                      WHERE a.id = b.id AND b.id = c.id AND a.data < 40;
 
 وبناءً على ذلك، ينفّذ المنفِّذ أولًا الربط بالتجزئة بين tbl_a وtbl_b ثم ينفّذ الربط المفهرس بالحلقة المتداخلة مع tbl_c.
 
-# 3.7. الاستعلام المتوازي (Parallel Query)
+# 3.7. Parallel Query (الاستعلام المتوازي)
 
 [الاستعلام المتوازي](https://www.postgresql.org/docs/current/parallel-query.html)، الذي أُدخل في الإصدار 9.6 (عام 2016)، ميزة تعالج استعلامًا واحدًا باستخدام عدة عمليات عمال في الخلفية.
 
@@ -3751,7 +3751,7 @@ testdb-#                      WHERE a.id = b.id AND b.id = c.id AND a.data < 40;
 
 ![](/images/postgres-internals/pgsql03-fig-3-37.webp)
 
-#### الشكل 3.37. مفهوم الاستعلام المتوازي.
+#### Figure 3.37. Parallel Query Concept. (الشكل 3.37. مفهوم الاستعلام المتوازي.)
 
 والمعامل [parallel_leader_participation](https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-PARALLEL-LEADER-PARTICIPATION)، الذي أُدخل في الإصدار 11 (والمفعَّل افتراضيًا)، يتيح لعملية القائد المساعدة في تنفيذ الاستعلام أثناء انتظار ردود العمال. غير أنه لتبسيط الشروح والأشكال التالية، يُفترض أن عملية القائد تنتظر فقط (أي أن parallel_leader_participation معطَّل).
 
@@ -3777,13 +3777,13 @@ testdb-#                      WHERE a.id = b.id AND b.id = c.id AND a.data < 40;
 - 3.7.2. الربط المتوازي
 - 3.7.3. التجميع المتوازي
 
-## 3.7.1. نظرة عامة
+## 3.7.1. Overview (نظرة عامة)
 
 يوضّح الشكل 3.38 مسار تنفيذ استعلام متوازٍ في PostgreSQL.
 
 ![](/images/postgres-internals/pgsql03-fig-3-38.webp)
 
-#### الشكل 3.38. كيفية تنفيذ الاستعلام المتوازي.
+#### Figure 3.38. How Parallel Query Performs. (الشكل 3.38. كيفية تنفيذ الاستعلام المتوازي.)
 
 - (1) **القائد ينشئ الخطة:** ينشئ المحسِّن شجرة خطة تتضمّن عقدًا قادرة على التنفيذ المتوازي.
 - (2) **القائد يخزّن المعلومات المشتركة:** لمزامنة التنفيذ بين عملية القائد وعمليات العمال، يخزّن القائد معلومات أساسية (مثل شجرة الخطة وحالة الجلسة) في منطقة الذاكرة المشتركة الديناميكية (DSM) الخاصة به.
@@ -3806,7 +3806,7 @@ testdb=# ANALYZE;
 ANALYZE
 ```
 
-### 3.7.1.1. إنشاء الخطة المتوازية
+### 3.7.1.1. Creating Parallel Plan (إنشاء الخطة المتوازية)
 
 لا ينظر المحسِّن في الاستعلام المتوازي دائمًا. فهو لا ينظر في التنفيذ المتوازي إلا عندما يكون حجم الجدول الواجب مسحه أكبر من أو يساوي [min_parallel_table_scan_size](https://www.postgresql.org/docs/current/runtime-config-query.html#GUC-MIN-PARALLEL-TABLE-SCAN-SIZE) (القيمة الافتراضية: 8 ميجابايت)، أو إذا كان حجم الفهرس أكبر من أو يساوي [min_parallel_index_scan_size](https://www.postgresql.org/docs/current/runtime-config-query.html#GUC-MIN-PARALLEL-INDEX-SCAN-SIZE) (القيمة الافتراضية: 512 كيلوبايت).
 
@@ -3838,7 +3838,7 @@ testdb=# EXPLAIN SELECT * FROM d WHERE id BETWEEN 1 AND 100;
 
 ![](/images/postgres-internals/pgsql03-fig-3-39.webp)
 
-#### الشكل 3.39. شجرة خطة القائد
+#### Figure 3.39. Leader's Plan Tree (الشكل 3.39. شجرة خطة القائد)
 
 عقدة Gather خاصة بالاستعلامات المتوازية وتجمع النتائج من عمليات العمال. وإضافة إلى Gather، تستخدم الاستعلامات المتوازية عقدًا متخصصة أخرى:
 
@@ -3848,7 +3848,7 @@ testdb=# EXPLAIN SELECT * FROM d WHERE id BETWEEN 1 AND 100;
 
 وتنفّذ عمليات العمال شجرة الخطة الفرعية الواقعة تحت عقدة Gather. ولكي تُدرَج عقدة في هذه الخطة الفرعية، يجب أن تكون سمة ‘parallel_safe’ فيها مضبوطة على `True`. وفي المثال أعلاه، تنفّذ عمليات العمال عقدة Parallel Seq Scan وعوامل التصفية المرتبطة بها.
 
-### 3.7.1.2. تخزين المعلومات المشتركة
+### 3.7.1.2. Storing Shared Information (تخزين المعلومات المشتركة)
 
 لتنفيذ استعلام تعاونيًا، يخزّن القائد المعلومات التي تحتاجها عمليات العمال في منطقة الذاكرة المشتركة الديناميكية (DSM) الخاصة به.
 
@@ -3870,7 +3870,7 @@ testdb=# EXPLAIN SELECT * FROM d WHERE id BETWEEN 1 AND 100;
 
 إضافة إلى ذلك، يخصّص القائد طابور TupleQueue (المعرَّف في [tqueue.c](https://github.com/postgres/postgres/blob/master/src/backend/executor/tqueue.c)) داخل DSM. ويعمل هذا الطابور كقناة التواصل التي يقرأ القائد عبرها النتائج التي يعيدها العمال.
 
-### 3.7.1.3. إنشاء العمال
+### 3.7.1.3. Creating Workers (إنشاء العمال)
 
 قد يختلف عدد العمال في خطة الاستعلام عن عدد العمال الذين أُطلقوا فعليًا. ويرجع ذلك إلى أن العدد الإجمالي للعمال محدود بالمعامل [max_parallel_workers](https://www.postgresql.org/docs/current/runtime-config-resource.html#GUC-MAX-PARALLEL-WORKERS). كذلك قد لا تتوفر خانات عمال كافية إذا كانت استعلامات متوازية أخرى قيد التنفيذ في الوقت نفسه.
 
@@ -3891,7 +3891,7 @@ testdb=# EXPLAIN ANALYZE SELECT * FROM d WHERE id BETWEEN 1 AND 100;
 (8 rows)
 ```
 
-### 3.7.1.4. تهيئة العمال
+### 3.7.1.4. Setting Up Workers (تهيئة العمال)
 
 عند بدء التشغيل، يقرأ كل عامل معلومات حالة التنفيذ والاستعلام المشتركة التي أعدّها القائد في DSM.
 
@@ -3903,9 +3903,9 @@ testdb=# EXPLAIN ANALYZE SELECT * FROM d WHERE id BETWEEN 1 AND 100;
 
 ![](/images/postgres-internals/pgsql03-fig-3-40.webp)
 
-#### الشكل 3.40. شجرة خطة العامل المنشأة من شجرة خطة القائد
+#### Figure 3.40. Worker's Plan Tree Created from Leader's Plan Tree (الشكل 3.40. شجرة خطة العامل المنشأة من شجرة خطة القائد)
 
-### 3.7.1.5. مسح الصفوف وإعادة النتائج
+### 3.7.1.5. Scanning Rows and Returning Results (مسح الصفوف وإعادة النتائج)
 
 كما نوقش في القسم 3.4.1.1، فإن طرائق المنفِّذ للوصول إلى صفوف البيانات مجرَّدة للغاية. وينطبق هذا المبدأ أيضًا على الاستعلامات المتوازية.
 
@@ -3913,11 +3913,11 @@ testdb=# EXPLAIN ANALYZE SELECT * FROM d WHERE id BETWEEN 1 AND 100;
 
 وبالمثل، تُعاد النتائج إلى عقدة Gather عبر طابور TupleQueue الموجود في DSM.
 
-### 3.7.1.6. جمع النتائج
+### 3.7.1.6. Gathering Results (جمع النتائج)
 
 عقدة Gather عقدة خاصة بالاستعلامات المتوازية تجمع النتائج التي يعيدها العمال.
 
-## 3.7.2. الربط المتوازي
+## 3.7.2. Parallel Join (الربط المتوازي)
 
 تدعم الاستعلامات المتوازية في PostgreSQL الربط بالحلقة المتداخلة والربط بالدمج والربط بالتجزئة.
 
@@ -3954,7 +3954,7 @@ testdb=# ANALYZE;
 ANALYZE
 ```
 
-### 3.7.2.1. الربط بالحلقة المتداخلة
+### 3.7.2.1. Nested Loop Join (الربط بالحلقة المتداخلة)
 
 في الربط المتوازي القياسي بالحلقة المتداخلة، لا يُعالَج الجدول الداخلي على التوازي. وبدلًا من ذلك، على كل عامل معالجة الجدول الداخلي بأكمله بشكل مستقل.
 
@@ -3984,7 +3984,7 @@ testdb=# EXPLAIN SELECT * FROM d, f WHERE d.data = f.data AND f.id < 10000;
 
 ![](/images/postgres-internals/pgsql03-fig-3-41.webp)
 
-#### الشكل 3.41. الربط المُجسَّد بالحلقة المتداخلة في الاستعلام المتوازي.
+#### Figure 3.41. Materialize Nested Loop Join in Parallel Query. (الشكل 3.41. الربط المُجسَّد بالحلقة المتداخلة في الاستعلام المتوازي.)
 
 في المقابل، يكون الربط المفهرس بالحلقة المتداخلة أكثر كفاءة بكثير. فرغم أن مسح الجدول الداخلي نفسه غير «مشترك»، يستخدم كل عامل الفهرس لاسترجاع الصفوف ذات الصلة فقط من الجدول الداخلي بسرعة.
 
@@ -4004,9 +4004,9 @@ testdb=# EXPLAIN SELECT * FROM d, f WHERE d.id = f.id AND f.id < 10000;
 
 ![](/images/postgres-internals/pgsql03-fig-3-42.webp)
 
-#### الشكل 3.42. الربط المفهرس بالحلقة المتداخلة في الاستعلام المتوازي.
+#### Figure 3.42. Indexed Nested Loop Join in Parallel Query. (الشكل 3.42. الربط المفهرس بالحلقة المتداخلة في الاستعلام المتوازي.)
 
-### 3.7.2.2. الربط بالدمج
+### 3.7.2.2. Merge Join (الربط بالدمج)
 
 على غرار الربط بالحلقة المتداخلة، يعالج الربط القياسي بالدمج الجدول الداخلي لجميع الصفوف. وبناءً على ذلك، على كل عامل تنفيذ عملية الفرز الخاصة به للجدول الداخلي بشكل مستقل.
 
@@ -4034,7 +4034,7 @@ testdb=# EXPLAIN SELECT * FROM d, f WHERE d.id = f.id AND d.id < 100000;
 (9 rows)
 ```
 
-### 3.7.2.3. الربط بالتجزئة
+### 3.7.2.3. Hash Join (الربط بالتجزئة)
 
 في الإصدارين 9.6 و10 من PostgreSQL، يبني كل عامل مشارك في ربط متوازٍ بالتجزئة جدول تجزئة خاصًا به للجدول الداخلي. ويؤدي ذلك إلى استخدام مرتفع للذاكرة وعمل مكرّر.
 
@@ -4078,13 +4078,13 @@ testdb=# EXPLAIN SELECT * FROM d, f WHERE d.id = f.id;
 (7 rows)
 ```
 
-## 3.7.3. التجميع المتوازي
+## 3.7.3. Parallel Aggregate (التجميع المتوازي)
 
 يمكن معالجة معظم الدوال التجميعية في PostgreSQL على التوازي. ويعتمد ما إذا كانت دالة معينة تدعم التوازي على ما إذا كان وضعها `Partial Mode` مضبوطًا على `YES` في [التوثيق الرسمي](https://www.postgresql.org/docs/current/functions-aggregate.html).
 
 ويختار المخطِّط بين استراتيجيتين رئيسيتين بناءً على العدد المقدَّر للصفوف الهدف.
 
-### 3.7.3.1. الاستراتيجية 1: تجميع بسيط (عدد صفوف صغير)
+### 3.7.3.1. Strategy 1: Simple Aggregation (Small Row Count) (الاستراتيجية 1: تجميع بسيط (عدد صفوف صغير))
 
 عندما يكون العدد المتوقَّع للصفوف صغيرًا، ينفّذ العمال المسح، لكن التجميع الفعلي يحدث في عملية القائد:
 
@@ -4114,7 +4114,7 @@ testdb=# EXPLAIN SELECT var_pop(id) FROM d where id BETWEEN 1 AND 10;
 (5 rows)
 ```
 
-### 3.7.3.2. الاستراتيجية 2: تجميع جزئي/نهائي (عدد صفوف كبير)
+### 3.7.3.2. Strategy 2: Partial/Finalize Aggregation (Large Row Count) (الاستراتيجية 2: تجميع جزئي/نهائي (عدد صفوف كبير))
 
 عندما يكون العدد المتوقَّع للصفوف كبيرًا، يكون تقليل حجم البيانات قبل إرسالها عبر DSM أكثر كفاءة:
 
@@ -4146,7 +4146,7 @@ testdb=# EXPLAIN  SELECT var_pop(id) FROM d where data > 100;
 (6 rows)
 ```
 
-### 3.7.3.3. المنطق الرياضي للتجميع المتوازي
+### 3.7.3.3. Mathematical Logic for Parallel Aggregation (المنطق الرياضي للتجميع المتوازي)
 
 لدمج النتائج من عمال مختلفين (مثل المجاميع والمتوسطات والتباينات)، يستخدم PostgreSQL الصيغ التالية (انظر الملحق 1.2 للتفاصيل):
 

@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/aws/s3-static-site-exercise"
 ---
 
-لقد تعلمت الأجزاء المنفردة: إنشاء **bucket (دلو)**، ورفع الملفات، وكتابة **bucket policy (سياسة دلو)**، وتمكين **static website hosting (استضافة المواقع الثابتة)**، وتهيئة **versioning (الإصدارات)**. الآن اجمعها كلها. في هذا التمرين، ستنشر موقعًا ثابتًا كاملًا على S3 وتصل إليه في المتصفح.
+لقد تعلمت الأجزاء المنفردة: إنشاء **bucket (حاوية)**، ورفع الملفات، وكتابة **bucket policy (سياسة حاوية)**، وتمكين **static website hosting (استضافة المواقع الثابتة)**، وتهيئة **versioning (الإصدارات)**. الآن اجمعها كلها. في هذا التمرين، ستنشر موقعًا ثابتًا كاملًا على S3 وتصل إليه في المتصفح.
 
 > **نصيحة**
 >
@@ -131,7 +131,7 @@ document.getElementById('timestamp').textContent =
 </html>
 ```
 
-## Create the Bucket (أنشئ الدلو)
+## Create the Bucket (أنشئ الحاوية)
 
 أنشئ bucket S3. تذكّر أن أسماء الدلاء فريدة عالميًا—إذا كان `my-frontend-app-assets` محجوزًا، فأضف لاحقة فريدة.
 
@@ -167,7 +167,7 @@ aws s3api get-public-access-block \
   --output json
 ```
 
-## Apply a Bucket Policy (تطبيق سياسة دلو)
+## Apply a Bucket Policy (تطبيق سياسة حاوية)
 
 طبّق bucket policy تسمح بالقراءة العامة:
 
@@ -332,7 +332,7 @@ aws s3api list-object-versions \
 
 ## Cleanup (التنظيف)
 
-لا يمكن حذف bucket ذي إصدارات حتى تُزال كل نسخة object **و**كل **delete marker (علامة حذف)**. شغّل هاتين المرحلتين—واحدة للإصدارات وواحدة لعلامات الحذف—مع حمايات حتى لا يفشل دلو جديد لا يحتوي على شيء في إحدى القائمتين. ثم أزل bucket:
+لا يمكن حذف bucket ذي إصدارات حتى تُزال كل نسخة object **و**كل **delete marker (علامة حذف)**. شغّل هاتين المرحلتين—واحدة للإصدارات وواحدة لعلامات الحذف—مع حمايات حتى لا يفشل حاوية جديد لا يحتوي على شيء في إحدى القائمتين. ثم أزل bucket:
 
 ```bash
 # 1. Delete every non-current object version (skip if there are none)
