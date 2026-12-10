@@ -22,14 +22,32 @@
       "firstSection": "part 1 · 5 conditional statements"
     },
     {
-      "en": "actual argument",
-      "ar": "الوسيط الفعلي",
-      "firstPage": "part-4--2-more-functions",
-      "firstSection": "part 4 · 2 more functions"
+      "en": "Global frame",
+      "ar": "الإطار العام",
+      "firstPage": "part-5--2-references",
+      "firstSection": "part 5 · 2 references"
     },
     {
-      "en": "actual parameter",
-      "ar": "المعامل الفعلي",
+      "en": "ID",
+      "ar": "معرّف المتغيّر",
+      "firstPage": "part-5--2-references",
+      "firstSection": "part 5 · 2 references"
+    },
+    {
+      "en": "Latitude",
+      "ar": "خط العرض",
+      "firstPage": "part-6--1-reading-files",
+      "firstSection": "part 6 · 1 reading files"
+    },
+    {
+      "en": "Longitude",
+      "ar": "خط الطول",
+      "firstPage": "part-6--1-reading-files",
+      "firstSection": "part 6 · 1 reading files"
+    },
+    {
+      "en": "actual",
+      "ar": "الفعلي",
       "firstPage": "part-4--2-more-functions",
       "firstSection": "part 4 · 2 more functions"
     },
@@ -91,7 +109,14 @@
       "en": "debugging",
       "ar": "تنقيح الأخطاء",
       "firstPage": "part-2--1-programming_terminology",
-      "firstSection": "part 2 · 1 programming terminology"
+      "firstSection": "part 2 · 1 programming terminology",
+      "note": "also اكتشاف الأخطاء on part-6--3-errors"
+    },
+    {
+      "en": "dictionary",
+      "ar": "القاموس",
+      "firstPage": "part-5--3-dictionary",
+      "firstSection": "part 5 · 3 dictionary"
     },
     {
       "en": "elements",
@@ -100,10 +125,28 @@
       "firstSection": "part 4 · 3 lists"
     },
     {
+      "en": "exceptions",
+      "ar": "استثناءات",
+      "firstPage": "part-6--3-errors",
+      "firstSection": "part 6 · 3 errors"
+    },
+    {
       "en": "f-strings",
       "ar": "السلاسل النصية ذات البادئة f",
       "firstPage": "part-1--3-more-about-variables",
       "firstSection": "part 1 · 3 more about variables"
+    },
+    {
+      "en": "factorial",
+      "ar": "المضروب",
+      "firstPage": "part-6--3-errors",
+      "firstSection": "part 6 · 3 errors"
+    },
+    {
+      "en": "file handle",
+      "ar": "مقبض الملف",
+      "firstPage": "part-6--1-reading-files",
+      "firstSection": "part 6 · 1 reading files"
     },
     {
       "en": "floor function",
@@ -112,14 +155,8 @@
       "firstSection": "part 2 · 1 programming terminology"
     },
     {
-      "en": "formal argument",
-      "ar": "الوسيط الشكلي",
-      "firstPage": "part-4--2-more-functions",
-      "firstSection": "part 4 · 2 more functions"
-    },
-    {
-      "en": "formal parameter",
-      "ar": "المعامل الشكلي",
+      "en": "formal",
+      "ar": "الشكلي",
       "firstPage": "part-4--2-more-functions",
       "firstSection": "part 4 · 2 more functions"
     },
@@ -139,7 +176,8 @@
       "en": "global",
       "ar": "عامة",
       "firstPage": "part-4--6-strings-and-lists",
-      "firstSection": "part 4 · 6 strings and lists"
+      "firstSection": "part 4 · 6 strings and lists",
+      "note": "also العالمي on part-6--4-scope-of-variables"
     },
     {
       "en": "hard-code",
@@ -152,6 +190,24 @@
       "ar": "الترميز الثابت",
       "firstPage": "part-1--3-more-about-variables",
       "firstSection": "part 1 · 3 more about variables"
+    },
+    {
+      "en": "hash table",
+      "ar": "جدول تجزئة",
+      "firstPage": "part-5--3-dictionary",
+      "firstSection": "part 5 · 3 dictionary"
+    },
+    {
+      "en": "hash value",
+      "ar": "قيمة تجزئة",
+      "firstPage": "part-5--3-dictionary",
+      "firstSection": "part 5 · 3 dictionary"
+    },
+    {
+      "en": "histogram",
+      "ar": "مخطّطًا تكرارًا",
+      "firstPage": "part-5--3-dictionary",
+      "firstSection": "part 5 · 3 dictionary"
     },
     {
       "en": "immutable",
@@ -202,6 +258,12 @@
       "firstSection": "part 3 · 1 loops with conditions"
     },
     {
+      "en": "keys",
+      "ar": "المفاتيح",
+      "firstPage": "part-5--3-dictionary",
+      "firstSection": "part 5 · 3 dictionary"
+    },
+    {
       "en": "keyword argument",
       "ar": "وسيط مسمّى",
       "firstPage": "part-4--5-print-statement-formatting",
@@ -212,6 +274,12 @@
       "ar": "القائمة",
       "firstPage": "part-4--3-lists",
       "firstSection": "part 4 · 3 lists"
+    },
+    {
+      "en": "local",
+      "ar": "المحلي",
+      "firstPage": "part-6--4-scope-of-variables",
+      "firstSection": "part 6 · 4 scope of variables"
     },
     {
       "en": "median",
@@ -256,10 +324,34 @@
       "firstSection": "part 4 · 2 more functions"
     },
     {
+      "en": "personal identity code",
+      "ar": "رمز الهوية الشخصي",
+      "firstPage": "part-6--1-reading-files",
+      "firstSection": "part 6 · 1 reading files"
+    },
+    {
+      "en": "pure functions",
+      "ar": "دوال نقية",
+      "firstPage": "part-5--2-references",
+      "firstSection": "part 5 · 2 references"
+    },
+    {
+      "en": "scope",
+      "ar": "نطاق",
+      "firstPage": "part-6--4-scope-of-variables",
+      "firstSection": "part 6 · 4 scope of variables"
+    },
+    {
       "en": "separator",
       "ar": "الفاصل",
       "firstPage": "part-4--5-print-statement-formatting",
       "firstSection": "part 4 · 5 print statement formatting"
+    },
+    {
+      "en": "side effect",
+      "ar": "أثرًا جانبيًا",
+      "firstPage": "part-5--2-references",
+      "firstSection": "part 5 · 2 references"
     },
     {
       "en": "string",
@@ -284,6 +376,12 @@
       "ar": "الجدولة",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "tuple",
+      "ar": "الصف",
+      "firstPage": "part-5--4-tuple",
+      "firstSection": "part 5 · 4 tuple"
     },
     {
       "en": "value",
