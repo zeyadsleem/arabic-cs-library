@@ -206,28 +206,41 @@ def build(course):
 
 
 def apply(course, changes):
+    """Write the planned edits. Returns (written, skipped).
+
+    A line that no longer looks like the heading the plan was built from is a
+    skip, and a skip is a failure: the caller must not report success for a run
+    that quietly left part of a page unconverted.
+    """
     byfile = {}
     for c in changes:
         if c['new'] is None:
             continue
         byfile.setdefault(c['file'], []).append(c)
     n = 0
+    skipped = []
     for f, cs in byfile.items():
         lines = open(f, encoding='utf-8').read().split('\n')
         for c in cs:
             i = c['line'] - 1
+            if i >= len(lines):
+                skipped.append((f, c['line'], 'line past the end of the file'))
+                continue
             line = lines[i]
             if c['kind'] == 'heading':
                 m = re.match(r'^(#{1,6}\s+)(.*)$', line)
                 if not m:
-                    print('SKIP (shape changed): %s:%d' % (f, c['line']))
+                    skipped.append((f, c['line'], 'shape changed'))
                     continue
                 lines[i] = m.group(1) + c['new']
             else:
+                if not line.startswith('title:'):
+                    skipped.append((f, c['line'], 'title key moved'))
+                    continue
                 lines[i] = 'title: ' + c['new']
             n += 1
         open(f, 'w', encoding='utf-8').write('\n'.join(lines))
-    return n
+    return n, skipped
 
 
 if __name__ == '__main__':
@@ -252,4 +265,10 @@ if __name__ == '__main__':
         print('BLOCKED %s:%d %s | %s' % (c['file'].split('/')[-1], c['line'],
                                          c['old'][:70], c['flag']))
     if do_apply:
-        print('applied %d line edits' % apply(course, changes))
+        written, skipped = apply(course, changes)
+        print('applied %d line edits' % written)
+        if skipped:
+            print('SKIPPED %d line(s) that no longer match the plan:' % len(skipped))
+            for f, line, why in skipped:
+                print('   %s:%d %s' % (f, line, why))
+            sys.exit(1)
