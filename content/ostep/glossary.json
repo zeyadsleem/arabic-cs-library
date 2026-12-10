@@ -755,6 +755,12 @@
       "firstSection": "4.4"
     },
     {
+      "en": "ready queue",
+      "ar": "قائمة الانتظار الجاهزة",
+      "firstPage": "vm-intro--index",
+      "firstSection": "13.2"
+    },
+    {
       "en": "red-black tree",
       "ar": "الشجرة الحمراء-السوداء",
       "firstPage": "cpu-sched-lottery--index",
