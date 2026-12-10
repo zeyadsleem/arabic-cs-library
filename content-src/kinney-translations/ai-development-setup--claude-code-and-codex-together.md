@@ -6,7 +6,7 @@ title: "Claude Code و Codex معًا (Claude Code and Codex, Together)"
 
 النسخة المختصرة: كل مسار تقريبًا يستدعي الوضع بلا واجهة للوكيل الآخر—`claude -p "…"` أو `codex exec`، وكل منهما يشغّل جلسة واحدة غير تفاعلية ثم يخرج. وحتى الإضافات تغلّف ذلك النداء. والاستثناء الحقيقي الوحيد هو `claude mcp serve`، المشروح أدناه. والعمل الحقيقي هو احتواء مخرجات الوكيل الآخر، وصندوق رماله (sandbox)، وفاتورته.
 
-## Calling Codex (نداء من Claude Code)
+## Calling Codex from Claude Code (نداء Codex من داخل جلسة Claude Code)
 
 هناك مساران.
 
@@ -34,7 +34,7 @@ cat "$verdict_file"
 - **Control configuration (تحكّم في التهيئة)**: يعطّل `--ephemeral` استمرارية الجلسة فقط. أضِف `--ignore-user-config` حين يجب أن تستبعد المراجعة تهيئة المستخدم وخوادم MCP الخاصة بها أيضًا، كما يصف [مرجع الوضع غير التفاعلي](https://learn.chatgpt.com/docs/non-interactive-mode#permissions-and-safety). راجع أي تهيئة مشروع متبقية والأدوات الممكّنة بشكل منفصل؛ فصندوق رمل الصدفة لا يقيّد خدمة MCP خارجية.
 - **Contain it (احتوِه)**: استدعِه من [وكيل فرعي](https://stevekinney.com/courses/ai-development-setup/subagents) (وكيل مساعد بسياقه الجديد الخاص) أو من [مهارة](https://stevekinney.com/courses/ai-development-setup/skills) تعمل بـ `context: fork`، فيبقى ناتج Codex خارج سياقك الرئيسي. والمهارة العادية تُحمَّل في محادثتك الحالية، فلا تفعل ذلك.
 
-## Calling Claude Code (نداء من Codex)
+## Calling Claude Code from Codex (نداء Claude Code من داخل جلسة Codex)
 
 - **For a second opinion (لرأي ثانٍ)**: شغّل `claude -p "…" --permission-mode plan --output-format json --max-turns 5 --max-budget-usd 1`. وضع الخطة يمنعه من التحرير. والحدود تمنعه من التشعّب: يحسب `--max-turns` دورات الوكيل (كل طلب نموذج ونداءات الأدوات التي يجريها)، ويحدّ `--max-budget-usd` الإنفاق. أضِف `--json-schema` للحصول على إجابة متحقَّق منها، وتعود في `.structured_output`.
 - **For Claude Code’s tools, not its judgment (لأدوات Claude Code، لا لحكمه)**: `codex mcp add claude-code -- claude mcp serve`، وهذا يشغّل Claude Code كخادم MCP (برنامج يضيف أدوات إلى إطار). فيحصل Codex على أدوات Claude Code، بما فيها Bash و Edit و Write، لكن لا على حكمه. وهذه قوة كبيرة تُعرّضها، فحدّد نطاقها عن قصد.
