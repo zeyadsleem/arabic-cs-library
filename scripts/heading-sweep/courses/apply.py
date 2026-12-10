@@ -31,6 +31,23 @@ def fm_title(path):
     return None
 
 
+def fm_title_line(path):
+    """1-based line number of the `title:` key inside the frontmatter.
+
+    Not every page keeps the title on line 2: the generated courses carry other
+    keys first (mit-6100l has `book: mit-6100l` there), so writing at a fixed
+    line would overwrite a real key.
+    """
+    txt = open(path, encoding='utf-8').read()
+    m = re.match(r'^---\n(.*?)\n---\n', txt, re.S)
+    if not m:
+        return None
+    for n, line in enumerate(m.group(1).split('\n'), start=2):
+        if line.startswith('title:'):
+            return n
+    return None
+
+
 def source_title(spec):
     if spec is None:
         return None
@@ -169,19 +186,20 @@ def build(course):
                                 flag=flag, src=src))
         # frontmatter title
         t = fm_title(f)
+        tline = fm_title_line(f) or 2
         if t and is_violation(t):
             manual = MANUAL.get('%s|title' % base)
             st = manual or source_title(spec)
             if not st:
-                changes.append(dict(file=f, kind='title', line=2, old=t, new=None,
+                changes.append(dict(file=f, kind='title', line=tline, old=t, new=None,
                                     en=None, flag='no-source-title', src=''))
             else:
                 new, gloss = compose(t, st)
                 if new is None:
-                    changes.append(dict(file=f, kind='title', line=2, old=t, new=None,
+                    changes.append(dict(file=f, kind='title', line=tline, old=t, new=None,
                                         en=st, flag='no-arabic', src='manual' if manual else 'source'))
                 else:
-                    changes.append(dict(file=f, kind='title', line=2, old=t,
+                    changes.append(dict(file=f, kind='title', line=tline, old=t,
                                         new='"%s"' % new, en=st, flag='',
                                         src='manual' if manual else 'source'))
     return changes
