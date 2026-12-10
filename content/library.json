@@ -62,6 +62,15 @@
       "format": "html",
       "pages": 883,
       "completeCourse": true,
+      "video": {
+        "title": "نظرة عامة على المقرر — الفيديو الأول",
+        "label": "الفيديو الأول · نظرة عامة على المقرّر",
+        "src": "/media/sicp/overview.mp4",
+        "poster": "/media/sicp/overview-poster.jpg",
+        "captions": "/media/sicp/overview.ar.vtt",
+        "duration": "3:52",
+        "note": "تعليق عربي بالفصحى · ترجمة مرافقة"
+      },
       "prerequisites": []
     },
     {
