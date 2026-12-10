@@ -6,7 +6,7 @@ source: https://aosabook.org/en/v2/git.html
 
 معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)Git
 
-# The Architecture of Open Source Applications (Volume 2) Git (معمارية تطبيقات المصادر المفتوحة، المجلد الثاني: Git)
+# The Architecture of Open Source Applications (Volume 2) Git (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) Git)
 
 Susan Potter
 
@@ -49,7 +49,7 @@ Git مشروع مفتوح المصدر وُلد من تلك الاحتياجات
 
 ومن المشاريع المفتوحة المصدر الشائعة التي تُصان بنشاط لVCS الموزّعة اليوم: Bazaar وDarcs وFossil وGit وMercurial وVeracity.
 
-## 6.3. Version Control System Design (تصميم VCS)
+## 6.3. Version Control System Design (تصميم أنظمة التحكّم بالإصدارات)
 
 إنّ هذا وقت مناسب للتراجع خطوةً إلى الوراء والنظر في بدائل VCS المتاحة لـ Git. وفهم اختلافاتها سيمكّننا من استكشاف الخيارات المعمارية التي واجهها مطوّرو Git أثناء تطويره.
 
