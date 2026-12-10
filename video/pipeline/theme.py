@@ -8,7 +8,10 @@ body{background:#f5efe3;color:#171a1f;font-family:"IBM Plex Sans Arabic",sans-se
      -webkit-font-smoothing:antialiased}
 .stage{position:relative;width:1920px;height:1080px}
 .head{position:absolute;top:56px;right:96px;left:96px;display:flex;justify-content:space-between;
-      align-items:baseline;font-size:23px;font-weight:500;color:#5f646d}
+      align-items:baseline;font-size:23px;font-weight:500;color:#5f646d;
+      font-family:"IBM Plex Mono","IBM Plex Sans Arabic",sans-serif}
+.title-en{font-family:"IBM Plex Mono","IBM Plex Sans Arabic",sans-serif;font-weight:500;
+      color:#5f646d;direction:ltr;white-space:nowrap}
 .hrule{position:absolute;top:106px;right:96px;left:96px;height:1px;background:#d8cbb4;opacity:.85}
 .zone{position:absolute;top:176px;right:96px;left:96px;height:800px;display:flex;
       flex-direction:column;justify-content:center}

@@ -56,6 +56,17 @@ def code_html(code, caption=None) -> str:
     return f'{cap}<div class="code"><pre>{esc(code)}</pre></div>'
 
 
+EYEBROW_COL_PX = 1180
+
+
+def _eyebrow_px(text: str, title_px: int) -> int:
+    """English eyebrow above the h1: as large as the title allows, never wider
+    than the text column and never wrapped."""
+    want = int(title_px * 0.40)
+    fit = int(EYEBROW_COL_PX / (0.62 * max(1, len(text))))
+    return max(18, min(want, fit))
+
+
 def section(scene: dict) -> str:
     """Kicker + title, then the 3-5 lines of what the section covers."""
     body = ""
@@ -65,7 +76,7 @@ def section(scene: dict) -> str:
     body += f"""
 <div class="cbody">
   <div class="kicker"><div class="eyebrow rubric">{esc(scene["kicker"])}</div><div class="line"></div></div>
-  {f'<div class="title-en" style="font-family:var(--latin);font-size:{int(title_px*0.42)}px;color:#5f646d;letter-spacing:0.01em;white-space:nowrap;margin-bottom:6px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
+  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
   <h1 style="font-size:{title_px}px">{esc(scene["title"])}</h1>
   <div class="late">
     {items_html(scene.get("items", []), scene.get("item_px", 34), scene.get("item_pad", 22))}
