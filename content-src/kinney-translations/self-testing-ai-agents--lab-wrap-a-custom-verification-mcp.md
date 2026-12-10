@@ -18,7 +18,7 @@ title: "مختبر"
 npm install -D @modelcontextprotocol/sdk zod
 ```
 
-## 1. التسجيل — `.mcp.json`
+## 1. Registration (التسجيل) — `.mcp.json`
 
 افتح `.mcp.json` في جذر المستودع وأضف مُدخل `shelf-verification`:
 
@@ -39,11 +39,11 @@ npm install -D @modelcontextprotocol/sdk zod
 
 **سؤال:** لماذا `stdio` بدلًا من HTTP؟ (الجواب: نقل stdio في MCP يُبقي الخادم محصورًا في عميل واحد ومحادثة واحدة. فلا إدارة منافذ، ولا مصادقة، ولا سطح شبكة مكشوف. ومضيف MCP يُفرّخ الخادم كعملية فرعية ويتحدّث معه عبر أنابيب — وهو مثالي لأدوات محلية في المستودع مثل هذه.)
 
-## 2. ملف الخادم — `tools/shelf-verification-server/server.ts`
+## 2. The server file (ملف الخادم) — `tools/shelf-verification-server/server.ts`
 
 أنشئ `tools/shelf-verification-server/server.ts`. إنه ملف قصير — امشِ على أقسامه الأربعة:
 
-### الاستيرادات والثوابت ونسخة الخادم
+### Imports, constants, and the server version (الاستيرادات والثوابت ونسخة الخادم)
 
 ```typescript
 import fs from 'node:fs';
@@ -61,7 +61,7 @@ const server = new McpServer({ name: 'shelf-verification', version: '0.1.0' });
 
 ثمّة أمران يجدر ملاحظتهما. أولهما أن `STORAGE_STATE_PATH` يشير إلى الملف نفسه الذي تكتبه تهيئة حالة التخزين في Playwright — فتتشارك أداة MCP جلسة متصفح مُوثّقة مع بقية مجموعة الاختبارات. وثانيهما أن اسم الخادم (`shelf-verification`) يطابق مفتاح `.mcp.json`. وهذا ليس مفروضًا من الـSDK، لكن إبقاءهما متطابقين هو الفرق بين مُنقّح أخطاء مقروء ومُنقّح يستعصي على الفهم.
 
-### عقد الأداة
+### The tool contract (عقد الأداة)
 
 ```typescript
 server.registerTool(
@@ -86,7 +86,7 @@ server.registerTool(
 
 **سؤال:** لماذا تُعيد `url` ضمن المُخرجات مع أن الوكيل يعرف نظريًا عنوان URL الذي سأل عنه؟ (الجواب: الوكيل لا يعرف إلا `username` التي مرّرها. والخادم هو من يبني عنوان URL الحقيقي — عنوان URL الأساسي زائد المسار زائد الترميز. ووضع `url` في المُخرجات المُهيكلة يعني أن الوكيل يستطيع أن يقتبس عنوان URL الدقيق في ملخّصه إلى المستخدم، وهو أنفع بكثير من «استدعيت verify_shelf_page بالاسم alice.»)
 
-### المعالج
+### The handler (المعالج)
 
 ```typescript
 async ({ username }) => {
@@ -134,7 +134,7 @@ async ({ username }) => {
 
 وشكل الإرجاع يستخدم كليهما: `content` (لمضيفي MCP الذين يقرأون قناة النص) و`structuredContent` (للمضيفين الذين يحترمون مخطّط المُخرجات المُهيكلة). والإرجاع لكليهما يعني أن الأداة تعمل مع أي من النوعين دون تفرّع.
 
-### النقل
+### The transport (النقل)
 
 ```typescript
 const transport = new StdioServerTransport();
@@ -145,7 +145,7 @@ await server.connect(transport);
 
 **سؤال:** لماذا لا يُغلَّف هذا بـ`try/catch` أو معالج إيقاف؟ (الجواب: عندما يقتل مضيف MCP العملية الفرعية، يُغلق المدخل القياسي فينسلّ النقل من تلقاء نفسه بنظافة. وإضافة معالج `SIGTERM` لـ«الإغلاق بلطف» من نوع الشيفرة الدفاعية التي تبدو مسؤولة لكنها تُسرّب التعقيد. وإن ماتت العملية الفرعية موتًا صعبًا، يُفرّخ المضيف واحدة جديدة.)
 
-## 3. استخدامه
+## 3. Using it (3. استخدامه)
 
 اطلب من الوكيل أن يتحقّق من رفّ alice. مثال على الطلب:
 
@@ -157,7 +157,7 @@ await server.connect(transport);
 
 المسار العام للرفّ الذي تستهدفه `verify_shelf_page`
 
-## معايير القبول
+## Acceptance criteria (معايير القبول)
 
 لا يمكنك أن تشقّ طريقك في هذا بالنسخ واللصق — فالشيفرة موجودة سلفًا. تكون قد انتهيت حين تستطيع الإجابة عن كل سؤال من هذه دون أن تنظر:
 
@@ -174,20 +174,20 @@ await server.connect(transport);
 
 - أعد تشغيل مضيف MCP لديك. اطلب من الوكيل تشغيل `verify_shelf_page` بالاسم `alice`. ينبغي أن تتضمّن النتيجة `ok: true`، و`bookCount` غير سالب، ومصفوفة `consoleErrors` فارغة، و`url` المبنيّ. أضف الآن `console.error('oops')` إلى `src/routes/shelf/[username]/+page.svelte`، وأعد تشغيل الأداة، وتأكّد أن `ok` تنقلب إلى `false` وأن `consoleErrors` تحتوي نصّك.
 
-## أهداف إضافية
+## Extra goals (أهداف إضافية)
 
 - أضف أداة ثانية، `check_accessibility`، تشغّل [axe-core](https://github.com/dequelabs/axe-core) على عنوان URL وتُعيد الانتهاكات بصيغة JSON مُهيكلة. حزمة [axe-playwright-npm](https://github.com/abhinaba-ghosh/axe-playwright) تجعل هذا تنفيذًا من نحو 15 سطرًا.
 - أضف أداة ثالثة، `database_snapshot`، تستدعي واجهة Shelf البرمجية لتقرأ الحالة الراهنة لقاعدة بيانات الاختبار (الكتب، والأرفف، والمستخدمون) وتُعيدها بصيغة JSON. وهذا نافع لي«ينظر» الوكيل إلى الحالة دون قراءة SQL خام.
 - اجعل خادمك يسجّل كل استدعاءات الأدوات في ملف عند `./mcp-log.txt` حتى تستطيع متابعة نهاية السجل بينما يعمل الوكيل. وسجّل إلى stderr، لا إلى stdout (فـstdout هي قناة بروتوكول MCP).
 - اختبر خادمك منفردًا بـ[MCP Inspector](https://github.com/modelcontextprotocol/inspector) قبل توصيله بالوكيل.
 
-## ما ينبغي أن يتبقّى بيدك
+## What should be left in your hands (ما ينبغي أن يتبقّى بيدك)
 
 MCP مخصّص عامل، مسجّل مع Claude Code، يستطيع الوكيل استدعاءه للتحقّق من صفحة Shelf الرئيسية. وقاعدة في `CLAUDE.md` تطلب من الوكيل تفضيله. وانخفاض صغير لكنه قابل للقياس في حاجة الوكيل إلى تركيب أوليّات Playwright من الصفر.
 
 هذه هي أحكم حلقة تحقّق سنبنيها اليوم. يُجري الوكيل تعديلًا، ويستدعي `verify_shelf_page`، ويقرأ النتيجة، ويكرّر. لا إنسان في الحلقة، ولا أوامر صدفة، ولا تخمين. وهذا هو الرهان كله وقد صار واقعًا.
 
-## قراءات إضافية
+## Additional reading (قراءات إضافية)
 
 - [الحلّ](https://stevekinney.com/courses/self-testing-ai-agents/wrap-a-custom-verification-mcp-solution)
 - [كتابة غلاف MCP مخصّص](https://stevekinney.com/courses/self-testing-ai-agents/writing-a-custom-mcp-wrapper)

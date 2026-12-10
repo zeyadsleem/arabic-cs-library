@@ -8,25 +8,25 @@ source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-write-the-ci
 
 > **في المشروع الأولي الحالي**
 >
-> لا يشحن المستودع الأدنى ملف `.github/workflows/main.yml`. هذا المختبر تمرين تأليف حقيقي: الملف الوحيد المطلوب هنا هو `main.yml`. سير العمل الليلي خارج نطاق هذا المختبر—[مختبرات الملحق](https://stevekinney.com/courses/self-testing-ai-agents/lab-add-a-nightly-verification-workflow) تضيف `nightly.yml` عندما تصبح الأوامر التي يعتمد عليها موجودة فعلًا.
+> لا يشحن المستودع الأدنى ملف `.github/workflows/main.yml`. هذا المختبر تمرين تأليف حقيقي: الملف الوحيد المطلوب هنا هو `main.yml`. **nightly workflow (سير العمل الليلي)** خارج نطاق هذا المختبر—[مختبرات الملحق](https://stevekinney.com/courses/self-testing-ai-agents/lab-add-a-nightly-verification-workflow) تضيف `nightly.yml` عندما تصبح الأوامر التي يعتمد عليها موجودة فعلًا.
 
 > **متطلب سابق**
 >
 > يفترض هذا المختبر أنك أكملت **مختبر: ابنِ ملف أدلة فشل لـ Shelf** و**مختبر: وصّل الطبقة الثابتة بـ Shelf** إذا كنت تريد شكل CI الأكمل مع `knip` وgitleaks ورفع ملفات الأدلة. وإذا كنت ما زلت على مشروع Shelf الأولي، فابدأ بـ `lint` و`typecheck` و`test:unit` و`test`، ثم وسّع سير العمل مع وصول تلك المختبرات اللاحقة.
 
-## المهمة
+## The task (المهمة)
 
 أنشئ `.github/workflows/main.yml` في مستودع Shelf، وتنقّل في كل مهمة مع إبقاء هذا الدرس مفتوحًا بجانبك. اسأل عند كل خطوة: *أي حلقة بُنيت في وقت سابق اليوم تحرسها هذه الخطوة؟* عندما تستطيع الإجابة على ذلك لكل خطوة، تكون قد أنجزت المختبر.
 
-## ما يمكنك التحقق منه محليًا
+## What you can verify locally (ما يمكنك التحقق منه محليًا)
 
 يمكنك القيام بالجولة الأولى كاملة محليًا. اكتب `.github/workflows/main.yml`، ثم شغّل الأوامر التي تقابلها كل خطوة مسماة. في مشروع Shelf الأولي يكون ذلك على الأقل `npm run lint` و`npm run typecheck` و`npm run test:unit` و`npm run test`. وإذا كنت قد أكملت مختبرات الطبقة الثابتة وملف الأدلة بالفعل، فأدرج `npm run knip` وgitleaks و`npm run dossier` أيضًا. يمكنك كذلك تأكيد افتراضات البيئة في مهمة Playwright بالتحقق من أن سير العمل يكتب ملف `.env` صغيرًا، ويوجّه `DATABASE_URL` إلى ملف SQLite محلي في CI مثل `file:./ci.db`، ويعتمد على خادم الويب نفسه في `playwright.config.ts` الذي تستخدمه بالفعل على جهازك.
 
-## ما يبقى يدويًا أو خارجيًا
+## What stays manual or external (ما يبقى يدويًا أو خارجيًا)
 
 لا يبدأ الجزء المستضاف إلا عندما تدفع إلى مستودع GitHub موصول. ومشاهدة فرع معطل يفشل في Actions، وتنزيل قطعة أثرية لملف الأدلة، وتأكيد حماية الفروع، كلها فحوص GitHub حقيقية. إذا لم تكن لهذه النسخة المستنسخة مصدر بعيد، فتوقف عند تكافؤ الأوامر المحلية مع ملفات سير عمل صالحة، واعتبر الحلقة المستضافة معلّقة.
 
-## الشكل
+## The shape (الشكل)
 
 افتح `.github/workflows/main.yml`. في الأعلى توجد الأشياء الثلاثة التي يحتاج إليها سير العمل ليكون آمنًا وقابلًا للتوقع:
 
@@ -47,9 +47,9 @@ permissions:
 
 تتنقل الأقسام أدناه في كل مهمة. افتح الملف أثناء القراءة.
 
-## تنقّل في سير العمل
+## Walk through the workflow (تنقّل في سير العمل)
 
-### المهمة الثابتة
+### The static job (المهمة الثابتة)
 
 تشغّل مهمة `static` فحوص lint وtypecheck وknip وgitleaks في مهمة واحدة بخطوات متتابعة، لا في أربع مهام بتبعيات. فتكلفة الإعداد الزائدة لمهام منفصلة أكبر من فائدة تقسيم أربعة فحوص قصيرة على أربعة مشغلات، والبوابات سريعة بما يكفي بحيث لا يكلف تسلسلها شيئًا ذا معنى.
 
@@ -81,11 +81,11 @@ gitleaks dir . --redact --config .gitleaks.toml
 
 ينبغي أن يخرج كل واحد منها بالرمز صفر. وإذا لم يفعل أي منها ذلك، فالحلقة الأساسية هي التي تفشل، لا CI.
 
-### مهمة الوحدة
+### The unit job (مهمة الوحدة)
 
 تشغّل مهمة `unit` اختبارات Vitest وتستخدم `needs: static`. وهي تعيد استخدام مفتاح التخزين المؤقت نفسه. وهي لا تحتاج إلى متصفحات، لذا يُتخطى تثبيت Playwright. قصيرة ورخيصة وقابلة للتوقع.
 
-### مهمة من الطرف إلى الطرف
+### The end-to-end job (مهمة من الطرف إلى الطرف)
 
 `end-to-end` هي الأكبر، وهي تفعل شيئًا لا تفعله `static` و`unit`: تكتب ملف `.env` قبل تشغيل Playwright.
 
@@ -108,11 +108,11 @@ gitleaks dir . --redact --config .gitleaks.toml
 
 يشغّل `playwright.config.ts` في Shelf خادم المعاينة بالفعل عبر `webServer`، لذا **لا** يحتاج سير العمل إلى خطوة إضافية لإقلاع الخادم. يستخدم Shelf `command: 'npm run build && npm run preview -- --host 127.0.0.1 --port 4173'` و`url: 'http://127.0.0.1:4173'` ولا يضبط `reuseExistingServer`. إذا بنيت سير عمل CI لمشروع لا يملك كتلة `webServer` بالفعل، فأضف أولًا إلى إعداد Playwright كتلة `webServer` تشغّل سطح المعاينة نفسه.
 
-### أمان الانحدار البصري
+### Visual regression safety (أمان الانحدار البصري)
 
 تتضمن حزمة Playwright اختبارات لقطات الشاشة من [الانحدار البصري كحلقة تغذية راجعة](https://stevekinney.com/courses/self-testing-ai-agents/visual-regression-as-a-feedback-loop). وهي تعمل كجزء من مهمة `end-to-end`. وتستقر فروق اللقطات في `playwright-report/test-results/<spec>/` وتُرفع كجزء من قطعة أثرية `playwright-report` عند الفشل. لا حاجة إلى خطوة رفع منفصلة.
 
-### سير العمل الليلي خارج النطاق
+### The nightly workflow is out of scope (سير العمل الليلي خارج النطاق)
 
 **لا** تبنِ `.github/workflows/nightly.yml` في هذا المختبر. تأليف عنصر نائب بلا مهام حقيقية يستدعي أسماء أوامر منقولة بالتقليد. مختبرات الملحق ([مختبر: أضف تغطية عبر المتصفحات](https://stevekinney.com/courses/self-testing-ai-agents/lab-add-cross-browser-coverage)، [مختبر: أضف سير عمل تحقق ليلي](https://stevekinney.com/courses/self-testing-ai-agents/lab-add-a-nightly-verification-workflow)) هي المكان الذي تصبح فيه تلك الحلقة الأوسع أو الأبطأ حقيقية، وينزل سير العمل إلى جانب الأوامر التي يحرسها. في هذه المرحلة من الدورة، المهم أن `main.yml` نظيف وصادق ومقابل لأوامر مستودع حقيقية.
 
@@ -120,7 +120,7 @@ gitleaks dir . --redact --config .gitleaks.toml
 >
 > **لا** توصّل `playwright test --update-snapshots` بمهمة مجدولة، ولا حتى كعنصر نائب. فمهمة cron تحدّث اللقطات ستعيد كتابة كل خط أساس بصري بهدوء كلما عملت، وتدمّر بوابة الانحدار البصري لديك بهدوء. يجب أن يكون تحديث اللقطات دائمًا مطلقًا بشريًا (مهمة `workflow_dispatch`، أو `--update-snapshots` محليًا يتبعه طلب سحب تراجعه).
 
-### حماية الفروع
+### Branch protection (حماية الفروع)
 
 في إعدادات مستودع GitHub، فعّل حماية الفروع على `main`:
 
@@ -130,7 +130,7 @@ gitleaks dir . --redact --config .gitleaks.toml
 
 هذا يحوّل مهام CI إلى بوابات صارمة. سير العمل بحد ذاته مجرد سكربت؛ وحماية الفروع هي ما يجعله بوابة لا يمكنك الالتفاف حولها.
 
-## معايير القبول
+## Acceptance criteria (معايير القبول)
 
 - فتحت `.github/workflows/main.yml` وقرأت كل خطوة في كل مهمة من المهام الثلاث.
 - تستطيع الإشارة إلى الخطوة التي تحرس كل طبقة بُنيت في وقت سابق اليوم: lint، وtypecheck، وknip، وgitleaks، وVitest، وPlaywright، والانحدار البصري، ورفع ملف الأدلة.
@@ -141,14 +141,14 @@ gitleaks dir . --redact --config .gitleaks.toml
 - إذا كان لمستودعك مصدر بعيد في Git، فقد دفعت إيداعًا معطلًا عمدًا (خطأ lint، أو تأكيد Playwright فاشل) إلى فرع مؤقت وشاهدت المهمة المقابلة تفشل مع إرفاق ملف الأدلة.
 - إذا كان لمستودعك مصدر بعيد في Git، فحماية الفروع مفعّلة على `main` وتشترط نجاح مهمتي `static` و`end-to-end` على الأقل.
 
-## استكشاف الأخطاء وإصلاحها
+## Troubleshooting (استكشاف الأخطاء وإصلاحها)
 
 - إذا فشل Playwright في CI لأن Chromium مفقود، فتحقق من أن سير العمل يشغّل `npx playwright install --with-deps chromium` قبل `npm run test`.
 - إذا كان YAML سير العمل صالحًا لكن خطوة مسماة غير موجودة محليًا، فأصلح سطح أوامر المستودع أولًا. لا تحل هذا الانحراف بسكربتات shell خاصة بسير العمل.
 - إذا كنت تستخدم نسخة مستنسخة من Shelf بلا مصدر بعيد في Git، فتوقف عند تكافؤ الأوامر المحلية مع ملفات سير عمل صالحة. لا تدّعِ أن حلقة تنزيل القطع الأثرية المستضافة تعمل حتى يُوصل المستودع بـ GitHub.
 - إذا قسّمت الفحوص الثابتة إلى مهام متعددة، فتأكد أن ذلك القرار متعمد ومشروح. يُبقي Shelf عليها مجتمعة لأنها قصيرة وتتشارك تكلفة الإعداد نفسها.
 
-## فحص حلقة الوكيل
+## The agent-loop check (فحص حلقة الوكيل)
 
 المغزى الكامل من هذا الدرس: عندما يفشل CI، هل يستطيع الوكيل التعافي دونك؟
 
@@ -171,7 +171,7 @@ gitleaks dir . --redact --config .gitleaks.toml
 
 ينبغي أن يتحول تشغيل CI الجديد إلى الأخضر. ولا ينبغي أن تحتاج إلى لصق رسالة خطأ واحدة.
 
-### قبول حلقة الوكيل
+### The agent-loop acceptance (قبول حلقة الوكيل)
 
 - إذا كان لمستودعك مصدر بعيد في Git، فقد أعطيت الوكيل اسم الفرع فقط وتعليمات قراءة ملف الأدلة.
 - إذا كان لمستودعك مصدر بعيد في Git، فقد استرجع الوكيل ملف الأدلة من تشغيل GitHub Actions دون أن تنسخه أنت.
@@ -179,7 +179,7 @@ gitleaks dir . --redact --config .gitleaks.toml
 - إذا كان لمستودعك مصدر بعيد في Git، فقد دفع الوكيل إصلاحًا جعل CI أخضر في التشغيل التالي.
 - إذا كان لمستودعك مصدر بعيد في Git، فلم تكن بحاجة إلى لصق أي رسائل خطأ في المحادثة.
 
-## أهداف إضافية
+## Extra goals (أهداف إضافية)
 
 - أضف استراتيجية مصفوفة إلى مهمة `end-to-end` كي يعمل Playwright على Chromium وFirefox وWebKit في كل تشغيل (أو احصر المصفوفة في طلبات السحب فقط لتوفير الدقائق).
 - أضف تقسيم Playwright (sharding) إلى مهمة `end-to-end` لتوازي الحزمة عبر عدة مشغلات.
@@ -188,11 +188,11 @@ gitleaks dir . --redact --config .gitleaks.toml
 - شغّل Bugbot (إن لم يكن مدمجًا بالفعل) واجعل اكتماله فحص حالة مطلوبًا.
 - اكتب نقطة دخول واحدة `workflow_dispatch` تتيح لك تشغيل الخط بأكمله يدويًا على أي فرع من واجهة GitHub.
 
-## الشيء الوحيد الذي يجب تذكره
+## The one thing to remember (الشيء الوحيد الذي يجب تذكره)
 
 CI هو المكان الذي تلتقي فيه حلقات يوم كامل من العمل للفحص الأخير قبل الدمج. ينبغي أن تقابل كل مهمة حلقة بنيتها خلال الورشة—[الطبقة الثابتة](https://stevekinney.com/courses/self-testing-ai-agents/the-static-layer-as-underlayment)، [اختبارات Playwright](https://stevekinney.com/courses/self-testing-ai-agents/locators-and-the-accessibility-hierarchy)، [لقطات الشاشة](https://stevekinney.com/courses/self-testing-ai-agents/visual-regression-as-a-feedback-loop)، [ملف الأدلة](https://stevekinney.com/courses/self-testing-ai-agents/failure-dossiers-what-agents-actually-need-from-a-red-build). وينبغي أن يكون كل فشل مقروءًا بما يكفي ليتمكن الوكيل من التعافي دونك. إذا كان CI يعمل ولا يستطيع الوكيل التعافي، فملف الأدلة ضعيف. وإذا كان الوكيل يستطيع التعافي لكن CI بطيء، فالتخزين المؤقت والتوازي لديك يحتاجان إلى عمل. اضبط الاثنين حتى تعمل الحلقة دونك.
 
-## قراءة إضافية
+## Further reading (قراءة إضافية)
 
 - [الحل](https://stevekinney.com/courses/self-testing-ai-agents/write-the-ci-workflow-from-scratch-solution)
 - [CI كحلقة الملاذ الأخير](https://stevekinney.com/courses/self-testing-ai-agents/ci-as-the-loop-of-last-resort)

@@ -25,7 +25,7 @@ it('should change the text to "Clicked!" when clicked', async () => {
 
 > **تذكّر أن تجعل دالة الاختبار غير متزامنة.**
 
-## تصيير الزر إلى DOM
+## Rendering the Button to the DOM (تصيير الزر إلى DOM)
 
 يمكننا أيضًا اختيار تصيير الزر إلى `document` والعثور عليه بهذه الطريقة.
 

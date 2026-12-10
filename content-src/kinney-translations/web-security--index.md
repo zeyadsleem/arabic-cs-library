@@ -11,6 +11,6 @@ title: "أمن الويب"
 - [المستودع](https://github.com/stevekinney/web-security)
 - [الشرائح](https://speakerdeck.com/stevekinney/web-security-frontend-masters)
 
-## أدوات أخرى
+## Other Tooling (أدوات أخرى)
 
 كل ما تحتاجه تقريبًا مُضمَّن في [المستودع](https://github.com/stevekinney/web-security) أعلاه، لكنني سأستخدم [ngrok](https://ngrok.com/) لفترة وجيزة في أحد الأمثلة إن أردت تجربته أيضًا.

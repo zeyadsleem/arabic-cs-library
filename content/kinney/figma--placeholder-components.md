@@ -19,7 +19,7 @@ source: "https://stevekinney.com/courses/figma/placeholder-components"
 
 > **تأكّد من ضبط العنصر النائب ليملأ الحاوية في العرض والارتفاع معًا.**
 
-## إعداد تبديل نسخة
+## Setting up an instance swap (إعداد تبديل نسخة)
 
 بعد أن أصبح مكوّني جاهزًا، أريد إعداد القدرة على تبديل نسخة مكوّن حجز المكان
 

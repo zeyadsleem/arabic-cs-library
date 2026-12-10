@@ -4,7 +4,7 @@ title: "الحجم الأولي"
 
 اضبط الحجم الأولي لعناصر flex قبل نموها أو انكماشها باستخدام أدوات `basis-*`.
 
-## القيم الشائعة
+## The common values (القيم الشائعة)
 
 - `basis-auto` - الحجم بناءً على المحتوى
 - `basis-0` - البدء من عرض صفر
@@ -15,7 +15,7 @@ title: "الحجم الأولي"
 - `basis-1/4` - 25% من الحاوية
 - `basis-3/4` - 75% من الحاوية
 
-## مقياس التباعد
+## The spacing scale (مقياس التباعد)
 
 استخدم قيمًا رقمية من مقياس التباعد:
 
@@ -25,7 +25,7 @@ title: "الحجم الأولي"
 - `basis-32` - 8rem
 - `basis-64` - 16rem
 
-## اختصار flex
+## The `flex` shorthand (اختصار `flex`)
 
 ادمج grow وshrink وbasis مع أدوات flex:
 
@@ -34,7 +34,7 @@ title: "الحجم الأولي"
 - `flex-initial` - `flex: 0 1 auto` (انكماش فقط)
 - `flex-none` - `flex: 0 0 auto` (حجم ثابت)
 
-## أنماط شائعة
+## Common patterns (أنماط شائعة)
 
 *أنماط شائعة — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/85a4f7a8e89ee6cd9da297b8fbf6123f413ef4f3cd44b68b798a98da623db032.html)*
 

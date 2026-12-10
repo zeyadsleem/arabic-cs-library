@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 
 `currentColor` كلمة مفتاحية في CSS تعني ببساطة «استخدم لون نص العنصر». ويوفّر Tailwind أدوات لتطبيق هذا التلوين التكيفي على خصائص متعددة.
 
-## الأدوات المتاحة
+## The available utilities (الأدوات المتاحة)
 
 تستخدم كل أدوات `currentColor` اللاحقة `-current`:
 
@@ -24,7 +24,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 - `text-shadow-current` - لون ظل النص
 - `accent-current` - لون تمييز عناصر النموذج
 
-## الاستخدام الأساسي {#basic-usage}
+## Basic usage (الاستخدام الأساسي) {#basic-usage}
 
 *الاستخدام الأساسي — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/750d58cf81ac992e08be1b529468d2e0c485a7c1bbe11db0092b0ed98100b34b.html)*
 
@@ -39,11 +39,11 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 </button>
 ```
 
-## تغييرات الافتراضيات في Tailwind 4
+## Default changes in Tailwind 4 (تغييرات الافتراضيات في Tailwind 4)
 
 يتبنّى Tailwind 4 `currentColor` في عدة افتراضيات:
 
-### لون الحد
+### Border color (لون الحد)
 
 *لون الحد — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/cdaefe9e64a8126a718878417f3f97858b19a5b601e5dc0efff45828e6af88d2.html)*
 
@@ -55,7 +55,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 <div class="border border-gray-200">Explicit color needed</div>
 ```
 
-### لون الحلقة
+### Ring color (لون الحلقة)
 
 *لون الحلقة — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/e52d60af97eb935579a16befcb589fc8c35923003f0ccc256d37f1b69ce84538.html)*
 
@@ -67,16 +67,16 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 <div class="ring-3 ring-blue-500">Explicit width/color</div>
 ```
 
-### نص العنصر النائب
+### Placeholder text (نص العنصر النائب)
 
 ```css
 /* v3: gray-400 */
 /*Tailwind 4: currentColor at 50% opacity */
 ```
 
-## أنماط عملية
+## Practical patterns (أنماط عملية)
 
-### مكوّنات تكيفية
+### Adaptive components (مكوّنات تكيفية)
 
 *مكوّنات تكيفية — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/58c4c601264f5734ed830187e3ce32e02a8b36e78028e7330a0b4c67679203ee.html)*
 
@@ -91,7 +91,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 </div>
 ```
 
-### مكتبات الأيقونات
+### Icon libraries (مكتبات الأيقونات)
 
 *مكتبات الأيقونات — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/0cab9e848fde02e6c995811def9de04e13a5cc8f844fcc8d0fdcc5e6d2f79f78.html)*
 
@@ -103,7 +103,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 </span>
 ```
 
-### حالات التركيز
+### Focus states (حالات التركيز)
 
 *حالات التركيز — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/cb92b86b974eecefd8e49564cf2d43035adffa3df8bce6f5a8d736ecb1ababe4.html)*
 
@@ -111,7 +111,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 <input class="text-blue-600 focus:ring-2 focus:ring-current focus:outline-current" />
 ```
 
-## مع العتامة
+## With opacity (مع العتامة)
 
 ادمجها مع معدِّلات العتامة:
 
@@ -121,7 +121,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 <div class="border-2 border-current/50 text-purple-600">50% opacity purple border</div>
 ```
 
-## في CSS المخصص
+## In custom CSS (في CSS المخصص)
 
 استخدمها في أنماطك:
 
@@ -132,7 +132,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 }
 ```
 
-## قيم عشوائية
+## Arbitrary values (قيم عشوائية)
 
 استخدم `currentColor` في صيغة القيم العشوائية:
 
@@ -142,7 +142,7 @@ source: "https://stevekinney.com/courses/tailwind/current-color"
 <div class="shadow-[0_2px_8px_currentColor/20]">Shadow using text color at 20% opacity</div>
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best practices (أفضل الممارسات) {#best-practices}
 
 1. **استخدمها للتكيّف السياقي** - دع المكوّنات ترث اللون من السياق
 2. **ممتازة للأيقونات** - ملفات SVG التي ينبغي أن تطابق النص المحيط

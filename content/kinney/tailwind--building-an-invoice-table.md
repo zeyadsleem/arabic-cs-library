@@ -39,7 +39,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-invoice-table"
 
 هذه بنية جدول فاتورة أساسية، لكن الأعمدة غير محاذاة ولا توجد تسلسل بصري واضح. لنحوّلها إلى جدول فاتورة احترافي تتشارك فيه الترويسة والصفوف مسارات أعمدة محاذاة تمامًا، ويتكيّف فيه المكوّن بالكامل بذكاء مع حجم حاويته.
 
-## تهيئة سياق استعلامات الحاوية
+## Setting up a container-query context (تهيئة سياق استعلامات الحاوية)
 
 أولًا، لنؤسّس حاويتنا كسياق استعلامات، وننشئ أساس CSS Grid، انطلاقًا مما تعلّمناه في [دليل بطاقة الإحصاءات](https://stevekinney.com/courses/tailwind/building-a-statistics-card).
 
@@ -85,7 +85,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-invoice-table"
 
 أداة `contents` هي المفتاح هنا — فهي تزيل عناصر الغلاف من التخطيط المرئي مع إبقائها في HTML لأجل البنية الدلالية.
 
-## تقديم CSS Subgrid
+## Introducing CSS subgrid (تقديم الشبكة الفرعية في CSS إلى هذا الجدول)
 
 الآن يأتي السحر — لنستخدم CSS Subgrid لضمان محاذاة مثالية بين الترويسة وصفوف البيانات، مع إضافة تسلسل بصري صحيح.
 
@@ -132,7 +132,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-invoice-table"
 
 يضمن CSS Subgrid أن الأعمدة ستظل محاذاة تمامًا بين الترويسة والصفوف مهما تغيّر المحتوى.
 
-## إضافة طباعة متجاوبة مع الحاوية
+## Adding container-responsive type (إضافة طباعة متجاوبة مع الحاوية)
 
 لنجعل الجدول يتكيّف طباعته ومسافاته بحسب حجم الحاوية، لنحصل على تجربة أكثر أناقة في المساحات الأكبر.
 
@@ -178,7 +178,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-invoice-table"
 
 يصبح الجدول تلقائيًا أكثر راحة وأسهل قراءة عند وضعه في حاويات أكبر، مع بقائه مضغوطًا في المساحات المحدودة.
 
-## إضافة خلفيات متناوبة للصفوف
+## Adding alternating row backgrounds (إضافة خلفيات متناوبة للصفوف)
 
 لنضف خلفيات متناوبة واحترافية للصفوف باستخدام المُحدِّد `even:` لتحسين قابلية المسح عبر الجداول العريضة.
 
@@ -221,7 +221,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-invoice-table"
 
 ينشئ هذا النمط الكلاسيكي المعروف بـ«الشرائط المتناوبة» الذي يساعد المستخدمين على تتبّع الصفوف في الجداول العريضة. وتعمل الخلفيات المتناوبة تلقائيًا مهما أضفت أو حذفت صفوفًا.
 
-## إضافة اللمسات الأخيرة وقسم الإجماليات
+## Adding the finishing touches and totals section (إضافة اللمسات الأخيرة وقسم الإجماليات)
 
 أخيرًا، لنضف قسم الإجماليات ولمسات احترافية لإكمال جدول الفاتورة.
 
@@ -274,7 +274,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-invoice-table"
 - `text-lg font-bold @lg:text-xl`: إجمالي بارز يتكيّف مع حجم الحاوية
 - الخلايا الفارغة في صف الإجماليات تحافظ على محاذاة الأعمدة المثالية عبر subgrid
 
-## لماذا هذا النهج ثوري
+## Why this approach is a breakthrough (لماذا هذا النهج ثوري)
 
 يُظهر جدول الفاتورة هذا ذروة تقنيات تخطيط CSS الحديثة وهي تعمل بانسجام:
 
@@ -288,7 +288,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-invoice-table"
 
 **الأداء**: كل ذلك مدفوع بـ CSS بلا أي JavaScript، فيكون خفيفًا وسريعًا مع سلوك متكيّف متقدّم.
 
-## التطبيقات في العالم الحقيقي
+## Real-world applications (التطبيقات في العالم الحقيقي)
 
 يحلّ هذا النمط مشكلات شائعة في:
 
@@ -299,7 +299,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-invoice-table"
 
 ينشئ الجمع بين الشبكة الفرعية واستعلامات الحاوية مكوّنات نمطية حقيقية تعمل في أي مكان من تطبيقك دون تعديل.
 
-## التحدّيات
+## The challenges (التحدّيات)
 
 جرّب بناء هذه الأنماط:
 

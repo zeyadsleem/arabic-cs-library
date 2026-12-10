@@ -8,13 +8,13 @@ title: "الحل"
 >
 > إن أردت أن تُبقي نسخة AWS من سير عمل التحقّق مفتوحة أثناء عملك، فأبقِ [دليل مستخدم AWS Certificate Manager](https://docs.aws.amazon.com/acm/latest/userguide/acm-overview.html) قريبًا منك. فهو أسرع طريقة للتأكّد من سلامة مسار وحدة التحكّم عندما تعيد ACM تحريك الأزرار مرة أخرى.
 
-## لماذا ينجح هذا
+## Why this works (لماذا ينجح هذا)
 
-- لا تُصدر ACM الشهادة إلا بعد أن يُثبت DNS أنك تتحكّم بالنطاق، ولهذا فإن سجل التحقّق هو البوّابة الحقيقية في سير العمل هذا.
-- إبقاء الشهادة في `us-east-1` يجعلها متوافقة مع شرط CloudFront الإقليمي، بدلًا من إنشاء شهادة لا تستطيع ربطها لاحقًا.
-- يبقى التجديد تلقائيًا ما دام سجل التحقّق موجودًا في DNS وما دامت الشهادة مرتبطة بخدمة AWS.
+- لا تُصدر ACM **certificate (شهادة)** إلا بعد أن يُثبت DNS أنك تتحكّم ب**domain (نطاق)**، ولهذا فإن **validation record (سجل التحقّق)** هو البوّابة الحقيقية في سير العمل هذا.
+- إبقاء الـ certificate في `us-east-1` يجعلها متوافقة مع شرط CloudFront الإقليمي، بدلًا من إنشاء certificate لا تستطيع ربطها لاحقًا.
+- يبقى التجديد تلقائيًا ما دام validation record موجودًا في DNS وما دامت الـ certificate مرتبطة بخدمة AWS.
 
-## طلب الشهادة
+## Request the certificate (طلب الشهادة)
 
 ```bash
 aws acm request-certificate \
@@ -55,9 +55,9 @@ echo "$CERT_ARN"
 **إن حدث خطأ ما:**
 
 - `An error occurred (AccessDeniedException)`: مستخدم IAM لديك لا يملك أذونات `acm:RequestCertificate`. وإن كنت تستخدم المستخدم الإداري من [إنشاء حساب AWS وتأمينه](https://stevekinney.com/courses/aws/creating-and-securing-an-aws-account)، فلا ينبغي أن يحدث هذا. تحقّق من أن ملف تعريف CLI لديك مهيّأ بشكل صحيح.
-- `An error occurred (LimitExceededException)`: لقد بلغت حدّ شهادات ACM لحسابك (الافتراضي 2,500 لكل منطقة). وهذا غير مرجّح في حساب جديد، لكن إن حدث فاحذف الشهادات غير المستخدمة عبر `aws acm delete-certificate`.
+- `An error occurred (LimitExceededException)`: لقد بلغت حدّ **ACM certificates (شهادات ACM)** لحسابك (الافتراضي 2,500 لكل منطقة). وهذا غير مرجّح في حساب جديد، لكن إن حدث فاحذف الـ certificates غير المستخدمة عبر `aws acm delete-certificate`.
 
-## استرجاع سجلات التحقّق
+## Retrieve the validation records (استرجاع سجلات التحقّق)
 
 ```bash
 aws acm describe-certificate \
@@ -88,15 +88,15 @@ aws acm describe-certificate \
 ]
 ```
 
-لاحظ أن `example.com` و`*.example.com` كثيرًا ما يتشاركان سجل CNAME نفسه لأنهما يشتركان في النطاق الأب. ولا تحتاج إلى إضافته إلا مرة واحدة.
+لاحظ أن `example.com` و`*.example.com` كثيرًا ما يتشاركان **CNAME record (سجل CNAME)** نفسه لأنهما يشتركان في الـ domain الأب. ولا تحتاج إلى إضافته إلا مرة واحدة.
 
-**إن كانت حقول `ResourceRecord` مفقودة:** قد يستغرق ظهور سجلات CNAME بضع ثوانٍ بعد طلب الشهادة. انتظر 10 ثوانٍ ثم شغّل الأمر مرة أخرى.
+**إن كانت حقول `ResourceRecord` مفقودة:** قد يستغرق ظهور CNAME records بضع ثوانٍ بعد طلب الـ certificate. انتظر 10 ثوانٍ ثم شغّل الأمر مرة أخرى.
 
-## إضافة سجلات التحقّق إلى DNS
+## Add the validation records to DNS (إضافة سجلات التحقّق إلى DNS)
 
-### الخيار أ: Route 53 (CLI)
+### Option A: Route 53 CLI (الخيار أ: Route 53 عبر CLI)
 
-إن كان DNS نطاقك مستضافًا في Route 53، فابحث أولًا عن معرّف المنطقة المستضافة:
+إن كان DNS نطاقك مستضافًا في Route 53، فابحث أولًا عن معرّف **hosted zone (منطقة مستضافة)**:
 
 ```bash
 aws route53 list-hosted-zones \
@@ -113,7 +113,7 @@ aws route53 list-hosted-zones \
 ]
 ```
 
-ثم أنشئ سجل التحقّق. استبدل `Name` و`Value` بالقيم الفعلية من الخطوة 2:
+ثم أنشئ validation record. استبدل `Name` و`Value` بالقيم الفعلية من الخطوة 2:
 
 ```bash
 aws route53 change-resource-record-sets \
@@ -152,22 +152,22 @@ aws route53 change-resource-record-sets \
 
 تعني حالة `PENDING` أن Route 53 ينشر التغيير. ويستغرق هذا عادةً من 30 إلى 60 ثانية.
 
-### الخيار ب: Route 53 (اختصار وحدة التحكّم)
+### Option B: Route 53 console shortcut (الخيار ب: Route 53 اختصار وحدة التحكّم)
 
-افتح [وحدة تحكّم ACM](https://console.aws.amazon.com/acm/home?region=us-east-1). اعثر على شهادتك، ووسّعها، ثم انقر **Create records in Route 53**. ستُنشئ ACM سجلات CNAME نيابةً عنك. وهذا أسرع خيار إن كان نطاقك في Route 53.
+افتح [وحدة تحكّم ACM](https://console.aws.amazon.com/acm/home?region=us-east-1). اعثر على شهادتك، ووسّعها، ثم انقر **Create records in Route 53**. ستُنشئ ACM CNAME records نيابةً عنك. وهذا أسرع خيار إن كان نطاقك في Route 53.
 
-### الخيار ج: مزوّد DNS خارجي
+### Option C: external DNS provider (الخيار ج: مزوّد DNS خارجي)
 
-سجّل الدخول إلى مزوّد DNS لديك وأنشئ سجل CNAME. تختلف الخطوات الدقيقة بحسب المزوّد، لكنك تحتاج إلى:
+سجّل الدخول إلى مزوّد DNS لديك وأنشئ CNAME record. تختلف الخطوات الدقيقة بحسب المزوّد، لكنك تحتاج إلى:
 
 - **الاسم**: `_abc123` (بعض المزوّدين يريدون الاسم الكامل `_abc123.example.com`، وآخرون يريدون البادئة فقط)
 - **النوع**: CNAME
 - **القيمة**: `_def456.acm-validations.aws` (بعض المزوّدين يطلبون النقطة في النهاية، وآخرون لا)
 - **TTL**: 300
 
-### التحقّق من وجود السجل
+### Verify the record exists (التحقّق من وجود السجل)
 
-بعد إضافة السجل، تأكّد من أنه قابل للاستعلام:
+بعد إضافة **record (سجل)**، تأكّد من أنه قابل للاستعلام:
 
 ```bash
 dig CNAME _abc123.example.com +short
@@ -179,11 +179,11 @@ dig CNAME _abc123.example.com +short
 _def456.acm-validations.aws.
 ```
 
-إن لم ترَ أي مخرجات، فالسجل لم ينتشر بعد. انتظر دقيقة ثم حاول مجددًا. وإن لم يظهر بعد 5 دقائق، فافحص السجل مرة أخرى في واجهة مزوّد DNS—فالخطأ الأكثر شيوعًا هو إدخال اسم السجل بشكل غير صحيح.
+إن لم ترَ أي مخرجات، فالـ record لم ينتشر بعد. انتظر دقيقة ثم حاول مجددًا. وإن لم يظهر بعد 5 دقائق، فافحص الـ record مرة أخرى في واجهة مزوّد DNS—فالخطأ الأكثر شيوعًا هو إدخال اسم الـ record بشكل غير صحيح.
 
-## انتظار التحقّق
+## Wait for validation (انتظار التحقّق)
 
-استخدم أداة الانتظار في ACM لحجب التنفيذ حتى تصدر الشهادة:
+استخدم أداة الانتظار في ACM لحجب التنفيذ حتى تصدر الـ certificate:
 
 ```bash
 aws acm wait certificate-validated \
@@ -191,7 +191,7 @@ aws acm wait certificate-validated \
   --region us-east-1
 ```
 
-لا يُنتج هذا الأمر أي مخرجات عند النجاح. ويخرج بصمت عندما تتغيّر حالة الشهادة إلى `ISSUED`. وإن انتهت مهلة الانتظار (بعد نحو 40 دقيقة)، فالأرجح أن سجل DNS غير مهيّأ بشكل صحيح.
+لا يُنتج هذا الأمر أي مخرجات عند النجاح. ويخرج بصمت عندما تتغيّر حالة الـ certificate إلى `ISSUED`. وإن انتهت مهلة الانتظار (بعد نحو 40 دقيقة)، فالأرجح أن **DNS record (سجل DNS)** غير مهيّأ بشكل صحيح.
 
 يمكنك أيضًا الاستعلام يدويًا:
 
@@ -233,7 +233,7 @@ aws acm describe-certificate \
 ]
 ```
 
-## التحقّق من الشهادة
+## Verify the certificate (التحقّق من الشهادة)
 
 ```bash
 aws acm describe-certificate \
@@ -258,11 +258,11 @@ aws acm describe-certificate \
 الأمور الأساسية التي يجب تأكيدها:
 
 - **الحالة** هي `ISSUED`، لا `PENDING_VALIDATION` ولا `FAILED`.
-- **النطاقات** تسرد كلاً من `example.com` و`*.example.com`.
-- **التجديد** هو `ELIGIBLE`، ما يعني أن ACM سيجدّد هذه الشهادة تلقائيًا.
-- **الجهة المُصدرة** هي `Amazon`، ما يؤكّد أن هذه شهادة تُديرها ACM.
+- **الـ domains** تسرد كلاً من `example.com` و`*.example.com`.
+- **التجديد** هو `ELIGIBLE`، ما يعني أن ACM سيجدّد هذه الـ certificate تلقائيًا.
+- **الجهة المُصدرة** هي `Amazon`، ما يؤكّد أن هذه certificate تُديرها ACM.
 
-## الملخّص
+## Summary (الملخّص)
 
 سير العمل الكامل، مختصرًا:
 
@@ -298,11 +298,11 @@ aws acm describe-certificate \
   --query "Certificate.{Status:Status,Domains:SubjectAlternativeNames}"
 ```
 
-لديك الآن شهادة صادرة في `us-east-1`. بعد ذلك، ستربط هذه الشهادة بتوزيع CloudFront حتى تستطيع واجهتك الأمامية أن تستجيب على النطاق الحقيقي بدلًا من عنوان URL بصيغة `*.cloudfront.net`.
+لديك الآن certificate صادرة في `us-east-1`. بعد ذلك، ستربط هذه الـ certificate ب**distribution (توزيع)** CloudFront حتى تستطيع واجهتك الأمامية أن تستجيب على الـ domain الحقيقي بدلًا من عنوان URL بصيغة `*.cloudfront.net`.
 
-## التنظيف
+## Cleanup (التنظيف)
 
-شهادات ACM مجانية ما دامت غير مستخدمة، لكن سجل CNAME الخاص بالتحقّق يبقى في Route 53. وعندما تنتهي من الشهادة:
+ACM certificates مجانية ما دامت غير مستخدمة، لكن CNAME record الخاص بالتحقّق يبقى في Route 53. وعندما تنتهي من الـ certificate:
 
 ```bash
 aws acm delete-certificate \
@@ -310,8 +310,8 @@ aws acm delete-certificate \
   --region us-east-1
 ```
 
-ثم احذف سجل CNAME الخاص بالتحقّق من Route 53 باستخدام `change-resource-record-sets` مع `Action: DELETE`. اسم السجل وقيمته هما نفس ما أضفته أثناء التحقّق.
+ثم احذف CNAME record الخاص بالتحقّق من Route 53 باستخدام `change-resource-record-sets` مع `Action: DELETE`. اسم الـ record وقيمته هما نفس ما أضفته أثناء التحقّق.
 
 > **تحذير**
 >
-> إن كانت هذه الشهادة لا تزال مرتبطة بتوزيع CloudFront، فسترفض ACM حذفها. افصلها من التوزيع أولًا.
+> إن كانت هذه الـ certificate لا تزال مرتبطة بـ distribution CloudFront، فسترفض ACM حذفها. افصلها من الـ distribution أولًا.

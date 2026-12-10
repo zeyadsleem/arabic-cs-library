@@ -1,12 +1,12 @@
 ---
-title: "الاختبار العشوائي باستخدام afl-fuzz"
+title: "25 Fuzzing with afl-fuzz (الاختبار العشوائي باستخدام afl-fuzz)"
 lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# الفصل 25: الاختبار العشوائي باستخدام afl-fuzz
+# 25 Fuzzing with afl-fuzz (الاختبار العشوائي باستخدام afl-fuzz)
 
-## 25.1 نظرة عامة
+## 25.1 Overview (نظرة عامة)
 
 «American fuzzy lop» (أو «afl-fuzz») أداة *اختبار عشوائي* (fuzzer)، أي أداة لاختبار البرمجيات بتزويدها مدخلات مولَّدة عشوائيًا والبحث عن المدخلات التي تُسبّب انهيار البرنامج.
 
@@ -16,17 +16,17 @@ source: https://ocaml.org/manual/5.5/
 
 لمزيد من المعلومات عن afl-fuzz، انظر الموقع [http://lcamtuf.coredump.cx/afl/](http://lcamtuf.coredump.cx/afl/).
 
-## 25.2 توليد التجهيز
+## 25.2 Generating instrumentation (توليد التجهيز)
 
 التجهيز الذي تحتاجه afl-fuzz لا يُولَّد افتراضيًا، بل يجب تمكينه صراحةً بتمرير الخيار `-afl-instrument` إلى `ocamlopt`.
 
 ولاختبار نظام كبير دون تعديل أدوات البناء، يقبل سكربت `configure` الخاص بـ OCaml أيضًا الخيار `afl-instrument`. فإذا كان OCaml مهيّأً بـ `afl-instrument`، جُهّزت كل البرامج التي يُصرّفها `ocamlopt`.
 
-### 25.2.1 خيارات متقدّمة
+### 25.2.1 Advanced options (خيارات متقدّمة)
 
 في حالات نادرة، يفيد التحكّم في مقدار التجهيز المولَّد. فبتمرير الوسيطة `-afl-inst-ratio N` إلى `ocamlopt` حيث `N` أقل من 100، يمكن توليد التجهيز لنسبة `N` بالمئة من الفروع فقط. (انظر توثيق afl-fuzz حول المعامل `AFL_INST_RATIO` لمعرفة أثره الدقيق.)
 
-## 25.3 مثال
+## 25.3 Example (مثال)
 
 على سبيل المثال، نُخضع البرنامج التالي `readline.ml` لاختبار عشوائي:
 

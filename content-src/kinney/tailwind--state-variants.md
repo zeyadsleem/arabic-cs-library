@@ -109,7 +109,7 @@ Combine multiple conditions: `dark:md:hover:bg-blue-500`
 
 **Reusable:** Define with `@custom-variant` in CSS
 
-##Tailwind 4 Changes
+## Tailwind 4 Changes
 
 - `hover` only applies when device supports hover
 - `nth-*` variants accept any number by default

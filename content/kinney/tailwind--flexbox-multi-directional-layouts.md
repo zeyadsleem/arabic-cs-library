@@ -4,26 +4,26 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/flexbox-multi-directional-layouts"
 ---
 
-تكييف التخطيطات مع اتجاهات نصّ متعدّدة (LTR وRTL) أمر بالغ الأهمية لتطبيقات الويب العالمية. وCSS التقليدية، بخصائصها المادية مثل `left` و`right`، تجعل هذا معقّدًا. أما Tailwind 4 فيستخدم خصائص CSS المنطقية الحديثة والمتغيّرات الاتجاهية لتخطيطات متعددة الاتجاهات أكثر بديهية. وبينما يرتّب Flexbox العناصر، يعتمد Tailwind في معالجة الاتجاهية على هذه الخصائص المنطقية والمتغيّرات، وهي قابلة للتطبيق داخل أي تخطيط، بما في ذلك Flexbox.
+تكييف التخطيطات مع اتجاهات نصّ متعدّدة (LTR وRTL) أمر بالغ الأهمية لتطبيقات الويب العالمية. وCSS التقليدية، بخصائصها المادية مثل `left` و`right`، تجعل هذا معقّدًا. أما Tailwind 4 فيستخدم خصائص CSS المنطقية الحديثة والمتغيّرات الاتجاهية لتخطيطات متعددة الاتجاهات أكثر بديهية. وبينما يرتّب Flexbox العناصر، يعتمد Tailwind في معالجة الاتجاهية على هذه **logical properties (الخصائص المنطقية)** والمتغيّرات، وهي قابلة للتطبيق داخل أي تخطيط، بما في ذلك Flexbox.
 
-## تحدّي الاتجاهية
+## The directionality challenge (تحدّي الاتجاهية)
 
 خصائص CSS التقليدية مثل `margin-left` خصائص مادية. في LTR تضيف `margin-left` مسافة. أما في RTL فتحتاج إلى `margin-right` مع إعادة ضبط `margin-left`، مما يقود إلى شيفرة مكرّرة ومعقّدة.
 
-## تبنّي الخصائص المنطقية
+## Adopting logical properties (تبنّي الخصائص المنطقية)
 
-تتكيّف خصائص CSS المنطقية الحديثة مع نمط الكتابة واتجاه النص. فبدلًا من `margin-left` و`margin-right`، استخدم `margin-inline-start` و`margin-inline-end`. و`margin-inline-start` هي حيث يبدأ المحتوى السطري (اليسار في LTR، واليمين في RTL)، و`margin-inline-end` هي حيث ينتهي. ومن الخصائص المنطقية المشابهة `padding-inline-start` و`border-inline-end` و`float: inline-start` و`clear: inline-end`.
+تتكيّف خصائص CSS المنطقية الحديثة مع نمط الكتابة واتجاه النص. فبدلًا من `margin-left` و`margin-right`، استخدم `margin-inline-start` و`margin-inline-end`. و`margin-inline-start` هي حيث يبدأ المحتوى السطري (اليسار في LTR، واليمين في RTL)، و`margin-inline-end` هي حيث ينتهي. ومن الـ logical properties المشابهة `padding-inline-start` و`border-inline-end` و`float: inline-start` و`clear: inline-end`.
 
-يستخدم Tailwind CSS هذه الخصائص المنطقية في الأدوات التي تتكيّف تلقائيًا مع اتجاه النص.
+يستخدم Tailwind CSS هذه الـ logical properties في الأدوات التي تتكيّف تلقائيًا مع اتجاه النص.
 
-## أدوات Tailwind الاتجاهية ومتغيّراتها
+## Directional utilities and their variants (أدوات Tailwind الاتجاهية ومتغيّراتها)
 
 يدير Tailwind الاتجاهية عبر:
 
 1. متغيّرات محدّدة (`ltr:` و`rtl:`) للتنسيق الشرطي.
-2. أدوات تقابل الخصائص المنطقية.
+2. أدوات تقابل الـ logical properties.
 
-### المتغيّرات الاتجاهية: `ltr:` و`rtl:`
+### Directional variants: `ltr:` and `rtl:` (المتغيّرات الاتجاهية: `ltr:` و`rtl:`)
 
 طبّق أي أداة بشكل مشروط بحسب اتجاه النص باستخدام متغيّري `ltr:` و`rtl:`، على نحو مشابه للمتغيّرات المتجاوبة (`md:`) أو متغيّرات الحالة (`hover:`).
 
@@ -41,7 +41,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-multi-directional-layo
 
 تُطبَّق `text-left` افتراضيًا. وإذا كانت `dir="rtl"` فإن `rtl:text-right` تتجاوزها.
 
-### أدوات الخصائص المنطقية
+### Logical-property utilities (أدوات الخصائص المنطقية)
 
 أدوات Tailwind المقابلة لخصائص CSS المنطقية تُنتج تلقائيًا الخاصية المادية الصحيحة بحسب اتجاه النص (غالبًا من خاصية `dir`).
 
@@ -54,24 +54,24 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-multi-directional-layo
 - **حشو سطري:** `ps-*` (`padding-inline-start`)، و`pe-*` (`padding-inline-end`). وتُقابل `px-*` قيمة `padding-inline`. و`ps-4` تعني `padding-left` في LTR و`padding-right` في RTL. و`pe-4` تعني `padding-right` في LTR و`padding-left` في RTL.
   - `ps-4`: `padding-left` في LTR، و`padding-right` في RTL.
   - `pe-4`: `padding-right` في LTR، و`padding-left` في RTL.
-- **التمرير (float):** `float-start` (`float: inline-start`)، و`float-end` (`float: inline-end`).
-- **التنظيف (clear):** `clear-start` (`clear: inline-start`)، و`clear-end` (`clear: inline-end`).
+- **float (التمرير):** `float-start` (`float: inline-start`)، و`float-end` (`float: inline-end`).
+- **clear (التنظيف):** `clear-start` (`clear: inline-start`)، و`clear-end` (`clear: inline-end`).
 - **محاذاة النص:** `text-start` (`text-align: start`)، و`text-end` (`text-align: end`).
-- **انحناء الحواف:** `rounded-s-*` و`rounded-e-*` وغيرها تستخدم الخصائص المنطقية.
-- **عرض ولون ونمط الحدّ:** تستخدم `border-s-*` و`border-e-*` و`divide-s-*` و`divide-e-*` الخصائص المنطقية للحدود السطرية. وتستخدم `divide-x-*` أيضًا الخصائص المنطقية. و`divide-x-reverse` تعكس الفواصل الأفقية.
+- **انحناء الحواف:** `rounded-s-*` و`rounded-e-*` وغيرها تستخدم الـ logical properties.
+- **عرض ولون ونمط الحدّ:** تستخدم `border-s-*` و`border-e-*` و`divide-s-*` و`divide-e-*` الـ logical properties للحدود السطرية. وتستخدم `divide-x-*` أيضًا الـ logical properties. و`divide-x-reverse` تعكس الفواصل الأفقية.
 - **الإزاحة (التموضع):** `start-*` (`inset-inline-start`)، و`end-*` (`inset-inline-end`) للعناصر الموضوعة. و`start-0` يضع العنصر عند حافة البداية (اليسار في LTR، واليمين في RTL). و`end-0` يضعه عند حافة النهاية (اليمين في LTR، واليسار في RTL).
   - `start-0`: يضع العنصر عند حافة البداية (اليسار في LTR، واليمين في RTL).
   - `end-0`: يضع العنصر عند حافة النهاية (اليمين في LTR، واليسار في RTL).
 
 (أدوات الهامش والحشو الكتلية مثل `my-*` و`py-*` تقابل `margin-block` و`padding-block` على التوالي، وهي لا تتأثر عادةً باتجاه النص LTR/RTL بل بنمطي الكتابة العموديين.)
 
-### الدمج مع Flexbox
+### Combining with Flexbox (الدمج مع Flexbox)
 
 يتكيّف المحوران الأساسي والعرضي في Flexbox مع `flex-direction` واتجاه النص. فعند `flex-direction: row` (`flex-row`)، يكون المحور الأساسي من اليسار إلى اليمين في LTR، ومن اليمين إلى اليسار في RTL. و`justify-content: flex-start` تحاذي العناصر إلى بداية المحور الأساسي (اليسار في `flex-row` مع LTR، واليمين في `flex-row` مع RTL).
 
 تعمل أدوات Flexbox الأساسية في Tailwind (`flex` و`flex-row` و`justify-start` وغيرها) ضمن هذا النموذج المتكيّف.
 
-وللتجاوزات الاتجاهية المحدّدة داخل Flexbox التي لا تتناولها منطقية المحاور، استخدم متغيّرات `rtl:`/`ltr:` أو أدوات الخصائص المنطقية.
+وللتجاوزات الاتجاهية المحدّدة داخل Flexbox التي لا تتناولها منطقية المحاور، استخدم متغيّرات `rtl:`/`ltr:` أو أدوات الـ logical properties.
 
 مثال: تجاوز المحاذاة الافتراضية في RTL.
 
@@ -100,7 +100,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-multi-directional-layo
 
 العنصر 1 هو `self-start` (وفي RTL: `self-end`). والعنصر 3 هو `self-end` (وفي RTL: `self-start`). والعنصر 2 هو `self-center`.
 
-أدوات الخصائص المنطقية مثل `ms-*` و`ps-*` مفيدة للمسافات المعتمدة على الاتجاه:
+أدوات الـ logical properties مثل `ms-*` و`ps-*` مفيدة للمسافات المعتمدة على الاتجاه:
 
 *الدمج مع Flexbox — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/70a8de37c3cc878ac74898e0947be5be7ebbbb0c37dc6d9a8a2fd7cea1c1449e.html)*
 
@@ -115,9 +115,9 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-multi-directional-layo
 
 تضيف `me-2` هامشًا إلى جانب «النهاية» في الأيقونة (اليمين في LTR، واليسار في RTL)، فتُنشئ مسافة بين الأيقونة والنص. (أما `rtl:ms-2` في المثال الأصلي فقد كان للتجاوزات المحدّدة إن لم تكفِ `me-2`، لكن `me-*` غالبًا تكفي.)
 
-## الاتجاهية المتجاوبة والمكيفة بالحاوية
+## Responsive and container-aware directionality (الاتجاهية المتجاوبة والمكيفة بالحاوية)
 
-تنسجم متغيّرات `rtl:`/`ltr:` وأدوات الخصائص المنطقية مع المتغيّرات المتجاوبة (`sm:` و`md:`) ومتغيّرات استعلامات الحاوية (`@md:`).
+تنسجم متغيّرات `rtl:`/`ltr:` وأدوات الـ logical properties مع المتغيّرات المتجاوبة (`sm:` و`md:`) ومتغيّرات استعلامات الحاوية (`@md:`).
 
 *الاتجاهية المتجاوبة والمكيفة بالحاوية — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/eef75105c67deb56989369c3ec51a6cbbece6fb9b42ac12c701e9a65e0407374.html)*
 
@@ -138,8 +138,8 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-multi-directional-layo
 </div>
 ```
 
-يكدّس هذا التخطيط الأعمدة افتراضيًا. وعند حجم الحاوية `@md` يتحوّل إلى صف (`@md:flex-row`). وفي RTL عند `@md` أو أكبر، ينعكس الصف (`rtl:@md:flex-row-reverse`). ويُعدَّل الحشو باستخدام الخصائص المنطقية والمتغيّرات الاتجاهية.
+يكدّس هذا التخطيط الأعمدة افتراضيًا. وعند حجم الحاوية `@md` يتحوّل إلى صف (`@md:flex-row`). وفي RTL عند `@md` أو أكبر، ينعكس الصف (`rtl:@md:flex-row-reverse`). ويُعدَّل الحشو باستخدام الـ logical properties والمتغيّرات الاتجاهية.
 
-## الخلاصة {#conclusion}
+## The takeaway (الخلاصة) {#conclusion}
 
 في تخطيطات Flexbox متعددة الاتجاهات، يعتمد Tailwind على خصائص CSS المنطقية (`ms-*` و`pe-*` وغيرها) ومتغيّرات `rtl:`/`ltr:`. وهذه تخلق تخطيطات تتكيّف مع اتجاه النص، فتُبسّط التدويل. ومع دمجها بالتصميم المتجاوب، تتيح واجهات مستخدم متكيّفة حقًا.

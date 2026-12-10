@@ -28,6 +28,6 @@ npx test-storybook
 
 بدلًا من ذلك، يمكنك — بل ينبغي لك — إضافة سكربت إلى `package.json` لتشغيل الاختبارات.
 
-## تشغيل اختباراتك في Github Actions
+## Running your tests in GitHub Actions (تشغيل اختباراتك في Github Actions)
 
 لن نغطّي ذلك في وقتنا القصير معًا اليوم، لكن [توثيق Storybook الرسمي](https://storybook.js.org/docs/writing-tests/test-runner#set-up-ci-to-run-tests) يتضمّن بعض الأمثلة على [Github Actions](https://github.com/features/actions) لتشغيل اختبارات Storybook لديك كجزء من عملية CI/CD.

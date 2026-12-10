@@ -6,17 +6,17 @@ source: "https://stevekinney.com/courses/aws/static-site-deployment-solution"
 
 هذا هو الحل الكامل لـ[تمرين نشر موقع ثابت من البداية إلى النهاية](https://stevekinney.com/courses/aws/static-site-deployment-exercise). وقد أدرجت كل أمر مع ناتجه المتوقع كي تقارن أثناء عملك.
 
-## لماذا يعمل هذا
+## Why this works (لماذا يعمل هذا)
 
 - يحوّل سير العمل هذا خدمتين إلى مسار نشر واحد: S3 يخزّن الملفات، وCloudFront يقدّمها عبر HTTPS على نطاق `*.cloudfront.net`.
-- تبقى الحاوية خاصة لأن CloudFront هو نقطة الدخول العامة الوحيدة التي تحتاج إلى وصول قراءة مباشر.
-- حلقة المزامنة مع الإبطال في النهاية هي دورة النشر العملية التي ستكررها طويلًا بعد انتهاء التمرين.
+- تبقى **bucket (حاوية)** خاصة لأن CloudFront هو نقطة الدخول العامة الوحيدة التي تحتاج إلى وصول قراءة مباشر.
+- حلقة المزامنة مع **invalidation (إبطال)** في النهاية هي دورة النشر العملية التي ستكررها طويلًا بعد انتهاء التمرين.
 
 إن أردت نسخة AWS من سير العمل من البداية إلى النهاية مفتوحة أثناء عملك، فأبقِ [درس موقع S3 الثابت](https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html) و[دليل OAC في CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html) قريبين.
 
-## إنشاء حاوية S3
+## Create the S3 bucket (إنشاء حاوية S3)
 
-أنشئ الحاوية:
+أنشئ الـ bucket:
 
 ```bash
 aws s3 mb s3://my-frontend-app-assets \
@@ -63,7 +63,7 @@ aws s3api get-public-access-block \
 }
 ```
 
-## ارفع موقعك
+## Upload your site (ارفع موقعك)
 
 أنشئ موقعًا أدنى إن لم يكن لديك واحد:
 
@@ -99,7 +99,7 @@ aws s3 ls s3://my-frontend-app-assets \
 2026-03-18 12:00:00        102 index.html
 ```
 
-## إنشاء Origin Access Control
+## Create an origin access control (إنشاء تحكّم بالوصول إلى الأصل)
 
 ```bash
 aws cloudfront create-origin-access-control \
@@ -135,7 +135,7 @@ aws cloudfront create-origin-access-control \
 
 احفظ قيمة `Id` (`E1OAC2EXAMPLE`).
 
-## إنشاء توزيع CloudFront
+## Create a CloudFront distribution (إنشاء توزيع CloudFront)
 
 احفظ ما يلي باسم `distribution-config.json`:
 
@@ -204,7 +204,7 @@ aws cloudfront create-origin-access-control \
 }
 ```
 
-أنشئ التوزيع:
+أنشئ **distribution (توزيع)**:
 
 ```bash
 aws cloudfront create-distribution \
@@ -226,7 +226,7 @@ aws cloudfront create-distribution \
 }
 ```
 
-احفظ معرّف التوزيع واسم النطاق.
+احفظ معرّف الـ distribution واسم النطاق.
 
 انتظر النشر:
 
@@ -249,7 +249,7 @@ HTTP/2 200
 content-type: text/html
 ```
 
-## تحديث سياسة حاوية S3
+## Update the S3 bucket policy (تحديث سياسة حاوية S3)
 
 احفظ ما يلي باسم `bucket-policy-oac.json`:
 
@@ -302,7 +302,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 
 المتوقع: `403 Forbidden`.
 
-## التحقق من خط الأنابيب الكامل
+## Verify the complete pipeline (التحقق من خط الأنابيب الكامل)
 
 ```bash
 # HTTPS works on the CloudFront domain
@@ -339,7 +339,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 HTTP/1.1 403 Forbidden
 ```
 
-## اختبار عملية نشر
+## Test a deployment (اختبار عملية نشر)
 
 حدّث محتوى الموقع:
 
@@ -362,7 +362,7 @@ aws s3 sync ./build s3://my-frontend-app-assets \
 upload: build/index.html to s3://my-frontend-app-assets/index.html
 ```
 
-أبطل الذاكرة المؤقتة:
+أبطل **cache (ذاكرة مؤقتة)**:
 
 ```bash
 aws cloudfront create-invalidation \
@@ -403,17 +403,17 @@ curl -s https://d1234abcdef.cloudfront.net | grep "Updated content"
 <h1>Updated content.</h1>
 ```
 
-## ملخص الموارد المنشأة
+## Summary of resources created (ملخص الموارد المنشأة)
 
 | المورد | المعرّف |
 | --- | --- |
-| حاوية S3 | `my-frontend-app-assets` |
+| bucket S3 | `my-frontend-app-assets` |
 | Origin Access Control | `E1OAC2EXAMPLE` |
-| توزيع CloudFront | `E1A2B3C4D5E6F7` |
+| distribution CloudFront | `E1A2B3C4D5E6F7` |
 | نطاق CloudFront | `d1234abcdef.cloudfront.net` |
-| سياسة حاوية S3 | وصول CloudFront فقط عبر OAC |
+| سياسة bucket S3 | وصول CloudFront فقط عبر OAC |
 
-موقعك الثابت الآن مباشر على `https://d1234abcdef.cloudfront.net`، مقدَّمًا عالميًا عبر CloudFront، ومخزَّنًا في حاوية S3 خاصة، ومؤمَّنًا بـ HTTPS عبر شهادة CloudFront الافتراضية. وتحدّث دورة النشر (المزامنة + الإبطال) الموقع في أقل من دقيقة.
+موقعك الثابت الآن مباشر على `https://d1234abcdef.cloudfront.net`، مقدَّمًا عالميًا عبر CloudFront، ومخزَّنًا في bucket S3 خاصة، ومؤمَّنًا بـ HTTPS عبر **certificate (شهادة)** CloudFront الافتراضية. وتحدّث دورة النشر (المزامنة + الـ invalidation) الموقع في أقل من دقيقة.
 
 > **نصيحة**
 >
