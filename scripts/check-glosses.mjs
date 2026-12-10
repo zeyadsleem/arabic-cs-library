@@ -22,6 +22,9 @@
 //   node scripts/check-glosses.mjs <course> --file content/<course>/<page>.md
 //   node scripts/check-glosses.mjs <course> --json
 //
+// A course whose English lives outside the repo layout may commit
+// content-src/<course>/source-map.json (page slug -> source path).
+//
 // Exit code is 1 when a gloss does not appear in the source, so it can gate a
 // push. --strict also fails on Arabic-first bold terms. A course that resolves
 // no source file, or turns up no gloss at all, also exits 1: a checker that
@@ -92,6 +95,42 @@ function naturalCompare(a, b) {
 // flat (content-src/<course>/<slug>.md), some nest (content-src/<course>/<chapter>/<section>.md).
 // Try the shapes that exist in the repo, and for a chapter index page also
 // read the chapter's first section file, which the build merges into it.
+// Some courses keep their English outside the tree in a shape no path rule can
+// guess (mit-6100l extracts its sources to a gitignored directory). Those
+// courses may commit content-src/<course>/source-map.json: either an object of
+// page slug to source path, or a list of { page, source } entries. Keys are
+// tried as the page path, the page base, the slug and the chapter name, and a
+// value may be one path or a list of them.
+const sourceMaps = new Map();
+
+function sourceMapFor(course) {
+  if (sourceMaps.has(course)) return sourceMaps.get(course);
+  const mapPath = path.join(sourceRoot, course, 'source-map.json');
+  const entries = new Map();
+  if (fs.existsSync(mapPath)) {
+    try {
+      const raw = JSON.parse(fs.readFileSync(mapPath, 'utf8'));
+      const add = (key, value) => {
+        if (typeof key !== 'string' || !value) return;
+        const paths = (Array.isArray(value) ? value : [value]).filter((item) => typeof item === 'string');
+        if (paths.length) entries.set(key.replace(/\\/g, '/'), paths);
+      };
+      if (Array.isArray(raw)) {
+        for (const entry of raw) {
+          if (!entry || typeof entry !== 'object') continue;
+          add(entry.page ?? entry.slug ?? entry.name, entry.source ?? entry.path ?? entry.sources);
+        }
+      } else if (raw && typeof raw === 'object') {
+        for (const [key, value] of Object.entries(raw)) add(key, value);
+      }
+    } catch (error) {
+      console.error(`Ignoring unreadable ${path.relative(root, mapPath)}: ${error.message}`);
+    }
+  }
+  sourceMaps.set(course, entries);
+  return entries;
+}
+
 function sourceFilesFor(course, pageFile) {
   const rel = path.relative(path.join(contentRoot, course), pageFile).replace(/\\/g, '/');
   const base = rel.replace(/\.md$/, '');
@@ -126,6 +165,22 @@ function sourceFilesFor(course, pageFile) {
         .filter((name) => name.endsWith('.md') && name !== 'index.md')
         .sort(naturalCompare);
       if (sections.length) push(path.join(chapterDir, sections[0]));
+    }
+  }
+  if (candidates.length) return candidates;
+
+  // Last resort: the course's own source map.
+  const map = sourceMapFor(course);
+  if (map.size) {
+    const keys = [rel, base, `${base}.md`, parts[parts.length - 1], parts[0]];
+    for (const key of keys) {
+      const mapped = map.get(key);
+      if (!mapped) continue;
+      for (const entry of mapped) {
+        push(path.resolve(root, entry));
+        push(path.resolve(sourceRoot, course, entry));
+      }
+      if (candidates.length) break;
     }
   }
   return candidates;
