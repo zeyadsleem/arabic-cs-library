@@ -1,10 +1,10 @@
 ---
-title: "التشفير بالمفتاح العام RSA"
+title: "RSA Public Key Encryption (التشفير بالمفتاح العام RSA)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# التشفير بالمفتاح العام RSA
+# RSA Public Key Encryption (التشفير بالمفتاح العام RSA)
 
 لم تعمل شفرة تورنغ كما كان يأمل. غير أن فكرته الجوهرية — اتّخاذ علم الأعداد أساسًا للتشفير — نجحت نجاحًا باهرًا في العقود التي تلت موته.
 

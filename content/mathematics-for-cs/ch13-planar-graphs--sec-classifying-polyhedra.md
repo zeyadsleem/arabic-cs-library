@@ -1,10 +1,10 @@
 ---
-title: "تصنيف المجسّمات"
+title: "Classifying Polyhedra (تصنيف المجسّمات)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# تصنيف المجسّمات
+# Classifying Polyhedra (تصنيف المجسّمات)
 
 كان للفيثاغوريين سرّان رياضيان عظيمان: لاعقلانية \(\sqrt{2}\)، وبنية هندسية سنعيد اكتشافها الآن!
 

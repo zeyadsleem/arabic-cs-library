@@ -1,10 +1,10 @@
 ---
-title: "الإدراج في أشجار AVL"
+title: "Insertions into AVL trees (الإدراج في أشجار AVL)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# الإدراج في أشجار AVL
+# Insertions into AVL Trees (الإدراج في أشجار AVL)
 
 يمكن تعريف إجراء إدراج قيمة \(r\) في شجرة AVL ما \(T\) عوديًّا على تعريف شجرة AVL، على نحو يوازي إجراء البحث.
 

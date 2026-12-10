@@ -1,10 +1,10 @@
 ---
-title: "درجات الرؤوس"
+title: "Vertex Degrees (درجات الرؤوس)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# درجات الرؤوس
+# Vertex Degrees (درجات الرؤوس)
 
 **درجة الدخول** (in-degree) لرأس في مخطط موجّه هي عدد الأسهم الداخلة إليه، و**درجة الخروج** (out-degree) هي عدد الأسهم الخارجة منه. وبصياغة أدق:
 

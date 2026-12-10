@@ -1,10 +1,10 @@
 ---
-title: "حلّ واحد لكل مسائل جرار الماء"
+title: "One Solution for All Water Jug Problems (حلّ واحد لكل مسائل جرار الماء)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# حلّ واحد لكل مسائل جرار الماء
+# One Solution for All Water Jug Problems (حلّ واحد لكل مسائل جرار الماء)
 
 تقول النتيجة ٩.٢.٣ إن ٣ يمكن كتابته تركيبةً خطية للعددين ٢١ و٢٦، لأن ٣ من مضاعفات \(\gcd(21, 26) = 1\). إذن سيعطينا المُسحِق عددين صحيحين \(s\) و\(t\) بحيث
 

@@ -1,10 +1,10 @@
 ---
-title: "مسألة SAT"
+title: "The SAT Problem (مسألة SAT)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# مسألة SAT
+# The SAT Problem (مسألة SAT)
 
 تحديد ما إذا كانت مقولة أكثر تعقيدًا قابلة للإرضاء ليس بالأمر السهل. فماذا عن هذه؟
 

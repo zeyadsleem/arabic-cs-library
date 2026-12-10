@@ -1,10 +1,10 @@
 ---
-title: "الصيغ المنطقية"
+title: "Logical Formulas (الصيغ المنطقية)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# الصيغ المنطقية
+# Logical Formulas (الصيغ المنطقية)
 
 من المثير للعجب أن الناس ينجحون في التعامل مع كل هذا الغموض الذي تحمله اللغة الإنجليزية. وهذه بعض الجمل التي تصوّر المسألة:
 
@@ -21,7 +21,7 @@ source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 
 والمفاجئ أننا، في خضمّ تعلّم لغة المنطق، سنصادف أهمّ مسألة مفتوحة في علوم الحاسوب — مسألة قد يغيّر حلُّها العالم.
 
-## محتوى الفصل
+## Chapter Contents (محتوى الفصل)
 
 - [مقولات من مقولات](/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions)
 - [منطق المقولات في برامج الحاسوب](/book/mathematics-for-cs/ch03-logical-formulas/sec-propositional-logic-in-programs)

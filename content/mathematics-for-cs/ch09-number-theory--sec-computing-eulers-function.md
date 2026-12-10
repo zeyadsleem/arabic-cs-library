@@ -1,10 +1,10 @@
 ---
-title: "حساب دالة أويلر"
+title: "Computing Euler's Function (حساب دالة أويلر)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# حساب دالة أويلر
+# Computing Euler's Function (حساب دالة أويلر)
 
 يعمل RSA بالحساب بالقياس حاصل ضرب عددين أوّليين كبيرين، فنبدأ بشرح أوّلي لكيفية حساب \(\varphi(pq)\) من أجل عددين أوّليين \(p\) و\(q\):
 

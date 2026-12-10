@@ -1,10 +1,10 @@
 ---
-title: "توصيف آخر للرسوم المستوية"
+title: "Another Characterization for Planar Graphs (توصيف آخر للرسوم المستوية)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# توصيف آخر للرسوم المستوية
+# Another Characterization for Planar Graphs (توصيف آخر للرسوم المستوية)
 
 لم نختر \(K_5\) و\(K_{3,3}\) مثالين بسبب تطبيقهما على بيوت الكلاب أو مصافحة الكوادرابوسات. بل اخترناهما حقًّا لأنهما يوفّران توصيفًا آخر متقطعًا وشهيرًا للرسوم المستوية:
 

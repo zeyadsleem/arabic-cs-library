@@ -1,5 +1,5 @@
 ---
-title: "Die Hard"
+title: "Die Hard (Die Hard)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
@@ -10,7 +10,7 @@ source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 
 سيكون جميلًا لو استطعنا حلّ كل هذه الأسئلة السخيفة عن جرار الماء دفعةً واحدة. وهنا يظهر نفع علم الأعداد.
 
-## ثابت محفوظ في جرار الماء
+## An Invariant in the Water Jugs (ثابت محفوظ في جرار الماء)
 
 لنفترض أن لدينا جرّتَي ماء سعتاهما \(a\) و\(b\) حيث \(b \ge a\). ولنجرِ بعض العمليات النموذجية لآلة الحالة ولنرَ ما يحدث، بافتراض أن جرّة السعة \(b\) كبيرة بما يكفي:
 

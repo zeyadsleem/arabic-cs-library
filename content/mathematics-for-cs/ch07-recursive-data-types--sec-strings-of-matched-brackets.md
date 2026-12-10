@@ -1,10 +1,10 @@
 ---
-title: "سلاسل الأقواس المتوافقة"
+title: "Strings of Matched Brackets (سلاسل الأقواس المتوافقة)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# سلاسل الأقواس المتوافقة
+# Strings of Matched Brackets (سلاسل الأقواس المتوافقة)
 
 لتكن \(\{\texttt{]}, \texttt{[}\}^{*}\) مجموعة كل السلاسل المكوّنة من أقواس مربّعة. فمثلًا السلسلتان الآتيتان تنتميان إلى \(\{\texttt{]}, \texttt{[}\}^{*}\):
 

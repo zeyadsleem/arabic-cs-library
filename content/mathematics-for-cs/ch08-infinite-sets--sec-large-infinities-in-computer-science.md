@@ -1,10 +1,10 @@
 ---
-title: "اللانهايات الكبرى في علوم الحاسوب"
+title: "Large Infinities in Computer Science (اللانهايات الكبرى في علوم الحاسوب)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# اللانهايات الكبرى في علوم الحاسوب
+# Large Infinities in Computer Science (اللانهايات الكبرى في علوم الحاسوب)
 
 إن لم تجذبك رومانسية اللانهايات المختلفة الأحجام وفرضيات المتّصل، فلن يحدّك عدم معرفتها كعالم حاسوب.
 

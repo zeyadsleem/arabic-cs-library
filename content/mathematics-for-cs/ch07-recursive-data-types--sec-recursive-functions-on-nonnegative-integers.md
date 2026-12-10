@@ -1,10 +1,10 @@
 ---
-title: "الدوال العودية على الأعداد الصحيحة غير السالبة"
+title: "Recursive Functions on Nonnegative Integers (الدوال العودية على الأعداد الصحيحة غير السالبة)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# الدوال العودية على الأعداد الصحيحة غير السالبة
+# Recursive Functions on Nonnegative Integers (الدوال العودية على الأعداد الصحيحة غير السالبة)
 
 يمكن فهم الأعداد الصحيحة غير السالبة بوصفها نوع بيانات عوديًّا.
 

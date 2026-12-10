@@ -1,10 +1,10 @@
 ---
-title: "خواص القاسم المشترك الأكبر"
+title: "Properties of the GCD (خواص القاسم المشترك الأكبر)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# خواص القاسم المشترك الأكبر
+# Properties of the GCD (خواص القاسم المشترك الأكبر)
 
 قد يفيد أن تكون لدينا بعض حقائق القاسم المشترك الأكبر الأساسية في المتناول:
 
