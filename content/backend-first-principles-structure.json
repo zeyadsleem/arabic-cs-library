@@ -234,6 +234,45 @@
           "order": 2
         }
       ]
+    },
+    {
+      "key": "rest-design",
+      "title": "Complete REST API Design",
+      "titleAr": "تصميم واجهة REST كاملة",
+      "order": 10,
+      "sourceUrl": "https://www.youtube.com/watch?v=RG6q57DwV8Y",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "تصميم الواجهة: لماذا يبدأ كل شيء من هنا",
+          "order": 0
+        },
+        {
+          "slug": "resources-and-paths",
+          "title": "الموارد والمسارات والقدرة على التكرار",
+          "order": 1
+        },
+        {
+          "slug": "design-first",
+          "title": "صمّم العقد قبل أن تكتب الشيفرة",
+          "order": 2
+        },
+        {
+          "slug": "building-endpoints",
+          "title": "بناء المسارات وشكل الاستجابة",
+          "order": 3
+        },
+        {
+          "slug": "pagination-and-filtering",
+          "title": "الترقيم والترتيب والتصفية",
+          "order": 4
+        },
+        {
+          "slug": "naming-and-docs",
+          "title": "الاتساق: أهم صفة في واجهتك",
+          "order": 5
+        }
+      ]
     }
   ]
 }
