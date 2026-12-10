@@ -4,17 +4,17 @@ lang: ar
 source: "https://stevekinney.com/courses/react-performance/core-web-vitals-for-react"
 ---
 
-ليست مؤشرات الويب الأساسية مجرّد عامل ترتيب SEO أحدث من Google، بل مقياس لإحباط المستخدمين الحقيقي. فزمن أكبر رسم محتوى (Largest Contentful Paint) البالغ 4 ثوانٍ يعني أن المستخدمين يحدّقون في شاشة فارغة. وتأخّر أول إدخال (First Input Delay) البالغ 300 مللي ثانية يعني أن النقرات تبدو معطّلة. والانزلاق التراكمي للتخطيط (Cumulative Layout Shift) البالغ 0.25 يعني أن المحتوى يتقافز كقلعة قافزة. وبالنسبة لمطوّري React، يتطلّب تحسين هذه المقاييس فهم كيف يؤثّر سلوك التصيير في React في تجربة المستخدم.
+ليست **Core Web Vitals (مؤشرات الويب الأساسية)** مجرّد **SEO ranking factor (عامل ترتيب SEO)** أحدث من Google، بل مقياس لإحباط المستخدمين الحقيقي. فزمن **Largest Contentful Paint (LCP، أكبر رسم محتوى)** البالغ 4 ثوانٍ يعني أن المستخدمين يحدّقون في شاشة فارغة. و**First Input Delay (FID، تأخّر أول إدخال)** البالغ 300 مللي ثانية يعني أن النقرات تبدو معطّلة. و**Cumulative Layout Shift (CLS، الانزلاق التراكمي للتخطيط)** البالغ 0.25 يعني أن المحتوى يتقافز كقلعة قافزة. وبالنسبة لمطوّري React، يتطلّب تحسين هذه المقاييس فهم كيف يؤثّر سلوك التصيير في React في تجربة المستخدم.
 
-وبخلاف مقاييس الأداء الاصطناعية التي تتذبذب بشدّة بين بيئات الاختبار، تعكس مؤشرات الويب الأساسية ما يختبره المستخدمون الفعليون على أجهزة فعلية وظروف شبكة فعلية. أتقن هذه المقاييس الثلاثة — LCP وFID (الذي حلّ محلّه INP الآن) وCLS — وستحصل على مستخدمين يبقون متفاعلين ومحرّكات بحث تحبّ موقعك.
+وبخلاف **synthetic metrics (مقاييس الأداء الاصطناعية)** التي تتذبذب بشدّة بين بيئات الاختبار، تعكس مؤشرات الويب الأساسية ما يختبره المستخدمون الفعليون على أجهزة فعلية وظروف شبكة فعلية. أتقن هذه المقاييس الثلاثة — LCP وFID (الذي حلّ محلّه INP الآن) وCLS — وستحصل على مستخدمين يبقون متفاعلين ومحرّكات بحث تحبّ موقعك.
 
-## فهم مؤشرات الويب الأساسية
+## Understanding the vitals (فهم المؤشرات)
 
 تقيس مؤشرات الويب الأساسية الثلاثة جوانب مختلفة من تجربة المستخدم:
 
-- **أكبر رسم محتوى (Largest Contentful Paint - LCP)**: مدى سرعة تصيير أكبر عنصر (أداء التحميل)
-- **تأخّر أول إدخال (First Input Delay - FID)** / **التفاعل إلى الرسم التالي (Interaction to Next Paint - INP)**: مدى سرعة استجابة الصفحة لتفاعلات المستخدم (التفاعلية)
-- **الانزلاق التراكمي للتخطيط (Cumulative Layout Shift - CLS)**: مقدار تقافز المحتوى أثناء التحميل (الاستقرار البصري)
+- **LCP (أكبر رسم محتوى)**: مدى سرعة تصيير أكبر عنصر (**loading performance**، أداء التحميل)
+- **FID / INP (تأخّر أول إدخال / التفاعل إلى الرسم التالي)**: مدى سرعة استجابة الصفحة لتفاعلات المستخدم (**interactivity**، التفاعلية)
+- **CLS (الانزلاق التراكمي للتخطيط)**: مقدار تقافز المحتوى أثناء التحميل (**visual stability**، الاستقرار البصري)
 
 إليك كيف تبدو النتائج الجيدة:
 
@@ -65,11 +65,11 @@ function measureWebVitals() {
 >
 > ثبّت مكتبة [web-vitals](https://github.com/GoogleChrome/web-vitals) لقياس هذه المقاييس بدقة في الإنتاج. لا تعتمد على نتائج Lighthouse وحدها — فبيانات المستخدمين الحقيقيين أهم.
 
-## تحسين أكبر رسم محتوى (LCP)
+## Improving LCP (تحسين أكبر رسم محتوى)
 
-يقيس LCP متى ينتهي تصيير أكبر عنصر في إطار العرض. وفي تطبيقات React، يكون هذا غالبًا صورة رئيسية أو عنوانًا أو كتلة محتوى أساسية.
+يقيس LCP متى ينتهي تصيير أكبر عنصر في **viewport (إطار العرض)**. وفي تطبيقات React، يكون هذا غالبًا صورة رئيسية أو عنوانًا أو كتلة محتوى أساسية.
 
-### تحديد عنصر LCP لديك
+### Finding your LCP element (تحديد عنصر LCP)
 
 ```typescript
 // Hook to identify LCP element in development
@@ -105,9 +105,9 @@ function App() {
 }
 ```
 
-### استراتيجيات تحسين LCP
+### LCP strategies (استراتيجيات التحسين)
 
-#### تحسين موارد المسار الحرج
+#### Critical path assets (موارد المسار الحرج)
 
 ```typescript
 // Hero component optimized for LCP
@@ -171,7 +171,7 @@ function DocumentHead() {
 }
 ```
 
-#### التصيير من الخادم والبثّ
+#### SSR and streaming (التصيير من الخادم والبثّ)
 
 ```typescript
 // Optimize initial HTML delivery
@@ -217,7 +217,7 @@ function CriticalCSS() {
 }
 ```
 
-#### تقنيات تحسين الصور
+#### Image optimization (تحسين الصور)
 
 ```typescript
 // Modern image optimization
@@ -267,11 +267,11 @@ function NextjsOptimizedHero() {
 }
 ```
 
-## تحسين التفاعل إلى الرسم التالي (INP)
+## Improving INP (تحسين التفاعل إلى الرسم التالي)
 
-يقيس INP (الذي حلّ محلّ FID) زمن استجابة جميع تفاعلات المستخدم على مدار دورة حياة الصفحة. وفي تطبيقات React، يعني هذا غالبًا تحسين معالجات الأحداث وتحديثات الحالة.
+يقيس INP (الذي حلّ محلّ FID) **response time (زمن استجابة)** جميع **user interactions (تفاعلات المستخدم)** على مدار دورة حياة الصفحة. وفي تطبيقات React، يعني هذا غالبًا تحسين معالجات الأحداث وتحديثات الحالة.
 
-### مشكلات INP الشائعة في React
+### Common INP problems (مشكلات INP الشائعة)
 
 ```typescript
 // ❌ Bad: Blocking the main thread with expensive work
@@ -317,7 +317,7 @@ function ResponsiveButton({ items }: { items: Item[] }) {
 }
 ```
 
-### تحسين INP المتقدّم
+### Advanced INP work (تحسين INP المتقدّم)
 
 ```typescript
 // Time slicing for large lists
@@ -432,7 +432,7 @@ self.onmessage = function(e) {
 */
 ```
 
-### تحسين معالجات الأحداث
+### Event handler tuning (تحسين معالجات الأحداث)
 
 ```typescript
 // Debounce frequent events
@@ -484,11 +484,11 @@ function useThrottle<T extends (...args: any[]) => any>(callback: T, delay: numb
 }
 ```
 
-## تحسين الانزلاق التراكمي للتخطيط (CLS)
+## Improving CLS (تحسين الانزلاق التراكمي)
 
 يقيس CLS مقدار تقافز المحتوى أثناء التحميل. وقد يتسبّب التصيير الديناميكي في React بسهولة في انزلاقات التخطيط إن لم يُعالَج بحذر.
 
-### مشكلات CLS الشائعة
+### Common CLS problems (مشكلات CLS الشائعة)
 
 ```typescript
 // ❌ Bad: Images without dimensions cause layout shift
@@ -528,7 +528,7 @@ function GoodImageGallery({ images }: { images: Image[] }) {
 }
 ```
 
-### أنماط التحميل الهيكلي
+### Skeleton loading (التحميل الهيكلي)
 
 ```typescript
 // Skeleton component that matches final content size
@@ -585,7 +585,7 @@ function UserCard({ user }: { user: User | null }) {
 }
 ```
 
-### تحسين تحميل الخطوط
+### Font loading (تحميل الخطوط)
 
 ```typescript
 // Prevent font swap layout shifts
@@ -662,7 +662,7 @@ function TextWithFallback({
 }
 ```
 
-### المحتوى الديناميكي وانزلاقات التخطيط
+### Dynamic content and shifts (المحتوى الديناميكي)
 
 ```typescript
 // Reserve space for dynamic content
@@ -713,7 +713,7 @@ function AnimatedContent({ show }: { show: boolean }) {
 }
 ```
 
-## مراقبة مؤشرات الويب الأساسية في الإنتاج
+## Monitoring in production (المراقبة في الإنتاج)
 
 ```typescript
 // Comprehensive Web Vitals monitoring
@@ -795,7 +795,7 @@ class WebVitalsMonitor {
 const webVitalsMonitor = new WebVitalsMonitor();
 ```
 
-## الاختبار والتصحيح
+## Testing and debugging (الاختبار والتصحيح)
 
 ```typescript
 // Development tools for Web Vitals debugging
@@ -856,9 +856,9 @@ function WebVitalsDevTools() {
 }
 ```
 
-## مزالق شائعة وحلولها
+## Common pitfalls (مزالق شائعة)
 
-### المزلق: التحسين حسب بيانات المختبر فقط
+### Lab-data-only tuning (الاعتماد على بيانات المختبر)
 
 ```typescript
 // ❌ Bad: Only testing with fast connections
@@ -892,14 +892,14 @@ async function testRealWorldConditions() {
 }
 ```
 
-## الخطوات التالية
+## Next steps (الخطوات التالية)
 
 تحسين مؤشرات الويب الأساسية عملية مستمرة، وليس إصلاحًا لمرّة واحدة. أهم الاستنتاجات:
 
-1. **قِس في الإنتاج** - لا تعكس بيانات المختبر دائمًا تجربة المستخدم الحقيقية
+1. **Measure in production (قِس في الإنتاج)** - لا تعكس **lab data (بيانات المختبر)** دائمًا تجربة المستخدم الحقيقية
 2. **ركّز على رحلة المستخدم** - حسّن أهم مسارات المستخدم أولًا
 3. **اختبر على أجهزة حقيقية** - فجهاز MacBook Pro الخاص بك لا يمثّل مستخدميك
-4. **راقب الانتكاسات** - أعدّ تنبيهات لتراجع المقاييس
+4. **Watch for regressions (راقب الانتكاسات)** - أعدّ تنبيهات لتراجع المقاييس
 5. **وازن بين التحسين وسرعة التطوير** - لا تضحِّ بقابلية الصيانة مقابل مكاسب هامشية
 
 يُثمر الاستثمار في مؤشرات الويب الأساسية في تفاعل المستخدمين ومعدّلات التحويل وترتيب البحث. ابدأ بأكبر المكاسب (تحسين الصور، وتحميل الخطوط، وشاشات التحميل الهيكلي)، ثم عالج تحديات الأداء الأكثر تعقيدًا بمنهجية.
