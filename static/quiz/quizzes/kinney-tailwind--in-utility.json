@@ -1,0 +1,23 @@
+{
+  "id": "kinney/tailwind/in-utility",
+  "title": "أداة in-*",
+  "version": 1,
+  "questions": [
+    {
+      "id": "iu-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على ماذا يعتمد تنويع `in-*`؟",
+      "options": [
+        "حالة أي سلف",
+        "حالة الأب المباشر فقط",
+        "حالة الشقيق",
+        "حالة المستخدم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينسّق **variant (تنويع)** `in-*` (الجديد في Tailwind 4) العناصر اعتمادًا على حالة *أي* **ancestor (سلف)**.»"
+    }
+  ]
+}

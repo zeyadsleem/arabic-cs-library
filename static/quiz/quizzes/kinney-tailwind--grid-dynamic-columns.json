@@ -1,0 +1,23 @@
+{
+  "id": "kinney/tailwind/grid-dynamic-columns",
+  "title": "الأعمدة الديناميكية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gdc-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "مع أي شيء يبسّط Tailwind العمل؟",
+      "options": [
+        "الأعمدة الديناميكية وخاصة الشبكات الفرعية",
+        "الخطوط",
+        "الظلال",
+        "الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يبسّط Tailwind CSS العمل مع الأعمدة الديناميكية، وخاصة مع الشبكات الفرعية، باستخدام أدواته الخاصة بـ grid.»"
+    }
+  ]
+}

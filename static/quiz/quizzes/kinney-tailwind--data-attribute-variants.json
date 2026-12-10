@@ -1,0 +1,23 @@
+{
+  "id": "kinney/tailwind/data-attribute-variants",
+  "title": "صيغ خصائص البيانات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dav-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي أساس تُنسّق العناصر في هذه الصفحة؟",
+      "options": [
+        "خصائص بياناتها",
+        "حالة الشبكة",
+        "حجم الشاشة",
+        "نوع المتصفح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نسّق العناصر بناءً على خصائص بياناتها — مثالي للحالة التي تديرها أطر JavaScript.»"
+    }
+  ]
+}

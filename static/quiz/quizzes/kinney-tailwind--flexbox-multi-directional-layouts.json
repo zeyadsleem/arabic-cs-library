@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/flexbox-multi-directional-layouts",
+  "title": "التخطيطات متعددة الاتجاهات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fmd-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تكييف التخطيطات مع LTR وRTL أمر بالغ الأهمية؟",
+      "options": [
+        "لتطبيقات الويب العالمية",
+        "لتحسين الأداء",
+        "لتقليل الحزمة",
+        "لأنواع أدق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تكييف التخطيطات مع اتجاهات نصّ متعدّدة (LTR وRTL) أمر بالغ الأهمية لتطبيقات الويب العالمية.»"
+    },
+    {
+      "id": "fmd-phys",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُوصف خصائص مثل `margin-left`؟",
+      "options": [
+        "بخصائص مادية",
+        "بخصائص منطقية",
+        "بخصائص نسبية",
+        "بخصائص محسوبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«خصائص CSS التقليدية مثل `margin-left` خصائص مادية.»"
+    }
+  ]
+}
