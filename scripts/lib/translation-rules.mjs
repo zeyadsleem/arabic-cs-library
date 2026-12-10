@@ -223,6 +223,10 @@ export const unrenderedTags = (markdown) => {
 
 /** Below this share of Arabic letters the page is not translated. */
 export const ARABIC_RATIO_MINIMUM = 0.5;
+/** Body prose, headings excluded, below which the Arabic ratio is not judged:
+ * a short index page is mostly headings, and bilingual headings are the house
+ * style, so the ratio would call a translated page untranslated. */
+const SHORT_PAGE_PROSE_WORDS = 150;
 /** Above this many Latin words in a row the page still carries English prose. */
 export const LATIN_RUN_MAXIMUM = 20;
 /** A source page shorter than this is too small for a useful word comparison. */
@@ -340,8 +344,21 @@ export const validatePageTranslation = (key, source, translation) => {
       )}% of the source prose — the page was summarized or truncated`
     );
   }
-  const ratio = arabicLetterRatio(translation.body);
-  if (ratio < ARABIC_RATIO_MINIMUM) {
+  // The ratio exists to catch a page nobody translated. A page whose body is a
+  // few headings and a couple of sentences cannot clear it once its headings are
+  // bilingual, which is the shape the terminology standard asks for, so pages
+  // below this prose threshold are exempt. The threshold is deliberately low: a
+  // real page of untranslated prose is far above it.
+  const bodyWithoutHeadings = withoutCodeFences(translation.body)
+    .split('\n')
+    .filter((line) => !HEADING_LINE.test(line))
+    .join('\n');
+  const shortPage = proseWordCount(bodyWithoutHeadings) < SHORT_PAGE_PROSE_WORDS;
+  // Headings are judged separately (they are bilingual by the terminology
+  // standard), so the ratio is measured on prose alone: counting a heading's
+  // English against the page measures house style, not whether it was translated.
+  const ratio = arabicLetterRatio(bodyWithoutHeadings);
+  if (!shortPage && ratio < ARABIC_RATIO_MINIMUM) {
     problems.push(
       `${key}: only ${Math.round(ratio * 100)}% Arabic letters outside code — the text is still English`
     );
