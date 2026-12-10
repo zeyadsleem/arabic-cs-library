@@ -81,6 +81,13 @@
       "note": "derived, the page carries no English gloss for it"
     },
     {
+      "en": "long multiplication",
+      "ar": "الضرب الطويل",
+      "firstPage": "ch11_long_integer_multiplication--index",
+      "firstSection": "11",
+      "note": "the page's own term for the schoolbook method Karatsuba's method is measured against"
+    },
+    {
       "en": "permutation",
       "ar": "تبديل",
       "firstPage": "ch04_parallel_sorting--index",
