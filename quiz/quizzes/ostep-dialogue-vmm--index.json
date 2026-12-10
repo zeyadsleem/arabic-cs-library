@@ -1,0 +1,39 @@
+{
+  "id": "ostep/dialogue-vmm/index",
+  "title": "Dialogue: Virtual Machine Monitors (حوار: مراقبات الآلات الافتراضية)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dvm2-topic",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "عن أي موضوع يتحدّث الأستاذ في هذا الحوار؟",
+      "options": [
+        "مراقبات الآلات الافتراضية",
+        "نظم الملفات",
+        "الجدولة",
+        "الأقفال"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عن موضوع قديم بُعث من جديد: مراقبات الآلات الافتراضية، المعروفة أيضًا بالمراقبات الفائقة (hypervisors).»"
+    },
+    {
+      "id": "dvm2-alias",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي اسم آخر تُعرف مراقبات الآلات الافتراضية؟",
+      "options": [
+        "المراقبات الفائقة (hypervisors)",
+        "الحاويات",
+        "الطبقات الوسطى",
+        "المجدولات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«المعروفة أيضًا بالمراقبات الفائقة (hypervisors).»"
+    }
+  ]
+}

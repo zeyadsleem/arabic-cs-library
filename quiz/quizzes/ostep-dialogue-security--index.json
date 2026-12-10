@@ -1,0 +1,39 @@
+{
+  "id": "ostep/dialogue-security/index",
+  "title": "Chapter 52 Dialogue: Security (الفصل 52: حوار: الأمن)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ds-teacher",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يقول الأستاذ عن حديثه عن الأمن؟",
+      "options": [
+        "أنه من أولئك الذين يريدون الحديث عن الأمن",
+        "أنه لا يريد الحديث عنه",
+        "أنه انتهى من الأمن",
+        "أنه سيتحدث عن الشبكات فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فأنا من أولئك الذين يريدون.»"
+    },
+    {
+      "id": "ds-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يبدأ الطالب الحوار؟",
+      "options": [
+        "بظنّه أنهم انتهوا من كل شيء",
+        "بسؤال عن القرص",
+        "بسؤال عن الذاكرة",
+        "بشكوى من الكتاب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ظننت أننا انتهينا من كل هذا.»"
+    }
+  ]
+}

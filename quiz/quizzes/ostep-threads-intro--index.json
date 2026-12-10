@@ -1,0 +1,39 @@
+{
+  "id": "ostep/threads-intro/index",
+  "title": "Chapter 26 Concurrency: An Introduction (الفصل 26: التزامن: مقدمة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ti-new",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التجريد الجديد الذي يقدّمه هذا الفصل؟",
+      "options": [
+        "الخيط",
+        "الملف",
+        "القرص",
+        "المجدول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نقدّم في هذا الفصل تجريدًا جديدًا لـ process واحدة قيد التشغيل: الخيط.»"
+    },
+    {
+      "id": "ti-old",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التجريدات التي رأينا تطوّرها حتى الآن؟",
+      "options": [
+        "التجريدات الأساسية التي يقدّمها نظام التشغيل",
+        "الأقفال فقط",
+        "الملفات فقط",
+        "الشبكات فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«رأينا حتى الآن تطوّر التجريدات الأساسية التي يقدّمها الـ operating system.»"
+    }
+  ]
+}

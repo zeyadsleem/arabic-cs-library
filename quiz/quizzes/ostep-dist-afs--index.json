@@ -1,0 +1,39 @@
+{
+  "id": "ostep/dist-afs/index",
+  "title": "Chapter 50 The Andrew File System (AFS) (الفصل 50: نظام ملفات أندرو)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "afs-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في أي جامعة قُدّم نظام ملفات أندرو؟",
+      "options": [
+        "جامعة كارنيغي ميلون",
+        "جامعة بيركلي",
+        "معهد ماساتشوستس",
+        "جامعة ستانفورد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في جامعة كارنيغي ميلون (Carnegie-Mellon University، ويُختصر إلى CMU)[^1] في الثمانينيات [H+88].»"
+    },
+    {
+      "id": "afs-scale",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أهم جانب يؤثّر في قابلية التوسّع بحسب الصفحة؟",
+      "options": [
+        "تصميم البروتوكول بين العملاء والخوادم",
+        "حجم القرص",
+        "سرعة المعالج",
+        "عدد المستخدمين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وأهمّها تصميم البروتوكول بين العملاء والخوادم.»"
+    }
+  ]
+}
