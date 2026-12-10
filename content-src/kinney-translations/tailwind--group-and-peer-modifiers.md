@@ -4,7 +4,7 @@ title: "معدِّلات group وpeer"
 
 معدِّلا `group` و`peer` من أقوى ميزات Tailwind لإنشاء مكوّنات تفاعلية دون كتابة CSS مخصص. يتيحان لك تنسيق العناصر بناءً على حالة العناصر الأب (`group`) أو الأشقاء (`peer`).
 
-## تنسيق حالة العنصر الأب
+## Styling parent state (تنسيق حالة العنصر الأب)
 
 تتيح لك معدِّلات `group` تنسيق العناصر الابنة عندما تتغيّر حالة عنصر أب. تضيف group إلى عنصر أب، ثم تستخدم `group-hover:` و`group-focus:` وما شابه على العناصر الابنة.
 
@@ -30,7 +30,7 @@ title: "معدِّلات group وpeer"
 >
 > يعمل مع كل الأصناف الزائفة: `group-focus` و`group-active` و`group-odd`.
 
-### مثال عملي: بطاقة تفاعلية
+### A practical example: an interactive card (مثال عملي: بطاقة تفاعلية)
 
 *مثال عملي: بطاقة تفاعلية — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/dde935d0de16b37d211cae08b41c00bffd2429f5b3fdcb873dda32feac9569d7.html)*
 
@@ -50,7 +50,7 @@ title: "معدِّلات group وpeer"
 </div>
 ```
 
-### ميزات group المتقدمة
+### Advanced `group` features (ميزات `group` المتقدمة)
 
 **`group-has-*`** - التنسيق بناءً على حالة العنصر السليل:
 
@@ -83,7 +83,7 @@ title: "معدِّلات group وpeer"
 
 **قابلية التركيب في v4**: ادمجها مع صيغ أخرى مثل `group-has-focus:not-disabled:opacity-100`
 
-### نمط الحاوية الذكية
+### The smart-container pattern (نمط الحاوية الذكية)
 
 استخدم `group-has` لإنشاء مكوّنات واعية بالسياق:
 
@@ -105,7 +105,7 @@ title: "معدِّلات group وpeer"
 </form>
 ```
 
-## تنسيق حالة العنصر الشقيق
+## Styling sibling state (تنسيق حالة العنصر الشقيق)
 
 تتيح لك معدِّلات peer تنسيق العناصر بناءً على حالة العناصر الأشقاء. تضيف peer إلى عنصر واحد، ثم تستخدم `peer-hover:` و`peer-checked:` و`peer-focus:` وما شابه على الأشقاء الذين يأتون بعده في DOM.
 
@@ -125,7 +125,7 @@ title: "معدِّلات group وpeer"
 
 يعمل `peer` مع كل الأصناف الزائفة: `peer-focus` و`peer-required` و`peer-disabled`.
 
-### نمط التسمية العائمة
+### The floating-label pattern (نمط التسمية العائمة)
 
 مثالي لحقول النماذج الحديثة:
 
@@ -146,7 +146,7 @@ title: "معدِّلات group وpeer"
 </div>
 ```
 
-### ميزات peer المتقدمة
+### Advanced `peer` features (ميزات `peer` المتقدمة)
 
 **أقران مسمّون** لعدة أشقاء:
 
@@ -163,9 +163,9 @@ title: "معدِّلات group وpeer"
 >
 > يمكنك استخدام `peer` مع **محدِّدات عشوائية**: `peer-[&:nth-child(3)]:mt-4`.
 
-## المزالق الشائعة وحلولها
+## Common pitfalls and their fixes (المزالق الشائعة وحلولها)
 
-### مشكلة تعدد الأقران
+### The multiple-peer problem (مشكلة تعدد الأقران)
 
 *مشكلة تعدد الأقران — المثال 9 — [افتح المثال](https://stevekinney.com/generated/playgrounds/39373328fd2446947047a974f56f375ecf2da2c2d9912c1878db9b74a36084e4.html)*
 
@@ -181,7 +181,7 @@ title: "معدِّلات group وpeer"
 <label class="peer-focus/email:text-blue-600">Clear!</label>
 ```
 
-### تعارضات المجموعات المتعشّشة
+### Nested-group conflicts (تعارضات المجموعات المتعشّشة)
 
 *تعارضات المجموعات المتعشّشة — المثال 10 — [افتح المثال](https://stevekinney.com/generated/playgrounds/ad78c8bf6477c09f41b4861932ef9f45ae64da5fdc8cd2112d2605c5997003f3.html)*
 
@@ -201,7 +201,7 @@ title: "معدِّلات group وpeer"
 </div>
 ```
 
-## إظهار المحتوى المشروط
+## Revealing content conditionally (إظهار المحتوى المشروط)
 
 أظهر المحتوى أو أخفه بناءً على اختيارات النموذج دون JavaScript بدمج `group` مع `has-*:` ليصبح `group-has-*:`
 
@@ -244,7 +244,7 @@ title: "معدِّلات group وpeer"
 
 مثالي للنماذج المتفرعة وأنماط الكشف التدريجي.
 
-## الفروق الأساسية
+## The key differences (الفروق الأساسية)
 
 - **`group`**: من الأب → إلى السلائل (بأي عمق)
 - **`peer`**: من الشقيق → إلى الأشقاء اللاحقين فقط

@@ -30,7 +30,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-card-list"
 
 لدينا ثلاث بطاقات إشعارات مكدّسة رأسيًا، لكنها بلا أي تنسيق وتتداخل معًا. لنحوّلها إلى قائمة مصقولة يكون فيها كل عنصر منفصلًا بصريًا عن غيره — باستثناء العنصر الأول.
 
-## إضافة بنية البطاقة وتنسيقها
+## Adding and styling the card structure (إضافة بنية البطاقة وتنسيقها)
 
 أولًا، لنطبّق تنسيق بطاقة احترافيًا باستخدام الأنماط من [درس البطاقة](https://stevekinney.com/courses/tailwind/building-a-card) لإرساء أساس سليم.
 
@@ -68,7 +68,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-card-list"
 
 الآن تبدو البطاقات احترافية، لكنها ما زالت تتداخل معًا — لا يوجد فصل بصري بين الإشعارات الفردية.
 
-## لماذا لن تنجح Space-Y هنا
+## Why `space-y` will not work here (لماذا لن ينجح `space-y` هنا)
 
 قد تفكّر في استخدام `space-y-4` لإضافة تباعد بين البطاقات، وسينجح ذلك مع البطاقات المنفصلة. لكن ماذا لو أردنا أن تبدو البطاقات متصلة كقائمة متماسكة مع بقائها متمايزة بصريًا؟ هنا تتألق فواصل الحدود.
 
@@ -100,7 +100,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-card-list"
 
 ثمة مشكلة: البطاقة الأولى لها حد أعلى الحاوية، ما يخلق فراغًا بصريًا غير مستحسن بين زاوية الحاوية المستديرة والمحتوى. نريد الحدود فواصل بين العناصر، لا حدًا يحيط بالحاوية كلها.
 
-## تقديم محدِّد not-first
+## Introducing the `not-first` variant (تقديم محدِّد `not-first`)
 
 هذا بالضبط ما تحلّه أدوات `not-first:*` في Tailwind. لنزل الحد العلوي غير المرغوب من العنصر الأول فقط.
 
@@ -135,7 +135,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-card-list"
 
 ممتاز! الآن لدينا فواصل نظيفة بين العناصر دون حد غير مستحسن فوق العنصر الأول. وهذا يكافئ محدِّد CSS `:not(:first-child)` لكنه أوضح وأسهل صيانة بكثير.
 
-## تعزيز التسلسل البصري
+## Strengthening the visual sequence (تعزيز التسلسل البصري)
 
 لنضف بعض الصقل لتبدو القائمة أكثر تفاعلًا وتنظيمًا.
 
@@ -177,7 +177,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-card-list"
 
 الآن يبدو كل عنصر قابلًا للنقر ومتجاوبًا مع الحفاظ على فصل بصري واضح.
 
-## إضافة دعم الوضع الداكن
+## Adding dark mode support (إضافة دعم الوضع الداكن)
 
 لنضف صيغ الوضع الداكن لتعمل قائمتنا في أي سمة.
 
@@ -224,7 +224,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-card-list"
 
 لاحظ كيف يمكننا دمج المعدِّلات: `not-first:dark:border-slate-700` يعني «طبّق لون الحد الداكن على العناصر التي ليست أول أبناء في الوضع الداكن».
 
-## لماذا not-first أساسي
+## Why `not-first` is essential (لماذا `not-first` أساسي)
 
 يحل محدِّد `not-first:*` نمط تصميم شائعًا لا تستطيع `space-y` أو `gap` معالجته:
 
@@ -242,7 +242,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-card-list"
 
 الفكرة الأساسية أن العنصر الأول في القائمة يجب ألا يكون فوقه «فاصل» أبدًا لأنه لا يوجد شيء يفصله عنه.
 
-## تحديات
+## Challenges (تحديات)
 
 جرّب بناء هذه التنويعات:
 
