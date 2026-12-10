@@ -569,6 +569,174 @@
           "code": true
         }
       ]
+    },
+    {
+      "id": "8NaM_9aKS24",
+      "order": 16,
+      "chapter": "error-handling",
+      "titleEn": "Error Handling and Building Fault Tolerant Systems",
+      "titleAr": "معالجة الأخطاء وبناء أنظمة تصمد للفشل",
+      "docs": [
+        "https://www.rfc-editor.org/rfc/rfc9457",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+      ],
+      "duration": 4162,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "The kinds of errors a backend meets",
+          "start": 0,
+          "end": 1200,
+          "code": false
+        },
+        {
+          "slug": "preventing-and-detecting",
+          "titleEn": "Preventing errors and catching them early",
+          "start": 1200,
+          "end": 2400,
+          "code": false
+        },
+        {
+          "slug": "propagating-and-classifying",
+          "titleEn": "Carrying an error up without losing its meaning",
+          "start": 2400,
+          "end": 3300,
+          "code": true
+        },
+        {
+          "slug": "responding-and-mapping",
+          "titleEn": "Mapping errors to responses, and what not to reveal",
+          "start": 3300,
+          "end": 4162,
+          "code": true
+        }
+      ]
+    },
+    {
+      "id": "GR9NtirPXyc",
+      "order": 17,
+      "chapter": "configuration",
+      "titleEn": "Production-grade Configuration Management",
+      "titleAr": "إدارة الإعدادات بمستوى الإنتاج",
+      "docs": [
+        "https://12factor.net/config",
+        "https://nodejs.org/api/environment_variables.html"
+      ],
+      "duration": 2171,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "What configuration is, and what it is not",
+          "start": 0,
+          "end": 540,
+          "code": false
+        },
+        {
+          "slug": "flags-rules-and-regions",
+          "titleEn": "Feature flags, business rules and per-region settings",
+          "start": 540,
+          "end": 1260,
+          "code": false
+        },
+        {
+          "slug": "files-formats-and-precedence",
+          "titleEn": "Files, formats and which value wins",
+          "start": 1260,
+          "end": 1740,
+          "code": true
+        },
+        {
+          "slug": "secrets-and-encryption",
+          "titleEn": "Secrets, encryption and rotation",
+          "start": 1740,
+          "end": 2171,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "5PEuwgLOQQM",
+      "order": 18,
+      "chapter": "observability",
+      "titleEn": "Logging, Monitoring and Observability",
+      "titleAr": "السجلات والمراقبة وقابلية فهم النظام",
+      "docs": [
+        "https://opentelemetry.io/docs/",
+        "https://www.rfc-editor.org/rfc/rfc5424"
+      ],
+      "duration": 2388,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Logs, metrics and traces answer different questions",
+          "start": 0,
+          "end": 720,
+          "code": false
+        },
+        {
+          "slug": "monitoring-and-alerting",
+          "titleEn": "Dashboards, alerts and what deserves a page",
+          "start": 720,
+          "end": 1440,
+          "code": false
+        },
+        {
+          "slug": "structured-logging",
+          "titleEn": "Structured logs along the request lifecycle",
+          "start": 1440,
+          "end": 1980,
+          "code": true
+        },
+        {
+          "slug": "levels-and-context",
+          "titleEn": "Levels, JSON and the context of each line",
+          "start": 1980,
+          "end": 2388,
+          "code": true
+        }
+      ]
+    },
+    {
+      "id": "6rfBgphiCWM",
+      "order": 19,
+      "chapter": "graceful-shutdown",
+      "titleEn": "Graceful Shutdown",
+      "titleAr": "الإيقاف اللطيف للخادم",
+      "docs": [
+        "https://nodejs.org/api/process.html#signal-events",
+        "https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/"
+      ],
+      "duration": 2152,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "What really happens when you stop a server",
+          "start": 0,
+          "end": 660,
+          "code": false
+        },
+        {
+          "slug": "signals",
+          "titleEn": "Signals: how the system asks a process to stop",
+          "start": 660,
+          "end": 1200,
+          "code": false
+        },
+        {
+          "slug": "draining",
+          "titleEn": "Stop accepting, then drain what is in flight",
+          "start": 1200,
+          "end": 1740,
+          "code": true
+        },
+        {
+          "slug": "cleanup-and-timeouts",
+          "titleEn": "Cleanup, timeouts and the second signal",
+          "start": 1740,
+          "end": 2152,
+          "code": true
+        }
+      ]
     }
   ]
 }
