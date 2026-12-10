@@ -1,10 +1,10 @@
 ---
-title: "التحكّم بالتزامن"
+title: "Concurrency Control (التحكّم بالتزامن)"
 lang: ar
 source: https://www.interdb.jp/pg/pgsql05/index.html
 ---
 
-# 5.1 معرّف المعاملة (Transaction ID)
+# 5.1 Transaction ID (معرّف المعاملة)
 
 في بداية كل معاملة (transaction)، يمنح مدير المعاملات معرّفاً فريداً يُعرف بمعرّف المعاملة (transaction ID، ويُختصر **txid**). ومعرّف المعاملة في PostgreSQL عدد صحيح غير سالب بعرض 32 بت، ما يمنحه نطاقاً أقصى يقارب 4.2 مليار (ألف مليون) قيمة.
 
@@ -30,7 +30,7 @@ testdb=# SELECT txid_current();
 
 ![](/images/postgres-internals/pgsql05-fig-5-01.webp)
 
-#### الشكل 5.1. معرّفات المعاملات في PostgreSQL.
+#### Figure 5.1. Transaction ids in PostgreSQL. (الشكل 5.1. معرّفات المعاملات في PostgreSQL.)
 
 لأن فضاء معرّفات المعاملات البالغ 32 بت غير كافٍ في الأنظمة العملية، يتعامل معه PostgreSQL كدائرة. فبالنسبة إلى أي معرّف معاملة محدّد، تكون المعرّفات السابقة البالغة 2.1 مليار «في الماضي»، بينما تكون المعرّفات اللاحقة البالغة 2.1 مليار «في المستقبل» (الشكل 5.1 ب)).
 
@@ -52,7 +52,7 @@ testdb=# SELECT txid_current();    -- TXUD is just assigned.
 (1 row)
 ```
 
-# 5.2 بنية الصف (Tuple Structure)
+# 5.2 Tuple Structure (بنية الصف)
 
 تُصنَّف صفوف الكومة (heap tuples) في صفحات الجداول إلى نوعين: صفوف البيانات القياسية وصفوف TOAST. يصف هذا القسم بنية صفوف البيانات القياسية.
 
@@ -60,7 +60,7 @@ testdb=# SELECT txid_current();    -- TXUD is just assigned.
 
 ![](/images/postgres-internals/pgsql05-fig-5-02.webp)
 
-#### الشكل 5.2. بنية الصف.
+#### Figure 5.2. Tuple structure. (الشكل 5.2. بنية الصف.)
 
 فيما يلي بنية `HeapTupleHeaderData` والبنى المرتبطة بها:
 
@@ -119,7 +119,7 @@ typedef HeapTupleHeaderData *HeapTupleHeader;
 - **t_cid:** يخزّن معرّف الأمر (cid)، وهو عدد أوامر SQL المنفَّذة قبل الأمر الحالي ضمن المعاملة نفسها، بدءاً من 0. على سبيل المثال، في كتلة معاملة تضمّ ثلاثة أوامر INSERT: ‘BEGIN;INSERT;INSERT;INSERT;COMMIT’، يكون t_cid للصف الذي أدرجه الأمر الأول 0، وللثاني 1، وللثالث 2.
 - **t_ctid:** يخزّن معرّف الصف (tid)، الذي يشير إما إلى الصف نفسه وإما إلى نسخة أحدث منه. وكما هو موضّح في القسم 1.3، يحدّد tid الموضع الفيزيائي للصف داخل الجدول. وعند تحديث صف، يُحدَّث t_ctid الخاص به ليشير إلى النسخة الجديدة من الصف؛ وإلا فإنه يشير إلى الصف نفسه.
 
-# 5.3. إدراج الصفوف وحذفها وتحديثها
+# 5.3. Inserting, Deleting and Updating Tuples (إدراج الصفوف وحذفها وتحديثها)
 
 يصف هذا القسم عمليات إدراج الصفوف وحذفها وتحديثها. كما يقدّم لمحة موجزة عن خريطة المساحة الحرة (Free Space Map, FSM)، التي تُستخدم أثناء عمليات الإدراج والتحديث.
 
@@ -127,7 +127,7 @@ typedef HeapTupleHeaderData *HeapTupleHeader;
 
 ![](/images/postgres-internals/pgsql05-fig-5-03.webp)
 
-#### الشكل 5.3. تمثيل الصفوف.
+#### Figure 5.3. Representation of tuples. (الشكل 5.3. تمثيل الصفوف.)
 
 محتويات القسم
 
@@ -136,13 +136,13 @@ typedef HeapTupleHeaderData *HeapTupleHeader;
 - 5.3.3. التحديث
 - 5.3.4. خريطة المساحة الحرة
 
-## 5.3.1. الإدراج
+## 5.3.1. Insertion (الإدراج)
 
 في عملية الإدراج، يُوضع صف جديد مباشرةً في إحدى صفحات الجدول الهدف (الشكل 5.4).
 
 ![](/images/postgres-internals/pgsql05-fig-5-04.webp)
 
-#### الشكل 5.4. إدراج صف.
+#### Figure 5.4. Tuple insertion. (الشكل 5.4. إدراج صف.)
 
 لنفترض أن معاملة بمعرّف 99 تُدرج صفاً. عندئذٍ تُضبط حقول الترويسة للصف المُدرج كما يلي:
 
@@ -170,13 +170,13 @@ testdb=# SELECT lp as tuple, t_xmin, t_xmax, t_field3 as t_cid, t_ctid
 (1 row)
 ```
 
-## 5.3.2. الحذف
+## 5.3.2. Deletion (الحذف)
 
 في عملية الحذف، يُحذف الصف الهدف منطقياً. ويُسجَّل معرّف المعاملة التي تنفّذ أمر DELETE في الحقل t_xmax الخاص بالصف (الشكل 5.5).
 
 ![](/images/postgres-internals/pgsql05-fig-5-05.webp)
 
-#### الشكل 5.5. حذف صف.
+#### Figure 5.5. Tuple deletion. (الشكل 5.5. حذف صف.)
 
 لنفترض أن المعاملة 201 تحذف Tuple_1. عندئذٍ تُحدَّث حقول الترويسة كما يلي:
 
@@ -186,13 +186,13 @@ testdb=# SELECT lp as tuple, t_xmin, t_xmax, t_field3 as t_cid, t_ctid
 
 تُزال الصفوف الميتة في النهاية عبر **عملية التفريغ (VACUUM)**، وهي مفصّلة في [الفصل 6](/book/postgres-internals/pgsql06/index).
 
-## 5.3.3. التحديث
+## 5.3.3. Update (التحديث)
 
 في عملية التحديث، يحذف PostgreSQL النسخة الموجودة منطقياً ويُدرج نسخة جديدة (الشكل 5.6).
 
 ![](/images/postgres-internals/pgsql05-fig-5-06.webp)
 
-#### الشكل 5.6. تحديث الصف مرتين.
+#### Figure 5.6. Update the row twice. (الشكل 5.6. تحديث الصف مرتين.)
 
 لنفترض أن صفاً أدرجته أصلاً المعاملة 99 يُحدَّث مرتين بواسطة المعاملة 100.
 
@@ -222,7 +222,7 @@ testdb=# SELECT lp as tuple, t_xmin, t_xmax, t_field3 as t_cid, t_ctid
 
 إذا أودعت المعاملة 100، يصبح Tuple_1 وTuple_2 صفين ميتين. وإذا تراجعت المعاملة 100، يصبح Tuple_2 وTuple_3 صفين ميتين.
 
-## 5.3.4. خريطة المساحة الحرة
+## 5.3.4. Free Space Map (خريطة المساحة الحرة)
 
 يستخدم PostgreSQL **خريطة المساحة الحرة (Free Space Map, FSM)** لاختيار صفحة ذات سعة كافية عند إدراج صف كومة أو صف فهرس.
 
@@ -253,7 +253,7 @@ testdb=# SELECT *, round(100 * avail/8192 ,2) as "freespace ratio"
 ....
 ```
 
-# 5.4. سجل الالتزام (clog)
+# 5.4. Commit Log (clog) (سجل الالتزام)
 
 يحتفظ PostgreSQL بحالات المعاملات في **سجل الالتزام (Commit Log)**، الذي يُشار إليه عادةً بـ**clog**. ويُخصَّص سجل الالتزام داخل الذاكرة المشتركة ويُستخدم طوال معالجة المعاملات كلها.
 
@@ -265,7 +265,7 @@ testdb=# SELECT *, round(100 * avail/8192 ,2) as "freespace ratio"
 - 5.4.2. كيف يعمل سجل الالتزام
 - 5.4.3. صيانة سجل الالتزام
 
-## 5.4.1. حالة المعاملة
+## 5.4.1. Transaction Status (حالة المعاملة)
 
 يعرّف PostgreSQL أربع حالات للمعاملة: IN_PROGRESS وCOMMITTED وABORTED وSUB_COMMITTED.
 
@@ -273,13 +273,13 @@ testdb=# SELECT *, round(100 * avail/8192 ,2) as "freespace ratio"
 
 الحالة SUB_COMMITTED مخصّصة للمعاملات الفرعية؛ وتُحذف تفاصيلها من هذا التوثيق.
 
-## 5.4.2. كيف يعمل سجل الالتزام
+## 5.4.2. How Clog Performs (كيف يعمل سجل الالتزام)
 
 يتكوّن سجل الالتزام من صفحة واحدة أو أكثر بحجم 8 كيلوبايت في الذاكرة المشتركة. وهو يشكّل منطقياً مصفوفةً تتوافق فهارسها مع معرّفات المعاملات (txids). ويخزّن كل عنصر في المصفوفة حالة معرّف المعاملة المقابل. ويوضّح الشكل 5.7 بنية سجل الالتزام وطريقة عمله.
 
 ![](/images/postgres-internals/pgsql05-fig-5-07.webp)
 
-#### الشكل 5.7. كيف يعمل سجل الالتزام.
+#### Figure 5.7. How the clog operates. (الشكل 5.7. كيف يعمل سجل الالتزام.)
 
 - **T1:** تُودِع المعاملة 200؛ فتتغيّر حالتها من IN_PROGRESS إلى COMMITTED.
 - **T2:** تتراجع المعاملة 201؛ فتتغيّر حالتها من IN_PROGRESS إلى ABORTED.
@@ -288,7 +288,7 @@ testdb=# SELECT *, round(100 * avail/8192 ,2) as "freespace ratio"
 
 لتنفيذ التحكّم بالتزامن، تسترجع دوال داخلية حالة المعاملة من سجل الالتزام. ثم تُعيد هذه الدوال حالة المعاملة المطلوبة. (راجع «بتّات التلميح (Hint Bits)» في القسم 5.7.1.1 لمزيد من التفاصيل.)
 
-## 5.4.3. صيانة سجل الالتزام
+## 5.4.3. Maintenance of the Clog (صيانة سجل الالتزام)
 
 يكتب PostgreSQL بيانات سجل الالتزام إلى ملفات في الدليل الفرعي pg_xact[^1] عند الإيقاف أو كلما عملت عملية نقطة تحقق (checkpoint). وتُسمّى هذه الملفات تسمية تسلسلية، مثل ‘0000’ و‘0001’.
 
@@ -300,7 +300,7 @@ testdb=# SELECT *, round(100 * avail/8192 ,2) as "freespace ratio"
 
 [^1]: ملاحظة: كان “pg_xact” يُسمّى “pg_clog” في الإصدار 9.6 وما قبله.
 
-# 5.5. لقطة المعاملة (Transaction Snapshot)
+# 5.5. Transaction Snapshot (لقطة المعاملة)
 
 **لقطة المعاملة (transaction snapshot)** مجموعة بيانات تخزّن معلومات عن نشاط جميع المعاملات عند لحظة زمنية محدّدة، وذلك بالنسبة إلى معاملة فردية. وفي هذا السياق، تكون المعاملة **نشطة** إذا كانت قيد التنفيذ أو لم تبدأ بعد.
 
@@ -332,7 +332,7 @@ testdb=# SELECT pg_current_snapshot();
 
 ![](/images/postgres-internals/pgsql05-fig-5-08.webp)
 
-#### الشكل 5.8. أمثلة على تمثيل لقطة المعاملة.
+#### Figure 5.8. Examples of transaction snapshot representation. (الشكل 5.8. أمثلة على تمثيل لقطة المعاملة.)
 
 - **المثال 1:** ‘100:100:’ كما هو موضّح في الشكل 5.8(أ)، تدل هذه اللقطة على ما يلي: معرّفات المعاملات الأقل من 100 **ليست** نشطة (xmin = 100).
 - معرّفات المعاملات المساوية لـ100 أو الأكبر منها **نشطة** (xmax = 100).
@@ -352,7 +352,7 @@ testdb=# SELECT pg_current_snapshot();
 
 ![](/images/postgres-internals/pgsql05-fig-5-09.webp)
 
-#### الشكل 5.9. مدير المعاملات والمعاملات.
+#### Figure 5.9. Transaction manager and transactions. (الشكل 5.9. مدير المعاملات والمعاملات.)
 
 يحتفظ مدير المعاملات بمعلومات عن جميع المعاملات الجارية حالياً. في هذا السيناريو، تبدأ ثلاث معاملات بالتتابع: تستخدم Transaction_A وTransaction_B مستوى READ COMMITTED، بينما تستخدم Transaction_C مستوى REPEATABLE READ.
 
@@ -363,7 +363,7 @@ testdb=# SELECT pg_current_snapshot();
 - **T5:** تنفّذ Transaction_B وTransaction_C أوامر SELECT لاحقة: تحصل Transaction_B على لقطة جديدة لأنها تعمل بمستوى READ COMMITTED. فتتلقى اللقطة ‘201:201:’ لأن Transaction_A أصبحت مودَعة الآن. وبذلك تصبح Transaction_A مرئية لـTransaction_B.
 - وفي المقابل، لا تطلب Transaction_C لقطة جديدة. بل تواصل استخدام اللقطة الأولية (‘200:200:’) كما يقتضي مستوى REPEATABLE READ. لذلك تظل Transaction_A غير مرئية لـTransaction_C.
 
-# 5.6. قواعد فحص الظهور
+# 5.6. Visibility Check Rules (قواعد فحص الظهور)
 
 تحدّد قواعد فحص الظهور ما إذا كان الصف مرئياً أم غير مرئي. وتستخدم هذه القواعد الحقلين t_xmin وt_xmax للصف، وسجل الالتزام، ولقطة المعاملة.
 
@@ -377,7 +377,7 @@ testdb=# SELECT pg_current_snapshot();
 - 5.6.2. حالة t_xmin هي IN_PROGRESS
 - 5.6.3. حالة t_xmin هي COMMITTED
 
-## 5.6.1. حالة t_xmin هي ABORTED
+## 5.6.1. Status of t_xmin is ABORTED (حالة t_xmin هي ABORTED)
 
 الصف الذي تكون فيه حالة t_xmin هي ABORTED يكون دائماً *غير مرئي* (القاعدة 1) لأن المعاملة التي أدرجته فشلت.
 
@@ -390,7 +390,7 @@ Rule 1:	  IF t_xmin status is 'ABORTED' THEN
 
 - **القاعدة 1:** إذا كان Status(t_xmin) = ABORTED $\Rightarrow$ غير مرئي
 
-## 5.6.2. حالة t_xmin هي IN_PROGRESS
+## 5.6.2. Status of t_xmin is IN_PROGRESS (حالة t_xmin هي IN_PROGRESS)
 
 الصف الذي تكون فيه حالة t_xmin هي IN_PROGRESS يكون عموماً *غير مرئي* (القاعدتان 3 و4)، باستثناء واحد يتعلق بالمعاملة المُدرِجة (القاعدة 2).
 
@@ -420,7 +420,7 @@ Rule 4:       ELSE   /* t_xmin != current_txid */
 - **القاعدة 3:** إذا كان Status(t_xmin) = IN_PROGRESS $\wedge$ t_xmin = current_txid $\wedge$ t_xmax $\ne$ INVALID $\Rightarrow$ غير مرئي
 - **القاعدة 4:** إذا كان Status(t_xmin) = IN_PROGRESS $\wedge$ t_xmin $\ne$ current_txid $\Rightarrow$ غير مرئي
 
-## 5.6.3. حالة t_xmin هي COMMITTED
+## 5.6.3. Status of t_xmin is COMMITTED (حالة t_xmin هي COMMITTED)
 
 الصف الذي تكون فيه حالة t_xmin هي COMMITTED يكون *مرئياً* (القواعد 6 و8 و9)، مع ثلاثة استثناءات.
 
@@ -468,7 +468,7 @@ Rule 10:              ELSE
 
 وخلاصة القول، يكون الصف ذو t_xmin بحالة COMMITTED *مرئياً* عموماً. غير أنه يكون *غير مرئي* فقط إذا كانت المعاملة المُدرِجة ما زالت قيد التنفيذ (القاعدة 5)، أو إذا كان الصف قد حُذف أو حُدِّث منطقياً (القاعدتان 7 و10).
 
-# 5.7. فحص الظهور
+# 5.7. Visibility Check (فحص الظهور)
 
 يصف هذا القسم عملية فحص الظهور في PostgreSQL. وتختار هذه العملية صفوف الكومة ذات الإصدارات المناسبة لمعاملة معيّنة. كما يشرح هذا القسم كيف يمنع PostgreSQL الشذوذات المعرّفة في معيار ANSI SQL-92: القراءات القذرة (Dirty Reads)، والقراءات غير القابلة للتكرار (Non-Repeatable Reads)، والقراءات الشبحية (Phantom Reads).
 
@@ -478,13 +478,13 @@ Rule 10:              ELSE
 - 5.7.2. بتّات التلميح
 - 5.7.3. القراءات الشبحية في مستوى REPEATABLE READ في PostgreSQL
 
-## 5.7.1. فحص الظهور
+## 5.7.1. Visibility Check (فحص الظهور)
 
 يوضّح الشكل 5.10 سيناريو لفحص الظهور.
 
 ![](/images/postgres-internals/pgsql05-fig-5-10.webp)
 
-#### الشكل 5.10. سيناريو لوصف فحص الظهور.
+#### Figure 5.10. Scenario to describe visibility check. (الشكل 5.10. سيناريو لوصف فحص الظهور.)
 
 في السيناريو الموضّح في الشكل 5.10، تُنفَّذ أوامر SQL بالتسلسل التالي:
 
@@ -594,7 +594,7 @@ testdb=# SELECT * FROM tbl;
 (1 row)
 ```
 
-## 5.7.2. بتّات التلميح (Hint Bits)
+## 5.7.2. Hint Bits (بتّات التلميح)
 
 يوفّر PostgreSQL ثلاث دوال داخلية للحصول على حالة المعاملة: TransactionIdIsInProgress() وTransactionIdDidCommit() وTransactionIdDidAbort(). وتستخدم هذه الدوال ذاكرات تخزين مؤقت (caches) لتقليل الوصول المتكرّر إلى سجل الالتزام. غير أن تنفيذها عند فحص كل صف سيُنشئ اختناقات.
 
@@ -613,7 +613,7 @@ testdb=# SELECT * FROM tbl;
 
 وبمجرد ضبط بتّات التلميح، لا يعود PostgreSQL بحاجة إلى استدعاء TransactionIdDidCommit() أو TransactionIdDidAbort(). وتتيح هذه الآلية للنظام فحص حالتي t_xmin وt_xmax لكل صف بكفاءة.
 
-## 5.7.3. القراءات الشبحية في مستوى REPEATABLE READ في PostgreSQL
+## 5.7.3. Phantom Reads in PostgreSQL’s REPEATABLE READ Level (القراءات الشبحية في مستوى REPEATABLE READ في PostgreSQL)
 
 يعرّف معيار ANSI SQL-92 مستوى REPEATABLE READ بأنه مستوى عزل يسمح بالقراءات الشبحية (Phantom Reads). غير أن تطبيق PostgreSQL يمنعها. ومن حيث المبدأ، لا يسمح عزل اللقطة (Snapshot Isolation, SI) بالقراءات الشبحية.
 
@@ -658,7 +658,7 @@ testdb=# SELECT * FROM tbl WHERE id=1;
 (0 rows)
 ```
 
-# 5.8. منع التحديثات المفقودة
+# 5.8. Preventing Lost Updates (منع التحديثات المفقودة)
 
 **التحديث المفقود (Lost Update)**، المعروف أيضاً بـ**تعارض الكتابة-الكتابة (ww-conflict)**، شذوذ يحدث عندما تحدّث معاملات متزامنة الصفوف نفسها. ويجب على PostgreSQL منع هذا الشذوذ في مستويي REPEATABLE READ وSERIALIZABLE. (لاحظ أن مستوى READ COMMITTED لا يحتاج إلى منع التحديثات المفقودة.) ويصف هذا القسم كيف يمنع PostgreSQL التحديثات المفقودة، ويقدّم أمثلة على ذلك.
 
@@ -667,11 +667,11 @@ testdb=# SELECT * FROM tbl WHERE id=1;
 - 5.8.1. سلوك أوامر UPDATE المتزامنة
 - 5.8.2. أمثلة
 
-## 5.8.1. سلوك أوامر UPDATE المتزامنة
+## 5.8.1. Behavior of Concurrent UPDATE Commands (سلوك أوامر UPDATE المتزامنة)
 
 عند تنفيذ أمر UPDATE، تُستدعى الدالة ExecUpdate داخلياً. وفيما يلي شبه الكود (pseudocode) الخاص بـ ExecUpdate:
 
-#### شبه الكود: ExecUpdate
+#### Pseudocode: ExecUpdate (شبه الكود: ExecUpdate)
 
 ```
 (1)   FOR each row that will be updated by this UPDATE command
@@ -715,17 +715,17 @@ testdb=# SELECT * FROM tbl WHERE id=1;
 
 ![](/images/postgres-internals/pgsql05-fig-5-11.webp)
 
-#### الشكل 5.11. الكتل الداخلية الثلاث في ExecUpdate.
+#### Figure 5.11. Three internal blocks in ExecUpdate. (الشكل 5.11. الكتل الداخلية الثلاث في ExecUpdate.)
 
 - [1] الصف الهدف قيد التحديث (الشكل 5.11[1]): تعني عبارة «قيد التحديث» أن معاملة متزامنة أخرى تحدّث الصف. وفي هذه الحالة، تنتظر المعاملة الحالية انتهاء المعاملة الأخرى لأن عزل اللقطة في PostgreSQL يستخدم مخطط **أول مُحدِّث يفوز (first-updater-win)**. فمثلاً، إذا استهدفت المعاملتان المتزامنتان Tx_A وTx_B الصف نفسه، تنتظر Tx_B انتهاء Tx_A إذا كانت الأخيرة قد حدّثته بالفعل وما زالت قيد التنفيذ. وبعد أن تُودِع Tx_A، تمضي Tx_B قدماً. وتحدّث Tx_B الصف إذا كان مستوى عزلها READ COMMITTED؛ وإلا (REPEATABLE READ أو SERIALIZABLE) فإنها تجهض فوراً لمنع التحديثات المفقودة.
 - [2] حُدِّث الصف الهدف بواسطة معاملة متزامنة (الشكل 5.11[2]): تحاول المعاملة الحالية تحديث الصف الهدف؛ غير أن معاملة متزامنة أخرى حدّثته وأودعته بالفعل. وفي هذه الحالة، إذا كان مستوى عزل المعاملة الحالية READ COMMITTED، فإنها تحدّث الصف الهدف؛ وإلا فإن المعاملة الحالية تجهض فوراً لمنع التحديثات المفقودة.
 - [3] لا يوجد تعارض (الشكل 5.11[3]): عندما لا يوجد تعارض، يمكن للمعاملة الحالية تحديث الصف الهدف.
 
-## 5.8.2. أمثلة
+## 5.8.2. Examples (أمثلة)
 
 تُعرض فيما يلي ثلاثة أمثلة. يوضّح المثالان الأول والثاني السلوك عندما يكون الصف الهدف قيد التحديث. ويوضّح المثال الثالث السلوك بعد تحديث الصف الهدف.
 
-### 5.8.2.1. المثال 1
+### 5.8.2.1. Example 1 (المثال 1)
 
 تحدّث المعاملتان Tx_A وTx_B الصف نفسه في الجدول نفسه. وكلتاهما تستخدم مستوى العزل READ COMMITTED.
 
@@ -762,7 +762,7 @@ UPDATE 1
 2. تحاول Tx_B تحديث الصف الهدف بعد أن تُودِع Tx_A (الخطوة (7) من ExecUpdate).
 3. تحدّث Tx_B الصف الهدف مرة أخرى خلال الجولة الثانية من ExecUpdate (الخطوات (2) و(8) و(9) و(10) من ExecUpdate).
 
-### 5.8.2.2. المثال 2
+### 5.8.2.2. Example 2 (المثال 2)
 
 تحدّث Tx_A وTx_B الصف نفسه. وتستخدم Tx_A المستوى READ COMMITTED، وتستخدم Tx_B المستوى REPEATABLE READ.
 
@@ -798,7 +798,7 @@ ERROR:couldn't serialize access due to concurrent update
 1. تنتظر Tx_B انتهاء Tx_A بعد تنفيذ أمر UPDATE (الخطوة (4) من ExecUpdate).
 2. تجهض Tx_B لحلّ التعارض بعد أن تُودِع Tx_A. ويحدث ذلك لأن الصف الهدف حُدِّث ولأن Tx_B تستخدم مستوى العزل REPEATABLE READ (الخطوتان (5) و(6) من ExecUpdate).
 
-### 5.8.2.3. المثال 3
+### 5.8.2.3. Example 3 (المثال 3)
 
 تحاول Tx_B (بمستوى REPEATABLE READ) تحديث صف هدف سبق أن حدّثته Tx_A المودَعة. وتجهض Tx_B في هذه الحالة (الخطوات (2) و(8) و(9) و(11) من ExecUpdate).
 
@@ -831,7 +831,7 @@ testdb=# UPDATE tbl SET name = 'Utterson';
 ERROR:couldn't serialize access due to concurrent update
 ```
 
-# 5.9. عزل اللقطة القابل للتسلسل (Serializable Snapshot Isolation)
+# 5.9. Serializable Snapshot Isolation (عزل اللقطة القابل للتسلسل)
 
 يتضمّن PostgreSQL **عزل اللقطة القابل للتسلسل (Serializable Snapshot Isolation, SSI)** منذ الإصدار 9.1 (عام 2011) لتحقيق مستوى عزل SERIALIZABLE حقيقي.
 
@@ -854,7 +854,7 @@ ERROR:couldn't serialize access due to concurrent update
 - 5.9.3. كيف يعمل SSI
 - 5.9.4. شذوذات التسلسل الإيجابية الكاذبة
 
-## 5.9.1. الاستراتيجية الأساسية لتنفيذ SSI
+## 5.9.1. Basic Strategy for SSI Implementation (الاستراتيجية الأساسية لتنفيذ SSI)
 
 يحدث شذوذ التسلسل إذا وُجدت حلقة في الرسم البياني للأسبقية. ويوضّح أبسط الشذوذات، وهو انحراف الكتابة (write-skew)، ذلك.
 
@@ -862,7 +862,7 @@ ERROR:couldn't serialize access due to concurrent update
 
 ![](/images/postgres-internals/pgsql05-fig-5-12.webp)
 
-#### الشكل 5.12. الجدول الزمني لانحراف الكتابة ورسمه البياني للأسبقية.
+#### Figure 5.12. Write-Skew schedule and its precedence graph. (الشكل 5.12. الجدول الزمني لانحراف الكتابة ورسمه البياني للأسبقية.)
 
 من الناحية المفاهيمية، توجد ثلاثة أنواع من التعارضات: تعارضات الكتابة-القراءة (wr-conflicts) (القراءات القذرة)، وتعارضات الكتابة-الكتابة (ww-conflicts) (التحديثات المفقودة)، وتعارضات القراءة-الكتابة (rw-conflicts). غير أن PostgreSQL يتجاهل تعارضات wr وww لأنه يمنعها كما هو موضّح في الأقسام السابقة. لذلك لا يأخذ تنفيذ SSI في PostgreSQL في الحسبان سوى تعارضات rw.
 
@@ -872,7 +872,7 @@ ERROR:couldn't serialize access due to concurrent update
 2. كشف تعارضات rw باستخدام أقفال SIREAD كلما كُتب صف كومة أو صف فهرس.
 3. إجهاض المعاملة إذا اكتُشف شذوذ تسلسل عند فحص تعارضات rw المكتشفة.
 
-## 5.9.2. تنفيذ SSI في PostgreSQL
+## 5.9.2. Implementing SSI in PostgreSQL (تنفيذ SSI في PostgreSQL)
 
 لتحقيق الاستراتيجية الموضّحة أعلاه، ينفّذ PostgreSQL دوال وبنى بيانات متنوعة. ويركّز هذا القسم على بنيتي بيانات رئيسيتين لوصف آلية SSI: **أقفال SIREAD** و**تعارضات rw**. وتُخزَّن هاتان البنيتان في الذاكرة المشتركة.
 
@@ -882,7 +882,7 @@ ERROR:couldn't serialize access due to concurrent update
 
 فمثلاً، يبيّن هذا القسم الدوال التي تكتشف التعارضات لكنه لا يشرح تفاصيل الكشف. راجع الشيفرة المصدرية للحصول على معلومات مفصّلة: [src/backend/storage/lmgr/predicate.c](https://github.com/postgres/postgres/blob/master/src/backend/storage/lmgr/predicate.c).
 
-### 5.9.2.1. أقفال SIREAD
+### 5.9.2.1. SIREAD locks (أقفال SIREAD)
 
 قفل SIREAD، ويُسمى داخلياً قفل محمول (predicate lock)، زوج يتكوّن من كائن ومعرّفات معاملات (افتراضية). ويخزّن معلومات عن المعاملات التي وصلت إلى الكائنات.
 
@@ -892,7 +892,7 @@ ERROR:couldn't serialize access due to concurrent update
 
 يُنشأ قفل SIREAD أيضاً عند قراءة صفحة فهرس. ويحدث ذلك أثناء [المسح الفهرس فقط (Index-Only Scans)](https://www.postgresql.org/docs/current/static/indexes-index-only-scans.html) (الموضّح في القسم 7.2)، حيث يُقرأ الفهرس دون الوصول إلى صفحة الجدول.
 
-#### مستويات الأقفال وتجميعها:
+#### Lock Levels and Lock Aggregation: (مستويات الأقفال وتجميعها:)
 
 لأقفال SIREAD ثلاثة مستويات: **الصف** و**الصفحة** و**العلاقة**.
 
@@ -900,13 +900,13 @@ ERROR:couldn't serialize access due to concurrent update
 
 ![تقرأ المعاملة Tx الصفّين tuple_1 وtuple_2 في الصفحة Page_1، فتنشئ قفلَي SIREAD على مستوى الصف. وعندما تقرأ Tx بعد ذلك الصف tuple_3، مكملةً مسح الصفحة Page_1، يستبدل PostgreSQL القفلين الفرديين على مستوى الصف بقفل SIREAD واحد على مستوى الصفحة.](/images/postgres-internals/pgsql05-fig-5-13.webp)
 
-#### الشكل 5.13. مثال على تجميع أقفال SIREAD.
+#### Figure 5.13. Example of SIREAD Lock Aggregation. (الشكل 5.13. مثال على تجميع أقفال SIREAD.)
 
 تقرأ المعاملة Tx الصفين tuple_1 وtuple_2 في Page_1، فيُنشأ قفلان من أقفال SIREAD على مستوى الصف. وعندما تقرأ Tx بعد ذلك الصف tuple_3، مكملةً مسح Page_1، يستبدل PostgreSQL الأقفال الفردية على مستوى الصف بقفل SIREAD واحد على مستوى الصفحة.
 
 عند استخدام مسح تسلسلي (sequential scan)، يُنشئ PostgreSQL قفل SIREAD على مستوى العلاقة منذ البداية، بصرف النظر عن الفهارس أو شروط WHERE. وفي بعض الحالات، قد يتسبّب هذا التنفيذ في كشف إيجابي كاذب لشذوذات التسلسل. وتُقدَّم التفاصيل في القسم 5.9.4.
 
-### 5.9.2.2. تعارضات rw
+### 5.9.2.2. rw-conflicts (تعارضات rw)
 
 تعارض rw ثلاثية تتكوّن من قفل SIREAD ومعرّفي معاملتين: إحداهما تقرأ والأخرى تكتب الكائن المرتبط بقفل SIREAD.
 
@@ -914,11 +914,11 @@ ERROR:couldn't serialize access due to concurrent update
 
 فمثلاً، يقرأ المعرّف 100 الصف Tuple_1، ثم يحدّث المعرّف 101 الصف Tuple_1. في هذه الحالة، تكتشف CheckForSerializableConflictIn()، التي يستدعيها أمر UPDATE في المعرّف 101، تعارض rw على Tuple_1 بين المعرّفين 100 و101. فتنشئ تعارض rw بالشكل {r=100, w=101, {Tuple_1}}.
 
-### 5.9.2.3. كشف التعارضات وأول مُودِع يفوز
+### 5.9.2.3. Conflict Detection and First-Committer-Win (كشف التعارضات وأول مُودِع يفوز)
 
 تفحص كلٌّ من الدالتين CheckForSerializableConflictOut() وCheckForSerializableConflictIn()، وكذلك الدالة PreCommit_CheckForSerializationFailure() التي تُستدعى عند تنفيذ أمر COMMIT في النمط SERIALIZABLE، شذوذات التسلسل باستخدام تعارضات rw المُنشأة. وإذا اكتشفت شذوذات، فلا تُودِع سوى المعاملة الأولى التي أودعت، وتُجهَض المعاملات الأخرى وفق مخطط **أول مُودِع يفوز (first-committer-win)**.
 
-## 5.9.3. كيف يعمل SSI
+## 5.9.3. How SSI Performs (كيف يعمل SSI)
 
 يصف هذا القسم كيف يحلّ SSI شذوذات انحراف الكتابة باستخدام الجدول البسيط tbl الموضّح فيما يلي:
 
@@ -932,13 +932,13 @@ testdb=# ANALYZE tbl;
 
 ![](/images/postgres-internals/pgsql05-fig-5-14.webp)
 
-#### الشكل 5.14. سيناريو انحراف الكتابة.
+#### Figure 5.14. Write-Skew scenario. (الشكل 5.14. سيناريو انحراف الكتابة.)
 
 افترض أن جميع الأوامر تستخدم مسحاً فهارسياً (index scan). وعند تنفيذها، تقرأ هذه الأوامر كلاً من صفوف الكومة وصفحات الفهرس. وتضمّ كل صفحة فهرس صف الفهرس الذي يشير إلى صف الكومة المقابل (الشكل 5.15).
 
 ![](/images/postgres-internals/pgsql05-fig-5-15.webp)
 
-#### الشكل 5.15. العلاقة بين الفهرس والجدول في السيناريو الموضّح في الشكل 5.14.
+#### Figure 5.15. Relationship between the index and table in the scenario shown in Figure 5.14. (الشكل 5.15. العلاقة بين الفهرس والجدول في السيناريو الموضّح في الشكل 5.14.)
 
 - **T1:** تنفّذ Tx_A أمر SELECT. ويقرأ هذا الأمر صف كومة (Tuple_2000) وصفحة واحدة من المفتاح الأساسي (Pkey_2).
 - **T2:** تنفّذ Tx_B أمر SELECT. ويقرأ هذا الأمر صف كومة (Tuple_1) وصفحة واحدة من المفتاح الأساسي (Pkey_1).
@@ -951,7 +951,7 @@ testdb=# ANALYZE tbl;
 
 ![](/images/postgres-internals/pgsql05-fig-5-16.webp)
 
-#### الشكل 5.16. أقفال SIREAD وتعارضات rw، والجدول الزمني للسيناريو الموضّح في الشكل 5.14.
+#### Figure 5.16. SIREAD locks and rw-conflicts, and schedule of the scenario shown in Figure 5.14. (الشكل 5.16. أقفال SIREAD وتعارضات rw، والجدول الزمني للسيناريو الموضّح في الشكل 5.14.)
 
 - **T1:** أثناء تنفيذ أمر SELECT الخاص بـ Tx_A، تُنشئ CheckForSerializableConflictOut() أقفال SIREAD. في هذا السيناريو، تُنشئ الدالة قفلَي SIREAD، هما L1 وL2، مرتبطين بـ Pkey_2 وTuple_2000 على الترتيب.
 - **T2:** أثناء تنفيذ أمر SELECT الخاص بـ Tx_B، تُنشئ CheckForSerializableConflictOut() قفلَي SIREAD، هما L3 وL4، مرتبطين بـ Pkey_1 وTuple_1 على الترتيب.
@@ -960,7 +960,7 @@ testdb=# ANALYZE tbl;
 - **T5:** عندما تحاول Tx_A الإيداع، تُستدعى PreCommit_CheckForSerializationFailure(). وتكتشف هذه الدالة شذوذات التسلسل وتنفّذ عملية إيداع إن أمكن. في هذا السيناريو، تُودِع Tx_A لأن Tx_B ما زالت قيد التنفيذ.
 - **T6:** عندما تحاول Tx_B الإيداع، تكتشف PreCommit_CheckForSerializationFailure() شذوذ تسلسل. ولأن Tx_A أودعت بالفعل، تجهض Tx_B.
 
-### 5.9.3.1. سيناريوهات أخرى
+### 5.9.3.1. Other Scenarios (سيناريوهات أخرى)
 
 إذا نفّذت Tx_B أمر UPDATE بعد أن أودعت Tx_A (بعد **T5**)، تجهض Tx_B فوراً. ويحدث ذلك لأن CheckForSerializableConflictIn()، التي يستدعيها أمر UPDATE الخاص بـ Tx_B، تكتشف شذوذ تسلسل (الشكل 5.17(1)).
 
@@ -968,13 +968,13 @@ testdb=# ANALYZE tbl;
 
 ![](/images/postgres-internals/pgsql05-fig-5-17.webp)
 
-#### الشكل 5.17. سيناريوهات أخرى لانحراف الكتابة.
+#### Figure 5.17. Other Write-Skew scenarios. (الشكل 5.17. سيناريوهات أخرى لانحراف الكتابة.)
 
 ** معلومات
 
 يفصّل [هذا الدليل (Wiki)](https://wiki.postgresql.org/wiki/SSI) عدة شذوذات أكثر تعقيداً.
 
-## 5.9.4. شذوذات التسلسل الإيجابية الكاذبة
+## 5.9.4. False-Positive Serialization Anomalies (شذوذات التسلسل الإيجابية الكاذبة)
 
 في النمط SERIALIZABLE، يضمن PostgreSQL دائماً وبالكامل قابلية تسلسل المعاملات المتزامنة لأن شذوذات التسلسل السلبية الكاذبة لا تحدث أبداً.
 
@@ -982,13 +982,13 @@ testdb=# ANALYZE tbl;
 
 فيما يلي وصف للحالات التي يكتشف فيها PostgreSQL شذوذات إيجابية كاذبة.
 
-### 5.9.4.1. السيناريو الإيجابي الكاذب 1.
+### 5.9.4.1. False-Positive Scenario 1. (السيناريو الإيجابي الكاذب 1.)
 
 يوضّح الشكل 5.18 سيناريو يحدث فيه شذوذ تسلسل إيجابي كاذب.
 
 ![](/images/postgres-internals/pgsql05-fig-5-18.webp)
 
-#### الشكل 5.18. سيناريو يحدث فيه شذوذ تسلسل إيجابي كاذب.
+#### Figure 5.18. Scenario where false-positive serialization anomaly occurs. (الشكل 5.18. سيناريو يحدث فيه شذوذ تسلسل إيجابي كاذب.)
 
 كما ذُكر في شرح أقفال SIREAD، يُنشئ PostgreSQL قفل SIREAD على مستوى العلاقة عند استخدام مسح تسلسلي.
 
@@ -1000,15 +1000,15 @@ testdb=# ANALYZE tbl;
 
 ![](/images/postgres-internals/pgsql05-fig-5-19.webp)
 
-#### الشكل 5.19. شذوذ إيجابي كاذب (1) - استخدام مسح تسلسلي.
+#### Figure 5.19. False-positive anomaly (1) - Using sequential scan. (الشكل 5.19. شذوذ إيجابي كاذب (1) - استخدام مسح تسلسلي.)
 
-### 5.9.4.2. السيناريو الإيجابي الكاذب 2.
+### 5.9.4.2. False-Positive Scenario 2. (السيناريو الإيجابي الكاذب 2.)
 
 يكتشف PostgreSQL أيضاً شذوذاً إيجابياً كاذباً أثناء مسح فهرس إذا حصلت المعاملتان Tx_A وTx_B معاً على قفل SIREAD نفسه الخاص بصفحة الفهرس. ويوضّح الشكل 5.20 هذه الحالة.
 
 ![](/images/postgres-internals/pgsql05-fig-5-20.webp)
 
-#### الشكل 5.20. شذوذ إيجابي كاذب (2) - مسح فهرس يستخدم صفحة الفهرس نفسها.
+#### Figure 5.20. False-positive anomaly (2) - Index scan using the same index page. (الشكل 5.20. شذوذ إيجابي كاذب (2) - مسح فهرس يستخدم صفحة الفهرس نفسها.)
 
 افترض أن صفحة الفهرس Pkey_1 تضمّ عنصري فهرس: أحدهما يشير إلى Tuple_1 والآخر يشير إلى Tuple_2.
 
@@ -1018,7 +1018,7 @@ testdb=# ANALYZE tbl;
 
 (إذا حصلت Tx_A وTx_B على قفلي SIREAD لصفحتي فهرس مختلفتين، فلا يُكتشف أي إيجابي كاذب ويمكن للمعملتين معاً أن تُودِعا.)
 
-# 5.10. عمليات الصيانة المطلوبة
+# 5.10. Required Maintenance Processes (عمليات الصيانة المطلوبة)
 
 تتطلّب آلية التحكّم بالتزامن في PostgreSQL عمليات الصيانة التالية:
 
@@ -1036,7 +1036,7 @@ testdb=# ANALYZE tbl;
 - 5.10.1 مشكلة التفاف المعاملة
 - 5.10.2 عملية التجميد
 
-## 5.10.1. مشكلة التفاف المعاملة
+## 5.10.1. Transaction Wraparound Problem (مشكلة التفاف المعاملة)
 
 لنفترض أن معاملة بمعرّف 100 تُدرج Tuple_1؛ وبالتالي يكون t_xmin الخاص بـ Tuple_1 هو 100.
 
@@ -1048,9 +1048,9 @@ testdb=# ANALYZE tbl;
 
 ![](/images/postgres-internals/pgsql05-fig-5-21.webp)
 
-#### الشكل 5.21. مشكلة الالتفاف.
+#### Figure 5.21. Wraparound problem. (الشكل 5.21. مشكلة الالتفاف.)
 
-## 5.10.2. عملية التجميد
+## 5.10.2. Freeze Processing (عملية التجميد)
 
 لحلّ هذه المشكلة، يستخدم PostgreSQL مفهوماً يُسمى *معرّف المعاملة المجمَّد* وينفّذ عملية تُسمى **FREEZE**.
 
@@ -1064,4 +1064,4 @@ testdb=# ANALYZE tbl;
 
 ![](/images/postgres-internals/pgsql05-fig-5-22.webp)
 
-#### الشكل 5.22. عملية التجميد.
+#### Figure 5.22. Freeze process. (الشكل 5.22. عملية التجميد.)
