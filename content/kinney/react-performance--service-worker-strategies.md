@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/service-worker-strate
 
 تمتد قوة Service Workers إلى ما هو أبعد بكثير من دعم العمل دون اتصال. فهي تتيح التحميل الفوري باستراتيجيات التخزين المؤقت أولًا، ومزامنة البيانات في الخلفية عند عودة الاتصال، وإشعارات الدفع لإعادة جذب المستخدمين، وحتى تحديثات دورية في الخلفية. يوضح هذا الدليل كيفية تنفيذ Service Workers على نحو صحيح في تطبيقات React، من استراتيجيات التخزين المؤقت الأساسية إلى الأنماط المتقدمة التي تجعل تطبيقك يبدو أصيلًا كالتطبيقات الأصلية.
 
-## فهم Service Workers في سياق React
+## Understanding Service Workers in React Context (فهم Service Workers في سياق React)
 
 Service Workers عبارة عن عمّال JavaScript يعملون في خيط منفصل عن تطبيق React:
 
@@ -103,7 +103,7 @@ function ServiceWorkerProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-## استراتيجيات التخزين المؤقت
+## Caching Strategies (استراتيجيات التخزين المؤقت)
 
 يتطلب كل نوع من المحتوى استراتيجية تخزين مؤقت مختلفة:
 
@@ -247,7 +247,7 @@ async function cacheOnly(request, cacheName) {
 }
 ```
 
-## التخزين المؤقت المتقدم باستخدام Workbox
+## Advanced Caching with Workbox (التخزين المؤقت المتقدم باستخدام Workbox)
 
 يبسّط Workbox تنفيذ Service Worker:
 
@@ -333,7 +333,7 @@ registerRoute(
 );
 ```
 
-## تنفيذ المزامنة في الخلفية
+## Background Sync Implementation (تنفيذ المزامنة في الخلفية)
 
 زامن البيانات عند عودة الاتصال:
 
@@ -457,7 +457,7 @@ async function syncData() {
 }
 ```
 
-## إشعارات الدفع
+## Push Notifications (إشعارات الدفع)
 
 نفّذ إشعارات الدفع لتعزيز التفاعل:
 
@@ -552,7 +552,7 @@ self.addEventListener('notificationclick', (event) => {
 });
 ```
 
-## مكوّنات React العاملة دون اتصال
+## Offline-First React Components (مكوّنات React العاملة دون اتصال)
 
 ابنِ مكوّنات تعمل دون اتصال:
 
@@ -712,7 +712,7 @@ function OfflineIndicator() {
 }
 ```
 
-## استراتيجيات إدارة ذاكرة التخزين المؤقت
+## Cache Management Strategies (استراتيجيات إدارة ذاكرة التخزين المؤقت)
 
 إدارة ذكية لذاكرة التخزين المؤقت لأداء أمثل:
 
@@ -813,7 +813,7 @@ self.addEventListener('message', (event) => {
 });
 ```
 
-## تحديثات Service Worker
+## Service Worker Updates (تحديثات Service Worker)
 
 تعامل مع التحديثات بلطف:
 
@@ -872,7 +872,7 @@ function ServiceWorkerUpdatePrompt() {
 }
 ```
 
-## مراقبة الأداء
+## Performance Monitoring (مراقبة الأداء)
 
 تتبّع أداء Service Worker:
 
@@ -931,7 +931,7 @@ class ServiceWorkerMetrics {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best Practices Checklist (قائمة أفضل الممارسات)
 
 ```typescript
 interface ServiceWorkerBestPractices {

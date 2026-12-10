@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/react-performance/offscreen-canvas-webg
 
 لنستكشف كيف تبني تصوّرات ورسوميات فائقة السرعة في React باستخدام OffscreenCanvas وWebGL، من دون التضحية بالتفاعلية.
 
-## فهم OffscreenCanvas
+## Understanding OffscreenCanvas (فهم OffscreenCanvas)
 
 يتيح OffscreenCanvas تصيير canvas داخل عمال الويب (Web Workers):
 
@@ -33,9 +33,9 @@ const offscreen = canvas.transferControlToOffscreen();
 worker.postMessage({ canvas: offscreen }, [offscreen]);
 ```
 
-## الإعداد الأساسي لـ OffscreenCanvas
+## Basic OffscreenCanvas Setup (الإعداد الأساسي لـ OffscreenCanvas)
 
-### إنشاء البنية التحتية للعامل
+### Creating the Worker Infrastructure (إنشاء البنية التحتية للعامل)
 
 ```typescript
 // canvas.worker.ts
@@ -126,7 +126,7 @@ function resizeCanvas(width: number, height: number) {
 }
 ```
 
-### خُطّاف React لـ OffscreenCanvas
+### React Hook for OffscreenCanvas (خُطّاف React لـ OffscreenCanvas)
 
 ```typescript
 const useOffscreenCanvas = (
@@ -231,7 +231,7 @@ const VisualizationComponent: React.FC = () => {
 
 ## WebGL مع OffscreenCanvas
 
-### تصيير WebGL عالي الأداء
+### High-Performance WebGL Rendering (تصيير WebGL عالي الأداء)
 
 ```typescript
 // webgl.worker.ts
@@ -513,9 +513,9 @@ function animate() {
 }
 ```
 
-## تصوّر بيانات معقّد
+## Complex Data Visualization (تصوّر بيانات معقّد)
 
-### تصيير المخططات بـ OffscreenCanvas
+### Chart Rendering with OffscreenCanvas (تصيير المخططات بـ OffscreenCanvas)
 
 ```typescript
 // chart.worker.ts
@@ -658,7 +658,7 @@ interface ChartData {
 }
 ```
 
-### مكوّن React لتصوّر البيانات
+### React Component for Data Visualization (مكوّن React لتصوّر البيانات)
 
 ```typescript
 const DataVisualization: React.FC<{ data: any[] }> = ({ data }) => {
@@ -799,7 +799,7 @@ function renderOnMainThread(canvas: HTMLCanvasElement, data: any[]) {
 }
 ```
 
-## مراقبة الأداء
+## Performance Monitoring (مراقبة الأداء)
 
 ```typescript
 class CanvasPerformanceMonitor {
@@ -881,7 +881,7 @@ interface FrameTimer {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best Practices Checklist (قائمة أفضل الممارسات)
 
 ✅ **استخدم OffscreenCanvas في:**
 

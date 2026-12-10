@@ -4,14 +4,14 @@ title: "أداء React"
 
 هذه ملاحظاتي من [ورشة أداء React](https://frontendmasters.com/workshops/react-performance-v2/?utm_source=kinney&utm_medium=social&code=kinney) التي أقدّمها على [Frontend Masters](https://frontendmasters.com/?utm_source=kinney&utm_medium=social&code=kinney).
 
-## أمور مهمة
+## Important Things (أمور مهمة)
 
 - [مستودع مختبر التطبيق](https://github.com/stevekinney/react-performance)
 - [أدوات مطوّر React](https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en)
 
-## ملاحظات عامة
+## High-Level Notes (ملاحظات عامة)
 
-### مراقبة الأداء
+### Performance Monitoring (مراقبة الأداء)
 
 **القاعدة رقم 1**: *لا* تقس أداء نسخة التطوير من تطبيقك.
 
@@ -22,32 +22,32 @@ title: "أداء React"
 
 **القاعدة رقم 2**: تظاهر على الأقل بأنك لا تستخدم جهاز MacBook Pro سريعًا جدًا مع إنترنت فائق السرعة.
 
-### مؤشّرات الويب الأساسية (Web Vitals)
+### Web Vitals (مؤشّرات الويب الأساسية (Web Vitals))
 
 - **أكبر رسم للمحتوى (LCP)**: مقياس لأداء التحميل. يحدّد اللحظة التي يُصيَّر فيها أكبر صورة أو كتلة نصية ظاهرة داخل إطار العرض. استهدف 2.5 ثانية من بدء تحميل الصفحة.
 - **مدة التفاعل حتى الرسم التالي (INP)**: يقيس زمن الاستجابة لجميع تفاعلات النقر واللمس ولوحة المفاتيح في الصفحة ويعرض قيمة واحدة. استهدف أقل من 200 مللي ثانية.
 - **الانزياح التراكمي للتخطيط (CLS)**: يقيس الاستقرار البصري للصفحة. وهو يحاول قياس مقدار انزياح التخطيط غير المتوقّع خلال عمر الصفحة كاملًا. درجة CLS الجيدة أقل من 0.1.
 
-#### تحسين LCP
+#### Optimizing LCP (تحسين LCP)
 
 - يقيس LCP المدة التي يستغرقها المتصفّح لتحويل كتلة JavaScript الكبيرة تلك إلى تمثيل لتطبيقك في DOM. لذا اغشّ: صيّر الهيكل على الخادم فلن يُحتسب ذلك.
 - حسّن أصولك. فلعلّك لا تحتاج إلى صورة بحجم 16 ميغابايت؟ ما رأيك بتجربة صيغة صور حديثة؟ يمكنك أيضًا استخدام تلميحات مثل `<link rel="preload">` لمحاولة القيام بذلك مسبقًا كي لا يلاحظ أحد.
 - قسّم شيفرتك: هل *تحتاج* إلى إرسال *كل شيء* إليهم دفعة واحدة؟
 
-#### تحسين INP
+#### Optimizing INP (تحسين INP)
 
 - لا تكن أنانيًا. جزّئ المهام الطويلة ودع كل الآخرين يحصلون على فرصة لإدخال أعمالهم.
 - احفظ الأمور في الذاكرة كي لا تُهدر الأشياء التي لا تحتاج إلى تغيير وقتًا ثمينًا في محاولة اكتشاف ذلك بنفسها.
 - استخدم إزالة الاهتزاز (debounce) والخنق (throttle). انتظر حتى يُكمل المستخدم فكرته قبل أن تبدأ في تنفيذ مجموعة من الأعمال. فقد اتّضح أن للأصابع زمن استجابة.
 - عمّال الويب (Web Workers): اذهب ونفّذ أمورك المكلفة في مكان آخر.
 
-#### تحسين CLS
+#### Optiming CLS (تحسين CLS)
 
 - لا تنتظر تحميل الصورة لتعرف أبعادها.
 - اختر خطوطًا مماثلة متريًا قدر الإمكان للخط النهائي على الويب. (أعرف. فقد عملت مع المصمّمين أنا أيضًا.)
 - احجز مساحة لاستجابات API كي لا يدفع المحتوى ما حوله عند تحميله. هياكل التحميل (skeleton loaders) أصدقاؤك.
 
-### تشريح إعادة التصيير
+### Anatomy of a Re-Render (تشريح إعادة التصيير)
 
 تُعاد المكوّنات للتصيير أساسًا لأحد ثلاثة أسباب:
 
@@ -95,7 +95,7 @@ React Fiber محرّك تصيير مُجدول تعاونيًا.
 
 عندما يقول الناس «لم تعد React تستخدم الدوم الافتراضي»، فما يعنونه عادةً أن React Fiber ليست مجرّد النهج الساذج القديم القائم على «مقارنة شجرتين من JSON». لكن الفكرة الأساسية — تمثيل برمجي شجري لواجهة المستخدم تقارنه React بـ DOM الحقيقي — لا تزال قائمة تمامًا. وقد جعلت Fiber ذلك التمثيل ذكيًا ودائمًا ومتعاونًا مع حلقة أحداث المتصفّح.
 
-#### حلقة التصيير
+#### The Render Loop (حلقة التصيير)
 
 في مرحلة التصيير™، نعالج Fiber واحدًا في كل مرة.
 
@@ -112,7 +112,7 @@ React Fiber محرّك تصيير مُجدول تعاونيًا.
 
 وهناك أيضًا أمور يعدّها React أقل إلحاحًا، لكن لا توجد طريقة معتمدة رسميًا لتصل إليها.
 
-#### الإيداع
+#### Commit (الإيداع)
 
 بعد أن ننتهي من التصيير، نُودع التغييرات في DOM.
 
@@ -134,9 +134,9 @@ React Fiber محرّك تصيير مُجدول تعاونيًا.
    - تعمل هذه بشكل غير متزامن، فلا تعيق الرسم.
    - رائعة لجلب البيانات والاشتراكات والتسجيل والمؤقتات وما شابه.
 
-#### ملاحظات تذوّق
+#### Tasting Notes (ملاحظات تذوّق)
 
-#### آليات التنازل
+#### Yielding Mechanics (آليات التنازل)
 
 التنازل مدعوم بحزمة [`scheduler`](https://www.npmjs.com/package/scheduler).
 
@@ -178,7 +178,7 @@ function performUnitOfWork(fiber: Fiber): Fiber | null {
 }
 ```
 
-##### متى ينبغي أن يتنازل؟
+##### When should it yield? (متى ينبغي أن يتنازل؟)
 
 - من وقت لآخر. بعد نحو 5 مللي ثانية.
 - هل هناك مهام ذات أولوية أعلى تنتظر؟
@@ -189,7 +189,7 @@ function performUnitOfWork(fiber: Fiber): Fiber | null {
 - معالجة إدخال المستخدم.
 - أمور متصفّح أخرى.
 
-#### فهم المسارات (Lanes)
+#### Understanding Lanes (فهم المسارات (Lanes))
 
 حسنًا، لنتخيّل أن لدينا حقل إدخال بحث ونكتب فيه «cat» بوصفه بداية استعلامنا.
 
@@ -201,7 +201,7 @@ function performUnitOfWork(fiber: Fiber): Fiber | null {
 
 وبمجرد أن تخلو جميع المسارات الأعلى أولوية، تُنهي React العمل منخفض الأولوية ثم تستعدّ لإيداع التغييرات في DOM.
 
-#### الإلغاء وإعادة البدء
+#### Cancellation and Restart (الإلغاء وإعادة البدء)
 
 توضع الأمور المختلفة التي تحتاج React إلى فعلها في **مسارات** (lanes).
 
@@ -213,7 +213,7 @@ function performUnitOfWork(fiber: Fiber): Fiber | null {
 
 وإن *أبطل* العمل الحالي — نبدأ من جديد من الأعلى.
 
-#### المسارات والأولويات
+#### Lanes and Priorities (المسارات والأولويات)
 
 **المسارات** هي نظام React الداخلي لإدارة أولوياتها.
 
@@ -253,11 +253,11 @@ startTransition(() => {
 
 ثم إن وصل لاحقًا شيء في مسار أعلى أولوية، ننتقل للتعامل معه قبل استئناف ما توقّفنا عنده.
 
-##### مجموعات المسارات
+##### Lane Groups (مجموعات المسارات)
 
 تستخدم React في الواقع *مجموعات من المسارات* لبعض الأولويات. فمثلًا توجد *عدة* مسارات انتقال يمكن أن تعمل في الوقت نفسه دون أن يتداخل بعضها مع بعض.
 
-##### مسار الخمول (Idle Lane)
+##### The Idle Lane (مسار الخمول (Idle Lane))
 
 ما نوع الأمور التي تحدث في `IdleLane`؟ من حيث المفهوم، يشبه `requestIdleCallback`.
 
@@ -269,7 +269,7 @@ startTransition(() => {
 
 التأثيرات الخلفية: التحليلات، والقياس عن بُعد (telemetry)، وتنظيف الذاكرة المؤقتة، ومزامنة البيانات في الخلفية.
 
-#### إيداع العمل
+#### Committing Work (إيداع العمل)
 
 لا تُقاطَع عمليات الإيداع أبدًا. لدينا شجرة كاملة لما ينبغي أن يبدو عليه DOM. لنمضِ ونجعله كذلك.
 
@@ -277,7 +277,7 @@ startTransition(() => {
 
 يعني هذا أننا لن ننتهي أبدًا بواجهة مستخدم مصيّرة جزئيًا.
 
-### عن الحفظ في الذاكرة (Memoization)
+### On Memoization (عن الحفظ في الذاكرة (Memoization))
 
 لدينا ثلاث طرق رئيسية لحفظ الأمور في الذاكرة في React:
 
@@ -323,23 +323,23 @@ React Compiler إضافة Babel متطوّرة تحاول تطبيق معظم أ
 
 **ملاحظة تذوّق مهمة**: يُفضّل React Compiler السلامة على كل شيء آخر. فإن رأى أن تحسين شيء ما محفوف بالمخاطر — *فلن يفعله*.
 
-#### فيما يتعلّق بالحفظ في الذاكرة
+#### In Relation to Memoization (فيما يتعلّق بالحفظ في الذاكرة)
 
 مع وجود React Compiler — يمكننا التخلّص من كثير من العمل اليدوي، لكنه لا يُلغي تمامًا الحاجة إلى `React.memo` و`useMemo` و`useCallback`. (آسف.)
 
-##### متى لا تزال بحاجة إلى React.memo
+##### When you still need React.memo (متى لا تزال بحاجة إلى React.memo)
 
 - **المكوّنات غير النقية**: إن كان لمكوّنك سلوك غير نقي (مثل القراءة من حالة عامة، أو استخدام العشوائية، أو الاعتماد على كائنات قابلة للتغيير خارج الخصائص)، فلا يستطيع المُصرِّف افتراض النقاء بأمان. و`React.memo` هو ضمانك الصريح لـ React بأنه يمكن تخطّي إعادة التصيير عند تساوي الخصائص تساويًا سطحيًا.
 - **التوافق مع أطراف ثالثة**: بالنسبة إلى المكوّنات القادمة من مكتبات خارجية لم تُصرَّف بـ React Compiler، يبقى `React.memo` أداة للتحكّم في معدّل تصييرها.
 - **التحكّم في الحدود**: تريد أحيانًا فرض حدّ للتصيير — لنقل إنك تعرف أن شجرة فرعية ينبغي أن تتحدّث *فقط* عند تغيّر خاصية معيّنة، لا عندما يُعيد المكوّن الأب تصييره لأسباب غير ذات صلة. يتيح لك `React.memo` تثبيت هذا العقد في مكانه.
 
-### متى لا تزال بحاجة إلى useMemo
+### When you still need useMemo (متى لا تزال بحاجة إلى useMemo)
 
 - **الحسابات المكلفة**: لا يخزّن المُصرِّف أي حسابات ثقيلة عشوائية سحرًا — بل يحسّن فقط ما يستطيع إثبات أنه آمن على مستوى التصيير. وإن كنت تعالج مجموعة بيانات ضخمة، فإن حفظ ذلك الحساب في الذاكرة يبقى مسؤوليتك.
 - استقرار المرجعية للاعتمادات: عندما تحتاج إلى تمرير قيمة ثابتة إلى اعتمادات `useEffect`/`useCallback`، يبقى `useMemo` هو الطريقة لتثبيتها. فلن يعيد المُصرِّف كتابة مصفوفات الاعتمادات لديك.
 - **منطق مساواة مخصّص**: تحتاج أحيانًا إلى مساواة عميقة أو معايير محدّدة بدل المساواة السطحية. يبقى `useMemo` مطرقتك.
 
-#### متى لا تزال بحاجة إلى useCallback
+#### When you still need useCallback (متى لا تزال بحاجة إلى useCallback)
 
 - **هويات ثابتة لدوال الاستدعاء المرتد**: إن كنت تمرّر دوال استدعاء مرتد نزولًا إلى أبناء محفوظين في الذاكرة بعمق (مصرَّفين أو غير مصرَّفين)، فقد تظلّ بحاجة إلى `useCallback` لتجنّب التقلّب. يستطيع المُصرِّف تضمين كثير من الإغلاقات البسيطة وحفظها في الذاكرة، لكنه لا يغطّي كل علاقة بين مكوّن ومكوّن.
 - **الإغلاقات المدفوعة بالاعتمادات**: قد تحتاج دالة استدعاء مرتد تلتقط قيمًا متغيّرة بطرق دقيقة إلى `useCallback` صريح لإخبار React متى تعيد توليدها. ولن يتفوّق المُصرِّف على دلالات الإغلاق العشوائية.
@@ -355,7 +355,7 @@ React Compiler إضافة Babel متطوّرة تحاول تطبيق معظم أ
 
 وعندما يُحلّ الوعد، تجدول React إعادة محاولة للمسارات المتأثّرة.
 
-#### مع الانتقالات (Transitions)
+#### With Transitions (مع الانتقالات (Transitions))
 
 عندما يُعلّق وعد شجرة مكوّنات، فإنها ترث الأولوية نفسها للشيء الذي سبّبها. فإذا أُنشئ ذلك الوعد داخل انتقال، فإن استئناف ما توقّف عنده يحافظ على الأولوية نفسها.
 
@@ -388,7 +388,7 @@ React Compiler إضافة Babel متطوّرة تحاول تطبيق معظم أ
 1. عند حدوث تحديث عاجل (مثل أن يكتب المستخدم شيئًا)، تبدأ React فورًا إعادة تصيير. خلال هذا التصيير الأول، لا يزال `deferredQuery` يحمل قيمته *السابقة*.
 2. بعد اكتمال التصيير العاجل، تجدول React إعادة تصيير ثانية قابلة للمقاطعة في الخلفية. وفي هذا التصيير الثاني، يُحدَّث deferredQuery إلى أحدث قيمة.
 
-### المقارنة بين useTransition و useDeferredState
+### Comparing useTransition and useDeferredState (المقارنة بين useTransition و useDeferredState)
 
 - يلفّ `useTransition` *الفعل* أو *السبب* المؤدّي إلى التحديث. فأنت تلفّ دالة ضبط الحالة (مثل `setState`) داخل `startTransition` صراحةً. يمنحك هذا تحكّمًا مباشرًا في جدولة تحديث محدّد.
 - يلفّ `useDeferredValue` *نتيجة* التحديث. فأنت تمرّر إليه قيمة موجودة فيعيد نسخة مؤجّلة منها. يفيد هذا عندما يحدث تحديث الحالة نفسه في مكان آخر (مثل مكوّن أب أو مكتبة خارجية). وهو مفيد لتأجيل أثر قيمة *لا* تتحكّم بها.
@@ -400,7 +400,7 @@ React Compiler إضافة Babel متطوّرة تحاول تطبيق معظم أ
 
 **باختصار**: يقول `useTransition()`: «اعتبر هذا الإجراء منخفض الأولوية». ويقول `useDeferredValue()`: «دع هذه القيمة تتأخّر».
 
-#### كيف تختار
+#### How to Choose (كيف تختار)
 
 - فضّل `useTransition()` عندما تتحكّم *أنت* في تحديث الحالة. فـ `useTransition()` يلفّ الدالة التي تحدّث الحالة.
 - فضّل `useDeferredValue` عندما *لا* تتحكّم في تحديث الحالة. فـ `useDeferred()` يلفّ القيمة نفسها.
@@ -420,34 +420,34 @@ React Compiler إضافة Babel متطوّرة تحاول تطبيق معظم أ
 
 إذن، الحفظ اليدوي في الذاكرة فيه بعض المشكلات الجوهرية. وأولها وأهمّها أن عليك فعله فعلًا.
 
-## ملحق
+## Appendix (ملحق)
 
 هناك مجموعة كاملة من المعلومات الممتعة التي *على الأرجح* لن نصل إليها اليوم، لكن لديّ بعض الملاحظات في حال أردت التوسّع فيها. بعضها مجرد مواد تكميلية أو مراجع في حال ألقى أحدكم عليّ سؤالًا مفاجئًا.
 
-### أدلّة الترحيل
+### Migration Guides (أدلّة الترحيل)
 
 - [دليل ترحيل React Compiler](https://stevekinney.com/courses/react-performance/react-compiler-migration-guide)
 
-## العرض من الخادم والبثّ (Server-Side and Streaming)
+## Server-Side and Streaming (العرض من الخادم والبثّ (Server-Side and Streaming))
 
 - [تحسين العرض من الخادم](https://stevekinney.com/courses/react-performance/optimizing-server-side-rendering)
 - [تحسين البثّ في SSR](https://stevekinney.com/courses/react-performance/streaming-ssr-optimization)
 - [مكوّنات الخادم في React (RSC)](https://stevekinney.com/courses/react-performance/react-server-components-rsc)
 - [الترطيب الانتقائي في React 19](https://stevekinney.com/courses/react-performance/selective-hydration-react-19)
 
-### أنماط الأداء الشائعة
+### Common Performance Patterns (أنماط الأداء الشائعة)
 
 - [النوافذ والافتراضية](https://stevekinney.com/courses/react-performance/windowing-and-virtualization)
 - [أداء الحركات](https://stevekinney.com/courses/react-performance/animation-performance)
 - [شاشات الهياكل والأداء المُحسّ به](https://stevekinney.com/courses/react-performance/skeleton-screens-perceived-performance)
 
-### ميزات React المتقدّمة
+### Advanced React Features (ميزات React المتقدّمة)
 
 - [واجهة React Cache](https://stevekinney.com/courses/react-performance/react-cache-api)
 - [`flushSync` في React DOM](https://stevekinney.com/courses/react-performance/flushsync-in-react-dom)
 - [أداء `useLayoutEffect`](https://stevekinney.com/courses/react-performance/uselayouteffect-performance)
 
-### استراتيجيات تحميل متقدّمة
+### Advanced Loading Strategies (استراتيجيات تحميل متقدّمة)
 
 - [واجهات الجلب المسبق للموارد](https://stevekinney.com/courses/react-performance/resource-preloading-apis)
 - [تلميحات الأولوية وتحميل الموارد](https://stevekinney.com/courses/react-performance/priority-hints-resource-loading)
@@ -456,19 +456,19 @@ React Compiler إضافة Babel متطوّرة تحاول تطبيق معظم أ
 - [قواعد التوقّع و`bfcache`](https://stevekinney.com/courses/react-performance/speculation-rules-bfcache)
 - [تحسين الصور والأصول](https://stevekinney.com/courses/react-performance/image-and-asset-optimization)
 
-### رسومات وخيوط متقدّمة
+### Advanced Graphics & Threading (رسومات وخيوط متقدّمة)
 
 - [عمّال الويب مع React](https://stevekinney.com/courses/react-performance/web-workers-with-react)
 - [واجهة View Transitions](https://stevekinney.com/courses/react-performance/view-transitions-api)
 
-### الذاكرة والمعمارية
+### Memory & Architecture (الذاكرة والمعمارية)
 
 - [إدارة الذاكرة](https://stevekinney.com/courses/react-performance/memory-management-deep-dive)
 - [الكشف عن تسريبات الذاكرة](https://stevekinney.com/courses/react-performance/memory-leak-detection)
 - [أداء الواجهات المصغّرة](https://stevekinney.com/courses/react-performance/micro-frontend-performance)
 - [SWC (مُصرّف الويب السريع)](https://stevekinney.com/courses/react-performance/swc-speedy-web-compiler)
 
-### المراقبة والاختبار
+### Monitoring & Testing (المراقبة والاختبار)
 
 - [تحسين INP والمهام الطويلة](https://stevekinney.com/courses/react-performance/inp-optimization-long-tasks)
 - [مراقبة INP في الإنتاج](https://stevekinney.com/courses/react-performance/inp-production-monitoring)

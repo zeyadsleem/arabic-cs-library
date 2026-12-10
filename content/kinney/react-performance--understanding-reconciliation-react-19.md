@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/understanding-reconci
 
 بنهاية هذا الدرس، ستفهم خوارزمية المطابقة فهمًا يكفي لكتابة مكوّنات تعمل *مع* React بدل مصارعتها (وتنقّح مشكلات الأداء كما يفعل المهندس المتمرّس الذي تصير إليه).
 
-## ما هي المطابقة؟
+## What is Reconciliation? (ما هي المطابقة؟)
 
 المطابقة هي عملية React لمعرفة ما تغيّر بين عمليات التصيير وتحديث DOM وفقًا لذلك. تخيّلها كخوارزمية فرق (diff) بالغة الذكاء — تقارن React شجرة المكوّنات الجديدة (ما تريد تصييره) بالشجرة السابقة (ما يظهر حاليًا على الشاشة) وتحسب أصغر مجموعة من التغييرات اللازمة.
 
@@ -19,11 +19,11 @@ source: "https://stevekinney.com/courses/react-performance/understanding-reconci
 
 خوارزمية المطابقة هي ما يجعل React سريعة — فبدل إعادة إنشاء DOM بالكامل عند كل تغيّر في الحالة، تحدّث بدقة جراحية ما يحتاج إلى تغيير فقط.
 
-## خوارزمية المطابقة
+## The Reconciliation Algorithm (خوارزمية المطابقة)
 
 تتبع مطابقة React مجموعة من القواعد المتوقّعة. فهم هذه القواعد جوهري لأنها تحدّد متى تُعاد مكوّناتك للتصيير ومدى كفاءة أداء تطبيقك.
 
-### القاعدة 1: أنواع العناصر المختلفة = استبدال كامل
+### Rule 1: Different Element Types = Complete Replacement (القاعدة 1: أنواع العناصر المختلفة = استبدال كامل)
 
 عندما تصادف React عناصر من أنواع مختلفة في الموضع نفسه، فإنها تهدم الشجرة الفرعية بالكامل وتبني واحدة جديدة من الصفر.
 
@@ -50,7 +50,7 @@ function Application({ isLoggedIn }: { isLoggedIn: boolean }) {
 
 هذا مكلف ويفقد حالة المكوّن. أما النهج الثاني فيُبقي `div` نفسه ويحدّث محتواه النصي فقط.
 
-### القاعدة 2: تُقارَن العناصر ذات المفاتيح بمفاتيحها
+### Rule 2: Elements with Keys are Compared by Key (القاعدة 2: تُقارَن العناصر ذات المفاتيح بمفاتيحها)
 
 تساعد المفاتيح React على تحديد العناصر التي تغيّرت أو أُضيفت أو حُذفت. بدون مفاتيح، تستخدم React المطابقة القائمة على الموضع، وقد يُسبّب ذلك مشكلات في الأداء وأخطاء.
 
@@ -88,7 +88,7 @@ function TodoList({ todos }: { todos: Todo[] }) {
 >
 > لا تستخدم فهارس المصفوفة مفاتيح إن كانت قائمتك قابلة لتغيّر الترتيب. عندما تتغيّر مواضع العناصر، سترى React مفاتيح مختلفة في مواضع مختلفة وتظنّ أن العناصر تغيّرت.
 
-### القاعدة 3: نوع المكوّن نفسه = مطابقة الخصائص والحالة
+### Rule 3: Same Component Type = Reconcile Props and State (القاعدة 3: نوع المكوّن نفسه = مطابقة الخصائص والحالة)
 
 عندما تصادف React نوع المكوّن نفسه في الموضع نفسه، تُبقي نسخة المكوّن حيّة وتحدّث الخصائص المتغيّرة فقط.
 
@@ -112,11 +112,11 @@ function UserProfile({ userId, theme }: { userId: string; theme: 'light' | 'dark
 
 لهذا السبب يمكن لمكوّنات React الحفاظ على الحالة عبر عمليات إعادة التصيير — فما دامت في الموضع نفسه وبالنوع نفسه، تحتفظ React بنسخة المكوّن.
 
-## تحسينات المطابقة في React 19
+## React 19’s Reconciliation Improvements (تحسينات المطابقة في React 19)
 
 يقدّم React 19 عدة تحسينات تجعل المطابقة أكثر كفاءة وقابلية للتنبّؤ.
 
-### التجميع التلقائي في كل مكان
+### Automatic Batching Everywhere (التجميع التلقائي في كل مكان)
 
 يوسّع React 19 التجميع التلقائي ليعمل باطراد في جميع السياقات — بما في ذلك setTimeout والوعود (promises) ومعالجات الأحداث الأصلية.
 
@@ -139,7 +139,7 @@ setTimeout(() => {
 
 يعني هذا عمليات إعادة تصيير غير ضرورية أقل وأداءً أفضل دون أي إعداد.
 
-### ميزات التزامن المحسّنة
+### Improved Concurrent Features (ميزات التزامن المحسّنة)
 
 يمكن لمُصيّر React 19 المتزامن مقاطعة العمل منخفض الأولوية لمعالجة التحديثات عالية الأولوية (مثل إدخال المستخدم) فورًا.
 
@@ -177,11 +177,11 @@ function SearchResults({ query }: { query: string }) {
 
 يضمن React 19 أن تظلّ الكتابة في مربّع البحث سريعة الاستجابة حتى أثناء تشغيل عمليات بحث مكلفة في الخلفية.
 
-## مزالق الأداء الشائعة في المطابقة
+## Common Reconciliation Performance Pitfalls (مزالق الأداء الشائعة في المطابقة)
 
 يساعدك فهم المطابقة على تجنّب هذه الفخاخ الشائعة في الأداء:
 
-### المزلق 1: إنشاء كائنات أثناء التصيير
+### Pitfall 1: Creating Objects in Render (المزلق 1: إنشاء كائنات أثناء التصيير)
 
 ```typescript
 // ❌ Creates a new object every render
@@ -204,7 +204,7 @@ function UserCard({ user }: { user: User }) {
 
 يُنشئ الإصدار الأول كائن `style` جديدًا عند كل عملية تصيير، فيظنّ `UserAvatar` أن خصائصه تغيّرت ويُعاد تصييره بلا داعٍ.
 
-### المزلق 2: دوال كخصائص
+### Pitfall 2: Functions as Props (المزلق 2: دوال كخصائص)
 
 ```typescript
 // ❌ New function every render
@@ -242,7 +242,7 @@ function TodoList({ todos }: { todos: Todo[] }) {
 >
 > في React 19، قد لا تحتاج إلى `useCallback` بالقدر نفسه بفضل React Compiler، الذي يستطيع حفظ الدوال تلقائيًا في الذاكرة (memoize) عندما يكون ذلك مفيدًا.
 
-### المزلق 3: تغيّر الموضع عند التصيير الشرطي
+### Pitfall 3: Conditional Rendering Position Changes (المزلق 3: تغيّر الموضع عند التصيير الشرطي)
 
 ```typescript
 // ❌ Component position changes based on condition
@@ -268,11 +268,11 @@ function Dashboard({ showSidebar }: { showSidebar: boolean }) {
 
 في المثال الأول، يتغيّر موضع `MainContent` في الشجرة عند تبديل `showSidebar`، وقد يُسبّب ذلك عمليات إعادة تصيير غير ضرورية. أما النهج الثاني فيُبقي المواضع ثابتة.
 
-## التحسين من أجل المطابقة
+## Optimizing for Reconciliation (التحسين من أجل المطابقة)
 
 إليك بعض الاستراتيجيات العملية لكتابة مكوّنات صديقة للمطابقة:
 
-### استخدم `React.memo()` بحكمة
+### Use `React.memo()` Strategically (استخدم `React.memo()` بحكمة)
 
 ```typescript
 // ✅ Memo prevents re-renders when props haven't changed
@@ -290,7 +290,7 @@ const ExpensiveComponent = React.memo(function ExpensiveComponent({
 
 يُجري `React.memo()` مقارنة سطحية للخصائص ويتخطّى إعادة التصيير إن لم يتغيّر شيء. وهو مفيد بوجه خاص للمكوّنات التي تتلقّى خصائص ثابتة لكن منطق تصييرها مكلف.
 
-### أنزل الحالة إلى الأسفل
+### Lift State Down (أنزل الحالة إلى الأسفل)
 
 ```typescript
 // ❌ High-level state causes unnecessary re-renders
@@ -328,7 +328,7 @@ function CounterSection() {
 
 نقل الحالة إلى موضع أقرب إلى استخدامها يقلّل عدد المكوّنات التي تحتاج إلى إعادة التصيير عند تغيّر تلك الحالة.
 
-### افصل الحالة سريعة التغيّر
+### Separate Frequently-Changing State (افصل الحالة سريعة التغيّر)
 
 ```typescript
 // ❌ Mouse position causes everything to re-render
@@ -368,11 +368,11 @@ function App() {
 
 عزل الحالة سريعة التغيّر يمنعها من إحداث عمليات إعادة تصيير غير ضرورية في مكوّنات لا علاقة لها بها.
 
-## تنقيح مشكلات المطابقة
+## Debugging Reconciliation Issues (تنقيح مشكلات المطابقة)
 
 تقدّم React DevTools رؤى ممتازة في أداء المطابقة:
 
-### تبويب Profiler
+### Profiler Tab (تبويب Profiler)
 
 1. افتح React DevTools
 2. انتقل إلى تبويب «Profiler»
@@ -385,7 +385,7 @@ function App() {
 - **عمليات تصيير مكلفة**: مكوّنات تستغرق وقتًا طويلًا في التصيير
 - **تحديثات متسلسلة**: تغيير واحد يُحدث تغييرات كثيرة أخرى
 
-### مكتبة Why Did You Render
+### Why Did You Render (مكتبة Why Did You Render)
 
 تستطيع مكتبة [`@welldone-software/why-did-you-render`](https://www.npmjs.com/package/@welldone-software/why-did-you-render) اكتشاف عمليات إعادة التصيير غير الضرورية تلقائيًا:
 
@@ -402,11 +402,11 @@ MyComponent.whyDidYouRender = true;
 
 سيسجّل هذا في الطرفية كلما أُعيد تصيير `MyComponent` بالخصائص نفسها، ما يساعدك على تحديد مواضع عدم الكفاءة في المطابقة.
 
-## أنماط أداء من الواقع العملي
+## Real-World Performance Patterns (أنماط أداء من الواقع العملي)
 
 إليك بعض الأنماط التي وجدتها فعّالة في تطبيقات React الإنتاجية:
 
-### التمرير الافتراضي للقوائم الكبيرة
+### Virtual Scrolling for Large Lists (التمرير الافتراضي للقوائم الكبيرة)
 
 ```typescript
 // ✅ Only render visible items
@@ -429,7 +429,7 @@ function VirtualizedList({ items }: { items: Item[] }) {
 
 يصيّر التمرير الافتراضي العناصر الظاهرة حاليًا فقط، فيبقى عمل المطابقة ثابتًا مهما كان حجم القائمة.
 
-### المكوّنات المركّبة لواجهات معقّدة
+### Compound Components for Complex UIs (المكوّنات المركّبة لواجهات معقّدة)
 
 ```typescript
 // ✅ Stable structure, flexible content

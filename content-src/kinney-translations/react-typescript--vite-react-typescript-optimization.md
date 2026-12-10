@@ -6,11 +6,11 @@ title: "تحسين Vite مع React وTypeScript"
 
 فكّر في Vite كفريق صيانة في سباقات الفورمولا 1 لتطبيق React الخاص بك. إنه سريع بالفعل، لكن مع الضبط الصحيح وإعدادات TypeScript المناسبة، يمكنك جعله يطير حقًا.
 
-## فهم بنية Vite
+## Understanding Vite’s Architecture (فهم بنية Vite)
 
 قبل أن نحسّن، دعنا نفهم كيف تتعامل Vite مع TypeScript وReact بشكل مختلف عن أدوات التجميع التقليدية.
 
-### مقاربة Vite ذات المرحلتين
+### Vite’s Two-Phase Approach (مقاربة Vite ذات المرحلتين)
 
 ```typescript
 // vite.config.ts - Understanding the architecture
@@ -35,11 +35,11 @@ export default defineConfig({
 
 الرؤية الجوهرية: لا تفحص Vite الأنواع أثناء التطوير افتراضيًا. إنها تحوّل TypeScript بإزالة الأنواع، ولهذا هي بهذه السرعة.
 
-## تحسين تجربة التطوير
+## Optimizing Development Experience (تحسين تجربة التطوير)
 
 لنبدأ بجعل التطوير فائق السرعة مع الحفاظ على سلامة الأنواع.
 
-### فحص الأنواع على التوازي
+### Parallel Type Checking (فحص الأنواع على التوازي)
 
 ```typescript
 // vite.config.ts
@@ -80,7 +80,7 @@ export default defineConfig({
 });
 ```
 
-### ملف TSConfig محسّن لـ Vite
+### Optimized TSConfig for Vite (ملف TSConfig محسّن لـ Vite)
 
 ```json
 // tsconfig.json
@@ -129,7 +129,7 @@ export default defineConfig({
 }
 ```
 
-### إعداد Fast Refresh
+### Fast Refresh Configuration (إعداد Fast Refresh)
 
 ```typescript
 // vite.config.ts - Optimized Fast Refresh
@@ -161,11 +161,11 @@ export default defineConfig({
 });
 ```
 
-## تكامل متقدم مع TypeScript
+## Advanced TypeScript Integration (تكامل متقدم مع TypeScript)
 
 لنستفد من TypeScript لتحسينات أفضل في Vite.
 
-### متغيرات بيئة آمنة من حيث الأنواع
+### Type-Safe Environment Variables (متغيرات بيئة آمنة من حيث الأنواع)
 
 ```typescript
 // src/vite-env.d.ts
@@ -204,7 +204,7 @@ export function validateEnv(): void {
 }
 ```
 
-### أنواع الاستيراد الديناميكي
+### Dynamic Import Types (أنواع الاستيراد الديناميكي)
 
 ```typescript
 // src/utils/dynamic-imports.ts
@@ -259,11 +259,11 @@ export function lazyWithErrorBoundary<T extends React.ComponentType<any>>(
 }
 ```
 
-## تحسين بناء الإنتاج
+## Production Build Optimization (تحسين بناء الإنتاج)
 
 حسّن بناءات الإنتاج لديك لأقصى أداء.
 
-### إعداد بناء متقدم
+### Advanced Build Configuration (إعداد بناء متقدم)
 
 ```typescript
 // vite.config.ts - Production optimizations
@@ -369,7 +369,7 @@ export default defineConfig(({ mode }) => ({
 }));
 ```
 
-### تقسيم ذكي للشيفرة
+### Smart Code Splitting (تقسيم ذكي للشيفرة)
 
 ```typescript
 // src/utils/code-splitting.ts
@@ -429,11 +429,11 @@ export const routes: RouteConfig[] = [
 ];
 ```
 
-## تحسين CSS والأصول
+## CSS and Asset Optimization (تحسين CSS والأصول)
 
 حسّن CSS والأصول بدعم من TypeScript.
 
-### وحدات CSS مع TypeScript
+### CSS Modules with TypeScript (وحدات CSS مع TypeScript)
 
 ```typescript
 // vite.config.ts - CSS Modules configuration
@@ -493,7 +493,7 @@ export default styles;
 }
 ```
 
-### تحسين الصور
+### Image Optimization (تحسين الصور)
 
 ```typescript
 // vite.config.ts - Image optimization
@@ -576,11 +576,11 @@ export function ResponsiveImage({
 }
 ```
 
-## مراقبة الأداء
+## Performance Monitoring (مراقبة الأداء)
 
 تتبّع أداء تطبيق Vite الخاص بك وحسّنه.
 
-### تحليل زمن البناء
+### Build Time Analysis (تحليل زمن البناء)
 
 ```typescript
 // vite-plugin-build-time.ts
@@ -645,7 +645,7 @@ export function buildTimeAnalysis(): Plugin {
 }
 ```
 
-### مراقبة أداء وقت التشغيل
+### Runtime Performance Monitoring (مراقبة أداء وقت التشغيل)
 
 ```typescript
 // src/utils/performance-monitor.ts
@@ -748,11 +748,11 @@ export function usePerformanceMonitor() {
 }
 ```
 
-## إضافات Vite المتقدمة
+## Advanced Vite Plugins (إضافات Vite المتقدمة)
 
 أنشئ إضافات Vite خاصة بك بـ TypeScript من أجل تحسينات محددة.
 
-### إضافة الاستيراد التلقائي
+### Auto Import Plugin (إضافة الاستيراد التلقائي)
 
 ```typescript
 // vite-plugin-auto-import.ts
@@ -842,7 +842,7 @@ export default defineConfig({
 });
 ```
 
-### تحسين مكتبة المكوّنات
+### Component Library Optimization (تحسين مكتبة المكوّنات)
 
 ```typescript
 // vite-plugin-component-lib.ts
@@ -881,11 +881,11 @@ export function componentLibrary(config: ComponentLibConfig): Plugin {
 }
 ```
 
-## تحسين سير عمل التطوير
+## Development Workflow Optimization (تحسين سير عمل التطوير)
 
 حسّن سير عمل تطويرك مع Vite وTypeScript.
 
-### إعداد تطبيق متعدد الصفحات
+### Multi-Page Application Setup (إعداد تطبيق متعدد الصفحات)
 
 ```typescript
 // vite.config.ts - Multi-page app
@@ -927,7 +927,7 @@ const pages: Record<string, PageConfig> = {
 };
 ```
 
-### أنواع الاستبدال الساخن للوحدات
+### Hot Module Replacement Types (أنواع الاستبدال الساخن للوحدات)
 
 ```typescript
 // src/types/hmr.d.ts
@@ -963,11 +963,11 @@ export function HMRComponent() {
 }
 ```
 
-## النشر إلى الإنتاج
+## Production Deployment (النشر إلى الإنتاج)
 
 انشر تطبيق Vite المحسّن لديك بثقة.
 
-### إعداد Docker
+### Docker Configuration (إعداد Docker)
 
 ```dockerfile
 # Dockerfile - Multi-stage build for Vite app
@@ -1005,7 +1005,7 @@ EXPOSE 80
 CMD ["nginx", "-g", "daemon off;"]
 ```
 
-### تحسين التكامل والنشر المستمر
+### CI/CD Optimization (تحسين التكامل والنشر المستمر)
 
 ```yaml
 # .github/workflows/deploy.yml
@@ -1047,7 +1047,7 @@ jobs:
           path: dist/
 ```
 
-## المراقبة والتحليلات
+## Monitoring and Analytics (المراقبة والتحليلات)
 
 تتبّع أداء تطبيق Vite الخاص بك في الإنتاج.
 
@@ -1101,7 +1101,7 @@ if (import.meta.env.PROD) {
 }
 ```
 
-## خلاصة
+## Wrapping Up (خلاصة)
 
 تحسين Vite مع React وTypeScript ليس مجرد جعل البناءات أسرع — إنه خلق تجربة تطوير سلسة إلى حد تنسى فيه أنك تستخدم أداة بناء أصلًا. من فحص الأنواع على التوازي إلى تقسيم الشيفرة الذكي، كل تحسين يتراكم مع غيره ليصنع تجربة تطوير وإنتاج فائقة السرعة.
 

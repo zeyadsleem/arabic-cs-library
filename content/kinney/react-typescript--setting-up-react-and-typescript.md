@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/setting-up-react-and-t
 
 في هذا الدليل، سنبني مشروع React 19 + TypeScript من الصفر، مغطّين كل شيء من ضبط `tsconfig.json` إلى أنماط المكوّنات التي ستجعلك تشكر نفسك لاحقًا.
 
-## تهيئة بيئة التطوير
+## Setting Up Your Development Environment (تهيئة بيئة التطوير)
 
 قبل أن نغوص في الأمور الممتعة، لنتأكّد من أن الأدوات الصحيحة مثبّتة. ستحتاج إلى Node.js 18 أو أحدث — هذا ما يتطلبه React 19 — وإلى مدير الحزم المفضّل لديك. سأستخدم `npm` في الأمثلة، لكنك حرّ أن تستبدل به `yarn` أو `pnpm` أو `bun`.
 
@@ -40,7 +40,7 @@ npm install -D typescript @types/react @types/react-dom @types/node
 npm install -D vite @vitejs/plugin-react
 ```
 
-## ضبط TypeScript لـ React
+## Configuring TypeScript for React (ضبط TypeScript لـ React)
 
 ملف `tsconfig.json` هو موضع السحر. يُدخل React 19 بعض التغييرات التي تؤثر في كيفية ضبط TypeScript، ولا سيما حول بيئة تشغيل JSX الجديدة وفحص الأنواع المحسّن.
 
@@ -308,13 +308,13 @@ rules: {
 
 بينما يتولّى ESLint جودة الشيفرة، يتولّى Prettier التنسيق. يعملان معًا بشكل ممتاز عند ضبطهما بشكل صحيح.
 
-### التثبيت
+### Installation (التثبيت)
 
 ```bash
 npm install -D prettier eslint-config-prettier
 ```
 
-### ضبط Prettier
+### Prettier Configuration (ضبط Prettier)
 
 أنشئ ملف `.prettierrc.json`:
 
@@ -342,11 +342,11 @@ coverage
 *.min.js
 ```
 
-### التكامل مع ESLint
+### Integrating with ESLint (التكامل مع ESLint)
 
 لتجنّب التعارضات بين ESLint و Prettier، أضف `eslint-config-prettier` إلى ضبط ESLint الخاص بك. هذا يعطّل قواعد ESLint التي تتعارض مع تنسيق Prettier.
 
-## سكربتات الحزمة
+## Package Scripts (سكربتات الحزمة)
 
 أضف هذه السكربتات إلى ملف `package.json` الخاص بك لتحصل على سير عمل تطوير سلس:
 
@@ -375,7 +375,7 @@ coverage
 }
 ```
 
-### سير عمل التطوير
+### Development Workflow (سير عمل التطوير)
 
 أثناء التطوير، شغّل هذه في طرفيات منفصلة للحصول على أفضل تجربة:
 
@@ -397,9 +397,9 @@ npm run check-all
 npm run fix-all
 ```
 
-## أمثلة إعدادات من العالم الحقيقي
+## Real-World Configuration Examples (أمثلة إعدادات من العالم الحقيقي)
 
-### الإعداد الصارم (المؤسسات والفرق الكبيرة)
+### Strict Configuration (Enterprise/Large Teams) (الإعداد الصارم (المؤسسات والفرق الكبيرة))
 
 ```javascript
 rules: {
@@ -422,7 +422,7 @@ rules: {
 }
 ```
 
-### الإعداد المتوازن (أغلب المشاريع)
+### Balanced Configuration (Most Projects) (الإعداد المتوازن (أغلب المشاريع))
 
 ```javascript
 rules: {
@@ -437,7 +437,7 @@ rules: {
 }
 ```
 
-### الإعداد الأدنى (النماذج الأولية والمشاريع الصغيرة)
+### Minimal Configuration (Prototypes/Small Projects) (الإعداد الأدنى (النماذج الأولية والمشاريع الصغيرة))
 
 ```javascript
 rules: {
@@ -448,7 +448,7 @@ rules: {
 }
 ```
 
-## الأخطاء الشائعة
+## Common Pitfalls (الأخطاء الشائعة)
 
 1. **لا تعطّل `rules-of-hooks`**: قد يسبّب هذا سلوكًا غير متوقّع لـ React.
 2. **كن حذرًا مع `exhaustive-deps`**: إنه مزعج لكنه *عادةً* صحيح.
@@ -460,7 +460,7 @@ rules: {
 >
 > يمكنك الاطّلاع على تلك القائمة [هنا](https://stevekinney.com/courses/react-typescript/typescript-react-eslint-rules).
 
-## سكربتات `package,json`
+## `package,json` Scripts (سكربتات `package,json`)
 
 أضف هذه السكربتات إلى ملف `package.json` الخاص بك:
 
@@ -473,7 +473,7 @@ rules: {
 }
 ```
 
-## بعض أفضل الممارسات الأخرى
+## Some Other Best Practices (بعض أفضل الممارسات الأخرى)
 
 لفحص أنواع أكثر صرامة، فعّل القواعد المدركة للأنواع بإضافة ضبط المشروع:
 
@@ -513,7 +513,7 @@ rules: {
 }
 ```
 
-## اختياري: تهيئة Visual Studio Code و/أو Cursor
+## Optional: Setting Up Visual Studio Code and/or Cursor (اختياري: تهيئة Visual Studio Code و/أو Cursor)
 
 إن كنت تستخدم Visual Studio Code أو Cursor، فقد ترغب في تثبيت [امتداد ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint).
 
@@ -526,7 +526,7 @@ rules: {
 }
 ```
 
-## اختياري: تهيئة خطّافات ما قبل الإيداع
+## Optional: Setting Up Pre-Commit Hooks (اختياري: تهيئة خطّافات ما قبل الإيداع)
 
 استخدم Husky و lint-staged لفرض الفحص قبل الإيداعات:
 

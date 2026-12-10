@@ -6,7 +6,7 @@ title: "`forwardRef` و`memo` و`displayName`"
 
 بنهاية هذا الدليل، ستعرف كيف تركّب هذه الـ APIs دون أن تفقد أمان الأنواع، وكيف تُبقي أدوات التطوير (DevTools) مقروءة، وكيف تتجنّب المزالق الشائعة التي تجعل المطورين الآخرين يتساءلون عن قراراتك في الحياة.
 
-## مشكلة المكوّنات من الرتبة العليا (Higher-Order Components) مع TypeScript
+## The Problem with Higher-Order Components and TypeScript (مشكلة المكوّنات من الرتبة العليا (Higher-Order Components) مع TypeScript)
 
 إليك ما يحدث عادةً عندما تحاول تركيب هذه الـ APIs:
 
@@ -28,7 +28,7 @@ const MyComponent = memo(
 
 لنعالج هذه المشكلات واحدة تلو الأخرى.
 
-## فهم `forwardRef` مع TypeScript
+## Understanding forwardRef with TypeScript (فهم `forwardRef` مع TypeScript)
 
 يتيح لك `forwardRef` تمرير المراجع عبر مكوّنك إلى عناصر DOM أو إلى المكوّنات الأبناء. ومع TypeScript، عليك أن تكون صريحًا بشأن نوع المرجع الذي تمرّره.
 
@@ -54,7 +54,7 @@ const Input = forwardRef<HTMLInputElement, InputProps>(({ label, ...props }, ref
 >
 > استخدم `ComponentPropsWithoutRef<'input'>` بدلًا من `HTMLProps<HTMLInputElement>` للحصول على أنواع الخصائص الصحيحة مع استبعاد خاصية `ref` (لأن `forwardRef` يتولّى ذلك).
 
-### المكوّنات العامة مع `forwardRef`
+### Generic Components with forwardRef (المكوّنات العامة مع `forwardRef`)
 
 تصبح الأمور أكثر تعقيدًا حين تريد مكوّنات عامة (generic components):
 
@@ -79,7 +79,7 @@ const List = forwardRef(
 
 هذا التأكيد على النوع (type assertion) في النهاية ضروري لأن `forwardRef` لا يتعامل بلطف مع الدوال العامة. إنه مطوّل، لكنه يحفظ واجهتك العامة.
 
-## `memo`: متى تستخدمه وكيف
+## `memo`: When and How to Use It (`memo`: متى تستخدمه وكيف)
 
 يمنع `React.memo` التصييرات غير الضرورية عبر تذكير مكوّنك (memoizing). وهو مكافئ React لـ `PureComponent` في حالة مكوّنات الدوال.
 
@@ -106,7 +106,7 @@ const UserCard = memo<UserCardProps>(({ name, email, avatar }) => (
 
 غالبًا يستطيع TypeScript استنتاج نوع الخصائص من مكوّنك، لكن التوضيح الصريح يساعد مع أنواع الخصائص المعقّدة.
 
-### دوال المقارنة المخصّصة
+### Custom Comparison Functions (دوال المقارنة المخصّصة)
 
 أحيانًا تحتاج إلى منطق مخصّص لتحديد ما إذا كانت الخصائص قد تغيّرت:
 
@@ -144,7 +144,7 @@ const ExpensiveComponent = memo<ExpensiveComponentProps>(
 >
 > كن حذرًا مع دوال المقارنة المخصّصة. فهي تعمل عند كل تصيير، ويمكن أن تتحوّل إلى اختناقات أداء إذا كانت معقّدة أكثر من اللازم. كما أن تجاهل خصائص الدوال (مثل `onUpdate` أعلاه) قد يؤدي إلى إغلاقات قديمة (stale closures).
 
-## `displayName`: جعل أدوات التطوير مقروءة
+## `displayName`: Making DevTools Readable (`displayName`: جعل أدوات التطوير مقروءة)
 
 `displayName` أمر حاسم لأغراض التنقيح. من دونه، تعرض أدوات التطوير أسماء عامة تجعل التنقيح كابوسًا.
 
@@ -178,7 +178,7 @@ const ComplexButton = memo(
 ComplexButton.displayName = 'memo(forwardRef(Button))';
 ```
 
-## التركيب الصحيح لـ `forwardRef` و`memo`
+## Composing `forwardRef` and `memo` Correctly (التركيب الصحيح لـ `forwardRef` و`memo`)
 
 الآن لنجمع كل ذلك معًا. إليك النمط الذي يعمل بثبات:
 
@@ -221,7 +221,7 @@ export { Button };
 - ✅ تحسينًا للأداء
 - ✅ شيفرة نظيفة وقابلة للصيانة
 
-### المكوّنات العامة مع كلتا الـ APIين
+### Generic Components with Both APIs (المكوّنات العامة مع كلتا الـ APIين)
 
 بالنسبة إلى المكوّنات العامة، النمط مشابه لكنه يتطلّب تلك «رقصة» التأكيد على النوع:
 
@@ -270,9 +270,9 @@ export { Select };
 
 التأكيد المزدوج على النوع (`memo(SelectBase) as typeof SelectBase`) يحفظ التوقيع العام عبر غلاف `memo`.
 
-## المزالق الشائعة والحلول
+## Common Pitfalls and Solutions (المزالق الشائعة والحلول)
 
-### المزالق 1: ترتيب خاطئ في التركيب
+### Pitfall 1: Wrong Order of Composition (المزالق 1: ترتيب خاطئ في التركيب)
 
 ```typescript
 // ❌ Wrong: memo wrapping forwardRef loses ref forwarding
@@ -284,7 +284,7 @@ const GoodComponent = memo(
 );
 ```
 
-### المزالق 2: أسماء العرض المفقودة
+### Pitfall 2: Missing Display Names (المزالق 2: أسماء العرض المفقودة)
 
 ```typescript
 // ❌ DevTools will show "ForwardRef" or "Anonymous"
@@ -295,7 +295,7 @@ const MyComponent = memo(forwardRef((props, ref) => <div />));
 MyComponent.displayName = 'MyComponent';
 ```
 
-### المزالق 3: الإفراط في استخدام `memo`
+### Pitfall 3: Over-memoizing (المزالق 3: الإفراط في استخدام `memo`)
 
 ```typescript
 // ❌ Don't memo components that always receive new props
@@ -312,7 +312,7 @@ const JustAButton = ({ onClick }: { onClick: () => void }) => (
 );
 ```
 
-### المزالق 4: نسيان `useCallback` مع `memo`
+### Pitfall 4: Forgetting `useCallback` with `memo` (المزالق 4: نسيان `useCallback` مع `memo`)
 
 ```typescript
 // ❌ memo is useless because handleClick changes every render
@@ -334,7 +334,7 @@ const Parent = () => {
 };
 ```
 
-## مثال من العالم الحقيقي: مكوّن إدخال قابل لإعادة الاستخدام
+## Real-World Example: A Reusable Input Component (مثال من العالم الحقيقي: مكوّن إدخال قابل لإعادة الاستخدام)
 
 لنبنِ مكوّن إدخال شاملًا يوضّح كل هذه المفاهيم:
 
@@ -394,9 +394,9 @@ export { Input };
 - **آمن الأنواع**: دعم كامل من TypeScript بأنواع خصائص صحيحة
 - **قابل للتنقيح**: أسماء عرض واضحة في أدوات التطوير
 
-## أنماط الاستخدام وأفضل الممارسات
+## Usage Patterns and Best Practices (أنماط الاستخدام وأفضل الممارسات)
 
-### متى تستخدم كل API
+### When to Use Each API (متى تستخدم كل API)
 
 **`forwardRef`**:
 
@@ -420,7 +420,7 @@ export { Input };
 - ✅ مكتبات المكوّنات (لتحسين تجربة المطوّر)
 - ❌ المكوّنات البسيطة بلا HOCs (يستنتج React الاسم من الدالة)
 
-### اعتبارات الأداء
+### Performance Considerations (اعتبارات الأداء)
 
 تذكّر أن `memo` و`forwardRef` كلاهما يضيف الحمل الضئيل:
 
@@ -441,7 +441,7 @@ const SimpleDiv = memo(
 );
 ```
 
-## التنقيح وأدوات التطوير
+## Debugging and DevTools (التنقيح وأدوات التطوير)
 
 مع الاستخدام الصحيح لـ `displayName`، تبدو شجرة مكوّناتك هكذا:
 
@@ -467,7 +467,7 @@ App
 
 خمّن أيّهما أسهل في التنقيح عند الساعة الثانية فجرًا؟
 
-## خاتمة
+## Final Thoughts (خاتمة)
 
 `forwardRef` و`memo` و`displayName` أدوات قويّة، لكنها سهلة إساءة الاستخدام أيضًا. والمفتاح هو فهم متى تقدّم كل منها قيمة:
 

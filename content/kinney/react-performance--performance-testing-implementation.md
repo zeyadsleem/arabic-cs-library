@@ -6,9 +6,9 @@ source: "https://stevekinney.com/courses/react-performance/performance-testing-i
 
 يغطّي دليل التنفيذ هذا تقنيات متقدّمة لاختبار الأداء، من بينها اختبار الأداء من طرف إلى طرف، وتكامل Lighthouse CI، والمراقبة المستمرة، والكشف الآلي عن انحدارات الأداء في تطبيقات React الإنتاجية.
 
-## اختبار الأداء من طرف إلى طرف
+## End-to-End Performance Testing (اختبار الأداء من طرف إلى طرف)
 
-### تكامل Lighthouse CI
+### Lighthouse CI Integration (تكامل Lighthouse CI)
 
 ```typescript
 // lighthouse-ci.config.js
@@ -181,7 +181,7 @@ class PerformanceTestSuite {
 }
 ```
 
-### مجموعة اختبارات أداء مخصّصة
+### Custom Performance Test Suite (مجموعة اختبارات أداء مخصّصة)
 
 ```typescript
 // Custom E2E performance testing with Playwright
@@ -359,9 +359,9 @@ test.describe('Performance Tests', () => {
 });
 ```
 
-## المراقبة المستمرة للأداء
+## Continuous Performance Monitoring (المراقبة المستمرة للأداء)
 
-### كشف انحدارات الأداء
+### Performance Regression Detection (كشف انحدارات الأداء)
 
 ```typescript
 // Automated performance regression detection
@@ -522,9 +522,9 @@ jobs:
 `;
 ```
 
-## أفضل ممارسات اختبار الأداء
+## Performance Testing Best Practices (أفضل ممارسات اختبار الأداء)
 
-### إدارة بيانات الاختبار
+### Test Data Management (إدارة بيانات الاختبار)
 
 ```typescript
 // Performance test data management

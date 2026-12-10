@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/production-performanc
 
 تسدّ المراقبة الحقيقية للمستخدمين (RUM) الفجوة بين الاختبارات الاصطناعية وتجربة المستخدم الفعلية. فهي تلتقط بيانات الأداء من مستخدمين حقيقيين عبر أجهزة حقيقية، وشبكات حقيقية، وأنماط استخدام حقيقية. وتكشف هذه البيانات مشكلات أداء تفوت الاختبارات الاصطناعية: عربة التسوّق البطيئة فقط حين تحتوي أكثر من 50 عنصرًا، أو البحث الذي يتدهور مع المستخدمين المتزامنين، أو علّة iOS التي لا تصيب إلا Safari 14.1.
 
-## فهم المراقبة الحقيقية للمستخدمين (RUM)
+## Understanding Real User Monitoring (RUM) (فهم المراقبة الحقيقية للمستخدمين (RUM))
 
 تجمع المراقبة الحقيقية للمستخدمين مقاييس الأداء من جلسات مستخدمين فعلية، وتقدّم لك رؤى حول كيفية أداء تطبيق React لديك في العالم الحقيقي:
 
@@ -57,9 +57,9 @@ interface RUMData {
 
 وبخلاف المراقبة الاصطناعية التي تعمل في بيئات مضبوطة، تلتقط المراقبة الحقيقية للمستخدمين فوضى الاستخدام في العالم الواقعي: مستخدمون على شبكات بطيئة، وأجهزة قديمة، مع إضافات للمتصفح، وبرامج مكافحة فيروسات، وعشرات من علامات التبويب الأخرى المفتوحة.
 
-## تنفيذ مراقبة مؤشرات الويب الأساسية
+## Implementing Core Web Vitals Monitoring (تنفيذ مراقبة مؤشرات الويب الأساسية)
 
-### دمج مكتبة Web Vitals
+### Web Vitals Library Integration (دمج مكتبة Web Vitals)
 
 ```typescript
 // rum/web-vitals-collector.ts
@@ -251,7 +251,7 @@ const webVitalsCollector = new WebVitalsCollector({
 });
 ```
 
-### مراقبة الأداء الخاصة بـ React
+### React-Specific Performance Monitoring (مراقبة الأداء الخاصة بـ React)
 
 ```typescript
 // rum/react-performance-monitor.ts
@@ -454,7 +454,7 @@ function usePerformanceMonitoring(componentName: string) {
 }
 ```
 
-## الربط بين الأخطاء والأداء
+## Error and Performance Correlation (الربط بين الأخطاء والأداء)
 
 ```typescript
 // rum/error-performance-correlator.ts
@@ -634,7 +634,7 @@ class PerformanceAwareErrorBoundary extends React.Component<
 }
 ```
 
-## نظام التنبيهات على الأداء
+## Performance Alerting System (نظام التنبيهات على الأداء)
 
 ```typescript
 // rum/performance-alerting.ts
@@ -828,7 +828,7 @@ if (process.env.NODE_ENV === 'development') {
 }
 ```
 
-## الدمج مع التحليلات
+## Analytics Integration (الدمج مع التحليلات)
 
 ```typescript
 // rum/analytics-integration.ts
@@ -989,7 +989,7 @@ const performanceAnalytics = new PerformanceAnalytics({
 });
 ```
 
-## لوحة المعلومات والتقارير
+## Dashboard and Reporting (لوحة المعلومات والتقارير)
 
 ```typescript
 // rum/performance-dashboard.ts

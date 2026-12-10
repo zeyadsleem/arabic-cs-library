@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/react-performance/gpu-acceleration-patt
 
 لنستكشف كيفية تفريغ العمل إلى GPU، من تحويلات CSS البسيطة إلى التصوّرات المدعومة بـ WebGL، ونحوّل تطبيق React لديك إلى آلة أداء معجّلة عتاديًا.
 
-## فهم تسريع GPU
+## Understanding GPU Acceleration (فهم تسريع GPU)
 
 تتفوّق GPU في العمليات المتوازية — أي فعل الشيء نفسه على كميات كبيرة من البيانات في آن واحد:
 
@@ -43,11 +43,11 @@ function gpuProcess(pixels: Pixel[]): void {
 }
 ```
 
-## تسريع GPU عبر CSS
+## CSS GPU Acceleration (تسريع GPU عبر CSS)
 
 أسهل طريقة للاستفادة من GPU في React هي عبر تحويلات CSS:
 
-### الخصائص المعجّلة عتاديًا
+### Hardware-Accelerated Properties (الخصائص المعجّلة عتاديًا)
 
 ```typescript
 // ❌ Triggers layout and paint - runs on CPU
@@ -100,7 +100,7 @@ const GPUAnimation: React.FC = () => {
 };
 ```
 
-### إنشاء طبقات لـ GPU
+### Creating Layers for GPU (إنشاء طبقات لـ GPU)
 
 أجبر العناصر على الانتقال إلى طبقات GPU منفصلة:
 
@@ -125,7 +125,7 @@ const ComplexComponent: React.FC = () => {
 };
 ```
 
-### تحسين React Spring لأجل GPU
+### Optimizing React Spring for GPU (تحسين React Spring لأجل GPU)
 
 هيّئ حركات React Spring لتسريع GPU:
 
@@ -161,11 +161,11 @@ const GoodSpring: React.FC = () => {
 };
 ```
 
-## التكامل مع WebGL في React
+## WebGL Integration with React (التكامل مع WebGL في React)
 
 للحسابات الجدّية على GPU، يُعدّ WebGL بوابتك:
 
-### التكامل الأساسي مع Three.js
+### Basic Three.js Integration (التكامل الأساسي مع Three.js)
 
 ```typescript
 import { Canvas, useFrame } from '@react-three/fiber';
@@ -232,7 +232,7 @@ const GPUParticles: React.FC = () => {
 };
 ```
 
-### تظليلات مخصّصة للحساب
+### Custom Shaders for Computation (تظليلات مخصّصة للحساب)
 
 استخدم تظليلات (shaders) GPU للحسابات المعقّدة:
 
@@ -417,7 +417,7 @@ const useWebGPUCompute = (shaderCode: string) => {
 };
 ```
 
-## تصوّر البيانات المعجّل بـ GPU
+## GPU-Accelerated Data Visualization (تصوّر البيانات المعجّل بـ GPU)
 
 صيّر مجموعات بيانات ضخمة باستخدام GPU:
 
@@ -484,7 +484,7 @@ const GPUScatterPlot: React.FC<{ data: DataPoint[] }> = ({ data }) => {
 };
 ```
 
-## إدارة ذاكرة GPU
+## GPU Memory Management (إدارة ذاكرة GPU)
 
 إدارة ذاكرة GPU أمر بالغ الأهمية للأداء:
 
@@ -587,7 +587,7 @@ const useGPUResources = () => {
 };
 ```
 
-## مراقبة الأداء
+## Performance Monitoring (مراقبة الأداء)
 
 تتبّع مقاييس أداء GPU:
 
@@ -677,7 +677,7 @@ const GPUStatsOverlay: React.FC<{ monitor: GPUPerformanceMonitor }> = ({ monitor
 };
 ```
 
-## المعالجة الهجينة بين CPU وGPU
+## Hybrid CPU/GPU Processing (المعالجة الهجينة بين CPU وGPU)
 
 وازن العمل بين CPU وGPU:
 
@@ -737,9 +737,9 @@ class HybridProcessor {
 }
 ```
 
-## تحسين أداء الحركات
+## Animation Performance Optimization (تحسين أداء الحركات)
 
-### إدارة خاصية will-change
+### Will-Change Property Management (إدارة خاصية will-change)
 
 تشير خاصية `will-change` في CSS إلى المتصفح بالخصائص المرجّح أن تتغيّر، ما يتيح له التحسين مسبقًا:
 
@@ -759,7 +759,7 @@ class HybridProcessor {
 >
 > قد يُضرّ الإفراط في استخدام `will-change` بالأداء عبر إنشاء عدد كبير جدًا من طبقات GPU. لا تطبّقه إلا على العناصر التي توشك على الحركة، وأزله عند الانتهاء.
 
-### محفّزات التسريع العتادي
+### Hardware Acceleration Triggers (محفّزات التسريع العتادي)
 
 أجبر تسريع GPU للحصول على حركات أكثر سلاسة:
 
@@ -784,7 +784,7 @@ class HybridProcessor {
 }
 ```
 
-### إدارة طبقات التركيب
+### Compositing Layer Management (إدارة طبقات التركيب)
 
 فهم ما ينشئ طبقات تركيب جديدة:
 
@@ -809,7 +809,7 @@ function checkLayerCount(): void {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best Practices Checklist (قائمة أفضل الممارسات)
 
 ✅ **استخدم تحويلات CSS للحركات:**
 

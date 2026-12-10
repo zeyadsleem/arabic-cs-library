@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/mirror-dom-props"
 
 وهنا يأتي `ComponentPropsWithoutRef` — نوع أدوات في React يمنحك جميع خصائص عنصر أصلي دون فوضى المراجع. وكأنك حصلت على تذكرة دعوة VIP إلى وليمة خصائص DOM مع إبقاء TypeScript راضيًا وإكمالك التلقائي سريعًا.
 
-## المشكلة: تمرير الخصائص يدويًا
+## The Problem: Manual Prop Forwarding (المشكلة: تمرير الخصائص يدويًا)
 
 لنبدأ بالمنهج الشائع الذي يجعل حياة الجميع أصعب:
 
@@ -48,7 +48,7 @@ function Button({ children, onClick, disabled, type, className, style }: ButtonP
 - **انزياح الأنواع**: قد لا تتطابق خصائصك المخصّصة مع سلوك عنصر DOM الفعلي
 - **بلا إكمال تلقائي**: لا يحصل المستخدمون على IntelliSense لخصائص HTML القياسية
 
-## الحل: ComponentPropsWithoutRef
+## The Solution: ComponentPropsWithoutRef (الحل: ComponentPropsWithoutRef)
 
 `ComponentPropsWithoutRef` هو نوع أدوات يستخرج جميع الخصائص من نوع عنصر HTML معيّن، بطرح خاصية `ref` (التي سنتعامل معها على حدة عند الحاجة):
 
@@ -88,7 +88,7 @@ function Button({ variant = 'primary', size = 'md', className, ...props }: Butto
 </Button>
 ```
 
-## فهم سحر الأنواع
+## Understanding the Type Magic (فهم سحر الأنواع)
 
 لنُطل على الآلية الداخلية لفهم ما يقدّمه `ComponentPropsWithoutRef` فعليًا:
 
@@ -112,7 +112,7 @@ type ButtonElementProps = {
 
 الجميل في الأمر أنك لا تحتاج إلى معرفة هذه القائمة أو صيانتها — تتولّى تعريفات أنواع React ذلك نيابةً عنك، وتبقى محدَّثة مع معايير الويب.
 
-## العمل مع عناصر HTML مختلفة
+## Working with Different HTML Elements (العمل مع عناصر HTML مختلفة)
 
 يعمل `ComponentPropsWithoutRef` مع أي عنصر HTML. ما عليك سوى تغيير السلسلة الحرفية:
 
@@ -152,7 +152,7 @@ function Card({ title, actions, children, className, ...props }: CardProps) {
 }
 ```
 
-## التعامل بأناقة مع تعارض الخصائص
+## Handling Prop Conflicts Gracefully (التعامل بأناقة مع تعارض الخصائص)
 
 أحيانًا قد تتعارض خصائصك المخصّصة مع خصائص DOM الأصلية. إليك كيفية التعامل مع ذلك:
 
@@ -197,7 +197,7 @@ function CustomButton({ onClick, buttonType, ...props }: CustomButtonProps) {
 }
 ```
 
-## إضافة دعم `forwardRef`
+## Adding forwardRef Support (إضافة دعم `forwardRef`)
 
 حين تحتاج إلى تمرير المراجع، اجمع بين `ComponentPropsWithoutRef` و`forwardRef`:
 
@@ -241,7 +241,7 @@ function App() {
 }
 ```
 
-## مثال من العالم الحقيقي: بناء مكوّن رابط
+## Real-World Example: Building a Link Component (مثال من العالم الحقيقي: بناء مكوّن رابط)
 
 إليك مثالًا شاملًا يوضّح `ComponentPropsWithoutRef` في العمل:
 
@@ -300,7 +300,7 @@ Link.displayName = 'Link';
 </Link>
 ```
 
-## النمط المتقدّم: المكوّنات متعددة الأشكال
+## Advanced Pattern: Polymorphic Components (النمط المتقدّم: المكوّنات متعددة الأشكال)
 
 لأقصى قدر من المرونة، يمكنك إنشاء مكوّنات قادرة على التصيير كعناصر HTML مختلفة:
 
@@ -341,9 +341,9 @@ const PolymorphicComponent = forwardRef(
 >
 > المكوّنات متعددة الأشكال قويّة لكنها معقّدة. استخدمها باعتدال — معظم المكوّنات تعمل بشكل أفضل مع نوع عنصر ثابت.
 
-## الأنماط الشائعة وأفضل الممارسات
+## Common Patterns and Best Practices (الأنماط الشائعة وأفضل الممارسات)
 
-### النمط 1: مكوّن الغلاف
+### Pattern 1: The Wrapper Component (النمط 1: مكوّن الغلاف)
 
 مثالي لإضافة التنسيق أو السلوك إلى العناصر الأصلية:
 
@@ -357,7 +357,7 @@ function StyledInput({ variant = 'outline', className, ...props }: StyledInputPr
 }
 ```
 
-### النمط 2: المكوّن المحسَّن
+### Pattern 2: The Enhanced Component (النمط 2: المكوّن المحسَّن)
 
 إضافة وظائف مع الحفاظ على الواجهة الأصلية:
 
@@ -389,7 +389,7 @@ function AutoResizeTextarea({
 }
 ```
 
-### النمط 3: المكوّن المركّب
+### Pattern 3: The Compound Component (النمط 3: المكوّن المركّب)
 
 بناء مكوّنات معقّدة من مكوّنات بسيطة:
 
@@ -419,7 +419,7 @@ function FormField({ label, error, required, children, className, ...props }: Fo
 </FormField>;
 ```
 
-## اعتبارات الأداء
+## Performance Considerations (اعتبارات الأداء)
 
 `ComponentPropsWithoutRef` له كلفة تشغيل ضئيلة لأنه مجرّد بنية على مستوى الأنواع. لكن هناك بعض الأمور التي ينبغي مراعاتها:
 
@@ -437,7 +437,7 @@ function Button(props: ButtonProps) {
 }
 ```
 
-## نصائح التنقيح
+## Debugging Tips (نصائح التنقيح)
 
 حين تسوء الأمور مع أنواع الخصائص، تساعدك هذه الأنماط على التنقيح:
 
@@ -457,11 +457,11 @@ const MyButton = ((props) => {
 }) satisfies React.FC<ComponentPropsWithoutRef<'button'>>;
 ```
 
-## ترسانة أنواع DOM في React
+## React’s DOM Utility Types Arsenal (ترسانة أنواع DOM في React)
 
 في حين أن `ComponentPropsWithoutRef` هو خيارك الأول في معظم الحالات، يوفّر React مجموعة من أدوات ربط DOM أكثر تخصّصًا. وفهم متى ولماذا تستخدم كل واحدة منها سيرفع مستواك في TypeScript.
 
-### مقارنة بين HTMLAttributes وHTMLProps وAllHTMLAttributes
+### HTMLAttributes vs HTMLProps vs AllHTMLAttributes (مقارنة بين HTMLAttributes وHTMLProps وAllHTMLAttributes)
 
 توفّر هذه الأنواع مستويات مختلفة من دعم خصائص HTML، ولكل منها حالات استخدام محدّدة:
 
@@ -647,7 +647,7 @@ function Polymorphic<T extends keyof JSX.IntrinsicElements = 'div'>({
 <Polymorphic as="input" type="text" value="test" />
 ```
 
-### اختيار النوع الصحيح: مصفوفة قرار
+### Choosing the Right Type: A Decision Matrix (اختيار النوع الصحيح: مصفوفة قرار)
 
 إليك متى تستخدم كل نوع من أنواع DOM المساعدة:
 
@@ -677,7 +677,7 @@ type ButtonOrLinkProps =
   ({ as: 'button' } & JSX.IntrinsicElements['button']) | ({ as: 'a' } & JSX.IntrinsicElements['a']);
 ```
 
-### مثال من العالم الحقيقي: بناء نظام حقول للنماذج
+### Real-World Example: Building a Form Field System (مثال من العالم الحقيقي: بناء نظام حقول للنماذج)
 
 لنرَ كيف تعمل هذه الأنواع معًا في نظام نماذج حقيقي:
 
@@ -753,7 +753,7 @@ function SelectField<T extends string | number>({
 }
 ```
 
-### اعتبارات الأداء وحجم الحزمة
+### Performance and Bundle Size Considerations (اعتبارات الأداء وحجم الحزمة)
 
 هذه الأنواع المساعدة مجرّدات وقت التصريف (compile-time) بلا أي حمل على وقت التشغيل:
 
@@ -768,7 +768,7 @@ const props3: JSX.IntrinsicElements['button'] = { onClick: () => {} };
 
 الاختيار بينها يتعلق تجربة المطوّر وأمان الأنواع، لا الأداء.
 
-## استراتيجية الترحيل
+## Migration Strategy (استراتيجية الترحيل)
 
 هل تنتقل من الخصائص اليدوية إلى `ComponentPropsWithoutRef`؟ إليك منهجًا آمنًا:
 
@@ -795,7 +795,7 @@ function Button({ variant = 'primary', className, ...props }: ButtonProps) {
 
 هذا النهج متوافق مع الإصدارات السابقة ويمنحك فورًا الوصول إلى جميع الخصائص الأصلية.
 
-## إلى الأمام
+## Looking Forward (إلى الأمام)
 
 `ComponentPropsWithoutRef` هو الأساس لبناء مكوّنات متينة وقابلة لإعادة الاستخدام تبدو طبيعية الاستخدام. فهو يزيل الاحتكاك بين مكوّناتك المخصّصة وDOM الأصلي، ويمنح المطوّرين كامل قوة خصائص HTML مع فوائد منطقك المخصّص.
 
@@ -805,7 +805,7 @@ function Button({ variant = 'primary', className, ...props }: ButtonProps) {
 
 **التالي**: سنستكشف أنماط خصائص متقدّمة، بما في ذلك render props والمكوّنات المركّبة وتركيب معالِج الأحداث (event handlers) التي تعمل بسلاسة مع أساس خصائص DOM الذي أسّسناه هنا.
 
-## زر مُنمَّط بـ `as` ومراجع آمنة
+## Typed Button with `as` and Safe Refs (زر مُنمَّط بـ `as` ومراجع آمنة)
 
 ابنِ زرًّا واحدًا `Button` يحاكي الخصائص الأصلية، ويدعم `as="a" | "button"`، ويمرّر المراجع بأنواع صحيحة.
 

@@ -145,3 +145,48 @@ const answer = 42;
   );
   assert.deepEqual(problems, []);
 });
+
+test('a page whose prose is English still fails', () => {
+  const english = Array.from(
+    { length: 6 },
+    (_, i) =>
+      `Paragraph ${i + 1} explains the idea in enough English words to compare lengths, keeps a [reference](https://example.com/docs), and never becomes Arabic at all.`
+  ).join('\n\n');
+  const problems = validatePageTranslation(
+    'book--page',
+    `# A page title\n\n${english}\n`,
+    translation(`# Page title (عنوان الصفحة)\n\n${english}\n`)
+  );
+  assert.ok(
+    problems.some((p) => p.includes('Arabic letters outside code') || p.includes('still in English')),
+    `expected the page to fail, got ${JSON.stringify(problems)}`
+  );
+});
+
+test('heading-heavy page with short Arabic prose passes once headings are bilingual', () => {
+  const source = `# A page title
+
+Short intro.
+
+## First section
+
+## Second section
+
+## Third section
+`;
+  const problems = validatePageTranslation(
+    'book--page',
+    source,
+    translation(`# A page title (عنوان الصفحة)
+
+مقدمة قصيرة.
+
+## First section (القسم الأول)
+
+## Second section (القسم الثاني)
+
+## Third section (القسم الثالث)
+`)
+  );
+  assert.deepEqual(problems, []);
+});

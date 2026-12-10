@@ -12,7 +12,7 @@ title: "إرفاق شهادة SSL"
 
 إن لم تكن قد طلبت شهادة بعد، فعُد إلى [طلب شهادة في ACM](https://stevekinney.com/courses/aws/requesting-a-certificate-in-acm) وأنشئ واحدة لنطاقك. تحتاج إلى شهادة في حالة `ISSUED` قبل المتابعة.
 
-## شرط us-east-1 (مجددًا)
+## The us-east-1 Requirement (Again) (شرط us-east-1 (مجددًا))
 
 يستحق هذا التكرار لأنه يوقع الناس في كل مرة: شهادة ACM لديك **يجب** أن تكون في `us-east-1`. فـ CloudFront خدمة عالمية، ومستوى التحكم فيها يسكن في `us-east-1`. ولا يرى إلا الشهادات الموجودة في تلك المنطقة.
 
@@ -29,7 +29,7 @@ title: "إرفاق شهادة SSL"
 >   --query "CertificateSummaryList[*].{Domain:DomainName,ARN:CertificateArn,Status:Status}"
 > ```
 
-## تحديث تهيئة التوزيع
+## Updating the Distribution Config (تحديث تهيئة التوزيع)
 
 يتطلب إرفاق شهادة تحديث تهيئة `ViewerCertificate` في توزيعك وإضافة نطاقك المخصّص إلى قائمة `Aliases`. وهذا تغيير من جزأين.
 
@@ -44,7 +44,7 @@ aws cloudfront get-distribution-config \
 
 دوّن `ETag` من الاستجابة—تحتاجه للتحديث.
 
-### الجزء الأول: ViewerCertificate
+### Part 1: ViewerCertificate (الجزء الأول: ViewerCertificate)
 
 استبدل قسم `ViewerCertificate` في `DistributionConfig`. التهيئة الحالية تستخدم شهادة CloudFront الافتراضية:
 
@@ -86,7 +86,7 @@ aws cloudfront get-distribution-config \
 >
 > `"TLSv1.2_2021"` هي الحد الأدنى الموصى به لإصدار البروتوكول وقت كتابة هذا الدرس. تدعم TLS 1.2 و1.3، مع مجموعة حديثة من التشفيرات. وكل متصفح تقريبًا صدر في العقد الماضي يدعم TLS 1.2، فلا يوجد قلق عملي بشأن التوافق.
 
-### الجزء الثاني: Aliases
+### Part 2: Aliases (الجزء الثاني: Aliases)
 
 تحتاج CloudFront إلى معرفة النطاقات المخصّصة التي ينبغي توجيهها إلى هذا التوزيع. أضف نطاقك (واختياريًا النطاق الفرعي `www`) إلى قسم `Aliases`:
 
@@ -111,7 +111,7 @@ aws cloudfront get-distribution-config \
 
 استبدلها بأسماء نطاقاتك. يجب أن تطابق النطاقات المذكورة هنا أسماء النطاقات التي تغطيها شهادتك من ACM. فإن كانت شهادتك تغطي `example.com` و`*.example.com` (نطاق شامل)، فيمكنك سرد أي نطاق فرعي. وإن كانت تغطي `example.com` فقط، فلا يمكنك سرد سوى `example.com`.
 
-### الجزء الثالث: إعادة توجيه HTTPS
+### Part 3: HTTPS Redirect (الجزء الثالث: إعادة توجيه HTTPS)
 
 تأكد من أن `ViewerProtocolPolicy` في `DefaultCacheBehavior` مضبوطة على `"redirect-to-https"`. كان هذا مضبوطًا بالفعل في [إنشاء توزيع CloudFront](https://stevekinney.com/courses/aws/creating-a-cloudfront-distribution)، لكن تحقّق من أنه ما زال في مكانه:
 
@@ -125,7 +125,7 @@ aws cloudfront get-distribution-config \
 
 يضمن هذا إعادة توجيه أي طلب HTTP إلى توزيعك تلقائيًا إلى HTTPS. فلا يرى المستخدمون اتصالًا غير آمن أبدًا.
 
-## إرسال التحديث
+## Submitting the Update (إرسال التحديث)
 
 طبّق التغييرات:
 
@@ -148,7 +148,7 @@ aws cloudfront wait distribution-deployed \
   --region us-east-1
 ```
 
-## مع SDK
+## With the SDK (مع SDK)
 
 ```typescript
 import {
@@ -186,7 +186,7 @@ await cloudfront.send(
 - **نطاق CloudFront**: `https://d1234abcdef.cloudfront.net` (ما زال يعمل، مستخدمًا شهادة ACM الخاصة بـ `*.cloudfront.net` في الخلفية)
 - **النطاق المخصّص**: `https://example.com` (لا يعمل إلا بعد إنشاء سجلات Alias النهائية في Route 53)
 
-## التحقق من الشهادة
+## Verifying the Certificate (التحقق من الشهادة)
 
 بعد تهيئة DNS (أو حتى قبلها، باستخدام نطاق CloudFront)، يمكنك التحقق من أن شهادة SSL مرفقة بشكل صحيح:
 
@@ -202,7 +202,7 @@ openssl s_client -connect d1234abcdef.cloudfront.net:443 -servername d1234abcdef
 
 يعرض هذا موضوع الشهادة (اسم النطاق) وتواريخ صلاحيتها.
 
-## أخطاء شائعة
+## Common Mistakes (أخطاء شائعة)
 
 **الشهادة في منطقة خاطئة**: تُرجع CloudFront خطأ مثل `InvalidViewerCertificate` إذا أشار ARN الشهادة إلى شهادة غير موجودة في `us-east-1`. تحقّق من المنطقة مرة أخرى.
 
@@ -216,7 +216,7 @@ openssl s_client -connect d1234abcdef.cloudfront.net:443 -servername d1234abcdef
 >
 > إن حصلت على خطأ `CNAMEAlreadyExists`، فهذا يعني أن النطاق مرتبط بالفعل بتوزيع CloudFront آخر. قد يحدث هذا إن كنت تنتقل من إعداد أقدم. استخدم `aws cloudfront list-distributions` للعثور على التوزيع الآخر وإزالة الاسم البديل منه أولًا.
 
-## كائن ViewerCertificate الكامل
+## The Full ViewerCertificate Object (كائن ViewerCertificate الكامل)
 
 إليك تهيئة التوزيع المحدّثة الكاملة مع الشهادة والأسماء البديلة وإعادة توجيه HTTPS للرجوع إليها:
 

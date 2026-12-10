@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-performance/webassembly-integrati
 
 يتيح لك WebAssembly (WASM) تشغيل شيفرة مجمّعة من لغات مثل Rust أو C++ أو Go مباشرة في المتصفح بسرعات قريبة من الأصلية. لكن دمج WASM مع React ليس تافهًا — تحتاج إلى التعامل مع التحميل غير المتزامن، وإدارة الذاكرة، وتحويلات الأنواع، وعدم التوافق بين طبيعة WASM منخفضة المستوى ونموذج مكوّنات React. يوضح لك هذا الدليل بالضبط متى يكون WASM منطقيًا، وكيف تدمجه على نحو سليم، وكيف تتجنب المزالق التي قد تجعل WASM أبطأ من JavaScript.
 
-## فهم أداء WebAssembly
+## Understanding WebAssembly Performance (فهم أداء WebAssembly)
 
 متى يتفوق WASM على JavaScript ومتى لا:
 
@@ -78,7 +78,7 @@ function shouldUseWASM(task: TaskProfile): boolean {
 }
 ```
 
-## إعداد WebAssembly مع React
+## Setting Up WebAssembly with React (إعداد WebAssembly مع React)
 
 إعداد تكامل WASM الأساسي:
 
@@ -198,7 +198,7 @@ export function useWASM(wasmPath: string) {
 }
 ```
 
-## معالجة الصور باستخدام WebAssembly
+## Image Processing with WebAssembly (معالجة الصور باستخدام WebAssembly)
 
 التلاعب بالصور عالي الأداء:
 
@@ -428,7 +428,7 @@ function ImageEditor() {
 }
 ```
 
-## حسابات معقدة باستخدام WASM
+## Complex Calculations with WASM (حسابات معقدة باستخدام WASM)
 
 أفرِغ الحسابات الثقيلة:
 
@@ -692,7 +692,7 @@ export function useWASMWorker() {
 }
 ```
 
-## إدارة الذاكرة
+## Memory Management (إدارة الذاكرة)
 
 تعامل مع ذاكرة WASM بكفاءة:
 
@@ -789,7 +789,7 @@ function WASMComponent() {
 }
 ```
 
-## مراقبة الأداء
+## Performance Monitoring (مراقبة الأداء)
 
 تتبّع أداء WASM:
 
@@ -900,7 +900,7 @@ export class WASMPerformanceMonitor {
 }
 ```
 
-## قائمة أفضل الممارسات
+## Best Practices Checklist (قائمة أفضل الممارسات)
 
 ```typescript
 interface WASMBestPractices {

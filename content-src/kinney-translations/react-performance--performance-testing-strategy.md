@@ -6,7 +6,7 @@ title: "استراتيجية اختبار الأداء"
 
 يكمن التحدّي في اختبار الأداء في React في أن الأداء يتفاوت تفاوتًا هائلًا حسب حجم البيانات وقدرات الجهاز وظروف الشبكة. فمكوّن يصيّر 10 عناصر بسلاسة قد يتوقّف تمامًا مع 1,000 عنصر. وحزمة تُحمَّل فورًا على MacBook Pro قد تنتهي مهلتها على اتصال 3G. واختبار الأداء الفعّال يخلق سيناريوهات واقعية تلتقط هذه المشكلات قبل أن يكتشفها المستخدمون.
 
-## هرم اختبار الأداء
+## Performance Testing Pyramid (هرم اختبار الأداء)
 
 مثل هرم الاختبارات الوظيفية تمامًا، لاختبار الأداء طبقات:
 
@@ -52,9 +52,9 @@ interface PerformanceTestStrategy {
 }
 ```
 
-## اختبار الأداء على مستوى الوحدة
+## Unit Performance Testing (اختبار الأداء على مستوى الوحدة)
 
-### أداء تصيير المكوّن
+### Component Render Performance (أداء تصيير المكوّن)
 
 ```typescript
 // utils/performance-test-helpers.ts
@@ -130,7 +130,7 @@ expect.extend({
 });
 ```
 
-### أمثلة على اختبارات أداء المكوّنات
+### Component Performance Test Examples (أمثلة على اختبارات أداء المكوّنات)
 
 ```typescript
 // components/__tests__/UserList.performance.test.tsx
@@ -198,7 +198,7 @@ describe('UserList Performance', () => {
 });
 ```
 
-### اختبار أداء الخُطّافات
+### Hook Performance Testing (اختبار أداء الخُطّافات)
 
 ```typescript
 // hooks/__tests__/useExpensiveCalculation.performance.test.ts
@@ -255,7 +255,7 @@ describe('useExpensiveCalculation Performance', () => {
 });
 ```
 
-### اختبار استخدام الذاكرة
+### Memory Usage Testing (اختبار استخدام الذاكرة)
 
 ```typescript
 // utils/memory-test-helpers.ts
@@ -326,9 +326,9 @@ export class MemoryLeakDetector {
 }
 ```
 
-## اختبار الأداء التكاملي
+## Integration Performance Testing (اختبار الأداء التكاملي)
 
-### اختبارات أداء تحميل الصفحة
+### Page Load Performance Tests (اختبارات أداء تحميل الصفحة)
 
 ```typescript
 // tests/integration/page-performance.test.ts
@@ -433,7 +433,7 @@ describe('Page Performance Integration', () => {
 });
 ```
 
-### اختبارات أداء حجم الحزمة
+### Bundle Size Performance Tests (اختبارات أداء حجم الحزمة)
 
 ```typescript
 // tests/integration/bundle-performance.test.ts
@@ -510,9 +510,9 @@ describe('Bundle Performance', () => {
 });
 ```
 
-## اختبار الأداء من طرف إلى طرف
+## End-to-End Performance Testing (اختبار الأداء من طرف إلى طرف)
 
-### تكامل Lighthouse CI
+### Lighthouse CI Integration (تكامل Lighthouse CI)
 
 للاطلاع على إعداد شامل لخط أنابيب CI/CD بما في ذلك ميزانيات الأداء، راجع [performance-budgets-and-automation.md](https://stevekinney.com/courses/react-performance/performance-budgets-and-automation).
 
@@ -614,7 +614,7 @@ module.exports = {
 };
 ```
 
-### مجموعة اختبارات أداء مخصّصة
+### Custom Performance Test Suite (مجموعة اختبارات أداء مخصّصة)
 
 ```typescript
 // tests/e2e/performance-suite.ts
@@ -837,9 +837,9 @@ describe('E2E Performance', () => {
 });
 ```
 
-## المراقبة المستمرة للأداء
+## Continuous Performance Monitoring (المراقبة المستمرة للأداء)
 
-### كشف انحدارات الأداء
+### Performance Regression Detection (كشف انحدارات الأداء)
 
 ```typescript
 // scripts/performance-regression-check.ts
@@ -926,9 +926,9 @@ class PerformanceRegressionDetector {
 }
 ```
 
-## أفضل ممارسات اختبار الأداء
+## Performance Testing Best Practices (أفضل ممارسات اختبار الأداء)
 
-### إدارة بيانات الاختبار
+### Test Data Management (إدارة بيانات الاختبار)
 
 ```typescript
 // utils/performance-test-data.ts
@@ -976,7 +976,7 @@ export class PerformanceTestDataGenerator {
 }
 ```
 
-### أدوات مساعدة لاختبار الأداء
+### Performance Test Utilities (أدوات مساعدة لاختبار الأداء)
 
 ```typescript
 // utils/performance-assertions.ts

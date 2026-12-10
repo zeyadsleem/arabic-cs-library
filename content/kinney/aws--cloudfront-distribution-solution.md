@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/aws/cloudfront-distribution-solution"
 
 هذا هو الحل الكامل لـ[تمرين توزيع CloudFront](https://stevekinney.com/courses/aws/cloudfront-distribution-exercise). وكل أمر معروض مع ناتجه المتوقع.
 
-## لماذا يعمل هذا
+## Why This Works (لماذا يعمل هذا)
 
 - تُبقي Origin Access Control حاوية S3 خاصة مع السماح لـ CloudFront بقراءة الملفات التي يحتاجها مستخدموك.
 - تجعل استجابات الأخطاء المخصّصة تطبيق الصفحة الواحدة يتصرف كموجّه واجهة أمامية بدلًا من كومة أخطاء كائنات مفقودة.
@@ -16,7 +16,7 @@ source: "https://stevekinney.com/courses/aws/cloudfront-distribution-solution"
 >
 > إن تغيّر ناتج وحدة التحكم أو CLI أثناء عملك، فأبقِ [دليل مطوّري CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Introduction.html) و[دليل إعداد OAC](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html) مفتوحين.
 
-## إنشاء Origin Access Control
+## Create an Origin Access Control (إنشاء Origin Access Control)
 
 ```bash
 aws cloudfront create-origin-access-control \
@@ -52,7 +52,7 @@ aws cloudfront create-origin-access-control \
 
 احفظ قيمة `Id` (`E1OAC2EXAMPLE`).
 
-## إنشاء التوزيع
+## Create the Distribution (إنشاء التوزيع)
 
 احفظ ما يلي باسم `distribution-config.json` (وهو متاح أيضًا في [مستودع Scratch Lab](https://github.com/stevekinney/scratch-lab/blob/main/cloudfront/distribution-config.json)):
 
@@ -217,7 +217,7 @@ aws cloudfront wait distribution-deployed \
 
 يحجب هذا الأمر التنفيذ حتى تتغير الحالة من `InProgress` إلى `Deployed`. وعدم وجود ناتج يعني النجاح.
 
-## تحديث سياسة حاوية S3
+## Update the S3 Bucket Policy (تحديث سياسة حاوية S3)
 
 احفظ ما يلي باسم `bucket-policy-oac.json`:
 
@@ -288,7 +288,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 HTTP/1.1 403 Forbidden
 ```
 
-## إعادة تمكين حظر الوصول العام
+## Re-enable Block Public Access (إعادة تمكين حظر الوصول العام)
 
 ```bash
 aws s3api put-public-access-block \
@@ -330,7 +330,7 @@ curl -I https://d1234abcdef.cloudfront.net/index.html
 
 ما زال `200 OK`. فسياسة الخدمة الأساسية لـ CloudFront لا تُعد سياسة «عامة».
 
-## اختبار توجيه SPA
+## Test SPA Routing (اختبار توجيه SPA)
 
 ```bash
 curl -I https://d1234abcdef.cloudfront.net/dashboard/settings
@@ -353,7 +353,7 @@ curl -I https://d1234abcdef.cloudfront.net/users/123/profile
 
 النتيجة نفسها: `200 OK` مع `text/html`.
 
-## إرفاق سياسة ترويسات الأمان
+## Attach the Security Headers Policy (إرفاق سياسة ترويسات الأمان)
 
 اجلب تهيئة التوزيع الحالية:
 
@@ -423,7 +423,7 @@ x-xss-protection: 1; mode=block
 referrer-policy: strict-origin-when-cross-origin
 ```
 
-## التحقق النهائي
+## Final Verification (التحقق النهائي)
 
 شغّل كل الفحوصات:
 
@@ -463,7 +463,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 
 ![الموقع الثابت المقدّم عبر CloudFront بـ HTTPS، ويعرض «Hello from S3» على خلفية داكنة مع طابع زمني لتحميل الصفحة.](/images/kinney/e6808f0fa9cac56d.webp)
 
-## ملخص الموارد المنشأة
+## Summary of Resources Created (ملخص الموارد المنشأة)
 
 | المورد | المعرّف |
 | --- | --- |
@@ -476,7 +476,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 
 توزيعك الآن مباشر ومؤمّن على نطاقه `*.cloudfront.net`. وإن أردت إرفاق نطاق مخصّص لاحقًا، فراجع قسم [النطاقات المخصّصة وDNS والشهادات](https://stevekinney.com/courses/aws/dns-for-frontend-engineers) الاختياري في نهاية الدورة.
 
-## التنظيف
+## Cleanup (التنظيف)
 
 عندما تنتهي من هذا التمرين، فكّك الموارد لتجنّب الرسوم المستمرة. يجب أن يكون التوزيع *معطّلًا* قبل أن تسمح لك CloudFront بحذفه—والتعطيل هو الجزء البطيء (15–30 دقيقة). أما الحذف الفعلي فسريع بمجرد أن تبلغ الحالة `Deployed`.
 

@@ -8,11 +8,11 @@ source: "https://stevekinney.com/courses/react-performance/identity-stability-pr
 
 والجزء الصعب ليس فهم المفهوم (تساوي المراجع مقابل التساوي العميق)، بل معرفة متى يهمّ فعلًا وكيف تصلحه دون إفراط في هندسة شيفرتك باستخدام `useMemo` و`useCallback` في كل مكان.
 
-## متى تهمّ الهوية فعلًا
+## When Identity Actually Matters (متى تهمّ الهوية فعلًا)
 
 ليست كل مرجع غير مستقر يسبّب مشكلات أداء. فReact سريع جدًا في إعادة تصيير المكوّنات التي لم تتغيّر فعلًا. لكن استقرار الهوية يصبح حاسمًا في حالات محددة قليلة:
 
-### المكوّنات المحفوظة ذات الخصائص الكائنية
+### Memoized Components with Object Props (المكوّنات المحفوظة ذات الخصائص الكائنية)
 
 عندما تلفّ مكوّنًا بـ `React.memo()`، فإنه يجري مقارنة سطحية للخصائص. وإذا مرّرت مرجع كائن جديدًا في كل تصيير — حتى بمحتوى مطابق — يفشل الحفظ.
 
@@ -45,7 +45,7 @@ function App() {
 }
 ```
 
-### اعتمادات `useEffect`
+### `useEffect` Dependencies (اعتمادات `useEffect`)
 
 المراجع غير المستقرة في مصفوفات الاعتمادات تجعل التأثيرات تعمل في كل تصيير، حتى عندما لا تتغيّر البيانات الفعلية:
 
@@ -66,7 +66,7 @@ function UserProfile({ userId }: { userId: string }) {
 }
 ```
 
-### قيم السياق
+### Context Values (قيم السياق)
 
 ولعلّها أخطر حالة — فعندما تتغيّر هوية قيم السياق (context)، يُعاد تصيير كل مستهلك:
 
@@ -91,11 +91,11 @@ function App() {
 }
 ```
 
-## تشريح المراجع غير المستقرة
+## The Anatomy of Unstable References (تشريح المراجع غير المستقرة)
 
 لنستعرض أكثر الطرق شيوعًا التي ينشئ بها المطوّرون مراجع جديدة عن غير قصد:
 
-### كائنات حرفية مضمّنة
+### Inline Object Literals (كائنات حرفية مضمّنة)
 
 في كل مرة تكتب `{}` في JSX، فأنت تنشئ كائنًا جديدًا:
 
@@ -117,7 +117,7 @@ const config = useMemo(
 );
 ```
 
-### توابع المصفوفات التي تعيد مصفوفات جديدة
+### Array Methods That Return New Arrays (توابع المصفوفات التي تعيد مصفوفات جديدة)
 
 عمليات مثل `.filter()` و`.map()` و`.slice()` تعيد دائمًا مصفوفات جديدة، حتى لو كان المحتوى مطابقًا:
 
@@ -133,7 +133,7 @@ function TodoList({ todos }: { todos: Todo[] }) {
 }
 ```
 
-### تعريفات الدوال
+### Function Definitions (تعريفات الدوال)
 
 الدوال المعرّفة داخل المكوّنات يُعاد إنشاؤها في كل تصيير:
 
@@ -157,11 +157,11 @@ function SearchResults({ query }: { query: string }) {
 }
 ```
 
-## استراتيجيات للحصول على هوية مستقرة
+## Strategies for Stable Identity (استراتيجيات للحصول على هوية مستقرة)
 
 المفتاح هو تطبيق التقنية المناسبة في الوقت المناسب. وهذه هي أدواتك:
 
-### انقل القيم الثابتة خارج المكوّنات
+### Move Static Values Outside Components (انقل القيم الثابتة خارج المكوّنات)
 
 إذا كانت القيمة لا تتغيّر أبدًا، فعرّفها خارج المكوّن:
 
@@ -191,7 +191,7 @@ function Dashboard() {
 }
 ```
 
-### `useMemo` للحسابات المكلفة
+### `useMemo` for Expensive Computations (`useMemo` للحسابات المكلفة)
 
 استخدم `useMemo` عندما تقوم بعمل لا تريد تكراره فعلًا:
 
@@ -214,7 +214,7 @@ function ProductGrid({ products, filters, sortBy }: Props) {
 }
 ```
 
-### `useCallback` لاستقرار الدوال
+### `useCallback` for Function Stability (`useCallback` لاستقرار الدوال)
 
 استخدم `useCallback` عندما تؤثّر هوية الدالة في تصيير المكوّنات الأبناء:
 
@@ -250,7 +250,7 @@ function DataTable({ data }: { data: TableRow[] }) {
 }
 ```
 
-### استخرج المكوّنات الأبناء
+### Extract Child Components (استخرج المكوّنات الأبناء)
 
 أحيانًا يكون الحل الأنظف هو نقل JSX المعقّد إلى مكوّنات منفصلة:
 
@@ -287,11 +287,11 @@ function Dashboard({ user }: { user: User }) {
 }
 ```
 
-## أنماط قيم السياق
+## Context Value Patterns (أنماط قيم السياق)
 
 السياق هو المجال الذي يهمّ فيه استقرار الهوية أكثر من أي مكان آخر، لأن القيم غير المستقرة تجعل كل مستهلك يعيد التصيير. وهذه أنماط فعّالة:
 
-### قسّم السياق حسب وتيرة التحديث
+### Split Context by Update Frequency (قسّم السياق حسب وتيرة التحديث)
 
 بدلًا من سياق واحد كبير، قسّم القيم التي تتغيّر بمعدّلات مختلفة:
 
@@ -340,7 +340,7 @@ function App() {
 }
 ```
 
-### استخدم المخفّضات للحالة المعقّدة
+### Use Reducers for Complex State (استخدم المخفّضات للحالة المعقّدة)
 
 عندما يدير السياق حالة معقّدة بأنماط تحديث متعددة، توفّر المخفّضات (reducers) دوال إرسال (dispatch) مستقرة:
 
@@ -392,9 +392,9 @@ function AppProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-## أنماط مضادة شائعة يجب تجنّبها
+## Common Anti-Patterns to Avoid (أنماط مضادة شائعة يجب تجنّبها)
 
-### لا تحفظ كل شيء
+### Don’t Memoize Everything (لا تحفظ كل شيء)
 
 قد يكون العلاج أسوأ من الداء. لا تحفظ النتائج إلا عندما توجد فائدة أداء حقيقية:
 
@@ -408,7 +408,7 @@ const userName = user?.name ?? 'Guest';
 const isLoggedIn = !!user;
 ```
 
-### لا تحفظ خصائص تمرّرها فورًا إلى الأسفل
+### Don’t Memoize Props You Pass Down Immediately (لا تحفظ خصائص تمرّرها فورًا إلى الأسفل)
 
 إذا كنت تمرّر قيمًا محفوظة كخصائص فقط، فقد لا تحتاج إلى الحفظ:
 
@@ -432,7 +432,7 @@ const Child = React.memo(({ data }: { data: Item[] }) => {
 });
 ```
 
-### لا تفرط في استخراج الاعتمادات
+### Don’t Over-Extract Dependencies (لا تفرط في استخراج الاعتمادات)
 
 إدراج اعتمادات أكثر من اللازم يُبطل الغرض:
 
@@ -449,11 +449,11 @@ const expensiveValue = useMemo(() => {
 }, [data, selectedCategory]);
 ```
 
-## تصحيح مشكلات الهوية
+## Debugging Identity Issues (تصحيح مشكلات الهوية)
 
 عندما تشتبه في أن عدم استقرار الهوية يسبّب مشكلات أداء، إليك كيفية تتبّعه:
 
-### استخدم React DevTools Profiler
+### Use React DevTools Profiler (استخدم React DevTools Profiler)
 
 يُظهر لك Profiler أي المكوّنات يُعاد تصييرها ولماذا:
 
@@ -463,7 +463,7 @@ const expensiveValue = useMemo(() => {
 4. تفاعل مع تطبيقك
 5. ابحث عن المكوّنات التي تُصيَّر أكثر من المتوقع
 
-### أضف سجلات تصحيح
+### Add Debug Logs (أضف سجلات تصحيح)
 
 سجّل مؤقتًا وقت تشغيل العمليات المكلفة:
 
@@ -477,7 +477,7 @@ const expensiveComputation = useMemo(() => {
 }, [data]);
 ```
 
-### استخدم why-did-you-render
+### Use why-did-you-render (استخدم why-did-you-render)
 
 تستطيع مكتبة [`why-did-you-render`](https://github.com/welldone-software/why-did-you-render) كشف إعادات التصيير غير الضرورية وتسجيلها تلقائيًا:
 
@@ -497,7 +497,7 @@ const MyComponent = React.memo(() => <div>Hello</div>);
 MyComponent.whyDidYouRender = true;
 ```
 
-## مثال واقعي: عربة التسوّق
+## Real-World Example: Shopping Cart (مثال واقعي: عربة التسوّق)
 
 لنجمع كل ذلك في مثال واقعي لعربة تسوّق يعرض المشكلات والحلول معًا:
 
