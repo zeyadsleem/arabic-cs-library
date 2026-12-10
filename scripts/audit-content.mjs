@@ -174,6 +174,66 @@ for (const file of walkMarkdown(path.join(root, 'content'))) {
     }
   }
 }
+// Fence integrity. A fence marker must stand on a line of its own, and every
+// fence must close. A closing fence glued to the last line of a code block
+// (`}``` `) never closes: the prose after it renders as code, and a page that
+// ends inside a fence loses its last third to a code block. The counts below are
+// the courses still carrying that damage, one line each, so the check is a
+// ratchet: a course not listed may not have any, and a listed course may not get
+// worse. Delete the line when the course is repaired.
+const KNOWN_BROKEN_FENCES = {
+  'patterns-dev': { glued: 329, unclosed: 23, note: 'repaired in the patterns-dev heading branch' },
+  'sicp': { glued: 50, unclosed: 0, note: 'repaired in the sicp heading branch' },
+  'ostep': { glued: 24, unclosed: 0, note: 'not repaired yet' },
+  'dive-into-systems': { glued: 36, unclosed: 0, note: 'not repaired yet' },
+  'kinney': { glued: 16, unclosed: 5, note: 'owner is repairing' },
+  'open-workbook-cryptology': { glued: 16, unclosed: 0, note: 'not repaired yet' },
+  'mooc': { glued: 10, unclosed: 0, note: 'not repaired yet' },
+  'algorithms-unplugged': { glued: 2, unclosed: 0, note: 'not repaired yet' },
+  'missing-semester': { glued: 2, unclosed: 0, note: 'not repaired yet' },
+  'introtcs': { glued: 1, unclosed: 0, note: 'not repaired yet' },
+  'ocaml-manual': { glued: 5, unclosed: 0, note: 'not repaired yet' },
+};
+const fences = { glued: {}, unclosed: {} };
+for (const file of walkMarkdown(path.join(root, 'content'))) {
+  const book = path.relative(path.join(root, 'content'), file).split(path.sep)[0];
+  let inside = false;
+  let glued = 0;
+  for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
+    const trimmed = line.trim();
+    if (trimmed.startsWith('```')) {
+      inside = !inside;
+      continue;
+    }
+    if (line.includes('```')) glued += 1;
+  }
+  if (glued) fences.glued[book] = (fences.glued[book] || 0) + glued;
+  if (inside) fences.unclosed[book] = (fences.unclosed[book] || 0) + 1;
+}
+const damaged = [];
+for (const file of walkMarkdown(path.join(root, 'content'))) {
+  const lines = fs.readFileSync(file, 'utf8').split('\n');
+  let inside = false;
+  lines.forEach((line, index) => {
+    if (line.trim().startsWith('```')) {
+      inside = !inside;
+      return;
+    }
+    if (!inside && line.includes('\uFFFD')) {
+      damaged.push({ file: path.relative(root, file), line: index + 1 });
+    }
+  });
+}
+console.log(`Replacement characters in prose: ${damaged.length}`);
+const fenceTotals = {
+  glued: Object.values(fences.glued).reduce((sum, value) => sum + value, 0),
+  unclosed: Object.values(fences.unclosed).reduce((sum, value) => sum + value, 0),
+};
+console.log(
+  `Code fences glued to a code line: ${fenceTotals.glued} in ${Object.keys(fences.glued).length} courses; ` +
+    `pages ending inside a fence: ${fenceTotals.unclosed}`
+);
+
 console.log(`Code fences with literal escape text: ${report.escapeArtifacts.length}`);
 
 if (check) {
@@ -183,6 +243,14 @@ if (check) {
   if (report.mismatchedImages.length) failures.push(`${report.mismatchedImages.length} images whose format does not match their extension`);
   if (report.images.remote) failures.push(`${report.images.remote} images still loaded from a remote host`);
   if (report.escapeArtifacts.length) failures.push(`${report.escapeArtifacts.length} code fences showing literal \\t or \\u003c text`);
+  for (const entry of damaged) failures.push(`${entry.file}:${entry.line} replacement character in prose`);
+  for (const book of new Set([...Object.keys(fences.glued), ...Object.keys(fences.unclosed), ...Object.keys(KNOWN_BROKEN_FENCES)])) {
+    const allowed = KNOWN_BROKEN_FENCES[book] || { glued: 0, unclosed: 0 };
+    const glued = fences.glued[book] || 0;
+    const unclosed = fences.unclosed[book] || 0;
+    if (glued > (allowed.glued || 0)) failures.push(`${book}: ${glued} code fences glued to a code line (allowed ${allowed.glued || 0})`);
+    if (unclosed > (allowed.unclosed || 0)) failures.push(`${book}: ${unclosed} pages end inside a fence (allowed ${allowed.unclosed || 0})`);
+  }
   for (const [id, book] of Object.entries(report.books)) {
     if (book.mathErrors) failures.push(`${id}: ${book.mathErrors} unrendered formulas`);
     for (const kind of new Set(book.issues.map((issue) => issue.kind))) {
