@@ -394,11 +394,11 @@ export function Hero() {
 
 ## Framework notes (كل إطار عمل)
 
-### Create React App {#create-react-app}
+### Create React App (أداة إنشاء التطبيقات) {#create-react-app}
 
 إذا كنت تستخدم Create React App، فهو يأتي مع بعض إقرارات الأصول مدمجة، لكنك قد ترغب في توسيعها. يبحث CRA عن ملفات الإقرارات في `src/`، لذا ينبغي أن يعمل ملف `src/types/assets.d.ts` لديك على نحو مثالي.
 
-### Vite
+### Vite (أداة البناء)
 
 يقدّم Vite دعمًا مدمجًا ممتازًا للأصول ويوفّر تعريفات أنواع خاصة به. يمكنك توسيعها في ملف `vite-env.d.ts`:
 
@@ -413,7 +413,7 @@ declare module '*.svg?component' {
 }
 ```
 
-### Next.js
+### Next.js (إطار Next)
 
 يتعامل Next.js مع أصول كثيرة تلقائيًا، لكنك قد تحتاج إلى إقرارات مخصّصة للأصول المتخصّصة:
 

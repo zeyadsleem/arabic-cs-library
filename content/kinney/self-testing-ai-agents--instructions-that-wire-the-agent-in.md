@@ -162,7 +162,7 @@ Do not report a task complete with any of these failing. If you later add the st
 - ملفات إعداد ينبغي أن يتعامل معها الوكيل كقراءة فقط
 - مخرجات مولّدة يجب ألّا يعيد الوكيل كتابتها بالخطأ
 
-### Claude
+### Claude (أداة Claude)
 
 يمنحك Claude Code قواعد أذونات محدّدة النطاق بالمسار في `.claude/settings.json` أو `.claude/settings.local.json`.
 
@@ -195,7 +195,7 @@ Do not report a task complete with any of these failing. If you later add the st
 
 الفارق الدقيق المهم: قواعد `Read(...)` و`Edit(...)` و`Write(...)` في Claude تنطبق على أدوات Claude المدمجة. وهي *لا* تمنع عملية Bash فرعية من تنفيذ `cat .env` أو `sed -i eslint.config.js`. إن احتجت فرضًا على مستوى نظام التشغيل، فاقرن القواعد بالعزل.
 
-### Codex
+### Codex (أداة Codex)
 
 يقسّم Codex الأذونات بين آليتين:
 
@@ -285,7 +285,7 @@ codex execpolicy check --pretty \
 - **التنقيح.** إن لم يُطلق الخطّاف كما هو متوقّع، فتحقّق من صلاحية `.claude/settings.json` كـ JSON، وتأكّد أن السكربت قابل للتنفيذ، وشغّله مباشرةً بحمولة نموذجية على المدخل القياسي: <code><span class="line"><span style="color:#C5E478;font-style:italic">echo</span><span style="color:#D9F5DD"> '</span><span style="color:#ECC48D">{"tool_input":{"command":"git commit --no-verify"}}</span><span style="color:#D9F5DD">'</span><span style="color:#F78C6C"> \</span></span>
 <span class="line"><span style="color:#7FDBCA"> |</span><span style="color:#82AAFF;font-style:italic"> node</span><span style="color:#ECC48D"> .claude/hooks/block-no-verify.mjs</span></span></code> رمز الخروج `0` دون أي مخرجات قياسية يعني «اسمح». ورمز الخروج `0` مع حمولة JSON فيها `permissionDecision: "deny"` على المخرجات القياسية يعني «احجب». وأي رمز خروج آخر يظهر كخطأ في الخطّاف.
 
-### Claude
+### Claude (أداة Claude)
 
 يستطيع Claude فعل ذلك مباشرة لأن خطّافات `PreToolUse` يمكنها اعتراض `Edit` و`Write` قبل تنفيذهما.
 
@@ -369,7 +369,7 @@ if (existsSync(filePath)) {
 
 > **إن كنت تسمح بـ Bash أيضًا، فتذكّر أن Bash مسار منفصل. فالأمر الصدفي يمكنه إعادة كتابة الملفات ما لم تحجبه بأذونات Bash أو بالعزل.**
 
-### Codex
+### Codex (أداة Codex)
 
 خطّافات Codex ما زالت تجريبية، وهي ليست بديلًا عن العزل أو `.rules`. استخدم العزل لحدود نظام الملفات، و`.rules` لسياسة الأوامر البسيطة خارج العزل، والخطّافات حين يعتمد القرار على محتوى الأمر أو الفرق الناتج. واعتبارًا من كتابة هذه السطور، تحتاج إلى تفعيل الخطّافات صراحةً في `.codex/config.toml` قبل أن يعمل أي شيء في هذا القسم (راجع [وثائق خطّافات Codex](https://developers.openai.com/codex/hooks) للتركيب الحالي):
 

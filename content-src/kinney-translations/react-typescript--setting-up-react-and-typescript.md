@@ -169,7 +169,7 @@ export default [
 
 لنشرح كلًا من هذه.
 
-### `eslint-plugin-react`
+### `eslint-plugin-react` (إضافة قواعد React)
 
 **الغرض:** قواعد React الأساسية للفحص الخاص بـ JSX والأنماط الخاصة بـ React.
 
@@ -216,7 +216,7 @@ rules: {
 }
 ```
 
-### `eslint-plugin-react-hooks`
+### `eslint-plugin-react-hooks` (قواعد الخُطّافات)
 
 **الغرض:** يفرض قواعد الخُطّافات (Rules of Hooks) — قواعد React الحرجة لاستخدام الخُطّافات بشكل صحيح.
 
@@ -266,7 +266,7 @@ rules: {
 // 'react-hooks/exhaustive-deps': 'off' // ❌ Bad idea!
 ```
 
-### `eslint-plugin-react-refresh`
+### `eslint-plugin-react-refresh` (قواعد التحديث السريع)
 
 **الغرض:** يضمن توافق المكوّنات مع React Fast Refresh (إعادة التحميل الساخن في Vite).
 

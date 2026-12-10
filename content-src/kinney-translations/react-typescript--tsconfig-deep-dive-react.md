@@ -83,7 +83,7 @@ title: "غوص أعمق في tsconfig.json"
 
 ## Target and libraries (الهدف والمكتبات)
 
-### `"target": "ES2022"`
+### `"target": "ES2022"` (الهدف)
 
 **ما الذي يفعله:** يحدّد إصدار JavaScript الذي يترجم إليه TypeScript.
 
@@ -98,7 +98,7 @@ title: "غوص أعمق في tsconfig.json"
 - `"ESNext"`: أحدث الميزات دائمًا (أقلّ قابلية للتنبّؤ)
 - `"ES2020": أكثر تحفّظًا، لكنه يفوّت ميزات جميلة
 
-### `"lib": ["DOM", "DOM.Iterable", "ES2022"]`
+### `"lib": ["DOM", "DOM.Iterable", "ES2022"]` (المكتبات)
 
 **ما الذي يفعله:** يخبر TypeScript بواجهات API المدمجة المتاحة.
 
@@ -110,7 +110,7 @@ title: "غوص أعمق في tsconfig.json"
 
 **يمكن إضافة:** `"WebWorker"` إذا كنت تستخدم web workers، و`"ES2022.Array"` لميزات محدّدة
 
-### `"module": "ESNext"`
+### `"module": "ESNext"` (نظام الوحدات)
 
 **ما الذي يفعله:** يحدّد نظام الوحدات للشيفرة الناتجة.
 
@@ -120,7 +120,7 @@ title: "غوص أعمق في tsconfig.json"
 - `await` على المستوى الأعلى
 - تأكيدات الاستيراد
 
-### `"moduleResolution": "bundler"`
+### `"moduleResolution": "bundler"` (حلّ الوحدات)
 
 **ما الذي يفعله:** كيف يحلّ TypeScript عبارات الاستيراد.
 
@@ -132,7 +132,7 @@ title: "غوص أعمق في tsconfig.json"
 
 **الخيار القديم:** `"node"` - لا يزال شائعًا لكنه أقل دقّة مع أدوات التجميع الحديثة
 
-### `"allowImportingTsExtensions": true`
+### `"allowImportingTsExtensions": true` (استيراد امتدادات TS)
 
 **ما الذي يفعله:** يتيح لك استيراد ملفات TypeScript بامتدادات صريحة.
 
@@ -148,7 +148,7 @@ import { Button } from '../components/Button.tsx';
 
 ## JavaScript support (دعم JavaScript)
 
-### `"allowJs": true`
+### `"allowJs": true` (دعم JavaScript)
 
 **ما الذي يفعله:** يتيح لـ TypeScript معالجة ملفات JavaScript.
 
@@ -158,7 +158,7 @@ import { Button } from '../components/Button.tsx';
 - شيفرة JS من طرف ثالث في مصدرك
 - ملفات الضبط غالبًا بصيغة JS
 
-### `"checkJs": false`
+### `"checkJs": false` (فحص JavaScript)
 
 **ما الذي يفعله:** يفحص أنواع ملفات JavaScript.
 
@@ -172,7 +172,7 @@ import { Button } from '../components/Button.tsx';
 
 ## Emit settings (ضبط الإخراج)
 
-### `"noEmit": true`
+### `"noEmit": true` (بلا إخراج)
 
 **ما الذي يفعله:** يمنع TypeScript من توليد ملفات الإخراج.
 
@@ -182,7 +182,7 @@ import { Button } from '../components/Button.tsx';
 - تعارضات الترجمة
 - عمليات بناء أبطأ
 
-### `"sourceMap": true`
+### `"sourceMap": true` (خرائط المصدر)
 
 **ما الذي يفعله:** يولّد خرائط المصدر (source maps) لأغراض التصحيح.
 
@@ -190,7 +190,7 @@ import { Button } from '../components/Button.tsx';
 
 **ملاحظة:** لا يهم إلا إذا كان `noEmit: false`
 
-### `"jsx": "react-jsx"`
+### `"jsx": "react-jsx"` (تحويل JSX)
 
 **ما الذي يفعله:** كيف يُحوَّل JSX.
 
@@ -202,7 +202,7 @@ import { Button } from '../components/Button.tsx';
 
 ## The strictness family (عائلة الصرامة)
 
-### `"strict": true`
+### `"strict": true` (الصرامة)
 
 **ما الذي يفعله:** يفعّل جميع خيارات فحص الأنواع الصارمة:
 
@@ -217,7 +217,7 @@ import { Button } from '../components/Button.tsx';
 
 **هذا غير قابل للتفاوض** في أي مشروع TypeScript جاد.
 
-### `"noImplicitOverride": true`
+### `"noImplicitOverride": true` (منع التجاوز الضمني)
 
 **ما الذي يفعله:** يتطلّب كلمة المفتاح `override` عند تجاوز توابع الصنف الأساسي.
 
@@ -233,7 +233,7 @@ class Dog extends Animal {
 }
 ```
 
-### `"noPropertyAccessFromIndexSignature": false`
+### `"noPropertyAccessFromIndexSignature": false` (الوصول عبر الفهرس)
 
 **ما الذي يفعله:** عند تفعيله، يفرض استخدام صيغة الأقواس المربّعة لتوقيعات الفهرسة.
 
@@ -255,7 +255,7 @@ config.name; // Allowed - better DX
 
 **🔒 خيار أكثر صرامة:** فعّله لأنماط الوصول إلى الفهرس الصريحة
 
-### `"exactOptionalPropertyTypes": false`
+### `"exactOptionalPropertyTypes": false` (الخصائص الاختيارية)
 
 **ما الذي يفعله:** يميّز بين الخصائص غير المعرّفة (undefined) والخصائص الغائبة.
 
@@ -277,7 +277,7 @@ const user: User = { name: undefined }; // Error!
 
 **🔒 خيار أكثر صرامة:** فعّله للتعامل الدقيق مع الخصائص الاختيارية
 
-### `"noFallthroughCasesInSwitch": true`
+### `"noFallthroughCasesInSwitch": true` (منع السقوط في switch)
 
 **ما الذي يفعله:** يبلّغ عن أخطاء سقوط الحالات في عبارات switch.
 
@@ -293,7 +293,7 @@ switch(action) {
 
 ## Code quality checks (جودة الشيفرة)
 
-### `"noUnusedLocals": false` / `"noUnusedParameters": false`
+### `"noUnusedLocals"` / `"noUnusedParameters"` (غير المستخدمة)
 
 **ما الذي يفعله:** يبلّغ عن أخطاء في المتغيّرات/المعاملات غير المستخدمة.
 
@@ -305,7 +305,7 @@ switch(action) {
 
 **🔒 خيار أكثر صرامة:** فعّلهما معًا من أجل شيفرة أنظف
 
-### `"noImplicitReturns": true`
+### `"noImplicitReturns": true` (الإرجاع الضمني)
 
 **ما الذي يفعله:** يجب أن تُعيد جميع مسارات الشيفرة قيمة صراحةً.
 
@@ -318,7 +318,7 @@ function calculate(n: number): number {
 }
 ```
 
-### `"allowUnreachableCode": false`
+### `"allowUnreachableCode": false` (الشيفرة غير القابلة للوصول)
 
 **ما الذي يفعله:** يبلّغ عن أخطاء في الشيفرة التالية لعبارة return أو throw أو break.
 
@@ -331,7 +331,7 @@ function example() {
 
 ## Module resolution options (حلّ الوحدات)
 
-### `"esModuleInterop": true`
+### `"esModuleInterop": true` (التوافق مع الوحدات)
 
 **ما الذي يفعله:** يصلح التشغيل البيني بين CommonJS ووحدات ES.
 
@@ -345,13 +345,13 @@ import * as React from 'react';
 import React from 'react';
 ```
 
-### `"allowSyntheticDefaultImports": true`
+### `"allowSyntheticDefaultImports": true` (الاستيرادات الافتراضية)
 
 **ما الذي يفعله:** يتيح الاستيراد الافتراضي من وحدات ليس لها تصدير افتراضي.
 
 **ملاحظة:** مفترَض ضمن `esModuleInterop`، لكن الصراحة أوضح.
 
-### `"resolveJsonModule": true`
+### `"resolveJsonModule": true` (استيراد JSON)
 
 **ما الذي يفعله:** استيراد ملفات JSON كوحدات.
 
@@ -359,7 +359,7 @@ import React from 'react';
 import config from './config.json';
 ```
 
-### `"isolatedModules": true`
+### `"isolatedModules": true` (الوحدات المعزولة)
 
 **ما الذي يفعله:** يضمن أن كل ملف يمكن تحويله بشكل مستقل.
 
@@ -368,7 +368,7 @@ import config from './config.json';
 - ملفات بلا استيرادات أو تصديرات
 - استيرادات من نوع type فقط غير موسومة بذلك
 
-### `"moduleDetection": "force"`
+### `"moduleDetection": "force"` (كشف الوحدات)
 
 **ما الذي يفعله:** يتعامل مع جميع الملفات كوحدات (لا كسكربتات).
 
@@ -378,7 +378,7 @@ import config from './config.json';
 - تعامل متسق مع الملفات
 - مطلوب لـ `await` على المستوى الأعلى
 
-### `"verbatimModuleSyntax": true`
+### `"verbatimModuleSyntax": true` (صياغة الوحدات الحرفية)
 
 **ما الذي يفعله:** يتطلّب المُعدِّل `type` الصريح للاستيرادات من نوع type فقط.
 
@@ -394,11 +394,11 @@ import type { User } from './types';
 
 ## Path mapping (خرائط المسارات)
 
-### `"baseUrl": "."`
+### `"baseUrl": "."` (المسار الأساسي)
 
 **ما الذي يفعله:** المجلد الأساسي للاستيرادات غير النسبية.
 
-### `"paths"`
+### `"paths"` (المسارات)
 
 **ما الذي يفعله:** مسارات حلّ وحدات مخصّصة.
 
@@ -418,7 +418,7 @@ import Button from '@components/Button';
 
 ## Performance (الأداء)
 
-### `"skipLibCheck": true`
+### `"skipLibCheck": true` (تخطّي فحص المكتبات)
 
 **ما الذي يفعله:** يتخطّى فحص أنواع ملفات التعريف (.d.ts).
 
@@ -430,11 +430,11 @@ import Button from '@components/Button';
 
 **🔒 خيار أكثر صرامة:** عطّله لالتقاط كل مشكلات الأنواع
 
-### `"incremental": true`
+### `"incremental": true` (البناء التدريجي)
 
 **ما الذي يفعله:** يحفظ معلومات الترجمة ليجعل عمليات البناء اللاحقة أسرع.
 
-### `"tsBuildInfoFile"`
+### `"tsBuildInfoFile"` (ملف معلومات البناء)
 
 **ما الذي يفعله:** أين تُخزَّن معلومات الترجمة التزايدة.
 
@@ -442,7 +442,7 @@ import Button from '@components/Button';
 
 ## Ambient types (أنواع البيئة)
 
-### `"types": ["vite/client"]`
+### `"types": ["vite/client"]` (أنواع البيئة)
 
 **ما الذي يفعله:** أي حزم أنواع تُضمَّن بشكل عام.
 
@@ -571,15 +571,15 @@ function getUser(users: User[], id: string) {
 
 في رأيي المتواضع، هذا يمثّل احتكاكًا كبيرًا لمعظم تطبيقات React. فكّر فيه للتطبيقات عالية الموثوقية. في كل مرة أحاول فيها أن أكون شخصًا صالحًا وأستخدم هذا، أنتهي إلى إطفائه *بسرعة كبيرة*.
 
-### `noPropertyAccessFromIndexSignature: false`
+### `noPropertyAccessFromIndexSignature: false` (الوصول عبر الفهرس)
 
 يسمح بالوصول الطبيعي إلى الخصائص في توقيعات الفهرسة.
 
-### `exactOptionalPropertyTypes: false`
+### `exactOptionalPropertyTypes: false` (الخصائص الاختيارية)
 
 لا يميّز بين undefined وغياب الخاصية - يطابق معظم أنماط React.
 
-### `noUnusedLocals/Parameters: false`
+### `noUnusedLocals/Parameters: false` (غير المستخدمة)
 
 يتولّى ESLint ذلك بشكل أفضل بمرونة أكبر.
 

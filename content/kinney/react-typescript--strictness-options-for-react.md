@@ -279,7 +279,7 @@ function UserProfile({ userId }: { userId: string }) {
 
 بعد أن ترتاح لإتقان الأساسيات، فكّر في خيارات المستخدم المتقدّم هذه:
 
-### `exactOptionalPropertyTypes: true`
+### `exactOptionalPropertyTypes: true` (الخصائص الاختيارية)
 
 يجعل الخصائص الاختيارية اختيارية حقًا — فلا يمكنك تعيينها صراحةً إلى `undefined`:
 
@@ -296,7 +296,7 @@ const props: Props = { title: 'Hello' }; // OK
 const props: Props = {}; // Also OK
 ```
 
-### `noUncheckedIndexedAccess: true`
+### `noUncheckedIndexedAccess: true` (الوصول المفهرس)
 
 يجعل الوصول إلى عناصر المصفوفات والكائنات بمفاتيح أأمن:
 

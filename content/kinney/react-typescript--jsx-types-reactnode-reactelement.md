@@ -232,7 +232,7 @@ function Collapsible({ title, children, defaultOpen = false }: CollapsibleProps)
 
 حين تحتاج إلى معالجة العناصر الفرعية أو فحصها، يوفّر React عدة دوال مساعدة. إليك كيفية استخدامها مع كتابة أنواع TypeScript صحيحة:
 
-### React.Children.map
+### React.Children.map (تحويل الأبناء)
 
 حين تحتاج إلى تحويل كل عنصر فرعي:
 
@@ -261,7 +261,7 @@ function AddClassToChildren({ children }: WrapperProps) {
 }
 ```
 
-### React.Children.count
+### React.Children.count (عدّ الأبناء)
 
 يعدّ العناصر الفرعية القابلة للتصيير (يتجاهل `null` و`undefined` والقيم المنطقية):
 
@@ -285,7 +285,7 @@ function List({ children, showCount }: ListProps) {
 }
 ```
 
-### React.Children.only
+### React.Children.only (ابن واحد فقط)
 
 حين تحتاج إلى عنصر فرعي واحد بالضبط:
 

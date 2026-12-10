@@ -262,7 +262,7 @@ model = AutoModelForCausalLM.from_pretrained(model_name)
 # All parameters are trainable
 ```
 
-### LoRA/PEFT
+### LoRA/PEFT (الضبط الدقيق منخفض الرتبة)
 
 يحقن **low-rank adapters (محوّلات منخفضة الرتبة)**، فيدرّب معاملات أقل بمقدار 10-100×:
 

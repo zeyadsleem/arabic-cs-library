@@ -139,7 +139,7 @@ pre-commit:
 
 الهدف هنا بسيط: إن حاول وكيل تشغيل `git commit --no-verify`، فاحجب الأمر وأخبره أن يصلح الخطّاف الفاشل بدلًا من ذلك.
 
-### Claude
+### Claude (أداة Claude)
 
 [خطّافات Claude Code](https://docs.claude.com/en/docs/claude-code/hooks) هي الخيار الأنظف لأن خطّاف `PreToolUse` يستطيع فحص أمر Bash كاملًا *قبل* تشغيله وإرجاع `permissionDecision: "deny"`.
 
@@ -191,7 +191,7 @@ process.exit(0);
 
 لأن الخطّاف يرى سلسلة الأمر كاملة، فهو يلتقط `--no-verify` حتى عندما لا يكون المُعلَم الأول.
 
-### Cursor
+### Cursor (محرّر Cursor)
 
 ما تزال أذونات CLI في [Cursor](https://www.cursor.com/) تعيش في `.cursor/cli.json`، لكن الأذونات ليست الأداة المناسبة لسياسة ضيّقة من نوع «احجب فقط `git commit --no-verify`». لذلك استخدم نظام [Hooks](https://cursor.com/docs/hooks) الأصلي في Cursor. بحسب واجهة Cursor Hooks الحالية، يستطيع خطّاف `beforeShellExecution` فحص أمر الصدفة كاملًا ورفضه قبل أن يصل إلى الطرفية.
 
@@ -369,7 +369,7 @@ else:
 
 هذا يُبقي مهام Git العامة للقراءة فقط مثل `git status` و`git diff` متاحة، ويحجب في الوقت نفسه التخطّي الذي يهمّك فعلًا، بما في ذلك `git commit --no-verify` و`git commit -n` والصيغ الشائعة مثل `git -C path commit --no-verify`.
 
-### Codex
+### Codex (أداة Codex)
 
 تستطيع [خطّافات Codex](https://developers.openai.com/codex/hooks) اعتراض `Bash` في `PreToolUse`، وهذا يجعلها الأداة الصحيحة لسياسة على مستوى المُعلَم كهذه. [`prefix_rule`](https://developers.openai.com/codex/rules) رائع لسياسة خارج الصندوق الرملي مبنية على البادئة، لكن `--no-verify` قد يظهر لاحقًا في قائمة الوسائط، فالخطّاف هو الحل الدقيق.
 

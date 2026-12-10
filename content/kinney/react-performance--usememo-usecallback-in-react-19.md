@@ -195,7 +195,7 @@ function Counter({ count }: { count: number }) {
 
 يحفظ `useCallback` تعريف دالة — لا نتيجتها. وهذا مفيد بالأساس لمنع إعادة التصيير غير الضرورية في المكوّنات الأبناء التي تعتمد على تساوي مراجع الدوال.
 
-### النمط الأساسي
+### The basic pattern (النمط الأساسي)
 
 ```typescript
 function TodoList({ todos }: { todos: Todo[] }) {

@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/react-typescript/typescript-utility-typ
 
 ## Object utilities (أدوات الكائنات)
 
-### Partial&lt;T&gt;
+### Partial&lt;T&gt; (كل الخصائص اختيارية)
 
 يجعل جميع الخصائص اختيارية:
 
@@ -38,7 +38,7 @@ updateUser('123', { name: 'Alice' }); // ✅ Only updating name
 updateUser('123', {}); // ✅ No updates
 ```
 
-### Required&lt;T&gt;
+### Required&lt;T&gt; (كل الخصائص مطلوبة)
 
 يجعل جميع الخصائص مطلوبة:
 
@@ -63,7 +63,7 @@ function initialize(config: Required<Config>) {
 }
 ```
 
-### Readonly&lt;T&gt;
+### Readonly&lt;T&gt; (للقراءة فقط)
 
 يجعل جميع الخصائص للقراءة فقط:
 
@@ -86,7 +86,7 @@ function processState(state: Readonly<State>) {
 }
 ```
 
-### Record<K, T>
+### Record&lt;K, T&gt; (خريطة مفاتيح)
 
 ينشئ نوع كائن بمفاتيح K وقيم T:
 
@@ -116,7 +116,7 @@ const userCache: Cache<User> = {
 
 ## Property picking utilities (اختيار الخصائص)
 
-### Pick<T, K>
+### Pick&lt;T, K&gt; (اختيار خصائص)
 
 يختار خصائص محددة من نوع:
 
@@ -141,7 +141,7 @@ function displayUser(user: Pick<User, 'name' | 'email'>) {
 }
 ```
 
-### Omit<T, K>
+### Omit&lt;T, K&gt; (استبعاد خصائص)
 
 يحذف خصائص محددة من نوع:
 
@@ -161,7 +161,7 @@ function sanitizeUser(user: User): Omit<User, 'password'> {
 
 ## Union utilities (أدوات الاتحادات)
 
-### Exclude<T, U>
+### Exclude&lt;T, U&gt; (استبعاد من الاتحاد)
 
 يستبعد أنواعًا من اتحاد:
 
@@ -180,7 +180,7 @@ type NonFormEvents = Exclude<Events, 'change' | 'submit'>;
 // 'click' | 'focus' | 'blur'
 ```
 
-### Extract<T, U>
+### Extract&lt;T, U&gt; (استخراج من الاتحاد)
 
 يستخرج أنواعًا من اتحاد:
 
@@ -204,7 +204,7 @@ type Functions = Extract<Mixed, Function>;
 // (() => void) | (() => string)
 ```
 
-### NonNullable&lt;T&gt;
+### NonNullable&lt;T&gt; (إزالة null)
 
 يزيل null و undefined:
 
@@ -228,7 +228,7 @@ function processValue<T>(value: T | null | undefined): NonNullable<T> {
 
 ## Function utilities (أدوات الدوال)
 
-### Parameters&lt;T&gt;
+### Parameters&lt;T&gt; (معاملات الدالة)
 
 يستخرج معاملات الدالة:
 
@@ -257,7 +257,7 @@ function applyFunction<F extends (...args: any[]) => any>(
 }
 ```
 
-### ReturnType&lt;T&gt;
+### ReturnType&lt;T&gt; (نوع الإرجاع)
 
 يستخرج نوع إرجاع الدالة:
 
@@ -286,7 +286,7 @@ type StringIdentity = ReturnType<typeof identity<string>>;
 // string
 ```
 
-### ConstructorParameters&lt;T&gt;
+### ConstructorParameters&lt;T&gt; (معاملات المنشئ)
 
 يستخرج معاملات المُنشئ:
 
@@ -311,7 +311,7 @@ function createInstance<T extends new (...args: any[]) => any>(
 }
 ```
 
-### InstanceType&lt;T&gt;
+### InstanceType&lt;T&gt; (نوع النسخة)
 
 يحصل على نوع المثيل للمُنشئ:
 
@@ -334,7 +334,7 @@ function factory<T extends new (...args: any[]) => any>(Constructor: T): Instanc
 
 ## String utilities (أدوات السلاسل)
 
-### Uppercase&lt;T&gt;
+### Uppercase&lt;T&gt; (أحرف كبيرة)
 
 ```typescript
 type Shout = Uppercase<'hello'>;
@@ -345,7 +345,7 @@ type UpperMethods = Uppercase<Methods>;
 // 'GET' | 'POST' | 'PUT' | 'DELETE'
 ```
 
-### Lowercase&lt;T&gt;
+### Lowercase&lt;T&gt; (أحرف صغيرة)
 
 ```typescript
 type Whisper = Lowercase<'HELLO'>;
@@ -356,7 +356,7 @@ type LowerMethods = Lowercase<HTTPMethods>;
 // 'get' | 'post' | 'put' | 'delete'
 ```
 
-### Capitalize&lt;T&gt;
+### Capitalize&lt;T&gt; (أول حرف كبير)
 
 ```typescript
 type Title = Capitalize<'hello world'>;
@@ -367,7 +367,7 @@ type HandlerNames = `on${Capitalize<EventNames>}`;
 // 'onClick' | 'onFocus' | 'onBlur'
 ```
 
-### Uncapitalize&lt;T&gt;
+### Uncapitalize&lt;T&gt; (أول حرف صغير)
 
 ```typescript
 type Normal = Uncapitalize<'Hello World'>;
@@ -380,7 +380,7 @@ type LowerPropertyNames = Uncapitalize<PropertyNames>;
 
 ## Promise utilities (أدوات Promise)
 
-### Awaited&lt;T&gt;
+### Awaited&lt;T&gt; (ناتج الوعود)
 
 يفك أنواع Promise:
 
@@ -441,7 +441,7 @@ type MouseHandler = Handler<React.MouseEvent>;
 
 ## Custom utility types (أدوات مخصّصة)
 
-### DeepPartial
+### DeepPartial (جزئي متداخل)
 
 ```typescript
 type DeepPartial<T> = {
@@ -463,7 +463,7 @@ type PartialConfig = DeepPartial<Config>;
 // Everything is optional, including nested properties
 ```
 
-### DeepReadonly
+### DeepReadonly (للقراءة فقط متداخل)
 
 ```typescript
 type DeepReadonly<T> = {
@@ -474,7 +474,7 @@ type ImmutableConfig = DeepReadonly<Config>;
 // Everything is readonly, including nested properties
 ```
 
-### Mutable
+### Mutable (قابل للتغيير)
 
 ```typescript
 type Mutable<T> = {
@@ -490,7 +490,7 @@ type MutableUser = Mutable<ReadonlyUser>;
 // { id: string; name: string; }
 ```
 
-### PickByValue
+### PickByValue (اختيار حسب القيمة)
 
 ```typescript
 type PickByValue<T, V> = {
@@ -512,7 +512,7 @@ type NumberFields = PickByValue<Mixed, number>;
 // { id: number; count: number; }
 ```
 
-### OmitByValue
+### OmitByValue (استبعاد حسب القيمة)
 
 ```typescript
 type OmitByValue<T, V> = {
@@ -523,7 +523,7 @@ type NonStringFields = OmitByValue<Mixed, string>;
 // { id: number; isActive: boolean; count: number; }
 ```
 
-### Nullable
+### Nullable (يقبل null)
 
 ```typescript
 type Nullable<T> = T | null;
@@ -535,7 +535,7 @@ type OptionalNumber = Optional<number>; // number | undefined
 type MaybeUser = Maybe<User>; // User | null | undefined
 ```
 
-### ValueOf
+### ValueOf (قيم النوع)
 
 ```typescript
 type ValueOf<T> = T[keyof T];
