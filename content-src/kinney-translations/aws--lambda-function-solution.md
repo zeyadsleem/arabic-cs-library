@@ -47,7 +47,7 @@ npm install -D typescript @types/aws-lambda @types/node
 }
 ```
 
-### `lambda/package.json` (scripts section)
+### `lambda/package.json` scripts (قسم scripts)
 
 ```json
 {
