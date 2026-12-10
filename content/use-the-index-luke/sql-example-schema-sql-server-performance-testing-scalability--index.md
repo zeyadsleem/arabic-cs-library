@@ -1,12 +1,12 @@
 ---
-title: "سكربتات SQL Server لـ«الاختبار وقابلية التوسع»"
+title: "SQL Server Scripts for “Testing and Scalability” (سكربتات SQL Server لـ«الاختبار وقابلية التوسع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/performance-testing-scalability
 ---
 
 يحتوي هذا القسم على شيفرة `create` و`insert` وT-SQL لتشغيل اختبار قابلية التوسع من [الفصل 3*الأداء وقابلية التوسع*](/book/use-the-index-luke/sql-testing-scalability/index) في قاعدة بيانات SQL Server.
 
-#### تحذير
+#### Warning (تحذير)
 
 ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من سجلات المعاملات.
 

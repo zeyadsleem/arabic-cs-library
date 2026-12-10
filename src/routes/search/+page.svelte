@@ -99,7 +99,7 @@
           <span class="search-result__book"
             >{result.section.bookTitle} · {result.section.chapterTitle}</span
           >
-          <strong class="search-result__title">{result.section.title}</strong>
+          <strong class="search-result__title"><bdi>{result.section.title}</bdi></strong>
           <p class="search-result__snippet">{snippet(result.section)}</p>
         </a>
       {/each}

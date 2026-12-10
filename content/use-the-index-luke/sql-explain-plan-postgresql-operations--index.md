@@ -1,10 +1,10 @@
 ---
-title: "العمليات"
+title: "Operations (العمليات)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/postgresql/operations
 ---
 
-## الوصول إلى الفهرس والجدول
+## Index and Table Access (الوصول إلى الفهرس والجدول)
 
 Seq Scan
 
@@ -26,11 +26,11 @@ Bitmap Index Scan / Bitmap Heap Scan / Recheck Cond
 
 > يجلب `Index Scan` العادي مؤشر صف واحداً في المرة من الفهرس، ويزور ذلك الصف في الجدول فوراً. أما مسح البتات (bitmap scan) فيجلب جميع مؤشرات الصفوف من الفهرس دفعة واحدة، ويرتّبها باستخدام بنية بيانات «بتات» في الذاكرة، ثم يزور صفوف الجدول بترتيب مواقعها الفيزيائية.— [Tom Lane](https://www.postgresql.org/message-id/12553.1135634231@sss.pgh.pa.us)
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-plan-pg-op&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
-## عمليات الربط
+## Join Operations (عمليات الربط)
 
 تعالج عمليات الربط عموماً جدولين في المرة الواحدة. وإذا كان للاستعلام عمليات ربط أكثر، نُفِّذت تتابعياً: الجدولان الأولان أولاً، ثم النتيجة الوسيطة مع الجدول التالي. وفي سياق الربط، قد يعني مصطلح «جدول» أيضاً «نتيجة وسيطة».
 
@@ -44,7 +44,7 @@ Merge Join
 
 يجمع ربط الدمج (بالترتيب) قائمتين مرتَّبتين كما يُغلق السحّاب. ويجب أن يكون طرفا الربط مرتَّبين مسبقاً. انظر أيضاً [«*دمج الترتيب*»](/book/use-the-index-luke/sql-join-sort-merge-join/index).
 
-## الترتيب والتجميع
+## Sorting and Grouping (الترتيب والتجميع)
 
 Sort / Sort Keyترتّب المجموعة على الأعمدة المذكورة في `Sort Key`. وتحتاج عملية `Sort` إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
@@ -56,7 +56,7 @@ HashAggregate
 
 تستخدم جدول تجزئة مؤقتاً لتجميع السجلات. ولا تتطلب عملية `HashAggregate` مجموعة بيانات مرتَّبة مسبقاً، بل تستخدم كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). والخرج غير مرتَّب بأي طريقة ذات معنى. انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
 
-## استعلامات Top-N
+## Top-N Queries (استعلامات Top-N)
 
 Limitتوقف العمليات الأساسية عند جلب عدد الصفوف المطلوب. انظر أيضاً [«*الاستعلام عن صفوف Top-N*»](/book/use-the-index-luke/sql-partial-results-top-n-queries/index).
 

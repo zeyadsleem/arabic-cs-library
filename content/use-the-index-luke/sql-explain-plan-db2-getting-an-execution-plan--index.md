@@ -1,12 +1,12 @@
 ---
-title: "الحصول على خطة تنفيذ"
+title: "Getting an Execution Plan (الحصول على خطة تنفيذ)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/db2/getting-an-execution-plan
 ---
 
 الحصول على خطة تنفيذ من Db2 (LUW) إجراء من ثلاث خطوات، أولها إعداد يُنفَّذ مرة واحدة.
 
-## إنشاء الجداول المطلوبة (مرة واحدة)
+## Create required tables (once) (إنشاء الجداول المطلوبة (مرة واحدة))
 
 الطريقة الموصى بها لإنشاء جداول الشرح المطلوبة هي استدعاء هذا الإجراء:
 
@@ -19,7 +19,7 @@ CAST (NULL AS VARCHAR(128)), CAST (NULL AS VARCHAR(128)))
 
 وتُشرح إجراءات التثبيت البديلة والتخصيصات في [الوثائق](https://www.ibm.com/docs/en/db2/11.5.x?topic=sql-explain-tables).
 
-## شرح العبارة
+## Explain the statement (شرح العبارة)
 
 سبق أي عبارة SQL بـ`explain plan for` لتخزين تفاصيل خطة التنفيذ في جداول الشرح.
 
@@ -29,7 +29,7 @@ CAST (NULL AS VARCHAR(128)), CAST (NULL AS VARCHAR(128)))
 EXPLAIN PLAN FOR SELECT 1 FROM sysibm.sysdummy1
 ```
 
-## عرض خطة التنفيذ المخزنة
+## Display the stored execution plan (عرض خطة التنفيذ المخزنة)
 
 تقدّم IBM بعض [الأدوات لعرض البيانات المخزنة في جداول الشرح](https://www.ibm.com/docs/en/db2/11.5.x?topic=facility-tools-collecting-analyzing-explain-information). غير أن صيغة الخرج ليست بالجدوى الممكنة، لذا أستخدم استعلام SQL خاصاً بي لعرض المعلومات التي تهمني عادةً. ووثائق Db2 توصي بذلك فعلاً.
 
@@ -54,7 +54,7 @@ Explain plan by Markus Winand - NO WARRANTY
 http://use-the-index-luke.com/s/last_explained
 ```
 
-#### تحذير
+#### Warning (تحذير)
 
 هذا العرض تجريبي للغاية، ويُقدَّم كما هو دون أي ضمان. وقد وسّعته Ember Crooks ليشمل ActualRows إن توفرت. اقرأ [مقالها](https://datageek.blog/2014/11/18/db2-explain-output-similar-to-other-rdbmses/) لتعرف كيفية جمعها.
 
@@ -62,7 +62,7 @@ http://use-the-index-luke.com/s/last_explained
 
 الحد الأدنى للمتطلبات: Db2 (LUW) 9.7 FixPack 4
 
-#### نصيحة
+#### Tip (نصيحة)
 
 العرض متاح على [GitHub](https://github.com/fatalmind/DB2-last-explained) ([تنزيل مباشر](https://raw.githubusercontent.com/fatalmind/DB2-last-explained/master/last_explained.sql)).
 

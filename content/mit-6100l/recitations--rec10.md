@@ -6,11 +6,11 @@ lang: ar
 title: "الجلسة التطبيقية 10: كفاءة البرامج والتعقيد"
 ---
 
-# الجلسة التطبيقية 10 (Recitation 10)
+# **Recitation 10 (الجلسة التطبيقية 10)**
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
-المادة الأصلية: **آنا بيل (Ana Bell)**، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
+المادة الأصلية: ****Ana Bell (آنا بيل)****، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
 
 - [صفحة الجلسة الرسمية على OCW](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_rec10_zip/).
 
@@ -20,27 +20,27 @@ title: "الجلسة التطبيقية 10: كفاءة البرامج والتع
 
 **ملاحظة المترجم:** المصدر ملف PDF. في الملف الأصلي مخطّط «Big-O Complexity Chart» لم يُضمَّنا لأنّ الصفحة نصّية، ووُصف محتواهما في موضعيهما. وعوّضت علامات التنصيص المنحنية « “ ” » و« ‘ ’ » وشرطة الطرح « – » بعلامات ASCII حتى تعمل الشيفرة كما كُتبت.
 
-## المحاضرة المرتبطة
+## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 23: أمثلة أصناف التعقيد (Complexity Classes Examples)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/). ويعرض ملخّصها مراجعةً لكتابة البرامج الكفؤة (Writing Efficient Programs) والتعقيد (Complexity) ورتبة النموّ (Order of Growth).
+تُرافق هذه الجلسة التطبيقية [المحاضرة 23: أمثلة **Complexity Classes Examples (أصناف التعقيد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/). ويعرض ملخّصها مراجعةً لكتابة **Writing Efficient Programs (البرامج الكفؤة)** **Complexity (والتعقيد)** **Order of Growth (ورتبة النموّ)**.
 
-## تذكيرات (Reminders)
+## **Reminders (تذكيرات)**
 
 6.100L، الجلسة التطبيقية 10 — 2 ديسمبر.
 
 - مسابقة MQ10 يوم الاثنين 12/5.
 - مجموعة المسائل PSET 5 مستحقّة الأربعاء 12/7 الساعة 9 مساءً.
 
-## مراجعة المحاضرة: كتابة البرامج الكفؤة والتعقيد
+## **Lecture recap: writing efficient programs and complexity (مراجعة المحاضرة)**
 
-### كتابة البرامج الكفؤة (Writing Efficient Programs)
+### **Writing Efficient Programs (كتابة البرامج الكفؤة)**
 
-- حتى الآن تكلّمنا غالبًا عن السلامة (correctness)، لكنّنا نحتاج أيضًا إلى التفكير في الكفاءة (efficiency) عند كتابة البرامج.
+- حتى الآن تكلّمنا غالبًا **correctness (عن السلامة)**، لكنّنا نحتاج أيضًا إلى التفكير **efficiency (في الكفاءة)** عند كتابة البرامج.
 - حين نتكلّم عن تحسين الكفاءة، فإنّنا نعني عادةً كتابة البرنامج بطريقة مختلفة بحيث يُنفَّذ أسرع.
 
-### بعض طرق تقييم كفاءة البرامج
+### Some ways to evaluate program efficiency (بعض طرق تقييم كفاءة البرامج)
 
-**1. بمؤقّت (timer) وباستعمال وحدة `time`**
+**1. **timer (بمؤقّت)** وباستعمال وحدة `time`**
 
 **مثال:**
 
@@ -55,22 +55,22 @@ dt = tend - tstart
 print(dt) # print time to run program
 ```
 
-**2. بعدد العمليات (Counting number of operations)**
+**2. **Counting number of operations (بعدد العمليات)****
 
-تأخذ الخطوات التالية زمنًا ثابتًا (constant time):
+تأخذ الخطوات التالية **constant time (زمنًا ثابتًا)**:
 
-- العمليات الرياضية (Mathematical operations).
-- المقارنات (Comparisons).
-- الإسنادات (Assignments).
-- الوصول إلى الكائنات في الذاكرة (Accessing objects in memory).
+- **Mathematical operations (العمليات الرياضية)**.
+- **Comparisons (المقارنات)**.
+- **Assignments (الإسنادات)**.
+- الوصول إلى الكائنات **Accessing objects in memory (في الذاكرة)**.
 
-**3. تجريد رتبة النموّ (Abstraction of order of growth)** — انظر القسم التالي.
+**3. تجريد **Abstraction of order of growth (رتبة النموّ)**** — انظر القسم التالي.
 
-### التعقيد ورتبة النموّ (Complexity/Order of Growth)
+### **Complexity/Order of Growth (التعقيد ورتبة النموّ)**
 
 - الترميز «Big-O».
 - يعطينا فكرة عن المدّة التي ستستغرقها خوارزمية ما لتعمل، بحسب حجم مدخلاتها (معاملاتها)، مهما كانت الآلة التي تعمل عليها.
-- يعطيني الحالة الأسوأ (worst case).
+- يعطيني **worst case (الحالة الأسوأ)**.
 - لا نهمّنا الحدود الأدنى رتبة والثوابت. نحن مهتمّون بالاتجاهات مع نموّ المدخلات كثيرًا جدًّا، ولذلك تهيمن الحدود الأعلى رتبة.
   - الجمع:
 
@@ -109,37 +109,37 @@ print(dt) # print time to run program
 
 **رتب النموّ الشائعة مرتّبة حسب ازدياد التعقيد.** والمثاليّ أن نصمّم خوارزميات أقرب ما يمكن إلى أعلى الجدول.
 
-| التعقيد (Complexity) | الزمن (Time) | أمثلة (Examples) |
+| **Complexity (التعقيد)** | **Time (الزمن)** | **Examples (أمثلة)** |
 |---|---|---|
-| $O(1)$ | ثابت (Constant) | جمع عددين معًا، والإلحاق بقائمة — مستقلّ عن حجم المدخلات! |
-| $O(\log(n))$ | لوغاريتمي (Logarithmic) | البحث الثنائي (Binary search) |
-| $O(n)$ | خطّي (Linear) | `list.copy()`، أو المرور على القائمة كاملةً بحثًا عن قيمة |
-| $O(n \log(n))$ | شبه خطّي (Log-linear) | الدمج والترتيب (Merge-sort) |
-| $O(n^2)$ و$O(n^3)$ إلخ… | متعدّد الحدود (Polynomial) | حلقتا `for` متداخلتان |
-| $O(2^n)$ و$O(3^n)$ إلخ… | أُسّي (exponential) | محاولة تخمين كلمة مرور من $n$ حرفًا |
+| $O(1)$ | **Constant (ثابت)** | جمع عددين معًا، والإلحاق بقائمة — مستقلّ عن حجم المدخلات! |
+| $O(\log(n))$ | **Logarithmic (لوغاريتمي)** | **Binary search (البحث الثنائي)** |
+| $O(n)$ | **Linear (خطّي)** | `list.copy()`، أو المرور على القائمة كاملةً بحثًا عن قيمة |
+| $O(n \log(n))$ | **Log-linear (شبه خطّي)** | **Merge-sort (الدمج والترتيب)** |
+| $O(n^2)$ و$O(n^3)$ إلخ… | **Polynomial (متعدّد الحدود)** | حلقتا `for` متداخلتان |
+| $O(2^n)$ و$O(3^n)$ إلخ… | **exponential (أُسّي)** | محاولة تخمين كلمة مرور من $n$ حرفًا |
 
-### تعقيد دوال بايثون وكائناتها ([Complexity of Python methods/objects](https://wiki.python.org/moin/TimeComplexity))
+### Complexity of Python methods/objects (تعقيد دوال بايثون وكائناتها ([Complexity of Python methods/objects](https://wiki.python.org/moin/TimeComplexity)))
 
-- عمليات ذات زمن ثابت (Constant-time operations):
+- عمليات ذات **Constant-time operations (زمن ثابت)**:
   - إسناد متغيّر (`x = 1`).
   - إجراء عمليات أساسيّة (`+` و`-` و`/` و`**` و`<` و`>` و`==` إلخ).
   - بعض طرائق بايثون المدمجة لبنى البيانات هي أيضًا ذات زمن ثابت، لكنّ كثيرًا منها ليس كذلك. وبرغم أنّنا لا ننظر إلى الآلية الداخلية لكثير من هذه الطرق المدمجة، فإنّ تعقيد تنفيذها يؤثّر في تحليل التعقيد لدوالنا هي.
-- القواميس (Dictionaries) — تعتمد على دالة التجزئة (hash function):
-  - $O(1)$: البحث (lookup)، وفحص إن كان المفتاح في القاموس، والطول، والإدراج، والحذف.
+- **Dictionaries (القواميس)** — تعتمد على **hash function (دالة التجزئة)**:
+  - $O(1)$: **lookup (البحث)**، وفحص إن كان المفتاح في القاموس، والطول، والإدراج، والحذف.
   - $O(n)$: `d.keys()` أو `d.values()` — إذ يجب توليد قائمة طولها $n$.
-- القوائم (Lists):
-  - $O(1)$: الإلحاق (append)، والطول.
+- **Lists (القوائم)**:
+  - $O(1)$: **append (الإلحاق)**، والطول.
   - $O(n)$: الإدراج، والحذف (تحريك العناصر)، والنسخ، وفحص إن كان العنصر موجودًا في قائمة غير مرتّبة.
-  - $O(n \log(n))$: الترتيب (sort).
+  - $O(n \log(n))$: **sort (الترتيب)**.
 
-### استراتيجيات تحليل رتبة النموّ (Strategies for Order-of-Growth Analysis)
+### **Strategies for Order-of-Growth Analysis (استراتيجيات تحليل رتبة النموّ)**
 
 - الحلقات: عدد التكرارات مضروبًا في تكلفة كلّ تكرار.
-- الدوال ذات الاستدعاء الذاتي (Recursive functions):
+- الدوال ذات **Recursive functions (الاستدعاء الذاتي)**:
   - كم عدد الاستدعاءات الذاتيّة التي تُجرى؟
   - كم من العمل يأخذه كلّ استدعاء ذاتي؟
   - ارسم شجرة تصل المسائل الفرعية ببعضها.
 
-### مخطط تعقيد Big-O المفيد (Helpful Big-O Complexity Chart)
+### **Helpful Big-O Complexity Chart (مخطط تعقيد Big-O المفيد)**
 
-**ملاحظة المترجم:** في المستند الأصلي مخطط «Big-O Complexity Chart» محوره الأفقي عدد العناصر (Elements) ومحوره العمودي عدد العمليات (Operations)، وعليه المنحنيات $O(1)$ و$O(\log n)$ و$O(n)$ و$O(n \log n)$ و$O(n^2)$ و$O(2^n)$، ويتوزّع خلفه على أشرطة لونية متدرّجة من «فظيع» (Horrible) إلى «ممتاز» (Excellent)، ويذكر أسفله أنّه من محاضرة 6.s061 رقم 20.
+**ملاحظة المترجم:** في المستند الأصلي مخطط «Big-O Complexity Chart» محوره الأفقي **Elements (عدد العناصر)** ومحوره العمودي **Operations (عدد العمليات)**، وعليه المنحنيات $O(1)$ و$O(\log n)$ و$O(n)$ و$O(n \log n)$ و$O(n^2)$ و$O(2^n)$، ويتوزّع خلفه على أشرطة لونية متدرّجة من «فظيع» (Horrible) إلى «ممتاز» (Excellent)، ويذكر أسفله أنّه من محاضرة 6.s061 رقم 20.

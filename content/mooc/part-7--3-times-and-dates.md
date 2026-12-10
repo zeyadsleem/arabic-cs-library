@@ -13,7 +13,7 @@ source: "https://programming-26.mooc.fi/part-7/3-times-and-dates"
 > - ستعرف كيف تقارن بين تاريخين أو وقتين وتحسب الفروق بينهما
 
 
-## كائن datetime
+## The datetime object (كائن datetime)
 
 تتضمّن وحدة [datetime](https://docs.python.org/3/library/datetime.html?highlight=datetime#datetime.datetime) في Python الدالة [now](https://docs.python.org/3/library/datetime.html?highlight=datetime#datetime.datetime.now)، التي تُعيد كائن datetime يحتوي على التاريخ والوقت الحاليين. ويبدو الطبع الافتراضي لكائن datetime هكذا:
 
@@ -75,7 +75,7 @@ pv1 = datetime(2021, 6, 30, 13)     # 30.6.2021 at 1PM
 pv2 = datetime(2021, 6, 30, 18, 45) # 30.6.2021 at 6.45PM
 ```
 
-## مقارنة الأوقات وحساب الفروق بينها
+## Compare times and calculate differences between them (مقارنة الأوقات وحساب الفروق بينها)
 
 تعمل مشغّلات المقارنة المألوفة أيضًا على كائنات datetime:
 
@@ -184,7 +184,7 @@ You weren't born yet on the eve of the new millennium.
 
 > **تمرين برمجي: هل PIC صالح؟**
 >
-> في هذا التمرين ستتحقّق من صحة رموز الهوية الشخصية الفنلندية (PIC). 
+> في هذا التمرين ستتحقّق من صحة رموز الهوية الشخصية الفنلندية **PIC**. 
 
 يُرجى كتابة دالة اسمها `is_it_valid(pic: str)`، تُعيد `True` أو `False` بحسب ما إذا كان رمز الهوية المعطى كوسيط صحيحًا أم لا. تتبع رموز الهوية الفنلندية الصيغة `ddmmyyXyyyz`، حيث يحتوي `ddmmyy` على تاريخ الميلاد، و`X` علامة القرن، و`yyy` المعرّف الشخصي، و`z` محرف التحقّق.
 
@@ -207,7 +207,7 @@ You weren't born yet on the eve of the new millennium.
 * 310823A9877
 
 
-## تنسيق الأوقات والتواريخ
+## Formatting times and dates (تنسيق الأوقات والتواريخ)
 
 تحتوي وحدة `datetime` على تابع مفيد هو [strftime](https://docs.python.org/3/library/datetime.html?highlight=datetime#datetime.date.strftime) لتنسيق التمثيل النصي لكائن datetime. فمثلًا، ستطبع الشيفرة التالية التاريخ الحالي بالصيغة `dd.mm.yyyy`، ثم التاريخ والوقت بصيغة مختلفة:
 

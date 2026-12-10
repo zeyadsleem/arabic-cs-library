@@ -6,9 +6,9 @@ lang: ar
 title: "المحاضرة 8: الدوال ككائنات (Functions as Objects)"
 ---
 
-# المحاضرة 8: الدوال ككائنات (Functions as Objects)
+# Functions as objects (الدوال ككائنات)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 المادة الأصلية: **آنا بيل (Ana Bell)**، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
 
@@ -20,15 +20,15 @@ title: "المحاضرة 8: الدوال ككائنات (Functions as Objects)"
 
 هذه ترجمة وتكييف عربي غير رسمي وفق [رخصة CC BY-NC-SA 4.0: النسبة–غير التجاري–المشاركة بالمثل](https://creativecommons.org/licenses/by-nc-sa/4.0/)، ولا تعني اعتمادًا أو تأييدًا من MIT أو MIT OCW. [شروط الاستخدام والاستشهاد](https://ocw.mit.edu/terms/).
 
-**منهج الترجمة:** لكل صفحة في ملف الشرائح عنوان مستقل ورقم مطابق. شرائح «التكبير» (ZOOMING OUT) وشرائح تتبّع النطاق (Scope) تتكرّر فيها الشيفرة نفسها مع جدول جديد من أسماء الكائنات وقيمها؛ نُقلت كل شريحة على حدة مع جدولها، لأن معنى الشريحة هو الجدول لا الشيفرة. الشيفرة والشفرة الوهمية محفوظة بالإنجليزية، ولم تُترجَم أسماء الدوال ولا الكلمات المفتاحية ولا أسماء المتغيّرات. ولم تُضمَّن صور أو صفحات من ملف PDF.
+**منهج الترجمة:** لكل صفحة في ملف الشرائح عنوان مستقل ورقم مطابق. شرائح «التكبير» (**zooming out**) وشرائح تتبّع الـ **scope (النطاق)** تتكرّر فيها الشيفرة نفسها مع جدول جديد من أسماء الكائنات وقيمها؛ نُقلت كل شريحة على حدة مع جدولها، لأن معنى الشريحة هو الجدول لا الشيفرة. الشيفرة والشفرة الوهمية محفوظة بالإنجليزية، ولم تُترجَم أسماء الدوال ولا الكلمات المفتاحية ولا أسماء المتغيّرات. ولم تُضمَّن صور أو صفحات من ملف PDF.
 
-## الشريحة 1: الدوال ككائنات (Functions as Objects)
+## Slide 1: **Functions as objects (الدوال كائنات)**
 
 نزّل الشرائح وملفات `.py` لمتابعة الشرح.
 
 6.100L، المحاضرة 8 — آنا بيل (Ana Bell).
 
-## الشريحة 2: الدالة من المحاضرة السابقة (Function from last lecture)
+## Slide 2: **Function from last lecture (الدالة من المحاضرة الماضية)**
 
 ```python
 def is_even( i ):
@@ -42,7 +42,7 @@ def is_even( i ):
 
 - الدالة تُرجِع دائمًا قيمة.
 
-## الشريحة 3: ماذا لو لم تكن هناك الكلمة المفتاحية `return`؟ (What if there is no `return` keyword)
+## Slide 3: **What if there is no return keyword (ماذا لو لم تكن هناك كلمة return)**
 
 ```python
 def is_even( i ):
@@ -55,11 +55,11 @@ def is_even( i ):
 ```
 
 - بايثون تُرجِع القيمة `None` إذا لم يُعطَ أي `return`.
-- تمثّل `None` غياب القيمة (Absence of a Value).
-- إذا استدعيتَها في صدفة (Shell) فلا يُطبع شيء.
-- لا يُولِّد ذلك خطأً دلاليًّا ساكنًا (Static Semantic Error).
+- تمثّل `None` **absence of a value (غياب القيمة)**.
+- إذا استدعيتَها في **shell (صدفة)** فلا يُطبع شيء.
+- لا يُولِّد ذلك **static semantic error (خطأً دلاليًّا ساكنًا)**.
 
-## الشريحة 4: إضافة `return None` صراحةً
+## Slide 4: **Adding `return None` explicitly (إضافة `return None` صراحة)**
 
 ```python
 def is_even( i ):
@@ -72,7 +72,7 @@ def is_even( i ):
     return None
 ```
 
-## الشريحة 5: جرّب بنفسك! (YOU TRY IT!)
+## Slide 5: **You try it! (جرّب بنفسك!)**
 
 ما الذي يُطبع إذا شغّلتَ هذه الشيفرة كملف؟
 
@@ -89,17 +89,17 @@ mult(3,4)
 print(mult(4,5))
 ```
 
-## الشريحة 6: `print` مقابل `return`
+## Slide 6: **`return` vs. `print` (`return` مقابل `print`)**
 
 | `print` | `return` |
 | --- | --- |
 | يمكن استعماله خارج الدوال. | لا معنى له إلا داخل دالة. |
 | يمكن تنفيذ عبارات `print` كثيرة داخل الدالة. | يُنفَّذ واحد فقط من `return` داخل الدالة. |
 | يمكن تنفيذ الشيفرة داخل الدالة بعد عبارة `print`. | الشيفرة داخل الدالة بعد عبارة `return` لا تُنفَّذ. |
-| له قيمة مرتبطة به، تُخرَج إلى الطرفية (Console). | له قيمة مرتبطة به، تُسلَّم إلى الدالة المستدعِيَة (Calling Function). |
+| له قيمة مرتبطة به، تُخرَج إلى الـ **console (الطرفية)**. | له قيمة مرتبطة به، تُسلَّم إلى **calling function (الدالة المستدعِيَة)**. |
 | تعبير `print` نفسه يُرجِع القيمة `None`. | — |
 
-## الشريحة 7: جرّب بنفسك! — أصلح الدالة (YOU TRY IT!)
+## Slide 7: **You try it! Fix the function (جرّب بنفسك! أصلح الدالة)**
 
 أصلح الشيفرة التي تحاول كتابة هذه الدالة:
 
@@ -116,9 +116,9 @@ def is_triangular(n):
     print(False)
 ```
 
-## الشريحة 8: الدوال تدعم التعدُّد الوحداتي (Modularity)
+## Slide 8: **Functions support modularity (الدوال تدعم التقسيم إلى وحدات)**
 
-إليك طريقة الجذر التربيعي بالتنصيف (Bisection Square Root Method) بوصفها دالة:
+إليك **bisection square root method (طريقة الجذر التربيعي بالتنصيف)** بوصفها دالة:
 
 ```python
 def bisection_root(x):
@@ -138,7 +138,7 @@ def bisection_root(x):
     return ans
 ```
 
-## الشريحة 9: استدعِها بقيم مختلفة
+## Slide 9: **Functions support modularity, continued (الدوال تدعم التقسيم إلى وحدات، تابع)**
 
 ملاحظات الشريحة مربوطة بأسطر الشيفرة في الشريحة السابقة:
 
@@ -159,7 +159,7 @@ print(bisection_root(123))
 
 اكتب دالة تستدعي هذه الدالة!
 
-## الشريحة 10: جرّب بنفسك! (YOU TRY IT!)
+## Slide 10: **You try it! (جرّب بنفسك!)**
 
 اكتب دالة تحقّق المواصفات التالية:
 
@@ -170,7 +170,7 @@ def count_nums_with_sqrt_close_to (n, epsilon):
     Returns how many integers have a square root within epsilon of n """
 ```
 
-استعمل `bisection_root` التي كتبناها للحصول على تقريب (Approximation) للجذر التربيعي لعدد صحيح.
+استعمل `bisection_root` التي كتبناها للحصول على **approximation (تقريب)** للجذر التربيعي لعدد صحيح.
 
 مثلًا: `print(count_nums_with_sqrt_close_to(10, 0.1))` يطبع `4` لأن جذر كل هذه الأعداد الصحيحة على مسافة أقل من `0.1`:
 
@@ -179,7 +179,7 @@ def count_nums_with_sqrt_close_to (n, epsilon):
 - جذر `101` هو `10.049758911132812`
 - جذر `102` هو `10.099456787109375`
 
-## الشريحة 11: التكبير (ZOOMING OUT) — هذا صندوقي الأسود
+## Slide 11: **Zooming out (نبتعد خطوة للخلف)**
 
 البرنامج:
 
@@ -196,16 +196,16 @@ high = 7
 my_sum = sum_odd(low, high)
 ```
 
-جدول نطاق البرنامج (Program Scope):
+جدول **program scope (نطاق البرنامج)**:
 
 | الاسم | القيمة | ملاحظة |
 | --- | --- | --- |
 | `sum_odd` | Some function code object — كائن دالة فيه شيفرة | مُعرَّفة بـ`def` |
 | `low` | `2` | |
 | `high` | `7` | |
-| `my_sum` | — | بعد استدعاء دالة واحدة (One function call) |
+| `my_sum` | — | بعد **one function call (استدعاء دالة واحدة)** |
 
-## الشريحة 12: التكبير (ZOOMING OUT)
+## Slide 12: **Zooming out, continued (نبتعد خطوة للخلف، تابع)**
 
 الشريحة نفسها، وجدول نطاق البرنامج فيه الآن اسمًا إضافيًّا بعد تنفيذ جسم الدالة:
 
@@ -216,7 +216,7 @@ my_sum = sum_odd(low, high)
 | `high` | `7` | |
 | `my_sum` | — | لم يُنفَّذ استدعاء بعد |
 
-## الشريحة 13: التكبير (ZOOMING OUT)
+## Slide 13: **Zooming out, continued (نبتعد خطوة للخلف، تابع)**
 
 الشريحة نفسها، وجدول نطاق البرنامج بعد اكتمال الاستدعاء:
 
@@ -227,34 +227,34 @@ my_sum = sum_odd(low, high)
 | `high` | `7` | |
 | `my_sum` | `15` | |
 
-## الشريحة 14: نطاق الدالة (Function Scope)
+## Slide 14: **Function scope (نطاق الدالة)**
 
 شريحة فاصلة: ترقيم الشرائح من 11 إلى 13 يتبع ترتيب الصفحات في ملف PDF، وهذه الشريحة تعلن انتقال المحاضرة إلى فهم استدعاءات الدوال.
 
-## الشريحة 15: فهم استدعاءات الدوال (Understanding Function Calls)
+## Slide 15: **Understanding function calls (فهم استدعاءات الدوال)**
 
 - كيف ينفّذ بايثون استدعاء دالة؟
 - كيف يعرف بايثون أي قيمة مرتبطة باسم متغيّر؟
-- ينشئ بيئة جديدة (New Environment) مع كل استدعاء دالة!
-- مثل برنامج مصغّر (Mini Program) عليه أن يُنجزه.
-- يعمل هذا البرنامج المصغّر بعد إسناد معاملاته (Parameters) إلى بعض المدخلات (Inputs).
-- يؤدّي العمل، أي جسم الدالة (Body of the Function).
+- ينشئ **new environment (بيئة جديدة)** مع كل استدعاء دالة!
+- مثل **mini program (برنامج مصغّر)** عليه أن يُنجزه.
+- يعمل هذا البرنامج المصغّر بعد إسناد **parameters (معاملاته)** إلى بعض **inputs (المدخلات)**.
+- يؤدّي العمل، أي **body of the function (جسم الدالة)**.
 - يُرجِع قيمة.
 - تختفي البيئة بعد أن يُرجِع القيمة.
 
-## الشريحة 16: البيئات (Environments)
+## Slide 16: **Environments (البيئات)**
 
-- البيئة العامة (Global Environment):
-  - حيث يتفاعل المستخدم مع مفسّر بايثون (Python Interpreter).
+- **global environment (البيئة العامة)**:
+  - حيث يتفاعل المستخدم مع **Python interpreter (مفسّر بايثون)**.
   - حيث يبدأ البرنامج.
 - استدعاء دالة يُنشئ بيئة جديدة (Frame / Scope).
 
-## الشريحة 17: نطاق المتغيّرات (Variable Scope)
+## Slide 17: **Variable scope (نطاق المتغيّرات)**
 
-- المعاملات الصورية (Formal Parameters) تُربط بقيمة معاملات المدخلات (Input Parameters).
-- النطاق (Scope) هو خريطة (Mapping) من الأسماء إلى الكائنات (Objects):
-  - يعرّف السياق (Context) الذي يُقيَّم فيه جسم الدالة.
-  - قيم المتغيّرات تُعطى بارتباطات الأسماء (Bindings of Names).
+- **formal parameters (المعاملات الصورية)** تُربط بقيمة **input parameters (معاملات المدخلات)**.
+- الـ **scope (النطاق)** هو **mapping (خريطة)** من الأسماء إلى **objects (الكائنات)**:
+  - يعرّف الـ **context (السياق)** الذي يُقيَّم فيه جسم الدالة.
+  - قيم المتغيّرات تُعطى بـ**bindings of names (ارتباطات الأسماء)**.
 - تعبيرات جسم الدالة تُقيَّم بالنسبة إلى هذا النطاق الجديد.
 
 ```python
@@ -269,16 +269,16 @@ y = f( x )
 
 **ملاحظة المترجم:** في النصّ المستخرَج ظهر سطران متباعدان هما `xy = 3` و`z = f( y` `x )` بسبب انتقال الأعمدة في ملف PDF؛ والمقصود `x = 3` ثم `y = f( x )` كما هو واضح من الشرائح 18 إلى 24. اعتُمد التصحيح الظاهر من بقية الشرائح.
 
-## الشريحة 18: نطاق المتغيّرات — بعد تقييم `def`
+## Slide 18: **Variable scope: after evaluating `def` (بعد تقييم `def`)**
 
-جدول النطاق العام (Global Scope):
+جدول **global scope (النطاق العام)**:
 
 | الاسم | القيمة | ملاحظة |
 | --- | --- | --- |
 | `x` | — | لم يُسنَد بعد |
 | `f` | Some function code object | كائن الدالة |
 
-## الشريحة 19: نطاق المتغيّرات — بعد تنفيذ أول إسناد
+## Slide 19: **Variable scope: after the first assignment (بعد تنفيذ أول إسناد)**
 
 جدول النطاق العام:
 
@@ -287,7 +287,7 @@ y = f( x )
 | `x` | `3` | |
 | `f` | Some function code object | |
 
-## الشريحة 20: نطاق المتغيّرات — بعد استدعاء `f`
+## Slide 20: **Variable scope: after `f` is invoked (بعد استدعاء `f`)**
 
 الجداول صارت ثلاثة: النطاق العام، ونطاق جديد باسم `f scope`.
 
@@ -297,7 +297,7 @@ y = f( x )
 | Global scope | `f` | Some function code object | |
 | f scope | `x` | `3` | المعامل الصوري مربوط بالمُدخل `3` |
 
-## الشريحة 21: نطاق المتغيّرات — بعد استدعاء `f` مع المتغيّر `y`
+## Slide 21: **Variable scope: after `f` is invoked, continued (بعد استدعاء `f`، تابع)**
 
 النطاق العام فيه `y = 3` بدلًا من `x = 3`، ونطاق `f` كما هو.
 
@@ -307,7 +307,7 @@ y = f( x )
 | Global scope | `f` | Some function code object |
 | f scope | `x` | `3` |
 
-## الشريحة 22: نطاق المتغيّرات — تقييم جسم `f` في نطاق `f`
+## Slide 22: **Variable scope: evaluating the body of `f` (تقييم جسم `f`)**
 
 يُطبع `in f(x): x = 4`، واسم `x` في النطاق العام ما زال `3`.
 
@@ -317,11 +317,11 @@ y = f( x )
 | Global scope | `f` | Some function code object |
 | f scope | `x` | `4` |
 
-## الشريحة 23: نطاق المتغيّرات — أثناء `return`
+## Slide 23: **Variable scope: during return (أثناء return)**
 
 نفس جداول الشريحة 22، مع عبارة `returns 4` بجوار نطاق `f`.
 
-## الشريحة 24: نطاق المتغيّرات — بعد تنفيذ الإسناد الثاني
+## Slide 24: **Variable scope: after the second assignment (بعد تنفيذ ثاني إسناد)**
 
 نطاق `f` اختفى، وظهر اسم جديد في النطاق العام.
 
@@ -331,11 +331,11 @@ y = f( x )
 | Global scope | `f` | Some function code object |
 | Global scope | `z` | `4` |
 
-## الشريحة 25: الفكرة الكبرى (BIG IDEA)
+## Slide 25: **Big idea (الفكرة الكبرى)**
 
 عليك أن تعرف أي تعبيرٍ تنفّذه لتعرف في أي نطاقٍ أنت.
 
-## الشريحة 26: مثال آخر على النطاق (Another Scope Example)
+## Slide 26: **Another scope example (مثال آخر على النطاق)**
 
 - داخل الدالة، يمكنك الوصول إلى متغيّر مُعرَّف في الخارج.
 - داخل الدالة، لا يمكنك تعديل متغيّر مُعرَّف في الخارج. يمكن ذلك باستعمال المتغيّرات العامة `global`، لكن هذا غير مُستحسن.
@@ -375,23 +375,23 @@ h(x)
 print(x)
 ```
 
-المُخرَج: خطأ (Error).
+المُخرَج: **error (خطأ)**.
 
-## الشريحة 27: الدوال كوسائط (Functions as Arguments)
+## Slide 27: **Functions as arguments (الدوال كمعاملات)**
 
 شريحة فاصلة تعلن موضوعًا جديدًا.
 
-## الشريحة 28: الإجراءات من الرتبة العليا (Higher Order Procedures)
+## Slide 28: **Higher order procedures (الإجراءات عالية الرتبة)**
 
-- الكائنات (Objects) في بايثون لها نوع (Type): `int` و`float` و`str` و`Boolean` و`NoneType` و`function`.
-- الكائنات يمكن أن تظهر في الطرف الأيمن (RHS) من عبارة إسناد (Assignment): تربط اسمًا بكائن.
-- الكائنات يمكن استعمالها كوسيط (Argument) لإجراء (Procedure)، ويمكن إرجاعها كقيمة من إجراء.
-- الدوال كائنات من الفئة الأولى أيضًا (First Class Objects):
+- **objects (الكائنات)** في بايثون لها **type (نوع)**: `int` و`float` و`str` و`Boolean` و`NoneType` و`function`.
+- الـ objects يمكن أن تظهر في الطرف الأيمن (**RHS**) من **assignment (عبارة إسناد)**: تربط اسمًا بكائن.
+- الـ objects يمكن استعمالها كـ**argument (وسيط)** لإجراء، ويمكن إرجاعها كقيمة من إجراء.
+- الدوال **first class objects (كائنات من الفئة الأولى)** أيضًا:
   - تعامل الدوال معاملة الأنواع الأخرى بالضبط.
   - يمكن أن تكون الدوال وسائط لدالة أخرى.
   - يمكن أن تُرجِع دالة أخرى دوالًا كقيم.
 
-## الشريحة 29: الكائنات في البرنامج (Objects in a Program)
+## Slide 29: **Objects in a program (الكائنات في البرنامج)**
 
 ```python
 def is_even(i):
@@ -415,11 +415,11 @@ b = my_func(4)
 | `a` | | `False` |
 | `b` | | `True` |
 
-## الشريحة 30: الفكرة الكبرى (BIG IDEA)
+## Slide 30: **Big idea (الفكرة الكبرى)**
 
-كل شيء في بايثون كائن (an object).
+كل شيء في بايثون **object (كائن)**.
 
-## الشريحة 31: دالة كمعامل (Function as a Parameter)
+## Slide 31: **Function as a parameter (الدالة كمعامل)**
 
 ```python
 def calc(op, x, y):
@@ -436,7 +436,7 @@ def div(a,b):
 print(calc(add, 2, 3))
 ```
 
-## الشريحة 32: نفّذ الشيفرة خطوة بخطوة (Step through the code)
+## Slide 32: **Step through the code (تتبّع الشيفرة خطوة بخطوة)**
 
 الشيفرة نفسها، ومعها جدول نطاق البرنامج:
 
@@ -449,11 +449,11 @@ print(calc(add, 2, 3))
 
 السطر المطلوب تنفيذه هو `res = calc(add, 2, 3)`.
 
-## الشريحة 33: أنشئ نطاق `calc` (Create calc scope)
+## Slide 33: **Create `calc` scope (إنشاء نطاق `calc`)**
 
 الشريحة نفسها، وجدول نطاق البرنامج كما هو، وقد ظهر نطاق جديد فارغ باسم `calc scope`.
 
-## الشريحة 34: طابِق المعاملات الصورية في `calc` (Match formal params in calc)
+## Slide 34: **Match formal params in `calc` (مطابقة المعاملات الشكلية في `calc`)**
 
 | النطاق | الاسم | القيمة | ملاحظات |
 | --- | --- | --- | --- |
@@ -465,15 +465,15 @@ print(calc(add, 2, 3))
 | calc scope | `x` | `2` | |
 | calc scope | `y` | `3` | |
 
-## الشريحة 35: السطر الأول والوحيد في `calc`
+## Slide 35: **First (and only) line in `calc` (السطر الأول والوحيد في `calc`)**
 
 الشريحة نفسها، بنفس جداول الشريحة 34، والموجَّه الآن على تنفيذ `return op(x,y)`.
 
-## الشريحة 36: أنشئ نطاق `add` (Create scope of add)
+## Slide 36: **Create scope of `add` (إنشاء نطاق `add`)**
 
 الشريحة نفسها، بنفس جداول الشريحة 34، وقد ظهر نطاق ثالث باسم `add scope`.
 
-## الشريحة 37: طابِق المعاملات الصورية في `add` (Match formal params in add)
+## Slide 37: **Match formal params in `add` (مطابقة المعاملات الشكلية في `add`)**
 
 | النطاق | الاسم | القيمة | ملاحظات |
 | --- | --- | --- | --- |
@@ -487,11 +487,11 @@ print(calc(add, 2, 3))
 | add scope | `a` | `2` | |
 | add scope | `b` | `3` | |
 
-## الشريحة 38: نفّذ سطر `add`
+## Slide 38: **Execute line of `add` (نفّذ سطر `add`)**
 
 الشريحة نفسها، بنفس جداول الشريحة 37، مع عبارة `returns 5` بجوار نطاق `add`.
 
-## الشريحة 39: استبدل استدعاء الدالة بقيمة `return` (Replace func call with return)
+## Slide 39: **Replace function call with return (استبدل استدعاء الدالة بالقيمة المعادة)**
 
 الشريحة نفسها، ونطاق `add` اختفى من الجداول بعد انتهاء الدالة:
 
@@ -505,11 +505,11 @@ print(calc(add, 2, 3))
 | calc scope | `x` | `2` | |
 | calc scope | `y` | `3` | |
 
-## الشريحة 40: نفّذ سطر `calc`
+## Slide 40: **Execute line of `calc` (نفّذ سطر `calc`)**
 
 الشريحة نفسها، بنفس جداول الشريحة 39، مع عبارة `returns 5` بجوار نطاق `calc`.
 
-## الشريحة 41: استبدل استدعاء الدالة بقيمة `return`
+## Slide 41: **Replace function call with return (استبدل استدعاء الدالة بالقيمة المعادة)**
 
 الشريحة نفسها، وبقي جدول النطاق العام فقط:
 
@@ -520,9 +520,9 @@ print(calc(add, 2, 3))
 | Program Scope | `div` | — | Some function code object |
 | Program Scope | `res` | `5` | |
 
-## الشريحة 42: جرّب بنفسك! (YOU TRY IT!)
+## Slide 42: **You try it! (جرّب بنفسك!)**
 
-نفّذ تتبّعًا مشابهًا (Similar Trace) لاستدعاء الدالة:
+نفّذ **similar trace (تتبّعًا مشابهًا)** لاستدعاء الدالة:
 
 ```python
 def calc(op, x, y):
@@ -538,7 +538,7 @@ res = calc(div,2,0)
 
 ما قيمة `res`؟ وما الذي يُطبع؟
 
-## الشريحة 43: مثال آخر — الدوال كمعاملات (Another Example: Functions as Params)
+## Slide 43: **Another example: functions as params (مثال آخر: الدوال كمعاملات)**
 
 ```python
 def func_a():
@@ -559,7 +559,7 @@ print(5 + func_b(2))
 print(func_c(func_b, 3))
 ```
 
-## الشريحة 44: الدوال كمعاملات — النطاق العام (Functions as Parameters)
+## Slide 44: **Functions as parameters (الدوال كمعاملات)**
 
 جدول النطاق العام:
 
@@ -569,17 +569,17 @@ print(func_c(func_b, 3))
 | `func_b` | Some function code object |
 | `func_c` | Some function code object |
 
-## الشريحة 45: الدوال كمعاملات — نطاق `func_a`
+## Slide 45: **Functions as parameters: `func_a` scope (نطاق `func_a`)**
 
 نفس جدول النطاق العام، وقد ظهر `func_a scope`، وأصبح في النطاق العام اسم جديد قيمته `None`.
 
 **ملاحظة المترجم:** يبيّن النصّ أن تنفيذ `print(func_a())` ينشئ اسمًا في النطاق العام قيمته `None`؛ وهذا يوافق كون `func_a` لا تُرجِع شيئًا، فتُرجِع `None` ضمنًا.
 
-## الشريحة 46: الدوال كمعاملات — إكمال تنفيذ `print(func_a())`
+## Slide 46: **Functions as parameters: completing the trace (إكمال التتبّع)**
 
 الشريحة نفسها، بنفس جداول الشريحة 45.
 
-## الشريحة 47: الدوال كمعاملات — نطاق `func_b`
+## Slide 47: **Functions as parameters: `func_b` scope (نطاق `func_b`)**
 
 ظهر `func_b scope` بالمحتوى:
 
@@ -589,11 +589,11 @@ print(func_c(func_b, 3))
 
 وبقي جدول النطاق العام كما في الشريحة 44 مع اسم إضافي قيمته `None`.
 
-## الشريحة 48: الدوال كمعاملات — تنفيذ جسم `func_b`
+## Slide 48: **Functions as parameters: executing `func_b` (تنفيذ `func_b`)**
 
 الشريحة نفسها، والاسم في النطاق العام صارت قيمته `7`، لأن `5 + func_b(2)` تُنتج `7`.
 
-## الشريحة 49: الدوال كمعاملات — `func_b` تُرجِع
+## Slide 49: **Functions as parameters: `func_b` returns (عودة `func_b`)**
 
 عبارة `returns 2` بجوار نطاق `func_b` الذي صار:
 
@@ -601,11 +601,11 @@ print(func_c(func_b, 3))
 | --- | --- | --- |
 | func_b scope | `y` | `2` |
 
-## الشريحة 50: الدوال كمعاملات — إكمال السطر
+## Slide 50: **Functions as parameters: completing the trace (إكمال التتبّع)**
 
 الشريحة نفسها، وجدول النطاق العام فيه `7`، وبقي `func_b scope` بقيمة `y = 2`.
 
-## الشريحة 51: الدوال كمعاملات — نطاق `func_c`
+## Slide 51: **Functions as parameters: `func_c` scope (نطاق `func_c`)**
 
 ظهر `func_c scope`:
 
@@ -614,7 +614,7 @@ print(func_c(func_b, 3))
 | func_c scope | `f` | `func_b` | Some function code object |
 | func_c scope | `z` | — | |
 
-## الشريحة 52: الدوال كمعاملات — مطابقة المعاملات في `func_c`
+## Slide 52: **Functions as parameters: matching formal params (مطابقة المعاملات الشكلية)**
 
 | النطاق | الاسم | القيمة | ملاحظات |
 | --- | --- | --- | --- |
@@ -624,11 +624,11 @@ print(func_c(func_b, 3))
 
 مع عبارة `returns 3` بجوار نطاق `func_b`.
 
-## الشريحة 53: الدوال كمعاملات — تنفيذ جسم `func_c`
+## Slide 53: **Functions as parameters: executing `func_c` (تنفيذ `func_c`)**
 
 جدول النطاق العام فيه `7` و`3`، ويظهر نطاقا `func_c` و`func_b`، مع عبارة `returns 3` بجوار نطاق `func_c`.
 
-## الشريحة 54: جرّب بنفسك! (YOU TRY IT!)
+## Slide 54: **You try it! (جرّب بنفسك!)**
 
 اكتب دالة تحقّق هذه المواصفات:
 
@@ -642,19 +642,19 @@ def apply(criteria,n):
     """
 ```
 
-## الشريحة 55: الخلاصة (SUMMARY)
+## Slide 55: **Summary (الخلاصة)**
 
-- الدوال كائنات من الفئة الأولى (First Class Objects):
+- الدوال first class objects:
   - لها نوع.
   - يمكن إسنادها قيمة تُربط باسم.
   - يمكن استعمالها كوسيط لإجراء آخر.
   - يمكن إرجاعها كقيمة من إجراء آخر.
-- يجب الحذر من البيئات (Environments):
-  - البرنامج الرئيسي يعمل في البيئة العامة (Global Environment).
+- يجب الحذر من الـ environments:
+  - البرنامج الرئيسي يعمل في الـ global environment.
   - كل استدعاء دالة يحصل على بيئة مؤقتة جديدة.
 - هذا يتيح إنشاء شيفرة موجزة وسهلة القراءة.
 
-## الشريحة 56: MITOpenCourseWare
+## Slide 56: **MIT OpenCourseWare (بيانات النشر)**
 
 https://ocw.mit.edu
 

@@ -3,15 +3,14 @@ title: "القراءات المقررة"
 lang: ar
 ---
 
-# القراءات (Readings)
+# **Readings (القراءات)**
+الـ **textbook (الكتاب الدراسي)** هو كتاب **John Guttag (جون غوتاغ)**، *Introduction to Computation and Programming Using Python, Third Edition, with Application to Computational Modeling and Understanding Data*، الصادر عن MIT Press، ورقمه الدولي (ISBN) هو `9780262542364`. عنوانه بالعربية: «مقدمة إلى الحوسبة والبرمجة باستخدام بايثون، الطبعة الثالثة، مع تطبيقات على النمذجة الحاسوبية وفهم البيانات».
 
-الكتاب الدراسي هو كتاب جون غوتاغ (John Guttag)، *Introduction to Computation and Programming Using Python, Third Edition, with Application to Computational Modeling and Understanding Data*، الصادر عن MIT Press، ورقمه الدولي (ISBN) هو `9780262542364`. عنوانه بالعربية: «مقدمة إلى الحوسبة والبرمجة باستخدام بايثون، الطبعة الثالثة، مع تطبيقات على النمذجة الحاسوبية وفهم البيانات».
-
-[شراء الكتاب من MIT Press](https://mitpress.mit.edu/9780262542364/introduction-to-computation-and-programming-using-python/). يسير الكتاب ومحاضرات المقرر بالتوازي، وإن كان الكتاب يقدم تفاصيل أكثر عن بعض الموضوعات. راجع [أكواد الكتاب وتصويباته (Code and Errata)](https://github.com/guttag/Intro-to-Computation-and-Programming).
+[شراء الكتاب من MIT Press](https://mitpress.mit.edu/9780262542364/introduction-to-computation-and-programming-using-python/). يسير الكتاب ومحاضرات المقرر بالتوازي، وإن كان الكتاب يقدم تفاصيل أكثر عن بعض الموضوعات. راجع [أكواد **code and errata (الكتاب وتصويباته)**](https://github.com/guttag/Intro-to-Computation-and-Programming).
 
 **ملاحظة المترجم:** الجدول التالي ترجمة كاملة لتكليفات القراءة، لا ترجمة للكتاب نفسه. ترخيص OCW لا يمنح إذنًا لنسخ الكتاب أو المواد الخارجية المشار إليها.
 
-| المحاضرة | القراءة |
+| المحاضرة | readings |
 | ---: | --- |
 | 1 | الفصل 1؛ القسمان 2.1–2.2 |
 | 2 | الأقسام 2.3–2.4 |
@@ -40,7 +39,7 @@ lang: ar
 | 25 | الفصل 13 |
 | 26 | القسم 12.3؛ الفصل 17 |
 
-## المصدر والنَّسب والترخيص
+## **Source, attribution and licence (المصدر والنَّسب والترخيص)**
 
 المصدر: [القراءات الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/readings/)، `extracted/pages/readings/index.txt`. هذه ترجمة عربية للصفحة مع ملاحظة توضيحية من المترجم بشأن الحقوق.
 

@@ -1,0 +1,416 @@
+{
+ "lecture-01--index": [
+  "extracted/pages/lecture-1-introduction/index.txt"
+ ],
+ "lecture-01--transcript": [
+  "extracted/1LrNFzx4f4UlMXOcxUUcqK2lCzQpaS-Bc_transcript.layout.txt",
+  "extracted/1LrNFzx4f4UlMXOcxUUcqK2lCzQpaS-Bc_transcript.txt"
+ ],
+ "lecture-01--exercises": [
+  "extracted/mit6_100l_f22_ex01_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex01_sol.txt"
+ ],
+ "lecture-01--notes": [
+  "extracted/mit6_100l_f22_lec01.layout.txt",
+  "extracted/mit6_100l_f22_lec01.txt"
+ ],
+ "lecture-02--index": [
+  "extracted/pages/lecture-2-strings-inputoutput-branching/index.txt"
+ ],
+ "lecture-02--transcript": [
+  "extracted/6100l-lecture-2-multi-version-4_1_transcript.layout.txt",
+  "extracted/6100l-lecture-2-multi-version-4_1_transcript.txt"
+ ],
+ "lecture-02--exercises": [
+  "extracted/mit6_100l_f22_ex02_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex02_sol.txt"
+ ],
+ "lecture-02--notes": [
+  "extracted/mit6_100l_f22_lec02.layout.txt",
+  "extracted/mit6_100l_f22_lec02.txt"
+ ],
+ "lecture-03--index": [
+  "extracted/pages/lecture-3-iteration/index.txt"
+ ],
+ "lecture-03--transcript": [
+  "extracted/1jn58uDUTgM2Zg1YYoxK9CkiG-rAH9Fmh_transcript.layout.txt",
+  "extracted/1jn58uDUTgM2Zg1YYoxK9CkiG-rAH9Fmh_transcript.txt"
+ ],
+ "lecture-03--exercises": [
+  "extracted/mit6_100l_f22_ex03_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex03_sol.txt"
+ ],
+ "lecture-03--notes": [
+  "extracted/mit6_100l_f22_lec03.layout.txt",
+  "extracted/mit6_100l_f22_lec03.txt"
+ ],
+ "lecture-04--index": [
+  "extracted/pages/lecture-4-loops-over-strings-guess-and-check-binary/index.txt"
+ ],
+ "lecture-04--transcript": [
+  "extracted/1SVVezlb4h8tA4fKRJ41pWjsyaqdGdXvs_transcript.layout.txt",
+  "extracted/1SVVezlb4h8tA4fKRJ41pWjsyaqdGdXvs_transcript.txt"
+ ],
+ "lecture-04--exercises": [
+  "extracted/mit6_100l_f22_ex04_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex04_sol.txt"
+ ],
+ "lecture-04--notes": [
+  "extracted/mit6_100l_f22_lec04.layout.txt",
+  "extracted/mit6_100l_f22_lec04.txt"
+ ],
+ "lecture-05--index": [
+  "extracted/pages/lecture-5-floats-and-approximation-methods/index.txt"
+ ],
+ "lecture-05--transcript": [
+  "extracted/1sdzlNzf_U9Dl1VICMcDzaSFH3WDS2W3x_transcript.layout.txt",
+  "extracted/1sdzlNzf_U9Dl1VICMcDzaSFH3WDS2W3x_transcript.txt"
+ ],
+ "lecture-05--exercises": [
+  "extracted/mit6_100l_f22_ex05_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex05_sol.txt"
+ ],
+ "lecture-05--notes": [
+  "extracted/mit6_100l_f22_lec05.layout.txt",
+  "extracted/mit6_100l_f22_lec05.txt"
+ ],
+ "lecture-06--index": [
+  "extracted/pages/lecture-6-bisection-search/index.txt"
+ ],
+ "lecture-06--transcript": [
+  "extracted/1ZzX65dND58Lig0K6fcjTbpA5FiKIhAcx_transcript.layout.txt",
+  "extracted/1ZzX65dND58Lig0K6fcjTbpA5FiKIhAcx_transcript.txt"
+ ],
+ "lecture-06--exercises": [
+  "extracted/mit6_100l_f22_ex06_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex06_sol.txt"
+ ],
+ "lecture-06--notes": [
+  "extracted/mit6_100l_f22_lec06.layout.txt",
+  "extracted/mit6_100l_f22_lec06.txt"
+ ],
+ "lecture-07--index": [
+  "extracted/pages/lecture-7-decomposition-abstraction-functions/index.txt"
+ ],
+ "lecture-07--transcript": [
+  "extracted/1NWsD4yStlMPsvHXGgvg0oT1zF13vXErk_transcript.layout.txt",
+  "extracted/1NWsD4yStlMPsvHXGgvg0oT1zF13vXErk_transcript.txt"
+ ],
+ "lecture-07--exercises": [
+  "extracted/mit6_100l_f22_ex07_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex07_sol.txt"
+ ],
+ "lecture-07--notes": [
+  "extracted/mit6_100l_f22_lec07.layout.txt",
+  "extracted/mit6_100l_f22_lec07.txt"
+ ],
+ "lecture-08--index": [
+  "extracted/pages/lecture-8-functions-as-objects/index.txt"
+ ],
+ "lecture-08--transcript": [
+  "extracted/1fkfiNALPDISPZW42aeW-nV_AJwXJ6fWN_transcript.layout.txt",
+  "extracted/1fkfiNALPDISPZW42aeW-nV_AJwXJ6fWN_transcript.txt"
+ ],
+ "lecture-08--exercises": [
+  "extracted/mit6_100l_f22_ex08_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex08_sol.txt"
+ ],
+ "lecture-08--notes": [
+  "extracted/mit6_100l_f22_lec08.layout.txt",
+  "extracted/mit6_100l_f22_lec08.txt"
+ ],
+ "lecture-09--index": [
+  "extracted/pages/lecture-9-lambda-functions-tuples-and-lists/index.txt"
+ ],
+ "lecture-09--transcript": [
+  "extracted/1lMet5GPIW1ZhnesX_FN2udiX7bcr0mJd_transcript.layout.txt",
+  "extracted/1lMet5GPIW1ZhnesX_FN2udiX7bcr0mJd_transcript.txt"
+ ],
+ "lecture-09--exercises": [
+  "extracted/mit6_100l_f22_ex09_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex09_sol.txt"
+ ],
+ "lecture-09--notes": [
+  "extracted/mit6_100l_f22_lec09.layout.txt",
+  "extracted/mit6_100l_f22_lec09.txt"
+ ],
+ "lecture-10--index": [
+  "extracted/pages/lecture-10-lists-mutability/index.txt"
+ ],
+ "lecture-10--transcript": [
+  "extracted/1thJR8x0QK8HpwQ3OqOE-MVtYg_P0QZ_T_transcript.layout.txt",
+  "extracted/1thJR8x0QK8HpwQ3OqOE-MVtYg_P0QZ_T_transcript.txt"
+ ],
+ "lecture-10--exercises": [
+  "extracted/mit6_100l_f22_ex10_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex10_sol.txt"
+ ],
+ "lecture-10--notes": [
+  "extracted/mit6_100l_f22_lec10.layout.txt",
+  "extracted/mit6_100l_f22_lec10.txt"
+ ],
+ "lecture-11--index": [
+  "extracted/pages/lecture-11-aliasing-cloning/index.txt"
+ ],
+ "lecture-11--transcript": [
+  "extracted/1We_TL7FBrn8k8Fh5XnBgrQuG6qDsI4is_transcript.layout.txt",
+  "extracted/1We_TL7FBrn8k8Fh5XnBgrQuG6qDsI4is_transcript.txt"
+ ],
+ "lecture-11--exercises": [
+  "extracted/mit6_100l_f22_ex11_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex11_sol.txt"
+ ],
+ "lecture-11--notes": [
+  "extracted/mit6_100l_f22_lec11.layout.txt",
+  "extracted/mit6_100l_f22_lec11.txt"
+ ],
+ "lecture-12--index": [
+  "extracted/pages/lecture-12-list-comprehension-functions-as-objects-testing-debugging/index.txt"
+ ],
+ "lecture-12--transcript": [
+  "extracted/1yicNRax_Y6uXUq1RhogtauUcSorMMd66_transcript.layout.txt",
+  "extracted/1yicNRax_Y6uXUq1RhogtauUcSorMMd66_transcript.txt"
+ ],
+ "lecture-12--exercises": [
+  "extracted/mit6_100l_f22_ex12_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex12_sol.txt"
+ ],
+ "lecture-12--notes": [
+  "extracted/mit6_100l_f22_lec12.layout.txt",
+  "extracted/mit6_100l_f22_lec12.txt"
+ ],
+ "lecture-13--index": [
+  "extracted/pages/lecture-13-exceptions-assertions/index.txt"
+ ],
+ "lecture-13--transcript": [
+  "extracted/1tniTNqJJXR2M7JRpXHVinHY3MoCnxgyp_transcript.layout.txt",
+  "extracted/1tniTNqJJXR2M7JRpXHVinHY3MoCnxgyp_transcript.txt"
+ ],
+ "lecture-13--exercises": [
+  "extracted/mit6_100l_f22_ex13_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex13_sol.txt"
+ ],
+ "lecture-13--notes": [
+  "extracted/mit6_100l_f22_lec13.layout.txt",
+  "extracted/mit6_100l_f22_lec13.txt"
+ ],
+ "lecture-14--index": [
+  "extracted/pages/lecture-14-dictionaries/index.txt"
+ ],
+ "lecture-14--transcript": [
+  "extracted/1U0kBprsi-v9QhXIZdGgvCZd92936dmcz_transcript.layout.txt",
+  "extracted/1U0kBprsi-v9QhXIZdGgvCZd92936dmcz_transcript.txt"
+ ],
+ "lecture-14--exercises": [
+  "extracted/mit6_100l_f22_ex14_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex14_sol.txt"
+ ],
+ "lecture-14--notes": [
+  "extracted/mit6_100l_f22_lec14.layout.txt",
+  "extracted/mit6_100l_f22_lec14.txt"
+ ],
+ "lecture-15--index": [
+  "extracted/pages/lecture-15-recursion/index.txt"
+ ],
+ "lecture-15--transcript": [
+  "extracted/1uFTx7VBCy0zz2tZxzgf-VjE9TAsYp_0k_transcript.layout.txt",
+  "extracted/1uFTx7VBCy0zz2tZxzgf-VjE9TAsYp_0k_transcript.txt"
+ ],
+ "lecture-15--exercises": [
+  "extracted/mit6_100l_f22_ex15_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex15_sol.txt"
+ ],
+ "lecture-15--notes": [
+  "extracted/mit6_100l_f22_lec15.layout.txt",
+  "extracted/mit6_100l_f22_lec15.txt"
+ ],
+ "lecture-16--index": [
+  "extracted/pages/lecture-16-recursion-on-non-numerics/index.txt"
+ ],
+ "lecture-16--transcript": [
+  "extracted/1hkR9BnkJ6tULeV8uM23dCK3mIdAL-omX_transcript.layout.txt",
+  "extracted/1hkR9BnkJ6tULeV8uM23dCK3mIdAL-omX_transcript.txt"
+ ],
+ "lecture-16--exercises": [
+  "extracted/mit6_100l_f22_ex16_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex16_sol.txt"
+ ],
+ "lecture-16--notes": [
+  "extracted/mit6_100l_f22_lec16.layout.txt",
+  "extracted/mit6_100l_f22_lec16.txt"
+ ],
+ "lecture-17--index": [
+  "extracted/pages/lecture-17-python-classes/index.txt"
+ ],
+ "lecture-17--transcript": [
+  "extracted/1jlgqPffb0jTD1GJmYxnukqh0qw6RY0Wv_transcript.layout.txt",
+  "extracted/1jlgqPffb0jTD1GJmYxnukqh0qw6RY0Wv_transcript.txt"
+ ],
+ "lecture-17--exercises": [
+  "extracted/mit6_100l_f22_ex17_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex17_sol.txt"
+ ],
+ "lecture-17--notes": [
+  "extracted/mit6_100l_f22_lec17.layout.txt",
+  "extracted/mit6_100l_f22_lec17.txt"
+ ],
+ "lecture-18--index": [
+  "extracted/pages/lecture-18-more-python-class-methods/index.txt"
+ ],
+ "lecture-18--transcript": [
+  "extracted/1H2sYXjAUBaCmU_W-8a9MZk-H-jYu14Za_transcript.layout.txt",
+  "extracted/1H2sYXjAUBaCmU_W-8a9MZk-H-jYu14Za_transcript.txt"
+ ],
+ "lecture-18--exercises": [
+  "extracted/mit6_100l_f22_ex18_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex18_sol.txt"
+ ],
+ "lecture-18--notes": [
+  "extracted/mit6_100l_f22_lec18.layout.txt",
+  "extracted/mit6_100l_f22_lec18.txt"
+ ],
+ "lecture-19--index": [
+  "extracted/pages/lecture-19-inheritance/index.txt"
+ ],
+ "lecture-19--transcript": [
+  "extracted/1jicSeVbkfCJ6PQAOsX0o52Z998OZwDoD_transcript.layout.txt",
+  "extracted/1jicSeVbkfCJ6PQAOsX0o52Z998OZwDoD_transcript.txt"
+ ],
+ "lecture-19--exercises": [
+  "extracted/mit6_100l_f22_ex19_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex19_sol.txt"
+ ],
+ "lecture-19--notes": [
+  "extracted/mit6_100l_f22_lec19.layout.txt",
+  "extracted/mit6_100l_f22_lec19.txt"
+ ],
+ "lecture-20--index": [
+  "extracted/pages/lecture-20-fitness-tracker-object-oriented-programming-example/index.txt"
+ ],
+ "lecture-20--transcript": [
+  "extracted/1l8mjRn1hi9LyjpsOLlLbZwxdsseNS_va_transcript.layout.txt",
+  "extracted/1l8mjRn1hi9LyjpsOLlLbZwxdsseNS_va_transcript.txt"
+ ],
+ "lecture-20--exercises": [
+  "extracted/mit6_100l_f22_ex20_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex20_sol.txt"
+ ],
+ "lecture-20--notes": [
+  "extracted/mit6_100l_f22_lec20.layout.txt",
+  "extracted/mit6_100l_f22_lec20.txt"
+ ],
+ "lecture-21--index": [
+  "extracted/pages/lecture-21-timing-programs-counting-operations/index.txt"
+ ],
+ "lecture-21--transcript": [
+  "extracted/1xvoC1C2Y-utkqO-wB9gc4lhFPNpM5Zjj_transcript.layout.txt",
+  "extracted/1xvoC1C2Y-utkqO-wB9gc4lhFPNpM5Zjj_transcript.txt"
+ ],
+ "lecture-21--notes": [
+  "extracted/mit6_100l_f22_lec21.layout.txt",
+  "extracted/mit6_100l_f22_lec21.txt"
+ ],
+ "lecture-22--index": [
+  "extracted/pages/lecture-22-big-oh-and-theta/index.txt"
+ ],
+ "lecture-22--transcript": [
+  "extracted/1A8qBYXfGlxrh1AzmvG-kNRw4M5bppdQ-_transcript.layout.txt",
+  "extracted/1A8qBYXfGlxrh1AzmvG-kNRw4M5bppdQ-_transcript.txt"
+ ],
+ "lecture-22--exercises": [
+  "extracted/mit6_100l_f22_ex22_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex22_sol.txt"
+ ],
+ "lecture-22--notes": [
+  "extracted/mit6_100l_f22_lec22.layout.txt",
+  "extracted/mit6_100l_f22_lec22.txt"
+ ],
+ "lecture-23--index": [
+  "extracted/pages/lecture-23-complexity-classes-examples/index.txt"
+ ],
+ "lecture-23--transcript": [
+  "extracted/1xR3e2ychp7hYL-4PwrUUucM6a_hYVwvo_transcript.layout.txt",
+  "extracted/1xR3e2ychp7hYL-4PwrUUucM6a_hYVwvo_transcript.txt"
+ ],
+ "lecture-23--exercises": [
+  "extracted/mit6_100l_f22_ex23_sol.layout.txt",
+  "extracted/mit6_100l_f22_ex23_sol.txt"
+ ],
+ "lecture-23--notes": [
+  "extracted/mit6_100l_f22_lec23.layout.txt",
+  "extracted/mit6_100l_f22_lec23.txt"
+ ],
+ "lecture-24--index": [
+  "extracted/pages/lecture-24-sorting-algorithms/index.txt"
+ ],
+ "lecture-24--transcript": [
+  "extracted/1VUHQTtGcGveZjWvzAwGFp2hH-QuimE7-_transcript.layout.txt",
+  "extracted/1VUHQTtGcGveZjWvzAwGFp2hH-QuimE7-_transcript.txt"
+ ],
+ "lecture-24--notes": [
+  "extracted/mit6_100l_f22_lec24.layout.txt",
+  "extracted/mit6_100l_f22_lec24.txt"
+ ],
+ "lecture-25--index": [
+  "extracted/pages/lecture-25-plotting/index.txt"
+ ],
+ "lecture-25--transcript": [
+  "extracted/1cvnthuuvW853odAxpelaAUZkddb8M-tf_transcript.layout.txt",
+  "extracted/1cvnthuuvW853odAxpelaAUZkddb8M-tf_transcript.txt"
+ ],
+ "lecture-25--notes": [
+  "extracted/mit6_100l_f22_lec25.layout.txt",
+  "extracted/mit6_100l_f22_lec25.txt"
+ ],
+ "lecture-26--index": [
+  "extracted/pages/lecture-26-list-access-hashing-simulations-and-wrap-up/index.txt"
+ ],
+ "lecture-26--transcript": [
+  "extracted/1Jf1_GNVjvRScJqmNBDRrxyK6igxPavZg_transcript.layout.txt",
+  "extracted/1Jf1_GNVjvRScJqmNBDRrxyK6igxPavZg_transcript.txt"
+ ],
+ "lecture-26--notes": [
+  "extracted/mit6_100l_f22_lec26.layout.txt",
+  "extracted/mit6_100l_f22_lec26.txt"
+ ],
+ "problem-sets--index": [
+  "extracted/mit6_100l_f22_ps0.layout.txt",
+  "extracted/mit6_100l_f22_ps0.txt"
+ ],
+ "problem-sets--ps1": [
+  "extracted/mit6_100l_f22_ps1.layout.txt",
+  "extracted/mit6_100l_f22_ps1.txt"
+ ],
+ "problem-sets--ps2": [
+  "extracted/mit6_100l_f22_ps2.layout.txt",
+  "extracted/mit6_100l_f22_ps2.txt"
+ ],
+ "problem-sets--ps3": [
+  "extracted/mit6_100l_f22_ps3.layout.txt",
+  "extracted/mit6_100l_f22_ps3.txt"
+ ],
+ "problem-sets--ps4": [
+  "extracted/mit6_100l_f22_ps4.layout.txt",
+  "extracted/mit6_100l_f22_ps4.txt"
+ ],
+ "problem-sets--ps5": [
+  "extracted/mit6_100l_f22_ps5.layout.txt",
+  "extracted/mit6_100l_f22_ps5.txt"
+ ],
+ "recitations--index": [
+  "extracted/mit6_100l_f22_rec01.layout.txt",
+  "extracted/mit6_100l_f22_rec01.txt"
+ ],
+ "course--calendar": [
+  "extracted/pages/calendar/index.txt"
+ ],
+ "course--index": [
+  "extracted/pages/syllabus/index.txt"
+ ],
+ "course--readings": [
+  "extracted/pages/readings/index.txt"
+ ],
+ "instructor-insights--index": [
+  "extracted/pages/instructor-insights/index.txt"
+ ]
+}

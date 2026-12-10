@@ -4,15 +4,15 @@ lang: ar
 source: "https://stevekinney.com/courses/aws/static-site-deployment-exercise"
 ---
 
-ستنشر موقعًا ثابتًا من الصفر إلى الإنتاج. بلا اختصارات، وبلا تخطّي خطوات. هذا هو تمريني المفضّل في الدورة كلها. وبحلول النهاية، سيكون موقعك متاحًا مباشرةً على نطاق `*.cloudfront.net`—يُقدَّم عبر CloudFront، ومؤمّنًا بـHTTPS، ومخزّنًا في حاوية S3 خاصة. يدمج هذا التمرين مسار الاستضافة الثابتة الأساسي: IAM وS3 وCloudFront وOAC.
+ستنشر موقعًا ثابتًا من الصفر إلى الإنتاج. بلا اختصارات، وبلا تخطّي خطوات. هذا هو تمريني المفضّل في الدورة كلها. وبحلول النهاية، سيكون موقعك متاحًا مباشرةً على نطاق `*.cloudfront.net`—يُقدَّم عبر CloudFront، ومؤمّنًا بـHTTPS، ومخزّنًا في **bucket (حاوية)** S3 خاصة. يدمج هذا التمرين مسار الاستضافة الثابتة الأساسي: IAM وS3 وCloudFront وOAC.
 
-## لماذا يهمّ هذا
+## Why it matters (لماذا يهمّ هذا)
 
 لقد بنيت كل قطعة على حدة في أقسام الاستضافة الثابتة المبكّرة. ويثبت هذا التمرين أنها تتكامل في نشر عامل. وهو أيضًا تجربة أولية لسير العمل الذي ستؤتمته بـGitHub Actions: فكل خطوة يدوية هنا تقابل خطوة في خط أنابيب CI/CD لديك. وإن استطعت فعلها يدويًا، فأنت تفهم ما تفعله الأتمتة.
 
 إن أردت نسخة AWS من سير العمل من طرف إلى طرف مفتوحة أثناء عملك، فأبقِ [درس موقع S3 الثابت](https://docs.aws.amazon.com/AmazonS3/latest/userguide/HostingWebsiteOnS3Setup.html) و[دليل OAC في CloudFront](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-content-restricting-access-to-s3.html) قريبين منك.
 
-## المتطلّبات المسبقة {#prerequisites}
+## Prerequisites (المتطلّبات المسبقة) {#prerequisites}
 
 قبل أن تبدأ:
 
@@ -24,17 +24,17 @@ mkdir -p build
 echo '<!DOCTYPE html><html><head><title>My Site</title></head><body><h1>It works.</h1></body></html>' > build/index.html
 ```
 
-## إنشاء حاوية S3
+## Create the S3 bucket (إنشاء حاوية S3)
 
-أنشئ حاوية لحفظ ملفاتك الثابتة. واحجب كل وصول عام من البداية—فسيكون CloudFront الطريق الوحيد للوصول إلى هذه الملفات.
+أنشئ bucket لحفظ ملفاتك الثابتة. واحجب كل وصول عام من البداية—فسيكون CloudFront الطريق الوحيد للوصول إلى هذه الملفات.
 
-- أنشئ الحاوية عبر `aws s3 mb`.
+- أنشئ الـ bucket عبر `aws s3 mb`.
 - فعّل حجب الوصول العام عبر `aws s3api put-public-access-block`.
-- تحقّق من وجود الحاوية عبر `aws s3 ls`.
+- تحقّق من وجود الـ bucket عبر `aws s3 ls`.
 
 راجع [إنشاء حاوية وتهيئتها](https://stevekinney.com/courses/aws/creating-and-configuring-a-bucket) للأوامر.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 ```bash
 aws s3api get-public-access-block \
@@ -45,9 +45,9 @@ aws s3api get-public-access-block \
 
 ينبغي أن تكون الإعدادات الأربعة كلها `true`.
 
-## تحميل موقعك
+## Upload your site (تحميل موقعك)
 
-زامن دليل بنائك مع الحاوية:
+زامن دليل بنائك مع الـ bucket:
 
 ```bash
 aws s3 sync ./build s3://my-frontend-app-assets \
@@ -55,9 +55,9 @@ aws s3 sync ./build s3://my-frontend-app-assets \
   --output json
 ```
 
-راجع [تحميل الملفات وتنظيمها](https://stevekinney.com/courses/aws/uploading-and-organizing-files) لخيارات مثل ترويسات `--cache-control`.
+راجع [تحميل الملفات وتنظيمها](https://stevekinney.com/courses/aws/uploading-and-organizing-files) لخيارات مثل **headers (ترويسات)** `--cache-control`.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 ```bash
 aws s3 ls s3://my-frontend-app-assets \
@@ -66,9 +66,9 @@ aws s3 ls s3://my-frontend-app-assets \
 
 ينبغي أن ترى `index.html` (وأي ملفات أخرى) مدرجة.
 
-## إنشاء تحكّم بالوصول إلى الأصل
+## Create an origin access control (إنشاء تحكّم بالوصول إلى الأصل)
 
-أنشئ OAC سيستخدمه CloudFront لمصادقة الطلبات إلى حاوية S3 لديك:
+أنشئ OAC سيستخدمه CloudFront لمصادقة الطلبات إلى bucket S3 لديك:
 
 - استخدم `aws cloudfront create-origin-access-control`.
 - اضبط `SigningProtocol` على `sigv4`، و`SigningBehavior` على `always`، و`OriginAccessControlOriginType` على `s3`.
@@ -76,7 +76,7 @@ aws s3 ls s3://my-frontend-app-assets \
 
 راجع [التحكّم في الوصول إلى الأصل في S3](https://stevekinney.com/courses/aws/origin-access-control-for-s3).
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 ```bash
 aws cloudfront list-origin-access-controls \
@@ -87,22 +87,22 @@ aws cloudfront list-origin-access-controls \
 
 ينبغي أن يظهر OAC الخاص بك في القائمة.
 
-## إنشاء توزيع CloudFront
+## Create a CloudFront distribution (إنشاء توزيع CloudFront)
 
-أنشئ توزيعًا يربط الحاوية وOAC والشهادة معًا. وينبغي أن تتضمّن تهيئة توزيعك:
+أنشئ توزيعًا يربط الـ bucket وOAC وـ **certificate (شهادة)** معًا. وينبغي أن تتضمّن تهيئة توزيعك:
 
-- **الأصل**: حاوية S3 لديك مع إرفاق معرّف OAC.
+- **الأصل**: bucket S3 لديك مع إرفاق معرّف OAC.
 - **كائن الجذر الافتراضي**: `index.html`.
 - **سياسة بروتوكول المشاهد**: `redirect-to-https`.
-- **سياسة التخزين المؤقت**: السياسة المُدارة `CachingOptimized` (`658327ea-f89d-4fab-a63d-7e88639e58f6`).
-- **استجابات الأخطاء المخصّصة**: اربط 403 و404 بـ`/index.html` مع رمز استجابة 200.
-- **شهادة المشاهد**: استخدم شهادة CloudFront الافتراضية (`CloudFrontDefaultCertificate: true`).
+- ****cache policy (سياسة التخزين المؤقت)****: السياسة المُدارة `CachingOptimized` (`658327ea-f89d-4fab-a63d-7e88639e58f6`).
+- ****custom error responses (استجابات الأخطاء المخصّصة)****: اربط 403 و404 بـ`/index.html` مع رمز استجابة 200.
+- **certificate المشاهد**: استخدم certificate CloudFront الافتراضية (`CloudFrontDefaultCertificate: true`).
 
 راجع [إنشاء توزيع CloudFront](https://stevekinney.com/courses/aws/creating-a-cloudfront-distribution) و[صفحات الأخطاء المخصّصة وتوجيه SPA](https://stevekinney.com/courses/aws/custom-error-pages-and-spa-routing).
 
-احفظ معرّف التوزيع واسم النطاق من الاستجابة.
+احفظ معرّف **distribution (توزيع)** واسم النطاق من الاستجابة.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 انتظر النشر:
 
@@ -120,9 +120,9 @@ curl -I https://YOUR_CLOUDFRONT_DOMAIN/index.html
 
 ينبغي أن تحصل على `200 OK`.
 
-## تحديث سياسة حاوية S3
+## Update the S3 bucket policy (تحديث سياسة حاوية S3)
 
-استبدل سياسة الحاوية بحيث تسمح لـCloudFront فقط بالقراءة من الحاوية:
+استبدل سياسة الـ bucket بحيث تسمح لـCloudFront فقط بالقراءة من الـ bucket:
 
 - **الأصل**: أصل الخدمة `cloudfront.amazonaws.com`.
 - **الإجراء**: `s3:GetObject`.
@@ -131,7 +131,7 @@ curl -I https://YOUR_CLOUDFRONT_DOMAIN/index.html
 
 راجع [التحكّم في الوصول إلى الأصل في S3](https://stevekinney.com/courses/aws/origin-access-control-for-s3) و[سياسات الحاوية والوصول العام](https://stevekinney.com/courses/aws/bucket-policies-and-public-access).
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 ينبغي أن يظل CloudFront يعمل:
 
@@ -147,7 +147,7 @@ curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 
 ينبغي أن يُرجع `403 Forbidden`.
 
-## التحقّق من خط الأنابيب الكامل
+## Verify the complete pipeline (التحقّق من خط الأنابيب الكامل)
 
 مرّ على كل طبقة من طبقات خط الأنابيب:
 
@@ -162,13 +162,13 @@ curl -I https://YOUR_CLOUDFRONT_DOMAIN/any/spa/route
 curl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html
 ```
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
 - `curl -I https://YOUR_CLOUDFRONT_DOMAIN` يعيد `200 OK`
-- `curl -I https://YOUR_CLOUDFRONT_DOMAIN/any/spa/route` يعيد `200 OK` (توجيه SPA)
+- `curl -I https://YOUR_CLOUDFRONT_DOMAIN/any/spa/route` يعيد `200 OK` (**SPA routing (توجيه SPA)**)
 - الوصول المباشر إلى S3 يعيد `403 Forbidden`
 
-## اختبار عملية نشر
+## Test a deployment (اختبار عملية نشر)
 
 انشر تغييرًا للتحقّق من أن دورة التحديث تعمل:
 
@@ -194,20 +194,20 @@ aws cloudfront create-invalidation \
 
 1. انتظر دقيقة، ثم أعد تحميل `https://YOUR_CLOUDFRONT_DOMAIN`. ينبغي أن ترى المحتوى المحدّث.
 
-### نقطة تحقّق
+### Checkpoint (نقطة تحقّق)
 
-محتواك المحدّث متاح مباشرةً على `https://YOUR_CLOUDFRONT_DOMAIN`. ودورة النشر (المزامنة + الإبطال) تعمل من طرف إلى طرف.
+محتواك المحدّث متاح مباشرةً على `https://YOUR_CLOUDFRONT_DOMAIN`. ودورة النشر (المزامنة + **invalidation (إبطال)**) تعمل من طرف إلى طرف.
 
-## تشخيص الأعطال
+## Failure diagnosis (تشخيص الأعطال)
 
-- **يعيد CloudFront الخطأ `403 Forbidden` لملفات موجودة:** سياسة حاوية S3 لا تثق بتحكّم الوصول إلى الأصل الخاص بتوزيعك، أو أن الأصل لا يزال مهيّأً بشكل غير صحيح.
-- **لا تظهر الصفحة المحدّثة أبدًا بعد المزامنة:** وصل الملف الجديد إلى S3، لكن CloudFront لا يزال يقدّم النسخة المخزّنة مؤقتًا. تأكّد من اكتمال الإبطال قبل إعادة الاختبار.
+- **يعيد CloudFront الخطأ `403 Forbidden` لملفات موجودة:** سياسة bucket S3 لا تثق بـ **origin access control (التحكّم في الوصول إلى الأصل)** الخاص بتوزيعك، أو أن الأصل لا يزال مهيّأً بشكل غير صحيح.
+- **لا تظهر الصفحة المحدّثة أبدًا بعد المزامنة:** وصل الملف الجديد إلى S3، لكن CloudFront لا يزال يقدّم النسخة المخزّنة مؤقتًا. تأكّد من اكتمال الـ invalidation قبل إعادة الاختبار.
 
-## أهداف إضافية
+## Stretch goals (أهداف إضافية)
 
-- **ترويسات تخزين مؤقت متباينة**: أعد تحميل أصولك مع `--cache-control "public, max-age=31536000, immutable"` للملفات المُجزَّأة و`--cache-control "public, max-age=60"` لـ`index.html`. تحقّق من ظهور الترويسات في استجابات `curl -I`.
-- **ترويسات أمان**: أرفق السياسة المُدارة `SecurityHeadersPolicy` (`67f7725c-6f97-4210-82d7-5512b31e9d03`) بسلوك التخزين المؤقت الافتراضي لتوزيعك. تحقّق من ظهور `strict-transport-security` و`x-content-type-options` و`x-frame-options` في ترويسات الاستجابة.
-- **سكربت نشر**: اكتب سكربت `deploy.sh` يؤتمت خطوتي المزامنة والإبطال. راجع [أتمتة النشر باستخدام AWS CLI](https://stevekinney.com/courses/aws/automating-deploys-with-aws-cli) للقالب.
+- **headers تخزين مؤقت متباينة**: أعد تحميل أصولك مع `--cache-control "public, max-age=31536000, immutable"` للملفات المُجزَّأة و`--cache-control "public, max-age=60"` لـ`index.html`. تحقّق من ظهور الـ headers في استجابات `curl -I`.
+- **headers أمان**: أرفق السياسة المُدارة `SecurityHeadersPolicy` (`67f7725c-6f97-4210-82d7-5512b31e9d03`) بسلوك التخزين المؤقت الافتراضي لتوزيعك. تحقّق من ظهور `strict-transport-security` و`x-content-type-options` و`x-frame-options` في headers الاستجابة.
+- **سكربت نشر**: اكتب سكربت `deploy.sh` يؤتمت خطوتي المزامنة والـ invalidation. راجع [أتمتة النشر باستخدام AWS CLI](https://stevekinney.com/courses/aws/automating-deploys-with-aws-cli) للقالب.
 
 > **نصيحة**
 >

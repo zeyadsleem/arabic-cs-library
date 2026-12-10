@@ -1,0 +1,333 @@
+# Terminology standard
+
+How the English term and the Arabic term live together in this library. The owner's rule, and the only rule: **the English term is the primary label; the Arabic gloss appears once, in parentheses, at the term's first appearance on a page. The prose stays Arabic.**
+
+Read this page before touching any course. It is written so that two people (or two agents) reading it produce the same style on two different pages.
+
+## The rule
+
+1. **First appearance on a page.** English term first, Arabic gloss in parentheses, bolded:
+   `**computational process (العمليّة الحسابيّة)**`
+2. **Every later mention on that page.** The English term alone, no gloss, no bold:
+   `فالـ processes كائناتٌ مجرّدةٌ تسكن الحواسيب.`
+3. **Prose stays Arabic.** Sentence structure, verbs, connectors, case endings on Arabic words: Arabic. Only the term itself crosses over.
+4. **One page, one gloss.** The same term gets a gloss again on the next page, because readers land on pages, not books.
+5. **Headings carry both.** A heading becomes English with the Arabic in parentheses:
+   `#### 1.1.6 Conditional expressions and predicates (التعابير الشرطيّة والمسندات)`
+
+   This is library-wide and it has no exceptions: a heading is always `English (عربي)` with the English term first, never Arabic alone. The same holds for video titles and running heads, because they are headings a reader sees rather than prose. `ostep` already conforms. SICP did not, and the gap showed up on a rendered video before anyone caught it in the source.
+
+## How الـ attaches
+
+Arabic marks definiteness with the article. Attach it to the English word with a tatweel, no space:
+
+- `الـ process` · `الـ processes` · `الـ data` · `الـ programs` · `الـ operator`
+
+Rules that follow from Arabic grammar, and why this works:
+
+- A non-human plural takes feminine-singular agreement, so an English plural sits comfortably in an Arabic sentence: `والـ processes كائناتٌ مجرّدةٌ` · `والـ programs التي نستخدمها` · `فإنّ الـ processes الناتجة ستؤدّي`.
+- No tanwin, no case ending, no dual on a Latin word.
+- The clitics بـ, لـ and كـ take the tatweel: `بـ Bugbot` · `لـ Bugbot` · `كـ Bugbot`. The conjunction does not: `و` and `ف` stay bare and glued to the word, no tatweel and no space, as in `وBugbot` or `فRSpec`. When the noun already carries the article the two combine normally: `والـ processes`. The corpus settles this rather than taste: in `main` the bare `و` form outnumbers `والـ` by more than a hundred to one, and the tatweel clitics outnumber `بالـ` and `للـ` by two orders of magnitude.
+ If a sentence needs a case ending, restructure the sentence instead.
+- Don't stack: `الـ primitive procedures` is fine, `الـprimitive procedures` is not, and never two articles.
+- One or two English words after الـ is the limit. Three or more reads broken (`الـ visual regression testing`), so a longer term takes the bold bilingual form at first appearance, `**visual regression testing (الاختبار المرئي للانحدار)**`, and later mentions go back to Arabic. This is a word count, not a ban on the two-word case above.
+
+## The two exceptions
+
+Where the rule genuinely breaks Arabic, keep the Arabic and mark the spot in the file with an HTML comment. Do not silently fall back, and do not force a broken sentence.
+
+**1. Verb slots.** An English verb cannot carry Arabic tense, person or gender.
+
+```markdown
+فإنّهم **debug (يُصحّحون)** برامجهم. <!-- EXC(a): verb slot -->
+```
+
+English first here too, because the reference page does it that way and the page is the approved shape. The Arabic verb form sits in the parentheses as the gloss. The marker stays short: the reasoning belongs in the pull request, not in the page.
+
+**2. إضافة chains.** When the source's term is the second half of a possessive chain, English word order cannot express it without breaking the sentence.
+
+```markdown
+تركيب التعابير  →  keep the Arabic noun and gloss it; do not write "تركيب of expressions"
+```
+
+Every exception goes in the pull request description as a list, so the owner sees them instead of finding them buried in the text.
+
+## What converts, and what does not
+
+**Converts: terms of the discipline.** `function`, `array`, `matrix`, `loop`, `compiler`, `predicate`, `operand`, `closure`, `heap`, `stack`, `type`, `scope`. These are the words a reader comes to this library to learn in both languages, and they are the reason the pass exists.
+
+**Does not convert: plain nouns, academic disciplines, product names, person names.** Mathematics stays الرياضيات; a person called Knuth stays Knuth; a language called Scheme stays Scheme; "the design of the program" is prose, not terminology.
+
+The failure this prevents: an agent converts the technical words and leaves the core vocabulary in Arabic, so a page ends up with `الـ compiler` in one sentence and `مصفوفة رياضية` in the next. That mix is exactly the inconsistency the pass is meant to remove. Decide per term by asking what the source means by it, and be consistent on the page.
+
+## Acronyms
+
+One pair of parentheses holds the Arabic gloss and then the acronym, separated by an Arabic comma:
+
+`**instruction set architecture (معمارية مجموعة التعليمات، ISA)**`
+
+Not `**instruction set architecture (معمارية مجموعة التعليمات) (ISA)**`. After the first appearance, the acronym alone carries the sentence: `فالـ ISA هي...`.
+
+## Do nots
+
+- **No unreviewed mechanical replacement.** A scripted first pass is allowed when all three of these hold: the script is guarded (it matches a known, narrow pattern rather than guessing), the whole diff is read line by line against `content-src/` before the push, and the pull request body says the pass was script-assisted. What stays forbidden is a find-and-replace nobody read, or a map applied to pages without reading them. A library-wide heading pass is the case this permits: it pairs each Arabic heading with its English source by position, which is alignment against the source, not a lexicon map. A script that did the bulk of a page earns extra suspicion, not less: on one course a scripted pass was wrong on about one changed line in ten (a matrix rendered as an array, a lost plural, an Arabic possessive suffix glued onto an English word), which is why the diff still has to be read.
+- **No lexicon-driven map.** A dictionary of Arabic→English pairs applied across pages produces confidently wrong labels: the translation already renders the same term with different words on different pages (`operand` appears as العوامل and معامل on the same page), and twelve of forty candidate pairs never co-occur on the same page as their English source term.
+- **Do not edit the original sources.** `content-src/` is the untouched English source. Read it; never write to it.
+- **Do not touch inflected forms.** الإجراء / الإجراءات / إجراءات are the definite form and the plural, not inconsistencies. Leave them.
+- **Do not rewrite meaning.** This is a labelling pass. If a sentence is wrong, say so in the PR; do not fix it silently inside a terminology change.
+
+## Before you edit a page: is it authored or generated?
+
+Some courses' `content/<course>/` directories are **generated**, not authored. A generator owns the directory and deletes it on every run, so a page you edit there is gone the next time anyone builds that course. Editing `content/kinney/*.md` by hand, for example, loses the work: `scripts/build-kinney.mjs` writes it from `content-src/kinney-translations/<key>.md` and `rm -rf`s the output directory first.
+
+Check first, then edit the source of truth:
+
+```bash
+ls scripts/build-<course>.mjs      # a generator exists for this course
+grep -n "rmSync(" scripts/build-<course>.mjs
+```
+
+Known generated courses, as of this writing (each has `scripts/build-<course>.mjs` writing `content/<course>/` and wiping it):
+
+`backend-first-principles`, `better-auth`, `go-production`, `hono`, `kinney`, `mooc`, `tanstack`
+
+For those, the Arabic page you convert is the one under `content-src/` (for kinney: `content-src/kinney-translations/<key>.md`), then run the course's generator and commit what it produces. SICP is authored: `content/sicp/*.md` is edited directly, and `node scripts/build-content.mjs` regenerates the section JSON from it.
+
+If you find another generated course, add it to this list in the same pull request that taught you.
+
+## Committing generated files
+
+CI decides this, not preference. `.github/workflows/ci.yml` runs the `content` script and then `git diff --exit-code` over the generated `content/` directories, their structure files, and all of `src/lib/generated`. Everything the generators produce therefore has to be committed and match exactly: `src/lib/generated/manifest.json`, `glossaries.json`, `english.json`, `search-index.json`, and every section JSON. A branch that leaves a generated file modified in the working tree fails CI, so reverting `manifest.json` to keep a diff small is not a shortcut, it is a red build.
+
+The last step before every push is one command: `bash scripts/prepush.sh`. It runs `pnpm install --frozen-lockfile`, then the full content build (`npm run content`), then stages everything under `src/lib/generated` and under `content`, then prints exactly what it staged and stops without committing. Read that list, commit it with your own message, and push.
+
+A generated course is committed as four things together, or not at all: the
+translation source under `content-src/` (or the course's translation catalogue),
+the built pages under `content/`, the generated artifacts under
+`src/lib/generated`, and the term or heading map where the course has one. The
+ostep agent lost a build on each of its two Go-course pull requests because the
+push carried the built pages and not the translations they come from: CI ran the
+course's own builder, rebuilt those pages from unconverted sources, and the
+artifact check failed on a commit that looked complete locally. `prepush.sh`
+therefore stages `content-src` along with the rest, and names the generated
+courses in the staged diff so a push that carries a generated course's pages
+without its sources says so before CI does.
+
+The frozen install is the reason the script exists, not an incidental line in it. A stale `node_modules` regenerates other courses differently from the way CI's clean install does, so the diff it produces is not a real content change. A push carrying one fails CI's `git diff --exit-code` and takes every other course's deploy down with it. `--frozen-lockfile` makes the local dependency tree match the lockfile, so what you generate is what CI generates.
+
+### A pull request with no CI run
+
+A pull request that conflicts with `main` gets no checks at all. GitHub cannot build `refs/pull/<n>/merge`, so the `pull_request` workflow never starts, and the pull request API reports `mergeable: null` and state `unknown` rather than `false`. Nothing goes red, nothing goes green, and the silence reads like a queue that has not reached you yet.
+
+The rule: if a pull request's mergeable state stays `unknown` for more than a minute or two, treat it as conflicting. Merge `main` in, resolve, push the conflict-free head, and wait: the run appears within seconds. Never merge on the assumption that checks are coming.
+
+While you are still building a branch, commit only the pages and generated files your own course produced, so you do not pick up another agent's half-built output. That is a mid-branch habit, not the push-time rule. At push time a full regenerate and a full commit of the generated tree is what CI expects.
+
+## The acceptance check for a heading or terminology pass
+
+CI cannot be observed on `main`: the workflow's concurrency group is per ref, so every
+push to `main` cancels the run for the previous one, and a busy day leaves nothing but
+`cancelled`. A cancelled run on `main` is not a failure and is not evidence of a failure.
+
+Use this check instead, on the exact commit you are about to merge or have just merged:
+
+```bash
+git fetch origin main && git checkout -B check-main origin/main
+npm run content
+git status --porcelain     # must print nothing: the committed artifacts match the generators
+npm run audit:content      # must pass
+```
+
+A clean tree after regenerating `main` means every committed artifact under `content/`
+and `src/lib/generated` matches what the generators produce, which is the invariant CI
+enforces with `git diff --exit-code`. If the tree is dirty, the branch that landed last
+committed stale artifacts: regenerate and commit the result in the next pull request
+rather than leaving `main` broken for everyone else.
+
+## Adding English never changes the Arabic that was already there
+
+The English goes in front of the Arabic the heading already had; the Arabic
+stays word for word. A heading that gets too long keeps its Arabic intact and
+takes the English in front of it.
+
+**The only permitted change to the Arabic is none.** That is the whole rule, and
+it is stronger than "do not shorten" because most of the damage is not
+shortening. An audit of 1,225 converted headings found four shapes, all from the
+same habit of editing the Arabic while adding the English:
+
+1. **Dropping the structural label.** `الشريحة 4: أهلًا وسهلًا!` became
+   `Slide 4: Welcome! (أهلًا وسهلًا!)` - the Arabic lost its label entirely.
+2. **Dropping half of a two-part heading.** `نطاق المتغيّرات — بعد تقييم def`
+   became `بعد تقييم def`.
+3. **Trimming a trailing clause.** A heading lost its last four words.
+4. **Retranslating words that were already correct.** `الدوال كائنات` for
+   `الدوال كائنات`, `من المحاضرة الماضية` for `من المحاضرة السابقة`.
+
+A bilingual heading therefore legitimately repeats a structural label in both
+languages: `Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)` is
+correct, not duplication, because each reader sees the label once, in their own
+language.
+
+This is the defect that reads as success to every check we have: the English
+leads, the gate passes, and the Arabic is now a fragment or a paraphrase that
+says something other than what the page said, which is worse than the
+Arabic-first heading it replaced.
+
+### The Arabic goes in whole, chrome included
+
+This supersedes the earlier rule that Arabic structural chrome comes off the
+gloss. That rule stripped a leading label before pairing, so
+`الفصل 1: اللغة الأساسية` was published as `The Core Language (اللغة الأساسية)`.
+The reason it gave - that the pair repeats itself - does not hold: the English
+is the source's own heading, which carries no chapter label, so nothing repeats.
+What the stripping actually did was drop "Chapter 1" from the page, and a reader
+who lands mid-page loses the only place it appears. The Arabic is now written
+exactly as it was, label and all. If a pair reads awkwardly that way, awkward
+and complete beats tidy and lossy.
+
+## Build rules that constrain a bilingual heading
+
+Three build rules in `scripts/lib/translation-rules.mjs` can refuse a page
+because of its headings. They were written to catch untranslated pages, so they
+were written before headings carried English, and each one has now cost an agent
+a rebuild to discover. The rules and the course that shows each:
+
+- **Minimum Arabic-letter ratio, 50%** (`ARABIC_RATIO_MINIMUM`). The share of
+  Arabic letters against Latin ones outside code. kinney: 30 of 157 pages in the
+  react dry run flipped to "not valid Arabic" and were published in English,
+  each set off by one or two headings that are mostly a Latin product name, like
+  `### Lighthouse CI Integration (تكامل Lighthouse CI)`.
+- **Maximum run of 20 consecutive Latin words** (`LATIN_RUN_MAXIMUM`). A long
+  English heading, or an English example sentence quoted in a heading, can pass
+  the ratio and still trip this one.
+- **A heading is still English when its Arabic is under a fifth of its letters**
+  (`UNTRANSLATED_ARABIC_SHARE`, with `UNTRANSLATED_HEADING_MINIMUM_WORDS` at 4).
+  A short heading clears the 12-word prose threshold by accident, so headings
+  are judged at four words: `## Removing keys and values from a dictionary` was
+  the line that forced this rule.
+
+The fix is always a fuller Arabic side, never a shorter English one. Give the
+gloss the words a reader needs:
+
+```markdown
+### Lighthouse CI Integration (تكامل Lighthouse CI مع خط النشر)
+```
+
+A page that flips to English is a failed conversion, not a style choice, and no
+heading count shows it: the gate reads headings, the build reads ratios, and the
+two never meet. So `scripts/prepush.sh` runs the course's own validity check for
+every course the push touches, and a page that flips fails the push.
+
+**When the heading rule and a build rule collide on a page with almost no
+prose, the build rule gets the exemption.** A page that is a title and two
+sentences cannot carry a 50% Arabic ratio once its headings are bilingual, and
+its purpose is not to prove translation. The exemption belongs in the builder,
+for genuinely short structural pages, not in a shortened English that drops what
+the source says.
+
+Courses with a validity check that can flip a page: `kinney`, `mooc`,
+`tanstack-router`, `tanstack-form` (all through `validatePageTranslation`). The
+rest publish whatever the translation says, so a heading conversion there cannot
+flip a page silently, but nothing checks their Arabic either: read the pages you
+change.
+
+## Pairing a heading with its source
+
+Two ways to pair, and both fail quietly when they are not constrained.
+
+**By anchor attribute** - reading a heading's `{#id}` and looking the same id up
+in the source. It has to be scoped to the page's own chapter directory. A
+near-miss on dive-into-systems: the pass looked the anchor up across the whole
+course, and because the chapters share anchor names, the x86-64 page silently
+took IA32's headings - the first match won. It was caught on a spot check before
+committing.
+
+**By position** - pairing the n-th heading of a page with the n-th heading of
+its source. This is safe only when the page's heading count equals its source's,
+which is the check that has made the scripted passes in this repo safe so far.
+
+Whichever method is used, run it first over one page whose headings are visibly
+different from its neighbour's, and read the result. A wrong pair is the worst
+outcome this work can produce, worse than an unconverted heading, because it is
+invisible to the gate: the heading is English-first and correctly formed, and it
+says the wrong thing.
+
+## The glossary
+
+Every course has a glossary page, and it is a deliverable, not a by-product: the pages that settle a term are not finished until the pair is in the course's glossary file. Every term you settle goes into `content/<course>/glossary.json`, in the shape defined in [glossary-format.md](glossary-format.md), which `scripts/build-content.mjs` turns into `src/lib/generated/glossaries.json` and the site renders at `/book/<course>/glossary/`. For a generated course the file has to be emitted by that course's builder from a source file outside the generated directory, the way `scripts/build-kinney.mjs` writes `content/kinney/glossary.json` from `content-src/kinney-glossary.json`. Write it in the same pull request as the pages that settled the terms. Do not keep pairs in a PR body, in memory, or in a file of your own invention, and do not edit `src/lib/generated/glossaries.json` (generated).
+
+What the rows look like, as a reader sees them:
+
+| English | Arabic | Where it first appears |
+| --- | --- | --- |
+| computational process | العمليّة الحسابيّة | chapter 1, introduction |
+| primitive expressions | التعابير الأوّليّة | 1.1 |
+| operator | المشغّل | 1.1.1 |
+| operands | العوامل | 1.1.1 |
+| arguments | المعطيات | 1.1.1 |
+| predicate | المسند | 1.1.6 |
+
+Rules for the rows:
+
+- One row per English term, one Arabic spelling per term - the source decides. Where the translation uses two words for one term, settle it and note the decision in the PR.
+- The Arabic column carries the spelling the page uses after the pass, so the glossary and the pages never disagree.
+- The glossary is the only place the pairs are listed together; pages carry the gloss once and then English.
+- The glossary carries the book's own phrases, not a cleaned-up textbook vocabulary. A phrase the source uses is a row even when it reads oddly; clean textbook terms go alongside, not instead.
+
+## Build rules that fail silently
+
+These bit agents the hard way. Every course's builder probably behaves the same, and none of the failures announce themselves.
+
+**1. Exception markers have a length limit.** A long English sentence inside an `<!-- EXC(a): … -->` comment trips the builder's "N consecutive Latin words" rule and the page republishes in English. Keep the marker short: `<!-- EXC(a): noun for gerund slot -->`. The reasoning goes in the pull request body, never in the page.
+
+**2. Link targets must survive the conversion.** When a term is the text of a link, turning it into a bold English label drops the link and invalidates the page. Keep the link and put the gloss inside it: `[**expression (تعبير)**](…)`, not a bare bold label where the link was.
+
+**3. The build exiting 0 proves nothing.** In kinney, `build-kinney.mjs` exits 0 and publishes the page in English when a rule trips; only `scripts/check-kinney.mjs` catches it. Find that course's checker, run it after every batch, and read its report. The build exit code tells you nothing about whether the page is right.
+
+## Typos are not this pass
+
+A typo you notice while labelling goes into one defects file per course, one line each with the page and the exact string. For an authored course the file is `content/<course>/defects.md`. For a generated course it is `content-src/<course>-defects.md`, because `scripts/build-<course>.mjs` wipes `content/<course>/` on every build: a defects file written there is deleted by the next build, and the notes it held are gone before anyone acts on them. It gets fixed in a separate pass, not inside a terminology change: a labelling diff that also rewrites sentences cannot be reviewed.
+
+## The process
+
+1. Pick one page: `content/<book>/<chapter>--<slug>.md`.
+2. Open its source page: `content-src/<book>/<chapter>/<slug>.md`. For an `index` page the source is the chapter's `index.md` **plus** its first section file (`1-1.md`, `2-1.md`, …) — the index page is the chapter intro and the first section merged.
+3. Read the page against the source, paragraph by paragraph. Note the English term the source actually uses; do not invent one.
+4. Convert: gloss at first appearance, English elsewhere, headings both.
+5. Mark exceptions with `<!-- EXC(a): … -->`.
+6. Run `node scripts/build-content.mjs` and confirm it exits 0.
+
+7. Run `node scripts/check-glosses.mjs <course>` (or `pnpm check:glosses <course>`). It pulls every bold gloss off the pages and looks for the English term in that page's own source text. A term the source never uses is a synonym you recalled rather than the one the source uses: fix the gloss, not the check. `--all` sweeps every course, `--file <page>` checks one page, `--json` is for wiring it into other tools. A gloss that is right but sits against a misspelled source can be excused in `scripts/gloss-allowlist.json`, one entry per page and term with the reason; excused terms are printed, and the file is not a place to tolerate a class of error. A course whose English lives outside the repo's layout can commit `content-src/<course>/source-map.json` mapping page to source path, and the checker uses it when the usual shapes find nothing. It is a reading aid, not a replacement for the reading: a hit only proves the words are somewhere on the page.
+8. Commit the page and its regenerated `src/lib/generated/sections/*.json` together. One page, or one small group of pages, per commit.
+9. Before pushing, run `bash scripts/prepush.sh` and commit what it stages.
+
+
+## Worked example: the chapter 1 page
+
+`content/sicp/c1-building-abstractions-with-procedures--index.md` is the reference. Before and after, from 1.1:
+
+Before:
+
+```markdown
+- **التعابير الأوّليّة (primitive expressions)**، التي تمثّل أبسط الكيانات التي تعنى بها اللغة،
+في البرمجة، نتعامل مع نوعين من العناصر: الإجراءات والبيانات.
+```
+
+After:
+
+```markdown
+- **primitive expressions (التعابير الأوّليّة)**، التي تمثّل أبسط الكيانات التي تعنى بها اللغة،
+في البرمجة، نتعامل مع نوعين من العناصر: procedures وdata.
+```
+
+And the sentence that defines evaluation, before and after:
+
+```markdown
+وقيمة التركيب تُحصَل بتطبيق الإجراء الذي يُحدّده المشغّل على *المعطيات (arguments)* التي هي قيم العوامل.
+
+وقيمة الـ combination تُحصَل بتطبيق الـ procedure الذي يُحدّده الـ operator على **arguments (المعطيات)** التي هي قيم الـ operands.
+```
+
+## Scope and size
+
+2,735 Arabic pages across 53 courses, about 5.8M words. SICP alone is 31 pages, about 208,000 words, with at least 744 gloss points. The reading is the cost, not the insertions: a page takes as long as it takes to read it against its source.

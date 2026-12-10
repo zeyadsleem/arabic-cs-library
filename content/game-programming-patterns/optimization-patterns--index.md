@@ -1,5 +1,5 @@
 ---
-title: "أنماط التحسين"
+title: "The Patterns (أنماط التحسين)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
 ---
@@ -22,7 +22,7 @@ source: https://gameprogrammingpatterns.com/
 غير الضروري. و[التقسيم المكاني](/book/game-programming-patterns/spatial-partition/index) يسرّع العالم الافتراضي
 وترتيب سكانه في الفضاء.
 
-## الأنماط
+## The Patterns (الأنماط)
 
 * [محلية البيانات](/book/game-programming-patterns/data-locality/index)
 * [علامة الوسخ](/book/game-programming-patterns/dirty-flag/index)

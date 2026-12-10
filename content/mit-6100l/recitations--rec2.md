@@ -6,11 +6,11 @@ lang: ar
 title: "الجلسة التطبيقية 2: النصوص، والتكرار"
 ---
 
-# الجلسة التطبيقية 2 (Recitation 2)
+# **Recitation 2 (الجلسة التطبيقية 2)**
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
-المادة الأصلية: **آنا بيل (Ana Bell)**، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
+المادة الأصلية: ****Ana Bell (آنا بيل)****، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
 
 - [صفحة الجلسة الرسمية على OCW](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_rec02_zip/).
 
@@ -20,11 +20,11 @@ title: "الجلسة التطبيقية 2: النصوص، والتكرار"
 
 **ملاحظة المترجم:** المصدر ملف Word. فقد استخراج النصّ بعض المسافات البادئة، وفصل سهمَي الشرح اللذين كانا داخل سطر واحد إلى نصّ مستقل. وعوّضت علامات التنصيص المنحنية « “ ” » و« ‘ ’ » وشرطة الطرح « – » بعلامات ASCII حتى تعمل الشيفرة كما كُتبت، وأُبقيت الأخطاء الواردة في الأصل كما هي.
 
-## المحاضرة المرتبطة
+## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 3: التكرار (Iteration)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-3-iteration/). ويعرض ملخّصها مراجعةً لما في المحاضرتين 2 و3: النصوص (Strings) والإدخال/الإخراج (Input/Output) والتفريع (Branching)، ثم آليات التكرار (Looping Mechanisms).
+تُرافق هذه الجلسة التطبيقية [المحاضرة 3: **Iteration (التكرار)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-3-iteration/). ويعرض ملخّصها مراجعةً لما في المحاضرتين 2 و3: **Strings (النصوص)** والإدخال/الإخراج (Input/Output) **Branching (والتفريع)**، ثم **Looping Mechanisms (آليات التكرار)**.
 
-## تذكيرات (Reminders)
+## **Reminders (تذكيرات)**
 
 6.100L، الجلسة التطبيقية 2 — 16 سبتمبر 2022.
 
@@ -32,9 +32,9 @@ title: "الجلسة التطبيقية 2: النصوص، والتكرار"
 - التسليم المرحلي في منتصف مجموعة المسائل PS1 مستحقّ الأربعاء المقبل.
 - تمارين الإصبع قبل كلّ محاضرة.
 
-## مراجعة المحاضرة 2: النصوص، والإدخال/الإخراج، والتفريع
+## **Lecture 2 recap: strings, input/output and branching (مراجعة المحاضرة 2)**
 
-### النصوص (Strings)
+### **Strings (النصوص)**
 
 - نوع بيانات جديد — وهو تسلسل من المحارف.
 
@@ -58,10 +58,10 @@ my_string[1:3]  # outputs "el"
 my_new_string = my_string + ' ' + my_string
 ```
 
-### الإدخال (Input)
+### **Input (الإدخال)**
 
 - انتهينا من الأمر `input`.
-- أيّ شيء يدخله المستخدم يُقرأ ككائن سلسلة نصية (string object)!
+- أيّ شيء يدخله المستخدم يُقرأ ككائن **string object (سلسلة نصية)**!
 
 ```python
 x = input("Enter a string:  ")  # what the user inputs is assigned to x as a string
@@ -73,7 +73,7 @@ x = input("Enter a string:  ")  # what the user inputs is assigned to x as a str
 x_as_int = int(input("enter and int: "))  # here x will be an integer
 ```
 
-### الإخراج (Output)
+### **Output (الإخراج)**
 
 - انتهينا من الأمر `print`.
 
@@ -87,14 +87,14 @@ print(x)
 print(("x = ", x)
 ```
 
-- عبارات `print` مفيدة جدًّا في تنقيح الأخطاء (debugging)! وخصوصًا لرؤية ما يحدث داخل الحلقات.
+- عبارات `print` مفيدة جدًّا في **debugging (تنقيح الأخطاء)**! وخصوصًا لرؤية ما يحدث داخل الحلقات.
 
-### التفريع (Branching)
+### **Branching (التفريع)**
 
 - الفكرة أنّنا نريد تنفيذ كتل معيّنة فقط إذا تحقّقت شروط محدّدة.
 - ننشئ بنية شيفرة تتحقّق من حاجتنا.
 
-**مثال على التفريع (Example branching):**
+**مثال **Example branching (على التفريع)**:**
 
 ```python
 x = 2
@@ -106,15 +106,15 @@ else:
     print("x is neither 2 or 3")
 ```
 
-## مراجعة المحاضرة 3: الحلقات وطرق التكرار
+## **Lecture 3 recap: loops and iteration (مراجعة المحاضرة 3)**
 
-### آليات التكرار (Looping Mechanisms)
+### **Looping Mechanisms (آليات التكرار)**
 
 - المرور على مجالات من الأعداد.
 - المرور على عناصر سلسلة نصية.
 - الفكرة الرئيسة — نريد تكرار الأشياء عدّة مرّات، أي إعادة استخدام الشيفرة.
 
-### حلقات `for`
+### `for` loops (حلقات `for`)
 
 - لحلقات `for` مجال محدَّد مسبقًا تعمل ضمنه.
 
@@ -130,7 +130,7 @@ for char in s:
 
 - حيث `char` سلسلة نصية تأخذ قيمة كلّ محرف في `s` على التوالي.
 
-### حلقات `while`
+### `while` loops (حلقات `while`)
 
 - لحلقات `while` شرط تفحصه لتقرّر هل تواصل العمل؛ فهي تعمل إلى أن لم يعد ذلك الشرط محقَّقًا.
 

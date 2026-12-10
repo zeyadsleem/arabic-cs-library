@@ -81,7 +81,7 @@
 
 <section class="intro">
   <div class="container">
-    <h1 class="intro__title">{library.title}</h1>
+    <h1 class="intro__title">{library.library}</h1>
     <p class="intro__lead">
       {library.subtitle}: كل كتاب يُترجم كاملاً من مصدره المفتوح ويُنشر هنا
       للقراءة من المتصفّح مباشرة، بلا حساب ولا إعلانات.

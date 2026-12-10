@@ -66,7 +66,7 @@ function validateUser(data: unknown): User {
 }
 ```
 
-مكتبات التحقّق بالمخططات مُحسّنة للأداء، ما يجعلها أفضل من التحقّق المكتوب يدويًا. لننظر إلى الفكرة نفسها، لكن باستخدام Zod.
+مكتبات **validation (التحقّق)** بـ **schemas (المخططات)** مُحسّنة للأداء، ما يجعلها أفضل من validation المكتوب يدويًا. لننظر إلى الفكرة نفسها، لكن باستخدام Zod.
 
 ```typescript
 // More efficient with schema validation libraries

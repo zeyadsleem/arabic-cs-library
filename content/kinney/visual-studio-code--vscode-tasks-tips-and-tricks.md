@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks-tips-and-tricks"
 ---
 
-## مطابِقات مشكلات مخصّصة
+## Custom Problem Matchers (مطابِقات مشكلات مخصّصة)
 
 يمكنك تعريف مطابِقات مشكلات مخصّصة لتحليل مخرجات أي أداة من أدوات سطر الأوامر. وهذا مفيد جدًا إن كان لديك مصرّف خاصّ أو حلّ مخصّص لفحص الشيفرة. ويستطيع مطابِق مخصّص إبراز مسارات الملفات وأرقام الأسطر في الأخطاء، لتتمكّن من النقر عليها والانتقال مباشرةً إلى الشيفرة.
 
@@ -28,7 +28,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks-tips-an
 }
 ```
 
-## خيارات العرض
+## Presentation Options (خيارات العرض)
 
 يمكنك التحكّم في طريقة عرض مخرجات المهمة:
 
@@ -51,7 +51,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks-tips-an
 - `panel`: الاحتفاظ بمخرجات كل مهمة في لوحة منفصلة، أو إعادة استخدام لوحة طرفية واحدة.
 - `clear`: مسح المخرجات السابقة قبل تشغيل المهمة الجديدة.
 
-## متغيّرات البيئة
+## Environment Variables (متغيّرات البيئة)
 
 هل تحتاج متغيّرات بيئة لمهمة واحدة؟ أدرج `env` في المهمة:
 
@@ -69,7 +69,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks-tips-an
 
 تعامل مع الأسرار بأمان، وتجنّب إيداع أسرار حقيقية في التحكّم في الإصدارات! واستخدم قيمًا نائبة أو اجلبها من مخزن آمن.
 
-## تشغيل المهام تلقائيًا عند فتح مجلد
+## Automatically Running Tasks on Folder Open (تشغيل المهام تلقائيًا عند فتح مجلد)
 
 يمكنك ضبط المهام لتعمل تلقائيًا عند فتح مجلد أو مساحة عمل باستخدام خاصية `runOn`. وهذا مفيد بوجه خاص في تشغيل خوادم التطوير، أو تنفيذ خطوات البناء الأولية، أو تهيئة بيئة تطويرك.
 
@@ -100,18 +100,18 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks-tips-an
 }
 ```
 
-### الخصائص الرئيسية:
+### Key Properties: (الخصائص الرئيسية:)
 
 - **`runOptions.runOn`:** يحدّد متى تُشغَّل المهمة. وتعني القيمة `"folderOpen"` أن المهمة ستبدأ تلقائيًا عند فتح المجلد.
 - **`isBackground: true`:** يوسم المهمة كمهمة خلفية طويلة الأمد لا تعطّل Visual Studio Code.
 - **`problemMatcher`:** اضبط أنماطًا لكشف بدء المهمة بنجاح.
 
-### خيارات إضافية لـ `runOn`:
+### Additional `runOn` Options: (خيارات إضافية لـ `runOn`:)
 
 - **`folderOpen`:** العمل عند فتح المجلد أو مساحة العمل
 - **`default`:** العمل عند التشغيل الصريح فقط
 
-### نصائح للمهام التي تبدأ تلقائيًا:
+### Tips for Auto-Starting Tasks: (نصائح للمهام التي تبدأ تلقائيًا:)
 
 **استخدم خيارات `presentation`** للتحكّم في ظهور الطرفية:
 

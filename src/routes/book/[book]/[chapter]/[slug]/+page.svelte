@@ -138,7 +138,10 @@
     <span class="reader-bar__chapter">› {chapter.title}</span>
     <button class="reader-tool contents-toggle" class:contents-toggle--tour={isTour} aria-expanded={tocOpen} aria-controls="tour-reader-toc" onclick={() => tocOpen = !tocOpen}>فهرس الكتاب</button>
     <span class="reader-bar__spacer"></span>
-    <span class="reader-tool" aria-label={`الفصل ${chapterIndex} من ${book.chapters.length}`}
+    <span
+      class="reader-tool reader-tool__count"
+      dir="ltr"
+      aria-label={`الفصل ${chapterIndex} من ${book.chapters.length}`}
       >{chapterIndex} / {book.chapters.length}</span
     >
     <button
@@ -191,7 +194,7 @@
   </aside>
 
   <article class="reader-sheet" class:reader-sheet--lab={isInteractive}>
-    <h1>{section.title}</h1>
+    <h1><bdi>{section.title}</bdi></h1>
 
     {#if headings.length > 2 && headings.length <= 12}
       <nav class="toc-inline" aria-label="في هذا القسم">
@@ -268,7 +271,7 @@
       {#if prev}
         <a href={sectionPath(book.id, prev.chapter, prev.slug)}>
           <span class="prev-next__label">السابق</span>
-          <span class="prev-next__title">{prev.title}</span>
+          <span class="prev-next__title"><bdi>{prev.title}</bdi></span>
         </a>
       {:else}
         <a href={bookPath(book.id)}>
@@ -279,7 +282,7 @@
       {#if next}
         <a href={sectionPath(book.id, next.chapter, next.slug)}>
           <span class="prev-next__label">التالي</span>
-          <span class="prev-next__title">{next.title}</span>
+          <span class="prev-next__title"><bdi>{next.title}</bdi></span>
         </a>
       {/if}
     </div>

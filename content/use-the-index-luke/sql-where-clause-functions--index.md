@@ -1,5 +1,5 @@
 ---
-title: "الدوال"
+title: "Functions (الدوال)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/functions
 ---
@@ -30,7 +30,7 @@ SQL Server
 
 تدعم SQL Server [الأعمدة المحسوبة](https://learn.microsoft.com/en-us/sql/relational-databases/tables/specify-computed-columns-in-a-table?view=sql-server-ver16) التي يمكن فهرستها منذ الإصدار 2000.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[البحث غير الحسّاس لحالة الأحرف](/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index)* — `UPPER` و`LOWER`
 2. *[الدوال المعرّفة من المستخدم](/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index)* — قيود الفهارس القائمة على الدوال

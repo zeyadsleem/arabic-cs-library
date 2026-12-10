@@ -1,5 +1,5 @@
 ---
-title: "خلاصة الفصل"
+title: "3.9 Chapter Summary (خلاصة الفصل)"
 lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_count-conc.html
 ---

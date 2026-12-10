@@ -1,5 +1,5 @@
 ---
-title: "أنماط التصميم من جديد"
+title: "The Patterns (أنماط التصميم من جديد)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
 ---
@@ -27,7 +27,7 @@ href="/book/game-programming-patterns/command/index">الأمر (Command)</a>). 
 البرمجة الأوسع (<a href="/book/game-programming-patterns/prototype/index">النموذج الأولي (Prototype)</a> و<a
 href="/book/game-programming-patterns/state/index">الحالة (State)</a>).
 
-## الأنماط
+## The Patterns (الأنماط)
 
   * [الأمر (Command)](/book/game-programming-patterns/command/index)
   * [الوزن الخفيف (Flyweight)](/book/game-programming-patterns/flyweight/index)

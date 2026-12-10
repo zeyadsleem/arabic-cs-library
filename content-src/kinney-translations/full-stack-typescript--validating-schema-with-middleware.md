@@ -2,7 +2,7 @@
 title: "التحقق من المخطط باستخدام وسيط"
 ---
 
-يمكننا إنشاء وسيط يتيح لنا التحقق من جسم الطلب باستخدام مخطط Zod.
+يمكننا إنشاء وسيط يتيح لنا **validation (التحقق)** من جسم الطلب باستخدام مخطط Zod.
 
 ```typescript
 const validateBody =
@@ -33,9 +33,9 @@ const validateBody =
 
 > **Zod v4**
 >
-> في Zod v4، لا يزال `ZodSchema` يعمل كمرادف للنوع. تغيّر النوع العام الأساسي `ZodType` من `ZodType<Output, Def, Input>` إلى `ZodType<Output, Input>`، لكن نمط الوسيط هذا يعمل بالطريقة نفسها في كلا الإصدارين.
+> في Zod v4، لا يزال `ZodSchema` يعمل كمرادف للنوع. تغيّر النوع العام الأساسي `ZodType` من `ZodType<Output, Def, Input>` إلى `ZodType<Output, Input>`، لكن نمط **middleware (الوسيط)** هذا يعمل بالطريقة نفسها في كلا الإصدارين.
 
-## التحقق من `POST`
+## Validating `POST` (التحقق من `POST`)
 
 ```typescript
 app.post('/tasks', validateBody(NewTaskSchema), async (req, res) => {
@@ -49,7 +49,7 @@ app.post('/tasks', validateBody(NewTaskSchema), async (req, res) => {
 });
 ```
 
-## التحقق من `PUT`
+## Validating `PUT` (التحقق من `PUT`)
 
 ```typescript
 app.put('/tasks/:id', validateBody(UpdateTaskSchema), async (req, res) => {

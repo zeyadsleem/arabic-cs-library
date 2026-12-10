@@ -1,5 +1,5 @@
 ---
-title: "أكبر وأصغر و`BETWEEN`"
+title: "Greater, Less and `BETWEEN` (أكبر وأصغر و`BETWEEN`)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/searching-for-ranges/greater-less-between-tuning-sql-access-filter-predicates
 ---
@@ -37,7 +37,7 @@ SELECT first_name, last_name, date_of_birth
 
 الفهرس مرتّب بتواريخ الميلاد أولاً. ولا يُستخدم `SUBSIDIARY_ID` لترتيب هذه السجلات إلا إذا وُلد موظفان في اليوم نفسه. لكن الاستعلام يغطي *نطاقاً* من التواريخ. لذا فترتيب `SUBSIDIARY_ID` عديم الفائدة أثناء اجتياز الشجرة. ويتّضح ذلك إذا أدركت أنه لا يوجد مدخل للشركة الفرعية 27 في العقد الفرعية—رغم وجوده في عقد الأوراق. لذا فمرشّح `DATE_OF_BIRTH` هو الشرط الوحيد الذي يحدّ نطاق الفهرس الممسوح. فيبدأ عند أول مدخل يطابق نطاق التاريخ وينتهي عند الأخير—جميع عقد الأوراق الخمس الظاهرة في [الشكل 2.2](#fig-range-bad).
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-greater-less-between&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -49,7 +49,7 @@ SELECT first_name, last_name, date_of_birth
 
 يقود اجتياز الشجرة مباشرةً إلى عقدة الورقة الثانية. وفي هذه الحالة، تحدّ جميع شروط عبارة `where` نطاق الفهرس الممسوح، بحيث ينتهي المسح عند عقدة الورقة نفسها.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 قاعدة عملية: الفهرس للتساوي أولاً—ثم للنطاقات.
 
@@ -133,13 +133,13 @@ SQL Server
 
 تعطي *معلومات المُسندات* الخاصة بـ`INDEX RANGE SCAN` التلميح الحاسم. فهي تحدّد شروط عبارة `where` إما كـ*مُسندات وصول* أو كـ*مُسندات ترشيح*. وهكذا تخبرنا قاعدة البيانات كيف تستخدم كل شرط.
 
-#### ملاحظة
+#### Note (ملاحظة)
 
 بُسّطت خطة التنفيذ للوضوح. ويشرح [الملحق](/book/use-the-index-luke/sql-explain-plan-oracle-filter-predicates/index) تفاصيل قسم «معلومات المُسندات» في خطة تنفيذ Oracle.
 
 الشروط على العمود `DATE_OF_BIRTH` هي الوحيدة المدرجة كمُسندات وصول؛ وهي تحدّ نطاق الفهرس الممسوح. لذا فـ`DATE_OF_BIRTH` هو العمود الأول في فهرس `EMP_TEST`. أما العمود `SUBSIDIARY_ID` فيُستخدم كمُسند ترشيح فقط.
 
-#### مهم
+#### Important (مهم)
 
 *مُسندات الوصول* هي شرطا البداية والتوقف للبحث بالفهرس. وهي تحدّد نطاق الفهرس الممسوح.
 

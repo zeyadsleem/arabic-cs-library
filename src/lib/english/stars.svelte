@@ -21,6 +21,8 @@
 <style>
   .stars {
     display: inline-flex;
+    flex-wrap: wrap;
+    max-width: 100%;
     gap: 0.2rem;
     align-items: center;
   }

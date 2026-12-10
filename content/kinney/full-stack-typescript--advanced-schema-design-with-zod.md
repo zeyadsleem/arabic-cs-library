@@ -4,11 +4,11 @@ lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/advanced-schema-design-with-zod"
 ---
 
-يقدّم Zod أنماط تصميم متقدّمة للمخططات للتعامل مع سيناريوهات التحقق المعقّدة بفعالية.
+يقدّم Zod أنماط تصميم متقدّمة للمخططات للتعامل مع سيناريوهات **validation (التحقق)** المعقّدة بفعالية.
 
-## بنى البيانات التعاودية مع `z.lazy()`
+## Recursive data structures with `z.lazy()` (بنى البيانات التعاودية مع `z.lazy()`)
 
-تعامل مع المخططات التي تشير إلى نفسها تعاوديًا (مثل البنى الشجرية). ويتيح لك `z.lazy()` تعريف مخطط يشير إلى نفسه دون إحداث مشكلات اعتماد دائري أثناء تعريف المخطط.
+تعامل مع **schemas (المخططات)** التي تشير إلى نفسها تعاوديًا (مثل البنى الشجرية). ويتيح لك `z.lazy()` تعريف مخطط يشير إلى نفسه دون إحداث مشكلات اعتماد دائري أثناء تعريف schema.
 
 ```typescript
 interface Category {
@@ -41,9 +41,9 @@ const invalidCategory: any = {
 // categorySchema.parse(invalidCategory); // Throws ZodError: Expected object, received number at 'subcategories[0].name'
 ```
 
-## المعالجة المسبقة للتحقق المعقّد مع `z.preprocess()` و`z.superPreprocess()`
+## Preprocessing for complex validation with `z.preprocess()` and `z.transform()` (المعالجة المسبقة للتحقق المعقّد)
 
-استخدم المعالجة المسبقة للتعامل مع تحويلات بيانات معقّدة أو منطق تحقق شرطي قبل تطبيق التحقق الأساسي بالمخطط. وهذا مفيد بشكل خاص عند التعامل مع بيانات تحتاج إلى تهيئة كبيرة قبل أن يمكن التحقق منها وفق مخطط محدد.
+استخدم المعالجة المسبقة للتعامل مع تحويلات بيانات معقّدة أو منطق تحقق شرطي قبل تطبيق validation الأساسي بـ schema. وهذا مفيد بشكل خاص عند التعامل مع بيانات تحتاج إلى تهيئة كبيرة قبل أن يمكن validation منها وفق مخطط محدد.
 
 ```typescript
 const complexDataSchema = z.preprocess(
@@ -72,15 +72,15 @@ complexDataSchema.parse('prefix-string-value'); // Valid, validates string schem
 // complexDataSchema.parse("invalid json string"); // Throws ZodError for string schema validation failure
 ```
 
-بإتقانك بناء المخططات وتحسينها وتحويلها ومعالجة أخطائها، تملك القدرة على تعريف توقعات بيانات دقيقة وفرضها بصرامة في وقت التشغيل باستخدام Zod.
+بإتقانك بناء schemas وتحسينها وتحويلها ومعالجة أخطائها، تملك القدرة على تعريف توقعات بيانات دقيقة وفرضها بصرامة في وقت التشغيل باستخدام Zod.
 
-## التناغم بين Zod وTypeScript: شراكة قوية
+## Zod and TypeScript in harmony: a strong partnership (التناغم بين Zod وTypeScript: شراكة قوية)
 
-صُمّم Zod ليعمل بانسجام مع TypeScript، فيحسّن تجربة المطوّر ويعظّم سلامة الأنواع في كل أنحاء تطبيقاتك.
+صُمّم Zod ليعمل بانسجام مع TypeScript، فيحسّن تجربة المطوّر ويعظّم سلامة **types (الأنواع)** في كل أنحاء تطبيقاتك.
 
-### استنتاج الأنواع: جسر بين وقت التشغيل ووقت التصريف
+### Type inference: a bridge between runtime and compile time (استنتاج الأنواع: جسر بين وقت التشغيل ووقت الترجمة)
 
-تشكّل قدرات استنتاج الأنواع القوية في Zod تغييرًا جذريًا لمطوّري TypeScript. فتتيح لك أداة `z.infer<typeof schema>` استخراج نوع TypeScript تلقائيًا من مخطط Zod. وهذا يلغي الحاجة إلى تعريف أنواع يدويًا تحاكي مخططاتك، فيقلّل التكرار ويضمن اتساق الأنواع بين منطق التحقق لديك وشيفرة TypeScript.
+تشكّل قدرات استنتاج types القوية في Zod تغييرًا جذريًا لمطوّري TypeScript. فتتيح لك أداة `z.infer<typeof schema>` استخراج نوع TypeScript تلقائيًا من مخطط Zod. وهذا يلغي الحاجة إلى تعريف أنواع يدويًا تحاكي مخططاتك، فيقلّل التكرار ويضمن اتساق types بين منطق validation لديك وشيفرة TypeScript.
 
 ```typescript
 const productSchema = z.object({
@@ -110,9 +110,9 @@ processProduct(parsedProduct); // Type-safe usage of validated data
 
 باستخدام `z.infer`، تنشئ مصدرًا واحدًا للحقيقة لبنية بياناتك، وهو مخطط Zod. ويفهم TypeScript تلقائيًا شكل البيانات المتحقَّق منها، فيوفّر سلامة أنواع في وقت التصريف لبيانات متحقَّق منها في وقت التشغيل.
 
-### بصمات الدوال: ضمان سلامة الأنواع عند حدود الدوال
+### Function signatures: type safety at function boundaries (بصمات الدوال: ضمان سلامة الأنواع عند حدود الدوال)
 
-يمكن استخدام مخططات Zod لتعريف بصمات أنواع دقيقة لمعاملات الدوال وقيمها المعادة، فتوسّع سلامة الأنواع إلى ما هو أبعد من بنى الكائنات لتشمل واجهات الدوال. وهذا مفيد بشكل خاص لضمان صحة الأنواع عند التعامل مع دوال تتعامل مع بيانات خارجية أو تجري تحويلات بيانات معقّدة.
+يمكن استخدام مخططات Zod لتعريف بصمات أنواع دقيقة لمعاملات الدوال وقيمها المعادة، فتوسّع سلامة types إلى ما هو أبعد من بنى الكائنات لتشمل واجهات الدوال. وهذا مفيد بشكل خاص لضمان صحة types عند التعامل مع دوال تتعامل مع بيانات خارجية أو تجري تحويلات بيانات معقّدة.
 
 ```typescript
 const configSchema = z.object({
@@ -146,9 +146,9 @@ console.log('Timeout:', appConfig.timeout);
 
 باستخدام مخططات Zod لتعريف بصمات الدوال، تنشئ عقودًا واضحة لدوالك، فتضمن أنها تستقبل وتعيد بيانات بالتنسيق المتوقع، متحقَّقًا منها في وقت التشغيل.
 
-### التحقق اللامتزامن: التعامل مع مصادر البيانات الخارجية
+### Async validation: handling data sources (التحقق اللامتزامن: التعامل مع مصادر البيانات)
 
-يدعم Zod التحقق اللامتزامن بالتابع `schema.parseAsync(data)`. وهذا حاسم في السيناريوهات التي يحتاج فيها منطق التحقق إلى التفاعل مع موارد خارجية، مثل قواعد البيانات أو واجهات API، لإجراء الفحوص.
+يدعم Zod validation اللامتزامن بالتابع `schema.parseAsync(data)`. وهذا حاسم في السيناريوهات التي يحتاج فيها منطق validation إلى التفاعل مع موارد خارجية، مثل قواعد البيانات أو واجهات API، لإجراء الفحوص.
 
 ```typescript
 import { z } from 'zod';
@@ -191,13 +191,13 @@ validateUsername('newUser123'); // Validates asynchronously, assuming "newUser12
 // validateUsername("takenUser"); // Validates asynchronously, throws ZodError: Username is already taken
 ```
 
-يعيد `parseAsync()` وعدًا يُحلّ بالبيانات المتحقَّق منها إذا نجح التحقق، أو يُرفض بـ `ZodError` إذا فشل التحقق. وهذا يتيح لك دمج التحقق اللامتزامن بانسجام في تدفق بيانات تطبيقك.
+يعيد `parseAsync()` وعدًا يُحلّ بالبيانات المتحقَّق منها إذا نجح validation، أو يُرفض بـ `ZodError` إذا فشل validation. وهذا يتيح لك دمج validation اللامتزامن بانسجام في تدفق بيانات تطبيقك.
 
-### Zod في الميدان: تطبيقات واقعية
+### Zod in the field: real-world applications (Zod في الميدان: تطبيقات واقعية)
 
 تجعل تعدّد استخدامات Zod قابلًا للتطبيق في سياقات متنوعة في تطوير TypeScript. وإليك بعض حالات الاستخدام الواقعية الشائعة:
 
-## التحقق من طلبات API واستجاباتها
+## Validating API requests and responses (التحقق من طلبات API واستجاباتها)
 
 في تطبيقات الخادم (مثل Express وNestJS)، استخدم Zod للتحقق من طلبات API الواردة واستجابات API الصادرة. وهذا يضمن سلامة البيانات عند حدود API لديك.
 
@@ -231,7 +231,7 @@ app.post('/users', async (req: Request, res: Response) => {
 app.listen(3000, () => console.log('Server listening on port 3000'));
 ```
 
-## التحقق من النماذج
+## Validating forms (التحقق من النماذج)
 
 في تطبيقات الويب (مثل React وAngular وVue.js)، استخدم Zod للتحقق من مدخلات المستخدم في النماذج. وهذا يوفّر تحققًا قويًا من جهة العميل ويحسّن تجربة المستخدم.
 
@@ -300,7 +300,7 @@ function ContactForm() {
 }
 ```
 
-## تسلسل البيانات وإلغاء تسلسلها
+## Serializing and deserializing data (تسلسل البيانات وإلغاء تسلسلها)
 
 تحقق من البيانات وحوّلها عند التسلسل إلى صيغ مثل JSON أو إلغاء التسلسل منها، أو عند التعامل مع أنظمة تخزين.
 
@@ -346,9 +346,9 @@ const deserialized = deserializeUserData(serialized);
 console.log('Deserialized user data:', deserialized);
 ```
 
-## التحقق من التهيئة
+## Validating configuration (التحقق من التهيئة)
 
-افرض سلامة الأنواع على ملفات تهيئة التطبيق، بما يضمن صلاحية قيم التهيئة ويمنع أخطاء وقت التشغيل الناتجة عن تهيئة خاطئة.
+افرض سلامة types على ملفات تهيئة التطبيق، بما يضمن صلاحية قيم التهيئة ويمنع أخطاء وقت التشغيل الناتجة عن تهيئة خاطئة.
 
 ```typescript
 import * as fs from 'fs';
@@ -392,13 +392,13 @@ console.log('Server Host:', config.server.host);
 console.log('Database URL:', config.database.url);
 ```
 
-توضح هذه الأمثلة اتساع قابلية تطبيق Zod. وبإدماج Zod في مشاريع TypeScript لديك، يمكنك تحسين التحقق من البيانات وسلامة الأنواع تحسينًا كبيرًا في طبقات التطبيق المختلفة.
+توضح هذه الأمثلة اتساع قابلية تطبيق Zod. وبإدماج Zod في مشاريع TypeScript لديك، يمكنك تحسين validation من البيانات وسلامة types تحسينًا كبيرًا في طبقات التطبيق المختلفة.
 
-## خرائط أخطاء مخصّصة
+## Custom error maps (خرائط أخطاء مخصّصة)
 
 قد تبدو رسائل الخطأ الافتراضية في Zod آلية بعض الشيء لذوقك. فاستخدم خريطة أخطاء مخصّصة لتعديلها عالميًا أو محليًا.
 
-### تعيين خريطة أخطاء عالمية
+### Setting a global error map (تعيين خريطة أخطاء عالمية)
 
 ```typescript
 import { z, ZodError, ZodIssueCode } from 'zod';
@@ -415,7 +415,7 @@ z.string().parse(123);
 // => "Invalid type: expected string, got number"
 ```
 
-### خريطة أخطاء على مستوى المخطط
+### A schema-level error map (خريطة أخطاء على مستوى المخطط)
 
 ```typescript
 const mySchema = z.string().errorMap((issue, ctx) => {
@@ -425,9 +425,9 @@ const mySchema = z.string().errorMap((issue, ctx) => {
 
 > **Zod v4**
 >
-> في Zod v4، لم يعد التابع `.errorMap()` على مستوى المخطط موجودًا. استخدم المعامل `error` مباشرةً على المُحقِّقات الفردية بدلًا منه. كما استُبدل `z.setErrorMap()` العالمي بـ `z.config()`.
+> في Zod v4، لم يعد التابع `.errorMap()` على مستوى schema موجودًا. استخدم المعامل `error` مباشرةً على المُحقِّقات الفردية بدلًا منه. كما استُبدل `z.setErrorMap()` العالمي بـ `z.config()`.
 
-### لماذا تستخدم خرائط الأخطاء؟
+### Why use error maps? (لماذا تستخدم خرائط الأخطاء؟)
 
 - تنسيق مركزي ومتسق للأخطاء.
 - تجاوزات محلية أو عالمية.
@@ -437,7 +437,7 @@ const mySchema = z.string().errorMap((issue, ctx) => {
 
 إذا وصلتك مدخلات نصية تمثل أرقامًا أو قيمًا منطقية أو تواريخ، فجرّب واجهات `z.coerce.*` الجديدة لتحويلها تلقائيًا.
 
-### مثال: تحويل السلاسل النصية إلى أرقام
+### Example: coercing strings to numbers (مثال: تحويل السلاسل النصية إلى أرقام)
 
 ```typescript
 import { z } from 'zod';
@@ -450,18 +450,18 @@ numberFromString.parse('15');
 // "8" -> 8 -> fails because it's < 10
 ```
 
-#### تحويلات قسرية أخرى
+#### Other coercions (تحويلات قسرية أخرى)
 
 - `z.coerce.boolean()`
 - `z.coerce.date()`
 
 وهذا أبسط من كتابة `.preprocess()` أو `.transform()` يدويًا في حالات كثيرة.
 
-## دمج المخططات
+## Merging schemas (دمج المخططات)
 
 يدمج `objectSchemaA.merge(objectSchemaB)` مخططَي كائنات، جامعًا الخصائص (ومتجاوزًا بعضها).
 
-### مثال
+### Example (مثال)
 
 ```typescript
 import { z } from 'zod';
@@ -488,7 +488,7 @@ const merged = schemaA.merge(schemaB);
 >
 > في Zod v4، أصبح `.merge()` مهجورًا. استخدم `.extend()` بدلًا منه: `schemaA.extend(schemaB.shape)`.
 
-### الفرق عن التقاطع
+### The difference from intersection (الفرق عن التقاطع)
 
-- يعمل `merge` على مخططات الكائنات فقط ويدمج الخصائص (مع تجاوز المخطط الثاني للمفاتيح المتعارضة).
+- يعمل `merge` على مخططات الكائنات فقط ويدمج الخصائص (مع تجاوز schema الثاني للمفاتيح المتعارضة).
 - يستطيع `intersection` جمع أي مخططات (لا الكائنات فقط) ويشترط نجاح التحققين معًا.

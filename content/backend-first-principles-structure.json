@@ -763,6 +763,191 @@
           "order": 4
         }
       ]
+    },
+    {
+      "key": "testing",
+      "title": "Testing for Backend Engineers: mocks, TDD and coverage",
+      "titleAr": "الاختبار لمهندسي الخلفية: البدائل والتطوير المدفوع بالاختبار والتغطية",
+      "order": 26,
+      "sourceUrl": "https://www.youtube.com/watch?v=HgVrfHX92y4",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "غاية الاختبار: منع الارتداد",
+          "order": 0
+        },
+        {
+          "slug": "unit-and-integration",
+          "title": "الوحدة والتكامل والطرفان",
+          "order": 1
+        },
+        {
+          "slug": "fakes-and-mocks",
+          "title": "البدائل الخمسة والتحقّق من الحالة",
+          "order": 2
+        },
+        {
+          "slug": "injection-db-and-time",
+          "title": "حقن التبعيات وقاعدة البيانات والزمن",
+          "order": 3
+        },
+        {
+          "slug": "tdd",
+          "title": "التطوير المدفوع بالاختبار",
+          "order": 4
+        },
+        {
+          "slug": "coverage-and-mutation",
+          "title": "التغطية واختبار الطفرات والتعقيد",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "key": "twelve-factor",
+      "title": "The Twelve-Factor App",
+      "titleAr": "منهجية التطبيقات ذات الاثني عشر عاملاً",
+      "order": 27,
+      "sourceUrl": "https://www.youtube.com/watch?v=2_fcv3-XfN4",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "twelve-factor app: عقدٌ وقّعته خدمتك الخلفية مسبقًا",
+          "order": 0
+        },
+        {
+          "slug": "codebase-and-dependencies",
+          "title": "codebase واحدة، وdependencies مُعلنة ومعزولة",
+          "order": 1
+        },
+        {
+          "slug": "config-and-backing-services",
+          "title": "config في البيئة، وbacking services تُعلَّق لا تُبنى",
+          "order": 2
+        },
+        {
+          "slug": "build-release-run",
+          "title": "build، ثم release، ثم run: ثلاث مراحل لا تُخلط",
+          "order": 3
+        },
+        {
+          "slug": "concurrency-and-disposability",
+          "title": "processes بلا ذاكرة، وdisposability في أي لحظة",
+          "order": 4
+        },
+        {
+          "slug": "logs-and-admin",
+          "title": "logs تيّار لا ملف، وadmin tasks تُنفَّذ مرّة",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "key": "openapi",
+      "title": "OpenAPI: The universal contract between clients and servers",
+      "titleAr": "عقد يفتح للجميع: توصيف الواجهة بين العملاء والخوادم",
+      "order": 28,
+      "sourceUrl": "https://www.youtube.com/watch?v=CwKsU84jIWs",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "OpenAPI: عقدٌ يمنح النداء البعيد توقيعًا",
+          "order": 0
+        },
+        {
+          "slug": "schema-basics",
+          "title": "وصف المسارات والـ schemas والحقول المطلوبة",
+          "order": 1
+        },
+        {
+          "slug": "code-first-vs-design-first",
+          "title": "code-first أم design-first: أيّهما يسبق الآخر",
+          "order": 2
+        },
+        {
+          "slug": "versioning-and-evolution",
+          "title": "الإصدارات والتغييرات الكاسرة",
+          "order": 3
+        },
+        {
+          "slug": "contract-in-ci",
+          "title": "العقد كفحص في خط البناء",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "webhooks",
+      "title": "Webhooks: how the server calls you",
+      "titleAr": "الويب هوكس: حين ينادي الخادم خادمك",
+      "order": 29,
+      "sourceUrl": "https://www.youtube.com/watch?v=eWM0CVReP04",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Webhooks: حين ينادي الخادم خادمك",
+          "order": 0
+        },
+        {
+          "slug": "delivery-and-verification",
+          "title": "التسليم والرؤوس والتوقيع",
+          "order": 1
+        },
+        {
+          "slug": "idempotency-and-replay",
+          "title": "معرّفات التسليم والتكرار وإعادة الإرسال",
+          "order": 2
+        },
+        {
+          "slug": "queueing-and-failures",
+          "title": "أجب بسرعة، واعمل لاحقًا",
+          "order": 3
+        },
+        {
+          "slug": "operating-webhooks",
+          "title": "الكمون وإعادة المحاولات والرصد",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "devops",
+      "title": "DevOps for backend engineers",
+      "titleAr": "ديف أوبس لمهندسي الخلفية",
+      "order": 30,
+      "sourceUrl": "https://www.youtube.com/watch?v=_E8X5RIJfQ4",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "من الكود إلى نظام يعمل",
+          "order": 0
+        },
+        {
+          "slug": "continuous-integration",
+          "title": "خط الأنابيب داخل المستودع",
+          "order": 1
+        },
+        {
+          "slug": "containers-and-images",
+          "title": "الصور والطبقات وعملية الـ daemon",
+          "order": 2
+        },
+        {
+          "slug": "orchestration",
+          "title": "الجدولة والدخول وتوزيع الحمل",
+          "order": 3
+        },
+        {
+          "slug": "deployment-strategies",
+          "title": "بلا توقّف ومع تراجع",
+          "order": 4
+        },
+        {
+          "slug": "infrastructure-and-backups",
+          "title": "الآلات والنسخ الاحتياطي وحالة النظام",
+          "order": 5
+        }
+      ]
     }
   ]
 }

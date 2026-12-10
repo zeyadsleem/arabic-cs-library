@@ -5,18 +5,18 @@ lang: ar
 
 <p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/hpsp-LQurco" title="المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ (Cloning)" loading="lazy" allowfullscreen></iframe></p>
 
-## الموضوعات
+## Topics (الموضوعات)
 
-الأسماء المستعارة (Aliasing) والاستنساخ (Cloning)، وفهم القوائم (List Comprehensions).
+**aliasing (الأسماء المستعارة)** و**cloning (الاستنساخ)**، و**list comprehensions (استيعاب القوائم)**.
 
-## مواد المحاضرة
+## Lecture materials (مواد المحاضرة)
 
 - [صفحة المحاضرة على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-11-aliasing-cloning/) — المحاضرة مسجّلة بالكامل على موقع MIT، ومعها النص الإنجليزي (Transcript) للمحاضرة.
 - [ملاحظات المحاضرة (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec11_pdf/)
 - [شيفرة المحاضرة على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec11_code_py/)
 - [تمارين الإصبع وحلولها (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex11_sol_pdf/)
 
-## القراءة المرتبطة
+## Readings (القراءة المرتبطة)
 
 - الفصول ٥.٣–٥.٥ من كتاب John Guttag، *Introduction to Computation and Programming Using Python* (MIT Press). الكتاب ليس جزءًا من مادة MIT OpenCourseWare المرخّصة، لذا لم تُنشر هنا؛ الفصل والأرقام كما وردت في [صفحة القراءات الأصلية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/readings/).
 

@@ -5,11 +5,11 @@ lang: ar
 
 <p class="lecture-video"><iframe src="https://www.youtube-nocookie.com/embed/h5abkZ_Ch6c" title="المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم (Lists)" loading="lazy" allowfullscreen></iframe></p>
 
-## الموضوعات
+## Topics (الموضوعات)
 
-الصفوف (Tuples) والقوائم (Lists).
+**tuples (الصفوف)** و**lists (القوائم)**.
 
-## مواد المحاضرة
+## Lecture materials (مواد المحاضرة)
 
 - [صفحة المحاضرة على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-9-lambda-functions-tuples-and-lists/) — المحاضرة مسجّلة بالكامل على موقع MIT، ومعها النص الإنجليزي (Transcript) للمحاضرة.
 - [ملاحظات المحاضرة (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec09_pdf/)
@@ -18,7 +18,7 @@ lang: ar
 - [مجموعة المسائل 2](/book/mit-6100l/problem-sets/ps2)
 - [الجلسة التطبيقية 4](/book/mit-6100l/recitations/rec4)
 
-## القراءة المرتبطة
+## Readings (القراءة المرتبطة)
 
 - الفصول ٥.١–٥.٣ من كتاب John Guttag، *Introduction to Computation and Programming Using Python* (MIT Press). الكتاب ليس جزءًا من مادة MIT OpenCourseWare المرخّصة، لذا لم تُنشر هنا؛ الفصل والأرقام كما وردت في [صفحة القراءات الأصلية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/readings/).
 

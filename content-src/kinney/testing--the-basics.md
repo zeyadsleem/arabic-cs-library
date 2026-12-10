@@ -26,10 +26,7 @@ You *could* run this test by running `npm test` from the command line, but don�
 At the highest level, we can see the following:
 
 - There is a function called `test` that takes two arguments: A string that represents the name of the test. A function that contains the body of the test.
-  - A string that represents the name of the test.
-  - A function that contains the body of the test.
 - Inside of that function, we use an assert library to make a statement about what we expect to be the way the world works. In this case, we’re expecting this two things to be equal and they are.
-  - In this case, we’re expecting this two things to be equal and they are.
 
 > **Pro-Tip**
 >

@@ -64,8 +64,17 @@ def _chrome(args, timeout=90):
 def render(html: str, out_png: str, workdir: str, name: str) -> dict:
     """Write the card PNG at 2400x1350 and return the probe result."""
     os.makedirs(workdir, exist_ok=True)
+    probe_path = out_png + ".probe.json"
     if os.path.exists(out_png) and os.path.getsize(out_png) > 20000:
-        return {}          # resumable: the card is already on disk
+        # Resumable: the card is already on disk. Return what it measured when
+        # it was rendered, never an empty result - a gate that gets {} reports
+        # pass on a card it did not look at.
+        if os.path.exists(probe_path):
+            try:
+                return json.load(open(probe_path, encoding="utf-8"))
+            except json.JSONDecodeError:
+                pass
+        return {"missing_probe": True, "fonts": {}, "overflow": []}
     page_path = os.path.join(workdir, f"{name}.html")
     with open(page_path, "w", encoding="utf-8") as fh:
         fh.write(_inject(html))
@@ -94,4 +103,6 @@ def render(html: str, out_png: str, workdir: str, name: str) -> dict:
                     "-vf", f"scale={STAGE[0]}:{STAGE[1]}:flags=lanczos",
                     "-frames:v", "1", out], check=True)
     os.remove(shot)
+    with open(probe_path, "w", encoding="utf-8") as fh:
+        json.dump(probe, fh, ensure_ascii=False)
     return probe

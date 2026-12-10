@@ -1,10 +1,10 @@
 ---
-title: "الشمولية وغياب قابلية الحساب {#chapcomputable }"
+title: "Universality and uncomputability (الشمولية وغياب قابلية الحساب {#chapcomputable })"
 lang: ar
 source: https://introtcs.org/
 ---
 
-# الشمولية وغياب قابلية الحساب {#chapcomputable }
+# Universality and uncomputability {#chapcomputable } (الشمولية وغياب قابلية الحساب) {#chapcomputable }
 
 > ### { .objectives }
 * الآلة/البرنامج الشامل (universal machine/program) - «برنامج واحد يحكمها جميعًا»
@@ -57,7 +57,7 @@ source: https://introtcs.org/
 
 
 
-## الشمولية أو المُقيِّم المُنداخي (meta-circular)
+## Universality or a meta-circular evaluator (الشمولية أو المُقيِّم المُنداخي)
 
 سنبدأ بإثبات وجود _آلة تورينج شاملة_.
 إنها آلة تورينج واحدة $U$ تستطيع تقييم آلات تورينج _اعتباطية_ $M$ على _مدخلات اعتباطية_ $x$، بما في ذلك آلات $M$ التي قد يكون لها حالات أكثر وأبجدية أكبر من $U$ نفسها.
@@ -97,7 +97,7 @@ source: https://introtcs.org/
 
 
 
-### إثبات وجود آلة تورينج شاملة {#representtmsec }
+### Proving the existence of a universal Turing Machine {#representtmsec } (إثبات وجود آلة تورينج شاملة) {#representtmsec }
 
 لكي نبرهن على [universaltmthm](#universaltmthm){.ref} (بل وحتى لصياغتها بدقّة)، نحتاج إلى تثبيت تمثيل ما لآلات تورينج بوصفه سلاسل.
 أحد الخيارات الممكنة لهذا التمثيل هو استعمال التكافؤ بين آلات تورينج وبرامج NAND-TM، وبالتالي تمثيل آلة تورينج $M$ باستعمال ترميز ASCII لشيفرة المصدر لبرنامج NAND-TM المقابل $P$.
@@ -184,7 +184,7 @@ def EVAL(δ,x):
 
 
 
-### آثار الشمولية (نقاش)
+### Implications of universality (discussion) (آثار الشمولية (نقاش))
 
 
 
@@ -208,7 +208,7 @@ def EVAL(δ,x):
 
 
 
-## هل كل دالة قابلة للحساب؟
+## Is every function computable? (هل كل دالة قابلة للحساب؟)
 
 في [NAND-univ-thm](#NAND-univ-thm){.ref} رأينا أن برامج NAND-CIRC تستطيع حساب كل دالة منتهية $f:\{0,1\}^n \rightarrow \{0,1\}$.
 وعليه فإن التخمّن الطبيعي هو أن برامج NAND-TM (أو بما يكافئها، آلات تورينج) تستطيع حساب كل دالة لا نهائية $F:\{0,1\}^* \rightarrow \{0,1\}$.
@@ -264,7 +264,7 @@ $F^*(x) = 1 - G(x) = 1 - M(x)$،   مما ينتج تناقضًا.
 وكما ذُكر في [decidablelanguagesrem](#decidablelanguagesrem){.ref}، فإن كثيرًا من الكتب تستعمل مصطلح «اللغة» (language)، ومن ثمّ فإنها تسمّي مجموعة $L \subseteq \{0,1\}^*$ لغةً [_غير قابلة للقرار_](https://goo.gl/3YvQvL) أو _غير تكرارية_ (non-recursive) إذا كانت الدالة $F:\{0,1\}^* \rightarrow \{0,1\}$ التي تحقّق $F(x)=1 \leftrightarrow x\in L$ غير قابلة للحساب.
 
 
-## مشكلة التوقّف {#haltingsec }
+## The Halting problem {#haltingsec } (مشكلة التوقّف) {#haltingsec }
 
 تبيّن [uncomputable-func](#uncomputable-func){.ref} أن هناك _بعضَ_ دالة لا يمكن حسابها.
 لكن هل هذه الدالة هي ما يعادل «الشجرة التي تسقط في الغابة دون أن يسمعها أحد»؟
@@ -353,7 +353,7 @@ Return $1$
 
 
 
-### هل مشكلة التوقّف صعبة حقًا؟ (نقاش)
+### Is the Halting problem really hard? (discussion) (هل مشكلة التوقّف صعبة حقًا؟ (نقاش))
 
 أول ما يخطر بمخالب كثيرين عند رؤية برهان [halt-thm](#halt-thm){.ref} هو ألّا يصدّقوه.
 أي إن معظم الناس يصدّقون العبارة الرياضية، لكنهم لا يشعرون حدسيًا بأن مشكلة التوقّف صعبة إلى هذا الحد.
@@ -396,7 +396,7 @@ while True:
 ![عرض [SMBC](http://smbc-comics.com/comic/halting) الساخر لمسألة التوقّف.](/images/introtcs/original-smbchalting.webp){#xkcdhaltingfig .margin  }
 
 
-### برهان مباشر لعدم قابلية حساب $HALT$ (اختياري) { #haltalternativesec }
+### A direct proof of the uncomputability of $HALT$ (optional) { #haltalternativesec } (برهان مباشر لعدم قابلية حساب $HALT$ (اختياري) { #haltalternativesec })
 
 يتبيّن أنه يمكننا جمع أفكار برهاني [uncomputable-func](#uncomputable-func){.ref} و [halt-thm](#halt-thm){.ref} للحصول على برهان قصير للنظرية الأخيرة، لا يلجأ إلى عدم قابلية حساب $F^*$.
 وقد ظهر هذا البرهان القصير مطبوعًا في رسالة عام 1965 إلى محرّر مجلة The Computer Journal:
@@ -468,7 +468,7 @@ def T(f,x):
 
 
 
-## الاختزال {#reductionsuncompsec }
+## Reductions {#reductionsuncompsec } (الاختزال) {#reductionsuncompsec }
 
 تبيّن أن مشكلة التوقّف هي محور عدم قابلية الحساب، بمعنى أن [halt-thm](#halt-thm){.ref} استُعمل لإثبات عدم قابلية حساب عدد كبير جدًا من الدوال المثيرة.
 سنرى في هذا الفصل وفي التمارين عدة أمثلة لمثل هذه النتائج، لكن هناك نتائج أخرى كثيرة (انظر [haltreductions](#haltreductions){.ref}).
@@ -507,7 +507,7 @@ def T(f,x):
 :::
 
 
-### مثال: مشكلة التوقّف على الصفر
+### Example: Halting on the zero problem (مثال: مشكلة التوقّف على الصفر)
 
 إليك مثالًا ملموسًا على برهان بالاختزال.
 نعرّف الدالة $HALTONZERO:\{0,1\}^* \rightarrow \{0,1\}$ كالتالي. معطى أي سلسلة $M$، يكون $HALTONZERO(M)=1$ إذا وفقط إذا كانت $M$ تصف آلة تورينج تتوقّف عند إعطائها السلسلة $0$ كمدخل.
@@ -588,7 +588,7 @@ __برهان الادّعاء:__ بما أن $N_{M,x}$ تتجاهل مدخلها
 
 
 
-## نظرية رايس واستحالة التحقق البرمجي العام
+## Rice's Theorem and the impossibility of general software verification (نظرية رايس واستحالة التحقق البرمجي العام)
 
 
 يتبيّن أن عدم قابلية حساب مشكلة التوقّف حالة خاصة من ظاهرة أعمّ بكثير.
@@ -645,7 +645,7 @@ $$
 :::
 
 
-### نظرية رايس { #ricethmsec }
+### Rice's Theorem { #ricethmsec } (نظرية رايس { #ricethmsec })
 
 يمكن تعميم [paritythm](#paritythm){.ref} إلى ما هو أبعد بكثير من دالة التكافؤ.
 وفي الواقع، هذا التعميم يستبعد التحقّق من أي نوع من المواصفات الدلالية على البرامج.
@@ -798,7 +798,7 @@ Y[0] = NAND(X[0],Harvard[0])
 :::
 
 
-### التوقّف ونظرية رايس لنماذج تورينج الكاملة الأخرى
+### Halting and Rice's Theorem for other Turing-complete models (التوقّف ونظرية رايس لنماذج تورينج الكاملة الأخرى)
 
 كما رأينا سابقًا، تبيّن أن كثيرًا من نماذج الحوسبة الطبيعية _متكافئة_ فيما بينها، بمعنى أننا نستطيع تحويل «برنامج» من نموذج (مثل تعبير $\lambda$، أو configurations لعبة الحياة) إلى نموذج آخر (مثل برنامج NAND-TM).
 وهذا التكافؤ يعني أننا نستطيع ترجمة عدم قابلية حساب مشكلة التوقّف لبرامج NAND-TM إلى عدم قابلية الحساب لمسألة التوقّف في النماذج الأخرى.
@@ -829,7 +829,7 @@ Y[0] = NAND(X[0],Harvard[0])
 
 
 
-### هل التحقّق البرمجي محكوم بالهزيمة؟ (نقاش)
+### Is software verification doomed? (discussion) (هل التحقّق البرمجي محكوم بالهزيمة؟ (نقاش))
 
 تُستعمل البرامج على نحو متزايد في الأغراض الحرجة، سواء كانت تشغّل نظامنا المصرفي أو تُقلّع الطائرات أو تراقب المفاعلات النووية.
 وإذا كنا لا نستطيع حتى تقديم خوارزمية تصديق بأن برنامجًا ما يحسب دالة التكافؤ على نحو صحيح، فكيف يمكننا أبدًا أن نطمئن إلى أن برنامجًا ما يفعل ما يُفترض أن يفعله؟
@@ -857,7 +857,7 @@ Y[0] = NAND(X[0],Harvard[0])
 * فإذا كانت أطروحة كنغ-تورينج صحيحة، فإن الدالة $F$ غير القابلة للحسب بحسب تعريفنا لا يمكن حساب بأي وسيلة في عالمنا الفيزيائي.
 :::
 
-## التمارين
+## Exercises (التمارين)
 
 ::: {.exercise title="توقّف NAND-RAM" #NANDRAMHalt}
 لتكن $NANDRAMHALT:\{0,1\}^* \rightarrow \{0,1\}$ الدالة التي، عند إدخال $(P,x)$ حيث $P$ يمثّل برنامج NAND-RAM، يكون $NANDRAMHALT(P,x)=1$ إذا وفقط إذا كان $P$ يتوقّف عند المدخل $x$. برهن أن $NANDRAMHALT$ غير قابلة للحساب.
@@ -966,7 +966,7 @@ Y[0] = NAND(X[0],Harvard[0])
 :::
 
 
-## ملاحظات مرجعية { #uncomputablebibnotes }
+## Bibliographical notes { #uncomputablebibnotes } (ملاحظات مرجعية { #uncomputablebibnotes })
 
 كرتونة مشكلة التوقّف في [universalchapoverviewfig](#universalchapoverviewfig){.ref} مأخوذة من [موقع تشارلز كوبر](https://www.coopertoons.com/education/haltingproblem/haltingproblem.html)، حقوق النشر 2019 تشارلز ف. كوبر.
 

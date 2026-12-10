@@ -1,0 +1,342 @@
+#!/usr/bin/env node
+// Checks that a heading never ships without its Latin half, and that a heading
+// keeps its `#` marker.
+//
+// The terminology standard asks for headings in the shape `English (عربي)`, so a
+// reader always sees the source's own words next to the Arabic. A heading that
+// carries Arabic only is the defect that reaches a reader: it is invisible to
+// check-kinney, because a heading with no Latin in it is still "Arabic enough"
+// for that checker, and it is invisible to a build, because the page still
+// renders.
+//
+// The second failure mode is the marker itself. A heading rewrite that drops
+// the leading `#` turns a section title into a paragraph line: the page still
+// renders, the anchor disappears, and the table of contents loses an entry.
+// Nothing else in the toolchain notices.
+//
+// This is a shape check, not a translation check. It says a heading has no
+// Latin run in it, or that a line matches a source heading but is not marked as
+// one. Whether the English is the right English is still the reviewer's call.
+//
+// Usage:
+//   node scripts/check-headings.mjs                  # every course, per-course counts
+//   node scripts/check-headings.mjs kinney mooc      # named courses, every line listed
+//   node scripts/check-headings.mjs --all --verbose  # every course, every line listed
+//   node scripts/check-headings.mjs --bilingual-only # only courses whose pages carry both languages
+//   node scripts/check-headings.mjs --json
+//
+// A course is "bilingual" when its Arabic pages are staged in
+// content-src/<course>-translations/ against English in content-src/<course>/,
+// which is the layout that requires the `English (عربي)` shape. kinney keeps its
+// translations in content-src/kinney-translations/ and counts as bilingual.
+//
+// Exit code is 1 when a scanned page has a heading with no Latin run, or a line
+// that lost its heading marker, so this can gate a push. --bilingual-only is the
+// mode for gating today's work: the Arabic-first courses are full of headings
+// that are correct as they stand and would drown the signal.
+
+import fs from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const args0 = process.argv.slice(2);
+// --root lets the prepush comparison read a base commit checked out elsewhere.
+const rootArg = args0.indexOf('--root');
+const root = rootArg !== -1 ? path.resolve(args0[rootArg + 1]) : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const contentRoot = path.join(root, 'content');
+const sourceRoot = path.join(root, 'content-src');
+
+const LATIN = /[A-Za-z]/;
+const ARABIC = /[\u0600-\u06FF]/;
+const HEADING = /^(#{1,6})[ \t]+(.+?)[ \t]*$/;
+// A fence can sit at any indent: inside a list item it is four spaces in, and a
+// scan that only accepts up to three reads the code inside it as page structure.
+// mit-6100l alone carries hundreds of Python comments that way.
+const FENCE = /^[ \t]*(`{3,}|~{3,})/;
+
+const args = process.argv.slice(2).filter((a, i, all) => a !== '--root' && all[i - 1] !== '--root' && a !== '--against' && all[i - 1] !== '--against');
+const json = args.includes('--json');
+const verbose = args.includes('--verbose');
+const bilingualOnly = args.includes('--bilingual-only');
+const rawArgs = process.argv.slice(2);
+const againstIndex = rawArgs.indexOf('--against');
+const against = againstIndex !== -1 ? rawArgs[againstIndex + 1] : null;
+const named = args.filter((a) => !a.startsWith('--'));
+
+function listCourses() {
+  if (!fs.existsSync(contentRoot)) return [];
+  return fs
+    .readdirSync(contentRoot, { withFileTypes: true })
+    .filter((e) => e.isDirectory())
+    .map((e) => e.name)
+    .filter((name) => fs.readdirSync(path.join(contentRoot, name)).some((f) => f.endsWith('.md')))
+    .sort();
+}
+
+function hasTranslations(course) {
+  return (
+    fs.existsSync(path.join(sourceRoot, `${course}-translations`)) ||
+    (course === 'kinney' && fs.existsSync(path.join(sourceRoot, 'kinney-translations')))
+  );
+}
+
+function walk(dir, out = []) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walk(full, out);
+    else if (entry.name.endsWith('.md')) out.push(full);
+  }
+  return out;
+}
+
+// Heading lines of a markdown file, skipping frontmatter and fenced code: a
+// shell comment inside a fence is not a heading, and a sample `# Title` inside
+// one is the source's example text, not this page's structure.
+function scan(file) {
+  return scanText(fs.readFileSync(file, 'utf8'));
+}
+
+function scanText(text) {
+  const lines = text.split('\n');
+  let i = 0;
+  if (lines[0] === '---') {
+    i = 1;
+    while (i < lines.length && lines[i] !== '---') i += 1;
+    i += 1;
+  }
+  let fence = null;
+  const headings = [];
+  const body = [];
+  for (; i < lines.length; i += 1) {
+    const line = lines[i];
+    const marker = FENCE.exec(line);
+    if (fence) {
+      // Only a bare fence of the same character and at least the same length closes it.
+      if (marker && marker[1][0] === fence[0] && marker[1].length >= fence.length && !line.slice(marker[0].length).trim()) fence = null;
+      continue;
+    }
+    if (marker) {
+      fence = marker[1];
+      continue;
+    }
+    const match = HEADING.exec(line);
+    if (match) headings.push({ line: i + 1, level: match[1].length, text: match[2] });
+    else body.push({ line: i + 1, text: line });
+  }
+  return { headings, body };
+}
+
+function sourceHeadings(course, relPath) {
+  const candidates = [];
+  if (course === 'kinney') {
+    candidates.push(path.join(sourceRoot, 'kinney', relPath));
+  }
+  candidates.push(path.join(sourceRoot, `${course}-translations`, relPath));
+  const english = path.join(sourceRoot, course, relPath);
+  for (const candidate of candidates) {
+    if (!fs.existsSync(candidate)) continue;
+    const { headings } = scan(candidate);
+    if (!headings.length) continue;
+    return { file: candidate, headings };
+  }
+  // No staged translation: compare the published page against its English source.
+  if (fs.existsSync(english)) {
+    const { headings } = scan(english);
+    if (headings.length) return { file: english, headings };
+  }
+  return null;
+}
+
+function firstScript(text) {
+  const plain = text.replace(/`[^`]*`/g, ' ').replace(/[*_>\[\]()#]/g, ' ');
+  for (const char of plain) {
+    if (/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(char)) return 'ar';
+    if (/[A-Za-z\u00C0-\u024F]/.test(char)) return 'la';
+  }
+  return 'none';
+}
+
+/** Arabic letters only, so a comparison ignores spacing, punctuation and the
+ * English half that was added in front. */
+function arabicLetters(text) {
+  return text.replace(/[^\u0600-\u06FF]/g, '');
+}
+
+/** Headings of a file at a git revision, or null when the file did not exist. */
+function headingsAtRef(ref, file) {
+  const shown = spawnSync('git', ['show', `${ref}:${file}`], { cwd: root, encoding: 'utf8' });
+  if (shown.status !== 0) return null;
+  const { headings: found } = scanText(shown.stdout);
+  return found;
+}
+
+function levelSplit(violations) {
+  const split = { h1: 0, deeper: 0 };
+  for (const violation of violations) {
+    if (violation.kind !== 'no-latin') continue;
+    if (violation.level === 1) split.h1 += 1;
+    else split.deeper += 1;
+  }
+  return split;
+}
+
+function checkCourse(course) {
+  const dir = path.join(contentRoot, course);
+  const files = walk(dir).sort();
+  const violations = [];
+  const warnings = [];
+  let headings = 0;
+  for (const file of files) {
+    const rel = path.relative(dir, file);
+    const { headings: found, body } = scan(file);
+    headings += found.length;
+    for (const heading of found) {
+      const first = firstScript(heading.text);
+      if (first !== 'ar') continue;
+      violations.push({
+        kind: 'no-latin',
+        level: heading.level,
+        file: `content/${course}/${rel}`,
+        line: heading.line,
+        text: heading.text,
+      });
+    }
+
+    // Arabic that got shorter or was replaced while the English went in front.
+    // A conversion may add English and may move the Arabic behind it; it may not
+    // drop or re-word the Arabic the heading already had. Positional pairing only,
+    // and only where the heading count matches, so a shifted page is skipped
+    // rather than misread.
+    if (against) {
+      const base = headingsAtRef(against, `content/${course}/${rel}`);
+      if (base && base.length === found.length) {
+        for (let i = 0; i < found.length; i += 1) {
+          const before = arabicLetters(base[i].text);
+          const now = arabicLetters(found[i].text);
+          if (!before) continue;
+          if (now.includes(before)) continue;
+          violations.push({
+            kind: 'clipped-arabic',
+            level: found[i].level,
+            file: `content/${course}/${rel}`,
+            line: found[i].line,
+            text: found[i].text,
+            note: `at ${against}: ${base[i].text}`,
+          });
+        }
+      }
+    }
+
+    // A heading that lost its marker: a body line that begins with a heading
+    // from the page's own source and continues into a parenthetical.
+    const source = sourceHeadings(course, rel);
+    if (!source) continue;
+    const sourceTexts = source.headings
+      .map((h) => h.text.trim())
+      .filter((t) => t.length >= 4)
+      .sort((a, b) => b.length - a.length);
+    for (const entry of body) {
+      const text = entry.text.trim();
+      if (!text || text.startsWith('|') || text.startsWith('>')) continue;
+      for (const sourceText of sourceTexts) {
+        if (!text.startsWith(sourceText)) continue;
+        const rest = text.slice(sourceText.length);
+        if (!/^\s*\(.+\)\s*$/.test(rest)) continue;
+        violations.push({
+          kind: 'lost-marker',
+          level: 0,
+          file: `content/${course}/${rel}`,
+          line: entry.line,
+          text,
+          note: `source heading: ${sourceText}`,
+        });
+        break;
+      }
+    }
+
+    const published = found.length;
+    if (source.headings.length && published < source.headings.length) {
+      warnings.push({
+        kind: 'heading-count',
+        file: `content/${course}/${rel}`,
+        note: `${published} heading(s) against ${source.headings.length} in ${path.relative(root, source.file)}`,
+      });
+    }
+  }
+  return { course, files: files.length, headings, violations, warnings, levels: levelSplit(violations) };
+}
+
+const courses = (named.length ? named : listCourses()).filter((course) =>
+  fs.existsSync(path.join(contentRoot, course)),
+);
+const scoped = bilingualOnly ? courses.filter(hasTranslations) : courses;
+const unknown = named.filter((course) => !fs.existsSync(path.join(contentRoot, course)));
+if (unknown.length) {
+  console.error(`unknown course(s): ${unknown.join(', ')}`);
+  process.exit(1);
+}
+
+const results = scoped.map(checkCourse);
+const failing = results.filter((r) => r.violations.length);
+const total = results.reduce((sum, r) => sum + r.violations.length, 0);
+
+if (json) {
+  console.log(
+    JSON.stringify(
+      {
+        courses: results.map((r) => ({
+          course: r.course,
+          pages: r.files,
+          headings: r.headings,
+          violations: r.violations.length,
+          noLatin: r.violations.filter((v) => v.kind === 'no-latin').length,
+          h1: r.levels.h1,
+          deeper: r.levels.deeper,
+          lostMarker: r.violations.filter((v) => v.kind === 'lost-marker').length,
+          clippedArabic: r.violations.filter((v) => v.kind === 'clipped-arabic').length,
+          warnings: r.warnings.length,
+        })),
+        total,
+      },
+      null,
+      2,
+    ),
+  );
+} else {
+  const single = named.length > 0 || verbose;
+  for (const result of results) {
+    const noLatin = result.violations.filter((v) => v.kind === 'no-latin').length;
+    const lost = result.violations.filter((v) => v.kind === 'lost-marker').length;
+    const clipped = result.violations.filter((v) => v.kind === 'clipped-arabic').length;
+    const flag = result.violations.length ? 'FAIL' : 'ok  ';
+    console.log(
+      `${flag} ${result.course.padEnd(28)} ${String(result.files).padStart(4)} pages ${String(
+        result.headings,
+      ).padStart(5)} headings  no-latin ${String(noLatin).padStart(4)}  lost-marker ${String(
+        lost,
+      ).padStart(3)}  clipped-arabic ${String(clipped).padStart(4)}  H1 ${String(result.levels.h1).padStart(4)}  H2+ ${String(
+        result.levels.deeper,
+      ).padStart(4)}  warnings ${String(result.warnings.length).padStart(3)}`,
+    );
+    if (!single) continue;
+    for (const violation of result.violations) {
+      console.log(`     ${violation.file}:${violation.line} ${violation.kind}`);
+      console.log(`       ${violation.text}`);
+      if (violation.note) console.log(`       ${violation.note}`);
+    }
+    for (const warning of result.warnings) {
+      console.log(`     ${warning.file} ${warning.kind}: ${warning.note}`);
+    }
+  }
+  console.log(
+    `\n${results.length} course(s): ${results.length - failing.length} clean, ${
+      failing.length
+    } with violations, ${total} violation(s)`,
+  );
+  if (failing.length && !single) {
+    console.log('name a course, or pass --verbose, to list every line');
+  }
+}
+
+process.exit(total ? 1 : 0);

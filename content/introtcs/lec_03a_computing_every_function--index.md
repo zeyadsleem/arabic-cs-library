@@ -1,10 +1,10 @@
 ---
-title: "السكر النحوي، وحساب كل دالة {#finiteuniversalchap }"
+title: "Syntactic sugar, and computing every function (السكر النحوي، وحساب كل دالة {#finiteuniversalchap })"
 lang: ar
 source: https://introtcs.org/
 ---
 
-# السكر النحوي، وحساب كل دالة {#finiteuniversalchap }
+# Syntactic sugar, and computing every function {#finiteuniversalchap } (السكر النحوي، وحساب كل دالة) {#finiteuniversalchap }
 
 > ### { .objectives }
 * أن تتمرّس على السكر النحوي أو الترجمة التلقائية للمنطق عالي المستوى إلى البوابات منخفضة المستوى.
@@ -62,7 +62,7 @@ source: https://introtcs.org/
 
 
 
-## بعض أمثلة السكر النحوي  { #secsyntacticsugar }
+## Some examples of syntactic sugar { #secsyntacticsugar } (بعض أمثلة السكر النحوي  { #secsyntacticsugar })
 
 نعرض الآن بعض أمثلة تحويلات «السكر النحوي» التي يمكننا استعمالها في بناء برامج مستقيمة أو دوائر.
 نركّز على رؤية «لغة البرمجة المستقيمة» (_straight-line programming language_) لنماذجنا الحوسبية، وتحديدًا (من أجل الاتّضاح) على لغة البرمجة NAND-CIRC.
@@ -81,7 +81,7 @@ source: https://introtcs.org/
 
 
 
-### إجراءات معرَّفة من المستخدم
+### User-defined procedures (إجراءات معرَّفة من المستخدم)
 
 من أركان أي لغة برمجة تقريبًا القدرة على تعريف _إجراءات_ (procedures) أو _دوال فرعية_ (subroutines) ثم تنفيذها.
 (وتُسمّى هذه في بعض لغات البرمجة _دوال_ (functions)، لكننا نفضّل اسم _إجراءات_ (procedures) تفاديًا للالتباس مع الدالة التي يحسبها البرنامج.)
@@ -177,7 +177,7 @@ print(MAJ(0,1,1))
 
 
 
-### البرهان بـ Python (اختياري) { #functionsynsugarthmpython }
+### Proof by Python (optional) { #functionsynsugarthmpython } (البرهان بـ Python (اختياري) { #functionsynsugarthmpython })
 
 يمكننا كتابة برنامج بلغة Python يُنفّذ برهان [functionsynsugarthm](#functionsynsugarthm){.ref}.
 وهذا برنامج Python يأخذ برنامج NAND-CIRC-PROC من الشكل $P$ الذي يتضمّن تعريفات إجراءات، ويستعمل «بحثًا واستبدالًا» بسيطًا (search and replace) لتحويل $P$ إلى برنامج NAND-CIRC معياري (أي «خالٍ من السكر») $P'$ يحسب الدالة نفسها التي يحسبها $P$ دون استعمال أي إجراء.
@@ -246,7 +246,7 @@ def parse_func(code):
 
 
 
-### الجمل الشرطية {#ifstatementsec }
+### Conditional statements {#ifstatementsec } (الجمل الشرطية) {#ifstatementsec }
 
 من السمات المفقودة بشدّة في NAND-CIRC الجملة الشرطية مثل بُنى `if`/`then` الموجودة في كثير من لغات البرمجة.
 غير أننا نستطيع، باستعمال الإجراءات، الحصول على بديل (ersatz) لبنية if/then.
@@ -311,7 +311,7 @@ c = IF(cond,temp_c,c)
 
 
 
-## مثال موسَّع: الجمع والضرب (اختياري) { #addexample }
+## Extended example: Addition and Multiplication (optional) { #addexample } (مثال موسَّع: الجمع والضرب (اختياري) { #addexample })
 
 
 باستعمال «السكر النحوي» يمكننا كتابة دالة جمع الأعداد الصحيحة على النحو التالي:
@@ -361,7 +361,7 @@ ADD([1,1,1,0,0],[1,0,0,0,0]);;
 (ويمكننا أيضًا الحصول على تحسينات أُسّية (asymptotic) أبعد باستخدام خوارزميات أفضل).
 
 
-## دالة $LOOKUP$ { #seclookupfunc }
+## The LOOKUP function { #seclookupfunc } (دالة $LOOKUP$ { #seclookupfunc })
 
 ستلعب دالة $LOOKUP$ دورًا مهمًا في هذا الفصل وفيما بعده.
 وهي معرَّفة على النحو التالي:
@@ -388,7 +388,7 @@ $$
 
 
 
-### بناء برنامج NAND-CIRC لدالة $LOOKUP$
+### Constructing a NAND-CIRC program for $LOOKUP$ (بناء برنامج NAND-CIRC لدالة $LOOKUP$)
 
 نُثبت [lookup-thm](#lookup-thm){.ref} بالاستدلال (induction).
 في الحالة $k=1$، تُسقط $LOOKUP_1$ العنصر $(x_0,x_1,i) \in \{0,1\}^3$ على $x_i$.
@@ -454,7 +454,7 @@ $L(k) \leq 2\cdot 4 (2^{k-1}-1) + 4 = 4(2^k - 1)$ وهو ما كنا نريد إ
 ![/images/introtcs/lec_03a_computing_every_function-2.webp](/images/introtcs/original-lookup_numlines.webp){#lookuplinesfig .margin  }
 
 
-## حساب _كل_ دالة { #seccomputeallfunctions }
+## Computing _every_ function { #seccomputeallfunctions } (حساب _كل_ دالة { #seccomputeallfunctions })
 
 حتى هذه اللحظة نعرف الحقائق التالية عن برامج NAND-CIRC (وعن الدوائر المنطقية، وبالتالي، وعن نماذجنا الأخرى المتكافئة معها):
 
@@ -489,7 +489,7 @@ $(1+\epsilon)\tfrac{m\cdot 2^n}{n}$ بوابة على الأكثر.
 
 
 
-### برهان شمولية NAND
+### Proof of NAND's Universality (برهان شمولية NAND)
 
 لإثبات [NAND-univ-thm](#NAND-univ-thm){.ref}، نحتاج إلى إعطاء دائرة NAND، أو بما يكافئها برنامج NAND-CIRC، لكل دالة ممكنة.
 سنقصر اهتمامنا على حالة الدوال المنطقية (أي $m=1$).
@@ -562,7 +562,7 @@ Y[0] = LOOKUP_4(G0000,G1000,...,G1111,
 والأكثر إثارةً للاهتمام هو أنّ _بعض_ الدوال، مثل الجمع والضرب، لها تمثيل أكثر كفاءة بكثير: تمثيل يتطلّب $O(n^2)$ سطرًا أو حتى أقل.
 
 
-### تحسين بمعامل $n$ (اختياري) {#tight-upper-bound}
+### Improving by a factor of $n$ (optional) {#tight-upper-bound} (تحسين بمعامل $n$ (اختياري)) {#tight-upper-bound}
 
 بمزيد من العناية قليلًا، يمكننا تحسين حدّ [NAND-univ-thm](#NAND-univ-thm){.ref} وإظهار أنّ كل دالة $F:\{0,1\}^n \rightarrow \{0,1\}^m$ يمكن حسابها ببرنامج NAND-CIRC من $O(m 2^n/n)$ سطرًا على الأكثر.
 بعبارة أخرى، يمكننا إثبات الصيغة المحسّنة التالية:
@@ -634,7 +634,7 @@ $$
 يوجد ثابت ما $c>0$ بحيث لكل $n,m>0$ ولكل دالة $f: \{0,1\}^n\rightarrow \{0,1\}^m$، توجد دائرة منطقية من $c \cdot m 2^n / n$ بوابة على الأكثر تحسب الدالة $f$.
 
 
-## حساب كل دالة: برهان بديل {#seccomputalternative }
+## Computing every function: An alternative proof {#seccomputalternative } (حساب كل دالة: برهان بديل) {#seccomputalternative }
 
 [circuit-univ-thm](#circuit-univ-thm){.ref} نتيجة أساسية في نظرية الحوسبة (وفي ممارستها أيضًا!).
 في هذا القسم نعرض برهانًا بديلًا لهذه الحقيقة الأساسية القائلة إنّ الدوائر المنطقية تستطيع حساب كل دالة متناهية.
@@ -694,7 +694,7 @@ $$
 ![/images/introtcs/lec_03a_computing_every_function-5.webp](/images/introtcs/original-deltafunc.webp){#deltafuncfig .margin }
 
 
-## الصنف $SIZE_{n,m}(s)$ {#secdefinesizeclasses }
+## The class $SIZE_{n,m}(s)$ {#secdefinesizeclasses } (الصنف $SIZE_{n,m}$) {#secdefinesizeclasses }
 
 
 لقد رأينا أنّ _كل_ دالة $f:\{0,1\}^n \rightarrow \{0,1\}^m$ يمكن حسابها بدائرة بحجم $O(m\cdot 2^n)$، وأنّ _بعض_ الدوال (مثل الجمع والضرب) يمكن حسابها بدوائر أصغر بكثير.
@@ -781,7 +781,7 @@ Y[0] = NAND(temp,temp)
 
 
 
-## تمارين
+## Exercises (تمارين)
 
 
 
@@ -908,7 +908,7 @@ _و_
 
 
 
-## ملاحظات ببليوغرافية { #computeeveryfunctionbibnotes  }
+## Bibliographical notes { #computeeveryfunctionbibnotes } (ملاحظات ببليوغرافية { #computeeveryfunctionbibnotes  })
 
 
 انظر كتابَي Jukna وWegener [@Jukna12, @wegener1987complexity] لمناقشة أوسع بكثير للدوائر.
