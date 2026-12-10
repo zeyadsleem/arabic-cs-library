@@ -637,6 +637,15 @@ if (flags.selfTest) {
 // not on another course's backlog.
 const allowlistPath = path.join(root, 'scripts/foreign-token-allowlist.json');
 
+// The keys a page can be named by: content/<course>/<path>.md, <path>.md, <slug>.
+function pageKeys(page) {
+  const parts = page.split('/');
+  const relative = parts.length > 2 ? parts.slice(2).join('/') : page;
+  const withoutExtension = relative.replace(/\.md$/, '');
+  const slug = withoutExtension.split('/').pop();
+  return [...new Set([page, relative, withoutExtension, slug])];
+}
+
 function allowlistEntries() {
   if (!fs.existsSync(allowlistPath)) return [];
   try {
@@ -669,7 +678,13 @@ if (flags.staged) {
     process.exit(0);
   }
 
-  const excused = new Set(allowlistEntries().map((entry) => `${entry.page}\u0000${entry.token}`));
+  // An allowlist row may name the page as a full path, as a course-relative path
+  // or as the bare slug: the courses that keep the list write slugs, and a row
+  // that silently stopped matching would be worse than no row at all.
+  const excused = new Set();
+  for (const entry of allowlistEntries()) {
+    for (const key of pageKeys(entry.page)) excused.add(`${key}\u0000${entry.token}`);
+  }
   const baseline = loadBaseline();
   const newWelds = [];
   const knownWelds = [];
@@ -683,7 +698,7 @@ if (flags.staged) {
         reportHits.push(hit);
         continue;
       }
-      if (excused.has(`${hit.page}\u0000${hit.token}`)) continue;
+      if (pageKeys(hit.page).some((key) => excused.has(`${key}\u0000${hit.token}`))) continue;
       const allowed = (baseline.pages[hit.page] || {})[hit.token] || 0;
       const already = seen.get(hit.token) || 0;
       seen.set(hit.token, already + 1);
