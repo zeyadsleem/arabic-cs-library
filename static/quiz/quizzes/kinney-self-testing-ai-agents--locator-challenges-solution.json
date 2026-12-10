@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/locator-challenges-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lcs-valid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يكون المحدِّد صحيحًا بحسب الصفحة؟",
+      "options": [
+        "إن كان مستقرًا وقابلًا للوصول ومقروءًا",
+        "إن كان الأقصر",
+        "إن كان الأسرع",
+        "إن كان الأول في القائمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذه هي حلولي المفضّلة. وقد تختلف حلولك — فإن كان **locator (المحدِّد)** مستقرًا وقابلًا للوصول ومقروءًا، فهو صحيح.»"
+    },
+    {
+      "id": "lcs-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المحدِّد الذي ينبغي أن تمدّ يدك إليه أولًا؟",
+      "options": [
+        "`getByRole` مع مطابقة `name`",
+        "محدِّد CSS",
+        "محدِّد XPath",
+        "`locator('div')`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أبسط حالة. `getByRole` مع مطابقة `name`. وهذا هو **locator (المحدِّد)** الذي ينبغي أن تمدّ يدك إليه أولًا، في كل مرة.»"
+    }
+  ]
+}

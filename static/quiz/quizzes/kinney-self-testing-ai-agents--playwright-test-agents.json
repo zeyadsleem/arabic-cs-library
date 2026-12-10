@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/playwright-test-agents",
+  "title": "وكلاء الاختبار في Playwright",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pta-version",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في أي إصدار أُضيف وكلاء الاختبار؟",
+      "options": [
+        "1.56",
+        "1.40",
+        "1.20",
+        "2.0"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الإصدار 1.56 بشيء جديد حقًا: ثلاثة وكلاء مدمجين»"
+    },
+    {
+      "id": "pta-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يهمّ هذا؟",
+      "options": [
+        "لأنه يغيّر شكل حلقة التغذية الراجعة",
+        "لأنه أسرع",
+        "لأنه مجاني",
+        "لأنه بديل عن الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا يهمنا لأنه يغيّر شكل حلقة التغذية الراجعة. حتى الآن، كان الوكيل يكتب الكود، ويشغّل الاختبارات، ويقرأ المخرجات»"
+    }
+  ]
+}

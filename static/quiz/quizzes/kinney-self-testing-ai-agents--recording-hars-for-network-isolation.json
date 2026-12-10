@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/recording-hars-for-network-isolation",
+  "title": "تسجيل ملفات HAR لعزل الشبكة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rhn-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "مع أي واجهة يتحدّث Shelf للبحث عن الكتب؟",
+      "options": [
+        "واجهة Open Library البرمجية",
+        "Google Books",
+        "GitHub API",
+        "Stripe"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتحدّث Shelf إلى [واجهة Open Library البرمجية](https://openlibrary.org/developers/api) للبحث عن الكتب. إنها خدمة مجانية رائعة — وهي أيضًا ليست شيئًا أريد أن تعتمد عليه»"
+    },
+    {
+      "id": "rhn-problem",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مشكلة خط CI المذكورة؟",
+      "options": [
+        "يشغّل اختبارًا يعتمد على واجهة Open Library الحقيقية",
+        "لا يشغّل اختبارات",
+        "يستخدم قاعدة بيانات خاطئة",
+        "ينشر تلقائيًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وها هي المشكلة. يشغّل خط CI اختبارًا يبحث عن «Station Eleven»»"
+    }
+  ]
+}

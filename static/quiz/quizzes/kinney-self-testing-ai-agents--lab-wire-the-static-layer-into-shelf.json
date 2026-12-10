@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-wire-the-static-layer-into-shelf",
+  "title": "مختبر",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lwl-shape",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف هذا المختبر؟",
+      "options": [
+        "أطول مختبرات اليوم ومتعدّد الأجزاء",
+        "أقصر مختبر",
+        "جزء واحد",
+        "لا شيفرة فيه"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أطول مختبرات اليوم. متعدّد الأجزاء.»"
+    },
+    {
+      "id": "lwl-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تبني؟",
+      "options": [
+        "الطبقة الثابتة الكاملة لـShelf والتحقق من انطلاق كل قطعة",
+        "واجهة جديدة",
+        "اختبار وحدة",
+        "سير عمل CI"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ابنِ الطبقة الثابتة الكاملة لـ Shelf وتحقّق من أن كل قطعة تنطلق عند مدخل سيئ مزروع.»"
+    }
+  ]
+}
