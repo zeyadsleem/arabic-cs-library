@@ -550,6 +550,12 @@
       "firstSection": "chapter 1 dialogue"
     },
     {
+      "en": "distributed system security",
+      "ar": "أمن الأنظمة الموزّعة",
+      "firstPage": "security-distributed--index",
+      "firstSection": "57"
+    },
+    {
       "en": "DMA",
       "ar": "الوصول المباشر إلى الذاكرة",
       "firstPage": "file-devices--index",
@@ -932,6 +938,12 @@
       "ar": "مفتاح",
       "firstPage": "security-crypto--index",
       "firstSection": "56.5"
+    },
+    {
+      "en": "key exchange",
+      "ar": "تبادل المفاتيح",
+      "firstPage": "security-distributed--index",
+      "firstSection": "57.5"
     },
     {
       "en": "large page",
@@ -1847,6 +1859,12 @@
       "firstSection": "preface"
     },
     {
+      "en": "single sign-on",
+      "ar": "الدخول الموحّد",
+      "firstPage": "security-distributed--index",
+      "firstSection": "57.7"
+    },
+    {
       "en": "solid-state drives",
       "ar": "أقراص الحالة الصلبة",
       "firstPage": "intro--index",
@@ -1881,6 +1899,12 @@
       "ar": "التقسيم",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.2"
+    },
+    {
+      "en": "SSL/TLS",
+      "ar": "SSL/TLS",
+      "firstPage": "security-distributed--index",
+      "firstSection": "57.5"
     },
     {
       "en": "stack",
