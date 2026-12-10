@@ -1,10 +1,10 @@
 ---
-title: "صنف NP والاكتمال في NP ومبرهنة كوك-ليفن {#cooklevinchap }"
+title: "NP, NP completeness, and the Cook-Levin Theorem (صنف NP والاكتمال في NP ومبرهنة كوك-ليفن {#cooklevinchap })"
 lang: ar
 source: https://introtcs.org/
 ---
 
-#  صنف NP والاكتمال في NP ومبرهنة كوك-ليفن {#cooklevinchap }
+# NP, NP completeness, and the Cook-Levin Theorem {#cooklevinchap } (صنف NP والاكتمال في NP ومبرهنة كوك-ليفن) {#cooklevinchap }
 
 > ### { .objectives }
 * تقديم الصنف $\mathbf{NP}$ الذي يضمّ عددًا كبيرًا من المسائل الحاسوبية المهمة
@@ -51,7 +51,7 @@ source: https://introtcs.org/
 ![نظرة عامة على نتائج هذا الفصل. نُعرِّف $\mathbf{NP}$ بأنها تحتوي كلّ مسائل القرار التي يمكن التحقّق من حلّها بكفاءة. ونتيجة هذا الفصل الرئيسية هي _مبرهنة كوك-لفين_ ([cook-levin-thm](#cook-levin-thm){.ref}) التي تنصّ على أنّ $3SAT$ لديها خوارزميةٌ متعدّد الحدود إذاً وفقط إذاً كان لكلّ مشكلةٍ في $\mathbf{NP}$ خوارزميةٌ متعدّد الحدود. ويمكن صياغة هذه المبرهنة أيضًا بأنّ $3SAT$ _مكتملةٌ بالنسبة إلى $\mathbf{NP}$_. سنُثبت مبرهنة كوك-لفين بتعريف المسألتين الوسيطيتين $NANDSAT$ و$3NAND$، وإثبات أنّ $NANDSAT$ مكتملة $\mathbf{NP}$، ثمّ إثبات أنّ $NANDSAT \leq_p 3NAND \leq_p 3SAT$.](/images/introtcs/original-cooklevin_overview.webp){#cooklevin_overviewfig }
 
 
-## صنف $\mathbf{NP}$
+## The class $\mathbf{NP}$ (صنف $\mathbf{NP}$)
 
 
 لنجعل ما سبق دقيقًا، سنقدّم التعريف الرياضي التالي.
@@ -113,7 +113,7 @@ $$
 :::
 
 
-### أمثلة على دوال في $\mathbf{NP}$ 
+### Examples of functions in $\mathbf{NP}$ (أمثلة على دوال في $\mathbf{NP}$)
 
 نقدّم الآن بعض الأمثلة على دوال تنتمي إلى الصنف $\mathbf{NP}$.
 ونبدأ بالمثال النموذجي وهو الدالة $3SAT$.
@@ -161,7 +161,7 @@ Return $1$
 * تنتمي $MAXCUT$ إلى $\mathbf{NP}$، لأنّ لكلّ رسم بياني $G$ وعدد صحيح $k$، يكون $MAXCUT(G,k)=1$ إذا وفقط إذا وُجد قطع $(S,\overline{S})$ في $G$ يقطع $k$ حافّة على الأقلّ. ويمكننا التحقّق من الشرط بأنّ $(S,\overline{S})$ قطع قيمته $k$ على الأقلّ في وقت متعدد الحدود بأن نتحقّق من أنّ $S$ مجموعة جزئية من رؤوس $G$ وأن نعدّ على كلّ حوافّ $\{u,v\}$ في $G$، عدًّا لتلك الحوافّ التي يكون $u\in S$ و $v\not\in S$ أو العكس.
 
 
-### حقائق أساسيّة عن $\mathbf{NP}$
+### Basic facts about $\mathbf{NP}$ (حقائق أساسيّة عن $\mathbf{NP}$)
 
 تعريف $\mathbf{NP}$ هو أحد أهمّ تعريفات هذا الكتاب، ويستحقّ أن نخصّص له وقتًا من أجل استيعابه وإدماجه في بنائنا المعرفي.
 وتضع التمارين المحلولة التالية بعض الخصائص الأساسيّة لهذا الصنف.
@@ -228,7 +228,7 @@ $$\mathbf{P} \subseteq \mathbf{NP} \subseteq \mathbf{EXP}\;.$$
 إذن تعمل $V'$ في وقت متعدد الحدود، ولكلّ $x\in \{0,1\}^*$ لدينا $F(x)=1$ إذا وفقط إذا وُجدت $w$ بحجم $|R(x)|^a$ وهو على الأكثر متعدّد الحدود في $|x|$ بحيث $V'(x,w)=1$، ممّا يُظهر أنّ $F \in \mathbf{NP}$.
 :::
 
-## من $\mathbf{NP}$ إلى 3SAT: مبرهنة كوك-ليفن
+## From $\mathbf{NP}$ to 3SAT: The Cook-Levin Theorem (من $\mathbf{NP}$ إلى 3SAT: مبرهنة كوك-ليفن)
 
 لقد رأينا عدّة أمثلة لمسائل لا نعرف ما إذا كانت أفضل خوارزمياتها متعدّدة الحدود أم أُسّية، لكنّنا نستطيع أن نبيّن أنّها تنتمي إلى $\mathbf{NP}$.
 أي إنّنا لا نعرف ما إذا كانت سهلة _الحلّ_ (_solve_)، لكنّنا نعرف تمامًا أنّه سهل _التحقّق_ (_verify_) من حلّ معطى.
@@ -271,7 +271,7 @@ $$\mathbf{P} \subseteq \mathbf{NP} \subseteq \mathbf{EXP}\;.$$
 :::
 
 
-### ماذا يعني هذا؟
+### What does this mean? (ماذا يعني هذا؟)
 
 وكما رأينا في [PinNP](#PinNP){.ref}، لدينا $\mathbf{P} \subseteq \mathbf{NP}$.
 و_أشهر_ حجّة في علوم الحاسوب هي أنّ هذا الاحتواء _تأمّ_.
@@ -296,7 +296,7 @@ $$\mathbf{P} \subseteq \mathbf{NP} \subseteq \mathbf{EXP}\;.$$
 
 
 
-###  مبرهنة كوك-ليفن: مخطّط البرهان
+### The Cook-Levin Theorem: Proof outline (مبرهنة كوك-ليفن: مخطّط البرهان)
 
 
 سنبرهن الآن على مبرهنة كوك-ليفن، وهي الأساس الذي تقوم عليه شبكة عظيمة من الاختزالات من 3SAT إلى آلاف المسائل في ميادين كثيرة وعظيمة.
@@ -327,7 +327,7 @@ $$
 
 سنبرهن على هذه النتائج الثلاث [nand-thm](#nand-thm){.ref} و [threenand-thm](#threenand-thm){.ref} و [threenand-sat-thm](#threenand-sat-thm){.ref} واحدةً واحدة، مع تقديم التعريفات اللازمة في أثناء ذلك.
 
-## مسألة $NANDSAT$، ولماذا هي $NP$-صعبة
+## The $NANDSAT$ Problem, and why it is $\mathbf{NP}$ hard (مسألة $NANDSAT$، ولماذا هي $NP$-صعبة)
 
 تُعرَّف الدالة $NANDSAT:\{0,1\}^* \rightarrow \{0,1\}$ على النحو التالي:
 
@@ -395,7 +395,7 @@ __برهان الادّعاء:__ يمكننا ذلك بإضافة بضعة أس�
 
 
 
-## مسألة $3NAND$  { #threenand }
+## The $3NAND$ problem { #threenand } (مسألة $3NAND$  { #threenand })
 
 تُعرَّف مسألة $3NAND$ على النحو التالي: 
 
@@ -465,7 +465,7 @@ __الجزء الثاني: التسليمية.__ لنفترض أنّ هناك $z
 ![مُدخل $3NAND$ ناتجٌ عن أخذ برنامج NAND-TM لحساب الدالة $AND$، وتفريعة للحصول على مُدخل $NANDSAT$، ثمّ تركيبه مع اختزال [threenand-thm](#threenand-thm){.ref}.](/images/introtcs/original-threenandresultreduction.webp){#resultreduction .margin  }
 
 
-## من $3NAND$ إلى $3SAT$
+## From $3NAND$ to $3SAT$ (من $3NAND$ إلى $3SAT$)
 
 
 الخطوة الأخيرة في برهان [cook-levin-thm](#cook-levin-thm){.ref} هي الآتية:
@@ -507,7 +507,7 @@ $$
 
 
 
-## الخلاصة
+## Wrapping up (الخلاصة)
 
 لقد بيّنا أنّه لكلّ دالة $F$ في $\mathbf{NP}$، لدينا $F \leq_p NANDSAT \leq_p 3NAND \leq_p 3SAT$، ومن ثمّ فإنّ $3SAT$ هي $NP$-صعبة.
 ولأنّنا رأينا في [reductionchap](#reductionchap){.ref} أنّ $3SAT \leq_p QUADEQ$، و $3SAT \leq_p ISET$، و $3SAT \leq_p MAXCUT$ و $3SAT \leq_p LONGPATH$، فإنّ كلّ هذه المسائل $NP$-صعبة أيضًا.
@@ -528,7 +528,7 @@ $$
 
 
 
-## التمارين
+## Exercises (التمارين)
 
 
 > ### {.exercise title="مبرهنة لادنر للفقراء" #ladner-ex}
@@ -572,7 +572,7 @@ $\varphi = (x_5 \vee x_2 \vee x_1) \wedge (x_1 \vee x_3 \vee x_0) \wedge (x_2 \v
 
 
 
-## ملاحظات ببليوغرافية
+## Bibliographical notes (ملاحظات ببليوغرافية)
 
 استعراض أَرونسون ([@aaronson2016p]) ذو الـ 120 صفحة هو عرضٌ جميل ومفصّل لمسألة $\mathbf{P}$ مقابل $\mathbf{NP}$، ولأهميّتها وحالتها. وانظر كذلك الفصل 3 من كتاب فيغدرسون الرائع ([@wigderson2017mathematics]).
 
