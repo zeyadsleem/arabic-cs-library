@@ -30,6 +30,13 @@ npm run content
 echo "==> staging src/lib/generated and content"
 git add -A src/lib/generated content
 
+echo "==> heading gate (node scripts/check-headings.mjs)"
+# Reports the heading debt for the courses this push touches. It is not fatal
+# here: the library still carries unswept courses, and a push that leaves them
+# alone should not be blocked by them. Read the count, and if a course you
+# touched went up, that is a heading you lost the English half of.
+node scripts/check-headings.mjs || true
+
 echo
 echo "==> staged by this script:"
 git diff --cached --name-status

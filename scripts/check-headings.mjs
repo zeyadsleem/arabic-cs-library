@@ -46,7 +46,10 @@ const sourceRoot = path.join(root, 'content-src');
 const LATIN = /[A-Za-z]/;
 const ARABIC = /[\u0600-\u06FF]/;
 const HEADING = /^(#{1,6})[ \t]+(.+?)[ \t]*$/;
-const FENCE = /^[ \t]{0,3}(```|~~~)/;
+// A fence can sit at any indent: inside a list item it is four spaces in, and a
+// scan that only accepts up to three reads the code inside it as page structure.
+// mit-6100l alone carries hundreds of Python comments that way.
+const FENCE = /^[ \t]*(`{3,}|~{3,})/;
 
 const args = process.argv.slice(2);
 const json = args.includes('--json');
@@ -92,16 +95,21 @@ function scan(file) {
     while (i < lines.length && lines[i] !== '---') i += 1;
     i += 1;
   }
-  let fenced = false;
+  let fence = null;
   const headings = [];
   const body = [];
   for (; i < lines.length; i += 1) {
     const line = lines[i];
-    if (FENCE.test(line)) {
-      fenced = !fenced;
+    const marker = FENCE.exec(line);
+    if (fence) {
+      // Only a bare fence of the same character and at least the same length closes it.
+      if (marker && marker[1][0] === fence[0] && marker[1].length >= fence.length && !line.slice(marker[0].length).trim()) fence = null;
       continue;
     }
-    if (fenced) continue;
+    if (marker) {
+      fence = marker[1];
+      continue;
+    }
     const match = HEADING.exec(line);
     if (match) headings.push({ line: i + 1, level: match[1].length, text: match[2] });
     else body.push({ line: i + 1, text: line });
