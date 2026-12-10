@@ -4,11 +4,11 @@ title: "عقود OpenAPI/Swagger"
 
 يوفر OpenAPI (المعروف سابقًا بـ Swagger) طريقة قوية لتعريف عقود API وتوثيقها. ويضمن دمجه مع TypeScript سلامة الأنواع والاتساق في تطبيقك. ويرشدك هذا الدليل عبر تعريف API باستخدام OpenAPI، وتوليد أنواع TypeScript، واستخدامها داخل تطبيق Express لديك.
 
-## تعريف API باستخدام OpenAPI
+## Defining your API with OpenAPI (تعريف API باستخدام OpenAPI)
 
 يستخدم OpenAPI صيغة YAML أو JSON لوصف نقاط نهاية API وأجسام الطلبات والاستجابات وتفاصيل أخرى.
 
-### مثال على مواصفة OpenAPI (openapi.yaml):
+### Example OpenAPI specification (openapi.yaml) (مثال على مواصفة OpenAPI في ملف openapi.yaml)
 
 ```yaml
 openapi: 3.0.0
@@ -92,7 +92,7 @@ components:
 
 يعرّف ملف YAML هذا نقاط نهاية لاسترجاع المستخدمين وإنشائهم، مع مخططات طلباتها واستجاباتها.
 
-## توليد أنواع TypeScript
+## Generating TypeScript types (توليد أنواع TypeScript)
 
 تولّد أداة [`openapi-typescript`](https://www.npmjs.com/package/openapi-typescript) أنواع TypeScript انطلاقًا من مواصفة OpenAPI لديك.
 
@@ -100,7 +100,7 @@ components:
 npm install -D openapi-typescript
 ```
 
-### توليد الأنواع
+### Generate types (توليد الأنواع)
 
 ```bash
 npx openapi-typescript openapi.yaml -o src/types/api.d.ts
@@ -108,7 +108,7 @@ npx openapi-typescript openapi.yaml -o src/types/api.d.ts
 
 يولّد هذا الأمر ملف `src/types/api.d.ts` الذي يحتوي أنواع TypeScript المقابلة لمخططات OpenAPI لديك.
 
-### مثال على الأنواع المولَّدة (`api.d.ts`)
+### Example generated types (`api.d.ts`) (مثال على الأنواع المولَّدة (`api.d.ts`))
 
 ```typescript
 export interface User {
@@ -187,9 +187,9 @@ export interface components {
 }
 ```
 
-## استخدام الأنواع المولَّدة في Express
+## Using generated types in Express (استخدام الأنواع المولَّدة في Express)
 
-استورد الأنواع المولَّدة إلى معالجات مسارات Express لديك:
+استورد الأنواع **generated (المولَّدة)** إلى معالجات مسارات Express لديك:
 
 ```typescript
 import express, { Request, Response } from 'express';
@@ -265,14 +265,14 @@ app.get(
 // ... other routes
 ```
 
-## الفوائد
+## Benefits (الفوائد)
 
 - **مصدر واحد للحقيقة:** تكون مواصفة OpenAPI لديك التعريف المركزي لـ API الخاص بك.
-- **سلامة الأنواع:** تضمن أنواع TypeScript المولَّدة الاتساق بين API لديك وشيفرتك.
+- **سلامة الأنواع:** تضمن أنواع TypeScript generated الاتساق بين API لديك وشيفرتك.
 - **توثيق محسّن:** يوفر OpenAPI توثيقًا تفاعليًا لـ API الخاص بك.
 - **أخطاء أقل:** يلتقط فحص الأنواع الأخطاء المحتملة مبكرًا في أثناء التطوير.
 
-## تحسينات سير العمل
+## Workflow enhancements (تحسينات سير العمل)
 
 - ادمج `openapi-typescript` في عملية البناء لديك لتوليد الأنواع تلقائيًا كلما تغيّرت مواصفة OpenAPI لديك.
 - استخدم أدوات التحقق من OpenAPI للتأكد من أن مواصفتك صالحة.
