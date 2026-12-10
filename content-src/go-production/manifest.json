@@ -1,0 +1,1132 @@
+{
+  "generatedAt": "2026-12-10T04:35:17.000Z",
+  "title": "Production grade Go from scratch",
+  "titleAr": "برمجة Go الاحترافية من الصفر",
+  "playlistUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPhxPWqrrIvr5ckMepIbMilJ",
+  "channel": "Sriniously",
+  "videos": [
+    {
+      "videoId": "inOiIpDHB-o",
+      "title": "Fastest and best way to master Go backend development",
+      "url": "https://www.youtube.com/watch?v=inOiIpDHB-o",
+      "duration": 972,
+      "chapters": [
+        {
+          "title": "Series introduction",
+          "start": 0,
+          "end": 39
+        },
+        {
+          "title": "Independent playlists",
+          "start": 39,
+          "end": 250
+        },
+        {
+          "title": "Learning approach",
+          "start": 250,
+          "end": 381
+        },
+        {
+          "title": "Official documentation",
+          "start": 381,
+          "end": 403
+        },
+        {
+          "title": "Reading open source code",
+          "start": 403,
+          "end": 822
+        },
+        {
+          "title": "Building production projects",
+          "start": 822,
+          "end": 972
+        }
+      ]
+    },
+    {
+      "videoId": "QTmck00dDoU",
+      "title": "Why and how to learn backend engineering with Go?",
+      "url": "https://www.youtube.com/watch?v=QTmck00dDoU",
+      "duration": 2503,
+      "chapters": [
+        {
+          "title": "Introduction to Go",
+          "start": 0,
+          "end": 21
+        },
+        {
+          "title": "Why learn Go?",
+          "start": 21,
+          "end": 203
+        },
+        {
+          "title": "Idiomatic Go vs other languages",
+          "start": 203,
+          "end": 500
+        },
+        {
+          "title": "Proper motivations for Go",
+          "start": 500,
+          "end": 883
+        },
+        {
+          "title": "Exploring Go documentation",
+          "start": 883,
+          "end": 1321
+        },
+        {
+          "title": "Learning roadmap",
+          "start": 1321,
+          "end": 1734
+        },
+        {
+          "title": "Go community resources",
+          "start": 1734,
+          "end": 1926
+        },
+        {
+          "title": "Studying Go code",
+          "start": 1926,
+          "end": 2406
+        },
+        {
+          "title": "Conclusion",
+          "start": 2406,
+          "end": 2503
+        }
+      ]
+    },
+    {
+      "videoId": "tgGNwG_UxFo",
+      "title": "The LAST Go basics video you will ever watch",
+      "url": "https://www.youtube.com/watch?v=tgGNwG_UxFo",
+      "duration": 21290,
+      "chapters": [
+        {
+          "title": "priorities",
+          "start": 0,
+          "end": 1671
+        },
+        {
+          "title": "go.mod file",
+          "start": 1671,
+          "end": 2233
+        },
+        {
+          "title": "main.go",
+          "start": 2233,
+          "end": 2683
+        },
+        {
+          "title": "UTF - 8",
+          "start": 2683,
+          "end": 2820
+        },
+        {
+          "title": "go build",
+          "start": 2820,
+          "end": 3108
+        },
+        {
+          "title": "packages",
+          "start": 3108,
+          "end": 3625
+        },
+        {
+          "title": "functions",
+          "start": 3625,
+          "end": 4152
+        },
+        {
+          "title": "variables",
+          "start": 4152,
+          "end": 5824
+        },
+        {
+          "title": "loops",
+          "start": 5824,
+          "end": 6255
+        },
+        {
+          "title": "conditions",
+          "start": 6255,
+          "end": 6467
+        },
+        {
+          "title": "switches",
+          "start": 6467,
+          "end": 6600
+        },
+        {
+          "title": "defer",
+          "start": 6600,
+          "end": 7407
+        },
+        {
+          "title": "reference types",
+          "start": 7407,
+          "end": 7800
+        },
+        {
+          "title": "struct",
+          "start": 7800,
+          "end": 8554
+        },
+        {
+          "title": "arrays",
+          "start": 8554,
+          "end": 8734
+        },
+        {
+          "title": "slices",
+          "start": 8734,
+          "end": 10755
+        },
+        {
+          "title": "append on slices",
+          "start": 10755,
+          "end": 11853
+        },
+        {
+          "title": "loop over slices (ranges)",
+          "start": 11853,
+          "end": 11920
+        },
+        {
+          "title": "codebase examples of slices",
+          "start": 11920,
+          "end": 11970
+        },
+        {
+          "title": "maps",
+          "start": 11970,
+          "end": 12640
+        },
+        {
+          "title": "when to use maps and structs",
+          "start": 12640,
+          "end": 12790
+        },
+        {
+          "title": "codebase example of maps",
+          "start": 12790,
+          "end": 12850
+        },
+        {
+          "title": "anonymous functions",
+          "start": 12850,
+          "end": 13054
+        },
+        {
+          "title": "closure",
+          "start": 13054,
+          "end": 13341
+        },
+        {
+          "title": "methods",
+          "start": 13341,
+          "end": 14534
+        },
+        {
+          "title": "interface",
+          "start": 14534,
+          "end": 17200
+        },
+        {
+          "title": "generics",
+          "start": 17200,
+          "end": 17637
+        },
+        {
+          "title": "concurrency",
+          "start": 17637,
+          "end": 21118
+        },
+        {
+          "title": "outro",
+          "start": 21118,
+          "end": 21290
+        }
+      ]
+    },
+    {
+      "videoId": "DlRXQNOK4m8",
+      "title": "The GO programming language specification",
+      "url": "https://www.youtube.com/watch?v=DlRXQNOK4m8",
+      "duration": 6490,
+      "chapters": [
+        {
+          "title": "Introduction and syntax",
+          "start": 0,
+          "end": 177
+        },
+        {
+          "title": "Tokens and literals",
+          "start": 177,
+          "end": 360
+        },
+        {
+          "title": "Declarations and types",
+          "start": 360,
+          "end": 643
+        },
+        {
+          "title": "Data structures and interfaces",
+          "start": 643,
+          "end": 871
+        },
+        {
+          "title": "Advanced type system",
+          "start": 871,
+          "end": 1255
+        },
+        {
+          "title": "Function and interface mechanics",
+          "start": 1255,
+          "end": 1535
+        },
+        {
+          "title": "Generics and type constraints",
+          "start": 1535,
+          "end": 1802
+        },
+        {
+          "title": "Maps and channels",
+          "start": 1802,
+          "end": 2080
+        },
+        {
+          "title": "Type identity and assignability",
+          "start": 2080,
+          "end": 2369
+        },
+        {
+          "title": "Method sets and blocks",
+          "start": 2369,
+          "end": 2606
+        },
+        {
+          "title": "Declarations and scope",
+          "start": 2606,
+          "end": 2894
+        },
+        {
+          "title": "Identifiers and constants",
+          "start": 2894,
+          "end": 3170
+        },
+        {
+          "title": "Type declarations and parameters",
+          "start": 3170,
+          "end": 3432
+        },
+        {
+          "title": "Variable and function declarations",
+          "start": 3432,
+          "end": 3718
+        },
+        {
+          "title": "Selectors and expressions",
+          "start": 3718,
+          "end": 4088
+        },
+        {
+          "title": "Type assertions and calls",
+          "start": 4088,
+          "end": 4366
+        },
+        {
+          "title": "Operators and conversions",
+          "start": 4366,
+          "end": 4665
+        },
+        {
+          "title": "Statements and control flow",
+          "start": 4665,
+          "end": 4992
+        },
+        {
+          "title": "Concurrency and defer",
+          "start": 4992,
+          "end": 5276
+        },
+        {
+          "title": "Built-in functions",
+          "start": 5276,
+          "end": 5603
+        },
+        {
+          "title": "Packages and initialization",
+          "start": 5603,
+          "end": 6490
+        }
+      ]
+    },
+    {
+      "videoId": "pstmrHZeJd4",
+      "title": "Effective GO",
+      "url": "https://www.youtube.com/watch?v=pstmrHZeJd4",
+      "duration": 2785,
+      "chapters": [
+        {
+          "title": "Introduction to effective go",
+          "start": 0,
+          "end": 177
+        },
+        {
+          "title": "Philosophy and guidelines",
+          "start": 177,
+          "end": 303
+        },
+        {
+          "title": "Formatting with gofmt",
+          "start": 303,
+          "end": 611
+        },
+        {
+          "title": "Naming conventions",
+          "start": 611,
+          "end": 719
+        },
+        {
+          "title": "Package and identifier naming",
+          "start": 719,
+          "end": 869
+        },
+        {
+          "title": "Getters and setters",
+          "start": 869,
+          "end": 961
+        },
+        {
+          "title": "Interface naming",
+          "start": 961,
+          "end": 1072
+        },
+        {
+          "title": "Semicolon insertion rules",
+          "start": 1072,
+          "end": 1144
+        },
+        {
+          "title": "Control structures",
+          "start": 1144,
+          "end": 1341
+        },
+        {
+          "title": "Redeclaration and reassignment",
+          "start": 1341,
+          "end": 1450
+        },
+        {
+          "title": "For loop variants",
+          "start": 1450,
+          "end": 1545
+        },
+        {
+          "title": "Switch and type switch",
+          "start": 1545,
+          "end": 1683
+        },
+        {
+          "title": "Functions and return values",
+          "start": 1683,
+          "end": 1828
+        },
+        {
+          "title": "Allocation with new",
+          "start": 1828,
+          "end": 1952
+        },
+        {
+          "title": "Constructors and literals",
+          "start": 1952,
+          "end": 1995
+        },
+        {
+          "title": "Allocation with make",
+          "start": 1995,
+          "end": 2095
+        },
+        {
+          "title": "Arrays and slices",
+          "start": 2095,
+          "end": 2125
+        },
+        {
+          "title": "Printing and formatting",
+          "start": 2125,
+          "end": 2402
+        },
+        {
+          "title": "Append function",
+          "start": 2402,
+          "end": 2414
+        },
+        {
+          "title": "Initialization and init",
+          "start": 2414,
+          "end": 2503
+        },
+        {
+          "title": "Methods and pointers",
+          "start": 2503,
+          "end": 2534
+        },
+        {
+          "title": "Interfaces and embedding",
+          "start": 2534,
+          "end": 2568
+        },
+        {
+          "title": "Blank identifier",
+          "start": 2568,
+          "end": 2646
+        },
+        {
+          "title": "Concurrency and channels",
+          "start": 2646,
+          "end": 2727
+        },
+        {
+          "title": "Panic and recover",
+          "start": 2727,
+          "end": 2785
+        }
+      ]
+    },
+    {
+      "videoId": "wqL6h5n0tq0",
+      "title": "Why Learning Go Feels Slow? Things that can save you weeks of wasted effort",
+      "url": "https://www.youtube.com/watch?v=wqL6h5n0tq0",
+      "duration": 3938,
+      "chapters": [
+        {
+          "title": "Introduction",
+          "start": 0,
+          "end": 114
+        },
+        {
+          "title": "OpenAPI and doc generation",
+          "start": 114,
+          "end": 1051
+        },
+        {
+          "title": "When to use interfaces",
+          "start": 1051,
+          "end": 1324
+        },
+        {
+          "title": "Understanding concurrency",
+          "start": 1324,
+          "end": 1814
+        },
+        {
+          "title": "Leveraging standard library",
+          "start": 1814,
+          "end": 2362
+        },
+        {
+          "title": "Dependency injection",
+          "start": 2362,
+          "end": 2609
+        },
+        {
+          "title": "Error handling in Go",
+          "start": 2609,
+          "end": 2742
+        },
+        {
+          "title": "Project structure",
+          "start": 2742,
+          "end": 3108
+        },
+        {
+          "title": "ORMs vs raw SQL",
+          "start": 3108,
+          "end": 3938
+        }
+      ]
+    },
+    {
+      "videoId": "E4CSP_KixPM",
+      "title": "Build a Production-grade Boilerplate in Go from Scratch",
+      "url": "https://www.youtube.com/watch?v=E4CSP_KixPM",
+      "duration": 13352,
+      "chapters": [
+        {
+          "title": "Project goal and overview",
+          "start": 0,
+          "end": 70
+        },
+        {
+          "title": "Architecture and roadmap",
+          "start": 70,
+          "end": 143
+        },
+        {
+          "title": "Technology stack selection",
+          "start": 143,
+          "end": 210
+        },
+        {
+          "title": "Database and logging choices",
+          "start": 210,
+          "end": 316
+        },
+        {
+          "title": "Database migration and testing",
+          "start": 316,
+          "end": 601
+        },
+        {
+          "title": "Project structure and monorepo",
+          "start": 601,
+          "end": 920
+        },
+        {
+          "title": "Boilerplate setup",
+          "start": 920,
+          "end": 1552
+        },
+        {
+          "title": "Configuration management",
+          "start": 1552,
+          "end": 2132
+        },
+        {
+          "title": "Observability configuration",
+          "start": 2132,
+          "end": 2850
+        },
+        {
+          "title": "Database and migration logic",
+          "start": 2850,
+          "end": 3151
+        },
+        {
+          "title": "Error and middleware logic",
+          "start": 3151,
+          "end": 3326
+        },
+        {
+          "title": "New Relic service integration",
+          "start": 3326,
+          "end": 3605
+        },
+        {
+          "title": "PGX database driver integration",
+          "start": 3605,
+          "end": 4055
+        },
+        {
+          "title": "Database migration CLI logic",
+          "start": 4055,
+          "end": 4430
+        },
+        {
+          "title": "Tracing and middleware setup",
+          "start": 4430,
+          "end": 5040
+        },
+        {
+          "title": "Custom error handling",
+          "start": 5040,
+          "end": 5600
+        },
+        {
+          "title": "Background job processing",
+          "start": 5600,
+          "end": 6400
+        },
+        {
+          "title": "Email service implementation",
+          "start": 6400,
+          "end": 7510
+        },
+        {
+          "title": "Server architecture",
+          "start": 7510,
+          "end": 7820
+        },
+        {
+          "title": "Routing and system routes",
+          "start": 7820,
+          "end": 8410
+        },
+        {
+          "title": "Handler abstraction and validation",
+          "start": 8410,
+          "end": 9610
+        },
+        {
+          "title": "Database error handling",
+          "start": 9610,
+          "end": 10300
+        },
+        {
+          "title": "Main entry and final assembly",
+          "start": 10300,
+          "end": 13352
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "slug": "introduction",
+      "titleAr": "مقدمة السلسلة ومنهج التعلّم",
+      "videoId": "inOiIpDHB-o",
+      "start": 0,
+      "end": 972,
+      "chapters": [
+        "Series introduction",
+        "Independent playlists",
+        "Learning approach",
+        "Official documentation",
+        "Reading open source code",
+        "Building production projects"
+      ]
+    },
+    {
+      "slug": "why-go",
+      "titleAr": "لماذا Go؟",
+      "videoId": "QTmck00dDoU",
+      "start": 0,
+      "end": 883,
+      "chapters": [
+        "Introduction to Go",
+        "Why learn Go?",
+        "Idiomatic Go vs other languages",
+        "Proper motivations for Go"
+      ]
+    },
+    {
+      "slug": "documentation",
+      "titleAr": "التوثيق الرسمي: كيف تقرأه",
+      "videoId": "QTmck00dDoU",
+      "start": 883,
+      "end": 1321,
+      "chapters": [
+        "Exploring Go documentation"
+      ]
+    },
+    {
+      "slug": "learning-roadmap",
+      "titleAr": "خريطة التعلّم ودراسة الشيفرة",
+      "videoId": "QTmck00dDoU",
+      "start": 1321,
+      "end": 2503,
+      "chapters": [
+        "Learning roadmap",
+        "Go community resources",
+        "Studying Go code",
+        "Conclusion"
+      ]
+    },
+    {
+      "slug": "priorities",
+      "titleAr": "الأولويات قبل أن تكتب سطرًا",
+      "videoId": "tgGNwG_UxFo",
+      "start": 0,
+      "end": 1671,
+      "chapters": [
+        "priorities"
+      ]
+    },
+    {
+      "slug": "module-and-main",
+      "titleAr": "ملف go.mod وملف main.go",
+      "videoId": "tgGNwG_UxFo",
+      "start": 1671,
+      "end": 2683,
+      "chapters": [
+        "go.mod file",
+        "main.go"
+      ]
+    },
+    {
+      "slug": "build-packages-functions",
+      "titleAr": "البناء والحزم والدوال",
+      "videoId": "tgGNwG_UxFo",
+      "start": 2683,
+      "end": 4152,
+      "chapters": [
+        "UTF - 8",
+        "go build",
+        "packages",
+        "functions"
+      ]
+    },
+    {
+      "slug": "variables",
+      "titleAr": "المتغيّرات",
+      "videoId": "tgGNwG_UxFo",
+      "start": 4152,
+      "end": 5824,
+      "chapters": [
+        "variables"
+      ]
+    },
+    {
+      "slug": "control-flow",
+      "titleAr": "الحلقات والشروط والمفاتيح",
+      "videoId": "tgGNwG_UxFo",
+      "start": 5824,
+      "end": 6600,
+      "chapters": [
+        "loops",
+        "conditions",
+        "switches"
+      ]
+    },
+    {
+      "slug": "defer-and-reference-types",
+      "titleAr": "defer والأنواع المرجعية",
+      "videoId": "tgGNwG_UxFo",
+      "start": 6600,
+      "end": 7800,
+      "chapters": [
+        "defer",
+        "reference types"
+      ]
+    },
+    {
+      "slug": "structs-and-arrays",
+      "titleAr": "البنى والمصفوفات",
+      "videoId": "tgGNwG_UxFo",
+      "start": 7800,
+      "end": 8734,
+      "chapters": [
+        "struct",
+        "arrays"
+      ]
+    },
+    {
+      "slug": "slices-and-append",
+      "titleAr": "القطاعات ودالة append",
+      "videoId": "tgGNwG_UxFo",
+      "start": 8734,
+      "end": 11853,
+      "chapters": [
+        "slices",
+        "append on slices"
+      ]
+    },
+    {
+      "slug": "range-and-maps",
+      "titleAr": "المرور على القطاعات والقوائم",
+      "videoId": "tgGNwG_UxFo",
+      "start": 11853,
+      "end": 12850,
+      "chapters": [
+        "loop over slices (ranges)",
+        "codebase examples of slices",
+        "maps",
+        "when to use maps and structs",
+        "codebase example of maps"
+      ]
+    },
+    {
+      "slug": "closures-and-methods",
+      "titleAr": "الدوال المجهولة والإغلاقات والطرائق",
+      "videoId": "tgGNwG_UxFo",
+      "start": 12850,
+      "end": 14534,
+      "chapters": [
+        "anonymous functions",
+        "closure",
+        "methods"
+      ]
+    },
+    {
+      "slug": "interfaces",
+      "titleAr": "الواجهات",
+      "videoId": "tgGNwG_UxFo",
+      "start": 14534,
+      "end": 17200,
+      "chapters": [
+        "interface"
+      ]
+    },
+    {
+      "slug": "generics",
+      "titleAr": "الأجناس (Generics)",
+      "videoId": "tgGNwG_UxFo",
+      "start": 17200,
+      "end": 17637,
+      "chapters": [
+        "generics"
+      ]
+    },
+    {
+      "slug": "concurrency",
+      "titleAr": "التزامن",
+      "videoId": "tgGNwG_UxFo",
+      "start": 17637,
+      "end": 21290,
+      "chapters": [
+        "concurrency",
+        "outro"
+      ]
+    },
+    {
+      "slug": "spec-introduction",
+      "titleAr": "المواصفة: المدخل والتصريحات",
+      "videoId": "DlRXQNOK4m8",
+      "start": 0,
+      "end": 871,
+      "chapters": [
+        "Introduction and syntax",
+        "Tokens and literals",
+        "Declarations and types",
+        "Data structures and interfaces"
+      ]
+    },
+    {
+      "slug": "spec-type-system",
+      "titleAr": "النظام النوعي والأجناس",
+      "videoId": "DlRXQNOK4m8",
+      "start": 871,
+      "end": 1802,
+      "chapters": [
+        "Advanced type system",
+        "Function and interface mechanics",
+        "Generics and type constraints"
+      ]
+    },
+    {
+      "slug": "spec-types-and-channels",
+      "titleAr": "تطابق الأنواع والقنوات",
+      "videoId": "DlRXQNOK4m8",
+      "start": 1802,
+      "end": 2606,
+      "chapters": [
+        "Maps and channels",
+        "Type identity and assignability",
+        "Method sets and blocks"
+      ]
+    },
+    {
+      "slug": "spec-scope",
+      "titleAr": "النطاق والمعرّفات والتصريحات",
+      "videoId": "DlRXQNOK4m8",
+      "start": 2606,
+      "end": 3718,
+      "chapters": [
+        "Declarations and scope",
+        "Identifiers and constants",
+        "Type declarations and parameters",
+        "Variable and function declarations"
+      ]
+    },
+    {
+      "slug": "spec-expressions",
+      "titleAr": "التعبيرات والجمل",
+      "videoId": "DlRXQNOK4m8",
+      "start": 3718,
+      "end": 6490,
+      "chapters": [
+        "Selectors and expressions",
+        "Type assertions and calls",
+        "Operators and conversions",
+        "Statements and control flow",
+        "Concurrency and defer",
+        "Built-in functions",
+        "Packages and initialization"
+      ]
+    },
+    {
+      "slug": "effective-philosophy",
+      "titleAr": "فلسفة Go وتنسيقها وأسماؤها",
+      "videoId": "pstmrHZeJd4",
+      "start": 0,
+      "end": 1072,
+      "chapters": [
+        "Introduction to effective go",
+        "Philosophy and guidelines",
+        "Formatting with gofmt",
+        "Naming conventions",
+        "Package and identifier naming",
+        "Getters and setters",
+        "Interface naming"
+      ]
+    },
+    {
+      "slug": "effective-control-flow",
+      "titleAr": "بنى التحكّم في Go الفعّالة",
+      "videoId": "pstmrHZeJd4",
+      "start": 1072,
+      "end": 1683,
+      "chapters": [
+        "Semicolon insertion rules",
+        "Control structures",
+        "Redeclaration and reassignment",
+        "For loop variants",
+        "Switch and type switch"
+      ]
+    },
+    {
+      "slug": "effective-functions",
+      "titleAr": "الدوال والتخصيص",
+      "videoId": "pstmrHZeJd4",
+      "start": 1683,
+      "end": 2414,
+      "chapters": [
+        "Functions and return values",
+        "Allocation with new",
+        "Constructors and literals",
+        "Allocation with make",
+        "Arrays and slices",
+        "Printing and formatting",
+        "Append function"
+      ]
+    },
+    {
+      "slug": "effective-methods-concurrency",
+      "titleAr": "التهيئة والطرائق والتزامن",
+      "videoId": "pstmrHZeJd4",
+      "start": 2414,
+      "end": 2785,
+      "chapters": [
+        "Initialization and init",
+        "Methods and pointers",
+        "Interfaces and embedding",
+        "Blank identifier",
+        "Concurrency and channels",
+        "Panic and recover"
+      ]
+    },
+    {
+      "slug": "openapi",
+      "titleAr": "OpenAPI وتوليد التوثيق",
+      "videoId": "wqL6h5n0tq0",
+      "start": 0,
+      "end": 1051,
+      "chapters": [
+        "Introduction",
+        "OpenAPI and doc generation"
+      ]
+    },
+    {
+      "slug": "interfaces-and-concurrency",
+      "titleAr": "متى تستخدم الواجهات، وفهم التزامن",
+      "videoId": "wqL6h5n0tq0",
+      "start": 1051,
+      "end": 1814,
+      "chapters": [
+        "When to use interfaces",
+        "Understanding concurrency"
+      ]
+    },
+    {
+      "slug": "stdlib-and-di",
+      "titleAr": "المكتبة القياسية وحقن التبعيات",
+      "videoId": "wqL6h5n0tq0",
+      "start": 1814,
+      "end": 2609,
+      "chapters": [
+        "Leveraging standard library",
+        "Dependency injection"
+      ]
+    },
+    {
+      "slug": "errors-and-structure",
+      "titleAr": "معالجة الأخطاء وبنية المشروع",
+      "videoId": "wqL6h5n0tq0",
+      "start": 2609,
+      "end": 3108,
+      "chapters": [
+        "Error handling in Go",
+        "Project structure"
+      ]
+    },
+    {
+      "slug": "orms-vs-sql",
+      "titleAr": "ORM مقابل SQL مباشر",
+      "videoId": "wqL6h5n0tq0",
+      "start": 3108,
+      "end": 3938,
+      "chapters": [
+        "ORMs vs raw SQL"
+      ]
+    },
+    {
+      "slug": "boilerplate-overview",
+      "titleAr": "هدف المشروع واختيار التقنيات",
+      "videoId": "E4CSP_KixPM",
+      "start": 0,
+      "end": 601,
+      "chapters": [
+        "Project goal and overview",
+        "Architecture and roadmap",
+        "Technology stack selection",
+        "Database and logging choices",
+        "Database migration and testing"
+      ]
+    },
+    {
+      "slug": "project-setup",
+      "titleAr": "بنية المشروع وإعداد القالب",
+      "videoId": "E4CSP_KixPM",
+      "start": 601,
+      "end": 2850,
+      "chapters": [
+        "Project structure and monorepo",
+        "Boilerplate setup",
+        "Configuration management",
+        "Observability configuration"
+      ]
+    },
+    {
+      "slug": "database-and-errors",
+      "titleAr": "قاعدة البيانات والأخطاء والوسطاء",
+      "videoId": "E4CSP_KixPM",
+      "start": 2850,
+      "end": 4430,
+      "chapters": [
+        "Database and migration logic",
+        "Error and middleware logic",
+        "New Relic service integration",
+        "PGX database driver integration",
+        "Database migration CLI logic"
+      ]
+    },
+    {
+      "slug": "tracing-jobs-email",
+      "titleAr": "التتبّع والمهام الخلفية والبريد",
+      "videoId": "E4CSP_KixPM",
+      "start": 4430,
+      "end": 7510,
+      "chapters": [
+        "Tracing and middleware setup",
+        "Custom error handling",
+        "Background job processing",
+        "Email service implementation"
+      ]
+    },
+    {
+      "slug": "server-handlers",
+      "titleAr": "الخادم والمسارات والمعالجات",
+      "videoId": "E4CSP_KixPM",
+      "start": 7510,
+      "end": 10300,
+      "chapters": [
+        "Server architecture",
+        "Routing and system routes",
+        "Handler abstraction and validation",
+        "Database error handling"
+      ]
+    },
+    {
+      "slug": "main-assembly",
+      "titleAr": "التركيب النهائي",
+      "videoId": "E4CSP_KixPM",
+      "start": 10300,
+      "end": 13352,
+      "chapters": [
+        "Main entry and final assembly"
+      ]
+    }
+  ]
+}

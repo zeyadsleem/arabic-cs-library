@@ -992,6 +992,29 @@
       ]
     },
     {
+      "id": "go-production",
+      "title": "برمجة Go الاحترافية من الصفر",
+      "titleEn": "Production grade Go from scratch",
+      "author": "Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب",
+      "description": "دورة Go الكاملة بالعربية من قائمة تشغيل Sriniously: سبعة فيديوهات في تسع ساعات تقريبًا، مقسومة إلى ٣٧ درسًا — لماذا Go وكيف تتعلّمها من التوثيق الرسمي وقراءة الشيفرة، ثم أساسيات اللغة كاملة (الحزم والدوال والمتغيّرات والتحكّم والبنى والقطاعات والقوائم والواجهات والأجناس والتزامن)، ثم مواصفة اللغة، ثم Effective Go، ثم الأخطاء وبنية المشاريع، وأخيرًا بناء قالب إنتاجي كامل بـ Echo وPostgres وRedis وAsynq وNew Relic. كل درس شرحٌ عربيٌّ مؤلَّف عن الفيديو، مع الشيفرة التي يكتبها الفيديو ولقطات منه، ورابط المقطع والتوثيق الرسمي في المراجع.",
+      "sourceUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPhxPWqrrIvr5ckMepIbMilJ",
+      "repoUrl": "https://github.com/sriniously/go-boilerplate",
+      "officialDocsUrl": "https://go.dev/doc/",
+      "license": "ترجمة غير رسمية وغير تجارية؛ حقوق الأصل محفوظة لصاحبها Sriniously",
+      "licenseUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPhxPWqrrIvr5ckMepIbMilJ",
+      "languages": [
+        "Go"
+      ],
+      "status": "translated",
+      "stage": "go",
+      "order": 8,
+      "format": "video",
+      "pages": 37,
+      "completeCourse": true,
+      "note": "دورة على YouTube لقناة Sriniously. كل درس يقابل مقطعًا من الفيديو أو أكثر من فصوله، ومعه رابط المقطع والتوثيق الرسمي على go.dev. قالب الشيفرة الكامل: https://github.com/sriniously/go-boilerplate.",
+      "prerequisites": []
+    },
+    {
       "id": "frontend-architecture",
       "title": "أساسيات معمارية الواجهات الأمامية",
       "titleEn": "Fundamentals of Frontend Architecture",

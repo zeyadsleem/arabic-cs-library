@@ -1,0 +1,1461 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:09.000
+If you are starting out with Go and you are new to the language can be because Go is your first language a backend
+
+00:00:09.000 --> 00:00:18.000
+language or you might be coming from a different ecosystem something like Python or TypeScript or Java. So as a
+
+00:00:18.000 --> 00:00:26.000
+beginner to the language to the ecosystem there are certain things that I personally feel now this is not uh
+
+00:00:26.000 --> 00:00:35.000
+something that is universal these are from my personal experiences there are some things there are some mental
+
+00:00:35.000 --> 00:00:44.000
+blockers I would say which which discourages a lot of people to get started with the language quickly and
+
+00:00:44.000 --> 00:00:52.000
+actually produce code that is valuable and that is running on production and just getting more and more experience
+
+00:00:52.000 --> 00:00:59.000
+through writing more code. These blockers that we are going to talk about these are the things that I have personally struggled with and it took me
+
+00:00:59.000 --> 00:01:10.000
+a lot of trial and error to finally understand how to prioritize these things and how to get around these blockers. So we'll get started quickly.
+
+00:01:10.000 --> 00:01:18.000
+This is going to be a short video. I'm mostly going to give actionable tips and uh if you are a beginner in the Go
+
+00:01:18.000 --> 00:01:27.000
+ecosystem, you can just decide on your own if it makes sense to you. I am pretty sure these tips for people who
+
+00:01:27.000 --> 00:01:34.000
+have been working with Go language the ecosystem for a long time. These tips might sound a little controversial but
+
+00:01:34.000 --> 00:01:42.000
+this is again from my own personal experience and these are the tips that help me get started quickly and actually
+
+00:01:42.000 --> 00:01:50.000
+write valuable code that runs on production. First thing is open API
+
+00:01:50.000 --> 00:02:00.000
+or also known as packet docs. Now if you're a back end engineer you most probably working with open API docs or
+
+00:02:00.000 --> 00:02:09.000
+also known as swagger docs in various interfaces like we have swagger ui we have scalar which is a very modern UI
+
+00:02:09.000 --> 00:02:17.000
+which I use and also postman supports open API specs you can import and start testing your APIs. So, open API is
+
+00:02:17.000 --> 00:02:26.000
+something pretty much all the back end engineers are familiar with and they work with on a day-to-day basis and if you don't then you should definitely
+
+00:02:26.000 --> 00:02:35.000
+start looking into it. Okay. Now my point is if you are coming let's say from a TypeScript ecosystem or a Python
+
+00:02:35.000 --> 00:02:43.000
+ecosystem or let's say frameworks like fast API which has a very good uh
+
+00:02:43.000 --> 00:02:52.000
+integration with open API docs or swagger docs. I have personally worked with fast API and the open API doc
+
+00:02:52.000 --> 00:03:00.000
+generation the whole workflow is seamless and I would give anything to have a framework like that in the go
+
+00:03:00.000 --> 00:03:07.000
+ecosystem. But again coming back to the point if you are coming from these languages languages like TypeScript and
+
+00:03:07.000 --> 00:03:13.000
+Python which have very good open API based tools in Typescript we have TS
+
+00:03:13.000 --> 00:03:25.000
+REST which is something I use and we also have TRPC open API and a lot of tools we have very good integration with Zord and open API and things like that.
+
+00:03:25.000 --> 00:03:33.000
+So very good support for tooling when it comes to open API specs. Now if you're coming from those ecosystems, you are
+
+00:03:33.000 --> 00:03:41.000
+already used to how these codebased open API spec writing this just flows through
+
+00:03:41.000 --> 00:03:46.000
+all your workflows. It it you write it once and it just works everywhere else.
+
+00:03:46.000 --> 00:03:55.000
+You can generate client SDKs from it and you can do serverside validations from it and you can generate your documentation from it. Just flows
+
+00:03:55.000 --> 00:04:05.000
+everywhere from a single source of truth. Now you come to the Go ecosystem and suddenly you are staring at comment
+
+00:04:05.000 --> 00:04:16.000
+based swagger doc generation. So go definitely has code based swagger and open API doc generation workflows. So we have libraries like fuma docs etc etc.
+
+00:04:16.000 --> 00:04:24.000
+But most of the famous ones in the uh top open-source repositories, the famous open source repositories, you can see
+
+00:04:24.000 --> 00:04:34.000
+that most of them still make use of the comment based workflows. So if we go somewhere here so this is a open-source
+
+00:04:34.000 --> 00:04:41.000
+repository called Gshark and as you can see these are the API uh endpoints the
+
+00:04:41.000 --> 00:04:49.000
+handlers and this is how they are defining the open API metadata. So this is the security type. This is the
+
+00:04:49.000 --> 00:04:58.000
+summary and this is the tag. This accepts a JSON based payload. And these are the params. This is the success
+
+00:04:58.000 --> 00:05:06.000
+response and this is the route etc. And the first thing that comes to your mind is this cannot be maintainable right and
+
+00:05:06.000 --> 00:05:14.000
+it is not. If you have worked in big code bases which I have which does this this comment based swagger docs
+
+00:05:14.000 --> 00:05:21.000
+workflows this is not very fun to work with. These comments can get outdated very quick. This is also prone to things
+
+00:05:21.000 --> 00:05:33.000
+like typos and accidentally removing because of merge conflicts. There are a lot of issues with common based workflows and the most important one is it just makes your code looks clumsy.
+
+00:05:33.000 --> 00:05:40.000
+There is a lot of comments in everywhere and you just don't like to see them.
+
+00:05:40.000 --> 00:05:46.000
+Now, if you're starting with Go, this is obviously going to be a big discouragement. At least it was for me.
+
+00:05:46.000 --> 00:05:54.000
+I distinctly remember 2 3 years back when I was getting started with the language. One of the first things when you're learning a new backend language
+
+00:05:54.000 --> 00:06:01.000
+is you see how the open API dog generation works, right? Then comment based dog generation was very famous
+
+00:06:01.000 --> 00:06:11.000
+during that time two three years back and this is the one thing that discouraged me to drop learning go and
+
+00:06:11.000 --> 00:06:19.000
+I actually did not pick up the language did not pick up learning the language for the next few weeks. I was so discouraged because of this one behavior
+
+00:06:19.000 --> 00:06:27.000
+because of this one practice. So eventually I did work with comment-based swagger docs generation in multiple code
+
+00:06:27.000 --> 00:06:34.000
+bases but I personally came up with a solution which works very seamlessly. It
+
+00:06:34.000 --> 00:06:44.000
+is a bit additional work but if you are willing to do that then it is just the best. So I'll show an example of my
+
+00:06:44.000 --> 00:06:51.000
+workflow how I solved this problem of this common based swagger dog generation. This is a sample codebase.
+
+00:06:51.000 --> 00:06:59.000
+It's kind of like a boilerplate that I am working on which is going to be the next series. If you are following my go
+
+00:06:59.000 --> 00:07:08.000
+based videos then after this video we are jumping straight into building a production level boiler plate starting
+
+00:07:08.000 --> 00:07:15.000
+from scratch. Of course I'm not just going to throw in a bunch of files and a project structure and ask you to clone
+
+00:07:15.000 --> 00:07:21.000
+the repo and start working. We are going to build the boiler plate from scratch.
+
+00:07:21.000 --> 00:07:29.000
+I'll explain all my intuions how I came up with it. Why this is my go-to boiler plate for pretty much all my backend
+
+00:07:29.000 --> 00:07:38.000
+projects that are written in go. So this is kind of a half-written version of that boiler plate. So coming back to the
+
+00:07:38.000 --> 00:07:46.000
+point the swagger docs flow this is what I like to do usually. Usually if you have a back end then most probably you
+
+00:07:46.000 --> 00:07:54.000
+have a front end and even if you don't have a front end we have this tooling called monor repos and the famous ones
+
+00:07:54.000 --> 00:08:03.000
+are I think nx which have been there for a long time and the recent one is the turbo repo which is something from
+
+00:08:03.000 --> 00:08:11.000
+versel which is very famous in open source repositories these days. So what I like to do I create a monor repo and
+
+00:08:11.000 --> 00:08:20.000
+the backend folder has all the go related code and I also have a packages folder where I keep all these helpers.
+
+00:08:20.000 --> 00:08:29.000
+Helpers in a sense tooling helpers that are specifically coming from Typescript ecosystem. For example, I have first
+
+00:08:29.000 --> 00:08:39.000
+thing is I have this zord package and in this package what I like to do, we have a package.json for building the package
+
+00:08:39.000 --> 00:08:47.000
+then starting the dev server etc etc. We are not going to go too much deep into this in this video. We are going to
+
+00:08:47.000 --> 00:08:55.000
+explore all of these things. We are in fact going to build it from scratch in the boiler plate video. So I'll just show what the workflow looks like. So in
+
+00:08:55.000 --> 00:09:03.000
+the back end we have models in the internal if we say a model we have different different models. So we have a
+
+00:09:03.000 --> 00:09:10.000
+session model which reflects the exact state of this table in all the columns
+
+00:09:10.000 --> 00:09:19.000
+in our database and we also have a token table and user table. So these things are called models. they represent the
+
+00:09:19.000 --> 00:09:27.000
+entity that we have as a table in our database and that directly maps to a strct in our go code so that we can work
+
+00:09:27.000 --> 00:09:35.000
+with it for serialization and deserialization etc. So we have these models and at the same time we have this
+
+00:09:35.000 --> 00:09:43.000
+zord package and inside this package we maintain a zord schema. Now this is the point that I was mentioning a while
+
+00:09:43.000 --> 00:09:50.000
+back. This is a bit additional work. You have to write your models your backend
+
+00:09:50.000 --> 00:09:59.000
+models in go code and you have also have to maintain those same models in your zord package. Now zord if you are not
+
+00:09:59.000 --> 00:10:07.000
+familiar with the typescript ecosystem zord is a initially started with as a validation based package but it it works
+
+00:10:07.000 --> 00:10:15.000
+on top of JSON schema. So it has native integration with a lot of tooling including the open API ecosystem.
+
+00:10:15.000 --> 00:10:25.000
+Now this is the workflow you have to write your models in go code and you have to maintain those same models the same structure in your zod schemas and
+
+00:10:25.000 --> 00:10:32.000
+all those schemas will be maintained inside this zord package. Now this bit of additional work is going to reduce a
+
+00:10:32.000 --> 00:10:39.000
+lot of work in the future which I am going to come back next to but I'll just show the open API workflow now. So we
+
+00:10:39.000 --> 00:10:47.000
+also have an open API package in the same monor repo and here what we do we maintain the contracts. So we have this
+
+00:10:47.000 --> 00:10:57.000
+very good library called ts rest. It is a routing library but it has very good support for open API doc based workflow.
+
+00:10:57.000 --> 00:11:04.000
+This library was mostly meant as a alternative to TRPC but I noticed that
+
+00:11:04.000 --> 00:11:15.000
+the open API doc based workflow works very good with this kind of setup. So I use this library particularly for the open API doc generation workflows.
+
+00:11:15.000 --> 00:11:21.000
+Right? So we have this library called ts rest. If you want you can look more into it. But coming back to the important
+
+00:11:21.000 --> 00:11:29.000
+part we have a contract. So we call this the collection of endpoints a contract and each contract has different
+
+00:11:29.000 --> 00:11:36.000
+different endpoints and you can give these keys to these endpoints and now
+
+00:11:36.000 --> 00:11:44.000
+this is our open API configuration compared to our earlier configuration where I showed you the comment based
+
+00:11:44.000 --> 00:11:52.000
+configuration which one is very hard to read to it is very hard to maintain and it is prone to merge conflict based
+
+00:11:52.000 --> 00:12:01.000
+issues etc etc. This which is mostly a code based workflow where you write your summary, the path of the endpoint, the
+
+00:12:01.000 --> 00:12:08.000
+method it uses, the description, what is the payload it is accepting and what are the different kinds of responses it can
+
+00:12:08.000 --> 00:12:16.000
+generate. Right? Is a very simple and intuitive schema that you can just take a look and you just understand what's
+
+00:12:16.000 --> 00:12:23.000
+happening. Now this is how we declare all our API endpoints and at places what
+
+00:12:23.000 --> 00:12:29.000
+we do we import the zord schemas that we had defined in the zord package and we
+
+00:12:29.000 --> 00:12:36.000
+import that and use it in our open API uh ts rest contracts. So the zord
+
+00:12:36.000 --> 00:12:44.000
+schemas are already being reused in one place and it will be reused in other places also. I'll get to that shortly.
+
+00:12:44.000 --> 00:12:52.000
+So once we have this contracts in the index.ts PSV import all the contracts and create this one router object and
+
+00:12:52.000 --> 00:12:59.000
+then what we have we have this script which is the generation script. It does some edge case checking and it converts
+
+00:12:59.000 --> 00:13:06.000
+it into a JSON and it creates two files as open API.json one in this folder as
+
+00:13:06.000 --> 00:13:13.000
+you can see here and another in the backend folder. So in the backend folder if you go to static we have an open
+
+00:13:13.000 --> 00:13:21.000
+API.json. Now this open API.json is the latest standard and all these
+
+00:13:21.000 --> 00:13:31.000
+things all these things that you see from here to here all these things are generated from only this much code which
+
+00:13:31.000 --> 00:13:39.000
+are just key value pairs but because of the close integration of zod and open API and ts rest and all this very good
+
+00:13:39.000 --> 00:13:47.000
+typescript tooling we have our final open API.json JSON. Now once that is generated, what we are doing in the go
+
+00:13:47.000 --> 00:13:56.000
+code, if you go here, we have the system routes and we have a docs endpoint and
+
+00:13:56.000 --> 00:14:07.000
+if you go inside the handler, we are just reading the open API. HTML, which is just the template which serves the open API.json and we are using Scalar.
+
+00:14:07.000 --> 00:14:16.000
+uh it it it offers a very good modern UI for open API and we are just using this CDN script to load it in our HTML and we
+
+00:14:16.000 --> 00:14:24.000
+are also accessing the open API.json and we are serving it and we could get a very good modern UI with this kind of
+
+00:14:24.000 --> 00:14:32.000
+setup. Now coming back to the final part, if you solely work as a go backend engineer and you have never worked in
+
+00:14:32.000 --> 00:14:40.000
+the TypeScript ecosystem, this will not make any sense. But the one final
+
+00:14:40.000 --> 00:14:45.000
+advantage and I think it is a very big advantage of using this kind of setup.
+
+00:14:45.000 --> 00:14:52.000
+We have this final contract. There is a very good feature in TS rest. So let's
+
+00:14:52.000 --> 00:15:00.000
+go to TS rest docs. Coming to here we go to client we go to now PS rest offers
+
+00:15:00.000 --> 00:15:08.000
+this functionality where once you have a contract like this where all your API endpoints and all the payloads and all
+
+00:15:08.000 --> 00:15:17.000
+the response types everything is defined and merged into one single contract. You can take that contract and you can pass
+
+00:15:17.000 --> 00:15:24.000
+it into this function called init client and you can provide some kind of metadata like what is the base URL of
+
+00:15:24.000 --> 00:15:31.000
+your API and what is the authentication techniques etc. Once you have that you have this readym made client SDK which
+
+00:15:31.000 --> 00:15:40.000
+is fully type safe for all the inputs for the payloads the query parameters the path parameters and also the
+
+00:15:40.000 --> 00:15:49.000
+response you get fully typed response in your front end. So if you are a backend engineer you only have to maintain an
+
+00:15:49.000 --> 00:15:56.000
+additional zord package and of course the open API schema that is for your use. You can generate an open API docs
+
+00:15:56.000 --> 00:16:04.000
+with that workflow. Additionally, with using the same contract, the same contract which helped you generate the
+
+00:16:04.000 --> 00:16:13.000
+open API.json file, that same contract, you can use and provide a fully types safe client to your front-end engineers.
+
+00:16:13.000 --> 00:16:22.000
+Or if you work as a full stack engineer, you have a fully types safe client SDK which you can just call. You don't have to worry about what inputs it take.
+
+00:16:22.000 --> 00:16:32.000
+You'll get very good VS code or whatever editor you use. Very good TypeScript support for autocomp completions. You'll get errors if you try to access fields
+
+00:16:32.000 --> 00:16:39.000
+which are optional and null or don't exist etc. Like all the benefits of TypeScript you get with just one simple
+
+00:16:39.000 --> 00:16:47.000
+initialization function. And because of all these advantages, this is my favorite workflow. And I encourage
+
+00:16:47.000 --> 00:16:54.000
+everyone, especially people who have this kind of front end and backend kind of workflow. Uh this is a very good uh
+
+00:16:54.000 --> 00:17:02.000
+workflow which significantly boosts productivity and gives front end engineers, back end engineers in the same page. You can reduce so much back
+
+00:17:02.000 --> 00:17:10.000
+and forth communication with this kind of setup because not only all your APIs are already documented. They are also
+
+00:17:10.000 --> 00:17:18.000
+provided in a client SDK in a fully types set manner. So because of this in the boilerplate series that is coming
+
+00:17:18.000 --> 00:17:27.000
+next we are going to use a similar workflow and I'll show you how seamless it works and how productive it makes you.
+
+00:17:27.000 --> 00:17:37.000
+So that is point number one. The second one is interfaces. Now this problem I see everywhere and every day the go
+
+00:17:37.000 --> 00:17:45.000
+community if you are active in Twitter or Reddit or a news etc or if you follow opensource repositories and PR it will
+
+00:17:45.000 --> 00:17:54.000
+make you feel like you're not writing real go code or idiomatic go code as people like to say unless every has an
+
+00:17:54.000 --> 00:18:02.000
+interface. So if you have a service like user service or you you have a tooling
+
+00:18:02.000 --> 00:18:09.000
+something called email sender right you'll find yourself creating interface even though it has a single
+
+00:18:09.000 --> 00:18:18.000
+implementation for this also and for this also and it will never in all your upcoming sprints in all your feature
+
+00:18:18.000 --> 00:18:26.000
+releases it will never have a second implementation but you just created an interface just because you're supposed
+
+00:18:26.000 --> 00:18:35.000
+to, just because it is idiomatic go, right? And that abstraction layer does not really serve any purpose beyond
+
+00:18:35.000 --> 00:18:44.000
+making your code look professional and just look professional even though it just makes everything more complicated and harder to read and understand. Now,
+
+00:18:44.000 --> 00:18:52.000
+I'm not saying that interfaces are useless. Interfaces definitely have their place. If you look at the code of
+
+00:18:52.000 --> 00:19:01.000
+standard library which is open source in the GitHub. If you go through that code you will see that interfaces are heavily used everywhere. And same for other
+
+00:19:01.000 --> 00:19:10.000
+packages. If you take a look at the code of your favorite packages packages like Gorm or Echo or Fiverr or let's say
+
+00:19:10.000 --> 00:19:18.000
+Viper Cobra whatever Go package that you most frequently use. If you just open the source code of that package, you
+
+00:19:18.000 --> 00:19:26.000
+will see interfaces everywhere. But that is the point. Unless you are writing library code, you don't need interfaces
+
+00:19:26.000 --> 00:19:33.000
+everywhere. People who create libraries, people who create packages, they have to take into account multiple
+
+00:19:33.000 --> 00:19:41.000
+implementations of a single uh data structure or a single workflow. For example, if you are creating an
+
+00:19:41.000 --> 00:19:52.000
+authentication library, then you will take an implementation of an interface which has a field called provider and access token and refresh token etc.
+
+00:19:52.000 --> 00:19:59.000
+These are the generic fields and does not matter what provider you're using whether email and password based or in
+
+00:19:59.000 --> 00:20:07.000
+oath based etc etc. So if you're creating an O library, you have to create interfaces and you have to let your users provide you implementations
+
+00:20:07.000 --> 00:20:16.000
+of that interface. But if you are working as a backend engineer and you are mostly writing application code and since in this series we are mostly
+
+00:20:16.000 --> 00:20:24.000
+focusing on backend engineering especially people who write application code SAS applications mostly if you are
+
+00:20:24.000 --> 00:20:31.000
+writing application code you can easily get away with passing around concrete implementations of strcts. You don't
+
+00:20:31.000 --> 00:20:40.000
+really have to create interfaces unless you have multiple implementations in your application code. So that is something that you have to remember. The
+
+00:20:40.000 --> 00:20:48.000
+pressure to abstract everything especially in the Go ecosystem related to interfaces is heavily misguided. Keep interfaces only where they generally
+
+00:20:48.000 --> 00:20:56.000
+serve a purpose. For example, testing that is a very good use case. Even in application code, let's say you have a
+
+00:20:56.000 --> 00:21:04.000
+repository struct which contains all the other repositories of your backend application. Then if you want to test
+
+00:21:04.000 --> 00:21:11.000
+your services which make use of that repository then you have to create an interface and for the repositories you
+
+00:21:11.000 --> 00:21:18.000
+have to provide mock repositories using uh test databases etc. If you have testing workflows like this, then
+
+00:21:18.000 --> 00:21:27.000
+interfaces are a very good use case. But other than that, trying to force the use of interfaces in every single use case
+
+00:21:27.000 --> 00:21:36.000
+of your application code, it's just going to complicate things. It is going to give a lot of wrong impression for
+
+00:21:36.000 --> 00:21:43.000
+people getting newly onboarded to the codebase and it just makes everything less readable. So unless you know what
+
+00:21:43.000 --> 00:21:51.000
+you're really doing, unless you have spent enough time in the ecosystem to realize the actual use cases of
+
+00:21:51.000 --> 00:21:59.000
+interfaces, when to use and what to use etc. Just try to keep the use to minimum and work with strcts as much as
+
+00:21:59.000 --> 00:22:08.000
+possible. The third one, this is the most scary one at least for me, concurrency. So if you are new to the
+
+00:22:08.000 --> 00:22:15.000
+language and you are trying to learn either from the official docs or from any book or from any course concurrency
+
+00:22:15.000 --> 00:22:23.000
+is something pretty much every resource will try to cover as much as possible even though the highle primitives like
+
+00:22:23.000 --> 00:22:31.000
+channels etc but they will still cover it and I think the problem with that is it's good to know that these kinds of
+
+00:22:31.000 --> 00:22:40.000
+features these kinds of primitives and these kinds of abilities exist in the language that you are working with and it's good to know that but someone who's
+
+00:22:40.000 --> 00:22:49.000
+new to the language the pressure to use concurrency primitives especially Go is heavily marketed as a highly concurrent
+
+00:22:49.000 --> 00:22:57.000
+language which has a very beautiful primitives and it does have a very beautiful concurrency primitives but the
+
+00:22:57.000 --> 00:23:06.000
+point is since the language is heavily marketed as a highly concurrent language and you're new to the language you are you have this pressure that you have to
+
+00:23:06.000 --> 00:23:13.000
+make use of concurrency otherwise what's the point you might as well write your code in Typescript or Python. So if you come with this kind of mindset it is
+
+00:23:13.000 --> 00:23:21.000
+very scary and it is very discouraging to work with the language at least in the initial days when you are still
+
+00:23:21.000 --> 00:23:28.000
+getting used to the syntax getting used to the idioms and workflows etc. So if we take a look at an example, this is an
+
+00:23:28.000 --> 00:23:36.000
+open source repository and there is this function which makes use of a lot of concurrency primitives. We have we
+
+00:23:36.000 --> 00:23:42.000
+receive these number of workers and we receive this weight group and a channel
+
+00:23:42.000 --> 00:23:51.000
+and a slice of channels and atomic value all these different concurrency primitives that we see in this function.
+
+00:23:51.000 --> 00:23:55.000
+And it is doing something. We don't have to understand what exactly it is doing.
+
+00:23:55.000 --> 00:24:02.000
+But it is ranging through all the values that is coming from the channel. And it is doing some kind of operation here and
+
+00:24:02.000 --> 00:24:10.000
+some kind of operation here. Then it is an infinite for loop and depending on some conditions it is breaking out of
+
+00:24:10.000 --> 00:24:18.000
+this loop. Then there is an if condition here and there is a continue here. And there is another select based channel
+
+00:24:18.000 --> 00:24:26.000
+workflow here. Again it's trying to receive some value from the channel and some value from the terminating channel and it is trying to break out of this
+
+00:24:26.000 --> 00:24:35.000
+loop. There is a lot of things happening here and for someone who is trying to understand the language trying to create something valuable with the language
+
+00:24:35.000 --> 00:24:42.000
+trying to create back-end applications with the language this can look very
+
+00:24:42.000 --> 00:24:49.000
+terrifying and can look very overwhelming and it it still looks to me I have been working with the language
+
+00:24:49.000 --> 00:24:57.000
+for the last 3 years but if you just throw at me some random function like this which makes use of a lot of
+
+00:24:57.000 --> 00:25:06.000
+concurrency parameters it will still take some amount of time for me to make sense of it to trace through what's happening. So the point here is all this
+
+00:25:06.000 --> 00:25:15.000
+marketing around go is a highly concurrent language and you should use the language if you have a lot of use cases around concurrency. This is a
+
+00:25:15.000 --> 00:25:23.000
+little misguided narrative because at least from a back-end engineer perspective again if you are a backend
+
+00:25:23.000 --> 00:25:31.000
+engineer and assuming you are mostly going to write SAS application backend code then the fact that Go is a highly
+
+00:25:31.000 --> 00:25:38.000
+concurrent language and there is a lot you can do using these concurrency primitives that is something you don't
+
+00:25:38.000 --> 00:25:46.000
+actively have to worry about because because the standard library which starts a HTTP web server. If you're
+
+00:25:46.000 --> 00:25:54.000
+creating a backend application, then that's the first thing you do. When you start an HTTP server, every new request
+
+00:25:54.000 --> 00:26:02.000
+that comes that hits your server is executed in a completely different go routine. So that is the first thing that
+
+00:26:02.000 --> 00:26:10.000
+you have to remember. So your application from the first line you start when you do start the server from
+
+00:26:10.000 --> 00:26:18.000
+that point on your application is already a highly concurrent server because each request is getting served
+
+00:26:18.000 --> 00:26:25.000
+in a completely new go routine. That is one information that should take a load
+
+00:26:25.000 --> 00:26:33.000
+off your chest that you have to make use of concurrency. You don't have to make use of it. People who have written the libraries, the people who have written
+
+00:26:33.000 --> 00:26:42.000
+standard libraries, people who have written all these packages that you make use of, they already make use of concurrency primitives heavily to
+
+00:26:42.000 --> 00:26:50.000
+provide you this seamless experience which almost seems like synchronous but everything is highly concurrent. So that
+
+00:26:50.000 --> 00:26:58.000
+is one thing all the libraries either it is standard library or very famous libraries like Cobra, Viper. If you're using
+
+00:26:58.000 --> 00:27:03.000
+frameworks and libraries like bubble or a lot of packages, your servers like
+
+00:27:03.000 --> 00:27:12.000
+echo or fiber or your OMS like G, XOM, all these different packages that you
+
+00:27:12.000 --> 00:27:20.000
+have to use or you're going to use most of them. Even if you don't use any of them, you're definitely going to use the standard library. And the standard
+
+00:27:20.000 --> 00:27:28.000
+library already makes use of concurrency primitives a lot. Now the point is the pressure that you have to use all these concurrency primitives is pretty
+
+00:27:28.000 --> 00:27:37.000
+misguided. You will use packages you will use libraries which makes use of them and in your application code when
+
+00:27:37.000 --> 00:27:45.000
+the situation arises you have to write code like this. It can be as complicated as this or it can be a very simple spinning a go routine with just writing
+
+00:27:45.000 --> 00:27:54.000
+a keyword go and waiting for it using a channel. So it depends on the use case and how complicated you want it to make.
+
+00:27:54.000 --> 00:28:00.000
+For example, let's say you are writing your application code and you did something here some code you executed
+
+00:28:00.000 --> 00:28:09.000
+some operation and here you are returning the JSON to your client. Now
+
+00:28:09.000 --> 00:28:19.000
+here after executing let's say a new user signed up at this point. So the next thing you want to do, you want to send a verification email to that user.
+
+00:28:19.000 --> 00:28:31.000
+So you write whatever your notification logic is. If you have inapp notifications, you write a function something like send notification.
+
+00:28:31.000 --> 00:28:39.000
+And that function will of course will return an error if there are any. So your code might look something like
+
+00:28:39.000 --> 00:28:50.000
+this. And here you have to do if error is not equals to nil then return nil and
+
+00:28:50.000 --> 00:28:57.000
+error otherwise you come here and you return JSON or error is nil. So it looks something like this. So this is your
+
+00:28:57.000 --> 00:29:04.000
+back end code and a user signed up around here and you want to send a notification and which you sent and you
+
+00:29:04.000 --> 00:29:12.000
+returned the response. But if you want to enhance it a little more, you can do all this operation inside a go routin.
+
+00:29:12.000 --> 00:29:19.000
+You can just spin a go routin just here in the same line and you can just return
+
+00:29:19.000 --> 00:29:27.000
+instead of waiting for that go routin since your server is a longunning server that go routine will be executed and the
+
+00:29:27.000 --> 00:29:35.000
+notification will be created. The difference between doing this thing synchronously and doing this thing asynchronously by spinning a different
+
+00:29:35.000 --> 00:29:39.000
+go routine and performing the operation in a different go routines is not much.
+
+00:29:39.000 --> 00:29:49.000
+Even though that is still an enhancement and when these things add up they can add latency but when you're starting out
+
+00:29:49.000 --> 00:29:56.000
+this is not something you should be worrying about and this is exactly the kind of things that discourages people that whether I use go routines where do
+
+00:29:56.000 --> 00:30:04.000
+I use channels given enough time given enough experience given enough use cases in the industry you will automatically
+
+00:30:04.000 --> 00:30:11.000
+have to learn all these things but when you're starting out no need to worry too much about these things. Moving on, the
+
+00:30:11.000 --> 00:30:19.000
+fourth one which is standard library. If you are starting out with the language, you spend some time in these forums in
+
+00:30:19.000 --> 00:30:26.000
+these subreddits and you ask people for advice where is the best resource, what is the best workflow and most of the
+
+00:30:26.000 --> 00:30:34.000
+time you will get this advice that no need to use any packages. Just use standard library and write everything
+
+00:30:34.000 --> 00:30:41.000
+yourself. Go standard library is extensive enough to support all kinds of use cases. You just have to figure it
+
+00:30:41.000 --> 00:30:50.000
+out. This is a very famous advice in the Go community. In fact, people who use these web frameworks like Echo Jin or
+
+00:30:50.000 --> 00:30:56.000
+Fiber whatever there is, they are a little frowned upon by the community.
+
+00:30:56.000 --> 00:31:04.000
+And I think this is a problem. Even though the the advice is fair enough and it is true the go standard library
+
+00:31:04.000 --> 00:31:12.000
+especially after the release of 1.22 do go net http package has enough primitives and enough features that you
+
+00:31:12.000 --> 00:31:21.000
+don't have to make use of any other libraries you can definitely write your back end in pure standard library but
+
+00:31:21.000 --> 00:31:29.000
+but using standard library also introduces a lot of boiler plate boiler plate like you have to write your own
+
+00:31:29.000 --> 00:31:37.000
+middleares and things like JSON serialization serialization ation and d
+
+00:31:37.000 --> 00:31:45.000
+serialization and let's say validation and strct binding a lot of these things a lot of these
+
+00:31:45.000 --> 00:31:53.000
+things common things common workflows which you will definitely encounter when you are building a back end and you have
+
+00:31:53.000 --> 00:32:00.000
+to write code for all of this using standard library which is again possible people have done that this repository
+
+00:32:00.000 --> 00:32:07.000
+called pher this is an open-source repository for feedback management etc.
+
+00:32:07.000 --> 00:32:14.000
+If you go through this repository pretty much all the workflows have been done
+
+00:32:14.000 --> 00:32:22.000
+using the standard library uh all the JSON passing the validation etc everything. So if we go to middleares we
+
+00:32:22.000 --> 00:32:30.000
+can see all the middleares even the course middleware the instrumentation middleware the localization middleware
+
+00:32:30.000 --> 00:32:38.000
+everything the security middleares everything has been handwritten using the standard library and uh the custom
+
+00:32:38.000 --> 00:32:46.000
+go code. So as I said this is definitely possible. Again if you go to the validate package you can see that they
+
+00:32:46.000 --> 00:32:53.000
+have validation functions for different different things like checking if a particular field is an email or not if
+
+00:32:53.000 --> 00:33:01.000
+it is a URL or not. These things that is usually used in validation workflows and same way if you go to the web package
+
+00:33:01.000 --> 00:33:10.000
+you have these things called binder. So binding basically means you get a HTTP request. It is a D serialization
+
+00:33:10.000 --> 00:33:17.000
+process. You have to take that JSON string and you have to load native go data structures. That process is known
+
+00:33:17.000 --> 00:33:27.000
+as binding. So for bind also they have all this custom code using reflection and binding a route and formatting it.
+
+00:33:27.000 --> 00:33:35.000
+Same way for managing context. They have all these helpers for generating new context, getting the session ID, setting
+
+00:33:35.000 --> 00:33:39.000
+the session ID. So this is what I am talking about. People have done this.
+
+00:33:39.000 --> 00:33:46.000
+There are a lot of open source repositories like this one fighter I just showed you. People have definitely done this and they have done it very
+
+00:33:46.000 --> 00:33:56.000
+good. The structure, the code is even better than some of the package based workflows. But my point is all this
+
+00:33:56.000 --> 00:34:06.000
+custom code, all this use of standard library to write all this boilerplate code that you are going to reuse throughout your application development.
+
+00:34:06.000 --> 00:34:14.000
+You need a lot of knowledge. You need a lot of experience to understand a different different workflows. Let's say you are writing a middleware for course.
+
+00:34:14.000 --> 00:34:22.000
+We let's say go to the middleware section and we go to course. So you need to understand what are the headers to
+
+00:34:22.000 --> 00:34:30.000
+set, how to allow origins and the idiomatic way in your go code using a standard library. You have to understand
+
+00:34:30.000 --> 00:34:36.000
+the JSON encoding, decoding, JSON marshalling, unmarshalling, how to properly bind, how to properly validate
+
+00:34:36.000 --> 00:34:42.000
+and how to write good validation code without uh affecting your performance.
+
+00:34:42.000 --> 00:34:51.000
+There are hundreds of things that you have to note. Now again those things you might argue with me that those things
+
+00:34:51.000 --> 00:34:59.000
+make you a better go developer and I agree with that they definitely make you a better go developer but if you don't
+
+00:34:59.000 --> 00:35:06.000
+have enough time and if you don't have enough motivation then with all this pressure to write all this boilerplate
+
+00:35:06.000 --> 00:35:15.000
+code and even if you are not writing it let's say you are just copying all this code from an opensource repository but you still have to understand that code
+
+00:35:15.000 --> 00:35:23.000
+just having a bunch of random files in your codebase can create a lot of anxiety if you don't understand them and they can definitely create a lot of
+
+00:35:23.000 --> 00:35:31.000
+bugs. So again even if you copy them you still have to understand that code and all these things take time and they take
+
+00:35:31.000 --> 00:35:34.000
+effort and they take a lot of motivation.
+
+00:35:34.000 --> 00:35:42.000
+So if you are starting new, you might not have that amount of motivation to
+
+00:35:42.000 --> 00:35:49.000
+learn through every single basic, every single foundation and just learn backend engineering in the proper way by doing
+
+00:35:49.000 --> 00:35:57.000
+everything on your own. Or if you are coming from a different ecosystem, let's say you are a back end engineer in NodeJS ecosystem or a back end engineer
+
+00:35:57.000 --> 00:36:05.000
+in Python ecosystem and you want to learn go and you are learning on your side in your leisure time, right? You
+
+00:36:05.000 --> 00:36:12.000
+have a full-time job and you are learning in your leisure time. So my point is you don't have all this time
+
+00:36:12.000 --> 00:36:20.000
+that it takes to understand all these workflows and how to write your own code because you definitely did not. I can
+
+00:36:20.000 --> 00:36:28.000
+bet that most people in other ecosystems like Typescript ecosystem like or Python ecosystem which is very famous for
+
+00:36:28.000 --> 00:36:35.000
+backend engineering. It has very famous frameworks like Django and Flask and
+
+00:36:35.000 --> 00:36:41.000
+fast API which take care of a lot of abstractions. You only write business logic.
+
+00:36:41.000 --> 00:36:50.000
+Everything else is taken care of. So you are coming from those ecosystems and suddenly you have to handw write every single logic starting from receiving the
+
+00:36:50.000 --> 00:36:59.000
+request to binding it deserializing it and validating it and parsing the JSON creating a JSON sending JSON everything
+
+00:36:59.000 --> 00:37:07.000
+you're handwriting. So you can understand that is pretty discouraging and pretty overwhelming. So my advice is
+
+00:37:07.000 --> 00:37:16.000
+don't listen to all this pressure of using standard library using custom code for everything. Later on once you have
+
+00:37:16.000 --> 00:37:24.000
+gained enough experience in the ecosystem you can decide on your own that you don't want this abstraction this library is providing and you want
+
+00:37:24.000 --> 00:37:32.000
+to write your own code and that is completely fine and that is in fact great if you are doing that. But if
+
+00:37:32.000 --> 00:37:39.000
+you're starting out, please start with basic libraries which get rid of a lot of boiler plate. For example, you are
+
+00:37:39.000 --> 00:37:47.000
+creating a backend application, you definitely need a kind of server framework. So instead of doing using standard library and writing all the
+
+00:37:47.000 --> 00:37:56.000
+validation, binding, JSON parsing, middleware code yourself, use a readym made library, something like echo or
+
+00:37:56.000 --> 00:38:04.000
+fiber, whichever syntax that looks good to you. Just start with that. Focus on your business logic. Focus on building
+
+00:38:04.000 --> 00:38:16.000
+an app, building a backend that is actually doing something useful. Then drill down on your abstractions. Let's say you don't want to use echo anymore.
+
+00:38:16.000 --> 00:38:24.000
+So then learn how to convert your abstracted back end which you are using a framework for. Figure out how to do it
+
+00:38:24.000 --> 00:38:32.000
+using standard library. At that point you have enough experience, enough skill and enough time to invest this and you
+
+00:38:32.000 --> 00:38:39.000
+will grow much faster that way. But the number one priority in my opinion should be creating something of value first
+
+00:38:39.000 --> 00:38:48.000
+then railing down on abstraction. And same goes for other libraries like let's say a validation library. Instead of writing all the validation code for
+
+00:38:48.000 --> 00:38:56.000
+checking whether a field is number or not or whether a field is email or not or phone number whatever all these
+
+00:38:56.000 --> 00:39:02.000
+validation there are like 100 use cases of validation even though we only use a couple of them like uh checking a valid
+
+00:39:02.000 --> 00:39:11.000
+UU ID etc etc. Instead of writing all this custom code yourself, make use of a famous validation library something like
+
+00:39:11.000 --> 00:39:19.000
+go playground validator and save a lot of time and once you have built something come back and if you still
+
+00:39:19.000 --> 00:39:27.000
+want to write your own custom code then start doing it. Next up is this is a minor one even though it is not as uh
+
+00:39:27.000 --> 00:39:35.000
+dangerous as the other points so to say but this still exists. So since dependency injection so DI basically
+
+00:39:35.000 --> 00:39:43.000
+means dependency injection. So this is a pattern that is pretty heavily used in most of the go code bases and to make
+
+00:39:43.000 --> 00:39:51.000
+dependency injection a little more readable and a little more manageable we have dependency injection frameworks and
+
+00:39:51.000 --> 00:39:58.000
+one of the famous ones is wire. So you have this build tags that you have to write in this file where you are
+
+00:39:58.000 --> 00:40:05.000
+creating your dependency injection workflow and then you take all these different different dependencies and you
+
+00:40:05.000 --> 00:40:13.000
+just execute this one function called wire.build and you just pass all the different dependencies in a particular
+
+00:40:13.000 --> 00:40:19.000
+order so that they can be constructed in a generation based workflow. So after
+
+00:40:19.000 --> 00:40:28.000
+this we get something like this. This is a generated code. They have not written this but since they have this file and
+
+00:40:28.000 --> 00:40:37.000
+after running go generation go gen you get something like this. It takes this all these dependencies and it creates
+
+00:40:37.000 --> 00:40:46.000
+this dependency injection workflow one by one. So it takes takes this one and it passes whatever the result to this
+
+00:40:46.000 --> 00:40:53.000
+and whatever the result to this and same thing we have all these different different providers and this is how we
+
+00:40:53.000 --> 00:41:00.000
+create a dependency injection workflow using wire and it does reduce some amount of code you just pass all the
+
+00:41:00.000 --> 00:41:07.000
+different providers and dependencies in a particular order and you have this readym made uh code generated for you
+
+00:41:07.000 --> 00:41:16.000
+but my point is which for someone who is coming new to the language and even if you have enough experience in go if
+
+00:41:16.000 --> 00:41:23.000
+you're not familiar with different practices of how wire works how what does it mean to be a provider in wire
+
+00:41:23.000 --> 00:41:32.000
+and how do you actually structure this how what is the order to pass this and what is this wire dotstruct what is this wire dotbind what is this weird syntax
+
+00:41:32.000 --> 00:41:40.000
+and all these different it it does come with its own learning curve it definitely pays in the long
+
+00:41:40.000 --> 00:41:50.000
+I'm not sure. I have never used wire personally and I don't really see the appeal unless like I'm working on a very
+
+00:41:50.000 --> 00:41:58.000
+big open-source repository or a very big enterprise repository. Writing a dependency injection workflow like this on our own with our own hands which is
+
+00:41:58.000 --> 00:42:06.000
+not very long seems more intuitive to me than using a dependency injection framework like wire and learning all
+
+00:42:06.000 --> 00:42:14.000
+these different keywords and all these workflows which is limited to wire. It is not this has nothing to do with go or anything is limited to a particular
+
+00:42:14.000 --> 00:42:22.000
+library and you are spending all this time learning all the primitives of that library even though you don't really need it you can handr write all these
+
+00:42:22.000 --> 00:42:30.000
+things so this is my intuition for things that make workflows look more
+
+00:42:30.000 --> 00:42:39.000
+complicated for those things I would definitely say go with the idiomatic standard library code don't try to make use of any packages because a package
+
+00:42:39.000 --> 00:42:48.000
+adds adds more complexity as compared to reducing it and when I say complexity I mean the readability the learning curve
+
+00:42:48.000 --> 00:42:57.000
+etc etc so in those cases definitely just try to get away with the standard library and the typical go code don't
+
+00:42:57.000 --> 00:43:05.000
+use any packages but in cases where using standard library and custom go code adds more complexity when it comes
+
+00:43:05.000 --> 00:43:14.000
+to readability when it comes to learning curve then go with a package so it is a simple intuition whatever is more simple more intuitive go with that and figure
+
+00:43:14.000 --> 00:43:21.000
+it out later that's why I suggest if you are starting with back end for web servers go with a existing framework
+
+00:43:21.000 --> 00:43:28.000
+like fiber jin echo and for something like dependency injection write your own go code right don't go with a framework
+
+00:43:28.000 --> 00:43:35.000
+especially when you're starting out now next up we have this is the famous one error handling you might have already
+
+00:43:35.000 --> 00:43:42.000
+heard this a million times that error handling is very verbose in Go and which
+
+00:43:42.000 --> 00:43:49.000
+it is. It is pretty verbose and as compared to other languages where we have try catch based error handling
+
+00:43:49.000 --> 00:43:58.000
+where we throw an error and somewhere upstream the calling function has to catch the error in a way that it has to
+
+00:43:58.000 --> 00:44:07.000
+wrap the function to detect the error and to handle it. If it does not wrap then that error will bubble up until it
+
+00:44:07.000 --> 00:44:16.000
+terminates your program until it breaks your program. As compared to that go has a very verbose error handling practice.
+
+00:44:16.000 --> 00:44:28.000
+So just checking this string error is not nil. You will get a thousand instances of this handling. You do something you get a value and an error.
+
+00:44:28.000 --> 00:44:35.000
+You check if the error is nil or not. If it is not nil then you do something with it. Most likely you return a generic
+
+00:44:35.000 --> 00:44:43.000
+response or you return the same error and let the calling function somewhere upstream handle that. This pattern you
+
+00:44:43.000 --> 00:44:52.000
+will see everywhere and if you find this overwhelming or if you find this a little discouraging then I will say just
+
+00:44:52.000 --> 00:45:00.000
+deal with it because the way I said this is like vegetables and you know it is good for you. Uh people have written
+
+00:45:00.000 --> 00:45:12.000
+hundreds of articles and made hundreds of videos explaining why it is good. You can watch them. But as I said, just deal with it and know that it's good for you.
+
+00:45:12.000 --> 00:45:17.000
+Eventually, you'll get the hang of it and you will see why it's good for you.
+
+00:45:17.000 --> 00:45:26.000
+Once you spend enough time with it, but for now, there is no point in explaining why it is good for you. Just work with it. You anyway cannot ignore it. Uh the
+
+00:45:26.000 --> 00:45:34.000
+language will not allow you to ignore it. So work with it and move on. This is something that you just have to get used
+
+00:45:34.000 --> 00:45:43.000
+to. Next up, we have another famous one which is the project structure. When I
+
+00:45:43.000 --> 00:45:52.000
+started out with the language, I was especially interested in the backend side of it. Not the TUI side, not the library side or the command line
+
+00:45:52.000 --> 00:45:58.000
+application, especially the back end side, writing applications and uh traditional backends. So this was a
+
+00:45:58.000 --> 00:46:07.000
+point of lot of confusion for me that what is the best project structure. I must have done a research for weeks to
+
+00:46:07.000 --> 00:46:15.000
+figure out what project structure should I use. What project structure is recommended in 2022
+
+00:46:15.000 --> 00:46:22.000
+2023 what is the currently trending currently recommended project structure and I've seen a lot of people also do
+
+00:46:22.000 --> 00:46:31.000
+the same thing. So the solution to that is just figure out one structure. There is one reference which is if you search
+
+00:46:31.000 --> 00:46:39.000
+for go project structure. So you'll get this repository called go standard go
+
+00:46:39.000 --> 00:46:48.000
+project layout. Now this is a very good starting point where they recommend this very minimal structure that you should
+
+00:46:48.000 --> 00:46:56.000
+have a cmd folder where your app lives which is the entry point of your application. I'm talking about application again not a library
+
+00:46:56.000 --> 00:47:04.000
+libraries have I think a little bit different structure because other code is going to import your code etc. You
+
+00:47:04.000 --> 00:47:10.000
+should have an internal folder where you keep all your logic which is limited to your application which is not generic.
+
+00:47:10.000 --> 00:47:20.000
+It is limited to your server your uh business logic. Then you have packages and now here we have let's say generic
+
+00:47:20.000 --> 00:47:26.000
+utilities. Let's say you have a HTTP error package and it is a utility that
+
+00:47:26.000 --> 00:47:35.000
+you can let's say just take and use it in any other project without making too much change and that's how at least
+
+00:47:35.000 --> 00:47:42.000
+that's how I decide whether something should be in internal or something should be inside package. Same way uh
+
+00:47:42.000 --> 00:47:49.000
+let's say you have another package for validation. So you have all this validation related logic here and if you
+
+00:47:49.000 --> 00:47:58.000
+want you can just take that logic and paste it in a different project and nothing will change significantly. So in these kinds of use cases you can make
+
+00:47:58.000 --> 00:48:06.000
+use of this package folder but mostly most of your business logic is going to
+
+00:48:06.000 --> 00:48:15.000
+live inside internal. Now there are other conventions here. You should create a / API for your open API specs
+
+00:48:15.000 --> 00:48:24.000
+for / web for your static assets or templates, configs for your configuration, variables, scripts,
+
+00:48:24.000 --> 00:48:31.000
+build, deployments, test, docs, etc., etc. So, this is a good starting point and I think this is pretty much enough
+
+00:48:31.000 --> 00:48:40.000
+to get you started with building a backend application. But even after this, if you're still confused, then I
+
+00:48:40.000 --> 00:48:45.000
+would say just go through some of the opensource repositories as I have here.
+
+00:48:45.000 --> 00:48:53.000
+I have this list of a lot of open-source repositories that I regularly take
+
+00:48:53.000 --> 00:49:02.000
+inspiration from, I study, and I learn patterns from. And if you still want you can take a look at the application
+
+00:49:02.000 --> 00:49:11.000
+structure the project structure of all these different projects and you try to find a middle ground whatever works for you because all these different
+
+00:49:11.000 --> 00:49:18.000
+opensource repositories they are created over the years like hundreds and thousands of people have worked on them
+
+00:49:18.000 --> 00:49:27.000
+and they have gone through multiple migrations and multiple changes and there is no way to find out that why they went for this particular ular
+
+00:49:27.000 --> 00:49:35.000
+structure or why they placed a particular file in this folder as compared to a different folder. So there is no way to know all these things
+
+00:49:35.000 --> 00:49:42.000
+without getting first an experience. So just skim through different different opensource repositories try to find a
+
+00:49:42.000 --> 00:49:49.000
+middle ground something that is pretty common in most of the applications and try to implement that right that is
+
+00:49:49.000 --> 00:49:56.000
+something that I did and it worked pretty great for me as I was talking about this is something that we are
+
+00:49:56.000 --> 00:50:05.000
+going to discuss in our upcoming boiler plate series how to build a perfect production style boiler fit for a go back end and this is something that we
+
+00:50:05.000 --> 00:50:13.000
+are going to do in that series we a folder here for cmd. We have the name of our app and we have the main.go file
+
+00:50:13.000 --> 00:50:23.000
+which starts the server and we have a static folder which serves some uh static like logos and our open API.json
+
+00:50:23.000 --> 00:50:30.000
+openihtml file. Then we have templates for email templates that we are generating from the react email package
+
+00:50:30.000 --> 00:50:38.000
+and storing it here. Then we have some uh utility files here. Then most of our business logic if you see that is inside
+
+00:50:38.000 --> 00:50:46.000
+the internal one. This I feel is the most intuitive project structure. There is no way to get it wrong and there is
+
+00:50:46.000 --> 00:50:54.000
+no way to get into issues like cyclic dependencies. Now cyclic dependency is something that you will face a lot if
+
+00:50:54.000 --> 00:51:02.000
+you're trying to build your own project structure especially when you're starting out with go. you will see issues like you will see compilation
+
+00:51:02.000 --> 00:51:10.000
+errors like there is a cyclic dependency between these two packages these two folders now if you go with a very clean
+
+00:51:10.000 --> 00:51:17.000
+intuitive flat folder structure like this then it is very easy to avoid cyclic dependencies now I'll explain how
+
+00:51:17.000 --> 00:51:26.000
+we are going to build this boiler plate what are the files that are going to be inside them and how do we structure them etc etc right in our boiler plate series
+
+00:51:26.000 --> 00:51:34.000
+but yeah that's my advice find out a middle around. Go with a clean intuitive structure. Keep it flat and just get
+
+00:51:34.000 --> 00:51:42.000
+started without obsessing over what is the best project structure. And this one is the last one and this is my favorite
+
+00:51:42.000 --> 00:51:51.000
+and I know that it is also a favorite topic to discuss for a lot of OM. This is one topic which creates a new
+
+00:51:51.000 --> 00:51:59.000
+discussion in platforms like Reddit or hacken news pretty much every single day whether you should use OMS or you should
+
+00:51:59.000 --> 00:52:07.000
+not and which OM is the best today and which OM has the least amount of issues
+
+00:52:07.000 --> 00:52:15.000
+etc et like there are lot of discussions around OMS and for good reasons and I think the go is probably the only
+
+00:52:15.000 --> 00:52:23.000
+ecosystem only backend eosystem system where now this is again my personal opinion there is nothing to debate
+
+00:52:23.000 --> 00:52:30.000
+around it you should work with warms and you should work with raw SQL queries and you should figure it out on your own
+
+00:52:30.000 --> 00:52:38.000
+that what works for you uh should not take anyone's word uh because these things are pretty subjective you might
+
+00:52:38.000 --> 00:52:45.000
+like the workflows you might not there are some objective points to them that you can take into account to make your
+
+00:52:45.000 --> 00:52:53.000
+decision but I still think that the best way to decide is try it out and see what workflow suits you better and what
+
+00:52:53.000 --> 00:53:00.000
+workflow suits your team better. Now coming back to my opinion, I think Go is the only ecosystem, the only backend
+
+00:53:00.000 --> 00:53:10.000
+ecosystem where using ORMS makes things more complicated, less readable as compared to using raw SQL queries. And I
+
+00:53:10.000 --> 00:53:21.000
+will show what I mean. But this is something I have experienced not after I started with the language. I definitely started with the language using an OM.
+
+00:53:21.000 --> 00:53:30.000
+So I started I think I tried out GM if that's how GRM and also XORM
+
+00:53:30.000 --> 00:53:39.000
+and I also tried Jet I tried bun let's see I think ENT also something I have
+
+00:53:39.000 --> 00:53:48.000
+tried I have tried squirrel and the currently the most famous one which is I think SQL right the code generation
+
+00:53:48.000 --> 00:53:56.000
+based OM workflow whatever you might call even though there also you write SQL queries. So I have learned and tried
+
+00:53:56.000 --> 00:54:03.000
+pretty much all the famous ORMs in the Go backend ecosystem and what I realized
+
+00:54:03.000 --> 00:54:11.000
+is again what I just said that they add more complexity and they definitely add a lot of learning curve. You have to
+
+00:54:11.000 --> 00:54:19.000
+understand what is the best way to do a particular thing in your OM and if you're working in a team all your team
+
+00:54:19.000 --> 00:54:26.000
+members have to learn that since you are already learning a new language if you are able to reuse all your previous
+
+00:54:26.000 --> 00:54:36.000
+knowledge in a different ecosystem for example in this case you are coming from Python or TypeScript to Go and you
+
+00:54:36.000 --> 00:54:43.000
+definitely have to work with databases you're working in a back end you have to work with databases So in this case if you're able to bring
+
+00:54:43.000 --> 00:54:52.000
+your existing knowledge about SQL uh since you are a software engineer I'm assuming that you have enough highle
+
+00:54:52.000 --> 00:55:00.000
+understanding of basic SQL queries and I think that's pretty much all you need especially in the AI agent based world
+
+00:55:00.000 --> 00:55:08.000
+that we live these days writing SQL queries writing good SQL queries through agents through LLM agents whether you're
+
+00:55:08.000 --> 00:55:17.000
+using cursor or using chat JPT cloud whatever workflow that uh you make use of writing SQL queries and good SQL
+
+00:55:17.000 --> 00:55:26.000
+queries performant SQL queries bug-free SQL queries is pretty easy using LLMs so the initial pointer about raw SQL
+
+00:55:26.000 --> 00:55:32.000
+queries takes a lot of typing etc they don't make any sense at least in the world that we live now with LLMs it's
+
+00:55:32.000 --> 00:55:41.000
+easier than ever and since you are bringing your existing knowledge of SQL and databases to a new ecosystem, it
+
+00:55:41.000 --> 00:55:50.000
+becomes a little easier for you to get productive faster. You don't have to worry about different terminologies in your OM and different workflows
+
+00:55:50.000 --> 00:55:58.000
+surrounding it, right? Relationship management, etc. You just write SQL and you just move on. You just get the work done. So that is I think the biggest
+
+00:55:58.000 --> 00:56:09.000
+reason to go for raw SQL queries instead of OMS. Now the final point is in other ecosystems like Python and Typescript.
+
+00:56:09.000 --> 00:56:16.000
+These are the two ecosystem that I have personally worked with. OMS using ORMS actually makes your code less
+
+00:56:16.000 --> 00:56:24.000
+complicated because of the type system because of the the invention of the community. This there is a very big
+
+00:56:24.000 --> 00:56:31.000
+community of TypeScript and Python developers and years of invention years of trial and error. Because of that, the
+
+00:56:31.000 --> 00:56:40.000
+current state of OMS in the Python and TypeScript ecosystem is very good. The complexity is almost non-existent. It
+
+00:56:40.000 --> 00:56:48.000
+feels very natural and with tight integration with TypeScript, type safety and editor autocomplete, it just makes
+
+00:56:48.000 --> 00:56:56.000
+sense to make use of OMS. But when you come to the Go ecosystem, you lose all that. You don't really get a lot of I
+
+00:56:56.000 --> 00:57:04.000
+mean you do get autocomplete etc. when you are dializing into STRS etc. But again, it still feels clumsy because of
+
+00:57:04.000 --> 00:57:14.000
+how OMS are created and all the reflection and everything that gets used behind the scenes in the Go ecosystem.
+
+00:57:14.000 --> 00:57:24.000
+So I'll just show something. Let's say we search for GRM since that is the most famous ORMs in the Go ecosystem. Okay.
+
+00:57:24.000 --> 00:57:32.000
+So this is the repository an open-source repository called track and a very good repository. I've learned a lot of things
+
+00:57:32.000 --> 00:57:39.000
+from this repository but they make use of kum. This is an very famous OM gr and
+
+00:57:39.000 --> 00:57:47.000
+this is what it looks like if you want to create a model and also maintain one mapping with a database table for
+
+00:57:47.000 --> 00:57:56.000
+performing auto migrations and serialization der etc. You have to create a model a strct in go terminology
+
+00:57:56.000 --> 00:58:04.000
+a strct like this and there you add all the information related to database in this tags. These are called struck tags.
+
+00:58:04.000 --> 00:58:12.000
+They're kind of like comments but they are taken care of with auto formatting with go fmt etc. So by looking at this
+
+00:58:12.000 --> 00:58:20.000
+you can see that the ID uh this is a primary key this is not null and the
+
+00:58:20.000 --> 00:58:28.000
+data type is character data type and the limit is 36 right these are all the database terminologies written in the
+
+00:58:28.000 --> 00:58:35.000
+grmdsl same way we have other this is not null this has a unique constraint on it this
+
+00:58:35.000 --> 00:58:43.000
+is of type text this is vcare this right all this database based knowledge that we have here. Now, some people might
+
+00:58:43.000 --> 00:58:52.000
+like it, some people might not. For one thing, it is easier to just look at a model and understand is the primary key, what is the constraint on a particular
+
+00:58:52.000 --> 00:59:01.000
+field, etc. So again, as I said, this all comes down to personal preference. I personally don't like it defining all
+
+00:59:01.000 --> 00:59:10.000
+these database constraints in my code. I like to have a more traditional approach where I write my migrations manually
+
+00:59:10.000 --> 00:59:20.000
+using SQL and I apply them manually using a command and I like to do interact with database manually using
+
+00:59:20.000 --> 00:59:28.000
+raw SQL queries. That is something that I have learned over the time. I also advise people that if you're starting
+
+00:59:28.000 --> 00:59:36.000
+out, I'll say start with raw SQL because you are skipping one huge learning curve
+
+00:59:36.000 --> 00:59:44.000
+that you have to do with if you are going with the OM. You have to learn different workflows, different terminology of your OM. So since you're
+
+00:59:44.000 --> 00:59:52.000
+starting out, you can save some time by starting with raw SQL since you already have that knowledge and even if you don't have the knowledge of raw SQL you
+
+00:59:52.000 --> 00:59:59.000
+can learn it and that is something that you can reuse across different domains right that is never lost but learning
+
+00:59:59.000 --> 01:00:08.000
+about a particular OM is limited to your particular language and particular framework. If I want to show what my
+
+01:00:08.000 --> 01:00:17.000
+workflow looks like. So this is again the sample boiler plate and this is how I write my migrations. So this is how I
+
+01:00:17.000 --> 01:00:24.000
+have this is the function I have declared and this is a table. This is the familiar SQL syntax that all of us
+
+01:00:24.000 --> 01:00:33.000
+have studied in college worked with over the years and this is a very normal SQL syntax. I'm using Postgress for this and
+
+01:00:33.000 --> 01:00:40.000
+you just define the tables write normal SQL and you maintain your models. Let's
+
+01:00:40.000 --> 01:00:47.000
+say we have model here and you have user model and you have your model here and you don't have any database based
+
+01:00:47.000 --> 01:00:55.000
+constraint. This is just for the D serialization purpose. Uh since the casing for JSON and the casing for database is a little different. We'll
+
+01:00:55.000 --> 01:01:05.000
+talk about why it is this way in our boil plate series. But coming back to the point, we maintain a one-on-one mapping of our created table in a
+
+01:01:05.000 --> 01:01:11.000
+gostruct and we keep it inside a model and our queries. So if I want to show
+
+01:01:11.000 --> 01:01:18.000
+queries in GRM so this is model, this is repository. This is what queries SQL
+
+01:01:18.000 --> 01:01:25.000
+queries in GRM looks like. If you're using an ORM, most of OMS have will have something like this. You create a model
+
+01:01:25.000 --> 01:01:34.000
+which has a one-on-one mapping to a database table. You pass all the required fields, all the fields you want and you just call create on it and it
+
+01:01:34.000 --> 01:01:42.000
+creates it and returns an error if it has any error otherwise it just drealizes the created entry into this
+
+01:01:42.000 --> 01:01:51.000
+particular strct that you created. Same way for update you take different different payloads and after validating
+
+01:01:51.000 --> 01:02:00.000
+it you insert them one by one. Then you start a transaction like this and you execute it something like this. You do
+
+01:02:00.000 --> 01:02:07.000
+something here and again you do something here. You do something as I said there is a learning curve to it.
+
+01:02:07.000 --> 01:02:15.000
+You have to understand what this means, what this means, what this means. On your first look it is very difficult to understand what is happening. Right? You have to spend a little bit of time
+
+01:02:15.000 --> 01:02:23.000
+understanding the terminology and the workflows of your OM. Now if I show how queries look in our boiler plate the way
+
+01:02:23.000 --> 01:02:32.000
+I like to work with in backends. So this is what my workflows look like. Let's say we have a function a repository
+
+01:02:32.000 --> 01:02:41.000
+function where we are saying we want to fetch a user using the user ID. So in a first look if you are familiar with SQL
+
+01:02:41.000 --> 01:02:50.000
+which you should be if you are working with back end otherwise there is no point in discussing all this. So if you are already familiar with SQL you can
+
+01:02:50.000 --> 01:02:58.000
+clearly see that we are doing a basic SQL query where we are fetching from users table joining with user accounts
+
+01:02:58.000 --> 01:03:07.000
+again joining with user profiles and using those values as a field in the returned strct as an account and profile
+
+01:03:07.000 --> 01:03:15.000
+right again now after we have this query we just execute it here and we collect it. So I am using this uh driver called
+
+01:03:15.000 --> 01:03:25.000
+PGX which is a very famous very fast driver if you're working with posgress and whatever result is returned from
+
+01:03:25.000 --> 01:03:34.000
+this select query is loaded into this particular strct and we return it here user right for me again uh this looks
+
+01:03:34.000 --> 01:03:43.000
+way more straightforward than something like this and I know a lot of people prefer using OMS for them it is more
+
+01:03:43.000 --> 01:03:52.000
+intu intuitive and less errorprone as compared to writing SQL strings like this. But again, this is personal preference. Go with whatever you want
+
+01:03:52.000 --> 01:04:00.000
+and whatever your team prefers. But just to give a an idea in our future boilerplate series in all the projects
+
+01:04:00.000 --> 01:04:08.000
+that we are going to work with, we are not going to use any OMS. We are going to use raw SQL queries. We are going to use Postgress with PGX which is a
+
+01:04:08.000 --> 01:04:17.000
+driver. And this is what repositories methods are going to look like which for me looks way more simple. So with that I
+
+01:04:17.000 --> 01:04:25.000
+think that's all I have to say. All the blockers all the discouraging facts the gatekeeping practices of the community
+
+01:04:25.000 --> 01:04:33.000
+whatever you want to say these are the major ones. Of course, there are others but these are the major ones that I have faced that I have overcome since a lot
+
+01:04:33.000 --> 01:04:42.000
+of people who are new to Go are watching this series and that's why I thought of making this video to reduce the pressure a little. Go is a very simple language
+
+01:04:42.000 --> 01:04:50.000
+and if you are familiar with backend concepts which you can refer to the backend from first principles playlist.
+
+01:04:50.000 --> 01:04:58.000
+If you are familiar with back end and you have if you have already worked with a backend technology like uh NodeJS or Python then it is going to be very
+
+01:04:58.000 --> 01:05:06.000
+straightforward and even if you're new to back end just knowing the backend concepts is enough to write productive
+
+01:05:06.000 --> 01:05:15.000
+and production style code in go you just have to follow the good advice. So that's all for this video. From this
+
+01:05:15.000 --> 01:05:24.000
+point on, I am working on this boilerplate series. We'll get started with that very soon. And after the boilerplate series, we are going to
+
+01:05:24.000 --> 01:05:33.000
+build multiple uh production style projects, backends. backends like project management software, CRM and a
+
+01:05:33.000 --> 01:05:38.000
+lot of other ideas that I have thought of that will build from end to
