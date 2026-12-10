@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 4: شرائح التكرار على السلاسل والتخمين والبحث وشروح الثنائية كاملة"
 ---
 
-# Loops over strings, guess-and-check, binary (التكرار على السلاسل النصية والتخمين والاختبار والبحث الثنائي)
+# Loops over strings, guess-and-check, binary (المحاضرة 4: التكرار على السلاسل النصية والتخمين والاختبار والبحث الثنائي)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -21,7 +21,7 @@ title: "المحاضرة 4: شرائح التكرار على السلاسل وا
 
 **منهج الترجمة:** لكل صفحة في ملف الشرائح عنوان مستقل ورقم مطابق. نُقلت الأشكال المتكرّرة إلى جداول تحافظ على تسلسلها. الشيفرة محفوظة بالإنجليزية. لم تُضمَّن صور أو صفحات PDF. الصورة في الشريحة 8 مستثناة صراحةً من رخصة المصدر (مصدرها غير معروف) فحُذفت مع الإشارة إلى موضعها.
 
-## Slide 1: **Loops over strings, guess-and-check, binary numbers (التكرار على السلاسل النصية، التخمين والاختبار، الأعداد الثنائية)**
+## Slide 1: **Loops over strings, guess-and-check, binary numbers** (الشريحة 1: التكرار على السلاسل النصية، والتخمين والاختبار، والثنائية)
 
 (LOOPS OVER STRINGS, GUESS-and-CHECK, BINARY)
 
@@ -29,7 +29,7 @@ title: "المحاضرة 4: شرائح التكرار على السلاسل وا
 
 6.100L، المحاضرة 4 — آنا بيل (Ana Bell).
 
-## Slide 2: **Last time (في المرة الماضية)**
+## Slide 2: **Last time** (الشريحة 2: في المرة الماضية)
 
 - **looping mechanisms (آليات التكرار)**:
   - **while loops (حلقات while)** و**for loops (حلقات for)**.
@@ -41,7 +41,7 @@ title: "المحاضرة 4: شرائح التكرار على السلاسل وا
   - يمكنها المرور على **ranges of numbers (نطاقات من الأعداد)**.
   - ولسوف نرى قريبًا أشياء أخرى كثيرة يسهل المرور عليها بالتكرار.
 
-## Slide 3: **break statement (الأمر break)**
+## Slide 3: **break statement** (الشريحة 3: الأمر `break`)
 
 - يخرج فورًا من أي حلقة هو فيها.
 - يتخطّى بقية التعابير في كتلة الشيفرة.
@@ -56,7 +56,7 @@ while <condition_1>:
     <expression_c>
 ```
 
-## Slide 4: **break statement, continued (الأمر break، تابع)**
+## Slide 4: **break statement, continued** (الشريحة 4: الأمر `break`)
 
 ```python
 mysum = 0
@@ -71,7 +71,7 @@ print(mysum)
 - ماذا يحدث في هذا البرنامج؟
 - رابط Python Tutor.
 
-## Slide 5: **You try it! (جرّب بنفسك!)**
+## Slide 5: **You try it!** (الشريحة 5: جرّب بنفسك!)
 
 - اكتب شيفرة تمرّر حلقة `for` على نطاق ما وتطبع كم عددًا زوجيًّا يوجد في ذلك النطاق. جرّب مع:
   - `range(5)`
@@ -80,7 +80,7 @@ print(mysum)
   - `range(-4,6,2)`
   - `range(5,6)`
 
-## Slide 6: **Strings and loops (السلاسل النصية والتكرار)**
+## Slide 6: **Strings and loops** (الشريحة 6: السلاسل النصية والتكرار)
 
 - شيفرة للتحقق من وجود الحرف `i` أو `u` في سلسلة نصية.
 - الطرق الثلاث تفعل الشيء نفسه:
@@ -104,17 +104,17 @@ for char in s:
         print("There is an i or u")
 ```
 
-## Slide 7: **Big idea (الفكرة الكبرى)**
+## Slide 7: **Big idea** (الشريحة 7: الفكرة الكبرى)
 
 تسلسل القيم في حلقة `for` ليس محدودًا بالأعداد.
 
-## Slide 8: **Robot cheerleaders (الروبوتات المشجّعة)**
+## Slide 8: **Robot cheerleaders** (الشريحة 8: cheerleaders الروبوتات)
 
 (ROBOT CHEERLEADERS)
 
 **ملاحظة المترجم:** محتوى هذه الشريحة صورة مصدرها غير معروف وجميع الحقوق محفوظة، وهي مستثناة من رخصة CC الخاصة بالمصدر؛ لذلك حُذفت الصورة ولم تُستعَض عنها.
 
-## Slide 9: **You try it! (جرّب بنفسك!)**
+## Slide 9: **You try it!** (الشريحة 9: جرّب بنفسك!)
 
 - افترض أنك أُعطيت سلسلة نصية من حروف صغيرة في المتغيّر `s`. عدّ كم **unique letter (حرفًا فريدًا)** يوجد في السلسلة. مثال: إذا كانت `s = "abca"` فتطبع شيفرتك 3.
 - **تلميح:**
@@ -122,7 +122,7 @@ for char in s:
   - تتبَّع المحارف التي رأيتها في متغيّر سلسلة نصية.
   - أضف محارف من `s` إلى متغيّر `seen` إذا لم تكن موجودة بالفعل في ذلك المتغيّر.
 
-## Slide 10: **Summary so far (ملخص ما مرّ حتى الآن)**
+## Slide 10: **Summary so far** (الشريحة 10: ملخص ما مرّ حتى الآن)
 
 - الكائنات لها أنواع.
 - التعابير تُقيَّم إلى قيمة واحدة، وتُربط باسم متغيّر.
@@ -132,15 +132,15 @@ for char in s:
   - تُنفَّذ الشيفرة تكرارًا ما دام شرط ما صحيحًا.
   - تُنفَّذ الشيفرة تكرارًا لكل القيم في تسلسل.
 
-## Slide 11: **That is all you need to implement algorithms (هذا كل ما تحتاجه لتنفيذ الخوارزميات)**
+## Slide 11: **That is all you need to implement algorithms** (الشريحة 11: هذا كل ما تحتاجه لتنفيذ الخوارزميات)
 
 (THAT IS ALL YOU NEED TO IMPLEMENT ALGORITHMS)
 
-## Slide 12: **Guess-and-check (التخمين والاختبار)**
+## Slide 12: **Guess-and-check** (الشريحة 12: التخمين والاختبار)
 
 (GUESS-and-CHECK)
 
-## Slide 13: **Guess-and-check, continued (التخمين والاختبار، تابع)**
+## Slide 13: **Guess-and-check, continued** (الشريحة 13: التخمين والاختبار)
 
 - تُسمَّى العملية بـ**exhaustive enumeration (التعداد الشامل)**.
 - ينطبق على مسألة يكون فيها:
@@ -163,27 +163,27 @@ Choose the next guess  (Be systematic)
       (back to guess)
 ```
 
-## Slide 14: **Guess-and-check: square root (التخمين والاختبار: الجذر التربيعي)**
+## Slide 14: **Guess-and-check: square root** (الشريحة 14: التخمين والاختبار — الجذر التربيعي)
 
 - الفكرة الأساسية:
   - معطى عدد صحيح، لنسمّه $x$، نريد أن نعرف إن كان هناك عدد صحيح آخر هو جذره التربيعي.
   - ابدأ بتخمين وتحقق إن كان الجواب الصحيح.
 - القيم المفحوصة في المخطط: 0، 1، 2، 3، 4، 5، 6، 7، 8، 9، 10.
 
-## Slide 15: **Guess-and-check: square root, continued (التخمين والاختبار: الجذر التربيعي، تابع)**
+## Slide 15: **Guess-and-check: square root, continued** (الشريحة 15: التخمين والاختبار — الجذر التربيعي)
 
 - الفكرة الأساسية نفسها:
   - ابدأ بتخمين وتحقق إن كان الجواب الصحيح.
   - لكي تكون **systematic (منهجيًّا)**، ابدأ بـ `guess = 0`، ثم 1، ثم 2، وهكذا.
 
-## Slide 16: **Guess-and-check: square root, continued (التخمين والاختبار: الجذر التربيعي، تابع)**
+## Slide 16: **Guess-and-check: square root, continued** (الشريحة 16: التخمين والاختبار — الجذر التربيعي)
 
 - الفكرة الأساسية نفسها.
 - إذا كان $x$ **perfect square (مربعًا كاملًا)**، فسنجد جذره في النهاية ويمكننا التوقف (انظر مربع التخمين).
 
 - مثال في المخطط: $x = 16$، والتخمينات من 0 إلى 10.
 
-## Slide 17: **Guess-and-check: square root, continued (التخمين والاختبار: الجذر التربيعي، تابع)**
+## Slide 17: **Guess-and-check: square root, continued** (الشريحة 17: التخمين والاختبار — الجذر التربيعي)
 
 - الفكرة الأساسية نفسها.
 - **ولكن ماذا لو لم يكن $x$ مربعًا كاملًا؟**
@@ -192,7 +192,7 @@ Choose the next guess  (Be systematic)
 
 - مثال في المخطط: $x = 517$، والتخمينات من 0 إلى 10.
 
-## Slide 18: **Guess-and-check: square root with while loop (التخمين والاختبار: الجذر التربيعي بحلقة while)**
+## Slide 18: **Guess-and-check: square root with while loop** (الشريحة 18: التخمين والاختبار — الجذر التربيعي بحلقة `while`)
 
 ```python
 guess = 0
@@ -205,7 +205,7 @@ else:
     print(x, "is not a perfect square")
 ```
 
-## Slide 19: **guess-and-check: square root, continued (التخمين والاختبار: الجذر التربيعي، تابع)**
+## Slide 19: **guess-and-check: square root, continued** (الشريحة 19: التخمين والاختبار — الجذر التربيعي)
 
 - هل يعمل هذا مع أي قيمة عددية صحيحة لـ $x$؟
 - ماذا لو كان $x$ سالبًا؟
@@ -214,7 +214,7 @@ else:
 
 - مثال في المخطط: $x = -2$، والتخمينات من -1 إلى 8.
 
-## Slide 20: **Guess-and-check: square root with while loop, continued (التخمين والاختبار: الجذر التربيعي بحلقة while، تابع)**
+## Slide 20: **Guess-and-check: square root with while loop, continued** (الشريحة 20: التخمين والاختبار — الجذر التربيعي بحلقة `while`)
 
 ```python
 guess = 0
@@ -232,11 +232,11 @@ if neg_flag:
     print("Just checking... did you mean", -x, "?")
 ```
 
-## Slide 21: **Big idea (الفكرة الكبرى)**
+## Slide 21: **Big idea** (الشريحة 21: الفكرة الكبرى)
 
 التخمين والاختبار لا يستطيع اختبار عدد لا نهائي من القيم. **عليك التوقف عند نقطة ما!**
 
-## Slide 22: **Guess-and-check compared: while loop (مقارنة التخمين والاختبار: حلقة while)**
+## Slide 22: **Guess-and-check compared: while loop** (الشريحة 22: مقارنة التخمين والاختبار)
 
 | الخطوة | `while` loop | `for` loop |
 |---|---|---|
@@ -248,13 +248,13 @@ if neg_flag:
 | — | — | لا يوجد حل (Did not find a solution) |
 | — | — | ما زالت هناك قيم (Still more vals in sequence) |
 
-## Slide 23: **You try it! (جرّب بنفسك!)**
+## Slide 23: **You try it!** (الشريحة 23: جرّب بنفسك!)
 
 - ضع عددًا كعدد سريّ (Secret Number).
 - اكتب برنامجًا يمرّ على كل الأعداد من 1 إلى 10 ويطبع القيمة السريّة إذا كانت في هذا النطاق. إن لم يُعثر عليها فلا يطبع شيئًا.
 - كيف يبدو البرنامج إن غيّرت الشرط إلى: إن لم يُعثر عليها، اطبع أنه لم يعثر عليها.
 
-## Slide 24: **You try it!, continued (جرّب بنفسك!، تابع)**
+## Slide 24: **You try it!, continued** (الشريحة 24: جرّب بنفسك!)
 
 - قارن بين الشيفرتين اللتين:
   - تضعان عددًا كعدد سريّ.
@@ -281,18 +281,18 @@ for i in range(1,11):
         print("yes, it's", i)
 ```
 
-## Slide 25: **Big idea (الفكرة الكبرى)**
+## Slide 25: **Big idea** (الشريحة 25: الفكرة الكبرى)
 
 يمكن استخدام **boolean values (القيم البوليانية)** كـ**signals (إشارات)** إلى أن شيئًا قد حدث. ونسمّيها **boolean flags (أعلامًا بوليانية)**.
 
-## Slide 26: **while loop or for loop? (حلقة while أم حلقة for؟)**
+## Slide 26: **while loop or for loop?** (الشريحة 26: `while` loop أم `for` loop؟)
 
 - رأينا أن الشيفرة تبدو أنظف عند المرور على تسلسلات من القيم (أي باستخدام حلقة `for`).
   - لا تضبط الـ **iterant (العنصر المُكرَّر)** بنفسك كما في حلقة `while`.
   - احتمال إدخال أخطاء أقل.
 - خذ مثالًا يستخدم حلقة `for` مع نطاق صريح من القيم.
 
-## Slide 27: **Guess-and-check: cube root, positive cubes (التخمين والاختبار: الجذر التكعيبي، المكعبات الموجبة)**
+## Slide 27: **Guess-and-check: cube root, positive cubes** (الشريحة 27: التخمين والاختبار — الجذر التكعيبي: مكعّبات موجبة)
 
 ```python
 cube = int(input("Enter an integer: "))
@@ -301,7 +301,7 @@ for guess in range(cube+1):
         print("Cube root of", cube, "is", guess)
 ```
 
-## Slide 28: **Guess-and-check: cube root, positive and negative cubes (التخمين والاختبار: الجذر التكعيبي، المكعبات الموجبة والسالبة)**
+## Slide 28: **Guess-and-check: cube root, positive and negative cubes** (الشريحة 28: التخمين والاختبار — الجذر التكعيبي: مكعّبات موجبة وسالبة)
 
 ```python
 cube = int(input("Enter an integer: "))
@@ -312,7 +312,7 @@ for guess in range(abs(cube)+1):
         print("Cube root of "+str(cube)+" is "+str(guess))
 ```
 
-## Slide 29: **Guess-and-check: cube root, just a little faster (التخمين والاختبار: الجذر التكعيبي، أسرع قليلًا)**
+## Slide 29: **Guess-and-check: cube root, just a little faster** (الشريحة 29: التخمين والاختبار — الجذر التكعيبي: أسرع قليلًا)
 
 ```python
 cube = int(input("Enter an integer: "))
@@ -327,7 +327,7 @@ else:
     print("Cube root of "+str(cube)+" is "+str(guess))
 ```
 
-## Slide 30: **Another example (مثال آخر)**
+## Slide 30: **Another example** (الشريحة 30: مثال آخر)
 
 - تذكّر **word problems (مسائل الكلمات)** من طفولتك؟
 - مثال:
@@ -338,7 +338,7 @@ else:
   - كم باعت أليزا؟
 - يمكن حلّها جبريًّا، لكن يمكننا أيضًا استخدام التخمين والاختبار.
 
-## Slide 31: **Guess-and-check with word problems (التخمين والاختبار مع المسائل الكلامية)**
+## Slide 31: **Guess-and-check with word problems** (الشريحة 31: التخمين والاختبار مع مسائل الكلمات)
 
 ```python
 for alyssa in range(11):
@@ -353,7 +353,7 @@ for alyssa in range(11):
                 print(f"Cindy sold {cindy} tickets")
 ```
 
-## Slide 32: **Example with bigger numbers (مثال بأعداد أكبر)**
+## Slide 32: **Example with bigger numbers** (الشريحة 32: مثال بأعداد أكبر)
 
 - مع أعداد أكبر، يصبح تداخل الحلقات بطيئًا!
 - مثال:
@@ -365,7 +365,7 @@ for alyssa in range(11):
 - الشيفرة السابقة لن تنتهي في وقت معقول.
 - بدلًا من ذلك، مرّ على متغيّر واحد وكتّب المعادلات مباشرة.
 
-## Slide 33: **More efficient solution (حل أكثر كفاءة)**
+## Slide 33: **More efficient solution** (الشريحة 33: حل أكثر كفاءة)
 
 ```python
 for alyssa in range(1001):
@@ -377,20 +377,20 @@ for alyssa in range(1001):
         print("Cindy sold " + str(cindy) + " tickets")
 ```
 
-## Slide 34: **Big idea (الفكرة الكبرى)**
+## Slide 34: **Big idea** (الشريحة 34: الفكرة الكبرى)
 
 يمكنك تطبيق الـ **computation (الحوسبة)** على مسائل كثيرة!
 
-## Slide 35: **Binary numbers (الأعداد الثنائية)**
+## Slide 35: **Binary numbers** (الشريحة 35: الأعداد الثنائية)
 
 (BINARY NUMBERS)
 
-## Slide 36: **Numbers in Python (الأعداد في بايثون)**
+## Slide 36: **Numbers in Python** (الشريحة 36: الأعداد في بايثون)
 
 - `int`: **integers (أعداد صحيحة)**، مثل التي تعلّمتها في المدرسة الابتدائية.
 - `float`: **floats (أعداد حقيقية)**، مثل التي تعلّمتها في المرحلة الإعدادية.
 
-## Slide 37: **Our motivation (دافعنا، احتفظ بهذا في ذهنك)**
+## Slide 37: **Our motivation** (الشريحة 37: دافعنا — احتفظ بهذا في ذهنك للشرائح القليلة التالية)
 
 ```python
 x = 0
@@ -400,11 +400,11 @@ print(x == 1)
 print(x, '==', 10*0.1)
 ```
 
-## Slide 38: **Big idea (الفكرة الكبرى)**
+## Slide 38: **Big idea** (الشريحة 38: الفكرة الكبرى)
 
 العمليات على بعض الـ **floats (الأعداد العشرية)** تُدخل خطأً صغيرًا جدًّا. والخطأ الصغير قد يكون له أثر كبير إذا أُجريت العمليات مرات عديدة!
 
-## Slide 39: **A closer look at floats (نظرة أقرب على الأعداد العشرية)**
+## Slide 39: **A closer look at floats** (الشريحة 39: نظرة أقرب على الأعداد العشرية)
 
 - بايثون (وكل لغة برمجة أخرى) تستخدم **floating point (الفاصلة العائمة)** لتقريب الأعداد الحقيقية.
 - مصطلح الـ floating point يشير إلى الطريقة التي تُخزَّن بها هذه الأعداد في الحاسوب.
@@ -412,7 +412,7 @@ print(x, '==', 10*0.1)
 - **لكنه يهمّنا نحن!**
 - لنرَ لماذا…
 
-## Slide 40: **Floating point representation (تمثيل الفاصلة العائمة)**
+## Slide 40: **Floating point representation** (الشريحة 40: تمثيل الفاصلة العائمة)
 
 - يعتمد على عتاد الحاسوب، لا على تنفيذ لغة البرمجة.
 - أشياء أساسية يجب فهمها:
@@ -421,7 +421,7 @@ print(x, '==', 10*0.1)
   - و`0.1` يمثّل العدد الكسري $1/10$.
 - هذا يسبّب **cognitive dissonance (تنافرًا معرفيًّا)** — وسيؤثّر في كيفية كتابة شيفرتنا.
 
-## Slide 41: **Why binary? Hardware implementation (لماذا الثنائية؟ التنفيذ العتادي)**
+## Slide 41: **Why binary? Hardware implementation** (الشريحة 41: لماذا الثنائية؟ — التنفيذ العتادي)
 
 - سهلة التنفيذ في العتاد: ابنِ مكوّنات يمكن أن تكون في حالة واحدة من حالتين.
 - عتاد الحاسوب مبنيّ حول طرق تستطيع تخزين المعلومات بكفاءة كـ 0 أو 1 وإجراء عمليات حسابية بهذا التمثيل.
@@ -429,7 +429,7 @@ print(x, '==', 10*0.1)
   - الـ **magnetic spin (الدوران المغناطيسي)** «لأعلى» أو «لأسفل».
 - مناسبة للعمليات الحسابية على الأعداد الصحيحة، لكن ماذا عن الـ floats؟
 
-## Slide 42: **Binary numbers (الأعداد الثنائية)**
+## Slide 42: **Binary numbers** (الشريحة 42: الأعداد الثنائية)
 
 - التمثيل في الأساس 10 لعدد صحيح:
   - مجموع لقوى 10، مضروبة في أعداد صحيحة من 0 إلى 9.
@@ -443,7 +443,7 @@ $$1507_{10} = 1\times2^{10} + 1\times2^8 + 1\times2^7 + 1\times2^6 + 1\times2^5 
 $$= 1024 + 256 + 128 + 64 + 32 + 2 + 1$$
 $$= 10111100011_2$$
 
-## Slide 43: **Converting a decimal integer to binary (تحويل عدد صحيح عشري إلى ثنائي)**
+## Slide 43: **Converting a decimal integer to binary** (الشريحة 43: تحويل عدد صحيح عشري إلى ثنائي)
 
 - ندخل الأعداد بالنظام العشري، والحاسوب يحتاج إلى تحويلها إلى النظام الثنائي.
 - خذ مثال $x = 19_{10} = 1\times2^4 + 0\times2^3 + 0\times2^2 + 1\times2^1 + 1\times2^0 = 10011_2$.
@@ -453,7 +453,7 @@ $$= 10111100011_2$$
 - واصل القسومات المتتالية؛ الآن يعطي الباقي البت التالي، وهكذا.
 - لنحوّل إلى الصورة الثنائية.
 
-## Slide 44: **Doing this in Python for positive numbers (تنفيذ ذلك في بايثون للأعداد الموجبة)**
+## Slide 44: **Doing this in Python for positive numbers** (الشريحة 44: تنفيذ ذلك في بايثون للأعداد الموجبة)
 
 ```python
 result = ''
@@ -466,7 +466,7 @@ while num > 0:
 
 - رابط Python Tutor.
 
-## Slide 45: **Doing this in Python and handling negative numbers (تنفيذ ذلك في بايثون ومعالجة الأعداد السالبة)**
+## Slide 45: **Doing this in Python and handling negative numbers** (الشريحة 45: تنفيذ ذلك في بايثون مع معالجة الأعداد السالبة)
 
 ```python
 if num < 0:
@@ -487,7 +487,7 @@ if is_neg:
     result = '-' + result
 ```
 
-## Slide 46: **Summary (ملخص)**
+## Slide 46: **Summary** (الشريحة 46: ملخص)
 
 - الحلقات يمكنها المرور على أي تسلسل من القيم:
   - `range` للأعداد.
@@ -498,7 +498,7 @@ if is_neg:
   - التحويل إلى الثنائي سيساعدنا على فهم كيف تُخزَّن الأعداد العشرية.
   - وهذا مهم للخوارزمية التالية التي سنراها.
 
-## Slide 47: **MIT OpenCourseWare (بيانات النشر)**
+## Slide 47: **MIT OpenCourseWare** (الشريحة 47: بيانات MIT OpenCourseWare)
 
 MIT OpenCourseWare — https://ocw.mit.edu
 
