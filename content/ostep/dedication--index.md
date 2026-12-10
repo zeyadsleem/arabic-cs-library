@@ -4,6 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# الإهداء
+# Dedication (الإهداء)
 
 إلى ڤيدات س. أرپاتشي، مصدر إلهام لا ينضب.
