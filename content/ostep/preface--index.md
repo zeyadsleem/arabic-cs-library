@@ -1,5 +1,5 @@
 ---
-title: "تمهيد"
+title: "Preface (تمهيد)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---

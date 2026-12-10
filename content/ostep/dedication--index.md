@@ -1,5 +1,5 @@
 ---
-title: "الإهداء"
+title: "Dedication (الإهداء)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
