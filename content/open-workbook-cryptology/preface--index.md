@@ -4,7 +4,7 @@ lang: ar
 source: https://www.poritz.net/jonathan/share/owoc/
 ---
 
-# تصدير
+# Preface (تصدير)
 
 **Jonathan A. Poritz**
 

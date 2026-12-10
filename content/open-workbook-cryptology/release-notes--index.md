@@ -4,7 +4,7 @@ lang: ar
 source: https://www.poritz.net/jonathan/share/owoc/
 ---
 
-# ملاحظات الإصدار
+# Release Notes (ملاحظات الإصدار)
 
 **Jonathan A. Poritz**
 
