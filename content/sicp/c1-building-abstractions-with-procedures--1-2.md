@@ -1,5 +1,5 @@
 ---
-title: "1.2 الإجراءات والعمليات التي تولّدها"
+title: "1.2 Procedures and the Processes They Generate (الإجراءات والعمليات التي تولّدها)"
 lang: ar
 ---
 
