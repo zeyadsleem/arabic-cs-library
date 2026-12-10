@@ -214,6 +214,12 @@
       "firstSection": "15.3"
     },
     {
+      "en": "broadcast",
+      "ar": "البثّ",
+      "firstPage": "threads-monitors--index",
+      "firstSection": "D.6"
+    },
+    {
       "en": "buddy allocation",
       "ar": "التخصيص الرفيقي",
       "firstPage": "vm-freespace--index",
@@ -350,6 +356,12 @@
       "ar": "جدول تجزئة متزامن",
       "firstPage": "threads-locks-usage--index",
       "firstSection": "29.4"
+    },
+    {
+      "en": "concurrent programming",
+      "ar": "البرمجة المتزامنة",
+      "firstPage": "threads-monitors--index",
+      "firstSection": "D"
     },
     {
       "en": "condition variable",
@@ -802,6 +814,12 @@
       "firstSection": "4.3"
     },
     {
+      "en": "Hoare semantics",
+      "ar": "دلالات هور",
+      "firstPage": "threads-monitors--index",
+      "firstSection": "D.2"
+    },
+    {
       "en": "hypervisor",
       "ar": "المراقب الفائق",
       "firstPage": "vmm-intro--index",
@@ -1090,6 +1108,12 @@
       "firstSection": "23.2"
     },
     {
+      "en": "Mesa semantics",
+      "ar": "دلالات Mesa",
+      "firstPage": "threads-monitors--index",
+      "firstSection": "D.4"
+    },
+    {
       "en": "metadata journaling",
       "ar": "تسجيل البيانات الوصفية",
       "firstPage": "file-journaling--index",
@@ -1118,6 +1142,12 @@
       "ar": "قائمة الانتظار متعددة المستويات",
       "firstPage": "cpu-sched-mlfq--index",
       "firstSection": "8.1"
+    },
+    {
+      "en": "monitor",
+      "ar": "المراقب",
+      "firstPage": "threads-monitors--index",
+      "firstSection": "D"
     },
     {
       "en": "mount",
@@ -1209,6 +1239,12 @@
       "ar": "غير الاستباقية",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.4"
+    },
+    {
+      "en": "object-oriented programming",
+      "ar": "البرمجة كائنية التوجّه",
+      "firstPage": "threads-monitors--index",
+      "firstSection": "D"
     },
     {
       "en": "offset",
@@ -2091,6 +2127,12 @@
       "ar": "الخيوط",
       "firstPage": "preface--index",
       "firstSection": "preface"
+    },
+    {
+      "en": "thundering herd",
+      "ar": "القطيع الهادر",
+      "firstPage": "threads-monitors--index",
+      "firstSection": "D.6"
     },
     {
       "en": "ticket",
