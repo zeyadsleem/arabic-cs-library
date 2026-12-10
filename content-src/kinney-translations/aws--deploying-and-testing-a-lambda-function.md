@@ -31,7 +31,7 @@ cd ..
 
 ### The Bundle Size Problem (مشكلة حجم الحزمة)
 
-يعمل نهج `tsc` + zip مع المعالجات البسيطة التي بلا اعتمادات وقت تشغيل. لكن بمجرد أن تستورد AWS SDK — `@aws-sdk/client-dynamodb` أو `@aws-sdk/lib-dynamodb` أو `@aws-sdk/client-ssm` — ينتفخ ملف zip إلى **37 MB** لأن `tsc` ينسخ كل ملف ولا يمكنه **tree-shaking (إزالة الشيفرة غير المستخدمة)**.
+يعمل نهج `tsc` + zip مع المعالجات البسيطة التي بلا اعتمادات وقت تشغيل. لكن بمجرد أن تستورد AWS SDK — `@aws-sdk/client-dynamodb` أو `@aws-sdk/lib-dynamodb` أو `@aws-sdk/client-ssm` — ينتفخ ملف zip إلى **37 MB** لأن `tsc` ينسخ كل ملف ولا يستطيع أن **tree-shake (يزيل)** الشيفرة غير المستخدمة.
 
 الإصلاح هو **esbuild**. فهو يغلّف معالجك في ملف واحد، ويزيل الشيفرة الميتة، والأهم أنه يتيح لك وسم AWS SDK على أنه *خارجي* (external) كي لا يُضمّن في الحزمة إطلاقًا. فوقت تشغيل Lambda `nodejs22.x` يتضمن AWS SDK v3 بالفعل، لذا يمكن لمعالجك أن يستدعي `require('@aws-sdk/client-dynamodb')` في وقت التشغيل دون شحنه.
 
@@ -340,7 +340,7 @@ console.log(JSON.parse(body));
 
 **zip يحتوي الدليل بدلًا من المحتويات.** إذا شغّلت `zip -r function.zip dist/`، فسيحتوي zip على مجلد `dist/`، وستبحث Lambda عن `dist/handler.handler` بدلًا من `handler.handler`. انتقل دائمًا بـ `cd` إلى الدليل وغلّف المحتويات.
 
-**الدور لم ينتشر.** إذا فشل `create-function` برسالة «The role defined for the function cannot be assumed by Lambda»، فانتظر 10–15 ثانية وحاول مرة أخرى. فانتشار دور IAM يخضع لـ **eventual consistency (الاتساق في النهاية)**.
+**الدور لم ينتشر.** إذا فشل `create-function` برسالة «The role defined for the function cannot be assumed by Lambda»، فانتظر 10–15 ثانية وحاول مرة أخرى. فانتشار دور IAM **eventually consistent (متسق في النهاية)**.
 
 دالتك منشورة ويمكنك استدعاؤها مباشرة. لكن الاستدعاء المباشر ليس طريقة استدعاء واجهة أمامية لواجهة API. فأنت تحتاج إلى نقطة نهاية HTTP. وقبل أن تصل إلى قسم API Gateway، ثمة موضوعان آخران عن Lambda يجب تغطيتهما: **environment variables (متغيّرات البيئة)**، للإعدادات التي لا ينبغي تضمينها مباشرة، و**cold starts (البدايات الباردة)**، وهي خاصية الأداء الأهم لزمن استجابة API.
 
