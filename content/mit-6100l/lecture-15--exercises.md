@@ -49,7 +49,7 @@ print(recur_power(2,5)  # prints 32
 
 لديك عدد غير محدود من محاولات التسليم المتبقية.
 
-## إليك الحل الذي كتبناه
+## **Here is the solution we wrote (إليك الحل الذي كتبناه)**
 
 ```python
 def recur_power(base, exp):
@@ -58,6 +58,6 @@ def recur_power(base, exp):
     return base * recur_power(base, exp - 1)
 ```
 
-## إشعار المصدر الختامي
+## **Closing source notice (إشعار المصدر الختامي)**
 
 MIT OpenCourseWare — <https://ocw.mit.edu>. مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022. لمعلومات الاستشهاد بهذه المواد وشروط الاستخدام: <https://ocw.mit.edu/terms>.

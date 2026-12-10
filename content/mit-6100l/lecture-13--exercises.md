@@ -14,7 +14,7 @@ title: "المحاضرة 13: تمرين أطوال السلاسل النصية �
 
 المادة الأصلية: **Ana Bell (آنا بيل)، MIT OpenCourseWare، Massachusetts Institute of Technology**، [6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022 (Fall 2022)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/)، برخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). هذه ترجمة وتكييف عربي **غير رسمي وغير تجاري**، لا تأييد ولا اعتماد له من MIT؛ تُشارك الترجمة بالمثل بالرخصة نفسها مع النسبة. لا صور مستبعدة من البيان هنا.
 
-## الصفحة 1 — السؤال 1 من 1
+## **Page 1: question 1 of 1 (الصفحة 1)**
 
 الموعد النهائي للأسئلة أدناه: **الأربعاء 26 أكتوبر 2022، الساعة 03:00:00 مساءً**. هذا موعد تاريخي كما في المصدر، وليس تكليفًا حاليًا.
 
@@ -55,7 +55,7 @@ print(sum_str_lengths(["abcd", [3, "fg"]]))    # raises ValueError
 
 **بقي لديك عدد غير محدود من محاولات التسليم.** هذه عبارة واجهة التسليم في الأصل.
 
-## الصفحة 2 — هذا هو الحل الذي كتبناه
+## **Page 2: this is the solution we wrote (الصفحة 2)**
 
 الحل الرسمي كاملًا، دون تغيير أسماء المتغيرات أو الاختبارات أو الاستثناءات. استُعيدت إزاحات الأسطر من تخطيط PDF؛ لأن المسافات في استخراج النص ليست ملف Python أصليًا، لا يُدّعى التطابق البايتّي مع PDF نفسه.
 
@@ -76,7 +76,7 @@ def sum_str_lengths(L):
     return total
 ```
 
-## الصفحة 3 — بيانات النشر الأصلية
+## **Page 3: the original publication data (الصفحة 3)**
 
 MIT OpenCourseWare — <https://ocw.mit.edu>
 

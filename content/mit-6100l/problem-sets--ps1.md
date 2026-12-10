@@ -283,7 +283,7 @@ Steps in bisection search: 0
 
 اختيار ملف؛ لم يُختَر ملف؛ إرسال. عدد التسليمات المتبقية غير محدود.
 
-## المصدر والنَّسب والترخيص
+## **Source, attribution and licence (المصدر والنَّسب والترخيص)**
 
 ترجمة عربية كاملة لتعليمات [PS 1 الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ps1_pdf/)، من `extracted/mit6_100l_f22_ps1.layout.txt`. [حزمة الكود الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ps1_code_zip/). بقيت أمثلة الإدخال والإخراج وأسماء الملفات والمتغيرات كما في المصدر، مع شرح عربي. المواعيد تاريخية، ولم تُنسخ الحزمة إلى الملفات العامة.
 

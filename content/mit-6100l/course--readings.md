@@ -39,7 +39,7 @@ lang: ar
 | 25 | الفصل 13 |
 | 26 | القسم 12.3؛ الفصل 17 |
 
-## المصدر والنَّسب والترخيص
+## **Source, attribution and licence (المصدر والنَّسب والترخيص)**
 
 المصدر: [القراءات الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/readings/)، `extracted/pages/readings/index.txt`. هذه ترجمة عربية للصفحة مع ملاحظة توضيحية من المترجم بشأن الحقوق.
 

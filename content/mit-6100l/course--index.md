@@ -4,7 +4,7 @@ lang: ar
 ---
 
 # **Introduction to Computer Science and Programming Using Python (مقدمة إلى علوم الحاسوب والبرمجة باستخدام بايثون)**
-## بيانات المقرر
+## **Course data (بيانات المقرر)**
 
 | البيان | القيمة |
 | --- | --- |
@@ -51,7 +51,7 @@ lang: ar
 | إكمال **finger exercises (تمارين الإصبع)** الإلزامية | 10% |
 | **microquizzes (الاختبارات المصغرة)**، أفضل 7 اختبارات من أصل 10 | 45% |
 
-## المصدر والنَّسب والترخيص
+## **Source, attribution and licence (المصدر والنَّسب والترخيص)**
 
 ترجمة عربية لصفحة [**Syllabus (المنهج)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/syllabus/)، مع إضافة جدول البيانات وملاحظة حدود ترخيص الكتاب من المترجم. المصدر المؤرشف: `extracted/pages/syllabus/index.txt` وبيانات `manifest.json`.
 

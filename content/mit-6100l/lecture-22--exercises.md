@@ -40,7 +40,7 @@ title: "تمارين المحاضرة 22 وحلولها: أوه الكبرى و�
 
 **الحل المنشور:** $\Theta(1)$.
 
-## صفحة النسبة في الأصل
+## **Attribution page in the source (صفحة النسبة في الأصل)**
 
 MIT OpenCourseWare — <https://ocw.mit.edu>.
 

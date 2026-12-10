@@ -197,7 +197,7 @@ lang: ar
 
 واجهة المصدر: «اختيار ملف» (Select File)، «لم يُختَر ملف» (No file selected)، «إرسال» (Submit). لديك عدد غير محدود من التسليمات المتبقية.
 
-## المصدر والنَّسب والترخيص
+## **Source, attribution and licence (المصدر والنَّسب والترخيص)**
 
 المصادر: [قائمة مجموعات المسائل الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/lists/problem-sets/)، [PS 0](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ps0_pdf/)، و[حزمة PS 0 الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ps0_code_zip/). المدخل المؤرشف: `extracted/mit6_100l_f22_ps0.layout.txt`، ووصف مجموعات المسائل من `extracted/pages/materials-by-type/index.txt`. ترجمة عربية للتعليمات كاملة؛ لم تُنسخ الحزم الأصلية إلى الملفات العامة.
 

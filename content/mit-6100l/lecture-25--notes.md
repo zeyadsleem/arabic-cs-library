@@ -652,7 +652,7 @@ Fall 2022
 For information about citing these materials or our Terms of Use, visit: https://ocw.mit.edu/terms.
 ```
 
-## ملف الشيفرة الكامل (lec25.py)
+## **The full code file, lec25.py (ملف الشيفرة الكامل)**
 
 هذا ملف الشيفرة الكامل كما نشرته MIT ضمن حزمة المحاضرة، منقولًا حرفيًا دون تغيير.
 
