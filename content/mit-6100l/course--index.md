@@ -40,7 +40,7 @@ lang: ar
 ## **Textbook (الكتاب الدراسي)**
 الـ textbook هو كتاب **John Guttag (جون غوتاغ)**، *Introduction to Computation and Programming Using Python, Third Edition, with Application to Computational Modeling and Understanding Data*، الصادر عن MIT Press. عنوانه بالعربية: «مقدمة إلى الحوسبة والبرمجة باستخدام بايثون، الطبعة الثالثة، مع تطبيقات على النمذجة الحاسوبية وفهم البيانات». الرقم الدولي المعياري للكتاب (ISBN): `9780262542364`.
 
-[شراء الكتاب من MIT Press](https://mitpress.mit.edu/9780262542364/introduction-to-computation-and-programming-using-python/). يسير الكتاب ومحاضرات المقرر بالتوازي، وإن كان الكتاب يقدم تفاصيل أكثر عن بعض الموضوعات. وهو متاح في نسخة ورقية وأخرى إلكترونية. راجع [أكواد **Code and Errata (الكتاب وتصويباته)**](https://github.com/guttag/Intro-to-Computation-and-Programming).
+[شراء الكتاب من MIT Press](https://mitpress.mit.edu/9780262542364/introduction-to-computation-and-programming-using-python/). يسير الكتاب ومحاضرات المقرر بالتوازي، وإن كان الكتاب يقدم تفاصيل أكثر عن بعض الموضوعات. وهو متاح في نسخة ورقية وأخرى إلكترونية. راجع [أكواد **code and errata (الكتاب وتصويباته)**](https://github.com/guttag/Intro-to-Computation-and-Programming).
 
 **ملاحظة المترجم:** هذه إحالة ببليوغرافية فقط؛ لا تتضمن الترجمة نسخًا من الكتاب أو أكواده الخارجية، ولا يفترض ترخيص المقرر شمولها.
 
