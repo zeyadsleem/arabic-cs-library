@@ -1,9 +1,9 @@
 ---
-title: "المراجع"
+title: "References (المراجع)"
 lang: ar
 ---
 
-## المراجع
+## References (المراجع)
 
 هانس-جوزيف بوهم. 2005. «Threads Cannot Be Implemented as a Library». *ACM PLDI Conference*. {#ref-boehm04}
 

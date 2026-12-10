@@ -1,5 +1,5 @@
 ---
-title: "التعامل مع الطوابع الزمنية"
+title: "Working with Timestamps (التعامل مع الطوابع الزمنية)"
 lang: ar
 source: https://pgexercises.com/questions/date/
 ---
@@ -8,7 +8,7 @@ source: https://pgexercises.com/questions/date/
 
 وقبل البدء في هذه الفئة، يجدر على الأرجح إلقاء نظرة على [صفحة الوثائق](http://www.postgresql.org/docs/current/static/functions-datetime.html) الخاصة بـ PostgreSQL عن دوال التاريخ والوقت. وقد تريد أيضًا إكمال فئة الدوال التجميعية (aggregate functions)، لأننا سنستخدم بعض تلك الإمكانات في هذا القسم.
 
-## 1. إنتاج طابع زمني (timestamp) للساعة 1 صباحًا في 31 أغسطس 2012
+## 1. Produce a timestamp for 1 a.m. on the 31st of August 2012 (إنتاج طابع زمني للساعة 1 صباحًا في 31 أغسطس 2012)
 
 **السؤال**
 
@@ -43,7 +43,7 @@ select cast('2012-08-31 01:00:00' as timestamp);
 
 **تلميح:** هناك طرق كثيرة لفعل ذلك، لكن الأسهل على الأرجح هو النظر إلى الكلمة المفتاحية TIMESTAMP.
 
-## 2. طرح الطوابع الزمنية من بعضها
+## 2. Subtract timestamps from each other (طرح الطوابع الزمنية من بعضها)
 
 **السؤال**
 
@@ -69,7 +69,7 @@ select timestamp '2012-08-31 01:00:00' - timestamp '2012-07-30 01:00:00' as inte
 
 **تلميح:** يمكنك استخدام الرمز '-' على الطوابع الزمنية
 
-## 3. توليد قائمة بكل التواريخ في أكتوبر 2012
+## 3. Generate a list of all the dates in October 2012 (توليد قائمة بكل التواريخ في أكتوبر 2012)
 
 **السؤال**
 
@@ -123,7 +123,7 @@ select generate_series(timestamp '2012-10-01', timestamp '2012-10-31', interval 
 
 **تلميح:** ألقِ نظرة على دالة GENERATE_SERIES في Postgres
 
-## 4. الحصول على يوم الشهر من طابع زمني
+## 4. Get the day of the month from a timestamp (الحصول على يوم الشهر من طابع زمني)
 
 **السؤال**
 
@@ -145,7 +145,7 @@ select extract(day from timestamp '2012-08-31');
 
 **تلميح:** أسهل طريقة لفعل ذلك هي دالة EXTRACT.
 
-## 5. حساب عدد الثواني بين طابعين زمنيين
+## 5. Work out the number of seconds between timestamps (حساب عدد الثواني بين طابعين زمنيين)
 
 **السؤال**
 
@@ -180,7 +180,7 @@ select 	extract(day from ts.int)*60*60*24 +
 
 **تلميح:** يمكنك فعل ذلك باستخراج الـ epoch من الفترة بين طابعين زمنيين.
 
-## 6. حساب عدد الأيام في كل شهر من أشهر 2012
+## 6. Work out the number of days in each month of 2012 (حساب عدد الأيام في كل شهر من أشهر 2012)
 
 **السؤال**
 
@@ -221,7 +221,7 @@ order by month;
 
 **تلميح:** طرح طابعين زمنيين سيعطيك الفترة التي تبحث عنها. ويمكنك استخدام دالة EXTRACT للحصول على الشهر من طابع زمني.
 
-## 7. حساب عدد الأيام المتبقية في الشهر
+## 7. Work out the number of days remaining in the month (حساب عدد الأيام المتبقية في الشهر)
 
 **السؤال**
 
@@ -247,7 +247,7 @@ select (date_trunc('month',ts.testts) + interval '1 month')
 
 **تلميح:** ألقِ نظرة على دالة DATE_TRUNC
 
-## 8. حساب وقت انتهاء الحجوزات
+## 8. Work out the end time of bookings (حساب وقت انتهاء الحجوزات)
 
 **السؤال**
 
@@ -283,7 +283,7 @@ select starttime, starttime + slots*(interval '30 minutes') endtime
 
 **تلميح:** يمكنك ضرب فترة بعدد الشرائح في الحجز.
 
-## 9. إرجاع عدد الحجوزات لكل شهر
+## 9. Return a count of bookings for each month (إرجاع عدد الحجوزات لكل شهر)
 
 **السؤال**
 
@@ -311,7 +311,7 @@ select date_trunc('month', starttime) as month, count(*)
 
 **تلميح:** ستحتاج على الأرجح إلى دالة date_trunc مرة أخرى.
 
-## 10. حساب نسبة الاستغلال لكل مرفق بحسب الشهر
+## 10. Work out the utilisation percentage for each facility by month (حساب نسبة الاستغلال لكل مرفق بحسب الشهر)
 
 **السؤال**
 

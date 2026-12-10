@@ -32,7 +32,7 @@ title: "الجلسة التطبيقية 2: النصوص، والتكرار"
 - التسليم المرحلي في منتصف مجموعة المسائل PS1 مستحقّ الأربعاء المقبل.
 - تمارين الإصبع قبل كلّ محاضرة.
 
-## **Lecture 2 recap: strings, input/output and branching (مراجعة المحاضرة 2)**
+## **Lecture 2 recap: strings, input/output and branching** (مراجعة المحاضرة 2: النصوص، والإدخال/الإخراج، والتفريع)
 
 ### **Strings (النصوص)**
 
@@ -106,7 +106,7 @@ else:
     print("x is neither 2 or 3")
 ```
 
-## **Lecture 3 recap: loops and iteration (مراجعة المحاضرة 3)**
+## **Lecture 3 recap: loops and iteration** (مراجعة المحاضرة 3: الحلقات وطرق التكرار)
 
 ### **Looping Mechanisms (آليات التكرار)**
 

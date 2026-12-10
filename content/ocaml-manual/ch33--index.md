@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 33 The str library: regular expressions and string processing (مكتبة str: التعابير النمطية ومعالجة السلاسل)
+# 33 The str library: regular expressions and string processing (الفصل 33: مكتبة str: التعابير النمطية ومعالجة السلاسل)
 
 توفّر مكتبة `str` دوال عالية المستوى لمعالجة السلاسل، بعضها قائم على التعابير النمطية. والغرض منها دعم نوع معالجة الملفات الذي يُجرى عادةً بلغات البرمجة النصية مثل `awk` أو `perl` أو `sed`.
 

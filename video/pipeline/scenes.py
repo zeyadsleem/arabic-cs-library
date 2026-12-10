@@ -29,6 +29,30 @@ def esc(text: str) -> str:
     return _html.escape(text, quote=False)
 
 
+# "-" and ">" belong inside a run: splitting "scheme->number" at the
+# arrow leaves the arrow itself in the Arabic run, where RTL reorders it
+# and the card reads "scheme<-number".
+LATIN_RUN = re.compile(r"([A-Za-z][A-Za-z0-9_().\[\]\->!?+*/=%#@:]*)")
+
+
+def esc_mixed(text: str) -> str:
+    """Arabic with a Latin token inside it reorders the brackets in RTL, so
+    "نداء النظام fork()" renders as ")fork(". Isolate every Latin run in a
+    bidi span so it keeps its own direction.
+
+    Escape each piece of the raw text, never the whole string first: escaping
+    turns "scheme->number" into "scheme-&gt;number", and isolating Latin runs
+    afterwards cuts the entity in half, so the card showed "number;gt&-scheme".
+    """
+    out, pos = [], 0
+    for m in LATIN_RUN.finditer(text):
+        out.append(esc(text[pos:m.start()]))
+        out.append(f'<bdi dir="ltr">{esc(m.group(0))}</bdi>')
+        pos = m.end()
+    out.append(esc(text[pos:]))
+    return "".join(out)
+
+
 def rail(chapters, current: int) -> str:
     out = ['<div class="rail"><div class="label">الفصول</div><div class="bar"></div>']
     for i, title in enumerate(chapters, start=1):
@@ -45,7 +69,7 @@ def rail(chapters, current: int) -> str:
 def items_html(items, font_px=34, pad_px=22) -> str:
     rows = "".join(
         f'<div class="it" style="padding:{pad_px}px 0"><div class="n">{i:02d}</div>'
-        f'<div class="t">{esc(item)}</div></div>'
+        f'<div class="t">{esc_mixed(item)}</div></div>'
         for i, item in enumerate(items, start=1)
     )
     return f'<div class="items" style="font-size:{font_px}px">{rows}</div>'
@@ -130,7 +154,7 @@ def section(scene: dict) -> str:
 <div class="cbody">
   <div class="kicker"><div class="eyebrow rubric">{esc(kicker_html(scene))}</div><div class="line"></div></div>
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
-  <h1 style="font-size:{title_px}px">{esc(scene["title"])}</h1>
+  <h1 style="font-size:{title_px}px">{esc_mixed(scene["title"])}</h1>
   <div class="late">
     {items_html(scene.get("items", []), scene.get("item_px", 34), scene.get("item_pad", 22))}
     {code_html(scene.get("code"), scene.get("code_caption"))}

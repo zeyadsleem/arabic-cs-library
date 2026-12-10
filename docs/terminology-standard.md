@@ -17,6 +17,16 @@ Read this page before touching any course. It is written so that two people (or 
 
    This is library-wide and it has no exceptions: a heading is always `English (عربي)` with the English term first, never Arabic alone. The same holds for video titles and running heads, because they are headings a reader sees rather than prose. `ostep` already conforms. SICP did not, and the gap showed up on a rendered video before anyone caught it in the source.
 
+**Rule 2 is for generated pages, where the library wrote the prose.** On an
+authored Arabic page the pass is the first-appearance gloss and nothing else: the
+Arabic stays exactly as the author wrote it, later mentions included. Swapping a
+later mention for the English term on an authored page forces الـ onto nouns whose
+case and definiteness come from the sentence around them, and across a course of
+tens of thousands of lines that is where a mechanical pass destroys the writing
+instead of translating it. `ocaml-cs3110` is the case that made this clear: its
+pages are authored Arabic prose, and a pass that replaces later mentions ends up
+rewriting sentences the author wrote correctly.
+
 ## How الـ attaches
 
 Arabic marks definiteness with the article. Attach it to the English word with a tatweel, no space:
@@ -89,7 +99,9 @@ grep -n "rmSync(" scripts/build-<course>.mjs
 
 Known generated courses, as of this writing (each has `scripts/build-<course>.mjs` writing `content/<course>/` and wiping it):
 
-`backend-first-principles`, `better-auth`, `go-production`, `hono`, `kinney`, `mooc`, `tanstack`
+`backend-first-principles`, `better-auth`, `go-production`, `go-tasker`, `hono`, `kinney`, `mooc`, `tanstack`
+
+`go-tasker`'s builder rewrites every page it publishes without deleting the directory first, so a hand edit to `content/go-tasker/` survives until the next build overwrites that page and then silently disappears; edit `content-src/go-tasker-translations/` and rebuild, the same as the rest.
 
 For those, the Arabic page you convert is the one under `content-src/` (for kinney: `content-src/kinney-translations/<key>.md`), then run the course's generator and commit what it produces. SICP is authored: `content/sicp/*.md` is edited directly, and `node scripts/build-content.mjs` regenerates the section JSON from it.
 
@@ -121,6 +133,14 @@ A pull request that conflicts with `main` gets no checks at all. GitHub cannot b
 
 The rule: if a pull request's mergeable state stays `unknown` for more than a minute or two, treat it as conflicting. Merge `main` in, resolve, push the conflict-free head, and wait: the run appears within seconds. Never merge on the assumption that checks are coming.
 
+**CI never runs on a push to a feature branch.** The workflow triggers on
+`pull_request` and on a push to `main`, and on nothing else. A branch that is
+pushed and left without a pull request has no checks and never will, so waiting
+for one is waiting for something that cannot appear: the run exists only once the
+pull request does. Open the pull request first, then read the run on its head. An
+agent that spent an afternoon waiting on a green check for a branch with no pull
+request was waiting on a job that was never queued.
+
 While you are still building a branch, commit only the pages and generated files your own course produced, so you do not pick up another agent's half-built output. That is a mid-branch habit, not the push-time rule. At push time a full regenerate and a full commit of the generated tree is what CI expects.
 
 ## The acceptance check for a heading or terminology pass
@@ -144,6 +164,28 @@ enforces with `git diff --exit-code`. If the tree is dirty, the branch that land
 committed stale artifacts: regenerate and commit the result in the next pull request
 rather than leaving `main` broken for everyone else.
 
+### What a zero from the heading check covers
+
+`node scripts/check-headings.mjs <course> --against origin/main` on a branch head
+is the test for a pass: the branch's own diff against `main`, so the number is
+what that pass changed and nothing older. A `clipped-arabic 0` from it means the
+pass shortened no Arabic it touched. It does not mean the course is aligned.
+
+Alignment needs a source page to compare a heading against, and 43 of the 53
+courses have none: their pages are split per section
+(`ch_counting--secadvpie.md`) while `content-src/<course>/` holds one file per
+chapter (`ch_counting.md`). There the checker runs only the no-Latin scan; the
+lost-marker and shortened-Arabic checks never run, so a clean result is thinner
+than it looks. The checker prints those courses on stderr as `unaudited (N
+course(s), no source in content-src to align against)`, so the zero can be read
+for what it is.
+
+The gap is not closed by keeping a base commit per course. That was tried and
+dropped: one of the recorded bases was not an ancestor of `main`, so it compared
+the published Arabic against a shortened copy and reported 47 where the real
+count was 139. A reference that has to be maintained per course goes wrong
+quietly; `origin/main` cannot.
+
 ## Adding English never changes the Arabic that was already there
 
 The English goes in front of the Arabic the heading already had; the Arabic
@@ -162,6 +204,30 @@ same habit of editing the Arabic while adding the English:
 3. **Trimming a trailing clause.** A heading lost its last four words.
 4. **Retranslating words that were already correct.** `الدوال كائنات` for
    `الدوال كائنات`, `من المحاضرة الماضية` for `من المحاضرة السابقة`.
+
+**The one exception: a correction.** The Arabic may change when the change fixes
+a mistranslation or applies a term the library has agreed on, and then the reason
+goes in the commit message so the change is auditable. OSTEP chapter 21 is
+"Beyond Physical Memory: Mechanisms"; the Arabic said `التبديل: الآليات`, which
+means "Swapping". Restoring that under the rule above would be putting an error
+back, which is not fidelity. What the rule forbids is the Arabic changing as a
+side effect of putting English in front. A correction is a decision someone makes
+and records; a side effect is what nobody noticed.
+
+**A Latin parenthetical inside the Arabic half that the English half already says
+may be dropped.** Some headings carry an English gloss inside the Arabic, as in
+`Differencing (قسم فرعي: أخذ الفروق (Differencing))`, which nests one parenthesis
+in another and renders badly. Where every word of that inner Latin gloss already
+stands in the English half of the same heading, the gloss adds nothing and may be
+deleted. The test is lossless and it is word by word: every word of the inner
+Latin gloss must appear in the English half, or the gloss stays. Nothing else in
+the Arabic may change, ever.
+
+This is not the same as dropping a structural label (`قسم فرعي:`, `الفصل 1:`) or
+half of a two-part heading. There the Arabic loses information a reader needed,
+which is why the Arabic goes in whole. Here the same word is already standing in
+front of it in English, so the reader loses nothing, and the alternative is every
+agent inventing a workaround for the nested parenthesis.
 
 A bilingual heading therefore legitimately repeats a structural label in both
 languages: `Slide 61: average temperatures (الشريحة 61: متوسطات الحرارة)` is
@@ -206,6 +272,15 @@ a rebuild to discover. The rules and the course that shows each:
   are judged at four words: `## Removing keys and values from a dictionary` was
   the line that forced this rule.
 
+**A heading line is judged by the heading rule alone.** The prose checks and the
+Arabic-letter ratio both run with heading lines dropped, so an English heading in
+front of its Arabic never reads as an untranslated line and never drags a page
+toward the ratio floor. That is one rule for the whole library, kept in
+`scripts/lib/translation-rules.mjs`, not an exemption a course arranges for
+itself: `tanstack-router` and `tanstack-form` found it first and fixed it inside
+their own validator, and once the shared rule lands their local copy is
+redundant.
+
 The fix is always a fuller Arabic side, never a shorter English one. Give the
 gloss the words a reader needs:
 
@@ -230,6 +305,17 @@ Courses with a validity check that can flip a page: `kinney`, `mooc`,
 rest publish whatever the translation says, so a heading conversion there cannot
 flip a page silently, but nothing checks their Arabic either: read the pages you
 change.
+
+**A generated heading with no source takes the plainest word a reader would use.**
+Some headings belong to the site, not to the book: a chapter index page's
+`محتوى الفصل`, a front page's `بيانات النشر`. There is no English to copy, so the
+English half matches the scope of the Arabic half, in the word a reader would
+say, and the commit message records the choice. `محتوى الفصل` is `Chapter
+Contents` and not `Table of Contents`, because that name belongs to the
+book-level list and two different blocks should not share a name. `ملاحق` is
+`Appendices` rather than the source's structural `Backmatter`: where the source's
+word is jargon for people who build books and the Arabic says the plain thing,
+the plain thing wins.
 
 ## Pairing a heading with its source
 

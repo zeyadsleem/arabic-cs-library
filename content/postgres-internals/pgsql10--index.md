@@ -1,10 +1,10 @@
 ---
-title: "النسخ الاحتياطي الأساسي والاستعادة الزمنية"
+title: "Base Backup and Point-In-Time Recovery (النسخ الاحتياطي الأساسي والاستعادة الزمنية)"
 lang: ar
 source: https://www.interdb.jp/pg/pgsql10/index.html
 ---
 
-# 10.1. النسخة الاحتياطية الأساسية
+# 10.1. Base Backup (النسخة الاحتياطية الأساسية)
 
 قبل إدخال أداة [pg_basebackup](http://www.postgresql.org/docs/current/static/app-pgbasebackup.html) في الإصدار 9.1 (2011)، كانت النسخ الاحتياطية المتصلة (الكاملة) تعتمد على الأمرين [pg_backup_start](http://www.postgresql.org/docs/current/static/functions-admin.html#FUNCTIONS-ADMIN-BACKUP) و[pg_backup_stop](http://www.postgresql.org/docs/current/static/functions-admin.html#FUNCTIONS-ADMIN-BACKUP).
 
@@ -18,7 +18,7 @@ source: https://www.interdb.jp/pg/pgsql10/index.html
 
 ![](/images/postgres-internals/pgsql10-fig-10-01.webp)
 
-#### الشكل 10.1. أخذ نسخة احتياطية أساسية.
+#### Figure 10.1. Making a base backup. (الشكل 10.1. أخذ نسخة احتياطية أساسية.)
 
 لا يتطلب هذا الإجراء أي أقفال على الجداول، لذا يواصل المستخدمون إصدار الاستعلامات دون انقطاع. ويوفّر ذلك ميزة كبيرة مقارنة بأنظمة إدارة قواعد البيانات المفتوحة المصدر الرئيسية الأخرى.
 
@@ -38,7 +38,7 @@ source: https://www.interdb.jp/pg/pgsql10/index.html
 - 10.1.2. الأمر pg_backup_stop
 - 10.1.3. الأداة pg_basebackup
 
-## 10.1.1. الأمر pg_backup_start
+## 10.1.1. pg_backup_start (الأمر pg_backup_start)
 
 يهيّئ الأمر pg_backup_start لنسخة احتياطية أساسية باستدعاء الدالة [do_pg_backup_start()](https://github.com/postgres/postgres/blob/d32d1463995c036853eeb9ec99cc367ffc7794ae/src/backend/access/transam/xlog.c#L8791) داخليًا.
 
@@ -53,7 +53,7 @@ source: https://www.interdb.jp/pg/pgsql10/index.html
 
 وتمثّل العمليتان الثالثة والرابعة جوهر هذا الأمر. وتضمن العمليتان الأولى والثانية استعادة أكثر موثوقية لتجمّع قاعدة البيانات.
 
-### 10.1.1.1. ملف backup_label
+### 10.1.1.1. backup_label file (ملف backup_label)
 
 يحتوي ملف backup_label على العناصر التالية (سبعة عناصر في الإصدار 11 أو أحدث):
 
@@ -88,7 +88,7 @@ START TIMELINE: 1
 
 لذلك، لا تُعدّ اللقطات على مستوى نظام الملفات أو أدوات النسخ الاحتياطي المتخصصة ضرورة حتمية.
 
-## 10.1.2. الأمر pg_backup_stop
+## 10.1.2. pg_backup_stop (الأمر pg_backup_stop)
 
 يكمل الأمر pg_backup_stop النسخة الاحتياطية باستدعاء الدالة [do_pg_backup_stop()](https://github.com/postgres/postgres/blob/d32d1463995c036853eeb9ec99cc367ffc7794ae/src/backend/access/transam/xlog.c#L9119) داخليًا.
 
@@ -104,7 +104,7 @@ START TIMELINE: 1
 
 - **نمط ملف تاريخ النسخ الاحتياطي:**: `{WAL_segment}.{offset}.backup` حيث offset: قيمة LSN الابتدائية للنسخة الاحتياطية الأساسية.
 
-## 10.1.3. الأداة pg_basebackup
+## 10.1.3. pg_basebackup (الأداة pg_basebackup)
 
 [pg_basebackup](https://www.postgresql.org/docs/current/app-pgbasebackup.html) أداة لأخذ نسخ احتياطية متصلة.
 
@@ -122,7 +122,7 @@ $ pg_basebackup -h 192.168.1.10 -p 5432 -D /usr/local/pgsql/backup/full -X strea
 
 ![](/images/postgres-internals/pgsql10-fig-10-02.webp)
 
-#### الشكل 10.2. تسلسل أخذ pg_basebackup لنسخة احتياطية كاملة.
+#### Figure 10.2. The sequence of how the pg_basebackup takes a full backup. (الشكل 10.2. تسلسل أخذ pg_basebackup لنسخة احتياطية كاملة.)
 
 - (1) **طلب اتصال**: تطلب pg_basebackup اتصال walsender من خادم PostgreSQL.
 - (2) **إنشاء عملية walsender**: ينشئ الخادم عملية walsender ويقيم الاتصال.
@@ -152,7 +152,7 @@ current_logfiles  pg_hba.conf   pg_replslot    pg_subtrans   postgresql.auto.con
 
 ومع أن pg_basebackup ليست نسخًا متماثلًا مباشرةً، فإن **postgres** و**walsender** كانتا العمليتين الوحيدتين المتاحتين لاتصالات البرامج الخارجية أثناء تطويرها. ونتيجة لذلك، وُسِّع بروتوكول walsender ليدعم pg_basebackup.
 
-### 10.1.3.1. ملفات بيان النسخ الاحتياطي
+### 10.1.3.1. Backup Manifest Files (ملفات بيان النسخ الاحتياطي)
 
 ملف بيان النسخ الاحتياطي ملف JSON يحتوي على بيانات وصفية ومعلومات تحقق.
 
@@ -194,7 +194,7 @@ $ cat /usr/local/pgsql/backup/full/backup_manifest
 "Manifest-Checksum": "4c6d8a85379990904f6986f5bfd98db9f4640cfc96f440f8674abe6251cfffb8"}
 ```
 
-# 10.2. كيفية عمل الاستعادة الزمنية
+# 10.2. How Point-in-Time Recovery Works (كيفية عمل الاستعادة الزمنية)
 
 يوضّح الشكل 10.3 المفهوم الأساسي للاستعادة الزمنية (PITR).
 
@@ -202,7 +202,7 @@ $ cat /usr/local/pgsql/backup/full/backup_manifest
 
 ![](/images/postgres-internals/pgsql10-fig-10-03.webp)
 
-#### الشكل 10.3. المفهوم الأساسي للاستعادة الزمنية.
+#### Figure 10.3. Basic concept of PITR. (الشكل 10.3. المفهوم الأساسي للاستعادة الزمنية.)
 
 تعمل عملية PITR كما يلي:
 
@@ -322,7 +322,7 @@ typedef struct xl_xact_abort
 
 الدالة read_backup_label() معرّفة في [xlog.c](https://github.com/postgres/postgres/blob/master/src/backend/access/transam/xlog.c). والبنيتان xl_xact_commit وxl_xact_abort معرّفتان في [xact.h](https://github.com/postgres/postgres/blob/master/src/include/access/xact.h).
 
-# 10.3. معرّف الخط الزمني وملف تاريخ الخط الزمني
+# 10.3. timelineId and Timeline History File (معرّف الخط الزمني وملف تاريخ الخط الزمني)
 
 يستخدم PostgreSQL **الخط الزمني** (timeline) للتمييز بين تجمّع قاعدة البيانات الأصلي والتجمّعات المستعادة. وهو مفهوم محوري في PITR. ويصف هذا القسم عنصرين مرتبطين بالخط الزمني: معرّف الخط الزمني (timelineId) وملفات تاريخ الخط الزمني.
 
@@ -331,7 +331,7 @@ typedef struct xl_xact_abort
 - 10.3.1. معرّف الخط الزمني
 - 10.3.2. ملف تاريخ الخط الزمني
 
-## 10.3.1. معرّف الخط الزمني
+## 10.3.1. timelineId (معرّف الخط الزمني)
 
 يُسنَد إلى كل خط زمني **معرّف الخط الزمني** (timelineId)، وهو عدد صحيح غير مُوقَّع من 4 بايتات يبدأ من 1.
 
@@ -343,7 +343,7 @@ typedef struct xl_xact_abort
 
 ![](/images/postgres-internals/pgsql10-fig-10-04.webp)
 
-#### الشكل 10.4. علاقة معرّف الخط الزمني بين تجمّع قاعدة بيانات أصلي وتجمّع مستعاد.
+#### Figure 10.4. Relation of timelineId between an original and a recovered database clusters. (الشكل 10.4. علاقة معرّف الخط الزمني بين تجمّع قاعدة بيانات أصلي وتجمّع مستعاد.)
 
 1. للعودة إلى نقطة بداية الاستعادة، يُزال تجمّع قاعدة البيانات الحالي وتُستعاد نسخة احتياطية أساسية أُخذت في الماضي. ويمثّل المنحنى الأحمر في الشكل هذه الحالة.
 2. بعد ذلك، يبدأ خادم PostgreSQL ويعيد تنفيذ بيانات WAL في سجلات الأرشيف. وتبدأ هذه العملية من نقطة إعادة التنفيذ التي أنشأها pg_backup_start وتستمر حتى هدف الاستعادة بتتبّع الخط الزمني الأولي (معرّف الخط الزمني 1). ويمثّل الخط الأزرق في الشكل هذه الحالة.
@@ -357,9 +357,9 @@ typedef struct xl_xact_abort
 
 ![](/images/postgres-internals/pgsql10-fig-10-05.webp)
 
-#### الشكل 10.5. علاقة ملفات قطع WAL بين تجمّع قاعدة بيانات أصلي وتجمّع مستعاد.
+#### Figure 10.5. Relation of WAL segment files between an original and a recovered database clusters. (الشكل 10.5. علاقة ملفات قطع WAL بين تجمّع قاعدة بيانات أصلي وتجمّع مستعاد.)
 
-## 10.3.2. ملف تاريخ الخط الزمني
+## 10.3.2. Timeline History File (ملف تاريخ الخط الزمني)
 
 عند اكتمال عملية PITR، يُنشأ ملف تاريخ الخط الزمني (مثل ‘00000002.history’) في دليل الأرشيف والدليل الفرعي pg_wal (أو pg_xlog في الإصدار 9.6 أو أقدم). ويسجّل هذا الملف الخط الزمني الذي تفرّع منه ومتى.
 
@@ -404,7 +404,7 @@ timelineId	LSN	"reason"
 timelineId	WAL_segment	"reason"
 ```
 
-# 10.4. الاستعادة الزمنية باستخدام ملف تاريخ الخط الزمني
+# 10.4. Point-in-Time Recovery with Timeline History File (الاستعادة الزمنية باستخدام ملف تاريخ الخط الزمني)
 
 ملف تاريخ الخط الزمني ضروري لتنفيذ عملية الاستعادة الزمنية (PITR) الثانية وما بعدها. ويوضّح المثال التالي فائدته خلال محاولة استعادة ثانية.
 
@@ -422,7 +422,7 @@ recovery_target_timeline = 2
 
 ![](/images/postgres-internals/pgsql10-fig-10-06.webp)
 
-#### الشكل 10.6. استعادة قاعدة البيانات عند 12:15:00 على طول معرّف الخط الزمني 2.
+#### Figure 10.6. Recover the database at 12:15:00 along the timelineId 2. (الشكل 10.6. استعادة قاعدة البيانات عند 12:15:00 على طول معرّف الخط الزمني 2.)
 
 أثناء الاستعادة، ينفّذ PostgreSQL الخطوات التالية:
 
@@ -445,7 +445,7 @@ $ cat /home/postgres/archivelogs/00000003.history
 
 وتعمل ملفات تاريخ الخط الزمني لا كسجلات لتاريخ تجمّع قاعدة البيانات فحسب، بل أيضًا كتعليمات استعادة لعملية PITR.
 
-# 10.5. النسخ الاحتياطي التزايدي
+# 10.5. Incremental Backup (النسخ الاحتياطي التزايدي)
 
 النسخ الاحتياطية المنتظمة ضرورية للتشغيل الطبيعي. ومع ذلك، يستهلك الاحتفاظ بعدة نسخ احتياطية كاملة مساحة تخزين كبيرة.
 
@@ -459,9 +459,9 @@ $ cat /home/postgres/archivelogs/00000003.history
 - 10.5.2. كيفية أخذ نسخ احتياطية تزايدية
 - 10.5.3. تنسيق ملف INCREMENTAL
 
-## 10.5.1. نظرة عامة على النسخ الاحتياطي التزايدي
+## 10.5.1. Incremental Backup Overview (نظرة عامة على النسخ الاحتياطي التزايدي)
 
-### 10.5.1.1. أخذ نسخة احتياطية تزايدية
+### 10.5.1.1. Taking Incremental Backup (أخذ نسخة احتياطية تزايدية)
 
 يعتمد النسخ الاحتياطي التزايدي على نسخة احتياطية كاملة وملفات ملخّص WAL. وتجمع هذه الملفات عملية مُلخِّص WAL، الموصوفة في القسم 9.6.2. ويبدأ هذا القسم بشرح النسخة الاحتياطية الكاملة الأولية.
 
@@ -471,7 +471,7 @@ $ cat /home/postgres/archivelogs/00000003.history
 
 ![](/images/postgres-internals/pgsql10-fig-10-07.webp)
 
-#### الشكل 10.7. مفهوم أخذ نسخة احتياطية تزايدية.
+#### Figure 10.7. Concept of Taking an Incremental Backup. (الشكل 10.7. مفهوم أخذ نسخة احتياطية تزايدية.)
 
 وهناك نقطتان مهمتان بشأن هذه العملية:
 
@@ -496,7 +496,7 @@ $ ls -la -h backup/inc01/base/16425/ | grep "16551$"
 INCREMENTAL.16551
 ```
 
-### 10.5.1.2. إعادة بناء النسخة الاحتياطية
+### 10.5.1.2. Reconstructing Backup (إعادة بناء النسخة الاحتياطية)
 
 يوفّر PostgreSQL أداة [pg_combinebackup](https://www.postgresql.org/docs/current/app-pgcombinebackup.html) لإعادة بناء نسخة احتياطية أساسية من النسخ الاحتياطية التزايدية.
 
@@ -514,9 +514,9 @@ $ pg_combinebackup -d -n -o /usr/local/pgsql/reconstructed  \
 
 ![](/images/postgres-internals/pgsql10-fig-10-08.webp)
 
-#### الشكل 10.8. مفهوم إعادة بناء نسخة احتياطية أساسية.
+#### Figure 10.8. Concept of Reconstructing a Base Backup. (الشكل 10.8. مفهوم إعادة بناء نسخة احتياطية أساسية.)
 
-## 10.5.2. كيفية أخذ نسخ احتياطية تزايدية
+## 10.5.2. How to Take Incremental Backups (كيفية أخذ نسخ احتياطية تزايدية)
 
 لأخذ نسخة احتياطية تزايدية، استخدم الخيار ‘&ndash;incremental’ متبوعًا بمسار ملف بيان النسخة الاحتياطية السابقة.
 
@@ -532,7 +532,7 @@ $ pg_basebackup -h 192.168.1.10 -p 5432 \
 
 ![](/images/postgres-internals/pgsql10-fig-10-09.webp)
 
-#### الشكل 10.9. تسلسل عمل pg_basebackup في وضع النسخ الاحتياطي التزايدي.
+#### Figure 10.9. The sequence of the pg_basebackup in incremental backup mode. (الشكل 10.9. تسلسل عمل pg_basebackup في وضع النسخ الاحتياطي التزايدي.)
 
 - (1) طلب اتصال
 - (2) إنشاء عملية walsender
@@ -556,13 +556,13 @@ $ pg_basebackup -h 192.168.1.10 -p 5432 \
 >   -D /usr/local/pgsql/backup/inc02 -X stream -P -v
 ```
 
-## 10.5.3. تنسيق ملف INCREMENTAL
+## 10.5.3. Format of INCREMENTAL File (تنسيق ملف INCREMENTAL)
 
 يتكوّن ملف INCREMENTAL عادةً من كتلة ترويسة وكتل معدَّلة، حجم كل منها 8 كيلوبايت.
 
 ![](/images/postgres-internals/pgsql10-fig-10-10.webp)
 
-#### الشكل 10.10. تنسيق ملف INCREMENTAL.
+#### Figure 10.10. INCREMENTAL file format. (الشكل 10.10. تنسيق ملف INCREMENTAL.)
 
 وتحتوي كتلة الترويسة على أربعة أنواع من المعلومات:
 
@@ -579,4 +579,4 @@ $ pg_basebackup -h 192.168.1.10 -p 5432 \
 
 ![](/images/postgres-internals/pgsql10-fig-10-11.webp)
 
-#### الشكل 10.11. أربعة أمثلة على ملفات INCREMENTAL
+#### Figure 10.11. Four examples of the INCREMENTAL files (الشكل 10.11. أربعة أمثلة على ملفات INCREMENTAL)

@@ -61,8 +61,11 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
         inputs += ["-loop", "1", "-framerate", str(fps), "-t", f"{dur_x:.3f}", "-i", a]
         filters.append(f"[0:v]fps={fps},format=yuv420p,trim=duration={dur_x:.3f},setpts=PTS-STARTPTS[base]")
 
-    filters.append(f"[base]fade=t=in:st=0:d={DIP}:color={PAPER},"
-                   f"fade=t=out:st={dur - DIP:.3f}:d={DIP}:color={PAPER}[faded]")
+    # A scene shorter than the dip would ask for a negative fade start, which
+    # ffmpeg rejects outright; clamp the dip to the scene.
+    dip = min(DIP, max(dur / 2, 0.02))
+    filters.append(f"[base]fade=t=in:st=0:d={dip:.3f}:color={PAPER},"
+                   f"fade=t=out:st={max(dur - dip, 0):.3f}:d={dip:.3f}:color={PAPER}[faded]")
 
     idx = 1 if not (b and reveal > 0) else 2
     inputs += ["-f", "lavfi", "-i", f"color=c={BAR}:s={size[0]}x{bar_h}:r={fps}:d={dur + 1:.2f}"]
@@ -108,10 +111,15 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total):
             fh.write(f"file '{seg}'\n")
     measured = measure_loudness(audio) if audio else {}
     if audio:
-        af = ("loudnorm=I=-16:TP=-1.5:LRA=11"
-              + (f":measured_I={measured['input_i']}:measured_TP={measured['input_tp']}"
-                 f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
-                 f":offset={measured['target_offset']}" if measured.get("input_i") else ""))
+        # loudnorm in linear mode does not enforce true peak; a clip whose peak
+        # shape overshoots lands above the ceiling. The limiter after it is what
+        # makes TP=-1.5 the number that is actually delivered.
+        ln = "loudnorm=I=-16:TP=-1.5:LRA=11"
+        if measured.get("input_i"):
+            ln += (f":measured_I={measured['input_i']}:measured_TP={measured['input_tp']}"
+                   f":measured_LRA={measured['input_lra']}:measured_thresh={measured['input_thresh']}"
+                   f":offset={measured['target_offset']}")
+        af = ln + ",alimiter=limit=0.794:level=disabled"
         cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", listing,
                "-i", audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                "-af", af, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",

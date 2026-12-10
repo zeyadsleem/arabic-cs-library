@@ -4,7 +4,7 @@ lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# 9: Applications (التطبيقات)
+# 9: Applications (الفصل 9: التطبيقات)
 
 **Larry Peterson and Bruce Davie**
 

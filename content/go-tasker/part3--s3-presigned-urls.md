@@ -4,11 +4,11 @@ lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=300s"
 ---
 
-## لماذا رابط موقّع؟
+## Why a signed link? (لماذا رابط موقّع؟)
 
 الملف لا يمرّ عبر الخادم عند التنزيل. العميل يطلب من الخادم رابطًا، والخادم يوقّعه بمفتاحه السري ويرسله، ثم ينزّل العميل الملف من التخزين مباشرةً. الفائدة أنّ الخادم لا يحمل بايتات الملفات، وأنّ الرابط صالح لساعة واحدة فقط ولا يُخزَّن.
 
-## عميل التخزين
+## The storage client (عميل التخزين)
 
 البنية `AWS` تحمل عميل S3، ودالة الإنشاء تبني الإعداد من إعدادات الخادم:
 
@@ -69,7 +69,7 @@ func NewAWS(server *server.Server) (*AWS, error) {
 
 ![منصّة Scalar وفيها نقطة الحصول على رابط تنزيل موقّع، مع رمز الدخول في الترويسة ومعرّفَي المهمة والمرفق](/images/go-tasker/part3--s3-presigned-urls--scalar-download-url.webp)
 
-## الرفع
+## Upload (الرفع)
 
 ```go
 func (s *S3Client) UploadFile(ctx context.Context, bucket string, fileName string, file io.Reader) (string, error) {
@@ -103,7 +103,7 @@ func (s *S3Client) UploadFile(ctx context.Context, bucket string, fileName strin
 
 والقراءة إلى `bytes.Buffer` أولًا ضرورية: الـ SDK يحتاج طول المحتوى للتوقيع، والبثّ المباشر من الشبكة لا يعطي طولًا معروفًا مسبقًا.
 
-## الرابط الموقّع
+## The signed link (الرابط الموقّع)
 
 ```go
 func (s *S3Client) CreatePresignedUrl(ctx context.Context, bucket string, objectKey string) (string, error) {
@@ -127,7 +127,7 @@ func (s *S3Client) CreatePresignedUrl(ctx context.Context, bucket string, object
 
 `PresignGetObject` تُنتج رابطًا يحمل توقيعًا صالحًا لساعة (`time.Minute * 60`). بعدها لا يحتاج العميل أي رمز دخول: الرابط نفسه هو الإذن، وهو إذن محدود بملف واحد ومدة واحدة.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: عميل S3 والروابط الموقّعة مسبقًا](https://www.youtube.com/watch?v=ANSO2Y9szJI&t=300s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

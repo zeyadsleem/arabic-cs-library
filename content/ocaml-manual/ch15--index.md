@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 15 The runtime system (ocamlrun) (نظام التشغيل)
+# 15 The runtime system (ocamlrun) (الفصل 15: نظام التشغيل (ocamlrun))
 
 ينفّذ الأمر `ocamlrun` ملفات الشيفرة البايتية التي تنتجها مرحلة الربط من الأمر `ocamlc`.
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html
 ---
 
-## 1.3 Rules of Logic (قواعد المنطق)
+## 1.3 Rules of Logic (القسم 1.3 قواعد المنطق)
 
 ### Objectives (الأهداف)
 
@@ -34,7 +34,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html
 
 وسيكون الأسلوب الرئيس لإثبات هذه العلاقات هو قسم فرعي: جداول الصدق. فهناك إجراء واضح جدًا لبناء قسم فرعي: جداول الصدق وتحليلها، لكنّه في الحجج المعقّدة التي تحتوي على عبارات ذرّية كثيرة تصبح قسم فرعي: جداول الصدق كبيرة جدًّا وثقيلة الاستعمال. سنستعمل إذًا قسم فرعي: جداول الصدق لفهم بعض التكافئات وقسم فرعي: الاستنتاجات الأساسية التي يمكن تطبيقها بالتتابع في نسقٍ من الاستدلال لبناء حجج أكبر.
 
-#### Preview Activity (نشاط تمهيدي)
+#### Preview Activity (ورقة العمل: نشاط تمهيدي)
 #### 1.
 
 تأمّل العبارة: «متىما لمَس هولمز قميصًا بنفسجيًّا وارتدى السترة الخضراء، اختار ألّا يلبس ربطة عنق». ليكن \(P\) هي العبارة «هولمز يلبس قميصًا بنفسجيًّا»، و\(G\) هي العبارة «هولمز يلبس السترة الخضراء»، و\(B\) هي العبارة «هولمز يلبس ربطة عنق». فما أفضل ترجمة للعبارة إلى المنطق العباري (propositional logic)؟
@@ -67,7 +67,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html
 - هذا يجعل الاستلزام صادقًا لأنّ جزء «إذا» خاطئ. ويجعل الشرط «أو» صادقًا لأنّ الجزء الأول صادق.
 - لا تتخصّص في الرياضيات ولا تحصل على وظيفة مرتفعة الأجر.
 
-### Truth Tables (جداول الصدق)
+### Truth Tables (قسم فرعي: جداول الصدق)
 
 وهنا سؤال عن لعب مونوبولي (Monopoly):
 
@@ -128,7 +128,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html
 
 والعبارة حول مونوبولي مثال على التوتولوجيا (tautology)، أي عبارة تكون صادقة بالضرورة بناءً على صيغتها المنطقية وحدها. والتوتولوجيا صادقة دائمًا، لكنها لا تخبرنا بكثير عن العالم. فلم نُحتج إلى أيّ معرفة عن مونوبولي لتحديد أنّ العبارة صادقة، وبالتالي فإنّ معرفتنا بأنّ العبارة صادقة لا تخبرنا بشيء عن مونوبولي. والصواب كذلك أنّ: «إذا كان القمر مصنوعًا من الجبن، فإنّ إلفيس ما زال حيًّا، أو إذا كان إلفيس ما زال حيًّا، فإنّ وحيد القرن له 5 أرجل».
 
-### Logical Equivalence (التكافؤ المنطقي)
+### Logical Equivalence (قسم فرعي: التكافؤ المنطقي)
 
 ربما لاحظت في [المثال 1.3.2](#ex-imp-disj){.ref} أنّ العمود الأخير في جدول الصدق لـ \(\neg P \vee Q\) مطابق تمامًا للعمود الأخير في جدول صدق \(P \imp Q\text{:}\)
 
@@ -254,7 +254,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html
 
 وإن كنّا لا نملك قسم فرعي: التكافؤ المنطقي، فإنّ الأمر هو أنّ كلّما كانت \((P \vee Q) \imp R\) صادقة، تكن \((P \imp R) \vee (Q \imp R)\text{.}\) وهذا يخبرنا بأنّنا يمكننا *أن نستنتج* \((P \imp R) \vee (Q \imp R)\) من \((P \vee Q) \imp R\text{,}\) لكنّنا لا نستطيع ذلك في الاتجاه المعاكس.
 
-### Equivalence for Quantified Statements (التكافؤ في العبارات المُكمَّمة)
+### Equivalence for Quantified Statements (قسم فرعي: التكافؤ في العبارات المُكمَّمة)
 
 كلّ الأمثلة التي نظرناها حتى الآن اقتصرت على المنطق *العباري* (propositional logic)، حيث إنّ الوحدات الأساسية للمنطق هي عباراتٌ إمّا صادقة وإمّا خاطئة. ومن الممكن أيضًا القول إنّ عبارتين تتضمّان مُكمِّمين ومنشِّقَين متكافئتان منطقيًّا.
 
@@ -323,7 +323,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html
 
 بعبارة أخرى تمامًا، هذا يعني أنّ العبارة المفردة \begin{equation*} \exists y \forall x P(x,y) \imp \forall x \exists y P(x,y) \end{equation*} صادقة دائمًا؛ إنّه قانونٌ منطقي.
 
-### Deductions (الاستنتاجات)
+### Deductions (قسم فرعي: الاستنتاجات)
 
 ذكرنا سابقًا أنّ ما يلي حجّةٌ صالحة:
 
@@ -431,7 +431,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html
 
 ما الأسئلة التي خطرت ببالك بعد قراءة هذا القسم؟ اكتب سؤالًا واحدًا على الأقلّ عن محتوى هذا القسم يثير فضولك.
 
-### Practice Problems (مسائل تدريبية)
+### Practice Problems (تمارين: مسائل تدريبية)
 
 #### 1.
 
@@ -628,7 +628,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_logic-rules.html
 - \(\neg\forall x P(x) \imp \exists x P(x)\text{.}\)
 - \(\forall x \exists y P(x,y) \iff \exists y \forall x P(x,y)\text{.}\)
 
-### Additional Exercises (تمارين إضافية) {#exercises-logic-rules}
+### Additional Exercises (تمارين: تمارين إضافية {#exercises-logic-rules}) {#exercises-logic-rules}
 
 #### 1.
 

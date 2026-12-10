@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 17 Lexer and parser generators (ocamllex, ocamlyacc) (مولّدات المحلّلات والمحلّلات النحوية)
+# 17 Lexer and parser generators (ocamllex, ocamlyacc) (الفصل 17: مولّدات المحلّلات والمحلّلات النحوية (ocamllex, ocamlyacc))
 
 يصف هذا الفصل مولّدَي برامج: `ocamllex`، الذي يُنتج محلّلًا معجميًا من مجموعة من التعابير النمطية المرتبطة بأفعال دلالية، و`ocamlyacc`، الذي يُنتج محلّلًا نحويًا من قواعد نحوية مرتبطة بأفعال دلالية.
 

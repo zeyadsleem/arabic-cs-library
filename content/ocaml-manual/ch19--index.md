@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 19 The documentation generator (ocamldoc) (مولّد التوثيق)
+# 19 The documentation generator (ocamldoc) (الفصل 19: مولّد التوثيق (ocamldoc))
 
 يصف هذا الفصل OCamldoc، وهو أداة تولّد التوثيق من تعليقات خاصة تُدرَج في ملفات المصدر. التعليقات التي يستعملها OCamldoc من الشكل `(**`…`*)` وتتبع الصيغة الموصوفة في القسم 19.2.
 

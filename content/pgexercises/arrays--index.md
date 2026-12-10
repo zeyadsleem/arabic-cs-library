@@ -1,5 +1,5 @@
 ---
-title: "المصفوفات"
+title: "Arrays (المصفوفات)"
 lang: ar
 source: https://pgexercises.com/questions/arrays/
 ---

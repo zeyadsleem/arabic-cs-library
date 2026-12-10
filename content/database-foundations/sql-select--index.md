@@ -56,7 +56,7 @@ grant select on all tables in schema ucllcatalogue to lector;
 
 وأخيرًا، أُضيف 21 صفًا عبر استيراد ملف .CSV. وكان يمكن فعل ذلك بـ `INSERT INTO` أيضًا بالطبع.
 
-## طلب شيء ما
+## Requesting something (طلب شيء ما)
 
 بـ `SELECT` يمكنك طلب شيء من خادم قاعدة بيانات. وقد يكون ذلك حتى حسابًا صغيرًا:
 
@@ -70,7 +70,7 @@ SELECT TRUE AND FALSE; -- result is FALSE
 
 يمكنك استخدام دوال رياضية في SQL (فكّر في دوال آلتك الحاسبة مثل sin وcos...). وفوق مثال واحد: `SELECT sqrt(200)` يعيد الجذر التربيعي لـ 200. وابحث عن دالة SQL التي تستخدمها لتقريب عدد إلى أعلى. ومن المصادر الجيدة لذلك [https://www.postgresql.org/docs/current/functions-math.html](https://www.postgresql.org/docs/current/functions-math.html).
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT ceil(2.1) -- gives: 3
@@ -78,7 +78,7 @@ SELECT ceiling(2.1) -- alternative, does exactly the same thing
 SELECT ceil(-2.1) -- gives: -2 (careful with negative numbers: -2 > -2.1)
 ```
 
-## تحديد الأعمدة
+## Selecting columns (تحديد الأعمدة)
 
 ما يهمنا أكثر هو استخراج المعلومات من البيانات المخزّنة في قاعدة بيانات. وقد فعلنا ذلك بالفعل في الأمثلة التمهيدية، لذا يمكننا الإيجاز هنا.
 
@@ -98,7 +98,7 @@ SELECT name, semester
 FROM course;
 ```
 
-## اسم مستعار لاسم عمود
+## Alias for a column name (اسم مستعار لاسم عمود)
 
 أحيانًا تريد *ترويسات أخرى* لعمود معروض. افترض أننا نشغّل الاستعلام التالي للحصول على ملخص لتاريخ البداية عندما دُرِّس كل مقرر أول مرة:
 
@@ -128,11 +128,11 @@ FROM course;
 
 مزيد من المعلومات مثلًا في [https://www.prisma.io/dataguide/postgresql/short-guides/quoting-rules](https://www.prisma.io/dataguide/postgresql/short-guides/quoting-rules)
 
-## إنشاء أعمدة جديدة
+## Creating new columns (إنشاء أعمدة جديدة)
 
 لا يلزمك الاقتصار على الأعمدة الموجودة بالفعل في الجداول عند كتابة الاستعلامات. فمن الممكن تحديد أعمدة جديدة في `SELECT` غير موجودة في جدول.
 
-### نص أو عدد ثابت
+### Constant text or number (نص أو عدد ثابت)
 
 إذا وضعت سلسلة أو عددًا كعمود، فسيتكرر ذلك لكل صف في الناتج.
 
@@ -143,13 +143,13 @@ SELECT code, name, 'Applied Computer Science'
 FROM course;
 ```
 
-#### الحل
+#### Solution (الحل)
 
 تحصل على نظرة عامة على جميع صفوف الجدول مع رمز المقرر واسمه، وعمود جديد "Applied Computer Science" يتكرر لكل صف.
 
 عدّل الشيفرة من التمرين السابق بحيث تُستخدم كلمة "course" فوق العمود ذي النص المتكرر "Applied Computer Science" كترويسة للعمود. ثم عدّل الاستعلام بحيث تُظهر ترويسة العمود "Course Proximus".
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT code, name, 'Applied Computer Science' AS course
@@ -160,7 +160,7 @@ SELECT code, name, 'Applied Computer Science' AS "Course Proximus"
 FROM course;
 ```
 
-### الحساب
+### Math (الحساب)
 
 تقابل النقطة الواحدة نحو 25 ساعة عمل، بما في ذلك كل شيء (حضور الصفوف والدراسة وإنجاز الواجبات والاستعداد للامتحانات وأداء الامتحان...). وينشئ الاستعلام التالي عمودًا جديدًا "work hours" بناءً على عمود نقاط الدراسة الحالي:
 
@@ -171,7 +171,7 @@ FROM course;
 
 احذف `AS work hours` من الاستعلام أعلاه لترى ما تصبح عليه ترويسة العمود الافتراضية (القبيحة).
 
-### دمج السلاسل
+### Concatenating strings (دمج السلاسل)
 
 يمكنك دمج عدة أعمدة في عمود واحد. ومن المفيد لمرشدي الطلاب أن يتبع اسم المقرر دائمًا عدد النقاط بين قوسين، مثل "Database Foundations (6)".
 
@@ -182,13 +182,13 @@ SELECT code, name || ' (' || credits || ')' AS "Course Name (credits)"
 FROM course;
 ```
 
-### دوال السلاسل
+### String functions (دوال السلاسل)
 
 لنلقِ نظرة سريعة على توثيق PostgreSQL الرائع. فهو شامل جدًا. وفي بعض الأسئلة عن دوال SQL، سيقترح المحاضرون عليك البحث عن الإجابة في التوثيق بنفسك. فـ[اقرأ الدليل الملعون](https://en.wikipedia.org/wiki/RTFM) إذن!
 
 أبدأ عادةً من صفحة الفهرس [https://www.postgresql.org/docs/current/bookindex.html](https://www.postgresql.org/docs/current/bookindex.html). وعند حرف S في string أجد عددًا من الإحالات إلى [https://www.postgresql.org/docs/current/functions-string.html](https://www.postgresql.org/docs/current/functions-string.html). تصفّح القائمة الطويلة من الميزات. ونعطي أدناه مثالين على دوال السلاسل.
 
-#### التبديل بين الحروف الكبيرة والصغيرة
+#### Switching between upper case and lower case letters (التبديل بين الحروف الكبيرة والصغيرة)
 
 تتيح لك الدالتان `lower()` و`upper()` التبديل بين الحروف الصغيرة والكبيرة (انظر الصورة أدناه لمعرفة [أصل](https://en.wikipedia.org/wiki/Letter_case) هذين التعيينين). وخصوصًا إذا أردنا البحث في الفصل التالي عن سلاسل (في جملة `WHERE`)، فغالبًا ما يكون الخيار الآمن تحويل كل شيء إلى حروف صغيرة أولًا لأن *السلاسل في SQL حساسة لحالة الأحرف*. فالسلسلة 'Van Hee' ليست نفسها 'Van hee'.
 
@@ -199,7 +199,7 @@ SELECT code, lower(name)
 FROM course;
 ```
 
-#### السلسلة الفرعية
+#### Substring (السلسلة الفرعية)
 
 عملية أساسية ثانية مع السلاسل هي *تحديد جزء من السلسلة*. ويمكن فعل ذلك بالدالة `substring()`. ويعيد الاستعلام التالي الجزء الرقمي فقط من رمز المحاضر (العمود 'coordinator')، أي دون حرف 'u':
 
@@ -212,7 +212,7 @@ FROM course;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-select-2-zonderbeginletters.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT substring(code from 4) AS "short code",
@@ -254,7 +254,7 @@ FROM course;
 
 ![عمود جديد يحوي النص old أو new](https://df.webontwerp.ucll.be/images/database-foundations/sql-select-3-oudnieuw.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT name, code,
@@ -292,7 +292,7 @@ FROM course;
 
 أنشئ قائمة بكل محاضر وعدد نقاط كل مقرر لكل مقرر. وأحصِ كم صفًا يوجد فيها. ثم تأكد من عدم وجود مكررات في هذه القائمة، أي إذا كان المحاضر 'u0012047' يدرّس مقررين بـ 6 نقاط، فينبغي أن يظهر هذا الصف في القائمة مرة واحدة فقط.
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 -- the list without duplicates (for the full list remove distinct)
@@ -300,13 +300,13 @@ SELECT distinct coordinator, credits
 FROM course;
 ```
 
-## العمل بالتواريخ
+## Working with a date (العمل بالتواريخ)
 
 نوع البيانات `date` مهم جدًا في قاعدة بيانات. وهناك عشرات الدوال التي يمكنها معالجة تاريخ. وسننظر في بعضها فقط هنا. علاوة على ذلك، لا يوجد نوع بيانات `date` فقط، بل أيضًا `timestamp` و`time` و`interval` (انظر التوثيق في [https://www.postgresql.org/docs/current/datatype-datetime.html](https://www.postgresql.org/docs/current/datatype-datetime.html)).
 
 وفي الوقت الحالي، نقتصر على نوع البيانات `date`. ويقدّم [التوثيق](https://www.postgresql.org/docs/current/functions-datetime.html) نظرة عامة على دوال `date/time` التي توفّرها PostgreSQL.
 
-### استخراج … من
+### Extract … from (استخراج … من)
 
 يحتوي التاريخ على السنة والشهر واليوم. ويضم الوقت إضافة إلى ذلك الساعات والدقائق والثواني... وبالدالة [`EXTRACT`](https://www.postgresql.org/docs/current/functions-datetime.html#FUNCTIONS-DATETIME-EXTRACT) يمكنك استخراج جزء من تاريخ (أو وقت). ومثال صغير من قائمة المقررات لتوضيح ذلك:
 
@@ -317,11 +317,11 @@ FROM course;
 
 يعرض هذا الاستعلام قائمة بجميع المقررات مع الرمز والسنة التي دُرِّس فيها المقرر أول مرة. وقائمة الاحتمالات واسعة جدًا: month وweek وday وhour... (انظر [التوثيق](https://www.postgresql.org/docs/current/functions-datetime.html#FUNCTIONS-DATETIME-EXTRACT)).
 
-### الحساب بالتواريخ
+### Calculating with a date (الحساب بالتواريخ)
 
 يمكنك زيادة تاريخ أو إنقاصه بعدد صحيح، وطرح التواريخ بعضها من بعض، ونحو ذلك ([التوثيق](https://www.postgresql.org/docs/current/functions-datetime.html)).
 
-#### مثال 1: طرح التواريخ بعضها من بعض
+#### Example 1: subtracting dates from each other (مثال 1: طرح التواريخ بعضها من بعض)
 
 يحسب الاستعلام التالي لكل مقرر عدد الأيام التي سيدوم فيها أو دام. وبالطبع، إذا لم نعرف تاريخ الانتهاء، فلا يمكن حساب النتيجة وتحصل على القيمة `NULL`:
 
@@ -332,7 +332,7 @@ FROM course;
 
 ويبدو أن المقرر ذا الرمز 'MBI68A' هو المقرر الأطول مدة: 5477 يومًا.
 
-#### مثال 2: الدالتان age() وnow()
+#### Example 2: functions age() and now() (مثال 2: الدالتان age() وnow())
 
 يعرض مثال ثانٍ دالتين: `age()` و`now()`. كم عمري اليوم إذا وُلدت في 7 مايو 1967؟
 
@@ -342,7 +342,7 @@ SELECT age(now(),'1967-05-07');
 -- second alternative: SELECT age(timestamp '1967-05-07');
 ```
 
-## تغيير نوع البيانات
+## Changing data type (تغيير نوع البيانات)
 
 من المشكلات الكلاسيكية في لغات البرمجة ذات الأنواع *تحويل قيمة إلى نوع بيانات آخر*. فأنت تريد جمع عدد صحيح مع عدد عشري، أو تحويل عدد إلى سلسلة... وفي الإنجليزية يُسمّى هذا الإجراء 'to cast'.
 

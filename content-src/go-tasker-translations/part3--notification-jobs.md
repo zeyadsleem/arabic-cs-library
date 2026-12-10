@@ -2,7 +2,7 @@
 title: "مهام التذكير والتنبيه بالمتأخرات"
 ---
 
-## تنفيذ المهمة المجدولة
+## Running the scheduled job (تنفيذ المهمة المجدولة)
 
 ```go
 func (j *DueDateRemindersJob) Run(ctx context.Context, jobCtx *JobContext) error {
@@ -80,7 +80,7 @@ type OverdueNotificationsJob struct{}
 3. **التجميع**: `userTodos` تجمع المهام بحسب المستخدم. المستخدم الذي عنده خمس مهام مستحقّة غدًا يجب أن يتلقّى رسالة واحدة عنها، لا خمسًا.
 4. **الدفع إلى الطابور**: لكل مستخدم تُدفع مهمة بريد واحدة تحمل بيانات مهامه.
 
-## الحالات الأربع
+## The four states (الحالات الأربع)
 
 السجل نفسه يسجّل أربع مهام:
 
@@ -91,7 +91,7 @@ type OverdueNotificationsJob struct{}
 
 كلها تشترك في الشكل: `Name` و`Description` و`Run`. وهذا الشكل هو الواجهة التي تُدار بها، لا أسماء دوال متفرّقة.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: مهام التذكير والتنبيه بالمتأخرات](https://www.youtube.com/watch?v=ANSO2Y9szJI&t=3000s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

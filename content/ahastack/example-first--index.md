@@ -129,7 +129,7 @@ const count = await env.DB.prepare('SELECT value FROM counter WHERE id = 1')
 
   AHA counter   
 
-# العدّ: {count}
+# Count (العدّ): {count}
 
   ">
 
@@ -164,7 +164,7 @@ const count = await env.DB.prepare('SELECT value FROM counter WHERE id = 1')
 
  
 
-# العدّ: {count}
+# Count (العدّ): {count}
 
  Increment  Decrement">
 
@@ -215,7 +215,7 @@ const count = await env.DB.prepare(
 
  
 
-#  العدّ: {count}
+# Count (العدّ): {count}
 
      Increment     Decrement  ">
 
@@ -316,7 +316,7 @@ const count = await env.DB.prepare('SELECT value FROM counter WHERE id = 1')
 
   AHA counter   
 
-# العدّ: {count}
+# Count (العدّ): {count}
 
  Increment  Decrement  ">
 

@@ -4,7 +4,7 @@ lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# 2: Direct Links (الروابط المباشرة)
+# 2: Direct Links (الفصل 2: الروابط المباشرة)
 
 **Larry Peterson and Bruce Davie**
 

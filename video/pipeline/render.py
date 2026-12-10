@@ -22,13 +22,29 @@ PROBE_JS = r"""
 <script>
 window.addEventListener('load', async () => {
   try { await document.fonts.ready; } catch (e) {}
-  const families = ['Reem Kufi', 'IBM Plex Sans Arabic', 'Noto Naskh Arabic', 'IBM Plex Mono'];
-  // Check each family against text it is actually meant to set. The Arabic
-  // faces are subsetted to Arabic only, so the default Latin sample reports
-  // them as not loaded even when they are.
+  // Check the families the page actually applies, read from computed style,
+  // rather than a hardcoded list: a font declared in fonts.css but used by no
+  // element can never load, and reporting it false forever is noise.
+  const used = new Set();
+  document.querySelectorAll('body *').forEach((el) => {
+    const ff = getComputedStyle(el).fontFamily || '';
+    ff.split(',').forEach((part) => {
+      const name = part.trim().replace(/^["']|["']$/g, '');
+      if (name && !['sans-serif', 'serif', 'monospace', 'system-ui'].includes(name)) used.add(name);
+    });
+  });
+  const families = Array.from(used);
+  // The cards set Arabic at weight 600; the 400 face is subsetted and never
+  // loaded, so asking for 16px (400) answers for a weight nothing uses.
   const sample = { 'IBM Plex Mono': 'Aa 0123' };
+  const weights = ['600', '500', '400'];
   const fonts = {};
-  for (const f of families) fonts[f] = document.fonts.check('16px "' + f + '"', sample[f] || 'أبج');
+  for (const f of families) {
+    fonts[f] = weights.some(w => {
+      try { return document.fonts.check(w + ' 16px "' + f + '"', sample[f] || 'أبج'); }
+      catch (e) { return false; }
+    });
+  }
   const overflow = [];
   const nodes = document.querySelectorAll('h1, .eyebrow, .it .t, .naskh, pre, .head div, .stat .v, .k, .cap, .label, .cbody');
   nodes.forEach((el) => {
@@ -45,7 +61,10 @@ window.addEventListener('load', async () => {
       });
     }
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ fonts, overflow }));
+  // An entity that reaches the screen as text means the escaping and the bidi
+  // isolation fought: the card reads "&gt;" where a symbol belongs.
+  const leaks = ((document.body.innerText || '').match(/&(gt|lt|amp|quot|#\d+);/g) || []).slice(0, 4);
+  document.body.setAttribute('data-probe', JSON.stringify({ fonts, overflow, leaks }));
 });
 </script>
 """
@@ -80,17 +99,16 @@ def render(html: str, out_png: str, workdir: str, name: str) -> dict:
         fh.write(_inject(html))
 
     shot = os.path.join(workdir, f"{name}-raw.png")
-    res = _chrome([f"--force-device-scale-factor={SCALE}",
+    # One Chrome launch for both the screenshot and the probe. Two launches per
+    # card was most of the card phase; the flags compose.
+    res = _chrome(["--dump-dom", "--virtual-time-budget=4000",
+                   f"--force-device-scale-factor={SCALE}",
                    f"--window-size={STAGE[0]},{STAGE[1]}",
                    f"--screenshot={shot}", f"file://{page_path}"])
     if not os.path.exists(shot):
         raise SystemExit(f"chrome produced no screenshot for {name}: {res.stderr[-400:]}")
 
-    dom = _chrome(["--dump-dom", "--virtual-time-budget=4000",
-                   f"--force-device-scale-factor={SCALE}",
-                   f"--window-size={STAGE[0]},{STAGE[1]}",
-                   f"file://{page_path}"])
-    match = re.search(r'data-probe="([^"]*)"', dom.stdout)
+    match = re.search(r'data-probe="([^"]*)"', res.stdout)
     probe = {"fonts": {}, "overflow": []}
     if match:
         try:
