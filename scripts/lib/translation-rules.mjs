@@ -185,9 +185,12 @@ export const untranslatedLines = (markdown) => {
  * threshold by accident — `## Removing keys and values from a dictionary` is
  * five words.
  *
- * A heading that is only a name is not flagged here: the house style keeps brand
- * and tool names in English (`## SSH`), and a heading that carries no Latin at
- * all is `check-headings`' `no-latin` defect, not this one.
+ * Two paths, because the two failures look different. A heading that carries
+ * Arabic is judged on how much Arabic it carries: four Latin words with a
+ * one-word gloss behind them is an English heading wearing a translation. A
+ * heading that carries none is judged on shape, because the house style keeps
+ * brand and tool names in English (`## SSH`) and a heading that carries no Latin
+ * at all is `check-headings`' `no-latin` defect, not this one.
  *
  * @param {string} markdown @returns {string[]}
  */
@@ -197,11 +200,24 @@ export const headingProblems = (markdown) => {
     if (!HEADING_LINE.test(line)) continue;
     const latin = (line.match(/[A-Za-z]/g) || []).length;
     if (!latin) continue;
-    // Any Arabic at all clears the heading: the house style puts brand and tool
-    // names in English inside the bilingual heading, and
-    // `## Setting Up TypeScript with React Testing Library (إعداد …)` is
-    // correctly translated with most of its letters Latin.
-    if (/[\u0621-\u064A]/.test(line)) continue;
+    if (HEADING_NAME_EXEMPTIONS.has(headingKey(line))) continue;
+    // A heading that carries Arabic still has to carry enough of it. The house
+    // style is English in front, Arabic behind, and a single word behind a long
+    // English heading is a gloss, not a translation, so the share test that
+    // prose lines get applies here too, at the heading word threshold. Latin
+    // terms the heading shares with its Arabic half are the term it is about and
+    // are set aside first.
+    if (/[\u0621-\u064A]/.test(line)) {
+      const measured = withoutSharedHeadingTerms(line);
+      const words = measured.split(/\s+/).filter((token) => LATIN_WORD.test(token));
+      if (words.length < UNTRANSLATED_HEADING_MINIMUM_WORDS) continue;
+      const arabic = (measured.match(/[\u0621-\u064A]/g) || []).length;
+      const latinLetters = (measured.match(/[A-Za-z]/g) || []).length;
+      if (arabic + latinLetters === 0) continue;
+      if (arabic / (arabic + latinLetters) >= UNTRANSLATED_ARABIC_SHARE) continue;
+      found.push(line.trim());
+      continue;
+    }
     // A heading that is only a name is house style, not untranslated prose:
     // `### Jest`, `#### JSDOM`, `## jscodeshift`, `## map`. Three paths catch the
     // English ones: two ordinary lowercase words, a Latin function word (what
@@ -215,7 +231,6 @@ export const headingProblems = (markdown) => {
     const readsAsProse =
       prose.length >= 2 || HEADING_FUNCTION_WORD.test(cleaned) || titleCase.length >= 3;
     if (!readsAsProse) continue;
-    if (HEADING_NAME_EXEMPTIONS.has(headingKey(line))) continue;
     found.push(line.trim());
   }
   return found;
@@ -309,7 +324,51 @@ const COMPLETENESS_SOURCE_MINIMUM_WORDS = 120;
 export const SOURCE_COVERAGE_MINIMUM = 0.4;
 /** A line with at least this many Latin words, and this little Arabic, was left untranslated. */
 const UNTRANSLATED_MINIMUM_WORDS = 12;
+/** A heading is short, so it reaches the prose word count by accident; four Latin
+ * words in a heading are enough to judge it. */
+const UNTRANSLATED_HEADING_MINIMUM_WORDS = 4;
 const UNTRANSLATED_ARABIC_SHARE = 0.2;
+
+/** The contents of the last balanced parenthetical group at the end of a line.
+ *
+ * Headings nest: `Deleting a resource (DELETE) (حذف مورد (DELETE))`. The Arabic
+ * half is the outer group, so the scan counts depth instead of matching the
+ * innermost one.
+ *
+ * @param {string} line @returns {string|null}
+ */
+export const trailingParenthetical = (line) => {
+  const trimmed = line.trimEnd();
+  if (!trimmed.endsWith(')')) return null;
+  let depth = 0;
+  for (let i = trimmed.length - 1; i >= 0; i -= 1) {
+    const char = trimmed[i];
+    if (char === ')') depth += 1;
+    else if (char === '(') {
+      depth -= 1;
+      if (depth === 0) return trimmed.slice(i + 1, -1);
+    }
+  }
+  return null;
+};
+
+/** The Latin tokens a bilingual heading shares between its two halves.
+ *
+ * The terminology standard writes headings as `English (عربي)`, and the Arabic
+ * half keeps product and protocol names in Latin. A Latin token that appears in
+ * the Arabic half is the term the heading is about, not a line left untranslated.
+ *
+ * @param {string} line @returns {string}
+ */
+export const withoutSharedHeadingTerms = (line) => {
+  const arabicHalf = trailingParenthetical(line);
+  if (!arabicHalf) return line;
+  const shared = new Set(
+    (arabicHalf.match(/[A-Za-z][A-Za-z'’-]*/g) || []).map((token) => token.toLowerCase())
+  );
+  if (!shared.size) return line;
+  return line.replace(/[A-Za-z][A-Za-z'’-]*/g, (token) => (shared.has(token.toLowerCase()) ? '' : token));
+};
 /** Latin function words: `## Why It Matters` and `## Deploying to Production`
  * are English headings whose only lowercase words are short or absent, so the
  * two-lowercase-word test misses them. A closed list of function words catches

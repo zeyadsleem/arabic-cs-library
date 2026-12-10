@@ -296,6 +296,47 @@ const answer = 42;
   );
 });
 
+test('an English heading with a one-word Arabic gloss is still reported', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+## Setting Up TypeScript with React Testing Library (إعداد)
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.ok(
+    problems.some((p) => p.includes('heading(s) still in English')),
+    `a gloss of one word does not make the heading bilingual, got ${JSON.stringify(problems)}`
+  );
+});
+
+test('a heading with a real Arabic gloss stays quiet', () => {
+  const problems = validatePageTranslation(
+    'book--page',
+    SOURCE,
+    translation(`# عنوان الصفحة
+
+هذه فقرة تشرح الفكرة بما يكفي من الكلمات العربية لتقارن الأطوال، وتحتفظ
+بـ[مرجع](https://example.com/docs) وعيّنة شيفرة.
+
+## Setting Up TypeScript with React Testing Library (إعداد مكتبة الاختبارات)
+
+\`\`\`javascript
+const answer = 42;
+\`\`\`
+`)
+  );
+  assert.deepEqual(problems, []);
+});
+
 test('a product name on the closed list stays quiet', () => {
   const problems = validatePageTranslation(
     'book--page',
