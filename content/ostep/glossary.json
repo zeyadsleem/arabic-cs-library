@@ -136,6 +136,12 @@
       "firstSection": "17.3"
     },
     {
+      "en": "binary semaphore",
+      "ar": "إشارة ثنائية",
+      "firstPage": "threads-sema--index",
+      "firstSection": "31.2"
+    },
+    {
       "en": "blocked",
       "ar": "محجوبة",
       "firstPage": "cpu-intro--index",
@@ -322,10 +328,22 @@
       "firstSection": "2.2"
     },
     {
+      "en": "deadlock",
+      "ar": "الجمود",
+      "firstPage": "threads-sema--index",
+      "firstSection": "31.4"
+    },
+    {
       "en": "device driver",
       "ar": "سائق جهاز",
       "firstPage": "intro--index",
       "firstSection": "2.4"
+    },
+    {
+      "en": "dining philosophers",
+      "ar": "فلاسفة المائدة",
+      "firstPage": "threads-sema--index",
+      "firstSection": "31.6"
     },
     {
       "en": "direct execution",
@@ -1139,6 +1157,12 @@
       "firstSection": "preface"
     },
     {
+      "en": "reader-writer lock",
+      "ar": "قفل القارئ والكاتب",
+      "firstPage": "threads-sema--index",
+      "firstSection": "31.5"
+    },
+    {
       "en": "ready",
       "ar": "جاهزة",
       "firstPage": "cpu-intro--index",
@@ -1299,6 +1323,12 @@
       "ar": "قائمة منفصلة",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.4"
+    },
+    {
+      "en": "semaphore",
+      "ar": "إشارة",
+      "firstPage": "threads-sema--index",
+      "firstSection": "31"
     },
     {
       "en": "semaphores",
@@ -1485,6 +1515,12 @@
       "ar": "آمن للخيوط",
       "firstPage": "threads-locks-usage--index",
       "firstSection": "29"
+    },
+    {
+      "en": "thread throttling",
+      "ar": "خنق الخيوط",
+      "firstPage": "threads-sema--index",
+      "firstSection": "31.7"
     },
     {
       "en": "threads",
