@@ -394,5 +394,11 @@
     "page": "content/mooc/part-9--6-more-examples-with-classes.md",
     "term": "2 +",
     "reason": "Arithmetic fragment in bold inside an example, not a term gloss."
+  },
+  {
+    "course": "crafting-interpreters",
+    "page": "content/crafting-interpreters/representing-code--index.md",
+    "term": "abstract method",
+    "reason": "The source writes the phrase with a <span> element between the two words (\"abstract <span name=\\\"interpreter-pattern\\\">...method on Expr\"), so the contiguous-phrase check cannot see it. The pair is right."
   }
 ]
