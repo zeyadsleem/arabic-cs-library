@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/error-boundaries-and-suspense-boundaries",
+  "title": "حدود الأخطاء وحدود Suspense",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ebs-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتعامل حدود الأخطاء وحدود Suspense؟",
+      "options": [
+        "الانهيارات وحالات التحميل على التوالي",
+        "الأنواع والاختبارات",
+        "الشبكة والتخزين",
+        "التصميم والتنفيذ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حدود الأخطاء وحدود Suspense هما أدوات React للتعامل بلياقة مع ما لا يتوقّع — الانهيارات وحالات التحميل على التوالي.»"
+    },
+    {
+      "id": "ebs-catch",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تلتقط حدود الأخطاء؟",
+      "options": [
+        "أخطاء JavaScript أثناء التصيير وفي دورة الحياة وفي البانِي",
+        "أخطاء الشبكة فقط",
+        "أخطاء الأنواع",
+        "أخطاء CSS"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فحدود الأخطاء تلتقط أخطاء JavaScript أثناء التصيير وفي توابع دورة الحياة وفي البانِي»"
+    }
+  ]
+}

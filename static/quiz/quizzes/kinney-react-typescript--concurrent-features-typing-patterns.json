@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/concurrent-features-typing-patterns",
+  "title": "أنماط تحديد الأنواع للخصائص التزامنية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cfp-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُشبَّه الخصائص التزامنية في React؟",
+      "options": [
+        "بمراقب تدفّق لتحديثات واجهتك",
+        "بحوض سباحة",
+        "بخادم وسيط",
+        "بفرامل طوارئ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُشبه الخصائص التزامنية (concurrent features) في React وجود مراقب تدفّق لتحديثات واجهتك.»"
+    },
+    {
+      "id": "cfp-give",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تمنح الخصائص التزامنية React؟",
+      "options": [
+        "قدرة على تعدّد المهام",
+        "حذف الحالة",
+        "تسريع الشبكة",
+        "تقليل الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فكّر في الخصائص التزامنية على أنها تمنح React قدرةً على تعدّد المهام.»"
+    }
+  ]
+}

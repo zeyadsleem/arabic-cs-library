@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/understanding-reconciliation-react-19",
+  "title": "فهم المطابقة (Reconciliation) في React 19",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rec-dom",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الرؤية الجوهرية عن React وDOM أثناء التصيير؟",
+      "options": [
+        "لا تتعامل React مع DOM مباشرة أبدًا أثناء التصيير",
+        "تعدّل DOM مباشرة",
+        "تحذف DOM",
+        "تنسخ DOM"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**لا تتعامل React مع DOM مباشرة أبدًا أثناء الـ render**.»"
+    },
+    {
+      "id": "rec-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تبني React قبل تطبيق التغييرات؟",
+      "options": [
+        "تمثيلًا افتراضيًا تقارنه بالإصدار السابق",
+        "شجرة DOM جديدة",
+        "ملف CSS",
+        "نسخة من الحالة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بل تبني تمثيلًا افتراضيًا لما ينبغي أن تبدو عليه واجهة المستخدم، وتقارنه بالإصدار السابق، ثم تطبّق التغييرات الضرورية فقط.»"
+    }
+  ]
+}

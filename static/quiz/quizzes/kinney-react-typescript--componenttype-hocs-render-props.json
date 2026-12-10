@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/componenttype-hocs-render-props",
+  "title": "ComponentType والمكوّنات ذات الرتبة العليا وخصائص التصيير",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ctp-moved",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا حدث لمحتوى هذه الصفحة؟",
+      "options": [
+        "قُسِّم إلى أدلّة متخصّصة لزيادة التركيز والوضوح",
+        "حُذف",
+        "دُمج في صفحة واحدة",
+        "نُقل إلى فيديو"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«قُسِّم هذا المحتوى إلى أدلّة متخصّصة لزيادة التركيز والوضوح.»"
+    },
+    {
+      "id": "ctp-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي دليل يحيل محتوى المكوّنات ذات الرتبة العليا؟",
+      "options": [
+        "دليل أنواع المكوّنات ذات الرتبة العليا",
+        "دليل الأنماط",
+        "دليل الاختبارات",
+        "دليل الأداء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**راجع: [أنواع المكوّنات ذات الرتبة العليا](https://stevekinney.com/courses/react-typescript/higher-order-components-typing)»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/tree-shaking-optimization",
+  "title": "تحسين اهتزاز الشجرة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ts-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اهتزاز الشجرة؟",
+      "options": [
+        "إزالة الشيفرة الميتة من الحزمة",
+        "ضغط الصور",
+        "حذف المكوّنات",
+        "تقليل الطلبات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اهتزاز الشجرة (tree shaking) هو عملية إزالة الشيفرة الميتة من حزمتك — أي الشيفرة المستوردة لكن غير المستخدمة فعليًا.»"
+    },
+    {
+      "id": "ts-icons",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم هدرًا قد يسبّبه استيراد كل أيقونات Material-UI؟",
+      "options": [
+        "أكثر من 500KB",
+        "70KB",
+        "50KB",
+        "5KB"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أتستورد كل أيقونات Material-UI وأنت لا تستخدم إلا خمسًا؟ ذاك أكثر من 500KB من الهدر.»"
+    }
+  ]
+}

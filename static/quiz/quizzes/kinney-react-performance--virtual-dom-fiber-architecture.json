@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/virtual-dom-fiber-architecture",
+  "title": "الدوم الافتراضي ومعمارية Fiber",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fib-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما معمارية Fiber؟",
+      "options": [
+        "إعادة كتابة كاملة لخوارزمية React الأساسية",
+        "مكتبة حالة",
+        "أداة بناء",
+        "طبقة شبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فمعمارية **Fiber** في React إعادة كتابة كاملة لخوارزمية React الأساسية، تقدّم مفاهيم مثل **time-slicing (تقسيم الوقت)**، و**priority scheduling (جدولة الأولويات)**، و**interruptible rendering (التصيير القابل للمقاطعة)**»"
+    },
+    {
+      "id": "fib-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يؤثّر فهم Fiber مباشرة في شيفرتك؟",
+      "options": [
+        "لأنه يمكّنك من بناء مكوّناتك وتحديثات حالتك لتعمل مع الخوارزمية لا ضدّها",
+        "لأنه يقلّل الحزمة",
+        "لأنه يسرّع البناء",
+        "لأنه يحسّن الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فعندما تعرف كيف تجدول React العمل، وترتّب أولويات التحديثات، وتقرّر ما تصيّره ومتى، تستطيع بناء مكوّناتك وتحديثات حالتك لتعمل مع خوارزمية React لا ضدّها.»"
+    }
+  ]
+}
