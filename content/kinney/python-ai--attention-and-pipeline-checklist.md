@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/python-ai/attention-and-pipeline-checkl
 
 - اختر الـ task و**model ID (معرّف النموذج)**؛ وثبّت **revision (إصدارًا)** لأجل **reproducibility (قابلية إعادة الإنتاج)**.
 - انقل الحساب إلى GPU إن توفّر؛ وفكّر في 8-bit/4-bit عند حدود الذاكرة.
-- جمّع المدخلات في **batches (دفعات)** وفعّل **fast tokenizers (المُرمِّزات السريعة)**.
+- **Batch inputs (تجميع المدخلات)** وفعّل **fast tokenizers (المُرمِّزات السريعة)**.
 - اضبط **truncation (الاقتصاص)** و**padding (الحشو)** و**max length (الطول الأقصى)** بما يلائم المهمة.
 - سجّل اسم النموذج والـ revision والـ **seeds (البذور)** و**decoding parameters (معاملات فك الترميز)** لأغراض التدقيق.
 

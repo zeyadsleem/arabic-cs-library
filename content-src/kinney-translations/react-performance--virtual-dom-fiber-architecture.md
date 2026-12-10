@@ -12,7 +12,7 @@ title: "الدوم الافتراضي ومعمارية Fiber"
 
 ## The virtual DOM (الدوم الافتراضي)
 
-ليس الـ virtual DOM مجرّد تحسين للأداء — بل **programming model (نموذج برمجي)** يتيح **declarative UIs (واجهات مستخدم تصريحية)**:
+ليس الـ virtual DOM مجرّد تحسين للأداء — بل **programming model (نموذج برمجي)** يتيح **declarative UI (واجهات مستخدم تصريحية)**:
 
 ```typescript
 // What the Virtual DOM actually is
