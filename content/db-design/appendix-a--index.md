@@ -1,5 +1,5 @@
 ---
-title: "الملحق A: نموذج بيانات تسجيل في جامعة"
+title: "University Registration Data Model Example (الملحق A: نموذج بيانات تسجيل في جامعة)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/back-matter/appendix-a-university-registration-data-model-example/
 ---
@@ -22,7 +22,7 @@ source: https://opentextbc.ca/dbdesign01/back-matter/appendix-a-university-regis
 
 قاعدة بيانات الجامعة أدناه هي نموذج بيانات (data model) ممكن واحد يصف مجموعة المتطلبات أعلاه. ويتكوّن النموذج من عدة أجزاء، تبدأ بمخطط الكيانات والعلاقات (ERD)‏ (entity relationship diagram) ثم يليها وصف مكتوب لأنواع الكيانات والقيود (constraints) والافتراضات.
 
-## عملية التصميم
+## Design Process (عملية التصميم)
 
 انظر الشكل A.1.
 
@@ -34,7 +34,7 @@ source: https://opentextbc.ca/dbdesign01/back-matter/appendix-a-university-regis
 
 ![مخطط الكيانات والعلاقات لنموذج تسجيل الجامعة](/images/db-design/appendix-a-0-Ch_14_University_Example_ERD_300x189.webp)
 
-### الكيان (Entity)
+### Entity (الكيان)
 
 Student (StudentID, Name, Registered, Region, StaffNo)
 
@@ -46,7 +46,7 @@ Enrollment (StudentlD, CourseCode, DateEnrolled, FinalGrade)
 
 Assignment (StudentID, CourseCode, AssignmentNo, Grade)
 
-### القيود (Constraints)
+### Constraints (القيود)
 
 - لا يمكن لعضو هيئة التدريس أن يكون معلّمًا تربويًا أو مرشدًا أكاديميًا إلا للطلاب الموجودين في المنطقة نفسها التي يقع فيها.
 - لا يمكن للطلاب أن يسجلوا في مقررات تتجاوز قيمتها 180 نقطة في أي وقت واحد.
@@ -54,12 +54,12 @@ Assignment (StudentID, CourseCode, AssignmentNo, Grade)
 - يمكن أن يكون للمقرر ذي الـ 30 نقطة ما يصل إلى خمسة واجبات؛ ويمكن أن يكون للمقرر ذي الـ 15 نقطة ما يصل إلى ثلاثة واجبات.
 - الخاصية Grade (في Assignment) لها قيمة عبارة عن علامة من 100.
 
-### الافتراضات (Assumptions)
+### Assumptions (الافتراضات)
 
 - لكل طالب تسجيل واحد على الأكثر في المقرر، إذ لا يُسجَّل سوى التسجيلات الحالية.
 - لا يمكن تسليم الواجب إلا مرة واحدة.
 
-### العلاقات (تشمل التعددية (cardinality))
+### Relationships (includes cardinality) (العلاقات تشمل التعددية)
 
 بالاستناد إلى الشكل A.2، لاحِظ أن الطالب (السجل) مرتبط (مسجل) بعدد من المقررات يتراوح بين 1 كحد أدنى وعدد كبير كحد أقصى.
 
@@ -99,6 +99,6 @@ Assignment (StudentID, CourseCode, AssignmentNo, Grade)
 
 ![علاقة التسجيل إلى الواجب](/images/db-design/appendix-a-5-Ch_14_Enrollment_to_Assignment_300x118.webp)
 
-## نسبة العمل (Attribution)
+## Attribution (نسبة العمل)
 
 هذا العمل تكييف (adaptation) وليس اشتقاقًا (derivation)، لأن المؤلف كتب نصفه. المصدر: [http://openlearn.open.ac.uk/mod/oucontent/view.php?id=397581&section=8.2](http://openlearn.open.ac.uk/mod/oucontent/view.php?id=397581&section=8.2)

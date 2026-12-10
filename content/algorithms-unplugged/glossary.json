@@ -4,6 +4,13 @@
   "updated": "2026-12-10",
   "terms": [
     {
+      "en": "Quicksort",
+      "ar": "الترتيب السريع",
+      "firstPage": "ch03_fast_sorting--index",
+      "firstSection": "3",
+      "note": "the page glosses it as (Quicksort), capitalised as the book does"
+    },
+    {
       "en": "array",
       "ar": "مصفوفة",
       "firstPage": "ch01_binary_search--index",
@@ -100,13 +107,6 @@
       "firstPage": "ch07_depth_first_search--index",
       "firstSection": "7",
       "note": "the page's Arabic for the queue the breadth-first variant uses"
-    },
-    {
-      "en": "Quicksort",
-      "ar": "الترتيب السريع",
-      "firstPage": "ch03_fast_sorting--index",
-      "firstSection": "3",
-      "note": "the page glosses it as (Quicksort), capitalised as the book does"
     },
     {
       "en": "recursion",

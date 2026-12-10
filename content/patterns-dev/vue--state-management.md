@@ -1,5 +1,5 @@
 ---
-title: إدارة الحالة
+title: "State Management (إدارة الحالة)"
 lang: ar
 source: https://www.patterns.dev/vue/state-management/
 ---
@@ -16,7 +16,8 @@ source: https://www.patterns.dev/vue/state-management/
 <script setup>
 import { ref } from "vue";
 const numbers = ref([1, 2, 3]);
-</script>```
+</script>
+```
 
 تُهيّئ الدالة `ref()` المكوّن ليكون *تفاعليًا* (reactive). وإذا تغيّرت قيمة خاصية تفاعلية مستخدَمة في القالب، فإن عرض المكوّن سيُعاد عرضه ليُظهر التغيير.
 
@@ -26,7 +27,7 @@ const numbers = ref([1, 2, 3]);
 
 قبل أن نتناول كيفية إدارتنا للحالة في التطبيق، سنبدأ بالنظر في كيفيةVERBirement **الخصائص** (props) مشاركة البيانات بين المكوّنات الأصل والفرعية.
 
-## الخصائص
+## Props (الخصائص)
 
 لنفترض لدينا تطبيقًا افتراضيًا يحتوي في البداية على مكوّن أصل ومكوّن فرعي فقط. ويمنحنا Vue القدرة على استخدام **الخصائص** (props) لتمرير البيانات من المكوّن الأصل إلى المكوّن الفرعي.
 
@@ -46,7 +47,8 @@ const numbers = ref([1, 2, 3]);
 import { ref } from "vue";
 import ChildComponent from "./ChildComponent";
 const numbers = ref([1, 2, 3]);
-</script>```
+</script>
+```
 
 **ChildComponent**
 
@@ -58,7 +60,8 @@ const numbers = ref([1, 2, 3]);
 </template>
 <script setup>
 const { buttonText } = defineProps(["numbers"]);
-</script>```
+</script>
+```
 
 يمرّر المكوّن `ParentComponent` مصفوفة `numbers` كخصائص (props) تحمل الاسم نفسه إلى `ChildComponent`. و`ChildComponent` يربط ببساطة قيمة `numbers` على قالبه.
 
@@ -81,7 +84,7 @@ const numbers = ref([1, 2, 3]);
 
 [Open CodeSandbox](https://codesandbox.io/embed/state-management-1-wsgmql)
 
-## أحداث المكوّنات
+## Component Events (أحداث المكوّنات)
 
 ماذا لو احتجنا إلى إيجاد طريقة للتواصل في الاتجاه المعاكس؟ ويمكن أن يكون أحد الأمثلة السماح للمستخدم بإدخال عدد جديد إلى المصفوفة المعروضة في المثال أعلاه من المكوّن الفرعي.
 
@@ -107,7 +110,8 @@ Add new number
 </template>
 <script setup>
 const { numbers } = defineProps(["numbers"]);
-</script>```
+</script>
+```
 
 **ParentComponent**
 
@@ -121,7 +125,8 @@ const { numbers } = defineProps(["numbers"]);
 import { ref } from "vue";
 import ChildComponent from "./ChildComponent";
 const numbers = ref([1, 2, 3]);
-</script>```
+</script>
+```
 
 يمتلك المكوّن `ChildComponent` حقل إدخال يلتقط قيمة `number` وزرًّا يُصدر حدثًا مخصّصًا اسمه `number-added` يحمل قيمة `number` الملتقطة.
 
@@ -149,7 +154,7 @@ const numbers = ref([1, 2, 3]);
 
 [Open CodeSandbox](https://codesandbox.io/embed/state-management-2-m52vxf)
 
-## إدارة حالة بسيطة
+## Simple State Management (إدارة حالة بسيطة)
 
 يمكننا استخدام الخصائص لتمرير البيانات إلى الأسفل والأحداث المخصّصة لإرسال الرسائل إلى الأعلى. وكيف يمكننا تمرير البيانات أو تيسير التواصل بين مكوّنين مختلفين شقيقين؟
 
@@ -168,7 +173,8 @@ numbers: [1, 2, 3],
 addNumber(newNumber) {
 this.numbers.push(newNumber);
 },
-});```
+});
+```
 
 يحتوي المخزن على مصفوفة `numbers` وطريقة `addNumber` التي تقبل حمولة (payload) وتُحدّث مباشرةً قيمة `numbers` في المخزن.
 
@@ -186,7 +192,8 @@ this.numbers.push(newNumber);
 </template>
 <script setup>
 import { store } from "../store.js";
-</script>```
+</script>
+```
 
 ويمكننا الآن أن يكون لدينا مكوّن آخر يُسمّى `NumberSubmit` يسمح للمستخدم بإضافة عدد جديد إلى مصفوفة بياناتنا:
 
@@ -203,7 +210,8 @@ import { store } from "../store.js";
 import { ref } from "vue";
 import { store } from "../store.js";
 const numberInput = ref(0);
-</script>```
+</script>
+```
 
 يمتلك المكوّن `NumberSubmit` طريقة `addNumber()` تستدعي تغيير (mutation) المخزن `store.addNumber()` وتمرّر الحمولة المتوقّعة.
 
@@ -253,7 +261,8 @@ function addNumber(newNumber) {
 this.numbers.push(newNumber);
 }
 return { numbers, addNumber };
-});```
+});
+```
 
 في المثال أعلاه، نعرّف مخزنًا يُسمّى `numbers` بحالة أولية تحتوي على خاصية `numbers`. ونعرّف أيضًا إجراءً واحدًا هو `addNumber()` يعدّل حالة `numbers`.
 
@@ -267,7 +276,8 @@ import "./styles.css";
 const app = createApp(App);
 const pinia = createPinia();
 app.use(pinia);
-app.mount("#app");```
+app.mount("#app");
+```
 
 في هذه اللحظة، يمكننا استخدام المخزن الذي أنشأناه حديثًا في مكوّناتنا. وفي المكوّن `NumberDisplay`، سنستورد الدالة `useNumbersStore()` من ملف المخزن ونستدعيها للحصول على الوصول إلى نسخة المخزن. ويمكننا بعد ذلك الإشارة إلى قيمة `numbers` في المخزن داخل قالب المكوّن.
 
@@ -280,7 +290,8 @@ app.mount("#app");```
 <script setup>
 import { useNumbersStore } from "../store";
 const store = useNumbersStore();
-</script>```
+</script>
+```
 
 وفي المكوّن `NumberSubmit`، يمكننا فعل الشيء نفسه كما في الأعلى للوصول إلى طريقة المخزن `addNumber()` التي ستُستخدم لتحديث خاصية `numbers` في المخزن.
 
@@ -296,7 +307,8 @@ import { ref } from "vue";
 import { useNumbersStore } from "../store";
 const store = useNumbersStore();
 const numberInput = ref(0);
-</script>```
+</script>
+```
 
 مع هذه التغييرات، سيتصرّف تطبيقنا تمامًا كما كان من قبل.
 
@@ -323,11 +335,11 @@ import { defineStore } from "pinia";
 
 ![Pinia داخل أدوات مطوّر Vue](/images/patterns-dev/vue-state-management-4-pinia_vue_devtools.webp)
 
-## ما هي الطريقة الصحيحة؟
+## What’s the correct way? (ما هي الطريقة الصحيحة؟)
 
 لكل طريقة لإدارة حالة مستوى التطبيق مزاياها وعيوبها.
 
-### مخزن بسيط
+### Simple Store (مخزن بسيط)
 
 - **الإيجابي**: سهل الإنشاء نسبيًا.
 - **السلبي**: الحالة وتغيّرات الحالة المحتملة غير معرّفة صراحةً.
@@ -339,7 +351,7 @@ import { defineStore } from "pinia";
 
 في النهاية، الأمر يعود إلينا في فهم ما هو مطلوب في تطبيقنا وما قد يكون أفضل نهج.
 
-## مصادر مفيدة
+## Helpful resources (مصادر مفيدة)
 
 - [الخصائص | توثيق Vue](https://vuejs.org/guide/components/props.html#props)
 - [أحداث المكوّنات | توثيق Vue](https://vuejs.org/guide/components/events.html#component-events)

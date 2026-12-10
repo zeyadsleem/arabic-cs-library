@@ -1,5 +1,5 @@
 ---
-title: مقدمة
+title: "Introduction (مقدمة)"
 lang: ar
 source: https://www.patterns.dev/vue/
 ---

@@ -1,10 +1,10 @@
 ---
-title: "هندسة السحابة - متقدّم"
+title: "Cloud Engineering - Advanced (هندسة السحابة - متقدّم)"
 lang: ar
 source: https://devopsroadmap.io/growth/cloud
 ---
 
-# هندسة السحابة - متقدّم
+# Cloud Engineering - Advanced (هندسة السحابة - متقدّم)
 
 سيغطّي هذا القسم مواضيع هندسة السحابة المتقدّمة مثل السحابة المتعدّدة (Multi Cloud)، والحياد السحابي (Cloud Agnosticism)، والحوسبة الطرفية (Edge Computing).
 
@@ -30,7 +30,7 @@ FinOps هو نهج لتحسين تكاليف السحابة، يضمن المس�
 
 ## FinOps - AWS
 
-### ما الذي تحتاج إلى معرفته {#finOps-aws-what-you-need-to-know}
+### What you need to know (ما الذي تحتاج إلى معرفته) {#finOps-aws-what-you-need-to-know}
 
 فيما يلي بعض الاستراتيجيات لتحسين تكاليف سحابة AWS.
 
@@ -57,7 +57,7 @@ FinOps هو نهج لتحسين تكاليف السحابة، يضمن المس�
 - يؤدي الانتقال إلى Amazon Aurora I/O-Optimized إلى زيادة تكاليف النسخ بنحو 25٪، بما يشمل عمليات الإدخال/الإخراج (I/O)، ما يجعله خيارًا مثاليًا لأحمال العمل ذات الإدخال/الإخراج المرتفع. ويوفّر هذا الخيار قابلية أفضل للتنبؤ بالتكلفة ويمكن أن يقلّل التكاليف الإجمالية حين يكون الطلب على الإدخال/الإخراج كبيرًا.
 - قد يفرض مزوّدو السحابة رسومًا على العناقيد غير المرقّاة إلى إصدار مدعوم. وبالنسبة لـ RDS، قد يتطلّب استخدام محرّكات قواعد بيانات قديمة الدعم الموسّع (Extended Support)، ما يؤدّي إلى نفقات إضافية.
 
-### مصادر {#finOps-aws-resources}
+### Resources (مصادر) {#finOps-aws-resources}
 
 - [إرشادات لإدارة التمويل السحابي على AWS - AWS Docs](https://aws.amazon.com/solutions/guidance/cloud-financial-management-on-aws/)
 - [مدوّنة AWS - منشورات FinOps](https://aws.amazon.com/blogs/aws-cloud-financial-management/tag/finops/)

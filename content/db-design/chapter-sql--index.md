@@ -1,5 +1,5 @@
 ---
-title: "لغة الاستعلامات البنيوية"
+title: "SQL Structured Query Language (لغة الاستعلامات البنيوية)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/sql-structured-query-language/
 ---
@@ -153,7 +153,7 @@ City                       Char(25)          NULL,
 )
 ```
 
-## إنشاء قاعدة البيانات
+## Create Database (إنشاء قاعدة البيانات)
 
 ```sql
 [CONSTRAINT constraint_name]
@@ -305,7 +305,7 @@ Add CONSTRAINT df_city DEFAULT ‘Vancouver’ FOR City
 sp_addtype ssn, ‘varchar(11)’, ‘NOT NULL’
 ```
 
-## نوع البيانات
+## Data Type (نوع البيانات)
 
 ```sql
 CREATE TABLE SINTable
@@ -353,7 +353,7 @@ DROP TABLE tblHotel
 
 Smallint – بيانات عدد صحيح من 2^15 (-32,768) إلى 2^15 – 1 (32,767)
 
-## المصطلحات الأساسية
+## Key Terms (المصطلحات الأساسية)
 
 - **DDL:** اختصار لغة تعريف البيانات (data definition language)
 
@@ -366,7 +366,7 @@ Smallint – بيانات عدد صحيح من 2^15 (-32,768) إلى 2^15 – 1 
 
 Tinyint – بيانات عدد صحيح من 0 إلى 255
 
-## تمارين
+## Exercises (تمارين)
 
 1. استعن بالمعلومات الواردة في تمرين الفصل 9، ونفّذ المخطط باستخدام Transact SQL (أظهر عبارات SQL لكل جدول). ونفّذ القيود أيضًا.
 2. أنشئ الجدول الموضّح هنا في SQL Server وأظهر العبارات التي استخدمتها.
@@ -422,7 +422,7 @@ Varbinary – بيانات ثنائية بطول متغير لا يتجاوز 8,
 
 Image – بيانات ثنائية بطول متغير لا يتجاوز 2^31 – 1 (2,147,483,647) بايت
 
-## قيود الأعمدة الاختيارية
+## Optional Column Constraints (قيود الأعمدة الاختيارية)
 
 قيود الأعمدة الاختيارية (Optional ColumnConstraints) هي NULL وNOT NULL وUNIQUE وPRIMARY KEY وDEFAULT، وتُستخدم لتهيئة قيمة للسجل الجديد. ويشير قيد العمود NULL إلى أن القيم الفارغة (null) مسموح بها، أي أنه يمكن إنشاء صف من دون قيمة لهذا العمود. أما قيد العمود NOT NULL فيشير إلى أنه يجب تزويد قيمة عند إنشاء صف جديد.
 
@@ -450,11 +450,11 @@ USE SW CREATE TABLE PROJECT ( ProjectID Int NOT NULL IDENTITY (1000,100), Projec
 
 USE SW CREATE TABLE ASSIGNMENT ( ProjectID Int NOT NULL, EmployeeNumber Int NOT NULL, HoursWorked Numeric(6,2) NULL, );
 
-## قيود الجدول
+## Table Constraints (قيود الجدول)
 
 تُحدَّد قيود الجدول بالكلمة المفتاحية CONSTRAINT، ويمكن استخدامها لتطبيق القيود المختلفة الموصوفة أدناه.
 
-### قيد IDENTITY
+### IDENTITY constraint (قيد IDENTITY)
 
 يمكننا استخدام قيد العمود الاختياري IDENTITY لتوفير قيمة فريدة متزايدة لذلك العمود. وتُستخدم أعمدة الهوية (identity) غالبًا مع قيود PRIMARY KEY لتكون معرّفًا فريدًا للصف في الجدول. ويمكن إسناد خاصية IDENTITY إلى عمود من نوع tinyint أو smallint أو int أو decimal أو numeric. ويمتنع هذا القيد:
 
@@ -493,7 +493,7 @@ CREATE TABLE tblHotel ( HotelNo Int IDENTITY (1,1), Name Char(50) NOT NULL, Addr
 
 CREATE TABLE EMPLOYEES ( EmployeeNo CHAR(10) NOT NULL UNIQUE, )
 
-### قيد FOREIGN KEY (مفتاح أجنبي)
+### FOREIGN KEY constraint (قيد FOREIGN KEY: مفتاح أجنبي)
 
 يعرّف قيد FOREIGN KEY‏ (FK) عمودًا أو مجموعة أعمدة تقابل قيمها المفتاح الأساسي (PRIMARY KEY)‏ (PK) لجدول آخر.
 
@@ -511,7 +511,7 @@ CREATE TABLE EMPLOYEES ( EmployeeNo CHAR(10) NOT NULL UNIQUE, )
 
 USE HOTEL GO CREATE TABLE tblRoom ( HotelNo Int NOT NULL , RoomNo Int NOT NULL, Type Char(50) NULL, Price Money NULL, PRIMARY KEY (HotelNo, RoomNo), FOREIGN KEY (HotelNo) REFERENCES tblHotel )
 
-### قيد CHECK
+### CHECK constraint (قيد CHECK)
 
 يقيد قيد CHECK القيم التي يمكن إدخالها في الجدول.
 
@@ -532,7 +532,7 @@ USE HOTEL GO CREATE TABLE tblRoom ( HotelNo Int NOT NULL, RoomNo Int NOT NULL, T
 
 GO CREATE TABLE SALESREPS ( Empl_num Int Not Null CHECK (Empl_num BETWEEN 101 and 199), Name Char (15), Age Int CHECK (Age >= 21), Quota Money CHECK (Quota >= 0.0), HireDate DateTime, CONSTRAINT QuotaCap CHECK ((HireDate < “01-01-2004”) OR (Quota <=300000)) )
 
-### قيد DEFAULT
+### DEFAULT constraint (قيد DEFAULT)
 
 يُستخدم قيد DEFAULT لتزويد قيمة تُضاف تلقائيًا إلى العمود إذا لم يزوّد المستخدم بقيمة.
 
@@ -548,7 +548,7 @@ GO CREATE TABLE SALESREPS ( Empl_num Int Not Null CHECK (Empl_num BETWEEN 101 an
 
 USE HOTEL ALTER TABLE tblHotel Add CONSTRAINT df_city DEFAULT ‘Vancouver’ FOR City
 
-## الأنواع المعرَّفة من المستخدم
+## User Defined Types (الأنواع المعرَّفة من المستخدم)
 
 دائمًا تستند الأنواع المعرَّفة من المستخدم (user defined types) إلى نوع بيانات يوفّره النظام. وهي تستطيع فرض سلامة البيانات وتسمح بالقيم الفارغة (nulls).
 
@@ -610,6 +610,6 @@ SEQUEL: اختصار لعبارة Structured English Query Language؛ صُمِّ
 
 استخدم الشكل 15.2 للإجابة عن الأسئلة من 4 إلى 10. اكتب شيفرة SQL لتغيير رمز الوظيفة (job code) إلى 501 للموظف الذي رقمه الوظيفي (personnel number) هو 107. وبعد إتمام المهمة، افحص النتائج، ثم أعِد رمز الوظيفة إلى قيمته الأصلية. وبافتراض أن البيانات المبيَّنة في جدول Employee قد أُدخلت، اكتب شيفرة SQL التي تسرد جميع الخصائص لرمز وظيفة قدره 502. اكتب شيفرة SQL لحذف صف الشخص المعروف باسم William Smithfield، الذي توظّف في 22 يونيو 2004، والذي تصنيف رمز وظيفته هو 500. (تلميح: استخدم المعاملات المنطقية (logical operators) لتضمّن كل المعطيات الواردة في هذه المسألة.) أضف الخاصيتين EMP_PCT وPROJ_NUM إلى جدول Employee. وتُعدّ EMP_PCT نسبة المكافأة التي تُدفع لكل موظف. باستخدام أمر واحد، اكتب شيفرة SQL التي تُدخل رقم المشروع (PROJ_NUM) = 18 لكل الموظفين الذين تصنيف وظيفتهم (JOB_CODE) هو 500. باستخدام أمر واحد، اكتب شيفرة SQL التي تُدخل رقم المشروع (PROJ_NUM) = 25 لكل الموظفين الذين تصنيف وظيفتهم (JOB_CODE) هو 502 أو أعلى. اكتب شيفرة SQL التي تغيّر قيمة PROJ_NUM إلى 14 لهؤلاء الموظفين الذين توظّفوا قبل 1 يناير 1994، والذين رمز وظيفتهم 501 على الأقل. (يمكنك افتراض أن الجدول سيُعاد إلى حالته الأصلية السابقة لهذا السؤال.) وانظر أيضًا الملحق C: مختبر SQL مع الحل
 
-## المراجع
+## References (المراجع)
 
 Date, C.J. Relational Database Selected Writings. Reading: Mass: Addison-Wesley Publishing Company Inc., 1986, p. 269-311.
