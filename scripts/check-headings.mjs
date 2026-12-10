@@ -24,6 +24,11 @@
 //   node scripts/check-headings.mjs --all --verbose  # every course, every line listed
 //   node scripts/check-headings.mjs --bilingual-only # only courses whose pages carry both languages
 //   node scripts/check-headings.mjs --json
+//   node scripts/check-headings.mjs discrete-math --against origin/main
+//                                                   # also report Arabic the pass
+//                                                   # made shorter than it was at
+//                                                   # that ref, i.e. the branch's
+//                                                   # own diff against main
 //
 // A course is "bilingual" when its Arabic pages are staged in
 // content-src/<course>-translations/ against English in content-src/<course>/,
@@ -187,6 +192,7 @@ function checkCourse(course) {
   const violations = [];
   const warnings = [];
   let headings = 0;
+  let sourced = 0;
   for (const file of files) {
     const rel = path.relative(dir, file);
     const { headings: found, body } = scan(file);
@@ -232,6 +238,7 @@ function checkCourse(course) {
     // from the page's own source and continues into a parenthetical.
     const source = sourceHeadings(course, rel);
     if (!source) continue;
+    sourced += 1;
     const sourceTexts = source.headings
       .map((h) => h.text.trim())
       .filter((t) => t.length >= 4)
@@ -264,7 +271,15 @@ function checkCourse(course) {
       });
     }
   }
-  return { course, files: files.length, headings, violations, warnings, levels: levelSplit(violations) };
+  return {
+    course,
+    files: files.length,
+    headings,
+    sourced,
+    violations,
+    warnings,
+    levels: levelSplit(violations),
+  };
 }
 
 const courses = (named.length ? named : listCourses()).filter((course) =>
@@ -278,6 +293,18 @@ if (unknown.length) {
 }
 
 const results = scoped.map(checkCourse);
+// A course with pages but no source to align them against is not checked for
+// a lost marker or a shortened Arabic: only the no-Latin scan ran. Say so,
+// because "clean" there means less than it does for the rest.
+const unaudited = results.filter((r) => r.files && !r.sourced);
+if (unaudited.length) {
+  console.error(
+    `unaudited (${unaudited.length} course(s), no source in content-src to align against): ${unaudited
+      .map((r) => r.course)
+      .join(', ')}`,
+  );
+}
+
 const failing = results.filter((r) => r.violations.length);
 const total = results.reduce((sum, r) => sum + r.violations.length, 0);
 
@@ -289,6 +316,8 @@ if (json) {
           course: r.course,
           pages: r.files,
           headings: r.headings,
+          sourced: r.sourced,
+          unaudited: !r.sourced,
           violations: r.violations.length,
           noLatin: r.violations.filter((v) => v.kind === 'no-latin').length,
           h1: r.levels.h1,

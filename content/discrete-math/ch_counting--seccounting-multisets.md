@@ -4,7 +4,7 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html
 ---
 
-## 3.5 Counting Multisets (عدّ المجموعات المتعدّدة)
+## 3.5 Counting Multisets (القسم 3.5 عدّ المجموعات المتعدّدة)
 
 ### Objectives (الأهداف)
 
@@ -44,7 +44,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html
 
 في هذا القسم، سنستكشف كيف يمكن استعمال المجموعات المتعدّدة لتمثيل طيف واسع من مسائل العدّ. ثمّ سنضع طريقة لترجمة المجموعات المتعدّدة إلى نوع خاصّ من السلاسل الثنائية (bit-strings) حتى نتمكّن من استعمال الأعداد في مثلث باسكال (Pascal’s triangle) لعدّ عدد المجموعات المتعدّدة.
 
-#### Preview Activity (نشاط تمهيدي)
+#### Preview Activity (ورقة العمل: نشاط تمهيدي)
 #### 1.
 
 اعثر على مجموعة من الأشياء المتطابقة، ربّما عملات معدنية أو مكعّبات سكّر. واحضر أيضًا بضعة فواصل،قد تكون أعوان أسنان، أو كبريت، أو أقلام.
@@ -89,7 +89,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html
 
 تلميح. ابحث في مثلث باسكال عن الأعداد التي وجدتَها في الأسئلة السابقة.
 
-### Have Some Cookies (خذ بعض البسكويت)
+### Have Some Cookies (قسم فرعي: خذ بعض البسكويت)
 
 تأمّل مسألة العدّ التالية:
 
@@ -139,7 +139,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html
 
 يمكن أيضًا طرح هذا المثال الأخير بوصفه مسألة عن حلّ معادلات ذات حلول صحيحة غير سالبة. وبشكل خاصّ، كان يمكننا أن نطلب حلول المعادلة \(a+b+c+d+e = 12\text{.}\) وتخيّل كلّ متغيّر على أنّه يحدّد عدد الكتب التي تذهب إلى كلّ رفّ. وسنطرح أسئلة مباشرة بهذا الأسلوب، لكنّ إدراك كيفية تمثيل الأسئلة الأخرى على صورة معادلة كهذه قد يكون مفيدًا.
 
-### Representing Multisets with Bit Strings (تمثيل المجموعات المتعدّدة بالسلاسل الثنائية)
+### Representing Multisets with Bit Strings (قسم فرعي: تمثيل المجموعات المتعدّدة بالسلاسل الثنائية)
 
 لنعد الآن إلى مسألة توزيع 7 قطع بسكويت على 4 أطفال الأصلية، ولنعدّ فعلًا عدد النتائج.
 
@@ -222,7 +222,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html
 
 ما الأسئلة التي تدور في ذهنك بعد قراءة هذا القسم؟ اكتب على الأقلّ سؤالًا واحدًا عن محتوى هذا القسم يثير فضولك.
 
-### Practice Problems (مسائل تدريبية)
+### Practice Problems (تمارين: مسائل تدريبية)
 
 #### 1.
 
@@ -285,7 +285,7 @@ source: https://discrete.openmathbooks.org/dmoi4/sec_counting-multisets.html
 3. سمحت لنفسك بكميات متعدّدة من النكهة نفسها؟
 4. سمحت لنفسك بكميات متعدّدة، وتهمّك الترتيب الذي تُضاف به النكهات؟
 
-### Additional Exercises (تمارين إضافية)
+### Additional Exercises (تمارين: تمارين إضافية)
 
 #### 1.
 
