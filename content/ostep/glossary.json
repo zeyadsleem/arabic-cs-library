@@ -118,6 +118,12 @@
       "firstSection": "2.6"
     },
     {
+      "en": "Belady’s anomaly",
+      "ar": "مفارقة بيلادي",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22.3"
+    },
+    {
       "en": "best fit",
       "ar": "الملاءمة الأفضل",
       "firstPage": "vm-freespace--index",
@@ -346,6 +352,12 @@
       "firstSection": "7.2"
     },
     {
+      "en": "FIFO",
+      "ar": "الوارد أولًا يخرج أولًا",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22.3"
+    },
+    {
       "en": "file descriptors",
       "ar": "واصفات ملفات",
       "firstPage": "cpu-intro--index",
@@ -568,6 +580,12 @@
       "firstSection": "9"
     },
     {
+      "en": "LRU",
+      "ar": "الأقل استخدامًا مؤخرًا",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22.5"
+    },
+    {
       "en": "mechanisms",
       "ar": "الآليات",
       "firstPage": "preface--index",
@@ -689,6 +707,12 @@
       "firstSection": "preface"
     },
     {
+      "en": "optimal replacement policy",
+      "ar": "سياسة الإحلال المثلى",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22.2"
+    },
+    {
       "en": "oracle",
       "ar": "العرّاف",
       "firstPage": "cpu-sched--index",
@@ -735,6 +759,12 @@
       "ar": "إطار صفحة",
       "firstPage": "vm-paging--index",
       "firstSection": "18.1"
+    },
+    {
+      "en": "page replacement policy",
+      "ar": "سياسة إحلال الصفحات",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22"
     },
     {
       "en": "page table",
@@ -1253,6 +1283,12 @@
       "firstSection": "19.2"
     },
     {
+      "en": "thrashing",
+      "ar": "التراجع",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22.11"
+    },
+    {
       "en": "threads",
       "ar": "الخيوط",
       "firstPage": "preface--index",
@@ -1467,6 +1503,12 @@
       "ar": "سرقة العمل",
       "firstPage": "cpu-sched-multi--index",
       "firstSection": "10.5"
+    },
+    {
+      "en": "working set",
+      "ar": "مجموعة العمل",
+      "firstPage": "vm-beyondphys-policy--index",
+      "firstSection": "22.10"
     },
     {
       "en": "workload",
