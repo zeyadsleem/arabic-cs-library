@@ -1,0 +1,50 @@
+---
+title: "Latency, retries and observability"
+lang: en
+chapter: webhooks
+slug: operating-webhooks
+order: 127
+source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=2800s"
+---
+
+> **Lesson video**
+>
+> [30. Webhooks: how the server calls you](https://www.youtube.com/watch?v=eWM0CVReP04&t=2800s)
+> — from 00:46:40 to 00:56:03 of the recording.
+
+[46:41] Then after the last attempt, it stores the event as exhausted and after 10 consecutive failures, it completely disables the endpoint and it sends an email to the owner. On top of that, we are also doing one Q per endpoint. Why? Because if some customer's URL is a dead
+[46:58] end or it is causing some issues, then that Q does not stall other customers deliveries. So here if you see a demo I move a task and the outbox already has this row before anything is done before we have sent anything and here the
+[47:13] customer's endpoint our users endpoint is answering 500. So the first attempt is failed and if you check the deliveries table it already has the time for when the next attempt should be made and if you look at the delays they grow after each attempt because of our
+[47:27] exponential backup and jitter logic. Now if we go and fix the customer's endpoint the next attempt that we make it gets a 200. So the delivery is successful. We mark the event as delivered and we don't retry again. And if we try to test the
+[47:42] guard that we have added let's say I try to register the taskboard's own admin route as a web hook URL on the loop back address. And here we can see that it gets refused with Y as a reason. Similarly, if some customer gives us a
+[47:57] host name which resolves to a private address that also gets refused the same way. And this security check happens every time we are trying to send something not just during registration. So that even if a malicious customer gives us a URL which resolves to
+[48:12] something public during registration but later on it gets changed then also we are protected because we are doing it every time during send. Okay. Now comes the question when should you use web hooks and when is it a wrong tool to use to take a very high level look at web
+[48:29] hooks themselves web hooks are basically notifications a notification about something that happened and this is a data of that notification this exact thing happened if you want to take a look at it okay that's pretty much the whole mechanism of web hooks so when you
+[48:44] use web hooks as notifications they are the right tool for example when this event happens post that to a chat to a channel or when this event happens start a CI/CD pipeline or a build in our GitHub actions or if this event happens then unlock this plan for this user. In
+[49:01] those scenarios web hook is the right tool but because of how web hooks work some people use it in a way which is not the right use for web hooks for example as a syncing mechanism as a way to keep a copy of the provider's data in our own
+[49:16] database. For example, one of the notorious cases that I have personally faced is if you use clerk, which is a very famous authentication service that apparently everyone is using these days. What is clerk? Basically, instead of implementing every single authentication mechanism in your own codebase, instead
+[49:34] of implementing your own email password logic, implementing your own sign in with Google, sign in with GitHub, all these different oath providers, or implementing your own email sending flows on sign up, on login, on password reset because authentication has a lot of these cases that every single one of
+[49:53] your user is going to need. they will need to see their sessions forget a particular device from their session history. So all these cases if you build authentication from scratch then depending on the needs of your user you have to implement at least most of these
+[50:09] features. So to prevent every single company to reinvent the wheel we have clerk which is a authentication and authorization provider. So you just use their SDKs both in front end and in back end and all your authentication authorization logic becomes just a few lines of code where you are
+[50:26] communicating with the clerk APIs. But anyway coming back to our point since you are using clerk as your authentication and authorization provider all the data for your roles permissions everything lives in clerk's database and if you want to keep a copy of your user data or your organization
+[50:43] data or your roles and permissions data in your own database and why would you want to do that so that every time you need to do some kind of check every time you need to fetch your user every time you need to fetch a list of users you
+[50:57] don't have to make a couple of calls to clerk's API every time because that adds a lot of latency as compared to making those calls to your own database which may be hosted in the same region as your server. So instead of let's say 50 to 60
+[51:12] millconds you are facing 500 to 600 millconds because of all these network calls. So the natural solution most people come up with is they keep using clerk as their authentication and authorization provider but they keep a copy of that data in their own database
+[51:27] as a users table or organizations table or roles permissions table and they try to sync that information with clark and how do they sync it using web hooks. Clark provides this extensive configuration for web hooks. You can subscribe to every single event. Let's say if you want to be told through an
+[51:44] event that a user is created or a user is updated or a user is deleted. Same way for organizations. A organization is created, updated, deleted or a role is updated, created or deleted. For all these events, cler sends you events. So what you do, you create a couple of
+[52:00] endpoints for let's say each entity and based on those web hook calls, based on those events that you are receiving from clerk, you insert data in your database. And that's how you create a copy of clerk's data in your own local database to fight with the latency. And the
+[52:17] moment you come up with that solution, you have to take into account every single edge case that web hooks provide, the timeouts that we talked about, the replace that we talked about, the ordering problem that we talked about, the events can come in any order. So all
+[52:33] this has to make sense for your copy of the data to be valid. So the point here is if you are using web hooks to maintain a copy of your provider's data in your database then there is nothing wrong with it. It's just the way you are
+[52:49] using the web hooks to maintain that copy to sync that copy. That is the problem. So what is the right solution here? We are still going to use web hooks but in a different way in a more robust way. So one feature that all
+[53:01] these providers have even clerk has is they have this log of events which they provide you through some API or through some UI which you can explore from their dashboard and that log is guaranteed to be ordered right because that is inserted that is created that is updated
+[53:17] in their own infrastructure. So they don't have the ordering problem that we talked about. The ordering problem only comes in a distributed scenario when there are different network calls when it is hard to keep two network calls in one transaction. So they don't have that
+[53:32] problem. So what they can do they can provide you a complete log of every single event that has happened since the start. So using that log through the API that they are giving you with something like /events endpoint what you can do solution one is if the copy that you are
+[53:50] maintaining in your database is not urgent if it is fine if you have let's say 5 minutes of outdated data or something like that if it is not critical then every 5 minutes you can start a background worker which fetches all these events from your provider's
+[54:05] events API and based on those events it inserts or updates or deletes data from your copy which is stored inside your database and in your database somewhere you also maintain the last event ID so that the next time this worker starts it does not start from scratch it starts
+[54:23] from the point where it last processed that event so it does not have to do a lot of work every time a lot of redundant and wasteful work that is strategy number one the second strategy is now you are using web hooks but in a
+[54:36] different way where you subscribe for a web hook call for what kind of event whenever your provider does a entry in the events log then it should also make a web hook call to your service then what happens let's say you are using clerk and a user's name got changed from
+[54:54] front end and since we are using clerk's SDKs in our front end directly so from the front end a user can change their name without letting your back end know because that goes through the clerk's service when that happens clerk updates the user's name and in the same
+[55:09] transaction it adds a events entry to the event log and since you have subscribed to that event what event whenever stripe adds an entry to its event log you want to be known then what happens stripe makes a web hook call to your service telling you that okay
+[55:25] recently a new event was added to the event log and once you get that signal you start a background process immediately and with the last event ID that you have already stored from there on you check all the events that has been added since Then and based on that
+[55:40] since the user's name was updated you'll find a event with something like username updated or something then you update the same user's name in your database. Now within a few milliseconds or within a few seconds your copy of the provider's data and the provider's data
+[55:55] itself are both in sync and you're not abusing web hooks. You're not using web hooks the way they are not supposed to be used. That's pretty much all about
