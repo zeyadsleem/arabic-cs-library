@@ -16,6 +16,12 @@
       "firstSection": "2.4.1"
     },
     {
+      "en": "access rate",
+      "ar": "معدل الوصول",
+      "firstPage": "sql-testing-scalability-system-load",
+      "firstSection": "3.2"
+    },
+    {
       "en": "adaptive cursor sharing",
       "ar": "مشاركة المؤشرات التكيّفية",
       "firstPage": "sql-where-clause-obfuscation-smart-logic",
@@ -64,10 +70,28 @@
       "firstSection": "2.4.3"
     },
     {
+      "en": "CAP theorem",
+      "ar": "مبرهنة CAP",
+      "firstPage": "sql-testing-scalability-response-time-throughput-scaling-horizontal",
+      "firstSection": "3.3"
+    },
+    {
       "en": "cardinality estimate",
       "ar": "تقدير العلاقة الأساسية",
       "firstPage": "sql-where-clause-functions-case-insensitive-search",
       "firstSection": "2.2.1"
+    },
+    {
+      "en": "cluster",
+      "ar": "التجميع",
+      "firstPage": "sql-clustering",
+      "firstSection": "5"
+    },
+    {
+      "en": "clustered index",
+      "ar": "الفهرس العنقودي",
+      "firstPage": "sql-clustering-index-organized-clustered-index",
+      "firstSection": "5.3"
     },
     {
       "en": "clustered indexes",
@@ -82,6 +106,12 @@
       "firstSection": "2.1.3"
     },
     {
+      "en": "clustering key",
+      "ar": "مفتاح العنقدة",
+      "firstPage": "sql-clustering-index-organized-clustered-index",
+      "firstSection": "5.3"
+    },
+    {
       "en": "collation",
       "ar": "ترتيب أبجدي",
       "firstPage": "sql-where-clause-functions-case-insensitive-search",
@@ -92,6 +122,12 @@
       "ar": "الترتيبات المحرّفية",
       "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
       "firstSection": "2.4.2"
+    },
+    {
+      "en": "column stores",
+      "ar": "مخازن الأعمدة",
+      "firstPage": "sql-clustering",
+      "firstSection": "5"
     },
     {
       "en": "compile time",
@@ -154,6 +190,30 @@
       "firstSection": "2.1.3"
     },
     {
+      "en": "covering index",
+      "ar": "فهرساً مُغطّياً",
+      "firstPage": "sql-clustering-index-only-scan-covering-index",
+      "firstSection": "5.2"
+    },
+    {
+      "en": "data cluster",
+      "ar": "عنقود البيانات",
+      "firstPage": "sql-clustering",
+      "firstSection": "5"
+    },
+    {
+      "en": "data manipulation language",
+      "ar": "لغة تعديل البيانات، DML",
+      "firstPage": "sql-dml",
+      "firstSection": "8"
+    },
+    {
+      "en": "data volume",
+      "ar": "حجم البيانات",
+      "firstPage": "sql-testing-scalability",
+      "firstSection": "3"
+    },
+    {
       "en": "data warehouse",
       "ar": "مستودع البيانات",
       "firstPage": "sql-where-clause-searching-for-ranges-index-merge-performance",
@@ -214,16 +274,34 @@
       "firstSection": "2.5"
     },
     {
+      "en": "deterministic sort order",
+      "ar": "ترتيب فرز حتمي",
+      "firstPage": "sql-partial-results-fetch-next-page",
+      "firstSection": "7.2"
+    },
+    {
       "en": "doubly linked list",
       "ar": "قائمة مترابطة مزدوجة",
       "firstPage": "sql-anatomy",
       "firstSection": "1"
     },
     {
+      "en": "DTOs",
+      "ar": "كائنات نقل البيانات",
+      "firstPage": "sql-join-hash-join-partial-objects",
+      "firstSection": "4.2"
+    },
+    {
       "en": "dynamic SQL",
       "ar": "SQL الديناميكي",
       "firstPage": "sql-where-clause-obfuscation-smart-logic",
       "firstSection": "2.7.4"
+    },
+    {
+      "en": "dynamic-update mode",
+      "ar": "وضع التحديث الديناميكي",
+      "firstPage": "sql-dml-update",
+      "firstSection": "8.3"
     },
     {
       "en": "empty string",
@@ -236,6 +314,12 @@
       "ar": "معامل التساوي",
       "firstPage": "sql-where-clause-the-equals-operator",
       "firstSection": "2.1"
+    },
+    {
+      "en": "eventual consistency",
+      "ar": "الاتساق النهائي",
+      "firstPage": "sql-testing-scalability-response-time-throughput-scaling-horizontal",
+      "firstSection": "3.3"
     },
     {
       "en": "execution plan",
@@ -254,6 +338,18 @@
       "ar": "شرط نطاق صريح",
       "firstPage": "sql-where-clause-obfuscation-dates",
       "firstSection": "2.7.1"
+    },
+    {
+      "en": "explicit sort operation",
+      "ar": "عملية فرز صريحة",
+      "firstPage": "sql-sorting-grouping-indexed-order-by",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "factorial growth",
+      "ar": "نمو مضروب",
+      "firstPage": "sql-join",
+      "firstSection": "4"
     },
     {
       "en": "filter predicate",
@@ -278,6 +374,12 @@
       "ar": "لغة برمجة من الجيل الرابع، 4GL",
       "firstPage": "sql-preface",
       "firstSection": "preface"
+    },
+    {
+      "en": "full outer join",
+      "ar": "الربط الخارجي الكامل",
+      "firstPage": "sql-join-sort-merge-join",
+      "firstSection": "4.3"
     },
     {
       "en": "full table scan",
@@ -316,6 +418,30 @@
       "firstSection": "2.2"
     },
     {
+      "en": "grouping key",
+      "ar": "مفتاح التجميع",
+      "firstPage": "sql-sorting-grouping-indexed-group-by",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "hash algorithm",
+      "ar": "خوارزمية التجزئة",
+      "firstPage": "sql-sorting-grouping-indexed-group-by",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "hash join",
+      "ar": "الربط بالتجزئة",
+      "firstPage": "sql-join-hash-join-partial-objects",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "hash table",
+      "ar": "جدول تجزئة",
+      "firstPage": "sql-join-hash-join-partial-objects",
+      "firstSection": "4.2"
+    },
+    {
       "en": "heap",
       "ar": "كومة",
       "firstPage": "sql-anatomy-the-leaf-nodes",
@@ -334,10 +460,22 @@
       "firstSection": "2.1.3"
     },
     {
+      "en": "horizontal scalability",
+      "ar": "التوسع الأفقي",
+      "firstPage": "sql-testing-scalability-response-time-throughput-scaling-horizontal",
+      "firstSection": "3.3"
+    },
+    {
       "en": "implicit type conversion",
       "ar": "تحويل نوع ضمني",
       "firstPage": "sql-where-clause-obfuscation-numeric-strings",
       "firstSection": "2.7.2"
+    },
+    {
+      "en": "independent predicates",
+      "ar": "المُسندات المستقلة",
+      "firstPage": "sql-join-hash-join-partial-objects",
+      "firstSection": "4.2"
     },
     {
       "en": "index",
@@ -346,16 +484,34 @@
       "firstSection": "1"
     },
     {
+      "en": "index clustering factor",
+      "ar": "عامل العنقدة في الفهرس",
+      "firstPage": "sql-clustering-index-filter-predicates",
+      "firstSection": "5.1"
+    },
+    {
       "en": "index entry",
       "ar": "مدخل فهرس",
       "firstPage": "sql-anatomy-the-leaf-nodes",
       "firstSection": "1.1"
     },
     {
+      "en": "index filter predicates",
+      "ar": "مُسندات ترشيح الفهرس",
+      "firstPage": "sql-clustering-index-filter-predicates",
+      "firstSection": "5.1"
+    },
+    {
       "en": "index join",
       "ar": "ضمّ الفهارس",
       "firstPage": "sql-where-clause-searching-for-ranges-index-merge-performance",
       "firstSection": "2.4.3"
+    },
+    {
+      "en": "index maintenance",
+      "ar": "صيانة الفهرس",
+      "firstPage": "sql-dml-insert",
+      "firstSection": "8.1"
     },
     {
       "en": "index partition",
@@ -382,6 +538,12 @@
       "firstSection": "2.1"
     },
     {
+      "en": "index-only scan",
+      "ar": "مسح الفهرس فقط",
+      "firstPage": "sql-clustering-index-only-scan-covering-index",
+      "firstSection": "5.2"
+    },
+    {
       "en": "index-organized tables",
       "ar": "جداول منظَّمة بالفهرس، IOT",
       "firstPage": "sql-anatomy",
@@ -406,6 +568,42 @@
       "firstSection": "2.4"
     },
     {
+      "en": "infinite scrolling",
+      "ar": "التمرير اللانهائي",
+      "firstPage": "sql-partial-results",
+      "firstSection": "7"
+    },
+    {
+      "en": "insert performance",
+      "ar": "أداء الإدراج",
+      "firstPage": "sql-dml-insert",
+      "firstSection": "8.1"
+    },
+    {
+      "en": "intermediate result set",
+      "ar": "مجموعة نتائج وسيطة",
+      "firstPage": "sql-join",
+      "firstSection": "4"
+    },
+    {
+      "en": "join algorithms",
+      "ar": "خوارزميات الربط",
+      "firstPage": "sql-join",
+      "firstSection": "4"
+    },
+    {
+      "en": "join operation",
+      "ar": "عملية الربط",
+      "firstPage": "sql-join",
+      "firstSection": "4"
+    },
+    {
+      "en": "join predicates",
+      "ar": "مُسندات الربط",
+      "firstPage": "sql-join-hash-join-partial-objects",
+      "firstSection": "4.2"
+    },
+    {
       "en": "leaf node chain",
       "ar": "سلسلة عقد الأوراق",
       "firstPage": "sql-anatomy-slow-indexes",
@@ -424,6 +622,12 @@
       "firstSection": "1.1"
     },
     {
+      "en": "logarithmic scalability",
+      "ar": "قابلية التوسع اللوغاريتمية",
+      "firstPage": "sql-testing-scalability-response-time-throughput-scaling-horizontal",
+      "firstSection": "3.3"
+    },
+    {
       "en": "multi block read",
       "ar": "قراءة متعددة الكتل",
       "firstPage": "sql-where-clause-the-equals-operator-concatenated-keys",
@@ -434,6 +638,30 @@
       "ar": "الفهارس متعددة الأعمدة",
       "firstPage": "sql-where-clause-searching-for-ranges",
       "firstSection": "2.4"
+    },
+    {
+      "en": "Multiversion concurrency control",
+      "ar": "التحكم بالتزامن متعدد الإصدارات، MVCC",
+      "firstPage": "sql-dml-delete",
+      "firstSection": "8.2"
+    },
+    {
+      "en": "N+1 selects problem",
+      "ar": "مشكلة الاستعلامات N+1",
+      "firstPage": "sql-join-nested-loops-join-n1-problem",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "nested loops",
+      "ar": "الربط بالحلقات المتداخلة",
+      "firstPage": "sql-join-nested-loops-join-n1-problem",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "non-key columns",
+      "ar": "الأعمدة غير المفتاحية",
+      "firstPage": "sql-clustering-index-only-scan-covering-index",
+      "firstSection": "5.2"
     },
     {
       "en": "numeric strings",
@@ -454,6 +682,12 @@
       "firstSection": "2.7.1"
     },
     {
+      "en": "offset method",
+      "ar": "طريقة الإزاحة",
+      "firstPage": "sql-partial-results-fetch-next-page",
+      "firstSection": "7.2"
+    },
+    {
       "en": "online transaction processing",
       "ar": "المعالجة المعاملاتية الآنية، OLTP",
       "firstPage": "sql-where-clause-searching-for-ranges-index-merge-performance",
@@ -472,10 +706,22 @@
       "firstSection": "2.1.3"
     },
     {
+      "en": "ORM",
+      "ar": "أدوات الربط الكائني-العلائقي",
+      "firstPage": "sql-join-nested-loops-join-n1-problem",
+      "firstSection": "4.1"
+    },
+    {
       "en": "page",
       "ar": "صفحة",
       "firstPage": "sql-anatomy-the-leaf-nodes",
       "firstSection": "1.1"
+    },
+    {
+      "en": "pagination",
+      "ar": "الترقيم",
+      "firstPage": "sql-partial-results-window-functions",
+      "firstSection": "7.3"
     },
     {
       "en": "parameter sniffing",
@@ -514,6 +760,30 @@
       "firstSection": "2.6.3"
     },
     {
+      "en": "partial objects",
+      "ar": "الكائنات الجزئية",
+      "firstPage": "sql-join-hash-join-partial-objects",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "pipelined",
+      "ar": "متدفق",
+      "firstPage": "sql-sorting-grouping",
+      "firstSection": "6"
+    },
+    {
+      "en": "pipelining",
+      "ar": "التدفّق",
+      "firstPage": "sql-join",
+      "firstSection": "4"
+    },
+    {
+      "en": "predicate information",
+      "ar": "معلومات المُسندات",
+      "firstPage": "sql-testing-scalability-system-load",
+      "firstSection": "3.2"
+    },
+    {
       "en": "primary key constraint",
       "ar": "قيد المفتاح الأساسي",
       "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
@@ -524,6 +794,12 @@
       "ar": "البحث بالمفتاح الأساسي",
       "firstPage": "sql-where-clause-the-equals-operator-primary-keys",
       "firstSection": "2.1.1"
+    },
+    {
+      "en": "query logging",
+      "ar": "تسجيل الاستعلامات",
+      "firstPage": "sql-dml-update",
+      "firstSection": "8.3"
     },
     {
       "en": "query optimizer",
@@ -544,16 +820,46 @@
       "firstSection": "2.4"
     },
     {
+      "en": "redundancy",
+      "ar": "تكرار محض",
+      "firstPage": "sql-dml",
+      "firstSection": "8"
+    },
+    {
       "en": "redundant indexes",
       "ar": "الفهارس المكرّرة",
       "firstPage": "sql-where-clause-functions-over-indexing",
       "firstSection": "2.2.3"
     },
     {
+      "en": "response time",
+      "ar": "زمن الاستجابة",
+      "firstPage": "sql-testing-scalability-data-volume",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "reverse scans",
+      "ar": "المسوحات المعاكسة",
+      "firstPage": "sql-sorting-grouping-order-by-asc-desc-nulls-last",
+      "firstSection": "6.2"
+    },
+    {
       "en": "root and branch nodes",
       "ar": "العقدة الجذرية والعقد الفرعية",
       "firstPage": "sql-anatomy-the-tree",
       "firstSection": "1.2"
+    },
+    {
+      "en": "row sequencing",
+      "ar": "تسلسل الصفوف",
+      "firstPage": "sql-clustering-index-filter-predicates",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "row value constructors",
+      "ar": "بواني قيم الصف",
+      "firstPage": "sql-partial-results-fetch-next-page",
+      "firstSection": "7.2"
     },
     {
       "en": "row values syntax",
@@ -574,6 +880,24 @@
       "firstSection": "2.7.4"
     },
     {
+      "en": "scalability",
+      "ar": "قابلية التوسع",
+      "firstPage": "sql-testing-scalability",
+      "firstSection": "3"
+    },
+    {
+      "en": "scale-out",
+      "ar": "التوسع الأفقي",
+      "firstPage": "sql-testing-scalability",
+      "firstSection": "3"
+    },
+    {
+      "en": "scale-up",
+      "ar": "التوسع الرأسي",
+      "firstPage": "sql-testing-scalability",
+      "firstSection": "3"
+    },
+    {
       "en": "scanned index range",
       "ar": "نطاق الفهرس الممسوح",
       "firstPage": "sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates",
@@ -590,6 +914,24 @@
       "ar": "شجرة بحث",
       "firstPage": "sql-anatomy",
       "firstSection": "1"
+    },
+    {
+      "en": "secondary index",
+      "ar": "الفهرس الثانوي",
+      "firstPage": "sql-clustering-index-organized-clustered-index",
+      "firstSection": "5.3"
+    },
+    {
+      "en": "secondary indexes",
+      "ar": "الفهارس الثانوية",
+      "firstPage": "sql-sorting-grouping-order-by-asc-desc-nulls-last",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "seek method",
+      "ar": "طريقة البحث بالمفتاح",
+      "firstPage": "sql-partial-results-fetch-next-page",
+      "firstSection": "7.2"
     },
     {
       "en": "selectivity",
@@ -610,10 +952,34 @@
       "firstSection": "2.1"
     },
     {
+      "en": "sort-merge join",
+      "ar": "ربط الدمج بالترتيب",
+      "firstPage": "sql-join-sort-merge-join",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "sort/group algorithm",
+      "ar": "خوارزمية الفرز/التجميع",
+      "firstPage": "sql-sorting-grouping-indexed-group-by",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "splits the leaf node",
+      "ar": "شقّ العقدة الورقية",
+      "firstPage": "sql-dml-insert",
+      "firstSection": "8.1"
+    },
+    {
       "en": "SQL injection",
       "ar": "حقن SQL",
       "firstPage": "sql-where-clause-bind-parameters",
       "firstSection": "2.3"
+    },
+    {
+      "en": "startup costs",
+      "ar": "كلفة بدء التشغيل",
+      "firstPage": "sql-partial-results",
+      "firstSection": "7"
     },
     {
       "en": "statistics",
@@ -622,10 +988,22 @@
       "firstSection": "2.1.3"
     },
     {
+      "en": "system load",
+      "ar": "حِمل النظام",
+      "firstPage": "sql-testing-scalability",
+      "firstSection": "3"
+    },
+    {
       "en": "three-valued logic",
       "ar": "المنطق الثلاثي القيمي",
       "firstPage": "sql-where-clause-obfuscation-smart-logic",
       "firstSection": "2.7.4"
+    },
+    {
+      "en": "Top-N queries",
+      "ar": "استعلامات Top-N",
+      "firstPage": "sql-partial-results-top-n-queries",
+      "firstSection": "7.1"
     },
     {
       "en": "transaction",
@@ -680,6 +1058,12 @@
       "ar": "المحارف البديلة",
       "firstPage": "sql-where-clause-searching-for-ranges-like-performance-tuning",
       "firstSection": "2.4.2"
+    },
+    {
+      "en": "window functions",
+      "ar": "دوال النوافذ",
+      "firstPage": "sql-partial-results-window-functions",
+      "firstSection": "7.3"
     }
   ]
 }

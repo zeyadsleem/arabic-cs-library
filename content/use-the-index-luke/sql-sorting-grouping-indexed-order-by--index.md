@@ -15,7 +15,7 @@ SELECT sale_date, product_id, quantity
  ORDER BY sale_date, product_id
 ```
 
-يوجد بالفعل فهرس على `SALE_DATE` يمكن استخدامه لجملة `where`. غير أن قاعدة البيانات يجب أن تنفّذ عملية فرز صريحة لتلبية جملة `order by`:
+يوجد بالفعل فهرس على `SALE_DATE` يمكن استخدامه لجملة `where`. غير أن قاعدة البيانات يجب أن تنفّذ **explicit sort operation (عملية فرز صريحة)** لتلبية جملة `order by`:
 
 Db2 (LUW)
 
