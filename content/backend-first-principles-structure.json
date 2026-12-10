@@ -346,6 +346,35 @@
           "order": 3
         }
       ]
+    },
+    {
+      "key": "task-queues",
+      "title": "Task queues and background jobs",
+      "titleAr": "طوابير المهام والأعمال الخلفية",
+      "order": 13,
+      "sourceUrl": "https://www.youtube.com/watch?v=r-nQsyguU1Y",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "لماذا لا ينتظر الطلب عملًا لا يخصّه",
+          "order": 0
+        },
+        {
+          "slug": "producer-and-consumer",
+          "title": "المنتج والمستهلك والتأكيد",
+          "order": 1
+        },
+        {
+          "slug": "idempotency-and-retries",
+          "title": "إعادة المحاولة وأمان التكرار",
+          "order": 2
+        },
+        {
+          "slug": "scaling-and-failure",
+          "title": "توسيع العاملين ومعالجة الفشل",
+          "order": 3
+        }
+      ]
     }
   ]
 }
