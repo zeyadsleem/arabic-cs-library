@@ -21,6 +21,7 @@
     {
       "template": "section",
       "kicker": "المحاضرة 1 · مقدمة",
+      "kicker_en": "Lecture 1 · Introduction",
       "title": "ماذا تعني الحوسبة؟",
       "title_en": "What computation means",
       "title_px": 104,
@@ -38,6 +39,7 @@
     {
       "template": "section",
       "kicker": "المعرفة الفعلية في مثال",
+      "kicker_en": "Procedural knowledge in an example",
       "title": "الجذر التربيعي بتخمين",
       "title_en": "The square root by guessing",
       "title_px": 96,
@@ -57,6 +59,7 @@
     {
       "template": "takeaway",
       "eyebrow": "تعريف",
+      "eyebrow_en": "Definition",
       "title": "الخوارزمية",
       "title_en": "The algorithm",
       "title_px": 96,
@@ -74,6 +77,7 @@
     {
       "template": "section",
       "kicker": "الآلة",
+      "kicker_en": "The machine",
       "title": "ما يفعله الحاسوب",
       "title_en": "What the computer does",
       "title_px": 104,
@@ -91,6 +95,7 @@
     {
       "template": "section",
       "kicker": "من الآلة الثابتة إلى المخزَّنة",
+      "kicker_en": "From a fixed machine to a stored program",
       "title": "البرنامج المخزَّن",
       "title_en": "The stored-program machine",
       "title_px": 96,
@@ -108,6 +113,7 @@
     {
       "template": "section",
       "kicker": "ما تشترك فيه اللغات",
+      "kicker_en": "What all languages share",
       "title": "أوجه اللغة الأربعة",
       "title_en": "The four aspects of a language",
       "title_px": 88,
@@ -128,6 +134,7 @@
     {
       "template": "takeaway",
       "eyebrow": "أنواع الأخطاء",
+      "eyebrow_en": "Kinds of errors",
       "title": "أين تفسد الأمور",
       "title_en": "Where programs break",
       "title_px": 96,
@@ -145,6 +152,7 @@
     {
       "template": "section",
       "kicker": "أساسيات بايثون",
+      "kicker_en": "Python basics",
       "title": "الكائنات والأنواع",
       "title_en": "Objects and types",
       "title_px": 104,
@@ -164,6 +172,7 @@
     {
       "template": "section",
       "kicker": "بناء التعابير",
+      "kicker_en": "Building expressions",
       "title": "التعابير والعوامل",
       "title_en": "Expressions and operators",
       "title_px": 104,
@@ -183,6 +192,7 @@
     {
       "template": "section",
       "kicker": "الأسماء",
+      "kicker_en": "Names",
       "title": "المتغيّرات والارتباطات",
       "title_en": "Variables and bindings",
       "title_px": 88,
@@ -202,6 +212,7 @@
     {
       "template": "takeaway",
       "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
       "title": "ثلاث أفكار تبقى",
       "title_en": "Three ideas to keep",
       "title_px": 96,

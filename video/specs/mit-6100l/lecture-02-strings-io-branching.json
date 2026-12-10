@@ -21,6 +21,7 @@
     {
       "template": "section",
       "kicker": "المحاضرة 2 · النصوص والإدخال/الإخراج",
+      "kicker_en": "Lecture 2 · Strings and input/output",
       "title": "السلاسل النصية",
       "title_en": "Strings",
       "title_px": 104,
@@ -40,6 +41,7 @@
     {
       "template": "section",
       "kicker": "الوصول إلى المحارف",
+      "kicker_en": "Accessing characters",
       "title": "الفهرسة والتقطيع",
       "title_en": "Indexing and slicing",
       "title_px": 96,
@@ -59,6 +61,7 @@
     {
       "template": "takeaway",
       "eyebrow": "خاصية مهمّة",
+      "eyebrow_en": "An important property",
       "title": "السلاسل غير قابلة للتغيير",
       "title_en": "Strings are immutable",
       "title_px": 96,
@@ -76,6 +79,7 @@
     {
       "template": "section",
       "kicker": "الإدخال/الإخراج",
+      "kicker_en": "Input/output",
       "title": "الإخراج: الطباعة",
       "title_en": "Output: print",
       "title_px": 96,
@@ -95,6 +99,7 @@
     {
       "template": "section",
       "kicker": "الإدخال/الإخراج",
+      "kicker_en": "Input/output",
       "title": "الإدخال: input",
       "title_en": "Input",
       "title_px": 104,
@@ -114,6 +119,7 @@
     {
       "template": "section",
       "kicker": "خوارزمية مفيدة",
+      "kicker_en": "A useful algorithm",
       "title": "الجذر التكعيبي بنيوتن",
       "title_en": "Newton's method for a cube root",
       "title_px": 88,
@@ -133,6 +139,7 @@
     {
       "template": "section",
       "kicker": "تنسيق النص",
+      "kicker_en": "Formatting text",
       "title": "السلاسل المنسّقة",
       "title_en": "f-strings",
       "title_px": 104,
@@ -152,6 +159,7 @@
     {
       "template": "section",
       "kicker": "قبل التفرّع",
+      "kicker_en": "Before branching",
       "title": "الإسناد أم المساواة؟",
       "title_en": "Assignment or equality?",
       "title_px": 96,
@@ -171,6 +179,7 @@
     {
       "template": "section",
       "kicker": "الشروط",
+      "kicker_en": "Conditions",
       "title": "المقارنة والمنطق",
       "title_en": "Comparison and logical operators",
       "title_px": 104,
@@ -190,6 +199,7 @@
     {
       "template": "section",
       "kicker": "تدفّق التحكّم",
+      "kicker_en": "Control flow",
       "title": "التفرّع في بايثون",
       "title_en": "Branching in Python",
       "title_px": 96,
@@ -209,6 +219,7 @@
     {
       "template": "takeaway",
       "eyebrow": "بايثون تفرض الشكل",
+      "eyebrow_en": "Python enforces structure",
       "title": "المسافة البادئة",
       "title_en": "Indentation",
       "title_px": 96,
@@ -226,6 +237,7 @@
     {
       "template": "takeaway",
       "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
       "title": "ما أضفناه اليوم",
       "title_en": "What we added today",
       "title_px": 96,
