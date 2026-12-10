@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/guess-the-number-example",
+  "title": "بناء لعبة «خمّن الرقم» باستخدام Vitest",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gtn-step1",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة في تنفيذ منطق اللعبة؟",
+      "options": [
+        "توليد رقم عشوائي",
+        "إجراء تخمين",
+        "تقديم ال",
+        "إنهاء اللعبة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«7. [تنفيذ منطق اللعبة باستخدام TDD](#implementing-the-game-logic-with-tdd) [1. توليد رقم عشوائي]»"
+    },
+    {
+      "id": "gtn-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اللعبة التي تُبنى في الدليل؟",
+      "options": [
+        "«خمّن الرقم»",
+        "«الحية»",
+        "«السودوكو»",
+        "«الكلمة المفقودة»"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في هذا الدليل، سنبني لعبة بسيطة هي **«خمّن الرقم»**»"
+    }
+  ]
+}

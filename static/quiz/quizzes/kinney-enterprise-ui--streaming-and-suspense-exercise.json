@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/streaming-and-suspense-exercise",
+  "title": "تمرين 3: البث وSuspense",
+  "version": 1,
+  "questions": [
+    {
+      "id": "str-all",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث عند استخدام `Promise.all` للجلب؟",
+      "options": [
+        "ينتظر المستخدم 2000ms لكل شيء لأن `Promise.all` يحجب حتى تُحلّ أبطأ استجابة",
+        "تُصيَّر كل قطعة عند جاهزيتها",
+        "يُلغى الطلب",
+        "تُخزَّن الاستجابة مؤقتًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والآن ينتظر المستخدم 2000ms لكل شيء لأن `Promise.all` يحجب حتى تُحلّ أبطأ استجابة.»"
+    },
+    {
+      "id": "str-page",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تغلّف نقطة النهاية `/api/analytics/table?page=1`؟",
+      "options": [
+        "الصفوف في كائن `PaginatedResponse<TableRow>` بحقول `data` و`page` و`pageSize` و`total`",
+        "مصفوفة صفوف مسطّحة",
+        "نصًا خامًا",
+        "ملف CSV"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تغلّف نقطة النهاية `/api/analytics/table?page=1` الصفوف في كائن `PaginatedResponse<TableRow>` بحقول `data` و`page` و`pageSize` و`total`.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/uselayouteffect-performance",
+  "title": "خصائص الأداء في useLayoutEffect",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ule-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يعمل `useLayoutEffect`؟",
+      "options": [
+        "تزامنيًا بعد تعديلات DOM وقبل رسم المتصفح",
+        "بعد الرسم",
+        "في الخادم فقط",
+        "عند إغلاق المكوّن"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يعمل `useLayoutEffect` تزامنيًا بعد كل تعديلات DOM لكن قبل رسم المتصفح.»"
+    },
+    {
+      "id": "ule-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ثمن استخدامه؟",
+      "options": [
+        "يحجب رسم المتصفح حتى ينتهي التأثير وقد يقتل معدل الإطارات",
+        "يزيد حجم الحزمة",
+        "يبطئ الشبكة",
+        "يعطّل الحالة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يجبر `useLayoutEffect` React على حجب عملية رسم المتصفح حتى ينتهي تأثيرك.»"
+    }
+  ]
+}

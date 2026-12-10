@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/edge-ssr-and-runtime-types",
+  "title": "التصيير على الحافة وأنواع بيئات التشغيل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "esr-envs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في أي بيئات تعمل تطبيقات React الحديثة؟",
+      "options": [
+        "المتصفحات وخوادم Node.js وبيئات طرفية مثل Cloudflare Workers",
+        "المتصفح فقط",
+        "Node.js فقط",
+        "الخوادم فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تعمل تطبيقات React الحديثة في بيئات JavaScript متعددة: المتصفحات، وخوادم Node.js، وبيئات التشغيل الطرفية مثل Cloudflare Workers أو Vercel Edge Functions، وكل ما بينها.»"
+    },
+    {
+      "id": "esr-need",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحتاج شيفرة TypeScript في هذه البيئات؟",
+      "options": [
+        "أن تعمل عبر جميع البيئات",
+        "أن تعمل في المتصفح فقط",
+        "أن تُترجم إلى WebAssembly",
+        "أن تُحذف أنواعها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكن شيفرة TypeScript لديك تحتاج إلى العمل عبرها جميعًا.»"
+    }
+  ]
+}

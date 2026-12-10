@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/more-on-multi-root-namespaces",
+  "title": "المزيد عن النطاقات متعدّدة الجذور",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mmr-note",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُوصف هذه الملاحظات؟",
+      "options": [
+        "إضافية لن نصل إليها على الأرجح لكنها تُدرج احتياطًا",
+        "أساسية",
+        "إلزامية",
+        "قديمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بعض الملاحظات الإضافية التي *لن نصل* إليها على الأرجح، لكنني أُدرجها هنا احتياطًا.»"
+    },
+    {
+      "id": "mmr-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي ملف تُعرَّف مساحات العمل متعدّدة الجذور؟",
+      "options": [
+        "`.code-workspace`",
+        "`settings.json`",
+        "`launch.json`",
+        "`tasks.json`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُعرَّف مساحات العمل متعدّدة الجذور بملف `.code-workspace`»"
+    }
+  ]
+}

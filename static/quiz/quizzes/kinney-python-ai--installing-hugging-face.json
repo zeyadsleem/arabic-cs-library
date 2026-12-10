@@ -1,0 +1,39 @@
+{
+  "id": "kinney/python-ai/installing-hugging-face",
+  "title": "تثبيت Hugging Face",
+  "version": 1,
+  "questions": [
+    {
+      "id": "hfi-pkg",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحزمة التي يجب تثبيتها أساسًا لواجهة سطر الأوامر؟",
+      "options": [
+        "`huggingface_hub`",
+        "`transformers`",
+        "`diffusers`",
+        "`datasets`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ستحتاج أساسًا إلى **تثبيت مكتبة `huggingface_hub`**.»"
+    },
+    {
+      "id": "hfi-upgrade",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يضمن العلم `-U`؟",
+      "options": [
+        "الحصول على نسخة محدّثة أو أحدث إصدار من الحزمة",
+        "تثبيت الحزمة بلا اعتمادات",
+        "إلغاء التثبيت",
+        "تثبيت نسخة ثابتة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك استخدام العلم `-U` لضمان الحصول على نسخة محدّثة أو أحدث إصدار من الحزمة:»"
+    }
+  ]
+}

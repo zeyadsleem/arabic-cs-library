@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/creating-a-button-component",
+  "title": "إنشاء مكوّن زرّ",
+  "version": 1,
+  "questions": [
+    {
+      "id": "btn-16",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم زرًا يعني ذلك قبل النظر في الأحجام المتنوّعة؟",
+      "options": [
+        "16 زرًا",
+        "8 أزرار",
+        "4 أزرار",
+        "32 زرًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا يعني 16 زرًا بالفعل، ولم نبدأ بعد في النظر في أنها قد تأتي بأحجام متنوّعة.»"
+    },
+    {
+      "id": "btn-round",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ متغيّر يُستخدم لإعطاء الحواف المستديرة؟",
+      "options": [
+        "`rounded`",
+        "`shadow-sm`",
+        "`primary`",
+        "`radius-lg`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سأستخدم المتغيّر `rounded` لإعطائه بعض الحواف المستديرة.»"
+    }
+  ]
+}

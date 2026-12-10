@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/accident-counter-solution",
+  "title": "عدّاد الحوادث: الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "acs-click",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي دالة تُستخدم للنقر في الاختبار؟",
+      "options": [
+        "`userEvent.click`",
+        "`fireEvent.click`",
+        "`element.click`",
+        "`page.click`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«await userEvent.click»"
+    },
+    {
+      "id": "acs-alt",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي مقاربة بديلة تُحال الصفحة؟",
+      "options": [
+        "استخدام user event",
+        "استخدام snapshots",
+        "استخدام mocks",
+        "استخدام Playwright"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكننا أيضًا إلقاء نظرة على مقاربة أخرى باستخدام [استخدام user event](https://stevekinney.com/courses/testing/accident-counter-with-user-event).»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/setting-up-tailwind",
+  "title": "استيراد الأنماط واستخدام Tailwind واستخدام السمات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "stt-easy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف تكامل Tailwind مع Storybook؟",
+      "options": [
+        "سهل إلى حدّ كبير",
+        "معقّد جدًا",
+        "غير ممكن",
+        "يتطلب ملحقًا خاصًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«التكامل مع [Tailwind](https://tailwindcss.com/) — أو، بصراحة، مع أي أنماط أخرى أعددتها — سهل إلى حدّ كبير مع Storybook.»"
+    },
+    {
+      "id": "stt-scope",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي جزء تُطبَّق ورقة الأنماط المستوردة؟",
+      "options": [
+        "على اللوحة فقط لا على واجهة Storybook",
+        "على الواجهة كلها",
+        "على الأدوات فقط",
+        "على لا شيء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في `.storybook/preview.ts`، ما عليك إلا استيراد أي ورقة أنماط تريد تضمينها في قصصك. وستُطبَّق هذه *فقط* على اللوحة (canvas) و*ليس* على واجهة Storybook بأكملها.»"
+    }
+  ]
+}

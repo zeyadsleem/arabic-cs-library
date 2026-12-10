@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/validating-schema-with-middleware",
+  "title": "التحقق من المخطط باستخدام وسيط",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vsm-zodtype",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تغيّر في نوع `ZodType` في v4؟",
+      "options": [
+        "انتقل من ثلاثة وسائط إلى اثنين بحذف `Def`",
+        "أصبح أربعة وسائط",
+        "حُذف النوع",
+        "أصبح واجهة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تغيّر النوع العام الأساسي `ZodType` من `ZodType<Output, Def, Input>` إلى `ZodType<Output, Input>`، لكن نمط **middleware (الوسيط)** هذا يعمل بالطريقة نفسها في كلا الإصدارين.»"
+    },
+    {
+      "id": "vsm-mw",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح لنا الوسيط؟",
+      "options": [
+        "التحقق من جسم الطلب باستخدام مخطط Zod",
+        "تعديل الاستجابة",
+        "تسجيل الطلبات",
+        "ضغط الجسم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكننا إنشاء وسيط يتيح لنا **validation (التحقق)** من جسم الطلب باستخدام مخطط Zod.»"
+    }
+  ]
+}

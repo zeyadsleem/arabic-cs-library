@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/vscode-multiple-cursors",
+  "title": "المؤشرات المتعددة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mc-multi",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح لك المؤشرات المتعددة؟",
+      "options": [
+        "تعديل الشيفرة في عدة مواضع في وقت واحد",
+        "تشغيل الاختبارات",
+        "تصحيح الأنواع",
+        "تنسيق JSON فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتيح لك المؤشرات المتعددة تعديل الشيفرة في عدة مواضع في وقت واحد.»"
+    },
+    {
+      "id": "mc-ctrl-d",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الاختصار الذي يضيف التكرار التالي إلى التحديد؟",
+      "options": [
+        "`Ctrl+D`",
+        "`Ctrl+Shift+D`",
+        "`Alt+Click`",
+        "`F2`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فأبرز كلمة واضغط `Ctrl+D` (Windows/Linux) أو `Cmd+D` (macOS) لإضافة التكرار التالي إلى تحديدك.»"
+    }
+  ]
+}

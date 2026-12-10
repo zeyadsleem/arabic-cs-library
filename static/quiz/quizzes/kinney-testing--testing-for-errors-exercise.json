@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-for-errors-exercise",
+  "title": "اختبار القسمة على صفر في JavaScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tfe-js",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تساوي `5 / 0` في JavaScript؟",
+      "options": [
+        "`Infinity`",
+        "`0`",
+        "`NaN`",
+        "خطأ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«`5 / 0` تساوي `Infinity»"
+    },
+    {
+      "id": "tfe-want",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نريد من مكتبتنا أن تفعل بدلًا من ذلك؟",
+      "options": [
+        "أن ترمي خطأً",
+        "أن تعيد `NaN`",
+        "أن تعيد صفرًا",
+        "أن تتجاهل القسمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بدلًا من أن تعطينا أشياء مثل `Infinity` أو `NaN`، *نريد* أن ترمي مكتبتنا خطأً.»"
+    }
+  ]
+}

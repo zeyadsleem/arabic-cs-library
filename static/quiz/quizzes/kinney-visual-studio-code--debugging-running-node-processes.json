@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/debugging-running-node-processes",
+  "title": "تنقيح عمليات Node قيد التشغيل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "drn-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تشغّل Node لتمكين المفتّش؟",
+      "options": [
+        "باستخدام `node --inspect-brk`",
+        "باستخدام `node --watch`",
+        "باستخدام `npm start`",
+        "باستخدام `node -v`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«شغّل برنامج Node مع تمكين المفتّش (مثل `node --inspect-brk»"
+    },
+    {
+      "id": "drn-attach",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث عند بدء إعداد الإرفاق؟",
+      "options": [
+        "يحاول VS Code الإرفاق بـNode على المضيف والمنفذ",
+        "يشغّل خادمًا جديدًا",
+        "ينشر التطبيق",
+        "يحذف العملية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عند بدء إعداد الإرفاق هذا (F5)، سيحاول Visual Studio Code الإرفاق بـ Node على ذلك المضيف والمنفذ.»"
+    }
+  ]
+}

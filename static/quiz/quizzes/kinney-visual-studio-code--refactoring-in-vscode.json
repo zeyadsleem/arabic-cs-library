@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/refactoring-in-vscode",
+  "title": "إعادة الهيكلة في Visual Studio Code",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rf-easy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُوصف إعادة الهيكلة في VS Code؟",
+      "options": [
+        "أسهل بكثير بفضل لمسات جميلة",
+        "صعبة جدًا",
+        "غير مدعومة",
+        "بطيئة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هناك مجموعة من اللمسات الجميلة في Visual Studio Code تجعل **refactoring (إعادة الهيكلة)** *أسهل بكثير*.»"
+    },
+    {
+      "id": "rf-f2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `F2`؟",
+      "options": [
+        "إعادة تسمية الرمز في المشروع كله",
+        "حذف الرمز",
+        "تشغيل الاختبار",
+        "فتح الملف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اضغط `F2`»"
+    }
+  ]
+}

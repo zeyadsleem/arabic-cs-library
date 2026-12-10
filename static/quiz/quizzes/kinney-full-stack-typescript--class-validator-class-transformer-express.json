@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/class-validator-class-transformer-express",
+  "title": "التحقق بالأصناف وتحويل الكائنات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cv-pair",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يعمل `class-validator` و`class-transformer` معًا؟",
+      "options": [
+        "الأول يعرّف قواعد التحقق بالمزيّنات والثاني يتولّى تحويلات الكائنات",
+        "كلاهما للتحقق فقط",
+        "كلاهما للتحويل فقط",
+        "لا علاقة بينهما"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يعمل `class-validator` و`class-transformer` معًا بشكل تآزري لتوفير تحقق كائني قوي.»"
+    },
+    {
+      "id": "cv-meta",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجب استيراده في أعلى ملف الدخول؟",
+      "options": [
+        "`reflect-metadata`",
+        "`zod`",
+        "`superjson`",
+        "`express-zod-api`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تأكد من استيراد `reflect-metadata` في أعلى ملف الدخول لديك (مثل `index.ts`):»"
+    }
+  ]
+}

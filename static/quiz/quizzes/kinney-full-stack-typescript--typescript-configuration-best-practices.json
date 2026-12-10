@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/typescript-configuration-best-practices",
+  "title": "أفضل ممارسات تكوين TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tcb-strictnull",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `strictNullChecks`؟",
+      "options": [
+        "يجعل `null` و`undefined` نوعين مستقلين بدل أن يتسلّلا إلى كل نوع",
+        "يحذف `null`",
+        "يجعل كل الأنواع اختيارية",
+        "يعطّل الفحص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**ما الذي يفعله:** يجعل `null` و`undefined` نوعين مستقلين بدل أن يتسلّلا إلى كل نوع.»"
+    },
+    {
+      "id": "tcb-explicit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُعلن بعض الأعلام صراحةً رغم تفعيل `strict`؟",
+      "options": [
+        "للوضوح ولضمان بقاء الإعدادات إن تغيّر `strict` لاحقًا",
+        "لأن `strict` لا يعمل",
+        "لتسريع الترجمة",
+        "لأن الأعلام متعارضة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فإن إعلانه صراحةً يساعد على الوضوح — ويضمن بقاء إعداداتك في مكانها إن فعّلت `\"strict\"` أو عطّلته في المستقبل.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/test-runner",
+  "title": "إعداد مشغّل اختبارات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tr-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح لك Storybook فعله بدوال التشغيل؟",
+      "options": [
+        "تشغيلها كلها بالترتيب للتأكد من أنها تفعل ما تتوقّعه",
+        "حذفها",
+        "توليدها",
+        "ترجمتها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتيح لك Storybook أن تأخذ [دوال التشغيل (Play functions)](https://stevekinney.com/courses/storybook/play-functions) وتشغّلها كلها بالترتيب للتأكد من أنها تفعل ما تتوقّعه منها.»"
+    },
+    {
+      "id": "tr-script",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي ينبغي إضافته لتشغيل الاختبارات؟",
+      "options": [
+        "سكربت إلى `package.json`",
+        "ملحق جديد",
+        "ملف MDX",
+        "قاعدة بيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بدلًا من ذلك، يمكنك — بل ينبغي لك — إضافة سكربت إلى `package.json` لتشغيل الاختبارات.»"
+    }
+  ]
+}

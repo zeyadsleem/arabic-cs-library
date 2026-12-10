@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-rewrite-the-bad-claude-md",
+  "title": "مختبر (اختياري)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lrc-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يوجد ملف `CLAUDE.md` في مستودع Shelf؟",
+      "options": [
+        "في الجذر",
+        "في مجلد الاختبارات",
+        "في مجلد الشيفرة",
+        "في مجلد الأنماط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«افتح مستودع Shelf الانطلاقي. في الجذر يوجد ملف [`CLAUDE.md`]»"
+    },
+    {
+      "id": "lrc-pair",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفتح جنبًا إلى جنب؟",
+      "options": [
+        "`CLAUDE.md` و`package.json`",
+        "ملف الاختبار والأنماط",
+        "سير العمل والإعداد",
+        "دليل التشغيل والاختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم نسخة Shelf موجودة مع الحزم مثبّتة والتطبيق متاحًا في سير عملك المحلّي المعتاد. افتح [`CLAUDE.md`](https://docs.claude.com/en/docs/claude-code/memory) و`package.json` جنبًا إلى جنب في محرّرك.»"
+    }
+  ]
+}

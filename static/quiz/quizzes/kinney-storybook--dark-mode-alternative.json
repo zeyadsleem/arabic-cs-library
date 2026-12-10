@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/dark-mode-alternative",
+  "title": "أسلوب بديل للوضع الداكن",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dma-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يختلف هذا النهج؟",
+      "options": [
+        "لا يشير إلى الألوان إطلاقًا بل يستخدم ألوانًا دلالية تشير إلى متغيّرات CSS",
+        "يستخدم `dark:`",
+        "يستخدم ملف سمة",
+        "يستخدم صورًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نحن نفعل شيئًا مختلفًا قليلًا. فلا نشير إلى الألوان إطلاقًا في شيفرتنا. بل لدينا ألوان دلالية للعناصر تشير إلى متغيّرات CSS تُبدَّل إلى قيم مختلفة في الوضع الداكن.»"
+    },
+    {
+      "id": "dma-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملف الذي يُشار إليه كمثال؟",
+      "options": [
+        "`src/lib/theme/plugin.ts`",
+        "`tailwind.config.js`",
+        "`src/colors.mdx`",
+        "`vite.config.ts`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنلقِ نظرة على [هذا الملف](https://github.com/temporalio/ui/blob/main/src/lib/theme/plugin.ts).»"
+    }
+  ]
+}

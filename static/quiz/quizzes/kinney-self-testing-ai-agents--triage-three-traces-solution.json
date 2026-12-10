@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/triage-three-traces-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ttr-ok",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لو اختلفت تشخيصاتك في التفاصيل؟",
+      "options": [
+        "لا بأس",
+        "الحل خاطئ",
+        "يجب إعادة المختبر",
+        "يجب اتباع الحل حرفيًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«جولة واحدة عبر الآثار الثلاثة، مع الدليل الذي سأستشهد به لكل منها. إن بدت تشخيصاتك مختلفة في *التفاصيل* — صياغة إصلاح مختلفة، أو أرقام أسطر محددة مختلفة — فلا بأس.»"
+    },
+    {
+      "id": "ttr-gate",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تبدأ كل مواصفة حاليًا؟",
+      "options": [
+        "بـ`test.skip()` كبوابة أمان",
+        "بـ`test.only()`",
+        "بلا وسوم",
+        "ببيانات ثابتة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تأتي الآثار من ثلاث مواصفات في `tests/labs/broken-traces/`. وكل واحدة من تلك المواصفات تبدأ حاليًا بـ`test.skip()` كبوابة أمان»"
+    }
+  ]
+}

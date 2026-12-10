@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/typing-express-with-zod-walkthrough",
+  "title": "إضافة الأنواع إلى Express مع Zod",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tez-sqlite",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا ينفجر الأمر تقنيًا مع SQLite؟",
+      "options": [
+        "لأن SQLite تخزّن القيمة المنطقية إما كـ `1` أو `0`",
+        "لأن SQLite لا يدعم JSON",
+        "لأن Zod لا يعمل",
+        "لأن Express يرفض PUT"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سينفجر الأمر تقنيًا، لكن السبب أن SQLite تخزّن قيمة `completed` المنطقية إما كـ `1` أو `0`.»"
+    },
+    {
+      "id": "tez-add",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نضيف إلى تطبيق Express؟",
+      "options": [
+        "التحقق من المخطط",
+        "طبقة عرض",
+        "قاعدة بيانات جديدة",
+        "مصادقة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنضف بعض **validation (التحقق)** من **schema (المخطط)** إلى تطبيق Express لدينا.»"
+    }
+  ]
+}

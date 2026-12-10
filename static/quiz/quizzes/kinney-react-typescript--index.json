@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/index",
+  "title": "React مع TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rti-src",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين هذه الملاحظات؟",
+      "options": [
+        "من ورشة React && TypeScript على Frontend Masters",
+        "من كتاب React",
+        "من توثيق TypeScript",
+        "من مؤتمر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذه هي ملاحظات ورشة [React && TypeScript](https://frontendmasters.com/workshops/react-typescript-v3/?utm_source=kinney&utm_medium=social&code=kinney) التي أقدّمها لـ [Frontend Masters]»"
+    },
+    {
+      "id": "b-labs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي مستودع سنعمل في المحتوى؟",
+      "options": [
+        "react-typescript-labs",
+        "react-typescript-workshop",
+        "typescript-labs",
+        "react-labs"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سنعمل على المحتوى في [هذا المستودع](https://github.com/stevekinney/react-typescript-labs).»"
+    }
+  ]
+}

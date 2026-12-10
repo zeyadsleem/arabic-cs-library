@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/beyond-strict-equality",
+  "title": "مساواة المراجع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bse-diff",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بين أي شيئين هناك فرق في مقارنة الكائنات؟",
+      "options": [
+        "المرجع والقيمة",
+        "النوع والاسم",
+        "الحجم والشكل",
+        "المفتاح والقيمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عاش معظمنا في عالم «يجب أن يكون كل شيء غير قابل للتغيير» بما يكفي لنعرف أن هناك فرقًا بين مقارنة الكائنات بـ **reference (المرجع)**»"
+    },
+    {
+      "id": "bse-tobe",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتحقّق `.toBe`؟",
+      "options": [
+        "المساواة الصارمة",
+        "التساوي البنيوي",
+        "وجود الخاصية",
+        "طول المصفوفة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حتى الآن، استخدمنا فقط `.toBe`، الذي يتحقّق من **strict equality (المساواة الصارمة)** (أي `===` أو `Object.is`).»"
+    }
+  ]
+}

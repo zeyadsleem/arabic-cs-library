@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/useref-and-imperative-handles",
+  "title": "`useRef` والمقابض الإجرائية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "uri-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى لا يكفي نموذج React التصريحي؟",
+      "options": [
+        "حين تحتاج تركيز حقل أو قياس عقدة DOM أو استدعاء تابع مكتبة",
+        "حين تحتاج حالة",
+        "حين تحتاج خصائص",
+        "حين تحتاج سياقًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أحيانًا لا يكفي نموذج React التصريحي (declarative) تمامًا — فأنت بحاجة إلى تركيز حقل إدخال بشكل إجرائي، أو قياس عقدة DOM، أو استدعاء تابع في مكتبة من طرف ثالث.»"
+    },
+    {
+      "id": "uri-refs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المراجع (refs) في React؟",
+      "options": [
+        "مخرج للوصول المباشر إلى DOM",
+        "بديل عن الحالة",
+        "نوع من الخصائص",
+        "أداة اختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا سبق لك أن وجدت نفسك تقول «دعني فقط آخذ ذلك العنصر من DOM»، فالمراجع في صفّك.»"
+    }
+  ]
+}

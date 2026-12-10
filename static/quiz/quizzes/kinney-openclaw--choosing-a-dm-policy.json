@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/choosing-a-dm-policy",
+  "title": "اختيار سياسة الرسائل المباشرة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dm-open",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث إن ضبطت `open` ونسيت حرف البدل؟",
+      "options": [
+        "تُغلق القناة بدل أن تُفتح",
+        "تُفتح للجميع",
+        "يُحذف الإعداد",
+        "يُعاد تشغيل البوابة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن ضبطت `open` ونسيت حرف البدل (wildcard)، فتُغلق القناة (fail closed) بدلًا من أن تفتح.»"
+    },
+    {
+      "id": "dm-allow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمنح إضافة شخص إلى `allowFrom`؟",
+      "options": [
+        "وصول المحادثة ولا شيء أكثر",
+        "وصول الأدوات",
+        "صلاحية الأوامر",
+        "وصول الإدارة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إضافة شخص إلى `allowFrom` يدويًا تمنحه وصول المحادثة ولا شيء أكثر.»"
+    }
+  ]
+}

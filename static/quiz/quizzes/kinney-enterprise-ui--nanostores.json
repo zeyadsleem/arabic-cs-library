@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/nanostores",
+  "title": "Nanostores: إدارة حالة محايدة تجاه الأطر",
+  "version": 1,
+  "questions": [
+    {
+      "id": "nano-listen",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يختلف `.listen()` عن `.subscribe()`؟",
+      "options": [
+        "يتخطى النداء الأول ولا يعمل إلا عند التغييرات",
+        "يستدعي مرة إضافية",
+        "لا يعمل مع React",
+        "يوقف المتجر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما `.listen()` فمثله لكنه يتخطى النداء الأول—لا يعمل إلا عند التغييرات.»"
+    },
+    {
+      "id": "nano-inc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تزيد قيمة المتجر داخل دالة؟",
+      "options": [
+        "بقراءة `counter.get()` وتمرير الناتج إلى `counter.set`",
+        "بتعديل الكائن مباشرة",
+        "باستخدام `push`",
+        "بإعادة إنشاء المتجر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«counter.set(counter.get() + 1)»"
+    }
+  ]
+}

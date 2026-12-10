@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/how-tailwind-detects-classes",
+  "title": "كيف يكتشف Tailwind الأصناف",
+  "version": 1,
+  "questions": [
+    {
+      "id": "htd-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفحص Tailwind في مشروعك؟",
+      "options": [
+        "أصناف الأدوات المساعدة ليولّد CSS بالحد الأدنى",
+        "ملفات الأنواع",
+        "الاختبارات",
+        "الصور"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يفحص Tailwind مشروعك بحثًا عن أصناف الأدوات المساعدة ليولّد CSS بالحد الأدنى.»"
+    },
+    {
+      "id": "htd-source",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحل للملفات التي يفوتها الاكتشاف التلقائي؟",
+      "options": [
+        "استخدام `@source` لتسجيل المسارات",
+        "حذف الملفات",
+        "تعطيل الفحص",
+        "استخدام `@theme`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«للملفات التي يفوتها الاكتشاف التلقائي (مثل المكتبات الخارجية)، استخدم `@source` لتسجيل المسارات:»"
+    }
+  ]
+}

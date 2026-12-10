@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/setting-up",
+  "title": "إعداد Storybook",
+  "version": 1,
+  "questions": [
+    {
+      "id": "su-most",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من يتولّى معظم إعدادات Storybook؟",
+      "options": [
+        "Storybook نفسه",
+        "المطوّر",
+        "Vite",
+        "TypeScript"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتولّى Storybook معظم إعداداته بنفسه. داخل مشروع قائم، ما عليك إلا تشغيل الأمر التالي.»"
+    },
+    {
+      "id": "su-detect",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحاول Storybook معرفته عند التشغيل؟",
+      "options": [
+        "إطار العمل وأدوات البناء المستخدمة",
+        "عدد المكوّنات",
+        "لغة المشروع",
+        "حجم الحزمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عند تشغيل هذا الأمر، سيلقي Storybook نظرة على مشروعك ويحاول معرفة **framework (إطار العمل)** — إن وُجد — الذي تستخدمه إلى جانب **build tools (أدوات البناء)**»"
+    }
+  ]
+}

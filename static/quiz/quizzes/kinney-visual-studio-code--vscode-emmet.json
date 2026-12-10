@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/vscode-emmet",
+  "title": "اختصارات Emmet",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ve-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحوّل Emmet؟",
+      "options": [
+        "مقاطع نصية قصيرة إلى بنى HTML كاملة",
+        "الصور",
+        "الأنماط",
+        "الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحوّل Emmet مقاطع نصية قصيرة إلى بنى HTML كاملة.»"
+    },
+    {
+      "id": "ve-example",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينشئ `ul>li.item*5`؟",
+      "options": [
+        "قائمة غير مرتّبة بخمسة عناصر بالصنف `item`",
+        "خمس قوائم",
+        "عنصرًا واحدًا",
+        "جدولًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينشئ `ul>li.item*5` قائمة غير مرتّبة تضم خمسة عناصر قائمة، لكل منها الصنف `item`»"
+    }
+  ]
+}

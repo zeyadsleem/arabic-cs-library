@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/screen-reader-support",
+  "title": "دعم قارئات الشاشة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "srs-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا توفّر Tailwind للعناصر اللازمة لقارئات الشاشة؟",
+      "options": [
+        "utilities محدّدة لإخفائها بصريًا",
+        "ملحقًا خاصًا",
+        "مكوّنات جاهزة",
+        "قواعد CSS يدوية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«للعناصر التي يلزم وجودها لقارئات الشاشة مع إخفاءها بصريًا، توفّر Tailwind **utilities (أدوات)** محدّدة.»"
+    },
+    {
+      "id": "srs-sronly",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل `sr-only`؟",
+      "options": [
+        "تُزيح العناصر خارج الشاشة مع إبقائها في متناول التقنيات المساعدة",
+        "تحذف العناصر",
+        "تخفيها عن الجميع",
+        "تكبر الخط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُزيح utility الـ `sr-only` العناصر خارج الشاشة مع إبقائها في متناول التقنيات المساعدة.»"
+    }
+  ]
+}

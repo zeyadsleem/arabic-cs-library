@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/security-and-approvals",
+  "title": "الأمن والموافقات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sec-interp",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا لا تُدرج مفسّرًا مثل `python3` في قائمة السماح؟",
+      "options": [
+        "لأنه يوافق على أي برنامج يمكن تشغيله عبر سطر واحد",
+        "لأنه بطيء",
+        "لأنه غير آمن الشبكة",
+        "لأنه غير مثبّت"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن وضعت `python3` أو `node` أو `bash` أو ما يشبهها في قائمة السماح، فأنت توافق على *أي* برنامج، لأن `python3 -c '...'` يستطيع فعل أي شيء.»"
+    },
+    {
+      "id": "sec-audit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يسرد `openclaw audit`؟",
+      "options": [
+        "عمليات تشغيل الوكيل وإجراءات الأدوات خلال آخر 30 يومًا",
+        "ملفات الإعداد",
+        "الرسائل الواردة",
+        "سجل الشبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يسرد `openclaw audit` عمليات تشغيل الوكيل وإجراءات الأدوات خلال آخر 30 يومًا.»"
+    }
+  ]
+}

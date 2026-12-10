@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/module-resolution-and-paths",
+  "title": "حلّ الوحدات ومساراتها",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mrp-problem",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل هياكل المجلدات العميقة بعمليات الاستيراد؟",
+      "options": [
+        "تحوّلها إلى كابوس",
+        "تبسّطها",
+        "تحذفها",
+        "تسرّعها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحوّل هياكل المجلدات العميقة عمليات الاستيراد إلى كابوس. أنت تعرف الطريقة تمامًا: `../../../components/ui/Button` في كل مكان،»"
+    },
+    {
+      "id": "mrp-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حلّ الوحدات؟",
+      "options": [
+        "الطريقة التي يعثر بها TypeScript على الملفات التي تستوردها",
+        "طريقة لضغط الملفات",
+        "أداة اختبار",
+        "نمط تنسيق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حلّ الوحدات هو الطريقة التي يعثر بها TypeScript (ومُجمِّع ملفاتك) على الملفات التي تستوردها.»"
+    }
+  ]
+}

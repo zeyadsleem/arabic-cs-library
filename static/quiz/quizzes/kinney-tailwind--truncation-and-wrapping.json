@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/truncation-and-wrapping",
+  "title": "الاقتطاع والالتفاف",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tw-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ تتحكّم utilities هذه الصفحة؟",
+      "options": [
+        "في التفاف النص وقطعه",
+        "في الألوان",
+        "في الظلال",
+        "في الشبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويوفّر Tailwind **utilities (أصنافًا مساعدة)** للتحكّم في **wrapping (التفاف النص»"
+    },
+    {
+      "id": "tw-wrap",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحدّد `overflow-wrap`؟",
+      "options": [
+        "ما إذا كان على المتصفح قطع الأسطر داخل الكلمات لمنع الفيض",
+        "حجم النص",
+        "لون النص",
+        "سماكة الخط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحدّد الخاصية `overflow-wrap` ما إذا كان على المتصفحات قطع الأسطر داخل الكلمات لمنع الفيض.»"
+    }
+  ]
+}

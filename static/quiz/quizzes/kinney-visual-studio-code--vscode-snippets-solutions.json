@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/vscode-snippets-solutions",
+  "title": "حلول تمارين مقاطع الشيفرة في Visual Studio Code",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ss-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تقدّمه هذه الصفحة؟",
+      "options": [
+        "حلولًا ممكنة لتمارين إنشاء المقاطع",
+        "شرحًا لمحرّر الشيفرة",
+        "تمارين جديدة",
+        "إعدادات الطرفية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في ما يلي بعض الحلول الممكنة [لهذه التمارين حول إنشاء المقاطع في Visual Studio Code](https://stevekinney.com/courses/visual-studio-code/vscode-snippet-exercises).»"
+    },
+    {
+      "id": "ss-arrow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما البادئة المستخدمة في مقطع الدالة السهمية؟",
+      "options": [
+        "arrfunc",
+        "func",
+        "asyncfunc",
+        "class"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«\"prefix\": \"arrfunc\"»"
+    }
+  ]
+}

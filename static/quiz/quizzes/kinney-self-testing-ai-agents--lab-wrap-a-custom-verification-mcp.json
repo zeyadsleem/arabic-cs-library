@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/lab-wrap-a-custom-verification-mcp",
+  "title": "مختبر",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lwm-missing",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأداة التي لا تأتي بها النسخة الابتدائية؟",
+      "options": [
+        "`verify_shelf_page`",
+        "`resetShelfContent`",
+        "`seed`",
+        "`trace`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«النسخة الابتدائية من Shelf لا تأتي بأداة `verify_shelf_page`. وبنهاية هذا الشرح التفصيلي تكون قد بنيتها بنفسك»"
+    },
+    {
+      "id": "lwm-tsx",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "تحت أي مشغّل يعمل الخادم؟",
+      "options": [
+        "`tsx` بلا خطوة بناء",
+        "`node` بعد البناء",
+        "`ts-node` مع البناء",
+        "`vite`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لاحظ أنه يعمل تحت `tsx` (TypeScript مباشرةً، بلا خطوة بناء) ويمرّر عنوان URL الأساسي عبر البيئة، لا كوسيط في سطر الأوامر.»"
+    }
+  ]
+}

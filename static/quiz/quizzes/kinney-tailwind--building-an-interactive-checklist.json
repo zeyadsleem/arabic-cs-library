@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/building-an-interactive-checklist",
+  "title": "بناء قائمة تحقّق تفاعلية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bck-missing",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينقص مربع الاختيار والتسمية؟",
+      "options": [
+        "تغذية بصرية عند اكتمال المهمة",
+        "تسمية",
+        "حشو",
+        "حدود"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إنه مربع اختيار وتسمية أساسيان، لكن لا توجد تغذية بصرية عندما تكتمل المهمة.»"
+    },
+    {
+      "id": "bck-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي أداة تخطيط تبدأ؟",
+      "options": [
+        "flexbox",
+        "grid",
+        "float",
+        "table"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أولًا، لنؤسس تخطيطًا وتباعدًا مناسبين باستخدام flexbox لمحاذاة مربع الاختيار والنص.»"
+    }
+  ]
+}

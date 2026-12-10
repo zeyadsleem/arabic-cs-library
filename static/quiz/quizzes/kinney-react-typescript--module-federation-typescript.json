@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/module-federation-typescript",
+  "title": "اتحاد الوحدات بواسطة TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mft-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اتحاد الوحدات (Module Federation)؟",
+      "options": [
+        "أسلوب لبناء تطبيقات React ونشرها في الشركات الكبيرة",
+        "أداة اختبار",
+        "مكتبة تنسيق",
+        "طريقة تخزين"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اتحاد الوحدات (Module Federation) هو أسلوب لبناء تطبيقات React ونشرها — خصوصًا في الشركات الكبيرة التي لم تتيسر فرقُها على الحديث مع بعضها.»"
+    },
+    {
+      "id": "mft-gen",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الدالة التي تولّد إعلان الوحدة في الشيفرة؟",
+      "options": [
+        "`generateModuleDeclaration`",
+        "`generateModule`",
+        "`declareModule`",
+        "`writeModule`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«private generateModuleDeclaration»"
+    }
+  ]
+}

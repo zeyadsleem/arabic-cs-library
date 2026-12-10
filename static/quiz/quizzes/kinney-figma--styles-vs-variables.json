@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/styles-vs-variables",
+  "title": "الأنماط مقابل المتغيّرات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sv-build",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّهما يمكن بناؤه فوق الآخر؟",
+      "options": [
+        "styles فوق variables لا العكس",
+        "variables فوق styles",
+        "كلاهما فوق الآخر",
+        "لا يمكن بناء أحدهما فوق الآخر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**يمكن بناء styles فوق variables، لكن لا يمكن بناء variables فوق styles.**»"
+    },
+    {
+      "id": "sv-store",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي لا يمكن تخزينه في variables حتى وقت الكتابة؟",
+      "options": [
+        "التدرّجات وقيم الصور",
+        "الألوان",
+        "الأرقام",
+        "النصوص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يمكنك تخزين أشياء مثل التدرّجات أو قيم الصور في variables — بل عليك استخدام styles.»"
+    }
+  ]
+}

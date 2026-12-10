@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-a-reducer-solution",
+  "title": "الحل: اختبار مخفّض (reducer) في Zod",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trs-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُستورد في المثال؟",
+      "options": [
+        "`reducer` و`add` و`remove` و`toggle`",
+        "`useReducer` فقط",
+        "`createStore`",
+        "`configureStore`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«import reducer»"
+    },
+    {
+      "id": "trs-kinds",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نوعا الاختبارات اللذان يذكرهما الكاتب؟",
+      "options": [
+        "اختبارات أثناء التطوير واختبارات أثناء الصيانة",
+        "اختبارات الوحدة والتكامل",
+        "اختبارات الشبكة والواجهة",
+        "اختبارات الأداء والأمان"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هناك الاختبارات التي أكتبها عندما أطوّر الشيفرة، والاختبارات التي أكتبها عندما أصون الشيفرة.»"
+    }
+  ]
+}

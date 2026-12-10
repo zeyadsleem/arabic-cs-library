@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/playwright-ui-mode",
+  "title": "وضع واجهة المستخدم في Playwright",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pum-scene",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المشهد الذي تبدأ به الصفحة؟",
+      "options": [
+        "اختبار يستخدم `getByRole` ويفشل برسالة عنصر غير موجود",
+        "اختبار ينجح",
+        "اختبار بطيء",
+        "بناء فاشل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«كتبتَ اختبارًا، واستخدمت `getByRole` كما يفعل شخص مسؤول، ثم فشل الاختبار برسالة «element not found». ماذا الآن؟»"
+    },
+    {
+      "id": "pum-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح UI Mode؟",
+      "options": [
+        "أن ترى الصفحة في كل خطوة من خطوات الاختبار",
+        "أن تكتب الأنواع",
+        "أن تنشر التطبيق",
+        "أن تحذف الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«توقّف عن فعل ذلك. لدى Playwright مُشغّل اختبارات مرئي يتيح لك أن *ترى* الصفحة»"
+    }
+  ]
+}

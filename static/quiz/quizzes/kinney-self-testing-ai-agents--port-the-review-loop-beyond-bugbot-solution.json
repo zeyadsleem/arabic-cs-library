@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/port-the-review-loop-beyond-bugbot-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "prb-unique",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا حلقة المراجعة وحيدة في Shelf؟",
+      "options": [
+        "لأنها تتعلّق بالعملية وحدها ولا ملف اختبار لها",
+        "لأنها بطيئة",
+        "لأنها جديدة",
+        "لأنها مدفوعة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حلقة المراجعة هي الحلقة الوحيدة في Shelf التي تتعلّق بالعملية وحدها. فلا يوجد ملف اختبار تشغّله، ولا تهيئة تتحقّق منها، ولا مهمة CI تُطلقها. المُخرَج هو سياسة مكتوبة»"
+    },
+    {
+      "id": "prb-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملف الذي يوزّع ملاحظات المراجعة على ثلاث سلال؟",
+      "options": [
+        "`docs/review-loop-playbook.md`",
+        "`CLAUDE.md`",
+        "`playwright.config.ts`",
+        "`LOOP_TRANSLATION.md`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ملف `docs/review-loop-playbook.md` الذي تضيفه في هذا المختبر يوزّع كل ملاحظة مراجعة ممكنة على ثلاث سلال.»"
+    }
+  ]
+}

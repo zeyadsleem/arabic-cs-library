@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/the-basics",
+  "title": "كتابة اختباراتك الأولى",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tb-simple",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يوجد أبسط اختبار؟",
+      "options": [
+        "`examples/scratchpad/index.test.js`",
+        "`examples/basic-math`",
+        "`tests/smoke.spec.ts`",
+        "`examples/logjam`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لديّ مثال على هذه الشيفرة في `examples/scratchpad/index.test.js`»"
+    },
+    {
+      "id": "tb-run",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي أمر تشغّل الاختبار؟",
+      "options": [
+        "`npm test`",
+        "`npm start`",
+        "`npm build`",
+        "`npm lint`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك *أن* تشغّل هذا الاختبار بتنفيذ `npm test` من سطر الأوامر، لكن لا تتوقّع أي مفاجآت.»"
+    }
+  ]
+}

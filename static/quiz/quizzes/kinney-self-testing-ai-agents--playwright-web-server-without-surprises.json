@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/playwright-web-server-without-surprises",
+  "title": "تهيئة خادم الويب",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pws-look",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تظهر مشكلات `webServer` عادةً؟",
+      "options": [
+        "كأنها «الاختبار متقلّب» أو «يعمل محليًا لا في CI»",
+        "كأخطاء بناء صريحة",
+        "كتحذيرات أنواع",
+        "كأخطاء شبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«معظم مشكلات `webServer` لا تبدو في ظاهرها مشكلات `webServer`. تبدو كأنها «الاختبار متقلّب»»"
+    },
+    {
+      "id": "pws-contract",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما `webServer` في العقد الكامل؟",
+      "options": [
+        "مشغّل عمليات مع فحص جاهزية",
+        "نظام نشر",
+        "نظام تهيئة بيانات",
+        "بديل فحوص الصحة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا هو العقد كله. `webServer` ليس نظام النشر لديك، ولا نظام تهيئة البيانات الأولية، ولا بديلًا عن فحوص صحة التطبيق. إنه **process launcher (مشغّل عمليات)** مع فحص جاهزية.»"
+    }
+  ]
+}

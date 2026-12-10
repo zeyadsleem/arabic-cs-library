@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-library",
+  "title": "استخدام Testing Library",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tl-review",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نراجع في هذه الصفحة؟",
+      "options": [
+        "المثال من القسم السابق",
+        "درسًا جديدًا",
+        "إعداد CI",
+        "نشر التطبيق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنراجع المثال من [القسم السابق](https://stevekinney.com/courses/testing/testing-local-storage).»"
+    },
+    {
+      "id": "tl-doubt",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نقول عن الاختبار الحالي؟",
+      "options": [
+        "إنه ينجح تقنيًا لكن عليه تحفّظات",
+        "إنه خاطئ تمامًا",
+        "إنه سريع",
+        "إنه غير قابل للتشغيل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا الاختبار ينجح. لذا فهو يعمل من الناحية التقنية. لكن هناك بعض التحفّظات التي تجعله غير رائع جدًا لاختبار سلوك العالم الحقي»"
+    }
+  ]
+}

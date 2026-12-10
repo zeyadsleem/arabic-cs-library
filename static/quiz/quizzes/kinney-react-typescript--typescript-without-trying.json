@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-without-trying",
+  "title": "استخدام TypeScript دون أن تبذل جهدًا",
+  "version": 1,
+  "questions": [
+    {
+      "id": "twt-infer",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف محرّك الاستدلال في TypeScript؟",
+      "options": [
+        "بأنه جيد إلى حدٍّ مخيف",
+        "بأنه ضعيف",
+        "بأنه يحتاج تعليقات دائمًا",
+        "بأنه لا يعمل مع JavaScript"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أصبح محرّك الاستدلال في TypeScript *جيدًا إلى حدٍّ مخيف*.»"
+    },
+    {
+      "id": "twt-bonus",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الجزء الجميل في الصفحة؟",
+      "options": [
+        "أنك تحصل فعلًا على فوائد أكثر مما تدرك",
+        "أن الأنواع تُحذف",
+        "أن الشيفرة أقصر دائمًا",
+        "أن الاختبارات لا تلزم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهذا هو الجزء الجميل: من المرجّح أنك تحصل فعلًا على فوائد من TypeScript أكثر مما تدرك.»"
+    }
+  ]
+}

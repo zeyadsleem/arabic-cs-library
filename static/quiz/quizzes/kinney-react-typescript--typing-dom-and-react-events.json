@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typing-dom-and-react-events",
+  "title": "نمطجة أحداث DOM وأحداث React",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tde-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تلتقي React بفوضى تفاعل المستخدم؟",
+      "options": [
+        "في معالجة الأحداث",
+        "في التنسيق",
+        "في جلب البيانات",
+        "في الاختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«معالجة الأحداث هي المكان الذي تلتقي فيه React بفوضى تفاعل المستخدم — النقرات وضغطات المفاتيح وإرسال النماذج وكل الفوضى التي تجعل تطبيقات الويب تبدو حيّة.»"
+    },
+    {
+      "id": "tde-synth",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تلفّ React داخل `SyntheticEvent`؟",
+      "options": [
+        "أحداث DOM الأصلية",
+        "حالة المكوّن",
+        "خصائص JSX",
+        "ملفات الأنماط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تلفّ React أحداث DOM الأصلية داخل كائنات `SyntheticEvent` لتوفّر التوافق بين المتصفحات ووظائف إضافية.»"
+    }
+  ]
+}

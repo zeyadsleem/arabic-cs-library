@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/graphql-react-performance",
+  "title": "GraphQL وأداء React",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gql-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مشكلات أداء يجلبها GraphQL عند تنفيذه بإهمال؟",
+      "options": [
+        "طلبات متسلسلة وتعقيد إبطال الذاكرة المؤقتة ومشكلة N+1",
+        "بطء الشبكة فقط",
+        "حجم الصور",
+        "أخطاء الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وكوابيس إبطال الذاكرة المؤقتة، وتضخّم الحزمة بسبب الأنواع المولّدة، ومشكلة استعلامات N+1 سيئة الصيت»"
+    },
+    {
+      "id": "gql-coloc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يضمن تجاور الشظايا؟",
+      "options": [
+        "ألا تطلب المكوّنات إلا البيانات التي تحتاجها",
+        "تقليل عدد الخوادم",
+        "حذف التخزين المؤقت",
+        "تسريع البناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يضمن تجاور الشظايا (fragment colocation) ألا تطلب المكوّنات إلا البيانات التي تحتاجها.»"
+    }
+  ]
+}

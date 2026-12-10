@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/key-stability-in-lists",
+  "title": "استقرار المفاتيح في القوائم",
+  "version": 1,
+  "questions": [
+    {
+      "id": "key-warn",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التحذير الشائع الذي يُذكر في البداية؟",
+      "options": [
+        "أن كل طفل في القائمة يحتاج خاصية key فريدة",
+        "أن القوائم بطيئة",
+        "أن المفاتيح ممنوعة",
+        "أن المفاتيح أرقام فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لعلّك رأيت هذا التحذير: «Each child in a list should have a unique \"key\" prop». وربما أضفت بعض المفاتيح عبر `Math.random()`»"
+    },
+    {
+      "id": "key-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تخبر المفاتيح React؟",
+      "options": [
+        "أي عناصر القائمة يقابل أيًّا منها عبر عمليات التصيير",
+        "ترتيب الأنماط",
+        "عدد العناصر",
+        "نوع البيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تخبر المفاتيح React أي عناصر القائمة يقابل أيًّا منها عبر عمليات التصيير.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/approaches-to-har-recording",
+  "title": "مقاربات تسجيل HAR",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ahr-howmany",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم طريقة لتسجيل HAR تُعرض؟",
+      "options": [
+        "ثلاث طرق",
+        "طريقة واحدة",
+        "طريقتان",
+        "أربع طرق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنت تعرف أنك تريد HAR file. فقد عرض [الدرس السابق](https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation) الفكرة، والآن تحتاج فعلًا إلى تسجيل واحد. ثلاث طرق لفعل ذلك»"
+    },
+    {
+      "id": "ahr-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي واجهة يستخدم الأسلوب الذي عرضه الدرس السابق؟",
+      "options": [
+        "`page.routeFromHAR` مع `update: true`",
+        "`page.route` فقط",
+        "`request.get`",
+        "`context.addCookies`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا هو الأسلوب الذي عرضه الدرس السابق — `page.routeFromHAR` مع `update: true`.»"
+    }
+  ]
+}

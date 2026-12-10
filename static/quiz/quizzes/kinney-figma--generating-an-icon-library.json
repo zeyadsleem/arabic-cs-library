@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/generating-an-icon-library",
+  "title": "توليد مكتبة أيقونات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "icon-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم أيقونة في المجموعة المذكورة وقت الكتابة؟",
+      "options": [
+        "1,452",
+        "452",
+        "2,000",
+        "145"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحتوي على 1,452 أيقونة، وهو ما يبدو أكثر من كافٍ لأغراضنا.»"
+    },
+    {
+      "id": "icon-alt",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تصبح كل أيقونة؟",
+      "options": [
+        "نمطًا بديلًا من المكوّن",
+        "إطارًا مستقلًا",
+        "متغيّرًا لونيًا",
+        "صفحة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سنجعل كل أيقونة نمطًا بديلًا من ذلك **component (المكوّن)**.»"
+    }
+  ]
+}

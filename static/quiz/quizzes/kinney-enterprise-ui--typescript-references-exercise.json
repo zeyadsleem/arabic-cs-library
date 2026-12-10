@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/typescript-references-exercise",
+  "title": "التمرين 5: مراجع TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tsr-noemit",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي لا ينتجه `tsc --noEmit`؟",
+      "options": [
+        "ملفات مخرجات: لا `.js` ولا `.d.ts` ولا `.tsbuildinfo`",
+        "رسائل الأخطاء",
+        "تقارير الفحص",
+        "معلومات المشروع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكنه لا يُنتج ملفات مخرجات — لا `.js`، ولا `.d.ts`، ولا `.tsbuildinfo`.»"
+    },
+    {
+      "id": "tsr-build",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق الجوهري بين `--build` و`--noEmit`؟",
+      "options": [
+        "`--build` يفهم العلاقة بين المشاريع ويعامل `--noEmit` كل استدعاء كفحص معزول",
+        "`--noEmit` أسرع في المستودعات الكبيرة",
+        "`--build` لا يفحص الأنواع",
+        "لا فرق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والفرق الجوهري أن `--build` يفهم العلاقة بين المشاريع في المستودع الأحادي، بينما يعامل `--noEmit` كل استدعاء كفحص أنواع معزول بلا ذاكرة لتشغيلات سابقة.»"
+    }
+  ]
+}

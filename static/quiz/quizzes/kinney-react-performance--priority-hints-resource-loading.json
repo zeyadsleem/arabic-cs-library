@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/priority-hints-resource-loading",
+  "title": "تلميحات الأولوية وتحميل الموارد",
+  "version": 1,
+  "questions": [
+    {
+      "id": "phr-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمكن لتلميحات الموارد أن تخفض؟",
+      "options": [
+        "زمن الوصول إلى التفاعل إلى النصف",
+        "حجم الحزمة",
+        "عدد الطلبات",
+        "عدد المكوّنات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بل أدوات دقيقة يمكنها، عند استخدامها على نحو صحيح، أن تخفض زمن الوصول إلى التفاعل (Time to Interactive) إلى النصف.»"
+    },
+    {
+      "id": "phr-order",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ترتيب التحميل الذي يصفه النص؟",
+      "options": [
+        "HTML ثم CSS ثم JavaScript ثم الخطوط ثم الصور ثم المزيد من JavaScript ثم استدعاءات API",
+        "الصور أولًا",
+        "الخطوط أولًا",
+        "API أولًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أولًا HTML، ثم CSS، ثم JavaScript، ثم الخطوط، ثم الصور، ثم مزيد من JavaScript، ثم استدعاءات API»"
+    }
+  ]
+}

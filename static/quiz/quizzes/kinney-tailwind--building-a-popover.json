@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/building-a-popover",
+  "title": "بناء نافذة منبثقة (Popover)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bpo-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي واجهة أصلية يستخدم المثال؟",
+      "options": [
+        "native Popover API",
+        "Dialog API",
+        "Fetch API",
+        "History API"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يستخدم هذا **native Popover API (واجهة Popover الأصلية)** في HTML حيث يربط `popovertarget` زر التشغيل بعنصر النافذة المنبثقة عبر **ID (المعرّف)**.»"
+    },
+    {
+      "id": "bpo-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة تنسيقية؟",
+      "options": [
+        "تنسيق أزرار احترافي لزر التشغيل",
+        "تنسيق النافذة",
+        "حذف الزر",
+        "إضافة صورة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أولًا، لنطبّق تنسيق أزرار احترافيًا ليجعل زر التشغيل يبدو قابلًا للنقر ومُصقولًا.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/validating-your-api-openapi",
+  "title": "التحقق من واجهتك (API) باستخدام OpenAPI",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vao-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا نريد فرضه على الخادم؟",
+      "options": [
+        "التزامه بالمواصفة",
+        "أن يكون أسرع",
+        "أن يستخدم Zod فقط",
+        "أن يعيد JSON"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مرة أخرى، نريد فرض التزام خادمك بالمواصفة.»"
+    },
+    {
+      "id": "vao-mw",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُستخدم وسيط التحقق؟",
+      "options": [
+        "بـ`app.use(OpenApiValidator.middleware({...}))` مع المواصفة",
+        "بتعديل كل مسار يدويًا",
+        "بـ`app.listen`",
+        "بحذف المواصفة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«OpenApiValidator.middleware({\n    apiSpec: './openapi.json',»"
+    }
+  ]
+}

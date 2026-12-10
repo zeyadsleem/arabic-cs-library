@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/components",
+  "title": "المكوّنات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cmp-shortcut",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اختصار إنشاء مكوّن؟",
+      "options": [
+        "`Ctrl/Cmd + Alt + K`",
+        "`Shift-A`",
+        "`Ctrl/Cmd + Alt + G`",
+        "`Shift-D`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استخدم الاختصار `Ctrl/Cmd + Alt + K`»"
+    },
+    {
+      "id": "cmp-eff",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تساعد إعادة استخدام المكوّنات؟",
+      "options": [
+        "توفّر الوقت بدل إعادة إنشاء العناصر في كل مرة",
+        "تقلّل عدد الصفحات",
+        "تسرّع التصدير",
+        "تقلّل الألوان"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بإعادة استخدام components توفّر الوقت بدلًا من إعادة إنشائها في كل مرة.»"
+    }
+  ]
+}

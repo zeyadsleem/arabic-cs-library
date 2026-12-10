@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-unknown-vs-any",
+  "title": "`unknown` مقابل `any`",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tua-two",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الطريقتان اللتان تقول بهما TypeScript «لا أعرف نوع هذا»؟",
+      "options": [
+        "`any` و`unknown`",
+        "`never` و`void`",
+        "`object` و`unknown`",
+        "`any` و`never`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنتحدّث عن طريقتي TypeScript لقول «لا أعرف نوع هذا» — وهما `any` و`unknown`. إحداهما مخرجٌ خطر يُفقد TypeScript غرضه، والأخرى طريقة آمنة للتعامل مع البيانات الديناميكية حقًا.»"
+    },
+    {
+      "id": "tua-any",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني استخدام `any` عمليًا؟",
+      "options": [
+        "أنك تقول لـ TypeScript «ثق بي» ولن يساعدك حين تخطئ",
+        "أن الأنواع تُفحص بدقة",
+        "أن الشيفرة أسرع",
+        "أن الأنواع تُحفظ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهو كأنك تقول لـ TypeScript «ثق بي، أنا أعرف ما أفعله» — إلا أنك قد لا تعرف، وTypeScript لن يساعدك حين تخطئ.»"
+    }
+  ]
+}

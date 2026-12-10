@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/observability",
+  "title": "الرصدية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "obs-res",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينبغي ضبطه فورًا لتجنّب `unknown_service`؟",
+      "options": [
+        "`service.name` وبيئة النشر وسائر بيانات المورد الوصفية",
+        "اسم المستخدم",
+        "رقم الإصدار فقط",
+        "عنوان الخادم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«واضبط `service.name` وبيئة النشر وسائر بيانات المورد الوصفية الأساسية فورًا كي لا تمضي الشهر الأول في تصحيح `unknown_service` والنطاقات بلا وسوم.»"
+    },
+    {
+      "id": "obs-gap",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ أخطاء لا تلتقطها حدود الأخطاء المتزامنة؟",
+      "options": [
+        "أخطاء معالجات الأحداث والشيفرة غير المتزامنة مثل `setTimeout` وردود `fetch`",
+        "أخطاء `render()`",
+        "أخطاء دورة الحياة",
+        "أخطاء التصيير الأولى"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهي متزامنة ومرتبطة بدورة حياة التصيير، ما يعني أنها *لا تلتقط* errors في معالجات الأحداث (مثل `onClick` الذي يشغّل نداءً غير متزامن)، ولا في code غير المتزامنة (`setTimeout`، وردود `fetch`)»"
+    }
+  ]
+}

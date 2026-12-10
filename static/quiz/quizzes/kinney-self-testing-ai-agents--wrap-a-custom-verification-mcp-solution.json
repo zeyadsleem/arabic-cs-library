@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/wrap-a-custom-verification-mcp-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wcm-idea",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما فكرة المخبر؟",
+      "options": [
+        "أن يستطيع الوكيل النظر إلى التطبيق العامل لا قراءة مخرجات الاختبارات فقط",
+        "أن يكتب اختبارات أكثر",
+        "أن ينشر التطبيق",
+        "أن يقرأ التوثيق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مقدّمة هذا المخبر كلها هي: ماذا لو استطاع وكيلك *أن ينظر إلى التطبيق العامل* بدلًا من قراءة مخرجات الاختبارات فقط؟»"
+    },
+    {
+      "id": "wcm-tool",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأداة التي يسجّلها الخادم؟",
+      "options": [
+        "`verify_shelf_page`",
+        "`check_page`",
+        "`inspect`",
+        "`shelf_verify`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا خادم MCP قائم بذاته. يسجّل أداة واحدة، `verify_shelf_page`، تأخذ اسم مستخدم وتعيد تقريرًا مهيكلًا عن حالة صفحة رفّ ذلك المستخدم.»"
+    }
+  ]
+}

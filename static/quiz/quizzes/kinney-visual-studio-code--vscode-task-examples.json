@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/vscode-task-examples",
+  "title": "المهام: أمثلة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "te-group",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح وسم group لمهمة الفحص ومهمة الاختبار؟",
+      "options": [
+        "وصولًا سريعًا عبر Run Build Task وRun Test Task",
+        "إيقاف المهام",
+        "تشغيل Docker",
+        "حذف المهام"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«توسم خاصية `\"group\"` مهمة الفحص كمهمة متعلّقة بالبناء ومهمة الاختبار كمهمة في مجموعة الاختبار، ما يتيح وصولًا سريعًا عبر أمري **Run Build Task** و **Run Test Task**.»"
+    },
+    {
+      "id": "te-bg",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمنع isBackground في مهمة خادم التطوير؟",
+      "options": [
+        "اعتبار المهمة منتهية",
+        "تشغيل المهمة",
+        "حفظ الملفات",
+        "فتح الطرفية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتعمل مهمة خادم التطوير في الخلفية لتستمر في العمل بينما تراقب تغييرات الملفات.»"
+    }
+  ]
+}

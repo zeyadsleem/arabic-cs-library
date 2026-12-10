@@ -1,0 +1,39 @@
+{
+  "id": "kinney/openclaw/automation-ideas",
+  "title": "أفكار أتمتة يمكنك تجربتها",
+  "version": 1,
+  "questions": [
+    {
+      "id": "auto-iso",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمنح `--session isolated`؟",
+      "options": [
+        "جلسة جديدة خاصة بالمهمة فلا يتراكم السياق في المحادثة الرئيسية",
+        "جلسة مشتركة",
+        "حذف الجلسة",
+        "تسجيلًا كاملًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**`--session isolated`** يمنح المهمة جلسة جديدة خاصة بها، فلا يتراكم السياق في محادثتك الرئيسية.»"
+    },
+    {
+      "id": "auto-sched",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما صيغ الجدولة المذكورة؟",
+      "options": [
+        "تعبير cron أو مدة مثل `20m` أو فاصل مثل `every 1h` أو طابع زمني",
+        "cron فقط",
+        "مدة فقط",
+        "طابع زمني فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن أن يكون الجدول تعبير cron، أو مدة مثل `20m`، أو فاصلًا مثل `every 1h`، أو طابعًا زمنيًا.»"
+    }
+  ]
+}

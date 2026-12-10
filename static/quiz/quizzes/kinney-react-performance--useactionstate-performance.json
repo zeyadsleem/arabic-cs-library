@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/useactionstate-performance",
+  "title": "أداء useActionState",
+  "version": 1,
+  "questions": [
+    {
+      "id": "uas-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحلّ `useActionState`؟",
+      "options": [
+        "تنسيق حالات الانتظار والنجاح والخطأ في النماذج والطفرات",
+        "مشكلات التوجيه",
+        "تحميل الصور",
+        "إدارة الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحصل على خُطّاف واحد يتولّى دورة حياة الطفرة كاملة — مع تحسينات مدمجة تمنع عمليات التصيير غير الضرورية»"
+    },
+    {
+      "id": "uas-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُشبَّه `useActionState`؟",
+      "options": [
+        "بـ`useState` بقوى خارقة مصمَّمة للإجراءات التي تغيّر البيانات",
+        "بـ`useEffect`",
+        "بـ`useMemo`",
+        "بـ`React.memo`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اعتبره `useState` بقوى خارقة مصمَّمة خصيصًا للإجراءات التي تغيّر البيانات.»"
+    }
+  ]
+}

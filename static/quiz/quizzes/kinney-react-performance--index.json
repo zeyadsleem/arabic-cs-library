@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/index",
+  "title": "أداء React",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rpi-src",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين هذه الملاحظات؟",
+      "options": [
+        "من ورشة أداء React على Frontend Masters",
+        "من كتاب React",
+        "من توثيق React الرسمي",
+        "من مؤتمر React Conf"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذه ملاحظاتي من [ورشة أداء React](https://frontendmasters.com/workshops/react-performance-v2/?utm_source=kinney&utm_medium=social&code=kinney) التي أقدّمها على [Frontend Masters]»"
+    },
+    {
+      "id": "rpi-two",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أي فئتين تُصنَّف إعادات التصيير؟",
+      "options": [
+        "ضرورية وغير ضرورية",
+        "سريعة وبطيئة",
+        "متزامنة وغير متزامنة",
+        "محلية وعالمية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكننا بالتأكيد تصنيف عمليات إعادة التصيير في فئتين: **necessary (ضرورية)** و**unnecessary (غير ضرورية)**.»"
+    }
+  ]
+}
