@@ -4,7 +4,7 @@ title: "الحل"
 
 إليك الحل الكامل لكل خطوة، بما في ذلك كود المعالج، وسياسة الثقة، وكل أوامر CLI، والإخراج المتوقع في كل مرحلة.
 
-## لماذا ينجح هذا
+## Why This Works (لماذا ينجح هذا)
 
 - دور التنفيذ وسياسة الثقة يحلّان مشكلتين مختلفتين: أحدهما يخبر Lambda أنها تستطيع افتراض الدور، والآخر يخبر الدور بما تستطيع الدالة فعله بعد ذلك.
 - حزم `dist/handler.js` في ملف zip للنشر يمنح Lambda بالضبط الملف التنفيذي الذي تتوقعه وقت التشغيل بدلًا من أن تطلب منها تحويل TypeScript نيابةً عنك.
@@ -14,7 +14,7 @@ title: "الحل"
 >
 > إذا بدا إخراج وحدة التحكم أو CLI مختلفًا قليلًا عند تنفيذك لذلك، فأبقِ [مرجع أمر `aws lambda create-function`](https://docs.aws.amazon.com/cli/latest/reference/lambda/create-function.html) و[مرجع أمر `aws lambda update-function-code`](https://docs.aws.amazon.com/cli/latest/reference/lambda/update-function-code.html) مفتوحين.
 
-## إعداد المشروع
+## Project Setup (إعداد المشروع)
 
 ```bash
 mkdir -p lambda/src
@@ -47,7 +47,7 @@ npm install -D typescript @types/aws-lambda @types/node
 }
 ```
 
-### `lambda/package.json` (قسم scripts)
+### `lambda/package.json` (scripts section)
 
 ```json
 {
@@ -57,7 +57,7 @@ npm install -D typescript @types/aws-lambda @types/node
 }
 ```
 
-## المعالج
+## The Handler (المعالج)
 
 > **نصيحة**
 >
@@ -93,7 +93,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 
 *ملاحظة:* يتعامل العاملان `?.` و`??` مع الحالة التي تكون فيها `queryStringParameters` مساوية لـ `undefined`.
 
-### البناء
+### Build (البناء)
 
 ```bash
 cd lambda
@@ -102,7 +102,7 @@ npm run build
 
 المتوقع: إنشاء `dist/handler.js`، و`dist/handler.js.map`، و`dist/handler.d.ts`، و`dist/handler.d.ts.map` من دون أخطاء.
 
-## دور التنفيذ
+## The Execution Role (دور التنفيذ)
 
 ### `trust-policy.json`
 
@@ -121,7 +121,7 @@ npm run build
 }
 ```
 
-### إنشاء الدور
+### Create the role (إنشاء الدور)
 
 ```bash
 aws iam create-role \
@@ -154,7 +154,7 @@ aws iam create-role \
 }
 ```
 
-### إرفاق سياسة التنفيذ الأساسية
+### Attach the basic execution policy (إرفاق سياسة التنفيذ الأساسية)
 
 ```bash
 aws iam attach-role-policy \
@@ -164,7 +164,7 @@ aws iam attach-role-policy \
   --output json
 ```
 
-### التحقق من الدور
+### Verify the role (التحقق من الدور)
 
 ```bash
 aws iam list-attached-role-policies \
@@ -186,9 +186,9 @@ aws iam list-attached-role-policies \
 }
 ```
 
-## التغليف والنشر
+## Package and Deploy (التغليف والنشر)
 
-### إنشاء ملف zip للنشر
+### Create the deployment zip (إنشاء ملف zip للنشر)
 
 ```bash
 cd lambda/dist
@@ -196,7 +196,7 @@ zip -r ../function.zip .
 cd ..
 ```
 
-### إنشاء الدالة
+### Create the function (إنشاء الدالة)
 
 ```bash
 aws lambda create-function \
@@ -230,9 +230,9 @@ aws lambda create-function \
 
 > **نصيحة**
 >
-> إذا ظهرت لك رسالة «The role defined for the function cannot be assumed by Lambda»، فانتظر 10-15 ثانية وحاول مرة أخرى. انتشار دور IAM متسق نهائيًا—فالدور موجود، لكن نقطة نهاية Lambda ربما لم تره بعد.
+> إذا ظهرت لك رسالة «The role defined for the function cannot be assumed by Lambda»، فانتظر 10-15 ثانية وحاول مرة أخرى. انتشار دور IAM يخضع لـ **eventual consistency (الاتساق النهائي)**—فالدور موجود، لكن نقطة نهاية Lambda ربما لم تره بعد.
 
-### التحقق من وجود الدالة
+### Verify the function exists (التحقق من وجود الدالة)
 
 ```bash
 aws lambda get-function \
@@ -241,9 +241,9 @@ aws lambda get-function \
   --output json
 ```
 
-## استدعاء الدالة
+## Invoke the Function (استدعاء الدالة)
 
-### حدث اختبار مع معامل name
+### Test event with name parameter (حدث اختبار مع معامل name)
 
 احفظه باسم `test-event.json`:
 
@@ -313,7 +313,7 @@ cat response.json
 
 ![علامة تبويب Lambda Test تُظهر نتيجة التنفيذ بحالة Succeeded، مع statusCode 200 وجسم Hello from Lambda ظاهرًا في قسم Details.](/images/kinney/4fac9aa0efe62bc5.webp)
 
-### حدث اختبار بدون معامل name
+### Test event without name parameter (حدث اختبار بدون معامل name)
 
 احفظه باسم `test-event-no-name.json`:
 
@@ -353,9 +353,9 @@ cat response.json
 
 تُستخدم القيمة الافتراضية `"World"` عندما تكون `queryStringParameters` مفقودة أو لا تتضمن `name`.
 
-## قراءة السجلات
+## Read the Logs (قراءة السجلات)
 
-### التحقق من وجود مجموعة السجلات
+### Verify the log group exists (التحقق من وجود مجموعة السجلات)
 
 ```bash
 aws logs describe-log-groups \
@@ -378,7 +378,7 @@ aws logs describe-log-groups \
 }
 ```
 
-### قراءة أحدث أحداث السجل
+### Read the latest log events (قراءة أحدث أحداث السجل)
 
 ```bash
 aws logs describe-log-streams \
@@ -409,9 +409,9 @@ aws logs get-log-events \
 
 يظهر سطر `Init Duration` في استدعاءات البدء البارد فقط. إذا استدعيت الدالة مرة ثانية بسرعة، فلن يظهر—لأن الاستدعاء الثاني أعاد استخدام بيئة التنفيذ الدافئة.
 
-## هدف إضافي: متغيّر بيئة
+## Stretch Goal: Environment Variable (هدف إضافي: متغيّر بيئة)
 
-### ضبط متغيّر البيئة
+### Set the environment variable (ضبط متغيّر البيئة)
 
 ```bash
 aws lambda update-function-configuration \
@@ -421,7 +421,7 @@ aws lambda update-function-configuration \
   --output json
 ```
 
-### تحديث المعالج لاستخدامه
+### Update the handler to use it (تحديث المعالج لاستخدامه)
 
 ```typescript
 import type { APIGatewayProxyHandlerV2 } from 'aws-lambda';
@@ -451,7 +451,7 @@ export const handler: APIGatewayProxyHandlerV2 = async (event) => {
 };
 ```
 
-### إعادة البناء وإعادة النشر
+### Rebuild and redeploy (إعادة البناء وإعادة النشر)
 
 ```bash
 cd lambda
@@ -465,7 +465,7 @@ aws lambda update-function-code \
   --output json
 ```
 
-### الاستدعاء والتحقق
+### Invoke and verify (الاستدعاء والتحقق)
 
 ```bash
 aws lambda invoke \
@@ -490,7 +490,7 @@ cat response.json
 
 تغيّرت بادئة التحية من `"Hello"` إلى `"Howdy"` من دون تغيير منطق الكود—فقط متغيّر البيئة.
 
-## هدف إضافي: قياس البدء البارد
+## Stretch Goal: Cold Start Measurement (هدف إضافي: قياس البدء البارد)
 
 استدعِ الدالة مع تتبّع السجل:
 
@@ -530,7 +530,7 @@ Memory Size: 128 MB Max Memory Used: 67 MB Init Duration: 198.45 ms
 
 استدعِ الدالة فورًا مرة أخرى. يختفي حقل `Init Duration`—لأن الاستدعاء الثاني كان بدءًا دافئًا.
 
-## التنظيف
+## Cleanup (التنظيف)
 
 > **ملاحظة**
 >
