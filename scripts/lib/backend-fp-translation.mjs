@@ -48,7 +48,16 @@ export const REFERENCES_HEADING = 'المراجع';
 export const LESSON_CODE_LANGUAGES = new Set(['go', 'bash', 'sh', 'http', 'json', 'yaml', 'sql', 'text', 'ini', 'nginx', 'js', 'ts', 'html', 'toml', 'dockerfile']);
 export const ARABIC_RATIO_FLOOR = 0.7;
 
-/** Latin words an Arabic backend lesson may keep in prose. */
+/** Reference list only.
+ *
+ * The course rule is now English-led prose: the English term carries the
+ * sentence and the Arabic gloss appears once at first mention, so a word
+ * allowlist can no longer be the gate (it grows toward every English word and
+ * each chapter needs a new batch). The check that replaced it is
+ * `latinOnlyProse` below: a line with Latin words and no Arabic at all. This
+ * list is kept so a reviewer can see which terms the course treats as
+ * standard, but nothing fails on a Latin word inside an Arabic sentence.
+ */
 const ALLOWED_LATIN = new Set(`
 http https http1 http2 http3 tcp udp ip dns tls ssl sni alpn url urls uri uris api apis rest restful
 json xml html css yaml go golang goroutine goroutines postgres postgresql redis elasticsearch kibana
@@ -76,6 +85,9 @@ shutdown startup liveness readiness probe probes autoscaling horizontal vertical
 sticky parity dev prod staging config configuration secret secrets vault environment variables
 codebase backing disposability disposable build release run commit observability isolation
 dependencies lockfile formation handle
+manifest immutable immutability ledger state scale web loop pid file boot fast drain
+streams tasks connection pool out
+snowflake software erosion platform revision control monorepo
 `.trim().split(/\s+/));
 
 const titleWords = (title) =>
@@ -95,6 +107,26 @@ export const latinDrift = (markdown, extraAllowed = []) => {
       .filter((word) => /^[A-Za-z][A-Za-z'’-]*$/.test(word) && word.length >= 3 && !/[-_]/.test(word) && !/\d/.test(word));
     const offending = [...new Set(words.filter((word) => !allowed.has(word.toLowerCase())))];
     if (offending.length) found.push(`${offending.join(', ')} — ${line.trim().slice(0, 80)}`);
+  }
+  return found;
+};
+
+/** Lines that are Latin prose with no Arabic in them at all.
+ *
+ * Under English-led prose a single Latin term inside an Arabic sentence is the
+ * norm, so the gate only fails a line that has real Latin words and no Arabic
+ * letter anywhere in it: an untranslated sentence, not a term.
+ * @param {string} markdown @returns {string[]}
+ */
+export const latinOnlyProse = (markdown) => {
+  const found = [];
+  for (const line of withoutCodeFences(withoutDestinations(markdown)).split('\n')) {
+    const words = line
+      .split(/[^\p{L}\p{N}'\u2019-]+/u)
+      .filter((word) => /^[A-Za-z][A-Za-z'\u2019-]*$/.test(word) && word.length >= 3);
+    if (words.length < 2) continue;
+    if (ARABIC_LETTER.test(line)) continue;
+    found.push(line.trim());
   }
   return found;
 };
@@ -188,7 +220,7 @@ export const validateLesson = (key, translation, { root, entry }) => {
   if (latinRun > 20) problems.push(`${key}: ${latinRun} Latin words in a row outside code`);
   for (const line of untranslatedLines(body)) problems.push(`${key}: untranslated line — ${line.slice(0, 80)}`);
   for (const leak of leakedText(body)) problems.push(`${key}: leaked text — ${leak}`);
-  for (const drift of latinDrift(body, [...titleWords(entry.lesson.titleEn), ...titleWords(entry.video.titleEn)])) problems.push(`${key}: Latin drift — ${drift}`);
+  for (const line of latinOnlyProse(body)) problems.push(`${key}: Latin-only line — ${line.slice(0, 80)}`);
 
   return problems;
 };

@@ -474,6 +474,20 @@ const run = () => {
     JSON.stringify({ sections: searchIndex })
   );
 
+  const glossaries = {};
+  for (const entry of fs.readdirSync(contentDir, { withFileTypes: true })) {
+    if (!entry.isDirectory()) continue;
+    const glossaryFile = path.join(contentDir, entry.name, 'glossary.json');
+    if (!fs.existsSync(glossaryFile)) continue;
+    const glossary = JSON.parse(fs.readFileSync(glossaryFile, 'utf8'));
+    glossary.terms = [...glossary.terms].sort((a, b) => a.en.localeCompare(b.en));
+    glossaries[entry.name] = glossary;
+  }
+  fs.writeFileSync(
+    path.join(generatedDir, 'glossaries.json'),
+    JSON.stringify(glossaries, null, 2)
+  );
+
   const mathErrorReport = path.join(generatedDir, 'math-errors.json');
   if (mathErrors.length) {
     fs.writeFileSync(mathErrorReport, JSON.stringify(mathErrors, null, 2));
