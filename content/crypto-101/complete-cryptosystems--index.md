@@ -4,7 +4,7 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-# أنظمة تشفير متكاملة
+# Complete cryptosystems (أنظمة تشفير متكاملة)
 
 بعد أن تعرّفنا على اللبنات الأساسية، نجمعها معًا في ثلاثة أنظمة تشفير متكاملة
 (cryptosystems) عملية:
