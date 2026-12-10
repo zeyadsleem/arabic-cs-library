@@ -1,0 +1,39 @@
+{
+  "id": "ostep/lab-tutorial/index",
+  "title": "Laboratory: Tutorial (المعمل: دليل تمهيدي)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lt-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما غرض هذا المستند؟",
+      "options": [
+        "تعريفك بأساسيات بيئة برمجة C على أنظمة UNIX",
+        "شرح أنظمة الملفات",
+        "تعليم الجدولة",
+        "شرح الأقفال"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«غرضه تعريفك بأساسيات بيئة برمجة C على أنظمة UNIX.»"
+    },
+    {
+      "id": "lt-advice",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحتاج إلى إتقانه إلى جانب صياغة اللغة لتصبح مبرمجًا خبيرًا؟",
+      "options": [
+        "أن تعرف أدواتك",
+        "أن تحفظ الكتب",
+        "أن تكتب بسرعة",
+        "أن تعمل وحدك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فأنت بحاجة إلى إتقان أكثر من مجرد صياغة اللغة.»"
+    }
+  ]
+}

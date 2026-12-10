@@ -1,0 +1,39 @@
+{
+  "id": "ostep/intro/index",
+  "title": "Chapter 2 Introduction to Operating Systems (الفصل 2: مقدمة في أنظمة التشغيل)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "in-exec",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل البرنامج العامل بحسب الفصل؟",
+      "options": [
+        "ينفّذ تعليمات",
+        "يخزّن ملفات",
+        "يدير الشبكة",
+        "يرسم الواجهة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إنه ينفّذ **instructions (تعليمات)**.»"
+    },
+    {
+      "id": "in-idea",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفكرة التي يُفترض أن تكون لديك عن البرنامج حين يعمل؟",
+      "options": [
+        "فكرة عن ماهية ما يفعله برنامج حاسوبي حين يعمل",
+        "كيف يُبنى المعالج",
+        "كيف تُشفَّر الملفات",
+        "كيف تُدار الشبكات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فلا بدّ أن تكون لديك فكرة عن ماهية ما يفعله **program (برنامج)** حاسوبي حين يعمل.»"
+    }
+  ]
+}

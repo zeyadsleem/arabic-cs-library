@@ -1,0 +1,39 @@
+{
+  "id": "ostep/threads-locks-usage/index",
+  "title": "Chapter 29 Lock-based Concurrent Data Structures (الفصل 29: بنى بيانات متزامنة قائمة على الأقفال)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lu-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل إضافة الأقفال إلى بنية بيانات؟",
+      "options": [
+        "يجعلها صالحة للاستخدام من الخيوط",
+        "يجعلها أسرع دائمًا",
+        "يقلّل حجمها",
+        "يمنع قراءتها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فإضافة الأقفال إلى بنية بيانات لجعلها صالحة للاستخدام من الخيوط تجعل البنية آمنة للخيوط.»"
+    },
+    {
+      "id": "lu-crux",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سؤال جوهر المسألة في هذا الفصل؟",
+      "options": [
+        "كيف نضيف الأقفال إلى بنى البيانات",
+        "كيف نبني قفلًا",
+        "كيف نجدول الخيوط",
+        "كيف ندير الذاكرة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«How To Add Locks To Data Structures (جوهر المسألة: كيف نضيف الأقفال إلى بنى البيانات)**»"
+    }
+  ]
+}
