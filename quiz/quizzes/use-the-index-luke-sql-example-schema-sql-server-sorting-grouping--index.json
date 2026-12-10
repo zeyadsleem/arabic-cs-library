@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-sql-server-sorting-grouping/index",
+  "title": "سكربتات أمثلة SQL Server لـ«الترتيب والتجميع»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-sort",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يحتويه هذا القسم؟",
+      "options": [
+        "الشيفرة وخطط التنفيذ الخاصة بفصل الترتيب والتجميع",
+        "شرحًا نظريًّا",
+        "أمثلة فصل الربط",
+        "إعدادات الخادم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات SQL Server.»"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-postgresql-join/index",
+  "title": "سكربتات أمثلة PostgreSQL لـ«معامل الربط»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pg-join-scripts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشيفرة التي يحتويها القسم؟",
+      "options": [
+        "شيفرة `CREATE` و`INSERT` لتشغيل أمثلة معامل الربط",
+        "شيفرة `EXPLAIN` فقط",
+        "إعدادات الخادم",
+        "دوالّ PL/pgSQL فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحتوي هذا القسم على شيفرة `CREATE` و`INSERT` لتشغيل أمثلة «[معامل الربط](/book/use-the-index-luke/sql-join/index)» في قاعدة بيانات PostgreSQL.»"
+    }
+  ]
+}

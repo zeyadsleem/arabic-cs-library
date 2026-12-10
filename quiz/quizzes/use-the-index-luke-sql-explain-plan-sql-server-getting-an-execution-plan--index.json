@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sql-server-getting-an-execution-plan/index",
+  "title": "الحصول على خطة تنفيذ من SQL Server",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-two-ways",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أهمّ طريقتين لجلب خطة تنفيذ في SQL Server؟",
+      "options": [
+        "رسومياً وجدولياً",
+        "عبر سجل الأخطاء",
+        "عبر نسخة احتياطية",
+        "عبر ملفّ التتبّع فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مع SQL Server، توجد طرق عدة لجلب خطة تنفيذ. وأهم طريقتين هما:»"
+    },
+    {
+      "id": "mssql-graph-share",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يصعب مشاركة التمثيل الرسومي لخطة التنفيذ؟",
+      "options": [
+        "لأن معلومات المُسندات لا تظهر إلا عند تمرير الفأرة",
+        "لأنه صورة كبيرة الحجم",
+        "لأنه لا يُحفظ",
+        "لأنه يحتاج ترخيصاً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكن يصعب مشاركته لأن معلومات المُسندات لا تظهر إلا عند تمرير الفأرة»"
+    }
+  ]
+}

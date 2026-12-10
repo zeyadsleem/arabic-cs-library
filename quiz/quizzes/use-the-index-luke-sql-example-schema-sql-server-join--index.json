@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-sql-server-join/index",
+  "title": "سكربتات أمثلة SQL Server لـ«معامل الربط»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-join-dep",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتطلب هذا القسم إضافةً إلى شيفرة `create` و`insert`؟",
+      "options": [
+        "الدالتين المساعدتين `RANDOM_DATE` و`RANDOM_INT`",
+        "إضافة `postgis`",
+        "مستخدمًا بصلاحيات المدير",
+        "لا شيء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهو يتطلب الدالتين المساعدتين `RANDOM_DATE` و`RANDOM_INT`»"
+    }
+  ]
+}

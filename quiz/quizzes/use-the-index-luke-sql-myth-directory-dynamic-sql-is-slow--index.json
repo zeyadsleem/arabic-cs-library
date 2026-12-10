@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-myth-directory-dynamic-sql-is-slow/index",
+  "title": "هل SQL الديناميكي بطيء؟",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dyn-embedded",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يكثر تضمين SQL مباشرةً في الشيفرة المصدرية؟",
+      "options": [
+        "في لغات قواعد البيانات الإجرائية مثل PL/SQL وTransact-SQL",
+        "في HTML فقط",
+        "في ملفّات التكوين",
+        "في أدوات النسخ الاحتياطي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يعد تضمين SQL مباشرةً في الشيفرة المصدرية للبرنامج شائعاً جداً في لغات قواعد البيانات الإجرائية مثل Oracle PL/SQL أو Microsoft Transact-SQL»"
+    },
+    {
+      "id": "dyn-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يكون SQL الديناميكي بطيئاً؟",
+      "options": [
+        "عند استخدامه استخداماً خاطئاً",
+        "دائماً",
+        "أبداً",
+        "فقط على Oracle"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن أن يكون SQL الديناميكي بطيئاً — عند استخدامه استخداماً خاطئاً.»"
+    }
+  ]
+}

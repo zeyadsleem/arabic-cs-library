@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema/index",
+  "title": "المخطط التوضيحي",
+  "version": 1,
+  "questions": [
+    {
+      "id": "appendix-content",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يحتوي هذا الملحق؟",
+      "options": [
+        "جميع عبارات `create` و`insert` اللازمة لتشغيل أمثلة الكتاب",
+        "شرحًا نظريًّا للفهارس",
+        "حلول التمارين",
+        "قائمة مصطلحات فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحتوي هذا الملحق على جميع عبارات `create` و`insert` اللازمة لتشغيل أمثلة الكتاب.»"
+    }
+  ]
+}

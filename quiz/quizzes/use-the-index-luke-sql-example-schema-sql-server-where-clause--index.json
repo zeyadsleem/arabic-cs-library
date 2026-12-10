@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-sql-server-where-clause/index",
+  "title": "سكربتات أمثلة SQL Server لـ«جملة WHERE»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-rand",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يُستخدم زوج عرض/دالة في سكربتات SQL Server؟",
+      "options": [
+        "لتجاوز قاعدة أن جميع الدوال المعرّفة من المستخدم حتمية",
+        "لتسريع الاستعلامات",
+        "لتوليد الفهارس",
+        "لضغط البيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولتوليد بيانات عشوائية، يُستخدم زوج عرض/دالة لتجاوز ميزة SQL Server»"
+    }
+  ]
+}

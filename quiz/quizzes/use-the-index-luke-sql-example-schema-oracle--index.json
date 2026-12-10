@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-oracle/index",
+  "title": "سكربتات أمثلة Oracle",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oracle-version",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أيّ إصدارٍ من Oracle اختُبرت السكربتات؟",
+      "options": [
+        "11gR2، وتعمل معظم الأمثلة على 10g أيضًا",
+        "9i فقط",
+        "12c فقط",
+        "كلّ الإصدارات دون استثناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«جاهزة للتشغيل وقد اختُبرت على قاعدة بيانات Oracle الإصدار 11gR2.»"
+    }
+  ]
+}

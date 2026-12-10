@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sql-server-filter-predicates/index",
+  "title": "مُسندات الترشيح في SQL Server",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-seek",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ اسم تظهر مُسندات الوصول في خطط SQL Server؟",
+      "options": [
+        "Seek Predicates",
+        "Index Cond",
+        "Filter",
+        "Using where"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«مُسند وصول («Seek Predicates»)»"
+    },
+    {
+      "id": "mssql-access-def",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تعبّر مُسندات الوصول في خطط SQL Server؟",
+      "options": [
+        "شرطَي البدء والتوقف لاجتياز العقد الورقية",
+        "عدد الصفوف المقدّرة",
+        "نوع الفهرس",
+        "حجم الصفحة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تعبّر مُسندات الوصول عن شرطَي البدء والتوقف لـ[اجتياز العقد الورقية»"
+    }
+  ]
+}

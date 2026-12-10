@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index",
+  "title": "المفاتيح المُسلسلة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "concat-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا احتاج المثال إلى توسيع المفتاح الأساسي بعد الاندماج؟",
+      "options": [
+        "لأن قيمة `EMPLOYEE_ID` ليست فريدة عبر الشركتين معاً",
+        "لأن الجدول أصبح أصغر",
+        "لأن الفهرس فريد",
+        "لأن `SUBSIDIARY_ID` عمود نصّي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهناك مشكلة واحدة فقط: قيمة `EMPLOYEE_ID` ليست فريدة عبر الشركتين معاً.»"
+    },
+    {
+      "id": "concat-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفهرس المُسلسل؟",
+      "options": [
+        "فهرس على جميع أعمدة المفتاح الأساسي",
+        "فهرس على عمود واحد",
+        "فهرس فريد على عمودين",
+        "فهرس على جدول كومة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تُنشئ قاعدة البيانات فهرساً على جميع أعمدة المفتاح الأساسي—وهو ما يسمى **concatenated index (فهرساً مُسلسلاً)**»"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-oracle-where-clause/index",
+  "title": "سكربتات أمثلة Oracle لـ«جملة WHERE»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oracle-where-table",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الجدول الذي ينشئه السكربت وبكم مدخل؟",
+      "options": [
+        "جدول `EMPLOYEES` بألف مدخل",
+        "جدول `SALES` بألف مدخل",
+        "جدول `EMPLOYEES` بعشرة مداخل",
+        "جدول `EMPLOYEES` بلا مدخلات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.»"
+    }
+  ]
+}

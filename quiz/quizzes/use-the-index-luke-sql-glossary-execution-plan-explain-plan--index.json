@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-glossary-execution-plan-explain-plan/index",
+  "title": "خطة التنفيذ وخطة الشرح",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-plan-who",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تحدده خطة التنفيذ؟",
+      "options": [
+        "تسلسل عمليات قاعدة البيانات اللازمة لتنفيذ العبارة",
+        "عدد المستخدمين",
+        "حجم القرص",
+        "نوع الفهرسة الوحيد المسموح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتحدد تسلسل عمليات قاعدة البيانات اللازمة لتنفيذ العبارة.»"
+    },
+    {
+      "id": "gl-plan",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما خطة التنفيذ؟",
+      "options": [
+        "تمثيل قابل للتنفيذ لعبارة SQL",
+        "ملفّ إعدادات الخادم",
+        "نسخة من الجدول",
+        "قائمة الفهارس"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**execution plan (خطة التنفيذ)** أو **explain plan (خطة الشرح)** تمثيل قابل للتنفيذ لعبارة SQL.»"
+    }
+  ]
+}

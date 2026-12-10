@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-sorting-grouping-indexed-group-by/index",
+  "title": "تجميع مُفهرس",
+  "version": 1,
+  "questions": [
+    {
+      "id": "group-mysql",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل تستخدم MySQL 8.0 خوارزمية التجزئة في `group by`؟",
+      "options": [
+        "لا",
+        "نعم",
+        "نعم، لكن بشرط فهرس فريد",
+        "لا يمكن معرفة ذلك"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تستخدم MySQL 8.0 خوارزمية التجزئة.»"
+    },
+    {
+      "id": "group-algos",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم خوارزمية تستخدمها قواعد بيانات SQL لـ`group by`؟",
+      "options": [
+        "خوارزميتان: التجزئة والفرز/التجميع",
+        "خوارزمية واحدة",
+        "ثلاث خوارزميات",
+        "أربع خوارزميات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تستخدم قواعد بيانات SQL خوارزميتين مختلفتين تماماً لـ`group by`.»"
+    }
+  ]
+}

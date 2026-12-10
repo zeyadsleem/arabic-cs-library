@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-glossary-parsing-query-planning-compiling/index",
+  "title": "التحليل والتخطيط والترجمة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-names",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ اسم تُعرف عملية تحويل عبارة SQL إلى خطة تنفيذ في PostgreSQL وSQL Server؟",
+      "options": [
+        "تخطيط الاستعلام وترجمة",
+        "تحليل صلب وتحليل لين",
+        "تجميع وتجزئة",
+        "فحص وتحقق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تصف مصطلحات *التحليل* (Parsing) في Oracle و*تخطيط الاستعلام* (Query Planning) في PostgreSQL و*الترجمة* (Compiling) في SQL Server عملية تحويل عبارة SQL إلى»"
+    },
+    {
+      "id": "gl-hard",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التحليل الصلب (Hard Parsing)؟",
+      "options": [
+        "بناء خطة تنفيذ انطلاقاً من عبارة SQL",
+        "إعادة استخدام خطة محفوظة",
+        "حذف الخطة من الذاكرة",
+        "تحويل الخطة إلى نص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**Hard Parsing (التحليل الصلب)**: التحليل الصلب هو بناء خطة تنفيذ انطلاقاً من عبارة SQL؛ وهو جهد كبير: فحص جميع أجزاء SQL، والنظر في جميع الفهارس، والنظر في جميع ترتيبات الربط، وهكذا. والتحليل الصلب مستهلك للموارد بشدة.»"
+    }
+  ]
+}
