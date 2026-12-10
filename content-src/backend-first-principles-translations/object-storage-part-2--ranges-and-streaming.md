@@ -1,5 +1,5 @@
 ---
-title: "الأجزاء والبثّ: الملف ليس كتلة واحدة"
+title: "Range requests, resumable downloads and video (الأجزاء والبثّ: الملف ليس كتلة واحدة)"
 ---
 
 ## Requesting part of a file (طلب جزء من الملف)

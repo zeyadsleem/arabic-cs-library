@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا ينتظر الطلب عملًا لا يخصّه"
+title: "Why a request should not wait for the work (لماذا لا ينتظر الطلب عملًا لا يخصّه)"
 lang: ar
 source: "https://www.youtube.com/watch?v=r-nQsyguU1Y&t=0s"
 ---

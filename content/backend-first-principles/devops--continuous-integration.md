@@ -1,5 +1,5 @@
 ---
-title: "خط الأنابيب داخل المستودع"
+title: "The pipeline in the repository (خط الأنابيب داخل المستودع)"
 lang: ar
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=800s"
 ---

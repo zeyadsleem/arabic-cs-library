@@ -1,5 +1,5 @@
 ---
-title: "أنواع الأخطاء التي تقابل الخلفية"
+title: "The kinds of errors a backend meets (أنواع الأخطاء التي تقابل الخلفية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=8NaM_9aKS24&t=0s"
 ---

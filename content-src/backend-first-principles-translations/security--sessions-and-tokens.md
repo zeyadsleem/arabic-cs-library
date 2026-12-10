@@ -1,5 +1,5 @@
 ---
-title: "الجلسات والتوكنات وكم تعيش"
+title: "Sessions, tokens and how long they live (الجلسات والتوكنات وكم تعيش)"
 ---
 
 ## Why hashing is not enough (لماذا لا تكفي التجزئة)

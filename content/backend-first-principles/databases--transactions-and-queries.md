@@ -1,5 +1,5 @@
 ---
-title: "بيانات تجريبية واستعلامات تُكتب ببارامترات"
+title: "Transactions, joins, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=6000s"
 ---

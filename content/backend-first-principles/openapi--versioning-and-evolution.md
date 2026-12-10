@@ -1,5 +1,5 @@
 ---
-title: "الإصدارات والتغييرات الكاسرة"
+title: "Versions and breaking changes (الإصدارات والتغييرات الكاسرة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=1900s"
 ---

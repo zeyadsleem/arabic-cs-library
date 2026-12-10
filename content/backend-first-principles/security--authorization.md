@@ -1,5 +1,5 @@
 ---
-title: "الصلاحيات: الملكية والأدوار والمنع افتراضيًّا"
+title: "Authorization: ownership, roles and default deny (الصلاحيات: الملكية والأدوار والمنع افتراضيًّا)"
 lang: ar
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=6300s"
 ---

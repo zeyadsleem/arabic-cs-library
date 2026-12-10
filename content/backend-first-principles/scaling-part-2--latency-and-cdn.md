@@ -1,5 +1,5 @@
 ---
-title: "الزمن لا يُخترق: الكاش عند الحافّة"
+title: "Latency, CDN and edge computing (الزمن لا يُخترق: الكاش عند الحافّة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=2940s"
 ---

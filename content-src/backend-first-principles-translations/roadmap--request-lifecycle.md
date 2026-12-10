@@ -1,5 +1,5 @@
 ---
-title: "رحلة الطلب داخل الخادم"
+title: "The life of a request (رحلة الطلب داخل الخادم)"
 ---
 
 ## After the request arrives (بعد أن يصل الطلب)

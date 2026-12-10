@@ -1,5 +1,5 @@
 ---
-title: "قاعدة البيانات هي العنق عادة"
+title: "The database is usually the bottleneck (قاعدة البيانات هي العنق عادة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=z7kt_p44rjs&t=2700s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "التنزيل: من يوقّع ومن يخدم"
+title: "Downloads, CDN and signed URLs (التنزيل: من يوقّع ومن يخدم)"
 lang: ar
 source: "https://www.youtube.com/watch?v=iWrVCxexUWY&t=1650s"
 ---

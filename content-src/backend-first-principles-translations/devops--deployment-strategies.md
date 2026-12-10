@@ -1,5 +1,5 @@
 ---
-title: "بلا توقّف ومع تراجع"
+title: "Zero downtime and rollback (بلا توقّف ومع تراجع)"
 ---
 
 ## Delivery, then deployment (التسليم ثم النشر)

@@ -1,5 +1,5 @@
 ---
-title: "النصف الثاني من الخريطة: التشغيل"
+title: "Running it in production (النصف الثاني من الخريطة: التشغيل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=0Rwb4Xmlcwc&t=1064s"
 ---

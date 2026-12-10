@@ -1,5 +1,5 @@
 ---
-title: "تخزين كلمات المرور: التجزئة وكلفتها"
+title: "Storing passwords: hashing and cost (تخزين كلمات المرور: التجزئة وكلفتها)"
 lang: ar
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=3000s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الرؤوس والطرق ومعنى انعدام الأثر"
+title: "Headers, methods and idempotency (الرؤوس والطرق ومعنى انعدام الأثر)"
 ---
 
 ## Headers: key and value pairs (الرؤوس: أزواج مفتاح وقيمة)

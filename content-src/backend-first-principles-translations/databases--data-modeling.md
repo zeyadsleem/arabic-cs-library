@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا يكفي ملف نصّي"
+title: "Modeling data and choosing a database (لماذا لا يكفي ملف نصّي)"
 ---
 
 ## The idea that looks simple (الفكرة التي تبدو بسيطة)

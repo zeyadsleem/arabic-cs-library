@@ -1,5 +1,5 @@
 ---
-title: "التوزيع وإعادة الاتصال"
+title: "Pub/sub fan-out, reconnection and shared state (التوزيع وإعادة الاتصال)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=2400s"
 ---

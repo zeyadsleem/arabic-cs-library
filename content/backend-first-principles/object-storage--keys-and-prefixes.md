@@ -1,5 +1,5 @@
 ---
-title: "مفاتيح لا مجلدات"
+title: "Keys, prefixes and a flat namespace (مفاتيح لا مجلدات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=2100s"
 ---

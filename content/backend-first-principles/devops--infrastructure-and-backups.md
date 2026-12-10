@@ -1,5 +1,5 @@
 ---
-title: "الآلات والنسخ الاحتياطي وحالة النظام"
+title: "Machine setup, install scripts and backups (الآلات والنسخ الاحتياطي وحالة النظام)"
 lang: ar
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=5200s"
 ---

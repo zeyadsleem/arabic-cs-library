@@ -1,5 +1,5 @@
 ---
-title: "ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى"
+title: "First principles, language fatigue and tools (ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى)"
 ---
 
 ## Three situations every engineer knows (ثلاث مواقف يعرفها كل مهندس)

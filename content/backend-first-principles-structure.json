@@ -9,17 +9,17 @@
       "sections": [
         {
           "slug": "index",
-          "title": "خريطة هندسة الخلفية",
+          "title": "The map of backend engineering (خريطة هندسة الخلفية)",
           "order": 0
         },
         {
           "slug": "request-lifecycle",
-          "title": "رحلة الطلب داخل الخادم",
+          "title": "The life of a request (رحلة الطلب داخل الخادم)",
           "order": 1
         },
         {
           "slug": "running-in-production",
-          "title": "النصف الثاني من الخريطة: التشغيل",
+          "title": "Running it in production (النصف الثاني من الخريطة: التشغيل)",
           "order": 2
         }
       ]
@@ -33,7 +33,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "طريق المهندس: ثلاث مراحل",
+          "title": "Expectations, story, implementation, production (طريق المهندس: ثلاث مراحل)",
           "order": 0
         }
       ]
@@ -47,12 +47,12 @@
       "sections": [
         {
           "slug": "index",
-          "title": "ما الخلفية، وكيف يصل إليها الطلب",
+          "title": "What a backend is and how it works (ما الخلفية، وكيف يصل إليها الطلب)",
           "order": 0
         },
         {
           "slug": "why-frontends-need-one",
-          "title": "لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية",
+          "title": "Why frontends cannot hold backend logic (لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية)",
           "order": 1
         }
       ]
@@ -66,7 +66,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى",
+          "title": "First principles, language fatigue and tools (ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى)",
           "order": 0
         }
       ]
@@ -80,27 +80,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "ما HTTP، وكيف تطوّر، وكيف تبدو رسائله",
+          "title": "What HTTP is, its evolution, and its messages (ما HTTP، وكيف تطوّر، وكيف تبدو رسائله)",
           "order": 0
         },
         {
           "slug": "headers-and-methods",
-          "title": "الرؤوس والطرق ومعنى انعدام الأثر",
+          "title": "Headers, methods and idempotency (الرؤوس والطرق ومعنى انعدام الأثر)",
           "order": 1
         },
         {
           "slug": "cors",
-          "title": "الطريقة OPTIONS وتدفّق CORS",
+          "title": "OPTIONS and the CORS workflow (الطريقة OPTIONS وتدفّق CORS)",
           "order": 2
         },
         {
           "slug": "status-codes",
-          "title": "رموز حالة الردّ",
+          "title": "Response status codes (رموز حالة الردّ)",
           "order": 3
         },
         {
           "slug": "caching-and-the-wire",
-          "title": "التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات",
+          "title": "Caching, negotiation, compression and connections (التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات)",
           "order": 4
         }
       ]
@@ -114,17 +114,17 @@
       "sections": [
         {
           "slug": "index",
-          "title": "التوجيه: كيف يصل الطلب إلى معالجه",
+          "title": "Routing maps an intent to a handler (التوجيه: كيف يصل الطلب إلى معالجه)",
           "order": 0
         },
         {
           "slug": "query-and-nesting",
-          "title": "معاملات الاستعلام والمسارات المتداخلة",
+          "title": "Query parameters and nested routes (معاملات الاستعلام والمسارات المتداخلة)",
           "order": 1
         },
         {
           "slug": "versioning",
-          "title": "نسخ المسار والتخلّص التدريجي، والمسار الجامع",
+          "title": "Route versioning and deprecation (نسخ المسار والتخلّص التدريجي، والمسار الجامع)",
           "order": 2
         }
       ]
@@ -138,17 +138,17 @@
       "sections": [
         {
           "slug": "index",
-          "title": "التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات",
+          "title": "What serialization is and why both sides need it (التسلسل وإعادة التسلسل: كيف يفهم الطرفان البيانات)",
           "order": 0
         },
         {
           "slug": "formats",
-          "title": "الصيغ النصية والثنائية، وقواعد JSON",
+          "title": "Text and binary formats, and the rules of JSON (الصيغ النصية والثنائية، وقواعد JSON)",
           "order": 1
         },
         {
           "slug": "on-the-wire",
-          "title": "التسلسل على الشبكة",
+          "title": "Serialization on the wire (التسلسل على الشبكة)",
           "order": 2
         }
       ]
@@ -162,7 +162,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "لماذا وُجدت المصادقة: من الأختام إلى كلمات المرور",
+          "title": "Why authentication exists, from seals to passwords (لماذا وُجدت المصادقة: من الأختام إلى كلمات المرور)",
           "order": 0
         },
         {
@@ -172,7 +172,7 @@
         },
         {
           "slug": "stateful-and-stateless",
-          "title": "ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة",
+          "title": "Cookies, stateful and stateless auth, and API keys (ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة)",
           "order": 2
         },
         {
@@ -191,22 +191,22 @@
       "sections": [
         {
           "slug": "index",
-          "title": "أين تقع عملية التحقق في مسار الطلب",
+          "title": "Where validation sits in the request (أين تقع عملية التحقق في مسار الطلب)",
           "order": 0
         },
         {
           "slug": "kinds",
-          "title": "قيد قاعدة البيانات وحده لا يكفي",
+          "title": "Syntactic, semantic and type validation (قيد قاعدة البيانات وحده لا يكفي)",
           "order": 1
         },
         {
           "slug": "transformation",
-          "title": "التحويل: من نصّ الطلب إلى نوع العمل",
+          "title": "Transforming the data before the service (التحويل: من نصّ الطلب إلى نوع العمل)",
           "order": 2
         },
         {
           "slug": "client-vs-server",
-          "title": "تحقق الواجهة لطيف، وتحقق الخادم أمان",
+          "title": "Client validation for people, server validation for integrity (تحقق الواجهة لطيف، وتحقق الخادم أمان)",
           "order": 3
         }
       ]
@@ -220,17 +220,17 @@
       "sections": [
         {
           "slug": "index",
-          "title": "ما يحدث داخل الخادم: دورة حياة الطلب",
+          "title": "The handler, the service and the repository (ما يحدث داخل الخادم: دورة حياة الطلب)",
           "order": 0
         },
         {
           "slug": "middlewares",
-          "title": "البرمجيات الوسيطة: دوالّ بين المراحل",
+          "title": "Middlewares and why their order matters (البرمجيات الوسيطة: دوالّ بين المراحل)",
           "order": 1
         },
         {
           "slug": "request-context",
-          "title": "سياق الطلب: ذاكرة تعيش بقدر الطلب",
+          "title": "Request context (سياق الطلب: ذاكرة تعيش بقدر الطلب)",
           "order": 2
         }
       ]
@@ -244,32 +244,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "تصميم الواجهة: لماذا يبدأ كل شيء من هنا",
+          "title": "REST, resources and the uniform interface (تصميم الواجهة: لماذا يبدأ كل شيء من هنا)",
           "order": 0
         },
         {
           "slug": "resources-and-paths",
-          "title": "الموارد والمسارات والقدرة على التكرار",
+          "title": "Designing resources and their paths (الموارد والمسارات والقدرة على التكرار)",
           "order": 1
         },
         {
           "slug": "design-first",
-          "title": "صمّم العقد قبل أن تكتب الشيفرة",
+          "title": "Design the contract before the code (صمّم العقد قبل أن تكتب الشيفرة)",
           "order": 2
         },
         {
           "slug": "building-endpoints",
-          "title": "بناء المسارات وشكل الاستجابة",
+          "title": "Building endpoints and their responses (بناء المسارات وشكل الاستجابة)",
           "order": 3
         },
         {
           "slug": "pagination-and-filtering",
-          "title": "الترقيم والترتيب والتصفية",
+          "title": "Pagination, sorting, filtering and custom actions (الترقيم والترتيب والتصفية)",
           "order": 4
         },
         {
           "slug": "naming-and-docs",
-          "title": "الاتساق: أهم صفة في واجهتك",
+          "title": "Naming, consistency and documentation (الاتساق: أهم صفة في واجهتك)",
           "order": 5
         }
       ]
@@ -283,37 +283,37 @@
       "sections": [
         {
           "slug": "index",
-          "title": "لماذا تحتاج الخلفية إلى قاعدة بيانات",
+          "title": "Why backends lean on databases (لماذا تحتاج الخلفية إلى قاعدة بيانات)",
           "order": 0
         },
         {
           "slug": "data-modeling",
-          "title": "لماذا لا يكفي ملف نصّي",
+          "title": "Modeling data and choosing a database (لماذا لا يكفي ملف نصّي)",
           "order": 1
         },
         {
           "slug": "postgres-and-types",
-          "title": "الجداول والأنواع: اختيار الحقل الصحيح",
+          "title": "Postgres and the types that fit (الجداول والأنواع: اختيار الحقل الصحيح)",
           "order": 2
         },
         {
           "slug": "schema-and-constraints",
-          "title": "الترحيلات والقيود والمشغّلات",
+          "title": "Migrations, constraints and triggers (الترحيلات والقيود والمشغّلات)",
           "order": 3
         },
         {
           "slug": "relations-and-integrity",
-          "title": "العلاقات وسلامة المراجع",
+          "title": "Normalization, enums and referential integrity (العلاقات وسلامة المراجع)",
           "order": 4
         },
         {
           "slug": "transactions-and-queries",
-          "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات",
+          "title": "Transactions, joins, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات)",
           "order": 5
         },
         {
           "slug": "indexes-and-performance",
-          "title": "الفهارس وثمن القراءة",
+          "title": "Indexes and the cost of reading (الفهارس وثمن القراءة)",
           "order": 6
         }
       ]
@@ -327,22 +327,22 @@
       "sections": [
         {
           "slug": "index",
-          "title": "ما التخزين المؤقت ولماذا يقوم عليه الأداء",
+          "title": "What caching is and why it exists (ما التخزين المؤقت ولماذا يقوم عليه الأداء)",
           "order": 0
         },
         {
           "slug": "where-caches-live",
-          "title": "أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد",
+          "title": "DNS, the CDN, the browser and the OS (أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد)",
           "order": 1
         },
         {
           "slug": "invalidation-and-tradeoffs",
-          "title": "الصلاحية والتخلّص من القديم: مقايضات الذاكرة المؤقتة",
+          "title": "Invalidation, staleness and the tradeoffs (الصلاحية والتخلّص من القديم: مقايضات الذاكرة المؤقتة)",
           "order": 2
         },
         {
           "slug": "key-value-and-rate-limiting",
-          "title": "مخزن المفتاح والقيمة وحدّ الطلبات",
+          "title": "A key-value store and rate limiting (مخزن المفتاح والقيمة وحدّ الطلبات)",
           "order": 3
         }
       ]
@@ -356,22 +356,22 @@
       "sections": [
         {
           "slug": "index",
-          "title": "لماذا لا ينتظر الطلب عملًا لا يخصّه",
+          "title": "Why a request should not wait for the work (لماذا لا ينتظر الطلب عملًا لا يخصّه)",
           "order": 0
         },
         {
           "slug": "producer-and-consumer",
-          "title": "المنتج والمستهلك والتأكيد",
+          "title": "Producers, consumers and acknowledgement (المنتج والمستهلك والتأكيد)",
           "order": 1
         },
         {
           "slug": "idempotency-and-retries",
-          "title": "إعادة المحاولة وأمان التكرار",
+          "title": "Retries, timeouts and idempotency (إعادة المحاولة وأمان التكرار)",
           "order": 2
         },
         {
           "slug": "scaling-and-failure",
-          "title": "توسيع العاملين ومعالجة الفشل",
+          "title": "Scaling workers and handling failure (توسيع العاملين ومعالجة الفشل)",
           "order": 3
         }
       ]
@@ -385,12 +385,12 @@
       "sections": [
         {
           "slug": "index",
-          "title": "لماذا لا تكون استعلامات قاعدة البيانات بحثًا",
+          "title": "Why a database query is not search (لماذا لا تكون استعلامات قاعدة البيانات بحثًا)",
           "order": 0
         },
         {
           "slug": "indexing-and-querying",
-          "title": "الفهرس المقلوب عمليًا: البناء والقياس",
+          "title": "An inverted index in practice (الفهرس المقلوب عمليًا: البناء والقياس)",
           "order": 1
         }
       ]
@@ -404,22 +404,22 @@
       "sections": [
         {
           "slug": "index",
-          "title": "أنواع الأخطاء التي تقابل الخلفية",
+          "title": "The kinds of errors a backend meets (أنواع الأخطاء التي تقابل الخلفية)",
           "order": 0
         },
         {
           "slug": "preventing-and-detecting",
-          "title": "أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ",
+          "title": "Preventing errors and catching them early (أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ)",
           "order": 1
         },
         {
           "slug": "propagating-and-classifying",
-          "title": "رفع الخطأ إلى الأعلى دون أن يفقد معناه",
+          "title": "Carrying an error up without losing its meaning (رفع الخطأ إلى الأعلى دون أن يفقد معناه)",
           "order": 2
         },
         {
           "slug": "responding-and-mapping",
-          "title": "ما تقوله للمستخدم وما لا تقوله أبدًا",
+          "title": "Mapping errors to responses, and what not to reveal (ما تقوله للمستخدم وما لا تقوله أبدًا)",
           "order": 3
         }
       ]
@@ -433,22 +433,22 @@
       "sections": [
         {
           "slug": "index",
-          "title": "ما هي الإعدادات وما ليست هي",
+          "title": "What configuration is, and what it is not (ما هي الإعدادات وما ليست هي)",
           "order": 0
         },
         {
           "slug": "flags-rules-and-regions",
-          "title": "أعلام الميزات وقواعد العمل وإعدادات كل منطقة",
+          "title": "Feature flags, business rules and per-region settings (أعلام الميزات وقواعد العمل وإعدادات كل منطقة)",
           "order": 1
         },
         {
           "slug": "files-formats-and-precedence",
-          "title": "الملفات وصيغها وأي قيمة تفوز عند التعارض",
+          "title": "Files, formats and which value wins (الملفات وصيغها وأي قيمة تفوز عند التعارض)",
           "order": 2
         },
         {
           "slug": "secrets-and-encryption",
-          "title": "الأسرار وتشفيرها وتدويرها",
+          "title": "Secrets, encryption and rotation (الأسرار وتشفيرها وتدويرها)",
           "order": 3
         }
       ]
@@ -462,22 +462,22 @@
       "sections": [
         {
           "slug": "index",
-          "title": "السجلات والمقاييس والتتبّعات تجيب أسئلة مختلفة",
+          "title": "Logs, metrics and traces answer different questions (السجلات والمقاييس والتتبّعات تجيب أسئلة مختلفة)",
           "order": 0
         },
         {
           "slug": "monitoring-and-alerting",
-          "title": "لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا",
+          "title": "Dashboards, alerts and what deserves a page (لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا)",
           "order": 1
         },
         {
           "slug": "structured-logging",
-          "title": "سجلات مهيكلة على طول دورة حياة الطلب",
+          "title": "Structured logs along the request lifecycle (سجلات مهيكلة على طول دورة حياة الطلب)",
           "order": 2
         },
         {
           "slug": "levels-and-context",
-          "title": "المستويات والسياق الذي يحمله كل سطر",
+          "title": "Levels, JSON and the context of each line (المستويات والسياق الذي يحمله كل سطر)",
           "order": 3
         }
       ]
@@ -491,22 +491,22 @@
       "sections": [
         {
           "slug": "index",
-          "title": "ما يحدث فعلًا حين تُوقف خادمك",
+          "title": "What really happens when you stop a server (ما يحدث فعلًا حين تُوقف خادمك)",
           "order": 0
         },
         {
           "slug": "signals",
-          "title": "الإشارات: كيف يطلب النظام من العملية أن تتوقّف",
+          "title": "Signals: how the system asks a process to stop (الإشارات: كيف يطلب النظام من العملية أن تتوقّف)",
           "order": 1
         },
         {
           "slug": "draining",
-          "title": "أوقف الاستقبال أولًا ثم صرّف ما في الطريق",
+          "title": "Stop accepting, then drain what is in flight (أوقف الاستقبال أولًا ثم صرّف ما في الطريق)",
           "order": 2
         },
         {
           "slug": "cleanup-and-timeouts",
-          "title": "التنظيف والمهل والإشارة الثانية",
+          "title": "Cleanup, timeouts and the second signal (التنظيف والمهل والإشارة الثانية)",
           "order": 3
         }
       ]
@@ -520,32 +520,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الأمن طريقة تفكير لا قائمة تحقّق",
+          "title": "Security as a way of thinking, not a checklist (الأمن طريقة تفكير لا قائمة تحقّق)",
           "order": 0
         },
         {
           "slug": "injection",
-          "title": "حين يصير المدخل شيفرة: الحقن",
+          "title": "When input becomes code: injection (حين يصير المدخل شيفرة: الحقن)",
           "order": 1
         },
         {
           "slug": "passwords",
-          "title": "تخزين كلمات المرور: التجزئة وكلفتها",
+          "title": "Storing passwords: hashing and cost (تخزين كلمات المرور: التجزئة وكلفتها)",
           "order": 2
         },
         {
           "slug": "sessions-and-tokens",
-          "title": "الجلسات والتوكنات وكم تعيش",
+          "title": "Sessions, tokens and how long they live (الجلسات والتوكنات وكم تعيش)",
           "order": 3
         },
         {
           "slug": "authorization",
-          "title": "الصلاحيات: الملكية والأدوار والمنع افتراضيًّا",
+          "title": "Authorization: ownership, roles and default deny (الصلاحيات: الملكية والأدوار والمنع افتراضيًّا)",
           "order": 4
         },
         {
           "slug": "browser-and-config",
-          "title": "سطح المتصفّح وسوء الإعداد والدفاع بالطبقات",
+          "title": "The browser surface, misconfiguration and defence in depth (سطح المتصفّح وسوء الإعداد والدفاع بالطبقات)",
           "order": 5
         }
       ]
@@ -559,22 +559,22 @@
       "sections": [
         {
           "slug": "index",
-          "title": "الزمن والتدفّق والنسب المئوية",
+          "title": "Latency, throughput and percentiles (الزمن والتدفّق والنسب المئوية)",
           "order": 0
         },
         {
           "slug": "measuring",
-          "title": "قِس قبل أن تُحسّن",
+          "title": "Measuring before optimising (قِس قبل أن تُحسّن)",
           "order": 1
         },
         {
           "slug": "database-first",
-          "title": "قاعدة البيانات هي العنق عادة",
+          "title": "The database is usually the bottleneck (قاعدة البيانات هي العنق عادة)",
           "order": 2
         },
         {
           "slug": "caching-and-spikes",
-          "title": "الكاش والذروة وإبطال ما خزّنته",
+          "title": "Caching, spikes and invalidation (الكاش والذروة وإبطال ما خزّنته)",
           "order": 3
         }
       ]
@@ -588,32 +588,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "لا شيء يعيش في نسخة واحدة",
+          "title": "Statelessness: the property that makes horizontal scaling work (لا شيء يعيش في نسخة واحدة)",
           "order": 0
         },
         {
           "slug": "load-balancing",
-          "title": "موازن الحِمل: من يستلم الطلب التالي",
+          "title": "Load balancer algorithms and health checks (موازن الحِمل: من يستلم الطلب التالي)",
           "order": 1
         },
         {
           "slug": "database-scaling",
-          "title": "قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة",
+          "title": "Read replicas, replication lag and sharding (قاعدة البيانات: نسخ للقراءة وتقسيم للكتابة)",
           "order": 2
         },
         {
           "slug": "latency-and-cdn",
-          "title": "الزمن لا يُخترق: الكاش عند الحافّة",
+          "title": "Latency, CDN and edge computing (الزمن لا يُخترق: الكاش عند الحافّة)",
           "order": 3
         },
         {
           "slug": "async-and-services",
-          "title": "ما لا يحتاج أن ينتظر",
+          "title": "Background jobs, queues and service boundaries (ما لا يحتاج أن ينتظر)",
           "order": 4
         },
         {
           "slug": "autoscaling-and-serverless",
-          "title": "الحجم المناسب: التوسيع التلقائي والدوال",
+          "title": "Autoscaling, serverless and where to start (الحجم المناسب: التوسيع التلقائي والدوال)",
           "order": 5
         }
       ]
@@ -627,32 +627,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "التزامن ليس التوازي",
+          "title": "Concurrency versus parallelism, IO bound versus CPU bound (التزامن ليس التوازي)",
           "order": 0
         },
         {
           "slug": "threads",
-          "title": "الخيوط: ما تدفعه مقابل التزامن",
+          "title": "Threads: how the OS schedules them and what they cost (الخيوط: ما تدفعه مقابل التزامن)",
           "order": 1
         },
         {
           "slug": "event-loops",
-          "title": "حلقة الأحداث: خيط واحد لا ينتظر",
+          "title": "Event loops and callbacks (حلقة الأحداث: خيط واحد لا ينتظر)",
           "order": 2
         },
         {
           "slug": "green-threads",
-          "title": "الخيوط الخضراء: مخطِّط اللغة",
+          "title": "Green threads and the Go runtime scheduler (الخيوط الخضراء: مخطِّط اللغة)",
           "order": 3
         },
         {
           "slug": "async-await",
-          "title": "الانتظار كآلة حالات",
+          "title": "async/await as a state machine (الانتظار كآلة حالات)",
           "order": 4
         },
         {
           "slug": "race-conditions",
-          "title": "حالة السباق لا تختفي بخيط واحد",
+          "title": "Race conditions survive a single thread (حالة السباق لا تختفي بخيط واحد)",
           "order": 5
         }
       ]
@@ -666,32 +666,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "لماذا لا يكفي قرص الخادم",
+          "title": "Why a local disk cannot hold your uploads (لماذا لا يكفي قرص الخادم)",
           "order": 0
         },
         {
           "slug": "storage-types",
-          "title": "ثلاثة أنواع من التخزين",
+          "title": "Block, file and object storage (ثلاثة أنواع من التخزين)",
           "order": 1
         },
         {
           "slug": "keys-and-prefixes",
-          "title": "مفاتيح لا مجلدات",
+          "title": "Keys, prefixes and a flat namespace (مفاتيح لا مجلدات)",
           "order": 2
         },
         {
           "slug": "consistency-and-durability",
-          "title": "المتانة والاتساق",
+          "title": "Durability, erasure coding and strong consistency (المتانة والاتساق)",
           "order": 3
         },
         {
           "slug": "conditional-writes",
-          "title": "الكتابة المشروطة تمنع المحو الصامت",
+          "title": "Conditional writes and silent overwrites (الكتابة المشروطة تمنع المحو الصامت)",
           "order": 4
         },
         {
           "slug": "presigned-uploads",
-          "title": "الرفع المباشر برابط موقّع",
+          "title": "Pre-signed URLs and direct uploads (الرفع المباشر برابط موقّع)",
           "order": 5
         }
       ]
@@ -705,27 +705,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "معرّف الرفع: خطوتان بدل خطوة",
+          "title": "Multipart uploads: why one PUT is not enough (معرّف الرفع: خطوتان بدل خطوة)",
           "order": 0
         },
         {
           "slug": "browser-uploads",
-          "title": "رفع الملفات الكبيرة من المتصفّح",
+          "title": "Uploading straight from the browser (رفع الملفات الكبيرة من المتصفّح)",
           "order": 1
         },
         {
           "slug": "downloads-and-cdn",
-          "title": "التنزيل: من يوقّع ومن يخدم",
+          "title": "Downloads, CDN and signed URLs (التنزيل: من يوقّع ومن يخدم)",
           "order": 2
         },
         {
           "slug": "ranges-and-streaming",
-          "title": "الأجزاء والبثّ: الملف ليس كتلة واحدة",
+          "title": "Range requests, resumable downloads and video (الأجزاء والبثّ: الملف ليس كتلة واحدة)",
           "order": 3
         },
         {
           "slug": "cost-and-recap",
-          "title": "الكلفة وخلاصة الجزء الثاني",
+          "title": "Cost, durability and the recap (الكلفة وخلاصة الجزء الثاني)",
           "order": 4
         }
       ]
@@ -739,27 +739,27 @@
       "sections": [
         {
           "slug": "index",
-          "title": "التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر",
+          "title": "Polling, then long polling (التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر)",
           "order": 0
         },
         {
           "slug": "server-sent-events",
-          "title": "بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم",
+          "title": "Server-sent events (بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم)",
           "order": 1
         },
         {
           "slug": "websocket-handshake",
-          "title": "قناة ذات اتجاهين: مصافحة الويب سوكيت",
+          "title": "WebSocket: an HTTP upgrade (قناة ذات اتجاهين: مصافحة الويب سوكيت)",
           "order": 2
         },
         {
           "slug": "connection-limits",
-          "title": "حدود الاتصالات المفتوحة",
+          "title": "Frames, ping/pong and the limits of one machine (حدود الاتصالات المفتوحة)",
           "order": 3
         },
         {
           "slug": "fanout-and-reconnect",
-          "title": "التوزيع وإعادة الاتصال",
+          "title": "Pub/sub fan-out, reconnection and shared state (التوزيع وإعادة الاتصال)",
           "order": 4
         }
       ]
@@ -773,32 +773,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "غاية الاختبار: منع الارتداد",
+          "title": "The point of a test: catching regressions (غاية الاختبار: منع الارتداد)",
           "order": 0
         },
         {
           "slug": "unit-and-integration",
-          "title": "الوحدة والتكامل والطرفان",
+          "title": "Unit, integration and end to end (الوحدة والتكامل والطرفان)",
           "order": 1
         },
         {
           "slug": "fakes-and-mocks",
-          "title": "البدائل الخمسة والتحقّق من الحالة",
+          "title": "Stubs, fakes and mocks (البدائل الخمسة والتحقّق من الحالة)",
           "order": 2
         },
         {
           "slug": "injection-db-and-time",
-          "title": "حقن التبعيات وقاعدة البيانات والزمن",
+          "title": "Dependency injection, the database and time (حقن التبعيات وقاعدة البيانات والزمن)",
           "order": 3
         },
         {
           "slug": "tdd",
-          "title": "التطوير المدفوع بالاختبار",
+          "title": "Test-driven development: what it is good for (التطوير المدفوع بالاختبار)",
           "order": 4
         },
         {
           "slug": "coverage-and-mutation",
-          "title": "التغطية واختبار الطفرات والتعقيد",
+          "title": "Coverage, mutation testing and complexity (التغطية واختبار الطفرات والتعقيد)",
           "order": 5
         }
       ]
@@ -856,7 +856,7 @@
         },
         {
           "slug": "schema-basics",
-          "title": "وصف المسارات والـ schemas والحقول المطلوبة",
+          "title": "Describing paths, schemas and required fields (وصف المسارات والـ schemas والحقول المطلوبة)",
           "order": 1
         },
         {
@@ -866,12 +866,12 @@
         },
         {
           "slug": "versioning-and-evolution",
-          "title": "الإصدارات والتغييرات الكاسرة",
+          "title": "Versions and breaking changes (الإصدارات والتغييرات الكاسرة)",
           "order": 3
         },
         {
           "slug": "contract-in-ci",
-          "title": "العقد كفحص في خط البناء",
+          "title": "The contract as a build check (العقد كفحص في خط البناء)",
           "order": 4
         }
       ]
@@ -890,22 +890,22 @@
         },
         {
           "slug": "delivery-and-verification",
-          "title": "التسليم والرؤوس والتوقيع",
+          "title": "Delivery, headers and signatures (التسليم والرؤوس والتوقيع)",
           "order": 1
         },
         {
           "slug": "idempotency-and-replay",
-          "title": "معرّفات التسليم والتكرار وإعادة الإرسال",
+          "title": "Delivery ids, duplicates and replay (معرّفات التسليم والتكرار وإعادة الإرسال)",
           "order": 2
         },
         {
           "slug": "queueing-and-failures",
-          "title": "أجب بسرعة، واعمل لاحقًا",
+          "title": "Answer fast, work later (أجب بسرعة، واعمل لاحقًا)",
           "order": 3
         },
         {
           "slug": "operating-webhooks",
-          "title": "الكمون وإعادة المحاولات والرصد",
+          "title": "Latency, retries and observability (الكمون وإعادة المحاولات والرصد)",
           "order": 4
         }
       ]
@@ -919,32 +919,32 @@
       "sections": [
         {
           "slug": "index",
-          "title": "من الكود إلى نظام يعمل",
+          "title": "From code to a running system (من الكود إلى نظام يعمل)",
           "order": 0
         },
         {
           "slug": "continuous-integration",
-          "title": "خط الأنابيب داخل المستودع",
+          "title": "The pipeline in the repository (خط الأنابيب داخل المستودع)",
           "order": 1
         },
         {
           "slug": "containers-and-images",
-          "title": "الصور والطبقات وعملية الـ daemon",
+          "title": "Images, daemons and layers (الصور والطبقات وعملية الـ daemon)",
           "order": 2
         },
         {
           "slug": "orchestration",
-          "title": "الجدولة والدخول وتوزيع الحمل",
+          "title": "Scheduling, ingress and load balancing (الجدولة والدخول وتوزيع الحمل)",
           "order": 3
         },
         {
           "slug": "deployment-strategies",
-          "title": "بلا توقّف ومع تراجع",
+          "title": "Zero downtime and rollback (بلا توقّف ومع تراجع)",
           "order": 4
         },
         {
           "slug": "infrastructure-and-backups",
-          "title": "الآلات والنسخ الاحتياطي وحالة النظام",
+          "title": "Machine setup, install scripts and backups (الآلات والنسخ الاحتياطي وحالة النظام)",
           "order": 5
         }
       ]

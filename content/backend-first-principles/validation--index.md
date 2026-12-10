@@ -1,5 +1,5 @@
 ---
-title: "أين تقع عملية التحقق في مسار الطلب"
+title: "Where validation sits in the request (أين تقع عملية التحقق في مسار الطلب)"
 lang: ar
 source: "https://www.youtube.com/watch?v=qedj_JjjL-U&t=0s"
 ---

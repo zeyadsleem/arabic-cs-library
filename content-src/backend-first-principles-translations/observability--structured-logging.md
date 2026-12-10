@@ -1,5 +1,5 @@
 ---
-title: "سجلات مهيكلة على طول دورة حياة الطلب"
+title: "Structured logs along the request lifecycle (سجلات مهيكلة على طول دورة حياة الطلب)"
 ---
 
 ## Text for humans, structure for machines (نصّ للبشر وبنية للآلات)

@@ -1,5 +1,5 @@
 ---
-title: "قِس قبل أن تُحسّن"
+title: "Measuring before optimising (قِس قبل أن تُحسّن)"
 lang: ar
 source: "https://www.youtube.com/watch?v=z7kt_p44rjs&t=1200s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية"
+title: "Why frontends cannot hold backend logic (لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=6Ss4dJD9Kzg&t=450s"
 ---

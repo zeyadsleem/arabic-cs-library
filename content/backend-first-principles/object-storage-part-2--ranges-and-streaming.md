@@ -1,5 +1,5 @@
 ---
-title: "الأجزاء والبثّ: الملف ليس كتلة واحدة"
+title: "Range requests, resumable downloads and video (الأجزاء والبثّ: الملف ليس كتلة واحدة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=iWrVCxexUWY&t=2400s"
 ---

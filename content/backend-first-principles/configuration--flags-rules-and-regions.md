@@ -1,5 +1,5 @@
 ---
-title: "أعلام الميزات وقواعد العمل وإعدادات كل منطقة"
+title: "Feature flags, business rules and per-region settings (أعلام الميزات وقواعد العمل وإعدادات كل منطقة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=GR9NtirPXyc&t=540s"
 ---

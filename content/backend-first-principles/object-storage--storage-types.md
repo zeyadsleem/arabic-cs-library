@@ -1,5 +1,5 @@
 ---
-title: "ثلاثة أنواع من التخزين"
+title: "Block, file and object storage (ثلاثة أنواع من التخزين)"
 lang: ar
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=1290s"
 ---

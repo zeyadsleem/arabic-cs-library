@@ -1,5 +1,5 @@
 ---
-title: "قِس قبل أن تُحسّن"
+title: "Measuring before optimising (قِس قبل أن تُحسّن)"
 ---
 
 ## Time explodes near saturation (الزمن ينفجر قرب الامتلاء)

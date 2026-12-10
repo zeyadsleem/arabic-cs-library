@@ -1,5 +1,5 @@
 ---
-title: "الكتابة المشروطة تمنع المحو الصامت"
+title: "Conditional writes and silent overwrites (الكتابة المشروطة تمنع المحو الصامت)"
 ---
 
 ## The problem of two clients and one file (مشكلة عميلين وملف واحد)

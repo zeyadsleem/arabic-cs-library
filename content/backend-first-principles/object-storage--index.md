@@ -1,5 +1,5 @@
 ---
-title: "لماذا لا يكفي قرص الخادم"
+title: "Why a local disk cannot hold your uploads (لماذا لا يكفي قرص الخادم)"
 lang: ar
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=0s"
 ---

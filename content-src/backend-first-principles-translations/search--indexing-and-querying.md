@@ -1,5 +1,5 @@
 ---
-title: "الفهرس المقلوب عمليًا: البناء والقياس"
+title: "An inverted index in practice (الفهرس المقلوب عمليًا: البناء والقياس)"
 ---
 
 ## What is stored in the index (ما يُخزَّن في الفهرس)
