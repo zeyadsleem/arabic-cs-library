@@ -1,12 +1,12 @@
 ---
-title: "عمليات خطة التنفيذ في SQLBase"
+title: "SQLBase Execution Plan Operations (عمليات خطة التنفيذ في SQLBase)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/sqlbase/operations
 ---
 
 مرجع قصير لأشهر عمليات خطة التنفيذ في SQLBase. وهو مأخوذ أساساً من [وثائق API](https://otdskcprd.opentext.com/otdsws/login?client_id=KC&response_mode=form_post&response_type=id_token&scope=openid%20otds%3Aroles&state=OpenIdConnect.AuthenticationProperties%3DMF3vIitnPYSRw-8z5vaNCv50Lgbjwuu8I1WnVCmV68QPybRq26aS1Zfi3J5rGawYb9fgorY8pa8ENqfafsab4vZS6ueLr0rBY_1X5GZCS7__cUvyPhe5pqLozAKRerA6chkwFNHNtweSJ-PO8-IjoAPyXvWu02z5520FCqjC1NxKTj37b5q0cGgEX9QnQZ1B&nonce=638289879473055210.NTFhZWVlYmEtZmQwNi00MzZjLWEwOTgtODM0YzM1YWVhZWY0MTlkYmY4MGItMjUzNi00MDk0LWE3M2ItOTgxZDYyZDNlZWMw&redirect_uri=https%3A%2F%2Fknowledge.opentext.com%2Fotdsagent&x-client-SKU=ID_NET461&x-client-ver=5.3.0.0#10065)، التي تبدو ناقصة إلى حد كبير. وللدليل المتقدم فصل ثانٍ عن [العمليات الفيزيائية](http://support.guptatechnologies.com/Docs/SQLBaseDoc116/chpt16.html#481) أيضاً، لكنه لا يشرح كيفية تمييزها في خطة التنفيذ.
 
-## الوصول إلى الفهرس والجدول
+## Index and Table Access (الوصول إلى الفهرس والجدول)
 
 على غرار MySQL كثيراً، يعرض SQLBase سطراً واحداً لكل وصول إلى جدول في خطة التنفيذ. وترتيب الوصول، مثل MySQL أيضاً، من الأعلى إلى الأسفل: السطر الأول في خطة التنفيذ يقابل أول جدول يُوصَل إليه.
 
@@ -22,7 +22,7 @@ Matching index scan
 
 يقابل `INDEX RANGE/UNIQUE SCAN` في Oracle مع `TABLE ACCESS BY INDEX ROWID` اللاحق عند الحاجة.
 
-## عمليات الربط
+## Joins (عمليات الربط)
 
 تعالج عمليات الربط عموماً جدولين في المرة الواحدة. وإذا كان للاستعلام عمليات ربط أكثر، نُفِّذت تتابعياً: الجدولان الأولان أولاً، ثم النتيجة الوسيطة مع الجدول التالي. وفي سياق الربط، قد يعني مصطلح «جدول» أيضاً «نتيجة وسيطة».
 
@@ -42,11 +42,11 @@ HASH JOIN
 
 هو ربط بالتجزئة، كما يوحي الاسم.
 
-## الترتيب والتجميع
+## Sorting and Grouping (الترتيب والتجميع)
 
 لا يشير SQLBase إلى عمليات الفرز أو التجميع في خطة التنفيذ. غير أنه قادر على الاستفادة من فهرس لإزالة عمليات الفرز. لاحظ أن SQLBase يدعم أيضاً مُعدِّلَي `ASC`/`DESC` في `CREATE INDEX`.
 
-## استعلامات Top-N
+## Top-N Queries (استعلامات Top-N)
 
 يمكن تنفيذ استعلامات Top-N باستخدام معامل جلسة:
 

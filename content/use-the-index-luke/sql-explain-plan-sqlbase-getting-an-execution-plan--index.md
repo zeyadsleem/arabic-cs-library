@@ -1,5 +1,5 @@
 ---
-title: "الحصول على خطة تنفيذ"
+title: "Getting an Execution Plan (الحصول على خطة تنفيذ)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/sqlbase/getting-an-execution-plan
 ---
@@ -20,6 +20,6 @@ SET PLANONLY ON
 
 وتُخزَّن خطة التنفيذ التي يعرضها نمط «الخطة فقط» في `SYSADM.PLAN_TABLE` أيضاً. لاحظ أنك تحتاج إلى تعطيل نمط «الخطة فقط» قبل الاستعلام من `PLAN_TABLE` — وإلا فأنت تخطّط فقط الاستعلام على `PLAN_TABLE`.
 
-## Session → Execution Plan / زر الشجرة
+## Session → Execution Plan / Tree-Button (Session → Execution Plan / زر الشجرة)
 
 بعد تشغيل استعلام فعلياً يمكنك الحصول على خطة تنفيذه عبر القائمة `Session` → `Execution Plan` أو بالضغط على «أيقونة الشجرة» في شريط الأدوات. ويفتح ذلك نافذة جديدة تعرض خطة التنفيذ. لاحظ أن صيغة الخرج مختلفة عن الخرج الذي يوفره نهج «الخطة فقط».

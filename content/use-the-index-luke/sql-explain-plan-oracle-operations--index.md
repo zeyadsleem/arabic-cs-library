@@ -1,12 +1,12 @@
 ---
-title: "العمليات"
+title: "Operations (العمليات)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/oracle/operations
 ---
 
 موردي الشخصي المفضل لعمليات خطة التنفيذ هو [قائمة Julian Dyke](http://www.juliandyke.com/Optimisation/Operations/Operations.php) — غير أنها من وجهة نظر مختلفة.
 
-## الوصول إلى الفهرس والجدول
+## Index and Table Access (الوصول إلى الفهرس والجدول)
 
 INDEX UNIQUE SCANتنفّذ `INDEX UNIQUE SCAN` اجتياز شجرة B فحسب. وتستخدم قاعدة البيانات هذه العملية إذا ضمن قيد فريد أن معايير البحث لن تطابق أكثر من مدخل واحد. انظر أيضاً [الفصل 1، «*تشريح فهرس SQL*»](/book/use-the-index-luke/sql-anatomy/index).
 
@@ -32,11 +32,11 @@ TABLE ACCESS FULL
 
 وتُعرف أيضاً بالمسح الكامل للجدول. تقرأ الجدول بأكمله — جميع الصفوف والأعمدة — كما هو مخزّن على القرص. ومع أن عمليات القراءة متعددة الكتل تحسّن سرعة المسح الكامل تحسناً كبيراً، فهو لا يزال من أغلى العمليات. فإلى جانب معدلات الإدخال/الإخراج العالية، يجب أن يفحص المسح الكامل جميع صفوف الجدول، لذا قد يستهلك أيضاً قدراً كبيراً من وقت المعالج. انظر أيضاً [«*المسح الكامل للجدول*»](/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index).
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-plan-ora-op&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
-## عمليات الربط
+## Joins (عمليات الربط)
 
 تعالج عمليات الربط عموماً جدولين في المرة الواحدة. وإذا كان للاستعلام عمليات ربط أكثر، نُفِّذت تتابعياً: الجدولان الأولان أولاً، ثم النتيجة الوسيطة مع الجدول التالي. وفي سياق الربط، قد يعني مصطلح «جدول» أيضاً «نتيجة وسيطة».
 
@@ -50,7 +50,7 @@ MERGE JOIN
 
 يجمع ربط الدمج قائمتين مرتَّبتين كما يُغلق السحّاب. ويجب أن يكون طرفا الربط مرتَّبين مسبقاً. انظر أيضاً [«*دمج الترتيب*»](/book/use-the-index-luke/sql-join-sort-merge-join/index).
 
-## الترتيب والتجميع
+## Sorting and Grouping (الترتيب والتجميع)
 
 SORT ORDER BYترتّب النتيجة وفق جملة `order by`. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد النتيجة الوسيطة (غير متدفقة). انظر أيضاً [«*فهرسة Order By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-order-by/index).
 
@@ -70,7 +70,7 @@ HASH GROUP BY
 
 تجمّع النتيجة باستخدام جدول تجزئة. وتحتاج هذه العملية إلى كميات كبيرة من الذاكرة لتجسيد مجموعة النتائج الوسيطة (غير متدفقة). والخرج غير مرتَّب بأي طريقة ذات معنى. انظر أيضاً [«*فهرسة Group By*»](/book/use-the-index-luke/sql-sorting-grouping-indexed-group-by/index).
 
-## استعلامات Top-N
+## Top-N Queries (استعلامات Top-N)
 
 تتوقف كفاءة استعلامات Top-N على نمط تنفيذ العمليات الأساسية. وهي غير فعّالة أبداً عند إيقاف عمليات غير متدفقة مثل `SORT ORDER BY`.
 

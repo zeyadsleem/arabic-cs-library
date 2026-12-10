@@ -1,5 +1,5 @@
 ---
-title: "النتائج الجزئية"
+title: "Partial Results (النتائج الجزئية)"
 lang: ar
 source: https://use-the-index-luke.com/sql/partial-results
 ---
@@ -8,13 +8,13 @@ source: https://use-the-index-luke.com/sql/partial-results
 
 لا يقتصر استخدام `order by` المتدفق على توفير جهد فرز النتيجة، بل يتجاوز ذلك إلى إرجاع النتائج الأولى دون قراءة جميع الصفوف وفرزها؛ أي إن كلفة بدء التشغيل منخفضة جداً. ومن ثمّ يمكن إيقاف التنفيذ بعد جلب بضع صفوف دون إهدار الجهود المبذولة لتحضير النتيجة النهائية.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ch-partial&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
 يعرض هذا الفصل كيفية استخدام `order by` المتدفق لاسترجاع نتائج جزئية بكفاءة. ومع أن صيغة هذه الاستعلامات تختلف من قاعدة بيانات إلى أخرى، فإنها تنفّذ الاستعلامات بطريقة شديدة التشابه. وهذا يوضح مرة أخرى أنها جميعاً تلبس بنطالها رجلاً واحداً في كل مرة.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[اختيار صفوف Top-N](/book/use-the-index-luke/sql-partial-results-top-n-queries/index)* — إذا كنت تحتاج الصفوف الأولى فقط
 2. *[جلب الصفحة التالية](/book/use-the-index-luke/sql-partial-results-fetch-next-page/index)* — مقارنة طريقتي الإزاحة والبحث بالمفتاح

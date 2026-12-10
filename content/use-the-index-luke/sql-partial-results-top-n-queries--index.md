@@ -1,5 +1,5 @@
 ---
-title: "الاستعلام عن صفوف Top-N"
+title: "Querying Top-N Rows (الاستعلام عن صفوف Top-N)"
 lang: ar
 source: https://use-the-index-luke.com/sql/partial-results/top-n-queries
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/partial-results/top-n-queries
 
 أبسط طريقة لجلب الصفوف الأولى فقط من استعلام هي جلب الصفوف المطلوبة ثم إغلاق العبارة. لكن المُحسِّن للأسف لا يستطيع التنبؤ بذلك عند تحضير خطة التنفيذ؛ فليختار أفضل خطة تنفيذ، يجب أن يعرف ما إذا كان التطبيق سيجلب جميع الصفوف في النهاية. وفي تلك الحالة، قد يكون مسح كامل للجدول بعملية فرز صريحة هو الأفضل أداءً، مع أن `order by` المتدفق قد يكون أفضل عند جلب عشرة صفوف فقط — حتى لو وجب على قاعدة البيانات جلب كل صف على حدة. ويعني ذلك أن المُحسِّن يجب أن يعرف أنك ستوقف العبارة قبل جلب جميع الصفوف ليختار أفضل خطة تنفيذ.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 أبلغ قاعدة البيانات كلما لم تكن بحاجة إلى جميع الصفوف.
 
@@ -77,7 +77,7 @@ SELECT TOP 10 *
 
 جميع استعلامات SQL المعروضة أعلاه خاصة لأن قواعد البيانات تتعرف عليها كاستعلامات Top-N.
 
-#### مهم
+#### Important (مهم)
 
 لا تستطيع قاعدة البيانات تحسين استعلام للحصول على نتيجة جزئية إلا إذا علمت ذلك منذ البداية.
 
@@ -116,11 +116,11 @@ Oracle
 
 تشير خطة تنفيذ Oracle إلى الإيقاف المخطَّط له بعملية `COUNT STOPKEY`، أي إن قاعدة البيانات تعرفت على صيغة Top-N.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 [الملحق أ، «*خطط التنفيذ*»](/book/use-the-index-luke/sql-explain-plan/index)، يلخّص العمليات المقابلة لـ[Db2 (LUW)](/book/use-the-index-luke/sql-explain-plan-db2-operations/index) و[MySQL](/book/use-the-index-luke/sql-explain-plan-mysql-operations/index) و[Oracle](/book/use-the-index-luke/sql-explain-plan-oracle-operations/index) و[PostgreSQL](/book/use-the-index-luke/sql-explain-plan-postgresql-operations/index) و[SQL Server](/book/use-the-index-luke/sql-explain-plan-sql-server-operations/index).
 
-#### مهم
+#### Important (مهم)
 
 لا يحتاج استعلام Top-N المتدفق إلى قراءة مجموعة النتائج كلها وفرزها.
 
@@ -156,7 +156,7 @@ Oracle
 
 لا تحتوي خطة التنفيذ هذه على `order by` متدفق، وهي بطيئة تقريباً بقدر إيقاف التنفيذ من جهة العميل. ومع ذلك يبقى استخدام صيغة Top-N أفضل لأن قاعدة البيانات لا تحتاج إلى تجسيد النتيجة الكاملة بل أحدث عشرة صفوف فقط، وهو ما يتطلب ذاكرة أقل كثيراً. وتشير خطة تنفيذ Oracle إلى هذا التحسين بالمُعدِّل `STOPKEY` على عملية `SORT ORDER BY`.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-top-n&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -168,6 +168,6 @@ Oracle
 
 ومع أن زمن استجابة استعلام Top-N المتدفق لا يعتمد على حجم الجدول، فإنه لا يزال ينمو مع عدد الصفوف المختارة؛ إذ يتضاعف زمن الاستجابة عند اختيار ضعف عدد الصفوف. وهذا مهم بوجه خاص في استعلامات «ترقيم الصفحات» التي تحمّل نتائج إضافية، لأن هذه الاستعلامات تبدأ غالباً من أول مدخل مجدداً؛ فتقرأ الصفوف المعروضة أصلاً في الصفحة السابقة وتستبعدها قبل أن تصل أخيراً إلى نتائج الصفحة الثانية. ومع ذلك، يوجد حل لهذه المشكلة أيضاً كما سنرى في القسم التالي.
 
-#### روابط
+#### Links (روابط)
 
 مقال «[إيجاد أفضل تطابق باستعلام Top-N](https://blog.fatalmind.com/2010/09/29/finding-the-best-match-with-a-top-n-query/)»

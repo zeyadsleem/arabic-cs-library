@@ -1,5 +1,5 @@
 ---
-title: "المنطق الذكي"
+title: "Smart Logic (المنطق الذكي)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/obfuscation/smart-logic
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/where-clause/obfuscation/smart-logic
 
 وخلاصة هذا التذكير أن قواعد البيانات مُحسَّنة لـSQL الديناميكي—فاستخدمه إذا احتجت إليه.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-smart-logic&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -73,7 +73,7 @@ Predicate Information (identified by operation id):
 
 غير أن هذا ليس حلاً. إنه يثبت فقط أن قاعدة البيانات تستطيع حل هذه الشروط.
 
-#### تحذير
+#### Warning (تحذير)
 
 استخدام القيم الحرفية يجعل تطبيقك عرضة لهجمات [حقن SQL](https://en.wikipedia.org/wiki/SQL_injection) (SQL injection) وقد يسبب مشكلات أداء بسبب زيادة عبء التحسين.
 
@@ -87,7 +87,7 @@ SELECT first_name, last_name, subsidiary_id, employee_id
 
 لاحظ أن الاستعلام يستخدم معامل ربط.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 استخدم SQL الديناميكي إذا احتجت إلى عبارات `where` ديناميكية.
 
@@ -129,7 +129,7 @@ SQL Server
 
 وأكثر الطرق موثوقية للوصول إلى أفضل خطة تنفيذ هي تجنّب المرشّحات غير الضرورية في عبارة SQL.
 
-#### انظر أيضاً
+#### See Also (انظر أيضاً)
 
 [استخدام متغيّرات الربط - أمثلة](/book/use-the-index-luke/sql-where-clause-bind-parameters/index)
 

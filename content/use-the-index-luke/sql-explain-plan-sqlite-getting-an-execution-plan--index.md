@@ -1,5 +1,5 @@
 ---
-title: "الحصول على خطة تنفيذ"
+title: "Getting an Execution Plan (الحصول على خطة تنفيذ)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/sqlite/getting-an-execution-plan
 ---

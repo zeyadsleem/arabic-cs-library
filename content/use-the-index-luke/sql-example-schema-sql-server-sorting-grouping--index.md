@@ -1,12 +1,12 @@
 ---
-title: "سكربتات SQL Server لـ«الترتيب والتجميع»"
+title: "SQL Server Scripts for “Sorting and Grouping” (سكربتات SQL Server لـ«الترتيب والتجميع»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/sorting-grouping
 ---
 
 يحتوي هذا القسم على الشيفرة وخطط التنفيذ الخاصة بـ[الفصل 6*الترتيب والتجميع*](/book/use-the-index-luke/sql-sorting-grouping/index) في قاعدة بيانات SQL Server.
 
-## `order by` المفهرس
+## Indexed Order By (`order by` المفهرس)
 
 ```sql
 DROP INDEX sales_date ON sales;
@@ -71,7 +71,7 @@ Sort(ORDER BY:([test].[dbo].[sales].[product_id] ASC))
        SEEK:([Bmk1000]=[Bmk1000]) LOOKUP ORDERED FORWARD)
 ```
 
-## فهرسة ASC وDESC وNULLS FIRST/LAST
+## Indexing ASC, DESC and NULLS FIRST/LAST (فهرسة ASC وDESC وNULLS FIRST/LAST)
 
 مسح الفهرس بالاتجاه المعاكس:
 
@@ -116,7 +116,7 @@ SELECT sale_date, product_id, quantity
  ORDER BY sale_date ASC, product_id DESC NULLS LAST;
 ```
 
-## `group by` المفهرس
+## Indexed Group By (`group by` المفهرس)
 
 تنفيذ `group by` متدفق:
 

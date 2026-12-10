@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة Oracle لـ«تجميع البيانات»"
+title: "Oracle Example Scripts for “Clustering Data” (سكربتات أمثلة Oracle لـ«تجميع البيانات»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/clustering-data
 ---
 
 يحتوي هذا القسم على عبارتَي `create` و`insert` لتشغيل أمثلة [الفصل 5*تجميع البيانات: القوة الثانية للفهرسة*](/book/use-the-index-luke/sql-clustering/index) في قاعدة بيانات Oracle 11gR2.
 
-## الجدول المنظَّم بالفهرس
+## Index-Organized Table (الجدول المنظَّم بالفهرس)
 
 ينشئ ما يلي جدول مبيعات ثانياً كجدول منظَّم بالفهرس. ويُنشأ فهرس ثانوي على `SALE_DATE`.
 
