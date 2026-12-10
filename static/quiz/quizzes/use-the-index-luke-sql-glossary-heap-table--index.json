@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-glossary-heap-table/index",
+  "title": "جدول الكومة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gl-heap",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تخزّن الجداول المنظَّمة بالفهرس والفهارس العنقودية الصفوف؟",
+      "options": [
+        "في بنية شجرة B مرتبة",
+        "بترتيب غير منظم",
+        "حسب وقت الإدراج فقط",
+        "في ملفّ نصّي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فهي تخزّن الصفوف في بنية [شجرة B](/book/use-the-index-luke/sql-anatomy-the-tree/index) مرتبة.»"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/glossary/index-only-scan
 ---
 
-مسح الفهرس فقط (Index-Only Scan) هو مسح فهرس بلا وصول لاحق إلى الجدول — أي الوصول إلى الفهرس وحده.
+**Index-Only Scan (مسح الفهرس فقط)** هو مسح فهرس بلا وصول لاحق إلى الجدول — أي الوصول إلى الفهرس وحده.
 
 وتدعم جميع الإصدارات الحديثة من Oracle وSQL Server وMySQL عمليات مسح الفهرس فقط. أما قاعدة بيانات PostgreSQL فتدعمها منذ [الإصدار 9.2](https://www.depesz.com/2011/10/08/waiting-for-9-2-index-only-scans/).
 

@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-mysql-where-clause/index",
+  "title": "سكربتات أمثلة MySQL لـ«جملة WHERE»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mysql-where-table",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الجدول الذي ينشئه السكربت وبكم صفّ؟",
+      "options": [
+        "جدول `EMPLOYEES` بألف صفّ",
+        "جدول `SALES` بألف صفّ",
+        "جدول `EMPLOYEES` بمئة صفّ",
+        "جدول `PRODUCTS` بألف صفّ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إنشاء جدول `EMPLOYEES` بألف صف.»"
+    }
+  ]
+}

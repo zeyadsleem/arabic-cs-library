@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-postgresql-dml/index",
+  "title": "سكربتات أمثلة PostgreSQL لـ«الإدراج والحذف والتحديث»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pg-dml-query",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم استعلامًا يعرض أرقام أقسام الإدراج والحذف والتحديث؟",
+      "options": [
+        "استعلام واحد",
+        "ثلاثة",
+        "لا استعلامات",
+        "استعلامان"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولا يوجد سوى استعلام واحد يعرض جميع الأرقام الخاصة بأقسام الإدراج والحذف والتحديث.»"
+    }
+  ]
+}

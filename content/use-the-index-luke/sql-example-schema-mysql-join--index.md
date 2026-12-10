@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة MySQL لـ«عملية الربط»"
+title: "MySQL Example Scripts for “The Join Operation” (سكربتات أمثلة MySQL لـ«عملية الربط»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/mysql/join
 ---

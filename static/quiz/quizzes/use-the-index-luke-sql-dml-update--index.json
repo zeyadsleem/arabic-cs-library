@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-dml-update/index",
+  "title": "التحديث",
+  "version": 1,
+  "questions": [
+    {
+      "id": "update-cost",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يعادل زمن استجابة عبارة `update`؟",
+      "options": [
+        "زمن عبارتَي `delete` و`insert` المقابلتين مجتمعتين",
+        "زمن `select` وحده",
+        "زمن `create index`",
+        "لا زمن لها تقريبًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وزمن الاستجابة هو في الأساس نفس زمن عبارتَي `delete` و`insert` المقابلتين مجتمعتين.»"
+    },
+    {
+      "id": "update-affected-indexes",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أيّ الفهارس تتأثّر بعبارة `update`؟",
+      "options": [
+        "تلك التي تحتوي على الأعمدة المحدَّثة فقط",
+        "جميع فهارس الجدول دائمًا",
+        "لا فهرس منها",
+        "الفهرس الأوّليّ فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تؤثر عبارة `update` بالضرورة في جميع فهارس الجدول، بل في تلك التي تحتوي على الأعمدة المحدَّثة فقط.»"
+    }
+  ]
+}

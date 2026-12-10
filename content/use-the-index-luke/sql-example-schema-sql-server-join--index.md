@@ -1,5 +1,5 @@
 ---
-title: "سكربتات SQL Server لـ«عملية الربط»"
+title: "SQL Server Scripts for “The Join Operation” (سكربتات SQL Server لـ«عملية الربط»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sql-server/join
 ---

@@ -1,0 +1,55 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index",
+  "title": "الحصول على خطة تنفيذ من Db2",
+  "version": 1,
+  "questions": [
+    {
+      "id": "db2-steps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم خطوة يتطلبها الحصول على خطة تنفيذ من Db2 (LUW)؟",
+      "options": [
+        "ثلاث خطوات",
+        "خطوة واحدة",
+        "خطوتان",
+        "أربع خطوات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الحصول على خطة تنفيذ من Db2 (LUW) إجراء من ثلاث خطوات»"
+    },
+    {
+      "id": "db2-explain-for",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُخزَّن تفاصيل خطة التنفيذ في Db2؟",
+      "options": [
+        "بسبق العبارة بـ`explain plan for`",
+        "بتشغيل `show plan`",
+        "بقراءة سجل المعاملات",
+        "بنسخ الجدول"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سبق أي عبارة SQL بـ`explain plan for` لتخزين تفاصيل خطة التنفيذ في جداول الشرح.»"
+    },
+    {
+      "id": "db2-systools",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "في أيّ مخطط تُثبَّت جداول الشرح المطلوبة؟",
+      "options": [
+        "`SYSTOOLS`",
+        "`SYSIBM`",
+        "`PUBLIC`",
+        "`SYSSTAT`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وسيثبّت هذا الجداول المطلوبة في المخطط `SYSTOOLS`»"
+    }
+  ]
+}

@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/glossary/query-optimizer-query-planne
 
 وهناك عموماً نوعان من المُحسِّنات:
 
-المُحسِّن القائم على القواعد (Rule Based Optimizer — RBO)
+**Rule Based Optimizer (المُحسِّن القائم على القواعد، RBO)**
 
 تتبع المُحسِّنات القائمة على القواعد مجموعة صارمة من القواعد لإنشاء خطة التنفيذ — مثل استخدام فهرس دائماً إذا أمكن.
 

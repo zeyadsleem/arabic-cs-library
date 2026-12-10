@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-sql-server-performance-testing-scalability/index",
+  "title": "سكربتات أمثلة SQL Server لـ«الاختبار وقابلية التوسع»",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mssql-scale",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تُنتجه سكربتات اختبار قابلية التوسّع في SQL Server؟",
+      "options": [
+        "كائنات كبيرة وكمية هائلة من سجلات المعاملات",
+        "جداول صغيرة مؤقّتة",
+        "نسخًا احتياطية",
+        "لا شيء يُذكر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ستنشئ هذه السكربتات كائنات كبيرة في قاعدة البيانات وتنتج كمية هائلة من سجلات المعاملات.»"
+    }
+  ]
+}

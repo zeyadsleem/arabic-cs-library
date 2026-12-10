@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/glossary/clustered-index
 ---
 
-الفهرس العنقودي (clustered index) في SQL Server وMySQL/InnoDB جدول مخزّن في بنية شجرة B للفهرس، ولا توجد بنية بيانات ثانية ([جدول كومة](/book/use-the-index-luke/sql-glossary-heap-table/index)) للجدول.
+**clustered index (الفهرس العنقودي)** في SQL Server وMySQL/InnoDB جدول مخزّن في بنية شجرة B للفهرس، ولا توجد بنية بيانات ثانية ([جدول كومة](/book/use-the-index-luke/sql-glossary-heap-table/index)) للجدول.
 
 أما الفهرس غير العنقودي فهو فهرس يشير إلى بنية بيانات أخرى تحتوي أعمدة جدول إضافية.
 

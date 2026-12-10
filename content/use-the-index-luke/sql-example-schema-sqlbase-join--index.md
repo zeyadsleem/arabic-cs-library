@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة SQLBase لـ«عملية الربط»"
+title: "SQLBase Example Scripts for “The Join Operation” (سكربتات أمثلة SQLBase لـ«عملية الربط»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/sqlbase/join
 ---

@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-example-schema-db2/index",
+  "title": "سكربتات أمثلة Db2 (LUW)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "db2-versions",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أيّ إصداراتٍ من Db2 (LUW) اختُبرت السكربتات؟",
+      "options": [
+        "Express-C من 9.7 حتى 11.5",
+        "9.7 فقط",
+        "11.5 فقط",
+        "كلّ الإصدارات دون استثناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«جاهزة للتشغيل وقد اختُبرت على Db2 (LUW) Express-C 9.7 حتى 11.5.»"
+    }
+  ]
+}

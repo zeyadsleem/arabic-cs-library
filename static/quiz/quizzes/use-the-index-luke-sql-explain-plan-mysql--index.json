@@ -1,0 +1,23 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-mysql/index",
+  "title": "خطط التنفيذ في MySQL",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mysql-versions",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "على أيّ إصدارات MySQL تنطبق الطريقة الموصوفة؟",
+      "options": [
+        "جميع إصدارات MySQL",
+        "5.6 فقط",
+        "8.0 فقط",
+        "5.7 وما قبله"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تنطبق الطريقة الموصوفة في هذا القسم على جميع إصدارات MySQL.»"
+    }
+  ]
+}

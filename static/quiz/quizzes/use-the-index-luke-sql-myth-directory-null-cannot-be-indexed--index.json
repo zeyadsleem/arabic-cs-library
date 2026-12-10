@@ -1,0 +1,39 @@
+{
+  "id": "use-the-index-luke/sql-myth-directory-null-cannot-be-indexed/index",
+  "title": "هل يمكن فهرسة NULL؟",
+  "version": 1,
+  "questions": [
+    {
+      "id": "null-origin",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما العبارة الصحيحة التي تبدو الخرافة صيغة ركيكة منها؟",
+      "options": [
+        "أن Oracle لا تُدرج الصفوف في الفهرس إذا كانت جميع الأعمدة المفهرسة `NULL`",
+        "أن Oracle تُدرج كل الصفوف دائماً",
+        "أن الفهارس الفريدة ترفض `NULL`",
+        "أن `NULL` يساوي صفراً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تُدرج قاعدة بيانات Oracle الصفوف في الفهرس إذا كانت جميع الأعمدة المفهرسة `NULL`.»"
+    },
+    {
+      "id": "null-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يمكن فهرسة `NULL` في Oracle؟",
+      "options": [
+        "بإضافة عمود آخر غير قابل لأن يكون `NULL` إلى الفهرس",
+        "بحذف الصفوف التي تحوي `NULL`",
+        "بإنشاء فهرس فريد",
+        "لا يمكن فهرسته إطلاقاً"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«والحقيقة أن `NULL` يمكن فهرسته بإضافة عمود آخر غير قابل لأن يكون `NULL`»"
+    }
+  ]
+}

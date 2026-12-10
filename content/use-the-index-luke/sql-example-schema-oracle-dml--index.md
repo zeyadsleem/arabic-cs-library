@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة Oracle لـ«الإدراج والحذف والتحديث»"
+title: "Oracle Example Scripts for “Insert, Delete and Update” (سكربتات أمثلة Oracle لـ«الإدراج والحذف والتحديث»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/oracle/dml
 ---
