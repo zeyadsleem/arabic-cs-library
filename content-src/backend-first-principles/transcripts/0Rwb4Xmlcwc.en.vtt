@@ -1,0 +1,2617 @@
+WEBVTT
+
+00:00:00.199 --> 00:00:03.840
+backend engineering is a very wide scope
+
+00:00:03.840 --> 00:00:07.279
+and when I say backend engineering it is
+
+00:00:07.279 --> 00:00:09.280
+much more than building a set of crud
+
+00:00:09.280 --> 00:00:12.320
+apis the way I think backend engineering
+
+00:00:12.320 --> 00:00:15.480
+is about building reliable scalable fall
+
+00:00:15.480 --> 00:00:19.160
+tolerant and maintainable code bases and
+
+00:00:19.160 --> 00:00:20.439
+efficient
+
+00:00:20.439 --> 00:00:25.080
+systems and if one were to start today
+
+00:00:25.080 --> 00:00:27.439
+to learn back in development there are a
+
+00:00:27.439 --> 00:00:30.560
+lot of resources and
+
+00:00:30.560 --> 00:00:31.960
+at least 1,00
+
+00:00:31.960 --> 00:00:34.680
+resources but how do you decide what to
+
+00:00:34.680 --> 00:00:36.920
+learn how do you prioritize how do you
+
+00:00:36.920 --> 00:00:39.399
+see the big picture when and how all
+
+00:00:39.399 --> 00:00:41.559
+these different concepts come together
+
+00:00:41.559 --> 00:00:43.440
+and this is the reason it takes people
+
+00:00:43.440 --> 00:00:45.480
+years to get their head around a lot of
+
+00:00:45.480 --> 00:00:48.320
+these Concepts and principles because
+
+00:00:48.320 --> 00:00:50.199
+people primarily start with a limited
+
+00:00:50.199 --> 00:00:52.239
+scope of training uh whether it is from
+
+00:00:52.239 --> 00:00:56.680
+a college or a boot camp or a simple cop
+
+00:00:56.680 --> 00:01:00.160
+course and they eventually build onp top
+
+00:01:00.160 --> 00:01:01.840
+of that with trial and error and with
+
+00:01:01.840 --> 00:01:04.960
+help of other developers over time now I
+
+00:01:04.960 --> 00:01:08.040
+am a backend engineer and I have faced
+
+00:01:08.040 --> 00:01:10.400
+this struggle initially when I started
+
+00:01:10.400 --> 00:01:12.479
+out I had to constantly search for
+
+00:01:12.479 --> 00:01:15.119
+resources learn from other developers I
+
+00:01:15.119 --> 00:01:16.759
+have read a lot of books on backend
+
+00:01:16.759 --> 00:01:19.119
+development I have studied hundreds of
+
+00:01:19.119 --> 00:01:22.240
+open- source code bases to see how
+
+00:01:22.240 --> 00:01:23.960
+people in the industry are building
+
+00:01:23.960 --> 00:01:26.240
+stuff and it was a very timec consuming
+
+00:01:26.240 --> 00:01:29.479
+procedure and the second problem is
+
+00:01:29.479 --> 00:01:31.960
+people start with backend development
+
+00:01:31.960 --> 00:01:34.680
+from a particular language or Frameworks
+
+00:01:34.680 --> 00:01:37.200
+point of view it could be Express or
+
+00:01:37.200 --> 00:01:41.159
+spring boot or Ruby on Rails and the
+
+00:01:41.159 --> 00:01:43.720
+problem with that is you look at the
+
+00:01:43.720 --> 00:01:45.680
+problems that you solve with the lens of
+
+00:01:45.680 --> 00:01:48.360
+your particular language and ecosystem
+
+00:01:48.360 --> 00:01:50.640
+and there are blind spots in that let's
+
+00:01:50.640 --> 00:01:52.320
+imagine you have to switch to a
+
+00:01:52.320 --> 00:01:54.640
+different language let's say you were
+
+00:01:54.640 --> 00:01:56.680
+working with rubyan rails for years and
+
+00:01:56.680 --> 00:01:58.600
+one day your company decided to migrate
+
+00:01:58.600 --> 00:02:00.960
+to golang for performance reasons in
+
+00:02:00.960 --> 00:02:02.840
+that situation how much of your
+
+00:02:02.840 --> 00:02:05.640
+knowledge can you transfer if you don't
+
+00:02:05.640 --> 00:02:08.399
+understand the underlying systems so
+
+00:02:08.399 --> 00:02:10.800
+here I have decided to put together a
+
+00:02:10.800 --> 00:02:13.000
+comprehensive list of videos which are
+
+00:02:13.000 --> 00:02:15.160
+based on foundational concepts of a
+
+00:02:15.160 --> 00:02:17.239
+backend system and these are from
+
+00:02:17.239 --> 00:02:18.800
+various books that I've read over the
+
+00:02:18.800 --> 00:02:20.920
+years the open source code base we'll
+
+00:02:20.920 --> 00:02:22.680
+start with a very high level
+
+00:02:22.680 --> 00:02:24.599
+understanding of how backend systems
+
+00:02:24.599 --> 00:02:27.160
+work behind the scenes we'll look at how
+
+00:02:27.160 --> 00:02:29.040
+request from browser flows through
+
+00:02:29.040 --> 00:02:31.519
+different hops the network firewalls
+
+00:02:31.519 --> 00:02:34.440
+over the internet and how it is routed
+
+00:02:34.440 --> 00:02:36.720
+to our backend server that is situated
+
+00:02:36.720 --> 00:02:39.239
+in a remote AWS server and how it
+
+00:02:39.239 --> 00:02:41.640
+responds to that request and we'll look
+
+00:02:41.640 --> 00:02:44.360
+at what the response looks like and that
+
+00:02:44.360 --> 00:02:47.200
+should give us a pretty vivid idea of
+
+00:02:47.200 --> 00:02:49.720
+how systems communicate how a client
+
+00:02:49.720 --> 00:02:51.239
+communicates with a server and how the
+
+00:02:51.239 --> 00:02:53.800
+server responds from there we'll move to
+
+00:02:53.800 --> 00:02:56.680
+understanding HTTP protocol what is the
+
+00:02:56.680 --> 00:02:59.400
+role it plays and how the communication
+
+00:02:59.400 --> 00:03:03.080
+is established through HTTP and how HTTP
+
+00:03:03.080 --> 00:03:05.280
+raw messages look like and what are the
+
+00:03:05.280 --> 00:03:07.159
+HTTP headers what are the role of the
+
+00:03:07.159 --> 00:03:09.120
+headers the different types of headers
+
+00:03:09.120 --> 00:03:12.159
+like request headers or representational
+
+00:03:12.159 --> 00:03:14.280
+headers General headers and security
+
+00:03:14.280 --> 00:03:16.080
+headers and we'll look at different
+
+00:03:16.080 --> 00:03:18.319
+types of HTTP methods like get method
+
+00:03:18.319 --> 00:03:21.360
+post put delete and when to use them and
+
+00:03:21.360 --> 00:03:23.239
+what are the semantics and what are the
+
+00:03:23.239 --> 00:03:25.840
+principles behind them we'll look at
+
+00:03:25.840 --> 00:03:28.319
+what is the cost flow and how does it
+
+00:03:28.319 --> 00:03:30.640
+work we'll look at how simple request
+
+00:03:30.640 --> 00:03:33.080
+defers from a pre-flight request and how
+
+00:03:33.080 --> 00:03:35.080
+a pre-flight request FL looks like from
+
+00:03:35.080 --> 00:03:36.920
+our browser to the server and back to
+
+00:03:36.920 --> 00:03:39.480
+our browser we'll look at HTTP responses
+
+00:03:39.480 --> 00:03:41.799
+the structure of it and different status
+
+00:03:41.799 --> 00:03:44.480
+codes that server returns and when to
+
+00:03:44.480 --> 00:03:46.760
+return which type of code and what are
+
+00:03:46.760 --> 00:03:49.599
+the most commonly used HTTP status codes
+
+00:03:49.599 --> 00:03:51.720
+then we'll look at HTTP caching what are
+
+00:03:51.720 --> 00:03:53.040
+the different types of caching
+
+00:03:53.040 --> 00:03:55.480
+techniques using HTTP we have eags we
+
+00:03:55.480 --> 00:03:58.040
+have uh max age headers then we'll look
+
+00:03:58.040 --> 00:04:00.239
+at the differences between http 1. 1 and
+
+00:04:00.239 --> 00:04:03.799
+HTTP 2.0 and HTTP 3.0 and what are the
+
+00:04:03.799 --> 00:04:05.519
+differences between them we will look at
+
+00:04:05.519 --> 00:04:07.200
+how content negotiation looks like
+
+00:04:07.200 --> 00:04:08.799
+between client and server using
+
+00:04:08.799 --> 00:04:10.400
+different headers we'll see how
+
+00:04:10.400 --> 00:04:12.680
+persistent connections work in HTTP
+
+00:04:12.680 --> 00:04:14.519
+we'll look at HTTP compression different
+
+00:04:14.519 --> 00:04:15.920
+types of compression techniques like
+
+00:04:15.920 --> 00:04:19.880
+gzip and deflate and BR and which is the
+
+00:04:19.880 --> 00:04:21.840
+commonly used technique we'll see the
+
+00:04:21.840 --> 00:04:24.160
+security aspect of it the SSL TLS and
+
+00:04:24.160 --> 00:04:26.759
+htps then we'll move on to routing how
+
+00:04:26.759 --> 00:04:29.320
+routing Maps URLs to server side logic
+
+00:04:29.320 --> 00:04:30.800
+and what is the connection between
+
+00:04:30.800 --> 00:04:32.800
+routing and HTTP methods different
+
+00:04:32.800 --> 00:04:34.240
+components of routes like path
+
+00:04:34.240 --> 00:04:36.520
+parameters and query parameters
+
+00:04:36.520 --> 00:04:38.320
+different types of routes static routes
+
+00:04:38.320 --> 00:04:40.039
+Dynamic routes nested routes
+
+00:04:40.039 --> 00:04:42.240
+hierarchical routes catchall Wild Card
+
+00:04:42.240 --> 00:04:44.080
+routes and regular expression based
+
+00:04:44.080 --> 00:04:46.320
+routes how to do API versioning using
+
+00:04:46.320 --> 00:04:48.120
+HTTP different types of versioning
+
+00:04:48.120 --> 00:04:49.759
+techniques we'll see what is the best
+
+00:04:49.759 --> 00:04:51.479
+way to deprecate it outout and what are
+
+00:04:51.479 --> 00:04:53.199
+the best practices in the industry we
+
+00:04:53.199 --> 00:04:55.600
+look at the benefits of Route grouping
+
+00:04:55.600 --> 00:04:57.639
+and how it helps with versioning
+
+00:04:57.639 --> 00:04:59.919
+permissions and shared middleware we'll
+
+00:04:59.919 --> 00:05:02.280
+see how to secure routes how to optimize
+
+00:05:02.280 --> 00:05:04.440
+route matching performance then we'll
+
+00:05:04.440 --> 00:05:05.840
+move on to serialization and der
+
+00:05:05.840 --> 00:05:08.800
+serialization this basically means how
+
+00:05:08.800 --> 00:05:10.520
+before sending it over to the network
+
+00:05:10.520 --> 00:05:12.840
+our server translates the data into a
+
+00:05:12.840 --> 00:05:14.960
+particular format and after receiving
+
+00:05:14.960 --> 00:05:17.479
+the data from uh let's say client over
+
+00:05:17.479 --> 00:05:19.360
+the internet and how and how it
+
+00:05:19.360 --> 00:05:21.000
+translates the data received from the
+
+00:05:21.000 --> 00:05:22.639
+client over the internet to its own
+
+00:05:22.639 --> 00:05:24.240
+native format that is called DC
+
+00:05:24.240 --> 00:05:26.120
+realization and we will see what is the
+
+00:05:26.120 --> 00:05:28.720
+need of it and how it helps with the
+
+00:05:28.720 --> 00:05:30.960
+interoperability standard the different
+
+00:05:30.960 --> 00:05:33.120
+formats that are used in serialization
+
+00:05:33.120 --> 00:05:34.880
+der serialization we have text based
+
+00:05:34.880 --> 00:05:37.720
+formats which is Json or XML we have
+
+00:05:37.720 --> 00:05:40.240
+binary formats which is prot off and
+
+00:05:40.240 --> 00:05:41.960
+what are the performance differences
+
+00:05:41.960 --> 00:05:44.160
+between these two and when to use which
+
+00:05:44.160 --> 00:05:45.520
+one we'll look at how different
+
+00:05:45.520 --> 00:05:46.880
+programming languages Implement
+
+00:05:46.880 --> 00:05:48.800
+serialization and der serialization we
+
+00:05:48.800 --> 00:05:50.759
+will explore a popular text based format
+
+00:05:50.759 --> 00:05:52.240
+for serialization and der serialization
+
+00:05:52.240 --> 00:05:54.319
+which is Json the structure of Json the
+
+00:05:54.319 --> 00:05:55.680
+different data types like strings
+
+00:05:55.680 --> 00:05:58.000
+numbers booleans arrays and objects how
+
+00:05:58.000 --> 00:05:59.840
+realization of nested objects and
+
+00:05:59.840 --> 00:06:02.400
+collections are handled in Json how DC
+
+00:06:02.400 --> 00:06:04.199
+serializing into data structures the
+
+00:06:04.199 --> 00:06:06.440
+native data structures works like in
+
+00:06:06.440 --> 00:06:08.639
+let's say python dictionary or goang
+
+00:06:08.639 --> 00:06:11.199
+structs or JavaScript object what are
+
+00:06:11.199 --> 00:06:12.680
+the common errors while dealing with
+
+00:06:12.680 --> 00:06:14.560
+Json like handling missing or extra
+
+00:06:14.560 --> 00:06:17.520
+Fields dealing with null values or date
+
+00:06:17.520 --> 00:06:19.680
+serialization issues and time zone
+
+00:06:19.680 --> 00:06:22.000
+issues and how to implement custom
+
+00:06:22.000 --> 00:06:24.960
+serialization while before sending or
+
+00:06:24.960 --> 00:06:27.400
+serializing data into Json we'll look at
+
+00:06:27.400 --> 00:06:28.880
+error handling and serialization der
+
+00:06:28.880 --> 00:06:31.199
+serialization for example invalid data
+
+00:06:31.199 --> 00:06:33.199
+data conversion errors unknown Fields
+
+00:06:33.199 --> 00:06:34.960
+look at the security concerns if it like
+
+00:06:34.960 --> 00:06:37.240
+injection attacks why to do validation
+
+00:06:37.240 --> 00:06:39.840
+before DC realization and validating
+
+00:06:39.840 --> 00:06:42.080
+Json schemas before processing data
+
+00:06:42.080 --> 00:06:44.199
+using Json schema validation we'll see
+
+00:06:44.199 --> 00:06:46.000
+the performance aspect of it like
+
+00:06:46.000 --> 00:06:47.759
+reducing the serialized data through
+
+00:06:47.759 --> 00:06:50.080
+compression and eliminating unnecessary
+
+00:06:50.080 --> 00:06:52.319
+Fields like serialization performance
+
+00:06:52.319 --> 00:06:54.880
+between text based and binary formats
+
+00:06:54.880 --> 00:06:57.240
+like Json versus protuff the tradeoffs
+
+00:06:57.240 --> 00:06:58.919
+between readability and performance
+
+00:06:58.919 --> 00:07:00.720
+because in text based format you can
+
+00:07:00.720 --> 00:07:03.080
+easily check the payload and see that
+
+00:07:03.080 --> 00:07:05.240
+does not work the same in binary formats
+
+00:07:05.240 --> 00:07:07.840
+but binary formats are faster so when
+
+00:07:07.840 --> 00:07:09.720
+you you use a binary format and when you
+
+00:07:09.720 --> 00:07:11.479
+use a text Bas format that is a valid
+
+00:07:11.479 --> 00:07:12.800
+trade-off then we'll move to
+
+00:07:12.800 --> 00:07:14.840
+authentication and authorization why do
+
+00:07:14.840 --> 00:07:16.440
+we use it different types of
+
+00:07:16.440 --> 00:07:18.800
+authentication like State full State L
+
+00:07:18.800 --> 00:07:21.039
+we have basic authentication better
+
+00:07:21.039 --> 00:07:22.639
+token authentications we'll look at
+
+00:07:22.639 --> 00:07:25.879
+sessions jws cookies we'll Deep dive on
+
+00:07:25.879 --> 00:07:28.440
+oo protocol and open ID connect we'll
+
+00:07:28.440 --> 00:07:30.759
+see how API keys work how multiactor
+
+00:07:30.759 --> 00:07:33.080
+authentications work what is salting
+
+00:07:33.080 --> 00:07:34.960
+hashing and different cryptographic
+
+00:07:34.960 --> 00:07:37.160
+techniques used in authorization we'll
+
+00:07:37.160 --> 00:07:40.240
+explore aack rback reback we'll look at
+
+00:07:40.240 --> 00:07:42.479
+what are the best practices in security
+
+00:07:42.479 --> 00:07:46.240
+like securing cookies avoiding csrf xss
+
+00:07:46.240 --> 00:07:49.360
+mitm like audit logging which basically
+
+00:07:49.360 --> 00:07:51.240
+means recording authentication
+
+00:07:51.240 --> 00:07:54.240
+authorization events for Audits and
+
+00:07:54.240 --> 00:07:55.919
+monitoring failed login attempts
+
+00:07:55.919 --> 00:07:57.520
+privilege escalation and access to
+
+00:07:57.520 --> 00:07:59.639
+sensitive resources we'll look at a
+
+00:07:59.639 --> 00:08:01.159
+skating authenticated related error
+
+00:08:01.159 --> 00:08:03.120
+messages preventing information leakage
+
+00:08:03.120 --> 00:08:04.639
+to attackers through detailed error
+
+00:08:04.639 --> 00:08:07.159
+messages like handling edge cases for
+
+00:08:07.159 --> 00:08:09.240
+example consistency in responses across
+
+00:08:09.240 --> 00:08:10.560
+different failure modes like rate
+
+00:08:10.560 --> 00:08:12.680
+limiting and account lockout we'll see
+
+00:08:12.680 --> 00:08:14.759
+how to avoid timing attacks for example
+
+00:08:14.759 --> 00:08:16.840
+attackers can exploit time differences
+
+00:08:16.840 --> 00:08:19.080
+in error responses to infer valid
+
+00:08:19.080 --> 00:08:21.599
+credentials for example an error for a
+
+00:08:21.599 --> 00:08:23.800
+wrong password might take longer than an
+
+00:08:23.800 --> 00:08:25.879
+error for a valid username because to
+
+00:08:25.879 --> 00:08:28.080
+check for a password you have to do some
+
+00:08:28.080 --> 00:08:31.080
+kind of hashing uh or uh some use some
+
+00:08:31.080 --> 00:08:32.560
+kind of cryptographic technique which
+
+00:08:32.560 --> 00:08:35.719
+takes a little bit of time so people can
+
+00:08:35.719 --> 00:08:38.080
+General the tiny bit of timing
+
+00:08:38.080 --> 00:08:40.000
+difference between them and guess
+
+00:08:40.000 --> 00:08:42.159
+passwords even though that's very
+
+00:08:42.159 --> 00:08:44.080
+difficult but we don't want to keep any
+
+00:08:44.080 --> 00:08:46.040
+security Halls then the next topic we'll
+
+00:08:46.040 --> 00:08:48.000
+explore is validation and transformation
+
+00:08:48.000 --> 00:08:49.560
+the different types of validation like
+
+00:08:49.560 --> 00:08:51.160
+syntactic validation for example
+
+00:08:51.160 --> 00:08:53.000
+checking whether resting is a email or
+
+00:08:53.000 --> 00:08:55.519
+not whether it is a valid phone number
+
+00:08:55.519 --> 00:08:57.560
+or not or whether it is a valid date
+
+00:08:57.560 --> 00:08:59.720
+format or not there is semantic valid
+
+00:08:59.720 --> 00:09:02.760
+for example a date uh a date of birth
+
+00:09:02.760 --> 00:09:06.320
+cannot be in the future or the age of a
+
+00:09:06.320 --> 00:09:08.480
+person should be between one and 120
+
+00:09:08.480 --> 00:09:10.839
+these are called semantic validations
+
+00:09:10.839 --> 00:09:13.120
+then we have type validation for example
+
+00:09:13.120 --> 00:09:15.600
+checking the input values match expected
+
+00:09:15.600 --> 00:09:17.399
+types whether it is a string or not
+
+00:09:17.399 --> 00:09:19.040
+whether it is an integer or not whether
+
+00:09:19.040 --> 00:09:20.920
+it is an array or not whether it is an
+
+00:09:20.920 --> 00:09:22.880
+object or not these types of checks are
+
+00:09:22.880 --> 00:09:24.560
+called type validation we'll see what
+
+00:09:24.560 --> 00:09:26.839
+are the best practices for validation
+
+00:09:26.839 --> 00:09:28.240
+what is the difference between client
+
+00:09:28.240 --> 00:09:29.640
+side validation and what is the of
+
+00:09:29.640 --> 00:09:31.839
+server side validation the importance of
+
+00:09:31.839 --> 00:09:33.560
+server side validation even if client
+
+00:09:33.560 --> 00:09:35.480
+side validation is already implemented
+
+00:09:35.480 --> 00:09:37.959
+because client side validation improves
+
+00:09:37.959 --> 00:09:39.839
+user experience by providing instant
+
+00:09:39.839 --> 00:09:41.760
+feedback but server side validation is
+
+00:09:41.760 --> 00:09:43.760
+the true security implementation because
+
+00:09:43.760 --> 00:09:45.120
+that is the gateway to your business
+
+00:09:45.120 --> 00:09:47.160
+logic we'll look at the importance of
+
+00:09:47.160 --> 00:09:49.320
+failing fast by reducing unnecessary
+
+00:09:49.320 --> 00:09:51.440
+processing by returning early and we'll
+
+00:09:51.440 --> 00:09:53.800
+look at uh why to keep consistency
+
+00:09:53.800 --> 00:09:55.360
+between front end validation and backend
+
+00:09:55.360 --> 00:09:58.000
+validation then there is Transformations
+
+00:09:58.000 --> 00:09:59.680
+for example type casting converting
+
+00:09:59.680 --> 00:10:01.360
+string to number or number to string
+
+00:10:01.360 --> 00:10:04.160
+because uh in query parameters or path
+
+00:10:04.160 --> 00:10:05.839
+parameters whatever we receive is a
+
+00:10:05.839 --> 00:10:08.440
+string but let's say we are expecting an
+
+00:10:08.440 --> 00:10:10.440
+ID field which is a number so before we
+
+00:10:10.440 --> 00:10:11.959
+send it to our handlers we have to
+
+00:10:11.959 --> 00:10:13.839
+convert that string into a number so
+
+00:10:13.839 --> 00:10:15.519
+that step is called a transformation
+
+00:10:15.519 --> 00:10:17.160
+which we have to take care of in our
+
+00:10:17.160 --> 00:10:19.880
+validation Pipeline and different date
+
+00:10:19.880 --> 00:10:22.120
+formats for example the front end might
+
+00:10:22.120 --> 00:10:23.839
+send a different format or we might be
+
+00:10:23.839 --> 00:10:26.800
+expecting a time stamp so that also has
+
+00:10:26.800 --> 00:10:28.360
+to taken care of in the validation
+
+00:10:28.360 --> 00:10:31.000
+pipeline then there is normalization for
+
+00:10:31.000 --> 00:10:32.800
+example converting an email to lower
+
+00:10:32.800 --> 00:10:34.760
+case or trimming white space from a
+
+00:10:34.760 --> 00:10:37.120
+string or adding country code to a phone
+
+00:10:37.120 --> 00:10:39.320
+number these are called normalizations
+
+00:10:39.320 --> 00:10:41.079
+then there is sanitization for security
+
+00:10:41.079 --> 00:10:44.839
+issues for example we have to sanitize a
+
+00:10:44.839 --> 00:10:46.800
+string that is submitted by the user to
+
+00:10:46.800 --> 00:10:49.399
+prevent attacks like SQL injection then
+
+00:10:49.399 --> 00:10:51.079
+there is complex validation Logic for
+
+00:10:51.079 --> 00:10:53.600
+example relationships let's say User
+
+00:10:53.600 --> 00:10:55.800
+submitted a form and it has two Fields
+
+00:10:55.800 --> 00:10:57.720
+one is password and another is confirm
+
+00:10:57.720 --> 00:10:59.639
+password so we have to check whether the
+
+00:10:59.639 --> 00:11:01.920
+two strings are the same or not so that
+
+00:11:01.920 --> 00:11:04.160
+is a relationship based validation then
+
+00:11:04.160 --> 00:11:05.959
+there is conditional validation so let's
+
+00:11:05.959 --> 00:11:08.320
+say in the form there are two Fields one
+
+00:11:08.320 --> 00:11:11.519
+is partner name and the second is
+
+00:11:11.519 --> 00:11:14.000
+married which is a Boolean true or false
+
+00:11:14.000 --> 00:11:16.120
+so a partner field might only be
+
+00:11:16.120 --> 00:11:18.440
+required if the married is true so that
+
+00:11:18.440 --> 00:11:20.440
+is a conditional validation so these
+
+00:11:20.440 --> 00:11:22.120
+kinds of checks we have to do then there
+
+00:11:22.120 --> 00:11:23.800
+is chain validation like converting a
+
+00:11:23.800 --> 00:11:26.160
+string to lower case then roving special
+
+00:11:26.160 --> 00:11:28.040
+characters and then checking its length
+
+00:11:28.040 --> 00:11:29.440
+then we'll look at error handling in
+
+00:11:29.440 --> 00:11:31.040
+validation like sending meaningful error
+
+00:11:31.040 --> 00:11:33.200
+messages to front end so that the user
+
+00:11:33.200 --> 00:11:35.639
+can fix them and aggregating all
+
+00:11:35.639 --> 00:11:37.399
+validation errors in one response for
+
+00:11:37.399 --> 00:11:40.079
+client side display or Aus skating error
+
+00:11:40.079 --> 00:11:42.079
+messages so instead of saying invalid
+
+00:11:42.079 --> 00:11:43.959
+password we'll have to say invalid
+
+00:11:43.959 --> 00:11:45.760
+credentials to prevent different types
+
+00:11:45.760 --> 00:11:47.680
+of attacks then we will see how to
+
+00:11:47.680 --> 00:11:49.680
+gracefully handle failed Transformations
+
+00:11:49.680 --> 00:11:52.079
+for example an invalid Json and a failed
+
+00:11:52.079 --> 00:11:54.399
+date conversion and how to let the user
+
+00:11:54.399 --> 00:11:56.600
+know in a meaningful message then we'll
+
+00:11:56.600 --> 00:11:58.200
+look at the performance trade-offs of
+
+00:11:58.200 --> 00:12:00.160
+validation and how to optimize it by
+
+00:12:00.160 --> 00:12:02.519
+returning early avoiding redundant
+
+00:12:02.519 --> 00:12:05.000
+validations then our next topic is going
+
+00:12:05.000 --> 00:12:08.360
+to be middleware we'll look at what is a
+
+00:12:08.360 --> 00:12:10.839
+middleware and when to use them what are
+
+00:12:10.839 --> 00:12:12.760
+the common use cases of middlewares the
+
+00:12:12.760 --> 00:12:14.839
+role of a middleware in a request cycle
+
+00:12:14.839 --> 00:12:17.079
+for example a pre-quest middleware or a
+
+00:12:17.079 --> 00:12:19.279
+post response middleware the flow of
+
+00:12:19.279 --> 00:12:21.240
+middlewares for example techniques like
+
+00:12:21.240 --> 00:12:23.199
+chaining a middleware is executed in a
+
+00:12:23.199 --> 00:12:24.760
+sequence passing control to the next
+
+00:12:24.760 --> 00:12:26.880
+middleware until request reaches its
+
+00:12:26.880 --> 00:12:28.720
+final Handler how to order middleware is
+
+00:12:28.720 --> 00:12:30.560
+appropriate for example we have to go in
+
+00:12:30.560 --> 00:12:32.519
+this order we have to log the request we
+
+00:12:32.519 --> 00:12:34.320
+have to check whether the user is
+
+00:12:34.320 --> 00:12:36.880
+authenticated or not we have to do
+
+00:12:36.880 --> 00:12:38.680
+validation and we have to do route
+
+00:12:38.680 --> 00:12:40.199
+handling and then we have to do error
+
+00:12:40.199 --> 00:12:42.800
+handling so this order matters in
+
+00:12:42.800 --> 00:12:44.880
+middleware flow we'll see how the next
+
+00:12:44.880 --> 00:12:47.519
+function Works in middleware and exiting
+
+00:12:47.519 --> 00:12:50.000
+middleware early how middleware can SE
+
+00:12:50.000 --> 00:12:51.959
+circuit the request pipeline by handling
+
+00:12:51.959 --> 00:12:54.160
+404 errors we'll look at some of the
+
+00:12:54.160 --> 00:12:55.760
+common middlewares like security
+
+00:12:55.760 --> 00:12:57.760
+middlewares which add security headers
+
+00:12:57.760 --> 00:13:00.279
+like X content type or strict Transport
+
+00:13:00.279 --> 00:13:02.880
+Security or content security policy or
+
+00:13:02.880 --> 00:13:05.639
+middlewares which add appropriate course
+
+00:13:05.639 --> 00:13:07.680
+headers to every single request or
+
+00:13:07.680 --> 00:13:10.199
+response and middleware to avoid csrf
+
+00:13:10.199 --> 00:13:12.480
+attack middleware to rate limit then we
+
+00:13:12.480 --> 00:13:15.519
+have authentication middleware to reuse
+
+00:13:15.519 --> 00:13:18.120
+the route protecting logic across our
+
+00:13:18.120 --> 00:13:20.000
+apps then we have logging and monitoring
+
+00:13:20.000 --> 00:13:21.920
+middlewares for request logging or
+
+00:13:21.920 --> 00:13:24.600
+structur logging for observability or
+
+00:13:24.600 --> 00:13:26.639
+easier debugging in production then we
+
+00:13:26.639 --> 00:13:28.199
+have error handling middlewares which
+
+00:13:28.199 --> 00:13:30.000
+catches and form mats application Level
+
+00:13:30.000 --> 00:13:32.360
+errors for consistent API responses then
+
+00:13:32.360 --> 00:13:34.360
+we have compression or performance
+
+00:13:34.360 --> 00:13:35.959
+related middlewares which basically
+
+00:13:35.959 --> 00:13:37.920
+compresses response bodies to reduce the
+
+00:13:37.920 --> 00:13:39.880
+size of data sent over the networks then
+
+00:13:39.880 --> 00:13:41.639
+we have data passing middleware passing
+
+00:13:41.639 --> 00:13:43.760
+incoming request bodies like Json URL
+
+00:13:43.760 --> 00:13:45.920
+encoded forms and file uploads handles
+
+00:13:45.920 --> 00:13:48.240
+multiplatform data for the file uploads
+
+00:13:48.240 --> 00:13:49.839
+then we'll look at the performance and
+
+00:13:49.839 --> 00:13:52.040
+scalability aspect of middleware like
+
+00:13:52.040 --> 00:13:53.600
+what are the best practices to keep
+
+00:13:53.600 --> 00:13:55.959
+middlewares lightweight and efficient
+
+00:13:55.959 --> 00:13:57.480
+ensuring middleware is applied in the
+
+00:13:57.480 --> 00:13:59.600
+correct order or how how middleware
+
+00:13:59.600 --> 00:14:01.399
+order can affect the performance and
+
+00:14:01.399 --> 00:14:03.199
+security of the application the next
+
+00:14:03.199 --> 00:14:05.000
+topic is going to be request context
+
+00:14:05.000 --> 00:14:07.360
+request context basically means the
+
+00:14:07.360 --> 00:14:10.120
+metadata that is often passed through
+
+00:14:10.120 --> 00:14:12.120
+application middlewares controllers and
+
+00:14:12.120 --> 00:14:15.199
+services it is kind of a request coped
+
+00:14:15.199 --> 00:14:18.320
+State right the state is only valid for
+
+00:14:18.320 --> 00:14:20.560
+that request so here we'll explore the
+
+00:14:20.560 --> 00:14:22.680
+life cycle of a request maintaining
+
+00:14:22.680 --> 00:14:24.320
+State for the duration of a request
+
+00:14:24.320 --> 00:14:26.000
+sharing data across different layers of
+
+00:14:26.000 --> 00:14:28.000
+the application without coupling how
+
+00:14:28.000 --> 00:14:29.839
+context provides a temporary request
+
+00:14:29.839 --> 00:14:31.440
+scoped State we look at what are the
+
+00:14:31.440 --> 00:14:33.000
+different components of a request
+
+00:14:33.000 --> 00:14:35.560
+context the request metadata for example
+
+00:14:35.560 --> 00:14:37.519
+the HTTP method the URL headers the
+
+00:14:37.519 --> 00:14:39.720
+query parameters and the body and there
+
+00:14:39.720 --> 00:14:41.959
+is the session and user information for
+
+00:14:41.959 --> 00:14:43.920
+example in the authentication middleware
+
+00:14:43.920 --> 00:14:45.920
+we fetch the user information and then
+
+00:14:45.920 --> 00:14:47.920
+we add it to the request context so for
+
+00:14:47.920 --> 00:14:50.120
+that request scope the users information
+
+00:14:50.120 --> 00:14:52.360
+is injected into the context then we
+
+00:14:52.360 --> 00:14:53.920
+have tracking and loging information
+
+00:14:53.920 --> 00:14:56.560
+like unique request IDs or Trace IDs
+
+00:14:56.560 --> 00:14:58.360
+then we have request specific data like
+
+00:14:58.360 --> 00:14:59.680
+custom data in injected during the
+
+00:14:59.680 --> 00:15:01.320
+request life cycle like caching data
+
+00:15:01.320 --> 00:15:02.759
+permission checks we'll look at what are
+
+00:15:02.759 --> 00:15:05.040
+the use cases for example authentication
+
+00:15:05.040 --> 00:15:07.279
+rate limiting tracing logging we'll
+
+00:15:07.279 --> 00:15:08.320
+explore the connection between
+
+00:15:08.320 --> 00:15:09.959
+middlewares and request contexts we'll
+
+00:15:09.959 --> 00:15:11.160
+see what are the different types of
+
+00:15:11.160 --> 00:15:13.000
+timeouts the request timeouts custom
+
+00:15:13.000 --> 00:15:15.839
+timeouts cancellation signals we'll see
+
+00:15:15.839 --> 00:15:17.320
+what are the best practices like keeping
+
+00:15:17.320 --> 00:15:18.639
+it lightweight to prevent memory
+
+00:15:18.639 --> 00:15:20.759
+overhead ensuring context data is
+
+00:15:20.759 --> 00:15:22.480
+cleaned up after request life cycle to
+
+00:15:22.480 --> 00:15:24.320
+prevent memory leaks avoiding tightly
+
+00:15:24.320 --> 00:15:26.480
+coupling components through context or
+
+00:15:26.480 --> 00:15:28.440
+over relying on it for passing data then
+
+00:15:28.440 --> 00:15:30.560
+we'll move to handlers and controllers
+
+00:15:30.560 --> 00:15:32.560
+the MVC pattern and what handlers and
+
+00:15:32.560 --> 00:15:34.040
+controllers and services the
+
+00:15:34.040 --> 00:15:36.160
+responsibilities of all of them and
+
+00:15:36.160 --> 00:15:38.279
+reducing code with middleware then we
+
+00:15:38.279 --> 00:15:39.800
+have centralized error handling in
+
+00:15:39.800 --> 00:15:42.040
+handlers and consistent success and
+
+00:15:42.040 --> 00:15:43.920
+error message formats and how to
+
+00:15:43.920 --> 00:15:46.079
+implement them in controllers then we'll
+
+00:15:46.079 --> 00:15:47.600
+look at the different types of crud
+
+00:15:47.600 --> 00:15:50.120
+operations like how cud operations map
+
+00:15:50.120 --> 00:15:52.040
+HTTP methods and what are the common
+
+00:15:52.040 --> 00:15:54.079
+apis associated with each method for
+
+00:15:54.079 --> 00:15:56.800
+example post method is usually used for
+
+00:15:56.800 --> 00:15:59.800
+creation and submissions and the status
+
+00:15:59.800 --> 00:16:03.560
+code is usually 2011 created or a400 if
+
+00:16:03.560 --> 00:16:05.639
+it's a bad request and get requests are
+
+00:16:05.639 --> 00:16:07.399
+usually associated with fetching a list
+
+00:16:07.399 --> 00:16:08.880
+of resources or fetching a single
+
+00:16:08.880 --> 00:16:11.519
+resource and we have put and Patch to
+
+00:16:11.519 --> 00:16:14.079
+update resources and delete to delete
+
+00:16:14.079 --> 00:16:16.399
+resources we look at how to implement
+
+00:16:16.399 --> 00:16:19.040
+pagination and how to implement a search
+
+00:16:19.040 --> 00:16:21.639
+API how to do sorting and how to do
+
+00:16:21.639 --> 00:16:23.639
+filtering and we'll see what are the
+
+00:16:23.639 --> 00:16:25.440
+best practices for example strict
+
+00:16:25.440 --> 00:16:26.959
+validation consistent response
+
+00:16:26.959 --> 00:16:29.639
+formatting limiting payload redacting
+
+00:16:29.639 --> 00:16:31.440
+sensitive Fields error handling
+
+00:16:31.440 --> 00:16:33.399
+authentication and authorization then
+
+00:16:33.399 --> 00:16:34.920
+we'll explore what is the restful
+
+00:16:34.920 --> 00:16:36.279
+architecture and what are the best
+
+00:16:36.279 --> 00:16:39.199
+practices for implementing rest apis the
+
+00:16:39.199 --> 00:16:41.560
+principle of Designing apis around
+
+00:16:41.560 --> 00:16:44.480
+resources and sticking to sttp semantics
+
+00:16:44.480 --> 00:16:46.399
+and best practices for filtering and
+
+00:16:46.399 --> 00:16:48.120
+pagination uh what are the different
+
+00:16:48.120 --> 00:16:50.440
+types of versioning like URI versioning
+
+00:16:50.440 --> 00:16:52.399
+header versioning query string media
+
+00:16:52.399 --> 00:16:54.519
+type we'll see how to design apis with
+
+00:16:54.519 --> 00:16:57.560
+open API spec in mind you'll see content
+
+00:16:57.560 --> 00:16:59.839
+negotiation capturing exceptions and
+
+00:16:59.839 --> 00:17:02.000
+providing meaningful messages supporting
+
+00:17:02.000 --> 00:17:04.520
+client side caching e taxs and
+
+00:17:04.520 --> 00:17:06.799
+optimizing large requests and responses
+
+00:17:06.799 --> 00:17:08.199
+after that we'll move on to a very
+
+00:17:08.199 --> 00:17:10.319
+important topic which are databases in
+
+00:17:10.319 --> 00:17:12.120
+databases we'll look at relational and
+
+00:17:12.120 --> 00:17:14.039
+non-relational what are the differences
+
+00:17:14.039 --> 00:17:16.199
+and to when to use which we look at some
+
+00:17:16.199 --> 00:17:18.199
+of the theoretical Concepts like acid
+
+00:17:18.199 --> 00:17:20.319
+and cap theorem we'll take a look at
+
+00:17:20.319 --> 00:17:22.959
+basic quering and joints and database
+
+00:17:22.959 --> 00:17:25.120
+design best practices like schema design
+
+00:17:25.120 --> 00:17:26.799
+indexing we look at different
+
+00:17:26.799 --> 00:17:28.319
+optimization methods like query
+
+00:17:28.319 --> 00:17:30.799
+optimization caching connection pooling
+
+00:17:30.799 --> 00:17:33.039
+then we have data Integrity like
+
+00:17:33.039 --> 00:17:35.360
+constraints and validations transactions
+
+00:17:35.360 --> 00:17:39.000
+and concurrency we'll see how ORS work
+
+00:17:39.000 --> 00:17:40.600
+whether to use an orm what are the
+
+00:17:40.600 --> 00:17:42.600
+tradeoffs and we'll look at what are
+
+00:17:42.600 --> 00:17:44.679
+database migrations that we'll move on
+
+00:17:44.679 --> 00:17:46.240
+to business logic layer which is also
+
+00:17:46.240 --> 00:17:48.799
+called BL what is the role of it what
+
+00:17:48.799 --> 00:17:50.280
+are the different layers of a request
+
+00:17:50.280 --> 00:17:52.000
+cycle for example we have validation
+
+00:17:52.000 --> 00:17:53.440
+layer we have routing we have
+
+00:17:53.440 --> 00:17:55.039
+middlewares and we have handl and
+
+00:17:55.039 --> 00:17:57.480
+controls which all of them fall under
+
+00:17:57.480 --> 00:17:59.000
+presentation layer because they they
+
+00:17:59.000 --> 00:18:01.919
+deal with users data whether it is
+
+00:18:01.919 --> 00:18:04.440
+accepting users data or sending a user
+
+00:18:04.440 --> 00:18:06.880
+data so those are part of a presentation
+
+00:18:06.880 --> 00:18:09.159
+layer after that we have business logic
+
+00:18:09.159 --> 00:18:11.400
+layer which is the middle one which
+
+00:18:11.400 --> 00:18:14.799
+deals with our Core Business logic and
+
+00:18:14.799 --> 00:18:17.159
+after that we have the data access layer
+
+00:18:17.159 --> 00:18:19.120
+which deals with databases perform
+
+00:18:19.120 --> 00:18:21.400
+squaring or inserts or deletions and
+
+00:18:21.400 --> 00:18:23.159
+business logic layer uses the data
+
+00:18:23.159 --> 00:18:24.760
+access layer behind the scenes we'll
+
+00:18:24.760 --> 00:18:26.240
+look at different design principles like
+
+00:18:26.240 --> 00:18:28.200
+separation of concerns single
+
+00:18:28.200 --> 00:18:30.000
+responsibility open close dependency
+
+00:18:30.000 --> 00:18:31.919
+inversion what are the components of a
+
+00:18:31.919 --> 00:18:33.600
+business logic layer for example we have
+
+00:18:33.600 --> 00:18:35.720
+Services we have domain models which
+
+00:18:35.720 --> 00:18:37.960
+represent core entities like a user or
+
+00:18:37.960 --> 00:18:40.200
+an order then we have business tools
+
+00:18:40.200 --> 00:18:42.000
+then we have business validation logic
+
+00:18:42.000 --> 00:18:43.720
+we'll look at service layer design best
+
+00:18:43.720 --> 00:18:45.760
+practices we'll look at how to handle
+
+00:18:45.760 --> 00:18:47.760
+errors properly and how to propagate
+
+00:18:47.760 --> 00:18:50.120
+those errors from our service layer to
+
+00:18:50.120 --> 00:18:51.960
+our presentation layer after that we
+
+00:18:51.960 --> 00:18:53.559
+have caching we'll discuss what is the
+
+00:18:53.559 --> 00:18:55.720
+need of caching and how it differs from
+
+00:18:55.720 --> 00:18:57.280
+database persistence what are the
+
+00:18:57.280 --> 00:18:58.880
+different types of caching we have
+
+00:18:58.880 --> 00:19:00.720
+memory caching browser caching database
+
+00:19:00.720 --> 00:19:02.520
+caching and what is the need of client
+
+00:19:02.520 --> 00:19:04.400
+side caching and server side caching the
+
+00:19:04.400 --> 00:19:06.760
+different caching strategies for example
+
+00:19:06.760 --> 00:19:09.080
+cash aside right through right behind or
+
+00:19:09.080 --> 00:19:11.440
+right back read through the different
+
+00:19:11.440 --> 00:19:14.440
+cash eviction strategies for example lru
+
+00:19:14.440 --> 00:19:17.080
+lfu TTL and fifo need for cash
+
+00:19:17.080 --> 00:19:18.799
+invalidation like manual Cash
+
+00:19:18.799 --> 00:19:21.200
+invalidation Time To Live invalidation
+
+00:19:21.200 --> 00:19:23.400
+or event bash invalidation the different
+
+00:19:23.400 --> 00:19:25.919
+levels of caching level one which is in
+
+00:19:25.919 --> 00:19:27.520
+memory level two which is Network
+
+00:19:27.520 --> 00:19:29.480
+distributed and there is is the
+
+00:19:29.480 --> 00:19:32.000
+hierarchical caching which combines
+
+00:19:32.000 --> 00:19:33.640
+level one and level two caching
+
+00:19:33.640 --> 00:19:35.760
+strategies where frequently used data is
+
+00:19:35.760 --> 00:19:38.200
+stored in a fast small cach which is the
+
+00:19:38.200 --> 00:19:40.360
+level one cache and the less frequently
+
+00:19:40.360 --> 00:19:42.360
+used data is stored in a slower or large
+
+00:19:42.360 --> 00:19:44.159
+cach which is the level two cache we'll
+
+00:19:44.159 --> 00:19:46.520
+see how caching for web apps looks like
+
+00:19:46.520 --> 00:19:48.720
+that is caching static assets or caching
+
+00:19:48.720 --> 00:19:50.880
+API responses using headers we'll see
+
+00:19:50.880 --> 00:19:52.960
+how to cach with databases for example
+
+00:19:52.960 --> 00:19:55.679
+query caching like storing the results
+
+00:19:55.679 --> 00:19:59.080
+of heavy joints in redis and look at
+
+00:19:59.080 --> 00:20:02.600
+Cash hit and cash Miss ratio and how to
+
+00:20:02.600 --> 00:20:04.480
+optimize them after that we'll move on
+
+00:20:04.480 --> 00:20:06.240
+to transactional emails what are the use
+
+00:20:06.240 --> 00:20:08.360
+of them what are the common use cases
+
+00:20:08.360 --> 00:20:10.280
+the anatomy of a transactional email the
+
+00:20:10.280 --> 00:20:12.640
+subject the preheader the body header
+
+00:20:12.640 --> 00:20:14.880
+main content CTA footer and how to
+
+00:20:14.880 --> 00:20:16.400
+personalize with different Dynamic
+
+00:20:16.400 --> 00:20:18.919
+parameters then we have task queuing and
+
+00:20:18.919 --> 00:20:21.520
+scheduling what are the common use cases
+
+00:20:21.520 --> 00:20:23.640
+for example queuing might be used for
+
+00:20:23.640 --> 00:20:26.200
+sending emails or processing image files
+
+00:20:26.200 --> 00:20:28.000
+and third party API integration like
+
+00:20:28.000 --> 00:20:29.919
+Payment Processing or web hooks or
+
+00:20:29.919 --> 00:20:31.799
+offloading heavy computation like badge
+
+00:20:31.799 --> 00:20:33.760
+processing for example a user clicks a
+
+00:20:33.760 --> 00:20:36.679
+button to clear all my data so to clear
+
+00:20:36.679 --> 00:20:39.440
+all the users data we have to call we
+
+00:20:39.440 --> 00:20:41.760
+have to execute different queries for
+
+00:20:41.760 --> 00:20:43.600
+different tables to clear all the users
+
+00:20:43.600 --> 00:20:45.240
+data and that might take some time so
+
+00:20:45.240 --> 00:20:46.840
+instead of blocking the request we
+
+00:20:46.840 --> 00:20:48.400
+return the response instantly and we
+
+00:20:48.400 --> 00:20:50.679
+trigger a background job by pushing into
+
+00:20:50.679 --> 00:20:52.400
+the task Cube we'll look at scheduling
+
+00:20:52.400 --> 00:20:54.120
+what are the use cases for example for
+
+00:20:54.120 --> 00:20:56.120
+example running database backups
+
+00:20:56.120 --> 00:20:58.200
+recurring notifications and reminders
+
+00:20:58.200 --> 00:21:01.120
+data synchronization or maintenance
+
+00:21:01.120 --> 00:21:03.840
+related issues for example clearing logs
+
+00:21:03.840 --> 00:21:06.360
+or caches the different components of a
+
+00:21:06.360 --> 00:21:09.200
+task Q There is the producer Q consumer
+
+00:21:09.200 --> 00:21:11.640
+broker backend the flow of a task
+
+00:21:11.640 --> 00:21:13.799
+dependency for example it might be chain
+
+00:21:13.799 --> 00:21:16.279
+dependency or it might have parent child
+
+00:21:16.279 --> 00:21:18.200
+relationship we look at task groups
+
+00:21:18.200 --> 00:21:20.159
+executing multiple task concurrently and
+
+00:21:20.159 --> 00:21:21.720
+waiting for all of them to complete at
+
+00:21:21.720 --> 00:21:23.320
+the same time we look at how to handle
+
+00:21:23.320 --> 00:21:26.520
+errors and Implement retries in task use
+
+00:21:26.520 --> 00:21:28.600
+we'll look at task prioritization and
+
+00:21:28.600 --> 00:21:30.279
+and rate limiting for example giving
+
+00:21:30.279 --> 00:21:31.880
+importance to task like Payment
+
+00:21:31.880 --> 00:21:33.760
+Processing before you process task like
+
+00:21:33.760 --> 00:21:35.640
+sending notifications after that we'll
+
+00:21:35.640 --> 00:21:37.799
+move on to elastic search why do we use
+
+00:21:37.799 --> 00:21:39.640
+elastic search and how does it work
+
+00:21:39.640 --> 00:21:41.000
+behind the scenes the different
+
+00:21:41.000 --> 00:21:42.799
+techniques that are used for example
+
+00:21:42.799 --> 00:21:44.559
+inverted index term frequency and
+
+00:21:44.559 --> 00:21:46.640
+inverse document frequency segments and
+
+00:21:46.640 --> 00:21:48.919
+shards what are the use cases of elastic
+
+00:21:48.919 --> 00:21:50.480
+search for example providing a type
+
+00:21:50.480 --> 00:21:53.240
+ahead experience or log analytics or
+
+00:21:53.240 --> 00:21:55.039
+social media search for example full
+
+00:21:55.039 --> 00:21:57.200
+text search for user profiles posts
+
+00:21:57.200 --> 00:21:59.080
+comments we'll see how to create and
+
+00:21:59.080 --> 00:22:01.440
+manage indexes we'll see how to search
+
+00:22:01.440 --> 00:22:03.360
+and query different types of searching
+
+00:22:03.360 --> 00:22:04.919
+basic searching full text search
+
+00:22:04.919 --> 00:22:06.600
+relevance scoring we'll see how to
+
+00:22:06.600 --> 00:22:08.600
+optimize search performance by tweaking
+
+00:22:08.600 --> 00:22:10.760
+text versus keyword Fields understanding
+
+00:22:10.760 --> 00:22:13.400
+analyzers and boosting and pagination
+
+00:22:13.400 --> 00:22:14.600
+we'll take a look at some of the
+
+00:22:14.600 --> 00:22:16.200
+advanced search patterns for example
+
+00:22:16.200 --> 00:22:18.559
+filtering aggregation fuzzy search then
+
+00:22:18.559 --> 00:22:20.919
+we'll see how kibana works and how to
+
+00:22:20.919 --> 00:22:22.799
+use elastic search in a user friendly
+
+00:22:22.799 --> 00:22:24.880
+way and different best practices for
+
+00:22:24.880 --> 00:22:26.720
+example defining field mappings
+
+00:22:26.720 --> 00:22:28.679
+explicitly optimizing the number number
+
+00:22:28.679 --> 00:22:31.240
+of shards indexing data in batches and
+
+00:22:31.240 --> 00:22:33.360
+avoiding wild cards then we have error
+
+00:22:33.360 --> 00:22:35.120
+handling the different types of errors
+
+00:22:35.120 --> 00:22:37.480
+in our apps could be syntax errors
+
+00:22:37.480 --> 00:22:39.880
+runtime errors logical errors and
+
+00:22:39.880 --> 00:22:41.760
+different error handling strategies for
+
+00:22:41.760 --> 00:22:44.480
+example fail safe or fail fast graceful
+
+00:22:44.480 --> 00:22:46.520
+degradation or prevention of Errors
+
+00:22:46.520 --> 00:22:48.000
+different practices for error handling
+
+00:22:48.000 --> 00:22:49.480
+for example catching early not
+
+00:22:49.480 --> 00:22:51.480
+swallowing errors custom error types
+
+00:22:51.480 --> 00:22:53.600
+failing gracefully logging errors and
+
+00:22:53.600 --> 00:22:56.039
+using stack traces we'll look at how
+
+00:22:56.039 --> 00:22:57.799
+Global error handlers work we'll see how
+
+00:22:57.799 --> 00:23:00.039
+to appropriate handle user facing errors
+
+00:23:00.039 --> 00:23:01.760
+like providing friendly error messages
+
+00:23:01.760 --> 00:23:04.159
+and providing actionable feedbacks we'll
+
+00:23:04.159 --> 00:23:05.880
+see the importance of monitoring and
+
+00:23:05.880 --> 00:23:08.279
+logging in error handling and different
+
+00:23:08.279 --> 00:23:11.880
+tools like Sentry or elk stack and
+
+00:23:11.880 --> 00:23:14.240
+different error alerts like email based
+
+00:23:14.240 --> 00:23:16.559
+alerts and slack based alerts after that
+
+00:23:16.559 --> 00:23:18.760
+we have config management what is
+
+00:23:18.760 --> 00:23:20.880
+exactly config management and how does
+
+00:23:20.880 --> 00:23:23.679
+it help with flexibility and decouples
+
+00:23:23.679 --> 00:23:25.440
+environment specific settings from
+
+00:23:25.440 --> 00:23:27.640
+application logic and what are the use
+
+00:23:27.640 --> 00:23:29.760
+cases for example example different
+
+00:23:29.760 --> 00:23:31.640
+environments using config management
+
+00:23:31.640 --> 00:23:33.559
+safely managing sensitive data such as
+
+00:23:33.559 --> 00:23:36.279
+API Keys database passwords and private
+
+00:23:36.279 --> 00:23:38.520
+certificates dynamically enabling and
+
+00:23:38.520 --> 00:23:40.159
+disabling features without changing
+
+00:23:40.159 --> 00:23:42.159
+codebase what are the best practices of
+
+00:23:42.159 --> 00:23:44.000
+config management different types of
+
+00:23:44.000 --> 00:23:46.320
+configs for example static configs like
+
+00:23:46.320 --> 00:23:49.159
+DB credentials and API end points
+
+00:23:49.159 --> 00:23:51.159
+Dynamic configs like feature Flags rate
+
+00:23:51.159 --> 00:23:53.440
+limits and sensitive configs like
+
+00:23:53.440 --> 00:23:56.320
+credentials tokens secrets and different
+
+00:23:56.320 --> 00:23:58.200
+sources of configs for example it could
+
+00:23:58.200 --> 00:24:01.360
+be EnV file or Json or yaml and what are
+
+00:24:01.360 --> 00:24:02.919
+the differences between using
+
+00:24:02.919 --> 00:24:05.320
+environment variables versus command
+
+00:24:05.320 --> 00:24:07.679
+line Flags versus static files after
+
+00:24:07.679 --> 00:24:09.279
+that we have logging monitoring and
+
+00:24:09.279 --> 00:24:11.480
+observability a very important topic
+
+00:24:11.480 --> 00:24:12.640
+we'll see what are the differences
+
+00:24:12.640 --> 00:24:15.039
+between logging tracing monitoring and
+
+00:24:15.039 --> 00:24:16.840
+observability the different types of
+
+00:24:16.840 --> 00:24:18.840
+logging like system logging application
+
+00:24:18.840 --> 00:24:20.919
+access security logs the different
+
+00:24:20.919 --> 00:24:24.640
+levels of logs like debug info one error
+
+00:24:24.640 --> 00:24:26.679
+fatal and we'll see the difference
+
+00:24:26.679 --> 00:24:28.399
+between structured logging and un
+
+00:24:28.399 --> 00:24:30.880
+structure logging and the best practices
+
+00:24:30.880 --> 00:24:33.000
+for logging like centralized logging log
+
+00:24:33.000 --> 00:24:35.440
+rotation and retention contextual and
+
+00:24:35.440 --> 00:24:37.440
+meaningful logs and avoiding sensitive
+
+00:24:37.440 --> 00:24:39.840
+data like passwords and API Keys then we
+
+00:24:39.840 --> 00:24:41.399
+will look at monitoring different types
+
+00:24:41.399 --> 00:24:43.039
+of monitoring like infrastructure
+
+00:24:43.039 --> 00:24:44.559
+monitoring application performance
+
+00:24:44.559 --> 00:24:46.480
+monitoring uptime monitoring the
+
+00:24:46.480 --> 00:24:47.960
+different tools that are used in
+
+00:24:47.960 --> 00:24:50.399
+monitoring like Prometheus grafana and
+
+00:24:50.399 --> 00:24:52.960
+how to manage alerts and notifications
+
+00:24:52.960 --> 00:24:55.360
+by defining thresholds creating alerts
+
+00:24:55.360 --> 00:24:57.480
+and avoiding alert fatigue by only
+
+00:24:57.480 --> 00:24:59.919
+creating action alerts and ensuring that
+
+00:24:59.919 --> 00:25:02.159
+alerts are meaningful and necessary then
+
+00:25:02.159 --> 00:25:04.159
+we'll take a look at observability the
+
+00:25:04.159 --> 00:25:06.000
+three pillars of observability which are
+
+00:25:06.000 --> 00:25:08.480
+logs metrics and traces the best
+
+00:25:08.480 --> 00:25:10.559
+practices around it the security and
+
+00:25:10.559 --> 00:25:12.520
+compliance of log management after that
+
+00:25:12.520 --> 00:25:14.240
+we'll move on to graceful shutdown why
+
+00:25:14.240 --> 00:25:16.840
+do we need graceful shutdown and how
+
+00:25:16.840 --> 00:25:18.679
+does it work behind the scenes what are
+
+00:25:18.679 --> 00:25:20.679
+the different use cases for example you
+
+00:25:20.679 --> 00:25:23.279
+might need it when server restarts or or
+
+00:25:23.279 --> 00:25:25.080
+scaling in Cloud environments or
+
+00:25:25.080 --> 00:25:27.880
+microservices or long running jobs how
+
+00:25:27.880 --> 00:25:30.080
+it works like signal handling sigor
+
+00:25:30.080 --> 00:25:32.440
+signant and sill signals what are the
+
+00:25:32.440 --> 00:25:34.760
+different steps of graceful shutdown for
+
+00:25:34.760 --> 00:25:36.279
+example it starts with capturing a
+
+00:25:36.279 --> 00:25:38.679
+signal and then it stops accepting
+
+00:25:38.679 --> 00:25:41.039
+requests then it completes an inflight
+
+00:25:41.039 --> 00:25:43.240
+requests and then it closes external
+
+00:25:43.240 --> 00:25:45.840
+resources like database connections or
+
+00:25:45.840 --> 00:25:48.640
+any open files Etc and at last it
+
+00:25:48.640 --> 00:25:50.520
+terminates the app after that we'll move
+
+00:25:50.520 --> 00:25:52.840
+on to security the different aspects of
+
+00:25:52.840 --> 00:25:54.919
+security in a backend code base avoiding
+
+00:25:54.919 --> 00:25:56.799
+different security attacks like SQL
+
+00:25:56.799 --> 00:25:59.880
+injection no SQL injection xss csrf
+
+00:25:59.880 --> 00:26:02.159
+broken authentication insecure
+
+00:26:02.159 --> 00:26:04.200
+deserialization and principles of a
+
+00:26:04.200 --> 00:26:06.679
+secure software design for example least
+
+00:26:06.679 --> 00:26:09.120
+privilege defense in depth fail secure
+
+00:26:09.120 --> 00:26:11.679
+defaults separation of Duties security
+
+00:26:11.679 --> 00:26:13.520
+by Design then we'll look at the
+
+00:26:13.520 --> 00:26:15.240
+importance of input validation and
+
+00:26:15.240 --> 00:26:17.760
+sanitization and rate limits and content
+
+00:26:17.760 --> 00:26:20.080
+security policy course and same side
+
+00:26:20.080 --> 00:26:22.600
+cookie and the importance of monitoring
+
+00:26:22.600 --> 00:26:24.559
+events after that we have scaling and
+
+00:26:24.559 --> 00:26:26.360
+performance the different metrics of
+
+00:26:26.360 --> 00:26:28.320
+performance like response time resource
+
+00:26:28.320 --> 00:26:30.399
+utilization identifying bottlenecks
+
+00:26:30.399 --> 00:26:33.159
+caching and database optimization for
+
+00:26:33.159 --> 00:26:35.520
+example avoiding n plus1 query problems
+
+00:26:35.520 --> 00:26:38.320
+and ensuring proper use of joints and
+
+00:26:38.320 --> 00:26:40.720
+using lazy loading where appropriate
+
+00:26:40.720 --> 00:26:42.880
+then we have using database indexes to
+
+00:26:42.880 --> 00:26:45.000
+speed of read operations on frequent VAR
+
+00:26:45.000 --> 00:26:47.120
+Fields like indexing foreign keys or
+
+00:26:47.120 --> 00:26:49.279
+search Fields how to process data in
+
+00:26:49.279 --> 00:26:51.320
+batches to minimize database load and
+
+00:26:51.320 --> 00:26:53.799
+improve performance for large data sets
+
+00:26:53.799 --> 00:26:55.799
+how to avoid memory leaks like closing
+
+00:26:55.799 --> 00:26:57.640
+file handles database connections or
+
+00:26:57.640 --> 00:26:59.520
+cleaning of after a long process
+
+00:26:59.520 --> 00:27:01.399
+minimizing Network overhead by reducing
+
+00:27:01.399 --> 00:27:03.600
+payload size and using compression we'll
+
+00:27:03.600 --> 00:27:05.240
+look at how to do performance testing
+
+00:27:05.240 --> 00:27:07.039
+and profiling we look at some of the
+
+00:27:07.039 --> 00:27:08.960
+best practices for writing performant
+
+00:27:08.960 --> 00:27:11.600
+code like focusing on writing clear and
+
+00:27:11.600 --> 00:27:13.679
+maintainable code first without
+
+00:27:13.679 --> 00:27:15.720
+premature optimization and writing
+
+00:27:15.720 --> 00:27:17.320
+modular code to make it easier to
+
+00:27:17.320 --> 00:27:19.200
+optimize individual components without
+
+00:27:19.200 --> 00:27:21.279
+affecting the entire system ensuring
+
+00:27:21.279 --> 00:27:22.919
+that if a particular resources under
+
+00:27:22.919 --> 00:27:25.159
+load are unavailable the system degrades
+
+00:27:25.159 --> 00:27:27.320
+gracefully without crashing and how to
+
+00:27:27.320 --> 00:27:29.600
+offload non critical tasks like sending
+
+00:27:29.600 --> 00:27:31.320
+emails or logging to background
+
+00:27:31.320 --> 00:27:33.480
+processes or task use to free of
+
+00:27:33.480 --> 00:27:36.159
+resources for more critical operations
+
+00:27:36.159 --> 00:27:38.279
+then we have concurrency and parallelism
+
+00:27:38.279 --> 00:27:39.399
+what are the difference between
+
+00:27:39.399 --> 00:27:41.039
+concurrency and parallelism and how
+
+00:27:41.039 --> 00:27:43.279
+concurrency helps in IO bound task and
+
+00:27:43.279 --> 00:27:46.080
+how parallelism helps in CPU bound tasks
+
+00:27:46.080 --> 00:27:47.679
+then we have object storage and large
+
+00:27:47.679 --> 00:27:49.559
+files we'll look at some of the common
+
+00:27:49.559 --> 00:27:51.640
+use cases when we use object storage
+
+00:27:51.640 --> 00:27:54.720
+like awss 3 and how to manage large
+
+00:27:54.720 --> 00:27:57.559
+files with chunking and streaming and
+
+00:27:57.559 --> 00:27:59.840
+we'll look at multiart file uploads then
+
+00:27:59.840 --> 00:28:01.559
+we have realtime backend systems where
+
+00:28:01.559 --> 00:28:03.760
+we take a look at web sockets or servers
+
+00:28:03.760 --> 00:28:06.440
+and events and pubs of architecture to
+
+00:28:06.440 --> 00:28:09.200
+that we have testing and code quality
+
+00:28:09.200 --> 00:28:10.799
+here we take a look at different types
+
+00:28:10.799 --> 00:28:12.600
+of testing unit testing integration
+
+00:28:12.600 --> 00:28:14.480
+testing end to end testing functional
+
+00:28:14.480 --> 00:28:16.720
+testing regression testing performance
+
+00:28:16.720 --> 00:28:19.039
+testing load and stress testing user
+
+00:28:19.039 --> 00:28:21.279
+acceptance testing security testing
+
+00:28:21.279 --> 00:28:23.120
+we'll take a look at what is test driven
+
+00:28:23.120 --> 00:28:25.840
+development how to automate test in cicd
+
+00:28:25.840 --> 00:28:27.840
+environments how to manage code quality
+
+00:28:27.840 --> 00:28:29.720
+with external linting and formatting
+
+00:28:29.720 --> 00:28:31.840
+tools and what are the measures of code
+
+00:28:31.840 --> 00:28:33.559
+quality and coverage like quality
+
+00:28:33.559 --> 00:28:36.159
+metrics like cyclomatic complexity which
+
+00:28:36.159 --> 00:28:37.960
+measures complexity of a function by
+
+00:28:37.960 --> 00:28:39.720
+counting the number of possible paths
+
+00:28:39.720 --> 00:28:41.279
+through the code and we have
+
+00:28:41.279 --> 00:28:43.320
+maintainability index which basically
+
+00:28:43.320 --> 00:28:45.880
+quantifies how easy it is to maintain a
+
+00:28:45.880 --> 00:28:48.159
+code based on the complexity lines of
+
+00:28:48.159 --> 00:28:50.200
+code and other factors then we'll take a
+
+00:28:50.200 --> 00:28:51.559
+look at a very interesting set of
+
+00:28:51.559 --> 00:28:53.880
+principles which is called 12 Factor app
+
+00:28:53.880 --> 00:28:56.159
+after that we'll move on to open API
+
+00:28:56.159 --> 00:28:58.120
+standards what is the need of this
+
+00:28:58.120 --> 00:29:00.399
+standards and why should we stick to it
+
+00:29:00.399 --> 00:29:02.080
+what are the benefits of it what are the
+
+00:29:02.080 --> 00:29:04.919
+use cases like documentation Automation
+
+00:29:04.919 --> 00:29:06.840
+and the ecosystem surrounding it like
+
+00:29:06.840 --> 00:29:09.799
+Swagger Corden postmen and what is the
+
+00:29:09.799 --> 00:29:12.080
+history the Swagger to open API
+
+00:29:12.080 --> 00:29:13.919
+transition and what are the different
+
+00:29:13.919 --> 00:29:16.640
+versions that are currently active and
+
+00:29:16.640 --> 00:29:18.919
+what are the key concepts of open API
+
+00:29:18.919 --> 00:29:20.960
+documents for example there is API pass
+
+00:29:20.960 --> 00:29:23.279
+the request and response definition
+
+00:29:23.279 --> 00:29:25.600
+there is parameters there is schemas and
+
+00:29:25.600 --> 00:29:27.440
+what is the structure of an OPN API
+
+00:29:27.440 --> 00:29:29.519
+document there is metadata there is
+
+00:29:29.519 --> 00:29:31.080
+paths there is components there is
+
+00:29:31.080 --> 00:29:33.120
+security definitions and there is
+
+00:29:33.120 --> 00:29:35.039
+responses we'll see what are the new
+
+00:29:35.039 --> 00:29:37.960
+features of open API 3.0 and 3.1 what
+
+00:29:37.960 --> 00:29:39.600
+are the tools surrounding open API for
+
+00:29:39.600 --> 00:29:42.200
+example Swagger UI Cen Postman what are
+
+00:29:42.200 --> 00:29:44.360
+the best practices like avoiding
+
+00:29:44.360 --> 00:29:47.720
+duplication and sticking to standards
+
+00:29:47.720 --> 00:29:49.320
+we'll look at a very interesting
+
+00:29:49.320 --> 00:29:51.120
+development method which is API First
+
+00:29:51.120 --> 00:29:52.919
+Development where you define your open
+
+00:29:52.919 --> 00:29:55.880
+API standard or write your open API spec
+
+00:29:55.880 --> 00:29:57.440
+first and then you start creating the
+
+00:29:57.440 --> 00:29:59.440
+apis after that we'll move on to web
+
+00:29:59.440 --> 00:30:01.279
+hooks what are the use cases of web
+
+00:30:01.279 --> 00:30:03.120
+hooks by like sending notification third
+
+00:30:03.120 --> 00:30:04.480
+party Integrations what are the
+
+00:30:04.480 --> 00:30:06.480
+differences between API versus web hook
+
+00:30:06.480 --> 00:30:08.200
+for the same use case for example for
+
+00:30:08.200 --> 00:30:10.360
+API we might have to use polling which
+
+00:30:10.360 --> 00:30:12.960
+is client side initiated compared to web
+
+00:30:12.960 --> 00:30:14.919
+hooks which is pushing is server
+
+00:30:14.919 --> 00:30:17.039
+initiated what are the key components of
+
+00:30:17.039 --> 00:30:19.080
+web hooks for example the web hook URL
+
+00:30:19.080 --> 00:30:21.720
+event triggers payload HTTP method the
+
+00:30:21.720 --> 00:30:23.519
+response handling what are the best
+
+00:30:23.519 --> 00:30:25.559
+practices surrounding web hooks like web
+
+00:30:25.559 --> 00:30:27.559
+hook signature verification like using
+
+00:30:27.559 --> 00:30:30.399
+http PS and quick response retry logic
+
+00:30:30.399 --> 00:30:32.880
+logging how to test web hooks with enro
+
+00:30:32.880 --> 00:30:34.919
+real world use cases like STP Payment
+
+00:30:34.919 --> 00:30:37.399
+Processing GitHub web hook slack Discord
+
+00:30:37.399 --> 00:30:40.640
+TWU Etc and at last we'll take a look at
+
+00:30:40.640 --> 00:30:42.640
+what are some devops Concepts and
+
+00:30:42.640 --> 00:30:44.399
+backend engineer should be familiar with
+
+00:30:44.399 --> 00:30:46.159
+for example some of the Core Concepts
+
+00:30:46.159 --> 00:30:48.080
+like continuous integration continuous
+
+00:30:48.080 --> 00:30:51.360
+delivery continuous deployment the
+
+00:30:51.360 --> 00:30:53.480
+devops practices like infrastructure is
+
+00:30:53.480 --> 00:30:56.039
+code config management Version Control
+
+00:30:56.039 --> 00:30:58.000
+the different tools surrounding devops
+
+00:30:58.000 --> 00:30:59.720
+for example creating containers with
+
+00:30:59.720 --> 00:31:01.880
+Docker or orchestrating container with
+
+00:31:01.880 --> 00:31:05.240
+kubernetes and cicd pipelines and how to
+
+00:31:05.240 --> 00:31:07.840
+scale your service horizontal scaling
+
+00:31:07.840 --> 00:31:10.559
+versus vertical scaling and different
+
+00:31:10.559 --> 00:31:12.279
+deployment strategies like red green
+
+00:31:12.279 --> 00:31:15.240
+deployment rolling deployment Etc and
+
+00:31:15.240 --> 00:31:17.760
+that's about it this is all the concepts
+
+00:31:17.760 --> 00:31:19.760
+that we are going to cover in the next
+
+00:31:19.760 --> 00:31:25.679
+30 or 40 videos so stay tuned

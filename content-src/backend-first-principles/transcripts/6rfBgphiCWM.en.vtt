@@ -1,0 +1,2626 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:03.439
+Let's picture a very realistic scenario.
+
+00:00:03.439 --> 00:00:05.520
+You're in the middle of processing a
+
+00:00:05.520 --> 00:00:07.600
+critical payment transaction and
+
+00:00:07.600 --> 00:00:11.360
+suddenly your server needs to restart
+
+00:00:11.360 --> 00:00:14.240
+for a deployment. Someone pushed
+
+00:00:14.240 --> 00:00:17.359
+something to the production environment
+
+00:00:17.359 --> 00:00:20.320
+and your server needs to deploy itself.
+
+00:00:20.320 --> 00:00:23.519
+And of course, we have uh techniques
+
+00:00:23.519 --> 00:00:26.880
+like zero downtime deployment etc. which
+
+00:00:26.880 --> 00:00:30.320
+makes sure that our existing server does
+
+00:00:30.320 --> 00:00:32.960
+not go down before our new server, the
+
+00:00:32.960 --> 00:00:36.000
+server with our new code comes up and is
+
+00:00:36.000 --> 00:00:38.879
+ready to receive traffic. Those
+
+00:00:38.879 --> 00:00:42.000
+mechanisms are there. But at some point
+
+00:00:42.000 --> 00:00:44.800
+when our new server is ready to go
+
+00:00:44.800 --> 00:00:47.760
+online, is ready to receive traffic, our
+
+00:00:47.760 --> 00:00:50.320
+old server has to shut down. It has to
+
+00:00:50.320 --> 00:00:52.559
+stop receiving traffic and the
+
+00:00:52.559 --> 00:00:54.399
+transition will happen to the new
+
+00:00:54.399 --> 00:00:57.120
+server. During that moment we are
+
+00:00:57.120 --> 00:00:59.840
+talking about that part that critical
+
+00:00:59.840 --> 00:01:02.480
+moment and you are in the middle of a
+
+00:01:02.480 --> 00:01:04.479
+transaction. Let's say you are in the
+
+00:01:04.479 --> 00:01:06.080
+middle of a e-commerce transaction you
+
+00:01:06.080 --> 00:01:07.520
+are buying something from Amazon or
+
+00:01:07.520 --> 00:01:09.920
+Flipkart and Amazon server or Flipkart
+
+00:01:09.920 --> 00:01:13.119
+server needs to restart for some kind of
+
+00:01:13.119 --> 00:01:15.200
+deployment. Now the question is what
+
+00:01:15.200 --> 00:01:18.560
+exactly happens to that payment and does
+
+00:01:18.560 --> 00:01:23.200
+it get lost in the digital world or does
+
+00:01:23.200 --> 00:01:25.920
+the customer you do you get charged
+
+00:01:25.920 --> 00:01:28.880
+twice because of some kind of race
+
+00:01:28.880 --> 00:01:31.280
+condition. All these scenarios you have
+
+00:01:31.280 --> 00:01:34.720
+to think about as a backend engineer and
+
+00:01:34.720 --> 00:01:37.360
+this is not a new problem. This problem
+
+00:01:37.360 --> 00:01:39.360
+has been around since the start of
+
+00:01:39.360 --> 00:01:41.920
+servers and backends. And of course we
+
+00:01:41.920 --> 00:01:43.840
+already have a solution and that
+
+00:01:43.840 --> 00:01:47.439
+solution is called graceful shutdown and
+
+00:01:47.439 --> 00:01:50.960
+it is exactly as the name sounds. We
+
+00:01:50.960 --> 00:01:54.159
+want to stop our server gracefully. We
+
+00:01:54.159 --> 00:01:56.560
+don't want to stop abruptly suddenly.
+
+00:01:56.560 --> 00:01:58.960
+That is the whole idea and of course
+
+00:01:58.960 --> 00:02:01.680
+there are some surrounding concepts some
+
+00:02:01.680 --> 00:02:04.000
+surrounding concepts to understand so
+
+00:02:04.000 --> 00:02:06.479
+that you have your foundations clear why
+
+00:02:06.479 --> 00:02:09.440
+we are doing this etc. So if we want to
+
+00:02:09.440 --> 00:02:12.080
+oversimplify what graceful shutdown
+
+00:02:12.080 --> 00:02:14.319
+means for our server, it we can
+
+00:02:14.319 --> 00:02:16.319
+basically say that we want to teach our
+
+00:02:16.319 --> 00:02:18.239
+server, we want to teach our back end
+
+00:02:18.239 --> 00:02:20.879
+good manners in the sense cannot stop
+
+00:02:20.879 --> 00:02:23.360
+abruptly when it is between a transition
+
+00:02:23.360 --> 00:02:25.599
+into a new deployment. It has to perform
+
+00:02:25.599 --> 00:02:27.840
+some kind of steps, some kind of good
+
+00:02:27.840 --> 00:02:30.480
+manner in the sense it cannot just slam
+
+00:02:30.480 --> 00:02:32.640
+the door when it is time to leave, when
+
+00:02:32.640 --> 00:02:35.280
+it is time to shut down. Instead, your
+
+00:02:35.280 --> 00:02:37.680
+back end, your application, it politely
+
+00:02:37.680 --> 00:02:40.000
+finishes whatever it is doing. It
+
+00:02:40.000 --> 00:02:42.640
+finishes its ongoing conversations, says
+
+00:02:42.640 --> 00:02:45.760
+goodbye to all the guests and cleans up
+
+00:02:45.760 --> 00:02:48.720
+after itself, then finally closes the
+
+00:02:48.720 --> 00:02:50.879
+door. That's what we mean by good
+
+00:02:50.879 --> 00:02:52.959
+manners. When you have guests over, when
+
+00:02:52.959 --> 00:02:55.280
+you're talking to them, when it's 9:00,
+
+00:02:55.280 --> 00:02:57.360
+when it's time to go to sleep, you don't
+
+00:02:57.360 --> 00:02:59.360
+just push your guests out of the door
+
+00:02:59.360 --> 00:03:01.120
+and slam the door on their face. There
+
+00:03:01.120 --> 00:03:03.200
+are some steps you have to perform. So
+
+00:03:03.200 --> 00:03:05.840
+it's similar in that way. And in this
+
+00:03:05.840 --> 00:03:09.680
+video, we'll talk about the art and the
+
+00:03:09.680 --> 00:03:12.000
+science of making your backend
+
+00:03:12.000 --> 00:03:15.360
+applications as good manner, as
+
+00:03:15.360 --> 00:03:18.560
+efficient as possible. And worrying
+
+00:03:18.560 --> 00:03:21.120
+about graceful shutdown will give your
+
+00:03:21.120 --> 00:03:24.159
+application a very good user experience
+
+00:03:24.159 --> 00:03:26.800
+and also avoid issues like data
+
+00:03:26.800 --> 00:03:29.040
+corruption like we just talked about. If
+
+00:03:29.040 --> 00:03:31.280
+you are in between a transaction some
+
+00:03:31.280 --> 00:03:34.000
+kind of payment transaction then we can
+
+00:03:34.000 --> 00:03:35.920
+avoid issues like double charging the
+
+00:03:35.920 --> 00:03:37.920
+customer and the transaction getting
+
+00:03:37.920 --> 00:03:41.120
+lost and processing refunds etc. Let's
+
+00:03:41.120 --> 00:03:43.680
+start with the first concept which is
+
+00:03:43.680 --> 00:03:46.159
+process life cycle management. Now we
+
+00:03:46.159 --> 00:03:48.560
+are talking about this because your back
+
+00:03:48.560 --> 00:03:51.519
+end is an application which will run as
+
+00:03:51.519 --> 00:03:54.319
+a process in some kind of server in some
+
+00:03:54.319 --> 00:03:57.280
+kind of computer. So every application
+
+00:03:57.280 --> 00:04:00.879
+runs in a server within a process. This
+
+00:04:00.879 --> 00:04:03.120
+is an important thing. It runs within a
+
+00:04:03.120 --> 00:04:04.560
+process. If you are familiar with
+
+00:04:04.560 --> 00:04:06.480
+operating system concepts, then uh it
+
+00:04:06.480 --> 00:04:08.319
+will make sense to you. Otherwise, not a
+
+00:04:08.319 --> 00:04:10.560
+big deal. You can just learn the term
+
+00:04:10.560 --> 00:04:12.640
+which is called process. Whatever you
+
+00:04:12.640 --> 00:04:14.640
+run, everything that runs in an
+
+00:04:14.640 --> 00:04:17.280
+operating system runs as a process. And
+
+00:04:17.280 --> 00:04:19.919
+like all the living things, every
+
+00:04:19.919 --> 00:04:23.040
+process has a life cycle. when it
+
+00:04:23.040 --> 00:04:24.960
+starts, how it starts, when it ends, and
+
+00:04:24.960 --> 00:04:28.240
+how it ends. So in a way they're born
+
+00:04:28.240 --> 00:04:31.040
+when the process starts and they live
+
+00:04:31.040 --> 00:04:33.600
+while the process is executing and they
+
+00:04:33.600 --> 00:04:36.800
+die when the process is terminated. This
+
+00:04:36.800 --> 00:04:39.440
+whole thing is called the life cycle of
+
+00:04:39.440 --> 00:04:41.680
+a process. Now for implementing or
+
+00:04:41.680 --> 00:04:43.520
+understanding graceful shutdown, we have
+
+00:04:43.520 --> 00:04:45.520
+to understand this process life cycle
+
+00:04:45.520 --> 00:04:47.280
+because that is very closely connected
+
+00:04:47.280 --> 00:04:49.759
+to how graceful shutdown is implemented.
+
+00:04:49.759 --> 00:04:53.680
+So this is our OS, the operating system
+
+00:04:53.680 --> 00:04:55.440
+where our process is running, our
+
+00:04:55.440 --> 00:04:57.919
+application is running. When your
+
+00:04:57.919 --> 00:05:00.720
+operating system decides that it's time
+
+00:05:00.720 --> 00:05:03.199
+for your application to stop running, it
+
+00:05:03.199 --> 00:05:04.960
+does not just pull the plug, right? It
+
+00:05:04.960 --> 00:05:07.120
+does not just kill the process. It
+
+00:05:07.120 --> 00:05:09.840
+follows a established protocol, an
+
+00:05:09.840 --> 00:05:11.759
+established protocol of communication.
+
+00:05:11.759 --> 00:05:13.520
+how to communicate with the process to
+
+00:05:13.520 --> 00:05:16.000
+say that it's time for you to stop and
+
+00:05:16.000 --> 00:05:17.840
+we are going to follow these these these
+
+00:05:17.840 --> 00:05:20.000
+steps and then we are going to stop it.
+
+00:05:20.000 --> 00:05:21.759
+So you can imagine it like a
+
+00:05:21.759 --> 00:05:23.440
+conversation between your operating
+
+00:05:23.440 --> 00:05:25.919
+system and your application which is
+
+00:05:25.919 --> 00:05:28.160
+running inside a process in your
+
+00:05:28.160 --> 00:05:30.000
+operating system. To simplify it, your
+
+00:05:30.000 --> 00:05:32.320
+operating system sends a message in the
+
+00:05:32.320 --> 00:05:34.479
+conversation like hey it's time for you
+
+00:05:34.479 --> 00:05:37.600
+to stop and your application returns a
+
+00:05:37.600 --> 00:05:40.160
+message that okay give me a few minutes
+
+00:05:40.160 --> 00:05:42.639
+or give me a few seconds realistically
+
+00:05:42.639 --> 00:05:45.360
+speaking then I'll stop myself or you
+
+00:05:45.360 --> 00:05:47.440
+can stop me and of course this
+
+00:05:47.440 --> 00:05:48.880
+conversation does not happen through
+
+00:05:48.880 --> 00:05:51.919
+text we are talking about programs here
+
+00:05:51.919 --> 00:05:54.639
+so they don't understand text and this
+
+00:05:54.639 --> 00:05:56.639
+whole communication between your
+
+00:05:56.639 --> 00:06:00.080
+application and your operating system.
+
+00:06:00.080 --> 00:06:02.960
+This whole communication this happens
+
+00:06:02.960 --> 00:06:06.000
+through a concept called signals. Now
+
+00:06:06.000 --> 00:06:09.680
+signals are an important concept in Unix
+
+00:06:09.680 --> 00:06:11.840
+operating system. When I say Unix
+
+00:06:11.840 --> 00:06:15.280
+operating system, we mean all the Linux
+
+00:06:15.280 --> 00:06:16.560
+operating system whatever you're
+
+00:06:16.560 --> 00:06:19.840
+familiar with the Arch Linux, Ubuntu
+
+00:06:19.840 --> 00:06:23.600
+etc. and also Macs. Mac has also
+
+00:06:23.600 --> 00:06:26.240
+originated from a Unix core a Unix
+
+00:06:26.240 --> 00:06:28.800
+kernel and mostly when we are talking
+
+00:06:28.800 --> 00:06:32.479
+about servers we mean Linux only because
+
+00:06:32.479 --> 00:06:35.440
+99% of the time you'll see uh whenever
+
+00:06:35.440 --> 00:06:37.280
+we deploy our application in some kind
+
+00:06:37.280 --> 00:06:39.840
+of server some kind of cloud provider it
+
+00:06:39.840 --> 00:06:42.400
+usually selects a Linux operating system
+
+00:06:42.400 --> 00:06:44.319
+and deploys your application there
+
+00:06:44.319 --> 00:06:46.960
+you'll never see Windows except for some
+
+00:06:46.960 --> 00:06:48.720
+specialized use cases like Windows
+
+00:06:48.720 --> 00:06:52.240
+server etc mostly we use Linux based
+
+00:06:52.240 --> 00:06:53.919
+operating systems for deploying our
+
+00:06:53.919 --> 00:06:56.639
+servers. Now, Unix operating systems
+
+00:06:56.639 --> 00:06:59.199
+they have this concept called signals
+
+00:06:59.199 --> 00:07:01.919
+which is used for IPC. Again, if you are
+
+00:07:01.919 --> 00:07:03.919
+a computer science students, you'll know
+
+00:07:03.919 --> 00:07:05.759
+this term is called interprocess
+
+00:07:05.759 --> 00:07:07.520
+communication. Simply speaking, this is
+
+00:07:07.520 --> 00:07:10.000
+a technique using which two processes
+
+00:07:10.000 --> 00:07:13.199
+can communicate with each other with
+
+00:07:13.199 --> 00:07:15.360
+some established protocol which you
+
+00:07:15.360 --> 00:07:16.960
+don't have to worry about. Now, the way
+
+00:07:16.960 --> 00:07:19.120
+it works is you have your application
+
+00:07:19.120 --> 00:07:22.240
+here, right? It is running inside a
+
+00:07:22.240 --> 00:07:25.120
+process. This is a process. Your
+
+00:07:25.120 --> 00:07:26.639
+application is running inside a process
+
+00:07:26.639 --> 00:07:29.360
+and it registers some handlers. And what
+
+00:07:29.360 --> 00:07:31.520
+do we mean by handlers? Handlers are
+
+00:07:31.520 --> 00:07:33.440
+basically uh you can imagine some kind
+
+00:07:33.440 --> 00:07:36.240
+of code which waits and which is
+
+00:07:36.240 --> 00:07:38.639
+continuously running behind the scenes
+
+00:07:38.639 --> 00:07:42.720
+and it is waiting for a waiting for some
+
+00:07:42.720 --> 00:07:44.240
+kind of communication some kind of
+
+00:07:44.240 --> 00:07:47.360
+signal from your application for these
+
+00:07:47.360 --> 00:07:50.080
+signals right these operating system
+
+00:07:50.080 --> 00:07:52.720
+concepts of communicating between two
+
+00:07:52.720 --> 00:07:55.199
+processes these are called signals and
+
+00:07:55.199 --> 00:07:58.000
+your application registers creates some
+
+00:07:58.000 --> 00:08:00.560
+kind of handlers that detects
+
+00:08:00.560 --> 00:08:03.280
+Whenever these signals come and then it
+
+00:08:03.280 --> 00:08:05.199
+does something and we'll talk about what
+
+00:08:05.199 --> 00:08:08.400
+it does exactly and these handlers they
+
+00:08:08.400 --> 00:08:10.560
+basically say that they're basically
+
+00:08:10.560 --> 00:08:12.800
+telling to your operating system that
+
+00:08:12.800 --> 00:08:16.400
+when you want me to stop send me this
+
+00:08:16.400 --> 00:08:18.560
+specific message. Of course you cannot
+
+00:08:18.560 --> 00:08:20.800
+say that just stop. That does not work.
+
+00:08:20.800 --> 00:08:23.840
+It is text which is just human readable.
+
+00:08:23.840 --> 00:08:26.240
+So it has to be some kind of message.
+
+00:08:26.240 --> 00:08:28.000
+We'll talk about what kind of message it
+
+00:08:28.000 --> 00:08:30.400
+is. that your handlers your application
+
+00:08:30.400 --> 00:08:33.360
+using or through its handler saying that
+
+00:08:33.360 --> 00:08:36.719
+whenever you want me to stop you have to
+
+00:08:36.719 --> 00:08:39.519
+send me this specific message and I'll
+
+00:08:39.519 --> 00:08:41.680
+handle it appropriately. I'll handle
+
+00:08:41.680 --> 00:08:45.279
+I'll stop myself using predefined
+
+00:08:45.279 --> 00:08:48.080
+protocols using predefined steps. Let's
+
+00:08:48.080 --> 00:08:49.760
+talk about these signals. What do I
+
+00:08:49.760 --> 00:08:51.920
+mean? There are two major types of
+
+00:08:51.920 --> 00:08:55.360
+signals we'll talk about but one is sig
+
+00:08:55.360 --> 00:08:58.640
+term and the second one is sig kill this
+
+00:08:58.640 --> 00:09:01.279
+part this sig this basically means
+
+00:09:01.279 --> 00:09:03.760
+signal this also means signal and these
+
+00:09:03.760 --> 00:09:06.320
+are the commands you can say one is for
+
+00:09:06.320 --> 00:09:08.800
+termination one is for cl we'll soon
+
+00:09:08.800 --> 00:09:09.760
+talk about what is the difference
+
+00:09:09.760 --> 00:09:11.920
+between them now let's talk about the
+
+00:09:11.920 --> 00:09:14.320
+first one which is sig term now as I
+
+00:09:14.320 --> 00:09:16.880
+said sig the first part means obviously
+
+00:09:16.880 --> 00:09:18.880
+signal and the second part means
+
+00:09:18.880 --> 00:09:22.080
+terminate terminate Now sick term signal
+
+00:09:22.080 --> 00:09:24.080
+which means terminate. It is a polite
+
+00:09:24.080 --> 00:09:27.920
+way for your operating system to ask
+
+00:09:27.920 --> 00:09:30.240
+your application to shut down. It is not
+
+00:09:30.240 --> 00:09:32.800
+an extreme way. It is just a some kind
+
+00:09:32.800 --> 00:09:34.880
+of nudge. So imagine you are standing
+
+00:09:34.880 --> 00:09:37.519
+and someone just comes from behind and
+
+00:09:37.519 --> 00:09:40.480
+just pokes at your shoulder like hey you
+
+00:09:40.480 --> 00:09:43.200
+can imagine the sigtom signal something
+
+00:09:43.200 --> 00:09:46.240
+like that. It is a very gentle nudge and
+
+00:09:46.240 --> 00:09:48.320
+it means that whenever your operating
+
+00:09:48.320 --> 00:09:51.279
+system sends a s term signal to your
+
+00:09:51.279 --> 00:09:53.839
+application it means that hey excuse me
+
+00:09:53.839 --> 00:09:55.920
+could you please finish up and leave
+
+00:09:55.920 --> 00:09:58.640
+right it is a very gentle request and
+
+00:09:58.640 --> 00:10:00.880
+because of that your application your
+
+00:10:00.880 --> 00:10:04.399
+back end has an opportunity to complete
+
+00:10:04.399 --> 00:10:06.640
+whatever it is already doing right it it
+
+00:10:06.640 --> 00:10:08.959
+it does not have to leave that moment
+
+00:10:08.959 --> 00:10:11.200
+only it has some kind of window we'll
+
+00:10:11.200 --> 00:10:13.040
+talk about what kind of window it has
+
+00:10:13.040 --> 00:10:14.800
+some kind window a few seconds to
+
+00:10:14.800 --> 00:10:17.360
+complete whatever it is doing. Now what
+
+00:10:17.360 --> 00:10:19.760
+it might be doing? So since we are
+
+00:10:19.760 --> 00:10:22.399
+talking about back end an HTTP back end
+
+00:10:22.399 --> 00:10:25.839
+it might be processing some requests
+
+00:10:25.839 --> 00:10:27.600
+that is the primary thing your back end
+
+00:10:27.600 --> 00:10:30.800
+does your client your front end whatever
+
+00:10:30.800 --> 00:10:32.560
+your client have some kind of app some
+
+00:10:32.560 --> 00:10:34.560
+kind of web app some kind of chrome
+
+00:10:34.560 --> 00:10:36.800
+extension whatever your client is it
+
+00:10:36.800 --> 00:10:39.279
+sends HTTP requests to your back end and
+
+00:10:39.279 --> 00:10:40.959
+your back end processes those and
+
+00:10:40.959 --> 00:10:43.040
+returns some kind of response at a
+
+00:10:43.040 --> 00:10:45.440
+random point of time your back end is
+
+00:10:45.440 --> 00:10:47.920
+probably processing let's say 10 or 12
+
+00:10:47.920 --> 00:10:50.160
+requests And if your application is big
+
+00:10:50.160 --> 00:10:52.320
+enough, let's say it is processing
+
+00:10:52.320 --> 00:10:55.279
+around 500 or 600 requests concurrently
+
+00:10:55.279 --> 00:10:58.720
+at one point of time. So when it gets a
+
+00:10:58.720 --> 00:11:02.720
+sdum signal, it's time for it to finish
+
+00:11:02.720 --> 00:11:04.880
+processing those requests. Let's write
+
+00:11:04.880 --> 00:11:08.079
+it down whatever it does. First, finish
+
+00:11:08.079 --> 00:11:10.480
+existing requests. That's the first
+
+00:11:10.480 --> 00:11:14.079
+thing. Second, clean up resources. We'll
+
+00:11:14.079 --> 00:11:16.399
+talk about what does cleanup actually
+
+00:11:16.399 --> 00:11:19.040
+mean for your back end. And the third is
+
+00:11:19.040 --> 00:11:21.519
+exit. Now we'll talk about we'll go deep
+
+00:11:21.519 --> 00:11:24.640
+into one and two just a bit after we
+
+00:11:24.640 --> 00:11:28.399
+talk about both summ. But for now let's
+
+00:11:28.399 --> 00:11:31.040
+just keep it very high level. Now we
+
+00:11:31.040 --> 00:11:33.360
+already understood that sik term is a
+
+00:11:33.360 --> 00:11:35.200
+very gentle request from your operating
+
+00:11:35.200 --> 00:11:37.200
+system to your application to your back
+
+00:11:37.200 --> 00:11:39.120
+end to finish up whatever it is doing
+
+00:11:39.120 --> 00:11:40.880
+and clean up resources and leave
+
+00:11:40.880 --> 00:11:44.480
+gracefully. So who exactly uses this
+
+00:11:44.480 --> 00:11:46.399
+kind of signal? Now this signal is
+
+00:11:46.399 --> 00:11:49.360
+mostly used by deployment systems or
+
+00:11:49.360 --> 00:11:51.519
+process managers or orchestration
+
+00:11:51.519 --> 00:11:54.079
+platforms like Kubernetes etc. Basically
+
+00:11:54.079 --> 00:11:55.920
+any kind of system that you have
+
+00:11:55.920 --> 00:11:59.040
+established for managing your process.
+
+00:11:59.040 --> 00:12:01.279
+It can be a Kubernetes or something like
+
+00:12:01.279 --> 00:12:04.560
+systemd or or PM2 if you are familiar
+
+00:12:04.560 --> 00:12:07.360
+with PM2 process manager. So these
+
+00:12:07.360 --> 00:12:11.040
+things these systems these tools they
+
+00:12:11.040 --> 00:12:13.040
+use this signal which is sig term to
+
+00:12:13.040 --> 00:12:15.839
+properly let your application finish
+
+00:12:15.839 --> 00:12:17.440
+whatever it is doing and clean up and
+
+00:12:17.440 --> 00:12:20.800
+leave gracefully. Second I forgot about
+
+00:12:20.800 --> 00:12:24.480
+another important signal which is sig
+
+00:12:24.480 --> 00:12:27.279
+int. We have the kind of signal which is
+
+00:12:27.279 --> 00:12:30.320
+second as I said the first part this is
+
+00:12:30.320 --> 00:12:34.240
+called signal and this is for this case
+
+00:12:34.240 --> 00:12:37.360
+is an interrupt an interrupt. Now when
+
+00:12:37.360 --> 00:12:39.680
+does this happen? If you are a developer
+
+00:12:39.680 --> 00:12:42.399
+you probably already using this which is
+
+00:12:42.399 --> 00:12:45.279
+the most famous use case of this signal
+
+00:12:45.279 --> 00:12:48.399
+is control + c. If you have worked with
+
+00:12:48.399 --> 00:12:50.000
+any kind of command line applications,
+
+00:12:50.000 --> 00:12:52.320
+any kind of terminal based applications
+
+00:12:52.320 --> 00:12:54.639
+then you have most probably used this uh
+
+00:12:54.639 --> 00:12:56.240
+some kind of process is running some
+
+00:12:56.240 --> 00:12:58.000
+kind of task is running and if you want
+
+00:12:58.000 --> 00:13:00.800
+to abruptly close it at that moment you
+
+00:13:00.800 --> 00:13:03.040
+can press Ctrl C in your keyboard and
+
+00:13:03.040 --> 00:13:05.519
+that process is instantly stopped. Say
+
+00:13:05.519 --> 00:13:08.880
+for example here I am running a back end
+
+00:13:08.880 --> 00:13:11.200
+a backend process in my local of course
+
+00:13:11.200 --> 00:13:14.000
+it is a go based back end and this is
+
+00:13:14.000 --> 00:13:16.079
+currently running it is ready to accept
+
+00:13:16.079 --> 00:13:18.320
+request and it is serving any kind of
+
+00:13:18.320 --> 00:13:20.160
+client that is sending request to it now
+
+00:13:20.160 --> 00:13:23.120
+if I want to close it what do I do I
+
+00:13:23.120 --> 00:13:26.000
+just press control and c in my keyboard
+
+00:13:26.000 --> 00:13:28.560
+and here you can see that we have of
+
+00:13:28.560 --> 00:13:30.480
+course implemented graceful shutdown for
+
+00:13:30.480 --> 00:13:31.680
+this application that's why we are
+
+00:13:31.680 --> 00:13:34.560
+logging whatever is happening in our app
+
+00:13:34.560 --> 00:13:37.040
+but For now, let's focus on this part
+
+00:13:37.040 --> 00:13:40.240
+where it says that a signal has been
+
+00:13:40.240 --> 00:13:42.800
+received and the signal type is an
+
+00:13:42.800 --> 00:13:45.600
+interrupt signal. As we saw, this
+
+00:13:45.600 --> 00:13:49.839
+requires a user a developer to press
+
+00:13:49.839 --> 00:13:53.120
+some key in this case control C using a
+
+00:13:53.120 --> 00:13:55.839
+keyboard. This is mostly used during
+
+00:13:55.839 --> 00:13:57.839
+development environments. We as
+
+00:13:57.839 --> 00:13:59.920
+developers mostly use it process to
+
+00:13:59.920 --> 00:14:01.600
+process communication. when process to
+
+00:14:01.600 --> 00:14:04.000
+process communication is happening they
+
+00:14:04.000 --> 00:14:06.560
+normally don't use it since a sig
+
+00:14:06.560 --> 00:14:09.040
+interrupt based signal uh requires some
+
+00:14:09.040 --> 00:14:11.360
+kind of key press control C. So it is
+
+00:14:11.360 --> 00:14:15.279
+also called a user initiated shutdown
+
+00:14:15.279 --> 00:14:17.680
+and in pretty much all the cases you
+
+00:14:17.680 --> 00:14:21.680
+want to handle the signal sig int the
+
+00:14:21.680 --> 00:14:24.079
+same way you are handling sig turn. If
+
+00:14:24.079 --> 00:14:25.760
+you think about it, it makes sense. It
+
+00:14:25.760 --> 00:14:27.920
+does not matter whether your process,
+
+00:14:27.920 --> 00:14:29.519
+whether your back end is running in a
+
+00:14:29.519 --> 00:14:31.600
+development environment in your local
+
+00:14:31.600 --> 00:14:34.639
+and you want to stop it using Ctrl C
+
+00:14:34.639 --> 00:14:37.920
+versus if it is running in your cloud
+
+00:14:37.920 --> 00:14:40.000
+provider in let's say it is running
+
+00:14:40.000 --> 00:14:43.680
+inside an AWS EC2 instance and you are
+
+00:14:43.680 --> 00:14:46.880
+using a process manager called PM2 is a
+
+00:14:46.880 --> 00:14:48.720
+process manager and you have deployed
+
+00:14:48.720 --> 00:14:52.639
+your back end in a EC2 instance. So when
+
+00:14:52.639 --> 00:14:55.519
+there is time to stop your application,
+
+00:14:55.519 --> 00:14:58.160
+you'll be using PM2 in some kind of
+
+00:14:58.160 --> 00:15:01.120
+programmatic way or manually. And PM2
+
+00:15:01.120 --> 00:15:02.720
+will send a signal to your back end
+
+00:15:02.720 --> 00:15:04.880
+which will be SIG term signal. As I
+
+00:15:04.880 --> 00:15:07.120
+said, sig int signal will be used by
+
+00:15:07.120 --> 00:15:08.959
+developers because it requires a key
+
+00:15:08.959 --> 00:15:12.079
+press. Sig term signal will be used by
+
+00:15:12.079 --> 00:15:14.720
+programs. In both these cases, we will
+
+00:15:14.720 --> 00:15:17.680
+want to handle our shutdown process the
+
+00:15:17.680 --> 00:15:20.079
+same way. It does not really matter if a
+
+00:15:20.079 --> 00:15:22.720
+human is initiating it or a program is
+
+00:15:22.720 --> 00:15:24.959
+initiating it. The what matters is the
+
+00:15:24.959 --> 00:15:27.199
+intention we want to shut down. So we
+
+00:15:27.199 --> 00:15:29.360
+want to shut down in a clean way, a
+
+00:15:29.360 --> 00:15:31.680
+graceful way. Now let's talk about the
+
+00:15:31.680 --> 00:15:34.880
+final thing which is let's write it in
+
+00:15:34.880 --> 00:15:37.760
+red since it is a kill signal which is
+
+00:15:37.760 --> 00:15:40.720
+sig kill. As I said the first part means
+
+00:15:40.720 --> 00:15:42.720
+signal and the second part is the actual
+
+00:15:42.720 --> 00:15:45.519
+command which is a kill command and it
+
+00:15:45.519 --> 00:15:48.160
+is exactly as it sounds like we want to
+
+00:15:48.160 --> 00:15:50.079
+instantly kill the application. The
+
+00:15:50.079 --> 00:15:52.160
+interesting thing about this signal is
+
+00:15:52.160 --> 00:15:55.600
+this cannot be caught or it cannot also
+
+00:15:55.600 --> 00:15:57.839
+be ignored which means that in our
+
+00:15:57.839 --> 00:16:00.480
+application we cannot register some kind
+
+00:16:00.480 --> 00:16:03.440
+of handler and those handlers will be
+
+00:16:03.440 --> 00:16:05.440
+able to do some kind of tasks. they will
+
+00:16:05.440 --> 00:16:08.160
+be able to do some kind of cleanup etc
+
+00:16:08.160 --> 00:16:11.279
+etc when they receive s kill signal that
+
+00:16:11.279 --> 00:16:13.440
+will not happen because this particular
+
+00:16:13.440 --> 00:16:16.880
+kind of signal it cannot be detected by
+
+00:16:16.880 --> 00:16:19.199
+our application our application is not
+
+00:16:19.199 --> 00:16:21.519
+given that kind of permission right that
+
+00:16:21.519 --> 00:16:25.199
+kind of capability or also it cannot be
+
+00:16:25.199 --> 00:16:27.600
+ignored which means that you cannot say
+
+00:16:27.600 --> 00:16:29.519
+since I was not able to detect it which
+
+00:16:29.519 --> 00:16:31.600
+basically means that I'll just ignore it
+
+00:16:31.600 --> 00:16:33.759
+we don't have to really stop that also
+
+00:16:33.759 --> 00:16:36.240
+does not happen. So if your application
+
+00:16:36.240 --> 00:16:40.720
+is sent a kill signal, it will not be
+
+00:16:40.720 --> 00:16:43.600
+able to detect it and it has to stop at
+
+00:16:43.600 --> 00:16:46.160
+that particular moment. Nothing else
+
+00:16:46.160 --> 00:16:48.560
+happens. It just stops. That's why it is
+
+00:16:48.560 --> 00:16:50.399
+called a kill signal. You can imagine it
+
+00:16:50.399 --> 00:16:52.959
+as a nuclear option. This is the
+
+00:16:52.959 --> 00:16:55.600
+equivalent of instead of doing this,
+
+00:16:55.600 --> 00:16:59.040
+clicking on your system icon and
+
+00:16:59.040 --> 00:17:01.120
+clicking on shutdown, you what you do,
+
+00:17:01.120 --> 00:17:03.519
+you just go to your power plug and you
+
+00:17:03.519 --> 00:17:06.240
+just pull the plug. That's it. Your
+
+00:17:06.240 --> 00:17:08.959
+computer just dies. That is exactly how
+
+00:17:08.959 --> 00:17:12.079
+signal works. And this is why graceful
+
+00:17:12.079 --> 00:17:14.880
+shutdown is an important concept. If you
+
+00:17:14.880 --> 00:17:18.480
+don't respond, if you don't respect the
+
+00:17:18.480 --> 00:17:20.799
+polite signals and what do I mean by
+
+00:17:20.799 --> 00:17:23.760
+polite signals? Sit term and sing int.
+
+00:17:23.760 --> 00:17:25.679
+These are the polite signals which let
+
+00:17:25.679 --> 00:17:28.000
+you to finish whatever you are doing
+
+00:17:28.000 --> 00:17:30.000
+which let you to clean up and which let
+
+00:17:30.000 --> 00:17:31.919
+you to gracefully exit. If you don't
+
+00:17:31.919 --> 00:17:34.240
+respect those signals then eventually of
+
+00:17:34.240 --> 00:17:36.240
+course you will receive a kill signal.
+
+00:17:36.240 --> 00:17:38.400
+So you will have to stop and you don't
+
+00:17:38.400 --> 00:17:40.799
+even get the opportunity to clean up
+
+00:17:40.799 --> 00:17:44.160
+after yourself. Now that we have a very
+
+00:17:44.160 --> 00:17:46.240
+high level idea about uh three different
+
+00:17:46.240 --> 00:17:48.720
+kinds of signals the polite signals, the
+
+00:17:48.720 --> 00:17:50.880
+impolite signals and what exactly
+
+00:17:50.880 --> 00:17:53.760
+happens. Let's talk about two important
+
+00:17:53.760 --> 00:17:55.840
+things here that we briefly talked
+
+00:17:55.840 --> 00:17:59.120
+about. The first one is what does it
+
+00:17:59.120 --> 00:18:01.919
+mean by finishing existing requests and
+
+00:18:01.919 --> 00:18:03.520
+what does it mean by cleaning up
+
+00:18:03.520 --> 00:18:05.440
+resources. Right? These are the two
+
+00:18:05.440 --> 00:18:07.360
+important steps which happens during a
+
+00:18:07.360 --> 00:18:09.440
+graceful shutdown process. The first
+
+00:18:09.440 --> 00:18:11.360
+important part of a graceful shutdown
+
+00:18:11.360 --> 00:18:13.840
+which is stopping on the-fly request.
+
+00:18:13.840 --> 00:18:16.160
+What do we mean by on the-fly requests?
+
+00:18:16.160 --> 00:18:19.039
+Your HTTP server your back end it is
+
+00:18:19.039 --> 00:18:22.160
+able to cater to or it is able to
+
+00:18:22.160 --> 00:18:24.960
+process multiple requests at the same
+
+00:18:24.960 --> 00:18:28.720
+time or concurrently basically. So when
+
+00:18:28.720 --> 00:18:31.280
+it is time to stop your back end, when
+
+00:18:31.280 --> 00:18:33.840
+it is time to stop your server, at that
+
+00:18:33.840 --> 00:18:36.640
+point it is possible that your back end
+
+00:18:36.640 --> 00:18:38.480
+is already processing a couple of
+
+00:18:38.480 --> 00:18:41.520
+requests. Now it can be 10, 12 or it can
+
+00:18:41.520 --> 00:18:43.200
+be hundreds or it can be thousands
+
+00:18:43.200 --> 00:18:45.360
+depending on the scale of your server.
+
+00:18:45.360 --> 00:18:47.679
+And that's what you mean by on the-ly
+
+00:18:47.679 --> 00:18:50.000
+requests. The requests which are already
+
+00:18:50.000 --> 00:18:52.559
+getting processed by your server at a
+
+00:18:52.559 --> 00:18:54.400
+particular time. Now to understand this,
+
+00:18:54.400 --> 00:18:56.960
+you can imagine a restaurant. Let's say
+
+00:18:56.960 --> 00:18:59.919
+you have gone to a restaurant with your
+
+00:18:59.919 --> 00:19:01.440
+friends and for some reason the
+
+00:19:01.440 --> 00:19:03.440
+restaurant has to close whether it is
+
+00:19:03.440 --> 00:19:05.520
+time for it to close it is the closing
+
+00:19:05.520 --> 00:19:08.080
+time let's say something like 10:30 11
+
+00:19:08.080 --> 00:19:10.480
+in the night or some other reason but
+
+00:19:10.480 --> 00:19:12.320
+the point is the restaurant has to close
+
+00:19:12.320 --> 00:19:14.799
+what exactly happens the the restaurant
+
+00:19:14.799 --> 00:19:17.520
+owners they cannot just come up and turn
+
+00:19:17.520 --> 00:19:19.360
+all the lights off and they cannot just
+
+00:19:19.360 --> 00:19:20.720
+throw you out of the restaurant right
+
+00:19:20.720 --> 00:19:23.679
+not a good idea instead what happens the
+
+00:19:23.679 --> 00:19:26.720
+restaurant owners they will Ask someone
+
+00:19:26.720 --> 00:19:30.400
+at the reception or at the gate to stop
+
+00:19:30.400 --> 00:19:32.720
+allowing new customers, right? Stop
+
+00:19:32.720 --> 00:19:35.200
+allowing new people to get into the
+
+00:19:35.200 --> 00:19:37.039
+restaurant first. That's the first step
+
+00:19:37.039 --> 00:19:38.880
+that happens. You don't want new
+
+00:19:38.880 --> 00:19:40.480
+customers that you have to deal with
+
+00:19:40.480 --> 00:19:42.640
+that you have to say no to. First thing
+
+00:19:42.640 --> 00:19:44.480
+that you have to take care of. Second
+
+00:19:44.480 --> 00:19:47.760
+thing is they will announce to all the
+
+00:19:47.760 --> 00:19:50.559
+existing customers, all the existing uh
+
+00:19:50.559 --> 00:19:52.320
+people in the restaurant who are already
+
+00:19:52.320 --> 00:19:54.160
+having their meal. They'll announce to
+
+00:19:54.160 --> 00:19:56.559
+them that it is time for us to close up.
+
+00:19:56.559 --> 00:19:58.960
+You have let's say 15 minutes, 20
+
+00:19:58.960 --> 00:20:01.440
+minutes so that you can finish your
+
+00:20:01.440 --> 00:20:04.240
+meal. Take your time. 15 20 minutes
+
+00:20:04.240 --> 00:20:06.160
+should be more than enough to finish
+
+00:20:06.160 --> 00:20:08.880
+whatever you're having and then please
+
+00:20:08.880 --> 00:20:10.720
+leave the restaurant, pay your bills, of
+
+00:20:10.720 --> 00:20:14.000
+course, pay your bills and pay your tips
+
+00:20:14.000 --> 00:20:16.559
+and leave the restaurant. That's exactly
+
+00:20:16.559 --> 00:20:19.440
+how it plays out in this situation. Now
+
+00:20:19.440 --> 00:20:22.320
+imagine the same situation for our back
+
+00:20:22.320 --> 00:20:25.280
+end for our application and we call that
+
+00:20:25.280 --> 00:20:27.600
+process as connection draining which
+
+00:20:27.600 --> 00:20:30.159
+means that when your application
+
+00:20:30.159 --> 00:20:33.120
+receives a shutdown signal. Now it can
+
+00:20:33.120 --> 00:20:35.840
+be sig term sent from some kind of
+
+00:20:35.840 --> 00:20:39.840
+process or it can be a sig int sent from
+
+00:20:39.840 --> 00:20:43.200
+a control c based process from some kind
+
+00:20:43.200 --> 00:20:45.440
+of developer. Right? The first thing
+
+00:20:45.440 --> 00:20:49.200
+that it has to do is stop accepting new
+
+00:20:49.200 --> 00:20:51.520
+connections. As I said, the first thing
+
+00:20:51.520 --> 00:20:54.080
+that you have to do is stop letting new
+
+00:20:54.080 --> 00:20:55.840
+customers get into the restaurant. Same
+
+00:20:55.840 --> 00:20:58.159
+way, the first thing your application
+
+00:20:58.159 --> 00:21:00.000
+has to do is stop accepting new
+
+00:21:00.000 --> 00:21:02.000
+connections, which makes the whole
+
+00:21:02.000 --> 00:21:03.919
+situations more messy, more difficult to
+
+00:21:03.919 --> 00:21:06.640
+deal with. That's the first thing. stop
+
+00:21:06.640 --> 00:21:09.039
+accepting new connections, new requests
+
+00:21:09.039 --> 00:21:11.679
+from any kind of client so that we can
+
+00:21:11.679 --> 00:21:13.440
+deal with the existing connections, the
+
+00:21:13.440 --> 00:21:15.679
+existing requests that are already being
+
+00:21:15.679 --> 00:21:18.159
+processed by our server and we let them
+
+00:21:18.159 --> 00:21:20.480
+finish as soon as possible. Now the
+
+00:21:20.480 --> 00:21:23.440
+implementation of connection draining
+
+00:21:23.440 --> 00:21:25.760
+this will obviously be different
+
+00:21:25.760 --> 00:21:28.080
+depending on the architecture of the
+
+00:21:28.080 --> 00:21:30.240
+application that we're dealing with. So
+
+00:21:30.240 --> 00:21:33.360
+for example for HTTP servers for our
+
+00:21:33.360 --> 00:21:35.760
+back end the core back end the HTTP back
+
+00:21:35.760 --> 00:21:38.159
+end this will mean that it has to stop
+
+00:21:38.159 --> 00:21:41.200
+accepting new HTTP requests from any
+
+00:21:41.200 --> 00:21:44.240
+kind of client and allow inflight
+
+00:21:44.240 --> 00:21:46.480
+requests on the fly requests the
+
+00:21:46.480 --> 00:21:49.440
+existing requests to finish to complete.
+
+00:21:49.440 --> 00:21:51.360
+The same way if we are talking about a
+
+00:21:51.360 --> 00:21:53.200
+database application now as we have
+
+00:21:53.200 --> 00:21:55.360
+already discussed in the previous videos
+
+00:21:55.360 --> 00:21:58.159
+database is also a backend it can be
+
+00:21:58.159 --> 00:22:00.640
+imagined as a back end. It is a back end
+
+00:22:00.640 --> 00:22:03.280
+just not in the sense that we talk about
+
+00:22:03.280 --> 00:22:04.880
+when we are talking about an HTTP back
+
+00:22:04.880 --> 00:22:07.600
+end but it is still a back end. It is it
+
+00:22:07.600 --> 00:22:10.159
+is still an application. Now for a
+
+00:22:10.159 --> 00:22:12.720
+database based application what it has
+
+00:22:12.720 --> 00:22:15.600
+to do it has to finish all the existing
+
+00:22:15.600 --> 00:22:18.000
+queries or all the existing transactions
+
+00:22:18.000 --> 00:22:20.159
+and it has to stop taking new
+
+00:22:20.159 --> 00:22:22.240
+transaction or taking uh new queries
+
+00:22:22.240 --> 00:22:25.039
+into execution before it closes the
+
+00:22:25.039 --> 00:22:28.480
+connection. Same way for a websocket
+
+00:22:28.480 --> 00:22:32.240
+based connections it has to first notify
+
+00:22:32.240 --> 00:22:35.039
+the clients that it is closing then
+
+00:22:35.039 --> 00:22:36.960
+close the socket. It cannot just close
+
+00:22:36.960 --> 00:22:39.600
+the socket abruptly. So depending on the
+
+00:22:39.600 --> 00:22:41.760
+application architecture HTTP back end
+
+00:22:41.760 --> 00:22:44.640
+database websocket the the technical
+
+00:22:44.640 --> 00:22:47.200
+steps of implementing graceful shutdown
+
+00:22:47.200 --> 00:22:49.760
+will be different but the highle idea is
+
+00:22:49.760 --> 00:22:51.919
+the same. Stop accepting new
+
+00:22:51.919 --> 00:22:53.600
+connections. Stop accepting new
+
+00:22:53.600 --> 00:22:56.000
+requests. finish the existing ones and
+
+00:22:56.000 --> 00:22:57.840
+then close the connection. Three-step
+
+00:22:57.840 --> 00:23:00.559
+process. Now, the problem here is the
+
+00:23:00.559 --> 00:23:02.559
+challenge with connection draining is
+
+00:23:02.559 --> 00:23:05.200
+the timing of it because you want to
+
+00:23:05.200 --> 00:23:08.080
+give the existing connections enough
+
+00:23:08.080 --> 00:23:10.880
+time to complete their work but you
+
+00:23:10.880 --> 00:23:13.520
+cannot really wait as long as they need.
+
+00:23:13.520 --> 00:23:15.919
+There should be some kind of limit. So
+
+00:23:15.919 --> 00:23:18.640
+most production systems, most backend
+
+00:23:18.640 --> 00:23:20.880
+systems, they will implement some kind
+
+00:23:20.880 --> 00:23:23.679
+of timeout mechanism will have some kind
+
+00:23:23.679 --> 00:23:26.799
+of timeout. For example, 30 seconds or
+
+00:23:26.799 --> 00:23:28.880
+let's say 60 seconds. It depends on you.
+
+00:23:28.880 --> 00:23:31.360
+Mostly the common thing is 30 seconds.
+
+00:23:31.360 --> 00:23:33.520
+And this will be the maximum duration
+
+00:23:33.520 --> 00:23:35.600
+your system will wait for you. After
+
+00:23:35.600 --> 00:23:38.320
+that, we'll just stop, right? We'll give
+
+00:23:38.320 --> 00:23:40.480
+you 30 seconds to finish whatever
+
+00:23:40.480 --> 00:23:41.919
+requests that you are processing. And
+
+00:23:41.919 --> 00:23:43.600
+most of the time, it is fine if you're
+
+00:23:43.600 --> 00:23:45.360
+not accepting new requests. If you're
+
+00:23:45.360 --> 00:23:47.360
+not accepting new connections, then 30
+
+00:23:47.360 --> 00:23:49.360
+seconds should be more than enough to
+
+00:23:49.360 --> 00:23:52.240
+finish up all the existing requests. But
+
+00:23:52.240 --> 00:23:54.240
+if for some reason for some kind of
+
+00:23:54.240 --> 00:23:56.480
+blocking operation, you cannot finish
+
+00:23:56.480 --> 00:23:58.320
+within this window, then we'll be
+
+00:23:58.320 --> 00:24:01.039
+forcefully stopped. We do have a backup
+
+00:24:01.039 --> 00:24:03.520
+plan. We cannot just wait for our system
+
+00:24:03.520 --> 00:24:05.520
+for our back end to process all the
+
+00:24:05.520 --> 00:24:07.360
+requests and by taking as long as it
+
+00:24:07.360 --> 00:24:09.360
+needs, right? We cannot let that happen.
+
+00:24:09.360 --> 00:24:11.120
+There has to be some kind of limit and
+
+00:24:11.120 --> 00:24:14.400
+the timeout is that hard limit. you have
+
+00:24:14.400 --> 00:24:16.880
+exactly this amount of time to finish
+
+00:24:16.880 --> 00:24:18.400
+whatever you are doing. Now choosing
+
+00:24:18.400 --> 00:24:21.279
+this timeout also creates a very
+
+00:24:21.279 --> 00:24:24.880
+interesting design consideration because
+
+00:24:24.880 --> 00:24:27.440
+the question is how long exactly should
+
+00:24:27.440 --> 00:24:30.320
+you wait. If it is too short then you
+
+00:24:30.320 --> 00:24:33.200
+risk interrupting actual legitimate
+
+00:24:33.200 --> 00:24:36.320
+operations. But if it is too long your
+
+00:24:36.320 --> 00:24:39.120
+whole shutdown process it becomes very
+
+00:24:39.120 --> 00:24:43.120
+sluggish and it it eventually impacts
+
+00:24:43.120 --> 00:24:45.279
+your deployment speed your system
+
+00:24:45.279 --> 00:24:48.480
+responsiveness. So the time the amount
+
+00:24:48.480 --> 00:24:51.760
+of timeout it depends on your
+
+00:24:51.760 --> 00:24:54.480
+application's typical request duration
+
+00:24:54.480 --> 00:24:56.960
+and your operational requirements. So
+
+00:24:56.960 --> 00:24:59.200
+this is not a hard and fast rule 30
+
+00:24:59.200 --> 00:25:01.120
+seconds 60 seconds you have to
+
+00:25:01.120 --> 00:25:03.120
+understand your systems the kind of
+
+00:25:03.120 --> 00:25:05.279
+requests that you are processing if it
+
+00:25:05.279 --> 00:25:07.120
+is normal if you are talking about
+
+00:25:07.120 --> 00:25:09.039
+traditional normal back end then 30
+
+00:25:09.039 --> 00:25:10.960
+seconds should be more than enough but
+
+00:25:10.960 --> 00:25:14.000
+we are talking about websockets or if we
+
+00:25:14.000 --> 00:25:15.679
+are talking about other more complicated
+
+00:25:15.679 --> 00:25:17.760
+architectures then you have to
+
+00:25:17.760 --> 00:25:20.400
+understand your system and decide a
+
+00:25:20.400 --> 00:25:23.520
+timeout which suits you and your system
+
+00:25:23.520 --> 00:25:25.360
+accordingly. This whole connection
+
+00:25:25.360 --> 00:25:27.200
+training also requires some kind of
+
+00:25:27.200 --> 00:25:29.440
+coordination between your load balancers
+
+00:25:29.440 --> 00:25:31.760
+and your service discovery systems which
+
+00:25:31.760 --> 00:25:34.320
+means that it also has to work with your
+
+00:25:34.320 --> 00:25:36.880
+health check systems and registering and
+
+00:25:36.880 --> 00:25:38.320
+dregistering with your service
+
+00:25:38.320 --> 00:25:40.080
+discovery. Now these are a little
+
+00:25:40.080 --> 00:25:41.679
+advanced stuff. Service discovery
+
+00:25:41.679 --> 00:25:43.200
+basically means that if you have
+
+00:25:43.200 --> 00:25:46.240
+deployed a set of applications let's say
+
+00:25:46.240 --> 00:25:48.880
+your backend your database your elastic
+
+00:25:48.880 --> 00:25:51.200
+search instance after deployment how
+
+00:25:51.200 --> 00:25:52.880
+they connect with each other how they
+
+00:25:52.880 --> 00:25:55.760
+communicate with each other this part of
+
+00:25:55.760 --> 00:25:58.480
+the workflow is the responsibility of
+
+00:25:58.480 --> 00:26:00.640
+your service discovery tool service
+
+00:26:00.640 --> 00:26:03.600
+discovery mechanism anyway moving on the
+
+00:26:03.600 --> 00:26:05.440
+second thing that we talked about is
+
+00:26:05.440 --> 00:26:09.039
+cleanup or resource cleanup if you are
+
+00:26:09.039 --> 00:26:11.279
+working on your desk You have a working
+
+00:26:11.279 --> 00:26:13.600
+area and it is time for you to leave the
+
+00:26:13.600 --> 00:26:15.120
+house or it is time for you to go to
+
+00:26:15.120 --> 00:26:17.919
+sleep. Before you leave your desk, you
+
+00:26:17.919 --> 00:26:19.760
+do some kind of clean up, right? If you
+
+00:26:19.760 --> 00:26:21.279
+have been having your coffee, you take
+
+00:26:21.279 --> 00:26:24.000
+out the cup and put it in the sink or if
+
+00:26:24.000 --> 00:26:26.640
+you manage some of our cables, etc.,
+
+00:26:26.640 --> 00:26:29.039
+etc., like we all have some kind of tiny
+
+00:26:29.039 --> 00:26:31.440
+cleanup stuff before we leave our desks.
+
+00:26:31.440 --> 00:26:34.000
+Same in the context of our backend
+
+00:26:34.000 --> 00:26:36.240
+application. When we say resources, it
+
+00:26:36.240 --> 00:26:39.679
+means that things like file handles or
+
+00:26:39.679 --> 00:26:41.600
+network connections or database
+
+00:26:41.600 --> 00:26:44.080
+connections or temporary files or caches
+
+00:26:44.080 --> 00:26:48.000
+or any other system resources that the
+
+00:26:48.000 --> 00:26:50.880
+application had acquired during its
+
+00:26:50.880 --> 00:26:53.520
+execution, it has to let go of those.
+
+00:26:53.520 --> 00:26:55.600
+For example, uh when your application
+
+00:26:55.600 --> 00:26:56.799
+was running, when your back end was
+
+00:26:56.799 --> 00:26:59.200
+running, you tried to access a
+
+00:26:59.200 --> 00:27:01.520
+particular location in your file system.
+
+00:27:01.520 --> 00:27:04.080
+And the way file system access works
+
+00:27:04.080 --> 00:27:06.880
+with back end with programs is you have
+
+00:27:06.880 --> 00:27:08.880
+to send a signal to your operating
+
+00:27:08.880 --> 00:27:11.840
+system. It provides you a handle to that
+
+00:27:11.840 --> 00:27:14.400
+file. There is a protocol the way a
+
+00:27:14.400 --> 00:27:16.799
+process a backend application can access
+
+00:27:16.799 --> 00:27:19.200
+the underlying file system. But speaking
+
+00:27:19.200 --> 00:27:21.360
+at a very high level, you get a kind of
+
+00:27:21.360 --> 00:27:24.000
+handle to your file system which you
+
+00:27:24.000 --> 00:27:26.000
+have to let go which you have to clean
+
+00:27:26.000 --> 00:27:28.799
+up at some point otherwise that handle
+
+00:27:28.799 --> 00:27:31.200
+will keep running and you will acquire
+
+00:27:31.200 --> 00:27:33.120
+more and more and more memory which
+
+00:27:33.120 --> 00:27:35.279
+basically means that you'll keep eating
+
+00:27:35.279 --> 00:27:37.600
+your RAM random access memory and at
+
+00:27:37.600 --> 00:27:40.000
+some point you will run out of it.
+
+00:27:40.000 --> 00:27:42.799
+Right? So cleaning up after your file
+
+00:27:42.799 --> 00:27:45.600
+handles is important. But the most
+
+00:27:45.600 --> 00:27:48.480
+common kind of resource cleanup that
+
+00:27:48.480 --> 00:27:50.960
+we'll see is cleaning up after a network
+
+00:27:50.960 --> 00:27:53.679
+connections. The our operating system or
+
+00:27:53.679 --> 00:27:57.440
+OS which is the mediator. Let's say you
+
+00:27:57.440 --> 00:28:00.559
+have your application here or your back
+
+00:28:00.559 --> 00:28:04.159
+end here and this is the internet. You
+
+00:28:04.159 --> 00:28:06.080
+receive all kind of requests but all the
+
+00:28:06.080 --> 00:28:08.000
+requests they go through your operating
+
+00:28:08.000 --> 00:28:10.000
+system before it reaches your
+
+00:28:10.000 --> 00:28:12.320
+application. Your operating system which
+
+00:28:12.320 --> 00:28:15.440
+is the actual driver which receives all
+
+00:28:15.440 --> 00:28:17.120
+the requests from your network card and
+
+00:28:17.120 --> 00:28:20.240
+provides you right. So obviously it it
+
+00:28:20.240 --> 00:28:21.919
+will have all the knowledge about all
+
+00:28:21.919 --> 00:28:23.600
+the network connections that you have
+
+00:28:23.600 --> 00:28:25.919
+and typically operating systems they
+
+00:28:25.919 --> 00:28:29.039
+limit the number of file handles as I
+
+00:28:29.039 --> 00:28:31.440
+already said and also network
+
+00:28:31.440 --> 00:28:33.679
+connections a particular process can
+
+00:28:33.679 --> 00:28:35.600
+have open simultaneously. The same way
+
+00:28:35.600 --> 00:28:38.399
+if you don't clean up your file handles
+
+00:28:38.399 --> 00:28:40.640
+you will run out of memory. The same way
+
+00:28:40.640 --> 00:28:42.799
+network connections also if you don't
+
+00:28:42.799 --> 00:28:45.120
+give up a network connection after
+
+00:28:45.120 --> 00:28:47.600
+dealing with it then eventually you will
+
+00:28:47.600 --> 00:28:49.679
+run out of memory or you will face some
+
+00:28:49.679 --> 00:28:51.760
+kind of performance issues. If we are
+
+00:28:51.760 --> 00:28:53.520
+talking about database connections
+
+00:28:53.520 --> 00:28:55.679
+before your application shuts down or
+
+00:28:55.679 --> 00:28:58.799
+before your backend process is shut down
+
+00:28:58.799 --> 00:29:01.120
+the database transactions that your
+
+00:29:01.120 --> 00:29:03.200
+backend was dealing with they either
+
+00:29:03.200 --> 00:29:05.840
+have to be committed or rolled back
+
+00:29:05.840 --> 00:29:07.840
+explicitly by your application. If you
+
+00:29:07.840 --> 00:29:11.120
+don't then those transactions might get
+
+00:29:11.120 --> 00:29:13.919
+into an inconsistent state which might
+
+00:29:13.919 --> 00:29:16.399
+lead to things like deadlocks or data
+
+00:29:16.399 --> 00:29:18.480
+corruption and all different kinds of
+
+00:29:18.480 --> 00:29:20.640
+issues. Right? These these are things
+
+00:29:20.640 --> 00:29:22.159
+that we mean when we say resource
+
+00:29:22.159 --> 00:29:24.000
+cleanup file handles, database
+
+00:29:24.000 --> 00:29:26.159
+connections, network connections etc.
+
+00:29:26.159 --> 00:29:28.880
+And one thing to keep in mind is when we
+
+00:29:28.880 --> 00:29:31.760
+are cleaning up after our resources in
+
+00:29:31.760 --> 00:29:35.120
+our whole graceful shutdown workflow, we
+
+00:29:35.120 --> 00:29:37.600
+want to clean up resources in the
+
+00:29:37.600 --> 00:29:40.559
+reverse order of the way we acquired
+
+00:29:40.559 --> 00:29:43.760
+them. So let's say here you established
+
+00:29:43.760 --> 00:29:45.200
+a radius connection, then you
+
+00:29:45.200 --> 00:29:47.360
+established your DB connection and
+
+00:29:47.360 --> 00:29:50.080
+whatever. So when you are giving up your
+
+00:29:50.080 --> 00:29:52.000
+resources, you should go the reverse
+
+00:29:52.000 --> 00:29:54.720
+order. And why do we need to do this? So
+
+00:29:54.720 --> 00:29:56.960
+that we can prevent situations where we
+
+00:29:56.960 --> 00:29:59.600
+are not cleaning up a resource. We are
+
+00:29:59.600 --> 00:30:01.520
+not cleaning up an operation which
+
+00:30:01.520 --> 00:30:03.360
+depends on the previous operation.
+
+00:30:03.360 --> 00:30:05.760
+Right? That's the reason we clean up the
+
+00:30:05.760 --> 00:30:08.159
+resources in the reverse order of the
+
+00:30:08.159 --> 00:30:10.240
+way we acquired. Right? That is another
+
+00:30:10.240 --> 00:30:12.159
+thing that you have to keep in mind when
+
+00:30:12.159 --> 00:30:14.000
+you are implementing your graceful
+
+00:30:14.000 --> 00:30:16.480
+shutdown. I know that we typically avoid
+
+00:30:16.480 --> 00:30:18.640
+looking at code in this particular
+
+00:30:18.640 --> 00:30:20.399
+series. But just to give you some kind
+
+00:30:20.399 --> 00:30:21.840
+of context, you don't have to understand
+
+00:30:21.840 --> 00:30:24.640
+this code. I just want to show a pretty
+
+00:30:24.640 --> 00:30:27.360
+practical and realistic example so that
+
+00:30:27.360 --> 00:30:29.279
+we don't have just a very hollow
+
+00:30:29.279 --> 00:30:30.880
+understanding of the graceful shutdown
+
+00:30:30.880 --> 00:30:33.200
+procedure. Now we'll quickly just go
+
+00:30:33.200 --> 00:30:35.039
+through the whole thing that we just
+
+00:30:35.039 --> 00:30:36.880
+discussed. But this time we'll just look
+
+00:30:36.880 --> 00:30:39.039
+at the code. Now as I said the first
+
+00:30:39.039 --> 00:30:40.799
+thing that you do is we want to register
+
+00:30:40.799 --> 00:30:43.440
+some kind of handler which will wait for
+
+00:30:43.440 --> 00:30:45.279
+some kind of signals. So this is what we
+
+00:30:45.279 --> 00:30:47.919
+are doing. Again this is a golang code.
+
+00:30:47.919 --> 00:30:49.360
+You don't have to understand it. You
+
+00:30:49.360 --> 00:30:51.520
+just follow the narrative and that's
+
+00:30:51.520 --> 00:30:53.200
+more than enough. Now here at this step
+
+00:30:53.200 --> 00:30:55.120
+we are registering a handler during
+
+00:30:55.120 --> 00:30:56.640
+using some kind of context which is a
+
+00:30:56.640 --> 00:30:58.960
+golang concept but we are waiting for
+
+00:30:58.960 --> 00:31:01.600
+interrupts from our operating system.
+
+00:31:01.600 --> 00:31:04.399
+And if we receive an interrupt we call
+
+00:31:04.399 --> 00:31:06.240
+this function which is a shutdown
+
+00:31:06.240 --> 00:31:08.159
+function which is a graceful shutdown
+
+00:31:08.159 --> 00:31:09.360
+function. And what do we mean by
+
+00:31:09.360 --> 00:31:11.200
+gracefully shutdown? Let's go inside
+
+00:31:11.200 --> 00:31:13.520
+this. What do we see first? What we are
+
+00:31:13.520 --> 00:31:15.679
+doing? We are shutting down our HTTP
+
+00:31:15.679 --> 00:31:17.279
+server. Since this is a back end
+
+00:31:17.279 --> 00:31:18.960
+application, the core part of this is
+
+00:31:18.960 --> 00:31:21.039
+the HTTP engine. The first thing that
+
+00:31:21.039 --> 00:31:23.600
+we're doing is we are calling a method
+
+00:31:23.600 --> 00:31:25.520
+which is provided by our frameworks.
+
+00:31:25.520 --> 00:31:26.960
+Typically, whatever framework, whatever
+
+00:31:26.960 --> 00:31:29.760
+library that you are using for your HTTP
+
+00:31:29.760 --> 00:31:31.360
+server, they provide you with some kind
+
+00:31:31.360 --> 00:31:33.520
+of function so that when you call it,
+
+00:31:33.520 --> 00:31:36.240
+they internally the library internally
+
+00:31:36.240 --> 00:31:37.919
+stops receiving additional connections
+
+00:31:37.919 --> 00:31:40.799
+and cleans up and finishes whatever the
+
+00:31:40.799 --> 00:31:43.039
+existing connection it has. Then this
+
+00:31:43.039 --> 00:31:45.120
+function finishes. Then what we doing?
+
+00:31:45.120 --> 00:31:47.200
+we are closing our database. Same way
+
+00:31:47.200 --> 00:31:48.960
+the database also it stops receiving
+
+00:31:48.960 --> 00:31:50.080
+additional queries, additional
+
+00:31:50.080 --> 00:31:51.919
+transactions and it finishes the
+
+00:31:51.919 --> 00:31:54.799
+existing ones and it gives up whatever
+
+00:31:54.799 --> 00:31:56.960
+handle it has, whatever database
+
+00:31:56.960 --> 00:31:59.120
+connections it has. As you already know
+
+00:31:59.120 --> 00:32:01.760
+the way our backend and our database
+
+00:32:01.760 --> 00:32:04.320
+connect is through TCP through TCP
+
+00:32:04.320 --> 00:32:07.039
+connections. You can imagine this is our
+
+00:32:07.039 --> 00:32:10.559
+app, this is our back end and this is
+
+00:32:10.559 --> 00:32:13.760
+our database right kind of database. The
+
+00:32:13.760 --> 00:32:16.640
+way these can connect is through TCP.
+
+00:32:16.640 --> 00:32:19.120
+This is the TCP protocol. So for our
+
+00:32:19.120 --> 00:32:22.240
+back end to connect to our database, it
+
+00:32:22.240 --> 00:32:26.000
+has to have a TCP connection which is an
+
+00:32:26.000 --> 00:32:28.240
+active connection running. That's the
+
+00:32:28.240 --> 00:32:30.080
+only way our back end can connect to our
+
+00:32:30.080 --> 00:32:31.840
+database. It can communicate with our
+
+00:32:31.840 --> 00:32:33.919
+database. Of course when we are talking
+
+00:32:33.919 --> 00:32:36.640
+about pooling database pooling we have a
+
+00:32:36.640 --> 00:32:38.880
+number of these connections active with
+
+00:32:38.880 --> 00:32:42.080
+our database and we use a particular
+
+00:32:42.080 --> 00:32:44.399
+connection from this pool of connections
+
+00:32:44.399 --> 00:32:46.559
+to communicate with our database. When
+
+00:32:46.559 --> 00:32:48.720
+we want to close the database
+
+00:32:48.720 --> 00:32:50.960
+connections the database first has to
+
+00:32:50.960 --> 00:32:53.279
+stop accepting new queries using these
+
+00:32:53.279 --> 00:32:55.279
+connections using these paths. It will
+
+00:32:55.279 --> 00:32:56.880
+finish whatever existing queries
+
+00:32:56.880 --> 00:32:58.720
+existing transaction that is already
+
+00:32:58.720 --> 00:33:02.720
+processing. Then we'll start closing all
+
+00:33:02.720 --> 00:33:05.120
+these paths one by one. That is exactly
+
+00:33:05.120 --> 00:33:07.919
+what we mean by cleaning up our database
+
+00:33:07.919 --> 00:33:10.000
+resources and in the end we are also
+
+00:33:10.000 --> 00:33:11.919
+cleaning up our background job
+
+00:33:11.919 --> 00:33:14.559
+processing server which is using radius.
+
+00:33:14.559 --> 00:33:17.120
+So internally this function also closes
+
+00:33:17.120 --> 00:33:20.320
+our radius connection and after all this
+
+00:33:20.320 --> 00:33:22.159
+we have successfully gracefully shut
+
+00:33:22.159 --> 00:33:23.919
+down. So if you want to take a look at
+
+00:33:23.919 --> 00:33:26.880
+this, let's say, let me just clear this
+
+00:33:26.880 --> 00:33:30.159
+and let's start our server first task
+
+00:33:30.159 --> 00:33:33.120
+run and let me press Ctrl C which will
+
+00:33:33.120 --> 00:33:35.840
+send an interrupt signal to our back
+
+00:33:35.840 --> 00:33:39.440
+end. Then it can initiate the graceful
+
+00:33:39.440 --> 00:33:43.200
+shutdown procedure. So I pressed Ctrl C.
+
+00:33:43.200 --> 00:33:45.279
+It took some time since there are no
+
+00:33:45.279 --> 00:33:47.840
+in-flight requests. This is a pretty
+
+00:33:47.840 --> 00:33:51.200
+locally run back end. It was able to
+
+00:33:51.200 --> 00:33:53.679
+shut down instantly but it still we saw
+
+00:33:53.679 --> 00:33:55.919
+that it still took around 1 second of
+
+00:33:55.919 --> 00:33:58.320
+time before it could properly shut down.
+
+00:33:58.320 --> 00:34:00.559
+So if you look at the logs we can see
+
+00:34:00.559 --> 00:34:02.960
+that for starting our server we the logs
+
+00:34:02.960 --> 00:34:04.640
+were connected to the database starting
+
+00:34:04.640 --> 00:34:06.960
+our background job server and finally we
+
+00:34:06.960 --> 00:34:10.240
+started our server. This was our start
+
+00:34:10.240 --> 00:34:12.480
+log up to this point. All of this were
+
+00:34:12.480 --> 00:34:15.599
+our start logs. Then at this point as
+
+00:34:15.599 --> 00:34:18.000
+you can see the control C here when we
+
+00:34:18.000 --> 00:34:19.440
+pressed our control C the first thing
+
+00:34:19.440 --> 00:34:22.079
+that we did is we closed our database
+
+00:34:22.079 --> 00:34:23.359
+connection closed our database
+
+00:34:23.359 --> 00:34:25.280
+connection we stop our background job
+
+00:34:25.280 --> 00:34:27.280
+processing server all these logs are
+
+00:34:27.280 --> 00:34:29.280
+coming from async Q which is the
+
+00:34:29.280 --> 00:34:31.280
+background job processing library that
+
+00:34:31.280 --> 00:34:34.320
+we we are using so when it received the
+
+00:34:34.320 --> 00:34:36.560
+shutdown signal when we called the
+
+00:34:36.560 --> 00:34:39.200
+method which shuts down all the radius
+
+00:34:39.200 --> 00:34:41.359
+connections whatever that it internally
+
+00:34:41.359 --> 00:34:44.560
+does it also logged some messages like
+
+00:34:44.560 --> 00:34:46.560
+starting gracefully shutdown waiting for
+
+00:34:46.560 --> 00:34:48.240
+all workers to finish all workers have
+
+00:34:48.240 --> 00:34:50.879
+finished and exiting and finally we log
+
+00:34:50.879 --> 00:34:53.119
+a message that the server has exited
+
+00:34:53.119 --> 00:34:55.200
+properly and that's how we stop our
+
+00:34:55.200 --> 00:34:57.599
+server so this whole workflow is called
+
+00:34:57.599 --> 00:35:01.040
+the process life cycle starting and the
+
+00:35:01.040 --> 00:35:03.040
+running phase and the stopping phase and
+
+00:35:03.040 --> 00:35:05.520
+this part is called the graceful
+
+00:35:05.520 --> 00:35:07.920
+shutdown procedure this is very
+
+00:35:07.920 --> 00:35:09.680
+important especially when we are
+
+00:35:09.680 --> 00:35:11.680
+deploying our applications when we don't
+
+00:35:11.680 --> 00:35:13.599
+want to risk corrupting our inflight
+
+00:35:13.599 --> 00:35:15.760
+requests and corrupting our workflows,
+
+00:35:15.760 --> 00:35:18.000
+any kind of workflows and providing a
+
+00:35:18.000 --> 00:35:20.160
+very good a very delightful user
+
+00:35:20.160 --> 00:35:22.480
+experience to our customers to our
+
+00:35:22.480 --> 00:35:24.480
+users. So that's pretty much all you
+
+00:35:24.480 --> 00:35:26.560
+need to understand about graceful
+
+00:35:26.560 --> 00:35:28.160
+shutdown. You don't really have to
+
+00:35:28.160 --> 00:35:29.839
+understand the code because most
+
+00:35:29.839 --> 00:35:31.359
+probably you'll be using some kind of
+
+00:35:31.359 --> 00:35:33.200
+library some kind of framework can be
+
+00:35:33.200 --> 00:35:35.520
+nodej can be go it can be rust and
+
+00:35:35.520 --> 00:35:37.760
+python and most of the frameworks they
+
+00:35:37.760 --> 00:35:39.920
+have these code available which you can
+
+00:35:39.920 --> 00:35:42.160
+just copy and paste for implementing the
+
+00:35:42.160 --> 00:35:44.720
+graceful shutdown workflow. But it is
+
+00:35:44.720 --> 00:35:46.400
+important that you understand what
+
+00:35:46.400 --> 00:35:49.680
+exactly happens when you do gracefully
+
+00:35:49.680 --> 00:35:52.960
+shutdown and why it is important. That's
+
+00:35:52.960 --> 00:35:57.520
+why we talked so much about it in this

@@ -1,0 +1,1456 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:01.560
+what is serialization and der
+
+00:00:01.560 --> 00:00:03.600
+serialization okay let's look at this we
+
+00:00:03.600 --> 00:00:06.359
+have already discussed this that usually
+
+00:00:06.359 --> 00:00:09.800
+we have a client let's say we have this
+
+00:00:09.800 --> 00:00:12.799
+client it's a browser all right it's a
+
+00:00:12.799 --> 00:00:17.119
+browser let's say it's Chrome and this
+
+00:00:17.119 --> 00:00:20.920
+is called front end right in our typical
+
+00:00:20.920 --> 00:00:25.000
+technical language and usually we
+
+00:00:25.000 --> 00:00:27.279
+communicate with a
+
+00:00:27.279 --> 00:00:30.400
+server that's running in your Local Host
+
+00:00:30.400 --> 00:00:33.040
+or it's running somewhere remote in
+
+00:00:33.040 --> 00:00:36.920
+cloud in AWS or gcp or Azure anywhere
+
+00:00:36.920 --> 00:00:40.039
+and the client communicates with the
+
+00:00:40.039 --> 00:00:42.640
+server through some means of network
+
+00:00:42.640 --> 00:00:45.879
+communication it can be through HTTP
+
+00:00:45.879 --> 00:00:48.280
+right our traditional rest API end
+
+00:00:48.280 --> 00:00:51.520
+points or it can be through grpc or it
+
+00:00:51.520 --> 00:00:53.399
+can be through websocket we have
+
+00:00:53.399 --> 00:00:55.600
+different means of communications for
+
+00:00:55.600 --> 00:00:57.840
+clients and servers to communicate with
+
+00:00:57.840 --> 00:00:59.399
+each other for this example and
+
+00:00:59.399 --> 00:01:01.280
+throughout the series since we are
+
+00:01:01.280 --> 00:01:04.760
+focusing on HTTP or our traditional rest
+
+00:01:04.760 --> 00:01:07.240
+API style communication let's assume
+
+00:01:07.240 --> 00:01:09.320
+this client is a Javascript app can be a
+
+00:01:09.320 --> 00:01:12.000
+react or angular or view any JavaScript
+
+00:01:12.000 --> 00:01:13.759
+framework or Library it's a Javascript
+
+00:01:13.759 --> 00:01:15.880
+app usually most of the client side apps
+
+00:01:15.880 --> 00:01:17.759
+are built with JavaScript highly
+
+00:01:17.759 --> 00:01:19.759
+interactive app in order to send a
+
+00:01:19.759 --> 00:01:22.520
+request to the server the client has to
+
+00:01:22.520 --> 00:01:24.720
+make an HTTP request which we have
+
+00:01:24.720 --> 00:01:27.159
+already discussed in the previous videos
+
+00:01:27.159 --> 00:01:31.159
+looks something like this get etc etc
+
+00:01:31.159 --> 00:01:33.720
+the URL the
+
+00:01:33.720 --> 00:01:38.360
+HTTP right some
+
+00:01:38.360 --> 00:01:40.119
+domain.com
+
+00:01:40.119 --> 00:01:43.200
+slath something like this so either a
+
+00:01:43.200 --> 00:01:46.159
+get request or if it's a post request we
+
+00:01:46.159 --> 00:01:49.119
+have the URL and Below we have the
+
+00:01:49.119 --> 00:01:53.960
+headers and below that we have the
+
+00:01:53.960 --> 00:01:56.640
+request body and this is how front end
+
+00:01:56.640 --> 00:02:00.479
+sends the data the request with all the
+
+00:02:00.479 --> 00:02:03.200
+information that is required or the
+
+00:02:03.200 --> 00:02:05.840
+client wants to send to the server this
+
+00:02:05.840 --> 00:02:08.119
+is how client sends information to the
+
+00:02:08.119 --> 00:02:10.520
+server and the server responds with some
+
+00:02:10.520 --> 00:02:12.640
+response which the client is able to
+
+00:02:12.640 --> 00:02:16.319
+pass and make sense of so the thing to
+
+00:02:16.319 --> 00:02:18.599
+notice here and the thing to focus here
+
+00:02:18.599 --> 00:02:21.519
+in this chapter or in this session is
+
+00:02:21.519 --> 00:02:24.280
+how clients and servers can make sense
+
+00:02:24.280 --> 00:02:27.040
+of the data that is being received or
+
+00:02:27.040 --> 00:02:29.360
+the data that is being sent for example
+
+00:02:29.360 --> 00:02:32.280
+in our case the client is a Javascript
+
+00:02:32.280 --> 00:02:36.120
+app and the server can be a rust app
+
+00:02:36.120 --> 00:02:40.159
+right the web server is built with rust
+
+00:02:40.159 --> 00:02:43.120
+language so in
+
+00:02:43.120 --> 00:02:45.920
+JavaScript let's say we are sending this
+
+00:02:45.920 --> 00:02:50.000
+object right and we have
+
+00:02:50.000 --> 00:02:54.640
+name is some
+
+00:02:54.840 --> 00:02:59.120
+string we are sending this and after we
+
+00:02:59.120 --> 00:03:00.599
+send this
+
+00:03:00.599 --> 00:03:03.239
+in the request body and it reaches the
+
+00:03:03.239 --> 00:03:06.799
+server which is a rust
+
+00:03:06.799 --> 00:03:10.440
+server how does the server take this
+
+00:03:10.440 --> 00:03:14.480
+data and is able to make sense of it it
+
+00:03:14.480 --> 00:03:18.040
+is able to make sense of it in its own
+
+00:03:18.040 --> 00:03:22.360
+format in its own data types because
+
+00:03:22.360 --> 00:03:25.400
+JavaScript and rust have completely
+
+00:03:25.400 --> 00:03:27.519
+different data types JavaScript is a
+
+00:03:27.519 --> 00:03:29.840
+completely Dynamic language it is not
+
+00:03:29.840 --> 00:03:32.640
+compiled on the other side rust is very
+
+00:03:32.640 --> 00:03:35.200
+strict when it comes to types and it is
+
+00:03:35.200 --> 00:03:37.239
+a compiled language the all the data
+
+00:03:37.239 --> 00:03:39.400
+types are completely different from
+
+00:03:39.400 --> 00:03:42.799
+JavaScript so how does this happen how
+
+00:03:42.799 --> 00:03:46.000
+one data type that is transmitted over a
+
+00:03:46.000 --> 00:03:49.959
+network is able to reach another machine
+
+00:03:49.959 --> 00:03:52.319
+that is somewhere else in the internet
+
+00:03:52.319 --> 00:03:55.439
+and it is able to make sense of that
+
+00:03:55.439 --> 00:03:58.000
+data and perform some business logic and
+
+00:03:58.000 --> 00:04:00.920
+send some response
+
+00:04:00.920 --> 00:04:02.799
+and the client is again able to make
+
+00:04:02.799 --> 00:04:07.480
+sense of that response and able to show
+
+00:04:07.480 --> 00:04:10.599
+some UI or perform some business logic
+
+00:04:10.599 --> 00:04:12.640
+how does this all come together so
+
+00:04:12.640 --> 00:04:14.760
+before we talk about data transmission
+
+00:04:14.760 --> 00:04:17.479
+over the Internet it's very good to have
+
+00:04:17.479 --> 00:04:20.880
+some knowledge about OSI
+
+00:04:20.880 --> 00:04:23.759
+model if you're a CS student you might
+
+00:04:23.759 --> 00:04:26.199
+have already come across it if you're
+
+00:04:26.199 --> 00:04:29.120
+not then you don't have to completely
+
+00:04:29.120 --> 00:04:31.759
+Master it or understand every aspect of
+
+00:04:31.759 --> 00:04:35.039
+it like IP packets or data frames etc
+
+00:04:35.039 --> 00:04:37.440
+etc but having a good high level
+
+00:04:37.440 --> 00:04:39.960
+overview or a high level understanding
+
+00:04:39.960 --> 00:04:41.360
+of how
+
+00:04:41.360 --> 00:04:45.000
+these OSI layers different layers of
+
+00:04:45.000 --> 00:04:48.120
+network communicate with each other over
+
+00:04:48.120 --> 00:04:50.759
+the internet to transmit some kind of
+
+00:04:50.759 --> 00:04:51.759
+data
+
+00:04:51.759 --> 00:04:55.880
+over Hardware right we have different
+
+00:04:55.880 --> 00:04:57.199
+types of layers called application
+
+00:04:57.199 --> 00:04:59.759
+layers and network layers right there
+
+00:04:59.759 --> 00:05:01.919
+are a lot of good resources in YouTube
+
+00:05:01.919 --> 00:05:04.240
+or any other platform that you can look
+
+00:05:04.240 --> 00:05:06.199
+up and just get a high level
+
+00:05:06.199 --> 00:05:08.759
+understanding of OSI model and going too
+
+00:05:08.759 --> 00:05:11.840
+deep into this is out of scope for this
+
+00:05:11.840 --> 00:05:14.240
+video and will probably take too much
+
+00:05:14.240 --> 00:05:16.520
+time and people who are way better than
+
+00:05:16.520 --> 00:05:19.160
+me have explained this in a way better
+
+00:05:19.160 --> 00:05:21.120
+format and now assuming you have a high
+
+00:05:21.120 --> 00:05:23.479
+level understanding of OSI models or
+
+00:05:23.479 --> 00:05:26.520
+just are aware of what this model is and
+
+00:05:26.520 --> 00:05:28.520
+how it helps make sense of data
+
+00:05:28.520 --> 00:05:30.720
+transmission over the internet now the
+
+00:05:30.720 --> 00:05:34.800
+layer on top is called application
+
+00:05:34.800 --> 00:05:38.520
+layer and after all the layers the
+
+00:05:38.520 --> 00:05:41.759
+bottom layer is called physical layer or
+
+00:05:41.759 --> 00:05:44.240
+you can call it top call it bottom does
+
+00:05:44.240 --> 00:05:47.280
+not matter right these two are on the in
+
+00:05:47.280 --> 00:05:50.319
+the opposite end of each other right and
+
+00:05:50.319 --> 00:05:51.840
+the same thing happens on the server
+
+00:05:51.840 --> 00:05:54.160
+side here in the server we have
+
+00:05:54.160 --> 00:05:56.479
+application
+
+00:05:56.479 --> 00:05:58.919
+layer and in the bottom we have physical
+
+00:05:58.919 --> 00:06:01.319
+layer
+
+00:06:01.319 --> 00:06:03.000
+and there are layers in between now
+
+00:06:03.000 --> 00:06:05.919
+imagine if you were asked to solve this
+
+00:06:05.919 --> 00:06:08.360
+problem the problem that we have two
+
+00:06:08.360 --> 00:06:11.520
+machines that
+
+00:06:11.919 --> 00:06:14.520
+are in different
+
+00:06:14.520 --> 00:06:16.880
+locations and they are connected over
+
+00:06:16.880 --> 00:06:20.000
+the internet right let's say over the
+
+00:06:20.000 --> 00:06:24.000
+cloud and you are asked you have to come
+
+00:06:24.000 --> 00:06:27.520
+up with some way or some technique or
+
+00:06:27.520 --> 00:06:29.560
+some protocol to go with the tech
+
+00:06:29.560 --> 00:06:32.080
+technical terminology you have to come
+
+00:06:32.080 --> 00:06:36.120
+up with a way so that clients or one
+
+00:06:36.120 --> 00:06:39.680
+machine is able to send data to another
+
+00:06:39.680 --> 00:06:42.199
+machine and they should be able to parse
+
+00:06:42.199 --> 00:06:44.759
+that data and make sense of it in a way
+
+00:06:44.759 --> 00:06:47.560
+that it is language agnostic and a very
+
+00:06:47.560 --> 00:06:50.400
+obvious and common solution that you
+
+00:06:50.400 --> 00:06:54.800
+might come up with is figuring out a
+
+00:06:54.919 --> 00:06:57.720
+common
+
+00:06:57.720 --> 00:07:00.960
+standard which is just a fancy way of
+
+00:07:00.960 --> 00:07:03.639
+saying you will come up with some set of
+
+00:07:03.639 --> 00:07:06.639
+rules and you will ask both the clients
+
+00:07:06.639 --> 00:07:09.639
+and the server to agree that this is the
+
+00:07:09.639 --> 00:07:12.120
+standard or this is the format that the
+
+00:07:12.120 --> 00:07:14.680
+client should send the data in or the
+
+00:07:14.680 --> 00:07:16.919
+server should send the response in so
+
+00:07:16.919 --> 00:07:19.360
+that client does what it needs to do
+
+00:07:19.360 --> 00:07:21.400
+during the execution of the session of
+
+00:07:21.400 --> 00:07:23.919
+the user and when sending data to the
+
+00:07:23.919 --> 00:07:26.720
+server it transforms or converts
+
+00:07:26.720 --> 00:07:29.000
+whatever the logic is from that language
+
+00:07:29.000 --> 00:07:30.319
+let's say from
+
+00:07:30.319 --> 00:07:34.280
+JavaScript to this standard this format
+
+00:07:34.280 --> 00:07:37.919
+and sends it over the network and when
+
+00:07:37.919 --> 00:07:40.120
+receiving the server takes that data
+
+00:07:40.120 --> 00:07:42.960
+from that standard and converts it into
+
+00:07:42.960 --> 00:07:45.879
+its own standard let's say it's rust so
+
+00:07:45.879 --> 00:07:50.360
+it converts it into a struct in Rust and
+
+00:07:50.360 --> 00:07:52.960
+it understands the data format and
+
+00:07:52.960 --> 00:07:55.479
+whatever it needs to do and when sending
+
+00:07:55.479 --> 00:07:58.879
+the response it converts that data let's
+
+00:07:58.879 --> 00:08:00.039
+say from
+
+00:08:00.039 --> 00:08:02.560
+rust
+
+00:08:02.560 --> 00:08:05.680
+truct into this standard this common
+
+00:08:05.680 --> 00:08:08.240
+format and sends it over the internet
+
+00:08:08.240 --> 00:08:10.639
+and again the client reads it and parses
+
+00:08:10.639 --> 00:08:13.440
+it into JavaScript and it's it's able to
+
+00:08:13.440 --> 00:08:16.479
+do whatever it needs to do this part
+
+00:08:16.479 --> 00:08:18.240
+this is a solution what is the solution
+
+00:08:18.240 --> 00:08:21.840
+the solution is coming up with a
+
+00:08:22.840 --> 00:08:25.840
+serialization
+
+00:08:27.080 --> 00:08:30.039
+standard common standard that the both
+
+00:08:30.039 --> 00:08:33.360
+client and the server agree to send and
+
+00:08:33.360 --> 00:08:36.479
+receive data and to summarize this whole
+
+00:08:36.479 --> 00:08:40.000
+thing realization and derealization is
+
+00:08:40.000 --> 00:08:43.159
+basically converting to and from data to
+
+00:08:43.159 --> 00:08:45.200
+a common format so that during
+
+00:08:45.200 --> 00:08:47.800
+transmission or storage we'll get to the
+
+00:08:47.800 --> 00:08:50.279
+storage part but from this example we
+
+00:08:50.279 --> 00:08:51.800
+can say that the serialization and
+
+00:08:51.800 --> 00:08:53.800
+deserialization is basically converting
+
+00:08:53.800 --> 00:08:56.839
+data from and to a common format while
+
+00:08:56.839 --> 00:08:59.440
+transmission so that it is domain agnos
+
+00:08:59.440 --> 00:09:02.040
+tic or in this case language agnos that
+
+00:09:02.040 --> 00:09:04.959
+machines and servers and clients from
+
+00:09:04.959 --> 00:09:06.440
+different domains and different
+
+00:09:06.440 --> 00:09:08.800
+languages from different environments
+
+00:09:08.800 --> 00:09:11.200
+are able to make sense of that data and
+
+00:09:11.200 --> 00:09:13.519
+are able to respond to that data and
+
+00:09:13.519 --> 00:09:16.120
+before we dive deep into the
+
+00:09:16.120 --> 00:09:18.360
+serialization standard I just want to
+
+00:09:18.360 --> 00:09:20.519
+make a note here that which I have
+
+00:09:20.519 --> 00:09:24.000
+already mentioned that backend is a huge
+
+00:09:24.000 --> 00:09:26.320
+domain and there are a lot of
+
+00:09:26.320 --> 00:09:28.200
+Technologies hundreds of technologies
+
+00:09:28.200 --> 00:09:30.000
+that is used in the industry so it's
+
+00:09:30.000 --> 00:09:32.519
+impossible to understand the concepts
+
+00:09:32.519 --> 00:09:34.720
+behind all of those Technologies what we
+
+00:09:34.720 --> 00:09:37.160
+will do in this video and in this whole
+
+00:09:37.160 --> 00:09:40.040
+playlists we'll go with the most used
+
+00:09:40.040 --> 00:09:41.760
+Technologies for example for the data
+
+00:09:41.760 --> 00:09:42.959
+transmission there are a lot of
+
+00:09:42.959 --> 00:09:44.880
+Technologies getting used for example
+
+00:09:44.880 --> 00:09:49.680
+HTTP and websockets and you have
+
+00:09:49.680 --> 00:09:54.000
+grpc etc etc so we'll go with HTTP since
+
+00:09:54.000 --> 00:09:57.160
+rest apis are still the most common
+
+00:09:57.160 --> 00:09:58.959
+means of communication over the Internet
+
+00:09:58.959 --> 00:10:00.959
+between clients and servers and as a
+
+00:10:00.959 --> 00:10:03.519
+backend engineer if you are aware of and
+
+00:10:03.519 --> 00:10:05.880
+have good experience in HTTP then you're
+
+00:10:05.880 --> 00:10:07.839
+good to go you can learn all these other
+
+00:10:07.839 --> 00:10:09.680
+Technologies along the way you just need
+
+00:10:09.680 --> 00:10:11.720
+something which is used all of the
+
+00:10:11.720 --> 00:10:14.079
+industry to get started and get some
+
+00:10:14.079 --> 00:10:15.839
+experience and you can learn
+
+00:10:15.839 --> 00:10:17.720
+Technologies as you progress over your
+
+00:10:17.720 --> 00:10:20.000
+career in the same way for databases we
+
+00:10:20.000 --> 00:10:21.360
+have a lot of different types of
+
+00:10:21.360 --> 00:10:23.640
+databases we have
+
+00:10:23.640 --> 00:10:26.640
+relational right we have non-
+
+00:10:26.640 --> 00:10:29.800
+relational in relational we have
+
+00:10:29.800 --> 00:10:33.320
+postgress we have MySQL we have
+
+00:10:33.320 --> 00:10:35.600
+sqlite
+
+00:10:35.600 --> 00:10:38.800
+right same way in non- relational we
+
+00:10:38.800 --> 00:10:40.959
+have
+
+00:10:42.440 --> 00:10:47.600
+mongodb we have Dynamo DB from
+
+00:10:47.600 --> 00:10:50.480
+AWS a lot of different options for
+
+00:10:50.480 --> 00:10:53.639
+databases but in this playlist we'll go
+
+00:10:53.639 --> 00:10:57.200
+with post gra right it's one of the most
+
+00:10:57.200 --> 00:10:59.920
+popular relational databases and is used
+
+00:10:59.920 --> 00:11:02.160
+by a lot of companies and mostly the
+
+00:11:02.160 --> 00:11:04.200
+first choice these days for a lot of
+
+00:11:04.200 --> 00:11:06.720
+startups and Enterprise servers in the
+
+00:11:06.720 --> 00:11:10.480
+same way we have different types of
+
+00:11:10.480 --> 00:11:12.200
+serialization
+
+00:11:12.200 --> 00:11:15.200
+Standards
+
+00:11:15.680 --> 00:11:18.680
+serialization
+
+00:11:19.880 --> 00:11:23.800
+standards and we will go with a popular
+
+00:11:23.800 --> 00:11:27.360
+one the one that gets used I won't give
+
+00:11:27.360 --> 00:11:29.959
+a number but if I had to given number
+
+00:11:29.959 --> 00:11:34.279
+I'll say 80% of the time which is
+
+00:11:34.279 --> 00:11:37.040
+Json is one of the most popular
+
+00:11:37.040 --> 00:11:38.800
+serialization and deserialization
+
+00:11:38.800 --> 00:11:41.320
+standards that gets used for client and
+
+00:11:41.320 --> 00:11:43.600
+server
+
+00:11:43.600 --> 00:11:46.519
+communication we have other standards
+
+00:11:46.519 --> 00:11:49.240
+for serialization der serialization that
+
+00:11:49.240 --> 00:11:52.240
+does not necessarily gets used for HTTP
+
+00:11:52.240 --> 00:11:53.880
+communication but definitely gets used
+
+00:11:53.880 --> 00:11:57.720
+for serialization for example we have
+
+00:11:57.720 --> 00:12:02.120
+yl we have XML and inside serialization
+
+00:12:02.120 --> 00:12:04.959
+standards these three including Json and
+
+00:12:04.959 --> 00:12:07.399
+XML yaml these things are
+
+00:12:07.399 --> 00:12:09.680
+called
+
+00:12:09.680 --> 00:12:13.760
+text based
+
+00:12:13.760 --> 00:12:17.240
+serialization right we have another type
+
+00:12:17.240 --> 00:12:19.519
+of serialization standard which is
+
+00:12:19.519 --> 00:12:22.760
+called binary
+
+00:12:23.839 --> 00:12:27.680
+format binary format and in binary
+
+00:12:27.680 --> 00:12:30.279
+format we have all again different types
+
+00:12:30.279 --> 00:12:33.519
+and the most popular one is called
+
+00:12:33.519 --> 00:12:37.079
+protuff we have other formats also like
+
+00:12:37.079 --> 00:12:41.000
+a etc etc for serialization standards we
+
+00:12:41.000 --> 00:12:44.440
+have text based and binary format and
+
+00:12:44.440 --> 00:12:46.639
+inside text base we have different types
+
+00:12:46.639 --> 00:12:50.519
+called Json yaml XML and for now we will
+
+00:12:50.519 --> 00:12:53.160
+only focus on Json since that's the most
+
+00:12:53.160 --> 00:12:55.440
+popular choice for sttb based
+
+00:12:55.440 --> 00:12:56.760
+communication between clients and
+
+00:12:56.760 --> 00:13:00.480
+servers now that's clear let's jump into
+
+00:13:00.480 --> 00:13:04.959
+Json and this is what a typical
+
+00:13:04.959 --> 00:13:07.600
+Json object looks
+
+00:13:07.600 --> 00:13:10.240
+like so to give you a little context
+
+00:13:10.240 --> 00:13:12.920
+Json stands for JavaScript object
+
+00:13:12.920 --> 00:13:14.959
+notation and you can read more about
+
+00:13:14.959 --> 00:13:18.040
+Jon's history and its Evolution from
+
+00:13:18.040 --> 00:13:20.160
+other resources but just to give an idea
+
+00:13:20.160 --> 00:13:22.680
+of Json from the looks of it and from
+
+00:13:22.680 --> 00:13:26.399
+the behavior looks very similar to a
+
+00:13:26.399 --> 00:13:27.920
+JavaScript
+
+00:13:27.920 --> 00:13:29.639
+object and
+
+00:13:29.639 --> 00:13:32.800
+and that's why you can understand why
+
+00:13:32.800 --> 00:13:34.839
+it's name like that JavaScript object
+
+00:13:34.839 --> 00:13:36.560
+notation but it is not limited to
+
+00:13:36.560 --> 00:13:39.160
+JavaScript and it is used everywhere you
+
+00:13:39.160 --> 00:13:42.360
+will find Json in configuration files
+
+00:13:42.360 --> 00:13:45.360
+and of course uh during HTTP rest API
+
+00:13:45.360 --> 00:13:47.079
+transmission between clients and servers
+
+00:13:47.079 --> 00:13:49.920
+you will find Json in log file Json is a
+
+00:13:49.920 --> 00:13:51.959
+very popular choice for logging
+
+00:13:51.959 --> 00:13:53.959
+application data or server data during
+
+00:13:53.959 --> 00:13:56.360
+runtime it has a lot of use cases for
+
+00:13:56.360 --> 00:13:59.320
+this use case we are going to focus on
+
+00:13:59.320 --> 00:14:00.920
+transmission of course this is what a
+
+00:14:00.920 --> 00:14:02.720
+typical Json looks like in the looks of
+
+00:14:02.720 --> 00:14:04.120
+it you can understand it's completely
+
+00:14:04.120 --> 00:14:06.839
+human readable and that is one of the
+
+00:14:06.839 --> 00:14:08.880
+strong points of Json it was made to be
+
+00:14:08.880 --> 00:14:10.800
+human readable and the data types are
+
+00:14:10.800 --> 00:14:13.279
+also pretty fundamental if you are even
+
+00:14:13.279 --> 00:14:15.199
+a little familiar with different
+
+00:14:15.199 --> 00:14:17.320
+programming concepts for example things
+
+00:14:17.320 --> 00:14:20.279
+to focus here is we have a starting CIS
+
+00:14:20.279 --> 00:14:24.240
+and then ending one and all the keys are
+
+00:14:24.240 --> 00:14:26.639
+inside double codes so this is one rule
+
+00:14:26.639 --> 00:14:28.519
+you have to follow the keys will be
+
+00:14:28.519 --> 00:14:30.959
+inside double Cotes and they will be
+
+00:14:30.959 --> 00:14:33.759
+strings you cannot make any other data
+
+00:14:33.759 --> 00:14:35.680
+type as a key keys will be inside double
+
+00:14:35.680 --> 00:14:37.600
+codes and there will be strings and in
+
+00:14:37.600 --> 00:14:40.279
+the value it can be a string or it can
+
+00:14:40.279 --> 00:14:42.199
+be a number it can be a bullion or it
+
+00:14:42.199 --> 00:14:44.639
+can be an array or it can be another
+
+00:14:44.639 --> 00:14:47.519
+object right Json can be a nested object
+
+00:14:47.519 --> 00:14:50.199
+also for example let's say you have here
+
+00:14:50.199 --> 00:14:54.240
+an address field inside the same Json
+
+00:14:54.240 --> 00:14:57.240
+you have a column here and you can start
+
+00:14:57.240 --> 00:15:01.040
+another crais here you can write
+
+00:15:01.360 --> 00:15:05.000
+country you can say it's a string it's
+
+00:15:05.000 --> 00:15:09.160
+India and your phone number right phone
+
+00:15:09.160 --> 00:15:12.519
+number and it can be a number something
+
+00:15:12.519 --> 00:15:16.120
+3 4 5 6 and you have to provide an
+
+00:15:16.120 --> 00:15:17.040
+ending
+
+00:15:17.040 --> 00:15:20.199
+CIS right this is the typical structure
+
+00:15:20.199 --> 00:15:23.160
+of Json that's all there is to it uh you
+
+00:15:23.160 --> 00:15:25.720
+would find a lot of Concepts in Json
+
+00:15:25.720 --> 00:15:26.720
+these are the things you have to
+
+00:15:26.720 --> 00:15:29.079
+remember there has to been starting
+
+00:15:29.079 --> 00:15:33.160
+Braes and ending craes and the keys will
+
+00:15:33.160 --> 00:15:35.199
+have to be inside double quotes and
+
+00:15:35.199 --> 00:15:37.360
+there will there will be strings and in
+
+00:15:37.360 --> 00:15:39.759
+the value you can provide an string a
+
+00:15:39.759 --> 00:15:43.240
+number a bullion or an array or a nested
+
+00:15:43.240 --> 00:15:45.319
+object which will again have the same
+
+00:15:45.319 --> 00:15:48.319
+characteristics of the initial object
+
+00:15:48.319 --> 00:15:50.839
+right there'll be Keys which will be
+
+00:15:50.839 --> 00:15:52.639
+inside double quotes and there'll be
+
+00:15:52.639 --> 00:15:55.839
+strings and they will have values again
+
+00:15:55.839 --> 00:15:58.279
+in the same characteristics so that's
+
+00:15:58.279 --> 00:16:00.560
+all you need to know about
+
+00:16:00.560 --> 00:16:03.759
+Json this is one of the most popular
+
+00:16:03.759 --> 00:16:06.639
+serialization standard that we use
+
+00:16:06.639 --> 00:16:08.959
+during client and server communication
+
+00:16:08.959 --> 00:16:12.040
+so let's just see a simple demo in fact
+
+00:16:12.040 --> 00:16:14.279
+let's just see our earlier demo that we
+
+00:16:14.279 --> 00:16:16.839
+saw in the previous video and this time
+
+00:16:16.839 --> 00:16:20.040
+we'll focus on the request and response
+
+00:16:20.040 --> 00:16:22.279
+format the serialization and
+
+00:16:22.279 --> 00:16:24.360
+deserialization format and see how it
+
+00:16:24.360 --> 00:16:26.040
+looks like pretty much looks like the
+
+00:16:26.040 --> 00:16:27.720
+same thing that we saw here but let's
+
+00:16:27.720 --> 00:16:29.839
+just see in a real environment here we
+
+00:16:29.839 --> 00:16:32.639
+have our BP Su interface and this is the
+
+00:16:32.639 --> 00:16:34.720
+earlier demo that we saw in our previous
+
+00:16:34.720 --> 00:16:37.800
+video but this time we'll hit an API and
+
+00:16:37.800 --> 00:16:40.160
+focus on the data format that gets
+
+00:16:40.160 --> 00:16:42.440
+transmitted and the data format that
+
+00:16:42.440 --> 00:16:44.199
+gets received from the client and from
+
+00:16:44.199 --> 00:16:47.000
+the server so let's just hit the post
+
+00:16:47.000 --> 00:16:50.319
+API that was here post
+
+00:16:50.319 --> 00:16:53.680
+books and let's go to http history and
+
+00:16:53.680 --> 00:16:54.759
+open this
+
+00:16:54.759 --> 00:16:58.959
+one and let's expand this and go to the
+
+00:16:58.959 --> 00:17:01.160
+request and L this is a post request and
+
+00:17:01.160 --> 00:17:04.280
+we are calling this path API SL books
+
+00:17:04.280 --> 00:17:06.880
+this is the data that we are sending so
+
+00:17:06.880 --> 00:17:08.760
+let's just focus on the request first
+
+00:17:08.760 --> 00:17:11.079
+here we can see our earlier discussed
+
+00:17:11.079 --> 00:17:14.919
+Json format we have a crais and we have
+
+00:17:14.919 --> 00:17:18.439
+all the keys that are double CED and
+
+00:17:18.439 --> 00:17:20.360
+those are strings and we have a number
+
+00:17:20.360 --> 00:17:22.760
+here and two strings like ID title and
+
+00:17:22.760 --> 00:17:26.280
+author this thing gets transmitted over
+
+00:17:26.280 --> 00:17:29.240
+the network so now one thing that I want
+
+00:17:29.240 --> 00:17:31.840
+to mention here is if you went deep into
+
+00:17:31.840 --> 00:17:33.799
+the OSI model so you must have come
+
+00:17:33.799 --> 00:17:36.559
+across that from application layer to it
+
+00:17:36.559 --> 00:17:40.120
+gets converted into Data frames and etc
+
+00:17:40.120 --> 00:17:43.240
+etc it gets converted into IV packets
+
+00:17:43.240 --> 00:17:45.919
+and there is transmission layer and in
+
+00:17:45.919 --> 00:17:48.200
+the end it gets converted into bits with
+
+00:17:48.200 --> 00:17:51.600
+0 one 01 stuff stuff Network related
+
+00:17:51.600 --> 00:17:55.280
+stuff right so as a backend engineer the
+
+00:17:55.280 --> 00:17:57.280
+thing you have to focus here is the
+
+00:17:57.280 --> 00:17:59.880
+mental model you should have is you can
+
+00:17:59.880 --> 00:18:02.559
+assume that you have this client and you
+
+00:18:02.559 --> 00:18:06.120
+have this server right the client has to
+
+00:18:06.120 --> 00:18:08.600
+adhere to a particular standard let's
+
+00:18:08.600 --> 00:18:09.600
+say this is
+
+00:18:09.600 --> 00:18:12.159
+Json and the server has to understand
+
+00:18:12.159 --> 00:18:14.799
+this standard called Json we transmit
+
+00:18:14.799 --> 00:18:18.120
+this the server understands this and
+
+00:18:18.120 --> 00:18:21.400
+returns some data again in Json format
+
+00:18:21.400 --> 00:18:23.880
+with respect to your knowledge of OSI
+
+00:18:23.880 --> 00:18:25.960
+model which has different different
+
+00:18:25.960 --> 00:18:28.000
+layers which the data gets converted
+
+00:18:28.000 --> 00:18:29.320
+into different different formats from
+
+00:18:29.320 --> 00:18:32.280
+data frames to IP packets to physical
+
+00:18:32.280 --> 00:18:34.720
+bits that gets transmitted D with
+
+00:18:34.720 --> 00:18:38.080
+voltage signals over Optical F etc etc
+
+00:18:38.080 --> 00:18:39.840
+the mental model to have is in
+
+00:18:39.840 --> 00:18:41.960
+application layer gets converted into
+
+00:18:41.960 --> 00:18:44.240
+Json as a backend engineer you don't
+
+00:18:44.240 --> 00:18:46.520
+that's all your responsibility is does
+
+00:18:46.520 --> 00:18:49.080
+not matter what format it gets converted
+
+00:18:49.080 --> 00:18:51.440
+into after this point that is not of
+
+00:18:51.440 --> 00:18:53.840
+your concern so it gets converted into
+
+00:18:53.840 --> 00:18:55.320
+different different formats and then in
+
+00:18:55.320 --> 00:18:57.679
+the end 0 1 01 and then again it reaches
+
+00:18:57.679 --> 00:19:00.120
+the server reaches 0 1 01 that's it
+
+00:19:00.120 --> 00:19:02.120
+reads all the bits and does all the
+
+00:19:02.120 --> 00:19:04.919
+network related stuff then it again gets
+
+00:19:04.919 --> 00:19:07.080
+converted into Json only in the server
+
+00:19:07.080 --> 00:19:09.200
+side also does not matter what the
+
+00:19:09.200 --> 00:19:11.880
+intermediary steps convert the data into
+
+00:19:11.880 --> 00:19:13.919
+that does not matter before receiving
+
+00:19:13.919 --> 00:19:16.120
+before in the receiving end of the
+
+00:19:16.120 --> 00:19:18.440
+server the data again gets converted
+
+00:19:18.440 --> 00:19:20.720
+into this Json format only and the
+
+00:19:20.720 --> 00:19:24.360
+server only gets to read the Json so you
+
+00:19:24.360 --> 00:19:26.200
+don't have to worry about all the
+
+00:19:26.200 --> 00:19:28.919
+intermediary steps now that's clear this
+
+00:19:28.919 --> 00:19:31.760
+is the request Json that the client
+
+00:19:31.760 --> 00:19:35.240
+sends and the server understands this
+
+00:19:35.240 --> 00:19:37.840
+and it takes this ID and all these
+
+00:19:37.840 --> 00:19:41.000
+information and adds it here and
+
+00:19:41.000 --> 00:19:43.840
+responds with another Json right it's
+
+00:19:43.840 --> 00:19:44.880
+another
+
+00:19:44.880 --> 00:19:48.520
+Json so again we have the opening calias
+
+00:19:48.520 --> 00:19:52.039
+and ending calias we have one key which
+
+00:19:52.039 --> 00:19:55.080
+is an array and each array has an object
+
+00:19:55.080 --> 00:19:57.480
+again it is also in Json format you can
+
+00:19:57.480 --> 00:20:00.320
+see all the keys are in double codes and
+
+00:20:00.320 --> 00:20:03.039
+it has values in number and string
+
+00:20:03.039 --> 00:20:06.240
+formats and this is an array and it's
+
+00:20:06.240 --> 00:20:08.559
+received by the client and the client
+
+00:20:08.559 --> 00:20:11.159
+understands it and if you see here we
+
+00:20:11.159 --> 00:20:13.520
+are rendering it here so the client is
+
+00:20:13.520 --> 00:20:15.960
+able to receive this data from the
+
+00:20:15.960 --> 00:20:18.120
+server and it is able to make sense of
+
+00:20:18.120 --> 00:20:20.480
+it it is able to pass it and it is able
+
+00:20:20.480 --> 00:20:24.120
+to render it in its own way right in
+
+00:20:24.120 --> 00:20:26.520
+this case it is Javascript but it can be
+
+00:20:26.520 --> 00:20:30.919
+PHP also etc etc right this is how Json
+
+00:20:30.919 --> 00:20:33.159
+flow looks like in client server model
+
+00:20:33.159 --> 00:20:35.000
+in real life scenarios it does not have
+
+00:20:35.000 --> 00:20:37.000
+a lot of Concepts realizing in dis
+
+00:20:37.000 --> 00:20:38.640
+realization do not have a lot of
+
+00:20:38.640 --> 00:20:41.679
+Concepts it is a phenomena in the
+
+00:20:41.679 --> 00:20:44.000
+backend world that that exists you have
+
+00:20:44.000 --> 00:20:47.159
+to know that it exists and Json getting
+
+00:20:47.159 --> 00:20:49.520
+transmitted by the client to the server
+
+00:20:49.520 --> 00:20:51.360
+the server passing it understanding it
+
+00:20:51.360 --> 00:20:54.240
+making sense of it and responding with
+
+00:20:54.240 --> 00:20:56.440
+appropriate data to the client and again
+
+00:20:56.440 --> 00:20:58.000
+the client passing it understanding it
+
+00:20:58.000 --> 00:21:00.120
+making sense of of it this whole flow is
+
+00:21:00.120 --> 00:21:02.559
+called
+
+00:21:02.720 --> 00:21:04.440
+serialization
+
+00:21:04.440 --> 00:21:07.720
+and der
+
+00:21:09.279 --> 00:21:12.400
+serialization so again to summarize
+
+00:21:12.400 --> 00:21:14.559
+serialization and deserialization are
+
+00:21:14.559 --> 00:21:16.960
+the techniques using which data is
+
+00:21:16.960 --> 00:21:19.520
+converted into a common format a
+
+00:21:19.520 --> 00:21:23.000
+standard format so that clients can send
+
+00:21:23.000 --> 00:21:25.240
+data to the server in that format and
+
+00:21:25.240 --> 00:21:27.960
+the servers can receive that data make
+
+00:21:27.960 --> 00:21:30.400
+sense of pass it and perform the
+
+00:21:30.400 --> 00:21:33.039
+business logic and send the data again
+
+00:21:33.039 --> 00:21:35.000
+in that common format so that the client
+
+00:21:35.000 --> 00:21:36.720
+can again do the same thing realization
+
+00:21:36.720 --> 00:21:38.919
+and dation are basically dealing with
+
+00:21:38.919 --> 00:21:41.600
+standard format so that data is
+
+00:21:41.600 --> 00:21:43.640
+understandable across domains and
+
+00:21:43.640 --> 00:21:45.840
+language that's all there is to it in
+
+00:21:45.840 --> 00:21:49.679
+serialization and deserialization

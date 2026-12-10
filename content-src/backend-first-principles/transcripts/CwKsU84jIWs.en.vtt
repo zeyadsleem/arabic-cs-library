@@ -1,0 +1,3397 @@
+WEBVTT
+
+00:00:00.080 --> 00:00:02.560
+If we go back and take a look at the
+
+00:00:02.560 --> 00:00:04.400
+task project that we built in our
+
+00:00:04.400 --> 00:00:06.400
+real-time video and we look at the route
+
+00:00:06.400 --> 00:00:08.880
+table, there are like six routes and
+
+00:00:08.880 --> 00:00:10.960
+there is a handler. What does it do? It
+
+00:00:10.960 --> 00:00:13.920
+takes a JSON body with three fields task
+
+00:00:13.920 --> 00:00:16.560
+ID to and actor and depending on what
+
+00:00:16.560 --> 00:00:18.720
+actually happened downstream either in
+
+00:00:18.720 --> 00:00:20.800
+the service layer or the repository
+
+00:00:20.800 --> 00:00:23.199
+layer or somewhere we respond with
+
+00:00:23.199 --> 00:00:25.439
+different status codes. If it was
+
+00:00:25.439 --> 00:00:27.840
+successful then we send something like
+
+00:00:27.840 --> 00:00:30.880
+200 or if it was a validation error or
+
+00:00:30.880 --> 00:00:34.320
+some kind of client error 400 or 404 or
+
+00:00:34.320 --> 00:00:36.960
+if something happened on our server side
+
+00:00:36.960 --> 00:00:39.360
+some kind of bug then it will be 500 or
+
+00:00:39.360 --> 00:00:42.160
+5002. Okay. So depending on the result
+
+00:00:42.160 --> 00:00:44.640
+of us running the code, there can be
+
+00:00:44.640 --> 00:00:46.960
+various status codes and our front end,
+
+00:00:46.960 --> 00:00:48.879
+the React front end that we built, it
+
+00:00:48.879 --> 00:00:51.360
+knows all this. It knows that the
+
+00:00:51.360 --> 00:00:54.000
+endpoint that it has to call is API/
+
+00:00:54.000 --> 00:00:56.480
+move. And it knows that in the body, it
+
+00:00:56.480 --> 00:00:59.039
+has to pass all these three fields. And
+
+00:00:59.039 --> 00:01:01.120
+it also knows that if the server
+
+00:01:01.120 --> 00:01:04.320
+returned 404, it means the task does not
+
+00:01:04.320 --> 00:01:07.040
+exist. All these things. But where does
+
+00:01:07.040 --> 00:01:09.200
+this knowledge actually live? All in all
+
+00:01:09.200 --> 00:01:11.200
+three places. First in our backend
+
+00:01:11.200 --> 00:01:12.960
+handler. Why? Because it is the actual
+
+00:01:12.960 --> 00:01:14.880
+code that reads the body. So it of
+
+00:01:14.880 --> 00:01:18.240
+course has the knowledge. Then second it
+
+00:01:18.240 --> 00:01:21.040
+lives in the front end our react front
+
+00:01:21.040 --> 00:01:23.680
+end or our JavaScript front ends fetch
+
+00:01:23.680 --> 00:01:25.840
+call or access call whatever library
+
+00:01:25.840 --> 00:01:27.200
+that you're using because that is the
+
+00:01:27.200 --> 00:01:28.799
+calling point. The back end is the
+
+00:01:28.799 --> 00:01:30.960
+handling point. And at last if the
+
+00:01:30.960 --> 00:01:33.680
+engineer who wrote this API or the
+
+00:01:33.680 --> 00:01:35.759
+engineer who integrated this API they
+
+00:01:35.759 --> 00:01:37.200
+maintain some kind of document
+
+00:01:37.200 --> 00:01:39.759
+mentioning what are the specs of this
+
+00:01:39.759 --> 00:01:42.000
+API what are the requirements what are
+
+00:01:42.000 --> 00:01:44.479
+the expectations of this API then it can
+
+00:01:44.479 --> 00:01:46.479
+also live in that document. So three
+
+00:01:46.479 --> 00:01:48.560
+different copies of the same knowledge
+
+00:01:48.560 --> 00:01:50.640
+living in three different places. And
+
+00:01:50.640 --> 00:01:52.399
+the problem that happens here is the
+
+00:01:52.399 --> 00:01:54.399
+syncing of all these three different
+
+00:01:54.399 --> 00:01:56.560
+truths. For example, let's say one of
+
+00:01:56.560 --> 00:01:58.799
+your colleagues. They rename the field
+
+00:01:58.799 --> 00:02:00.320
+in the body. We have three fields. There
+
+00:02:00.320 --> 00:02:02.159
+is a field called two and someone
+
+00:02:02.159 --> 00:02:04.960
+renames that to column. Why? Because it
+
+00:02:04.960 --> 00:02:07.360
+is more intuitive to read and it is more
+
+00:02:07.360 --> 00:02:09.440
+technical for whatever reason. Then they
+
+00:02:09.440 --> 00:02:11.280
+go ahead and they update the back end
+
+00:02:11.280 --> 00:02:13.680
+handler. Then they also have to update
+
+00:02:13.680 --> 00:02:16.080
+the front end. Why? Because otherwise
+
+00:02:16.080 --> 00:02:18.080
+the back end is going to throw error if
+
+00:02:18.080 --> 00:02:19.840
+the field names do not match and the
+
+00:02:19.840 --> 00:02:20.959
+back end is doing some kind of
+
+00:02:20.959 --> 00:02:23.360
+validation. But since the document does
+
+00:02:23.360 --> 00:02:25.680
+not enforce any kind of behavior, it is
+
+00:02:25.680 --> 00:02:27.760
+just for knowledge purpose or
+
+00:02:27.760 --> 00:02:30.400
+documentation purpose, they forgot to
+
+00:02:30.400 --> 00:02:33.440
+update the document which had the
+
+00:02:33.440 --> 00:02:35.519
+specification for the API. Then after
+
+00:02:35.519 --> 00:02:37.840
+let's say a few days or a few weeks or a
+
+00:02:37.840 --> 00:02:39.840
+few months a couple of sprints a new
+
+00:02:39.840 --> 00:02:42.560
+engineer who is not aware of all these
+
+00:02:42.560 --> 00:02:46.160
+API specification or never interacted
+
+00:02:46.160 --> 00:02:48.640
+with this particular endpoint they want
+
+00:02:48.640 --> 00:02:51.200
+to integrate the same API in some other
+
+00:02:51.200 --> 00:02:52.879
+page in our front end. So what they do
+
+00:02:52.879 --> 00:02:54.879
+they find this document which mentions
+
+00:02:54.879 --> 00:02:56.879
+the specification of the API they refer
+
+00:02:56.879 --> 00:02:58.720
+to that they do not refer to the source
+
+00:02:58.720 --> 00:03:00.560
+of truth which is the backend handler
+
+00:03:00.560 --> 00:03:02.800
+they refer to the document which says it
+
+00:03:02.800 --> 00:03:04.239
+is the source of truth and they
+
+00:03:04.239 --> 00:03:06.000
+implement the API as per that which
+
+00:03:06.000 --> 00:03:08.319
+means instead of passing the field
+
+00:03:08.319 --> 00:03:11.360
+column they pass as two since that is
+
+00:03:11.360 --> 00:03:14.000
+what it is recorded in the document and
+
+00:03:14.000 --> 00:03:16.319
+as a result they get a validation error
+
+00:03:16.319 --> 00:03:18.879
+from our back end. That is the issue
+
+00:03:18.879 --> 00:03:22.400
+that is the problem of having different
+
+00:03:22.400 --> 00:03:25.440
+sources of truths for our API endpoints.
+
+00:03:25.440 --> 00:03:27.040
+And one thing you will notice here is
+
+00:03:27.040 --> 00:03:29.680
+this particular problem only arises when
+
+00:03:29.680 --> 00:03:31.360
+we are talking in the context of
+
+00:03:31.360 --> 00:03:33.680
+different network hop which is not
+
+00:03:33.680 --> 00:03:36.720
+within the boundary of our backend. Why?
+
+00:03:36.720 --> 00:03:39.440
+For example, this particular problem of
+
+00:03:39.440 --> 00:03:41.840
+forgetting to rename a field or changing
+
+00:03:41.840 --> 00:03:43.920
+the contract of an endpoint or a
+
+00:03:43.920 --> 00:03:45.760
+function. This does not happen as long
+
+00:03:45.760 --> 00:03:48.080
+as we are within the boundary of our
+
+00:03:48.080 --> 00:03:50.640
+codebase within our backend itself. So
+
+00:03:50.640 --> 00:03:52.560
+we have this particular function in our
+
+00:03:52.560 --> 00:03:54.319
+back end let's say in go and it has a
+
+00:03:54.319 --> 00:03:56.239
+signature which says what are the fields
+
+00:03:56.239 --> 00:03:58.640
+that it is expecting as arguments and
+
+00:03:58.640 --> 00:04:00.720
+what is going to be the return value and
+
+00:04:00.720 --> 00:04:02.959
+as per that we use that function in
+
+00:04:02.959 --> 00:04:04.720
+various places inside our back end. In
+
+00:04:04.720 --> 00:04:06.879
+that scenario after a few days or a few
+
+00:04:06.879 --> 00:04:08.799
+weeks if someone changes the signature
+
+00:04:08.799 --> 00:04:11.760
+of the function itself then all the
+
+00:04:11.760 --> 00:04:13.840
+calling places where that function is
+
+00:04:13.840 --> 00:04:16.320
+being used they will get an immediate
+
+00:04:16.320 --> 00:04:17.680
+error when they are compiling the
+
+00:04:17.680 --> 00:04:19.919
+program if they are passing let's say a
+
+00:04:19.919 --> 00:04:23.040
+strct whose field name got changed in
+
+00:04:23.040 --> 00:04:25.040
+our function that is being called.
+
+00:04:25.040 --> 00:04:28.240
+Similarly, if they change the type from
+
+00:04:28.240 --> 00:04:31.440
+string to integer, then also in all the
+
+00:04:31.440 --> 00:04:32.720
+places where we are calling that
+
+00:04:32.720 --> 00:04:34.240
+function, we'll get an error during
+
+00:04:34.240 --> 00:04:36.160
+compile time, not during runtime. Which
+
+00:04:36.160 --> 00:04:38.479
+means during development only, we will
+
+00:04:38.479 --> 00:04:40.720
+realize that this is breaking and we'll
+
+00:04:40.720 --> 00:04:43.919
+be able to fix that. But if you look at
+
+00:04:43.919 --> 00:04:46.639
+the context of a remote call which is
+
+00:04:46.639 --> 00:04:48.639
+crossing the network boundary, in this
+
+00:04:48.639 --> 00:04:51.840
+case the HTTP protocol boundary, that
+
+00:04:51.840 --> 00:04:53.360
+does not have this kind of protection.
+
+00:04:53.360 --> 00:04:54.960
+Why? because there is no signature. So
+
+00:04:54.960 --> 00:04:57.440
+the only way to find any issues like
+
+00:04:57.440 --> 00:04:59.840
+this whether a field getting renamed or
+
+00:04:59.840 --> 00:05:03.040
+the data type being changed all this can
+
+00:05:03.040 --> 00:05:05.280
+only be found during runtime. We cannot
+
+00:05:05.280 --> 00:05:07.120
+find it during compile time. Unless of
+
+00:05:07.120 --> 00:05:09.039
+course we do all the things that we are
+
+00:05:09.039 --> 00:05:10.720
+going to discuss in this video. Then
+
+00:05:10.720 --> 00:05:12.320
+there is a way to prevent that during
+
+00:05:12.320 --> 00:05:14.240
+development time. That is the idea that
+
+00:05:14.240 --> 00:05:16.720
+we are going to discuss in this complete
+
+00:05:16.720 --> 00:05:19.120
+video which is giving the remote call
+
+00:05:19.120 --> 00:05:21.199
+also a signature. the same kind of
+
+00:05:21.199 --> 00:05:23.840
+protection that we have in a local
+
+00:05:23.840 --> 00:05:26.320
+territory inside our boundary of a
+
+00:05:26.320 --> 00:05:28.320
+particular codebase. We want to give the
+
+00:05:28.320 --> 00:05:31.199
+similar kind of protection across the
+
+00:05:31.199 --> 00:05:33.759
+net boundary also. So we want to freeze
+
+00:05:33.759 --> 00:05:36.240
+signature. We want to document what are
+
+00:05:36.240 --> 00:05:37.840
+the routes that are available. What are
+
+00:05:37.840 --> 00:05:40.080
+the query parameters that a particular
+
+00:05:40.080 --> 00:05:42.240
+endpoint is expecting? What are the path
+
+00:05:42.240 --> 00:05:44.160
+parameters? what are the request body
+
+00:05:44.160 --> 00:05:46.880
+fields that our back end is expecting
+
+00:05:46.880 --> 00:05:49.520
+down to the level of what are the data
+
+00:05:49.520 --> 00:05:52.000
+types of each field in the request body
+
+00:05:52.000 --> 00:05:53.680
+that our back end is expecting.
+
+00:05:53.680 --> 00:05:55.600
+Similarly, we'll also document what are
+
+00:05:55.600 --> 00:05:58.000
+the various kinds of responses that we
+
+00:05:58.000 --> 00:06:00.080
+can expect after calling a particular
+
+00:06:00.080 --> 00:06:02.240
+endpoint. Then the idea is to once we
+
+00:06:02.240 --> 00:06:04.000
+document all these things in a
+
+00:06:04.000 --> 00:06:06.160
+centralized document and it is not going
+
+00:06:06.160 --> 00:06:07.840
+to be a text document or a markdown
+
+00:06:07.840 --> 00:06:10.639
+document. This is going to be a more
+
+00:06:10.639 --> 00:06:13.120
+programmatic document which lets us
+
+00:06:13.120 --> 00:06:15.680
+enforce our contract across the network
+
+00:06:15.680 --> 00:06:17.440
+boundary. And this particular
+
+00:06:17.440 --> 00:06:20.240
+specification is called open API. So an
+
+00:06:20.240 --> 00:06:23.280
+open API description is just a file. It
+
+00:06:23.280 --> 00:06:26.400
+can be in JSON format or in YAML format.
+
+00:06:26.400 --> 00:06:28.720
+It supports both equally. And what does
+
+00:06:28.720 --> 00:06:31.840
+it do? It describes all our API
+
+00:06:31.840 --> 00:06:34.160
+endpoints as a list. And for each
+
+00:06:34.160 --> 00:06:36.160
+endpoint, it describes every single
+
+00:06:36.160 --> 00:06:38.479
+property of that endpoint. the inputs,
+
+00:06:38.479 --> 00:06:40.639
+the outputs and the behavior. So as
+
+00:06:40.639 --> 00:06:43.440
+usual to get a little bit of context and
+
+00:06:43.440 --> 00:06:45.680
+a little bit of history before you start
+
+00:06:45.680 --> 00:06:48.319
+in 2010 there was a startup with the
+
+00:06:48.319 --> 00:06:51.440
+name Warnick and they had an API and
+
+00:06:51.440 --> 00:06:53.680
+they had around six engineers and their
+
+00:06:53.680 --> 00:06:56.479
+customers they wanted their client SDKs
+
+00:06:56.479 --> 00:06:58.240
+their client libraries in various
+
+00:06:58.240 --> 00:07:01.440
+languages in Python in PHP in JavaScript
+
+00:07:01.440 --> 00:07:03.280
+and for each language they also wanted
+
+00:07:03.280 --> 00:07:05.840
+the documentation for that and that is
+
+00:07:05.840 --> 00:07:08.000
+where the origin of open API
+
+00:07:08.000 --> 00:07:10.160
+specification came from. This is Tony
+
+00:07:10.160 --> 00:07:12.639
+Tam the person who started this whole
+
+00:07:12.639 --> 00:07:14.560
+specification and here he is explaining
+
+00:07:14.560 --> 00:07:16.560
+why he did it. What was his motivation
+
+00:07:16.560 --> 00:07:18.560
+to summarize it in one sentence his
+
+00:07:18.560 --> 00:07:21.840
+point was we often code faster then we
+
+00:07:21.840 --> 00:07:24.080
+can document that is the whole
+
+00:07:24.080 --> 00:07:26.000
+motivation of coming up with this
+
+00:07:26.000 --> 00:07:28.319
+specification. So the initial idea is
+
+00:07:28.319 --> 00:07:30.720
+the server should be able to describe
+
+00:07:30.720 --> 00:07:33.039
+itself in a JSON file and then we will
+
+00:07:33.039 --> 00:07:35.759
+have various programs various pieces of
+
+00:07:35.759 --> 00:07:37.680
+software that will read this file for
+
+00:07:37.680 --> 00:07:39.440
+various purposes. Let's say there is
+
+00:07:39.440 --> 00:07:41.120
+going to be a first program which will
+
+00:07:41.120 --> 00:07:42.800
+read this file and it will render the
+
+00:07:42.800 --> 00:07:45.440
+documentation in a userfriendly manner
+
+00:07:45.440 --> 00:07:49.440
+with a very intuitive beautiful and
+
+00:07:49.440 --> 00:07:52.000
+useful UI. Then we'll also have a
+
+00:07:52.000 --> 00:07:53.840
+program which will take the same
+
+00:07:53.840 --> 00:07:56.319
+documentation the same JSON file and it
+
+00:07:56.319 --> 00:07:57.919
+should be able to generate various
+
+00:07:57.919 --> 00:08:00.319
+client libraries for example in PHP in
+
+00:08:00.319 --> 00:08:03.120
+Python in JavaScript in Go Rust whatever
+
+00:08:03.120 --> 00:08:05.440
+language. Why? Because the specification
+
+00:08:05.440 --> 00:08:08.000
+the JSON file itself it is just a
+
+00:08:08.000 --> 00:08:10.960
+description of our backend itself it
+
+00:08:10.960 --> 00:08:12.879
+does not enforce any kind of language.
+
+00:08:12.879 --> 00:08:14.560
+Once you have the description you can
+
+00:08:14.560 --> 00:08:16.720
+implement the client libraries in
+
+00:08:16.720 --> 00:08:18.879
+whatever language that you want based on
+
+00:08:18.879 --> 00:08:20.560
+the primitives of that language. The
+
+00:08:20.560 --> 00:08:22.879
+only thing that you need is a promise
+
+00:08:22.879 --> 00:08:25.840
+that this description this file that you
+
+00:08:25.840 --> 00:08:28.160
+have this is true about your back end.
+
+00:08:28.160 --> 00:08:30.000
+And the reason this document is not
+
+00:08:30.000 --> 00:08:32.880
+textbased and it is a format based for
+
+00:08:32.880 --> 00:08:35.200
+example JSON or YAML is so that any
+
+00:08:35.200 --> 00:08:37.519
+client or any piece of software can
+
+00:08:37.519 --> 00:08:40.080
+easily parse it can understand it can
+
+00:08:40.080 --> 00:08:42.640
+perform various operations on it can do
+
+00:08:42.640 --> 00:08:44.560
+search can do formatting whatever it
+
+00:08:44.560 --> 00:08:46.720
+wants. If we do plain text formatting it
+
+00:08:46.720 --> 00:08:48.880
+is going to be very difficult to have
+
+00:08:48.880 --> 00:08:51.839
+all those convenient programmatic access
+
+00:08:51.839 --> 00:08:54.000
+on that document or the file. So what
+
+00:08:54.000 --> 00:08:56.399
+are the pros? What are the advantages of
+
+00:08:56.399 --> 00:08:58.959
+having this open API specification or
+
+00:08:58.959 --> 00:09:02.240
+open API file? First, it can render the
+
+00:09:02.240 --> 00:09:04.560
+documentation. Now, depending on what
+
+00:09:04.560 --> 00:09:06.320
+documentation library that you're using,
+
+00:09:06.320 --> 00:09:08.480
+it can be just a readonly documentation
+
+00:09:08.480 --> 00:09:11.360
+so that any engineer who wants to
+
+00:09:11.360 --> 00:09:13.519
+integrate that particular API, they can
+
+00:09:13.519 --> 00:09:15.839
+get a heads up on how that particular
+
+00:09:15.839 --> 00:09:19.040
+API behaves and they can integrate it in
+
+00:09:19.040 --> 00:09:20.720
+their language based on that
+
+00:09:20.720 --> 00:09:22.240
+documentation or it can also be
+
+00:09:22.240 --> 00:09:24.240
+interactive which most tools are. For
+
+00:09:24.240 --> 00:09:26.720
+example, Swagger, we have Scalar and
+
+00:09:26.720 --> 00:09:28.800
+countless tools in the market which give
+
+00:09:28.800 --> 00:09:32.160
+you this interactive UI where not only
+
+00:09:32.160 --> 00:09:34.959
+you see the documentation of your APIs,
+
+00:09:34.959 --> 00:09:37.279
+you can also interact with it. You can
+
+00:09:37.279 --> 00:09:39.680
+pass a sample request body, you can add
+
+00:09:39.680 --> 00:09:41.920
+your token there and you can actually do
+
+00:09:41.920 --> 00:09:43.839
+the API call and check the response.
+
+00:09:43.839 --> 00:09:46.560
+Number two, you can also generate client
+
+00:09:46.560 --> 00:09:49.680
+libraries that call that particular API
+
+00:09:49.680 --> 00:09:51.839
+based on the descriptions provided by
+
+00:09:51.839 --> 00:09:54.160
+this specification so that you don't
+
+00:09:54.160 --> 00:09:55.760
+have to write every single condition.
+
+00:09:55.760 --> 00:09:58.959
+You don't need to document every single
+
+00:09:58.959 --> 00:10:01.200
+property of that API. The library just
+
+00:10:01.200 --> 00:10:04.320
+reads that file and completely gives you
+
+00:10:04.320 --> 00:10:06.560
+off-the-shelf function calls which you
+
+00:10:06.560 --> 00:10:08.640
+only need to use. You do not need to do
+
+00:10:08.640 --> 00:10:10.160
+any kind of documentation work.
+
+00:10:10.160 --> 00:10:13.040
+Similarly on the server side also it can
+
+00:10:13.040 --> 00:10:16.160
+generate interfaces or any kind of
+
+00:10:16.160 --> 00:10:18.560
+boilerplate code which otherwise we
+
+00:10:18.560 --> 00:10:20.800
+would have to type it out ourselves and
+
+00:10:20.800 --> 00:10:23.360
+maintain it ourselves and protect it
+
+00:10:23.360 --> 00:10:25.600
+from going out of sync. On top of that,
+
+00:10:25.600 --> 00:10:27.839
+as per our modern libraries, they can
+
+00:10:27.839 --> 00:10:29.839
+also do various validations on top of
+
+00:10:29.839 --> 00:10:32.800
+the incoming request, whether the query
+
+00:10:32.800 --> 00:10:34.720
+parameters, the path parameters, the
+
+00:10:34.720 --> 00:10:36.320
+request body, whatever input that we're
+
+00:10:36.320 --> 00:10:38.480
+getting from our clients. The server can
+
+00:10:38.480 --> 00:10:40.640
+use that specification to do various
+
+00:10:40.640 --> 00:10:42.560
+validation automatically without writing
+
+00:10:42.560 --> 00:10:44.320
+the validation code ourself. the
+
+00:10:44.320 --> 00:10:46.959
+specification since it contains the
+
+00:10:46.959 --> 00:10:48.640
+complete source of truth, complete
+
+00:10:48.640 --> 00:10:50.720
+requirement of our server, it can do the
+
+00:10:50.720 --> 00:10:53.279
+validation for us without us writing the
+
+00:10:53.279 --> 00:10:55.440
+validation code again. So one single
+
+00:10:55.440 --> 00:10:57.760
+file can help you in so many ways. This
+
+00:10:57.760 --> 00:11:00.240
+is the most useful, most productive
+
+00:11:00.240 --> 00:11:02.880
+thing that you can add to your codebase.
+
+00:11:02.880 --> 00:11:04.880
+It does not matter it's for back end,
+
+00:11:04.880 --> 00:11:06.560
+it's for front end, it's for your
+
+00:11:06.560 --> 00:11:08.800
+infrastructure. It is going to help you
+
+00:11:08.800 --> 00:11:10.800
+in every single aspect of your
+
+00:11:10.800 --> 00:11:13.040
+development and every single engineer in
+
+00:11:13.040 --> 00:11:15.279
+some way or other. Okay. If we open the
+
+00:11:15.279 --> 00:11:16.959
+specification itself, this is the
+
+00:11:16.959 --> 00:11:18.720
+technical definition it provides. There
+
+00:11:18.720 --> 00:11:20.320
+are three different things in that
+
+00:11:20.320 --> 00:11:22.880
+sentence. Language agnostic which means
+
+00:11:22.880 --> 00:11:25.839
+the open API file. It does not care
+
+00:11:25.839 --> 00:11:28.640
+whether your server is in Go, it is in
+
+00:11:28.640 --> 00:11:32.160
+NodeJS, it is in Python, Java, PHP. It
+
+00:11:32.160 --> 00:11:34.880
+does not matter because it documents the
+
+00:11:34.880 --> 00:11:37.279
+behavior and the requirement and the
+
+00:11:37.279 --> 00:11:40.240
+outputs. It does not care about which
+
+00:11:40.240 --> 00:11:41.680
+programming language that you are going
+
+00:11:41.680 --> 00:11:44.320
+to implement the behavior in. The next
+
+00:11:44.320 --> 00:11:46.720
+segment is humans and computers. Which
+
+00:11:46.720 --> 00:11:49.360
+means the same file can help you
+
+00:11:49.360 --> 00:11:52.800
+generate a very convenient interactive
+
+00:11:52.800 --> 00:11:54.959
+API documentation where you can test
+
+00:11:54.959 --> 00:11:57.680
+your APIs, you can document your APIs
+
+00:11:57.680 --> 00:11:59.839
+which is going to be used by humans. In
+
+00:11:59.839 --> 00:12:01.680
+the same time, computers, which means
+
+00:12:01.680 --> 00:12:04.800
+your programs, your softwares, they can
+
+00:12:04.800 --> 00:12:07.120
+parse this file to generate code for
+
+00:12:07.120 --> 00:12:09.120
+themselves, to generate validations for
+
+00:12:09.120 --> 00:12:11.440
+themselves and all the other stuff
+
+00:12:11.440 --> 00:12:14.240
+without the human having to be involved
+
+00:12:14.240 --> 00:12:15.839
+in that. And the third segment is
+
+00:12:15.839 --> 00:12:18.720
+without source code, documentation and
+
+00:12:18.720 --> 00:12:20.800
+traffic inspection. This is exactly what
+
+00:12:20.800 --> 00:12:22.720
+we discussed at the start of this video
+
+00:12:22.720 --> 00:12:25.360
+that you don't have to go read the
+
+00:12:25.360 --> 00:12:27.200
+actual implementation in your service,
+
+00:12:27.200 --> 00:12:29.360
+in your back end. You don't have to read
+
+00:12:29.360 --> 00:12:32.720
+a text document which might have gone
+
+00:12:32.720 --> 00:12:34.800
+stale or you don't have to open your
+
+00:12:34.800 --> 00:12:37.519
+network tab to check how the API works,
+
+00:12:37.519 --> 00:12:39.279
+how it responds, how it throws
+
+00:12:39.279 --> 00:12:41.279
+validation errors. You don't have to do
+
+00:12:41.279 --> 00:12:43.600
+any of that to understand the API. You
+
+00:12:43.600 --> 00:12:45.760
+only need this one specification file.
+
+00:12:45.760 --> 00:12:47.279
+While discussing about open API
+
+00:12:47.279 --> 00:12:48.720
+specification, there are four different
+
+00:12:48.720 --> 00:12:50.720
+things that usually get confused with
+
+00:12:50.720 --> 00:12:52.800
+each other. The first one is open API
+
+00:12:52.800 --> 00:12:55.519
+specifications also called as OAS. This
+
+00:12:55.519 --> 00:12:58.000
+is the set of rules which says things
+
+00:12:58.000 --> 00:13:01.360
+like which fields should exist and what
+
+00:13:01.360 --> 00:13:04.240
+they exactly mean. Then comes open API
+
+00:13:04.240 --> 00:13:07.440
+description aka O a. This is your file
+
+00:13:07.440 --> 00:13:10.320
+and this file should and must obey every
+
+00:13:10.320 --> 00:13:12.959
+single rule from open API specification
+
+00:13:12.959 --> 00:13:14.880
+and this file is usually called open
+
+00:13:14.880 --> 00:13:17.680
+API.json or open API.l. This is the
+
+00:13:17.680 --> 00:13:20.079
+actual physical thing. Then the open API
+
+00:13:20.079 --> 00:13:22.959
+initiative aka O AI. This is the
+
+00:13:22.959 --> 00:13:25.440
+organization which publishes the
+
+00:13:25.440 --> 00:13:28.000
+specification, the set of rules and it
+
+00:13:28.000 --> 00:13:29.920
+maintains them. It improves them over
+
+00:13:29.920 --> 00:13:32.320
+time and so on. This organization is
+
+00:13:32.320 --> 00:13:34.800
+also part of the Linux Foundation, one
+
+00:13:34.800 --> 00:13:37.680
+of the biggest open-source foundations
+
+00:13:37.680 --> 00:13:39.519
+that we have. And the last thing is
+
+00:13:39.519 --> 00:13:42.399
+Swagger. When they started up this whole
+
+00:13:42.399 --> 00:13:45.040
+initiative of having this specification,
+
+00:13:45.040 --> 00:13:47.839
+this was the first name, the old name of
+
+00:13:47.839 --> 00:13:50.720
+our open API specification. It used to
+
+00:13:50.720 --> 00:13:53.040
+be called Swagger. Now, swagget does not
+
+00:13:53.040 --> 00:13:55.200
+mean open API specification. It just
+
+00:13:55.200 --> 00:13:57.680
+means it is just the name of one of the
+
+00:13:57.680 --> 00:13:59.199
+tools that we have which is the
+
+00:13:59.199 --> 00:14:01.120
+interactive UI that I mentioned where
+
+00:14:01.120 --> 00:14:02.800
+you can test your APIs. You can see the
+
+00:14:02.800 --> 00:14:05.360
+responses of your API. So when someone
+
+00:14:05.360 --> 00:14:07.360
+says the swagger file, they mean the
+
+00:14:07.360 --> 00:14:09.760
+open API description, the open API.json
+
+00:14:09.760 --> 00:14:12.320
+or open API.l. But if someone says the
+
+00:14:12.320 --> 00:14:14.639
+swagger UI, they mean the tool that
+
+00:14:14.639 --> 00:14:17.920
+actually renders that file in a UI where
+
+00:14:17.920 --> 00:14:19.760
+you can test your APIs or document your
+
+00:14:19.760 --> 00:14:23.440
+APIs. The file is just a JSON object.
+
+00:14:23.440 --> 00:14:26.959
+You can either write it in JSON or YAML.
+
+00:14:26.959 --> 00:14:28.880
+They both are interchangeable. They both
+
+00:14:28.880 --> 00:14:31.360
+have the same set of features. It just
+
+00:14:31.360 --> 00:14:33.360
+depends on what tooling that you're
+
+00:14:33.360 --> 00:14:36.800
+using and which format the tool
+
+00:14:36.800 --> 00:14:39.600
+supports. Usually all the tools support
+
+00:14:39.600 --> 00:14:41.600
+both the formats. So as I said it is
+
+00:14:41.600 --> 00:14:43.920
+interchangeable. And since YAML is the
+
+00:14:43.920 --> 00:14:46.560
+superset of JSON, most people write YAML
+
+00:14:46.560 --> 00:14:49.040
+because JSON does not allow you to write
+
+00:14:49.040 --> 00:14:51.279
+comments in the code. YAML allows that.
+
+00:14:51.279 --> 00:14:54.079
+So here you can see this is the JSON
+
+00:14:54.079 --> 00:14:56.240
+format and this is the YAML format for
+
+00:14:56.240 --> 00:14:58.320
+the same object just a different format.
+
+00:14:58.320 --> 00:15:01.680
+So in 2010, Warnick, the company that I
+
+00:15:01.680 --> 00:15:03.440
+just mentioned, to solve their own
+
+00:15:03.440 --> 00:15:07.519
+problem of their customers demanding
+
+00:15:07.519 --> 00:15:09.519
+various client libraries in various
+
+00:15:09.519 --> 00:15:11.680
+languages, they built this JSON
+
+00:15:11.680 --> 00:15:14.320
+description of their own API and they
+
+00:15:14.320 --> 00:15:16.639
+also built this page which takes that
+
+00:15:16.639 --> 00:15:19.920
+JSON file and it builds a UI from that
+
+00:15:19.920 --> 00:15:22.320
+file itself. And one of the designers in
+
+00:15:22.320 --> 00:15:24.480
+their team, they named it Swagger. After
+
+00:15:24.480 --> 00:15:27.519
+a year from that, Swagger 1.0 was open
+
+00:15:27.519 --> 00:15:31.199
+sourced. Then in 2014 we had Swagger 2.0
+
+00:15:31.199 --> 00:15:33.519
+and that is about the same time when the
+
+00:15:33.519 --> 00:15:36.480
+adoption started growing. In 2015 a
+
+00:15:36.480 --> 00:15:38.560
+tools company called Smart Bear they
+
+00:15:38.560 --> 00:15:40.160
+bought Swagger and eventually they
+
+00:15:40.160 --> 00:15:43.120
+donated the specification to the Linux
+
+00:15:43.120 --> 00:15:44.720
+Foundation and some of the founding
+
+00:15:44.720 --> 00:15:47.279
+members here were Google, Microsoft,
+
+00:15:47.279 --> 00:15:50.480
+IBM, PayPal and other very big companies
+
+00:15:50.480 --> 00:15:51.839
+and this is the announcement that
+
+00:15:51.839 --> 00:15:54.560
+happened back then. Then in January 2016
+
+00:15:54.560 --> 00:15:56.639
+the specification was renamed to open
+
+00:15:56.639 --> 00:15:59.040
+API without changing any of the content.
+
+00:15:59.040 --> 00:16:02.480
+So open API 2.0 and swagger 2.0 means
+
+00:16:02.480 --> 00:16:04.000
+the same thing. They have the same
+
+00:16:04.000 --> 00:16:06.079
+content. They just renamed the name of
+
+00:16:06.079 --> 00:16:08.399
+the specification. And today when I
+
+00:16:08.399 --> 00:16:11.279
+making this video the current version of
+
+00:16:11.279 --> 00:16:14.399
+open API specification is 3.2.0. But we
+
+00:16:14.399 --> 00:16:17.199
+still write 3.1 versions. Why? Because
+
+00:16:17.199 --> 00:16:19.519
+every tool that is in the market today
+
+00:16:19.519 --> 00:16:21.600
+which interacts with this open API
+
+00:16:21.600 --> 00:16:23.360
+specification for various purposes
+
+00:16:23.360 --> 00:16:26.160
+either to render the UI for interacting
+
+00:16:26.160 --> 00:16:28.399
+with our API documentation or to
+
+00:16:28.399 --> 00:16:30.639
+generate client libraries or to generate
+
+00:16:30.639 --> 00:16:33.440
+a type specification for our front end.
+
+00:16:33.440 --> 00:16:35.680
+All these tools that we have available
+
+00:16:35.680 --> 00:16:37.839
+most of them are still running and only
+
+00:16:37.839 --> 00:16:40.320
+support the 3.1 version. Okay. Now
+
+00:16:40.320 --> 00:16:43.120
+coming to the file to the specification
+
+00:16:43.120 --> 00:16:46.399
+itself. what we are going to build a
+
+00:16:46.399 --> 00:16:49.040
+real description of our board of the
+
+00:16:49.040 --> 00:16:50.959
+task board that we saw in the last video
+
+00:16:50.959 --> 00:16:52.800
+or last to last video and then we will
+
+00:16:52.800 --> 00:16:54.639
+go through every single object that is
+
+00:16:54.639 --> 00:16:57.199
+inside that description. So this is the
+
+00:16:57.199 --> 00:16:59.279
+smallest version of the open API
+
+00:16:59.279 --> 00:17:01.519
+description file that is possible. It
+
+00:17:01.519 --> 00:17:04.079
+has three fields. Open API which says
+
+00:17:04.079 --> 00:17:06.799
+which version of the specification that
+
+00:17:06.799 --> 00:17:08.880
+this file follows. Since there have been
+
+00:17:08.880 --> 00:17:10.880
+so many versions in the past few years
+
+00:17:10.880 --> 00:17:13.919
+and there are still tools which work and
+
+00:17:13.919 --> 00:17:16.240
+run on particular versions, most of them
+
+00:17:16.240 --> 00:17:18.160
+are still operational. It's not that all
+
+00:17:18.160 --> 00:17:21.919
+of them have already migrated to the 3.1
+
+00:17:21.919 --> 00:17:24.079
+version. So that is why specifying the
+
+00:17:24.079 --> 00:17:26.079
+version of the open API specification is
+
+00:17:26.079 --> 00:17:28.000
+important here. Then we have info which
+
+00:17:28.000 --> 00:17:31.440
+has a title and a version. We have paths
+
+00:17:31.440 --> 00:17:33.679
+which lists all the API endpoints that
+
+00:17:33.679 --> 00:17:35.520
+are available for this server. In this
+
+00:17:35.520 --> 00:17:37.360
+case, this is empty because we have not
+
+00:17:37.360 --> 00:17:39.440
+started adding the endpoints yet. But
+
+00:17:39.440 --> 00:17:42.080
+this is the minimum amount of fields
+
+00:17:42.080 --> 00:17:44.880
+that you need to add to this file to
+
+00:17:44.880 --> 00:17:47.440
+call it as a valid open API description
+
+00:17:47.440 --> 00:17:49.039
+file. One thing that is confusing here
+
+00:17:49.039 --> 00:17:51.200
+is the two different kinds of version.
+
+00:17:51.200 --> 00:17:53.120
+First is the open API version which is
+
+00:17:53.120 --> 00:17:55.280
+the version of the specification which
+
+00:17:55.280 --> 00:17:58.240
+is 3.1.1 the open API specification.
+
+00:17:58.240 --> 00:18:00.400
+Then we have a version inside the info
+
+00:18:00.400 --> 00:18:03.280
+which is the API's version which is our
+
+00:18:03.280 --> 00:18:05.919
+backends version which is internal to us
+
+00:18:05.919 --> 00:18:07.760
+since if you remember the routing video
+
+00:18:07.760 --> 00:18:09.520
+we had discussed about versioning route
+
+00:18:09.520 --> 00:18:11.280
+versioning internal. So at the root
+
+00:18:11.280 --> 00:18:13.919
+these are the fields that are mandatory
+
+00:18:13.919 --> 00:18:16.480
+the open API and info those are the
+
+00:18:16.480 --> 00:18:18.720
+required fields then at least you need
+
+00:18:18.720 --> 00:18:21.200
+one out of these three either paths or
+
+00:18:21.200 --> 00:18:23.360
+components or web hooks. Then we have
+
+00:18:23.360 --> 00:18:26.320
+servers which says where exactly does
+
+00:18:26.320 --> 00:18:28.960
+the API live which says what is the
+
+00:18:28.960 --> 00:18:31.520
+address of our API back end. Then we
+
+00:18:31.520 --> 00:18:34.000
+have security which describes any
+
+00:18:34.000 --> 00:18:35.840
+features of our authentication for all
+
+00:18:35.840 --> 00:18:37.760
+the API endpoints. We also have tags
+
+00:18:37.760 --> 00:18:41.280
+here in case you want to group various
+
+00:18:41.280 --> 00:18:43.919
+API endpoints together. Okay. Now let's
+
+00:18:43.919 --> 00:18:46.160
+open a actual file and then we will go
+
+00:18:46.160 --> 00:18:48.080
+through that. First we have servers and
+
+00:18:48.080 --> 00:18:50.160
+here it is a list. Why? because we can
+
+00:18:50.160 --> 00:18:53.120
+have more than one place where our back
+
+00:18:53.120 --> 00:18:55.600
+end is hosted. It can be our local
+
+00:18:55.600 --> 00:18:58.640
+server which means a local host URL. It
+
+00:18:58.640 --> 00:19:00.480
+can be our staging server or it can be
+
+00:19:00.480 --> 00:19:02.320
+our production server. And since this is
+
+00:19:02.320 --> 00:19:05.039
+running in our local, we have a URL
+
+00:19:05.039 --> 00:19:07.679
+called localhost the port of 80080. And
+
+00:19:07.679 --> 00:19:10.799
+since we have documented or we have
+
+00:19:10.799 --> 00:19:14.480
+written the address of our backend API
+
+00:19:14.480 --> 00:19:17.360
+here, from here on we only need to add
+
+00:19:17.360 --> 00:19:20.080
+the end points. We do not have to write
+
+00:19:20.080 --> 00:19:22.320
+the whole address of our back end every
+
+00:19:22.320 --> 00:19:24.400
+time for each endpoint that we are going
+
+00:19:24.400 --> 00:19:26.559
+to document. That is the one convenience
+
+00:19:26.559 --> 00:19:29.600
+here. You write the fixed base URL for
+
+00:19:29.600 --> 00:19:31.200
+your back end here. And after that you
+
+00:19:31.200 --> 00:19:32.880
+just write the endpoints. Then we have
+
+00:19:32.880 --> 00:19:35.840
+paths which is a map. The keys are the
+
+00:19:35.840 --> 00:19:38.559
+endpoint paths and every key must start
+
+00:19:38.559 --> 00:19:41.200
+with a slash. The value under each key
+
+00:19:41.200 --> 00:19:44.160
+is called a path item. And the path item
+
+00:19:44.160 --> 00:19:45.840
+basically means everything that you can
+
+00:19:45.840 --> 00:19:48.160
+do at that address which is going to
+
+00:19:48.160 --> 00:19:51.760
+have one entry per HTTP method. So under
+
+00:19:51.760 --> 00:19:55.760
+/ API/board we have get and under/ API/
+
+00:19:55.760 --> 00:19:57.760
+move we have post. There can be other
+
+00:19:57.760 --> 00:20:00.240
+methods here also get post, put, patch,
+
+00:20:00.240 --> 00:20:02.559
+delete and in some cases head options
+
+00:20:02.559 --> 00:20:04.720
+and all this stuff whatever HTTP methods
+
+00:20:04.720 --> 00:20:07.120
+that we have available. If we have any
+
+00:20:07.120 --> 00:20:09.120
+dynamic portion in our path, for
+
+00:20:09.120 --> 00:20:11.440
+example, we have studied about path
+
+00:20:11.440 --> 00:20:13.679
+parameters where the standard HTTP
+
+00:20:13.679 --> 00:20:15.919
+semantic is if you want to fetch a
+
+00:20:15.919 --> 00:20:18.400
+particular entity by its ID. So instead
+
+00:20:18.400 --> 00:20:20.480
+of adding it in the query parameter or
+
+00:20:20.480 --> 00:20:22.799
+search parameter, what we do? We add it
+
+00:20:22.799 --> 00:20:25.120
+in the path parameter which means let's
+
+00:20:25.120 --> 00:20:27.280
+say we want to fetch a particular task.
+
+00:20:27.280 --> 00:20:30.480
+then the endpoint will look like API/
+
+00:20:30.480 --> 00:20:33.840
+tasks slash 1 or 2 or 3 or a UU ID
+
+00:20:33.840 --> 00:20:36.320
+whatever the ID of the task is. So since
+
+00:20:36.320 --> 00:20:39.039
+that ID portion is not something that we
+
+00:20:39.039 --> 00:20:41.039
+can document beforehand because that is
+
+00:20:41.039 --> 00:20:43.200
+a dynamic portion which only the client
+
+00:20:43.200 --> 00:20:45.520
+can pass. So that is what we call as a
+
+00:20:45.520 --> 00:20:48.240
+dynamic portion and to represent dynamic
+
+00:20:48.240 --> 00:20:50.640
+portions in the open API specification
+
+00:20:50.640 --> 00:20:52.799
+we use curly braces. Okay. Now each
+
+00:20:52.799 --> 00:20:54.880
+method is an operation and an operation
+
+00:20:54.880 --> 00:20:57.200
+has a summary which is a oneliner and a
+
+00:20:57.200 --> 00:20:59.360
+description which can be longer and it
+
+00:20:59.360 --> 00:21:01.520
+also supports markdown if you want to
+
+00:21:01.520 --> 00:21:04.159
+add a table or some kind of markdown
+
+00:21:04.159 --> 00:21:06.559
+formatting to make it more useful or add
+
+00:21:06.559 --> 00:21:08.880
+more information. It also has tags so
+
+00:21:08.880 --> 00:21:10.799
+that the document when it is rendering
+
+00:21:10.799 --> 00:21:12.400
+it can group things. Let's say you want
+
+00:21:12.400 --> 00:21:15.200
+to group all the task related API
+
+00:21:15.200 --> 00:21:17.280
+endpoints in one place then you can use
+
+00:21:17.280 --> 00:21:19.919
+tags. It has an operation ID which is
+
+00:21:19.919 --> 00:21:22.400
+just a way to give a unique name for
+
+00:21:22.400 --> 00:21:26.240
+this operation. And the best practice is
+
+00:21:26.240 --> 00:21:28.799
+to write the operation name as a
+
+00:21:28.799 --> 00:21:31.360
+function name. Why? Because we will see
+
+00:21:31.360 --> 00:21:33.760
+in a bit. This is the field the
+
+00:21:33.760 --> 00:21:35.440
+operation ID which we write in the
+
+00:21:35.440 --> 00:21:36.960
+format of a function name. This
+
+00:21:36.960 --> 00:21:38.799
+eventually becomes an actual function
+
+00:21:38.799 --> 00:21:41.679
+when we start using this open API file
+
+00:21:41.679 --> 00:21:44.000
+in one of our libraries which will
+
+00:21:44.000 --> 00:21:46.159
+convert all these entries, all these
+
+00:21:46.159 --> 00:21:48.559
+operations, all these descriptions of
+
+00:21:48.559 --> 00:21:50.960
+our API endpoints to actual functions
+
+00:21:50.960 --> 00:21:52.880
+automatically. We don't have to write
+
+00:21:52.880 --> 00:21:55.280
+those functions and then we will use
+
+00:21:55.280 --> 00:21:57.039
+those functions in our clients, in our
+
+00:21:57.039 --> 00:21:59.120
+browsers, in our JavaScript, React or
+
+00:21:59.120 --> 00:22:00.880
+front end, anywhere to interact with our
+
+00:22:00.880 --> 00:22:02.799
+API without having to document or
+
+00:22:02.799 --> 00:22:04.720
+without having to implement this
+
+00:22:04.720 --> 00:22:06.880
+description. these properties ourselves
+
+00:22:06.880 --> 00:22:09.039
+in our code. So this field is very
+
+00:22:09.039 --> 00:22:10.720
+important here and it is important that
+
+00:22:10.720 --> 00:22:13.760
+you format it as a function name so that
+
+00:22:13.760 --> 00:22:16.720
+when eventually this becomes a function
+
+00:22:16.720 --> 00:22:18.640
+you call this function as a get board
+
+00:22:18.640 --> 00:22:20.559
+and it has to be unique across the whole
+
+00:22:20.559 --> 00:22:22.480
+file the whole specification and then
+
+00:22:22.480 --> 00:22:24.480
+the operation also has parameters a
+
+00:22:24.480 --> 00:22:26.880
+request body and responses and so on.
+
+00:22:26.880 --> 00:22:28.640
+There can be two different kinds of
+
+00:22:28.640 --> 00:22:31.520
+inputs. first parameters which can live
+
+00:22:31.520 --> 00:22:33.440
+in different places. For example, they
+
+00:22:33.440 --> 00:22:35.760
+can live in the path for which we call
+
+00:22:35.760 --> 00:22:38.240
+as path parameters. They can live in the
+
+00:22:38.240 --> 00:22:40.159
+query string which we call as query
+
+00:22:40.159 --> 00:22:42.159
+parameters. They can also live in header
+
+00:22:42.159 --> 00:22:44.400
+which we will treat as HTTP headers.
+
+00:22:44.400 --> 00:22:46.240
+They can also live in cookie and the
+
+00:22:46.240 --> 00:22:49.440
+location whether it is query or path or
+
+00:22:49.440 --> 00:22:52.159
+header or cookie that is the in field
+
+00:22:52.159 --> 00:22:53.919
+that we are seeing here. The request
+
+00:22:53.919 --> 00:22:56.640
+body if we have a post request or a put
+
+00:22:56.640 --> 00:22:58.640
+request or a patch request then the
+
+00:22:58.640 --> 00:23:00.720
+request body is that payload. If we take
+
+00:23:00.720 --> 00:23:03.200
+a look at our polling endpoint it takes
+
+00:23:03.200 --> 00:23:05.679
+since which is a query parameter and the
+
+00:23:05.679 --> 00:23:08.320
+data type is integer and what it means
+
+00:23:08.320 --> 00:23:10.480
+it is the last sequence number the
+
+00:23:10.480 --> 00:23:12.880
+client has received. And if you look at
+
+00:23:12.880 --> 00:23:15.679
+the events endpoint the same value can
+
+00:23:15.679 --> 00:23:18.320
+also show up in the header as last event
+
+00:23:18.320 --> 00:23:20.480
+ID which is sent by the browser itself
+
+00:23:20.480 --> 00:23:22.480
+to reconnect to the stream. Now coming
+
+00:23:22.480 --> 00:23:25.679
+back a parameter has a name and a field
+
+00:23:25.679 --> 00:23:28.480
+called in to write the location. It can
+
+00:23:28.480 --> 00:23:30.799
+be query, it can be path, it can be
+
+00:23:30.799 --> 00:23:32.799
+header, it can be cookie and so on. But
+
+00:23:32.799 --> 00:23:34.880
+all of those are called parameters only.
+
+00:23:34.880 --> 00:23:37.440
+It can have a required flag to mention
+
+00:23:37.440 --> 00:23:39.520
+whether this has to be there or not
+
+00:23:39.520 --> 00:23:41.280
+whether we want to enforce any kind of
+
+00:23:41.280 --> 00:23:44.400
+validation or not. And then a schema for
+
+00:23:44.400 --> 00:23:46.480
+its value itself. Path parameters have
+
+00:23:46.480 --> 00:23:49.440
+to be required otherwise the URL does
+
+00:23:49.440 --> 00:23:51.520
+not make sense. We cannot construct a
+
+00:23:51.520 --> 00:23:53.840
+URL by keeping the path parameter as
+
+00:23:53.840 --> 00:23:56.159
+optional because they turn into two
+
+00:23:56.159 --> 00:23:58.080
+different kinds of URLs. So path
+
+00:23:58.080 --> 00:24:00.480
+parameters are always required. And then
+
+00:24:00.480 --> 00:24:03.520
+to document our request body which can
+
+00:24:03.520 --> 00:24:05.600
+come in a post request, patch request,
+
+00:24:05.600 --> 00:24:07.600
+put request to document that we have the
+
+00:24:07.600 --> 00:24:09.760
+request body field and it is described
+
+00:24:09.760 --> 00:24:12.159
+by the content. What is a content? It is
+
+00:24:12.159 --> 00:24:15.039
+the map of the media type to the shape
+
+00:24:15.039 --> 00:24:16.799
+of the body. A media type basically
+
+00:24:16.799 --> 00:24:19.919
+means the label that we have in the
+
+00:24:19.919 --> 00:24:21.600
+content type header. Usually we write
+
+00:24:21.600 --> 00:24:23.120
+application JSON whenever we are
+
+00:24:23.120 --> 00:24:26.080
+interacting with our uh back end to send
+
+00:24:26.080 --> 00:24:27.679
+or receive any kind of data in the
+
+00:24:27.679 --> 00:24:29.360
+format of JSON. We also use
+
+00:24:29.360 --> 00:24:32.080
+multiart/form data whenever we are doing
+
+00:24:32.080 --> 00:24:34.559
+any kind of file uploads. And we also
+
+00:24:34.559 --> 00:24:38.159
+have another common one application/x
+
+00:24:38.159 --> 00:24:41.039
+www form URL encoded which is used for
+
+00:24:41.039 --> 00:24:43.440
+an HTML form which is very common before
+
+00:24:43.440 --> 00:24:45.679
+in this era of single page applications
+
+00:24:45.679 --> 00:24:47.919
+it is not as common but you can still
+
+00:24:47.919 --> 00:24:49.919
+use it and under each media type you
+
+00:24:49.919 --> 00:24:51.440
+have to write a schema. So if you look
+
+00:24:51.440 --> 00:24:53.919
+at our move endpoint, it accepts
+
+00:24:53.919 --> 00:24:57.039
+application JSON. So it requires a JSON
+
+00:24:57.039 --> 00:24:58.799
+formatted data in the stringified
+
+00:24:58.799 --> 00:25:01.360
+version of course since we are traveling
+
+00:25:01.360 --> 00:25:03.600
+across the network boundary and it has
+
+00:25:03.600 --> 00:25:06.880
+three fields task ID and actor and here
+
+00:25:06.880 --> 00:25:09.360
+the description says that the task ID
+
+00:25:09.360 --> 00:25:11.200
+and the two fields they are both
+
+00:25:11.200 --> 00:25:13.039
+required. If you don't pass it the back
+
+00:25:13.039 --> 00:25:15.279
+end is going to throw error. So this is
+
+00:25:15.279 --> 00:25:17.840
+specifying the behavior of what the back
+
+00:25:17.840 --> 00:25:21.039
+end is going to do without us having to
+
+00:25:21.039 --> 00:25:23.279
+check the backend code itself. So that
+
+00:25:23.279 --> 00:25:25.039
+is the whole point of having this file.
+
+00:25:25.039 --> 00:25:27.360
+Then it also says that the actor field
+
+00:25:27.360 --> 00:25:29.440
+is optional. If you pass something then
+
+00:25:29.440 --> 00:25:31.360
+that is going to be respected by the
+
+00:25:31.360 --> 00:25:33.760
+back end. But if you don't pass anything
+
+00:25:33.760 --> 00:25:36.320
+then by default it is going to be set as
+
+00:25:36.320 --> 00:25:38.640
+guest. The back end is going to set this
+
+00:25:38.640 --> 00:25:40.799
+fields value as guest. If you don't pass
+
+00:25:40.799 --> 00:25:42.559
+anything then we have outputs basically
+
+00:25:42.559 --> 00:25:44.640
+responses and we already know that each
+
+00:25:44.640 --> 00:25:47.520
+response is associated with a code and
+
+00:25:47.520 --> 00:25:51.440
+that code can imply whether the response
+
+00:25:51.440 --> 00:25:53.760
+is a successful response or a failure
+
+00:25:53.760 --> 00:25:55.600
+response based on the code that it is
+
+00:25:55.600 --> 00:25:59.200
+using. So any 200 related code is called
+
+00:25:59.200 --> 00:26:01.200
+successful 300 related codes are
+
+00:26:01.200 --> 00:26:03.600
+redirects 400 related codes are client
+
+00:26:03.600 --> 00:26:06.000
+errors and 500 related codes are server
+
+00:26:06.000 --> 00:26:07.520
+errors which we have already discussed
+
+00:26:07.520 --> 00:26:10.480
+in our HTTP video. So the status code
+
+00:26:10.480 --> 00:26:12.640
+you have to write in quotes. So under
+
+00:26:12.640 --> 00:26:14.720
+quotes you have to write 200 if it is a
+
+00:26:14.720 --> 00:26:16.640
+successful response. And each response
+
+00:26:16.640 --> 00:26:19.200
+should have a description and it also
+
+00:26:19.200 --> 00:26:21.919
+usually has content which means a media
+
+00:26:21.919 --> 00:26:23.840
+type and a schema which looks similar to
+
+00:26:23.840 --> 00:26:25.440
+the request body but it is going to be
+
+00:26:25.440 --> 00:26:27.200
+the response body but the description
+
+00:26:27.200 --> 00:26:29.600
+format is similar. So if you look at our
+
+00:26:29.600 --> 00:26:32.080
+move operation, it lists four different
+
+00:26:32.080 --> 00:26:34.720
+status codes that are possible from by
+
+00:26:34.720 --> 00:26:36.720
+calling this particular API endpoint. If
+
+00:26:36.720 --> 00:26:39.360
+it is 200 then it is going to send back
+
+00:26:39.360 --> 00:26:42.400
+the event data in this format. If it is
+
+00:26:42.400 --> 00:26:45.279
+400 then we are not going to get the
+
+00:26:45.279 --> 00:26:47.840
+response in the event schema. It is
+
+00:26:47.840 --> 00:26:49.679
+going to be an error response. If it is
+
+00:26:49.679 --> 00:26:51.840
+404 which means there is no task with
+
+00:26:51.840 --> 00:26:53.919
+that ID. So that is also going to be an
+
+00:26:53.919 --> 00:26:56.240
+error response. And if it is 502 it
+
+00:26:56.240 --> 00:26:59.120
+means that the move operation itself was
+
+00:26:59.120 --> 00:27:03.120
+successful but we were unable to publish
+
+00:27:03.120 --> 00:27:05.760
+it to the message bus. And now comes the
+
+00:27:05.760 --> 00:27:08.480
+schema object. The mechanism which
+
+00:27:08.480 --> 00:27:11.440
+actually documents all the data types,
+
+00:27:11.440 --> 00:27:13.120
+all the fields and everything that your
+
+00:27:13.120 --> 00:27:15.279
+client is going to use the most. So the
+
+00:27:15.279 --> 00:27:18.000
+schema object, it describes the
+
+00:27:18.000 --> 00:27:20.480
+structure of each field that it
+
+00:27:20.480 --> 00:27:22.720
+contains. It has a type which can be
+
+00:27:22.720 --> 00:27:24.880
+either a string or a number or an
+
+00:27:24.880 --> 00:27:27.360
+integer or a boolean or an array or an
+
+00:27:27.360 --> 00:27:29.840
+object or null. If it is an object that
+
+00:27:29.840 --> 00:27:32.320
+obviously will have its key and values.
+
+00:27:32.320 --> 00:27:34.799
+The key will have to be a string and the
+
+00:27:34.799 --> 00:27:37.520
+value again can be any of the data
+
+00:27:37.520 --> 00:27:39.200
+types. A string, number, integer,
+
+00:27:39.200 --> 00:27:41.440
+boolean, array or another object itself.
+
+00:27:41.440 --> 00:27:43.760
+If it is a string then it can have a
+
+00:27:43.760 --> 00:27:45.919
+minimum length or a maximum length or
+
+00:27:45.919 --> 00:27:47.600
+you can also specify a particular
+
+00:27:47.600 --> 00:27:49.840
+pattern that the string has to match. Or
+
+00:27:49.840 --> 00:27:53.200
+if it is a set of allowed values or an
+
+00:27:53.200 --> 00:27:55.520
+enum let's say it is a string like
+
+00:27:55.520 --> 00:27:58.240
+status which can either have active
+
+00:27:58.240 --> 00:28:00.399
+inactive deleted all these things then
+
+00:28:00.399 --> 00:28:02.799
+you want to enforce that the field
+
+00:28:02.799 --> 00:28:06.640
+should only contain one of these values
+
+00:28:06.640 --> 00:28:08.399
+that is where you will use an enum.
+
+00:28:08.399 --> 00:28:10.080
+Similarly if you have a number it will
+
+00:28:10.080 --> 00:28:13.120
+also have minimum or maximum. For array
+
+00:28:13.120 --> 00:28:15.120
+it is going to have items and for each
+
+00:28:15.120 --> 00:28:17.120
+item you again have to define the schema
+
+00:28:17.120 --> 00:28:19.200
+of that which can again be a string,
+
+00:28:19.200 --> 00:28:21.440
+number, integer, boolean, array, object
+
+00:28:21.440 --> 00:28:23.840
+and so on. So with all these properties
+
+00:28:23.840 --> 00:28:26.720
+of the schema, it is possible to define
+
+00:28:26.720 --> 00:28:28.799
+pretty much any structure, any kind of
+
+00:28:28.799 --> 00:28:31.360
+data type you want by composing the
+
+00:28:31.360 --> 00:28:33.200
+properties of the schema on top of each
+
+00:28:33.200 --> 00:28:35.520
+other. You also have a section for
+
+00:28:35.520 --> 00:28:38.320
+defining your authentication properties,
+
+00:28:38.320 --> 00:28:39.919
+what kind of token you are sending and
+
+00:28:39.919 --> 00:28:41.919
+all those stuff. So instead of going
+
+00:28:41.919 --> 00:28:43.840
+every single property of this file,
+
+00:28:43.840 --> 00:28:45.840
+let's get into the more practical side
+
+00:28:45.840 --> 00:28:47.600
+of it. Something that you're actually
+
+00:28:47.600 --> 00:28:49.200
+going to use in your day-to-day
+
+00:28:49.200 --> 00:28:50.880
+workflow. Since in the start of this
+
+00:28:50.880 --> 00:28:53.039
+video, I mentioned that this Open API
+
+00:28:53.039 --> 00:28:55.200
+specification file, this is the contract
+
+00:28:55.200 --> 00:28:57.600
+between your server code and your client
+
+00:28:57.600 --> 00:29:00.640
+code. They both have to ground their
+
+00:29:00.640 --> 00:29:02.640
+behavior based on this file. In that
+
+00:29:02.640 --> 00:29:04.960
+case, the first question that comes to
+
+00:29:04.960 --> 00:29:06.799
+mind is what comes first, the
+
+00:29:06.799 --> 00:29:09.120
+specification file or the code? What is
+
+00:29:09.120 --> 00:29:11.279
+the right way to do it? There are two
+
+00:29:11.279 --> 00:29:13.279
+different ways. Let's take a look at
+
+00:29:13.279 --> 00:29:15.919
+both of them. The first is code first,
+
+00:29:15.919 --> 00:29:18.320
+which means you write your handlers, you
+
+00:29:18.320 --> 00:29:20.080
+write your service functions, the
+
+00:29:20.080 --> 00:29:21.840
+behaviors, everything. You finish the
+
+00:29:21.840 --> 00:29:23.600
+whole implementation and then the open
+
+00:29:23.600 --> 00:29:26.799
+API file basically is derived from your
+
+00:29:26.799 --> 00:29:28.960
+code either through annotations or
+
+00:29:28.960 --> 00:29:31.039
+through comments directly on top of the
+
+00:29:31.039 --> 00:29:33.679
+handlers or from the types themselves.
+
+00:29:33.679 --> 00:29:35.600
+It can be any of these ways. There are a
+
+00:29:35.600 --> 00:29:38.320
+lot of libraries in lot of ecosystems
+
+00:29:38.320 --> 00:29:41.840
+and they all have some kind of mechanism
+
+00:29:41.840 --> 00:29:44.159
+for these derivations. So as a result
+
+00:29:44.159 --> 00:29:46.880
+the file is going to be the byproduct of
+
+00:29:46.880 --> 00:29:48.960
+your code not the other way around. The
+
+00:29:48.960 --> 00:29:51.520
+second way is design first which means
+
+00:29:51.520 --> 00:29:53.600
+contract first. There you write the
+
+00:29:53.600 --> 00:29:55.760
+description the open API specification
+
+00:29:55.760 --> 00:29:57.760
+of your APIs before you write the
+
+00:29:57.760 --> 00:30:00.480
+implementation. So first specification
+
+00:30:00.480 --> 00:30:02.799
+the contract then you write the backend
+
+00:30:02.799 --> 00:30:05.039
+implementation and then based on the
+
+00:30:05.039 --> 00:30:06.960
+specification you implement your client
+
+00:30:06.960 --> 00:30:08.960
+side code your mocks your tests and
+
+00:30:08.960 --> 00:30:10.799
+whatever comes from that. So the
+
+00:30:10.799 --> 00:30:12.399
+contract is going to be the source of
+
+00:30:12.399 --> 00:30:15.039
+truth. The team that invented swagger
+
+00:30:15.039 --> 00:30:16.640
+the company that I mentioned a while
+
+00:30:16.640 --> 00:30:19.520
+back they started with code first. Why?
+
+00:30:19.520 --> 00:30:21.520
+Because they already had the server code
+
+00:30:21.520 --> 00:30:23.760
+and they wanted this file this
+
+00:30:23.760 --> 00:30:25.679
+specification to be derived from the
+
+00:30:25.679 --> 00:30:27.120
+code from a server which already
+
+00:30:27.120 --> 00:30:29.440
+existed. But eventually what they
+
+00:30:29.440 --> 00:30:31.520
+realized is contract first makes more
+
+00:30:31.520 --> 00:30:34.880
+sense. So this is a talk from 2013 which
+
+00:30:34.880 --> 00:30:36.640
+talks about the same thing. But to
+
+00:30:36.640 --> 00:30:39.039
+summarize in my opinion the way I have
+
+00:30:39.039 --> 00:30:41.120
+used open API in all these years. Of
+
+00:30:41.120 --> 00:30:42.880
+course I also started with code first
+
+00:30:42.880 --> 00:30:44.320
+which means there are some existing
+
+00:30:44.320 --> 00:30:47.279
+server code and we implemented open API
+
+00:30:47.279 --> 00:30:49.360
+specification on top of that either for
+
+00:30:49.360 --> 00:30:52.720
+the interactive API testing or for the
+
+00:30:52.720 --> 00:30:54.399
+client library generation or whatever
+
+00:30:54.399 --> 00:30:57.120
+reason. But whatever new projects that I
+
+00:30:57.120 --> 00:30:58.960
+started over the years in pretty much
+
+00:30:58.960 --> 00:31:01.279
+all of them I have always gone contract
+
+00:31:01.279 --> 00:31:03.600
+first. Why? Because it makes a lot of
+
+00:31:03.600 --> 00:31:05.919
+workflows very streamlined, very
+
+00:31:05.919 --> 00:31:07.679
+convenient. If you already have a
+
+00:31:07.679 --> 00:31:10.720
+contract, it means that both front end
+
+00:31:10.720 --> 00:31:13.279
+and backend implementations can start
+
+00:31:13.279 --> 00:31:16.080
+parallelly. You don't have to wait till
+
+00:31:16.080 --> 00:31:18.320
+your backend implementation is finished
+
+00:31:18.320 --> 00:31:20.000
+before you start writing your
+
+00:31:20.000 --> 00:31:21.840
+integration. You can start on both
+
+00:31:21.840 --> 00:31:24.960
+because you have already agreed upon a
+
+00:31:24.960 --> 00:31:27.120
+set of behaviors that both the server
+
+00:31:27.120 --> 00:31:29.360
+and client are going to stick to which
+
+00:31:29.360 --> 00:31:33.039
+in this agentic era makes a lot of sense
+
+00:31:33.039 --> 00:31:35.760
+and it also fastens a lot of workflows
+
+00:31:35.760 --> 00:31:37.760
+because you start with the contract and
+
+00:31:37.760 --> 00:31:40.080
+you work with your agents to get to the
+
+00:31:40.080 --> 00:31:42.320
+same page of how this API endpoint
+
+00:31:42.320 --> 00:31:44.080
+should work, how it should behave, what
+
+00:31:44.080 --> 00:31:45.600
+it should take and what it should
+
+00:31:45.600 --> 00:31:47.279
+respond with. Once you have the contact
+
+00:31:47.279 --> 00:31:49.360
+in place, you can start two parallel
+
+00:31:49.360 --> 00:31:51.679
+agents and one is going to work on the
+
+00:31:51.679 --> 00:31:53.360
+server side and one is going to work on
+
+00:31:53.360 --> 00:31:55.120
+the client side on your front-end code
+
+00:31:55.120 --> 00:31:57.039
+and they do not block each other. So
+
+00:31:57.039 --> 00:31:59.360
+first let's take a look at how code
+
+00:31:59.360 --> 00:32:01.840
+first looks like and we'll do the
+
+00:32:01.840 --> 00:32:03.679
+exercise on our tasker app one of the
+
+00:32:03.679 --> 00:32:05.519
+apps that we built in the production
+
+00:32:05.519 --> 00:32:07.600
+grade go from scratch playlist. We will
+
+00:32:07.600 --> 00:32:09.760
+start from there. So here we have our
+
+00:32:09.760 --> 00:32:12.720
+zord schemas which define the open API
+
+00:32:12.720 --> 00:32:15.039
+schema but in a more code first way in a
+
+00:32:15.039 --> 00:32:17.279
+more structured way because we are using
+
+00:32:17.279 --> 00:32:19.279
+objects here. Then we have our ts rest
+
+00:32:19.279 --> 00:32:21.760
+contract. What it does it attaches those
+
+00:32:21.760 --> 00:32:24.320
+set of schemas to paths and methods and
+
+00:32:24.320 --> 00:32:26.000
+so on. Then we have this generator
+
+00:32:26.000 --> 00:32:28.480
+function which takes the contract and it
+
+00:32:28.480 --> 00:32:30.960
+returns or it generates an open API.json
+
+00:32:30.960 --> 00:32:33.679
+JSON file and then our go server it
+
+00:32:33.679 --> 00:32:36.240
+serves that file for the interactive API
+
+00:32:36.240 --> 00:32:38.559
+documentation or whatever other purpose.
+
+00:32:38.559 --> 00:32:40.320
+But the point here is we don't really
+
+00:32:40.320 --> 00:32:43.919
+write the open API.json file by our hand
+
+00:32:43.919 --> 00:32:46.000
+and this is one of the reasons I did not
+
+00:32:46.000 --> 00:32:48.240
+go too deep into understanding every
+
+00:32:48.240 --> 00:32:49.840
+single feature of the open API
+
+00:32:49.840 --> 00:32:51.840
+specification. There are a lot of
+
+00:32:51.840 --> 00:32:54.480
+features there. But the thing is in
+
+00:32:54.480 --> 00:32:55.760
+today's times there are a lot of
+
+00:32:55.760 --> 00:32:58.640
+libraries ts rest is one of them which
+
+00:32:58.640 --> 00:33:01.519
+make it so streamlined that the only
+
+00:33:01.519 --> 00:33:03.360
+thing that you need to understand is the
+
+00:33:03.360 --> 00:33:06.080
+API endpoint the path the inputs which
+
+00:33:06.080 --> 00:33:08.080
+means it can be your query parameters it
+
+00:33:08.080 --> 00:33:09.840
+can be your request body path parameters
+
+00:33:09.840 --> 00:33:12.080
+headers whatever and the response what
+
+00:33:12.080 --> 00:33:14.240
+kind of schema that you are going to
+
+00:33:14.240 --> 00:33:16.240
+respond with and what is going to be the
+
+00:33:16.240 --> 00:33:18.559
+status code right very intuitive three
+
+00:33:18.559 --> 00:33:21.200
+different things only the things that we
+
+00:33:21.200 --> 00:33:23.120
+care about that's the only part you need
+
+00:33:23.120 --> 00:33:25.200
+to be able to write and that also you
+
+00:33:25.200 --> 00:33:26.960
+don't have to remember any particular
+
+00:33:26.960 --> 00:33:30.159
+schema it is all JavaScript you can just
+
+00:33:30.159 --> 00:33:32.320
+add a JavaScript object either JSON
+
+00:33:32.320 --> 00:33:34.320
+schema or zod which makes it even
+
+00:33:34.320 --> 00:33:36.720
+shorter now this implementation of code
+
+00:33:36.720 --> 00:33:38.559
+first is very different from what I
+
+00:33:38.559 --> 00:33:40.960
+explained what code first is where by
+
+00:33:40.960 --> 00:33:43.279
+code first what we meant is you are
+
+00:33:43.279 --> 00:33:44.799
+going to have your handler code your
+
+00:33:44.799 --> 00:33:47.120
+backend code and on top of the handler
+
+00:33:47.120 --> 00:33:49.120
+you will have some kind of comments
+
+00:33:49.120 --> 00:33:51.360
+describing that and those comments are
+
+00:33:51.360 --> 00:33:52.960
+going to be passed first to generate the
+
+00:33:52.960 --> 00:33:55.679
+open API.json file that is also another
+
+00:33:55.679 --> 00:33:57.919
+implementation of code first practice
+
+00:33:57.919 --> 00:34:01.519
+but this is a different way of doing
+
+00:34:01.519 --> 00:34:03.919
+that which I personally feel is more
+
+00:34:03.919 --> 00:34:05.600
+convenient because you are not depending
+
+00:34:05.600 --> 00:34:08.079
+on comments you are depending on code
+
+00:34:08.079 --> 00:34:10.879
+which is much easier to maintain and
+
+00:34:10.879 --> 00:34:13.040
+much harder to get around in a lot of
+
+00:34:13.040 --> 00:34:16.079
+scenarios. Similarly, Python if you know
+
+00:34:16.079 --> 00:34:18.320
+the fast API framework it has a very
+
+00:34:18.320 --> 00:34:20.000
+native integration with the open
+
+00:34:20.000 --> 00:34:22.240
+API.json JSON file where the handler
+
+00:34:22.240 --> 00:34:25.119
+code itself gets parsed by the framework
+
+00:34:25.119 --> 00:34:26.399
+which is the fast API through
+
+00:34:26.399 --> 00:34:28.480
+annotations and then it generates the
+
+00:34:28.480 --> 00:34:30.720
+open API.json file behind the scenes and
+
+00:34:30.720 --> 00:34:32.639
+it also serves that based on everything
+
+00:34:32.639 --> 00:34:35.119
+in the code of your handler not any
+
+00:34:35.119 --> 00:34:37.440
+separate comment. Then comes design
+
+00:34:37.440 --> 00:34:40.000
+first. If we take a look at the task
+
+00:34:40.000 --> 00:34:42.079
+board application that we built for our
+
+00:34:42.079 --> 00:34:43.919
+realtime video this does not have any
+
+00:34:43.919 --> 00:34:46.399
+kind of open API description yet. So in
+
+00:34:46.399 --> 00:34:48.480
+this scenario we can do design first.
+
+00:34:48.480 --> 00:34:49.760
+Why? because this is a very small
+
+00:34:49.760 --> 00:34:51.359
+application. So this is one of those
+
+00:34:51.359 --> 00:34:53.679
+scenarios where the project is very new
+
+00:34:53.679 --> 00:34:56.079
+and there are not a lot of API
+
+00:34:56.079 --> 00:34:57.839
+endpoints. In that case you can go
+
+00:34:57.839 --> 00:35:00.480
+design first and you can establish that
+
+00:35:00.480 --> 00:35:02.640
+as your practice which makes a lot of
+
+00:35:02.640 --> 00:35:04.560
+things much easier down the lane. So
+
+00:35:04.560 --> 00:35:06.560
+what is the pipeline of design first
+
+00:35:06.560 --> 00:35:08.720
+going to look like? First stage is going
+
+00:35:08.720 --> 00:35:10.560
+to be a llinter. The same way we have
+
+00:35:10.560 --> 00:35:13.040
+llinters for code we have eslint we have
+
+00:35:13.040 --> 00:35:15.440
+golang llinter we have python llinter.
+
+00:35:15.440 --> 00:35:17.280
+Same way we have a llinter for open API.
+
+00:35:17.280 --> 00:35:19.599
+What it does? It reads the file and it
+
+00:35:19.599 --> 00:35:22.240
+throws error if you have made any
+
+00:35:22.240 --> 00:35:24.079
+mistakes anywhere regarding the
+
+00:35:24.079 --> 00:35:25.839
+formatting of the file. For example, if
+
+00:35:25.839 --> 00:35:28.480
+you have a missing description or if you
+
+00:35:28.480 --> 00:35:30.400
+have an operation which does not have an
+
+00:35:30.400 --> 00:35:32.480
+operation ID or if you have a response
+
+00:35:32.480 --> 00:35:34.560
+which does not have any schema. In these
+
+00:35:34.560 --> 00:35:36.560
+cases, you will get an error. So the
+
+00:35:36.560 --> 00:35:38.079
+llinter that we are going to use is
+
+00:35:38.079 --> 00:35:40.640
+called spectral which has all the rules
+
+00:35:40.640 --> 00:35:43.599
+of open API inbuilt. So that it is very
+
+00:35:43.599 --> 00:35:45.359
+easy to check by running this program
+
+00:35:45.359 --> 00:35:47.200
+whether all the specifications are
+
+00:35:47.200 --> 00:35:49.520
+satisfied by our file or not. Here as a
+
+00:35:49.520 --> 00:35:51.040
+demo you can see that we have the
+
+00:35:51.040 --> 00:35:53.599
+llinter and it is reading the file and
+
+00:35:53.599 --> 00:35:55.680
+it is throwing three errors. There is no
+
+00:35:55.680 --> 00:35:58.400
+contact on the info object and there are
+
+00:35:58.400 --> 00:36:00.640
+two operations which do not have any
+
+00:36:00.640 --> 00:36:02.240
+descriptions in them. And if you fix
+
+00:36:02.240 --> 00:36:04.240
+them and run it again this time it
+
+00:36:04.240 --> 00:36:06.640
+passes. Then we have second stage which
+
+00:36:06.640 --> 00:36:09.119
+is a mock server. What it does? It reads
+
+00:36:09.119 --> 00:36:10.880
+the specification. You have already
+
+00:36:10.880 --> 00:36:13.040
+written the specification first without
+
+00:36:13.040 --> 00:36:14.800
+implementing the actual backend code.
+
+00:36:14.800 --> 00:36:18.320
+Then it generates a fake server which
+
+00:36:18.320 --> 00:36:20.400
+responds to every single request or at
+
+00:36:20.400 --> 00:36:22.640
+least the request that you have already
+
+00:36:22.640 --> 00:36:25.599
+documented in the specification file.
+
+00:36:25.599 --> 00:36:27.359
+And how does it respond? It responds
+
+00:36:27.359 --> 00:36:29.520
+with the examples that you have already
+
+00:36:29.520 --> 00:36:31.440
+documented in the specification file.
+
+00:36:31.440 --> 00:36:33.599
+And you can have this before the actual
+
+00:36:33.599 --> 00:36:35.520
+implementation exists in the first
+
+00:36:35.520 --> 00:36:37.680
+place. So what happens if you have the
+
+00:36:37.680 --> 00:36:39.680
+specification file and if you have a
+
+00:36:39.680 --> 00:36:42.560
+mock server the front-end team if they
+
+00:36:42.560 --> 00:36:44.160
+are different from the backend team they
+
+00:36:44.160 --> 00:36:46.000
+can take that specification and they can
+
+00:36:46.000 --> 00:36:48.240
+take that mock server and they can build
+
+00:36:48.240 --> 00:36:51.040
+against the mock while the backend team
+
+00:36:51.040 --> 00:36:53.200
+writes the handlers they do the whole
+
+00:36:53.200 --> 00:36:54.960
+implementation end to end. So for that
+
+00:36:54.960 --> 00:36:57.040
+we have a library or a tool called
+
+00:36:57.040 --> 00:36:59.119
+prism. So here if you see we only have
+
+00:36:59.119 --> 00:37:01.440
+this file and if we try to run it the
+
+00:37:01.440 --> 00:37:04.079
+board that gets returned it is the
+
+00:37:04.079 --> 00:37:06.800
+example that we have specified in the
+
+00:37:06.800 --> 00:37:09.440
+file. Similarly if we try to do a move
+
+00:37:09.440 --> 00:37:12.480
+operation it accepts the schema that we
+
+00:37:12.480 --> 00:37:14.880
+have already mentioned in the file. Then
+
+00:37:14.880 --> 00:37:17.200
+comes stage three which is the client.
+
+00:37:17.200 --> 00:37:19.359
+For that we have a tool called open API
+
+00:37:19.359 --> 00:37:21.200
+TypeScript assuming that your client is
+
+00:37:21.200 --> 00:37:23.920
+in JavaScript. So for that we have a
+
+00:37:23.920 --> 00:37:25.760
+tool called open API typescript and
+
+00:37:25.760 --> 00:37:27.920
+another tool which is going to work with
+
+00:37:27.920 --> 00:37:30.400
+that is called open API fetch which is
+
+00:37:30.400 --> 00:37:32.240
+actually going to make the API calls. So
+
+00:37:32.240 --> 00:37:34.480
+if we provide this file to this tool
+
+00:37:34.480 --> 00:37:37.280
+what it does it converts our schema or
+
+00:37:37.280 --> 00:37:39.040
+whatever specification that we have
+
+00:37:39.040 --> 00:37:41.760
+defined into actual TypeScript types
+
+00:37:41.760 --> 00:37:44.480
+that our front end can use in during
+
+00:37:44.480 --> 00:37:47.359
+runtime. And this generation that we
+
+00:37:47.359 --> 00:37:49.760
+have this knows every single path every
+
+00:37:49.760 --> 00:37:51.280
+single endpoints that we have every
+
+00:37:51.280 --> 00:37:53.599
+single field and their type and their
+
+00:37:53.599 --> 00:37:56.720
+conditions everything. So if we misspell
+
+00:37:56.720 --> 00:37:59.599
+any kind of field or we pass a wrong
+
+00:37:59.599 --> 00:38:01.760
+data type by mistake the compiler is
+
+00:38:01.760 --> 00:38:03.040
+going to catch it and it is going to
+
+00:38:03.040 --> 00:38:04.720
+throw some error. And then we have stage
+
+00:38:04.720 --> 00:38:06.480
+four which is the server side. For that
+
+00:38:06.480 --> 00:38:09.760
+we have a tool called O API code gen. It
+
+00:38:09.760 --> 00:38:12.720
+takes the file and it converts that into
+
+00:38:12.720 --> 00:38:15.760
+go interfaces and our handler code
+
+00:38:15.760 --> 00:38:17.839
+whatever that we are writing it has to
+
+00:38:17.839 --> 00:38:20.000
+satisfy that interface which means we
+
+00:38:20.000 --> 00:38:22.079
+documented our behavior in the open API
+
+00:38:22.079 --> 00:38:24.320
+specification file and we converted that
+
+00:38:24.320 --> 00:38:27.200
+using this tool called O API codeen to a
+
+00:38:27.200 --> 00:38:29.040
+programming language surface in this
+
+00:38:29.040 --> 00:38:30.880
+case interfaces in go for other
+
+00:38:30.880 --> 00:38:33.359
+languages it can be something else which
+
+00:38:33.359 --> 00:38:36.400
+now is enforcing the behavior of our
+
+00:38:36.400 --> 00:38:38.480
+handler that is exactly what we meant by
+
+00:38:38.480 --> 00:38:41.359
+design first. So our handler code has to
+
+00:38:41.359 --> 00:38:43.520
+satisfy whatever behavior that our
+
+00:38:43.520 --> 00:38:46.720
+contract has already documented and if
+
+00:38:46.720 --> 00:38:48.800
+the file changes in the future the
+
+00:38:48.800 --> 00:38:50.800
+contract file and the handler does not
+
+00:38:50.800 --> 00:38:52.480
+during compiling it is going to throw
+
+00:38:52.480 --> 00:38:54.720
+error. So here if you see the generator
+
+00:38:54.720 --> 00:38:56.960
+it writes the interface from the file
+
+00:38:56.960 --> 00:38:59.839
+and if we add a field to the file and we
+
+00:38:59.839 --> 00:39:01.680
+generate again the build is going to
+
+00:39:01.680 --> 00:39:04.480
+fail at the handler. Why? Because the
+
+00:39:04.480 --> 00:39:06.960
+handler's implementation, it does not
+
+00:39:06.960 --> 00:39:09.440
+match the contact anymore. And the file
+
+00:39:09.440 --> 00:39:11.359
+that we have, it is the single source of
+
+00:39:11.359 --> 00:39:13.520
+truth. And everything that is derived
+
+00:39:13.520 --> 00:39:15.200
+from this file, the client code, the
+
+00:39:15.200 --> 00:39:17.599
+mock server, the server implementation,
+
+00:39:17.599 --> 00:39:20.000
+they all have to stick to the same
+
+00:39:20.000 --> 00:39:21.920
+truth. And then we have the last stage.
+
+00:39:21.920 --> 00:39:24.000
+Stage five is the documentation, the
+
+00:39:24.000 --> 00:39:26.240
+docs. We take the file, the same file
+
+00:39:26.240 --> 00:39:28.720
+that we have had all along, and we can
+
+00:39:28.720 --> 00:39:30.880
+render it in three different ways. the
+
+00:39:30.880 --> 00:39:33.760
+swagger UI, the traditional interactive
+
+00:39:33.760 --> 00:39:36.560
+API documentation and we can also
+
+00:39:36.560 --> 00:39:39.040
+trigger this API using this try it out
+
+00:39:39.040 --> 00:39:41.040
+button if you want. Same way we can take
+
+00:39:41.040 --> 00:39:43.200
+the file and we can render it using
+
+00:39:43.200 --> 00:39:45.760
+redoc which is another library which
+
+00:39:45.760 --> 00:39:48.880
+gives you another UI using the same file
+
+00:39:48.880 --> 00:39:51.119
+and we can do the same thing with scalar
+
+00:39:51.119 --> 00:39:53.119
+which has the same functionality. It
+
+00:39:53.119 --> 00:39:54.720
+takes the file and it generates an
+
+00:39:54.720 --> 00:39:56.560
+interactive API testing environment.
+
+00:39:56.560 --> 00:39:58.480
+Scalar is something I personally use. It
+
+00:39:58.480 --> 00:40:00.880
+has a very modern a very clean UI as
+
+00:40:00.880 --> 00:40:02.320
+compared to the others. So now the
+
+00:40:02.320 --> 00:40:04.800
+question is how do you exactly know the
+
+00:40:04.800 --> 00:40:07.280
+server actually matches the file. First
+
+00:40:07.280 --> 00:40:08.880
+what you have to do is you have to test
+
+00:40:08.880 --> 00:40:10.640
+the server against the file. We have a
+
+00:40:10.640 --> 00:40:13.440
+tool called schema thesis. It reads the
+
+00:40:13.440 --> 00:40:16.320
+file and it generates requests from the
+
+00:40:16.320 --> 00:40:19.119
+schemas both valid ones and invalid ones
+
+00:40:19.119 --> 00:40:21.280
+and it sends those requests to the
+
+00:40:21.280 --> 00:40:23.599
+actual server the real server. And then
+
+00:40:23.599 --> 00:40:25.760
+for each behavior it gets from the
+
+00:40:25.760 --> 00:40:28.880
+server, it checks whether that sticks to
+
+00:40:28.880 --> 00:40:31.119
+the contract or not. If something does
+
+00:40:31.119 --> 00:40:33.520
+not match up the contract versus the
+
+00:40:33.520 --> 00:40:35.680
+actual server's implementation, then it
+
+00:40:35.680 --> 00:40:37.760
+will flag that part. So here in the
+
+00:40:37.760 --> 00:40:39.599
+demo, you can see it reads the file and
+
+00:40:39.599 --> 00:40:42.560
+then it creates these requests from
+
+00:40:42.560 --> 00:40:44.720
+every schema and then it checks every
+
+00:40:44.720 --> 00:40:46.480
+response the server is giving against
+
+00:40:46.480 --> 00:40:49.040
+the file. So that is the complete design
+
+00:40:49.040 --> 00:40:52.480
+first pipeline. You have your uh file
+
+00:40:52.480 --> 00:40:55.359
+that you write the specification itself
+
+00:40:55.359 --> 00:40:57.200
+which either you can write the whole
+
+00:40:57.200 --> 00:41:00.079
+JSON by hand or you can use a library
+
+00:41:00.079 --> 00:41:02.720
+like ts rest or others to write it in
+
+00:41:02.720 --> 00:41:05.520
+code and generate the JSON file. But in
+
+00:41:05.520 --> 00:41:08.319
+any case you'll have an open API.json or
+
+00:41:08.319 --> 00:41:11.040
+open API.yamel. You take that you run
+
+00:41:11.040 --> 00:41:13.280
+your lint on top of that you generate
+
+00:41:13.280 --> 00:41:15.760
+your mock server for any kind of testing
+
+00:41:15.760 --> 00:41:17.839
+or client implementation. Then you can
+
+00:41:17.839 --> 00:41:20.400
+generate your client code using the same
+
+00:41:20.400 --> 00:41:22.720
+file. You can generate your server code,
+
+00:41:22.720 --> 00:41:24.800
+server interface at least using the same
+
+00:41:24.800 --> 00:41:27.119
+file. You can test against your server
+
+00:41:27.119 --> 00:41:28.880
+with a tool to check whether your
+
+00:41:28.880 --> 00:41:32.000
+server's implementation actually sticks
+
+00:41:32.000 --> 00:41:34.160
+to the contract or not. In all these
+
+00:41:34.160 --> 00:41:36.960
+stages, there is only one file, a single
+
+00:41:36.960 --> 00:41:38.880
+source of truth, which is the open API
+
+00:41:38.880 --> 00:41:40.960
+specification. So now you can take the
+
+00:41:40.960 --> 00:41:43.599
+same file you can use it to generate
+
+00:41:43.599 --> 00:41:46.000
+your API client you can use it to
+
+00:41:46.000 --> 00:41:48.720
+validate requests in your API gateways
+
+00:41:48.720 --> 00:41:51.119
+and in fact all these big platforms like
+
+00:41:51.119 --> 00:41:53.839
+GitHub, Stripe, they publish their open
+
+00:41:53.839 --> 00:41:56.800
+API file so that any client which is
+
+00:41:56.800 --> 00:41:58.400
+trying to interact with GitHub or
+
+00:41:58.400 --> 00:42:00.319
+interact with stripe they can use that
+
+00:42:00.319 --> 00:42:02.480
+file as a documentation to build their
+
+00:42:02.480 --> 00:42:04.480
+implementations on top of that. Here we
+
+00:42:04.480 --> 00:42:07.359
+have both the files the GitHubs open API
+
+00:42:07.359 --> 00:42:09.599
+specification and stripes. GitHubs is
+
+00:42:09.599 --> 00:42:12.480
+around 344,000
+
+00:42:12.480 --> 00:42:16.560
+lines and Stripes is like a 171,000
+
+00:42:16.560 --> 00:42:19.280
+lines because these are huge platforms
+
+00:42:19.280 --> 00:42:22.000
+and they have been around for years now.
+
+00:42:22.000 --> 00:42:24.160
+So it's natural that they have hundreds
+
+00:42:24.160 --> 00:42:26.319
+and thousands of lines of documentation.
+
+00:42:26.319 --> 00:42:29.680
+So when people say that open API is the
+
+00:42:29.680 --> 00:42:31.599
+standard of your API, this is exactly
+
+00:42:31.599 --> 00:42:33.760
+what they mean because the whole
+
+00:42:33.760 --> 00:42:35.920
+industry, the whole tech industry has
+
+00:42:35.920 --> 00:42:37.920
+decided that this is going to be the
+
+00:42:37.920 --> 00:42:39.760
+specification that we are going to
+
+00:42:39.760 --> 00:42:41.839
+describe our backends in. And similarly
+
+00:42:41.839 --> 00:42:45.040
+as a very recent use case of the open
+
+00:42:45.040 --> 00:42:47.359
+API file when it comes to AI agents,
+
+00:42:47.359 --> 00:42:49.839
+when you give an AI agent a tool to
+
+00:42:49.839 --> 00:42:52.000
+call, so that is all about open API that
+
+00:42:52.000 --> 00:42:53.920
+I wanted to talk about. The initial
+
+00:42:53.920 --> 00:42:55.760
+problem that we started with is if we
+
+00:42:55.760 --> 00:42:58.000
+are inside our codebase boundary then it
+
+00:42:58.000 --> 00:43:00.000
+is very easy to enforce any kind of
+
+00:43:00.000 --> 00:43:02.560
+changes during compile time because our
+
+00:43:02.560 --> 00:43:04.720
+compiler is going to throw error but the
+
+00:43:04.720 --> 00:43:06.560
+moment we cross the network boundary it
+
+00:43:06.560 --> 00:43:08.640
+becomes very challenging to enforce the
+
+00:43:08.640 --> 00:43:11.040
+same rules. To solve that problem we
+
+00:43:11.040 --> 00:43:13.280
+have this specification called open API
+
+00:43:13.280 --> 00:43:14.960
+specification where the complete
+
+00:43:14.960 --> 00:43:17.839
+description of our API lives. It
+
+00:43:17.839 --> 00:43:20.079
+documents everything. What are the paths
+
+00:43:20.079 --> 00:43:23.760
+that exist? what each API endpoint takes
+
+00:43:23.760 --> 00:43:26.400
+as inputs and returns as outputs. What
+
+00:43:26.400 --> 00:43:28.640
+the data actually looks like down to the
+
+00:43:28.640 --> 00:43:31.040
+level of the data type of each field and
+
+00:43:31.040 --> 00:43:32.640
+their sub fields. You also have
+
+00:43:32.640 --> 00:43:35.040
+mechanism for authentication to define
+
+00:43:35.040 --> 00:43:36.640
+what kind of authentication the client
+
+00:43:36.640 --> 00:43:39.920
+is going to implement or to use to
+
+00:43:39.920 --> 00:43:41.520
+interact with our API. From the same
+
+00:43:41.520 --> 00:43:43.440
+file, we can generate our client code,
+
+00:43:43.440 --> 00:43:45.599
+we can generate our server interfaces,
+
+00:43:45.599 --> 00:43:47.440
+we can generate our mocks, we can
+
+00:43:47.440 --> 00:43:49.520
+generate tests and a lot of other
+
+00:43:49.520 --> 00:43:52.160
+things.

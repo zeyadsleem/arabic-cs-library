@@ -1,0 +1,5998 @@
+WEBVTT
+
+00:00:00.080 --> 00:00:03.360
+Okay, so far we have talked about a lot
+
+00:00:03.360 --> 00:00:06.160
+of things. You have built a back end and
+
+00:00:06.160 --> 00:00:09.040
+it works well on a lot of ends. It has
+
+00:00:09.040 --> 00:00:11.360
+authentication, it has database, it has
+
+00:00:11.360 --> 00:00:14.559
+your handlers, your services, your
+
+00:00:14.559 --> 00:00:16.720
+repositories, pretty much everything
+
+00:00:16.720 --> 00:00:18.560
+that we have discussed so far in this
+
+00:00:18.560 --> 00:00:21.760
+playlist. Now let's imagine a real life
+
+00:00:21.760 --> 00:00:24.960
+scenario where a new requirement comes
+
+00:00:24.960 --> 00:00:28.080
+in for your back end. And what is that
+
+00:00:28.080 --> 00:00:30.320
+requirement? pretty straightforward and
+
+00:00:30.320 --> 00:00:33.280
+practical. You have users in your
+
+00:00:33.280 --> 00:00:35.520
+system. You have users in your database
+
+00:00:35.520 --> 00:00:38.559
+and they need to upload files and the
+
+00:00:38.559 --> 00:00:42.000
+files can be for many reasons but let's
+
+00:00:42.000 --> 00:00:44.559
+imagine a very basic scenario. They want
+
+00:00:44.559 --> 00:00:46.719
+to update their profile picture, right?
+
+00:00:46.719 --> 00:00:49.039
+That's the whole requirement of why they
+
+00:00:49.039 --> 00:00:51.200
+need to upload files. Now starting from
+
+00:00:51.200 --> 00:00:54.399
+there if you want to implement this
+
+00:00:54.399 --> 00:00:57.760
+let's follow our intuition without
+
+00:00:57.760 --> 00:01:00.960
+knowing the right way without uh knowing
+
+00:01:00.960 --> 00:01:03.120
+what is the production grade way and
+
+00:01:03.120 --> 00:01:05.519
+what is the textbook way what comes to
+
+00:01:05.519 --> 00:01:08.640
+our mind what is the intuitive way what
+
+00:01:08.640 --> 00:01:11.760
+is the naive way of doing this we are
+
+00:01:11.760 --> 00:01:14.560
+getting a file and we need to store it
+
+00:01:14.560 --> 00:01:17.280
+somewhere the first thing that will come
+
+00:01:17.280 --> 00:01:20.000
+to our mind is that you will take Take
+
+00:01:20.000 --> 00:01:22.720
+that file and you'll take it how the
+
+00:01:22.720 --> 00:01:25.040
+front end browser sends you the file
+
+00:01:25.040 --> 00:01:28.320
+using something called as form data
+
+00:01:28.320 --> 00:01:31.520
+which is what we use for sending files.
+
+00:01:31.520 --> 00:01:34.159
+Then you extract that from the request
+
+00:01:34.159 --> 00:01:36.799
+from the form data and you save it
+
+00:01:36.799 --> 00:01:39.280
+somewhere in your local file system.
+
+00:01:39.280 --> 00:01:41.759
+Why? Because it is a file and where do
+
+00:01:41.759 --> 00:01:44.640
+we save files in our local file system?
+
+00:01:44.640 --> 00:01:47.360
+because we are running a back end on top
+
+00:01:47.360 --> 00:01:49.840
+of a system, a physical system which has
+
+00:01:49.840 --> 00:01:52.880
+its own memory. It has its own CPU and
+
+00:01:52.880 --> 00:01:56.240
+its own storage. So naturally we have it
+
+00:01:56.240 --> 00:01:59.040
+in the storage which is a file system.
+
+00:01:59.040 --> 00:02:01.280
+So assuming it is a Linux file system
+
+00:02:01.280 --> 00:02:02.880
+because that's where most of the servers
+
+00:02:02.880 --> 00:02:05.759
+are deployed. It can be something like a
+
+00:02:05.759 --> 00:02:09.360
+FS or ext4 or any typical file system
+
+00:02:09.360 --> 00:02:11.599
+that you might encounter in the wild.
+
+00:02:11.599 --> 00:02:13.680
+After saving the file somewhere in our
+
+00:02:13.680 --> 00:02:16.000
+local file system, the next obvious
+
+00:02:16.000 --> 00:02:19.040
+thing to do is record where we stored
+
+00:02:19.040 --> 00:02:21.440
+it. After the user has uploaded the
+
+00:02:21.440 --> 00:02:24.480
+file, naturally the next request is
+
+00:02:24.480 --> 00:02:26.720
+going to be to fetch the file back so
+
+00:02:26.720 --> 00:02:28.720
+that the browser can render it and they
+
+00:02:28.720 --> 00:02:31.680
+can see the profile picture in their
+
+00:02:31.680 --> 00:02:35.519
+page. So we need to record the path of
+
+00:02:35.519 --> 00:02:37.200
+where we stored that file in our back
+
+00:02:37.200 --> 00:02:40.400
+end. So we save the file in the file
+
+00:02:40.400 --> 00:02:42.400
+system, record the path in a database
+
+00:02:42.400 --> 00:02:45.120
+and we are done. This is the most
+
+00:02:45.120 --> 00:02:48.160
+intuitive and naive way we can imagine
+
+00:02:48.160 --> 00:02:51.280
+of handling files in a typical back end.
+
+00:02:51.280 --> 00:02:54.400
+And from my very obvious stone, you have
+
+00:02:54.400 --> 00:02:56.319
+probably already guessed that this is
+
+00:02:56.319 --> 00:03:00.000
+the wrong way. But let's keep at it.
+
+00:03:00.000 --> 00:03:03.280
+Let's let's still humor ourselves and
+
+00:03:03.280 --> 00:03:06.400
+see how and where it goes. And I have to
+
+00:03:06.400 --> 00:03:09.680
+mention here that even right after
+
+00:03:09.680 --> 00:03:12.080
+storing it in the next second when the
+
+00:03:12.080 --> 00:03:14.959
+user requests a file back there is a
+
+00:03:14.959 --> 00:03:17.040
+very good chance that our whole flow our
+
+00:03:17.040 --> 00:03:19.519
+whole intuition breaks here which I'll
+
+00:03:19.519 --> 00:03:21.760
+come back to for the sake of the
+
+00:03:21.760 --> 00:03:24.159
+explanation. Let's keep going. Let's not
+
+00:03:24.159 --> 00:03:26.800
+come to the list of problems yet. We'll
+
+00:03:26.800 --> 00:03:29.360
+explore the list of problems one by one.
+
+00:03:29.360 --> 00:03:31.760
+Okay. Let's assume that you have stored
+
+00:03:31.760 --> 00:03:34.720
+the file and the path in the database
+
+00:03:34.720 --> 00:03:37.040
+and everything worked. In the next
+
+00:03:37.040 --> 00:03:40.000
+request when the user requested their
+
+00:03:40.000 --> 00:03:43.280
+profile details, they got the path or
+
+00:03:43.280 --> 00:03:45.040
+the file which is stored in the local
+
+00:03:45.040 --> 00:03:47.840
+file system and you were able to send
+
+00:03:47.840 --> 00:03:50.560
+the file back to the user and they were
+
+00:03:50.560 --> 00:03:52.000
+able to render it in the browser in
+
+00:03:52.000 --> 00:03:54.720
+their prov. Okay, happy case. Now let's
+
+00:03:54.720 --> 00:03:56.799
+come to the first problem. Not
+
+00:03:56.799 --> 00:03:59.120
+technically the first problem but the
+
+00:03:59.120 --> 00:04:02.000
+first simple and obvious problem because
+
+00:04:02.000 --> 00:04:04.400
+let's not get into the whole complicated
+
+00:04:04.400 --> 00:04:06.720
+uh distributed system problem yet. Let's
+
+00:04:06.720 --> 00:04:09.120
+start with the obvious one which is the
+
+00:04:09.120 --> 00:04:11.920
+size of the file. Typically when users
+
+00:04:11.920 --> 00:04:14.640
+upload for their profile pictures they
+
+00:04:14.640 --> 00:04:18.959
+are small somewhere from 300 KB to a max
+
+00:04:18.959 --> 00:04:22.000
+of 10 MB and if they have taken the
+
+00:04:22.000 --> 00:04:24.720
+picture from their iPhones it can be in
+
+00:04:24.720 --> 00:04:27.759
+that range. If it is from a very fancy
+
+00:04:27.759 --> 00:04:30.000
+mirrorless camera then it can be let's
+
+00:04:30.000 --> 00:04:33.680
+say 15 MB to 20 MB but still small
+
+00:04:33.680 --> 00:04:35.680
+comparatively most of the time
+
+00:04:35.680 --> 00:04:37.759
+everything fits into your servers memory
+
+00:04:37.759 --> 00:04:40.560
+and there is no traffic spike of any
+
+00:04:40.560 --> 00:04:44.639
+sort. So things work out pretty well. So
+
+00:04:44.639 --> 00:04:46.800
+now that you have a pattern for dealing
+
+00:04:46.800 --> 00:04:49.840
+with files in your back end a new
+
+00:04:49.840 --> 00:04:52.479
+requirement comes in and here you have
+
+00:04:52.479 --> 00:04:54.560
+to deal with videos. This can be
+
+00:04:54.560 --> 00:04:56.479
+something like uh if you are a social
+
+00:04:56.479 --> 00:04:58.639
+media site, the videos are probably for
+
+00:04:58.639 --> 00:05:01.520
+their feed for users to post in their
+
+00:05:01.520 --> 00:05:04.479
+feed or if it is some kind of a
+
+00:05:04.479 --> 00:05:06.639
+messaging feature. Users want to send
+
+00:05:06.639 --> 00:05:09.280
+videos to other users. In any case, you
+
+00:05:09.280 --> 00:05:12.080
+need to deal with files and videos which
+
+00:05:12.080 --> 00:05:16.080
+are typically very large. They can be as
+
+00:05:16.080 --> 00:05:19.919
+small as a few megabytes or as big as a
+
+00:05:19.919 --> 00:05:22.960
+few gigabytes. So let's say you use the
+
+00:05:22.960 --> 00:05:24.960
+same pattern of getting the file from
+
+00:05:24.960 --> 00:05:27.199
+the form data, saving it in your local
+
+00:05:27.199 --> 00:05:29.680
+file system and saving the path in the
+
+00:05:29.680 --> 00:05:33.039
+database for the video also. Now imagine
+
+00:05:33.039 --> 00:05:36.320
+our first problematic scenario, the size
+
+00:05:36.320 --> 00:05:38.479
+based problem of this whole pattern.
+
+00:05:38.479 --> 00:05:42.000
+Let's say a user uploads a 4GB video to
+
+00:05:42.000 --> 00:05:45.120
+your server and they want to post that
+
+00:05:45.120 --> 00:05:47.440
+video in their feed. So they need to
+
+00:05:47.440 --> 00:05:50.880
+upload that video. The moment that video
+
+00:05:50.880 --> 00:05:53.440
+reaches your server, the moment you
+
+00:05:53.440 --> 00:05:56.160
+start processing the request, a lot of
+
+00:05:56.160 --> 00:05:58.400
+things happen and most of those things
+
+00:05:58.400 --> 00:06:01.039
+are bad as you can guess. Talking about
+
+00:06:01.039 --> 00:06:04.160
+a server, let's say you are a midsize
+
+00:06:04.160 --> 00:06:07.280
+startup and each instance of your server
+
+00:06:07.280 --> 00:06:10.160
+is around 4GB. We'll get to the multi-
+
+00:06:10.160 --> 00:06:14.160
+instance part in a bit. And the instance
+
+00:06:14.160 --> 00:06:17.280
+that starts processing this request is
+
+00:06:17.280 --> 00:06:20.800
+provisioned with 4G of total memory. And
+
+00:06:20.800 --> 00:06:23.600
+since your server has only 4 GB of total
+
+00:06:23.600 --> 00:06:25.680
+memory and your framework, whatever you
+
+00:06:25.680 --> 00:06:28.319
+are using very helpfully reads that
+
+00:06:28.319 --> 00:06:31.199
+entire file into memory and hands it to
+
+00:06:31.199 --> 00:06:33.840
+you. So for obvious reasons, your server
+
+00:06:33.840 --> 00:06:35.680
+runs out of memory because it reads the
+
+00:06:35.680 --> 00:06:37.360
+whole file into memory. Your memory is
+
+00:06:37.360 --> 00:06:39.600
+empty and the container gets killed
+
+00:06:39.600 --> 00:06:42.560
+instantly. So assuming you have set up
+
+00:06:42.560 --> 00:06:44.720
+the whole production grade scaling
+
+00:06:44.720 --> 00:06:46.639
+infrastructure which we have discussed
+
+00:06:46.639 --> 00:06:48.800
+in our past videos, your container
+
+00:06:48.800 --> 00:06:51.280
+automatically restarts. The moment it
+
+00:06:51.280 --> 00:06:53.680
+restarts, every file that was ever
+
+00:06:53.680 --> 00:06:56.560
+uploaded to this instance that you had
+
+00:06:56.560 --> 00:06:59.120
+stored in your local file system is gone
+
+00:06:59.120 --> 00:07:01.039
+completely. The profile pictures, the
+
+00:07:01.039 --> 00:07:04.319
+videos and everything is wiped clean.
+
+00:07:04.319 --> 00:07:07.680
+Why? Because containers file systems are
+
+00:07:07.680 --> 00:07:10.639
+what we call as ephemeral. meaning the
+
+00:07:10.639 --> 00:07:13.599
+storage is not persistent and not
+
+00:07:13.599 --> 00:07:17.280
+permanent. It only lasts up to the point
+
+00:07:17.280 --> 00:07:19.919
+when the container is restarted. The
+
+00:07:19.919 --> 00:07:21.680
+moment it gets restarted, everything
+
+00:07:21.680 --> 00:07:24.000
+gets wiped. And since we talked about
+
+00:07:24.000 --> 00:07:26.160
+the scaling in our previous video, we're
+
+00:07:26.160 --> 00:07:27.680
+assuming that you have scaled your
+
+00:07:27.680 --> 00:07:29.840
+backend instances to let's say three
+
+00:07:29.840 --> 00:07:32.479
+instances last month only to deal with
+
+00:07:32.479 --> 00:07:35.280
+your user traffic and to deal with your
+
+00:07:35.280 --> 00:07:38.400
+load. And turns out that even the files
+
+00:07:38.400 --> 00:07:41.280
+that did survive because they got
+
+00:07:41.280 --> 00:07:44.080
+uploaded to other instances, they only
+
+00:07:44.080 --> 00:07:46.639
+survive in those instances. This
+
+00:07:46.639 --> 00:07:48.240
+particular instance that we're talking
+
+00:07:48.240 --> 00:07:51.759
+about which got killed and restarted, it
+
+00:07:51.759 --> 00:07:53.919
+cannot access those files. So
+
+00:07:53.919 --> 00:07:56.639
+statistically speaking, one out of every
+
+00:07:56.639 --> 00:07:58.800
+three requests for a profile picture
+
+00:07:58.800 --> 00:08:02.879
+returns a 404 status not found error. So
+
+00:08:02.879 --> 00:08:05.919
+what went wrong? Why did this happen? It
+
+00:08:05.919 --> 00:08:08.319
+was because of one wrong assumption that
+
+00:08:08.319 --> 00:08:11.520
+we made which is that a file is
+
+00:08:11.520 --> 00:08:14.319
+something our application owns which is
+
+00:08:14.319 --> 00:08:18.960
+not true. A file is a data that is that
+
+00:08:18.960 --> 00:08:21.680
+that has a completely different shape
+
+00:08:21.680 --> 00:08:23.599
+from the data that we are used to
+
+00:08:23.599 --> 00:08:26.160
+dealing with which is mostly JSON. Your
+
+00:08:26.160 --> 00:08:29.520
+server 95% of the time it deals with
+
+00:08:29.520 --> 00:08:31.840
+JSON and files are completely different
+
+00:08:31.840 --> 00:08:33.440
+from that. They have a completely
+
+00:08:33.440 --> 00:08:35.760
+different access pattern. a completely
+
+00:08:35.760 --> 00:08:38.240
+different cost profile and for obvious
+
+00:08:38.240 --> 00:08:40.880
+reasons for the failures that we just
+
+00:08:40.880 --> 00:08:43.200
+noticed they need a completely different
+
+00:08:43.200 --> 00:08:46.399
+kind of storage system and that is the
+
+00:08:46.399 --> 00:08:49.519
+topic of this video because this
+
+00:08:49.519 --> 00:08:51.040
+particular storage system is called
+
+00:08:51.040 --> 00:08:53.760
+object storage and in this video we are
+
+00:08:53.760 --> 00:08:56.560
+going to talk about object storage and
+
+00:08:56.560 --> 00:08:58.480
+we'll see what object storage actually
+
+00:08:58.480 --> 00:09:01.760
+is why does it exist what are the
+
+00:09:01.760 --> 00:09:04.560
+trade-offs of using it and all sorts of
+
+00:09:04.560 --> 00:09:07.360
+stuff. We'll look at how it works behind
+
+00:09:07.360 --> 00:09:10.160
+the scenes. How exactly your data the
+
+00:09:10.160 --> 00:09:12.399
+the bytes that are getting transferred
+
+00:09:12.399 --> 00:09:14.480
+is actually laid out in your physical
+
+00:09:14.480 --> 00:09:16.560
+drives. And of course, we are going to
+
+00:09:16.560 --> 00:09:19.040
+solve the whole user uploading files to
+
+00:09:19.040 --> 00:09:21.120
+your server problem properly the
+
+00:09:21.120 --> 00:09:24.880
+production way which is to answer in one
+
+00:09:24.880 --> 00:09:27.360
+word using pre-signed URLs and the whole
+
+00:09:27.360 --> 00:09:29.839
+workflows around that. We'll also talk
+
+00:09:29.839 --> 00:09:32.480
+about large files, how to deal with them
+
+00:09:32.480 --> 00:09:35.279
+using multiart uploads and resumable
+
+00:09:35.279 --> 00:09:38.160
+uploads. We'll talk about download size,
+
+00:09:38.160 --> 00:09:40.800
+range requests, how video seeking
+
+00:09:40.800 --> 00:09:43.279
+actually works and the whole cost
+
+00:09:43.279 --> 00:09:45.839
+profile because this is one of those
+
+00:09:45.839 --> 00:09:48.399
+areas of backend engineering where cost
+
+00:09:48.399 --> 00:09:50.240
+is something that you have to keep in
+
+00:09:50.240 --> 00:09:53.839
+mind when you are dealing with files.
+
+00:09:53.839 --> 00:09:56.480
+Now, as usual, before we get to the core
+
+00:09:56.480 --> 00:09:58.959
+topic, we have to cover a little bit of
+
+00:09:58.959 --> 00:10:02.080
+the surrounding area. Before before we
+
+00:10:02.080 --> 00:10:04.560
+talk about object storage and what it
+
+00:10:04.560 --> 00:10:07.360
+actually is, let's spend some time on
+
+00:10:07.360 --> 00:10:10.560
+why it exists. Because if you don't know
+
+00:10:10.560 --> 00:10:12.800
+what exactly is the problem that it is
+
+00:10:12.800 --> 00:10:15.839
+solving, what exactly is the pain point
+
+00:10:15.839 --> 00:10:18.000
+it is fixing, then all the concepts that
+
+00:10:18.000 --> 00:10:19.920
+we are going to cover, they will mostly
+
+00:10:19.920 --> 00:10:21.680
+sound vague. they will mostly sound
+
+00:10:21.680 --> 00:10:24.959
+theoretical and we'll have no motivation
+
+00:10:24.959 --> 00:10:28.800
+to learn about a new technology to solve
+
+00:10:28.800 --> 00:10:31.680
+the problem that we already have. So
+
+00:10:31.680 --> 00:10:34.800
+let's break let's divide our motivation
+
+00:10:34.800 --> 00:10:36.959
+into a couple of problems and we'll
+
+00:10:36.959 --> 00:10:39.360
+cover one problem at a time. Now the
+
+00:10:39.360 --> 00:10:42.640
+number one problem that is your service
+
+00:10:42.640 --> 00:10:46.000
+disk is ephemeral which you just saw and
+
+00:10:46.000 --> 00:10:49.120
+we have already covered that what
+
+00:10:49.120 --> 00:10:52.480
+ephemeral means. It means that
+
+00:10:52.480 --> 00:10:55.279
+everything all the memory the primary
+
+00:10:55.279 --> 00:10:56.959
+memory secondary memory whatever you are
+
+00:10:56.959 --> 00:10:59.279
+storing inside the server that only
+
+00:10:59.279 --> 00:11:03.200
+lasts till you restart your container
+
+00:11:03.200 --> 00:11:05.440
+till the next restart. That is more or
+
+00:11:05.440 --> 00:11:08.320
+less what ephemeral means. So if you are
+
+00:11:08.320 --> 00:11:10.480
+deploying your servers your backends
+
+00:11:10.480 --> 00:11:13.360
+with docker and kubernetes with any of
+
+00:11:13.360 --> 00:11:16.240
+the modern platform as a service
+
+00:11:16.240 --> 00:11:18.800
+providers like railway render and if you
+
+00:11:18.800 --> 00:11:20.880
+are going serverless then platforms like
+
+00:11:20.880 --> 00:11:23.680
+versel netifi there are a lot of them
+
+00:11:23.680 --> 00:11:25.760
+and we have pretty much covered all
+
+00:11:25.760 --> 00:11:28.959
+these platforms deployments kubernetes
+
+00:11:28.959 --> 00:11:31.839
+docker all this stuff in one of our
+
+00:11:31.839 --> 00:11:34.880
+previous videos but anyway the point is
+
+00:11:34.880 --> 00:11:36.880
+if you are deploying with docker and
+
+00:11:36.880 --> 00:11:39.120
+cubern Kubernetes, then your application
+
+00:11:39.120 --> 00:11:41.920
+is running inside a container. And as we
+
+00:11:41.920 --> 00:11:44.160
+just saw, the container's file system
+
+00:11:44.160 --> 00:11:47.440
+only exists as long as the container
+
+00:11:47.440 --> 00:11:50.000
+exists because every time a container is
+
+00:11:50.000 --> 00:11:52.000
+killed or every time a container is
+
+00:11:52.000 --> 00:11:55.279
+restarted, a new container is booted up.
+
+00:11:55.279 --> 00:11:58.320
+In place of that, the image is the same,
+
+00:11:58.320 --> 00:12:00.880
+the container image is the same, but the
+
+00:12:00.880 --> 00:12:03.760
+container instance is completely new.
+
+00:12:03.760 --> 00:12:05.519
+And that is one of the reasons we call
+
+00:12:05.519 --> 00:12:08.240
+it as stateless. Typically during
+
+00:12:08.240 --> 00:12:11.200
+deployment when you push your code for
+
+00:12:11.200 --> 00:12:13.839
+CI/CD deployments, you deploy a new
+
+00:12:13.839 --> 00:12:16.399
+version of the image with the latest
+
+00:12:16.399 --> 00:12:18.720
+version of your code and the old
+
+00:12:18.720 --> 00:12:21.279
+container is destroyed. It is killed and
+
+00:12:21.279 --> 00:12:23.279
+it is replaced with a completely new
+
+00:12:23.279 --> 00:12:25.200
+container created from the latest
+
+00:12:25.200 --> 00:12:27.279
+version of your Docker image which has
+
+00:12:27.279 --> 00:12:28.880
+the latest code of your application or
+
+00:12:28.880 --> 00:12:30.959
+your back end. Now this particular
+
+00:12:30.959 --> 00:12:33.120
+image, this docker image, it does not
+
+00:12:33.120 --> 00:12:35.839
+contain your users files. So every
+
+00:12:35.839 --> 00:12:37.920
+single time you deploy all of your users
+
+00:12:37.920 --> 00:12:40.000
+files, if you're storing them inside the
+
+00:12:40.000 --> 00:12:41.600
+container file system, they are
+
+00:12:41.600 --> 00:12:44.560
+completely wiped. So at this point, if
+
+00:12:44.560 --> 00:12:46.800
+you are already familiar with how
+
+00:12:46.800 --> 00:12:49.680
+Docker, Kubernetes, and the whole
+
+00:12:49.680 --> 00:12:52.560
+container ecosystem works, you already
+
+00:12:52.560 --> 00:12:55.200
+have a partial solution in mind, which
+
+00:12:55.200 --> 00:12:58.639
+is attaching a persistent volume. Now we
+
+00:12:58.639 --> 00:13:00.399
+have not covered Docker, Kubernetes and
+
+00:13:00.399 --> 00:13:01.920
+the whole infrastructure world in this
+
+00:13:01.920 --> 00:13:03.920
+playlist yet which is probably going to
+
+00:13:03.920 --> 00:13:06.240
+the last video of this playlist. But a
+
+00:13:06.240 --> 00:13:08.079
+persistent volume is basically any
+
+00:13:08.079 --> 00:13:11.040
+storage that you attach to a container
+
+00:13:11.040 --> 00:13:13.040
+for this precise problem that we just
+
+00:13:13.040 --> 00:13:16.399
+saw the femoralness of the container.
+
+00:13:16.399 --> 00:13:20.000
+Not the problem of storing users files
+
+00:13:20.000 --> 00:13:22.959
+in the file system. That is not what it
+
+00:13:22.959 --> 00:13:25.360
+is for even though you can use it. But
+
+00:13:25.360 --> 00:13:28.079
+the problem of avoiding the issues of
+
+00:13:28.079 --> 00:13:31.440
+whatever the storage being ephemeral
+
+00:13:31.440 --> 00:13:33.440
+that is the solution persistent volumes
+
+00:13:33.440 --> 00:13:36.480
+provide anyway if you are thinking about
+
+00:13:36.480 --> 00:13:39.200
+persistent volumes which is fine you can
+
+00:13:39.200 --> 00:13:41.519
+do that but even if you are using
+
+00:13:41.519 --> 00:13:44.320
+persistent volumes it is still going to
+
+00:13:44.320 --> 00:13:48.079
+fail on problems two and three which
+
+00:13:48.079 --> 00:13:51.120
+we'll cover shortly. Now the second
+
+00:13:51.120 --> 00:13:53.519
+problem is horizontal scaling. If you
+
+00:13:53.519 --> 00:13:55.920
+have watched the previous videos and
+
+00:13:55.920 --> 00:13:57.839
+your memory is still fresh even though
+
+00:13:57.839 --> 00:14:00.079
+it should not be it's almost been a
+
+00:14:00.079 --> 00:14:02.240
+decade since I uploaded the last video
+
+00:14:02.240 --> 00:14:04.800
+but we have talked about all the scaling
+
+00:14:04.800 --> 00:14:06.800
+performance and all this stuff. So let's
+
+00:14:06.800 --> 00:14:09.279
+say you have three instances of your
+
+00:14:09.279 --> 00:14:12.160
+server behind a load balancer which is a
+
+00:14:12.160 --> 00:14:14.399
+completely normal thing to do and we
+
+00:14:14.399 --> 00:14:16.000
+have discussed this in the scaling
+
+00:14:16.000 --> 00:14:19.519
+video. So a user uploads a file and the
+
+00:14:19.519 --> 00:14:21.680
+load balancer happens to route that
+
+00:14:21.680 --> 00:14:25.040
+request to instance number one. The file
+
+00:14:25.040 --> 00:14:28.079
+is returned to the instance one's disk,
+
+00:14:28.079 --> 00:14:30.079
+its local file system because we are
+
+00:14:30.079 --> 00:14:32.160
+still on the knife problem. We have not
+
+00:14:32.160 --> 00:14:34.720
+gotten to the production way yet. So 2
+
+00:14:34.720 --> 00:14:37.199
+minutes later, the same user requests
+
+00:14:37.199 --> 00:14:39.920
+that file back because they uploaded the
+
+00:14:39.920 --> 00:14:42.480
+file, navigated away to some other page
+
+00:14:42.480 --> 00:14:44.240
+or they walked away from the screen.
+
+00:14:44.240 --> 00:14:46.880
+Whatever happened they came back after 2
+
+00:14:46.880 --> 00:14:48.959
+minutes and requested the file back
+
+00:14:48.959 --> 00:14:50.959
+which basically means that uh the
+
+00:14:50.959 --> 00:14:52.639
+browser is trying to render the profile
+
+00:14:52.639 --> 00:14:55.440
+picture and it is asking for the files
+
+00:14:55.440 --> 00:14:57.760
+data. So that goes through the load
+
+00:14:57.760 --> 00:14:59.600
+balancer because it is the first point
+
+00:14:59.600 --> 00:15:02.000
+of contact for our infrastructure. Now
+
+00:15:02.000 --> 00:15:05.040
+the load balancer usually has algorithms
+
+00:15:05.040 --> 00:15:07.839
+for how to route requests to different
+
+00:15:07.839 --> 00:15:10.399
+instances. Let's say the algorithm that
+
+00:15:10.399 --> 00:15:13.440
+was in use in this scenario was very
+
+00:15:13.440 --> 00:15:16.560
+simple a roundroin algorithm which means
+
+00:15:16.560 --> 00:15:20.480
+that it just rotates in order in a
+
+00:15:20.480 --> 00:15:22.959
+particular order between all three
+
+00:15:22.959 --> 00:15:25.440
+instances which means that the next time
+
+00:15:25.440 --> 00:15:27.279
+this request goes to instance number
+
+00:15:27.279 --> 00:15:29.519
+three for some reason because the last
+
+00:15:29.519 --> 00:15:32.000
+request went to instance number two. Now
+
+00:15:32.000 --> 00:15:34.079
+the problem is that instance three has
+
+00:15:34.079 --> 00:15:36.160
+no idea that this particular file that
+
+00:15:36.160 --> 00:15:38.800
+the user is requesting it exists. That
+
+00:15:38.800 --> 00:15:40.959
+means that the server is going to return
+
+00:15:40.959 --> 00:15:44.480
+404 not found. And the more you scale
+
+00:15:44.480 --> 00:15:47.680
+out or the more horizontal scaling that
+
+00:15:47.680 --> 00:15:50.079
+you do meaning the more instances of
+
+00:15:50.079 --> 00:15:52.160
+your server that you keep adding because
+
+00:15:52.160 --> 00:15:54.800
+of your user load and your traffic for
+
+00:15:54.800 --> 00:15:56.880
+whatever reason the worse it is going to
+
+00:15:56.880 --> 00:15:59.920
+get. The probability of hitting the
+
+00:15:59.920 --> 00:16:01.680
+correct instance out of all these
+
+00:16:01.680 --> 00:16:04.480
+instances depending on the algorithm the
+
+00:16:04.480 --> 00:16:06.959
+load balancer is using is more or less
+
+00:16:06.959 --> 00:16:10.160
+one divided by number of instances and
+
+00:16:10.160 --> 00:16:13.360
+storing files on the instances local
+
+00:16:13.360 --> 00:16:15.839
+file system. It breaks the single most
+
+00:16:15.839 --> 00:16:18.560
+important property of a horizontally
+
+00:16:18.560 --> 00:16:21.759
+scalable server which is statelessness.
+
+00:16:21.759 --> 00:16:24.880
+Your server should never hold any state
+
+00:16:24.880 --> 00:16:28.079
+that other servers do not have. Great.
+
+00:16:28.079 --> 00:16:31.199
+Now comes the third problem. The disk is
+
+00:16:31.199 --> 00:16:34.000
+of a fixed size and growing or
+
+00:16:34.000 --> 00:16:35.920
+increasing in size is a vertical
+
+00:16:35.920 --> 00:16:38.240
+operation which means that you cannot
+
+00:16:38.240 --> 00:16:41.519
+keep adding more disks to your server.
+
+00:16:41.519 --> 00:16:43.680
+You just have to increase the capacity
+
+00:16:43.680 --> 00:16:46.399
+of your existing disks because as your
+
+00:16:46.399 --> 00:16:48.639
+traffic grows you can add more instances
+
+00:16:48.639 --> 00:16:51.199
+of your server to your infrastructure.
+
+00:16:51.199 --> 00:16:53.680
+But disk is something that you have to
+
+00:16:53.680 --> 00:16:56.160
+increase vertically not horizontally. So
+
+00:16:56.160 --> 00:16:58.800
+for a disk you can only grow by making
+
+00:16:58.800 --> 00:17:01.279
+the disk bigger which usually means that
+
+00:17:01.279 --> 00:17:03.920
+you'll have some downtime. Why? Because
+
+00:17:03.920 --> 00:17:06.480
+you have to disable the existing disk
+
+00:17:06.480 --> 00:17:08.240
+increase the size and attach the new
+
+00:17:08.240 --> 00:17:10.559
+disk with all the data copied more or
+
+00:17:10.559 --> 00:17:13.039
+less these are going to be the steps in
+
+00:17:13.039 --> 00:17:15.760
+any cloud infrastructure. Basically a
+
+00:17:15.760 --> 00:17:18.880
+resize operation on your disk. And
+
+00:17:18.880 --> 00:17:21.039
+another problem attached to that is
+
+00:17:21.039 --> 00:17:23.520
+there is always going to be a ceiling
+
+00:17:23.520 --> 00:17:25.360
+which means that there is always going
+
+00:17:25.360 --> 00:17:28.319
+to be a maximum size of the disk that
+
+00:17:28.319 --> 00:17:30.080
+you can add depending on the cloud
+
+00:17:30.080 --> 00:17:32.640
+provider that you are using. Meanwhile
+
+00:17:32.640 --> 00:17:34.640
+files that are getting uploaded by your
+
+00:17:34.640 --> 00:17:37.200
+users are pretty much the fastest
+
+00:17:37.200 --> 00:17:40.480
+growing data in almost every application
+
+00:17:40.480 --> 00:17:43.360
+that you can imagine. A lot of users can
+
+00:17:43.360 --> 00:17:46.880
+upload a lot of files at any instant at
+
+00:17:46.880 --> 00:17:49.440
+any time throughout the day. So let's
+
+00:17:49.440 --> 00:17:52.640
+say thousand users uploading 100 MB each
+
+00:17:52.640 --> 00:17:55.919
+is going to be 100 GB a month of growth
+
+00:17:55.919 --> 00:17:58.480
+forever and that is not going to shrink
+
+00:17:58.480 --> 00:18:00.240
+because the number of times people
+
+00:18:00.240 --> 00:18:03.600
+delete their files is far less than the
+
+00:18:03.600 --> 00:18:06.080
+times they upload. Okay. Now the fourth
+
+00:18:06.080 --> 00:18:08.640
+problem is durability because your
+
+00:18:08.640 --> 00:18:11.440
+server has one disk and if that disk
+
+00:18:11.440 --> 00:18:15.360
+dies and discs do die in real life for a
+
+00:18:15.360 --> 00:18:17.520
+lot of reasons including power failure
+
+00:18:17.520 --> 00:18:20.000
+some kind of hardware crash even our
+
+00:18:20.000 --> 00:18:22.960
+personal system our personal laptops
+
+00:18:22.960 --> 00:18:26.640
+even their discs failed sometimes. So it
+
+00:18:26.640 --> 00:18:28.400
+is a completely normal and expected
+
+00:18:28.400 --> 00:18:30.799
+operation that can happen at any time.
+
+00:18:30.799 --> 00:18:33.919
+So if your disk dies which contains all
+
+00:18:33.919 --> 00:18:36.720
+your users files all of those files are
+
+00:18:36.720 --> 00:18:39.520
+gone since that was the only copy and
+
+00:18:39.520 --> 00:18:42.240
+here I want to introduce two terms
+
+00:18:42.240 --> 00:18:44.799
+availability and durability. What is
+
+00:18:44.799 --> 00:18:47.520
+availability? Availability means that
+
+00:18:47.520 --> 00:18:49.919
+whether you can reach a particular piece
+
+00:18:49.919 --> 00:18:52.960
+of data right now. But durability means
+
+00:18:52.960 --> 00:18:56.240
+whether your data still exists somewhere
+
+00:18:56.240 --> 00:18:59.520
+somewhere in the world. If one copy of
+
+00:18:59.520 --> 00:19:01.919
+your data exists somewhere then we can
+
+00:19:01.919 --> 00:19:04.080
+call it durable. And the reason we are
+
+00:19:04.080 --> 00:19:06.880
+introducing these terms now is to
+
+00:19:06.880 --> 00:19:09.840
+explain that you can recover from an
+
+00:19:09.840 --> 00:19:12.480
+availability problem by waiting. That's
+
+00:19:12.480 --> 00:19:14.160
+the worst case scenario. If your server
+
+00:19:14.160 --> 00:19:16.640
+is unavailable or it has some kind of
+
+00:19:16.640 --> 00:19:19.120
+latency problem, your users just have to
+
+00:19:19.120 --> 00:19:21.280
+wait and eventually the problem will go
+
+00:19:21.280 --> 00:19:23.679
+away with some kind of fix and they will
+
+00:19:23.679 --> 00:19:26.400
+get their data at that point of time.
+
+00:19:26.400 --> 00:19:28.960
+But you cannot say the same for a
+
+00:19:28.960 --> 00:19:31.440
+durability problem. You cannot recover
+
+00:19:31.440 --> 00:19:33.840
+from a durability problem. At least not
+
+00:19:33.840 --> 00:19:36.720
+by waiting because that data is gone.
+
+00:19:36.720 --> 00:19:40.480
+That pile is gone from existence. And
+
+00:19:40.480 --> 00:19:42.160
+pretty much everywhere in our tech
+
+00:19:42.160 --> 00:19:44.160
+industry, the only solution to
+
+00:19:44.160 --> 00:19:47.120
+durability is replication, which is just
+
+00:19:47.120 --> 00:19:50.640
+a fancy term of keeping some piece or
+
+00:19:50.640 --> 00:19:53.120
+some backup of your data somewhere else.
+
+00:19:53.120 --> 00:19:55.280
+So at any point there should be multiple
+
+00:19:55.280 --> 00:19:58.080
+copies of your data and the moment you
+
+00:19:58.080 --> 00:20:00.160
+have these backups these copies you also
+
+00:20:00.160 --> 00:20:02.880
+have things like check sums and you also
+
+00:20:02.880 --> 00:20:05.280
+need background processes that can
+
+00:20:05.280 --> 00:20:08.320
+detect when there is some kind of data
+
+00:20:08.320 --> 00:20:10.240
+corruption and they need to fix it and
+
+00:20:10.240 --> 00:20:12.720
+all these very hard engineering problems
+
+00:20:12.720 --> 00:20:15.280
+replication check sums repair processes
+
+00:20:15.280 --> 00:20:17.360
+it's a completely different engineering
+
+00:20:17.360 --> 00:20:20.799
+area and is a very big area which is not
+
+00:20:20.799 --> 00:20:22.799
+something that you want to tackle or
+
+00:20:22.799 --> 00:20:24.640
+even think about when you're building
+
+00:20:24.640 --> 00:20:27.919
+your small to-do app. So, not worth the
+
+00:20:27.919 --> 00:20:31.120
+trouble. The fifth problem is that let's
+
+00:20:31.120 --> 00:20:32.960
+let's forget about the uploads for a
+
+00:20:32.960 --> 00:20:35.520
+while. Let's talk about downloads. After
+
+00:20:35.520 --> 00:20:38.159
+saving the file, your server has to send
+
+00:20:38.159 --> 00:20:41.360
+the file back whenever a user requests
+
+00:20:41.360 --> 00:20:45.360
+it. Serving or sending a file back to
+
+00:20:45.360 --> 00:20:47.600
+the user is also an operation which
+
+00:20:47.600 --> 00:20:50.240
+involves your back end. So let's say a
+
+00:20:50.240 --> 00:20:54.240
+file is of 50 MB and you have a user on
+
+00:20:54.240 --> 00:20:57.200
+a mobile connection with a internet
+
+00:20:57.200 --> 00:20:59.919
+speed of let's say around 2 MB per
+
+00:20:59.919 --> 00:21:02.480
+second 2 mgabits per second not 2
+
+00:21:02.480 --> 00:21:06.000
+mgabytes now that download the download
+
+00:21:06.000 --> 00:21:07.840
+from the mobile is going to take around
+
+00:21:07.840 --> 00:21:12.080
+3.5 minutes and for those 3.5 minutes
+
+00:21:12.080 --> 00:21:14.799
+one of your servers workers if you are
+
+00:21:14.799 --> 00:21:16.640
+using something like go then one of your
+
+00:21:16.640 --> 00:21:18.080
+go routines and if you are using
+
+00:21:18.080 --> 00:21:20.240
+something like nodej is then one of your
+
+00:21:20.240 --> 00:21:23.440
+event loop workers. Whatever language
+
+00:21:23.440 --> 00:21:24.720
+runtime that you're using, whatever
+
+00:21:24.720 --> 00:21:26.880
+concurrency primitive that you're using,
+
+00:21:26.880 --> 00:21:28.799
+that thing, that worker is just sitting
+
+00:21:28.799 --> 00:21:31.280
+there and it is doing nothing but
+
+00:21:31.280 --> 00:21:34.880
+copying data, copying bytes very slowly
+
+00:21:34.880 --> 00:21:38.240
+to a internet deprived phone thousands
+
+00:21:38.240 --> 00:21:40.159
+of miles away. That's the only thing
+
+00:21:40.159 --> 00:21:42.320
+that is doing. And the reason it is a
+
+00:21:42.320 --> 00:21:46.400
+problem is your server is not built for
+
+00:21:46.400 --> 00:21:48.000
+that job. I mean of course it can do
+
+00:21:48.000 --> 00:21:49.840
+that job and they they do it all the
+
+00:21:49.840 --> 00:21:52.880
+time but that's not the best use of its
+
+00:21:52.880 --> 00:21:54.880
+time because it is not a content
+
+00:21:54.880 --> 00:21:57.520
+delivery network. CDN exist just to
+
+00:21:57.520 --> 00:22:00.400
+solve this problem and in this case your
+
+00:22:00.400 --> 00:22:02.640
+server it is a very expensive very slow
+
+00:22:02.640 --> 00:22:05.360
+content delivery network with probably a
+
+00:22:05.360 --> 00:22:07.600
+let's say 100 concurrent connection
+
+00:22:07.600 --> 00:22:10.880
+limit and we discussed this shortly in
+
+00:22:10.880 --> 00:22:13.840
+our concurrency video that your server
+
+00:22:13.840 --> 00:22:15.760
+at any point of time is doing two
+
+00:22:15.760 --> 00:22:18.320
+different kinds of work either it is IO
+
+00:22:18.320 --> 00:22:20.640
+bound or it is CPUbound what does
+
+00:22:20.640 --> 00:22:24.480
+CPUbound mean it means that it is using
+
+00:22:24.480 --> 00:22:27.039
+the CPU simply ly speaking and doing
+
+00:22:27.039 --> 00:22:28.880
+some kind of processing that requires
+
+00:22:28.880 --> 00:22:31.120
+CPU. It is involving the actual CPU
+
+00:22:31.120 --> 00:22:33.919
+coursees. And what does IOB bound mean?
+
+00:22:33.919 --> 00:22:36.480
+It means it is either sending to some
+
+00:22:36.480 --> 00:22:38.960
+other component like a database or a
+
+00:22:38.960 --> 00:22:41.039
+external client, external API, external
+
+00:22:41.039 --> 00:22:43.360
+server or reading files from your file
+
+00:22:43.360 --> 00:22:45.280
+system or something. It is either
+
+00:22:45.280 --> 00:22:48.080
+sending some data or waiting for data
+
+00:22:48.080 --> 00:22:50.880
+from any of these. And we already know
+
+00:22:50.880 --> 00:22:53.679
+that we don't like IO bound work. We
+
+00:22:53.679 --> 00:22:56.960
+should avoid it as much as we can if we
+
+00:22:56.960 --> 00:22:59.600
+can manage to do that. Okay. Now finally
+
+00:22:59.600 --> 00:23:01.840
+the sixth problem which is a little hard
+
+00:23:01.840 --> 00:23:05.120
+to wrap our head around that is files
+
+00:23:05.120 --> 00:23:07.520
+and database rows they have no
+
+00:23:07.520 --> 00:23:09.200
+transaction between them which means
+
+00:23:09.200 --> 00:23:12.080
+that they are two completely different
+
+00:23:12.080 --> 00:23:15.360
+systems. They have no control over each
+
+00:23:15.360 --> 00:23:18.080
+other. And why are we saying this? Let's
+
+00:23:18.080 --> 00:23:21.600
+imagine a scenario where you write the
+
+00:23:21.600 --> 00:23:24.720
+file to disk and then take the path of
+
+00:23:24.720 --> 00:23:26.960
+that file where it is stored in the disk
+
+00:23:26.960 --> 00:23:29.120
+and insert that as a row into your
+
+00:23:29.120 --> 00:23:31.840
+database. If the insertion fails, you
+
+00:23:31.840 --> 00:23:34.159
+have a file on your disk but you don't
+
+00:23:34.159 --> 00:23:36.640
+have a corresponding database row. So
+
+00:23:36.640 --> 00:23:40.080
+the users have no way to access it. that
+
+00:23:40.080 --> 00:23:42.000
+file is completely orphan and in the
+
+00:23:42.000 --> 00:23:44.400
+worst case scenario it costs you just
+
+00:23:44.400 --> 00:23:47.280
+more money because of that uh orphan
+
+00:23:47.280 --> 00:23:50.799
+storage. But if we flip the scenario,
+
+00:23:50.799 --> 00:23:53.679
+you do it the other way. You insert the
+
+00:23:53.679 --> 00:23:56.400
+row into your database first right after
+
+00:23:56.400 --> 00:23:58.559
+getting the file and then you try to
+
+00:23:58.559 --> 00:24:00.080
+create the file on your disk in your
+
+00:24:00.080 --> 00:24:02.320
+local file system. And if the file
+
+00:24:02.320 --> 00:24:05.919
+creation fails, writing to disk fails.
+
+00:24:05.919 --> 00:24:07.919
+Now you have a row in your database with
+
+00:24:07.919 --> 00:24:11.600
+a column with a path which is invalid.
+
+00:24:11.600 --> 00:24:13.520
+So every time the user tries to fetch
+
+00:24:13.520 --> 00:24:15.360
+their profile picture, your server tries
+
+00:24:15.360 --> 00:24:17.679
+to access that file from that path and
+
+00:24:17.679 --> 00:24:20.000
+it throws an error. So depending on your
+
+00:24:20.000 --> 00:24:21.760
+error handling logic, they either get a
+
+00:24:21.760 --> 00:24:24.559
+500 or something like 404. And the
+
+00:24:24.559 --> 00:24:26.880
+reason we have this scenario this uh
+
+00:24:26.880 --> 00:24:29.120
+file system and database syncing
+
+00:24:29.120 --> 00:24:31.360
+scenario is that we don't have any kind
+
+00:24:31.360 --> 00:24:34.400
+of transaction. We don't have a way to
+
+00:24:34.400 --> 00:24:37.200
+ensure that either both the operations
+
+00:24:37.200 --> 00:24:39.760
+happen or both fail. We don't have any
+
+00:24:39.760 --> 00:24:42.080
+control over both the systems at the
+
+00:24:42.080 --> 00:24:44.799
+same time. And we'll come back to this
+
+00:24:44.799 --> 00:24:46.240
+particular problem later in the video
+
+00:24:46.240 --> 00:24:49.520
+because there is a pattern for it. And
+
+00:24:49.520 --> 00:24:51.520
+right now I just want you to notice that
+
+00:24:51.520 --> 00:24:54.080
+this problem does not really go away
+
+00:24:54.080 --> 00:24:56.400
+when we start using the object storage.
+
+00:24:56.400 --> 00:24:58.640
+But it just becomes a little easier to
+
+00:24:58.640 --> 00:25:00.960
+solve. But object storage is not a
+
+00:25:00.960 --> 00:25:03.600
+direct solution for this problem. Now
+
+00:25:03.600 --> 00:25:05.520
+that we have established our intuitive
+
+00:25:05.520 --> 00:25:08.159
+approach, our naive approach which
+
+00:25:08.159 --> 00:25:10.559
+breaks in production at scale to
+
+00:25:10.559 --> 00:25:12.640
+understand a little bit about the
+
+00:25:12.640 --> 00:25:14.799
+context of the problem, we need to go
+
+00:25:14.799 --> 00:25:17.520
+one level down and we need to ask a
+
+00:25:17.520 --> 00:25:19.679
+question. What are the different kinds
+
+00:25:19.679 --> 00:25:22.320
+of storage that are available to us? And
+
+00:25:22.320 --> 00:25:25.760
+the answer is majorly three and each one
+
+00:25:25.760 --> 00:25:29.039
+of them has their own set of trade-offs.
+
+00:25:29.039 --> 00:25:31.840
+First one is block storage. The block
+
+00:25:31.840 --> 00:25:35.039
+storage it gives you a raw array of
+
+00:25:35.039 --> 00:25:39.039
+fixed size blocks. typically from some
+
+00:25:39.039 --> 00:25:40.880
+of the famous file systems that we have
+
+00:25:40.880 --> 00:25:43.200
+available like ext4bit and some of the
+
+00:25:43.200 --> 00:25:46.559
+legacy ones and for Windows if you're
+
+00:25:46.559 --> 00:25:49.200
+talking about NTFS etc. Typically these
+
+00:25:49.200 --> 00:25:52.720
+blocks are around 5 12 bytes or 4 KB
+
+00:25:52.720 --> 00:25:55.760
+each and each block has a number that's
+
+00:25:55.760 --> 00:25:58.000
+pretty much the whole interface of block
+
+00:25:58.000 --> 00:26:01.919
+storage. So at any point you can read or
+
+00:26:01.919 --> 00:26:04.240
+write to block number let's say 9
+
+00:26:04.240 --> 00:26:07.520
+million and it will allow you to do that
+
+00:26:07.520 --> 00:26:10.000
+and there is no concept of a file a name
+
+00:26:10.000 --> 00:26:13.039
+or a folder that is exactly what an SSD
+
+00:26:13.039 --> 00:26:17.360
+is a solid state drive and that is what
+
+00:26:17.360 --> 00:26:20.559
+services like Amazon EBS the elastic
+
+00:26:20.559 --> 00:26:22.880
+block storage offers you. One of the
+
+00:26:22.880 --> 00:26:26.000
+primary reasons people use EBS or block
+
+00:26:26.000 --> 00:26:28.960
+storage is that it is the lowest level
+
+00:26:28.960 --> 00:26:32.240
+interface and it is usually the fastest.
+
+00:26:32.240 --> 00:26:34.960
+The typical latency that we see that we
+
+00:26:34.960 --> 00:26:37.120
+encounter while using the storage is in
+
+00:26:37.120 --> 00:26:40.400
+microsconds. That is why most of our
+
+00:26:40.400 --> 00:26:42.960
+database systems like posgress or MySQL
+
+00:26:42.960 --> 00:26:46.320
+sit on top of this block storage. They
+
+00:26:46.320 --> 00:26:49.440
+still make use of file system but not in
+
+00:26:49.440 --> 00:26:52.559
+the way that we use it as users. They
+
+00:26:52.559 --> 00:26:54.240
+keep some kind of direct interface
+
+00:26:54.240 --> 00:26:57.120
+between them and the block storage so
+
+00:26:57.120 --> 00:26:58.880
+that they can keep that microcond
+
+00:26:58.880 --> 00:27:00.960
+latency that we mentioned that block
+
+00:27:00.960 --> 00:27:03.279
+storage offers. But the trade-off here
+
+00:27:03.279 --> 00:27:06.240
+is that the interface of block storage
+
+00:27:06.240 --> 00:27:09.760
+is so so basic, so primitive that you
+
+00:27:09.760 --> 00:27:11.760
+cannot really build an application on
+
+00:27:11.760 --> 00:27:15.360
+top of it directly. The second and it's
+
+00:27:15.360 --> 00:27:20.159
+a critical limitation is a block device.
+
+00:27:20.159 --> 00:27:22.960
+A block storage device can be attached
+
+00:27:22.960 --> 00:27:25.200
+to exactly one machine at a time. You
+
+00:27:25.200 --> 00:27:26.960
+cannot attach the same storage to
+
+00:27:26.960 --> 00:27:29.200
+multiple machines for any kind of
+
+00:27:29.200 --> 00:27:31.760
+sharing. Now the second kind which is
+
+00:27:31.760 --> 00:27:34.720
+the file storage. Now the file storage
+
+00:27:34.720 --> 00:27:37.440
+the file system is one abstraction on
+
+00:27:37.440 --> 00:27:40.080
+top of block storage. On top of blocks,
+
+00:27:40.080 --> 00:27:43.039
+a file system can build hierarchy of
+
+00:27:43.039 --> 00:27:46.000
+things like directories or folders,
+
+00:27:46.000 --> 00:27:49.520
+files, paths, permissions or iodes, all
+
+00:27:49.520 --> 00:27:51.679
+these technical computer science file
+
+00:27:51.679 --> 00:27:54.799
+system stuff. And in return, it gives
+
+00:27:54.799 --> 00:27:56.960
+you a very rich interface which is full
+
+00:27:56.960 --> 00:27:58.960
+of features. You can do a lot of
+
+00:27:58.960 --> 00:28:01.440
+operations like opening a file or
+
+00:28:01.440 --> 00:28:04.880
+closing the file, seeking to byte number
+
+00:28:04.880 --> 00:28:07.840
+9 million or 5 million, overwriting four
+
+00:28:07.840 --> 00:28:09.679
+bytes. Exactly four bytes in the middle
+
+00:28:09.679 --> 00:28:12.960
+of a file, renaming a folder instantly
+
+00:28:12.960 --> 00:28:15.679
+and atomically locking a file, appending
+
+00:28:15.679 --> 00:28:17.440
+to it, updating it, whatever operation,
+
+00:28:17.440 --> 00:28:18.799
+all these operations that we do every
+
+00:28:18.799 --> 00:28:20.960
+single day through various applications
+
+00:28:20.960 --> 00:28:23.919
+and through our finder, our file manager
+
+00:28:23.919 --> 00:28:26.799
+or whatever. And all these operations
+
+00:28:26.799 --> 00:28:28.559
+that I just mentioned, these are called
+
+00:28:28.559 --> 00:28:32.000
+as PZIX semantics. And what exactly is
+
+00:28:32.000 --> 00:28:35.440
+this PZIX? POSIX is just a standard a
+
+00:28:35.440 --> 00:28:38.159
+standard for operating systems primarily
+
+00:28:38.159 --> 00:28:40.799
+and it defines all the various
+
+00:28:40.799 --> 00:28:43.520
+operations that a typical operating
+
+00:28:43.520 --> 00:28:46.399
+system should offer and if the operating
+
+00:28:46.399 --> 00:28:48.720
+system offers most of the POSIX
+
+00:28:48.720 --> 00:28:50.559
+semantics then it is called POSIX
+
+00:28:50.559 --> 00:28:52.799
+compliant. All these operations that we
+
+00:28:52.799 --> 00:28:55.200
+just discussed are the file system
+
+00:28:55.200 --> 00:28:58.720
+category under the POSIX semantics and
+
+00:28:58.720 --> 00:29:01.039
+they are extremely convenient and as
+
+00:29:01.039 --> 00:29:04.000
+usual convenience does come with a set
+
+00:29:04.000 --> 00:29:06.320
+of trade-offs. All these operations that
+
+00:29:06.320 --> 00:29:08.559
+are provided by our operating systems by
+
+00:29:08.559 --> 00:29:11.679
+the file system they need coordination.
+
+00:29:11.679 --> 00:29:15.279
+For example, a rename operation which we
+
+00:29:15.279 --> 00:29:18.000
+do without even thinking twice. It has
+
+00:29:18.000 --> 00:29:20.799
+to be completely atomic. Otherwise, a
+
+00:29:20.799 --> 00:29:23.200
+lot of operations, a lot of system
+
+00:29:23.200 --> 00:29:26.240
+operations will immediately break. A lot
+
+00:29:26.240 --> 00:29:29.600
+of applications and systems depend on
+
+00:29:29.600 --> 00:29:32.880
+this property of our file system that a
+
+00:29:32.880 --> 00:29:36.159
+rename will be completely atomic in the
+
+00:29:36.159 --> 00:29:39.039
+sense it will either go successful or it
+
+00:29:39.039 --> 00:29:42.000
+will fail. There should not be any in
+
+00:29:42.000 --> 00:29:44.559
+between corrupted partial state.
+
+00:29:44.559 --> 00:29:48.159
+Similarly, a partial write it has to be
+
+00:29:48.159 --> 00:29:50.559
+visible consistently. What does that
+
+00:29:50.559 --> 00:29:52.880
+mean? So, if you are using an editor,
+
+00:29:52.880 --> 00:29:54.799
+something like uh VS code, Sublime Text
+
+00:29:54.799 --> 00:29:57.039
+or something like that and you start
+
+00:29:57.039 --> 00:29:58.640
+making edits to a file, you start
+
+00:29:58.640 --> 00:30:00.960
+editing your TypeScript or JavaScript or
+
+00:30:00.960 --> 00:30:02.880
+whatever file. The moment you start
+
+00:30:02.880 --> 00:30:06.159
+editing and before that file is saved,
+
+00:30:06.159 --> 00:30:08.960
+VS code the the the VS code process
+
+00:30:08.960 --> 00:30:11.520
+which is currently holding the file
+
+00:30:11.520 --> 00:30:14.880
+handle for each edit it will create for
+
+00:30:14.880 --> 00:30:16.799
+that edit operation it will create a
+
+00:30:16.799 --> 00:30:18.960
+temporary file in whatever temporary
+
+00:30:18.960 --> 00:30:20.720
+file location that your operating system
+
+00:30:20.720 --> 00:30:23.039
+is offering and it will keep writing to
+
+00:30:23.039 --> 00:30:26.000
+it and only after you hit save at that
+
+00:30:26.000 --> 00:30:28.320
+point it will create a new file move all
+
+00:30:28.320 --> 00:30:30.080
+the contents of the temporary file to
+
+00:30:30.080 --> 00:30:32.399
+the new file and delete. both the old
+
+00:30:32.399 --> 00:30:35.200
+and the temporary file. All these things
+
+00:30:35.200 --> 00:30:38.240
+happen so that at any point of time if
+
+00:30:38.240 --> 00:30:40.720
+someone tries to access the file they
+
+00:30:40.720 --> 00:30:43.279
+either get the old version, the original
+
+00:30:43.279 --> 00:30:45.520
+version before the edit or the
+
+00:30:45.520 --> 00:30:46.960
+completely new version which is after
+
+00:30:46.960 --> 00:30:48.960
+the edit, they never get the partial
+
+00:30:48.960 --> 00:30:50.640
+state while the process is writing to
+
+00:30:50.640 --> 00:30:53.440
+it. Similarly, two processes, two
+
+00:30:53.440 --> 00:30:55.760
+applications in our operating system, if
+
+00:30:55.760 --> 00:30:57.840
+they're writing to the same file, so
+
+00:30:57.840 --> 00:31:00.320
+they need some kind of locking. This is
+
+00:31:00.320 --> 00:31:03.120
+very famous in most of our log files
+
+00:31:03.120 --> 00:31:05.279
+where where multiple programs are trying
+
+00:31:05.279 --> 00:31:08.080
+to write to the log file and this
+
+00:31:08.080 --> 00:31:11.120
+locking and coordination. This property
+
+00:31:11.120 --> 00:31:13.360
+does not really scale across the network
+
+00:31:13.360 --> 00:31:15.679
+boundary across data centers across
+
+00:31:15.679 --> 00:31:18.320
+continents and that is exactly why
+
+00:31:18.320 --> 00:31:22.240
+network file systems like NFS they exist
+
+00:31:22.240 --> 00:31:23.840
+with of course their own set of
+
+00:31:23.840 --> 00:31:26.640
+trade-offs. Now finally the last one the
+
+00:31:26.640 --> 00:31:29.200
+third one which is object storage. Now
+
+00:31:29.200 --> 00:31:30.960
+this starts from a completely different
+
+00:31:30.960 --> 00:31:33.919
+question. So instead of asking how do we
+
+00:31:33.919 --> 00:31:36.159
+give people the richest possible
+
+00:31:36.159 --> 00:31:39.679
+interface or a large set of features, it
+
+00:31:39.679 --> 00:31:42.399
+asks this question that what is the
+
+00:31:42.399 --> 00:31:45.039
+absolute minimum interface we can get
+
+00:31:45.039 --> 00:31:49.760
+away with. Why? So that it can scale to
+
+00:31:49.760 --> 00:31:52.559
+unlimited capacity. It can scale to
+
+00:31:52.559 --> 00:31:55.760
+xabyte or what we call as planet scale
+
+00:31:55.760 --> 00:31:57.600
+which is just a way of saying that can
+
+00:31:57.600 --> 00:31:59.840
+scale to the extent that no other file
+
+00:31:59.840 --> 00:32:02.080
+system can at least when it comes to the
+
+00:32:02.080 --> 00:32:05.200
+coordination problem. So what exactly is
+
+00:32:05.200 --> 00:32:07.120
+this minimum interface that it comes
+
+00:32:07.120 --> 00:32:10.799
+with basically four operations put an
+
+00:32:10.799 --> 00:32:13.279
+object with a name or upload an object
+
+00:32:13.279 --> 00:32:16.640
+with a name get an object by its name
+
+00:32:16.640 --> 00:32:19.919
+delete the object by its name and list
+
+00:32:19.919 --> 00:32:22.399
+all names. That's pretty much all of it.
+
+00:32:22.399 --> 00:32:25.519
+Four operations. That's everything that
+
+00:32:25.519 --> 00:32:27.120
+an object storage gives you when it
+
+00:32:27.120 --> 00:32:29.600
+comes to the interface. Now, let's look
+
+00:32:29.600 --> 00:32:31.840
+at the trade-offs here. First, you
+
+00:32:31.840 --> 00:32:35.279
+cannot really modify an object in place.
+
+00:32:35.279 --> 00:32:40.000
+You cannot update or append a file or
+
+00:32:40.000 --> 00:32:42.880
+technically an object. Whatever we store
+
+00:32:42.880 --> 00:32:45.760
+in the object storage, we call it an
+
+00:32:45.760 --> 00:32:48.320
+object, not a file. We can call it a
+
+00:32:48.320 --> 00:32:50.960
+file but in a technical sense it is not
+
+00:32:50.960 --> 00:32:54.080
+really a file. It is an object because
+
+00:32:54.080 --> 00:32:56.320
+when you call it a file you expect all
+
+00:32:56.320 --> 00:32:59.519
+the features that typically come with
+
+00:32:59.519 --> 00:33:02.559
+the name file which an object does not
+
+00:33:02.559 --> 00:33:06.000
+offer. For example updating very much
+
+00:33:06.000 --> 00:33:08.000
+expected from a file but it is not
+
+00:33:08.000 --> 00:33:11.200
+offered by an object. Similarly, there
+
+00:33:11.200 --> 00:33:14.960
+is no seek, there is no partial rate
+
+00:33:14.960 --> 00:33:17.039
+that the files in your operating system
+
+00:33:17.039 --> 00:33:19.919
+offer you. So, if you want to change one
+
+00:33:19.919 --> 00:33:23.039
+bite in the middle of a 1 GB object,
+
+00:33:23.039 --> 00:33:24.399
+what you need to do, you need to
+
+00:33:24.399 --> 00:33:27.039
+download the whole 1GB file, make
+
+00:33:27.039 --> 00:33:28.799
+whatever changes that you want to make,
+
+00:33:28.799 --> 00:33:31.200
+then upload the whole 1GB file back with
+
+00:33:31.200 --> 00:33:34.720
+the same key. Why? Because objects, as I
+
+00:33:34.720 --> 00:33:37.200
+said, cannot be modified. They are
+
+00:33:37.200 --> 00:33:41.440
+immutable. they can only be replaced.
+
+00:33:41.440 --> 00:33:44.000
+Then there are no real directories, no
+
+00:33:44.000 --> 00:33:47.120
+real folders. And why do I say there are
+
+00:33:47.120 --> 00:33:50.080
+no real folders? In most of our object
+
+00:33:50.080 --> 00:33:54.320
+storage providers to give people a sense
+
+00:33:54.320 --> 00:33:57.600
+of folders, we have what we call as
+
+00:33:57.600 --> 00:34:01.039
+prefixes in the object storage world
+
+00:34:01.039 --> 00:34:03.440
+using which we can build a very minimal
+
+00:34:03.440 --> 00:34:05.840
+file folder structure. But as I said, it
+
+00:34:05.840 --> 00:34:08.560
+is just an illusion. And we'll come to
+
+00:34:08.560 --> 00:34:12.079
+why I'm saying it is just an illusion.
+
+00:34:12.079 --> 00:34:14.960
+Similarly, there is no rename in the
+
+00:34:14.960 --> 00:34:17.520
+world of object storage. A rename means
+
+00:34:17.520 --> 00:34:20.639
+you copy the whole thing to the new name
+
+00:34:20.639 --> 00:34:23.200
+and then you delete the old one. And
+
+00:34:23.200 --> 00:34:26.320
+because of that, a rename costs you the
+
+00:34:26.320 --> 00:34:28.159
+complete size of the object that you're
+
+00:34:28.159 --> 00:34:30.399
+trying to rename. Similarly, there is no
+
+00:34:30.399 --> 00:34:33.919
+file locking like the kind of locks
+
+00:34:33.919 --> 00:34:37.520
+offered by your operating system. And if
+
+00:34:37.520 --> 00:34:39.839
+we look at the latency numbers, it is
+
+00:34:39.839 --> 00:34:42.480
+not in microsconds which is offered by
+
+00:34:42.480 --> 00:34:45.440
+your block storage and also your file
+
+00:34:45.440 --> 00:34:48.720
+system. In object storage, it is at
+
+00:34:48.720 --> 00:34:51.760
+least a few milliseconds or even tens of
+
+00:34:51.760 --> 00:34:54.879
+milliseconds. Why? Because every single
+
+00:34:54.879 --> 00:34:56.960
+operation that you perform in object
+
+00:34:56.960 --> 00:35:00.640
+storage is an HTTP request that is going
+
+00:35:00.640 --> 00:35:03.359
+over a network, it is crossing a network
+
+00:35:03.359 --> 00:35:05.280
+boundary to a machine that is somewhere
+
+00:35:05.280 --> 00:35:07.839
+in some data center. Now the question is
+
+00:35:07.839 --> 00:35:10.240
+with all these trade-offs, all these
+
+00:35:10.240 --> 00:35:13.119
+limitations that object storage offers,
+
+00:35:13.119 --> 00:35:15.920
+why would anyone on earth use object
+
+00:35:15.920 --> 00:35:17.680
+storage in the first place? What
+
+00:35:17.680 --> 00:35:21.359
+advantage do they offer in return? to go
+
+00:35:21.359 --> 00:35:24.560
+over a few of them. Since there is no in
+
+00:35:24.560 --> 00:35:27.200
+place modification, there is no object
+
+00:35:27.200 --> 00:35:29.680
+modification, there is nothing to
+
+00:35:29.680 --> 00:35:33.599
+coordinate and because of that an entire
+
+00:35:33.599 --> 00:35:36.960
+class of distributed systems problem are
+
+00:35:36.960 --> 00:35:39.839
+completely eliminated. Second, there is
+
+00:35:39.839 --> 00:35:42.000
+no hierarchy at all. No folders, no
+
+00:35:42.000 --> 00:35:44.160
+directory structures. So there is no
+
+00:35:44.160 --> 00:35:47.119
+tree to maintain, no tree to lock and no
+
+00:35:47.119 --> 00:35:50.640
+tree to rebalance which all happens in
+
+00:35:50.640 --> 00:35:53.520
+typical file systems the locking the
+
+00:35:53.520 --> 00:35:54.960
+rebalancing the tree and all these
+
+00:35:54.960 --> 00:35:58.480
+things. Third, every operation is a
+
+00:35:58.480 --> 00:36:01.200
+self-contained HTTP request. And because
+
+00:36:01.200 --> 00:36:04.720
+of that, any of the 10,000 servers
+
+00:36:04.720 --> 00:36:07.440
+spread across the whole world can serve
+
+00:36:07.440 --> 00:36:10.240
+any request, which is just a way of
+
+00:36:10.240 --> 00:36:12.400
+saying that the system it scales
+
+00:36:12.400 --> 00:36:15.440
+horizontally without any limit. Then
+
+00:36:15.440 --> 00:36:18.560
+your capacity is pretty much infinite.
+
+00:36:18.560 --> 00:36:20.560
+You never have to provision, you never
+
+00:36:20.560 --> 00:36:22.960
+have to resize, you just keep uploading
+
+00:36:22.960 --> 00:36:25.440
+your objects. And if you're using one of
+
+00:36:25.440 --> 00:36:27.359
+the famous object storage systems like
+
+00:36:27.359 --> 00:36:30.400
+Amazon S3, you also get the durability
+
+00:36:30.400 --> 00:36:33.200
+guarantee which famously called as 11
+
+00:36:33.200 --> 00:36:37.359
+9s. We'll come to what that 11 9s mean
+
+00:36:37.359 --> 00:36:39.920
+and the whole mathematics side of it in
+
+00:36:39.920 --> 00:36:43.119
+a little bit. Every object is directly
+
+00:36:43.119 --> 00:36:46.640
+addressable via HTTP the HTTP protocol
+
+00:36:46.640 --> 00:36:49.440
+which means that any system whether it
+
+00:36:49.440 --> 00:36:51.839
+is a browser a C video player a mobile
+
+00:36:51.839 --> 00:36:55.119
+app whatever system that speaks the H
+
+00:36:55.119 --> 00:36:57.520
+protocol which is pretty much every
+
+00:36:57.520 --> 00:36:59.599
+single device every single system in
+
+00:36:59.599 --> 00:37:02.720
+this era they all speak HTTP whatever
+
+00:37:02.720 --> 00:37:05.119
+computing device that you can imagine
+
+00:37:05.119 --> 00:37:07.440
+and because of that all of them all
+
+00:37:07.440 --> 00:37:10.000
+those systems can talk to can
+
+00:37:10.000 --> 00:37:12.079
+communicate with object storage without
+
+00:37:12.079 --> 00:37:15.280
+going through any servers in between. By
+
+00:37:15.280 --> 00:37:17.920
+the way, just a footnote, this set of
+
+00:37:17.920 --> 00:37:20.400
+trade-offs that we talked about, this is
+
+00:37:20.400 --> 00:37:22.960
+not really unique to storage. If you
+
+00:37:22.960 --> 00:37:25.440
+read about distributed systems, the same
+
+00:37:25.440 --> 00:37:27.520
+set of trade-offs that we just saw is
+
+00:37:27.520 --> 00:37:29.680
+also available when it comes to caching,
+
+00:37:29.680 --> 00:37:31.200
+when it comes to stateless servers, when
+
+00:37:31.200 --> 00:37:34.880
+it comes to immutable deployments. So in
+
+00:37:34.880 --> 00:37:37.599
+distributed systems almost every time
+
+00:37:37.599 --> 00:37:40.240
+you go to infinite scale every time you
+
+00:37:40.240 --> 00:37:42.800
+want to achieve infinite scale the
+
+00:37:42.800 --> 00:37:45.440
+tradeoff that comes with it is
+
+00:37:45.440 --> 00:37:47.839
+mutability. You have to give up
+
+00:37:47.839 --> 00:37:51.440
+mutability which means that modifying a
+
+00:37:51.440 --> 00:37:53.839
+state of something in place that's what
+
+00:37:53.839 --> 00:37:56.240
+we mean by mutability. So when it comes
+
+00:37:56.240 --> 00:37:58.160
+to the larger distributed systems
+
+00:37:58.160 --> 00:38:00.480
+ecosystem, object storage is just one of
+
+00:38:00.480 --> 00:38:03.760
+the purest and one of the most famous
+
+00:38:03.760 --> 00:38:07.200
+examples of that trade-off. Okay, now
+
+00:38:07.200 --> 00:38:09.920
+enough about the context. Let's see
+
+00:38:09.920 --> 00:38:12.800
+precisely what exactly an object is.
+
+00:38:12.800 --> 00:38:15.040
+Let's explore that part from the
+
+00:38:15.040 --> 00:38:17.760
+structure of it. So an object has four
+
+00:38:17.760 --> 00:38:20.720
+things. A key which is a string. That
+
+00:38:20.720 --> 00:38:23.359
+string is the complete and entire
+
+00:38:23.359 --> 00:38:26.720
+identity of that object. Then a value
+
+00:38:26.720 --> 00:38:29.200
+which is just an array of bytes just a
+
+00:38:29.200 --> 00:38:32.400
+blob of bytes is binary. Then some
+
+00:38:32.400 --> 00:38:36.160
+metadata which is things like the size,
+
+00:38:36.160 --> 00:38:39.119
+the last modified time, the content type
+
+00:38:39.119 --> 00:38:42.160
+and the e tag. And this is called system
+
+00:38:42.160 --> 00:38:44.800
+metadata. There is also a section which
+
+00:38:44.800 --> 00:38:47.839
+is called user metadata which are just
+
+00:38:47.839 --> 00:38:50.480
+uh dynamic key value pairs that you can
+
+00:38:50.480 --> 00:38:53.520
+attach as the user of the object storage
+
+00:38:53.520 --> 00:38:56.160
+for your own server use cases. For
+
+00:38:56.160 --> 00:38:58.240
+example, if you want to record who
+
+00:38:58.240 --> 00:39:00.320
+uploaded that particular object, then
+
+00:39:00.320 --> 00:39:02.240
+you can add a field called as uploaded
+
+00:39:02.240 --> 00:39:05.040
+by where you can add the user ID which
+
+00:39:05.040 --> 00:39:06.320
+is mapped to what is stored in your
+
+00:39:06.320 --> 00:39:08.560
+database and that gets stored at the
+
+00:39:08.560 --> 00:39:11.280
+object level in the object storage. All
+
+00:39:11.280 --> 00:39:13.760
+of these objects they live inside a
+
+00:39:13.760 --> 00:39:16.720
+bucket. A bucket is the term that we use
+
+00:39:16.720 --> 00:39:21.520
+which is not exactly a folder but it is
+
+00:39:21.520 --> 00:39:25.440
+something that exist one level up of
+
+00:39:25.440 --> 00:39:28.320
+objects. Objects are stored inside a
+
+00:39:28.320 --> 00:39:30.960
+bucket. So bucket is just a named
+
+00:39:30.960 --> 00:39:33.680
+container and the bucket name combined
+
+00:39:33.680 --> 00:39:36.400
+with the key of the object it has to be
+
+00:39:36.400 --> 00:39:39.040
+globally unique. Which means that if we
+
+00:39:39.040 --> 00:39:41.040
+talk about a particular cloud platform
+
+00:39:41.040 --> 00:39:44.000
+like AWS, your bucket name has to be
+
+00:39:44.000 --> 00:39:46.720
+unique across the whole platform. Now
+
+00:39:46.720 --> 00:39:49.440
+let's talk about the biggest controversy
+
+00:39:49.440 --> 00:39:52.960
+or the biggest gotcha of object storage
+
+00:39:52.960 --> 00:39:56.400
+which is there are no folders, there are
+
+00:39:56.400 --> 00:40:00.160
+no directories and there is no concept
+
+00:40:00.160 --> 00:40:03.280
+of folders or directories. It is just an
+
+00:40:03.280 --> 00:40:06.480
+illusion. So when you look at the AWS
+
+00:40:06.480 --> 00:40:10.079
+console or your Cloudflare dashboard you
+
+00:40:10.079 --> 00:40:12.320
+see a folder whatever folder you have
+
+00:40:12.320 --> 00:40:13.680
+created something called let's say
+
+00:40:13.680 --> 00:40:16.880
+uploads and if you double click it there
+
+00:40:16.880 --> 00:40:21.040
+is another folder called 2026 and inside
+
+00:40:21.040 --> 00:40:24.000
+that there is an image. This whole
+
+00:40:24.000 --> 00:40:27.680
+hierarchy is just an illusion just a lie
+
+00:40:27.680 --> 00:40:29.760
+which is created just to keep the
+
+00:40:29.760 --> 00:40:31.680
+interface a little more intuitive
+
+00:40:31.680 --> 00:40:33.680
+because that's what we are used to.
+
+00:40:33.680 --> 00:40:37.280
+imagining our files inside a hierarchy.
+
+00:40:37.280 --> 00:40:38.960
+What is actually happening behind the
+
+00:40:38.960 --> 00:40:41.839
+scenes is that there is just one object
+
+00:40:41.839 --> 00:40:45.680
+and its key is the whole string which is
+
+00:40:45.680 --> 00:40:48.680
+uploads/2026/cat.png.
+
+00:40:50.320 --> 00:40:52.960
+There is just one object and these
+
+00:40:52.960 --> 00:40:56.000
+slashes are just any character in a
+
+00:40:56.000 --> 00:40:58.560
+string that is just part of the name.
+
+00:40:58.560 --> 00:41:00.480
+They do not really have any special
+
+00:41:00.480 --> 00:41:02.960
+value. any other character like if you
+
+00:41:02.960 --> 00:41:05.440
+want to replace with hyphen at the rate
+
+00:41:05.440 --> 00:41:08.560
+or hash or whatever you can do that it
+
+00:41:08.560 --> 00:41:11.040
+does not hold any special operational
+
+00:41:11.040 --> 00:41:13.440
+value. The directory the folder that you
+
+00:41:13.440 --> 00:41:16.240
+are seeing that is not exactly a
+
+00:41:16.240 --> 00:41:19.359
+separate object. There is no concept of
+
+00:41:19.359 --> 00:41:22.079
+a parent no nested level that is
+
+00:41:22.079 --> 00:41:24.560
+happening here. It is just one bucket
+
+00:41:24.560 --> 00:41:26.880
+with millions billions and trillions of
+
+00:41:26.880 --> 00:41:28.800
+string keys inside. That's pretty much
+
+00:41:28.800 --> 00:41:31.280
+the whole concept. to take a look at
+
+00:41:31.280 --> 00:41:34.880
+this uh whole illusion. Let's say I put
+
+00:41:34.880 --> 00:41:38.960
+one object using AWS CLI with this name
+
+00:41:38.960 --> 00:41:43.280
+and this key has slashes in it after
+
+00:41:43.280 --> 00:41:45.760
+uploads and after 2026.
+
+00:41:45.760 --> 00:41:48.240
+Now if you look at the dashboard, it
+
+00:41:48.240 --> 00:41:50.880
+shows two folders and it pretty much
+
+00:41:50.880 --> 00:41:52.880
+invented both of them. It is just as I
+
+00:41:52.880 --> 00:41:56.640
+said an illusion. the raw listing if we
+
+00:41:56.640 --> 00:41:59.599
+check using the CLI it shows what is
+
+00:41:59.599 --> 00:42:02.640
+actually there which is just one key one
+
+00:42:02.640 --> 00:42:06.160
+string and when I ask for the prefix
+
+00:42:06.160 --> 00:42:09.280
+with a delimiter the folder will show up
+
+00:42:09.280 --> 00:42:12.480
+in a field called common prefixes that
+
+00:42:12.480 --> 00:42:14.480
+that's array that you're seeing that is
+
+00:42:14.480 --> 00:42:17.359
+the entire folder feature that we have
+
+00:42:17.359 --> 00:42:19.280
+if you look at this when I ask for a
+
+00:42:19.280 --> 00:42:22.960
+prefix of uploads slash and a delimiter
+
+00:42:22.960 --> 00:42:26.880
+of slash The server finds every key in
+
+00:42:26.880 --> 00:42:29.599
+the whole bucket that starts with that
+
+00:42:29.599 --> 00:42:33.200
+prefix and for each one of them it looks
+
+00:42:33.200 --> 00:42:36.240
+at the rest of the string and if the
+
+00:42:36.240 --> 00:42:38.720
+rest of the string contains the delimter
+
+00:42:38.720 --> 00:42:42.000
+it chops it from there and it reports it
+
+00:42:42.000 --> 00:42:44.800
+once as a common prefix. That's pretty
+
+00:42:44.800 --> 00:42:48.640
+much the whole algorithm of how it is
+
+00:42:48.640 --> 00:42:51.760
+constructing this whole idea of folders.
+
+00:42:51.760 --> 00:42:55.680
+Folders are just a group by algorithm if
+
+00:42:55.680 --> 00:42:58.480
+you can imagine it on a string. And this
+
+00:42:58.480 --> 00:43:01.359
+is exactly why moving a folder inside a
+
+00:43:01.359 --> 00:43:04.240
+bucket takes a long time and it also
+
+00:43:04.240 --> 00:43:06.720
+costs you money. Why? There is no folder
+
+00:43:06.720 --> 00:43:09.200
+to move in in the first place. There are
+
+00:43:09.200 --> 00:43:12.480
+these 40,000 individual objects and they
+
+00:43:12.480 --> 00:43:15.440
+each have to be copied to a new key and
+
+00:43:15.440 --> 00:43:17.760
+the old ones have to be deleted. And
+
+00:43:17.760 --> 00:43:19.520
+that is the same reason you cannot have
+
+00:43:19.520 --> 00:43:21.920
+an empty folder. Why? Because the
+
+00:43:21.920 --> 00:43:24.240
+folders themselves have no identity in
+
+00:43:24.240 --> 00:43:27.599
+the object storage. An empty folder is
+
+00:43:27.599 --> 00:43:29.920
+something which is conceptually
+
+00:43:29.920 --> 00:43:32.640
+technically impossible to exist. But
+
+00:43:32.640 --> 00:43:34.800
+there are some tools and workflows to
+
+00:43:34.800 --> 00:43:36.800
+fake the whole empty folder thing by
+
+00:43:36.800 --> 00:43:39.920
+creating a zero byte object whose key
+
+00:43:39.920 --> 00:43:43.440
+ends with a slash. And because of the
+
+00:43:43.440 --> 00:43:45.040
+algorithm does that whole chopping
+
+00:43:45.040 --> 00:43:46.720
+thing, you can technically fool the
+
+00:43:46.720 --> 00:43:49.599
+system into having an empty folder. But
+
+00:43:49.599 --> 00:43:51.280
+internally it is just a zero byte
+
+00:43:51.280 --> 00:43:53.680
+object. Now let's talk about the design
+
+00:43:53.680 --> 00:43:55.839
+of the key. This is one of the most
+
+00:43:55.839 --> 00:43:58.560
+common places where a back end engineer
+
+00:43:58.560 --> 00:44:00.079
+who is dealing with object storage has
+
+00:44:00.079 --> 00:44:02.640
+to make a real decision about the key.
+
+00:44:02.640 --> 00:44:05.440
+And since key is the entire identity of
+
+00:44:05.440 --> 00:44:07.280
+the object, there has to be some thought
+
+00:44:07.280 --> 00:44:11.200
+put into it. So rule number one which is
+
+00:44:11.200 --> 00:44:13.200
+also non-negotiable.
+
+00:44:13.200 --> 00:44:15.520
+Never use the file name that the user
+
+00:44:15.520 --> 00:44:17.440
+gave you as the key of the object.
+
+00:44:17.440 --> 00:44:21.359
+Never. Why? Because there are there are
+
+00:44:21.359 --> 00:44:23.599
+three separate reasons for this. The
+
+00:44:23.599 --> 00:44:27.040
+first one is collisions. If two users
+
+00:44:27.040 --> 00:44:32.000
+upload the same ré pdf, the second one
+
+00:44:32.000 --> 00:44:34.400
+will silently replace or destroy the
+
+00:44:34.400 --> 00:44:36.880
+first one's file. Why? Because the
+
+00:44:36.880 --> 00:44:39.119
+operation you use to upload a file into
+
+00:44:39.119 --> 00:44:41.680
+object storage is called a put operation
+
+00:44:41.680 --> 00:44:43.920
+for a reason. And if you have watched
+
+00:44:43.920 --> 00:44:46.960
+the HTTP video, we already know that the
+
+00:44:46.960 --> 00:44:50.960
+put rest API operation. The put method
+
+00:44:50.960 --> 00:44:53.680
+is used when you want to replace a whole
+
+00:44:53.680 --> 00:44:56.640
+entity with another entity. That is why
+
+00:44:56.640 --> 00:44:59.359
+object storage uses the word put. They
+
+00:44:59.359 --> 00:45:02.079
+don't use post which is for creating a
+
+00:45:02.079 --> 00:45:04.960
+new entry always. That is a promise of
+
+00:45:04.960 --> 00:45:07.839
+post. When you send a new object with
+
+00:45:07.839 --> 00:45:10.720
+the same key, what it will do? It will
+
+00:45:10.720 --> 00:45:13.119
+overwrite whatever object that already
+
+00:45:13.119 --> 00:45:16.240
+exists with the same key and it will not
+
+00:45:16.240 --> 00:45:17.920
+throw any error. It will not give you
+
+00:45:17.920 --> 00:45:20.160
+any warning that it replaced something.
+
+00:45:20.160 --> 00:45:22.960
+It will just do the replacing silently.
+
+00:45:22.960 --> 00:45:25.520
+Second problem, the second reason is
+
+00:45:25.520 --> 00:45:28.960
+path traversal. A file name can contain
+
+00:45:28.960 --> 00:45:31.839
+any characters including dots and other
+
+00:45:31.839 --> 00:45:34.800
+special characters. And depending what
+
+00:45:34.800 --> 00:45:37.680
+you do with that downstream, this can
+
+00:45:37.680 --> 00:45:40.640
+completely escape the prefix you thought
+
+00:45:40.640 --> 00:45:42.480
+you were writing into the folder that
+
+00:45:42.480 --> 00:45:44.640
+you are writing into and that will
+
+00:45:44.640 --> 00:45:47.520
+create other problems. And finally, if a
+
+00:45:47.520 --> 00:45:50.079
+user is uploading a file, it can contain
+
+00:45:50.079 --> 00:45:52.560
+anything. It can contain an emoji, a
+
+00:45:52.560 --> 00:45:54.960
+right to left override character. It can
+
+00:45:54.960 --> 00:45:56.800
+also contain null bytes. Pretty much
+
+00:45:56.800 --> 00:45:58.640
+whatever you can imagine that can come
+
+00:45:58.640 --> 00:46:01.119
+from a random user. And if something
+
+00:46:01.119 --> 00:46:04.319
+like that is present in the name then it
+
+00:46:04.319 --> 00:46:06.240
+can become a bug in your system in your
+
+00:46:06.240 --> 00:46:09.040
+back end. So what is the solution? What
+
+00:46:09.040 --> 00:46:10.960
+is the right way to design the key?
+
+00:46:10.960 --> 00:46:13.119
+Generate the key yourself for that is
+
+00:46:13.119 --> 00:46:14.800
+the first thing. Ideally something
+
+00:46:14.800 --> 00:46:17.520
+random and store the original file name
+
+00:46:17.520 --> 00:46:19.599
+that the user gave you somewhere in your
+
+00:46:19.599 --> 00:46:22.400
+database. And if you want you can also
+
+00:46:22.400 --> 00:46:25.200
+store it in the user metadata inside the
+
+00:46:25.200 --> 00:46:27.680
+object at the object storage level. The
+
+00:46:27.680 --> 00:46:29.920
+only time that you will use this
+
+00:46:29.920 --> 00:46:32.240
+original file name is when someone asks
+
+00:46:32.240 --> 00:46:35.599
+for the same file. Second rule is for
+
+00:46:35.599 --> 00:46:38.079
+designing the key is anything random
+
+00:46:38.079 --> 00:46:40.400
+that you want to put inside the key.
+
+00:46:40.400 --> 00:46:43.440
+Always put it at the front not at the
+
+00:46:43.440 --> 00:46:45.760
+back because a lot of people write keys
+
+00:46:45.760 --> 00:46:49.119
+like upload slash then a time stamp then
+
+00:46:49.119 --> 00:46:52.720
+the ID and the problem with that is the
+
+00:46:52.720 --> 00:46:55.839
+object storage system. It partitions the
+
+00:46:55.839 --> 00:46:59.200
+index by the key prefix. And because
+
+00:46:59.200 --> 00:47:02.400
+it's a huge sorted index, we'll talk
+
+00:47:02.400 --> 00:47:04.960
+about the index in the next section. If
+
+00:47:04.960 --> 00:47:08.400
+every key you write in the next 1 hour
+
+00:47:08.400 --> 00:47:11.200
+starts with the same prefix and it will
+
+00:47:11.200 --> 00:47:13.839
+because you are using the time stamp,
+
+00:47:13.839 --> 00:47:15.839
+the hour will be same for the next 1
+
+00:47:15.839 --> 00:47:18.400
+hour. So all the files that you upload
+
+00:47:18.400 --> 00:47:20.240
+for the next 1 hour, it will keep
+
+00:47:20.240 --> 00:47:22.960
+hitting the same index partition. And
+
+00:47:22.960 --> 00:47:24.400
+that's what people mean when they say
+
+00:47:24.400 --> 00:47:27.760
+hot partition. And typically it ends up
+
+00:47:27.760 --> 00:47:31.040
+as give throwing uh 503 slowdown errors
+
+00:47:31.040 --> 00:47:33.520
+when there is a lot of traffic. So what
+
+00:47:33.520 --> 00:47:36.079
+is the fix? simple which is put
+
+00:47:36.079 --> 00:47:39.359
+something highly random early in the key
+
+00:47:39.359 --> 00:47:41.119
+and technically it is called high
+
+00:47:41.119 --> 00:47:43.520
+entropy which means that uh in very
+
+00:47:43.520 --> 00:47:45.920
+simple terms very random something like
+
+00:47:45.920 --> 00:47:49.359
+a UYU ID or some user ID which is
+
+00:47:49.359 --> 00:47:51.280
+generated or maybe the first few
+
+00:47:51.280 --> 00:47:53.599
+characters of a hash something like that
+
+00:47:53.599 --> 00:47:56.720
+which is proven to be random so instead
+
+00:47:56.720 --> 00:47:59.680
+of something like date/ user/file
+
+00:47:59.680 --> 00:48:01.920
+you'll do something like user/tenant
+
+00:48:01.920 --> 00:48:06.000
+ID/U ID even though AW WS itself has
+
+00:48:06.000 --> 00:48:08.160
+improved the automatic partitioning a
+
+00:48:08.160 --> 00:48:10.880
+lot over the last few years. You will
+
+00:48:10.880 --> 00:48:13.599
+probably not face this issue at your
+
+00:48:13.599 --> 00:48:17.520
+scale at a small scale but it costs you
+
+00:48:17.520 --> 00:48:19.200
+literally nothing to do it the right way
+
+00:48:19.200 --> 00:48:21.440
+from day one instead of trying to fix
+
+00:48:21.440 --> 00:48:23.040
+the whole strategy once you reach the
+
+00:48:23.040 --> 00:48:26.319
+scale. Now rule three which is now this
+
+00:48:26.319 --> 00:48:29.200
+is a personal one that is make the key
+
+00:48:29.200 --> 00:48:31.359
+carry the ownership. What does that
+
+00:48:31.359 --> 00:48:34.319
+mean? If your key is something like
+
+00:48:34.319 --> 00:48:39.200
+tenant ID/ user ID/object ID, then your
+
+00:48:39.200 --> 00:48:41.200
+authorization check at your middleware
+
+00:48:41.200 --> 00:48:42.960
+level, it can just be a string
+
+00:48:42.960 --> 00:48:46.559
+comparison and that you can do before
+
+00:48:46.559 --> 00:48:48.160
+you even talk to the object storage or
+
+00:48:48.160 --> 00:48:51.599
+S3 and you can write your access policy
+
+00:48:51.599 --> 00:48:54.240
+so that it scopes a set of credentials
+
+00:48:54.240 --> 00:48:57.200
+to exactly one prefix. But if your keys
+
+00:48:57.200 --> 00:49:00.000
+are just random UU ids in a very flat
+
+00:49:00.000 --> 00:49:02.079
+name space, pretty much every
+
+00:49:02.079 --> 00:49:04.319
+authorization check that you need to do,
+
+00:49:04.319 --> 00:49:06.800
+it has to go through your database. So
+
+00:49:06.800 --> 00:49:09.680
+by doing this small naming decision, you
+
+00:49:09.680 --> 00:49:12.400
+can skip one network hop. Okay, now that
+
+00:49:12.400 --> 00:49:14.640
+we know the interface, it's time to go
+
+00:49:14.640 --> 00:49:16.319
+behind the interface to find the answer
+
+00:49:16.319 --> 00:49:18.880
+to the question that when you send a put
+
+00:49:18.880 --> 00:49:21.839
+request with a 100 MB file, what exactly
+
+00:49:21.839 --> 00:49:24.000
+happens behind the scenes? The first
+
+00:49:24.000 --> 00:49:26.880
+thing that happens is your request lands
+
+00:49:26.880 --> 00:49:30.079
+on one of the thousand thousands or
+
+00:49:30.079 --> 00:49:33.359
+millions stateless front-end nodes that
+
+00:49:33.359 --> 00:49:35.119
+is served by AWS S3. Since we are
+
+00:49:35.119 --> 00:49:37.680
+talking about AWS S3 primarily, it's one
+
+00:49:37.680 --> 00:49:40.319
+of the most famous object stoages. So,
+
+00:49:40.319 --> 00:49:42.880
+one of those nodes authenticates the
+
+00:49:42.880 --> 00:49:45.280
+request which means it recomputes the
+
+00:49:45.280 --> 00:49:46.800
+signature. We'll come back to the
+
+00:49:46.800 --> 00:49:50.319
+signature part. Now at this point the
+
+00:49:50.319 --> 00:49:52.720
+system splits into two completely
+
+00:49:52.720 --> 00:49:56.079
+separate problems and that separation is
+
+00:49:56.079 --> 00:49:59.040
+one of the most famous core
+
+00:49:59.040 --> 00:50:02.880
+architectural idea of a object storage.
+
+00:50:02.880 --> 00:50:05.520
+So what is that separation? Two things
+
+00:50:05.520 --> 00:50:09.280
+one metadata plane two the data plane.
+
+00:50:09.280 --> 00:50:12.160
+The data plane's job is to take the 100
+
+00:50:12.160 --> 00:50:16.000
+MB of bytes and store them so that they
+
+00:50:16.000 --> 00:50:18.640
+survive they exist. they don't die. Now
+
+00:50:18.640 --> 00:50:21.440
+the metadata plane's job is to remember
+
+00:50:21.440 --> 00:50:25.559
+that the key of upload/2026/cat.png
+
+00:50:26.720 --> 00:50:29.760
+in this bucket maps to those particular
+
+00:50:29.760 --> 00:50:31.920
+pieces of data in those particular
+
+00:50:31.920 --> 00:50:35.040
+places and these two systems they have
+
+00:50:35.040 --> 00:50:37.119
+completely different characteristics.
+
+00:50:37.119 --> 00:50:40.160
+The data plane it deals with huge
+
+00:50:40.160 --> 00:50:42.559
+volumes but very simple operations no
+
+00:50:42.559 --> 00:50:45.520
+complexity here. The metadata plane on
+
+00:50:45.520 --> 00:50:48.160
+the other hand deals with a very small
+
+00:50:48.160 --> 00:50:50.319
+volume. It is compared to the data
+
+00:50:50.319 --> 00:50:52.720
+plane. But the number of operations are
+
+00:50:52.720 --> 00:50:56.000
+huge, countless number of operations.
+
+00:50:56.000 --> 00:50:58.400
+And the most important fact is it needs
+
+00:50:58.400 --> 00:51:00.640
+to be strongly consistent and extremely
+
+00:51:00.640 --> 00:51:03.680
+fast. Now pay attention to this phrase
+
+00:51:03.680 --> 00:51:06.319
+which is strongly consistent. We'll try
+
+00:51:06.319 --> 00:51:08.559
+to cover this in a bit more thorough
+
+00:51:08.559 --> 00:51:11.280
+manner later. to explain in one
+
+00:51:11.280 --> 00:51:13.440
+paragraph. This is one of the concepts
+
+00:51:13.440 --> 00:51:15.119
+of distributed systems which is
+
+00:51:15.119 --> 00:51:17.359
+eventually consistent and strongly
+
+00:51:17.359 --> 00:51:19.839
+consistent. Strongly consistent means
+
+00:51:19.839 --> 00:51:22.720
+that if one of the users made or
+
+00:51:22.720 --> 00:51:25.520
+uploaded a file to the storage system,
+
+00:51:25.520 --> 00:51:28.079
+then any other user doing a read
+
+00:51:28.079 --> 00:51:30.160
+operation or trying to fetch that same
+
+00:51:30.160 --> 00:51:32.800
+file is guaranteed to get a successful
+
+00:51:32.800 --> 00:51:35.599
+result even if they do it the very next
+
+00:51:35.599 --> 00:51:38.240
+second. That's what it means by being
+
+00:51:38.240 --> 00:51:40.960
+strongly consistent. On the other hand,
+
+00:51:40.960 --> 00:51:43.599
+eventually consistent means that if some
+
+00:51:43.599 --> 00:51:45.760
+user adds a file, some user uploads a
+
+00:51:45.760 --> 00:51:47.920
+file, there will be some latency, there
+
+00:51:47.920 --> 00:51:50.319
+will be some delay before another user
+
+00:51:50.319 --> 00:51:52.720
+can fetch it. There will be some gap
+
+00:51:52.720 --> 00:51:54.640
+between the last write and the latest
+
+00:51:54.640 --> 00:51:58.160
+read. So between these two planes, the
+
+00:51:58.160 --> 00:52:00.720
+storage system and the metadata plane,
+
+00:52:00.720 --> 00:52:02.880
+the metadata plane is the harder
+
+00:52:02.880 --> 00:52:05.839
+engineering problem. Why? Because
+
+00:52:05.839 --> 00:52:08.800
+storing xabytes on drives has been a
+
+00:52:08.800 --> 00:52:12.079
+solved problem for decades. But
+
+00:52:12.079 --> 00:52:14.400
+maintaining a strongly consistent
+
+00:52:14.400 --> 00:52:17.920
+globally distributed sorted index over
+
+00:52:17.920 --> 00:52:21.200
+hundreds and trillions of keys where a
+
+00:52:21.200 --> 00:52:24.480
+single lookup or fetch has to be just a
+
+00:52:24.480 --> 00:52:28.240
+few milliseconds. That is a extremely
+
+00:52:28.240 --> 00:52:30.720
+hard problem to solve. Even at the scale
+
+00:52:30.720 --> 00:52:33.440
+of AWS, countless production systems
+
+00:52:33.440 --> 00:52:35.920
+that we see today, they all depend on
+
+00:52:35.920 --> 00:52:37.839
+the single characteristic of object
+
+00:52:37.839 --> 00:52:40.720
+storage which is strongly consistent.
+
+00:52:40.720 --> 00:52:42.480
+And since the data plane is
+
+00:52:42.480 --> 00:52:44.960
+comparatively the easy problem to solve,
+
+00:52:44.960 --> 00:52:48.319
+let's cover that first. The naive way to
+
+00:52:48.319 --> 00:52:50.640
+make data durable as we have already
+
+00:52:50.640 --> 00:52:52.880
+discussed is replication. These are just
+
+00:52:52.880 --> 00:52:55.839
+buzzwords. But durable just means that
+
+00:52:55.839 --> 00:52:58.480
+whether the data exists somewhere in the
+
+00:52:58.480 --> 00:53:02.000
+world or not. Whether it exists or it is
+
+00:53:02.000 --> 00:53:05.040
+completely gone and permanently deleted.
+
+00:53:05.040 --> 00:53:07.280
+That's what durability means. At least
+
+00:53:07.280 --> 00:53:10.400
+the data exists somewhere in the system
+
+00:53:10.400 --> 00:53:12.559
+somewhere in the world. Replication
+
+00:53:12.559 --> 00:53:14.800
+basically means that it is a different
+
+00:53:14.800 --> 00:53:17.760
+copy of that data. Intuitively speaking,
+
+00:53:17.760 --> 00:53:20.160
+if you want to make your data durable or
+
+00:53:20.160 --> 00:53:22.640
+in a simple manner of speaking, if you
+
+00:53:22.640 --> 00:53:24.960
+want to make your data available at
+
+00:53:24.960 --> 00:53:27.040
+least somewhere in this whole world,
+
+00:53:27.040 --> 00:53:29.760
+then naturally it has to have a backup
+
+00:53:29.760 --> 00:53:32.160
+which is replication. You keep three
+
+00:53:32.160 --> 00:53:34.480
+copies on three different machines
+
+00:53:34.480 --> 00:53:36.480
+ideally in three different failure
+
+00:53:36.480 --> 00:53:39.280
+domains. This means that if some kind of
+
+00:53:39.280 --> 00:53:41.520
+failure happens, it cannot affect all
+
+00:53:41.520 --> 00:53:43.440
+the three different machines at the same
+
+00:53:43.440 --> 00:53:46.000
+time. This whole architecture works. It
+
+00:53:46.000 --> 00:53:48.160
+is pretty simple. If one machine dies,
+
+00:53:48.160 --> 00:53:50.079
+you copy the same data from another
+
+00:53:50.079 --> 00:53:53.280
+machine. But what is the problem here is
+
+00:53:53.280 --> 00:53:56.160
+the cost. To store one pabyte of
+
+00:53:56.160 --> 00:53:58.720
+customer data, you have to buy 3 pabyte
+
+00:53:58.720 --> 00:54:01.119
+of drives, right? Because you need three
+
+00:54:01.119 --> 00:54:05.040
+copies. So that is almost 200% of
+
+00:54:05.040 --> 00:54:07.680
+overhead. And when you have billions of
+
+00:54:07.680 --> 00:54:09.440
+customers, that is almost billions of
+
+00:54:09.440 --> 00:54:12.400
+dollars just for the replication. To
+
+00:54:12.400 --> 00:54:15.599
+solve that problem, to solve the problem
+
+00:54:15.599 --> 00:54:18.720
+of cost, these large object storage
+
+00:54:18.720 --> 00:54:20.559
+providers, they use this technique
+
+00:54:20.559 --> 00:54:23.280
+called erasure coding, which means that
+
+00:54:23.280 --> 00:54:26.319
+you take the object and you split it
+
+00:54:26.319 --> 00:54:29.359
+into let's say 14 shards, 14 different
+
+00:54:29.359 --> 00:54:32.240
+parts and you run a mathematical
+
+00:54:32.240 --> 00:54:35.119
+formula, a mathematical transformation
+
+00:54:35.119 --> 00:54:38.240
+over these 14 different parts or shards.
+
+00:54:38.240 --> 00:54:40.559
+And there's this algorithm called read
+
+00:54:40.559 --> 00:54:43.599
+solomon. It's a classic algorithm and it
+
+00:54:43.599 --> 00:54:47.119
+produces six additional parts which is
+
+00:54:47.119 --> 00:54:50.720
+also called as parity shards. So now you
+
+00:54:50.720 --> 00:54:52.800
+have 20 shards in total. You had 14
+
+00:54:52.800 --> 00:54:55.040
+earlier and six additional parts were
+
+00:54:55.040 --> 00:54:57.839
+created by this algorithm. Now what you
+
+00:54:57.839 --> 00:55:00.720
+do, you spread, you scatter those 20
+
+00:55:00.720 --> 00:55:03.839
+shards across 20 different drives in
+
+00:55:03.839 --> 00:55:06.160
+different racks, different sections of
+
+00:55:06.160 --> 00:55:08.720
+your data center in completely different
+
+00:55:08.720 --> 00:55:10.480
+power domains so that the power failure
+
+00:55:10.480 --> 00:55:12.640
+does not affect all the drives at once.
+
+00:55:12.640 --> 00:55:14.319
+You keep them in different different
+
+00:55:14.319 --> 00:55:17.520
+buildings ideally. But the the special
+
+00:55:17.520 --> 00:55:19.359
+property the magical property of this
+
+00:55:19.359 --> 00:55:22.800
+whole eraser coding is is that any 14 of
+
+00:55:22.800 --> 00:55:25.440
+those 20 parts if you have even one of
+
+00:55:25.440 --> 00:55:28.960
+those parts out of the 20 any one part
+
+00:55:28.960 --> 00:55:31.520
+out of those 14 are enough to
+
+00:55:31.520 --> 00:55:34.000
+reconstruct the original object
+
+00:55:34.000 --> 00:55:37.040
+completely. It does not matter which of
+
+00:55:37.040 --> 00:55:39.920
+the 14 parts that you have in your
+
+00:55:39.920 --> 00:55:42.720
+position but you can construct the
+
+00:55:42.720 --> 00:55:44.000
+complete object because of the
+
+00:55:44.000 --> 00:55:46.319
+algorithm. It is pretty magical what you
+
+00:55:46.319 --> 00:55:49.040
+can do with mathematics. So let's run
+
+00:55:49.040 --> 00:55:52.559
+the numbers on this. 20 shards for 14
+
+00:55:52.559 --> 00:55:55.839
+shards of real data is about 1.43 times
+
+00:55:55.839 --> 00:55:58.480
+the overhead versus our earlier which
+
+00:55:58.480 --> 00:56:01.680
+had three times for replication. Almost
+
+00:56:01.680 --> 00:56:04.480
+half the cost. And at the same time it
+
+00:56:04.480 --> 00:56:07.040
+can tolerate six simultaneous failures
+
+00:56:07.040 --> 00:56:09.200
+instead of two. On top of that it's also
+
+00:56:09.200 --> 00:56:11.680
+cheaper because you need a less number
+
+00:56:11.680 --> 00:56:14.720
+of drives and it is more durable.
+
+00:56:14.720 --> 00:56:17.839
+But what you pay for this is the CPU.
+
+00:56:17.839 --> 00:56:20.559
+The CPU to compute this whole parity
+
+00:56:20.559 --> 00:56:22.720
+thing, this whole algorithm plus the
+
+00:56:22.720 --> 00:56:25.839
+extra reads that you do on recovery. But
+
+00:56:25.839 --> 00:56:28.880
+the drives are more expensive when it
+
+00:56:28.880 --> 00:56:30.880
+comes to the overall cost as compared to
+
+00:56:30.880 --> 00:56:33.280
+CPU operations. So it's a pretty good
+
+00:56:33.280 --> 00:56:35.520
+trade. Okay. Now coming back to
+
+00:56:35.520 --> 00:56:38.160
+something I mentioned earlier, AWS S3
+
+00:56:38.160 --> 00:56:42.319
+has this famous promise of 11 9s. 11 9
+
+00:56:42.319 --> 00:56:47.000
+of durability which means 99.9999999%.
+
+00:56:48.880 --> 00:56:51.440
+And what that number means is roughly
+
+00:56:51.440 --> 00:56:55.040
+speaking that if you store 10 million
+
+00:56:55.040 --> 00:56:58.079
+objects you should statistically expect
+
+00:56:58.079 --> 00:57:01.520
+to lose one of them once every 10,000
+
+00:57:01.520 --> 00:57:04.319
+years which sounds pretty ridiculous but
+
+00:57:04.319 --> 00:57:07.200
+that's what that number means. And that
+
+00:57:07.200 --> 00:57:08.720
+number is calculated from the whole
+
+00:57:08.720 --> 00:57:11.359
+shard math that we did above. And one
+
+00:57:11.359 --> 00:57:12.799
+more thing that I want to mention is
+
+00:57:12.799 --> 00:57:15.440
+durability does not really mean backup.
+
+00:57:15.440 --> 00:57:19.040
+It is something that I say to wrap your
+
+00:57:19.040 --> 00:57:21.440
+head around the whole concept to
+
+00:57:21.440 --> 00:57:23.280
+simplify the concept of durability but
+
+00:57:23.280 --> 00:57:26.240
+strictly speaking it is not a backup. So
+
+00:57:26.240 --> 00:57:29.920
+the 11 9s that AWS S3 promises you it
+
+00:57:29.920 --> 00:57:32.400
+protects you against the drives getting
+
+00:57:32.400 --> 00:57:35.440
+destroyed or dying but they do not
+
+00:57:35.440 --> 00:57:37.680
+protect you against the actions you
+
+00:57:37.680 --> 00:57:40.240
+take. Which means that if you run a
+
+00:57:40.240 --> 00:57:43.520
+delete operation on a wrong prefix which
+
+00:57:43.520 --> 00:57:46.160
+you did not want to do but you did it
+
+00:57:46.160 --> 00:57:48.720
+for some system bug or some user
+
+00:57:48.720 --> 00:57:52.319
+programmer bug then the system will very
+
+00:57:52.319 --> 00:57:54.720
+durably very reliably and very
+
+00:57:54.720 --> 00:57:58.480
+accurately with 11 9ths of confidence
+
+00:57:58.480 --> 00:58:00.880
+delete all your data all the data
+
+00:58:00.880 --> 00:58:02.880
+associated with the prefix. Now the
+
+00:58:02.880 --> 00:58:05.839
+distinction here I wanted to make is it
+
+00:58:05.839 --> 00:58:09.520
+is not a backup because after doing this
+
+00:58:09.520 --> 00:58:12.000
+disaster you cannot ask it since the
+
+00:58:12.000 --> 00:58:15.119
+data is durable I want my data back
+
+00:58:15.119 --> 00:58:17.040
+because you have a backup that is not
+
+00:58:17.040 --> 00:58:20.400
+how it works if you delete your data you
+
+00:58:20.400 --> 00:58:22.799
+are not going to get it back that's why
+
+00:58:22.799 --> 00:58:26.000
+I wanted to explain that durability does
+
+00:58:26.000 --> 00:58:29.200
+not mean backups similarly if your app
+
+00:58:29.200 --> 00:58:32.240
+has a bug and because of that it
+
+00:58:32.240 --> 00:58:35.359
+overwrites a few objects and if that
+
+00:58:35.359 --> 00:58:38.079
+happens you can have 100% trust in the
+
+00:58:38.079 --> 00:58:40.640
+system in the storage system that it
+
+00:58:40.640 --> 00:58:42.799
+will every time store the corrupted
+
+00:58:42.799 --> 00:58:44.319
+version. It is not going to give you
+
+00:58:44.319 --> 00:58:47.359
+back the original version. So if the
+
+00:58:47.359 --> 00:58:50.160
+data matters it is important something
+
+00:58:50.160 --> 00:58:52.400
+that you can do which is offered by AWS
+
+00:58:52.400 --> 00:58:55.200
+S3 or some of the object stoages are
+
+00:58:55.200 --> 00:58:58.160
+turn on versioning and if you do that
+
+00:58:58.160 --> 00:59:00.480
+what it gives you is if you do any kind
+
+00:59:00.480 --> 00:59:02.720
+of overwriting or some delete operation
+
+00:59:02.720 --> 00:59:05.040
+on top of an object a new version of
+
+00:59:05.040 --> 00:59:06.720
+that object gets created instead of
+
+00:59:06.720 --> 00:59:09.920
+destroying or changing the old version.
+
+00:59:09.920 --> 00:59:12.640
+to deal with that wrong prefix deletion
+
+00:59:12.640 --> 00:59:15.040
+thing. What you can do is you can set up
+
+00:59:15.040 --> 00:59:17.680
+your own replication to a second bucket
+
+00:59:17.680 --> 00:59:19.599
+ideally in a different cloud account in
+
+00:59:19.599 --> 00:59:22.319
+a different AWS account because if your
+
+00:59:22.319 --> 00:59:24.319
+credentials are compromised then you
+
+00:59:24.319 --> 00:59:26.240
+don't want the attacker to have access
+
+00:59:26.240 --> 00:59:28.880
+to both the accounts at the same time.
+
+00:59:28.880 --> 00:59:32.160
+So those two things are some of the
+
+00:59:32.160 --> 00:59:35.200
+preventions that you can do to avoid
+
+00:59:35.200 --> 00:59:38.240
+cases like that. Okay. Now let's talk
+
+00:59:38.240 --> 00:59:40.559
+about the hard engineering problem which
+
+00:59:40.559 --> 00:59:43.680
+is the metadata plane. Now conceptually
+
+00:59:43.680 --> 00:59:47.440
+speaking it is just a huge sorted key
+
+00:59:47.440 --> 00:59:50.559
+value index. You can imagine it as a
+
+00:59:50.559 --> 00:59:53.680
+distributed B tree also called as a
+
+00:59:53.680 --> 00:59:55.839
+balance tree. If you are familiar with
+
+00:59:55.839 --> 00:59:57.599
+data structures and algorithm concepts
+
+00:59:57.599 --> 00:59:59.599
+you might have heard of B tree. B tree
+
+00:59:59.599 --> 01:00:01.119
+is also something that is heavily used
+
+01:00:01.119 --> 01:00:03.599
+by various databases. One of the most
+
+01:00:03.599 --> 01:00:06.400
+famous data structures that we have. So
+
+01:00:06.400 --> 01:00:09.040
+you can imagine it as a distributed
+
+01:00:09.040 --> 01:00:12.319
+balance tree that maps a bucket plus the
+
+01:00:12.319 --> 01:00:16.000
+key to the location of the shards plus
+
+01:00:16.000 --> 01:00:18.480
+the size and the e tag and the content
+
+01:00:18.480 --> 01:00:21.520
+type and all of it. So the index that we
+
+01:00:21.520 --> 01:00:23.520
+are talking about is partitioned by the
+
+01:00:23.520 --> 01:00:26.640
+key range which is why we talked earlier
+
+01:00:26.640 --> 01:00:29.359
+about the hot partition issue. So
+
+01:00:29.359 --> 01:00:31.599
+because of that property because of that
+
+01:00:31.599 --> 01:00:34.000
+uh structure if you run a list operation
+
+01:00:34.000 --> 01:00:36.720
+on an object storage bucket let's say it
+
+01:00:36.720 --> 01:00:40.319
+is pagenated at thousand keys that is
+
+01:00:40.319 --> 01:00:43.359
+going to become very slow why because it
+
+01:00:43.359 --> 01:00:46.079
+is a range scan over a distributed
+
+01:00:46.079 --> 01:00:49.920
+sorted index if you can imagine it. So
+
+01:00:49.920 --> 01:00:52.000
+range scans are fundamentally very
+
+01:00:52.000 --> 01:00:53.599
+different and they're more expensive
+
+01:00:53.599 --> 01:00:56.480
+than a straightforward lookup. Which
+
+01:00:56.480 --> 01:00:59.040
+brings us to the single most important
+
+01:00:59.040 --> 01:01:02.319
+rule in this area which is never use a
+
+01:01:02.319 --> 01:01:04.880
+list operation. Never use a list method
+
+01:01:04.880 --> 01:01:07.520
+as part of the request path. And what
+
+01:01:07.520 --> 01:01:10.240
+that means is your database should be
+
+01:01:10.240 --> 01:01:14.079
+the index of what files exist in your
+
+01:01:14.079 --> 01:01:16.559
+bucket. The bucket is where you store
+
+01:01:16.559 --> 01:01:19.760
+the file where the data lives. But if
+
+01:01:19.760 --> 01:01:22.799
+you have to call the list objects API on
+
+01:01:22.799 --> 01:01:25.119
+top of the bucket every time to answer
+
+01:01:25.119 --> 01:01:27.920
+the question of what files exist for
+
+01:01:27.920 --> 01:01:30.240
+this user in the bucket, that is
+
+01:01:30.240 --> 01:01:32.400
+something that is not going to scale
+
+01:01:32.400 --> 01:01:34.880
+very beautifully and it is going to
+
+01:01:34.880 --> 01:01:37.440
+cause a lot of latency issues. And this
+
+01:01:37.440 --> 01:01:39.760
+property also explains why there is no
+
+01:01:39.760 --> 01:01:43.200
+atomic rename in an object storage. Why?
+
+01:01:43.200 --> 01:01:46.240
+because rename would mean that changing
+
+01:01:46.240 --> 01:01:49.040
+a key in the index while the data is
+
+01:01:49.040 --> 01:01:52.240
+still the same. Now that sounds easy but
+
+01:01:52.240 --> 01:01:55.359
+the key itself decides the partition and
+
+01:01:55.359 --> 01:01:57.920
+that's why it's hard which also explains
+
+01:01:57.920 --> 01:02:00.240
+why the object storage can tell you the
+
+01:02:00.240 --> 01:02:02.480
+object's size instantly without uh
+
+01:02:02.480 --> 01:02:04.160
+touching a single drive or checking the
+
+01:02:04.160 --> 01:02:06.799
+size of it. Historically S3 was
+
+01:02:06.799 --> 01:02:09.119
+eventually consistent which means if you
+
+01:02:09.119 --> 01:02:11.920
+uploaded an object and immediately did a
+
+01:02:11.920 --> 01:02:14.079
+get request for that object you will get
+
+01:02:14.079 --> 01:02:16.960
+a 404 not found. This is because the
+
+01:02:16.960 --> 01:02:19.599
+read request used to hit an index
+
+01:02:19.599 --> 01:02:22.720
+replica that is not yet updated with the
+
+01:02:22.720 --> 01:02:25.520
+latest state. That exact behavior used
+
+01:02:25.520 --> 01:02:27.280
+to cause a lot of pain across a lot of
+
+01:02:27.280 --> 01:02:30.079
+industries or a lot of systems. Now
+
+01:02:30.079 --> 01:02:33.119
+starting from December 2020 the behavior
+
+01:02:33.119 --> 01:02:35.920
+changed and now it is what we call as
+
+01:02:35.920 --> 01:02:39.359
+strong read after write consistency. So
+
+01:02:39.359 --> 01:02:41.680
+what that means is if you upload a file
+
+01:02:41.680 --> 01:02:44.480
+it returns a 200 status even if you
+
+01:02:44.480 --> 01:02:46.880
+request the file right after the next
+
+01:02:46.880 --> 01:02:49.680
+second. So if you go through some of the
+
+01:02:49.680 --> 01:02:52.720
+old blog post or old stack overflow
+
+01:02:52.720 --> 01:02:54.480
+answers you'll see a lot of people
+
+01:02:54.480 --> 01:02:56.960
+recommending things like retry loops or
+
+01:02:56.960 --> 01:02:59.920
+sleeps after uploading the file. so that
+
+01:02:59.920 --> 01:03:02.240
+you don't get a 404 status right after
+
+01:03:02.240 --> 01:03:05.440
+requesting it. But now that pattern is
+
+01:03:05.440 --> 01:03:07.359
+uh completely outdated because S3
+
+01:03:07.359 --> 01:03:09.200
+natively supports strongly consistent
+
+01:03:09.200 --> 01:03:12.000
+patterns now. Okay. Now let's talk about
+
+01:03:12.000 --> 01:03:13.920
+my favorite and one of the most
+
+01:03:13.920 --> 01:03:16.799
+fascinating behaviors in object storage
+
+01:03:16.799 --> 01:03:19.359
+especially in AWS S3 which has this
+
+01:03:19.359 --> 01:03:22.160
+behavior. And this is also one of the
+
+01:03:22.160 --> 01:03:24.480
+reasons there is a lot of buzz around
+
+01:03:24.480 --> 01:03:26.880
+write ahead log on top of S3 these days
+
+01:03:26.880 --> 01:03:30.640
+on Twitter. if you're active there and a
+
+01:03:30.640 --> 01:03:32.480
+lot of distributed systems building on
+
+01:03:32.480 --> 01:03:34.880
+top of S3 is because of this single
+
+01:03:34.880 --> 01:03:37.839
+feature which is conditional rights and
+
+01:03:37.839 --> 01:03:40.400
+this is pretty recent for the last
+
+01:03:40.400 --> 01:03:43.200
+almost 20 years object storage had no
+
+01:03:43.200 --> 01:03:46.640
+such behavior of compare and swap. So
+
+01:03:46.640 --> 01:03:49.520
+for an upload request or a put request
+
+01:03:49.520 --> 01:03:51.839
+for a file or an object it always
+
+01:03:51.839 --> 01:03:54.880
+overwrote any existing ones. So if two
+
+01:03:54.880 --> 01:03:57.119
+different processes wrote to the same
+
+01:03:57.119 --> 01:03:59.760
+key at the same time, one of them would
+
+01:03:59.760 --> 01:04:02.160
+silently win and the other one would
+
+01:04:02.160 --> 01:04:04.480
+fail. And that is not a problem. But the
+
+01:04:04.480 --> 01:04:06.799
+problem is there was no way to detect
+
+01:04:06.799 --> 01:04:09.359
+the failure. There was no way to find
+
+01:04:09.359 --> 01:04:11.839
+out which of the two process actually
+
+01:04:11.839 --> 01:04:14.160
+was successful. There was no way to
+
+01:04:14.160 --> 01:04:17.200
+define this condition programmatically.
+
+01:04:17.200 --> 01:04:21.200
+That only write this if does not already
+
+01:04:21.200 --> 01:04:23.440
+exist. only write this if it does not
+
+01:04:23.440 --> 01:04:26.079
+already exist. So that that behavior
+
+01:04:26.079 --> 01:04:29.520
+changed in 2024 when S3 added the
+
+01:04:29.520 --> 01:04:31.839
+feature of conditional rights. Now you
+
+01:04:31.839 --> 01:04:34.240
+can send an upload request or a put
+
+01:04:34.240 --> 01:04:36.799
+request with a header called if none
+
+01:04:36.799 --> 01:04:40.079
+match and set the value to star which
+
+01:04:40.079 --> 01:04:42.880
+means that create this object only if
+
+01:04:42.880 --> 01:04:45.839
+this key does not already exist. If it
+
+01:04:45.839 --> 01:04:48.640
+does exist, you get a 412 status code
+
+01:04:48.640 --> 01:04:51.440
+which means precondition failure instead
+
+01:04:51.440 --> 01:04:54.240
+of it silently overwriting any existing
+
+01:04:54.240 --> 01:04:57.119
+ones. There is also another header
+
+01:04:57.119 --> 01:05:00.720
+called if match which takes an e tag and
+
+01:05:00.720 --> 01:05:02.960
+you will use this one when you want to
+
+01:05:02.960 --> 01:05:05.920
+express the intention of replacing the
+
+01:05:05.920 --> 01:05:09.119
+object only if its current content is
+
+01:05:09.119 --> 01:05:12.160
+still what I read. And that expression
+
+01:05:12.160 --> 01:05:14.799
+helps us implement the compare and swap
+
+01:05:14.799 --> 01:05:17.440
+operation that we talked about earlier.
+
+01:05:17.440 --> 01:05:20.400
+So to explain a very simple scenario
+
+01:05:20.400 --> 01:05:23.680
+when you might need the if match header,
+
+01:05:23.680 --> 01:05:25.520
+let's imagine there are two clients,
+
+01:05:25.520 --> 01:05:28.319
+client A and client B. Client A reads
+
+01:05:28.319 --> 01:05:30.640
+the object from S3 and S3 gives it a
+
+01:05:30.640 --> 01:05:32.960
+unique E tag with some kind of
+
+01:05:32.960 --> 01:05:35.520
+fingerprint. So imagine it as some kind
+
+01:05:35.520 --> 01:05:38.559
+of ID. So client A modifies the file
+
+01:05:38.559 --> 01:05:42.079
+locally. then sends a write request
+
+01:05:42.079 --> 01:05:44.240
+let's say a put request which contains
+
+01:05:44.240 --> 01:05:47.039
+the if match header with the value of
+
+01:05:47.039 --> 01:05:50.000
+the original E tag it got from S3 when
+
+01:05:50.000 --> 01:05:52.960
+it reaches S3 what does S3 do if the
+
+01:05:52.960 --> 01:05:56.079
+object's E tag it is sending matches the
+
+01:05:56.079 --> 01:05:59.200
+E tag S3 also contains it will be a
+
+01:05:59.200 --> 01:06:01.599
+successful operation and S3 will commit
+
+01:06:01.599 --> 01:06:03.680
+that update and it will generate a new E
+
+01:06:03.680 --> 01:06:07.440
+tag for that but in the meantime while
+
+01:06:07.440 --> 01:06:10.559
+client A was working on the file locally
+
+01:06:10.559 --> 01:06:12.960
+and before client A's request reached
+
+01:06:12.960 --> 01:06:16.400
+S3, if client B also updated the same
+
+01:06:16.400 --> 01:06:19.039
+file, client B's update request reached
+
+01:06:19.039 --> 01:06:21.359
+the S3 before client A's request reach
+
+01:06:21.359 --> 01:06:25.599
+S3. In that case, S3 has already updated
+
+01:06:25.599 --> 01:06:28.240
+that object's E tag with client B's
+
+01:06:28.240 --> 01:06:31.520
+request. And because of that, client A's
+
+01:06:31.520 --> 01:06:35.280
+put request will fail with a 412 status,
+
+01:06:35.280 --> 01:06:37.680
+which means precondition failed. And
+
+01:06:37.680 --> 01:06:39.520
+what exactly is the benefit of this
+
+01:06:39.520 --> 01:06:41.760
+whole interaction that we talked about?
+
+01:06:41.760 --> 01:06:43.839
+Previously, depending on whose right
+
+01:06:43.839 --> 01:06:46.319
+request reached S3, either client A's or
+
+01:06:46.319 --> 01:06:48.160
+client B's, their right would have
+
+01:06:48.160 --> 01:06:50.319
+persisted. The client whose right
+
+01:06:50.319 --> 01:06:52.799
+request reached S3 earlier would have
+
+01:06:52.799 --> 01:06:55.359
+lost their right. Now since we have this
+
+01:06:55.359 --> 01:06:57.520
+condition, client B's data which would
+
+01:06:57.520 --> 01:06:59.280
+have been lost without this comparent
+
+01:06:59.280 --> 01:07:02.079
+swap feature is secure because S3
+
+01:07:02.079 --> 01:07:04.720
+protects it using this whole if match
+
+01:07:04.720 --> 01:07:07.520
+header and E tag. If we take a look at a
+
+01:07:07.520 --> 01:07:10.079
+demo here using AWS CLI, the same
+
+01:07:10.079 --> 01:07:13.039
+command that we're tying the first one
+
+01:07:13.039 --> 01:07:16.720
+returns 200 and an E tag here. The
+
+01:07:16.720 --> 01:07:20.559
+second one when we try the same request
+
+01:07:20.559 --> 01:07:23.440
+now it returns a 412. Why? Because in
+
+01:07:23.440 --> 01:07:25.680
+the earlier one the object was already
+
+01:07:25.680 --> 01:07:29.680
+created. But since we are attaching this
+
+01:07:29.680 --> 01:07:32.880
+header which is if none match with star
+
+01:07:32.880 --> 01:07:35.760
+we are saying that only upload this
+
+01:07:35.760 --> 01:07:39.839
+object if it does not exist in the
+
+01:07:39.839 --> 01:07:41.839
+object storage. And since it already
+
+01:07:41.839 --> 01:07:44.240
+exists because of the earlier command it
+
+01:07:44.240 --> 01:07:46.880
+throws us the 412 error right in the
+
+01:07:46.880 --> 01:07:50.160
+next line. And this 412 error that you
+
+01:07:50.160 --> 01:07:52.960
+are seeing this is a huge deal. This is
+
+01:07:52.960 --> 01:07:55.440
+what we call as a distributed lock in a
+
+01:07:55.440 --> 01:07:58.720
+distributed file system concept. This
+
+01:07:58.720 --> 01:08:00.799
+whole interaction this is a huge deal
+
+01:08:00.799 --> 01:08:02.720
+for distributed systems as I have
+
+01:08:02.720 --> 01:08:04.799
+already mentioned and a lot of systems
+
+01:08:04.799 --> 01:08:08.240
+built on top of S3 depend on it because
+
+01:08:08.240 --> 01:08:11.119
+of these two headers which enable the
+
+01:08:11.119 --> 01:08:13.440
+conditional write property. Object
+
+01:08:13.440 --> 01:08:16.560
+stories now has a primitive on top of
+
+01:08:16.560 --> 01:08:18.640
+which you can build the whole
+
+01:08:18.640 --> 01:08:21.120
+coordination interaction and because of
+
+01:08:21.120 --> 01:08:23.839
+that people are doing a lot of different
+
+01:08:23.839 --> 01:08:25.839
+fancy things on top of object storage
+
+01:08:25.839 --> 01:08:28.319
+like distributed systems and leader
+
+01:08:28.319 --> 01:08:30.880
+elections and even databases are using
+
+01:08:30.880 --> 01:08:32.799
+object storage for their write ahead
+
+01:08:32.799 --> 01:08:36.080
+logs. Why? Because now you can guarantee
+
+01:08:36.080 --> 01:08:39.440
+that exactly one writer wins because of
+
+01:08:39.440 --> 01:08:41.600
+this whole conditional write property
+
+01:08:41.600 --> 01:08:43.920
+and that is the number one requirement
+
+01:08:43.920 --> 01:08:47.040
+for a right ahead log. On top of that
+
+01:08:47.040 --> 01:08:49.040
+combined with the strongly consistent
+
+01:08:49.040 --> 01:08:51.359
+property that we just saw of object
+
+01:08:51.359 --> 01:08:54.159
+storage they are perfect for being the
+
+01:08:54.159 --> 01:08:57.120
+storage of a right ahead log. So for the
+
+01:08:57.120 --> 01:08:59.359
+sake of this video to make it easy to
+
+01:08:59.359 --> 01:09:02.159
+visualize the scenario the immediate use
+
+01:09:02.159 --> 01:09:06.400
+for us is far simpler. So what is the
+
+01:09:06.400 --> 01:09:08.640
+immediate value? Now you can guarantee
+
+01:09:08.640 --> 01:09:12.560
+that an upload by any client by any user
+
+01:09:12.560 --> 01:09:15.040
+never silently corrupts any existing
+
+01:09:15.040 --> 01:09:17.520
+object which in turn protects you from
+
+01:09:17.520 --> 01:09:19.279
+the whole duplicate key bug that we
+
+01:09:19.279 --> 01:09:22.159
+talked about earlier. One disclaimer in
+
+01:09:22.159 --> 01:09:24.799
+the cloud market there are a lot of
+
+01:09:24.799 --> 01:09:27.199
+object storage providers
+
+01:09:27.199 --> 01:09:30.400
+and a lot of them claim to be S3
+
+01:09:30.400 --> 01:09:32.719
+compatible. That is one term that you
+
+01:09:32.719 --> 01:09:35.359
+will hear a lot in the object storage
+
+01:09:35.359 --> 01:09:38.239
+ecosystem. S3 compatible. What that
+
+01:09:38.239 --> 01:09:42.000
+means is in one line that roughly
+
+01:09:42.000 --> 01:09:44.319
+speaking that they support the same
+
+01:09:44.319 --> 01:09:47.600
+protocol as AWS S3. For example,
+
+01:09:47.600 --> 01:09:50.480
+Cloudflare R2 is called S3 compatible
+
+01:09:50.480 --> 01:09:53.040
+because you can use the AWS SDK to
+
+01:09:53.040 --> 01:09:55.679
+interact with Cloudflare's ecosystem.
+
+01:09:55.679 --> 01:09:58.320
+Cloudflare R2 to be precise. That is
+
+01:09:58.320 --> 01:09:59.920
+what people mean when they say S3
+
+01:09:59.920 --> 01:10:02.719
+compatible. The S3 compatible does not
+
+01:10:02.719 --> 01:10:04.320
+always mean that they support this
+
+01:10:04.320 --> 01:10:05.920
+critical feature which is conditional
+
+01:10:05.920 --> 01:10:08.800
+right. For example, back blaze which is
+
+01:10:08.800 --> 01:10:11.120
+also a very famous consumer object
+
+01:10:11.120 --> 01:10:13.760
+storage provider but it does not support
+
+01:10:13.760 --> 01:10:16.560
+conditional write even though it is S3
+
+01:10:16.560 --> 01:10:20.480
+compatible. So before depending on this
+
+01:10:20.480 --> 01:10:23.040
+critical feature you need to check the
+
+01:10:23.040 --> 01:10:25.520
+documentation to see whether even though
+
+01:10:25.520 --> 01:10:28.080
+they are compatible the object storage
+
+01:10:28.080 --> 01:10:30.480
+has the conditional feature or not
+
+01:10:30.480 --> 01:10:32.960
+conditional write feature or not. Now we
+
+01:10:32.960 --> 01:10:35.440
+get to the part where we answer how does
+
+01:10:35.440 --> 01:10:38.640
+a file actually get from a user's laptop
+
+01:10:38.640 --> 01:10:41.440
+into your object storage into your S3
+
+01:10:41.440 --> 01:10:44.080
+bucket. Now there are two architectures
+
+01:10:44.080 --> 01:10:46.880
+for this. First one is through your
+
+01:10:46.880 --> 01:10:49.520
+server. This is the obvious one where
+
+01:10:49.520 --> 01:10:52.640
+the browser posts the file to your API.
+
+01:10:52.640 --> 01:10:54.480
+Your back end receives it and it
+
+01:10:54.480 --> 01:10:56.480
+forwards it to the S3 bucket in the
+
+01:10:56.480 --> 01:10:58.640
+object storage. Your back end sees every
+
+01:10:58.640 --> 01:11:01.600
+bite. So it can validate the content
+
+01:11:01.600 --> 01:11:03.760
+properly, scan it, compute the hash if
+
+01:11:03.760 --> 01:11:06.880
+it wants to, and it can reject it for
+
+01:11:06.880 --> 01:11:08.800
+any reason before it reaches object
+
+01:11:08.800 --> 01:11:11.280
+storage. And any kind of authorization
+
+01:11:11.280 --> 01:11:14.080
+that you'd implement here is just your
+
+01:11:14.080 --> 01:11:16.400
+normal authorization middleware. No,
+
+01:11:16.400 --> 01:11:18.480
+nothing fancy. You won't have to
+
+01:11:18.480 --> 01:11:20.960
+configure any kind of additional course
+
+01:11:20.960 --> 01:11:24.080
+or anything like that. And mostly for
+
+01:11:24.080 --> 01:11:26.159
+small files like profile picture, CSV
+
+01:11:26.159 --> 01:11:28.880
+files, documents under a few megabytes,
+
+01:11:28.880 --> 01:11:32.320
+this can be fine. And we do use this
+
+01:11:32.320 --> 01:11:35.120
+pattern sometimes and there is no
+
+01:11:35.120 --> 01:11:37.520
+objective way to say that this is a
+
+01:11:37.520 --> 01:11:40.400
+wrong pattern because it does work for
+
+01:11:40.400 --> 01:11:42.480
+small files and there is no denying
+
+01:11:42.480 --> 01:11:45.280
+that. But there is a problem hiding in
+
+01:11:45.280 --> 01:11:48.480
+this one and the problem is buffering.
+
+01:11:48.480 --> 01:11:50.960
+For example, if you call something like
+
+01:11:50.960 --> 01:11:54.080
+parse multipart form in a language like
+
+01:11:54.080 --> 01:11:57.440
+Go or you use the default body parser in
+
+01:11:57.440 --> 01:12:00.320
+a node web framework, the entire file
+
+01:12:00.320 --> 01:12:02.800
+gets read into the memory into the RAM
+
+01:12:02.800 --> 01:12:05.440
+of your server. What happens with that
+
+01:12:05.440 --> 01:12:08.719
+is a 100 megabyte upload is obviously
+
+01:12:08.719 --> 01:12:10.800
+100 megabytes of memory. We already know
+
+01:12:10.800 --> 01:12:14.159
+that. So if you have 20 concurrent
+
+01:12:14.159 --> 01:12:16.800
+uploads which means 20 users uploading
+
+01:12:16.800 --> 01:12:19.440
+files at the same time and each one is
+
+01:12:19.440 --> 01:12:23.120
+100 megabytes you can easily exhaust the
+
+01:12:23.120 --> 01:12:25.360
+2GB memory threshold that you have
+
+01:12:25.360 --> 01:12:29.040
+instantly and which brings us back to
+
+01:12:29.040 --> 01:12:31.679
+the same problem that we faced at the
+
+01:12:31.679 --> 01:12:33.760
+beginning of the video. Your container
+
+01:12:33.760 --> 01:12:36.000
+hits its memory limit depending on how
+
+01:12:36.000 --> 01:12:37.440
+much memory you have assigned to the
+
+01:12:37.440 --> 01:12:39.840
+container. It can also get killed
+
+01:12:39.840 --> 01:12:41.760
+because of the out of memory error and
+
+01:12:41.760 --> 01:12:44.159
+it has to be restarted. Out of memory
+
+01:12:44.159 --> 01:12:47.199
+error is very famous for containers. The
+
+01:12:47.199 --> 01:12:50.320
+tricky part with this pattern is that
+
+01:12:50.320 --> 01:12:52.320
+while you are developing locally, it is
+
+01:12:52.320 --> 01:12:54.400
+not visible. This whole issue of
+
+01:12:54.400 --> 01:12:56.159
+container running out of memory. Why?
+
+01:12:56.159 --> 01:12:59.120
+Because your local development you
+
+01:12:59.120 --> 01:13:01.840
+usually test with small files or a
+
+01:13:01.840 --> 01:13:03.600
+couple of small files and your
+
+01:13:03.600 --> 01:13:06.480
+connection is usually fast connected to
+
+01:13:06.480 --> 01:13:09.040
+100 MPS networks
+
+01:13:09.040 --> 01:13:11.360
+and your machine where you are doing the
+
+01:13:11.360 --> 01:13:13.440
+development is usually very powerful
+
+01:13:13.440 --> 01:13:16.159
+more than 16 GB of RAM. So nothing
+
+01:13:16.159 --> 01:13:18.719
+really causes any problem. But the
+
+01:13:18.719 --> 01:13:20.800
+correct implementation if you are going
+
+01:13:20.800 --> 01:13:24.320
+with this pattern is to stream the data
+
+01:13:24.320 --> 01:13:26.800
+so that you never hold the whole file in
+
+01:13:26.800 --> 01:13:29.440
+memory. You read from the request body
+
+01:13:29.440 --> 01:13:31.679
+in chunks and write those chunks to the
+
+01:13:31.679 --> 01:13:34.159
+storage client using Amazon S3 SDK or
+
+01:13:34.159 --> 01:13:36.159
+whatever you are using as they are
+
+01:13:36.159 --> 01:13:38.960
+arriving so that your memory usage is
+
+01:13:38.960 --> 01:13:41.920
+just one buffer, one small part of your
+
+01:13:41.920 --> 01:13:44.480
+whole memory block. That is typically a
+
+01:13:44.480 --> 01:13:46.880
+few kilobytes regardless of how large
+
+01:13:46.880 --> 01:13:48.880
+the actual file is. whether it is 1
+
+01:13:48.880 --> 01:13:52.239
+mgaby or 1 GB. So in go it would look
+
+01:13:52.239 --> 01:13:54.480
+something like this. You are using the
+
+01:13:54.480 --> 01:13:56.960
+multiart reader directly getting a part
+
+01:13:56.960 --> 01:13:59.040
+as a reader and handing that reader to
+
+01:13:59.040 --> 01:14:01.440
+the uploader. So you are delegating
+
+01:14:01.440 --> 01:14:03.920
+without involving memory too much rather
+
+01:14:03.920 --> 01:14:06.719
+than parsing the whole form. And in
+
+01:14:06.719 --> 01:14:09.120
+pretty much every language, one safety
+
+01:14:09.120 --> 01:14:13.280
+mechanism you should have is to wrap the
+
+01:14:13.280 --> 01:14:16.480
+body in a size limit before you even
+
+01:14:16.480 --> 01:14:18.640
+begin to read anything from it. So that
+
+01:14:18.640 --> 01:14:21.360
+this whole class of error never happens.
+
+01:14:21.360 --> 01:14:24.480
+If a client sends a 4GB of data or 4 GB
+
+01:14:24.480 --> 01:14:27.199
+of file, they get cut off at your limit
+
+01:14:27.199 --> 01:14:30.080
+instead of being allowed to try. So if
+
+01:14:30.080 --> 01:14:32.800
+we take a look at a demo for this whole
+
+01:14:32.800 --> 01:14:36.400
+inmemory thing, we have two servers and
+
+01:14:36.400 --> 01:14:40.320
+both of them are uploading the same 500
+
+01:14:40.320 --> 01:14:44.159
+MB file twice and we have this program
+
+01:14:44.159 --> 01:14:46.239
+called BTOP and we are watching the
+
+01:14:46.239 --> 01:14:49.360
+process to monitor the memory. First one
+
+01:14:49.360 --> 01:14:51.520
+buffered version which means that it
+
+01:14:51.520 --> 01:14:53.920
+reads the whole file into memory before
+
+01:14:53.920 --> 01:14:56.719
+sending it to storage. So as you can see
+
+01:14:56.719 --> 01:14:59.520
+the memory column on the right side it
+
+01:14:59.520 --> 01:15:02.640
+is climbing as the body is arriving into
+
+01:15:02.640 --> 01:15:06.080
+the server. So by the end of it it ends
+
+01:15:06.080 --> 01:15:09.520
+up folding about 500 mgabytes more than
+
+01:15:09.520 --> 01:15:12.000
+it started with. Now if you try the
+
+01:15:12.000 --> 01:15:14.400
+streaming version the same file the same
+
+01:15:14.400 --> 01:15:17.840
+client and the time is also the same
+
+01:15:17.840 --> 01:15:20.880
+which is 6 and 1/2 seconds but this one
+
+01:15:20.880 --> 01:15:24.000
+only holds a single chunk at a time. So
+
+01:15:24.000 --> 01:15:26.400
+now if you look at the memory, it is
+
+01:15:26.400 --> 01:15:29.760
+pretty flat. The line barely moves. And
+
+01:15:29.760 --> 01:15:31.040
+that is the whole difference between
+
+01:15:31.040 --> 01:15:32.800
+holding the whole file into memory and
+
+01:15:32.800 --> 01:15:35.040
+just passing it through. And even with
+
+01:15:35.040 --> 01:15:37.360
+streaming, this particular technique has
+
+01:15:37.360 --> 01:15:39.840
+some limits that you cannot get around
+
+01:15:39.840 --> 01:15:42.239
+because your bandwidth is now the
+
+01:15:42.239 --> 01:15:44.719
+bottleneck. Your load balancer typically
+
+01:15:44.719 --> 01:15:46.960
+has an idle timeout of let's say 60
+
+01:15:46.960 --> 01:15:50.080
+seconds by default in most cases. And if
+
+01:15:50.080 --> 01:15:52.320
+it is a slow mobile connection, it will
+
+01:15:52.320 --> 01:15:54.000
+most likely hit the limit unless you
+
+01:15:54.000 --> 01:15:56.560
+have increased the default idle timeout.
+
+01:15:56.560 --> 01:15:59.360
+Similarly, if you are using a reverse
+
+01:15:59.360 --> 01:16:00.719
+proxy, most likely something like
+
+01:16:00.719 --> 01:16:04.159
+EngineX or Caddy or the popular ones. It
+
+01:16:04.159 --> 01:16:07.199
+also has a body size limit and EngineX
+
+01:16:07.199 --> 01:16:11.040
+is pretty notorious for the 413 error
+
+01:16:11.040 --> 01:16:13.760
+which is request entity too large. And
+
+01:16:13.760 --> 01:16:16.880
+the reason is exactly this scenario. And
+
+01:16:16.880 --> 01:16:18.880
+if you're using a serverless function or
+
+01:16:18.880 --> 01:16:22.320
+an API gateway, you also have a hard
+
+01:16:22.320 --> 01:16:26.080
+payload cap of a few megabytes. And that
+
+01:16:26.080 --> 01:16:28.480
+is something you cannot even raise. So
+
+01:16:28.480 --> 01:16:31.120
+all in all, this architecture works in
+
+01:16:31.120 --> 01:16:33.520
+some scenarios if you're lucky with
+
+01:16:33.520 --> 01:16:35.760
+small files for some traditional
+
+01:16:35.760 --> 01:16:38.480
+servers, but it is not recommended. It
+
+01:16:38.480 --> 01:16:40.880
+is not something that we call production
+
+01:16:40.880 --> 01:16:43.520
+grade architecture. Which brings us to
+
+01:16:43.520 --> 01:16:45.440
+the second architecture which is the
+
+01:16:45.440 --> 01:16:47.280
+pre-signed URLs which is the right
+
+01:16:47.280 --> 01:16:49.280
+architecture the right pattern to
+
+01:16:49.280 --> 01:16:51.440
+implement it. The solution to all the
+
+01:16:51.440 --> 01:16:54.239
+problems that we saw is to let the
+
+01:16:54.239 --> 01:16:56.960
+browser talk directly to the bucket
+
+01:16:56.960 --> 01:17:00.080
+instead of us instead of us delegating
+
+01:17:00.080 --> 01:17:03.360
+or acting as a relay server. We just let
+
+01:17:03.360 --> 01:17:05.440
+the browser talk to the bucket so that
+
+01:17:05.440 --> 01:17:07.840
+the data the bytes never go through our
+
+01:17:07.840 --> 01:17:10.960
+server or touch our server. But the
+
+01:17:10.960 --> 01:17:13.040
+problem is that in most production
+
+01:17:13.040 --> 01:17:16.080
+systems the bucket is private and it
+
+01:17:16.080 --> 01:17:18.080
+should be that is the right thing to do
+
+01:17:18.080 --> 01:17:20.880
+because making your bucket public is a
+
+01:17:20.880 --> 01:17:24.400
+major security risk. So it has to be
+
+01:17:24.400 --> 01:17:28.000
+private and on top of that obviously we
+
+01:17:28.000 --> 01:17:31.840
+cannot really give our AWS S3 or storage
+
+01:17:31.840 --> 01:17:33.679
+credentials to the browser also
+
+01:17:33.679 --> 01:17:36.560
+directly. Now the problem is how to give
+
+01:17:36.560 --> 01:17:38.880
+a client a browser permission or
+
+01:17:38.880 --> 01:17:42.640
+capability to talk to the bucket and to
+
+01:17:42.640 --> 01:17:45.440
+communicate with it without any security
+
+01:17:45.440 --> 01:17:49.679
+risk. And it needs to be able to do
+
+01:17:49.679 --> 01:17:52.800
+exactly one operation on exactly one
+
+01:17:52.800 --> 01:17:56.320
+key, one object for exactly the next 5
+
+01:17:56.320 --> 01:17:58.640
+minutes without leaking any kind of
+
+01:17:58.640 --> 01:18:01.199
+credential. And that exactly is the
+
+01:18:01.199 --> 01:18:02.800
+answer this architecture has which is
+
+01:18:02.800 --> 01:18:04.480
+pre-signed UR. It's a very beautiful
+
+01:18:04.480 --> 01:18:07.520
+architecture. Solves the problem in a
+
+01:18:07.520 --> 01:18:10.159
+very graceful manner. Now a pre-signed
+
+01:18:10.159 --> 01:18:13.840
+URL is just a normal URL with a bunch of
+
+01:18:13.840 --> 01:18:16.800
+query parameters. An algorithm, your
+
+01:18:16.800 --> 01:18:20.480
+access key ID, your timestamp, an expiry
+
+01:18:20.480 --> 01:18:22.880
+which is written in seconds, a list of
+
+01:18:22.880 --> 01:18:25.440
+which headers are covered, signature
+
+01:18:25.440 --> 01:18:29.520
+which is an HMAC, a keyed hash, and it
+
+01:18:29.520 --> 01:18:32.239
+is computed over a string that describes
+
+01:18:32.239 --> 01:18:34.880
+the request which is an H method, the
+
+01:18:34.880 --> 01:18:37.280
+bucket, the key, the expiry and pretty
+
+01:18:37.280 --> 01:18:39.920
+much all of it. All of that is hashed
+
+01:18:39.920 --> 01:18:42.159
+with your secret key. So looking at the
+
+01:18:42.159 --> 01:18:45.120
+flow, the browser works this way. It
+
+01:18:45.120 --> 01:18:49.040
+sends a put request to that URL and the
+
+01:18:49.040 --> 01:18:52.159
+storage service your Amazon S3 takes the
+
+01:18:52.159 --> 01:18:54.960
+request and it rebuilds the same string
+
+01:18:54.960 --> 01:18:58.080
+from it. It computes the HMAC with its
+
+01:18:58.080 --> 01:19:00.800
+own copy of the secret and it tries to
+
+01:19:00.800 --> 01:19:03.280
+compare both of them. If the match then
+
+01:19:03.280 --> 01:19:05.040
+the request is passed through and it is
+
+01:19:05.040 --> 01:19:07.840
+authorized. But if the browser changes
+
+01:19:07.840 --> 01:19:10.400
+even one character of the key or the
+
+01:19:10.400 --> 01:19:13.040
+method or it tries to use it after the
+
+01:19:13.040 --> 01:19:15.360
+expiry, the recomputed hash, the
+
+01:19:15.360 --> 01:19:18.239
+recomputed signature will not match and
+
+01:19:18.239 --> 01:19:20.800
+it gets rejected. And this whole thing
+
+01:19:20.800 --> 01:19:23.360
+completely solves our problem which is
+
+01:19:23.360 --> 01:19:26.000
+the credential never leaves our server
+
+01:19:26.000 --> 01:19:28.560
+but the browser gets the capability to
+
+01:19:28.560 --> 01:19:31.199
+communicate with our bucket without any
+
+01:19:31.199 --> 01:19:34.480
+security risk. to see a demo for this
+
+01:19:34.480 --> 01:19:38.080
+presign URL thing. We have a page here,
+
+01:19:38.080 --> 01:19:41.360
+a front-end app which is talking to S3
+
+01:19:41.360 --> 01:19:44.159
+through our server. So first thing is
+
+01:19:44.159 --> 01:19:46.880
+the page asks our own server for a
+
+01:19:46.880 --> 01:19:49.840
+signed URL and this is what it comes
+
+01:19:49.840 --> 01:19:52.480
+back the algorithm the credential the
+
+01:19:52.480 --> 01:19:56.320
+date an expiry of 60 seconds and the
+
+01:19:56.320 --> 01:19:59.120
+headers it covers and the signature at
+
+01:19:59.120 --> 01:20:02.080
+the end. Now we try to upload with it.
+
+01:20:02.080 --> 01:20:04.400
+So if you look at the network panel, the
+
+01:20:04.400 --> 01:20:08.000
+request is a put request straight to the
+
+01:20:08.000 --> 01:20:10.800
+bucket's own domain, not to our server
+
+01:20:10.800 --> 01:20:14.080
+and it carries no credentials at all.
+
+01:20:14.080 --> 01:20:17.120
+And the status that comes back is 200,
+
+01:20:17.120 --> 01:20:19.600
+which means it is stored successfully.
+
+01:20:19.600 --> 01:20:22.400
+Now there is a button here which when we
+
+01:20:22.400 --> 01:20:24.960
+click it simulates the whole thing which
+
+01:20:24.960 --> 01:20:28.960
+is wait 60 seconds and send exactly the
+
+01:20:28.960 --> 01:20:31.199
+same request again. And when we do that
+
+01:20:31.199 --> 01:20:34.320
+we get a 403 forbidden error because the
+
+01:20:34.320 --> 01:20:38.080
+URL is dead now. And similarly if we try
+
+01:20:38.080 --> 01:20:41.440
+another experiment here which is a URL
+
+01:20:41.440 --> 01:20:44.239
+which is still alive but we change one
+
+01:20:44.239 --> 01:20:46.400
+single character of the key. That's what
+
+01:20:46.400 --> 01:20:49.199
+this button does and when we click on it
+
+01:20:49.199 --> 01:20:51.040
+the signature does not match and the
+
+01:20:51.040 --> 01:20:54.080
+bucket refuses it with the 403 error.
+
+01:20:54.080 --> 01:20:56.000
+Now there is a bug hidden in this
+
+01:20:56.000 --> 01:20:58.560
+architecture which is you generate a
+
+01:20:58.560 --> 01:21:01.600
+pre-signed upload URL for a user who
+
+01:21:01.600 --> 01:21:03.600
+says that they want to upload a profile
+
+01:21:03.600 --> 01:21:06.880
+picture. Now the question is what is
+
+01:21:06.880 --> 01:21:10.560
+stopping the user from uploading a 5GB
+
+01:21:10.560 --> 01:21:13.840
+file to that URL? Nothing because the
+
+01:21:13.840 --> 01:21:16.719
+signature covers the method the bucket
+
+01:21:16.719 --> 01:21:21.120
+the key but no one really enforces the
+
+01:21:21.120 --> 01:21:23.600
+size limit of the body. So what is the
+
+01:21:23.600 --> 01:21:26.800
+solution for that? That is a pre-signed
+
+01:21:26.800 --> 01:21:29.760
+post URL with a policy. So instead of
+
+01:21:29.760 --> 01:21:32.880
+signing a URL, you sign a small JSON
+
+01:21:32.880 --> 01:21:35.120
+policy document and hand the client back
+
+01:21:35.120 --> 01:21:38.480
+a URL plus a set of form fields. And
+
+01:21:38.480 --> 01:21:40.640
+that policy form will contain the
+
+01:21:40.640 --> 01:21:42.560
+conditions. What kind of conditions? The
+
+01:21:42.560 --> 01:21:44.480
+important one here is the content length
+
+01:21:44.480 --> 01:21:47.600
+range, which is a hard minimum and
+
+01:21:47.600 --> 01:21:49.920
+maximum size enforced by the object
+
+01:21:49.920 --> 01:21:52.719
+storage service itself. Our server does
+
+01:21:52.719 --> 01:21:55.760
+not have to get involved in that. We
+
+01:21:55.760 --> 01:21:57.440
+delegate that responsibility to the
+
+01:21:57.440 --> 01:21:59.920
+object storage. On top of that, you can
+
+01:21:59.920 --> 01:22:02.159
+also enforce the requirement that the
+
+01:22:02.159 --> 01:22:04.560
+content type should start with something
+
+01:22:04.560 --> 01:22:07.280
+like image slash if you want. You can
+
+01:22:07.280 --> 01:22:09.280
+also enforce that the key starts with a
+
+01:22:09.280 --> 01:22:11.920
+specific prefix so that the client
+
+01:22:11.920 --> 01:22:14.560
+cannot write outside their folder to
+
+01:22:14.560 --> 01:22:17.760
+bypass any of the security restrictions.
+
+01:22:17.760 --> 01:22:20.000
+And if the client violates any of these
+
+01:22:20.000 --> 01:22:22.000
+conditions, the object storage itself
+
+01:22:22.000 --> 01:22:24.320
+rejects the whole request and you will
+
+01:22:24.320 --> 01:22:27.040
+get this entity to large error. The data
+
+01:22:27.040 --> 01:22:29.440
+will never get stored. This is what it
+
+01:22:29.440 --> 01:22:31.280
+looks like on the server. There are
+
+01:22:31.280 --> 01:22:34.639
+three conditions. A size range between 1
+
+01:22:34.639 --> 01:22:38.800
+kilob and 5 mgaby. A content type that
+
+01:22:38.800 --> 01:22:41.679
+has to start with an image and a key
+
+01:22:41.679 --> 01:22:44.159
+that has to start with this tenant and
+
+01:22:44.159 --> 01:22:47.360
+user prefix so that it cannot escape.
+
+01:22:47.360 --> 01:22:49.120
+And on the client side, if we take a
+
+01:22:49.120 --> 01:22:51.840
+look at this, two things that we have to
+
+01:22:51.840 --> 01:22:55.600
+mention, which is the file field has to
+
+01:22:55.600 --> 01:22:59.840
+be appended last in the form data and
+
+01:22:59.840 --> 01:23:01.840
+should not set the content type on the
+
+01:23:01.840 --> 01:23:04.560
+fetch. It should let the browser set the
+
+01:23:04.560 --> 01:23:07.120
+multiart boundary itself. Now coming
+
+01:23:07.120 --> 01:23:09.199
+back to our earlier demo, we have the
+
+01:23:09.199 --> 01:23:11.920
+same page but a second tab. We have two
+
+01:23:11.920 --> 01:23:15.199
+rounds. Round one, let's do the knife
+
+01:23:15.199 --> 01:23:18.800
+flow. The page asks for a pre-signed UR
+
+01:23:18.800 --> 01:23:21.679
+for a profile picture. And then instead
+
+01:23:21.679 --> 01:23:23.600
+of uploading an image of a few
+
+01:23:23.600 --> 01:23:26.560
+kilobytes, it uploads 300 megabyte file
+
+01:23:26.560 --> 01:23:28.880
+instead. So if you look at the network
+
+01:23:28.880 --> 01:23:31.600
+panel, this is an actual put request.
+
+01:23:31.600 --> 01:23:34.560
+300 mgabytes of file going straight into
+
+01:23:34.560 --> 01:23:37.840
+the AWS S3 bucket. And it approves it.
+
+01:23:37.840 --> 01:23:40.159
+It takes the file. It stores it. We get
+
+01:23:40.159 --> 01:23:43.040
+the 200 status code. And now the bucket
+
+01:23:43.040 --> 01:23:47.040
+holds 314 million bytes from a URL that
+
+01:23:47.040 --> 01:23:50.480
+was signed for a profile picture which
+
+01:23:50.480 --> 01:23:54.400
+is obviously wrong. Now round two the
+
+01:23:54.400 --> 01:23:57.360
+same file but this time the URL comes
+
+01:23:57.360 --> 01:24:00.639
+with a policy and now if we try it we
+
+01:24:00.639 --> 01:24:03.840
+get a 400 which is entity too large and
+
+01:24:03.840 --> 01:24:06.639
+nothing is stored in our S3 bucket. Now
+
+01:24:06.639 --> 01:24:09.520
+with the policy if we try with another
+
+01:24:09.520 --> 01:24:15.199
+file which is around 415 kilob image
+
+01:24:15.199 --> 01:24:18.159
+with the same policy now it goes through
+
+01:24:18.159 --> 01:24:21.280
+the file is stored because it matches
+
+01:24:21.280 --> 01:24:24.400
+the policies size condition. Similarly,
+
+01:24:24.400 --> 01:24:27.520
+if we try to enable this toggle which
+
+01:24:27.520 --> 01:24:31.040
+tries to upload it in a different users
+
+01:24:31.040 --> 01:24:33.600
+prefix and this time we get another
+
+01:24:33.600 --> 01:24:37.199
+error which is 403 again and S3 refuses
+
+01:24:37.199 --> 01:24:39.679
+it and it also tells us the exact
+
+01:24:39.679 --> 01:24:42.800
+condition of why it failed. The last
+
+01:24:42.800 --> 01:24:44.719
+piece of the upload problem is one of
+
+01:24:44.719 --> 01:24:46.480
+the problems we discussed at the
+
+01:24:46.480 --> 01:24:48.960
+beginning of the video, which is if the
+
+01:24:48.960 --> 01:24:51.760
+browser uploads directly to the storage,
+
+01:24:51.760 --> 01:24:54.000
+how does the server know about it? It
+
+01:24:54.000 --> 01:24:56.080
+will never see the upload happen, right?
+
+01:24:56.080 --> 01:24:58.560
+If the server never sees it, how will
+
+01:24:58.560 --> 01:25:00.800
+the database find about it? How will it
+
+01:25:00.800 --> 01:25:03.120
+store the path or whatever it needs to
+
+01:25:03.120 --> 01:25:06.320
+fetch it the next time? Because later on
+
+01:25:06.320 --> 01:25:09.840
+when the they issue a get request to
+
+01:25:09.840 --> 01:25:11.679
+fetch their profile picture or their
+
+01:25:11.679 --> 01:25:14.560
+video we can refer to the particular
+
+01:25:14.560 --> 01:25:16.639
+database row and column to find the S3
+
+01:25:16.639 --> 01:25:18.800
+object storage path fetch the file from
+
+01:25:18.800 --> 01:25:20.800
+the object storage and return it. But if
+
+01:25:20.800 --> 01:25:22.880
+you don't know the exact key we cannot
+
+01:25:22.880 --> 01:25:26.800
+serve it and the answer to that is a
+
+01:25:26.800 --> 01:25:29.920
+two-phase flow. First the client the
+
+01:25:29.920 --> 01:25:32.480
+browser it asks the backend for an
+
+01:25:32.480 --> 01:25:35.360
+upload. The backend authorize it,
+
+01:25:35.360 --> 01:25:37.840
+verifies it and generates the key for
+
+01:25:37.840 --> 01:25:40.719
+the object beforehand. It creates the
+
+01:25:40.719 --> 01:25:43.600
+name beforehand which is going to be the
+
+01:25:43.600 --> 01:25:46.400
+identity of the object and it writes a
+
+01:25:46.400 --> 01:25:49.280
+database row with the status pending. It
+
+01:25:49.280 --> 01:25:51.360
+also saves the key and whatever other
+
+01:25:51.360 --> 01:25:54.080
+expected conditions and constraints. In
+
+01:25:54.080 --> 01:25:56.480
+return, it sends back the pre-signed
+
+01:25:56.480 --> 01:25:59.360
+post URL back to the browser. Before any
+
+01:25:59.360 --> 01:26:01.040
+data moves from the client to the
+
+01:26:01.040 --> 01:26:03.760
+server, the database already has a
+
+01:26:03.760 --> 01:26:05.920
+record of the intent of the client with
+
+01:26:05.920 --> 01:26:08.560
+the identity of the object. Now the
+
+01:26:08.560 --> 01:26:10.960
+client, the browser starts the upload.
+
+01:26:10.960 --> 01:26:13.760
+After the upload is finished, it calls a
+
+01:26:13.760 --> 01:26:16.400
+completion API on your back end with the
+
+01:26:16.400 --> 01:26:18.639
+upload ID it got from the phase one, not
+
+01:26:18.639 --> 01:26:21.520
+the key, the upload ID. Then the server
+
+01:26:21.520 --> 01:26:24.000
+initiates a head request, a head object
+
+01:26:24.000 --> 01:26:26.400
+to be precise, to the object storage in
+
+01:26:26.400 --> 01:26:29.840
+S3. And this head call this is just a
+
+01:26:29.840 --> 01:26:31.760
+metadata call and it does not really
+
+01:26:31.760 --> 01:26:34.320
+cost anything. What it does is it
+
+01:26:34.320 --> 01:26:36.080
+verifies whether the object actually
+
+01:26:36.080 --> 01:26:38.960
+exists whether the size is within the
+
+01:26:38.960 --> 01:26:41.199
+expected range and whether the content
+
+01:26:41.199 --> 01:26:44.400
+type is expected or not. When all these
+
+01:26:44.400 --> 01:26:46.960
+conditions are passed in database we
+
+01:26:46.960 --> 01:26:48.400
+change the status from pending to
+
+01:26:48.400 --> 01:26:50.719
+something like completed or ready. Now a
+
+01:26:50.719 --> 01:26:53.360
+logic hole here is we need some kind of
+
+01:26:53.360 --> 01:26:55.679
+cleanup workflow some kind of cleanup
+
+01:26:55.679 --> 01:26:58.239
+path. Why? Because some percentage of
+
+01:26:58.239 --> 01:27:01.040
+these uploads will get abandoned because
+
+01:27:01.040 --> 01:27:03.440
+of various client behaviors, connection
+
+01:27:03.440 --> 01:27:05.280
+errors or browsers getting cut off from
+
+01:27:05.280 --> 01:27:08.639
+network or the tab closing whatever can
+
+01:27:08.639 --> 01:27:11.120
+happen because it is client set which we
+
+01:27:11.120 --> 01:27:13.600
+don't have any control over and if it is
+
+01:27:13.600 --> 01:27:16.080
+a slow network or a mobile network there
+
+01:27:16.080 --> 01:27:18.480
+can be hundreds of reasons why the file
+
+01:27:18.480 --> 01:27:20.480
+did not get uploaded or the file got
+
+01:27:20.480 --> 01:27:22.480
+uploaded but the completion API never
+
+01:27:22.480 --> 01:27:24.960
+got called and there are various
+
+01:27:24.960 --> 01:27:28.400
+scenarios that can happen for that. And
+
+01:27:28.400 --> 01:27:31.120
+we usually have a life cycle rule on the
+
+01:27:31.120 --> 01:27:34.400
+bucket that deletes anything under the
+
+01:27:34.400 --> 01:27:37.600
+pending prefix after 24 hours. Usually
+
+01:27:37.600 --> 01:27:40.400
+with a small background job. We have
+
+01:27:40.400 --> 01:27:41.920
+already covered background jobs in a
+
+01:27:41.920 --> 01:27:44.800
+previous video. And that background job
+
+01:27:44.800 --> 01:27:47.040
+scans all the pending rows from the last
+
+01:27:47.040 --> 01:27:50.960
+24 hours and it marks them as expired.
+
+01:27:50.960 --> 01:27:52.719
+And this job is pretty important because
+
+01:27:52.719 --> 01:27:55.520
+it keeps your database and your object
+
+01:27:55.520 --> 01:27:59.199
+storage from drifting apart from the
+
+01:27:59.199 --> 01:28:01.360
+issue of having different sources of
+
+01:28:01.360 --> 01:28:03.600
+truth. Because your database is the
+
+01:28:03.600 --> 01:28:07.520
+source of truth for what files exist and
+
+01:28:07.520 --> 01:28:09.360
+the bucket is the source of truth for
+
+01:28:09.360 --> 01:28:11.760
+the actual data of the files, the actual
+
+01:28:11.760 --> 01:28:14.880
+bytes. And anytime those two different
+
+01:28:14.880 --> 01:28:17.120
+systems disagree, we need some kind of
+
+01:28:17.120 --> 01:28:19.520
+background job to clean that up, to
+
+01:28:19.520 --> 01:28:20.800
+resolve that.
+
+01:28:20.800 --> 01:28:23.840
+One more small thing that will help you
+
+01:28:23.840 --> 01:28:26.960
+avoid any confusion later is related to
+
+01:28:26.960 --> 01:28:28.880
+course. Whenever we are talking about
+
+01:28:28.880 --> 01:28:31.920
+the browser course will always come up.
+
+01:28:31.920 --> 01:28:34.719
+So when a browser uploads directly to a
+
+01:28:34.719 --> 01:28:37.199
+different origin which is three,
+
+01:28:37.199 --> 01:28:40.159
+Cloudflare R2, back blaz B2 or whatever
+
+01:28:40.159 --> 01:28:42.080
+object storage service that you're using
+
+01:28:42.080 --> 01:28:44.239
+it is a cross origin request. That's
+
+01:28:44.239 --> 01:28:46.880
+when course gets triggered. So for that
+
+01:28:46.880 --> 01:28:49.120
+request to be successful, your object
+
+01:28:49.120 --> 01:28:52.480
+storage bucket should have a course
+
+01:28:52.480 --> 01:28:54.960
+configuration that explicitly allows the
+
+01:28:54.960 --> 01:28:57.440
+front-end site origin, your front end's
+
+01:28:57.440 --> 01:29:01.360
+domain. It should allow the put or post
+
+01:29:01.360 --> 01:29:04.320
+method and it should also expose the E
+
+01:29:04.320 --> 01:29:06.960
+tag header. We'll cover the use of the E
+
+01:29:06.960 --> 01:29:08.639
+tag header in the next section where
+
+01:29:08.639 --> 01:29:10.560
+we'll need this header for the multi-art
+
+01:29:10.560 --> 01:29:14.239
+uploads also. So if your upload works in
+
+01:29:14.239 --> 01:29:17.199
+curl in your terminal or in Postman but
+
+01:29:17.199 --> 01:29:20.000
+it fails in your browser then most
+
+01:29:20.000 --> 01:29:22.960
+likely it is because of the course and
+
+01:29:22.960 --> 01:29:25.280
+you should probably check your bucket's
+
+01:29:25.280 --> 01:29:28.679
+course policy.

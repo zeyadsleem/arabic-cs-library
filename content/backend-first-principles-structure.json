@@ -1,0 +1,109 @@
+{
+  "chapters": [
+    {
+      "key": "roadmap",
+      "title": "Roadmap for backend from first principles",
+      "titleAr": "خريطة الطريق إلى هندسة الخلفية",
+      "order": 0,
+      "sourceUrl": "https://www.youtube.com/watch?v=0Rwb4Xmlcwc",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "خريطة هندسة الخلفية",
+          "order": 0
+        },
+        {
+          "slug": "request-lifecycle",
+          "title": "رحلة الطلب داخل الخادم",
+          "order": 1
+        },
+        {
+          "slug": "running-in-production",
+          "title": "النصف الثاني من الخريطة: التشغيل",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "key": "path",
+      "title": "Walk the path of a true backend engineer",
+      "titleAr": "طريق مهندس الخلفية الحقيقي",
+      "order": 1,
+      "sourceUrl": "https://www.youtube.com/watch?v=3qFjZbFRSAU",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "طريق المهندس: ثلاث مراحل",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "what-is-backend",
+      "title": "What is a Backend, how do they work and why do we need them?",
+      "titleAr": "ما الخلفية وكيف تعمل ولماذا نحتاجها",
+      "order": 2,
+      "sourceUrl": "https://www.youtube.com/watch?v=6Ss4dJD9Kzg",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "ما الخلفية، وكيف يصل إليها الطلب",
+          "order": 0
+        },
+        {
+          "slug": "why-frontends-need-one",
+          "title": "لماذا لا تستطيع الواجهة الأمامية أن تحمل منطق الخلفية",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "key": "benefits",
+      "title": "Benefits of learning backend engineering from first principles",
+      "titleAr": "لماذا نتعلّم هندسة الخلفية من المبادئ الأولى",
+      "order": 3,
+      "sourceUrl": "https://www.youtube.com/watch?v=6fqZs5Z3k9A",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى",
+          "order": 0
+        }
+      ]
+    },
+    {
+      "key": "http",
+      "title": "Understanding HTTP for backend engineers, where it all starts",
+      "titleAr": "فهم HTTP: من هنا تبدأ هندسة الخلفية",
+      "order": 4,
+      "sourceUrl": "https://www.youtube.com/watch?v=a3C1DMswClQ",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "ما HTTP، وكيف تطوّر، وكيف تبدو رسائله",
+          "order": 0
+        },
+        {
+          "slug": "headers-and-methods",
+          "title": "الرؤوس والطرق ومعنى انعدام الأثر",
+          "order": 1
+        },
+        {
+          "slug": "cors",
+          "title": "الطريقة OPTIONS وتدفّق CORS",
+          "order": 2
+        },
+        {
+          "slug": "status-codes",
+          "title": "رموز حالة الردّ",
+          "order": 3
+        },
+        {
+          "slug": "caching-and-the-wire",
+          "title": "التخزين المؤقت وتفاوض المحتوى والضغط والاتصالات",
+          "order": 4
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4855 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:03.200
+In the world of back-end development,
+
+00:00:03.200 --> 00:00:06.400
+errors are not just problems to solve.
+
+00:00:06.400 --> 00:00:09.120
+They are a normal part of building
+
+00:00:09.120 --> 00:00:12.559
+applications. And every developer needs
+
+00:00:12.559 --> 00:00:15.440
+to understand that errors will happen.
+
+00:00:15.440 --> 00:00:18.960
+And the key is to being ready for them,
+
+00:00:18.960 --> 00:00:21.520
+being ready to detect them, being ready
+
+00:00:21.520 --> 00:00:25.760
+to fix them. And here is a reality. Your
+
+00:00:25.760 --> 00:00:28.160
+database queries, they will sometimes
+
+00:00:28.160 --> 00:00:30.720
+fail. your external APIs, they will
+
+00:00:30.720 --> 00:00:34.239
+sometimes time out and your users will
+
+00:00:34.239 --> 00:00:37.120
+sometimes send bad data which will break
+
+00:00:37.120 --> 00:00:39.120
+your APIs if you're not ready for them
+
+00:00:39.120 --> 00:00:42.000
+or if you are not expecting them and
+
+00:00:42.000 --> 00:00:45.360
+your business logic will hit unexpected
+
+00:00:45.360 --> 00:00:47.680
+edge cases sometimes. So the question is
+
+00:00:47.680 --> 00:00:50.879
+not whether errors will happen but how
+
+00:00:50.879 --> 00:00:52.960
+you will handle them when they actually
+
+00:00:52.960 --> 00:00:56.079
+do. So in this video there are no tools
+
+00:00:56.079 --> 00:00:58.079
+that I want to talk about. There are no
+
+00:00:58.079 --> 00:01:00.719
+frameworks, there are no examples, code
+
+00:01:00.719 --> 00:01:04.400
+snippets, nothing. It is a mindset. When
+
+00:01:04.400 --> 00:01:06.159
+you are a backend engineer, when you're
+
+00:01:06.159 --> 00:01:08.640
+responsible for executing your core
+
+00:01:08.640 --> 00:01:10.640
+business logic, when you're responsible
+
+00:01:10.640 --> 00:01:13.520
+for making sure every single
+
+00:01:13.520 --> 00:01:16.880
+transaction, every single user activity
+
+00:01:16.880 --> 00:01:20.080
+goes seamlessly. Then you need a
+
+00:01:20.080 --> 00:01:22.960
+particular mindset, a fault tolerant
+
+00:01:22.960 --> 00:01:27.119
+mindset so that you are prepared for the
+
+00:01:27.119 --> 00:01:30.960
+worst and you know how worse it can get
+
+00:01:30.960 --> 00:01:33.520
+and there are some things that you need
+
+00:01:33.520 --> 00:01:36.720
+to keep your eyes on and there are some
+
+00:01:36.720 --> 00:01:40.320
+tips on how to detect them and how to
+
+00:01:40.320 --> 00:01:41.680
+prevent them. What are the best
+
+00:01:41.680 --> 00:01:43.840
+practices people usually implement?
+
+00:01:43.840 --> 00:01:47.119
+whether it's a startup, whether it's a
+
+00:01:47.119 --> 00:01:49.280
+big enterprise or open-source
+
+00:01:49.280 --> 00:01:51.600
+repositories, etc., etc. Let's start
+
+00:01:51.600 --> 00:01:54.960
+with what are the different types of
+
+00:01:54.960 --> 00:01:57.920
+errors that you might encounter in your
+
+00:01:57.920 --> 00:02:00.799
+day-to-day life as a backend engineer.
+
+00:02:00.799 --> 00:02:02.799
+The first type, I think this is the most
+
+00:02:02.799 --> 00:02:06.240
+common type, which logic errors. Logic
+
+00:02:06.240 --> 00:02:09.520
+errors. Now, these are the sneaky ones.
+
+00:02:09.520 --> 00:02:13.040
+It's not always very easy to detect them
+
+00:02:13.040 --> 00:02:15.680
+or to fix them. Logic errors are
+
+00:02:15.680 --> 00:02:18.080
+probably in my experience the most
+
+00:02:18.080 --> 00:02:21.040
+dangerous type because they don't crash
+
+00:02:21.040 --> 00:02:23.440
+your application as such but they just
+
+00:02:23.440 --> 00:02:26.800
+make it do the wrong thing. Your code
+
+00:02:26.800 --> 00:02:29.360
+which you have written it runs fine but
+
+00:02:29.360 --> 00:02:31.599
+the results are incorrect. The results
+
+00:02:31.599 --> 00:02:34.800
+are unexpected. So to take an example
+
+00:02:34.800 --> 00:02:38.160
+let's say we have an e-commerce store.
+
+00:02:38.160 --> 00:02:40.800
+you are a back end engineer in a
+
+00:02:40.800 --> 00:02:43.920
+e-commerce kind of SAS application and
+
+00:02:43.920 --> 00:02:47.360
+this store that accidentally applies a
+
+00:02:47.360 --> 00:02:50.560
+discount twice and that gives customers
+
+00:02:50.560 --> 00:02:53.120
+negative shipping costs. The app does
+
+00:02:53.120 --> 00:02:55.200
+not really crash in this particular
+
+00:02:55.200 --> 00:02:58.720
+scenario. But now your uh platform, the
+
+00:02:58.720 --> 00:03:00.720
+platform that you are working for as an
+
+00:03:00.720 --> 00:03:04.159
+engineer, your platform is losing money
+
+00:03:04.159 --> 00:03:06.560
+and it is losing money on every single
+
+00:03:06.560 --> 00:03:09.280
+order because of this one logic issue.
+
+00:03:09.280 --> 00:03:12.080
+Now these errors can go unnoticed for
+
+00:03:12.080 --> 00:03:15.120
+weeks and even months while quietly
+
+00:03:15.120 --> 00:03:17.360
+causing problems if you don't you're not
+
+00:03:17.360 --> 00:03:20.319
+monitoring them or if your users are not
+
+00:03:20.319 --> 00:03:23.440
+reporting them and your platum is just
+
+00:03:23.440 --> 00:03:26.159
+facing more and more loss every single
+
+00:03:26.159 --> 00:03:28.480
+week. So when do they actually happen
+
+00:03:28.480 --> 00:03:30.159
+and why do they happen? Some of the
+
+00:03:30.159 --> 00:03:33.519
+common scenarios are for example if you
+
+00:03:33.519 --> 00:03:35.840
+let's say misunderstand
+
+00:03:35.840 --> 00:03:40.000
+requirements or you implement algorithms
+
+00:03:40.000 --> 00:03:44.239
+incorrectly or if you just don't think
+
+00:03:44.239 --> 00:03:47.200
+about edge cases. So these are some of
+
+00:03:47.200 --> 00:03:50.560
+the usual scenarios when logic errors
+
+00:03:50.560 --> 00:03:52.640
+occur. The first thing is
+
+00:03:52.640 --> 00:03:54.640
+misunderstanding requirements. Let's say
+
+00:03:54.640 --> 00:03:58.080
+your typical sprint cycle follows by
+
+00:03:58.080 --> 00:04:00.080
+having a one-on-one discussion with your
+
+00:04:00.080 --> 00:04:03.599
+client or with your product managers and
+
+00:04:03.599 --> 00:04:05.360
+during those discussions some of the
+
+00:04:05.360 --> 00:04:08.000
+points came across a little confusing
+
+00:04:08.000 --> 00:04:10.799
+and you noted down the requirements
+
+00:04:10.799 --> 00:04:14.959
+which were not the intended ones. So you
+
+00:04:14.959 --> 00:04:16.880
+went ahead and implemented those and
+
+00:04:16.880 --> 00:04:18.880
+that went straight to production and
+
+00:04:18.880 --> 00:04:21.040
+with lack of testing it also went to the
+
+00:04:21.040 --> 00:04:24.240
+users and it started causing problems.
+
+00:04:24.240 --> 00:04:26.639
+So misunderstanding requirements is a
+
+00:04:26.639 --> 00:04:29.280
+pretty common one. Then you might have
+
+00:04:29.280 --> 00:04:30.880
+uh let's say it's a very complicated
+
+00:04:30.880 --> 00:04:33.040
+algorithm depending on the user's
+
+00:04:33.040 --> 00:04:35.759
+behavior and depending on the user's
+
+00:04:35.759 --> 00:04:38.320
+past purchase history. You are issuing
+
+00:04:38.320 --> 00:04:39.759
+different different discount codes and
+
+00:04:39.759 --> 00:04:41.600
+different different discount workflows.
+
+00:04:41.600 --> 00:04:44.160
+And in those complicated algorithms you
+
+00:04:44.160 --> 00:04:47.440
+made uh one slight miscalculation and
+
+00:04:47.440 --> 00:04:50.320
+that in turn caused all this discount
+
+00:04:50.320 --> 00:04:53.440
+related loss in your platform. Or it
+
+00:04:53.440 --> 00:04:55.840
+might be that you did not expect a
+
+00:04:55.840 --> 00:04:57.919
+particular user activity, a particular
+
+00:04:57.919 --> 00:05:01.120
+user behavior in a payment workflow in a
+
+00:05:01.120 --> 00:05:03.680
+discount based workflow and that caused
+
+00:05:03.680 --> 00:05:06.800
+some issue. So these are some of the
+
+00:05:06.800 --> 00:05:09.199
+scenarios where logic related errors
+
+00:05:09.199 --> 00:05:10.800
+might occur and they are pretty
+
+00:05:10.800 --> 00:05:12.639
+dangerous ones. If we are talking about
+
+00:05:12.639 --> 00:05:15.360
+payments or monies or uh security in
+
+00:05:15.360 --> 00:05:18.080
+that aspect, they can corrupt data and
+
+00:05:18.080 --> 00:05:21.199
+they can produce wrong business results
+
+00:05:21.199 --> 00:05:24.080
+over time without getting detected. So
+
+00:05:24.080 --> 00:05:26.320
+that's all about logic errors. Second
+
+00:05:26.320 --> 00:05:30.000
+type is database errors. Now database
+
+00:05:30.000 --> 00:05:32.479
+errors can bring your entire system down
+
+00:05:32.479 --> 00:05:35.440
+since most backend apps they rely
+
+00:05:35.440 --> 00:05:38.080
+heavily on their database. And these
+
+00:05:38.080 --> 00:05:40.160
+errors range from a simple connection
+
+00:05:40.160 --> 00:05:43.520
+problem to complex issues like deadlocks
+
+00:05:43.520 --> 00:05:46.400
+and transaction related issues. And
+
+00:05:46.400 --> 00:05:48.560
+connection errors happen when your app
+
+00:05:48.560 --> 00:05:50.400
+cannot talk to your database. Your back
+
+00:05:50.400 --> 00:05:52.960
+end throws a couple of 500 errors and
+
+00:05:52.960 --> 00:05:55.120
+your front end just shows empty screen
+
+00:05:55.120 --> 00:05:57.840
+everywhere. Or it can also be because
+
+00:05:57.840 --> 00:06:00.479
+the network is down and the database
+
+00:06:00.479 --> 00:06:04.080
+server is overloaded. Or you have run
+
+00:06:04.080 --> 00:06:06.400
+out of connection pools. We you make use
+
+00:06:06.400 --> 00:06:09.120
+of this concept called connection pools
+
+00:06:09.120 --> 00:06:12.400
+so that your back end can hold a couple
+
+00:06:12.400 --> 00:06:14.400
+of open connections to your database
+
+00:06:14.400 --> 00:06:17.600
+server open TCP connections so that it
+
+00:06:17.600 --> 00:06:19.440
+does not have to do the whole process of
+
+00:06:19.440 --> 00:06:21.919
+TCP handshake and all every time a new
+
+00:06:21.919 --> 00:06:23.919
+request comes. So database pooling is
+
+00:06:23.919 --> 00:06:26.800
+kind of an optimization to prevent uh
+
+00:06:26.800 --> 00:06:30.400
+TCP connection based setup costs. So in
+
+00:06:30.400 --> 00:06:33.280
+a pooling based setup that can also
+
+00:06:33.280 --> 00:06:36.080
+cause an error and when these errors
+
+00:06:36.080 --> 00:06:38.720
+happen your app basically cannot really
+
+00:06:38.720 --> 00:06:41.199
+function because your back end needs to
+
+00:06:41.199 --> 00:06:44.400
+interact with the source of the data to
+
+00:06:44.400 --> 00:06:46.720
+send something to the front end to and
+
+00:06:46.720 --> 00:06:48.639
+the front end needs something to show
+
+00:06:48.639 --> 00:06:51.120
+right. So if your database is down if
+
+00:06:51.120 --> 00:06:52.960
+your database is throwing error then
+
+00:06:52.960 --> 00:06:55.360
+your whole platform your whole app
+
+00:06:55.360 --> 00:06:57.360
+cannot really function properly. That's
+
+00:06:57.360 --> 00:07:00.479
+about the first kind of database errors
+
+00:07:00.479 --> 00:07:03.039
+which I just mentioned are connection
+
+00:07:03.039 --> 00:07:05.360
+errors. Connection errors. Second thing
+
+00:07:05.360 --> 00:07:08.319
+can be about constraint violation. Now
+
+00:07:08.319 --> 00:07:10.560
+this is something which is not very
+
+00:07:10.560 --> 00:07:13.199
+apparent. By constraint violation I mean
+
+00:07:13.199 --> 00:07:15.440
+that you are trying to perform some kind
+
+00:07:15.440 --> 00:07:18.639
+of operation which breaks the database
+
+00:07:18.639 --> 00:07:20.479
+rules. For example, you might try to
+
+00:07:20.479 --> 00:07:22.960
+create a user with an email that already
+
+00:07:22.960 --> 00:07:25.199
+exists. In that case, your database just
+
+00:07:25.199 --> 00:07:28.400
+throws a unique constraint error. And if
+
+00:07:28.400 --> 00:07:30.160
+we'll come back to that in the later
+
+00:07:30.160 --> 00:07:32.080
+part of the video, but if you are not
+
+00:07:32.080 --> 00:07:34.880
+properly handling that error, the unique
+
+00:07:34.880 --> 00:07:36.639
+constraint error and you're not sending
+
+00:07:36.639 --> 00:07:39.360
+a properly formatted message to your
+
+00:07:39.360 --> 00:07:41.680
+user to your front end, then that error
+
+00:07:41.680 --> 00:07:44.800
+might bubble up to your to your main
+
+00:07:44.800 --> 00:07:47.520
+process and it might throw a 500 error
+
+00:07:47.520 --> 00:07:50.000
+to your front end. So that is one kind
+
+00:07:50.000 --> 00:07:51.440
+of constraint violation, the unique
+
+00:07:51.440 --> 00:07:53.039
+constraint violation. If you're trying
+
+00:07:53.039 --> 00:07:55.599
+to create a user with the same email or
+
+00:07:55.599 --> 00:07:57.840
+it can also be that you are trying to
+
+00:07:57.840 --> 00:07:59.680
+reference a customer that does not
+
+00:07:59.680 --> 00:08:01.759
+really exist in another table. For
+
+00:08:01.759 --> 00:08:05.919
+example, you have two tables. One is
+
+00:08:05.919 --> 00:08:09.440
+customers and second is orders. So in
+
+00:08:09.440 --> 00:08:12.000
+the orders table you have a field called
+
+00:08:12.000 --> 00:08:16.080
+customer ID and this is a foreign key to
+
+00:08:16.080 --> 00:08:19.360
+this table and this is let's say not
+
+00:08:19.360 --> 00:08:22.319
+nullable and you are trying to insert a
+
+00:08:22.319 --> 00:08:25.360
+new record into the orders table with a
+
+00:08:25.360 --> 00:08:27.680
+customer ID which does not really exist
+
+00:08:27.680 --> 00:08:30.080
+in the customer table and since it is a
+
+00:08:30.080 --> 00:08:32.640
+foreign key and you are referencing the
+
+00:08:32.640 --> 00:08:34.640
+customers table the database throws an
+
+00:08:34.640 --> 00:08:38.479
+error if it cannot find a associated
+
+00:08:38.479 --> 00:08:41.519
+entry in the customer's table. So that
+
+00:08:41.519 --> 00:08:43.760
+can also be a cause of constraint
+
+00:08:43.760 --> 00:08:46.399
+violation. And the reason for these
+
+00:08:46.399 --> 00:08:48.720
+kinds of violation, the constraint
+
+00:08:48.720 --> 00:08:51.600
+violation is usually lies in your
+
+00:08:51.600 --> 00:08:53.600
+validation layer. If you're not properly
+
+00:08:53.600 --> 00:08:55.839
+handling all the edge cases both in your
+
+00:08:55.839 --> 00:08:58.080
+front end and your back end, then these
+
+00:08:58.080 --> 00:08:59.920
+kinds of constraint violation error
+
+00:08:59.920 --> 00:09:02.640
+might occur. So that is something to
+
+00:09:02.640 --> 00:09:05.519
+keep in your mind in order to avoid the
+
+00:09:05.519 --> 00:09:07.519
+database constraint violation related
+
+00:09:07.519 --> 00:09:09.360
+errors. Then you have to make your
+
+00:09:09.360 --> 00:09:11.600
+validation layer stronger. But of course
+
+00:09:11.600 --> 00:09:13.760
+the constraint violation errors like
+
+00:09:13.760 --> 00:09:16.000
+unique key errors they cannot be
+
+00:09:16.000 --> 00:09:18.560
+avoided. Only the database knows whether
+
+00:09:18.560 --> 00:09:21.040
+a new entry a new email is unique or
+
+00:09:21.040 --> 00:09:23.040
+not. So for those use cases of course
+
+00:09:23.040 --> 00:09:24.399
+you have to focus on your error
+
+00:09:24.399 --> 00:09:26.959
+formatting. How to send a properly a
+
+00:09:26.959 --> 00:09:28.720
+user-friendly message to your front end
+
+00:09:28.720 --> 00:09:31.040
+so that your front end can show a proper
+
+00:09:31.040 --> 00:09:33.279
+message that try a different email this
+
+00:09:33.279 --> 00:09:34.959
+email already exists something like
+
+00:09:34.959 --> 00:09:38.000
+that. And then in the database we have
+
+00:09:38.000 --> 00:09:39.920
+another kind of error which is called
+
+00:09:39.920 --> 00:09:42.320
+query errors. Query errors basically
+
+00:09:42.320 --> 00:09:45.600
+happen when your SQL is malformed. For
+
+00:09:45.600 --> 00:09:47.839
+example, you are trying to access tables
+
+00:09:47.839 --> 00:09:50.800
+that don't exist because you made a typo
+
+00:09:50.800 --> 00:09:54.080
+in your SQL query. Let's say you wrote a
+
+00:09:54.080 --> 00:09:57.279
+query something like select star from
+
+00:09:57.279 --> 00:09:59.519
+customers. This is a proper query. But
+
+00:09:59.519 --> 00:10:01.920
+instead of writing this, you ended up
+
+00:10:01.920 --> 00:10:04.240
+writing something like you made a typo
+
+00:10:04.240 --> 00:10:07.040
+and that caused an error that this table
+
+00:10:07.040 --> 00:10:09.200
+that you are trying to query from this
+
+00:10:09.200 --> 00:10:11.519
+does not really exist. So that is a
+
+00:10:11.519 --> 00:10:13.920
+error which happened because of a typo a
+
+00:10:13.920 --> 00:10:16.399
+malformed SQL query or it can also
+
+00:10:16.399 --> 00:10:18.800
+happen when your queries are too complex
+
+00:10:18.800 --> 00:10:21.600
+and they time out etc. deadlocks.
+
+00:10:21.600 --> 00:10:24.079
+Deadlocks are another reason. Deadlocks
+
+00:10:24.079 --> 00:10:27.440
+are particularly tricky and they occur
+
+00:10:27.440 --> 00:10:30.160
+when multiple database operations are
+
+00:10:30.160 --> 00:10:33.200
+waiting for each other and they create
+
+00:10:33.200 --> 00:10:35.279
+kind of a circular dependency. Now
+
+00:10:35.279 --> 00:10:37.600
+that's where we have a dreadlock kind of
+
+00:10:37.600 --> 00:10:39.600
+situation. So that's also something you
+
+00:10:39.600 --> 00:10:42.079
+have to be worry about. Next we have
+
+00:10:42.079 --> 00:10:45.519
+external service errors. uh most of the
+
+00:10:45.519 --> 00:10:48.560
+modern apps that we have uh these days
+
+00:10:48.560 --> 00:10:50.399
+SAS applications mostly that we are
+
+00:10:50.399 --> 00:10:52.560
+talking about they depend on a lot of
+
+00:10:52.560 --> 00:10:55.600
+external services external services like
+
+00:10:55.600 --> 00:10:58.720
+uh payment processors or email providers
+
+00:10:58.720 --> 00:11:01.200
+or let's say cloud storage stoages like
+
+00:11:01.200 --> 00:11:05.440
+object storage like S3 or radius or
+
+00:11:05.440 --> 00:11:07.760
+let's say you are using a external
+
+00:11:07.760 --> 00:11:10.800
+provider something like oz0ero or clerk
+
+00:11:10.800 --> 00:11:12.880
+for your authentication system so that
+
+00:11:12.880 --> 00:11:14.480
+is also an external dependent dependency
+
+00:11:14.480 --> 00:11:15.839
+and each one of these external
+
+00:11:15.839 --> 00:11:18.480
+dependencies is a point of failure that
+
+00:11:18.480 --> 00:11:20.640
+you don't really have any control over
+
+00:11:20.640 --> 00:11:23.600
+and that is a big problem and you cannot
+
+00:11:23.600 --> 00:11:25.360
+really avoid that. It's not like you can
+
+00:11:25.360 --> 00:11:28.079
+abandon using any external dependency
+
+00:11:28.079 --> 00:11:30.240
+that's not possible because you have to
+
+00:11:30.240 --> 00:11:32.399
+build a lot of systems from scratch a
+
+00:11:32.399 --> 00:11:34.160
+lot of complex systems that people have
+
+00:11:34.160 --> 00:11:36.640
+spent years of effort on. So that is not
+
+00:11:36.640 --> 00:11:39.360
+really something that is practical. So
+
+00:11:39.360 --> 00:11:41.440
+you have to expect that all these
+
+00:11:41.440 --> 00:11:43.760
+external services might fail and you
+
+00:11:43.760 --> 00:11:46.480
+have to be prepared that when they fail
+
+00:11:46.480 --> 00:11:47.760
+these are the things that we are going
+
+00:11:47.760 --> 00:11:50.959
+to do to make it up for our users and
+
+00:11:50.959 --> 00:11:53.120
+couple of reasons why these external
+
+00:11:53.120 --> 00:11:55.519
+services might fail. First thing is of
+
+00:11:55.519 --> 00:11:58.240
+course network. This is how we from our
+
+00:11:58.240 --> 00:12:00.560
+backend application connect to an
+
+00:12:00.560 --> 00:12:02.800
+external services either through HTTP or
+
+00:12:02.800 --> 00:12:05.680
+through TCP or through websocket any
+
+00:12:05.680 --> 00:12:07.200
+other kind of connection. But the
+
+00:12:07.200 --> 00:12:10.480
+backbone the medium is of course the
+
+00:12:10.480 --> 00:12:14.000
+network the internet and the internet is
+
+00:12:14.000 --> 00:12:16.639
+not really perfect. So you'll have to
+
+00:12:16.639 --> 00:12:18.800
+deal with things like connection
+
+00:12:18.800 --> 00:12:23.519
+timeouts and DNS failures and network
+
+00:12:23.519 --> 00:12:26.800
+partitions. This is affected by your
+
+00:12:26.800 --> 00:12:30.240
+routing etc. Partitions right and you
+
+00:12:30.240 --> 00:12:33.680
+need to expect this and you need to plan
+
+00:12:33.680 --> 00:12:35.680
+for them. For example, let's say you are
+
+00:12:35.680 --> 00:12:37.760
+using a authentication provider
+
+00:12:37.760 --> 00:12:40.639
+something like clerk or something like
+
+00:12:40.639 --> 00:12:43.440
+ozero. Another thing to keep in mind
+
+00:12:43.440 --> 00:12:45.760
+when you're using an external provider
+
+00:12:45.760 --> 00:12:48.000
+is authentication errors happen when
+
+00:12:48.000 --> 00:12:51.440
+external services like clock or ozero
+
+00:12:51.440 --> 00:12:53.839
+they reject request due to either
+
+00:12:53.839 --> 00:12:56.399
+because bad credentials the username
+
+00:12:56.399 --> 00:12:58.079
+password is not correct the email is not
+
+00:12:58.079 --> 00:13:00.399
+correct or expired tokens or
+
+00:13:00.399 --> 00:13:03.040
+insufficient permissions etc. So just
+
+00:13:03.040 --> 00:13:04.639
+because you're using an external
+
+00:13:04.639 --> 00:13:06.720
+services for your authentication is not
+
+00:13:06.720 --> 00:13:09.760
+secure enough in itself because you are
+
+00:13:09.760 --> 00:13:11.920
+using them as an integration you still
+
+00:13:11.920 --> 00:13:13.760
+have your own back end they are not
+
+00:13:13.760 --> 00:13:16.639
+standalone and in your own back end you
+
+00:13:16.639 --> 00:13:18.720
+can cause security issues security
+
+00:13:18.720 --> 00:13:21.680
+issues like you might expose sensitive
+
+00:13:21.680 --> 00:13:24.480
+user informations in your logs etc. So
+
+00:13:24.480 --> 00:13:26.639
+that is something that you have to keep
+
+00:13:26.639 --> 00:13:29.279
+in your mind since we are talking about
+
+00:13:29.279 --> 00:13:31.440
+external dependencies authentication
+
+00:13:31.440 --> 00:13:33.680
+etc. I just thought of mentioning this
+
+00:13:33.680 --> 00:13:36.639
+point. Now, next thing is rate limiting.
+
+00:13:36.639 --> 00:13:39.600
+When you are using external services,
+
+00:13:39.600 --> 00:13:41.600
+let's say you are integrating some kind
+
+00:13:41.600 --> 00:13:44.160
+of AI functionality and you are using an
+
+00:13:44.160 --> 00:13:47.360
+open AI key or you are using something
+
+00:13:47.360 --> 00:13:51.200
+like resend for your emails etc. And
+
+00:13:51.200 --> 00:13:53.680
+these external services they pretty much
+
+00:13:53.680 --> 00:13:56.000
+all of them have this functionality
+
+00:13:56.000 --> 00:13:58.560
+called rate limiting. And rate limiting
+
+00:13:58.560 --> 00:14:02.000
+exists so that their users so our
+
+00:14:02.000 --> 00:14:04.240
+external services let's say an email
+
+00:14:04.240 --> 00:14:06.639
+provider like resend and we are their
+
+00:14:06.639 --> 00:14:09.519
+users business users but still users we
+
+00:14:09.519 --> 00:14:12.240
+cannot abuse them. They prevent
+
+00:14:12.240 --> 00:14:15.279
+malicious users who send abnormal amount
+
+00:14:15.279 --> 00:14:18.000
+of request in a particular time frame
+
+00:14:18.000 --> 00:14:20.399
+and they have mechanisms rate limiting
+
+00:14:20.399 --> 00:14:22.320
+mechanisms implemented so that they can
+
+00:14:22.320 --> 00:14:25.680
+prevent uh users like us and users with
+
+00:14:25.680 --> 00:14:28.639
+bad intentions and for some reason let's
+
+00:14:28.639 --> 00:14:32.000
+say your platform because of some kind
+
+00:14:32.000 --> 00:14:34.399
+of user activity in your platform or
+
+00:14:34.399 --> 00:14:36.959
+let's say some kind of logic errors you
+
+00:14:36.959 --> 00:14:39.920
+ended up hitting their API a abnormal
+
+00:14:39.920 --> 00:14:42.399
+amount of times. and it started failing
+
+00:14:42.399 --> 00:14:44.800
+because and their rate limiting
+
+00:14:44.800 --> 00:14:47.120
+algorithm triggered and they started
+
+00:14:47.120 --> 00:14:50.000
+blocking you or sending you 4 to 9. So
+
+00:14:50.000 --> 00:14:53.920
+we get the response code 4 to9 when we
+
+00:14:53.920 --> 00:14:56.000
+make too many requests. It means too
+
+00:14:56.000 --> 00:14:58.000
+many requests and you started getting
+
+00:14:58.000 --> 00:15:00.959
+this error code 429. So in these kinds
+
+00:15:00.959 --> 00:15:03.360
+of scenarios you have to expect them
+
+00:15:03.360 --> 00:15:05.360
+from beforehand and you have to be ready
+
+00:15:05.360 --> 00:15:08.160
+for them. And by be ready for them, I
+
+00:15:08.160 --> 00:15:10.480
+mean you have to implement strategies.
+
+00:15:10.480 --> 00:15:13.600
+Strategies like let's say exponential
+
+00:15:13.600 --> 00:15:16.480
+backoff. Exponential backup is a pretty
+
+00:15:16.480 --> 00:15:18.240
+common strategy that we usually
+
+00:15:18.240 --> 00:15:20.639
+implement in case of rate limiting
+
+00:15:20.639 --> 00:15:23.680
+related errors. For example, once we
+
+00:15:23.680 --> 00:15:26.320
+start getting 4 to9 requests. So we have
+
+00:15:26.320 --> 00:15:28.800
+a condition in our error handling logic
+
+00:15:28.800 --> 00:15:31.519
+that if we start getting 4 to 9 then
+
+00:15:31.519 --> 00:15:34.639
+wait for a minute wait for 2 minutes
+
+00:15:34.639 --> 00:15:37.199
+then try again. If you still get 4 to 9
+
+00:15:37.199 --> 00:15:39.360
+then wait for double that amount of
+
+00:15:39.360 --> 00:15:41.040
+time. If we previously waited for 2
+
+00:15:41.040 --> 00:15:42.720
+minutes now we'll wait for 4 minutes and
+
+00:15:42.720 --> 00:15:45.920
+we'll try again and until we start
+
+00:15:45.920 --> 00:15:48.320
+getting successful responses we'll keep
+
+00:15:48.320 --> 00:15:50.000
+doing this. That's why it's called an
+
+00:15:50.000 --> 00:15:53.120
+exponential backup strategy. So in order
+
+00:15:53.120 --> 00:15:55.120
+to deal with rate limiting errors you
+
+00:15:55.120 --> 00:15:56.639
+have to implement these strategies.
+
+00:15:56.639 --> 00:15:58.959
+Strategies like exponential backoff. And
+
+00:15:58.959 --> 00:16:01.040
+the last one when you are dealing with
+
+00:16:01.040 --> 00:16:04.399
+external dependency the most inevitable
+
+00:16:04.399 --> 00:16:09.040
+one is service outage or service going
+
+00:16:09.040 --> 00:16:11.680
+down. Now this we see pretty much
+
+00:16:11.680 --> 00:16:14.399
+happening every once in a while. Let's
+
+00:16:14.399 --> 00:16:16.000
+say some major cloud provider something
+
+00:16:16.000 --> 00:16:18.560
+like GCP or something like some services
+
+00:16:18.560 --> 00:16:21.040
+of AWS face some kind of issue some kind
+
+00:16:21.040 --> 00:16:24.079
+of incident and they go down and when
+
+00:16:24.079 --> 00:16:25.920
+they go down a lot of their clients go
+
+00:16:25.920 --> 00:16:28.480
+down and we have this u chaos in the
+
+00:16:28.480 --> 00:16:30.480
+internet in the Twitter that this
+
+00:16:30.480 --> 00:16:32.399
+service is down these users are
+
+00:16:32.399 --> 00:16:35.199
+complaining etc. So external services
+
+00:16:35.199 --> 00:16:38.880
+going down is something we as software
+
+00:16:38.880 --> 00:16:41.040
+engineers don't really have a lot of
+
+00:16:41.040 --> 00:16:44.480
+control over. They are inevitable and
+
+00:16:44.480 --> 00:16:46.240
+sometimes they go down because of
+
+00:16:46.240 --> 00:16:48.560
+unexpected incidents or sometimes they
+
+00:16:48.560 --> 00:16:50.800
+go down because of maintenance and your
+
+00:16:50.800 --> 00:16:53.920
+app your back end needs to handle these
+
+00:16:53.920 --> 00:16:56.160
+kinds of errors also gracefully either
+
+00:16:56.160 --> 00:16:59.279
+with fallbacks you have to have let's
+
+00:16:59.279 --> 00:17:03.360
+say your radius service goes down then
+
+00:17:03.360 --> 00:17:06.959
+you should have a second layer of backup
+
+00:17:06.959 --> 00:17:10.160
+something like in-memory caching or a
+
+00:17:10.160 --> 00:17:12.559
+second radius node etc like some kind of
+
+00:17:12.559 --> 00:17:15.120
+fallback so that your app can handle
+
+00:17:15.120 --> 00:17:17.760
+that gracefully and without affecting
+
+00:17:17.760 --> 00:17:20.160
+any kind of major user functionality
+
+00:17:20.160 --> 00:17:21.919
+like payments or something like order
+
+00:17:21.919 --> 00:17:24.480
+processing etc. In the next category we
+
+00:17:24.480 --> 00:17:26.640
+have and this is a famous one input
+
+00:17:26.640 --> 00:17:30.080
+validation errors and these are
+
+00:17:30.080 --> 00:17:33.679
+something which happen because of users
+
+00:17:33.679 --> 00:17:36.320
+in our platform because of the consumers
+
+00:17:36.320 --> 00:17:38.799
+of our platform. Input validation errors
+
+00:17:38.799 --> 00:17:41.360
+happen. They happen because users uh
+
+00:17:41.360 --> 00:17:43.840
+send bad data that does not really meet
+
+00:17:43.840 --> 00:17:46.240
+our requirements, meet our system
+
+00:17:46.240 --> 00:17:48.960
+requirements, meet our rules and the
+
+00:17:48.960 --> 00:17:51.280
+validation layer which throws these
+
+00:17:51.280 --> 00:17:53.039
+errors. This is our first line of
+
+00:17:53.039 --> 00:17:55.760
+defense against any kind of bad data or
+
+00:17:55.760 --> 00:17:58.400
+malicious inputs since we are detecting
+
+00:17:58.400 --> 00:18:00.000
+at the entry point in our backend
+
+00:18:00.000 --> 00:18:01.360
+application and we are just throwing
+
+00:18:01.360 --> 00:18:03.520
+errors if something does not meet our
+
+00:18:03.520 --> 00:18:05.120
+requirements. And there are different
+
+00:18:05.120 --> 00:18:08.080
+types of rules that we usually enforce.
+
+00:18:08.080 --> 00:18:10.880
+If you watch the validation video in
+
+00:18:10.880 --> 00:18:13.600
+this playlist, then you'll have a much
+
+00:18:13.600 --> 00:18:15.360
+deeper understanding about the different
+
+00:18:15.360 --> 00:18:17.440
+kinds of validation that we like to do.
+
+00:18:17.440 --> 00:18:20.080
+But usually it's something like format
+
+00:18:20.080 --> 00:18:22.559
+validation where we check if let's say
+
+00:18:22.559 --> 00:18:24.960
+an email is an appropriate email format
+
+00:18:24.960 --> 00:18:27.679
+or not, whether a phone number looks
+
+00:18:27.679 --> 00:18:30.640
+like a phone number or not, or a date is
+
+00:18:30.640 --> 00:18:33.360
+an appropriate date or not, etc., etc.
+
+00:18:33.360 --> 00:18:35.520
+And you need to be clear even if it's
+
+00:18:35.520 --> 00:18:37.280
+some kind of custom data we need to be
+
+00:18:37.280 --> 00:18:40.000
+clear what exact format that we are
+
+00:18:40.000 --> 00:18:42.880
+expecting and we should only accept that
+
+00:18:42.880 --> 00:18:46.000
+format for the sake of security for the
+
+00:18:46.000 --> 00:18:48.160
+sake of fall tolerance. We also have
+
+00:18:48.160 --> 00:18:50.559
+range validations that handles numeric
+
+00:18:50.559 --> 00:18:53.360
+inputs whether the maximum amount is too
+
+00:18:53.360 --> 00:18:56.080
+high or the minimum amount is too low
+
+00:18:56.080 --> 00:18:59.200
+etc or if the string is too long or if
+
+00:18:59.200 --> 00:19:01.600
+it is too short. If the array has at
+
+00:19:01.600 --> 00:19:04.080
+least three items or if the array has
+
+00:19:04.080 --> 00:19:06.240
+more than 100 items, things like this
+
+00:19:06.240 --> 00:19:08.480
+are called range based errors. We also
+
+00:19:08.480 --> 00:19:11.280
+have required field validation and this
+
+00:19:11.280 --> 00:19:14.960
+check if a particular field which is
+
+00:19:14.960 --> 00:19:17.600
+mandatory for a particular operation to
+
+00:19:17.600 --> 00:19:19.840
+happen is present or not. If they are
+
+00:19:19.840 --> 00:19:21.840
+not present then we throw an error and
+
+00:19:21.840 --> 00:19:23.840
+usually in these kinds of errors we
+
+00:19:23.840 --> 00:19:28.320
+throw a 4handed which is a bad request
+
+00:19:28.320 --> 00:19:31.360
+error from back end and these kinds of
+
+00:19:31.360 --> 00:19:34.400
+errors are the easiest ones to expect
+
+00:19:34.400 --> 00:19:36.480
+and the easiest ones to handle because
+
+00:19:36.480 --> 00:19:38.400
+we already know the requirements of our
+
+00:19:38.400 --> 00:19:41.919
+data and we just enforce those rules at
+
+00:19:41.919 --> 00:19:43.520
+the entry point of our backend
+
+00:19:43.520 --> 00:19:46.320
+application and if anything seems off we
+
+00:19:46.320 --> 00:19:48.400
+just throw an error right unlike the
+
+00:19:48.400 --> 00:19:50.960
+other kinds kinds of errors that we saw
+
+00:19:50.960 --> 00:19:53.120
+above which are external dependency
+
+00:19:53.120 --> 00:19:54.960
+which we don't really have any control
+
+00:19:54.960 --> 00:19:57.760
+over logic errors which are hard to
+
+00:19:57.760 --> 00:20:00.400
+detect. It's a validation errors are the
+
+00:20:00.400 --> 00:20:03.280
+easiest ones to handle. So make sure you
+
+00:20:03.280 --> 00:20:06.240
+have a very robust validation layer.
+
+00:20:06.240 --> 00:20:08.080
+Does not matter what kind of backend app
+
+00:20:08.080 --> 00:20:10.320
+that you are building. Next up we also
+
+00:20:10.320 --> 00:20:13.600
+have configuration errors. What does
+
+00:20:13.600 --> 00:20:16.000
+this mean? Configuration errors can
+
+00:20:16.000 --> 00:20:18.799
+prevent your app from starting if you
+
+00:20:18.799 --> 00:20:22.240
+have that kind of setup in your app,
+
+00:20:22.240 --> 00:20:24.880
+which you should have. And they also can
+
+00:20:24.880 --> 00:20:27.039
+make your production environment behave
+
+00:20:27.039 --> 00:20:29.440
+unexpectedly. And these kinds of errors,
+
+00:20:29.440 --> 00:20:31.280
+configuration errors, they usually show
+
+00:20:31.280 --> 00:20:33.280
+up when you are moving between your
+
+00:20:33.280 --> 00:20:35.120
+development, your staging and your
+
+00:20:35.120 --> 00:20:37.679
+production environment. For example,
+
+00:20:37.679 --> 00:20:40.320
+while development, you added a
+
+00:20:40.320 --> 00:20:42.400
+particular environment variable. Let's
+
+00:20:42.400 --> 00:20:46.320
+say something like open AI API key. You
+
+00:20:46.320 --> 00:20:51.039
+added this in your env file and you
+
+00:20:51.039 --> 00:20:54.480
+raised APR and it is merged and you
+
+00:20:54.480 --> 00:20:56.559
+forgot to add this particular variable
+
+00:20:56.559 --> 00:20:59.520
+in whatever your production environment
+
+00:20:59.520 --> 00:21:01.919
+variable flow is whether it is manual or
+
+00:21:01.919 --> 00:21:03.919
+whether it is coming coming from AWS
+
+00:21:03.919 --> 00:21:06.320
+parameter store etc etc and you just
+
+00:21:06.320 --> 00:21:09.039
+forgot to add that there and the
+
+00:21:09.039 --> 00:21:10.799
+deployment went successful from this
+
+00:21:10.799 --> 00:21:13.039
+point. If you forgot to add that two
+
+00:21:13.039 --> 00:21:15.760
+things can happen. If you are checking
+
+00:21:15.760 --> 00:21:18.640
+at the start of your application, you're
+
+00:21:18.640 --> 00:21:20.480
+validating the presence of all the
+
+00:21:20.480 --> 00:21:22.320
+required environment variables. If you
+
+00:21:22.320 --> 00:21:23.760
+have that kind of setup in your back
+
+00:21:23.760 --> 00:21:28.080
+end, then your app fails to start. And I
+
+00:21:28.080 --> 00:21:30.320
+think this is the best case scenario.
+
+00:21:30.320 --> 00:21:32.480
+That's why if you are building a backend
+
+00:21:32.480 --> 00:21:35.120
+app, make sure your environment variable
+
+00:21:35.120 --> 00:21:37.679
+or your configuration settings whatever
+
+00:21:37.679 --> 00:21:38.960
+that you are reading either from
+
+00:21:38.960 --> 00:21:40.880
+environment variables or from remote
+
+00:21:40.880 --> 00:21:42.799
+stores whatever all these variables
+
+00:21:42.799 --> 00:21:45.840
+which are required for your app to
+
+00:21:45.840 --> 00:21:47.280
+function properly which are not
+
+00:21:47.280 --> 00:21:49.919
+optional. Make sure you validate them at
+
+00:21:49.919 --> 00:21:52.159
+the first step before your server
+
+00:21:52.159 --> 00:21:54.720
+starts. And if any of them are missing,
+
+00:21:54.720 --> 00:21:57.360
+if any of them are corrupt, then fail
+
+00:21:57.360 --> 00:21:59.600
+your app there. So that when you make a
+
+00:21:59.600 --> 00:22:02.000
+new deployment and since most of the
+
+00:22:02.000 --> 00:22:04.080
+deployments have kind of a setup like
+
+00:22:04.080 --> 00:22:06.880
+blue green deployment where unless the
+
+00:22:06.880 --> 00:22:09.440
+new deployment is successfully starts,
+
+00:22:09.440 --> 00:22:11.679
+the previous deployment does not really
+
+00:22:11.679 --> 00:22:14.640
+stop. So if you push something and a new
+
+00:22:14.640 --> 00:22:17.039
+deployment starts and it fails, your
+
+00:22:17.039 --> 00:22:19.679
+previous deployment is still running and
+
+00:22:19.679 --> 00:22:21.760
+uh your app is not really down. As
+
+00:22:21.760 --> 00:22:24.159
+compared to another scenario where
+
+00:22:24.159 --> 00:22:26.159
+you're not doing this kind of setup
+
+00:22:26.159 --> 00:22:29.120
+setup where at the start of your app
+
+00:22:29.120 --> 00:22:30.799
+you're checking all the required
+
+00:22:30.799 --> 00:22:32.880
+environment variables, the configuration
+
+00:22:32.880 --> 00:22:34.559
+variables are present or not and you're
+
+00:22:34.559 --> 00:22:36.000
+not throwing any kind of error. You're
+
+00:22:36.000 --> 00:22:38.559
+not stopping your app. But because of
+
+00:22:38.559 --> 00:22:42.240
+this kind of setup, what happens in your
+
+00:22:42.240 --> 00:22:45.200
+API handlers? API handlers which make
+
+00:22:45.200 --> 00:22:48.000
+use of this new OpenAI service to make
+
+00:22:48.000 --> 00:22:50.960
+an API call to the OpenAI servers to
+
+00:22:50.960 --> 00:22:54.080
+let's say generate some kind of image or
+
+00:22:54.080 --> 00:22:56.640
+something. So when that API is finally
+
+00:22:56.640 --> 00:23:01.360
+hit by some user then uh this service is
+
+00:23:01.360 --> 00:23:03.520
+triggered and since that service tries
+
+00:23:03.520 --> 00:23:05.760
+to access this particular configuration
+
+00:23:05.760 --> 00:23:08.320
+variable which is open a API key and it
+
+00:23:08.320 --> 00:23:11.120
+cannot find it and it errors out and
+
+00:23:11.120 --> 00:23:15.280
+your users get a 500 errors fails during
+
+00:23:15.280 --> 00:23:17.679
+runtime and this is the worst case
+
+00:23:17.679 --> 00:23:20.799
+scenario. We always prefer to crash our
+
+00:23:20.799 --> 00:23:24.240
+app at the start before it it starts to
+
+00:23:24.240 --> 00:23:27.280
+serve real users as compared to this.
+
+00:23:27.280 --> 00:23:29.600
+This is a bad scenario is something
+
+00:23:29.600 --> 00:23:32.159
+which should not happen. So that's all
+
+00:23:32.159 --> 00:23:34.799
+about configuration errors. It happens
+
+00:23:34.799 --> 00:23:36.480
+when we are moving between development,
+
+00:23:36.480 --> 00:23:38.720
+staging, production and it is pretty
+
+00:23:38.720 --> 00:23:40.960
+common. So in order to prevent these
+
+00:23:40.960 --> 00:23:42.559
+kinds of errors, make sure you have this
+
+00:23:42.559 --> 00:23:44.400
+kind of setup where before you start
+
+00:23:44.400 --> 00:23:46.159
+your app, you are validating all your
+
+00:23:46.159 --> 00:23:48.320
+required configuration variables. In the
+
+00:23:48.320 --> 00:23:49.919
+next video in the series, we are talking
+
+00:23:49.919 --> 00:23:52.080
+about configuration management of
+
+00:23:52.080 --> 00:23:54.000
+backend apps. So there we'll do a deep
+
+00:23:54.000 --> 00:23:55.919
+dive on what kind of configuration that
+
+00:23:55.919 --> 00:23:58.400
+we need, where to store them etc etc.
+
+00:23:58.400 --> 00:24:00.960
+But just to give a high level advice
+
+00:24:00.960 --> 00:24:02.880
+that make sure you validate your
+
+00:24:02.880 --> 00:24:04.400
+configuration variables before your
+
+00:24:04.400 --> 00:24:06.880
+server starts so that you can avoid
+
+00:24:06.880 --> 00:24:09.919
+these sneaky kind of errors while your
+
+00:24:09.919 --> 00:24:11.679
+application is running your while your
+
+00:24:11.679 --> 00:24:13.200
+back end is running. Now let's talk
+
+00:24:13.200 --> 00:24:16.000
+about prevention. Since we discussed
+
+00:24:16.000 --> 00:24:17.760
+what are the different kinds of errors
+
+00:24:17.760 --> 00:24:19.440
+that might happen and what are the
+
+00:24:19.440 --> 00:24:22.080
+things that you have to keep an eye on
+
+00:24:22.080 --> 00:24:25.120
+have to make a note of. Let's see what
+
+00:24:25.120 --> 00:24:28.640
+we actually can do. So in my opinion one
+
+00:24:28.640 --> 00:24:31.600
+of the best strategy is finding errors
+
+00:24:31.600 --> 00:24:34.240
+before they spread. This is the best
+
+00:24:34.240 --> 00:24:35.840
+strategy does not matter what
+
+00:24:35.840 --> 00:24:37.279
+environment that we're talking about
+
+00:24:37.279 --> 00:24:38.720
+whether we are talking about front end
+
+00:24:38.720 --> 00:24:40.799
+backend infrastructure does not matter.
+
+00:24:40.799 --> 00:24:42.559
+Finding errors the moment they happen
+
+00:24:42.559 --> 00:24:46.000
+before they cause any actual damage that
+
+00:24:46.000 --> 00:24:48.320
+is the best strategy a any kind of
+
+00:24:48.320 --> 00:24:51.360
+system can have the best kind of error
+
+00:24:51.360 --> 00:24:53.679
+handling. So this is the key point in
+
+00:24:53.679 --> 00:24:57.200
+this video which is the best error
+
+00:24:57.200 --> 00:25:01.919
+handling starts before error happens.
+
+00:25:01.919 --> 00:25:04.799
+This is your key strategy and it should
+
+00:25:04.799 --> 00:25:07.200
+be the best kind of error handling. It
+
+00:25:07.200 --> 00:25:10.799
+starts before errors happen. So health
+
+00:25:10.799 --> 00:25:13.760
+checks are fundamental in this. They
+
+00:25:13.760 --> 00:25:16.080
+continuously monitor your system. We
+
+00:25:16.080 --> 00:25:18.320
+typically have if you are talking about
+
+00:25:18.320 --> 00:25:20.720
+monitoring your servers HTTP servers
+
+00:25:20.720 --> 00:25:24.480
+then we expose a endpoint something like
+
+00:25:24.480 --> 00:25:28.159
+health or something like status in an
+
+00:25:28.159 --> 00:25:30.159
+endpoint which will return some kind of
+
+00:25:30.159 --> 00:25:33.200
+generic response that it is okay. The
+
+00:25:33.200 --> 00:25:35.360
+key thing is not the response it returns
+
+00:25:35.360 --> 00:25:37.679
+the response code is important. As long
+
+00:25:37.679 --> 00:25:40.480
+as it returns a 200 response code it
+
+00:25:40.480 --> 00:25:42.720
+means that it's running. If it's
+
+00:25:42.720 --> 00:25:44.480
+returning something like 400 or
+
+00:25:44.480 --> 00:25:46.640
+something like 500 then something is
+
+00:25:46.640 --> 00:25:48.880
+wrong. So that's why you make use of
+
+00:25:48.880 --> 00:25:51.600
+health checks so that any external
+
+00:25:51.600 --> 00:25:54.159
+service any external tool can keep
+
+00:25:54.159 --> 00:25:56.400
+pinging keep hitting this particular
+
+00:25:56.400 --> 00:25:59.360
+endpoint to make sure that it is active.
+
+00:25:59.360 --> 00:26:02.400
+It is error-free. But this only checks
+
+00:26:02.400 --> 00:26:04.320
+whether they are running or not your
+
+00:26:04.320 --> 00:26:06.799
+services and your servers are running or
+
+00:26:06.799 --> 00:26:10.480
+not. But that is in itself not enough.
+
+00:26:10.480 --> 00:26:12.640
+You should not just check if the
+
+00:26:12.640 --> 00:26:14.320
+services are running. You should also
+
+00:26:14.320 --> 00:26:16.640
+check and you should also verify that
+
+00:26:16.640 --> 00:26:18.720
+they are really doing their job. And
+
+00:26:18.720 --> 00:26:20.880
+when we are talking about that, first
+
+00:26:20.880 --> 00:26:23.039
+thing that comes to mind is databases.
+
+00:26:23.039 --> 00:26:25.360
+To make sure that your back end is doing
+
+00:26:25.360 --> 00:26:27.360
+its job, the primary component that
+
+00:26:27.360 --> 00:26:29.840
+comes to mind is databases. And for that
+
+00:26:29.840 --> 00:26:32.159
+we also have database based health
+
+00:26:32.159 --> 00:26:35.600
+checks. and database based health checks
+
+00:26:35.600 --> 00:26:38.480
+they test connectivity whether we are
+
+00:26:38.480 --> 00:26:40.159
+whether we can successfully connect to
+
+00:26:40.159 --> 00:26:43.039
+our databases or not and things like
+
+00:26:43.039 --> 00:26:45.440
+query performance if some of the queries
+
+00:26:45.440 --> 00:26:47.760
+which used to take let's say 500
+
+00:26:47.760 --> 00:26:49.919
+millconds they have suddenly started
+
+00:26:49.919 --> 00:26:52.000
+taking 4 seconds or 5 seconds then there
+
+00:26:52.000 --> 00:26:55.120
+is something wrong or the data integrity
+
+00:26:55.120 --> 00:26:58.000
+things like that a simple ping or a
+
+00:26:58.000 --> 00:27:00.799
+simple health check endpoint which only
+
+00:27:00.799 --> 00:27:03.600
+checks that our server is running or not
+
+00:27:03.600 --> 00:27:06.320
+that in itself is not enough. Running a
+
+00:27:06.320 --> 00:27:08.720
+representative query and checking the
+
+00:27:08.720 --> 00:27:11.919
+results how much time it took and how
+
+00:27:11.919 --> 00:27:14.960
+much time it takes on average etc etc.
+
+00:27:14.960 --> 00:27:17.360
+And the second thing in our pack is of
+
+00:27:17.360 --> 00:27:20.400
+course the external services. Now we
+
+00:27:20.400 --> 00:27:22.640
+should also implement some kind of
+
+00:27:22.640 --> 00:27:25.440
+health check kind of functionality for
+
+00:27:25.440 --> 00:27:27.520
+our external services to make sure that
+
+00:27:27.520 --> 00:27:29.919
+we can successfully connect to them and
+
+00:27:29.919 --> 00:27:31.840
+they are functioning as they are
+
+00:27:31.840 --> 00:27:34.799
+supposed to function. For example, for
+
+00:27:34.799 --> 00:27:37.120
+payment processors, you can implement
+
+00:27:37.120 --> 00:27:39.840
+test transactions so that when an actual
+
+00:27:39.840 --> 00:27:43.600
+transaction happens from a user side, we
+
+00:27:43.600 --> 00:27:45.760
+already know that since the last test
+
+00:27:45.760 --> 00:27:47.840
+transaction 5 minutes back was
+
+00:27:47.840 --> 00:27:50.480
+successful, then we are good to go. when
+
+00:27:50.480 --> 00:27:52.640
+it comes to real transactions with real
+
+00:27:52.640 --> 00:27:55.760
+users. Same way for email services, send
+
+00:27:55.760 --> 00:27:58.080
+test messages to your internal email
+
+00:27:58.080 --> 00:28:00.240
+addresses to make sure that the emails
+
+00:28:00.240 --> 00:28:03.760
+are delivering and your connectivity can
+
+00:28:03.760 --> 00:28:05.520
+be established with the external service
+
+00:28:05.520 --> 00:28:08.000
+etc etc. Same way for authentication
+
+00:28:08.000 --> 00:28:10.799
+services, you can generate test tokens.
+
+00:28:10.799 --> 00:28:13.679
+You can test those tokens against
+
+00:28:13.679 --> 00:28:15.600
+validation endpoints that your
+
+00:28:15.600 --> 00:28:18.080
+authentication service exposes. And that
+
+00:28:18.080 --> 00:28:20.080
+way you can verify that your
+
+00:28:20.080 --> 00:28:22.000
+authentication service is functional.
+
+00:28:22.000 --> 00:28:23.360
+And the last thing is core
+
+00:28:23.360 --> 00:28:25.679
+functionality. These tests basically
+
+00:28:25.679 --> 00:28:28.320
+involves that your configuration. As I
+
+00:28:28.320 --> 00:28:31.279
+mentioned just before this point that at
+
+00:28:31.279 --> 00:28:32.720
+the start of the app we should make sure
+
+00:28:32.720 --> 00:28:34.640
+that all the required configuration
+
+00:28:34.640 --> 00:28:36.399
+variables are present. If they're not
+
+00:28:36.399 --> 00:28:38.240
+present then we are stopping at that
+
+00:28:38.240 --> 00:28:40.240
+point and showing a meaningful message
+
+00:28:40.240 --> 00:28:42.159
+so that whichever operator the wagon
+
+00:28:42.159 --> 00:28:43.840
+operator the infrastructure operator
+
+00:28:43.840 --> 00:28:46.480
+they can appropriately configure those
+
+00:28:46.480 --> 00:28:48.320
+variables and start the service again
+
+00:28:48.320 --> 00:28:50.720
+successfully. So making sure that the
+
+00:28:50.720 --> 00:28:52.799
+configuration is properly loaded. The
+
+00:28:52.799 --> 00:28:55.039
+caches some of the default caches the
+
+00:28:55.039 --> 00:28:57.840
+caches which are necessary to run on
+
+00:28:57.840 --> 00:29:00.880
+production workload they are populated
+
+00:29:00.880 --> 00:29:03.279
+and some of the internal data structure
+
+00:29:03.279 --> 00:29:05.679
+whether it's about configuration or
+
+00:29:05.679 --> 00:29:08.880
+about external service etc etc they are
+
+00:29:08.880 --> 00:29:11.440
+consistent. So these are called some of
+
+00:29:11.440 --> 00:29:13.200
+the core functionality. So we should
+
+00:29:13.200 --> 00:29:16.000
+also keep an eye on these things. So all
+
+00:29:16.000 --> 00:29:18.880
+of this combined we can say that these
+
+00:29:18.880 --> 00:29:22.399
+are proactive error detection ahead of
+
+00:29:22.399 --> 00:29:25.120
+time making sure we are already prepared
+
+00:29:25.120 --> 00:29:28.080
+for all these worst case scenarios and
+
+00:29:28.080 --> 00:29:31.200
+we have methodologies to prevent them
+
+00:29:31.200 --> 00:29:34.240
+and if they occur to fix them. So that's
+
+00:29:34.240 --> 00:29:37.360
+why we call all of these as proactive
+
+00:29:37.360 --> 00:29:39.760
+error detection. Then one of the major
+
+00:29:39.760 --> 00:29:41.520
+components especially when we are
+
+00:29:41.520 --> 00:29:44.000
+talking about error handling and fault
+
+00:29:44.000 --> 00:29:47.600
+tolerant systems then this is something
+
+00:29:47.600 --> 00:29:50.640
+which will always show up which is
+
+00:29:50.640 --> 00:29:54.080
+monitoring and observability. Now this
+
+00:29:54.080 --> 00:29:57.039
+is a huge topic logging monitoring and
+
+00:29:57.039 --> 00:30:00.399
+observability and we have I think the
+
+00:30:00.399 --> 00:30:02.399
+next to next video in this series is
+
+00:30:02.399 --> 00:30:04.399
+going to be about logging monitoring and
+
+00:30:04.399 --> 00:30:06.399
+observability that's why I don't want to
+
+00:30:06.399 --> 00:30:09.120
+spend much time here in this video which
+
+00:30:09.120 --> 00:30:12.159
+is all about the mindset that we need to
+
+00:30:12.159 --> 00:30:14.320
+deal with errors right it's nothing
+
+00:30:14.320 --> 00:30:17.520
+concrete just a scope to touch base upon
+
+00:30:17.520 --> 00:30:19.360
+that's why we are not going to talk much
+
+00:30:19.360 --> 00:30:21.279
+about monitoring and observability in
+
+00:30:21.279 --> 00:30:24.240
+this video but The whole idea about
+
+00:30:24.240 --> 00:30:27.279
+monitoring is it detects errors quickly
+
+00:30:27.279 --> 00:30:29.440
+and while they are happening and it
+
+00:30:29.440 --> 00:30:33.440
+provides enough context for us to debug
+
+00:30:33.440 --> 00:30:36.000
+those errors. One point to keep in mind
+
+00:30:36.000 --> 00:30:39.840
+in that area is don't just track if for
+
+00:30:39.840 --> 00:30:41.760
+people who are already familiar with
+
+00:30:41.760 --> 00:30:43.279
+practices of monitoring and
+
+00:30:43.279 --> 00:30:46.640
+observability. One of the advices is to
+
+00:30:46.640 --> 00:30:48.720
+don't just track error rates. Also
+
+00:30:48.720 --> 00:30:51.120
+monitor performance metrics that might
+
+00:30:51.120 --> 00:30:53.120
+indicate problems before they cause
+
+00:30:53.120 --> 00:30:55.520
+failures. One of the early telltale
+
+00:30:55.520 --> 00:30:58.880
+signs before a system is going to break
+
+00:30:58.880 --> 00:31:02.000
+is the performance implications. If you
+
+00:31:02.000 --> 00:31:03.679
+are seeing the degradation of
+
+00:31:03.679 --> 00:31:06.000
+performance in some of your services,
+
+00:31:06.000 --> 00:31:08.320
+then it might mean that they are going
+
+00:31:08.320 --> 00:31:11.120
+to fail soon. So by monitoring
+
+00:31:11.120 --> 00:31:13.679
+performance we can successfully avoid
+
+00:31:13.679 --> 00:31:15.760
+some of the failures. Uh your monitoring
+
+00:31:15.760 --> 00:31:18.559
+setup should track different types of
+
+00:31:18.559 --> 00:31:20.559
+errors across different parts of your
+
+00:31:20.559 --> 00:31:23.520
+application including uh HTTP errors,
+
+00:31:23.520 --> 00:31:25.760
+database errors, external service
+
+00:31:25.760 --> 00:31:28.320
+failures, business logic errors. It
+
+00:31:28.320 --> 00:31:30.399
+should cover everything your monitoring
+
+00:31:30.399 --> 00:31:32.000
+setup whatever service that you are
+
+00:31:32.000 --> 00:31:34.240
+using for monitoring or whatever
+
+00:31:34.240 --> 00:31:36.320
+methodology that you are implementing in
+
+00:31:36.320 --> 00:31:39.360
+your back end. It should try to cover as
+
+00:31:39.360 --> 00:31:42.159
+many sources of errors as possible. And
+
+00:31:42.159 --> 00:31:43.679
+when we are talking about performance
+
+00:31:43.679 --> 00:31:46.799
+metrics or performance monitoring, it
+
+00:31:46.799 --> 00:31:49.279
+should track things like response times
+
+00:31:49.279 --> 00:31:53.519
+or resource usage and throughput, your
+
+00:31:53.519 --> 00:31:55.600
+business metrics monitoring. It should
+
+00:31:55.600 --> 00:31:57.919
+keep track of performance indicators,
+
+00:31:57.919 --> 00:32:01.360
+things like a sudden drop in successful
+
+00:32:01.360 --> 00:32:03.760
+transactions, assuming you are running
+
+00:32:03.760 --> 00:32:06.240
+some kind of e-commerce uh back end.
+
+00:32:06.240 --> 00:32:08.799
+Then in a scenario like where the rate
+
+00:32:08.799 --> 00:32:11.039
+of successful transaction suddenly drops
+
+00:32:11.039 --> 00:32:12.799
+and you're seeing a lot of failed
+
+00:32:12.799 --> 00:32:15.039
+transactions then it might indicate some
+
+00:32:15.039 --> 00:32:16.720
+kind of technical problem even though
+
+00:32:16.720 --> 00:32:19.120
+the error rates are normal. That's why
+
+00:32:19.120 --> 00:32:21.679
+tracking business metrics metrics like
+
+00:32:21.679 --> 00:32:24.159
+transactions successful authentications
+
+00:32:24.159 --> 00:32:26.799
+etc etc that's also important. Then
+
+00:32:26.799 --> 00:32:28.880
+logging good practices they provide
+
+00:32:28.880 --> 00:32:30.720
+information you need to understand and
+
+00:32:30.720 --> 00:32:32.559
+debug errors. You should implement
+
+00:32:32.559 --> 00:32:34.320
+things like structural logging formats
+
+00:32:34.320 --> 00:32:36.880
+like JSON logs which can be easily
+
+00:32:36.880 --> 00:32:39.760
+passed and more metadata can be added to
+
+00:32:39.760 --> 00:32:43.679
+it and tools like Graphana or Loki.
+
+00:32:43.679 --> 00:32:46.559
+These external tools which are meant to
+
+00:32:46.559 --> 00:32:48.640
+be log aggregation tools they can take
+
+00:32:48.640 --> 00:32:51.840
+those logs the JSON logs and they can
+
+00:32:51.840 --> 00:32:53.840
+appropriately parse them and you can
+
+00:32:53.840 --> 00:32:56.480
+explore your error rates in a visual
+
+00:32:56.480 --> 00:32:59.039
+dashboard kind of setup. You can search
+
+00:32:59.039 --> 00:33:00.640
+through them, you can store them in
+
+00:33:00.640 --> 00:33:03.120
+external storage etc etc. So that's
+
+00:33:03.120 --> 00:33:04.640
+pretty much all about monitoring and
+
+00:33:04.640 --> 00:33:07.279
+observability on a very high level. We
+
+00:33:07.279 --> 00:33:09.840
+are going to dive deep into that the
+
+00:33:09.840 --> 00:33:13.840
+tools that are usually used etc etc in a
+
+00:33:13.840 --> 00:33:16.320
+future video but for now when it comes
+
+00:33:16.320 --> 00:33:18.720
+to error rates and a fall tolerant
+
+00:33:18.720 --> 00:33:21.360
+system monitoring and observability is a
+
+00:33:21.360 --> 00:33:23.360
+key part to that. That's why we had to
+
+00:33:23.360 --> 00:33:25.919
+mention it here. And next up I want to
+
+00:33:25.919 --> 00:33:28.080
+talk about some of the philosophies that
+
+00:33:28.080 --> 00:33:29.919
+have always helped me especially in the
+
+00:33:29.919 --> 00:33:32.399
+scenario of error handling or building
+
+00:33:32.399 --> 00:33:35.200
+robust systems. First thing is immediate
+
+00:33:35.200 --> 00:33:38.240
+error response. Now when an error
+
+00:33:38.240 --> 00:33:41.840
+happens your immediate response that
+
+00:33:41.840 --> 00:33:44.799
+determines whether it becomes a minor
+
+00:33:44.799 --> 00:33:48.399
+issue or a major failure and the
+
+00:33:48.399 --> 00:33:51.519
+strategy depends on the error type and
+
+00:33:51.519 --> 00:33:53.919
+the context of that error. For example,
+
+00:33:53.919 --> 00:33:56.880
+for recoverable errors, things that we
+
+00:33:56.880 --> 00:33:59.919
+already talked about the email sending
+
+00:33:59.919 --> 00:34:02.240
+workflow. Let's say you have in an
+
+00:34:02.240 --> 00:34:04.559
+external service something like resend
+
+00:34:04.559 --> 00:34:07.919
+or sending an email and that service
+
+00:34:07.919 --> 00:34:10.560
+failed. Now you are in a situation of
+
+00:34:10.560 --> 00:34:12.800
+error handling. And if you think about
+
+00:34:12.800 --> 00:34:14.879
+it, it is a recoverable error. Sending
+
+00:34:14.879 --> 00:34:17.119
+an email is not something that has to
+
+00:34:17.119 --> 00:34:19.599
+happen uh under milliseconds. We can
+
+00:34:19.599 --> 00:34:22.000
+afford some kind of delay. So in
+
+00:34:22.000 --> 00:34:24.480
+scenarios like these for recoverable
+
+00:34:24.480 --> 00:34:28.079
+errors, retry mechanisms or exponential
+
+00:34:28.079 --> 00:34:30.720
+backup strategies they are a good
+
+00:34:30.720 --> 00:34:33.919
+solution and they work well for network
+
+00:34:33.919 --> 00:34:37.359
+errors or temporary resources
+
+00:34:37.359 --> 00:34:39.839
+or let's say we have run out of database
+
+00:34:39.839 --> 00:34:42.079
+connections in our database. So in these
+
+00:34:42.079 --> 00:34:45.040
+kinds of network errors or resource
+
+00:34:45.040 --> 00:34:47.599
+utilization kind of errors in these
+
+00:34:47.599 --> 00:34:49.760
+kinds of errors retry mechanisms
+
+00:34:49.760 --> 00:34:52.159
+exponential backup strategies they work
+
+00:34:52.159 --> 00:34:54.639
+quite well from my own experience but
+
+00:34:54.639 --> 00:34:56.320
+something that you have to be careful
+
+00:34:56.320 --> 00:34:59.520
+about is not to overwhelm already
+
+00:34:59.520 --> 00:35:02.720
+stressed systems. So should keep the
+
+00:35:02.720 --> 00:35:04.800
+error handling logic, whatever retrying
+
+00:35:04.800 --> 00:35:07.119
+logic, whatever exponential backoff
+
+00:35:07.119 --> 00:35:09.119
+logic that you're implementing, the
+
+00:35:09.119 --> 00:35:11.520
+resource overutilization logic that you
+
+00:35:11.520 --> 00:35:13.520
+have implemented, they should not add
+
+00:35:13.520 --> 00:35:15.440
+more stress to your system since your
+
+00:35:15.440 --> 00:35:18.000
+system is already under stress. That is
+
+00:35:18.000 --> 00:35:20.320
+something that you have to keep an eye
+
+00:35:20.320 --> 00:35:23.440
+on. And the second is nonreoverable
+
+00:35:23.440 --> 00:35:25.440
+errors. The first one is that we talked
+
+00:35:25.440 --> 00:35:27.359
+about sending an email or running out of
+
+00:35:27.359 --> 00:35:29.520
+database connections in our pool. So
+
+00:35:29.520 --> 00:35:32.079
+those are called recoverable errors. But
+
+00:35:32.079 --> 00:35:34.800
+talking about non-reoverable errors, the
+
+00:35:34.800 --> 00:35:38.240
+strategy that works best is containment
+
+00:35:38.240 --> 00:35:42.240
+and graceful degradation. Containment
+
+00:35:42.240 --> 00:35:44.480
+and graceful.
+
+00:35:44.480 --> 00:35:48.720
+In this we usually do solutions like
+
+00:35:48.720 --> 00:35:51.920
+switching to cast data or disabling
+
+00:35:51.920 --> 00:35:55.520
+non-essential features or providing
+
+00:35:55.520 --> 00:35:57.760
+alternative functionality providing some
+
+00:35:57.760 --> 00:36:01.599
+kind of backup as a fallback and
+
+00:36:01.599 --> 00:36:05.440
+containing the scope of that damage. So
+
+00:36:05.440 --> 00:36:07.599
+that is a key strategy that we try to
+
+00:36:07.599 --> 00:36:11.280
+implement in the cases of non-reoverable
+
+00:36:11.280 --> 00:36:13.760
+errors. So that's about immediate error
+
+00:36:13.760 --> 00:36:17.040
+responses. How should you react to two
+
+00:36:17.040 --> 00:36:18.560
+different kinds of errors. One is
+
+00:36:18.560 --> 00:36:20.800
+recoverable errors and the second is
+
+00:36:20.800 --> 00:36:22.960
+non-reoverable errors. The second
+
+00:36:22.960 --> 00:36:26.240
+thought or the second key idea is error
+
+00:36:26.240 --> 00:36:29.440
+recovery strategies. Now this depends of
+
+00:36:29.440 --> 00:36:31.680
+course on the error nature and the
+
+00:36:31.680 --> 00:36:34.720
+functionality criticality. But automatic
+
+00:36:34.720 --> 00:36:37.680
+recovery can handle many errors without
+
+00:36:37.680 --> 00:36:40.800
+human interventions. For example, if a
+
+00:36:40.800 --> 00:36:44.480
+service has failed and it is in a state
+
+00:36:44.480 --> 00:36:46.720
+of not responding to any kind of
+
+00:36:46.720 --> 00:36:49.680
+requests etc etc then restarting that
+
+00:36:49.680 --> 00:36:51.920
+service automatically having some kind
+
+00:36:51.920 --> 00:36:54.240
+of tool or some kind of setup in our
+
+00:36:54.240 --> 00:36:57.520
+workflow for restarting that service or
+
+00:36:57.520 --> 00:36:59.920
+that particular process works pretty
+
+00:36:59.920 --> 00:37:02.800
+much all the time. Then implementing
+
+00:37:02.800 --> 00:37:05.359
+cleanup functionality like cleaning up
+
+00:37:05.359 --> 00:37:08.640
+corrupted caches. If we have problem
+
+00:37:08.640 --> 00:37:11.599
+related to caches or switching to a
+
+00:37:11.599 --> 00:37:13.839
+backup systems that also works most of
+
+00:37:13.839 --> 00:37:16.079
+the time but you should design these
+
+00:37:16.079 --> 00:37:18.400
+things carefully because some of the
+
+00:37:18.400 --> 00:37:20.880
+times these things might make the
+
+00:37:20.880 --> 00:37:23.359
+problems worse. You have to adopt a
+
+00:37:23.359 --> 00:37:25.760
+trial and error based strategy. Try
+
+00:37:25.760 --> 00:37:29.040
+these things. Try to reach that error
+
+00:37:29.040 --> 00:37:31.440
+threshold ahead of the time and see what
+
+00:37:31.440 --> 00:37:34.480
+works for you. What kind of error
+
+00:37:34.480 --> 00:37:37.040
+recovery strategy works for what kind of
+
+00:37:37.040 --> 00:37:39.520
+service. Now for some other kinds of
+
+00:37:39.520 --> 00:37:42.240
+services, manual recovery is pretty much
+
+00:37:42.240 --> 00:37:45.280
+necessary because it requires human
+
+00:37:45.280 --> 00:37:48.320
+judgment and human decision making. So
+
+00:37:48.320 --> 00:37:51.520
+for these kinds of errors which needs a
+
+00:37:51.520 --> 00:37:54.400
+manual intervention, I should plan to
+
+00:37:54.400 --> 00:37:57.200
+document these processes. So that all
+
+00:37:57.200 --> 00:38:01.119
+your team members and your new hires are
+
+00:38:01.119 --> 00:38:03.520
+aware of these kinds of workflows. What
+
+00:38:03.520 --> 00:38:07.040
+to do in a situation of incident or any
+
+00:38:07.040 --> 00:38:09.200
+kind of uh service failure and you
+
+00:38:09.200 --> 00:38:11.760
+should test them so that you are already
+
+00:38:11.760 --> 00:38:13.440
+prepared. you know that they are
+
+00:38:13.440 --> 00:38:15.359
+definitely going to work when the
+
+00:38:15.359 --> 00:38:17.200
+situation arises and they can be
+
+00:38:17.200 --> 00:38:18.800
+executed quickly especially in a
+
+00:38:18.800 --> 00:38:20.640
+stressful situation where taking
+
+00:38:20.640 --> 00:38:23.040
+decisions quickly is the key to
+
+00:38:23.040 --> 00:38:25.760
+providing a better user experience to
+
+00:38:25.760 --> 00:38:28.480
+your user base and in scenarios like
+
+00:38:28.480 --> 00:38:30.480
+these one of the key things to keep in
+
+00:38:30.480 --> 00:38:33.839
+mind is not to corrupt your data. So
+
+00:38:33.839 --> 00:38:36.000
+data recovery strategies data is the
+
+00:38:36.000 --> 00:38:38.160
+most important part in your application
+
+00:38:38.160 --> 00:38:40.160
+because all the other things are
+
+00:38:40.160 --> 00:38:42.640
+basically the code that is running the
+
+00:38:42.640 --> 00:38:44.640
+services that are running but the only
+
+00:38:44.640 --> 00:38:47.040
+tangible thing is the data that you hold
+
+00:38:47.040 --> 00:38:49.200
+the data of your user the data of all
+
+00:38:49.200 --> 00:38:51.200
+your transaction of your orders or
+
+00:38:51.200 --> 00:38:53.520
+whatever kind of platform that you are
+
+00:38:53.520 --> 00:38:55.839
+building. So data integrity should be
+
+00:38:55.839 --> 00:38:58.240
+one of your number one priorities. So
+
+00:38:58.240 --> 00:39:01.440
+this should involve taking backups at
+
+00:39:01.440 --> 00:39:03.760
+the key moments and restoring from
+
+00:39:03.760 --> 00:39:06.400
+backups, replaying transaction logs
+
+00:39:06.400 --> 00:39:08.560
+using specialized recovery tools. Third
+
+00:39:08.560 --> 00:39:11.359
+thing is propagation
+
+00:39:11.359 --> 00:39:13.599
+control. Not all errors should be
+
+00:39:13.599 --> 00:39:16.800
+handled exactly the moment they occur.
+
+00:39:16.800 --> 00:39:20.320
+Sometimes errors need to propagate up to
+
+00:39:20.320 --> 00:39:23.119
+higher levels when there is more context
+
+00:39:23.119 --> 00:39:25.440
+to the error. And we also use the word
+
+00:39:25.440 --> 00:39:28.480
+stack trace in scenarios like these. But
+
+00:39:28.480 --> 00:39:30.800
+you should have this kind of setup where
+
+00:39:30.800 --> 00:39:33.200
+you are intentionally bubbling up your
+
+00:39:33.200 --> 00:39:35.520
+errors to a particular process, the
+
+00:39:35.520 --> 00:39:37.200
+primary process or the secondary
+
+00:39:37.200 --> 00:39:40.079
+process. But you should have the whole
+
+00:39:40.079 --> 00:39:42.160
+bubbling workflow in your control.
+
+00:39:42.160 --> 00:39:45.200
+Otherwise, this might spread to other
+
+00:39:45.200 --> 00:39:47.920
+services or it might shut down your main
+
+00:39:47.920 --> 00:39:50.400
+service. We have this concept called
+
+00:39:50.400 --> 00:39:52.560
+exception handling in most programming
+
+00:39:52.560 --> 00:39:54.240
+languages. whether we are dealing with
+
+00:39:54.240 --> 00:39:56.320
+JavaScript or Python where we have this
+
+00:39:56.320 --> 00:39:59.440
+exception based workflow we we handle
+
+00:39:59.440 --> 00:40:01.920
+errors using try catch. So these
+
+00:40:01.920 --> 00:40:05.119
+exception handling hierarchies provide
+
+00:40:05.119 --> 00:40:08.400
+the structure for error propagation. So
+
+00:40:08.400 --> 00:40:11.040
+catching lower level exceptions and
+
+00:40:11.040 --> 00:40:13.280
+wrapping them with enough context and
+
+00:40:13.280 --> 00:40:15.280
+bubbling them up to higher level
+
+00:40:15.280 --> 00:40:18.160
+exceptions so that we have more business
+
+00:40:18.160 --> 00:40:20.960
+context so that we have enough
+
+00:40:20.960 --> 00:40:23.119
+information in our hands so that we can
+
+00:40:23.119 --> 00:40:25.599
+log the appropriate data. We can send a
+
+00:40:25.599 --> 00:40:29.760
+meaningful error to our front end or if
+
+00:40:29.760 --> 00:40:32.800
+we need to we can trigger some kind of
+
+00:40:32.800 --> 00:40:36.079
+recovery strategy at that point. So
+
+00:40:36.079 --> 00:40:38.240
+planning this whole thing bubbling up
+
+00:40:38.240 --> 00:40:41.200
+the low-level error up to our highle
+
+00:40:41.200 --> 00:40:44.320
+process with enough context that is
+
+00:40:44.320 --> 00:40:46.720
+something which is pretty common that we
+
+00:40:46.720 --> 00:40:49.040
+implement in pretty much all our backend
+
+00:40:49.040 --> 00:40:50.720
+applications. We also have a different
+
+00:40:50.720 --> 00:40:52.560
+name for this which is called global
+
+00:40:52.560 --> 00:40:54.240
+error handling and we'll come back to
+
+00:40:54.240 --> 00:40:56.400
+that in the next point. So error
+
+00:40:56.400 --> 00:40:58.880
+boundaries these boundaries where the
+
+00:40:58.880 --> 00:41:02.160
+last point where we stop the errors from
+
+00:41:02.160 --> 00:41:04.160
+propagating further these error
+
+00:41:04.160 --> 00:41:06.640
+boundaries in service architecture
+
+00:41:06.640 --> 00:41:09.839
+especially they prevent errors in one
+
+00:41:09.839 --> 00:41:12.720
+service from affecting others. So that's
+
+00:41:12.720 --> 00:41:15.040
+the reason we should aim to use separate
+
+00:41:15.040 --> 00:41:17.599
+processes and implement timeouts things
+
+00:41:17.599 --> 00:41:19.599
+like timeouts which protect service
+
+00:41:19.599 --> 00:41:22.640
+level boundaries and use things like
+
+00:41:22.640 --> 00:41:25.040
+message cues to decouple different
+
+00:41:25.040 --> 00:41:27.119
+different services instead of having
+
+00:41:27.119 --> 00:41:28.960
+them in the same process. uh we should
+
+00:41:28.960 --> 00:41:31.359
+implement things like rabbit MQ
+
+00:41:31.359 --> 00:41:33.359
+different other kinds of message Q-
+
+00:41:33.359 --> 00:41:35.599
+based architecture so that we have a
+
+00:41:35.599 --> 00:41:38.000
+asynchronous communication between two
+
+00:41:38.000 --> 00:41:40.720
+different services so that a bug in one
+
+00:41:40.720 --> 00:41:42.560
+service does not cause the failure of
+
+00:41:42.560 --> 00:41:45.760
+another service now coming back what I
+
+00:41:45.760 --> 00:41:49.760
+like to call as the final safety net
+
+00:41:49.760 --> 00:41:54.319
+global error handling final safety net
+
+00:41:54.319 --> 00:41:57.040
+is one of my favorite error handling
+
+00:41:57.040 --> 00:41:59.760
+mechanisms something which I pay a lot
+
+00:41:59.760 --> 00:42:02.400
+of attention to in pretty much every
+
+00:42:02.400 --> 00:42:05.119
+backend app that I have built with is
+
+00:42:05.119 --> 00:42:07.040
+because this is one of those modules
+
+00:42:07.040 --> 00:42:09.520
+which you spend a lot of time initially
+
+00:42:09.520 --> 00:42:11.760
+when you're setting your whole platform
+
+00:42:11.760 --> 00:42:14.720
+up when you are getting to know the
+
+00:42:14.720 --> 00:42:16.720
+features that you might need the
+
+00:42:16.720 --> 00:42:19.440
+services that you are using etc etc but
+
+00:42:19.440 --> 00:42:22.400
+from that point on you only make slight
+
+00:42:22.400 --> 00:42:25.440
+tweaks or add more conditions to check
+
+00:42:25.440 --> 00:42:27.599
+etc etc but this is a one-time effort
+
+00:42:27.599 --> 00:42:30.880
+And this is a single effort which pays a
+
+00:42:30.880 --> 00:42:33.920
+lot in the future, not even in the
+
+00:42:33.920 --> 00:42:36.160
+distant future, the immediate future
+
+00:42:36.160 --> 00:42:39.440
+because this is the most important error
+
+00:42:39.440 --> 00:42:42.640
+handling strategy you can implement in a
+
+00:42:42.640 --> 00:42:45.599
+backend app. A global error handling
+
+00:42:45.599 --> 00:42:47.599
+workflow. So this is how it typically
+
+00:42:47.599 --> 00:42:50.319
+works. I want to explain this global
+
+00:42:50.319 --> 00:42:52.720
+error handling workflow using real life
+
+00:42:52.720 --> 00:42:55.200
+workflows that we typically use in
+
+00:42:55.200 --> 00:42:57.920
+backend apps. So from our earlier videos
+
+00:42:57.920 --> 00:43:01.200
+that we already know in a very common
+
+00:43:01.200 --> 00:43:03.839
+backend architecture we usually have the
+
+00:43:03.839 --> 00:43:06.960
+first entry point is of course the
+
+00:43:06.960 --> 00:43:10.720
+routing layer. From there we reach the
+
+00:43:10.720 --> 00:43:13.599
+handler. The routing layer decides which
+
+00:43:13.599 --> 00:43:16.079
+handler is going to take care of a
+
+00:43:16.079 --> 00:43:18.160
+particular request. And the handler
+
+00:43:18.160 --> 00:43:21.520
+deals with taking or extracting whatever
+
+00:43:21.520 --> 00:43:23.680
+data from that payload that we're
+
+00:43:23.680 --> 00:43:26.720
+receiving the performing operations like
+
+00:43:26.720 --> 00:43:29.599
+des serialization and validation and
+
+00:43:29.599 --> 00:43:32.800
+binding etc etc. And once it has all the
+
+00:43:32.800 --> 00:43:35.119
+appropriate data it calls a particular
+
+00:43:35.119 --> 00:43:38.240
+service method we call it service
+
+00:43:38.240 --> 00:43:40.400
+because in a typical service method we
+
+00:43:40.400 --> 00:43:43.680
+might make use of one or more repository
+
+00:43:43.680 --> 00:43:46.160
+methods. So service method is basically
+
+00:43:46.160 --> 00:43:49.200
+an orchestrator for different repository
+
+00:43:49.200 --> 00:43:50.640
+methods. Now what do we mean by
+
+00:43:50.640 --> 00:43:52.800
+repository method? These are the leaf
+
+00:43:52.800 --> 00:43:56.240
+nodes in a backend function which
+
+00:43:56.240 --> 00:44:00.240
+usually do one thing and usually that is
+
+00:44:00.240 --> 00:44:04.240
+running a database query. So we might
+
+00:44:04.240 --> 00:44:07.760
+have functions like get user by id that
+
+00:44:07.760 --> 00:44:10.079
+is a repository method and a service
+
+00:44:10.079 --> 00:44:13.119
+might fetch a particular user by its ID
+
+00:44:13.119 --> 00:44:15.200
+and then it might do additional
+
+00:44:15.200 --> 00:44:18.000
+operations like it can fetch all the
+
+00:44:18.000 --> 00:44:20.480
+users posts in the same service method
+
+00:44:20.480 --> 00:44:22.319
+by calling a different repository
+
+00:44:22.319 --> 00:44:25.119
+method. So one service which returns a
+
+00:44:25.119 --> 00:44:27.839
+user and all its posts can call two
+
+00:44:27.839 --> 00:44:29.839
+repository method. That's why we have
+
+00:44:29.839 --> 00:44:32.720
+made this separation so that repository
+
+00:44:32.720 --> 00:44:36.400
+methods are unit level. We try to keep
+
+00:44:36.400 --> 00:44:40.319
+their scope limited to one single kind
+
+00:44:40.319 --> 00:44:43.599
+of database operation and we let the
+
+00:44:43.599 --> 00:44:46.800
+service the concerned service decide
+
+00:44:46.800 --> 00:44:49.200
+what repository method and how many
+
+00:44:49.200 --> 00:44:51.440
+repository method that it wants to call
+
+00:44:51.440 --> 00:44:55.839
+etc. So in this architecture that most
+
+00:44:55.839 --> 00:44:58.079
+back end apps follow when we are talking
+
+00:44:58.079 --> 00:45:00.480
+about error handling let's say in the
+
+00:45:00.480 --> 00:45:03.359
+repository layer so the route that we
+
+00:45:03.359 --> 00:45:06.400
+are talking about let's say we we have a
+
+00:45:06.400 --> 00:45:09.680
+a good readads kind of platform which is
+
+00:45:09.680 --> 00:45:12.720
+a to oversimplify it a book management
+
+00:45:12.720 --> 00:45:15.920
+book management platform and in a
+
+00:45:15.920 --> 00:45:18.800
+typical endpoint of a book management
+
+00:45:18.800 --> 00:45:22.160
+platform that we are trying to create a
+
+00:45:22.160 --> 00:45:25.119
+new book. That's what we want to do. It
+
+00:45:25.119 --> 00:45:28.160
+is a endpoint, an API endpoint. To
+
+00:45:28.160 --> 00:45:30.960
+create a new book and to create a new
+
+00:45:30.960 --> 00:45:33.920
+book, we want a couple of fields in our
+
+00:45:33.920 --> 00:45:36.640
+payload. The first thing is name. Then
+
+00:45:36.640 --> 00:45:38.720
+name of the book, which is a mandatory
+
+00:45:38.720 --> 00:45:41.040
+field that we need to insert into the
+
+00:45:41.040 --> 00:45:43.440
+database or let's say some optional
+
+00:45:43.440 --> 00:45:46.000
+field called description. So these are
+
+00:45:46.000 --> 00:45:48.160
+the two fields that we need to create a
+
+00:45:48.160 --> 00:45:50.400
+new book. So there are different types
+
+00:45:50.400 --> 00:45:52.319
+of errors that can happen in this
+
+00:45:52.319 --> 00:45:55.200
+particular API. So first thing is let's
+
+00:45:55.200 --> 00:45:57.839
+say so let's say in the entry point at
+
+00:45:57.839 --> 00:45:59.920
+this point in our handler since the
+
+00:45:59.920 --> 00:46:02.160
+handler performs operations like
+
+00:46:02.160 --> 00:46:06.160
+validation etc then validation etc and
+
+00:46:06.160 --> 00:46:08.880
+we have a business rule that the name of
+
+00:46:08.880 --> 00:46:11.920
+the book cannot exceed more than 500
+
+00:46:11.920 --> 00:46:13.599
+characters. We have this rule in our
+
+00:46:13.599 --> 00:46:17.200
+violation layer and the user has sent a
+
+00:46:17.200 --> 00:46:20.000
+new book name which is around 700
+
+00:46:20.000 --> 00:46:22.880
+characters. So the data the payload
+
+00:46:22.880 --> 00:46:26.079
+reaches our handler and in our handler
+
+00:46:26.079 --> 00:46:27.920
+when the validation fails you want to of
+
+00:46:27.920 --> 00:46:30.720
+course error out and return a meaningful
+
+00:46:30.720 --> 00:46:33.520
+error to the user. So that is one kind
+
+00:46:33.520 --> 00:46:35.920
+of error that can happen. Now going
+
+00:46:35.920 --> 00:46:38.640
+inside we let's say passed the service
+
+00:46:38.640 --> 00:46:40.400
+layer and we finally reached the
+
+00:46:40.400 --> 00:46:43.040
+repository layer and in the repository
+
+00:46:43.040 --> 00:46:45.680
+layer we have created a function a
+
+00:46:45.680 --> 00:46:48.160
+function called insert new book and in
+
+00:46:48.160 --> 00:46:50.800
+that function we are running this insert
+
+00:46:50.800 --> 00:46:53.520
+query using SQL we are using posgress
+
+00:46:53.520 --> 00:46:56.640
+imagining and we try to insert this new
+
+00:46:56.640 --> 00:47:00.240
+book but we get a database error which
+
+00:47:00.240 --> 00:47:02.880
+is a unique constraint violation error
+
+00:47:02.880 --> 00:47:05.520
+which says that a book with this
+
+00:47:05.520 --> 00:47:07.839
+particular name already exists in our
+
+00:47:07.839 --> 00:47:10.319
+table in our books table that's why this
+
+00:47:10.319 --> 00:47:12.160
+operation cannot be performed and we get
+
+00:47:12.160 --> 00:47:14.480
+a database level error so that is a
+
+00:47:14.480 --> 00:47:16.079
+different kind of error that we might
+
+00:47:16.079 --> 00:47:17.680
+get so these are the two different kinds
+
+00:47:17.680 --> 00:47:20.240
+of errors we might get in a single API
+
+00:47:20.240 --> 00:47:23.200
+endpoint but the whole point of global
+
+00:47:23.200 --> 00:47:25.760
+error handling is there are a couple of
+
+00:47:25.760 --> 00:47:28.079
+advantages to it but the pattern usually
+
+00:47:28.079 --> 00:47:31.520
+works by does not matter in what level
+
+00:47:31.520 --> 00:47:35.200
+we uh get a new error or what kind of
+
+00:47:35.200 --> 00:47:37.599
+error that is. Usually what we try to we
+
+00:47:37.599 --> 00:47:41.359
+try to bubble that error up up to our
+
+00:47:41.359 --> 00:47:44.240
+global error handler middleware. Usually
+
+00:47:44.240 --> 00:47:46.720
+we try to keep our global error handling
+
+00:47:46.720 --> 00:47:49.920
+in a middleware layer so that it has
+
+00:47:49.920 --> 00:47:52.800
+access to all the incoming requests and
+
+00:47:52.800 --> 00:47:56.240
+all the outgoing responses. So the aim
+
+00:47:56.240 --> 00:47:59.839
+is to does not matter at what layer we
+
+00:47:59.839 --> 00:48:01.839
+get a particular type of error. We try
+
+00:48:01.839 --> 00:48:05.040
+to bubble that error up. So if it is a
+
+00:48:05.040 --> 00:48:08.000
+exception handler kind of language let's
+
+00:48:08.000 --> 00:48:09.839
+say something like JavaScript or Python
+
+00:48:09.839 --> 00:48:12.880
+we just throw that error and we catch
+
+00:48:12.880 --> 00:48:14.720
+that error in our middleware in our
+
+00:48:14.720 --> 00:48:17.599
+final error handler or if it's a
+
+00:48:17.599 --> 00:48:20.240
+language like Go where we return the
+
+00:48:20.240 --> 00:48:23.200
+error then we keep returning the error
+
+00:48:23.200 --> 00:48:25.359
+from our repository to our service to
+
+00:48:25.359 --> 00:48:27.680
+our handler until it reaches our
+
+00:48:27.680 --> 00:48:30.480
+middleware layer and the plan is to from
+
+00:48:30.480 --> 00:48:32.960
+all these different places that a error
+
+00:48:32.960 --> 00:48:35.680
+can arise and an error can be thrown
+
+00:48:35.680 --> 00:48:38.720
+from for example from our repository
+
+00:48:38.720 --> 00:48:41.920
+layer we might throw database errors
+
+00:48:41.920 --> 00:48:44.640
+from our service layer we might throw
+
+00:48:44.640 --> 00:48:48.000
+our internal errors and from our handler
+
+00:48:48.000 --> 00:48:50.240
+layer we might throw validation related
+
+00:48:50.240 --> 00:48:52.319
+errors and in every single programming
+
+00:48:52.319 --> 00:48:54.880
+language we have this ability to create
+
+00:48:54.880 --> 00:48:58.880
+custom errors. So in our final global
+
+00:48:58.880 --> 00:49:01.599
+error handler middleware what we try to
+
+00:49:01.599 --> 00:49:04.000
+do we read the error and depending on
+
+00:49:04.000 --> 00:49:06.559
+what kind of error that is we perform
+
+00:49:06.559 --> 00:49:08.079
+different different kinds of operation
+
+00:49:08.079 --> 00:49:11.359
+and we return a particular kind of an
+
+00:49:11.359 --> 00:49:13.839
+error response back to the user assuming
+
+00:49:13.839 --> 00:49:16.160
+it's an userfacing backend application.
+
+00:49:16.160 --> 00:49:18.000
+For example, if it is a validation
+
+00:49:18.000 --> 00:49:20.640
+error, we return an error response back
+
+00:49:20.640 --> 00:49:22.640
+to the user with the response code of
+
+00:49:22.640 --> 00:49:25.119
+400 and whatever validation error
+
+00:49:25.119 --> 00:49:28.720
+messages they need to fix their data. So
+
+00:49:28.720 --> 00:49:32.960
+the first kind can be a 400 error. We
+
+00:49:32.960 --> 00:49:35.760
+return a new HTTP message with the
+
+00:49:35.760 --> 00:49:38.079
+response code of 400 which means bad
+
+00:49:38.079 --> 00:49:41.359
+request. And we attach all the form
+
+00:49:41.359 --> 00:49:43.280
+field related errors or any kind of
+
+00:49:43.280 --> 00:49:46.319
+business logic error etc. and we let the
+
+00:49:46.319 --> 00:49:48.960
+user fix them that came from the handler
+
+00:49:48.960 --> 00:49:50.880
+layer. Second thing, the other scenario
+
+00:49:50.880 --> 00:49:53.599
+that we talked about where the name of
+
+00:49:53.599 --> 00:49:55.839
+the book already exists in our books
+
+00:49:55.839 --> 00:49:59.520
+table that's why our database threw us a
+
+00:49:59.520 --> 00:50:02.079
+unique constraint violation error and
+
+00:50:02.079 --> 00:50:04.720
+for that in the global error handler
+
+00:50:04.720 --> 00:50:09.280
+middleware we got a new error which is a
+
+00:50:09.280 --> 00:50:12.720
+database error. Now even for a database
+
+00:50:12.720 --> 00:50:14.720
+error we'll have different different
+
+00:50:14.720 --> 00:50:16.559
+ways to deal with them and different
+
+00:50:16.559 --> 00:50:19.760
+different kinds of message formats to
+
+00:50:19.760 --> 00:50:22.160
+send to the user. For example, for this
+
+00:50:22.160 --> 00:50:24.880
+use case for a unique constraint
+
+00:50:24.880 --> 00:50:27.359
+violation kind of error the ideal
+
+00:50:27.359 --> 00:50:31.680
+response since it is an error which was
+
+00:50:31.680 --> 00:50:34.480
+thrown because of some data sent by the
+
+00:50:34.480 --> 00:50:37.520
+user. So ideally we can send something
+
+00:50:37.520 --> 00:50:41.839
+like a HTTP error with a response code
+
+00:50:41.839 --> 00:50:44.400
+of 400 which is for bad request. We are
+
+00:50:44.400 --> 00:50:46.559
+saying that this payload is a bad
+
+00:50:46.559 --> 00:50:49.440
+request and because in the message we
+
+00:50:49.440 --> 00:50:52.880
+can say that this is for the code HTTP
+
+00:50:52.880 --> 00:50:55.280
+code and in the message field in HTTP
+
+00:50:55.280 --> 00:50:57.280
+error we'll have an structure. So some
+
+00:50:57.280 --> 00:51:00.240
+of the usual fields in an HTTP error
+
+00:51:00.240 --> 00:51:03.520
+structure is a code the HTTP status code
+
+00:51:03.520 --> 00:51:06.160
+which is 400 in this case a message or
+
+00:51:06.160 --> 00:51:08.880
+any other form field related error data
+
+00:51:08.880 --> 00:51:11.520
+which we usually send in a array in an
+
+00:51:11.520 --> 00:51:13.599
+array of dictionaries or array of
+
+00:51:13.599 --> 00:51:16.319
+objects or an array of JSONs. So in the
+
+00:51:16.319 --> 00:51:18.640
+message field we can say that this this
+
+00:51:18.640 --> 00:51:22.800
+book already book already exists in our
+
+00:51:22.800 --> 00:51:26.079
+database or just book already exists and
+
+00:51:26.079 --> 00:51:29.920
+this we did for a unique constraint
+
+00:51:29.920 --> 00:51:32.640
+violation error. Same way let's say
+
+00:51:32.640 --> 00:51:35.200
+there is a different API endpoint for
+
+00:51:35.200 --> 00:51:38.160
+fetching the details of a single book.
+
+00:51:38.160 --> 00:51:41.119
+So there is a URL in the front end a
+
+00:51:41.119 --> 00:51:44.559
+user can go to this particular books and
+
+00:51:44.559 --> 00:51:48.240
+in the book 1 2 3 when this is our front
+
+00:51:48.240 --> 00:51:51.760
+end domain and when they navigate to
+
+00:51:51.760 --> 00:51:54.079
+this particular route what we want to do
+
+00:51:54.079 --> 00:51:56.000
+we in the front end we want to show the
+
+00:51:56.000 --> 00:51:58.000
+details of the book and for the front
+
+00:51:58.000 --> 00:52:00.240
+end to be able to show the details of
+
+00:52:00.240 --> 00:52:02.480
+the book it has to call an API and our
+
+00:52:02.480 --> 00:52:04.960
+back end serves that API uh in a similar
+
+00:52:04.960 --> 00:52:06.720
+route in the back end also we have this
+
+00:52:06.720 --> 00:52:08.880
+particular route And the front end makes
+
+00:52:08.880 --> 00:52:11.200
+a request to this particular route the
+
+00:52:11.200 --> 00:52:13.680
+books route with the path parameter of 1
+
+00:52:13.680 --> 00:52:15.920
+2 3. So it reaches the handler uh it
+
+00:52:15.920 --> 00:52:17.280
+goes through there is no particular
+
+00:52:17.280 --> 00:52:19.119
+validation that we want to do for this
+
+00:52:19.119 --> 00:52:21.440
+particular request since there is no
+
+00:52:21.440 --> 00:52:24.640
+body and the ID is a number and that
+
+00:52:24.640 --> 00:52:26.640
+passes the validation layer. It passes
+
+00:52:26.640 --> 00:52:29.040
+the service layer and it finally reaches
+
+00:52:29.040 --> 00:52:31.119
+the repository layer. In the repository
+
+00:52:31.119 --> 00:52:33.839
+layer what we do? We run a select query.
+
+00:52:33.839 --> 00:52:37.760
+So we do select star from books where
+
+00:52:37.760 --> 00:52:41.280
+the ID of the book is 1 2 3. Right? You
+
+00:52:41.280 --> 00:52:44.240
+can add a valid SQL query here. But for
+
+00:52:44.240 --> 00:52:45.839
+the sake of this example, this is what
+
+00:52:45.839 --> 00:52:47.839
+you want to do. You want to select a
+
+00:52:47.839 --> 00:52:49.520
+particular book from the books table
+
+00:52:49.520 --> 00:52:52.640
+whose ID is 1 2 3. Now assuming that
+
+00:52:52.640 --> 00:52:55.119
+because of some malformed link or
+
+00:52:55.119 --> 00:52:57.839
+someone trying to scam our user for any
+
+00:52:57.839 --> 00:53:00.400
+kind of reason the front end the user in
+
+00:53:00.400 --> 00:53:02.319
+the front end reach this particular
+
+00:53:02.319 --> 00:53:05.599
+route but this book with this ID does
+
+00:53:05.599 --> 00:53:08.800
+not really exist in our platform and the
+
+00:53:08.800 --> 00:53:10.319
+front end made a request with this
+
+00:53:10.319 --> 00:53:12.319
+particular ID and we reached our
+
+00:53:12.319 --> 00:53:14.800
+repository layer and we ran this
+
+00:53:14.800 --> 00:53:17.599
+particular query and because the book
+
+00:53:17.599 --> 00:53:21.839
+does not exist the database through us a
+
+00:53:21.839 --> 00:53:25.359
+no rows. So most of the drivers database
+
+00:53:25.359 --> 00:53:27.200
+drivers especially in the relational
+
+00:53:27.200 --> 00:53:29.280
+database field has this particular
+
+00:53:29.280 --> 00:53:32.000
+common error which is no rows. If for a
+
+00:53:32.000 --> 00:53:34.160
+particular SQL query especially for a
+
+00:53:34.160 --> 00:53:37.440
+select query there are no rows for those
+
+00:53:37.440 --> 00:53:40.000
+conditions the driver will throw an
+
+00:53:40.000 --> 00:53:42.240
+error right there are no rows and what
+
+00:53:42.240 --> 00:53:45.520
+we did we just bubbled it up so that our
+
+00:53:45.520 --> 00:53:47.520
+global error handler can deal with it.
+
+00:53:47.520 --> 00:53:49.920
+So that's why we reached here. So the
+
+00:53:49.920 --> 00:53:51.680
+first kind of error that we talked about
+
+00:53:51.680 --> 00:53:53.599
+that the global error handling
+
+00:53:53.599 --> 00:53:55.440
+middleware has to deal with is unique
+
+00:53:55.440 --> 00:53:58.000
+constraint violation error and same way
+
+00:53:58.000 --> 00:53:59.920
+the second kind of error that we just
+
+00:53:59.920 --> 00:54:03.119
+talked about is no rows error. So the
+
+00:54:03.119 --> 00:54:05.280
+global error handling middle sees that
+
+00:54:05.280 --> 00:54:07.359
+it is a database error and it is not a
+
+00:54:07.359 --> 00:54:09.040
+uni constraint violation error. It is a
+
+00:54:09.040 --> 00:54:12.400
+no rows returned kind of error. So for
+
+00:54:12.400 --> 00:54:15.520
+this use case the data the error
+
+00:54:15.520 --> 00:54:18.240
+handling middleware can see that it is a
+
+00:54:18.240 --> 00:54:21.280
+route where a particular resource with a
+
+00:54:21.280 --> 00:54:24.240
+particular ID was requested but the
+
+00:54:24.240 --> 00:54:27.119
+database through error response and
+
+00:54:27.119 --> 00:54:29.920
+because of this it can finally deduce
+
+00:54:29.920 --> 00:54:31.920
+that this particular resource does not
+
+00:54:31.920 --> 00:54:34.480
+really exist in our database and for
+
+00:54:34.480 --> 00:54:36.160
+that kind of scenario we have an
+
+00:54:36.160 --> 00:54:39.440
+appropriate error code which is the 404.
+
+00:54:39.440 --> 00:54:42.640
+We use the 404 response code in HTTP
+
+00:54:42.640 --> 00:54:45.440
+errors when we are trying to request a
+
+00:54:45.440 --> 00:54:47.520
+particular resource but that resource
+
+00:54:47.520 --> 00:54:50.559
+does not really exist. At this point the
+
+00:54:50.559 --> 00:54:52.880
+error handling middle finally throws an
+
+00:54:52.880 --> 00:54:56.160
+error with the code 404 and the message
+
+00:54:56.160 --> 00:54:59.040
+that the book with ID 123 does not
+
+00:54:59.040 --> 00:55:00.800
+exist. That is the second kind of
+
+00:55:00.800 --> 00:55:03.280
+database error. Another different kind
+
+00:55:03.280 --> 00:55:05.839
+of database error that comes to mind is
+
+00:55:05.839 --> 00:55:08.720
+a foreign key violation error. So let's
+
+00:55:08.720 --> 00:55:10.480
+take a scenario where we are talking
+
+00:55:10.480 --> 00:55:13.520
+about a book management platform. So in
+
+00:55:13.520 --> 00:55:15.440
+a particular endpoint we are creating a
+
+00:55:15.440 --> 00:55:19.040
+new book with a new author and for that
+
+00:55:19.040 --> 00:55:21.200
+endpoint for that API to work
+
+00:55:21.200 --> 00:55:23.280
+successfully there has to be an existing
+
+00:55:23.280 --> 00:55:26.000
+author and we have to pass the author ID
+
+00:55:26.000 --> 00:55:29.920
+in the post payload in our body. So we
+
+00:55:29.920 --> 00:55:32.559
+send a payload with the book name, the
+
+00:55:32.559 --> 00:55:34.720
+book description which is optional and
+
+00:55:34.720 --> 00:55:36.800
+an author ID. It passes our validation
+
+00:55:36.800 --> 00:55:38.640
+layer and it finally reaches our
+
+00:55:38.640 --> 00:55:40.960
+repository layer. And in our repository
+
+00:55:40.960 --> 00:55:43.680
+layer, we are inserting we are running
+
+00:55:43.680 --> 00:55:47.200
+an insert query. Insert into books name,
+
+00:55:47.200 --> 00:55:49.520
+description, author ID with values
+
+00:55:49.520 --> 00:55:52.319
+whatever the values the user has passed.
+
+00:55:52.319 --> 00:55:55.040
+But for some reason the user or the
+
+00:55:55.040 --> 00:55:57.680
+front end has passed an author ID which
+
+00:55:57.680 --> 00:55:59.680
+does not really exist in our database.
+
+00:55:59.680 --> 00:56:03.119
+And since in our database the books
+
+00:56:03.119 --> 00:56:05.839
+table for the author id field for the
+
+00:56:05.839 --> 00:56:08.960
+author ID column the constraint is it is
+
+00:56:08.960 --> 00:56:12.559
+a foreign key which references a row
+
+00:56:12.559 --> 00:56:14.799
+particular row in our authors table and
+
+00:56:14.799 --> 00:56:16.400
+since there are no authors with that
+
+00:56:16.400 --> 00:56:18.319
+particular author ID our database throw
+
+00:56:18.319 --> 00:56:20.559
+us an error. This particular query
+
+00:56:20.559 --> 00:56:22.880
+breaches the foreign key reference
+
+00:56:22.880 --> 00:56:25.280
+violation error whatever. So that can be
+
+00:56:25.280 --> 00:56:28.400
+another kind of database error that our
+
+00:56:28.400 --> 00:56:30.319
+global error handling middleware has to
+
+00:56:30.319 --> 00:56:32.480
+deal with. So for that scenario, what
+
+00:56:32.480 --> 00:56:34.720
+can we do? If you think about it, the
+
+00:56:34.720 --> 00:56:38.960
+front end passed a ID which does not
+
+00:56:38.960 --> 00:56:40.880
+exist. The resource does not exist in
+
+00:56:40.880 --> 00:56:44.480
+our database. So we can throw a 404
+
+00:56:44.480 --> 00:56:46.640
+saying that this author ID does not
+
+00:56:46.640 --> 00:56:50.400
+really exist. That's all about global
+
+00:56:50.400 --> 00:56:53.760
+error handling middle. This is a final
+
+00:56:53.760 --> 00:56:56.960
+safety net that I like to call it where
+
+00:56:56.960 --> 00:56:58.960
+we can come up with and define different
+
+00:56:58.960 --> 00:57:00.960
+different kinds of error that our
+
+00:57:00.960 --> 00:57:04.319
+platform has to face throughout its life
+
+00:57:04.319 --> 00:57:07.680
+cycle and we define all these rules
+
+00:57:07.680 --> 00:57:09.680
+about how to deal with those errors and
+
+00:57:09.680 --> 00:57:12.400
+what kind of responses to return to our
+
+00:57:12.400 --> 00:57:15.760
+users. So it has two major advantages.
+
+00:57:15.760 --> 00:57:18.640
+The first one is of course more robust
+
+00:57:18.640 --> 00:57:22.079
+and secure because it does not matter
+
+00:57:22.079 --> 00:57:25.520
+where in which layer an error occurs. We
+
+00:57:25.520 --> 00:57:28.400
+are handling it in our final gateway in
+
+00:57:28.400 --> 00:57:30.079
+our final middleware. It is considered
+
+00:57:30.079 --> 00:57:33.599
+more robust since there is no way we'll
+
+00:57:33.599 --> 00:57:36.319
+forget some kind of condition because if
+
+00:57:36.319 --> 00:57:38.640
+let's say for a unique constraint
+
+00:57:38.640 --> 00:57:40.799
+violation error if we did not have a
+
+00:57:40.799 --> 00:57:43.200
+global error handling middleware and we
+
+00:57:43.200 --> 00:57:45.280
+let the layers where the error actually
+
+00:57:45.280 --> 00:57:46.799
+occurred to send a meaningful error
+
+00:57:46.799 --> 00:57:49.119
+message to our users in that kind of
+
+00:57:49.119 --> 00:57:51.040
+scenario. Let's say in our repository
+
+00:57:51.040 --> 00:57:52.720
+layer unique constraint violation error
+
+00:57:52.720 --> 00:57:55.359
+occurs. So it is the responsibility of
+
+00:57:55.359 --> 00:57:59.520
+the repository layer to send a bad
+
+00:57:59.520 --> 00:58:02.160
+request error to our user saying that
+
+00:58:02.160 --> 00:58:03.920
+this book already exists in our
+
+00:58:03.920 --> 00:58:06.319
+database. But for a particular
+
+00:58:06.319 --> 00:58:08.559
+repository method, let's say we forgot
+
+00:58:08.559 --> 00:58:10.400
+to add that condition and the database
+
+00:58:10.400 --> 00:58:12.720
+function through an error. And since in
+
+00:58:12.720 --> 00:58:15.119
+most of the backend setups if a
+
+00:58:15.119 --> 00:58:17.680
+particular error is not appropriately
+
+00:58:17.680 --> 00:58:20.480
+handled or appropriately identified and
+
+00:58:20.480 --> 00:58:23.119
+dealt with what we do we convert that
+
+00:58:23.119 --> 00:58:25.280
+error into a 500 error which basically
+
+00:58:25.280 --> 00:58:27.359
+says that internal server error we don't
+
+00:58:27.359 --> 00:58:29.280
+really know what happened something just
+
+00:58:29.280 --> 00:58:32.079
+went wrong so try again sometimes later.
+
+00:58:32.079 --> 00:58:33.680
+So the user instead of getting a
+
+00:58:33.680 --> 00:58:35.680
+meaningful error message like the book
+
+00:58:35.680 --> 00:58:37.200
+already exists in our database it will
+
+00:58:37.200 --> 00:58:38.880
+get a 500 internal server error
+
+00:58:38.880 --> 00:58:40.400
+something went wrong. So that is the
+
+00:58:40.400 --> 00:58:42.559
+problem uh with not having a global
+
+00:58:42.559 --> 00:58:44.319
+error handler and not having all your
+
+00:58:44.319 --> 00:58:46.559
+error handling logic in a single place
+
+00:58:46.559 --> 00:58:49.040
+that sometimes we forget to add all the
+
+00:58:49.040 --> 00:58:51.520
+conditions. So in scenarios like those
+
+00:58:51.520 --> 00:58:54.240
+having a final safety net which catches
+
+00:58:54.240 --> 00:58:56.160
+all the different kinds of errors that
+
+00:58:56.160 --> 00:58:58.880
+has a possibility to arise. The second
+
+00:58:58.880 --> 00:59:00.720
+thing is connected to the same point
+
+00:59:00.720 --> 00:59:05.359
+only which is reducing redundancy. If we
+
+00:59:05.359 --> 00:59:07.359
+don't have a central point of error
+
+00:59:07.359 --> 00:59:09.920
+handling logic, then all these different
+
+00:59:09.920 --> 00:59:12.240
+kinds of error handling logic that we
+
+00:59:12.240 --> 00:59:15.440
+have in a single file or a single
+
+00:59:15.440 --> 00:59:18.319
+function, we have to spread them out in
+
+00:59:18.319 --> 00:59:21.760
+all different layers and we have to let
+
+00:59:21.760 --> 00:59:24.640
+that particular layer to handle those
+
+00:59:24.640 --> 00:59:26.880
+kinds of error. For example, let's say
+
+00:59:26.880 --> 00:59:28.640
+we discuss three different kinds of
+
+00:59:28.640 --> 00:59:31.599
+database error that might occur in a
+
+00:59:31.599 --> 00:59:34.319
+particular SQL query. So if we did not
+
+00:59:34.319 --> 00:59:36.720
+have a centralized error handling logic
+
+00:59:36.720 --> 00:59:40.079
+then for each repository method in every
+
+00:59:40.079 --> 00:59:42.480
+place where we are executing an SQL
+
+00:59:42.480 --> 00:59:44.720
+query we have to call a particular
+
+00:59:44.720 --> 00:59:46.559
+function or we have to add all these
+
+00:59:46.559 --> 00:59:48.960
+conditions that this is not a unique
+
+00:59:48.960 --> 00:59:50.640
+constant violation error. This is not a
+
+00:59:50.640 --> 00:59:52.720
+foreign key violation error etc. And if
+
+00:59:52.720 --> 00:59:54.799
+it is that error then deal with it that
+
+00:59:54.799 --> 00:59:58.079
+way. So that significantly increases the
+
+00:59:58.079 --> 01:00:01.200
+redundancy of our code and it is also
+
+01:00:01.200 --> 01:00:04.079
+prone to more bugs. Those are the two
+
+01:00:04.079 --> 01:00:06.880
+major advantages of having a global
+
+01:00:06.880 --> 01:00:09.680
+error handling logic in a single place.
+
+01:00:09.680 --> 01:00:11.040
+Since we are talking about error
+
+01:00:11.040 --> 01:00:14.079
+handling, the last two things that I
+
+01:00:14.079 --> 01:00:16.880
+want to bring up is which is mostly
+
+01:00:16.880 --> 01:00:19.920
+related to the security aspect of error
+
+01:00:19.920 --> 01:00:22.079
+handling. So first thing that you have
+
+01:00:22.079 --> 01:00:24.240
+to keep in mind is you have to be very
+
+01:00:24.240 --> 01:00:26.240
+mindful about what kind of error
+
+01:00:26.240 --> 01:00:29.359
+messages that you are exposing to your
+
+01:00:29.359 --> 01:00:32.480
+users to your consumers. What kind of
+
+01:00:32.480 --> 01:00:35.440
+details are leaving your backend app
+
+01:00:35.440 --> 01:00:38.000
+which might compromise the security of
+
+01:00:38.000 --> 01:00:40.720
+your application which might expose
+
+01:00:40.720 --> 01:00:42.720
+information about some of your users
+
+01:00:42.720 --> 01:00:45.520
+which can fall into wrong hands and they
+
+01:00:45.520 --> 01:00:47.760
+can perform or compromise the security
+
+01:00:47.760 --> 01:00:50.000
+of your users which are equally bad.
+
+01:00:50.000 --> 01:00:51.599
+Whether it is compromising the security
+
+01:00:51.599 --> 01:00:53.680
+of your platform or compromising the
+
+01:00:53.680 --> 01:00:55.599
+security of your users, it is equally
+
+01:00:55.599 --> 01:00:57.680
+bad. In fact, compromising the security
+
+01:00:57.680 --> 01:01:00.799
+of your users is worse than your
+
+01:01:00.799 --> 01:01:02.720
+platform because that harms your
+
+01:01:02.720 --> 01:01:04.880
+goodwill, your trust in the market,
+
+01:01:04.880 --> 01:01:08.880
+etc., etc. Now, it can happen in a
+
+01:01:08.880 --> 01:01:11.280
+couple of places. The first one is you
+
+01:01:11.280 --> 01:01:13.920
+have to make sure that whatever default
+
+01:01:13.920 --> 01:01:15.680
+error handling mechanism in your back
+
+01:01:15.680 --> 01:01:17.920
+end is whether it is in the global error
+
+01:01:17.920 --> 01:01:20.000
+handler or whatever place you are
+
+01:01:20.000 --> 01:01:22.160
+keeping it in it is not leaking any kind
+
+01:01:22.160 --> 01:01:24.720
+of internal details back to the
+
+01:01:24.720 --> 01:01:28.000
+consumer. For example, let's say you
+
+01:01:28.000 --> 01:01:30.240
+your database threw some kind of unique
+
+01:01:30.240 --> 01:01:32.559
+constraint violation error or some kind
+
+01:01:32.559 --> 01:01:35.280
+of database error which has some details
+
+01:01:35.280 --> 01:01:39.280
+about the table names or the indexes or
+
+01:01:39.280 --> 01:01:41.599
+the constraint etc etc the internal
+
+01:01:41.599 --> 01:01:44.079
+details of your database. So in your
+
+01:01:44.079 --> 01:01:46.400
+global error handling middleware, if
+
+01:01:46.400 --> 01:01:48.559
+you're just taking whatever error that
+
+01:01:48.559 --> 01:01:50.799
+has bubbled up from your lower layers,
+
+01:01:50.799 --> 01:01:52.000
+for example, in this case, the
+
+01:01:52.000 --> 01:01:54.559
+repository layer and you're sending that
+
+01:01:54.559 --> 01:01:56.799
+message back to the user in the message
+
+01:01:56.799 --> 01:01:59.440
+field of your error structure, then that
+
+01:01:59.440 --> 01:02:01.520
+can cause severe damage to your
+
+01:02:01.520 --> 01:02:04.079
+platform. Because for advanced users,
+
+01:02:04.079 --> 01:02:06.240
+for malicious users, they can take
+
+01:02:06.240 --> 01:02:08.640
+details like your table names, your
+
+01:02:08.640 --> 01:02:10.880
+constraint names, etc., etc. from your
+
+01:02:10.880 --> 01:02:13.119
+database internal details and they can
+
+01:02:13.119 --> 01:02:15.920
+try more advanced attacks, more advanced
+
+01:02:15.920 --> 01:02:18.400
+forms of SQL injection. They can just
+
+01:02:18.400 --> 01:02:21.119
+make your platform a target and they can
+
+01:02:21.119 --> 01:02:22.799
+actively come up with more and more
+
+01:02:22.799 --> 01:02:26.160
+strategies to bypass your security and
+
+01:02:26.160 --> 01:02:28.480
+it will be harder for you to prevent
+
+01:02:28.480 --> 01:02:30.880
+those kinds of attacks. So that is the
+
+01:02:30.880 --> 01:02:34.000
+reason in all the error messages try to
+
+01:02:34.000 --> 01:02:36.720
+have as much control as you can over the
+
+01:02:36.720 --> 01:02:39.760
+messages. So try to understand what kind
+
+01:02:39.760 --> 01:02:42.160
+of error is being thrown from whatever
+
+01:02:42.160 --> 01:02:44.480
+layer it is being thrown from and
+
+01:02:44.480 --> 01:02:48.000
+generate a message which is meant for a
+
+01:02:48.000 --> 01:02:50.559
+user. For example, as I talked about in
+
+01:02:50.559 --> 01:02:52.319
+your default error handling logic
+
+01:02:52.319 --> 01:02:54.880
+instead of throwing a 500 and attaching
+
+01:02:54.880 --> 01:02:56.720
+whatever message that bubbles up from
+
+01:02:56.720 --> 01:02:59.760
+your lower layers add 500 and in the
+
+01:02:59.760 --> 01:03:01.599
+message just say something went wrong.
+
+01:03:01.599 --> 01:03:04.960
+Since if you have reached 500 which is a
+
+01:03:04.960 --> 01:03:07.440
+default error handling mechanism which
+
+01:03:07.440 --> 01:03:09.440
+means that in the previously you have
+
+01:03:09.440 --> 01:03:10.880
+tried to check whether it is a
+
+01:03:10.880 --> 01:03:12.240
+validation layer whether it is a
+
+01:03:12.240 --> 01:03:13.839
+uniconent validation error whether it is
+
+01:03:13.839 --> 01:03:16.400
+a business error etc etc you have
+
+01:03:16.400 --> 01:03:18.160
+checked all the different kinds of
+
+01:03:18.160 --> 01:03:20.000
+errors and finally you have reached this
+
+01:03:20.000 --> 01:03:21.920
+stage where you don't really know what
+
+01:03:21.920 --> 01:03:25.200
+kind of error that is. So for that kind
+
+01:03:25.200 --> 01:03:27.280
+of situation you don't really want your
+
+01:03:27.280 --> 01:03:29.839
+user to know what kind of error was
+
+01:03:29.839 --> 01:03:32.240
+thrown. So it most probably has some
+
+01:03:32.240 --> 01:03:33.839
+kind of internal details in the error
+
+01:03:33.839 --> 01:03:36.640
+message and that is why in the default
+
+01:03:36.640 --> 01:03:38.640
+error handling logic you always want to
+
+01:03:38.640 --> 01:03:40.960
+have a generic message something like
+
+01:03:40.960 --> 01:03:44.559
+something went wrong or the default
+
+01:03:44.559 --> 01:03:47.119
+error message in most library which is
+
+01:03:47.119 --> 01:03:50.880
+internal server error that is one aspect
+
+01:03:50.880 --> 01:03:53.520
+the second aspect is let's say we are
+
+01:03:53.520 --> 01:03:55.760
+dealing with a authentication or
+
+01:03:55.760 --> 01:03:58.240
+authorization module let's say it is a
+
+01:03:58.240 --> 01:04:00.000
+login endpoint you are expecting
+
+01:04:00.000 --> 01:04:02.480
+expecting an email and password and
+
+01:04:02.480 --> 01:04:04.240
+after you get the email and password
+
+01:04:04.240 --> 01:04:06.799
+from the post request body you'll take
+
+01:04:06.799 --> 01:04:08.720
+that you'll check from the email whether
+
+01:04:08.720 --> 01:04:10.960
+a user exists or not if the user does
+
+01:04:10.960 --> 01:04:13.839
+not exist you'll send an error and then
+
+01:04:13.839 --> 01:04:16.559
+if the user exists you proceed you check
+
+01:04:16.559 --> 01:04:18.079
+whether the password is correct or not
+
+01:04:18.079 --> 01:04:19.440
+if the password is correct you'll throw
+
+01:04:19.440 --> 01:04:21.280
+an error etc etc that's what comes to
+
+01:04:21.280 --> 01:04:24.400
+our mind when we think about a login
+
+01:04:24.400 --> 01:04:28.160
+endpoint but here also when we are
+
+01:04:28.160 --> 01:04:29.920
+talking about error handling Something
+
+01:04:29.920 --> 01:04:31.599
+that you have to keep in mind is
+
+01:04:31.599 --> 01:04:33.200
+authentication is one of the most
+
+01:04:33.200 --> 01:04:35.920
+targeted modules in most of the apps
+
+01:04:35.920 --> 01:04:38.640
+that attackers malicious users usually
+
+01:04:38.640 --> 01:04:41.920
+like to target. So in this case you have
+
+01:04:41.920 --> 01:04:43.520
+to follow some of the security
+
+01:04:43.520 --> 01:04:46.240
+practices. This particular resource
+
+01:04:46.240 --> 01:04:48.880
+which is called OAS cheat sheet. This
+
+01:04:48.880 --> 01:04:51.839
+resource has good practices and advices
+
+01:04:51.839 --> 01:04:54.400
+for a lot of different kinds of
+
+01:04:54.400 --> 01:04:56.720
+workflows. For example, authentication,
+
+01:04:56.720 --> 01:04:58.400
+you'll get these different different
+
+01:04:58.400 --> 01:05:00.079
+advices that don't do this, don't do
+
+01:05:00.079 --> 01:05:02.160
+this, this will compromise your platform
+
+01:05:02.160 --> 01:05:03.680
+in this way, this will compromise your
+
+01:05:03.680 --> 01:05:05.839
+users in this way, etc. So, you can
+
+01:05:05.839 --> 01:05:08.160
+follow some of the security practices
+
+01:05:08.160 --> 01:05:10.240
+whatever is relevant to your use case
+
+01:05:10.240 --> 01:05:13.200
+from a a resource like this. But uh the
+
+01:05:13.200 --> 01:05:14.960
+whole idea is let's say we are talking
+
+01:05:14.960 --> 01:05:17.119
+about a sign-in endpoint or a login
+
+01:05:17.119 --> 01:05:19.760
+endpoint and in the first step you took
+
+01:05:19.760 --> 01:05:22.160
+the email which was provided in the body
+
+01:05:22.160 --> 01:05:24.720
+and you checked that whether a user with
+
+01:05:24.720 --> 01:05:27.599
+this particular email exists or not. So
+
+01:05:27.599 --> 01:05:29.920
+if the user does not exist with that
+
+01:05:29.920 --> 01:05:32.400
+email instead of saying a user with this
+
+01:05:32.400 --> 01:05:35.200
+email does not exist you should return
+
+01:05:35.200 --> 01:05:37.039
+an error response which says that
+
+01:05:37.039 --> 01:05:39.440
+invalid username or password invalid
+
+01:05:39.440 --> 01:05:42.640
+email or password so that we can avoid
+
+01:05:42.640 --> 01:05:44.960
+scenarios scenarios like let's say you
+
+01:05:44.960 --> 01:05:46.880
+have a malicious user who is trying to
+
+01:05:46.880 --> 01:05:49.760
+bypass some of the accounts of our legit
+
+01:05:49.760 --> 01:05:53.119
+users or harmless users. So what
+
+01:05:53.119 --> 01:05:55.200
+strategy they are trying to come up
+
+01:05:55.200 --> 01:05:57.520
+with? So they are trying different
+
+01:05:57.520 --> 01:05:59.760
+different email addresses and with
+
+01:05:59.760 --> 01:06:03.680
+various passwords. If you are returning
+
+01:06:03.680 --> 01:06:07.119
+very detailed error messages like a user
+
+01:06:07.119 --> 01:06:09.920
+with this email does not exist or your
+
+01:06:09.920 --> 01:06:12.240
+password is incorrect then what they can
+
+01:06:12.240 --> 01:06:14.720
+do they can implement a step-by-step
+
+01:06:14.720 --> 01:06:16.880
+approach for this attack. And what they
+
+01:06:16.880 --> 01:06:19.520
+can do first they will try different
+
+01:06:19.520 --> 01:06:21.920
+different emails with a single password
+
+01:06:21.920 --> 01:06:24.640
+and for each email they'll keep getting
+
+01:06:24.640 --> 01:06:26.640
+this message that a user with this email
+
+01:06:26.640 --> 01:06:28.319
+does not exist a user with this email
+
+01:06:28.319 --> 01:06:31.200
+does not exist and finally when they hit
+
+01:06:31.200 --> 01:06:34.880
+an email for which a user exists since
+
+01:06:34.880 --> 01:06:38.079
+we are naively returning error messages
+
+01:06:38.079 --> 01:06:39.760
+they will get an error message saying
+
+01:06:39.760 --> 01:06:42.000
+that your password is incorrect since
+
+01:06:42.000 --> 01:06:45.839
+they are able to find an email for which
+
+01:06:45.839 --> 01:06:48.640
+a user already exists in our platform.
+
+01:06:48.640 --> 01:06:50.000
+Now they are getting an error message
+
+01:06:50.000 --> 01:06:52.480
+which says that your password is
+
+01:06:52.480 --> 01:06:55.760
+incorrect and now they have an email
+
+01:06:55.760 --> 01:06:57.760
+which they know that a particular user
+
+01:06:57.760 --> 01:07:00.400
+exist with this email. Now they can try
+
+01:07:00.400 --> 01:07:02.559
+different different passwords uh common
+
+01:07:02.559 --> 01:07:05.839
+passwords which have better chances of
+
+01:07:05.839 --> 01:07:09.359
+getting a hit and with that they are
+
+01:07:09.359 --> 01:07:11.119
+able to compromise the security of our
+
+01:07:11.119 --> 01:07:14.160
+platform. So just using error messages
+
+01:07:14.160 --> 01:07:16.960
+just using the weakness in our error
+
+01:07:16.960 --> 01:07:19.200
+handling mechanism attackers malicious
+
+01:07:19.200 --> 01:07:22.000
+users can compromise our security and
+
+01:07:22.000 --> 01:07:24.160
+the security of our users. So that is
+
+01:07:24.160 --> 01:07:26.160
+the reason try to follow security best
+
+01:07:26.160 --> 01:07:27.680
+practices when it comes to error
+
+01:07:27.680 --> 01:07:30.000
+messages. And the second thing which
+
+01:07:30.000 --> 01:07:32.000
+comes to mind is especially in the
+
+01:07:32.000 --> 01:07:35.119
+aspect of security is logs. On a very
+
+01:07:35.119 --> 01:07:38.400
+high level, the idea is try to not
+
+01:07:38.400 --> 01:07:41.839
+expose the sensitive information like
+
+01:07:41.839 --> 01:07:44.960
+user's email, users passwords, their API
+
+01:07:44.960 --> 01:07:48.079
+keys or their credit card numbers, etc.,
+
+01:07:48.079 --> 01:07:51.760
+etc. in your logs, logs which you think
+
+01:07:51.760 --> 01:07:54.240
+are limited to your own servers, your
+
+01:07:54.240 --> 01:07:55.839
+own infrastructure, which are not
+
+01:07:55.839 --> 01:07:59.440
+getting leaked to any kind of external
+
+01:07:59.440 --> 01:08:02.400
+malicious user. But that's not how it
+
+01:08:02.400 --> 01:08:05.119
+always works. In most of the major data
+
+01:08:05.119 --> 01:08:07.359
+breaches, what happens since major
+
+01:08:07.359 --> 01:08:09.520
+companies use external services,
+
+01:08:09.520 --> 01:08:11.599
+multiple services to manage their logs
+
+01:08:11.599 --> 01:08:14.079
+because for a particular company which
+
+01:08:14.079 --> 01:08:16.640
+has a fair amount of user traffic, they
+
+01:08:16.640 --> 01:08:19.600
+generate hundreds of GBs of logs every
+
+01:08:19.600 --> 01:08:21.279
+day, right? And they have to use
+
+01:08:21.279 --> 01:08:23.440
+multiple services, storage services,
+
+01:08:23.440 --> 01:08:25.199
+analysis services, observability
+
+01:08:25.199 --> 01:08:27.120
+services, different kinds of services to
+
+01:08:27.120 --> 01:08:29.920
+manage their logs efficiently. So what
+
+01:08:29.920 --> 01:08:32.319
+happens in these major data breaches the
+
+01:08:32.319 --> 01:08:35.279
+company's logs gets leaked and from
+
+01:08:35.279 --> 01:08:37.520
+these logs if they are not following
+
+01:08:37.520 --> 01:08:39.920
+best security practices like not logging
+
+01:08:39.920 --> 01:08:41.600
+users credit card numbers not logging
+
+01:08:41.600 --> 01:08:44.239
+users emails not logging users passwords
+
+01:08:44.239 --> 01:08:47.839
+API keys etc etc that detail gets leaked
+
+01:08:47.839 --> 01:08:50.159
+and hundreds of malicious users have
+
+01:08:50.159 --> 01:08:52.319
+access to them in case of errors let's
+
+01:08:52.319 --> 01:08:54.000
+say authentication error occurs you
+
+01:08:54.000 --> 01:08:56.560
+should not log any sensitive information
+
+01:08:56.560 --> 01:08:59.199
+about the user always log user's ID ID
+
+01:08:59.199 --> 01:09:01.600
+instead of their email and only
+
+01:09:01.600 --> 01:09:03.600
+correlation ID so that you have enough
+
+01:09:03.600 --> 01:09:05.920
+context. That's pretty much all I have
+
+01:09:05.920 --> 01:09:08.560
+to say about error handling and creating
+
+01:09:08.560 --> 01:09:10.799
+fall tolerant systems. This is mostly
+
+01:09:10.799 --> 01:09:13.679
+theory just a couple of ways of looking
+
+01:09:13.679 --> 01:09:17.359
+at systems and making the systems more
+
+01:09:17.359 --> 01:09:20.640
+robust and keeping our mind open for
+
+01:09:20.640 --> 01:09:22.640
+different kinds of errors and different
+
+01:09:22.640 --> 01:09:26.640
+kinds of error handling mechanisms.

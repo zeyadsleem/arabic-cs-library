@@ -1,0 +1,3673 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:02.639
+In this video, we are going to talk
+
+00:00:02.639 --> 00:00:05.600
+about background jobs or background
+
+00:00:05.600 --> 00:00:09.120
+tasks. If you are a back-end developer,
+
+00:00:09.120 --> 00:00:11.840
+understanding background jobs is very
+
+00:00:11.840 --> 00:00:14.839
+important so that you can build scalable
+
+00:00:14.839 --> 00:00:17.680
+and responsive applications or
+
+00:00:17.680 --> 00:00:20.640
+responsive backends. So what exactly is
+
+00:00:20.640 --> 00:00:22.880
+a background task and why should you
+
+00:00:22.880 --> 00:00:25.439
+really care? So a background task is
+
+00:00:25.439 --> 00:00:28.720
+basically any piece of code that runs
+
+00:00:28.720 --> 00:00:32.480
+outside of the request response life
+
+00:00:32.480 --> 00:00:35.200
+cycle, right? This is our request, this
+
+00:00:35.200 --> 00:00:39.120
+is our response and this is our client.
+
+00:00:39.120 --> 00:00:42.079
+This is our server, right? any piece of
+
+00:00:42.079 --> 00:00:45.200
+code or any logic, any workflow which
+
+00:00:45.200 --> 00:00:48.640
+runs outside of this whole interaction,
+
+00:00:48.640 --> 00:00:50.800
+this whole client server interaction or
+
+00:00:50.800 --> 00:00:55.039
+the request response life cycle that we
+
+00:00:55.039 --> 00:00:57.840
+call as background job or a background
+
+00:00:57.840 --> 00:01:01.199
+task. Which means that whatever that you
+
+00:01:01.199 --> 00:01:03.840
+are doing here outside of the request
+
+00:01:03.840 --> 00:01:07.520
+response life cycle, this does not need
+
+00:01:07.520 --> 00:01:10.000
+to happen immediately, right? This is
+
+00:01:10.000 --> 00:01:14.400
+not a missionritical task that needs to
+
+00:01:14.400 --> 00:01:16.720
+be responded immediately after calling
+
+00:01:16.720 --> 00:01:19.360
+it. This is not synchronous and that is
+
+00:01:19.360 --> 00:01:21.840
+the reason we can offload it to a
+
+00:01:21.840 --> 00:01:25.040
+separate process and finish however we
+
+00:01:25.040 --> 00:01:27.439
+have programmed it to finish. Right?
+
+00:01:27.439 --> 00:01:30.400
+However we have programmed it to respond
+
+00:01:30.400 --> 00:01:32.880
+to whatever client or to whatever
+
+00:01:32.880 --> 00:01:35.680
+separate process. Why exactly do we need
+
+00:01:35.680 --> 00:01:39.280
+them? Right? So let's take an example.
+
+00:01:39.280 --> 00:01:41.600
+Let's say you have an user and you have
+
+00:01:41.600 --> 00:01:44.320
+a platform some kind of SAS platform.
+
+00:01:44.320 --> 00:01:46.479
+The user comes to your platform and they
+
+00:01:46.479 --> 00:01:48.960
+sign up. They sign up to your platform
+
+00:01:48.960 --> 00:01:51.280
+which means they type their email, they
+
+00:01:51.280 --> 00:01:53.439
+type their name, they type their
+
+00:01:53.439 --> 00:01:56.320
+password etc. and they make a request
+
+00:01:56.320 --> 00:02:00.240
+and that request is made by your front
+
+00:02:00.240 --> 00:02:02.960
+end whichever UI is represented to the
+
+00:02:02.960 --> 00:02:06.159
+user and your front end makes a request
+
+00:02:06.159 --> 00:02:09.679
+or an API call to your server to your
+
+00:02:09.679 --> 00:02:12.879
+back end and your server does whatever
+
+00:02:12.879 --> 00:02:15.360
+processing whatever validation etc it
+
+00:02:15.360 --> 00:02:18.720
+needs to do for the email for the
+
+00:02:18.720 --> 00:02:20.319
+password for the length of the password
+
+00:02:20.319 --> 00:02:22.720
+for the complexity of the password etc
+
+00:02:22.720 --> 00:02:25.440
+and after that is successful. What it
+
+00:02:25.440 --> 00:02:28.480
+needs to do? It needs to send an email
+
+00:02:28.480 --> 00:02:33.280
+to that user to this user. So that if
+
+00:02:33.280 --> 00:02:35.280
+you have ever signed up to different
+
+00:02:35.280 --> 00:02:37.840
+platforms, you must have noticed this
+
+00:02:37.840 --> 00:02:39.760
+workflow that whenever you sign up to
+
+00:02:39.760 --> 00:02:42.239
+their platform, you give them your
+
+00:02:42.239 --> 00:02:46.720
+email, you give them a password and they
+
+00:02:46.720 --> 00:02:49.680
+send a verification email to your
+
+00:02:49.680 --> 00:02:52.640
+provided email so that they can verify
+
+00:02:52.640 --> 00:02:54.640
+that whatever email that you have
+
+00:02:54.640 --> 00:02:57.519
+provided that actually belongs to you
+
+00:02:57.519 --> 00:02:59.599
+and you're not providing any random
+
+00:02:59.599 --> 00:03:02.080
+email that you don't actually own,
+
+00:03:02.080 --> 00:03:05.040
+right? That is one of the ways to verify
+
+00:03:05.040 --> 00:03:07.760
+that you own the email. What they do,
+
+00:03:07.760 --> 00:03:10.360
+they send a verification email which
+
+00:03:10.360 --> 00:03:13.440
+contains either a link which you can
+
+00:03:13.440 --> 00:03:16.720
+click on and that redirects you to the
+
+00:03:16.720 --> 00:03:19.920
+front end and it asks you to provide a
+
+00:03:19.920 --> 00:03:22.440
+new password etc etc or it can also
+
+00:03:22.440 --> 00:03:26.480
+provide you a code right a sixdigit code
+
+00:03:26.480 --> 00:03:30.000
+or 8digit code that you need to type
+
+00:03:30.000 --> 00:03:33.200
+into the front-end interface right some
+
+00:03:33.200 --> 00:03:35.440
+kind of one-time password so this is how
+
+00:03:35.440 --> 00:03:37.040
+the workflow
+
+00:03:37.040 --> 00:03:39.360
+looks like and when you sign up to a new
+
+00:03:39.360 --> 00:03:41.760
+platform. Now the point to focus here is
+
+00:03:41.760 --> 00:03:44.319
+the user comes to your platform they
+
+00:03:44.319 --> 00:03:46.319
+type their email they type their name
+
+00:03:46.319 --> 00:03:48.640
+the username whatever and they click on
+
+00:03:48.640 --> 00:03:50.720
+sign up and your front end makes a
+
+00:03:50.720 --> 00:03:53.519
+request an API call to your back end and
+
+00:03:53.519 --> 00:03:55.120
+your back end does whatever the initial
+
+00:03:55.120 --> 00:03:57.280
+processing it needs to do and then it
+
+00:03:57.280 --> 00:04:01.439
+sends an email to the user. Now this is
+
+00:04:01.439 --> 00:04:04.879
+the task that we want to focus here the
+
+00:04:04.879 --> 00:04:07.760
+sending the email to the user and this
+
+00:04:07.760 --> 00:04:11.519
+is one of the examples of a workflow or
+
+00:04:11.519 --> 00:04:14.879
+a task that we usually offload to
+
+00:04:14.879 --> 00:04:17.199
+background processes and the reason
+
+00:04:17.199 --> 00:04:20.000
+being when you want to send an email to
+
+00:04:20.000 --> 00:04:24.320
+user what actually happens is you are
+
+00:04:24.320 --> 00:04:27.960
+subscribed or you are using some
+
+00:04:27.960 --> 00:04:30.639
+third-party application right? Some
+
+00:04:30.639 --> 00:04:33.919
+third party platform to send your email,
+
+00:04:33.919 --> 00:04:37.120
+some email provider, right? It can be a
+
+00:04:37.120 --> 00:04:39.280
+provider, some modern providers like
+
+00:04:39.280 --> 00:04:41.680
+resend, bravo. There are a lot of email
+
+00:04:41.680 --> 00:04:45.759
+providers that we use and how it
+
+00:04:45.759 --> 00:04:49.360
+actually works is you construct whatever
+
+00:04:49.360 --> 00:04:52.160
+the content of your email is. Uh let's
+
+00:04:52.160 --> 00:04:56.240
+say you have an HTML template that you
+
+00:04:56.240 --> 00:04:59.360
+want to send to the user and you fill
+
+00:04:59.360 --> 00:05:01.520
+the template with whatever code or
+
+00:05:01.520 --> 00:05:03.840
+whatever link that you want to send to
+
+00:05:03.840 --> 00:05:07.280
+actually verify the email and you take
+
+00:05:07.280 --> 00:05:10.560
+that HTML template and you provide what
+
+00:05:10.560 --> 00:05:12.320
+is the email address that you want to
+
+00:05:12.320 --> 00:05:14.080
+send to. This is the email address of
+
+00:05:14.080 --> 00:05:15.720
+the user
+
+00:05:15.720 --> 00:05:19.039
+and you provide the subject you provide
+
+00:05:19.039 --> 00:05:22.000
+which email that you want to send from
+
+00:05:22.000 --> 00:05:23.840
+etc etc right whatever the default
+
+00:05:23.840 --> 00:05:26.160
+parameters is for sending an email
+
+00:05:26.160 --> 00:05:28.400
+through an email provider to an SMTP
+
+00:05:28.400 --> 00:05:32.160
+provider and you make an API call to a
+
+00:05:32.160 --> 00:05:35.520
+different service your back end makes an
+
+00:05:35.520 --> 00:05:38.400
+another API call to the server of
+
+00:05:38.400 --> 00:05:40.080
+whatever email provider that you're
+
+00:05:40.080 --> 00:05:43.600
+using recent mail gun etc etc Now that
+
+00:05:43.600 --> 00:05:45.919
+server processes your email. It checks
+
+00:05:45.919 --> 00:05:48.000
+whatever it needs to check whether you
+
+00:05:48.000 --> 00:05:50.160
+own this email, whether you have the
+
+00:05:50.160 --> 00:05:52.880
+correct API key, etc., etc. And if
+
+00:05:52.880 --> 00:05:55.039
+everything is successful, it sends the
+
+00:05:55.039 --> 00:05:57.520
+email. However, that server has
+
+00:05:57.520 --> 00:06:00.240
+configured to send emails and it sends
+
+00:06:00.240 --> 00:06:03.360
+the response back to your server that
+
+00:06:03.360 --> 00:06:05.039
+whether the email sending was successful
+
+00:06:05.039 --> 00:06:07.680
+or not or whether it was a failure or
+
+00:06:07.680 --> 00:06:10.960
+not, etc., etc. Now the reason we want
+
+00:06:10.960 --> 00:06:13.280
+to offload this to a background task
+
+00:06:13.280 --> 00:06:16.000
+offloading this particular interaction
+
+00:06:16.000 --> 00:06:18.720
+you your back end calling another back
+
+00:06:18.720 --> 00:06:20.880
+end or another server for sending the
+
+00:06:20.880 --> 00:06:24.160
+email is because this server may not be
+
+00:06:24.160 --> 00:06:28.319
+as responsive as our own server right
+
+00:06:28.319 --> 00:06:31.560
+because we don't have control over other
+
+00:06:31.560 --> 00:06:35.440
+servers and for some reason for some
+
+00:06:35.440 --> 00:06:37.600
+kind of traffic spike or some kind of
+
+00:06:37.600 --> 00:06:40.240
+service downtime etc. There can be a lot
+
+00:06:40.240 --> 00:06:43.360
+of reasons. So for some reason let's say
+
+00:06:43.360 --> 00:06:46.400
+this service is down and assuming we
+
+00:06:46.400 --> 00:06:49.039
+were not doing this whole email sending
+
+00:06:49.039 --> 00:06:50.800
+workflow in a background job. We were
+
+00:06:50.800 --> 00:06:53.680
+doing it synchronously. What happens?
+
+00:06:53.680 --> 00:06:56.000
+Your server server does all the
+
+00:06:56.000 --> 00:06:58.240
+processing. It makes the database calls.
+
+00:06:58.240 --> 00:07:01.120
+It stores the initial data of the user
+
+00:07:01.120 --> 00:07:03.759
+in the database and it creates a
+
+00:07:03.759 --> 00:07:06.880
+verification code etc etc and it calls
+
+00:07:06.880 --> 00:07:11.280
+this API and this API call fails. So
+
+00:07:11.280 --> 00:07:15.360
+there can be multiple parts here. One is
+
+00:07:15.360 --> 00:07:18.599
+if you are not properly handling the
+
+00:07:18.599 --> 00:07:23.520
+error of this API failing and because of
+
+00:07:23.520 --> 00:07:26.800
+that what happens this API call this
+
+00:07:26.800 --> 00:07:30.160
+whole the user signing up this API call
+
+00:07:30.160 --> 00:07:33.199
+this also fails if you don't have proper
+
+00:07:33.199 --> 00:07:35.919
+error handling for this API right the
+
+00:07:35.919 --> 00:07:38.240
+email sending it this API and that gives
+
+00:07:38.240 --> 00:07:41.120
+a very bad user experience if your
+
+00:07:41.120 --> 00:07:43.840
+signup API fails itself now the second
+
+00:07:43.840 --> 00:07:46.479
+thing is let's say you have proper error
+
+00:07:46.479 --> 00:07:49.680
+handling in place and if you do have
+
+00:07:49.680 --> 00:07:52.160
+that then only this interaction fails
+
+00:07:52.160 --> 00:07:56.360
+right the signup API itself works
+
+00:07:56.360 --> 00:08:00.639
+properly but this interaction fails and
+
+00:08:00.639 --> 00:08:02.720
+even in that case the signup is
+
+00:08:02.720 --> 00:08:04.960
+successful and in the front end you are
+
+00:08:04.960 --> 00:08:07.120
+showing that we have sent you a
+
+00:08:07.120 --> 00:08:09.840
+verification email and you can use that
+
+00:08:09.840 --> 00:08:14.400
+to verify your account right but Since
+
+00:08:14.400 --> 00:08:18.080
+this never actually succeeded and you
+
+00:08:18.080 --> 00:08:20.639
+told the user that we have already sent
+
+00:08:20.639 --> 00:08:23.680
+the email. So that again gives a very
+
+00:08:23.680 --> 00:08:25.840
+bad user experience. Now what they have
+
+00:08:25.840 --> 00:08:27.599
+to do they have to come again to the
+
+00:08:27.599 --> 00:08:30.160
+platform and they have to if you have
+
+00:08:30.160 --> 00:08:31.919
+the functionality. they can click on
+
+00:08:31.919 --> 00:08:34.800
+resend email and again if the recend
+
+00:08:34.800 --> 00:08:37.440
+email resend email now that is a
+
+00:08:37.440 --> 00:08:40.080
+different API call and by then if the
+
+00:08:40.080 --> 00:08:42.800
+service is up then all good you can
+
+00:08:42.800 --> 00:08:44.959
+resend the email and they can verify the
+
+00:08:44.959 --> 00:08:48.399
+account and if the service is still down
+
+00:08:48.399 --> 00:08:51.760
+then again this part of the API is
+
+00:08:51.760 --> 00:08:54.000
+failed and you show the user that we
+
+00:08:54.000 --> 00:08:57.279
+have sent you an email again right and
+
+00:08:57.279 --> 00:08:59.040
+etc etc you can imagine how that
+
+00:08:59.040 --> 00:09:00.959
+experience goes
+
+00:09:00.959 --> 00:09:05.480
+So that's how it works in a synchronous
+
+00:09:05.480 --> 00:09:08.880
+workflow when you do all the processing
+
+00:09:08.880 --> 00:09:11.680
+in the same process that your API is
+
+00:09:11.680 --> 00:09:13.920
+working in in the same request response
+
+00:09:13.920 --> 00:09:17.120
+life cycle. Now imagining let's say
+
+00:09:17.120 --> 00:09:19.040
+let's go to a different diagram we have
+
+00:09:19.040 --> 00:09:21.519
+a user they come to your front-end
+
+00:09:21.519 --> 00:09:24.000
+platform they type their name type their
+
+00:09:24.000 --> 00:09:25.839
+email and your front end platform makes
+
+00:09:25.839 --> 00:09:29.600
+that request to your server right now
+
+00:09:29.600 --> 00:09:31.279
+the server does the all the initial
+
+00:09:31.279 --> 00:09:34.320
+processing then what it does at last
+
+00:09:34.320 --> 00:09:37.360
+after doing all the processing etc
+
+00:09:37.360 --> 00:09:39.440
+generating the verification code
+
+00:09:39.440 --> 00:09:41.839
+constructing the email instead of
+
+00:09:41.839 --> 00:09:43.920
+sending the email or instead of calling
+
+00:09:43.920 --> 00:09:45.040
+the API
+
+00:09:45.040 --> 00:09:47.519
+of the email provider to send the email
+
+00:09:47.519 --> 00:09:50.000
+in the same method in the same function
+
+00:09:50.000 --> 00:09:52.720
+in the same request in the same request
+
+00:09:52.720 --> 00:09:54.880
+response life cycle. What it does, it
+
+00:09:54.880 --> 00:09:57.440
+takes all the content, all the
+
+00:09:57.440 --> 00:09:59.839
+information that we need to send the
+
+00:09:59.839 --> 00:10:04.160
+email and it packages that into some
+
+00:10:04.160 --> 00:10:06.800
+format. Let's say a JSON format like it
+
+00:10:06.800 --> 00:10:09.279
+serializes it into a JSON format. All
+
+00:10:09.279 --> 00:10:12.000
+the information that we need to send the
+
+00:10:12.000 --> 00:10:15.839
+email and it injects it into some kind
+
+00:10:15.839 --> 00:10:19.440
+of Q, right? Some kind of Q. We have a
+
+00:10:19.440 --> 00:10:21.440
+lot of tasks here or maybe the queue is
+
+00:10:21.440 --> 00:10:24.600
+empty at this point. does not matter but
+
+00:10:24.600 --> 00:10:29.680
+it pushes this task into a queue and
+
+00:10:29.680 --> 00:10:32.480
+what it does after it pushes the task
+
+00:10:32.480 --> 00:10:34.320
+into the queue the API call does not
+
+00:10:34.320 --> 00:10:37.040
+happen at that point it just says that
+
+00:10:37.040 --> 00:10:39.600
+this is a new task this is a new
+
+00:10:39.600 --> 00:10:43.440
+function call that we need to trigger or
+
+00:10:43.440 --> 00:10:47.279
+that we need to execute at some point at
+
+00:10:47.279 --> 00:10:50.240
+somewhere we don't know that yet right
+
+00:10:50.240 --> 00:10:52.640
+and it pushes that into the cube And
+
+00:10:52.640 --> 00:10:55.600
+after that it returns and by return we
+
+00:10:55.600 --> 00:10:58.399
+mean returns some kind of success status
+
+00:10:58.399 --> 00:11:01.360
+code either 20 0 or 201 depending on
+
+00:11:01.360 --> 00:11:03.839
+whatever semantics that you're using and
+
+00:11:03.839 --> 00:11:05.920
+because of this workflow what happens
+
+00:11:05.920 --> 00:11:08.200
+the user signs up
+
+00:11:08.200 --> 00:11:10.640
+and your front end makes the API call
+
+00:11:10.640 --> 00:11:12.480
+and they immediately see that screen
+
+00:11:12.480 --> 00:11:15.200
+that we have sent a verification email
+
+00:11:15.200 --> 00:11:18.160
+to your provided email. So you can use
+
+00:11:18.160 --> 00:11:20.160
+the link in that email to verify your
+
+00:11:20.160 --> 00:11:23.040
+account and that takes care of creating
+
+00:11:23.040 --> 00:11:25.279
+the task part. Coming to a different
+
+00:11:25.279 --> 00:11:28.480
+side of this execution. Let's say here
+
+00:11:28.480 --> 00:11:32.160
+after we created the task and pushed it
+
+00:11:32.160 --> 00:11:35.040
+into the queue. Now what happens on this
+
+00:11:35.040 --> 00:11:38.160
+side of the task Q is there are
+
+00:11:38.160 --> 00:11:40.959
+consumers or depending on which
+
+00:11:40.959 --> 00:11:42.800
+framework or which language that you're
+
+00:11:42.800 --> 00:11:45.600
+using there are consumers or there are
+
+00:11:45.600 --> 00:11:49.680
+workers etc. What they do they take out
+
+00:11:49.680 --> 00:11:53.040
+this particular task from this queue and
+
+00:11:53.040 --> 00:11:55.040
+depending on the configuration and there
+
+00:11:55.040 --> 00:11:57.200
+can be a lot of different types of
+
+00:11:57.200 --> 00:11:59.360
+configuration and depending on what kind
+
+00:11:59.360 --> 00:12:01.680
+of scale that you're executing if you
+
+00:12:01.680 --> 00:12:03.440
+have different different types of nodes
+
+00:12:03.440 --> 00:12:05.519
+different nodes for producers different
+
+00:12:05.519 --> 00:12:08.160
+nodes for consumers but we are talking
+
+00:12:08.160 --> 00:12:10.399
+in a very high level overview to
+
+00:12:10.399 --> 00:12:12.160
+understand how the workflow exactly
+
+00:12:12.160 --> 00:12:14.959
+works what they do they take out this
+
+00:12:14.959 --> 00:12:17.279
+task from the queue some kind of
+
+00:12:17.279 --> 00:12:20.560
+consumer. And when I say consumer, what
+
+00:12:20.560 --> 00:12:25.040
+we mean is a program that runs in a
+
+00:12:25.040 --> 00:12:27.920
+different process from our main process
+
+00:12:27.920 --> 00:12:30.079
+from our main backend application.
+
+00:12:30.079 --> 00:12:33.200
+Right? this different process it picks
+
+00:12:33.200 --> 00:12:36.959
+up this particular task and since we had
+
+00:12:36.959 --> 00:12:39.040
+serialized the all the information in
+
+00:12:39.040 --> 00:12:41.200
+the task into some kind of format let's
+
+00:12:41.200 --> 00:12:44.639
+say JSON format here it des serializes
+
+00:12:44.639 --> 00:12:46.959
+into whatever the native language format
+
+00:12:46.959 --> 00:12:49.279
+is let's say if it's Python it des
+
+00:12:49.279 --> 00:12:51.920
+serializes into a dictionary if it's
+
+00:12:51.920 --> 00:12:54.320
+JavaScript it des serializes into an
+
+00:12:54.320 --> 00:12:56.639
+object if it's go it des serializes into
+
+00:12:56.639 --> 00:12:59.760
+a strct right you get the idea des
+
+00:12:59.760 --> 00:13:03.440
+serializ it and it has now a native
+
+00:13:03.440 --> 00:13:06.320
+format for all that data that it needs
+
+00:13:06.320 --> 00:13:09.600
+to perform that kind of task. Now there
+
+00:13:09.600 --> 00:13:11.440
+can be different different configs here.
+
+00:13:11.440 --> 00:13:14.320
+Let's say you have pushed the email into
+
+00:13:14.320 --> 00:13:17.040
+the email sending queue, right? There
+
+00:13:17.040 --> 00:13:19.320
+can be a different queue for sending
+
+00:13:19.320 --> 00:13:21.279
+notifications, for sending inapp
+
+00:13:21.279 --> 00:13:23.279
+notifications or for sending push
+
+00:13:23.279 --> 00:13:26.240
+notifications to mobiles. Right? Now
+
+00:13:26.240 --> 00:13:28.639
+different types of consumers pick up
+
+00:13:28.639 --> 00:13:31.360
+different tasks from different cues
+
+00:13:31.360 --> 00:13:34.320
+right those all can be configurable
+
+00:13:34.320 --> 00:13:36.160
+depending on what library or what
+
+00:13:36.160 --> 00:13:38.720
+framework that you're using. Now since
+
+00:13:38.720 --> 00:13:41.200
+it is a email sending queue our email
+
+00:13:41.200 --> 00:13:44.200
+consumer or email worker picked up this
+
+00:13:44.200 --> 00:13:47.360
+task and it was in JSON format it des
+
+00:13:47.360 --> 00:13:49.519
+serializes serialized into a native
+
+00:13:49.519 --> 00:13:51.920
+format and now it has all the
+
+00:13:51.920 --> 00:13:53.920
+information that it needs to perform the
+
+00:13:53.920 --> 00:13:56.320
+task. Now what happens it has all the
+
+00:13:56.320 --> 00:13:59.600
+information and beforehand what we do in
+
+00:13:59.600 --> 00:14:03.199
+that consumer side we configure from
+
+00:14:03.199 --> 00:14:05.720
+which queue we want to pick up the task
+
+00:14:05.720 --> 00:14:09.040
+from and we also configure what kind of
+
+00:14:09.040 --> 00:14:11.680
+data that we are expecting to receive
+
+00:14:11.680 --> 00:14:14.800
+from the task right and that falls under
+
+00:14:14.800 --> 00:14:16.720
+the d serialization layer of the
+
+00:14:16.720 --> 00:14:19.360
+consumer then what happens we also
+
+00:14:19.360 --> 00:14:23.680
+register a method or a handler which is
+
+00:14:23.680 --> 00:14:26.959
+the code that actually runs when we
+
+00:14:26.959 --> 00:14:30.320
+provide it the data that it needs to use
+
+00:14:30.320 --> 00:14:33.199
+for running, right? Which is basically
+
+00:14:33.199 --> 00:14:36.959
+the same workflow or the same function
+
+00:14:36.959 --> 00:14:39.519
+that we're running synchronously when we
+
+00:14:39.519 --> 00:14:42.959
+did not have a background job, right? B
+
+00:14:42.959 --> 00:14:45.600
+which basically means here at this point
+
+00:14:45.600 --> 00:14:48.000
+what we do we take all the information
+
+00:14:48.000 --> 00:14:50.560
+that we need for sending the email which
+
+00:14:50.560 --> 00:14:55.680
+is the HTML template the sender email
+
+00:14:55.680 --> 00:15:00.000
+the receiver email the subject etc and
+
+00:15:00.000 --> 00:15:02.399
+the user ID the user information for
+
+00:15:02.399 --> 00:15:04.639
+adding the user first name for adding
+
+00:15:04.639 --> 00:15:07.680
+the user's email etc etc now it has all
+
+00:15:07.680 --> 00:15:10.160
+the data it needs to send the email now
+
+00:15:10.160 --> 00:15:13.839
+what it happens It calls the API for
+
+00:15:13.839 --> 00:15:15.680
+sending the email from different
+
+00:15:15.680 --> 00:15:18.000
+different email providers depending on
+
+00:15:18.000 --> 00:15:20.240
+which email provider that you are using.
+
+00:15:20.240 --> 00:15:23.040
+It can be recent, it can be mail gun, it
+
+00:15:23.040 --> 00:15:26.839
+can be bravo. Right now this consumer
+
+00:15:26.839 --> 00:15:31.680
+this finally calls the API which sends
+
+00:15:31.680 --> 00:15:34.160
+the user the email. Now usually what
+
+00:15:34.160 --> 00:15:37.040
+happens this all this processing it
+
+00:15:37.040 --> 00:15:40.079
+happens between a few seconds or even
+
+00:15:40.079 --> 00:15:42.560
+milliseconds if there are not a lot of
+
+00:15:42.560 --> 00:15:47.440
+tasks in the queue. So latency is not a
+
+00:15:47.440 --> 00:15:50.160
+problem when you are trying to send an
+
+00:15:50.160 --> 00:15:54.240
+email right because the expiry of let's
+
+00:15:54.240 --> 00:15:57.519
+say verification emails are usually 15
+
+00:15:57.519 --> 00:15:59.839
+minutes or 20 minutes and since our
+
+00:15:59.839 --> 00:16:02.480
+email will be delivered in milliseconds
+
+00:16:02.480 --> 00:16:05.680
+or max to max under 5 to 10 seconds if
+
+00:16:05.680 --> 00:16:08.399
+you have a lot of traffic and you have a
+
+00:16:08.399 --> 00:16:12.079
+lot of tasks in your queue right what
+
+00:16:12.079 --> 00:16:14.720
+happens this consumer causes pay and
+
+00:16:14.720 --> 00:16:16.399
+this service sends the email and the
+
+00:16:16.399 --> 00:16:18.560
+user receives the email and they can now
+
+00:16:18.560 --> 00:16:21.839
+verify their account. And in a different
+
+00:16:21.839 --> 00:16:24.720
+scenario, what happens since we assumed
+
+00:16:24.720 --> 00:16:27.680
+in the previous example that if this
+
+00:16:27.680 --> 00:16:31.600
+service was down and our email sending
+
+00:16:31.600 --> 00:16:34.160
+this API call fails, right? this API
+
+00:16:34.160 --> 00:16:37.360
+call fails. What happens now is since
+
+00:16:37.360 --> 00:16:41.440
+this API failed, this consumer process,
+
+00:16:41.440 --> 00:16:43.680
+this consumer function that the handler
+
+00:16:43.680 --> 00:16:45.839
+that we registered with the consumer,
+
+00:16:45.839 --> 00:16:48.399
+this also fails, which means our task,
+
+00:16:48.399 --> 00:16:51.279
+this particular task has failed. At this
+
+00:16:51.279 --> 00:16:53.800
+point, if we were processing
+
+00:16:53.800 --> 00:16:57.519
+synchronously, our the request response
+
+00:16:57.519 --> 00:16:59.839
+life cycle breaks and we return some
+
+00:16:59.839 --> 00:17:02.800
+kind of code. Since it's an server
+
+00:17:02.800 --> 00:17:05.319
+error, we return a 500 internal server
+
+00:17:05.319 --> 00:17:07.679
+error. Now that it's happening in the
+
+00:17:07.679 --> 00:17:10.480
+background, what happens if a task fails
+
+00:17:10.480 --> 00:17:12.640
+and depending on what framework that
+
+00:17:12.640 --> 00:17:14.480
+you're using? If you're using Python,
+
+00:17:14.480 --> 00:17:16.799
+you have something like celery. If
+
+00:17:16.799 --> 00:17:18.319
+you're using NodeJS, you have something
+
+00:17:18.319 --> 00:17:22.079
+like Bullmq. In Go, you have something
+
+00:17:22.079 --> 00:17:25.039
+like async Q. Right? Depending on what
+
+00:17:25.039 --> 00:17:27.120
+library or what framework that you're
+
+00:17:27.120 --> 00:17:29.840
+using for all this background task
+
+00:17:29.840 --> 00:17:32.080
+processing, background task execution,
+
+00:17:32.080 --> 00:17:35.280
+when a task fails, it is again injected
+
+00:17:35.280 --> 00:17:38.080
+into the queue for retrying. And for
+
+00:17:38.080 --> 00:17:40.440
+retries, we have different different
+
+00:17:40.440 --> 00:17:43.160
+algorithms. One of the popular algorithm
+
+00:17:43.160 --> 00:17:46.559
+is exponential back off which basically
+
+00:17:46.559 --> 00:17:49.360
+means after a task fails, it will try
+
+00:17:49.360 --> 00:17:51.919
+after let's say 1 minute, it'll retry
+
+00:17:51.919 --> 00:17:54.480
+that task. If it again fails, it will
+
+00:17:54.480 --> 00:17:58.440
+try after 2 minutes. It will increase
+
+00:17:58.440 --> 00:18:01.160
+the time. It will increase the whole
+
+00:18:01.160 --> 00:18:04.400
+time every time the task fails. And of
+
+00:18:04.400 --> 00:18:06.880
+course, we have a maximum amount of
+
+00:18:06.880 --> 00:18:08.960
+retries that we have configured
+
+00:18:08.960 --> 00:18:11.600
+beforehand. Let's say five times. So
+
+00:18:11.600 --> 00:18:13.440
+after it fails the second time, we'll
+
+00:18:13.440 --> 00:18:15.919
+try after 4 minutes. After it fails the
+
+00:18:15.919 --> 00:18:17.600
+third time, we'll try after 8 minutes.
+
+00:18:17.600 --> 00:18:20.000
+And usually if you're using an email
+
+00:18:20.000 --> 00:18:21.919
+provider, a big email provider like
+
+00:18:21.919 --> 00:18:25.039
+recent or mail gun, the services don't
+
+00:18:25.039 --> 00:18:29.919
+go down or your APIs don't fail for like
+
+00:18:29.919 --> 00:18:32.480
+4 minutes, 8 minutes straight. Usually
+
+00:18:32.480 --> 00:18:36.280
+the downtime will be in seconds or
+
+00:18:36.280 --> 00:18:39.200
+milliseconds. So for those cases, it
+
+00:18:39.200 --> 00:18:44.000
+might fail let's say once or max twice,
+
+00:18:44.000 --> 00:18:46.559
+but the third time it'll most likely
+
+00:18:46.559 --> 00:18:48.880
+succeed. the service, the external
+
+00:18:48.880 --> 00:18:51.200
+service will be back up again and your
+
+00:18:51.200 --> 00:18:53.840
+email sending will be successful and the
+
+00:18:53.840 --> 00:18:56.559
+user will receive the email. And since
+
+00:18:56.559 --> 00:18:59.840
+we offloaded this whole email sending
+
+00:18:59.840 --> 00:19:02.400
+workflow to a background task even if
+
+00:19:02.400 --> 00:19:04.559
+the external service was down, we were
+
+00:19:04.559 --> 00:19:07.520
+able to send the email successfully with
+
+00:19:07.520 --> 00:19:11.760
+all this retrying mechanism etc. And
+
+00:19:11.760 --> 00:19:14.559
+that is another advantage of using
+
+00:19:14.559 --> 00:19:17.039
+background task processing because of
+
+00:19:17.039 --> 00:19:19.520
+this very convenient functionalities
+
+00:19:19.520 --> 00:19:21.919
+like retrying mechanisms and failure
+
+00:19:21.919 --> 00:19:26.000
+detection etc etc. So now we have a very
+
+00:19:26.000 --> 00:19:28.880
+general idea about how background task
+
+00:19:28.880 --> 00:19:32.720
+processing works and why do we use them?
+
+00:19:32.720 --> 00:19:34.400
+What are the advantages? One of the
+
+00:19:34.400 --> 00:19:37.840
+advantage is the faster processing time,
+
+00:19:37.840 --> 00:19:40.080
+the responsiveness of our backend
+
+00:19:40.080 --> 00:19:42.559
+application so that we don't block our
+
+00:19:42.559 --> 00:19:44.799
+actual API call because of some external
+
+00:19:44.799 --> 00:19:47.240
+service or because of some heavy
+
+00:19:47.240 --> 00:19:49.440
+processing. And second is we have
+
+00:19:49.440 --> 00:19:52.160
+retrying mechanisms for tasks which are
+
+00:19:52.160 --> 00:19:54.640
+prone to failing. Now to summarize
+
+00:19:54.640 --> 00:19:57.679
+background tasks allow you to offload
+
+00:19:57.679 --> 00:20:00.520
+time consuming and non-critical
+
+00:20:00.520 --> 00:20:03.120
+operations and because of that your
+
+00:20:03.120 --> 00:20:05.520
+backend application your actual backend
+
+00:20:05.520 --> 00:20:08.480
+API calls they are responsive they
+
+00:20:08.480 --> 00:20:11.280
+prevent timeouts because of dependency
+
+00:20:11.280 --> 00:20:13.760
+on external services and it
+
+00:20:13.760 --> 00:20:16.400
+significantly improves your overall user
+
+00:20:16.400 --> 00:20:20.000
+experience. Now what are some major
+
+00:20:20.000 --> 00:20:23.039
+examples or what are some major kind of
+
+00:20:23.039 --> 00:20:26.559
+tasks that we usually in a typical SAS
+
+00:20:26.559 --> 00:20:29.440
+applications offload to background. One
+
+00:20:29.440 --> 00:20:33.280
+which we already saw is sending emails.
+
+00:20:33.280 --> 00:20:35.760
+Sending emails since it depends on an
+
+00:20:35.760 --> 00:20:38.720
+external service we offloaded to a
+
+00:20:38.720 --> 00:20:40.559
+background task which we already
+
+00:20:40.559 --> 00:20:42.559
+discussed the whole workflow of. The
+
+00:20:42.559 --> 00:20:47.360
+second is processing images or videos.
+
+00:20:47.360 --> 00:20:52.080
+So if you have a workflow where the user
+
+00:20:52.080 --> 00:20:54.880
+uploads an image and what you have to do
+
+00:20:54.880 --> 00:20:57.600
+is you have to take that image and you
+
+00:20:57.600 --> 00:21:00.320
+have to resize it or you have to resize
+
+00:21:00.320 --> 00:21:02.480
+it into different different format so
+
+00:21:02.480 --> 00:21:04.720
+that the image can be optimized for
+
+00:21:04.720 --> 00:21:06.559
+delivery depending on the network
+
+00:21:06.559 --> 00:21:09.840
+conditions of the user or the device of
+
+00:21:09.840 --> 00:21:14.159
+the user. Since in mobile smartphones we
+
+00:21:14.159 --> 00:21:17.679
+usually need smaller size images and in
+
+00:21:17.679 --> 00:21:20.960
+desktop applications in big size 2 XL XL
+
+00:21:20.960 --> 00:21:23.600
+etc. we need big images for all these
+
+00:21:23.600 --> 00:21:25.919
+kinds of tasks processing images or
+
+00:21:25.919 --> 00:21:28.400
+processing videos can be offloaded to
+
+00:21:28.400 --> 00:21:32.720
+background. Third we have generating
+
+00:21:32.720 --> 00:21:35.360
+generating reports. So if you are
+
+00:21:35.360 --> 00:21:36.720
+running some kind of enterprise
+
+00:21:36.720 --> 00:21:39.440
+application, enterprise SAS application,
+
+00:21:39.440 --> 00:21:41.679
+let's say take an example of a project
+
+00:21:41.679 --> 00:21:44.240
+management application. So you have to
+
+00:21:44.240 --> 00:21:47.919
+send weekly reports or daily reports or
+
+00:21:47.919 --> 00:21:49.600
+monthly reports depending on your
+
+00:21:49.600 --> 00:21:52.159
+configuration of the user. represent
+
+00:21:52.159 --> 00:21:55.400
+reports which are basically PDF files,
+
+00:21:55.400 --> 00:21:59.360
+emails of all the stats, all the process
+
+00:21:59.360 --> 00:22:01.120
+task, all the completed task, all the
+
+00:22:01.120 --> 00:22:03.280
+pending task, all the pendings task in a
+
+00:22:03.280 --> 00:22:05.280
+sprint etc etc. In a typical project
+
+00:22:05.280 --> 00:22:07.120
+management application, you have to
+
+00:22:07.120 --> 00:22:10.000
+construct a email with all the content
+
+00:22:10.000 --> 00:22:12.640
+directly in the HTML format or in a PDF
+
+00:22:12.640 --> 00:22:15.120
+format. You have to generate that report
+
+00:22:15.120 --> 00:22:17.120
+in the PDF format and you have to send
+
+00:22:17.120 --> 00:22:21.080
+the email daily at midnight at 12:00
+
+00:22:21.080 --> 00:22:24.960
+weekly on Sunday at 12:00 etc. Right?
+
+00:22:24.960 --> 00:22:28.400
+For these kinds of tasks also we offload
+
+00:22:28.400 --> 00:22:30.640
+them to backgrounds using chron jobs.
+
+00:22:30.640 --> 00:22:33.200
+Right? And if you're using a framework
+
+00:22:33.200 --> 00:22:36.320
+or a library like salary bulmq they also
+
+00:22:36.320 --> 00:22:39.600
+have features for scheduled task so that
+
+00:22:39.600 --> 00:22:42.240
+you can configure a particular date a
+
+00:22:42.240 --> 00:22:46.240
+particular time and those task will be
+
+00:22:46.240 --> 00:22:48.880
+executed again and again on those
+
+00:22:48.880 --> 00:22:51.360
+particular intervals. Those features are
+
+00:22:51.360 --> 00:22:52.559
+provided by different different
+
+00:22:52.559 --> 00:22:55.120
+libraries or again sending push
+
+00:22:55.120 --> 00:22:56.960
+notifications. Push notification
+
+00:22:56.960 --> 00:22:59.280
+basically means all the notification
+
+00:22:59.280 --> 00:23:01.360
+that you receive in your smartphone
+
+00:23:01.360 --> 00:23:04.480
+right on your notification bar from
+
+00:23:04.480 --> 00:23:06.640
+different apps. If you have apps like
+
+00:23:06.640 --> 00:23:10.159
+Swiggy, Zumato, you receive these
+
+00:23:10.159 --> 00:23:13.280
+notifications to order food or your
+
+00:23:13.280 --> 00:23:15.280
+delivery guy has reached a restaurant
+
+00:23:15.280 --> 00:23:16.880
+etc etc. Right? These are called push
+
+00:23:16.880 --> 00:23:19.360
+notifications that your user receive in
+
+00:23:19.360 --> 00:23:20.640
+the smartphone directly in the
+
+00:23:20.640 --> 00:23:23.400
+notification panel instead of inside the
+
+00:23:23.400 --> 00:23:27.679
+app. And usually how it works is you
+
+00:23:27.679 --> 00:23:30.240
+have a back end. Let's say the Zumato or
+
+00:23:30.240 --> 00:23:32.400
+Swiggy, they have the back end. Whenever
+
+00:23:32.400 --> 00:23:35.919
+you install the app in your phone, let's
+
+00:23:35.919 --> 00:23:37.520
+say you install the Swiggy app in your
+
+00:23:37.520 --> 00:23:41.280
+phone, your device is registered under
+
+00:23:41.280 --> 00:23:43.760
+this push notification service. And
+
+00:23:43.760 --> 00:23:47.919
+usually it is provided by your operating
+
+00:23:47.919 --> 00:23:49.840
+system. So Google has their own push
+
+00:23:49.840 --> 00:23:52.159
+notification service and Apple has their
+
+00:23:52.159 --> 00:23:55.200
+own push notification service etc etc.
+
+00:23:55.200 --> 00:23:57.360
+Now what happens your back end has to
+
+00:23:57.360 --> 00:24:00.400
+store this devices some kind of code in
+
+00:24:00.400 --> 00:24:03.120
+their database and whenever they want to
+
+00:24:03.120 --> 00:24:05.600
+send a particular notification to a
+
+00:24:05.600 --> 00:24:08.480
+particular device. They have to make a
+
+00:24:08.480 --> 00:24:11.520
+service call to Google or Apple
+
+00:24:11.520 --> 00:24:13.039
+depending on which operating system
+
+00:24:13.039 --> 00:24:16.880
+their user is using. And these external
+
+00:24:16.880 --> 00:24:18.640
+services like Google and Apple, they
+
+00:24:18.640 --> 00:24:20.559
+actually send the notification to you.
+
+00:24:20.559 --> 00:24:22.240
+Not the back end cannot send the
+
+00:24:22.240 --> 00:24:24.000
+notification directly to your phone. It
+
+00:24:24.000 --> 00:24:26.640
+is done by your operating system, right?
+
+00:24:26.640 --> 00:24:29.039
+Operating system service. The back end
+
+00:24:29.039 --> 00:24:31.919
+actually stores the code of your device
+
+00:24:31.919 --> 00:24:34.320
+in the database and it uses that to send
+
+00:24:34.320 --> 00:24:37.120
+you a notification. So since this
+
+00:24:37.120 --> 00:24:40.400
+workflow also involves making an API
+
+00:24:40.400 --> 00:24:41.919
+call making a service call to a
+
+00:24:41.919 --> 00:24:44.320
+different service external service we
+
+00:24:44.320 --> 00:24:47.120
+also offload this to a background task.
+
+00:24:47.120 --> 00:24:49.200
+Now these are some of the major examples
+
+00:24:49.200 --> 00:24:52.159
+of when do we actually use background
+
+00:24:52.159 --> 00:24:55.279
+tasks in a typical backend application.
+
+00:24:55.279 --> 00:24:57.960
+Now let's get a little technical and
+
+00:24:57.960 --> 00:25:03.520
+understand what exactly is a task Q and
+
+00:25:03.520 --> 00:25:07.120
+how do they actually work. Now to go by
+
+00:25:07.120 --> 00:25:10.640
+definition, a task Q is just a system
+
+00:25:10.640 --> 00:25:14.240
+for managing and distributing background
+
+00:25:14.240 --> 00:25:19.440
+jobs or tasks. And this is actually the
+
+00:25:19.440 --> 00:25:21.120
+mechanism, the behind thescenes
+
+00:25:21.120 --> 00:25:24.640
+technology that enables you to offload
+
+00:25:24.640 --> 00:25:28.320
+task to reliably hand off the work that
+
+00:25:28.320 --> 00:25:30.320
+you want to do in the background to a
+
+00:25:30.320 --> 00:25:32.720
+separate process. Right? This is the
+
+00:25:32.720 --> 00:25:35.360
+core let's say engine that works behind
+
+00:25:35.360 --> 00:25:38.120
+the scenes to enable this whole
+
+00:25:38.120 --> 00:25:41.440
+workflow. Now the core idea is you have
+
+00:25:41.440 --> 00:25:44.159
+a producer which is your application
+
+00:25:44.159 --> 00:25:47.360
+code. It can be NodeJS code or Python
+
+00:25:47.360 --> 00:25:50.720
+code or Golang code right depending on
+
+00:25:50.720 --> 00:25:52.559
+what language you're using what
+
+00:25:52.559 --> 00:25:54.720
+framework that you're using your
+
+00:25:54.720 --> 00:25:58.159
+application code which creates the task
+
+00:25:58.159 --> 00:26:02.159
+which creates the task and pushes that
+
+00:26:02.159 --> 00:26:04.960
+into the queue the queue this is the
+
+00:26:04.960 --> 00:26:08.880
+task Q this is called the producer the
+
+00:26:08.880 --> 00:26:11.120
+responsibility of the producer the work
+
+00:26:11.120 --> 00:26:13.760
+of the producer is it will create the
+
+00:26:13.760 --> 00:26:17.279
+task And that creation process will have
+
+00:26:17.279 --> 00:26:20.320
+all the information the consumer the
+
+00:26:20.320 --> 00:26:22.799
+worker will need to process or execute
+
+00:26:22.799 --> 00:26:25.200
+the task. So the producer will take all
+
+00:26:25.200 --> 00:26:27.120
+that information and it will serialize
+
+00:26:27.120 --> 00:26:30.880
+it into a JSON format or any other kind
+
+00:26:30.880 --> 00:26:33.120
+of serializable any other kind of
+
+00:26:33.120 --> 00:26:35.440
+serializable format that your framework
+
+00:26:35.440 --> 00:26:38.080
+or the your library uses. It serializes
+
+00:26:38.080 --> 00:26:40.400
+that data it creates the task and it
+
+00:26:40.400 --> 00:26:43.679
+pushes that into the cube. That is all
+
+00:26:43.679 --> 00:26:47.039
+the work of a producer. Then on the
+
+00:26:47.039 --> 00:26:49.679
+other side you have the consumer. You
+
+00:26:49.679 --> 00:26:51.840
+have the consumer which basically runs
+
+00:26:51.840 --> 00:26:54.240
+in a different process. It can be in the
+
+00:26:54.240 --> 00:26:56.720
+same backend application code or it can
+
+00:26:56.720 --> 00:26:58.960
+be a separate codebase also right? It
+
+00:26:58.960 --> 00:27:01.279
+runs in a different process and what it
+
+00:27:01.279 --> 00:27:04.559
+does it picks out those tasks and it
+
+00:27:04.559 --> 00:27:07.840
+actually runs them. it executes those
+
+00:27:07.840 --> 00:27:10.960
+tasks depending on what is the execution
+
+00:27:10.960 --> 00:27:13.520
+code or what is the handler that you
+
+00:27:13.520 --> 00:27:16.159
+have registered for a particular task.
+
+00:27:16.159 --> 00:27:18.159
+This is how the whole interaction works
+
+00:27:18.159 --> 00:27:20.400
+on a very high level. So this is like
+
+00:27:20.400 --> 00:27:23.200
+imagine a to-do list for your back end.
+
+00:27:23.200 --> 00:27:26.400
+Your application code adds the tasks
+
+00:27:26.400 --> 00:27:29.200
+into the to-do list and the workers or
+
+00:27:29.200 --> 00:27:31.919
+the consumers they pick them off one by
+
+00:27:31.919 --> 00:27:34.159
+one and they execute them. Right? a
+
+00:27:34.159 --> 00:27:36.159
+to-do list for your backend application.
+
+00:27:36.159 --> 00:27:38.960
+So technically speaking on a high level
+
+00:27:38.960 --> 00:27:42.559
+the producer this part it creates a task
+
+00:27:42.559 --> 00:27:44.480
+and the task might contain information
+
+00:27:44.480 --> 00:27:47.120
+like the user ID or the user profile
+
+00:27:47.120 --> 00:27:48.960
+information like the name of the user
+
+00:27:48.960 --> 00:27:51.600
+the email of the user that we'll need
+
+00:27:51.600 --> 00:27:53.919
+for processing that task. it'll have all
+
+00:27:53.919 --> 00:27:56.960
+the information and if it is an image
+
+00:27:56.960 --> 00:27:59.279
+processing task it will have the image
+
+00:27:59.279 --> 00:28:01.919
+or if it is a report sending task it
+
+00:28:01.919 --> 00:28:03.520
+will have all the data that it needs to
+
+00:28:03.520 --> 00:28:06.600
+send the report etc etc right and the
+
+00:28:06.600 --> 00:28:11.200
+producer this process of pushing the
+
+00:28:11.200 --> 00:28:14.240
+task into the queue it is called nqing
+
+00:28:14.240 --> 00:28:16.159
+right if you are familiar with data
+
+00:28:16.159 --> 00:28:19.760
+structures and algorithms the process of
+
+00:28:19.760 --> 00:28:22.399
+pushing a new item into the queue it is
+
+00:28:22.399 --> 00:28:24.880
+called and queuing the task which means
+
+00:28:24.880 --> 00:28:28.640
+adding a new item to the task. Now this
+
+00:28:28.640 --> 00:28:32.399
+part this is called a broker. The queue
+
+00:28:32.399 --> 00:28:34.960
+is also called a broker. Now this is
+
+00:28:34.960 --> 00:28:37.840
+responsible for storing these tasks
+
+00:28:37.840 --> 00:28:41.039
+until a worker is ready to process them
+
+00:28:41.039 --> 00:28:43.120
+which happens on the this side other
+
+00:28:43.120 --> 00:28:44.960
+side. So this is like a temporary
+
+00:28:44.960 --> 00:28:48.000
+holding area until consumers or workers
+
+00:28:48.000 --> 00:28:50.120
+can pick up these tasks and start
+
+00:28:50.120 --> 00:28:52.960
+processing. And this part the consumer
+
+00:28:52.960 --> 00:28:55.600
+or the worker this runs in a separate
+
+00:28:55.600 --> 00:28:58.559
+process or a separate thread. The
+
+00:28:58.559 --> 00:29:00.320
+technicalities can be different
+
+00:29:00.320 --> 00:29:01.919
+depending on what language what
+
+00:29:01.919 --> 00:29:03.679
+framework and what library that you're
+
+00:29:03.679 --> 00:29:06.000
+using but the core fundamentals remain
+
+00:29:06.000 --> 00:29:08.399
+the same. This consumer, it runs in a
+
+00:29:08.399 --> 00:29:11.120
+separate process. And the way it picks
+
+00:29:11.120 --> 00:29:14.000
+these tasks is it constantly monitors
+
+00:29:14.000 --> 00:29:17.360
+the queue for new items, for new items
+
+00:29:17.360 --> 00:29:20.480
+being pushed into the queue. And when it
+
+00:29:20.480 --> 00:29:22.799
+sees a new task, when it finds a new
+
+00:29:22.799 --> 00:29:26.320
+task, it dqes it. The process of taking
+
+00:29:26.320 --> 00:29:29.399
+out an item from a queue, it's called
+
+00:29:29.399 --> 00:29:33.919
+DQing. And it dqes that task and it
+
+00:29:33.919 --> 00:29:36.559
+starts executing it. So that is the
+
+00:29:36.559 --> 00:29:40.080
+highlevel technical overview of how a
+
+00:29:40.080 --> 00:29:43.039
+task Q actually works. Now going a
+
+00:29:43.039 --> 00:29:47.919
+little more deep. When a task is NQed, a
+
+00:29:47.919 --> 00:29:53.760
+task this is called NQ and is called DQ.
+
+00:29:53.760 --> 00:29:58.240
+This is also called the broker. Right?
+
+00:29:58.240 --> 00:30:00.799
+So when a task is NQed, it is
+
+00:30:00.799 --> 00:30:03.520
+serializable. It is serialized into a
+
+00:30:03.520 --> 00:30:06.159
+JSON format. Right? This is an important
+
+00:30:06.159 --> 00:30:08.720
+part of ENQing a task. Now this
+
+00:30:08.720 --> 00:30:11.039
+underlying system this Q so far we've
+
+00:30:11.039 --> 00:30:13.520
+been talking in a very abstract way like
+
+00:30:13.520 --> 00:30:17.240
+task Q etc. Usually these are
+
+00:30:17.240 --> 00:30:20.720
+technologies. So speaking of examples,
+
+00:30:20.720 --> 00:30:24.440
+this can be technologies like Rabbit MQ
+
+00:30:24.440 --> 00:30:27.159
+or Radius,
+
+00:30:27.159 --> 00:30:32.000
+PubSub, right? Radius has a very useful
+
+00:30:32.000 --> 00:30:35.200
+module called publisher and subscriber
+
+00:30:35.200 --> 00:30:38.880
+module which are usually used for
+
+00:30:38.880 --> 00:30:42.240
+implementing task use, right? Or it can
+
+00:30:42.240 --> 00:30:45.440
+be SGS which is a managed queuing
+
+00:30:45.440 --> 00:30:48.640
+service from AWS. Right? If you are
+
+00:30:48.640 --> 00:30:51.440
+considering scaling your task management
+
+00:30:51.440 --> 00:30:54.640
+or task processing system to different
+
+00:30:54.640 --> 00:30:56.880
+nodes which are spread across the whole
+
+00:30:56.880 --> 00:31:00.799
+world then Amazon SQS is a good solution
+
+00:31:00.799 --> 00:31:04.640
+which is managed service provided by AWS
+
+00:31:04.640 --> 00:31:07.679
+which are deployed in multiple regions
+
+00:31:07.679 --> 00:31:10.240
+so that you have a very scalable and a
+
+00:31:10.240 --> 00:31:12.799
+very responsible task processing system
+
+00:31:12.799 --> 00:31:15.679
+in place. So this queue this broker
+
+00:31:15.679 --> 00:31:19.760
+which actually stores the task right
+
+00:31:19.760 --> 00:31:22.159
+this is usually managed by an underlying
+
+00:31:22.159 --> 00:31:24.320
+technology like rabbit MQ or radius
+
+00:31:24.320 --> 00:31:27.919
+pubsub etc. So what happens is when the
+
+00:31:27.919 --> 00:31:31.919
+worker or when the consumer it completes
+
+00:31:31.919 --> 00:31:35.399
+the task it sends an acknowledgement an
+
+00:31:35.399 --> 00:31:38.320
+acknowledgement back to the queue. This
+
+00:31:38.320 --> 00:31:41.440
+tells a Q that the task was successfully
+
+00:31:41.440 --> 00:31:45.039
+processed and it can be removed. But if
+
+00:31:45.039 --> 00:31:48.240
+it does not send an acknowledgement, the
+
+00:31:48.240 --> 00:31:50.399
+Q can decide depending on different
+
+00:31:50.399 --> 00:31:54.039
+parameters that whether the task was
+
+00:31:54.039 --> 00:31:56.640
+unresponsive in that case it will try a
+
+00:31:56.640 --> 00:31:58.399
+different retrying mechanism. If the
+
+00:31:58.399 --> 00:32:01.679
+task failed in that case it will try a
+
+00:32:01.679 --> 00:32:04.000
+different retrying mechanism. Right? All
+
+00:32:04.000 --> 00:32:06.320
+these frameworks like celery, bulmq,
+
+00:32:06.320 --> 00:32:08.480
+asyncq, all these very popular
+
+00:32:08.480 --> 00:32:11.200
+frameworks for task processing. They
+
+00:32:11.200 --> 00:32:13.679
+have all the features in place to manage
+
+00:32:13.679 --> 00:32:15.919
+all these different kinds of edge cases.
+
+00:32:15.919 --> 00:32:17.919
+In this whole interaction, we also have
+
+00:32:17.919 --> 00:32:22.000
+a concept called visibility timeout
+
+00:32:22.000 --> 00:32:24.320
+which basically means that this is the
+
+00:32:24.320 --> 00:32:26.799
+period this whole workflow. This
+
+00:32:26.799 --> 00:32:29.840
+visibility timeout is the period when a
+
+00:32:29.840 --> 00:32:32.399
+task is considered in progress, right?
+
+00:32:32.399 --> 00:32:36.000
+by a consumer or by a worker. And if the
+
+00:32:36.000 --> 00:32:39.279
+worker or the consumer it does not
+
+00:32:39.279 --> 00:32:42.240
+acknowledge the task, it does not send
+
+00:32:42.240 --> 00:32:44.399
+the acknowledgement signal back to the
+
+00:32:44.399 --> 00:32:47.120
+queue within that timeout, right?
+
+00:32:47.120 --> 00:32:49.039
+Whatever timeout we have configured
+
+00:32:49.039 --> 00:32:51.360
+depending on a configuration. If it does
+
+00:32:51.360 --> 00:32:53.200
+not the worker, the consumer does not
+
+00:32:53.200 --> 00:32:55.120
+send an acknowledgement signal within
+
+00:32:55.120 --> 00:32:57.440
+the timeout probably because it crashed
+
+00:32:57.440 --> 00:32:59.360
+or probably because the external service
+
+00:32:59.360 --> 00:33:01.760
+hung up. It can be a lot of reasons.
+
+00:33:01.760 --> 00:33:04.960
+What the Q will do is the Q will make
+
+00:33:04.960 --> 00:33:07.360
+the task. It will take the task and it
+
+00:33:07.360 --> 00:33:10.159
+will make it available to other
+
+00:33:10.159 --> 00:33:12.799
+consumers or other workers so that the
+
+00:33:12.799 --> 00:33:15.559
+task does not get lost in the whole
+
+00:33:15.559 --> 00:33:18.480
+interaction. And the reason being since
+
+00:33:18.480 --> 00:33:20.880
+the way our task processing systems work
+
+00:33:20.880 --> 00:33:24.240
+is we the publisher pushes a task into
+
+00:33:24.240 --> 00:33:27.039
+the queue and consumers take out task
+
+00:33:27.039 --> 00:33:30.159
+from the queue. they process it and the
+
+00:33:30.159 --> 00:33:32.640
+cues remove the task from the queue.
+
+00:33:32.640 --> 00:33:34.720
+Right? And since the consumer already
+
+00:33:34.720 --> 00:33:38.080
+took out a particular task from the
+
+00:33:38.080 --> 00:33:41.840
+queue and it was not able to acknowledge
+
+00:33:41.840 --> 00:33:45.039
+the success or the failure of the task.
+
+00:33:45.039 --> 00:33:47.279
+We don't want the task to get lost in
+
+00:33:47.279 --> 00:33:48.960
+the whole interaction. That's why we
+
+00:33:48.960 --> 00:33:51.120
+have this feature called visibility
+
+00:33:51.120 --> 00:33:55.120
+timeout. uh because of that the Q
+
+00:33:55.120 --> 00:33:58.480
+ensures that our task don't get lost and
+
+00:33:58.480 --> 00:34:01.600
+when a consumer or when a worker is not
+
+00:34:01.600 --> 00:34:02.960
+able to send a particular
+
+00:34:02.960 --> 00:34:05.519
+acknowledgement signal it will make that
+
+00:34:05.519 --> 00:34:07.679
+particular task available to other
+
+00:34:07.679 --> 00:34:10.079
+consumers or other workers so that they
+
+00:34:10.079 --> 00:34:12.879
+can start processing. So someone has to
+
+00:34:12.879 --> 00:34:15.200
+send an acknowledgement signal back to
+
+00:34:15.200 --> 00:34:17.760
+the queue to mark a particular task
+
+00:34:17.760 --> 00:34:20.879
+either as success or failure. Now let's
+
+00:34:20.879 --> 00:34:25.440
+talk about different kinds of tasks that
+
+00:34:25.440 --> 00:34:27.520
+we usually encounter in a backend
+
+00:34:27.520 --> 00:34:29.679
+application. So the first example is
+
+00:34:29.679 --> 00:34:32.240
+pretty simple that we have already seen
+
+00:34:32.240 --> 00:34:34.639
+one of task which means uh something
+
+00:34:34.639 --> 00:34:37.359
+happens in your in your request request
+
+00:34:37.359 --> 00:34:39.919
+response life cycle and you want to
+
+00:34:39.919 --> 00:34:42.800
+perform a single task which is like a
+
+00:34:42.800 --> 00:34:45.119
+trigger depending on a particular
+
+00:34:45.119 --> 00:34:47.760
+scenario we want to execute a particular
+
+00:34:47.760 --> 00:34:49.679
+function in background. So sending an
+
+00:34:49.679 --> 00:34:53.919
+email is a good example of one of task.
+
+00:34:53.919 --> 00:34:55.760
+A user registered. You want to send them
+
+00:34:55.760 --> 00:34:58.000
+a verification email. The verification
+
+00:34:58.000 --> 00:34:59.760
+was successful. You want to send them an
+
+00:34:59.760 --> 00:35:02.880
+welcome email. And someone wants to
+
+00:35:02.880 --> 00:35:04.720
+reset their password. You want to send
+
+00:35:04.720 --> 00:35:06.800
+them an email so that using that link
+
+00:35:06.800 --> 00:35:08.480
+they can reset their password. Let's say
+
+00:35:08.480 --> 00:35:11.599
+it's a social media application and
+
+00:35:11.599 --> 00:35:13.839
+someone texted you and you want to send
+
+00:35:13.839 --> 00:35:16.160
+them send the user a notification. So
+
+00:35:16.160 --> 00:35:18.560
+that's again a one-off task, right? So
+
+00:35:18.560 --> 00:35:20.800
+these are examples of one-off task which
+
+00:35:20.800 --> 00:35:22.640
+you will encounter more frequently as
+
+00:35:22.640 --> 00:35:24.720
+compared to other task. But other tasks
+
+00:35:24.720 --> 00:35:27.040
+also have their place. Then we have
+
+00:35:27.040 --> 00:35:29.839
+recurring tasks. Recurring tasks are
+
+00:35:29.839 --> 00:35:33.440
+basically tasks which have to be
+
+00:35:33.440 --> 00:35:36.040
+executed periodically in specific
+
+00:35:36.040 --> 00:35:39.599
+intervals. And examples of that can be
+
+00:35:39.599 --> 00:35:42.720
+sending a particular report, sending
+
+00:35:42.720 --> 00:35:45.200
+daily reports or sending monthly reports
+
+00:35:45.200 --> 00:35:47.839
+or sending annual reports to your users
+
+00:35:47.839 --> 00:35:50.720
+for whatever the stats in that quarter,
+
+00:35:50.720 --> 00:35:53.599
+in that year or in that month or in that
+
+00:35:53.599 --> 00:35:57.839
+day etc. Recurring task also can contain
+
+00:35:57.839 --> 00:36:00.400
+cleanup or maintenance jobs. So let's
+
+00:36:00.400 --> 00:36:02.320
+say you have an authentication system in
+
+00:36:02.320 --> 00:36:06.960
+place and for authenticating users you
+
+00:36:06.960 --> 00:36:09.359
+use stateful technologies and for
+
+00:36:09.359 --> 00:36:11.280
+implementing stateful authentication you
+
+00:36:11.280 --> 00:36:13.920
+have to store all the sessions of the
+
+00:36:13.920 --> 00:36:15.960
+user in your database in the sessions
+
+00:36:15.960 --> 00:36:19.599
+table and what happens as the user logs
+
+00:36:19.599 --> 00:36:22.400
+in logs out logs in logs out for a long
+
+00:36:22.400 --> 00:36:25.760
+time they have a lot of abandoned or a
+
+00:36:25.760 --> 00:36:28.000
+lot of orphan sessions which are not
+
+00:36:28.000 --> 00:36:30.160
+really active but they're still in your
+
+00:36:30.160 --> 00:36:32.000
+database since you never actually
+
+00:36:32.000 --> 00:36:36.800
+deleted them. So you have a task or a
+
+00:36:36.800 --> 00:36:39.760
+recurring task which executes let's say
+
+00:36:39.760 --> 00:36:42.480
+in every 3 months or in every 2 months
+
+00:36:42.480 --> 00:36:46.160
+or in every month end of the month or
+
+00:36:46.160 --> 00:36:48.079
+starting of the month what it does it
+
+00:36:48.079 --> 00:36:50.320
+goes through all the orphan sessions all
+
+00:36:50.320 --> 00:36:52.960
+the sessions which are not active and
+
+00:36:52.960 --> 00:36:54.280
+it's been a long
+
+00:36:54.280 --> 00:36:58.079
+time. So you actually go and delete them
+
+00:36:58.079 --> 00:36:59.920
+from your database. so that you have
+
+00:36:59.920 --> 00:37:03.280
+some free storage. The orphan sessions
+
+00:37:03.280 --> 00:37:05.839
+are not taking unused space in your
+
+00:37:05.839 --> 00:37:08.480
+database. So those are some examples of
+
+00:37:08.480 --> 00:37:11.040
+recurring tasks. Then we also have chain
+
+00:37:11.040 --> 00:37:14.320
+tasks. Chain task basically have parent
+
+00:37:14.320 --> 00:37:16.960
+child relationship between different
+
+00:37:16.960 --> 00:37:20.079
+different kinds of task. So let's say
+
+00:37:20.079 --> 00:37:24.320
+you have an LMS platform. LMS means
+
+00:37:24.320 --> 00:37:26.800
+learning management system. So some of
+
+00:37:26.800 --> 00:37:29.280
+the popular LMS platforms are let's say
+
+00:37:29.280 --> 00:37:32.640
+Udemy etc. Right now let's imagine you
+
+00:37:32.640 --> 00:37:36.960
+have an LMS platform of your own and
+
+00:37:36.960 --> 00:37:40.000
+what happens the user the instructor
+
+00:37:40.000 --> 00:37:42.640
+whoever is creating courses in that
+
+00:37:42.640 --> 00:37:45.760
+platform they can come into the platform
+
+00:37:45.760 --> 00:37:48.160
+and they can create a new course and for
+
+00:37:48.160 --> 00:37:49.839
+creating a new course what do they have
+
+00:37:49.839 --> 00:37:51.760
+to do? What they have to do is they have
+
+00:37:51.760 --> 00:37:54.480
+to upload videos. they have to upload
+
+00:37:54.480 --> 00:37:57.760
+videos into the platform. Right? Now a
+
+00:37:57.760 --> 00:38:00.079
+typical workflow of uploading videos
+
+00:38:00.079 --> 00:38:03.040
+into an LMS platform might look like the
+
+00:38:03.040 --> 00:38:05.680
+user comes they click on upload video
+
+00:38:05.680 --> 00:38:07.520
+and they select the video that they want
+
+00:38:07.520 --> 00:38:10.079
+to upload and they click enter and the
+
+00:38:10.079 --> 00:38:13.280
+video starts uploading and the
+
+00:38:13.280 --> 00:38:15.599
+technically how it works is the front
+
+00:38:15.599 --> 00:38:18.960
+end takes that video and it immediately
+
+00:38:18.960 --> 00:38:20.800
+the back end immediately sends an
+
+00:38:20.800 --> 00:38:23.119
+acknowledgement so that the request is
+
+00:38:23.119 --> 00:38:26.320
+not blocked but the uploading process is
+
+00:38:26.320 --> 00:38:28.880
+in progress. address right it can be
+
+00:38:28.880 --> 00:38:31.520
+uploaded to S3 using a pre-signed URL
+
+00:38:31.520 --> 00:38:34.119
+right the implementation can be
+
+00:38:34.119 --> 00:38:38.079
+different after the video is uploaded it
+
+00:38:38.079 --> 00:38:40.800
+number of tasks can be triggered the
+
+00:38:40.800 --> 00:38:42.880
+first task can be the video has to be
+
+00:38:42.880 --> 00:38:46.960
+taken and it has to be processed so that
+
+00:38:46.960 --> 00:38:48.720
+the video is available in different
+
+00:38:48.720 --> 00:38:50.560
+different resolutions depending on the
+
+00:38:50.560 --> 00:38:54.000
+network condition of the user or the
+
+00:38:54.000 --> 00:38:56.079
+device of the user etc right the video
+
+00:38:56.079 --> 00:38:58.640
+has to be encoded to different formats
+
+00:38:58.640 --> 00:39:01.040
+to cater to a wide range of network
+
+00:39:01.040 --> 00:39:03.680
+conditions and a wide range of devices.
+
+00:39:03.680 --> 00:39:06.560
+So that is your first task and after
+
+00:39:06.560 --> 00:39:09.359
+that video is processed and second task
+
+00:39:09.359 --> 00:39:12.160
+has to be triggered which depends on the
+
+00:39:12.160 --> 00:39:14.240
+first task which is the video has to be
+
+00:39:14.240 --> 00:39:17.359
+encoded first. Now the second task is
+
+00:39:17.359 --> 00:39:19.599
+the thumbnails for that video has to be
+
+00:39:19.599 --> 00:39:22.240
+generated right after the video is
+
+00:39:22.240 --> 00:39:25.040
+encoded to a particular format so that
+
+00:39:25.040 --> 00:39:27.760
+that video can be served efficiently
+
+00:39:27.760 --> 00:39:30.560
+from different different CDNs uh content
+
+00:39:30.560 --> 00:39:33.200
+delivery networks or whatever platforms
+
+00:39:33.200 --> 00:39:35.359
+that you're using. After the video is
+
+00:39:35.359 --> 00:39:37.760
+encoded then we have to trigger a
+
+00:39:37.760 --> 00:39:40.400
+different task so that the thumbnails
+
+00:39:40.400 --> 00:39:42.800
+for that video has to be generated.
+
+00:39:42.800 --> 00:39:45.119
+After the thumbnail has been generated,
+
+00:39:45.119 --> 00:39:47.760
+now we have to trigger another task
+
+00:39:47.760 --> 00:39:50.800
+which is those thumbnail images they
+
+00:39:50.800 --> 00:39:54.079
+have to be processed so that we have
+
+00:39:54.079 --> 00:39:56.640
+different different resolutions of the
+
+00:39:56.640 --> 00:39:58.400
+same thumbnail images for different
+
+00:39:58.400 --> 00:40:00.280
+network conditions and for different
+
+00:40:00.280 --> 00:40:03.760
+devices. Now this thumbnail image
+
+00:40:03.760 --> 00:40:05.760
+processing task depends on thumbnail
+
+00:40:05.760 --> 00:40:08.400
+generation task. But at the same time
+
+00:40:08.400 --> 00:40:10.960
+after the video is encoded at the same
+
+00:40:10.960 --> 00:40:13.359
+time we started the thumbnail generation
+
+00:40:13.359 --> 00:40:16.160
+task we can parallelly start another
+
+00:40:16.160 --> 00:40:19.400
+task which is transcription generation
+
+00:40:19.400 --> 00:40:22.400
+right the audio transcription generation
+
+00:40:22.400 --> 00:40:24.880
+to show to the user when the video is
+
+00:40:24.880 --> 00:40:27.520
+playing the basically the subtitles. Now
+
+00:40:27.520 --> 00:40:30.079
+this task the audio transcription
+
+00:40:30.079 --> 00:40:32.800
+generation and this task the thumbnail
+
+00:40:32.800 --> 00:40:34.640
+generation since they are not dependent
+
+00:40:34.640 --> 00:40:36.640
+on each other they can be started
+
+00:40:36.640 --> 00:40:38.880
+parallelly but they both depend on the
+
+00:40:38.880 --> 00:40:41.640
+task that the video has to be encoded
+
+00:40:41.640 --> 00:40:45.280
+first. So this kind of interaction this
+
+00:40:45.280 --> 00:40:49.119
+kind of task chaining this is what we
+
+00:40:49.119 --> 00:40:52.240
+mean when we say chain task or tasks
+
+00:40:52.240 --> 00:40:54.720
+which have a parent child relationship
+
+00:40:54.720 --> 00:40:57.440
+right or some kind of hierarchy. A
+
+00:40:57.440 --> 00:40:59.839
+particular task can only be triggered
+
+00:40:59.839 --> 00:41:03.040
+once the parent task is triggered and
+
+00:41:03.040 --> 00:41:05.359
+successfully completed first. Right?
+
+00:41:05.359 --> 00:41:08.240
+Those are examples of chain task. Then
+
+00:41:08.240 --> 00:41:11.359
+we have batch tasks. So one example of
+
+00:41:11.359 --> 00:41:14.079
+batch task from a real world example is
+
+00:41:14.079 --> 00:41:17.119
+let's say you have a SAS and you have a
+
+00:41:17.119 --> 00:41:20.800
+button where the user can click on
+
+00:41:20.800 --> 00:41:24.160
+delete account right a lot of SAS
+
+00:41:24.160 --> 00:41:26.480
+platforms offer this feature where you
+
+00:41:26.480 --> 00:41:29.200
+can delete your account now what happens
+
+00:41:29.200 --> 00:41:31.000
+when the user actually deletes that
+
+00:41:31.000 --> 00:41:34.400
+account you don't actually the front end
+
+00:41:34.400 --> 00:41:36.480
+cannot just make an API call and the
+
+00:41:36.480 --> 00:41:38.480
+back end cannot just go through all the
+
+00:41:38.480 --> 00:41:40.960
+data of the user in in the database and
+
+00:41:40.960 --> 00:41:42.880
+they cannot just delete it in the same
+
+00:41:42.880 --> 00:41:47.200
+request, right? Since if it's a big
+
+00:41:47.200 --> 00:41:49.440
+platform, the user might have a lot of
+
+00:41:49.440 --> 00:41:52.960
+data, right? And they might have data in
+
+00:41:52.960 --> 00:41:55.280
+a database which are spread across
+
+00:41:55.280 --> 00:41:57.119
+different different shards or different
+
+00:41:57.119 --> 00:41:59.200
+different regions etc. Right? There can
+
+00:41:59.200 --> 00:42:00.400
+be a lot of different types of
+
+00:42:00.400 --> 00:42:02.079
+conditions and lot of different types of
+
+00:42:02.079 --> 00:42:04.319
+data of a user that we have in the
+
+00:42:04.319 --> 00:42:08.720
+platform and all of those cannot be
+
+00:42:08.720 --> 00:42:11.200
+deleted in a single request response
+
+00:42:11.200 --> 00:42:14.079
+life cycle. Even if it can be deleted,
+
+00:42:14.079 --> 00:42:17.280
+it might take let's say more than 40 or
+
+00:42:17.280 --> 00:42:20.480
+50 seconds or let's say worst case more
+
+00:42:20.480 --> 00:42:23.520
+than a minute, right? And we cannot
+
+00:42:23.520 --> 00:42:26.319
+stall or we cannot block an API call for
+
+00:42:26.319 --> 00:42:30.160
+that long. And for that reason what
+
+00:42:30.160 --> 00:42:33.119
+happens whenever the delete account API
+
+00:42:33.119 --> 00:42:35.839
+call is made what we do we immediately
+
+00:42:35.839 --> 00:42:38.640
+respond back with a successful uh
+
+00:42:38.640 --> 00:42:42.160
+response like 200 and we say that your
+
+00:42:42.160 --> 00:42:45.599
+account deletion task is in progress and
+
+00:42:45.599 --> 00:42:48.200
+the user is logged out from the platform
+
+00:42:48.200 --> 00:42:51.280
+and they are given some kind of grace
+
+00:42:51.280 --> 00:42:54.240
+period that you have 3 days or you have
+
+00:42:54.240 --> 00:42:56.960
+7 days to log back into the account and
+
+00:42:56.960 --> 00:42:59.599
+cancel the deletion process or the
+
+00:42:59.599 --> 00:43:01.760
+account will be permanently deleted
+
+00:43:01.760 --> 00:43:04.160
+after the end of 3 days. That can be one
+
+00:43:04.160 --> 00:43:07.359
+use case or the second use case is let's
+
+00:43:07.359 --> 00:43:08.720
+say you don't have a grace period.
+
+00:43:08.720 --> 00:43:12.319
+You're not a big platform like AWS. In
+
+00:43:12.319 --> 00:43:15.520
+that case, what you do the moment the
+
+00:43:15.520 --> 00:43:17.680
+delete account API call is made the
+
+00:43:17.680 --> 00:43:20.119
+front end immediately receives the
+
+00:43:20.119 --> 00:43:22.960
+successful response that the back end
+
+00:43:22.960 --> 00:43:25.760
+sends back and it logs the user out. And
+
+00:43:25.760 --> 00:43:28.640
+for that user the account is deleted
+
+00:43:28.640 --> 00:43:31.200
+permanently from our platform. But what
+
+00:43:31.200 --> 00:43:34.000
+exactly happens is the back end takes
+
+00:43:34.000 --> 00:43:35.520
+whenever the back end receives the
+
+00:43:35.520 --> 00:43:38.000
+delete account API call. What it does?
+
+00:43:38.000 --> 00:43:40.079
+It creates a task which is delete
+
+00:43:40.079 --> 00:43:42.960
+account and it pushes that task into the
+
+00:43:42.960 --> 00:43:45.599
+queue and it immediately responds back a
+
+00:43:45.599 --> 00:43:48.880
+successful response like 200 and the
+
+00:43:48.880 --> 00:43:52.319
+front end does it job. And for the back
+
+00:43:52.319 --> 00:43:56.160
+end what happens the consumer which is
+
+00:43:56.160 --> 00:43:58.880
+responsible for actually performing the
+
+00:43:58.880 --> 00:44:01.680
+task of deleting an account it picks
+
+00:44:01.680 --> 00:44:04.480
+that task from the queue and it starts
+
+00:44:04.480 --> 00:44:07.040
+the deletion process which might be
+
+00:44:07.040 --> 00:44:08.960
+going through all the resources of the
+
+00:44:08.960 --> 00:44:10.720
+user. Let's say if it's a project
+
+00:44:10.720 --> 00:44:12.800
+management application going through all
+
+00:44:12.800 --> 00:44:14.680
+the projects where the user is the
+
+00:44:14.680 --> 00:44:18.319
+owner. So removing all the entities of
+
+00:44:18.319 --> 00:44:20.720
+the user from that project and then
+
+00:44:20.720 --> 00:44:22.240
+deleting the profile of the user,
+
+00:44:22.240 --> 00:44:25.040
+deleting the assets of the user like
+
+00:44:25.040 --> 00:44:28.480
+logos, cover images and then at last
+
+00:44:28.480 --> 00:44:30.720
+actually deleting the user account,
+
+00:44:30.720 --> 00:44:33.280
+right? Then sending some kind of email
+
+00:44:33.280 --> 00:44:34.960
+to the user that your account has been
+
+00:44:34.960 --> 00:44:37.440
+deleted etc etc. So all of those things
+
+00:44:37.440 --> 00:44:40.319
+happen in background which means our API
+
+00:44:40.319 --> 00:44:43.040
+call is not blocked and that is an
+
+00:44:43.040 --> 00:44:46.480
+example of batch tasks right because it
+
+00:44:46.480 --> 00:44:48.960
+involves calling a lot of task from a
+
+00:44:48.960 --> 00:44:52.000
+single task. So delete account task
+
+00:44:52.000 --> 00:44:54.880
+itself can call a lot of tasks for
+
+00:44:54.880 --> 00:44:57.200
+deleting the entities of the user
+
+00:44:57.200 --> 00:44:58.960
+deleting the assets of the user right
+
+00:44:58.960 --> 00:45:01.119
+those can be batch task triggering a lot
+
+00:45:01.119 --> 00:45:03.680
+of task from a single task. Another
+
+00:45:03.680 --> 00:45:06.400
+example of a batch task can be let's say
+
+00:45:06.400 --> 00:45:09.599
+at 12:00 or midnight or at the end of
+
+00:45:09.599 --> 00:45:12.400
+the week you have to send report to a
+
+00:45:12.400 --> 00:45:15.200
+particular user. Now since you are a big
+
+00:45:15.200 --> 00:45:17.440
+platform you have a lot of users. So at
+
+00:45:17.440 --> 00:45:19.920
+the same time you trigger a lot of tasks
+
+00:45:19.920 --> 00:45:22.480
+let's say thousands of tasks which all
+
+00:45:22.480 --> 00:45:24.720
+do the same thing generating a report
+
+00:45:24.720 --> 00:45:27.520
+and sending to the user but since it
+
+00:45:27.520 --> 00:45:30.240
+happens for a lot of user that also we
+
+00:45:30.240 --> 00:45:32.400
+can consider as a batch tasks right
+
+00:45:32.400 --> 00:45:34.000
+sending thousands of reports to
+
+00:45:34.000 --> 00:45:36.480
+thousands of users at a particular
+
+00:45:36.480 --> 00:45:38.720
+interval right those are some of the
+
+00:45:38.720 --> 00:45:41.920
+different types of background tasks that
+
+00:45:41.920 --> 00:45:44.240
+we usually deal with now these are some
+
+00:45:44.240 --> 00:45:47.599
+of the design considerations s that you
+
+00:45:47.599 --> 00:45:50.400
+have to account for when working with
+
+00:45:50.400 --> 00:45:53.280
+task use or working with background task
+
+00:45:53.280 --> 00:45:56.000
+especially when we are talking about
+
+00:45:56.000 --> 00:45:57.280
+scale when you're talking about
+
+00:45:57.280 --> 00:45:59.040
+thousands of users when it's a big
+
+00:45:59.040 --> 00:46:01.359
+platform you're managing the back end of
+
+00:46:01.359 --> 00:46:03.520
+a big platform and it's concerned about
+
+00:46:03.520 --> 00:46:05.119
+the background task processing first
+
+00:46:05.119 --> 00:46:08.079
+thing is it potency this basically means
+
+00:46:08.079 --> 00:46:10.800
+that whatever task that you're creating
+
+00:46:10.800 --> 00:46:12.560
+that you are executing you have to
+
+00:46:12.560 --> 00:46:15.839
+design them in a way that they can be
+
+00:46:15.839 --> 00:46:18.960
+safely executed multiple times without
+
+00:46:18.960 --> 00:46:22.839
+causing any side effects. Right? In case
+
+00:46:22.839 --> 00:46:25.920
+of let's say failure of the task. Let's
+
+00:46:25.920 --> 00:46:29.359
+say for example in our delete account
+
+00:46:29.359 --> 00:46:32.319
+task you have in your in our delete
+
+00:46:32.319 --> 00:46:35.119
+account task in a typical delete account
+
+00:46:35.119 --> 00:46:37.200
+task what you do is we go through all
+
+00:46:37.200 --> 00:46:39.599
+the resources all the entities of the
+
+00:46:39.599 --> 00:46:42.240
+user uh in the database and we start
+
+00:46:42.240 --> 00:46:44.400
+removing them or we start setting them
+
+00:46:44.400 --> 00:46:46.839
+null etc etc depending on our
+
+00:46:46.839 --> 00:46:49.440
+requirements. Now the what we mean by
+
+00:46:49.440 --> 00:46:52.400
+Adamency in that context is you have to
+
+00:46:52.400 --> 00:46:54.960
+do all of them in a particular
+
+00:46:54.960 --> 00:46:57.920
+transaction right a particular
+
+00:46:57.920 --> 00:47:00.400
+transaction so that what happens let's
+
+00:47:00.400 --> 00:47:02.880
+say you start deleting stuff from the
+
+00:47:02.880 --> 00:47:05.839
+database and down the road something
+
+00:47:05.839 --> 00:47:08.160
+fails right it can be something related
+
+00:47:08.160 --> 00:47:11.280
+to database or it can be an external
+
+00:47:11.280 --> 00:47:13.520
+service call right calling an API
+
+00:47:13.520 --> 00:47:15.440
+getting some kind of data of the user
+
+00:47:15.440 --> 00:47:18.079
+etc right it can be anything at this
+
+00:47:18.079 --> 00:47:20.880
+point. If something fails here, if you
+
+00:47:20.880 --> 00:47:22.960
+are executing all of this in a single
+
+00:47:22.960 --> 00:47:24.800
+transaction, what you can do it? You can
+
+00:47:24.800 --> 00:47:27.599
+do a custom roll back, right? A manual
+
+00:47:27.599 --> 00:47:30.800
+roll back. So what happens since this
+
+00:47:30.800 --> 00:47:34.079
+task has failed when the next time the
+
+00:47:34.079 --> 00:47:38.560
+the task Q retries this task, we start
+
+00:47:38.560 --> 00:47:41.599
+from scratch, right? We start from 0%
+
+00:47:41.599 --> 00:47:43.839
+completion. And this is what we mean by
+
+00:47:43.839 --> 00:47:46.000
+item potent. You have to design your
+
+00:47:46.000 --> 00:47:48.480
+tasks in a way that they don't cause any
+
+00:47:48.480 --> 00:47:51.280
+side effects in case something fails
+
+00:47:51.280 --> 00:47:53.760
+down the line and you have to retry that
+
+00:47:53.760 --> 00:47:56.720
+task from scratch. Same way error
+
+00:47:56.720 --> 00:47:58.560
+handling you have to make sure that you
+
+00:47:58.560 --> 00:48:03.040
+have very robust and very extensive
+
+00:48:03.040 --> 00:48:05.359
+error handling in place especially in
+
+00:48:05.359 --> 00:48:07.280
+tasks management systems because
+
+00:48:07.280 --> 00:48:09.520
+everything is happening in a different
+
+00:48:09.520 --> 00:48:11.760
+process right so you have to make sure
+
+00:48:11.760 --> 00:48:14.000
+you don't miss anything you don't miss
+
+00:48:14.000 --> 00:48:16.960
+any bottlenecks you don't miss any edge
+
+00:48:16.960 --> 00:48:19.520
+cases etc etc right so you have to
+
+00:48:19.520 --> 00:48:22.240
+implement robust error handling to catch
+
+00:48:22.240 --> 00:48:26.160
+and to log errors also to redry failed
+
+00:48:26.160 --> 00:48:29.440
+tasks. Right? So this is very important
+
+00:48:29.440 --> 00:48:32.640
+in a task management system. Then you
+
+00:48:32.640 --> 00:48:35.839
+have to set up proper monitoring. And
+
+00:48:35.839 --> 00:48:38.000
+what we mean by monitoring is you have
+
+00:48:38.000 --> 00:48:41.359
+to track the status of how many tasks
+
+00:48:41.359 --> 00:48:43.520
+that you currently have in your queue.
+
+00:48:43.520 --> 00:48:45.920
+What are the number of successful tasks?
+
+00:48:45.920 --> 00:48:47.760
+What are the number of failed tasks? And
+
+00:48:47.760 --> 00:48:49.599
+what is the major reason of failed task?
+
+00:48:49.599 --> 00:48:51.680
+It is. Is it some kind of external
+
+00:48:51.680 --> 00:48:53.839
+service or is it some kind of internal
+
+00:48:53.839 --> 00:48:56.559
+error etc etc right at any point you
+
+00:48:56.559 --> 00:48:59.920
+have to have the complete view of what
+
+00:48:59.920 --> 00:49:02.079
+is the status of your whole task
+
+00:49:02.079 --> 00:49:04.240
+management system so you can use
+
+00:49:04.240 --> 00:49:06.720
+technology like Prometheus right using
+
+00:49:06.720 --> 00:49:10.319
+graphana and tools like that so every
+
+00:49:10.319 --> 00:49:13.440
+time a new task is created you can in
+
+00:49:13.440 --> 00:49:16.319
+insert a new metrics we'll cover things
+
+00:49:16.319 --> 00:49:19.520
+like metrics instrumentation elastic elk
+
+00:49:19.520 --> 00:49:22.079
+stag etc etc all these things related to
+
+00:49:22.079 --> 00:49:25.200
+logs traces monitoring in a different
+
+00:49:25.200 --> 00:49:29.040
+video but we use this technique called
+
+00:49:29.040 --> 00:49:31.920
+metrics where every time something
+
+00:49:31.920 --> 00:49:34.240
+happens some kind of trigger we create a
+
+00:49:34.240 --> 00:49:36.319
+new metrics and we insert it into some
+
+00:49:36.319 --> 00:49:38.559
+kind of stack in this case we have
+
+00:49:38.559 --> 00:49:40.640
+graphana to monitor what are the
+
+00:49:40.640 --> 00:49:43.119
+different metrics currently that our
+
+00:49:43.119 --> 00:49:45.280
+back back end application have and we
+
+00:49:45.280 --> 00:49:47.680
+have ways to persist those metrics in
+
+00:49:47.680 --> 00:49:49.920
+disk different replication techniques
+
+00:49:49.920 --> 00:49:53.359
+etc etc. Right? So for your task
+
+00:49:53.359 --> 00:49:55.119
+processing system you have to have all
+
+00:49:55.119 --> 00:49:57.520
+these monitoring techniques in place so
+
+00:49:57.520 --> 00:49:59.599
+that at all times you can monitor what
+
+00:49:59.599 --> 00:50:02.960
+is the status of your system. Same way
+
+00:50:02.960 --> 00:50:05.200
+you have to design your system in a way
+
+00:50:05.200 --> 00:50:08.400
+that it scales so that down the lane if
+
+00:50:08.400 --> 00:50:12.480
+you require more processing power right
+
+00:50:12.480 --> 00:50:16.480
+let's say you your user base spiked and
+
+00:50:16.480 --> 00:50:18.559
+you have to cater to more users now
+
+00:50:18.559 --> 00:50:20.559
+double the amount of users now so what
+
+00:50:20.559 --> 00:50:22.160
+you have to do is you have to add more
+
+00:50:22.160 --> 00:50:24.559
+number of consumers right so you have to
+
+00:50:24.559 --> 00:50:27.040
+design it in a way that down the lane
+
+00:50:27.040 --> 00:50:29.119
+you can scale your consumers
+
+00:50:29.119 --> 00:50:31.040
+horizontally right you can add more
+
+00:50:31.040 --> 00:50:32.880
+nodes to your consumer customer so that
+
+00:50:32.880 --> 00:50:36.359
+the processing remains as responsive as
+
+00:50:36.359 --> 00:50:39.200
+ever. Same way if you require ordering
+
+00:50:39.200 --> 00:50:40.559
+you have to make sure that whatever
+
+00:50:40.559 --> 00:50:42.319
+library, whatever framework, whatever
+
+00:50:42.319 --> 00:50:44.880
+task you that you are using, they
+
+00:50:44.880 --> 00:50:48.400
+support ordered delivery. Right? Tasks
+
+00:50:48.400 --> 00:50:50.160
+have to be executed in a particular
+
+00:50:50.160 --> 00:50:52.640
+order. You have to make sure that your
+
+00:50:52.640 --> 00:50:54.400
+particular library or framework supports
+
+00:50:54.400 --> 00:50:56.319
+that. Same way we also have rate
+
+00:50:56.319 --> 00:50:58.800
+limiting. So if your task interact with
+
+00:50:58.800 --> 00:51:01.040
+external services, you have to implement
+
+00:51:01.040 --> 00:51:03.440
+proper rate limiting to prevent
+
+00:51:03.440 --> 00:51:05.440
+overloading those services, right?
+
+00:51:05.440 --> 00:51:08.160
+Because those services also charge you
+
+00:51:08.160 --> 00:51:10.800
+for number of API calls and they also
+
+00:51:10.800 --> 00:51:13.359
+have their own API rate limiting or
+
+00:51:13.359 --> 00:51:16.160
+technique etc etc right so you have to
+
+00:51:16.160 --> 00:51:18.200
+take this also into
+
+00:51:18.200 --> 00:51:20.480
+consideration while designing your
+
+00:51:20.480 --> 00:51:22.800
+tasks. So these are some of the design
+
+00:51:22.800 --> 00:51:24.960
+considerations you have to keep in mind
+
+00:51:24.960 --> 00:51:26.640
+when you're working with a task
+
+00:51:26.640 --> 00:51:28.319
+management or background task management
+
+00:51:28.319 --> 00:51:30.079
+system. Now talking about some of the
+
+00:51:30.079 --> 00:51:33.200
+best practices that I can recommend from
+
+00:51:33.200 --> 00:51:35.520
+my own experience of dealing with these
+
+00:51:35.520 --> 00:51:37.680
+task background task management systems
+
+00:51:37.680 --> 00:51:40.160
+is the first thing is keep your task
+
+00:51:40.160 --> 00:51:43.040
+small and focused which basically means
+
+00:51:43.040 --> 00:51:45.680
+a single task should only be concerned
+
+00:51:45.680 --> 00:51:49.520
+about a single processing unit. Right?
+
+00:51:49.520 --> 00:51:52.079
+You should not do a lot of things in a
+
+00:51:52.079 --> 00:51:54.880
+single task. So you have to design your
+
+00:51:54.880 --> 00:51:57.520
+task in a way that you have to divide
+
+00:51:57.520 --> 00:51:59.319
+the responsibilities between different
+
+00:51:59.319 --> 00:52:03.839
+tasks so that if one task fails it does
+
+00:52:03.839 --> 00:52:07.200
+not affect other tasks. If the one task
+
+00:52:07.200 --> 00:52:10.079
+one processing is dependent on a
+
+00:52:10.079 --> 00:52:11.920
+different task then what you can do is
+
+00:52:11.920 --> 00:52:14.720
+you can go for chain task right. You can
+
+00:52:14.720 --> 00:52:17.040
+have a parent child relationship so that
+
+00:52:17.040 --> 00:52:21.359
+a task can be scaled in that way so that
+
+00:52:21.359 --> 00:52:24.480
+even if the child fails the parent does
+
+00:52:24.480 --> 00:52:26.800
+not fail right the child failing is a
+
+00:52:26.800 --> 00:52:28.960
+different task. So the retrying
+
+00:52:28.960 --> 00:52:31.520
+mechanism can handle that with
+
+00:52:31.520 --> 00:52:34.079
+exponential backoff or whatever. But if
+
+00:52:34.079 --> 00:52:36.240
+you do a lot of things in a single task,
+
+00:52:36.240 --> 00:52:38.559
+what happens is even if the topmost
+
+00:52:38.559 --> 00:52:40.960
+processing is successful but somewhere
+
+00:52:40.960 --> 00:52:42.960
+down the lane something fails then the
+
+00:52:42.960 --> 00:52:44.960
+whole thing has to be repeated all over
+
+00:52:44.960 --> 00:52:47.760
+again right and if you're trying to add
+
+00:52:47.760 --> 00:52:50.240
+a lot of stuff into a single task then
+
+00:52:50.240 --> 00:52:54.319
+that wastes a lot of processing power of
+
+00:52:54.319 --> 00:52:56.960
+your CPU of your consumer of your server
+
+00:52:56.960 --> 00:52:59.839
+right so if you keep your task focused
+
+00:52:59.839 --> 00:53:02.880
+and small it's easier to scale it's
+
+00:53:02.880 --> 00:53:06.559
+easier to avoid bugs and it's easier to
+
+00:53:06.559 --> 00:53:08.720
+monitor them, right? And it's also
+
+00:53:08.720 --> 00:53:10.559
+easier for your queue to implement
+
+00:53:10.559 --> 00:53:13.200
+different mechanisms like retries, etc.
+
+00:53:13.200 --> 00:53:16.160
+Same way, always try to avoid longunning
+
+00:53:16.160 --> 00:53:19.359
+tasks. If you have a task that takes a
+
+00:53:19.359 --> 00:53:21.599
+long time to complete, break it down to
+
+00:53:21.599 --> 00:53:24.240
+smaller and more manageable chunks.
+
+00:53:24.240 --> 00:53:27.040
+Right? As I said, this is something
+
+00:53:27.040 --> 00:53:28.800
+similar to the above point. If you have
+
+00:53:28.800 --> 00:53:31.920
+a task which is doing a lot of stuff
+
+00:53:31.920 --> 00:53:33.760
+then of course it's going to take a lot
+
+00:53:33.760 --> 00:53:37.280
+of time which is a signal to you that
+
+00:53:37.280 --> 00:53:39.359
+it's about time that you divide this
+
+00:53:39.359 --> 00:53:41.680
+particular task into different task
+
+00:53:41.680 --> 00:53:44.160
+either different tasks which are
+
+00:53:44.160 --> 00:53:46.400
+concurrently processed or different
+
+00:53:46.400 --> 00:53:48.079
+tasks which have a parent child
+
+00:53:48.079 --> 00:53:49.440
+relationship depending on your
+
+00:53:49.440 --> 00:53:51.520
+requirements. Same way using proper
+
+00:53:51.520 --> 00:53:53.359
+error handling and logging. This is as I
+
+00:53:53.359 --> 00:53:54.880
+said one of the most important things
+
+00:53:54.880 --> 00:53:56.559
+when we are dealing with background task
+
+00:53:56.559 --> 00:53:59.680
+processing. You have to have proper
+
+00:53:59.680 --> 00:54:01.760
+error handling in place so that you give
+
+00:54:01.760 --> 00:54:05.760
+a chance to your queue for retrying and
+
+00:54:05.760 --> 00:54:08.720
+you have all the information you need to
+
+00:54:08.720 --> 00:54:11.359
+debug whatever happened in your task
+
+00:54:11.359 --> 00:54:15.359
+which made it fail or whether it is an
+
+00:54:15.359 --> 00:54:16.880
+external service whether it is an
+
+00:54:16.880 --> 00:54:19.040
+internal error or everything. So you
+
+00:54:19.040 --> 00:54:21.119
+need all these error handling techniques
+
+00:54:21.119 --> 00:54:23.359
+or logging techniques so that it's
+
+00:54:23.359 --> 00:54:25.359
+easier for you to debug things. It's
+
+00:54:25.359 --> 00:54:28.480
+easier for you to monitor things to find
+
+00:54:28.480 --> 00:54:31.440
+out where the problem is and it's also
+
+00:54:31.440 --> 00:54:34.960
+easier for the queue to perform various
+
+00:54:34.960 --> 00:54:37.760
+retrying mechanisms. And at last you
+
+00:54:37.760 --> 00:54:40.079
+have to constantly monitor Q length and
+
+00:54:40.079 --> 00:54:42.480
+worker health which basically means you
+
+00:54:42.480 --> 00:54:44.880
+have to have proper alerting systems in
+
+00:54:44.880 --> 00:54:48.319
+place so that if the Q length exceeds a
+
+00:54:48.319 --> 00:54:50.559
+particular limit you have to come up
+
+00:54:50.559 --> 00:54:52.160
+with different techniques to make it
+
+00:54:52.160 --> 00:54:54.960
+more scalable or if some of the workers
+
+00:54:54.960 --> 00:54:56.880
+are going down for some reason you have
+
+00:54:56.880 --> 00:54:59.760
+to debug them what exactly is the error
+
+00:54:59.760 --> 00:55:02.079
+that is causing them to go down etc etc.
+
+00:55:02.079 --> 00:55:03.760
+You have to have proper alerting
+
+00:55:03.760 --> 00:55:05.920
+mechanism so that at all times you are
+
+00:55:05.920 --> 00:55:09.200
+aware that your system your whole task
+
+00:55:09.200 --> 00:55:11.200
+background task management systems is
+
+00:55:11.200 --> 00:55:14.000
+running smoothly. Now to recap,
+
+00:55:14.000 --> 00:55:16.480
+background tasks are essential for
+
+00:55:16.480 --> 00:55:19.200
+building scalable for building reliable
+
+00:55:19.200 --> 00:55:22.720
+and responsive backend applications and
+
+00:55:22.720 --> 00:55:25.520
+they allow you to offload time consuming
+
+00:55:25.520 --> 00:55:28.720
+and non-critical operations to improve
+
+00:55:28.720 --> 00:55:30.960
+the user experience and to prevent
+
+00:55:30.960 --> 00:55:33.839
+timeouts and to enable redrawing
+
+00:55:33.839 --> 00:55:37.440
+mechanisms for dependency on external
+
+00:55:37.440 --> 00:55:41.839
+services and for heavy processing tasks
+
+00:55:41.839 --> 00:55:43.839
+That's pretty much all about task use
+
+00:55:43.839 --> 00:55:46.000
+that you need to know as a back end
+
+00:55:46.000 --> 00:55:48.240
+engineer.

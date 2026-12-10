@@ -1,0 +1,4423 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.080
+Throughout this playlist, in all these
+
+00:00:02.080 --> 00:00:03.679
+videos, we have been working with the
+
+00:00:03.679 --> 00:00:06.640
+premise that the client always starts
+
+00:00:06.640 --> 00:00:08.080
+the connection. It starts the
+
+00:00:08.080 --> 00:00:09.840
+communication with the server and the
+
+00:00:09.840 --> 00:00:11.759
+server responds back. It is never the
+
+00:00:11.759 --> 00:00:13.440
+other way around. In the real-time
+
+00:00:13.440 --> 00:00:16.000
+systems video, we did some modification
+
+00:00:16.000 --> 00:00:18.000
+to that premise by exploring different
+
+00:00:18.000 --> 00:00:21.279
+patterns of how to make the server send
+
+00:00:21.279 --> 00:00:23.680
+something to the client without the
+
+00:00:23.680 --> 00:00:25.840
+client actively asking. But the core
+
+00:00:25.840 --> 00:00:28.800
+primitive there also was the same thing.
+
+00:00:28.800 --> 00:00:31.519
+The client will always have to establish
+
+00:00:31.519 --> 00:00:34.559
+a connection at some point then only
+
+00:00:34.559 --> 00:00:36.719
+later on in future the server can
+
+00:00:36.719 --> 00:00:39.200
+respond back. That premise has never
+
+00:00:39.200 --> 00:00:41.680
+been broken. And in this video we want
+
+00:00:41.680 --> 00:00:43.760
+to explore a different kind of
+
+00:00:43.760 --> 00:00:46.000
+communication which is going to be a
+
+00:00:46.000 --> 00:00:48.480
+servicetoervice communication primarily
+
+00:00:48.480 --> 00:00:50.719
+between two backends. And why do we need
+
+00:00:50.719 --> 00:00:53.840
+this? We need this kind of communication
+
+00:00:53.840 --> 00:00:57.039
+in scenarios where our back end needs to
+
+00:00:57.039 --> 00:00:59.760
+know about a piece of information from
+
+00:00:59.760 --> 00:01:02.239
+some other back end. And keep this in
+
+00:01:02.239 --> 00:01:04.640
+mind that we are not talking about any
+
+00:01:04.640 --> 00:01:06.880
+browser in between. There will be no
+
+00:01:06.880 --> 00:01:08.799
+stream which will be open by the browser
+
+00:01:08.799 --> 00:01:10.159
+through which the server will
+
+00:01:10.159 --> 00:01:12.159
+communicate. We are purely talking about
+
+00:01:12.159 --> 00:01:14.640
+two services. There is no human involved
+
+00:01:14.640 --> 00:01:16.640
+anywhere. To make the intuition a little
+
+00:01:16.640 --> 00:01:18.720
+concrete, let's take an example. Going
+
+00:01:18.720 --> 00:01:21.200
+back to our taskboard application, let's
+
+00:01:21.200 --> 00:01:24.479
+say our application has a pricing page
+
+00:01:24.479 --> 00:01:27.439
+and we sell a paid plan. And whenever a
+
+00:01:27.439 --> 00:01:29.680
+user makes a purchase through our
+
+00:01:29.680 --> 00:01:31.759
+platform, our payments go through a
+
+00:01:31.759 --> 00:01:33.439
+payment provider something like Stripe,
+
+00:01:33.439 --> 00:01:35.200
+which is one of the biggest payment
+
+00:01:35.200 --> 00:01:36.720
+providers in the world. Then what
+
+00:01:36.720 --> 00:01:40.159
+happens when the payment succeeds, when
+
+00:01:40.159 --> 00:01:42.159
+the payment is successful, we need to
+
+00:01:42.159 --> 00:01:45.119
+remember that the successful operation
+
+00:01:45.119 --> 00:01:47.040
+that we are saying here, this happened
+
+00:01:47.040 --> 00:01:49.759
+in their system, in Stripe system, not
+
+00:01:49.759 --> 00:01:53.360
+ours. So how do we exactly know that we
+
+00:01:53.360 --> 00:01:55.840
+send the payment to Stripe and Stripe
+
+00:01:55.840 --> 00:01:58.399
+was able to receive the payment and no
+
+00:01:58.399 --> 00:02:00.479
+issues happened on their end. The
+
+00:02:00.479 --> 00:02:03.040
+complete operation of us sending the
+
+00:02:03.040 --> 00:02:04.560
+money and them receiving it is
+
+00:02:04.560 --> 00:02:06.399
+completely successful. How do we know
+
+00:02:06.399 --> 00:02:08.720
+that information? So naturally we need
+
+00:02:08.720 --> 00:02:10.879
+some kind of signal and only when we get
+
+00:02:10.879 --> 00:02:13.520
+the signal from Stripe then only we can
+
+00:02:13.520 --> 00:02:16.160
+unlock the plan for that user after they
+
+00:02:16.160 --> 00:02:18.640
+make the purchase. And the constraint
+
+00:02:18.640 --> 00:02:21.520
+here is the system which needs to know
+
+00:02:21.520 --> 00:02:23.840
+about this signal that the payment was
+
+00:02:23.840 --> 00:02:26.080
+successful on strive send. It is not
+
+00:02:26.080 --> 00:02:27.920
+going to be your browser which is open
+
+00:02:27.920 --> 00:02:30.959
+in the users window. Why? Because at any
+
+00:02:30.959 --> 00:02:33.120
+moment there can be some kind of network
+
+00:02:33.120 --> 00:02:34.800
+error because we are talking about our
+
+00:02:34.800 --> 00:02:36.879
+users network not our servers network.
+
+00:02:36.879 --> 00:02:38.720
+So there can be any kind of network
+
+00:02:38.720 --> 00:02:41.440
+error or the user may close the browser
+
+00:02:41.440 --> 00:02:43.920
+tab by mistake or maybe their system
+
+00:02:43.920 --> 00:02:46.480
+crashes because of too much of workload.
+
+00:02:46.480 --> 00:02:49.840
+Anything can happen and if we depend on
+
+00:02:49.840 --> 00:02:52.560
+the browser as a system to receive this
+
+00:02:52.560 --> 00:02:54.480
+signal then that will not be reliable.
+
+00:02:54.480 --> 00:02:56.640
+The signal can be lost in any of these
+
+00:02:56.640 --> 00:02:58.319
+instances. That is number one. The
+
+00:02:58.319 --> 00:03:00.160
+second thing is security. We cannot
+
+00:03:00.160 --> 00:03:02.560
+trust is such a critical operation with
+
+00:03:02.560 --> 00:03:04.879
+such a critical signal that a payment
+
+00:03:04.879 --> 00:03:07.360
+was approved from a client side because
+
+00:03:07.360 --> 00:03:09.760
+through various techniques a clientside
+
+00:03:09.760 --> 00:03:12.159
+operation can be modified. It can cause
+
+00:03:12.159 --> 00:03:14.640
+a lot of security issues. So it has to
+
+00:03:14.640 --> 00:03:17.200
+be our server who gets the signal. Our
+
+00:03:17.200 --> 00:03:19.680
+system should only be the source of
+
+00:03:19.680 --> 00:03:22.000
+truth for all these signals. So what is
+
+00:03:22.000 --> 00:03:25.200
+the first way? How do we know that the
+
+00:03:25.200 --> 00:03:27.599
+payment was successful from the stripes?
+
+00:03:27.599 --> 00:03:29.680
+The very first solution that we can come
+
+00:03:29.680 --> 00:03:31.840
+up with the same way that we did for our
+
+00:03:31.840 --> 00:03:34.159
+realtime systems video the brute force
+
+00:03:34.159 --> 00:03:36.239
+solution the natural intuitive solution
+
+00:03:36.239 --> 00:03:38.879
+is from our server after we send the
+
+00:03:38.879 --> 00:03:41.040
+request to stripe we start a polar let's
+
+00:03:41.040 --> 00:03:43.840
+say every second we make some kind of
+
+00:03:43.840 --> 00:03:46.239
+API call to check the status of the
+
+00:03:46.239 --> 00:03:49.200
+payment and if it is still pending then
+
+00:03:49.200 --> 00:03:51.920
+we keep the polar on the moment
+
+00:03:51.920 --> 00:03:53.920
+something happens some decision happens
+
+00:03:53.920 --> 00:03:56.319
+in stripe system about the payment let's
+
+00:03:56.319 --> 00:03:58.480
+say the payment is fixed field then it
+
+00:03:58.480 --> 00:04:00.560
+sends that data back in the response
+
+00:04:00.560 --> 00:04:02.560
+through the same API that we are pulling
+
+00:04:02.560 --> 00:04:04.560
+with and we update in our database we
+
+00:04:04.560 --> 00:04:06.319
+send the response back to our front end
+
+00:04:06.319 --> 00:04:08.480
+or whatever same way if it is successful
+
+00:04:08.480 --> 00:04:10.640
+then also we update our database we send
+
+00:04:10.640 --> 00:04:13.280
+a signal to the browser that the payment
+
+00:04:13.280 --> 00:04:15.120
+was successful and the user's plan is
+
+00:04:15.120 --> 00:04:17.359
+activated and naturally the brute force
+
+00:04:17.359 --> 00:04:19.199
+solution is never the right solution so
+
+00:04:19.199 --> 00:04:21.600
+what is the problem with this approach
+
+00:04:21.600 --> 00:04:23.600
+first is the delay if you remember the
+
+00:04:23.600 --> 00:04:25.600
+formula from our real-time systems video
+
+00:04:25.600 --> 00:04:27.680
+the average delay in this case is going
+
+00:04:27.680 --> 00:04:29.280
+to be half a second because we are
+
+00:04:29.280 --> 00:04:30.880
+pulling every second. That is number
+
+00:04:30.880 --> 00:04:33.600
+one. The second is all the requests that
+
+00:04:33.600 --> 00:04:35.759
+we are doing which is going to waste. So
+
+00:04:35.759 --> 00:04:38.560
+every time the response is still
+
+00:04:38.560 --> 00:04:40.639
+pending, our request is completely
+
+00:04:40.639 --> 00:04:42.479
+wasted. But one more serious problem
+
+00:04:42.479 --> 00:04:45.759
+here is the load of all these requests.
+
+00:04:45.759 --> 00:04:47.440
+Why? Because let's say the payment
+
+00:04:47.440 --> 00:04:50.400
+provider has around 10,000 merchants
+
+00:04:50.400 --> 00:04:52.560
+like us and all of them are polling
+
+00:04:52.560 --> 00:04:54.400
+every single second. which means the
+
+00:04:54.400 --> 00:04:56.639
+payment provider is getting 10,000
+
+00:04:56.639 --> 00:04:58.400
+requests per second which is reaching
+
+00:04:58.400 --> 00:05:00.479
+their API. So naturally in order to
+
+00:05:00.479 --> 00:05:02.080
+protect their infrastructure very
+
+00:05:02.080 --> 00:05:04.240
+aggressively all these merchants. So now
+
+00:05:04.240 --> 00:05:06.000
+in that situation we cannot even poll
+
+00:05:06.000 --> 00:05:08.240
+every second will be severely rate
+
+00:05:08.240 --> 00:05:10.639
+limited which means that the payment
+
+00:05:10.639 --> 00:05:12.720
+signal that the payment was successful
+
+00:05:12.720 --> 00:05:15.199
+that will fall to the average which is
+
+00:05:15.199 --> 00:05:17.280
+if the polling interval is 60 seconds
+
+00:05:17.280 --> 00:05:19.759
+will fall back to 30 seconds of average
+
+00:05:19.759 --> 00:05:21.680
+delay. So what is the solution here? The
+
+00:05:21.680 --> 00:05:23.919
+solution is to flip the communication
+
+00:05:23.919 --> 00:05:26.800
+direction. So instead of us asking the
+
+00:05:26.800 --> 00:05:29.120
+payment provider every second, we trust
+
+00:05:29.120 --> 00:05:30.800
+the service, the payment provider
+
+00:05:30.800 --> 00:05:32.560
+service that once the payment is
+
+00:05:32.560 --> 00:05:34.320
+successful, they will tell us on their
+
+00:05:34.320 --> 00:05:36.240
+own. We don't have to repeatedly ask
+
+00:05:36.240 --> 00:05:38.320
+them whether it is successful or not.
+
+00:05:38.320 --> 00:05:40.479
+This mechanism of a service
+
+00:05:40.479 --> 00:05:43.039
+communicating back to us once an event
+
+00:05:43.039 --> 00:05:45.440
+happens. This is called as a web hook.
+
+00:05:45.440 --> 00:05:48.000
+Now web hook itself is nothing fancy. It
+
+00:05:48.000 --> 00:05:51.280
+is just a very plain normal looking HTTP
+
+00:05:51.280 --> 00:05:54.000
+post request that the provider or any
+
+00:05:54.000 --> 00:05:57.039
+service sends to us and it does not send
+
+00:05:57.039 --> 00:05:59.600
+to any random endpoint. We provide a
+
+00:05:59.600 --> 00:06:02.560
+particular URL a URL where we are
+
+00:06:02.560 --> 00:06:05.120
+listening we have exposed and we provide
+
+00:06:05.120 --> 00:06:07.600
+that URL to the service so that they can
+
+00:06:07.600 --> 00:06:10.160
+send the event data back to us using
+
+00:06:10.160 --> 00:06:12.400
+this API. So they'll just do a post
+
+00:06:12.400 --> 00:06:14.880
+request to this API endpoint and that's
+
+00:06:14.880 --> 00:06:16.800
+what we call as a web hook. So this
+
+00:06:16.800 --> 00:06:18.960
+whole scenario is like a reverse API
+
+00:06:18.960 --> 00:06:21.520
+call because usually we call our
+
+00:06:21.520 --> 00:06:24.400
+services APIs whenever we need them. But
+
+00:06:24.400 --> 00:06:26.720
+in this scenario they are going to call
+
+00:06:26.720 --> 00:06:29.199
+our API to tell us about a particular
+
+00:06:29.199 --> 00:06:30.960
+event. And to cover a little bit of
+
+00:06:30.960 --> 00:06:33.440
+history, in 2007, a person named Jeff
+
+00:06:33.440 --> 00:06:36.639
+Lindseay, he proposed this idea that the
+
+00:06:36.639 --> 00:06:39.039
+web architecture also needs a concept
+
+00:06:39.039 --> 00:06:41.039
+like the Unix pipe, a communication
+
+00:06:41.039 --> 00:06:44.080
+primitive where there is a way to push
+
+00:06:44.080 --> 00:06:46.720
+output by a service to another service
+
+00:06:46.720 --> 00:06:49.039
+when a particular event happens. and he
+
+00:06:49.039 --> 00:06:50.720
+called them web hooks which are
+
+00:06:50.720 --> 00:06:53.360
+structured like userdefined callbacks
+
+00:06:53.360 --> 00:06:55.680
+which is possible with HTTP post request
+
+00:06:55.680 --> 00:06:57.919
+and it is compared to the Unix pipe is
+
+00:06:57.919 --> 00:07:01.120
+because uh it is similar to rerouting a
+
+00:07:01.120 --> 00:07:03.280
+standard output that we typically do in
+
+00:07:03.280 --> 00:07:05.440
+our terminals. Okay. Then 2 years later
+
+00:07:05.440 --> 00:07:07.520
+some engineers at Google they built a
+
+00:07:07.520 --> 00:07:10.560
+protocol on the same idea for blog feeds
+
+00:07:10.560 --> 00:07:12.960
+and they called that pub subhub. And
+
+00:07:12.960 --> 00:07:15.840
+before we start with the whole web hooks
+
+00:07:15.840 --> 00:07:18.080
+concept I want to cover a small note
+
+00:07:18.080 --> 00:07:20.319
+here because every single provider's
+
+00:07:20.319 --> 00:07:23.360
+documentation they use this a little bit
+
+00:07:23.360 --> 00:07:25.599
+differently. Not all the implementations
+
+00:07:25.599 --> 00:07:28.160
+look similar. So here the provider or
+
+00:07:28.160 --> 00:07:31.520
+the sender is the system where the event
+
+00:07:31.520 --> 00:07:33.840
+actually happens. The consumer or the
+
+00:07:33.840 --> 00:07:36.639
+receiver is us. The endpoint is the URL
+
+00:07:36.639 --> 00:07:38.479
+on our side. The URL that we have
+
+00:07:38.479 --> 00:07:41.280
+exposed that the provider will send a
+
+00:07:41.280 --> 00:07:43.599
+post request to. And an event can be
+
+00:07:43.599 --> 00:07:45.680
+anything that you predefine. For
+
+00:07:45.680 --> 00:07:47.759
+example, a payment getting successful
+
+00:07:47.759 --> 00:07:50.160
+from our previous example or maybe a
+
+00:07:50.160 --> 00:07:52.560
+task moved from one board to another,
+
+00:07:52.560 --> 00:07:54.240
+right? These are called events. What is
+
+00:07:54.240 --> 00:07:57.440
+a delivery? A delivery is just one
+
+00:07:57.440 --> 00:08:00.960
+attempt to send the event to the
+
+00:08:00.960 --> 00:08:02.639
+endpoint. And it is important here
+
+00:08:02.639 --> 00:08:04.720
+because one event can have multiple
+
+00:08:04.720 --> 00:08:06.479
+deliveries which is a very important
+
+00:08:06.479 --> 00:08:09.440
+thing to keep in mind whenever you are
+
+00:08:09.440 --> 00:08:11.360
+working with web hooks. You have to
+
+00:08:11.360 --> 00:08:13.520
+implement with this assumption that the
+
+00:08:13.520 --> 00:08:16.319
+event can be delivered multiple times.
+
+00:08:16.319 --> 00:08:17.919
+And we'll come back to why that is the
+
+00:08:17.919 --> 00:08:20.080
+case. But that is something to keep in
+
+00:08:20.080 --> 00:08:22.639
+mind. A subscription is just our
+
+00:08:22.639 --> 00:08:24.160
+registration in the service which
+
+00:08:24.160 --> 00:08:26.400
+basically says that this is the URL that
+
+00:08:26.400 --> 00:08:28.240
+we are exposing and these are the event
+
+00:08:28.240 --> 00:08:30.400
+types that we'll be expecting before we
+
+00:08:30.400 --> 00:08:32.240
+receive any web hooks. This is the code
+
+00:08:32.240 --> 00:08:33.599
+that is going to receive it. There are
+
+00:08:33.599 --> 00:08:35.760
+three packages here in the main. It sets
+
+00:08:35.760 --> 00:08:38.320
+up one route which is a post request
+
+00:08:38.320 --> 00:08:40.640
+for/hooks/github.
+
+00:08:40.640 --> 00:08:42.640
+The inbox package that is the handler.
+
+00:08:42.640 --> 00:08:44.640
+It reads the complete body. Then it
+
+00:08:44.640 --> 00:08:46.240
+checks the signature using this package
+
+00:08:46.240 --> 00:08:47.839
+called verify. Then it stores the
+
+00:08:47.839 --> 00:08:50.080
+delivery ID and it responds back. That
+
+00:08:50.080 --> 00:08:52.399
+is the typical structure of a web hook
+
+00:08:52.399 --> 00:08:54.480
+handler. And this is the receiver that
+
+00:08:54.480 --> 00:08:56.720
+is running on a Linux machine. It does
+
+00:08:56.720 --> 00:08:59.360
+not have a public address. So for this
+
+00:08:59.360 --> 00:09:02.080
+to receive any kind of communication
+
+00:09:02.080 --> 00:09:03.920
+from the internet, we need to open a
+
+00:09:03.920 --> 00:09:05.760
+tunnel. So that's what I have done here.
+
+00:09:05.760 --> 00:09:08.000
+A tunnel is basically a program which
+
+00:09:08.000 --> 00:09:10.640
+gives a particular port which is not
+
+00:09:10.640 --> 00:09:14.080
+exposed to the internet a public HTTPS
+
+00:09:14.080 --> 00:09:15.839
+address. And we have various services
+
+00:09:15.839 --> 00:09:19.120
+like Enro or Cloudflare tunnel and so
+
+00:09:19.120 --> 00:09:20.720
+on. Anyway, this random host name that
+
+00:09:20.720 --> 00:09:22.959
+you are seeing here, now it forwards to
+
+00:09:22.959 --> 00:09:25.600
+port number 8081. So on the repository,
+
+00:09:25.600 --> 00:09:28.399
+we add a web hook, the same URL, a JSON,
+
+00:09:28.399 --> 00:09:30.480
+a secret, and for now only the push
+
+00:09:30.480 --> 00:09:32.240
+event. And then GitHub pings this new
+
+00:09:32.240 --> 00:09:34.399
+web hook. And here you can see the ping.
+
+00:09:34.399 --> 00:09:36.480
+And when I push a commit, if you see the
+
+00:09:36.480 --> 00:09:38.720
+receiver, you can see that we have
+
+00:09:38.720 --> 00:09:40.880
+received one post request and you can
+
+00:09:40.880 --> 00:09:42.480
+see the event name in the header, a
+
+00:09:42.480 --> 00:09:44.560
+delivery ID, a signature, and the
+
+00:09:44.560 --> 00:09:46.560
+response that we returned, which is 202.
+
+00:09:46.560 --> 00:09:49.040
+GitHub also keeps its own copy of all
+
+00:09:49.040 --> 00:09:51.200
+these items. So if you check recent
+
+00:09:51.200 --> 00:09:53.120
+deliveries, it will show the same
+
+00:09:53.120 --> 00:09:55.120
+headers, the payload and the response
+
+00:09:55.120 --> 00:09:57.680
+that we returned. Okay. Now we want to
+
+00:09:57.680 --> 00:10:00.160
+take a closer look at what actually did
+
+00:10:00.160 --> 00:10:01.760
+we receive. First thing as we have
+
+00:10:01.760 --> 00:10:04.080
+already discussed a post request to the
+
+00:10:04.080 --> 00:10:06.720
+URL we have exposed. Then a content type
+
+00:10:06.720 --> 00:10:08.800
+header which says that the body is JSON
+
+00:10:08.800 --> 00:10:10.640
+which is obvious because we are
+
+00:10:10.640 --> 00:10:12.720
+expecting JSON. Then there is a header
+
+00:10:12.720 --> 00:10:14.880
+which says what is the type of the event
+
+00:10:14.880 --> 00:10:17.440
+which is X GitHub event. And then we
+
+00:10:17.440 --> 00:10:18.959
+also have a header with a unique
+
+00:10:18.959 --> 00:10:20.959
+delivery ID with a key X GitHub
+
+00:10:20.959 --> 00:10:22.720
+delivery. Then we also have a signature
+
+00:10:22.720 --> 00:10:26.240
+header with XHub signature 256 which we
+
+00:10:26.240 --> 00:10:27.839
+are going to come back to the whole
+
+00:10:27.839 --> 00:10:30.000
+signature process. And then we have a
+
+00:10:30.000 --> 00:10:32.480
+body the complete event data as JSON.
+
+00:10:32.480 --> 00:10:35.040
+Now how does the provider who is sending
+
+00:10:35.040 --> 00:10:37.519
+the web hook will know that the delivery
+
+00:10:37.519 --> 00:10:39.600
+was successful. The answer is like any
+
+00:10:39.600 --> 00:10:41.839
+other HTTP request, the provider is
+
+00:10:41.839 --> 00:10:43.839
+going to depend on the status code. So
+
+00:10:43.839 --> 00:10:46.800
+any response with the status code in the
+
+00:10:46.800 --> 00:10:49.200
+series of 200 will be considered as
+
+00:10:49.200 --> 00:10:52.399
+success. It can be 200 or 2002 that does
+
+00:10:52.399 --> 00:10:54.320
+not really matter in most cases. But if
+
+00:10:54.320 --> 00:10:56.880
+you send any other status code like 300
+
+00:10:56.880 --> 00:10:58.959
+or 400, then that will always be
+
+00:10:58.959 --> 00:11:02.320
+considered as a failure. Then the second
+
+00:11:02.320 --> 00:11:04.480
+condition is the time. For example, if
+
+00:11:04.480 --> 00:11:07.680
+we take GitHub as example, you only have
+
+00:11:07.680 --> 00:11:10.480
+10 seconds to respond back to the web
+
+00:11:10.480 --> 00:11:12.399
+hook to the post request. Similarly,
+
+00:11:12.399 --> 00:11:15.760
+Shopify has the time constraint of 5
+
+00:11:15.760 --> 00:11:18.160
+seconds. For Slack, it is going to be 3
+
+00:11:18.160 --> 00:11:20.240
+seconds. Same for Microsoft Graph. If
+
+00:11:20.240 --> 00:11:22.800
+you are working with Outlook APIs and
+
+00:11:22.800 --> 00:11:25.040
+all, so it is important that whatever
+
+00:11:25.040 --> 00:11:27.040
+provider that we are using, we check the
+
+00:11:27.040 --> 00:11:28.880
+documentation and we check this time
+
+00:11:28.880 --> 00:11:30.800
+that the provider has assigned us to
+
+00:11:30.800 --> 00:11:33.040
+respond back. If we don't then they are
+
+00:11:33.040 --> 00:11:35.040
+going to consider that as a failure. And
+
+00:11:35.040 --> 00:11:37.279
+of course in cases of failure also all
+
+00:11:37.279 --> 00:11:39.360
+these providers have their own retry
+
+00:11:39.360 --> 00:11:41.200
+mechanism which we'll cover in a bit.
+
+00:11:41.200 --> 00:11:43.040
+Now what does the registration process
+
+00:11:43.040 --> 00:11:46.399
+looks like? What does the process of us
+
+00:11:46.399 --> 00:11:48.880
+providing or exposing our endpoint to
+
+00:11:48.880 --> 00:11:50.800
+our provider looks like? The web hook
+
+00:11:50.800 --> 00:11:53.680
+registration form usually has a URL, a
+
+00:11:53.680 --> 00:11:55.680
+secret and a list of event types. One
+
+00:11:55.680 --> 00:11:57.760
+advice here is if you have multiple
+
+00:11:57.760 --> 00:11:59.680
+providers integrated in your backend
+
+00:11:59.680 --> 00:12:01.600
+service which most likely you have
+
+00:12:01.600 --> 00:12:04.160
+because if you have a fairly complicated
+
+00:12:04.160 --> 00:12:06.240
+fairly advanced back end then you are
+
+00:12:06.240 --> 00:12:07.839
+most likely interacting with multiple
+
+00:12:07.839 --> 00:12:09.600
+providers. For example, let's say you
+
+00:12:09.600 --> 00:12:11.600
+have a GitHub integration and a Stripe
+
+00:12:11.600 --> 00:12:13.519
+integration. So the advice here is you
+
+00:12:13.519 --> 00:12:16.160
+should always keep different URLs for
+
+00:12:16.160 --> 00:12:18.079
+each provider. So for GitHub it should
+
+00:12:18.079 --> 00:12:20.959
+be something like /hooks/github
+
+00:12:20.959 --> 00:12:22.480
+and for stripe it should be something
+
+00:12:22.480 --> 00:12:24.959
+like /hooks/stripe.
+
+00:12:24.959 --> 00:12:26.320
+You should never generalize them
+
+00:12:26.320 --> 00:12:28.720
+something like /h hooks/callback.
+
+00:12:28.720 --> 00:12:31.279
+Each provider should get its own URL.
+
+00:12:31.279 --> 00:12:33.839
+Why? Because each provider has their own
+
+00:12:33.839 --> 00:12:36.320
+set of headers, their own style of
+
+00:12:36.320 --> 00:12:38.880
+signatures and they have different retry
+
+00:12:38.880 --> 00:12:42.000
+mechanisms. All of those are specific to
+
+00:12:42.000 --> 00:12:43.440
+the handler that you're going to
+
+00:12:43.440 --> 00:12:45.279
+register for that provider and you have
+
+00:12:45.279 --> 00:12:46.959
+to keep all that into account in the
+
+00:12:46.959 --> 00:12:49.760
+handler logic. So it is always a good
+
+00:12:49.760 --> 00:12:51.920
+idea to separate the endpoints, the
+
+00:12:51.920 --> 00:12:53.440
+handlers and everything based on the
+
+00:12:53.440 --> 00:12:55.440
+providers. Some of the providers also
+
+00:12:55.440 --> 00:12:58.240
+add an extra step before they start
+
+00:12:58.240 --> 00:12:59.839
+sending their first event which is
+
+00:12:59.839 --> 00:13:01.600
+called a handshake. Handshake basically
+
+00:13:01.600 --> 00:13:04.160
+means that the provider will first send
+
+00:13:04.160 --> 00:13:06.480
+a request to the new URL that you just
+
+00:13:06.480 --> 00:13:08.800
+registered and it will wait for a
+
+00:13:08.800 --> 00:13:10.720
+specific answer and once it receives the
+
+00:13:10.720 --> 00:13:12.720
+answer then it will start sending
+
+00:13:12.720 --> 00:13:14.639
+whatever that you are registering for.
+
+00:13:14.639 --> 00:13:17.440
+To take a few examples for Microsoft
+
+00:13:17.440 --> 00:13:20.000
+graph it will expect you to send a
+
+00:13:20.000 --> 00:13:21.760
+validation token that you need to return
+
+00:13:21.760 --> 00:13:24.160
+in plain text. Similarly for Discord, it
+
+00:13:24.160 --> 00:13:26.399
+sends a ping message and it will expect
+
+00:13:26.399 --> 00:13:28.720
+a pong message in response. For Amazon
+
+00:13:28.720 --> 00:13:31.040
+SNS, it will send you a subscription
+
+00:13:31.040 --> 00:13:33.440
+confirmation message and a URL which
+
+00:13:33.440 --> 00:13:35.839
+you'll have to visit and do a certain
+
+00:13:35.839 --> 00:13:38.399
+operation. Why do they do all this? Why
+
+00:13:38.399 --> 00:13:40.720
+do they add this extra step? Because a
+
+00:13:40.720 --> 00:13:43.279
+web hook system whatever URL that you
+
+00:13:43.279 --> 00:13:45.600
+provide during the registration, it will
+
+00:13:45.600 --> 00:13:47.680
+call that URL. It will send the events
+
+00:13:47.680 --> 00:13:50.240
+to the URL. It means that if there is no
+
+00:13:50.240 --> 00:13:52.240
+handshake mechanism for web hook
+
+00:13:52.240 --> 00:13:55.120
+registration, anyone a malintentioned
+
+00:13:55.120 --> 00:13:57.279
+person they can register a victim's
+
+00:13:57.279 --> 00:13:59.120
+address to a system that they are trying
+
+00:13:59.120 --> 00:14:01.279
+to target and they can redirect a
+
+00:14:01.279 --> 00:14:03.279
+provider let's say AWS provider or
+
+00:14:03.279 --> 00:14:05.279
+stripe provider or GitHub provider by
+
+00:14:05.279 --> 00:14:07.600
+signing up for all the event types and
+
+00:14:07.600 --> 00:14:10.160
+continuously sending all these events to
+
+00:14:10.160 --> 00:14:12.720
+the victim as a form of DOS attack. One
+
+00:14:12.720 --> 00:14:14.720
+more practical thing that you'll face
+
+00:14:14.720 --> 00:14:17.920
+frequently while developing in local is
+
+00:14:17.920 --> 00:14:20.480
+a web hook request by its nature is a
+
+00:14:20.480 --> 00:14:22.639
+inbound request. Which means a request
+
+00:14:22.639 --> 00:14:25.120
+which is coming from the internet to
+
+00:14:25.120 --> 00:14:27.120
+your system. Which means that if your
+
+00:14:27.120 --> 00:14:29.199
+laptop while at least you are doing
+
+00:14:29.199 --> 00:14:31.279
+local development is behind a home
+
+00:14:31.279 --> 00:14:33.279
+router which most of our laptops are
+
+00:14:33.279 --> 00:14:35.360
+then these routers these consumer home
+
+00:14:35.360 --> 00:14:37.120
+routers they do not really forward
+
+00:14:37.120 --> 00:14:40.079
+requests to the devices which they have
+
+00:14:40.079 --> 00:14:41.760
+received from the internet for obvious
+
+00:14:41.760 --> 00:14:44.240
+reasons and on top of that the address
+
+00:14:44.240 --> 00:14:46.720
+local host does not really mean anything
+
+00:14:46.720 --> 00:14:48.880
+to any server that is operating in the
+
+00:14:48.880 --> 00:14:50.959
+internet. They work with domain names
+
+00:14:50.959 --> 00:14:53.360
+and IP addresses. So during development
+
+00:14:53.360 --> 00:14:56.000
+if you implemented a feature then a web
+
+00:14:56.000 --> 00:14:58.399
+hook event cannot really reach you. it
+
+00:14:58.399 --> 00:15:01.120
+cannot reach your laptop. And for that
+
+00:15:01.120 --> 00:15:03.440
+exact scenario during development if you
+
+00:15:03.440 --> 00:15:04.880
+want to test your feature you have to
+
+00:15:04.880 --> 00:15:07.120
+use a tunnel something like enrock or
+
+00:15:07.120 --> 00:15:09.600
+cloudflare all these tunnel services
+
+00:15:09.600 --> 00:15:12.480
+they will give you a temporary HTTPS
+
+00:15:12.480 --> 00:15:14.959
+endpoint and you can use that URL to
+
+00:15:14.959 --> 00:15:17.040
+register for your web hooks so that
+
+00:15:17.040 --> 00:15:19.760
+whenever a event is received on that URL
+
+00:15:19.760 --> 00:15:21.760
+they forward that to your local port
+
+00:15:21.760 --> 00:15:23.360
+through a very secure mechanism and then
+
+00:15:23.360 --> 00:15:24.880
+you can test whatever implementation
+
+00:15:24.880 --> 00:15:27.600
+that you have done and if you have not
+
+00:15:27.600 --> 00:15:31.040
+noticed a major major security threat to
+
+00:15:31.040 --> 00:15:33.199
+this whole web hooks concept. Let me
+
+00:15:33.199 --> 00:15:35.440
+point that out for you. The endpoint
+
+00:15:35.440 --> 00:15:37.199
+that we talked about that we are going
+
+00:15:37.199 --> 00:15:40.480
+to expose for our external provider
+
+00:15:40.480 --> 00:15:42.399
+during registration that endpoint is
+
+00:15:42.399 --> 00:15:45.360
+going to be a public URL and it is going
+
+00:15:45.360 --> 00:15:47.360
+to receive a post request with some kind
+
+00:15:47.360 --> 00:15:49.920
+of data and what is the result of that?
+
+00:15:49.920 --> 00:15:52.399
+We are going to take that request and we
+
+00:15:52.399 --> 00:15:55.199
+are going to unlock some users paid plan
+
+00:15:55.199 --> 00:15:57.600
+from that event which means that anyone
+
+00:15:57.600 --> 00:15:59.839
+who can guess the URL because most of
+
+00:15:59.839 --> 00:16:02.000
+these web hooks URLs follow a standard
+
+00:16:02.000 --> 00:16:05.600
+pattern/ web hooks or hooks or callback
+
+00:16:05.600 --> 00:16:07.680
+something like that if someone can guess
+
+00:16:07.680 --> 00:16:10.800
+it and they can post a JSON body which
+
+00:16:10.800 --> 00:16:13.199
+says that the payment is successful for
+
+00:16:13.199 --> 00:16:15.120
+this particular user ID then they can
+
+00:16:15.120 --> 00:16:17.680
+take serious advantage of our system
+
+00:16:17.680 --> 00:16:20.240
+which is a major security threat. And if
+
+00:16:20.240 --> 00:16:21.920
+you're thinking HTTPS is the answer
+
+00:16:21.920 --> 00:16:24.000
+here, that is not going to help because
+
+00:16:24.000 --> 00:16:26.800
+the primary mechanism of using HTTPS is
+
+00:16:26.800 --> 00:16:29.920
+so that nobody can intercept or nobody
+
+00:16:29.920 --> 00:16:32.160
+can read the bytes while it is in
+
+00:16:32.160 --> 00:16:34.160
+transit over network. But it does not
+
+00:16:34.160 --> 00:16:36.560
+really help you with any kind of owner
+
+00:16:36.560 --> 00:16:39.519
+information or who exactly wrote this
+
+00:16:39.519 --> 00:16:42.160
+data. So we need a mechanism to make
+
+00:16:42.160 --> 00:16:44.880
+sure that this event data that we're
+
+00:16:44.880 --> 00:16:47.920
+receiving in our exposed endpoint it
+
+00:16:47.920 --> 00:16:50.240
+comes from our provider. We need a
+
+00:16:50.240 --> 00:16:52.560
+guaranteed way to know this information.
+
+00:16:52.560 --> 00:16:54.639
+And there are five different ways to
+
+00:16:54.639 --> 00:16:56.639
+implement this security mechanism. The
+
+00:16:56.639 --> 00:16:59.199
+first one is the weakest kind where the
+
+00:16:59.199 --> 00:17:01.440
+provider is going to send the secret
+
+00:17:01.440 --> 00:17:03.839
+token in the URL itself. kind of like a
+
+00:17:03.839 --> 00:17:06.640
+basic authentication which can work but
+
+00:17:06.640 --> 00:17:09.520
+the problem with that is since URLs are
+
+00:17:09.520 --> 00:17:11.839
+logged in different systems in our local
+
+00:17:11.839 --> 00:17:14.000
+log files or in your production log
+
+00:17:14.000 --> 00:17:15.839
+services like something like cloud watch
+
+00:17:15.839 --> 00:17:17.919
+or elastic search or any kind of log
+
+00:17:17.919 --> 00:17:20.400
+service then the token is also going to
+
+00:17:20.400 --> 00:17:22.079
+be printed everywhere. So if some kind
+
+00:17:22.079 --> 00:17:24.319
+of leak happens then again we have that
+
+00:17:24.319 --> 00:17:26.720
+risk of someone intercepting or sending
+
+00:17:26.720 --> 00:17:28.640
+a fake request with that token. The
+
+00:17:28.640 --> 00:17:30.799
+second method is an IP allow list. All
+
+00:17:30.799 --> 00:17:32.480
+these services that we are talking about
+
+00:17:32.480 --> 00:17:34.559
+GitHub, stripe or another payment
+
+00:17:34.559 --> 00:17:36.559
+provider called polar all these web hook
+
+00:17:36.559 --> 00:17:38.400
+systems all these web hook providers
+
+00:17:38.400 --> 00:17:41.440
+they expose a list of IPs and they say
+
+00:17:41.440 --> 00:17:43.919
+that all our events are only going to
+
+00:17:43.919 --> 00:17:46.080
+come from these IPs. Then what you do in
+
+00:17:46.080 --> 00:17:47.760
+your firewall configuration in your
+
+00:17:47.760 --> 00:17:50.480
+cloud infra you only allow requests from
+
+00:17:50.480 --> 00:17:52.960
+these particular IPs and for all the
+
+00:17:52.960 --> 00:17:54.720
+other ones you block it which is more
+
+00:17:54.720 --> 00:17:56.480
+secure than the first solution but it is
+
+00:17:56.480 --> 00:17:59.120
+not complete on its own. Then comes the
+
+00:17:59.120 --> 00:18:01.039
+third method. This is called a mutual
+
+00:18:01.039 --> 00:18:02.960
+TLS. Here what happens? The provider
+
+00:18:02.960 --> 00:18:04.799
+gives you a client certificate and we
+
+00:18:04.799 --> 00:18:06.400
+are supposed to make use of that. The
+
+00:18:06.400 --> 00:18:08.480
+fourth one is the most common one.
+
+00:18:08.480 --> 00:18:10.559
+Pretty much all the platforms in our
+
+00:18:10.559 --> 00:18:13.360
+ecosystem uses this mechanism where what
+
+00:18:13.360 --> 00:18:16.320
+happens a signature is calculated over
+
+00:18:16.320 --> 00:18:19.280
+the request body and the secret key to
+
+00:18:19.280 --> 00:18:21.280
+calculate that signature is only thing
+
+00:18:21.280 --> 00:18:24.480
+that only you have and your provider
+
+00:18:24.480 --> 00:18:26.880
+has. No one else has that secret. So
+
+00:18:26.880 --> 00:18:29.919
+almost 65 to 80% of the providers that
+
+00:18:29.919 --> 00:18:32.080
+you will see in the market they use this
+
+00:18:32.080 --> 00:18:34.640
+mechanism. And the fifth mechanism is
+
+00:18:34.640 --> 00:18:36.320
+using a signature with a public key
+
+00:18:36.320 --> 00:18:38.640
+where the provider has the private key
+
+00:18:38.640 --> 00:18:40.880
+and they sign using the private key and
+
+00:18:40.880 --> 00:18:42.880
+you have the public key to verify
+
+00:18:42.880 --> 00:18:44.559
+whether it was signed by your provider
+
+00:18:44.559 --> 00:18:46.640
+or not. This is something that is done
+
+00:18:46.640 --> 00:18:49.120
+by Discord. But throughout this video,
+
+00:18:49.120 --> 00:18:50.960
+what we are going to use is the fourth
+
+00:18:50.960 --> 00:18:53.840
+method, which is the most common way of
+
+00:18:53.840 --> 00:18:56.400
+implementing security in our web hooks
+
+00:18:56.400 --> 00:18:58.640
+implementation. And this signature thing
+
+00:18:58.640 --> 00:19:00.960
+that we talked about as our fourth
+
+00:19:00.960 --> 00:19:03.440
+method, this is called an HMAC, which
+
+00:19:03.440 --> 00:19:05.600
+stands for hashbased message
+
+00:19:05.600 --> 00:19:07.600
+authentication code. If you remember our
+
+00:19:07.600 --> 00:19:10.240
+HTTP video and the security video, we
+
+00:19:10.240 --> 00:19:11.840
+have already discussed about hashing
+
+00:19:11.840 --> 00:19:14.480
+which is a kind of a formula or a
+
+00:19:14.480 --> 00:19:16.720
+function which takes some data which
+
+00:19:16.720 --> 00:19:18.559
+takes some bytes and does not matter
+
+00:19:18.559 --> 00:19:20.960
+what data that you provide as an output.
+
+00:19:20.960 --> 00:19:23.520
+It gives you a fixed length string, a
+
+00:19:23.520 --> 00:19:25.840
+fixed length checkpoint, a fixed length
+
+00:19:25.840 --> 00:19:28.240
+fingerprint and even if you change one
+
+00:19:28.240 --> 00:19:30.799
+letter, one bite of the input data, the
+
+00:19:30.799 --> 00:19:32.640
+whole fingerprint is going to change. So
+
+00:19:32.640 --> 00:19:35.520
+what the provider does they compute the
+
+00:19:35.520 --> 00:19:39.440
+HMAC SHA 256 hashing of the body using
+
+00:19:39.440 --> 00:19:41.600
+the shared secret which you also have
+
+00:19:41.600 --> 00:19:43.440
+and they put the result in the header.
+
+00:19:43.440 --> 00:19:45.440
+Then once you receive the web hook
+
+00:19:45.440 --> 00:19:47.919
+event, you compute the same thing over
+
+00:19:47.919 --> 00:19:50.240
+the same body that you have received
+
+00:19:50.240 --> 00:19:52.240
+with the same secret that the provider
+
+00:19:52.240 --> 00:19:54.240
+has already given you. And then you
+
+00:19:54.240 --> 00:19:57.600
+compare both the signatures and if your
+
+00:19:57.600 --> 00:19:59.440
+signature matches with the signature
+
+00:19:59.440 --> 00:20:00.960
+that the provider has sent in the
+
+00:20:00.960 --> 00:20:03.600
+header, then we can be rest assured that
+
+00:20:03.600 --> 00:20:06.240
+this has been sent by our provider and
+
+00:20:06.240 --> 00:20:08.720
+not by some external user who is trying
+
+00:20:08.720 --> 00:20:10.960
+to take advantage of the system. This is
+
+00:20:10.960 --> 00:20:13.200
+tribes go SDK and this is the file which
+
+00:20:13.200 --> 00:20:14.960
+actually verifies the web hook. And if
+
+00:20:14.960 --> 00:20:17.039
+we look at the header parsing code here
+
+00:20:17.039 --> 00:20:19.600
+t is the unix timestamp and v_sub_1
+
+00:20:19.600 --> 00:20:22.400
+equals the signature and there can be
+
+00:20:22.400 --> 00:20:24.400
+more than one v1 and then it compares
+
+00:20:24.400 --> 00:20:27.760
+with hmac doe equal but here what
+
+00:20:27.760 --> 00:20:30.880
+exactly the provider is going to sign
+
+00:20:30.880 --> 00:20:32.559
+with the key that is going to be
+
+00:20:32.559 --> 00:20:34.640
+different for each provider and you have
+
+00:20:34.640 --> 00:20:36.159
+to check the documentation of that
+
+00:20:36.159 --> 00:20:38.240
+provider to know if you're sure. For
+
+00:20:38.240 --> 00:20:40.000
+example, GitHub only signs the body, but
+
+00:20:40.000 --> 00:20:42.400
+Stripe signs the time stamp a dot and
+
+00:20:42.400 --> 00:20:44.720
+the body and it adds the timestamp so
+
+00:20:44.720 --> 00:20:46.720
+that you get protection from any kind of
+
+00:20:46.720 --> 00:20:48.559
+replace. We'll talk about replace next.
+
+00:20:48.559 --> 00:20:50.960
+In the standard web hook scheme, if you
+
+00:20:50.960 --> 00:20:53.679
+check it says to sign the delivery ID, a
+
+00:20:53.679 --> 00:20:56.159
+dot and a timestamp and a dot and the
+
+00:20:56.159 --> 00:20:58.480
+body. So the ID also gets protection.
+
+00:20:58.480 --> 00:21:00.640
+Similarly, if we look at Twio, it signs
+
+00:21:00.640 --> 00:21:02.960
+the complete URL of your endpoint with
+
+00:21:02.960 --> 00:21:05.760
+all the form fields in the sorted order
+
+00:21:05.760 --> 00:21:09.120
+with SHA1 to enforce that the exact URL
+
+00:21:09.120 --> 00:21:10.880
+also matches. Now, there is a issue that
+
+00:21:10.880 --> 00:21:13.360
+can happen here since the signature that
+
+00:21:13.360 --> 00:21:15.679
+gets calculated is over the same bytes,
+
+00:21:15.679 --> 00:21:18.240
+the exact bytes. Let's say you use some
+
+00:21:18.240 --> 00:21:19.919
+kind of framework, for example, you use
+
+00:21:19.919 --> 00:21:21.840
+NodeJS with Express, it reaches your
+
+00:21:21.840 --> 00:21:23.760
+handler, which is what express.json
+
+00:21:23.760 --> 00:21:26.000
+does. Then you take that object and you
+
+00:21:26.000 --> 00:21:28.080
+encode it back to a string and then you
+
+00:21:28.080 --> 00:21:30.159
+compute the HMAC. And if the provider
+
+00:21:30.159 --> 00:21:32.960
+wrote the JSON with no spaces and your
+
+00:21:32.960 --> 00:21:35.280
+encoder puts a space after every column,
+
+00:21:35.280 --> 00:21:37.679
+the data is going to be different for
+
+00:21:37.679 --> 00:21:39.760
+both the cases. And as a result, the
+
+00:21:39.760 --> 00:21:41.679
+HMAC is also going to be different and
+
+00:21:41.679 --> 00:21:44.400
+the delivery is going to fail all the
+
+00:21:44.400 --> 00:21:45.919
+verifications that you're doing there.
+
+00:21:45.919 --> 00:21:48.480
+So the general rule when it comes to
+
+00:21:48.480 --> 00:21:50.720
+your handler which is going to receive
+
+00:21:50.720 --> 00:21:52.799
+the web hooks is you need to read the
+
+00:21:52.799 --> 00:21:55.120
+body as bytes first then verify those
+
+00:21:55.120 --> 00:21:57.280
+bytes and then you parse. You should not
+
+00:21:57.280 --> 00:21:59.440
+parse before you have verified the bytes
+
+00:21:59.440 --> 00:22:01.760
+itself using the secret key using hmac.
+
+00:22:01.760 --> 00:22:03.600
+So if you want to take a look at some of
+
+00:22:03.600 --> 00:22:05.679
+the failure modes here first the
+
+00:22:05.679 --> 00:22:07.520
+receiver verifies the signature over the
+
+00:22:07.520 --> 00:22:10.080
+raw bytes and it sends 202 as a
+
+00:22:10.080 --> 00:22:12.559
+successful response. Now if I change the
+
+00:22:12.559 --> 00:22:15.120
+secret on GitHub side and then redeliver
+
+00:22:15.120 --> 00:22:17.280
+the header will no longer match what we
+
+00:22:17.280 --> 00:22:18.960
+will compute and the receiver will
+
+00:22:18.960 --> 00:22:21.679
+answer 401 as unauthorized and GitHub
+
+00:22:21.679 --> 00:22:24.080
+will also record that part that we
+
+00:22:24.080 --> 00:22:26.159
+responded with 401. Third time we will
+
+00:22:26.159 --> 00:22:28.559
+correct the secret but in the receiver
+
+00:22:28.559 --> 00:22:30.559
+side we will first pass the JSON and
+
+00:22:30.559 --> 00:22:32.240
+then reenccode instead of first
+
+00:22:32.240 --> 00:22:34.799
+verifying and then the verification will
+
+00:22:34.799 --> 00:22:37.039
+again fail. Why? Because you're not
+
+00:22:37.039 --> 00:22:39.840
+supposed to parse then encode and then
+
+00:22:39.840 --> 00:22:41.760
+verify. You are supposed to verify first
+
+00:22:41.760 --> 00:22:43.360
+then you passse otherwise the
+
+00:22:43.360 --> 00:22:45.120
+verification is going to fail. Okay. Now
+
+00:22:45.120 --> 00:22:47.200
+the solution for our first security
+
+00:22:47.200 --> 00:22:50.000
+issue is this HMAC which is identifying
+
+00:22:50.000 --> 00:22:52.159
+the provider that is fixed by the HMAC
+
+00:22:52.159 --> 00:22:54.400
+mechanism. But then the next problem
+
+00:22:54.400 --> 00:22:56.720
+that we face is the time. Let's say
+
+00:22:56.720 --> 00:22:58.720
+through some kind of man-in-the-middle
+
+00:22:58.720 --> 00:23:01.440
+attack the attacker is successfully able
+
+00:23:01.440 --> 00:23:04.480
+to catch or capture one delivery attempt
+
+00:23:04.480 --> 00:23:06.159
+which is made by your provider to your
+
+00:23:06.159 --> 00:23:07.760
+service. It was able to get all the
+
+00:23:07.760 --> 00:23:10.080
+headers and all the data and everything.
+
+00:23:10.080 --> 00:23:12.080
+One payload complete payload and then
+
+00:23:12.080 --> 00:23:14.559
+after 1 hour or 2 hours the attacker
+
+00:23:14.559 --> 00:23:16.640
+tries to make the same request to you
+
+00:23:16.640 --> 00:23:19.200
+with the same headers with the same data
+
+00:23:19.200 --> 00:23:21.039
+and everything which the attacker got
+
+00:23:21.039 --> 00:23:22.720
+from the provider or maybe the attacker
+
+00:23:22.720 --> 00:23:24.880
+tries to make this request a thousand
+
+00:23:24.880 --> 00:23:27.280
+times. This time what happens since this
+
+00:23:27.280 --> 00:23:28.960
+is a real signature because it was a
+
+00:23:28.960 --> 00:23:31.360
+captured request. This time your handler
+
+00:23:31.360 --> 00:23:34.080
+is going to verify successfully and it
+
+00:23:34.080 --> 00:23:35.679
+is going to let it through for that web
+
+00:23:35.679 --> 00:23:37.440
+hook handler. This is what we call as a
+
+00:23:37.440 --> 00:23:40.640
+replay attack. And to prevent this we
+
+00:23:40.640 --> 00:23:42.720
+make use of timestamps. That is why
+
+00:23:42.720 --> 00:23:46.000
+stripe in its web hook it puts the time
+
+00:23:46.000 --> 00:23:48.159
+of the attempt inside the signed string.
+
+00:23:48.159 --> 00:23:49.760
+It is part of the signature and that's
+
+00:23:49.760 --> 00:23:52.559
+why it cannot be altered or it cannot be
+
+00:23:52.559 --> 00:23:54.400
+broken without breaking the whole
+
+00:23:54.400 --> 00:23:56.799
+signature. And its library also rejects
+
+00:23:56.799 --> 00:23:58.559
+anything which is older than 5 minutes.
+
+00:23:58.559 --> 00:24:00.480
+One small note here is when you are
+
+00:24:00.480 --> 00:24:02.640
+trying to compare your computed
+
+00:24:02.640 --> 00:24:04.480
+signature with the one in the header
+
+00:24:04.480 --> 00:24:06.559
+that the provider has sent you, try not
+
+00:24:06.559 --> 00:24:09.200
+to use the ordinary equals that your
+
+00:24:09.200 --> 00:24:11.200
+programming language has given you. Why?
+
+00:24:11.200 --> 00:24:13.679
+Because if we use an ordinary string
+
+00:24:13.679 --> 00:24:15.679
+comparison, the way it works is the
+
+00:24:15.679 --> 00:24:18.559
+moment it finds the first bite in that
+
+00:24:18.559 --> 00:24:20.640
+string which does not match with the
+
+00:24:20.640 --> 00:24:21.919
+string that you're trying to compare
+
+00:24:21.919 --> 00:24:24.159
+with, it will fail at that point. It
+
+00:24:24.159 --> 00:24:26.799
+will stop comparing. So the time
+
+00:24:26.799 --> 00:24:28.400
+difference there is going to be some
+
+00:24:28.400 --> 00:24:30.000
+kind of time difference there. So if
+
+00:24:30.000 --> 00:24:31.679
+there is an attacker who can measure
+
+00:24:31.679 --> 00:24:33.840
+that time over many requests over
+
+00:24:33.840 --> 00:24:35.600
+thousand requests or a million requests
+
+00:24:35.600 --> 00:24:37.760
+let's say then they can build the
+
+00:24:37.760 --> 00:24:40.000
+signature derive the signature bite by
+
+00:24:40.000 --> 00:24:42.159
+bite by some kind of algorithm and that
+
+00:24:42.159 --> 00:24:43.919
+is why every programming language gives
+
+00:24:43.919 --> 00:24:47.360
+us this function this feature called as
+
+00:24:47.360 --> 00:24:49.440
+constant time comparison. For example in
+
+00:24:49.440 --> 00:24:52.720
+go we have hmac.equal in nodejs we have
+
+00:24:52.720 --> 00:24:54.880
+crypto.timings timing safe equal. In
+
+00:24:54.880 --> 00:24:57.760
+Python, we have hmac.compare digest. All
+
+00:24:57.760 --> 00:24:59.440
+these functions what they do, it does
+
+00:24:59.440 --> 00:25:01.360
+not matter how much of a difference
+
+00:25:01.360 --> 00:25:03.279
+there is between two strings. The time
+
+00:25:03.279 --> 00:25:05.840
+to compare both of them are always going
+
+00:25:05.840 --> 00:25:07.760
+to be equal no matter how many times you
+
+00:25:07.760 --> 00:25:10.240
+try. So there is no pattern to figure
+
+00:25:10.240 --> 00:25:13.520
+out the mechanism of how the signature
+
+00:25:13.520 --> 00:25:15.600
+works, where it stops and all these
+
+00:25:15.600 --> 00:25:17.679
+telltales. There is one more security
+
+00:25:17.679 --> 00:25:19.840
+problem here, but this time it is on the
+
+00:25:19.840 --> 00:25:21.840
+provider side. for example on Stripe's
+
+00:25:21.840 --> 00:25:23.919
+site or GitHub site. Here what happens
+
+00:25:23.919 --> 00:25:26.640
+your provider it calls whatever URL the
+
+00:25:26.640 --> 00:25:28.559
+customer types in the registration form
+
+00:25:28.559 --> 00:25:31.360
+and the provider calls this URL from its
+
+00:25:31.360 --> 00:25:33.440
+own network. So let's say if the
+
+00:25:33.440 --> 00:25:35.679
+attacker registers something like HTTP
+
+00:25:35.679 --> 00:25:37.919
+col this IP address which on most of the
+
+00:25:37.919 --> 00:25:40.320
+cloud providers is the metadata service
+
+00:25:40.320 --> 00:25:42.400
+and what does this metadata service do?
+
+00:25:42.400 --> 00:25:44.880
+It gives you the credentials or it gives
+
+00:25:44.880 --> 00:25:46.960
+you the host name of an internal admin
+
+00:25:46.960 --> 00:25:49.840
+service and as usual the provider's web
+
+00:25:49.840 --> 00:25:51.919
+hook dispatcher. It makes a post request
+
+00:25:51.919 --> 00:25:54.559
+to that and using this whole loophole
+
+00:25:54.559 --> 00:25:56.480
+the attacker can do a lot of destructive
+
+00:25:56.480 --> 00:25:58.799
+things. This kind of attack is what we
+
+00:25:58.799 --> 00:26:01.279
+call as a serverside request forgery. So
+
+00:26:01.279 --> 00:26:02.720
+what is the solution for this? Just
+
+00:26:02.720 --> 00:26:05.120
+checking the URL during registration
+
+00:26:05.120 --> 00:26:06.960
+that is not going to be enough because
+
+00:26:06.960 --> 00:26:09.760
+if the attacker wants they can configure
+
+00:26:09.760 --> 00:26:12.960
+it in a way that the domain resolves to
+
+00:26:12.960 --> 00:26:15.039
+a public address during registration
+
+00:26:15.039 --> 00:26:16.720
+while you are doing your own checking
+
+00:26:16.720 --> 00:26:18.799
+but later on once the registration is
+
+00:26:18.799 --> 00:26:20.559
+over they can convert that into a
+
+00:26:20.559 --> 00:26:22.240
+private address or maybe the public
+
+00:26:22.240 --> 00:26:24.480
+address will do some kind of redirection
+
+00:26:24.480 --> 00:26:26.559
+to the private address. So the right
+
+00:26:26.559 --> 00:26:28.880
+kind of defense here for this kind of
+
+00:26:28.880 --> 00:26:31.120
+scenario is first always try to resolve
+
+00:26:31.120 --> 00:26:34.080
+the name yourself and check the address
+
+00:26:34.080 --> 00:26:37.279
+against a fixed set of private ranges
+
+00:26:37.279 --> 00:26:39.600
+that you have previously configured in
+
+00:26:39.600 --> 00:26:41.919
+your checking code and never follow any
+
+00:26:41.919 --> 00:26:44.320
+kind of redirects because in HTTP
+
+00:26:44.320 --> 00:26:47.279
+whenever we get a response like in the
+
+00:26:47.279 --> 00:26:50.480
+series of 300 302 or something like that
+
+00:26:50.480 --> 00:26:52.400
+the standard behavior is you are
+
+00:26:52.400 --> 00:26:55.200
+supposed to follow whatever redirect
+
+00:26:55.200 --> 00:26:57.200
+that you have gotten along with the
+
+00:26:57.200 --> 00:26:59.360
+status code. But in case of web hooks,
+
+00:26:59.360 --> 00:27:01.200
+it is a security thread. So you should
+
+00:27:01.200 --> 00:27:03.679
+never follow any redirects. That is
+
+00:27:03.679 --> 00:27:05.440
+exactly why when you are using a web
+
+00:27:05.440 --> 00:27:07.679
+hook provider and if you return any
+
+00:27:07.679 --> 00:27:10.159
+other status code other than 200, it is
+
+00:27:10.159 --> 00:27:12.799
+going to be considered as failure. So as
+
+00:27:12.799 --> 00:27:15.360
+you are thinking from the perspective of
+
+00:27:15.360 --> 00:27:18.000
+the webbook provider itself, you also
+
+00:27:18.000 --> 00:27:19.600
+need to take the same security
+
+00:27:19.600 --> 00:27:22.880
+mechanisms. So only consider it as a
+
+00:27:22.880 --> 00:27:25.440
+success if that status code is 200
+
+00:27:25.440 --> 00:27:27.760
+series otherwise you consider it as a
+
+00:27:27.760 --> 00:27:30.720
+failure and if you can you should always
+
+00:27:30.720 --> 00:27:32.320
+send the web hook from a separate
+
+00:27:32.320 --> 00:27:33.840
+network through something called as an
+
+00:27:33.840 --> 00:27:36.880
+egress proxy. Stripe has an open-source
+
+00:27:36.880 --> 00:27:38.559
+version of this called smoke screen
+
+00:27:38.559 --> 00:27:40.480
+which you can take a look at. Okay. Now
+
+00:27:40.480 --> 00:27:43.360
+let's assume that the signature is right
+
+00:27:43.360 --> 00:27:45.679
+but we face another problem. Now the
+
+00:27:45.679 --> 00:27:48.080
+provider has sent you the post request,
+
+00:27:48.080 --> 00:27:50.320
+you received it and the handler which
+
+00:27:50.320 --> 00:27:52.720
+received the event, it did its work.
+
+00:27:52.720 --> 00:27:54.799
+Whatever database row it had to write,
+
+00:27:54.799 --> 00:27:57.200
+it did that and then it responded with
+
+00:27:57.200 --> 00:28:00.320
+the status code of 200. But that 200 got
+
+00:28:00.320 --> 00:28:02.559
+lost in the network. It did not reach
+
+00:28:02.559 --> 00:28:04.320
+your provider for some reason. Maybe the
+
+00:28:04.320 --> 00:28:06.480
+connection dropped or the load balancer
+
+00:28:06.480 --> 00:28:08.000
+got restarted during that time.
+
+00:28:08.000 --> 00:28:09.520
+Something happened which is very common
+
+00:28:09.520 --> 00:28:10.880
+when you're talking about backend
+
+00:28:10.880 --> 00:28:12.640
+services and cloud infrastructure. So
+
+00:28:12.640 --> 00:28:14.320
+the provider never received that
+
+00:28:14.320 --> 00:28:17.600
+response. So from the perspective of the
+
+00:28:17.600 --> 00:28:19.919
+web hook provider that delivery is a
+
+00:28:19.919 --> 00:28:22.720
+failure. So as any provider should do,
+
+00:28:22.720 --> 00:28:25.679
+it tries to retry the delivery with the
+
+00:28:25.679 --> 00:28:27.600
+same payload. So even though you have
+
+00:28:27.600 --> 00:28:29.760
+already done the work for the same
+
+00:28:29.760 --> 00:28:31.440
+event, you will receive the same event
+
+00:28:31.440 --> 00:28:33.360
+again. Maybe after a few seconds or a
+
+00:28:33.360 --> 00:28:35.279
+few minutes in any order, which is not
+
+00:28:35.279 --> 00:28:37.279
+predictable beforehand. This is exactly
+
+00:28:37.279 --> 00:28:39.520
+why in pretty much every provider's
+
+00:28:39.520 --> 00:28:41.279
+documentation, they use this phrase
+
+00:28:41.279 --> 00:28:43.120
+called at least once. Which means that
+
+00:28:43.120 --> 00:28:46.000
+you can be rest assured that the event
+
+00:28:46.000 --> 00:28:47.760
+will reach your service. It will reach
+
+00:28:47.760 --> 00:28:49.520
+your back end at least once. It will
+
+00:28:49.520 --> 00:28:51.919
+never get lost. But the other side of
+
+00:28:51.919 --> 00:28:54.080
+that issue is it can be more than once.
+
+00:28:54.080 --> 00:28:56.559
+It will never be exactly once. Why?
+
+00:28:56.559 --> 00:28:59.279
+Because of the issue that we just saw.
+
+00:28:59.279 --> 00:29:00.720
+The acknowledgement that we are trying
+
+00:29:00.720 --> 00:29:03.279
+to send to the provider, it can be lost
+
+00:29:03.279 --> 00:29:04.799
+due to some kind of issue in the
+
+00:29:04.799 --> 00:29:06.799
+network. So what is the solution here?
+
+00:29:06.799 --> 00:29:09.120
+The solution here is our receiver which
+
+00:29:09.120 --> 00:29:11.919
+is receiving all these events and it is
+
+00:29:11.919 --> 00:29:13.279
+handling all these events doing some
+
+00:29:13.279 --> 00:29:16.080
+kind of side effects. It should be safe
+
+00:29:16.080 --> 00:29:17.919
+to call this receiver with the same
+
+00:29:17.919 --> 00:29:20.080
+event multiple times. No matter how many
+
+00:29:20.080 --> 00:29:22.080
+times we call this receiver function
+
+00:29:22.080 --> 00:29:24.159
+with the same event. The side effects
+
+00:29:24.159 --> 00:29:26.480
+should happen only once. And how can
+
+00:29:26.480 --> 00:29:28.559
+that happen? Using this mechanism called
+
+00:29:28.559 --> 00:29:31.039
+the delivery ID which every provider
+
+00:29:31.039 --> 00:29:33.200
+gives you for a particular event. In
+
+00:29:33.200 --> 00:29:34.880
+case of GitHub which we already saw it
+
+00:29:34.880 --> 00:29:36.720
+is going to be in the header X GitHub
+
+00:29:36.720 --> 00:29:38.720
+delivery and in case of stripe it is
+
+00:29:38.720 --> 00:29:40.480
+going to be inside the body called event
+
+00:29:40.480 --> 00:29:42.159
+ID and the standard web hook
+
+00:29:42.159 --> 00:29:43.919
+specification says it will be something
+
+00:29:43.919 --> 00:29:46.080
+like web hook ID. So the point here is
+
+00:29:46.080 --> 00:29:48.480
+does not matter how many times your
+
+00:29:48.480 --> 00:29:50.559
+provider does the retry for a particular
+
+00:29:50.559 --> 00:29:53.679
+event in case of failing to receive the
+
+00:29:53.679 --> 00:29:56.960
+acknowledgement the delivery ID for a
+
+00:29:56.960 --> 00:29:59.120
+single event is always going to be the
+
+00:29:59.120 --> 00:30:01.679
+same across all these retries. So using
+
+00:30:01.679 --> 00:30:03.760
+that delivery id what we can do from our
+
+00:30:03.760 --> 00:30:05.919
+receiver side we can keep a table in our
+
+00:30:05.919 --> 00:30:08.000
+database and what do we store there we
+
+00:30:08.000 --> 00:30:10.960
+can store all the web hooks that we have
+
+00:30:10.960 --> 00:30:13.440
+already processed and we will store the
+
+00:30:13.440 --> 00:30:15.200
+delivery ID and we will make that
+
+00:30:15.200 --> 00:30:17.120
+delivery ID as a unique constraint.
+
+00:30:17.120 --> 00:30:20.159
+There can never be two rows in our table
+
+00:30:20.159 --> 00:30:22.000
+with the same delivery ID. Then what
+
+00:30:22.000 --> 00:30:25.120
+happens but this mechanism itself is not
+
+00:30:25.120 --> 00:30:27.760
+safe yet. One more safety mechanism,
+
+00:30:27.760 --> 00:30:29.520
+consistency mechanism that you have to
+
+00:30:29.520 --> 00:30:31.120
+implement inside the receiver function
+
+00:30:31.120 --> 00:30:34.159
+is you have to make sure you insert the
+
+00:30:34.159 --> 00:30:36.960
+delivery ID in the table that you are
+
+00:30:36.960 --> 00:30:38.480
+storing all the web hooks that are
+
+00:30:38.480 --> 00:30:40.080
+getting processed in the same
+
+00:30:40.080 --> 00:30:41.760
+transaction where you are doing the
+
+00:30:41.760 --> 00:30:43.760
+actual work. Maybe you are inserting
+
+00:30:43.760 --> 00:30:45.600
+some kind of row as a side effect of
+
+00:30:45.600 --> 00:30:47.039
+that event or whatever that you're
+
+00:30:47.039 --> 00:30:48.960
+doing. It should happen in the same
+
+00:30:48.960 --> 00:30:50.640
+transaction where you also store the
+
+00:30:50.640 --> 00:30:52.399
+delivery ID. Why is that important?
+
+00:30:52.399 --> 00:30:54.480
+Because if you do the work first,
+
+00:30:54.480 --> 00:30:56.320
+whatever side effect and then store the
+
+00:30:56.320 --> 00:30:58.799
+ID afterwards, if there is some kind of
+
+00:30:58.799 --> 00:31:01.120
+crash that happens during these two
+
+00:31:01.120 --> 00:31:02.960
+operations, maybe your back end got
+
+00:31:02.960 --> 00:31:04.799
+maybe your container gets restarted
+
+00:31:04.799 --> 00:31:06.640
+because of out of memory error,
+
+00:31:06.640 --> 00:31:08.880
+something happens, then you already did
+
+00:31:08.880 --> 00:31:11.600
+the work but you could not store the
+
+00:31:11.600 --> 00:31:14.080
+delivery ID in your database. So when a
+
+00:31:14.080 --> 00:31:16.240
+replay happens from the provider side
+
+00:31:16.240 --> 00:31:18.640
+you get that event but this time you did
+
+00:31:18.640 --> 00:31:21.120
+not find an entry in your table that you
+
+00:31:21.120 --> 00:31:22.720
+have already processed that event and
+
+00:31:22.720 --> 00:31:25.200
+because of that you do that work again
+
+00:31:25.200 --> 00:31:27.120
+which can cause a lot of issues in your
+
+00:31:27.120 --> 00:31:29.120
+system. Similarly, if you do the other
+
+00:31:29.120 --> 00:31:31.440
+way around, if you store the delivery ID
+
+00:31:31.440 --> 00:31:33.760
+first and then do the work, but if for
+
+00:31:33.760 --> 00:31:36.000
+some reason the work fails, the database
+
+00:31:36.000 --> 00:31:37.840
+insertion fails, the update fails or
+
+00:31:37.840 --> 00:31:39.519
+something happens, then the next time
+
+00:31:39.519 --> 00:31:42.159
+you get the same event as a retry, you
+
+00:31:42.159 --> 00:31:43.760
+will see that okay, you have already
+
+00:31:43.760 --> 00:31:45.760
+stored the delivery ID. So, you don't
+
+00:31:45.760 --> 00:31:47.760
+need to do the same work again even
+
+00:31:47.760 --> 00:31:50.480
+though the work itself has failed and
+
+00:31:50.480 --> 00:31:52.159
+you would have benefited from doing the
+
+00:31:52.159 --> 00:31:55.120
+work again. So as a safety mechanism you
+
+00:31:55.120 --> 00:31:57.279
+should always keep both of them in a
+
+00:31:57.279 --> 00:31:59.440
+single transaction. So either both of
+
+00:31:59.440 --> 00:32:02.000
+them happen or none of them. This
+
+00:32:02.000 --> 00:32:04.720
+property is what we call as item potency
+
+00:32:04.720 --> 00:32:06.399
+which means that it does not matter how
+
+00:32:06.399 --> 00:32:08.880
+many times a request is made. The effect
+
+00:32:08.880 --> 00:32:11.200
+is the same because of how the request
+
+00:32:11.200 --> 00:32:13.279
+handler is implemented. The second issue
+
+00:32:13.279 --> 00:32:15.679
+that happens because of the retries is
+
+00:32:15.679 --> 00:32:18.720
+the order. In 2017, the person who was
+
+00:32:18.720 --> 00:32:20.960
+working on stripes API at that time, he
+
+00:32:20.960 --> 00:32:23.200
+wrote down this case of the issue that
+
+00:32:23.200 --> 00:32:24.880
+happens with the order. Suppose you have
+
+00:32:24.880 --> 00:32:27.440
+the scenario where the provider
+
+00:32:27.440 --> 00:32:29.679
+generates two events for one object
+
+00:32:29.679 --> 00:32:32.480
+created then deleted. The delivery of
+
+00:32:32.480 --> 00:32:35.200
+the created event, it fails once maybe
+
+00:32:35.200 --> 00:32:37.360
+because your server was getting deployed
+
+00:32:37.360 --> 00:32:39.360
+or something and then it gets retrieded
+
+00:32:39.360 --> 00:32:41.840
+after 5 minutes. But the delivery for
+
+00:32:41.840 --> 00:32:44.480
+the deleted event that gets sent in a
+
+00:32:44.480 --> 00:32:46.960
+second and that gets successful. So here
+
+00:32:46.960 --> 00:32:49.600
+what happened you received the deleted
+
+00:32:49.600 --> 00:32:51.679
+event first and then you received the
+
+00:32:51.679 --> 00:32:53.919
+created event and if your handler which
+
+00:32:53.919 --> 00:32:56.240
+is processing the web hook events it
+
+00:32:56.240 --> 00:32:58.240
+takes those events at phase value. Now
+
+00:32:58.240 --> 00:33:00.960
+you will have a row in your database for
+
+00:33:00.960 --> 00:33:03.840
+a object which does not exist which has
+
+00:33:03.840 --> 00:33:05.919
+already been deleted. So this is why in
+
+00:33:05.919 --> 00:33:07.679
+stripes documentation you can find that
+
+00:33:07.679 --> 00:33:09.760
+where they say events are not delivered
+
+00:33:09.760 --> 00:33:12.320
+in order and the time stamp that you get
+
+00:33:12.320 --> 00:33:15.120
+they are calculated in seconds. So if
+
+00:33:15.120 --> 00:33:17.120
+two events get generated almost
+
+00:33:17.120 --> 00:33:19.679
+instantly no matter in what order they
+
+00:33:19.679 --> 00:33:21.519
+are going to share that time stamp if
+
+00:33:21.519 --> 00:33:23.600
+they happen under 1 second. So what is
+
+00:33:23.600 --> 00:33:25.440
+the solution here? Number one we need to
+
+00:33:25.440 --> 00:33:27.840
+take that event just as a signal but we
+
+00:33:27.840 --> 00:33:29.840
+should not take the data from itself.
+
+00:33:29.840 --> 00:33:33.039
+Once we receive the signal, we fetch the
+
+00:33:33.039 --> 00:33:35.120
+original state, the current state of the
+
+00:33:35.120 --> 00:33:37.039
+object from the source from the
+
+00:33:37.039 --> 00:33:38.880
+provider's API and then we take our
+
+00:33:38.880 --> 00:33:40.480
+decision based on the current state.
+
+00:33:40.480 --> 00:33:42.480
+Then the order will not affect us
+
+00:33:42.480 --> 00:33:44.640
+because we are always taking the current
+
+00:33:44.640 --> 00:33:46.880
+state as the source of truth. But it is
+
+00:33:46.880 --> 00:33:48.559
+going to cost us one API call. Second
+
+00:33:48.559 --> 00:33:51.600
+solution, attach a version or an updated
+
+00:33:51.600 --> 00:33:54.080
+at field on the object itself and we
+
+00:33:54.080 --> 00:33:56.720
+only apply that event if it is something
+
+00:33:56.720 --> 00:33:58.799
+that is newer than what we already have.
+
+00:33:58.799 --> 00:34:00.799
+And we'll do that in one transaction.
+
+00:34:00.799 --> 00:34:03.519
+And the third solution is we keep a
+
+00:34:03.519 --> 00:34:06.320
+buffer and we will keep holding events
+
+00:34:06.320 --> 00:34:08.960
+in that buffer for a particular object
+
+00:34:08.960 --> 00:34:11.040
+until all the earlier events have
+
+00:34:11.040 --> 00:34:12.639
+arrived there. But this buffering
+
+00:34:12.639 --> 00:34:14.800
+solution can cause some issues because
+
+00:34:14.800 --> 00:34:16.639
+there is no way for this to be
+
+00:34:16.639 --> 00:34:19.359
+predictable. Some providers do offer
+
+00:34:19.359 --> 00:34:21.679
+strict ordering as a feature which means
+
+00:34:21.679 --> 00:34:24.000
+that they guarantee you the order that
+
+00:34:24.000 --> 00:34:25.599
+you will receive your events in. Those
+
+00:34:25.599 --> 00:34:27.679
+are the accurate orders. You do not have
+
+00:34:27.679 --> 00:34:29.679
+to worry about the correct ordering and
+
+00:34:29.679 --> 00:34:31.119
+of course they charge you extra for
+
+00:34:31.119 --> 00:34:33.839
+that. So what does the provider do when
+
+00:34:33.839 --> 00:34:36.480
+the delivery fails? When your endpoint
+
+00:34:36.480 --> 00:34:39.520
+returned a failure response or no
+
+00:34:39.520 --> 00:34:41.520
+response at all the request time out or
+
+00:34:41.520 --> 00:34:43.599
+something happened naturally it retries.
+
+00:34:43.599 --> 00:34:45.119
+Pretty much every single web hook
+
+00:34:45.119 --> 00:34:47.520
+provider they have some kind of retry
+
+00:34:47.520 --> 00:34:50.320
+mechanism. But the strategy for this
+
+00:34:50.320 --> 00:34:52.960
+retry is not the same. Every provider
+
+00:34:52.960 --> 00:34:55.839
+has its own retry schedule. So before
+
+00:34:55.839 --> 00:34:57.760
+you integrate any provider you have to
+
+00:34:57.760 --> 00:34:59.520
+check the documentation what is going to
+
+00:34:59.520 --> 00:35:02.079
+be the retry schedule for that provider.
+
+00:35:02.079 --> 00:35:04.480
+For example, stripe if you talk about it
+
+00:35:04.480 --> 00:35:06.640
+retries with some kind of exponential
+
+00:35:06.640 --> 00:35:09.359
+backoff and it retries up to 3 days. If
+
+00:35:09.359 --> 00:35:12.240
+it is still failing even after 3 days
+
+00:35:12.240 --> 00:35:13.920
+then it completely disables that
+
+00:35:13.920 --> 00:35:15.440
+endpoint the endpoint that you have
+
+00:35:15.440 --> 00:35:17.520
+exposed and registered with the stripe
+
+00:35:17.520 --> 00:35:19.440
+provider and then it sends you an email.
+
+00:35:19.440 --> 00:35:22.400
+Similarly, Swix which is a very popular
+
+00:35:22.400 --> 00:35:24.960
+web hooks as a service provider which a
+
+00:35:24.960 --> 00:35:26.800
+lot of companies use. Why? Because
+
+00:35:26.800 --> 00:35:29.680
+implementing the web hook service itself
+
+00:35:29.680 --> 00:35:31.680
+takes a lot of work and it takes a lot
+
+00:35:31.680 --> 00:35:33.440
+of engineering effort. You have to take
+
+00:35:33.440 --> 00:35:35.119
+into account all these edge cases that
+
+00:35:35.119 --> 00:35:36.640
+we've been talking about. You have to
+
+00:35:36.640 --> 00:35:38.320
+take into account all these security
+
+00:35:38.320 --> 00:35:40.720
+issues that we've been talking about. So
+
+00:35:40.720 --> 00:35:43.520
+it is not a small feature. So Swix is a
+
+00:35:43.520 --> 00:35:45.680
+very popular service which most
+
+00:35:45.680 --> 00:35:48.079
+companies use so that they can delegate
+
+00:35:48.079 --> 00:35:50.480
+all these functionalities of handling
+
+00:35:50.480 --> 00:35:54.400
+web hooks to Swix and it provides some
+
+00:35:54.400 --> 00:35:56.560
+kind of embedded interface or maybe you
+
+00:35:56.560 --> 00:35:58.960
+can use its APIs to implement whatever
+
+00:35:58.960 --> 00:36:00.720
+that it is providing you so that you
+
+00:36:00.720 --> 00:36:02.720
+don't have to worry about all these edge
+
+00:36:02.720 --> 00:36:04.800
+cases the security issues then these
+
+00:36:04.800 --> 00:36:06.960
+retries and all that. Anyway, so Swix,
+
+00:36:06.960 --> 00:36:09.280
+if you are using Swix as a service for
+
+00:36:09.280 --> 00:36:11.280
+your web hooks, then the way it works is
+
+00:36:11.280 --> 00:36:13.760
+it retries once immediately after a
+
+00:36:13.760 --> 00:36:16.079
+failure happens, then after 5 seconds,
+
+00:36:16.079 --> 00:36:18.720
+then 5 minutes, then after 30 minutes,
+
+00:36:18.720 --> 00:36:21.040
+then after 2 hours, then after 5 hours,
+
+00:36:21.040 --> 00:36:22.800
+then after 10 hours and so on.
+
+00:36:22.800 --> 00:36:25.599
+Similarly, Shopify, Slack, Polar, all
+
+00:36:25.599 --> 00:36:27.520
+these services, they all have different
+
+00:36:27.520 --> 00:36:30.000
+retryuling. But if we are talking about
+
+00:36:30.000 --> 00:36:32.160
+GitHub, then it does not retry. It
+
+00:36:32.160 --> 00:36:34.880
+retries zero times. So if your server
+
+00:36:34.880 --> 00:36:37.119
+was down when GitHub was trying to
+
+00:36:37.119 --> 00:36:40.079
+deliver a event then that delivery is
+
+00:36:40.079 --> 00:36:42.320
+completely gone. GitHub from its own
+
+00:36:42.320 --> 00:36:44.400
+side it will not try to redeliver that.
+
+00:36:44.400 --> 00:36:46.320
+What you have to do is you have to
+
+00:36:46.320 --> 00:36:49.119
+manually press the redeliver button or
+
+00:36:49.119 --> 00:36:51.119
+you can write a script which interacts
+
+00:36:51.119 --> 00:36:53.359
+with GitHub's API. It lists all the
+
+00:36:53.359 --> 00:36:56.160
+failed deliveries that happened and then
+
+00:36:56.160 --> 00:36:58.079
+through the API it tries to redeliver
+
+00:36:58.079 --> 00:37:00.320
+them. Okay. Now if we try to combine the
+
+00:37:00.320 --> 00:37:02.640
+concepts let's say you have 10 seconds
+
+00:37:02.640 --> 00:37:05.680
+or 5 seconds or 3 seconds to respond to
+
+00:37:05.680 --> 00:37:08.079
+the delivery attempt and every time you
+
+00:37:08.079 --> 00:37:10.000
+miss to acknowledge this delivery
+
+00:37:10.000 --> 00:37:12.160
+attempt then that becomes a retry from
+
+00:37:12.160 --> 00:37:14.560
+your provider side and all these retries
+
+00:37:14.560 --> 00:37:17.200
+they get added to your existing traffic
+
+00:37:17.200 --> 00:37:19.440
+load that is happening because of your
+
+00:37:19.440 --> 00:37:22.079
+own users. Similarly and bus traffic is
+
+00:37:22.079 --> 00:37:24.079
+very common because of scenarios like
+
+00:37:24.079 --> 00:37:26.079
+let's say if you are using some kind of
+
+00:37:26.079 --> 00:37:28.240
+billing provider then on the first of
+
+00:37:28.240 --> 00:37:30.880
+the month the provider it renews all the
+
+00:37:30.880 --> 00:37:33.200
+subscription at once or if you are using
+
+00:37:33.200 --> 00:37:35.440
+some kind of marketing tool then it
+
+00:37:35.440 --> 00:37:38.000
+sends an email to let's say half a
+
+00:37:38.000 --> 00:37:40.160
+million people and it will send you the
+
+00:37:40.160 --> 00:37:42.640
+delivery receipt for each recipient and
+
+00:37:42.640 --> 00:37:45.359
+suppose your handler the way it works is
+
+00:37:45.359 --> 00:37:47.680
+it does all the work inside the request
+
+00:37:47.680 --> 00:37:50.720
+the verification part then updating two
+
+00:37:50.720 --> 00:37:53.119
+or three tables as a side effect then
+
+00:37:53.119 --> 00:37:55.200
+calling other APIs and then responding
+
+00:37:55.200 --> 00:37:57.040
+back then giving the acknowledgement to
+
+00:37:57.040 --> 00:37:59.200
+the web provider. If it happens like
+
+00:37:59.200 --> 00:38:01.839
+that then most likely it is going to
+
+00:38:01.839 --> 00:38:04.480
+miss the deadline that your provider
+
+00:38:04.480 --> 00:38:06.480
+gives you either 10 seconds or 5 seconds
+
+00:38:06.480 --> 00:38:09.200
+or 3 seconds then every time it misses
+
+00:38:09.200 --> 00:38:12.079
+that deadline that again becomes a retry
+
+00:38:12.079 --> 00:38:14.560
+which is more traffic load. So the ideal
+
+00:38:14.560 --> 00:38:17.040
+workflow that we should do to protect
+
+00:38:17.040 --> 00:38:18.880
+our infrastructure to protect our
+
+00:38:18.880 --> 00:38:21.599
+service from all these load scenarios is
+
+00:38:21.599 --> 00:38:23.839
+your receiver should be very thin. It
+
+00:38:23.839 --> 00:38:26.880
+should only do a fixed number of steps.
+
+00:38:26.880 --> 00:38:28.800
+First read the body then verify the
+
+00:38:28.800 --> 00:38:30.560
+signature. Then store the delivery
+
+00:38:30.560 --> 00:38:33.200
+attempt in your database table. Then
+
+00:38:33.200 --> 00:38:35.599
+answer back immediately with some 200
+
+00:38:35.599 --> 00:38:38.000
+series code and then stop. Do not do
+
+00:38:38.000 --> 00:38:40.240
+anything. Wait for the next event. Then
+
+00:38:40.240 --> 00:38:42.720
+what happens? the component that should
+
+00:38:42.720 --> 00:38:45.359
+actually do the work that should happen
+
+00:38:45.359 --> 00:38:47.440
+from a background worker. Ideally, you
+
+00:38:47.440 --> 00:38:48.960
+should have some kind of queue. We
+
+00:38:48.960 --> 00:38:50.800
+talked about task cues in one of our
+
+00:38:50.800 --> 00:38:52.400
+earlier videos. So, this background
+
+00:38:52.400 --> 00:38:54.560
+worker takes all the entries from the
+
+00:38:54.560 --> 00:38:56.400
+queue and then it does all the
+
+00:38:56.400 --> 00:38:58.640
+processing in a asynchronous manner.
+
+00:38:58.640 --> 00:39:00.560
+Everything that we have discussed so far
+
+00:39:00.560 --> 00:39:03.599
+was about the receiving part when we are
+
+00:39:03.599 --> 00:39:06.560
+the receivers and we are depending on a
+
+00:39:06.560 --> 00:39:08.880
+provider something like GitHub or stripe
+
+00:39:08.880 --> 00:39:11.119
+to send us some events. So now let's
+
+00:39:11.119 --> 00:39:13.839
+talk about the sending side when we
+
+00:39:13.839 --> 00:39:16.079
+become the web hook provider when we
+
+00:39:16.079 --> 00:39:18.240
+offer these registrations when we have
+
+00:39:18.240 --> 00:39:20.400
+to send events to other services. So
+
+00:39:20.400 --> 00:39:22.320
+going back to our earlier task board
+
+00:39:22.320 --> 00:39:24.640
+application there if you see every time
+
+00:39:24.640 --> 00:39:26.640
+you move a particular task across
+
+00:39:26.640 --> 00:39:29.119
+different boards there is an event that
+
+00:39:29.119 --> 00:39:31.599
+is happening which is task domoved and
+
+00:39:31.599 --> 00:39:34.079
+every event has a sequence number the
+
+00:39:34.079 --> 00:39:36.640
+task who exactly moved it and when did
+
+00:39:36.640 --> 00:39:38.720
+they move it and let's say one of your
+
+00:39:38.720 --> 00:39:41.520
+users a customer they want to know or
+
+00:39:41.520 --> 00:39:43.599
+they want to be signaled with this event
+
+00:39:43.599 --> 00:39:46.320
+which is whenever a task moves to the
+
+00:39:46.320 --> 00:39:48.640
+status done they want to get that signal
+
+00:39:48.640 --> 00:39:50.560
+programmatically so that they can post
+
+00:39:50.560 --> 00:39:53.599
+it to some kind of chat or some kind of
+
+00:39:53.599 --> 00:39:55.839
+channel or they can build some of their
+
+00:39:55.839 --> 00:39:57.839
+own logic on top of that. So for that
+
+00:39:57.839 --> 00:40:00.480
+what they do they give us a URL since we
+
+00:40:00.480 --> 00:40:02.720
+are the web hook providers now we take
+
+00:40:02.720 --> 00:40:05.680
+that URL so they give us the URL and we
+
+00:40:05.680 --> 00:40:07.599
+have to give them a secret the same way
+
+00:40:07.599 --> 00:40:09.200
+stripe used to give us the same way
+
+00:40:09.200 --> 00:40:11.119
+GitHub used to give us so as a naive
+
+00:40:11.119 --> 00:40:13.359
+implementation as an obvious version of
+
+00:40:13.359 --> 00:40:15.920
+this implementation in the move handler
+
+00:40:15.920 --> 00:40:18.160
+after saving the move in our database we
+
+00:40:18.160 --> 00:40:20.400
+call http.post post to the customer's
+
+00:40:20.400 --> 00:40:22.720
+URL, whatever URL our customer has given
+
+00:40:22.720 --> 00:40:24.880
+us. But if we do that, there can be
+
+00:40:24.880 --> 00:40:27.200
+three issues here. First, if the
+
+00:40:27.200 --> 00:40:29.920
+customer's API endpoint is slow or it is
+
+00:40:29.920 --> 00:40:31.920
+down, then what happens? Our move
+
+00:40:31.920 --> 00:40:34.640
+handler itself, it takes that latency
+
+00:40:34.640 --> 00:40:37.599
+inside of it. Now, it has to wait until
+
+00:40:37.599 --> 00:40:39.599
+that URL resolves. Then only it can
+
+00:40:39.599 --> 00:40:42.000
+respond back to our front end. So if
+
+00:40:42.000 --> 00:40:45.359
+their API is down or their API is not
+
+00:40:45.359 --> 00:40:47.359
+optimized or it has some issues then
+
+00:40:47.359 --> 00:40:49.839
+that becomes part of our latency which
+
+00:40:49.839 --> 00:40:52.000
+obviously we do not want. The second
+
+00:40:52.000 --> 00:40:54.320
+issue let's say the move operation was
+
+00:40:54.320 --> 00:40:57.040
+successful and we were able to update
+
+00:40:57.040 --> 00:40:59.599
+that data in our database but for some
+
+00:40:59.599 --> 00:41:01.839
+reason our container went down or our
+
+00:41:01.839 --> 00:41:03.920
+server was redeployed something happened
+
+00:41:03.920 --> 00:41:06.000
+or some kind of crash happened and we
+
+00:41:06.000 --> 00:41:08.160
+were not able to make that post request.
+
+00:41:08.160 --> 00:41:10.160
+we were not able to send that event to
+
+00:41:10.160 --> 00:41:12.240
+our customer which means that the
+
+00:41:12.240 --> 00:41:15.280
+operation was successful but we did not
+
+00:41:15.280 --> 00:41:17.359
+do the web hook attempt. The third issue
+
+00:41:17.359 --> 00:41:20.480
+where let's say we try to do the web
+
+00:41:20.480 --> 00:41:22.480
+hook attempt first. We do the post
+
+00:41:22.480 --> 00:41:24.160
+request first and then we tried to do
+
+00:41:24.160 --> 00:41:25.760
+our own work which is updating our
+
+00:41:25.760 --> 00:41:27.839
+database but let's say the post was
+
+00:41:27.839 --> 00:41:29.520
+successful, the attempt was successful
+
+00:41:29.520 --> 00:41:31.760
+but for some reason our database
+
+00:41:31.760 --> 00:41:33.839
+operation itself failed or maybe our
+
+00:41:33.839 --> 00:41:35.920
+back end crashed after we did the post
+
+00:41:35.920 --> 00:41:37.839
+request. Then what happens? We told our
+
+00:41:37.839 --> 00:41:39.920
+customer that the move was successful.
+
+00:41:39.920 --> 00:41:42.319
+The move has already happened. But that
+
+00:41:42.319 --> 00:41:44.319
+is false. It has not happened because
+
+00:41:44.319 --> 00:41:46.079
+that has not happened in our database.
+
+00:41:46.079 --> 00:41:47.599
+So what is the solution here? The
+
+00:41:47.599 --> 00:41:49.920
+solution is a concept called as outbox.
+
+00:41:49.920 --> 00:41:52.480
+What is an outbox? An outbox is just any
+
+00:41:52.480 --> 00:41:54.319
+normal table in your database. The same
+
+00:41:54.319 --> 00:41:56.800
+database where you store everything even
+
+00:41:56.800 --> 00:41:58.800
+the tasks itself. So the way to
+
+00:41:58.800 --> 00:42:00.800
+implement this is your move handler
+
+00:42:00.800 --> 00:42:02.800
+which actually moves the task. It starts
+
+00:42:02.800 --> 00:42:05.119
+a transaction where it updates the task
+
+00:42:05.119 --> 00:42:07.599
+first in our database in the task table
+
+00:42:07.599 --> 00:42:10.720
+and then in the same transaction it also
+
+00:42:10.720 --> 00:42:13.760
+inserts a row in the outbox table which
+
+00:42:13.760 --> 00:42:15.440
+has the complete event data and then it
+
+00:42:15.440 --> 00:42:17.760
+commits it. So because both of them are
+
+00:42:17.760 --> 00:42:20.400
+inside one database transaction we can
+
+00:42:20.400 --> 00:42:22.560
+be sure that either both of them happen
+
+00:42:22.560 --> 00:42:24.560
+or none of them happen. And then what we
+
+00:42:24.560 --> 00:42:27.119
+do we start a separate process maybe a
+
+00:42:27.119 --> 00:42:29.119
+background worker which then reads all
+
+00:42:29.119 --> 00:42:31.839
+these entries from these outbox and it
+
+00:42:31.839 --> 00:42:33.680
+does the delivery attempt as a
+
+00:42:33.680 --> 00:42:35.680
+asynchronous process. And if you
+
+00:42:35.680 --> 00:42:37.520
+remember the databases video, this is
+
+00:42:37.520 --> 00:42:39.839
+exactly the write ahead log mechanism
+
+00:42:39.839 --> 00:42:41.520
+that we talked about which is relevant
+
+00:42:41.520 --> 00:42:44.079
+in the context of databases. But here we
+
+00:42:44.079 --> 00:42:45.760
+are applying that in the context of
+
+00:42:45.760 --> 00:42:48.480
+events where we write our intention
+
+00:42:48.480 --> 00:42:51.440
+first to somewhere which is durable
+
+00:42:51.440 --> 00:42:53.280
+which is protected from any kind of
+
+00:42:53.280 --> 00:42:56.160
+crashes and then we let another process
+
+00:42:56.160 --> 00:42:58.079
+some other worker to do the actual
+
+00:42:58.079 --> 00:43:00.079
+delivery and as a result our move
+
+00:43:00.079 --> 00:43:02.400
+handler it is also not affected from any
+
+00:43:02.400 --> 00:43:05.200
+kind of latency which is caused by our
+
+00:43:05.200 --> 00:43:06.960
+customer's URL. It can return the
+
+00:43:06.960 --> 00:43:09.119
+response to the browser to our front end
+
+00:43:09.119 --> 00:43:11.920
+as fast as it was doing before. Here we
+
+00:43:11.920 --> 00:43:14.079
+can see we have three tables endpoints
+
+00:43:14.079 --> 00:43:16.560
+which has the URL and the secret the
+
+00:43:16.560 --> 00:43:19.440
+outbox and the deliveries where we add
+
+00:43:19.440 --> 00:43:22.000
+one row per each attempt. If you look at
+
+00:43:22.000 --> 00:43:24.240
+the move handler now it inserts into the
+
+00:43:24.240 --> 00:43:26.720
+outbox inside the same transaction as
+
+00:43:26.720 --> 00:43:28.960
+the task update and then the dispatcher
+
+00:43:28.960 --> 00:43:31.599
+it takes one outbox row at a time. It
+
+00:43:31.599 --> 00:43:33.760
+signs the body with the endpoint secret
+
+00:43:33.760 --> 00:43:36.240
+in the standard web hooks format that we
+
+00:43:36.240 --> 00:43:38.079
+already discussed. Then it does a post
+
+00:43:38.079 --> 00:43:40.720
+request with a 10-second timeout and it
+
+00:43:40.720 --> 00:43:43.119
+saves that attempt in the database. And
+
+00:43:43.119 --> 00:43:45.280
+based on the response that we get, it
+
+00:43:45.280 --> 00:43:47.839
+either marks it as delivered or it
+
+00:43:47.839 --> 00:43:50.319
+schedules the next retry. We also have a
+
+00:43:50.319 --> 00:43:53.119
+security guard here which resolves the
+
+00:43:53.119 --> 00:43:55.599
+URL before any of this happens so that
+
+00:43:55.599 --> 00:43:58.079
+we don't do any of the private calls
+
+00:43:58.079 --> 00:44:00.800
+that we talked about which can cause a
+
+00:44:00.800 --> 00:44:02.560
+security issue. And to understand a
+
+00:44:02.560 --> 00:44:04.560
+little bit more about what exactly the
+
+00:44:04.560 --> 00:44:07.359
+dispatcher does per delivery. First it
+
+00:44:07.359 --> 00:44:09.760
+has to do the signing and it signs the
+
+00:44:09.760 --> 00:44:12.720
+ID the time stamp and the body in the
+
+00:44:12.720 --> 00:44:14.640
+standard web hooks format using what?
+
+00:44:14.640 --> 00:44:17.760
+Using the endpoints secret that our
+
+00:44:17.760 --> 00:44:19.920
+customer has given us. Then it does the
+
+00:44:19.920 --> 00:44:22.480
+post request with a timeout. And here we
+
+00:44:22.480 --> 00:44:24.319
+have chosen to keep the 10 seconds
+
+00:44:24.319 --> 00:44:26.000
+timeout. There is no hard rule here
+
+00:44:26.000 --> 00:44:28.160
+based on what kind of service that you
+
+00:44:28.160 --> 00:44:30.400
+are providing based on the constraints
+
+00:44:30.400 --> 00:44:33.119
+and your promises you can derive on any
+
+00:44:33.119 --> 00:44:35.520
+timeout value but 10 seconds is the
+
+00:44:35.520 --> 00:44:37.440
+standard which most people keep. That's
+
+00:44:37.440 --> 00:44:40.480
+why we have kept the 10 seconds timeout.
+
+00:44:40.480 --> 00:44:42.880
+Then it also records the attempt. It
+
+00:44:42.880 --> 00:44:45.200
+stores in database the status code that
+
+00:44:45.200 --> 00:44:47.920
+it received the first 2 KB of the
+
+00:44:47.920 --> 00:44:50.400
+response and the time. If it received a
+
+00:44:50.400 --> 00:44:52.800
+200 response, which is a successful
+
+00:44:52.800 --> 00:44:54.640
+response, it saves that event as
+
+00:44:54.640 --> 00:44:56.720
+delivered. We don't need to do any kind
+
+00:44:56.720 --> 00:44:59.200
+of retrying since the attempt was
+
+00:44:59.200 --> 00:45:01.440
+successful. If it is anything else, then
+
+00:45:01.440 --> 00:45:04.800
+it tries to compute when should the next
+
+00:45:04.800 --> 00:45:06.640
+retry happen with some kind of
+
+00:45:06.640 --> 00:45:08.800
+exponential backup and jitter. What is
+
+00:45:08.800 --> 00:45:10.960
+exponential backup? It means that
+
+00:45:10.960 --> 00:45:13.839
+instead of keeping a fixed time for your
+
+00:45:13.839 --> 00:45:15.760
+retry, instead of retrying every 5
+
+00:45:15.760 --> 00:45:17.839
+minutes, you keep extending the time.
+
+00:45:17.839 --> 00:45:20.079
+Let's say first retry happens at 5
+
+00:45:20.079 --> 00:45:21.839
+seconds, then after 5 minutes, then
+
+00:45:21.839 --> 00:45:24.560
+after 15 minutes, then after 1 hour, we
+
+00:45:24.560 --> 00:45:27.119
+try to increase the time every time we
+
+00:45:27.119 --> 00:45:29.680
+do a retry attempt. And what is jitter?
+
+00:45:29.680 --> 00:45:32.720
+Jitter is basically a way to add some
+
+00:45:32.720 --> 00:45:35.200
+kind of randomness. You compute a random
+
+00:45:35.200 --> 00:45:37.119
+number and you add that to your
+
+00:45:37.119 --> 00:45:39.200
+exponential backup time. So let's say
+
+00:45:39.200 --> 00:45:41.359
+your exponential backup says that the
+
+00:45:41.359 --> 00:45:44.240
+next retry should happen at 5 minutes.
+
+00:45:44.240 --> 00:45:46.240
+On top of that, what you do? you add
+
+00:45:46.240 --> 00:45:48.240
+some kind of jitter which means you add
+
+00:45:48.240 --> 00:45:50.560
+some kind of random seconds. So instead
+
+00:45:50.560 --> 00:45:53.520
+of happening at exactly 5 minutes, it
+
+00:45:53.520 --> 00:45:56.160
+happens at let's say 5 minutes 42
+
+00:45:56.160 --> 00:45:58.160
+seconds. And the reason we do that is
+
+00:45:58.160 --> 00:46:00.560
+because if we have multiple retries,
+
+00:46:00.560 --> 00:46:02.800
+let's say we have a,000 retries based on
+
+00:46:02.800 --> 00:46:05.119
+different users, then all of them do not
+
+00:46:05.119 --> 00:46:07.599
+fall in the same window. All of them do
+
+00:46:07.599 --> 00:46:10.160
+not happen at the same 5 minutes mark.
+
+00:46:10.160 --> 00:46:11.920
+They get a little spread out. One
+
+00:46:11.920 --> 00:46:14.560
+happens at 5 minutes 1 seconds. one
+
+00:46:14.560 --> 00:46:17.440
+happens at 5 minutes 35 seconds. That is
+
+00:46:17.440 --> 00:46:19.680
+what we mean by jitter. Then we also try
+
+00:46:19.680 --> 00:46:22.560
+to respect the retry after field that
+
+00:46:22.560 --> 00:46:24.880
+the customer has given us. We use this
+
+00:46:24.880 --> 00:46:27.680
+field when the receiver end. It provides
+
+00:46:27.680 --> 00:46:30.000
+us this field to tell us that okay right
+
+00:46:30.000 --> 00:46:31.440
+now some kind of service issue is
+
+00:46:31.440 --> 00:46:33.839
+happening. So instead of following your
+
+00:46:33.839 --> 00:46:36.480
+schedule you should retry at least after
+
+00:46:36.480 --> 00:46:38.720
+1 hour or 6 hours. So we also try to
+
+00:46:38.720 --> 00:46:41.359
+respect that field given by our user.
+
+00:46:41.359 --> 00:46:43.839
+Then after the last attempt, it stores
+
+00:46:43.839 --> 00:46:46.400
+the event as exhausted and after 10
+
+00:46:46.400 --> 00:46:48.560
+consecutive failures, it completely
+
+00:46:48.560 --> 00:46:50.560
+disables the endpoint and it sends an
+
+00:46:50.560 --> 00:46:52.400
+email to the owner. On top of that, we
+
+00:46:52.400 --> 00:46:55.599
+are also doing one Q per endpoint. Why?
+
+00:46:55.599 --> 00:46:58.160
+Because if some customer's URL is a dead
+
+00:46:58.160 --> 00:47:00.800
+end or it is causing some issues, then
+
+00:47:00.800 --> 00:47:03.680
+that Q does not stall other customers
+
+00:47:03.680 --> 00:47:06.000
+deliveries. So here if you see a demo I
+
+00:47:06.000 --> 00:47:08.480
+move a task and the outbox already has
+
+00:47:08.480 --> 00:47:10.960
+this row before anything is done before
+
+00:47:10.960 --> 00:47:13.040
+we have sent anything and here the
+
+00:47:13.040 --> 00:47:15.119
+customer's endpoint our users endpoint
+
+00:47:15.119 --> 00:47:17.280
+is answering 500. So the first attempt
+
+00:47:17.280 --> 00:47:18.640
+is failed and if you check the
+
+00:47:18.640 --> 00:47:21.520
+deliveries table it already has the time
+
+00:47:21.520 --> 00:47:23.680
+for when the next attempt should be made
+
+00:47:23.680 --> 00:47:25.839
+and if you look at the delays they grow
+
+00:47:25.839 --> 00:47:27.680
+after each attempt because of our
+
+00:47:27.680 --> 00:47:30.079
+exponential backup and jitter logic. Now
+
+00:47:30.079 --> 00:47:32.800
+if we go and fix the customer's endpoint
+
+00:47:32.800 --> 00:47:35.040
+the next attempt that we make it gets a
+
+00:47:35.040 --> 00:47:37.520
+200. So the delivery is successful. We
+
+00:47:37.520 --> 00:47:39.680
+mark the event as delivered and we don't
+
+00:47:39.680 --> 00:47:42.240
+retry again. And if we try to test the
+
+00:47:42.240 --> 00:47:44.560
+guard that we have added let's say I try
+
+00:47:44.560 --> 00:47:47.599
+to register the taskboard's own admin
+
+00:47:47.599 --> 00:47:50.160
+route as a web hook URL on the loop back
+
+00:47:50.160 --> 00:47:51.920
+address. And here we can see that it
+
+00:47:51.920 --> 00:47:54.560
+gets refused with Y as a reason.
+
+00:47:54.560 --> 00:47:57.280
+Similarly, if some customer gives us a
+
+00:47:57.280 --> 00:47:59.200
+host name which resolves to a private
+
+00:47:59.200 --> 00:48:01.200
+address that also gets refused the same
+
+00:48:01.200 --> 00:48:03.440
+way. And this security check happens
+
+00:48:03.440 --> 00:48:05.200
+every time we are trying to send
+
+00:48:05.200 --> 00:48:07.119
+something not just during registration.
+
+00:48:07.119 --> 00:48:10.079
+So that even if a malicious customer
+
+00:48:10.079 --> 00:48:12.640
+gives us a URL which resolves to
+
+00:48:12.640 --> 00:48:14.880
+something public during registration but
+
+00:48:14.880 --> 00:48:16.800
+later on it gets changed then also we
+
+00:48:16.800 --> 00:48:18.560
+are protected because we are doing it
+
+00:48:18.560 --> 00:48:20.560
+every time during send. Okay. Now comes
+
+00:48:20.560 --> 00:48:22.880
+the question when should you use web
+
+00:48:22.880 --> 00:48:26.559
+hooks and when is it a wrong tool to use
+
+00:48:26.559 --> 00:48:29.280
+to take a very high level look at web
+
+00:48:29.280 --> 00:48:31.520
+hooks themselves web hooks are basically
+
+00:48:31.520 --> 00:48:33.920
+notifications a notification about
+
+00:48:33.920 --> 00:48:36.240
+something that happened and this is a
+
+00:48:36.240 --> 00:48:38.319
+data of that notification this exact
+
+00:48:38.319 --> 00:48:39.760
+thing happened if you want to take a
+
+00:48:39.760 --> 00:48:41.520
+look at it okay that's pretty much the
+
+00:48:41.520 --> 00:48:44.079
+whole mechanism of web hooks so when you
+
+00:48:44.079 --> 00:48:46.640
+use web hooks as notifications they are
+
+00:48:46.640 --> 00:48:48.640
+the right tool for example when this
+
+00:48:48.640 --> 00:48:51.680
+event happens post that to a chat to a
+
+00:48:51.680 --> 00:48:54.079
+channel or when this event happens start
+
+00:48:54.079 --> 00:48:56.559
+a CI/CD pipeline or a build in our
+
+00:48:56.559 --> 00:48:59.200
+GitHub actions or if this event happens
+
+00:48:59.200 --> 00:49:01.760
+then unlock this plan for this user. In
+
+00:49:01.760 --> 00:49:03.599
+those scenarios web hook is the right
+
+00:49:03.599 --> 00:49:06.800
+tool but because of how web hooks work
+
+00:49:06.800 --> 00:49:09.520
+some people use it in a way which is not
+
+00:49:09.520 --> 00:49:11.760
+the right use for web hooks for example
+
+00:49:11.760 --> 00:49:14.400
+as a syncing mechanism as a way to keep
+
+00:49:14.400 --> 00:49:16.640
+a copy of the provider's data in our own
+
+00:49:16.640 --> 00:49:18.640
+database. For example, one of the
+
+00:49:18.640 --> 00:49:20.960
+notorious cases that I have personally
+
+00:49:20.960 --> 00:49:23.680
+faced is if you use clerk, which is a
+
+00:49:23.680 --> 00:49:25.760
+very famous authentication service that
+
+00:49:25.760 --> 00:49:27.599
+apparently everyone is using these days.
+
+00:49:27.599 --> 00:49:29.760
+What is clerk? Basically, instead of
+
+00:49:29.760 --> 00:49:32.000
+implementing every single authentication
+
+00:49:32.000 --> 00:49:34.079
+mechanism in your own codebase, instead
+
+00:49:34.079 --> 00:49:36.559
+of implementing your own email password
+
+00:49:36.559 --> 00:49:38.800
+logic, implementing your own sign in
+
+00:49:38.800 --> 00:49:40.880
+with Google, sign in with GitHub, all
+
+00:49:40.880 --> 00:49:43.359
+these different oath providers, or
+
+00:49:43.359 --> 00:49:45.440
+implementing your own email sending
+
+00:49:45.440 --> 00:49:48.960
+flows on sign up, on login, on password
+
+00:49:48.960 --> 00:49:50.880
+reset because authentication has a lot
+
+00:49:50.880 --> 00:49:53.520
+of these cases that every single one of
+
+00:49:53.520 --> 00:49:55.839
+your user is going to need. they will
+
+00:49:55.839 --> 00:49:58.160
+need to see their sessions forget a
+
+00:49:58.160 --> 00:49:59.760
+particular device from their session
+
+00:49:59.760 --> 00:50:02.319
+history. So all these cases if you build
+
+00:50:02.319 --> 00:50:04.079
+authentication from scratch then
+
+00:50:04.079 --> 00:50:06.800
+depending on the needs of your user you
+
+00:50:06.800 --> 00:50:09.359
+have to implement at least most of these
+
+00:50:09.359 --> 00:50:11.839
+features. So to prevent every single
+
+00:50:11.839 --> 00:50:14.319
+company to reinvent the wheel we have
+
+00:50:14.319 --> 00:50:16.480
+clerk which is a authentication and
+
+00:50:16.480 --> 00:50:18.559
+authorization provider. So you just use
+
+00:50:18.559 --> 00:50:21.040
+their SDKs both in front end and in back
+
+00:50:21.040 --> 00:50:22.640
+end and all your authentication
+
+00:50:22.640 --> 00:50:24.960
+authorization logic becomes just a few
+
+00:50:24.960 --> 00:50:26.559
+lines of code where you are
+
+00:50:26.559 --> 00:50:28.400
+communicating with the clerk APIs. But
+
+00:50:28.400 --> 00:50:30.240
+anyway coming back to our point since
+
+00:50:30.240 --> 00:50:32.160
+you are using clerk as your
+
+00:50:32.160 --> 00:50:33.599
+authentication and authorization
+
+00:50:33.599 --> 00:50:35.520
+provider all the data for your roles
+
+00:50:35.520 --> 00:50:38.319
+permissions everything lives in clerk's
+
+00:50:38.319 --> 00:50:41.520
+database and if you want to keep a copy
+
+00:50:41.520 --> 00:50:43.760
+of your user data or your organization
+
+00:50:43.760 --> 00:50:46.000
+data or your roles and permissions data
+
+00:50:46.000 --> 00:50:47.760
+in your own database and why would you
+
+00:50:47.760 --> 00:50:49.920
+want to do that so that every time you
+
+00:50:49.920 --> 00:50:52.319
+need to do some kind of check every time
+
+00:50:52.319 --> 00:50:55.280
+you need to fetch your user every time
+
+00:50:55.280 --> 00:50:57.520
+you need to fetch a list of users you
+
+00:50:57.520 --> 00:51:00.559
+don't have to make a couple of calls to
+
+00:51:00.559 --> 00:51:03.040
+clerk's API every time because that adds
+
+00:51:03.040 --> 00:51:05.280
+a lot of latency as compared to making
+
+00:51:05.280 --> 00:51:07.440
+those calls to your own database which
+
+00:51:07.440 --> 00:51:09.920
+may be hosted in the same region as your
+
+00:51:09.920 --> 00:51:12.319
+server. So instead of let's say 50 to 60
+
+00:51:12.319 --> 00:51:14.640
+millconds you are facing 500 to 600
+
+00:51:14.640 --> 00:51:16.400
+millconds because of all these network
+
+00:51:16.400 --> 00:51:18.559
+calls. So the natural solution most
+
+00:51:18.559 --> 00:51:20.240
+people come up with is they keep using
+
+00:51:20.240 --> 00:51:22.079
+clerk as their authentication and
+
+00:51:22.079 --> 00:51:24.640
+authorization provider but they keep a
+
+00:51:24.640 --> 00:51:27.040
+copy of that data in their own database
+
+00:51:27.040 --> 00:51:29.359
+as a users table or organizations table
+
+00:51:29.359 --> 00:51:31.520
+or roles permissions table and they try
+
+00:51:31.520 --> 00:51:33.920
+to sync that information with clark and
+
+00:51:33.920 --> 00:51:35.839
+how do they sync it using web hooks.
+
+00:51:35.839 --> 00:51:38.240
+Clark provides this extensive
+
+00:51:38.240 --> 00:51:40.160
+configuration for web hooks. You can
+
+00:51:40.160 --> 00:51:42.720
+subscribe to every single event. Let's
+
+00:51:42.720 --> 00:51:44.960
+say if you want to be told through an
+
+00:51:44.960 --> 00:51:47.440
+event that a user is created or a user
+
+00:51:47.440 --> 00:51:49.680
+is updated or a user is deleted. Same
+
+00:51:49.680 --> 00:51:51.599
+way for organizations. A organization is
+
+00:51:51.599 --> 00:51:53.599
+created, updated, deleted or a role is
+
+00:51:53.599 --> 00:51:55.760
+updated, created or deleted. For all
+
+00:51:55.760 --> 00:51:58.480
+these events, cler sends you events. So
+
+00:51:58.480 --> 00:52:00.240
+what you do, you create a couple of
+
+00:52:00.240 --> 00:52:02.400
+endpoints for let's say each entity and
+
+00:52:02.400 --> 00:52:04.960
+based on those web hook calls, based on
+
+00:52:04.960 --> 00:52:06.720
+those events that you are receiving from
+
+00:52:06.720 --> 00:52:09.440
+clerk, you insert data in your database.
+
+00:52:09.440 --> 00:52:13.359
+And that's how you create a copy of
+
+00:52:13.359 --> 00:52:15.839
+clerk's data in your own local database
+
+00:52:15.839 --> 00:52:17.520
+to fight with the latency. And the
+
+00:52:17.520 --> 00:52:19.520
+moment you come up with that solution,
+
+00:52:19.520 --> 00:52:22.240
+you have to take into account every
+
+00:52:22.240 --> 00:52:24.800
+single edge case that web hooks provide,
+
+00:52:24.800 --> 00:52:27.280
+the timeouts that we talked about, the
+
+00:52:27.280 --> 00:52:29.200
+replace that we talked about, the
+
+00:52:29.200 --> 00:52:31.119
+ordering problem that we talked about,
+
+00:52:31.119 --> 00:52:33.839
+the events can come in any order. So all
+
+00:52:33.839 --> 00:52:36.559
+this has to make sense for your copy of
+
+00:52:36.559 --> 00:52:38.720
+the data to be valid. So the point here
+
+00:52:38.720 --> 00:52:41.520
+is if you are using web hooks to
+
+00:52:41.520 --> 00:52:44.880
+maintain a copy of your provider's data
+
+00:52:44.880 --> 00:52:46.720
+in your database then there is nothing
+
+00:52:46.720 --> 00:52:49.119
+wrong with it. It's just the way you are
+
+00:52:49.119 --> 00:52:51.359
+using the web hooks to maintain that
+
+00:52:51.359 --> 00:52:53.760
+copy to sync that copy. That is the
+
+00:52:53.760 --> 00:52:55.200
+problem. So what is the right solution
+
+00:52:55.200 --> 00:52:56.880
+here? We are still going to use web
+
+00:52:56.880 --> 00:52:59.280
+hooks but in a different way in a more
+
+00:52:59.280 --> 00:53:01.200
+robust way. So one feature that all
+
+00:53:01.200 --> 00:53:04.079
+these providers have even clerk has is
+
+00:53:04.079 --> 00:53:07.119
+they have this log of events which they
+
+00:53:07.119 --> 00:53:09.200
+provide you through some API or through
+
+00:53:09.200 --> 00:53:11.440
+some UI which you can explore from their
+
+00:53:11.440 --> 00:53:14.160
+dashboard and that log is guaranteed to
+
+00:53:14.160 --> 00:53:15.760
+be ordered right because that is
+
+00:53:15.760 --> 00:53:17.760
+inserted that is created that is updated
+
+00:53:17.760 --> 00:53:19.520
+in their own infrastructure. So they
+
+00:53:19.520 --> 00:53:21.359
+don't have the ordering problem that we
+
+00:53:21.359 --> 00:53:23.440
+talked about. The ordering problem only
+
+00:53:23.440 --> 00:53:26.000
+comes in a distributed scenario when
+
+00:53:26.000 --> 00:53:27.599
+there are different network calls when
+
+00:53:27.599 --> 00:53:30.800
+it is hard to keep two network calls in
+
+00:53:30.800 --> 00:53:32.720
+one transaction. So they don't have that
+
+00:53:32.720 --> 00:53:35.040
+problem. So what they can do they can
+
+00:53:35.040 --> 00:53:37.760
+provide you a complete log of every
+
+00:53:37.760 --> 00:53:40.480
+single event that has happened since the
+
+00:53:40.480 --> 00:53:42.880
+start. So using that log through the API
+
+00:53:42.880 --> 00:53:44.640
+that they are giving you with something
+
+00:53:44.640 --> 00:53:47.119
+like /events endpoint what you can do
+
+00:53:47.119 --> 00:53:50.079
+solution one is if the copy that you are
+
+00:53:50.079 --> 00:53:52.480
+maintaining in your database is not
+
+00:53:52.480 --> 00:53:54.880
+urgent if it is fine if you have let's
+
+00:53:54.880 --> 00:53:57.359
+say 5 minutes of outdated data or
+
+00:53:57.359 --> 00:53:58.559
+something like that if it is not
+
+00:53:58.559 --> 00:54:00.800
+critical then every 5 minutes you can
+
+00:54:00.800 --> 00:54:03.040
+start a background worker which fetches
+
+00:54:03.040 --> 00:54:05.520
+all these events from your provider's
+
+00:54:05.520 --> 00:54:08.640
+events API and based on those events it
+
+00:54:08.640 --> 00:54:11.520
+inserts or updates or deletes data from
+
+00:54:11.520 --> 00:54:13.599
+your copy which is stored inside your
+
+00:54:13.599 --> 00:54:16.000
+database and in your database somewhere
+
+00:54:16.000 --> 00:54:18.640
+you also maintain the last event ID so
+
+00:54:18.640 --> 00:54:21.599
+that the next time this worker starts it
+
+00:54:21.599 --> 00:54:23.920
+does not start from scratch it starts
+
+00:54:23.920 --> 00:54:26.000
+from the point where it last processed
+
+00:54:26.000 --> 00:54:28.160
+that event so it does not have to do a
+
+00:54:28.160 --> 00:54:30.079
+lot of work every time a lot of
+
+00:54:30.079 --> 00:54:31.920
+redundant and wasteful work that is
+
+00:54:31.920 --> 00:54:34.079
+strategy number one the second strategy
+
+00:54:34.079 --> 00:54:36.240
+is now you are using web hooks but in a
+
+00:54:36.240 --> 00:54:38.400
+different way where you subscribe for a
+
+00:54:38.400 --> 00:54:40.400
+web hook call for what kind of event
+
+00:54:40.400 --> 00:54:44.400
+whenever your provider does a entry in
+
+00:54:44.400 --> 00:54:46.800
+the events log then it should also make
+
+00:54:46.800 --> 00:54:49.119
+a web hook call to your service then
+
+00:54:49.119 --> 00:54:51.040
+what happens let's say you are using
+
+00:54:51.040 --> 00:54:54.319
+clerk and a user's name got changed from
+
+00:54:54.319 --> 00:54:56.400
+front end and since we are using clerk's
+
+00:54:56.400 --> 00:54:59.280
+SDKs in our front end directly so from
+
+00:54:59.280 --> 00:55:01.040
+the front end a user can change their
+
+00:55:01.040 --> 00:55:03.040
+name without letting your back end know
+
+00:55:03.040 --> 00:55:04.800
+because that goes through the clerk's
+
+00:55:04.800 --> 00:55:07.760
+service when that happens clerk updates
+
+00:55:07.760 --> 00:55:09.680
+the user's name and in the same
+
+00:55:09.680 --> 00:55:12.559
+transaction it adds a events entry to
+
+00:55:12.559 --> 00:55:14.319
+the event log and since you have
+
+00:55:14.319 --> 00:55:16.480
+subscribed to that event what event
+
+00:55:16.480 --> 00:55:18.720
+whenever stripe adds an entry to its
+
+00:55:18.720 --> 00:55:20.880
+event log you want to be known then what
+
+00:55:20.880 --> 00:55:23.200
+happens stripe makes a web hook call to
+
+00:55:23.200 --> 00:55:25.119
+your service telling you that okay
+
+00:55:25.119 --> 00:55:27.760
+recently a new event was added to the
+
+00:55:27.760 --> 00:55:30.160
+event log and once you get that signal
+
+00:55:30.160 --> 00:55:31.599
+you start a background process
+
+00:55:31.599 --> 00:55:33.839
+immediately and with the last event ID
+
+00:55:33.839 --> 00:55:35.520
+that you have already stored from there
+
+00:55:35.520 --> 00:55:38.000
+on you check all the events that has
+
+00:55:38.000 --> 00:55:40.240
+been added since Then and based on that
+
+00:55:40.240 --> 00:55:42.480
+since the user's name was updated you'll
+
+00:55:42.480 --> 00:55:44.480
+find a event with something like
+
+00:55:44.480 --> 00:55:46.559
+username updated or something then you
+
+00:55:46.559 --> 00:55:49.280
+update the same user's name in your
+
+00:55:49.280 --> 00:55:51.920
+database. Now within a few milliseconds
+
+00:55:51.920 --> 00:55:54.079
+or within a few seconds your copy of the
+
+00:55:54.079 --> 00:55:55.839
+provider's data and the provider's data
+
+00:55:55.839 --> 00:55:58.079
+itself are both in sync and you're not
+
+00:55:58.079 --> 00:56:00.319
+abusing web hooks. You're not using web
+
+00:56:00.319 --> 00:56:02.160
+hooks the way they are not supposed to
+
+00:56:02.160 --> 00:56:03.760
+be used. That's pretty much all about
+
+00:56:03.760 --> 00:56:06.920
+web hooks.

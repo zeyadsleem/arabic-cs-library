@@ -1,0 +1,799 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:04.360
+imagine you are a newly joined software
+
+00:00:05.040 --> 00:00:07.439
+engineer perhaps a front-end developer
+
+00:00:07.439 --> 00:00:10.679
+by trade and you've been asked to fix a
+
+00:00:10.679 --> 00:00:12.360
+bug in the backend code base and what
+
+00:00:12.360 --> 00:00:14.080
+are some challenges you can face
+
+00:00:14.080 --> 00:00:15.440
+probably the back end is written in a
+
+00:00:15.440 --> 00:00:17.400
+language you're unfamiliar with or maybe
+
+00:00:17.400 --> 00:00:19.199
+it's a language you know but the bigger
+
+00:00:19.199 --> 00:00:21.519
+question is where do you even start
+
+00:00:21.519 --> 00:00:23.160
+where do you look for the issue without
+
+00:00:23.160 --> 00:00:25.000
+getting lost in the complexity of the
+
+00:00:25.000 --> 00:00:27.240
+code or let's imagine you've been tasked
+
+00:00:27.240 --> 00:00:29.279
+to create an API from scratch in this
+
+00:00:29.279 --> 00:00:31.439
+situation how how do you form the mental
+
+00:00:31.439 --> 00:00:33.399
+map of the code base stick to the
+
+00:00:33.399 --> 00:00:35.480
+standards and ensure you're not breaking
+
+00:00:35.480 --> 00:00:37.719
+anything one scenario could be you are a
+
+00:00:37.719 --> 00:00:41.120
+backend engineer in typescript or goang
+
+00:00:41.120 --> 00:00:42.840
+and you're suddenly asked to jump into a
+
+00:00:42.840 --> 00:00:44.920
+different language let's say rust or
+
+00:00:44.920 --> 00:00:47.000
+python now how do you get up to speed
+
+00:00:47.000 --> 00:00:49.440
+quickly without wasting hours looking
+
+00:00:49.440 --> 00:00:51.280
+through docks of different libraries
+
+00:00:51.280 --> 00:00:55.480
+let's say fast API or uh pedantic or for
+
+00:00:55.480 --> 00:00:57.960
+rust it's it could be Axiom or any other
+
+00:00:57.960 --> 00:01:00.359
+Library it could be an orm like SQL
+
+00:01:00.359 --> 00:01:03.399
+Alchemy or diesel so the question is how
+
+00:01:03.399 --> 00:01:05.239
+do you apply your existing knowledge in
+
+00:01:05.239 --> 00:01:07.759
+a new environment without Reinventing
+
+00:01:07.759 --> 00:01:09.840
+the wheel now this is where learning
+
+00:01:09.840 --> 00:01:11.920
+back and from first principles becomes
+
+00:01:11.920 --> 00:01:14.320
+invaluable the ability to break down
+
+00:01:14.320 --> 00:01:16.479
+complex systems into their most basic
+
+00:01:16.479 --> 00:01:18.759
+and Universal components gives you a
+
+00:01:18.759 --> 00:01:22.079
+massive Edge like one
+
+00:01:22.079 --> 00:01:24.799
+seeing the big
+
+00:01:24.799 --> 00:01:27.520
+picture right when you enter an existing
+
+00:01:27.520 --> 00:01:29.680
+codebase instead of being overwhelmed by
+
+00:01:29.680 --> 00:01:31.759
+its structure or the complexity of its
+
+00:01:31.759 --> 00:01:33.680
+engineering you can mentally separate
+
+00:01:33.680 --> 00:01:35.600
+out the different parts of the system
+
+00:01:35.600 --> 00:01:38.159
+and work on them in an isolated way
+
+00:01:38.159 --> 00:01:39.799
+you'll be able to identify the core
+
+00:01:39.799 --> 00:01:41.960
+Logic the routing layers the database
+
+00:01:41.960 --> 00:01:43.600
+connections and the over engineered
+
+00:01:43.600 --> 00:01:46.680
+pieces and by filtering out these noises
+
+00:01:46.680 --> 00:01:49.040
+you can start making changes or fixing
+
+00:01:49.040 --> 00:01:51.520
+bugs with confidence and this is
+
+00:01:51.520 --> 00:01:52.880
+something you might have noticed in
+
+00:01:52.880 --> 00:01:55.759
+senior Engineers or ctOS or cosos they
+
+00:01:55.759 --> 00:01:58.560
+can just look at any code or any
+
+00:01:58.560 --> 00:02:00.479
+particular code base and they'll quickly
+
+00:02:00.479 --> 00:02:02.840
+get a fair idea of what's going on or
+
+00:02:02.840 --> 00:02:05.640
+where the buck could be because a human
+
+00:02:05.640 --> 00:02:07.520
+brain is very good at picking up
+
+00:02:07.520 --> 00:02:10.520
+patterns senior Engineers or ctOS they
+
+00:02:10.520 --> 00:02:12.599
+subconsciously pick up these patterns so
+
+00:02:12.599 --> 00:02:14.440
+they don't have to actually use this
+
+00:02:14.440 --> 00:02:17.360
+deliberately but my question is why wait
+
+00:02:17.360 --> 00:02:18.920
+for years of experience you can
+
+00:02:18.920 --> 00:02:21.760
+deliberately practice from day one and
+
+00:02:21.760 --> 00:02:24.640
+get good at this in let's say 6 months
+
+00:02:24.640 --> 00:02:28.840
+or 1 year now the second thing is faster
+
+00:02:28.840 --> 00:02:31.840
+onboarding
+
+00:02:32.080 --> 00:02:34.080
+when you understand the first principles
+
+00:02:34.080 --> 00:02:36.800
+behind backend engineering like how HTTP
+
+00:02:36.800 --> 00:02:39.280
+Works how databases interact with apis
+
+00:02:39.280 --> 00:02:41.239
+or how requests flow through the
+
+00:02:41.239 --> 00:02:42.959
+middleware you can dive into any
+
+00:02:42.959 --> 00:02:45.239
+language or framework and find your way
+
+00:02:45.239 --> 00:02:47.159
+around it you no longer need to spend
+
+00:02:47.159 --> 00:02:49.720
+hours going over Library specific dogs
+
+00:02:49.720 --> 00:02:51.280
+once you have learned the Core Concepts
+
+00:02:51.280 --> 00:02:53.080
+behind authentication or routing or
+
+00:02:53.080 --> 00:02:55.920
+middleware and database interaction the
+
+00:02:55.920 --> 00:02:58.319
+syntax is secondary you'll be able to
+
+00:02:58.319 --> 00:02:59.920
+cut through the noise focusing on the
+
+00:02:59.920 --> 00:03:02.440
+logic instead of the syntax this allows
+
+00:03:02.440 --> 00:03:04.080
+you to develop a deep sense of
+
+00:03:04.080 --> 00:03:06.480
+familiarity with a codeb much faster
+
+00:03:06.480 --> 00:03:08.720
+than if you're focused solely on syntax
+
+00:03:08.720 --> 00:03:11.080
+or language specific features now the
+
+00:03:11.080 --> 00:03:14.440
+third thing is 10x
+
+00:03:14.440 --> 00:03:18.440
+faster in new
+
+00:03:18.440 --> 00:03:20.840
+projects when you start a new project
+
+00:03:20.840 --> 00:03:22.720
+from scratch having backend knowledge
+
+00:03:22.720 --> 00:03:24.760
+grounded in first principles helps you
+
+00:03:24.760 --> 00:03:27.120
+move with Incredible speed and precision
+
+00:03:27.120 --> 00:03:28.799
+you'll be able to create MVPs with
+
+00:03:28.799 --> 00:03:30.760
+production quality code far faster
+
+00:03:30.760 --> 00:03:33.000
+because you'll be working from a deep
+
+00:03:33.000 --> 00:03:34.840
+understanding of the systems needs not
+
+00:03:34.840 --> 00:03:36.799
+just following boiler plate tutorials
+
+00:03:36.799 --> 00:03:38.599
+you'll know how to structure your routes
+
+00:03:38.599 --> 00:03:40.120
+set up database connections and
+
+00:03:40.120 --> 00:03:41.959
+Implement critical functionalities like
+
+00:03:41.959 --> 00:03:44.360
+caching or error handling or logging
+
+00:03:44.360 --> 00:03:46.120
+without constantly referencing
+
+00:03:46.120 --> 00:03:48.519
+documentations and the fourth
+
+00:03:48.519 --> 00:03:50.840
+is
+
+00:03:50.840 --> 00:03:52.760
+syntax
+
+00:03:52.760 --> 00:03:55.640
+fatig learning a new language can be
+
+00:03:55.640 --> 00:03:58.360
+overwhelming enough but if you're unsure
+
+00:03:58.360 --> 00:04:00.560
+of what concepts to learn next after
+
+00:04:00.560 --> 00:04:02.720
+grasping the syntax or if you don't know
+
+00:04:02.720 --> 00:04:05.280
+how to apply that syntax to solve actual
+
+00:04:05.280 --> 00:04:07.760
+problems uh backend engineering problems
+
+00:04:07.760 --> 00:04:10.200
+can lead to frustration or even burnout
+
+00:04:10.200 --> 00:04:12.560
+first principles reduce this syntax
+
+00:04:12.560 --> 00:04:14.840
+fatigue because once you understand the
+
+00:04:14.840 --> 00:04:16.479
+fundamental building blocks switching
+
+00:04:16.479 --> 00:04:18.000
+between languages is no longer a
+
+00:04:18.000 --> 00:04:19.600
+daunting task you know the problems you
+
+00:04:19.600 --> 00:04:21.400
+are solving and now it's just about
+
+00:04:21.400 --> 00:04:23.919
+applying the right syntax and libraries
+
+00:04:23.919 --> 00:04:26.560
+so for example you work as a nodejs
+
+00:04:26.560 --> 00:04:29.360
+developer and you want to transition
+
+00:04:29.360 --> 00:04:32.960
+into a rust backend engineer right so
+
+00:04:32.960 --> 00:04:35.280
+how do you do it you'll obviously look
+
+00:04:35.280 --> 00:04:38.280
+for a complete end to endend project of
+
+00:04:38.280 --> 00:04:41.000
+how to create a back end in Rust uh at
+
+00:04:41.000 --> 00:04:44.199
+least four and 5 hours and it has to
+
+00:04:44.199 --> 00:04:46.199
+also maintain all the production quality
+
+00:04:46.199 --> 00:04:48.360
+standards now the problem with that is
+
+00:04:48.360 --> 00:04:52.120
+rust is a fa in new language and the
+
+00:04:52.120 --> 00:04:53.880
+amount of resources that we have for
+
+00:04:53.880 --> 00:04:56.280
+node the amount of Project based
+
+00:04:56.280 --> 00:04:59.840
+resources that we don't have for rust so
+
+00:04:59.840 --> 00:05:03.440
+how do you get good at it right and you
+
+00:05:03.440 --> 00:05:04.960
+constantly worry about it I'm not
+
+00:05:04.960 --> 00:05:06.720
+finding any projects I'm not finding any
+
+00:05:06.720 --> 00:05:08.720
+good resources you're good at basic
+
+00:05:08.720 --> 00:05:10.919
+syntax right how to handle different
+
+00:05:10.919 --> 00:05:12.800
+types of data structures in Rust and
+
+00:05:12.800 --> 00:05:14.840
+write basic programs but how do you
+
+00:05:14.840 --> 00:05:17.120
+cross that threshold and actually build
+
+00:05:17.120 --> 00:05:19.400
+an end to-end production quality project
+
+00:05:19.400 --> 00:05:21.360
+so this is where the principles come in
+
+00:05:21.360 --> 00:05:23.160
+so imagine you understand the different
+
+00:05:23.160 --> 00:05:25.240
+layers of the back end for example you
+
+00:05:25.240 --> 00:05:26.759
+start from routing and you go to
+
+00:05:26.759 --> 00:05:29.080
+middleware and uh there is database
+
+00:05:29.080 --> 00:05:31.000
+interactions there is logging there is
+
+00:05:31.000 --> 00:05:33.840
+error handling and there is Asing code
+
+00:05:33.840 --> 00:05:35.800
+everything right you understand all the
+
+00:05:35.800 --> 00:05:38.440
+different components clearly as Concepts
+
+00:05:38.440 --> 00:05:41.880
+and in noes so what is the next step you
+
+00:05:41.880 --> 00:05:43.840
+understand basic Syntax for rust right
+
+00:05:43.840 --> 00:05:46.240
+so you start a rust project with
+
+00:05:46.240 --> 00:05:47.800
+whatever project layout that is
+
+00:05:47.800 --> 00:05:50.199
+recommended by the community and you
+
+00:05:50.199 --> 00:05:52.400
+target each component separately you
+
+00:05:52.400 --> 00:05:54.800
+know how a production quality code looks
+
+00:05:54.800 --> 00:05:56.759
+like for routing you know how it looks
+
+00:05:56.759 --> 00:05:58.759
+like for validation and you know how it
+
+00:05:58.759 --> 00:06:01.120
+looks like for data interactions and
+
+00:06:01.120 --> 00:06:03.240
+repository pattern and handlers and
+
+00:06:03.240 --> 00:06:05.039
+authentication authorization you know
+
+00:06:05.039 --> 00:06:07.280
+all the good patterns now you just have
+
+00:06:07.280 --> 00:06:09.479
+to convert your rust based syntax into
+
+00:06:09.479 --> 00:06:12.080
+that pattern let's say you want to
+
+00:06:12.080 --> 00:06:14.960
+tackle validation so you go look up how
+
+00:06:14.960 --> 00:06:17.319
+to do validations in Rust you most
+
+00:06:17.319 --> 00:06:19.960
+probably will find a library or some
+
+00:06:19.960 --> 00:06:21.639
+kind of standard Library pattern of
+
+00:06:21.639 --> 00:06:23.880
+implementing validations now you know
+
+00:06:23.880 --> 00:06:26.240
+the syntax and you already know what are
+
+00:06:26.240 --> 00:06:28.599
+the best practices and patterns and you
+
+00:06:28.599 --> 00:06:30.840
+now you mix them up now you have a
+
+00:06:30.840 --> 00:06:33.360
+module of validation in Rust which is
+
+00:06:33.360 --> 00:06:35.280
+production quality and now you keep
+
+00:06:35.280 --> 00:06:37.080
+repeating this pattern for every single
+
+00:06:37.080 --> 00:06:39.319
+module let's say for authentication and
+
+00:06:39.319 --> 00:06:43.039
+for all your rest API logic and in no
+
+00:06:43.039 --> 00:06:45.240
+time in 2 3 days you'll have a fully
+
+00:06:45.240 --> 00:06:47.160
+fledged production quality codebase in
+
+00:06:47.160 --> 00:06:49.240
+Rust now the next thing is choosing the
+
+00:06:49.240 --> 00:06:51.919
+right tool for the right job and this is
+
+00:06:51.919 --> 00:06:55.120
+something I see Engineers face a lot of
+
+00:06:55.120 --> 00:06:57.520
+problems with every day right because we
+
+00:06:57.520 --> 00:07:00.039
+are stuck with our labels we think we
+
+00:07:00.039 --> 00:07:02.120
+are a nodejs backend developer or we are
+
+00:07:02.120 --> 00:07:04.759
+a ruby backend developer when we Face
+
+00:07:04.759 --> 00:07:06.319
+requirement that we have to build this
+
+00:07:06.319 --> 00:07:08.680
+module which has to have very high
+
+00:07:08.680 --> 00:07:11.599
+concurrency demands right or a very low
+
+00:07:11.599 --> 00:07:14.840
+latency demands so we are stuck with
+
+00:07:14.840 --> 00:07:16.960
+whatever language that we usually work
+
+00:07:16.960 --> 00:07:19.759
+with and the confidence to reach out for
+
+00:07:19.759 --> 00:07:22.080
+the best tool we cannot get hold of that
+
+00:07:22.080 --> 00:07:23.879
+by understanding the core problems back
+
+00:07:23.879 --> 00:07:26.160
+in engineering sols data persistence or
+
+00:07:26.160 --> 00:07:28.240
+request handling security scaling you'll
+
+00:07:28.240 --> 00:07:29.720
+also gain the ability to choose the the
+
+00:07:29.720 --> 00:07:31.479
+right tool for the right job you won't
+
+00:07:31.479 --> 00:07:33.479
+be limited by your framework or your
+
+00:07:33.479 --> 00:07:35.800
+language or your library you'll know
+
+00:07:35.800 --> 00:07:37.840
+exactly which tool to use which language
+
+00:07:37.840 --> 00:07:40.520
+to use and which framework to use you'll
+
+00:07:40.520 --> 00:07:41.840
+understand when it makes sense to use
+
+00:07:41.840 --> 00:07:44.000
+something like redis for caching or
+
+00:07:44.000 --> 00:07:46.319
+postgress for relational data or mongodb
+
+00:07:46.319 --> 00:07:49.400
+for unstructured data or let's say Kafka
+
+00:07:49.400 --> 00:07:51.560
+for realtime even streaming independent
+
+00:07:51.560 --> 00:07:53.319
+of the text tag you're currently working
+
+00:07:53.319 --> 00:07:54.919
+with and the last thing
+
+00:07:54.919 --> 00:07:57.319
+is
+
+00:07:57.319 --> 00:08:01.319
+more employable
+
+00:08:02.240 --> 00:08:04.080
+and this is what most of us want right
+
+00:08:04.080 --> 00:08:05.800
+in today's rapidly changing Tech
+
+00:08:05.800 --> 00:08:08.120
+landscape being able to apply your bag
+
+00:08:08.120 --> 00:08:09.840
+knowledge across languages and
+
+00:08:09.840 --> 00:08:12.039
+Frameworks makes you incredibly
+
+00:08:12.039 --> 00:08:14.479
+versatile and thus more employable
+
+00:08:14.479 --> 00:08:16.840
+employers want Engineers who can think
+
+00:08:16.840 --> 00:08:18.919
+critically independently who can join
+
+00:08:18.919 --> 00:08:21.159
+any team and begin contributing value
+
+00:08:21.159 --> 00:08:23.720
+quickly by mastering backend principles
+
+00:08:23.720 --> 00:08:25.720
+you become that adaptable engineer who
+
+00:08:25.720 --> 00:08:28.039
+is not confined by a specific language
+
+00:08:28.039 --> 00:08:30.479
+or stack but in state has the ability to
+
+00:08:30.479 --> 00:08:32.959
+solve problems in any environment now
+
+00:08:32.959 --> 00:08:34.919
+the good news is that you don't need to
+
+00:08:34.919 --> 00:08:36.839
+wait for years of experience to develop
+
+00:08:36.839 --> 00:08:39.279
+these skills you can start deliberately
+
+00:08:39.279 --> 00:08:42.000
+practicing today by focusing on the Core
+
+00:08:42.000 --> 00:08:44.080
+Concepts that remain the same across
+
+00:08:44.080 --> 00:08:45.720
+every backend system like routing
+
+00:08:45.720 --> 00:08:48.120
+database or authentication you can build
+
+00:08:48.120 --> 00:08:50.880
+your own internal compass for navigating
+
+00:08:50.880 --> 00:08:53.480
+new territories the goal is not just to
+
+00:08:53.480 --> 00:08:55.480
+solve problems when they arise but to do
+
+00:08:55.480 --> 00:08:58.000
+so with confidence and efficiency and
+
+00:08:58.000 --> 00:08:59.800
+with time you will develop a Natural
+
+00:08:59.800 --> 00:09:01.519
+Instinct for approaching any backend
+
+00:09:01.519 --> 00:09:03.640
+code base or project no matter how
+
+00:09:03.640 --> 00:09:05.440
+unfamiliar it may seem at first now
+
+00:09:05.440 --> 00:09:07.440
+learning backend from first principles
+
+00:09:07.440 --> 00:09:09.519
+elevates you from a framework specific
+
+00:09:09.519 --> 00:09:12.200
+developer to a true software engineer
+
+00:09:12.200 --> 00:09:14.240
+one who is not limited by a particular
+
+00:09:14.240 --> 00:09:17.399
+stack or toolet but understands the core
+
+00:09:17.399 --> 00:09:20.000
+problems backend engineering solves this
+
+00:09:20.000 --> 00:09:21.800
+Freedom allows you to explore new
+
+00:09:21.800 --> 00:09:24.120
+languages Frameworks and architectures
+
+00:09:24.120 --> 00:09:26.440
+with ease and positions you as a
+
+00:09:26.440 --> 00:09:29.079
+valuable asset in any engineering team
+
+00:09:29.079 --> 00:09:30.760
+so whether you are a front-end developer
+
+00:09:30.760 --> 00:09:32.920
+looking to expand your skill set or a
+
+00:09:32.920 --> 00:09:34.839
+backend engineer wanting to transition
+
+00:09:34.839 --> 00:09:37.120
+into a new language learning backend
+
+00:09:37.120 --> 00:09:39.160
+from first principles will supercharge
+
+00:09:39.160 --> 00:09:41.279
+your growth and Empower you to build
+
+00:09:41.279 --> 00:09:43.839
+your own robust scalable and
+
+00:09:43.839 --> 00:09:46.200
+maintainable system in any environment
+
+00:09:46.200 --> 00:09:48.880
+so what are these principles anyway and
+
+00:09:48.880 --> 00:09:50.720
+when I say principles I don't mean a
+
+00:09:50.720 --> 00:09:53.200
+list of Rules by first principles I mean
+
+00:09:53.200 --> 00:09:55.760
+some foundational blocks or foundational
+
+00:09:55.760 --> 00:09:57.519
+components around which the rest of the
+
+00:09:57.519 --> 00:09:59.800
+code base revolves at all times no
+
+00:09:59.800 --> 00:10:02.240
+matter how small or how big it is a
+
+00:10:02.240 --> 00:10:04.519
+generic map of the backend engineering
+
+00:10:04.519 --> 00:10:06.680
+territory which helps you find the way
+
+00:10:06.680 --> 00:10:09.040
+and we will start exploring the map from
+
+00:10:09.040 --> 00:10:12.240
+the very next video
