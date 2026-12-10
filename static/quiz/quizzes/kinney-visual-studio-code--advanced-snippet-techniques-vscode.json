@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/advanced-snippet-techniques-vscode",
+  "title": "تقنيات متقدّمة في المقتطفات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ast-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم استراتيجية متقدّمة تُعرض؟",
+      "options": [
+        "استراتيجيتان",
+        "ثلاث",
+        "أربع",
+        "واحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فلنأخذ لحظة سريعة لننظر في استراتيجيتين متقدّمتين قبل أن نمضي.»"
+    },
+    {
+      "id": "ast-nested",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح المقتطفات المتداخلة؟",
+      "options": [
+        "إدراج مقتطفات داخل مقتطفات أخرى",
+        "حذف المقتطفات",
+        "تسريع البناء",
+        "توليد الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتيح لك **nested snippets (المقتطفات المتداخلة)** إنشاء مسارات عمل معقّدة لتوليد الشيفرة بإدراج مقتطفات داخل مقتطفات أخرى.»"
+    }
+  ]
+}

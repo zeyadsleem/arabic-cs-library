@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/vitest-hooks-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vhs-hook",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي خطّاف يُستخدم لإنشاء `Character` قبل كل اختبار؟",
+      "options": [
+        "`beforeEach`",
+        "`beforeAll`",
+        "`afterEach`",
+        "`afterAll`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«beforeEach»"
+    },
+    {
+      "id": "vhs-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الشخصية في المثال؟",
+      "options": [
+        "Ada Lovelace",
+        "Grace Hopper",
+        "Alan Turing",
+        "Ada Byron"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«character = new Character('Ada»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/editing-settings-through-json",
+  "title": "تحرير الإعدادات عبر JSON",
+  "version": 1,
+  "questions": [
+    {
+      "id": "esj-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تحرير `settings.json` مباشرةً؟",
+      "options": [
+        "لأنه يمنحك تحكّمًا أكثر تقدمًا",
+        "لأنه أسرع",
+        "لأن الواجهة لا تعمل",
+        "لأنه إلزامي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكن تحرير ملف `settings.json` مباشرةً يمنحك تحكّمًا أكثر تقدمًا وهو ضروري لبعض التخصيصات.»"
+    },
+    {
+      "id": "esj-example",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يضبطه المثال لملفات JavaScript؟",
+      "options": [
+        "`tabSize` على 2",
+        "`tabSize` على 4",
+        "تمكين `pylint`",
+        "تعطيل الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بينما يضبط `tabSize` على 2»"
+    }
+  ]
+}
