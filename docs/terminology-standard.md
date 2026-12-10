@@ -15,6 +15,8 @@ Read this page before touching any course. It is written so that two people (or 
 5. **Headings carry both.** A heading becomes English with the Arabic in parentheses:
    `#### 1.1.6 Conditional expressions and predicates (التعابير الشرطيّة والمسندات)`
 
+   This is library-wide and it has no exceptions: a heading is always `English (عربي)` with the English term first, never Arabic alone. The same holds for video titles and running heads, because they are headings a reader sees rather than prose. `ostep` already conforms. SICP did not, and the gap showed up on a rendered video before anyone caught it in the source.
+
 ## How الـ attaches
 
 Arabic marks definiteness with the article. Attach it to the English word with a tatweel, no space:
@@ -24,8 +26,11 @@ Arabic marks definiteness with the article. Attach it to the English word with a
 Rules that follow from Arabic grammar, and why this works:
 
 - A non-human plural takes feminine-singular agreement, so an English plural sits comfortably in an Arabic sentence: `والـ processes كائناتٌ مجرّدةٌ` · `والـ programs التي نستخدمها` · `فإنّ الـ processes الناتجة ستؤدّي`.
-- No tanwin, no case ending, no dual on a Latin word. If a sentence needs a case ending, restructure the sentence instead.
+- No tanwin, no case ending, no dual on a Latin word.
+- The clitics بـ, لـ and كـ take the tatweel: `بـ Bugbot` · `لـ Bugbot` · `كـ Bugbot`. The conjunction does not: `و` and `ف` stay bare and glued to the word, no tatweel and no space, as in `وBugbot` or `فRSpec`. When the noun already carries the article the two combine normally: `والـ processes`. The corpus settles this rather than taste: in `main` the bare `و` form outnumbers `والـ` by more than a hundred to one, and the tatweel clitics outnumber `بالـ` and `للـ` by two orders of magnitude.
+ If a sentence needs a case ending, restructure the sentence instead.
 - Don't stack: `الـ primitive procedures` is fine, `الـprimitive procedures` is not, and never two articles.
+- One or two English words after الـ is the limit. Three or more reads broken (`الـ visual regression testing`), so a longer term takes the bold bilingual form at first appearance, `**visual regression testing (الاختبار المرئي للانحدار)**`, and later mentions go back to Arabic. This is a word count, not a ban on the two-word case above.
 
 ## The two exceptions
 
@@ -65,7 +70,7 @@ Not `**instruction set architecture (معمارية مجموعة التعليم�
 
 ## Do nots
 
-- **No mechanical replacement.** Do not run a find-and-replace over a page, a chapter or a course.
+- **No unreviewed mechanical replacement.** A scripted first pass is allowed when all three of these hold: the script is guarded (it matches a known, narrow pattern rather than guessing), the whole diff is read line by line against `content-src/` before the push, and the pull request body says the pass was script-assisted. What stays forbidden is a find-and-replace nobody read, or a map applied to pages without reading them. A library-wide heading pass is the case this permits: it pairs each Arabic heading with its English source by position, which is alignment against the source, not a lexicon map. A script that did the bulk of a page earns extra suspicion, not less: on one course a scripted pass was wrong on about one changed line in ten (a matrix rendered as an array, a lost plural, an Arabic possessive suffix glued onto an English word), which is why the diff still has to be read.
 - **No lexicon-driven map.** A dictionary of Arabic→English pairs applied across pages produces confidently wrong labels: the translation already renders the same term with different words on different pages (`operand` appears as العوامل and معامل on the same page), and twelve of forty candidate pairs never co-occur on the same page as their English source term.
 - **Do not edit the original sources.** `content-src/` is the untouched English source. Read it; never write to it.
 - **Do not touch inflected forms.** الإجراء / الإجراءات / إجراءات are the definite form and the plural, not inconsistencies. Leave them.
@@ -90,13 +95,17 @@ For those, the Arabic page you convert is the one under `content-src/` (for kinn
 
 If you find another generated course, add it to this list in the same pull request that taught you.
 
-## Committing generated files without colliding
+## Committing generated files
 
-Every agent commits **only its own course's** `src/lib/generated/sections/*.json`. Do not commit `src/lib/generated/manifest.json`: it is global, every course touches it, and committing it makes agents collide and overwrite each other's entries. Leave it modified in your working tree and uncommitted. Same for any other file under `src/lib/generated/` that is not your course's own section JSON.
+CI decides this, not preference. `.github/workflows/ci.yml` runs the `content` script and then `git diff --exit-code` over the generated `content/` directories, their structure files, and all of `src/lib/generated`. Everything the generators produce therefore has to be committed and match exactly: `src/lib/generated/manifest.json`, `glossaries.json`, `english.json`, `search-index.json`, and every section JSON. A branch that leaves a generated file modified in the working tree fails CI, so reverting `manifest.json` to keep a diff small is not a shortcut, it is a red build.
+
+The last step before every push: run the `content` script (`pnpm content`, or `npm run content`), then commit everything `git status` reports under `src/lib/generated` and under the generated `content/` paths.
+
+While you are still building a branch, commit only the pages and generated files your own course produced, so you do not pick up another agent's half-built output. That is a mid-branch habit, not the push-time rule. At push time a full regenerate and a full commit of the generated tree is what CI expects.
 
 ## The glossary
 
-Every term you settle goes into the course's one glossary file, `content/<course>/glossary.json`, in the shape defined in [glossary-format.md](glossary-format.md). Write it in the same pull request as the pages that settled the terms. Do not keep pairs in a PR body, in memory, or in a file of your own invention, and do not edit `src/lib/generated/glossaries.json` (generated). Each course's glossary renders at `/book/<course>/glossary/`.
+Every course has a glossary page, and it is a deliverable, not a by-product: the pages that settle a term are not finished until the pair is in the course's glossary file. Every term you settle goes into `content/<course>/glossary.json`, in the shape defined in [glossary-format.md](glossary-format.md), which `scripts/build-content.mjs` turns into `src/lib/generated/glossaries.json` and the site renders at `/book/<course>/glossary/`. For a generated course the file has to be emitted by that course's builder from a source file outside the generated directory, the way `scripts/build-kinney.mjs` writes `content/kinney/glossary.json` from `content-src/kinney-glossary.json`. Write it in the same pull request as the pages that settled the terms. Do not keep pairs in a PR body, in memory, or in a file of your own invention, and do not edit `src/lib/generated/glossaries.json` (generated).
 
 What the rows look like, as a reader sees them:
 

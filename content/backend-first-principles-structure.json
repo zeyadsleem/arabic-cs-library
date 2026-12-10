@@ -875,6 +875,79 @@
           "order": 4
         }
       ]
+    },
+    {
+      "key": "webhooks",
+      "title": "Webhooks: how the server calls you",
+      "titleAr": "الويب هوكس: حين ينادي الخادم خادمك",
+      "order": 29,
+      "sourceUrl": "https://www.youtube.com/watch?v=eWM0CVReP04",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Webhooks: حين ينادي الخادم خادمك",
+          "order": 0
+        },
+        {
+          "slug": "delivery-and-verification",
+          "title": "التسليم والرؤوس والتوقيع",
+          "order": 1
+        },
+        {
+          "slug": "idempotency-and-replay",
+          "title": "معرّفات التسليم والتكرار وإعادة الإرسال",
+          "order": 2
+        },
+        {
+          "slug": "queueing-and-failures",
+          "title": "أجب بسرعة، واعمل لاحقًا",
+          "order": 3
+        },
+        {
+          "slug": "operating-webhooks",
+          "title": "الكمون وإعادة المحاولات والرصد",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "key": "devops",
+      "title": "DevOps for backend engineers",
+      "titleAr": "ديف أوبس لمهندسي الخلفية",
+      "order": 30,
+      "sourceUrl": "https://www.youtube.com/watch?v=_E8X5RIJfQ4",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "من الكود إلى نظام يعمل",
+          "order": 0
+        },
+        {
+          "slug": "continuous-integration",
+          "title": "خط الأنابيب داخل المستودع",
+          "order": 1
+        },
+        {
+          "slug": "containers-and-images",
+          "title": "الصور والطبقات وعملية الـ daemon",
+          "order": 2
+        },
+        {
+          "slug": "orchestration",
+          "title": "الجدولة والدخول وتوزيع الحمل",
+          "order": 3
+        },
+        {
+          "slug": "deployment-strategies",
+          "title": "بلا توقّف ومع تراجع",
+          "order": 4
+        },
+        {
+          "slug": "infrastructure-and-backups",
+          "title": "الآلات والنسخ الاحتياطي وحالة النظام",
+          "order": 5
+        }
+      ]
     }
   ]
 }
