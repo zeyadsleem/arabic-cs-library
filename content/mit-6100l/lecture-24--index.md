@@ -9,7 +9,7 @@ lang: ar
 
 **sort (الترتيب)**: **bogo sort (الترتيب العشوائي)**، و**bubble sort (الترتيب الفقاعي)**، و**selection sort (الترتيب بالاختيار)**، و**merge sort (الترتيب بالدمج)**.
 
-## مواد المحاضرة
+## Lecture materials (مواد المحاضرة)
 
 - [صفحة المحاضرة على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-24-sorting-algorithms/) — المحاضرة مسجّلة بالكامل على موقع MIT، ومعها النص الإنجليزي (Transcript) للمحاضرة.
 - [ملاحظات المحاضرة (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec24_pdf/)
