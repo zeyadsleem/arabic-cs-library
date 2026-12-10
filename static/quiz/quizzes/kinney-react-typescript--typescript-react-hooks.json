@@ -1,0 +1,23 @@
+{
+  "id": "kinney/react-typescript/typescript-react-hooks",
+  "title": "خُطّافات React مع TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trh-scope",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يغطي هذا الدليل؟",
+      "options": [
+        "من تحديد أنواع الخُطّافات الأساسية إلى أنماط الخُطّافات المخصّصة المتقدّمة",
+        "الخُطّافات المخصّصة فقط",
+        "الأنماط فقط",
+        "الاختبارات فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تمكّن خُطّافات React مع TypeScript معًا من أنماط قويّة للغاية، لكنّها تأتي أيضًا مع تحدّيات فريدة في تحديد الأنواع.»"
+    }
+  ]
+}

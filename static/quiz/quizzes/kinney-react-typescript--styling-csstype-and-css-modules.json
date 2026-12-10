@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/styling-csstype-and-css-modules",
+  "title": "التنسيق (Styling) باستخدام Csstype ووحدات CSS (CSS Modules)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "scm-not",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف لا يجب أن يشعر التنسيق في React مع TypeScript؟",
+      "options": [
+        "كمعركة مستمرة مع مدقق الأنواع",
+        "كعمل بسيط",
+        "كإعداد لمرة واحدة",
+        "كجزء من البناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«التنسيق في React مع TypeScript لا يجب أن يشعر وكأنه معركة مستمرة مع مدقق الأنواع.»"
+    },
+    {
+      "id": "scm-good",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخبر السار؟",
+      "options": [
+        "تطوّر أدوات TypeScript للتعامل مع كل هذه السيناريوهات بسلاسة",
+        "أن الأنماط لم تعد مطلوبة",
+        "أن CSS Modules أُلغيت",
+        "أن الأنواع تُحذف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الخبر السار؟ تطوّر نظام TypeScript أدوات متطوّرة للتعامل مع كل هذه السيناريوهات بسلاسة.»"
+    }
+  ]
+}
