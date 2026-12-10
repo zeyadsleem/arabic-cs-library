@@ -1283,13 +1283,13 @@
       "officialDocsUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
       "license": "ترجمة غير رسمية وغير تجارية؛ جميع الحقوق في العمل الأصلي محفوظة لمؤلفه ولقناته",
       "licenseUrl": "https://www.youtube.com/@Sriniously",
-      "status": "in-progress",
+      "status": "complete",
       "stage": "go",
       "order": 20,
       "format": "video",
-      "pages": 118,
-      "completeCourse": false,
-      "note": "دورة على YouTube للمؤلف Sriniously، تُبنى على دفعات: ١١٨ درسًا منشورة الآن من أول ثمانية وعشرين فيديو، وبقية السلسلة قيد العمل (٣ فيديوهات متبقية من ٣١). الترجمة العربية غير رسمية وغير تجارية، والحقوق محفوظة لصاحب العمل الأصلي. المراجع الرسمية: توثيق HTTP على MDN و RFC 9110.",
+      "pages": 134,
+      "completeCourse": true,
+      "note": "دورة على YouTube للمؤلف Sriniously؛ ١٣٤ درسًا كاملة من ٣١ فيديو. الترجمة العربية غير رسمية وغير تجارية، والحقوق محفوظة لصاحب العمل الأصلي. المراجع الرسمية: توثيق HTTP على MDN و RFC 9110.",
       "prerequisites": []
     },
     {
