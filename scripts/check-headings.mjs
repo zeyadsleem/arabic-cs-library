@@ -44,6 +44,7 @@ const contentRoot = path.join(root, 'content');
 const sourceRoot = path.join(root, 'content-src');
 
 const LATIN = /[A-Za-z]/;
+const ARABIC = /[\u0600-\u06FF]/;
 const HEADING = /^(#{1,6})[ \t]+(.+?)[ \t]*$/;
 const FENCE = /^[ \t]{0,3}(```|~~~)/;
 
@@ -129,6 +130,16 @@ function sourceHeadings(course, relPath) {
   return null;
 }
 
+function levelSplit(violations) {
+  const split = { h1: 0, deeper: 0 };
+  for (const violation of violations) {
+    if (violation.kind !== 'no-latin') continue;
+    if (violation.level === 1) split.h1 += 1;
+    else split.deeper += 1;
+  }
+  return split;
+}
+
 function checkCourse(course) {
   const dir = path.join(contentRoot, course);
   const files = walk(dir).sort();
@@ -141,8 +152,10 @@ function checkCourse(course) {
     headings += found.length;
     for (const heading of found) {
       if (LATIN.test(heading.text)) continue;
+      if (!ARABIC.test(heading.text)) continue;
       violations.push({
         kind: 'no-latin',
+        level: heading.level,
         file: `content/${course}/${rel}`,
         line: heading.line,
         text: heading.text,
@@ -166,6 +179,7 @@ function checkCourse(course) {
         if (!/^\s*\(.+\)\s*$/.test(rest)) continue;
         violations.push({
           kind: 'lost-marker',
+          level: 0,
           file: `content/${course}/${rel}`,
           line: entry.line,
           text,
@@ -184,7 +198,7 @@ function checkCourse(course) {
       });
     }
   }
-  return { course, files: files.length, headings, violations, warnings };
+  return { course, files: files.length, headings, violations, warnings, levels: levelSplit(violations) };
 }
 
 const courses = (named.length ? named : listCourses()).filter((course) =>
@@ -211,6 +225,8 @@ if (json) {
           headings: r.headings,
           violations: r.violations.length,
           noLatin: r.violations.filter((v) => v.kind === 'no-latin').length,
+          h1: r.levels.h1,
+          deeper: r.levels.deeper,
           lostMarker: r.violations.filter((v) => v.kind === 'lost-marker').length,
           warnings: r.warnings.length,
         })),
@@ -231,7 +247,9 @@ if (json) {
         result.headings,
       ).padStart(5)} headings  no-latin ${String(noLatin).padStart(4)}  lost-marker ${String(
         lost,
-      ).padStart(3)}  warnings ${String(result.warnings.length).padStart(3)}`,
+      ).padStart(3)}  H1 ${String(result.levels.h1).padStart(4)}  H2+ ${String(
+        result.levels.deeper,
+      ).padStart(4)}  warnings ${String(result.warnings.length).padStart(3)}`,
     );
     if (!single) continue;
     for (const violation of result.violations) {
