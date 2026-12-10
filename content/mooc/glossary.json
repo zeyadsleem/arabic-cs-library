@@ -4,10 +4,34 @@
   "updated": "2026-12-10",
   "terms": [
     {
+      "en": "actual argument",
+      "ar": "الوسيط الفعلي",
+      "firstPage": "part-4--2-more-functions",
+      "firstSection": "part 4 · 2 more functions"
+    },
+    {
+      "en": "actual parameter",
+      "ar": "المعامل الفعلي",
+      "firstPage": "part-4--2-more-functions",
+      "firstSection": "part 4 · 2 more functions"
+    },
+    {
       "en": "add",
       "ar": "الجمع",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "anagrams",
+      "ar": "تباديل حرفية",
+      "firstPage": "part-4--4-definite-iteration",
+      "firstSection": "part 4 · 4 definite iteration"
+    },
+    {
+      "en": "argument",
+      "ar": "الوسيط",
+      "firstPage": "part-4--2-more-functions",
+      "firstSection": "part 4 · 2 more functions"
     },
     {
       "en": "boolean",
@@ -70,6 +94,12 @@
       "firstSection": "part 2 · 1 programming terminology"
     },
     {
+      "en": "elements",
+      "ar": "مكوّنات",
+      "firstPage": "part-4--3-lists",
+      "firstSection": "part 4 · 3 lists"
+    },
+    {
       "en": "f-strings",
       "ar": "السلاسل النصية ذات البادئة f",
       "firstPage": "part-1--3-more-about-variables",
@@ -82,6 +112,36 @@
       "firstSection": "part 2 · 1 programming terminology"
     },
     {
+      "en": "formal argument",
+      "ar": "الوسيط الشكلي",
+      "firstPage": "part-4--2-more-functions",
+      "firstSection": "part 4 · 2 more functions"
+    },
+    {
+      "en": "formal parameter",
+      "ar": "المعامل الشكلي",
+      "firstPage": "part-4--2-more-functions",
+      "firstSection": "part 4 · 2 more functions"
+    },
+    {
+      "en": "format specifier",
+      "ar": "مُحدِّد تنسيق",
+      "firstPage": "part-4--5-print-statement-formatting",
+      "firstSection": "part 4 · 5 print statement formatting"
+    },
+    {
+      "en": "functions",
+      "ar": "الدوال",
+      "firstPage": "part-3--2-working-with-strings",
+      "firstSection": "part 3 · 2 working with strings"
+    },
+    {
+      "en": "global",
+      "ar": "عامة",
+      "firstPage": "part-4--6-strings-and-lists",
+      "firstSection": "part 4 · 6 strings and lists"
+    },
+    {
       "en": "hard-code",
       "ar": "تثبيت صريح",
       "firstPage": "part-2--1-programming_terminology",
@@ -92,6 +152,12 @@
       "ar": "الترميز الثابت",
       "firstPage": "part-1--3-more-about-variables",
       "firstSection": "part 1 · 3 more about variables"
+    },
+    {
+      "en": "immutable",
+      "ar": "غير قابلة للتغيير",
+      "firstPage": "part-4--6-strings-and-lists",
+      "firstSection": "part 4 · 6 strings and lists"
     },
     {
       "en": "indented",
@@ -118,6 +184,42 @@
       "firstSection": "part 1 · 3 more about variables"
     },
     {
+      "en": "items",
+      "ar": "عناصر",
+      "firstPage": "part-4--3-lists",
+      "firstSection": "part 4 · 3 lists"
+    },
+    {
+      "en": "iteration",
+      "ar": "تغيّرات التكرار",
+      "firstPage": "part-3--1-loops-with-conditions",
+      "firstSection": "part 3 · 1 loops with conditions"
+    },
+    {
+      "en": "iterator",
+      "ar": "المُتكرِّرات",
+      "firstPage": "part-3--1-loops-with-conditions",
+      "firstSection": "part 3 · 1 loops with conditions"
+    },
+    {
+      "en": "keyword argument",
+      "ar": "وسيط مسمّى",
+      "firstPage": "part-4--5-print-statement-formatting",
+      "firstSection": "part 4 · 5 print statement formatting"
+    },
+    {
+      "en": "list",
+      "ar": "القائمة",
+      "firstPage": "part-4--3-lists",
+      "firstSection": "part 4 · 3 lists"
+    },
+    {
+      "en": "median",
+      "ar": "الوسيط",
+      "firstPage": "part-4--3-lists",
+      "firstSection": "part 4 · 3 lists"
+    },
+    {
       "en": "module",
       "ar": "الوحدة",
       "firstPage": "part-1--5-conditional-statements",
@@ -128,6 +230,36 @@
       "ar": "الضرب",
       "firstPage": "part-1--5-conditional-statements",
       "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "mutable",
+      "ar": "قابلة للتغيير",
+      "firstPage": "part-4--3-lists",
+      "firstSection": "part 4 · 3 lists"
+    },
+    {
+      "en": "palindromes",
+      "ar": "المتناظرات",
+      "firstPage": "part-4--4-definite-iteration",
+      "firstSection": "part 4 · 4 definite iteration"
+    },
+    {
+      "en": "parameter",
+      "ar": "المعامل",
+      "firstPage": "part-4--2-more-functions",
+      "firstSection": "part 4 · 2 more functions"
+    },
+    {
+      "en": "parameters",
+      "ar": "المعاملات",
+      "firstPage": "part-4--2-more-functions",
+      "firstSection": "part 4 · 2 more functions"
+    },
+    {
+      "en": "separator",
+      "ar": "الفاصل",
+      "firstPage": "part-4--5-print-statement-formatting",
+      "firstSection": "part 4 · 5 print statement formatting"
     },
     {
       "en": "string",
