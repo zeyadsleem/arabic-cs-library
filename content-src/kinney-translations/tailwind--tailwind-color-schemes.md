@@ -127,7 +127,7 @@ title: "أنظمة الألوان"
 
 ### In utilities (في الأدوات)
 
-*في الأدوات — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/4628227dd3fb8306b7eb72ac11709a834d3e11d1478bdf8ec0577567df85269b.html)[CSS](#playground-css-semantic-colors)*
+*في الأدوات — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/4628227dd3fb8306b7eb72ac11709a834d3e11d1478bdf8ec0577567df85269b.html)*
 
 ```html
 <div class="bg-surface text-text border-surface-alt">Automatically themed content</div>
@@ -145,7 +145,7 @@ title: "أنظمة الألوان"
 
 ### In arbitrary values (في القيم العشوائية)
 
-*في القيم العشوائية — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/ebb34efbc0bb013bc0991bc30b67de2b3ee9de0dd7e65b6bb7bd9da7a9eb3351.html)[CSS](#playground-css-semantic-colors)*
+*في القيم العشوائية — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/ebb34efbc0bb013bc0991bc30b67de2b3ee9de0dd7e65b6bb7bd9da7a9eb3351.html)*
 
 ```html
 <!-- Long form -->

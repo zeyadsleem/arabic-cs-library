@@ -135,7 +135,7 @@ Specify custom column width with `columns-[<value>]`, where `<value>` is any CSS
 
 Reference CSS variables with `columns-[var(--my-column-width)]` or the shorthand `columns-(<custom-property>)`.
 
-*Using CSS Variables with Arbitrary Values — Example 6 — [Open example](https://stevekinney.com/generated/playgrounds/c6fb806f8a87d101a1e34c44939a3c054b05c0112682b204ba77302fd9a0fa69.html)[CSS](#playground-css-column-vars)*
+*Using CSS Variables with Arbitrary Values — Example 6 — [Open example](https://stevekinney.com/generated/playgrounds/c6fb806f8a87d101a1e34c44939a3c054b05c0112682b204ba77302fd9a0fa69.html)*
 
 ```html
 <div class="mb-4 columns-[var(--article-column-width)] gap-4 rounded-lg bg-gray-100 p-4">

@@ -73,7 +73,7 @@ Theme colors are exposed as CSS variables:
 
 ### In Arbitrary Values
 
-*In Arbitrary Values — Example 1 — [Open example](https://stevekinney.com/generated/playgrounds/d5c13ff05aa9a0a53809fa2fd70f3d8548a7e37e8a84cff1345d2d296c587de9.html)[CSS](#playground-css-brand)*
+*In Arbitrary Values — Example 1 — [Open example](https://stevekinney.com/generated/playgrounds/d5c13ff05aa9a0a53809fa2fd70f3d8548a7e37e8a84cff1345d2d296c587de9.html)*
 
 ```html
 <!-- Long form -->
@@ -87,7 +87,7 @@ Theme colors are exposed as CSS variables:
 
 Works with all color definitions:
 
-*Opacity Modifiers — Example 2 — [Open example](https://stevekinney.com/generated/playgrounds/68bb03605d4c610f22189796c340538dbfd9cbe782c4ec90b0918c4a75ad39c7.html)[CSS](#playground-css-brand)*
+*Opacity Modifiers — Example 2 — [Open example](https://stevekinney.com/generated/playgrounds/68bb03605d4c610f22189796c340538dbfd9cbe782c4ec90b0918c4a75ad39c7.html)*
 
 ```html
 <div class="bg-brand/50">50% opacity</div>
@@ -152,7 +152,7 @@ CSS variables enable runtime theme switching:
 }
 ```
 
-*Dynamic Theming — Example 5 — [Open example](https://stevekinney.com/generated/playgrounds/6e0c04076282d461c8b93f19216dacf1d924b00bba8f656686e4a89524cbb60e.html)[CSS](#playground-css-brand)*
+*Dynamic Theming — Example 5 — [Open example](https://stevekinney.com/generated/playgrounds/6e0c04076282d461c8b93f19216dacf1d924b00bba8f656686e4a89524cbb60e.html)*
 
 ```html
 <body data-theme="dark">
