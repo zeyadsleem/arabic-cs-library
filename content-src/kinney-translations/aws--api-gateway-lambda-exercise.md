@@ -41,7 +41,7 @@ title: "تمرين: بناء API باستخدام API Gateway وLambda"
 
 ينجح `npm run build` دون أخطاء TypeScript. ويحتوي `lambda/function.zip` على المعالج المترجم.
 
-## Deploy the Lambda Function (نشر دالة Lambda إلى AWS)
+## Deploy the Lambda Function (نشر دالة Lambda)
 
 إذا كانت لديك بالفعل دالة `my-frontend-app-api` من تمرين Lambda، فحدّث شفرتها. وإن لم تكن، فأنشئ دالة جديدة بدور التنفيذ من [أدوار وأذونات تنفيذ Lambda](https://stevekinney.com/courses/aws/lambda-execution-roles-and-permissions).
 
@@ -59,7 +59,7 @@ aws lambda update-function-code \
 
 استدعِ الدالة مباشرةً بحدث اختبار GET وحدث اختبار POST. فحدث GET يُرجع 200 مع العناصر. وحدث POST يُرجع 201 مع العنصر المنشأ.
 
-## Create the HTTP API (إنشاء واجهة HTTP API)
+## Create the HTTP API (إنشاء HTTP API)
 
 أنشئ HTTP API باسم `my-frontend-app-api` ونوع بروتوكول `HTTP`.
 
@@ -96,7 +96,7 @@ aws lambda update-function-code \
 
 يُظهر `aws apigatewayv2 get-routes --api-id YOUR_API_ID --region us-east-1 --output json` المسارين بمفاتيح المسارات والأهداف الصحيحة.
 
-## Grant Permission (منح إذن الاستدعاء)
+## Grant Permission (منح الإذن)
 
 أضف سياسة قائمة على الموارد إلى دالة Lambda تسمح لـ API Gateway باستدعائها. استخدم `apigateway.amazonaws.com` كأصل، واضبط ARN المصدر على `arn:aws:execute-api:us-east-1:123456789012:YOUR_API_ID/*`.
 
@@ -108,7 +108,7 @@ curl https://YOUR_API_ID.execute-api.us-east-1.amazonaws.com/items
 
 تُرجع استجابة 200 بمصفوفة العناصر. وإن حصلت على خطأ 500، فإذن Lambda مفقود.
 
-## Configure CORS (تهيئة إعدادات CORS)
+## Configure CORS (تهيئة CORS)
 
 حدّث API بإعداد CORS يسمح بـ:
 
