@@ -29,15 +29,28 @@ def esc(text: str) -> str:
     return _html.escape(text, quote=False)
 
 
-LATIN_RUN = re.compile(r"([A-Za-z][A-Za-z0-9_().\[\]]*)")
+# "-" and ">" belong inside a run: splitting "scheme->number" at the
+# arrow leaves the arrow itself in the Arabic run, where RTL reorders it
+# and the card reads "scheme<-number".
+LATIN_RUN = re.compile(r"([A-Za-z][A-Za-z0-9_().\[\]\->!?+*/=%#@:]*)")
 
 
 def esc_mixed(text: str) -> str:
     """Arabic with a Latin token inside it reorders the brackets in RTL, so
     "نداء النظام fork()" renders as ")fork(". Isolate every Latin run in a
-    bidi span so it keeps its own direction."""
-    out = esc(text)
-    return LATIN_RUN.sub(r'<bdi dir="ltr">\1</bdi>', out)
+    bidi span so it keeps its own direction.
+
+    Escape each piece of the raw text, never the whole string first: escaping
+    turns "scheme->number" into "scheme-&gt;number", and isolating Latin runs
+    afterwards cuts the entity in half, so the card showed "number;gt&-scheme".
+    """
+    out, pos = [], 0
+    for m in LATIN_RUN.finditer(text):
+        out.append(esc(text[pos:m.start()]))
+        out.append(f'<bdi dir="ltr">{esc(m.group(0))}</bdi>')
+        pos = m.end()
+    out.append(esc(text[pos:]))
+    return "".join(out)
 
 
 def rail(chapters, current: int) -> str:
