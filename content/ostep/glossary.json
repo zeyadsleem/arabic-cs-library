@@ -478,6 +478,12 @@
       "firstSection": "2.6"
     },
     {
+      "en": "inverted page table",
+      "ar": "جدول صفحات معكوس",
+      "firstPage": "vm-smalltables--index",
+      "firstSection": "20.4"
+    },
+    {
       "en": "isolation",
       "ar": "العزل",
       "firstPage": "intro--index",
@@ -605,6 +611,12 @@
       "note": "cpu-sched first rendered it قائمة التغذية الراجعة متعددة المستويات; the mlfq chapter wording قائمة الانتظار متعددة المستويات is settled and now appears on both pages"
     },
     {
+      "en": "multi-level page table",
+      "ar": "جدول صفحات متعدد المستويات",
+      "firstPage": "vm-smalltables--index",
+      "firstSection": "20.3"
+    },
+    {
       "en": "multi-level page tables",
       "ar": "جداول الصفحات متعددة المستويات",
       "firstPage": "dialogue-vm--index",
@@ -699,6 +711,18 @@
       "ar": "صفحة",
       "firstPage": "vm-paging--index",
       "firstSection": "18.1"
+    },
+    {
+      "en": "page directory",
+      "ar": "دليل الصفحات",
+      "firstPage": "vm-smalltables--index",
+      "firstSection": "20.3"
+    },
+    {
+      "en": "page directory entry (PDE)",
+      "ar": "مدخل دليل الصفحات",
+      "firstPage": "vm-smalltables--index",
+      "firstSection": "20.3"
     },
     {
       "en": "page fault",
@@ -1251,6 +1275,12 @@
       "ar": "شريحة زمنية",
       "firstPage": "cpu-sched--index",
       "firstSection": "7.7"
+    },
+    {
+      "en": "time-space trade-off",
+      "ar": "مقايضة الزمن بالمساحة",
+      "firstPage": "vm-smalltables--index",
+      "firstSection": "20.3"
     },
     {
       "en": "timer device",
