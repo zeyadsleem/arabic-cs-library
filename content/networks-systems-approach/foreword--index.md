@@ -1,10 +1,10 @@
 ---
-title: "تقديم"
+title: "Foreword (تقديم)"
 lang: ar
 source: https://book.systemsapproach.org/
 ---
 
-# تقديم
+# Foreword (تقديم)
 
 **David Clark**
 

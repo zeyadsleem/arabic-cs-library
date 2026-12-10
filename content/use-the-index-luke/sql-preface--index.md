@@ -1,5 +1,5 @@
 ---
-title: "المطوّرون بحاجة إلى الفهرسة"
+title: "Developers Need to Index (المطوّرون بحاجة إلى الفهرسة)"
 lang: ar
 source: https://use-the-index-luke.com/sql/preface
 ---
@@ -22,7 +22,7 @@ SELECT date_of_birth
 
 يغطي هذا الكتاب كل ما يحتاج المطوّرون معرفته عن الفهارس—ولا شيء أكثر. وبعبارة أدق، يغطي الكتاب النوع الأهم من الفهارس فقط: *فهرس شجرة B* (B-tree index).
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ch-preface&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -78,6 +78,6 @@ SELECT date_of_birth
 
 جميع عبارات `create` و`insert` لجداول الكتاب.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 شرائح محاضرتي «[الفهارس: المنقذ المهجور للأداء](https://www.slideshare.net/slideshow/indexes-neglectedperformanceallrounder/24103160)»

@@ -1,14 +1,14 @@
 ---
-title: "تمارين"
+title: "Exercises (تمارين)"
 book: hello-algo
 chapter: chapter_tree
 slug: exercises
 order: 49
 lang: ar
 ---
-## مراجعة المفاهيم
+## Concept Review (مراجعة المفاهيم)
 
-### الأشجار الثنائية الكاملة والممتلئة والتامة
+### Complete, Full, and Perfect Binary Trees (الأشجار الثنائية الكاملة والممتلئة والتامة)
 
 تمثّل المصفوفتان التاليتان شجرتين ثنائيتين بترتيب المستويات، حيث تشير `None` إلى موضع فارغ:
 
@@ -34,7 +34,7 @@ lang: ar
 
 </div>
 
-### أوامر الاجتياز الثلاثة للشجرة نفسها
+### Three Traversal Orders for the Same Tree (أوامر الاجتياز الثلاثة للشجرة نفسها)
 
 خزّن المصفوفة `[1, 2, 3, 4, 5, 6, 7]` بترتيب المستويات في شجرة ثنائية كاملة.
 
@@ -66,7 +66,7 @@ lang: ar
 
 </div>
 
-### مقارنة شجرتي بحث ثنائيتين
+### Compare Two Binary Search Trees (مقارنة شجرتي بحث ثنائيتين)
 
 أدرج كل متتالية من المتتاليات التالية من اليسار إلى اليمين في شجرة بحث ثنائية فارغة:
 
@@ -92,9 +92,9 @@ lang: ar
 
 </div>
 
-## تمارين برمجية
+## Programming Exercises (تمارين برمجية)
 
-### أقصى عمق لشجرة ثنائية
+### Maximum Depth of a Binary Tree (أقصى عمق لشجرة ثنائية)
 
 تُعطى العقدة الجذرية `root` لشجرة ثنائية. وتحتوي كل عقدة على قيمة صحيحة ومرجعين إلى ابنيها الأيسر والأيمن.
 
@@ -112,7 +112,7 @@ lang: ar
 
 [LeetCode](https://leetcode.com/problems/maximum-depth-of-binary-tree/){ .rounded-button .exercise-button target="_blank" rel="noopener noreferrer" }
 
-### اجتياز شجرة ثنائية مستوى بمستوى
+### Traverse a Binary Tree Level by Level (اجتياز شجرة ثنائية مستوى بمستوى)
 
 بمعطى العقدة الجذرية `root` لشجرة ثنائية، استخدم طابوراً لزيارة جميع العقد مستوى بمستوى من الأعلى إلى الأسفل ومن اليسار إلى اليمين داخل كل مستوى.
 
@@ -130,7 +130,7 @@ lang: ar
 
 [LeetCode](https://leetcode.com/problems/binary-tree-level-order-traversal/){ .rounded-button .exercise-button target="_blank" rel="noopener noreferrer" }
 
-### أصغر عنصر من الرتبة k في شجرة بحث ثنائية
+### Kth Smallest Element in a Binary Search Tree (أصغر عنصر من الرتبة k في شجرة بحث ثنائية)
 
 تحتوي شجرة بحث ثنائية على `n` من العقد بقيم متمايزة.
 وإذا رُتبت جميع قيم العقد من الأصغر إلى الأكبر، رُقّمت مواضعها بدءاً من 1.

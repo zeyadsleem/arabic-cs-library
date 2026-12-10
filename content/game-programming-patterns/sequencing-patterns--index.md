@@ -1,5 +1,5 @@
 ---
-title: "أنماط التسلسل"
+title: "The Patterns (أنماط التسلسل)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
 ---
@@ -20,7 +20,7 @@ source: https://gameprogrammingpatterns.com/
 للحاسوب خلف واجهة من لقطات للحظات زمنية باستخدام [المخزن المؤقت
 المزدوج](/book/game-programming-patterns/double-buffer/index)، بحيث يبدو العالم وكأنه يتحدّث في وقت واحد.
 
-## الأنماط
+## The Patterns (الأنماط)
 
 * [المخزن المؤقت المزدوج (Double Buffer)](/book/game-programming-patterns/double-buffer/index)
 * [حلقة اللعبة (Game Loop)](/book/game-programming-patterns/game-loop/index)

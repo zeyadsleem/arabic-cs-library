@@ -1,12 +1,12 @@
 ---
-title: "عمليات خطة التنفيذ في SQLite"
+title: "SQLite Execution Plan Operations (عمليات خطة التنفيذ في SQLite)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/sqlite/operations
 ---
 
 مرجع قصير لأشهر عمليات خطة التنفيذ في SQLite. و[وثائق المنتج الخاصة بها هنا](https://sqlite.org/eqp.html).
 
-## الوصول إلى الفهرس والجدول
+## Index and Table Access (الوصول إلى الفهرس والجدول)
 
 `SCAN TABLE …`تقرأ الجدول بأكمله.
 
@@ -18,7 +18,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/sqlite/operations
 
 تجتاز شجرة فهرس وتتبع قائمة العقد الورقية لجلب جميع الصفوف المطابقة (وتُعرف بـ[مسح الفهرس فقط](/book/use-the-index-luke/sql-clustering-index-only-scan-covering-index/index)).
 
-## عمليات الربط
+## Joins (عمليات الربط)
 
 تعالج عمليات الربط عموماً جدولين في المرة الواحدة. وإذا كان للاستعلام عمليات ربط أكثر، نُفِّذت تتابعياً: الجدولان الأولان أولاً، ثم النتيجة الوسيطة مع الجدول التالي. وفي سياق الربط، قد يعني مصطلح «جدول» أيضاً «نتيجة وسيطة».
 
@@ -26,7 +26,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/sqlite/operations
 
 ولا تشير التداخلات في خرج خطة الاستعلام إلى عمليات ربط بل إلى استعلامات متداخلة (بما فيها `union` و`except` و`intersect`).
 
-## الترتيب والتجميع
+## Sorting and Grouping (الترتيب والتجميع)
 
 يحتاج SQLite دائماً إلى فهرس من أجل `order by` و`group by` و`distinct`. وإذا لم يوجد فهرس مناسب في النظام قبل تقييم الاستعلام، يُنشأ فهرس مؤقت.
 
@@ -34,6 +34,6 @@ source: https://use-the-index-luke.com/sql/explain-plan/sqlite/operations
 
 يشير إلى إنشاء فهرس مؤقت لتنفيذ العملية المحددة.
 
-## استعلامات Top-N
+## Top-N Queries (استعلامات Top-N)
 
 لا يظهر أثر جملة limit في خرج `explain query plan`. أما في خرج `explain` الخام، فيمكنك رؤية `LIMIT counter`.

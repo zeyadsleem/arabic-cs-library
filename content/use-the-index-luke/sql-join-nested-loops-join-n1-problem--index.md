@@ -1,5 +1,5 @@
 ---
-title: "الحلقات المتداخلة"
+title: "Nested Loops (الحلقات المتداخلة)"
 lang: ar
 source: https://use-the-index-luke.com/sql/join/nested-loops-join-n1-problem
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/join/nested-loops-join-n1-problem
 
 ويمكنك فعلاً استخدام «الاستعلامات المتداخلة» لتنفيذ خوارزمية الحلقات المتداخلة بنفسك. غير أن ذلك نهج مزعج لأن أزمنة استجابة الشبكة تُضاف فوق أزمنة استجابة القرص — ما يجعل زمن الاستجابة الكلي أسوأ. ومع ذلك تبقى «الاستعلامات المتداخلة» شائعة جداً لأنه يسهل تنفيذها دون إدراك ذلك. وتكون أدوات الربط الكائني-العلائقي (ORM) «متعاونة» في هذا الصدد إلى حد أن ما يسمى *مشكلة الاستعلامات N+1* نالت شهرة سيئة في هذا المجال.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-nested-loops&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -148,7 +148,7 @@ SELECT e0_.employee_id AS employee_id0 -- MORE COLUMNS
 
 لا تولّد أدوات ORM عمليات ربط SQL — بل تستعلم من جدول `SALES` باستعلامات متداخلة. ويُعرف هذا الأثر بـ«مشكلة الاستعلامات N+1» أو باختصار «مشكلة N+1»، لأنها تنفّذ N+1 استعلاماً في المجموع إذا أعاد الاستعلام القائد N صفاً.
 
-#### تفعيل تسجيل SQL
+#### Enabling SQL Logging (تفعيل تسجيل SQL)
 
 فعّل تسجيل SQL أثناء التطوير وراجع عبارات SQL المولَّدة.
 
@@ -193,7 +193,7 @@ CREATE INDEX sales_emp ON sales (subsidiary_id, employee_id)
 
 وربط SQL لا يزال أكفأ من نهج الاستعلامات المتداخلة — حتى لو نفّذ عمليات البحث نفسها في الفهرس — لأنه يتجنّب كثيراً من اتصالات الشبكة. بل يصبح أسرع إذا كانت كمية البيانات المنقولة أكبر بسبب تكرار خصائص الموظف في كل عملية بيع. والسبب بعدا الأداء: [زمن الاستجابة والإنتاجية](/book/use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal/index)؛ ونسميهما في شبكات الحواسيب *زمن الاستجابة* و*عرض النطاق*. ولعرض النطاق أثر ضئيل في زمن الاستجابة، أما أزمنة الاستجابة فأثرها هائل. ويعني ذلك أن عدد رحلات الذهاب والإياب إلى قاعدة البيانات أهم لزمن الاستجابة من كمية البيانات المنقولة.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 نفّذ عمليات الربط في قاعدة البيانات.
 
@@ -205,7 +205,7 @@ CREATE INDEX sales_emp ON sales (subsidiary_id, employee_id)
 
 Javaتوفّر واجهة JPA ‏[`CriteriaBuilder`](https://docs.oracle.com/javaee/6/api/javax/persistence/criteria/CriteriaBuilder.html) الدالة `Root<>.fetch()` للتحكم في عمليات الربط، وتتيح تحديد متى وكيف تُربط الكائنات المشار إليها بالاستعلام الرئيسي. وفي هذا المثال نستخدم ربطاً أيسر لاسترجاع جميع الموظفين حتى لو لم يكن لبعضهم مبيعات.
 
-#### تحذير
+#### Warning (تحذير)
 
 يعيد JPA وHibernate الموظفين *مقابل كل عملية بيع.*
 
@@ -382,7 +382,7 @@ Predicate Information (identified by operation id):
 
 تسترجع قاعدة البيانات النتيجة من جدول `EMPLOYEES` عبر `EMP_UP_NAME` أولاً، ثم تجلب السجلات المقابلة من جدول `SALES` لكل موظف بعد ذلك.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 تعرّف على ORM لديك وتحكّم في عمليات الربط.
 
@@ -390,7 +390,7 @@ Predicate Information (identified by operation id):
 
 ويقدّم الربط بالحلقات المتداخلة أداءً جيداً إذا أعاد الاستعلام القائد مجموعة نتائج صغيرة. وإلا فقد يختار المُحسِّن خوارزمية ربط مختلفة تماماً — مثل الربط بالتجزئة الموصوف في القسم التالي — لكن ذلك ممكن فقط إذا استخدم التطبيق عملية ربط ليخبر قاعدة البيانات بالبيانات التي يحتاج إليها فعلاً.
 
-#### روابط
+#### Links (روابط)
 
 - [عينات Java وPerl وPHP الكاملة [ZIP]](https://use-the-index-luke.com/samples/use-the-index-luke-samples.zip)
 - [عبارات `CREATE` و`INSERT` الخاصة بالعينات](/book/use-the-index-luke/sql-example-schema/index)

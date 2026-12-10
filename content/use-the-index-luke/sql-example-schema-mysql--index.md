@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة MySQL"
+title: "MySQL Example Scripts (سكربتات أمثلة MySQL)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/mysql
 ---
 
 السكربتات الواردة في هذا الملحق جاهزة للتشغيل وقد اختُبرت على MySQL 5.1.
 
-## المحتويات
+## Contents (المحتويات)
 
 1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-mysql-where-clause/index)*
 2. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-mysql-join/index)*

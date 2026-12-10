@@ -1,5 +1,5 @@
 ---
-title: "الأنماط السلوكية"
+title: "The Patterns (الأنماط السلوكية)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
 ---
@@ -22,7 +22,7 @@ source: https://gameprogrammingpatterns.com/
 الخيار الأكثر تقدّماً فهو [شيفرة البايت](/book/game-programming-patterns/bytecode/index)، التي تنقل السلوك خارج
 الشيفرة تماماً إلى داخل البيانات.
 
-## الأنماط
+## The Patterns (الأنماط)
 
 * [شيفرة البايت (Bytecode)](/book/game-programming-patterns/bytecode/index)
 * [صندوق الصنف الفرعي (Subclass Sandbox)](/book/game-programming-patterns/subclass-sandbox/index)

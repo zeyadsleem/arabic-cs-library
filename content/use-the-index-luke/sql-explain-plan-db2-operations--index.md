@@ -1,12 +1,12 @@
 ---
-title: "عمليات خطة التنفيذ في Db2 (LUW)"
+title: "Db2 (LUW) Execution Plan Operations (عمليات خطة التنفيذ في Db2 (LUW))"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 ---
 
 مرجع قصير لأكثر عمليات خطة التنفيذ شيوعاً في Db2 (LUW). تجد القائمة الكاملة في [وثائق IBM](https://www.ibm.com/docs/en/db2/11.5.x?topic=tool-operators).
 
-## الوصول إلى الفهرس والجدول
+## Index and Table Access (الوصول إلى الفهرس والجدول)
 
 [IXSCAN](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021330.htm)
 
@@ -30,7 +30,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 تُستخدم هذه العملية في [دمج الفهارس](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index)، وربما أكثر من ذلك في الجلب المسبق لصفحات البيانات بعد فرزها.
 
-## عمليات الربط
+## Joins (عمليات الربط)
 
 تعالج عمليات الربط عموماً جدولين في المرة الواحدة. وإذا كان للاستعلام عمليات ربط أكثر، نُفِّذت تتابعياً: الجدولان الأولان أولاً، ثم النتيجة الوسيطة مع الجدول التالي. وفي سياق الربط، قد يعني مصطلح «جدول» أيضاً «نتيجة وسيطة».
 
@@ -50,7 +50,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 ربط متعدد الجداول (أكثر من جدولين) مخصص لمستودعات البيانات التي تستخدم مخطط النجمة.
 
-## الترتيب والتجميع
+## Sorting and Grouping (الترتيب والتجميع)
 
 [SORT](https://www.ibm.com/docs/en/db2/11.5.x?topic=SSEPGG_11.5.0/com.ibm.db2.luw.admin.explain.doc/doc/r0021338.htm)
 
@@ -68,7 +68,7 @@ source: https://use-the-index-luke.com/sql/explain-plan/db2/operations
 
 ويشير [عرض `last_explained`](/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index) إلى نمط التجميع بين قوسين (مثل `GRPBY (HASH COMPLETE)`).
 
-## استعلامات Top-N
+## Top-N Queries (استعلامات Top-N)
 
 ليس في Db2 (LUW) عمليات خطة تنفيذ تتصل مباشرةً بجمل Top-N مثل `fetch first ... rows only`. غير أنه إذا نُفِّذت عملية `SORT`، يشير [عرض `last_explained`](/book/use-the-index-luke/sql-explain-plan-db2-getting-an-execution-plan/index) إلى تحسين Top-N بين قوسين (مثل `SORT (TOP-N)`).
 

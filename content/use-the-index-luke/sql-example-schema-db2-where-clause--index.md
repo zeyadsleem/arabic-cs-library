@@ -1,12 +1,12 @@
 ---
-title: "سكربتات أمثلة Db2 (LUW) لـ«جملة WHERE»"
+title: "Db2 (LUW) Example Scripts for “The Where Clause” (سكربتات أمثلة Db2 (LUW) لـ«جملة WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/db2/where-clause
 ---
 
-## معامل المساواة
+## The Equals Operator (معامل المساواة)
 
-### المفاتيح البديلة
+### Surrogate Keys (المفاتيح البديلة)
 
 ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.
 
@@ -96,7 +96,7 @@ RUNSTATS ON TABLE employees;
 SELECT current_schema FROM sysibm.sysdummy1;
 ```
 
-### المفاتيح المُدمجة
+### Concatenated Keys (المفاتيح المُدمجة)
 
 يغيّر هذا السكربت جدول `EMPLOYEES` ليعكس الحالة بعد الاندماج مع شركة Very Big Company:
 
@@ -179,9 +179,9 @@ DROP INDEX emp_sub_id;
 - يؤدي إسقاط المفتاح الأساسي تلقائياً إلى إسقاط الفهرس المنشأ تلقائياً لدعمه.
 - وتستخدم إضافة المفتاح الأساسي الجديد الفهرس الجديد تلقائياً.
 
-## الدوال (Db2 10.5+)
+## Functions (Db2 10.5+) (الدوال)
 
-### البحث غير الحسّاس لحالة الأحرف
+### Case-Insensitive Search (البحث غير الحسّاس لحالة الأحرف)
 
 أُنشئت الأسماء العشوائية أصلاً بحالة الأحرف الصحيحة؛ حدّث سجل «ي» أنا فقط:
 
@@ -208,7 +208,7 @@ DROP INDEX emp_name;
 RUNSTATS ON TABLE employees;
 ```
 
-### الدوال المعرّفة من المستخدم
+### User-Defined Functions (الدوال المعرّفة من المستخدم)
 
 عرّف دالة تحسب العمر وحدّد محاولة استخدامها في فهرس:
 
@@ -228,9 +228,9 @@ CREATE INDEX invalid ON EMPLOYEES (get_age(date_of_birth));
 
 ينبغي أن تحصل على الخطأ «*SQL0356N: The index was not created because a key expression was invalid. Key expression: "1". Reason code: "5”*». بينما [رمز السبب 5 يعني](https://www.ibm.com/docs/en/db2/11.5.x?topic=messages-sql0000-0999#sqlmsg__SQL0356N): «*اشتمل تعبير المفتاح على دالة معرّفة من المستخدم.*»
 
-## محاكاة الفهارس الجزئية
+## Emulating Partial Indexes (محاكاة الفهارس الجزئية)
 
-### الإعداد
+### Setup (الإعداد)
 
 ```sql
 --#SET TERMINATOR ;
@@ -273,7 +273,7 @@ SELECT *
          END) = ?;
 ```
 
-### محاولة عادية
+### Regular Attempt (محاولة عادية)
 
 ```sql
 CREATE INDEX messages_not_processed_pi
@@ -303,7 +303,7 @@ Predicate Information
 
 ويحدث الأمر نفسه عند استخدام تعبير مثل `CASE processed WHEN 'N'…`.
 
-### محاولة مشوَّشة
+### Obfuscated Attempt (محاولة مشوَّشة)
 
 ```sql
 DROP INDEX messages_not_processed_pi;

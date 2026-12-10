@@ -1,5 +1,5 @@
 ---
-title: "دمج الأعمدة"
+title: "Combining Columns (دمج الأعمدة)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/obfuscation/concatenation
 ---
@@ -17,7 +17,7 @@ SELECT ...
 
 إنه يختار جميع السجلات من آخر 24 ساعة. ولا يستطيع الاستعلام استخدام فهرس مُسلسل على (`DATE_COLUMN`، `TIME_COLUMN`) استخداماً سليماً لأن البحث لا يجري على الأعمدة المفهرسة بل على بيانات مشتقة.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-obf-concat&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -45,7 +45,7 @@ SELECT ...
 
 الشرط الجديد زائد تماماً لكنه مرشّح مباشر على `DATE_COLUMN` يمكن استخدامه كمُسند وصول. ورغم أن هذه التقنية ليست مثالية، فهي تقريب جيد بما يكفي عادةً.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 استخدم شرطاً زائداً على العمود الأكثر أهمية عندما يجمع شرط نطاق بين عدة أعمدة.
 
