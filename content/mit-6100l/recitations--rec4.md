@@ -88,7 +88,7 @@ def div(a,b):
 print(calc(add, 2, 3))
 ```
 
-## **Lecture 9: lambda functions and an introduction to tuples and lists (المحاضرة 9)**
+## **Lecture 9: lambda functions and an introduction to tuples and lists** (المحاضرة 9: دوال لامدا، ومقدّمة إلى الصفوف والقوائم)
 
 ### ملاحظات إضافية على الدوال
 

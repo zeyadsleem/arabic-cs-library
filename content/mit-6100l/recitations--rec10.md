@@ -31,7 +31,7 @@ title: "الجلسة التطبيقية 10: كفاءة البرامج والتع
 - مسابقة MQ10 يوم الاثنين 12/5.
 - مجموعة المسائل PSET 5 مستحقّة الأربعاء 12/7 الساعة 9 مساءً.
 
-## **Lecture recap: writing efficient programs and complexity (مراجعة المحاضرة)**
+## **Lecture recap: writing efficient programs and complexity** (مراجعة المحاضرة: كتابة البرامج الكفؤة والتعقيد)
 
 ### **Writing Efficient Programs (كتابة البرامج الكفؤة)**
 

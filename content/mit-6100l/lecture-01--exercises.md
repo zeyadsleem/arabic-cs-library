@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 1: التمرين القصير والحل والشيفرة الأصلية"
 ---
 
-# Finger exercises, lecture 1 (التمرين القصير للمحاضرة 1)
+# Finger exercises, lecture 1 (المحاضرة 1: التمرين القصير)
 
 المصادر: [نص التمرين في صفحة المحاضرة الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-1-introduction/)، [ملف الحل الرسمي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex01_sol.pdf)، [ملف شيفرة المحاضرة الأصلي، Python](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_lec01_code.py).
 

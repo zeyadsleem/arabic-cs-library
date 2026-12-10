@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 6: البحث بالتنصيف (Bisection Search)"
 ---
 
-# Bisection search (البحث بالتنصيف)
+# Bisection search (المحاضرة 6: البحث بالتنصيف)
 
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
@@ -22,13 +22,13 @@ title: "المحاضرة 6: البحث بالتنصيف (Bisection Search)"
 
 **منهج الترجمة:** لكل صفحة في ملف الشرائح عنوان مستقل ورقم مطابق. نُقلت الأشكال المتكرّرة إلى جداول تحافظ على تسلسلها. الشيفرة والشفرة الوهمية (pseudocode) محفوظة بالإنجليزية. لم تُضمَّن صور أو صفحات PDF.
 
-## Slide 1: **Bisection search (البحث بالتنصيف)**
+## Slide 1: **Bisection search** (الشريحة 1: البحث بالتنصيف)
 
 (نزّل الشرائح وملفات `.py` لمتابعة الشرح).
 
 6.100L، المحاضرة 6 — آنا بيل (Ana Bell).
 
-## Slide 2: **Last lecture (المحاضرة الماضية)**
+## Slide 2: **Last lecture** (الشريحة 2: المحاضرة الماضية)
 
 - **floating point numbers (الأعداد العشرية)** تضيف تحديات جديدة:
   - لا يمكن تمثيلها في الذاكرة تمثيلًا تامًّا.
@@ -39,7 +39,7 @@ title: "المحاضرة 6: البحث بالتنصيف (Bisection Search)"
 - **approximation methods (طرق التقريب)** تعدّ باستخدام **float increment (زيادة عشرية)**.
   - لا يمكن التحقق من حلّ ما، لكن يمكن التحقق ممّا إذا كان الحلّ يعطي قيمة ضمن **epsilon (إيبسيلون)**.
 
-## Slide 3: **Recap: square root finding (مراجعة: إيجاد الجذر التربيعي)**
+## Slide 3: **Recap: square root finding** (الشريحة 3: مراجعة: إيجاد الجذر التربيعي مع شرط التوقّف وبزيادة كبيرة)
 
 - السهم الأزرق هو الـ **guess (التخمين)**.
 - السهم الأخضر هو `guess**2`.
@@ -50,7 +50,7 @@ title: "المحاضرة 6: البحث بالتنصيف (Bisection Search)"
 **ملاحظة المترجم:** يبيّن الرسم على خطّ الأعداد موضع التخمين وموضع `guess**2` بالأسهم، وهما متغيّران يتغيّران مع كلّ خطوة في محاضرة 5. أُعيد هنا ذكر المبدأ فقط لأنّ نصّ PDF المستخرَج لا يحفظ مواضع الأسهم على المحور، ولم يُستدلّ على أرقام لم تُذكر في الملف.
 :::
 
-## Slide 4: **Recap of the approximation method (مراجعة على طريقة التقريب)**
+## Slide 4: **Recap of the approximation method** (الشريحة 4: مراجعة على طريقة التقريب لإيجاد جذر تربيعي «قريب كفاية»)
 
 ```python
 x = 54321
@@ -68,11 +68,11 @@ else:
     print(guess, 'is close to square root of', x)
 ```
 
-## Slide 5: **Bisection search (البحث بالتنصيف)**
+## Slide 5: **Bisection search** (الشريحة 5: البحث بالتنصيف)
 
 شريحة عنوان.
 
-## Slide 6: **Chance to win big bucks (فرصة لربح مبلغ كبير)**
+## Slide 6: **Chance to win big bucks** (الشريحة 6: فرصة لربح مبلغ كبير)
 
 - لنفرض أنّني ألصقت ورقةً من مئة دولار في صفحة معيّنة من كتاب مدرسي طوله 448 صفحة.
 - إن استطعت تخمين الصفحة في 8 محاولات أو أقلّ حصلتَ على مبلغ كبير.
@@ -81,7 +81,7 @@ else:
 - والآن لنفرض أنّني في كلّ محاولة أخبرك إن كنتَ مصيبًا، أم أنها أقلّ من المطلوب، أم أعلى من المطلوب.
 - هل ترغب في اللعب في هذه الحالة؟
 
-## Slide 7: **Bisection search, continued (البحث بالتنصيف، تابع)**
+## Slide 7: **Bisection search, continued** (الشريحة 7: البحث بالتنصيف)
 
 - يصلح لتطبيقه على المسائل التي تكون فيها إجاباتها الممكنة ذات ترتيب متأصّل (**inherent order**).
 - لنفرض أنّنا نعرف الإجابة تقع داخل **interval (مجال)** ما.
@@ -94,7 +94,7 @@ else:
 - **exhaustive search (البحث الشامل)** يقلّصها من N إلى N-1 في كلّ خطوة.
 - الـ bisection search يقلّصها من N إلى N/2.
 
-## Slide 8: **Logarithmic growth is better (النموّ اللوغاريتمي أفضل)**
+## Slide 8: **Logarithmic growth is better** (الشريحة 8: النموّ اللوغاريتمي (Logarithmic Growth) أفضل)
 
 - يقسم هذا العملية مجموعة الأشياء المطلوب فحصها إلى نصفها في كلّ مرحلة.
 - هذه هي الخاصية المميِّزة للنموّ اللوغاريتمي.
@@ -104,14 +104,14 @@ else:
   - الفحص بتخمين نقطة المنتصف لوغاريتمي (**logarithmic**) في عدد التخمينات الممكنة.
   - الخوارزمية اللوغاريتميّة أكثر كفاءة بكثير.
 
-## Slide 9: **An analogy (تشبيه)**
+## Slide 9: **An analogy** (الشريحة 9: تشبيه)
 
 - لنفرض أنّنا أجبرناك على الجلوس في الصفّ مرتّبين أبجديًّا، من الزاوية الأمامية اليسرى إلى الزاوية الخلفية اليمنى.
 - للعثور على طالب بعينه، أستطيع أن أسأل الشخص الموجود في منتصف القاعة عن اسمه.
 - وبناءً على الإجابة، أستطيع أن أستبعد النصف الخلفي أو النصف الأمامي من القاعة كلها.
 - وأكرر هذه العملية حتى أعثر على الشخص الذي أبحث عنه.
 
-## Slide 10: **Bisection search for square root (البحث بالتنصيف للجذر التربيعي)**
+## Slide 10: **Bisection search for square root** (الشريحة 10: البحث بالتنصيف للجذر التربيعي)
 
 - لنفرض أنّنا نعرف أنّ الإجابة تقع بين 0 و x.
 - بدلًا من تجريب الأشياء واحدًا تلو الآخر بدءًا من الصفر، لننتقل بدلًا من ذلك إلى اختيار رقم من منتصف هذا المجال.
@@ -120,14 +120,14 @@ else:
 
 - إن كنّا محظوظين تكون هذه الإجابة قريبة كفاية.
 
-## Slide 11: **Bisection search for square root, continued (البحث بالتنصيف للجذر التربيعي، تابع)**
+## Slide 11: **Bisection search for square root, continued** (الشريحة 11: البحث بالتنصيف للجذر التربيعي)
 
 - إن لم تكن قريبة كفاية: هل التخمين `g` كبيرٌ أم صغير؟
 - إن كان `g**2 > x` نعرف أنّ `g` كبير؛ إذن نبحث الآن في المجال الأصغر.
 
 على خطّ الأعداد: من 0 إلى x، وعند `g` و `new g` نقطتان متتاليتان.
 
-## Slide 12: **Bisection search for square root, continued (البحث بالتنصيف للجذر التربيعي، تابع)**
+## Slide 12: **Bisection search for square root, continued** (الشريحة 12: البحث بالتنصيف للجذر التربيعي)
 
 - وإن كان هذا `g` الجديد مثلًا بحيث `g**2 < x`، نعرف أنه صغير؛ إذن نبحث الآن في المجال الأكبر.
 
@@ -135,7 +135,7 @@ else:
 
 - في كلّ مرحلة نُقلّص مجال القيم التي نبحث فيها إلى النصف.
 
-## Slide 13: **Bisection search for square root, continued (البحث بالتنصيف للجذر التربيعي، تابع)**
+## Slide 13: **Bisection search for square root, continued** (الشريحة 13: البحث بالتنصيف للجذر التربيعي)
 
 - وإن كان هذا `g` التالي مثلًا بحيث `g**2 < x`، نعرف أنه صغير؛ إذن نبحث الآن في المجال الأكبر.
 
@@ -143,24 +143,24 @@ else:
 
 - في كلّ مرحلة نُقلّص مجال القيم التي نبحث فيها إلى النصف.
 
-## Slide 14: **Big idea (الفكرة الكبرى)**
+## Slide 14: **Big idea** (الشريحة 14: الفكرة الكبرى)
 
 البحث بالتنصيف (bisection search) يستفيد من خصائص المسألة:
 
 1. **search space (فضاء البحث)** له ترتيب.
 2. يمكننا أن نعرف إن كان التخمين أقلّ من اللازم أو أعلى من اللازم.
 
-## Slide 15: **You try it! (جرّب بنفسك!)**
+## Slide 15: **You try it!** (الشريحة 15: جرّب بنفسك!)
 
 - أنت تخمّن رمز دخول من 4 أرقام. كلّ ما يخبرك به الهاتف هو: هل تخمينك صحيح أم لا. هل تستطيع استخدام البحث بالتنصيف لتخمّن الرمز بسرعة وبالصحّة؟
 
 **ملاحظة المترجم:** السؤال يمثّل حالة لا يصلح فيها البحث بالتنصيف، لأنّ لوحة المفاتيح لا تقدّم ترتيبًا أو تغذية راجعة «أعلى/أدنى» — وهذا هو المقصود من التمرين.
 
-## Slide 16: **You try it!, continued (جرّب بنفسك!، تابع)**
+## Slide 16: **You try it!, continued** (الشريحة 16: جرّب بنفسك!)
 
 - أنت تلعب لعبة تخمين قاسية جدًا: أن تخمّن رقمًا **تمامًا**. صديقٌ في ذهنه رقم عشري بين 0 و 10 (بدقّة غير محدودة). التغذية الراجعة على تخمينك هي: صحيح، أم أعلى، أم أدنى. هل تستطيع استخدام البحث بالتنصيف لتخمّن الرقم بسرعة وبالصحّة؟
 
-## Slide 17: **Slow square root using approximation methods (الجذر التربيعي البطيء بطرق التقريب)**
+## Slide 17: **Slow square root using approximation methods** (الشريحة 17: الجذر التربيعي البطيء باستخدام طرق التقريب)
 
 ```python
 x = 54321
@@ -178,7 +178,7 @@ else:
     print(guess, 'is close to square root of', x)
 ```
 
-## Slide 18: **Fast square root (الجذر التربيعي السريع)**
+## Slide 18: **Fast square root** (الشريحة 18: الجذر التربيعي السريع)
 
 ```python
 x = 54321
@@ -192,7 +192,7 @@ print('num_guesses =', num_guesses)
 print(guess, 'is close to square root of', x)
 ```
 
-## Slide 19: **Fast square root, continued (الجذر التربيعي السريع، تابع)**
+## Slide 19: **Fast square root, continued** (الشريحة 19: الجذر التربيعي السريع)
 
 ```python
 x = 54321
@@ -208,7 +208,7 @@ print('num_guesses =', num_guesses)
 print(guess, 'is close to square root of', x)
 ```
 
-## Slide 20: **Fast square root, continued (الجذر التربيعي السريع، تابع)**
+## Slide 20: **Fast square root, continued** (الشريحة 20: الجذر التربيعي السريع)
 
 ```python
 x = 54321
@@ -225,7 +225,7 @@ print('num_guesses =', num_guesses)
 print(guess, 'is close to square root of', x)
 ```
 
-## Slide 21: **Fast square root, continued (الجذر التربيعي السريع، تابع)**
+## Slide 21: **Fast square root, continued** (الشريحة 21: الجذر التربيعي السريع)
 
 ```python
 x = 54321
@@ -243,7 +243,7 @@ print('num_guesses =', num_guesses)
 print(guess, 'is close to square root of', x)
 ```
 
-## Slide 22: **Fast square root, continued (الجذر التربيعي السريع، تابع)**
+## Slide 22: **Fast square root, continued** (الشريحة 22: الجذر التربيعي السريع)
 
 ```python
 x = 54321
@@ -262,7 +262,7 @@ print('num_guesses =', num_guesses)
 print(guess, 'is close to square root of', x)
 ```
 
-## Slide 23: **Fast square root, continued (الجذر التربيعي السريع، تابع)**
+## Slide 23: **Fast square root, continued** (الشريحة 23: الجذر التربيعي السريع)
 
 (رابط Python Tutor لمتابعة تنفيذ الشيفرة خطوة بخطوة).
 
@@ -284,7 +284,7 @@ print('num_guesses =', num_guesses)
 print(guess, 'is close to square root of', x)
 ```
 
-## Slide 24: **Logarithmic growth is better (النموّ اللوغاريتمي أفضل)**
+## Slide 24: **Logarithmic growth is better** (الشريحة 24: النموّ اللوغاريتمي أفضل)
 
 - **brute force search (البحث بالقوة الغاشمة)** عن جذر 54321 استغرق أكثر من 23 مليون تخمين (23M).
 - بالـ bisection search انخفض العدد إلى 30 تخمينًا فقط!
@@ -299,7 +299,7 @@ print(guess, 'is close to square root of', x)
 
 - التخمين يتقارب في رتبة $\log_2 N$ خطوة.
 
-## Slide 25: **Why? (لماذا؟)**
+## Slide 25: **Why?** (الشريحة 25: لماذا؟)
 
 $$N/2^k = 1$$
 
@@ -314,14 +314,14 @@ $$k = \log(N)$$
 - إذن: يستغرق الأمر $k$ خطوة عند استخدام البحث بالتنصيف.
 - أي: يستغرق الأمر $\log(N)$ خطوة عند استخدام البحث بالتنصيف.
 
-## Slide 26: **Does it always work? (هل ينجح هذا دائمًا؟)**
+## Slide 26: **Does it always work?** (الشريحة 26: هل ينجح هذا دائمًا؟)
 
 - جرّب تشغيل الشيفرة عند قيمة $x$ بحيث $0 < x < 1$.
 - إن كان $x < 1$ فنحن نبحث من 0 إلى x.
 - لكنّنا نعرف أنّ الجذر التربيعي أكبر من x وأصغر من 1.
 - عدّل الشيفرة لتختار فضاء البحث حسب قيمة x.
 
-## Slide 27: **You try it: bisection search for square root with 0 < x < 1 (جرّب بنفسك: البحث بالتنصيف للجذر التربيعي عندما 0 < x < 1)**
+## Slide 27: **You try it: bisection search for square root with 0 < x < 1** (الشريحة 27: جرّب بنفسك: البحث بالتنصيف — الجذر التربيعي عند 0 < x < 1)
 
 ```python
 x = 0.5
@@ -337,7 +337,7 @@ while abs(guess**2 - x) >= epsilon:
 print(f'{str(guess)} is close  to square root of {str(x)}')
 ```
 
-## Slide 28: **Bisection search for square root for all x values (البحث بالتنصيف للجذر التربيعي لكل قيم x)**
+## Slide 28: **Bisection search for square root for all x values** (الشريحة 28: البحث بالتنصيف — الجذر التربيعي لكل قيم x)
 
 ```python
 x = 0.5
@@ -358,13 +358,13 @@ while abs(guess**2 - x) >= epsilon:
 print(f'{str(guess)} is close  to square root of {str(x)}')
 ```
 
-## Slide 29: **Some observations (بعض الملاحظات)**
+## Slide 29: **Some observations** (الشريحة 29: بعض الملاحظات)
 
 - البحث بالتنصيف يخفض زمن الحساب بشكل جذري — التميّز في اختيار طريقة توليد التخمينات مهم.
 - فضاء البحث يصغر بسرعة في البداية ثم ببطء (بالمقياس المطلق، لكن ليس كنسبة من فضاء البحث).
 - ينجح في المسائل التي تملك خاصية **ordering (الترتيب)**.
 
-## Slide 30: **You try it! (جرّب بنفسك!)**
+## Slide 30: **You try it!** (الشريحة 30: جرّب بنفسك!)
 
 - اكتب شيفرة تنفّذ البحث بالتنصيف لتجد الجذر التكعيبي لمكعّبات موجبة ضمن الـ epsilon معيّن. ابدأ بـ:
 
@@ -375,7 +375,7 @@ low = 0
 high = cube
 ```
 
-## Slide 31: **Newton-Raphson (نيوتن–رافسون)**
+## Slide 31: **Newton-Raphson** (الشريحة 31: نيوتن–رافسون)
 
 - **algorithm (خوارزمية)** تقريبية عامّة لإيجاد جذور **polynomial (كثير الحدود)** في متغيّر واحد:
 
@@ -391,11 +391,11 @@ $$g - \frac{p(g)}{p'(g)}$$
 - نريد أن نجد $r$ بحيث $p(r) = 0$.
 - مثلًا: لإيجاد الجذر التربيعي لـ 24، نجد جذر $p(x) = x^2 - 24$.
 
-## Slide 32: **Intuition (حدس) — link**
+## Slide 32: **Intuition — link** (الشريحة 32: حدس — رابط)
 
 شريحة تحوي رابطًا ومشاهد متحرّكة لشرح الفكرة بصريًا.
 
-## Slide 33: **Newton-Raphson root finder (برنامج إيجاد الجذر بنيوتن–رافسون)**
+## Slide 33: **Newton-Raphson root finder** (الشريحة 33: برنامج إيجاد الجذر بنيوتن–رافسون)
 
 - حالة بسيطة لكثير الحدود: $x^2 - k$
 - المشتقّة الأولى: $2x$
@@ -405,7 +405,7 @@ $$g - \frac{g^2 - k}{2g}$$
 
 - وهذا يجد في النهاية تقريبًا للجذر التربيعي لـ $k$!
 
-## Slide 34: **Newton-Raphson root finder, continued (برنامج إيجاد الجذر بنيوتن–رافسون، تابع)**
+## Slide 34: **Newton-Raphson root finder, continued** (الشريحة 34: برنامج إيجاد الجذر بنيوتن–رافسون)
 
 - طريقة أخرى لتوليد تخمينات يمكننا فحصها؛ وهي **كفؤة جدًّا**.
 
@@ -421,7 +421,7 @@ print('num_guesses = ' + str(num_guesses))
 print('Square root of ' + str(k) + ' is about ' + str(guess))
 ```
 
-## Slide 35: **Iterative algorithms (الخوارزميات التكرارية)**
+## Slide 35: **Iterative algorithms** (الشريحة 35: الخوارزميات التكرارية)
 
 - طرق «خمّن ثم افحص» (**guess and check**) تقوم على إعادة استخدام الشيفرة نفسها.
   - استخدم **looping construct (بنية تكرار)**.
@@ -434,7 +434,7 @@ print('Square root of ' + str(k) + ' is about ' + str(guess))
   - bisection search.
   - Newton-Raphson (لإيجاد الجذور).
 
-## Slide 36: **Summary (الخلاصة)**
+## Slide 36: **Summary** (الشريحة 36: الخلاصة)
 
 - في مسائل كثيرة لا يمكننا إيجاد الإجابة الدقيقة.
   - نحتاج إلى السعي وراء إجابة «جيدة كفاية» باستخدام التقريب.
@@ -449,7 +449,7 @@ print('Square root of ' + str(k) + ' is about ' + str(guess))
 
 - Newton-Raphson طريقة ذكية لإيجاد جذور كثير الحدود.
 
-## Slides 37–41: **Introduction to the next lecture: decomposition and abstraction (مقدّمة إلى المحاضرة التالية، التفكيك والتجريد)**
+## Slides 37–41: **Introduction to the next lecture: decomposition and abstraction** (الشرائح 37–42: مقدّمة إلى المحاضرة التالية (التفكيك والتجريد))
 
 **ملاحظة المترجم:** الشرائح من 37 إلى 42 في ملف PDF هي في الحقيقة مقدّمة للمحاضرة 7 (التفكيك والتجريد)، وقد أدرجها MIT في نهاية ملف المحاضرة 6. نُقلت هنا بترتيبها كما في الملف.
 
@@ -493,7 +493,7 @@ area = pi*r**2
 # calculate the area of a circle
 ```
 
-## Slide 42: **Big idea (الفكرة الكبرى)**
+## Slide 42: **Big idea** (الشريحة 42: الفكرة الكبرى)
 
 اجعل الشيفرة سهلة:
 
@@ -502,7 +502,7 @@ area = pi*r**2
 - الصيانة.
 - الفهم.
 
-## Slide 43: **MIT OpenCourseWare (بيانات النشر)**
+## Slide 43: **MIT OpenCourseWare** (الشريحة 43: MIT OpenCourseWare)
 
 - [MIT OpenCourseWare](https://ocw.mit.edu)
 - 6.100L Introduction to Computer Science and Programming Using Python — Fall 2022.

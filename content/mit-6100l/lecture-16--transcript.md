@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 16: الاستدعاء الذاتي على القيم غير العددية"
 ---
 
-# النص الكامل للمحاضرة 16: الاستدعاء الذاتي على القيم غير العددية
+# النص الكامل للمحاضرة 16: العودية على القيم غير العددية
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1hkR9BnkJ6tULeV8uM23dCK3mIdAL-omX_transcript.pdf)، [صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-16-recursion-on-non-numerics/)، [صفحة الفيديو الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-16-multi-version-2_mp4/).
 

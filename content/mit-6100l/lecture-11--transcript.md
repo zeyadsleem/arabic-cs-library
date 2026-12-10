@@ -6,7 +6,7 @@ lang: ar
 title: "النص الكامل للمحاضرة 11: الأسماء المستعارة والاستنساخ"
 ---
 
-# النص الكامل للمحاضرة 11: الأسماء المستعارة والاستنساخ
+# النص الكامل للمحاضرة 11: الأسماء البديلة والاستنساخ
 
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1We_TL7FBrn8k8Fh5XnBgrQuG6qDsI4is_transcript.pdf)، [المحاضرة والفيديو الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-11-aliasing-cloning/).
 
