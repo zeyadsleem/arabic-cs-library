@@ -2,6 +2,8 @@
 title: "نقاط الرفع والتنزيل والحذف"
 ---
 
+![منصّة Scalar وفيها نقطة رفع مرفق إلى مهمة، مع حقل الملف المختار في جسم الطلب متعدّد الأجزاء](/images/go-tasker/part3--attachment-endpoints--scalar-upload.png)
+
 ## الرفع
 
 ```go
