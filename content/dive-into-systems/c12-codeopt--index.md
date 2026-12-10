@@ -362,7 +362,7 @@ int genPrimeSequence(int *array, int limit) {
 - تستمر الـ `while` loop في الـ function `getNextPrime` بالعمل حتى اكتشاف عدد أولي. ومع أنه يصعب تحديد عدد مرات تنفيذ الـ `while` loop في `getNextPrime` مسبقًا بدلالة *n* (فالفجوة بين الأعداد الأولية المتعاقبة يمكن أن تكون كبيرة اعتباطيًا)، فمن المؤكد أن `isPrime` تُنفَّذ في كل تكرار من تكرارات الـ `while` loop.
 - تحتوي الـ function `isPrime` الـ `for` loop واحدة بالضبط. ولنفترض أن **loop (الحلقة)** تعمل *k* تكرارًا إجمالًا. عندئذٍ تُنفَّذ الشيفرة في جسم الـ loop *k* مرة إجمالًا. تذكّر أن [بنية loop for](https://diveintosystems.org/book/C1-C_intro/conditionals.html#_loops_in_c) تتألف من *statement تهيئة* (تهيّئ متغير الحلقة بقيمة معينة)، و*expression منطقي* (يحدد متى تنتهي الحلقة)، و*expression خطوة* (يحدّث متغير الحلقة في كل تكرار). ويعرض [الجدول 1](#LoopExecution) عدد مرات تنفيذ كل مكوّن من مكوّنات الـ loop في الـ `for` loop تعمل *k* تكرارًا. ففي كل الـ `for` loop، تحدث التهيئة مرة واحدة بالضبط. ويُنفَّذ الـ expression المنطقي *k + 1* مرة مقابل *k* تكرار، لأنه يجب إجراء فحص أخير لإنهاء الـ loop. أما جسم الـ loop و expression الخطوة فيُنفَّذ كل منهما *k* مرة.
 
-| الـ initialization statement | الـ logical expression | الـ step expression | جسم الـ loop |
+| الـ initialization statement | الـ Boolean expression | الـ step expression | جسم الـ loop |
 | --- | --- | --- | --- |
 | 1 | *k*+1 | *k* | *k* |
 
@@ -447,7 +447,7 @@ Profile data file 'callgrind.out.32393' (creator: callgrind-3.11.0)
 
 ### 12.1.2. Loop-invariant code motion (نقل شيفرة ثابت الحلقة) {#_loop_invariant_code_motion}
 
-**loop-invariant code motion (نقل شيفرة ثابت الحلقة)** تقنية تحسين تنقل الحسابات الساكنة التي تحدث داخل الـ loop إلى خارجها من دون التأثير في سلوك الـ loop. وتستطيع الـ optimizing compilers إجراء معظم تحسينات الـ loop-invariant code تلقائيًا. وتحديدًا، يحاول علم الـ compiler `-fmove-loop-invariants` في GCC (المفعَّل عند المستوى `-O1`) تحديد أمثلة الـ loop-invariant code motion ونقلها خارج loopsها.
+**loop-invariant code motion (نقل شيفرة ثابت الحلقة)** تقنية تحسين تنقل الحسابات الساكنة التي تحدث داخل الـ loop إلى خارجها من دون التأثير في سلوك الـ loop. وتستطيع الـ optimizing compilers إجراء معظم تحسينات الـ loop-invariant code تلقائيًا. وتحديدًا، يحاول علم الـ compiler `-fmove-loop-invariants` في GCC (المفعَّل عند المستوى `-O1`) تحديد أمثلة الـ loop-invariant code motion ونقلها خارج الـ loop.
 
 لكن الـ compiler لا يستطيع دائمًا تحديد حالات الـ loop-invariant code، خصوصًا في حالة نداءات الـ functions. ولأن نداءات الـ functions يمكن أن تسبب **side effects (آثارًا جانبية)** غير مقصودة، تتجنّب معظم الـ compilers محاولة تحديد ما إذا كان نداء الـ function يعيد النتيجة نفسها باستمرار. ولذلك، حتى مع معرفة المبرمج أن `sqrt(x)` تعيد دائمًا الجذر التربيعي لمدخل ما `x`، لن يفترض GCC ذلك دائمًا. فكّر في حالة تحدّث فيها الـ function `sqrt` variableًا عامًا سريًا `g`. في هذه الحالة، ليس استدعاء `sqrt` مرة واحدة خارج الـ function (*تحديث واحد* لـ `g`) مماثلًا لاستدعائها في كل تكرار من تكرارات الـ loop (*n* من التحديثات لـ `g`). وإذا لم يستطع الـ compiler تحديد أن function تعيد النتيجة نفسها دائمًا، فلن ينقل الـ function `sqrt` خارج الـ loop تلقائيًا.
 
@@ -623,7 +623,7 @@ int isPrime(int x) {
 
 وينبغي للمبرمجين إيلاء اهتمام خاص لاستخدام الذاكرة، خصوصًا عند استخدام بنى بيانات كثيفة الذاكرة مثل الـ matrices والـ arrays. ومع أن الـ compilers تقدّم ميزات تحسين قوية، لا يستطيع الـ compiler دائمًا إجراء تحسينات تحسّن استخدام البرنامج للذاكرة. ونستخدم في هذا القسم تطبيقًا لبرنامج ضرب array في متجه ([matrixVector.c](https://diveintosystems.org/book/C12-CodeOpt/_attachments/matrixVector.c)) لتوجيه مناقشة تقنيات تحسين استخدام الذاكرة وأدواته.
 
-تنفّذ الـ function `main` في البرنامج خطوتين. أولًا، تخصص الـ input matrix ومتجه الإدخال والـ output matrix وتهيّئها. بعد ذلك، تنفّذ ضرب الـ matrix في المتجه. ويكشف تشغيل الشيفرة على أبعاد 10,000 × 10,000 أن الـ function `matrixVectorMultiply` تستهلك معظم الوقت:
+تنفّذ الـ function `main` في البرنامج خطوتين. أولًا، تخصص الـ input matrix والـ input vector والـ output matrix وتهيّئها. بعد ذلك، تنفّذ ضرب الـ matrix في الـ vector. ويكشف تشغيل الشيفرة على أبعاد 10,000 × 10,000 أن الـ function `matrixVectorMultiply` تستهلك معظم الوقت:
 
 ```sh
 $ gcc -o matrixVector matrixVector.c
@@ -771,7 +771,7 @@ for (i = 0; i < rows; i++) {
 
 ### 12.3.3. Memory profiling with Massif (تنميط الذاكرة باستخدام Massif) {#_memory_profiling_with_massif}
 
-لا يؤدي إجراء التغيير السابق إلا إلى انخفاض طفيف في زمن التشغيل. فمع أنه يزيل خطوة ملء جميع عناصر الـ result array بالأصفار، ما زال مطلوبًا قدر كبير من الوقت لملء الـ input array بأعداد عشوائية:
+لا يؤدي إجراء التغيير السابق إلا إلى انخفاض طفيف في زمن التشغيل. فمع أنه يزيل خطوة ملء جميع عناصر الـ result matrix بالأصفار، ما زال مطلوبًا قدر كبير من الوقت لملء الـ input matrix بأعداد عشوائية:
 
 ```sh
 $ gcc -o matrixVector3 matrixVector3.c
@@ -782,7 +782,7 @@ Time to allocate vector: 9.3e-05
 Time to matrix-vector multiply: 0.359525
 ```
 
-ومع أن كل array مخزَّن في الذاكرة بشكل غير متتابع، تشغل كل منها 10,000 × `sizeof(int)` بايت، أي 40,000 بايت. ولأن المجموع المخصص 20,000 array (10,000 للـ initial matrix و10,000 للـ result matrix)، فإن ذلك يقابل 800 مليون بايت، أي نحو 762 ميغابايت من المساحة. ومن المفهوم أن ملء 762 ميغابايت بأعداد عشوائية يستغرق وقتًا طويلًا. وفي الـ matrices، ينمو استخدام الذاكرة تربيعيًا مع حجم الإدخال، ويمكن أن يؤدي دورًا كبيرًا في الأداء.
+ومع أن كل array مخزَّن في الذاكرة بشكل غير متتابع، تشغل كل منها 10,000 × `sizeof(int)` بايت، أي 40,000 بايت. ولأن المجموع المخصص 20,000 arrays (10,000 للـ initial matrix و10,000 للـ result matrix)، فإن ذلك يقابل 800 مليون بايت، أي نحو 762 ميغابايت من المساحة. ومن المفهوم أن ملء 762 ميغابايت بأعداد عشوائية يستغرق وقتًا طويلًا. وفي الـ matrices، ينمو استخدام الذاكرة تربيعيًا مع حجم الإدخال، ويمكن أن يؤدي دورًا كبيرًا في الأداء.
 
 وتستطيع أداة `massif` في Valgrind مساعدتك على تنميط استخدام الذاكرة. وكما في أدوات Valgrind الأخرى التي غطيناها في هذا الكتاب ([memcheck](https://diveintosystems.org/book/C3-C_debug/valgrind.html#_debugging_memory_with_valgrind) و[cachegrind](https://diveintosystems.org/book/C11-MemHierarchy/cachegrind.html#_cache_analysis_and_valgrind) و[callgrind](https://diveintosystems.org/book/C12-CodeOpt/basic.html#_using_callgrind_to_profile))، يعمل `massif` كغلاف حول الملف التنفيذي للبرنامج. وتحديدًا، يأخذ `massif` لقطات لاستخدام البرنامج للذاكرة عبر البرنامج، وينمّط كيفية تذبذب استخدام الذاكرة. وقد يجد المبرمجون أداة `massif` مفيدة لتتبع كيفية استخدام برامجهم لذاكرة الكومة، ولتحديد فرص تحسين استخدام الذاكرة. لنشغّل أداة `massif` على الملف التنفيذي `matrixVector3`:
 
