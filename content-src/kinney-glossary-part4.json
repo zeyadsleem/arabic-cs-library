@@ -58,6 +58,12 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "authentication",
+      "ar": "المصادقة",
+      "firstPage": "self-testing-ai-agents--storage-state-authentication",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "auto-retrying assertions",
       "ar": "التأكيدات ذاتية الإعادة",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
@@ -67,6 +73,12 @@
       "en": "boolean probes",
       "ar": "المجسّات المنطقية",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "browser context",
+      "ar": "سياق المتصفّح",
+      "firstPage": "self-testing-ai-agents--storage-state-authentication",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -85,6 +97,12 @@
       "en": "dependencies",
       "ar": "الاعتماديات",
       "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "deterministic state",
+      "ar": "حالة حتمية",
+      "firstPage": "self-testing-ai-agents--where-fixtures-actually-help",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -112,9 +130,27 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "endpoint",
+      "ar": "نقطة نهاية",
+      "firstPage": "self-testing-ai-agents--storage-state-authentication",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "environment variable",
+      "ar": "متغيّر بيئة",
+      "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "execution order",
       "ar": "ترتيب التنفيذ",
       "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "fixture",
+      "ar": "التجهيزة",
+      "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -130,15 +166,39 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "flow",
+      "ar": "التدفّق",
+      "firstPage": "self-testing-ai-agents--testing-third-party-authentication",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "graph",
       "ar": "الرسم البياني",
       "firstPage": "self-testing-ai-agents--playwright-projects",
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "hidden state",
+      "ar": "الحالة المخفية",
+      "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "hierarchy",
       "ar": "الهرم",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "hook",
+      "ar": "الخطّاف",
+      "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "hot reload",
+      "ar": "إعادة التحميل السريع",
+      "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -172,15 +232,39 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "mocking",
+      "ar": "المحاكاة",
+      "firstPage": "self-testing-ai-agents--where-fixtures-actually-help",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "page object",
       "ar": "كائن صفحة",
       "firstPage": "self-testing-ai-agents--playwright-codegen",
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "port",
+      "ar": "المنفذ",
+      "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "ports",
+      "ar": "المنافذ",
+      "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "preview mode",
       "ar": "وضع المعاينة",
       "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "process runner",
+      "ar": "مشغّل عمليات",
+      "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -196,6 +280,30 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "provider",
+      "ar": "المزوّد",
+      "firstPage": "self-testing-ai-agents--testing-third-party-authentication",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "readiness URL",
+      "ar": "عنوان الجاهزية",
+      "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "readiness check",
+      "ar": "فحص الجاهزية",
+      "firstPage": "self-testing-ai-agents--playwright-web-server-without-surprises",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "redirect",
+      "ar": "إعادة التوجيه",
+      "firstPage": "self-testing-ai-agents--storage-state-authentication",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "regex",
       "ar": "التعبير النمطي",
       "firstPage": "self-testing-ai-agents--locator-challenges-solution",
@@ -205,6 +313,12 @@
       "en": "reporter",
       "ar": "المُبلِّغ",
       "firstPage": "self-testing-ai-agents--configuring-playwright",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "retry",
+      "ar": "إعادة المحاولة",
+      "firstPage": "self-testing-ai-agents--where-fixtures-actually-help",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -226,15 +340,51 @@
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "seam",
+      "ar": "الدرز",
+      "firstPage": "self-testing-ai-agents--where-fixtures-actually-help",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "selector",
       "ar": "المحدِّد",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
     {
+      "en": "session",
+      "ar": "الجلسة",
+      "firstPage": "self-testing-ai-agents--testing-third-party-authentication",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "session cookie",
+      "ar": "كوكي جلسة",
+      "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "sessions",
+      "ar": "الجلسات",
+      "firstPage": "self-testing-ai-agents--testing-third-party-authentication",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
       "en": "setup project",
       "ar": "مشروع التهيئة",
       "firstPage": "self-testing-ai-agents--playwright-projects",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "smoke test",
+      "ar": "اختبار دخان",
+      "firstPage": "self-testing-ai-agents--storage-state-authentication",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "spec file",
+      "ar": "ملف المواصفات",
+      "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -253,6 +403,12 @@
       "en": "strict mode",
       "ar": "الوضع الصارم",
       "firstPage": "self-testing-ai-agents--playwright-ui-mode",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "teardown",
+      "ar": "التفكيك",
+      "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -277,6 +433,12 @@
       "en": "test suite",
       "ar": "مجموعة الاختبارات",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "test-scoped",
+      "ar": "محدودة بالاختبار",
+      "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
       "firstSection": "self-testing-ai-agents"
     },
     {
@@ -307,6 +469,18 @@
       "en": "watch mode",
       "ar": "وضع المراقبة",
       "firstPage": "self-testing-ai-agents--playwright-ui-mode",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "worker scope",
+      "ar": "نطاق العامل",
+      "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
+      "firstSection": "self-testing-ai-agents"
+    },
+    {
+      "en": "worker-scoped",
+      "ar": "محدودة بالعامل",
+      "firstPage": "self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
       "firstSection": "self-testing-ai-agents"
     }
   ]
