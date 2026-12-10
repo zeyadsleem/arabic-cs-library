@@ -97,6 +97,8 @@ def gate_render(probes):
         if probe_result.get("missing_probe"):
             problems.append(f"{name}: card was not checked (cached without a probe "
                             f"record); delete its PNG to re-render it")
+        for leak in probe_result.get("leaks", []):
+            problems.append(f"{name}: HTML entity printed as text -> {leak!r}")
         for item in probe_result.get("overflow", []):
             problems.append(
                 f"{name}: text leaves its box -> <{item['tag']} class=\"{item['cls']}\"> "
