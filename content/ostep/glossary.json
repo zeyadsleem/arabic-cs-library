@@ -16,6 +16,12 @@
       "firstSection": "2.4"
     },
     {
+      "en": "access control list (ACL)",
+      "ar": "قائمة التحكّم في الوصول",
+      "firstPage": "file-intro--index",
+      "firstSection": "39.16"
+    },
+    {
       "en": "address",
       "ar": "عنوان",
       "firstPage": "intro--index",
@@ -502,6 +508,12 @@
       "firstSection": "22.3"
     },
     {
+      "en": "file descriptor",
+      "ar": "واصف الملف",
+      "firstPage": "file-intro--index",
+      "firstSection": "39.4"
+    },
+    {
       "en": "file descriptors",
       "ar": "واصفات ملفات",
       "firstPage": "cpu-intro--index",
@@ -568,6 +580,12 @@
       "firstSection": "2.4"
     },
     {
+      "en": "hard link",
+      "ar": "وصلة صلبة",
+      "firstPage": "file-intro--index",
+      "firstSection": "39.14"
+    },
+    {
       "en": "hardware",
       "ar": "العتاد",
       "firstPage": "intro--index",
@@ -596,6 +614,12 @@
       "ar": "غير محدّد",
       "firstPage": "threads-intro--index",
       "firstSection": "26.6"
+    },
+    {
+      "en": "inode",
+      "ar": "عقدة الفهرس",
+      "firstPage": "file-intro--index",
+      "firstSection": "39.4"
     },
     {
       "en": "instruction pointer",
@@ -814,6 +838,12 @@
       "firstSection": "8.1"
     },
     {
+      "en": "mount",
+      "ar": "التركيب",
+      "firstPage": "file-intro--index",
+      "firstSection": "39.17"
+    },
+    {
       "en": "multi-level feedback queue",
       "ar": "قائمة الانتظار متعددة المستويات",
       "firstPage": "cpu-sched--index",
@@ -891,6 +921,12 @@
       "ar": "إزاحة",
       "firstPage": "vm-paging--index",
       "firstSection": "18.1"
+    },
+    {
+      "en": "open file table",
+      "ar": "جدول الملفات المفتوحة",
+      "firstPage": "file-intro--index",
+      "firstSection": "39.4"
     },
     {
       "en": "operating system",
@@ -1599,6 +1635,12 @@
       "ar": "التبديل",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.3"
+    },
+    {
+      "en": "symbolic link",
+      "ar": "وصلة رمزية",
+      "firstPage": "file-intro--index",
+      "firstSection": "39.15"
     },
     {
       "en": "synchronization",
