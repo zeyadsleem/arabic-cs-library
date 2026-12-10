@@ -1,16 +1,22 @@
 {
   "id": "ostep/cpu-intro",
   "book": "ostep",
-  "title": "التجريد: العملية",
-  "head_left": "أنظمة التشغيل: ثلاث قطع سهلة",
-  "head_right": "فصلًا فصلًا · الفصل 4",
+  "title": "The Abstraction: The Process (التجريد: العملية)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+  "head_right": "Chapter by chapter · Chapter 4 (فصلًا فصلًا · الفصل 4)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تقنية هادئة"
   },
   "fps": 30,
-  "size": [1920, 1080],
-  "poster": { "scene": 0, "at": 1.6 },
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
   "scenes": [
     {
       "template": "section",
