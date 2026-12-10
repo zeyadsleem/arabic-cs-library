@@ -30,7 +30,7 @@ sequenceDiagram
     APIGateway-->>Browser: HTTP response
 ```
 
-## الحدث الوارد: `APIGatewayProxyEventV2`
+## The Incoming Event: `APIGatewayProxyEventV2` (الحدث الوارد: `APIGatewayProxyEventV2`)
 
 عندما تستخدم HTTP API بإصدار صيغة الحمولة 2.0 (وهو ما أعددته في [ربط API Gateway بـ Lambda](https://stevekinney.com/courses/aws/connecting-api-gateway-to-lambda))، يتلقّى معالجك كائن `APIGatewayProxyEventV2`. وهذا شكل حدث حقيقي لطلب `POST /items?category=books`:
 
