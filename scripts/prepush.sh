@@ -60,10 +60,15 @@ if [ -n "$touched" ]; then
   failed=0
   for course in $touched; do
     [ -d "$tmp/content/$course" ] || continue
-    node "$PWD/scripts/check-headings.mjs" --root "$tmp" "$course" \
-      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/base.txt"
-    node "$PWD/scripts/check-headings.mjs" "$course" \
-      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/now.txt"
+    # check-headings exits non-zero while a course still has violations, which is
+    # the normal case for a course that starts with debt, and the whole point of
+    # this comparison. Only the violation lists matter here, so the exit status
+    # must not end the script: under `set -e` with `pipefail` it did, and the
+    # comparison and the validity checks after it never ran.
+    node "$PWD/scripts/check-headings.mjs" --root "$tmp" "$course" 2>/dev/null \
+      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/base.txt" || true
+    node "$PWD/scripts/check-headings.mjs" "$course" 2>/dev/null \
+      | sed -n 's/^     \(content\/.*\)$/\1/p' | sort > "$tmp/now.txt" || true
     worse="$(comm -13 "$tmp/base.txt" "$tmp/now.txt")"
     if [ -n "$worse" ]; then
       echo
