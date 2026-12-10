@@ -1,5 +1,5 @@
 ---
-title: "سكربتات أمثلة PostgreSQL لـ«النتائج الجزئية»"
+title: "PostgreSQL Example Scripts for “Partial Results” (سكربتات أمثلة PostgreSQL لـ«النتائج الجزئية»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/partial-results
 ---
@@ -8,7 +8,7 @@ source: https://use-the-index-luke.com/sql/example-schema/postgresql/partial-res
 
 ونَهج اختبار قابلية التوسع في استعلامات Top-N هو نفسه المستخدم في فصل «[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-postgresql-performance-testing-scalability/index)».
 
-## الاستعلام عن صفوف Top-N
+## Querying Top-N Rows (الاستعلام عن صفوف Top-N)
 
 أولاً، باستخدام فهرس لجملة `where` فقط:
 
@@ -43,7 +43,7 @@ SELECT *
        AS (sec INT, seconds INTERVAL, cnt_rows INT);
 ```
 
-## التنقّل عبر الصفحات في النتائج
+## Paging Through Results (التنقّل عبر الصفحات في النتائج)
 
 تستخدم الدالة التالية الطريقتين لجلب النتيجة صفحةً صفحة. أما عبارة `select` في النهاية فتحضّر الإحصاءات على الشاشة.
 
@@ -118,7 +118,7 @@ SELECT sec, mode, page, sum(seconds)
  ORDER BY sec, mode, page;
 ```
 
-## دوال النوافذ
+## Window-Functions (دوال النوافذ)
 
 يدعم PostgreSQL دوال النوافذ، لكنه لا يستخدم، حتى الإصدار 9.1، الفهارس لأفضل استفادة منها.
 

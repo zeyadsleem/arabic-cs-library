@@ -4,9 +4,9 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 ---
 
-## الوضع الفاتح
+## Light Mode (الوضع الفاتح)
 
-### التنويع الأساسي
+### Primary Variant (التنويع الأساسي)
 
 *التنويع الأساسي — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/04a20ae89b141d17a76a6d62f51f6483d55afe14f65b91d5d87462576b553214.html)*
 
@@ -18,7 +18,7 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </button>
 ```
 
-### التنويع الثانوي
+### Secondary Variant (التنويع الثانوي)
 
 *التنويع الثانوي — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/0a01f10bc94e9cba678a8785f776c8f87fa324b92d9ebf8326a06249cc32a0e7.html)*
 
@@ -30,7 +30,7 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </button>
 ```
 
-### تنويع الخطر
+### Danger Variant (تنويع الخطر)
 
 *تنويع الخطر — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/11d81599eba16adcaff6e0d0ead3a5758a8075160ed391a039baa6d2e304a648.html)*
 
@@ -42,7 +42,7 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </button>
 ```
 
-### تنويع الشبح
+### Ghost Variant (تنويع الشبح)
 
 *تنويع الشبح — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2e01b2bee01d3b62a144b537767ce52e1d335d60bc8e3996caa804736f668206.html)*
 
@@ -54,7 +54,7 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </button>
 ```
 
-## الوضع الداكن
+## Dark Mode (الوضع الداكن)
 
 في الوضع الداكن، لُفّ الأزرار داخل حاوية تحمل الصنف `dark`:
 
@@ -71,9 +71,9 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </div>
 ```
 
-## حالات التعطيل
+## Disabled States (حالات التعطيل)
 
-#### الأساسي المعطَّل
+#### Primary Disabled (الأساسي المعطَّل)
 
 *الأساسي المعطَّل — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/adb0b7c62d1401d35029f77de648cb79fe4355d79721e9806a9f04ba5937afda.html)*
 
@@ -86,7 +86,7 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </button>
 ```
 
-#### الثانوي المعطَّل
+#### Secondary Disabled (الثانوي المعطَّل)
 
 *الثانوي المعطَّل — المثال 7 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7fced9322ffcc59d1abb54d7739d95e8e2c0af4f43b754848d707f0825827aec.html)*
 
@@ -99,7 +99,7 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </button>
 ```
 
-#### الخطر المعطَّل
+#### Danger Disabled (الخطر المعطَّل)
 
 *الخطر المعطَّل — المثال 8 — [افتح المثال](https://stevekinney.com/generated/playgrounds/d838f14cbc74719d6fcb9b6a420bc1d0b100e90e60971b72f88bb9868c4dfbfb.html)*
 
@@ -112,7 +112,7 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </button>
 ```
 
-#### الشبح المعطَّل
+#### Ghost Disabled (الشبح المعطَّل)
 
 *الشبح المعطَّل — المثال 9 — [افتح المثال](https://stevekinney.com/generated/playgrounds/1fa2ee623b5e8a5c5927c483a92fd0700cfc9bbd971d0fc239a3539f1e4e594a.html)*
 
@@ -125,9 +125,9 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </button>
 ```
 
-## تنويعات العرض الكامل
+## Full Width Variations (تنويعات العرض الكامل)
 
-#### الأساسي بعرض كامل
+#### Primary Full Width (الأساسي بعرض كامل)
 
 *الأساسي بعرض كامل — المثال 10 — [افتح المثال](https://stevekinney.com/generated/playgrounds/ee9b85247ee47aaaadd4ac996a6059b18eda605f077bcdc5fe349d3f2614a0eb.html)*
 
@@ -139,7 +139,7 @@ source: "https://stevekinney.com/courses/tailwind/button-exemplars"
 </button>
 ```
 
-#### الثانوي بعرض كامل
+#### Secondary Full Width (الثانوي بعرض كامل)
 
 *الثانوي بعرض كامل — المثال 11 — [افتح المثال](https://stevekinney.com/generated/playgrounds/643ac0a917da8d20c89666184c4f7ac5bc9a86b10a79db66cbd61f894ab8221d.html)*
 

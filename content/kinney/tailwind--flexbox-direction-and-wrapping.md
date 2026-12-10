@@ -6,20 +6,20 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-direction-and-wrapping
 
 استخدم `flex` لإنشاء حاوية flex. تحكّم في اتجاه التخطيط والالتفاف بأدوات Flexbox في Tailwind.
 
-## أدوات الاتجاه
+## Direction utilities (أدوات الاتجاه)
 
 - `flex-row` - تتدفق العناصر أفقيًا (افتراضي)
 - `flex-row-reverse` - تتدفق العناصر أفقيًا معكوسة
 - `flex-col` - تتكدّس العناصر رأسيًا
 - `flex-col-reverse` - تتكدّس العناصر رأسيًا معكوسة
 
-## أدوات الالتفاف
+## Wrapping utilities (أدوات الالتفاف)
 
 - `flex-nowrap` - تبقى العناصر في سطر واحد (افتراضي)
 - `flex-wrap` - تلتف العناصر إلى أسطر جديدة
 - `flex-wrap-reverse` - تلتف العناصر إلى الأعلى
 
-## أنماط متجاوبة
+## Responsive patterns (أنماط متجاوبة)
 
 *أنماط متجاوبة — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/38b709bef3c27ca384427466e88189f27c194d8afa4c3ff1f689d3c460937c7b.html)*
 
@@ -43,11 +43,11 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-direction-and-wrapping
 </div>
 ```
 
-## استعلامات الحاوية
+## Container queries (استعلامات الحاوية)
 
 نسّق بناءً على حجم الحاوية الأب بدلًا من نافذة العرض:
 
-*استعلامات الحاوية — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2d6f7a9f17c988034bbe4aa3cf165f2c36bb81dc4e5f853a5e59158b82fd3670.html)*
+***container queries (استعلامات الحاوية)** — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/2d6f7a9f17c988034bbe4aa3cf165f2c36bb81dc4e5f853a5e59158b82fd3670.html)*
 
 ```html
 <div class="@container">

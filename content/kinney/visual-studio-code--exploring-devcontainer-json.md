@@ -14,9 +14,9 @@ source: "https://stevekinney.com/courses/visual-studio-code/exploring-devcontain
 
 ## `context`
 
-عند استخدام `dockerFile`، تحدّد هذه الخاصية الاختيارية **سياق البناء** (build context) لعملية بناء Docker. وهي افتراضيًا المجلد نفسه الذي يضمّ `dockerFile`. ويمكنك تغييرها عند الحاجة.
+عند استخدام `dockerFile`، تحدّد هذه الخاصية الاختيارية **build context (سياق البناء)** (build context) لعملية بناء Docker. وهي افتراضيًا المجلد نفسه الذي يضمّ `dockerFile`. ويمكنك تغييرها عند الحاجة.
 
-## الإضافات
+## Extensions (الإضافات)
 
 خاصية `extensions` هي **مصفوفة من معرّفات إضافات Visual Studio Code** التي ينبغي تثبيتها تلقائيًا *داخل* حاوية التطوير عند بدء تشغيلها.
 
@@ -29,7 +29,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/exploring-devcontain
 
 ويضمن ذلك أن تكون المجموعة نفسها من الإضافات متاحة لكل من يستخدم حاوية التطوير. وتجد معرّفات الإضافات في عنوان URL الخاص بـ Visual Studio Code Marketplace، أو بالنقر بزر الفأرة الأيمن على إضافة في عرض Extensions واختيار “Copy Extension ID”.
 
-## الإعدادات
+## Settings (الإعدادات)
 
 خاصية `settings` هي **كائن JSON** يتيح لك تعريف إعدادات Visual Studio Code التي ستُطبَّق *داخل* حاوية التطوير.
 
@@ -40,7 +40,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/exploring-devcontain
 }
 ```
 
-## تحويل المنافذ
+## Port Fowarding (تحويل المنافذ)
 
 خاصية `forwardPorts` هي **مصفوفة منافذ** تريد تحويلها من الحاوية إلى جهازك المضيف.
 
@@ -48,7 +48,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/exploring-devcontain
 
 وإذا كان تطبيق الويب لديك يعمل على المنفذ 3000 داخل الحاوية، فإن تحويل المنفذ 3000 يتيح لك الوصول إليه عبر `http://localhost:3000` في متصفح جهازك المضيف.
 
-## إعدادات أخرى متنوّعة
+## Other Random Settings (إعدادات أخرى متنوّعة)
 
 **`workspaceFolder`:** يحدّد المسار *داخل الحاوية* الذي سيُثبَّت فيه مجلد مشروعك. وقيمته الافتراضية `/workspace`. ولا تحتاج عادةً إلى تغييرها.
 
@@ -61,7 +61,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/exploring-devcontain
 
 **`remoteUser`:** يحدّد المستخدم الذي تتّصل به داخل الحاوية. وقيمته الافتراضية هي المستخدم المستخدَم عند بناء الصورة أو المستخدَم في تعليمة `USER` في Dockerfile. وقد تحتاج إلى تغييره إذا احتجت إلى سياق مستخدم محدّد.
 
-## مثال
+## An Example (مثال)
 
 ```json
 {

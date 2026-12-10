@@ -8,7 +8,7 @@ title: "واجهات Playwright المتقدمة"
 
 ما يبقى هنا هو [واجهات الصفحة](https://playwright.dev/docs/api/class-page) الغريبة حقًا، التي تستحق بقاءها بمجرد أن تصير مجموعة الاختبارات غريبة بدورها: تشريح سريع لما بعد الحادثة داخل شيفرة الاختبار، وفحوص تسريب صريحة.
 
-## دع الصفحة تحتفظ بسجلاتها بنفسها
+## Let the page keep its own records (دع الصفحة تحتفظ بسجلاتها بنفسها)
 
 تكشف [واجهة الصفحة](https://playwright.dev/docs/api/class-page) عن `page.consoleMessages()` و`page.pageErrors()`، وهما أنسب بكثير من توصيل جامعي أحداث خاصين بك في كل مرة يصبح فيها اختبار ما صاخبًا. وهذا يتناسب جيدًا مع [عارض آثار Playwright](https://stevekinney.com/courses/self-testing-ai-agents/playwright-trace-viewer): فالآثار تبقى وثيقة الأدلة الرئيسية، لكنك أحيانًا تريد تشريحًا سريعًا لما بعد الحادثة داخل شيفرة الاختبار مباشرة.
 
@@ -45,9 +45,9 @@ expect(consoleMessages.map((message) => message.type())).not.toContain('error');
 
 هذا ليس بديلًا عن عارض الآثار. إنه طريقة جيدة لجعل الاختبار يفشل بشيء أكثر إفادة من «كان يُتوقع أن تكون القيمة true لكنها false».
 
-## `requestGC()` هي طريقتك للتوقف عن التلويح باليد في مسألة التسريبات
+## `requestGC()` is how you stop hand-waving about leaks (`requestGC()` هي طريقتك للتوقف عن التلويح باليد في مسألة التسريبات)
 
-تكشف [واجهة الصفحة](https://playwright.dev/docs/api/class-page#page-request-gc) أيضًا عن `page.requestGC()`، وهو ما يبدو منخفض المستوى بشكل مريب حتى تتذكر أن تسريبات الذاكرة تُشخَّص عادة بالإحساس والإنكار. وهذا يتناسب طبيعيًا مع [الحالة الحتمية وعزل الاختبارات](https://stevekinney.com/courses/self-testing-ai-agents/deterministic-state-and-test-isolation): إذا كان يُفترض بالصفحة أن تُسقط كائنًا ما بعد التنقّل أو بعد التهيئة، فيمكنك التحقق بدلًا من التخمين.
+تكشف [واجهة الصفحة](https://playwright.dev/docs/api/class-page#page-request-gc) أيضًا عن `page.requestGC()`، وهو ما يبدو منخفض المستوى بشكل مريب حتى تتذكر أن **leaks (التسريبات)** الذاكرة تُشخَّص عادة بالإحساس والإنكار. وهذا يتناسب طبيعيًا مع [الحالة الحتمية وعزل الاختبارات](https://stevekinney.com/courses/self-testing-ai-agents/deterministic-state-and-test-isolation): إذا كان يُفترض بالصفحة أن تُسقط كائنًا ما بعد التنقّل أو بعد التهيئة، فيمكنك التحقق بدلًا من التخمين.
 
 استخدم هذا عندما:
 
@@ -71,7 +71,7 @@ expect(leaked).toBe(false);
 
 هذا لا يزال استدلالًا تقريبيًا. فجمع القمامة ليس عهدًا مقدّسًا بأن كل كائن غير قابل للوصول قد زال فورًا. لكنه إشارة حقيقية، وهذا أفضل بالفعل من معظم فحوص التسريب التي تصدرها الفرق.
 
-## قواعد الوكيل
+## The agent rules (قواعد الوكيل)
 
 ```markdown
 ## Playwright debugging APIs
@@ -85,11 +85,11 @@ expect(leaked).toBe(false);
   code exposes a `WeakRef` or similarly testable handle.
 ```
 
-## الشيء الوحيد الذي يجب تذكّره
+## The one thing to remember (الشيء الوحيد الذي يجب تذكّره)
 
 واجهات Playwright المتقدمة المفيدة ليست تلك الطريفة. إنها تلك التي تجعل الإخفاقات أسهل في التفسير وفحوص التسريب أصعب في التملّص منها بالتّلويح باليد.
 
-## قراءة إضافية
+## Further reading (قراءة إضافية)
 
 - [الانحدار البصري كحلقة تغذية راجعة](https://stevekinney.com/courses/self-testing-ai-agents/visual-regression-as-a-feedback-loop)
 - [تسجيل ملفات HAR لعزل الشبكة](https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation)

@@ -1,5 +1,5 @@
 ---
-title: "محاكاة الفهارس الجزئية في قاعدة بيانات Oracle"
+title: "Emulating Partial Indexes in the Oracle Database (محاكاة الفهارس الجزئية في قاعدة بيانات Oracle)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/null/partial-index
 ---
@@ -32,7 +32,7 @@ END
 
 ويجب أن تكون الدالة [حتمية لتُستخدم في تعريف فهرس](/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index).
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=sec-partial-indexes-oracle&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
@@ -65,6 +65,6 @@ Predicate Information (identified by operation id):
    2 - access("PI_PROCESSED"("PROCESSED","RECEIVER")=:X)
 ```
 
-## الفهارس الجزئية، الجزء الثاني
+## Partial Indexes, Part II (الفهارس الجزئية، الجزء الثاني)
 
 بدءاً من الإصدار 11*g*، يوجد نهج ثانٍ — مخيف بالقدر نفسه — لمحاكاة الفهارس الجزئية في قاعدة بيانات Oracle، وذلك باستخدام قسم فهرس معطَّل عمداً والمعامل [`SKIP_UNUSABLE_INDEXES`](https://docs.oracle.com/en/database/oracle/oracle-database/19/refrn/SKIP_UNUSABLE_INDEXES.html).

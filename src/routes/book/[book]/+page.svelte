@@ -138,7 +138,7 @@
         {#if firstSection && (book.status === 'translated' || book.status === 'in-progress')}
           {#if lastRead?.path}
             <a class="button" href={lastRead.path}>
-              تابع من حيث توقّفت — {lastRead.title}
+              تابع من حيث توقّفت — <bdi>{lastRead.title}</bdi>
             </a>
             <a
               class="button button--quiet"
@@ -222,7 +222,7 @@
                     <span class="toc-sections__num"
                       >{String(index + 1).padStart(2, '0')}</span
                     >
-                    <span>{section.title}</span>
+                    <span><bdi>{section.title}</bdi></span>
                   </a>
                 </li>
               {/each}

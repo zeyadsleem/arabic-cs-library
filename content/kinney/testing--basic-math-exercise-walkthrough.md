@@ -6,11 +6,11 @@ source: "https://stevekinney.com/courses/testing/basic-math-exercise-walkthrough
 
 إليك جولة عملية لتمرين نهاية القسم الخاص بـ [تنفيذ بعض الاختبارات الأساسية](https://stevekinney.com/courses/testing/basic-math).
 
-## دالة الطرح
+## Subtraction Function (دالة الطرح)
 
 من المثالي أنني نفّذت `add` نيابةً عنك، فلنبدأ بتنفيذ العكس.
 
-### الخطوة 1: اكتب الاختبار (أحمر)
+### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (أحمر))
 
 أضف اختبارات للدالة `subtract` في `examples/basic-math/src/arithmetic.test.js`:
 
@@ -35,7 +35,7 @@ describe('subtract', () => {
 
 **ملاحظة:** تذكّر استيراد `subtract` من `arithmetic.js`.
 
-### الخطوة 2: شغّل الاختبار وشاهده يفشل
+### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -45,7 +45,7 @@ npm test
 
 ستحصل على خطأ: `subtract` غير معرّفة.
 
-### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر)
+### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر))
 
 نفّذ `subtract` في `arithmetic.js`:
 
@@ -60,7 +60,7 @@ export const subtract = (a, b) => {
 };
 ```
 
-### الخطوة 4: شغّل الاختبار مرة أخرى
+### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -70,13 +70,13 @@ npm test
 
 ينبغي أن تنجح كل اختبارات الطرح.
 
-### الخطوة 5: أعد الهيكلة
+### Step 5: Refactor (الخطوة 5: أعد الهيكلة)
 
 مجددًا، الشيفرة بسيطة ولا تحتاج إلى إعادة هيكلة.
 
-## دالة الضرب
+## Multiplication Function (دالة الضرب)
 
-### الخطوة 1: اكتب الاختبار (أحمر)
+### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (أحمر))
 
 أضف اختبارات للدالة `multiply` في `examples/basic-math/src/arithmetic.test.js`:
 
@@ -103,7 +103,7 @@ describe('multiply', () => {
 });
 ```
 
-### الخطوة 2: شغّل الاختبار وشاهده يفشل
+### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -113,7 +113,7 @@ npm test
 
 خطأ: `multiply` غير معرّفة.
 
-### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر)
+### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر))
 
 نفّذ `multiply` في `arithmetic.js`:
 
@@ -132,7 +132,7 @@ export const multiply = (a, b) => {
 };
 ```
 
-### الخطوة 4: شغّل الاختبار مرة أخرى
+### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -142,13 +142,13 @@ npm test
 
 ينبغي أن تنجح كل اختبارات الضرب.
 
-### الخطوة 5: أعد الهيكلة
+### Step 5: Refactor (الخطوة 5: أعد الهيكلة)
 
 لا حاجة إلى إعادة هيكلة. الحياة بسيطة جدًا الآن.
 
-## دالة القسمة
+## Division Function (دالة القسمة)
 
-### الخطوة 1: اكتب الاختبار (أحمر)
+### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار (أحمر))
 
 أضف اختبارات للدالة `divide` في `examples/basic-math/src/arithmetic.test.js`:
 
@@ -179,7 +179,7 @@ describe('divide', () => {
 });
 ```
 
-### الخطوة 2: شغّل الاختبار وشاهده يفشل
+### Step 2: Run the Test and See It Fail (الخطوة 2: شغّل الاختبار وشاهده يفشل)
 
 شغّل الاختبار:
 
@@ -189,7 +189,7 @@ npm test
 
 خطأ: `divide` غير معرّفة.
 
-### الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر)
+### Step 3: Write Minimal Code to Pass the Test (Green) (الخطوة 3: اكتب أقل شيفرة تجعل الاختبار ينجح (أخضر))
 
 نفّذ `divide` في `arithmetic.js`:
 
@@ -212,7 +212,7 @@ export const divide = (a, b) => {
 };
 ```
 
-### الخطوة 4: شغّل الاختبار مرة أخرى
+### Step 4: Run the Test Again (الخطوة 4: شغّل الاختبار مرة أخرى)
 
 شغّل الاختبار:
 
@@ -222,6 +222,6 @@ npm test
 
 ينبغي أن تنجح كل اختبارات القسمة.
 
-### الخطوة 5: أعد الهيكلة
+### Step 5: Refactor (الخطوة 5: أعد الهيكلة)
 
 مجددًا. لا حاجة إلى إعادة هيكلة. أنا أحاول فقط إثبات نقطة هنا.

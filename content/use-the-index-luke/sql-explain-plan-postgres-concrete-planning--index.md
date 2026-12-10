@@ -1,5 +1,5 @@
 ---
-title: "التخطيط الملموس"
+title: "Concrete Planning (التخطيط الملموس)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/postgres/concrete-planning
 ---
@@ -16,7 +16,7 @@ Java
 
 لاحظ أن الإعداد الافتراضي هو خمسة، ما يعني أن عمليات التنفيذ الأربع الأولى ستستخدم وسائط الربط فعلاً أثناء التحضير، وما بعدها لن يفعل. ويبدأ هذا العدّاد من جديد لكل نسخة `PreparedStatement`.
 
-#### تحذير
+#### Warning (تحذير)
 
 هناك أطر كثيرة تستخدم ذاكرة مؤقتة لـ`PreparedStatement` — تُضبط عبر `prepared-statement-cache-size` في إعداد مصدر البيانات. ويعني ذلك أنك قد تصل إلى الحد في أي وقت.
 

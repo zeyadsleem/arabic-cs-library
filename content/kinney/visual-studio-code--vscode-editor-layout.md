@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-editor-layout
 
 المكان الأكثر منطقية للبدء هو التأقلم مع المحرّر نفسه. إذا تمكّنا من جعل الأشياء الصغيرة المُتعبة التي نحتاج إلى فعلها *أسرع*، فسيكون لدينا مزيد من الطاقة الذهنية لجميع أشياء «الدماغ الكبير» (Big Brain™) التي arguably ما نُدفع لأجله — بدلاً من النقر بالفأرة بحثًا عن ذلك الملف المهم.
 
-يتيح لك Visual Studio Code إعادة ترتيب العروض (views) واللوحات (panels) بحيث تكون المعلومات التي تحتاجها دائمًا في المقدّمة والمركز. يمكنك سحب وإسقاط اللوحات (مثل `Explorer`، `Debug`، أو `Terminal`) إلى مناطق مختلفة من الشاشة لتناسب تفضيلك. تحت قائمة `View`، ستجد `Appearance`، حيث يمكنك تبديل الأشرطة الجانبية، وأشرطة النشاط، وموقع اللوحة.
+يتيح لك Visual Studio Code إعادة ترتيب **views (العروض)** و**panels (اللوحات)** بحيث تكون المعلومات التي تحتاجها دائمًا في المقدّمة والمركز. يمكنك سحب وإسقاط اللوحات (مثل `Explorer`، `Debug`، أو `Terminal`) إلى مناطق مختلفة من الشاشة لتناسب تفضيلك. تحت قائمة `View`، ستجد `Appearance`، حيث يمكنك تبديل الأشرطة الجانبية، وأشرطة النشاط، وموقع اللوحة.
 
 إن أحببت إعدادًا أنظف، ففكّر في إخفاء اللوحة بالكامل. عندما تحتاجها مرة أخرى، يمكنك استعادتها بسهولة عبر `View -> Appearance -> Show Panel`. يساعد هذا الضبط ذهابًا وإيابًا في إبقاء محرّرك خاليًا من الفوضى متى دعت الحاجة إلى تركيز عميق.
 
@@ -14,13 +14,13 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-editor-layout
 >
 > إن فقدت يومًا أثر لوحة أو شريط جانبي، فاستخدم لوحة الأوامر (`Ctrl+Shift+P` أو `Cmd+Shift+P` على macOS) للبحث عن أمر مثل `View: Toggle Sidebar Visibility` وإعادته فورًا.
 
-## المحرّرات المفتوحة (Open Editors)
+## Open Editors (المحرّرات المفتوحة (Open Editors))
 
 يعرض قسم `Open Editors` في لوحة Explorer جميع الملفات المفتوحة حاليًا في المحرّر. تعمل هذه الميزة كمرجع سريع لرؤية كل ما تعمل عليه بنظرة واحدة. إن تراكمت لديك ملفات كثيرة مدرجة there، فأغلق التبويبات التي لم تعد تستخدمها للحفاظ على القائمة موجزة وأسهل في المسح.
 
 ميزة أقل شهرة في منطقة `Open Editors` هي أنها تتيح لك إعادة ترتيب التبويبات المفتوحة ببساطة عبر سحب أسماء الملفات لأعلى أو لأسفل في القائمة. إنها تُطابق ترتيب تبويباتك في منطقة المحرّر العلوية، مما يتيح لك إدارة ملفاتك المفتوحة من أي من الموقعين دون أن تفوتك نبضة.
 
-## التقسيم (Splitting)
+## Splitting (التقسيم (Splitting))
 
 يتيح تقسيم المحرّر مقارنات جنبًا إلى جنب أو التحرير في أماكن متعدّدة في آن واحد. يمكنك التقسيم عموديًا أو أفقيًا. على سبيل المثال، إن كنت تراجع ملف TypeScript لمكوّن React بينما تحرّر CSS المرتبط به، فإن تقسيم محرّرك يتيح لك رؤية كلا الملفين في الوقت نفسه.
 
@@ -30,7 +30,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-editor-layout
 >
 > هل تريد التبديل بسرعة بين تخطيطات التقسيم؟ ابحث عن `View: Toggle Editor Group Layout` في لوحة الأوامر للتبديل بين التقسيمات الأفقية والعمودية. الأمر أشبه بتدوير مكتبك دون الحاجة إلى تحريك أي شيء ثقيل.
 
-## نوافذ متعدّدة (Multiple Windows)
+## Multiple Windows (نوافذ متعدّدة (Multiple Windows))
 
 أنا قادم من محرّر لم تكن فيه لوحات مقسّمة — أقصدك أنت، TextMate. لذا، *هكذا* كنت أعيش حياتي. لكن في هذه الأيام — أميل إلى التمسّك بنافذة واحدة مع مجموعات محرّرات متعدّدة. هذا said، أنا أيضًا لا أستخدم شاشات متعدّدة.
 
@@ -38,7 +38,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-editor-layout
 
 إن كنت تعمل على ميزة كبيرة وتراقب أيضًا سجلات (logs) أو ملف خادم في مجلد آخر، فإن النوافذ المتعدّدة تمنعك من فقدان السياق. رتّب هذه النوافذ على شاشات متعدّدة أو ثبّتها جنبًا إلى جنب لمناخ «مركز القيادة».
 
-## وضع Zen (Zen Mode)
+## Zen Mode (وضع Zen (Zen Mode))
 
 وضع Zen هو الحل المثالي للتأمل في الشيفرة. عند تفعيله، يُزيل وضع Zen جميع الأشرطة، واللوحات، والمشتّتات، تاركًا لك محرّرًا بملء الشاشة للتركيز على كتابة الشيفرة أو قراءتها. لتفعيل وضع Zen، بدّله تحت `View -> Appearance -> Zen Mode`، أو ابحث عن `View: Toggle Zen Mode` في لوحة الأوامر.
 
@@ -48,15 +48,15 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-editor-layout
 >
 > إن كنت تستخدم وضع Zen بشكل متكرّر، فعيّن اختصار لوحة مفاتيح مخصصًا له في اختصاراتك (`File -> Preferences -> Keyboard Shortcuts` أو `Code -> Preferences -> Keyboard Shortcuts` على macOS). ستكون على مسافة ضغطة مفتاح واحدة من ذلك الصفاء البسيط المطمئن.
 
-## تقسيم المحرّر (Splitting the Editor)
+## Splitting the Editor (تقسيم المحرّر (Splitting the Editor))
 
 استخدم `Cmd+\` أو `Ctrl+\` لتقسيم المحرّر إلى لوحة جديدة.
 
-## الانتقال عبر التبويبات (Move Across Tabs)
+## Move Across Tabs (الانتقال عبر التبويبات (Move Across Tabs))
 
 استخدم `Cmd-Option-⃗➡️` و `Cmd-Option-⬅️` للانتقال من تبويب إلى تبويب. على Windows، يمكنك استخدام `Ctrl-Alt-➡️` و `Ctrl-Alt-⬅️`.
 
-## القفز بين مجموعات المحرّر (Jump Between Editor Groups)
+## Jump Between Editor Groups (القفز بين مجموعات المحرّر (Jump Between Editor Groups))
 
 لديك خياران هنا.
 
@@ -65,23 +65,23 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-editor-layout
 
 ![التبديل بين المجموعات في Visual Studio Code](/images/kinney/ba39abbdce48a662.webp)
 
-## القفز إلى سطر (Jump to a Line)
+## Jump to a Line (القفز إلى سطر (Jump to a Line))
 
 استخدم `Ctrl-G` للقفز إلى سطر محدد.
 
 ![القفز إلى سطر](/images/kinney/3ebd3fc067fbef04.webp)
 
-## الانتقال إلى قوس (Go to Bracket)
+## Go to Bracket (الانتقال إلى قوس (Go to Bracket))
 
 أمر الانتقال إلى قوس (Go to Bracket) ينتقل من القوس الافتتاحي إلى القوس الختامي. هناك أيضًا إمكانية **Select to Bracket**، لكنها لا تملك اختصارًا — افتراضيًا. سننظر لاحقًا في كيفية إضافة واحد.
 
 ![الانتقال إلى قوس](/images/kinney/42ca5a1e60ba6784.webp)
 
-## فتح الطرفية المدمجة (Open the Integrated Terminal)
+## Open the Integrated Terminal (فتح الطرفية المدمجة (Open the Integrated Terminal))
 
 يمكنك استخدام `Ctrl-Backtick` لفتح الطرفية المدمجة.
 
-## تخصيص لوحاتك (Customizing Your Panels)
+## Customizing Your Panels (تخصيص لوحاتك (Customizing Your Panels))
 
 يتيح لك VS Code ليس فقط إعادة ترتيب اللوحات بل أيضًا تغيير حجمها للحصول على تركيز مثالي. اضبط الحدود بين اللوحات لتخصيص مزيد من المساحة للعروض الأكثر استخدامًا، مثل Explorer أو Terminal. بمجرد حصولك على تخطيطك المثالي، احفظ إعدادات مساحة العمل للحفاظ على هذه الإعدادات بين الجلسات. على سبيل المثال، يمكنك حفظ تخطيطك باستخدام:
 
@@ -104,7 +104,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-editor-layout
 >
 > استخدم `File → Save Workspace As…` للإبقاء على أحجام لوحاتك ومواقعها المخصّصة intact.
 
-## إدارة المحرّرات المفتوحة (Managing Open Editors)
+## Managing Open Editors (إدارة المحرّرات المفتوحة (Managing Open Editors))
 
 قسم المحرّرات المفتوحة (Open Editors) هو أكثر من مجرد قائمة بسيطة — يمكن تحسينه لزيادة الإنتاجية. ثبّت الملفات المستخدمة بشكل متكرّر للإبقاء عليها مرئية، حتى عندما تكون تبويبات متعدّدة مفتوحة. يمكنك أيضًا إعادة ترتيب القائمة لتجميع الملفات ذات الصلة معًا، مما يُطابق الترتيب في منطقة المحرّر العلوية ويساعد في الحفاظ على سير عمل net.
 
@@ -112,7 +112,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-editor-layout
 >
 > أغلق الملفات التي لم تعد تحتاجها بانتظام وثبّت تلك التي تصل إليها بشكل متكرّر للحصول على عرض Open Editors أنظف.
 
-## استكشاف الأخطاء ونصائح إضافية (Troubleshooting & Additional Tips)
+## Troubleshooting & Additional Tips (استكشاف الأخطاء ونصائح إضافية (Troubleshooting & Additional Tips))
 
 حتى مع بيئة مُعدّة بشكل مثالي، قد تواجه أعطالًا عرضية. إن اختفت لوحة أو عرض فجأة، فاستخدم لوحة الأوامر (`Ctrl+Shift+P` أو `Cmd+Shift+P`) وشغّل أوامر مثل `View: Reset View Locations` أو `Toggle Sidebar Visibility`. لمشكلات الأداء في المشاريع الأكبر، فكّر في إغلاق الملفات غير المستخدمة أو تعطيل الإضافات غير الأساسية مؤقتًا للإبقاء على VS Code يعمل بسلاسة.
 

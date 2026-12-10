@@ -6,9 +6,9 @@ source: "https://stevekinney.com/courses/full-stack-typescript/testing-with-zod-
 
 يُعدّ اختبار API الخاص بـ Express أمرًا حاسمًا لضمان موثوقيته وصحته. ويوضح هذا الدليل كيفية استخدام [`zod-fixture`](https://www.npmjs.com/package/zod-fixture) لتوليد بيانات اختبار واقعية انطلاقًا من مخططات Zod لديك، و[`superagent`](https://www.npmjs.com/package/superagent) لتوجيه طلبات HTTP إلى API الخاص بك.
 
-## تثبيت الاعتمادات
+## Installing dependencies (تثبيت الاعتمادات)
 
-ثبّت الاعتمادات اللازمة:
+ثبّت **dependencies (الاعتمادات)** اللازمة:
 
 ```bash
 npm install superagent zod zod-fixture --save-dev
@@ -18,10 +18,10 @@ npm install @types/superagent --save-dev # if using TypeScript
 وهذا يثبّت:
 
 - [`superagent`](https://www.npmjs.com/package/superagent): عميل HTTP لاختبار API الخاص بك
-- [`zod`](https://www.npmjs.com/package/zod): مكتبة التحقق من المخططات
+- [`zod`](https://www.npmjs.com/package/zod): مكتبة التحقق من **schemas (المخططات)**
 - [`zod-fixture`](https://www.npmjs.com/package/zod-fixture): يولّد بيانات اختبار من مخططات Zod
 
-## تعريف مخططات Zod
+## Defining Zod schemas (تعريف مخططات Zod)
 
 تأكد من أن API الخاص بـ Express يستخدم مخططات Zod للتحقق من الطلبات والاستجابات.
 
@@ -45,7 +45,7 @@ export const userResponseSchema = z.object({
 });
 ```
 
-## إنشاء بيانات اختبار ثابتة من Zod
+## Creating fixed test data from Zod (إنشاء بيانات اختبار ثابتة من Zod)
 
 استخدم `zod-fixture` لتوليد بيانات اختبار انطلاقًا من مخططات Zod لديك.
 
@@ -60,9 +60,9 @@ export const createUserFixture = () => generateMock(createUserSchema);
 export const userResponseFixture = () => generateMock(userResponseSchema);
 ```
 
-## كتابة حالات الاختبار
+## Writing test cases (كتابة حالات الاختبار)
 
-استخدم `superagent` لتوجيه طلبات HTTP إلى API الخاص بـ Express، و`zod-fixture` لتوليد بيانات الاختبار.
+استخدم `superagent` لتوجيه طلبات HTTP إلى API الخاص بـ Express، و`zod-fixture` لتوليد بيانات **testing (الاختبار)**.
 
 **مثال (باستخدام Jest):**
 
@@ -125,18 +125,18 @@ describe('User API', () => {
 });
 ```
 
-## تشغيل الاختبارات
+## Running the tests (تشغيل الاختبارات)
 
-شغّل اختباراتك باستخدام إطار الاختبار الذي اخترته (مثل Jest أو Mocha).
+شغّل اختباراتك باستخدام إطار testing الذي اخترته (مثل Jest أو Mocha).
 
 ```bash
 npx jest app.test.ts
 ```
 
-## الفوائد
+## Benefits (الفوائد)
 
 - **بيانات اختبار واقعية:** يولّد `zod-fixture` بيانات اختبار واقعية انطلاقًا من مخططات Zod لديك، ما يضمن أن اختباراتك تشبه السيناريوهات الواقعية عن قرب.
 - **سلامة الأنواع:** توفّر مخططات Zod وبياناتها الثابتة سلامة الأنواع، فتقلّل خطر الأخطاء.
 - **اختبار مبسّط:** يبسّط `superagent` عملية توجيه طلبات HTTP، فيجعل اختباراتك أكثر قابلية للقراءة والصيانة.
 - **التحقق:** يمكنك بسهولة التحقق من جسم الاستجابة مقابل مخططات zod لديك.
-- **موثوقية محسّنة:** يحسّن الاختبار الشامل موثوقية API الخاص بك المبني على Express.
+- **موثوقية محسّنة:** يحسّن testing الشامل موثوقية API الخاص بك المبني على Express.

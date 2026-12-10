@@ -42,7 +42,7 @@ Welcome to our dope component library. This is a collection of components that w
 
 ![صفحة توثيق MDX أساسية في Storybook](/images/kinney/b538d7878f197348.webp)
 
-## كتل التوثيق
+## Documentation blocks (كتل التوثيق)
 
 القوة *الحقيقية*—أو القوة المتعلقة بـ Storybook على الأقل—تأتي من خلط `@storybook/blocks` في توثيقك. وتتيح لك كتل التوثيق أخذ أجزاء من القصص التي نعمل عليها حتى الآن ودمجها في نثرك.
 

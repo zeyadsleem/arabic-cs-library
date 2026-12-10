@@ -1,5 +1,5 @@
 ---
-title: "جدول منظَّم بالفهرس"
+title: "Index-Organized Table (جدول منظَّم بالفهرس)"
 lang: ar
 source: https://use-the-index-luke.com/sql/glossary/index-organized-table
 ---
@@ -17,7 +17,7 @@ CREATE TABLE (
 
 وتدعم SQL Server الجداول المنظَّمة بالفهرس أيضاً، لكنها تستخدم مصطلح [الفهرس العنقودي](/book/use-the-index-luke/sql-glossary-clustered-index/index).
 
-#### روابط
+#### Links (روابط)
 
 - قسم في الكتاب: [الجداول المنظَّمة بالفهرس](/book/use-the-index-luke/sql-clustering-index-organized-clustered-index/index)
 - المسرد: [جدول كومة](/book/use-the-index-luke/sql-glossary-heap-table/index) — جداول مخزّنة بترتيب غير منظم.

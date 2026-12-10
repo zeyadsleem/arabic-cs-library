@@ -65,7 +65,7 @@ it('should return the correct number of guesses made', () => {
 });
 ```
 
-## مثال مكتمل
+## Completed Example (مثال مكتمل)
 
 هذا هو الملف بأكمله إن أردت رؤية كل شيء في مكان واحد.
 

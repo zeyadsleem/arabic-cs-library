@@ -1,5 +1,5 @@
 ---
-title: "مشكلة الحقيبة 0-1"
+title: "0-1 Knapsack Problem (مشكلة الحقيبة 0-1)"
 book: hello-algo
 chapter: chapter_dynamic_programming
 slug: knapsack_problem
@@ -55,7 +55,7 @@ $$
 
 واستناداً إلى التحليل أعلاه، سننفّذ تالياً حلول البحث بالقوة الغاشمة والحفظ والبرمجة الديناميكية بالترتيب.
 
-### الطريقة 1: البحث بالقوة الغاشمة
+### Method 1: Brute Force Search (الطريقة 1: البحث بالقوة الغاشمة)
 
 تتضمن شيفرة البحث العناصر التالية.
 
@@ -90,7 +90,7 @@ def knapsack_dfs(wgt: list[int], val: list[int], i: int, c: int) -> int:
 </div>
 ![شجرة تعاود البحث بالقوة الغاشمة لمشكلة الحقيبة 0-1](/images/hello-algo/chapter_dynamic_programming--knapsack_dfs.png)
 
-### الطريقة 2: الحفظ
+### Method 2: Memoization (الطريقة 2: الحفظ)
 
 لضمان ألا تُحسب المسائل الفرعية المتداخلة إلا مرة واحدة، نستخدم قائمة الحفظ `mem` لتسجيل حلول المسائل الفرعية، حيث يقابل `mem[i][c]` القيمة $dp[i, c]$.
 
@@ -109,7 +109,7 @@ def knapsack_dfs_mem(
 </div>
 ![شجرة تعاود الحفظ لمشكلة الحقيبة 0-1](/images/hello-algo/chapter_dynamic_programming--knapsack_dfs_mem.png)
 
-### الطريقة 3: البرمجة الديناميكية
+### Method 3: Dynamic Programming (الطريقة 3: البرمجة الديناميكية)
 
 البرمجة الديناميكية في جوهرها عملية ملء جدول $dp$ أثناء انتقالات الحالة. وتكون الشيفرة كما يلي:
 
@@ -137,7 +137,7 @@ def knapsack_dp(wgt: list[int], val: list[int], cap: int) -> int:
 ```
 
 </div>
-### تحسين المساحة
+### Space Optimization (تحسين المساحة)
 
 بما أن كل حالة مرتبطة فقط بالحالة في الصف الذي فوقها، يمكننا استخدام مصفوفتين متدحرجتين لتقليل التعقيد المكاني من $O(n \times cap)$ إلى $O(cap)$.
 

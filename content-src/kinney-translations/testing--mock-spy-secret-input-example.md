@@ -46,7 +46,7 @@ it('should save the secret to localStorage', async () => {
 });
 ```
 
-## دورك الآن
+## Your Turn (دورك الآن)
 
 > **هل يمكنك محاكاة الأرقام العشوائية؟**
 >
@@ -54,7 +54,7 @@ it('should save the secret to localStorage', async () => {
 
 يمكنك رؤية حل نموذجي [هنا](https://stevekinney.com/courses/testing/guessing-game-solution).
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 يمكنك مراجعة المزيد من الأمثلة [هنا](https://stevekinney.com/courses/testing/overriding-object-properties).
 

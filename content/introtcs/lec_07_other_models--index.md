@@ -1,10 +1,10 @@
 ---
-title: "نماذج حوسبة مكافئة { #chapequivalentmodels }"
+title: "Equivalent models of computation (نماذج حوسبة مكافئة { #chapequivalentmodels })"
 lang: ar
 source: https://introtcs.org/
 ---
 
-# نماذج حوسبة مكافئة { #chapequivalentmodels }
+# Equivalent models of computation { #chapequivalentmodels } (نماذج حوسبة مكافئة { #chapequivalentmodels })
 
 > ### { .objectives }
 * تعرَّف على آلات RAM وحساب لامدا.
@@ -56,7 +56,7 @@ source: https://introtcs.org/
 
 ![/images/introtcs/lec_07_other_models-1.webp](/images/introtcs/original-turingcomplete.webp){#turingcompletefig}
 
-## آلات RAM وNAND-RAM
+## RAM machines and NAND-RAM (آلات RAM وNAND-RAM)
 
 أحد قيود آلات تورينج (وبرامج NAND-TM) أننا لا نستطيع الوصول إلا إلى موقع واحد من مصفوفاتنا/شريطنا في كل مرة.
 إذا كانت الرأس عند الموضع $22$ في الشريط وأردنا الوصول إلى الموضع $957$، فإن ذلك سيستغرق منّا 923 خطوة على الأقل.
@@ -155,7 +155,7 @@ source: https://introtcs.org/
 :::
 
 
-## التفاصيل القبيحة (اختياري)  { #nandtmgorydetailssec  }
+## The gory details (optional) { #nandtmgorydetailssec } (التفاصيل القبيحة (اختياري)  { #nandtmgorydetailssec  })
 
 لن نعرض البرهان الرسمي الكامل لـ [RAMTMequivalencethm](#RAMTMequivalencethm){.ref}، بل نركّز على أهم الأجزاء: تنفيذ الوصول المفهرس، ومحاكاة المصفوفات ثنائية البعد بالمصفوفات أحادية البعد.
 حتى هذين الجزءين مملة في وصفها، ولن يكون ذلك مفاجئًا لأي شخص كتب مترجمًا (compiler) من قبل.
@@ -163,7 +163,7 @@ source: https://introtcs.org/
 النقطة المهمة ليست أن تحفظ كل التفاصيل عن ظهر قلب، بل أن تُقنع بأن من الممكن _في المبدأ_ تحويل برنامج NAND-RAM إلى برنامج NAND-TM مكافئ، وأن تُقنع حتى بأنك _أنت_ تستطيع فعل ذلك، لو أردت، مع وقت كافٍ وجهد كافٍ.
 
 
-### الوصول المفهرس في NAND-TM
+### Indexed access in NAND-TM (الوصول المفهرس في NAND-TM)
 
 
 في NAND-TM لا يمكننا الوصول إلى مصفوفاتنا إلا في موضع متغير الفهرس `i`، بينما لدى NAND-RAM متغيرات ذات قيم صحيحة يمكن استخدامها لـ_الوصول المفهرس_ إلى المصفوفات، من صيغة `Foo[bar]`.
@@ -214,7 +214,7 @@ GOTO("increment_temp",cond)
 MODANDJUMP(dir0,dir1)
 ```
 
-### المصفوفات ثنائية البعد في NAND-TM
+### Two dimensional arrays in NAND-TM (المصفوفات ثنائية البعد في NAND-TM)
 
 لتنفيذ المصفوفات ثنائية البعد، نريد أن نضمّها (نُدرجها) في مصفوفة أحادية البعد.
 الفكرة أن نأتي بدالة _واحد إلى واحد_ (one to one) $embed:\N \times \N \rightarrow \N$، وبذلك نضمّ الموضع $(i,j)$ من المصفوفة ثنائية البعد `Two` في الموضع $embed(i,j)$ من المصفوفة `One`.
@@ -239,7 +239,7 @@ Setindex(Blah)
 Two[i] = something
 ```
 
-### كل ما تبقّى
+### All the rest (كل ما تبقّى)
 
 بعد أن تتوفر لدينا المصفوفات ثنائية البعد والوصول المفهرس، لا توجد محاكاة NAND-RAM بواسطة NAND-TM إلا مجرد مسألة تنفيذ الخوارزميات القياسية للعمليات الحسابية والمقارنات في NAND-TM.
 وإن كان هذا مرهقًا، فهو ليس صعبًا، والنتيجة النهائية هي إظهار أن كل برنامج NAND-RAM $P$ يمكن محاكاته ببرنامج NAND-TM $Q$ مكافئ له، وبذلك يكتمل برهان [RAMTMequivalencethm](#RAMTMequivalencethm){.ref}.
@@ -274,7 +274,7 @@ stackpointer -= one
 
 
 
-## تكافؤ تورينج (مناقشة)
+## Turing equivalence (discussion) (تكافؤ تورينج (مناقشة))
 
 
 ![/images/introtcs/lec_07_other_models-4.webp](/images/introtcs/original-FortranProg.webp){#fortranfig .margin  }
@@ -296,7 +296,7 @@ stackpointer -= one
 
 
 
-### نموذج "أفضل الحلين"
+### The "Best of both worlds" paradigm (نموذج "أفضل الحلين")
 
 التكافؤ بين آلات تورينج وآلات RAM يتيح لنا اختيار أنسب لغة للمهمة قيد اليد:
 
@@ -318,7 +318,7 @@ stackpointer -= one
 
 
 
-### لنتحدث عن التجريدات
+### Let's talk about abstractions (لنتحدث عن التجريدات)
 
 >"إن المبرمج في موقف فريد ... إذ عليه أن يكون قادرًا على التفكير وفق تسلسلات هرمية مفاهيمية أعمق بكثير مما واجهه أي عقل منفرد في أي وقت مضى."، إدسغر دايكسترا، "في قسوة تدريس علوم الحاسوب حقًا"، 1988.
 
@@ -379,7 +379,7 @@ __تعريف "الخوارزميات".__
 وبسبب تكافؤ جميع هذه النماذج، فلن يهم في كثير من السياقات أيًّا منها نستخدم.
 
 
-### اكتمال تورينج والتكافؤ، تعريف رسمي (اختياري) {#turingcompletesec }
+### Turing completeness and equivalence, a formal definition (optional) {#turingcompletesec } (اكتمال تورينج والتكافؤ، تعريف رسمي (اختياري)) {#turingcompletesec }
 
 _النموذج الحوسبي_ (computational model) هو أي طريقة نعرّف بها معنى أن _برنامج_ (يمثَّل بسلسلة) يحسب _دالة_ (جزئية).
 إن _النموذج الحوسبي_ $\mathcal{M}$ هو _كامل بحسب تورينج_ إذا استطاعنا أن نُسقط كل آلة تورينج (أو بما يكافئها برنامج NAND-TM) $N$ في برنامج $P$ لـ $\mathcal{M}$ يحسب الدالة نفسها التي تحسبها $N$.
@@ -410,7 +410,7 @@ _النموذج الحوسبي_ هو دالة $\mathcal{M}:\{0,1\}^* \rightarrow
 
 
 
-## الآليات الخلوية {#cellularautomatasec }
+## Cellular automata {#cellularautomatasec } (الآليات الخلوية) {#cellularautomatasec }
 
 يمكن وصف كثير من الأنظمة الفيزيائية على أنها تتألف من عدد كبير من المكوّنات الأولية التي تتفاعل فيما بينها.
 إحدى طرق نمذجة مثل هذه الأنظمة هي استخدام _الآليات الخلوية_ (cellular automata).
@@ -458,7 +458,7 @@ __التكوين المتناهي.__ نقول إن تكوينًا للآلة $r$
 
 
 
-### الآليات الخلوية أحادية البعد كاملة بحسب تورينج
+### One dimensional cellular automata are Turing complete (الآليات الخلوية أحادية البعد كاملة بحسب تورينج)
 
 
 يمكننا كتابة برنامج (مثلًا باستخدام NAND-RAM) يحاكي تطوّر أي آلية خلوية انطلاقًا من تكوين متناهٍ أولي، بمجرد تخزين قيم الخلايا التي حالتها لا تساوي $\varnothing$ وتطبيق القاعدة $r$ تكرارًا.
@@ -489,7 +489,7 @@ __التكوين المتناهي.__ نقول إن تكوينًا للآلة $r$
 
 
 
-### تكوينات آلات تورينج ودالة الخطوة التالية  {#turingmachinesconfigsec }
+### Configurations of Turing machines and the next-step function {#turingmachinesconfigsec } (تكوينات آلات تورينج ودالة الخطوة التالية) {#turingmachinesconfigsec }
 
 لتحويل الأفكار أعلاه إلى برهان صارم (بل حتى إلى صياغة صارمة!) لـ [onedimcathm](#onedimcathm){.ref}، سنحتاج إلى تعريف دقيق لمفهوم _تكوينات_ آلات تورينج.
 وسيفيدنا هذا المفهوم أيضًا في الفصول اللاحقة.
@@ -578,7 +578,7 @@ $$ NEXT_M \left( \alpha \right)  = NEXT_r \left( \alpha \right)$$
 
 
 
-## حساب لامدا ولغات البرمجة الوظيفية { #lambdacalculussec }
+## Lambda calculus and functional programming languages { #lambdacalculussec } (حساب لامدا ولغات البرمجة الوظيفية { #lambdacalculussec })
 
 [حساب لامدا](https://goo.gl/B9HwT8) (λ calculus) طريقة أخرى لتعريف الدوال القابلة للحساب.
 وقد اقترحه أوندزو تشُرْش (Alonzo Church) في ثلاثينيات القرن الماضي في وقت قريب جدًا من اقتراح آلان تورينج لآلة تورينج.
@@ -610,7 +610,7 @@ _حذف الأقواس._ لتقليل فوضى الرمز، فإننا عند ك
 ولذلك يمكننا كتابة $(\lambda x.x\times x) 7=49$. وسنستخدم في هذا الفصل كلَّيْ رمزي $f(x)$ و$f\; x$ لتطبيق الدوال.
 تطبيقات الدوال تجَمّعية وترتبط من اليسار إلى اليمين، ومن ثمّ فإن $f\;g\;h$ هو نفسه $(f g) h$.
 
-### تطبيق الدوال على الدوال
+### Applying functions to functions (تطبيق الدوال على الدوال)
 
 من أهم سمات حساب لامدا أن الدوال "كائنات من الدرجة الأولى"، بمعنى أننا نستطيع استخدام الدوال كوسائط لدوال أخرى.
 فعلى سبيل المثال، هل تستطيع تخمين العدد الذي يساويه التعبير التالي؟
@@ -655,7 +655,7 @@ $$((\lambda x.(\lambda y.x)) \; 2)\; 9 \;. \label{lambdaexptwoeq}$$
 
 
 
-###  الحصول على دوال متعدّدة الوسائط عبر Curry { #curryingsec }
+### Obtaining multi-argument functions via Currying { #curryingsec } (الحصول على دوال متعدّدة الوسائط عبر Curry { #curryingsec })
 
 في تعبير $\lambda$ من الشكل $\lambda x. e$، يمكن أن يأتي التعبير $e$ نفسه فيه معامل $\lambda$.
 إذن مثلًا الدالة
@@ -677,7 +677,7 @@ $$
 
 
 
-### الوصف الرسمي لحساب لامدا
+### Formal description of the λ calculus (الوصف الرسمي لحساب لامدا)
 
 نقدّم الآن وصفًا رسميًا لحساب لامدا.
 نبدأ بـ"تعبيرات أساسية" تحتوي على متغير واحد مثل $x$ أو $y$، ونبني منها تعبيرات أعقد من الشكل $(e \; e')$ و$\lambda x.e$، حيث $e,e'$ تعبيران و$x$ مُعرِّف متغير.
@@ -771,7 +771,7 @@ $$f = (\lambda a.(\lambda b.b)) (\lambda z.z\; z)$$
 
 
 
-### الحلقات اللانهائية في حساب لامدا { #infiniteloopslambda }
+### Infinite loops in the λ calculus { #infiniteloopslambda } (الحلقات اللانهائية في حساب لامدا { #infiniteloopslambda })
 
 كما في آلات تورينج وبرامج NAND-TM، يمكن لعملية التبسيط في حساب لامدا أن تدخل أيضًا في حلقة لا نهائية.
 فعلى سبيل المثال، خذ التعبير $\lambda$ التالي
@@ -791,7 +791,7 @@ $$
 
 
 
-## حساب لامدا "المُعزَّز"
+## The "Enhanced" λ calculus (حساب لامدا "المُعزَّز")
 
 سنناقش الآن حساب لامدا بوصفه نموذجًا حوسبيًا.
 سنبدأ بوصف نسخة "معزّزة" من حساب لامدا تحتوي على بعض "الميزات الزائدة" لكنها أسهل في الفهم.
@@ -880,7 +880,7 @@ $$
 
 ![/images/introtcs/lec_07_other_models-13.webp](/images/introtcs/original-reducemapfilter.webp){#reduceetalfig   }
 
-### حساب دالة في حساب لامدا المعزّز
+### Computing a function in the enhanced λ calculus (حساب دالة في حساب لامدا المعزّز)
 
 يَنحصل على _تعبير $\lambda$ معزّز_ (enhanced λ expression) بتركيب الكائنات أعلاه مع قواعد _التطبيق_ و_التجريد_.
 ونتيجة تبسيط تعبير $\lambda$ هي تعبير مكافئ له، ومن ثمّ فإن كان لتعبيرين التبسيط نفسه فإنهما متكافئان.
@@ -893,7 +893,7 @@ $$exp \langle x_0,\ldots,x_{n-1},\bot \rangle \cong \langle y_0,\ldots, y_{m-1},
 حيث $n=|x|$ و$y=F(x)$ و$m=|y|$، ومفهوم التكافؤ مُعرَّف بحسب [simplifylambdadef](#simplifylambdadef){.ref}.
 :::
 
-### حساب لامدا المعزّز كامل بحسب تورينج
+### Enhanced λ calculus is Turing-complete (حساب لامدا المعزّز كامل بحسب تورينج)
 
 العمليات الأساسية في حساب لامدا المعزّز تعادل إلى حد كبير لغتَي البرمجة Lisp أو Scheme.
 وبناءً على ذلك، ربما لا يكون مفاجئًا أن حساب لامدا المعزّز مكافئ لآلات تورينج:
@@ -969,7 +969,7 @@ $$
 
 
 
-## من حساب لامدا المعزّز إلى حساب لامدا النقي {#lambdacacluluspuresec}
+## From enhanced to pure λ calculus {#lambdacacluluspuresec} (من حساب لامدا المعزّز إلى حساب لامدا النقي) {#lambdacacluluspuresec}
 
 بينما مجموعة الدوال "الأساسية" التي سمحنا بها في حساب لامدا المعزّز أصغر مما توفره معظم لهجات Lisp، إلا أنها تبدو، على اعتبارنا قادمًا من NAND-TM، لا تزال منتفخة بعض الشيء.
 هل يمكننا الاكتفاء بأقل من ذلك؟
@@ -1017,7 +1017,7 @@ $$
 في هذا التمثيل، يمكننا حساب $PLUS(n,m)$ على هيئة $\lambda f.\lambda x.(n f)((m f)x)$ و$TIMES(n,m)$ على هيئة $\lambda f.n(m f)$. أما الطرح والقسمة فأكثر تعقيدًا، لكن يمكن تحقيقهما بالتهاكر. (استخراج ذلك تمرين ممتاز.)
 :::
 
-### معالجة القوائم
+### List processing (معالجة القوائم)
 
 نصل الآن إلى عقبة أكبر، وهي كيفية تنفيذ $MAP$ و$FILTER$ و$REDUCE$ و$RECURSE$ في حساب لامدا النقي.
 ويبيّن أنه يمكننا بناء $MAP$ و$FILTER$ من $REDUCE$، و$REDUCE$ من $RECURSE$.
@@ -1040,7 +1040,7 @@ $$
 
 
 
-### مُجمِّع Y، أي التهاكر بلا تهاكر { #ycombinatorsec }
+### The Y combinator, or recursion without recursion { #ycombinatorsec } (مُجمِّع Y، أي التهاكر بلا تهاكر { #ycombinatorsec })
 
 
 [myreducereceq](#myreducereceq){.ref} تعني أن تنفيذ $MAP$ و$FILTER$ و$REDUCE$   ينحصر في تنفيذ معامل $RECURSE$ في حساب لامدا النقي.
@@ -1179,7 +1179,7 @@ XOR(PAIR(_1,PAIR(_0,PAIR(_1,NIL)))) # List [1,0,1]
 
 
 
-## أطروحة Church-Turing (مناقشة) {#churchturingdiscussionsec }
+## The Church-Turing Thesis (discussion) {#churchturingdiscussionsec } (أطروحة Church-Turing (مناقشة)) {#churchturingdiscussionsec }
 
 
 >_"[في عام 1934]، كان تشُرْش قد وضع تخمينات، ثم اقترح على نحو قاطع أن الدوال القابلة للتعريف بـ λ هي جميع الدوال القابلة للحساب فعليًا .... وعندما اقترح تشُرْش هذه الأطروحة، جلست أنفي لإثباتها على بُعد ... لكن، بعد أن أدركت بسرعة أن [منهجي قد أخفق]، أصبحت بين ليلة وضحاها من أنصار الأطروحة."_، ستيفن كلين، 1979.
@@ -1198,7 +1198,7 @@ XOR(PAIR(_1,PAIR(_0,PAIR(_1,NIL)))) # List [1,0,1]
 
 
 
-### نماذج حوسبة مختلفة
+### Different models of computation (نماذج حوسبة مختلفة)
 
 يمكننا تلخيص النماذج التي رأيناها في الجدول التالي:
 
@@ -1227,7 +1227,7 @@ XOR(PAIR(_1,PAIR(_0,PAIR(_1,NIL)))) # List [1,0,1]
 
 
 
-## تمارين
+## Exercises (تمارين)
 
 ::: {.exercise title="برهان بديل لتكافؤ TM/RAM" #RAMTMalternativeex}
 لنفترض أن $SEARCH:\{0,1\}^* \rightarrow \{0,1\}^*$ هي الدالة التالية.
@@ -1352,7 +1352,7 @@ if search('110011') {
 
 
 
-## ملاحظات مرجعية { #othermodelsbibnotes }
+## Bibliographical notes { #othermodelsbibnotes } (ملاحظات مرجعية { #othermodelsbibnotes })
 
 الفصل 7 في كتاب مور وميرتنز الرائع [@MooreMertens11] يحتوي على عرض ممتاز لكثير من هذه المادة.
 .

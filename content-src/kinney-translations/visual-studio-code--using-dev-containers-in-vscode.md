@@ -2,9 +2,9 @@
 title: "إعداد حاوية تطوير (Dev Container)"
 ---
 
-بعد أن فهمنا «لماذا»، لننتقل إلى الجانب العملي ونتعلّم «كيف» نُهيّئ حاويات التطوير (Dev Containers) في Visual Studio Code.
+بعد أن فهمنا «لماذا»، لننتقل إلى الجانب العملي ونتعلّم «كيف» نُهيّئ **Dev Containers (حاويات التطوير)** في Visual Studio Code.
 
-## التثبيت والمتطلّبات المسبقة
+## Installation and Prerequisites (التثبيت والمتطلّبات المسبقة)
 
 قبل أن تبدأ رحلتك مع حاوية التطوير، تأكّد من توفّر المتطلّبات التالية:
 
@@ -14,19 +14,19 @@ title: "إعداد حاوية تطوير (Dev Container)"
 - **Docker Engine (Linux):** لتوزيعات Linux، اتبع تعليمات التثبيت الخاصة بتوزيعتك من [https://docs.docker.com/engine/install/](https://www.google.com/url?sa=E&source=gmail&q=https://docs.docker.com/engine/install/&authuser=1).
 - **التحقّق من تثبيت Docker:** بعد التثبيت، افتح الطرفية ونفّذ `docker --version` و`docker compose version`. ينبغي أن ترى الإصدارات المثبَّتة مطبوعة. تأكّد من أن Docker يعمل في الخلفية.
 
-#### ملاحظات حول إعداد Docker
+#### Configuration Notes for Docker (ملاحظات حول إعداد Docker)
 
-- **تخصيص الموارد (Docker Desktop):** تستهلك حاويات Docker موارد النظام. للحصول على أفضل أداء، وخصوصًا مع الحاويات المعقّدة، فكّر في زيادة الموارد المخصّصة لـ Docker Desktop. يمكنك ضبط المعالج والذاكرة ومساحة القرص من إعدادات Docker Desktop.
-- **مشاركة الملفات (Docker Desktop على Windows):** تأكّد من مشاركة القرص الذي يحتوي على مجلّد مشروعك مع Docker Desktop. يحدث هذا عادةً أثناء تثبيت Docker Desktop أو عبر إعداداته. يتيح ذلك للحاويات الوصول إلى ملفات مشروعك.
+- **Docker Desktop (تخصيص الموارد):** تستهلك حاويات Docker موارد النظام. للحصول على أفضل أداء، وخصوصًا مع الحاويات المعقّدة، فكّر في زيادة الموارد المخصّصة لـ Docker Desktop. يمكنك ضبط المعالج والذاكرة ومساحة القرص من إعدادات Docker Desktop.
+- **Docker Desktop on Windows (مشاركة الملفات):** تأكّد من مشاركة القرص الذي يحتوي على مجلّد مشروعك مع Docker Desktop. يحدث هذا عادةً أثناء تثبيت Docker Desktop أو عبر إعداداته. يتيح ذلك للحاويات الوصول إلى ملفات مشروعك.
 
-### إضافة Remote - Containers
+### Remote - Containers Extension (إضافة الحاويات البعيدة Remote Containers)
 
 - افتح Visual Studio Code.
 - انتقل إلى عرض الإضافات (Ctrl+Shift+X أو Cmd+Shift+X).
 - ابحث عن «Remote - Containers» من Microsoft.
 - انقر «Install» لتثبيت الإضافة.
 
-## إنشاء حاوية تطوير
+## Creating a Dev Container (إنشاء حاوية تطوير)
 
 بعد توفير المتطلّبات المسبقة، لنُنشئ أول حاوية تطوير لدينا. قلب حاويات التطوير هو ملف `devcontainer.json`. هذا الملف، الموضوع في مجلّد `.devcontainer` في جذر مشروعك، يعرّف بيئة التطوير المعبّأة داخل حاوية.
 
@@ -34,7 +34,7 @@ title: "إعداد حاوية تطوير (Dev Container)"
 2. **افتح لوحة الأوامر:** اضغط Ctrl+Shift+P (أو Cmd+Shift+P على macOS) لفتح لوحة أوامر Visual Studio Code.
 3. **ابحث عن «Dev Containers»:** اكتب «Dev Containers» واختر «Dev Containers: Add Dev Container Configuration Files…«.
 
-## اختر تعريف حاوية جاهزًا أو أنشئ من الصفر
+## Choose a Predefined Container Definition or Create from Scratch (اختر تعريف حاوية جاهزًا أو أنشئ من الصفر)
 
 - **تعريف جاهز (موصى به للمبتدئين):** يقدّم Visual Studio Code قائمة بتعريفات جاهزة لحاويات التطوير للغات والأطر الشائعة (مثل Node.js وPython و.NET وGo وJava). اختر تعريفًا يطابق حزمة تقنيات مشروعك عن قرب.
 - **الإنشاء من «حاوية فارغة»:** إن لم يناسبك أي تعريف جاهز، فاختر «From ‘Empty Container’«. سيُنشئ هذا ملف `devcontainer.json` أساسيًا يمكنك تخصيصه من الصفر.
@@ -42,7 +42,7 @@ title: "إعداد حاوية تطوير (Dev Container)"
 
 1. **خصّص `devcontainer.json` (عند الحاجة):** بعد اختيار تعريف، سيُنشئ Visual Studio Code مجلّد `.devcontainer` ويضع ملف `devcontainer.json` داخله. افتح `devcontainer.json` لمراجعة خصائصه وتخصيصها.
 
-### الخصائص الرئيسية في `devcontainer.json`
+### Key Properties of `devcontainer.json` (الخصائص الرئيسية في `devcontainer.json`)
 
 خاصية **`image`:** تحدّد هذه الخاصية **صورة Docker** التي ستُستخدم أساسًا لحاوية التطوير الخاصة بك.
 
@@ -56,7 +56,7 @@ title: "إعداد حاوية تطوير (Dev Container)"
 
 عند استخدام `dockerFile`، تحدّد هذه الخاصية الاختيارية **سياق البناء** لعملية بناء Docker. تكون افتراضيًا في المجلّد نفسه الذي يضمّ `dockerFile`. يمكنك تغييرها عند الحاجة.
 
-#### الإضافات (extensions)
+#### Extensions (الإضافات (extensions))
 
 خاصية `extensions` هي **مصفوفة من معرّفات إضافات Visual Studio Code** التي ينبغي تثبيتها تلقائيًا *داخل* حاوية التطوير عند تشغيلها.
 
@@ -69,7 +69,7 @@ title: "إعداد حاوية تطوير (Dev Container)"
 
 يضمن هذا أن يحصل كل من يستخدم حاوية التطوير على المجموعة نفسها من الإضافات. تجد معرّفات الإضافات في رابط Visual Studio Code Marketplace، أو بالنقر بالزر الأيمن على إضافة في عرض الإضافات واختيار «Copy Extension ID».
 
-#### الإعدادات (settings)
+#### Settings (الإعدادات (settings))
 
 خاصية `settings` هذه هي **كائن JSON** يتيح لك تعريف إعدادات Visual Studio Code التي ستُطبَّق *داخل* حاوية التطوير.
 
@@ -80,7 +80,7 @@ title: "إعداد حاوية تطوير (Dev Container)"
 }
 ```
 
-#### إعادة توجيه المنافذ (Port Fowarding)
+#### Port Fowarding (إعادة توجيه المنافذ (Port Fowarding))
 
 خاصية `forwardPorts` هي **مصفوفة منافذ** تريد إعادة توجيهها من الحاوية إلى جهازك المضيف.
 
@@ -88,7 +88,7 @@ title: "إعداد حاوية تطوير (Dev Container)"
 
 إن كان تطبيقك على الويب يعمل على المنفذ 3000 داخل الحاوية، فإن إعادة توجيه المنفذ 3000 تتيح لك الوصول إليه على `http://localhost:3000` في متصفّح جهازك المضيف.
 
-#### إعدادات أخرى متنوّعة
+#### Other Random Settings (إعدادات أخرى متنوّعة)
 
 **`workspaceFolder`:** يحدّد المسار *داخل الحاوية* حيث سيُركَّب مجلّد مشروعك. القيمة الافتراضية هي `/workspace`. لا تحتاج عادةً إلى تغيير هذا.
 
@@ -101,7 +101,7 @@ title: "إعداد حاوية تطوير (Dev Container)"
 
 **`remoteUser`:** يحدّد المستخدم الذي تتصل به داخل الحاوية. القيمة الافتراضية هي المستخدم المستخدَم عند بناء الصورة أو تعليمة `USER` في ملف Dockerfile. قد تحتاج إلى تغييره إن كنت بحاجة إلى سياق مستخدم محدّد.
 
-## مثال
+## An Example (مثال)
 
 ```json
 {

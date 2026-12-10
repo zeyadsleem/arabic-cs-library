@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/built-in-problem-matchers"
 ---
 
-يتضمّن Visual Studio Code عدة مطابِقات مشكلات مدمجة جاهزة، وهي مصمّمة لتحليل مخرجات الأدوات والمصرّفات الشائعة. وتشمل:
+يتضمّن Visual Studio Code عدة **problem matchers (مطابِقات مشكلات)** مدمجة جاهزة، وهي مصمّمة لتحليل مخرجات الأدوات والمصرّفات الشائعة. وتشمل:
 
 - **$tsc:** لأخطاء مصرّف TypeScript وتحذيراته.
 - **$tsc-watch:** مصمّم خصيصًا لوضع المراقبة في TypeScript.

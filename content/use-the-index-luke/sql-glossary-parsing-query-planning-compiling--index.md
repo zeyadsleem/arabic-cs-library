@@ -1,5 +1,5 @@
 ---
-title: "التحليل - تخطيط الاستعلام - الترجمة"
+title: "Parsing - Query Planning - Compiling (التحليل - تخطيط الاستعلام - الترجمة)"
 lang: ar
 source: https://use-the-index-luke.com/sql/glossary/parsing-query-planning-compiling
 ---
@@ -16,7 +16,7 @@ source: https://use-the-index-luke.com/sql/glossary/parsing-query-planning-compi
 
 ومفتاح الذاكرة المؤقتة هو أساساً سلسلة SQL الحرفية — وعادةً تجزئتها (hash). وإذا لم يوجد تطابق تام، يُشغَّل تحليل صلب. ولهذا تؤدي القيم الحرفية المضمّنة — خلافاً لوسائط الربط — إلى تحليل صلب ما لم تُستخدم قيم البحث نفسها مرة أخرى. وحتى في تلك الحالة، هناك احتمالات جيدة أن تكون خطة التنفيذ السابقة قد انتهت صلاحيتها في الذاكرة المؤقتة لأن خططاً جديدة ترد باستمرار.
 
-#### روابط
+#### Links (روابط)
 
 - [استخدام وسائط الربط لتقليل كلفة التحليل](/book/use-the-index-luke/sql-where-clause-bind-parameters/index)
 - [الملحق أ: الحصول على خطط التنفيذ وقراءتها](/book/use-the-index-luke/sql-explain-plan/index)

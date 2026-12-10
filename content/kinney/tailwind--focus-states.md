@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/focus-states"
 ---
 
-## `focus`: يظهر دائمًا
+## `focus`: always visible (`focus`: يظهر دائمًا)
 
 يُفعَّل `focus:` عند أي حدث تركيز (الفأرة، لوحة المفاتيح، برمجيًا).
 
@@ -45,7 +45,7 @@ source: "https://stevekinney.com/courses/tailwind/focus-states"
 />
 ```
 
-## `focus-visible`: كشف ذكي
+## `focus-visible`: smart detection (`focus-visible`: كشف ذكي)
 
 يُظهر التركيز فقط عند الحاجة (التنقل بلوحة المفاتيح، لا نقرات الفأرة).
 
@@ -61,7 +61,7 @@ source: "https://stevekinney.com/courses/tailwind/focus-states"
 
 تحدّد استدلالات المتصفح متى يُظهر التركيز — عادةً لمستخدمي لوحة المفاتيح فقط.
 
-## `focus-within`: تنسيق العنصر الأب
+## `focus-within`: styling the parent (`focus-within`: تنسيق العنصر الأب)
 
 ينسّق العنصر الأب عندما يكون لأي عنصر تابع تركيز.
 
@@ -86,7 +86,7 @@ source: "https://stevekinney.com/courses/tailwind/focus-states"
 
 تبرز الحاوية عندما يكون أي من الحقلين في حالة تركيز.
 
-## دعم المتصفحات
+## Browser support (دعم المتصفحات)
 
 يتمتع `focus-visible` بدعم جيد في المتصفحات الحديثة. للبدائل الاحتياطية:
 
@@ -96,7 +96,7 @@ source: "https://stevekinney.com/courses/tailwind/focus-states"
 <button class="focus:ring-2 focus-visible:ring-2">Fallback support</button>
 ```
 
-## مرجع سريع
+## Quick reference (مرجع سريع)
 
 - **`focus:`** - يظهر دائمًا (الفأرة ولوحة المفاتيح)
 - **`focus-visible:`** - كشف ذكي (لوحة المفاتيح فقط)

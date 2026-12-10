@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/testing/testing-asynchronous-errors"
 
 عند العمل مع دوال غير متزامنة ترمي أخطاء، تحتاج إلى التعامل مع الوعود (promises) والأخطاء المرفوضة. في Vitest، يمكنك اختبار معالجة الأخطاء غير المتزامنة باستخدام `async/await` أو مطابق `.rejects` للوعود.
 
-## استخدام `async/await` لاختبار الأخطاء المرفوضة
+## Using `async/await` to Test Rejected Errors (استخدام `async/await` لاختبار الأخطاء المرفوضة)
 
 ```javascript
 // Asynchronous function to be tested
@@ -27,7 +27,7 @@ describe('fetchData', () => {
 - ترمي دالة `fetchData` خطأً بشكل غير متزامن (داخل وعد مرفوض).
 - يستخدم الاختبار `await expect(fetchData()).rejects.toThrow('Network error')` للتحقق من أن الخطأ يُرمى بشكل صحيح ويطابق الرسالة المتوقعة.
 
-## استخدام `.rejects` لمعالجة الأخطاء القائمة على الوعود
+## Using `.rejects` for Promise-Based Error Handling (استخدام `.rejects` لمعالجة الأخطاء القائمة على الوعود)
 
 يوفر Vitest مطابق `.rejects` لاختبار ما إذا كان وعد ما مرفوضًا بخطأ. هذه طريقة موجزة لفحص الأخطاء غير المتزامنة دون الحاجة إلى كتل `try/catch`.
 

@@ -6,7 +6,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-auto-placement-and-implic
 
 يوفّر Tailwind CSS أدوات للتحكّم في كيفية وضع عناصر grid تلقائيًا وفي تحديد مقاسات المسارات الضمنية عندما تحتاج الشبكة إلى إنشاء صفوف أو أعمدة جديدة.
 
-## اتجاه الوضع التلقائي
+## Auto-placement direction (اتجاه الوضع التلقائي)
 
 استخدم أدوات `grid-flow-*` للتحكّم في كيفية وضع العناصر:
 
@@ -39,7 +39,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-auto-placement-and-implic
 - `grid-flow-row-dense` - تدفّق بالصفوف مع حشد كثيف
 - `grid-flow-col-dense` - تدفّق بالأعمدة مع حشد كثيف
 
-## تحديد مقاس الصفوف الضمنية
+## Sizing implicit rows (تحديد مقاس الصفوف الضمنية)
 
 تحكّم في مقاس الصفوف المنشأة تلقائيًا عبر `auto-rows-*`:
 
@@ -70,7 +70,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-auto-placement-and-implic
 - `auto-rows-fr` - نسبة متساوية من المساحة
 - `auto-rows-[200px]` - مقاس مخصّص
 
-## تحديد مقاس الأعمدة الضمنية
+## Sizing implicit columns (تحديد مقاس الأعمدة الضمنية)
 
 تحكّم في مقاس الأعمدة المنشأة تلقائيًا عبر `auto-cols-*`:
 
@@ -94,7 +94,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-auto-placement-and-implic
 - `auto-cols-fr` - نسبة متساوية من المساحة
 - `auto-cols-[minmax(200px,1fr)]` - مقاس مخصّص
 
-## مثال الحشد الكثيف
+## The dense-packing example (مثال الحشد الكثيف)
 
 *مثال الحشد الكثيف — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/442a4a84aa9ab6435fa2faa1297b1ebfee79e3877788e5cede6b8effad18cb6a.html)*
 
@@ -113,7 +113,7 @@ source: "https://stevekinney.com/courses/tailwind/grid-auto-placement-and-implic
 </div>
 ```
 
-## شبكة بطاقات متجاوبة
+## A responsive card grid (شبكة بطاقات متجاوبة)
 
 *شبكة بطاقات متجاوبة — المثال 5 — [افتح المثال](https://stevekinney.com/generated/playgrounds/c1d09ad1ab0eb6437825792e64e413a53251aee75dcbd8480ea05e953270804f.html)*
 

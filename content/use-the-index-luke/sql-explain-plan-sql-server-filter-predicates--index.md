@@ -1,5 +1,5 @@
 ---
-title: "التمييز بين مُسندات الوصول والترشيح"
+title: "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)"
 lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/sql-server/filter-predicates
 ---
@@ -41,7 +41,7 @@ SELECT count(*)
    AND id2 = @id2
 ```
 
-## في خطط التنفيذ الرسومية
+## In Graphical Execution Plans (في خطط التنفيذ الرسومية)
 
 تخفي خطة التنفيذ الرسومية معلومات المُسندات في تلميح لا يظهر إلا عند تمرير المؤشر فوق عملية `Index Seek`. مرّر المؤشر فوق رمز `Index Seek` لترى معلومات المُسندات — فعلاً، على هذه الصفحة.
 
@@ -49,11 +49,11 @@ SELECT count(*)
 
 وتقابل *Seek Predicates* في SQL Server مُسندات الوصول في Oracle — فهي تضيّق اجتياز العقد الورقية. أما مُسندات الترشيح فتُوسم ببساطة *Predicates* في خطة التنفيذ الرسومية في SQL Server.
 
-#### إن أعجبك هذا الموضوع، قد يعجبك أيضاً…
+#### If you like this page, you might also like … (إن أعجبك هذا الموضوع، قد يعجبك أيضاً…)
 
 … أن [تشترك في **القوائم البريدية**](https://winand.at/lists)، و[تحصل على **ملصقات مجانية**](https://use-the-index-luke.com/shop)، و[تشتري **كتابي**](https://sql-performance-explained.com/?utm_source=use-the-index-luke.com&utm_campaign=ap-explain-mssql-filter&utm_medium=web)، أو [تنضم إلى **دورة تدريبية**](https://winand.at/sql-training/open-online-class).
 
-## في خطط التنفيذ الجدولية
+## In Tabular Execution Plans (في خطط التنفيذ الجدولية)
 
 تحتوي خطط التنفيذ الجدولية على معلومات المُسندات في العمود نفسه الذي تظهر فيه العمليات؛ ولذلك يسهل جداً نسخ جميع المعلومات ذات الصلة ولصقها دفعة واحدة.
 
@@ -93,7 +93,7 @@ SET STATISTICS PROFILE OFF
 
 تُدخل وسمة `SEEK` مُسندات الوصول، وتشير وسمة `WHERE` إلى مُسندات الترشيح.
 
-#### نصيحة
+#### Tip (نصيحة)
 
 - يشرح قسم [«*أكبر من، وأصغر من، و`BETWEEN`*»](/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index) الفرق بين مُسندات الوصول ومُسندات ترشيح الفهرس بمثال.
 - ويبيّن [الفصل 3، «*الأداء وقابلية التوسع*»](/book/use-the-index-luke/sql-testing-scalability/index) فرق الأداء الذي تُحدثه مُسندات الوصول والترشيح.

@@ -1,5 +1,5 @@
 ---
-title: "الرياضيات المتقطعة: مقدمة مفتوحة"
+title: "Discrete MathematicsAn Open Introduction, 4th Edition (الرياضيات المتقطعة: مقدمة مفتوحة)"
 lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/frontmatter.html
 ---

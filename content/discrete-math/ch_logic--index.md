@@ -1,5 +1,5 @@
 ---
-title: "المنطق والبراهين"
+title: "1 Logic and Proofs (المنطق والبراهين)"
 lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/ch_logic.html
 ---

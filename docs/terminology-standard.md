@@ -105,6 +105,27 @@ The frozen install is the reason the script exists, not an incidental line in it
 
 While you are still building a branch, commit only the pages and generated files your own course produced, so you do not pick up another agent's half-built output. That is a mid-branch habit, not the push-time rule. At push time a full regenerate and a full commit of the generated tree is what CI expects.
 
+## The acceptance check for a heading or terminology pass
+
+CI cannot be observed on `main`: the workflow's concurrency group is per ref, so every
+push to `main` cancels the run for the previous one, and a busy day leaves nothing but
+`cancelled`. A cancelled run on `main` is not a failure and is not evidence of a failure.
+
+Use this check instead, on the exact commit you are about to merge or have just merged:
+
+```bash
+git fetch origin main && git checkout -B check-main origin/main
+npm run content
+git status --porcelain     # must print nothing: the committed artifacts match the generators
+npm run audit:content      # must pass
+```
+
+A clean tree after regenerating `main` means every committed artifact under `content/`
+and `src/lib/generated` matches what the generators produce, which is the invariant CI
+enforces with `git diff --exit-code`. If the tree is dirty, the branch that landed last
+committed stale artifacts: regenerate and commit the result in the next pull request
+rather than leaving `main` broken for everyone else.
+
 ## The glossary
 
 Every course has a glossary page, and it is a deliverable, not a by-product: the pages that settle a term are not finished until the pair is in the course's glossary file. Every term you settle goes into `content/<course>/glossary.json`, in the shape defined in [glossary-format.md](glossary-format.md), which `scripts/build-content.mjs` turns into `src/lib/generated/glossaries.json` and the site renders at `/book/<course>/glossary/`. For a generated course the file has to be emitted by that course's builder from a source file outside the generated directory, the way `scripts/build-kinney.mjs` writes `content/kinney/glossary.json` from `content-src/kinney-glossary.json`. Write it in the same pull request as the pages that settled the terms. Do not keep pairs in a PR body, in memory, or in a file of your own invention, and do not edit `src/lib/generated/glossaries.json` (generated).
@@ -139,7 +160,7 @@ These bit agents the hard way. Every course's builder probably behaves the same,
 
 ## Typos are not this pass
 
-A typo you notice while labelling goes into one defects file per course, `content/<course>/defects.md`, one line each with the page and the exact string. It gets fixed in a separate pass, not inside a terminology change: a labelling diff that also rewrites sentences cannot be reviewed.
+A typo you notice while labelling goes into one defects file per course, one line each with the page and the exact string. For an authored course the file is `content/<course>/defects.md`. For a generated course it is `content-src/<course>-defects.md`, because `scripts/build-<course>.mjs` wipes `content/<course>/` on every build: a defects file written there is deleted by the next build, and the notes it held are gone before anyone acts on them. It gets fixed in a separate pass, not inside a terminology change: a labelling diff that also rewrites sentences cannot be reviewed.
 
 ## The process
 
@@ -149,8 +170,11 @@ A typo you notice while labelling goes into one defects file per course, `conten
 4. Convert: gloss at first appearance, English elsewhere, headings both.
 5. Mark exceptions with `<!-- EXC(a): … -->`.
 6. Run `node scripts/build-content.mjs` and confirm it exits 0.
-7. Commit the page and its regenerated `src/lib/generated/sections/*.json` together. One page, or one small group of pages, per commit.
-8. Before pushing, run `bash scripts/prepush.sh` and commit what it stages.
+
+7. Run `node scripts/check-glosses.mjs <course>` (or `pnpm check:glosses <course>`). It pulls every bold gloss off the pages and looks for the English term in that page's own source text. A term the source never uses is a synonym you recalled rather than the one the source uses: fix the gloss, not the check. `--all` sweeps every course, `--file <page>` checks one page, `--json` is for wiring it into other tools. A gloss that is right but sits against a misspelled source can be excused in `scripts/gloss-allowlist.json`, one entry per page and term with the reason; excused terms are printed, and the file is not a place to tolerate a class of error. A course whose English lives outside the repo's layout can commit `content-src/<course>/source-map.json` mapping page to source path, and the checker uses it when the usual shapes find nothing. It is a reading aid, not a replacement for the reading: a hit only proves the words are somewhere on the page.
+8. Commit the page and its regenerated `src/lib/generated/sections/*.json` together. One page, or one small group of pages, per commit.
+9. Before pushing, run `bash scripts/prepush.sh` and commit what it stages.
+
 
 ## Worked example: the chapter 1 page
 

@@ -21,7 +21,7 @@ source: "https://stevekinney.com/courses/storybook/class-variance-authority"
 
 لننظر في مثال نُعيد فيه تهيئة [مكوّن الزر](https://stevekinney.com/courses/storybook/adding-variants) من قبل لاستخدام CVA.
 
-## إعادة تهيئة خاصية variant
+## Reworking the `variant` prop (إعادة تهيئة خاصية variant)
 
 أنا نادم على بعض خياراتي السابقة في التسمية، لكننا هنا. لننظر في بعض الشيفرة ونتحدث عنها.
 
@@ -81,7 +81,7 @@ export const variants = cva(
 
 من الأمور التي ستلاحظها أن هذا مجرّد كائن JavaScript. ويمكنك استخدامه مع Svelte بالسهولة نفسها التي تستخدمه بها مع React أو أي شيء آخر.
 
-## توليد الأنواع تلقائيًا
+## Generating types automatically (توليد الأنواع تلقائيًا)
 
 يمكننا أيضًا إضافة ما يلي:
 

@@ -2,7 +2,7 @@
 title: "الأزرار الثانوية والخطرة"
 ---
 
-## الزر الثانوي
+## Secondary Button (الزر الثانوي)
 
 *الزر الثانوي — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/1f15bd0d93ebfd57ec416e38319e55a12f1f322c71b471bfea64dd3cc5f2c871.html)*
 
@@ -15,7 +15,7 @@ title: "الأزرار الثانوية والخطرة"
 </button>
 ```
 
-## زر الخطر
+## Danger Button (زر الخطر)
 
 *زر الخطر — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/ae784fb3d67fdf9fecadecc6e6fb3e18034e577106147daaa2863452e6ffce2f.html)*
 

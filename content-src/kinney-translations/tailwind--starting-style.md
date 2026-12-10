@@ -2,9 +2,9 @@
 title: "بداية الأنماط (@starting-style)"
 ---
 
-يتيح مُبدّل `starting` (جديد في Tailwind 4) حركات سلسة عندما تظهر العناصر أول مرة أو تنتقل من `display: none`.
+يتيح **variant (مُبدّل)** الـ `starting` (جديد في Tailwind 4) حركات سلسة عندما تظهر العناصر أول مرة أو تنتقل من `display: none`.
 
-## المشكلة
+## The Problem (المشكلة)
 
 لا تعمل انتقالات CSS عند التصيير الأول أو عند التبديل من `display: none`، لأن المتصفح يحتاج حالتين ينتقل بينهما.
 
@@ -16,7 +16,7 @@ title: "بداية الأنماط (@starting-style)"
 }
 ```
 
-## الحل
+## The Solution (الحل)
 
 تُعرّف قاعدة CSS `@starting-style` الأنماط الأولية للتصيير الأول:
 
@@ -33,9 +33,9 @@ title: "بداية الأنماط (@starting-style)"
 }
 ```
 
-## استخدام مُبدّل `starting`
+## Using the `starting` Variant (استخدام مُبدّل `starting`)
 
-يلفّ Tailwind الأصناف المساعِدة داخل `@starting-style` تلقائيًا:
+يلفّ Tailwind utilities التنسيق داخل `@starting-style` تلقائيًا:
 
 *استخدام مُبدّل starting — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7a732a7546ca055b25a4cb861ddfa5fd502e6e531421a38cfc4407658980a7fc.html)*
 
@@ -51,9 +51,9 @@ title: "بداية الأنماط (@starting-style)"
 </div>
 ```
 
-## الأنماط الشائعة
+## Common Patterns (الأنماط الشائعة)
 
-**مربّعات الحوار (modals):**
+**modals (مربّعات الحوار):**
 
 *الأنماط الشائعة — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7fea11cce421fae0fd797cad5d7d3966ded8b14bc99203bb7df9296f06c5daa4.html)*
 
@@ -66,7 +66,7 @@ title: "بداية الأنماط (@starting-style)"
 </dialog>
 ```
 
-**إشعارات التنبيه (toasts):**
+**toasts (إشعارات التنبيه):**
 
 *الأنماط الشائعة — المثال 3 — [افتح المثال](https://stevekinney.com/generated/playgrounds/4420e2fff3d8f073d49279500119a9d65db1f9cb88ad70c4194c604d62432100.html)*
 
@@ -76,7 +76,7 @@ title: "بداية الأنماط (@starting-style)"
 </div>
 ```
 
-**القوائم المنسدلة (dropdowns):**
+**dropdowns (القوائم المنسدلة):**
 
 *الأنماط الشائعة — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/463f1809ec9bf780467b2e33c395fda67e1940f90c38f0634a1818324eba1d18.html)*
 
@@ -88,7 +88,7 @@ title: "بداية الأنماط (@starting-style)"
 </ul>
 ```
 
-## مع انتقالات العرض
+## With Display Transitions (مع انتقالات العرض)
 
 فعّل الانتقالات عند تغيّرات الخاصية `display`:
 
@@ -103,7 +103,7 @@ title: "بداية الأنماط (@starting-style)"
 
 **ملاحظة:** يتطلّب `transition-behavior: allow-discrete` (وهو مُضمَّن عندما تستخدم `transition-[display]`).
 
-## دعم المتصفحات
+## Browser Support (دعم المتصفحات)
 
 - Chrome/Edge 117+
 - Firefox 129+
@@ -111,7 +111,7 @@ title: "بداية الأنماط (@starting-style)"
 
 دائمًا قدّم بدائل احتياطية غير متحرّكة للمتصفحات غير المدعومة.
 
-## أفضل الممارسات
+## Best Practices (أفضل الممارسات)
 
 1. اجعل الحركات خفيفة وسريعة (150-300ms)
 2. استخدمه مع مُبدّلات `motion-reduce:` لإتاحة الوصول
