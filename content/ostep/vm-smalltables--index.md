@@ -1,5 +1,5 @@
 ---
-title: "Chapter 20 Paging: Smaller Tables (الفصل 20: جداول صفحات أصغر)"
+title: "Chapter 20 Paging: Smaller Tables (الفصل 20: الترقيم الصفحي: جداول أصغر)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
