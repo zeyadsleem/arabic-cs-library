@@ -6,7 +6,7 @@ lang: ar
 title: "المحاضرة 18: المزيد من دوال الأصناف في Python (More Python Class Methods)"
 ---
 
-# المحاضرة 18: المزيد من دوال الأصناف في Python (More Python Class Methods)
+# More Python class methods (المزيد من دوال الأصناف في Python)
 
 ## المصادر والنسبة والترخيص
 
@@ -17,11 +17,11 @@ title: "المحاضرة 18: المزيد من دوال الأصناف في Pyth
 - صفحة المحاضرة الرسمية على OCW: <https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-18-more-python-class-methods/>
 - الشرائح (ملف PDF): <https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec18_pdf/> — والملف المباشر: <https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_lec18.pdf>
 - ملفات الشيفرة للتمرين: <https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec18_code_py/>
-- النص الكامل (Transcript) للمحاضرة على OCW: <https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec18/>
+- **Transcript (النص الكامل)** للمحاضرة على OCW: <https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec18/>
 - رخصة CC BY-NC-SA 4.0: <https://creativecommons.org/licenses/by-nc-sa/4.0/>
 - شروط الاستخدام في MIT OCW: <https://ocw.mit.edu/terms/>
 
-**منهج الترجمة:** عنوان واحد وترجمة عربية لكل شريحة من شرائح الملف الأصلي (41 شريحة). المواضع التي يعرض فيها النص المستخرَج عمودين متجاورين (صنف ونسخة، أو `SimpleFraction` و`Fraction`) نُقلت إلى جداول. الشيفرة وعناوين وثائق الأصناف (docstrings) تُركت بالإنجليزية كما هي. الأشكال لم تُضمَّن.
+**منهج الترجمة:** عنوان واحد وترجمة عربية لكل شريحة من شرائح الملف الأصلي (41 شريحة). المواضع التي يعرض فيها النص المستخرَج عمودين متجاورين (صنف ونسخة، أو `SimpleFraction` و`Fraction`) نُقلت إلى جداول. **docstrings (الشيفرة وسلاسل التوثيق)** تُركت بالإنجليزية كما هي. الأشكال لم تُضمَّن.
 
 ## الشريحة 1: عنوان المحاضرة
 
@@ -31,17 +31,16 @@ title: "المحاضرة 18: المزيد من دوال الأصناف في Pyth
 
 ## الشريحة 2: منظوران لكتابة الشيفرة
 
-| تنفيذ الصنف (Implementing the class) | استخدام الصنف (Using the class) |
+| **Implementing the class (تنفيذ الصنف)** | **Using the class (استخدام الصنف)** |
 |---|---|
 | اكتب الشيفرة من منظور جديد كائن من نوع | استعمل كائن النوع الجديد في الشيفرة |
-| عرّف الصنف (Define the class) | أنشئ نسخًا من نوع الكائن (Create instances) |
+| **Define the class (عرّف الصنف)** | **Create instances (أنشئ نسخًا)** |
 | عرّف سمات البيانات (**ما هو** الكائن) | أجرِ عمليات عليها |
 | عرّف الدوال (**كيف تُستخدم** الكائن) | |
 | الصنف يلتزم بشكل تجريدي الخصائص والسلوكيات المشتركة | النسخ لها قيم محدّدة لسماتها |
 
-## الشريحة 3: تذكّر صنف الإحداثيّ (RECALL THE COORDINATE CLASS)
-
-- تعريف الصنف يخبر Python بالمخطّط (blueprint) لنوع `Coordinate`
+## الشريحة 3: **recall the coordinate class (تذكّر صنف الإحداثيّ)**
+- تعريف الصنف يخبر Python **blueprint (بالمخطّط)** لنوع `Coordinate`
 
 ```python
 class Coordinate(object):
@@ -58,8 +57,7 @@ class Coordinate(object):
         return (x_diff_sq + y_diff_sq)**0.5
 ```
 
-## الشريحة 4: إضافة دوال إلى صنف `Coordinate` (ADDING METHODS TO THE Coordinate CLASS)
-
+## الشريحة 4: **adding methods to the coordinate class (إضافة دوال إلى صنف `Coordinate`)**
 - الدوال هي دوال تعمل مع كائنات من هذا النوع وحدها
 
 ```python
@@ -82,11 +80,10 @@ class Coordinate(object):
         self.y = 0
 ```
 
-## الشريحة 5: إنشاء نسخ `Coordinate` (MAKING COORDINATE INSTANCES)
-
+## الشريحة 5: **making coordinate instances (إنشاء نسخ `Coordinate`)**
 - إنشاء النسخ يُنشئ كائنات `Coordinate` فعلية في الذاكرة
 - يمكن التعامل مع هذه الكائنات
-- استخدم ترميز النقطة (dot notation) لاستدعاء الدوال والوصول إلى سمات البيانات
+- استخدم **dot notation (ترميز النقطة)** لاستدعاء الدوال والوصول إلى سمات البيانات
 
 ```python
 c = Coordinate(3,4)
@@ -101,28 +98,26 @@ print(c.x, c.y)
 
 | تعريف صنف لنوع كائن | نسخة من صنف |
 |---|---|
-| اسم الصنف هو النوع (type) | النسخة كائن واحد محدّد |
+| **type (اسم الصنف هو النوع)** | النسخة كائن واحد محدّد |
 | الصنف مُعرَّف بشكل عام (generically) | قيم سمات البيانات تختلف بين النسخ |
 | استخدم `self` للإشارة إلى نسخة ما أثناء تعريف الصنف | |
 | `(self.x – self.y)**2` | `c1 = Coordinate(1,2)` / `c2 = Coordinate(3,4)` |
-| `self` مُدخَل (parameter) للدوال في تعريف الصنف | لـ `c1` و `c2` قيمتا سمات بيانات مختلفتان `c1.x` و `c2.x` لأنهما كائنان مختلفان |
+| `self` **parameter (مُدخَل)** للدوال في تعريف الصنف | لـ `c1` و `c2` قيمتا سمات بيانات مختلفتان `c1.x` و `c2.x` لأنهما كائنان مختلفان |
 | النسخة تملك بنية الصنف | |
 | الصنف يعرّف البيانات والدوال المشتركة عبر جميع النسخ | |
 
-## الشريحة 7: استخدام الأصناف لبناء أصناف أخرى (USING CLASSES TO BUILD OTHER CLASSES)
-
+## الشريحة 7: **using classes to build other classes (استخدام الأصناف لبناء أصناف أخرى)**
 - مثال: استخدم `Coordinate` لبناء `Circle` (دوائر)
 - سيستخدم تنفيذنا سمتَي بيانات
-  - كائن `Coordinate` يمثّل المركز (center)
-  - كائن `int` يمثّل نصف القطر (radius)
+  - كائن `Coordinate` يمثّل **center (المركز)**
+  - كائن `int` يمثّل **radius (نصف القطر)**
 
 ```text
 Center coordinate
 radius
 ```
 
-## الشريحة 8: صنف `Circle`: التعريف والنسخ (DEFINITION and INSTANCES)
-
+## الشريحة 8: **definition and instances (صنف `Circle`: التعريف والنسخ)**
 ```python
 class Circle(object):
     def __init__(self, center, radius):
@@ -133,9 +128,8 @@ center = Coordinate(2, 2)
 my_circle = Circle(center, 2)
 ```
 
-## الشريحة 9: جرّب بنفسك (YOU TRY IT!)
-
-- أضِف شيفرةً داخل دالة `init` تتحقّق من أنّ نوع `center` هو كائن `Coordinate` وأنّ نوع `radius` هو `int`. إن لم يكن أيٌّ منهما من هذين النوعين، فرِمْ (raise) خطأ `ValueError`.
+## الشريحة 9: **you try it (جرّب بنفسك)**
+- أضِف شيفرةً داخل دالة `init` تتحقّق من أنّ نوع `center` هو كائن `Coordinate` وأنّ نوع `radius` هو `int`. إن لم يكن أيٌّ منهما من هذين النوعين، **raise (ارفع)** خطأ `ValueError`.
 
 ```python
 def __init__(self, center, radius):
@@ -143,8 +137,7 @@ def __init__(self, center, radius):
     self.radius = radius
 ```
 
-## الشريحة 10: صنف `Circle`: التعريف والنسخ (DEFINITION and INSTANCES)
-
+## الشريحة 10: **definition and instances (صنف `Circle`: التعريف والنسخ)**
 ```python
 class Circle(object):
     def __init__(self, center, radius):
@@ -161,8 +154,7 @@ p = Coordinate(1,1)
 print(my_circle.is_inside(p))
 ```
 
-## الشريحة 11: جرّب بنفسك (YOU TRY IT!)
-
+## الشريحة 11: **you try it (جرّب بنفسك)**
 - هل الدالتان التاليتان في صنف `Circle` متكافئتان وظيفيًا؟
 
 ```python
@@ -178,19 +170,17 @@ class Circle(object):
         return self.center.distance(point) < self.radius
 ```
 
-## الشريحة 12: مثال: الكسور (EXAMPLE: FRACTIONS)
-
+## الشريحة 12: **example: fractions (مثال: الكسور)**
 - أنشئ نوعًا جديدًا يمثّل عددًا ككسر
 - التمثيل الداخلي هو عددان صحيحان
-  - البسط (numerator)
-  - المقام (denominator)
+  - **numerator (البسط)**
+  - **denominator (المقام)**
 - الواجهة، أي الدوال، أي كيفية التفاعل مع كائنات `Fraction`
   - الجمع، الطرح
-  - عكس الكسر (invert)
+  - **invert (عكس الكسر)**
 - لنكتبها معًا!
 
-## الشريحة 13: نحتاج إلى إنشاء نسخ (NEED TO CREATE INSTANCES)
-
+## الشريحة 13: **need to create instances (نحتاج إلى إنشاء نسخ)**
 ```python
 class SimpleFraction(object):
     def __init__(self, n, d):
@@ -198,8 +188,7 @@ class SimpleFraction(object):
         self.denom = d
 ```
 
-## الشريحة 14: ضرب الكسور (MULTIPLY FRACTIONS)
-
+## الشريحة 14: **multiply fractions (ضرب الكسور)**
 ```python
 class SimpleFraction(object):
     def __init__(self, n, d):
@@ -212,8 +201,7 @@ class SimpleFraction(object):
         return top/bottom
 ```
 
-## الشريحة 15: جمع الكسور (ADD FRACTIONS)
-
+## الشريحة 15: **add fractions (جمع الكسور)**
 ```python
 class SimpleFraction(object):
     def __init__(self, n, d):
@@ -227,8 +215,7 @@ class SimpleFraction(object):
         return top/bottom
 ```
 
-## الشريحة 16: لنجرّبها (LET’S TRY IT OUT)
-
+## الشريحة 16: **let’s try it out (لنجرّبها)**
 ```python
 f1 = SimpleFraction(3, 4)
 f2 = SimpleFraction(1, 4)
@@ -245,8 +232,7 @@ print(f1.times(f2))
 | `f1.plus(f2)` | `1.0` |
 | `f1.times(f2)` | `0.1875` |
 
-## الشريحة 17: جرّب بنفسك (YOU TRY IT!)
-
+## الشريحة 17: **you try it (جرّب بنفسك)**
 - أضِف دالتين تعكسان كائن الكسر وفق المواصفات التالية:
 
 ```python
@@ -277,8 +263,7 @@ print(f1.num, f1.denom)
 
 - الأولى تُعيد قيمة، والثانية تعمل على سمات البيانات داخليًا دون `return`.
 
-## الشريحة 18: لنجرّبها مع أشياء أخرى (LET’S TRY IT OUT WITH MORE THINGS)
-
+## الشريحة 18: **let’s try it out with more things (لنجرّبها مع أشياء أخرى)**
 ```python
 f1 = SimpleFraction(3, 4)
 f2 = SimpleFraction(1, 4)
@@ -299,8 +284,7 @@ print(f1 * f2)
 | `print(f1)` | `<__main__.SimpleFraction object at 0x00000234A8C41DF0>` |
 | `print(f1 * f2)` | `Error!` |
 
-## الشريحة 19: معاملات خاصة نُنفَّذها بدوال «dunder» (SPECIAL OPERATORS IMPLEMENTED WITH DUNDER METHODS)
-
+## الشريحة 19: **special operators implemented with dunder methods (معاملات خاصة نُنفَّذها بدوال «dunder»)**
 - رموز مثل `+`، `-`، `==`، `<`، `>`، `len()`، `print` وغيرها الكثير هي **ترميزات مختصرة** (shorthand notations)
 - في الكواليس، تُستبدل هذه بدالة!
 
@@ -308,7 +292,7 @@ print(f1 * f2)
 
 - يمكنك تجاوز هذه العمليات لتعمل مع صنفك
 
-## الشريحة 20: المعاملات الخاصة نُنفَّذها بدوال «dunder»
+## الشريحة 20: special operators implemented with dunder methods
 
 - عرِّفها بشرطة سفلية مزدوجة قبل الاسم و/أو بعده
 
@@ -322,16 +306,14 @@ print(f1 * f2)
 | `__lt__(self, other)` | `self < other` |
 | `__len__(self)` | `len(self)` |
 | `__str__(self)` | `print(self)` |
-| `__float__(self)` | `float(self)` أي التحويل (cast) |
+| `__float__(self)` | `float(self)` أي **cast (التحويل)** |
 | `__pow__` | `self**other` |
 | وغيرها | … |
 
-## الشريحة 21: طباعة أنواع البيانات الخاصة بنا (PRINTING OUR OWN DATA TYPES)
-
+## الشريحة 21: **printing our own data types (طباعة أنواع البيانات الخاصة بنا)**
 فاصل: كيف نتحكّم في تمثيل كائناتنا عند الطباعة؟
 
-## الشريحة 22: اطبع تمثيل الكائن (PRINT REPRESENTATION OF AN OBJECT)
-
+## الشريحة 22: **print representation of an object (اطبع تمثيل الكائن)**
 ```text
 >>> c = Coordinate(3,4)
 >>> print(c)
@@ -348,8 +330,7 @@ print(f1 * f2)
 <3,4>
 ```
 
-## الشريحة 23: عرّف دالة الطباعة الخاصة بك (DEFINING YOUR OWN PRINT METHOD)
-
+## الشريحة 23: **defining your own print method (عرّف دالة الطباعة الخاصة بك)**
 ```python
 class Coordinate(object):
     def __init__(self, xval, yval):
@@ -365,8 +346,7 @@ class Coordinate(object):
         return "<"+str(self.x)+","+str(self.y)+">"
 ```
 
-## الشريحة 24: لنسمي الأمر أن نفهم الأنواع والأصناف (WRAPPING YOUR HEAD AROUND TYPES AND CLASSES)
-
+## الشريحة 24: **wrapping your head around types and classes (لنسمي الأمر أن نفهم الأنواع والأصناف)**
 - يمكنك سؤال Python عن نوع نسخة كائن
 
 ```text
@@ -393,8 +373,7 @@ class Coordinate(object):
 True
 ```
 
-## الشريحة 25: مثال: الكسور بدوال «dunder» (EXAMPLE: FRACTIONS WITH DUNDER METHODS)
-
+## الشريحة 25: **example: fractions with dunder methods (مثال: الكسور بدوال «dunder»)**
 - أنشئ نوعًا جديدًا يمثّل عددًا ككسر
 - التمثيل الداخلي هو عددان صحيحان
   - البسط (numerator)
@@ -405,8 +384,7 @@ True
   - عكس الكسر
 - لنكتبها معًا!
 
-## الشريحة 26: إنشاء النسخ والطباعة (CREATE & PRINT INSTANCES)
-
+## الشريحة 26: **create & print instances (إنشاء النسخ والطباعة)**
 ```python
 class Fraction(object):
     def __init__(self, n, d):
@@ -417,8 +395,7 @@ class Fraction(object):
         return str(self.num) + "/" + str(self.denom)
 ```
 
-## الشريحة 27: لنجرّبها (LET’S TRY IT OUT)
-
+## الشريحة 27: **let’s try it out (لنجرّبها)**
 ```python
 f1 = Fraction(3, 4)
 f2 = Fraction(1, 4)
@@ -436,8 +413,7 @@ print(f3)
 
 حسنًا، لكنه يبدو غريبًا!
 
-## الشريحة 28: جرّب بنفسك (YOU TRY IT!)
-
+## الشريحة 28: **you try it (جرّب بنفسك)**
 - عدّل دالة `str` لتمثّل `Fraction` كبسط فقط عندما يكون المقام 1. وإلا فإنّ تمثيله هو البسط ثم `/` ثم المقام.
 
 ```python
@@ -458,12 +434,11 @@ print(b)
 # prints 3
 ```
 
-## الشريحة 29: تنفيذ المعاملات `+ - * /` و `float()` (IMPLEMENTING `+ - * /` `float()`)
+## الشريحة 29: **implementing `+ - * /` and `float()` (تنفيذ المعاملات الحسابية)**
 
 فاصل: ننتقل الآن من الطباعة إلى العمليات الحسابية على الكسور.
 
-## الشريحة 30: مقارنة بين الدالة العادية ودالة «dunder» (COMPARING METHOD vs. DUNDER METHOD)
-
+## الشريحة 30: **comparing method vs. dunder method (مقارنة بين الدالة العادية ودالة «dunder»)**
 | `SimpleFraction` | `Fraction` |
 |---|---|
 | `def times(self, oth):` | `def __mul__(self, other):` |
@@ -471,8 +446,7 @@ print(b)
 | `bottom = self.denom*oth.denom` | `bottom = self.denom*other.denom` |
 | `return top/bottom` | `return Fraction(top, bottom)` |
 
-## الشريحة 31: لنجرّبها (LETS TRY IT OUT)
-
+## الشريحة 31: **lets try it out (لنجرّبها)**
 ```python
 a = Fraction(1,4)
 b = Fraction(3,4)
@@ -486,8 +460,7 @@ print(c)
 | `print(a)` | `1/4` |
 | `print(c)` | `3/16` |
 
-## الشريحة 32: الأصناف تستطيع إخفاء التفاصيل (CLASSES CAN HIDE DETAILS)
-
+## الشريحة 32: **classes can hide details (الأصناف تستطيع إخفاء التفاصيل)**
 هذه الثلاثة متكافئة تمامًا:
 
 ```python
@@ -498,10 +471,9 @@ print(Fraction.__mul__(a, b))
 
 - كل عملية في Python تعود في النهاية إلى استدعاء دالة
 - النسخة الأولى تجعل العملية واضحة دون أن نهتمّ بالتفاصيل الداخلية!
-- **التجريد (abstraction) في العمل**
+- **abstraction (التجريد)** في العمل**
 
-## الشريحة 33: الفكرة الكبرى (BIG IDEA)
-
+## الشريحة 33: **big idea (الفكرة الكبرى)**
 - العمليات الخاصة التي كنا نستخدمها ليست سوى دوال في الكواليس.
 - أشياء مثل:
   - `print`، `len`
@@ -509,8 +481,7 @@ print(Fraction.__mul__(a, b))
   - `[]`
   - وغيرها كثير!
 
-## الشريحة 34: يمكننا الإبقاء على الخيارين بإضافة دالة للتحويل إلى `float` (CAN KEEP BOTH OPTIONS BY ADDING A METHOD TO CAST TO A float)
-
+## الشريحة 34: **can keep both options by adding a method to cast to a float (يمكننا الإبقاء على الخيارين بإضافة دالة للتحويل إلى `float`)**
 ```python
 class Fraction(object):
     def __init__(self, n, d):
@@ -531,8 +502,7 @@ print(float(c))
 | `print(c)` | `3/16` |
 | `print(float(c)) | `0.1875` |
 
-## الشريحة 35: لنجرّبها أكثر (LETS TRY IT OUT SOME MORE)
-
+## الشريحة 35: **lets try it out some more (لنجرّبها أكثر)**
 ```python
 a = Fraction(1,4)
 b = Fraction(2,3)
@@ -544,11 +514,10 @@ print(c)
 |---|---|
 | `print(c)` | `2/12` |
 
-- ليس تمامًا ما قد نتوقّعه! الكسر لم يُبسَّط (not reduced).
+- ليس تمامًا ما قد نتوقّعه! **not reduced (الكسر لم يُبسَّط)**.
 - هل يمكننا إصلاح ذلك؟
 
-## الشريحة 36: أضِف دالة (ADD A METHOD)
-
+## الشريحة 36: **add a method (أضِف دالة)**
 ```python
 class Fraction(object):
     …………
@@ -578,8 +547,7 @@ print(c.reduce())
 | `print(c)` | `2/12` |
 | `print(c.reduce())` | `1/6` |
 
-## الشريحة 37: لدينا بعض التحسينات المطلوبة (WE HAVE SOME IMPROVEMENTS TO MAKE)
-
+## الشريحة 37: **we have some improvements to make (لدينا بعض التحسينات المطلوبة)**
 نفس دالة `reduce` أعلاه، لكنّها تحتوي على ملاحظة واحدة لم تُستكمل في الشريحة:
 
 ```python
@@ -605,8 +573,7 @@ class Fraction(object):
 
 > **ملاحظة المترجم:** يظهر في الشريحة سطر مبتور `s` فوق `return self.num` في فرع `self.denom == 1`. لم يُخمَّن مضمونه، ونُصَّ على ما يظهر في النص المستخرَج فقط.
 
-## الشريحة 38: تحقّق من الأنواع، فهي مختلفة (CHECK THE TYPES, THEY’RE DIFFERENT)
-
+## الشريحة 38: **check the types, they’re different (تحقّق من الأنواع، فهي مختلفة)**
 ```python
 a = Fraction(4,1)
 b = Fraction(3,9)
@@ -622,8 +589,7 @@ c = ar * br
 | `print(ar, type(ar))` | `4 <class 'int'>` |
 | `print(br, type(br))` | `1/3 <class '__main__.Fraction'>` |
 
-## الشريحة 39: جرّب بنفسك (YOU TRY IT!)
-
+## الشريحة 39: **you try it (جرّب بنفسك)**
 - عدّل الشيفرة لتُعيد كائن `Fraction` عندما يكون المقام 1
 
 ```python
@@ -652,12 +618,11 @@ print(f1.reduce())
 # not 5
 ```
 
-## الشريحة 40: لماذا البرمجة الكينونية وتجميع البيانات بهذه الطريقة؟ (WHY OOP and BUNDLING THE DATA IN THIS WAY?)
-
-- الشيفرة منظّمة وقابلة للتقسيم إلى وحدات (modular)
+## الشريحة 40: **why oop and bundling the data in this way? (لماذا البرمجة الكينونية وتجميع البيانات بهذه الطريقة؟)**
+- الشيفرة منظّمة و**modular (قابلة للتقسيم إلى وحدات)**
 - الشيفرة سهلة الصيانة
 - من السهل البناء على الكائنات للحصول على كائنات أكثر تعقيدًا
-- **التفكيك (decomposition) والتجريد (abstraction) في العمل مع أصناف Python**
+- **decomposition (التفكيك)** والتجريد (abstraction) في العمل مع أصناف Python**
 - تجميع البيانات والسلوكيات يعني أنّك تستطيع استخدام الكائنات باتّساق
 - دوال «dunder» مُجرَّدة خلف عمليات مشتركة، لكنّها دوال في الكواليس!
 

@@ -6,11 +6,11 @@ lang: ar
 title: "الجلسة التطبيقية 7: الاستثناءات والتأكيدات، والقواميس"
 ---
 
-# الجلسة التطبيقية 7 (Recitation 7)
+# **Recitation 7 (الجلسة التطبيقية 7)**
 
 ## المصادر والنسبة والترخيص
 
-المادة الأصلية: **آنا بيل (Ana Bell)**، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
+المادة الأصلية: ****Ana Bell (آنا بيل)****، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
 
 - [صفحة الجلسة الرسمية على OCW](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_rec07_zip/).
 
@@ -22,20 +22,20 @@ title: "الجلسة التطبيقية 7: الاستثناءات والتأكي
 
 ## المحاضرة المرتبطة
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 14: القواميس (Dictionaries)](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-14-dictionaries/). ويعرض ملخّصها معالجة الاستثناءات (Exception Handling) والتأكيدات (Assertions) في المحاضرة 13، ثم القواميس (Dictionaries) في المحاضرة 14.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 14: **Dictionaries (القواميس)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-14-dictionaries/). ويعرض ملخّصها **Exception Handling (معالجة الاستثناءات)** **Assertions (والتأكيدات)** في المحاضرة 13، **Dictionaries (ثم القواميس)** في المحاضرة 14.
 
-## تذكيرات (Reminders)
+## **Reminders (تذكيرات)**
 
 6.100L، الجلسة التطبيقية 7 — 28 أكتوبر 2022.
 
 - مسابقة MQ7 الاثنين المقبل 10/31.
 - مجموعة المسائل PS3 مستحقّة الأربعاء المقبل 11/2.
 
-## المحاضرة 13: الاستثناءات والتأكيدات (Exceptions & Assertions)
+## **Exceptions & Assertions (المحاضرة 13: الاستثناءات والتأكيدات)**
 
-### معالجة الاستثناءات (Exception Handling)
+### **Exception Handling (معالجة الاستثناءات)**
 
-تحدث الاستثناءات (exceptions) عندما تكون الصياغة (syntax) صحيحة، لكنّ الشيفرة تؤدّي عملية غير مسموح بها. ويمكننا معالجتها بطرق عدّة، وفيما يلي بضع خيارات.
+**exceptions (تحدث الاستثناءات)** عندما **syntax (تكون الصياغة)** صحيحة، لكنّ الشيفرة تؤدّي عملية غير مسموح بها. ويمكننا معالجتها بطرق عدّة، وفيما يلي بضع خيارات.
 
 #### 1. `try`/`except`
 
@@ -101,16 +101,16 @@ assert <Boolean condition>
 assert <Boolean condition>, <assertion message>
 ```
 
-## المحاضرة 14: القواميس (Dictionaries)
+## **Dictionaries (المحاضرة 14: القواميس)**
 
 - مثال على قاموس: `my_dict = {'key1': 'value1', 'key2': 2}`
-- القاموس (dictionary) بنية بيانات أخرى تربط المفاتيح (keys) بالقيم (values).
-- المفاتيح (Keys):
-  - يجب أن تكون غير قابلة للتغيير (immutable).
+- **dictionary (القاموس)** بنية بيانات أخرى **keys (تربط المفاتيح)** **values (بالقيم)**.
+- **Keys (المفاتيح)**:
+  - يجب أن تكون غير **immutable (قابلة للتغيير)**.
   - يجب أن تكون فريدة.
   - الترتيب غير مضمون.
   - `my_dict.keys()` — يُعيد كلّ مفاتيح القاموس.
-- القيم (Values):
+- **Values (القيم)**:
   - لا يلزم أن تكون غير قابلة للتغيير ولا فريدة.
   - `my_dict['key1']` — يُعيد `'value1'`.
   - `my_dict['key2']` — يُعيد 2.

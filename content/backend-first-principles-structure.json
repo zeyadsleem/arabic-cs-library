@@ -875,6 +875,40 @@
           "order": 4
         }
       ]
+    },
+    {
+      "key": "webhooks",
+      "title": "Webhooks: how the server calls you",
+      "titleAr": "الويب هوكس: حين ينادي الخادم خادمك",
+      "order": 29,
+      "sourceUrl": "https://www.youtube.com/watch?v=eWM0CVReP04",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "Webhooks: حين ينادي الخادم خادمك",
+          "order": 0
+        },
+        {
+          "slug": "delivery-and-verification",
+          "title": "التسليم والرؤوس والتوقيع",
+          "order": 1
+        },
+        {
+          "slug": "idempotency-and-replay",
+          "title": "معرّفات التسليم والتكرار وإعادة الإرسال",
+          "order": 2
+        },
+        {
+          "slug": "queueing-and-failures",
+          "title": "أجب بسرعة، واعمل لاحقًا",
+          "order": 3
+        },
+        {
+          "slug": "operating-webhooks",
+          "title": "الكمون وإعادة المحاولات والرصد",
+          "order": 4
+        }
+      ]
     }
   ]
 }
