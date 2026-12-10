@@ -1,12 +1,12 @@
 ---
-title: "الانطلاق - إرساء القاعدة"
+title: "Module 3: Start - Laying the Base (الانطلاق - إرساء القاعدة)"
 lang: ar
 source: https://devopsroadmap.io/foundations/module-03
 ---
 
-# الانطلاق - إرساء القاعدة
+# Module 3: Start - Laying the Base (الانطلاق - إرساء القاعدة)
 
-## نظرة عامة على الوحدة {#module-overview}
+## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - حدّد الأهداف، ورتّب المتطلبات حسب الأولوية، واستكشف وحدات الشيفرة (modularity)، ثم انتقل إلى الاختبار وضمان الجودة.
 - نفّذ اختبارات الوحدة، واتبع أفضل ممارسات Docker، واستكشف بوابات الجودة في التكامل المستمر مع GitHub Actions.
@@ -16,13 +16,13 @@ source: https://devopsroadmap.io/foundations/module-03
 التخطيط (12.5%)، البرمجة (37.5%)، الحاويات (12.5%)، التكامل المستمر (CI) (37.5%)
 :::
 
-## 3.1 التخطيط - تحديد الأهداف والمتطلبات {#31-planning---define-goals-and-requirements}
+## 3.1 Planning - Define Goals and Requirements (التخطيط - تحديد الأهداف والمتطلبات) {#31-planning---define-goals-and-requirements}
 
-### الجمهور {#31-audience}
+### Audience (الجمهور) {#31-audience}
 
 **الجمهور المستهدف:** جميع الأدوار (بما فيها أدوار DevOps والبرمجيات وغيرها)
 
-### ما تحتاج إلى معرفته {#31-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#31-what-you-need-to-know}
 
 - الخطوة الأولى في العمل هي التخطيط، الذي يبدأ بتحديد الأهداف والمتطلبات.
 - قرّر أيّ منهجية أجايل ستستخدم. (Scrum أو Kanban أو Scrumban، إلخ). لنلتزم بـ Kanban.
@@ -30,19 +30,19 @@ source: https://devopsroadmap.io/foundations/module-03
 - تجنّب `تضخّم النطاق` (Scope Creep)! اجعله يعمل، ثم اجعله صحيحًا، ثم اجعله سريعًا!
 - لا تنسَ! أنت `مدير نفسك` (Managers of One)! وهنا أقتبس من [Signal v. Noise](https://signalvnoise.com/posts/1430-hire-managers-of-one): "مدير النفس هو شخص يضع أهدافه الخاصة وينفّذها. لا يحتاج إلى توجيه ثقيل. ولا يحتاج إلى متابعة يومية".
 
-### المصادر {#31-resources}
+### Resources (المصادر) {#31-resources}
 
 - [ما هي إدارة المشاريع بأسلوب أجايل؟ - Businessmap](https://businessmap.io/agile/project-management)
 - [أهم خمسة أسباب لتضخّم النطاق وما يمكن فعله حيالها - Project Management Institute](https://www.pmi.org/learning/library/top-five-causes-scope-creep-6675)
 - [القيادة - مديرو أنفسهم - دليل GitLab](https://handbook.gitlab.com/handbook/leadership/#managers-of-one)
 
-## 3.2 البرمجة - الوحدات وإعادة الاستخدام {#32-code---modularity-and-reusability}
+## 3.2 Code - Modularity and Reusability (البرمجة - الوحدات وإعادة الاستخدام) {#32-code---modularity-and-reusability}
 
-### الجمهور {#32-audience}
+### Audience (الجمهور) {#32-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#32-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#32-what-you-need-to-know}
 
 - تقسيم شيفرة البرمجيات إلى وحدات أصغر وقائمة بذاتها له فوائد كثيرة، منها فصل الاهتمامات (separation of concerns) والتغليف (encapsulation) والتطوير والاختبار المستقلّين.
 - لكن ينبغي أن توازن دائمًا بين الوحدات وتجنّب الهندسة المفرطة (over-engineering). فإن كانت الشيفرة صغيرة أصلًا، فلا حاجة إلى تقسيمها إلى وحدات دقيقة.
@@ -50,18 +50,18 @@ source: https://devopsroadmap.io/foundations/module-03
 - لا يهمّ أيّ لغة تستخدم، نصّ Bash أو لغة برمجة حقيقية، فطبّق المبادئ نفسها دائمًا.
 - وكمهندس DevOps، فإنّ إعادة الاستخدام مهمّة للغاية بالنسبة لك، ليس على المستوى العملي فحسب بل كطريقة تفكير أيضًا.
 
-### المصادر {#32-resources}
+### Resources (المصادر) {#32-resources}
 
 - [اتّخاذ المسار المعياري - DevOps.com](https://devops.com/taking-the-modular-route/): يتيح استخدام مقاربة معيارية (قائمة على الوحدات) في البرمجة وDevOps عمومًا تطويرًا أسرع وتحديثات أسهل واستكشافًا أبسط للأعطال.
 - [زِن Python](https://peps.python.org/pep-0020/): لدى Python بعض المبادئ التوجيهية الرائعة للمطوّرين يمكن تطبيقها على أي شيفرة.
 
-## 3.3 البرمجة - الاختبار وضمان الجودة {#33-code---testing-and-quality-assurance}
+## 3.3 Code - Testing and Quality Assurance (البرمجة - الاختبار وضمان الجودة) {#33-code---testing-and-quality-assurance}
 
-### الجمهور {#33-audience}
+### Audience (الجمهور) {#33-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#33-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#33-what-you-need-to-know}
 
 - هدف الاختبار وضمان الجودة (QA) في البرمجيات هو التأكّد من أنّ البرمجيات تلبي المتطلبات وأنها خالية من العيوب قدر الإمكان.
 - تقنيًّا، `الاختبار` (Testing) و`ضمان الجودة` (QA) شيئان مختلفان، لكنهما يُستخدمان عادةً بالتبادل.
@@ -77,18 +77,18 @@ source: https://devopsroadmap.io/foundations/module-03
   - **اختبار الأمان (Security Testing):** تحديد الثغرات والتأكّد من أنّ البرمجيات آمنة ضد التهديدات المحتملة.
 - توجد أيضًا أنواع أخرى من الاختبارات لا تتعلّق بالجودة مثل **اختبار A/B**، الذي يعرض نسختين مختلفتين من البرمجيات لتحديد أيّ نسخة تحقّق أفضل النتائج واستخدام تلك المعلومات لاتخاذ قرارات مبنية على البيانات لتحسين تجربة المستخدم وتحقيق أهداف العمل.
 
-### المصادر {#33-resources}
+### Resources (المصادر) {#33-resources}
 
 - [ضمان الجودة مقابل الاختبار - BrowserStack](https://www.browserstack.com/guide/quality-assurance-vs-testing): رغم أنهما يُستخدمان عادةً بالتبادل، فمن الجيد فهم الفرق الفعلي بينهما.
 - [استراتيجية اختبار DevOps - SmartBear](https://smartbear.com/blog/devops-testing-strategy-best-practices-tools/): مقال مفصّل عن تطوير استراتيجية اختبار DevOps، والفوائد، وأفضل الممارسات، والأدوات.
 
-## 3.4 البرمجة - كتابة اختبارات الوحدة {#34-code---writing-unit-tests}
+## 3.4 Code - Writing Unit Tests (البرمجة - كتابة اختبارات الوحدة) {#34-code---writing-unit-tests}
 
-### الجمهور {#34-audience}
+### Audience (الجمهور) {#34-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#34-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#34-what-you-need-to-know}
 
 - كما ذُكر من قبل، يركّز **اختبار الوحدة (Unit Testing)** على اختبار المكوّنات أو الوحدات أو الدوال/الطرق الفردية في الشيفرة للتأكّد من أنها تعمل بشكل صحيح بمعزل عن غيرها.
 - يُعدّ فهم اختبار الوحدة عمومًا أمرًا جوهريًّا، وكمهندس DevOps ينبغي أن تكون قادرًا على كتابة اختبارات الوحدة بلغة البرمجة الرئيسية لديك.
@@ -97,18 +97,18 @@ source: https://devopsroadmap.io/foundations/module-03
 - ينبغي أن يغطّي اختبار الوحدة معظم شيفرتك، لكنّ تغطية اختبار الوحدة بنسبة 100% غير واقعية عادةً ولا تقدّم قيمة كبيرة.
 - تذكّر دائمًا أنّ اختبار الوحدة شيفرة مساعدة تُكتب للتأكّد من أنّ الشيفرة الرئيسية تعمل كما هو متوقّع، ومن ثمّ ينبغي أن تكون شيفرة اختبار الوحدة بالغة البساطة ولا تحتوي على منطق كثير.
 
-### المصادر {#34-resources}
+### Resources (المصادر) {#34-resources}
 
 - [اختبار الوحدة: المبادئ والفوائد و6 من أفضل الممارسات السريعة - Codefresh](https://codefresh.io/learn/unit-testing/)
 - [اختبار الوحدة والبرمجة: لماذا تهمّ الشيفرة القابلة للاختبار](https://www.toptal.com/qa/how-to-write-testable-code-and-why-it-matters)
 
-## 3.5 الحاويات - أفضل ممارسات Docker {#35-containers---docker-best-practices}
+## 3.5 Containers - Docker Best Practices (الحاويات - أفضل ممارسات Docker) {#35-containers---docker-best-practices}
 
-### الجمهور {#35-audience}
+### Audience (الجمهور) {#35-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#35-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#35-what-you-need-to-know}
 
 - في الوحدة السابقة غطّينا أساسيات Docker. وفي هذه المرحلة، ينبغي أن تبدأ بتطبيق أفضل ممارسات Docker والحاويات.
 - عمومًا، وكحال كل أفضل الممارسات، لست بحاجة إلى حفظها، بل ابدأ دائمًا بأداة تساعدك على التحقّق من أفضل الممارسات الشائعة.
@@ -121,18 +121,18 @@ source: https://devopsroadmap.io/foundations/module-03
   - صورة الحاوية
   - بيئة تشغيل الحاوية
 
-### المصادر {#35-resources}
+### Resources (المصادر) {#35-resources}
 
 - [أفضل ممارسات بناء Dockerfile - Docker Docs](https://docs.docker.com/build/building/best-practices/)
 - [ورشة أفضل ممارسات Docker - Ahmed AbouZaid](https://tech.aabouzaid.com/2021/09/docker-best-practices-workshop-presentation.html)
 
-## 3.6 التكامل المستمر - مقدمة وحلول السوق {#36-continuous-integration---introduction-and-solutions-in-the-market}
+## 3.6 Continuous Integration - Introduction and Solutions in the Market (التكامل المستمر - مقدمة وحلول السوق) {#36-continuous-integration---introduction-and-solutions-in-the-market}
 
-### الجمهور {#36-audience}
+### Audience (الجمهور) {#36-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#36-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#36-what-you-need-to-know}
 
 - بعبارات بسيطة، `التكامل المستمر` (Continuous Integration) ممارسة تُدمَج فيها تغييرات الشيفرة بانتظام في مستودع مشترك، ويُشغّل كل دمج عملية بناء واختبار مؤتمتة، ما يتيح للفرق اكتشاف الأخطاء بسرعة، وضمان جودة الشيفرة، وتسهيل تكامل الميزات الجديدة.
 - توجد أنظمة تكامل مستمر (CI) مختلفة مثل Jenkins وGitHub Actions وGitLab CI وغيرها.
@@ -140,19 +140,19 @@ source: https://devopsroadmap.io/foundations/module-03
 - لكن **لا تبدأ بـ Jenkins! فلا أحد يتعلّم القيادة باستخدام دبّابة!** ابدأ بشيء أكثر مباشرة مثل GitHub Actions.
 - التكامل المستمر ممارسة حاسمة في تطوير البرمجيات الحديث لجودة شيفرة أفضل وسرعة تسليم أكبر.
 
-### المصادر {#36-resources}
+### Resources (المصادر) {#36-resources}
 
 - [أساسيات التكامل المستمر في DevOps - GitHub](https://github.com/resources/articles/devops/continuous-integration)
 - [ما هو التكامل المستمر؟ - Atlassian](https://www.atlassian.com/continuous-delivery/continuous-integration)
 - [7 مفاهيم في CI/CD يجب أن تعرفها - Codefresh](https://codefresh.io/learn/ci-cd/7-ci-cd-concepts-you-must-know/)
 
-## 3.7 التكامل المستمر - أساسيات GitHub Actions {#37-continuous-integration---github-actions-essentials}
+## 3.7 Continuous Integration - GitHub Actions Essentials (التكامل المستمر - أساسيات GitHub Actions) {#37-continuous-integration---github-actions-essentials}
 
-### الجمهور {#37-audience}
+### Audience (الجمهور) {#37-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#37-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#37-what-you-need-to-know}
 
 - كما ذُكر في القسم السابق، ابدأ بمنصّة تكامل مستمر مباشرة وتجنّب Jenkins في البداية! فـ Jenkins قوي جدًّا بحيث لا يصلح كنقطة بداية، وستجد نفسك تتعامل مع مجالات كثيرة تتعلّق بـ Jenkins نفسه أكثر ممّا تتعلّق بالتكامل المستمر كمفهوم.
 - لهذا السبب، يُعدّ GitHub Actions بداية رائعة. فهو منصّة قوية مدمجة مباشرة في GitHub، وتتيح للمهندسين أتمتة مسارات عملهم، بما يشمل بناء الشيفرة واختبارها ونشرها.
@@ -164,18 +164,18 @@ source: https://devopsroadmap.io/foundations/module-03
   - **المُشغّلات (Runners):** خوادم تشغّل مسارات العمل. ويوفّر GitHub هذه المُشغّلات لك مع بعض القيود، لكن يمكنك أيضًا استضافة المُشغّلات بنفسك لتحكّم أكبر.
 - تذكّر دائمًا أنّ الخطوات في GHA تتسلسل، وأنّ المهام متوازية افتراضيًّا لكنها قد تكون متسلسلة أيضًا بضبط الاعتماديات بين المهام. لكن كل مهمة تعمل على جهازها الخاص وتحتاج إلى خطوات إضافية لمشاركة المعلومات بينها.
 
-### المصادر {#37-resources}
+### Resources (المصادر) {#37-resources}
 
 - [بداية سريعة لـ GitHub Actions - GitHub Docs](https://docs.github.com/en/actions/quickstart)
 - [كيف تبني خطّ أنابيب CI/CD باستخدام GitHub Actions في أربع خطوات بسيطة - GitHub Blog](https://github.blog/2022-02-02-build-ci-cd-pipeline-github-actions-four-steps/)
 
-## 3.8 التكامل المستمر - خطوط الأنابيب وبوابات الجودة {#38-continuous-integration---pipelines-and-quality-gates}
+## 3.8 Continuous Integration - Pipelines and Quality Gates (التكامل المستمر - خطوط الأنابيب وبوابات الجودة) {#38-continuous-integration---pipelines-and-quality-gates}
 
-### الجمهور {#38-audience}
+### Audience (الجمهور) {#38-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#38-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#38-what-you-need-to-know}
 
 - كما ذُكر من قبل، تُنشأ خطوط أنابيب التكامل المستمر (CI) لضمان جودة شيفرتك (أي شيفرة، بما يشمل لغة برمجة أو نصًّا بسيطًا أو شيفرة بنية تحتية مثل ملفات Dockerfile أو بيانات Kubernetes الوصفية).
 - فكرة بوابات الجودة هي وجود بعض الإجراءات المفروضة للتأكّد من أنّ أي تغييرات تستوفي معايير معيّنة قبل الدمج أو الانتقال إلى الخطوات التالية.
@@ -183,16 +183,16 @@ source: https://devopsroadmap.io/foundations/module-03
 - يُوصى باستخدام منصّة التكامل المستمر مثل GitHub Actions أو Jenkins **كمُشغّل (runner) فحسب**، وهذا يعني أنّه ينبغي أن يكون ممكنًا تشغيل كل ما في خطّ أنابيب CI محليًّا أيضًا. ويستخدم كثير من الناس أدوات مثل `Make` لذلك، لكن توجد أدوات حديثة مثل [Task](https://taskfile.dev/).
 - كما ينبغي تشغيل بوابات الجودة تلك (الجوهرية والسريعة على الأقل) محليًّا حتى قبل الدفع إلى المستودع البعيد لتجنّب تنفيذ غير ضروري لخطوط أنابيب CI. ويمكن فعل ذلك عبر خطافات Git الأصلية (Git hooks) أو أداة مثل [pre-commit](https://pre-commit.com/)، وهي إطار عمل لإدارة خطافات ما قبل الالتزام (pre-commit hooks) متعدّدة اللغات وصيانتها.
 
-### المصادر {#38-resources}
+### Resources (المصادر) {#38-resources}
 
 - [أهمية بوابات الجودة في خطوط الأنابيب وكيفية تنفيذها - InfoQ](https://www.infoq.com/articles/pipeline-quality-gates/)
 
-## الاختبار {#quiz}
+## Quiz (الاختبار) {#quiz}
 
-## التطبيق العملي {#hands-on}
+## Hands-on (التطبيق العملي) {#hands-on}
 
 اتبع التعليمات في [المرحلة 3 من مشروع HiveBox](/book/devops-roadmap/projects/hivebox#phase-3).
 
-## أسئلة المقابلات {#interview-questions}
+## Interview Questions (أسئلة المقابلات) {#interview-questions}
 
 راجع أسئلة المقابلات المتعلّقة بـ [الوحدة 3](/book/devops-roadmap/interview/common-questions#module-3).

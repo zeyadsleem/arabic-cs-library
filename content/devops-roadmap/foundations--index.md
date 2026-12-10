@@ -1,9 +1,9 @@
 ---
-title: "الأساسيات"
+title: "Foundations (الأساسيات)"
 lang: ar
 source: https://devopsroadmap.io/foundations
 ---
 
-# الأساسيات
+# Foundations (الأساسيات)
 
 ابنِ أساسًا متينًا لمسيرتك المهنية في DevOps بأسلوب تكرارى وتدريجي.

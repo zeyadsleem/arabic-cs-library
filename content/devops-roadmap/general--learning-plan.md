@@ -1,10 +1,10 @@
 ---
-title: "خطّة التعلّم"
+title: "Learning Plan (خطّة التعلّم)"
 lang: ar
 source: https://devopsroadmap.io/learning-plan
 ---
 
-# خطّة التعلّم
+# Learning Plan (خطّة التعلّم)
 
 **قيد الإنجاز**
 
@@ -12,7 +12,7 @@ source: https://devopsroadmap.io/learning-plan
 
 [اشترك الآن](https://newsletter.devopsroadmap.io/subscribe)
 
-## المقاربة
+## Approach (المقاربة)
 
 تشجّعك خارطة الطريق هذه على التعلّم بالطريقة الأنسب لك. غير أنّ الخطّة قد تختلف [بحسب خلفيتك](/book/devops-roadmap/general/faq#من-الجمهور-المستهدف-لخارطة-الطريق-هذه). وبشكل عام، تستند المقاربة المقترحة إلى `التعلّم الرشيق` (Agile Learning)، وهو تعلّم تكرارى ومرن.
 
