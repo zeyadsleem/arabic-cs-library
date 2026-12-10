@@ -154,6 +154,12 @@
       "firstSection": "5.6"
     },
     {
+      "en": "buffer overflow",
+      "ar": "تجاوز المخزن المؤقت",
+      "firstPage": "vm-complete--index",
+      "firstSection": "23.2"
+    },
+    {
       "en": "cache affinity",
       "ar": "ألفة الذاكرة المخبئية",
       "firstPage": "cpu-sched-multi--index",
@@ -532,6 +538,12 @@
       "firstSection": "6.2"
     },
     {
+      "en": "large page",
+      "ar": "صفحة كبيرة",
+      "firstPage": "vm-complete--index",
+      "firstSection": "23.2"
+    },
+    {
       "en": "lazily",
       "ar": "بكسل",
       "firstPage": "cpu-intro--index",
@@ -608,6 +620,12 @@
       "ar": "وحدة إدارة الذاكرة",
       "firstPage": "vm-mechanism--index",
       "firstSection": "15"
+    },
+    {
+      "en": "memory-mapping",
+      "ar": "المقابلة إلى الذاكرة",
+      "firstPage": "vm-complete--index",
+      "firstSection": "23.2"
     },
     {
       "en": "metric",
@@ -735,6 +753,12 @@
       "ar": "صفحة",
       "firstPage": "vm-paging--index",
       "firstSection": "18.1"
+    },
+    {
+      "en": "page cache",
+      "ar": "المخزن المؤقت للصفحات",
+      "firstPage": "vm-complete--index",
+      "firstSection": "23.2"
     },
     {
       "en": "page directory",
