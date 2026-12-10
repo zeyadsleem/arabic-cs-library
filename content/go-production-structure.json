@@ -1,0 +1,196 @@
+{
+  "chapters": [
+    {
+      "key": "go",
+      "title": "Production grade Go from scratch",
+      "titleAr": "برمجة Go الاحترافية من الصفر",
+      "sections": [
+        {
+          "slug": "introduction",
+          "title": "مقدمة السلسلة ومنهج التعلّم",
+          "order": 0
+        },
+        {
+          "slug": "why-go",
+          "title": "لماذا Go؟",
+          "order": 1
+        },
+        {
+          "slug": "documentation",
+          "title": "التوثيق الرسمي: كيف تقرأه",
+          "order": 2
+        },
+        {
+          "slug": "learning-roadmap",
+          "title": "خريطة التعلّم ودراسة الشيفرة",
+          "order": 3
+        },
+        {
+          "slug": "priorities",
+          "title": "الأولويات قبل أن تكتب سطرًا",
+          "order": 4
+        },
+        {
+          "slug": "module-and-main",
+          "title": "ملف go.mod وملف main.go",
+          "order": 5
+        },
+        {
+          "slug": "build-packages-functions",
+          "title": "البناء والحزم والدوال",
+          "order": 6
+        },
+        {
+          "slug": "variables",
+          "title": "المتغيّرات",
+          "order": 7
+        },
+        {
+          "slug": "control-flow",
+          "title": "الحلقات والشروط والمفاتيح",
+          "order": 8
+        },
+        {
+          "slug": "defer-and-reference-types",
+          "title": "defer والأنواع المرجعية",
+          "order": 9
+        },
+        {
+          "slug": "structs-and-arrays",
+          "title": "البنى والمصفوفات",
+          "order": 10
+        },
+        {
+          "slug": "slices-and-append",
+          "title": "القطاعات ودالة append",
+          "order": 11
+        },
+        {
+          "slug": "range-and-maps",
+          "title": "المرور على القطاعات والقوائم",
+          "order": 12
+        },
+        {
+          "slug": "closures-and-methods",
+          "title": "الدوال المجهولة والإغلاقات والطرائق",
+          "order": 13
+        },
+        {
+          "slug": "interfaces",
+          "title": "الواجهات",
+          "order": 14
+        },
+        {
+          "slug": "generics",
+          "title": "الأجناس (Generics)",
+          "order": 15
+        },
+        {
+          "slug": "concurrency",
+          "title": "التزامن",
+          "order": 16
+        },
+        {
+          "slug": "spec-introduction",
+          "title": "المواصفة: المدخل والتصريحات",
+          "order": 17
+        },
+        {
+          "slug": "spec-type-system",
+          "title": "النظام النوعي والأجناس",
+          "order": 18
+        },
+        {
+          "slug": "spec-types-and-channels",
+          "title": "تطابق الأنواع والقنوات",
+          "order": 19
+        },
+        {
+          "slug": "spec-scope",
+          "title": "النطاق والمعرّفات والتصريحات",
+          "order": 20
+        },
+        {
+          "slug": "spec-expressions",
+          "title": "التعبيرات والجمل",
+          "order": 21
+        },
+        {
+          "slug": "effective-philosophy",
+          "title": "فلسفة Go وتنسيقها وأسماؤها",
+          "order": 22
+        },
+        {
+          "slug": "effective-control-flow",
+          "title": "بنى التحكّم في Go الفعّالة",
+          "order": 23
+        },
+        {
+          "slug": "effective-functions",
+          "title": "الدوال والتخصيص",
+          "order": 24
+        },
+        {
+          "slug": "effective-methods-concurrency",
+          "title": "التهيئة والطرائق والتزامن",
+          "order": 25
+        },
+        {
+          "slug": "openapi",
+          "title": "OpenAPI وتوليد التوثيق",
+          "order": 26
+        },
+        {
+          "slug": "interfaces-and-concurrency",
+          "title": "الواجهات والتزامن: متى تحتاجهما فعلًا",
+          "order": 27
+        },
+        {
+          "slug": "stdlib-and-di",
+          "title": "المكتبة القياسية وحقن الاعتماديات",
+          "order": 28
+        },
+        {
+          "slug": "errors-and-structure",
+          "title": "معالجة الأخطاء وبنية المشروع",
+          "order": 29
+        },
+        {
+          "slug": "orms-vs-sql",
+          "title": "ORM أم SQL مباشر",
+          "order": 30
+        },
+        {
+          "slug": "boilerplate-overview",
+          "title": "مشروع القالب: الخطة والحزم",
+          "order": 31
+        },
+        {
+          "slug": "project-setup",
+          "title": "إعداد المستودع وبنية المجلدات",
+          "order": 32
+        },
+        {
+          "slug": "database-and-errors",
+          "title": "الإعدادات وقاعدة البيانات والتسجيل",
+          "order": 33
+        },
+        {
+          "slug": "tracing-jobs-email",
+          "title": "التتبّع والاتصال بقاعدة البيانات والترحيلات",
+          "order": 34
+        },
+        {
+          "slug": "server-handlers",
+          "title": "بنية الخادم والوسائط والمسارات",
+          "order": 35
+        },
+        {
+          "slug": "main-assembly",
+          "title": "المعالج الأساسي والتركيب النهائي",
+          "order": 36
+        }
+      ]
+    }
+  ]
+}

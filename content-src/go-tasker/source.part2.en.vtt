@@ -1,0 +1,2119 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:09.000
+In this series, we are building a production grade task management application. And in the previous video, we finished with our database migrations
+
+00:00:09.000 --> 00:00:17.000
+and our models to map our database tables to our go data structures and also all the DTOs basically data
+
+00:00:17.000 --> 00:00:26.000
+transfer objects. all the data that we are going to receive from the client and our outputs. All the data type that we are going to send the client to. And
+
+00:00:26.000 --> 00:00:34.000
+with that we can move on to our repository methods which is basically going to deal with writing our database
+
+00:00:34.000 --> 00:00:40.000
+queries. After that we can move on to our service layer which will integrate different different repository methods
+
+00:00:40.000 --> 00:00:48.000
+to perform some business logic and in the end we'll finish our handler logic which is going to deal with all the HTTP
+
+00:00:48.000 --> 00:00:56.000
+semantics and after that we'll move on to our routes defining all the endpoints for our handlers and with that we'll be
+
+00:00:56.000 --> 00:01:03.000
+done with our to-do module from the backend side and we'll also define all the zord schemas and the open API
+
+00:01:03.000 --> 00:01:10.000
+contracts so so that we can test our APIs in a interactive API testing platform which is scalar. All right. So
+
+00:01:10.000 --> 00:01:19.000
+let's get started with the repository methods. The first thing I'll go inside the repository folder and create a new
+
+00:01:19.000 --> 00:01:30.000
+file called todo. And this will be our to-do repository. And this is what the structure of each time we define a new repository module is going to be.
+
+00:01:30.000 --> 00:01:38.000
+Obviously the first thing that we need to do is define the package name which is going to be repository because that's the name of our folder. After that we
+
+00:01:38.000 --> 00:01:46.000
+need to define a new strct for our to-do repository. This is going to be repository is going to be a str and
+
+00:01:46.000 --> 00:01:57.000
+inside that we'll embed our server instance and inside our server since we are keeping all our database connections our logger our job service our config.
+
+00:01:57.000 --> 00:02:05.000
+So embedding server inside to-do repository is going to give us access to all that so that we don't have to do any
+
+00:02:05.000 --> 00:02:14.000
+kind of global import anything like that and this will be a pointer to server dots server and after this we'll need a
+
+00:02:14.000 --> 00:02:21.000
+initialization method we'll call that new to-do repos and this is going to take an instance of
+
+00:02:21.000 --> 00:02:29.000
+our server since we are following the dependency injection pattern server and it is going to return an instance of
+
+00:02:29.000 --> 00:02:37.000
+to-do repository. This is going to be a function and after this we'll just return an initialized to-do repository
+
+00:02:37.000 --> 00:02:45.000
+which is going to take the server that is passed on and it is going to embed that and return a new strct. This is how
+
+00:02:45.000 --> 00:02:54.000
+we are going to start with every time we begin with a new repository module. And after we do this, we have to go to our
+
+00:02:54.000 --> 00:03:03.000
+repository strct which is going to contain all our repositories so that that can be passed around to different different modules like services. So here
+
+00:03:03.000 --> 00:03:12.000
+we'll write to-do and this will contain an instance of our to-do repository and of course to initialize all the repositories we have to pass them one by
+
+00:03:12.000 --> 00:03:19.000
+one. So what to do? We'll take the new function which is new to repository and we'll pass the instance of the server
+
+00:03:19.000 --> 00:03:27.000
+which is s in this case right it add a comma and now using this repository strct we can pass around our
+
+00:03:27.000 --> 00:03:36.000
+repositories into multiple modules now coming back to our to-do repository the first function that we're going to start with is create a to-do uh that is our
+
+00:03:36.000 --> 00:03:44.000
+first endpoint if we go to the dto here the first one is create to-do payload and this is the data that we are expecting and And that's the first
+
+00:03:44.000 --> 00:03:53.000
+method that we'll create for our repository. And this is what the function signature is going to look like. This is a receiver method on top
+
+00:03:53.000 --> 00:04:01.000
+of our to-do repository strct. And in the first parameter, we are taking a context. So that from the parent
+
+00:04:01.000 --> 00:04:08.000
+wherever we initialize a new context which in this case comes from our echo instance. Since we are using the echo
+
+00:04:08.000 --> 00:04:16.000
+framework, echo gives us a new context every time a new request comes in. So we'll be passing around that context
+
+00:04:16.000 --> 00:04:25.000
+from handler to service to repositories to our database queries so that if a request is cancelled midway then we can
+
+00:04:25.000 --> 00:04:33.000
+also cancel our database queries and we don't waste any of our computing resources. So you'll see in most of our
+
+00:04:33.000 --> 00:04:40.000
+repository methods the first parameter is going to be a context. Then we are taking the user ID. Now the user ID
+
+00:04:40.000 --> 00:04:49.000
+comes from the token that the front end is going to pass. We are using clerk for our authentication. So from that token
+
+00:04:49.000 --> 00:04:58.000
+our backend authentication middleware which is here o middleware. If you check here, we are trying to parse our token
+
+00:04:58.000 --> 00:05:05.000
+and do some authentication checks. And finally, if everything is successful, we are embedding the value of the user ID
+
+00:05:05.000 --> 00:05:13.000
+inside our context. We are also embedding the user role and the permissions. Now going back in our service layer we are going to extract
+
+00:05:13.000 --> 00:05:20.000
+the user ID from the context and we are going to pass that into our repository method so that when we create a new
+
+00:05:20.000 --> 00:05:27.000
+to-do we can pass which is the user who created this particular to-do instead of depending on the front end to pass the
+
+00:05:27.000 --> 00:05:37.000
+ID of the user which is not a good pattern for security right anyone can pass any other user's ID and that to-do
+
+00:05:37.000 --> 00:05:45.000
+will be assigned to that user so that's the reason We are going to extract our user ID from the O token instead of
+
+00:05:45.000 --> 00:05:53.000
+depending on the client to pass the ID of the user. And in the last parameter, we are taking the payload instance which
+
+00:05:53.000 --> 00:06:01.000
+is the instance of the DTO that we created in the last video. And this is the type of that we have title, description, priority, due date, parent
+
+00:06:01.000 --> 00:06:10.000
+to-do, ID, category, and metadata. And in return, we are returning an instance of the to-do, a pointer to that. and an
+
+00:06:10.000 --> 00:06:15.000
+optional error. If any error occurs in the first one, we'll be returning nil.
+
+00:06:15.000 --> 00:06:24.000
+And in the error, we'll be returning a value of an error. But if there are no errors, then we'll be returning an instance of the to-do. And the error
+
+00:06:24.000 --> 00:06:33.000
+will be nil. Now that we have our function signature, we can jump into writing the database query. And this is what the database query is going to look
+
+00:06:33.000 --> 00:06:43.000
+like. Uh this is a very simple SQL statement. If you're not familiar with SQL then you should go ahead and brush up on your knowledge a little bit. We're not doing too much of advanced stuff.
+
+00:06:43.000 --> 00:06:51.000
+But these are the basic SQL statements which you should be familiar with if you are going to work with back ends. Now there's a basic insert statement. We are
+
+00:06:51.000 --> 00:06:59.000
+saying insert into this to-dos table and we are trying to insert these PH user ID, title, description, priority, due
+
+00:06:59.000 --> 00:07:07.000
+date, parent ID, category ID and metadata. Basically all the data that we are expecting from our DT we're inserting into a new row in our to-dos
+
+00:07:07.000 --> 00:07:16.000
+table and then in our values we are adding all these named parameters. Now posgress uh if you are working with any
+
+00:07:16.000 --> 00:07:22.000
+of the posgress driver then most of the drivers provide this feature called positional parameters and it is
+
+00:07:22.000 --> 00:07:30.000
+advisable that whenever you are constructing a dynamic query the way that we are constructing here right this
+
+00:07:30.000 --> 00:07:37.000
+is a dynamic query because we don't know the value of the user ID at this point we are just including a placeholder here
+
+00:07:37.000 --> 00:07:46.000
+and we'll take the value of the user ID from here And we'll insert that into this statement where before executing.
+
+00:07:46.000 --> 00:07:55.000
+And if you wanted what we could have done, we could have also made this as a string template. And we could have
+
+00:07:55.000 --> 00:08:02.000
+string concatenated all these values which is a very big security threat. If you are familiar with this thread called
+
+00:08:02.000 --> 00:08:11.000
+SQL injection, then string concatenation while or before executing your database queries is one of the biggest reasons
+
+00:08:11.000 --> 00:08:19.000
+for SQL injection attacks. So never do that. Always try to use positional parameters. Now the driver that we are
+
+00:08:19.000 --> 00:08:28.000
+using which is it offers both kinds of parameters. One is positional parameters and the second one is uh named parameters. with positional parameters.
+
+00:08:28.000 --> 00:08:36.000
+What you have to do? You have to write these like this. Dollar one, then dollar two, then dollar three. And then you
+
+00:08:36.000 --> 00:08:44.000
+have to pass all the values of the parameters in that order, which in my opinion is a little verbose and a little
+
+00:08:44.000 --> 00:08:51.000
+errorprone if you got the sequence wrong. I like the name parameters more because it is pretty clear what are the
+
+00:08:51.000 --> 00:08:58.000
+parameters that we are expecting and the order does not really matter and the way we pass the values that is also more
+
+00:08:58.000 --> 00:09:06.000
+intuitive than passing in a particular order right and this is our final SQL statement. Now that we have our
+
+00:09:06.000 --> 00:09:14.000
+statement, we have to do a little check which is if the user has not passed the priority because if you check our data
+
+00:09:14.000 --> 00:09:22.000
+type the DTO the priority is an optional field. So if the user has not passed the value of the priority we want to set a
+
+00:09:22.000 --> 00:09:30.000
+default value for that. We could have set it in our DTO also but we can set it here also. For that what we are doing we are creating a new variable with the
+
+00:09:30.000 --> 00:09:38.000
+value of priority medium. this particular string medium. But since we are following this enum pattern, it's a
+
+00:09:38.000 --> 00:09:46.000
+good practice to use those enums instead of the hard-coded strings. So that in the future if you want to change the
+
+00:09:46.000 --> 00:09:54.000
+value of a particular string then you can change in one place and it will be reflected everywhere. We create a new variable with the value priority medium.
+
+00:09:54.000 --> 00:10:02.000
+If the user has passed a value of priority then we assign that to priority otherwise our default value is the
+
+00:10:02.000 --> 00:10:11.000
+priority medium. Now here you can see that since we have used pointer types for optional fields in our DTO here we
+
+00:10:11.000 --> 00:10:19.000
+can check safely that whether the user has passed a particular value for this field or not. We don't have to worry
+
+00:10:19.000 --> 00:10:28.000
+about the zero values of the fields of the strct. Now that we have all the values for all our parameters, we can
+
+00:10:28.000 --> 00:10:36.000
+finally execute this query. And this is how we execute using pgx. We call this function called query. Now where does it
+
+00:10:36.000 --> 00:10:40.000
+come from? Inside our repository instance, we have embedded our server.
+
+00:10:40.000 --> 00:10:48.000
+If you check here, we have embedded our server. And server in turn contains a lot of other services. And one of those
+
+00:10:48.000 --> 00:10:58.000
+is the DB service. And that's what we are doing here. We are trying to access the server instance from our repository instance, our to-do repository instance.
+
+00:10:58.000 --> 00:11:05.000
+From there we are taking out the DB instance. Inside DB we also have a pool instance which is the connection pool
+
+00:11:05.000 --> 00:11:12.000
+that we are using. And finally we are calling this particular function called query. And this takes a couple of
+
+00:11:12.000 --> 00:11:18.000
+arguments. The first one is of course the context that we got from our parent.
+
+00:11:18.000 --> 00:11:25.000
+Second, the statement uh that statement that we built here, the insert statement and finally all the arguments that we
+
+00:11:25.000 --> 00:11:34.000
+want to pass into our query which basically means that the value of all these parameters we are saying that these are the placeholders that we are
+
+00:11:34.000 --> 00:11:41.000
+declaring. But when we execute our database query, we are saying to our driver that we will provide the values
+
+00:11:41.000 --> 00:11:49.000
+of all these parameters. And that's exactly what we are doing here. And one thing to keep in mind is this structure and this structure has to match. You
+
+00:11:49.000 --> 00:11:57.000
+cannot do snake case here and do camel case here because this is a named parameter. So the name has to match.
+
+00:11:57.000 --> 00:12:05.000
+Same way for title, description, priority, all of the parameters that we had declared above, we have passed the value for those. Most of them are coming
+
+00:12:05.000 --> 00:12:16.000
+from our payload. The payload that the user has passed. But priority we built here to handle a default case and user ID is coming from our service layer.
+
+00:12:16.000 --> 00:12:24.000
+Right? This is all the data that we need to create our to-do and we are executing at this line. After execution we get
+
+00:12:24.000 --> 00:12:32.000
+potentially two values. One is the result of this query. All the rows that were returned after the query was
+
+00:12:32.000 --> 00:12:41.000
+executed. Since we are doing return star, this means that after a new row is added into our table, return us the new
+
+00:12:41.000 --> 00:12:50.000
+row so that we can send the values of that new row to our client. So this new row entry will be stored inside rows and
+
+00:12:50.000 --> 00:12:59.000
+the error if there was any kind of error while we are executing this insert statement then this rows will ignore and
+
+00:12:59.000 --> 00:13:08.000
+we'll check what is the error and we'll handle accordingly and we'll return from that point. So that's exactly what we are going to do in the next line. In the
+
+00:13:08.000 --> 00:13:15.000
+next line we are checking that if the error is not nil if there is some issue while we are executing this particular
+
+00:13:15.000 --> 00:13:23.000
+database query then we want to return from this point and what we are returning for the to-do instance we are returning nil because of course the
+
+00:13:23.000 --> 00:13:30.000
+database query was errored out so we don't have an entry for the newly created row and in the error you are
+
+00:13:30.000 --> 00:13:37.000
+wrapping the original error that we got from here using fmt error f and using
+
+00:13:37.000 --> 00:13:46.000
+the percentage w value. We can embed an original error inside the wrapped error and we are providing a uh user friendly
+
+00:13:46.000 --> 00:13:54.000
+message that fail to execute create to-do query for user ID this and title this and passing the value of user ID and title and finally the original error
+
+00:13:54.000 --> 00:14:02.000
+right this is the pattern that we use for wrapping an original error and returning a wrapped error to our caller basically the parent who called this
+
+00:14:02.000 --> 00:14:10.000
+repository method if the error is nil which means that our database query was successful then We go ahead and des
+
+00:14:10.000 --> 00:14:18.000
+serialize the newly created row into a gostruct so that we can return that to our client. And at this point if you are
+
+00:14:18.000 --> 00:14:27.000
+already familiar with how to perform database queries etc in go if you have already worked with the back end in go there is an existing pattern which is
+
+00:14:27.000 --> 00:14:36.000
+basically you do something like defer rows dot close and after that you go through rows next and you loop through
+
+00:14:36.000 --> 00:14:43.000
+all the rows and you derize whatever value you're getting into your own strct by initializing the strct yourself.
+
+00:14:43.000 --> 00:14:51.000
+There's a lot of verbose code with that workflow but we are using PGX and PGX provides some nice primitives nice
+
+00:14:51.000 --> 00:14:58.000
+workflows so that we can get rid of most of the boiler plate code that comes with database queries while working with go.
+
+00:14:58.000 --> 00:15:04.000
+We can perform all those workflows with one line which is this. And this is the important function here which is collect
+
+00:15:04.000 --> 00:15:13.000
+one row and this is provided to us by PGX. And what this function does it automatically closes our rows. So we
+
+00:15:13.000 --> 00:15:21.000
+don't have to manually do defer rows.close. And then it takes our strct whatever strct where we want to des
+
+00:15:21.000 --> 00:15:31.000
+serialize our newly created row into and it passes that into this generic type which is row to struck by name and it also takes our rows the return results.
+
+00:15:31.000 --> 00:15:39.000
+And finally it returns us a newly created strct with the d serialized value of all the rows that were
+
+00:15:39.000 --> 00:15:45.000
+returned. And but in this case since we are only expecting one row that's why we have used the function collect one row.
+
+00:15:45.000 --> 00:15:52.000
+There is also a function called collect rows that we'll use when we are dealing with array values when we are expecting
+
+00:15:52.000 --> 00:16:00.000
+multiple rows. Right? Finally if you hover over this we have a to-do strct which is something that we want to
+
+00:16:00.000 --> 00:16:08.000
+return to our client. But again at this point also we can get an error. So we have to handle that also. In the next
+
+00:16:08.000 --> 00:16:17.000
+line we do if error is not nil then we return an empty instance of todo.do which is basically nil and a wrap error
+
+00:16:17.000 --> 00:16:24.000
+and we are saying that fail to collect row from table todos for user ID this and title this and we wrap the original
+
+00:16:24.000 --> 00:16:33.000
+error. Finally, if there are no errors and we have our to-do item, then we just return the pointer to do item and for
+
+00:16:33.000 --> 00:16:40.000
+error, we return null. Since we have declared in the signature that we are returning the pointer, that's why we have to return the address of the newly
+
+00:16:40.000 --> 00:16:46.000
+created to-do strct. And that is our whole create doodoo repository method.
+
+00:16:46.000 --> 00:16:55.000
+Moving on to our next method which is going to be get to-do by id. And this is for when a user wants to fetch all the
+
+00:16:55.000 --> 00:17:02.000
+details of a single to-do. They can pass the ID of that to-do in the path parameter and they can fetch the details
+
+00:17:02.000 --> 00:17:09.000
+using this particular API. But for this API, we cannot just send them the value
+
+00:17:09.000 --> 00:17:19.000
+of the to-do in this format which is the to-do strruct. And if we go inside to-door, it has all the fields. But when
+
+00:17:19.000 --> 00:17:27.000
+a user wants to fetch all the details of a particular to-do, they also want extra information like what is the actual
+
+00:17:27.000 --> 00:17:35.000
+category of that particular to-do. Now here if you notice we are storing the ID of the category. But if we just send the
+
+00:17:35.000 --> 00:17:42.000
+ID of the category while we are sending the information of the to-do then there is no way for the client to show to the user that what is the name of the
+
+00:17:42.000 --> 00:17:51.000
+category or what is the color of the category when it was created. all that information which is stored in the categories table for this particular
+
+00:17:51.000 --> 00:17:59.000
+category ID primary key. So when we send the information of a to-do the complete information we have to take into account
+
+00:17:59.000 --> 00:18:07.000
+that what are the extra pieces of information that a client might need for this particular to-do. That's why we
+
+00:18:07.000 --> 00:18:15.000
+have to define a new strct which is going to embed the existing to-do strct but it is going to add some extra fields
+
+00:18:15.000 --> 00:18:19.000
+for sending those extra pieces of information. So let's do that first.
+
+00:18:19.000 --> 00:18:26.000
+We'll do type and we'll name it as populated related and this is going to be strruct and the first thing we do we
+
+00:18:26.000 --> 00:18:35.000
+embed the existing to-do strct so that we have all these fields and we'll add more on top of this existing ones. The
+
+00:18:35.000 --> 00:18:42.000
+first thing as I said is going to be the category information and this is going to be a pointer to our existing category
+
+00:18:42.000 --> 00:18:51.000
+model is category dotcategory and we'll also need the str tags for this for example sending the serialized value to
+
+00:18:51.000 --> 00:18:59.000
+our front end and reading data from our database that's why we add these tags after category we also need to send if
+
+00:18:59.000 --> 00:19:07.000
+we have a to-do and it has a couple of child to-dos or subto-dos whatever that you're calling in your client. Then for
+
+00:19:07.000 --> 00:19:15.000
+a particular to-do, we also want to send an array of all the subtoddus for that particular parent to do. And that's the
+
+00:19:15.000 --> 00:19:22.000
+next thing that we are going to add here is going to be children. And inside children, we are passing the type as the
+
+00:19:22.000 --> 00:19:29.000
+slice of to-dos. We don't have to populate the subtoddus. The parent to-do populated one is enough. So for the
+
+00:19:29.000 --> 00:19:38.000
+child to-dos, we are sending the unit value of the to-do without any information. And similarly all the strs we also need to send all the comments
+
+00:19:38.000 --> 00:19:45.000
+that are created for that particular to-do. And this is how we do that. We pass a slice of the model comment
+
+00:19:45.000 --> 00:19:52.000
+comment. And later on when we have created our attachments module we'll come back and we'll add attachments
+
+00:19:52.000 --> 00:20:00.000
+here. But for now we can leave it and go back to our repository method and finish implementing that. So that type error is
+
+00:20:00.000 --> 00:20:08.000
+gone. Now we can implement get to-do by id database method. Now this query is going to look a little complicated. So
+
+00:20:08.000 --> 00:20:16.000
+just bear with me. I'll explain every single line and this is the final database query that we are going to need. So let's go through this query and
+
+00:20:16.000 --> 00:20:27.000
+understand what's exactly we are doing here. So we can start from here. So which is a more intuitive starting point as compared to the select statement.
+
+00:20:27.000 --> 00:20:36.000
+Right? The first thing we're doing from to-dos table. So we are executing a select statement and the table that you
+
+00:20:36.000 --> 00:20:43.000
+want to extract rows from is from to-dos. So that's where we start. From the table to-dos, we are giving it an
+
+00:20:43.000 --> 00:20:52.000
+alias so that when we are doing join operations, we don't have to repeatedly write to-dos again and again. We can just write t. And we are joining the
+
+00:20:52.000 --> 00:20:59.000
+table to-dos and we are performing a left join with the table to-do categories. And the condition is inside
+
+00:20:59.000 --> 00:21:08.000
+the table to-do categories the id of that should match with the category ID of our to-dos table. So basically we are
+
+00:21:08.000 --> 00:21:17.000
+performing a left join with our categories table so that for a particular to-do we can fetch what is the corresponding category information
+
+00:21:17.000 --> 00:21:26.000
+for that to-do and the condition is obviously inside our to-dos table we have a field called category ID and we are using that ID as a condition for our
+
+00:21:26.000 --> 00:21:34.000
+join so that we can fetch that information from the categories table right and again uh we are also adding a condition that the user ID should also
+
+00:21:34.000 --> 00:21:45.000
+match so that one user cannot fetch the information of another user. Similarly, after this join, we are whatever result that we get from this particular join.
+
+00:21:45.000 --> 00:21:52.000
+Again, we are performing another left join with the to-dos table. Now, this is a self join because for a single to-do,
+
+00:21:52.000 --> 00:22:01.000
+if it is a parent to-do, then we want to fetch all the child to-dos of that to-do. And for that, we have to perform a self join. And again, we have the same
+
+00:22:01.000 --> 00:22:10.000
+condition inside our uh to-dos table. We have a field called parent to-do id and using that we can fetch all the child todos from the same table. Again the
+
+00:22:10.000 --> 00:22:18.000
+same user ID check that we have for safety reasons. Third we are again joining with the comments table so that
+
+00:22:18.000 --> 00:22:27.000
+for a single to-do we can fetch all the comments related to that. All of them pretty much follow the same pattern. So nothing to explain here. And at last we
+
+00:22:27.000 --> 00:22:34.000
+have this uh to-do attachments join also. But we'll come back to this after we have our to-do attachments table. For
+
+00:22:34.000 --> 00:22:40.000
+now we have not created it. We are just finishing our basic modules. So we can just go ahead and remove this. Right?
+
+00:22:40.000 --> 00:22:48.000
+That is our prompt statement. And then comes our where part in our SQL query where we are saying that the t dot id
+
+00:22:48.000 --> 00:22:57.000
+basically the to-do that we are interested in the to-do that we want to fetch the information for is placed in this id named parameter that we are
+
+00:22:57.000 --> 00:23:05.000
+going to pass when we finally execute this database query and also again another safety check for our user and
+
+00:23:05.000 --> 00:23:14.000
+finally we are grouping by t dot id and c do ID basically uh todos do id and categories do id. If you don't do this,
+
+00:23:14.000 --> 00:23:22.000
+we'll get an error that in the select statement you are performing some agreed operations. So group by statement has to contain these two fields. Now that we
+
+00:23:22.000 --> 00:23:30.000
+have the bottom part clear, let's go to our select statement so that we understand what is the type of data that we are fetching from all these tables
+
+00:23:30.000 --> 00:23:37.000
+after performing all the joins. Now the first thing is t dot star. So from our to-dos table we want to fetch all the
+
+00:23:37.000 --> 00:23:48.000
+fields, right? That is the first requirement and that is the base requirement. We want all the fields of this particular to-dos tables row. Then comes our category information. Right?
+
+00:23:48.000 --> 00:23:56.000
+This part here what we are doing since category ID is a optional field inside our to-dos table. That's why we are
+
+00:23:56.000 --> 00:24:02.000
+performing a case statement here. And what we are doing inside if C do ID is
+
+00:24:02.000 --> 00:24:11.000
+not null. So here C basically means the alias for to-do categories. Since we are performing a join here, L a left join.
+
+00:24:11.000 --> 00:24:18.000
+If there are no categories for this particular to-do ID using the to-do category ID field from our to-dos table,
+
+00:24:18.000 --> 00:24:26.000
+then C do ID will be null, right? And since C do ID is null, we'll land in the else case and we'll be returning the
+
+00:24:26.000 --> 00:24:36.000
+value null. If C do ID is not null, that's what we are handling here. If C do ID is not null, then take whatever row that we are getting for categories.
+
+00:24:36.000 --> 00:24:44.000
+That's the value of C. Pass it in the camel function. If you remember in the first migration statement, if you go inside migrations, we created this
+
+00:24:44.000 --> 00:24:52.000
+function called camel. And that's what we are using here. Whatever row we get for category, pass that row into this
+
+00:24:52.000 --> 00:24:59.000
+camel function. So that all the fields are in camel case. Then convert that into a JSON. That's what this doing here
+
+00:24:59.000 --> 00:25:08.000
+to JSON binary. And finally whatever we get we name that whole thing as category. Now category can either be a
+
+00:25:08.000 --> 00:25:18.000
+null or a row from the to-do categories table. That's the use of this part. Now moving on we need the children field. So
+
+00:25:18.000 --> 00:25:27.000
+for children field we are performing this logic. Now starting here we have a cos. Now in posgress quas basically is a
+
+00:25:27.000 --> 00:25:34.000
+function using which you can provide some default value. So if this part is null then an empty array will be
+
+00:25:34.000 --> 00:25:43.000
+returned for the children field. So that is the first thing and then we land here. This is the actual logic. If this
+
+00:25:43.000 --> 00:25:49.000
+is null then we'll return an empty array. Here what we are doing we doing a JSON aggregation a JSON binary
+
+00:25:49.000 --> 00:25:58.000
+aggregation but a JSON aggregation. And what are we aggregating here? We performed a self join using left join with the to-dos table for collecting all
+
+00:25:58.000 --> 00:26:07.000
+the entries for the children to-dos of a particular to-do using the field parent to-do ID. And here after we have all the
+
+00:26:07.000 --> 00:26:16.000
+rows what we're doing we are passing each row to this camel function so that the fields are formatted as camel case so that we can easily send to our
+
+00:26:16.000 --> 00:26:22.000
+client. Then we are converting that into JSON. Finally here we have an array at
+
+00:26:22.000 --> 00:26:31.000
+this point. Now we are ordering all the entries of that array using these two rules. The first rule is sort order
+
+00:26:31.000 --> 00:26:38.000
+should be in ascending. We have a field called sort order and it has values like 0 1 2 3 etc. That should be in
+
+00:26:38.000 --> 00:26:48.000
+ascending. And the second parameter is the created at field that should be also in ascending. Right? That's how we are ordering all the entries in our array.
+
+00:26:48.000 --> 00:26:56.000
+Finally, we also have a filter clause here. Before constructing this array which is a array of child to-dos we are
+
+00:26:56.000 --> 00:27:02.000
+filtering if the child ID is not null then only we'll proceed with this part.
+
+00:27:02.000 --> 00:27:10.000
+So if for this particular left join there are no values then we'll land here and we'll be filtering out all the null
+
+00:27:10.000 --> 00:27:17.000
+values from this. And finally we are using JSON B aggregate. So we can collect multiple JSON entries using this
+
+00:27:17.000 --> 00:27:23.000
+function. And then in the children field, we'll have an array of to-dos.
+
+00:27:23.000 --> 00:27:29.000
+Either that or an empty array because we are using the coless function. That takes care of our children field.
+
+00:27:29.000 --> 00:27:38.000
+Similarly, for the comments field, we are pretty much doing the same logic after performing a left join with the comments table. We'll have all the
+
+00:27:38.000 --> 00:27:48.000
+comments rows that are associated with a particular to-do and we are converting that into an array of comments. And we'll do the same thing for attachments.
+
+00:27:48.000 --> 00:27:56.000
+But now that we don't have attachments, let's get rid of this. And that is our whole query. After we have our whole query, the rest of the things are pretty
+
+00:27:56.000 --> 00:28:05.000
+straightforward. Don't have to repeat the same thing since this will be the common part which we'll be doing in pretty much all the repository methods.
+
+00:28:05.000 --> 00:28:07.000
+First, we'll call this query method.
+
+00:28:07.000 --> 00:28:15.000
+Either it can be query or query row or exec. The difference is when we are using query we'll be getting a list of
+
+00:28:15.000 --> 00:28:20.000
+rows that later on we can collect into a particular strct or an array of strcts.
+
+00:28:20.000 --> 00:28:27.000
+If we are using either exec or query row then we won't get rows in return. That is the difference between query exec and
+
+00:28:27.000 --> 00:28:35.000
+query row. Again same we call this query function. We pass the named parameters which is the ID of the to-do that we are
+
+00:28:35.000 --> 00:28:44.000
+getting from our payload from our client. then the user ID that we are extracting from our context. Then after calling this query function, if there
+
+00:28:44.000 --> 00:28:51.000
+are any errors, we return a wrapped error. If there are no errors, then we use this PGX collect one row to convert
+
+00:28:51.000 --> 00:28:59.000
+whatever row that we got as a result and we d serialize into a populated to-do strct and finally we return that strct
+
+00:28:59.000 --> 00:29:09.000
+back to our client. After this, we need to create a utility function which is going to be used by our service layer to check whether a particular to-do exists
+
+00:29:09.000 --> 00:29:17.000
+in our database or not. We'll see how it gets used later on. But for now, let's just go ahead and declare this so that later on we can use it in a service
+
+00:29:17.000 --> 00:29:26.000
+later. And this is a pretty simple query. So there is nothing to explain here. We have this function. It takes a context user ID and the ID of the to-do
+
+00:29:26.000 --> 00:29:33.000
+and returns a particular instance of the to-do. And this is a statement. Very simple statement. Select star from todos where id is this and user ID is this.
+
+00:29:33.000 --> 00:29:42.000
+Pass the value of these two parameters using pgx.named arguments. Then if there are any errors we return from here otherwise we collect a return row into
+
+00:29:42.000 --> 00:29:46.000
+this to-do strct and we return that strct. Right? Pretty straightforward.
+
+00:29:46.000 --> 00:29:54.000
+Moving on the next method that we need is getting a list of all to-dos which we have already declared that DDTO for here
+
+00:29:54.000 --> 00:30:01.000
+which is basically this. And this is going to be a pagenated response. So that's how we have to structure our
+
+00:30:01.000 --> 00:30:09.000
+database query. On top of that, we also have to take into account all these different different filters and sort parameters that we're getting in our
+
+00:30:09.000 --> 00:30:18.000
+query parameters. So for this, we'll be dynamically constructing our final database query. Once we have our base query, the base query is going to look
+
+00:30:18.000 --> 00:30:26.000
+pretty much the same as the get to-do by ID query is getting the information of a single to-do. And here we are just doing
+
+00:30:26.000 --> 00:30:34.000
+the same thing but we are collecting multiple to-dos right. So the query is going to look pretty much the same but
+
+00:30:34.000 --> 00:30:41.000
+we have a lot of dynamic parameters to take into account. Now this is the signature of our get all to-dos
+
+00:30:41.000 --> 00:30:50.000
+function. The name of the function is get todos. It is taking the context the user ID and the DTO object which contains all the pination parameters
+
+00:30:50.000 --> 00:30:58.000
+filter sort and everything. And in return we are returning a pagenated response which we have defined here in
+
+00:30:58.000 --> 00:31:06.000
+the base model which is a generic type which takes the type of the data and it returns page limit total and total
+
+00:31:06.000 --> 00:31:17.000
+pages. Some of the parameters that uh we typically use while we are performing pagation. In the second value a potential error and as I said the query is going to look pretty much the same.
+
+00:31:17.000 --> 00:31:26.000
+Here we again have prompt statement starting with the to-dos table. Then we're joining with categories. Then a self join with the to-dos table itself.
+
+00:31:26.000 --> 00:31:35.000
+Then the comments table. And finally in the select statement we are doing the same thing. First collecting all the fields for the to-dos row. Then the
+
+00:31:35.000 --> 00:31:43.000
+category information, the children information and the comments information. The query is pretty much exactly the same. But the important part
+
+00:31:43.000 --> 00:31:49.000
+is taking into account all the different parameters that might be coming from our front end. Since all the parameters are
+
+00:31:49.000 --> 00:31:58.000
+optional, for each parameter, we have to check the existence of it and then add that into our main database query. So
+
+00:31:58.000 --> 00:32:08.000
+for starting out, we have some base values which are these user ID which we are going to pass in the PGX named arguments in our final database query.
+
+00:32:08.000 --> 00:32:17.000
+and the first condition. Now we are dynamically creating a slice of conditions which will in the end convert
+
+00:32:17.000 --> 00:32:24.000
+into a single string and add to our database query. But for starting out this is the first condition. The ID of
+
+00:32:24.000 --> 00:32:33.000
+the user should be the same as the current user that has made this particular request. And these two are the base conditions. Now we can go
+
+00:32:33.000 --> 00:32:39.000
+through each value that might be coming from our client for our get to-dos dt.
+
+00:32:39.000 --> 00:32:47.000
+The first thing is status and here we check if the value of the status is not nil. Since status is a pointer type in
+
+00:32:47.000 --> 00:32:55.000
+our get to-dos query dto we can check the existence of it by performing a nil check. We are saying that if query dot
+
+00:32:55.000 --> 00:33:04.000
+status is not nil that means the user has passed some value inside the status filter for our get all to-dos endpoint.
+
+00:33:04.000 --> 00:33:13.000
+Then we come inside what we do we add this condition into our slice of conditions which is t dot status should
+
+00:33:13.000 --> 00:33:20.000
+be the same of the name parameter status and in the arguments map we also add the value of that status which is coming
+
+00:33:20.000 --> 00:33:27.000
+directly from our client. And we can do the same thing for for priority and for category ID. The same pattern keeps
+
+00:33:27.000 --> 00:33:34.000
+repeating. Then we can also go ahead and add the remaining filters. If the user has passed a parent to-do ID, then we
+
+00:33:34.000 --> 00:33:41.000
+have to add that into our database query. Otherwise, we don't have to think about this parent children relationship.
+
+00:33:41.000 --> 00:33:49.000
+We can just say that the parent to-do is null. Same for due from and due to. If the user wants to get a list of to-dos
+
+00:33:49.000 --> 00:33:58.000
+from this particular date to this particular date, then they can pass these two query parameters which is due from and due to. And this is how we add
+
+00:33:58.000 --> 00:34:06.000
+the filter in posgress which is just a very straightforward greater than equals to or smaller than equals to. Next up uh
+
+00:34:06.000 --> 00:34:14.000
+we can add three more filters which is overdue. If the user has passed the value of overdue which means that uh
+
+00:34:14.000 --> 00:34:23.000
+give me all the to-dos which are past their uh due dates and the condition for that is all the to-dos which are created
+
+00:34:23.000 --> 00:34:30.000
+before this particular time stamp and the status is not completed which means they are not done yet. They are pending
+
+00:34:30.000 --> 00:34:39.000
+and same for the completed check. If we want the to-dos which are not completed then we add this particular filter. If we want the to-dos which are completed,
+
+00:34:39.000 --> 00:34:46.000
+then we add this statement. Then if the user has passed a value in the search
+
+00:34:46.000 --> 00:34:53.000
+query parameter, then we want to only return those to-dos which have a some
+
+00:34:53.000 --> 00:35:01.000
+kind of match with the search value that the client has passed. And for that we write the query like this. I like
+
+00:35:01.000 --> 00:35:08.000
+basically means that case insensitive like. So it does not matter whether the client has typed uppercase lower case.
+
+00:35:08.000 --> 00:35:16.000
+We are just taking the letters into account. We are not taking the case of those letters. Then we are searching by the title of the to-do and the
+
+00:35:16.000 --> 00:35:20.000
+description of the to-do by whatever the client has typed in the search value.
+
+00:35:20.000 --> 00:35:28.000
+And with that all our optional query parameter handling is finished. We can finally go ahead and construct this
+
+00:35:28.000 --> 00:35:35.000
+final database query which is simply going to be a string join. Then we check that if the length of the condition
+
+00:35:35.000 --> 00:35:42.000
+slice is greater than zero then we construct our final database statement which is take whatever our base database
+
+00:35:42.000 --> 00:35:51.000
+statement is which is this that we have written in the first line of the function. We take that and we concatenate using a wear clause by
+
+00:35:51.000 --> 00:35:59.000
+joining all the conditions with and. And since this is a pageated response, we also need to collect information about
+
+00:35:59.000 --> 00:36:09.000
+how many total to-dos are there and the information of the current page and what is the number that we are going to return for this particular page etc etc.
+
+00:36:09.000 --> 00:36:12.000
+So we have to add those statements also.
+
+00:36:12.000 --> 00:36:20.000
+The first thing we want to collect the number of to-dos that match all these particular conditions so that we can return the total number of to-dos in the
+
+00:36:20.000 --> 00:36:29.000
+page response. For that we need to add these statements. We are writing a simple count statement which is select count star from to-dos t and we are
+
+00:36:29.000 --> 00:36:37.000
+adding all those conditions that we constructed above by checking all the parameters conditionally and if there are any errors we return from here
+
+00:36:37.000 --> 00:36:46.000
+otherwise we proceed. From this point we also add a group by statement. As I said uh in Postgress if you are performing
+
+00:36:46.000 --> 00:36:53.000
+some kind of aggregations you need to add a group by statement with the primary keys of those tables that you
+
+00:36:53.000 --> 00:37:00.000
+are aggregating by. Otherwise you'll get an error from your database. That's why we are adding this. Then we are handling
+
+00:37:00.000 --> 00:37:07.000
+the sort is basically if the client has passed any requirements for sorting then we come inside this. Otherwise by
+
+00:37:07.000 --> 00:37:14.000
+default we order by the created at and in descending order. So basically the recently created to-dos will be returned
+
+00:37:14.000 --> 00:37:22.000
+first by default. Otherwise if the user has passed any requirement for sorting then we construct the sort requirements
+
+00:37:22.000 --> 00:37:29.000
+accordingly. And finally we create our pagation parameters by passing limit and offset to our database query. Limit is
+
+00:37:29.000 --> 00:37:37.000
+going to be the same which is coming from our client. basically how many entries the client needs in a particular
+
+00:37:37.000 --> 00:37:44.000
+page and the offset we can calculate from this formula and we pass this as a parameter a named parameter in our
+
+00:37:44.000 --> 00:37:52.000
+database query and finally after we have all this we can execute our database query if there are any errors we return
+
+00:37:52.000 --> 00:38:00.000
+from here otherwise we call the pgx collect rows as I said if we only need one row we can call the function pgx
+
+00:38:00.000 --> 00:38:07.000
+collect one row if there are multiple rows we can use pgx collect rows and you pass the strruct type where you want to
+
+00:38:07.000 --> 00:38:17.000
+des serialize all the rows into and this will be a slice of strcts by default returned to us by pgx and here we add a
+
+00:38:17.000 --> 00:38:25.000
+check which is if there are no to-dos with all these conditions will throw us an error which is error no rows and if
+
+00:38:25.000 --> 00:38:34.000
+we let it pass it'll get caught by our global error handler and it will be flagged as a 500 which internal server
+
+00:38:34.000 --> 00:38:41.000
+error. Even though that is not the case here, it is not really an error. If the user does not have any data and that's
+
+00:38:41.000 --> 00:38:50.000
+the reason if we get PGX no rows error then we catch the error at this point and we return an empty page response.
+
+00:38:50.000 --> 00:38:58.000
+Basically in the data field we'll return an empty array and all these fields will be zero or whatever value that the user
+
+00:38:58.000 --> 00:39:05.000
+has passed in the query. If it is not of the type no rows then we go ahead and return from this point and return the
+
+00:39:05.000 --> 00:39:13.000
+wrap error. And finally if everything goes right we return an instance of the pagenated response strct. The data type
+
+00:39:13.000 --> 00:39:20.000
+is going to be populated to-do. It is a generic and it is taking a type parameter with this pattern. And finally
+
+00:39:20.000 --> 00:39:27.000
+in the data we pass all the to-dos that we collected. Page and limit is going to be the same as what came from the
+
+00:39:27.000 --> 00:39:35.000
+client. The total that we fetched here at this step using query row and scan and the total pages is going to be this
+
+00:39:35.000 --> 00:39:43.000
+formula. And now that the same patterns are repeating again and again, we can pick up our pace and go ahead and
+
+00:39:43.000 --> 00:39:50.000
+implement all the repository methods quickly without going through every single line for every single method. So
+
+00:39:50.000 --> 00:39:57.000
+the next method that comes is the update to-do and this is what it's going to look like. Again the same pattern. We
+
+00:39:57.000 --> 00:40:06.000
+have a base statement which is an update statement for the to-dos table. And here we have created a base string. From this
+
+00:40:06.000 --> 00:40:15.000
+point on we'll be dynamically constructing our update statement. And finally we'll execute that query depending on what the user has passed.
+
+00:40:15.000 --> 00:40:24.000
+Since this is going to be a patch endpoint, we are not replacing the complete resource. We are just updating all the fields that the user has passed.
+
+00:40:24.000 --> 00:40:31.000
+So these are our base conditions. Then we check if the user has passed the title. Then we update the title.
+
+00:40:31.000 --> 00:40:40.000
+Description. Then we update the description. Then if the user has passed status. Here we add an additional check that if the user has passed the status
+
+00:40:40.000 --> 00:40:45.000
+is completed then we also set the field completed at for the current time stamp.
+
+00:40:45.000 --> 00:40:51.000
+If the status is not completed then we set completed at field as null. Right?
+
+00:40:51.000 --> 00:40:56.000
+Same thing for priority, due date, parent to-do ID, category ID, metadata.
+
+00:40:56.000 --> 00:41:04.000
+Basically, depending on the presence of what the client has passed in the payload, we add those conditionally to
+
+00:41:04.000 --> 00:41:13.000
+our clauses, our update clauses using which we'll be constructing our final database query. The same thing for category ID, metadata. And in the end we
+
+00:41:13.000 --> 00:41:21.000
+check that if the user has not passed any update clauses then we throw an error that you have not passed any
+
+00:41:21.000 --> 00:41:25.000
+fields to update you have just called this particular endpoint for no reason.
+
+00:41:25.000 --> 00:41:33.000
+If we have some conditions user has passed some value to be updated then we just join that using comma because
+
+00:41:33.000 --> 00:41:41.000
+that's how update statements work. If you want to update multiple fields for a particular row then this is going to be our filter. The ID is going to be the
+
+00:41:41.000 --> 00:41:48.000
+to-do ID that the user has passed. The user ID is going to be the user ID that we extract from our O token. Then we
+
+00:41:48.000 --> 00:41:56.000
+return star which basically means after we update the particular row, we want to get the value of the updated row so that
+
+00:41:56.000 --> 00:42:04.000
+we can return to the user. Then comes our basic repeated error handling and dialization and returning our final
+
+00:42:04.000 --> 00:42:12.000
+updated to-do. Next up, we have our delete to-do method which again takes the context user ID and to-do ID and is
+
+00:42:12.000 --> 00:42:19.000
+a very basic delete statements. We want to delete all the rows from the to-dos table where the ID is this and the user
+
+00:42:19.000 --> 00:42:26.000
+ID is this. And here we use the method exec because we are not expecting any kind of dialization. We are not
+
+00:42:26.000 --> 00:42:35.000
+expecting any kind of rows since the rows are deleted. That's why we are using exec here. Mostly in case of delete statements, we'll be going with
+
+00:42:35.000 --> 00:42:41.000
+the exec method. We pass the to-do ID and the user ID using the named arguments. We check for error here.
+
+00:42:41.000 --> 00:42:48.000
+Finally we reach here and here we add a check that if the affected rows after we
+
+00:42:48.000 --> 00:42:55.000
+perform this exact statement inside result we'll be getting this function
+
+00:42:55.000 --> 00:43:04.000
+called rows affected calling which we'll get the number of rows that got deleted because of this statement. If that
+
+00:43:04.000 --> 00:43:11.000
+number is zero, which means that these two conditions that the user has passed, they do not match any of the entries in
+
+00:43:11.000 --> 00:43:21.000
+our table, which means that we can send an error, a not found error that this particular to-do that we are trying to delete does not exist in our database.
+
+00:43:21.000 --> 00:43:29.000
+And finally, we return nil. Since it is a delete endpoint, we do not return any kind of value. We do not return the
+
+00:43:29.000 --> 00:43:39.000
+deleted to-do. We just return a 204 status code which says that there is no content but the operation that you're trying to do is successful. All right.
+
+00:43:39.000 --> 00:43:46.000
+The next method in line is get to-do stats. Now this is the API that we are going to use for our dashboard for
+
+00:43:46.000 --> 00:43:54.000
+showing how many to-dos do we have total how many are in draft how many are in active how many are completed or how many are in archived and how many are
+
+00:43:54.000 --> 00:44:03.000
+overdue. So for this we'll need to add a strct which we have not added which we can in our to-do model. So let's just go
+
+00:44:03.000 --> 00:44:11.000
+inside the to-do model using this and below here we can add a strct. This is going to be very basic strct with all
+
+00:44:11.000 --> 00:44:21.000
+integer types which is total number of to-dos total that are in draft total active total completed archived and overdue. And these are the JSON tags that we need for sending to our client.
+
+00:44:21.000 --> 00:44:24.000
+Now going back to our repository method.
+
+00:44:24.000 --> 00:44:32.000
+If we take a look at the database query is the only important part because this part will keep repeating in every single repository method. So we don't need to
+
+00:44:32.000 --> 00:44:40.000
+explain this again and again. But the database query is also pretty straightforward. We are taking entries from the to-dos table where user ID is
+
+00:44:40.000 --> 00:44:49.000
+this. That is our base condition. And what are the things that we are selecting? First how many todos there are which is the count star is the total
+
+00:44:49.000 --> 00:44:56.000
+number of to-dos. Then we have different different count statements as you can see and inside count we are basically
+
+00:44:56.000 --> 00:45:03.000
+checking how many are in status draft, how many are in status active, completed, archived and how many are in
+
+00:45:03.000 --> 00:45:10.000
+overdue. Then finally we run this query by passing the named arguments and collect whatever information that we get
+
+00:45:10.000 --> 00:45:22.000
+into this to-do statruct that we just created inside to-do model. And with that we have all our repository methods that we need for our basic to-dos module that takes care of our to-do repository.
+
+00:45:22.000 --> 00:45:30.000
+We have an error here which is follow Google. Next we can go ahead and implement our category repository and
+
+00:45:30.000 --> 00:45:39.000
+our comment repository which are going to follow the same pattern. So I am going to skip explaining a lot of details so that we can move on to more
+
+00:45:39.000 --> 00:45:48.000
+interesting parts which is we also have uh file upload support. We also have background job processing and adding chron processes. A lot of interesting
+
+00:45:48.000 --> 00:45:56.000
+stuff. So we won't waste a lot of time explaining database queries. So we create a new file called comment.go
+
+00:45:56.000 --> 00:46:03.000
+which is going to be our comment repository. The structure is going to be same. The package will be repository.
+
+00:46:03.000 --> 00:46:12.000
+Then we have a strct which is comment repository and an initialization function for initializing a new comment repository. Then we come to repositories
+
+00:46:12.000 --> 00:46:19.000
+strct. We add support for comment here comment and this is going to be an instance of comment repository and to
+
+00:46:19.000 --> 00:46:27.000
+initialize that we also need to pass here it's going to be new comment repository and we pass the instance of the server that takes care of our
+
+00:46:27.000 --> 00:46:34.000
+embedding repository strct. Then we go back and implement all the methods of our comment repository. The first method
+
+00:46:34.000 --> 00:46:44.000
+that we need is of course to create a new comment. For that we add a method which is called add comment. takes a context, user ID, the name of the to-do,
+
+00:46:44.000 --> 00:46:52.000
+the ID of the to-do, where we want to attach this comment to because every comment is attached to a particular to-do. They have a one to many
+
+00:46:52.000 --> 00:47:02.000
+relationship and finally the payload for comment which has the content inside it, right? And this is the database query which is a very simple insert statement.
+
+00:47:02.000 --> 00:47:09.000
+We insert into this table to-do comments. These are the three fields that we're inserting. ID of the to-do,
+
+00:47:09.000 --> 00:47:18.000
+the user ID, who created this comment, then the content of this comment, and these are the named parameters. And we are returning whatever row, the new row
+
+00:47:18.000 --> 00:47:26.000
+that was created because of this insert statement. Then we execute this particular query by passing all the named arguments. We handle the error
+
+00:47:26.000 --> 00:47:33.000
+here. Otherwise, if there are no errors, then we get the new comment d serialized into this truck and we return this
+
+00:47:33.000 --> 00:47:42.000
+finally created comment. Similarly, we have a repository method for getting all the comments for a single to-do and it
+
+00:47:42.000 --> 00:47:50.000
+takes a context, a user ID, the ID of the to-do, and it returns a slice of the comment strct and of course an optional
+
+00:47:50.000 --> 00:47:59.000
+error. And the database query is pretty straightforward. Select star from to-do comments where the ID of the to-do is this and the user ID who created the
+
+00:47:59.000 --> 00:48:07.000
+comment is this. and order all those comments in the ascending order of the created at. Basically in the order that
+
+00:48:07.000 --> 00:48:14.000
+the comments were created instead of showing the recent comments first which will be in the descending order but in the ascending order the oldest comments
+
+00:48:14.000 --> 00:48:22.000
+will be shown first. Then we execute the query handle error then decentralize it into the comment using collect rows
+
+00:48:22.000 --> 00:48:29.000
+function and return that. Then we have the get comment by id function which returns the information of a single
+
+00:48:29.000 --> 00:48:36.000
+comment by taking the user ID and the comment ID and returning a pointer to a comment. This is the query. Select star
+
+00:48:36.000 --> 00:48:44.000
+from to-do comments. The comment ID is this and the user id is this. Then execute handle error d serialize then
+
+00:48:44.000 --> 00:48:51.000
+handle any error if here otherwise return the comment. So you can notice that the same pattern keeps repeating
+
+00:48:51.000 --> 00:48:57.000
+but the only thing that changes mostly is this part the database query and if
+
+00:48:57.000 --> 00:49:06.000
+it is a update statement or a get statement of an array type basically a pagenated response or get all type of
+
+00:49:06.000 --> 00:49:14.000
+statement then we might have to handle all the optional query parameters or in the update statement all the optional
+
+00:49:14.000 --> 00:49:21.000
+payload types of the request body otherwise it's mostly the same. We are repeating the same pattern again but
+
+00:49:21.000 --> 00:49:30.000
+conditionally we either use collect one row or collect rows. All right, moving on. We have the update comment method
+
+00:49:30.000 --> 00:49:37.000
+here which is update uh the table to-do comments. In case of a comment, the only field that we can update is of course
+
+00:49:37.000 --> 00:49:44.000
+the content of the comment. That's why we are updating the content here. And this part we don't really need because
+
+00:49:44.000 --> 00:49:52.000
+we already are adding the triggers so that it will automatically update this field updated at field every time we
+
+00:49:52.000 --> 00:50:02.000
+change something. That's why we don't need to add this here and we can simplify the query a little bit. Then we have the wear conditions and the same error handling and d serializing step.
+
+00:50:02.000 --> 00:50:09.000
+And finally we have the method for deleting a single comment which is delete from the comments table where ID
+
+00:50:09.000 --> 00:50:17.000
+of the comment is this and user ID is this and pass the arguments here. If rows affected is zero then we return an
+
+00:50:17.000 --> 00:50:24.000
+error that comment not found because we cannot find a comment which we can delete which matches these two
+
+00:50:24.000 --> 00:50:33.000
+conditions. With that we are done with our comment repository and our final repository which is the category repository. So let's go ahead create a
+
+00:50:33.000 --> 00:50:42.000
+new file called category cate the same pattern package is going to be repository and we'll need a strct and a
+
+00:50:42.000 --> 00:50:50.000
+initialization function for that strct is going to be this category repository and new category repository and we of
+
+00:50:50.000 --> 00:50:57.000
+course have to add that here it's going to call it as category pointer new category repository and here of course
+
+00:50:57.000 --> 00:51:08.000
+we have to provide the initialization function this new category repository and pass the instance of the S. Now we can go ahead and implement all the methods of the category repository.
+
+00:51:08.000 --> 00:51:17.000
+Since the same patterns are repeating here, I'll just go ahead and paste all the methods and we can take a very high level overlook. But uh we should not
+
+00:51:17.000 --> 00:51:24.000
+waste more time uh explaining the same patterns again and again. So starting from here the first method that we have
+
+00:51:24.000 --> 00:51:31.000
+is create a single category. Again this is a insert statement. These are all the values that we are taking into account
+
+00:51:31.000 --> 00:51:39.000
+and we execute the query return the des serialized strct. Same way to get a single category by the ID of it. This is
+
+00:51:39.000 --> 00:51:45.000
+a statement we run select star from two categories where ID is this and user ID is this. Next up get categories. Again
+
+00:51:45.000 --> 00:51:54.000
+this is a get method and we are returning an array of categories. That's why we are returning a pageated response
+
+00:51:54.000 --> 00:52:02.000
+because there can be hundreds and thousands of categories and we don't want to read all the categories at once and return all of them in a single
+
+00:52:02.000 --> 00:52:09.000
+array. We want to pagionate that we are returning a pagated response. This is our base statement. We select star from to-do categories and the user ID should
+
+00:52:09.000 --> 00:52:18.000
+be this. After that we are taking into account some query parameters. For example, if the user is passing something in the search parameter, then
+
+00:52:18.000 --> 00:52:26.000
+we are searching by that value which is a case insensitive search of the value that the user has typed. Then we are
+
+00:52:26.000 --> 00:52:35.000
+handling the sort. By default, we are sorting by name in the order of ascending. Otherwise, if the user has passed something, we take that into
+
+00:52:35.000 --> 00:52:43.000
+account. And finally, these are all our vision parameters. After we have this, we execute our query and collect the
+
+00:52:43.000 --> 00:52:52.000
+rows here in the categories table. Then since this is a page response, we also need to collect how many total values that we have for these conditions.
+
+00:52:52.000 --> 00:53:00.000
+That's why we need to run this statement which is a count statement which runs for all the conditions which basically in this case is only for the search
+
+00:53:00.000 --> 00:53:08.000
+condition. Then finally we collect the total value in this integer type variable and return a page response from
+
+00:53:08.000 --> 00:53:16.000
+here. Also I forgot to add one more error check here which is this uh when we are collecting the rows if the error
+
+00:53:16.000 --> 00:53:24.000
+is of pgx no rows then we have to return an empty array instead of raising a 500 internal server error. And finally we
+
+00:53:24.000 --> 00:53:33.000
+return the page needed response of all the categories. Next up, we have an update category method where we take the payload and we dynamically construct the
+
+00:53:33.000 --> 00:53:42.000
+update statement. This is our base statement is update to-do categories table. Then if name is present, we add that to the slice of clauses. Color,
+
+00:53:42.000 --> 00:53:50.000
+then we add that description, we add that. Finally, we check if there are no conditions. The user has passed zero
+
+00:53:50.000 --> 00:53:57.000
+update conditions. Then we throw an error that uh there are no fields to update here. Finally, we join all the
+
+00:53:57.000 --> 00:54:05.000
+update statements using string join with this comma separator and add the rest of the database query statement. ID of the
+
+00:54:05.000 --> 00:54:14.000
+category should be this. User ID should be this. And we want to return the updated row. Then we execute the row here and collect the updated row here
+
+00:54:14.000 --> 00:54:23.000
+and return it. And finally, we have our delete category method where we are just deleting the particular category that the client has passed the ID of. If we
+
+00:54:23.000 --> 00:54:31.000
+cannot find something with that condition, we just throw an error that category not found. And with that, we are done with all the repositories that
+
+00:54:31.000 --> 00:54:38.000
+we need for this particular module, this particular video. Now we can move on to our service layer which is going to call
+
+00:54:38.000 --> 00:54:45.000
+all our repository methods and then we'll move on to handlers, routes, z schema, and open API contracts. So for
+
+00:54:45.000 --> 00:54:53.000
+the service, let's open this folder and create a new file called to-do.go. The package name will be service and this is
+
+00:54:53.000 --> 00:55:00.000
+how we are going to structure all our services. Now service methods are pretty straightforward since the complicated
+
+00:55:00.000 --> 00:55:08.000
+part usually lives in the repository layer because you have to deal with database queries and constructing dynamic query statements and dealing
+
+00:55:08.000 --> 00:55:16.000
+with transactions and different different types of errors etc. But in all the layers that come on top of
+
+00:55:16.000 --> 00:55:23.000
+repository layer there we don't really have that much heavy logic because it's mostly orchestrating all the repository
+
+00:55:23.000 --> 00:55:30.000
+methods and adding a little bit of business logic depending on our requirements. So we can quickly finish the service methods and the handle
+
+00:55:30.000 --> 00:55:39.000
+methods for this module. The first one is the create to-do API. So let's create a method for the create to-do endpoint.
+
+00:55:39.000 --> 00:55:41.000
+This is what it's going to look like.
+
+00:55:41.000 --> 00:55:49.000
+should be E4. We have a method called create to-do on which is the receiver which is a receiver method on top of
+
+00:55:49.000 --> 00:55:58.000
+to-do service. Now it again takes echo.context user id and payload from our handler. Right? Yeah. The first
+
+00:55:58.000 --> 00:56:05.000
+point of contact is of course our handler and it's taking all these values from our handler and returning an instance of the to-do which we are
+
+00:56:05.000 --> 00:56:14.000
+getting from our repository layer. Now the first thing that we are doing is we are extracting the logger that we had stored in our middleware. So if you have
+
+00:56:14.000 --> 00:56:22.000
+watched the boilerplate video where we create a middleware which is enhanced context middleware there we create a new
+
+00:56:22.000 --> 00:56:31.000
+New Relic logger and we store it inside our context so that in all the downstream layers we can extract that particular logger and add more context
+
+00:56:31.000 --> 00:56:39.000
+to it so that all the logs are connected with each other. So if you want to take a look, we can go here and this is the middleware enhance context. And if we
+
+00:56:39.000 --> 00:56:47.000
+come to this line, this is where we are storing the logger inside our context and we have also created a utility
+
+00:56:47.000 --> 00:56:55.000
+function so that it can take a context and it can use the logger key and it will return us the enhanced logger so
+
+00:56:55.000 --> 00:57:02.000
+that we don't have to write all this logic repeatedly and that's what we are using in our service layer. We come back in the first line we are extracting the
+
+00:57:02.000 --> 00:57:09.000
+logger so that we can enhance it so that we can add more logs to it and connect all of them with one stream. First we'll
+
+00:57:09.000 --> 00:57:16.000
+have to do a couple of validations. The first one is if the client has passed parent to-do id means it is a parent
+
+00:57:16.000 --> 00:57:26.000
+child relationship that the client wants to establish. Then the first thing that we do, we call this check to-do exists repository method that we just created.
+
+00:57:26.000 --> 00:57:33.000
+And using this, we check if the parent to-do ID that the client has passed that
+
+00:57:33.000 --> 00:57:41.000
+to-do exists or not. If that does not exist, then we return here and the client will get a to-do not found error
+
+00:57:41.000 --> 00:57:50.000
+in the form of bad regression which is 400. Next, we are checking another thing which is if this particular to-do that we just retrieved using this check to-do
+
+00:57:50.000 --> 00:57:57.000
+exists method because our requirement is all the to-dos which already have a parent which means that they are already
+
+00:57:57.000 --> 00:58:04.000
+subto-dos or subtasks and that means they cannot themselves have more subtasks. That is one of our business
+
+00:58:04.000 --> 00:58:11.000
+requirements and that's what we are checking here. If the to-do that we fetched here that the client wants to
+
+00:58:11.000 --> 00:58:18.000
+assign as a parent to-do. If that to-do is already a subtask then we want to throw an error that this is not allowed.
+
+00:58:18.000 --> 00:58:26.000
+But before that we have to declare this method. So we can go to the to-do model and down here we can declare two
+
+00:58:26.000 --> 00:58:30.000
+receiver methods which we can use in our service layer to make it more readable.
+
+00:58:30.000 --> 00:58:38.000
+And these are those two. First one is is overdue. For a task or a to-do to be considered as overdue, this condition
+
+00:58:38.000 --> 00:58:45.000
+should be true. The a due date should exist for that task and that due date should come before the current time, the
+
+00:58:45.000 --> 00:58:53.000
+time when we are checking the overdue or not. And then the last one is it should not be completed. If all these conditions are true, then it is overdue.
+
+00:58:53.000 --> 00:59:01.000
+Similarly, this function which is can have children. This basically checks that this parent to-do ID is nil or not.
+
+00:59:01.000 --> 00:59:09.000
+If it is nil then it is a subtask which is not already part of a parent which means it can have children but if it is
+
+00:59:09.000 --> 00:59:18.000
+not nil then that means that it is already a subtask and it cannot have children anymore. And now we can use that here in our service layer
+
+00:59:18.000 --> 00:59:26.000
+validation. Next moving on if category ID is passed then we try to fetch that category. If that category does not
+
+00:59:26.000 --> 00:59:33.000
+exist then we return an error here. Then finally after all the service layer validations we go ahead and call our
+
+00:59:33.000 --> 00:59:40.000
+create to-do repository method. We pass the request context by converting the echo context to request context. Pass
+
+00:59:40.000 --> 00:59:44.000
+the user ID which we get from our handler layer. We also pass the payload.
+
+00:59:44.000 --> 00:59:53.000
+If there is some error which we get from our repository layer, then we just return that error and we just log it once. And finally, if the to-do is
+
+00:59:53.000 --> 01:00:01.000
+successfully created, we add a comprehensive log here which will be useful to us when we are exploring our
+
+01:00:01.000 --> 01:00:09.000
+New Relic dashboard. This part of our whole logging, monitoring and observability setup. And this is an extensive log. We are saying that an
+
+01:00:09.000 --> 01:00:13.000
+event with the name to-do created happened. The ID of the to-do is this.
+
+01:00:13.000 --> 01:00:21.000
+The title is this. And the category ID is this. This is the priority and the message to-do created successfully. And when we are exploring our logs, we can
+
+01:00:21.000 --> 01:00:28.000
+check this to have a better idea about our business metrics. Great. That's all about create to-do endpoint. Moving on,
+
+01:00:28.000 --> 01:00:37.000
+we can add two more methods. The first one is get to-do by ID to fetch the information of a single to-do or a single task. And the return type is of
+
+01:00:37.000 --> 01:00:46.000
+course the populated to-do that we just created in our repository layer. Again, the first thing that we do is we extract our logger from our context using this
+
+01:00:46.000 --> 01:00:54.000
+utility function. Then we call our repository function. If there are any errors, we return here. Otherwise, we return the to-do that we fetched. Pretty
+
+01:00:54.000 --> 01:01:01.000
+simple. And same for the get to-dos endpoint. We extract the logger, call the repository method, and return the
+
+01:01:01.000 --> 01:01:09.000
+result. Next up, we have our update to-do endpoint, which basically validates the same kind of parameters
+
+01:01:09.000 --> 01:01:16.000
+that we validated in our create to-do API. So, starting with we extract our middleware. Then we check if parent
+
+01:01:16.000 --> 01:01:25.000
+to-do ID is passed. Then we try to fetch that particular to-do which the client wants to make as parent. If there are any errors, we return there. Then we
+
+01:01:25.000 --> 01:01:34.000
+check if the ID of the to-do which the client wants to update and the ID of the parent to-do which the client wants to
+
+01:01:34.000 --> 01:01:41.000
+assign the parent to. If they are the same, then we throw an error which is a to-do cannot be its own parent. Even if
+
+01:01:41.000 --> 01:01:49.000
+you don't do it here, we are already checking this in our database layer. So if you go to our migrations which is this one here we have added a constraint
+
+01:01:49.000 --> 01:01:58.000
+which is an ID of to-do cannot be the same as the parent to-do ID. But since we have already fetched the parent to ID we are just adding a basic validation so
+
+01:01:58.000 --> 01:02:05.000
+that we can catch it early. Again we are checking the same condition if this particular parent to-do can have children or not otherwise throwing
+
+01:02:05.000 --> 01:02:13.000
+error. We are also adding a couple of debug messages. In case we are facing some kind of issue and we are debugging then using this trail of debug messages,
+
+01:02:13.000 --> 01:02:21.000
+we can get a better context because of this debug log level. Our production logging instance will not have all these
+
+01:02:21.000 --> 01:02:28.000
+debugging messages. But in development, we can enable it and see all these debugging messages. Same way if category
+
+01:02:28.000 --> 01:02:36.000
+ID is passed, if the client wants to update a particular to-dos category ID, then we again try to fetch that
+
+01:02:36.000 --> 01:02:45.000
+category, return any error and log a debug message. And finally, we call our repository method for updating our to-do
+
+01:02:45.000 --> 01:02:49.000
+and we log the business metric that a to-do has been successfully updated.
+
+01:02:49.000 --> 01:02:54.000
+These are the last two methods. The first one is delete to-do. Straightforward. Get the middleware.
+
+01:02:54.000 --> 01:03:01.000
+Call the repository method. Return any error. Otherwise, log the business metrics. Same way. Get to-do statistics.
+
+01:03:01.000 --> 01:03:09.000
+Get the middleware. Call the repository method. Then return the results. And with that, we are done with our to-do
+
+01:03:09.000 --> 01:03:17.000
+service. Then let's also finish comment service and our category service so that we can move on to our handler layers.
+
+01:03:17.000 --> 01:03:20.000
+Let's create a file called comment.go.
+
+01:03:20.000 --> 01:03:27.000
+Again the package will be of course service. Then we'll have a strct called common service and an initializer
+
+01:03:27.000 --> 01:03:35.000
+function for that particular strct. And this is what it's going to look like. We have a strct called common service. It has embedded a few fields which is an
+
+01:03:35.000 --> 01:03:42.000
+instance of our server which contains our DB instance our logger our configs etc. Then a comment repository instance
+
+01:03:42.000 --> 01:03:49.000
+and a to-do repository instance for calling different methods of these two repository. Then take all these
+
+01:03:49.000 --> 01:03:59.000
+instances from our caller and return a initialized comment service. And the same way we can go ahead and implement all the methods of our comment service
+
+01:03:59.000 --> 01:04:07.000
+which pretty much follows the same pattern. There is nothing new here but still we'll go through it once. The first method is add comment. We are
+
+01:04:07.000 --> 01:04:14.000
+getting the context, user ID, to-do ID, payload from the handler layer and returning an instance of a comment.
+
+01:04:14.000 --> 01:04:21.000
+First thing we take out the logger from our middleware. We check if this particular to-do exists or not for which we are trying to add a comment.
+
+01:04:21.000 --> 01:04:29.000
+Otherwise, we return early by throwing an error. Then we call our repository method for adding a comment. Then we log
+
+01:04:29.000 --> 01:04:32.000
+a business metric that a new comment has been added for this particular to-do.
+
+01:04:32.000 --> 01:04:40.000
+Then to fetch all the comments of a particular to-do ID, this is the method that you use. Take out the logger. Call
+
+01:04:40.000 --> 01:04:44.000
+the repository method to check if this particular to-do exists or not.
+
+01:04:44.000 --> 01:04:51.000
+Otherwise call the repository method for fetching all the comments of a particular to-do and return the results.
+
+01:04:51.000 --> 01:04:58.000
+Similarly for update comment API endpoint take out the middleware try to fetch the existing comment before we try
+
+01:04:58.000 --> 01:05:07.000
+to update it so that we make sure this particular comment exists or not otherwise we throw an error that comment not found. If it exists we go ahead and
+
+01:05:07.000 --> 01:05:14.000
+update that particular comment by calling the repository method. And finally we log the business metrics. Now one thing that I want to mention is
+
+01:05:14.000 --> 01:05:22.000
+these logging business metrics and logging the errors etc etc. These are not hard and fast rules but it depends
+
+01:05:22.000 --> 01:05:30.000
+on what are your priorities. What are the metrics that you want to log? What are the metrics that are of priority to you and depending on your requirements
+
+01:05:30.000 --> 01:05:39.000
+you can modify these things whether you want to log it or not. But since this is a generic project and one of the first
+
+01:05:39.000 --> 01:05:46.000
+projects using the boiler plate, I just want to go ahead and add as many practices as possible and I'll leave the
+
+01:05:46.000 --> 01:05:55.000
+rest to you and you can take your call that whether you want to keep these logs or remove it and make it as lean as possible with that. Moving on, we have
+
+01:05:55.000 --> 01:06:02.000
+the delete comment method where we take out the logger, check the comment exists or not, then call the delete comment
+
+01:06:02.000 --> 01:06:09.000
+repository method and log the business matrix and return nil because it is a delete method. We don't return any
+
+01:06:09.000 --> 01:06:16.000
+response only 204 no content. Then finally there is an error here. Let's see. All right. Finally, we have our
+
+01:06:16.000 --> 01:06:24.000
+category service. category dot by now you already know the drill so I won't explain it which is package service then
+
+01:06:24.000 --> 01:06:32.000
+creating a strct initializing the str then adding all the methods by calling the repository methods we have create category we are where we are doing the
+
+01:06:32.000 --> 01:06:40.000
+same pattern take out the logger call the repository method then log the business metrics same here take out the logger call the repository method then
+
+01:06:40.000 --> 01:06:49.000
+return the result now since this is a get endpoint we are not logging any business metrics but mostly when it is some kind kind of a create or update or
+
+01:06:49.000 --> 01:06:57.000
+delete kind of activity. Then we try to log that metrics as our business metrics to keep a track. Similarly, we have other methods where we are following the
+
+01:06:57.000 --> 01:07:06.000
+same pattern. Great. Now, if we go to our services strct, we can add those here. First one is to-do is service.
+
+01:07:06.000 --> 01:07:15.000
+Next, we have men, which is an instance of comment service. Next, we have category, which is again an instance of category service. We also have to
+
+01:07:15.000 --> 01:07:22.000
+initialize them here. category is this new category service and what are the parameters it's expecting the first
+
+01:07:22.000 --> 01:07:30.000
+thing is the server instance then category repository that's all so we can do repose dot category and that will
+
+01:07:30.000 --> 01:07:39.000
+satisfy it because this is of the type repository dotcategory repository similarly we can instantiate the other
+
+01:07:39.000 --> 01:07:47.000
+two services the first one is comment and then we have to here we'll have new service And then we'll have a new
+
+01:07:47.000 --> 01:07:54.000
+service. And the requirements for new comment service is comment repository and to-do repository. So here we'll pass
+
+01:07:54.000 --> 01:08:02.000
+comment and post dot and for to-do we have requirement of to-do repository and category repository. The first one
+
+01:08:02.000 --> 01:08:12.000
+should be todo post dot to-do then the category repository. And with that we have finished our services and this is ready for consumption of handler layer.
+
+01:08:12.000 --> 01:08:22.000
+Great. Now let's move on to our handler layer which is pretty straightforward and the minimal amount of code as compared to all the other layers. So the
+
+01:08:22.000 --> 01:08:29.000
+first thing we'll do is go to handler create files is the first one is todo go. The package name of course will be
+
+01:08:29.000 --> 01:08:38.000
+handler and then again we'll follow the same pattern. We'll define a strct called to-do handler. We'll instantiate that strct with a initializer function.
+
+01:08:38.000 --> 01:08:46.000
+And this is what it's going to look like. We have declared a strct called to-do handler and this is where we are instantiating. Another thing to notice
+
+01:08:46.000 --> 01:08:54.000
+here is we have a strct called handler here and this is coming from our base where you can see here and this
+
+01:08:54.000 --> 01:09:01.000
+particular strct has a couple of receiver functions and to initialize this particular strct we are using this function which is new handler. So coming
+
+01:09:01.000 --> 01:09:08.000
+back to our handler we are embedding this so that we can have access to all the receiver functions of this truck.
+
+01:09:08.000 --> 01:09:17.000
+Then we are also embedding the to-do service since to-do handler is going to call all the methods of the to-do service and we are passing it and
+
+01:09:17.000 --> 01:09:25.000
+returning a new instance of the to-do handler. Now coming back we have to define different different methods for different different endpoints. So this
+
+01:09:25.000 --> 01:09:29.000
+is what the structure is going to look like for pretty much all the handlers.
+
+01:09:29.000 --> 01:09:36.000
+I'll show you one then we can quickly move on to other ones. So this is the handler of create to-do API. It takes
+
+01:09:36.000 --> 01:09:44.000
+one parameter which is echo.context returns an optional error. And here we are calling this function which is
+
+01:09:44.000 --> 01:09:52.000
+handle which we can go inside. This is a handle function and it does a couple of things. It takes the handler that we
+
+01:09:52.000 --> 01:10:00.000
+want to execute the status that we want to send the payload of the request that we want to validate against and the base
+
+01:10:00.000 --> 01:10:07.000
+handler. Right? So if you come back and take a look at this, the first parameter is the handler strct which we are
+
+01:10:07.000 --> 01:10:12.000
+accessing from edge is the instance of the to-do handler.
+
+01:10:12.000 --> 01:10:19.000
+Second, this is the logic that we want to execute for this handler which is take the echo.ontext for having access
+
+01:10:19.000 --> 01:10:26.000
+to all the context values. Then the payload which we are passing here which we'll come back to next and the return
+
+01:10:26.000 --> 01:10:34.000
+type vision instance or a pointer to the to-do an optional error. Now using this utility function called get user ID
+
+01:10:34.000 --> 01:10:42.000
+which is coming from our middleware package. We are taking out the user ID from our context. Then we are calling our service method for creating a to-do
+
+01:10:42.000 --> 01:10:52.000
+and returning whatever response comes from it. And you're passing the whole thing as an argument to handle as a second argument. Right? Then the third
+
+01:10:52.000 --> 01:10:59.000
+is if this is successful then what is the status code that you want to return for in this case we want to return 201
+
+01:10:59.000 --> 01:11:07.000
+because this is a created status. Now finally what is the input that we're expecting for this particular handler.
+
+01:11:07.000 --> 01:11:14.000
+What should we validate against? And that's what we are passing here a initialized instance of our create to-do
+
+01:11:14.000 --> 01:11:21.000
+payload which we had created earlier when we created our dus. Right now this pattern will keep repeating for every
+
+01:11:21.000 --> 01:11:29.000
+single handler is a very nice way for abstracting out all the logic of logging and validating and all the things that
+
+01:11:29.000 --> 01:11:36.000
+happens in a handler layer and just calling a single function is very easy to read and easy to debug. So let's go
+
+01:11:36.000 --> 01:11:43.000
+ahead and add all the other handlers which are going to follow pretty much the same pattern. If you go here, I've added all the other handlers which is
+
+01:11:43.000 --> 01:11:52.000
+get to dodo by id takes a context then pass the handler strct this is the logic is just calling the service method for
+
+01:11:52.000 --> 01:12:00.000
+get to do by id. The status that we want to return is status okay which is 200 because is a get endpoint. Now this is the payload that we want to validate
+
+01:12:00.000 --> 01:12:08.000
+against. Now one thing that you notice is this what are we doing here? We are using this particular pattern because if
+
+01:12:08.000 --> 01:12:19.000
+we don't the context that we get here it forms a closure and two different requests will have some kind of clash when it comes to the validation rules.
+
+01:12:19.000 --> 01:12:27.000
+So by doing it here every time a new request comes we are creating a new instance of the context and passing the fresh context instead of passing the
+
+01:12:27.000 --> 01:12:34.000
+context of the earlier request. Same way we have a handler for get todos. Just calling the service method for get todos
+
+01:12:34.000 --> 01:12:43.000
+and the status code is status. Okay. And this is the input type. Same for update to-do, delete to-do and get to do stats.
+
+01:12:43.000 --> 01:12:50.000
+The handle layer is one of the most simplest implementation in the whole codebase. So there is nothing to discuss
+
+01:12:50.000 --> 01:12:58.000
+here. So we can go ahead and create the other two handlers. There is the comment handler and category. comment go and
+
+01:12:58.000 --> 01:13:05.000
+category dot the package name is handler and this is what the whole handler is going to look like we're creating a new comment handler strct this is the
+
+01:13:05.000 --> 01:13:14.000
+initialize function and this is all the declaration of different different API endpoints for different different handler methods which are all following the same pattern embed the handler strct
+
+01:13:14.000 --> 01:13:21.000
+call the service method define what status code that you want to return if it is a success finally what is the
+
+01:13:21.000 --> 01:13:28.000
+strct that you want to validate against same pattern everywhere same way for category package name is handler and
+
+01:13:28.000 --> 01:13:35.000
+these are all the handler methods we have create category get categories update category delete category it and
+
+01:13:35.000 --> 01:13:43.000
+with that we are done with our handler layer so next is our routes for routes we are going to establish one pattern
+
+01:13:43.000 --> 01:13:51.000
+then we are going to replicate that same thing for all the modules so let's go to our router create a new folder which is
+
+01:13:51.000 --> 01:13:59.000
+called B1 because it's a very good practice to version your routes so that you can provide backward compatibility in case you break
+
+01:13:59.000 --> 01:14:07.000
+something in the future. Inside v1, we'll create a file called todo.go. The package name will be v1 and we'll create
+
+01:14:07.000 --> 01:14:17.000
+a function called register to-do routes and inside that we'll declare all our routes. And this is what it's going to look like. V4. We have created a function called register to-do routes.
+
+01:14:17.000 --> 01:14:24.000
+It takes an echo.roup instance, to-do handler, comment handler, and our middleware. First we declare a new group
+
+01:14:24.000 --> 01:14:32.000
+with the prefix /todos so that for each API we don't have to repeat the same string which is /todos. Next up we add
+
+01:14:32.000 --> 01:14:40.000
+the middleware for authentication which means that the client cannot call any of these API endpoints without being authenticated first. Then we define all
+
+01:14:40.000 --> 01:14:49.000
+the routes for to-dos and for comments and comments for a particular tool. And after we have this particular function,
+
+01:14:49.000 --> 01:14:55.000
+what we can do? Let's create a new file inside this called v1.go.
+
+01:14:55.000 --> 01:15:03.000
+And here we'll merge all the different routes that we're declaring in different different files. The package name will of course be v1. Then we'll create a
+
+01:15:03.000 --> 01:15:10.000
+function called register v1 routes which is going to look something like this. It is going to take an echo.group group all
+
+01:15:10.000 --> 01:15:19.000
+the handlers, all the middleares and depending on the requirements, it can pass a particular handler to a particular route and a particular middleware to a particular route. The
+
+01:15:19.000 --> 01:15:28.000
+first thing that we have already declared is the to-do routes. We can call that here handlers. Handles comment is showing us error here because we
+
+01:15:28.000 --> 01:15:37.000
+forgot to do one thing which is adding our handlers to the base handler which is here. The first thing is to do is
+
+01:15:37.000 --> 01:15:42.000
+going to take an instance of to-do handler. Then comes the comment handler.
+
+01:15:42.000 --> 01:15:49.000
+Then comes the category. And then we can initialize all of them here. Now if you go back to our route, we should not get
+
+01:15:49.000 --> 01:15:53.000
+any errors. And we can successfully register all the routes for to-do here.
+
+01:15:53.000 --> 01:16:00.000
+Similarly, let's create two more files for comment and category. Go and one is
+
+01:16:00.000 --> 01:16:08.000
+category dot comment. Let's package will be v1 and this will be the content. A route for updating the comment and
+
+01:16:08.000 --> 01:16:15.000
+deleting a comment because the route for getting all the comments for a particular to-do is already here or adding a comment for a particular to-do
+
+01:16:15.000 --> 01:16:22.000
+is already here. Same way for category the package will be v1 and this is going to be the function for defining all the
+
+01:16:22.000 --> 01:16:29.000
+routes for categories. And here in the v1.go file we can register the category routes and our common routes. Here we'll
+
+01:16:29.000 --> 01:16:38.000
+call these functions. Now if we go to our router go file here we can register all the v1 routes that we created. So
+
+01:16:38.000 --> 01:16:47.000
+let's take this into a variable which we are going to call as v1 router and we'll call the register v1 route function here
+
+01:16:47.000 --> 01:16:55.000
+which is from v1 package dot register v1 routes and inside this we'll pass the v1 router instance and all the handlers
+
+01:16:55.000 --> 01:17:03.000
+which is edge and all the middleares and that will add all the routes for to-dos comments and categories with this all
+
+01:17:03.000 --> 01:17:11.000
+the API endpoints are ready to be tested but in order to test them. We still have to generate all the contracts. So for
+
+01:17:11.000 --> 01:17:20.000
+that we need to write the Zord schemas first and then write the contracts and then we can generate them and test all our APIs. So we have a package called
+
+01:17:20.000 --> 01:17:27.000
+Zord and inside src we'll create a new folder called and inside this a new file
+
+01:17:27.000 --> 01:17:36.000
+for index. And here we'll write all the zord schemas for our to-do module. Now the thing to keep in mind is all the
+
+01:17:36.000 --> 01:17:43.000
+schemas that you declare here should be as accurate as possible and we compare that to our goss.
+
+01:17:43.000 --> 01:17:50.000
+So if you don't have knowledge about this TypeScript ecosystem or Zord package then you want to read up a
+
+01:17:50.000 --> 01:17:58.000
+little on that otherwise the contract that you're going to end up generating is not going to be 100% accurate. The
+
+01:17:58.000 --> 01:18:05.000
+first thing that we'll declare is to-do schema which is going to look something like this. We are adding two enums for
+
+01:18:05.000 --> 01:18:14.000
+our status and our priority and one zord schema for our to-do metadata for tags, reminder, color and difficulty. Then our
+
+01:18:14.000 --> 01:18:23.000
+final to-do schema which uses these two enums and the metadata zord object. Then we'll also need two more schemas for the
+
+01:18:23.000 --> 01:18:30.000
+to-do stats object and populated to-do object which are going to look something like this. The populated to-do is going
+
+01:18:30.000 --> 01:18:38.000
+to extend the Z to-do schema and it's going to add four more fields. Category, children, comments, and attachments will
+
+01:18:38.000 --> 01:18:46.000
+come later. So for this, we'll need to define category schema and comment schema first. For stats, this will work.
+
+01:18:46.000 --> 01:18:53.000
+So let's create two more folders. One for category and a file inside this called index.ts. And this is what the
+
+01:18:53.000 --> 01:19:01.000
+category schema should look like. Then another folder called comment where we'll keep our zord schema for comment.
+
+01:19:01.000 --> 01:19:07.000
+And this is our comment schema. If you go back to our to-do file, we can import this. And now all the errors are gone.
+
+01:19:07.000 --> 01:19:14.000
+And we have schema for pretty much all the models in our database. Now I'm not going to explain what each of these
+
+01:19:14.000 --> 01:19:25.000
+lines mean because that's going to take a lot of time and it's a pretty basic knowledge if you are coming from TypeScript ecosystem. Then we'll go ahead and write our open API contracts.
+
+01:19:25.000 --> 01:19:29.000
+So inside contracts the first thing we'll add is to-do.ts.
+
+01:19:29.000 --> 01:19:38.000
+Before that we have to export all the zord schemas. So if you go here index.ts we can export all the created schema like this. Then let's go ahead and
+
+01:19:38.000 --> 01:19:45.000
+create our contracts. Now we are going to use this package called ts rest and it is a pretty extensive package for a
+
+01:19:45.000 --> 01:19:52.000
+lot of functionalities but we are going to use the open API functionality of this package. And before you watch this,
+
+01:19:52.000 --> 01:19:59.000
+I will advise you to take a look at the basics of how open API schema etc work.
+
+01:19:59.000 --> 01:20:07.000
+How you can write a open API schema in pure YAML or JSON and a little bit of reading about TS rest. So this is how
+
+01:20:07.000 --> 01:20:15.000
+it's going to work. The first thing that we'll do is initialize a new contract which is coming from TS REST core. Then
+
+01:20:15.000 --> 01:20:23.000
+we call this function which is get security metadata. And if we check the content of this function, it basically defines open API configs for two
+
+01:20:23.000 --> 01:20:32.000
+different kinds of authentication. One is bearer o which is used by clark authentication middleware. The second one is a service token if we want to
+
+01:20:32.000 --> 01:20:39.000
+communicate between two different services that we can make use of. For now we are not using it but I've added it just for the sake of it. Now going
+
+01:20:39.000 --> 01:20:46.000
+back we are calling this function and getting a metadata object which we are going to pass to each of our API
+
+01:20:46.000 --> 01:20:55.000
+endpoints and this is what our contract is going to look like. If I go here we are passing this whole object inside a
+
+01:20:55.000 --> 01:21:04.000
+C.outer. So we have initialized our contract here and inside C.outer we are passing all our configs. Now each config
+
+01:21:04.000 --> 01:21:12.000
+has a particular structure. If it is a get endpoint then we'll have to pass a query object if it exists. Otherwise we
+
+01:21:12.000 --> 01:21:19.000
+can skip it. If it is something like a post endpoint or a put or patch endpoint then we'll have to pass a body value. So
+
+01:21:19.000 --> 01:21:26.000
+it has a couple of keys which are going to repeat in every single endpoint which is one is a summary. You can describe
+
+01:21:26.000 --> 01:21:34.000
+what this endpoint does. The description is a long format of your summary if you want to add more details. What is the
+
+01:21:34.000 --> 01:21:44.000
+method of this endpoint which is get what is the path which is / todos. Then is the query again we are passing a zord object here of page limit and sort.
+
+01:21:44.000 --> 01:21:52.000
+Again this should also match exactly with our det which we have defined in our go code. Otherwise you are going to
+
+01:21:52.000 --> 01:22:00.000
+face inconsistencies. Then we have also added all the other parameters that we support in our query. We are getting all these errors because we have not
+
+01:22:00.000 --> 01:22:08.000
+imported it. And to import it first we have to run our dev server otherwise the import will not work. So here what you
+
+01:22:08.000 --> 01:22:15.000
+can do you can run b install then bunddev. And after running bundde dev and importing all our zord schemas these
+
+01:22:15.000 --> 01:22:22.000
+errors should be gone. And after the query after you have defined the zord schema for our query the last thing is
+
+01:22:22.000 --> 01:22:29.000
+responses. If the response code is 200 then what should be the expected response type or the expected response
+
+01:22:29.000 --> 01:22:38.000
+schema. In this case we are using this function called schema with pagation which basically takes a particular schema using generics. It returns a
+
+01:22:38.000 --> 01:22:46.000
+object of that particular type inside data and all these other values for total page limit and total pages. And finally we pass the metadata that we
+
+01:22:46.000 --> 01:22:55.000
+created on top. Going to the next endpoint it's going to follow the same pattern. summary, path, method, description, what is the body that we
+
+01:22:55.000 --> 01:23:03.000
+are expecting. Again, this should match with our DTO and what is the response type and similarly for all the other endpoints that you can explore on your
+
+01:23:03.000 --> 01:23:09.000
+own. I'll push this in the GitHub repository and you can spend some time going through how this works, how Zord
+
+01:23:09.000 --> 01:23:18.000
+works, how DS4s etc. Similarly, let's create our other contracts which is the comment.ts is going to look something like this.
+
+01:23:18.000 --> 01:23:27.000
+the same pattern for different different endpoints of our comment APIs. And the last one is our category contract category. Yes, which is going to look
+
+01:23:27.000 --> 01:23:34.000
+like this. And after added all the contracts, we can go to index.ts and initialize the contracts here. The first
+
+01:23:34.000 --> 01:23:43.000
+one is to-do or to-dos all. And this will have to-do contract. Same for comment. This I guess comment. Then the
+
+01:23:43.000 --> 01:23:51.000
+last one is category. After we have this final API contract, we can go ahead and generate our open API.json file. We
+
+01:23:51.000 --> 01:23:59.000
+already have an open API.json here, but it only has the health endpoint. Now that we have added to-do endpoint,
+
+01:23:59.000 --> 01:24:07.000
+comments endpoint and category endpoint, we can generate the updated one. For this, we can cd into packages and open
+
+01:24:07.000 --> 01:24:15.000
+API and run this command which is called bun space gen. After we run this, this particular open api.json file will be
+
+01:24:15.000 --> 01:24:20.000
+completely updated. And if you want to check the script, it comes from here.
+
+01:24:20.000 --> 01:24:27.000
+You go to package.json. We are running this particular script which is gen.ts which exists here which takes the whole
+
+01:24:27.000 --> 01:24:37.000
+contract and generates an openi.json file. This script actually places our file openi.json in two different places.
+
+01:24:37.000 --> 01:24:44.000
+one is inside this package for demonstration purpose but the actual one inside open API.json JSON of our back
+
+01:24:44.000 --> 01:24:51.000
+end. We go to back end static and open API JSON we'll find it here. Now if we
+
+01:24:51.000 --> 01:25:00.000
+start our development server for back end which can go here and run go inside apps back end run task. Then if we go to
+
+01:25:00.000 --> 01:25:08.000
+/8080/d docs let's do a refresh and then finally we can see all our endpoints here. We
+
+01:25:08.000 --> 01:25:15.000
+expand these everything that we declared using our zord schema is available here and all our ts rest contracts are
+
+01:25:15.000 --> 01:25:23.000
+available here and we can test every single API using this whole interface which is coming from scalar. So let's
+
+01:25:23.000 --> 01:25:30.000
+test a couple of endpoints so that we know it's working fine. And for that let's start with get all to-dos. And if
+
+01:25:30.000 --> 01:25:39.000
+you send this the first thing we get a route not found and the reason is we forgot to add / API here. So for that we
+
+01:25:39.000 --> 01:25:49.000
+can go here and in our open API package which is here index.ts ts the server URL
+
+01:25:49.000 --> 01:25:56.000
+we can add / API and let's go ahead and generate the document again /en now
+
+01:25:56.000 --> 01:26:04.000
+coming back here we do a refresh and try the get all to-dos endpoint once more now we are getting unauthorized which is
+
+01:26:04.000 --> 01:26:12.000
+401 because it is expecting a bearer token o but we are not sending it and
+
+01:26:12.000 --> 01:26:19.000
+since we are using clerk for authentication we have to generate a cler our token but we don't have our
+
+01:26:19.000 --> 01:26:31.000
+front end created yet so that we can test our APIs. So we have to go with a different path. First let's log our clerk dashboard. We go to dashboard.
+
+01:26:31.000 --> 01:26:38.000
+This is our tasker app and we don't have any users created it for now. Let's create a dummy user. The user can be
+
+01:26:38.000 --> 01:26:47.000
+testmail.com and the password let's say we keep 1 2 3 4 5 6 7 8. Now this is not an actual
+
+01:26:47.000 --> 01:26:51.000
+user. So we can compromise a little on the password just for testing purpose.
+
+01:26:51.000 --> 01:27:03.000
+And if we create the user, we're getting an error of course that this password has been in online breaches. So we cannot use this. So let's use something else. Let me just type something random.
+
+01:27:03.000 --> 01:27:10.000
+It's test 356 at 98. And the user is created. Now
+
+01:27:10.000 --> 01:27:17.000
+after a user is created what you can do can click on this icon and you can click on impersonate user. Now this is a
+
+01:27:17.000 --> 01:27:26.000
+premium feature. If you are using this on your prod instance you'll have to pay for it. But since this is development we are still testing. We can test it
+
+01:27:26.000 --> 01:27:34.000
+without paying. Press okay. And this will redirect us to a page. And in this page we can retrieve token. But before
+
+01:27:34.000 --> 01:27:41.000
+that let's create a JWT template. Let me close this. Configure JWT templates. JWT
+
+01:27:41.000 --> 01:27:50.000
+template is a concept in clerk where you can customize different different properties of the token that you get after a successful authentication. Since
+
+01:27:50.000 --> 01:27:57.000
+this is a testing token, we want to increase the time the lifetime of the token. For now, the name can be
+
+01:27:57.000 --> 01:28:04.000
+something like API test template. Can keep this as blank. Token lifetime let's
+
+01:28:04.000 --> 01:28:12.000
+say a long value 36500 0 0 0 something right clock this is fine and let's save
+
+01:28:12.000 --> 01:28:21.000
+it token lifetime must be okay let's copy the max value then save it the problem save all right now we have a
+
+01:28:21.000 --> 01:28:28.000
+template called API test let's go to users now let's do the same impersonate user okay and after we are in this
+
+01:28:28.000 --> 01:28:36.000
+screen you can open your developer terminal whatever browser that you use and run this command in your console
+
+01:28:36.000 --> 01:28:44.000
+which is await window.clark cler session get token and in the template you can pass whatever the template that you
+
+01:28:44.000 --> 01:28:54.000
+created which in our case was something like what was it I forgot API test of course let's clear this API test and hit
+
+01:28:54.000 --> 01:29:01.000
+enter and this will print your token you can copy this come to your testing API testing interface scalar in the
+
+01:29:01.000 --> 01:29:09.000
+authentication method select bearer o in the bearer token just paste your token and click Click send. Now we are getting
+
+01:29:09.000 --> 01:29:17.000
+a response which is an empty response of data with an empty array. Page by default one limit 20 total total pages
+
+01:29:17.000 --> 01:29:24.000
+because we have not created any to-dos yet. So let's create a to-do and see if this works or not. We'll just add a
+
+01:29:24.000 --> 01:29:32.000
+particular title which is sample and click send. And a to-do is created. We got the response here. Now if we run get
+
+01:29:32.000 --> 01:29:40.000
+all to-dos, we should get a pagenated response of all the to-dos. Now if we copy this id come to get todo by id here
+
+01:29:40.000 --> 01:29:47.000
+hit send we should get the information of uh to-dos since we have not assigned any category yet the category is coming
+
+01:29:47.000 --> 01:29:54.000
+as null the children is of course an empty array and this does not have any comments yet. Now if we update the to-do
+
+01:29:54.000 --> 01:30:03.000
+but first let's create a category. Now try get all categories of course it's returning an empty array. We create a new category. Let's name this as food.
+
+01:30:03.000 --> 01:30:09.000
+And for color we can let's say # ffff.
+
+01:30:09.000 --> 01:30:19.000
+And let's create it. We have created a category. So now let's copy the ID of this category so that we can assign it to to-do. And let's go to update to-do.
+
+01:30:19.000 --> 01:30:26.000
+Clear everything except for the category ID. And in category ID, let's pass the newly created category ID. And inside
+
+01:30:26.000 --> 01:30:36.000
+the to-do ID, let's copy this one and paste here and hit send. And now the category ID of our to-do has updated.
+
+01:30:36.000 --> 01:30:44.000
+Now if we fetch the information of to-do in category, we should be getting an object with the category information. If you send here, now we are getting the
+
+01:30:44.000 --> 01:30:51.000
+information of our category which is name, food, color is this and the other fields. And if we hit get to-do
+
+01:30:51.000 --> 01:31:00.000
+statistics, we get some information that we have total one to-do and in draft there is one and other status of zero.
+
+01:31:00.000 --> 01:31:04.000
+And similarly let's create a comment.
+
+01:31:04.000 --> 01:31:11.000
+The ID of the to-do is this and the content of the comment let's say guest comment. Let's hit send. The comment is
+
+01:31:11.000 --> 01:31:19.000
+created. Now if we hit the get to-do by id API again in the comments array we should be getting the comment which is
+
+01:31:19.000 --> 01:31:26.000
+test comment right there are also other APIs to test but you get the idea we have this very useful very clean
+
+01:31:26.000 --> 01:31:34.000
+interface provided by our own open API contract which generates an open API.json file and using that scalar
+
+01:31:34.000 --> 01:31:41.000
+provides this whole API testing platform that you can use to test your API before you even have a front end of your own to
+
+01:31:41.000 --> 01:31:48.000
+test. So that's pretty much all for the first version of our to-do app. In the next video, we are going to add the
+
+01:31:48.000 --> 01:31:56.000
+capability of file uploads using our AWS S3 SDK and seala object storage that we
+
+01:31:56.000 --> 01:32:04.000
+created in the first video. And we'll also add chron processes so that every week we can send an overall report of
+
+01:32:04.000 --> 01:32:11.000
+all the to-dos to our user. We can also create a chron process to send an email every day to the user reminding them of
+
+01:32:11.000 --> 01:32:15.000
+their overdue task etc etc. So we'll also cover that in the next video. So stay tuned.

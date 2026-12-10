@@ -1,0 +1,66 @@
+{
+  "chapters": [
+    {
+      "key": "part1",
+      "title": "Part-1: Task Management App in Go (Database migrations, models and DTOs)",
+      "titleAr": "الجزء الأول: قاعدة البيانات والنماذج وDTOS",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "نظرة عامة على المشروع",
+          "order": 0
+        },
+        {
+          "slug": "cloning-the-boilerplate",
+          "title": "نسخ المشروع الأساسي (Boilerplate)",
+          "order": 1
+        },
+        {
+          "slug": "project-renaming",
+          "title": "إعادة تسمية المشروع وتهيئته",
+          "order": 2
+        },
+        {
+          "slug": "environment-configuration",
+          "title": "إعداد متغيّرات البيئة",
+          "order": 3
+        },
+        {
+          "slug": "observability-and-email",
+          "title": "المراقبة والبريد الإلكتروني",
+          "order": 4
+        },
+        {
+          "slug": "object-storage-setup",
+          "title": "تهيئة تخزين الملفات (S3)",
+          "order": 5
+        },
+        {
+          "slug": "database-configuration",
+          "title": "إعداد قاعدة البيانات",
+          "order": 6
+        },
+        {
+          "slug": "api-testing-and-docs",
+          "title": "اختبار الواجهة وتوثيقها",
+          "order": 7
+        },
+        {
+          "slug": "database-schema-design",
+          "title": "تصميم مخطط قاعدة البيانات",
+          "order": 8
+        },
+        {
+          "slug": "data-models",
+          "title": "بناء النماذج (Models)",
+          "order": 9
+        },
+        {
+          "slug": "dto-and-validation",
+          "title": "كائنات النقل والتحقّق (DTOs)",
+          "order": 10
+        }
+      ]
+    }
+  ]
+}

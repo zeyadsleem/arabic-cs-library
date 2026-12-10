@@ -992,6 +992,29 @@
       ]
     },
     {
+      "id": "go-production",
+      "title": "برمجة Go الاحترافية من الصفر",
+      "titleEn": "Production grade Go from scratch",
+      "author": "Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب",
+      "description": "دورة Go الكاملة بالعربية من قائمة تشغيل Sriniously: سبعة فيديوهات في تسع ساعات تقريبًا، مقسومة إلى ٣٧ درسًا — لماذا Go وكيف تتعلّمها من التوثيق الرسمي وقراءة الشيفرة، ثم أساسيات اللغة كاملة (الحزم والدوال والمتغيّرات والتحكّم والبنى والقطاعات والقوائم والواجهات والأجناس والتزامن)، ثم مواصفة اللغة، ثم Effective Go، ثم الأخطاء وبنية المشاريع، وأخيرًا بناء قالب إنتاجي كامل بـ Echo وPostgres وRedis وAsynq وNew Relic. كل درس شرحٌ عربيٌّ مؤلَّف عن الفيديو، مع الشيفرة التي يكتبها الفيديو ولقطات منه، ورابط المقطع والتوثيق الرسمي في المراجع.",
+      "sourceUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPhxPWqrrIvr5ckMepIbMilJ",
+      "repoUrl": "https://github.com/sriniously/go-boilerplate",
+      "officialDocsUrl": "https://go.dev/doc/",
+      "license": "ترجمة عربية غير رسمية وغير تجارية؛ جميع حقوق العمل الأصلي محفوظة لصاحبه ولقناة Sriniously على YouTube",
+      "licenseUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPhxPWqrrIvr5ckMepIbMilJ",
+      "languages": [
+        "Go"
+      ],
+      "status": "translated",
+      "stage": "go",
+      "order": 8,
+      "format": "video",
+      "pages": 37,
+      "completeCourse": true,
+      "note": "دورة على YouTube لقناة Sriniously. كل درس يقابل مقطعًا من الفيديو أو أكثر من فصوله، ومعه رابط المقطع والتوثيق الرسمي على go.dev. قالب الشيفرة الكامل: https://github.com/sriniously/go-boilerplate. الفيديوهات تُشاهَد من قناته الأصلية، والترجمة لم تنشر العمل الأصلي من جديد.",
+      "prerequisites": []
+    },
+    {
       "id": "frontend-architecture",
       "title": "أساسيات معمارية الواجهات الأمامية",
       "titleEn": "Fundamentals of Frontend Architecture",
@@ -1242,22 +1265,51 @@
       "prerequisites": []
     },
     {
-      "id": "backend-first-principles",
-      "title": "هندسة الخلفية من المبادئ الأولى",
-      "titleEn": "Backend from First Principles",
+        "id": "backend-first-principles",
+        "title": "هندسة الخلفية من المبادئ الأولى",
+        "titleEn": "Backend from First Principles",
+        "author": "Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب",
+        "description": "دورة عربية في هندسة الخلفية من المبادئ الأولى: تبدأ بخريطة المجال كله وطريق مهندس الخلفية، ثم ما الخلفية وكيف تعمل ولماذا لا تستطيع الواجهة الأمامية أن تحمل منطقها، ثم بروتوكول HTTP بالتفصيل — الرسائل والرؤوس والأفعال وفرق الأفعال المتكرّرة (idempotent)، وسير عمل CORS، ورموز الحالة، والتخزين المؤقت والتفاوض على المحتوى والضغط والاتصالات الدائمة و TLS — وتُبنى الطبقات بعدها: التوجيه والتسلسل والمصادقة والتحقق والوسطاء وسياق الطلب والخدمات والمستودعات، ثم تصميم REST وقواعد البيانات والتخزين المؤقت والطوابير والبحث والمراقبة والأمان والتوسّع والاختبار والنشر. كل درس شرحٌ عربيٌّ مؤلَّف عن الفيديو، مع الشيفرة والأوامر التي يعرضها الفيديو ولقطاتٍ منه، ورابط الفيديو في المراجع.",
+        "sourceUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1",
+        "officialDocsUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+        "license": "ترجمة غير رسمية وغير تجارية؛ جميع الحقوق في العمل الأصلي محفوظة لمؤلفه ولقناته",
+        "licenseUrl": "https://www.youtube.com/@Sriniously",
+        "status": "in-progress",
+        "stage": "go",
+        "order": 20,
+        "format": "video",
+        "pages": 12,
+        "completeCourse": false,
+        "note": "دورة على YouTube للمؤلف Sriniously، تُبنى على دفعات: الدفعة الأولى خمسة فيديوهات (١٢ درسًا) ثم بقية السلسلة. الترجمة العربية غير رسمية وغير تجارية، والحقوق محفوظة لصاحب العمل الأصلي. المراجع الرسمية: توثيق HTTP على MDN و RFC 9110.",
+        "prerequisites": []
+    },
+    {
+      "id": "go-tasker",
+      "title": "تطبيق إدارة مهام جاهز للإنتاج بلغة Go",
+      "titleEn": "Production Ready Task Management Backend in Go",
       "author": "Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب",
-      "description": "دورة عربية في هندسة الخلفية من المبادئ الأولى: تبدأ بخريطة المجال كله وطريق مهندس الخلفية، ثم ما الخلفية وكيف تعمل ولماذا لا تستطيع الواجهة الأمامية أن تحمل منطقها، ثم بروتوكول HTTP بالتفصيل — الرسائل والرؤوس والأفعال وفرق الأفعال المتكرّرة (idempotent)، وسير عمل CORS، ورموز الحالة، والتخزين المؤقت والتفاوض على المحتوى والضغط والاتصالات الدائمة و TLS — وتُبنى الطبقات بعدها: التوجيه والتسلسل والمصادقة والتحقق والوسطاء وسياق الطلب والخدمات والمستودعات، ثم تصميم REST وقواعد البيانات والتخزين المؤقت والطوابير والبحث والمراقبة والأمان والتوسّع والاختبار والنشر. كل درس شرحٌ عربيٌّ مؤلَّف عن الفيديو، مع الشيفرة والأوامر التي يعرضها الفيديو ولقطاتٍ منه، ورابط الفيديو في المراجع.",
-      "sourceUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1",
-      "officialDocsUrl": "https://developer.mozilla.org/en-US/docs/Web/HTTP",
-      "license": "ترجمة غير رسمية وغير تجارية؛ جميع الحقوق في العمل الأصلي محفوظة لمؤلفه ولقناته",
-      "licenseUrl": "https://www.youtube.com/@Sriniously",
+      "description": "دورة كاملة بالعربية لبناء خدمة إدارة مهام خلفية بلغة Go على طريقة مشاريع الإنتاج: مخطط قاعدة بيانات Postgres والترحيلات، والنماذج وكائنات النقل والتحقّق، ثم طبقات المستودع والخدمة والمعالجات وعقد OpenAPI، ثم رفع الملفات إلى S3 والبريد الإلكتروني والمهام المجدولة (Cron)، وأخيرًا النشر واختبارات التكامل. كل درس شرحٌ عربيٌّ مؤلَّف عن فصل من فيديو الدورة، مع الشيفرة من مستودع الدورة نفسه ولقطة من الفيديو، ورابط الفيديو والمستودع وتوثيق Go الرسمي في المراجع.",
+      "sourceUrl": "https://www.youtube.com/playlist?list=PLui3EUkuMTPgZl1uu9zG4y6hPavp6NeGe",
+      "repoUrl": "https://github.com/sriniously/tasker",
+      "officialDocsUrl": "https://go.dev/doc/",
+      "license": "ترجمة غير رسمية وغير تجارية؛ جميع حقوق العمل الأصلي محفوظة لصاحبه ولقناته",
+      "licenseUrl": "https://github.com/sriniously/tasker/blob/main/LICENSE",
+      "languages": [
+        "Go",
+        "SQL",
+        "TypeScript"
+      ],
       "status": "in-progress",
       "stage": "go",
-      "order": 20,
+      "order": 8,
       "format": "video",
-      "pages": 12,
+      "pages": 11,
       "completeCourse": false,
-      "note": "دورة على YouTube للمؤلف Sriniously، تُبنى على دفعات: الدفعة الأولى خمسة فيديوهات (١٢ درسًا) ثم بقية السلسلة. الترجمة العربية غير رسمية وغير تجارية، والحقوق محفوظة لصاحب العمل الأصلي. المراجع الرسمية: توثيق HTTP على MDN و RFC 9110."
+      "note": "دورة على YouTube للمؤلف Sriniously؛ الترجمة غير رسمية وغير تجارية، وحقوق العمل الأصلي محفوظة لصاحبه. تُنشَر الأجزاء تِباعًا: الجزء الأول (قاعدة البيانات والنماذج) جاهز الآن، والأجزاء الثلاثة الباقية قيد الكتابة. كل درس يقابل فصلًا من الفيديو، وشيفرته من مستودع الدورة: https://github.com/sriniously/tasker.",
+      "prerequisites": [
+        "go-tour",
+        "effective-go"
+      ]
     }
   ]
 }

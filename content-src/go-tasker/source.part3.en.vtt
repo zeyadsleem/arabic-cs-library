@@ -1,0 +1,1576 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In this series, we are building a task management application. And in the last video, we finished our repository layer,
+
+00:00:08.000 --> 00:00:16.000
+our service layer, our handler layer. We also created Zord schema and Open API contracts. And we finally generated our
+
+00:00:16.000 --> 00:00:23.000
+Open API.json file. And we tested most of the APIs in our Scalar interface, which is this one. And in this video,
+
+00:00:23.000 --> 00:00:31.000
+we'll continue our project. And the plan for this video is to wrap up whatever is
+
+00:00:31.000 --> 00:00:40.000
+remaining in our whole project. And there are still quite a lot of modules that we need to add. But the majority of
+
+00:00:40.000 --> 00:00:47.000
+them are the first the ability for to-dos to add attachments which means that we need to add the ability to
+
+00:00:47.000 --> 00:00:56.000
+upload files and download files. And for that we'll be using an S3 compatible storage which is seala object storage.
+
+00:00:56.000 --> 00:01:04.000
+We have already created our keys and added it in ourv file in the first video. So in this one we can directly
+
+00:01:04.000 --> 00:01:12.000
+proceed to our implementation of upload download functionality and also all the endpoints the repository methods
+
+00:01:12.000 --> 00:01:20.000
+services handlers dtos models etc whatever we need for our upload and download feature. After that, we'll
+
+00:01:20.000 --> 00:01:27.000
+proceed to add our crown processes. As I mentioned before, uh it is a to-do management application and you want to
+
+00:01:27.000 --> 00:01:36.000
+set up some crown processes. Processes like every day we'll send a report to our users that uh you have these many
+
+00:01:36.000 --> 00:01:43.000
+tasks that are overdue and we'll also send a weekly report to our users showing them the summary of all the
+
+00:01:43.000 --> 00:01:51.000
+tasks they finished, all the tasks that are pending for the last week. So a couple of chrome processes and the last thing we also want to add some
+
+00:01:51.000 --> 00:01:59.000
+integration tests integration tests using test containers and posgress for testing our repository layer and with
+
+00:01:59.000 --> 00:02:07.000
+that we can finish our project in this video and in the next one we'll go ahead and deploy our project on the cloud so
+
+00:02:07.000 --> 00:02:16.000
+that your users can access it using whatever domain you provide. So let's jump into it. The first thing that we need for our attachments module is
+
+00:02:16.000 --> 00:02:24.000
+creating database support. For that, we'll need to add migrations. Migrations to support attachment feature to our
+
+00:02:24.000 --> 00:02:33.000
+to-dos. So, let's get stop this server and create a new migration migrations
+
+00:02:33.000 --> 00:02:40.000
+new and the name is attachments. This will create a new file. Let's clear that. And the first thing that we need
+
+00:02:40.000 --> 00:02:50.000
+is create a new table called to-do attachments which is going to look like this. Again, it has a couple of default fields which all of our tables have.
+
+00:02:50.000 --> 00:02:58.000
+Then the to-do ID which references the primary key of a row in our to-dos table. The name of the attachment
+
+00:02:58.000 --> 00:03:03.000
+basically the name of the file uploaded by the user who uploaded this file.
+
+00:03:03.000 --> 00:03:10.000
+download key which is the key that we'll get when we upload our file to S3 or several object storage or Cloudflare R2
+
+00:03:10.000 --> 00:03:19.000
+whatever object storage that you use then the size of the file the m type of the file which are not mandatory we have kept it in case we want to record the
+
+00:03:19.000 --> 00:03:26.000
+metadata after this we also want to add a couple of indices and also the trigger so that this field updated at is
+
+00:03:26.000 --> 00:03:34.000
+automatically updated to the current time stamp every time we update our row for that we have created two indices,
+
+00:03:34.000 --> 00:03:42.000
+one on the to-do ID and one on the uploaded file. Next, we have added our trigger to automatically update our updated ad field. The next thing we
+
+00:03:42.000 --> 00:03:49.000
+should do is create our models and videos. So, for models, let's go to our
+
+00:03:49.000 --> 00:03:55.000
+model and to-do. Inside that, we'll create a new file called attach.go.
+
+00:03:55.000 --> 00:04:00.000
+The package will be todo. And this is what our model is going to look like.
+
+00:04:00.000 --> 00:04:07.000
+The model base will embed all the default fields that we need. ID created at and updated at. Then these are all
+
+00:04:07.000 --> 00:04:14.000
+the fields. Since file size and my type are optional fields, we are adding the pointer type here. All the other fields
+
+00:04:14.000 --> 00:04:22.000
+are mandatory. That's why they are of value type. We have to do ID, name, uploaded by and download key. Once we have our model, we can add all the
+
+00:04:22.000 --> 00:04:33.000
+details that we need for our upload and download functionality. So let's go to our DTO and on the bottom here we'll add
+
+00:04:33.000 --> 00:04:40.000
+all our DTOs for our attachments. The first thing is of course we need an endpoint so that we can upload our files
+
+00:04:40.000 --> 00:04:48.000
+to our server and attach it with a particular to-do. For that this is the DTO that we are going to use this upload
+
+00:04:48.000 --> 00:04:56.000
+to-do attachment payload. In the path we are expecting a to-do id and this will send the data the file data in a
+
+00:04:56.000 --> 00:05:06.000
+multi-art form. That's why we are not validating anything here. We'll validate that in our handler layer where we can access the data of our form. Then our
+
+00:05:06.000 --> 00:05:10.000
+default validation logic here. Apart from this we'll need two more endpoints.
+
+00:05:10.000 --> 00:05:17.000
+One to delete our attachments and one to download our attachment. And for downloading a particular attachment,
+
+00:05:17.000 --> 00:05:25.000
+we'll be using a a pre-signed URL flow which basically means that if we want to download a particular file, we will
+
+00:05:25.000 --> 00:05:32.000
+request the front end the client will send a request. It will make an API request to our server to our back end
+
+00:05:32.000 --> 00:05:39.000
+and our back end in turn will make a request to S3 storage or seala object storage or cloud R2 whatever that you
+
+00:05:39.000 --> 00:05:47.000
+are using. The kind of setup we have, you can use any of them, but our back end will make a request to the object storage and it will retrieve a
+
+00:05:47.000 --> 00:05:54.000
+pre-signed URL and we'll send that URL to our front end and then our front end, our client can make a request to that
+
+00:05:54.000 --> 00:06:03.000
+URL so that it can finally download that file. So these are the two details that we are going to use. First is the delete
+
+00:06:03.000 --> 00:06:12.000
+attachment. For this, we'll expect both the ID of the to-do and the ID of the attachment in our path parameter. Then
+
+00:06:12.000 --> 00:06:19.000
+comes our validation logic. Next up, for getting the pre-signed URL or for our download endpoint again is the same. We
+
+00:06:19.000 --> 00:06:31.000
+are expecting to-do ID and attachment ID in the path parameters. That's pretty much all the details that we need for our attachment module. Next, we need to make some changes to our existing stuff.
+
+00:06:31.000 --> 00:06:39.000
+So here if you see in the populated to-do strct when we are fetching the information of a single to-do now we
+
+00:06:39.000 --> 00:06:46.000
+also need to send all the attachments of that to-do. So here we need to add another field called attachments which
+
+00:06:46.000 --> 00:06:54.000
+is going to be the type to-do attachment strct and the tags are going to look
+
+00:06:54.000 --> 00:07:03.000
+like this. This will be attachments and this also will be attachments. We have updated our populated to-do this part.
+
+00:07:03.000 --> 00:07:12.000
+Then we'll also need to update our repository method where we are fetching all the attachments for a particular to-do. So if we go back to to-do
+
+00:07:12.000 --> 00:07:18.000
+repository repository, we need to update two methods. One is get to-do by ID.
+
+00:07:18.000 --> 00:07:25.000
+Here we'll need to add the information about our attachments. Now also get all to-dos. Need to update both the methods.
+
+00:07:25.000 --> 00:07:34.000
+Now going back to our query here where our from statement ends. We need to add one line which is another joint with our
+
+00:07:34.000 --> 00:07:41.000
+to-do attachments table which is going to look like this. Whatever we have up to this point we join that as a left
+
+00:07:41.000 --> 00:07:50.000
+join with todo attachments table. We name the alias as at the condition is at do.do id should be the same as t do ID.
+
+00:07:50.000 --> 00:07:58.000
+Now to fetch the attachments we need to add another section here. So let's add a comma here and enter. Again it's
+
+00:07:58.000 --> 00:08:08.000
+performing the same kind of operation that we have here. But in this case we are fetching all the attachments related to a particular to-do. Same way in get
+
+00:08:08.000 --> 00:08:15.000
+all to-dos API. Let's add a comma here and enter. Paste it. And for this the same thing. Now it will also return all
+
+00:08:15.000 --> 00:08:23.000
+the attachments. For that if you want to test that out first thing we need to up the migrations. So let's expose the
+
+00:08:23.000 --> 00:08:32.000
+variable which is tasker dbdsn. Then let's run migrations. Yes. And our attachments table should be ready. Want
+
+00:08:32.000 --> 00:08:37.000
+to check that out. Let's go to proxmox in the database. Let me select tasker.
+
+00:08:37.000 --> 00:08:44.000
+And here you can see there is a table called todo attachments which means that our migration is successful. Now if we
+
+00:08:44.000 --> 00:08:51.000
+go back let's come here in our scalar interface. If we run this API again
+
+00:08:51.000 --> 00:08:58.000
+first let's start the server run let's come back and send this again and when we do this we'll get another field
+
+00:08:58.000 --> 00:09:06.000
+called attachments for now the array is empty because we have not created any attachment but at least we are fetching all the attachments related to this
+
+00:09:06.000 --> 00:09:14.000
+particular to-do and sending a field and same for get all to-dos API there is a field called attachments next we also
+
+00:09:14.000 --> 00:09:20.000
+need to update the zord schema because that is directly linked to our contract.
+
+00:09:20.000 --> 00:09:27.000
+So if we go to our to-do index.ts in the populated todo zord schema, we need to add the support for attachments here.
+
+00:09:27.000 --> 00:09:36.000
+But before that, we need to create a schema for our attachment. So this is what the schema of attachment should look like. Z to-do attachment and these
+
+00:09:36.000 --> 00:09:44.000
+are all the fields of our attachment which is directly mapped from our database table and our go data structure
+
+00:09:44.000 --> 00:09:54.000
+which is the go struct our model basically. Then let's come here add a field called attachments. This is going to be a dot array of Z to do attachment.
+
+00:09:54.000 --> 00:10:03.000
+And once we add this we should go ahead and generate a new contract a new open APA.json JSON file basically so that it
+
+00:10:03.000 --> 00:10:09.000
+is visible in our scalinder because for now if you go here let's close this and
+
+00:10:09.000 --> 00:10:19.000
+in the response type if you check we are getting comments and children category but there is no field called attachments
+
+00:10:19.000 --> 00:10:26.000
+so we need to update the contract for that let's run genen once we have done this let's open the network tab make
+
+00:10:26.000 --> 00:10:35.000
+sure the cache is disabled then let's refresh after refresh once If you scroll, you should see that the attachment fields is added and this type
+
+00:10:35.000 --> 00:10:42.000
+is also correct. Great. Now that our setup is ready and we have created our model, we have created our DTO. We have
+
+00:10:42.000 --> 00:10:49.000
+added support in the get to-do APIs. The next thing we need is a module which is
+
+00:10:49.000 --> 00:10:58.000
+going to be used for uploading files and getting pre-signed URLs. So for that we need to create a functionality inside
+
+00:10:58.000 --> 00:11:05.000
+lib right and since we are using AWS SDK for the whole thing whether we are using several object storage or cloudflare R2
+
+00:11:05.000 --> 00:11:15.000
+let's name this as AWS so we'll create a folder called AWS and inside this we'll create a file called AWS dot and we'll
+
+00:11:15.000 --> 00:11:22.000
+also create a file called S3 dot which will contain all the logic for dealing with our object storage. Now this the
+
+00:11:22.000 --> 00:11:31.000
+package will be AWS and we'll create a strct for including our S3 client and also an instance of our server so that
+
+00:11:31.000 --> 00:11:39.000
+we get access to our logger our config and DB instance whatever we need. So let's create both of these. This is our server instance. We have created a strct
+
+00:11:39.000 --> 00:11:46.000
+called S3 client and embedded both our server instance and S3 client instance. And this is our initializer function.
+
+00:11:46.000 --> 00:11:55.000
+This is giving us error now. So let's run go mode ID so that the error goes away. Back in stop our server go ID and
+
+00:11:55.000 --> 00:12:01.000
+once that is successful these errors should go away. Actually this is the wrong package. The actual package that
+
+00:12:01.000 --> 00:12:10.000
+we should be using is the v2 one. So in the end let's write v2. Now we have our strct for s3 client. Now here we need a
+
+00:12:10.000 --> 00:12:19.000
+couple of functions. The first function is of course to upload a file and this is what it is going to look like. The name of the function is upload file.
+
+00:12:19.000 --> 00:12:26.000
+This is a receiver method on top of our S3 client. And it takes a context, a name of the bucket, the name of the file
+
+00:12:26.000 --> 00:12:33.000
+and the actual file. And it returns a string and an optional letter. The string will be the key that we finally
+
+00:12:33.000 --> 00:12:41.000
+get after an object or any file is uploaded into our bucket. The first thing that we do is create a unique key
+
+00:12:41.000 --> 00:12:48.000
+for our file. And we do that using a time stamp in the Unix time stamp and embedding it into the end of the file
+
+00:12:48.000 --> 00:12:56.000
+name so that every even if we upload the same file multiple times the names will always be unique. Next up we create a
+
+00:12:56.000 --> 00:13:04.000
+variable for a new buffer and we copy whatever the content of this file into this buffer. And finally we call this
+
+00:13:04.000 --> 00:13:12.000
+method called put object which is coming from our AWS S3 client. and we pass all the required parameters. The parameters
+
+00:13:12.000 --> 00:13:20.000
+are first thing the name of the bucket which we have in our config in our env file. Then the name of the file the key
+
+00:13:20.000 --> 00:13:27.000
+of the file basically which we created here. Then the content of the file which is provided in bytes. Then the content
+
+00:13:27.000 --> 00:13:35.000
+type which we automatically detect based on this detect content type. And finally we execute that. If there are any
+
+00:13:35.000 --> 00:13:44.000
+errors, we return that error. Otherwise, we return the file key that we generated. And this file key will be useful when we want to actually download the file or we want to delete the file.
+
+00:13:44.000 --> 00:13:53.000
+So the next method should obviously be how to download the file. So as I said to download the file, we'll use this workflow called pre-signed URL. And this
+
+00:13:53.000 --> 00:14:02.000
+is how we'll do it. This is the function which is create presigned URL. Takes a context, the bucket name, and the key, which is the key that we generated here.
+
+00:14:02.000 --> 00:14:11.000
+and it returns the string which is basically the URL the pre-signed URL that we get from the AWS server the
+
+00:14:11.000 --> 00:14:18.000
+Savala server or the Cloudflare server we create a new pre-signed client we set an expiration which is around one so
+
+00:14:18.000 --> 00:14:26.000
+this link this particular URL will be valid for the next 1 hour and the client whoever has access to this URL they can
+
+00:14:26.000 --> 00:14:34.000
+download the file they can access the file up to 1 hour using this URL then we just call this function This is pre-sign get object and we pass all the
+
+00:14:34.000 --> 00:14:43.000
+parameters the bucket name the key name and the expiration. If we have any errors we return that otherwise we return the URL that we got from the
+
+00:14:43.000 --> 00:14:49.000
+pre-signed URL. Now that we have upload and download functionality the last thing we need is some way to delete the
+
+00:14:49.000 --> 00:14:58.000
+object from our object storage because when an attachment is deleted we also want to free up some space from our object storage. That's why we are adding
+
+00:14:58.000 --> 00:15:09.000
+this method. This is pretty simple. We take the context and bucket name and the key name and we just call the delete object method of our S3 client. Then we return nil since the object is deleted.
+
+00:15:09.000 --> 00:15:16.000
+There is nothing to return here. And that's pretty much all about our S3 client. Now let's go to our AWS clients
+
+00:15:16.000 --> 00:15:23.000
+so that we can initialize our S3 instance there. Here we also create another strct for our AWS client. We
+
+00:15:23.000 --> 00:15:30.000
+name it as AWS is and inside this we'll embed our S3 client. S3 it's going to
+
+00:15:30.000 --> 00:15:38.000
+hold a pointer to S3 client. After we have this, we need a function to initialize client. This is going to look
+
+00:15:38.000 --> 00:15:47.000
+like this. This is the signature of the function. We take the instance of the server and we return the pointer to our initialized AWS which will have the S3
+
+00:15:47.000 --> 00:15:55.000
+client inside. The first thing that we need to do is initialize the config. But we have a couple of errors here. First is the import error. So we need to run
+
+00:15:55.000 --> 00:16:06.000
+go ID once. Go id. And after that the import errors should go away. Then we have a error here because we have not added our configs for our AWS configs.
+
+00:16:06.000 --> 00:16:15.000
+Let's go inside our config and see inside our config. We need to add another strct here which is type it will
+
+00:16:15.000 --> 00:16:24.000
+have region access key ID secret access key upload bucket and endpoint URL. If you have followed the first video where we copied all this information from
+
+00:16:24.000 --> 00:16:31.000
+seala dashboard then you should already have this in your here. We are just reading it into a strct and in the
+
+00:16:31.000 --> 00:16:38.000
+primary config. Let's just embed it AWS which will be of type A as config and
+
+00:16:38.000 --> 00:16:44.000
+this is going to be the tag. Now if you go back this error should go away now that we have configured our configs for
+
+00:16:44.000 --> 00:16:53.000
+AWS. At this step we are constructing our config. This snippet is taken from the AWS talks using go SDK. Next up,
+
+00:16:53.000 --> 00:17:03.000
+since we are not actually using AWS S3 for this project, we are using several object storage is compatible with AWS S3, but it is not actually AWS servers.
+
+00:17:03.000 --> 00:17:11.000
+That's why we need to add another step so that we can configure a different URL, a different server URL for our
+
+00:17:11.000 --> 00:17:18.000
+object storage, which is going to look like this. If it is AWS S3, then we won't provide an endpoint URL and this
+
+00:17:18.000 --> 00:17:25.000
+step will not be run. But if it is something like seala or cloudflare r2 then we need to configure this so that
+
+00:17:25.000 --> 00:17:33.000
+we'll have a different URL from AWS servers and finally after we have configured the URL we'll load the config
+
+00:17:33.000 --> 00:17:40.000
+and we'll pass whatever config that we have created and finally we'll return the initialized AWS strct with the
+
+00:17:40.000 --> 00:17:48.000
+initialized s3 inside and using this AWS service we can add upload and download functionalities in our app but before
+
+00:17:48.000 --> 00:17:56.000
+that we need to initialize this AWS service first. So let's go to services and here after we initialize our o
+
+00:17:56.000 --> 00:18:04.000
+service we also need to initialize our AWS client. For that we'll just like this we import our AWS package and we
+
+00:18:04.000 --> 00:18:12.000
+create and initialized a new client and we'll pass that client to our to-do service. So here in the end we'll pass
+
+00:18:12.000 --> 00:18:20.000
+AWS client which we are going to use in a bit but for now we'll just pass it so that we don't have to come back here
+
+00:18:20.000 --> 00:18:27.000
+later on. With that we are ready to work on our repository methods for to-do attachment. We'll add the repository
+
+00:18:27.000 --> 00:18:36.000
+method in our to-do repository only since it is part of the to-do module. So let's go to to-do repository which is
+
+00:18:36.000 --> 00:18:42.000
+here and in the end we'll add all the methods for attachment. The first function is going to be get a particular
+
+00:18:42.000 --> 00:18:51.000
+attachment of a to-do and this is what it's going to look like. We take the ID of the to-do the ID of the attachment and we return an instance of the to-do
+
+00:18:51.000 --> 00:18:59.000
+attachment model. And the query is pretty straightforward. Select star from to-do attachments where to do ID is this attachment ID is this. Run the query. If
+
+00:18:59.000 --> 00:19:06.000
+error handle it here otherwise collect the row and store it inside the attachment strct. If there are no rows
+
+00:19:06.000 --> 00:19:13.000
+send a not found error that attachment not found otherwise return the attachment. Same way we also need a
+
+00:19:13.000 --> 00:19:21.000
+method for fetching all the attachments of a single and for that we take the context take the ID of the to-do and the
+
+00:19:21.000 --> 00:19:29.000
+query is pretty similar. Select star from to-do attachments where to-do id is this and order by created at descending so that we fetch the recently created
+
+00:19:29.000 --> 00:19:38.000
+attachments first and these are the same thing boiler that we have error handling and d serialization and return the result and in the end we also need a
+
+00:19:38.000 --> 00:19:45.000
+function for deleting a attachment for this we take the ID of the to-do the ID of the attachment and we just run a
+
+00:19:45.000 --> 00:19:52.000
+delete statement where to-do ID is this attachment ID is this then we run exec because we don't expect anything in
+
+00:19:52.000 --> 00:20:00.000
+return then if rows affected is zero which means that we cannot find anything with these conditions that's why we send
+
+00:20:00.000 --> 00:20:08.000
+a not found error with attachment not found otherwise we return null and in the end in the handler layer we'll return the status code of 204 which is
+
+00:20:08.000 --> 00:20:16.000
+no content and that takes care of our repository methods next we'll have to go to service the first thing that we need
+
+00:20:16.000 --> 00:20:25.000
+to do is take the AWS kind in to-do service so here Let's create another field called AWS client. This will have
+
+00:20:25.000 --> 00:20:33.000
+an instance of the AWS truck and in the initializer function also we need to take as client which will pass from the
+
+00:20:33.000 --> 00:20:41.000
+services truck. Then in the end here AWS client which will be AWS client. Now that to-do service has access to our AWS
+
+00:20:41.000 --> 00:20:48.000
+client, we can perform upload and downloads. The first function that we need for the service layer is to upload
+
+00:20:48.000 --> 00:20:57.000
+a new attachment. And this is what it's going to look like. We have a method called upload to-do attachment. It is going to take a context from the handler
+
+00:20:57.000 --> 00:21:04.000
+layer. ID of the user, ID of the to-do, and the file which is a multiart file which we are going to send from our
+
+00:21:04.000 --> 00:21:08.000
+client or our front end. Again, the same pattern that we do in our service layer.
+
+00:21:08.000 --> 00:21:17.000
+We take out the logger from our middleware. Then we check that whether this particular to-do exists or not which we are passing from our handler
+
+00:21:17.000 --> 00:21:27.000
+layer. If it exists, we proceed. At this step, we try to access the file, whatever file that we have received in the format of multipart. If we cannot,
+
+00:21:27.000 --> 00:21:34.000
+we send a bad request error. Otherwise, we proceed and we defer the closing of the file so that this statement will run
+
+00:21:34.000 --> 00:21:41.000
+at the end of this function even if we forget to add this at the end. That's the user defer. Then we finally call the
+
+00:21:41.000 --> 00:21:49.000
+upload file function using our S3 client where we pass our context request context. the name of our bucket which we
+
+00:21:49.000 --> 00:21:54.000
+are getting from our config. The name of our file with a prefix of to-do/attachments.
+
+00:21:54.000 --> 00:22:03.000
+Then the file content itself if there is some error while uploading this file then we return here. At the next step we are trying to detect the mime type which
+
+00:22:03.000 --> 00:22:11.000
+is basically what is the format of the file whether it is a PDF whether it is an image we are trying to detect that and after we detect it we store it
+
+00:22:11.000 --> 00:22:19.000
+inside this variable called mime type so that we can store it in our to-do attachment row. And finally we call our repository method to upload a to-do
+
+00:22:19.000 --> 00:22:27.000
+attachment which creates a new row in the attachments table for this particular attachment for which we are getting error because we forgot to
+
+00:22:27.000 --> 00:22:36.000
+create this particular method. This should be todo ID. So let's go ahead and create this method which we forgot to add. Let's go to the end. In the end
+
+00:22:36.000 --> 00:22:45.000
+we'll create this method which is upload to-do attachment which will take all the information that it needs for creating a new row inside to-do attachments table.
+
+00:22:45.000 --> 00:22:56.000
+Then it executes this query and returns the final created attachment. Now we don't have the error here. Then we call the repository method here. If there are any errors, we return and log the error.
+
+00:22:56.000 --> 00:23:03.000
+Otherwise, we log the information that a new attachment is created and we return the new attachment back to our client.
+
+00:23:03.000 --> 00:23:12.000
+After this, we also need a method for deleting attachment, which is going to look like this where first we take out
+
+00:23:12.000 --> 00:23:20.000
+the logger from our middleware. Then we check whether this particular to-do exists or not. Then we try to fetch that particular attachment from our database.
+
+00:23:20.000 --> 00:23:29.000
+If that does not exist, we return from this point. And finally, we run our repository method to delete that attachment from our database. After that
+
+00:23:29.000 --> 00:23:37.000
+is successful, we spin off a new go routine so that asynchronously without blocking the response of this request,
+
+00:23:37.000 --> 00:23:46.000
+we we delete the particular object from our object storage. That's what this part of the code is doing. And in the end we just return nil because we intend
+
+00:23:46.000 --> 00:23:53.000
+to return the response as 204 which is no content. Finally one last method that we need is to get the pre-signed URL so
+
+00:23:53.000 --> 00:24:02.000
+that the front end can implement the download functionality which is going to look like this. First we check whether the to-do exists or not. Then we try to
+
+00:24:02.000 --> 00:24:11.000
+fetch that particular attachment. If we cannot we return from that point. In the end, we call this function that we created in our S3 client to create a new
+
+00:24:11.000 --> 00:24:18.000
+pre-signed URL. And finally, we return the URL back to our client which it can use to download the file or access the
+
+00:24:18.000 --> 00:24:24.000
+file. And finally, we need to go to our handler layer to add the methods there.
+
+00:24:24.000 --> 00:24:32.000
+Going back our handler to-do handler and in the end, we'll add three methods which we just added. The first one is
+
+00:24:32.000 --> 00:24:40.000
+upload to-do attachment. Here we are adding some extra steps. It is not like the other handlers because we have to
+
+00:24:40.000 --> 00:24:47.000
+handle our multiart form here. It's just a couple of validations. First we check if a particular multiart form exists or
+
+00:24:47.000 --> 00:24:57.000
+not. If it does not we send a new bad request error. Then we check whether at least a single file exists or not. If it does not then we send an error there.
+
+00:24:57.000 --> 00:24:59.000
+Then we check if multiple files exist.
+
+00:24:59.000 --> 00:25:08.000
+Since in this endpoint we are only supporting say single file. If the client is sending multiple files, we send an error there. Finally, we pass
+
+00:25:08.000 --> 00:25:16.000
+our to-do ID and the content of the file to our service layer. Here we are getting an error because of a data type
+
+00:25:16.000 --> 00:25:22.000
+mismatch. So, let's go to here. Instead of string, this should be a UU ID dot UU
+
+00:25:22.000 --> 00:25:31.000
+ID. Let's copy that. We'll also need this here and here, here and here. Now, going back to our handler, the error
+
+00:25:31.000 --> 00:25:39.000
+should go away. Then for delete attachment, it is pretty straightforward. We are just calling our service layer method and passing the response. And for getting the pre-signed
+
+00:25:39.000 --> 00:25:48.000
+URL, we're doing the same thing. We are calling our service layer for fetching the URL and we are constructing a new strct which has a field called URL and
+
+00:25:48.000 --> 00:25:55.000
+we are sending that as a response. And that's all about our handler layer. And finally, we'll have to add this in our
+
+00:25:55.000 --> 00:26:04.000
+routes. If we go to to-do route which is this file in the end we can add a couple of routes for our attachments. We create
+
+00:26:04.000 --> 00:26:12.000
+a new new group with the /ash attachments. First endpoint is for uploading a new attachment. Then we have an endpoint for delete and also one
+
+00:26:12.000 --> 00:26:20.000
+endpoint for getting the preset URL for that attachment so that the client can download it or access it. And even though we have created these routes and
+
+00:26:20.000 --> 00:26:31.000
+handlers here, but in order to test this, we have to add these endpoints to our contract that in our scalar interface, we can upload files and check if this whole thing is working or not.
+
+00:26:31.000 --> 00:26:39.000
+So let's go to our contract is todo.s and in the end I'll add all the endpoints for our attachments. First
+
+00:26:39.000 --> 00:26:48.000
+thing is upload to-do attachment and here the content type is multiart form data. That is the only difference and the response is a to-do attachment.
+
+00:26:48.000 --> 00:26:56.000
+Delete the response is a 204 and for getting a pre-signed URL the response is a URL. With that we can go ahead and
+
+00:26:56.000 --> 00:27:04.000
+generate a new contract. So inside open API package we can run gen which will update our open API.json file and we
+
+00:27:04.000 --> 00:27:13.000
+also need to start our server and that starts our server. Let's go to our scalar interface which is this and let's
+
+00:27:13.000 --> 00:27:21.000
+refresh. Disable cache is on and let's hit refresh. And here we have our endpoints for uploading, deleting and
+
+00:27:21.000 --> 00:27:30.000
+getting the preset URL. So let's upload a new document and see if it's working or not. First we need to add the token here. So the previously copied token
+
+00:27:30.000 --> 00:27:38.000
+start here. Paste the token here and send it. Great. invalid UID length. We
+
+00:27:38.000 --> 00:27:47.000
+need to pass the id of the to-do. We do get all to-dos. Let's copy the ID of a particular to-do and let's pass it here.
+
+00:27:47.000 --> 00:27:55.000
+Then we are getting the error that no file found of course because you have to upload a file. Let me add a file here
+
+00:27:55.000 --> 00:28:05.000
+and hit send. And we can see that the file is uploaded and we have got the key of the file and it is assigned to to-do.
+
+00:28:05.000 --> 00:28:12.000
+So now if you go to get all to-dos and run this in the attachments we are getting our file the mime type is PDF
+
+00:28:12.000 --> 00:28:18.000
+the file size is this is the download key etc. Now if you want we can go to our seal dashboard the dashboard let's
+
+00:28:18.000 --> 00:28:27.000
+go to object storage section tasker and in todos attachments you can see our file here it's working and let's see
+
+00:28:27.000 --> 00:28:36.000
+pre-signed URL flow also. So, if you go here, we need two things. One is the ID of the to-do. Let's paste that here. And
+
+00:28:36.000 --> 00:28:45.000
+also the attachment ID. Copy that and paste it here. And let's send it which gives us a URL. Let's copy that. And
+
+00:28:45.000 --> 00:28:50.000
+let's see if we can paste it here. We have to get rid of the extra characters.
+
+00:28:50.000 --> 00:28:58.000
+And also, great uh we can access the file here, which means the whole upload download functionality is working. And
+
+00:28:58.000 --> 00:29:06.000
+with that we have finished our attachments module. For the chron process the requirement is we want to send our users daily report daily
+
+00:29:06.000 --> 00:29:15.000
+reminders for their overdue tasks and also weekly report of what are all the tasks they completed this week what are the tasks that are pending etc. And we
+
+00:29:15.000 --> 00:29:23.000
+need a couple of modules for the whole thing to work. First thing is we need to create all the repository methods so
+
+00:29:23.000 --> 00:29:30.000
+that we can use that to fetch the data that we need which we can send to our users. Once we have that the next thing
+
+00:29:30.000 --> 00:29:39.000
+that we need is we have to create a couple of email templates that we can send our users and after that we have to create email jobs or background
+
+00:29:39.000 --> 00:29:48.000
+processing job which is actually going to send the emails. Then finally we'll have to create our chron registry. This is going to trigger the background job.
+
+00:29:48.000 --> 00:29:57.000
+Then background job is going to send the email to our users. Let's start with the repository method so that we have an
+
+00:29:57.000 --> 00:30:04.000
+idea of what is the data that we are sending to our users. So let's go to the bottom of our to-do repository. We'll
+
+00:30:04.000 --> 00:30:13.000
+add all the functions that we need for our requirements. Great. The first function that we need is this one which
+
+00:30:13.000 --> 00:30:21.000
+is get all the to-dos due in ours. So we'll pass a value for this hours variable and by default it is going to
+
+00:30:21.000 --> 00:30:30.000
+be 24 hours and what this method is doing is we are fetching all the to-dos of all users basically and the
+
+00:30:30.000 --> 00:30:38.000
+requirement is there should be a due date. Due date should not be null. In that case, there is no sense in getting the overdue to-dos. Right? We cannot
+
+00:30:38.000 --> 00:30:47.000
+know that the due date should not be null and we are fetching all the to-dos in the last 24 hours which are not in
+
+00:30:47.000 --> 00:30:54.000
+the status of completed or archived. And that's what this query is going to return us. And this is as we already
+
+00:30:54.000 --> 00:31:03.000
+know is the boiler plate to finally load our fetch to-dos into this variable which is to-dos which is a slice of our to-do strct. That is the first function.
+
+00:31:03.000 --> 00:31:11.000
+Then we also have a similar function which is get overdue to-dos which is almost the same as the above function but in this case we don't have the
+
+00:31:11.000 --> 00:31:18.000
+requirement of hours which are basically fetching all the to-dos before the current time stamp which are not in the
+
+00:31:18.000 --> 00:31:26.000
+status of completed or archived. Next we have a function called get completed to-dos older than and the requirement
+
+00:31:26.000 --> 00:31:34.000
+for this is we are passed a particular time a time stamp which is a date and a time and we are fetching all the to-dos
+
+00:31:34.000 --> 00:31:40.000
+that are older than that particular time stamp. That's the use of this function.
+
+00:31:40.000 --> 00:31:47.000
+The next function is pretty straightforward. We pass a slice of a bunch of to-do ids and for all those
+
+00:31:47.000 --> 00:31:54.000
+to-dos we make the status as archived and we don't need the updated now since we are already doing that using a
+
+00:31:54.000 --> 00:32:02.000
+trigger. So that's pretty much all this function does and we use this because we want to provide users a functionality
+
+00:32:02.000 --> 00:32:10.000
+that after 1 month all their to-dos which are in the status of completed they automatically are converted to the
+
+00:32:10.000 --> 00:32:18.000
+status of archived so that they don't clutter their dashboard. Next up, we need a function for fetching all the data that we need to send a weekly
+
+00:32:18.000 --> 00:32:25.000
+report for all users. And this is what going to look like. But first, we have to create the strct to send this data
+
+00:32:25.000 --> 00:32:35.000
+in. So let's go to our to-do model and somewhere let's paste. We have this strct which has user ID, created count,
+
+00:32:35.000 --> 00:32:42.000
+completed count, active count, and overdue count. Basically different different parameters for the number of to-dos that the users have. Now going
+
+00:32:42.000 --> 00:32:50.000
+back this error is gone and in this query what we are doing we are passed a start date and an end date and for that
+
+00:32:50.000 --> 00:32:59.000
+time frame we are fetching different different metrics. The first metrics is basically how many to-dos are created in that time frame. Similarly the next
+
+00:32:59.000 --> 00:33:06.000
+metrics is how many to-dos are completed in that time frame. Next one how many are active and the definition of active
+
+00:33:06.000 --> 00:33:13.000
+is the status should not be either completed or archived. And the next is overdue which is which is the same as
+
+00:33:13.000 --> 00:33:23.000
+active but the due date is already passed for that we collect all these metrics and store it in this particular struct and return it as a response here.
+
+00:33:23.000 --> 00:33:30.000
+Similarly for the next function we are fetching all the completed to-dos for the user but except this time we are
+
+00:33:30.000 --> 00:33:38.000
+returning all the populated to-dos instead of the lean format and we have already seen this query which is pretty much the same as get to-do by ID. So
+
+00:33:38.000 --> 00:33:47.000
+this is collecting all the to-dos. It's also collecting the category, the populated category, the children and the comments of that to-do. Next, we have a
+
+00:33:47.000 --> 00:33:55.000
+function for fetching all the overdue to-dos for a user. In the previous one, we are fetching all the to-dos which are completed. But in this this one, the
+
+00:33:55.000 --> 00:34:03.000
+data structure is pretty much the same, but here we are fetching all the to-dos which are overdue. With that, we are done with all the repository methods
+
+00:34:03.000 --> 00:34:12.000
+that we are going to need for implementing our chron process. So next up we should go ahead and implement email templates that we are going to
+
+00:34:12.000 --> 00:34:22.000
+send to our users. For that we'll have to go to our packages and inside emails we'll be creating new templates. For now we only have welcome only one template.
+
+00:34:22.000 --> 00:34:24.000
+We'll add more templates here just now.
+
+00:34:24.000 --> 00:34:33.000
+So we'll need three more different types of templates. The first one is due date reminderx and we are going to define it using
+
+00:34:33.000 --> 00:34:42.000
+react email. And this is what the whole email is going to look like. I'm not going to explain how React email usage works which you can explore yourself.
+
+00:34:42.000 --> 00:34:51.000
+But this we are going to compile it so that it generates a pure HTML template which we will be able to send using our
+
+00:34:51.000 --> 00:34:58.000
+recent Go SDK. Let's check if replace all the instance of Alfred with tasker
+
+00:34:58.000 --> 00:35:06.000
+and that should be enough. Next up, we also need a template for overdue
+
+00:35:06.000 --> 00:35:13.000
+notification. And this is what it's going to look like. Let's also replace this with tasker. And the third template
+
+00:35:13.000 --> 00:35:22.000
+is our weekly report. Weekly report dot dsx. And this is going to be the content of that. Here also we can replace it.
+
+00:35:22.000 --> 00:35:33.000
+Great. With that we have defined all our templates in react email. And to generate the HTML templates, we have a script here which is the export script.
+
+00:35:33.000 --> 00:35:40.000
+So let's cd into our packages/ emails. And let's run one. And after we
+
+00:35:40.000 --> 00:35:53.000
+run this, if we go to our backend folder, which is templates, here we have all the newly created HTML files, which we'll use to send our users the emails.
+
+00:35:53.000 --> 00:36:00.000
+Perfect. Now that we have our templates ready, we can go ahead and work on our background job processing for sending
+
+00:36:00.000 --> 00:36:08.000
+these emails. We have kept all our background job processing config inside lib inside job. So first let's define
+
+00:36:08.000 --> 00:36:14.000
+our task. For now we only have email welcome task. We'll need two more tasks.
+
+00:36:14.000 --> 00:36:21.000
+One is for reminder and one is for weekly reports. Then we also need to define the data structure for our
+
+00:36:21.000 --> 00:36:29.000
+reminder email task which is going to look something like this which should be Google. For our reminder email task, we
+
+00:36:29.000 --> 00:36:37.000
+have a user ID, the to-do ID, the to-do title, the due date and the type of the task which can either be due date
+
+00:36:37.000 --> 00:36:42.000
+reminder or overdue notification. Both come under the same reminder email task.
+
+00:36:42.000 --> 00:36:50.000
+And to run this task to push this task into our queue, we need a function for that which is going to be this. It's
+
+00:36:50.000 --> 00:36:59.000
+going to take an async client, our background job processor. The task of type reminder email task that we just declared here, the strct. Then it's
+
+00:36:59.000 --> 00:37:07.000
+going to marshall the whole strct into a JSON, a bytes format. Then it's going to create a new task with maximum three
+
+00:37:07.000 --> 00:37:16.000
+retries, default Q and the timeout of 30 seconds with the task type of reminder and this is the payload and it is going
+
+00:37:16.000 --> 00:37:24.000
+to push this particular task into our queue. Same way we also need a strct for our weekly reminder task which is going to be this one. It has a user ID the
+
+00:37:24.000 --> 00:37:29.000
+week start and weekend. When do we consider the week to be start and end?
+
+00:37:29.000 --> 00:37:40.000
+The different different counts for example completed, active, overdue, and also information of our completed to-dos and overdue to-dos, which are going to be the populated to-dos struck format.
+
+00:37:40.000 --> 00:37:49.000
+And after this, we'll also need a function to push this task into the queue. And this is going to be NQ weekly report email. This is going to take an
+
+00:37:49.000 --> 00:37:59.000
+async client, a task of type weekly report email task. Then it is going to convert it into JSON bytes. Create a new task and push it finally into the cube.
+
+00:37:59.000 --> 00:38:06.000
+With that we have defined our email task. Now we also need to define the handlers. The handlers which are
+
+00:38:06.000 --> 00:38:14.000
+actually going to execute this task. For now we just pushed this task into our queue. But we also need handlers. The
+
+00:38:14.000 --> 00:38:22.000
+consumers basically who are going to take this task out of this skew and they are going to execute it. And we keep those inside our handlers go file. So
+
+00:38:22.000 --> 00:38:29.000
+let's minimize this which is already implemented. The first task that we need to create is handle reminder email task.
+
+00:38:29.000 --> 00:38:37.000
+The first email type and this is what the function is going to look like. Uh we create a new function called handle reminder email task. We take the context
+
+00:38:37.000 --> 00:38:46.000
+and a task type is of asyncq task and return an optional error. Then we unmarshall whatever the JSON bytes that
+
+00:38:46.000 --> 00:38:54.000
+we get from that task into a variable which is of this truck. Basically in the previous step where we are pushing the task into the queue we are marshalling
+
+00:38:54.000 --> 00:39:00.000
+it but when we are trying to execute this particular task we need to marshall it so that we can access the different
+
+00:39:00.000 --> 00:39:09.000
+fields using our gostruct we add a very comprehensive log for debugging purposes then we move on the first thing that we
+
+00:39:09.000 --> 00:39:17.000
+need to do is we need to fetch the email of the user using the user ID that we got from this task for that we need to
+
+00:39:17.000 --> 00:39:29.000
+access our o service so first Let's go to job.go and here we need to add two things. First is our o service and second is our email client of course.
+
+00:39:29.000 --> 00:39:37.000
+Now o service it is going to be an interface in case we change our authentication provider later on. So this interface is going to have one
+
+00:39:37.000 --> 00:39:45.000
+method which is get user email and that is going to return a string and an optional error and it will take a user
+
+00:39:45.000 --> 00:39:53.000
+ID and a context. We also need a way to set this o service here. So for this we'll add a new receiver method for set
+
+00:39:53.000 --> 00:40:00.000
+o service which is going to take the pointer to the job service and embed this o service into the job service. Now
+
+00:40:00.000 --> 00:40:09.000
+going back that we had reached here at this point using this method get user email we will be able to get the email
+
+00:40:09.000 --> 00:40:16.000
+of the user but before that we actually need to implement the get user email method on our o service but we'll come
+
+00:40:16.000 --> 00:40:25.000
+back to that later on. First let's go through this handler. After fetching the email of the user we reach here and this is a switch statement because a reminder
+
+00:40:25.000 --> 00:40:33.000
+email task can be of two types. One is a due date reminder and then is an overdue notification. So depending on what
+
+00:40:33.000 --> 00:40:40.000
+exactly is the task type we need to send different different data inside it. So for inside email client we need to add
+
+00:40:40.000 --> 00:40:49.000
+two methods here. One is for sending due date reminder and another one for sending overdue notification. So let's go to our email client. Let's populate
+
+00:40:49.000 --> 00:40:57.000
+these fields. We first we need to add different different templates that we created which are going to be these three. Then let's go to emails. We need
+
+00:40:57.000 --> 00:41:03.000
+to add different different methods to send different different types of emails. For that, let's add them here.
+
+00:41:03.000 --> 00:41:11.000
+After adding all the templates that we created in our React email package, we need to add the identifiers here. Then post that we need to add a couple of
+
+00:41:11.000 --> 00:41:19.000
+functions here for sending due date reminder email, overdue notification email or weekly report email. And all the functions pretty much do the same
+
+00:41:19.000 --> 00:41:28.000
+thing. they construct a map for all the template data that the email needs to send to the user and they pass that particular map into this send email
+
+00:41:28.000 --> 00:41:36.000
+function. The same thing for this function and same thing for this function. After we define all these functions in our email client, we come back to our job processing handler.
+
+00:41:36.000 --> 00:41:44.000
+Depending on the type of the task, we trigger that particular method from our email client. If there are any errors, we return from that point otherwise we
+
+00:41:44.000 --> 00:41:53.000
+log it and return null. So our handle reminder email task is successful. And the last handler that we need is handling our weekly report email and
+
+00:41:53.000 --> 00:42:02.000
+this will also follow the same structure. We unmarshall whatever the data that we need from our cube. Then we log a comprehensive log for debugging
+
+00:42:02.000 --> 00:42:10.000
+purpose. Then we get the email of the user using our o service. Then we send the weekly report email using this email
+
+00:42:10.000 --> 00:42:18.000
+client method. If we encounter any error, we log it. Otherwise, it's successful. And that's pretty much all about the job handlers that we need to
+
+00:42:18.000 --> 00:42:26.000
+add here. We added a receiver method that we can call this set o service on our job service. So we actually need to
+
+00:42:26.000 --> 00:42:34.000
+call this somewhere. So we can do that in our services.go file. And here after initializing our o service we can call
+
+00:42:34.000 --> 00:42:42.000
+this method on top of our job service we are calling this method is set o service which is giving a type error. Here we go
+
+00:42:42.000 --> 00:42:50.000
+here. I think there must be some kind of error. Okay, I got it. This error is because o service that we currently
+
+00:42:50.000 --> 00:42:59.000
+have, it does not really implement the get user email method. So we actually need to implement it to satisfy the
+
+00:42:59.000 --> 00:43:07.000
+interface. So if we go to our o service, we don't really have any receiver method. So let's add the get user email
+
+00:43:07.000 --> 00:43:15.000
+method here. We need to import this cler user. Let's add it in the end. And what we are doing here, we are taking the
+
+00:43:15.000 --> 00:43:22.000
+context and the ID of the user and we are just calling clerk's API which is clerk user.get and we pass the user ID
+
+00:43:22.000 --> 00:43:26.000
+and using that we are extracting the email address and we are returning it.
+
+00:43:26.000 --> 00:43:34.000
+Now if you go here the error should be gone because we now have a method called get user email. Great. Now in our job
+
+00:43:34.000 --> 00:43:41.000
+all the handlers are present but these are still not used yet. So if we go back
+
+00:43:41.000 --> 00:43:49.000
+and in our job, we actually need to initialize our handlers here using our Mox handler funk. So let's add the two
+
+00:43:49.000 --> 00:43:58.000
+types of handler that we just created, which is one is handle reminder email task and the second one is handle email task. And if you come here, it is now
+
+00:43:58.000 --> 00:44:05.000
+pretty much complete. Great. Now that our email templates are ready, our background job processing modules are
+
+00:44:05.000 --> 00:44:13.000
+ready, the final piece of this module is the chrome process. And the way we are going to deploy our chrome processes is
+
+00:44:13.000 --> 00:44:20.000
+going to be through Savala. They have a dedicated feature for deploying your crown modules, how to trigger them, how
+
+00:44:20.000 --> 00:44:28.000
+often trigger them, etc., etc. So the actual code for triggering our crowns or crown jobs will not be in our codebase.
+
+00:44:28.000 --> 00:44:36.000
+It will be in our infrastructure level when we deploy our application. But the executables the functions or the modules
+
+00:44:36.000 --> 00:44:44.000
+that is going to get triggered that part we have to write and then we'll provide the address of that module to our infra
+
+00:44:44.000 --> 00:44:51.000
+where we are going to deploy and it is going to hit that particular function in that particular interval to trigger this
+
+00:44:51.000 --> 00:44:58.000
+chron process. So that is the final piece that we have to write now which is the chron module. For this, let's create
+
+00:44:58.000 --> 00:45:08.000
+a new folder inside our internal called chron. The first thing that we have to keep here is the whole chron job strct.
+
+00:45:08.000 --> 00:45:16.000
+This is going to contain pretty much all the different types of services. For that, let's create a file called base.go. The package name is chron. And
+
+00:45:16.000 --> 00:45:25.000
+we are going to create a strct called the job context. And this is what it's going to look like. Has a couple of fields. One is an instance of our
+
+00:45:25.000 --> 00:45:31.000
+config, an instance of our server, an ACQ client because this chron command or
+
+00:45:31.000 --> 00:45:40.000
+this chron job is going to in turn trigger our background job processing server. It is going to push tasks into our queue but it won't actually send the
+
+00:45:40.000 --> 00:45:49.000
+emails. The email sending part that is going to happen through our radius q through using asyncq and our background job processing consumers. Then an
+
+00:45:49.000 --> 00:45:56.000
+instance of our repositories and our log service. We are doing this because our backend service which is going to run
+
+00:45:56.000 --> 00:46:05.000
+our API that is completely different from our chron job. This is a completely different standalone module which is the
+
+00:46:05.000 --> 00:46:12.000
+chron command or chron executables which has nothing to do with our API server and that's why we also have to embed
+
+00:46:12.000 --> 00:46:20.000
+pretty much all the services all the instances that this executable needs inside this strct. After this we need a
+
+00:46:20.000 --> 00:46:28.000
+initializer function for this which is going to look like this. The name is new job context and it is going to return an instance of the job context and
+
+00:46:28.000 --> 00:46:36.000
+somewhere here it is calling the init job client to initialize our clients for our chron jobs. For that we have to
+
+00:46:36.000 --> 00:46:44.000
+create a function which is going to be here is called init job client which is basically creating a radius config and
+
+00:46:44.000 --> 00:46:52.000
+creating a new asyncq client and returning that client for our background job processing. Then we'll also need a
+
+00:46:52.000 --> 00:47:00.000
+method so that we can gracefully shut down this chron job. And here we are just closing our database pool our
+
+00:47:00.000 --> 00:47:08.000
+radius instance our background job client and our log service. After this we can go through this initializer
+
+00:47:08.000 --> 00:47:14.000
+function where we are loading our config. We are initializing our log service which is a zero log service.
+
+00:47:14.000 --> 00:47:22.000
+Then our new relic service and then we are creating our new database instance with pooling and our radius client and
+
+00:47:22.000 --> 00:47:29.000
+we are passing all of that into our server strct. Then we are also initializing our background job processing client through this function
+
+00:47:29.000 --> 00:47:36.000
+that we declared here. Finally we are creating our repositories by passing the server instance and then in the end we
+
+00:47:36.000 --> 00:47:45.000
+are returning our instance of job context with config server our background job processing client our repositories and our log service. Then
+
+00:47:45.000 --> 00:47:52.000
+comes the interesting part. So in our chron process we are going to define different kinds of chron jobs and all of
+
+00:47:52.000 --> 00:47:59.000
+them will have certain kinds of characteristics. To cover all of them without repeating our code, we can
+
+00:47:59.000 --> 00:48:06.000
+create an interface which is called the job interface and it will have three different methods. One is name, second
+
+00:48:06.000 --> 00:48:15.000
+is description and a method for actually running that particular job. It will take a context and take an instance of job context which is this particular
+
+00:48:15.000 --> 00:48:22.000
+strct that we are returning and then it will return an optional error which is actually going to run our prawn job.
+
+00:48:22.000 --> 00:48:29.000
+Next we define a strct which is called job runner which has two fields. One for our job which is the actual chron job.
+
+00:48:29.000 --> 00:48:36.000
+Then our job context which has all the required fields like server our config our logger service and our repositories.
+
+00:48:36.000 --> 00:48:44.000
+And to initialize this new job runner we create a new function which takes a job and returns a instance of a job runner
+
+00:48:44.000 --> 00:48:52.000
+by initializing a new job context. And finally we need a method to actually run the chron jobs. And that's going to be
+
+00:48:52.000 --> 00:48:58.000
+this run method. First we are closing our context when this function returns.
+
+00:48:58.000 --> 00:49:07.000
+Then we are logging that we are starting our chron job. We are creating a new context. And then we are actually calling our run function of our chron
+
+00:49:07.000 --> 00:49:15.000
+job. If there are any errors we log the error and return it. Otherwise we say chron job completed and return null. And that's the base setup that we need.
+
+00:49:15.000 --> 00:49:25.000
+After this we can go ahead and create our chron jobs. This is going to be V9 com.
+
+00:49:25.000 --> 00:49:33.000
+For that we'll create a new file called jobs. Here we'll define all our chron jobs. So let's define them one by one.
+
+00:49:33.000 --> 00:49:38.000
+The package will be chron. And the first job will be our due date reminder job.
+
+00:49:38.000 --> 00:49:46.000
+For that we'll define a new strct which is an empty str. But since we have defined an interface here which is here.
+
+00:49:46.000 --> 00:49:54.000
+So that strct will have all three methods so that we can finally consider it as a job runner since it has all
+
+00:49:54.000 --> 00:50:03.000
+three methods. Now from here we need to define the method name, the method description and the method run which is actually going to execute the chron job.
+
+00:50:03.000 --> 00:50:08.000
+So for the name and description we can define it like this due date reminders.
+
+00:50:08.000 --> 00:50:15.000
+That's the name of the chron job and this is the description. What does it actually do? And for our run method this is what it's going to look like. But
+
+00:50:15.000 --> 00:50:24.000
+first we have to define a couple of configs for our chron jobs. So let's open config and we'll create a new
+
+00:50:24.000 --> 00:50:32.000
+strct. Let's say somewhere here which is going to hold all our configs related to how many days do we want to wait after
+
+00:50:32.000 --> 00:50:41.000
+we automatically archive all the completed jobs of the user. Then what is the maximum batch size when we are sending emails to the users? What is the
+
+00:50:41.000 --> 00:50:49.000
+default reminder? and then the maximum to-dos per user notification. How many todos that we want to cover for a user
+
+00:50:49.000 --> 00:50:56.000
+notification when we actually send the email. So these are the parameters that we want to control from our environment.
+
+00:50:56.000 --> 00:51:03.000
+We can go ahead and declare a default config for all all this which is going to work pretty much the same in all the
+
+00:51:03.000 --> 00:51:10.000
+environments. Archive DS for archiving we take 30 days. Batch size will be 100.
+
+00:51:10.000 --> 00:51:17.000
+Reminder hours will take 24 hours. In the last 24 hours, we'll take into account and the maximum to-dos for user navigation is going to be 10. And
+
+00:51:17.000 --> 00:51:22.000
+finally here, if the chron config is not passed, we can go ahead and add it here.
+
+00:51:22.000 --> 00:51:29.000
+For that, we need to add chron here. And this is going to be an optional config since we have a default config here. And
+
+00:51:29.000 --> 00:51:38.000
+finally, this error should go away. And here if the chron config is not coming from environment variable then we are initializing from this function which is
+
+00:51:38.000 --> 00:51:47.000
+going to pass all these values. Now going back if we go to jobs the error should go away. Then we can explore what we are actually doing here. Now when we
+
+00:51:47.000 --> 00:51:52.000
+actually run this particular chron this is due date reminders. What happens?
+
+00:51:52.000 --> 00:51:59.000
+First we fetch all the to-dos that are due in the last 24 hours. We have already defined this repository method
+
+00:51:59.000 --> 00:52:08.000
+and we can see it here. We just defined it in the start of this video. And we call this particular repository method which returns a slice of to-dos. Then we
+
+00:52:08.000 --> 00:52:17.000
+log some information. How many to-dos that we got? What are the hours which is going to be 24 hours in this case? And some message. Finally, we need to create
+
+00:52:17.000 --> 00:52:25.000
+a map because we want to send this email to a lot of users and to keep track of the users and the to-dos, we need to
+
+00:52:25.000 --> 00:52:33.000
+create a map. And finally, we are looping through all the to-dos that we got. And for each to-do, we are keeping count that whether we have already
+
+00:52:33.000 --> 00:52:42.000
+exceeded the maximum amount of to-dos that we want to cover for a particular user. In this case, which is 10. After we have covered 10 toos, this will not
+
+00:52:42.000 --> 00:52:46.000
+allow more to-dos for that particular user. That's what we are doing here.
+
+00:52:46.000 --> 00:52:54.000
+Then we create a new task which is reminder email task and the task type is going to be due date reminder. Then we also add all the necessary information
+
+00:52:54.000 --> 00:53:03.000
+like user ID, the ID of the to-do, the to-do title and the due date. Finally, we put this task inside our queue using
+
+00:53:03.000 --> 00:53:12.000
+this NQ reminder email function. If there are any errors, we log the error and we skip that and we continue the loop instead of breaking out of it.
+
+00:53:12.000 --> 00:53:19.000
+Finally, we increase the NQ count variable so that we can keep track of how many jobs that we put inside the
+
+00:53:19.000 --> 00:53:24.000
+queue for this chron job. Then we log the information and more information.
+
+00:53:24.000 --> 00:53:32.000
+And finally for each user we log the information that this is the user ID and these are the number of reminders and
+
+00:53:32.000 --> 00:53:38.000
+this is the count of the reminders that we added and a message for that and that's about our due date reminders.
+
+00:53:38.000 --> 00:53:46.000
+Similarly we can go ahead and create other chron jobs. The next one is going to be overdue notification for a particular user. This is what the whole
+
+00:53:46.000 --> 00:53:54.000
+thing going to look like. We start from here. Let's add a comment. This is a completely different kind of chron job.
+
+00:53:54.000 --> 00:54:01.000
+The name is overdue notification job and this is what the ID of the name is we can say. Then this is the description.
+
+00:54:01.000 --> 00:54:08.000
+And we are going to use this name and description in the end when we finally construct the executable command so that
+
+00:54:08.000 --> 00:54:16.000
+the user can print all this description if they are confused about it. Finally, this is the run method which is actually going to execute the chron jobs. First,
+
+00:54:16.000 --> 00:54:25.000
+we fetch all the overdue to-dos for all the users. We print how many did we find. Then we create a map. Same way here we are keeping track of whether we
+
+00:54:25.000 --> 00:54:31.000
+have already exceeded 10 d todos for that particular user. Then we create a new task of type overdue notification.
+
+00:54:31.000 --> 00:54:41.000
+Then we put that task inside our background job processing server. We increment it to keep track of how many tasks that we have put inside the queue.
+
+00:54:41.000 --> 00:54:48.000
+And finally we log the information here that for this user ID this was the overdue count for all the users. And we
+
+00:54:48.000 --> 00:54:56.000
+are going to do something similar for the weekly reports also. Let's add a comment here to divide that. And this is for the weekly reports. Here we have a
+
+00:54:56.000 --> 00:55:03.000
+strct called weekly reports job. Then we have a name, a description. Then actually the run function. We want to
+
+00:55:03.000 --> 00:55:11.000
+get all the statistics for all the users starting from current time stamp up to the last one week. And we log how many
+
+00:55:11.000 --> 00:55:19.000
+did we find. Then we loop through the stats and we collect different different information. For example, get all the completed to-dos for that particular
+
+00:55:19.000 --> 00:55:28.000
+user and also all the overdue to-dos for that particular user. Then we create a task which is the weekly report email task. And we put that task inside our
+
+00:55:28.000 --> 00:55:36.000
+job queue with all the information it needs. The completed count, the active count, overdue count and the slice of all the populated to-dos here. And then
+
+00:55:36.000 --> 00:55:39.000
+we increment here and print the information about the users here.
+
+00:55:39.000 --> 00:55:46.000
+Similarly, our last chron job is going to be about archiving. After 30 days, all the completed tasks of a user should
+
+00:55:46.000 --> 00:55:55.000
+be put inside archive status. For that, we are going to use this method and we need to separate it out with a comment.
+
+00:55:55.000 --> 00:56:03.000
+Great. We create a new strct. The name is going to be auto archive. The description is going to be archive all completed to-dos. Then we calculate the
+
+00:56:03.000 --> 00:56:08.000
+cutff date depending on our config which in this case is going to be 30 days.
+
+00:56:08.000 --> 00:56:18.000
+Then we log the information, get all the to-dos of the last 30 days which are of completed status. Then again we create a map. We keep track of all the to-dos.
+
+00:56:18.000 --> 00:56:27.000
+Then we finally execute this repository method which is going to take all the to-dos for all the users which are in completed status for the last 30 days
+
+00:56:27.000 --> 00:56:34.000
+and it's going to change the status to archived. And with that we have covered all the chron jobs. And the last file
+
+00:56:34.000 --> 00:56:45.000
+that we need is to some way of orchestrating all this different different modules of chron. For that we'll create a file called registry dot go. The package is going to be chron.
+
+00:56:45.000 --> 00:56:52.000
+And in this file we are going to keep all our initialization logic for our chron job. So it has a strct which is
+
+00:56:52.000 --> 00:56:59.000
+called job registry which is a strct and inside this we have a field called jobs
+
+00:56:59.000 --> 00:57:04.000
+and that is a map where the key is the string type and the value is a job type.
+
+00:57:04.000 --> 00:57:11.000
+So inside our new job registry initializing function. The first thing that we do is we create a new job
+
+00:57:11.000 --> 00:57:18.000
+registry. We provide it an empty map and then we register each of the jobs that we created inside this all four of them.
+
+00:57:18.000 --> 00:57:26.000
+And for each of them we call this register method which does nothing but takes this job and adds this inside our
+
+00:57:26.000 --> 00:57:34.000
+jobs map. And we do the same thing for all four of them. After that we have a couple of functions here the help get
+
+00:57:34.000 --> 00:57:43.000
+and list. And we are going to use this when we are defining our commands for our chron executable which we are going
+
+00:57:43.000 --> 00:57:56.000
+to do next. Inside the cmd directory we'll create a new folder which we are going to call as chron and inside that we'll create another file called main.
+
+00:57:56.000 --> 00:58:03.000
+Now in our codebase currently we have two separate main.go files and the reason for that is the first one the
+
+00:58:03.000 --> 00:58:11.000
+tasker main.go Go. This is our whole backend executable, our backend application. But this new thing, this
+
+00:58:11.000 --> 00:58:19.000
+new chron module that we created, this is a completely different executable itself, which is going to get triggered
+
+00:58:19.000 --> 00:58:26.000
+by our chron process which is going to run in our infra level, not in our codebase level. But for that to work, we
+
+00:58:26.000 --> 00:58:35.000
+have to expose an executable, expose a path, expose a command using which the chron process can trigger the job. And
+
+00:58:35.000 --> 00:58:42.000
+that's exactly what we are doing inside this main.go file. And this is going to be the content of this main.go. We have
+
+00:58:42.000 --> 00:58:51.000
+a import error here. For that, let's run go tidy first. Japa server mod tidy. And the error is gone. Here we are using
+
+00:58:51.000 --> 00:59:00.000
+this package called Cobra. Cobra is a Go package using which you can build interactive command line applications.
+
+00:59:00.000 --> 00:59:08.000
+It has a lot of utility functions, a lot of workflows which makes building CLI very easy. For us, it is a very simple use case, but using Cobra, you can build
+
+00:59:08.000 --> 00:59:17.000
+a lot more complicated use cases. For now, let's replace all the instance of Alfred with Tasker. The first thing what we're doing, we're creating a new
+
+00:59:17.000 --> 00:59:26.000
+command type is the root command. And this is going to be our job runner. And the command is chron. And inside this
+
+00:59:26.000 --> 00:59:34.000
+root command, we are creating a list command. And the list command internal is going to call this help method which
+
+00:59:34.000 --> 00:59:45.000
+is going to print this available chron jobs. And it is going to loop through all the jobs and it is going to print all the description of each of the jobs.
+
+00:59:45.000 --> 00:59:55.000
+That's what we are doing here. And then we are adding this list command inside our root command. Then we are creating a new job registry which we created here.
+
+00:59:55.000 --> 01:00:03.000
+The registry is the file which is going to orchestrate which is going to configure all our chron jobs into a single executable. And that's exactly
+
+01:00:03.000 --> 01:00:12.000
+what we are doing here. And we are looping through all the chron jobs that we have defined in our registry using a list function. So list basically goes
+
+01:00:12.000 --> 01:00:21.000
+through all the jobs and it returns the names of all of them. For each job we are retrieving job using the get method
+
+01:00:21.000 --> 01:00:27.000
+which we defined here which basically takes out the job from the map and returns it. And then we create a new
+
+01:00:27.000 --> 01:00:36.000
+command for that job type using its name and we add that inside our root command so that we can run commands like chron
+
+01:00:36.000 --> 01:00:44.000
+space due date reminder chron space weekly reports etc etc. And finally we are executing the command. And we have a utility function called run job here
+
+01:00:44.000 --> 01:00:52.000
+which is going to create a new instance of the job runner. And it's finally going to call this method which is the run method which is the final method
+
+01:00:52.000 --> 01:00:56.000
+which is actually going to run the job that we have defined in our chron jobs.
+
+01:00:56.000 --> 01:01:03.000
+And with that we are done with our whole chron module. But if you want to test this out we cannot do that now because
+
+01:01:03.000 --> 01:01:11.000
+for all the email delivery tasks we actually need a valid email. For now, we have only created a dummy email. So,
+
+01:01:11.000 --> 01:01:20.000
+let's see if we can add a proper legit email. Going back to users. Let's create a user. The email should be I'll provide
+
+01:01:20.000 --> 01:01:27.000
+my email one com. The password let's say stronger password. Okay. I have added
+
+01:01:27.000 --> 01:01:32.000
+myself as a user manually for now. Then I actually need to log to my account.
+
+01:01:32.000 --> 01:01:43.000
+Since we don't have a front end here, we can impersonate this user using the earlier method that I showed. Let's open the console. And what was the name?
+
+01:01:43.000 --> 01:01:50.000
+This is going to be API test. And when we run this, we'll get the token. And using this, I'll create a couple of
+
+01:01:50.000 --> 01:01:56.000
+to-dos so that in my email when it sends me, it has some kind of content. So,
+
+01:01:56.000 --> 01:02:05.000
+let's go to our API testing and let's replace this token with this one. And let me run get all to-dos. Server is not
+
+01:02:05.000 --> 01:02:13.000
+running. So let's start server. Then let's run this. And we get empty because this is a completely new user as who has
+
+01:02:13.000 --> 01:02:25.000
+not created any to-do so far. So let me go ahead and create a new to-do. I'll create title as task one. Another one with task two.
+
+01:02:25.000 --> 01:02:33.000
+Then let me fetch all the to-dos. And for task two, let me go ahead and complete this. So let's open the update
+
+01:02:33.000 --> 01:02:41.000
+to-do status. We are going to make as completed completed. Let's leave the other two. Let's run this. And we can
+
+01:02:41.000 --> 01:02:49.000
+see that completed at is set and the status is completed. And now I have two to-dos. One with the status draft and
+
+01:02:49.000 --> 01:02:57.000
+another with the status completed. Now what we can do? We can trigger our chron jobs. Even though we have not configured
+
+01:02:57.000 --> 01:03:05.000
+any kind of timer or chron process but since this is an executable we can test whether it is running fine or not. So
+
+01:03:05.000 --> 01:03:12.000
+for that we need to keep our background server running because this is where our background job consumers are running. So
+
+01:03:12.000 --> 01:03:21.000
+if this is not active we cannot test this out. And let me go ahead and from clerk I'll delete this one otherwise we'll get error that this email is not
+
+01:03:21.000 --> 01:03:31.000
+valid. So I'll delete this user. Then next tab we'll need to run our chron. Let me go into back end apps / back end.
+
+01:03:31.000 --> 01:03:36.000
+From here we can say go run cmd/ chron.
+
+01:03:36.000 --> 01:03:45.000
+And if you don't provide any kind of arguments here, we get a very informative help screen where we can see
+
+01:03:45.000 --> 01:03:52.000
+what are the commands available and what should we try etc etc because we had created all that in our registry. You
+
+01:03:52.000 --> 01:04:01.000
+can check here now what we want to do we want to trigger this one the weekly reports. So let me go run cmd chron. We
+
+01:04:01.000 --> 01:04:09.000
+are executing this executable and we want to run the weekly reports chron job and let's hit enter. We got an error
+
+01:04:09.000 --> 01:04:18.000
+that failed to collect complete to-dos for use this cannot find field attachments in return group. All right, I think I know what's the error. So if
+
+01:04:18.000 --> 01:04:26.000
+we go to to-do repository here I think in the populated to-do we expect a field called
+
+01:04:26.000 --> 01:04:32.000
+attachments which we are not providing here and that's the error. So if we go
+
+01:04:32.000 --> 01:04:39.000
+the top and we can copy this part can reuse it down here it here we can go
+
+01:04:39.000 --> 01:04:48.000
+ahead and paste this and we also need to join this field. So let me also add this one and add the join field here. Great.
+
+01:04:48.000 --> 01:04:56.000
+And we need to do the same thing for this. The join statement and also attachment is already here. Okay. Oh, I
+
+01:04:56.000 --> 01:05:04.000
+think I messed up. Attachment for this is not present. All right. Let me add this here. Okay. Let's restart our
+
+01:05:04.000 --> 01:05:11.000
+server and try it again. Actually, no user was found. Great. So let's stop our
+
+01:05:11.000 --> 01:05:18.000
+server and let's just go and clear out some of the data of our test user so
+
+01:05:18.000 --> 01:05:25.000
+that we don't get errors. Let me create let me delete this attachment and also this category and also let's just push
+
+01:05:25.000 --> 01:05:35.000
+this first. Nope. First I guess we need to delete the attachments. Then let's try to delete the category. Nope. We
+
+01:05:35.000 --> 01:05:43.000
+first need to delete the to-do with that. Inside to-do, we have three different ones. Let's sort them by
+
+01:05:43.000 --> 01:05:51.000
+created at where is that? And we want to delete the last one, right? The sample to-do. Let's delete this. And then let's
+
+01:05:51.000 --> 01:05:56.000
+come to categories and delete that also which was created by the test user.
+
+01:05:56.000 --> 01:06:05.000
+Okay. Now we'll restart our backend service and we'll try to run this chron job again. Okay. I think it was
+
+01:06:05.000 --> 01:06:13.000
+successful. We are getting some logs here. Let me check my email. And this is the email that we get. There is an issue
+
+01:06:13.000 --> 01:06:20.000
+here if you're able to identify it. But I'll show what the issue is now because
+
+01:06:20.000 --> 01:06:26.000
+of the way that we are exporting our email templates which is compile time.
+
+01:06:26.000 --> 01:06:35.000
+So we take this react email defined email templates and we convert them into HTML templates right because of that
+
+01:06:35.000 --> 01:06:43.000
+when we actually pass these values which are days until due etc etc when we actually trigger the job this logic does
+
+01:06:43.000 --> 01:06:52.000
+not really run because we have already compiled it into HTML before we even had access to this data and that is the
+
+01:06:52.000 --> 01:07:02.000
+reason whatever logic that we have written in these templates Whether it is overdue message or weekly report etc. None of these actually work.
+
+01:07:02.000 --> 01:07:11.000
+One way I can think of to make this work is we can move all this logic whatever we have here into our back end and we
+
+01:07:11.000 --> 01:07:18.000
+take all of this as parameters here as different different props and we don't
+
+01:07:18.000 --> 01:07:26.000
+give any dynamic values here. That is the only way I can think of to make this workflow work because this whole resend
+
+01:07:26.000 --> 01:07:34.000
+and react email integration. They work pretty nice when you are building a back end in NodeJS or next.js etc because
+
+01:07:34.000 --> 01:07:43.000
+they have a function using which you can generate the HTML template during runtime. You can actually pass a React component when you are sending the
+
+01:07:43.000 --> 01:07:47.000
+email. But since we are using the Go SDK, we don't have that kind of luxury.
+
+01:07:47.000 --> 01:07:57.000
+So the only way to make this work is move all these dynamic elements into the props and format it like this and pass
+
+01:07:57.000 --> 01:08:06.000
+all these values from our back end. And that is the reason this report that we see here. Even though these values are correct, this is not working properly.
+
+01:08:06.000 --> 01:08:14.000
+Ideally, it should show 50% and also some of the other elements are missing because we are depending a lot on the dynamic elements. So if you are
+
+01:08:14.000 --> 01:08:23.000
+following this video and you want to actually work on this project, you can go ahead and make the changes and raise a PR and I'll be happy to review it and
+
+01:08:23.000 --> 01:08:32.000
+merge it or you can just do it in your local and keep it to yourself. No need to raise a PR or anything and you can keep it as your own learning experience
+
+01:08:32.000 --> 01:08:40.000
+whatever suits you right. So with that we know that our chron executable is working fine but for testing our chron
+
+01:08:40.000 --> 01:08:48.000
+processes we actually have to go through our deployment process which we will do in the next video and I think we should
+
+01:08:48.000 --> 01:08:53.000
+end this video with this. In the next video there are two remaining tasks.
+
+01:08:53.000 --> 01:09:00.000
+one, we are going to add the integration test which we were supposed to do in this video, but since this has already
+
+01:09:00.000 --> 01:09:08.000
+been so long, I'll keep this for the next video. So, in the next video, we'll add all the integration tests and we'll
+
+01:09:08.000 --> 01:09:12.000
+deploy our project in Savala. And that's all for this

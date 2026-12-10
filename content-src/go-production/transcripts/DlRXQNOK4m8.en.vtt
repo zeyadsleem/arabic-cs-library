@@ -1,0 +1,2439 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:06.000
+the go programming language specification defines all the rules and all the behaviors of the language in
+
+00:00:06.000 --> 00:00:15.000
+this document it has pretty much all the rules and behaviors that one needs to know to understand how the language executes and how the language behaves in
+
+00:00:15.000 --> 00:00:21.000
+different different scenarios now on the right side I have a vs code workspace
+
+00:00:21.000 --> 00:00:31.000
+open with a couple of Open Source repositories that we have already seen examples in the previous video and these
+
+00:00:31.000 --> 00:00:39.000
+are some of the famous open- Source goang repositories that I personally refer to whenever I want to learn new
+
+00:00:39.000 --> 00:00:45.000
+things whenever I want to refer a particular course snippit in this video we'll see some of the examples from
+
+00:00:45.000 --> 00:00:53.000
+these open source real backend systems when going through some of this Concepts right so that we have a real
+
+00:00:53.000 --> 00:01:00.000
+practical understanding of how these rules work with practical implementations
+
+00:01:00.000 --> 00:01:08.000
+okay now let's dig starting with introduction uh go is a general purpose language which is designed with systems
+
+00:01:08.000 --> 00:01:16.000
+programming in mind it is strongly typed it is garbage collected and it has explicit support for concurrent programming and programs are constructed
+
+00:01:16.000 --> 00:01:24.000
+from packages where properties allow efficient management of dependencies all these things you'll already have a pretty much good understanding if you
+
+00:01:24.000 --> 00:01:31.000
+watch the previous video we have seen all these concept with real world examples right the syntax is Compact and
+
+00:01:31.000 --> 00:01:40.000
+symol of bars etc etc next up we have some notations that we don't need to understand we can go straight to source
+
+00:01:40.000 --> 00:01:49.000
+code representation as you already know go source code is represented using Unicode text encoded in UTF 8 encoding
+
+00:01:49.000 --> 00:01:56.000
+format to be specific so previously some programming language only supported aski
+
+00:01:56.000 --> 00:02:03.000
+format which only has 127 to 120 128 around 127 or 128 not sure but that was
+
+00:02:03.000 --> 00:02:12.000
+the range which was basically all the English alphabets the lowercase alphabets the uppercase alphabets and some special characters and the numbers
+
+00:02:12.000 --> 00:02:21.000
+from 0 to 9 so which is obviously very limiting because considering our whole world there are thousands of different languages and there are thousands of
+
+00:02:21.000 --> 00:02:30.000
+characters on in each language so in order to support them we have the Unicode formatting system and inside
+
+00:02:30.000 --> 00:02:37.000
+that we have this utf8 encoding scheme which is a variable encoding scheme we can read more about if you want to do
+
+00:02:37.000 --> 00:02:46.000
+your own research but which basically says that go has first class support for a lot of languages and thousands and
+
+00:02:46.000 --> 00:02:53.000
+thousands of characters right unlike previous programming language which has only had support for asking and coding
+
+00:02:53.000 --> 00:03:02.000
+which only had 128 characters next up is talking about comments go has two different kinds of
+
+00:03:02.000 --> 00:03:11.000
+comments one is line comment which starts with double slash which if you use this that line is consider as a comment then we have General comments
+
+00:03:11.000 --> 00:03:18.000
+which is used to group a paragraph into a comment right so on the right as you
+
+00:03:18.000 --> 00:03:25.000
+can see we have this example on the top of the package they are using the group style comment to group this whole
+
+00:03:25.000 --> 00:03:32.000
+licensing information into a comment and this is the syntax it start with the / Asis and for each line you have to
+
+00:03:32.000 --> 00:03:41.000
+provide this Asis and it ends with an as and or SL this is a group comment when we want to make a whole paragraph and or
+
+00:03:41.000 --> 00:03:48.000
+a couple of paragraphs as a comment similarly we have single line comments which we mostly do for documentation
+
+00:03:48.000 --> 00:03:56.000
+purposes for a single function or a single type and it follows the format that we have to use the name in the
+
+00:03:56.000 --> 00:04:04.000
+exact same way with all the lower case and upper case it starts with that and then we have the comment information
+
+00:04:04.000 --> 00:04:12.000
+right there is a single line comment and we use both these comments in different different situations next up is tokens
+
+00:04:12.000 --> 00:04:21.000
+since we know that go is a statically typed language it has a compiler tokens are basically how the compiler different
+
+00:04:21.000 --> 00:04:29.000
+different words together to make sense of the program so that it can execute accordingly so for that it has around
+
+00:04:29.000 --> 00:04:37.000
+five types of tokens it categorizes wordss into identifiers keywords operators punctuations and literals and if you want to see some examples for
+
+00:04:37.000 --> 00:04:44.000
+those here this is called an identifier because this is a variable all the variables are called identifiers when we
+
+00:04:44.000 --> 00:04:51.000
+want to identify some value with a name those are called identifier and these are considered one kind of tokens this
+
+00:04:51.000 --> 00:05:00.000
+is also a identify this consider token next up we have keywords keywords basically means uh go has a couple of
+
+00:05:00.000 --> 00:05:09.000
+words that are by default and which we cannot use as variable names for example if and return these things are provided
+
+00:05:09.000 --> 00:05:17.000
+by The Language by default and we cannot use return as a variable name because these are inbuilt keywords these are
+
+00:05:17.000 --> 00:05:25.000
+also considered as one kind of tokens then we have operators all the operators that we use we have this assignment operator and we have this comparison
+
+00:05:25.000 --> 00:05:34.000
+operator we have not equals to operator these are called operators when we want to perform some operation on a value or a set of values those are called
+
+00:05:34.000 --> 00:05:43.000
+operators then we have punctuations these punctuations there craes and the spaces on all these commas these are
+
+00:05:43.000 --> 00:05:51.000
+called punctuations these are also used to group different different tokens into different different executions then we
+
+00:05:51.000 --> 00:05:58.000
+have litts when we use uh values as it is we have string literals we have number lals and we have bullan literals
+
+00:05:58.000 --> 00:06:07.000
+etc etc next up is what are the rules surrounding semicolons which ISS that when and the input is broken into tokens
+
+00:06:07.000 --> 00:06:16.000
+a semicolon is automatically inserted into the token stream immediately after a line's final token if that token is an identifier an integer loading point
+
+00:06:16.000 --> 00:06:23.000
+imaginary rule string little one of the keywords break continue fall through return or one of the operator punctuations is increment decrement etc
+
+00:06:23.000 --> 00:06:32.000
+etc which basically says that in go code we don't have to explicitly Pro provide semicolons everywhere because the
+
+00:06:32.000 --> 00:06:40.000
+language while doing compiling in a certain phase it automatically inserts semicolons where it sees appropriate and
+
+00:06:40.000 --> 00:06:49.000
+these are the rules which Define where does the language automatically insert a semicolon so if it is an identifier like
+
+00:06:49.000 --> 00:06:57.000
+a variable declaration or if it is a a return statement and different different scenarios where it automatically inserts the semicolon nothing thing to
+
+00:06:57.000 --> 00:07:06.000
+understand or remember here just how how the language acts by default now diving into each type of uh tokens as we saw we
+
+00:07:06.000 --> 00:07:15.000
+have identifiers which are basically variables and these are some of the examples of identifiers these are variable names then we have keywords
+
+00:07:15.000 --> 00:07:23.000
+these are the default keywords provided by the language and which we cannot use as variables break case Channel cons
+
+00:07:23.000 --> 00:07:30.000
+continue etc etc all these different types of keywords available to us then we have operators and punctuations
+
+00:07:30.000 --> 00:07:38.000
+which we can use to perform different different operations on different different values or a set of values you have plus minus multiplication division
+
+00:07:38.000 --> 00:07:45.000
+modul we have erson we have bitwise operators we have comparison operators then we have punctuations to call a
+
+00:07:45.000 --> 00:07:52.000
+function to for array indexing or slice indexing or for lexical scoping using C braces then we have comma for in these
+
+00:07:52.000 --> 00:08:00.000
+kinds of scenarios when we want to destructure multiple return values into different different variables that's where we use commas and other scenarios
+
+00:08:00.000 --> 00:08:08.000
+right in slice literals or a literals etc next up we have integer literals when we provide the value of an integer
+
+00:08:08.000 --> 00:08:17.000
+directly in the code that's called an integer literal these are some of the examples for2 Etc and we also have some edge cases when it is not considered as
+
+00:08:17.000 --> 00:08:26.000
+an integer ler have underscore at the first underscore at the last Etc so they are just edge cases then we have floating point literals which basically
+
+00:08:26.000 --> 00:08:35.000
+has decimal points these are different different kind of floating point literals then we have imaginary literals which we don't use as frequently but if
+
+00:08:35.000 --> 00:08:44.000
+you deal with scientific Computing ET then you'll definitely use it these are some of the representations of examples of imaginary literals then we have Rune
+
+00:08:44.000 --> 00:08:51.000
+literals Arun is basically a uni code Point since go has support for utf8 and
+
+00:08:51.000 --> 00:08:59.000
+coding scheme we Define characters we define character instead of defining characters in bytes we Define them is
+
+00:08:59.000 --> 00:09:06.000
+uni code points a uni code Point can have a single bite or a couple of bytes like two three bytes depending on the
+
+00:09:06.000 --> 00:09:15.000
+language representation for English alphabet it can do one uni code point will have one bite in other languages in complicated languages it might have two
+
+00:09:15.000 --> 00:09:23.000
+three bytes to represent a single Unicode character that's what it says here you can think of uh a run as basically a character if you're coming
+
+00:09:23.000 --> 00:09:31.000
+from other languages and we use single quote to represent a single uni code point or a rune or a character here
+
+00:09:31.000 --> 00:09:39.000
+these are some of the examples of characters then we have string literals a string leral represents a string Conant obtained from concatenating a
+
+00:09:39.000 --> 00:09:47.000
+sequence of characters there are two forms raw string lals and interpreted string lals ET right and we can Define
+
+00:09:47.000 --> 00:09:54.000
+string lals using two syntaxes one using btics when we want to divide them into multiple lines right we want to group
+
+00:09:54.000 --> 00:10:02.000
+them in a more readable way then we use tactics otherwise we most to use double quotes these are called string literals
+
+00:10:02.000 --> 00:10:10.000
+and these are some of the examples here we can see we are using btic we using double codes Etc then we have constants
+
+00:10:10.000 --> 00:10:20.000
+so if we look at some examples of constants const and here we can see that these are constants so we are defining a
+
+00:10:20.000 --> 00:10:27.000
+user defined type which of internally of type integer and then we are assigning some values for for this constant value
+
+00:10:27.000 --> 00:10:37.000
+is one for this is two and for this is a three constant basically mean that these values are evaluated during compile time
+
+00:10:37.000 --> 00:10:44.000
+instead of runtime and we cannot change these values they stay the same that's why we use constants and there can be
+
+00:10:44.000 --> 00:10:52.000
+different types of constants a rune constant integer floating Point complex string constants etc etc different types of constant depending on our need but
+
+00:10:52.000 --> 00:11:01.000
+overall constant can be of high high level three types which we already discussed type number inside number we can have integers we can have floats and
+
+00:11:01.000 --> 00:11:08.000
+we can have imaginary Etc then we can have a string constant and third one we
+
+00:11:08.000 --> 00:11:15.000
+can have a bullan constant which will only have true and false in it on high
+
+00:11:15.000 --> 00:11:23.000
+level only we can only have these three types of constants okay then we have variables a variable is a storage
+
+00:11:23.000 --> 00:11:31.000
+location for holding a value we assign a value to a container that container is called a variable we give it some name
+
+00:11:31.000 --> 00:11:39.000
+and that will have some memory location like in our main memory which is a ram and here it says structured variables
+
+00:11:39.000 --> 00:11:48.000
+array SCE struct types have elements and Fields that may be addressed individually each each such elements acts as a variable so which basically
+
+00:11:48.000 --> 00:11:56.000
+says that uh let's say we have this map right we've already discussed map and we
+
+00:11:56.000 --> 00:12:03.000
+know that all the fields all the keys and values inside map we cannot access the memory location of each field if we
+
+00:12:03.000 --> 00:12:12.000
+try to find what memory location is this key resides in then we cannot because Maps memory locations are dynamically
+
+00:12:12.000 --> 00:12:20.000
+changed depending on the new values inserted or existing values removed because it uses a an algorithm called
+
+00:12:20.000 --> 00:12:27.000
+hashing and gives different different buckets to implement that algorithm the memory locations keep changing that's
+
+00:12:27.000 --> 00:12:35.000
+why we cannot access each field or each key values individually as compared to array slice or structs if we take a look
+
+00:12:35.000 --> 00:12:43.000
+at some struct here so we have a struct here which is called notification event and it has different different fields
+
+00:12:43.000 --> 00:12:51.000
+use settings key name default settings value etc etc and when we initialize it like this then each field each field
+
+00:12:51.000 --> 00:13:00.000
+will have a particular memory location and we can access that memory location using pointers and n Etc right so that's
+
+00:13:00.000 --> 00:13:09.000
+what it says data structures like arrays slic and structs each elements may be addressed individually each element has a distinct memory location that can be
+
+00:13:09.000 --> 00:13:18.000
+addressed using a pointer each such element acts like a variable so inside this each struct field can be thought of
+
+00:13:18.000 --> 00:13:26.000
+as a variable in its own next up this behavior that we already know if a variable has not yet been assigned a value its value is the zero value for
+
+00:13:26.000 --> 00:13:33.000
+its type so all in all it can be if it's a number type then the zero value will
+
+00:13:33.000 --> 00:13:42.000
+be zero if it's a string the zero value will be an empty string double codes then if it's a reference type reference
+
+00:13:42.000 --> 00:13:49.000
+type as in if it's a map or Channel or a slice Etc then the zero value will be
+
+00:13:49.000 --> 00:13:57.000
+nil same way if it's an interface the zero value will be also nil okay and if
+
+00:13:57.000 --> 00:14:05.000
+it's a bullan then then the zero value will be false so these are the default behaviors of the language if the
+
+00:14:05.000 --> 00:14:12.000
+variable is not assigned a default value then by default go assigns the zero value of that type depending on what
+
+00:14:12.000 --> 00:14:20.000
+type internally it is if it is a struct or an array then each field will have the zero value initialization according
+
+00:14:20.000 --> 00:14:29.000
+to these rules each field can be numbers and string or a map Channel etc etc then we Deep dive on that and assign Z values
+
+00:14:29.000 --> 00:14:38.000
+for each of those fields next up we have types since go is a statically type language this section talks extensively about types A type determines a set of
+
+00:14:38.000 --> 00:14:46.000
+values together with operations and methods specific to those values you've already seen how we can assign methods
+
+00:14:46.000 --> 00:14:54.000
+to a particular type so that's what we use types for we can assign a set of behaviors and a set of methods to a
+
+00:14:54.000 --> 00:15:02.000
+certain variable using the feature as type ins side types we have different different categories we have let's say
+
+00:15:02.000 --> 00:15:11.000
+bullan type bullan type is represented using this keyword called Bull and it has only two allowed values one is the
+
+00:15:11.000 --> 00:15:19.000
+constant true second is the constant false then we have numeric types inside numeric we have different different
+
+00:15:19.000 --> 00:15:27.000
+categories we have the unsigned categories which means it does not have negative values it starts from zero up to a positive value if it's an 8bit
+
+00:15:27.000 --> 00:15:34.000
+starts from 0 to 255 for 16 bits 0 to 65,535 etc etc depending on how many
+
+00:15:34.000 --> 00:15:40.000
+bits does it have similarly for integers which can have negative values for that it starts from a negative value goes up
+
+00:15:40.000 --> 00:15:48.000
+to a positive value depending on the Range we can either choose 8 16 32 or 64
+
+00:15:48.000 --> 00:15:57.000
+same way we have floating points for representing decimal points values and then we have complex then we have bite and run which are basically LS for
+
+00:15:57.000 --> 00:16:03.000
+unsend integer 8 and integer 32 next up we have these three uh which do not have
+
+00:16:03.000 --> 00:16:12.000
+a size assigned to them so in this case if uh the type is int and it does not
+
+00:16:12.000 --> 00:16:18.000
+have any size information then depending on the architecture of the operating system if it is a 32bit architecture
+
+00:16:18.000 --> 00:16:25.000
+then this size internally will be int 32 if it is a 64-bit architecture the size
+
+00:16:25.000 --> 00:16:32.000
+internally will be int 64 okay with write it as int but internally the compiler determines whether it is 32 or
+
+00:16:32.000 --> 00:16:41.000
+64 depending on the operating system architecture now the second thing it says here is in32 and int are not of the same type even though they may have the
+
+00:16:41.000 --> 00:16:48.000
+same typ on a particular architecture what this basically means is let's say we write the type as int internally we
+
+00:16:48.000 --> 00:16:57.000
+have a 32-bit architecture so it it presents the compiler interprets as int 32 we have another type which is of int
+
+00:16:57.000 --> 00:17:04.000
+32 explicited type this is implicitly type this is explicitly type and we have variable one here we have variable two
+
+00:17:04.000 --> 00:17:12.000
+here if we have a situation like this then we cannot do variable 2 equals to variable 1 because even though the
+
+00:17:12.000 --> 00:17:21.000
+internal types are the same even though both are in 32 the since go is a statically type language we have to explicitly cast one
+
+00:17:21.000 --> 00:17:28.000
+type into another before we can use them even though the internal types are the same that's what it says here then we have string types A String type repres
+
+00:17:28.000 --> 00:17:38.000
+presents the set of string values a string value is a sequence of bytes so bytes are used to represent string values the number of bytes is called the
+
+00:17:38.000 --> 00:17:45.000
+length of the string and is never negative strings are immutable in go which basically means if you want to
+
+00:17:45.000 --> 00:17:52.000
+assign uh if you want to change the value of a string instead of mutating that particular string a new string will
+
+00:17:52.000 --> 00:18:01.000
+be in assigned right we cannot mutate an existing even though it looks like we are mutating but we are assigned a new string it is immutable by default and
+
+00:18:01.000 --> 00:18:10.000
+the pred declared string type is string the keyword string the length of a string s can be discovered using the buil-in functional Len we can use the
+
+00:18:10.000 --> 00:18:18.000
+Len of any string to find how many bytes the string has right next up we have array types array is an aggregate type
+
+00:18:18.000 --> 00:18:26.000
+which can contain a set of homogeneous data types so we can contain a set of strings a set of numbers a set of
+
+00:18:26.000 --> 00:18:34.000
+bullion or a set of structs all of the elements have to have the same type that's what array says and array has the
+
+00:18:34.000 --> 00:18:43.000
+size information inside the type so this size 32 byte this is the whole type of the array this size information is not a
+
+00:18:43.000 --> 00:18:50.000
+separate thing okay this whole thing is consider the type of the array unlike slices which are dynamically sized array
+
+00:18:50.000 --> 00:18:57.000
+has a fixed size and we cannot change the size of the array that's why arrays are not as frequently as used as
+
+00:18:57.000 --> 00:19:04.000
+compared to slices and we can use indexing to access a particular element of the array and we use indexing with
+
+00:19:04.000 --> 00:19:13.000
+square brackets that's what it says here next up we have slices slices are basically dynamically sized arrays and
+
+00:19:13.000 --> 00:19:22.000
+each slice has an underlying array and as we saw in the previous video a SCE has three elements one is the pointer to
+
+00:19:22.000 --> 00:19:29.000
+the first element of the backing array then it has the capacity which is B basically starting from the first
+
+00:19:29.000 --> 00:19:36.000
+element that the slice points to in the backing array to the last element of the backing array that is called the
+
+00:19:36.000 --> 00:19:44.000
+capacity of the slice and then it has the length basically all the elements the number of elements that the slice
+
+00:19:44.000 --> 00:19:50.000
+has that is called the length of the slice and we can use this make keyword
+
+00:19:50.000 --> 00:19:58.000
+to initialize a slice with length and capacity optionally we can get rid of the capacity here and the length will be
+
+00:19:58.000 --> 00:20:07.000
+by default used as the capacity and we can use slices from other slices or we can slice from other arrays using the
+
+00:20:07.000 --> 00:20:15.000
+square bracket and with a lower bound and an upper bound then we have truck types which is also an aggregate type
+
+00:20:15.000 --> 00:20:24.000
+but it can contain heterogeneous data types inside it so each field can have a different data type it does not matter it struct is just a collection of
+
+00:20:24.000 --> 00:20:31.000
+different different data types okay and this is the syntax this an empty struct and this is a struct with all these
+
+00:20:31.000 --> 00:20:39.000
+fields all the field names should be unique inside a struct then we have the PO types which follow this syntax one
+
+00:20:39.000 --> 00:20:46.000
+asterisk followed by the data type of the variable that the point has to be this syntax and pointers are basically a
+
+00:20:46.000 --> 00:20:55.000
+way to access the memory location of a variable and they are useful in a lot of scenarios that we've already seen in previous examples then we have function
+
+00:20:55.000 --> 00:21:02.000
+types functions are a way to group a set of of statements into one execution environment and this is the syntax of a
+
+00:21:02.000 --> 00:21:11.000
+function there's nothing new in functions we have functions in every programming language that's pretty much obvious in every way and function have
+
+00:21:11.000 --> 00:21:20.000
+the syntax we have the keyword Funk followed by parenthesis if the function has parameters it goes inside and each
+
+00:21:20.000 --> 00:21:29.000
+parameter field follows the type and if the type of the parameters are same then we can write them together and followed
+
+00:21:29.000 --> 00:21:38.000
+by the name of the data type and a function can be variadic which means it can take any number of integers for this values will be slice which will have all
+
+00:21:38.000 --> 00:21:46.000
+the arguments that are passed into this function a function has to define the return type so in this case the return
+
+00:21:46.000 --> 00:21:54.000
+type is integer in case this is bull and if this function can have multiple return types and for that we can use the
+
+00:21:54.000 --> 00:22:02.000
+braces to group them to together then we have interface types an interface type defines a type set an interface
+
+00:22:02.000 --> 00:22:11.000
+basically defines a set of behaviors that a particular type should have to satisfy that interface implicitly that's what interfaces mean
+
+00:22:11.000 --> 00:22:18.000
+and we have different different types of interfaces first one is basic interface so this is an interface this follows the
+
+00:22:18.000 --> 00:22:27.000
+syntax we write the keyword interface followed by crais and we Define a couple of methods a type which satisfies this
+
+00:22:27.000 --> 00:22:35.000
+interface should have these three two methods it should have a read method a write method and a close method and each method should have this signature the
+
+00:22:35.000 --> 00:22:44.000
+input should be one parameter of type a bite slice and output should be it should return two return values first
+
+00:22:44.000 --> 00:22:52.000
+one should be an integer second type should error interface similarly for other methods if that type has all this
+
+00:22:52.000 --> 00:22:58.000
+methods then that type implicitly satisfies this interface then we have the empty interface types this which
+
+00:22:58.000 --> 00:23:05.000
+basically means type any we can use the empty interface when we don't explicitly
+
+00:23:05.000 --> 00:23:14.000
+know the type of the value and since an empty interface is Satisfied by every type because it does not have any method
+
+00:23:14.000 --> 00:23:21.000
+every type satisfies this interface that's why we can use the empty interface in case when we don't know
+
+00:23:21.000 --> 00:23:29.000
+what is the type of the value but when we want to use that value we have to explicitly find out the the type using
+
+00:23:29.000 --> 00:23:38.000
+type switch or interface conversions etc etc but we can pass around different values without knowing their type using this syntax similarly it's saying here
+
+00:23:38.000 --> 00:23:47.000
+that if we have a struct called T and we have an interface called Locker it has two methods lock and unlock right for t
+
+00:23:47.000 --> 00:23:54.000
+to satisfy this interface which is Locker it has to have two methods one for lock and one for unlock if it does
+
+00:23:54.000 --> 00:24:03.000
+have these two methods then P satisfies this Locker interface implicitly then we have embedded interfaces so we can embed
+
+00:24:03.000 --> 00:24:10.000
+interfaces into each other using this syntax so let's say we have two interfaces one reader and one writer
+
+00:24:10.000 --> 00:24:18.000
+this interface has two methods in its signature one for read one for close and one for write one for close then we can
+
+00:24:18.000 --> 00:24:27.000
+construct a new interface and embed reader and writer inside them which means this read writer interface now
+
+00:24:27.000 --> 00:24:35.000
+includes method methods of reader in read writer method set and also the methods of writer in read writer method
+
+00:24:35.000 --> 00:24:44.000
+set and this rule states that if we have two interfaces and we are trying to embed these two in a common interface
+
+00:24:44.000 --> 00:24:53.000
+and if we have a common method in both of them as we have for close here then if we want to do this if you want to
+
+00:24:53.000 --> 00:25:00.000
+embed both these interfaces into a common interface then the common method should have the same signature as we
+
+00:25:00.000 --> 00:25:09.000
+have right now the close method has zero parameters and a return type of error similarly in the writer interface the
+
+00:25:09.000 --> 00:25:18.000
+close method has zero parameters and the return type of error that's why since the signatures are the same that's why we can embed these two interfaces inside
+
+00:25:18.000 --> 00:25:26.000
+the common interface if we had a interface like this where close did not have any return type then we will get an
+
+00:25:26.000 --> 00:25:34.000
+error a compile time error that the signature of reader do close and close are different so we cannot embed it since it shares a common method name
+
+00:25:34.000 --> 00:25:42.000
+next up we have General interfaces General interfaces a syntactic sugar that is provided uh by the go language
+
+00:25:42.000 --> 00:25:50.000
+which was available in this version starting from this version so it is a very nice way to group or to define a
+
+00:25:50.000 --> 00:25:57.000
+behavior across different different data types using interfaces so if you want to see some examples here we we have an
+
+00:25:57.000 --> 00:26:05.000
+interface is like this then we can pass any data type of type integer to this
+
+00:26:05.000 --> 00:26:14.000
+right this is the basic example then we have this syntax with the this symbol right this says that an interface
+
+00:26:14.000 --> 00:26:22.000
+representing all types with the underlying type as int which means since we already know that go is a statically type language and in order to use one
+
+00:26:22.000 --> 00:26:31.000
+type so let's say we have this type called notification Channel which is the underlying type as integer but the
+
+00:26:31.000 --> 00:26:39.000
+external shell the user defined type is still notification channel so here if we try to do this if we had a function like
+
+00:26:39.000 --> 00:26:47.000
+this created a small basic function to demonstrate this property that if we have a function like this and we have
+
+00:26:47.000 --> 00:26:55.000
+two variable initializations using the V syntax one this variable of name in type
+
+00:26:55.000 --> 00:27:02.000
+it has the type integer the primary type then we have another variable which is
+
+00:27:02.000 --> 00:27:11.000
+using this type notification channel of type notification Channel but it has an underlying type of integer only so all
+
+00:27:11.000 --> 00:27:18.000
+in all both of these are integers behind the scenes but it has an external shell of user defined type which has an
+
+00:27:18.000 --> 00:27:26.000
+internal type of integer now if we try to assign a variable of type notification channel to a variable of
+
+00:27:26.000 --> 00:27:34.000
+type integer then we get a compile time error which you hover over it it says I cannot use user
+
+00:27:34.000 --> 00:27:43.000
+type variable of type notification Channel as integer value as an assignment because in order to do this we have to explicitly cast it we can do
+
+00:27:43.000 --> 00:27:51.000
+this if you convert this into an integer explicitly now we can do this now the compiler won't complain we have to
+
+00:27:51.000 --> 00:27:58.000
+explicitly cast them but but if we have a constraint like this which for your information we can only use inside
+
+00:27:58.000 --> 00:28:07.000
+generics right these are type level constraints which we can only use inside generics Now using this syntax now we
+
+00:28:07.000 --> 00:28:14.000
+can satisfy any type let's say if the generic parameter takes a type which has
+
+00:28:14.000 --> 00:28:21.000
+a constraint this so now we can pass user type in place of type in type which
+
+00:28:21.000 --> 00:28:28.000
+has the internal type of integer instead of an external shell right we have these syntactic advantages using these
+
+00:28:28.000 --> 00:28:37.000
+features where we can group different different variables of different different data types with a common Behavior together using the interface
+
+00:28:37.000 --> 00:28:44.000
+syntax similarly in this syntax it says if we write it like this then an interface representing all types with
+
+00:28:44.000 --> 00:28:53.000
+the underlying type of integer that implements the string method then this interface will be implicitly satisfied
+
+00:28:53.000 --> 00:29:02.000
+and and similarly here this interface is never satisfied because it says an interface representing an empty type set because there is no type that is both
+
+00:29:02.000 --> 00:29:12.000
+integer and string at the same time that's why this interface can never be satisfied then we have the rules of implementing an interface a type T and T
+
+00:29:12.000 --> 00:29:19.000
+can be any type it can be a Struck it can be a array it can be a slice it can be an integer any type type T implements
+
+00:29:19.000 --> 00:29:27.000
+an interface I if T is not an interface and is an element of the type set of I
+
+00:29:27.000 --> 00:29:36.000
+or T is an interface and the typee set of T is a subset of the type set of I so the type T satisfies or implements the
+
+00:29:36.000 --> 00:29:44.000
+interface I if it is not an interface and it has all the methods that the interface signature defines or it
+
+00:29:44.000 --> 00:29:51.000
+satisfies I if T is an interface and the all the methods of T are the subset of
+
+00:29:51.000 --> 00:29:59.000
+all the methods of I okay in these two cases a type T either an interface type or a non interface type satisfies or
+
+00:29:59.000 --> 00:30:06.000
+implements the interface I then we have map types map are basically hashmaps
+
+00:30:06.000 --> 00:30:14.000
+which internally uses a hashing algorithm and buckets to provide constant time operations for inserting
+
+00:30:14.000 --> 00:30:23.000
+deletion and accessing different keys and values inside a map right and Maps follow this syntax you have to define
+
+00:30:23.000 --> 00:30:32.000
+the type of the key and you have to define the type of the value and the for what type of data types you can use in
+
+00:30:32.000 --> 00:30:39.000
+key are this the comparison operators dou equals 2 and not equals to must be fully defined for operators of the key
+
+00:30:39.000 --> 00:30:46.000
+type so those key types should be comparable using these two operators then only we can use that data type as a
+
+00:30:46.000 --> 00:30:54.000
+key of a map and if the key type is an interface then the underlying type underlying Dynamic type of that
+
+00:30:54.000 --> 00:31:02.000
+interface should have this property of equals to and not equals to and we can find the number of elements inside a map using length we can remove
+
+00:31:02.000 --> 00:31:10.000
+the element using delete and clear clear will delete all the elements of a map a new empty map is made using the buil-in
+
+00:31:10.000 --> 00:31:19.000
+function make okay we can use the built-in function make to initialize a map so if we use the second argument
+
+00:31:19.000 --> 00:31:26.000
+which provides a capacity of a map so how many elements even though we can dynamically extend the size of the map
+
+00:31:26.000 --> 00:31:35.000
+but if we Define the capacity of the map while initializing then we can prevent some deallocation during the runtime of the
+
+00:31:35.000 --> 00:31:43.000
+program if we know the capacity of the map that we need beforehand right we can use this make syntax to initialize a map
+
+00:31:43.000 --> 00:31:50.000
+with a capacity or we have to use initialize a map using the literal syntax we should never initialize a map
+
+00:31:50.000 --> 00:31:57.000
+using V unless we know what exactly what we are doing because if we initialize a
+
+00:31:57.000 --> 00:32:04.000
+map using the VAR syntax then when we try to assign some element into the map
+
+00:32:04.000 --> 00:32:13.000
+we'll get a panic error because when we initialize a map using v a memory is not assigned the value of the map is nil so
+
+00:32:13.000 --> 00:32:20.000
+either we have to initialize a map using make or the literal syntax then we have Channel types channels as you already
+
+00:32:20.000 --> 00:32:29.000
+know are basically tunnels which are used by two different go routines
+
+00:32:29.000 --> 00:32:36.000
+to send data to each other using channels so go has very good support for
+
+00:32:36.000 --> 00:32:44.000
+concurrency which are implemented using go routines and channels in a very nice way so we can spin different different
+
+00:32:44.000 --> 00:32:50.000
+go routines from the main go routine during the runtime of our program and those go routines can communicate with
+
+00:32:50.000 --> 00:33:00.000
+each other using this construct called channels so they can send signals to each other they can send data to each other using channels and go promotes
+
+00:33:00.000 --> 00:33:08.000
+this philosophy that you should use communication as a means of implementing concurrency instead of sharing memory it
+
+00:33:08.000 --> 00:33:16.000
+should depend on communication and channels are the way which goutin use to communicate with each other and this is
+
+00:33:16.000 --> 00:33:23.000
+the syntax that we use for initializing a Channel or declaring a channel it has
+
+00:33:23.000 --> 00:33:31.000
+the keyword Chan here we also have an operator which looks something like this and the use of this is basically if we
+
+00:33:31.000 --> 00:33:39.000
+Define this so either we can declare a channel using this without any operator
+
+00:33:39.000 --> 00:33:47.000
+now this channel can be used to send and receive values of type T we can send and
+
+00:33:47.000 --> 00:33:54.000
+receive of values of type T using this channel but if we declare a channel using this syntax if we add this
+
+00:33:54.000 --> 00:34:01.000
+operator after the keyword Chan then this channel can only be used to send
+
+00:34:01.000 --> 00:34:10.000
+this data type whatever the data type that we have provideed which is basically means this is now a sending Channel we cannot receive values from
+
+00:34:10.000 --> 00:34:17.000
+this channel we can only send values to this channel similarly if you put this operator on the left side of this
+
+00:34:17.000 --> 00:34:24.000
+channel now this channel is only for receiving values this is a receiving Channel and depending on what data type
+
+00:34:24.000 --> 00:34:33.000
+that we are writing here it can only send or receive data types of that type so in this case we can only send float
+
+00:34:33.000 --> 00:34:41.000
+64 values and in this case we can only receive integer values similarly since channel is also a reference type we can
+
+00:34:41.000 --> 00:34:47.000
+initialize a Channel with some capacity beforehand and this will be a buffer
+
+00:34:47.000 --> 00:34:56.000
+Channel buffer channel has a q like Behavior where the sender can keep pushing values and it won't block unless
+
+00:34:56.000 --> 00:35:03.000
+the Q or the buffer is full so which has a very nice advantage in a producer
+
+00:35:03.000 --> 00:35:09.000
+consumer scenario and we can initialize a buffered Channel using make syntax you
+
+00:35:09.000 --> 00:35:17.000
+can provide some value the capacity is 100 which means we can send up to 100 values at a time without blocking the
+
+00:35:17.000 --> 00:35:25.000
+sending operation and we can use the buil-in function make to initialize this buffer Channel and this defines what is the behavior of blocking and
+
+00:35:25.000 --> 00:35:34.000
+non-blocking the capacity in number of elements sets the size of the buffer in the channel this is the size of the buffer how many elements the sender can
+
+00:35:34.000 --> 00:35:41.000
+send until it gets blocked if the receiver is not taking out values from the channel if the capacity is zero or
+
+00:35:41.000 --> 00:35:49.000
+absent if we don't provide any capacity if we just do make Channel integer and we end it here then it is an unbuffered
+
+00:35:49.000 --> 00:35:57.000
+Channel and the channel is unbuffered and the communication success only when both a sender and receiver are ready the
+
+00:35:57.000 --> 00:36:03.000
+communication is is only successful if there is a receiver on the other end receiving values from that channel the
+
+00:36:03.000 --> 00:36:13.000
+sender cannot keep sending values unless the receiver is taking out values at the same time so this is a blocking
+
+00:36:13.000 --> 00:36:19.000
+operation for a unbuffered channel otherwise the channel is buffered and communication succeeds without blocking
+
+00:36:19.000 --> 00:36:27.000
+if the buffer is not full or not empty a nil channel is never ready for communication by default if we
+
+00:36:27.000 --> 00:36:36.000
+initialize a channel using the VAR syntax it will have a value of nil that's why you should initialize Channel using the make syntax because a nil
+
+00:36:36.000 --> 00:36:45.000
+channel is never ready for communication a channel can be closed with the built-in function close and close is a
+
+00:36:45.000 --> 00:36:52.000
+way to broadcast a signal to all the go routines receiving values from the channel That this channel is now closed
+
+00:36:52.000 --> 00:37:01.000
+so you should do your cleanup operations or whatever that you want to do depending on the CL closing operation of a channel and close we don't necessarily
+
+00:37:01.000 --> 00:37:09.000
+have to call close close does not have anything to do with garbage collection or cleaning of memory etc etc we use
+
+00:37:09.000 --> 00:37:17.000
+close to only broadcast a signal to all the goutin that this channel is now closed you should behave accordingly it
+
+00:37:17.000 --> 00:37:24.000
+is not a cleanup operation it is a broadcast operation next up we have type identity which basically means when do
+
+00:37:24.000 --> 00:37:31.000
+we consider two different types as identical or different and the first rule is a name type is always different
+
+00:37:31.000 --> 00:37:38.000
+from any other type a name type an example as this we are creating a name
+
+00:37:38.000 --> 00:37:46.000
+or an alas for an already existing type which is an integer and this type will always be different than any other type
+
+00:37:46.000 --> 00:37:55.000
+including an integer type if we had a variable of type int then a variable of type notification channel will always be
+
+00:37:55.000 --> 00:38:02.000
+different than the variable of type int so a name type is always different than any other type
+
+00:38:02.000 --> 00:38:10.000
+including the one that it is inheriting from similarly we have different different rules for array slice struct
+
+00:38:10.000 --> 00:38:16.000
+pointer function types interfaces maps and channels etc etc for when do we
+
+00:38:16.000 --> 00:38:25.000
+consider them as identical for arrays for example we consider two array types are identical when they have identical
+
+00:38:25.000 --> 00:38:33.000
+element types and the same array length if the two arrays have the same length and all the elements inside those arrays
+
+00:38:33.000 --> 00:38:41.000
+have the same types then we consider them as identical in the same way for slices we consider them as identical
+
+00:38:41.000 --> 00:38:48.000
+when they have identical elements types when all of the element types of two slices are equal or identical then we
+
+00:38:48.000 --> 00:38:56.000
+consider them as identical slices for structs we consider two structs as identical when they have some same
+
+00:38:56.000 --> 00:39:03.000
+sequence of Fe Fields the field orders should be same for the two structs and all the fields should have the same
+
+00:39:03.000 --> 00:39:12.000
+names identical types identical tags and non-exported field names from different packages are always different yeah and
+
+00:39:12.000 --> 00:39:21.000
+similarly we have different different different different rules for all the data types that go has that you can go through and read more about there's
+
+00:39:21.000 --> 00:39:28.000
+nothing to understand here just uh you can read up on it and keep in your mind that when do we consider two types as
+
+00:39:28.000 --> 00:39:34.000
+identical okay moving on here there are some examples we are initializing some
+
+00:39:34.000 --> 00:39:43.000
+types A Z has the type of fly sub string then A1 we are assigning a z then for A2
+
+00:39:43.000 --> 00:39:50.000
+we have a type of struct then for A3 we have a type of int then for A4 we have a function then A5 we have another
+
+00:39:50.000 --> 00:39:58.000
+function different different different different types and these types are identical for these examples a 0 A1 and
+
+00:39:58.000 --> 00:40:06.000
+slice of strings because a z has the slice of strings A1 has the type of a z that's why a z A1 and the slice of
+
+00:40:06.000 --> 00:40:15.000
+strings all have the same type they are considered identical similarly we have other other examples next property that we have is assignability when can we
+
+00:40:15.000 --> 00:40:24.000
+assign one variable of one type to another variable of another type that is called assignability a value X of type V
+
+00:40:24.000 --> 00:40:31.000
+is assignable to a variable of type T if one one of the following condition applies V and T are identical this is
+
+00:40:31.000 --> 00:40:40.000
+pretty much the most important rule the type V and the type D the type V and the type D have to be identical then we have
+
+00:40:40.000 --> 00:40:47.000
+other conditions to check the assignability that you can read more on we won't uh be covering every single
+
+00:40:47.000 --> 00:40:55.000
+line of the language specification because as you might have already noticed this is pretty comprehensive it it covers all the behaviors of the
+
+00:40:55.000 --> 00:41:03.000
+language in different different scenarios so it's a waste of time if I just go line by line and cover every single
+
+00:41:03.000 --> 00:41:11.000
+point I'm just ging through it and pacing through it so that you know which parts to focus on and we have a sent
+
+00:41:11.000 --> 00:41:19.000
+understanding that overall on a high level these are the features that the language offers this video is by no means comprehensive so you should after
+
+00:41:19.000 --> 00:41:27.000
+going through this video or before going through this video it's very good if you can read up on this document you can just skim through it it's a language
+
+00:41:27.000 --> 00:41:35.000
+specification we have already seen all the major features of the language through examples in the previous video right this is just reading all the rules
+
+00:41:35.000 --> 00:41:44.000
+and understanding why things are they are there is nothing to understand here just reading up if you want you can read
+
+00:41:44.000 --> 00:41:51.000
+it or you can just watch the video and move on to your next resource next feature we are talking about is Method
+
+00:41:51.000 --> 00:41:59.000
+sets the method set of a type determines the methods that can be called on an operand of that type every type has a
+
+00:41:59.000 --> 00:42:07.000
+method set associated with it the method set of a defined type T consist of all the methods declared with receiver type
+
+00:42:07.000 --> 00:42:14.000
+T So methods that we have already seen if we want to search for example here we
+
+00:42:14.000 --> 00:42:22.000
+have this we have this type post status which is underlying type is integer okay we are defining an alas or a name type
+
+00:42:22.000 --> 00:42:30.000
+here of underlying type integer and the name is post status and and for this post status type we have different
+
+00:42:30.000 --> 00:42:38.000
+different methods one is martial text and another is unmarshal text here what it is saying a method set of of a
+
+00:42:38.000 --> 00:42:47.000
+defined type T consist of all the methods declared with a receiver type T we have a type T which is in this case post status and the method set of this
+
+00:42:47.000 --> 00:42:55.000
+type post status is all the methods that are defined using the receiver type T which means all the methods that have a
+
+00:42:55.000 --> 00:43:02.000
+receiver type of post status are the me method set of post status so in this case we have three methods martial text UNM marial text and
+
+00:43:02.000 --> 00:43:10.000
+name so this is the method set of type post status that's what it's saying here similarly method set of a pointer to a
+
+00:43:10.000 --> 00:43:19.000
+defined type T where T is neither a pointer nor an interface is a set of all the methods declared with receiver t or t so if you have a pointer receiver you
+
+00:43:19.000 --> 00:43:27.000
+can pass value receiver or pointer re to it right similarly other rules for methods moving on to blocks a block is a
+
+00:43:27.000 --> 00:43:37.000
+possibly empty sequence of declarations and statements within a matching brace brackets every time we have an explicit
+
+00:43:37.000 --> 00:43:45.000
+crais this is considered a block this is a method block this is a function block etc etc in addition to explicit blocks
+
+00:43:45.000 --> 00:43:52.000
+these are called explicit blocks because we have an explicit crais to define the scope of that block we also have some
+
+00:43:52.000 --> 00:44:01.000
+implicit blocks implicit blocks are such as the universe block which has all go Source text now each package has this
+
+00:44:01.000 --> 00:44:08.000
+package block containing all go Source text for that package then we also have package blog for example for this package all the code that consists of
+
+00:44:08.000 --> 00:44:15.000
+this package not necessarily in this file it can be across different different files also this is called the package block then again each file has a
+
+00:44:15.000 --> 00:44:25.000
+file block undering all go source code now inside packages we have different different files for each file we have a file block okay so for this file
+
+00:44:25.000 --> 00:44:33.000
+notification. go this is the file block all the code that exists in this file is considered to be in this file block then
+
+00:44:33.000 --> 00:44:41.000
+for each if for statement switch statement is considered its own block similarly for select statement these are
+
+00:44:41.000 --> 00:44:49.000
+called implicit blocks that we don't necessarily use crais for next up declaration and scope what do we mean by
+
+00:44:49.000 --> 00:44:57.000
+declarations and scope a declaration binds a nonblank identifier to a constant or a type or type parameter variable function label package it can
+
+00:44:57.000 --> 00:45:05.000
+be anything every identifier in the program must be declared you cannot use a variable without declaring it no identifier may be declared twice in the
+
+00:45:05.000 --> 00:45:13.000
+same block we cannot duplicate same variables twice in the same block and no identifier may be declared in both the file and package block you cannot have
+
+00:45:13.000 --> 00:45:21.000
+same variable for example this type both in this file and another file which has the same package okay that is an compile
+
+00:45:21.000 --> 00:45:30.000
+time error the blank identifier may be used like in any other identifier in a declaration but it does not roduce a binding and this is not declared so we
+
+00:45:30.000 --> 00:45:39.000
+have blank identifiers in different different places so let's see for example this is called a blank
+
+00:45:39.000 --> 00:45:46.000
+identifier when we use underscore to ignore taking the value of some variable we use the blank identifier in those
+
+00:45:46.000 --> 00:45:54.000
+cases that is not considered a declaration then in the package block the identifier init may only be used for
+
+00:45:54.000 --> 00:46:02.000
+init function declarations and like the blank Iden does not rce in new binding so it says you cannot use the word init
+
+00:46:02.000 --> 00:46:11.000
+for your variable names because init is a pred declared keyword that is used in a package block to perform some
+
+00:46:11.000 --> 00:46:17.000
+initialization operations so if you try to find init in this code base
+
+00:46:17.000 --> 00:46:26.000
+okay so here in fer repository we have an init function in this package the
+
+00:46:26.000 --> 00:46:35.000
+package of dbx in in this package we have an init function which basically opens a postgress connection and sets
+
+00:46:35.000 --> 00:46:42.000
+some default confix for the connection and we use this init function so that this is the first function that runs
+
+00:46:42.000 --> 00:46:49.000
+when this package is initialized right that's the use of init functions and this is basically saying you cannot use
+
+00:46:49.000 --> 00:46:59.000
+init as a variable name also go has some lexically scoping properties that uses blocks for the lexal scope and these are
+
+00:46:59.000 --> 00:47:08.000
+different different rules for the scoping the scope of a pred declared identifier is the universe BL pred declared identifiers are basically if
+
+00:47:08.000 --> 00:47:15.000
+for switch all these keywords the scope of identifier denoting a constant type variable function declared at the top level outside any function is the
+
+00:47:15.000 --> 00:47:24.000
+package block so all these declarations like which is outside of a function inside a package are called to be inside
+
+00:47:24.000 --> 00:47:32.000
+package block this variable declaration this function declaration these are in package block the scope of the package name of an imported package is the file
+
+00:47:32.000 --> 00:47:39.000
+block of the file containing the import declaration when you import some package for example we are importing this
+
+00:47:39.000 --> 00:47:48.000
+package called app now for this this file is its block that's what it means this is the lexal scope for this package
+
+00:47:48.000 --> 00:47:56.000
+for this import declaration the scope of an identify denoting a method receiver function parameter or result variable is the function body so for parameters if
+
+00:47:56.000 --> 00:48:04.000
+we have parameters anywhere so for these parameters this function body is the lexal scope for this parameter and
+
+00:48:04.000 --> 00:48:11.000
+similarly we have different different rules for different different scopes for different different data types and different different scenarios that you
+
+00:48:11.000 --> 00:48:19.000
+can read more on then moving on we have label Scopes label Scopes are basically when we use break continue or goto
+
+00:48:19.000 --> 00:48:27.000
+statements to go to different different uh break points or different different points of executions and we don't
+
+00:48:27.000 --> 00:48:35.000
+necessarily use goto statements and labels in our application code if you are building a library or some internal
+
+00:48:35.000 --> 00:48:42.000
+thing then you will be using it but application code I've rarely used it Ive pretty much never used it and we already
+
+00:48:42.000 --> 00:48:49.000
+saw blank identifiers then pre- declared identifiers following identifiers are implicitly declared in the universe Block in your whole go program these
+
+00:48:49.000 --> 00:48:57.000
+identifiers are implicitly declared they already exist before the execution of your program so the these are different
+
+00:48:57.000 --> 00:49:06.000
+different categories of pred declared identifiers we have types constants zero value functions in types we have different different types like any
+
+00:49:06.000 --> 00:49:14.000
+Boolean bite comparable complex error float integers different different integer types string type Rune type all
+
+00:49:14.000 --> 00:49:21.000
+the different different data types then we have constants which we have three true false and Iota Iota is basically a
+
+00:49:21.000 --> 00:49:29.000
+auto increment construct that go offers then we have zero value inside this we have just nil and you have functions
+
+00:49:29.000 --> 00:49:38.000
+append we use to append new values into a slice then we use cap to check the capacity of a slice then we use clear to
+
+00:49:38.000 --> 00:49:44.000
+clear all the uh key value pairs inside a map then we use close to close a channel to send a broadcast signal
+
+00:49:44.000 --> 00:49:52.000
+across all the go routines then we use delete a particular key value from a map then use recover to recover from a panic
+
+00:49:52.000 --> 00:50:00.000
+uh in a go program then we have prints etc etc a lot of function that go provides Us by default next up exported
+
+00:50:00.000 --> 00:50:07.000
+identifiers an identifier may be exported to permit access to it from another package in an identifier a
+
+00:50:07.000 --> 00:50:15.000
+variable a type any of them are considered exported when we can access that identifier from another package an
+
+00:50:15.000 --> 00:50:23.000
+identifier is exported if both these are the two rules that needs to be satisfied if we were to consider an identifier to
+
+00:50:23.000 --> 00:50:32.000
+be exported first one is the first character of an identifi name is uni code uppercase letter the first character should be uppercase for
+
+00:50:32.000 --> 00:50:41.000
+example this function declaration this name of the function start with an uppercase P that's why this function ping is accessible outside of this
+
+00:50:41.000 --> 00:50:49.000
+package outside of this dbx package we can use this function outside of this package when we import the package with name dbx in same way the second rule is
+
+00:50:49.000 --> 00:50:58.000
+the identifier is declared in the package block or it is a field name or method name it has to be in the package block if it is inside any other function
+
+00:50:58.000 --> 00:51:05.000
+then we cannot access it it has to be inside package block the first character has to be capital letter and the identifier has to be insert package
+
+00:51:05.000 --> 00:51:12.000
+block those are the two rules which needs to be true when for us to consider an identifier as exported the next
+
+00:51:12.000 --> 00:51:21.000
+property is uniqueness of identifiers given a set of identifiers an identifier is called unique if it is different from every other in the set two identifiers
+
+00:51:21.000 --> 00:51:29.000
+are different if they are spelled differently they appear in different different packages are not exported otherwise they are the same so when we
+
+00:51:29.000 --> 00:51:35.000
+are dealing when we are writing code in our whole program there will be situations when we have two packages
+
+00:51:35.000 --> 00:51:42.000
+let's say we have package one and we have package two we have two packages
+
+00:51:42.000 --> 00:51:49.000
+and inside that we have two functions those functions are one inside package one we have a function called new and
+
+00:51:49.000 --> 00:51:57.000
+inside package two we also have a function called new now this says uniqueness of identifier this property
+
+00:51:57.000 --> 00:52:04.000
+basically says when do we consider two identifiers as unique across different different uh contexts so in this case
+
+00:52:04.000 --> 00:52:12.000
+since these two identifiers are in different different packages that's why they are considered unique there is no Clash happening here because it's in
+
+00:52:12.000 --> 00:52:20.000
+package one is in package two that's one condition they are in different different packages the second condition is if they are not exported so if we had
+
+00:52:20.000 --> 00:52:28.000
+another function called new here inside package one and we have another function n one with small n one with capital N
+
+00:52:28.000 --> 00:52:36.000
+then these two are considered unique there is no Clash happening here even though they are both in the same package so it's saying they are not exported
+
+00:52:36.000 --> 00:52:43.000
+second they are spelled differently obviously if they are spelled differently then they are different different identifiers so that's why they are considered unique so these are
+
+00:52:43.000 --> 00:52:50.000
+different different uh cases where two identifier are considered unique in different different contexts then we
+
+00:52:50.000 --> 00:52:59.000
+have constant declarations a constant declaration binds a list of identifiers the names of the constant to the values of a list of constant Expressions the
+
+00:52:59.000 --> 00:53:06.000
+number of identifiers must be equal to the number of expressions and the nth identifier on the left is bound to the value of the N expression on the right
+
+00:53:06.000 --> 00:53:14.000
+now if we take this example we have a constant declarations and we have different different fields inside that what it's saying a constant binds a list
+
+00:53:14.000 --> 00:53:22.000
+of identifiers we have a list of identifiers each value in the right is assigned to the each value in the left or obvious reasons okay and this and
+
+00:53:22.000 --> 00:53:29.000
+here we have some examples of how we can declare constants with different different syntax if you have one constants we can declare it like this
+
+00:53:29.000 --> 00:53:36.000
+const the name of the identifier and the data type and we can pass the literal
+
+00:53:36.000 --> 00:53:44.000
+then we can also do it like this without passing any type and the type is automatically derived then if you want
+
+00:53:44.000 --> 00:53:52.000
+to declare more than one constants in the same sequence then we can use this syntax we can write con we can start and
+
+00:53:52.000 --> 00:54:00.000
+braces we can end the braces and inside that we can write each constant we can declare each each constant in a different line that's what it's doing here one constant and this is second
+
+00:54:00.000 --> 00:54:07.000
+constant then we can also declare constant like this we can just write commas and each value on the right will
+
+00:54:07.000 --> 00:54:16.000
+be assigned to each value on the left in this order so three will be assigned to a four will be assigned to B and who will be assigned to C and same way we
+
+00:54:16.000 --> 00:54:23.000
+have another syntax like this where we can use constant to initialize it since we have this constant called Iota using
+
+00:54:23.000 --> 00:54:31.000
+which we can generate a sequence of constants we can write it like this we can write const and inside these braces we can
+
+00:54:31.000 --> 00:54:39.000
+initialize a couple of constants and you only have to initialize the first constant field with Iota and all the
+
+00:54:39.000 --> 00:54:47.000
+subsequent Fields will be initialized with the next value so this will be zero this will be 1 2 3 4 5 6 7 and these
+
+00:54:47.000 --> 00:54:57.000
+ones are exported because the first character is capital letter this is not exported because the first character is small then what is iota
+
+00:54:57.000 --> 00:55:04.000
+within a constant declaration the pred declared identify Iota represents successive untyped integer constants this is basically a sequence generator
+
+00:55:04.000 --> 00:55:13.000
+this value is the index of the respective conp in the con declaration starting at zero it can be used to con a set of related constants Iota is
+
+00:55:13.000 --> 00:55:19.000
+basically a constant uh sequence generator we can write it like this we can omit Iota from the next two values
+
+00:55:19.000 --> 00:55:27.000
+then C 0 will be 0 C1 will be 1 C2 will be two and similarly we have different different operations with Iota next up
+
+00:55:27.000 --> 00:55:35.000
+we have uh type declarations how do we declare a type so a typical type declaration falls under two categories
+
+00:55:35.000 --> 00:55:43.000
+one is an alias declaration and one is a type definition Alias is basically taking one type and assigning that type
+
+00:55:43.000 --> 00:55:50.000
+to another name so this these are called aliases in the same way this is called an alias we already have this type and
+
+00:55:50.000 --> 00:55:59.000
+here they are declaring another type for different different reasons it can be for readability reason for or restricting the meaningfulness of that
+
+00:55:59.000 --> 00:56:06.000
+type inside your project domain for example if we just use int6 in these
+
+00:56:06.000 --> 00:56:14.000
+cases then it does not make any sense it does not provide any documentation value for that reason we can take this
+
+00:56:14.000 --> 00:56:21.000
+underlying type of int6 and we can name this that we are creating a type which is an in6 but it is named email
+
+00:56:21.000 --> 00:56:29.000
+verification kind this is an alias because we are naming one type or another in the same way we have type definitions where we are creating new
+
+00:56:29.000 --> 00:56:38.000
+types and examples for those are we can create a new type struct with this syntax we can create a new type with
+
+00:56:38.000 --> 00:56:47.000
+this syntax and we can create a new type for interface with different different method signatures these are called type definitions a defined type may have
+
+00:56:47.000 --> 00:56:55.000
+methods associated with it does not inherit any methods bound to the given type but the method set of an interface type or of elements of a composite type
+
+00:56:55.000 --> 00:57:02.000
+remains unchanged V is saying a a defined type when we Define a new type
+
+00:57:02.000 --> 00:57:10.000
+whether it's an alias or it's a type definition it can have different different me methods associated with it we've already seen methods and how they
+
+00:57:10.000 --> 00:57:18.000
+work so let's move on from here and then we have type parameter declaration type parameters are basically used in case of
+
+00:57:18.000 --> 00:57:27.000
+generics and this is the syntax for type parameters we have the type parameter name and then we have the constant the name and the constant that's the syntax
+
+00:57:27.000 --> 00:57:34.000
+type parameters follow how and when a type argument or a type parameter satisfies a type constraint a type
+
+00:57:34.000 --> 00:57:40.000
+arguments T satisfies a type constraint C if T is an element of type set defined
+
+00:57:40.000 --> 00:57:47.000
+by C okay obviously that is if T implements C because the conent C is an
+
+00:57:47.000 --> 00:57:55.000
+interface if the type T implements this interface implements this constraint which is C then we will say that t
+
+00:57:55.000 --> 00:58:03.000
+satisf the constraints so we here we have different different examples of when a type satisfies a constraint if we
+
+00:58:03.000 --> 00:58:11.000
+have a type called int and our constant says an interface which has an underlying type of integer an underlying
+
+00:58:11.000 --> 00:58:18.000
+type not the strictly integer type and underlying type of integer in that case it is satisfied in implements interface
+
+00:58:18.000 --> 00:58:26.000
+integer since the type is integer it satisfies this so this one is satisfied similarly if the type is string the con
+
+00:58:26.000 --> 00:58:35.000
+is comparable since strings are said to be comparable string implements comparable strings have the property where we can use double equals to we can
+
+00:58:35.000 --> 00:58:43.000
+compare two strings with each other that's why strings satisfy the property comparable if you have a bite slice and the constraint is comparable it is not
+
+00:58:43.000 --> 00:58:50.000
+satisfied because slices are not comparable you cannot use equals to to compare two slices similarly we have
+
+00:58:50.000 --> 00:58:58.000
+different different types and different different constraints and when they are satisfied and not satisfied moving on to variable declarations and this we have
+
+00:58:58.000 --> 00:59:07.000
+already seen how what are the different different ways we can declare a variable so these are different different syntaxes we can declare a variable with
+
+00:59:07.000 --> 00:59:16.000
+VAR and we can provide a type and in this case as you already know the value of the variable I at this point will be
+
+00:59:16.000 --> 00:59:24.000
+zero because the type is integer and we are declaring with bar this is initialized with its zero value and the
+
+00:59:24.000 --> 00:59:31.000
+zero value of an integer is zero similarly we can declare multiple variables with VAR and if we provide the
+
+00:59:31.000 --> 00:59:40.000
+type at the end then this type will be associated with all the three variables U V W similarly we can omit the type and
+
+00:59:40.000 --> 00:59:50.000
+we can just write VAR the name of the variable and we can provide an initialization value in this case we are providing zero so it most probably be
+
+00:59:50.000 --> 00:59:56.000
+inferred as an INT 64 or depending on your operating system in 32 similarly with this syntax we can initialize
+
+00:59:56.000 --> 01:00:05.000
+multiple variables with the comma separator we can also declare variables in a group with the braces we can write
+
+01:00:05.000 --> 01:00:13.000
+bar we can start and end braces and inside that we can declare different different variables with different different syntaxes this is the one type syntax and the second line is different
+
+01:00:13.000 --> 01:00:20.000
+types of syntax then it says that if a type is present each variable is given that type otherwise each variable is given the type of the corresponding
+
+01:00:20.000 --> 01:00:27.000
+initialization value as I said the programming language go can infer depending on your initialization value
+
+01:00:27.000 --> 01:00:36.000
+it can infer what appropriate type to assign to that variable that's what is saying here if you do this then D is
+
+01:00:36.000 --> 01:00:45.000
+float 64 because the return value is of type float 64 and if you do this I is of type int because 42 is an integer
+
+01:00:45.000 --> 01:00:53.000
+similarly other types now we have one other way of declaring a variable which is short variable declaration which we
+
+01:00:53.000 --> 01:01:02.000
+declare using this syntax which is a column and equals to okay and that's what we are doing here we declaring two
+
+01:01:02.000 --> 01:01:09.000
+variables IJ and we are sending these values 0 and 10 similarly we can do short variable declaration with any
+
+01:01:09.000 --> 01:01:18.000
+other type data type we can do it with function we can do it channels we can do it with other function calls and etc etc now moving on what does a function
+
+01:01:18.000 --> 01:01:26.000
+declaration look like we already know this we have the fun keyword we have the name of the function if the first character is capital then the function
+
+01:01:26.000 --> 01:01:35.000
+is exported outside of this package if it is not capital letter then it is not exported then we have parameter names and parameter names can be of different
+
+01:01:35.000 --> 01:01:43.000
+different structures if these two dat types are the same then we can omit the type from the first parameter and we can write the type at the end similarly a
+
+01:01:43.000 --> 01:01:51.000
+function will have a return type and if the function returns something we have to provide a return type at the top and then we start a CIS end the C and
+
+01:01:51.000 --> 01:02:00.000
+whatever we write inside this inside the function scope that's pretty much all that is to it in function declaration then we have method declaration each
+
+01:02:00.000 --> 01:02:07.000
+name type as long as it's inside the same package can be Associated methods we can assign methods to different
+
+01:02:07.000 --> 01:02:14.000
+different types as we already have seen and this is what method declarations look like we have a type and this is
+
+01:02:14.000 --> 01:02:21.000
+called the receiver we are defining the receiver here and then as usual we have the function signature here this is the
+
+01:02:21.000 --> 01:02:29.000
+length and the return return Valu is lo 64 and the the scale and instead of of having a return value it just mutates
+
+01:02:29.000 --> 01:02:36.000
+the value of this struct inside this function okay and since it mutates the value that's why we have pointer
+
+01:02:36.000 --> 01:02:46.000
+receivers then we have the literal syntax literal syntax is basically when we initialize different different types so this is what a valid array slice and
+
+01:02:46.000 --> 01:02:54.000
+map literals look like we write the name of the type if it is a name type already existing type we can write the name here otherwise we can just write the name of
+
+01:02:54.000 --> 01:03:04.000
+an inil go type for is as in this example we are writing a slice of integers then we can pass the values
+
+01:03:04.000 --> 01:03:10.000
+directly here and that's why this is called literal we're literally initializing a data type and in this
+
+01:03:10.000 --> 01:03:18.000
+case it's a slice and in this case it's an array this is what an array L looks like similarly we have another array
+
+01:03:18.000 --> 01:03:25.000
+then we have a map letter you can just write the type of the map which is of type key string and value float and we
+
+01:03:25.000 --> 01:03:32.000
+can pass the key value pairs inside that and similarly we have function literals since functions are first class citizens
+
+01:03:32.000 --> 01:03:39.000
+in go we can pass a function literal into a variable like this then we have a
+
+01:03:39.000 --> 01:03:47.000
+concept called a selector selector basically means how can we access the properties of Wonder type for example structs and this is how you do it we
+
+01:03:47.000 --> 01:03:56.000
+have the dot syntax you can write the variable which has the instance of the struct and using the dots tax you can
+
+01:03:56.000 --> 01:04:06.000
+access the fields and the methods for that struct so that's what it's saying here we have a struct called t0 and on
+
+01:04:06.000 --> 01:04:15.000
+t0 we have a method m0 similarly we have a T1 struct and on T1 we have M1 similarly we have a T2 struct and we
+
+01:04:15.000 --> 01:04:23.000
+have a method M2 okay then we initialize a variable T of type T2 and the t2 is a
+
+01:04:23.000 --> 01:04:32.000
+struct and it has a method M2 and in T2 struct we have different different fields we have Z that's what it's doing
+
+01:04:32.000 --> 01:04:40.000
+here trying to access Z using the dot syntax T do Z that's why it's called a selector you can select different different fields of a struct using this
+
+01:04:40.000 --> 01:04:48.000
+dot syntax similarly we are embedding T1 we can embed different structs inside other structs and when we do that all
+
+01:04:48.000 --> 01:04:55.000
+the fields and the methods will be promoted to the pen struct or the struct that we are embeding in and since we
+
+01:04:55.000 --> 01:05:02.000
+embedded the struct T1 inside this that's the reason we can access Y which
+
+01:05:02.000 --> 01:05:09.000
+is a field inside T1 so we can do t. T1 doy and that's how we can access we can
+
+01:05:09.000 --> 01:05:17.000
+select those fields similarly we have different different methods of selecting different different fields and methods from structs and here it defines what is
+
+01:05:17.000 --> 01:05:25.000
+a method expression method expression is basically you have a type let's say in this case we have a type called T and it
+
+01:05:25.000 --> 01:05:32.000
+is the struct so for a method expression to be valid you have to write the keyword Funk followed by a receiver and
+
+01:05:32.000 --> 01:05:40.000
+the receiver parameter you can give any name and the receiver type has to be the type that you want to declare this
+
+01:05:40.000 --> 01:05:49.000
+method on in this case the type is T that's why I write T now we have done the receiver part then as usual we have the function body the name of the
+
+01:05:49.000 --> 01:05:56.000
+function the parameters of the function and a return type of the function this is a valid method expression and
+
+01:05:56.000 --> 01:06:04.000
+the receiver is of type value similarly we can take the pointer receiver and using this we can modify the underlying
+
+01:06:04.000 --> 01:06:11.000
+value of the type inside this method that's why we are taking the pointer receiver and this is what the pointer receiver looks like then we have index
+
+01:06:11.000 --> 01:06:21.000
+Expressions we can use the this index let's say we have an array we have an array a we use a short declaration form
+
+01:06:21.000 --> 01:06:31.000
+the array has Type size two and it is of type integer and we pl a little let's say three and four we have this array of
+
+01:06:31.000 --> 01:06:38.000
+type A then in this case we can assign a new variable T and we can do the ARR
+
+01:06:38.000 --> 01:06:44.000
+name and the index one we use this sytax the square bracket
+
+01:06:44.000 --> 01:06:51.000
+syntax to access the indices of an array that's what it's saying here index Expressions what do they look like and
+
+01:06:51.000 --> 01:06:59.000
+these are different different rules that apply to index expr questions for example for a of type aray type A a
+
+01:06:59.000 --> 01:07:07.000
+constant index must be in range you cannot you cannot access an index which is outside of the range for example if
+
+01:07:07.000 --> 01:07:15.000
+you have an array of size two and it is of type integer let's say the literal values are three and four in this case
+
+01:07:15.000 --> 01:07:22.000
+if you do say we have this if you do let's say a of three and clearly the
+
+01:07:22.000 --> 01:07:31.000
+indices that we can uh access are 0 and 1 but if we try to X the index 3 then X
+
+01:07:31.000 --> 01:07:39.000
+is out of range at run time and we'll get a panic error that you are trying to access an index which is out of range that's it's saying these are different
+
+01:07:39.000 --> 01:07:48.000
+different rules of accessing indexes out of an array if a similarly for a pointer to an array type A of X is a short hand
+
+01:07:48.000 --> 01:07:55.000
+for a of X so the go programming language behind the scenes automatically does this for you so you don't have have
+
+01:07:55.000 --> 01:08:04.000
+to explicitly write like this you can write this and you can get the result for this syntax and similarly we have different different rules and behaviors
+
+01:08:04.000 --> 01:08:13.000
+for different different data types and when it comes to indices okay then moving on we have slice Expressions we have already seen slices how we can take
+
+01:08:13.000 --> 01:08:21.000
+out a slice from an array using indexes so here here we have an array of size
+
+01:08:21.000 --> 01:08:28.000
+five and the values are 1 2 3 4 5 and we are slicing from it we are taking out values from it what we doing we are
+
+01:08:28.000 --> 01:08:37.000
+taking out S and S is taking from the first index the first one index which is
+
+01:08:37.000 --> 01:08:43.000
+two starting from two to four so 0 1 2 3
+
+01:08:43.000 --> 01:08:50.000
+4 we will exclude the last index that's why we have 2 3 and four this is the
+
+01:08:50.000 --> 01:08:59.000
+value of s but since it's in slice if we modify anything in this in this slice then we will also modify the value of
+
+01:08:59.000 --> 01:09:06.000
+the underlying array because slices themselves don't contain any value they always have an underlying array
+
+01:09:06.000 --> 01:09:13.000
+especially when we are slicing from an already existing array next up we have type assertions which basically means if
+
+01:09:13.000 --> 01:09:24.000
+we have a value a variable of interface types in this example we have an empty interface and the value is 7even but as
+
+01:09:24.000 --> 01:09:32.000
+of now if you to check the type of X it is still interface it is not integer even though it has a value 7 now we can
+
+01:09:32.000 --> 01:09:41.000
+assert we can assert the interface value into a concrete type using this syntax so let's say we have interface we write
+
+01:09:41.000 --> 01:09:51.000
+Dot and inside braces we write the concrete type so using this syntax we can assert the underlying value of this
+
+01:09:51.000 --> 01:09:58.000
+interface to check if that satisfies this concrete and that's what we are doing here we have an underlying value
+
+01:09:58.000 --> 01:10:04.000
+of s and we have an interface now we are checking if 7 is an integer if it can be
+
+01:10:04.000 --> 01:10:12.000
+cast into an integer then I in this variable I will have type integer and
+
+01:10:12.000 --> 01:10:19.000
+the value will be seven we have an concrete variable which has a type of integer and the value is seven that's
+
+01:10:19.000 --> 01:10:28.000
+the use for type assertion we we can take an interface and we can assert the underlying value value of an interface into a concrete type similarly we have
+
+01:10:28.000 --> 01:10:36.000
+an interface here of name I and it has a method called M next up we have calls so
+
+01:10:36.000 --> 01:10:44.000
+how do we call functions it is pretty obvious you have the function name and you write braces and you pass all the arguments that the function needs and
+
+01:10:44.000 --> 01:10:51.000
+that's how you call the function nothing new here and then we have a concept called dot do dot is the variadic
+
+01:10:51.000 --> 01:10:59.000
+parameter of a function so if you have a function which does not have a predefined number of parameters you want to take any number
+
+01:10:59.000 --> 01:11:07.000
+of parameters that you that the caller can pass for example in go we have print
+
+01:11:07.000 --> 01:11:15.000
+functions the print functions as fmt do print and we also have print Ln we also
+
+01:11:15.000 --> 01:11:23.000
+have F print F and different different print functions those are called variadic functions because their signature is something like this dot dot
+
+01:11:23.000 --> 01:11:32.000
+dot interface any they can take any type of value and any number of value that you can pass and
+
+01:11:32.000 --> 01:11:39.000
+they use this concept which is called variadic parameters you can pass any number of values inside them and you
+
+01:11:39.000 --> 01:11:45.000
+write it like this three dots now if we have a function like this within this function greeting in the first call we
+
+01:11:45.000 --> 01:11:53.000
+are not passing any parameter in the second question we are just passing the first one which is the mandatory
+
+01:11:53.000 --> 01:12:00.000
+parameter so in this first call the value of who will be of type nil because we are not passing anything and this is
+
+01:12:00.000 --> 01:12:09.000
+optional in the second call we are passing prefix as hello and then we are passing three values that's why in the second call the value of who this
+
+01:12:09.000 --> 01:12:18.000
+variable will be a slice of all the arguments that we have passed because we passed Joe an and elen this will have a
+
+01:12:18.000 --> 01:12:27.000
+slice of all three values in the second column okay that's the use of perodic functions you can take any number of
+
+01:12:27.000 --> 01:12:36.000
+arguments and all the arguments will be provided to you in this variable as a form of slice of that data type whatever
+
+01:12:36.000 --> 01:12:43.000
+data type that you are taking okay that's the use of variadic parameters and nothing new here we have here we are defining what are the different
+
+01:12:43.000 --> 01:12:50.000
+different types of operators go offers and what are the Precedence of those operators that you can read more about that is nothing to discuss here just
+
+01:12:50.000 --> 01:12:58.000
+things to observe and to keep in mind when you are facing bugs and and you're trying to solve issues you can come here
+
+01:12:58.000 --> 01:13:06.000
+and check if it is related to operator prence or not moving on to different different types of operators we have
+
+01:13:06.000 --> 01:13:14.000
+arithmetic operators which are simple mathematical calculations like sum and substraction multiplication dividing
+
+01:13:14.000 --> 01:13:21.000
+modular operator bitwise operators and left shift right shift all these different different arithmetic operators that you can use in mathematical
+
+01:13:21.000 --> 01:13:30.000
+operations then we have integer operators for two integ of value X and Y the integer quotient of x ided by Y and
+
+01:13:30.000 --> 01:13:38.000
+the remainder X modu Y satisfy the following relationship different different operations that we have with
+
+01:13:38.000 --> 01:13:46.000
+integer divisions and modu operators that is defined here and moving on different different edge cases that you might have when you are dealing with
+
+01:13:46.000 --> 01:13:54.000
+ranges of integers let's say you have int 8 then what are the different different conditions where your integer values can overflow right then we have
+
+01:13:54.000 --> 01:14:03.000
+FL roting Point operators here then we have string concatenation strings can be concatenated using the plus operator so
+
+01:14:03.000 --> 01:14:10.000
+if you have two strings then you can concatenate them using the plus operator then we have comparison operators
+
+01:14:10.000 --> 01:14:18.000
+comparison operators are used to check the equality and non-equality of different different data types equals
+
+01:14:18.000 --> 01:14:25.000
+you have non equal we have less than less than equal greater and greater than equal and these are the different different conditions for different different data typ
+
+01:14:25.000 --> 01:14:33.000
+under which circumstances they are considered identical or not identical or greater than or equals than and all these conditions bullan types are
+
+01:14:33.000 --> 01:14:42.000
+comparable two bullion values are equal if they are either both true or both false this is a condition when bullion types are equal or not integer types are
+
+01:14:42.000 --> 01:14:50.000
+comparable and ordered two integer values are compared in the usual way so f 2 = to two this this true 2 = to 3
+
+01:14:50.000 --> 01:14:58.000
+this false the obvious comparison operations floating Point time typ are comparable in order two floating Point values are comparable is defined by the
+
+01:14:58.000 --> 01:15:06.000
+I e754 standard same for complex string types are comparable string types are comparable and ordered two string values
+
+01:15:06.000 --> 01:15:14.000
+are compared lexically bywise okay and same for pointers channels interfaces structs arrays etc etc when they are
+
+01:15:14.000 --> 01:15:22.000
+considered identical or then they they can be comparable or not moving on moving on we have logical operators that
+
+01:15:22.000 --> 01:15:29.000
+we use under different different conditions check if you use double m% that means and if you use double pipe
+
+01:15:29.000 --> 01:15:36.000
+that means or if you use just an exclamation mark that means not that is the negation operator then we have address operators that we use with
+
+01:15:36.000 --> 01:15:44.000
+pointers when we write m per of a variable then we get the address of that variable when we write star then that is
+
+01:15:44.000 --> 01:15:52.000
+called D referencing we have a pointer p and if we write star P then we are getting the value that the pointer points to that's why they are called
+
+01:15:52.000 --> 01:16:00.000
+address operators then there is receive operators that we used with channels and the operator is just a smaller than
+
+01:16:00.000 --> 01:16:07.000
+symbol followed by a dash is called a receiver operator and we receive values
+
+01:16:07.000 --> 01:16:15.000
+from the channel like this we have a channel and when we put the receiver operator on the left side of it then is
+
+01:16:15.000 --> 01:16:24.000
+is a receive operation that's how we receive values from channels then we have conversions since you already know go is a statically type language we have
+
+01:16:24.000 --> 01:16:31.000
+to explicitly conver convert one type to another type before we can use it we cannot just pass in types in place of
+
+01:16:31.000 --> 01:16:39.000
+other types especially for name types because what is a statically typed language and this is what it covers in this section is conversions how can you
+
+01:16:39.000 --> 01:16:45.000
+convert one type into another type so let's say we have P here and if you do
+
+01:16:45.000 --> 01:16:55.000
+this then p is converted to of type Point similarly we have a type here then if you do this C is converted to type
+
+01:16:55.000 --> 01:17:03.000
+channel of int and similarly for other types that's how you convert one type to another type similarly if you have a string which is just a representation of
+
+01:17:03.000 --> 01:17:11.000
+a number and if you write integer and the name of that string variable then that will be converted into a number and
+
+01:17:11.000 --> 01:17:19.000
+there are different different types of conversion operations here that you can read more about next up we have constants we have already seen constants
+
+01:17:19.000 --> 01:17:27.000
+constants are basically values that are evaluated during compile time and you cannot change the value of them throughout the
+
+01:17:27.000 --> 01:17:36.000
+execution of your program and constants can be of number and inside number we can have integer float complex imaginary
+
+01:17:36.000 --> 01:17:43.000
+etc etc and it can be of type string and it can be of type bullet and these are the different different examples of
+
+01:17:43.000 --> 01:17:50.000
+constants next concept is the order of evaluation when different different expressions are evaluated inside a
+
+01:17:50.000 --> 01:17:58.000
+particular scope so at package level initialization dependencies is determine the evaluation order of individual initialization expression in variable
+
+01:17:58.000 --> 01:18:06.000
+declaration but depending on the order of third variable declaration they are evaluated accordingly otherwise when evaluating the oper of an expression
+
+01:18:06.000 --> 01:18:14.000
+assignment or return statement all function calls method calls receive operations and binary logical operation are evaluated lexal left to right order
+
+01:18:14.000 --> 01:18:23.000
+this is for obvious reasons then we have what different different types of statements that a program might have one type is terminating statements and these
+
+01:18:23.000 --> 01:18:29.000
+are called terminating statements for reason a terminating statement interrupts the regular flow of control
+
+01:18:29.000 --> 01:18:38.000
+in a block it breaks the flow of control inside a block it can be if block it can be switch block it can be a regular function block any kind of block it
+
+01:18:38.000 --> 01:18:46.000
+breaks the flow that's why they are called terminating statements and some examples of terminating statements are a return statements or a goto statements
+
+01:18:46.000 --> 01:18:55.000
+we use return statements inside functions for example if we check return here let's say we have a function here called validate
+
+01:18:55.000 --> 01:19:03.000
+and we are doing some operations we are validating the result and we are checking some things and in the end of
+
+01:19:03.000 --> 01:19:10.000
+the function we are returning this value that's why when the execution of the function reaches this line we return
+
+01:19:10.000 --> 01:19:17.000
+this value we exit out of this function that's why it's the return is called a terminating statement it it breaks the
+
+01:19:17.000 --> 01:19:25.000
+flow of the program and it Returns the value return is one example then there is panic so we can see an example of
+
+01:19:25.000 --> 01:19:34.000
+panic also Panic so we have a panic call here they are trying to do some operation and if some error is returned
+
+01:19:34.000 --> 01:19:43.000
+from that operation which means the program the execution of program is not possible anymore that's why they're panicking which means stop the execution
+
+01:19:43.000 --> 01:19:52.000
+of the program immediately that's why Panic is a terminating statement it stops the flow of the whole program similarly if when the block ends that's
+
+01:19:52.000 --> 01:19:59.000
+also a terminating statement implicitly and save a different different cases for if for switch and select next up there
+
+01:19:59.000 --> 01:20:06.000
+is nothing new here empty statements label statements expression statements there is nothing to understand as far as
+
+01:20:06.000 --> 01:20:15.000
+I can see so moving on send statements so just before we saw receive statements for a channel and similarly we have send
+
+01:20:15.000 --> 01:20:23.000
+statement with the same operator the less than and dash operator and when it is on the right side of it when it is on
+
+01:20:23.000 --> 01:20:30.000
+the left side of it then it is receive operation then it is when it is on the right side of it then it is a send operation so we can we are sending the
+
+01:20:30.000 --> 01:20:38.000
+value three into this channel using this operator because it is in the right side of it that's why it's called a send statement then Moving On Moving On
+
+01:20:38.000 --> 01:20:45.000
+Assignment statements there is nothing new in assignment so we can just ignore this if statements that we already know
+
+01:20:45.000 --> 01:20:54.000
+that new here we write the keyword then we can check the condition and accordingly we can Branch different
+
+01:20:54.000 --> 01:21:03.000
+different different execution of the program additionally go provides this feature where we can initialize a new variable on the first line of the if and
+
+01:21:03.000 --> 01:21:11.000
+the scope of this variable will be limited to if and else blocks okay and this is a very nice way to do some
+
+01:21:11.000 --> 01:21:18.000
+initial operations before we start the if branching that's all there is to it in if statements next up we have switch
+
+01:21:18.000 --> 01:21:27.000
+statement and we write switch batement like this we have the switch keyword then we check a condition then we check
+
+01:21:27.000 --> 01:21:35.000
+different different cases and accordingly we execute so there is nothing new in switch also type switch which we have
+
+01:21:35.000 --> 01:21:42.000
+already seen in the previous video then we looked at examples using switch statement initially we saw what is a
+
+01:21:42.000 --> 01:21:50.000
+type assertion so using a switch statement is a very nice way to assert an interface into a concrete type and we
+
+01:21:50.000 --> 01:21:57.000
+can check the type using switch in different different cases so let's say we have X of type interface we don't
+
+01:21:57.000 --> 01:22:06.000
+know what is the exact value of Type X we can just write this thing literally x dot in braces we can write type then in
+
+01:22:06.000 --> 01:22:16.000
+each case we can check different different values if the type underlying value of x is of type nil or whether it
+
+01:22:16.000 --> 01:22:24.000
+is of type integer whether it is of type float 64 or whether it is of type this function or whether it is of type
+
+01:22:24.000 --> 01:22:32.000
+bullion or string right if none of this satisfies then we'll land in the default block which says don't know the type and
+
+01:22:32.000 --> 01:22:41.000
+we have this construct of type switch because it gets rid of a lot of boil plate code for example if we did not have a type switch then we would have to
+
+01:22:41.000 --> 01:22:51.000
+do this we would uh initialize a new variable V then we'll check with if else that if V equals to nil then do this if
+
+01:22:51.000 --> 01:23:00.000
+else if is integer we check whether we can cast the value in an integer or a float or a function or a bullan or a
+
+01:23:00.000 --> 01:23:07.000
+string ET right as you can see there is a lot of code here lot of duplicate code and lot of verbosity that's why a type
+
+01:23:07.000 --> 01:23:15.000
+switch is a very nice way to figure out the type of the underlying value of an interface next up we have for statements
+
+01:23:15.000 --> 01:23:25.000
+go as you already know has a single Loop which is a for Loop and we can treat the for loop as a traditional for Loop
+
+01:23:25.000 --> 01:23:34.000
+and a range and a while loop a do while loop any way we can structure it we can modify the syntax of the Fall Loop and
+
+01:23:34.000 --> 01:23:42.000
+make it act accordingly as we already know this is the while loop a traditional while loop while the condition satisfies keep executing this
+
+01:23:42.000 --> 01:23:51.000
+in the same way we can write for and this will behave as a while loop similarly we have a traditional for Loop we have an assignment we have a
+
+01:23:51.000 --> 01:24:00.000
+condition we have a post iteration operation these are traditional follow Loop and similarly we have ranges we can range through a slice through a map
+
+01:24:00.000 --> 01:24:09.000
+using this syntax that also uses for so there is looping is pretty intuitive in go for the same reason because we just
+
+01:24:09.000 --> 01:24:17.000
+have one keyword for and we change the syntax accordingly for different different context and for different different data types and that will
+
+01:24:17.000 --> 01:24:25.000
+behave as per that context okay that's all with for now moving on for M with
+
+01:24:25.000 --> 01:24:34.000
+range Clause these are some of the conditions or rules that you can read more about not thing to remember as such
+
+01:24:34.000 --> 01:24:43.000
+but still nice to know Moving On Moving On Moving On and these are different different examples of how we are iterating or ranging through different
+
+01:24:43.000 --> 01:24:51.000
+different data types we are here we are ranging through an array and this is also an array we can also arrange
+
+01:24:51.000 --> 01:24:58.000
+through a map and for each iteration we'll have the key and the value and we can use it okay and also to remember
+
+01:24:58.000 --> 01:25:06.000
+when we are ranging through a data type uh we only have the copy of the value we don't have the actual value that is
+
+01:25:06.000 --> 01:25:15.000
+something you have to keep in mind similarly we can also range through a channel that we have seen in the previous example and the range will not
+
+01:25:15.000 --> 01:25:23.000
+break as long as the channel is not closed or we are receiving values then we have the go statement uh go the go
+
+01:25:23.000 --> 01:25:32.000
+programming language has very nice constructs for uh concurrency and G routines go routines are the primary
+
+01:25:32.000 --> 01:25:40.000
+component which makes all this concurrency possible and you can spin a new go routine from your main go routine
+
+01:25:40.000 --> 01:25:47.000
+you can spin a new goutin using this statement this is go if you write the keyword go before any function call then
+
+01:25:47.000 --> 01:25:55.000
+that function will be executed concurrently with the main go routine in a different go routine that's the use of the keyword go then we have the select
+
+01:25:55.000 --> 01:26:03.000
+statement that we can use when we want to receive or send to different different channels at the same time and
+
+01:26:03.000 --> 01:26:10.000
+if multiple channels are ready then go selects one one case statement randomly
+
+01:26:10.000 --> 01:26:19.000
+to understand this uh example or how the select how the select construct works with uh channels you can watch the
+
+01:26:19.000 --> 01:26:25.000
+previous video there we have gone through an example in a pretty extensive way with visual diagrams and all so we
+
+01:26:25.000 --> 01:26:33.000
+can ignore this here and we can move on we have return statements as we already know if we are inside a function the
+
+01:26:33.000 --> 01:26:41.000
+return will break the flow of the function we if we are inside a loop the return will break the flow of that Loop
+
+01:26:41.000 --> 01:26:49.000
+and we can break out of that Loop next uh we have break if we have labels then we can use the break keyword to break
+
+01:26:49.000 --> 01:26:56.000
+out of that Loop and go to that label we don't necessarily use this constructs in are typical day-to-day application code
+
+01:26:56.000 --> 01:27:04.000
+but these features are there and if you want you can of course use them then we have continue inside a loop you can use
+
+01:27:04.000 --> 01:27:11.000
+continue to either go to a particular label or to skip that execution
+
+01:27:11.000 --> 01:27:20.000
+depending on the condition and move on to the next iteration in the same way we have goto statements to go to a particular label then we have defer as
+
+01:27:20.000 --> 01:27:28.000
+we already know defer is basically a data structure is tag as a structure and when we call defer inside a function
+
+01:27:28.000 --> 01:27:37.000
+each function call with defer is pushed into a stack repeatedly does not matter how many times we call differ and when
+
+01:27:37.000 --> 01:27:45.000
+the function returns all those function calls are popped out of stack and executed that's the use of differ and
+
+01:27:45.000 --> 01:27:54.000
+all the differ calls are executed when we are returning from the function either we are returning manually or in case of a panic call then moving on
+
+01:27:54.000 --> 01:28:02.000
+buil-in functions and these are some of the documentation for built-in functions that go offers for one we have append we
+
+01:28:02.000 --> 01:28:10.000
+use append to add new entries one entry or multiple entries or slices
+
+01:28:10.000 --> 01:28:18.000
+into or into an already existing slice that's why I use append for next up we have clear build-in function clear takes
+
+01:28:18.000 --> 01:28:27.000
+an argument map slice or type parameter type deletes or zeros out all elements so clear is basically used to delete all
+
+01:28:27.000 --> 01:28:35.000
+the values from that data type if we call clear on a map it deletes all entries resulting in an empty map the
+
+01:28:35.000 --> 01:28:43.000
+length of the map will be zero similarly if we call clear on a slice it sets all
+
+01:28:43.000 --> 01:28:52.000
+elements up to the length of s to the zero value of T all the elements of the slice will be set of the zero value of the type T similarly we have an inbuilt
+
+01:28:52.000 --> 01:29:01.000
+function close that we already know close is used to close the channel it is not necessarily a cleanup operation
+
+01:29:01.000 --> 01:29:08.000
+close we basically use to broadcast signal to all the go routines that are receiving from that channel that this
+
+01:29:08.000 --> 01:29:16.000
+sending operations are over and then you can do whatever you want to do for your cleanup operations the close is used to
+
+01:29:16.000 --> 01:29:24.000
+broadcast a signal to all the go routines that are receiving from the channel next up we have some manipulating complex numbers this we can
+
+01:29:24.000 --> 01:29:32.000
+ignore safely deletion of map elements we use the inbuild function delete to delete a map element the build-in
+
+01:29:32.000 --> 01:29:41.000
+function delet removes the element with key K from map M the value K must be assignable to the key type of M so if we
+
+01:29:41.000 --> 01:29:48.000
+do delete of m m is the map and K is the key remove the element M of K from map M
+
+01:29:48.000 --> 01:29:56.000
+then we have functions for checking the length and the capacity of a string or or a slice or a map or a channel we can
+
+01:29:56.000 --> 01:30:03.000
+use these two functions in different different scenarios and different different concepts and they return the length and capacity it can be the
+
+01:30:03.000 --> 01:30:12.000
+capacity of an array or slice or Channel or the length we can use to check the length of map slice array string etc etc
+
+01:30:12.000 --> 01:30:20.000
+for Strings it Returns the length in bytes that you have to remember it does not return the length in Rune it Returns the length in bytes so if you are
+
+01:30:20.000 --> 01:30:29.000
+dealing with uh International languages I not just English then you might want to check the package run and which has a
+
+01:30:29.000 --> 01:30:37.000
+function called utf8 string something like this you can use that to calculate the character length this length on a
+
+01:30:37.000 --> 01:30:46.000
+string Returns the bite length Okay that you have to remember next up we have some condition that we already know the length should
+
+01:30:46.000 --> 01:30:52.000
+always be less than or equal to the capacity of the slice it cannot exceed that then we have the make function make
+
+01:30:52.000 --> 01:31:00.000
+function as you already know are used for reference types we have reference types as slice we have map or Channel
+
+01:31:00.000 --> 01:31:08.000
+function and pointers and we can use make to initialize reference types for example slices maps and channels and
+
+01:31:08.000 --> 01:31:17.000
+make takes the type of the data then the length of the data and the capacity of the data in case of a slice in case of a
+
+01:31:17.000 --> 01:31:26.000
+map it takes the type of the map and then the capacity of the map a capacity in the sense how much space that you
+
+01:31:26.000 --> 01:31:34.000
+want to initialize the map with on the first run that's why this one is an optional uh capacity expression that you
+
+01:31:34.000 --> 01:31:42.000
+can pass so that you can avoid allocating more space throughout your program execution when you need more
+
+01:31:42.000 --> 01:31:49.000
+space for your Maps same way for channels uh if you pass an optional argument of number or integer into the
+
+01:31:49.000 --> 01:31:58.000
+channel then depending on that if you don't pass it it will be an buffer Channel and if you do pass it it will be a buffer Channel a buffer Channel as you
+
+01:31:58.000 --> 01:32:06.000
+already know acts like a que where you have a producer and you have a consumer and the producer can keep pushing into the channel and it won't block until the
+
+01:32:06.000 --> 01:32:13.000
+queue is full the buffer is full but in case of a unbuffered channel this is a blocking operation then we have minan
+
+01:32:13.000 --> 01:32:21.000
+and Max functions to calculate the minimum and maximum in different different context that is pretty obvious then we have another concept called
+
+01:32:21.000 --> 01:32:29.000
+allocation the build-in function new takes a type T and allocates storage for a variable of that type at run time and
+
+01:32:29.000 --> 01:32:36.000
+returns a value of type pointer pointing to it the variable is initialized as described in the section initial Val so
+
+01:32:36.000 --> 01:32:44.000
+if you have a type T it can be a struct or it can be any other type then what the function new does is it assigns some
+
+01:32:44.000 --> 01:32:53.000
+memory location and Returns the pointer to that location to that variable and the thing to keep in mind the thing to notice here is this operation happens
+
+01:32:53.000 --> 01:33:01.000
+during run time the new typically allocates memory in Heap as compared to stack then we have one important concept
+
+01:33:01.000 --> 01:33:11.000
+which are panics and recover so as you already know each go program executes in a main go routine we have the main go
+
+01:33:11.000 --> 01:33:18.000
+routine and we can spin other go routines from the main go routines throughout the execution of our program
+
+01:33:18.000 --> 01:33:25.000
+you can spin more goutin and those goutin can spin more G routines Etc ET now during the execution of each go
+
+01:33:25.000 --> 01:33:34.000
+routine it can Panic now Panic can be a runtime operation for example if we are trying to access an index of an array or
+
+01:33:34.000 --> 01:33:41.000
+a slice which is out of range or we are trying to assign some value into a nil map things like this or we are trying to
+
+01:33:41.000 --> 01:33:50.000
+dreference a nil pointer in these cases a program can panic and panic basically means the program errors out so let's
+
+01:33:50.000 --> 01:33:55.000
+say we have this main go routin executing and it panicked during this
+
+01:33:55.000 --> 01:34:03.000
+phase this phase it panics now Panic as I as I said it can be a runtime
+
+01:34:03.000 --> 01:34:12.000
+operation like uh index out of range or it can be a user triggered Panic we have a built-in function called Panic like
+
+01:34:12.000 --> 01:34:20.000
+this that we have example here using which we can force the program to exit can force a panic in our
+
+01:34:20.000 --> 01:34:29.000
+program let's imagine we have this Main go routin and we Panic here now what happens the program stops executing
+
+01:34:29.000 --> 01:34:37.000
+exactly at this point and it starts unwinding the stack so as you already know according to programming
+
+01:34:37.000 --> 01:34:45.000
+fundamentals each function in our program is executed inside a stack each function is pushed into a stack and that
+
+01:34:45.000 --> 01:34:54.000
+function calls another function calls another function and that calls another function so we have a stack of functions throughout the execution of our program
+
+01:34:54.000 --> 01:35:02.000
+now when a panic happens somewhere in the execution from that point on the go
+
+01:35:02.000 --> 01:35:10.000
+language or go run time starts unwinding all the stack it starts going in the reverse order it starts popping items
+
+01:35:10.000 --> 01:35:18.000
+out of the stack and for each function it executes all the Deferred function calls we already know we can use defer
+
+01:35:18.000 --> 01:35:27.000
+to push the execution of a function to the end to the return time of the function and that's the reason when a panic
+
+01:35:27.000 --> 01:35:34.000
+happens and the Goon time starts unwinding the stack and it starts popping items out of the stack and
+
+01:35:34.000 --> 01:35:41.000
+during those popping operations it executes all the Deferred statements of a function that's the reason we do our
+
+01:35:41.000 --> 01:35:50.000
+cleanup calls in defer because even if a panic happens all the Deferred function calls will execute so if you have an
+
+01:35:50.000 --> 01:35:57.000
+open database connection or if you have a open file operation then in case of a panic the gun time will starts unwinding
+
+01:35:57.000 --> 01:36:05.000
+all the stack and then all the Deferred function calls will execute that's the reason our database connection will be closed does not matter our program was
+
+01:36:05.000 --> 01:36:13.000
+successful or not okay that's one of the reason that we use defer for now coming back to panic this is the first thing
+
+01:36:13.000 --> 01:36:21.000
+that it does it starts uniting it starts popping out of items out of the our program stack and it executes the defa
+
+01:36:21.000 --> 01:36:28.000
+function calls for all that function then it starts popping popping popping popping popping until it reaches the
+
+01:36:28.000 --> 01:36:36.000
+last item which is the main function because we already know that our program each go program as long as it's a
+
+01:36:36.000 --> 01:36:45.000
+application program will have a main function is the entry point of the function this main function then in turn calls all the function and then that
+
+01:36:45.000 --> 01:36:52.000
+pushes all those functions into the stack now after unwinding all the functions out of the stack then we'll
+
+01:36:52.000 --> 01:37:00.000
+end up with the only function that is inside of the stack which is main function then the Goron time reaches here it unwinds the main function out of
+
+01:37:00.000 --> 01:37:09.000
+the stack then if the main function has any deferred function calls it executes those then the program exits and in the
+
+01:37:09.000 --> 01:37:18.000
+terminal we saw some stack that the program exited and this can be the reason etc etc our typical St this is
+
+01:37:18.000 --> 01:37:27.000
+how a panic executes it stops executing at that point it starts unbinding items out of the stack out of our program
+
+01:37:27.000 --> 01:37:36.000
+stack and it executes all the Deferred function calls for each popped function then until it reaches the main function
+
+01:37:36.000 --> 01:37:45.000
+it unwinds that it executes all the def function call for the main function then it stops the program and we see some
+
+01:37:45.000 --> 01:37:52.000
+console outputs that's how a typical Panic looks like but there is another construct given by go which is called
+
+01:37:52.000 --> 01:37:59.000
+recover now a panic happens at this point and the go run time starts popping items out of the
+
+01:37:59.000 --> 01:38:08.000
+stack and then it executes deferred function call for each popped function item now if in that deferred function
+
+01:38:08.000 --> 01:38:16.000
+call when it is executing them if it encounters a recover function if it encounters a recover function then what
+
+01:38:16.000 --> 01:38:24.000
+happens then the program stopping flow the gam time when it was like unwinding
+
+01:38:24.000 --> 01:38:31.000
+all the items from the stack it was trying to stop the execution of the program when it encounters a recover
+
+01:38:31.000 --> 01:38:40.000
+recover is a pre-built function provided to us by the gun time okay when it encounters recover it stops that process
+
+01:38:40.000 --> 01:38:48.000
+now it wants to recover it does not want to panic anymore it does not want to stop the execution of the program it wants to recover out of that Panic now
+
+01:38:48.000 --> 01:38:56.000
+what happens it encountered recover let's say we had we had the main function we had two more functions it
+
+01:38:56.000 --> 01:39:04.000
+started popping the function two out of the stack and when it popped that it found a recover function inside the
+
+01:39:04.000 --> 01:39:12.000
+Deferred function call of function two now what happens it recovers from the it recovers from the panic and Returns the
+
+01:39:12.000 --> 01:39:20.000
+error that triggered the Panic using the recover function to the calling function which is function one this is function
+
+01:39:20.000 --> 01:39:28.000
+two this is the function one now in function one our program starts executing normally as it was before okay
+
+01:39:28.000 --> 01:39:36.000
+our program does not stop anymore our program does not reach the main function anymore thus the use of recover we have Panic which stops the execution of the
+
+01:39:36.000 --> 01:39:45.000
+program by unwinding all the items from the stack then we have recover with stops the stopping operation okay we
+
+01:39:45.000 --> 01:39:52.000
+have two constructs and those are very useful for efficient error handling throughout the execution of the program
+
+01:39:52.000 --> 01:40:00.000
+and we can see an example here is a real world example there is a function called catch panic and it is a middleware
+
+01:40:00.000 --> 01:40:07.000
+function we have the figher open source repository they have this middleware function which is called catch panic and
+
+01:40:07.000 --> 01:40:15.000
+what it does it returns a function which is a Handler you don't have to understand middle Handler this observe how the function is structured it
+
+01:40:15.000 --> 01:40:22.000
+returns a function which also returns a function which is of type the signature it returns an error if it has one now
+
+01:40:22.000 --> 01:40:30.000
+inside hi this it has a deferred function call as you know during the Panic operation the Goron time runs all
+
+01:40:30.000 --> 01:40:39.000
+the Deferred function calls that's why we write our recover functions inside a default function call now inside this default function call with an anonymous
+
+01:40:39.000 --> 01:40:47.000
+function we have this recover we call this Rec recover function and and if it is successful then we get the error out
+
+01:40:47.000 --> 01:40:54.000
+of this we get this error out of this recover function we log the error and we can do some roll back operations
+
+01:40:54.000 --> 01:41:03.000
+depending on our requirements we can do some cleanup operations and then we can return that error okay we can log that
+
+01:41:03.000 --> 01:41:13.000
+error or we can return that error and where are they using this if we search for this catch Panic so in the routes
+
+01:41:13.000 --> 01:41:22.000
+function as you see they have different different middle veres in one of the middleware they are using catch ban so that so that in a typical go web server
+
+01:41:22.000 --> 01:41:30.000
+does not whether you are using the standard library or Jin or echo or fivr does not matter each HTTP call each API
+
+01:41:30.000 --> 01:41:38.000
+call is executed in different different G routines we have the main goutin where the server is running and each HTTP call
+
+01:41:38.000 --> 01:41:47.000
+is executed in a different different go routines every one of those calls are different different go routines by default now what this middleware does
+
+01:41:47.000 --> 01:41:55.000
+this catch Panic middleware which has the recover function for each go routin for each HTTP call it adds the middleware which is the
+
+01:41:55.000 --> 01:42:03.000
+recover middleware so that in an API call if some error happens anywhere Downstream it starts rolling back
+
+01:42:03.000 --> 01:42:10.000
+rolling back rolling back at this point when it encounters the recover function before it encounters the main function
+
+01:42:10.000 --> 01:42:19.000
+okay this is important before it encounters the main function before it unwinds the main function it encounters the recover function at this point what
+
+01:42:19.000 --> 01:42:27.000
+it does it can do some cleanup operation or it can send nicely formatted 500 internal server error to the client for
+
+01:42:27.000 --> 01:42:35.000
+this API call and it will recover out of that error before it reaches the main function so that our server our backend
+
+01:42:35.000 --> 01:42:43.000
+does not stop executing we don't want our back end to go down just because one API call failed that's why the recover
+
+01:42:43.000 --> 01:42:51.000
+function has to be there before our Gan time encounters the main function before it unwinds the main function and this
+
+01:42:51.000 --> 01:43:01.000
+functionality happens for each G rtin for each API call okay because each recover call can only recover out of one
+
+01:43:01.000 --> 01:43:08.000
+go routin if you have one go routin and you are doing some recover operation here but somewhere Downstream you spun
+
+01:43:08.000 --> 01:43:16.000
+another go routin now for that go routine you have to have another recover functionality because recover works for
+
+01:43:16.000 --> 01:43:24.000
+only one gtin at a time you can only recover out of one gtin at a time that's all there is to understand for panic and
+
+01:43:24.000 --> 01:43:32.000
+recover mechanism next up we have package we have already studied a lot of information about packages we can use packages to organize our code across
+
+01:43:32.000 --> 01:43:40.000
+different different files and different different folders that's the use for packages and we can import identifiers out of that package using Capital uh
+
+01:43:40.000 --> 01:43:49.000
+character of an identifier then we have import declarations that we have here at the top of the file we can use this
+
+01:43:49.000 --> 01:43:56.000
+syntax to import different different packages into our this file okay now this is an example of a package nothing
+
+01:43:56.000 --> 01:44:03.000
+here now these are some rule for program initialization execution the zero value as you already know if we initialize a
+
+01:44:03.000 --> 01:44:11.000
+variable without any value then that variable will be initialized with its zero value okay then there is package
+
+01:44:11.000 --> 01:44:18.000
+initialization within a package a package level variable initialized Pro stepwise with each step selecting the variable earliest in declaration order
+
+01:44:18.000 --> 01:44:26.000
+which has no dependencies uninitialized variables Moving On Moving On moving on there's one rule for program
+
+01:44:26.000 --> 01:44:34.000
+initialization the packages of a complete program are initialized stepwise one package at a time when you compile your program or when you run
+
+01:44:34.000 --> 01:44:42.000
+your program using G run each package is initialized one package at a time uh stepwise if a package has Imports the
+
+01:44:42.000 --> 01:44:49.000
+imported packages are initialized before initializing the package itself for example if it is initializing this package then these package are
+
+01:44:49.000 --> 01:44:57.000
+initialized first in that order okay it's pretty obvious it is pretty intuitive that it goes in a one order
+
+01:44:57.000 --> 01:45:06.000
+and if it finds any child packages then it goes inside that child package tries to initialize that before it initializes this package if multiple package import
+
+01:45:06.000 --> 01:45:13.000
+a package the imported package will be initialized only once okay so if this package in Imports handlers and another
+
+01:45:13.000 --> 01:45:21.000
+package Imports handlers the handlers package will be initialized only once it won't be initialized every time a package Imports it then there is program
+
+01:45:21.000 --> 01:45:29.000
+execution a complete program is created by linking a single Un imported package called main package each executing program will have a main package and
+
+01:45:29.000 --> 01:45:38.000
+inside that we have a main function that is the entry point of our program that is the program execution concept for this then we already know about the
+
+01:45:38.000 --> 01:45:45.000
+error interface go has a pre-built interface called error and any type which has a method called error
+
+01:45:45.000 --> 01:45:52.000
+satisfies this interface panics that we already talked about runtime panics then there is system consider package unsa
+
+01:45:52.000 --> 01:46:01.000
+there there is a package called unsafe which we can use to different different operations but it is advisable by the go team that we should always try to avoid
+
+01:46:01.000 --> 01:46:09.000
+this unless you are writing some Library uh complicated library or some networking library or stuff like that which has to use this so as a backend
+
+01:46:09.000 --> 01:46:19.000
+developer or as an application developer you will most likely never need it so we can ignore this part and with that we
+
+01:46:19.000 --> 01:46:26.000
+have covered pretty much all the language specification that we wanted to to and as I said it is not a very
+
+01:46:26.000 --> 01:46:34.000
+comprehensive line by line exploration of the language specification which I feel is not needed I mean it is
+
+01:46:34.000 --> 01:46:41.000
+definitely nice to have if you have the time and energy for reading all the language specification line by line and
+
+01:46:41.000 --> 01:46:50.000
+understanding how the internals work it is definitely a great thing I have done it once or twice and I definitely don't remember all the things that I have read
+
+01:46:50.000 --> 01:46:59.000
+so I keep forgetting and every every time I remember or I encounter a bug or something it uh triggers my memory I
+
+01:46:59.000 --> 01:47:08.000
+come back to it and I read so that's how you should proceed if you want you can skim through all the do documentation the language specification and you
+
+01:47:08.000 --> 01:47:16.000
+should definitely skim through it uh this video is not as I said replacement for your own effort of reading the
+
+01:47:16.000 --> 01:47:25.000
+language specification you can read it first and then watch the video or you can watch the video and read it later in any sequence that you want but
+
+01:47:25.000 --> 01:47:34.000
+definitely skim through it once uh at least all the concept that you are already familiar with if some rules or some concept gets very complicated you
+
+01:47:34.000 --> 01:47:42.000
+can ignore that part you'll get those when you are working with the programs when you're writing go code but apart from that just read it once so that it
+
+01:47:42.000 --> 01:47:51.000
+has all the concepts in your memory and when you encounter an issue and when you get stuck somewhere or when you want to understand the concept in a more deep
+
+01:47:51.000 --> 01:48:00.000
+manner you can come back to to the language specification you can read more and you can move on you definitely don't have to remember everything just know
+
+01:48:00.000 --> 01:48:07.000
+that these things exist and there are some things that are defined in the language specification that can be useful when you are working with the go
+
+01:48:07.000 --> 01:48:10.000
+language in your day to-day life
