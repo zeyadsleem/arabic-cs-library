@@ -1,5 +1,5 @@
 ---
-title: "الطرفية المدمجة"
+title: "The Integrated Terminal (الطرفية المدمجة)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-integrated-terminal"
 ---

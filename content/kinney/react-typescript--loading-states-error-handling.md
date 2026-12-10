@@ -1,5 +1,5 @@
 ---
-title: "حالات التحميل ومعالجة الأخطاء"
+title: "Loading States and Error Handling (حالات التحميل ومعالجة الأخطاء)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/loading-states-error-handling"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "قوالب Grid المعقّدة"
+title: "Complex Grid Templates (قوالب Grid المعقّدة)"
 ---
 
 يوفّر Tailwind CSS **utilities (أدوات)** لتخطيطات **grid (الشبكة)**، تتحكّم في بنية الـ grid وفي وضع العناصر. وتعريف **grid template (قالب الشبكة)** (الأعمدة والصفوف) هو المفتاح.

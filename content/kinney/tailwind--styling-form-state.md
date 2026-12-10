@@ -1,5 +1,5 @@
 ---
-title: "المزيد من تحسينات تنسيق حالة النماذج"
+title: "Even More Form State Styling Improvements (المزيد من تحسينات تنسيق حالة النماذج)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/styling-form-state"
 ---

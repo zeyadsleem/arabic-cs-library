@@ -1,5 +1,5 @@
 ---
-title: "أنماط البرمجة الوكيلية (Agentic Coding Patterns)"
+title: "Agentic Coding Patterns (أنماط البرمجة الوكيلية)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/agentic-coding-patterns"
 ---

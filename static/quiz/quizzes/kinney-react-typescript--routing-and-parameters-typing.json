@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/routing-and-parameters-typing",
+  "title": "التوجيه والمعاملات المُنوَّعة النوع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rpt-url",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُوصف عناوين URL؟",
+      "options": [
+        "بواجهة برمجة الويب (API) للويب",
+        "بمجرد نصوص غير مهمة",
+        "بملفات إعداد",
+        "بمسارات ثابتة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عناوين URL هي واجهة برمجة الويب (API) للويب — تحمل البيانات والحالة والنوايا. لكنها افتراضيًا مجرد سلاسل نصية، ما يعني أن معامل `userId` عندك قد يكون `\"definitely-not-a-number\"` بينما يسمح لك TypeScript مرتاحًا أن تمرّره إلى دالة تتوقع عددًا.»"
+    },
+    {
+      "id": "rpt-libs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مكتبات توجيه حديثة تُذكر؟",
+      "options": [
+        "React Router وTanStack Router وNext.js App Router",
+        "Vue Router فقط",
+        "SvelteKit فقط",
+        "Angular Router فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تدعم مكتبات التوجيه الحديثة في React كلٌّ من [React Router v6.4+](https://reactrouter.com/) و[TanStack Router](https://tanstack.com/router) و[Next.js 13+ App Router](https://nextjs.org/docs/app) شكلًا ما من التوجيه الآمن الأنواع.»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/prisma-trpc",
+  "title": "توليد tRPC من Prisma",
+  "version": 1,
+  "questions": [
+    {
+      "id": "prt-lib",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مكتبة يستخدم الدرس لتوليد موجهات tRPC من Prisma؟",
+      "options": [
+        "`prisma-trpc-generator`",
+        "`zod-to-openapi`",
+        "`orval`",
+        "`superjson`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذه المرة، سنستخدم قطعة تقنية أخرى مُسمّاة جيدًا: [prisma-trpc-generator](https://github.com/omar-dulaimi/prisma-trpc-generator).»"
+    },
+    {
+      "id": "prt-block",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم كتلة المولّد في مخطط Prisma؟",
+      "options": [
+        "`generator trpc`",
+        "`provider trpc`",
+        "`generator client`",
+        "`datasource trpc`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«generator trpc {»"
+    }
+  ]
+}

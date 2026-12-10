@@ -1,5 +1,5 @@
 ---
-title: "مُجمِّع الويب السريع (SWC) لتطبيقات React"
+title: "Speedy Web Compiler (SWC) for React Apps (مُجمِّع الويب السريع لتطبيقات React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/swc-speedy-web-compiler"
 ---

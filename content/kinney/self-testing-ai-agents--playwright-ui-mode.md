@@ -1,5 +1,5 @@
 ---
-title: "وضع واجهة المستخدم في Playwright"
+title: "Playwright UI Mode (وضع واجهة المستخدم في Playwright)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/playwright-ui-mode"
 ---

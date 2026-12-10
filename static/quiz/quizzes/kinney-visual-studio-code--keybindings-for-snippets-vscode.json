@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/keybindings-for-snippets-vscode",
+  "title": "إسناد اختصارات لوحة المفاتيح للمقتطفات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "kbs-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يمكنك ربط اختصارات مخصّصة؟",
+      "options": [
+        "المقتطفات والمهام المخصّصة",
+        "الألوان فقط",
+        "الملفات فقط",
+        "الطرفية فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا تقتصر اختصارات لوحة المفاتيح المخصّصة على الأوامر المدمجة، إذ يمكنك أيضًا ربط **snippets (المقتطفات)** أو **tasks (المهام المخصّصة)»"
+    },
+    {
+      "id": "kbs-example",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مقتطف يُشغّل بـ`Ctrl+Alt+R`؟",
+      "options": [
+        "`ReactFunctionalComponent`",
+        "`ReactComponent`",
+        "`FunctionalComponent`",
+        "`ReactHooks`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يشغّل هذا المقتطف مقتطفًا معرّفًا مسبقًا اسمه `ReactFunctionalComponent` كلما ضغطت `Ctrl+Alt+R`»"
+    }
+  ]
+}

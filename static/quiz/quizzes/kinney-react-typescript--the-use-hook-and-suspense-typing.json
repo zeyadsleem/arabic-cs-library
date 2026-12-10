@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/the-use-hook-and-suspense-typing",
+  "title": "الخُطّاف use وحدود Suspense: تحديد الأنواع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "uhs-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتيح لك الخُطّاف `use()`؟",
+      "options": [
+        "استهلاك الوعود والمصادر مباشرة دون مراسم `useEffect`",
+        "حذف الحالة",
+        "استبدال الأنواع",
+        "تسريع الشبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الخُطّاف `use()` في React هو تغييرٌ جذري في التعامل مع البيانات غير المتزامنة — فهو يتيح لك استهلاك الوعود (promises) والمصادر مباشرةً من دون مراسم `useEffect` المعتادة.»"
+    },
+    {
+      "id": "uhs-traps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفخاخ التي يحذّر منها الدليل؟",
+      "options": [
+        "مزج البيانات غير المتزامنة مع TypeScript",
+        "استخدام حدود Suspense",
+        "كتابة الخُطّافات",
+        "استخدام الوعود"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سنستكشف كيفية تحديد أنواع الخُطّاف `use()` على نحو صحيح، والتعامل مع حدود Suspense بثقة، وتجنّب الفخاخ التي تنشأ عن مزج البيانات غير المتزامنة مع TypeScript.»"
+    }
+  ]
+}

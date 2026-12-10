@@ -1,5 +1,5 @@
 ---
-title: "اختبار المصادقة عبر طرف ثالث"
+title: "Testing Third-Party Authentication (اختبار المصادقة عبر طرف ثالث)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/testing-third-party-authentication"
 ---

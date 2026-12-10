@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/building-development-scripts",
+  "title": "سكربتات البناء والتطوير",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bds-build",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل سكربت `build`؟",
+      "options": [
+        "يشغّل `tsc` ثم `vite build`",
+        "يشغّل `vite` فقط",
+        "يشغّل ESLint",
+        "يشغّل Prettier"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«\"build\": \"tsc && vite build»"
+    },
+    {
+      "id": "bds-typecheck",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل سكربت `type-check`؟",
+      "options": [
+        "يشغّل `tsc --noEmit`",
+        "يشغّل `tsc --build`",
+        "يشغّل `vite build`",
+        "يشغّل `eslint --fix`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«\"type-check\": \"tsc --noEmit»"
+    }
+  ]
+}

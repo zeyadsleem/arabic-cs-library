@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/launch-config",
+  "title": "ملف launch.json",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lc-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تتحكّم فيه خصائص كل إعداد في `configurations`؟",
+      "options": [
+        "عملية التنقيح",
+        "تنسيق الشيفرة",
+        "بناء المشروع",
+        "اختبارات الوحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحتوي كل كائن إعداد داخل مصفوفة `configurations` على مجموعة خصائص تتحكّم في عملية التنقيح.»"
+    },
+    {
+      "id": "lc-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يتحدّد نوع المُنقّح عادةً؟",
+      "options": [
+        "عبر الإضافة المثبّتة للغة",
+        "من ملف `package.json`",
+        "من النظام",
+        "من المستخدم يدويًا دائمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحدّد نوع المُنقّح المستخدَم. ويتحدّد ذلك عادةً عبر الإضافة التي ثبّتها للغة البرمجة»"
+    }
+  ]
+}

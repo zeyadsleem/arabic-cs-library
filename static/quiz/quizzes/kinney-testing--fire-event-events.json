@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/fire-event-events",
+  "title": "قائمة الأحداث التي يمكنك إطلاقها",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fee-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين توجد قائمة الأحداث الكاملة؟",
+      "options": [
+        "في الشيفرة المصدرية التي بحث عنها الكاتب",
+        "في التوثيق الرسمي",
+        "في ملف الإعداد",
+        "في الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن كنت ترغب في رؤية قائمة كاملة بالأحداث التي يمكنك إطلاقها، فقد بحثت عنها [في الشيفرة المصدرية نيابةً عنك]»"
+    },
+    {
+      "id": "b-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين بحث المؤلف عن قائمة الأحداث الكاملة؟",
+      "options": [
+        "في الشيفرة المصدرية لمكتبة dom-testing-library",
+        "في الوثائق الرسمية",
+        "في ملف README",
+        "في منتدى"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فقد بحثت عنها [في الشيفرة المصدرية نيابةً عنك](https://raw.githubusercontent.com/testing-library/dom-testing-library/main/src/event-map.js).»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "وضع عناصر Grid (التمدّد والموضع)"
+title: "Placing Grid Items (Spanning and Positioning) [وضع عناصر Grid (التمدّد والموضع)]"
 ---
 
 يغطّي هذا الدليل وضع العناصر داخل grid باستخدام Tailwind CSS، مع التركيز على التمدّد والموضع.

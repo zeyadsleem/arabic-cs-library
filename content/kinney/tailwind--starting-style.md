@@ -1,5 +1,5 @@
 ---
-title: "بداية الأنماط (@starting-style)"
+title: "@starting-style (بداية الأنماط)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/starting-style"
 ---

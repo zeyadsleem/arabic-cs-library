@@ -1,5 +1,5 @@
 ---
-title: "DNS لمهندسي الواجهات الأمامية"
+title: "DNS for Frontend Engineers (DNS لمهندسي الواجهات الأمامية)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/dns-for-frontend-engineers"
 ---

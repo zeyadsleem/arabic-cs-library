@@ -1,5 +1,5 @@
 ---
-title: "مساواة المراجع"
+title: "Referential Equality (مساواة المراجع)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/beyond-strict-equality"
 ---

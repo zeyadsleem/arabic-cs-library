@@ -1,5 +1,5 @@
 ---
-title: "استخدام المحمّلات (Loaders) لجلب البيانات"
+title: "Using Loaders to Fetch Data (استخدام المحمّلات لجلب البيانات)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/loaders"
 ---

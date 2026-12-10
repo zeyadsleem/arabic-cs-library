@@ -1,5 +1,5 @@
 ---
-title: "الأنواع الشرطية (Conditional) والمنسوخة (Mapped)"
+title: "Conditional and Mapped Types (الأنواع الشرطية والمنسوخة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-conditional-mapped-types"
 ---

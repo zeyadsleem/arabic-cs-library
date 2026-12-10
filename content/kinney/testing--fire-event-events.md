@@ -1,5 +1,5 @@
 ---
-title: "قائمة الأحداث التي يمكنك إطلاقها"
+title: "List of Events You Can Fire (قائمة الأحداث التي يمكنك إطلاقها)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/fire-event-events"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "دالة color-mix()"
+title: "color-mix() (دالة color-mix())"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/color-mix"
 ---

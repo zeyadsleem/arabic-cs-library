@@ -1,5 +1,5 @@
 ---
-title: "قراءة المهام (todos) بواسطة TypeScript"
+title: "Reading Todos - GET Requests and Type Safety (قراءة المهام بواسطة TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/reading-todos-get-typescript"
 ---

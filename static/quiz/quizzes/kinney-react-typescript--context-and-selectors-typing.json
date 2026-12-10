@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/context-and-selectors-typing",
+  "title": "أنواع Context والمحدِّدات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cxs-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُشبَّه السياق في React؟",
+      "options": [
+        "بصديق يعرف كل الحاضرين في الحفلة",
+        "بحوض سباحة",
+        "بإدارة مرور",
+        "بقهوة جاهزة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«السياق (context) في React يشبه ذلك الصديق الذي يعرف كل الحاضرين في الحفلة»"
+    },
+    {
+      "id": "cxs-sel",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما فائدة السياقات المعتمدة على المحدِّدات؟",
+      "options": [
+        "تقلّل إعادة التصيير غير الضرورية",
+        "تحذف السياق",
+        "تزيد الأنواع",
+        "تسرّع الشبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«السياقات المعتمدة على المحدِّدات التي تقلّل إعادة التصيير غير الضرورية»"
+    }
+  ]
+}

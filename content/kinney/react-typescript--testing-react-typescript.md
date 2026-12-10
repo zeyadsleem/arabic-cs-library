@@ -1,5 +1,5 @@
 ---
-title: "اختبار React مع TypeScript"
+title: "Testing React TypeScript (اختبار React مع TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/testing-react-typescript"
 ---

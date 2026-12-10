@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/what-is-trpc",
+  "title": "ما هو tRPC؟",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trp-rename",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحوّل tRPC إلى خطأ فوري عند التصريف؟",
+      "options": [
+        "سيناريو تغيير اسم حقل في الخادم ونسيان تحديث العميل",
+        "أخطاء الشبكة",
+        "أخطاء قاعدة البيانات",
+        "أخطاء التصميم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يحوّل tRPC مشهد «عذرًا، غيّر الخادم اسم الحقل من `name` إلى `fullName` ونسينا تحديث العميل» المؤلم إلى خطأ فوري عند التصريف.»"
+    },
+    {
+      "id": "trp-gen",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يحتاج tRPC توليد شيفرة؟",
+      "options": [
+        "لا، فلا حاجة لمخطط REST أو GraphQL منفصل وتوليد أنواع العميل",
+        "نعم لكل نقطة نهاية",
+        "نعم مرة واحدة أسبوعيًا",
+        "نعم عبر Swagger"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**بلا توليد شيفرة.** لا يلزمك كتابة مخطط REST أو GraphQL منفصل ثم توليد أنواع العميل.»"
+    }
+  ]
+}

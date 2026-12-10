@@ -1,5 +1,5 @@
 ---
-title: "بناء مكوّن مربّع اختيار"
+title: "Building a Checkbox Component (بناء مكوّن مربّع اختيار)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/building-a-checkbox-component"
 ---

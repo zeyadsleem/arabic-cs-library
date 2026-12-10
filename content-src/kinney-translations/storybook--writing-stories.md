@@ -1,5 +1,5 @@
 ---
-title: "كيف تكتب قصة (Story)"
+title: "How to Write a Story (كيف تكتب قصة)"
 ---
 
 فكّر في هذا المكوّن البسيط جدًّا للزرّ. لنفترض أن هذا الملف موجود في `src/components/button.tsx`.

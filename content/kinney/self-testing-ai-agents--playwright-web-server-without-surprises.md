@@ -1,5 +1,5 @@
 ---
-title: "تهيئة خادم الويب"
+title: "Configuring the Web Server (تهيئة خادم الويب)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/playwright-web-server-without-surprises"
 ---

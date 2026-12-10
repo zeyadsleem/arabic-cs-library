@@ -1,5 +1,5 @@
 ---
-title: "عملية البناء وتكامل الأدوات"
+title: "Build Process & Tooling Integration (عملية البناء وتكامل الأدوات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/build-process-and-tooling"
 ---

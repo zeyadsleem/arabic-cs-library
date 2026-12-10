@@ -1,5 +1,5 @@
 ---
-title: "مكتبات المقتطفات وإضافاتها"
+title: "Snippets Libraries and Extensions (مكتبات المقتطفات وإضافاتها)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/snippets-libraries-and-extensions"
 ---

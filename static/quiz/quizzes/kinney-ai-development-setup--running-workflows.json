@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/running-workflows",
+  "title": "تشغيل سير العمل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "run-conc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم وكيلًا يعمل في وقت واحد افتراضيًا؟",
+      "options": [
+        "16",
+        "4",
+        "256",
+        "64"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«16 وكيلًا في وقت واحد افتراضيًا، قابلة للضبط من 1 إلى 256 إن كنت *بالفعل* تكره حدّ استهلاكك.»"
+    },
+    {
+      "id": "run-total",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحد الإجمالي لعدد الوكلاء؟",
+      "options": [
+        "1,000",
+        "100",
+        "10,000",
+        "بلا حدّ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«1,000 إجمالًا، وتتلقّى تحذيرًا بعد نحو 25 وكيلًا أو 1.5 مليون رمز متوقّع.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "بناء أنظمة التصميم في Storybook"
+title: "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)"
 ---
 
 المواد في هذه الدورة مُعدّة لتسير جنبًا إلى جنب مع دورة [Design Systems with Storybook, v2](https://frontendmasters.com/courses/design-systems-v2/?utm_source=kinney&utm_medium=social&code=kinney) مع [Frontend Masters](https://frontendmasters.com/?utm_source=kinney&utm_medium=social&code=kinney).

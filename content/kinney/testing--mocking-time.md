@@ -1,5 +1,5 @@
 ---
-title: "اختبار الوقت (Testing Time)"
+title: "Testing Time (اختبار الوقت)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/mocking-time"
 ---

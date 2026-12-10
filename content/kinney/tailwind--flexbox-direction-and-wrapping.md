@@ -1,5 +1,5 @@
 ---
-title: "الاتجاه والالتفاف"
+title: "Direction and Wrapping (الاتجاه والالتفاف)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/flexbox-direction-and-wrapping"
 ---

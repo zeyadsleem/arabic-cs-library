@@ -1,5 +1,5 @@
 ---
-title: "تمرين: سياسة IAM لبوت النشر"
+title: "Exercise: IAM Policy for a Deploy Bot (تمرين: سياسة IAM لبوت النشر)"
 ---
 
 ستُنشئ **deploy bot (بوت نشر)**—**IAM user (مستخدم IAM)** غرضه الوحيد نشر واجهتك الأمامية. يستطيع هذا المستخدم مزامنة الملفات إلى **S3 bucket (حاوية S3)** محدّدة وإبطال **cache (ذاكرة)** توزيع CloudFront محدّد. ولا يستطيع فعل أي شيء آخر. لا قراءة جداول DynamoDB، ولا إنشاء **Lambda functions (دوال Lambda)**، ولا تعديل أذونات IAM.

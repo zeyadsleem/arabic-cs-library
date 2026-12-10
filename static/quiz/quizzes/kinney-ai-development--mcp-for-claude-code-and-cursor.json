@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/mcp-for-claude-code-and-cursor",
+  "title": "MCP في Claude Code وCursor",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mcpboth-sse",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يعامل توثيق Claude Code ناقلة SSE؟",
+      "options": [
+        "كأنها مهجورة مع أنها ما زالت مدعومة",
+        "كناقلة موصى بها",
+        "كأنها غير مدعومة",
+        "كناقلة وحيدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولا يزال Claude Code يدعم SSE، لكن توثيقه يعامل SSE كأنها مهجورة.»"
+    },
+    {
+      "id": "mcpboth-oauth",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مسارات OAuth يدعمها Claude Code من سطر الأوامر؟",
+      "options": [
+        "`claude mcp login` و`claude mcp logout`",
+        "`claude auth`",
+        "`claude mcp oauth`",
+        "لا يدعم OAuth"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويدعم Claude Code مسارات OAuth من واجهة سطر الأوامر `claude mcp`، بما في ذلك `claude mcp login` و`claude mcp logout`.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "التخزين المؤقت في CDN والأصول غير القابلة للتغيير"
+title: "CDN Caching & Immutable Assets (التخزين المؤقت في CDN والأصول غير القابلة للتغيير)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/cdn-caching-immutable-assets"
 ---

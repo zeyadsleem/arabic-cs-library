@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/subagents",
+  "title": "الوكلاء الفرعيون",
+  "version": 1,
+  "questions": [
+    {
+      "id": "subs-pattern",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني نمط `N readers → 1 writer`؟",
+      "options": [
+        "تحقيق متوازٍ يليه كاتب واحد",
+        "كتابة متوازية بلا قارئ",
+        "عدسات مراجعة مستقلة",
+        "ترحيل دفعي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**تحقيق متوازٍ** (`N readers → 1 writer`):»"
+    },
+    {
+      "id": "subs-hyp",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني نمط `N hypotheses → 1 evaluator`؟",
+      "options": [
+        "فرضيات متنافسة يحكم عليها مُقيّم واحد",
+        "قراء متوازون",
+        "مراجعة عدسات متعددة",
+        "ترحيل وحدات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**فرضيات متنافسة** (`N hypotheses → 1 evaluator`):»"
+    }
+  ]
+}

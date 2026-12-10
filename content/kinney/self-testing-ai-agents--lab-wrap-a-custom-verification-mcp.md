@@ -1,5 +1,5 @@
 ---
-title: "مختبر"
+title: "Lab (مختبر)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-wrap-a-custom-verification-mcp"
 ---
@@ -61,7 +61,7 @@ const baseUrl = process.env.SHELF_BASE_URL ?? 'http://127.0.0.1:4173';
 const server = new McpServer({ name: 'shelf-verification', version: '0.1.0' });
 ```
 
-ثمّة أمران يجدر ملاحظتهما. أولهما أن `STORAGE_STATE_PATH` يشير إلى الملف نفسه الذي تكتبه تهيئة حالة التخزين في Playwright — فتتشارك أداة MCP جلسة متصفح مُوثّقة مع بقية مجموعة الاختبارات. وثانيهما أن اسم الخادم (`shelf-verification`) يطابق مفتاح `.mcp.json`. وهذا ليس مفروضًا من الـSDK، لكن إبقاءهما متطابقين هو الفرق بين مُنقّح أخطاء مقروء ومُنقّح يستعصي على الفهم.
+ثمّة أمران يجدر ملاحظتهما. أولهما أن `STORAGE_STATE_PATH` يشير إلى الملف نفسه الذي تكتبه تهيئة حالة التخزين في Playwright — فتتشارك أداة MCP جلسة متصفح مُوثّقة مع بقية مجموعة الاختبارات. وثانيهما أن اسم الخادم (`shelf-verification`) يطابق مفتاح `.mcp.json`. وهذا ليس مفروضًا من الـ SDK، لكن إبقاءهما متطابقين هو الفرق بين مُنقّح أخطاء مقروء ومُنقّح يستعصي على الفهم.
 
 ### The tool contract (عقد الأداة)
 

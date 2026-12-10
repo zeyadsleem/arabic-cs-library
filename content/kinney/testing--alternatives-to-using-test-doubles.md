@@ -1,5 +1,5 @@
 ---
-title: "بدائل استخدام بدائل الاختبار (test doubles)"
+title: "Alternatives to Using Test Doubles (بدائل استخدام بدائل الاختبار)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/alternatives-to-using-test-doubles"
 ---

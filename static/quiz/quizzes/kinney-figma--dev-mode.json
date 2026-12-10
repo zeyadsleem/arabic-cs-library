@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/dev-mode",
+  "title": "وضع المطوّر (Dev Mode)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dev-shortcut",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اختصار التبديل إلى Dev Mode؟",
+      "options": [
+        "`Shift+D`",
+        "`Shift-A`",
+        "`Command-D`",
+        "`Control-Shift-?`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك التبديل إلى Dev Mode في أي وقت باستخدام **Shift+D**»"
+    },
+    {
+      "id": "dev-paid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى لا ترى مفتاح التبديل إلى Dev Mode؟",
+      "options": [
+        "إذا كنت على خطة مجانية",
+        "إذا لم تكن مالك الملف",
+        "إذا كان الملف مقروءًا فقط",
+        "إذا كنت على خطة Enterprise"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لن ترى مفتاح التبديل بين وضع المصمّم العادي وـ Dev Mode إذا كنت على خطة مجانية.»"
+    }
+  ]
+}

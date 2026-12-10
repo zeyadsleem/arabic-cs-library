@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/react-typescript-mental-models",
+  "title": "النماذج الذهنية لـ React مع TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rmm-secret",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما سر إتقان React مع TypeScript؟",
+      "options": [
+        "بناء النماذج الذهنية الصحيحة لا حفظ التواقيع",
+        "حفظ كل توقيع خُطّاف",
+        "حفظ كل قيد نوع عام",
+        "استخدام `any`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«سر إتقان React مع TypeScript ليس حفظ توقيع كل خُطّاف (hook) أو قيد كل نوع عام (generic)، بل بناء النماذج الذهنية الصحيحة. حين تفهم كيف تتحوّل JSX إلى استدعاءات دوال، ولماذا تختفي الأنواع عند وقت التشغيل، وكيف يصبح TypeScript توثيقًا للتصميم»"
+    },
+    {
+      "id": "rmm-from",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين تُبنى هذه النماذج الذهنية؟",
+      "options": [
+        "من القاع بدءًا من التحول الأساسي في JSX",
+        "من الأعلى",
+        "من الاختبارات",
+        "من التوثيق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنبُنِ هذه النماذج الذهنية من القاع، بدءًا من التحول الأساسي الذي يغيّر طريقة تفكيرك في مكوّنات React (components) إلى الأبد.»"
+    }
+  ]
+}

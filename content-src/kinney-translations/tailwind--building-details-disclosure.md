@@ -1,5 +1,5 @@
 ---
-title: "بناء بطاقة كشف بالعنصر details"
+title: "Building a Details Disclosure Card (بناء بطاقة كشف بالعنصر details)"
 ---
 
 لنبدأ ببنية HTML الأساسية لمكوّن كشف بسيط.

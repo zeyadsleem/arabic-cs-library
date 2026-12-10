@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-utility-types-complete",
+  "title": "دليل أنواع الأدوات (Utility Types)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tut-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُوصف أنواع الأدوات المدمجة في TypeScript؟",
+      "options": [
+        "بالمكتبة القياسية على مستوى الأنواع",
+        "بأدوات وقت التشغيل",
+        "بمكتبة خارجية",
+        "بأداة اختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يوفر TypeScript كنزًا من أنواع الأدوات المدمجة التي تجنبك كتابة تحويلات الأنواع (type transformations).»"
+    },
+    {
+      "id": "tut-inst",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نوع أداة يُستخدم لإرجاع نوع النسخة في الشيفرة؟",
+      "options": [
+        "`InstanceType<T>`",
+        "`Partial<T>`",
+        "`Pick<T, K>`",
+        "`Record<K, V>`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«function factory<T extends new (...args: any[]) => any>(Constructor: T): InstanceType<T>»"
+    }
+  ]
+}

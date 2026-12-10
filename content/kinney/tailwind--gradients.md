@@ -1,5 +1,5 @@
 ---
-title: "التدرّجات اللونية"
+title: "Gradients (التدرّجات اللونية)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/gradients"
 ---

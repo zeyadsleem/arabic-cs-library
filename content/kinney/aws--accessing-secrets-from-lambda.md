@@ -1,5 +1,5 @@
 ---
-title: "الوصول إلى الأسرار من Lambda"
+title: "Accessing Secrets from Lambda (الوصول إلى الأسرار من Lambda)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/accessing-secrets-from-lambda"
 ---

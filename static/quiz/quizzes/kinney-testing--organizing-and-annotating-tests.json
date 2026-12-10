@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/organizing-and-annotating-tests",
+  "title": "تنظيم الاختبارات والتعليق عليها",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oat-describe",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي تابع تُجمع الاختبارات في مجموعة؟",
+      "options": [
+        "`describe`",
+        "`group`",
+        "`suite`",
+        "`context`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك تجميع مجموعة من الاختبارات في مجموعة واحدة باستخدام `describe`.»"
+    },
+    {
+      "id": "oat-use",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ يفيد هذا التجميع؟",
+      "options": [
+        "في تجاوز مجموعة أو عزلها",
+        "في تسريع التشغيل",
+        "في تقليل الملفات",
+        "في توليد الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يُستخدم هذا أساسًا لتنظيم اختباراتك. وهو مفيد لأنه يتيح لك تجاوز مجموعة اختبارات معيّنة أو عزلها.»"
+    }
+  ]
+}

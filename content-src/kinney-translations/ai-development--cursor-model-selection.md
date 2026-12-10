@@ -1,5 +1,5 @@
 ---
-title: "استراتيجية اختيار النموذج"
+title: "Model Selection Strategy (استراتيجية اختيار النموذج)"
 ---
 
 تغيّر [Cursor](https://cursor.com/) قائمة نماذجه بتكرار. واعتبارًا من 23 يونيو 2026، يسرد توثيق النماذج الرسمي عائلات حالية من [Anthropic](https://www.anthropic.com/) و[OpenAI](https://openai.com/) و[Google](https://deepmind.google/). عامل توفّر النماذج الدقيق والتسعير وتوجيه المزوّد كأمور متقلّبة.

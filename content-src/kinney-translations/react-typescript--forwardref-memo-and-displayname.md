@@ -1,5 +1,5 @@
 ---
-title: "`forwardRef` و`memo` و`displayName`"
+title: "forwardRef, memo, and displayName (`forwardRef` و`memo` و`displayName`)"
 ---
 
 `forwardRef` و`memo` و`displayName` في React هي أدوات رائعة لبناء مكوّنات سريعة الأداء وقابلة لإعادة الاستخدام. لكن حين تخلطها مع TypeScript — ولا سيما حين تبدأ في تركيبها معًا — تصبح الأمور معقّدة بسرعة. ينكسر استنتاج الأنواع، وتتلخّبط المعاملات العامة (generics)، وتبدأ واجهات مكوّناتك الجميلة في إبهار شكل حروف الأبجدية. لنُصلح ذلك.

@@ -1,5 +1,5 @@
 ---
-title: "ترحيل الدفتر (Notepads)"
+title: "Notepads Migration (ترحيل الدفتر)"
 ---
 
 أُهملت [دفاتر Cursor](https://forum.cursor.com/t/deprecating-notepads-in-cursor/138305) من Cursor في 2025. لا تُدخل الدفاتر في سير عمل حالي. وإذا وجدت واحدًا في دورة أقدم أو عملية فريق أو إعداد شخصي، فرحّل المحتوى إلى مصدر دائم يطابق طريقة استخدام المعلومة.

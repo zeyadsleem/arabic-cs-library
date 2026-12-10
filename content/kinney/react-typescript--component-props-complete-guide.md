@@ -1,5 +1,5 @@
 ---
-title: "خصائص مكوّنات React"
+title: "React Component Props (خصائص مكوّنات React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/component-props-complete-guide"
 ---

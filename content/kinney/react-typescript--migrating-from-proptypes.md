@@ -1,5 +1,5 @@
 ---
-title: "الانتقال من PropTypes إلى TypeScript"
+title: "Migrating from PropTypes to TypeScript (الانتقال من PropTypes إلى TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/migrating-from-proptypes"
 ---

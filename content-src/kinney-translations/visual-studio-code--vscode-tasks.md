@@ -1,5 +1,5 @@
 ---
-title: "مهام Visual Studio Code"
+title: "Visual Studio Code Tasks (مهام Visual Studio Code)"
 ---
 
 `tasks.json` ملف تهيئة في Visual Studio Code يعرّف **tasks (مهامًا مؤتمتة)** يمكنك تشغيلها من المحرّر. فبدلًا من كتابة أوامر البناء أو الاختبار نفسها يدويًا في الطرفية (أواه، من يريد إجهادًا متكرّرًا؟)، يمكنك النقر على زر، أو الضغط على اختصار، أو ترك Visual Studio Code يشغّل هذه المهام تلقائيًا.

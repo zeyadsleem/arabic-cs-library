@@ -1,0 +1,39 @@
+{
+  "id": "kinney/python-ai/index",
+  "title": "أساسيات الذكاء الاصطناعي بلغة Python",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pai-lib",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي مكتبة تعتمد الدفاتر أساسًا؟",
+      "options": [
+        "Hugging Face",
+        "PyTorch Lightning",
+        "TensorFlow",
+        "scikit-learn"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بالاعتماد أساسًا على مكتبة Hugging Face.»"
+    },
+    {
+      "id": "pai-final",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تتوّج مفاهيم معالجة اللغة الطبيعية؟",
+      "options": [
+        "بدليل عملي لضبط نموذج مدرّب مسبقًا لإنشاء مولّد اقتباسات",
+        "بمقدمة إلى الصور",
+        "بشرح التكميم",
+        "باختبارات الوحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وأخيرًا تتوّج مفاهيم معالجة اللغة الطبيعية بدليل عملي لضبط نموذج مُدرَّب مسبقًا على مجموعة بيانات مخصّصة لإنشاء مولّد اقتباسات متخصّص.»"
+    }
+  ]
+}

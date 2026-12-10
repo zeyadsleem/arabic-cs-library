@@ -1,5 +1,5 @@
 ---
-title: "استيراد الخطوط من Fontsource"
+title: "Importing Fonts from Fontsource (استيراد الخطوط من Fontsource)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/importing-fontsource-fonts"
 ---

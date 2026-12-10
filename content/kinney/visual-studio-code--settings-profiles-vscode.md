@@ -1,5 +1,5 @@
 ---
-title: "ملفات تعريف الإعدادات"
+title: "Settings Profiles (ملفات تعريف الإعدادات)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/settings-profiles-vscode"
 ---

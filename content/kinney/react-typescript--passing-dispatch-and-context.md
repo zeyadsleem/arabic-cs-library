@@ -1,5 +1,5 @@
 ---
-title: "تمرير dispatch واستخدام Context"
+title: "Passing Dispatch and Context (تمرير dispatch واستخدام Context)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/passing-dispatch-and-context"
 ---

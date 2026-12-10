@@ -1,5 +1,5 @@
 ---
-title: "كتابة قواعد ESLint الخاصة بنا"
+title: "Writing Our Own ESLint Rules (كتابة قواعد ESLint الخاصة بنا)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/writing-eslint-rules"
 ---

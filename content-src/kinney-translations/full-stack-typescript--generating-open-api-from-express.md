@@ -1,10 +1,10 @@
 ---
-title: "توليد OpenAPI من Express"
+title: "Generating OpenAPI from Express (توليد OpenAPI من Express)"
 ---
 
 إنشاء عقد OpenAPI من واجهة Express (API) موجودة يمكن أن يكون طريقة قيمة لتوثيق واجهتك، وتحسين التعاون، وتوليد حزم تطوير برامج (SDK) للعملاء. يُوضّح هذا الدليل خطوات توليد مواصفة OpenAPI من مسارات Express الموجودة.
 
-## فحص مسارات Express الموجودة
+## Inspect Your Existing Express Routes (فحص مسارات Express الموجودة)
 
 قبل توليد عقد OpenAPI، افحص بعناية مسارات Express الموجودة. انتبه إلى:
 
@@ -14,7 +14,7 @@ title: "توليد OpenAPI من Express"
 - **هياكل الاستجابة:** وثّق هياكل الاستجابة المتوقعة لكل نقطة.
 - **الرؤوس والكوكيز:** حدّد أي رؤوس مخصّصة أو كوكيز مستخدمة في الطلبات أو الاستجابات.
 
-## اختيار أداة توليد OpenAPI
+## Choose an OpenAPI Generation Tool (اختيار أداة توليد OpenAPI)
 
 عدة أدوات يمكن أن تساعد في توليد عقود OpenAPI من واجهات Express (API) الموجودة. الخيارات الشائعة تشمل:
 

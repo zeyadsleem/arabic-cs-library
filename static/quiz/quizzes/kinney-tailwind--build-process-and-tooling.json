@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/build-process-and-tooling",
+  "title": "عملية البناء وتكامل الأدوات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tbt-easy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف إعداد Tailwind في بيئة التطوير؟",
+      "options": [
+        "بسيط جدًا إن اتبعت المسار السهل",
+        "معقّد دائمًا",
+        "غير ممكن",
+        "يتطلب خادمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن إعداد Tailwind CSS على النحو الصحيح في بيئة تطويرك أمر بسيط جدًا — إن اتبعت المسار السهل، على الأقل.»"
+    },
+    {
+      "id": "tbt-ways",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أكثر طرق التثبيت شيوعًا المذكورة؟",
+      "options": [
+        "استخدام Vite وTailwind CLI",
+        "Webpack فقط",
+        "Parcel فقط",
+        "Rollup فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يوفّر Tailwind CSS طرق تثبيت متعدّدة تناسب إعدادات المشاريع ومتطلباتها المختلفة. سنغطّي الأكثر شيوعًا: استخدام Vite لسير عمل البناء الحديث، وTailwind CLI»"
+    }
+  ]
+}

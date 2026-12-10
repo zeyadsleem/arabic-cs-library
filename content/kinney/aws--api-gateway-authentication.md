@@ -1,5 +1,5 @@
 ---
-title: "المصادقة باستخدام API Gateway"
+title: "Authentication with API Gateway (المصادقة باستخدام API Gateway)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/api-gateway-authentication"
 ---

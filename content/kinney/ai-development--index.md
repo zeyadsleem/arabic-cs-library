@@ -1,5 +1,5 @@
 ---
-title: "التطوير بأدوات الذكاء الاصطناعي"
+title: "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development"
 ---

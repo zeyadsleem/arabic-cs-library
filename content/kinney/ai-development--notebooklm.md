@@ -1,5 +1,5 @@
 ---
-title: "NotebookLM: مساحة بحث وتدوين ملاحظات"
+title: "NotebookLM (NotebookLM: مساحة بحث وتدوين ملاحظات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/notebooklm"
 ---

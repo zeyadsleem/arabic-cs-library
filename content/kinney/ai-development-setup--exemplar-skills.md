@@ -1,5 +1,5 @@
 ---
-title: "مهارات نموذجية (Exemplar Skills)"
+title: "Exemplar Skills (مهارات نموذجية)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/exemplar-skills"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تمرين 3: البث وSuspense"
+title: "Exercise 3: Streaming & Suspense (تمرين 3: البث وSuspense)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/streaming-and-suspense-exercise"
 ---

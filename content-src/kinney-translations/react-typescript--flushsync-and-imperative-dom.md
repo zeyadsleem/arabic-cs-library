@@ -1,5 +1,5 @@
 ---
-title: "`flushSync` والـ DOM الأمْرِيّ مع الأنواع"
+title: "flushSync and Imperative DOM with Types (`flushSync` والـ DOM الأمْرِيّ مع الأنواع)"
 ---
 
 نموذج React الإعلاني (declarative) رائع—إلى أن تحتاج التناغم مع الـ DOM نفسه. فأحيانًا تحتاج إلى قياس العناصر، أو التركيز على حقول الإدخال، أو ضبط توقيت الحركات بدقّة. وها أنتَ مع `flushSync` ومساعدات React للـ DOM الأمْرِيّ (imperative DOM) التي تتيح لك الخروج من عالم React غير المتزامن متى دَعَت الحاجة (ويساعدك TypeScript على فعله بأمان).

@@ -1,5 +1,5 @@
 ---
-title: "حالات الاستخدام الشائعة"
+title: "Common Use Cases (حالات الاستخدام الشائعة)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/edge-function-use-cases"
 ---

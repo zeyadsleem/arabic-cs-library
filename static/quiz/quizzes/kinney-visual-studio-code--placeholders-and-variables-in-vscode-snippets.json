@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/placeholders-and-variables-in-vscode-snippets",
+  "title": "العناصر النائبة والمتغيّرات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pvv-nav",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يسهّل Visual Studio Code بعد إدراج مقتطف؟",
+      "options": [
+        "التنقّل بين قيم العناصر النائبة وملأها",
+        "حذف المقتطف",
+        "توليد الأنواع",
+        "تشغيل الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بعد إدراج مقتطف فيه عناصر نائبة، يسهّل Visual Studio Code التنقّل بين قيم العناصر النائبة وملأها:»"
+    },
+    {
+      "id": "pvv-transform",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح التحويلات؟",
+      "options": [
+        "تعديل قيمة متغيّر قبل إدراجه في المقتطف",
+        "حذف المتغيّرات",
+        "تسريع الإدراج",
+        "توليد الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتتيح لك التحويلات تعديل قيمة متغيّر قبل إدراجه في المقتطف.»"
+    }
+  ]
+}

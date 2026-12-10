@@ -1,5 +1,5 @@
 ---
-title: "Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة"
+title: "Husky and lint-staged (Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/husky-and-lint-staged"
 ---

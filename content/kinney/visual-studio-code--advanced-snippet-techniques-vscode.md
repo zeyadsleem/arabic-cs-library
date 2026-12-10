@@ -1,5 +1,5 @@
 ---
-title: "تقنيات متقدّمة في المقتطفات"
+title: "Advanced Snippet Techniques (تقنيات متقدّمة في المقتطفات)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/advanced-snippet-techniques-vscode"
 ---

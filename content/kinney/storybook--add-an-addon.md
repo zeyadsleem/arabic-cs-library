@@ -1,5 +1,5 @@
 ---
-title: "إضافة ملحق إلى Storybook"
+title: "Add an Addon to Storybook (إضافة ملحق إلى Storybook)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/add-an-addon"
 ---

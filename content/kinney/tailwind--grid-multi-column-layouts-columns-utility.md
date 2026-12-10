@@ -1,5 +1,5 @@
 ---
-title: "التخطيطات متعددة الأعمدة"
+title: "Multi-Column Layouts (التخطيطات متعددة الأعمدة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/grid-multi-column-layouts-columns-utility"
 ---
@@ -132,7 +132,7 @@ utilities الـ Tailwind الخاصة بخاصية `columns` في CSS تنشئ 
 
 أشِر إلى CSS variables عبر `columns-[var(--my-column-width)]` أو عبر اختصار **custom property (خاصية مخصّصة)** `columns-(<custom-property>)`.
 
-*استخدام متغيّرات CSS مع القيم العشوائية — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/c6fb806f8a87d101a1e34c44939a3c054b05c0112682b204ba77302fd9a0fa69.html)[CSS](#playground-css-column-vars)*
+*استخدام متغيّرات CSS مع القيم العشوائية — المثال 6 — [افتح المثال](https://stevekinney.com/generated/playgrounds/c6fb806f8a87d101a1e34c44939a3c054b05c0112682b204ba77302fd9a0fa69.html)*
 
 ```html
 <div class="mb-4 columns-[var(--article-column-width)] gap-4 rounded-lg bg-gray-100 p-4">

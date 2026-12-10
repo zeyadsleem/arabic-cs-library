@@ -1,5 +1,5 @@
 ---
-title: "تحرير الإعدادات (بصريًا)"
+title: "Editing Settings (Visually) [تحرير الإعدادات (بصريًا)]"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/editing-settings-through-the-vs-code-ui"
 ---

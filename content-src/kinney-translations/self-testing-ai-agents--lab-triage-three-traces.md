@@ -1,5 +1,5 @@
 ---
-title: "مختبر"
+title: "Lab (مختبر)"
 ---
 
 حان وقت تحصيل ما ادّخرته من الدرسين الأخيرين. [قراءة تتبّع](https://stevekinney.com/courses/self-testing-ai-agents/reading-a-trace) علّمك الألواح الأربعة. و[فرز الاختبارات المتذبذبة](https://stevekinney.com/courses/self-testing-ai-agents/flaky-test-triage) أعطاك التصنيف في أربع سلال. وهذا المختبر يطلب منك أن تطبّق الاثنين معًا، في الوقت نفسه، على ثلاثة تتبّعات حقيقية مولّدة من ثلاث مواصفات معطوبة عمدًا في بادئ Shelf.

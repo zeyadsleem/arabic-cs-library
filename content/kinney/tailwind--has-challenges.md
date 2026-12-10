@@ -1,5 +1,5 @@
 ---
-title: "تحديات has-*"
+title: "has-* Challenges (تحديات has-*)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/has-challenges"
 ---

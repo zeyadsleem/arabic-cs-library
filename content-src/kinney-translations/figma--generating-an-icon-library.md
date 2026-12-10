@@ -1,5 +1,5 @@
 ---
-title: "توليد مكتبة أيقونات"
+title: "Generating an Icon Library (توليد مكتبة أيقونات)"
 ---
 
 ![أيقونات](/images/kinney/68d7285c068060c4.webp)

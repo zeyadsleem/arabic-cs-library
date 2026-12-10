@@ -1,5 +1,5 @@
 ---
-title: "إبقاء الحالة قريبة من موضع استخدامها (Colocation of State)"
+title: "Colocation of State (إبقاء الحالة قريبة من موضع استخدامها)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/colocation-of-state"
 ---

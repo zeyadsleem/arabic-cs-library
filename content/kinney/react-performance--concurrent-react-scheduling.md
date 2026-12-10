@@ -1,5 +1,5 @@
 ---
-title: "جدولة React المتزامنة (Concurrent Scheduling)"
+title: "Concurrent React Scheduling (جدولة React المتزامنة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/concurrent-react-scheduling"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "أساسيات نظام أنواع TypeScript"
+title: "TypeScript Type System Fundamentals (أساسيات نظام أنواع TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-type-system-fundamentals"
 ---

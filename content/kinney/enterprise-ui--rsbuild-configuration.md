@@ -1,5 +1,5 @@
 ---
-title: "إعداد Rsbuild"
+title: "Configuring Rsbuild (إعداد Rsbuild)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/rsbuild-configuration"
 ---

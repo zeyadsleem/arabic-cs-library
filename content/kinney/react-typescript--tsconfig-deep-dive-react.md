@@ -1,5 +1,5 @@
 ---
-title: "غوص أعمق في tsconfig.json"
+title: "An Even Deeper Dive into tsconfig.json (غوص أعمق في tsconfig.json)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/tsconfig-deep-dive-react"
 ---

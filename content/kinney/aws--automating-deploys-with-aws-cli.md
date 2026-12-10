@@ -1,5 +1,5 @@
 ---
-title: "أتمتة عمليات النشر باستخدام AWS CLI"
+title: "Automating Deploys with the AWS CLI (أتمتة عمليات النشر باستخدام AWS CLI)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/automating-deploys-with-aws-cli"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "بناء زر"
+title: "Building a Button (بناء زر)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-button"
 ---

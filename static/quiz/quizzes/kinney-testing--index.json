@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/index",
+  "title": "مقدمة إلى الاختبارات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ti-course",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "مع أي دورة تُرافق هذه المواد؟",
+      "options": [
+        "مقدمة إلى الاختبارات على Frontend Masters",
+        "Tailwind 4",
+        "Storybook",
+        "React && TypeScript"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«المواد في هذه الدورة معدّة لتُرافق دورة [مقدمة إلى الاختبارات]»"
+    },
+    {
+      "id": "ti-gain",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يزيد الاختبار بحسب الصفحة؟",
+      "options": [
+        "ثقتك بأن تطبيقاتك ستعمل كما هو متوقّع",
+        "سرعة البناء",
+        "حجم الحزمة",
+        "عدد الملفات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الاختبار يزيد ثقتك بأن تطبيقاتك ستعمل كما هو متوقّع.»"
+    }
+  ]
+}

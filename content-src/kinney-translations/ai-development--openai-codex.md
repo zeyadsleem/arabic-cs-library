@@ -1,5 +1,5 @@
 ---
-title: "OpenAI Codex: وكيل البرمجة"
+title: "OpenAI Codex (OpenAI Codex: وكيل البرمجة)"
 ---
 
 > **حول أسماء النماذج وما هو حديث**

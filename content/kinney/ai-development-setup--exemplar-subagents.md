@@ -1,5 +1,5 @@
 ---
-title: "وكلاء فرعيون نموذجيون (Exemplar Subagents)"
+title: "Exemplar Subagents (وكلاء فرعيون نموذجيون)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/exemplar-subagents"
 ---

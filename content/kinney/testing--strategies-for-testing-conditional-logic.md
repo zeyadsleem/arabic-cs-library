@@ -1,5 +1,5 @@
 ---
-title: "استراتيجيات اختبار المنطق الشرطي"
+title: "Strategies For Testing Conditional Logic (استراتيجيات اختبار المنطق الشرطي)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/strategies-for-testing-conditional-logic"
 ---

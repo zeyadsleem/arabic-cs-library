@@ -1,5 +1,5 @@
 ---
-title: "كتابة أول سياسة IAM لك"
+title: "Writing Your First IAM Policy (كتابة أول سياسة IAM لك)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/writing-your-first-iam-policy"
 ---

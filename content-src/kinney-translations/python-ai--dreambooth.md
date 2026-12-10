@@ -1,5 +1,5 @@
 ---
-title: "DreamBooth — تخصيص نماذج النص إلى صورة"
+title: "DreamBooth — Personalizing Text-to-Image Models (DreamBooth — تخصيص نماذج النص إلى صورة)"
 ---
 
 > **أهم الاستنتاجات**

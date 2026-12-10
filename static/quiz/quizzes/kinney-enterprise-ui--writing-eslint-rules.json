@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/writing-eslint-rules",
+  "title": "كتابة قواعد ESLint الخاصة بنا",
+  "version": 1,
+  "questions": [
+    {
+      "id": "eslint-flat",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "منذ أي إصدار أصبح الإعداد المسطح افتراضيًا؟",
+      "options": [
+        "ESLint v9",
+        "ESLint v8",
+        "ESLint v7",
+        "ESLint v10"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فقد أصبح الإعداد المسطح الافتراضي في ESLint v9، وأصبح الإعداد الحديث يعيش في `eslint.config.js` أو أحد تنويعاته بصيغ الوحدات.»"
+    },
+    {
+      "id": "eslint-timing",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُظهر `TIMING=1`؟",
+      "options": [
+        "أبطأ عشر قواعد",
+        "كل القواعد",
+        "الأخطاء فقط",
+        "عدد الملفات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اضبط `TIMING=1` لترى أبطأ عشر قواعد، و`TIMING=all` لقائمة أطول، واجمعهما مع `--no-config-lookup --rule ...` عندما تريد عزل قاعدة واحدة.»"
+    }
+  ]
+}

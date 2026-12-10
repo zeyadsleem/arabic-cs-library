@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/identity-stability-props",
+  "title": "استقرار هوية الخصائص",
+  "version": 1,
+  "questions": [
+    {
+      "id": "idp-model",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على ماذا يقوم نموذج أداء React؟",
+      "options": [
+        "مقارنة القيم لتحديد متى تحتاج المكوّنات إلى إعادة التصيير",
+        "عدّ الخصائص",
+        "قياس الزمن",
+        "تحليل الحزمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يقوم **performance model (نموذج أداء)** React على مقارنة القيم لتحديد متى تحتاج المكوّنات إلى إعادة التصيير.»"
+    },
+    {
+      "id": "idp-memo",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مقارنة يجريها `React.memo()` للخصائص؟",
+      "options": [
+        "مقارنة سطحية",
+        "مقارنة عميقة",
+        "مقارنة نصية",
+        "لا مقارنة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عندما تلفّ مكوّنًا بـ `React.memo()`، فإنه يجري **shallow comparison (مقارنة سطحية)** للخصائص. وإذا مرّرت مرجع كائن جديدًا في كل تصيير — حتى بمحتوى مطابق — يفشل الحفظ.»"
+    }
+  ]
+}

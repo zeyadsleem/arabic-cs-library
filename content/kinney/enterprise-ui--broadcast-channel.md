@@ -1,5 +1,5 @@
 ---
-title: "BroadcastChannel للتواصل عبر الحدود"
+title: "BroadcastChannel for Cross-Boundary Communication (BroadcastChannel للتواصل عبر الحدود)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/broadcast-channel"
 ---

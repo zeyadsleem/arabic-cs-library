@@ -1,5 +1,5 @@
 ---
-title: "هرم الاختبارات"
+title: "The Testing Pyramid (هرم الاختبارات)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/the-testing-pyramid-as-a-feedback-hierarchy"
 ---

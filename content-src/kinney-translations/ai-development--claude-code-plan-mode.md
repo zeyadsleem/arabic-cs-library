@@ -1,5 +1,5 @@
 ---
-title: "وضع الخطة"
+title: "Plan Mode (وضع الخطة)"
 ---
 
 وضع الخطة في [Claude Code](https://code.claude.com/docs/en/permissions) هو حدّ صلاحيات. فهو يتيح لـ Claude الفحص والاستدلال دون تعديل الملفات فورًا.

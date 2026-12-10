@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/type-level-testing-in-practice",
+  "title": "اختبار الأنواع (Type-Level Testing) في الممارسة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tlt-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يمكن أن يحدث للأنواع بصمت؟",
+      "options": [
+        "أن تتدحرج (regress)",
+        "أن تُحذف",
+        "أن تُترجم",
+        "أن تُنشر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن للأنواع أن تتدحرج (regress) بصمت. أضف اختبارات على مستوى الأنواع (type-level tests) للكشف عن الأعطال عند إعادة تشكيل الأنواع العامة (generics)، والتحميلات الزائدة (overloads)، والواجهات البرمجية العامة (public APIs).»"
+    },
+    {
+      "id": "tlt-tools",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي أدوات تُذكر لتثبيت الأنواع؟",
+      "options": [
+        "`tsd` أو `expectTypeOf`",
+        "Jest فقط",
+        "Playwright",
+        "ESLint"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ثبّت واجهتك البرمجية public بأنواع type snapshots باستخدام `tsd` أو `expectTypeOf`.»"
+    }
+  ]
+}

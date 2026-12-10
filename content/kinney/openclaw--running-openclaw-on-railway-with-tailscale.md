@@ -1,5 +1,5 @@
 ---
-title: "تشغيل OpenClaw على Railway مع Tailscale"
+title: "Running OpenClaw on Railway with Tailscale (تشغيل OpenClaw على Railway مع Tailscale)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/running-openclaw-on-railway-with-tailscale"
 ---

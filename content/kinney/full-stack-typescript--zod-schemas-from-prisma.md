@@ -1,5 +1,5 @@
 ---
-title: "توليد مخططات Zod من Prisma"
+title: "Generate Zod Schemas from Prisma (توليد مخططات Zod من Prisma)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/zod-schemas-from-prisma"
 ---

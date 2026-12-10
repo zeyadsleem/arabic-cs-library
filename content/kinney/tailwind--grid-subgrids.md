@@ -1,5 +1,5 @@
 ---
-title: "الشبكات الفرعية"
+title: "Subgrids (الشبكات الفرعية)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/grid-subgrids"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "اختبار الأنواع (Type-Level Testing) في الممارسة"
+title: "Type-Level Testing in Practice (اختبار الأنواع في الممارسة)"
 ---
 
 يمكن للأنواع أن تتدحرج (regress) بصمت. أضف اختبارات على مستوى الأنواع (type-level tests) للكشف عن الأعطال عند إعادة تشكيل الأنواع العامة (generics)، والتحميلات الزائدة (overloads)، والواجهات البرمجية العامة (public APIs).

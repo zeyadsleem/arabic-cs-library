@@ -1,5 +1,5 @@
 ---
-title: "موازنات الأداء"
+title: "Performance Budgets (موازنات الأداء)"
 ---
 
 موازنات **performance (الأداء)** هي النقطة التي تتوقف فيها «نحن نهتم بالسرعة» عن كونها سمة شخصية وتصير قيدًا هندسيًا. وبأوضح العبارات، **موازنة performance** مجموعة حدود على مقاييس تؤثر في performance كما يدركه المستخدم، مثل وزن الصفحة، وعدد الطلبات، وزمن التحميل، أو مقاييس محددة تتمحور حول المستخدم. و[web.dev](https://web.dev/articles/performance-budgets-101) تؤطّر **budgets (الموازنات)** كنقطة مرجعية لقرارات التصميم والتقنية والميزات الجديدة، بينما تؤطّرها [MDN](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Performance_budgets) كحدود يراد بها منع التراجعات.

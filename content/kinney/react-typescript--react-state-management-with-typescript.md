@@ -1,5 +1,5 @@
 ---
-title: "إدارة حالة React مع TypeScript"
+title: "React State Management with TypeScript (إدارة حالة React مع TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/react-state-management-with-typescript"
 ---

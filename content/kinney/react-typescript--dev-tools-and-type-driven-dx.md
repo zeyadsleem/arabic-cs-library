@@ -1,5 +1,5 @@
 ---
-title: "أدوات المطوّر والتجربة المدفوعة بالأنواع"
+title: "Developer Tools and Type-Driven DX (أدوات المطوّر والتجربة المدفوعة بالأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/dev-tools-and-type-driven-dx"
 ---

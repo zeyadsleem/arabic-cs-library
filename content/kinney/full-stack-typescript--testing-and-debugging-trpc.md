@@ -1,5 +1,5 @@
 ---
-title: "الاختبار وتصحيح الأخطاء في tRPC"
+title: "Testing and Debugging with tRPC (الاختبار وتصحيح الأخطاء في tRPC)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/testing-and-debugging-trpc"
 ---

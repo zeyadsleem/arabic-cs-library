@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/placing-grid-items-spanning-and-positioning",
+  "title": "وضع عناصر Grid (التمدّد والموضع)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pgp-cover",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يغطّي هذا الدليل؟",
+      "options": [
+        "وضع العناصر داخل grid مع التركيز على التمدّد والموضع",
+        "الألوان",
+        "الخطوط",
+        "الاختبارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يغطّي هذا الدليل وضع العناصر داخل grid باستخدام Tailwind CSS، مع التركيز على التمدّد والموضع.»"
+    },
+    {
+      "id": "pgp-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف توضع العناصر بعد تعريف الأعمدة والصفوف؟",
+      "options": [
+        "بجعلها تمتدّ عبر عدة أعمدة أو صفوف",
+        "بإعطائها ألوانًا",
+        "بإضافة ظلال",
+        "بتغيير الخط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بعد تعريف أعمدة grid وصفوفه (مثل `grid-cols-4` و`grid-rows-3`)، ضع العناصر بجعلها تمتدّ عبر عدة أعمدة أو صفوف.»"
+    }
+  ]
+}

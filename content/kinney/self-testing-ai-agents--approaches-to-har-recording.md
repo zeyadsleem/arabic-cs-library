@@ -1,5 +1,5 @@
 ---
-title: "مقاربات تسجيل HAR"
+title: "Approaches to HAR Recording (مقاربات تسجيل HAR)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/approaches-to-har-recording"
 ---

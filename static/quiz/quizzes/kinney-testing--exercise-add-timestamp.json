@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/exercise-add-timestamp",
+  "title": "إضافة طابع زمني (Add Timestamp)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "eat-problem",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المشكلة في التاريخ الحالي في الاختبار؟",
+      "options": [
+        "سيكون دائمًا مختلفًا لأن الوقت يستمر",
+        "أنه غير موجود",
+        "أنه بطيء",
+        "أنه يحتاج شبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«المشكلة، بالطبع، أن التاريخ الحالي سيكون دائمًا مختلفًا، لأنه — كما يقولون — الوقت يستمر في الدق، الدق، الدق نحو المستقبل.»"
+    },
+    {
+      "id": "b-date",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نوع قيمة حقل timestamp المطلوب التأكد منه؟",
+      "options": [
+        "كائن Date",
+        "نص",
+        "رقم",
+        "بوليان"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نريد فقط التأكد من إضافة حقل `timestamp` وأن قيمة ذلك الحقل من نوع كائن `Date` ما.»"
+    }
+  ]
+}

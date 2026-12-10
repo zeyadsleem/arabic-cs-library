@@ -1,5 +1,5 @@
 ---
-title: "أدوار التنفيذ والأذونات"
+title: "Execution Roles and Permissions (أدوار التنفيذ والأذونات)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/lambda-execution-roles-and-permissions"
 ---

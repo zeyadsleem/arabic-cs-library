@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/grid-alignment-and-justification",
+  "title": "المحاذاة والتوزيع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gaj-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأمر الجوهري في CSS Grid بحسب الصفحة؟",
+      "options": [
+        "التحكّم في محاذاة العناصر وتوزيعها داخل مناطق grid",
+        "تغيير الألوان",
+        "ضبط الخطوط",
+        "إضافة ظلال"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«التحكّم في محاذاة العناصر وتوزيعها داخل مناطق grid، وفي توزيع المحتوى داخل حاوية grid، أمر جوهري في CSS Grid.»"
+    },
+    {
+      "id": "gaj-children",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يصبح الأبناء المباشرون لحاوية grid؟",
+      "options": [
+        "عناصر grid",
+        "عناصر flex",
+        "كتلًا عادية",
+        "مسارات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يصبح الأبناء المباشرون لحاوية grid عناصر grid.»"
+    }
+  ]
+}

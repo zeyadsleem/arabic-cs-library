@@ -1,5 +1,5 @@
 ---
-title: "وكلاء Cursor الفرعيون"
+title: "Cursor Subagents (وكلاء Cursor الفرعيون)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-subagents"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "ترشيح الاختبارات"
+title: "Filtering Tests (ترشيح الاختبارات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/filtering-tests"
 ---

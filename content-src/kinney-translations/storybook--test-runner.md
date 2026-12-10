@@ -1,5 +1,5 @@
 ---
-title: "إعداد مشغّل اختبارات"
+title: "Setting Up a Test Runner (إعداد مشغّل اختبارات)"
 ---
 
 يتيح لك Storybook أن تأخذ [دوال التشغيل (Play functions)](https://stevekinney.com/courses/storybook/play-functions) وتشغّلها كلها بالترتيب للتأكد من أنها تفعل ما تتوقّعه منها.

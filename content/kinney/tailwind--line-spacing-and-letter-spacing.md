@@ -1,5 +1,5 @@
 ---
-title: "تباعد الأسطر وتباعد الأحرف"
+title: "Line Spacing and Letter Spacing (تباعد الأسطر وتباعد الأحرف)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/line-spacing-and-letter-spacing"
 ---

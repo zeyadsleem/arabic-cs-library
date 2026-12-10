@@ -1,5 +1,5 @@
 ---
-title: "إنشاء مساحات عمل متعدّدة الجذور"
+title: "Creating Multi-Root Workspaces (إنشاء مساحات عمل متعدّدة الجذور)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/creating-a-multi-root-workspace"
 ---

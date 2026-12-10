@@ -1,5 +1,5 @@
 ---
-title: "بناء مكوّن مربّع اختيار"
+title: "Building a Checkbox Component (بناء مكوّن مربّع اختيار)"
 ---
 
 > **الحل**

@@ -1,5 +1,5 @@
 ---
-title: "العناصر النائبة والمتغيّرات"
+title: "Placeholders and Variables (العناصر النائبة والمتغيّرات)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/placeholders-and-variables-in-vscode-snippets"
 ---

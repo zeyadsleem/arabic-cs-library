@@ -1,5 +1,5 @@
 ---
-title: "ما هو Hugging Face؟"
+title: "What is Hugging Face? (ما هو Hugging Face؟)"
 ---
 
 > **سيكون تعاملنا الأساسي اليوم مع المكتبات.**

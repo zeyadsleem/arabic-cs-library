@@ -1,5 +1,5 @@
 ---
-title: "استخدام المتغيّرات للرموز"
+title: "Using Variables for Tokens (استخدام المتغيّرات للرموز)"
 ---
 
 القيمة الجوهرية لـ[المتغيّرات](https://stevekinney.com/courses/figma/variables) أنها تخزّن قيمًا مفردة تسهّل علينا تغييرها في كل تصاميمنا لاحقًا. يمكنك تنفيذ [مجموعة كاملة من قيم التباعد كما هي في Tailwind](https://tailwindcss.com/docs/customizing-spacing#default-spacing-scale) — وقد يكون هذا منطقيًا تمامًا كأساس لعناصرك الأولية — أو قد تختار استخدام مجموعة منتقاة ومحدودة أكثر.

@@ -1,5 +1,5 @@
 ---
-title: "التحكم في المصدر"
+title: "Source Control (التحكم في المصدر)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-source-control"
 ---

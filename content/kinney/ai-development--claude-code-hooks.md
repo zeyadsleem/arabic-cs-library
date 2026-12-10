@@ -1,5 +1,5 @@
 ---
-title: "خطّافات Claude Code"
+title: "Claude Code's Hooks (خطّافات Claude Code)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-hooks"
 ---

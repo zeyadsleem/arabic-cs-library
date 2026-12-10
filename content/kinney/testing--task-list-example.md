@@ -1,5 +1,5 @@
 ---
-title: "بناء قائمة مهام باستخدام Vitest"
+title: "Building a Task List with Vitest (بناء قائمة مهام باستخدام Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/task-list-example"
 ---
@@ -128,7 +128,7 @@ source: "https://stevekinney.com/courses/testing/task-list-example"
 
 ### Implementing the Application with TDD (تنفيذ التطبيق بالتطوير المدفوع بالاختبارات) {#implementing-the-application-with-tdd}
 
-#### Creating the `ToDoList` Component (إنشاء مكوّن `ToDoList`)
+#### Creating the `ToDoList` Component (إنشاء مكوّن `ToDoList`) {#creating-the-todolist-component}
 
 ##### Step 1: Write the Test (Red) (الخطوة 1: اكتب الاختبار أولاً وتأكد من أنه يفشل (الأحمر))
 

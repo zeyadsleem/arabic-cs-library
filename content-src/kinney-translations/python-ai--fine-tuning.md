@@ -1,5 +1,5 @@
 ---
-title: "الضبط الدقيق لنماذج المحوّلات (Transformer)"
+title: "Fine-Tuning Transformer Models (الضبط الدقيق لنماذج المحوّلات)"
 ---
 
 > **أهم الاستنتاجات**

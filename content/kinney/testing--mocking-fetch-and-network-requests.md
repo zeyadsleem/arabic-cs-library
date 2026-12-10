@@ -1,5 +1,5 @@
 ---
-title: "محاكاة fetch وطلبات الشبكة (Mocking Fetch and Network Requests)"
+title: "Mocking Fetch and Network Requests (محاكاة fetch وطلبات الشبكة)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/mocking-fetch-and-network-requests"
 ---

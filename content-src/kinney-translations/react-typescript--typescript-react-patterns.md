@@ -1,5 +1,5 @@
 ---
-title: "أنماط React الخاصة بـ TypeScript"
+title: "React-Specific TypeScript Patterns (أنماط React الخاصة بـ TypeScript)"
 ---
 
 TypeScript وReact خُلِقا لبعضهما، لكن هناك أنماطًا واصطلاحات محددة يمكن أن تصنع أو تكسر تجربة تطويرك. يغطّي هذا الدليل الأنماط الأساسية لـ TypeScript الخاصة بـ React التي يجب على كل مطوّر React إتقانها.

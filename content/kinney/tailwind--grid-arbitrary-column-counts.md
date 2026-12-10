@@ -1,5 +1,5 @@
 ---
-title: "أعداد الأعمدة التعسّفية"
+title: "Arbitrary Column Counts (أعداد الأعمدة التعسّفية)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/grid-arbitrary-column-counts"
 ---

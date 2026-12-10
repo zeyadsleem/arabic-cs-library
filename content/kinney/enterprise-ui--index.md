@@ -1,5 +1,5 @@
 ---
-title: "واجهات المؤسسات (Enterprise UI)"
+title: "Enterprise UI (واجهات المؤسسات)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui"
 ---

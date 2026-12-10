@@ -1,5 +1,5 @@
 ---
-title: "الوكلاء الفرعيون والتنسيق"
+title: "Subagents and Orchestration (الوكلاء الفرعيون والتنسيق)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/subagents-and-orchestration"
 ---

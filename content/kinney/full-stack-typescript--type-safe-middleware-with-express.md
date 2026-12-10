@@ -1,5 +1,5 @@
 ---
-title: "وسيط آمن الأنواع مع Express"
+title: "Type Safe Middleware with Express (وسيط آمن الأنواع مع Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/type-safe-middleware-with-express"
 ---

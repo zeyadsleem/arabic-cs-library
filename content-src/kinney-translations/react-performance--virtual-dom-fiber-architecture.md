@@ -1,5 +1,5 @@
 ---
-title: "الدوم الافتراضي ومعمارية Fiber"
+title: "Virtual DOM and Fiber Architecture (الدوم الافتراضي ومعمارية Fiber)"
 ---
 
 سمعت هذه العبارة ألف مرة:

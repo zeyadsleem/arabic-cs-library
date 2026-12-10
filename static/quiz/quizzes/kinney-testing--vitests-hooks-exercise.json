@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/vitests-hooks-exercise",
+  "title": "تمرين",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vhe-task",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المطلوب في التمرين؟",
+      "options": [
+        "استخدام `beforeEach` لإنشاء شخصية جديدة",
+        "حذف الاختبارات",
+        "استخدام `afterAll`",
+        "إضافة Playwright"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هل يمكنك أخذ اختبارات `Character` من [الحل السابق](https://stevekinney.com/courses/testing/asymmetric-matchers-solution) واستخدام خطّاف `beforeEach` لإنشاء شخصية جديدة»"
+    },
+    {
+      "id": "vhe-assert",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتحقق السطر `toThrow`؟",
+      "options": [
+        "أن إنشاء `Person` باسم واحد يرمي خطأ",
+        "أن الاسم صحيح",
+        "أن الشخصية موجودة",
+        "أن الحقل فارغ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«expect(() => new Person('Grace')).toThrow»"
+    }
+  ]
+}

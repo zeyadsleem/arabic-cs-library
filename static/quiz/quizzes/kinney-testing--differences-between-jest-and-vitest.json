@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/differences-between-jest-and-vitest",
+  "title": "الفروق بين Jest وVitest",
+  "version": 1,
+  "questions": [
+    {
+      "id": "djv-matter",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل يهمّ الفرق بين Jest وVitest بحسب الصفحة؟",
+      "options": [
+        "لا يهم حقًا",
+        "يهم كثيرًا",
+        "يهم في الإنتاج فقط",
+        "يهم في المتصفح فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بصراحة، لا يهم حقًا. Jest مبني على Jasmine، و[Vitest بديل مباشر لـ Jest]»"
+    },
+    {
+      "id": "djv-jest",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُقال عن Jest؟",
+      "options": [
+        "بنته Facebook وله سمعة في منحك كل ما تحتاجه جاهزًا",
+        "أنه جديد",
+        "أنه بطيء جدًا",
+        "أنه للمتصفح فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«Jest موجود منذ زمن طويل. بنته Facebook، وهو مثالي لاختبار تطبيقات React (وغيرها!)، وله سمعة في أنه يمنحك كل ما تحتاجه جاهزًا»"
+    }
+  ]
+}

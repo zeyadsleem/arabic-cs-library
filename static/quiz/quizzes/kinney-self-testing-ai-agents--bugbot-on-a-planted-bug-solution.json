@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/bugbot-on-a-planted-bug-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bpb-hybrid",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُوصف المخبر؟",
+      "options": [
+        "بمخبر هجين بين التأليف المحلي وأجزاء تحتاج حسابًا خارجيًا",
+        "بمخبر محلي بالكامل",
+        "بمخبر سحابي بالكامل",
+        "باختبار وحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا مخبر هجين. جزء منه تأليف محلي داخل المستودع، والبقية — تركيب Bugbot، وإنشاء طلب السحب، وتعليق المراجعة نفسه — تتطلّب نسخة متشعّبة (fork) على GitHub وحسابًا على Cursor.»"
+    },
+    {
+      "id": "bpb-item",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يسمّي كل بند؟",
+      "options": [
+        "ما تبحث عنه وأين تبحث عنه",
+        "اسم الأداة فقط",
+        "رقم السطر فقط",
+        "اسم الملف فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«كل بند يسمّي ما تبحث عنه *وأين* تبحث عنه. «مسارات المشرفين تحت `src/routes/api/admin/**`» بحثٌ بـ grep.»"
+    }
+  ]
+}

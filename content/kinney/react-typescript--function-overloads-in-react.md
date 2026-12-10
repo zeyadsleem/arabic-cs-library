@@ -1,5 +1,5 @@
 ---
-title: "الأحمال الزائدة للدوال واجهات برمجية مرنة"
+title: "Function Overloads for Flexible APIs (الأحمال الزائدة للدوال واجهات برمجية مرنة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/function-overloads-in-react"
 ---

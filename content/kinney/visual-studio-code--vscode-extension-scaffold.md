@@ -1,5 +1,5 @@
 ---
-title: "تهيئة هيكل إضافة"
+title: "Scaffolding an Extension (تهيئة هيكل إضافة)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-extension-scaffold"
 ---

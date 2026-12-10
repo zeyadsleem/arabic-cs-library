@@ -1,5 +1,5 @@
 ---
-title: "الأنماط المضادة"
+title: "Anti-Patterns (الأنماط المضادة)"
 ---
 
 ## Overusing the `@apply` directive (الإفراط في استخدام توجيه `@apply`)

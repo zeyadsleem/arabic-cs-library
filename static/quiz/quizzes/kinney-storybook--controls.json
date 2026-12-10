@@ -1,0 +1,39 @@
+{
+  "id": "kinney/storybook/controls",
+  "title": "إضافة أدوات تحكم إلى قصة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ct-missing",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي ينقص بعد إضافة أنماط الحالة `disabled`؟",
+      "options": [
+        "طريقة جيدة لتفعيلها في القصص",
+        "أنماط جديدة",
+        "ملحق",
+        "اختبار"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في القسم السابق، أضفنا أنماطًا للزر عندما يكون في الحالة `disabled`»"
+    },
+    {
+      "id": "ct-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح Storybook إنشاءه؟",
+      "options": [
+        "أدوات تحكم مخصّصة نتلاعب بها في القصص",
+        "قصصًا تلقائية",
+        "أنماطًا جديدة",
+        "ملفات إعداد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ولحسن حظنا، تتيح لنا Storybook إنشاء أدوات تحكم مخصّصة نستطيع التلاعب بها في قصصنا.»"
+    }
+  ]
+}

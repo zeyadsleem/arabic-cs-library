@@ -1,5 +1,5 @@
 ---
-title: "استخدام Testing Library"
+title: "Using Testing Library (استخدام Testing Library)"
 ---
 
 [Testing Library](https://testing-library.com/) مصمّمة لمساعدتك في كتابة اختبارات تركّز على **user behavior (سلوك المستخدم)** بدلًا من **implementation details (تفاصيل التنفيذ)**. وهي توفّر **queries (أدوات للاستعلام)** عن DOM والتفاعل معه بطريقة تشبه ما يفعله المستخدمون.
@@ -29,8 +29,8 @@ it('should store the value in localStorage', () => {
 ## Why Use Testing Library? (لماذا نستخدم مكتبة الاختبار Testing Library؟)
 
 - **user-centric testing (اختبار محوره المستخدم)**: تركّز على اختبار المكوّنات من منظور المستخدم.
-- **avoiding implementation details (تجنّب تفاصيل التنفيذ)**: تقلّل الاقتران بين الاختبارات ودواخل المكوّنات.
-- **better test reliability (تحسين موثوقية الاختبارات)**: تؤدي إلى اختبارات أكثر متانة وأقل عرضة للانكسار بسبب إعادة الهيكلة.
+- **Avoids Implementation Details (تجنّب تفاصيل التنفيذ)**: تقلّل الاقتران بين الاختبارات ودواخل المكوّنات.
+- **improved test reliability (تحسين موثوقية الاختبارات)**: تؤدي إلى اختبارات أكثر متانة وأقل عرضة للانكسار بسبب إعادة الهيكلة.
 - **accessible queries (استعلامات سهلة الوصول)**: تشجّع على الاختبار باستعلامات تعكس أفضل ممارسات إمكانية الوصول.
 
 ## Components of Testing Library (مكوّنات مكتبة الاختبار Testing Library)

@@ -1,5 +1,5 @@
 ---
-title: "CI/CD باستخدام GitHub Actions"
+title: "CI/CD with GitHub Actions (CI/CD باستخدام GitHub Actions)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cicd-with-github-actions"
 ---

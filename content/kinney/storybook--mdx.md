@@ -1,5 +1,5 @@
 ---
-title: "استخدام Storybook مع MDX"
+title: "Using Storybook with MDX (استخدام Storybook مع MDX)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/mdx"
 ---

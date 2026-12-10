@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/vscode-debugging-basics",
+  "title": "أساسيات التصحيح",
+  "version": 1,
+  "questions": [
+    {
+      "id": "vdb-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يوفّر Visual Studio Code بشأن تصحيح الشيفرة؟",
+      "options": [
+        "بضع طرق لتصحيح شيفرتك",
+        "طريقة واحدة",
+        "لا شيء",
+        "ملحقًا واحدًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يوفّر Visual Studio Code بضع طرق لتصحيح شيفرتك.»"
+    },
+    {
+      "id": "vdb-bp",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُضبط نقاط التوقّف؟",
+      "options": [
+        "على أسطر الشيفرة التي تريد أن يتوقّف التنفيذ عندها",
+        "في ملف الإعداد",
+        "في الطرفية",
+        "في لوحة الأوامر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك ضبط **breakpoints (نقاط التوقّف)** على أسطر الشيفرة التي تريد أن يتوقّف التنفيذ عندها.»"
+    }
+  ]
+}

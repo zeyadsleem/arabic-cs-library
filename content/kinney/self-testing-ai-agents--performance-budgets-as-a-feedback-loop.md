@@ -1,5 +1,5 @@
 ---
-title: "ميزانيات الأداء كحلقة تغذية راجعة"
+title: "Performance Budgets as a Feedback Loop (ميزانيات الأداء كحلقة تغذية راجعة)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/performance-budgets-as-a-feedback-loop"
 ---

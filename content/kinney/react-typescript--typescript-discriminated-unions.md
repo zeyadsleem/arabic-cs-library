@@ -1,5 +1,5 @@
 ---
-title: "الأنواع الاتحادية المُميَّزة"
+title: "Discriminated Unions (الأنواع الاتحادية المُميَّزة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-discriminated-unions"
 ---

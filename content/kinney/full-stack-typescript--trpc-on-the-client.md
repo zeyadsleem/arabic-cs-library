@@ -1,5 +1,5 @@
 ---
-title: "استخدام tRPC على العميل"
+title: "tRPC on the Client (استخدام tRPC على العميل)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/trpc-on-the-client"
 ---

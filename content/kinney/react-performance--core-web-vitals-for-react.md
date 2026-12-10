@@ -1,5 +1,5 @@
 ---
-title: "مؤشرات الويب الأساسية (Core Web Vitals) لـ React"
+title: "Core Web Vitals for React (مؤشرات الويب الأساسية لـ React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/core-web-vitals-for-react"
 ---

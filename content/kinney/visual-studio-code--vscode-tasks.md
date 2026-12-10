@@ -1,5 +1,5 @@
 ---
-title: "مهام Visual Studio Code"
+title: "Visual Studio Code Tasks (مهام Visual Studio Code)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks"
 ---

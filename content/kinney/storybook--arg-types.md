@@ -1,5 +1,5 @@
 ---
-title: "تحسين argTypes بالبيانات الوصفية"
+title: "Improving argTypes with Metadata (تحسين argTypes بالبيانات الوصفية)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/arg-types"
 ---

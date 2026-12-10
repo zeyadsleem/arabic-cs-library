@@ -1,5 +1,5 @@
 ---
-title: "كتابة دالة CloudFront"
+title: "Writing a CloudFront Function (كتابة دالة CloudFront)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/writing-a-cloudfront-function"
 ---

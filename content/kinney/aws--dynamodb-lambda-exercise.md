@@ -1,5 +1,5 @@
 ---
-title: "تمرين: بناء واجهة API للبيانات باستخدام DynamoDB"
+title: "Exercise: Build a Data API with DynamoDB (تمرين: بناء واجهة API للبيانات باستخدام DynamoDB)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/dynamodb-lambda-exercise"
 ---

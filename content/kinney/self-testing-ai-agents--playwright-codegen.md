@@ -1,5 +1,5 @@
 ---
-title: "مولّد الشيفرة في Playwright (Codegen)"
+title: "Playwright Codegen (مولّد الشيفرة في Playwright)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/playwright-codegen"
 ---

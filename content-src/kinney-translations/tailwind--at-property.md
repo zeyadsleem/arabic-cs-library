@@ -1,5 +1,5 @@
 ---
-title: "قاعدة @property"
+title: "@property (قاعدة @property)"
 ---
 
 يستخدم Tailwind 4 قاعدة CSS `@property` داخليًا لتفعيل الميزات الحديثة وتحسينات الأداء.

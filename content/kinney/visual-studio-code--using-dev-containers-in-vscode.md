@@ -1,5 +1,5 @@
 ---
-title: "إعداد حاوية تطوير (Dev Container)"
+title: "Setting Up a Dev Container (إعداد حاوية تطوير)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/using-dev-containers-in-vscode"
 ---

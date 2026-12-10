@@ -1,5 +1,5 @@
 ---
-title: "إضافة الأنواع إلى استجابات Express"
+title: "Adding Types to Express Responses (إضافة الأنواع إلى استجابات Express)"
 ---
 
 تمامًا كما ننمّط مدخلات الطلب، ينبغي أن ننمّط مخرجات **response (الاستجابة)** لضمان اتساق API.

@@ -1,5 +1,5 @@
 ---
-title: "مختبر: إعادة هيكلة تجهيزات Shelf"
+title: "Lab: Refactor Shelf's Fixtures (مختبر: إعادة هيكلة تجهيزات Shelf)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-refactor-shelf-fixtures"
 ---

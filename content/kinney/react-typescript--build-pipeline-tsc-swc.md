@@ -1,5 +1,5 @@
 ---
-title: "خط بناء حديث: tsc و SWC"
+title: "Traditional approach - does everything (خط بناء حديث: tsc و SWC)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/build-pipeline-tsc-swc"
 ---

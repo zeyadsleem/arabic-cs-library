@@ -1,5 +1,5 @@
 ---
-title: "إدارة الإصدارات والنشر"
+title: "Versioning and Release Management (إدارة الإصدارات والنشر)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/versioning-and-release-management"
 ---

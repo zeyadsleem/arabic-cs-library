@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development-setup/goals-and-loops",
+  "title": "الأهداف والحلقات (Goals and Loops)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "loop-vs-goal",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفرق بين `/loop` و`/goal` في مسألة التوقف؟",
+      "options": [
+        "`/loop` يقول متى يعمل، و`/goal` يحكم على الاكتمال",
+        "`/loop` يحكم على الاكتمال",
+        "لا فرق بينهما",
+        "`/goal` لا يتوقف أبدًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ففاصل `/loop` يقول متى يعمل، لا متى يتوقّف.»"
+    },
+    {
+      "id": "goal-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يثبّت `/goal`؟",
+      "options": [
+        "هدفًا محدود النطاق بالجلسة قائمًا على طلب يُحكم عليه بنموذج",
+        "جدولًا زمنيًا",
+        "قائمة ملفات",
+        "سقف ميزانية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«و `/goal` يثبّت واحدًا محدود النطاق بالجلسة وقائمًا على طلب، يطلب من نموذج أن يحكم بدلًا من ذلك.»"
+    }
+  ]
+}

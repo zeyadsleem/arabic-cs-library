@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-type-system-fundamentals",
+  "title": "أساسيات نظام أنواع TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tsf-how",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يصنّف TypeScript الأنواع؟",
+      "options": [
+        "بالتصنيف البنيوي",
+        "بالتصنيف الاسمي",
+        "بالوراثة الصنفية",
+        "بالوحدات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يستخدم TypeScript التصنيف البنيوي (structural typing) — إن مشى كبطّة وصوّت كبطّة، يقول TypeScript إنها بطّة.»"
+    },
+    {
+      "id": "tsf-why",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث حين تفهم هذه المفاهيم الأساسية؟",
+      "options": [
+        "يصبح كل نمط أوضح وكل رسالة خطأ أوضح",
+        "تُلغى الأخطاء",
+        "تقل الحاجة للأنواع",
+        "تصبح الشيفرة أقصر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنبنِ أساسًا متينًا في نظام أنواع TypeScript. متى فهمت هذه المفاهيم الأساسية، كل نمط في React سيصبح أكثر وضوحًا، وكل رسالة خطأ ستكون أوضح»"
+    }
+  ]
+}

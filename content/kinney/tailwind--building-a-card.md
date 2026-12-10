@@ -1,5 +1,5 @@
 ---
-title: "بناء مكوّن بطاقة"
+title: "Building a Card Component (بناء مكوّن بطاقة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-card"
 ---

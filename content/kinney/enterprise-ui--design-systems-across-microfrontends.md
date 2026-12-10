@@ -1,5 +1,5 @@
 ---
-title: "أنظمة التصميم عبر الواجهات الأمامية الدقيقة"
+title: "Design Systems Across Microfrontends (أنظمة التصميم عبر الواجهات الأمامية الدقيقة)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/design-systems-across-microfrontends"
 ---

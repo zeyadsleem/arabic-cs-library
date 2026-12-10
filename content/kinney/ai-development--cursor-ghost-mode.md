@@ -1,5 +1,5 @@
 ---
-title: "وضع الخصوصية في Cursor"
+title: "Cursor Privacy Mode (وضع الخصوصية في Cursor)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-ghost-mode"
 ---

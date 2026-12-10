@@ -1,5 +1,5 @@
 ---
-title: "تسجيل ملفات HAR لعزل الشبكة"
+title: "Recording HARs for Network Isolation (تسجيل ملفات HAR لعزل الشبكة)"
 ---
 
 يتحدّث Shelf إلى [واجهة Open Library البرمجية](https://openlibrary.org/developers/api) للبحث عن الكتب. إنها خدمة مجانية رائعة — وهي أيضًا ليست شيئًا أريد أن تعتمد عليه مجموعة اختباراتي من **end-to-end (طرف إلى طرف)**.

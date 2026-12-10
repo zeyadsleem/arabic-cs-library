@@ -1,5 +1,5 @@
 ---
-title: "بناء لعبة «خمّن الرقم» باستخدام Vitest"
+title: "Building a Guess the Number Game with Vitest (بناء لعبة «خمّن الرقم» باستخدام Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/guess-the-number-example"
 ---

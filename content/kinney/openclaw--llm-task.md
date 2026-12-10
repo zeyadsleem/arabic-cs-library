@@ -1,5 +1,5 @@
 ---
-title: "مهمة LLM"
+title: "LLM Task (مهمة LLM)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/llm-task"
 ---

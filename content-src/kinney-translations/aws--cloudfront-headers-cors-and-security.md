@@ -1,5 +1,5 @@
 ---
-title: "الترويسات وCORS وسياسات الأمان"
+title: "Headers, CORS, and Security Policies (الترويسات وCORS وسياسات الأمان)"
 ---
 
 يقدّم توزيع CloudFront الخاص بك موقعك الثابت عبر HTTPS، ويوجّه مسارات SPA بشكل صحيح، ويحمي S3 عبر التحكم في الوصول إلى الأصل (Origin Access Control). لكن افتح أدوات مطوّري المتصفح (DevTools)، وافحص ترويسات الاستجابة على أي طلب، وستلاحظ شيئًا ناقصًا: لا توجد ترويسات أمان. لا `Strict-Transport-Security`. لا `X-Content-Type-Options`. لا `X-Frame-Options`. لا يضيف S3 هذه الترويسات، ولا يضيفها CloudFront افتراضيًا.

@@ -1,5 +1,5 @@
 ---
-title: "استخدام المقتطفات"
+title: "Using Snippets (استخدام المقتطفات)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-snippets"
 ---

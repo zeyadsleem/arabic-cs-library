@@ -1,5 +1,5 @@
 ---
-title: "بعض اختصارات لوحة المفاتيح"
+title: "Some Keyboard Shortcuts (بعض اختصارات لوحة المفاتيح)"
 ---
 
 ## General Navigation & Search (التنقّل والبحث العام)

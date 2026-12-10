@@ -1,5 +1,5 @@
 ---
-title: "النمو والانكماش"
+title: "Growing and Shrinking (النمو والانكماش)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/flexbox-growing-and-shrinking"
 ---

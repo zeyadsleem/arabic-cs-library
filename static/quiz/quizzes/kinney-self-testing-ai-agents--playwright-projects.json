@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/playwright-projects",
+  "title": "مشاريع Playwright",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pjp-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تبدأ معظم تهيئات Playwright؟",
+      "options": [
+        "إعداد واحد ومتصفّح واحد وتشغيل كل شيء",
+        "إعدادان دائمًا",
+        "ثلاثة متصفحات",
+        "لا إعداد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تبدأ معظم تهيئات Playwright بالطريقة نفسها: إعداد واحد، ومتصفّح واحد، وتشغيل كل شيء.»"
+    },
+    {
+      "id": "pjp-run",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث عند تشغيل `npx playwright test` بإعدادين؟",
+      "options": [
+        "تُشغَّل المجموعة الكاملة مرّتين",
+        "تُشغَّل مرة واحدة",
+        "لا شيء",
+        "يُختار المتصفح عشوائيًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حين تشغّل `npx playwright test`، يشغّل Playwright كل project في الإعداد. وفي هذه الحالة تُشغَّل المجموعة الكاملة مرّتين — مرّة في Chromium ومرّة في Firefox.»"
+    }
+  ]
+}

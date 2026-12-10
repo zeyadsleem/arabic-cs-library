@@ -1,5 +1,5 @@
 ---
-title: "نمط الطلب: خطّط → نفّذ → تحقّق"
+title: "Plan → Implement → Verify Prompt Pattern (نمط الطلب: خطّط → نفّذ → تحقّق)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/plan-implement-verify"
 ---

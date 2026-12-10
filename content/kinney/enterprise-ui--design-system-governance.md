@@ -1,5 +1,5 @@
 ---
-title: "حوكمة نظام التصميم"
+title: "Design System Governance (حوكمة نظام التصميم)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/design-system-governance"
 ---

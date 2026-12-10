@@ -1,5 +1,5 @@
 ---
-title: "عرض الخطوط باستخدام Typeset"
+title: "Type Set (عرض الخطوط باستخدام Typeset)"
 ---
 
 مثل [لوحات الألوان](https://stevekinney.com/courses/storybook/color-palette) و[معارض الأيقونات](https://stevekinney.com/courses/storybook/icon-gallery)، يوفّر Storybook أيضًا مجموعة مفيدة من المكوّنات لتصيير تنضيد نظام التصميم لديك.

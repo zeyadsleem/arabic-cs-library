@@ -1,5 +1,5 @@
 ---
-title: "Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة"
+title: "Husky and lint-staged (Husky و lint-staged: خُطّافات Git والملفات المُجهَّزة)"
 ---
 
 يحل Husky و lint-staged مشكلتين متقاربتين لكن مختلفتين. فلدى Git أصلًا خُطّافات أصلية — `pre-commit` و`commit-msg` و`pre-push` — وهذه **hooks (الخُطّافات)** مجرد برامج قابلة للتنفيذ في مجلد خُطّافات Git، أو في أي مجلد يشير إليه [`core.hooksPath`](https://git-scm.com/docs/githooks). وHusky هو الطبقة الرقيقة التي تدير تلك hooks الأصلية لمشروع JavaScript. أما lint-staged فهو ما تشغّله عادةً *داخل* `pre-commit` لتنفيذ الأوامر على الملفات المُجهَّزة فقط بدل **repository (المستودع)** بأكمله.

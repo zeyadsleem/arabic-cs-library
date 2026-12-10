@@ -1,5 +1,5 @@
 ---
-title: "APIRequestContext: ما هو أبعد من حالة التخزين"
+title: "APIRequestContext: Beyond Storage State (APIRequestContext: ما هو أبعد من حالة التخزين)"
 ---
 
 **storage state (حالة التخزين)** صورة فوتوغرافية لمتصفح مسجَّل الدخول. والصور الفوتوغرافية لا تتحدّث، ولا تسجّل الدخول بمستخدم ثانٍ في منتصف الاختبار، ولا تمنحك طلب API موثّقًا دون تشغيل سياق Playwright كامل أولًا. غطّى [درس مصادقة storage state](https://stevekinney.com/courses/self-testing-ai-agents/storage-state-authentication) الحالة التي تمثل 90%. وهذا الدرس عن الـ10% التي تُعثر الوكلاء في كل مرة.

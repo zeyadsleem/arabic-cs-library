@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/standalone-remotes",
+  "title": "الوحدات البعيدة المستقلة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "srem-direct",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ترى عند زيارة `localhost:3001` مباشرةً؟",
+      "options": [
+        "لوحة التحليلات تعمل بذاتها بلا مضيف",
+        "خطأ 404",
+        "صفحة المضيف",
+        "لا شيء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكن إن زرت `localhost:3001` مباشرةً، سترى لوحة التحليلات تعمل بذاتها—بلا حاجة إلى مضيف.»"
+    },
+    {
+      "id": "srem-pw",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تتحقق من سلوك لوحة التحليلات بمعزل عن غيرها؟",
+      "options": [
+        "بتشغيل Playwright ضد `localhost:3001`",
+        "بتشغيل Playwright ضد المضيف",
+        "بتشغيل اختبارات الوحدة فقط",
+        "بمراجعة الشيفرة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتستطيع تشغيل Playwright ضد `localhost:3001` والتحقق من سلوك لوحة التحليلات بمعزل عن غيرها.»"
+    }
+  ]
+}

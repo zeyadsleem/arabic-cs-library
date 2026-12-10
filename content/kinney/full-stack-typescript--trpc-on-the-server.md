@@ -1,5 +1,5 @@
 ---
-title: "استخدام tRPC على الخادم"
+title: "tRPC on the Server (استخدام tRPC على الخادم)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/trpc-on-the-server"
 ---

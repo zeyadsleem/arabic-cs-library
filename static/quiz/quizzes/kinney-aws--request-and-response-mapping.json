@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/request-and-response-mapping",
+  "title": "ربط الطلبات والاستجابات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "map-v1",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ حقل يُعدّ من الإصدار 1.0 في حدث HTTP API؟",
+      "options": [
+        "`event.httpMethod`",
+        "`event.requestContext.http.method`",
+        "`event.rawPath`",
+        "`event.headers`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**الوصول إلى `event.httpMethod` بدلًا من `event.requestContext.http.method`.** هذا حقل من الإصدار 1.0.»"
+    },
+    {
+      "id": "map-default",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الإصدار الافتراضي لـ HTTP APIs المنشأة بـ `--payload-format-version 2.0`؟",
+      "options": [
+        "الإصدار 2.0",
+        "الإصدار 1.0",
+        "كلاهما",
+        "لا إصدار افتراضي"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الإصدار 2.0 هو الافتراضي لـ HTTP APIs المنشأة بـ `--payload-format-version 2.0`.»"
+    }
+  ]
+}

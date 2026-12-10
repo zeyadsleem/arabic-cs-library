@@ -1,5 +1,5 @@
 ---
-title: "القيود"
+title: "Constraints (القيود)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/constraints"
 ---

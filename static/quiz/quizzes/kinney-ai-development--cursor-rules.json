@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/cursor-rules",
+  "title": "قواعد Cursor",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rules-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تسكن قواعد المشروع في Cursor؟",
+      "options": [
+        "في `.cursor/rules/*.mdc` وتنتمي إلى المستودع",
+        "في `~/.cursor`",
+        "في `.claude/rules` فقط",
+        "في `AGENTS.md` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**قواعد المشروع** تسكن في `.cursor/rules/*.mdc` وتنتمي إلى المستودع.»"
+    },
+    {
+      "id": "rules-md",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "هل تُعامل ملفات `.md` العادية في `.cursor/rules` كقواعد مشروع؟",
+      "options": [
+        "لا",
+        "نعم دائمًا",
+        "نعم إن كانت صغيرة",
+        "نعم في المستودعات المختلطة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما ملفات `.md` العادية في `.cursor/rules` فلا تُعامل كقواعد مشروع.»"
+    }
+  ]
+}

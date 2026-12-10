@@ -1,5 +1,5 @@
 ---
-title: "الأسراب (Swarms)"
+title: "Swarms (الأسراب)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/swarms"
 ---

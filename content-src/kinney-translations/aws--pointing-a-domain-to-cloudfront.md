@@ -1,5 +1,5 @@
 ---
-title: "توجيه نطاق إلى CloudFront"
+title: "Pointing a Domain to CloudFront (توجيه نطاق إلى CloudFront)"
 ---
 
 الـ **distribution (التوزيع)** الخاص بك في CloudFront أصبح يعمل، لكنك تصل إليه الآن عبر شيء مثل `d111111abcdef8.cloudfront.net`. هذا ليس ما تنشره في الإنتاج. تريد أن يزور المستخدمون `example.com` ويُخدَم لهم واجهتك الأمامية عبر CloudFront—بـ **ACM certificate (شهادة ACM)** الخاصة بك، والـ **cache behaviors (سلوكيات ذاكرة التخزين المؤقت)**، والـ **origin access control (تحكّم وصول الأصل)**. هنا تربط Route 53 البنية التحتية ببعضها: تنشئ الـ **DNS records (سجلات DNS)** التي توجّه الـ **domain name (اسم النطاق)** الخاص بك إلى الـ distribution، فيختفي رابط CloudFront خلف علامتك التجارية.

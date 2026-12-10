@@ -1,5 +1,5 @@
 ---
-title: "اختبار إمكانية الوصول (Accessibility Testing)"
+title: "Accessibility Testing (اختبار إمكانية الوصول)"
 ---
 
 تتيح لك Storybook إجراء تدقيق لإمكانية الوصول على قصصك باستخدام الملحق [`@storybook/addon-a11y`](https://npm.im/@storybook/addon-a11y). هيا نشغّله.

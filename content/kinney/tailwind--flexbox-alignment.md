@@ -1,5 +1,5 @@
 ---
-title: "المحاذاة"
+title: "Alignment (المحاذاة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/flexbox-alignment"
 ---

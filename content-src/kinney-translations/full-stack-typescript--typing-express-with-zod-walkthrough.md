@@ -1,5 +1,5 @@
 ---
-title: "إضافة الأنواع إلى Express مع Zod"
+title: "Adding Types to Express with Zod (إضافة الأنواع إلى Express مع Zod)"
 ---
 
 لنضف بعض **validation (التحقق)** من **schema (المخطط)** إلى تطبيق Express لدينا. وسنبدأ برسم مخططاتنا.

@@ -1,5 +1,5 @@
 ---
-title: "مختبر: إضافة ميزانيات الأداء إلى Shelf"
+title: "Lab (مختبر: إضافة ميزانيات الأداء إلى Shelf)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-add-performance-budgets-to-shelf"
 ---

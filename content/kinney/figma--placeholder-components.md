@@ -1,5 +1,5 @@
 ---
-title: "مكوّنات حجز المكان"
+title: "Placeholder Components (مكوّنات حجز المكان)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/placeholder-components"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "عدّاد الحوادث: الحل"
+title: "Accident Counter: Solution (عدّاد الحوادث: الحل)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/accident-counter-solution"
 ---

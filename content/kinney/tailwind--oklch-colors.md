@@ -1,5 +1,5 @@
 ---
-title: "لوحة ألوان OKLCH"
+title: "OKLCH Color Palette (لوحة ألوان OKLCH)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/oklch-colors"
 ---

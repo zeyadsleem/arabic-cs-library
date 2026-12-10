@@ -1,5 +1,5 @@
 ---
-title: "مختبر: اكتب سير عمل CI من الصفر"
+title: "Lab (مختبر: اكتب سير عمل CI من الصفر)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-write-the-ci-workflow-from-scratch"
 ---

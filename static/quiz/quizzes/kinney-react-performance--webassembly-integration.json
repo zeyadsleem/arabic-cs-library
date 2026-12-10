@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/webassembly-integration",
+  "title": "دمج WebAssembly في React",
+  "version": 1,
+  "questions": [
+    {
+      "id": "wasm-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُوصف أداء WebAssembly؟",
+      "options": [
+        "قريب من الأصلي في المتصفح",
+        "أبطأ من JavaScript",
+        "مساوٍ لـJavaScript تمامًا",
+        "غير قابل للقياس"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هنا يأتي WebAssembly — أداء قريب من الأصلي في المتصفح.»"
+    },
+    {
+      "id": "wasm-langs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أي لغات يمكن تجميع شيفرة إلى WASM؟",
+      "options": [
+        "Rust أو C++ أو Go",
+        "Python فقط",
+        "Java فقط",
+        "PHP فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتيح لك WebAssembly (WASM) تشغيل شيفرة مجمّعة من لغات مثل Rust أو C++ أو Go مباشرة في المتصفح بسرعات قريبة من الأصلية.»"
+    }
+  ]
+}

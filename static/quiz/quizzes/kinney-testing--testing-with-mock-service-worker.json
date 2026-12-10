@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/testing-with-mock-service-worker",
+  "title": "عامل الخدمة المُحاكى (Mock Service Worker)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tmsw-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما MSW؟",
+      "options": [
+        "أداة قوية لمحاكاة طلبات الشبكة",
+        "مشغّل اختبارات",
+        "أداة بناء",
+        "بيئة متصفح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**Mock Service Worker (MSW)** أداة قوية تتيح لك اعتراض طلبات الشبكة ومحاكاتها على مستوى الشبكة.»"
+    },
+    {
+      "id": "tmsw-scope",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يغطي المقال؟",
+      "options": [
+        "الإعداد والتنفيذ وأفضل الممارسات",
+        "التاريخ فقط",
+        "النشر",
+        "الأداء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يستكشف هذا المقال كيفية استخدام MSW مع Vitest لمحاكاة نداءات واجهات برمجة التطبيقات بفعالية. سنغطي الإعداد والتنفيذ وأفضل المما»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "نشر Scratch Lab إلى CloudFront"
+title: "Deploying Scratch Lab to CloudFront (نشر Scratch Lab إلى CloudFront)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/deploying-scratch-lab"
 ---

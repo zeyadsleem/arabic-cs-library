@@ -1,5 +1,5 @@
 ---
-title: "إسناد اختصارات لوحة المفاتيح للمقتطفات"
+title: "Assigning Keybindings to Snippets (إسناد اختصارات لوحة المفاتيح للمقتطفات)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/keybindings-for-snippets-vscode"
 ---

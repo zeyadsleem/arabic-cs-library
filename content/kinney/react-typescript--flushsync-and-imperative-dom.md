@@ -1,5 +1,5 @@
 ---
-title: "`flushSync` والـ DOM الأمْرِيّ مع الأنواع"
+title: "flushSync and Imperative DOM with Types (`flushSync` والـ DOM الأمْرِيّ مع الأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/flushsync-and-imperative-dom"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/setting-up-linting-and-formatting",
+  "title": "ضبط الفحص الساكن والتنسيق",
+  "version": 1,
+  "questions": [
+    {
+      "id": "slf-need",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا يكتمل أي إعداد لـ TypeScript دونه؟",
+      "options": [
+        "فحص ساكن سليم",
+        "خادم سريع",
+        "اختبارات شاملة",
+        "تنسيق الألوان"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يكتمل أي إعداد لـ TypeScript دون فحص ساكن سليم.»"
+    },
+    {
+      "id": "slf-pkgs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي حزم تُثبَّت في إعداد ESLint المذكور؟",
+      "options": [
+        "eslint و@typescript-eslint/parser و@typescript-eslint/eslint-plugin",
+        "prettier فقط",
+        "vite فقط",
+        "react-dom فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«npm install -D eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin»"
+    }
+  ]
+}

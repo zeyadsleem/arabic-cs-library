@@ -1,5 +1,5 @@
 ---
-title: "REST APIs مقابل HTTP APIs"
+title: "REST APIs vs. HTTP APIs (REST APIs مقابل HTTP APIs)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/rest-apis-vs-http-apis"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/aligning-objects",
+  "title": "محاذاة الكائنات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "align-v",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اختصار التوزيع رأسيًا؟",
+      "options": [
+        "`Ctrl + Alt/Option + V`",
+        "`Ctrl + Alt/Option + H`",
+        "`Shift + A`",
+        "`Ctrl + G`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**التوزيع رأسيًا:** `Ctrl + Alt/Option + V`»"
+    },
+    {
+      "id": "align-tidy",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يضمن Tidy Up خلافًا لدالة التوزيع المعتادة؟",
+      "options": [
+        "مسافات ثابتة في كل مرة",
+        "محاذاة تلقائية للنص",
+        "ترتيب الطبقات",
+        "تحجيم العناصر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وبخلاف دالة التوزيع المعتادة، يضمن Tidy Up مسافات ثابتة في كل مرة.»"
+    }
+  ]
+}

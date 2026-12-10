@@ -1,5 +1,5 @@
 ---
-title: "أنواع مكوّنات خادم React"
+title: "React Server Components Types (أنواع مكوّنات خادم React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/react-server-components-types"
 ---

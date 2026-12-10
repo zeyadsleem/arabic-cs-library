@@ -1,5 +1,5 @@
 ---
-title: "مختبر"
+title: "Lab (مختبر)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/lab-wire-the-static-layer-into-shelf"
 ---

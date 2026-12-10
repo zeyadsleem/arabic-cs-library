@@ -1,5 +1,5 @@
 ---
-title: "GraphQL وأداء React"
+title: "GraphQL & React Performance (GraphQL وأداء React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/graphql-react-performance"
 ---

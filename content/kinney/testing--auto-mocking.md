@@ -1,5 +1,5 @@
 ---
-title: "المحاكاة التلقائية في Vitest"
+title: "Auto-Mocking in Vitest (المحاكاة التلقائية في Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/auto-mocking"
 ---

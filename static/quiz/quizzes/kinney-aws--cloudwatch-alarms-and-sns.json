@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cloudwatch-alarms-and-sns",
+  "title": "الإنذارات والإشعارات باستخدام SNS",
+  "version": 1,
+  "questions": [
+    {
+      "id": "alarm-duration",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُقاس مقياس `Duration` في Lambda؟",
+      "options": [
+        "بالمللي ثانية",
+        "بالثواني",
+        "بالدقائق",
+        "بالنانوثانية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لاحظ أن `Duration` يُقاس بالمللي ثانية، لذا فإن حدّ 3 ثوانٍ هو `3000`.»"
+    },
+    {
+      "id": "alarm-state",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ حالة يبدأ الإنذار الجديد؟",
+      "options": [
+        "`INSUFFICIENT_DATA`",
+        "`OK`",
+        "`ALARM`",
+        "`DISABLED`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يبدأ الإنذار الجديد في `INSUFFICIENT_DATA`، لا في `OK`.»"
+    }
+  ]
+}

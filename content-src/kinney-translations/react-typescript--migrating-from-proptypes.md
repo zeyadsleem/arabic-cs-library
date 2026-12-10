@@ -1,5 +1,5 @@
 ---
-title: "الانتقال من PropTypes إلى TypeScript"
+title: "Migrating from PropTypes to TypeScript (الانتقال من PropTypes إلى TypeScript)"
 ---
 
 كانت `PropTypes` في React رائعة في زمنها — فقد وفّرت لنا التحقق من الخصائص في وقت التشغيل حين لم يكن لدى JavaScript الكثير مما يُذكر من التحليل الساكن. لكن الآن، بعد أن أصبح TypeScript المعيار الفعلي لتطوير React، يمكنك الحصول على أمان أنواع أفضل وكشف مبكر للأخطاء وتجربة مطور متفوقة بالانتقال من `PropTypes` إلى واجهات وأنواع TypeScript.

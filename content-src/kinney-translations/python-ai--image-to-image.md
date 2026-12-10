@@ -1,5 +1,5 @@
 ---
-title: "التحويلات من صورة إلى صورة (Image-to-Image)"
+title: "Image-to-Image Transformations (التحويلات من صورة إلى صورة)"
 ---
 
 > **أهم الاستنتاجات**

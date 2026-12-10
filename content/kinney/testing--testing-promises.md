@@ -1,5 +1,5 @@
 ---
-title: "اختبار الوعود (Promises)"
+title: "Testing Promises (اختبار الوعود)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/testing-promises"
 ---

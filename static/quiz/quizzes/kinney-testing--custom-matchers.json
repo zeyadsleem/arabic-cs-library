@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/custom-matchers",
+  "title": "مطابِقات مخصّصة في Vitest",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cm-extend",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يمكنك إن لم تجد تابع `expect` المناسب؟",
+      "options": [
+        "أن توسّع المطابِقات في Vitest",
+        "أن تحذف الاختبار",
+        "أن تستخدم Playwright",
+        "أن تعطّل الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنفترض أنك لا تجد تابع `expect` الذي يُسعدك. يمكنك *بالفعل* أن توسّع المطابِقات في Vitest.»"
+    },
+    {
+      "id": "cm-dates",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المجال المستخدم كمثال؟",
+      "options": [
+        "التواريخ",
+        "الصور",
+        "الشبكة",
+        "الملفات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنفترض أنك تعمل على **التواريخ**. قد يكون اختبار سؤال «هل هذا التاريخ بعد ذلك التاريخ؟»"
+    }
+  ]
+}

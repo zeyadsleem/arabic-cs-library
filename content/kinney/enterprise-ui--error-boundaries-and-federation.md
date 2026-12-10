@@ -1,5 +1,5 @@
 ---
-title: "حدود الأخطاء واتحاد الوحدات"
+title: "Error Boundaries and Module Federation (حدود الأخطاء واتحاد الوحدات)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/error-boundaries-and-federation"
 ---

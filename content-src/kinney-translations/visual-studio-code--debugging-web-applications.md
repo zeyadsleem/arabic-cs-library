@@ -1,5 +1,5 @@
 ---
-title: "تنقيح تطبيقات الويب"
+title: "Debugging Web Applications (تنقيح تطبيقات الويب)"
 ---
 
 يمكنك أيضًا الإرفاق بتطبيقات الويب قيد التشغيل بسهولة عبر Visual Studio Code.

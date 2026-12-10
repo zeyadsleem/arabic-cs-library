@@ -1,5 +1,5 @@
 ---
-title: "وضع عناصر Grid (التمدّد والموضع)"
+title: "Placing Grid Items (Spanning and Positioning) [وضع عناصر Grid (التمدّد والموضع)]"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/placing-grid-items-spanning-and-positioning"
 ---

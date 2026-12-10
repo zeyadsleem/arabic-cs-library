@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/building-a-statistics-card",
+  "title": "بناء بطاقة إحصاءات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bsc-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حالة بطاقات الإحصاءات؟",
+      "options": [
+        "مكدّسة رأسيًا وبلا تنسيق",
+        "في شبكة جاهزة",
+        "أفقية",
+        "منسّقة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لدينا ثلاث **stat cards (بطاقات إحصاءات)** داخل حاوية، لكنها مكدّسة رأسيًا وبلا أي تنسيق.»"
+    },
+    {
+      "id": "bsc-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بوصفها ماذا تُثبَّت الحاوية أولًا؟",
+      "options": [
+        "سياق container query",
+        "سياق grid",
+        "سياق flex",
+        "سياق طباعة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لنثبّت حاويتنا بوصفها سياق **container query (استعلام حاوية)**، ونضيف تنسيقًا أساسيًا للـ card»"
+    }
+  ]
+}

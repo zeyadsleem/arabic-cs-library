@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/the-static-layer-as-underlayment",
+  "title": "الطبقة الساكنة كطبقة أساس",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tsl-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يظهر هذا الدرس؟",
+      "options": [
+        "في منتصف النهار بعد نحو ست ساعات من العمل",
+        "في البداية",
+        "في النهاية",
+        "في درس منفصل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«نحن في منتصف النهار تقريبًا، بعد نحو ست ساعات من العمل. وهنا أشرح لماذا يظهر الآن الدرس الذي كنت تتوقع رؤيته أولًا.»"
+    },
+    {
+      "id": "tsl-parts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا كانت الطبقة الساكنة تشمل؟",
+      "options": [
+        "ESLint وTypeScript وPrettier وknip وLefthook",
+        "Playwright فقط",
+        "Vitest فقط",
+        "Vite فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عندما رسمت هذه الورشة في الأصل، كانت الطبقة الساكنة»"
+    }
+  ]
+}

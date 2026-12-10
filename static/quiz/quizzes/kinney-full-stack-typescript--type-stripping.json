@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/type-stripping",
+  "title": "نزع الأنواع",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tstr-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُستورد الأنواع دائمًا؟",
+      "options": [
+        "بصياغة `import type { … }`",
+        "باستيراد عادي",
+        "بـ`require`",
+        "بـ`import()`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«استورد types دائمًا بصياغة `import type { … }`.»"
+    },
+    {
+      "id": "tstr-tsc",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا تشغّل `tsc --noEmit` أثناء التطوير مع Node؟",
+      "options": [
+        "لأن Node لن يفحص أنواعك في وقت التشغيل",
+        "لأن Node يرفض TypeScript",
+        "لأنه يولّد الملفات",
+        "لأنه يسرّع التشغيل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بما أن Node لن يفحص أنواعك في وقت التشغيل، فتأكّد من تشغيل `tsc --noEmit` (أو استخدام خادم اللغة في محرّرك) أثناء التطوير لالتقاط أخطاء types قبل وصولك إلى وقت التشغيل.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "واجهة سطر أوامر Cursor"
+title: "Cursor Command Line Interface (واجهة سطر أوامر Cursor)"
 ---
 
 تستخدم [واجهة سطر أوامر Cursor](https://cursor.com/docs/cli/overview) الأمر `agent`. وهي مفيدة عندما تنتمي المهمة إلى الطرفية أو عندما تريد سطح وكيل قابلًا للبرمجة النصية.

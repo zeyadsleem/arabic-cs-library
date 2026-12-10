@@ -1,5 +1,5 @@
 ---
-title: "بناء قائمة تنقّل"
+title: "Building a Navigation Menu (بناء قائمة تنقّل)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/navigation-menu-container-queries"
 ---

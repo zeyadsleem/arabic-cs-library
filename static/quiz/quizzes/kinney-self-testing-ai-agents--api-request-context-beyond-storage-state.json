@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/api-request-context-beyond-storage-state",
+  "title": "APIRequestContext: ما هو أبعد من حالة التخزين",
+  "version": 1,
+  "questions": [
+    {
+      "id": "arc-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حقيقة تجهيزة `request`؟",
+      "options": [
+        "أنها عميل HTTP كامل باسم `APIRequestContext`",
+        "أنها مجرد غلاف حول `page`",
+        "أنها تخزين مؤقت",
+        "أنها أداة تنسيق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الشيء الذي أريدك أن تخرج من هذا الدرس وأنت تفهمه هو أن **fixture (التجهيزة)** `request` التي كنت تستدعيها على هامش اختباراتك هي في الحقيقة عميل HTTP كامل.»"
+    },
+    {
+      "id": "arc-docs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تذكر وثائق اختبار API؟",
+      "options": [
+        "حقيقتين مفيدتين أخريين بوضوح",
+        "لا شيء عن الموضوع",
+        "أنها للمتصفح فقط",
+        "أنها مهمَلة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تذكر [وثائق اختبار API](https://playwright.dev/docs/api-testing) حقيقتين مفيدتين أخريين بوضوح:»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "بروتوكول سياق النموذج (Model Context Protocol)"
+title: "Model Context Protocol (بروتوكول سياق النموذج)"
 ---
 
 ‏[Model Context Protocol](https://modelcontextprotocol.io/) طريقة معيارية لربط الوكلاء بالأدوات ومصادر البيانات. فكّر فيه كطبقة محوّل (adapter) بين الوكيل والأنظمة التي يحتاج إلى فحصها أو تغييرها.

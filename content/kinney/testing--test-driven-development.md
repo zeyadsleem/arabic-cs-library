@@ -1,5 +1,5 @@
 ---
-title: "فهم التطوير المدفوع بالاختبارات"
+title: "Understanding Test-Driven Development (فهم التطوير المدفوع بالاختبارات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/test-driven-development"
 ---

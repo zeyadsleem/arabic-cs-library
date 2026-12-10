@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/rest-apis-vs-http-apis",
+  "title": "REST APIs مقابل HTTP APIs",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rest-cmd",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ أمر CLI تستخدمه REST APIs؟",
+      "options": [
+        "`aws apigateway` بلا «v2»",
+        "`aws apigatewayv2`",
+        "`aws lambda`",
+        "`aws cloudfront`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فتستخدم REST APIs الأمر `aws apigateway` (بلا «v2»»"
+    },
+    {
+      "id": "http-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى أُطلقت HTTP APIs؟",
+      "options": [
+        "في 2019 كبديل مبسّط لـ REST APIs",
+        "في 2015",
+        "في 2024",
+        "في 2021"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أُطلقت **HTTP APIs** (وتُسمّى أحيانًا واجهات «v2») في 2019 كبديل مبسّط لـ REST APIs.»"
+    }
+  ]
+}

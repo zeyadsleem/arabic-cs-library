@@ -1,5 +1,5 @@
 ---
-title: "إعداد التكامل المستمر (Setting Up Continuous Integration)"
+title: "Setting Up Continuous Integration (إعداد التكامل المستمر)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/continuous-integration"
 ---

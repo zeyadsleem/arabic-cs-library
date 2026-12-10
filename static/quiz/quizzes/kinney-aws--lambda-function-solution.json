@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/lambda-function-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "lsol-log",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ حقل في استجابة الاستدعاء يحتوي إخراج السجل مشفّرًا بـ base64؟",
+      "options": [
+        "`LogResult`",
+        "`Payload`",
+        "`StatusCode`",
+        "`ExecutedVersion`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتضمن الاستجابة حقل `LogResult` يحتوي إخراج سجل مشفّرًا بـ base64.»"
+    },
+    {
+      "id": "lsol-decode",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تفكّ ترميز السجل في استدعاء واحد؟",
+      "options": [
+        "باستبدال `--output json` بـ `--query` ثم التمرير إلى `base64 --decode`",
+        "بتشغيل `tail` على الملف",
+        "بفتح وحدة تحكم AWS",
+        "بإعادة نشر الدالة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«باستبدال `--output json` بـ `--query 'LogResult' --output text` — فهذا يوجّه سلسلة السجل مباشرة إلى `base64 --decode`»"
+    }
+  ]
+}

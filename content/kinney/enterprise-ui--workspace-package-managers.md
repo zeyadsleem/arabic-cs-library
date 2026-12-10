@@ -1,5 +1,5 @@
 ---
-title: "npm مقابل pnpm مقابل Bun: مديرو حزم مساحات العمل"
+title: "npm vs pnpm vs Bun: Workspace Package Managers (npm مقابل pnpm مقابل Bun: مديرو حزم مساحات العمل)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/workspace-package-managers"
 ---

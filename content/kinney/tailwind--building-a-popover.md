@@ -1,5 +1,5 @@
 ---
-title: "بناء نافذة منبثقة (Popover)"
+title: "Popover (بناء نافذة منبثقة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-popover"
 ---

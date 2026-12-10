@@ -1,5 +1,5 @@
 ---
-title: "إضافة Telegram بوصفها قناة"
+title: "Adding Telegram as a Channel (إضافة Telegram بوصفها قناة)"
 ---
 
 في البداية، سنذهب للعثور على [BotFather](https://t.me/BotFather) على Telegram، ثم سنستعمل الأمر `/newbot`.

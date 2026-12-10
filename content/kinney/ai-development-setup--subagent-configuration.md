@@ -1,5 +1,5 @@
 ---
-title: "تهيئة الوكلاء الفرعيين"
+title: "Configuring Subagents (تهيئة الوكلاء الفرعيين)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/subagent-configuration"
 ---

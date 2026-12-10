@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/api-and-ui-hybrid-tests",
+  "title": "اختبارات API والواجهة المدمجة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "auh-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى عرف الكاتب هذا النمط؟",
+      "options": [
+        "بعد أول سنتين من استخدام Playwright",
+        "في أول أسبوع",
+        "لم يعرفه بعد",
+        "من التوثيق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«هذا نمط لم أكن أعرفه في أول سنتين من استخدامي Playwright، وما زلت منزعجًا منه قليلًا.»"
+    },
+    {
+      "id": "auh-request",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تحصل عليه اختبارات Playwright إلى جانب `page`؟",
+      "options": [
+        "تجهيزة `request` وهي عميل HTTP كامل",
+        "متصفحًا ثانيًا",
+        "خادمًا محليًا",
+        "قاعدة بيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحصل اختبارات Playwright على [`request` fixture](https://playwright.dev/docs/api-testing) إلى جانب `page`. وهو **client (العميل)** HTTP كامل، له عنوان القاعدة وسياق المصادقة نفسيهما اللذين للمتصفح، ويمكنك استخدامه لتهيئة الحالة»"
+    }
+  ]
+}

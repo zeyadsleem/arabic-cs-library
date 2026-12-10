@@ -1,5 +1,5 @@
 ---
-title: "مقاربات تسجيل HAR"
+title: "Approaches to HAR Recording (مقاربات تسجيل HAR)"
 ---
 
 أنت تعرف أنك تريد HAR file. فقد عرض [الدرس السابق](https://stevekinney.com/courses/self-testing-ai-agents/recording-hars-for-network-isolation) الفكرة، والآن تحتاج فعلًا إلى تسجيل واحد. ثلاث طرق لفعل ذلك، لكل منها نقطة تلاؤم مختلفة، والاختيار يتلخّص في سؤال واحد: هل لديك أصلًا اختبار يمارس نداءات الشبكة التي تحتاج إلى التقاطها؟

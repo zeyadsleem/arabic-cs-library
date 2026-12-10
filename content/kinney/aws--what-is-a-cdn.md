@@ -1,5 +1,5 @@
 ---
-title: "ما تفعله شبكة توصيل المحتوى ولماذا تحتاج إليها"
+title: "What a CDN Does and Why You Need One (ما تفعله شبكة توصيل المحتوى ولماذا تحتاج إليها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/what-is-a-cdn"
 ---

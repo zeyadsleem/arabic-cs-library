@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/wire-visual-regression-into-the-dev-loop-solution"
 ---

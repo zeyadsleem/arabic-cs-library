@@ -1,5 +1,5 @@
 ---
-title: "إدارة الجلسات"
+title: "Session Management (إدارة الجلسات)"
 ---
 
 جلسات [Claude Code](https://code.claude.com/docs/en/overview) هي ذاكرة عمل زائد حالة الأدوات. عاملها كمفيدة لكن مؤقتة. فالمعرفة الدائمة بالمشروع تنتمي إلى ملفات مثل `CLAUDE.md` و`.claude/rules/*.md` والمهارات والاختبارات والسكربتات.

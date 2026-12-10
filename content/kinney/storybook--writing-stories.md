@@ -1,5 +1,5 @@
 ---
-title: "كيف تكتب قصة (Story)"
+title: "How to Write a Story (كيف تكتب قصة)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/writing-stories"
 ---

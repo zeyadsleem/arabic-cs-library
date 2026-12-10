@@ -1,5 +1,5 @@
 ---
-title: "Turborepo: مشغّل المهام المدرك للمخططات والتخزين المؤقت"
+title: "Turborepo (Turborepo: مشغّل المهام المدرك للمخططات والتخزين المؤقت)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/turborepo"
 ---

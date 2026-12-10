@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/grid-auto-fit-and-auto-fill-patterns",
+  "title": "أنماط auto-fit وauto-fill",
+  "version": 1,
+  "questions": [
+    {
+      "id": "gaf-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "فيمَ يتيح Tailwind تحكمًا دقيقًا؟",
+      "options": [
+        "تخطيطات grid",
+        "الألوان",
+        "الخطوط",
+        "الظلال"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتيح Tailwind CSS تحكمًا دقيقًا في تخطيطات **grid (الشبكة)**.»"
+    },
+    {
+      "id": "gaf-repeat",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي كلمتين مفتاحيتين تُستخدمان مع `repeat()` لقوائم مسارات ديناميكية؟",
+      "options": [
+        "`auto-fill` و`auto-fit`",
+        "`minmax` و`fit-content`",
+        "`span` و`start`",
+        "`fr` و`px`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تعرّف دالة `repeat()` في CSS Grid، مع الكلمتين المفتاحيتين `auto-fill` و`auto-fit`، قوائم **tracks (مسارات)** ديناميكية.»"
+    }
+  ]
+}

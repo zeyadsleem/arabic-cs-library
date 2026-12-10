@@ -1,5 +1,5 @@
 ---
-title: "كشف تسرّبات الذاكرة في تطبيقات React"
+title: "Memory Leak Detection in React Applications (كشف تسرّبات الذاكرة في تطبيقات React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/memory-leak-detection"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "حلول تحديات أدوات has-*"
+title: "Solutions for `has-*` Challenges (حلول تحديات أدوات has-*)"
 ---
 
 ## Challenge 1: Checkbox Container (التحدي 1: حاوية مربع الاختيار)

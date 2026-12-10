@@ -1,5 +1,5 @@
 ---
-title: "التمرين 2: التركيب وقت البناء"
+title: "Exercise 2: Build-Time Composition (التمرين 2: التركيب وقت البناء)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/build-time-composition-exercise"
 ---

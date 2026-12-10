@@ -1,5 +1,5 @@
 ---
-title: "Rspack وwebpack وVite: مقارنة أدوات التجميع"
+title: "Rspack, webpack, and Vite (Rspack وwebpack وVite: مقارنة أدوات التجميع)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/rspack-webpack-and-vite"
 ---

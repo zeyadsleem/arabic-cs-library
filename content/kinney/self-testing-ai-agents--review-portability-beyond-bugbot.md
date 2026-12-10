@@ -1,5 +1,5 @@
 ---
-title: "قابلية نقل المراجعة إلى ما هو أبعد من Bugbot"
+title: "Review Portability Beyond Bugbot (قابلية نقل المراجعة إلى ما هو أبعد من Bugbot)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/review-portability-beyond-bugbot"
 ---

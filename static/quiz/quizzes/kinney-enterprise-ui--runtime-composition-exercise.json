@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/runtime-composition-exercise",
+  "title": "تمرين 1: التركيب وقت التشغيل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "rtc-ports",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي منفذ يعمل المضيف وأي منفذ تعمل عليه الوحدة البعيدة؟",
+      "options": [
+        "المضيف على `3000` والبعيدة على `3001`",
+        "المضيف على `3001` والبعيدة على `3000`",
+        "كلاهما على `3000`",
+        "كلاهما على `5173`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فحمّل تطبيق **host (المضيف)** (المنفذ `3000`) لوحة التحليلات من وحدة بعيدة تُبنى وتُقدَّم بشكل منفصل (المنفذ `3001`)»"
+    },
+    {
+      "id": "rtc-net",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ترى في تبويب الشبكة؟",
+      "options": [
+        "`mf-manifest.json` وملفات الحزم قادمة من `localhost:3001`",
+        "لا طلبات شبكة",
+        "ملفات من `localhost:3000` فقط",
+        "طلبات إلى CDN"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وفي تبويب الشبكة، يمكنك رؤية `mf-manifest.json` وملفات الحزم قادمة من `localhost:3001`.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "العمل مع الطبقات"
+title: "Working with Layers (العمل مع الطبقات)"
 ---
 
 يتضمّن [Figma](https://figma.com/) ثلاث أدوات رئيسية تبدو متشابهة للوهلة الأولى: [**الإطارات**](https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma)، و[**المجموعات**](https://help.figma.com/hc/en-us/articles/360039832054-The-difference-between-frames-and-groups)، و[**الأقسام**](https://help.figma.com/hc/en-us/articles/9771500257687-Organize-your-canvas-with-sections). ولكل منها غرض فريد في التنظيم والتصميم داخل المنصّة. لنتعمّق في هذه الأدوات لفهم اختلافاتها وأفضل حالات استخدامها.

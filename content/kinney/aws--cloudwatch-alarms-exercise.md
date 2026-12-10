@@ -1,5 +1,5 @@
 ---
-title: "تمرين: إعداد إنذارات لدوال Lambda"
+title: "Exercise: Set Up Alarms for Your Lambda Functions (تمرين: إعداد إنذارات لدوال Lambda)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cloudwatch-alarms-exercise"
 ---

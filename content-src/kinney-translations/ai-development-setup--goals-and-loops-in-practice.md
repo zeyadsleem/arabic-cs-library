@@ -1,5 +1,5 @@
 ---
-title: "الأهداف والحلقات عمليًا (Goals and Loops in Practice)"
+title: "Goals and Loops in Practice (الأهداف والحلقات عمليًا)"
 ---
 
 شرح [الأهداف والحلقات](https://stevekinney.com/courses/ai-development-setup/goals-and-loops) كيف يعمل الأمران. وهذا الدرس عن استخدامهما دون أن تستيقظ على مفاجأة. فمعظم الضرر يأتي من حفنة من الإعدادات وعادات الطلب، فلنبدأ من هناك.

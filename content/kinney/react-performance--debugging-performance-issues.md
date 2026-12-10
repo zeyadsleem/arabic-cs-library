@@ -1,5 +1,5 @@
 ---
-title: "تصحيح مشكلات أداء React"
+title: "Debugging React Performance Issues (تصحيح مشكلات أداء React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/debugging-performance-issues"
 ---

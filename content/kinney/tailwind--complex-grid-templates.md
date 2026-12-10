@@ -1,5 +1,5 @@
 ---
-title: "قوالب Grid المعقّدة"
+title: "Complex Grid Templates (قوالب Grid المعقّدة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/complex-grid-templates"
 ---

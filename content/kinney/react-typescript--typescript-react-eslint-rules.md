@@ -1,5 +1,5 @@
 ---
-title: "قواعد ESLint"
+title: "ESLint Rules (قواعد ESLint)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-react-eslint-rules"
 ---

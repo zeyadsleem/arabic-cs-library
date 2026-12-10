@@ -1,5 +1,5 @@
 ---
-title: "تعديلات Claude Code (Claude Code Mods)"
+title: "Claude Code Mods (تعديلات Claude Code)"
 ---
 
 خُطّافات الإعدادات، أي [**hooks (الخُطّافات)**](https://stevekinney.com/courses/ai-development-setup/hooks)، سكربتات يشغّلها الإطار عند أحداث دورة الحياة، و[**skills (المهارات)**](https://stevekinney.com/courses/ai-development-setup/skills)، مجلدات تعليمات يحمّلها الوكيل عند الطلب، و**MCP servers (خوادم MCP)** (برامج تضيف أدوات عبر [Model Context Protocol](https://modelcontextprotocol.io/)) كلها تعمل من الخارج. يمكنها أن تتفاعل مع ما يفعله Claude Code أو أن تسلّمه نصًّا، لكنها لا تستطيع تغيير الواجهة أو التقدّم داخل طلب إلى النموذج.

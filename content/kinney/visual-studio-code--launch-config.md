@@ -1,5 +1,5 @@
 ---
-title: "ملف launch.json"
+title: "launch.json (ملف launch.json)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/launch-config"
 ---

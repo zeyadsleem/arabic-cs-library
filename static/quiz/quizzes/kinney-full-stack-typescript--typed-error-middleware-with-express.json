@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/typed-error-middleware-with-express",
+  "title": "وسيط أخطاء محدّد الأنواع مع Express",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tem-status",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما رمز الحالة في صنف `ValidationError`؟",
+      "options": [
+        "400",
+        "404",
+        "500",
+        "201"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«class ValidationError extends Error implements AppError {\n  statusCode = 400;»"
+    },
+    {
+      "id": "tem-notfound",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يرمي المعالج إن لم يجد المستخدم؟",
+      "options": [
+        "`NotFoundError`",
+        "`ValidationError`",
+        "استجابة 500",
+        "قيمة فارغة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«class NotFoundError extends Error implements AppError {\n  statusCode = 404;»"
+    }
+  ]
+}

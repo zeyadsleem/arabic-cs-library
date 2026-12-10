@@ -1,5 +1,5 @@
 ---
-title: "ComponentType والمكوّنات ذات الرتبة العليا وخصائص التصيير"
+title: "ComponentType, HOCs, and Render Props (ComponentType والمكوّنات ذات الرتبة العليا وخصائص التصيير)"
 ---
 
 > **أُعيد تنظيم المحتوى**

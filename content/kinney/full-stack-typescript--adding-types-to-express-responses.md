@@ -1,5 +1,5 @@
 ---
-title: "إضافة الأنواع إلى استجابات Express"
+title: "Adding Types to Express Responses (إضافة الأنواع إلى استجابات Express)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/adding-types-to-express-responses"
 ---

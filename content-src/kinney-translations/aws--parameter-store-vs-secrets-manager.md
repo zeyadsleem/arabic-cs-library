@@ -1,5 +1,5 @@
 ---
-title: "Parameter Store مقابل Secrets Manager"
+title: "Parameter Store vs. Secrets Manager (Parameter Store مقابل Secrets Manager)"
 ---
 
 لديك خدمتان في AWS يمكنهما تخزين الأسرار. هذه خدمة واحدة أكثر من اللازم لكل من يريد فقط معرفة أين يضع مفتاح API. يمنحك هذا الدرس إطار قرار واضحًا حتى تتوقّف عن التردّد وتبدأ البناء.

@@ -1,5 +1,5 @@
 ---
-title: "غوص عميق في الأنواع العامة (Generics) في TypeScript"
+title: "TypeScript Generics Deep Dive (غوص عميق في الأنواع العامة في TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-generics-deep-dive"
 ---

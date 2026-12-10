@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/favorite-vs-code-settings",
+  "title": "إعدادات Steve المفضّلة وإعدادات شائعة أخرى",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fvs-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يصف الكاتب نفسه؟",
+      "options": [
+        "شخصًا بسيطًا نسبيًا",
+        "شخصًا معقّدًا",
+        "مبتدئًا",
+        "خبيرًا في الإعدادات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنا شخص بسيط نسبيًا، لكن هذه بعض الإعدادات التي أتشبّث برأيي فيها»"
+    },
+    {
+      "id": "fvs-setting",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `workbench.editor.revealIfOpen`؟",
+      "options": [
+        "يفتح الملف المفتوح بدل تكرار تبويب جديد",
+        "يغلق التبويبات",
+        "يغيّر الخط",
+        "يعطّل البحث"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إعداد `workbench.editor.revealIfOpen` هو نسخة Visual Studio Code من عبارة: «مهلا، لديّ هذا الملف مفتوحًا بالفعل!».»"
+    }
+  ]
+}

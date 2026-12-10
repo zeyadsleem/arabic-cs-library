@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/migrating-javascript-to-typescript",
+  "title": "ترحيل تطبيق React من JavaScript إلى TypeScript",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mjt-not",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا ينبغي أن يكون الترحيل إلى TypeScript؟",
+      "options": [
+        "مجهودًا بطوليًا في العطلة الأسبوعية",
+        "عملًا تدريجيًا",
+        "ملفًا ملفًا",
+        "بلا توقف للتطوير"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا ينبغي أن يكون نقل تطبيقك في React من JavaScript إلى TypeScript مجهودًا بطوليًا في العطلة الأسبوعية يجعلك تسائل خياراتك في الحياة.»"
+    },
+    {
+      "id": "mjt-idea",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الفكرة الأساسية في الترحيل؟",
+      "options": [
+        "لا تحتاج إلى تحويل كل شيء دفعة واحدة ولا إلى إيقاف الميزات",
+        "تحويل كل شيء دفعة واحدة",
+        "إيقاف التطوير",
+        "إعادة كتابة كاملة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الفكرة الأساسية هنا أن TypeScript صُمِّم لهذا السيناريو بالضبط. لا تحتاج إلى تحويل كل شيء دفعة واحدة، ولا تحتاج قطعًا إلى إيقاف تطوير الميزات أثناء ذلك.»"
+    }
+  ]
+}

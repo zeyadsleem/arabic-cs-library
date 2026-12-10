@@ -1,5 +1,5 @@
 ---
-title: "ربط الطلبات والاستجابات"
+title: "Request and Response Mapping (ربط الطلبات والاستجابات)"
 ---
 
 لنفترض أن واجهة Scratch Lab الأمامية ترسل `POST /notes` عندما ينشئ أحدهم ملاحظة جديدة. المتصفح يفكّر بلغة HTTP، أما دالة Lambda لديك فلا. تقف API Gateway في المنتصف، فتحوّل طلب HTTP ذاك إلى كائن حدث JSON، وتسلّمه إلى Lambda، ثم تحوّل قيمة الإرجاع من Lambda مرة أخرى إلى استجابة HTTP في طريق الخروج. وفهم **mapping (طبقة الترجمة)** هذه هو الفرق بين بناء واجهة برمجية بثقة وبين التخمين في أسماء الحقول حتى يعمل شيء ما.
@@ -28,7 +28,7 @@ sequenceDiagram
     APIGateway-->>Browser: HTTP response
 ```
 
-## الحدث الوارد: `APIGatewayProxyEventV2`
+## The Incoming Event: `APIGatewayProxyEventV2` (الحدث الوارد: `APIGatewayProxyEventV2`)
 
 عندما تستخدم HTTP API بإصدار صيغة الحمولة 2.0 (وهو ما أعددته في [ربط API Gateway بـ Lambda](https://stevekinney.com/courses/aws/connecting-api-gateway-to-lambda))، يتلقّى معالجك كائن `APIGatewayProxyEventV2`. وهذا شكل حدث حقيقي لطلب `POST /items?category=books`:
 

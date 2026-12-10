@@ -1,5 +1,5 @@
 ---
-title: "المناطق المستضافة وأنواع السجلات"
+title: "Hosted Zones and Record Types (المناطق المستضافة وأنواع السجلات)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/hosted-zones-and-record-types"
 ---

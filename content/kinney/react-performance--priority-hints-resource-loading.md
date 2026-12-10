@@ -1,5 +1,5 @@
 ---
-title: "تلميحات الأولوية وتحميل الموارد"
+title: "Priority Hints & Resource Loading (تلميحات الأولوية وتحميل الموارد)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/priority-hints-resource-loading"
 ---

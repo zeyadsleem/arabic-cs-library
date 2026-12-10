@@ -1,5 +1,5 @@
 ---
-title: "مجموعات السجلات وتدفقاتها والتسجيل المهيكل"
+title: "Log Groups, Log Streams, and Structured Logging (مجموعات السجلات وتدفقاتها والتسجيل المهيكل)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cloudwatch-log-groups-and-structured-logging"
 ---

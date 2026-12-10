@@ -1,5 +1,5 @@
 ---
-title: "استنتاج الأنواع"
+title: "Type Inference (استنتاج الأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-type-inference-mastery"
 ---

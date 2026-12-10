@@ -1,5 +1,5 @@
 ---
-title: "العلامات الحارسة (Sentinels)"
+title: "Sentinels (العلامات الحارسة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/sentinels"
 ---

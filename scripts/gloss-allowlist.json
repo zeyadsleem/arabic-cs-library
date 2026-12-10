@@ -394,5 +394,29 @@
     "page": "content/mooc/part-9--6-more-examples-with-classes.md",
     "term": "2 +",
     "reason": "Arithmetic fragment in bold inside an example, not a term gloss."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/enterprise-ui--dependency-management.md",
+    "term": "repository",
+    "reason": "The page names the place a package is published as a repository; the source talks about monorepo packages and never uses the word, so the gloss is the page's own wording."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/enterprise-ui--husky-and-lint-staged.md",
+    "term": "repository",
+    "reason": "The page calls the Git working tree a repository; the source discusses hooks and monorepo packages without ever naming a repository."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/figma--dev-mode.md",
+    "term": "design specs",
+    "reason": "The page labels the hand-off artefacts design specs; the source describes \"detailed information about the design, such as measurements, color codes, font properties\" and never uses the term."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/testing--how-tests-work.md",
+    "term": "expectation library",
+    "reason": "The page glosses the term the source intends, but the source misspells it as \"expectation libary\", so the string is genuinely absent and the page is right."
   }
 ]

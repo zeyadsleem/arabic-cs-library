@@ -1,5 +1,5 @@
 ---
-title: "الحركات المدمجة"
+title: "Built-In Animations (الحركات المدمجة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/built-in-animations"
 ---

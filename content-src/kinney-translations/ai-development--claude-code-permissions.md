@@ -1,5 +1,5 @@
 ---
-title: "نظام صلاحيات Claude Code"
+title: "Claude Code's Permission System (نظام صلاحيات Claude Code)"
 ---
 
 تحدّد [صلاحيات Claude Code](https://code.claude.com/docs/en/permissions) ما يستطيع الوكيل فعله دون سؤال. وهي من أهم أجزاء أي تهيئة آمنة.

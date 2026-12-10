@@ -1,5 +1,5 @@
 ---
-title: "تثبيت Hugging Face"
+title: "Installing Hugging Face (تثبيت Hugging Face)"
 ---
 
 > **على الأرجح لن تحتاج إلى القيام بذلك.**

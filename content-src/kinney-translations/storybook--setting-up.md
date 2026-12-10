@@ -1,5 +1,5 @@
 ---
-title: "إعداد Storybook"
+title: "Setting Up Storybook (إعداد Storybook)"
 ---
 
 يتولّى Storybook معظم إعداداته بنفسه. داخل مشروع قائم، ما عليك إلا تشغيل الأمر التالي.

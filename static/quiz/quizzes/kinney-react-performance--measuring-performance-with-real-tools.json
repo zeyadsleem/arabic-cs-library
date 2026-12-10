@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-performance/measuring-performance-with-real-tools",
+  "title": "قياس الأداء",
+  "version": 1,
+  "questions": [
+    {
+      "id": "meas-none",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يكون تحسين الأداء بلا قياس؟",
+      "options": [
+        "أمنيات مع خطوات إضافية",
+        "تحسينًا مضمونًا",
+        "أسرع دائمًا",
+        "بلا قيمة على الإطلاق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تحسين الأداء بلا **measurement (قياس)** ليس إلا أمنيات مع خطوات إضافية.»"
+    },
+    {
+      "id": "meas-tools",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأدوات التي تتيح تحديد موضع استهلاك الوقت؟",
+      "options": [
+        "Profiler في React DevTools وتبويب Performance في Chrome ومخططات اللهب",
+        "console.log فقط",
+        "Git blame",
+        "Lighthouse وحده"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فبين أداة **Profiler** في React DevTools وتبويب **Performance** في Chrome وأدوات **flamegraph (مخططات اللهب)** الحديثة، يمكنك تحديد الموضع الذي يستهلك فيه تطبيقك الوقت بدقة — والأهم من ذلك، الموضع الذي يهدره فيه.»"
+    }
+  ]
+}

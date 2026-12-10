@@ -1,5 +1,5 @@
 ---
-title: "ملف launch.json"
+title: "launch.json (ملف launch.json)"
 ---
 
 > **هل أستخدم `tasks.json` أم `launch.json` أثناء التطوير؟**

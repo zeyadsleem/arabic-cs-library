@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/cursor-cli",
+  "title": "واجهة سطر أوامر Cursor",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cli-agent",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأمر الذي تستخدمه واجهة سطر أوامر Cursor؟",
+      "options": [
+        "`agent`",
+        "`cursor-cli`",
+        "`cc`",
+        "`curs`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تستخدم [واجهة سطر أوامر Cursor](https://cursor.com/docs/cli/overview) الأمر `agent`.»"
+    },
+    {
+      "id": "cli-cloud",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُسلّم العمل إلى السحابة من الواجهة؟",
+      "options": [
+        "بسبق طلب الوكيل بـ `&`",
+        "بكتابة `--cloud`",
+        "بفتح المحرّر",
+        "بحذف الفرع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وتستطيع استئناف الجلسات، ومتابعة أحدث جلسة، وتسليم العمل إلى السحابة عندما تسبق طلب الوكيل بـ `&`:»"
+    }
+  ]
+}

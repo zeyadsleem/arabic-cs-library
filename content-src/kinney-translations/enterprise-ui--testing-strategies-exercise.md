@@ -1,5 +1,5 @@
 ---
-title: "التمرين 8: استراتيجيات الاختبار"
+title: "Exercise 8: Testing Strategies (التمرين 8: استراتيجيات الاختبار)"
 ---
 
 ## What you're doing (ما الذي تفعله)

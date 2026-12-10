@@ -1,5 +1,5 @@
 ---
-title: "تمرين: نشر موقع ثابت من طرف إلى طرف"
+title: "Exercise: End-to-End Static Site Deployment (تمرين: نشر موقع ثابت من طرف إلى طرف)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/static-site-deployment-exercise"
 ---

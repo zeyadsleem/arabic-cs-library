@@ -1,5 +1,5 @@
 ---
-title: "نظام صلاحيات Claude Code"
+title: "Claude Code's Permission System (نظام صلاحيات Claude Code)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-permissions"
 ---

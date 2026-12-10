@@ -1,5 +1,5 @@
 ---
-title: "بدائل اختبار اللقطات (Snapshot Test Alternatives)"
+title: "Snapshot Test Alternatives (بدائل اختبار اللقطات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/snapshot-test-alternatives"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "نمطجة أحداث DOM وأحداث React"
+title: "Typing DOM and React Events (نمطجة أحداث DOM وأحداث React)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typing-dom-and-react-events"
 ---
@@ -761,7 +761,7 @@ function Modal({ isOpen, onClose, children }: ModalProps) {
 
 ## Diagnosing common issues (تشخيص المشكلات الشائعة)
 
-### «الخاصية غير موجودة على النوع EventTarget»
+### “Property does not exist on type ‘EventTarget’” («الخاصية غير موجودة على النوع EventTarget»)
 
 ```typescript
 // ❌ This will cause TypeScript errors

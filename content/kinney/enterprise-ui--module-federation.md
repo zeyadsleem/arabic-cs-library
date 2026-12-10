@@ -1,5 +1,5 @@
 ---
-title: "اتحاد الوحدات (Module Federation)"
+title: "Module Federation (اتحاد الوحدات)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/module-federation"
 ---

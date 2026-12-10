@@ -1,5 +1,5 @@
 ---
-title: "الفرضية"
+title: "The Hypothesis (الفرضية)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/the-hypothesis"
 ---

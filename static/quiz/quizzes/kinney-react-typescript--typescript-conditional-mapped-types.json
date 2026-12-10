@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/typescript-conditional-mapped-types",
+  "title": "الأنواع الشرطية (Conditional) والمنسوخة (Mapped)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tcm-like",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُشبَّه الأنواع الشرطية والمنسوخة؟",
+      "options": [
+        "بتدفق التحكم والحلقات في لغة برمجة",
+        "بالمتغيّرات",
+        "بالدوال",
+        "بالوحدات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إذا كان نظام أنواع TypeScript لغة برمجة، فإن الأنواع الشرطية والمنسوخة هي تدفق التحكم (control flow) والحلقات (loops) فيها.»"
+    },
+    {
+      "id": "tcm-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي نوع يوضّح نمط الاستجابة في الشيفرة؟",
+      "options": [
+        "`ApiResponse<T, E = Error>`",
+        "`Promise<T>`",
+        "`Record<K, V>`",
+        "`Partial<T>`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«type ApiResponse»"
+    }
+  ]
+}

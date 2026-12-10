@@ -1,5 +1,5 @@
 ---
-title: "فصل الإجراءات عن الحالة: سياقان"
+title: "Separating Actions from State: Two Contexts (فصل الإجراءات عن الحالة: سياقان)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/separating-actions-from-state-two-contexts"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/building-a-card-list",
+  "title": "بناء قائمة بطاقات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bcl-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما حالة البطاقات الثلاث في البداية؟",
+      "options": [
+        "مكدّسة رأسيًا وبلا تنسيق وتتداخل معًا",
+        "منسّقة جيدًا",
+        "أفقية",
+        "مخفية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لدينا ثلاث بطاقات إشعارات مكدّسة رأسيًا، لكنها بلا أي تنسيق وتتداخل معًا.»"
+    },
+    {
+      "id": "bcl-first",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول خطوة؟",
+      "options": [
+        "تطبيق تنسيق بطاقة احترافي من درس البطاقة",
+        "إضافة شبكة",
+        "تغيير الألوان",
+        "حذف البطاقات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أولًا، لنطبّق تنسيق بطاقة احترافيًا باستخدام الأنماط من [درس البطاقة](https://stevekinney.com/courses/tailwind/building-a-card) لإرساء أساس سليم.»"
+    }
+  ]
+}

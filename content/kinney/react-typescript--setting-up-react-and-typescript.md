@@ -1,5 +1,5 @@
 ---
-title: "تهيئة React و TypeScript"
+title: "Setting Up React and TypeScript (تهيئة React و TypeScript)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/setting-up-react-and-typescript"
 ---

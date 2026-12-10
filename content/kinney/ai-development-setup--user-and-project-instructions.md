@@ -1,5 +1,5 @@
 ---
-title: "تعليمات المستخدم والمشروع"
+title: "User and Project Instructions (تعليمات المستخدم والمشروع)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/user-and-project-instructions"
 ---

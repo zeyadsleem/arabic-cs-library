@@ -1,5 +1,5 @@
 ---
-title: "أشجار العمل (Worktrees)"
+title: "Worktrees (أشجار العمل)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/worktrees"
 ---

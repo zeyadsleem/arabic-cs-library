@@ -1,5 +1,5 @@
 ---
-title: "مسابر وقت التشغيل داخل حلقة التطوير"
+title: "Runtime Probes in the Development Loop (مسابر وقت التشغيل داخل حلقة التطوير)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/runtime-probes-in-the-development-loop"
 ---

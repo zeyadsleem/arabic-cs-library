@@ -1,5 +1,5 @@
 ---
-title: "التحقق من واجهتك (API) باستخدام OpenAPI"
+title: "Validating Your API with OpenAPI (التحقق من واجهتك باستخدام OpenAPI)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/validating-your-api-openapi"
 ---

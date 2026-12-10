@@ -1,5 +1,5 @@
 ---
-title: "أنماط النشر والإطلاق"
+title: "Deployment and Release Patterns (أنماط النشر والإطلاق)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/deployment-and-release-patterns"
 ---

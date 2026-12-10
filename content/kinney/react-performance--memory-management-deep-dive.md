@@ -1,5 +1,5 @@
 ---
-title: "إدارة الذاكرة بعمق"
+title: "Memory Management Deep Dive (إدارة الذاكرة بعمق)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/memory-management-deep-dive"
 ---

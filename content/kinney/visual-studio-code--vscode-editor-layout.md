@@ -1,5 +1,5 @@
 ---
-title: "تنسيق المحرّر (Editor Layout)"
+title: "Editor Layout (تنسيق المحرّر)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-editor-layout"
 ---

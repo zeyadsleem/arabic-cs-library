@@ -1,5 +1,5 @@
 ---
-title: "بناء قائمة بطاقات"
+title: "Building a Card List (بناء قائمة بطاقات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-card-list"
 ---

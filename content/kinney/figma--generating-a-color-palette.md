@@ -1,5 +1,5 @@
 ---
-title: "توليد لوحة ألوان"
+title: "Generating a Color Palette (توليد لوحة ألوان)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/generating-a-color-palette"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "التكامل مع Mock Service Worker"
+title: "Integration with Mock Service Worker (التكامل مع Mock Service Worker)"
 ---
 
 يمكنك أن تجعل قصصك تجلب بيانات من API باستخدام [المحمّلات](https://stevekinney.com/courses/storybook/loaders)، لكنك على الأرجح لا تريد أن تتحمّل عناء تشغيل خادم محلي لمجرد عرض مكتبة مكوّناتك. وأيضًا على الأرجح لا تريد أن تتحمّل اعتماد API خارجي قد يسقط فيكسر Storybook لديك.

@@ -1,5 +1,5 @@
 ---
-title: "الواجهات الأمامية الدقيقة وقت البناء"
+title: "Build-Time Microfrontends (الواجهات الأمامية الدقيقة وقت البناء)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/build-time-microfrontends"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/react-typescript/forms-events-and-number-inputs",
+  "title": "النماذج والأحداث وحقول الأرقام",
+  "version": 1,
+  "questions": [
+    {
+      "id": "fen-traps",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المزالق الكلاسيكية في نماذج React مع TypeScript؟",
+      "options": [
+        "أنواع أحداث لا معنى لها وحقل رقمي يعيد نصًا ومعالِجات مكرّرة",
+        "نقص الأدوات",
+        "عدم دعم النماذج",
+        "بطء الشبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لكنك تصطدم بالمزالق الكلاسيكية: أنواع أحداث لا معنى لها، و`<input type=\"number\">` الذي يعيد سلاسل نصية على أي حال، ومعالِجات نماذج تحتاج إلى نفس الشيفرة المتكرّرة في كل مكان.»"
+    },
+    {
+      "id": "fen-number",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعيد `<input type=\"number\">` على أي حال؟",
+      "options": [
+        "سلاسل نصية",
+        "أرقامًا",
+        "قيمًا منطقية",
+        "كائنات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«و`<input type=\"number\">` الذي يعيد سلاسل نصية على أي حال»"
+    }
+  ]
+}

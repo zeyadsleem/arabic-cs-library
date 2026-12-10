@@ -1,5 +1,5 @@
 ---
-title: "التنسيق (Styling) باستخدام Csstype ووحدات CSS (CSS Modules)"
+title: "Styling Csstype And Css Modules (التنسيق باستخدام Csstype ووحدات CSS)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/styling-csstype-and-css-modules"
 ---
@@ -43,7 +43,7 @@ const color: Property.Color = '#3b82f6';
 
 هذا بالفعل أدق من استخدام `string` في كل مكان، لكن القوة الحقيقية تأتي عند بناء مكوّنات قابلة لإعادة الاستخدام.
 
-## Typing inline styles correctly (كتابة Anماط Inline (Inline Styles) بشكل صحيح)
+## Typing inline styles correctly (كتابة أنماط Inline (Inline Styles) بشكل صحيح)
 
 `CSSProperties` في React مبني على `csstype`، لكن يمكنك توسيعه لحالات استخدام أكثر تحديدًا:
 

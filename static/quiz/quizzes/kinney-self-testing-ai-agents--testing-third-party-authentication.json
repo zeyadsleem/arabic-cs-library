@@ -1,0 +1,39 @@
+{
+  "id": "kinney/self-testing-ai-agents/testing-third-party-authentication",
+  "title": "اختبار المصادقة عبر طرف ثالث",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tta-hard",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أصعب خلل مصادقة يمكن شرحه للفريق؟",
+      "options": [
+        "أن كل طلب سحب ينتظر شاشة تسجيل الدخول في Google",
+        "أن الأنواع تنكسر",
+        "أن الاختبارات بطيئة",
+        "أن البيانات تتغيّر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أصعب خلل **authentication (المصادقة)** يمكن أن تشرحه لفريق هو هذا: *«لا، لن نجعل كل طلب سحب ينتظر شاشة تسجيل الدخول في Google.»»"
+    },
+    {
+      "id": "tta-own",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا لا تملك تجاه Google؟",
+      "options": [
+        "DOM ولا حدود معدّل الطلبات ولا شاشة التحدّي",
+        "الشيفرة",
+        "الأنواع",
+        "المتصفح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أنت لا تملك DOM الخاص بـGoogle. ولا تتحكّم بحدود معدّل طلباته، ولا بكشفه للبوتات، ولا بشاشة تحدٍّ إضافية»"
+    }
+  ]
+}

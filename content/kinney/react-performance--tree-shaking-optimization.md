@@ -1,5 +1,5 @@
 ---
-title: "تحسين اهتزاز الشجرة"
+title: "Tree Shaking Optimization (تحسين اهتزاز الشجرة)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/tree-shaking-optimization"
 ---

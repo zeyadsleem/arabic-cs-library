@@ -1,5 +1,5 @@
 ---
-title: "بعض اختصارات لوحة المفاتيح"
+title: "Some Keyboard Shortcuts (بعض اختصارات لوحة المفاتيح)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-keyboard-shortcuts"
 ---

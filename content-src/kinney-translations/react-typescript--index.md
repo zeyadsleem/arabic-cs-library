@@ -1,5 +1,5 @@
 ---
-title: "React مع TypeScript"
+title: "React with TypeScript (React مع TypeScript)"
 ---
 
 هذه هي ملاحظات ورشة [React && TypeScript](https://frontendmasters.com/workshops/react-typescript-v3/?utm_source=kinney&utm_medium=social&code=kinney) التي أقدّمها لـ [Frontend Masters](https://frontendmasters.com/?utm_source=kinney&utm_medium=social&code=kinney).

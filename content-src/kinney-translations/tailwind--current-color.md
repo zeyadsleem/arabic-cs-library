@@ -1,5 +1,5 @@
 ---
-title: "لون currentColor"
+title: "currentColor (لون currentColor)"
 ---
 
 `currentColor` كلمة مفتاحية في CSS تعني ببساطة «استخدم لون نص العنصر». ويوفّر Tailwind أدوات لتطبيق هذا التلوين التكيفي على خصائص متعددة.

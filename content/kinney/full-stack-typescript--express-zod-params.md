@@ -1,5 +1,5 @@
 ---
-title: "إضافة مخططات Zod إلى معاملات المسار"
+title: "Adding Zod Schemas to Path Parameters (إضافة مخططات Zod إلى معاملات المسار)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/express-zod-params"
 ---

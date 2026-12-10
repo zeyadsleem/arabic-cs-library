@@ -1,5 +1,5 @@
 ---
-title: "إنشاء HTTP API"
+title: "Creating an HTTP API (إنشاء HTTP API)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/creating-an-http-api"
 ---

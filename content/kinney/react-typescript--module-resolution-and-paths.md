@@ -1,5 +1,5 @@
 ---
-title: "حلّ الوحدات ومساراتها"
+title: "Module Resolution and Paths (حلّ الوحدات ومساراتها)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/module-resolution-and-paths"
 ---

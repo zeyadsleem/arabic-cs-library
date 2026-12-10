@@ -1,5 +1,5 @@
 ---
-title: "الحل: إعادة هيكلة تجهيزات Shelf"
+title: "Solution: Refactor Shelf's Fixtures (الحل: إعادة هيكلة تجهيزات Shelf)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/refactor-shelf-fixtures-solution"
 ---

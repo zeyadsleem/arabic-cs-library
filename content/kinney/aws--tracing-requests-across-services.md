@@ -1,5 +1,5 @@
 ---
-title: "تتبّع الطلبات عبر الخدمات"
+title: "Tracing Requests Across Services (تتبّع الطلبات عبر الخدمات)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/tracing-requests-across-services"
 ---

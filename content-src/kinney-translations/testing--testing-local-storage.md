@@ -1,5 +1,5 @@
 ---
-title: "اختبار التخزين المحلي"
+title: "Testing Local Storage (اختبار التخزين المحلي)"
 ---
 
 لنفترض أن لدينا شيفرة تلمس `localStorage`. عادةً تعمل اختباراتنا في Node، لكن `localStorage` ليست في Node. صحيح أننا *نستطيع* استخدام [**mocks (البدائل المُحاكاة)**](https://stevekinney.com/courses/testing/mocks) أو [**stubs (البدائل)**](https://stevekinney.com/courses/testing/stubs)، لكن يمكننا أيضًا أن نحاكي بيئة المتصفح فحسب.

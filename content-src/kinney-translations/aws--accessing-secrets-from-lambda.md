@@ -1,5 +1,5 @@
 ---
-title: "الوصول إلى الأسرار من Lambda"
+title: "Accessing Secrets from Lambda (الوصول إلى الأسرار من Lambda)"
 ---
 
 أنت تعرف كيف تخزّن الأسرار في Parameter Store وSecrets Manager. الآن تحتاج إلى قراءتها من دالة Lambda. النمط واضح: نفّذ استدعاءً عبر SDK أثناء التهيئة، وخزّن النتيجة في متغيّر على مستوى الوحدة، وأعد استخدامها عبر الاستدعاءات. هذا هو نمط التهيئة نفسه الذي استخدمته لمتغيّرات البيئة في [متغيّرات بيئة Lambda](https://stevekinney.com/courses/aws/lambda-environment-variables) — والفرق أن القيمة تأتي من استدعاء واجهة برمجية بدلًا من `process.env`.

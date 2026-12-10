@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/building-a-button",
+  "title": "بناء زر",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tbb-rounded",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `rounded-md`؟",
+      "options": [
+        "يمنح الزر زوايا ناعمة مستديرة",
+        "يضيف ظلًا",
+        "يغيّر اللون",
+        "يزيد الحشو"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكنك رؤية جميع الخيارات المختلفة [هنا](https://tailwindcss.com/docs/border-radius). يمنح `rounded-md` الزرَ زوايا ناعمة مستديرة.»"
+    },
+    {
+      "id": "tbb-shadow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي أداة يُضاف ظل خفيف؟",
+      "options": [
+        "`shadow-xs`",
+        "`shadow-lg`",
+        "`border`",
+        "`ring`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكننا أيضًا إضافة ظل خفيف إلى الزر بسهولة باستخدام `shadow-xs`.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "أنواع المكوّنات ذات الرتبة العليا"
+title: "Higher Order Components Typing (أنواع المكوّنات ذات الرتبة العليا)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/higher-order-components-typing"
 ---

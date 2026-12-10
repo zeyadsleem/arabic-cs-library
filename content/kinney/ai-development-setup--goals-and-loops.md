@@ -1,5 +1,5 @@
 ---
-title: "الأهداف والحلقات (Goals and Loops)"
+title: "Goals and Loops (الأهداف والحلقات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/goals-and-loops"
 ---

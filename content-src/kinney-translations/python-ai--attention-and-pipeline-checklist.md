@@ -1,5 +1,5 @@
 ---
-title: "قوائم تحقّق سريعة — خطوط المعالجة والانتباه والتوليد"
+title: "Quick Checklists — Pipelines, Attention, Generation (قوائم تحقّق سريعة — خطوط المعالجة والانتباه والتوليد)"
 ---
 
 ## Pipeline setup checklist (قائمة تحقّق إعداد خط المعالجة)

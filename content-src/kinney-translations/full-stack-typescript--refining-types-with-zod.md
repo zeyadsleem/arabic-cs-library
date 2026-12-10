@@ -1,5 +1,5 @@
 ---
-title: "تحسين الأنواع مع Zod"
+title: "Refining Types with Zod (تحسين الأنواع مع Zod)"
 ---
 
 يأتي Zod مزوّدًا بمجموعة سخية من تعريفات **schemas (المخططات)** الأولية والمركّبة جاهزةً. فإذا كان «نوعك المخصّص» يمكن التعبير عنه ككائن أو اتحاد Zod مباشر، فاستخدم أحدها كما رأينا في [المقدّمة سابقًا](https://stevekinney.com/courses/full-stack-typescript/introduction-to-zod).

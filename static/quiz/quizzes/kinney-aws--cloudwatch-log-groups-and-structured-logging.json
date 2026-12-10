@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/cloudwatch-log-groups-and-structured-logging",
+  "title": "مجموعات السجلات وتدفقاتها والتسجيل المهيكل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "logs-epoch",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتوقع المعاملان `--start-time` و`--end-time`؟",
+      "options": [
+        "طوابع زمنية بنظام epoch بالثواني",
+        "تواريخ ISO 8601",
+        "نصوص حرّة",
+        "ميلي ثانية فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يتوقع المعاملان `--start-time` و`--end-time` طوابع زمنية بنظام epoch (الثواني منذ 1 يناير 1970).»"
+    },
+    {
+      "id": "logs-mac",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تحصل على «قبل ساعة» كطابع زمني على macOS؟",
+      "options": [
+        "بـ `date -v-1H +%s`",
+        "بـ `date -d '1 hour ago' +%s`",
+        "بـ `date +%s`",
+        "بـ `uptime`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«على macOS، يعطيك `date -v-1H +%s` «قبل ساعة» كطابع زمني بنظام epoch.»"
+    }
+  ]
+}

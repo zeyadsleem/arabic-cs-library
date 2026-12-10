@@ -1,5 +1,5 @@
 ---
-title: "الإشارة إلى الملفات"
+title: "Referencing Files (الإشارة إلى الملفات)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/referencing-files-in-claude-code"
 ---

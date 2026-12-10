@@ -1,5 +1,5 @@
 ---
-title: "محاذاة العناصر المفردة"
+title: "Aligning Individual Items (محاذاة العناصر المفردة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/flexbox-aligning-individual-items"
 ---

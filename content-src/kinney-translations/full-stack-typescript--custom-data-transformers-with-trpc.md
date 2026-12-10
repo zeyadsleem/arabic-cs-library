@@ -1,5 +1,5 @@
 ---
-title: "مُحوّلات البيانات المخصّصة (Custom Data Transformers) في tRPC"
+title: "Custom Data Transformers with tRPC (مُحوّلات البيانات المخصّصة في tRPC)"
 ---
 
 ### Custom data transformers (مُحوّلات البيانات المخصّصة)

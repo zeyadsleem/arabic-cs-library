@@ -1,5 +1,5 @@
 ---
-title: "المكوّنات متعددة الأشكال وخاصية as"
+title: "Polymorphic Components and as Prop (المكوّنات متعددة الأشكال وخاصية as)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/polymorphic-components-and-as-prop"
 ---

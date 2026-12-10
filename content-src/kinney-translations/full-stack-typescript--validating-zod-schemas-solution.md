@@ -1,5 +1,5 @@
 ---
-title: "التحقق من مخططات Zod (الحلول)"
+title: "Validating Zod Schemas (Solutions) [التحقق من مخططات Zod (الحلول)]"
 ---
 
 في ما يلي حلول التمارين الموجودة [هنا](https://stevekinney.com/courses/full-stack-typescript/validating-zod-schema-exercises).

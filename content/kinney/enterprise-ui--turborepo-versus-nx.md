@@ -1,5 +1,5 @@
 ---
-title: "Turborepo مقابل Nx وBazel وLerna وأمثالها"
+title: "Turborepo versus Nx, Bazel, Lerna, and Friends (Turborepo مقابل Nx وBazel وLerna وأمثالها)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/turborepo-versus-nx"
 ---

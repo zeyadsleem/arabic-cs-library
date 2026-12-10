@@ -1,5 +1,5 @@
 ---
-title: "بناء نافذة منبثقة"
+title: "Modal (بناء نافذة منبثقة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-a-modal"
 ---

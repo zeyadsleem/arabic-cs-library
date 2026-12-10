@@ -1,5 +1,5 @@
 ---
-title: "متغيّرات Tailwind المكتوبة (Typed) باستخدام CVA"
+title: "Tailwind Cva Typed Variants (متغيّرات Tailwind المكتوبة باستخدام CVA)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/tailwind-cva-typed-variants"
 ---

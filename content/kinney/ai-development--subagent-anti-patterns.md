@@ -1,5 +1,5 @@
 ---
-title: "أنماط مضادّة للوكلاء الفرعيين"
+title: "Subagent Anti-Patterns (أنماط مضادّة للوكلاء الفرعيين)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/subagent-anti-patterns"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تمرين: تهيئة DNS لموقعك"
+title: "Exercise: Configure DNS for Your Site (تمرين: تهيئة DNS لموقعك)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/route-53-dns-exercise"
 ---

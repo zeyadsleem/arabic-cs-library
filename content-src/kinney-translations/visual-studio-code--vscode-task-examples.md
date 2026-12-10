@@ -1,5 +1,5 @@
 ---
-title: "المهام: أمثلة"
+title: "Tasks: Examples (المهام: أمثلة)"
 ---
 
 ## Tasks for a Vite Project (مهام لمشروع Vite)

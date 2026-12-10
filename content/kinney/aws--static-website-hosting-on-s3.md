@@ -1,5 +1,5 @@
 ---
-title: "استضافة موقع ثابت على S3"
+title: "Static Website Hosting on S3 (استضافة موقع ثابت على S3)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/static-website-hosting-on-s3"
 ---

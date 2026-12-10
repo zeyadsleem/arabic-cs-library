@@ -1,5 +1,5 @@
 ---
-title: "Jev: نموذج القرارات السريع"
+title: "Jev (Jev: نموذج القرارات السريع)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/jev"
 ---

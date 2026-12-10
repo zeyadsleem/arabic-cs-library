@@ -1,5 +1,5 @@
 ---
-title: "Claude Code و Codex معًا (Claude Code and Codex, Together)"
+title: "Claude Code and Codex, Together (Claude Code و Codex معًا)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/claude-code-and-codex-together"
 ---

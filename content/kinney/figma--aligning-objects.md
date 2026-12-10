@@ -1,5 +1,5 @@
 ---
-title: "محاذاة الكائنات"
+title: "Aligning Objects (محاذاة الكائنات)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/aligning-objects"
 ---

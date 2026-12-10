@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/monorepo-setup-exercise",
+  "title": "التمرين 4: إعداد المستودع الأحادي",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mre-pkgs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم حزمة في مساحة العمل وما هي؟",
+      "options": [
+        "أربع حزم: `analytics` و`users` و`ui` و`shared` وتطبيق لوحة معلومات",
+        "ثلاث حزم بلا تطبيق",
+        "حزمتان",
+        "خمس حزم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تضم **workspace (مساحة العمل)** أربع حزم (`analytics` و`users` و`ui` و`shared`) وتطبيق لوحة معلومات، لكن لا يوجد تنسيق للبناء.»"
+    },
+    {
+      "id": "mre-rec",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل علم `--recursive` في pnpm بلا تخزين مؤقت؟",
+      "options": [
+        "يشغّل سكربت `build` في كل حزمة لديها واحد",
+        "يبني الحزم بالترتيب الصحيح",
+        "يخزّن المخرجات",
+        "يحلّ الاعتمادات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فعلم `--recursive` في pnpm بلا تخزين مؤقت — إنه يشغّل سكربت `build` في كل حزمة لديها واحد فقط.»"
+    }
+  ]
+}

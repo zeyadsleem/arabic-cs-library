@@ -1,5 +1,5 @@
 ---
-title: "الاختبار داخل المصدر (In-Source Testing)"
+title: "In-Source Testing (الاختبار داخل المصدر)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/in-source-testing"
 ---

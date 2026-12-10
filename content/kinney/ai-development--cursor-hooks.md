@@ -1,5 +1,5 @@
 ---
-title: "خطّافات Cursor"
+title: "Cursor Hooks (خطّافات Cursor)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cursor-hooks"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "مراقبة الأداء في الإنتاج"
+title: "Production Performance Monitoring (مراقبة الأداء في الإنتاج)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/production-performance-monitoring"
 ---

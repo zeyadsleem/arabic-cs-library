@@ -1,5 +1,5 @@
 ---
-title: "تثبيت userEvent"
+title: "Install userEvent (تثبيت userEvent)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/accident-counter-with-user-event"
 ---

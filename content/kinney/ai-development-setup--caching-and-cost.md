@@ -1,5 +1,5 @@
 ---
-title: "التخزين المؤقت للطلبات والكلفة (Prompt Caching and Cost)"
+title: "Prompt Caching and Cost (التخزين المؤقت للطلبات والكلفة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/caching-and-cost"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الحدود والأُطُر الخارجية والحلقات"
+title: "Borders, Outlines, and Rings (الحدود والأُطُر الخارجية والحلقات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/border-outline-ring"
 ---

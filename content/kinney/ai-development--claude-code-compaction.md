@@ -1,5 +1,5 @@
 ---
-title: "الضغط (Compaction)"
+title: "Compacting [الضغط (Compaction)]"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-compaction"
 ---

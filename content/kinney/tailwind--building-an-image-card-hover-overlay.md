@@ -1,5 +1,5 @@
 ---
-title: "بناء بطاقة صورة مع طبقة تغطية"
+title: "Building an Image Card with an Overlay (بناء بطاقة صورة مع طبقة تغطية)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-overlay"
 ---

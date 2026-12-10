@@ -1,5 +1,5 @@
 ---
-title: "بناء لعبة Tic Tac Toe باستخدام Vitest"
+title: "Building Tic Tac Toe with Vitest (بناء لعبة Tic Tac Toe باستخدام Vitest)"
 ---
 
 ## Building a Tic Tac Toe Game Using Test-Driven Development with Vitest (بناء لعبة Tic Tac Toe باستخدام التطوير المدفوع بالاختبارات مع Vitest)

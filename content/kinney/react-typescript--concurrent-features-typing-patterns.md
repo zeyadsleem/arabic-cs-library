@@ -1,5 +1,5 @@
 ---
-title: "أنماط تحديد الأنواع للخصائص التزامنية"
+title: "Concurrent Features Typing Patterns (أنماط تحديد الأنواع للخصائص التزامنية)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/concurrent-features-typing-patterns"
 ---

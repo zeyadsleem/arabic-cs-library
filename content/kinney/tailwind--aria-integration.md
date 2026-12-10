@@ -1,5 +1,5 @@
 ---
-title: "تكامل ARIA"
+title: "ARIA Integration (تكامل ARIA)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/aria-integration"
 ---

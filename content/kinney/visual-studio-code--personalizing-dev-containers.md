@@ -1,5 +1,5 @@
 ---
-title: "تخصيص بيئة حاويتك"
+title: "Personalizing Your Container Environment (تخصيص بيئة حاويتك)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/personalizing-dev-containers"
 ---

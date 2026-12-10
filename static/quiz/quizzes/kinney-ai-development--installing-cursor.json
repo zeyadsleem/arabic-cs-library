@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/installing-cursor",
+  "title": "التثبيت والإعداد",
+  "version": 1,
+  "questions": [
+    {
+      "id": "cinst-cli",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُشغّل جلسة تفاعلية من طرفية Cursor؟",
+      "options": [
+        "بتشغيل `agent` داخل مستودع",
+        "بتشغيل `cursor`",
+        "بتشغيل `npm start`",
+        "بفتح `Cmd+I` فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«شغّل `agent` داخل مستودع لجلسة تفاعلية، أو استخدم وضع الطباعة (print mode) للأتمتة:»"
+    },
+    {
+      "id": "cinst-perm",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُعامل منح صلاحيات الوكيل؟",
+      "options": [
+        "كقرار صلاحيات حقيقي لا كمفتاح راحة",
+        "كإعداد تجميلي",
+        "كتحسين للأداء",
+        "كخطوة اختيارية دائمًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عامل ذلك كقرار صلاحيات حقيقي، لا كمفتاح راحة.»"
+    }
+  ]
+}

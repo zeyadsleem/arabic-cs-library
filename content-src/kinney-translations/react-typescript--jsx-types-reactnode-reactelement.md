@@ -1,5 +1,5 @@
 ---
-title: "أنواع JSX: ReactNode وReactElement"
+title: "JSX Types: ReactNode, ReactElement (أنواع JSX: ReactNode وReactElement)"
 ---
 
 قد تكون العناصر الفرعية (children) في React أي شيء تقريبًا: نصوصًا أو أرقامًا أو عناصر JSX أو مصفوفات عناصر أو أجزاءً (fragments) أو حتى `null`. لكن حين تكتب TypeScript، فكيف تكتب نوع خاصية `children` دون أن تكسر نصف حالات الاستخدام أو تكون متساهلًا أكثر من اللازم؟

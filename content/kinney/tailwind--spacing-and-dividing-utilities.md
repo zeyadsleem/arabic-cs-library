@@ -1,5 +1,5 @@
 ---
-title: "أدوات التباعد والفصل"
+title: "Spacing and Dividing Utilities (أدوات التباعد والفصل)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/spacing-and-dividing-utilities"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "حاويات التطوير (Dev Containers)"
+title: "Dev Containers (حاويات التطوير)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-dev-containers"
 ---

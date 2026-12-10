@@ -1,5 +1,5 @@
 ---
-title: "المُبلِّغون في Vitest"
+title: "Reporters in Vitest (المُبلِّغون في Vitest)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/vitest-reporters"
 ---

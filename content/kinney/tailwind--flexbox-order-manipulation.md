@@ -1,5 +1,5 @@
 ---
-title: "التلاعب بالترتيب"
+title: "Order Manipulation (التلاعب بالترتيب)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/flexbox-order-manipulation"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "مخرجات سطر الأوامر المُهيكلة كغراء للخطوط الأنابيب"
+title: "Structured CLI Output as Pipeline Glue (مخرجات سطر الأوامر المُهيكلة كغراء للخطوط الأنابيب)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/structured-cli-output-as-pipeline-glue"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "استخدام TypeScript دون أن تبذل جهدًا"
+title: "Using TypeScript Without Even Trying (استخدام TypeScript دون أن تبذل جهدًا)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/typescript-without-trying"
 ---

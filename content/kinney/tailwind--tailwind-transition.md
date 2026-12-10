@@ -1,5 +1,5 @@
 ---
-title: "الانتقالات"
+title: "Transitions (الانتقالات)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/tailwind-transition"
 ---

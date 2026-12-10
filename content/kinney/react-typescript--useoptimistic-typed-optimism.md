@@ -1,5 +1,5 @@
 ---
-title: "useOptimistic والتحديثات المتفائلة ذات الأنواع"
+title: "useOptimistic and Typed Optimistic Updates (useOptimistic والتحديثات المتفائلة ذات الأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/useoptimistic-typed-optimism"
 ---

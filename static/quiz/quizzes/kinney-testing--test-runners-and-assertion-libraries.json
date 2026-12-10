@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/test-runners-and-assertion-libraries",
+  "title": "أي إطار اختبار ينبغي أن أستخدم؟",
+  "version": 1,
+  "questions": [
+    {
+      "id": "trl-which",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي أطر تدمج مشغّل اختبارات مع مكتبة تحقّق؟",
+      "options": [
+        "Jasmine وJest وVitest",
+        "Mocha وChai",
+        "Playwright فقط",
+        "Cypress فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بعض أطر الاختبار الحديثة (وهي: [Jasmine](https://jasmine.github.io/) و[Jest](https://jestjs.io/) و[Vitest](https://vitest.dev/)) تدمج مشغّل اختبارات مع مكتبة تحقّق.»"
+    },
+    {
+      "id": "trl-vscode",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الإضافة المفيدة لمستخدمي Vitest وVS Code؟",
+      "options": [
+        "Vitest Explorer",
+        "Jest Runner",
+        "Test Explorer",
+        "Playwright Extension"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إن كنت تستخدم Vitest وVisual Studio Code، فهناك [إضافة مفيدة لـ Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ZixuanChen.vitest-explorer) تجعل تشغيل اختبار»"
+    }
+  ]
+}

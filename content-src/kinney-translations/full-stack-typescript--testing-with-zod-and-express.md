@@ -1,5 +1,5 @@
 ---
-title: "الاختبار مع Zod وExpress"
+title: "Testing with Zod and Express (الاختبار مع Zod وExpress)"
 ---
 
 يُعدّ اختبار API الخاص بـ Express أمرًا حاسمًا لضمان موثوقيته وصحته. ويوضح هذا الدليل كيفية استخدام [`zod-fixture`](https://www.npmjs.com/package/zod-fixture) لتوليد بيانات اختبار واقعية انطلاقًا من مخططات Zod لديك، و[`superagent`](https://www.npmjs.com/package/superagent) لتوجيه طلبات HTTP إلى API الخاص بك.

@@ -1,5 +1,5 @@
 ---
-title: "مراجعة اللجنة (Committee Review)"
+title: "Committee Review (مراجعة اللجنة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/committee-review"
 ---

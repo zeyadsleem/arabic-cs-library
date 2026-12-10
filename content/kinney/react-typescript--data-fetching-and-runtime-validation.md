@@ -1,5 +1,5 @@
 ---
-title: "جلب البيانات والتحقّق وقت التشغيل"
+title: "Data Fetching and Runtime Validation (جلب البيانات والتحقّق وقت التشغيل)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/data-fetching-and-runtime-validation"
 ---

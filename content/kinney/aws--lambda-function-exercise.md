@@ -1,5 +1,5 @@
 ---
-title: "تمرين: بناء دالة Lambda ونشرها"
+title: "Exercise: Build and Deploy a Lambda Function (تمرين: بناء دالة Lambda ونشرها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/lambda-function-exercise"
 ---

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/overriding-object-properties",
+  "title": "تجاوز خصائص الكائنات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "oop-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى تحتاج تجاوز خصائص الكائنات؟",
+      "options": [
+        "في بعض سيناريوهات الاختبار بدلًا من الدوال",
+        "دائمًا",
+        "أبدًا",
+        "في الإنتاج فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«في بعض سيناريوهات الاختبار، قد تحتاج إلى تجاوز خصائص معيّنة في الكائنات أو محاكاتها بدلًا من الدوال.»"
+    },
+    {
+      "id": "oop-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي تابع يُستخدم لتجاوز الجامع أو الضابط؟",
+      "options": [
+        "`vi.spyOn()`",
+        "`vi.fn()`",
+        "`vi.mock()`",
+        "`vi.reset()`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«عند تجاوز خصائص الجامع (getter) أو الضابط (setter)، يمكنك استخدام `vi.spyOn()` لاستبدال سلوكها.»"
+    }
+  ]
+}

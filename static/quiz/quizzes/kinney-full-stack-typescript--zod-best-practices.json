@@ -1,0 +1,39 @@
+{
+  "id": "kinney/full-stack-typescript/zod-best-practices",
+  "title": "أفضل الممارسات مع Zod",
+  "version": 1,
+  "questions": [
+    {
+      "id": "zbp-safe",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يكون `safeParse` أكفأ من try/catch؟",
+      "options": [
+        "عندما تكون حالات الفشل شائعة أو التحقّقات كثيرة",
+        "عندما تكون الأخطاء نادرة",
+        "دائمًا",
+        "لا فرق بينهما"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وإذا كنت تتوقع أن تكون حالات الفشل شائعة أو كنت تجري تحققات كثيرة، فقد يكون استخدام `safeParse` (الذي يعيد كائن نتيجة) أكفأ من try/catch على الاستثناءات.»"
+    },
+    {
+      "id": "zbp-strict",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل `.strict()` عند وجود مفاتيح غير معروفة؟",
+      "options": [
+        "يرمي خطأ بإضافة فحص لكل مفتاح",
+        "يتجاهلها",
+        "يحذفها",
+        "يحوّلها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وبالمقابل، يرمي `.strict()` عند وجود مفاتيح غير معروفة، ما يضيف فحصًا لكل مفتاح.»"
+    }
+  ]
+}

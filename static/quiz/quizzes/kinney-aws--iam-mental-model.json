@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/iam-mental-model",
+  "title": "نموذج IAM الذهني",
+  "version": 1,
+  "questions": [
+    {
+      "id": "iam-cross",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يتطلّب الوصول بين الحسابات؟",
+      "options": [
+        "سماحًا في كل من identity-based policy وresource-based policy",
+        "سماحًا في identity-based فقط",
+        "سماحًا في resource-based فقط",
+        "لا سماح على الإطلاق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما resource-based policies (مثل سياسات S3 bucket) فتتفاعل مع هذا التقييم بطريقة مختلفة — ولا سيما الوصول بين الحسابات الذي يتطلّب سماحًا في كل من identity-based policy وresource-based policy.»"
+    },
+    {
+      "id": "iam-admin",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ سياسة مُدارة يجب تجنّب استخدامها خارج مستخدم المسؤول؟",
+      "options": [
+        "`AdministratorAccess`",
+        "`AmazonS3ReadOnlyAccess`",
+        "`AWSLambdaBasicExecutionRole`",
+        "`ReadOnlyAccess`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تجنّب استخدام AWS managed policy `AdministratorAccess` في أي شيء عدا admin user الخاص بك.»"
+    }
+  ]
+}

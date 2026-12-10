@@ -1,5 +1,5 @@
 ---
-title: "المقاييس ولوحات المعلومات"
+title: "Metrics and Dashboards (المقاييس ولوحات المعلومات)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/cloudwatch-metrics-and-dashboards"
 ---

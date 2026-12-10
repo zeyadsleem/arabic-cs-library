@@ -1,5 +1,5 @@
 ---
-title: "التحميل المسبق للمصادر بأنواع API"
+title: "Resource Preloading APIs with TypeScript (التحميل المسبق للمصادر بأنواع API)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/resource-preloading-apis-types"
 ---

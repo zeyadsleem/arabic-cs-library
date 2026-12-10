@@ -1,5 +1,5 @@
 ---
-title: "أدوات وقت التشغيل: مقارنة"
+title: "Runtime Tools Compared (أدوات وقت التشغيل: مقارنة)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/runtime-tools-compared"
 ---

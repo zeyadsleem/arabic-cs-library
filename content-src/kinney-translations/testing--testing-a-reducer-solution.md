@@ -1,5 +1,5 @@
 ---
-title: "الحل: اختبار مخفّض (reducer) في Zod"
+title: "Solution: Testing a Reducer in Zod (الحل: اختبار مخفّض في Zod)"
 ---
 
 إليك حلًا بسيطًا جدًا — وفيه خلل خفي أيضًا:

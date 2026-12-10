@@ -1,5 +1,5 @@
 ---
-title: "مصرّف React 19 (React Compiler)"
+title: "React 19 Compiler (مصرّف React 19)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/react-19-compiler-guide"
 ---

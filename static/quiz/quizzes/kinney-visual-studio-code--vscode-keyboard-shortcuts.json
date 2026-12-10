@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/vscode-keyboard-shortcuts",
+  "title": "بعض اختصارات لوحة المفاتيح",
+  "version": 1,
+  "questions": [
+    {
+      "id": "kbs-palette",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما وصف اختصار لوحة الأوامر؟",
+      "options": [
+        "الوصول إلى جميع الأوامر والإعدادات وغيرها",
+        "البحث التقريبي عن الملفات",
+        "إخفاء الشريط الجانبي",
+        "قصّ السطر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الوصول إلى جميع الأوامر والإعدادات وغيرها.»"
+    },
+    {
+      "id": "kbs-term",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين توجد العلامة الخلفية المستخدمة لاختصار الطرفية؟",
+      "options": [
+        "فوق Tab",
+        "بجوار Esc",
+        "في أعلى لوحة الأرقام",
+        "على مفتاح Shift"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إظهار الطرفية المدمجة أو إخفاؤها. (العلامة الخلفية ` هي المفتاح فوق Tab.)»"
+    }
+  ]
+}

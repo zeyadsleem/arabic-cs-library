@@ -1,5 +1,5 @@
 ---
-title: "أنماط تسريع GPU"
+title: "GPU Acceleration Patterns (أنماط تسريع GPU)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/gpu-acceleration-patterns"
 ---

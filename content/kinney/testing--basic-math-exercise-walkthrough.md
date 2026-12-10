@@ -1,5 +1,5 @@
 ---
-title: "جولة عملية: تمرين الرياضيات الأساسية"
+title: "Walkthrough: Basic Math Exercise (جولة عملية: تمرين الرياضيات الأساسية)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/basic-math-exercise-walkthrough"
 ---

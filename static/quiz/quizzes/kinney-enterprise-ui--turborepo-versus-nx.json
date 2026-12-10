@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/turborepo-versus-nx",
+  "title": "Turborepo مقابل Nx وBazel وLerna وأمثالها",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tnx-graph",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي أساس يبني Turborepo رسم المهام؟",
+      "options": [
+        "على علاقات الاعتماد في مدير الحزم ثم تهيئة `turbo.json`",
+        "على ملف قفل فقط",
+        "على git history",
+        "على `package.json` وحده"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ووثائقه صريحة جدًا في أنه مبني فوق مساحات عمل مدير packages، وأنه يستخدم علاقات الاعتماد في مدير packages لتكوين رسم بياني للحزم، ثم يبني رسم مهام من تهيئة `turbo.json` لديك.»"
+    },
+    {
+      "id": "tnx-lerna",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من تولّى رعاية Lerna في 2022؟",
+      "options": [
+        "Nx",
+        "Turborepo",
+        "Rush",
+        "pnpm"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تولّى Nx الرعاية في 2022، وLerna يستخدم Nx لاكتشاف packages والاعتمادات، ويفوّض Lerna إلى مشغّل مهام Nx للتنفيذ المتوازي وـ caching والتوزيع.»"
+    }
+  ]
+}

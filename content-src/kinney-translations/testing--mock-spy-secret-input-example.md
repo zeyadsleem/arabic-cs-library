@@ -1,5 +1,5 @@
 ---
-title: "محاكاة الطرق المدمجة والتجسس عليها (Mocking and Spying on Built-in Methods)"
+title: "Mocking and Spying on Built-in Methods (محاكاة الطرق المدمجة والتجسس عليها)"
 ---
 
 لنلقِ نظرة على `examples/element-factory/src/secret-input.test.js` مرة أخرى. لدينا بعض الوظائف حيث يمكن تعبئة حقل الإدخال مسبقًا بأي شيء موجود حاليًا في `localStorage`. لنفترض أننا نريد في الوقت نفسه تثبيت قيمة `localStorage` وأن نكون قادرين على فحص المعاملات التي استُدعي بها `localStorage.getItem`.

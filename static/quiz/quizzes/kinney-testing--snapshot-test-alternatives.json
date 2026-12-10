@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/snapshot-test-alternatives",
+  "title": "بدائل اختبار اللقطات (Snapshot Test Alternatives)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sta-start",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تبدو اختبارات اللقطات في البداية؟",
+      "options": [
+        "بالغة الفائدة",
+        "بالغة الصعوبة",
+        "بلا فائدة",
+        "بطيئة جدًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اختبارات اللقطات — أحببها أو اكرهها. تبدو *بالغة* الفائدة في البداية.»"
+    },
+    {
+      "id": "sta-tempting",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا اللقطات مغرية؟",
+      "options": [
+        "لأنك تلتقط مخرجات مكوّن دفعة واحدة",
+        "لأنها سريعة التنفيذ",
+        "لأنها دقيقة",
+        "لأنها بلا صيانة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«اللقطات مغرية للغاية لأنك ببساطة «تلتقط» مخرجات مكوّن دفعة واحدة.»"
+    }
+  ]
+}

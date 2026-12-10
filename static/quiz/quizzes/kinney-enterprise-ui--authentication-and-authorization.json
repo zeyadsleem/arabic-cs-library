@@ -1,0 +1,39 @@
+{
+  "id": "kinney/enterprise-ui/authentication-and-authorization",
+  "title": "المصادقة والتخويل وتعدّد المستأجرين (Authentication, Authorization, and Multi-Tenancy)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "auth-cookie",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُوسَم ملف تعريف ارتباط الجلسة؟",
+      "options": [
+        "`HttpOnly` و`Secure` و`SameSite=Strict`",
+        "`SameSite=None` فقط",
+        "`Secure` فقط",
+        "بلا وسوم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يُوسَم ملف تعريف ارتباط **session (الجلسة)** بـ `HttpOnly` (لا تستطيع JavaScript قراءته)، و`Secure` (يُرسَل فقط عبر HTTPS)، و`SameSite=Strict` (لا يُرسَل في **requests (الطلبات)** عابرة الأصل).»"
+    },
+    {
+      "id": "auth-xss",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يستطيع هجوم XSS ناجح فعله رغم أن الكوكي `HttpOnly`؟",
+      "options": [
+        "إجراء طلبات بالنيابة عن المستخدم خلال مدة الجلسة لا سرقة الرموز",
+        "سرقة الرموز واستخدامها من جهاز آخر",
+        "قراءة الكوكي",
+        "تعطيل HTTPS"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن لهجوم XSS ناجح أن يجري طلبات *بالنيابة عن* المستخدم خلال مدة session، لكنه لا يستطيع سرقة tokens واستخدامها من جهاز آخر.»"
+    }
+  ]
+}

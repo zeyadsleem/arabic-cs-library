@@ -1,5 +1,5 @@
 ---
-title: "إدارة الكلفة"
+title: "Cost Management (إدارة الكلفة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/cost-management"
 ---

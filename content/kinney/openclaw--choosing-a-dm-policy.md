@@ -1,5 +1,5 @@
 ---
-title: "اختيار سياسة الرسائل المباشرة"
+title: "Choosing a DM Policy (اختيار سياسة الرسائل المباشرة)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/choosing-a-dm-policy"
 ---

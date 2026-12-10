@@ -25,7 +25,7 @@ Tailwind provides variants for responding to user preferences and system setting
 
 **Manual theme switching:** Configure dark mode to use a selector instead of system preference:
 
-*Dark Mode — Example 2 — [Open example](https://stevekinney.com/generated/playgrounds/b9a2067bac77deaa8a280078ac50f67272408214c2c40f8cbd213b47f7d00377.html)[CSS](#playground-css-manual-dark)*
+*Dark Mode — Example 2 — [Open example](https://stevekinney.com/generated/playgrounds/b9a2067bac77deaa8a280078ac50f67272408214c2c40f8cbd213b47f7d00377.html)*
 
 ```html
 <div data-theme="dark">

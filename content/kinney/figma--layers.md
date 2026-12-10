@@ -1,5 +1,5 @@
 ---
-title: "العمل مع الطبقات"
+title: "Working with Layers (العمل مع الطبقات)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/layers"
 ---

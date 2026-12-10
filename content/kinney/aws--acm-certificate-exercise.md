@@ -1,5 +1,5 @@
 ---
-title: "تمرين: طلب شهادة والتحقّق منها"
+title: "Exercise: Request and Validate a Certificate (تمرين: طلب شهادة والتحقّق منها)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/acm-certificate-exercise"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "المصادقة والتخويل وتعدّد المستأجرين (Authentication, Authorization, and Multi-Tenancy)"
+title: "Authentication, Authorization, and Multi-Tenancy (المصادقة والتخويل وتعدّد المستأجرين)"
 lang: ar
 source: "https://stevekinney.com/courses/enterprise-ui/authentication-and-authorization"
 ---

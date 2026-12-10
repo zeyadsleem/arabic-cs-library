@@ -1,5 +1,5 @@
 ---
-title: "دليل useTransition وstartTransition"
+title: "useTransition and startTransition (دليل useTransition وstartTransition)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/usetransition-and-starttransition"
 ---

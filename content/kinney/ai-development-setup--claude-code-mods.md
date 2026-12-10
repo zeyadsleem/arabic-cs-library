@@ -1,5 +1,5 @@
 ---
-title: "تعديلات Claude Code (Claude Code Mods)"
+title: "Claude Code Mods (تعديلات Claude Code)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/claude-code-mods"
 ---

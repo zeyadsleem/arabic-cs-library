@@ -1,5 +1,5 @@
 ---
-title: "قراءة البيانات وكتابتها باستخدام SDK"
+title: "Reading and Writing Data with the SDK (قراءة البيانات وكتابتها باستخدام SDK)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/dynamodb-reading-and-writing-data"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "اختبار إمكانية الوصول (Accessibility Testing)"
+title: "Accessibility Testing (اختبار إمكانية الوصول)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/accessibility-testing"
 ---

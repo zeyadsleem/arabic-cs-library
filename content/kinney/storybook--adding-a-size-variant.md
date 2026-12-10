@@ -1,5 +1,5 @@
 ---
-title: "إضافة متغيّر الحجم باستخدام CVA"
+title: "Adding a Size Variant with CVA (إضافة متغيّر الحجم باستخدام CVA)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/adding-a-size-variant"
 ---

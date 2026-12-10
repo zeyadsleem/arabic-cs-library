@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/debugging-web-applications",
+  "title": "تنقيح تطبيقات الويب",
+  "version": 1,
+  "questions": [
+    {
+      "id": "dwa-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملف الذي يُضاف إليه إعداد التنقيح؟",
+      "options": [
+        "`.vscode/launch.json`",
+        "`settings.json`",
+        "`tasks.json`",
+        "`package.json`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«**أضف إعداد تشغيل للتنقيح إلى `.vscode/launch.json`:** إن لم يكن مجلد `.vscode` موجودًا فأنشئه، ثم أنشئ ملف `launch.json`»"
+    },
+    {
+      "id": "dwa-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما نوع المُنقّح في الإعداد؟",
+      "options": [
+        "`chrome`",
+        "`node`",
+        "`edge`",
+        "`firefox`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«\"type\": \"chrome»"
+    }
+  ]
+}

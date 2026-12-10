@@ -1,5 +1,5 @@
 ---
-title: "الحل: نشر موقع ثابت من البداية إلى النهاية"
+title: "Solution: End-to-End Static Site Deployment (الحل: نشر موقع ثابت من البداية إلى النهاية)"
 ---
 
 هذا هو الحل الكامل لـ[تمرين نشر موقع ثابت من البداية إلى النهاية](https://stevekinney.com/courses/aws/static-site-deployment-exercise). وقد أدرجت كل أمر مع ناتجه المتوقع كي تقارن أثناء عملك.

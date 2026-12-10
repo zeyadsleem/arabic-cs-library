@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/acm-certificate-exercise",
+  "title": "تمرين: طلب شهادة والتحقّق منها",
+  "version": 1,
+  "questions": [
+    {
+      "id": "acmex-region",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخطأ الذي يجعل CloudFront لا يستطيع استخدام الشهادة لاحقًا؟",
+      "options": [
+        "طلب الشهادة خارج `us-east-1`",
+        "طلب الشهادة في `us-east-1`",
+        "استخدام Route 53",
+        "نسيان وسم الشهادة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«طُلبت الـ certificate خارج `us-east-1`.»"
+    },
+    {
+      "id": "acmex-value",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القيمة التي يجب أن تراها في قسم الإجابة؟",
+      "options": [
+        "`_def456.acm-validations.aws.`",
+        "`_abc123.example.com`",
+        "`Z2FDTNDATAQYW2`",
+        "`PENDING`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يجب أن ترى القيمة `_def456.acm-validations.aws.` في قسم الإجابة.»"
+    }
+  ]
+}

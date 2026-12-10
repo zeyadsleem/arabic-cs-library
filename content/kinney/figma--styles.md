@@ -1,5 +1,5 @@
 ---
-title: "الأنماط"
+title: "Styles (الأنماط)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/styles"
 ---

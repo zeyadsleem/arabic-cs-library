@@ -1,0 +1,39 @@
+{
+  "id": "kinney/ai-development/claude-code-sub-agents",
+  "title": "الوكلاء الفرعيون",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sub-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يسكن وكلاء المشروع المخصّصون؟",
+      "options": [
+        "في `.claude/agents/`",
+        "في `.claude/commands/`",
+        "في `src/agents/`",
+        "في `~/.config/agents`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكن أن يسكن وكلاء المشروع في `.claude/agents/`:»"
+    },
+    {
+      "id": "sub-when",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يكون الوكلاء الفرعيون مفيدين؟",
+      "options": [
+        "عندما يمكن عزل جزء من المهمة عن المحادثة الرئيسية",
+        "عندما تريد مظهر تقدّم أكبر",
+        "عندما تريد تجاهل الاختبارات",
+        "عندما تريد تقليل عدد الملفات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«وهم مفيدون عندما يمكن عزل جزء من المهمة عن المحادثة الرئيسية.»"
+    }
+  ]
+}

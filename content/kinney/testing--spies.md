@@ -1,5 +1,5 @@
 ---
-title: "الجواسيس (Spies)"
+title: "Spies (الجواسيس)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/spies"
 ---

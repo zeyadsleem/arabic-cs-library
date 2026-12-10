@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/building-a-blog-layout",
+  "title": "بناء تخطيط مدوّنة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "tbl-speed",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي وصف يبدأ النص الإنجليزي؟",
+      "options": [
+        "تطوير الويب يتطوّر بسرعة قصوى",
+        "تطوير الويب توقّف",
+        "تطوير الويب بسيط",
+        "تطوير الويب قديم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«Web development continues to evolve at breakneck speed.»"
+    },
+    {
+      "id": "tbl-arch",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تتبنّاه تطويرات الويب الحديثة؟",
+      "options": [
+        "معماريات قائمة على المكوّنات",
+        "صفحات ثابتة فقط",
+        "خوادم فقط",
+        "قواعد بيانات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«Modern web development embraces component-based architectures, improved developer»"
+    }
+  ]
+}

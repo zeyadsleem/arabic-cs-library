@@ -1,5 +1,5 @@
 ---
-title: "تهيئة OpenClaw"
+title: "Setting Up OpenClaw (تهيئة OpenClaw)"
 ---
 
 وبعد أن ننهي [التثبيت](https://stevekinney.com/courses/openclaw/installation)، سنحتاج إلى بعض أعمال التهيئة كي تبدأ نسخة OpenClaw الخاصة بنا العمل.

@@ -1,5 +1,5 @@
 ---
-title: "رفع الحالة بذكاء (Lifting State Intelligently)"
+title: "Lifting State Intelligently (رفع الحالة بذكاء)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/lifting-state-intelligently"
 ---

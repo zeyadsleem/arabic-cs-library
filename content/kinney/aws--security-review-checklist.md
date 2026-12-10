@@ -1,5 +1,5 @@
 ---
-title: "قائمة مراجعة الأمان"
+title: "Security Review Checklist (قائمة مراجعة الأمان)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/security-review-checklist"
 ---

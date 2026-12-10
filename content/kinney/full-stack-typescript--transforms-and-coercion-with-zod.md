@@ -1,5 +1,5 @@
 ---
-title: "التحويلات والإكراه مع Zod"
+title: "Transforms and Coercion with Zod (التحويلات والإكراه مع Zod)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/transforms-and-coercion-with-zod"
 ---

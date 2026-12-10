@@ -1,5 +1,5 @@
 ---
-title: "مبدأ الامتياز الأقل"
+title: "The Principle of Least Privilege (مبدأ الامتياز الأقل)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/principle-of-least-privilege"
 ---

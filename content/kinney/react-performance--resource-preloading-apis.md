@@ -1,5 +1,5 @@
 ---
-title: "واجهات التحميل المسبق للموارد"
+title: "Resource Preloading APIs (واجهات التحميل المسبق للموارد)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/resource-preloading-apis"
 ---

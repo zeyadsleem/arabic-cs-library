@@ -1,0 +1,39 @@
+{
+  "id": "kinney/visual-studio-code/settings-via-env-vars-vscode",
+  "title": "التحكّم في الإعدادات بمتغيّرات البيئة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "sev-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح متغيّرات البيئة؟",
+      "options": [
+        "ضبط إعدادات VS Code ديناميكيًا بحسب بيئة نظامك",
+        "حذف الإعدادات",
+        "تسريع البناء",
+        "توليد الأنواع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تتيح لك متغيّرات البيئة ضبط إعدادات Visual Studio Code ديناميكيًا بناءً على بيئة نظامك.»"
+    },
+    {
+      "id": "sev-example",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي متغيّر بيئة يُستخدم في المثال؟",
+      "options": [
+        "`env:WSL_DISTRO_NAME`",
+        "`env:HOME`",
+        "`env:PATH`",
+        "`env:SHELL`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«\"terminal.integrated.defaultProfile.windows»"
+    }
+  ]
+}

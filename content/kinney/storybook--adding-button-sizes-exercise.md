@@ -1,5 +1,5 @@
 ---
-title: "إضافة أحجام الأزرار"
+title: "Adding Button Sizes (إضافة أحجام الأزرار)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/adding-button-sizes-exercise"
 ---

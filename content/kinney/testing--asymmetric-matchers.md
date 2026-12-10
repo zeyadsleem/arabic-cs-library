@@ -1,5 +1,5 @@
 ---
-title: "المطابقات غير المتماثلة (asymmetric matchers)"
+title: "Asymmetric Matchers (المطابقات غير المتماثلة)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/asymmetric-matchers"
 ---

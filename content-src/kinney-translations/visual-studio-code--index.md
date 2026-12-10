@@ -1,5 +1,5 @@
 ---
-title: "Visual Studio Code: محرّر الشيفرة"
+title: "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)"
 ---
 
 > **المتطلبات المسبقة**

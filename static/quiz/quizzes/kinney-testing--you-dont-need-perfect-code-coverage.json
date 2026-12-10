@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/you-dont-need-perfect-code-coverage",
+  "title": "لماذا لا تحتاج إلى تغطية شيفرة كاملة 100%",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ynp-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تغوينا تغطية الشيفرة؟",
+      "options": [
+        "بأفكار الكمال",
+        "بالسرعة",
+        "بالبساطة",
+        "بالتوفير"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«آه، [تغطية الشيفرة](https://stevekinney.com/courses/testing/code-coverage) — المقياس الذي يغوينا بأفكار **الكمال**.»"
+    },
+    {
+      "id": "ynp-tool",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما جوهر الأمر بشأن التغطية؟",
+      "options": [
+        "أنها أداة لا هدف",
+        "أنها هدف أساسي",
+        "أنها بلا قيمة",
+        "أنها إلزامية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إليك جوهر الأمر: تغطية الشيفرة **أداة**، لا هدف. وجعلها هدفك قد يؤدي إلى قرارات *مشكوك فيها* تجعل حياتك أسوأ في النهاية — لا أفض»"
+    }
+  ]
+}

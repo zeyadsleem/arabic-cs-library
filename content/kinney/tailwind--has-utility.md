@@ -1,5 +1,5 @@
 ---
-title: "أدوات has-*"
+title: "has-* (أدوات has-*)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind/has-utility"
 ---

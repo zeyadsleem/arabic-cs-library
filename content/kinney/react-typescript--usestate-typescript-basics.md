@@ -1,5 +1,5 @@
 ---
-title: "useState مع TypeScript: الأساسيات"
+title: "useState with TypeScript: The Basics (useState مع TypeScript: الأساسيات)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/usestate-typescript-basics"
 ---

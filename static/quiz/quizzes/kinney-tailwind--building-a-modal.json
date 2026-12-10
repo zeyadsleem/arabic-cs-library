@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/building-a-modal",
+  "title": "بناء نافذة منبثقة",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bmo-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما العنصر المستخدم للحوار؟",
+      "options": [
+        "`<dialog>` دلالي",
+        "`<div>`",
+        "`<section>`",
+        "`<aside>`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إنه عنصر `<dialog>` دلالي ببنية محتوى سليمة، لكنه بلا أي تنسيق على الإطلاق، ويختلف مظهر الحوار الأصلي اختلافًا كبيرًا بين المتصفحات.»"
+    },
+    {
+      "id": "bmo-diff",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يختلف بين المتصفحات؟",
+      "options": [
+        "مظهر الحوار الأصلي",
+        "دعم JavaScript",
+        "دعم CSS",
+        "بنية HTML"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ويختلف مظهر الحوار الأصلي اختلافًا كبيرًا بين المتصفحات.»"
+    }
+  ]
+}

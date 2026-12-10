@@ -1,5 +1,5 @@
 ---
-title: "بناء إضافة بعرض ويب"
+title: "Building an Extension with a Web View (بناء إضافة بعرض ويب)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-regular-expressionist"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "اختبار اللقطات (Snapshot Testing)"
+title: "Snapshot Testing (اختبار اللقطات)"
 lang: ar
 source: "https://stevekinney.com/courses/testing/snapshot-testing"
 ---

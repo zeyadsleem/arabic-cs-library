@@ -1,0 +1,39 @@
+{
+  "id": "kinney/figma/layout-grids",
+  "title": "شبكات التخطيط",
+  "version": 1,
+  "questions": [
+    {
+      "id": "grid-where",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي عنصر يمكن تطبيق layout grids؟",
+      "options": [
+        "على الإطارات فقط",
+        "على أي طبقة",
+        "على المجموعات فقط",
+        "على الصفحة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لا يمكن تطبيق layout grids إلا على الإطارات.»"
+    },
+    {
+      "id": "grid-toggle",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُشغّل grids وتوقفها؟",
+      "options": [
+        "بـ`Ctrl/Cmd + G` أو أيقونة العين بجوار اسم grid",
+        "بـ`Shift-S`",
+        "بحذف الإطار",
+        "من قائمة الملف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تشغيل grids وإيقافها أمر بسيط — استخدم الاختصار `Ctrl/Cmd + G` أو انقر أيقونة العين بجوار اسم grid في اللوحة اليمنى.»"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "تحسين Vite مع React وTypeScript"
+title: "Vite + React TypeScript Optimization (تحسين Vite مع React وTypeScript)"
 ---
 
 أحدثت Vite ثورة في تطوير React بفضل الاستبدال الساخن السريع كالبرق والبناءات المحسّنة. لكنك حين تجمع Vite مع TypeScript وReact، تنفتح أمامك دنيا كاملة من فرص التحسين التي تجعل تجربة تطويرك أفضل وأحزم إنتاجك أصغر. من فحص الأنواع على التوازي إلى استراتيجيات تقسيم الشيفرة المثلى، دعنا نستكشف كيف تعصر كل ذرة أداء من إعداد Vite وReact وTypeScript لديك.

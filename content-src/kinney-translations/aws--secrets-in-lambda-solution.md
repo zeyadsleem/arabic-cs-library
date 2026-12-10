@@ -1,5 +1,5 @@
 ---
-title: "الحل"
+title: "Solution (الحل)"
 ---
 
 هذا هو الحل الكامل لـ[تمرين: تخزين سرّ واسترجاعه في Lambda](https://stevekinney.com/courses/aws/secrets-in-lambda-exercise). إذا وقعت في مشكلة، فلا تقلق — ثمة بعض المزالق هنا يتعثّر فيها الجميع في المرة الأولى.

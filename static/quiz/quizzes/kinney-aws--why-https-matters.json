@@ -1,0 +1,39 @@
+{
+  "id": "kinney/aws/why-https-matters",
+  "title": "لماذا تُهمّ HTTPS",
+  "version": 1,
+  "questions": [
+    {
+      "id": "https-sw",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدث عند محاولة تسجيل Service Worker على HTTP صريح؟",
+      "options": [
+        "يرفض المتصفح التسجيل بخطأ `SecurityError`",
+        "يُسجَّل بنجاح",
+        "يُسجَّل بعد إعادة التحميل",
+        "يُسجَّل لكنه لا يعمل"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«فسيرفض المتصفح التسجيل بخطأ `SecurityError`.»"
+    },
+    {
+      "id": "https-google",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "منذ أي عام تستخدم Google HTTPS إشارة ترتيب؟",
+      "options": [
+        "منذ 2014",
+        "منذ 2010",
+        "منذ 2018",
+        "منذ 2020"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تستخدم Google HTTPS إشارة ترتيب منذ عام 2014.»"
+    }
+  ]
+}

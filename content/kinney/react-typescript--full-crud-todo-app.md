@@ -1,5 +1,5 @@
 ---
-title: "تطبيق مهام كامل بعمليات CRUD — تجميع كل شيء"
+title: "Full CRUD Todo App - Putting It All Together (تطبيق مهام كامل بعمليات CRUD — تجميع كل شيء)"
 lang: ar
 source: "https://stevekinney.com/courses/react-typescript/full-crud-todo-app"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "تهيئة OpenClaw لديك"
+title: "Configuring Your OpenClaw (تهيئة OpenClaw لديك)"
 ---
 
 ![صفحة إعدادات وكلاء OpenClaw تعرض الهوية ومساحة العمل واختيار النموذج](/images/kinney/5ab65f84ff54ce57.webp)

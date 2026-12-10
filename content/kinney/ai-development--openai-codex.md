@@ -1,5 +1,5 @@
 ---
-title: "OpenAI Codex: وكيل البرمجة"
+title: "OpenAI Codex (OpenAI Codex: وكيل البرمجة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development/openai-codex"
 ---

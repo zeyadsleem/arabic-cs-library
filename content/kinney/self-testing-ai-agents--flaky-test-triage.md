@@ -1,5 +1,5 @@
 ---
-title: "فرز الاختبارات المتذبذبة: حين تخدعك إعادة المحاولات"
+title: "Flaky-Test Triage: When Retries Are Lying to You (فرز الاختبارات المتذبذبة: حين تخدعك إعادة المحاولات)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/flaky-test-triage"
 ---

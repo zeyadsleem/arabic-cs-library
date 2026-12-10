@@ -1,5 +1,5 @@
 ---
-title: "وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم"
+title: "Self-Testing AI Agents (وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents"
 ---

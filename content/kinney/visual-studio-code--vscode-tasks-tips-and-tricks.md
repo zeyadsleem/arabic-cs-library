@@ -1,5 +1,5 @@
 ---
-title: "المهام: نصائح وحيل"
+title: "Tasks: Tips and Tricks (المهام: نصائح وحيل)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-tasks-tips-and-tricks"
 ---

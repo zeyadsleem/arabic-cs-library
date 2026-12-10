@@ -1,5 +1,5 @@
 ---
-title: "التصميم الطباعي (Typography)"
+title: "Typography (التصميم الطباعي)"
 lang: ar
 source: "https://stevekinney.com/courses/figma/typography"
 ---

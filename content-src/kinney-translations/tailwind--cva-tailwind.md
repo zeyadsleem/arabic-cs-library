@@ -1,5 +1,5 @@
 ---
-title: "أداة Class Variance Authority"
+title: "Class Variance Authority (أداة Class Variance Authority)"
 ---
 
 [Class Variance Authority](https://cva.style/) هي أداة **framework-agnostic (محايدة تجاه الأطر)** لإنشاء variants المكوّن بأصناف مختلفة. إنها بسيطة جدًا، ومن المرجّح أنك *تستطيع* كتابتها بنفسك إن اضطررت — لكنك لست مضطرًا لذلك لأنها موجودة بالفعل.

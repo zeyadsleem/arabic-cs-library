@@ -1,5 +1,5 @@
 ---
-title: "نحو التفكير المنظومي"
+title: "Towards Systems Thinking (نحو التفكير المنظومي)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/why-systems"
 ---

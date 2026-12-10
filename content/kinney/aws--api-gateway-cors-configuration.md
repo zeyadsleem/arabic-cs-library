@@ -1,5 +1,5 @@
 ---
-title: "تهيئة CORS"
+title: "CORS Configuration (تهيئة CORS)"
 lang: ar
 source: "https://stevekinney.com/courses/aws/api-gateway-cors-configuration"
 ---

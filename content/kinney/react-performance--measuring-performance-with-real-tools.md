@@ -1,5 +1,5 @@
 ---
-title: "قياس الأداء"
+title: "Measuring Performance (قياس الأداء)"
 lang: ar
 source: "https://stevekinney.com/courses/react-performance/measuring-performance-with-real-tools"
 ---

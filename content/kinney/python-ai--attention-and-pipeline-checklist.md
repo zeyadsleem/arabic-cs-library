@@ -1,5 +1,5 @@
 ---
-title: "قوائم تحقّق سريعة — خطوط المعالجة والانتباه والتوليد"
+title: "Quick Checklists — Pipelines, Attention, Generation (قوائم تحقّق سريعة — خطوط المعالجة والانتباه والتوليد)"
 lang: ar
 source: "https://stevekinney.com/courses/python-ai/attention-and-pipeline-checklist"
 ---

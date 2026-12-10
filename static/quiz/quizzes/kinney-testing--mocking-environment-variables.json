@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/mocking-environment-variables",
+  "title": "محاكاة متغيرات البيئة (Mocking Environment Variables)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mev-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا قد تريد التأكد منه؟",
+      "options": [
+        "أن شيفرتك تتصرف كما هو متوقع في ظل متغيرات بيئة مختلفة",
+        "أن الشيفرة أسرع",
+        "أن الأنواع سليمة",
+        "أن الملفات موجودة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ربما تريد التأكد من أن شيفرتك تتصرف كما هو متوقع في ظل متغيرات بيئة مختلفة.»"
+    },
+    {
+      "id": "b-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما ملف الاختبار المستخدم في المثال؟",
+      "options": [
+        "examples/logjam/src/log.test.js",
+        "examples/logjam/log.js",
+        "src/log.test.js",
+        "log.test.ts"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«تأمل هذا المثال في `examples/logjam/src/log.test.js`.»"
+    }
+  ]
+}

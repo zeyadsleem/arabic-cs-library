@@ -1,5 +1,5 @@
 ---
-title: "اختبارات API والواجهة المدمجة"
+title: "API and UI Hybrid Tests (اختبارات API والواجهة المدمجة)"
 lang: ar
 source: "https://stevekinney.com/courses/self-testing-ai-agents/api-and-ui-hybrid-tests"
 ---

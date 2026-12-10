@@ -1,5 +1,5 @@
 ---
-title: "بناء إضافة بسيطة"
+title: "Building a Simple Extension (بناء إضافة بسيطة)"
 lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/building-a-simple-vscode-extension"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "عرض توضيحي لذاكرة OpenClaw"
+title: "Demonstrating OpenClaw's Memory (عرض توضيحي لذاكرة OpenClaw)"
 lang: ar
 source: "https://stevekinney.com/courses/openclaw/demonstrating-openclaw-memory"
 ---

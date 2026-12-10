@@ -1,5 +1,5 @@
 ---
-title: "نزع الأنواع"
+title: "Type Stripping (نزع الأنواع)"
 lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/type-stripping"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "أين تعيش الحالة"
+title: "Where State Lives (أين تعيش الحالة)"
 lang: ar
 source: "https://stevekinney.com/courses/ai-development-setup/where-state-lives"
 ---
