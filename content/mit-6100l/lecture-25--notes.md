@@ -323,7 +323,7 @@ plt.grid()
 
 تعرض الشريحة شيفرة رسمين فوق بعضهما في نافذة واحدة، بدءًا بالجزء الأول `plt.subplot(2,1,1)`.
 
-## Slide 38: **and the plot grows (ويتّسع الرسم)**
+## Slide 38: **and the plot thickens (ويتّسع الرسم)**
 
 ![الشريحة 38: ويتّسع الرسم](/images/mit-6100l/lecture-25-slide-38.webp)
 
@@ -335,7 +335,7 @@ plt.grid()
 
 تعرض الشريحة الجزء الثاني من الشيفرة نفسها (`plt.subplot(2,1,2)`).
 
-## Slide 40: **and the plot grows, continued (ويتّسع الرسم، تابع)**
+## Slide 40: **and the plot thickens, continued (ويتّسع الرسم، تابع)**
 
 ![الشريحة 40: ويتّسع الرسم](/images/mit-6100l/lecture-25-slide-40.webp)
 
@@ -347,7 +347,7 @@ plt.grid()
 
 تعرض الشريحة شيفرة شبكة من الأجزاء الفرعية بأربع نوافذ، من `plt.subplot(2,2,1)` إلى `plt.subplot(2,2,3)`.
 
-## Slide 42: **and the plot grows, continued (ويتّسع الرسم، تابع)**
+## Slide 42: **and the plot thickens, continued (ويتّسع الرسم، تابع)**
 
 ![الشريحة 42: ويتّسع الرسم](/images/mit-6100l/lecture-25-slide-42.webp)
 

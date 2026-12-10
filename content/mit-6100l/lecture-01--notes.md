@@ -54,7 +54,7 @@ title: "المحاضرة 1: شرائح مدخل إلى علوم الحاسوب �
   - فرصة للتدريب والتدريب والتدريب (practice practice practice).
   - كرّر ذلك.
 
-## Slide 4: **Course structure (مخطّط المقرر)**
+## Slide 4: **Office hours, psets and Piazza (ساعات المكتب ومجموعات المسائل وبِياتزا)**
 
 عناصر المقرر ومكان كل منها:
 

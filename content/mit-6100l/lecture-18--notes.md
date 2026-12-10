@@ -29,7 +29,7 @@ title: "المحاضرة 18: المزيد من دوال الأصناف في Pyth
 - (download slides and .py files to follow along)
 - 6.100L Lecture 18 — Ana Bell
 
-## Slide 2: **two perspectives on writing code (منظوران لكتابة الشيفرة)**
+## Slide 2: **implementing the class vs. using the class (منظوران لكتابة الشيفرة)**
 
 | **Implementing the class (تنفيذ الصنف)** | **Using the class (استخدام الصنف)** |
 |---|---|

@@ -83,7 +83,7 @@ class Animal(object):
 
 - يجب استخدام دوال الجلب ودوال التعيين خارج الصنف للوصول إلى سمات البيانات
 
-## Slide 7: **getters وsetters (تتمة)**
+## Slide 7: **getter and setter methods, continued (تتمة)**
 
 ```python
 class Animal(object):

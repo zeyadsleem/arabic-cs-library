@@ -205,7 +205,7 @@ else:
     print(x, "is not a perfect square")
 ```
 
-## Slide 19: **Guess-and-check: square root with while loop, continued (التخمين والاختبار: الجذر التربيعي بحلقة while، تابع)**
+## Slide 19: **guess-and-check: square root, continued (التخمين والاختبار: الجذر التربيعي، تابع)**
 
 - هل يعمل هذا مع أي قيمة عددية صحيحة لـ $x$؟
 - ماذا لو كان $x$ سالبًا؟
