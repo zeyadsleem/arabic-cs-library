@@ -8,7 +8,7 @@ source: "https://stevekinney.com/courses/ai-development-setup/patterns-for-provi
 
 وهذه الأنماط الخمسة تنقل قرار «الإنجاز» من رأس الوكيل إلى شيء تستطيع فحصه. وهي تتراكم: كل نمط يسدّ ثغرة يتركها الذي قبله مفتوحة.
 
-## حلقة التحقّق
+## Verification loop (حلقة التحقّق)
 
 **ما هو:** نفّذ، ثم شغّل فحصًا ينتج دليل نجاح أو فشل، ثم شخّص أي فشل، ثم أعد الكرّة. والفحص هو من يقرر متى انتهيت، لا النموذج.
 
@@ -32,7 +32,7 @@ flowchart LR
 
 ويغطي [التحقّق والدليل](https://stevekinney.com/courses/ai-development-setup/verification-and-evidence) مطابقة كل ادعاء بالدليل الذي يدعمه. و[مهارة بوابة التحقّق](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#verification-gate) تحزم ذلك. وعندما يحتاج الفحص الأخير إلى حكم لا رمز خروج، سلّم الأدلة إلى [حَكَم](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#referee)، فلا يقرر الوكيل الذي أنجز العمل أبدًا أنه انتهى.
 
-## حلقة الوكيل المدفوعة بالاختبار
+## Test-driven agent loop (حلقة الوكيل المدفوعة بالاختبار)
 
 **ما هو:** اكتب اختبارًا للسلوك الذي تريده، وشاهده يفشل، وعندها فقط دع الوكيل ينفّذ. ويظل الاختبار مجمّدًا بينما يجعله الوكيل ينجح.
 
@@ -46,7 +46,7 @@ flowchart LR
 
 و[مهارة حلقة الاختبار أولًا](https://stevekinney.com/courses/ai-development-setup/exemplar-skills#test-first-loop) طريقة لتقنين ذلك، ويكتب الوكيل الفرعي [مصمّم الاختبارات](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#test-designer) الاختبارات دون أن يرى التنفيذ.
 
-## سقّاطة الاختبارات {#test-ratchet}
+## Test ratchet (سقّاطة الاختبارات) {#test-ratchet}
 
 **ما هو:** مقاييس الجودة تتحرك في اتجاه واحد فقط. فالاختبارات تُضاف، ولا تُحذف أو تُضعَف أبدًا. والتغطية ترتفع، ولا تنخفض أبدًا.
 
@@ -60,7 +60,7 @@ flowchart LR
 
 ويغطي [سلّم الفرض](https://stevekinney.com/courses/ai-development-setup/the-enforcement-ladder) أين تفرض كل دفاع. ولكشف الثغرات قبل أن يكتشفها وكيل منفّذ، وجّه [مخرّبًا](https://stevekinney.com/courses/ai-development-setup/exemplar-subagents#saboteur) إلى فحوصك وقل له أن يغش.
 
-## بوابة الطفرات {#mutation-gate}
+## Mutation gate (بوابة الطفرات) {#mutation-gate}
 
 **ما هو:** قيّم اختبارات الوكيل، لا شيفرته فقط. اكسر عمدًا الأسطر التي مسّها تغيير ما، واطلب من مجموعة الاختبارات أن تلاحظ ذلك.
 
@@ -84,7 +84,7 @@ flowchart LR
 
 **متى لا تستخدمه:** على المستودع كله عند كل تغيير. فهو بطيء أكثر من اللازم، وسيُطفأ خلال أسبوع. وتجاوز الشيفرة التي لا شيء ذا معنى يُتحقَّق منه فيها، مثل التسجيل أو الشيفرة المولّدة. ولا تسعَ وراء درجة. فبعض الطفرات لا تغيّر السلوك أبدًا، فلا يستطيع أي اختبار قتلها، والوكيل المطالب ببلوغ 100% سيكتب اختبارات سخيفة محاولًا.
 
-## مراجع بسياق جديد
+## Fresh-context reviewer (مراجع بسياق جديد)
 
 **ما هو:** سلّم التغيير المنتهي إلى مراجع لم يرَ قطّ المحادثة التي أنتجته.
 
