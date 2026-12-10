@@ -1,5 +1,5 @@
 ---
-title: الفواصل المنقوطة
+title: "Semicolons (الفواصل المنقوطة)"
 lang: ar
 ---
 
