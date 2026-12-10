@@ -1,0 +1,8017 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:03.280
+API design is something that as a
+
+00:00:03.280 --> 00:00:05.400
+backend engineer you will spend a lot of
+
+00:00:05.400 --> 00:00:08.400
+time working on and thinking about and
+
+00:00:08.400 --> 00:00:11.040
+it is one of the most important videos
+
+00:00:11.040 --> 00:00:14.160
+in this playlist and in this video we
+
+00:00:14.160 --> 00:00:17.160
+are going to talk a lot about uh
+
+00:00:17.160 --> 00:00:20.000
+designing apis a lot of Concepts
+
+00:00:20.000 --> 00:00:23.400
+surrounding uh apis in general and we'll
+
+00:00:23.400 --> 00:00:26.560
+be mostly focusing on rest API there are
+
+00:00:26.560 --> 00:00:29.199
+different technologies that people use
+
+00:00:29.199 --> 00:00:30.880
+to build API
+
+00:00:30.880 --> 00:00:36.360
+uh we have RPC calls and we have graphql
+
+00:00:36.360 --> 00:00:39.520
+etc etc so in this one we are going to
+
+00:00:39.520 --> 00:00:42.120
+only focus on rest API one of the most
+
+00:00:42.120 --> 00:00:46.280
+used API standards now the problem with
+
+00:00:46.280 --> 00:00:49.079
+API design is we have all these
+
+00:00:49.079 --> 00:00:52.359
+resources and we also have this common
+
+00:00:52.359 --> 00:00:55.280
+standard which is called a rest API or
+
+00:00:55.280 --> 00:00:58.120
+restful API standard and years of
+
+00:00:58.120 --> 00:01:00.680
+research and many many developers
+
+00:01:00.680 --> 00:01:02.120
+particularly backend Engineers
+
+00:01:02.120 --> 00:01:05.799
+experience over the years and but still
+
+00:01:05.799 --> 00:01:08.680
+even now when someone who is learning
+
+00:01:08.680 --> 00:01:12.000
+backend or in the early stages of their
+
+00:01:12.000 --> 00:01:14.560
+journey into backend engineering they
+
+00:01:14.560 --> 00:01:17.479
+still get confused by certain questions
+
+00:01:17.479 --> 00:01:19.799
+questions like should the URI path
+
+00:01:19.799 --> 00:01:23.600
+segment be plural or singular or when
+
+00:01:23.600 --> 00:01:25.840
+updating a resource should you call
+
+00:01:25.840 --> 00:01:28.640
+patch or should you call put right
+
+00:01:28.640 --> 00:01:32.280
+different different http methods and
+
+00:01:32.280 --> 00:01:34.640
+also if it's a non- crud operation
+
+00:01:34.640 --> 00:01:37.280
+meaning if it's not a fetch operation or
+
+00:01:37.280 --> 00:01:39.600
+create operation or an update operation
+
+00:01:39.600 --> 00:01:42.240
+or a delete operation it's it's a custom
+
+00:01:42.240 --> 00:01:44.960
+action something that you want the
+
+00:01:44.960 --> 00:01:47.719
+server to perform it's called an action
+
+00:01:47.719 --> 00:01:50.280
+call so which method should you use
+
+00:01:50.280 --> 00:01:53.040
+since it it sounds like update should
+
+00:01:53.040 --> 00:01:55.119
+you go with patch orput or since it's
+
+00:01:55.119 --> 00:01:57.560
+creating something should you post etc
+
+00:01:57.560 --> 00:02:00.880
+etc like questions like these and also
+
+00:02:00.880 --> 00:02:04.759
+what uh HTTP status code to use for
+
+00:02:04.759 --> 00:02:06.640
+different different scenarios a lot of
+
+00:02:06.640 --> 00:02:09.039
+questions like this even now we still
+
+00:02:09.039 --> 00:02:11.400
+get confused about all these questions
+
+00:02:11.400 --> 00:02:14.160
+and the reason is when people were
+
+00:02:14.160 --> 00:02:16.680
+developing these standards uh these
+
+00:02:16.680 --> 00:02:20.560
+widespread HTTP API standards the state
+
+00:02:20.560 --> 00:02:24.000
+of the internet and the state of the web
+
+00:02:24.000 --> 00:02:25.640
+and the state of the clients and the
+
+00:02:25.640 --> 00:02:28.080
+state of the servers were very different
+
+00:02:28.080 --> 00:02:30.360
+from what we have today and and
+
+00:02:30.360 --> 00:02:33.080
+previously when these standards were
+
+00:02:33.080 --> 00:02:36.120
+being developed we were heavily using
+
+00:02:36.120 --> 00:02:40.080
+MPS also known as uh multi-page
+
+00:02:40.080 --> 00:02:43.239
+applications and these days if you uh
+
+00:02:43.239 --> 00:02:45.920
+are aware of the front end side of the
+
+00:02:45.920 --> 00:02:49.000
+ecosystem then we heavily make use of
+
+00:02:49.000 --> 00:02:51.920
+single page applications know where in
+
+00:02:51.920 --> 00:02:54.360
+the first API call the browser makes a
+
+00:02:54.360 --> 00:02:56.800
+request and downloads all the JavaScript
+
+00:02:56.800 --> 00:03:00.080
+that is required required and it
+
+00:03:00.080 --> 00:03:02.080
+performs all the routing on the client
+
+00:03:02.080 --> 00:03:05.360
+side using the browser's path and URL
+
+00:03:05.360 --> 00:03:08.400
+etc etc it's a completely client side a
+
+00:03:08.400 --> 00:03:11.879
+client heavy application now the purpose
+
+00:03:11.879 --> 00:03:15.360
+of this video uh is to standardize not
+
+00:03:15.360 --> 00:03:18.319
+to create new standards but as the
+
+00:03:18.319 --> 00:03:21.040
+standards already exist to extract
+
+00:03:21.040 --> 00:03:23.840
+certain rules and guidelines from this
+
+00:03:23.840 --> 00:03:26.480
+existing standards we aim to stick to
+
+00:03:26.480 --> 00:03:28.720
+these guidelines to make it as
+
+00:03:28.720 --> 00:03:31.080
+convenient as possible possible for
+
+00:03:31.080 --> 00:03:33.959
+everyone to follow A single standard and
+
+00:03:33.959 --> 00:03:37.400
+a consistent styling pattern when
+
+00:03:37.400 --> 00:03:40.200
+designing apis know designing apis
+
+00:03:40.200 --> 00:03:43.360
+designing payloads and documentation etc
+
+00:03:43.360 --> 00:03:46.080
+etc everything surrounding API design
+
+00:03:46.080 --> 00:03:48.519
+this way we won't have to question these
+
+00:03:48.519 --> 00:03:50.519
+issues anymore these common issues that
+
+00:03:50.519 --> 00:03:53.040
+backend Engineers face in day-to-day
+
+00:03:53.040 --> 00:03:56.280
+lives we can simply move forward with
+
+00:03:56.280 --> 00:03:59.280
+our development now we already have this
+
+00:03:59.280 --> 00:04:01.840
+standard in place and by sticking to
+
+00:04:01.840 --> 00:04:03.760
+them we can focus on our business logic
+
+00:04:03.760 --> 00:04:05.200
+instead of worrying about whether our
+
+00:04:05.200 --> 00:04:07.840
+API is restful or not or whether we are
+
+00:04:07.840 --> 00:04:09.680
+following the latest industry standards
+
+00:04:09.680 --> 00:04:12.159
+or not etc etc so in this video we will
+
+00:04:12.159 --> 00:04:14.480
+explore API design from end to end
+
+00:04:14.480 --> 00:04:15.959
+starting from how to design your
+
+00:04:15.959 --> 00:04:17.799
+resources how to design your routes how
+
+00:04:17.799 --> 00:04:20.120
+to return success responses how to
+
+00:04:20.120 --> 00:04:22.520
+return error responses which status code
+
+00:04:22.520 --> 00:04:25.040
+to use what kind of data to accept and
+
+00:04:25.040 --> 00:04:27.240
+much much more essentially everything
+
+00:04:27.240 --> 00:04:29.759
+related to API design so that we can
+
+00:04:29.759 --> 00:04:32.280
+concentrate on our business logic after
+
+00:04:32.280 --> 00:04:35.160
+this video we can move on from standards
+
+00:04:35.160 --> 00:04:37.600
+and we'll get into execution phase now
+
+00:04:37.600 --> 00:04:40.560
+before we start about the technical
+
+00:04:40.560 --> 00:04:43.919
+stuff the actual API designing part
+
+00:04:43.919 --> 00:04:46.199
+let's talk a little bit about the
+
+00:04:46.199 --> 00:04:49.280
+history of where we are coming from and
+
+00:04:49.280 --> 00:04:51.360
+why we are talking about it so that we
+
+00:04:51.360 --> 00:04:55.560
+have a little more context so in 1990
+
+00:04:55.560 --> 00:04:57.880
+Tim berners Le started a project called
+
+00:04:57.880 --> 00:05:01.520
+the worldwide web to share knowledge
+
+00:05:01.520 --> 00:05:03.720
+with the whole world that was the
+
+00:05:03.720 --> 00:05:06.919
+initial motivation for starting what we
+
+00:05:06.919 --> 00:05:09.840
+call as Internet today and this project
+
+00:05:09.840 --> 00:05:13.120
+was built to facilitate the sharing of
+
+00:05:13.120 --> 00:05:16.080
+knowledge and information globally and
+
+00:05:16.080 --> 00:05:20.360
+with that goal team mesly within a year
+
+00:05:20.360 --> 00:05:23.319
+or so invented all these different
+
+00:05:23.319 --> 00:05:27.479
+concepts or Technologies first one URI
+
+00:05:27.479 --> 00:05:29.720
+what we call as uniform resource
+
+00:05:29.720 --> 00:05:33.479
+identifier second one HTTP the HTTP
+
+00:05:33.479 --> 00:05:36.880
+protocol that uh we use
+
+00:05:36.880 --> 00:05:39.400
+underneath to communicate between client
+
+00:05:39.400 --> 00:05:41.360
+and servers we have already covered how
+
+00:05:41.360 --> 00:05:43.960
+HTTP works and etc etc in previous video
+
+00:05:43.960 --> 00:05:47.280
+so you can check that out third HTML
+
+00:05:47.280 --> 00:05:50.639
+HTML is basically the markup language
+
+00:05:50.639 --> 00:05:54.440
+which we use to construct web pages what
+
+00:05:54.440 --> 00:05:57.280
+you can call is the skeleton of a page
+
+00:05:57.280 --> 00:06:02.000
+fourth the first web server fifth the
+
+00:06:02.000 --> 00:06:06.120
+first web browser and sixth the first
+
+00:06:06.120 --> 00:06:11.880
+what you see is what you get editor an
+
+00:06:11.880 --> 00:06:14.440
+HTML editor which was built directly
+
+00:06:14.440 --> 00:06:18.280
+into the browser now he built all these
+
+00:06:18.280 --> 00:06:21.120
+things which we still use today by the
+
+00:06:21.120 --> 00:06:25.960
+way and we use the advanced and the more
+
+00:06:25.960 --> 00:06:27.960
+developed version of all these
+
+00:06:27.960 --> 00:06:30.479
+Technologies we still use Uris we still
+
+00:06:30.479 --> 00:06:33.639
+use make use of HTTP protocols now uh it
+
+00:06:33.639 --> 00:06:37.080
+started with HTTP 1.1 then now we have
+
+00:06:37.080 --> 00:06:40.680
+HTTP 2.0 and 3.0 etc etc we still make
+
+00:06:40.680 --> 00:06:41.599
+use of
+
+00:06:41.599 --> 00:06:45.280
+HTML right we still use HTML we have a
+
+00:06:45.280 --> 00:06:47.080
+lot of different types of web servers
+
+00:06:47.080 --> 00:06:48.440
+these days we have a lot of different
+
+00:06:48.440 --> 00:06:51.039
+types of browsers these days etc etc and
+
+00:06:51.039 --> 00:06:53.560
+we also have the browsers uh in built
+
+00:06:53.560 --> 00:06:57.680
+HTML editor right so he invented and he
+
+00:06:57.680 --> 00:06:59.680
+came up with all these new technologies
+
+00:06:59.680 --> 00:07:02.400
+and Concepts within an year or so but
+
+00:07:02.400 --> 00:07:07.240
+soon now the problem arises the problem
+
+00:07:07.240 --> 00:07:12.319
+was the project which was known as the
+
+00:07:12.319 --> 00:07:14.800
+worldwide web was headed towards
+
+00:07:14.800 --> 00:07:16.840
+breakdown because of the exponential
+
+00:07:16.840 --> 00:07:19.120
+growth of its user base within a short
+
+00:07:19.120 --> 00:07:22.039
+period of time a lot of users a lot of
+
+00:07:22.039 --> 00:07:24.800
+people started using this new technology
+
+00:07:24.800 --> 00:07:27.560
+which is known as the worldwide web and
+
+00:07:27.560 --> 00:07:30.440
+the Creator uh Team Bal Le he had not
+
+00:07:30.440 --> 00:07:34.639
+accounted for all this uh scale all this
+
+00:07:34.639 --> 00:07:36.840
+number of users when he was building the
+
+00:07:36.840 --> 00:07:39.479
+project this was not accounted for so to
+
+00:07:39.479 --> 00:07:43.160
+scale the web to accommodate this large
+
+00:07:43.160 --> 00:07:46.840
+user base new techniques standards and
+
+00:07:46.840 --> 00:07:49.199
+components had to be introduced the
+
+00:07:49.199 --> 00:07:53.039
+previous one the all the mindsets and
+
+00:07:53.039 --> 00:07:54.800
+all the Technologies and all the
+
+00:07:54.800 --> 00:07:57.720
+planning that went behind creating or
+
+00:07:57.720 --> 00:07:59.800
+coming up with all these Technologies
+
+00:07:59.800 --> 00:08:02.879
+was not enough to scale the web to
+
+00:08:02.879 --> 00:08:05.400
+account for the huge user base that it
+
+00:08:05.400 --> 00:08:08.120
+was acquiring every day it was scaling
+
+00:08:08.120 --> 00:08:11.080
+exponentially now at this point we have
+
+00:08:11.080 --> 00:08:13.720
+one other major contributor to the
+
+00:08:13.720 --> 00:08:16.400
+project web so around
+
+00:08:16.400 --> 00:08:20.120
+1993 Roy Fielding the co-founder of the
+
+00:08:20.120 --> 00:08:23.120
+Apache HTTP server project became
+
+00:08:23.120 --> 00:08:25.000
+concerned about the web scalability
+
+00:08:25.000 --> 00:08:27.280
+problem that we just talked about the
+
+00:08:27.280 --> 00:08:30.199
+web was not ready to accommodate this
+
+00:08:30.199 --> 00:08:32.760
+large user base the thousands and
+
+00:08:32.760 --> 00:08:35.599
+thousands of users and people that were
+
+00:08:35.599 --> 00:08:37.719
+using the worldwide web project every
+
+00:08:37.719 --> 00:08:40.680
+day to address this issue uh and make
+
+00:08:40.680 --> 00:08:43.440
+the worldwide web more scalable he
+
+00:08:43.440 --> 00:08:45.480
+proposed a couple of
+
+00:08:45.480 --> 00:08:47.880
+constraints that could help achieve the
+
+00:08:47.880 --> 00:08:50.880
+goal and these constraints are number
+
+00:08:50.880 --> 00:08:53.680
+one client server which we still follow
+
+00:08:53.680 --> 00:08:56.080
+by the way the client server model this
+
+00:08:56.080 --> 00:08:58.480
+constraint basically emphasizes the
+
+00:08:58.480 --> 00:09:00.480
+separation of con concerns between the
+
+00:09:00.480 --> 00:09:04.320
+client and the server the client handles
+
+00:09:04.320 --> 00:09:06.720
+all the user interface the user
+
+00:09:06.720 --> 00:09:09.480
+experience while the server manages data
+
+00:09:09.480 --> 00:09:11.920
+storage and business logic which we also
+
+00:09:11.920 --> 00:09:15.399
+call as the front end and back end this
+
+00:09:15.399 --> 00:09:17.959
+separation allows each component to
+
+00:09:17.959 --> 00:09:21.040
+evolve independently and to improve
+
+00:09:21.040 --> 00:09:23.839
+scalability that's the first constraint
+
+00:09:23.839 --> 00:09:26.120
+the second constraint is uniform
+
+00:09:26.120 --> 00:09:29.440
+interface this constraint simplifies the
+
+00:09:29.440 --> 00:09:31.399
+overall system architecture by
+
+00:09:31.399 --> 00:09:34.760
+establishing a standardized way a
+
+00:09:34.760 --> 00:09:37.760
+standardized way of components different
+
+00:09:37.760 --> 00:09:39.920
+different components that the web
+
+00:09:39.920 --> 00:09:42.959
+comprises of to communicate with each
+
+00:09:42.959 --> 00:09:46.160
+other it also includes uh four subc
+
+00:09:46.160 --> 00:09:49.120
+constraints which are called resource
+
+00:09:49.120 --> 00:09:51.680
+identification resource manipulation
+
+00:09:51.680 --> 00:09:52.920
+through
+
+00:09:52.920 --> 00:09:55.600
+representation self-descriptive messages
+
+00:09:55.600 --> 00:09:57.240
+and Hyper media as the engine of
+
+00:09:57.240 --> 00:09:59.680
+application State we have also sub
+
+00:09:59.680 --> 00:10:01.640
+constraints under this one the uniform
+
+00:10:01.640 --> 00:10:03.480
+interface the philosophy of uniform
+
+00:10:03.480 --> 00:10:05.880
+interface the uniformity provides a
+
+00:10:05.880 --> 00:10:08.279
+consistent interface across all the
+
+00:10:08.279 --> 00:10:11.320
+services third one layered system now
+
+00:10:11.320 --> 00:10:14.480
+this says that the architecture composed
+
+00:10:14.480 --> 00:10:17.040
+of hierarchical layers and each layer
+
+00:10:17.040 --> 00:10:19.120
+can only see and interact with the
+
+00:10:19.120 --> 00:10:22.200
+immediate layer below it and this allows
+
+00:10:22.200 --> 00:10:24.480
+for better scalability security and the
+
+00:10:24.480 --> 00:10:27.120
+ability to add intermediate components
+
+00:10:27.120 --> 00:10:31.120
+like load balancers and prox servers Etc
+
+00:10:31.120 --> 00:10:34.440
+which we use today to scale our web
+
+00:10:34.440 --> 00:10:37.480
+applications to cater to millions of
+
+00:10:37.480 --> 00:10:41.120
+users right and and this happens without
+
+00:10:41.120 --> 00:10:42.480
+affecting the system's core
+
+00:10:42.480 --> 00:10:46.360
+functionality now fourth cach cach uh
+
+00:10:46.360 --> 00:10:48.240
+responses from the server must be
+
+00:10:48.240 --> 00:10:51.200
+explicitly labeled as the cachable or
+
+00:10:51.200 --> 00:10:52.959
+non-cashable that's what this constraint
+
+00:10:52.959 --> 00:10:55.079
+says the server should label different
+
+00:10:55.079 --> 00:10:57.639
+different responses as whether it should
+
+00:10:57.639 --> 00:11:01.320
+be cached or not by the client and when
+
+00:11:01.320 --> 00:11:04.839
+the clients need they can cash the
+
+00:11:04.839 --> 00:11:07.880
+responses which helps reduce the server
+
+00:11:07.880 --> 00:11:10.600
+load uh improve Network efficiency and
+
+00:11:10.600 --> 00:11:12.839
+enhance the user experience by providing
+
+00:11:12.839 --> 00:11:17.360
+faster response times now fifth one is
+
+00:11:17.360 --> 00:11:19.600
+stateless now stateless we have already
+
+00:11:19.600 --> 00:11:22.600
+covered in a much more depth in the
+
+00:11:22.600 --> 00:11:24.839
+previous video I think it was the HTTP
+
+00:11:24.839 --> 00:11:27.560
+video uh this basically means that each
+
+00:11:27.560 --> 00:11:30.880
+request from the client to the server
+
+00:11:30.880 --> 00:11:33.079
+must contain all the information
+
+00:11:33.079 --> 00:11:35.760
+necessary to understand the and process
+
+00:11:35.760 --> 00:11:38.040
+the request the server basically will
+
+00:11:38.040 --> 00:11:40.800
+not remember what your previous request
+
+00:11:40.800 --> 00:11:42.959
+was about with each request you have to
+
+00:11:42.959 --> 00:11:45.560
+include all the information necessary uh
+
+00:11:45.560 --> 00:11:47.560
+so that the server can identify you and
+
+00:11:47.560 --> 00:11:50.200
+the server can take your data understand
+
+00:11:50.200 --> 00:11:53.279
+it and process it that's what stateless
+
+00:11:53.279 --> 00:11:56.040
+means and the server does not store any
+
+00:11:56.040 --> 00:11:59.320
+client context between requests and this
+
+00:11:59.320 --> 00:12:02.399
+in turn improves reliability scalability
+
+00:12:02.399 --> 00:12:04.639
+and visibility since any server can
+
+00:12:04.639 --> 00:12:06.920
+handle the request let's say you are
+
+00:12:06.920 --> 00:12:09.839
+scaling your web application and you
+
+00:12:09.839 --> 00:12:12.200
+have added two more servers and there is
+
+00:12:12.200 --> 00:12:14.079
+a load balancer in between which
+
+00:12:14.079 --> 00:12:16.279
+forwards your traffic depending on
+
+00:12:16.279 --> 00:12:17.880
+different different algorithm like round
+
+00:12:17.880 --> 00:12:20.760
+robin etc etc and because of this
+
+00:12:20.760 --> 00:12:25.360
+stateless constraint all the servers can
+
+00:12:25.360 --> 00:12:27.959
+process request from the same client
+
+00:12:27.959 --> 00:12:31.000
+because of the statelessness nature of
+
+00:12:31.000 --> 00:12:33.760
+the web because all the requests consist
+
+00:12:33.760 --> 00:12:35.279
+all the information that the server
+
+00:12:35.279 --> 00:12:39.240
+needs to process the data and the sixth
+
+00:12:39.240 --> 00:12:42.959
+one which is code on demand this is an
+
+00:12:42.959 --> 00:12:45.680
+optional one uh which means that servers
+
+00:12:45.680 --> 00:12:47.680
+can temporarily extend client
+
+00:12:47.680 --> 00:12:49.519
+functionality by transferring executable
+
+00:12:49.519 --> 00:12:53.360
+code like JavaScript to the client and
+
+00:12:53.360 --> 00:12:55.120
+this is only an optional constraint in
+
+00:12:55.120 --> 00:12:55.959
+rest
+
+00:12:55.959 --> 00:12:58.199
+architecture because it provides
+
+00:12:58.199 --> 00:13:00.160
+flexibility to add client side
+
+00:13:00.160 --> 00:13:02.560
+functionality when we need it uh while
+
+00:13:02.560 --> 00:13:04.279
+maintaining other constraints and etc
+
+00:13:04.279 --> 00:13:07.480
+etc this is not something you will see
+
+00:13:07.480 --> 00:13:10.360
+getting used heavily these six are
+
+00:13:10.360 --> 00:13:13.120
+basically all the constraints that Roy
+
+00:13:13.120 --> 00:13:16.160
+Fielding came up with to solve the
+
+00:13:16.160 --> 00:13:19.320
+problem of scalability in web and later
+
+00:13:19.320 --> 00:13:23.000
+on Fielding worked with Team Berner Le
+
+00:13:23.000 --> 00:13:26.000
+and both of them together worked to
+
+00:13:26.000 --> 00:13:29.360
+increase the scalability of web and and
+
+00:13:29.360 --> 00:13:32.079
+to standardize their designs and
+
+00:13:32.079 --> 00:13:35.360
+together they wrote a specification for
+
+00:13:35.360 --> 00:13:39.000
+the new version of HTTP which we today
+
+00:13:39.000 --> 00:13:43.800
+know as HTTP 1.1 the first major version
+
+00:13:43.800 --> 00:13:46.120
+the first standard version of the HTTP
+
+00:13:46.120 --> 00:13:50.839
+protocol and then in the year 2000 after
+
+00:13:50.839 --> 00:13:54.399
+the scalability crisis of web was avered
+
+00:13:54.399 --> 00:13:57.160
+Fielding Roy Fielding named and
+
+00:13:57.160 --> 00:14:00.480
+described the web's architecture style
+
+00:14:00.480 --> 00:14:03.800
+in his PhD dissertation and it was
+
+00:14:03.800 --> 00:14:07.279
+called as rest representational State
+
+00:14:07.279 --> 00:14:09.839
+transfer which was Roy fielding's PhD
+
+00:14:09.839 --> 00:14:12.279
+dissertation that was the name that
+
+00:14:12.279 --> 00:14:14.680
+Fielding gave to his description of the
+
+00:14:14.680 --> 00:14:18.240
+web architectural style and which today
+
+00:14:18.240 --> 00:14:22.920
+we know as rest apis and if you go and
+
+00:14:22.920 --> 00:14:27.680
+search Roy Fielding rest paper you can
+
+00:14:27.680 --> 00:14:30.920
+directly open this and and read the
+
+00:14:30.920 --> 00:14:34.519
+first document that was written about
+
+00:14:34.519 --> 00:14:38.000
+Rest apis by ra fielding and you can get
+
+00:14:38.000 --> 00:14:40.639
+more insight more context and what uh
+
+00:14:40.639 --> 00:14:43.040
+LED them to come up with all these
+
+00:14:43.040 --> 00:14:44.920
+patterns come up with all these Concepts
+
+00:14:44.920 --> 00:14:47.000
+etc etc right it is a must read if you
+
+00:14:47.000 --> 00:14:48.959
+are a backend engineer reading this
+
+00:14:48.959 --> 00:14:52.519
+gives you a lot of context about where
+
+00:14:52.519 --> 00:14:54.959
+all these Technologies originated from
+
+00:14:54.959 --> 00:14:56.759
+all these Technologies patterns
+
+00:14:56.759 --> 00:15:00.040
+standards that we have today okay great
+
+00:15:00.040 --> 00:15:04.759
+now that brings us to why is it called a
+
+00:15:04.759 --> 00:15:08.000
+rest API what does it actually mean if
+
+00:15:08.000 --> 00:15:11.120
+you read the paper that was uh written
+
+00:15:11.120 --> 00:15:12.800
+by Roy Fielding you'll definitely get
+
+00:15:12.800 --> 00:15:15.800
+the idea why was he calling it rest
+
+00:15:15.800 --> 00:15:17.959
+architecture or restful architecture or
+
+00:15:17.959 --> 00:15:21.639
+rest API but if you want to make it
+
+00:15:21.639 --> 00:15:25.440
+brief why the name rest why the name
+
+00:15:25.440 --> 00:15:28.399
+representational State transfer then we
+
+00:15:28.399 --> 00:15:34.120
+can up with some points number one is
+
+00:15:34.120 --> 00:15:36.680
+representational the first part of this
+
+00:15:36.680 --> 00:15:40.199
+name r which means representation this
+
+00:15:40.199 --> 00:15:43.040
+basically means that resources on the
+
+00:15:43.040 --> 00:15:45.399
+internet resources on the web which
+
+00:15:45.399 --> 00:15:48.319
+means data or objects are represented in
+
+00:15:48.319 --> 00:15:49.880
+a specific
+
+00:15:49.880 --> 00:15:52.519
+format they have a specific
+
+00:15:52.519 --> 00:15:54.600
+representation depending on the specific
+
+00:15:54.600 --> 00:15:58.040
+servers and specific clients and these
+
+00:15:58.040 --> 00:15:59.920
+representations can be in various
+
+00:15:59.920 --> 00:16:01.920
+formats it can be in
+
+00:16:01.920 --> 00:16:04.720
+Json that is the most popular uh
+
+00:16:04.720 --> 00:16:06.880
+representation format that we have these
+
+00:16:06.880 --> 00:16:09.800
+days but we also have
+
+00:16:09.800 --> 00:16:14.639
+XML and we also have HTML so different
+
+00:16:14.639 --> 00:16:16.880
+different representations depending on
+
+00:16:16.880 --> 00:16:18.920
+different different context for example
+
+00:16:18.920 --> 00:16:21.120
+a server to server communication will
+
+00:16:21.120 --> 00:16:23.959
+depend on the Json based representation
+
+00:16:23.959 --> 00:16:26.600
+while a server to client based
+
+00:16:26.600 --> 00:16:29.160
+communication depend on the HTML ml
+
+00:16:29.160 --> 00:16:31.720
+based communication right that's what
+
+00:16:31.720 --> 00:16:34.560
+representation means when we are talking
+
+00:16:34.560 --> 00:16:37.120
+about web's architecture the rest API
+
+00:16:37.120 --> 00:16:39.959
+architecture the same resource can have
+
+00:16:39.959 --> 00:16:41.959
+different representation based on the
+
+00:16:41.959 --> 00:16:45.920
+client's needs so a user for example
+
+00:16:45.920 --> 00:16:48.279
+let's say we have a user resource which
+
+00:16:48.279 --> 00:16:49.720
+might have different different fields an
+
+00:16:49.720 --> 00:16:55.600
+ID field a name field a created at field
+
+00:16:55.600 --> 00:17:00.440
+etc etc so let's say we have a user
+
+00:17:00.440 --> 00:17:03.440
+resource a database resource let's
+
+00:17:03.440 --> 00:17:07.360
+assume so a user resource this can have
+
+00:17:07.360 --> 00:17:08.679
+different different representation
+
+00:17:08.679 --> 00:17:10.120
+depending on different different clients
+
+00:17:10.120 --> 00:17:12.319
+let's say this can be represented as a
+
+00:17:12.319 --> 00:17:15.600
+Json right for an API client let's say
+
+00:17:15.600 --> 00:17:17.400
+another server is making a request to
+
+00:17:17.400 --> 00:17:19.959
+get this object or get this resource
+
+00:17:19.959 --> 00:17:22.400
+then this can have a Json based
+
+00:17:22.400 --> 00:17:25.720
+representation but if we want to send
+
+00:17:25.720 --> 00:17:29.600
+some uh UI data to the browser then we
+
+00:17:29.600 --> 00:17:32.679
+can represent this as an HTML document
+
+00:17:32.679 --> 00:17:35.280
+or as some kind of HTML representation
+
+00:17:35.280 --> 00:17:37.440
+right for the client which is a web
+
+00:17:37.440 --> 00:17:39.880
+browser so that's what we mean by
+
+00:17:39.880 --> 00:17:41.919
+representational in the restful
+
+00:17:41.919 --> 00:17:43.960
+architecture coming back to the second
+
+00:17:43.960 --> 00:17:46.520
+part state representational state
+
+00:17:46.520 --> 00:17:48.760
+transfer so what do we mean by state
+
+00:17:48.760 --> 00:17:51.360
+here State basically refers to the
+
+00:17:51.360 --> 00:17:54.520
+current condition or attributes of a
+
+00:17:54.520 --> 00:17:57.360
+particular resource the current property
+
+00:17:57.360 --> 00:17:59.679
+of a resource the state of the resource
+
+00:17:59.679 --> 00:18:02.720
+and each resource let's say we had a
+
+00:18:02.720 --> 00:18:05.520
+user resource here so each resource has
+
+00:18:05.520 --> 00:18:08.120
+a state that can be transferred between
+
+00:18:08.120 --> 00:18:11.520
+client and server and the state is
+
+00:18:11.520 --> 00:18:14.919
+driven by the resource representation so
+
+00:18:14.919 --> 00:18:18.480
+taking an example let's say we have a uh
+
+00:18:18.480 --> 00:18:21.400
+e-commerce site let's say we have Amazon
+
+00:18:21.400 --> 00:18:24.159
+we have Amazon and we have a shopping
+
+00:18:24.159 --> 00:18:26.240
+cart in the cart we have a couple of
+
+00:18:26.240 --> 00:18:30.240
+items so a shopping cart State includes
+
+00:18:30.240 --> 00:18:32.919
+all the items the quantities of the
+
+00:18:32.919 --> 00:18:37.159
+items and the total price so that we can
+
+00:18:37.159 --> 00:18:39.919
+call as a state of a particular resource
+
+00:18:39.919 --> 00:18:42.200
+of a particular module that we have in
+
+00:18:42.200 --> 00:18:45.320
+our web application that is transferred
+
+00:18:45.320 --> 00:18:47.520
+between a client and a server with each
+
+00:18:47.520 --> 00:18:52.480
+API call and the last part which is
+
+00:18:52.480 --> 00:18:55.520
+transfer representational State transfer
+
+00:18:55.520 --> 00:18:57.400
+the third part talks about transfer what
+
+00:18:57.400 --> 00:19:00.320
+does transfer mean so transfer basically
+
+00:19:00.320 --> 00:19:03.120
+indicates the movement of resource the
+
+00:19:03.120 --> 00:19:05.120
+movement of resource representations
+
+00:19:05.120 --> 00:19:07.640
+between client and server so obviously
+
+00:19:07.640 --> 00:19:10.120
+since we have a client server model the
+
+00:19:10.120 --> 00:19:12.360
+primary intention of that is sending
+
+00:19:12.360 --> 00:19:14.520
+data between client and server and the
+
+00:19:14.520 --> 00:19:17.120
+client and server can exchange different
+
+00:19:17.120 --> 00:19:20.039
+representations of the same resource we
+
+00:19:20.039 --> 00:19:22.960
+have a client here and we have a server
+
+00:19:22.960 --> 00:19:26.360
+here and the transfer of data happens uh
+
+00:19:26.360 --> 00:19:29.320
+through a common standard which is
+
+00:19:29.320 --> 00:19:33.120
+HTTP and we have uh different different
+
+00:19:33.120 --> 00:19:36.120
+methods associated with that which is
+
+00:19:36.120 --> 00:19:40.360
+get post uh put delete patch options
+
+00:19:40.360 --> 00:19:43.360
+head etc etc right we have all these
+
+00:19:43.360 --> 00:19:46.400
+different different uh methods which we
+
+00:19:46.400 --> 00:19:49.720
+use to send data between client and
+
+00:19:49.720 --> 00:19:51.880
+server for example when you get a web
+
+00:19:51.880 --> 00:19:54.919
+page when you uh send a get request to a
+
+00:19:54.919 --> 00:19:57.400
+server for a web page you are
+
+00:19:57.400 --> 00:19:59.760
+transferring a repres presentation from
+
+00:19:59.760 --> 00:20:03.760
+server to client using an common HTTP
+
+00:20:03.760 --> 00:20:07.000
+method which is get so when we combine
+
+00:20:07.000 --> 00:20:09.440
+this when we combine all these three
+
+00:20:09.440 --> 00:20:11.480
+elements uh which is called
+
+00:20:11.480 --> 00:20:15.039
+representational State transfer or also
+
+00:20:15.039 --> 00:20:18.280
+known as rest or restful or rest API
+
+00:20:18.280 --> 00:20:21.960
+this describes an architectural style
+
+00:20:21.960 --> 00:20:25.840
+where one resources are representated in
+
+00:20:25.840 --> 00:20:27.440
+different formats we have different
+
+00:20:27.440 --> 00:20:29.120
+different formats we have J on we have
+
+00:20:29.120 --> 00:20:32.080
+HTML we have XML etc etc first thing is
+
+00:20:32.080 --> 00:20:33.760
+resources have different different
+
+00:20:33.760 --> 00:20:36.240
+formats second the state of these
+
+00:20:36.240 --> 00:20:38.880
+resources can be transferred between
+
+00:20:38.880 --> 00:20:41.000
+server and client client and server
+
+00:20:41.000 --> 00:20:43.480
+first is the format of the resource the
+
+00:20:43.480 --> 00:20:45.960
+second is the state of the resource
+
+00:20:45.960 --> 00:20:49.080
+third clients and servers communicate
+
+00:20:49.080 --> 00:20:51.440
+between each other by sharing these
+
+00:20:51.440 --> 00:20:54.880
+representations of a resource okay the
+
+00:20:54.880 --> 00:20:57.400
+representations can be different but the
+
+00:20:57.400 --> 00:20:59.400
+idea is client and server communicate
+
+00:20:59.400 --> 00:21:01.240
+with each other using these
+
+00:21:01.240 --> 00:21:04.240
+representations and third the system
+
+00:21:04.240 --> 00:21:06.640
+this whole system follows specific
+
+00:21:06.640 --> 00:21:09.000
+constraints specific constraints to make
+
+00:21:09.000 --> 00:21:12.440
+the whole workflow more scalable right
+
+00:21:12.440 --> 00:21:14.799
+which we have already discussed so
+
+00:21:14.799 --> 00:21:19.440
+that's what we mean by restful API or
+
+00:21:19.440 --> 00:21:22.200
+rest architecture that's the history
+
+00:21:22.200 --> 00:21:26.600
+behind uh where and when and how we came
+
+00:21:26.600 --> 00:21:29.080
+up with this whole architecture this
+
+00:21:29.080 --> 00:21:32.240
+whole model of representing resources
+
+00:21:32.240 --> 00:21:33.840
+and transferring resources between
+
+00:21:33.840 --> 00:21:36.080
+client and servers and different
+
+00:21:36.080 --> 00:21:38.400
+different formats etc etc right this is
+
+00:21:38.400 --> 00:21:41.120
+all the theory that you need to
+
+00:21:41.120 --> 00:21:42.799
+understand on a very high level you
+
+00:21:42.799 --> 00:21:45.320
+don't need to remember any of it but
+
+00:21:45.320 --> 00:21:47.200
+this gives you a little bit of context
+
+00:21:47.200 --> 00:21:50.200
+of where and how we came up with all
+
+00:21:50.200 --> 00:21:53.000
+these things and where are we currently
+
+00:21:53.000 --> 00:21:56.600
+let's start with a URL and this is what
+
+00:21:56.600 --> 00:22:00.120
+a typical high level structure of a URL
+
+00:22:00.120 --> 00:22:02.960
+looks like know in any website that we
+
+00:22:02.960 --> 00:22:05.559
+visit this part what we call is the
+
+00:22:05.559 --> 00:22:09.200
+scheme uh whether it can be HTTP or it
+
+00:22:09.200 --> 00:22:11.880
+can be https the secure version the
+
+00:22:11.880 --> 00:22:15.080
+encrypted version then we have the
+
+00:22:15.080 --> 00:22:17.960
+authority or the domain it can also have
+
+00:22:17.960 --> 00:22:19.919
+a subdomain but in this case we have the
+
+00:22:19.919 --> 00:22:22.520
+main domain which is sly.
+
+00:22:22.520 --> 00:22:25.919
+XYZ then we have the resource or the
+
+00:22:25.919 --> 00:22:29.840
+path so this part uh uh is called the
+
+00:22:29.840 --> 00:22:32.679
+resource that we are trying to access
+
+00:22:32.679 --> 00:22:36.000
+and this symbol the forward slash symbol
+
+00:22:36.000 --> 00:22:39.200
+represents a hierarchical relationship
+
+00:22:39.200 --> 00:22:41.880
+between different resources and then we
+
+00:22:41.880 --> 00:22:45.159
+have the query parameters which we use
+
+00:22:45.159 --> 00:22:50.039
+in usually get apis to pass some kind of
+
+00:22:50.039 --> 00:22:52.799
+key value pairs to give more information
+
+00:22:52.799 --> 00:22:56.720
+to server about uh some kind of filters
+
+00:22:56.720 --> 00:23:01.320
+parameters etc etc then we have
+
+00:23:01.320 --> 00:23:05.559
+fragments uh this section usually uh
+
+00:23:05.559 --> 00:23:07.960
+navigates you to a particular section of
+
+00:23:07.960 --> 00:23:11.360
+a web page if this is present in the URL
+
+00:23:11.360 --> 00:23:13.279
+when you first time navigate to a web
+
+00:23:13.279 --> 00:23:17.120
+page if you have a fragment then the
+
+00:23:17.120 --> 00:23:20.240
+browser Scrolls you to that part of the
+
+00:23:20.240 --> 00:23:23.720
+page okay so this is what a typical uh
+
+00:23:23.720 --> 00:23:27.120
+website URL looks like now we since we
+
+00:23:27.120 --> 00:23:29.360
+are talking about apis and best apis
+
+00:23:29.360 --> 00:23:32.840
+starting from this what would a an API
+
+00:23:32.840 --> 00:23:37.400
+URL or an API route will look like so we
+
+00:23:37.400 --> 00:23:39.679
+can start from this we will obviously
+
+00:23:39.679 --> 00:23:42.320
+have the scheme so let's imagine we have
+
+00:23:42.320 --> 00:23:44.360
+the encrypted version the secure version
+
+00:23:44.360 --> 00:23:47.760
+htps then we will have a subdomain so
+
+00:23:47.760 --> 00:23:50.440
+I'm talking about the industri standard
+
+00:23:50.440 --> 00:23:52.720
+right this is not a rule uh this is more
+
+00:23:52.720 --> 00:23:55.840
+of a standard or best practices that
+
+00:23:55.840 --> 00:23:58.720
+most companies follow uh when they are
+
+00:23:58.720 --> 00:24:00.640
+implementing when they're creating their
+
+00:24:00.640 --> 00:24:02.760
+backends so usually it starts with a
+
+00:24:02.760 --> 00:24:06.279
+subdomain of the main with a subdomain
+
+00:24:06.279 --> 00:24:12.840
+of API so API dot let's say example
+
+00:24:12.840 --> 00:24:17.000
+example.com okay this is the subdomain
+
+00:24:17.000 --> 00:24:20.159
+part subdomain part then we have
+
+00:24:20.159 --> 00:24:23.440
+versioning most apis implement or follow
+
+00:24:23.440 --> 00:24:25.080
+some kind of versioning pattern and
+
+00:24:25.080 --> 00:24:28.440
+usually through routes so this will
+
+00:24:28.440 --> 00:24:32.159
+follow something like V1 or V2 etc etc
+
+00:24:32.159 --> 00:24:35.880
+then we reach the path or the resource
+
+00:24:35.880 --> 00:24:38.520
+that we are trying to access so let's
+
+00:24:38.520 --> 00:24:42.840
+imagine it is a it is an API which is
+
+00:24:42.840 --> 00:24:45.760
+like good reads if you are aware of good
+
+00:24:45.760 --> 00:24:48.960
+read it's a platform where there are a
+
+00:24:48.960 --> 00:24:51.039
+lot of books there are a lot of authors
+
+00:24:51.039 --> 00:24:53.360
+and books are associated with authors
+
+00:24:53.360 --> 00:24:56.600
+you can provide your reviews feedbacks
+
+00:24:56.600 --> 00:24:58.679
+etc etc it's a whole community about
+
+00:24:58.679 --> 00:25:02.320
+readers and authors and books Etc if
+
+00:25:02.320 --> 00:25:07.360
+this API is of good RS then an apaa
+
+00:25:07.360 --> 00:25:10.520
+which fetches all the list of books will
+
+00:25:10.520 --> 00:25:13.159
+have something of a structure like this
+
+00:25:13.159 --> 00:25:15.240
+so then we write the name of the
+
+00:25:15.240 --> 00:25:20.399
+resource so book now the first rule is
+
+00:25:20.399 --> 00:25:23.080
+in an API when you're designing a route
+
+00:25:23.080 --> 00:25:25.559
+when you're designing an API in the path
+
+00:25:25.559 --> 00:25:28.399
+segment whatever resource that you you
+
+00:25:28.399 --> 00:25:31.000
+are providing whatever resource your
+
+00:25:31.000 --> 00:25:32.679
+client is trying to access or whatever
+
+00:25:32.679 --> 00:25:36.320
+resource the backend is serving that
+
+00:25:36.320 --> 00:25:39.200
+should always be in the plural form it
+
+00:25:39.200 --> 00:25:42.279
+is a standard that all the resources in
+
+00:25:42.279 --> 00:25:44.559
+your path segment of the URL should be
+
+00:25:44.559 --> 00:25:47.120
+of plural form so ideally it should be
+
+00:25:47.120 --> 00:25:50.200
+books okay then we have this API uh
+
+00:25:50.200 --> 00:25:52.799
+which has the subdomain api. example.com
+
+00:25:52.799 --> 00:25:55.240
+SL we have the versioning here and then
+
+00:25:55.240 --> 00:25:58.880
+we have books this is an API to list all
+
+00:25:58.880 --> 00:26:02.320
+the books to fetch the list of all books
+
+00:26:02.320 --> 00:26:06.120
+similarly we can have another API so
+
+00:26:06.120 --> 00:26:10.279
+let's say we remove this this this let's
+
+00:26:10.279 --> 00:26:14.640
+say we have another AP which fetches a
+
+00:26:14.640 --> 00:26:19.480
+single book so up to this point we have
+
+00:26:19.480 --> 00:26:23.240
+bit constant right uh of course the we
+
+00:26:23.240 --> 00:26:25.600
+can have different different versions of
+
+00:26:25.600 --> 00:26:28.480
+the same API but for the sake of this
+
+00:26:28.480 --> 00:26:31.240
+example let's imagine up to this point
+
+00:26:31.240 --> 00:26:33.799
+we are in the version one only and this
+
+00:26:33.799 --> 00:26:35.880
+part is constant we will have the scheme
+
+00:26:35.880 --> 00:26:38.080
+https then we will have the subdomain
+
+00:26:38.080 --> 00:26:41.159
+api. example.com then we'll have the
+
+00:26:41.159 --> 00:26:43.279
+version in which is the V1 but in the
+
+00:26:43.279 --> 00:26:45.880
+second API we want to fetch the
+
+00:26:45.880 --> 00:26:48.360
+information for a single book so what
+
+00:26:48.360 --> 00:26:50.679
+will the path look like now there is one
+
+00:26:50.679 --> 00:26:53.000
+mistake here which most people do is
+
+00:26:53.000 --> 00:26:55.000
+since we are fetching the information of
+
+00:26:55.000 --> 00:26:58.840
+single book uh people make this as a
+
+00:26:58.840 --> 00:27:01.919
+singular now right they make this slash
+
+00:27:01.919 --> 00:27:04.200
+book or then whatever the book ID etc
+
+00:27:04.200 --> 00:27:07.880
+etc you should not do that because um
+
+00:27:07.880 --> 00:27:09.240
+even though you are fetching the
+
+00:27:09.240 --> 00:27:11.559
+information of a single book but the
+
+00:27:11.559 --> 00:27:14.640
+resource that it is concerned about this
+
+00:27:14.640 --> 00:27:17.960
+resource which is the book resource that
+
+00:27:17.960 --> 00:27:22.240
+is represented as a plural noun when we
+
+00:27:22.240 --> 00:27:23.840
+are dealing with path segments in the
+
+00:27:23.840 --> 00:27:27.399
+URL so even if this is about a single
+
+00:27:27.399 --> 00:27:30.520
+book we have to put we have to make it
+
+00:27:30.520 --> 00:27:33.760
+plural here so it will still be books
+
+00:27:33.760 --> 00:27:38.440
+then we have the ID now uh since we are
+
+00:27:38.440 --> 00:27:40.880
+talking about URLs one thing that you
+
+00:27:40.880 --> 00:27:43.760
+have to uh keep in mind when you're are
+
+00:27:43.760 --> 00:27:46.840
+designing apis are the readability the
+
+00:27:46.840 --> 00:27:49.960
+representation of URLs in browsers or
+
+00:27:49.960 --> 00:27:51.760
+different different client environments
+
+00:27:51.760 --> 00:27:54.000
+couple of things that you have to
+
+00:27:54.000 --> 00:27:57.760
+remember is you should not put spaces or
+
+00:27:57.760 --> 00:28:00.399
+under scores etc etc these characters in
+
+00:28:00.399 --> 00:28:04.720
+a URL whether it can be a uh slug or
+
+00:28:04.720 --> 00:28:07.600
+whether it can be an ID know whatever
+
+00:28:07.600 --> 00:28:09.919
+part that you're dealing with for a
+
+00:28:09.919 --> 00:28:12.960
+route you should not put spaces or
+
+00:28:12.960 --> 00:28:16.840
+underscores in a URL the thumb roll is
+
+00:28:16.840 --> 00:28:19.000
+if you have a phrase which has spaces
+
+00:28:19.000 --> 00:28:21.279
+and you want to put that into the URL
+
+00:28:21.279 --> 00:28:24.799
+let's say uh we have this API and we
+
+00:28:24.799 --> 00:28:26.279
+want to fetch the information of a
+
+00:28:26.279 --> 00:28:28.120
+single book and we want to fet the
+
+00:28:28.120 --> 00:28:30.360
+information using the slug of the book
+
+00:28:30.360 --> 00:28:35.279
+now slug is basically the name or some
+
+00:28:35.279 --> 00:28:38.120
+property of the book let's say the name
+
+00:28:38.120 --> 00:28:41.640
+of this book is Harry Potter the name of
+
+00:28:41.640 --> 00:28:45.720
+this book is Harry Potter now the slug
+
+00:28:45.720 --> 00:28:50.519
+of this book will be a human readable
+
+00:28:50.519 --> 00:28:53.760
+representation of some property of that
+
+00:28:53.760 --> 00:28:57.559
+resource which is ideal to put inside a
+
+00:28:57.559 --> 00:28:58.880
+URL
+
+00:28:58.880 --> 00:29:01.519
+which means first thing that we do to
+
+00:29:01.519 --> 00:29:04.640
+convert this into a slug is we make all
+
+00:29:04.640 --> 00:29:07.240
+of this a small case even though we can
+
+00:29:07.240 --> 00:29:10.559
+put Capital case but because the URL
+
+00:29:10.559 --> 00:29:12.360
+will be traveling to different different
+
+00:29:12.360 --> 00:29:14.519
+environments it will travel to different
+
+00:29:14.519 --> 00:29:16.320
+server environments different client
+
+00:29:16.320 --> 00:29:18.640
+environments different operating system
+
+00:29:18.640 --> 00:29:21.559
+we don't want to mess with the case
+
+00:29:21.559 --> 00:29:24.279
+mismatch etc etc right so first thing
+
+00:29:24.279 --> 00:29:27.600
+that we'll do is we make both of this as
+
+00:29:27.600 --> 00:29:32.240
+smaller is the first change is the part
+
+00:29:32.240 --> 00:29:34.200
+okay this is the first change second
+
+00:29:34.200 --> 00:29:36.519
+every time we have a space we will
+
+00:29:36.519 --> 00:29:40.000
+replace that with a hyphen now we have
+
+00:29:40.000 --> 00:29:43.840
+the final slug which is Harry Potter and
+
+00:29:43.840 --> 00:29:47.840
+now we can put this into a URL so/ book
+
+00:29:47.840 --> 00:29:51.039
+SL Harry Potter one thing that I
+
+00:29:51.039 --> 00:29:53.679
+mentioned a while bag is I said whenever
+
+00:29:53.679 --> 00:29:56.080
+we use this character the forward SL
+
+00:29:56.080 --> 00:29:59.080
+character in a URL uh uh in an API route
+
+00:29:59.080 --> 00:30:01.640
+in a path segment this means there is a
+
+00:30:01.640 --> 00:30:04.720
+hierarchical relationship between these
+
+00:30:04.720 --> 00:30:09.360
+resources so for example this API this
+
+00:30:09.360 --> 00:30:12.159
+says that we have a resource a
+
+00:30:12.159 --> 00:30:14.880
+collection of resource which are called
+
+00:30:14.880 --> 00:30:19.200
+books in our server in our database or
+
+00:30:19.200 --> 00:30:23.039
+wherever your storage is and that is the
+
+00:30:23.039 --> 00:30:25.159
+first level of hierarchy the second
+
+00:30:25.159 --> 00:30:27.480
+level of hierarchy is we want to access
+
+00:30:27.480 --> 00:30:29.720
+one particular resource from that
+
+00:30:29.720 --> 00:30:32.360
+collection of resource that resides in
+
+00:30:32.360 --> 00:30:36.559
+our database or some kind of storage so
+
+00:30:36.559 --> 00:30:39.640
+this is what I meant whenever we use the
+
+00:30:39.640 --> 00:30:42.760
+path segment you have to uh think of
+
+00:30:42.760 --> 00:30:44.880
+this as a hierarchical relationship
+
+00:30:44.880 --> 00:30:47.120
+between different resources okay so I
+
+00:30:47.120 --> 00:30:48.960
+think that's pretty much all the primer
+
+00:30:48.960 --> 00:30:52.159
+about URLs uh that we need to talk about
+
+00:30:52.159 --> 00:30:55.000
+right now we'll of course explore more
+
+00:30:55.000 --> 00:30:57.039
+about how to design your routes in
+
+00:30:57.039 --> 00:30:58.480
+different different apis
+
+00:30:58.480 --> 00:31:00.639
+when we get to the demo part okay so
+
+00:31:00.639 --> 00:31:03.760
+moving on another important concept that
+
+00:31:03.760 --> 00:31:06.480
+we have when we are talking about restas
+
+00:31:06.480 --> 00:31:10.000
+is em potency this is a very important
+
+00:31:10.000 --> 00:31:13.480
+theoretical concept uh of course it has
+
+00:31:13.480 --> 00:31:16.159
+a practical implication but the concept
+
+00:31:16.159 --> 00:31:19.600
+of item potency basically means the
+
+00:31:19.600 --> 00:31:22.279
+property of certain operations in which
+
+00:31:22.279 --> 00:31:24.639
+performing the same action multiple
+
+00:31:24.639 --> 00:31:27.200
+times has the same effect as performing
+
+00:31:27.200 --> 00:31:28.519
+it once
+
+00:31:28.519 --> 00:31:31.480
+which means an action which you have
+
+00:31:31.480 --> 00:31:33.840
+performed using an API call it does not
+
+00:31:33.840 --> 00:31:35.679
+matter how many times you perform that
+
+00:31:35.679 --> 00:31:39.080
+action the effect the side effect the
+
+00:31:39.080 --> 00:31:42.159
+change that happens in that environment
+
+00:31:42.159 --> 00:31:44.240
+Remains the Same it does not matter how
+
+00:31:44.240 --> 00:31:46.159
+many times you perform that action
+
+00:31:46.159 --> 00:31:48.639
+that's what we mean by em potency so in
+
+00:31:48.639 --> 00:31:51.960
+this context in the context uh where we
+
+00:31:51.960 --> 00:31:55.000
+are talking about rest apis item potency
+
+00:31:55.000 --> 00:31:57.039
+basically means it does not matter how
+
+00:31:57.039 --> 00:32:00.039
+many times the client performs a
+
+00:32:00.039 --> 00:32:03.440
+particular request the outcome the
+
+00:32:03.440 --> 00:32:05.399
+result of that request in the server
+
+00:32:05.399 --> 00:32:08.799
+environment Remains the Same so even if
+
+00:32:08.799 --> 00:32:12.360
+I call an API once or I call the API
+
+00:32:12.360 --> 00:32:15.960
+thousand times the outcome of that the
+
+00:32:15.960 --> 00:32:18.919
+result of that should be the same if we
+
+00:32:18.919 --> 00:32:21.279
+call a particular API or a particular
+
+00:32:21.279 --> 00:32:24.120
+action is item poent now as you already
+
+00:32:24.120 --> 00:32:26.080
+know when talking about different
+
+00:32:26.080 --> 00:32:28.440
+different actions that we can perform
+
+00:32:28.440 --> 00:32:33.200
+using API calls we come to the concept
+
+00:32:33.200 --> 00:32:36.760
+of HTTP methods and in the previous
+
+00:32:36.760 --> 00:32:38.960
+video of HTTP we have already discussed
+
+00:32:38.960 --> 00:32:41.080
+this in depth what are the different
+
+00:32:41.080 --> 00:32:42.880
+types of methods how they work what are
+
+00:32:42.880 --> 00:32:45.480
+the properties Etc ET so we have around
+
+00:32:45.480 --> 00:32:49.880
+five major kinds of methods that we use
+
+00:32:49.880 --> 00:32:52.279
+to handle different different data
+
+00:32:52.279 --> 00:32:56.039
+operations okay we have get we have post
+
+00:32:56.039 --> 00:32:59.760
+we have put we have patch and we have
+
+00:32:59.760 --> 00:33:02.639
+delete okay these are the five major
+
+00:33:02.639 --> 00:33:04.440
+methods we have other methods also head
+
+00:33:04.440 --> 00:33:07.639
+and options etc etc which um head is
+
+00:33:07.639 --> 00:33:10.440
+used to patch the headers information
+
+00:33:10.440 --> 00:33:13.600
+and options is used to uh options is
+
+00:33:13.600 --> 00:33:15.760
+used in our course flow to find out
+
+00:33:15.760 --> 00:33:17.519
+whether the origin is allowed or not etc
+
+00:33:17.519 --> 00:33:21.159
+etc right but majorly these are the five
+
+00:33:21.159 --> 00:33:23.120
+kinds of methods that we use for data
+
+00:33:23.120 --> 00:33:25.799
+transfer between clients and servers now
+
+00:33:25.799 --> 00:33:29.120
+relating the concept of emut see two s
+
+00:33:29.120 --> 00:33:31.600
+methods uh gives us a lot of insights
+
+00:33:31.600 --> 00:33:34.679
+into which method should we use in which
+
+00:33:34.679 --> 00:33:39.720
+context okay now the get call which we
+
+00:33:39.720 --> 00:33:42.840
+usually use to fetch some information
+
+00:33:42.840 --> 00:33:45.559
+from the server now this method is used
+
+00:33:45.559 --> 00:33:49.679
+to retrieve data from a server and it is
+
+00:33:49.679 --> 00:33:53.320
+em potent a get method or a get action
+
+00:33:53.320 --> 00:33:56.519
+on a server is considered as item poent
+
+00:33:56.519 --> 00:33:58.559
+because it does not matter how many
+
+00:33:58.559 --> 00:34:00.600
+times you perform a get request you will
+
+00:34:00.600 --> 00:34:03.600
+get the same outcome right let's say we
+
+00:34:03.600 --> 00:34:05.760
+in the previous example we are fetching
+
+00:34:05.760 --> 00:34:07.880
+a list of books we fetching a list of
+
+00:34:07.880 --> 00:34:10.359
+books so it does not matter how many
+
+00:34:10.359 --> 00:34:13.480
+times you call this API you'll get a
+
+00:34:13.480 --> 00:34:15.720
+list of books and now you must be
+
+00:34:15.720 --> 00:34:18.440
+thinking what if uh while you're are
+
+00:34:18.440 --> 00:34:20.200
+making these API calls someone else
+
+00:34:20.200 --> 00:34:22.679
+creates another book and the result
+
+00:34:22.679 --> 00:34:25.359
+changes the response of the API changes
+
+00:34:25.359 --> 00:34:28.639
+in the subsequent calls of the G and and
+
+00:34:28.639 --> 00:34:31.800
+that's true but that is not what we
+
+00:34:31.800 --> 00:34:33.639
+consider when we are talking about item
+
+00:34:33.639 --> 00:34:35.560
+poent item poent basically means from
+
+00:34:35.560 --> 00:34:38.280
+the client using an API call what side
+
+00:34:38.280 --> 00:34:40.480
+effect can you cause in the server and
+
+00:34:40.480 --> 00:34:42.919
+whether that side effect is different
+
+00:34:42.919 --> 00:34:45.560
+with each API call or that remains same
+
+00:34:45.560 --> 00:34:48.800
+during the first API call or the 1,000
+
+00:34:48.800 --> 00:34:52.119
+API call okay now and because of that
+
+00:34:52.119 --> 00:34:54.839
+reason the get call is considered item
+
+00:34:54.839 --> 00:34:56.960
+poent it does not matter how many times
+
+00:34:56.960 --> 00:34:59.640
+you fetch some information you do not
+
+00:34:59.640 --> 00:35:02.320
+make any change with your API call in
+
+00:35:02.320 --> 00:35:05.320
+the server environment okay it is just a
+
+00:35:05.320 --> 00:35:07.240
+fetch operation that's why the get is
+
+00:35:07.240 --> 00:35:10.359
+called an item Buton method similarly
+
+00:35:10.359 --> 00:35:13.079
+the patch method and the put method
+
+00:35:13.079 --> 00:35:15.720
+these two methods that we generally use
+
+00:35:15.720 --> 00:35:18.680
+to update some data in the server to
+
+00:35:18.680 --> 00:35:22.800
+update a particular resource or a part
+
+00:35:22.800 --> 00:35:25.200
+of a resource we use patch when we up we
+
+00:35:25.200 --> 00:35:26.920
+want to update a part of a resource
+
+00:35:26.920 --> 00:35:28.599
+let's say a single single field or two
+
+00:35:28.599 --> 00:35:31.000
+three fields of a resource in the server
+
+00:35:31.000 --> 00:35:33.560
+in that case we use patch we use put
+
+00:35:33.560 --> 00:35:35.960
+when we want to completely replace the
+
+00:35:35.960 --> 00:35:38.520
+representation of resource in the server
+
+00:35:38.520 --> 00:35:41.800
+using the client payload so let's say we
+
+00:35:41.800 --> 00:35:44.359
+have a user object in the server it has
+
+00:35:44.359 --> 00:35:49.680
+ID it has name it has created at etc etc
+
+00:35:49.680 --> 00:35:52.680
+and for an update operation if we want
+
+00:35:52.680 --> 00:35:56.680
+to update the name of the user if you
+
+00:35:56.680 --> 00:35:59.000
+want to use the p method then we can
+
+00:35:59.000 --> 00:36:01.920
+just send the name field with the new
+
+00:36:01.920 --> 00:36:03.920
+value of the name and the server will
+
+00:36:03.920 --> 00:36:05.480
+handle it accordingly it will just
+
+00:36:05.480 --> 00:36:09.160
+update the name but using put method
+
+00:36:09.160 --> 00:36:12.280
+what it does we have to send both the ID
+
+00:36:12.280 --> 00:36:15.040
+the name the created all the fields in
+
+00:36:15.040 --> 00:36:17.240
+that payload so that the server can take
+
+00:36:17.240 --> 00:36:20.319
+that payload and completely replace it
+
+00:36:20.319 --> 00:36:22.319
+with whatever instance of that user
+
+00:36:22.319 --> 00:36:24.760
+object the server has currently now it
+
+00:36:24.760 --> 00:36:28.480
+is true that um most of the time put and
+
+00:36:28.480 --> 00:36:31.680
+Patch is used interchangeably and that
+
+00:36:31.680 --> 00:36:36.200
+is fine that is fine to some extent uh
+
+00:36:36.200 --> 00:36:39.359
+as long as you using your API internally
+
+00:36:39.359 --> 00:36:42.119
+but let's imagine you are building some
+
+00:36:42.119 --> 00:36:45.000
+kind of public API in that case you have
+
+00:36:45.000 --> 00:36:48.520
+to implement your API specs in a way
+
+00:36:48.520 --> 00:36:51.640
+that sticks to the standard as much as
+
+00:36:51.640 --> 00:36:54.440
+it can so that other people other
+
+00:36:54.440 --> 00:36:56.599
+Engineers who want to integrate your API
+
+00:36:56.599 --> 00:36:59.920
+do not get confused because they assume
+
+00:36:59.920 --> 00:37:01.440
+that you are following a standard but
+
+00:37:01.440 --> 00:37:05.720
+you are not so if you are using put when
+
+00:37:05.720 --> 00:37:07.720
+you should be using patch then that
+
+00:37:07.720 --> 00:37:10.520
+gives some kind of wrong assumption and
+
+00:37:10.520 --> 00:37:13.040
+it might be a confusing situation but
+
+00:37:13.040 --> 00:37:15.720
+again it does not cause as much of a
+
+00:37:15.720 --> 00:37:18.040
+harm because obviously from the behavior
+
+00:37:18.040 --> 00:37:21.119
+of the a people can tell whether it is a
+
+00:37:21.119 --> 00:37:22.760
+patch operation happening or I put
+
+00:37:22.760 --> 00:37:25.599
+operation but yes uh you should always
+
+00:37:25.599 --> 00:37:27.640
+try to stick to the standard stick to
+
+00:37:27.640 --> 00:37:30.680
+the semantic standard that the rest a
+
+00:37:30.680 --> 00:37:34.000
+offers so if you want to update a
+
+00:37:34.000 --> 00:37:35.880
+particular resource partially then use
+
+00:37:35.880 --> 00:37:38.720
+patch if you want to completely replace
+
+00:37:38.720 --> 00:37:40.480
+the representation of a resource then
+
+00:37:40.480 --> 00:37:45.359
+use put okay now patch and put are also
+
+00:37:45.359 --> 00:37:48.640
+called as emed because let's say we are
+
+00:37:48.640 --> 00:37:51.040
+updating the name of the user with a new
+
+00:37:51.040 --> 00:37:53.240
+value let's say the previous name of the
+
+00:37:53.240 --> 00:37:56.240
+user was a and we want to replace it
+
+00:37:56.240 --> 00:38:00.119
+with the new payload which is B okay so
+
+00:38:00.119 --> 00:38:03.680
+we make our first API call and we send
+
+00:38:03.680 --> 00:38:07.079
+this payload okay and the name of the
+
+00:38:07.079 --> 00:38:10.280
+user becomes from A to B that's the side
+
+00:38:10.280 --> 00:38:12.480
+effect that we caused using our API in
+
+00:38:12.480 --> 00:38:14.560
+the first API call what happens in the
+
+00:38:14.560 --> 00:38:17.280
+second API call the name of the user is
+
+00:38:17.280 --> 00:38:19.760
+already B but we make the same API call
+
+00:38:19.760 --> 00:38:22.800
+with the same payload now from B it
+
+00:38:22.800 --> 00:38:25.240
+again changes to B okay now that
+
+00:38:25.240 --> 00:38:26.880
+continues it does not matter how many
+
+00:38:26.880 --> 00:38:29.240
+times you all that API it can be
+
+00:38:29.240 --> 00:38:30.920
+thousand it can be million but the
+
+00:38:30.920 --> 00:38:33.480
+result will be same after each operation
+
+00:38:33.480 --> 00:38:35.640
+the state of the user Remains the Same
+
+00:38:35.640 --> 00:38:38.800
+the name is still B you are not causing
+
+00:38:38.800 --> 00:38:40.960
+different side effects with each API
+
+00:38:40.960 --> 00:38:44.119
+call that's the reason patch andp put
+
+00:38:44.119 --> 00:38:46.160
+any kind of update operation with the
+
+00:38:46.160 --> 00:38:49.480
+same payload will obviously be item now
+
+00:38:49.480 --> 00:38:53.440
+we have ruled out get and patch and put
+
+00:38:53.440 --> 00:38:56.720
+as uted methods next up is delete now
+
+00:38:56.720 --> 00:38:58.560
+what do you think delete is whether it
+
+00:38:58.560 --> 00:39:01.560
+is item button or not now imagine again
+
+00:39:01.560 --> 00:39:04.560
+we have this user object uh which has an
+
+00:39:04.560 --> 00:39:08.240
+ID name and created at field and we make
+
+00:39:08.240 --> 00:39:11.839
+a delete API call to the server and we
+
+00:39:11.839 --> 00:39:14.240
+deleted this user this user does not
+
+00:39:14.240 --> 00:39:17.119
+exist that is the result of the first
+
+00:39:17.119 --> 00:39:19.599
+API call what happens in the second API
+
+00:39:19.599 --> 00:39:23.319
+call you make the same request to delete
+
+00:39:23.319 --> 00:39:26.760
+the API uh to delete the user which has
+
+00:39:26.760 --> 00:39:31.440
+the ID as one okay you made the same API
+
+00:39:31.440 --> 00:39:33.319
+call in the first payload with the user
+
+00:39:33.319 --> 00:39:35.520
+ID one and you are making the same API
+
+00:39:35.520 --> 00:39:37.920
+call again with the user ID on you want
+
+00:39:37.920 --> 00:39:40.480
+to delete this user in the second API
+
+00:39:40.480 --> 00:39:43.359
+call since this user is already deleted
+
+00:39:43.359 --> 00:39:45.319
+the server checks your payload it checks
+
+00:39:45.319 --> 00:39:48.440
+whether the user exists or not and it
+
+00:39:48.440 --> 00:39:50.480
+sends you an error that this user does
+
+00:39:50.480 --> 00:39:54.000
+not exist it sends you a 404 error since
+
+00:39:54.000 --> 00:39:56.560
+you are trying to perform some action on
+
+00:39:56.560 --> 00:39:59.079
+an entity which does not exist that's
+
+00:39:59.079 --> 00:40:00.920
+the reason you are getting a 404 error
+
+00:40:00.920 --> 00:40:03.599
+but did you cause any side effect in the
+
+00:40:03.599 --> 00:40:06.000
+second AP go you did not because in the
+
+00:40:06.000 --> 00:40:08.200
+first API call you deleted the user in
+
+00:40:08.200 --> 00:40:09.599
+the second API call nothing really
+
+00:40:09.599 --> 00:40:11.720
+happened the server just checked whether
+
+00:40:11.720 --> 00:40:14.079
+the user exists or not and it send you
+
+00:40:14.079 --> 00:40:18.680
+an error but nothing really changed no
+
+00:40:18.680 --> 00:40:20.680
+state of the entity changed in the
+
+00:40:20.680 --> 00:40:24.040
+server it it had no side effects that's
+
+00:40:24.040 --> 00:40:25.720
+the reason it does not matter how many
+
+00:40:25.720 --> 00:40:28.000
+times you call this delete API call
+
+00:40:28.000 --> 00:40:29.800
+you can call it a million times you'll
+
+00:40:29.800 --> 00:40:31.599
+get the same error million times that
+
+00:40:31.599 --> 00:40:35.160
+this user does not exist you only made
+
+00:40:35.160 --> 00:40:37.800
+the change in the first API call and
+
+00:40:37.800 --> 00:40:39.560
+that's the reason delete is also
+
+00:40:39.560 --> 00:40:41.920
+considered as an item poent method at
+
+00:40:41.920 --> 00:40:47.200
+last we reach post now this is the only
+
+00:40:47.200 --> 00:40:50.960
+method in the HTTP semantics which is
+
+00:40:50.960 --> 00:40:54.319
+considered as a nonm poent method
+
+00:40:54.319 --> 00:40:57.480
+because when we use a post request
+
+00:40:57.480 --> 00:41:00.760
+usually the post request is used when we
+
+00:41:00.760 --> 00:41:03.040
+want to create a new resource or a new
+
+00:41:03.040 --> 00:41:06.240
+entity in the server so taking from our
+
+00:41:06.240 --> 00:41:10.040
+previous example which was a book API if
+
+00:41:10.040 --> 00:41:12.680
+you want to create a new book we want to
+
+00:41:12.680 --> 00:41:15.880
+add a new book to our inventory in that
+
+00:41:15.880 --> 00:41:19.119
+case we'll send the name of the book and
+
+00:41:19.119 --> 00:41:22.920
+some kind of description some kind of um
+
+00:41:22.920 --> 00:41:26.040
+weight Dimensions Etc different
+
+00:41:26.040 --> 00:41:27.880
+different properties of the book and we
+
+00:41:27.880 --> 00:41:31.160
+will take this payload put it in the
+
+00:41:31.160 --> 00:41:34.599
+body and we send this to the server in a
+
+00:41:34.599 --> 00:41:37.480
+post call and the server receives it it
+
+00:41:37.480 --> 00:41:40.839
+takes the payload and it performs some
+
+00:41:40.839 --> 00:41:43.359
+kind of database operation and in it
+
+00:41:43.359 --> 00:41:47.000
+inserts that uh entity into the database
+
+00:41:47.000 --> 00:41:50.480
+it creates a new book now that's that's
+
+00:41:50.480 --> 00:41:52.599
+what happened in the first AP call in
+
+00:41:52.599 --> 00:41:54.520
+the second API call let's imagine you
+
+00:41:54.520 --> 00:41:56.839
+made the same payload with the same name
+
+00:41:56.839 --> 00:41:59.480
+description ion bit Dimensions etc etc
+
+00:41:59.480 --> 00:42:02.040
+you just took the Cur of that request
+
+00:42:02.040 --> 00:42:04.280
+and you executed that Cur again you made
+
+00:42:04.280 --> 00:42:07.640
+the same API call again what happens now
+
+00:42:07.640 --> 00:42:09.480
+there is a chance
+
+00:42:09.480 --> 00:42:14.640
+that um in this API the name has to be
+
+00:42:14.640 --> 00:42:17.599
+unique if that is one condition that
+
+00:42:17.599 --> 00:42:19.520
+your server is following or your
+
+00:42:19.520 --> 00:42:22.079
+database is following then you might get
+
+00:42:22.079 --> 00:42:25.680
+an error which is the name cannot be
+
+00:42:25.680 --> 00:42:27.880
+duplicate ET
+
+00:42:27.880 --> 00:42:30.920
+but for the sake of this example and it
+
+00:42:30.920 --> 00:42:33.680
+for the sake of real world scenario it
+
+00:42:33.680 --> 00:42:35.559
+is often the case that names can be
+
+00:42:35.559 --> 00:42:38.359
+duplicated right multiple books can have
+
+00:42:38.359 --> 00:42:41.400
+the same name right the that's that's
+
+00:42:41.400 --> 00:42:43.960
+the reason we differentiate between
+
+00:42:43.960 --> 00:42:46.720
+different books from their IDs not from
+
+00:42:46.720 --> 00:42:49.599
+the names so that's the reason uh when
+
+00:42:49.599 --> 00:42:51.559
+you make the same API call in the second
+
+00:42:51.559 --> 00:42:54.000
+time what happens the server takes your
+
+00:42:54.000 --> 00:42:56.119
+payload it performs the same operation
+
+00:42:56.119 --> 00:42:58.680
+and it inserts it into the database now
+
+00:42:58.680 --> 00:43:00.400
+you have the second book with the same
+
+00:43:00.400 --> 00:43:02.559
+information right but with a different
+
+00:43:02.559 --> 00:43:04.400
+ID IDs are usually generated at the
+
+00:43:04.400 --> 00:43:07.559
+database level uh whether uu ID or some
+
+00:43:07.559 --> 00:43:09.920
+kind of Serial value 1 2 3 4 ET IDs are
+
+00:43:09.920 --> 00:43:11.640
+generated at the database level that's
+
+00:43:11.640 --> 00:43:13.400
+the reason you can have multiple books
+
+00:43:13.400 --> 00:43:15.040
+with the same kind of properties name
+
+00:43:15.040 --> 00:43:17.760
+description weight Dimensions etc etc
+
+00:43:17.760 --> 00:43:19.240
+but the IDS will be different that's the
+
+00:43:19.240 --> 00:43:21.640
+reason an error does not occur that's
+
+00:43:21.640 --> 00:43:24.040
+the second API call and this is the
+
+00:43:24.040 --> 00:43:26.200
+pattern with each API call you are
+
+00:43:26.200 --> 00:43:29.160
+creating a new book and when you if you
+
+00:43:29.160 --> 00:43:31.079
+call this API a thousand times you'll
+
+00:43:31.079 --> 00:43:35.000
+have a thousand new books now what we
+
+00:43:35.000 --> 00:43:36.800
+discussed what is the property of what
+
+00:43:36.800 --> 00:43:39.200
+is the condition of idency the side
+
+00:43:39.200 --> 00:43:42.640
+effects that you cause in the server
+
+00:43:42.640 --> 00:43:44.839
+should not be different with each
+
+00:43:44.839 --> 00:43:48.000
+request right but it's the opposite
+
+00:43:48.000 --> 00:43:50.000
+happening for the Post calls right with
+
+00:43:50.000 --> 00:43:51.640
+each API call you are creating a new
+
+00:43:51.640 --> 00:43:54.319
+book the side effects are changing and
+
+00:43:54.319 --> 00:43:56.359
+that's the reason post request post
+
+00:43:56.359 --> 00:43:59.000
+methods are are called nonm poent
+
+00:43:59.000 --> 00:44:02.200
+Methods now one more thing about post is
+
+00:44:02.200 --> 00:44:05.760
+whenever we have a noncured operation an
+
+00:44:05.760 --> 00:44:08.359
+operation an action that does not fall
+
+00:44:08.359 --> 00:44:11.400
+under any of the methods that is defined
+
+00:44:11.400 --> 00:44:14.160
+by HTTP spec right it is not a fetch
+
+00:44:14.160 --> 00:44:16.599
+operation it is not an update operation
+
+00:44:16.599 --> 00:44:18.319
+not a create operation not a delete
+
+00:44:18.319 --> 00:44:20.280
+operation it does not fall under any of
+
+00:44:20.280 --> 00:44:23.520
+the methods in that scenario because of
+
+00:44:23.520 --> 00:44:26.480
+the existence of scenarios like these
+
+00:44:26.480 --> 00:44:30.640
+the s spec the rest AP spec has made the
+
+00:44:30.640 --> 00:44:33.599
+post method as open-ended which means
+
+00:44:33.599 --> 00:44:36.440
+whenever you find yourself in a scenario
+
+00:44:36.440 --> 00:44:39.400
+where you cannot put some action
+
+00:44:39.400 --> 00:44:43.079
+some uh action in any of the existing
+
+00:44:43.079 --> 00:44:46.079
+methods then you can put that under the
+
+00:44:46.079 --> 00:44:48.319
+post call in the post method so let's
+
+00:44:48.319 --> 00:44:53.319
+imagine we have an API which uh says we
+
+00:44:53.319 --> 00:44:56.680
+which is like send email okay we have
+
+00:44:56.680 --> 00:44:59.720
+this AP and when we call this we can
+
+00:44:59.720 --> 00:45:04.040
+send an email to a client so let's say
+
+00:45:04.040 --> 00:45:06.200
+the payload the body of this API call
+
+00:45:06.200 --> 00:45:09.800
+looks something like this target is some
+
+00:45:09.800 --> 00:45:12.440
+email address right and when we make
+
+00:45:12.440 --> 00:45:15.920
+this API call the server takes it and
+
+00:45:15.920 --> 00:45:17.559
+extracts the
+
+00:45:17.559 --> 00:45:20.480
+payload the target email and sends the
+
+00:45:20.480 --> 00:45:21.800
+email that is basically the
+
+00:45:21.800 --> 00:45:25.040
+functionality of this API now the point
+
+00:45:25.040 --> 00:45:27.000
+that I'm trying to make here is what
+
+00:45:27.000 --> 00:45:30.200
+HTTP method that you would assign to
+
+00:45:30.200 --> 00:45:33.240
+this action or this API because it say
+
+00:45:33.240 --> 00:45:37.000
+send email but is this a fetch operation
+
+00:45:37.000 --> 00:45:39.480
+it's not right it is some kind of action
+
+00:45:39.480 --> 00:45:42.040
+we want to tell the server that do
+
+00:45:42.040 --> 00:45:43.760
+perform this action whether it is a
+
+00:45:43.760 --> 00:45:46.319
+create operation it's not it's not an
+
+00:45:46.319 --> 00:45:49.400
+update or delete operation either that's
+
+00:45:49.400 --> 00:45:51.640
+the reason it is called a custom action
+
+00:45:51.640 --> 00:45:55.359
+in the HTTP or rest AP terminology so
+
+00:45:55.359 --> 00:45:57.280
+whenever we have scenarios like is
+
+00:45:57.280 --> 00:46:00.720
+whenever we have custom actions the
+
+00:46:00.720 --> 00:46:03.640
+operations or API calls which we cannot
+
+00:46:03.640 --> 00:46:05.559
+categorize under any of the Curr
+
+00:46:05.559 --> 00:46:08.200
+operations those are the situations that
+
+00:46:08.200 --> 00:46:11.359
+we can make use of the post method which
+
+00:46:11.359 --> 00:46:14.000
+is meant to be used for custom actions
+
+00:46:14.000 --> 00:46:16.640
+as for the rest TP specification okay
+
+00:46:16.640 --> 00:46:19.520
+and that's pretty much all about HTTP
+
+00:46:19.520 --> 00:46:22.040
+methods uh when we are talking about
+
+00:46:22.040 --> 00:46:23.000
+rest
+
+00:46:23.000 --> 00:46:26.680
+apis now let's move on to some demo
+
+00:46:26.680 --> 00:46:27.720
+right
+
+00:46:27.720 --> 00:46:30.520
+how exactly do you start with your API
+
+00:46:30.520 --> 00:46:33.920
+design how do you actually design the
+
+00:46:33.920 --> 00:46:36.839
+interface for your API the interface
+
+00:46:36.839 --> 00:46:39.359
+that other clients whether it is server
+
+00:46:39.359 --> 00:46:42.079
+based clients or browser based clients
+
+00:46:42.079 --> 00:46:45.240
+any kind of clients can uh talk to can
+
+00:46:45.240 --> 00:46:48.559
+interact the first thing if you are a
+
+00:46:48.559 --> 00:46:51.319
+backend engineer the first thing before
+
+00:46:51.319 --> 00:46:54.440
+you start coding before you write any of
+
+00:46:54.440 --> 00:46:56.400
+the business Logic the first thing you
+
+00:46:56.400 --> 00:46:57.640
+should do
+
+00:46:57.640 --> 00:47:00.319
+uh while creating an API is designing
+
+00:47:00.319 --> 00:47:03.119
+the interface for the API the interface
+
+00:47:03.119 --> 00:47:05.160
+should be intuitive it should be
+
+00:47:05.160 --> 00:47:08.319
+delightful to use and it should not be
+
+00:47:08.319 --> 00:47:10.640
+vague it should follow most of the
+
+00:47:10.640 --> 00:47:14.839
+standards of uh rest apis and the reason
+
+00:47:14.839 --> 00:47:18.400
+for that is the reason for following
+
+00:47:18.400 --> 00:47:21.079
+standards the reason for
+
+00:47:21.079 --> 00:47:25.280
+following restful standards is to
+
+00:47:25.280 --> 00:47:28.559
+eliminate uh confus usion eliminate
+
+00:47:28.559 --> 00:47:32.520
+assumptions or any kind of human related
+
+00:47:32.520 --> 00:47:36.160
+errors in your whole workflow what that
+
+00:47:36.160 --> 00:47:39.880
+means is let's say you are designing
+
+00:47:39.880 --> 00:47:43.000
+your apis and you did not follow any of
+
+00:47:43.000 --> 00:47:47.000
+the standards and uh whenever you should
+
+00:47:47.000 --> 00:47:51.359
+have used put you used uh post and you
+
+00:47:51.359 --> 00:47:54.720
+used delete operation to perform fetch
+
+00:47:54.720 --> 00:47:57.119
+operation ET ET you messed up the AP
+
+00:47:57.119 --> 00:47:59.440
+interface completely intentionally now
+
+00:47:59.440 --> 00:48:02.960
+as a result someone the consumer whoever
+
+00:48:02.960 --> 00:48:05.480
+that is any engineer who is integrating
+
+00:48:05.480 --> 00:48:09.240
+your API the only way the only way for
+
+00:48:09.240 --> 00:48:12.319
+them to find out all the behavior of
+
+00:48:12.319 --> 00:48:15.079
+your API starting from the successful
+
+00:48:15.079 --> 00:48:17.760
+Behavior and the error behavior and how
+
+00:48:17.760 --> 00:48:20.359
+the payloads are structured how the data
+
+00:48:20.359 --> 00:48:23.520
+is structured and what uh method to call
+
+00:48:23.520 --> 00:48:27.520
+ET the complete API integration workflow
+
+00:48:27.520 --> 00:48:30.359
+for them to figure it out completely
+
+00:48:30.359 --> 00:48:32.599
+they have only two options they have to
+
+00:48:32.599 --> 00:48:34.839
+either read your code if it is open
+
+00:48:34.839 --> 00:48:37.720
+source or it is someone within your
+
+00:48:37.720 --> 00:48:39.960
+organization who has access to your code
+
+00:48:39.960 --> 00:48:41.839
+or they have to try out different
+
+00:48:41.839 --> 00:48:43.880
+methods and see as a result of the
+
+00:48:43.880 --> 00:48:48.240
+deoration if it is expected or not and
+
+00:48:48.240 --> 00:48:50.920
+you can see that that that's a lot of
+
+00:48:50.920 --> 00:48:53.440
+room for error a lot of room for
+
+00:48:53.440 --> 00:48:56.319
+confusions and assumption etc etc now
+
+00:48:56.319 --> 00:48:59.480
+having a common standard and following a
+
+00:48:59.480 --> 00:49:01.920
+particular standard in your workflows
+
+00:49:01.920 --> 00:49:03.599
+especially when you're designing API
+
+00:49:03.599 --> 00:49:06.400
+interfaces gives you and all the
+
+00:49:06.400 --> 00:49:09.000
+consumers of your apis the advantage
+
+00:49:09.000 --> 00:49:11.319
+that they do not have to do any kind of
+
+00:49:11.319 --> 00:49:14.319
+guess work most of the behaviors are
+
+00:49:14.319 --> 00:49:17.079
+already defined in the standard so
+
+00:49:17.079 --> 00:49:20.799
+assuming that assuming the standards are
+
+00:49:20.799 --> 00:49:24.520
+uh at least 80% followed in most cases
+
+00:49:24.520 --> 00:49:27.559
+the the effort and the time to integrate
+
+00:49:27.559 --> 00:49:30.920
+the API decreases a lot when you follow
+
+00:49:30.920 --> 00:49:34.040
+standards and uh there are less bugs
+
+00:49:34.040 --> 00:49:36.160
+there are less confusions and there are
+
+00:49:36.160 --> 00:49:39.280
+less synup calls with the uh whoever is
+
+00:49:39.280 --> 00:49:41.480
+integrating your apas Etc ET because all
+
+00:49:41.480 --> 00:49:44.000
+the uh you have been following all the
+
+00:49:44.000 --> 00:49:45.599
+standards the documentations are in
+
+00:49:45.599 --> 00:49:47.960
+place you have an interactive API uh
+
+00:49:47.960 --> 00:49:51.440
+playground etc etc now there is almost
+
+00:49:51.440 --> 00:49:54.280
+no room for errors or confusions right
+
+00:49:54.280 --> 00:49:55.640
+that is the advantage of following
+
+00:49:55.640 --> 00:49:58.240
+standards following best practices so
+
+00:49:58.240 --> 00:50:01.160
+that the creator of the API and the
+
+00:50:01.160 --> 00:50:04.440
+consumer of the API already have some
+
+00:50:04.440 --> 00:50:07.079
+some kind of knowledge that this API
+
+00:50:07.079 --> 00:50:10.400
+will have these kinds of behaviors and
+
+00:50:10.400 --> 00:50:12.359
+there is no guess for involved there the
+
+00:50:12.359 --> 00:50:14.440
+first thing what is the first thing that
+
+00:50:14.440 --> 00:50:16.280
+you should do as a backend engineer when
+
+00:50:16.280 --> 00:50:18.559
+you are creating an API you should start
+
+00:50:18.559 --> 00:50:22.839
+with is from your UI design interface it
+
+00:50:22.839 --> 00:50:25.799
+could be uh figma or any other kind of
+
+00:50:25.799 --> 00:50:29.160
+software that your designer or your
+
+00:50:29.160 --> 00:50:32.680
+product team uses to build wireframes or
+
+00:50:32.680 --> 00:50:35.760
+uh user stories etc etc now that's the
+
+00:50:35.760 --> 00:50:37.599
+place you should start with when you're
+
+00:50:37.599 --> 00:50:40.720
+designing an API because when you follow
+
+00:50:40.720 --> 00:50:44.680
+the wireframe you have an idea that how
+
+00:50:44.680 --> 00:50:47.640
+the end user not the frontend engineer
+
+00:50:47.640 --> 00:50:50.720
+the engineer F consumer API will
+
+00:50:50.720 --> 00:50:52.839
+interact with it you but you will have
+
+00:50:52.839 --> 00:50:55.440
+an idea that how the end user the users
+
+00:50:55.440 --> 00:50:58.400
+who are going to use your platform are
+
+00:50:58.400 --> 00:51:02.040
+going to interact with data in general
+
+00:51:02.040 --> 00:51:04.839
+so uh usually this is how it works you
+
+00:51:04.839 --> 00:51:07.359
+have your users they interact with your
+
+00:51:07.359 --> 00:51:11.640
+platform the platform is built by your
+
+00:51:11.640 --> 00:51:14.280
+front end engineer and your front-end
+
+00:51:14.280 --> 00:51:16.720
+engineer consumes whatever API that you
+
+00:51:16.720 --> 00:51:20.079
+have built and you in turn interact with
+
+00:51:20.079 --> 00:51:21.960
+different different databases Etc as
+
+00:51:21.960 --> 00:51:25.359
+like you know the DB level so in a way
+
+00:51:25.359 --> 00:51:27.839
+when you look at the W frames the
+
+00:51:27.839 --> 00:51:31.599
+designs of how the users are going to
+
+00:51:31.599 --> 00:51:34.400
+interact with your platform you have a
+
+00:51:34.400 --> 00:51:38.000
+very good understanding of how the user
+
+00:51:38.000 --> 00:51:41.520
+the first level of consumption are
+
+00:51:41.520 --> 00:51:46.440
+related to the last the low level of uh
+
+00:51:46.440 --> 00:51:49.960
+consumption which is the database right
+
+00:51:49.960 --> 00:51:52.280
+and forgetting about all this
+
+00:51:52.280 --> 00:51:55.160
+middlemen that comes into play whenever
+
+00:51:55.160 --> 00:51:58.079
+uh we have the whole SAS platform Etc
+
+00:51:58.079 --> 00:52:01.240
+once you have the clarity on how your
+
+00:52:01.240 --> 00:52:04.839
+users are related to your data and
+
+00:52:04.839 --> 00:52:07.599
+that's an excellent point to start your
+
+00:52:07.599 --> 00:52:11.000
+actual API interface design because at
+
+00:52:11.000 --> 00:52:13.280
+this point you will find out what are
+
+00:52:13.280 --> 00:52:15.280
+the resources so since we are talking
+
+00:52:15.280 --> 00:52:18.839
+about restas the first important concept
+
+00:52:18.839 --> 00:52:20.640
+the first important
+
+00:52:20.640 --> 00:52:23.200
+entity uh that we should cover is
+
+00:52:23.200 --> 00:52:25.720
+resources now the resources are
+
+00:52:25.720 --> 00:52:29.200
+basically any any kind of nouns that you
+
+00:52:29.200 --> 00:52:32.599
+can identify from your wireframes or by
+
+00:52:32.599 --> 00:52:35.599
+talking to your clients by understanding
+
+00:52:35.599 --> 00:52:37.880
+the requirements after you understood
+
+00:52:37.880 --> 00:52:40.799
+all the requirements whether by um from
+
+00:52:40.799 --> 00:52:43.240
+the whether from the wireframes or from
+
+00:52:43.240 --> 00:52:44.880
+talking to different people the product
+
+00:52:44.880 --> 00:52:47.319
+people or client people etc etc once you
+
+00:52:47.319 --> 00:52:48.760
+have the requirements from those
+
+00:52:48.760 --> 00:52:51.760
+requirements whatever noun you can find
+
+00:52:51.760 --> 00:52:53.599
+okay of of course this is an
+
+00:52:53.599 --> 00:52:56.000
+oversimplified uh definition of what are
+
+00:52:56.000 --> 00:52:59.880
+resource in a backend workflow but
+
+00:52:59.880 --> 00:53:03.240
+mostly this rule works this is a kind of
+
+00:53:03.240 --> 00:53:05.799
+a thumb rule so whatever nouns you can
+
+00:53:05.799 --> 00:53:09.640
+find from there are your resources so
+
+00:53:09.640 --> 00:53:13.599
+imagine it is a uh project you are
+
+00:53:13.599 --> 00:53:17.079
+working on a project which is a project
+
+00:53:17.079 --> 00:53:20.280
+management SAS a project management
+
+00:53:20.280 --> 00:53:24.040
+platform okay uh something like uh jira
+
+00:53:24.040 --> 00:53:27.599
+or linear etc etc you working on a
+
+00:53:27.599 --> 00:53:30.520
+product which is similar to J linear
+
+00:53:30.520 --> 00:53:32.599
+which is a project management platform
+
+00:53:32.599 --> 00:53:34.079
+now after going through all the
+
+00:53:34.079 --> 00:53:35.839
+wireframes all the figma designs and
+
+00:53:35.839 --> 00:53:37.319
+after talking to your clients your
+
+00:53:37.319 --> 00:53:40.160
+product people you can analyze your
+
+00:53:40.160 --> 00:53:42.599
+requirements and you can find out some
+
+00:53:42.599 --> 00:53:44.599
+of the nouns that come up in those
+
+00:53:44.599 --> 00:53:46.839
+requirements what could be some of the
+
+00:53:46.839 --> 00:53:49.440
+nouns the obvious ones are since this is
+
+00:53:49.440 --> 00:53:51.720
+a project management platform it will
+
+00:53:51.720 --> 00:53:54.119
+have projects right this is the first
+
+00:53:54.119 --> 00:53:58.240
+noun what is the second noun your users
+
+00:53:58.240 --> 00:53:59.680
+obviously it's a project management
+
+00:53:59.680 --> 00:54:02.280
+platform it will have users users are
+
+00:54:02.280 --> 00:54:05.440
+another noun then you can have
+
+00:54:05.440 --> 00:54:07.559
+organizations users can be part of
+
+00:54:07.559 --> 00:54:09.359
+different different organization so that
+
+00:54:09.359 --> 00:54:12.200
+is another uh resource that you can come
+
+00:54:12.200 --> 00:54:15.280
+up with then each project will have
+
+00:54:15.280 --> 00:54:17.240
+tasks associated with it there is
+
+00:54:17.240 --> 00:54:21.359
+another noun then uh task can be um
+
+00:54:21.359 --> 00:54:24.119
+organized with different different tags
+
+00:54:24.119 --> 00:54:27.400
+so tags are another noun similarly as
+
+00:54:27.400 --> 00:54:29.240
+you can see the pattern once you have
+
+00:54:29.240 --> 00:54:31.680
+analyzed your figma designs you can
+
+00:54:31.680 --> 00:54:34.160
+easily come up with these resources and
+
+00:54:34.160 --> 00:54:36.760
+you can note it down and once you have
+
+00:54:36.760 --> 00:54:38.799
+all the resources noted down you have
+
+00:54:38.799 --> 00:54:40.960
+figured out uh what are the different
+
+00:54:40.960 --> 00:54:43.359
+different resources that your back end
+
+00:54:43.359 --> 00:54:45.760
+that your platform will have okay the
+
+00:54:45.760 --> 00:54:49.119
+nouns the top level entities after this
+
+00:54:49.119 --> 00:54:52.079
+uh usually you jump into the database
+
+00:54:52.079 --> 00:54:56.119
+schema right since uh this video is only
+
+00:54:56.119 --> 00:54:58.400
+about the rest DPA side of it which
+
+00:54:58.400 --> 00:55:00.520
+usually comes after you have done with
+
+00:55:00.520 --> 00:55:02.760
+your DB schema designs the next video of
+
+00:55:02.760 --> 00:55:05.040
+course deals with uh all the DV schema
+
+00:55:05.040 --> 00:55:06.880
+designs and different different concepts
+
+00:55:06.880 --> 00:55:11.359
+of databases so we'll skip this part how
+
+00:55:11.359 --> 00:55:14.559
+you design your DV schema how you um
+
+00:55:14.559 --> 00:55:16.799
+interact with your databases all the
+
+00:55:16.799 --> 00:55:18.680
+concepts surrounding Etc ET we'll leave
+
+00:55:18.680 --> 00:55:20.839
+this for the next video we'll focus only
+
+00:55:20.839 --> 00:55:22.440
+on the rest of part this is what the
+
+00:55:22.440 --> 00:55:23.960
+workflow looks like once you have
+
+00:55:23.960 --> 00:55:26.039
+identified all the resources from your
+
+00:55:26.039 --> 00:55:28.640
+fig designs you jump into your DB schema
+
+00:55:28.640 --> 00:55:31.720
+design and after you done with your DB
+
+00:55:31.720 --> 00:55:34.280
+schema design you get to your API
+
+00:55:34.280 --> 00:55:36.200
+interface design part since we are not
+
+00:55:36.200 --> 00:55:38.200
+talking about uh the DB schema design
+
+00:55:38.200 --> 00:55:40.720
+and all in this video we'll just do a
+
+00:55:40.720 --> 00:55:43.640
+very quick uh schema design so that we
+
+00:55:43.640 --> 00:55:46.799
+can continue to the rest API phase of
+
+00:55:46.799 --> 00:55:49.319
+the API design workflow since we have
+
+00:55:49.319 --> 00:55:52.119
+skipped the database schema design part
+
+00:55:52.119 --> 00:55:54.039
+which we'll cover in the next video
+
+00:55:54.039 --> 00:55:55.720
+Let's imagine you are done with your
+
+00:55:55.720 --> 00:55:58.200
+databas schema design and you have these
+
+00:55:58.200 --> 00:56:00.880
+three tables okay uh since it's a
+
+00:56:00.880 --> 00:56:02.720
+project management platform you started
+
+00:56:02.720 --> 00:56:04.480
+with these three tables you have the
+
+00:56:04.480 --> 00:56:06.440
+organization table where you will keep
+
+00:56:06.440 --> 00:56:09.119
+track of all the organizations that
+
+00:56:09.119 --> 00:56:11.799
+exist in your platform then you have
+
+00:56:11.799 --> 00:56:14.079
+project uh what are all the projects
+
+00:56:14.079 --> 00:56:17.160
+that exist within an organization then
+
+00:56:17.160 --> 00:56:20.039
+you have task uh inside task you will
+
+00:56:20.039 --> 00:56:22.680
+keep uh track of what are all the tasks
+
+00:56:22.680 --> 00:56:26.880
+that are created inside a project so for
+
+00:56:26.880 --> 00:56:28.839
+the sake of this demo and for the sake
+
+00:56:28.839 --> 00:56:32.160
+of this video uh we are building the API
+
+00:56:32.160 --> 00:56:33.760
+interface for a project management
+
+00:56:33.760 --> 00:56:36.680
+platform and we will get started with
+
+00:56:36.680 --> 00:56:38.119
+this schema design we have an
+
+00:56:38.119 --> 00:56:39.760
+organization table we have a project
+
+00:56:39.760 --> 00:56:42.680
+table have task table with this we will
+
+00:56:42.680 --> 00:56:45.920
+start our API design now the next thing
+
+00:56:45.920 --> 00:56:48.240
+to do we have already uh gone through
+
+00:56:48.240 --> 00:56:50.160
+our figma designs and understood all the
+
+00:56:50.160 --> 00:56:51.839
+requirements we have come up with all
+
+00:56:51.839 --> 00:56:54.520
+the nouns all the resources that we have
+
+00:56:54.520 --> 00:56:56.760
+to create and using the resources we
+
+00:56:56.760 --> 00:56:59.280
+have created all the database schemas
+
+00:56:59.280 --> 00:57:02.160
+and now we have database tables now we
+
+00:57:02.160 --> 00:57:04.359
+have we already know the resources of
+
+00:57:04.359 --> 00:57:07.599
+our platform now we need to create apis
+
+00:57:07.599 --> 00:57:10.359
+for that the next thing to do since we
+
+00:57:10.359 --> 00:57:12.559
+already have this schema the next thing
+
+00:57:12.559 --> 00:57:15.480
+to do is finding out what are the
+
+00:57:15.480 --> 00:57:19.280
+actions that a client a typical client
+
+00:57:19.280 --> 00:57:22.160
+who will interact with your API needs to
+
+00:57:22.160 --> 00:57:24.559
+perform on our server what are the
+
+00:57:24.559 --> 00:57:28.599
+actions and you can get started uh with
+
+00:57:28.599 --> 00:57:31.400
+some template actions using our crud API
+
+00:57:31.400 --> 00:57:33.760
+endpoints right uh a typical resource
+
+00:57:33.760 --> 00:57:36.280
+will have fetchall uh get a single
+
+00:57:36.280 --> 00:57:39.319
+resource update delete create etc etc
+
+00:57:39.319 --> 00:57:42.359
+right using that you will you will list
+
+00:57:42.359 --> 00:57:45.119
+out all the actions that you need to uh
+
+00:57:45.119 --> 00:57:48.160
+the users need to perform using your API
+
+00:57:48.160 --> 00:57:51.119
+which we usually call is CR operations
+
+00:57:51.119 --> 00:57:53.960
+create read update and delete and after
+
+00:57:53.960 --> 00:57:56.400
+you know all the actions you'll jum jump
+
+00:57:56.400 --> 00:58:00.359
+into the API interface design part and
+
+00:58:00.359 --> 00:58:02.799
+for the API interface design part we'll
+
+00:58:02.799 --> 00:58:05.240
+use this Tool uh which is called
+
+00:58:05.240 --> 00:58:08.079
+insomnia uh it's an alternative to
+
+00:58:08.079 --> 00:58:11.240
+postman it is an alternative to postman
+
+00:58:11.240 --> 00:58:15.359
+but it has lesser features and it's a
+
+00:58:15.359 --> 00:58:17.559
+lighter in weight as compared to postman
+
+00:58:17.559 --> 00:58:20.319
+so we'll make use of this tool to uh
+
+00:58:20.319 --> 00:58:23.720
+design the interface of our API what
+
+00:58:23.720 --> 00:58:26.359
+should the API of this platforms look
+
+00:58:26.359 --> 00:58:28.559
+like right remember we are designing the
+
+00:58:28.559 --> 00:58:31.480
+interface for this API which means that
+
+00:58:31.480 --> 00:58:34.920
+uh we are designing how clients who are
+
+00:58:34.920 --> 00:58:37.000
+going to consume our API who are going
+
+00:58:37.000 --> 00:58:39.920
+to integrate our API what the apis will
+
+00:58:39.920 --> 00:58:42.520
+look like how they will interact with
+
+00:58:42.520 --> 00:58:45.599
+etc etc right the interface point we are
+
+00:58:45.599 --> 00:58:47.799
+designing the interface Point not the
+
+00:58:47.799 --> 00:58:51.359
+execution point which includes writing
+
+00:58:51.359 --> 00:58:52.920
+whatever programming language that
+
+00:58:52.920 --> 00:58:54.839
+you're writing your server in etc etc
+
+00:58:54.839 --> 00:58:56.640
+your actual business logic
+
+00:58:56.640 --> 00:58:58.920
+your database interactions Etc ET we are
+
+00:58:58.920 --> 00:59:01.960
+not going to cover that in this part we
+
+00:59:01.960 --> 00:59:04.480
+are only going to be concerned about the
+
+00:59:04.480 --> 00:59:08.680
+design of your API okay with that uh
+
+00:59:08.680 --> 00:59:11.599
+let's start so we have identified three
+
+00:59:11.599 --> 00:59:14.599
+uh major resources in our API which are
+
+00:59:14.599 --> 00:59:18.039
+uh organization project and task right
+
+00:59:18.039 --> 00:59:20.359
+so we have to design API surrounding
+
+00:59:20.359 --> 00:59:22.520
+these three resources starting with
+
+00:59:22.520 --> 00:59:25.200
+organization and we have also identified
+
+00:59:25.200 --> 00:59:27.319
+what are the actions that clients need
+
+00:59:27.319 --> 00:59:30.799
+to perform with our a so according to
+
+00:59:30.799 --> 00:59:33.319
+those we have come up with five
+
+00:59:33.319 --> 00:59:34.680
+different kinds of actions for
+
+00:59:34.680 --> 00:59:37.520
+organization uh create organization get
+
+00:59:37.520 --> 00:59:39.720
+all organizations get a single
+
+00:59:39.720 --> 00:59:42.799
+organization and update organization
+
+00:59:42.799 --> 00:59:45.359
+delete organization etc etc right so
+
+00:59:45.359 --> 00:59:47.680
+let's start how the AP will look like I
+
+00:59:47.680 --> 00:59:51.200
+will create a new HTTP request so the
+
+00:59:51.200 --> 00:59:54.000
+first let's design the get all
+
+00:59:54.000 --> 00:59:56.440
+organizations AP so it is it will be a
+
+00:59:56.440 --> 00:59:58.680
+get API because we are doing a fetch
+
+00:59:58.680 --> 01:00:01.160
+operation right now the next thing is
+
+01:00:01.160 --> 01:00:05.280
+we'll write the URL of our server now
+
+01:00:05.280 --> 01:00:07.400
+this is subject to change uh when you go
+
+01:00:07.400 --> 01:00:10.160
+to production uh the domain will change
+
+01:00:10.160 --> 01:00:12.200
+the scheme will change from HTTP to
+
+01:00:12.200 --> 01:00:14.880
+https and since I am running it in Local
+
+01:00:14.880 --> 01:00:17.799
+Host the scheme is HTTP and the domain
+
+01:00:17.799 --> 01:00:20.240
+is Local Host and my server is running
+
+01:00:20.240 --> 01:00:21.400
+on Port
+
+01:00:21.400 --> 01:00:24.400
+3000 that's that and since it is just a
+
+01:00:24.400 --> 01:00:26.520
+demo we have not uh integrated
+
+01:00:26.520 --> 01:00:29.440
+versioning here but usually uh apis will
+
+01:00:29.440 --> 01:00:31.599
+have some kind of versions here/ V1 then
+
+01:00:31.599 --> 01:00:34.200
+the actual path will come but here we
+
+01:00:34.200 --> 01:00:37.160
+are not doing versioning as of now so we
+
+01:00:37.160 --> 01:00:39.640
+are done with the URL part now comes the
+
+01:00:39.640 --> 01:00:41.480
+important part the actual route the
+
+01:00:41.480 --> 01:00:44.880
+actual path segment which is going to um
+
+01:00:44.880 --> 01:00:47.280
+identify what is that that we are trying
+
+01:00:47.280 --> 01:00:50.079
+to fetch from the server since it is an
+
+01:00:50.079 --> 01:00:54.720
+API so let's rename this to list
+
+01:00:54.720 --> 01:00:56.680
+organizations right
+
+01:00:56.680 --> 01:00:59.839
+list all organization so this is what it
+
+01:00:59.839 --> 01:01:02.880
+looks like right as I already said uh we
+
+01:01:02.880 --> 01:01:06.160
+don't put Capital case in the path
+
+01:01:06.160 --> 01:01:08.880
+segment so we write organization and we
+
+01:01:08.880 --> 01:01:11.200
+have already mentioned that uh it should
+
+01:01:11.200 --> 01:01:14.359
+always be plural the resource part so it
+
+01:01:14.359 --> 01:01:17.520
+will be organizations this is what a
+
+01:01:17.520 --> 01:01:21.440
+typical list uh resource API looks like
+
+01:01:21.440 --> 01:01:22.960
+you have the domain you have the
+
+01:01:22.960 --> 01:01:26.039
+versioning if it exists and then uh the
+
+01:01:26.039 --> 01:01:29.240
+resource name in plural so this is
+
+01:01:29.240 --> 01:01:33.799
+ideally the list API and when we call
+
+01:01:33.799 --> 01:01:38.280
+this we are getting the empty response
+
+01:01:38.280 --> 01:01:40.640
+okay the empty response so let's jump
+
+01:01:40.640 --> 01:01:42.760
+into the second API uh which is the
+
+01:01:42.760 --> 01:01:45.039
+create organization AP then we'll have a
+
+01:01:45.039 --> 01:01:47.960
+better idea about how the get one works
+
+01:01:47.960 --> 01:01:50.559
+right create organization and this will
+
+01:01:50.559 --> 01:01:53.079
+be a post operation because we are
+
+01:01:53.079 --> 01:01:55.520
+creating a resource in the server right
+
+01:01:55.520 --> 01:01:57.119
+it's a create operation that's why we
+
+01:01:57.119 --> 01:02:00.839
+are using the method post uh let's just
+
+01:02:00.839 --> 01:02:07.160
+copy this and paste this now here our
+
+01:02:07.160 --> 01:02:11.000
+URL looks pretty much the same for list
+
+01:02:11.000 --> 01:02:13.520
+organizations and for create
+
+01:02:13.520 --> 01:02:16.160
+organization and the reason for that is
+
+01:02:16.160 --> 01:02:19.400
+the server differentiates between these
+
+01:02:19.400 --> 01:02:22.839
+two API calls using the HTTP method if
+
+01:02:22.839 --> 01:02:25.440
+it is a post method then this route goes
+
+01:02:25.440 --> 01:02:27.880
+towards the controller which handles
+
+01:02:27.880 --> 01:02:30.319
+creating an organization and if it is a
+
+01:02:30.319 --> 01:02:32.680
+get call with the same URL it goes to
+
+01:02:32.680 --> 01:02:34.480
+the controller which deals with listing
+
+01:02:34.480 --> 01:02:36.839
+all the organizations right so this is
+
+01:02:36.839 --> 01:02:39.039
+what a typical create operation for a
+
+01:02:39.039 --> 01:02:41.440
+particular resource looks like uh we
+
+01:02:41.440 --> 01:02:44.240
+have the as usual the servers address
+
+01:02:44.240 --> 01:02:48.200
+and Slash the name of the resource in
+
+01:02:48.200 --> 01:02:52.000
+plural form okay now this is a post call
+
+01:02:52.000 --> 01:02:55.200
+so we have to attach the payload the
+
+01:02:55.200 --> 01:02:57.960
+data that the server needs to create an
+
+01:02:57.960 --> 01:03:01.039
+organization so if we look at the
+
+01:03:01.039 --> 01:03:04.920
+organization schema we have to exclude
+
+01:03:04.920 --> 01:03:07.760
+these three Fields these are database
+
+01:03:07.760 --> 01:03:10.720
+handled Fields right the ID the created
+
+01:03:10.720 --> 01:03:12.839
+it and updated it these are handled from
+
+01:03:12.839 --> 01:03:15.960
+the server side so we exclude these from
+
+01:03:15.960 --> 01:03:19.400
+the payload now these three Fields the
+
+01:03:19.400 --> 01:03:22.039
+name the status and the description
+
+01:03:22.039 --> 01:03:24.440
+these three Fields can be passed from
+
+01:03:24.440 --> 01:03:26.960
+the client side using a pay Lo so let's
+
+01:03:26.960 --> 01:03:29.400
+pass these three name status and
+
+01:03:29.400 --> 01:03:33.760
+description name will provide as Arc one
+
+01:03:33.760 --> 01:03:36.359
+status since it's a Json payload we have
+
+01:03:36.359 --> 01:03:39.440
+to wrap all the fields in double codes
+
+01:03:39.440 --> 01:03:43.200
+so second is status status let's say is
+
+01:03:43.200 --> 01:03:46.000
+active and the last one is description
+
+01:03:46.000 --> 01:03:49.760
+is some some description right and these
+
+01:03:49.760 --> 01:03:54.200
+are payload and when we run this we get
+
+01:03:54.200 --> 01:03:57.599
+this right we have have an ID which is
+
+01:03:57.599 --> 01:04:01.200
+created in the server s side and we have
+
+01:04:01.200 --> 01:04:03.000
+the created at which is also created in
+
+01:04:03.000 --> 01:04:04.799
+the server site and then we have the
+
+01:04:04.799 --> 01:04:07.400
+name status and description which we had
+
+01:04:07.400 --> 01:04:09.319
+passed in the payload that is provided
+
+01:04:09.319 --> 01:04:12.279
+here so this is the first thing that we
+
+01:04:12.279 --> 01:04:14.640
+should notice here in a typical post API
+
+01:04:14.640 --> 01:04:18.240
+call uh after calling the response is
+
+01:04:18.240 --> 01:04:22.480
+usually 2011 which we return when we
+
+01:04:22.480 --> 01:04:24.960
+create a resource in the server if a new
+
+01:04:24.960 --> 01:04:26.720
+resource is created cre then we return
+
+01:04:26.720 --> 01:04:30.319
+the status code AS 2011 which means U
+
+01:04:30.319 --> 01:04:33.920
+created okay and then we return the
+
+01:04:33.920 --> 01:04:37.039
+newly created entity as it is in the
+
+01:04:37.039 --> 01:04:39.039
+success response that's why we have
+
+01:04:39.039 --> 01:04:40.839
+received the newly created organization
+
+01:04:40.839 --> 01:04:43.799
+here okay this is what the typical post
+
+01:04:43.799 --> 01:04:46.720
+interaction looks like now going back to
+
+01:04:46.720 --> 01:04:50.279
+our earlier list organization when we
+
+01:04:50.279 --> 01:04:53.359
+call this now now we are getting the
+
+01:04:53.359 --> 01:04:56.200
+entry the organization that we created
+
+01:04:56.200 --> 01:04:57.839
+the organization that we created just
+
+01:04:57.839 --> 01:05:00.799
+now using the post call okay here the
+
+01:05:00.799 --> 01:05:04.119
+status code is 200 because 200 uh we
+
+01:05:04.119 --> 01:05:06.359
+return 200 status code when it is a
+
+01:05:06.359 --> 01:05:09.039
+successful response 2011 is when we
+
+01:05:09.039 --> 01:05:12.920
+create something but 20 is when it is
+
+01:05:12.920 --> 01:05:14.520
+just a success response we are sending
+
+01:05:14.520 --> 01:05:18.319
+some kind of data etc etc right
+
+01:05:18.319 --> 01:05:21.039
+this another thing to focus here is
+
+01:05:21.039 --> 01:05:23.200
+What's Happening Here uh we have a data
+
+01:05:23.200 --> 01:05:25.279
+field we have a total field we have a
+
+01:05:25.279 --> 01:05:29.240
+page field we have total Pages etc etc
+
+01:05:29.240 --> 01:05:32.799
+and this thing is called pagination the
+
+01:05:32.799 --> 01:05:36.440
+terminology is pagination and why do we
+
+01:05:36.440 --> 01:05:39.279
+actually need pagination the need for
+
+01:05:39.279 --> 01:05:41.680
+pagination pagination is basically a
+
+01:05:41.680 --> 01:05:43.960
+technique uh which is used in server
+
+01:05:43.960 --> 01:05:46.799
+side when uh we are doing some kind of
+
+01:05:46.799 --> 01:05:50.279
+API call where a list of a particular
+
+01:05:50.279 --> 01:05:52.720
+resources returned in this case we are
+
+01:05:52.720 --> 01:05:54.640
+requesting a list of organizations
+
+01:05:54.640 --> 01:05:56.960
+whenever we have an API call like this
+
+01:05:56.960 --> 01:05:58.799
+which returns a list of some kind of
+
+01:05:58.799 --> 01:06:00.079
+resource and depending on the
+
+01:06:00.079 --> 01:06:02.720
+requirement we use this technique we
+
+01:06:02.720 --> 01:06:04.119
+implement this technique which is called
+
+01:06:04.119 --> 01:06:06.920
+pagination what it does it does not
+
+01:06:06.920 --> 01:06:08.960
+return all the resources that exist in
+
+01:06:08.960 --> 01:06:11.839
+the database in the server side in that
+
+01:06:11.839 --> 01:06:14.599
+particular request right it returns a
+
+01:06:14.599 --> 01:06:19.000
+particular portion of the data in the
+
+01:06:19.000 --> 01:06:22.079
+response okay and since at this point we
+
+01:06:22.079 --> 01:06:24.319
+only have one organization so I cannot
+
+01:06:24.319 --> 01:06:25.880
+uh show you the difference but we'll
+
+01:06:25.880 --> 01:06:27.440
+create a couple of organization we'll
+
+01:06:27.440 --> 01:06:29.279
+see how the pagination works right so
+
+01:06:29.279 --> 01:06:31.440
+let's understand the theory first so
+
+01:06:31.440 --> 01:06:33.559
+this is the this is why we use
+
+01:06:33.559 --> 01:06:36.359
+pagination if we have a lot of data in
+
+01:06:36.359 --> 01:06:39.000
+the database and when the client makes
+
+01:06:39.000 --> 01:06:42.079
+an API call so we only return a
+
+01:06:42.079 --> 01:06:44.920
+particular portion of that data in the
+
+01:06:44.920 --> 01:06:47.960
+response so that first thing Json
+
+01:06:47.960 --> 01:06:50.000
+serialization and deserialization as we
+
+01:06:50.000 --> 01:06:52.079
+have already covered in the previous uh
+
+01:06:52.079 --> 01:06:54.279
+some video that is a heavy operation
+
+01:06:54.279 --> 01:06:58.400
+right so if we let's say send a,
+
+01:06:58.400 --> 01:07:01.160
+organization in the response so
+
+01:07:01.160 --> 01:07:04.880
+serializing a th000 organizations into a
+
+01:07:04.880 --> 01:07:08.319
+payload which is transferable across uh
+
+01:07:08.319 --> 01:07:12.440
+internet is a resource heavy task right
+
+01:07:12.440 --> 01:07:15.279
+it can introduce some kind of delay in
+
+01:07:15.279 --> 01:07:17.680
+our API it can have some kind of
+
+01:07:17.680 --> 01:07:20.359
+performance impact so that is one reason
+
+01:07:20.359 --> 01:07:23.520
+the second is if the server takes a
+
+01:07:23.520 --> 01:07:26.039
+little longer to send the response then
+
+01:07:26.039 --> 01:07:28.480
+the client uh the whatever the front end
+
+01:07:28.480 --> 01:07:30.440
+platform that is requesting that is
+
+01:07:30.440 --> 01:07:33.119
+using this API that will also have some
+
+01:07:33.119 --> 01:07:36.319
+kind of perceived delay and the user the
+
+01:07:36.319 --> 01:07:39.279
+end user who is using the platform they
+
+01:07:39.279 --> 01:07:40.720
+will notice the difference right they
+
+01:07:40.720 --> 01:07:42.359
+will notice there is some kind of 3
+
+01:07:42.359 --> 01:07:44.200
+seconds and 4 seconds of delay that is
+
+01:07:44.200 --> 01:07:46.680
+happening because the client is fetching
+
+01:07:46.680 --> 01:07:49.799
+a thousand organizations in the list API
+
+01:07:49.799 --> 01:07:53.039
+call even though even though the on the
+
+01:07:53.039 --> 01:07:55.520
+first look on the first look when
+
+01:07:55.520 --> 01:07:58.039
+someone is using the platform they will
+
+01:07:58.039 --> 01:08:00.520
+only see let's say a 10 or 20
+
+01:08:00.520 --> 01:08:03.520
+organization right if they want to see
+
+01:08:03.520 --> 01:08:05.039
+more organization they'll obviously have
+
+01:08:05.039 --> 01:08:08.440
+to scroll right now because of that kind
+
+01:08:08.440 --> 01:08:10.720
+of scenario people have come up with
+
+01:08:10.720 --> 01:08:12.640
+this technique called page nation in
+
+01:08:12.640 --> 01:08:14.880
+page Nation what happens in the initial
+
+01:08:14.880 --> 01:08:17.480
+call you return some portion of data
+
+01:08:17.480 --> 01:08:19.839
+usually from the first and sorted by
+
+01:08:19.839 --> 01:08:21.960
+some parameter let's say the created
+
+01:08:21.960 --> 01:08:25.600
+parameter you return the latest 10
+
+01:08:25.600 --> 01:08:29.239
+organization in the first API call right
+
+01:08:29.239 --> 01:08:31.640
+then when the user the end user clicks
+
+01:08:31.640 --> 01:08:33.920
+on page two or if it's an infinite
+
+01:08:33.920 --> 01:08:37.080
+scroll Scrolls down you make another API
+
+01:08:37.080 --> 01:08:40.600
+call and you say this part I already
+
+01:08:40.600 --> 01:08:43.600
+have give me the next portion this
+
+01:08:43.600 --> 01:08:46.400
+portion of the data right and then you
+
+01:08:46.400 --> 01:08:48.480
+take this and you show it to the user
+
+01:08:48.480 --> 01:08:50.359
+similarly when the user goes on page
+
+01:08:50.359 --> 01:08:53.000
+three you ask for this portion and you s
+
+01:08:53.000 --> 01:08:55.480
+this data and this is how it works at at
+
+01:08:55.480 --> 01:08:58.480
+once you only fetch let's say 20 or 30
+
+01:08:58.480 --> 01:09:00.839
+organizations and show it to the user so
+
+01:09:00.839 --> 01:09:03.279
+the user is also not overwhelmed network
+
+01:09:03.279 --> 01:09:05.199
+is not overwhelmed and the client in
+
+01:09:05.199 --> 01:09:07.120
+server perform better and that is the
+
+01:09:07.120 --> 01:09:10.120
+advantage of pation and this is often
+
+01:09:10.120 --> 01:09:12.679
+used whenever we are implementing some
+
+01:09:12.679 --> 01:09:16.000
+kind of list API so in this case we are
+
+01:09:16.000 --> 01:09:19.080
+listing organizations right that's why
+
+01:09:19.080 --> 01:09:21.640
+we have implemented pagination here now
+
+01:09:21.640 --> 01:09:24.359
+the second thing to notice here is what
+
+01:09:24.359 --> 01:09:26.080
+are the fields that we are returning
+
+01:09:26.080 --> 01:09:29.359
+from in a pag response the first part is
+
+01:09:29.359 --> 01:09:31.400
+data whatever portion of the data we
+
+01:09:31.400 --> 01:09:33.920
+have to return that we return in the
+
+01:09:33.920 --> 01:09:37.279
+data field the second is total now this
+
+01:09:37.279 --> 01:09:40.239
+total field Returns the total count of
+
+01:09:40.239 --> 01:09:43.120
+all the organizations that is in the
+
+01:09:43.120 --> 01:09:46.679
+database and using this information the
+
+01:09:46.679 --> 01:09:49.040
+client can s some kind of metadata to
+
+01:09:49.040 --> 01:09:53.679
+the user that um you have around 50
+
+01:09:53.679 --> 01:09:55.880
+organization but at this page you are
+
+01:09:55.880 --> 01:09:58.360
+only viewing 10 right it can show some
+
+01:09:58.360 --> 01:10:00.480
+kind of UI like this 10 or 50 something
+
+01:10:00.480 --> 01:10:02.880
+something so for representation purpose
+
+01:10:02.880 --> 01:10:06.600
+for UI purpose we return a field which
+
+01:10:06.600 --> 01:10:09.679
+which uh shows the total count of all
+
+01:10:09.679 --> 01:10:12.120
+the resources that exist in our database
+
+01:10:12.120 --> 01:10:15.040
+which is independent of what portion of
+
+01:10:15.040 --> 01:10:16.679
+the data we are returning it is
+
+01:10:16.679 --> 01:10:19.520
+independent of the page response next is
+
+01:10:19.520 --> 01:10:22.640
+we return the Page Field uh which page
+
+01:10:22.640 --> 01:10:25.360
+which portion of data that the server is
+
+01:10:25.360 --> 01:10:28.159
+is returning for this response this
+
+01:10:28.159 --> 01:10:30.920
+response which page it is associated
+
+01:10:30.920 --> 01:10:33.719
+with which portion it is right we have
+
+01:10:33.719 --> 01:10:36.679
+to assign some kind of number some kind
+
+01:10:36.679 --> 01:10:39.520
+of identifier the portion of the data
+
+01:10:39.520 --> 01:10:41.360
+that we are asking from the server
+
+01:10:41.360 --> 01:10:44.480
+that's the reason we call it a page and
+
+01:10:44.480 --> 01:10:46.920
+in this the server is saying this
+
+01:10:46.920 --> 01:10:50.159
+response is for page one you are doing
+
+01:10:50.159 --> 01:10:52.760
+page one then we return total Pages how
+
+01:10:52.760 --> 01:10:55.880
+many pages in total there are and we can
+
+01:10:55.880 --> 01:10:58.360
+use this to show some kind of nice UI
+
+01:10:58.360 --> 01:11:00.880
+interactions or uh if it's an infinite
+
+01:11:00.880 --> 01:11:03.800
+scroll we can check for each time we are
+
+01:11:03.800 --> 01:11:06.320
+making the API call we can check whether
+
+01:11:06.320 --> 01:11:09.000
+uh the page and the total Pages if they
+
+01:11:09.000 --> 01:11:10.880
+are both same then we stop making the
+
+01:11:10.880 --> 01:11:13.679
+API call so because now that we know
+
+01:11:13.679 --> 01:11:15.960
+that uh we have reached the end of the
+
+01:11:15.960 --> 01:11:19.480
+pages right so this also provides some
+
+01:11:19.480 --> 01:11:22.800
+nice functionalities it helps the front
+
+01:11:22.800 --> 01:11:25.360
+end make some decisions about whether to
+
+01:11:25.360 --> 01:11:28.480
+make the next API call or not etc etc
+
+01:11:28.480 --> 01:11:31.320
+this is what a typical paginated
+
+01:11:31.320 --> 01:11:34.199
+response looks like now let's go to the
+
+01:11:34.199 --> 01:11:36.440
+create a and create a few more
+
+01:11:36.440 --> 01:11:39.480
+organizations right let say organization
+
+01:11:39.480 --> 01:11:44.440
+2 oration three organization 4 oration
+
+01:11:44.440 --> 01:11:47.719
+five okay we've created Five
+
+01:11:47.719 --> 01:11:50.719
+organizations and when we go to the list
+
+01:11:50.719 --> 01:11:53.280
+API and we call this we're getting all
+
+01:11:53.280 --> 01:11:55.840
+five now that we have
+
+01:11:55.840 --> 01:11:58.719
+around five organizations how do we
+
+01:11:58.719 --> 01:12:01.719
+access let's see how the pageon actually
+
+01:12:01.719 --> 01:12:04.719
+works and how the client can ask for
+
+01:12:04.719 --> 01:12:06.679
+different different portions of the data
+
+01:12:06.679 --> 01:12:08.760
+using different different parameters
+
+01:12:08.760 --> 01:12:11.199
+since it is a get call the only way we
+
+01:12:11.199 --> 01:12:13.960
+can send data from client to server some
+
+01:12:13.960 --> 01:12:16.000
+kind of payload data is using query
+
+01:12:16.000 --> 01:12:18.880
+parameters now the server takes two kind
+
+01:12:18.880 --> 01:12:21.560
+of parameters for controlling how the
+
+01:12:21.560 --> 01:12:23.920
+pagination works the first one is limit
+
+01:12:23.920 --> 01:12:26.280
+limit basically means what is the count
+
+01:12:26.280 --> 01:12:29.440
+of data that you want in each response
+
+01:12:29.440 --> 01:12:32.440
+since we have five entries five
+
+01:12:32.440 --> 01:12:36.000
+organizations what if we do limit is two
+
+01:12:36.000 --> 01:12:38.920
+each time we only want two organizations
+
+01:12:38.920 --> 01:12:42.600
+right the second parameter is page which
+
+01:12:42.600 --> 01:12:45.000
+portion of the data that you want by
+
+01:12:45.000 --> 01:12:48.040
+default if we don't send page and limit
+
+01:12:48.040 --> 01:12:51.040
+the server should and remember since we
+
+01:12:51.040 --> 01:12:54.600
+are in designing the interface try to
+
+01:12:54.600 --> 01:12:56.920
+focus what are the points uh the server
+
+01:12:56.920 --> 01:12:58.960
+should Implement right if the client
+
+01:12:58.960 --> 01:13:01.400
+does not send anything in limited page
+
+01:13:01.400 --> 01:13:03.679
+the server should set some kind of
+
+01:13:03.679 --> 01:13:06.719
+default values for these so by default
+
+01:13:06.719 --> 01:13:10.440
+the server sets the value of page as one
+
+01:13:10.440 --> 01:13:13.080
+if the client does not send any kind of
+
+01:13:13.080 --> 01:13:15.800
+uh parameter in the page parameter same
+
+01:13:15.800 --> 01:13:17.440
+way the limit will be set to something
+
+01:13:17.440 --> 01:13:19.440
+like 10 or 20 if the client does not
+
+01:13:19.440 --> 01:13:21.920
+send it but here we are explicitly
+
+01:13:21.920 --> 01:13:25.159
+sending it so let's make this request
+
+01:13:25.159 --> 01:13:27.480
+what happens when we do limit two and
+
+01:13:27.480 --> 01:13:29.679
+when we make this request the server
+
+01:13:29.679 --> 01:13:32.800
+returned us two organizations sorted by
+
+01:13:32.800 --> 01:13:35.880
+created at know the latest organizations
+
+01:13:35.880 --> 01:13:37.320
+that's why we are getting organization
+
+01:13:37.320 --> 01:13:39.360
+five and organization four because
+
+01:13:39.360 --> 01:13:41.120
+that's the order that we created we
+
+01:13:41.120 --> 01:13:42.600
+first created organization 4 then
+
+01:13:42.600 --> 01:13:45.120
+organization 5 that's why we are getting
+
+01:13:45.120 --> 01:13:48.639
+in this order okay second in total the
+
+01:13:48.639 --> 01:13:51.040
+server is returning how many entries are
+
+01:13:51.040 --> 01:13:53.760
+present in the database yes we have five
+
+01:13:53.760 --> 01:13:56.840
+organizations but we are returning two
+
+01:13:56.840 --> 01:13:58.600
+okay because the client has passed the
+
+01:13:58.600 --> 01:14:01.400
+limit as two then which portion of the
+
+01:14:01.400 --> 01:14:02.960
+data that the server is returning which
+
+01:14:02.960 --> 01:14:05.480
+is which page the server is returning
+
+01:14:05.480 --> 01:14:08.480
+which is page one and how many pages are
+
+01:14:08.480 --> 01:14:10.760
+there in total there are three pages
+
+01:14:10.760 --> 01:14:14.480
+because if the limit is two and the
+
+01:14:14.480 --> 01:14:18.600
+total number of organizations are five
+
+01:14:18.600 --> 01:14:21.800
+then then to send all the data to
+
+01:14:21.800 --> 01:14:24.040
+clients the server has to make three
+
+01:14:24.040 --> 01:14:25.840
+pages in The First page there will be
+
+01:14:25.840 --> 01:14:27.199
+two entries in the second page there
+
+01:14:27.199 --> 01:14:28.600
+will be two entries in the last page
+
+01:14:28.600 --> 01:14:30.880
+there will be one entry okay that's how
+
+01:14:30.880 --> 01:14:34.960
+pation works so when we do page as two
+
+01:14:34.960 --> 01:14:37.560
+and we keep the limit as two and then we
+
+01:14:37.560 --> 01:14:40.040
+make this request this is what we get we
+
+01:14:40.040 --> 01:14:42.800
+get organization 3 and organization two
+
+01:14:42.800 --> 01:14:47.320
+in the response basically we have this
+
+01:14:47.320 --> 01:14:50.320
+whole data portion where we have let's
+
+01:14:50.320 --> 01:14:55.840
+say uh organization 5 4 3 2 and one when
+
+01:14:55.840 --> 01:14:59.560
+we make page as one we get organization
+
+01:14:59.560 --> 01:15:02.040
+five and organization 4 basically this
+
+01:15:02.040 --> 01:15:05.960
+portion when we make Pages two we get
+
+01:15:05.960 --> 01:15:09.239
+this portion right three and two and at
+
+01:15:09.239 --> 01:15:12.360
+the last when we'll make page three we
+
+01:15:12.360 --> 01:15:14.440
+should ideally get only the organization
+
+01:15:14.440 --> 01:15:17.480
+one because in the in the last page
+
+01:15:17.480 --> 01:15:19.239
+there is only one
+
+01:15:19.239 --> 01:15:22.600
+entry let's change this to page three
+
+01:15:22.600 --> 01:15:25.800
+and we got organization one and single
+
+01:15:25.800 --> 01:15:28.360
+response because we are asking give us
+
+01:15:28.360 --> 01:15:30.679
+the page three the last portion of the
+
+01:15:30.679 --> 01:15:33.560
+data so the total is five the current
+
+01:15:33.560 --> 01:15:35.400
+page is three and the total pages is
+
+01:15:35.400 --> 01:15:37.880
+three okay these are basically the
+
+01:15:37.880 --> 01:15:41.040
+metadata about what is the current state
+
+01:15:41.040 --> 01:15:43.840
+of pation and this is how the client can
+
+01:15:43.840 --> 01:15:45.639
+and the client should interact with your
+
+01:15:45.639 --> 01:15:49.360
+apis right you should allow for a limit
+
+01:15:49.360 --> 01:15:51.400
+parameter and a page parameter so that
+
+01:15:51.400 --> 01:15:53.600
+the client can uh conditionally and
+
+01:15:53.600 --> 01:15:54.960
+programmatically access different
+
+01:15:54.960 --> 01:15:57.360
+different portions of the data so that's
+
+01:15:57.360 --> 01:15:59.400
+pretty much all about pagination how the
+
+01:15:59.400 --> 01:16:03.040
+server should Implement pagination okay
+
+01:16:03.040 --> 01:16:06.199
+a typical list API also has other
+
+01:16:06.199 --> 01:16:08.719
+parameters let's say let's get rid of
+
+01:16:08.719 --> 01:16:11.120
+this okay let's get rid of these we
+
+01:16:11.120 --> 01:16:13.639
+don't want to uh look at page Nation
+
+01:16:13.639 --> 01:16:15.320
+anymore and when we send this we get all
+
+01:16:15.320 --> 01:16:17.480
+the five organization because by default
+
+01:16:17.480 --> 01:16:20.600
+the server sets the limit s 10 or some
+
+01:16:20.600 --> 01:16:22.400
+random value because even if the client
+
+01:16:22.400 --> 01:16:24.159
+does not send anything in the limit
+
+01:16:24.159 --> 01:16:27.520
+parameter the server should set some
+
+01:16:27.520 --> 01:16:31.719
+number as limit and page one as default
+
+01:16:31.719 --> 01:16:34.360
+parameters right now let's talk about
+
+01:16:34.360 --> 01:16:38.800
+sort in a typical list API we a server
+
+01:16:38.800 --> 01:16:41.560
+should also support sorting and this is
+
+01:16:41.560 --> 01:16:44.400
+how it looks like we can pass one
+
+01:16:44.400 --> 01:16:48.520
+parameter for defining by which field we
+
+01:16:48.520 --> 01:16:51.400
+want to sort by okay it is typically
+
+01:16:51.400 --> 01:16:54.040
+written as sord by and here we can
+
+01:16:54.040 --> 01:16:55.840
+provide the name of the field that we
+
+01:16:55.840 --> 01:16:59.080
+want to sort by so here let's say we
+
+01:16:59.080 --> 01:17:01.199
+want to sort by name we are saying we
+
+01:17:01.199 --> 01:17:03.960
+want to sort by name okay and when we
+
+01:17:03.960 --> 01:17:06.920
+send this you're getting oration 5 4 3 2
+
+01:17:06.920 --> 01:17:08.280
+1
+
+01:17:08.280 --> 01:17:11.960
+okay no difference as of now now let's
+
+01:17:11.960 --> 01:17:14.000
+add another parameter which is called
+
+01:17:14.000 --> 01:17:16.360
+sort order
+
+01:17:16.360 --> 01:17:20.080
+and here let's send ascending and when
+
+01:17:20.080 --> 01:17:22.960
+we do that here as you can see by
+
+01:17:22.960 --> 01:17:27.520
+default the server was returning all the
+
+01:17:27.520 --> 01:17:30.560
+organizations in the descending order so
+
+01:17:30.560 --> 01:17:32.760
+by now you should have realized this
+
+01:17:32.760 --> 01:17:36.280
+rule the rule that the server should
+
+01:17:36.280 --> 01:17:41.639
+ideally ideally take as many as it can s
+
+01:17:41.639 --> 01:17:44.840
+defaults and by S defaults I mean it
+
+01:17:44.840 --> 01:17:47.360
+should not depend on the client to send
+
+01:17:47.360 --> 01:17:51.600
+obvious fields for example in a list API
+
+01:17:51.600 --> 01:17:53.840
+by default even if the client does not
+
+01:17:53.840 --> 01:17:56.000
+send anything we still got a response
+
+01:17:56.000 --> 01:17:57.480
+right we did not get any validation
+
+01:17:57.480 --> 01:17:58.639
+error that you are missing this
+
+01:17:58.639 --> 01:17:59.920
+parameter you're missing the page
+
+01:17:59.920 --> 01:18:02.560
+parameter um that made our whole
+
+01:18:02.560 --> 01:18:04.960
+experience way better because we did not
+
+01:18:04.960 --> 01:18:07.400
+have to pass obvious Fields obvious
+
+01:18:07.400 --> 01:18:10.280
+fields are such as page if the client
+
+01:18:10.280 --> 01:18:14.040
+does not pass the any explicit page the
+
+01:18:14.040 --> 01:18:17.400
+server should set the default pages one
+
+01:18:17.400 --> 01:18:19.560
+similarly for limit if limit is not
+
+01:18:19.560 --> 01:18:22.600
+passed you should set a default limit
+
+01:18:22.600 --> 01:18:26.560
+either 10 or 20 something okay same way
+
+01:18:26.560 --> 01:18:29.280
+even if the client does not do any kind
+
+01:18:29.280 --> 01:18:32.920
+of manual or explicit sorting the server
+
+01:18:32.920 --> 01:18:35.239
+should do some kind of sorting by
+
+01:18:35.239 --> 01:18:38.360
+default so that the response of the data
+
+01:18:38.360 --> 01:18:40.520
+does not change between different
+
+01:18:40.520 --> 01:18:43.199
+different API calls if you don't sort by
+
+01:18:43.199 --> 01:18:44.920
+some parameter in the server before
+
+01:18:44.920 --> 01:18:47.000
+sending the response each time the
+
+01:18:47.000 --> 01:18:49.719
+client makes an API call it will get the
+
+01:18:49.719 --> 01:18:51.880
+response in a random order because the
+
+01:18:51.880 --> 01:18:55.520
+database does not store and entries in
+
+01:18:55.520 --> 01:18:57.239
+any kind of sequence you have to
+
+01:18:57.239 --> 01:19:00.840
+explicitly do sorts that's the reason by
+
+01:19:00.840 --> 01:19:02.760
+default if you're creating an API
+
+01:19:02.760 --> 01:19:05.360
+especially a list API you should have
+
+01:19:05.360 --> 01:19:08.480
+some kind of default sort parameters so
+
+01:19:08.480 --> 01:19:12.679
+by default what uh we usually do we take
+
+01:19:12.679 --> 01:19:15.080
+the created at field take the created at
+
+01:19:15.080 --> 01:19:18.560
+field and we sort by this field and sort
+
+01:19:18.560 --> 01:19:20.920
+by what order we sort by descending
+
+01:19:20.920 --> 01:19:23.560
+order now this is the natural state the
+
+01:19:23.560 --> 01:19:25.920
+default state of sort even if the client
+
+01:19:25.920 --> 01:19:28.880
+does not pass anything because it's a
+
+01:19:28.880 --> 01:19:32.520
+obvious response right we want to list
+
+01:19:32.520 --> 01:19:35.400
+all the entities all the resources in
+
+01:19:35.400 --> 01:19:38.320
+the descending order of their creation
+
+01:19:38.320 --> 01:19:40.719
+basically all the latest entries right
+
+01:19:40.719 --> 01:19:43.120
+that is a natural thing to assume from
+
+01:19:43.120 --> 01:19:45.719
+the server side that's the reason this
+
+01:19:45.719 --> 01:19:48.400
+is considered a s default when it comes
+
+01:19:48.400 --> 01:19:51.800
+to sorting scenarios in list apis but if
+
+01:19:51.800 --> 01:19:54.719
+the client does want to do some kind
+
+01:19:54.719 --> 01:19:56.920
+kind of explicit setting the server
+
+01:19:56.920 --> 01:19:59.080
+should also support two parameters for
+
+01:19:59.080 --> 01:20:04.000
+sorts one is sort by by which field of
+
+01:20:04.000 --> 01:20:06.840
+the resource that you want to sort by it
+
+01:20:06.840 --> 01:20:09.080
+can be name it can be status it can be
+
+01:20:09.080 --> 01:20:12.320
+ID Etc it depends on your implementation
+
+01:20:12.320 --> 01:20:15.760
+but it should have some uh fields from
+
+01:20:15.760 --> 01:20:19.199
+the resource entry same way uh we should
+
+01:20:19.199 --> 01:20:20.880
+take another parameter which is called
+
+01:20:20.880 --> 01:20:24.120
+sort order what order the client wants
+
+01:20:24.120 --> 01:20:27.560
+the sort to happen in by default again
+
+01:20:27.560 --> 01:20:29.719
+even if the client passes a sort by
+
+01:20:29.719 --> 01:20:32.040
+field you will still have to set the
+
+01:20:32.040 --> 01:20:34.239
+default that sort order if not passed
+
+01:20:34.239 --> 01:20:36.440
+you should set it as descending that is
+
+01:20:36.440 --> 01:20:39.040
+the reason when we did not pass any sort
+
+01:20:39.040 --> 01:20:42.320
+order we still got our data our response
+
+01:20:42.320 --> 01:20:44.840
+sorted by name in descending order
+
+01:20:44.840 --> 01:20:47.400
+because descending is the default state
+
+01:20:47.400 --> 01:20:50.120
+of sort order that the server sets even
+
+01:20:50.120 --> 01:20:52.360
+if the client does not send any sort
+
+01:20:52.360 --> 01:20:56.239
+orders but if the client sends ascending
+
+01:20:56.239 --> 01:20:58.880
+as sort order then the server takes that
+
+01:20:58.880 --> 01:21:01.800
+into account it takes the field it sorts
+
+01:21:01.800 --> 01:21:03.880
+names in ascending order that's why we
+
+01:21:03.880 --> 01:21:06.800
+got organization 1 2 3 4 5 in the
+
+01:21:06.800 --> 01:21:09.840
+ascending order this is how sorting is
+
+01:21:09.840 --> 01:21:12.199
+implemented in a typical list API we
+
+01:21:12.199 --> 01:21:13.639
+have covered page naations we have
+
+01:21:13.639 --> 01:21:16.159
+covered sorting there is one last thing
+
+01:21:16.159 --> 01:21:19.040
+that is usually supported in a list API
+
+01:21:19.040 --> 01:21:22.000
+which is called filtering so let's
+
+01:21:22.000 --> 01:21:25.600
+remove this and and what filtering means
+
+01:21:25.600 --> 01:21:30.000
+is um even if it's a list API the client
+
+01:21:30.000 --> 01:21:32.840
+wants to filter that list by some
+
+01:21:32.840 --> 01:21:36.560
+parameters right so let's say let's go
+
+01:21:36.560 --> 01:21:38.960
+and create an organization in the body
+
+01:21:38.960 --> 01:21:42.280
+we see organization as six and in the
+
+01:21:42.280 --> 01:21:46.000
+status instead of active we do archived
+
+01:21:46.000 --> 01:21:48.560
+and we create this and this is created
+
+01:21:48.560 --> 01:21:51.080
+and we got a 2011 response now we go to
+
+01:21:51.080 --> 01:21:52.840
+list and when we send this we are
+
+01:21:52.840 --> 01:21:56.639
+getting this or oration six the latest
+
+01:21:56.639 --> 01:21:59.679
+one right and the status is archived now
+
+01:21:59.679 --> 01:22:02.560
+what if the client has some kind of
+
+01:22:02.560 --> 01:22:05.000
+button some kind of switch using which
+
+01:22:05.000 --> 01:22:09.440
+the user can filter the list by saying I
+
+01:22:09.440 --> 01:22:11.719
+only want all the organizations whose
+
+01:22:11.719 --> 01:22:15.280
+statuses are active or whose statuses
+
+01:22:15.280 --> 01:22:17.840
+are archived basically some kind of
+
+01:22:17.840 --> 01:22:20.679
+filter functionality and this is how we
+
+01:22:20.679 --> 01:22:23.440
+add support for filteration in a typical
+
+01:22:23.440 --> 01:22:26.239
+list API so so we take the name of the
+
+01:22:26.239 --> 01:22:28.880
+field uh so let's say the client wants
+
+01:22:28.880 --> 01:22:31.639
+to filter by status so we add a
+
+01:22:31.639 --> 01:22:34.719
+parameter which called status and inside
+
+01:22:34.719 --> 01:22:37.880
+this the client can pass what is the
+
+01:22:37.880 --> 01:22:42.080
+status that it wants to filter by so if
+
+01:22:42.080 --> 01:22:45.719
+we pass archived and when we send this
+
+01:22:45.719 --> 01:22:48.560
+we only get the list of all the
+
+01:22:48.560 --> 01:22:51.480
+organizations whose status is archived
+
+01:22:51.480 --> 01:22:53.840
+same way if you pass active and when we
+
+01:22:53.840 --> 01:22:56.840
+send this we only got all the
+
+01:22:56.840 --> 01:22:59.280
+organizations which has the status as
+
+01:22:59.280 --> 01:23:03.440
+active and this is called filter okay
+
+01:23:03.440 --> 01:23:06.120
+and is just one field we can also filter
+
+01:23:06.120 --> 01:23:10.199
+by other fields so let's say uh we add
+
+01:23:10.199 --> 01:23:13.280
+another parameter and the filter is name
+
+01:23:13.280 --> 01:23:15.920
+one the list of all the organizations
+
+01:23:15.920 --> 01:23:18.920
+whose name is let's say or and when we
+
+01:23:18.920 --> 01:23:20.840
+send this we are getting only one
+
+01:23:20.840 --> 01:23:23.719
+response because um in this scenario in
+
+01:23:23.719 --> 01:23:25.639
+this example we only have one
+
+01:23:25.639 --> 01:23:28.159
+organization which has the name r for
+
+01:23:28.159 --> 01:23:29.600
+and that's the reason the API is
+
+01:23:29.600 --> 01:23:33.040
+returning this okay so with that we have
+
+01:23:33.040 --> 01:23:37.639
+covered pagination filtering and sorting
+
+01:23:37.639 --> 01:23:41.120
+all the features that a typical list API
+
+01:23:41.120 --> 01:23:44.520
+should have okay now moving on let's
+
+01:23:44.520 --> 01:23:46.840
+create an update API create a new
+
+01:23:46.840 --> 01:23:51.239
+request and it is a patch request right
+
+01:23:51.239 --> 01:23:54.440
+the thing is I have personally not used
+
+01:23:54.440 --> 01:23:57.800
+used a put implementation of an update
+
+01:23:57.800 --> 01:24:00.760
+APA as much because usually what we do
+
+01:24:00.760 --> 01:24:04.639
+we take some fields of a resource of an
+
+01:24:04.639 --> 01:24:06.800
+entity and we want to update those we
+
+01:24:06.800 --> 01:24:09.800
+never want to replace the whole entity
+
+01:24:09.800 --> 01:24:11.400
+with a payload that is passed from the
+
+01:24:11.400 --> 01:24:14.760
+client okay uh it it was usually a
+
+01:24:14.760 --> 01:24:17.080
+practice when we were building MPS or
+
+01:24:17.080 --> 01:24:19.120
+multi-page applications but in the
+
+01:24:19.120 --> 01:24:21.639
+single page applications where the data
+
+01:24:21.639 --> 01:24:25.480
+is mostly Json heavy we usually pass
+
+01:24:25.480 --> 01:24:27.880
+partial fields of a resource and we only
+
+01:24:27.880 --> 01:24:31.159
+want to update those fields so mostly
+
+01:24:31.159 --> 01:24:33.719
+you will see patch getting used for
+
+01:24:33.719 --> 01:24:36.360
+update appear instead of put and that is
+
+01:24:36.360 --> 01:24:39.360
+usually best practice because um if it's
+
+01:24:39.360 --> 01:24:42.400
+partial Fields then patch conveys that
+
+01:24:42.400 --> 01:24:45.320
+semantic meaning in a better way as
+
+01:24:45.320 --> 01:24:46.840
+compared to put which is a little
+
+01:24:46.840 --> 01:24:49.520
+confusing uh but mostly developers use
+
+01:24:49.520 --> 01:24:52.880
+put and Patch interchangeably so try to
+
+01:24:52.880 --> 01:24:54.880
+stick to the standards uh you patch
+
+01:24:54.880 --> 01:24:56.520
+whenever you are updating partial Fields
+
+01:24:56.520 --> 01:24:59.040
+oft a resource okay it's a patch request
+
+01:24:59.040 --> 01:25:01.800
+and we have to uh provide the servers
+
+01:25:01.800 --> 01:25:06.480
+URL so the servers URL is this one paste
+
+01:25:06.480 --> 01:25:08.760
+it here organizations now which
+
+01:25:08.760 --> 01:25:11.360
+organization that we want to update so
+
+01:25:11.360 --> 01:25:13.880
+this is where a dynamic parameter comes
+
+01:25:13.880 --> 01:25:15.760
+into play we have already explored what
+
+01:25:15.760 --> 01:25:18.119
+are Dynamic parameters etc etc and our
+
+01:25:18.119 --> 01:25:21.480
+routing video so for now we'll just go
+
+01:25:21.480 --> 01:25:23.760
+ahead and use it so Dynamic parameter is
+
+01:25:23.760 --> 01:25:26.480
+usually uh some kind of string that we
+
+01:25:26.480 --> 01:25:30.480
+can arbitrarily pass so let's fetch the
+
+01:25:30.480 --> 01:25:33.880
+list and let's say we want to update
+
+01:25:33.880 --> 01:25:36.040
+this we want to update the status of
+
+01:25:36.040 --> 01:25:38.840
+organization 6 so let's copy the ID and
+
+01:25:38.840 --> 01:25:41.719
+we take the ID and let's rename this to
+
+01:25:41.719 --> 01:25:46.239
+date organization okay and as usual this
+
+01:25:46.239 --> 01:25:49.239
+is the server's address we have the path
+
+01:25:49.239 --> 01:25:51.800
+which is the plural form of the resource
+
+01:25:51.800 --> 01:25:54.560
+organizations and after this we write to
+
+01:25:54.560 --> 01:25:56.800
+the slash we paste the idid of the
+
+01:25:56.800 --> 01:25:59.760
+organization and this is a valid route
+
+01:25:59.760 --> 01:26:03.000
+for a patch API con okay we want to
+
+01:26:03.000 --> 01:26:06.400
+update a single organization that's why
+
+01:26:06.400 --> 01:26:07.520
+we are passing the ID of the
+
+01:26:07.520 --> 01:26:09.280
+organization in the dynamic parameter
+
+01:26:09.280 --> 01:26:12.600
+now the pass request takes a body and
+
+01:26:12.600 --> 01:26:15.920
+we'll send a Json inside the Json want
+
+01:26:15.920 --> 01:26:19.080
+to update the status of the organization
+
+01:26:19.080 --> 01:26:22.679
+and the status is the existing status is
+
+01:26:22.679 --> 01:26:25.800
+archived we want to make get active Okay
+
+01:26:25.800 --> 01:26:28.760
+and let's call this and we call this we
+
+01:26:28.760 --> 01:26:32.800
+are getting the organization six and the
+
+01:26:32.800 --> 01:26:35.000
+status is active we are successfully
+
+01:26:35.000 --> 01:26:38.840
+updated it the updated the value of the
+
+01:26:38.840 --> 01:26:40.639
+status field and when we go to the list
+
+01:26:40.639 --> 01:26:43.280
+API call and we call this we are getting
+
+01:26:43.280 --> 01:26:46.480
+the status is active for organization 6
+
+01:26:46.480 --> 01:26:49.679
+now uh the typical response for an
+
+01:26:49.679 --> 01:26:52.639
+update or a patch API call the success
+
+01:26:52.639 --> 01:26:55.040
+response is uh the client sends the
+
+01:26:55.040 --> 01:26:57.320
+payload in the body and the server sends
+
+01:26:57.320 --> 01:26:59.960
+a 200 response since it did not create
+
+01:26:59.960 --> 01:27:02.880
+any resource it is a successful API call
+
+01:27:02.880 --> 01:27:05.280
+that's why it is sending 200 the
+
+01:27:05.280 --> 01:27:08.280
+response the success response and in the
+
+01:27:08.280 --> 01:27:11.920
+response we are sending the updated data
+
+01:27:11.920 --> 01:27:13.840
+of the organization okay this is what
+
+01:27:13.840 --> 01:27:16.760
+the typical practice looks like for a
+
+01:27:16.760 --> 01:27:19.360
+patch IPI call now similarly what if we
+
+01:27:19.360 --> 01:27:22.800
+want to fetch the information of a
+
+01:27:22.800 --> 01:27:24.639
+single organization we want to patch the
+
+01:27:24.639 --> 01:27:26.719
+information so that's why it'll be a get
+
+01:27:26.719 --> 01:27:29.920
+call so let's first copy copy this and
+
+01:27:29.920 --> 01:27:33.639
+create a new request let's rename this
+
+01:27:33.639 --> 01:27:37.199
+to get okay get AR and this is a get
+
+01:27:37.199 --> 01:27:40.600
+call and let's paste this one and
+
+01:27:40.600 --> 01:27:43.000
+getting the information of a single
+
+01:27:43.000 --> 01:27:45.119
+organization and updating the
+
+01:27:45.119 --> 01:27:47.119
+information of a single organization and
+
+01:27:47.119 --> 01:27:49.360
+deleting a single organizations mostly
+
+01:27:49.360 --> 01:27:52.000
+what you will see all these three apis
+
+01:27:52.000 --> 01:27:54.159
+the get update and delete for aing
+
+01:27:54.159 --> 01:27:56.320
+single organization the route will look
+
+01:27:56.320 --> 01:27:59.239
+similar we'll have the server address
+
+01:27:59.239 --> 01:28:01.000
+we'll have the path parameter with the
+
+01:28:01.000 --> 01:28:03.840
+plural form of the resource and with a
+
+01:28:03.840 --> 01:28:05.480
+slash with a forward slash we'll have
+
+01:28:05.480 --> 01:28:08.159
+the ID in the dynamic parameters place
+
+01:28:08.159 --> 01:28:10.520
+okay this is what the route will look
+
+01:28:10.520 --> 01:28:14.080
+like and since it's a get call we uh
+
+01:28:14.080 --> 01:28:16.119
+don't pass any body or anything and we
+
+01:28:16.119 --> 01:28:18.639
+can just execute it and we got the
+
+01:28:18.639 --> 01:28:20.639
+information of the organization we have
+
+01:28:20.639 --> 01:28:22.960
+passed the ID of the organization 6 and
+
+01:28:22.960 --> 01:28:25.040
+we got the organization six with status
+
+01:28:25.040 --> 01:28:27.800
+code 200 because it is just a successful
+
+01:28:27.800 --> 01:28:29.440
+response we did not create anything we
+
+01:28:29.440 --> 01:28:33.000
+just fetched information okay at last we
+
+01:28:33.000 --> 01:28:36.239
+have a delete call we want to delete an
+
+01:28:36.239 --> 01:28:39.639
+organization so let's uh create an HTTP
+
+01:28:39.639 --> 01:28:43.639
+request and rename this to Arc and the
+
+01:28:43.639 --> 01:28:47.199
+method is delete let's paste this as I
+
+01:28:47.199 --> 01:28:49.840
+said the get call update call and delete
+
+01:28:49.840 --> 01:28:52.920
+call of a single organization apis will
+
+01:28:52.920 --> 01:28:55.360
+look similar the route will look similar
+
+01:28:55.360 --> 01:28:57.199
+the only thing that will differentiate
+
+01:28:57.199 --> 01:28:59.800
+them is the method whether it is a get
+
+01:28:59.800 --> 01:29:02.119
+method whether it is a patch method or
+
+01:29:02.119 --> 01:29:04.679
+it is a delete method okay and we are
+
+01:29:04.679 --> 01:29:07.159
+not sending anybody we are just sending
+
+01:29:07.159 --> 01:29:09.000
+the ID of the organization in the
+
+01:29:09.000 --> 01:29:11.719
+dynamic parameter and we execute this
+
+01:29:11.719 --> 01:29:13.920
+and when we execute this we do not get
+
+01:29:13.920 --> 01:29:17.080
+anything uh the response is empty but we
+
+01:29:17.080 --> 01:29:19.800
+got a different status code which is
+
+01:29:19.800 --> 01:29:21.080
+which is
+
+01:29:21.080 --> 01:29:24.719
+204 which means no content the server is
+
+01:29:24.719 --> 01:29:28.199
+saying that whatever uh operation that
+
+01:29:28.199 --> 01:29:29.960
+you're trying to do it was successful
+
+01:29:29.960 --> 01:29:32.800
+that's why the status code starts with
+
+01:29:32.800 --> 01:29:35.719
+200 series right 200 series all the
+
+01:29:35.719 --> 01:29:38.199
+codes in the 200 series are success
+
+01:29:38.199 --> 01:29:40.520
+responses whatever you're trying to do
+
+01:29:40.520 --> 01:29:42.520
+you trying to delete a resource that was
+
+01:29:42.520 --> 01:29:45.719
+successful but there is no content I can
+
+01:29:45.719 --> 01:29:47.679
+send you because it is a delete
+
+01:29:47.679 --> 01:29:50.679
+operation and it is successful you
+
+01:29:50.679 --> 01:29:52.639
+successfully deleted the organization
+
+01:29:52.639 --> 01:29:54.760
+there is no information about the
+
+01:29:54.760 --> 01:29:56.880
+organization that I can send you that's
+
+01:29:56.880 --> 01:29:59.119
+what the server is saying that's why we
+
+01:29:59.119 --> 01:30:01.280
+did not get any response in the response
+
+01:30:01.280 --> 01:30:03.280
+of the delete API call and this is the
+
+01:30:03.280 --> 01:30:04.960
+usual practice whenever we have a delete
+
+01:30:04.960 --> 01:30:07.840
+API call uh we send an empty response
+
+01:30:07.840 --> 01:30:11.040
+with status code 204 and now when we go
+
+01:30:11.040 --> 01:30:15.280
+back and we get the list organization we
+
+01:30:15.280 --> 01:30:16.960
+are getting the organization from
+
+01:30:16.960 --> 01:30:18.719
+organization 5 because we deleted the
+
+01:30:18.719 --> 01:30:21.400
+organization six and what happens uh
+
+01:30:21.400 --> 01:30:24.119
+when we come to the get call the get
+
+01:30:24.119 --> 01:30:26.960
+single organization API call and we run
+
+01:30:26.960 --> 01:30:30.000
+this we are getting organization not
+
+01:30:30.000 --> 01:30:32.800
+found as an error message and in the
+
+01:30:32.800 --> 01:30:35.000
+status code in the status code we are
+
+01:30:35.000 --> 01:30:39.800
+getting 404 so this is an ideal use case
+
+01:30:39.800 --> 01:30:44.520
+for status 404 which basically says that
+
+01:30:44.520 --> 01:30:47.440
+you are requesting a particular entity
+
+01:30:47.440 --> 01:30:49.280
+you are requesting a particular entity a
+
+01:30:49.280 --> 01:30:51.199
+particular resource which has the ID
+
+01:30:51.199 --> 01:30:54.080
+this one and that resource does not
+
+01:30:54.080 --> 01:30:55.760
+exist in the server since we have
+
+01:30:55.760 --> 01:30:58.239
+already deleted this that does not exist
+
+01:30:58.239 --> 01:31:00.719
+in the server that's why we are wrting
+
+01:31:00.719 --> 01:31:03.960
+returning error code of 404 which means
+
+01:31:03.960 --> 01:31:08.239
+resource not pound okay but in the list
+
+01:31:08.239 --> 01:31:12.080
+API call we do not get any error even if
+
+01:31:12.080 --> 01:31:14.880
+there are no organizations in the list
+
+01:31:14.880 --> 01:31:17.280
+it is empty we still do not get an error
+
+01:31:17.280 --> 01:31:20.239
+because in list API call we are not
+
+01:31:20.239 --> 01:31:22.360
+requesting for a particular resource we
+
+01:31:22.360 --> 01:31:24.400
+are requesting a list list of the
+
+01:31:24.400 --> 01:31:26.639
+resource right a list of organizations
+
+01:31:26.639 --> 01:31:29.600
+that is the reason we never send four
+
+01:31:29.600 --> 01:31:33.480
+or4 responses in list API calls a 404
+
+01:31:33.480 --> 01:31:36.960
+response is usually sent when the client
+
+01:31:36.960 --> 01:31:40.440
+is sending a particular resource ID okay
+
+01:31:40.440 --> 01:31:42.400
+a particular resource a single resource
+
+01:31:42.400 --> 01:31:44.480
+or a bunch of resource in different
+
+01:31:44.480 --> 01:31:45.520
+different
+
+01:31:45.520 --> 01:31:47.880
+representations when the client request
+
+01:31:47.880 --> 01:31:49.840
+for a particular number of resources or
+
+01:31:49.840 --> 01:31:52.239
+a single resource that is the use case
+
+01:31:52.239 --> 01:31:54.440
+when we should send a 404
+
+01:31:54.440 --> 01:31:56.360
+but if it is a list API call and we
+
+01:31:56.360 --> 01:31:58.880
+don't have any data let's say the filter
+
+01:31:58.880 --> 01:32:00.960
+does not match any data let's say in the
+
+01:32:00.960 --> 01:32:05.000
+params we pass a filter so we pass
+
+01:32:05.000 --> 01:32:07.920
+status filter and here instead of active
+
+01:32:07.920 --> 01:32:11.400
+and archived we pass some uh random
+
+01:32:11.400 --> 01:32:14.040
+value some random value and when we
+
+01:32:14.040 --> 01:32:18.239
+execute this we are getting data as an
+
+01:32:18.239 --> 01:32:21.280
+empty array and total is zero page one
+
+01:32:21.280 --> 01:32:23.199
+total Pages zero this is the kind of
+
+01:32:23.199 --> 01:32:25.840
+response we get in a list API call this
+
+01:32:25.840 --> 01:32:29.000
+response code is still 200 because it is
+
+01:32:29.000 --> 01:32:31.679
+a this is a list API call if you notice
+
+01:32:31.679 --> 01:32:34.520
+this we are not requesting a particular
+
+01:32:34.520 --> 01:32:37.040
+organization a particular resource that
+
+01:32:37.040 --> 01:32:39.679
+is the reason we should not throw 404
+
+01:32:39.679 --> 01:32:42.400
+here even if we have no data for this
+
+01:32:42.400 --> 01:32:45.719
+filter we do not say resource not found
+
+01:32:45.719 --> 01:32:48.520
+we say the data is empty this is a thumb
+
+01:32:48.520 --> 01:32:50.480
+rule that you have to remember that if
+
+01:32:50.480 --> 01:32:53.080
+it's a list API call and there is no
+
+01:32:53.080 --> 01:32:54.920
+data you should return an empty array
+
+01:32:54.920 --> 01:32:57.320
+with 200 response instead of returning
+
+01:32:57.320 --> 01:33:00.679
+404 404 is only return When the client
+
+01:33:00.679 --> 01:33:02.600
+is requesting for a particular entity
+
+01:33:02.600 --> 01:33:05.199
+which does not exist in the server okay
+
+01:33:05.199 --> 01:33:07.639
+with that we have covered all the CED
+
+01:33:07.639 --> 01:33:10.840
+operations C basically means create read
+
+01:33:10.840 --> 01:33:13.960
+in the read we have get and list we have
+
+01:33:13.960 --> 01:33:16.800
+update and we have delete cow operations
+
+01:33:16.800 --> 01:33:18.280
+we have covered all the crow operations
+
+01:33:18.280 --> 01:33:19.639
+and this is how the typical crowd
+
+01:33:19.639 --> 01:33:21.719
+operations based API design interface
+
+01:33:21.719 --> 01:33:24.840
+will look like now what we have a custom
+
+01:33:24.840 --> 01:33:27.320
+action by custom action I mean we want
+
+01:33:27.320 --> 01:33:31.440
+to perform some action on the server
+
+01:33:31.440 --> 01:33:34.119
+which does not fall under any of these
+
+01:33:34.119 --> 01:33:36.000
+categories it is not a create operation
+
+01:33:36.000 --> 01:33:37.880
+it is not a get operation or an update
+
+01:33:37.880 --> 01:33:40.800
+or a delete operation it is a particular
+
+01:33:40.800 --> 01:33:43.000
+action that we want to perform on a
+
+01:33:43.000 --> 01:33:45.280
+single organization entry let's say this
+
+01:33:45.280 --> 01:33:48.040
+is organization five and we want to
+
+01:33:48.040 --> 01:33:52.000
+Archive organization 5 okay now
+
+01:33:52.000 --> 01:33:54.280
+archiving an organization
+
+01:33:54.280 --> 01:33:56.600
+you can on the first look you can
+
+01:33:56.600 --> 01:33:59.199
+imagine that if we update the status
+
+01:33:59.199 --> 01:34:02.480
+field of an organization to status
+
+01:34:02.480 --> 01:34:05.679
+archived then it is archived right so
+
+01:34:05.679 --> 01:34:09.040
+ideally it should fall under patch right
+
+01:34:09.040 --> 01:34:11.960
+but that is not the case you want to
+
+01:34:11.960 --> 01:34:14.080
+perform some action you want don't want
+
+01:34:14.080 --> 01:34:16.080
+to update an entity even though at the
+
+01:34:16.080 --> 01:34:19.239
+end of the day it is updating the entity
+
+01:34:19.239 --> 01:34:21.880
+uh you are updating organization five
+
+01:34:21.880 --> 01:34:24.600
+from status active to archived but at
+
+01:34:24.600 --> 01:34:26.800
+the end of the day it is an custom
+
+01:34:26.800 --> 01:34:29.600
+action because let's say you want to
+
+01:34:29.600 --> 01:34:32.159
+Archive organization five right you want
+
+01:34:32.159 --> 01:34:36.199
+to make the status from active to
+
+01:34:36.199 --> 01:34:38.040
+archived now this is the action that you
+
+01:34:38.040 --> 01:34:40.679
+want to perform but you cannot simply
+
+01:34:40.679 --> 01:34:42.880
+just update the status field because
+
+01:34:42.880 --> 01:34:45.560
+when an organization is archived a lot
+
+01:34:45.560 --> 01:34:48.280
+of operations will have to be performed
+
+01:34:48.280 --> 01:34:50.880
+maybe all the projects that resides
+
+01:34:50.880 --> 01:34:52.960
+under that organization will also have
+
+01:34:52.960 --> 01:34:55.960
+to get get removed get deleted or some
+
+01:34:55.960 --> 01:34:58.880
+kind of operation maybe the users that
+
+01:34:58.880 --> 01:35:00.840
+are involved in that organization have
+
+01:35:00.840 --> 01:35:04.159
+to be sent notifications or they have to
+
+01:35:04.159 --> 01:35:07.880
+be sent emails right and all the tasks
+
+01:35:07.880 --> 01:35:09.480
+that fall under all the projects that
+
+01:35:09.480 --> 01:35:11.320
+fall under all the organization they
+
+01:35:11.320 --> 01:35:13.840
+have to be deleted right lot of actions
+
+01:35:13.840 --> 01:35:16.199
+have to be performed from server side
+
+01:35:16.199 --> 01:35:18.159
+when a particular organization is
+
+01:35:18.159 --> 01:35:21.320
+archived that is the reason updating the
+
+01:35:21.320 --> 01:35:23.159
+status field of an organization from
+
+01:35:23.159 --> 01:35:26.280
+active to archived is not actually
+
+01:35:26.280 --> 01:35:28.679
+archiving an organization it at the end
+
+01:35:28.679 --> 01:35:31.360
+of the day is an custom action you want
+
+01:35:31.360 --> 01:35:34.960
+to Archive an organization so now we
+
+01:35:34.960 --> 01:35:37.679
+have a use case where we want to perform
+
+01:35:37.679 --> 01:35:41.360
+some kind of custom action in this case
+
+01:35:41.360 --> 01:35:45.159
+the action is want to Archive a
+
+01:35:45.159 --> 01:35:46.960
+particular organization you want to
+
+01:35:46.960 --> 01:35:48.880
+perform this custom action on the server
+
+01:35:48.880 --> 01:35:51.800
+side for a particular organization right
+
+01:35:51.800 --> 01:35:54.280
+now as I have mentioned before whenever
+
+01:35:54.280 --> 01:35:57.320
+we have a use case which does not fall
+
+01:35:57.320 --> 01:36:00.560
+under any of the crud flows it is not a
+
+01:36:00.560 --> 01:36:03.920
+create get delete or update method then
+
+01:36:03.920 --> 01:36:07.159
+we can use post with the custom action
+
+01:36:07.159 --> 01:36:10.600
+to construct an API call to execute that
+
+01:36:10.600 --> 01:36:13.360
+custom action in the server set so let's
+
+01:36:13.360 --> 01:36:17.719
+do that in the next API we'll create a
+
+01:36:17.719 --> 01:36:20.840
+new request and let's rename this to
+
+01:36:20.840 --> 01:36:25.400
+Archive archive organization right and
+
+01:36:25.400 --> 01:36:29.520
+here from the name also you can see that
+
+01:36:29.520 --> 01:36:32.719
+up until here we have crud endpoints we
+
+01:36:32.719 --> 01:36:34.920
+have delete get update create list right
+
+01:36:34.920 --> 01:36:36.400
+from the names you can see that these
+
+01:36:36.400 --> 01:36:39.320
+are crud operations but at the end we
+
+01:36:39.320 --> 01:36:42.679
+have archive this is not a cud operation
+
+01:36:42.679 --> 01:36:45.320
+that's why we are classifying it as a
+
+01:36:45.320 --> 01:36:47.760
+custom action okay now how do you
+
+01:36:47.760 --> 01:36:50.960
+perform customer action we make it a
+
+01:36:50.960 --> 01:36:54.440
+post call we make it a post call then we
+
+01:36:54.440 --> 01:36:58.639
+take uh let's say uh let's execute this
+
+01:36:58.639 --> 01:37:01.480
+let's remove this and the ID of
+
+01:37:01.480 --> 01:37:04.080
+oranization 5 is this we take this ID
+
+01:37:04.080 --> 01:37:05.920
+let's paste this here and before that we
+
+01:37:05.920 --> 01:37:10.360
+need the servers address for that this
+
+01:37:10.360 --> 01:37:12.679
+one is the address let's spacee this
+
+01:37:12.679 --> 01:37:15.320
+here and here we have the service
+
+01:37:15.320 --> 01:37:18.719
+address here there is the root path with
+
+01:37:18.719 --> 01:37:22.119
+the organizations then we have passed
+
+01:37:22.119 --> 01:37:25.000
+which organization like we want to
+
+01:37:25.000 --> 01:37:27.199
+Archive organization five that's why we
+
+01:37:27.199 --> 01:37:30.199
+are passing the ID of organization five
+
+01:37:30.199 --> 01:37:33.920
+then at last we want to write the action
+
+01:37:33.920 --> 01:37:35.840
+that we want to perform so in this case
+
+01:37:35.840 --> 01:37:38.320
+it is an archive operation this is an
+
+01:37:38.320 --> 01:37:41.119
+archive action we have written archive
+
+01:37:41.119 --> 01:37:44.520
+now we have the route ready okay and if
+
+01:37:44.520 --> 01:37:47.560
+you notice here this completely follows
+
+01:37:47.560 --> 01:37:50.800
+a hierarchical relationship that we had
+
+01:37:50.800 --> 01:37:53.840
+uh mentioned earlier we have the service
+
+01:37:53.840 --> 01:37:56.679
+address so ignore this part from this
+
+01:37:56.679 --> 01:37:58.800
+path segment we can see that we have all
+
+01:37:58.800 --> 01:38:00.800
+organizations inside all organization we
+
+01:38:00.800 --> 01:38:02.960
+have a single particular organization
+
+01:38:02.960 --> 01:38:05.199
+and for that organization we want to
+
+01:38:05.199 --> 01:38:07.679
+perform some action so it is a clear
+
+01:38:07.679 --> 01:38:10.560
+hierarchical path that your API endpoint
+
+01:38:10.560 --> 01:38:13.199
+should ideally fall now when we execute
+
+01:38:13.199 --> 01:38:15.960
+this we are getting a response and in
+
+01:38:15.960 --> 01:38:18.880
+the response we have the organization
+
+01:38:18.880 --> 01:38:21.800
+five and the status is archived we have
+
+01:38:21.800 --> 01:38:24.239
+made organization five from status
+
+01:38:24.239 --> 01:38:27.159
+active to status archived as a custom
+
+01:38:27.159 --> 01:38:30.199
+action with post end point right and
+
+01:38:30.199 --> 01:38:32.760
+even though we have used post here we
+
+01:38:32.760 --> 01:38:35.800
+still got the Response Code as 200
+
+01:38:35.800 --> 01:38:38.440
+that's the reason you should not blindly
+
+01:38:38.440 --> 01:38:40.960
+assume that every post call will have
+
+01:38:40.960 --> 01:38:43.639
+the Response Code of 2011 which is the
+
+01:38:43.639 --> 01:38:46.000
+creator Response Code because there
+
+01:38:46.000 --> 01:38:48.000
+could be also custom actions custom
+
+01:38:48.000 --> 01:38:51.119
+actions like these which will return 200
+
+01:38:51.119 --> 01:38:53.080
+because they did not create any resource
+
+01:38:53.080 --> 01:38:56.880
+they will return 200 for custom API
+
+01:38:56.880 --> 01:38:59.560
+calls for custom action based API calls
+
+01:38:59.560 --> 01:39:02.040
+okay now with that we have covered all
+
+01:39:02.040 --> 01:39:05.119
+the API endpoints for the schema for the
+
+01:39:05.119 --> 01:39:07.920
+data model organizations okay now with
+
+01:39:07.920 --> 01:39:10.000
+that we have covered all the API end
+
+01:39:10.000 --> 01:39:14.159
+points for organization this schema now
+
+01:39:14.159 --> 01:39:16.840
+let's move on to projects right we will
+
+01:39:16.840 --> 01:39:20.280
+do this one more time uh so that you can
+
+01:39:20.280 --> 01:39:22.560
+internalize all the patterns that we are
+
+01:39:22.560 --> 01:39:24.520
+using while while designing our
+
+01:39:24.520 --> 01:39:26.920
+endpoints all the patterns that we are
+
+01:39:26.920 --> 01:39:29.960
+using while designing the interface of
+
+01:39:29.960 --> 01:39:35.239
+our API okay okay so now let's continue
+
+01:39:35.239 --> 01:39:37.639
+designing all the apas for projects
+
+01:39:37.639 --> 01:39:39.760
+right projects endpoints so going back
+
+01:39:39.760 --> 01:39:40.599
+to
+
+01:39:40.599 --> 01:39:43.239
+insomnia uh what I've done here I have
+
+01:39:43.239 --> 01:39:46.560
+created a folder called org and I've
+
+01:39:46.560 --> 01:39:48.440
+moved all the organization based
+
+01:39:48.440 --> 01:39:51.000
+endpoints inside the org folder so that
+
+01:39:51.000 --> 01:39:52.960
+it's easier to manage now that we'll be
+
+01:39:52.960 --> 01:39:53.920
+creating
+
+01:39:53.920 --> 01:39:56.400
+all the endpoints for projects this part
+
+01:39:56.400 --> 01:39:59.119
+is categorized as organization endpoints
+
+01:39:59.119 --> 01:40:01.560
+now we can minimize this create another
+
+01:40:01.560 --> 01:40:04.960
+folder and we'll name this as project
+
+01:40:04.960 --> 01:40:08.800
+and under this let's this let's create
+
+01:40:08.800 --> 01:40:12.280
+our first request which will be a post
+
+01:40:12.280 --> 01:40:15.280
+request and this time we'll do this L
+
+01:40:15.280 --> 01:40:16.599
+still faster since I've already
+
+01:40:16.599 --> 01:40:18.880
+explained all the concepts behind it in
+
+01:40:18.880 --> 01:40:21.560
+the previous endpoint creation flows so
+
+01:40:21.560 --> 01:40:23.639
+this time we'll just uh Focus Fus on the
+
+01:40:23.639 --> 01:40:27.400
+patterns but we'll move faster so we
+
+01:40:27.400 --> 01:40:30.840
+have the servers address which is htdp
+
+01:40:30.840 --> 01:40:34.000
+Local Host and the port is
+
+01:40:34.000 --> 01:40:38.360
+3,000 slash since we are designing now
+
+01:40:38.360 --> 01:40:41.920
+the endpoint for project that's why as
+
+01:40:41.920 --> 01:40:44.639
+our pattern says the plural form of the
+
+01:40:44.639 --> 01:40:48.880
+resource in small case which gives us
+
+01:40:48.880 --> 01:40:53.560
+projects okay now this is for the post
+
+01:40:53.560 --> 01:40:57.119
+AP call okay now this route is ready now
+
+01:40:57.119 --> 01:40:59.199
+now what should go in the body since
+
+01:40:59.199 --> 01:41:02.199
+post request uh we are creating a new
+
+01:41:02.199 --> 01:41:04.960
+project what should go in the body a
+
+01:41:04.960 --> 01:41:08.159
+Json payload in the Json payload we can
+
+01:41:08.159 --> 01:41:12.159
+basically send name organization ID
+
+01:41:12.159 --> 01:41:14.639
+status description because the ID
+
+01:41:14.639 --> 01:41:16.800
+created at and updated at are server
+
+01:41:16.800 --> 01:41:19.760
+handle fields we do not uh accept that
+
+01:41:19.760 --> 01:41:22.239
+from the client payload we are only
+
+01:41:22.239 --> 01:41:24.040
+accepting name organization ID status
+
+01:41:24.040 --> 01:41:26.719
+and description so name will be some
+
+01:41:26.719 --> 01:41:29.080
+project name then organization ID will
+
+01:41:29.080 --> 01:41:31.040
+be some organization ID that is already
+
+01:41:31.040 --> 01:41:33.199
+existing and the status will be let's
+
+01:41:33.199 --> 01:41:35.280
+say planned and the description will be
+
+01:41:35.280 --> 01:41:38.599
+some kind of description okay so let's
+
+01:41:38.599 --> 01:41:43.520
+come here and name is let's say project
+
+01:41:43.520 --> 01:41:46.679
+one then we have
+
+01:41:46.679 --> 01:41:51.719
+organization id id is some random ID for
+
+01:41:51.719 --> 01:41:55.560
+now let's not worry about that then we
+
+01:41:55.560 --> 01:41:59.719
+have status let's say it is planned and
+
+01:41:59.719 --> 01:42:02.440
+in the end we have description the
+
+01:42:02.440 --> 01:42:06.320
+description we can pass some back okay
+
+01:42:06.320 --> 01:42:08.159
+now we have the payload ready now
+
+01:42:08.159 --> 01:42:10.840
+another thing to notice here is any kind
+
+01:42:10.840 --> 01:42:13.440
+of Json payloads whether it is a Json uh
+
+01:42:13.440 --> 01:42:15.599
+any kind of Json data whether it is a
+
+01:42:15.599 --> 01:42:17.440
+payload that we send from client to
+
+01:42:17.440 --> 01:42:20.159
+server or it is a response that we
+
+01:42:20.159 --> 01:42:22.840
+receive from server to client it should
+
+01:42:22.840 --> 01:42:25.760
+always follow the fields should always
+
+01:42:25.760 --> 01:42:29.560
+follow camel case right that is a common
+
+01:42:29.560 --> 01:42:32.599
+standard when it comes to Json so that
+
+01:42:32.599 --> 01:42:34.040
+is something you have to keep in mind
+
+01:42:34.040 --> 01:42:35.960
+whether you are accepting payloads or
+
+01:42:35.960 --> 01:42:37.719
+you are giving responses from server
+
+01:42:37.719 --> 01:42:39.920
+side always try to stick to Json
+
+01:42:39.920 --> 01:42:42.639
+standards if you are using Json as your
+
+01:42:42.639 --> 01:42:46.800
+calization format uh that way uh clients
+
+01:42:46.800 --> 01:42:48.840
+do not have to do a lot of guess work
+
+01:42:48.840 --> 01:42:50.440
+because it is already established
+
+01:42:50.440 --> 01:42:53.239
+pattern that Json Fields always follow
+
+01:42:53.239 --> 01:42:58.199
+camel case okay now let's hit this and
+
+01:42:58.199 --> 01:43:01.760
+we got a status 2011 because a new
+
+01:43:01.760 --> 01:43:05.040
+project is created and we got all the um
+
+01:43:05.040 --> 01:43:07.280
+fields that we have passed and the
+
+01:43:07.280 --> 01:43:09.800
+project entity that is created the
+
+01:43:09.800 --> 01:43:12.520
+typical create a using post let's go
+
+01:43:12.520 --> 01:43:15.599
+ahead and let's create another request
+
+01:43:15.599 --> 01:43:18.800
+and it will be a let's rename this to
+
+01:43:18.800 --> 01:43:22.159
+create project and we'll name this one
+
+01:43:22.159 --> 01:43:27.159
+to list project okay and this will be as
+
+01:43:27.159 --> 01:43:29.639
+usual a get call and we can copy the
+
+01:43:29.639 --> 01:43:33.599
+route of the post call because as I've
+
+01:43:33.599 --> 01:43:37.000
+already mentioned the routes of create a
+
+01:43:37.000 --> 01:43:40.280
+resource and list resource will most of
+
+01:43:40.280 --> 01:43:44.040
+the time look similar and the routes of
+
+01:43:44.040 --> 01:43:46.239
+get a single resource update a single
+
+01:43:46.239 --> 01:43:48.119
+resource and delete a single resource
+
+01:43:48.119 --> 01:43:50.520
+will most of the time look similar
+
+01:43:50.520 --> 01:43:53.280
+because of the semantic meaning that
+
+01:43:53.280 --> 01:43:55.800
+comes with them right so we don't have
+
+01:43:55.800 --> 01:43:59.040
+to make any other changes here it is a
+
+01:43:59.040 --> 01:44:02.119
+list call and when we send this the
+
+01:44:02.119 --> 01:44:04.760
+server senses all the projects that is
+
+01:44:04.760 --> 01:44:07.239
+inside the database okay so in the
+
+01:44:07.239 --> 01:44:09.960
+create one we can create a few more
+
+01:44:09.960 --> 01:44:11.159
+project
+
+01:44:11.159 --> 01:44:15.719
+two project 3 and in the list we can go
+
+01:44:15.719 --> 01:44:18.599
+ahead and we can do different different
+
+01:44:18.599 --> 01:44:23.560
+parameters can pass limit as one right
+
+01:44:23.560 --> 01:44:25.560
+if you pass limit is one we only get one
+
+01:44:25.560 --> 01:44:30.440
+response but when we add page with limit
+
+01:44:30.440 --> 01:44:32.800
+and the page is two here we are getting
+
+01:44:32.800 --> 01:44:35.599
+project three but when we are sending
+
+01:44:35.599 --> 01:44:38.159
+limit one and page two we'll ideally get
+
+01:44:38.159 --> 01:44:40.000
+project two because it is the next
+
+01:44:40.000 --> 01:44:42.239
+portion of the data that we are fetching
+
+01:44:42.239 --> 01:44:44.679
+from the server similarly this will also
+
+01:44:44.679 --> 01:44:46.920
+have sorts this will also have filters
+
+01:44:46.920 --> 01:44:48.800
+that we have already discussed in the
+
+01:44:48.800 --> 01:44:50.800
+previous endpoint while we are uh
+
+01:44:50.800 --> 01:44:53.280
+dealing with list organizations endo
+
+01:44:53.280 --> 01:44:55.599
+right we have create projects and we
+
+01:44:55.599 --> 01:44:57.800
+have list projects now another thing I
+
+01:44:57.800 --> 01:44:59.920
+want to mention here is when you are
+
+01:44:59.920 --> 01:45:02.920
+designing apis uh for a particular
+
+01:45:02.920 --> 01:45:05.520
+platform right as long as you are inside
+
+01:45:05.520 --> 01:45:09.560
+a single project so all the apis inside
+
+01:45:09.560 --> 01:45:11.880
+that project does not matter what the
+
+01:45:11.880 --> 01:45:14.080
+resources are here we have two resources
+
+01:45:14.080 --> 01:45:16.119
+we have organization and we have project
+
+01:45:16.119 --> 01:45:19.000
+but across different resources your
+
+01:45:19.000 --> 01:45:21.920
+query parameters and your Json payload
+
+01:45:21.920 --> 01:45:24.920
+should look similar and what I mean by
+
+01:45:24.920 --> 01:45:27.280
+that is let's say in the create
+
+01:45:27.280 --> 01:45:30.360
+organization if you see the body you can
+
+01:45:30.360 --> 01:45:33.960
+see the name uh the project has an
+
+01:45:33.960 --> 01:45:35.560
+organization has name and it has
+
+01:45:35.560 --> 01:45:37.119
+description and we are expecting those
+
+01:45:37.119 --> 01:45:39.880
+fields from the client now similarly in
+
+01:45:39.880 --> 01:45:42.119
+the create project also we have name and
+
+01:45:42.119 --> 01:45:43.800
+we also have description that we are
+
+01:45:43.800 --> 01:45:46.400
+expecting from the client now the point
+
+01:45:46.400 --> 01:45:48.880
+I'm trying to make here is you should
+
+01:45:48.880 --> 01:45:51.080
+always try to be consistent when it
+
+01:45:51.080 --> 01:45:54.040
+comes to the Json payloads so so in the
+
+01:45:54.040 --> 01:45:55.920
+create organization API you made
+
+01:45:55.920 --> 01:45:58.639
+description the key of description like
+
+01:45:58.639 --> 01:46:01.440
+this so in the create project API also
+
+01:46:01.440 --> 01:46:05.280
+we have to uh you should keep the key
+
+01:46:05.280 --> 01:46:08.719
+similar you should not like go ahead and
+
+01:46:08.719 --> 01:46:11.840
+DSC right this also expresses that this
+
+01:46:11.840 --> 01:46:14.520
+field is associated with the description
+
+01:46:14.520 --> 01:46:17.599
+field but since you already have an API
+
+01:46:17.599 --> 01:46:20.400
+where the Json payload contains a
+
+01:46:20.400 --> 01:46:22.920
+description field from that point on all
+
+01:46:22.920 --> 01:46:24.800
+all the apis that you design should
+
+01:46:24.800 --> 01:46:27.760
+follow a consistent pattern and if it's
+
+01:46:27.760 --> 01:46:31.520
+a description field then you should only
+
+01:46:31.520 --> 01:46:33.400
+uh then you should try to match that you
+
+01:46:33.400 --> 01:46:37.520
+should not try to rename Fields when the
+
+01:46:37.520 --> 01:46:40.679
+context is the same because because
+
+01:46:40.679 --> 01:46:42.840
+usually what happens when a front end
+
+01:46:42.840 --> 01:46:46.119
+engineer when some kind of client right
+
+01:46:46.119 --> 01:46:49.400
+they integrate your API they consume one
+
+01:46:49.400 --> 01:46:51.760
+API they integrate one API and from that
+
+01:46:51.760 --> 01:46:55.560
+point on that frontend engineer that uh
+
+01:46:55.560 --> 01:46:58.199
+client they make a lot of assumptions of
+
+01:46:58.199 --> 01:47:01.000
+how your API functions they make
+
+01:47:01.000 --> 01:47:03.040
+assumptions that let's say this is a
+
+01:47:03.040 --> 01:47:05.760
+create organization API right from this
+
+01:47:05.760 --> 01:47:08.960
+point on when they want to integrate the
+
+01:47:08.960 --> 01:47:11.400
+project endpoints they will make a lot
+
+01:47:11.400 --> 01:47:13.199
+of assumptions that the since the
+
+01:47:13.199 --> 01:47:15.159
+project also has a name field since the
+
+01:47:15.159 --> 01:47:17.440
+project also has a description field
+
+01:47:17.440 --> 01:47:18.800
+this is what the payload will look like
+
+01:47:18.800 --> 01:47:21.280
+for a project and it did look like that
+
+01:47:21.280 --> 01:47:23.080
+because that's the way you have designed
+
+01:47:23.080 --> 01:47:26.560
+it but imagine if you made the
+
+01:47:26.560 --> 01:47:28.320
+description field as
+
+01:47:28.320 --> 01:47:30.840
+DSC and the client the front end
+
+01:47:30.840 --> 01:47:32.920
+engineer without looking at the docs
+
+01:47:32.920 --> 01:47:35.679
+without looking at the specs of your API
+
+01:47:35.679 --> 01:47:38.400
+they executed the API right with the
+
+01:47:38.400 --> 01:47:39.920
+description field and they get a
+
+01:47:39.920 --> 01:47:42.440
+validation error now of course uh during
+
+01:47:42.440 --> 01:47:44.400
+development these kind of these kinds of
+
+01:47:44.400 --> 01:47:47.400
+things happen and that's totally fine
+
+01:47:47.400 --> 01:47:50.920
+but the point is you should not waste um
+
+01:47:50.920 --> 01:47:53.199
+the people who are integrating your AP
+
+01:47:53.199 --> 01:47:55.400
+you should not waste their time and you
+
+01:47:55.400 --> 01:47:56.960
+should not waste their effort you should
+
+01:47:56.960 --> 01:48:00.320
+not make them do guess work right your
+
+01:48:00.320 --> 01:48:02.400
+API should always follow a consistent
+
+01:48:02.400 --> 01:48:04.440
+pattern whether it comes to routes or
+
+01:48:04.440 --> 01:48:06.199
+whether it comes to payloads whether it
+
+01:48:06.199 --> 01:48:08.880
+comes to responses always follow
+
+01:48:08.880 --> 01:48:11.000
+consistent pattern once you create an
+
+01:48:11.000 --> 01:48:13.040
+API stick to that standard whatever
+
+01:48:13.040 --> 01:48:15.239
+styling that you have followed stick to
+
+01:48:15.239 --> 01:48:18.480
+that not make arbitrary decisions across
+
+01:48:18.480 --> 01:48:20.560
+different different resources for
+
+01:48:20.560 --> 01:48:22.199
+different different end points right
+
+01:48:22.199 --> 01:48:24.239
+always be consistent that's one of the
+
+01:48:24.239 --> 01:48:26.840
+most important characteristic of a good
+
+01:48:26.840 --> 01:48:30.119
+backend engineer the consistency of
+
+01:48:30.119 --> 01:48:33.360
+styling when it comes to API design
+
+01:48:33.360 --> 01:48:36.000
+similarly for list for create
+
+01:48:36.000 --> 01:48:37.880
+organization here we followed this
+
+01:48:37.880 --> 01:48:40.239
+pattern where uh the route is
+
+01:48:40.239 --> 01:48:42.320
+organizations the plural form of the
+
+01:48:42.320 --> 01:48:45.119
+resource now for the projects part let's
+
+01:48:45.119 --> 01:48:48.800
+say if we had did just project right now
+
+01:48:48.800 --> 01:48:51.760
+the person who is integrating your API
+
+01:48:51.760 --> 01:48:54.880
+judging and assuming from your create
+
+01:48:54.880 --> 01:48:57.080
+organization API they'll they'll assume
+
+01:48:57.080 --> 01:49:00.159
+that the create project API must also
+
+01:49:00.159 --> 01:49:02.679
+follow the plural form right because
+
+01:49:02.679 --> 01:49:04.679
+that's what the organizations API
+
+01:49:04.679 --> 01:49:07.560
+followed so if you do not follow the
+
+01:49:07.560 --> 01:49:10.400
+same style if you do not be consistent
+
+01:49:10.400 --> 01:49:12.320
+then they'll also get an error at that
+
+01:49:12.320 --> 01:49:13.679
+then they have to figure out they have
+
+01:49:13.679 --> 01:49:15.239
+to read the specs they have to read the
+
+01:49:15.239 --> 01:49:18.400
+documentation etc etc right which is a
+
+01:49:18.400 --> 01:49:20.599
+lot of drag and that is the reason uh
+
+01:49:20.599 --> 01:49:22.719
+that is the importance of sticking
+
+01:49:22.719 --> 01:49:24.639
+sticking to a particular style sticking
+
+01:49:24.639 --> 01:49:28.360
+to a global standard now let's move on
+
+01:49:28.360 --> 01:49:31.000
+let's create the rest of the apis we
+
+01:49:31.000 --> 01:49:34.520
+also have a get API let's create the
+
+01:49:34.520 --> 01:49:37.440
+rest of the apis we also have a get
+
+01:49:37.440 --> 01:49:41.840
+project API so what we can do copy this
+
+01:49:41.840 --> 01:49:44.960
+let paste this we have projects and up
+
+01:49:44.960 --> 01:49:46.520
+to this point we have to pass the
+
+01:49:46.520 --> 01:49:49.400
+project ID because it is a single
+
+01:49:49.400 --> 01:49:51.639
+project fetching API it is a get API
+
+01:49:51.639 --> 01:49:53.480
+which fetches a single projects that's
+
+01:49:53.480 --> 01:49:55.520
+why in the dynamic parameter you have to
+
+01:49:55.520 --> 01:49:59.560
+pass the ID of the project now let's
+
+01:49:59.560 --> 01:50:02.679
+execute this uh list projects and list
+
+01:50:02.679 --> 01:50:05.679
+this parameters and execute this let's
+
+01:50:05.679 --> 01:50:09.560
+copy some ID and in this let's rename
+
+01:50:09.560 --> 01:50:13.119
+this one to project and let's paste this
+
+01:50:13.119 --> 01:50:16.000
+ID and when we execute this we got the
+
+01:50:16.000 --> 01:50:18.679
+response for a single project right
+
+01:50:18.679 --> 01:50:22.760
+ideally uh with the Response Code of 200
+
+01:50:22.760 --> 01:50:27.040
+similarly let's go ahead and create the
+
+01:50:27.040 --> 01:50:30.800
+update API let's rename this project
+
+01:50:30.800 --> 01:50:34.599
+okay and here also we can let's copy the
+
+01:50:34.599 --> 01:50:37.920
+get project and here we can paste it as
+
+01:50:37.920 --> 01:50:40.760
+I've already mentioned the routes of get
+
+01:50:40.760 --> 01:50:42.960
+single resource update single resource
+
+01:50:42.960 --> 01:50:44.679
+and delete single resource will always
+
+01:50:44.679 --> 01:50:46.840
+look similar because of the semantic
+
+01:50:46.840 --> 01:50:48.400
+meaning that they represent behind the
+
+01:50:48.400 --> 01:50:52.840
+scenes now this is an update API so will
+
+01:50:52.840 --> 01:50:54.920
+do patch because we are sending partial
+
+01:50:54.920 --> 01:50:57.560
+Fields right and this will re require
+
+01:50:57.560 --> 01:51:00.840
+some kind of body so this what should we
+
+01:51:00.840 --> 01:51:02.679
+update the description let's update the
+
+01:51:02.679 --> 01:51:04.880
+description we are say the description
+
+01:51:04.880 --> 01:51:07.079
+is the existing description is some
+
+01:51:07.079 --> 01:51:09.760
+random value we'll change it so in the
+
+01:51:09.760 --> 01:51:13.199
+body we can send partial Fields so we
+
+01:51:13.199 --> 01:51:15.560
+just need to send the value of the new
+
+01:51:15.560 --> 01:51:18.280
+description field and here we can say
+
+01:51:18.280 --> 01:51:21.280
+that new description okay and when we
+
+01:51:21.280 --> 01:51:24.239
+send this we get a 20 when we send this
+
+01:51:24.239 --> 01:51:26.719
+we got a 200 response because it is a
+
+01:51:26.719 --> 01:51:29.320
+patch request and we got the updated
+
+01:51:29.320 --> 01:51:31.520
+entity and as you can see the
+
+01:51:31.520 --> 01:51:33.400
+description is new description yeah
+
+01:51:33.400 --> 01:51:35.719
+that's the typical behavior of patch
+
+01:51:35.719 --> 01:51:38.239
+similarly let's implement the delete
+
+01:51:38.239 --> 01:51:41.719
+request this one inside project new
+
+01:51:41.719 --> 01:51:45.440
+request and let's rename let's rename
+
+01:51:45.440 --> 01:51:49.920
+this to delete project okay and we can
+
+01:51:49.920 --> 01:51:52.960
+just copy this because it is a single
+
+01:51:52.960 --> 01:51:56.239
+project API and we make this method as
+
+01:51:56.239 --> 01:51:59.560
+delete and there will be no body Etc
+
+01:51:59.560 --> 01:52:04.199
+right and I can send this and as usual
+
+01:52:04.199 --> 01:52:07.760
+since it is a delete method we got a 204
+
+01:52:07.760 --> 01:52:10.719
+no content response and there is nothing
+
+01:52:10.719 --> 01:52:12.560
+in the response because it is a delete
+
+01:52:12.560 --> 01:52:15.159
+request and at last we have a custom
+
+01:52:15.159 --> 01:52:17.840
+action so in case of project we have a
+
+01:52:17.840 --> 01:52:20.320
+requirement that the client the front
+
+01:52:20.320 --> 01:52:24.920
+end can clone a particular project and
+
+01:52:24.920 --> 01:52:27.119
+when they clone it what happens that
+
+01:52:27.119 --> 01:52:29.360
+project all the values of that project
+
+01:52:29.360 --> 01:52:32.159
+gets cloned and a new project with a
+
+01:52:32.159 --> 01:52:34.800
+different ID is created in the database
+
+01:52:34.800 --> 01:52:36.760
+with that other operations might also
+
+01:52:36.760 --> 01:52:39.000
+get executed in the server side which we
+
+01:52:39.000 --> 01:52:41.360
+don't know about that is the reason it
+
+01:52:41.360 --> 01:52:44.280
+is a custom action and it is not a
+
+01:52:44.280 --> 01:52:46.400
+create action we could have also done
+
+01:52:46.400 --> 01:52:49.199
+that uh the client would also call the
+
+01:52:49.199 --> 01:52:52.719
+create project API and it could take all
+
+01:52:52.719 --> 01:52:54.520
+the values from the existing project it
+
+01:52:54.520 --> 01:52:57.520
+could pass uh all of them in the payload
+
+01:52:57.520 --> 01:52:59.360
+and create a new project with the all
+
+01:52:59.360 --> 01:53:01.760
+the same values it could simulate a
+
+01:53:01.760 --> 01:53:05.400
+cloning operation but but we don't know
+
+01:53:05.400 --> 01:53:07.599
+what clone means on the server side
+
+01:53:07.599 --> 01:53:10.239
+right if project clone can also mean
+
+01:53:10.239 --> 01:53:13.760
+that we have to take all the tasks that
+
+01:53:13.760 --> 01:53:15.760
+are inside that project and we have to
+
+01:53:15.760 --> 01:53:19.079
+also clone them right and maybe we have
+
+01:53:19.079 --> 01:53:21.040
+to send an email to the owner of the
+
+01:53:21.040 --> 01:53:23.760
+project that your project have cloned ET
+
+01:53:23.760 --> 01:53:27.280
+right the server maybe has to perform a
+
+01:53:27.280 --> 01:53:29.639
+lot of other operations when a project
+
+01:53:29.639 --> 01:53:32.000
+is cloned that is the reason we cannot
+
+01:53:32.000 --> 01:53:34.560
+simulate cloning operation using just a
+
+01:53:34.560 --> 01:53:37.280
+create project API right we have to
+
+01:53:37.280 --> 01:53:39.520
+explicitly create an
+
+01:53:39.520 --> 01:53:43.320
+endo uh with a custom action for cloning
+
+01:53:43.320 --> 01:53:46.159
+okay so let's go ahead and do that let's
+
+01:53:46.159 --> 01:53:51.000
+create a new one let's rename this clone
+
+01:53:51.000 --> 01:53:53.239
+project and this will be post call as
+
+01:53:53.239 --> 01:53:55.360
+you already know all the custom actions
+
+01:53:55.360 --> 01:53:57.320
+which do not fall under any crud
+
+01:53:57.320 --> 01:54:00.560
+operations are categorized under post
+
+01:54:00.560 --> 01:54:02.560
+because post is an open-ended method
+
+01:54:02.560 --> 01:54:05.280
+when it comes to rest APS specification
+
+01:54:05.280 --> 01:54:09.280
+so let's copy this one because the route
+
+01:54:09.280 --> 01:54:11.400
+will be similar we want to clone this
+
+01:54:11.400 --> 01:54:13.719
+particular project right let's paste
+
+01:54:13.719 --> 01:54:15.880
+this at the end we just write the name
+
+01:54:15.880 --> 01:54:18.520
+of the action this is how we designed a
+
+01:54:18.520 --> 01:54:21.719
+custom action based API we have the
+
+01:54:21.719 --> 01:54:23.199
+servers address
+
+01:54:23.199 --> 01:54:26.320
+we have the resource in the plural form
+
+01:54:26.320 --> 01:54:28.079
+we have the particular resource that we
+
+01:54:28.079 --> 01:54:30.079
+want to perform the action on and at
+
+01:54:30.079 --> 01:54:32.119
+last the name of the action this is what
+
+01:54:32.119 --> 01:54:34.040
+the structure of the API looks like and
+
+01:54:34.040 --> 01:54:36.320
+it does not have any payload uh for this
+
+01:54:36.320 --> 01:54:39.159
+use case but maybe you can take payloads
+
+01:54:39.159 --> 01:54:42.079
+maybe you can take um some fields that
+
+01:54:42.079 --> 01:54:43.840
+the client wants to override for a clone
+
+01:54:43.840 --> 01:54:47.440
+operation okay now when we execute this
+
+01:54:47.440 --> 01:54:49.679
+we get a project not found and 404
+
+01:54:49.679 --> 01:54:51.480
+response because we already deleted this
+
+01:54:51.480 --> 01:54:54.360
+project so let's go ahead and pick up a
+
+01:54:54.360 --> 01:54:57.199
+new project and replace this ID and then
+
+01:54:57.199 --> 01:55:02.119
+we execute this and we got it 20 one
+
+01:55:02.119 --> 01:55:05.920
+response now as I said you cannot assume
+
+01:55:05.920 --> 01:55:08.920
+from the method that since this the post
+
+01:55:08.920 --> 01:55:13.280
+method it will be a 20 1 response or
+
+01:55:13.280 --> 01:55:15.239
+since it is a custom action it cannot
+
+01:55:15.239 --> 01:55:18.280
+return 2011 because depending on what
+
+01:55:18.280 --> 01:55:20.199
+happens on the server side the Response
+
+01:55:20.199 --> 01:55:22.560
+Code might change because during in
+
+01:55:22.560 --> 01:55:25.960
+cloning the server creates a new project
+
+01:55:25.960 --> 01:55:28.040
+that's why the server returned a
+
+01:55:28.040 --> 01:55:29.400
+response which says
+
+01:55:29.400 --> 01:55:32.000
+2011 which means I created a new
+
+01:55:32.000 --> 01:55:34.960
+resource for you okay we got a 2011
+
+01:55:34.960 --> 01:55:37.239
+response and the newly created resource
+
+01:55:37.239 --> 01:55:39.719
+and the name is Project to clone and all
+
+01:55:39.719 --> 01:55:43.079
+the fields that are similar to the
+
+01:55:43.079 --> 01:55:46.000
+project 2 entry that we had next this is
+
+01:55:46.000 --> 01:55:49.840
+the custom action based API for projects
+
+01:55:49.840 --> 01:55:53.400
+endpoint and with that all end points of
+
+01:55:53.400 --> 01:55:55.760
+project resource are completed hopefully
+
+01:55:55.760 --> 01:55:58.239
+by now you are able to establish all the
+
+01:55:58.239 --> 01:56:00.520
+patterns that goes behind designing all
+
+01:56:00.520 --> 01:56:04.719
+these apis and if you were to design all
+
+01:56:04.719 --> 01:56:07.599
+the apis for task so you would follow
+
+01:56:07.599 --> 01:56:09.440
+the same kind of pattern right you'll
+
+01:56:09.440 --> 01:56:11.320
+have a list API you'll have a get single
+
+01:56:11.320 --> 01:56:13.400
+task API you'll have delete update and
+
+01:56:13.400 --> 01:56:15.320
+you'll have some kind of Uh custom
+
+01:56:15.320 --> 01:56:17.440
+action right the patterns are same does
+
+01:56:17.440 --> 01:56:20.159
+not matter how many resources do you
+
+01:56:20.159 --> 01:56:23.440
+have the patterns still remain the same
+
+01:56:23.440 --> 01:56:26.119
+with these patterns you can go out and
+
+01:56:26.119 --> 01:56:28.760
+design as many apis as you want right
+
+01:56:28.760 --> 01:56:30.520
+the basics are the same the foundation
+
+01:56:30.520 --> 01:56:33.400
+is still the same now with that out of
+
+01:56:33.400 --> 01:56:35.639
+the way there are a couple of things
+
+01:56:35.639 --> 01:56:37.719
+that you have to keep in mind while you
+
+01:56:37.719 --> 01:56:41.639
+are creating your apas to provide a good
+
+01:56:41.639 --> 01:56:43.560
+experience to whoever is integrating
+
+01:56:43.560 --> 01:56:45.920
+your apas and whoever is maintaining
+
+01:56:45.920 --> 01:56:48.599
+your apas always try to provide an
+
+01:56:48.599 --> 01:56:51.520
+interactive documentation for your apas
+
+01:56:51.520 --> 01:56:54.400
+uh for for example start integrating
+
+01:56:54.400 --> 01:56:56.800
+Swagger tools like Swagger API which
+
+01:56:56.800 --> 01:57:00.239
+provide uh an interactive playground for
+
+01:57:00.239 --> 01:57:03.000
+trying out your apas right start
+
+01:57:03.000 --> 01:57:05.679
+planning that from your initial planning
+
+01:57:05.679 --> 01:57:08.320
+so that even so that you can use it to
+
+01:57:08.320 --> 01:57:10.000
+test your apas and whoever is
+
+01:57:10.000 --> 01:57:12.480
+integrating your apas they can use it as
+
+01:57:12.480 --> 01:57:14.920
+a form of documentation and as a form of
+
+01:57:14.920 --> 01:57:17.920
+testing right that's the first thing
+
+01:57:17.920 --> 01:57:20.480
+this is very important and one of the
+
+01:57:20.480 --> 01:57:22.639
+most important things that sets part as
+
+01:57:22.639 --> 01:57:25.239
+a backend engineer how consistently and
+
+01:57:25.239 --> 01:57:29.079
+how frequently you uh create maintain
+
+01:57:29.079 --> 01:57:32.199
+and update your open API or Swagger
+
+01:57:32.199 --> 01:57:34.960
+documentation second thing is make your
+
+01:57:34.960 --> 01:57:38.320
+apis intuitive and consistent which I've
+
+01:57:38.320 --> 01:57:42.040
+already mentioned all your routes all
+
+01:57:42.040 --> 01:57:43.560
+the patterns when it comes to your
+
+01:57:43.560 --> 01:57:45.880
+Dynamic parameters when you or custom
+
+01:57:45.880 --> 01:57:48.920
+actions or Json payloads all of them
+
+01:57:48.920 --> 01:57:51.719
+should follow a single pattern so if
+
+01:57:51.719 --> 01:57:54.199
+your following the global pattern the
+
+01:57:54.199 --> 01:57:56.880
+global standards of rest API then that's
+
+01:57:56.880 --> 01:57:59.440
+great right but even if you're not
+
+01:57:59.440 --> 01:58:01.480
+following that for some reason for some
+
+01:58:01.480 --> 01:58:04.400
+random reason that I cannot understand
+
+01:58:04.400 --> 01:58:07.599
+even if you cannot follow it but follow
+
+01:58:07.599 --> 01:58:11.280
+something right and stick to it do not
+
+01:58:11.280 --> 01:58:13.960
+change your styling do not change your
+
+01:58:13.960 --> 01:58:15.960
+patterns of your API in different
+
+01:58:15.960 --> 01:58:17.480
+different end points across different
+
+01:58:17.480 --> 01:58:21.199
+different resources right that is a huge
+
+01:58:21.199 --> 01:58:23.239
+pain point for or whoever is trying to
+
+01:58:23.239 --> 01:58:26.000
+integrate your apis keep the behavior
+
+01:58:26.000 --> 01:58:28.320
+keep the data format keep the naming
+
+01:58:28.320 --> 01:58:30.760
+everything consistent and intuitive
+
+01:58:30.760 --> 01:58:33.880
+third provide CN defaults and by this I
+
+01:58:33.880 --> 01:58:36.400
+mean uh as we saw in the pag generation
+
+01:58:36.400 --> 01:58:38.560
+API right even if the client does not
+
+01:58:38.560 --> 01:58:41.199
+pass a default page the server sets the
+
+01:58:41.199 --> 01:58:43.679
+default page as one if the client does
+
+01:58:43.679 --> 01:58:46.800
+not pass a limit parameter the default
+
+01:58:46.800 --> 01:58:50.280
+limit is 10 or 20 if the client does not
+
+01:58:50.280 --> 01:58:54.000
+part pass a sort field the default field
+
+01:58:54.000 --> 01:58:57.000
+is created at if the sort order is not
+
+01:58:57.000 --> 01:58:58.920
+passed the default sort order is
+
+01:58:58.920 --> 01:59:01.880
+descending similarly for post calls
+
+01:59:01.880 --> 01:59:04.119
+let's say there is a post operation in
+
+01:59:04.119 --> 01:59:07.520
+that case only require the amount of
+
+01:59:07.520 --> 01:59:10.159
+information that you absolutely need to
+
+01:59:10.159 --> 01:59:12.719
+create that entity otherwise provide
+
+01:59:12.719 --> 01:59:16.360
+some same defaults so even if it's a uh
+
+01:59:16.360 --> 01:59:18.320
+post call there are some fields for
+
+01:59:18.320 --> 01:59:20.760
+example in our earlier create
+
+01:59:20.760 --> 01:59:23.360
+organization API there is a field for
+
+01:59:23.360 --> 01:59:26.119
+status if you see here the organization
+
+01:59:26.119 --> 01:59:28.400
+has a field for status which can have
+
+01:59:28.400 --> 01:59:32.719
+active or archived but judging from the
+
+01:59:32.719 --> 01:59:35.639
+business logic judging from common sense
+
+01:59:35.639 --> 01:59:38.760
+right you can assume that when an
+
+01:59:38.760 --> 01:59:41.520
+organization is created by default it
+
+01:59:41.520 --> 01:59:43.960
+should be in active state right so from
+
+01:59:43.960 --> 01:59:46.679
+the client if the client does not pass
+
+01:59:46.679 --> 01:59:49.440
+the status field the server should by
+
+01:59:49.440 --> 01:59:52.440
+default set the status as active because
+
+01:59:52.440 --> 01:59:55.480
+it is a same default that part you can
+
+01:59:55.480 --> 01:59:58.360
+assume and it is a safe assumption so
+
+01:59:58.360 --> 02:00:03.760
+for feels like status you can take some
+
+02:00:03.760 --> 02:00:06.560
+status entry which makes most sense for
+
+02:00:06.560 --> 02:00:09.040
+your use case and provide that as a same
+
+02:00:09.040 --> 02:00:11.440
+default so that for creating an
+
+02:00:11.440 --> 02:00:13.520
+organization even if the client just
+
+02:00:13.520 --> 02:00:16.400
+passes name and a description and since
+
+02:00:16.400 --> 02:00:18.719
+the description is optional here even if
+
+02:00:18.719 --> 02:00:21.159
+the client just passes a name this
+
+02:00:21.159 --> 02:00:23.239
+organization is is successfully created
+
+02:00:23.239 --> 02:00:25.480
+with status active because on the server
+
+02:00:25.480 --> 02:00:27.800
+side you have provided same defaults
+
+02:00:27.800 --> 02:00:30.320
+that's what we mean by same defaults
+
+02:00:30.320 --> 02:00:33.360
+both in get a calls in post a calls
+
+02:00:33.360 --> 02:00:36.599
+similarly always avoid abbreviations uh
+
+02:00:36.599 --> 02:00:41.560
+like DEC for description etc etc right
+
+02:00:41.560 --> 02:00:43.560
+because the amount of information you
+
+02:00:43.560 --> 02:00:45.719
+have while creating apis while creating
+
+02:00:45.719 --> 02:00:48.400
+the interface for your apas is not the
+
+02:00:48.400 --> 02:00:50.119
+same amount of information that the
+
+02:00:50.119 --> 02:00:51.639
+people will have who are integrating
+
+02:00:51.639 --> 02:00:54.360
+your apis right so you cannot assume
+
+02:00:54.360 --> 02:00:56.440
+that if you provided some kind of
+
+02:00:56.440 --> 02:01:00.599
+abbreviation or some kind of short form
+
+02:01:00.599 --> 02:01:04.159
+of a field the people will be able to
+
+02:01:04.159 --> 02:01:05.840
+understand that and will be able to
+
+02:01:05.840 --> 02:01:09.199
+provide a appropriate entry for that
+
+02:01:09.199 --> 02:01:12.719
+field and that is the reason keep your
+
+02:01:12.719 --> 02:01:14.960
+peels whether it is payloads or whether
+
+02:01:14.960 --> 02:01:17.360
+it is query parameters keep them
+
+02:01:17.360 --> 02:01:21.599
+intuitive keep them readable and do not
+
+02:01:21.599 --> 02:01:24.320
+use use abbreviations and stuff right
+
+02:01:24.320 --> 02:01:26.159
+now these are just a couple of things
+
+02:01:26.159 --> 02:01:27.840
+that you have to keep in mind while
+
+02:01:27.840 --> 02:01:30.760
+designing your API interfaces and that
+
+02:01:30.760 --> 02:01:33.360
+is pretty much all that I have about API
+
+02:01:33.360 --> 02:01:36.520
+designing uh hopefully it will help you
+
+02:01:36.520 --> 02:01:39.520
+uh make decisions make good decisions
+
+02:01:39.520 --> 02:01:42.040
+make decisions faster and stick to a
+
+02:01:42.040 --> 02:01:44.079
+particular standards so that it is
+
+02:01:44.079 --> 02:01:45.960
+easier for people who are maintaining
+
+02:01:45.960 --> 02:01:48.159
+your apis and it is easier for people
+
+02:01:48.159 --> 02:01:49.960
+who are integrating and consuming your
+
+02:01:49.960 --> 02:01:52.400
+apis in the future as a backend engineer
+
+02:01:52.400 --> 02:01:55.199
+that's your responsibility to provide
+
+02:01:55.199 --> 02:01:59.199
+delightful to provide intuitive apis and
+
+02:01:59.199 --> 02:02:02.480
+always remember that an API a rest API
+
+02:02:02.480 --> 02:02:05.760
+at least is designed in the initial form
+
+02:02:05.760 --> 02:02:08.639
+it is not coded or it is not programmed
+
+02:02:08.639 --> 02:02:11.440
+right away at the first at the first
+
+02:02:11.440 --> 02:02:14.159
+phase of the API creation it is
+
+02:02:14.159 --> 02:02:16.239
+designed you have to make a lot of
+
+02:02:16.239 --> 02:02:18.560
+decisions to design your apis you cannot
+
+02:02:18.560 --> 02:02:21.000
+right away jump into programming that is
+
+02:02:21.000 --> 02:02:24.639
+the reason if you start uh with an open
+
+02:02:24.639 --> 02:02:27.560
+API playground like Swagger or some kind
+
+02:02:27.560 --> 02:02:30.119
+of um API clients like insomnia or
+
+02:02:30.119 --> 02:02:32.599
+Postman to design the interface for your
+
+02:02:32.599 --> 02:02:35.880
+apis it will provide you more insights
+
+02:02:35.880 --> 02:02:38.880
+into how your clients or how the
+
+02:02:38.880 --> 02:02:41.440
+consumers of your apis are going to use
+
+02:02:41.440 --> 02:02:43.920
+it and that will make you think and that
+
+02:02:43.920 --> 02:02:46.760
+will make you make your apis in a much
+
+02:02:46.760 --> 02:02:49.440
+better way in a much more intuitive way
+
+02:02:49.440 --> 02:02:51.360
+and that is the reason before getting
+
+02:02:51.360 --> 02:02:52.480
+into
+
+02:02:52.480 --> 02:02:54.599
+the coding part the programming of the
+
+02:02:54.599 --> 02:02:57.079
+API part regardless of the programming
+
+02:02:57.079 --> 02:02:58.800
+language that you're using whether it is
+
+02:02:58.800 --> 02:03:00.760
+go whether it is notes or any other
+
+02:03:00.760 --> 02:03:03.280
+language you should dedicate a separate
+
+02:03:03.280 --> 02:03:05.599
+session a separate session for just
+
+02:03:05.599 --> 02:03:08.760
+designing your interface the designing
+
+02:03:08.760 --> 02:03:10.719
+the interface for your apis without
+
+02:03:10.719 --> 02:03:12.400
+thinking about programming languages
+
+02:03:12.400 --> 02:03:14.079
+that's the reason in this video we did
+
+02:03:14.079 --> 02:03:16.880
+not uh talk about programming languages
+
+02:03:16.880 --> 02:03:18.880
+or language specific or framework
+
+02:03:18.880 --> 02:03:21.880
+specific implementation at all right we
+
+02:03:21.880 --> 02:03:23.960
+only focused on designing the interface
+
+02:03:23.960 --> 02:03:26.280
+for our apis with this we'll end this
+
+02:03:26.280 --> 02:03:29.480
+video and ideally and hopefully you
+
+02:03:29.480 --> 02:03:31.719
+should be able to create delightful and
+
+02:03:31.719 --> 02:03:35.440
+intuitive apas from now on

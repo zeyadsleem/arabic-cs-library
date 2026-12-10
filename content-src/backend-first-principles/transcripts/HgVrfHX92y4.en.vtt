@@ -1,0 +1,5497 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.439
+Over the last 20 or 25 videos, we have
+
+00:00:03.439 --> 00:00:07.200
+learned a lot of concepts. And in all of
+
+00:00:07.200 --> 00:00:10.160
+that, we have never written a test. That
+
+00:00:10.160 --> 00:00:12.960
+was intentional. And we'll see why in
+
+00:00:12.960 --> 00:00:16.000
+this video. Because writing a bad test,
+
+00:00:16.000 --> 00:00:18.080
+writing a test in hurry, writing an
+
+00:00:18.080 --> 00:00:21.439
+incomplete test is more harmful than not
+
+00:00:21.439 --> 00:00:23.920
+having tests at all. Because they give
+
+00:00:23.920 --> 00:00:26.560
+you a false sense of confidence about
+
+00:00:26.560 --> 00:00:29.279
+your code, about your application.
+
+00:00:29.279 --> 00:00:32.800
+And that is why I did not want to keep a
+
+00:00:32.800 --> 00:00:35.280
+small part in testing for each one of
+
+00:00:35.280 --> 00:00:37.360
+those videos where the concepts
+
+00:00:37.360 --> 00:00:39.920
+themselves were of importance and not
+
+00:00:39.920 --> 00:00:42.879
+the test. So in this video we are going
+
+00:00:42.879 --> 00:00:44.640
+to cover everything there is about
+
+00:00:44.640 --> 00:00:48.160
+testing and we'll justify it as much as
+
+00:00:48.160 --> 00:00:51.360
+we can. So let's define what exactly do
+
+00:00:51.360 --> 00:00:55.039
+we mean by a test. A test is a second
+
+00:00:55.039 --> 00:00:59.120
+program that runs your program and it
+
+00:00:59.120 --> 00:01:02.719
+makes claims about what all things
+
+00:01:02.719 --> 00:01:05.680
+happened. And there are a lot of reasons
+
+00:01:05.680 --> 00:01:10.000
+to write tests. We have this whole area
+
+00:01:10.000 --> 00:01:12.400
+this whole style of development called
+
+00:01:12.400 --> 00:01:15.680
+test-driven development where you write
+
+00:01:15.680 --> 00:01:17.759
+the tests first and then write the code
+
+00:01:17.759 --> 00:01:21.040
+so that you have your goal in mind what
+
+00:01:21.040 --> 00:01:23.280
+you want to achieve with your program.
+
+00:01:23.280 --> 00:01:24.400
+So there are different different
+
+00:01:24.400 --> 00:01:27.840
+motivations of writing test either as a
+
+00:01:27.840 --> 00:01:31.360
+guidance or documentation but primarily
+
+00:01:31.360 --> 00:01:34.640
+the most useful reason the most
+
+00:01:34.640 --> 00:01:37.119
+important reason for writing tests is to
+
+00:01:37.119 --> 00:01:39.280
+catch regressions. What do I mean by
+
+00:01:39.280 --> 00:01:41.520
+regressions? Regression basically means
+
+00:01:41.520 --> 00:01:45.360
+that you wrote some code, you wrote some
+
+00:01:45.360 --> 00:01:48.640
+logic in your codebase a few months back
+
+00:01:48.640 --> 00:01:50.960
+and as you keep adding more and more
+
+00:01:50.960 --> 00:01:53.920
+features to your codebase, you want to
+
+00:01:53.920 --> 00:01:56.079
+ensure that the previous features still
+
+00:01:56.079 --> 00:01:59.439
+function exactly as they used to when
+
+00:01:59.439 --> 00:02:01.200
+you first time tested them manually or
+
+00:02:01.200 --> 00:02:04.159
+first time use them. And every single
+
+00:02:04.159 --> 00:02:05.680
+thing that we are going to cover in this
+
+00:02:05.680 --> 00:02:08.879
+video, every type of test, every metric,
+
+00:02:08.879 --> 00:02:12.000
+every tool that is just a variation of
+
+00:02:12.000 --> 00:02:15.360
+this definition that uh we just saw and
+
+00:02:15.360 --> 00:02:18.080
+testing itself is a huge field. Uh there
+
+00:02:18.080 --> 00:02:20.800
+are people whose whole job is about
+
+00:02:20.800 --> 00:02:22.959
+testing. There are job titles dedicated
+
+00:02:22.959 --> 00:02:24.400
+to testing and different kinds of
+
+00:02:24.400 --> 00:02:27.680
+testing. So to scope it a little bit of
+
+00:02:27.680 --> 00:02:30.640
+what we mean in this video about what
+
+00:02:30.640 --> 00:02:33.200
+kind of testing we are going to cover
+
+00:02:33.200 --> 00:02:37.200
+what a backend engineer writes and runs
+
+00:02:37.200 --> 00:02:39.920
+themselves which is about 80% of the
+
+00:02:39.920 --> 00:02:42.080
+testing that happens in a normal team.
+
+00:02:42.080 --> 00:02:45.920
+We are not going to cover the corporate
+
+00:02:45.920 --> 00:02:49.680
+style manual QA process and other tools
+
+00:02:49.680 --> 00:02:51.440
+that are available like test management
+
+00:02:51.440 --> 00:02:53.920
+tools, mobile testing or browser
+
+00:02:53.920 --> 00:02:57.280
+automation for front ends and all these
+
+00:02:57.280 --> 00:03:00.239
+areas of testing. The application that
+
+00:03:00.239 --> 00:03:03.120
+we are going to test in this video is
+
+00:03:03.120 --> 00:03:05.920
+the same task board that we saw in the
+
+00:03:05.920 --> 00:03:09.519
+last video. So let's see the code before
+
+00:03:09.519 --> 00:03:12.959
+we write any tests on top of it. So this
+
+00:03:12.959 --> 00:03:16.319
+is our codebase. It has around 11 Go
+
+00:03:16.319 --> 00:03:19.120
+files and that is pretty much the whole
+
+00:03:19.120 --> 00:03:22.959
+server. The cmd/board is the binary, the
+
+00:03:22.959 --> 00:03:26.159
+executable binary and main is the only
+
+00:03:26.159 --> 00:03:29.599
+place that knows how to put everything
+
+00:03:29.599 --> 00:03:33.280
+together. Internal/board is the domain
+
+00:03:33.280 --> 00:03:35.360
+for different different features like
+
+00:03:35.360 --> 00:03:40.000
+tasks, columns etc. Internal/hub
+
+00:03:40.000 --> 00:03:42.799
+this holds uh the rooms since we are
+
+00:03:42.799 --> 00:03:44.879
+talking about boards and task
+
+00:03:44.879 --> 00:03:47.280
+management. And every subscriber in a
+
+00:03:47.280 --> 00:03:49.840
+room has its own counter. Then we have
+
+00:03:49.840 --> 00:03:52.239
+internal/bus.
+
+00:03:52.239 --> 00:03:55.280
+This is an interface with two methods
+
+00:03:55.280 --> 00:03:56.799
+and it has two different kinds of
+
+00:03:56.799 --> 00:03:59.120
+implementations. First one keeps
+
+00:03:59.120 --> 00:04:00.799
+everything in process. That is the one
+
+00:04:00.799 --> 00:04:03.519
+that we are going to use for testing and
+
+00:04:03.519 --> 00:04:06.080
+that is one of the uh core use cases of
+
+00:04:06.080 --> 00:04:09.760
+interfaces so that you can have the same
+
+00:04:09.760 --> 00:04:11.680
+same API same interface but two
+
+00:04:11.680 --> 00:04:13.760
+different implementations behind it. The
+
+00:04:13.760 --> 00:04:16.160
+second one the real one is going to use
+
+00:04:16.160 --> 00:04:18.880
+radius for our actual application. Then
+
+00:04:18.880 --> 00:04:21.040
+we have internal store. This also has
+
+00:04:21.040 --> 00:04:22.720
+the similar structure. We have an
+
+00:04:22.720 --> 00:04:25.199
+interface with three methods and there
+
+00:04:25.199 --> 00:04:27.840
+is posgress behind them. And we also
+
+00:04:27.840 --> 00:04:31.360
+have internal HTTP API. This holds the
+
+00:04:31.360 --> 00:04:34.479
+whole route table so that you can look
+
+00:04:34.479 --> 00:04:36.400
+at one file and know what all API
+
+00:04:36.400 --> 00:04:38.000
+endpoints that we are exposing all the
+
+00:04:38.000 --> 00:04:41.199
+URLs. And one thing uh to notice here is
+
+00:04:41.199 --> 00:04:43.840
+there are no tests in this codebase yet.
+
+00:04:43.840 --> 00:04:46.639
+That's what we are going to write. And
+
+00:04:46.639 --> 00:04:48.639
+for those who do not have any
+
+00:04:48.639 --> 00:04:50.160
+familiarity with the Go programming
+
+00:04:50.160 --> 00:04:51.919
+language, that is fine. One of the
+
+00:04:51.919 --> 00:04:54.560
+claims of this playlist is you do not
+
+00:04:54.560 --> 00:04:56.960
+need to know any specific programming
+
+00:04:56.960 --> 00:04:59.919
+language to watch these videos. As long
+
+00:04:59.919 --> 00:05:02.720
+as you are a programmer and you code in
+
+00:05:02.720 --> 00:05:05.440
+any other language, that is fine. We are
+
+00:05:05.440 --> 00:05:08.000
+using a particular language in this so
+
+00:05:08.000 --> 00:05:09.919
+that you have a concrete understanding
+
+00:05:09.919 --> 00:05:12.639
+of what exactly the code does. We will
+
+00:05:12.639 --> 00:05:15.759
+of course keep most part of this video
+
+00:05:15.759 --> 00:05:18.479
+as theoretical as conceptual instead of
+
+00:05:18.479 --> 00:05:21.120
+focusing too much on code. But there has
+
+00:05:21.120 --> 00:05:24.560
+to be a few parts which needs to show
+
+00:05:24.560 --> 00:05:27.280
+some code so that you can map the same
+
+00:05:27.280 --> 00:05:28.720
+understanding to a different programming
+
+00:05:28.720 --> 00:05:30.880
+language instead of just having a
+
+00:05:30.880 --> 00:05:33.759
+theoretical understanding because tests
+
+00:05:33.759 --> 00:05:36.960
+in theory is not a lot. It's it's not
+
+00:05:36.960 --> 00:05:40.639
+very complex right the code the thinking
+
+00:05:40.639 --> 00:05:43.199
+tests in code that is the core part of
+
+00:05:43.199 --> 00:05:46.000
+it. So let's start by understanding
+
+00:05:46.000 --> 00:05:48.639
+tests. First thing that I have already
+
+00:05:48.639 --> 00:05:51.039
+mentioned a test is a program. It is a
+
+00:05:51.039 --> 00:05:52.880
+different program than your existing
+
+00:05:52.880 --> 00:05:54.639
+application or your back end. But it is
+
+00:05:54.639 --> 00:05:59.120
+a program in itself. So a test is a
+
+00:05:59.120 --> 00:06:02.720
+piece or a snippet of code that calls
+
+00:06:02.720 --> 00:06:06.960
+your existing code and it looks at what
+
+00:06:06.960 --> 00:06:09.199
+it gives some kind of inputs which we
+
+00:06:09.199 --> 00:06:11.360
+decide beforehand and it looks at the
+
+00:06:11.360 --> 00:06:15.199
+output and if it does not match what we
+
+00:06:15.199 --> 00:06:17.120
+were expecting then it complains it
+
+00:06:17.120 --> 00:06:20.639
+throws errors it it crashes it panics
+
+00:06:20.639 --> 00:06:22.400
+whatever terminology that you are
+
+00:06:22.400 --> 00:06:26.240
+familiar with in a very primary sense
+
+00:06:26.240 --> 00:06:28.560
+even Even if you don't have any kind of
+
+00:06:28.560 --> 00:06:31.919
+testing tools, any testing libraries or
+
+00:06:31.919 --> 00:06:34.639
+frameworks or the whole technicalities
+
+00:06:34.639 --> 00:06:38.000
+of the whole test ecosystem in a very
+
+00:06:38.000 --> 00:06:41.600
+fundamental sense if you wrote a
+
+00:06:41.600 --> 00:06:44.319
+normallooking program and does not
+
+00:06:44.319 --> 00:06:46.319
+matter whatever programming language
+
+00:06:46.319 --> 00:06:48.080
+let's say the same programming language
+
+00:06:48.080 --> 00:06:51.440
+that you uh wrote your back end in and
+
+00:06:51.440 --> 00:06:54.240
+you just checked two things you called
+
+00:06:54.240 --> 00:06:56.240
+some part of your actual back end
+
+00:06:56.240 --> 00:06:58.319
+through a different function. Let's call
+
+00:06:58.319 --> 00:07:01.680
+this function your test and you just
+
+00:07:01.680 --> 00:07:05.680
+wrote an if condition that if output is
+
+00:07:05.680 --> 00:07:09.919
+not equals to 20 or something then you
+
+00:07:09.919 --> 00:07:12.720
+throw error or you return error or you
+
+00:07:12.720 --> 00:07:15.680
+throw exception whatever you're familiar
+
+00:07:15.680 --> 00:07:19.120
+with right that is a test even without
+
+00:07:19.120 --> 00:07:20.960
+going into all the complexities of
+
+00:07:20.960 --> 00:07:24.160
+testing ecosystem but over the time
+
+00:07:24.160 --> 00:07:26.960
+people have realized that that is not
+
+00:07:26.960 --> 00:07:30.639
+enough considering how complex our back
+
+00:07:30.639 --> 00:07:32.479
+end has become, how complex our
+
+00:07:32.479 --> 00:07:34.720
+applications has become in real world.
+
+00:07:34.720 --> 00:07:37.680
+Handwriting your conditions, handwriting
+
+00:07:37.680 --> 00:07:40.880
+your test runners, handwriting your
+
+00:07:40.880 --> 00:07:44.319
+mocking, all these different concepts
+
+00:07:44.319 --> 00:07:47.280
+every time you want to test your program
+
+00:07:47.280 --> 00:07:49.440
+that is not very scalable and that is
+
+00:07:49.440 --> 00:07:51.440
+the logic behind any other library. Why
+
+00:07:51.440 --> 00:07:53.360
+do people write libraries in the first
+
+00:07:53.360 --> 00:07:55.599
+place? so that they solve the problem
+
+00:07:55.599 --> 00:07:58.400
+once and they let everyone else solve
+
+00:07:58.400 --> 00:08:00.160
+their problems using the same library
+
+00:08:00.160 --> 00:08:02.080
+instead of reinventing the wheel every
+
+00:08:02.080 --> 00:08:04.319
+time. Okay. So what a programming
+
+00:08:04.319 --> 00:08:06.400
+language gives you if you're using a
+
+00:08:06.400 --> 00:08:08.639
+programming language like Go then it
+
+00:08:08.639 --> 00:08:12.160
+comes with its own testing um module its
+
+00:08:12.160 --> 00:08:14.479
+own testing features and every
+
+00:08:14.479 --> 00:08:17.039
+programming language has uh some kind of
+
+00:08:17.039 --> 00:08:20.800
+inbuilt testing mechanism but we use
+
+00:08:20.800 --> 00:08:22.560
+libraries and frameworks on top of that
+
+00:08:22.560 --> 00:08:24.960
+to make our experience more developer
+
+00:08:24.960 --> 00:08:28.000
+friendly and more uh intuitive. So what
+
+00:08:28.000 --> 00:08:30.400
+a programming language or a framework
+
+00:08:30.400 --> 00:08:33.039
+gives you for testing is a test runner.
+
+00:08:33.039 --> 00:08:35.279
+What is a testr runner? It is a program
+
+00:08:35.279 --> 00:08:38.479
+that finds all your test files. So I am
+
+00:08:38.479 --> 00:08:40.159
+talking in in the context of go
+
+00:08:40.159 --> 00:08:42.640
+programming language. So in a go testr
+
+00:08:42.640 --> 00:08:45.920
+runner, it finds all your test files
+
+00:08:45.920 --> 00:08:48.080
+across the whole codebase and it runs
+
+00:08:48.080 --> 00:08:51.680
+them and in the end it gives you a very
+
+00:08:51.680 --> 00:08:54.720
+uh beautiful looking report of how many
+
+00:08:54.720 --> 00:08:57.200
+tests passed and how many of them
+
+00:08:57.200 --> 00:08:59.519
+failed. So this is the first test in
+
+00:08:59.519 --> 00:09:02.000
+this codebase. What it does, it creates
+
+00:09:02.000 --> 00:09:05.519
+a board and it moves a task from one
+
+00:09:05.519 --> 00:09:08.320
+column to another and it checks that the
+
+00:09:08.320 --> 00:09:12.000
+task ended up where we expected it to
+
+00:09:12.000 --> 00:09:15.200
+end up or where we asked it to end up.
+
+00:09:15.200 --> 00:09:18.320
+And here I have made a mistake on
+
+00:09:18.320 --> 00:09:21.360
+purpose so that we can watch it fail.
+
+00:09:21.360 --> 00:09:24.240
+And this is what it gives us the test
+
+00:09:24.240 --> 00:09:26.399
+binary. It prints the file the line
+
+00:09:26.399 --> 00:09:29.920
+number and what it wanted versus what it
+
+00:09:29.920 --> 00:09:34.320
+got. Uh the task it got was in doing and
+
+00:09:34.320 --> 00:09:37.440
+the test wanted it done. Now we fix the
+
+00:09:37.440 --> 00:09:40.480
+expectation and let's run it again and
+
+00:09:40.480 --> 00:09:43.519
+it passes instantly. Now let's look at
+
+00:09:43.519 --> 00:09:46.800
+what is happening behind it. I run it
+
+00:09:46.800 --> 00:09:51.200
+with dash work which tells the tool to
+
+00:09:51.200 --> 00:09:54.320
+keep the folder it builds in instead of
+
+00:09:54.320 --> 00:09:57.360
+deleting it after it runs and it prints
+
+00:09:57.360 --> 00:10:00.080
+me the path. And if you look inside it
+
+00:10:00.080 --> 00:10:01.839
+there is a file in there called
+
+00:10:01.839 --> 00:10:05.279
+underscore test main.go and we did not
+
+00:10:05.279 --> 00:10:08.560
+write it. the tool wrote it. And if you
+
+00:10:08.560 --> 00:10:11.519
+read it, it says package main and it has
+
+00:10:11.519 --> 00:10:14.399
+a list called tests with every test
+
+00:10:14.399 --> 00:10:17.360
+function it found in our package. And at
+
+00:10:17.360 --> 00:10:20.480
+the bottom, it has a funk main which is
+
+00:10:20.480 --> 00:10:22.880
+the main executable for this testing
+
+00:10:22.880 --> 00:10:27.040
+program which calls testing.main start
+
+00:10:27.040 --> 00:10:30.079
+and then the os.exit for exiting the
+
+00:10:30.079 --> 00:10:33.519
+program. Now we run it once more with
+
+00:10:33.519 --> 00:10:37.360
+dash x and what that does is it prints
+
+00:10:37.360 --> 00:10:40.480
+every command that the tool runs and it
+
+00:10:40.480 --> 00:10:42.959
+reads the last few lines. So it links a
+
+00:10:42.959 --> 00:10:46.079
+binary called board.est and then it runs
+
+00:10:46.079 --> 00:10:47.600
+board.est.
+
+00:10:47.600 --> 00:10:50.480
+So go test writes a main function,
+
+00:10:50.480 --> 00:10:53.040
+compiles it into a program and executes
+
+00:10:53.040 --> 00:10:56.399
+the program. So far what we learned a
+
+00:10:56.399 --> 00:10:59.040
+test is a program and what is a runner?
+
+00:10:59.040 --> 00:11:01.279
+a runner, no matter what programming
+
+00:11:01.279 --> 00:11:03.600
+language, it writes the main function,
+
+00:11:03.600 --> 00:11:06.640
+the main executable where the uh
+
+00:11:06.640 --> 00:11:09.600
+execution starts for any kind of binary
+
+00:11:09.600 --> 00:11:11.760
+for you instead of you having to write
+
+00:11:11.760 --> 00:11:14.320
+it and then it collects all the results.
+
+00:11:14.320 --> 00:11:16.560
+That's pretty much the whole idea behind
+
+00:11:16.560 --> 00:11:18.800
+using all these frameworks and test
+
+00:11:18.800 --> 00:11:20.640
+runners. Okay, moving on to the next
+
+00:11:20.640 --> 00:11:23.519
+concept which is the part inside your
+
+00:11:23.519 --> 00:11:26.720
+test that actually does the complaining.
+
+00:11:26.720 --> 00:11:30.480
+That is what we call as an assertion. An
+
+00:11:30.480 --> 00:11:34.640
+assertion is a check that either stops
+
+00:11:34.640 --> 00:11:38.079
+or fails the whole test when the
+
+00:11:38.079 --> 00:11:41.600
+condition is not true. In most languages
+
+00:11:41.600 --> 00:11:43.519
+to use all these assertions, we use a
+
+00:11:43.519 --> 00:11:47.279
+library and the libraries they give you
+
+00:11:47.279 --> 00:11:50.160
+uh these very useful functions and
+
+00:11:50.160 --> 00:11:53.279
+sentences like assert equals, assert not
+
+00:11:53.279 --> 00:11:55.600
+equals, assert number and all this
+
+00:11:55.600 --> 00:11:58.320
+stuff. And but in a programming language
+
+00:11:58.320 --> 00:12:00.399
+like Go there is no separate assert
+
+00:12:00.399 --> 00:12:01.600
+function in the standard library you
+
+00:12:01.600 --> 00:12:04.480
+just write an if statement and when the
+
+00:12:04.480 --> 00:12:07.519
+condition is wrong you just call t dot
+
+00:12:07.519 --> 00:12:09.680
+error f and you just write the message
+
+00:12:09.680 --> 00:12:12.880
+yourself and uh the language works it
+
+00:12:12.880 --> 00:12:15.680
+out. One thing to remember here when you
+
+00:12:15.680 --> 00:12:17.760
+are writing tests is in all your
+
+00:12:17.760 --> 00:12:20.959
+assertions in a language like Go you
+
+00:12:20.959 --> 00:12:23.279
+directly write the message. So it works
+
+00:12:23.279 --> 00:12:25.360
+out without you thinking a lot. But in
+
+00:12:25.360 --> 00:12:27.600
+other programming languages always make
+
+00:12:27.600 --> 00:12:29.680
+sure that you are writing a very
+
+00:12:29.680 --> 00:12:32.000
+meaningful failure message so that
+
+00:12:32.000 --> 00:12:35.200
+whoever is looking at the failing test
+
+00:12:35.200 --> 00:12:37.200
+they know exactly what to check what
+
+00:12:37.200 --> 00:12:39.680
+exactly failed and enough information so
+
+00:12:39.680 --> 00:12:42.320
+that they can debug the whole thing. I
+
+00:12:42.320 --> 00:12:43.680
+have already mentioned this but
+
+00:12:43.680 --> 00:12:45.600
+regression is something that you will
+
+00:12:45.600 --> 00:12:48.000
+hear a lot when we are talking about
+
+00:12:48.000 --> 00:12:54.000
+tests and regression is basically a bug
+
+00:12:54.000 --> 00:12:57.279
+that you had already fixed in your past
+
+00:12:57.279 --> 00:13:00.639
+but it comes again it comes back that's
+
+00:13:00.639 --> 00:13:03.839
+what we mean by regression so uh it it
+
+00:13:03.839 --> 00:13:06.240
+can happen because somebody in your team
+
+00:13:06.240 --> 00:13:08.560
+they changed a function or they changed
+
+00:13:08.560 --> 00:13:11.120
+an interface or they changed a
+
+00:13:11.120 --> 00:13:13.279
+particular a logical behavior and
+
+00:13:13.279 --> 00:13:15.839
+something happened, right? Which is very
+
+00:13:15.839 --> 00:13:18.000
+normal when you are working in a team.
+
+00:13:18.000 --> 00:13:21.279
+But the best part about writing tests is
+
+00:13:21.279 --> 00:13:23.760
+you catch the regressions instantly
+
+00:13:23.760 --> 00:13:26.639
+because typically what we have is in our
+
+00:13:26.639 --> 00:13:28.800
+CI system in our continuous integration
+
+00:13:28.800 --> 00:13:32.320
+system which is what we mean when we say
+
+00:13:32.320 --> 00:13:33.920
+if you're using something like GitHub
+
+00:13:33.920 --> 00:13:37.200
+actions or something there usually we
+
+00:13:37.200 --> 00:13:40.480
+have a CI workflow for running our
+
+00:13:40.480 --> 00:13:43.279
+tests. So every time we raise a new PR
+
+00:13:43.279 --> 00:13:45.680
+before that PR is merged into your main
+
+00:13:45.680 --> 00:13:49.360
+branch or develop branch that whole test
+
+00:13:49.360 --> 00:13:52.720
+suite runs and if any of the tests fail
+
+00:13:52.720 --> 00:13:55.040
+then we know instantly that this new
+
+00:13:55.040 --> 00:13:56.560
+piece of code that we are trying to
+
+00:13:56.560 --> 00:13:59.199
+merge it is causing regressions. It is
+
+00:13:59.199 --> 00:14:01.040
+going to cause bugs that we have already
+
+00:14:01.040 --> 00:14:03.839
+fixed and because of that you can
+
+00:14:03.839 --> 00:14:06.480
+instantly fix it instead of finding out
+
+00:14:06.480 --> 00:14:08.800
+from your users complaining about a
+
+00:14:08.800 --> 00:14:11.120
+feature failing. And that behavior is
+
+00:14:11.120 --> 00:14:13.920
+the most useful thing about a test suite
+
+00:14:13.920 --> 00:14:17.279
+which is you can move rapidly. You can
+
+00:14:17.279 --> 00:14:19.680
+add features very quickly without
+
+00:14:19.680 --> 00:14:21.920
+worrying about your existing features
+
+00:14:21.920 --> 00:14:24.800
+breaking because you already have a very
+
+00:14:24.800 --> 00:14:26.959
+deterministic test suite which tests
+
+00:14:26.959 --> 00:14:28.560
+every single condition, every single
+
+00:14:28.560 --> 00:14:31.680
+bugs that had happened in the past. So
+
+00:14:31.680 --> 00:14:33.600
+you are enforcing that with the new
+
+00:14:33.600 --> 00:14:36.399
+piece of code those bugs are still
+
+00:14:36.399 --> 00:14:39.120
+staying fixed instead of coming back. So
+
+00:14:39.120 --> 00:14:41.680
+now that we know what a single test is,
+
+00:14:41.680 --> 00:14:43.519
+let's explore what are the different
+
+00:14:43.519 --> 00:14:46.160
+kinds of tests that are available to us.
+
+00:14:46.160 --> 00:14:48.800
+Starting with unit test. What do we call
+
+00:14:48.800 --> 00:14:52.880
+as unit test? A unit test is a test of
+
+00:14:52.880 --> 00:14:56.399
+one unit of your code in isolation. It
+
+00:14:56.399 --> 00:14:58.800
+does not care about the surrounding code
+
+00:14:58.800 --> 00:15:01.440
+where it runs. Now the question is what
+
+00:15:01.440 --> 00:15:05.040
+can we consider as a unit? Is it a
+
+00:15:05.040 --> 00:15:08.079
+function or is it a strct or is it just
+
+00:15:08.079 --> 00:15:11.680
+a package or it is a whole service? How
+
+00:15:11.680 --> 00:15:13.920
+do you know what can we consider as a
+
+00:15:13.920 --> 00:15:16.959
+unit? And the answer to that is there is
+
+00:15:16.959 --> 00:15:18.720
+no universal definition for that. There
+
+00:15:18.720 --> 00:15:21.360
+is no universal answer. It is just
+
+00:15:21.360 --> 00:15:23.440
+something that you have to learn to
+
+00:15:23.440 --> 00:15:25.600
+recognize over time when you write more
+
+00:15:25.600 --> 00:15:27.920
+and more tests. So if you take a
+
+00:15:27.920 --> 00:15:30.320
+function that does something some kind
+
+00:15:30.320 --> 00:15:33.760
+of execution and that function calls two
+
+00:15:33.760 --> 00:15:37.600
+or three other things to do its job. In
+
+00:15:37.600 --> 00:15:40.480
+that case you have two choices. You can
+
+00:15:40.480 --> 00:15:43.120
+either while testing this main function
+
+00:15:43.120 --> 00:15:44.720
+which calls other functions, you can
+
+00:15:44.720 --> 00:15:48.320
+either let the function call the actual
+
+00:15:48.320 --> 00:15:51.839
+other functions or you can hand in mocks
+
+00:15:51.839 --> 00:15:54.399
+while running or testing this function.
+
+00:15:54.399 --> 00:15:57.600
+And in both the cases, both of them can
+
+00:15:57.600 --> 00:16:00.320
+be considered as unit tests. So let's
+
+00:16:00.320 --> 00:16:03.040
+see what that looks like in the task
+
+00:16:03.040 --> 00:16:05.519
+board that we just saw. Here there is a
+
+00:16:05.519 --> 00:16:08.000
+same behavior and we are testing it in
+
+00:16:08.000 --> 00:16:10.560
+four different ways. In the first one,
+
+00:16:10.560 --> 00:16:13.839
+the we give the board a mock bus instead
+
+00:16:13.839 --> 00:16:16.560
+of the real bus logic which is just a
+
+00:16:16.560 --> 00:16:19.040
+small object which records what it was
+
+00:16:19.040 --> 00:16:22.399
+asked to publish and that's it. It does
+
+00:16:22.399 --> 00:16:25.279
+nothing else. It does not actually
+
+00:16:25.279 --> 00:16:27.680
+perform any kind of bus logic. We'll get
+
+00:16:27.680 --> 00:16:30.160
+to what are the different kinds of mocks
+
+00:16:30.160 --> 00:16:32.639
+or standins that are available to us.
+
+00:16:32.639 --> 00:16:35.360
+The second one here it uses the real
+
+00:16:35.360 --> 00:16:38.480
+bus, the actual bus and the actual hub.
+
+00:16:38.480 --> 00:16:41.360
+So when we do a move in the board, this
+
+00:16:41.360 --> 00:16:43.440
+actually goes to a subscriber. Now the
+
+00:16:43.440 --> 00:16:45.759
+third one, it starts an actual HTTP
+
+00:16:45.759 --> 00:16:48.959
+server on an actual port and it sends a
+
+00:16:48.959 --> 00:16:52.240
+real post request and it also reads the
+
+00:16:52.240 --> 00:16:54.560
+actual response. Now if you look at the
+
+00:16:54.560 --> 00:16:58.079
+numbers, all are 0 0. And if you look at
+
+00:16:58.079 --> 00:17:00.320
+the fourth one, we are running the same
+
+00:17:00.320 --> 00:17:02.399
+check but this time against a real
+
+00:17:02.399 --> 00:17:05.039
+posgress database which takes 10 and a
+
+00:17:05.039 --> 00:17:07.760
+half seconds. And most of it is because
+
+00:17:07.760 --> 00:17:10.079
+the container the posgress container is
+
+00:17:10.079 --> 00:17:13.520
+booting up. So the the thing that I want
+
+00:17:13.520 --> 00:17:16.240
+to point out here is the most expensive
+
+00:17:16.240 --> 00:17:19.760
+time-taking part of a test is not how
+
+00:17:19.760 --> 00:17:21.360
+much of logic that you are trying to
+
+00:17:21.360 --> 00:17:23.919
+cover because we just saw that one of
+
+00:17:23.919 --> 00:17:26.400
+the tests went through the actual entire
+
+00:17:26.400 --> 00:17:29.760
+HTTP stack and for that also we got
+
+00:17:29.760 --> 00:17:33.840
+zero. But the one that actually cost us
+
+00:17:33.840 --> 00:17:37.520
+some latency was the Postgress one. Why?
+
+00:17:37.520 --> 00:17:41.280
+Because it left our existing process.
+
+00:17:41.280 --> 00:17:43.120
+Right? That is the point to remember.
+
+00:17:43.120 --> 00:17:45.120
+It's not how much you are covering in a
+
+00:17:45.120 --> 00:17:49.120
+unit test or a test. It is about whether
+
+00:17:49.120 --> 00:17:51.200
+you are leaving your existing process
+
+00:17:51.200 --> 00:17:53.200
+and going into an external territory or
+
+00:17:53.200 --> 00:17:55.840
+not. Okay. Now let's cover two more.
+
+00:17:55.840 --> 00:17:59.039
+Integration test. An integration test is
+
+00:17:59.039 --> 00:18:03.360
+a test that checks two or more parts
+
+00:18:03.360 --> 00:18:06.000
+that are working together. And most of
+
+00:18:06.000 --> 00:18:09.280
+the cases when we write an integration
+
+00:18:09.280 --> 00:18:11.840
+test, the first part is of course our
+
+00:18:11.840 --> 00:18:14.559
+application, our back end, our logic.
+
+00:18:14.559 --> 00:18:17.360
+But the other part or parts, they are
+
+00:18:17.360 --> 00:18:19.919
+usually external, which means uh
+
+00:18:19.919 --> 00:18:21.919
+something that we did not write
+
+00:18:21.919 --> 00:18:24.720
+something like a database. And then an
+
+00:18:24.720 --> 00:18:28.320
+end to- end test that is a test that
+
+00:18:28.320 --> 00:18:31.200
+goes through the whole system in the
+
+00:18:31.200 --> 00:18:34.559
+same way that an actual user will go an
+
+00:18:34.559 --> 00:18:37.039
+actual user of our platform all the
+
+00:18:37.039 --> 00:18:39.919
+activities an actual user will do. This
+
+00:18:39.919 --> 00:18:42.320
+test will have all those properties.
+
+00:18:42.320 --> 00:18:44.640
+What does that mean? uh the integration
+
+00:18:44.640 --> 00:18:46.799
+test and the end to end test they both
+
+00:18:46.799 --> 00:18:50.080
+sound similar but the difference is an
+
+00:18:50.080 --> 00:18:53.039
+end toend test will have to cover every
+
+00:18:53.039 --> 00:18:56.160
+single path which means that what is the
+
+00:18:56.160 --> 00:18:59.200
+first thing that a user need to do to
+
+00:18:59.200 --> 00:19:00.880
+start using our platform which is
+
+00:19:00.880 --> 00:19:03.280
+authentication. So the first part of
+
+00:19:03.280 --> 00:19:05.760
+your end to end test will have to
+
+00:19:05.760 --> 00:19:08.400
+include authentication and then it will
+
+00:19:08.400 --> 00:19:11.120
+take that token that session whatever it
+
+00:19:11.120 --> 00:19:13.520
+recorded for an actual user login it
+
+00:19:13.520 --> 00:19:16.080
+will use the same session then to test
+
+00:19:16.080 --> 00:19:18.160
+other parts let's say the user navigates
+
+00:19:18.160 --> 00:19:20.480
+to the dashboard page then it calls this
+
+00:19:20.480 --> 00:19:22.799
+API then it creates a task all these
+
+00:19:22.799 --> 00:19:25.679
+things so it will try to map it will try
+
+00:19:25.679 --> 00:19:27.600
+to follow a user through their journey
+
+00:19:27.600 --> 00:19:29.200
+into the platform that is the end to end
+
+00:19:29.200 --> 00:19:31.760
+test but in integration testing
+
+00:19:31.760 --> 00:19:34.559
+We will be using our internal logic so
+
+00:19:34.559 --> 00:19:36.480
+that we don't actually have to do a
+
+00:19:36.480 --> 00:19:39.440
+login. We can just create a task with
+
+00:19:39.440 --> 00:19:41.440
+because the authentication middleware is
+
+00:19:41.440 --> 00:19:43.039
+something that we have enforced for our
+
+00:19:43.039 --> 00:19:46.640
+users. We can of course bypass it. So
+
+00:19:46.640 --> 00:19:48.960
+integration testing does not have to
+
+00:19:48.960 --> 00:19:51.520
+respect every single path a user will
+
+00:19:51.520 --> 00:19:54.160
+take in our platform. Now if you have
+
+00:19:54.160 --> 00:19:56.400
+read anything about testing or you have
+
+00:19:56.400 --> 00:19:58.799
+read any articles then you must have
+
+00:19:58.799 --> 00:20:02.160
+seen this famous test pyramid where the
+
+00:20:02.160 --> 00:20:05.120
+wide base that is for the unit tests
+
+00:20:05.120 --> 00:20:08.480
+then comes a few integration tests and
+
+00:20:08.480 --> 00:20:11.360
+then on the top a cap for the end to end
+
+00:20:11.360 --> 00:20:13.520
+tests and what that picture actually
+
+00:20:13.520 --> 00:20:16.799
+means is it is saying that the bottom
+
+00:20:16.799 --> 00:20:19.840
+ones the base ones which has a longer
+
+00:20:19.840 --> 00:20:22.640
+width they are extremely cheap and they
+
+00:20:22.640 --> 00:20:26.400
+extremely fast. The ones on top, they
+
+00:20:26.400 --> 00:20:28.799
+keep getting more and more expensive and
+
+00:20:28.799 --> 00:20:31.280
+more and more slow. And when we say
+
+00:20:31.280 --> 00:20:33.120
+expensive, it does not always have to
+
+00:20:33.120 --> 00:20:36.480
+mean money or paying a bill. It can be
+
+00:20:36.480 --> 00:20:38.960
+expensive in the sense of uh spending
+
+00:20:38.960 --> 00:20:40.559
+your CPU resources, spending your
+
+00:20:40.559 --> 00:20:43.360
+memory, spending your time. So this
+
+00:20:43.360 --> 00:20:46.000
+whole pyramid thing, it is about cost.
+
+00:20:46.000 --> 00:20:48.720
+The higher you go on the pyramid, the
+
+00:20:48.720 --> 00:20:51.919
+more expensive and slow your tests are.
+
+00:20:51.919 --> 00:20:54.640
+And the pyramid has been a very good
+
+00:20:54.640 --> 00:21:00.080
+resource for a lot of years when people
+
+00:21:00.080 --> 00:21:02.080
+talk about tests and how much to test
+
+00:21:02.080 --> 00:21:04.000
+and which parts of test and a lot of
+
+00:21:04.000 --> 00:21:06.400
+arguments around testing itself. There
+
+00:21:06.400 --> 00:21:07.919
+are a lot of resources you'll find on
+
+00:21:07.919 --> 00:21:10.720
+the pyramid concept. But instead of
+
+00:21:10.720 --> 00:21:13.280
+going the theoretical way of thinking
+
+00:21:13.280 --> 00:21:15.520
+about test, I want to discuss a more
+
+00:21:15.520 --> 00:21:18.080
+practical way something that I use. So
+
+00:21:18.080 --> 00:21:20.960
+instead of asking how much of the system
+
+00:21:20.960 --> 00:21:23.840
+a particular test covers, you should ask
+
+00:21:23.840 --> 00:21:26.960
+how much a test is allowed to touch in
+
+00:21:26.960 --> 00:21:29.919
+your system. Okay? And I'll I'll explain
+
+00:21:29.919 --> 00:21:33.280
+what that means. A small test, it runs
+
+00:21:33.280 --> 00:21:35.520
+in one process. It does not touch your
+
+00:21:35.520 --> 00:21:36.640
+network. It does not touch your
+
+00:21:36.640 --> 00:21:39.120
+database. And you do not have to do any
+
+00:21:39.120 --> 00:21:41.760
+artificial sleeping. And it also does
+
+00:21:41.760 --> 00:21:44.080
+not touch your file system. a medium
+
+00:21:44.080 --> 00:21:48.080
+level test that may talk to a few things
+
+00:21:48.080 --> 00:21:50.240
+that is on the same machine. A database
+
+00:21:50.240 --> 00:21:52.400
+that is running in your local container
+
+00:21:52.400 --> 00:21:55.840
+or a radius instance that is in another
+
+00:21:55.840 --> 00:21:58.720
+container in your local only. Similarly,
+
+00:21:58.720 --> 00:22:01.440
+everything is in the same machine but it
+
+00:22:01.440 --> 00:22:03.440
+still cannot reach the internet. It does
+
+00:22:03.440 --> 00:22:06.480
+not go outside the machine. But a large
+
+00:22:06.480 --> 00:22:09.360
+test, the final upper level test that
+
+00:22:09.360 --> 00:22:12.559
+can do anything. Okay, that's that's a
+
+00:22:12.559 --> 00:22:15.120
+better mental model to think about tests
+
+00:22:15.120 --> 00:22:19.200
+in my opinion. And the reason is nobody
+
+00:22:19.200 --> 00:22:22.159
+can claim nobody can check whether a
+
+00:22:22.159 --> 00:22:24.799
+test is actually a unit test or not.
+
+00:22:24.799 --> 00:22:26.400
+Why? Because there is no universal
+
+00:22:26.400 --> 00:22:28.880
+definition of a unit test and nobody
+
+00:22:28.880 --> 00:22:31.840
+agrees with anyone when it comes to
+
+00:22:31.840 --> 00:22:34.320
+discussions about testing. Everyone has
+
+00:22:34.320 --> 00:22:36.880
+their own opinions of what exactly is a
+
+00:22:36.880 --> 00:22:40.320
+unit test. But the machine the the
+
+00:22:40.320 --> 00:22:41.600
+machine where you are doing the
+
+00:22:41.600 --> 00:22:44.240
+development and testing itself that can
+
+00:22:44.240 --> 00:22:46.799
+check whether your test actually opened
+
+00:22:46.799 --> 00:22:49.200
+a socket or not. Because of that it
+
+00:22:49.200 --> 00:22:51.039
+becomes a rule which you can enforce
+
+00:22:51.039 --> 00:22:53.520
+instead of a vague argument or a vague
+
+00:22:53.520 --> 00:22:56.480
+opinion. There is a famous highly
+
+00:22:56.480 --> 00:22:59.360
+discussed term that we use whenever we
+
+00:22:59.360 --> 00:23:01.120
+are talking about testing is a flaky
+
+00:23:01.120 --> 00:23:04.880
+test. What a flaky test means is
+
+00:23:04.880 --> 00:23:08.000
+sometimes the test passes, sometimes the
+
+00:23:08.000 --> 00:23:11.440
+test fails. It is not deterministic and
+
+00:23:11.440 --> 00:23:13.600
+it depends on the environment that it is
+
+00:23:13.600 --> 00:23:16.240
+running. But if you think about tests in
+
+00:23:16.240 --> 00:23:18.320
+this model, in the model where we are
+
+00:23:18.320 --> 00:23:20.080
+thinking inside the machine, inside the
+
+00:23:20.080 --> 00:23:23.679
+process or outside the machine, then the
+
+00:23:23.679 --> 00:23:26.720
+whole flakiness of any test that can
+
+00:23:26.720 --> 00:23:29.600
+completely eliminate it. Why? Because if
+
+00:23:29.600 --> 00:23:31.919
+it is inside the machine then we can
+
+00:23:31.919 --> 00:23:35.760
+push the determinism of the test to its
+
+00:23:35.760 --> 00:23:39.679
+peak because it does not talk to the
+
+00:23:39.679 --> 00:23:41.840
+internet itself. That's where most of
+
+00:23:41.840 --> 00:23:44.320
+the flakiness lies because there are
+
+00:23:44.320 --> 00:23:46.240
+external services that servers have
+
+00:23:46.240 --> 00:23:48.159
+their own clocks and all these
+
+00:23:48.159 --> 00:23:51.200
+complexities. So the first three unit
+
+00:23:51.200 --> 00:23:53.039
+test, integration test and end to- end
+
+00:23:53.039 --> 00:23:56.080
+test they answer the question that how
+
+00:23:56.080 --> 00:23:58.480
+much of the system does this test
+
+00:23:58.480 --> 00:24:01.440
+actually touch. So this whole thing is
+
+00:24:01.440 --> 00:24:03.760
+about scope. Then we have different
+
+00:24:03.760 --> 00:24:05.760
+varieties of them to answer different
+
+00:24:05.760 --> 00:24:08.000
+different other questions. For example,
+
+00:24:08.000 --> 00:24:10.240
+we have regression testing. Those are
+
+00:24:10.240 --> 00:24:14.720
+the tests that we use to catch the bugs
+
+00:24:14.720 --> 00:24:17.919
+to catch the errors that have already
+
+00:24:17.919 --> 00:24:19.840
+happened and we don't want them to
+
+00:24:19.840 --> 00:24:22.080
+happen again. Okay, they are
+
+00:24:22.080 --> 00:24:25.360
+specifically for catching a particular
+
+00:24:25.360 --> 00:24:28.320
+list of bugs. Then functional testing
+
+00:24:28.320 --> 00:24:30.880
+that is what uh I mentioned in the first
+
+00:24:30.880 --> 00:24:32.880
+of the video when I say test-driven
+
+00:24:32.880 --> 00:24:35.120
+development where you write the
+
+00:24:35.120 --> 00:24:36.640
+specification of the application
+
+00:24:36.640 --> 00:24:39.360
+specification of your feature first and
+
+00:24:39.360 --> 00:24:41.200
+based on that specification which is the
+
+00:24:41.200 --> 00:24:43.360
+test itself then you write your
+
+00:24:43.360 --> 00:24:46.320
+application or your pro your program and
+
+00:24:46.320 --> 00:24:48.159
+because of that after you're done with
+
+00:24:48.159 --> 00:24:50.000
+your application or your feature or your
+
+00:24:50.000 --> 00:24:53.520
+logic you already have a readym made uh
+
+00:24:53.520 --> 00:24:56.240
+test or readymade verification layer
+
+00:24:56.240 --> 00:24:57.600
+which will tell you whether you are done
+
+00:24:57.600 --> 00:24:59.919
+or not. Okay, that's what we mean by
+
+00:24:59.919 --> 00:25:01.840
+functional testing. Then we have
+
+00:25:01.840 --> 00:25:04.480
+performance testing which mostly tests
+
+00:25:04.480 --> 00:25:07.120
+how fast your program is and not just
+
+00:25:07.120 --> 00:25:09.919
+the speed, it also tests how much memory
+
+00:25:09.919 --> 00:25:11.600
+that you are consuming, how much CPU
+
+00:25:11.600 --> 00:25:14.240
+that you are consuming and all those uh
+
+00:25:14.240 --> 00:25:17.360
+separate things which is concerned about
+
+00:25:17.360 --> 00:25:20.240
+performance. Then there is security
+
+00:25:20.240 --> 00:25:23.679
+testing which is to expose whether your
+
+00:25:23.679 --> 00:25:26.880
+program tries to bypass any security
+
+00:25:26.880 --> 00:25:29.760
+layer like any secure container layer or
+
+00:25:29.760 --> 00:25:32.480
+your file systems or uh the cookies or
+
+00:25:32.480 --> 00:25:35.760
+something which is related to privacy or
+
+00:25:35.760 --> 00:25:37.760
+security. That's what you are trying to
+
+00:25:37.760 --> 00:25:39.679
+find with security testing whether your
+
+00:25:39.679 --> 00:25:41.679
+program is secure or not. Whether it
+
+00:25:41.679 --> 00:25:45.360
+respects privacy or not. Okay. So those
+
+00:25:45.360 --> 00:25:48.400
+are a variation of different tests for
+
+00:25:48.400 --> 00:25:50.960
+different different scenarios but they
+
+00:25:50.960 --> 00:25:55.120
+are not a different kind of test than a
+
+00:25:55.120 --> 00:25:56.960
+unit or integration or end to end test.
+
+00:25:56.960 --> 00:25:59.520
+They are just different variations. So
+
+00:25:59.520 --> 00:26:01.760
+technically a regression test can be a
+
+00:26:01.760 --> 00:26:05.279
+unit test and similarly uh a security
+
+00:26:05.279 --> 00:26:07.600
+test which checks whether you are
+
+00:26:07.600 --> 00:26:09.520
+breaching any kind of privacy or not
+
+00:26:09.520 --> 00:26:12.080
+that can be an end toend test also.
+
+00:26:12.080 --> 00:26:14.240
+Similarly uh functional testing and
+
+00:26:14.240 --> 00:26:17.919
+integration testing they sound or seem
+
+00:26:17.919 --> 00:26:20.000
+similar because functional testing is
+
+00:26:20.000 --> 00:26:22.400
+just a variation of integration testing.
+
+00:26:22.400 --> 00:26:24.159
+So all these different kinds of testing
+
+00:26:24.159 --> 00:26:27.760
+that we uh have a list for they are just
+
+00:26:27.760 --> 00:26:30.799
+all variations of these three different
+
+00:26:30.799 --> 00:26:32.960
+kinds of test unit integration and end
+
+00:26:32.960 --> 00:26:35.600
+to end which we have already scoped to
+
+00:26:35.600 --> 00:26:37.679
+our mental model which is about the
+
+00:26:37.679 --> 00:26:40.799
+scope either it is in process or in
+
+00:26:40.799 --> 00:26:43.600
+machine or it touches internet or not
+
+00:26:43.600 --> 00:26:45.440
+okay that's pretty much all the
+
+00:26:45.440 --> 00:26:48.240
+terminologies that you need to know to
+
+00:26:48.240 --> 00:26:51.200
+move ahead okay I just wanted to cover
+
+00:26:51.200 --> 00:26:53.279
+these terminologies ies because this is
+
+00:26:53.279 --> 00:26:55.279
+what most people still use in the
+
+00:26:55.279 --> 00:26:58.480
+industry and you need to know what those
+
+00:26:58.480 --> 00:27:01.039
+things mean but personally I don't
+
+00:27:01.039 --> 00:27:03.120
+really think in terms of unit
+
+00:27:03.120 --> 00:27:05.919
+integration or end to end in my mental
+
+00:27:05.919 --> 00:27:08.640
+model it is only about the things that
+
+00:27:08.640 --> 00:27:11.200
+the tests are touching the things that
+
+00:27:11.200 --> 00:27:13.760
+they are uh interacting with okay the
+
+00:27:13.760 --> 00:27:16.960
+mental model is the scope okay and that
+
+00:27:16.960 --> 00:27:19.840
+is how we are going to uh approach
+
+00:27:19.840 --> 00:27:22.240
+everything for the rest of the you. Now,
+
+00:27:22.240 --> 00:27:25.200
+we'll see why most people don't write
+
+00:27:25.200 --> 00:27:27.840
+tests in the first place. Look at the
+
+00:27:27.840 --> 00:27:30.880
+task board. When somebody moves a task,
+
+00:27:30.880 --> 00:27:34.480
+the handler asks the board to apply that
+
+00:27:34.480 --> 00:27:37.919
+change and then it publishes an event on
+
+00:27:37.919 --> 00:27:40.240
+the event bus. So, every other connected
+
+00:27:40.240 --> 00:27:43.679
+browser finds out about that particular
+
+00:27:43.679 --> 00:27:46.240
+task moving. We covered this in the uh
+
+00:27:46.240 --> 00:27:47.919
+previous video in the realtime systems
+
+00:27:47.919 --> 00:27:50.880
+how events propagate from the client to
+
+00:27:50.880 --> 00:27:52.960
+the server through the event bus to all
+
+00:27:52.960 --> 00:27:56.399
+the other clients. So in a real back end
+
+00:27:56.399 --> 00:27:59.200
+that particular handler it also has to
+
+00:27:59.200 --> 00:28:02.799
+write to the database posgress and then
+
+00:28:02.799 --> 00:28:06.080
+it might also have to call a payment
+
+00:28:06.080 --> 00:28:09.039
+provider um to check their credits or
+
+00:28:09.039 --> 00:28:11.600
+something like that and then it might
+
+00:28:11.600 --> 00:28:13.679
+also have to send an email which is
+
+00:28:13.679 --> 00:28:16.240
+again an external service. So now the
+
+00:28:16.240 --> 00:28:18.320
+question is how do you test a
+
+00:28:18.320 --> 00:28:21.440
+functionality of a particular workflow
+
+00:28:21.440 --> 00:28:24.080
+when you have to interact with your
+
+00:28:24.080 --> 00:28:25.679
+database interact with your payment
+
+00:28:25.679 --> 00:28:29.760
+provider and uh send a actual email to
+
+00:28:29.760 --> 00:28:32.960
+your users and all these external things
+
+00:28:32.960 --> 00:28:35.360
+that you need to do all these external
+
+00:28:35.360 --> 00:28:37.600
+connections that you have to establish.
+
+00:28:37.600 --> 00:28:40.240
+How do you test that? And the answer to
+
+00:28:40.240 --> 00:28:43.360
+that is you give that particular
+
+00:28:43.360 --> 00:28:48.320
+function something which looks and acts
+
+00:28:48.320 --> 00:28:51.919
+like the external service would. And
+
+00:28:51.919 --> 00:28:55.440
+that mock that standin that is what we
+
+00:28:55.440 --> 00:28:58.960
+call as a test double. And the name test
+
+00:28:58.960 --> 00:29:02.320
+double it comes from movies and films
+
+00:29:02.320 --> 00:29:04.559
+because they use stunt doubles in
+
+00:29:04.559 --> 00:29:07.440
+movies. So that the the stunt man the
+
+00:29:07.440 --> 00:29:10.960
+stun double they can perform risky
+
+00:29:10.960 --> 00:29:13.520
+action stunts in place of the actual
+
+00:29:13.520 --> 00:29:16.640
+actor but when we watch the movie for us
+
+00:29:16.640 --> 00:29:18.240
+it looks like the actor is performing
+
+00:29:18.240 --> 00:29:21.039
+the stunts. Now the test double is a is
+
+00:29:21.039 --> 00:29:24.159
+a name of the category. There are five
+
+00:29:24.159 --> 00:29:27.840
+different types here for the test double
+
+00:29:27.840 --> 00:29:30.000
+and they do different kinds of things.
+
+00:29:30.000 --> 00:29:32.880
+Five different things and pretty much
+
+00:29:32.880 --> 00:29:35.679
+all of us call all those five different
+
+00:29:35.679 --> 00:29:37.760
+things a mock because that's the most
+
+00:29:37.760 --> 00:29:41.360
+intuitive word for everything related to
+
+00:29:41.360 --> 00:29:44.080
+testables. The first one is called a
+
+00:29:44.080 --> 00:29:47.520
+dummy. What is a dummy? A dummy is a
+
+00:29:47.520 --> 00:29:51.120
+value that you pass into a function
+
+00:29:51.120 --> 00:29:53.919
+because the function's signature asks
+
+00:29:53.919 --> 00:29:57.520
+for it but it is never actually used.
+
+00:29:57.520 --> 00:30:00.080
+For example, let's say your your
+
+00:30:00.080 --> 00:30:01.919
+constructor for your service in your
+
+00:30:01.919 --> 00:30:05.200
+back end. It needs a logger which comes
+
+00:30:05.200 --> 00:30:07.279
+from your main file from your main
+
+00:30:07.279 --> 00:30:10.480
+function or somewhere. But in this case
+
+00:30:10.480 --> 00:30:12.399
+while testing you do not really need
+
+00:30:12.399 --> 00:30:14.080
+logging. We do not really care about
+
+00:30:14.080 --> 00:30:18.320
+logging. So what you do you just hand a
+
+00:30:18.320 --> 00:30:20.480
+dummy function or a function which does
+
+00:30:20.480 --> 00:30:22.799
+nothing just returns or prints or
+
+00:30:22.799 --> 00:30:24.240
+something that like that it does not
+
+00:30:24.240 --> 00:30:26.320
+really have all the logging related
+
+00:30:26.320 --> 00:30:28.559
+features and you just pass it in the
+
+00:30:28.559 --> 00:30:30.159
+constructor and you say that okay this
+
+00:30:30.159 --> 00:30:32.399
+is your logger now let's move on to the
+
+00:30:32.399 --> 00:30:34.480
+next thing that is what we mean as a
+
+00:30:34.480 --> 00:30:37.760
+dummy the second one is called a stub
+
+00:30:37.760 --> 00:30:40.399
+what does a stub do basically gives you
+
+00:30:40.399 --> 00:30:42.559
+the same response does not matter how
+
+00:30:42.559 --> 00:30:44.880
+many times you ask and what you task.
+
+00:30:44.880 --> 00:30:46.640
+For example, let's say you asked for
+
+00:30:46.640 --> 00:30:49.279
+user ID 7 and it gives you back an
+
+00:30:49.279 --> 00:30:52.320
+object which has the users details which
+
+00:30:52.320 --> 00:30:55.840
+resembles whatever uh your database has
+
+00:30:55.840 --> 00:30:58.080
+stored similar kinds of fields, right?
+
+00:30:58.080 --> 00:31:01.039
+And we use stubs so that if we have a
+
+00:31:01.039 --> 00:31:03.279
+dependency then it passes instead of
+
+00:31:03.279 --> 00:31:06.640
+blocking on getting an actual user.
+
+00:31:06.640 --> 00:31:09.679
+Okay, the stub basically means getting a
+
+00:31:09.679 --> 00:31:12.000
+pre-written answer every time. does not
+
+00:31:12.000 --> 00:31:13.679
+matter how many times you ask and what
+
+00:31:13.679 --> 00:31:17.279
+we ask. The third is called a spy which
+
+00:31:17.279 --> 00:31:20.240
+is the same as a stub. It also answers
+
+00:31:20.240 --> 00:31:23.440
+the same thing every time. But on top of
+
+00:31:23.440 --> 00:31:25.760
+that, it also records what all changes
+
+00:31:25.760 --> 00:31:28.559
+that you made to it. So let's say you
+
+00:31:28.559 --> 00:31:30.960
+ask for user ID 7, it gives you user ID
+
+00:31:30.960 --> 00:31:34.240
+7. But if you say change the user's name
+
+00:31:34.240 --> 00:31:37.120
+from X to Y, then it will also record
+
+00:31:37.120 --> 00:31:39.120
+that you tried to change the name from X
+
+00:31:39.120 --> 00:31:42.480
+to Y. Fourth is called a mock. A mock
+
+00:31:42.480 --> 00:31:45.279
+usually has some conditions pre-written
+
+00:31:45.279 --> 00:31:49.120
+for it. It has a few expectations set
+
+00:31:49.120 --> 00:31:52.240
+beforehand. For example, if you have
+
+00:31:52.240 --> 00:31:54.559
+already configured beforehand for the
+
+00:31:54.559 --> 00:31:57.919
+mock that a particular save it should be
+
+00:31:57.919 --> 00:32:01.600
+called exactly once with this argument
+
+00:32:01.600 --> 00:32:04.320
+and during the testing if that does not
+
+00:32:04.320 --> 00:32:07.120
+happen then it complains or it fails or
+
+00:32:07.120 --> 00:32:09.919
+it errors. That's what we mean by mock.
+
+00:32:09.919 --> 00:32:13.679
+And the fifth one is a fake. A fake is
+
+00:32:13.679 --> 00:32:17.120
+um basically an implementation which is
+
+00:32:17.120 --> 00:32:19.440
+not suited for production. It only
+
+00:32:19.440 --> 00:32:24.480
+exists for testing and it it matches the
+
+00:32:24.480 --> 00:32:26.799
+behavior. It matches the inputs and
+
+00:32:26.799 --> 00:32:29.200
+outputs of the actual thing the actual
+
+00:32:29.200 --> 00:32:31.519
+implementation. For example, let's say
+
+00:32:31.519 --> 00:32:35.760
+you are trying to test your service and
+
+00:32:35.760 --> 00:32:39.039
+in particular a method in the service
+
+00:32:39.039 --> 00:32:43.120
+which creates a user. So in that place
+
+00:32:43.120 --> 00:32:44.720
+if you're testing something which
+
+00:32:44.720 --> 00:32:46.399
+depends on this service method what you
+
+00:32:46.399 --> 00:32:48.559
+do you pass a fake for that service
+
+00:32:48.559 --> 00:32:51.120
+method which instead of saving the user
+
+00:32:51.120 --> 00:32:53.120
+in your actual postgrid database what it
+
+00:32:53.120 --> 00:32:57.519
+will do it will create a map or a set or
+
+00:32:57.519 --> 00:33:00.640
+whatever data storage in memory in the
+
+00:33:00.640 --> 00:33:03.440
+program and it will save the user there.
+
+00:33:03.440 --> 00:33:05.840
+So from the perspective of the function
+
+00:33:05.840 --> 00:33:07.840
+that is actually calling the fake the
+
+00:33:07.840 --> 00:33:11.279
+user still got saved it can still ask
+
+00:33:11.279 --> 00:33:13.919
+for the user back but that is not the
+
+00:33:13.919 --> 00:33:15.840
+actual database it was something else a
+
+00:33:15.840 --> 00:33:17.600
+test implementation a dummy
+
+00:33:17.600 --> 00:33:20.720
+implementation. So let's take one test
+
+00:33:20.720 --> 00:33:23.279
+of the move handler and there are two
+
+00:33:23.279 --> 00:33:25.679
+ways to write the check at the end. The
+
+00:33:25.679 --> 00:33:28.320
+first way is to ask the board what state
+
+00:33:28.320 --> 00:33:31.519
+it is right now which is like asking is
+
+00:33:31.519 --> 00:33:36.159
+the task already in the done column or
+
+00:33:36.159 --> 00:33:39.600
+did the sequence number go up by one. So
+
+00:33:39.600 --> 00:33:42.080
+that is called state verification. The
+
+00:33:42.080 --> 00:33:44.960
+second way to do the check is ask the
+
+00:33:44.960 --> 00:33:48.399
+double what exactly did it see? Was the
+
+00:33:48.399 --> 00:33:50.880
+publish function called once with an
+
+00:33:50.880 --> 00:33:54.559
+event whose type is task. That is called
+
+00:33:54.559 --> 00:33:57.039
+interaction verification and also
+
+00:33:57.039 --> 00:33:58.240
+sometimes called as behavior
+
+00:33:58.240 --> 00:34:01.840
+verification. Now here now if the code
+
+00:34:01.840 --> 00:34:04.799
+changes but the behavior does not. For
+
+00:34:04.799 --> 00:34:06.880
+example, if somebody decides that the
+
+00:34:06.880 --> 00:34:08.960
+handler should publish one combined
+
+00:34:08.960 --> 00:34:11.440
+event instead of two from the outside
+
+00:34:11.440 --> 00:34:14.000
+nothing really changed. Every browser
+
+00:34:14.000 --> 00:34:16.720
+still sees the same board. If we look at
+
+00:34:16.720 --> 00:34:18.879
+the state verification that does not
+
+00:34:18.879 --> 00:34:21.119
+really notice this change because the
+
+00:34:21.119 --> 00:34:23.359
+state the end state is still the same
+
+00:34:23.359 --> 00:34:25.679
+but here the interaction test the
+
+00:34:25.679 --> 00:34:28.720
+behavior verification that fails you.
+
+00:34:28.720 --> 00:34:31.599
+Why? Because the number of calls changed
+
+00:34:31.599 --> 00:34:34.480
+instead of two events instead of two
+
+00:34:34.480 --> 00:34:38.720
+event publish now it is one and then and
+
+00:34:38.720 --> 00:34:41.359
+that is why it starts failing. And this
+
+00:34:41.359 --> 00:34:43.679
+kind of thing has and this also has a
+
+00:34:43.679 --> 00:34:46.079
+name which is called as change detector
+
+00:34:46.079 --> 00:34:49.520
+test. So instead of testing the final
+
+00:34:49.520 --> 00:34:52.240
+state or the result it checks the actual
+
+00:34:52.240 --> 00:34:55.119
+behavior of the program the step-by-step
+
+00:34:55.119 --> 00:34:57.839
+behavior not the end state of what it
+
+00:34:57.839 --> 00:35:01.200
+achieved and Google has a very
+
+00:35:01.200 --> 00:35:03.839
+interesting write up on this which you
+
+00:35:03.839 --> 00:35:06.320
+can take a look. So this is the thumb
+
+00:35:06.320 --> 00:35:09.359
+rule for this section. only assert only
+
+00:35:09.359 --> 00:35:13.359
+check what the system is right now not
+
+00:35:13.359 --> 00:35:17.200
+how it went there or how it was achieved
+
+00:35:17.200 --> 00:35:19.280
+only do interaction verification or
+
+00:35:19.280 --> 00:35:21.680
+change detection when that is absolutely
+
+00:35:21.680 --> 00:35:23.440
+necessary which most of the times it is
+
+00:35:23.440 --> 00:35:27.680
+not some of the use cases that you can
+
+00:35:27.680 --> 00:35:30.320
+um have for an actual use for
+
+00:35:30.320 --> 00:35:31.920
+interaction testing is let's say you are
+
+00:35:31.920 --> 00:35:34.400
+sending emails to your users and you
+
+00:35:34.400 --> 00:35:36.400
+want to make sure that the email went
+
+00:35:36.400 --> 00:35:37.839
+exactly once
+
+00:35:37.839 --> 00:35:40.160
+So there interaction testing can be very
+
+00:35:40.160 --> 00:35:43.440
+useful but in most cases you should
+
+00:35:43.440 --> 00:35:45.280
+depend on the state instead of the
+
+00:35:45.280 --> 00:35:47.599
+behavior or interaction. That is one
+
+00:35:47.599 --> 00:35:50.000
+mistake. The second mistake is let's say
+
+00:35:50.000 --> 00:35:52.720
+your service calls a payment provider
+
+00:35:52.720 --> 00:35:55.280
+and for obvious reasons you do not want
+
+00:35:55.280 --> 00:35:58.000
+to charge a real card when you're trying
+
+00:35:58.000 --> 00:36:00.720
+to test multiple times in a day. So what
+
+00:36:00.720 --> 00:36:04.000
+you do you write a mock for their client
+
+00:36:04.000 --> 00:36:07.440
+and you write it in a way that when
+
+00:36:07.440 --> 00:36:09.839
+charge method is called with these
+
+00:36:09.839 --> 00:36:12.320
+arguments it returns a success object
+
+00:36:12.320 --> 00:36:14.720
+with these fields something like data
+
+00:36:14.720 --> 00:36:17.760
+success message new balance. After that
+
+00:36:17.760 --> 00:36:21.520
+your test passes and you deploy but the
+
+00:36:21.520 --> 00:36:23.359
+whole thing fails in your production.
+
+00:36:23.359 --> 00:36:26.240
+Why? Because everything that came out of
+
+00:36:26.240 --> 00:36:29.040
+the test was what you already wrote,
+
+00:36:29.040 --> 00:36:31.280
+what you had already configured.
+
+00:36:31.280 --> 00:36:33.760
+Everything the the structure of the
+
+00:36:33.760 --> 00:36:36.320
+success object, the field names, what
+
+00:36:36.320 --> 00:36:39.359
+happens on a duplicate charge, which
+
+00:36:39.359 --> 00:36:42.160
+errors they return and in which format,
+
+00:36:42.160 --> 00:36:45.599
+all of them were configured by you. So
+
+00:36:45.599 --> 00:36:47.760
+the rule to prevent that kind of mistake
+
+00:36:47.760 --> 00:36:51.599
+is do not mock what you do not own. So
+
+00:36:51.599 --> 00:36:54.160
+what you should do instead two things.
+
+00:36:54.160 --> 00:36:57.280
+First you wrap the whole third party in
+
+00:36:57.280 --> 00:37:00.160
+a small interface in a small wrapper
+
+00:37:00.160 --> 00:37:02.320
+function or wrapper structure whatever
+
+00:37:02.320 --> 00:37:04.960
+it is in your programming language which
+
+00:37:04.960 --> 00:37:07.760
+has your own applications structures
+
+00:37:07.760 --> 00:37:10.320
+your own success objects failure object
+
+00:37:10.320 --> 00:37:12.800
+error messages everything of your own.
+
+00:37:12.800 --> 00:37:15.040
+And then you use that wrapper in your
+
+00:37:15.040 --> 00:37:17.359
+main workflow in your production and
+
+00:37:17.359 --> 00:37:20.000
+also during testing. And now that you
+
+00:37:20.000 --> 00:37:22.480
+own the interface, you are allowed to
+
+00:37:22.480 --> 00:37:24.320
+test it. That is the first thing you
+
+00:37:24.320 --> 00:37:26.800
+should do. Second thing is since you
+
+00:37:26.800 --> 00:37:30.240
+cannot really uh test the whole charging
+
+00:37:30.240 --> 00:37:32.480
+workflow which you can test once
+
+00:37:32.480 --> 00:37:35.200
+manually but after that testing it every
+
+00:37:35.200 --> 00:37:37.680
+time is not feasible. So what you do
+
+00:37:37.680 --> 00:37:39.440
+most of these payment providers they
+
+00:37:39.440 --> 00:37:43.040
+have their sandbox APIs right. So you
+
+00:37:43.040 --> 00:37:46.720
+write a few small tests and what are
+
+00:37:46.720 --> 00:37:49.119
+those tests for? They are to test your
+
+00:37:49.119 --> 00:37:52.240
+interface whether the request structure,
+
+00:37:52.240 --> 00:37:54.640
+the response structure, the success
+
+00:37:54.640 --> 00:37:56.079
+structure, the failure structure,
+
+00:37:56.079 --> 00:37:58.320
+everything that you're taking that
+
+00:37:58.320 --> 00:38:00.800
+you're wrapping with your own interface
+
+00:38:00.800 --> 00:38:03.760
+that matches with the actual product or
+
+00:38:03.760 --> 00:38:05.839
+not, the actual platform or not. And
+
+00:38:05.839 --> 00:38:08.160
+those tests can be very fast. They do
+
+00:38:08.160 --> 00:38:10.960
+not uh deal with any kind of payment
+
+00:38:10.960 --> 00:38:13.280
+data or anything. So that is something
+
+00:38:13.280 --> 00:38:15.440
+that is more practical and feasible.
+
+00:38:15.440 --> 00:38:18.079
+Okay. Now let's look at the handler. The
+
+00:38:18.079 --> 00:38:19.839
+reason it was hard to test in the first
+
+00:38:19.839 --> 00:38:23.440
+place was that it reached out and it
+
+00:38:23.440 --> 00:38:25.839
+made its own dependencies out of thin
+
+00:38:25.839 --> 00:38:28.400
+air. It created the database client
+
+00:38:28.400 --> 00:38:31.200
+itself. It created the redisk client
+
+00:38:31.200 --> 00:38:32.720
+itself, established the connection
+
+00:38:32.720 --> 00:38:36.320
+itself. So when a function creates its
+
+00:38:36.320 --> 00:38:39.359
+own dependencies, it creates the thing
+
+00:38:39.359 --> 00:38:41.920
+that it depends on. As a result, you
+
+00:38:41.920 --> 00:38:44.000
+cannot really replace those external
+
+00:38:44.000 --> 00:38:45.839
+dependencies from outside from your
+
+00:38:45.839 --> 00:38:48.800
+calling function. So what you can do
+
+00:38:48.800 --> 00:38:52.000
+instead of the function itself creating
+
+00:38:52.000 --> 00:38:54.079
+the dependencies you pass those
+
+00:38:54.079 --> 00:38:55.920
+dependencies and how do you pass it
+
+00:38:55.920 --> 00:38:58.880
+through parameters through arguments and
+
+00:38:58.880 --> 00:39:01.839
+that workflow that technique is what we
+
+00:39:01.839 --> 00:39:04.720
+call as dependency injection.
+
+00:39:04.720 --> 00:39:07.200
+And there are a lot of frameworks
+
+00:39:07.200 --> 00:39:09.520
+surrounding dependency injection. But
+
+00:39:09.520 --> 00:39:11.040
+pretty much all of them do the same
+
+00:39:11.040 --> 00:39:14.480
+thing. But as your program grows, as
+
+00:39:14.480 --> 00:39:16.320
+your back end grows, becomes more and
+
+00:39:16.320 --> 00:39:18.960
+more complex, you might need all these
+
+00:39:18.960 --> 00:39:21.520
+frameworks to to make the dependency
+
+00:39:21.520 --> 00:39:23.520
+injection workflow more developer
+
+00:39:23.520 --> 00:39:26.400
+friendly. So this is the mental model
+
+00:39:26.400 --> 00:39:29.200
+that you should have. Always push all
+
+00:39:29.200 --> 00:39:32.480
+your decisions and your calculations,
+
+00:39:32.480 --> 00:39:34.560
+your business logic, all the core part
+
+00:39:34.560 --> 00:39:36.960
+of it into different different
+
+00:39:36.960 --> 00:39:39.520
+functions. All of them should be pure.
+
+00:39:39.520 --> 00:39:41.680
+Pure in the sense they should take
+
+00:39:41.680 --> 00:39:44.079
+values and they should return values.
+
+00:39:44.079 --> 00:39:47.599
+Then keep all the talking to the outside
+
+00:39:47.599 --> 00:39:50.160
+world to the external internet, external
+
+00:39:50.160 --> 00:39:53.520
+APIs and providers, databases, all these
+
+00:39:53.520 --> 00:39:56.079
+things into a very thin layer around
+
+00:39:56.079 --> 00:39:58.880
+them. The middle part is what we call as
+
+00:39:58.880 --> 00:40:01.440
+a functional core. And the layer around
+
+00:40:01.440 --> 00:40:04.720
+it is called a shell, the imperative
+
+00:40:04.720 --> 00:40:07.920
+shell. And once you structure it like
+
+00:40:07.920 --> 00:40:09.920
+this, the core part, the functional code
+
+00:40:09.920 --> 00:40:12.079
+in the middle, that is very easy to
+
+00:40:12.079 --> 00:40:14.960
+test. Why? Because it has nothing to
+
+00:40:14.960 --> 00:40:18.320
+mock. Everything is owned by us. So we
+
+00:40:18.320 --> 00:40:21.359
+can test every part of it. And the thin
+
+00:40:21.359 --> 00:40:24.320
+layer around it that is hard to test.
+
+00:40:24.320 --> 00:40:27.839
+But now since it is a very thin logic
+
+00:40:27.839 --> 00:40:31.119
+layer, there is very little to test in
+
+00:40:31.119 --> 00:40:33.599
+the first place. So in this structure it
+
+00:40:33.599 --> 00:40:36.640
+becomes very easy or you are more likely
+
+00:40:36.640 --> 00:40:39.040
+to write tests if you structure your
+
+00:40:39.040 --> 00:40:41.119
+program your applications this way.
+
+00:40:41.119 --> 00:40:43.200
+Okay. Now that we have learned we can
+
+00:40:43.200 --> 00:40:46.160
+replace actual external dependencies
+
+00:40:46.160 --> 00:40:48.880
+with our own. We need to decide. We need
+
+00:40:48.880 --> 00:40:53.280
+to uh learn when and what can we
+
+00:40:53.280 --> 00:40:56.400
+actually replace with our own fakes with
+
+00:40:56.400 --> 00:40:58.480
+our own implementations instead of using
+
+00:40:58.480 --> 00:41:01.680
+the real one and when the replacing
+
+00:41:01.680 --> 00:41:04.079
+decision is right and when it is wrong.
+
+00:41:04.079 --> 00:41:06.800
+The first one, the most common one is
+
+00:41:06.800 --> 00:41:10.319
+database. And the instinct most people
+
+00:41:10.319 --> 00:41:13.920
+have here is since the database is slow,
+
+00:41:13.920 --> 00:41:16.480
+what we will do, we will wrap the
+
+00:41:16.480 --> 00:41:18.880
+Postgress layer, the database layer with
+
+00:41:18.880 --> 00:41:21.040
+something that executes all the
+
+00:41:21.040 --> 00:41:23.599
+operations inside memory using strrus,
+
+00:41:23.599 --> 00:41:26.880
+using maps or whatever data structure.
+
+00:41:26.880 --> 00:41:29.680
+And our tests will not have any external
+
+00:41:29.680 --> 00:41:32.640
+dependencies nor have any external
+
+00:41:32.640 --> 00:41:34.800
+latency because of the database layer
+
+00:41:34.800 --> 00:41:37.440
+and all of them can be executed in a few
+
+00:41:37.440 --> 00:41:40.960
+seconds. So in programming language like
+
+00:41:40.960 --> 00:41:44.000
+NodeJS people often do in-memory
+
+00:41:44.000 --> 00:41:46.960
+replacements for this. In Go people
+
+00:41:46.960 --> 00:41:49.520
+write some fake repository layers for
+
+00:41:49.520 --> 00:41:53.200
+this. If you do Java or something then
+
+00:41:53.200 --> 00:41:56.400
+you have H2. But there is a problem in
+
+00:41:56.400 --> 00:41:59.680
+that because when you replace that
+
+00:41:59.680 --> 00:42:02.480
+database with something fake, something
+
+00:42:02.480 --> 00:42:04.960
+in memory, what you gain in return is
+
+00:42:04.960 --> 00:42:08.720
+speed, maintainability and utilization.
+
+00:42:08.720 --> 00:42:10.640
+But what are the trade-offs? What you
+
+00:42:10.640 --> 00:42:13.839
+give up in return is fidelity. Because
+
+00:42:13.839 --> 00:42:16.160
+let's think about it, what kind of bugs,
+
+00:42:16.160 --> 00:42:18.880
+what kind of issues that actually live
+
+00:42:18.880 --> 00:42:22.000
+in our data layer? things like a wrong
+
+00:42:22.000 --> 00:42:25.599
+column name or a missing index that
+
+00:42:25.599 --> 00:42:28.560
+makes the query slow or a unique
+
+00:42:28.560 --> 00:42:32.000
+constraint that we forgot to check for
+
+00:42:32.000 --> 00:42:35.359
+or we forgot to add. A transaction that
+
+00:42:35.359 --> 00:42:37.680
+does not really do what it is expected
+
+00:42:37.680 --> 00:42:40.160
+to do. Something like a JSON operator
+
+00:42:40.160 --> 00:42:43.520
+that exists in Postgress but it does not
+
+00:42:43.520 --> 00:42:46.160
+exist in our fake implementation or the
+
+00:42:46.160 --> 00:42:49.359
+vice versa situation. And in every
+
+00:42:49.359 --> 00:42:51.520
+single one of those scenarios, the
+
+00:42:51.520 --> 00:42:54.160
+issues, the bugs actually live in the
+
+00:42:54.160 --> 00:42:55.839
+Postgress layer, in the database layer.
+
+00:42:55.839 --> 00:42:59.119
+They do not live in your logic. And that
+
+00:42:59.119 --> 00:43:00.800
+is the exact layer that you replaced
+
+00:43:00.800 --> 00:43:03.520
+with your in-memory replacement. So what
+
+00:43:03.520 --> 00:43:06.240
+is the solution to this? The answer is
+
+00:43:06.240 --> 00:43:09.680
+to use a real database for your tests
+
+00:43:09.680 --> 00:43:13.200
+and you make it cheap. you make it very
+
+00:43:13.200 --> 00:43:15.599
+developer friendly so that you don't
+
+00:43:15.599 --> 00:43:17.680
+have to reach out for in-memory
+
+00:43:17.680 --> 00:43:19.680
+replacements and there are two
+
+00:43:19.680 --> 00:43:23.359
+techniques to do that. First one is a
+
+00:43:23.359 --> 00:43:26.160
+transaction per test. So what you do is
+
+00:43:26.160 --> 00:43:28.319
+at the start of the test you open a
+
+00:43:28.319 --> 00:43:31.280
+transaction you run everything inside it
+
+00:43:31.280 --> 00:43:34.319
+and at the end you roll back instead of
+
+00:43:34.319 --> 00:43:36.720
+doing the committing and now the
+
+00:43:36.720 --> 00:43:39.839
+database is completely untouched and
+
+00:43:39.839 --> 00:43:42.160
+when you start the next test it starts
+
+00:43:42.160 --> 00:43:44.560
+as a clean slate. You never have to
+
+00:43:44.560 --> 00:43:46.880
+worry about corrupting the data and this
+
+00:43:46.880 --> 00:43:49.200
+is also very fast. But the only
+
+00:43:49.200 --> 00:43:51.839
+requirement for this is the code that
+
+00:43:51.839 --> 00:43:54.160
+you are running instead of taking a
+
+00:43:54.160 --> 00:43:56.319
+database handle it should be able to
+
+00:43:56.319 --> 00:43:58.880
+take a transaction handle otherwise this
+
+00:43:58.880 --> 00:44:00.400
+is not going to work. But this is
+
+00:44:00.400 --> 00:44:02.400
+something that we already discussed that
+
+00:44:02.400 --> 00:44:04.480
+in the dependency injection layer that
+
+00:44:04.480 --> 00:44:07.839
+your functions should be able to take
+
+00:44:07.839 --> 00:44:09.680
+the dependencies instead of creating
+
+00:44:09.680 --> 00:44:12.560
+them. Now the second one the second way
+
+00:44:12.560 --> 00:44:15.359
+of testing with real database is using a
+
+00:44:15.359 --> 00:44:17.920
+template database. If you are using
+
+00:44:17.920 --> 00:44:20.400
+something like posgress it lets you
+
+00:44:20.400 --> 00:44:23.359
+create a database as a copy of your
+
+00:44:23.359 --> 00:44:26.560
+existing database. So you run all your
+
+00:44:26.560 --> 00:44:29.599
+migrations on the template and every
+
+00:44:29.599 --> 00:44:32.480
+test creates its own database from the
+
+00:44:32.480 --> 00:44:34.560
+template in a few milliseconds which is
+
+00:44:34.560 --> 00:44:36.880
+extremely fast. you will not really see
+
+00:44:36.880 --> 00:44:39.359
+the latency and because of this the
+
+00:44:39.359 --> 00:44:41.599
+tests can also run in parallel because
+
+00:44:41.599 --> 00:44:45.520
+they each have their own database and to
+
+00:44:45.520 --> 00:44:48.640
+actually use a real posgress instance
+
+00:44:48.640 --> 00:44:51.200
+for your test there is a famous library
+
+00:44:51.200 --> 00:44:54.079
+called test containers and it has the
+
+00:44:54.079 --> 00:44:56.720
+language SDKs in pretty much all the
+
+00:44:56.720 --> 00:44:58.640
+programming languages which makes it
+
+00:44:58.640 --> 00:45:00.800
+extremely easy to do all these
+
+00:45:00.800 --> 00:45:03.040
+operations using posgress database or
+
+00:45:03.040 --> 00:45:04.400
+any other database they have different
+
+00:45:04.400 --> 00:45:06.319
+different database port also. What it
+
+00:45:06.319 --> 00:45:09.040
+does is it starts a real container from
+
+00:45:09.040 --> 00:45:12.720
+uh your test code and it gives you back
+
+00:45:12.720 --> 00:45:14.960
+the address the address of the container
+
+00:45:14.960 --> 00:45:17.280
+where you can reach the actual database.
+
+00:45:17.280 --> 00:45:19.040
+Let's see the demo of how what it
+
+00:45:19.040 --> 00:45:21.680
+actually looks like. If you see the top
+
+00:45:21.680 --> 00:45:24.640
+of that output test containers, it
+
+00:45:24.640 --> 00:45:27.839
+starts a actual Postgress 18 version
+
+00:45:27.839 --> 00:45:31.599
+instance and then it waits until it
+
+00:45:31.599 --> 00:45:34.319
+accepts a connection. And if you look at
+
+00:45:34.319 --> 00:45:37.040
+the two timestamps, the container starts
+
+00:45:37.040 --> 00:45:40.640
+at 58 seconds past the minute and it is
+
+00:45:40.640 --> 00:45:43.760
+ready at 5 seconds past the next one. So
+
+00:45:43.760 --> 00:45:46.800
+in total that is 7 seconds and it
+
+00:45:46.800 --> 00:45:49.440
+happens once for the whole package not
+
+00:45:49.440 --> 00:45:53.200
+once per test. Now if you watch the nine
+
+00:45:53.200 --> 00:45:56.480
+tests under it, each one makes its own
+
+00:45:56.480 --> 00:45:59.200
+database by copying the template and
+
+00:45:59.200 --> 00:46:03.839
+then it runs extremely fast almost a few
+
+00:46:03.839 --> 00:46:05.359
+milliseconds.
+
+00:46:05.359 --> 00:46:08.319
+So the whole package the total time to
+
+00:46:08.319 --> 00:46:10.240
+test the whole package the container
+
+00:46:10.240 --> 00:46:12.640
+latency and all of it is just 10 and a
+
+00:46:12.640 --> 00:46:15.119
+half seconds out of which setting up the
+
+00:46:15.119 --> 00:46:17.440
+real database that costs you around 7
+
+00:46:17.440 --> 00:46:20.480
+seconds for the whole setup and then for
+
+00:46:20.480 --> 00:46:23.280
+the next 3 seconds it runs all the tests
+
+00:46:23.280 --> 00:46:25.839
+which executes the actual testing logic.
+
+00:46:25.839 --> 00:46:28.240
+Okay, that is all about database. Now
+
+00:46:28.240 --> 00:46:31.359
+let's talk about network which is when
+
+00:46:31.359 --> 00:46:34.319
+your application or your code it calls
+
+00:46:34.319 --> 00:46:36.079
+someone else's API it calls some
+
+00:46:36.079 --> 00:46:39.040
+external API and as we learned uh in the
+
+00:46:39.040 --> 00:46:42.400
+past section for this scenario always
+
+00:46:42.400 --> 00:46:45.440
+wrap the external service or the
+
+00:46:45.440 --> 00:46:48.880
+external layer with your own interface
+
+00:46:48.880 --> 00:46:52.400
+your own API your own wrapper and then
+
+00:46:52.400 --> 00:46:54.480
+in your test layer you try to mock that
+
+00:46:54.480 --> 00:46:56.960
+or fake that but there is a second
+
+00:46:56.960 --> 00:46:59.839
+technique here which is useful when you
+
+00:46:59.839 --> 00:47:03.520
+actually want to test the HTTP call. You
+
+00:47:03.520 --> 00:47:06.560
+want to test your own client code. You
+
+00:47:06.560 --> 00:47:09.119
+also want to interact with your headers,
+
+00:47:09.119 --> 00:47:10.640
+right? You want to set them. You want to
+
+00:47:10.640 --> 00:47:12.240
+delete them. All those operations, you
+
+00:47:12.240 --> 00:47:15.440
+want to be the one who calls the server
+
+00:47:15.440 --> 00:47:17.359
+through the HTTP instead of just calling
+
+00:47:17.359 --> 00:47:20.000
+the functions from inside. If you are
+
+00:47:20.000 --> 00:47:22.400
+using Go, it gives you this library
+
+00:47:22.400 --> 00:47:24.400
+called REST. But other languages in
+
+00:47:24.400 --> 00:47:27.359
+NodeJS, Python, they also have their own
+
+00:47:27.359 --> 00:47:29.760
+uh very famous maintained libraries for
+
+00:47:29.760 --> 00:47:31.839
+doing the same thing. What it does, it
+
+00:47:31.839 --> 00:47:34.880
+starts a actual HTTP server on an actual
+
+00:47:34.880 --> 00:47:38.160
+port in your test and then you point
+
+00:47:38.160 --> 00:47:41.280
+your client towards that. So when the
+
+00:47:41.280 --> 00:47:42.880
+request happens, it actually goes
+
+00:47:42.880 --> 00:47:45.520
+through TCP protocol like it does in
+
+00:47:45.520 --> 00:47:48.240
+production. If you're using NodeJS,
+
+00:47:48.240 --> 00:47:51.040
+there is a famous library called MSW. it
+
+00:47:51.040 --> 00:47:53.599
+intercepts at the network layer instead
+
+00:47:53.599 --> 00:47:56.160
+of you having to replace your client.
+
+00:47:56.160 --> 00:47:58.800
+And with this setup, you can test your
+
+00:47:58.800 --> 00:48:01.440
+own handlers from the other side. Now
+
+00:48:01.440 --> 00:48:05.040
+the third thing which is time and this
+
+00:48:05.040 --> 00:48:07.280
+one causes a lot of issues because let's
+
+00:48:07.280 --> 00:48:10.560
+see a scenario. You call some function
+
+00:48:10.560 --> 00:48:13.119
+and something happens in the background
+
+00:48:13.119 --> 00:48:16.480
+and the test needs to wait for it
+
+00:48:16.480 --> 00:48:19.040
+because it is async. So in that scenario
+
+00:48:19.040 --> 00:48:20.800
+what we do we write some kind of sleep
+
+00:48:20.800 --> 00:48:22.800
+function which is available in every
+
+00:48:22.800 --> 00:48:26.160
+programming language and we sleep for
+
+00:48:26.160 --> 00:48:28.800
+let's say 100 milliseconds and then we
+
+00:48:28.800 --> 00:48:30.160
+try to check the result instead of
+
+00:48:30.160 --> 00:48:32.880
+checking instantly. So sometimes it
+
+00:48:32.880 --> 00:48:35.280
+passes on our laptops in our local
+
+00:48:35.280 --> 00:48:38.079
+development environments and it also
+
+00:48:38.079 --> 00:48:41.280
+passes during any kind of review then
+
+00:48:41.280 --> 00:48:43.920
+when you push it to our CI continuous
+
+00:48:43.920 --> 00:48:46.079
+integration environment through GitHub
+
+00:48:46.079 --> 00:48:50.240
+action or something there it fails. Why?
+
+00:48:50.240 --> 00:48:53.520
+because the thing that you're trying to
+
+00:48:53.520 --> 00:48:56.960
+um fake which is waiting a few seconds
+
+00:48:56.960 --> 00:48:59.520
+so that the background process can
+
+00:48:59.520 --> 00:49:02.240
+finish in that machine since there is a
+
+00:49:02.240 --> 00:49:05.200
+lot of load and the machine was busy
+
+00:49:05.200 --> 00:49:07.119
+instead of taking 100 milliseconds it
+
+00:49:07.119 --> 00:49:10.800
+took 110 milliseconds. So here the issue
+
+00:49:10.800 --> 00:49:14.319
+was not because you were wrong in your
+
+00:49:14.319 --> 00:49:17.520
+logic. The problem is about the clock is
+
+00:49:17.520 --> 00:49:20.640
+about the time. And of course the
+
+00:49:20.640 --> 00:49:23.440
+obvious fix and a naive fix is just
+
+00:49:23.440 --> 00:49:26.000
+increasing the time. But that does not
+
+00:49:26.000 --> 00:49:29.119
+really fix it permanently. If the server
+
+00:49:29.119 --> 00:49:32.319
+is busier in some other day then you'll
+
+00:49:32.319 --> 00:49:34.480
+again have to increase the time and then
+
+00:49:34.480 --> 00:49:36.800
+your tests are again slower. So that is
+
+00:49:36.800 --> 00:49:39.119
+not the right fix. There are two
+
+00:49:39.119 --> 00:49:41.680
+different solutions for this. The first
+
+00:49:41.680 --> 00:49:45.760
+one is to stop waiting for a duration
+
+00:49:45.760 --> 00:49:48.640
+and instead wait for a condition which
+
+00:49:48.640 --> 00:49:51.599
+means instead of waiting a abstract
+
+00:49:51.599 --> 00:49:53.839
+amount of time you wait for some kind of
+
+00:49:53.839 --> 00:49:57.440
+signal. So if you're using go you wait
+
+00:49:57.440 --> 00:50:00.160
+for an event that comes from a channel.
+
+00:50:00.160 --> 00:50:02.960
+If you are using NodeJS then you wait
+
+00:50:02.960 --> 00:50:06.079
+for a particular call back. So now you
+
+00:50:06.079 --> 00:50:09.040
+are not trying to guess the time but you
+
+00:50:09.040 --> 00:50:10.640
+are waiting for the actual completion
+
+00:50:10.640 --> 00:50:13.599
+event. And the second solution is you
+
+00:50:13.599 --> 00:50:15.839
+pass the clock itself. A lot of
+
+00:50:15.839 --> 00:50:18.160
+languages, a lot of libraries offer this
+
+00:50:18.160 --> 00:50:20.160
+uh feature where you can pass an
+
+00:50:20.160 --> 00:50:22.960
+instance of a clock which means instead
+
+00:50:22.960 --> 00:50:25.520
+of checking actual time, it will depend
+
+00:50:25.520 --> 00:50:28.240
+on the past implementation of the clock
+
+00:50:28.240 --> 00:50:31.440
+of the time to check its logic and then
+
+00:50:31.440 --> 00:50:33.440
+you have complete control over the times
+
+00:50:33.440 --> 00:50:36.400
+and the timeouts. One last concept
+
+00:50:36.400 --> 00:50:38.880
+before we move on to the next thing is
+
+00:50:38.880 --> 00:50:41.040
+this whole idea that we discussed where
+
+00:50:41.040 --> 00:50:44.880
+a test which brings its own surrounding
+
+00:50:44.880 --> 00:50:48.319
+its own environment with it and that
+
+00:50:48.319 --> 00:50:50.880
+does not depend on a database that
+
+00:50:50.880 --> 00:50:54.880
+somebody set up by hand or a service
+
+00:50:54.880 --> 00:50:57.599
+that has to be running. This environment
+
+00:50:57.599 --> 00:50:59.760
+this kind of testing is called as
+
+00:50:59.760 --> 00:51:02.160
+hermitic testing. Hermitic basically
+
+00:51:02.160 --> 00:51:06.319
+means sealed, freeze, sealed or frozen.
+
+00:51:06.319 --> 00:51:09.680
+Everything that a test needs, it starts
+
+00:51:09.680 --> 00:51:12.480
+and once it is done, it stops everything
+
+00:51:12.480 --> 00:51:15.599
+that it has started. And you need that
+
+00:51:15.599 --> 00:51:18.079
+property if you want to run your tests
+
+00:51:18.079 --> 00:51:20.880
+in any machine, whether it is your local
+
+00:51:20.880 --> 00:51:24.559
+or an SSH server or your GitHub actions
+
+00:51:24.559 --> 00:51:28.160
+environment anywhere. And this library
+
+00:51:28.160 --> 00:51:31.200
+that we saw test containers it is a way
+
+00:51:31.200 --> 00:51:34.800
+of being hermetic about a database and
+
+00:51:34.800 --> 00:51:37.359
+the injected clock technique that we saw
+
+00:51:37.359 --> 00:51:40.240
+that is being hermetic about time. So
+
+00:51:40.240 --> 00:51:42.720
+that is another technical terminology
+
+00:51:42.720 --> 00:51:44.480
+that you'll hear when talking about
+
+00:51:44.480 --> 00:51:47.760
+testing. Okay. Now that we can write a
+
+00:51:47.760 --> 00:51:50.400
+test that survives any kind of
+
+00:51:50.400 --> 00:51:52.960
+refactoring that your team might do.
+
+00:51:52.960 --> 00:51:56.480
+Let's talk about a practice which is I
+
+00:51:56.480 --> 00:51:58.880
+have already mentioned called testdriven
+
+00:51:58.880 --> 00:52:03.119
+development also known as TDD which is a
+
+00:52:03.119 --> 00:52:06.160
+practice of writing the test writing the
+
+00:52:06.160 --> 00:52:10.240
+specification before the code itself. It
+
+00:52:10.240 --> 00:52:12.480
+is a way of working it is a workflow
+
+00:52:12.480 --> 00:52:16.400
+instead of a kind of test because it
+
+00:52:16.400 --> 00:52:19.200
+does not really do any special kind of
+
+00:52:19.200 --> 00:52:22.240
+its own tests. It still has the typical
+
+00:52:22.240 --> 00:52:24.480
+unit test, integration test and E2E
+
+00:52:24.480 --> 00:52:26.480
+tests. It's just the workflow. It's just
+
+00:52:26.480 --> 00:52:28.720
+the way of working. The only difference
+
+00:52:28.720 --> 00:52:31.920
+is when you are writing them typically
+
+00:52:31.920 --> 00:52:34.800
+instead of writing after our programming
+
+00:52:34.800 --> 00:52:36.720
+logic, after our application or back end
+
+00:52:36.720 --> 00:52:39.920
+logic, you write them beforehand. So the
+
+00:52:39.920 --> 00:52:43.760
+whole loop of test event development has
+
+00:52:43.760 --> 00:52:47.680
+three stages or three colors. Red is you
+
+00:52:47.680 --> 00:52:50.800
+write a test for something that does not
+
+00:52:50.800 --> 00:52:54.319
+exist yet and you run it and it should
+
+00:52:54.319 --> 00:52:56.880
+fail. Okay, that is the first step. Then
+
+00:52:56.880 --> 00:53:00.000
+is green. You write the smallest amount
+
+00:53:00.000 --> 00:53:03.680
+of code that makes it pass. And here you
+
+00:53:03.680 --> 00:53:06.559
+are expected or you are allowed to write
+
+00:53:06.559 --> 00:53:10.160
+bad code or a code that does not adhere
+
+00:53:10.160 --> 00:53:12.720
+to every single best practice. But the
+
+00:53:12.720 --> 00:53:15.680
+only purpose is it should pass the test.
+
+00:53:15.680 --> 00:53:19.280
+And then in the last stage is refactor.
+
+00:53:19.280 --> 00:53:21.119
+Now that the test is passing, the test
+
+00:53:21.119 --> 00:53:23.280
+is green. You do a little bit of clean
+
+00:53:23.280 --> 00:53:26.160
+up, a little bit of restructuring. And
+
+00:53:26.160 --> 00:53:28.559
+after that you run the test again. If it
+
+00:53:28.559 --> 00:53:31.520
+is still passing, then you have your
+
+00:53:31.520 --> 00:53:34.240
+clean code with the functionality
+
+00:53:34.240 --> 00:53:37.760
+already tested. So here the first step
+
+00:53:37.760 --> 00:53:41.520
+this phase is for the design because if
+
+00:53:41.520 --> 00:53:43.200
+you are writing the test beforehand
+
+00:53:43.200 --> 00:53:45.280
+before you write your application logic
+
+00:53:45.280 --> 00:53:48.400
+it forces you to imagine your function
+
+00:53:48.400 --> 00:53:51.280
+to use your function before it exists.
+
+00:53:51.280 --> 00:53:54.319
+So the way you would imagine it as its
+
+00:53:54.319 --> 00:53:57.520
+API how you are going to use it not how
+
+00:53:57.520 --> 00:54:00.880
+it is going to work and doing that you
+
+00:54:00.880 --> 00:54:03.520
+will find out what it should look like
+
+00:54:03.520 --> 00:54:05.359
+from the outside from the calling
+
+00:54:05.359 --> 00:54:07.920
+function instead of what it should look
+
+00:54:07.920 --> 00:54:11.920
+like from implementation side and while
+
+00:54:11.920 --> 00:54:15.760
+doing so you will realize it quickly if
+
+00:54:15.760 --> 00:54:18.480
+the test is becoming hard to write or if
+
+00:54:18.480 --> 00:54:21.760
+the test seems ugly or awkward awkward
+
+00:54:21.760 --> 00:54:24.240
+then you will realize that the interface
+
+00:54:24.240 --> 00:54:25.920
+the API that you're imagining your
+
+00:54:25.920 --> 00:54:28.160
+function will have there is a problem
+
+00:54:28.160 --> 00:54:30.960
+with it there is an issue with it so you
+
+00:54:30.960 --> 00:54:32.960
+find out instantly in a few seconds or a
+
+00:54:32.960 --> 00:54:35.440
+few minutes instead of realizing in the
+
+00:54:35.440 --> 00:54:37.760
+end and then you have to restructure the
+
+00:54:37.760 --> 00:54:39.599
+whole function expose new parameters and
+
+00:54:39.599 --> 00:54:42.160
+all so that is one advantage of writing
+
+00:54:42.160 --> 00:54:44.480
+the test beforehand which you do in the
+
+00:54:44.480 --> 00:54:45.760
+first step in the first stage of
+
+00:54:45.760 --> 00:54:48.400
+testdriven development then the second
+
+00:54:48.400 --> 00:54:50.640
+step which is for the proof
+
+00:54:50.640 --> 00:54:52.640
+Because if you imagine it the other way
+
+00:54:52.640 --> 00:54:55.040
+around, let's say you write some code
+
+00:54:55.040 --> 00:54:57.839
+and then as per the code's workings, you
+
+00:54:57.839 --> 00:54:59.760
+write a test and since you wrote the
+
+00:54:59.760 --> 00:55:01.520
+code yourself, you already know the
+
+00:55:01.520 --> 00:55:04.480
+logic and the thing that you're testing,
+
+00:55:04.480 --> 00:55:06.640
+the logic that you're testing is most
+
+00:55:06.640 --> 00:55:08.559
+probably going to pass on your first
+
+00:55:08.559 --> 00:55:11.040
+attempt. Why? You're the one who wrote
+
+00:55:11.040 --> 00:55:13.599
+the application. You do not really learn
+
+00:55:13.599 --> 00:55:15.920
+anything. There is no way to find out
+
+00:55:15.920 --> 00:55:19.040
+whether the test actually passed because
+
+00:55:19.040 --> 00:55:21.920
+the code is right or it passed because
+
+00:55:21.920 --> 00:55:24.319
+it does not really check what it is
+
+00:55:24.319 --> 00:55:27.040
+supposed to check. So first making it
+
+00:55:27.040 --> 00:55:30.880
+red and then turning it green has a
+
+00:55:30.880 --> 00:55:33.200
+learning experience which comes with
+
+00:55:33.200 --> 00:55:35.040
+testdriven development which does not
+
+00:55:35.040 --> 00:55:37.200
+come when you write the application code
+
+00:55:37.200 --> 00:55:41.040
+first. Kent Beck, he has a whole list of
+
+00:55:41.040 --> 00:55:44.160
+these properties that he expects from a
+
+00:55:44.160 --> 00:55:46.880
+test and this is one of them. The third
+
+00:55:46.880 --> 00:55:50.000
+step that is something that most people
+
+00:55:50.000 --> 00:55:53.119
+skip in testdriven development which is
+
+00:55:53.119 --> 00:55:55.599
+once your test is green you are expected
+
+00:55:55.599 --> 00:55:58.559
+to and you must come back to the code
+
+00:55:58.559 --> 00:56:01.280
+and you have to refactor it because the
+
+00:56:01.280 --> 00:56:03.119
+reason you are allowed to write bad code
+
+00:56:03.119 --> 00:56:05.520
+or not care about best practices in
+
+00:56:05.520 --> 00:56:08.400
+second step so that you can come back to
+
+00:56:08.400 --> 00:56:11.359
+it in step three you cannot skip this
+
+00:56:11.359 --> 00:56:14.559
+part. Okay. Now let's see what actually
+
+00:56:14.559 --> 00:56:16.799
+testdriven development looks like. We
+
+00:56:16.799 --> 00:56:19.599
+have a requirement which is a task
+
+00:56:19.599 --> 00:56:23.200
+cannot go straight from to-do to done.
+
+00:56:23.200 --> 00:56:26.079
+It has to go through doing first or in
+
+00:56:26.079 --> 00:56:28.240
+progress first. Otherwise there is no
+
+00:56:28.240 --> 00:56:30.240
+point in keeping this whole status of
+
+00:56:30.240 --> 00:56:34.000
+doing. And we have no code to enforce
+
+00:56:34.000 --> 00:56:36.559
+this yet. Okay. So let's first start
+
+00:56:36.559 --> 00:56:39.119
+with the test. Take a task that is
+
+00:56:39.119 --> 00:56:42.000
+sitting or that is in to-do. We move it
+
+00:56:42.000 --> 00:56:45.440
+to done and then we expect an error. We
+
+00:56:45.440 --> 00:56:48.559
+run it and it fails. Why does it fail?
+
+00:56:48.559 --> 00:56:50.880
+Because it was expecting an error but
+
+00:56:50.880 --> 00:56:53.520
+instead it got nil. Why? Because the
+
+00:56:53.520 --> 00:56:55.760
+move was successful. We have not really
+
+00:56:55.760 --> 00:56:58.079
+added that condition yet. That is our
+
+00:56:58.079 --> 00:57:01.599
+phase one which is red. Now let's do the
+
+00:57:01.599 --> 00:57:04.000
+second phase which is the smallest
+
+00:57:04.000 --> 00:57:06.240
+amount of change that makes the test
+
+00:57:06.240 --> 00:57:09.119
+pass. For that we add one if statement
+
+00:57:09.119 --> 00:57:11.280
+inside the move and then we run it
+
+00:57:11.280 --> 00:57:14.079
+again. This time it is green. Okay, step
+
+00:57:14.079 --> 00:57:16.799
+one and step two is done. Now comes step
+
+00:57:16.799 --> 00:57:19.599
+three because the if statement that is a
+
+00:57:19.599 --> 00:57:22.640
+business rule and it is sitting in the
+
+00:57:22.640 --> 00:57:25.280
+middle of a method that also locks a
+
+00:57:25.280 --> 00:57:27.520
+mutx. It increases a sequence number and
+
+00:57:27.520 --> 00:57:30.480
+it also trims a history buffer. So what
+
+00:57:30.480 --> 00:57:33.920
+we do? We take it out into a function
+
+00:57:33.920 --> 00:57:36.960
+called can move. And that function takes
+
+00:57:36.960 --> 00:57:39.680
+a column that it is currently in and the
+
+00:57:39.680 --> 00:57:42.000
+column it is going to. Nothing else.
+
+00:57:42.000 --> 00:57:44.640
+That's it. And then we run the whole
+
+00:57:44.640 --> 00:57:47.839
+package again and it is still green. We
+
+00:57:47.839 --> 00:57:50.319
+changed the code. We changed we improved
+
+00:57:50.319 --> 00:57:52.319
+the code by refactoring it after step
+
+00:57:52.319 --> 00:57:55.040
+two. And the test is still passing. That
+
+00:57:55.040 --> 00:57:56.960
+is what completes the whole test-driven
+
+00:57:56.960 --> 00:57:58.799
+development loop. There is a lot of
+
+00:57:58.799 --> 00:58:00.960
+discourse. There's a lot of argument in
+
+00:58:00.960 --> 00:58:03.119
+the ecosystem regarding test-driven
+
+00:58:03.119 --> 00:58:06.799
+development. In 2023, the author of
+
+00:58:06.799 --> 00:58:10.000
+testdriven development, Kent Beck, he
+
+00:58:10.000 --> 00:58:13.200
+wrote this short article about what the
+
+00:58:13.200 --> 00:58:15.920
+loop actually means because of all these
+
+00:58:15.920 --> 00:58:18.480
+arguments. One more resource which
+
+00:58:18.480 --> 00:58:21.040
+changes how you think about um
+
+00:58:21.040 --> 00:58:23.680
+test-driven development is this talk by
+
+00:58:23.680 --> 00:58:26.799
+Ian Cooper which is called TDD. Where
+
+00:58:26.799 --> 00:58:29.760
+did it all go wrong? And his argument
+
+00:58:29.760 --> 00:58:33.760
+here is that people took the word unit
+
+00:58:33.760 --> 00:58:36.720
+which you already mentioned unit test to
+
+00:58:36.720 --> 00:58:40.000
+mean a class and because of that they
+
+00:58:40.000 --> 00:58:42.559
+wrote one test class per production
+
+00:58:42.559 --> 00:58:45.920
+class and they mocked every other thing
+
+00:58:45.920 --> 00:58:48.559
+every other external integration and
+
+00:58:48.559 --> 00:58:50.799
+because of that every single refactor
+
+00:58:50.799 --> 00:58:54.559
+used to break hundreds of tests and that
+
+00:58:54.559 --> 00:58:56.559
+caused a lot of people to give up on
+
+00:58:56.559 --> 00:58:59.440
+testdriven development. So his claim
+
+00:58:59.440 --> 00:59:02.640
+here was that the unit that is not about
+
+00:59:02.640 --> 00:59:05.520
+the class. The unit is the behavior
+
+00:59:05.520 --> 00:59:08.720
+because the thing that you test against
+
+00:59:08.720 --> 00:59:11.599
+is the public interface of a module. And
+
+00:59:11.599 --> 00:59:14.240
+if you do that you can if you want
+
+00:59:14.240 --> 00:59:16.640
+rearrange the whole class, rearrange the
+
+00:59:16.640 --> 00:59:19.440
+whole module without changing the
+
+00:59:19.440 --> 00:59:21.920
+interface and the tests will remain the
+
+00:59:21.920 --> 00:59:24.000
+same. They will still pass. And if you
+
+00:59:24.000 --> 00:59:25.520
+remember the first part of this video
+
+00:59:25.520 --> 00:59:28.960
+where uh we mentioned that always try to
+
+00:59:28.960 --> 00:59:31.119
+test the state of the system instead of
+
+00:59:31.119 --> 00:59:33.520
+the behavior of the system. And this is
+
+00:59:33.520 --> 00:59:35.920
+what he means because testing the class
+
+00:59:35.920 --> 00:59:37.680
+it means you are trying to test the
+
+00:59:37.680 --> 00:59:38.880
+behavior of the module the
+
+00:59:38.880 --> 00:59:40.480
+implementation of the module instead of
+
+00:59:40.480 --> 00:59:44.079
+the state that it produced. In 2014,
+
+00:59:44.079 --> 00:59:48.000
+DHH, the author of the Ruby on Rails
+
+00:59:48.000 --> 00:59:50.720
+framework, who is also very famous these
+
+00:59:50.720 --> 00:59:54.240
+days for the Linux framework, he wrote
+
+00:59:54.240 --> 00:59:57.119
+this very controversial or very famous
+
+00:59:57.119 --> 01:00:00.559
+article called TDD is dead, long live
+
+01:00:00.559 --> 01:00:04.000
+testing. And his argument here was that
+
+01:00:04.000 --> 01:00:08.079
+he is against this test first culture
+
+01:00:08.079 --> 01:00:10.720
+and against this whole idea of designing
+
+01:00:10.720 --> 01:00:13.680
+your systems with mockability in mind
+
+01:00:13.680 --> 01:00:16.160
+and you should directly go for actual
+
+01:00:16.160 --> 01:00:18.480
+testing and all these things which led
+
+01:00:18.480 --> 01:00:21.920
+to a lot of discussions between him Kent
+
+01:00:21.920 --> 01:00:24.400
+Beck who wrote testdriven development
+
+01:00:24.400 --> 01:00:26.400
+and Martin Fowler who's very famous for
+
+01:00:26.400 --> 01:00:29.119
+system designs and all stuff. So if you
+
+01:00:29.119 --> 01:00:31.440
+are curious about the whole ecosystem
+
+01:00:31.440 --> 01:00:33.520
+surrounding test-driven development then
+
+01:00:33.520 --> 01:00:36.160
+you can read up on those pieces. What do
+
+01:00:36.160 --> 01:00:39.599
+we do here? What is our opinion on
+
+01:00:39.599 --> 01:00:41.839
+testdriven development? Now, in my
+
+01:00:41.839 --> 01:00:45.520
+opinion, from the way I work, testdriven
+
+01:00:45.520 --> 01:00:49.599
+development is a very good tool when you
+
+01:00:49.599 --> 01:00:52.640
+know what the answer is, what it should
+
+01:00:52.640 --> 01:00:56.000
+look like, but you have not yet figured
+
+01:00:56.000 --> 01:00:59.440
+out how it should work or how to build
+
+01:00:59.440 --> 01:01:02.480
+it. For example, uh let's say you are
+
+01:01:02.480 --> 01:01:05.119
+working on a parser where it is very
+
+01:01:05.119 --> 01:01:07.839
+easy to figure out what view we want in
+
+01:01:07.839 --> 01:01:10.240
+return. Let's say you are building a
+
+01:01:10.240 --> 01:01:12.799
+JSON parser. You pass it a string and
+
+01:01:12.799 --> 01:01:15.760
+you expect a JSON object, right? Very
+
+01:01:15.760 --> 01:01:17.119
+easy to figure out the inputs and
+
+01:01:17.119 --> 01:01:20.960
+outputs. So in that scenario, you can go
+
+01:01:20.960 --> 01:01:23.119
+with test-driven development because the
+
+01:01:23.119 --> 01:01:25.520
+figuring out your expectation is the
+
+01:01:25.520 --> 01:01:27.760
+easiest part compared to the actual
+
+01:01:27.760 --> 01:01:30.480
+implementation. Similarly,
+
+01:01:30.480 --> 01:01:33.280
+um a pricing rule in your business logic
+
+01:01:33.280 --> 01:01:36.319
+or a state machine, all these things
+
+01:01:36.319 --> 01:01:38.240
+here, test-driven development really
+
+01:01:38.240 --> 01:01:40.799
+works and it keeps you focused on what
+
+01:01:40.799 --> 01:01:44.720
+you actually want out of your logic. But
+
+01:01:44.720 --> 01:01:47.440
+in some scenarios, it is a wrong tool
+
+01:01:47.440 --> 01:01:50.720
+when you do not know what the answer is
+
+01:01:50.720 --> 01:01:52.160
+going to look like yet. You are still
+
+01:01:52.160 --> 01:01:54.559
+figuring out, you are still exploring
+
+01:01:54.559 --> 01:01:58.240
+the ecosystem, the whole space and you
+
+01:01:58.240 --> 01:02:01.359
+are trying multiple approaches to reach
+
+01:02:01.359 --> 01:02:04.799
+a best approach and you are going to
+
+01:02:04.799 --> 01:02:09.200
+depend on what is it that feels right
+
+01:02:09.200 --> 01:02:12.240
+before you decide what to stick with. In
+
+01:02:12.240 --> 01:02:15.280
+those scenarios, which in my opinion is
+
+01:02:15.280 --> 01:02:17.440
+the case in a lot of situations when you
+
+01:02:17.440 --> 01:02:19.359
+are building features for your back end
+
+01:02:19.359 --> 01:02:21.920
+because you have to think about a lot of
+
+01:02:21.920 --> 01:02:24.079
+trade-offs, a lot of approaches, a lot
+
+01:02:24.079 --> 01:02:26.559
+of system design. So testdriven
+
+01:02:26.559 --> 01:02:28.640
+development does not really work in a
+
+01:02:28.640 --> 01:02:31.920
+lot of situations. It has its own uses
+
+01:02:31.920 --> 01:02:34.559
+but not a lot. Let's talk about one more
+
+01:02:34.559 --> 01:02:37.359
+concept called as flaky tests. What is a
+
+01:02:37.359 --> 01:02:39.599
+flaky test that I've already mentioned?
+
+01:02:39.599 --> 01:02:43.200
+Flaky test is a test that passes and
+
+01:02:43.200 --> 01:02:46.480
+fails on the same code which is very
+
+01:02:46.480 --> 01:02:50.160
+unreliable or unexpected without you
+
+01:02:50.160 --> 01:02:53.440
+changing anything any code but every
+
+01:02:53.440 --> 01:02:56.000
+time you run it you get a very different
+
+01:02:56.000 --> 01:03:00.319
+answer and a flaky test is more harmful
+
+01:03:00.319 --> 01:03:03.280
+for you as compared to you not having
+
+01:03:03.280 --> 01:03:05.680
+the test in the first place. Why?
+
+01:03:05.680 --> 01:03:08.319
+Because if a test is missing, if you do
+
+01:03:08.319 --> 01:03:10.720
+not have a test for it, you know that
+
+01:03:10.720 --> 01:03:12.000
+there is a hole. There is something
+
+01:03:12.000 --> 01:03:15.200
+missing here. But if you have a flaky
+
+01:03:15.200 --> 01:03:19.039
+test, that changes how you and your team
+
+01:03:19.039 --> 01:03:22.319
+works because let's say um you deploy
+
+01:03:22.319 --> 01:03:25.520
+your code and it fails. The test fails
+
+01:03:25.520 --> 01:03:28.319
+in your CI continuous integration. So
+
+01:03:28.319 --> 01:03:30.000
+one of your teammates or you say that
+
+01:03:30.000 --> 01:03:32.640
+okay that test is a little flaky just
+
+01:03:32.640 --> 01:03:35.200
+run it again. It should pass. Then as
+
+01:03:35.200 --> 01:03:39.280
+expected it passes and everyone moves on
+
+01:03:39.280 --> 01:03:42.319
+which builds this behavior and because
+
+01:03:42.319 --> 01:03:46.079
+of that when someday an actual test
+
+01:03:46.079 --> 01:03:49.440
+fails which is not flaky but an actual
+
+01:03:49.440 --> 01:03:51.599
+failure in your system and the first
+
+01:03:51.599 --> 01:03:54.319
+thing someone does is they just run it
+
+01:03:54.319 --> 01:03:56.720
+again instead of instantly going for the
+
+01:03:56.720 --> 01:03:59.280
+fix. So where exactly does this
+
+01:03:59.280 --> 01:04:02.079
+flakiness property come from? There is a
+
+01:04:02.079 --> 01:04:06.000
+study from 2014 by this person called
+
+01:04:06.000 --> 01:04:09.359
+Luo and his colleagues. What they did
+
+01:04:09.359 --> 01:04:14.240
+was they took 201 real fixes for flaky
+
+01:04:14.240 --> 01:04:16.400
+tests from different open-source
+
+01:04:16.400 --> 01:04:19.039
+projects and they try to sort them by
+
+01:04:19.039 --> 01:04:21.359
+cause and on the top there are three
+
+01:04:21.359 --> 01:04:25.440
+causes. Async await. Async await is a
+
+01:04:25.440 --> 01:04:27.920
+test that starts something and then it
+
+01:04:27.920 --> 01:04:31.119
+waits for it the wrong way. Then
+
+01:04:31.119 --> 01:04:33.920
+concurrency which means two things
+
+01:04:33.920 --> 01:04:36.240
+inside the test who are trying to race
+
+01:04:36.240 --> 01:04:39.119
+each other. And then there is test order
+
+01:04:39.119 --> 01:04:43.200
+dependency where a test only passes
+
+01:04:43.200 --> 01:04:46.000
+because another test somewhere it ran
+
+01:04:46.000 --> 01:04:50.480
+first and that left a state behind.
+
+01:04:50.480 --> 01:04:53.520
+Those three reasons are the causes for
+
+01:04:53.520 --> 01:04:56.559
+majority of flaky tests. And
+
+01:04:56.559 --> 01:04:59.200
+interestingly we have already dealt with
+
+01:04:59.200 --> 01:05:02.400
+the first two. The async aait is the
+
+01:05:02.400 --> 01:05:05.599
+sleep problem that we saw. And what was
+
+01:05:05.599 --> 01:05:07.760
+the fix for that which was instead of
+
+01:05:07.760 --> 01:05:10.880
+trying to fake a sleep you wait for a
+
+01:05:10.880 --> 01:05:13.920
+signal you wait for a condition not the
+
+01:05:13.920 --> 01:05:16.960
+time itself. Then for concurrency we
+
+01:05:16.960 --> 01:05:20.400
+have u things like sync test. if you are
+
+01:05:20.400 --> 01:05:22.160
+using Go and other libraries and
+
+01:05:22.160 --> 01:05:25.599
+frameworks have their own primitives for
+
+01:05:25.599 --> 01:05:27.680
+synchronous testing. But the third one
+
+01:05:27.680 --> 01:05:30.880
+is new. So let's discuss that. What is
+
+01:05:30.880 --> 01:05:33.680
+test order dependency? It means that
+
+01:05:33.680 --> 01:05:37.359
+test B only passes when it runs after
+
+01:05:37.359 --> 01:05:41.359
+test A. But if it is tried to run alone,
+
+01:05:41.359 --> 01:05:43.760
+stand alone, then it will fail. Why?
+
+01:05:43.760 --> 01:05:46.720
+usually because uh test A created some
+
+01:05:46.720 --> 01:05:49.359
+kind of database row or it set some kind
+
+01:05:49.359 --> 01:05:52.319
+of global value or it created a file
+
+01:05:52.319 --> 01:05:54.880
+that test B depends on all of these
+
+01:05:54.880 --> 01:05:57.280
+scenarios it can be anything. Why is it
+
+01:05:57.280 --> 01:06:00.640
+bad? Because if your test suite depends
+
+01:06:00.640 --> 01:06:03.200
+on a particular order every time your
+
+01:06:03.200 --> 01:06:06.079
+test suite runs in the same order it
+
+01:06:06.079 --> 01:06:08.960
+always passes. But the moment someone
+
+01:06:08.960 --> 01:06:12.400
+adds a new test in the middle or they
+
+01:06:12.400 --> 01:06:14.720
+turn on parallelism to make the test
+
+01:06:14.720 --> 01:06:17.920
+faster then it starts failing. What can
+
+01:06:17.920 --> 01:06:20.480
+you do about it? You have three options.
+
+01:06:20.480 --> 01:06:22.960
+First, you can delete it which is fine
+
+01:06:22.960 --> 01:06:25.760
+because the test was not really helping
+
+01:06:25.760 --> 01:06:28.720
+in a lot of ways and it was creating
+
+01:06:28.720 --> 01:06:32.160
+more issues for the future. And deleting
+
+01:06:32.160 --> 01:06:35.200
+tests is a practice that pays more often
+
+01:06:35.200 --> 01:06:38.000
+than you might realize. Or second option
+
+01:06:38.000 --> 01:06:40.079
+is you can quarantine it which means
+
+01:06:40.079 --> 01:06:43.920
+that moving it out of the blocking suite
+
+01:06:43.920 --> 01:06:46.880
+into a separate one which still runs in
+
+01:06:46.880 --> 01:06:50.400
+the same way but this time you add um
+
+01:06:50.400 --> 01:06:52.640
+the owner's name the developer's name on
+
+01:06:52.640 --> 01:06:56.240
+it and a date with a reason of why this
+
+01:06:56.240 --> 01:06:58.880
+is the way so that uh you can catch it.
+
+01:06:58.880 --> 01:07:01.039
+You can document that this has to be a
+
+01:07:01.039 --> 01:07:04.640
+flaky test for this reason. Okay? Or you
+
+01:07:04.640 --> 01:07:08.079
+can add a retry which is not a good
+
+01:07:08.079 --> 01:07:11.680
+practice in tests. So in my opinion the
+
+01:07:11.680 --> 01:07:14.559
+best solution is to quarantine it with a
+
+01:07:14.559 --> 01:07:17.520
+name and a date and a reason so that the
+
+01:07:17.520 --> 01:07:19.440
+next time some issue happens the test
+
+01:07:19.440 --> 01:07:22.480
+starts failing we know that who wrote
+
+01:07:22.480 --> 01:07:25.359
+that why they wrote it and we can just
+
+01:07:25.359 --> 01:07:27.280
+communicate with them to find the right
+
+01:07:27.280 --> 01:07:30.480
+solution. Okay, now that we have a test
+
+01:07:30.480 --> 01:07:32.880
+suite, how do we measure it? What are
+
+01:07:32.880 --> 01:07:35.920
+the metrics that we look for to find
+
+01:07:35.920 --> 01:07:38.400
+whether the test suite is good enough or
+
+01:07:38.400 --> 01:07:41.039
+not? The first number pretty much all of
+
+01:07:41.039 --> 01:07:43.920
+us reach out for is code coverage. What
+
+01:07:43.920 --> 01:07:47.039
+does it mean? Code coverage is basically
+
+01:07:47.039 --> 01:07:49.520
+the percentage of your code that was
+
+01:07:49.520 --> 01:07:52.960
+executed while your tests were running.
+
+01:07:52.960 --> 01:07:56.079
+So when you ask for the code coverage
+
+01:07:56.079 --> 01:07:59.839
+from your testing tool, the compiler or
+
+01:07:59.839 --> 01:08:02.880
+the tool it rewrites your code before
+
+01:08:02.880 --> 01:08:05.599
+building. So what it does is it breaks
+
+01:08:05.599 --> 01:08:08.400
+each function into basic blocks with no
+
+01:08:08.400 --> 01:08:11.039
+branches in them and it inserts a
+
+01:08:11.039 --> 01:08:13.440
+counter at the top of each block. Then
+
+01:08:13.440 --> 01:08:15.920
+it runs your tests and in the end it
+
+01:08:15.920 --> 01:08:19.120
+reads the counters. So if a block has
+
+01:08:19.120 --> 01:08:22.560
+zero count it means that that function
+
+01:08:22.560 --> 01:08:26.239
+never ran. The problem with coverage as
+
+01:08:26.239 --> 01:08:30.880
+a only metric is it only records whether
+
+01:08:30.880 --> 01:08:34.239
+the function ran or not. It does not
+
+01:08:34.239 --> 01:08:36.880
+record anything about uh whether the
+
+01:08:36.880 --> 01:08:39.120
+function actually did some work or it
+
+01:08:39.120 --> 01:08:42.480
+actually checked something. So a test
+
+01:08:42.480 --> 01:08:45.359
+that calls every single function in your
+
+01:08:45.359 --> 01:08:47.920
+program in your application and it does
+
+01:08:47.920 --> 01:08:49.839
+not really assert anything. It does not
+
+01:08:49.839 --> 01:08:52.640
+really check anything that will anyway
+
+01:08:52.640 --> 01:08:55.120
+give you 100% coverage. And the second
+
+01:08:55.120 --> 01:08:57.920
+thing to know is coverage is not just
+
+01:08:57.920 --> 01:09:00.719
+one number. The most common ones are
+
+01:09:00.719 --> 01:09:03.440
+line coverage which checks whether a
+
+01:09:03.440 --> 01:09:06.239
+particular line ran or not. There is
+
+01:09:06.239 --> 01:09:09.120
+branch coverage which checks whether
+
+01:09:09.120 --> 01:09:13.040
+each direction of each decision or each
+
+01:09:13.040 --> 01:09:15.679
+condition was taken or not. And
+
+01:09:15.679 --> 01:09:18.159
+depending on on what you are checking,
+
+01:09:18.159 --> 01:09:20.799
+they give different answers for the same
+
+01:09:20.799 --> 01:09:23.359
+code. If you take a function with one if
+
+01:09:23.359 --> 01:09:26.960
+statement and no else. If a test goes
+
+01:09:26.960 --> 01:09:29.040
+through with the condition true, it will
+
+01:09:29.040 --> 01:09:30.799
+be able to execute every single line of
+
+01:09:30.799 --> 01:09:33.040
+that function. So the line coverage will
+
+01:09:33.040 --> 01:09:37.359
+say 100%. But if the condition is false
+
+01:09:37.359 --> 01:09:40.400
+then that direction will never be taken.
+
+01:09:40.400 --> 01:09:43.759
+So the branch coverage will tell you 50.
+
+01:09:43.759 --> 01:09:46.799
+So what does the coverage percentage
+
+01:09:46.799 --> 01:09:49.679
+actually mean about the quality of your
+
+01:09:49.679 --> 01:09:52.480
+tests? And the number everyone agrees on
+
+01:09:52.480 --> 01:09:56.400
+is 80%. In 2014,
+
+01:09:56.400 --> 01:09:59.920
+two people called Laura and Reed Holmes,
+
+01:09:59.920 --> 01:10:01.840
+they published a study at the
+
+01:10:01.840 --> 01:10:03.679
+International Conference on Software
+
+01:10:03.679 --> 01:10:06.320
+Engineering. What they did was they took
+
+01:10:06.320 --> 01:10:09.199
+large real world Java programs and they
+
+01:10:09.199 --> 01:10:11.679
+generated thousands of test suites of
+
+01:10:11.679 --> 01:10:13.840
+different different sizes. Then they
+
+01:10:13.840 --> 01:10:17.280
+measured each suit's coverage and they
+
+01:10:17.280 --> 01:10:20.480
+checked how many actual faults each one
+
+01:10:20.480 --> 01:10:22.800
+actually caught. And they use this
+
+01:10:22.800 --> 01:10:25.040
+phrase called controlling for sweet
+
+01:10:25.040 --> 01:10:28.159
+size. If you just try to correlate
+
+01:10:28.159 --> 01:10:31.120
+coverage against the number of bugs
+
+01:10:31.120 --> 01:10:33.440
+found then you will get a very strong
+
+01:10:33.440 --> 01:10:36.719
+relationship. But that is mostly because
+
+01:10:36.719 --> 01:10:40.719
+the bigger test suites they cover more
+
+01:10:40.719 --> 01:10:42.640
+of the code and they will be able to
+
+01:10:42.640 --> 01:10:45.280
+find more. So what they did was they
+
+01:10:45.280 --> 01:10:49.840
+held the size as fixed and then they
+
+01:10:49.840 --> 01:10:51.440
+checked whether the higher coverage
+
+01:10:51.440 --> 01:10:54.640
+suite of two suites of the same size
+
+01:10:54.640 --> 01:10:57.040
+found more bugs or not. And the
+
+01:10:57.040 --> 01:11:00.960
+conclusion here was there is a low to
+
+01:11:00.960 --> 01:11:03.840
+moderate correlation between coverage
+
+01:11:03.840 --> 01:11:07.280
+and effectiveness once the size is
+
+01:11:07.280 --> 01:11:10.560
+controlled and the strength of it. It
+
+01:11:10.560 --> 01:11:14.000
+depends between various systems. So if
+
+01:11:14.000 --> 01:11:17.199
+you are using a fixed coverage value as
+
+01:11:17.199 --> 01:11:19.679
+a quality target for your test suite
+
+01:11:19.679 --> 01:11:22.719
+then that is not going to give you an
+
+01:11:22.719 --> 01:11:25.280
+effective test suite. So what should we
+
+01:11:25.280 --> 01:11:28.640
+do? Should we not respect coverage at
+
+01:11:28.640 --> 01:11:30.960
+all? Three things that we can take from
+
+01:11:30.960 --> 01:11:33.840
+that article. First is the numbers that
+
+01:11:33.840 --> 01:11:38.239
+they published. 60% acceptable, 75
+
+01:11:38.239 --> 01:11:42.320
+commendable and 90 exemplary. And as per
+
+01:11:42.320 --> 01:11:44.800
+the article, there is no ideal number
+
+01:11:44.800 --> 01:11:47.520
+that applies to every single product.
+
+01:11:47.520 --> 01:11:50.480
+Second thing is what is not covered by
+
+01:11:50.480 --> 01:11:53.520
+your test is more meaningful than what
+
+01:11:53.520 --> 01:11:56.159
+is covered. Which means that the report
+
+01:11:56.159 --> 01:11:58.640
+that you will get from your coverage,
+
+01:11:58.640 --> 01:12:01.199
+the true value of that report is in the
+
+01:12:01.199 --> 01:12:05.280
+red lines, not the percentage there. And
+
+01:12:05.280 --> 01:12:07.600
+the third one was the warning that the
+
+01:12:07.600 --> 01:12:11.199
+article gave us which is if you make
+
+01:12:11.199 --> 01:12:13.760
+coverage having 100% coverage as
+
+01:12:13.760 --> 01:12:16.880
+mandatory what most engineers people
+
+01:12:16.880 --> 01:12:19.199
+will do is they will write very low
+
+01:12:19.199 --> 01:12:21.440
+value tests just to hit the coverage
+
+01:12:21.440 --> 01:12:24.159
+number and they will stop improving
+
+01:12:24.159 --> 01:12:25.760
+since they have already reached the
+
+01:12:25.760 --> 01:12:28.640
+coverage number. The article also gives
+
+01:12:28.640 --> 01:12:31.280
+us a direction to something more useful
+
+01:12:31.280 --> 01:12:33.679
+which is mutation testing. What is
+
+01:12:33.679 --> 01:12:36.719
+mutation testing? Mutation testing is a
+
+01:12:36.719 --> 01:12:40.159
+way of testing your tests. So what it
+
+01:12:40.159 --> 01:12:42.480
+does is the tool the mutation testing
+
+01:12:42.480 --> 01:12:45.280
+tool it tries to damage your code on
+
+01:12:45.280 --> 01:12:48.719
+purpose and it checks whether the tests
+
+01:12:48.719 --> 01:12:50.560
+that you have written they notice the
+
+01:12:50.560 --> 01:12:54.080
+damage or not and the share of your
+
+01:12:54.080 --> 01:12:56.960
+damage your tests your test suite is
+
+01:12:56.960 --> 01:13:00.000
+able to catch that is the score. So the
+
+01:13:00.000 --> 01:13:02.080
+tool takes your source code, your
+
+01:13:02.080 --> 01:13:05.360
+application code and it makes a couple
+
+01:13:05.360 --> 01:13:08.320
+of small changes everywhere on purpose.
+
+01:13:08.320 --> 01:13:12.159
+For example, uh if in a condition you
+
+01:13:12.159 --> 01:13:14.560
+have written greater than
+
+01:13:14.560 --> 01:13:17.199
+they will make that into greater than or
+
+01:13:17.199 --> 01:13:20.159
+equal or they will change a plus sign to
+
+01:13:20.159 --> 01:13:23.199
+a minus sign or they will replace a
+
+01:13:23.199 --> 01:13:25.679
+return value with zero. Each of those
+
+01:13:25.679 --> 01:13:27.760
+damaged versions is what we call as a
+
+01:13:27.760 --> 01:13:31.120
+mutant. then it will run your test suite
+
+01:13:31.120 --> 01:13:34.239
+against each one of those mutants. If a
+
+01:13:34.239 --> 01:13:37.920
+test fails, then the mutant is killed
+
+01:13:37.920 --> 01:13:41.120
+and which is good because your tests
+
+01:13:41.120 --> 01:13:44.800
+were able to notice the damage. But if
+
+01:13:44.800 --> 01:13:48.400
+the test still passes, then that mutant
+
+01:13:48.400 --> 01:13:51.199
+is survived. that mutant is kept which
+
+01:13:51.199 --> 01:13:54.640
+means that you have a testing code that
+
+01:13:54.640 --> 01:13:56.800
+is not really doing the checking that it
+
+01:13:56.800 --> 01:14:00.159
+is expected to do and in the end the
+
+01:14:00.159 --> 01:14:02.159
+score that you will get is the
+
+01:14:02.159 --> 01:14:05.920
+percentage of the mutants your tests
+
+01:14:05.920 --> 01:14:08.880
+were able to kill. So this is a module
+
+01:14:08.880 --> 01:14:12.320
+it takes a list and returns one page for
+
+01:14:12.320 --> 01:14:15.199
+it and this is the test someone wrote
+
+01:14:15.199 --> 01:14:18.239
+for it. If you read the assertions, they
+
+01:14:18.239 --> 01:14:20.239
+are like it returns something. It
+
+01:14:20.239 --> 01:14:23.440
+returns an array. It should not throw
+
+01:14:23.440 --> 01:14:26.320
+the length should be greater than zero.
+
+01:14:26.320 --> 01:14:28.719
+And now if you look at the coverage here
+
+01:14:28.719 --> 01:14:31.360
+which is a 100% of the lines because
+
+01:14:31.360 --> 01:14:34.080
+every line of that function runs during
+
+01:14:34.080 --> 01:14:38.080
+the tests. So if we go by just coverage
+
+01:14:38.080 --> 01:14:41.360
+then this job is finished. We are done
+
+01:14:41.360 --> 01:14:44.400
+with our testing. Now if we run this
+
+01:14:44.400 --> 01:14:47.679
+program which is called striker for
+
+01:14:47.679 --> 01:14:50.320
+mutation testing on the same code what
+
+01:14:50.320 --> 01:14:52.960
+it does it makes 19 small changes to the
+
+01:14:52.960 --> 01:14:56.400
+source one at a time and it runs the
+
+01:14:56.400 --> 01:14:58.400
+whole test suite against each one of
+
+01:14:58.400 --> 01:15:01.199
+those mutants and what we get as a score
+
+01:15:01.199 --> 01:15:04.159
+is 52
+
+01:15:04.159 --> 01:15:05.679
+63%.
+
+01:15:05.679 --> 01:15:09.120
+which means that nine out of those 19
+
+01:15:09.120 --> 01:15:12.960
+they were able to survive our tests did
+
+01:15:12.960 --> 01:15:16.239
+not catch those damages. So if you look
+
+01:15:16.239 --> 01:15:18.640
+at the second survivor the second mutant
+
+01:15:18.640 --> 01:15:21.600
+that was able to survive the in the loop
+
+01:15:21.600 --> 01:15:24.960
+it was I less than or equal to offset
+
+01:15:24.960 --> 01:15:27.920
+plus limit. What striker did it changed
+
+01:15:27.920 --> 01:15:32.080
+it to I less than offset plus limit. So
+
+01:15:32.080 --> 01:15:34.719
+now it changes how many items the
+
+01:15:34.719 --> 01:15:37.840
+function returns but even after that
+
+01:15:37.840 --> 01:15:41.440
+every test still was able to pass. So
+
+01:15:41.440 --> 01:15:43.840
+that is the whole value of mutation
+
+01:15:43.840 --> 01:15:46.960
+testing to test our tests. Let's move on
+
+01:15:46.960 --> 01:15:50.400
+from uh measuring our test to measuring
+
+01:15:50.400 --> 01:15:53.520
+our code to code quality. The first
+
+01:15:53.520 --> 01:15:56.239
+metric that we look at here is called
+
+01:15:56.239 --> 01:15:58.960
+cyclometric complexity.
+
+01:15:58.960 --> 01:16:01.199
+And that is a very complex sounding word
+
+01:16:01.199 --> 01:16:04.000
+which just means that cyclometric
+
+01:16:04.000 --> 01:16:06.880
+complexity which means that it is a
+
+01:16:06.880 --> 01:16:09.840
+count of the number of independent parts
+
+01:16:09.840 --> 01:16:12.640
+through a piece of code. And this
+
+01:16:12.640 --> 01:16:15.760
+technique comes from a paper written by
+
+01:16:15.760 --> 01:16:19.199
+someone called Thomas in 1976.
+
+01:16:19.199 --> 01:16:21.920
+And interestingly this is a technique uh
+
+01:16:21.920 --> 01:16:24.560
+to get the count you can actually do the
+
+01:16:24.560 --> 01:16:27.120
+computing by hand. What you do is you
+
+01:16:27.120 --> 01:16:30.000
+draw the function as a graph and every
+
+01:16:30.000 --> 01:16:33.280
+straight run of statements is a node and
+
+01:16:33.280 --> 01:16:36.239
+every jump between them is an edge. So
+
+01:16:36.239 --> 01:16:39.199
+the formula is edges minus nodes plus
+
+01:16:39.199 --> 01:16:41.440
+two. And there is a shortcut to that
+
+01:16:41.440 --> 01:16:44.560
+which is the answer is always 1 plus the
+
+01:16:44.560 --> 01:16:46.800
+number of decisions points. one for the
+
+01:16:46.800 --> 01:16:50.239
+function itself plus one for every if
+
+01:16:50.239 --> 01:16:53.440
+condition, every loop, every case and
+
+01:16:53.440 --> 01:16:58.000
+every and or or in a condition. So if a
+
+01:16:58.000 --> 01:17:01.600
+function has no branches in it, then the
+
+01:17:01.600 --> 01:17:05.120
+count is one. If it has a if condition
+
+01:17:05.120 --> 01:17:08.159
+then the count is two. Now the opinion
+
+01:17:08.159 --> 01:17:10.960
+of most people here is the complexity
+
+01:17:10.960 --> 01:17:14.239
+number for most functions should be 10
+
+01:17:14.239 --> 01:17:16.159
+and this is what the author himself
+
+01:17:16.159 --> 01:17:18.560
+wrote in the original paper about uh
+
+01:17:18.560 --> 01:17:20.480
+that number. As per him this is
+
+01:17:20.480 --> 01:17:24.480
+reasonable but not magical and he found
+
+01:17:24.480 --> 01:17:27.760
+this one case where the limit seemed
+
+01:17:27.760 --> 01:17:31.360
+unreasonable which is a function that is
+
+01:17:31.360 --> 01:17:34.480
+a big switch statement over many
+
+01:17:34.480 --> 01:17:38.000
+independent cases. So if you have a 20
+
+01:17:38.000 --> 01:17:40.159
+case switch statement then the
+
+01:17:40.159 --> 01:17:43.760
+complexity will become 21 right as per
+
+01:17:43.760 --> 01:17:46.159
+the formula which is still very easy to
+
+01:17:46.159 --> 01:17:49.360
+read but it fails the general advice
+
+01:17:49.360 --> 01:17:52.320
+which is the count should be under 10.
+
+01:17:52.320 --> 01:17:56.159
+Now our second metric because the first
+
+01:17:56.159 --> 01:17:58.960
+metric and the general advice about that
+
+01:17:58.960 --> 01:18:00.960
+metric which is it should be under 10
+
+01:18:00.960 --> 01:18:04.719
+that clearly failed under our uh switch
+
+01:18:04.719 --> 01:18:06.640
+statement which was very easy to read
+
+01:18:06.640 --> 01:18:08.400
+which was very good code but it still
+
+01:18:08.400 --> 01:18:10.560
+failed the formula. That's why we have a
+
+01:18:10.560 --> 01:18:12.480
+second metric which is cognitive
+
+01:18:12.480 --> 01:18:16.080
+complexity. Now this metric is not very
+
+01:18:16.080 --> 01:18:19.600
+mechanical. It is not a counter. It is
+
+01:18:19.600 --> 01:18:23.120
+there to measure how hard the code is to
+
+01:18:23.120 --> 01:18:25.600
+understand as compared to how many paths
+
+01:18:25.600 --> 01:18:28.400
+it is taking. And this technique was
+
+01:18:28.400 --> 01:18:32.239
+invented by sonar source. So if we look
+
+01:18:32.239 --> 01:18:35.280
+from the perspective of this technique
+
+01:18:35.280 --> 01:18:37.760
+cognitive complexity, it does not really
+
+01:18:37.760 --> 01:18:39.840
+add anything for the switch statement
+
+01:18:39.840 --> 01:18:42.480
+itself because if you look at a flat
+
+01:18:42.480 --> 01:18:43.920
+switch statement, it is very easy to
+
+01:18:43.920 --> 01:18:45.520
+read. It does not have any cognitive
+
+01:18:45.520 --> 01:18:48.560
+load. But every time you add any kind of
+
+01:18:48.560 --> 01:18:52.239
+nesting in there then it grows because
+
+01:18:52.239 --> 01:18:55.679
+if you see an if statement inside a loop
+
+01:18:55.679 --> 01:18:58.480
+which is again inside an if statement
+
+01:18:58.480 --> 01:19:01.520
+that becomes very hard to read and that
+
+01:19:01.520 --> 01:19:04.320
+whole situation that whole path becomes
+
+01:19:04.320 --> 01:19:07.040
+very hard to hold in your head as
+
+01:19:07.040 --> 01:19:08.880
+compared to three different if
+
+01:19:08.880 --> 01:19:11.760
+statements in a row. So if you look at
+
+01:19:11.760 --> 01:19:15.679
+both the techniques, a long flat switch
+
+01:19:15.679 --> 01:19:18.080
+statement, it scores very high on
+
+01:19:18.080 --> 01:19:20.800
+cyclomatic complexity but it scores very
+
+01:19:20.800 --> 01:19:24.239
+low on cognitive complexity. Similarly,
+
+01:19:24.239 --> 01:19:26.560
+if we look at nesting, three levels of
+
+01:19:26.560 --> 01:19:30.719
+nesting, it scores a moderate level on
+
+01:19:30.719 --> 01:19:32.560
+cyclometric complexity, but it scores
+
+01:19:32.560 --> 01:19:35.280
+very high on cognitive complexity. So
+
+01:19:35.280 --> 01:19:37.360
+here we have a package and we have two
+
+01:19:37.360 --> 01:19:40.159
+tools. If we go by cyclometric
+
+01:19:40.159 --> 01:19:42.640
+complexity, the one that counts parts,
+
+01:19:42.640 --> 01:19:46.159
+the hubs run method, it scores eight and
+
+01:19:46.159 --> 01:19:48.080
+it comes in the third position behind
+
+01:19:48.080 --> 01:19:51.120
+the two stream handlers. But if you go
+
+01:19:51.120 --> 01:19:54.159
+by cognitive complexity, which increases
+
+01:19:54.159 --> 01:19:56.960
+as you uh increase the amount of
+
+01:19:56.960 --> 01:20:01.920
+nesting, the same method will score 19.
+
+01:20:01.920 --> 01:20:04.960
+And now it moves to the top of the list.
+
+01:20:04.960 --> 01:20:07.520
+same as the websocket handler. But
+
+01:20:07.520 --> 01:20:11.040
+instead of only going by the numbers
+
+01:20:11.040 --> 01:20:13.840
+that these tools are giving us, if you
+
+01:20:13.840 --> 01:20:16.880
+look at the code itself, there are eight
+
+01:20:16.880 --> 01:20:20.239
+ways you can enter that function. And
+
+01:20:20.239 --> 01:20:22.480
+that itself is very hard to read because
+
+01:20:22.480 --> 01:20:25.679
+how deeply it is nested. All in all,
+
+01:20:25.679 --> 01:20:28.320
+what we get from this discussion about
+
+01:20:28.320 --> 01:20:30.480
+the code complexity using these two
+
+01:20:30.480 --> 01:20:33.520
+different tools is do not trust either
+
+01:20:33.520 --> 01:20:36.800
+tool blindly. Do not take the number as
+
+01:20:36.800 --> 01:20:40.159
+a hard rule. Instead, look at what
+
+01:20:40.159 --> 01:20:43.120
+exactly those numbers are pointing you
+
+01:20:43.120 --> 01:20:46.320
+towards and then as a team take a
+
+01:20:46.320 --> 01:20:47.920
+decision on what is the right thing to
+
+01:20:47.920 --> 01:20:51.840
+do. So take those tools as a flagging
+
+01:20:51.840 --> 01:20:54.320
+tool instead of the base of your
+
+01:20:54.320 --> 01:20:56.480
+decision. Okay. Now that we have talked
+
+01:20:56.480 --> 01:20:58.400
+about tests, we have talked about code
+
+01:20:58.400 --> 01:21:02.000
+complexity. Let's look at a few tools
+
+01:21:02.000 --> 01:21:06.000
+that that allow us to find problems for
+
+01:21:06.000 --> 01:21:08.560
+us without even running anything. And
+
+01:21:08.560 --> 01:21:11.360
+these tools are probably uh the ones you
+
+01:21:11.360 --> 01:21:13.600
+have already heard a lot of. First one
+
+01:21:13.600 --> 01:21:16.000
+is a llinter. What is a llinter? A
+
+01:21:16.000 --> 01:21:18.960
+llinter is a tool that goes through your
+
+01:21:18.960 --> 01:21:22.159
+source code, your application code, and
+
+01:21:22.159 --> 01:21:24.320
+every time it finds a particular pattern
+
+01:21:24.320 --> 01:21:27.920
+that it thinks is a wrong pattern, then
+
+01:21:27.920 --> 01:21:29.920
+it will complain you. It will show you
+
+01:21:29.920 --> 01:21:32.239
+some kind of error. And to be clear
+
+01:21:32.239 --> 01:21:34.960
+here, it does not really check syntax.
+
+01:21:34.960 --> 01:21:37.280
+That is the job of the compiler, of your
+
+01:21:37.280 --> 01:21:40.719
+language runtime. And it also does not
+
+01:21:40.719 --> 01:21:43.440
+check the correctness of your logic, the
+
+01:21:43.440 --> 01:21:45.840
+correctness of your program, which there
+
+01:21:45.840 --> 01:21:48.800
+is no universal or reliable way to know
+
+01:21:48.800 --> 01:21:51.280
+without an actual output, an actual
+
+01:21:51.280 --> 01:21:53.199
+expectation. It only checks for
+
+01:21:53.199 --> 01:21:56.560
+patterns. For example, if you have a
+
+01:21:56.560 --> 01:21:58.400
+comparison, you are doing some kind of
+
+01:21:58.400 --> 01:22:00.800
+if condition, but the condition that
+
+01:22:00.800 --> 01:22:02.480
+you're checking, the variable that is
+
+01:22:02.480 --> 01:22:04.000
+inside the condition that is always
+
+01:22:04.000 --> 01:22:06.080
+true, which is assigned somewhere
+
+01:22:06.080 --> 01:22:08.080
+upstream, then it will show you the
+
+01:22:08.080 --> 01:22:10.320
+error. The l will show you an error that
+
+01:22:10.320 --> 01:22:13.520
+this condition is always true. Or if uh
+
+01:22:13.520 --> 01:22:16.159
+you got an error from some kind of
+
+01:22:16.159 --> 01:22:18.000
+function call, but you did not check
+
+01:22:18.000 --> 01:22:20.560
+that error, then it will warn you that
+
+01:22:20.560 --> 01:22:23.520
+um you should check that error properly.
+
+01:22:23.520 --> 01:22:25.679
+Right? That's what a llinter means. It
+
+01:22:25.679 --> 01:22:28.080
+checks for patterns. Then we have a
+
+01:22:28.080 --> 01:22:31.199
+formatter which is the most universally
+
+01:22:31.199 --> 01:22:33.199
+known tool. It takes your source code
+
+01:22:33.199 --> 01:22:36.239
+and it writes it in a uh standard layout
+
+01:22:36.239 --> 01:22:38.400
+typically which is decided by your whole
+
+01:22:38.400 --> 01:22:41.600
+team and that's it. It does not really
+
+01:22:41.600 --> 01:22:43.920
+change your program in any way. The
+
+01:22:43.920 --> 01:22:46.639
+whole job is just to make it more
+
+01:22:46.639 --> 01:22:49.840
+readable, make it less complex looking.
+
+01:22:49.840 --> 01:22:52.639
+Then we have type checkers. If you are
+
+01:22:52.639 --> 01:22:55.760
+using languages like Go, TypeScript, uh
+
+01:22:55.760 --> 01:22:58.159
+Rust, they all have their own type
+
+01:22:58.159 --> 01:23:00.960
+checkers typically integrated into your
+
+01:23:00.960 --> 01:23:04.560
+editor something like VS Code which warn
+
+01:23:04.560 --> 01:23:07.280
+you when you are using the types wrong.
+
+01:23:07.280 --> 01:23:09.920
+If you are using a variable and you are
+
+01:23:09.920 --> 01:23:11.600
+doing some kind of arithmetic operations
+
+01:23:11.600 --> 01:23:14.719
+on that but that variable somewhere
+
+01:23:14.719 --> 01:23:18.080
+upstream is declared as string then it
+
+01:23:18.080 --> 01:23:19.760
+will show you the error that you are
+
+01:23:19.760 --> 01:23:21.679
+trying to do arithmetic operations on
+
+01:23:21.679 --> 01:23:23.760
+top of a string but that is the job of a
+
+01:23:23.760 --> 01:23:25.760
+type checker. There is one more thing
+
+01:23:25.760 --> 01:23:28.400
+which is called static analysis which is
+
+01:23:28.400 --> 01:23:30.480
+like a more advanced version of a
+
+01:23:30.480 --> 01:23:33.520
+llinter. So static analysis means
+
+01:23:33.520 --> 01:23:36.719
+checking code without running it. And
+
+01:23:36.719 --> 01:23:40.239
+the way they work is they start at one
+
+01:23:40.239 --> 01:23:43.600
+point and they try to follow the same
+
+01:23:43.600 --> 01:23:46.800
+value through your program and check for
+
+01:23:46.800 --> 01:23:49.440
+a few conditions. That is pretty much
+
+01:23:49.440 --> 01:23:52.480
+everything uh you can cover on a basic
+
+01:23:52.480 --> 01:23:55.440
+level about testing and code quality.
+
+01:23:55.440 --> 01:23:58.159
+Code quality is a very subjective uh
+
+01:23:58.159 --> 01:24:01.840
+matter. That is why I could not find any
+
+01:24:01.840 --> 01:24:04.880
+objective metrics, objective tools for
+
+01:24:04.880 --> 01:24:08.239
+that. So if you are in any ecosystem
+
+01:24:08.239 --> 01:24:09.920
+like if you are in a typescript
+
+01:24:09.920 --> 01:24:13.199
+ecosystem then eslint rules which is a
+
+01:24:13.199 --> 01:24:16.239
+llinter they help you to some extent to
+
+01:24:16.239 --> 01:24:18.880
+improve your code quality. Similarly, if
+
+01:24:18.880 --> 01:24:22.159
+you are using Go, then it also has its
+
+01:24:22.159 --> 01:24:25.199
+own lint. But other than that there is
+
+01:24:25.199 --> 01:24:28.080
+no particular tool or deterministic way
+
+01:24:28.080 --> 01:24:30.639
+to decide whether a code is of high
+
+01:24:30.639 --> 01:24:33.199
+quality or

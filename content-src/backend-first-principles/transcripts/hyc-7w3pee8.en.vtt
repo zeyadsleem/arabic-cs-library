@@ -1,0 +1,4264 @@
+WEBVTT
+
+00:00:00.199 --> 00:00:02.960
+in this video we are going to cover
+
+00:00:02.960 --> 00:00:05.080
+three topics handl services and
+
+00:00:05.080 --> 00:00:08.559
+repository pattern middle a and request
+
+00:00:08.559 --> 00:00:12.320
+context initially the plan was to cover
+
+00:00:12.320 --> 00:00:14.879
+each Topic in different different videos
+
+00:00:14.879 --> 00:00:18.640
+so this was supposed to be three videos
+
+00:00:18.640 --> 00:00:22.080
+but since these three topics are so
+
+00:00:22.080 --> 00:00:24.960
+closely related with each other in fact
+
+00:00:24.960 --> 00:00:27.039
+pretty much all the topics are closely
+
+00:00:27.039 --> 00:00:28.519
+related to each other since we are
+
+00:00:28.519 --> 00:00:31.359
+talking about backends here but I cannot
+
+00:00:31.359 --> 00:00:33.559
+go ahead and make a 100 hours video
+
+00:00:33.559 --> 00:00:36.200
+right so in this case these are in this
+
+00:00:36.200 --> 00:00:38.120
+case these are very closely rated to
+
+00:00:38.120 --> 00:00:41.840
+each other and it'll be easier to
+
+00:00:41.840 --> 00:00:44.280
+explain all three of them in the same
+
+00:00:44.280 --> 00:00:46.320
+context instead of repeating the same
+
+00:00:46.320 --> 00:00:48.199
+thing again and again in different
+
+00:00:48.199 --> 00:00:50.399
+different videos and that's the reason
+
+00:00:50.399 --> 00:00:52.359
+we are going to cover all three of the
+
+00:00:52.359 --> 00:00:55.039
+topics in this same video now let's talk
+
+00:00:55.039 --> 00:00:58.000
+about handlers services and repositories
+
+00:00:58.000 --> 00:01:00.719
+I know that I have talked about this
+
+00:01:00.719 --> 00:01:02.760
+topic in different different videos I
+
+00:01:02.760 --> 00:01:05.040
+have mentioned it in fact I have even
+
+00:01:05.040 --> 00:01:07.000
+explained it a little bit in other
+
+00:01:07.000 --> 00:01:09.960
+videos so it might sound a little bit uh
+
+00:01:09.960 --> 00:01:12.320
+repetitive but uh I have never
+
+00:01:12.320 --> 00:01:15.320
+officially covered this topic so this is
+
+00:01:15.320 --> 00:01:19.759
+the time that we can do that okay so
+
+00:01:19.759 --> 00:01:23.520
+let's start with client and server we
+
+00:01:23.520 --> 00:01:27.320
+have our client here and we have say
+
+00:01:27.320 --> 00:01:30.560
+server here okay this is our client and
+
+00:01:30.560 --> 00:01:33.640
+server and we communicate with each
+
+00:01:33.640 --> 00:01:37.079
+other over HTTP now when a client sends
+
+00:01:37.079 --> 00:01:39.600
+a request when it sends a request it
+
+00:01:39.600 --> 00:01:42.799
+reaches our server so the moment it
+
+00:01:42.799 --> 00:01:46.960
+reaches our server and until the moment
+
+00:01:46.960 --> 00:01:49.439
+it receives a response there are a lot
+
+00:01:49.439 --> 00:01:52.960
+of things happening uh in the server and
+
+00:01:52.960 --> 00:01:55.240
+we call that a request life
+
+00:01:55.240 --> 00:01:57.479
+cycle we already talked about the
+
+00:01:57.479 --> 00:02:00.200
+request life cycle external to the
+
+00:02:00.200 --> 00:02:02.880
+server like what happens at this point
+
+00:02:02.880 --> 00:02:04.560
+the sending the request and sending the
+
+00:02:04.560 --> 00:02:06.640
+response but we have not covered the
+
+00:02:06.640 --> 00:02:08.840
+request life cycle inside the server
+
+00:02:08.840 --> 00:02:10.479
+what happens inside the server
+
+00:02:10.479 --> 00:02:12.800
+throughout the life cycle of the request
+
+00:02:12.800 --> 00:02:17.120
+so let's cover that what happens now the
+
+00:02:17.120 --> 00:02:21.040
+request reaches here and we have our
+
+00:02:21.040 --> 00:02:23.120
+entry point the entry point of the
+
+00:02:23.120 --> 00:02:25.920
+server the entry the moment our
+
+00:02:25.920 --> 00:02:29.000
+operating system forwards that
+
+00:02:29.000 --> 00:02:32.200
+particular h P request to the particular
+
+00:02:32.200 --> 00:02:35.800
+Port it can be 3,000 it can be 4,000 any
+
+00:02:35.800 --> 00:02:38.200
+port that your server is running your
+
+00:02:38.200 --> 00:02:40.920
+operating system forwards that request
+
+00:02:40.920 --> 00:02:42.800
+to your server and the request reaches
+
+00:02:42.800 --> 00:02:44.720
+your server that is the entry point of
+
+00:02:44.720 --> 00:02:46.760
+your request now what happens your
+
+00:02:46.760 --> 00:02:49.319
+server must be doing some kind of listen
+
+00:02:49.319 --> 00:02:51.239
+on some particular port and that's how
+
+00:02:51.239 --> 00:02:54.239
+it gets the request at the start of the
+
+00:02:54.239 --> 00:02:57.319
+request what happens we have routing
+
+00:02:57.319 --> 00:02:59.440
+after the request reaches our server
+
+00:02:59.440 --> 00:03:01.440
+entry point we have routing mechanisms
+
+00:03:01.440 --> 00:03:03.280
+we have different different routes for
+
+00:03:03.280 --> 00:03:08.000
+example users then we have users sl12
+
+00:03:08.000 --> 00:03:10.599
+three we have Dynamic routes and etc etc
+
+00:03:10.599 --> 00:03:12.040
+we have already talked about routing and
+
+00:03:12.040 --> 00:03:16.360
+all it reaches our routing algorithm and
+
+00:03:16.360 --> 00:03:18.480
+depending on the routing
+
+00:03:18.480 --> 00:03:21.959
+algorithm we map that request to a
+
+00:03:21.959 --> 00:03:25.440
+particular Handler Handler is basically
+
+00:03:25.440 --> 00:03:28.519
+any function that we have predefined
+
+00:03:28.519 --> 00:03:31.640
+that is supposed to handle the request
+
+00:03:31.640 --> 00:03:34.439
+of that API we have mapped some kind of
+
+00:03:34.439 --> 00:03:38.599
+function for this as a Handler for this
+
+00:03:38.599 --> 00:03:42.159
+route now we have the concept of
+
+00:03:42.159 --> 00:03:44.879
+handlers or controllers services and
+
+00:03:44.879 --> 00:03:47.640
+repositories and why do we have three
+
+00:03:47.640 --> 00:03:50.080
+separate components why don't we only
+
+00:03:50.080 --> 00:03:53.079
+have a single Handler which does all the
+
+00:03:53.079 --> 00:03:56.000
+stuff and the thing is we can have that
+
+00:03:56.000 --> 00:03:58.840
+there is no uh requirement that we have
+
+00:03:58.840 --> 00:04:00.360
+to separate out
+
+00:04:00.360 --> 00:04:02.200
+the responsibilities into three
+
+00:04:02.200 --> 00:04:04.159
+different components there is no hard
+
+00:04:04.159 --> 00:04:06.920
+requirement it is just a design pattern
+
+00:04:06.920 --> 00:04:10.239
+so that your code base is scalable it is
+
+00:04:10.239 --> 00:04:12.319
+more maintainable and it is easier to
+
+00:04:12.319 --> 00:04:15.040
+add features and it is easier to debug
+
+00:04:15.040 --> 00:04:17.720
+things right now let's see what are the
+
+00:04:17.720 --> 00:04:19.359
+responsibilities of these three
+
+00:04:19.359 --> 00:04:21.759
+components the first level once we get
+
+00:04:21.759 --> 00:04:24.520
+the request here uh from the routing
+
+00:04:24.520 --> 00:04:26.880
+algorithm it reaches the Handler or the
+
+00:04:26.880 --> 00:04:31.000
+controller so we have here Handler slash
+
+00:04:31.000 --> 00:04:32.720
+controller okay what is the
+
+00:04:32.720 --> 00:04:34.800
+responsibility of this we get the
+
+00:04:34.800 --> 00:04:38.600
+request and in pretty much all the
+
+00:04:38.600 --> 00:04:41.120
+servers does not matter you're dealing
+
+00:04:41.120 --> 00:04:44.280
+with goang or nodejs or python those are
+
+00:04:44.280 --> 00:04:45.800
+the three languages that I have
+
+00:04:45.800 --> 00:04:48.039
+personally used so I'm not aware how the
+
+00:04:48.039 --> 00:04:49.759
+pattern Works in other language but I'm
+
+00:04:49.759 --> 00:04:52.479
+pretty sure is is an established pattern
+
+00:04:52.479 --> 00:04:54.400
+right uh in each Handler you will
+
+00:04:54.400 --> 00:04:57.400
+receive at least two objects or two
+
+00:04:57.400 --> 00:04:59.320
+variables depending on what programming
+
+00:04:59.320 --> 00:05:00.160
+language
+
+00:05:00.160 --> 00:05:03.240
+that you are using you'll receive two
+
+00:05:03.240 --> 00:05:07.120
+objects or two variables one is the
+
+00:05:07.120 --> 00:05:10.560
+request object one is the response
+
+00:05:10.560 --> 00:05:14.160
+object and the Handler can take out
+
+00:05:14.160 --> 00:05:16.960
+values from that HTTP request from the
+
+00:05:16.960 --> 00:05:20.080
+request object and it can send responses
+
+00:05:20.080 --> 00:05:22.440
+and it can modify response headers etc
+
+00:05:22.440 --> 00:05:25.440
+etc using the response object this is
+
+00:05:25.440 --> 00:05:28.840
+why we get these two objects and we
+
+00:05:28.840 --> 00:05:31.199
+don't necessar add these two objects
+
+00:05:31.199 --> 00:05:34.240
+ourselves the the runtime the
+
+00:05:34.240 --> 00:05:36.319
+programming language that you are using
+
+00:05:36.319 --> 00:05:39.120
+if you're using go then go provides
+
+00:05:39.120 --> 00:05:43.240
+these two objects to you uh by default
+
+00:05:43.240 --> 00:05:45.600
+on your handlers parameters and
+
+00:05:45.600 --> 00:05:47.800
+similarly for noes also if you're using
+
+00:05:47.800 --> 00:05:49.520
+Express or anything like that you will
+
+00:05:49.520 --> 00:05:51.560
+get this request and response provided
+
+00:05:51.560 --> 00:05:53.680
+to you you don't have to add them you
+
+00:05:53.680 --> 00:05:56.520
+will get them for each request now what
+
+00:05:56.520 --> 00:05:58.639
+happens at the entry point of Handler
+
+00:05:58.639 --> 00:06:00.479
+what is the first thing that comes to
+
+00:06:00.479 --> 00:06:03.400
+your mind that we need to find what is
+
+00:06:03.400 --> 00:06:06.520
+the request about we already know that
+
+00:06:06.520 --> 00:06:08.880
+what is this API supposed to do because
+
+00:06:08.880 --> 00:06:10.960
+this API was routed to a particular
+
+00:06:10.960 --> 00:06:14.039
+route above here and we got this in this
+
+00:06:14.039 --> 00:06:16.240
+particular handle so we know that what
+
+00:06:16.240 --> 00:06:19.160
+particular API that this client is
+
+00:06:19.160 --> 00:06:22.280
+trying to call we already have that part
+
+00:06:22.280 --> 00:06:24.599
+of the information now we want to take
+
+00:06:24.599 --> 00:06:26.520
+out different different values so that
+
+00:06:26.520 --> 00:06:29.599
+we can process the request and send a
+
+00:06:29.599 --> 00:06:32.120
+response accordingly we can do different
+
+00:06:32.120 --> 00:06:33.840
+uh database operations we can do
+
+00:06:33.840 --> 00:06:36.080
+external Logics we can do external API
+
+00:06:36.080 --> 00:06:38.880
+calls we can do uh we can send emails we
+
+00:06:38.880 --> 00:06:41.120
+can send notifications we can do a lot
+
+00:06:41.120 --> 00:06:44.639
+of things inside our uh processing logic
+
+00:06:44.639 --> 00:06:47.280
+and we have to send a response or we
+
+00:06:47.280 --> 00:06:48.800
+don't have to send a response depending
+
+00:06:48.800 --> 00:06:51.360
+on what kind of request it is if it is a
+
+00:06:51.360 --> 00:06:54.680
+delete request then uh restful standards
+
+00:06:54.680 --> 00:06:57.319
+say that you have to send a response
+
+00:06:57.319 --> 00:07:02.080
+code of 204 no content uh with an empty
+
+00:07:02.080 --> 00:07:04.599
+response body depending on that we can
+
+00:07:04.599 --> 00:07:07.120
+decide what response now at the entry
+
+00:07:07.120 --> 00:07:09.560
+point what is the first thing that comes
+
+00:07:09.560 --> 00:07:11.800
+to your mind that you have to take out
+
+00:07:11.800 --> 00:07:14.400
+the data from this request object that
+
+00:07:14.400 --> 00:07:17.120
+is the first responsibility of a Handler
+
+00:07:17.120 --> 00:07:20.440
+of a controller so this is what you have
+
+00:07:20.440 --> 00:07:22.720
+to keep in mind again this is not a
+
+00:07:22.720 --> 00:07:24.520
+necessary requirement you can do
+
+00:07:24.520 --> 00:07:26.680
+everything in your Handler SL controller
+
+00:07:26.680 --> 00:07:29.080
+but in a typical backend architecture
+
+00:07:29.080 --> 00:07:30.840
+this is how how we structure it to make
+
+00:07:30.840 --> 00:07:33.840
+it more skillable now the first entry
+
+00:07:33.840 --> 00:07:35.759
+point of your controller or Handler your
+
+00:07:35.759 --> 00:07:38.080
+responsibility is taking out the data
+
+00:07:38.080 --> 00:07:40.360
+from the request object depending on
+
+00:07:40.360 --> 00:07:43.280
+what kind of request it is if it is a
+
+00:07:43.280 --> 00:07:45.680
+get request if it is a get request you
+
+00:07:45.680 --> 00:07:48.039
+have to take out the query params right
+
+00:07:48.039 --> 00:07:50.360
+if it is a post request you have to take
+
+00:07:50.360 --> 00:07:53.039
+out the request body similarly for
+
+00:07:53.039 --> 00:07:55.680
+delete we can take out the request body
+
+00:07:55.680 --> 00:07:59.800
+and for put or patch we can also take
+
+00:07:59.800 --> 00:08:02.120
+out the request body depending on what
+
+00:08:02.120 --> 00:08:03.759
+kind of request that is we can take out
+
+00:08:03.759 --> 00:08:05.120
+the request body that is the first
+
+00:08:05.120 --> 00:08:06.960
+responsibility of a Handler or a
+
+00:08:06.960 --> 00:08:09.199
+controller now we've already talked
+
+00:08:09.199 --> 00:08:11.319
+about serialization and deserialization
+
+00:08:11.319 --> 00:08:13.560
+and there is the reason we are following
+
+00:08:13.560 --> 00:08:18.159
+this order we are trying to trace the uh
+
+00:08:18.159 --> 00:08:21.599
+flow of the request from top to bottom
+
+00:08:21.599 --> 00:08:23.960
+right the request started from the
+
+00:08:23.960 --> 00:08:25.840
+client and that's why the first thing
+
+00:08:25.840 --> 00:08:29.280
+that we covered was how HTTP life cycle
+
+00:08:29.280 --> 00:08:33.240
+work works right then we went into uh
+
+00:08:33.240 --> 00:08:35.519
+routing then we went to serialization
+
+00:08:35.519 --> 00:08:37.760
+and deserialization then validation and
+
+00:08:37.760 --> 00:08:40.000
+Transformations etc etc right we are
+
+00:08:40.000 --> 00:08:43.560
+following the request from the top until
+
+00:08:43.560 --> 00:08:46.360
+it reaches our repository or our
+
+00:08:46.360 --> 00:08:49.720
+database layer okay we already know that
+
+00:08:49.720 --> 00:08:52.519
+we have do some kind of serialization
+
+00:08:52.519 --> 00:08:54.240
+and deserialization at this point
+
+00:08:54.240 --> 00:08:56.560
+because the request the client sends a
+
+00:08:56.560 --> 00:08:58.839
+request and that request is serialized
+
+00:08:58.839 --> 00:09:01.959
+into a Json format because it has to
+
+00:09:01.959 --> 00:09:05.760
+travel over the internet and Json is a
+
+00:09:05.760 --> 00:09:08.880
+serializable format that is used across
+
+00:09:08.880 --> 00:09:11.880
+front end and backend boundaries and
+
+00:09:11.880 --> 00:09:13.360
+there are other serialization formats
+
+00:09:13.360 --> 00:09:16.360
+but Json is the most popular one as of
+
+00:09:16.360 --> 00:09:19.600
+now okay now the first thing that we
+
+00:09:19.600 --> 00:09:21.519
+have to do in the controller layer
+
+00:09:21.519 --> 00:09:23.200
+depending on your programming languages
+
+00:09:23.200 --> 00:09:26.040
+the implementations might be different
+
+00:09:26.040 --> 00:09:28.079
+but this is a common pattern the first
+
+00:09:28.079 --> 00:09:30.120
+thing that you have to do is
+
+00:09:30.120 --> 00:09:33.680
+deserialize the Json object that you
+
+00:09:33.680 --> 00:09:36.560
+received from the request into your
+
+00:09:36.560 --> 00:09:39.760
+native data format now if it is a node
+
+00:09:39.760 --> 00:09:42.240
+just backend then you might not
+
+00:09:42.240 --> 00:09:44.920
+necessarily do this step there will be a
+
+00:09:44.920 --> 00:09:46.920
+middleware somewhere somewhere Upstream
+
+00:09:46.920 --> 00:09:48.920
+before the routing happens which
+
+00:09:48.920 --> 00:09:52.240
+derealize all the Json into JavaScript
+
+00:09:52.240 --> 00:09:56.000
+objects right that's why we have Json do
+
+00:09:56.000 --> 00:09:58.560
+body parer ET ET middle in our node J
+
+00:09:58.560 --> 00:10:00.399
+apps so that's that's why we don't
+
+00:10:00.399 --> 00:10:02.160
+necessarily do the Step at the Handler
+
+00:10:02.160 --> 00:10:04.519
+layer but in other programming languages
+
+00:10:04.519 --> 00:10:07.519
+like go or python we have to do this
+
+00:10:07.519 --> 00:10:09.880
+step explicitly we have to deserialize
+
+00:10:09.880 --> 00:10:13.680
+whatever Json that we receive in the
+
+00:10:13.680 --> 00:10:16.600
+request into a our native format so if
+
+00:10:16.600 --> 00:10:20.040
+it's a go app we have to deserialize
+
+00:10:20.040 --> 00:10:23.240
+into a native struct if it is a python
+
+00:10:23.240 --> 00:10:25.200
+app we have to deserialize into a
+
+00:10:25.200 --> 00:10:29.360
+dictionary or a class and similarly for
+
+00:10:29.360 --> 00:10:32.920
+rust we can disiz into a struct etc etc
+
+00:10:32.920 --> 00:10:36.320
+right we have to take the Json data and
+
+00:10:36.320 --> 00:10:39.040
+convert into a format that we can
+
+00:10:39.040 --> 00:10:40.720
+understand that our programming language
+
+00:10:40.720 --> 00:10:43.440
+can understand that it has to follow its
+
+00:10:43.440 --> 00:10:46.240
+native data format this the first thing
+
+00:10:46.240 --> 00:10:48.440
+that the Handler does takes out the data
+
+00:10:48.440 --> 00:10:50.320
+from the request object and it
+
+00:10:50.320 --> 00:10:54.200
+deserializes into the native format of
+
+00:10:54.200 --> 00:10:56.000
+the programming language that you are
+
+00:10:56.000 --> 00:11:00.320
+using that is the first step okay this
+
+00:11:00.320 --> 00:11:03.560
+is also called binding depending on what
+
+00:11:03.560 --> 00:11:06.320
+framework that you are using but most of
+
+00:11:06.320 --> 00:11:08.399
+the Frameworks use this terminology
+
+00:11:08.399 --> 00:11:11.040
+which is called binding the request body
+
+00:11:11.040 --> 00:11:15.040
+into your native format and and at this
+
+00:11:15.040 --> 00:11:17.959
+step if the deserialization fails or
+
+00:11:17.959 --> 00:11:21.959
+some error occurs then we send a request
+
+00:11:21.959 --> 00:11:24.399
+uh we send a response to the client with
+
+00:11:24.399 --> 00:11:28.560
+the status code of 400 which is bad
+
+00:11:28.560 --> 00:11:30.040
+request
+
+00:11:30.040 --> 00:11:33.600
+use the error code of 400 to tell the
+
+00:11:33.600 --> 00:11:38.240
+client that this request is not valid
+
+00:11:38.240 --> 00:11:39.839
+something is wrong with this request
+
+00:11:39.839 --> 00:11:42.760
+payload right we send the 4and request
+
+00:11:42.760 --> 00:11:45.120
+and we terminate the request at this
+
+00:11:45.120 --> 00:11:48.040
+point we don't continue we don't proceed
+
+00:11:48.040 --> 00:11:51.560
+ahead right first thing now second thing
+
+00:11:51.560 --> 00:11:54.680
+and again I am talking about an ideal
+
+00:11:54.680 --> 00:11:58.600
+production grid backend pattern now okay
+
+00:11:58.600 --> 00:12:00.680
+depending on on the implementation you
+
+00:12:00.680 --> 00:12:03.480
+might not have a validation layer but we
+
+00:12:03.480 --> 00:12:05.000
+have already talked about validation and
+
+00:12:05.000 --> 00:12:07.440
+transformation in a previous video and
+
+00:12:07.440 --> 00:12:09.639
+the advice is you should validate
+
+00:12:09.639 --> 00:12:12.959
+everything that is coming inside your
+
+00:12:12.959 --> 00:12:14.720
+server from an external client
+
+00:12:14.720 --> 00:12:16.519
+everything starting from your path
+
+00:12:16.519 --> 00:12:20.000
+parameters to your request body to your
+
+00:12:20.000 --> 00:12:23.199
+request uh query parameters etc etc
+
+00:12:23.199 --> 00:12:26.320
+everything that you can validate and be
+
+00:12:26.320 --> 00:12:28.440
+as specific as possible while you're
+
+00:12:28.440 --> 00:12:29.959
+validating it
+
+00:12:29.959 --> 00:12:31.440
+we have already covered these things in
+
+00:12:31.440 --> 00:12:34.040
+our validation transformation video now
+
+00:12:34.040 --> 00:12:35.680
+that's the second thing that happens
+
+00:12:35.680 --> 00:12:38.839
+here once we have deserialized the data
+
+00:12:38.839 --> 00:12:40.920
+into a native format now we understand
+
+00:12:40.920 --> 00:12:43.360
+the data our programming language can
+
+00:12:43.360 --> 00:12:45.680
+make sense of the data it cannot make
+
+00:12:45.680 --> 00:12:48.040
+sense of the Json data because uh that
+
+00:12:48.040 --> 00:12:50.399
+is a serializable format and not every
+
+00:12:50.399 --> 00:12:52.600
+programming language JavaScript has a
+
+00:12:52.600 --> 00:12:55.320
+very good support for Json because Json
+
+00:12:55.320 --> 00:12:58.480
+is inspired by the JavaScript object and
+
+00:12:58.480 --> 00:13:01.160
+it has first support for Json but then
+
+00:13:01.160 --> 00:13:02.760
+you come to other programming languages
+
+00:13:02.760 --> 00:13:06.839
+you don't have as uh smooth integration
+
+00:13:06.839 --> 00:13:09.639
+with Json we have to do a lot of manual
+
+00:13:09.639 --> 00:13:12.920
+processing right now at the second step
+
+00:13:12.920 --> 00:13:15.360
+we do validations and Transformations we
+
+00:13:15.360 --> 00:13:18.959
+take the data that we have bound here to
+
+00:13:18.959 --> 00:13:21.760
+our native format let's say we are using
+
+00:13:21.760 --> 00:13:24.720
+go programming lger now we have a struct
+
+00:13:24.720 --> 00:13:26.800
+if you are using python now we have a
+
+00:13:26.800 --> 00:13:30.480
+class or a dictionary which contains all
+
+00:13:30.480 --> 00:13:33.360
+the data that the client has sent but in
+
+00:13:33.360 --> 00:13:36.800
+our own programming language format the
+
+00:13:36.800 --> 00:13:39.000
+client is using JavaScript it has sent
+
+00:13:39.000 --> 00:13:41.600
+using Json but now we have a struct in
+
+00:13:41.600 --> 00:13:44.279
+go which contains the same data in a
+
+00:13:44.279 --> 00:13:45.959
+different representation but with the
+
+00:13:45.959 --> 00:13:50.000
+same values now we take that data and we
+
+00:13:50.000 --> 00:13:52.560
+validate it we validate it we make sure
+
+00:13:52.560 --> 00:13:54.839
+that all the data that the client has
+
+00:13:54.839 --> 00:13:58.040
+sent it is in the expected format all
+
+00:13:58.040 --> 00:14:01.519
+the mandatory values are sent all the
+
+00:14:01.519 --> 00:14:03.959
+values that are sent are in the expected
+
+00:14:03.959 --> 00:14:06.800
+format there is no malicious intent
+
+00:14:06.800 --> 00:14:10.759
+there is no uh missing values etc etc
+
+00:14:10.759 --> 00:14:12.959
+everything that we do in a validation
+
+00:14:12.959 --> 00:14:16.000
+pipeline after we validate it we also
+
+00:14:16.000 --> 00:14:18.720
+optionally do a transformation what does
+
+00:14:18.720 --> 00:14:20.880
+transformation mean transformation is
+
+00:14:20.880 --> 00:14:23.440
+basically after we validate the data
+
+00:14:23.440 --> 00:14:26.120
+that has come from the client we do some
+
+00:14:26.120 --> 00:14:28.120
+kind of modifications to make it
+
+00:14:28.120 --> 00:14:30.360
+convenient for our server to process the
+
+00:14:30.360 --> 00:14:33.079
+data for example we can set defaults
+
+00:14:33.079 --> 00:14:37.000
+let's say we have a get AP we have a get
+
+00:14:37.000 --> 00:14:41.079
+API where we are fetching all the books
+
+00:14:41.079 --> 00:14:43.720
+we are fetching all the books and there
+
+00:14:43.720 --> 00:14:46.600
+is a query parameter the client can send
+
+00:14:46.600 --> 00:14:50.199
+which is sort and in the value can be
+
+00:14:50.199 --> 00:14:54.600
+name or by date the created date of the
+
+00:14:54.600 --> 00:14:56.800
+book right these are the values that the
+
+00:14:56.800 --> 00:15:00.079
+client can send and the require mment is
+
+00:15:00.079 --> 00:15:02.279
+and this is a good pattern that you
+
+00:15:02.279 --> 00:15:04.079
+should establish in your backend apps
+
+00:15:04.079 --> 00:15:07.160
+that query parameters you should try
+
+00:15:07.160 --> 00:15:10.440
+your best to do all the query parameters
+
+00:15:10.440 --> 00:15:12.759
+optional right that should be your
+
+00:15:12.759 --> 00:15:14.519
+requirement that is a good pattern to
+
+00:15:14.519 --> 00:15:17.399
+establish early in your API design and
+
+00:15:17.399 --> 00:15:19.800
+we'll cover all about API designs all
+
+00:15:19.800 --> 00:15:21.639
+the best practices restful architecture
+
+00:15:21.639 --> 00:15:24.399
+and everything in the next video that is
+
+00:15:24.399 --> 00:15:26.880
+all about API designs and principles and
+
+00:15:26.880 --> 00:15:28.959
+how to think about apis how to design
+
+00:15:28.959 --> 00:15:32.560
+design them etc etc so there you'll have
+
+00:15:32.560 --> 00:15:34.079
+all your doubts cleared about this how
+
+00:15:34.079 --> 00:15:36.680
+to structure this how to uh start about
+
+00:15:36.680 --> 00:15:39.880
+this but just a info for the sake of
+
+00:15:39.880 --> 00:15:42.440
+this video that you should try to make
+
+00:15:42.440 --> 00:15:44.920
+all your query parameters in your apis
+
+00:15:44.920 --> 00:15:46.720
+optional and coming back to
+
+00:15:46.720 --> 00:15:48.040
+transformation let's say this is the
+
+00:15:48.040 --> 00:15:50.319
+requirement the client can send two
+
+00:15:50.319 --> 00:15:52.959
+values in the sort query parameter
+
+00:15:52.959 --> 00:15:55.399
+either name or date and if the client
+
+00:15:55.399 --> 00:15:57.120
+sends name you have to sort all the
+
+00:15:57.120 --> 00:16:00.000
+books by the name of the book books or
+
+00:16:00.000 --> 00:16:02.440
+if it sends date then you have to sort
+
+00:16:02.440 --> 00:16:05.079
+by the date of the book at what date
+
+00:16:05.079 --> 00:16:07.920
+that book was created now in the
+
+00:16:07.920 --> 00:16:10.199
+transformation pipeline let's say uh
+
+00:16:10.199 --> 00:16:11.800
+this request went through the validation
+
+00:16:11.800 --> 00:16:13.680
+and client did not send any query
+
+00:16:13.680 --> 00:16:16.399
+parameters it just send CL books that is
+
+00:16:16.399 --> 00:16:19.959
+the URL it did not send any query
+
+00:16:19.959 --> 00:16:21.959
+parameters in the validation pipeline it
+
+00:16:21.959 --> 00:16:23.639
+goes through because you have made all
+
+00:16:23.639 --> 00:16:25.959
+the query parameters optional as a good
+
+00:16:25.959 --> 00:16:28.240
+pattern so the validation pipeline
+
+00:16:28.240 --> 00:16:30.480
+succeeds you don't get any errors you
+
+00:16:30.480 --> 00:16:32.720
+don't send any 400 bad request errors to
+
+00:16:32.720 --> 00:16:34.639
+your client it goes through now it
+
+00:16:34.639 --> 00:16:37.120
+reaches your transformation pipeline now
+
+00:16:37.120 --> 00:16:40.199
+you want to uh make it convenient for
+
+00:16:40.199 --> 00:16:43.600
+your database layer to process the data
+
+00:16:43.600 --> 00:16:45.040
+and that is the reason in the
+
+00:16:45.040 --> 00:16:47.399
+transformation pattern what you can do
+
+00:16:47.399 --> 00:16:49.639
+if the client has not sent any query
+
+00:16:49.639 --> 00:16:52.120
+parameters you can set defaults you can
+
+00:16:52.120 --> 00:16:55.240
+set defaults here which means in the
+
+00:16:55.240 --> 00:16:57.360
+transformation pipeline what you will do
+
+00:16:57.360 --> 00:17:00.319
+you will check if there is if there are
+
+00:17:00.319 --> 00:17:03.839
+no query parameters passed you set the
+
+00:17:03.839 --> 00:17:07.880
+value of sort as dat or depending on the
+
+00:17:07.880 --> 00:17:09.919
+requirements you can also set it to name
+
+00:17:09.919 --> 00:17:11.600
+that's why we use transformation
+
+00:17:11.600 --> 00:17:14.240
+pipeline so that we can do a couple of
+
+00:17:14.240 --> 00:17:16.839
+operations on the data that we have
+
+00:17:16.839 --> 00:17:18.839
+received from the client before it goes
+
+00:17:18.839 --> 00:17:20.760
+to the database layer or before it goes
+
+00:17:20.760 --> 00:17:23.679
+to the service layer so that we can make
+
+00:17:23.679 --> 00:17:27.520
+it more intuitive and more uh convenient
+
+00:17:27.520 --> 00:17:30.039
+for our down stream layers to process
+
+00:17:30.039 --> 00:17:32.480
+the data in a more expected way let's
+
+00:17:32.480 --> 00:17:34.120
+say we did not pass anything then the
+
+00:17:34.120 --> 00:17:37.559
+service layer has to check if the S
+
+00:17:37.559 --> 00:17:40.160
+field is passed or not if it not passed
+
+00:17:40.160 --> 00:17:41.919
+then do this if it is passed then do
+
+00:17:41.919 --> 00:17:44.080
+this then we have a condition Branch
+
+00:17:44.080 --> 00:17:47.120
+there so a lot of inconvenience but
+
+00:17:47.120 --> 00:17:49.320
+still doing this makes your code a lot
+
+00:17:49.320 --> 00:17:51.720
+more readable it makes your code follow
+
+00:17:51.720 --> 00:17:54.720
+an expected path of processing that's
+
+00:17:54.720 --> 00:17:55.679
+why we have validation and
+
+00:17:55.679 --> 00:17:57.440
+transformation byeline we won't go too
+
+00:17:57.440 --> 00:17:58.840
+deep into this we have already covered
+
+00:17:58.840 --> 00:18:00.480
+about this in the previous video that's
+
+00:18:00.480 --> 00:18:03.000
+the second thing your Handler does now
+
+00:18:03.000 --> 00:18:05.960
+you have taken out the request object
+
+00:18:05.960 --> 00:18:08.000
+the request information from the request
+
+00:18:08.000 --> 00:18:10.960
+object then we have validated the data
+
+00:18:10.960 --> 00:18:12.559
+you have transformed the data according
+
+00:18:12.559 --> 00:18:16.159
+to your convenience now you have a solid
+
+00:18:16.159 --> 00:18:19.480
+data format that is ready to get
+
+00:18:19.480 --> 00:18:21.360
+processed that is ready to get processed
+
+00:18:21.360 --> 00:18:24.320
+by your Downstream layers now at this
+
+00:18:24.320 --> 00:18:27.200
+point what happens the controller layer
+
+00:18:27.200 --> 00:18:30.640
+controller layer calls the service layer
+
+00:18:30.640 --> 00:18:33.679
+with all the data that it has properly
+
+00:18:33.679 --> 00:18:36.120
+validated and transformed it passes that
+
+00:18:36.120 --> 00:18:38.760
+data to the service layer and all the
+
+00:18:38.760 --> 00:18:40.840
+information that the service layer might
+
+00:18:40.840 --> 00:18:43.320
+need to process the data for example the
+
+00:18:43.320 --> 00:18:45.679
+authentication information like user ID
+
+00:18:45.679 --> 00:18:48.200
+the user permissions etc etc pass all
+
+00:18:48.200 --> 00:18:50.640
+those data and then the service layer
+
+00:18:50.640 --> 00:18:53.480
+starts processing now what happens in
+
+00:18:53.480 --> 00:18:56.799
+the service layer now the service layer
+
+00:18:56.799 --> 00:19:01.480
+ideally should not deal with any kind of
+
+00:19:01.480 --> 00:19:04.679
+HTTP related stuff we try to limit all
+
+00:19:04.679 --> 00:19:06.840
+the HTTP related stuff in the controller
+
+00:19:06.840 --> 00:19:08.799
+layer for good reasons that we'll
+
+00:19:08.799 --> 00:19:11.480
+explore a a little bit later now the
+
+00:19:11.480 --> 00:19:14.240
+service layer is just a function you can
+
+00:19:14.240 --> 00:19:17.000
+think of service layer just a just a
+
+00:19:17.000 --> 00:19:20.039
+function that has nothing to do with any
+
+00:19:20.039 --> 00:19:22.400
+kind of backend frontend interaction or
+
+00:19:22.400 --> 00:19:25.159
+such if you take a look at your service
+
+00:19:25.159 --> 00:19:28.760
+method then from one look you should not
+
+00:19:28.760 --> 00:19:31.240
+not be able to tell that this is a
+
+00:19:31.240 --> 00:19:34.720
+function that is being used in an API
+
+00:19:34.720 --> 00:19:36.159
+that is a good pattern to follow your
+
+00:19:36.159 --> 00:19:38.440
+service layer should be in isolated
+
+00:19:38.440 --> 00:19:40.120
+manner should be doing all the
+
+00:19:40.120 --> 00:19:42.440
+processing and then returning the data
+
+00:19:42.440 --> 00:19:44.720
+it should take some data process it and
+
+00:19:44.720 --> 00:19:48.240
+returns and data without worrying about
+
+00:19:48.240 --> 00:19:50.039
+what Response Code to return to the
+
+00:19:50.039 --> 00:19:52.039
+client what kind of data it is receiving
+
+00:19:52.039 --> 00:19:54.640
+should the validation etc etc you should
+
+00:19:54.640 --> 00:19:57.080
+not have to worry about all those stuff
+
+00:19:57.080 --> 00:19:58.679
+that is the responsibility of the
+
+00:19:58.679 --> 00:20:00.640
+Handler layer that's where we draw the
+
+00:20:00.640 --> 00:20:03.960
+line the responsibility line okay now
+
+00:20:03.960 --> 00:20:05.760
+what happens in the service layer it
+
+00:20:05.760 --> 00:20:08.480
+takes all the data that is needed to
+
+00:20:08.480 --> 00:20:10.679
+process uh that is needed to do all the
+
+00:20:10.679 --> 00:20:13.200
+operations that we want to do then what
+
+00:20:13.200 --> 00:20:15.919
+it does it calls the repository method
+
+00:20:15.919 --> 00:20:18.559
+for your database operations if that is
+
+00:20:18.559 --> 00:20:20.240
+needed there are of course service
+
+00:20:20.240 --> 00:20:22.919
+methods for example if this service is
+
+00:20:22.919 --> 00:20:26.120
+only supposed to send an email to some
+
+00:20:26.120 --> 00:20:29.159
+client or to some user then what does in
+
+00:20:29.159 --> 00:20:32.120
+the data it might be receiving the email
+
+00:20:32.120 --> 00:20:34.919
+address and it takes that email address
+
+00:20:34.919 --> 00:20:37.240
+it executes the logic which sends the
+
+00:20:37.240 --> 00:20:40.600
+email to the client and it then returns
+
+00:20:40.600 --> 00:20:43.880
+a response that looks something like
+
+00:20:43.880 --> 00:20:47.320
+this success is true to your Handler
+
+00:20:47.320 --> 00:20:49.200
+back it can also do something like this
+
+00:20:49.200 --> 00:20:51.520
+without calling the repository method we
+
+00:20:51.520 --> 00:20:53.440
+also have services like this or if it
+
+00:20:53.440 --> 00:20:55.840
+needs to deal with databases whether it
+
+00:20:55.840 --> 00:20:58.080
+needs to persist some data or whether it
+
+00:20:58.080 --> 00:21:01.400
+needs to fet some data from the database
+
+00:21:01.400 --> 00:21:04.640
+then it uses the repository layer for
+
+00:21:04.640 --> 00:21:07.440
+that kind of information now at this
+
+00:21:07.440 --> 00:21:09.880
+point what happens we have the
+
+00:21:09.880 --> 00:21:12.640
+repository we have the repository layer
+
+00:21:12.640 --> 00:21:14.799
+or the database layer depending on what
+
+00:21:14.799 --> 00:21:16.640
+terminology that you and your team is
+
+00:21:16.640 --> 00:21:19.559
+using the r again takes the data
+
+00:21:19.559 --> 00:21:22.720
+whatever data that needs to be inserted
+
+00:21:22.720 --> 00:21:24.679
+or whatever data that needs to be
+
+00:21:24.679 --> 00:21:26.880
+fetched now all the requirements of the
+
+00:21:26.880 --> 00:21:29.200
+data for example we received
+
+00:21:29.200 --> 00:21:31.559
+the parameter sort from Upstream from
+
+00:21:31.559 --> 00:21:33.760
+our Handler which either has a value
+
+00:21:33.760 --> 00:21:36.960
+name or has a value date it takes the
+
+00:21:36.960 --> 00:21:38.600
+data service layer takes the data from
+
+00:21:38.600 --> 00:21:40.400
+the Handler and it passes the data to
+
+00:21:40.400 --> 00:21:42.559
+the repository layer and the repository
+
+00:21:42.559 --> 00:21:45.840
+layer takes the data and it construct
+
+00:21:45.840 --> 00:21:48.000
+the database query the sole
+
+00:21:48.000 --> 00:21:50.480
+responsibility of repository layer is it
+
+00:21:50.480 --> 00:21:52.200
+takes whatever the data that has to be
+
+00:21:52.200 --> 00:21:54.440
+inserted or it takes all the filtering
+
+00:21:54.440 --> 00:21:56.760
+data the Sorting data whatever data that
+
+00:21:56.760 --> 00:22:00.039
+is needed to fetch dat from database
+
+00:22:00.039 --> 00:22:02.600
+takes all the data it constructs the
+
+00:22:02.600 --> 00:22:04.960
+database query and it returns whatever
+
+00:22:04.960 --> 00:22:06.960
+the result that was return return by the
+
+00:22:06.960 --> 00:22:10.039
+database it has a single responsibility
+
+00:22:10.039 --> 00:22:12.000
+take some data performs a database
+
+00:22:12.000 --> 00:22:14.120
+operation returns it again the
+
+00:22:14.120 --> 00:22:17.159
+requirement is one repository method
+
+00:22:17.159 --> 00:22:19.480
+should only return one kind of data
+
+00:22:19.480 --> 00:22:21.559
+which means let's say uh you have two
+
+00:22:21.559 --> 00:22:24.320
+repository methods one for getting all
+
+00:22:24.320 --> 00:22:27.679
+books and one for getting a single book
+
+00:22:27.679 --> 00:22:30.919
+then ideally you should not pass an
+
+00:22:30.919 --> 00:22:33.279
+optional parameter in the same function
+
+00:22:33.279 --> 00:22:35.240
+and depending on the optional parameter
+
+00:22:35.240 --> 00:22:37.039
+you should not return a single book or
+
+00:22:37.039 --> 00:22:38.559
+you should not return all books you
+
+00:22:38.559 --> 00:22:40.799
+should not do that repository methods
+
+00:22:40.799 --> 00:22:43.000
+have a single responsibility if that
+
+00:22:43.000 --> 00:22:45.919
+repository method uh needs to return all
+
+00:22:45.919 --> 00:22:48.279
+books then it should return all books
+
+00:22:48.279 --> 00:22:50.520
+and if needs to return a single book
+
+00:22:50.520 --> 00:22:52.520
+then it needs to take the idea of that
+
+00:22:52.520 --> 00:22:54.320
+book and it needs to return the single
+
+00:22:54.320 --> 00:22:56.880
+book that's how you should design your
+
+00:22:56.880 --> 00:22:59.919
+repository methods so that the service
+
+00:22:59.919 --> 00:23:02.799
+layer we have the service layer here the
+
+00:23:02.799 --> 00:23:05.360
+service layer has also service layer
+
+00:23:05.360 --> 00:23:07.039
+also has the responsibility to
+
+00:23:07.039 --> 00:23:09.600
+orchestrate which means it can take the
+
+00:23:09.600 --> 00:23:11.559
+different different data that is
+
+00:23:11.559 --> 00:23:12.720
+returned by the different different
+
+00:23:12.720 --> 00:23:15.559
+repository methods and it can like merge
+
+00:23:15.559 --> 00:23:18.080
+those data take the necessary fields for
+
+00:23:18.080 --> 00:23:20.200
+different different results and it can
+
+00:23:20.200 --> 00:23:21.960
+return that data to the Handler okay
+
+00:23:21.960 --> 00:23:23.919
+that's the responsibility of the service
+
+00:23:23.919 --> 00:23:26.640
+layer a service layer can use multiple
+
+00:23:26.640 --> 00:23:29.000
+repository methods it can do different
+
+00:23:29.000 --> 00:23:30.600
+different operations to merge different
+
+00:23:30.600 --> 00:23:32.600
+types of data from the database and ET
+
+00:23:32.600 --> 00:23:34.480
+ET a service layer can do a lot of
+
+00:23:34.480 --> 00:23:37.440
+things inside this a one service method
+
+00:23:37.440 --> 00:23:39.640
+but a repository method should do a
+
+00:23:39.640 --> 00:23:42.039
+single thing is fetch some data
+
+00:23:42.039 --> 00:23:43.600
+depending on the requirements or insert
+
+00:23:43.600 --> 00:23:45.200
+some data depending on the requirement
+
+00:23:45.200 --> 00:23:46.640
+or delete some data depending on the
+
+00:23:46.640 --> 00:23:49.080
+requirement okay and service layer
+
+00:23:49.080 --> 00:23:50.320
+orchestrates different different
+
+00:23:50.320 --> 00:23:53.480
+repository method or it does external
+
+00:23:53.480 --> 00:23:55.480
+API calling it sends notification it
+
+00:23:55.480 --> 00:23:58.679
+sends like an email to your user Etc ET
+
+00:23:58.679 --> 00:24:00.840
+it does everything that an API needs to
+
+00:24:00.840 --> 00:24:04.320
+do all the actual processing of the API
+
+00:24:04.320 --> 00:24:08.080
+happens in the service layer handlers
+
+00:24:08.080 --> 00:24:10.480
+deal with data formats the input data
+
+00:24:10.480 --> 00:24:13.000
+formats the output data formats the
+
+00:24:13.000 --> 00:24:14.919
+actual processing happens in the service
+
+00:24:14.919 --> 00:24:17.880
+layer all the database calls happens in
+
+00:24:17.880 --> 00:24:19.960
+the repository layer that's how we
+
+00:24:19.960 --> 00:24:23.000
+isolate the three layers okay now the
+
+00:24:23.000 --> 00:24:24.960
+service layer called the repository
+
+00:24:24.960 --> 00:24:27.440
+layer for fetching all the books
+
+00:24:27.440 --> 00:24:29.039
+depending on the S
+
+00:24:29.039 --> 00:24:31.200
+parameter it got the response from the
+
+00:24:31.200 --> 00:24:33.320
+repository layer and it returned that
+
+00:24:33.320 --> 00:24:35.760
+response to our Handler or to our
+
+00:24:35.760 --> 00:24:38.440
+controller and we are back from the
+
+00:24:38.440 --> 00:24:40.120
+service layer the controller layer
+
+00:24:40.120 --> 00:24:43.880
+called the service layer and it returned
+
+00:24:43.880 --> 00:24:45.960
+the data the service layer returned data
+
+00:24:45.960 --> 00:24:47.399
+and now we are back at the controller
+
+00:24:47.399 --> 00:24:51.440
+layer okay now what all happened one we
+
+00:24:51.440 --> 00:24:53.200
+did The Binding of the data from the
+
+00:24:53.200 --> 00:24:55.880
+request in the controller layer we did
+
+00:24:55.880 --> 00:25:00.480
+validations and transformation s okay
+
+00:25:00.480 --> 00:25:03.000
+third thing what did did call service
+
+00:25:03.000 --> 00:25:05.480
+layer which did the actual processing of
+
+00:25:05.480 --> 00:25:09.039
+the data fourth we got the data what the
+
+00:25:09.039 --> 00:25:13.080
+next thing to do send response to the
+
+00:25:13.080 --> 00:25:15.360
+client so as you can see the controller
+
+00:25:15.360 --> 00:25:19.640
+layer actually controls the data flow
+
+00:25:19.640 --> 00:25:21.520
+from client to server from server to
+
+00:25:21.520 --> 00:25:24.720
+client it got the data it did some
+
+00:25:24.720 --> 00:25:26.279
+validation transformation processed the
+
+00:25:26.279 --> 00:25:28.320
+data and now it will send the response
+
+00:25:28.320 --> 00:25:31.320
+an appropriate response back to our user
+
+00:25:31.320 --> 00:25:33.399
+back to the client and depending on the
+
+00:25:33.399 --> 00:25:36.799
+success or failure of the service method
+
+00:25:36.799 --> 00:25:38.880
+whether we were able to process the data
+
+00:25:38.880 --> 00:25:42.679
+or not the controller layer decides on a
+
+00:25:42.679 --> 00:25:45.320
+appropriate response code it can be 200
+
+00:25:45.320 --> 00:25:48.960
+codes uh it can be 200 2011 204
+
+00:25:48.960 --> 00:25:51.440
+depending on the success it can be any
+
+00:25:51.440 --> 00:25:54.640
+of the 200 series codes or if there was
+
+00:25:54.640 --> 00:25:57.799
+a failure then it can also be 400 if it
+
+00:25:57.799 --> 00:26:00.200
+is a class failure it will be 400 if it
+
+00:26:00.200 --> 00:26:03.039
+is a server failure it can also be 500
+
+00:26:03.039 --> 00:26:04.760
+and it is the responsibility of the
+
+00:26:04.760 --> 00:26:06.520
+controller layer to decide an
+
+00:26:06.520 --> 00:26:08.640
+appropriate response code and send an
+
+00:26:08.640 --> 00:26:11.279
+appropriate error message if it was an
+
+00:26:11.279 --> 00:26:13.679
+error or send an appropriate success
+
+00:26:13.679 --> 00:26:16.159
+message with the success data in this
+
+00:26:16.159 --> 00:26:19.440
+case it it will return all the books an
+
+00:26:19.440 --> 00:26:23.200
+array of books with a response code of
+
+00:26:23.200 --> 00:26:25.520
+200 because it it was successfully able
+
+00:26:25.520 --> 00:26:28.480
+to fetch all the books and then it will
+
+00:26:28.480 --> 00:26:31.559
+send the data back to the client that's
+
+00:26:31.559 --> 00:26:34.600
+how the request life cycle looks for a
+
+00:26:34.600 --> 00:26:37.919
+single API call and that's how handlers
+
+00:26:37.919 --> 00:26:41.320
+SL controllers services and repositories
+
+00:26:41.320 --> 00:26:44.559
+integrate or cooperate with each other
+
+00:26:44.559 --> 00:26:47.520
+to process data from a client and send
+
+00:26:47.520 --> 00:26:49.840
+an appropriate response back that's how
+
+00:26:49.840 --> 00:26:52.520
+we that's how cut next up we have
+
+00:26:52.520 --> 00:26:55.720
+middleware in the same context now where
+
+00:26:55.720 --> 00:26:58.840
+do middleware come in in this whole
+
+00:26:58.840 --> 00:27:02.039
+picture of a request life cycle now
+
+00:27:02.039 --> 00:27:03.720
+let's do the whole request life cycle
+
+00:27:03.720 --> 00:27:06.039
+again but this time we'll use middle ver
+
+00:27:06.039 --> 00:27:07.960
+and we'll understand how middle W work
+
+00:27:07.960 --> 00:27:10.480
+and where do they actually come in okay
+
+00:27:10.480 --> 00:27:13.240
+we have a client let's not imagine
+
+00:27:13.240 --> 00:27:15.880
+client now let's say we get the request
+
+00:27:15.880 --> 00:27:19.840
+from a client now the moment we get a
+
+00:27:19.840 --> 00:27:21.919
+request the moment the request uh
+
+00:27:21.919 --> 00:27:24.240
+reaches our entry point the moment the
+
+00:27:24.240 --> 00:27:27.120
+operating system forwards our request to
+
+00:27:27.120 --> 00:27:30.080
+the entry point our server from that
+
+00:27:30.080 --> 00:27:33.240
+moment on we can have different
+
+00:27:33.240 --> 00:27:34.320
+different
+
+00:27:34.320 --> 00:27:36.880
+functions different different functions
+
+00:27:36.880 --> 00:27:39.880
+in between like let's imagine these are
+
+00:27:39.880 --> 00:27:41.880
+break points these are boundaries of
+
+00:27:41.880 --> 00:27:43.640
+different different functions and we can
+
+00:27:43.640 --> 00:27:45.880
+have this function then somewhere we can
+
+00:27:45.880 --> 00:27:49.080
+have our routing route matching stuff
+
+00:27:49.080 --> 00:27:52.360
+where we forward a particular API call
+
+00:27:52.360 --> 00:27:55.360
+depending on which route it wants to go
+
+00:27:55.360 --> 00:27:58.760
+we can have routing here then again
+
+00:27:58.760 --> 00:28:01.120
+after routing we can also have middle
+
+00:28:01.120 --> 00:28:03.720
+wees here right these are just different
+
+00:28:03.720 --> 00:28:05.679
+different boundaries here then we'll
+
+00:28:05.679 --> 00:28:10.320
+have our Handler service repository
+
+00:28:10.320 --> 00:28:13.399
+access then after this also we can have
+
+00:28:13.399 --> 00:28:17.200
+middle here until the response is sent
+
+00:28:17.200 --> 00:28:19.919
+back to the client now let's imagine
+
+00:28:19.919 --> 00:28:22.519
+What's Happening Here what are these
+
+00:28:22.519 --> 00:28:25.000
+boundaries okay we have this boundaries
+
+00:28:25.000 --> 00:28:26.840
+we we are already familiar about this
+
+00:28:26.840 --> 00:28:29.240
+part we are doing a routing here and
+
+00:28:29.240 --> 00:28:32.480
+this part we that we just saw that the
+
+00:28:32.480 --> 00:28:34.640
+Handler takes the request it takes out
+
+00:28:34.640 --> 00:28:37.240
+the unnecessary data it does validation
+
+00:28:37.240 --> 00:28:38.640
+transformation it calls the service
+
+00:28:38.640 --> 00:28:40.679
+layer service layer does the processing
+
+00:28:40.679 --> 00:28:42.240
+by using the repository layer for
+
+00:28:42.240 --> 00:28:44.760
+database operations then it sends the
+
+00:28:44.760 --> 00:28:46.600
+response back then the Handler sends the
+
+00:28:46.600 --> 00:28:49.600
+response back to the client we already
+
+00:28:49.600 --> 00:28:52.080
+understood this part and this part now
+
+00:28:52.080 --> 00:28:53.720
+what are these things what are these
+
+00:28:53.720 --> 00:28:57.120
+functions that are coming in between we
+
+00:28:57.120 --> 00:29:00.039
+call these functions middle ver and from
+
+00:29:00.039 --> 00:29:03.399
+the name you can take some meaning out
+
+00:29:03.399 --> 00:29:06.440
+of it that these functions are supposed
+
+00:29:06.440 --> 00:29:09.320
+to be executed somewhere in the middle
+
+00:29:09.320 --> 00:29:11.720
+somewhere in the middle of what in the
+
+00:29:11.720 --> 00:29:13.640
+middle of these things in the middle of
+
+00:29:13.640 --> 00:29:16.000
+routing in the middle of Handler
+
+00:29:16.000 --> 00:29:17.600
+services and repositories and in the
+
+00:29:17.600 --> 00:29:19.440
+middle of sending the response back to
+
+00:29:19.440 --> 00:29:21.880
+the client these functions are executed
+
+00:29:21.880 --> 00:29:25.320
+in the middle boundaries of different
+
+00:29:25.320 --> 00:29:27.200
+different execution environments or
+
+00:29:27.200 --> 00:29:29.559
+different different exec context that's
+
+00:29:29.559 --> 00:29:32.760
+why they are called middlewares now why
+
+00:29:32.760 --> 00:29:35.640
+do we use them what do they actually do
+
+00:29:35.640 --> 00:29:39.039
+middlewares also like normal handlers
+
+00:29:39.039 --> 00:29:41.679
+that we have already discussed that an
+
+00:29:41.679 --> 00:29:44.600
+Handler typically a Handler receives two
+
+00:29:44.600 --> 00:29:49.000
+things a request and a response by
+
+00:29:49.000 --> 00:29:52.080
+default in its parameters which is
+
+00:29:52.080 --> 00:29:54.840
+provided by our programming language or
+
+00:29:54.840 --> 00:29:57.480
+our framework or our library whatever
+
+00:29:57.480 --> 00:29:59.399
+that we are using using to build our
+
+00:29:59.399 --> 00:30:02.279
+server these two objects request object
+
+00:30:02.279 --> 00:30:05.799
+and the response object that is provided
+
+00:30:05.799 --> 00:30:09.360
+to the Handler by default by the runtime
+
+00:30:09.360 --> 00:30:12.080
+environment in case of middlewares also
+
+00:30:12.080 --> 00:30:13.840
+since these are also one kind of
+
+00:30:13.840 --> 00:30:18.200
+handlers but with a one additional
+
+00:30:18.200 --> 00:30:20.720
+capability these also get a request
+
+00:30:20.720 --> 00:30:23.320
+these also get a response object but
+
+00:30:23.320 --> 00:30:26.320
+these also get another thing called next
+
+00:30:26.320 --> 00:30:29.320
+next is a function and we'll come back
+
+00:30:29.320 --> 00:30:32.640
+to next soon these are the three things
+
+00:30:32.640 --> 00:30:35.320
+a typical middleware gets by default
+
+00:30:35.320 --> 00:30:37.200
+from the runtime from the language run
+
+00:30:37.200 --> 00:30:39.000
+time it gets three things one the
+
+00:30:39.000 --> 00:30:40.919
+request object one the response object
+
+00:30:40.919 --> 00:30:43.000
+to modifying the response and stuff and
+
+00:30:43.000 --> 00:30:45.679
+one is the next function and the use of
+
+00:30:45.679 --> 00:30:47.840
+next function is we have these
+
+00:30:47.840 --> 00:30:50.200
+boundaries that we saw that there can be
+
+00:30:50.200 --> 00:30:51.679
+one middleware there can be another
+
+00:30:51.679 --> 00:30:53.919
+middleware and then there is the routing
+
+00:30:53.919 --> 00:30:56.360
+then there is the multiple middle here
+
+00:30:56.360 --> 00:30:58.519
+or there cannot be a middle from the
+
+00:30:58.519 --> 00:31:01.679
+routing we can straight up go to Handler
+
+00:31:01.679 --> 00:31:04.000
+right we can also skip these middlewares
+
+00:31:04.000 --> 00:31:06.720
+all the middle Wares are optional that's
+
+00:31:06.720 --> 00:31:07.760
+something you have to keep in mind
+
+00:31:07.760 --> 00:31:10.320
+middlewares are optional functions that
+
+00:31:10.320 --> 00:31:12.320
+depending on your requirement that you
+
+00:31:12.320 --> 00:31:15.279
+can Implement that you can execute these
+
+00:31:15.279 --> 00:31:17.279
+things may be there and they may not be
+
+00:31:17.279 --> 00:31:19.840
+there okay depending on your requirement
+
+00:31:19.840 --> 00:31:22.840
+middlewares receive three objects which
+
+00:31:22.840 --> 00:31:25.440
+are request response and next next is a
+
+00:31:25.440 --> 00:31:27.919
+function which is basically passes the
+
+00:31:27.919 --> 00:31:30.440
+the execution from one middleware to the
+
+00:31:30.440 --> 00:31:32.639
+next middleware to cross this boundary
+
+00:31:32.639 --> 00:31:34.519
+from one middleware to next middleware
+
+00:31:34.519 --> 00:31:36.639
+the runtime gives us one function called
+
+00:31:36.639 --> 00:31:39.960
+Next and as the name sounds we are just
+
+00:31:39.960 --> 00:31:42.399
+proceeding to the next mid l or the next
+
+00:31:42.399 --> 00:31:46.360
+execution function we cannot always say
+
+00:31:46.360 --> 00:31:49.240
+the next middleware because if we focus
+
+00:31:49.240 --> 00:31:51.880
+on this execution this is going from one
+
+00:31:51.880 --> 00:31:54.840
+middleware to our routing or if you
+
+00:31:54.840 --> 00:31:57.480
+focus on here this going from one
+
+00:31:57.480 --> 00:32:00.200
+middleware to our handl that's why next
+
+00:32:00.200 --> 00:32:02.480
+function passes the execution to the
+
+00:32:02.480 --> 00:32:05.720
+next context whatever context next is
+
+00:32:05.720 --> 00:32:08.000
+supposed to process the request or is
+
+00:32:08.000 --> 00:32:10.440
+supposed to process the response next
+
+00:32:10.440 --> 00:32:13.760
+function call that okay that's the use
+
+00:32:13.760 --> 00:32:15.360
+of next function it just passes the
+
+00:32:15.360 --> 00:32:18.200
+execution to the next processing context
+
+00:32:18.200 --> 00:32:23.159
+that's all about next okay now since a
+
+00:32:23.159 --> 00:32:25.519
+middleware receives a request object and
+
+00:32:25.519 --> 00:32:27.919
+a response object you can already
+
+00:32:27.919 --> 00:32:31.720
+imagine that a middleware can take out
+
+00:32:31.720 --> 00:32:34.600
+values from your request and it can send
+
+00:32:34.600 --> 00:32:36.840
+a response back to the client from this
+
+00:32:36.840 --> 00:32:39.960
+point only the request may not reach our
+
+00:32:39.960 --> 00:32:43.320
+routing part the request may not reach
+
+00:32:43.320 --> 00:32:45.399
+after the routing algorithm and it may
+
+00:32:45.399 --> 00:32:48.240
+not reach to the handlers Which is far
+
+00:32:48.240 --> 00:32:50.399
+ahead in the request life cycle this
+
+00:32:50.399 --> 00:32:53.000
+middleware can do some logic and it can
+
+00:32:53.000 --> 00:32:55.159
+send a response back to the client from
+
+00:32:55.159 --> 00:32:58.000
+this point on so okay because it
+
+00:32:58.000 --> 00:33:00.159
+receives a response object from the
+
+00:33:00.159 --> 00:33:03.039
+runtime that is the capability of a
+
+00:33:03.039 --> 00:33:05.480
+middleware it can take values out from
+
+00:33:05.480 --> 00:33:08.039
+request it can modify the values of the
+
+00:33:08.039 --> 00:33:10.039
+request and it can also send back a
+
+00:33:10.039 --> 00:33:12.000
+response to the client that's the
+
+00:33:12.000 --> 00:33:14.840
+capabilities of a middleware now why do
+
+00:33:14.840 --> 00:33:17.679
+we use middlewares okay why not do
+
+00:33:17.679 --> 00:33:20.679
+everything in the handlers only why do
+
+00:33:20.679 --> 00:33:23.159
+we use different different things now
+
+00:33:23.159 --> 00:33:25.480
+the obvious answer is because the same
+
+00:33:25.480 --> 00:33:27.440
+reason we use functions why do we use
+
+00:33:27.440 --> 00:33:30.399
+functions so that we don't have to write
+
+00:33:30.399 --> 00:33:33.840
+the same set of lines the same set of
+
+00:33:33.840 --> 00:33:36.760
+lines of execution all the time in
+
+00:33:36.760 --> 00:33:39.519
+different different places we can just
+
+00:33:39.519 --> 00:33:42.720
+write those few lines in one function we
+
+00:33:42.720 --> 00:33:45.480
+can pack that in in one environment then
+
+00:33:45.480 --> 00:33:47.559
+we can call that function again and
+
+00:33:47.559 --> 00:33:49.840
+again in different different places
+
+00:33:49.840 --> 00:33:52.440
+depending on our requirement you can
+
+00:33:52.440 --> 00:33:54.600
+pass different different parameter to it
+
+00:33:54.600 --> 00:33:56.760
+and change the order of the execution or
+
+00:33:56.760 --> 00:33:59.440
+the uh result of the execution but we
+
+00:33:59.440 --> 00:34:00.919
+can reuse that code in different
+
+00:34:00.919 --> 00:34:02.600
+different places that's the reason we
+
+00:34:02.600 --> 00:34:05.799
+use functions in programming same way we
+
+00:34:05.799 --> 00:34:09.079
+use middleware so that we can do some
+
+00:34:09.079 --> 00:34:11.960
+logic in our whole API request life
+
+00:34:11.960 --> 00:34:14.960
+cycle again and again in different
+
+00:34:14.960 --> 00:34:18.079
+different request so as a backend
+
+00:34:18.079 --> 00:34:21.440
+application your app receives thousands
+
+00:34:21.440 --> 00:34:23.839
+or depending on the scale depending on
+
+00:34:23.839 --> 00:34:26.480
+the popularity of your platform it might
+
+00:34:26.480 --> 00:34:28.440
+be receiving thousands and millions and
+
+00:34:28.440 --> 00:34:30.200
+billions of requests every day and
+
+00:34:30.200 --> 00:34:32.159
+because of that you have to do some kind
+
+00:34:32.159 --> 00:34:33.919
+of common operations you have to do some
+
+00:34:33.919 --> 00:34:36.399
+kind of uh security operations logging
+
+00:34:36.399 --> 00:34:39.159
+operations and authentication operations
+
+00:34:39.159 --> 00:34:41.520
+and data passing operations for all
+
+00:34:41.520 --> 00:34:44.760
+those requests now you also as a huge
+
+00:34:44.760 --> 00:34:46.560
+backend application you also have
+
+00:34:46.560 --> 00:34:49.599
+hundreds and sometimes thousands of API
+
+00:34:49.599 --> 00:34:52.200
+end points now for each API endpoint you
+
+00:34:52.200 --> 00:34:53.760
+will have handlers there is no way
+
+00:34:53.760 --> 00:34:55.200
+avoiding that you have to write
+
+00:34:55.200 --> 00:34:56.800
+different different handlers for
+
+00:34:56.800 --> 00:34:59.040
+different different API points that is
+
+00:34:59.040 --> 00:35:01.920
+there now if we don't have middlewares
+
+00:35:01.920 --> 00:35:05.160
+we have to perform the same set of
+
+00:35:05.160 --> 00:35:07.480
+operations for each Handler we have to
+
+00:35:07.480 --> 00:35:10.839
+duplicate that code for each Handler and
+
+00:35:10.839 --> 00:35:13.680
+at this point you might also say that we
+
+00:35:13.680 --> 00:35:15.599
+can write a function and we can call
+
+00:35:15.599 --> 00:35:18.359
+that function in every Handler you can
+
+00:35:18.359 --> 00:35:20.640
+do that but this that is still some kind
+
+00:35:20.640 --> 00:35:23.200
+of duplication that you have to call
+
+00:35:23.200 --> 00:35:25.720
+that function in every Handler that is
+
+00:35:25.720 --> 00:35:28.040
+the reason to minimize that code
+
+00:35:28.040 --> 00:35:31.079
+duplication to minimize that redundancy
+
+00:35:31.079 --> 00:35:34.240
+we delegate the responsibility of
+
+00:35:34.240 --> 00:35:36.400
+dealing with some common operations
+
+00:35:36.400 --> 00:35:37.880
+whether it is security whether it is
+
+00:35:37.880 --> 00:35:39.400
+logging whether it is Data passing
+
+00:35:39.400 --> 00:35:41.680
+whether it is compression all these
+
+00:35:41.680 --> 00:35:43.720
+different different common operations we
+
+00:35:43.720 --> 00:35:46.240
+delegate those parts to a different
+
+00:35:46.240 --> 00:35:48.920
+component of our request life cycle and
+
+00:35:48.920 --> 00:35:51.079
+we call that middleware functions
+
+00:35:51.079 --> 00:35:52.760
+middleware functions because they will
+
+00:35:52.760 --> 00:35:54.720
+be placed in the middle before it
+
+00:35:54.720 --> 00:35:56.440
+reaches the appropriate component before
+
+00:35:56.440 --> 00:35:58.520
+it reaches the Handler
+
+00:35:58.520 --> 00:36:00.720
+and they will do these common operations
+
+00:36:00.720 --> 00:36:02.560
+and depending on the result of those
+
+00:36:02.560 --> 00:36:04.880
+operations it can they can even send a
+
+00:36:04.880 --> 00:36:06.760
+response back to the client before that
+
+00:36:06.760 --> 00:36:09.280
+request reaches our handlers so that we
+
+00:36:09.280 --> 00:36:12.359
+don't waste our precious server
+
+00:36:12.359 --> 00:36:15.359
+resources that's I use middleware number
+
+00:36:15.359 --> 00:36:18.720
+one uh requirement being to reduce code
+
+00:36:18.720 --> 00:36:20.800
+duplication now the second thing to keep
+
+00:36:20.800 --> 00:36:24.280
+in mind is the order of middleware is
+
+00:36:24.280 --> 00:36:26.440
+important this order is important
+
+00:36:26.440 --> 00:36:29.319
+because as a request from our client
+
+00:36:29.319 --> 00:36:31.440
+reaches here at the enter point and
+
+00:36:31.440 --> 00:36:33.480
+starting from this every middleware
+
+00:36:33.480 --> 00:36:36.119
+using next function passes the execution
+
+00:36:36.119 --> 00:36:38.119
+to the next middleware okay it passes
+
+00:36:38.119 --> 00:36:39.599
+this to the next middleware then it
+
+00:36:39.599 --> 00:36:41.480
+passes to routing then routing passes
+
+00:36:41.480 --> 00:36:43.440
+the execution to the next middleware
+
+00:36:43.440 --> 00:36:46.720
+then then then then then then until a
+
+00:36:46.720 --> 00:36:48.880
+response is sent back to the client this
+
+00:36:48.880 --> 00:36:52.119
+all happens using the next MW can use
+
+00:36:52.119 --> 00:36:53.920
+next function to pass the execution to
+
+00:36:53.920 --> 00:36:56.400
+the next middle if there is one this
+
+00:36:56.400 --> 00:36:59.200
+order of passing the execution to all
+
+00:36:59.200 --> 00:37:00.760
+the different different middle is
+
+00:37:00.760 --> 00:37:03.319
+important that's how our request will be
+
+00:37:03.319 --> 00:37:05.839
+processed the order is important now
+
+00:37:05.839 --> 00:37:08.880
+these are some examples where we use
+
+00:37:08.880 --> 00:37:10.680
+middleware typically in a backend
+
+00:37:10.680 --> 00:37:12.839
+application for let's say security
+
+00:37:12.839 --> 00:37:15.599
+purpose security purpose can be let's
+
+00:37:15.599 --> 00:37:16.599
+say we have different different
+
+00:37:16.599 --> 00:37:18.960
+materials let's say we have course then
+
+00:37:18.960 --> 00:37:20.560
+we have
+
+00:37:20.560 --> 00:37:24.280
+security headers to add security headers
+
+00:37:24.280 --> 00:37:26.160
+then we have authentication middleware
+
+00:37:26.160 --> 00:37:28.200
+then we have rate limit
+
+00:37:28.200 --> 00:37:30.240
+let's see what each of these middlewares
+
+00:37:30.240 --> 00:37:32.000
+do then we'll understand why they are a
+
+00:37:32.000 --> 00:37:33.880
+middleware instead of a common function
+
+00:37:33.880 --> 00:37:36.160
+we have already understood course uh
+
+00:37:36.160 --> 00:37:39.000
+course U is basically a security
+
+00:37:39.000 --> 00:37:41.160
+mechanism a privacy mechanism followed
+
+00:37:41.160 --> 00:37:44.160
+by the browsers which states that your
+
+00:37:44.160 --> 00:37:46.160
+application that is running in the
+
+00:37:46.160 --> 00:37:49.800
+browser cannot access resources outside
+
+00:37:49.800 --> 00:37:52.200
+of your own origin which means if you
+
+00:37:52.200 --> 00:37:54.280
+have domain example.com then you can
+
+00:37:54.280 --> 00:37:57.560
+only access resources from example.com
+
+00:37:57.560 --> 00:38:00.319
+that is a restriction browser poses on
+
+00:38:00.319 --> 00:38:04.280
+you as a client now to um bypass that
+
+00:38:04.280 --> 00:38:06.880
+not bypass necessarily but if the
+
+00:38:06.880 --> 00:38:08.720
+resource the remote resource sends a
+
+00:38:08.720 --> 00:38:10.440
+header remote resource sends an
+
+00:38:10.440 --> 00:38:13.240
+appropriate header which says that your
+
+00:38:13.240 --> 00:38:16.440
+client is allowed to access the
+
+00:38:16.440 --> 00:38:19.160
+resources from this server in that case
+
+00:38:19.160 --> 00:38:21.960
+the browser won't block the response
+
+00:38:21.960 --> 00:38:24.400
+won't block that request that's why we
+
+00:38:24.400 --> 00:38:27.160
+have course so that we can limit what
+
+00:38:27.160 --> 00:38:30.079
+kind of clients at least web apps can
+
+00:38:30.079 --> 00:38:33.319
+communicate with our servers okay now on
+
+00:38:33.319 --> 00:38:36.079
+the server side what happens is your
+
+00:38:36.079 --> 00:38:38.400
+server gets the request from the client
+
+00:38:38.400 --> 00:38:40.680
+and it has to check the origin of the
+
+00:38:40.680 --> 00:38:43.119
+request where it is coming from that is
+
+00:38:43.119 --> 00:38:45.599
+automatically given to us by our runtime
+
+00:38:45.599 --> 00:38:48.880
+we receive an origin value from where
+
+00:38:48.880 --> 00:38:51.839
+the request is coming from and depending
+
+00:38:51.839 --> 00:38:54.920
+on the origin value and depending on
+
+00:38:54.920 --> 00:38:57.440
+what are the origins that we are
+
+00:38:57.440 --> 00:39:00.640
+allowing to communicate with us we can
+
+00:39:00.640 --> 00:39:03.280
+set some headers if it is an allowed
+
+00:39:03.280 --> 00:39:06.240
+origin that is if it is the front end
+
+00:39:06.240 --> 00:39:08.520
+domain that is our frontend platform
+
+00:39:08.520 --> 00:39:10.079
+that is trying to communicate with our
+
+00:39:10.079 --> 00:39:12.000
+backend platform if that condition is
+
+00:39:12.000 --> 00:39:15.040
+true if it is our frontend platform in
+
+00:39:15.040 --> 00:39:18.520
+that case we want to add the appropriate
+
+00:39:18.520 --> 00:39:20.280
+headers we have covered this whole
+
+00:39:20.280 --> 00:39:22.920
+workflow in our HTTP video right in the
+
+00:39:22.920 --> 00:39:24.960
+back end from first principles uh
+
+00:39:24.960 --> 00:39:26.760
+playlist that you can watch to
+
+00:39:26.760 --> 00:39:28.760
+understand how the course flow works we
+
+00:39:28.760 --> 00:39:30.400
+don't want to go too deep into this
+
+00:39:30.400 --> 00:39:33.440
+since it is about a different topic now
+
+00:39:33.440 --> 00:39:35.839
+you want to add this particular headers
+
+00:39:35.839 --> 00:39:38.800
+that will tell the browsers that it is
+
+00:39:38.800 --> 00:39:41.160
+allowed this request should be allowed
+
+00:39:41.160 --> 00:39:44.079
+in the same origin policy now we want
+
+00:39:44.079 --> 00:39:46.119
+that to happen if the origin matches our
+
+00:39:46.119 --> 00:39:48.400
+frontend origin if that condition passes
+
+00:39:48.400 --> 00:39:51.079
+through we and want to add those headers
+
+00:39:51.079 --> 00:39:53.319
+and then we want to pass that on to the
+
+00:39:53.319 --> 00:39:55.480
+next middleware as we have already seen
+
+00:39:55.480 --> 00:39:56.839
+as we have already seen here each
+
+00:39:56.839 --> 00:39:58.680
+middleware does something and passes
+
+00:39:58.680 --> 00:40:00.560
+that request to the next middleware or
+
+00:40:00.560 --> 00:40:02.119
+it can send the response back to the
+
+00:40:02.119 --> 00:40:04.599
+client at this point in the course
+
+00:40:04.599 --> 00:40:07.359
+middleware what happens it gets the
+
+00:40:07.359 --> 00:40:09.280
+request it takes out the origin It
+
+00:40:09.280 --> 00:40:11.359
+checks if it is our front end domain if
+
+00:40:11.359 --> 00:40:15.200
+it is our front end domain it adds some
+
+00:40:15.200 --> 00:40:18.319
+headers to our response to our response
+
+00:40:18.319 --> 00:40:20.480
+object it adds our some response headers
+
+00:40:20.480 --> 00:40:23.160
+that there is the allowed Origins and
+
+00:40:23.160 --> 00:40:26.240
+Etc then it passes that to the next
+
+00:40:26.240 --> 00:40:27.839
+execution environment or for the next
+
+00:40:27.839 --> 00:40:30.400
+middleware okay if it does not match
+
+00:40:30.400 --> 00:40:32.920
+then we don't add any headers and the
+
+00:40:32.920 --> 00:40:34.400
+browser will block the request by
+
+00:40:34.400 --> 00:40:36.480
+default when we send the response back
+
+00:40:36.480 --> 00:40:39.359
+to the client okay now the question is
+
+00:40:39.359 --> 00:40:41.240
+why did we make this as a middleware
+
+00:40:41.240 --> 00:40:44.480
+because this is a function that needs to
+
+00:40:44.480 --> 00:40:47.160
+happen that needs to get executed for
+
+00:40:47.160 --> 00:40:51.520
+each API call that our server will
+
+00:40:51.520 --> 00:40:54.079
+receive that is the first requirement we
+
+00:40:54.079 --> 00:40:56.400
+want to reduce the code duplication it
+
+00:40:56.400 --> 00:40:58.319
+needs to deal with the request object or
+
+00:40:58.319 --> 00:41:00.800
+the response object in this case it it
+
+00:41:00.800 --> 00:41:03.000
+deals with both it takes the origin out
+
+00:41:03.000 --> 00:41:04.520
+of the request it modifies the response
+
+00:41:04.520 --> 00:41:06.319
+headers that is a second requirement
+
+00:41:06.319 --> 00:41:08.200
+there is some code that needs to run for
+
+00:41:08.200 --> 00:41:09.920
+each request and it needs to deal with
+
+00:41:09.920 --> 00:41:12.000
+the request and response object that's
+
+00:41:12.000 --> 00:41:14.760
+why me made this a middleware so that we
+
+00:41:14.760 --> 00:41:17.839
+don't have to do this for each Handler
+
+00:41:17.839 --> 00:41:20.319
+okay this is the perfect requirement for
+
+00:41:20.319 --> 00:41:22.800
+a middleware that's why course is
+
+00:41:22.800 --> 00:41:24.720
+usually implemented in the middleware
+
+00:41:24.720 --> 00:41:27.760
+layer not in the Handler layer okay
+
+00:41:27.760 --> 00:41:30.359
+similarly we have security headers from
+
+00:41:30.359 --> 00:41:32.200
+the server we can set different
+
+00:41:32.200 --> 00:41:33.800
+different security headers for example
+
+00:41:33.800 --> 00:41:36.920
+content security policy etc etc and we
+
+00:41:36.920 --> 00:41:40.079
+want to set that for each API call that
+
+00:41:40.079 --> 00:41:43.040
+we receive that's why we also made this
+
+00:41:43.040 --> 00:41:45.880
+a middleware it gets the request it adds
+
+00:41:45.880 --> 00:41:47.960
+the appropriate security headers and it
+
+00:41:47.960 --> 00:41:50.359
+forwards that to the next middleware
+
+00:41:50.359 --> 00:41:51.839
+similarly we have
+
+00:41:51.839 --> 00:41:54.040
+authentication we make authentication as
+
+00:41:54.040 --> 00:41:56.319
+a middleware because we don't want to
+
+00:41:56.319 --> 00:41:58.960
+duplicate the function of getting the
+
+00:41:58.960 --> 00:42:01.480
+token uh usually when we authenticate we
+
+00:42:01.480 --> 00:42:03.240
+take the token if you have seen the
+
+00:42:03.240 --> 00:42:04.920
+authentication authorization video in
+
+00:42:04.920 --> 00:42:06.880
+the pack in from first principles
+
+00:42:06.880 --> 00:42:08.880
+playlist then you'll understand this
+
+00:42:08.880 --> 00:42:11.400
+usually in authentication we take some
+
+00:42:11.400 --> 00:42:14.319
+kind of token can be JW it can be S ID
+
+00:42:14.319 --> 00:42:17.800
+Etc from the request object and from the
+
+00:42:17.800 --> 00:42:20.240
+headers or from the payload or whatever
+
+00:42:20.240 --> 00:42:22.960
+your implementation is we do some kind
+
+00:42:22.960 --> 00:42:25.839
+of logic to verify whether it is proper
+
+00:42:25.839 --> 00:42:27.599
+credentials or not whether it is a
+
+00:42:27.599 --> 00:42:30.280
+proper token or not depending on the
+
+00:42:30.280 --> 00:42:32.760
+success or failure of that if it is a
+
+00:42:32.760 --> 00:42:37.520
+failure then we send a 401 unauthorized
+
+00:42:37.520 --> 00:42:40.119
+error code to the client right from here
+
+00:42:40.119 --> 00:42:42.000
+without going to our Handler layers
+
+00:42:42.000 --> 00:42:44.040
+without forwarding the request to the
+
+00:42:44.040 --> 00:42:47.559
+next middleware we immediately send an
+
+00:42:47.559 --> 00:42:49.680
+error code back to the client and we
+
+00:42:49.680 --> 00:42:52.160
+terminate the request right there or if
+
+00:42:52.160 --> 00:42:54.160
+it was a success what we do we
+
+00:42:54.160 --> 00:42:56.559
+authenticate we take out whatever
+
+00:42:56.559 --> 00:42:59.160
+details is is needed for example the
+
+00:42:59.160 --> 00:43:03.359
+user ID or the permission or the role of
+
+00:43:03.359 --> 00:43:05.559
+the user whether the user is admin or
+
+00:43:05.559 --> 00:43:09.319
+not etc etc we take this we add this to
+
+00:43:09.319 --> 00:43:11.520
+our request context and that's the
+
+00:43:11.520 --> 00:43:13.760
+reason the request context is our next
+
+00:43:13.760 --> 00:43:15.839
+topic of discussion we add this
+
+00:43:15.839 --> 00:43:17.680
+information to our request context and
+
+00:43:17.680 --> 00:43:19.760
+we forward it to our next middleware we
+
+00:43:19.760 --> 00:43:22.240
+don't um send the response back to the
+
+00:43:22.240 --> 00:43:25.160
+client immediately that we do only in
+
+00:43:25.160 --> 00:43:27.720
+case of failures that's the reason we
+
+00:43:27.720 --> 00:43:29.960
+make authentication as a middleware so
+
+00:43:29.960 --> 00:43:32.800
+that for each request and for each
+
+00:43:32.800 --> 00:43:35.720
+request it verifies the credentials or
+
+00:43:35.720 --> 00:43:38.400
+the token and accordingly it terminates
+
+00:43:38.400 --> 00:43:40.760
+the execution or it passes the execution
+
+00:43:40.760 --> 00:43:42.920
+with the appropriate metadata like user
+
+00:43:42.920 --> 00:43:45.520
+ID and user role to the next middleware
+
+00:43:45.520 --> 00:43:47.800
+similarly rate limits rate limits we
+
+00:43:47.800 --> 00:43:50.880
+Implement so that one client cannot do a
+
+00:43:50.880 --> 00:43:54.280
+lot of request in a short amount of time
+
+00:43:54.280 --> 00:43:57.280
+we pred decide a reasonable number
+
+00:43:57.280 --> 00:44:00.559
+request that a client can send in a
+
+00:44:00.559 --> 00:44:03.440
+particular period and we add a
+
+00:44:03.440 --> 00:44:05.839
+middleware which checks that we do that
+
+00:44:05.839 --> 00:44:08.640
+with IP addresses we check that whether
+
+00:44:08.640 --> 00:44:11.079
+this IP address has made more than 30
+
+00:44:11.079 --> 00:44:13.440
+API calls in the last 2 seconds
+
+00:44:13.440 --> 00:44:14.880
+something like that we decide the
+
+00:44:14.880 --> 00:44:17.040
+threshold ourselves we decide the
+
+00:44:17.040 --> 00:44:19.319
+thresholds of the time and what time
+
+00:44:19.319 --> 00:44:21.599
+period we want to check we also decide
+
+00:44:21.599 --> 00:44:23.559
+the threshold of the API calls whether
+
+00:44:23.559 --> 00:44:25.680
+it is 30 API calls whether it is 500 API
+
+00:44:25.680 --> 00:44:28.400
+calls etc etc and according to that we
+
+00:44:28.400 --> 00:44:30.720
+Implement our rate limit if the client
+
+00:44:30.720 --> 00:44:33.160
+exceeds the limit what we do we send an
+
+00:44:33.160 --> 00:44:34.960
+error code of
+
+00:44:34.960 --> 00:44:37.520
+429 which basically we send when there
+
+00:44:37.520 --> 00:44:39.760
+are too many requests from the client we
+
+00:44:39.760 --> 00:44:41.880
+send an error code of 4 to9 back to the
+
+00:44:41.880 --> 00:44:43.640
+client saying there are too many rquest
+
+00:44:43.640 --> 00:44:46.319
+in the short period of time if the
+
+00:44:46.319 --> 00:44:48.160
+client has not exceeded the limits then
+
+00:44:48.160 --> 00:44:50.839
+we pass the execution to the next middle
+
+00:44:50.839 --> 00:44:53.640
+a using the next function okay that's
+
+00:44:53.640 --> 00:44:55.640
+how that's some of the examples of the
+
+00:44:55.640 --> 00:44:58.200
+security medal similarly we have logging
+
+00:44:58.200 --> 00:44:59.680
+middlewares and monitoring logging
+
+00:44:59.680 --> 00:45:01.680
+middlewares logging and monitoring
+
+00:45:01.680 --> 00:45:04.160
+middlewares which basically every time
+
+00:45:04.160 --> 00:45:06.440
+we get an HTTP request let's say we got
+
+00:45:06.440 --> 00:45:09.079
+got a get request okay we can do some
+
+00:45:09.079 --> 00:45:11.240
+kind of logging in our server uh in our
+
+00:45:11.240 --> 00:45:15.160
+terminal or whether a log file so that
+
+00:45:15.160 --> 00:45:17.680
+we can later on it helps us debug
+
+00:45:17.680 --> 00:45:20.760
+information it helps us in reports ET
+
+00:45:20.760 --> 00:45:22.640
+Etc to track different different
+
+00:45:22.640 --> 00:45:24.920
+parameters for each request this
+
+00:45:24.920 --> 00:45:26.599
+middleware gets different different
+
+00:45:26.599 --> 00:45:28.200
+parameters out of that request for
+
+00:45:28.200 --> 00:45:30.359
+example what is the path we are trying
+
+00:45:30.359 --> 00:45:33.400
+to access which is users uh what is the
+
+00:45:33.400 --> 00:45:36.319
+request method which is get what are the
+
+00:45:36.319 --> 00:45:37.680
+query parameters what is the request
+
+00:45:37.680 --> 00:45:40.040
+board ET we can log a lot of information
+
+00:45:40.040 --> 00:45:42.000
+for each request so that it's easier to
+
+00:45:42.000 --> 00:45:45.319
+deug and it's easier to audit and etc
+
+00:45:45.319 --> 00:45:47.760
+etc okay that is the example of logging
+
+00:45:47.760 --> 00:45:50.000
+middle we also have Global error
+
+00:45:50.000 --> 00:45:52.200
+handling and this is very important uh
+
+00:45:52.200 --> 00:45:53.720
+you feel every backend application
+
+00:45:53.720 --> 00:45:55.559
+should some kind of should have some
+
+00:45:55.559 --> 00:45:57.720
+kind of global error handling so that
+
+00:45:57.720 --> 00:46:00.720
+what happens it does not matter uh at
+
+00:46:00.720 --> 00:46:03.440
+what point some error occurs in your
+
+00:46:03.440 --> 00:46:05.240
+application it can happen in the Handler
+
+00:46:05.240 --> 00:46:06.880
+layer it can happen in the service layer
+
+00:46:06.880 --> 00:46:08.720
+or it can happen in any of the
+
+00:46:08.720 --> 00:46:10.800
+middlewares that are executing in
+
+00:46:10.800 --> 00:46:12.119
+between in between different different
+
+00:46:12.119 --> 00:46:14.200
+function boundaries in all these
+
+00:46:14.200 --> 00:46:15.160
+different different execution
+
+00:46:15.160 --> 00:46:17.040
+environments does not matter at what
+
+00:46:17.040 --> 00:46:20.480
+point an error occurs this middle lay
+
+00:46:20.480 --> 00:46:22.359
+can get that error it will get that
+
+00:46:22.359 --> 00:46:25.000
+error uh that generic error whatever
+
+00:46:25.000 --> 00:46:28.440
+happened and from that what it can do it
+
+00:46:28.440 --> 00:46:30.800
+can find out whether this is a client
+
+00:46:30.800 --> 00:46:32.760
+error or not we can Define different
+
+00:46:32.760 --> 00:46:34.119
+different parameters or different
+
+00:46:34.119 --> 00:46:36.319
+different fields inside the errors to
+
+00:46:36.319 --> 00:46:38.640
+indicate whether this error was a client
+
+00:46:38.640 --> 00:46:40.480
+error or this was a server error
+
+00:46:40.480 --> 00:46:41.920
+something went wrong in our server
+
+00:46:41.920 --> 00:46:44.400
+execution depending on that it can send
+
+00:46:44.400 --> 00:46:48.520
+a 400 errors or 500 errors and it can
+
+00:46:48.520 --> 00:46:51.359
+send a properly structured error message
+
+00:46:51.359 --> 00:46:54.119
+which usually has a message or some kind
+
+00:46:54.119 --> 00:46:56.440
+of code so that the front end can render
+
+00:46:56.440 --> 00:46:58.559
+different different uh userfriendly
+
+00:46:58.559 --> 00:47:02.760
+messages depending on the code or the ID
+
+00:47:02.760 --> 00:47:05.319
+sometimes also called ID and the status
+
+00:47:05.319 --> 00:47:07.640
+back to our client so the goal of the
+
+00:47:07.640 --> 00:47:09.680
+global error handling middleware is it
+
+00:47:09.680 --> 00:47:12.920
+takes out an unstructured error from
+
+00:47:12.920 --> 00:47:15.760
+anywhere from our app and since it is a
+
+00:47:15.760 --> 00:47:18.720
+middleware it has access to that and
+
+00:47:18.720 --> 00:47:20.559
+because of the nature of global error
+
+00:47:20.559 --> 00:47:22.960
+handling middleware usually what we do
+
+00:47:22.960 --> 00:47:24.680
+in our middleware life cycle we have
+
+00:47:24.680 --> 00:47:25.960
+different different middleware at
+
+00:47:25.960 --> 00:47:27.200
+different different points right it is
+
+00:47:27.200 --> 00:47:28.520
+the entry point this is the first
+
+00:47:28.520 --> 00:47:30.640
+middleware that happens and this is the
+
+00:47:30.640 --> 00:47:32.960
+last middleware usually what happens we
+
+00:47:32.960 --> 00:47:34.640
+keep the error handling middleware at
+
+00:47:34.640 --> 00:47:36.640
+the last we send a response back to our
+
+00:47:36.640 --> 00:47:39.079
+client because in all these different
+
+00:47:39.079 --> 00:47:41.079
+different executions error might happen
+
+00:47:41.079 --> 00:47:43.760
+in any of these cases so the last
+
+00:47:43.760 --> 00:47:46.079
+middleware can get that it can check
+
+00:47:46.079 --> 00:47:48.599
+whether some error occurred if it did
+
+00:47:48.599 --> 00:47:50.160
+then it can properly structure that
+
+00:47:50.160 --> 00:47:52.200
+error and send a properly structured
+
+00:47:52.200 --> 00:47:54.240
+error message back to the client that's
+
+00:47:54.240 --> 00:47:56.599
+the reason we use error middleware error
+
+00:47:56.599 --> 00:47:58.280
+close Global error handling middleware
+
+00:47:58.280 --> 00:48:00.720
+at the last point of our execution as
+
+00:48:00.720 --> 00:48:03.200
+the last middleware and as I said The
+
+00:48:03.200 --> 00:48:05.920
+Ordering of middleware is important
+
+00:48:05.920 --> 00:48:08.119
+because if you use error middleware
+
+00:48:08.119 --> 00:48:11.319
+somewhere in the middle then if some
+
+00:48:11.319 --> 00:48:13.160
+error happens in our Handler at this
+
+00:48:13.160 --> 00:48:15.200
+point then the error middleware won't
+
+00:48:15.200 --> 00:48:17.920
+have access to that error because the
+
+00:48:17.920 --> 00:48:19.760
+execution of that middleware was
+
+00:48:19.760 --> 00:48:22.280
+happening here but our error occurred
+
+00:48:22.280 --> 00:48:24.839
+somewhere in the here and the request
+
+00:48:24.839 --> 00:48:28.880
+flows this way okay it flows one way we
+
+00:48:28.880 --> 00:48:31.599
+cannot get the error back here that's
+
+00:48:31.599 --> 00:48:34.280
+the reason we should think more about
+
+00:48:34.280 --> 00:48:36.559
+how we are ordering our middlewares now
+
+00:48:36.559 --> 00:48:38.559
+coming back we similarly have
+
+00:48:38.559 --> 00:48:40.520
+compression middle so that uh if you
+
+00:48:40.520 --> 00:48:42.280
+have a large response let's say we have
+
+00:48:42.280 --> 00:48:44.440
+a Json which has thousands and thousands
+
+00:48:44.440 --> 00:48:46.559
+of fields we can use some kind of
+
+00:48:46.559 --> 00:48:49.599
+compression algorithm like G etc etc to
+
+00:48:49.599 --> 00:48:51.880
+compress that response and send the
+
+00:48:51.880 --> 00:48:53.680
+response back typically modern browsers
+
+00:48:53.680 --> 00:48:56.240
+have the capability to decompress that
+
+00:48:56.240 --> 00:48:59.559
+response back to a format that browsers
+
+00:48:59.559 --> 00:49:01.079
+can understand that clients can
+
+00:49:01.079 --> 00:49:04.440
+understand so that during the transit a
+
+00:49:04.440 --> 00:49:08.400
+compressed format is in use but during
+
+00:49:08.400 --> 00:49:10.280
+the client dation process that
+
+00:49:10.280 --> 00:49:12.559
+compressed format is again converted
+
+00:49:12.559 --> 00:49:14.920
+into a proper client form for example a
+
+00:49:14.920 --> 00:49:18.119
+JavaScript project etc etc right we also
+
+00:49:18.119 --> 00:49:20.960
+use middle in case of compression Etc
+
+00:49:20.960 --> 00:49:23.160
+similarly for data passing the process
+
+00:49:23.160 --> 00:49:25.440
+of serialization and deserialization we
+
+00:49:25.440 --> 00:49:27.640
+can also delegate that to a middleware
+
+00:49:27.640 --> 00:49:29.079
+so that we don't have to do that in
+
+00:49:29.079 --> 00:49:30.839
+different different handlers of course
+
+00:49:30.839 --> 00:49:33.520
+that depends on the requirement of your
+
+00:49:33.520 --> 00:49:35.839
+backend on your code base and what are
+
+00:49:35.839 --> 00:49:37.280
+the standards that you use what are the
+
+00:49:37.280 --> 00:49:40.359
+styling standards that you are using but
+
+00:49:40.359 --> 00:49:42.680
+you can also do that you can delegate
+
+00:49:42.680 --> 00:49:44.200
+the validation transformation into a
+
+00:49:44.200 --> 00:49:46.000
+different middleware the data passing
+
+00:49:46.000 --> 00:49:47.799
+The Binding of data the serialization
+
+00:49:47.799 --> 00:49:49.400
+and deserialization data to a different
+
+00:49:49.400 --> 00:49:51.319
+middleware so these are all the examples
+
+00:49:51.319 --> 00:49:54.440
+of how middlewares work and as I said
+
+00:49:54.440 --> 00:49:56.400
+The Ordering of middleware is important
+
+00:49:56.400 --> 00:49:58.599
+that's the reason typically in our rec
+
+00:49:58.599 --> 00:50:00.680
+life cycle the first middleware that
+
+00:50:00.680 --> 00:50:05.000
+gets executed is course because if it is
+
+00:50:05.000 --> 00:50:06.839
+coming from An Origin that is not
+
+00:50:06.839 --> 00:50:09.359
+supposed to have access to your server
+
+00:50:09.359 --> 00:50:11.880
+in that case you want to find out that
+
+00:50:11.880 --> 00:50:14.079
+information at the early stage of your
+
+00:50:14.079 --> 00:50:15.640
+request so that you can terminate the
+
+00:50:15.640 --> 00:50:18.040
+request right here that's the reason
+
+00:50:18.040 --> 00:50:21.960
+course is executed the early
+
+00:50:21.960 --> 00:50:24.480
+face then we usually execute some kind
+
+00:50:24.480 --> 00:50:26.960
+of logging middleware then we have
+
+00:50:26.960 --> 00:50:28.920
+authentication then at the end we have
+
+00:50:28.920 --> 00:50:30.720
+Global error handling as I said The
+
+00:50:30.720 --> 00:50:32.839
+Ordering of middleware is important
+
+00:50:32.839 --> 00:50:35.920
+depending on how you're structuring your
+
+00:50:35.920 --> 00:50:37.760
+application and what are your
+
+00:50:37.760 --> 00:50:39.880
+requirements you should spend some time
+
+00:50:39.880 --> 00:50:43.599
+in thinking at what order these requests
+
+00:50:43.599 --> 00:50:46.839
+has to be modified or at what order the
+
+00:50:46.839 --> 00:50:49.559
+request life cycle should follow to
+
+00:50:49.559 --> 00:50:52.319
+provide a appropriate experience to the
+
+00:50:52.319 --> 00:50:55.280
+client which is making the API call and
+
+00:50:55.280 --> 00:50:57.200
+that's pretty much all about middle
+
+00:50:57.200 --> 00:51:00.040
+now somewhere at this point somewhere at
+
+00:51:00.040 --> 00:51:01.920
+this point we talked about the
+
+00:51:01.920 --> 00:51:05.119
+authentication middleware and how it
+
+00:51:05.119 --> 00:51:07.160
+stores some kind of information like the
+
+00:51:07.160 --> 00:51:09.599
+user ID and the user role in some kind
+
+00:51:09.599 --> 00:51:11.839
+of storage and it passes that to the
+
+00:51:11.839 --> 00:51:14.400
+next middleware uh to the next Handler
+
+00:51:14.400 --> 00:51:17.559
+okay and that part is called a request
+
+00:51:17.559 --> 00:51:19.839
+context is called a request context
+
+00:51:19.839 --> 00:51:23.079
+request context is also something that
+
+00:51:23.079 --> 00:51:25.319
+you will see in a lot of backend
+
+00:51:25.319 --> 00:51:27.480
+applications uh does not whether we are
+
+00:51:27.480 --> 00:51:31.280
+using nodejs or goang or python etc etc
+
+00:51:31.280 --> 00:51:32.880
+every framework every language every
+
+00:51:32.880 --> 00:51:35.240
+Library provides some kind of request
+
+00:51:35.240 --> 00:51:37.640
+context implementation uh request
+
+00:51:37.640 --> 00:51:40.720
+context can be an abstract concept um
+
+00:51:40.720 --> 00:51:42.359
+but it it is also a concrete
+
+00:51:42.359 --> 00:51:45.200
+implementation the implementation logic
+
+00:51:45.200 --> 00:51:48.200
+might vary depending on what language or
+
+00:51:48.200 --> 00:51:50.280
+environment that you're using but this
+
+00:51:50.280 --> 00:51:52.319
+concept kind of Remains the Same across
+
+00:51:52.319 --> 00:51:54.200
+different different languages so what is
+
+00:51:54.200 --> 00:51:56.640
+this concept exactly request concept is
+
+00:51:56.640 --> 00:51:58.599
+basically some kind of storage or some
+
+00:51:58.599 --> 00:52:02.240
+kind of state that is scoped for a
+
+00:52:02.240 --> 00:52:04.839
+particular request that is scoped for a
+
+00:52:04.839 --> 00:52:07.160
+particular request that is limited to a
+
+00:52:07.160 --> 00:52:10.200
+particular request so each request so
+
+00:52:10.200 --> 00:52:11.799
+let's say you have a server you have a
+
+00:52:11.799 --> 00:52:14.480
+client a client across the worlds you
+
+00:52:14.480 --> 00:52:16.799
+have hundreds and thousands of clients
+
+00:52:16.799 --> 00:52:18.160
+and each of them send different
+
+00:52:18.160 --> 00:52:19.960
+different different different requests
+
+00:52:19.960 --> 00:52:21.520
+hundreds and thousands of requests for
+
+00:52:21.520 --> 00:52:24.640
+each client each of these API calls each
+
+00:52:24.640 --> 00:52:28.920
+of this request will will have a context
+
+00:52:28.920 --> 00:52:30.880
+attached to them depending on the
+
+00:52:30.880 --> 00:52:34.200
+implementation of your HTTP server okay
+
+00:52:34.200 --> 00:52:35.760
+each of them will have some kind of
+
+00:52:35.760 --> 00:52:38.520
+context and why do we have this context
+
+00:52:38.520 --> 00:52:42.240
+so that we can have some kind of storage
+
+00:52:42.240 --> 00:52:46.079
+or some kind of state attached which is
+
+00:52:46.079 --> 00:52:49.079
+accessible across our middleware and
+
+00:52:49.079 --> 00:52:51.640
+Handler boundary so as you saw somewhere
+
+00:52:51.640 --> 00:52:55.000
+early here when the request reaches here
+
+00:52:55.000 --> 00:52:57.200
+and until the response is sent back to
+
+00:52:57.200 --> 00:52:58.880
+the client there are different different
+
+00:52:58.880 --> 00:53:00.799
+function boundaries usually we have
+
+00:53:00.799 --> 00:53:02.680
+different different middlewares that are
+
+00:53:02.680 --> 00:53:04.319
+processing here there's a course
+
+00:53:04.319 --> 00:53:05.799
+middleware there's a logging middleware
+
+00:53:05.799 --> 00:53:07.960
+then we have routing then we have
+
+00:53:07.960 --> 00:53:10.119
+authentication middleware then we have
+
+00:53:10.119 --> 00:53:11.640
+some kind of middleware that is limited
+
+00:53:11.640 --> 00:53:13.920
+to the application okay some kind of
+
+00:53:13.920 --> 00:53:15.799
+permission checks then we have the
+
+00:53:15.799 --> 00:53:18.000
+Handler logic then at the end we have
+
+00:53:18.000 --> 00:53:20.559
+Global error handling mod etc etc until
+
+00:53:20.559 --> 00:53:22.599
+response is sent back to the client we
+
+00:53:22.599 --> 00:53:24.839
+have different different middlewares now
+
+00:53:24.839 --> 00:53:28.280
+a context a context is typically some
+
+00:53:28.280 --> 00:53:31.520
+kind of storage usually a key value pair
+
+00:53:31.520 --> 00:53:33.680
+we store some kind of key value pairs
+
+00:53:33.680 --> 00:53:36.480
+inside the context so that this
+
+00:53:36.480 --> 00:53:39.599
+information is accessible by all these
+
+00:53:39.599 --> 00:53:40.640
+different different execution
+
+00:53:40.640 --> 00:53:42.760
+environments it is accessible in all
+
+00:53:42.760 --> 00:53:45.440
+these middlewares now this middleware
+
+00:53:45.440 --> 00:53:48.680
+can set some value in this context now
+
+00:53:48.680 --> 00:53:50.440
+this value will be accessible to this
+
+00:53:50.440 --> 00:53:52.760
+middleware at this point without
+
+00:53:52.760 --> 00:53:56.240
+explicitly passing those values directly
+
+00:53:56.240 --> 00:53:58.319
+with without coupling the system
+
+00:53:58.319 --> 00:54:00.599
+together too closely that's the reason
+
+00:54:00.599 --> 00:54:02.200
+we have some kind of state which is
+
+00:54:02.200 --> 00:54:04.440
+accessible by all these middlewares and
+
+00:54:04.440 --> 00:54:06.599
+all these handlers all of them receive
+
+00:54:06.599 --> 00:54:09.280
+this context this context or also called
+
+00:54:09.280 --> 00:54:11.920
+as a state which is limited to this
+
+00:54:11.920 --> 00:54:14.359
+request and is accessible by all the
+
+00:54:14.359 --> 00:54:15.640
+execution environments all the
+
+00:54:15.640 --> 00:54:19.040
+middlewares all the handlers etc etc
+
+00:54:19.040 --> 00:54:21.280
+okay so that our system is not closely
+
+00:54:21.280 --> 00:54:23.680
+coupled we have this state this is
+
+00:54:23.680 --> 00:54:25.079
+accessible by all of them which is
+
+00:54:25.079 --> 00:54:27.520
+modifiable by all of them some kind of
+
+00:54:27.520 --> 00:54:31.280
+storage for the sake of convenience so
+
+00:54:31.280 --> 00:54:33.119
+in this example what we did in the
+
+00:54:33.119 --> 00:54:35.960
+authentication middleware what we did we
+
+00:54:35.960 --> 00:54:38.319
+verified the credentials of the user if
+
+00:54:38.319 --> 00:54:40.720
+it was a login attempt it was the first
+
+00:54:40.720 --> 00:54:44.040
+time the user was logging in we verified
+
+00:54:44.040 --> 00:54:46.559
+the credentials the email and the
+
+00:54:46.559 --> 00:54:50.359
+password and and if it was successful we
+
+00:54:50.359 --> 00:54:52.799
+created a user if it was an already
+
+00:54:52.799 --> 00:54:56.119
+existing user we took out the user ID
+
+00:54:56.119 --> 00:54:58.319
+and we also took out the role the role
+
+00:54:58.319 --> 00:55:03.880
+can be user or admin or sales any role
+
+00:55:03.880 --> 00:55:05.319
+right depending on your RB
+
+00:55:05.319 --> 00:55:06.960
+implementation we have already discussed
+
+00:55:06.960 --> 00:55:08.720
+RB in our authentication and
+
+00:55:08.720 --> 00:55:11.799
+authorization video from there you can
+
+00:55:11.799 --> 00:55:13.839
+uh understand what are roles and why do
+
+00:55:13.839 --> 00:55:15.480
+use them and also about different
+
+00:55:15.480 --> 00:55:17.920
+different authentication methods okay so
+
+00:55:17.920 --> 00:55:19.240
+we have some kind of authentication
+
+00:55:19.240 --> 00:55:21.640
+mechanism and using which after the
+
+00:55:21.640 --> 00:55:23.680
+authentication is successful we have
+
+00:55:23.680 --> 00:55:25.319
+different different information you have
+
+00:55:25.319 --> 00:55:27.960
+the ID of the user for our platform we
+
+00:55:27.960 --> 00:55:29.640
+have the role of the user whether it is
+
+00:55:29.640 --> 00:55:34.079
+a user it is admin Etc have a sales or
+
+00:55:34.079 --> 00:55:36.240
+different permissions whether the user
+
+00:55:36.240 --> 00:55:38.359
+has read permission for the resource
+
+00:55:38.359 --> 00:55:40.559
+whether it is a write permission etc etc
+
+00:55:40.559 --> 00:55:43.960
+all this metadata about the request and
+
+00:55:43.960 --> 00:55:47.000
+it is only limited to this request this
+
+00:55:47.000 --> 00:55:50.280
+particular HTTP request this will be
+
+00:55:50.280 --> 00:55:53.480
+store in the context so that let's say
+
+00:55:53.480 --> 00:55:55.599
+your authentication middleware set these
+
+00:55:55.599 --> 00:55:58.520
+values in inside the context so later on
+
+00:55:58.520 --> 00:56:01.520
+Downstream your handlers your handlers
+
+00:56:01.520 --> 00:56:06.079
+which is going to insert so it is a API
+
+00:56:06.079 --> 00:56:08.839
+which is a post API to the slash books
+
+00:56:08.839 --> 00:56:11.799
+endpoint so what your Handler can do
+
+00:56:11.799 --> 00:56:14.280
+somewhere Upstream your authentication
+
+00:56:14.280 --> 00:56:16.640
+middleware uh verified the credentials
+
+00:56:16.640 --> 00:56:18.240
+of the user verified the token of the
+
+00:56:18.240 --> 00:56:21.039
+user and it found out these information
+
+00:56:21.039 --> 00:56:22.880
+and it saved those information in the
+
+00:56:22.880 --> 00:56:25.760
+request context now what happens in the
+
+00:56:25.760 --> 00:56:27.280
+Handler
+
+00:56:27.280 --> 00:56:30.520
+when the execution reaches your Handler
+
+00:56:30.520 --> 00:56:32.200
+the Handler can take out this
+
+00:56:32.200 --> 00:56:34.359
+information the user ID the user role
+
+00:56:34.359 --> 00:56:36.960
+etc etc and what it can
+
+00:56:36.960 --> 00:56:40.480
+do it want to insert a book it want to
+
+00:56:40.480 --> 00:56:42.960
+insert a book into the database so a
+
+00:56:42.960 --> 00:56:44.920
+book table might have a field called
+
+00:56:44.920 --> 00:56:48.280
+user ID so instead of taking the value
+
+00:56:48.280 --> 00:56:51.359
+of user ID from the client from the user
+
+00:56:51.359 --> 00:56:53.720
+payload instead of doing that what we do
+
+00:56:53.720 --> 00:56:56.400
+we take the user ID from the authentic
+
+00:56:56.400 --> 00:56:59.240
+ation information from the result of the
+
+00:56:59.240 --> 00:57:01.240
+successful authentication we can take
+
+00:57:01.240 --> 00:57:03.880
+out who is the user that is making this
+
+00:57:03.880 --> 00:57:06.760
+API call and that's how we take the user
+
+00:57:06.760 --> 00:57:09.280
+ID and we insert that into the database
+
+00:57:09.280 --> 00:57:11.240
+and why do we do this because if we take
+
+00:57:11.240 --> 00:57:13.520
+the user ID from the client a client
+
+00:57:13.520 --> 00:57:15.640
+with a malicious intent client with a
+
+00:57:15.640 --> 00:57:18.839
+malicious intent can send the user ID of
+
+00:57:18.839 --> 00:57:21.680
+some other user to do unexpected
+
+00:57:21.680 --> 00:57:23.799
+operations in our server that's the
+
+00:57:23.799 --> 00:57:25.680
+reason when we want to access the user
+
+00:57:25.680 --> 00:57:27.839
+ID we want to store or when we want to
+
+00:57:27.839 --> 00:57:29.319
+check different different user related
+
+00:57:29.319 --> 00:57:31.200
+information we take that information out
+
+00:57:31.200 --> 00:57:33.680
+of the authentication middleware we save
+
+00:57:33.680 --> 00:57:36.119
+that into a context and in the
+
+00:57:36.119 --> 00:57:38.319
+downstream methods in the handlers and
+
+00:57:38.319 --> 00:57:40.160
+in the next middlewares we take that
+
+00:57:40.160 --> 00:57:41.799
+user ID and we perform different
+
+00:57:41.799 --> 00:57:43.680
+different permission checks in the
+
+00:57:43.680 --> 00:57:45.359
+database layer or in different different
+
+00:57:45.359 --> 00:57:48.799
+RB layers depending on that information
+
+00:57:48.799 --> 00:57:50.200
+whether the user has permission to
+
+00:57:50.200 --> 00:57:52.200
+insert a book or not we can take that
+
+00:57:52.200 --> 00:57:55.119
+from this if the user is an user if the
+
+00:57:55.119 --> 00:57:56.640
+user is an admin
+
+00:57:56.640 --> 00:58:00.240
+so all in all a context is just a shared
+
+00:58:00.240 --> 00:58:02.400
+state that is accessible to all the
+
+00:58:02.400 --> 00:58:05.200
+middlewares and handlers so that our
+
+00:58:05.200 --> 00:58:07.720
+system is not closely coupled and we
+
+00:58:07.720 --> 00:58:10.160
+have some kind of state some kind of
+
+00:58:10.160 --> 00:58:12.960
+storage that is limited to one request
+
+00:58:12.960 --> 00:58:15.760
+similarly uh we can use uh the request
+
+00:58:15.760 --> 00:58:19.160
+context to store the request ID so
+
+00:58:19.160 --> 00:58:21.720
+initially somewhere Upstream we can have
+
+00:58:21.720 --> 00:58:24.720
+a middleware which let's say somewhere
+
+00:58:24.720 --> 00:58:27.119
+here we have have a middle a somewhere
+
+00:58:27.119 --> 00:58:30.119
+here where we generate a unique ID let's
+
+00:58:30.119 --> 00:58:33.720
+say a uu ID we generate a uu ID and save
+
+00:58:33.720 --> 00:58:36.119
+that in the context so throughout the
+
+00:58:36.119 --> 00:58:38.720
+execution of this request life cycle we
+
+00:58:38.720 --> 00:58:41.440
+use this particular ID we take that out
+
+00:58:41.440 --> 00:58:43.880
+from our context and we use that in
+
+00:58:43.880 --> 00:58:45.280
+different different information we can
+
+00:58:45.280 --> 00:58:48.920
+log the ID here and we can use the ID to
+
+00:58:48.920 --> 00:58:51.799
+make API calls to different different uh
+
+00:58:51.799 --> 00:58:53.520
+Services let's say it's a microservice
+
+00:58:53.520 --> 00:58:55.680
+architecture so we can take that ID and
+
+00:58:55.680 --> 00:58:56.720
+we can
+
+00:58:56.720 --> 00:58:59.720
+call that API with this ID in somewhere
+
+00:58:59.720 --> 00:59:02.119
+in the header let's say x request ID or
+
+00:59:02.119 --> 00:59:05.119
+something like that so that when we are
+
+00:59:05.119 --> 00:59:07.039
+auditing our logs or when we are
+
+00:59:07.039 --> 00:59:08.960
+reviewing our logs when we are debugging
+
+00:59:08.960 --> 00:59:12.319
+something we can trace the request where
+
+00:59:12.319 --> 00:59:14.280
+it started from which service it started
+
+00:59:14.280 --> 00:59:17.640
+from all all the services that it called
+
+00:59:17.640 --> 00:59:20.520
+etc etc right and we can do that because
+
+00:59:20.520 --> 00:59:22.039
+we have a shared state which is called
+
+00:59:22.039 --> 00:59:24.039
+request context where we can save
+
+00:59:24.039 --> 00:59:26.559
+information for that request
+
+00:59:26.559 --> 00:59:28.880
+okay that is another example of when we
+
+00:59:28.880 --> 00:59:31.680
+use request context request context we
+
+00:59:31.680 --> 00:59:34.680
+also use to send cancellation signals
+
+00:59:34.680 --> 00:59:38.119
+and abort signals and deadlines to our
+
+00:59:38.119 --> 00:59:41.480
+Downstream external services so that our
+
+00:59:41.480 --> 00:59:44.240
+service does not hang up
+
+00:59:44.240 --> 00:59:46.480
+perpetually these are all the use cases
+
+00:59:46.480 --> 00:59:49.000
+of request contexts that we typically
+
+00:59:49.000 --> 00:59:51.680
+have in a backin server so that's all
+
+00:59:51.680 --> 00:59:54.760
+about uh handlers Services repositories
+
+00:59:54.760 --> 00:59:58.680
+middlewares and request context

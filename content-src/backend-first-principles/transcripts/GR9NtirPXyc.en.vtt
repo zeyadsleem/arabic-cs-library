@@ -1,0 +1,2488 @@
+WEBVTT
+
+00:00:00.240 --> 00:00:02.720
+Config or configuration management. If
+
+00:00:02.720 --> 00:00:05.040
+we go by the definition then we can say
+
+00:00:05.040 --> 00:00:08.720
+that config management is the systematic
+
+00:00:08.720 --> 00:00:12.639
+approach to organize or store or access
+
+00:00:12.639 --> 00:00:15.519
+or basically maintaining all the
+
+00:00:15.519 --> 00:00:17.680
+settings. This is the key word here. All
+
+00:00:17.680 --> 00:00:21.039
+the settings of our backend app. So you
+
+00:00:21.039 --> 00:00:24.320
+can think of this as a DNA of your
+
+00:00:24.320 --> 00:00:28.960
+application. It decides how your code
+
+00:00:28.960 --> 00:00:30.800
+runs in different different
+
+00:00:30.800 --> 00:00:32.719
+environments. When you say configuration
+
+00:00:32.719 --> 00:00:35.280
+management to most people then the first
+
+00:00:35.280 --> 00:00:37.920
+impression that we get the first idea
+
+00:00:37.920 --> 00:00:41.360
+that hits our mind is storing some kind
+
+00:00:41.360 --> 00:00:44.559
+of database passwords the secure
+
+00:00:44.559 --> 00:00:47.440
+connection URL of our database or things
+
+00:00:47.440 --> 00:00:50.320
+like secure authentication keys secret
+
+00:00:50.320 --> 00:00:54.640
+keys for your JWT secrets etc etc or any
+
+00:00:54.640 --> 00:00:57.760
+API keys of external services like say
+
+00:00:57.760 --> 00:01:00.399
+your email delivery service storing API
+
+00:01:00.399 --> 00:01:02.480
+keys for external services like that.
+
+00:01:02.480 --> 00:01:04.320
+Those are the things that comes to our
+
+00:01:04.320 --> 00:01:07.119
+mind whenever we talk about config
+
+00:01:07.119 --> 00:01:09.520
+management. But thinking like that
+
+00:01:09.520 --> 00:01:12.159
+misses a lot of scope in configuration
+
+00:01:12.159 --> 00:01:13.840
+management because that's like saying a
+
+00:01:13.840 --> 00:01:16.720
+car is just about the engine. Engine is
+
+00:01:16.720 --> 00:01:18.720
+definitely the most important part of a
+
+00:01:18.720 --> 00:01:21.200
+car but you're still missing out the 90%
+
+00:01:21.200 --> 00:01:24.080
+of the other features of a car. So
+
+00:01:24.080 --> 00:01:26.880
+similarly configuration management it it
+
+00:01:26.880 --> 00:01:29.280
+has a lot of other things starting from
+
+00:01:29.280 --> 00:01:31.840
+how your application starts up, how it
+
+00:01:31.840 --> 00:01:33.759
+connects to external services, how it
+
+00:01:33.759 --> 00:01:35.840
+behaves depending on different different
+
+00:01:35.840 --> 00:01:38.560
+environments, what does it log, whether
+
+00:01:38.560 --> 00:01:42.159
+it logs or not and where it logs and
+
+00:01:42.159 --> 00:01:45.360
+where does it send all the details about
+
+00:01:45.360 --> 00:01:48.240
+your metrics, the performance metrics,
+
+00:01:48.240 --> 00:01:51.759
+your business metrics and things like
+
+00:01:51.759 --> 00:01:55.119
+which features are we enabling for this
+
+00:01:55.119 --> 00:01:57.439
+version of the deployment and which
+
+00:01:57.439 --> 00:02:00.000
+features are going to be disabled and
+
+00:02:00.000 --> 00:02:02.960
+for which users we are enabling which
+
+00:02:02.960 --> 00:02:05.360
+features etc. There is a lot of scope
+
+00:02:05.360 --> 00:02:08.479
+for config management and in this video
+
+00:02:08.479 --> 00:02:10.720
+I want to touch upon what are the
+
+00:02:10.720 --> 00:02:12.879
+different things we care about what are
+
+00:02:12.879 --> 00:02:14.959
+the different things we think about
+
+00:02:14.959 --> 00:02:17.360
+whenever we talk about config management
+
+00:02:17.360 --> 00:02:20.080
+it's not just limited to your database
+
+00:02:20.080 --> 00:02:22.640
+URL or your secret keys it affects a lot
+
+00:02:22.640 --> 00:02:25.280
+of behaviors important behaviors of your
+
+00:02:25.280 --> 00:02:27.520
+backend application so definitely an
+
+00:02:27.520 --> 00:02:30.239
+important topic to discuss here so let's
+
+00:02:30.239 --> 00:02:33.680
+say you are building an e-commerce
+
+00:02:33.680 --> 00:02:35.519
+platform. You're building an e-commerce
+
+00:02:35.519 --> 00:02:38.720
+platform and if you are working on the
+
+00:02:38.720 --> 00:02:41.280
+back end of an e-commerce platform then
+
+00:02:41.280 --> 00:02:44.239
+your configuration might include some of
+
+00:02:44.239 --> 00:02:45.840
+the things like what are the timeout
+
+00:02:45.840 --> 00:02:47.440
+details, what is the host, what is the
+
+00:02:47.440 --> 00:02:49.280
+port, what is the username, what is the
+
+00:02:49.280 --> 00:02:52.080
+password etc etc all the connection
+
+00:02:52.080 --> 00:02:55.360
+details of our database. It might also
+
+00:02:55.360 --> 00:02:58.319
+have your payment processor API keys.
+
+00:02:58.319 --> 00:03:00.640
+Let's say you are using stripe then you
+
+00:03:00.640 --> 00:03:03.280
+might have your stripe API keys there.
+
+00:03:03.280 --> 00:03:06.159
+Also your feature flags. What are the
+
+00:03:06.159 --> 00:03:08.800
+feature flags that we are enabling for
+
+00:03:08.800 --> 00:03:10.800
+this deployment and what are the
+
+00:03:10.800 --> 00:03:13.760
+features that we are keeping disabled
+
+00:03:13.760 --> 00:03:16.080
+for this deployment. And these feature
+
+00:03:16.080 --> 00:03:19.120
+flags let's say they control we built a
+
+00:03:19.120 --> 00:03:20.959
+new checkout flow in our e-commerce
+
+00:03:20.959 --> 00:03:23.599
+platform and using a particular feature
+
+00:03:23.599 --> 00:03:25.760
+flag we can control that whether we are
+
+00:03:25.760 --> 00:03:28.159
+still using the old checkout flow or we
+
+00:03:28.159 --> 00:03:30.480
+are using the new checkout flow and we
+
+00:03:30.480 --> 00:03:32.640
+can also conditionally enable the new
+
+00:03:32.640 --> 00:03:34.720
+checkout flow for some users and the old
+
+00:03:34.720 --> 00:03:37.440
+checkout flow for some other users. So
+
+00:03:37.440 --> 00:03:40.400
+we use feature flags for these kinds of
+
+00:03:40.400 --> 00:03:42.640
+instances. You might also have
+
+00:03:42.640 --> 00:03:45.760
+performance tuning parameters like what
+
+00:03:45.760 --> 00:03:48.000
+are we keeping our connection pool size
+
+00:03:48.000 --> 00:03:50.560
+connection pool that we use for our
+
+00:03:50.560 --> 00:03:52.799
+database connections. Also security
+
+00:03:52.799 --> 00:03:55.280
+settings like what is session timeouts
+
+00:03:55.280 --> 00:03:58.239
+whether it is 30 seconds 60 seconds and
+
+00:03:58.239 --> 00:04:01.519
+we can also store things like business
+
+00:04:01.519 --> 00:04:04.560
+rules. Business rules for an e-commerce.
+
+00:04:04.560 --> 00:04:08.319
+It might contain things like what is the
+
+00:04:08.319 --> 00:04:13.519
+maximum amount of order for a user and
+
+00:04:13.519 --> 00:04:16.000
+each of these different configuration
+
+00:04:16.000 --> 00:04:17.840
+that we talked about starting from
+
+00:04:17.840 --> 00:04:20.079
+database connection details to payment
+
+00:04:20.079 --> 00:04:22.560
+processor API keys to feature flags to
+
+00:04:22.560 --> 00:04:25.440
+performance tuning parameters and
+
+00:04:25.440 --> 00:04:27.680
+security sessions security settings like
+
+00:04:27.680 --> 00:04:29.600
+session timeout settings and also
+
+00:04:29.600 --> 00:04:31.600
+business tools. All these different
+
+00:04:31.600 --> 00:04:33.680
+different configurations have different
+
+00:04:33.680 --> 00:04:35.919
+different characteristics. Some of them
+
+00:04:35.919 --> 00:04:38.240
+are sensitive. Some of them are supposed
+
+00:04:38.240 --> 00:04:40.240
+to be kept in secret. We are not
+
+00:04:40.240 --> 00:04:42.720
+supposed to leak them and they might
+
+00:04:42.720 --> 00:04:44.960
+cause a lot of damage. They might cause
+
+00:04:44.960 --> 00:04:48.320
+a lot of loss. And some of them are not
+
+00:04:48.320 --> 00:04:52.720
+secretive but they impact they control
+
+00:04:52.720 --> 00:04:55.919
+how our application behaves while it is
+
+00:04:55.919 --> 00:04:58.560
+running. Also some of them might change
+
+00:04:58.560 --> 00:05:01.280
+frequently and some of them let's say
+
+00:05:01.280 --> 00:05:03.759
+they change once a month or once a
+
+00:05:03.759 --> 00:05:06.479
+quarter etc. And some of the
+
+00:05:06.479 --> 00:05:10.000
+configurations may stay the same for all
+
+00:05:10.000 --> 00:05:11.919
+our environments in our development
+
+00:05:11.919 --> 00:05:13.680
+environment in our staging environment
+
+00:05:13.680 --> 00:05:16.000
+and in our production environment and
+
+00:05:16.000 --> 00:05:18.960
+some of the configs they'll be different
+
+00:05:18.960 --> 00:05:22.160
+depending on which environment that we
+
+00:05:22.160 --> 00:05:24.479
+are running our application. In all of
+
+00:05:24.479 --> 00:05:26.880
+this there is one challenge which is
+
+00:05:26.880 --> 00:05:30.000
+distributed systems. Most of our modern
+
+00:05:30.000 --> 00:05:32.639
+applications all our modern backends
+
+00:05:32.639 --> 00:05:36.000
+they don't run in isolation anymore.
+
+00:05:36.000 --> 00:05:38.080
+Most of them are now part of a complex
+
+00:05:38.080 --> 00:05:40.080
+distributed system. A system consisting
+
+00:05:40.080 --> 00:05:43.120
+of multiple services databases caches
+
+00:05:43.120 --> 00:05:47.280
+like radius etc or message cues or third
+
+00:05:47.280 --> 00:05:50.639
+party integrations or authentication or
+
+00:05:50.639 --> 00:05:53.360
+emails and a lot of things. And all
+
+00:05:53.360 --> 00:05:54.800
+these different different integration
+
+00:05:54.800 --> 00:05:57.759
+points where we are connecting a
+
+00:05:57.759 --> 00:06:00.000
+separate service to our main back end.
+
+00:06:00.000 --> 00:06:02.320
+They all require configuration. Your
+
+00:06:02.320 --> 00:06:04.080
+back end obviously it needs to know how
+
+00:06:04.080 --> 00:06:06.160
+to connect to these services. But on top
+
+00:06:06.160 --> 00:06:08.000
+of that, it also needs to know how to
+
+00:06:08.000 --> 00:06:10.479
+handle failures, how to optimize
+
+00:06:10.479 --> 00:06:13.120
+performance and how to maintain security
+
+00:06:13.120 --> 00:06:14.880
+depending on different environment,
+
+00:06:14.880 --> 00:06:16.319
+depending on different settings and
+
+00:06:16.319 --> 00:06:18.880
+depending on different configs that we
+
+00:06:18.880 --> 00:06:20.479
+can control from different different
+
+00:06:20.479 --> 00:06:23.199
+sources that we will soon talk about.
+
+00:06:23.199 --> 00:06:25.199
+And this is the reason the reason that
+
+00:06:25.199 --> 00:06:28.639
+most of our modern backends they run on
+
+00:06:28.639 --> 00:06:30.639
+distributed systems. This is why
+
+00:06:30.639 --> 00:06:32.880
+configuration management becomes an
+
+00:06:32.880 --> 00:06:35.199
+important part of your application. And
+
+00:06:35.199 --> 00:06:37.840
+if you don't have a systematic approach,
+
+00:06:37.840 --> 00:06:40.160
+if you don't have a dedicated pipeline,
+
+00:06:40.160 --> 00:06:41.840
+if you don't have a dedicated strategy
+
+00:06:41.840 --> 00:06:44.400
+to manage your config, you will end up
+
+00:06:44.400 --> 00:06:46.479
+with what we call as configuration
+
+00:06:46.479 --> 00:06:48.720
+chaos. Configuration chaos basically
+
+00:06:48.720 --> 00:06:51.520
+means that instead of controlling some
+
+00:06:51.520 --> 00:06:54.319
+configs from a centralized point, you
+
+00:06:54.319 --> 00:06:56.639
+have hard-coded values scattered
+
+00:06:56.639 --> 00:06:59.039
+throughout your codebase. And you also
+
+00:06:59.039 --> 00:07:01.199
+have inconsistent behavior across
+
+00:07:01.199 --> 00:07:03.280
+different different environments. You
+
+00:07:03.280 --> 00:07:05.680
+also have security vulnerabilities from
+
+00:07:05.680 --> 00:07:08.560
+exposed secrets and debugging your
+
+00:07:08.560 --> 00:07:10.479
+application becomes a nightmare because
+
+00:07:10.479 --> 00:07:12.639
+you cannot really reproduce these issues
+
+00:07:12.639 --> 00:07:14.880
+because you don't have a centralized way
+
+00:07:14.880 --> 00:07:17.840
+of managing your config. So you don't
+
+00:07:17.840 --> 00:07:20.720
+really know what exactly happened and
+
+00:07:20.720 --> 00:07:23.680
+what particular config caused a
+
+00:07:23.680 --> 00:07:26.160
+particular issue, what particular config
+
+00:07:26.160 --> 00:07:28.400
+caused a particular break in production.
+
+00:07:28.400 --> 00:07:31.120
+The stakes are pretty high for backend
+
+00:07:31.120 --> 00:07:33.360
+engineers these days since they handle
+
+00:07:33.360 --> 00:07:36.800
+the core business logic and data is
+
+00:07:36.800 --> 00:07:39.120
+pretty much the most important part of
+
+00:07:39.120 --> 00:07:42.479
+any platform any enterprise. So if you
+
+00:07:42.479 --> 00:07:44.880
+think about it, a misconfigured front
+
+00:07:44.880 --> 00:07:47.759
+end, it might show let's say a wrong
+
+00:07:47.759 --> 00:07:50.479
+feature, a wrong dialogue which it's
+
+00:07:50.479 --> 00:07:53.759
+it's not supposed to show or it might
+
+00:07:53.759 --> 00:07:56.960
+redirect to a wrong route. But a
+
+00:07:56.960 --> 00:07:59.440
+misconfigured backend, it can cause a
+
+00:07:59.440 --> 00:08:01.599
+lot of damage. It can expose customer
+
+00:08:01.599 --> 00:08:04.560
+data. It can process payments
+
+00:08:04.560 --> 00:08:07.440
+incorrectly or it can bring down your
+
+00:08:07.440 --> 00:08:10.080
+entire platform if some important part
+
+00:08:10.080 --> 00:08:12.800
+of it is affected by it. Since backend
+
+00:08:12.800 --> 00:08:14.800
+systems run in diverse environments,
+
+00:08:14.800 --> 00:08:17.280
+different cloud providers, different
+
+00:08:17.280 --> 00:08:21.360
+onremises servers and containers and
+
+00:08:21.360 --> 00:08:24.080
+serverless functions and edge functions
+
+00:08:24.080 --> 00:08:26.720
+and all have their own requirement of
+
+00:08:26.720 --> 00:08:28.240
+different different configurations.
+
+00:08:28.240 --> 00:08:29.840
+Since we are talking about cloud
+
+00:08:29.840 --> 00:08:31.599
+providers, let me tell you a little bit
+
+00:08:31.599 --> 00:08:34.000
+about the sponsor of this video which is
+
+00:08:34.000 --> 00:08:38.080
+Savala, a platform as a service provider
+
+00:08:38.080 --> 00:08:40.959
+and you can deploy your applications,
+
+00:08:40.959 --> 00:08:44.399
+your databases and your object storage,
+
+00:08:44.399 --> 00:08:46.480
+your deployment pipelines and you name
+
+00:08:46.480 --> 00:08:49.360
+it. If your team is paying per seat
+
+00:08:49.360 --> 00:08:52.000
+pricing in other platform as a service
+
+00:08:52.000 --> 00:08:54.959
+providers for your hosting needs, you
+
+00:08:54.959 --> 00:08:57.279
+are literally throwing your money away.
+
+00:08:57.279 --> 00:09:01.920
+I'll show you how you can save $300
+
+00:09:01.920 --> 00:09:04.160
+per month while actually getting a
+
+00:09:04.160 --> 00:09:06.720
+better infrastructure and support. So
+
+00:09:06.720 --> 00:09:09.200
+this is the math. If we take a look at
+
+00:09:09.200 --> 00:09:12.720
+this platforms like Render, they charge
+
+00:09:12.720 --> 00:09:15.120
+around $29
+
+00:09:15.120 --> 00:09:18.480
+per month. And if let's say we talk
+
+00:09:18.480 --> 00:09:22.240
+about Railway, they charge around $20
+
+00:09:22.240 --> 00:09:25.440
+per month. and platforms like Netifi,
+
+00:09:25.440 --> 00:09:30.080
+they want $19 per team member. So if you
+
+00:09:30.080 --> 00:09:34.959
+are a 5% dev team, that's around $145
+
+00:09:34.959 --> 00:09:39.120
+to $290 monthly just for the privilege
+
+00:09:39.120 --> 00:09:41.120
+of collaboration. And let's say your
+
+00:09:41.120 --> 00:09:43.279
+team is doubled. You have now 10
+
+00:09:43.279 --> 00:09:45.440
+developers. Now you're looking at
+
+00:09:45.440 --> 00:09:49.920
+monthly $290 to $580 monthly just for
+
+00:09:49.920 --> 00:09:52.480
+the seat fees. You have other cloud
+
+00:09:52.480 --> 00:09:54.880
+hosting fees. Just for the seed fees,
+
+00:09:54.880 --> 00:09:58.240
+you are paying almost $500 per month
+
+00:09:58.240 --> 00:10:01.040
+before you even deploy a single app. If
+
+00:10:01.040 --> 00:10:02.959
+you can feel the frustration, then you
+
+00:10:02.959 --> 00:10:05.120
+can definitely check out Seala. They
+
+00:10:05.120 --> 00:10:08.320
+don't have any seatbased pricing. Seala
+
+00:10:08.320 --> 00:10:11.519
+is basically a Kinsta product. Kinsta,
+
+00:10:11.519 --> 00:10:13.440
+these guys have been around for a long
+
+00:10:13.440 --> 00:10:16.000
+time. They are one of the most famous
+
+00:10:16.000 --> 00:10:18.000
+hosting platforms when we are talking
+
+00:10:18.000 --> 00:10:20.800
+about WordPress. And seala is their
+
+00:10:20.800 --> 00:10:23.360
+latest offering. Since they already had
+
+00:10:23.360 --> 00:10:25.440
+the infrastructure for all their hosting
+
+00:10:25.440 --> 00:10:27.839
+needs, they have created this product
+
+00:10:27.839 --> 00:10:30.320
+called seala. And the interesting thing
+
+00:10:30.320 --> 00:10:31.920
+about this platform is they don't have
+
+00:10:31.920 --> 00:10:34.480
+any seedbased pricing. Absolutely zero.
+
+00:10:34.480 --> 00:10:36.399
+Your entire team gets full access
+
+00:10:36.399 --> 00:10:39.040
+whether you have two developers or 200.
+
+00:10:39.040 --> 00:10:41.440
+But just because your costs have come
+
+00:10:41.440 --> 00:10:44.480
+down, do not assume that you are going
+
+00:10:44.480 --> 00:10:48.079
+to get lesser quality. Seala uses GCP
+
+00:10:48.079 --> 00:10:50.800
+behind the scenes and the premier tier
+
+00:10:50.800 --> 00:10:54.320
+networking of GCP and it runs Kubernetes
+
+00:10:54.320 --> 00:10:58.000
+behind the scenes with 25 data centers
+
+00:10:58.000 --> 00:11:01.600
+around the world with 99% SLA. They also
+
+00:11:01.600 --> 00:11:03.839
+have an integrated cloudflare offering
+
+00:11:03.839 --> 00:11:06.959
+which has around 260 plus points of
+
+00:11:06.959 --> 00:11:09.040
+presence around the world offering you
+
+00:11:09.040 --> 00:11:13.040
+things like edge CDN DOS protection and
+
+00:11:13.040 --> 00:11:15.839
+edge caching global load balancing and a
+
+00:11:15.839 --> 00:11:18.000
+lot of things that cloudfl natively
+
+00:11:18.000 --> 00:11:20.079
+brings. You get enterprise reliability
+
+00:11:20.079 --> 00:11:22.959
+without paying for the enterprisegrade
+
+00:11:22.959 --> 00:11:25.440
+pricing. Sealasa supports more than 20
+
+00:11:25.440 --> 00:11:27.839
+programming languages through Nyx packs
+
+00:11:27.839 --> 00:11:29.680
+which is more resource efficient than
+
+00:11:29.680 --> 00:11:31.120
+traditional build packs. You get
+
+00:11:31.120 --> 00:11:32.959
+automatic deployments using GitHub,
+
+00:11:32.959 --> 00:11:35.360
+GitLab, Bitbucket, whatever version
+
+00:11:35.360 --> 00:11:37.440
+control system that you are using in
+
+00:11:37.440 --> 00:11:39.600
+your team and also zero downtime
+
+00:11:39.600 --> 00:11:41.839
+Kubernetes health checks throughout your
+
+00:11:41.839 --> 00:11:43.680
+applications. You get features like
+
+00:11:43.680 --> 00:11:45.519
+hibernation pause for your development
+
+00:11:45.519 --> 00:11:48.480
+environments and horizontal scaling for
+
+00:11:48.480 --> 00:11:50.720
+all your production traffic spikes. But
+
+00:11:50.720 --> 00:11:53.600
+unlike most platforms, Seala has a human
+
+00:11:53.600 --> 00:11:55.680
+monitoring system. Their support team
+
+00:11:55.680 --> 00:11:57.920
+actually monitors your deployments. If
+
+00:11:57.920 --> 00:11:59.920
+you are facing a lot of errors and
+
+00:11:59.920 --> 00:12:01.839
+facing a lot of challenges in your
+
+00:12:01.839 --> 00:12:04.800
+deployments, they reach out to you to
+
+00:12:04.800 --> 00:12:07.360
+help you out and help your team out.
+
+00:12:07.360 --> 00:12:09.200
+That's not something you'll see in a lot
+
+00:12:09.200 --> 00:12:11.440
+of platforms. They also have a lot of
+
+00:12:11.440 --> 00:12:13.680
+compliance checks. You have sock 2, you
+
+00:12:13.680 --> 00:12:16.320
+have ISO, GDPR, CCPA, does not matter
+
+00:12:16.320 --> 00:12:19.120
+what your compliance needs are, they're
+
+00:12:19.120 --> 00:12:21.120
+already there. So if that sounds
+
+00:12:21.120 --> 00:12:23.839
+interesting to you, check out Savala and
+
+00:12:23.839 --> 00:12:27.200
+you'll get $50 credits to try out
+
+00:12:27.200 --> 00:12:28.720
+different applications, database
+
+00:12:28.720 --> 00:12:30.880
+hosting, object storage, whatever your
+
+00:12:30.880 --> 00:12:33.040
+needs are. You can calculate your team's
+
+00:12:33.040 --> 00:12:35.360
+current seatbased cost and see how much
+
+00:12:35.360 --> 00:12:37.200
+you'll save as compared to other
+
+00:12:37.200 --> 00:12:39.600
+platforms. Your CFO will definitely love
+
+00:12:39.600 --> 00:12:42.639
+the budget relief and your developers
+
+00:12:42.639 --> 00:12:44.160
+will love the simplicity of the
+
+00:12:44.160 --> 00:12:45.839
+platform. So what are the different
+
+00:12:45.839 --> 00:12:47.839
+types of configuration that we are
+
+00:12:47.839 --> 00:12:50.959
+talking about here? Because not all
+
+00:12:50.959 --> 00:12:53.839
+configurations are created equal and
+
+00:12:53.839 --> 00:12:55.680
+understanding the different types of
+
+00:12:55.680 --> 00:12:57.920
+configuration data is very important for
+
+00:12:57.920 --> 00:13:00.399
+choosing the storage mechanism, the
+
+00:13:00.399 --> 00:13:02.959
+security measures and the access
+
+00:13:02.959 --> 00:13:05.519
+patterns, who can access and what
+
+00:13:05.519 --> 00:13:07.680
+environments a particular configures
+
+00:13:07.680 --> 00:13:09.600
+should be accessible. So let's talk
+
+00:13:09.600 --> 00:13:11.040
+about what are the different types of
+
+00:13:11.040 --> 00:13:12.880
+configuration, what do they look like,
+
+00:13:12.880 --> 00:13:14.959
+where do they actually get used. The
+
+00:13:14.959 --> 00:13:18.880
+first one is our most common kind of
+
+00:13:18.880 --> 00:13:21.279
+config which is the application
+
+00:13:21.279 --> 00:13:23.519
+settings. Application settings is the
+
+00:13:23.519 --> 00:13:26.079
+most common kind of config that you will
+
+00:13:26.079 --> 00:13:29.680
+see in most backend apps and this
+
+00:13:29.680 --> 00:13:33.279
+basically includes our log level and
+
+00:13:33.279 --> 00:13:36.639
+things like our port which port the
+
+00:13:36.639 --> 00:13:38.639
+backend application is going to run on
+
+00:13:38.639 --> 00:13:42.160
+our connection pool size our timeout
+
+00:13:42.160 --> 00:13:45.440
+values. timeout values like if you have
+
+00:13:45.440 --> 00:13:49.279
+an HTTP request then how long the server
+
+00:13:49.279 --> 00:13:51.680
+should wait for the request to get
+
+00:13:51.680 --> 00:13:54.480
+completed. So if you set a timeout value
+
+00:13:54.480 --> 00:13:57.600
+for 60 seconds and let's say you
+
+00:13:57.600 --> 00:14:01.199
+initiate a request which generates an AI
+
+00:14:01.199 --> 00:14:03.199
+image, your back end generates an AI
+
+00:14:03.199 --> 00:14:05.279
+image and sends it back to your front
+
+00:14:05.279 --> 00:14:09.519
+end in base 64 format and the AI image
+
+00:14:09.519 --> 00:14:11.519
+generation takes let's say around on
+
+00:14:11.519 --> 00:14:14.079
+average 80 seconds. So if your server
+
+00:14:14.079 --> 00:14:18.480
+timeout is 60 seconds then your request
+
+00:14:18.480 --> 00:14:21.199
+is going to get dropped. you will get a
+
+00:14:21.199 --> 00:14:25.279
+status code of 504 timeout status.
+
+00:14:25.279 --> 00:14:28.560
+Similarly, log level in usually when we
+
+00:14:28.560 --> 00:14:30.480
+are developing our application on
+
+00:14:30.480 --> 00:14:33.199
+development environment, we set the log
+
+00:14:33.199 --> 00:14:36.240
+level to debug so that we can actually
+
+00:14:36.240 --> 00:14:38.639
+see and we can actually differentiate
+
+00:14:38.639 --> 00:14:40.800
+between different different logs when we
+
+00:14:40.800 --> 00:14:43.120
+are creating the application when the
+
+00:14:43.120 --> 00:14:44.959
+application is running on our local
+
+00:14:44.959 --> 00:14:47.199
+environment. And when we go to
+
+00:14:47.199 --> 00:14:49.360
+production then we change the log level
+
+00:14:49.360 --> 00:14:52.480
+to info so that we don't clutter a lot
+
+00:14:52.480 --> 00:14:55.199
+of logs in our valuable production logs.
+
+00:14:55.199 --> 00:14:58.240
+Same port usually we run our back end
+
+00:14:58.240 --> 00:15:00.720
+app in local 8080 and depending on your
+
+00:15:00.720 --> 00:15:02.720
+production setup whether you are using
+
+00:15:02.720 --> 00:15:06.160
+VPS or Kubernetes you might have
+
+00:15:06.160 --> 00:15:07.920
+different different ports. Same way
+
+00:15:07.920 --> 00:15:10.079
+connection pool size for our database
+
+00:15:10.079 --> 00:15:12.320
+connections or our database operations.
+
+00:15:12.320 --> 00:15:14.160
+Most backend apps use this technique
+
+00:15:14.160 --> 00:15:16.160
+called connection pooling. Connection
+
+00:15:16.160 --> 00:15:18.959
+pooling helps us optimize database
+
+00:15:18.959 --> 00:15:21.440
+connections. So we can also configure
+
+00:15:21.440 --> 00:15:23.279
+what is the maximum connection pool size
+
+00:15:23.279 --> 00:15:25.279
+that we want to have. So these are some
+
+00:15:25.279 --> 00:15:27.760
+of the common application level settings
+
+00:15:27.760 --> 00:15:30.240
+that you will see in pretty much all the
+
+00:15:30.240 --> 00:15:32.639
+different kinds of backends. Next up,
+
+00:15:32.639 --> 00:15:35.920
+what do we have? Second, we have
+
+00:15:35.920 --> 00:15:39.040
+database. Database config. Now, database
+
+00:15:39.040 --> 00:15:41.040
+config basically includes all the
+
+00:15:41.040 --> 00:15:44.160
+details your application needs to
+
+00:15:44.160 --> 00:15:46.880
+connect to your database. This will
+
+00:15:46.880 --> 00:15:50.399
+include the host where your database is
+
+00:15:50.399 --> 00:15:53.600
+running on, the port of your database,
+
+00:15:53.600 --> 00:15:56.959
+the username of your database, the
+
+00:15:56.959 --> 00:16:01.040
+password and the name of your database.
+
+00:16:01.040 --> 00:16:02.720
+All these different different parameters
+
+00:16:02.720 --> 00:16:06.240
+combined you can create a connection URL
+
+00:16:06.240 --> 00:16:08.959
+and that URL can be used when your
+
+00:16:08.959 --> 00:16:11.040
+application is running to connect to
+
+00:16:11.040 --> 00:16:14.079
+your database. It might also have other
+
+00:16:14.079 --> 00:16:16.720
+parameters things like timeouts how long
+
+00:16:16.720 --> 00:16:20.560
+your database query should run for
+
+00:16:20.560 --> 00:16:23.680
+before it times out. Moving on the third
+
+00:16:23.680 --> 00:16:26.720
+type of config that we can have is
+
+00:16:26.720 --> 00:16:30.480
+external services. Now external services
+
+00:16:30.480 --> 00:16:33.600
+can be a lot of different types. If you
+
+00:16:33.600 --> 00:16:36.959
+are using emails then you might have an
+
+00:16:36.959 --> 00:16:39.839
+email provider like Mailchimp or
+
+00:16:39.839 --> 00:16:42.320
+something model like resend. Does not
+
+00:16:42.320 --> 00:16:44.560
+matter what provider that you use.
+
+00:16:44.560 --> 00:16:46.480
+You'll most probably have some kind of
+
+00:16:46.480 --> 00:16:49.040
+API key in your config that you will
+
+00:16:49.040 --> 00:16:51.199
+need to send the emails to initiate the
+
+00:16:51.199 --> 00:16:53.440
+client. Similarly, if you are using any
+
+00:16:53.440 --> 00:16:55.360
+kind of payment processor, let's say
+
+00:16:55.360 --> 00:16:57.759
+Stripe, then you might also have a
+
+00:16:57.759 --> 00:17:02.079
+Stripe API key. Or if you are using for
+
+00:17:02.079 --> 00:17:03.360
+authentication, if you are using
+
+00:17:03.360 --> 00:17:05.439
+something like clerk, then you'll also
+
+00:17:05.439 --> 00:17:07.520
+have a clerk API key. So all these
+
+00:17:07.520 --> 00:17:08.880
+different different services that we
+
+00:17:08.880 --> 00:17:11.199
+call as external services, they also
+
+00:17:11.199 --> 00:17:14.240
+have their own configuration needs and
+
+00:17:14.240 --> 00:17:16.959
+you'll also need to cater to that. Then
+
+00:17:16.959 --> 00:17:19.520
+the next type we have is feature flags.
+
+00:17:19.520 --> 00:17:23.520
+Feature flags. Feature flags exist so
+
+00:17:23.520 --> 00:17:26.240
+that we can dynamically enable or
+
+00:17:26.240 --> 00:17:29.039
+disable particular features of our
+
+00:17:29.039 --> 00:17:31.679
+application. So as earlier I gave an
+
+00:17:31.679 --> 00:17:33.360
+example you are building an e-commerce
+
+00:17:33.360 --> 00:17:36.799
+platform and you have an checkout flow.
+
+00:17:36.799 --> 00:17:38.960
+You have a checkout flow where we have
+
+00:17:38.960 --> 00:17:41.280
+all the order details here and here
+
+00:17:41.280 --> 00:17:43.440
+there's the payment details and proceed
+
+00:17:43.440 --> 00:17:46.080
+to payment. Something like this. And now
+
+00:17:46.080 --> 00:17:48.240
+you're building a new checkout flow. And
+
+00:17:48.240 --> 00:17:50.320
+for that you are using a different API
+
+00:17:50.320 --> 00:17:52.960
+and you don't want to roll out this new
+
+00:17:52.960 --> 00:17:54.960
+checkout flow for all your users. You
+
+00:17:54.960 --> 00:17:56.640
+want to do some kind of AB testing with
+
+00:17:56.640 --> 00:18:00.000
+it. You want to only enable this feature
+
+00:18:00.000 --> 00:18:02.640
+for a particular segment of your user
+
+00:18:02.640 --> 00:18:04.960
+depending on the location of the users.
+
+00:18:04.960 --> 00:18:06.720
+You let's say you only want to enable
+
+00:18:06.720 --> 00:18:10.000
+this feature for people who are from US
+
+00:18:10.000 --> 00:18:11.919
+and you want to keep it disabled for
+
+00:18:11.919 --> 00:18:14.160
+people who are from India. If you have
+
+00:18:14.160 --> 00:18:16.559
+requirements like that, we use feature
+
+00:18:16.559 --> 00:18:19.280
+flags for dynamically enabling or
+
+00:18:19.280 --> 00:18:22.320
+disabling features in our application.
+
+00:18:22.320 --> 00:18:25.360
+So feature flags also need some kind of
+
+00:18:25.360 --> 00:18:27.360
+config management. So that's the fourth
+
+00:18:27.360 --> 00:18:30.799
+category. Apart from that we also have
+
+00:18:30.799 --> 00:18:33.679
+other types things like let's say infra
+
+00:18:33.679 --> 00:18:37.200
+config all your devops related configs
+
+00:18:37.200 --> 00:18:40.559
+and let's say your security config
+
+00:18:40.559 --> 00:18:43.200
+your JWT secret your session secret
+
+00:18:43.200 --> 00:18:46.400
+anything related to security that your
+
+00:18:46.400 --> 00:18:48.720
+application is impacted from then we
+
+00:18:48.720 --> 00:18:52.160
+also have performance tuning performance
+
+00:18:52.160 --> 00:18:56.080
+tuning parameters so if your back end is
+
+00:18:56.080 --> 00:18:59.280
+built with something like go or go line
+
+00:18:59.280 --> 00:19:01.039
+then you can set different different
+
+00:19:01.039 --> 00:19:03.200
+environment variables like the maximum
+
+00:19:03.200 --> 00:19:06.400
+number of CPUs etc etc then also we have
+
+00:19:06.400 --> 00:19:08.799
+business rules different logic related
+
+00:19:08.799 --> 00:19:10.559
+rules that you want to enforce on
+
+00:19:10.559 --> 00:19:12.160
+application level but you want to
+
+00:19:12.160 --> 00:19:15.120
+centralize that config so that's when we
+
+00:19:15.120 --> 00:19:16.880
+use business rule related config
+
+00:19:16.880 --> 00:19:18.799
+management so that's pretty much all
+
+00:19:18.799 --> 00:19:21.039
+about different types of conflict that
+
+00:19:21.039 --> 00:19:24.080
+you will face on your day-to-day life as
+
+00:19:24.080 --> 00:19:26.320
+a backend engineer the second important
+
+00:19:26.320 --> 00:19:29.280
+thing is different sources of config
+
+00:19:29.280 --> 00:19:33.039
+basically the storage of configs. If we
+
+00:19:33.039 --> 00:19:36.640
+have all these diverse needs of config
+
+00:19:36.640 --> 00:19:38.480
+management then definitely we'll also
+
+00:19:38.480 --> 00:19:41.679
+need to think about the storing of the
+
+00:19:41.679 --> 00:19:45.360
+configs and the where do you and where
+
+00:19:45.360 --> 00:19:48.400
+you store your configurations it depends
+
+00:19:48.400 --> 00:19:50.640
+on a lot of parameters depending on
+
+00:19:50.640 --> 00:19:54.480
+security depending on speed and your
+
+00:19:54.480 --> 00:19:56.640
+environment. When we're talking about
+
+00:19:56.640 --> 00:20:00.240
+storage of configurations, then the most
+
+00:20:00.240 --> 00:20:03.440
+common kind that I have seen and most
+
+00:20:03.440 --> 00:20:05.039
+people probably have seen is the
+
+00:20:05.039 --> 00:20:07.520
+environment variables. And if you have
+
+00:20:07.520 --> 00:20:13.080
+worked with backends before, then envend
+
+00:20:15.120 --> 00:20:18.240
+apps. is mostly common among NodeJS apps
+
+00:20:18.240 --> 00:20:20.160
+but we also have support for them in
+
+00:20:20.160 --> 00:20:22.880
+Python Golang does not matter what
+
+00:20:22.880 --> 00:20:24.320
+programming language that you're
+
+00:20:24.320 --> 00:20:25.919
+creating your backends in. This is the
+
+00:20:25.919 --> 00:20:29.679
+most common place where we store our
+
+00:20:29.679 --> 00:20:32.799
+configurations. If we are running in our
+
+00:20:32.799 --> 00:20:35.760
+local environments then we have a file
+
+00:20:35.760 --> 00:20:41.200
+called env. We use any library a library
+
+00:20:41.200 --> 00:20:44.799
+called env is very famous which
+
+00:20:44.799 --> 00:20:46.960
+basically takes all your environment
+
+00:20:46.960 --> 00:20:50.880
+variables from env and it loads it in
+
+00:20:50.880 --> 00:20:53.120
+your operating systems environment. So
+
+00:20:53.120 --> 00:20:55.120
+this is basically a feature provided by
+
+00:20:55.120 --> 00:20:56.960
+your operating systems. This is not
+
+00:20:56.960 --> 00:20:58.880
+something you build but we have
+
+00:20:58.880 --> 00:21:01.600
+libraries which take these values from
+
+00:21:01.600 --> 00:21:04.240
+files and load it in our environment
+
+00:21:04.240 --> 00:21:06.400
+instead of us doing it manually with
+
+00:21:06.400 --> 00:21:08.720
+export. Similarly, if you're not in a
+
+00:21:08.720 --> 00:21:10.320
+local environment, let's say you are
+
+00:21:10.320 --> 00:21:13.280
+deploying in some kind of containerized
+
+00:21:13.280 --> 00:21:16.720
+environment using Kubernetes etc etc. So
+
+00:21:16.720 --> 00:21:20.159
+those technologies also have support for
+
+00:21:20.159 --> 00:21:23.039
+loading your environment variables while
+
+00:21:23.039 --> 00:21:24.799
+they are deploying your application. So
+
+00:21:24.799 --> 00:21:27.440
+this is the workflow that happens when
+
+00:21:27.440 --> 00:21:30.240
+you deploy it in a cloud provider using
+
+00:21:30.240 --> 00:21:32.240
+environment variables. The deployment
+
+00:21:32.240 --> 00:21:35.039
+triggers at a particular stage it
+
+00:21:35.039 --> 00:21:37.919
+fetches all your environment variables
+
+00:21:37.919 --> 00:21:41.840
+from any kind of service let's say from
+
+00:21:41.840 --> 00:21:44.799
+vault which is from hashiorp or
+
+00:21:44.799 --> 00:21:47.679
+something like this parameter store or
+
+00:21:47.679 --> 00:21:50.960
+azure or google secret manager any cloud
+
+00:21:50.960 --> 00:21:52.799
+provider which gives this feature of
+
+00:21:52.799 --> 00:21:55.919
+secrets management it fetches for it
+
+00:21:55.919 --> 00:21:58.159
+fetches from all these cloud providers
+
+00:21:58.159 --> 00:22:01.360
+and it loads that in your environment.
+
+00:22:01.360 --> 00:22:03.360
+And then when your application starts,
+
+00:22:03.360 --> 00:22:05.039
+it takes those environment variables and
+
+00:22:05.039 --> 00:22:07.600
+it functions whatever way it is supposed
+
+00:22:07.600 --> 00:22:09.919
+to function. That is the most common
+
+00:22:09.919 --> 00:22:13.840
+storage we have for our configurations.
+
+00:22:13.840 --> 00:22:17.679
+The second kind is files. Now in files
+
+00:22:17.679 --> 00:22:20.400
+we have different different formats. We
+
+00:22:20.400 --> 00:22:23.520
+store configurations either in JSON but
+
+00:22:23.520 --> 00:22:27.039
+these days YAML is more famous for
+
+00:22:27.039 --> 00:22:29.760
+storing configurations. One of the major
+
+00:22:29.760 --> 00:22:32.640
+disadvantages of using JSON is you
+
+00:22:32.640 --> 00:22:35.039
+cannot add comments. JSON does not have
+
+00:22:35.039 --> 00:22:37.039
+support for comments. That's why most
+
+00:22:37.039 --> 00:22:39.520
+people will use YAML. There you can add
+
+00:22:39.520 --> 00:22:42.000
+your configuration and you can also add
+
+00:22:42.000 --> 00:22:43.760
+different different comments so that
+
+00:22:43.760 --> 00:22:45.760
+it's easier for your team to share
+
+00:22:45.760 --> 00:22:49.120
+knowledge. We also have a newer standard
+
+00:22:49.120 --> 00:22:51.360
+which is toml file. This is also pretty
+
+00:22:51.360 --> 00:22:53.120
+heavily used for managing
+
+00:22:53.120 --> 00:22:56.159
+configurations. So if we were to take a
+
+00:22:56.159 --> 00:22:59.440
+look at a real world codebase. So this
+
+00:22:59.440 --> 00:23:04.000
+is some okay this is an example of AIA.
+
+00:23:04.000 --> 00:23:06.240
+This is a authentication provider
+
+00:23:06.240 --> 00:23:08.960
+technology. This is a Golang
+
+00:23:08.960 --> 00:23:11.200
+application. As you can see this have
+
+00:23:11.200 --> 00:23:14.240
+all these go files. So here you can see
+
+00:23:14.240 --> 00:23:17.520
+we have a configuration.yamel file and
+
+00:23:17.520 --> 00:23:19.120
+there are different different values. We
+
+00:23:19.120 --> 00:23:22.320
+have server we have log level. debug,
+
+00:23:22.320 --> 00:23:24.880
+storage, our notification related
+
+00:23:24.880 --> 00:23:27.919
+details, identity related details, our
+
+00:23:27.919 --> 00:23:30.559
+regulations, session related details and
+
+00:23:30.559 --> 00:23:32.559
+all these things all of them are stored
+
+00:23:32.559 --> 00:23:35.280
+in a single YAML file. And if you were
+
+00:23:35.280 --> 00:23:39.120
+to search for config then in the results
+
+00:23:39.120 --> 00:23:42.799
+you can see we have config.yamel in a
+
+00:23:42.799 --> 00:23:44.480
+lot of different different places. This
+
+00:23:44.480 --> 00:23:47.440
+is from incubator answer is also another
+
+00:23:47.440 --> 00:23:50.240
+famous open source reposit from Apache
+
+00:23:50.240 --> 00:23:52.799
+and you can see they also have some
+
+00:23:52.799 --> 00:23:55.360
+fixed configurations for app settings
+
+00:23:55.360 --> 00:23:57.919
+that we just talked about application
+
+00:23:57.919 --> 00:24:00.240
+related settings like your which port
+
+00:24:00.240 --> 00:24:03.200
+your server should run on the databases
+
+00:24:03.200 --> 00:24:05.360
+for local environments they are using
+
+00:24:05.360 --> 00:24:09.200
+SQLite and the swagger UI config UI
+
+00:24:09.200 --> 00:24:11.279
+config. So storing your configurations
+
+00:24:11.279 --> 00:24:13.840
+in a YAML file is pretty common in most
+
+00:24:13.840 --> 00:24:16.159
+of the opensource repositories. Moving
+
+00:24:16.159 --> 00:24:20.919
+on, we also have evalu.
+
+00:24:27.039 --> 00:24:29.520
+But we also have dedicated tools like
+
+00:24:29.520 --> 00:24:33.520
+console or etc. these cloudnative tools.
+
+00:24:33.520 --> 00:24:35.520
+We also have access to them. Depending
+
+00:24:35.520 --> 00:24:38.080
+on your use case, you can use any of
+
+00:24:38.080 --> 00:24:41.360
+them. Key value stores are pretty
+
+00:24:41.360 --> 00:24:44.320
+lightweight and pretty simple to make
+
+00:24:44.320 --> 00:24:46.880
+use of as compared to other complicated
+
+00:24:46.880 --> 00:24:48.960
+and hierarchical data structures for
+
+00:24:48.960 --> 00:24:51.360
+config management. This acts mostly like
+
+00:24:51.360 --> 00:24:54.080
+your environment variables. Then we also
+
+00:24:54.080 --> 00:24:56.960
+have dedicated cloud providers cloud
+
+00:24:56.960 --> 00:25:00.640
+here majorly we have hashore vault. Then
+
+00:25:00.640 --> 00:25:05.120
+we have AWS parameter store Azure key
+
+00:25:05.120 --> 00:25:06.960
+wault all these different different
+
+00:25:06.960 --> 00:25:09.760
+providers. If let's say we take a look
+
+00:25:09.760 --> 00:25:12.640
+at Aship or Walt, you can explore all
+
+00:25:12.640 --> 00:25:14.720
+these different different services which
+
+00:25:14.720 --> 00:25:16.960
+are dedicated for config management your
+
+00:25:16.960 --> 00:25:19.279
+secrets management that most companies
+
+00:25:19.279 --> 00:25:22.320
+use because we have deployment set up in
+
+00:25:22.320 --> 00:25:23.840
+a distributed manner. We have
+
+00:25:23.840 --> 00:25:27.360
+Kubernetes, we have autoscaling and we
+
+00:25:27.360 --> 00:25:29.279
+also sometimes make use of different
+
+00:25:29.279 --> 00:25:31.039
+different cloud providers at the same
+
+00:25:31.039 --> 00:25:33.919
+time for our scaling needs. So having
+
+00:25:33.919 --> 00:25:35.679
+our all our configurations in a
+
+00:25:35.679 --> 00:25:37.919
+centralized manner in a tool something
+
+00:25:37.919 --> 00:25:41.279
+like hashikov's vault which already is
+
+00:25:41.279 --> 00:25:43.120
+ready for all these different different
+
+00:25:43.120 --> 00:25:44.480
+environments. They already have
+
+00:25:44.480 --> 00:25:46.320
+dedicated support. They already have
+
+00:25:46.320 --> 00:25:48.240
+dedicated docs and everything to make
+
+00:25:48.240 --> 00:25:50.400
+the integration as easy as possible.
+
+00:25:50.400 --> 00:25:52.720
+Using a external provider makes a lot of
+
+00:25:52.720 --> 00:25:55.919
+sense if you are running a big user
+
+00:25:55.919 --> 00:25:57.840
+traffic in production. But most of the
+
+00:25:57.840 --> 00:25:59.760
+time we also make use of hybrid
+
+00:25:59.760 --> 00:26:02.000
+strategies. Let's say we have a file
+
+00:26:02.000 --> 00:26:04.640
+where we load all our configs and
+
+00:26:04.640 --> 00:26:06.720
+construct a runtime application
+
+00:26:06.720 --> 00:26:08.960
+settings. And when we are in this
+
+00:26:08.960 --> 00:26:11.919
+loading phase, we might fetch our
+
+00:26:11.919 --> 00:26:13.600
+configs from different different places.
+
+00:26:13.600 --> 00:26:15.840
+In the first priority, we might fetch
+
+00:26:15.840 --> 00:26:18.480
+from AWS parameter store. Then we might
+
+00:26:18.480 --> 00:26:21.840
+also have a config. DAML. Then we might
+
+00:26:21.840 --> 00:26:24.320
+also have some environment variables. So
+
+00:26:24.320 --> 00:26:27.600
+we can predecide that which of these
+
+00:26:27.600 --> 00:26:29.760
+should have the higher priority. And
+
+00:26:29.760 --> 00:26:32.400
+depending on the environment we can load
+
+00:26:32.400 --> 00:26:35.039
+those configs conditionally depending on
+
+00:26:35.039 --> 00:26:36.799
+the priority and the environment. So
+
+00:26:36.799 --> 00:26:38.480
+that's all about different different
+
+00:26:38.480 --> 00:26:41.679
+stoages for storing our configs. Now one
+
+00:26:41.679 --> 00:26:44.320
+question we have is why do we have
+
+00:26:44.320 --> 00:26:47.279
+different different configs depending on
+
+00:26:47.279 --> 00:26:49.440
+the environment that we are running on.
+
+00:26:49.440 --> 00:26:51.840
+And the answer to that is pretty simple
+
+00:26:51.840 --> 00:26:55.200
+because each environment has a setup
+
+00:26:55.200 --> 00:26:58.000
+priorities that the other environment
+
+00:26:58.000 --> 00:27:01.279
+does not need or it should not have. For
+
+00:27:01.279 --> 00:27:05.039
+example, if we are running in a dev
+
+00:27:05.039 --> 00:27:07.120
+environment, whether it is your local in
+
+00:27:07.120 --> 00:27:09.520
+a dev environment, let's say in your
+
+00:27:09.520 --> 00:27:11.360
+local environment, you are running on
+
+00:27:11.360 --> 00:27:14.480
+local host, then our number one priority
+
+00:27:14.480 --> 00:27:17.200
+is developer productivity and our
+
+00:27:17.200 --> 00:27:19.760
+debugging capabilities. so that we can
+
+00:27:19.760 --> 00:27:22.559
+work faster and we can catch issues
+
+00:27:22.559 --> 00:27:25.120
+faster. Similarly, if we are running in
+
+00:27:25.120 --> 00:27:27.840
+a test environment, we trigger a GitHub
+
+00:27:27.840 --> 00:27:30.400
+action and it prepares some kind of
+
+00:27:30.400 --> 00:27:32.640
+testing environment where we can run
+
+00:27:32.640 --> 00:27:34.159
+different different integration testings
+
+00:27:34.159 --> 00:27:36.559
+or unit testing or whatever testing
+
+00:27:36.559 --> 00:27:39.360
+setup that you have. Then in that kind
+
+00:27:39.360 --> 00:27:41.600
+of environment, our number one priority
+
+00:27:41.600 --> 00:27:44.320
+is automated validation and quality
+
+00:27:44.320 --> 00:27:46.240
+assurance. Similarly, staging
+
+00:27:46.240 --> 00:27:48.159
+environment. Staging environment is
+
+00:27:48.159 --> 00:27:50.640
+basically a hosted version of our
+
+00:27:50.640 --> 00:27:54.480
+application that is as that works and
+
+00:27:54.480 --> 00:27:57.679
+functions as similar to our production
+
+00:27:57.679 --> 00:28:00.320
+environment as possible so that we have
+
+00:28:00.320 --> 00:28:02.799
+a clear idea what our production
+
+00:28:02.799 --> 00:28:05.760
+environment is going to work like and we
+
+00:28:05.760 --> 00:28:08.320
+can make changes fix issues and debug
+
+00:28:08.320 --> 00:28:10.000
+issues accordingly. So that is the
+
+00:28:10.000 --> 00:28:12.320
+priority of the staging environment.
+
+00:28:12.320 --> 00:28:14.720
+Similarly the last one in our production
+
+00:28:14.720 --> 00:28:17.679
+environment the number one priority is
+
+00:28:17.679 --> 00:28:21.360
+reliability and security and
+
+00:28:21.360 --> 00:28:25.120
+performance. So we create our configs
+
+00:28:25.120 --> 00:28:27.520
+keeping these priorities in mind and
+
+00:28:27.520 --> 00:28:30.399
+that is the reason our configs are
+
+00:28:30.399 --> 00:28:32.320
+loaded in different ways. They are
+
+00:28:32.320 --> 00:28:34.159
+stored in different ways and they are
+
+00:28:34.159 --> 00:28:36.880
+different in their values depending on
+
+00:28:36.880 --> 00:28:39.360
+which environment that we are running in
+
+00:28:39.360 --> 00:28:41.279
+the application code. Of course, it
+
+00:28:41.279 --> 00:28:43.840
+remains the same, but depending on the
+
+00:28:43.840 --> 00:28:46.720
+config, the behavior of our application
+
+00:28:46.720 --> 00:28:49.200
+changes and that is exactly what we
+
+00:28:49.200 --> 00:28:51.600
+want. Without changing the code of our
+
+00:28:51.600 --> 00:28:53.600
+application, which we might have to do
+
+00:28:53.600 --> 00:28:55.919
+if we are hard- coding things, but since
+
+00:28:55.919 --> 00:28:57.520
+we are centralizing our config
+
+00:28:57.520 --> 00:28:59.840
+management, we will never have to touch
+
+00:28:59.840 --> 00:29:02.000
+our application code. We can make
+
+00:29:02.000 --> 00:29:04.480
+changes in our config and that will
+
+00:29:04.480 --> 00:29:06.559
+reflect in the behavior of our
+
+00:29:06.559 --> 00:29:10.480
+application. So if we take an example of
+
+00:29:10.480 --> 00:29:13.919
+our database pool size in your
+
+00:29:13.919 --> 00:29:15.919
+development environment when you are
+
+00:29:15.919 --> 00:29:18.880
+running in your local host you can set
+
+00:29:18.880 --> 00:29:22.960
+your pool size max pool size for 10 and
+
+00:29:22.960 --> 00:29:24.880
+it mostly works fine while you are
+
+00:29:24.880 --> 00:29:26.960
+testing your application while you are
+
+00:29:26.960 --> 00:29:28.960
+developing your application you don't
+
+00:29:28.960 --> 00:29:30.880
+really face any issues because local
+
+00:29:30.880 --> 00:29:33.360
+host these days most people have
+
+00:29:33.360 --> 00:29:37.039
+high-end devices and it can it has a lot
+
+00:29:37.039 --> 00:29:39.919
+capacity for these kinds of things. But
+
+00:29:39.919 --> 00:29:41.760
+on production, you have set the
+
+00:29:41.760 --> 00:29:44.000
+connection pool size to 50 because you
+
+00:29:44.000 --> 00:29:47.440
+have to cater to a large user base and
+
+00:29:47.440 --> 00:29:50.240
+you might get traffic spikes in
+
+00:29:50.240 --> 00:29:52.080
+different different times. So you have
+
+00:29:52.080 --> 00:29:54.240
+to be prepared for that. So you have set
+
+00:29:54.240 --> 00:29:57.039
+a higher database pool size in your
+
+00:29:57.039 --> 00:29:59.200
+production environment. Similarly, in
+
+00:29:59.200 --> 00:30:01.200
+your staging environment, you have set
+
+00:30:01.200 --> 00:30:03.760
+the pool size to two because even though
+
+00:30:03.760 --> 00:30:05.919
+in staging environment, our number one
+
+00:30:05.919 --> 00:30:08.720
+priority is to mirror the functionality
+
+00:30:08.720 --> 00:30:10.960
+and the capabilities of our production
+
+00:30:10.960 --> 00:30:13.039
+environment as much as possible so that
+
+00:30:13.039 --> 00:30:15.520
+we can catch issues earlier. We can
+
+00:30:15.520 --> 00:30:17.760
+understand our production system better.
+
+00:30:17.760 --> 00:30:20.720
+But running a similar system which
+
+00:30:20.720 --> 00:30:22.799
+functions exactly like our production
+
+00:30:22.799 --> 00:30:25.679
+systems will cost the same amount when
+
+00:30:25.679 --> 00:30:29.039
+it comes to our cloud costs and that's
+
+00:30:29.039 --> 00:30:31.279
+not something a lot of teams want. We
+
+00:30:31.279 --> 00:30:34.240
+want to save as much money as possible
+
+00:30:34.240 --> 00:30:37.039
+when we are talking about cloud costs.
+
+00:30:37.039 --> 00:30:39.520
+So in our development environment our
+
+00:30:39.520 --> 00:30:41.840
+another set of priority is minimizing
+
+00:30:41.840 --> 00:30:44.960
+our cloud costs. So database pool size
+
+00:30:44.960 --> 00:30:47.279
+since we already know that a staging
+
+00:30:47.279 --> 00:30:49.840
+environment is usually is used by our
+
+00:30:49.840 --> 00:30:53.039
+developers or our testers. So we can
+
+00:30:53.039 --> 00:30:54.720
+take some decisions like keeping our
+
+00:30:54.720 --> 00:30:57.200
+database pool size to minimum and we can
+
+00:30:57.200 --> 00:30:59.600
+accommodate some kind of delay there but
+
+00:30:59.600 --> 00:31:02.559
+we'll save a lot of money in our cloud
+
+00:31:02.559 --> 00:31:04.559
+costs. And the last thing that we have
+
+00:31:04.559 --> 00:31:06.799
+to talk about when we are talking about
+
+00:31:06.799 --> 00:31:09.120
+config management is security. These are
+
+00:31:09.120 --> 00:31:12.640
+pretty obvious points, but just for the
+
+00:31:12.640 --> 00:31:15.279
+sake of covering all the scope, I'll
+
+00:31:15.279 --> 00:31:19.600
+mention these. Never hardcode your
+
+00:31:19.600 --> 00:31:22.399
+secrets. If you have secrets like your
+
+00:31:22.399 --> 00:31:25.440
+production database URL, the API key of
+
+00:31:25.440 --> 00:31:28.720
+your clerk service or your email
+
+00:31:28.720 --> 00:31:30.480
+delivery service or your payment
+
+00:31:30.480 --> 00:31:32.320
+processing service, you should never
+
+00:31:32.320 --> 00:31:34.559
+hardcode those secrets in your codebase,
+
+00:31:34.559 --> 00:31:37.120
+right? It's pretty obvious. I don't even
+
+00:31:37.120 --> 00:31:39.919
+have to explain why you should not.
+
+00:31:39.919 --> 00:31:42.720
+Second thing is if it's possible always
+
+00:31:42.720 --> 00:31:46.880
+try to go for a cloud secrets management
+
+00:31:46.880 --> 00:31:49.360
+service something like as I showed
+
+00:31:49.360 --> 00:31:53.279
+earlier hashikorp vault or AWS parameter
+
+00:31:53.279 --> 00:31:55.760
+store or Azure key wault or Google
+
+00:31:55.760 --> 00:31:58.000
+secret manager. It's always a good idea
+
+00:31:58.000 --> 00:32:01.039
+to overengineer when it comes to
+
+00:32:01.039 --> 00:32:03.440
+security of your backend application.
+
+00:32:03.440 --> 00:32:05.760
+These services they already handle
+
+00:32:05.760 --> 00:32:09.440
+things like encrypting all your configs
+
+00:32:09.440 --> 00:32:12.320
+when they are stored in their storage.
+
+00:32:12.320 --> 00:32:14.799
+It does not matter where they store your
+
+00:32:14.799 --> 00:32:17.919
+config but whenever they store it they
+
+00:32:17.919 --> 00:32:20.960
+encrypt it and then they store it
+
+00:32:20.960 --> 00:32:23.679
+somewhere in any kind of database or any
+
+00:32:23.679 --> 00:32:26.240
+kind of storage. Similarly, when they
+
+00:32:26.240 --> 00:32:28.720
+are in transition, when you make an API
+
+00:32:28.720 --> 00:32:30.880
+call and you fetch all the configs, they
+
+00:32:30.880 --> 00:32:33.360
+send you the encrypted one and with your
+
+00:32:33.360 --> 00:32:35.279
+private key which is stored in your
+
+00:32:35.279 --> 00:32:37.919
+infra or your GitHub action or your
+
+00:32:37.919 --> 00:32:40.320
+repository secret or your Kubernetes
+
+00:32:40.320 --> 00:32:42.960
+environment there they are decoded and
+
+00:32:42.960 --> 00:32:45.840
+then you use them. So they are encrypted
+
+00:32:45.840 --> 00:32:47.840
+when they are stored and they are also
+
+00:32:47.840 --> 00:32:49.760
+encrypted when they are transferred from
+
+00:32:49.760 --> 00:32:51.120
+one point to another when you are
+
+00:32:51.120 --> 00:32:52.880
+fetching them. Now these are essential
+
+00:32:52.880 --> 00:32:54.880
+security features and when you use a
+
+00:32:54.880 --> 00:32:58.080
+cloud provider like a vault or as
+
+00:32:58.080 --> 00:32:59.760
+parameter store all these things are
+
+00:32:59.760 --> 00:33:01.760
+already taken care of and you don't have
+
+00:33:01.760 --> 00:33:03.840
+to think about these. Third thing is
+
+00:33:03.840 --> 00:33:06.080
+access control. If you have a fairly
+
+00:33:06.080 --> 00:33:09.440
+large developers team you should take
+
+00:33:09.440 --> 00:33:11.600
+some time to strategize who should have
+
+00:33:11.600 --> 00:33:15.360
+access to all your configs following the
+
+00:33:15.360 --> 00:33:19.840
+rule of least privilege. Developers who
+
+00:33:19.840 --> 00:33:21.919
+are working on front end, they should
+
+00:33:21.919 --> 00:33:24.240
+only have access to all the configs that
+
+00:33:24.240 --> 00:33:27.360
+they need for functioning things like
+
+00:33:27.360 --> 00:33:31.200
+the API URL of the back end and
+
+00:33:31.200 --> 00:33:34.399
+different different API keys for front-
+
+00:33:34.399 --> 00:33:37.120
+end integrations etc. And if you have
+
+00:33:37.120 --> 00:33:38.880
+backend engineer, they should only have
+
+00:33:38.880 --> 00:33:41.600
+access to your databases, your radius
+
+00:33:41.600 --> 00:33:43.600
+instance, your elastic search, etc.,
+
+00:33:43.600 --> 00:33:46.240
+etc. But something like configs for
+
+00:33:46.240 --> 00:33:49.279
+accessing your cloud instances, your EC2
+
+00:33:49.279 --> 00:33:51.519
+instances only your DevOps team should
+
+00:33:51.519 --> 00:33:53.600
+have access to those. So following the
+
+00:33:53.600 --> 00:33:56.000
+least privilege principle, you should
+
+00:33:56.000 --> 00:33:58.080
+strategize your access control and you
+
+00:33:58.080 --> 00:34:00.320
+should also have things like rotation
+
+00:34:00.320 --> 00:34:02.480
+periodically. You should rotate all your
+
+00:34:02.480 --> 00:34:05.039
+configs, all your API key secrets, all
+
+00:34:05.039 --> 00:34:07.760
+your JWT secrets and things like these
+
+00:34:07.760 --> 00:34:09.760
+so that they are not very prone to
+
+00:34:09.760 --> 00:34:12.079
+leakage. And the last thing that I want
+
+00:34:12.079 --> 00:34:14.720
+to mention here is validation. Most of
+
+00:34:14.720 --> 00:34:16.720
+the times that I have personally seen,
+
+00:34:16.720 --> 00:34:20.320
+we don't always validate our environment
+
+00:34:20.320 --> 00:34:23.040
+variables or whatever source our configs
+
+00:34:23.040 --> 00:34:25.359
+are coming from. Let's say if we are
+
+00:34:25.359 --> 00:34:29.000
+using env
+
+00:34:29.599 --> 00:34:31.599
+we load all the variables in our
+
+00:34:31.599 --> 00:34:34.399
+environment and we just access it using
+
+00:34:34.399 --> 00:34:38.320
+process env dot whatever the name of the
+
+00:34:38.320 --> 00:34:40.240
+variable is. But one of the key
+
+00:34:40.240 --> 00:34:42.240
+strategies that can help decrease a lot
+
+00:34:42.240 --> 00:34:45.200
+of headache is when you are loading your
+
+00:34:45.200 --> 00:34:47.839
+config which is usually the start before
+
+00:34:47.839 --> 00:34:50.320
+your application starts after it is
+
+00:34:50.320 --> 00:34:52.800
+deployed you should validate all the
+
+00:34:52.800 --> 00:34:55.359
+configs does not matter whatever source
+
+00:34:55.359 --> 00:34:56.800
+they are coming from if they are coming
+
+00:34:56.800 --> 00:35:00.400
+from they are coming from AWS parameter
+
+00:35:00.400 --> 00:35:02.640
+store if they are coming from a file
+
+00:35:02.640 --> 00:35:04.960
+let's say config.l ML file always
+
+00:35:04.960 --> 00:35:07.280
+validate them using a proper validation
+
+00:35:07.280 --> 00:35:09.680
+library. If you have a TypeScript back
+
+00:35:09.680 --> 00:35:12.079
+end then you can use ZOD. If you have
+
+00:35:12.079 --> 00:35:14.480
+Go, you can use Go validator playground
+
+00:35:14.480 --> 00:35:16.720
+library, any kind of validation library
+
+00:35:16.720 --> 00:35:18.800
+that your programming language, your
+
+00:35:18.800 --> 00:35:21.599
+framework offers and properly validate
+
+00:35:21.599 --> 00:35:23.920
+all the variables depending on which
+
+00:35:23.920 --> 00:35:26.079
+ones are mandatory to provide, which
+
+00:35:26.079 --> 00:35:28.079
+ones are optional and you're setting the
+
+00:35:28.079 --> 00:35:30.160
+default in your application code and
+
+00:35:30.160 --> 00:35:31.520
+thinking about all these different
+
+00:35:31.520 --> 00:35:34.400
+scenarios. Always validate your
+
+00:35:34.400 --> 00:35:36.480
+configurations. I have learned this the
+
+00:35:36.480 --> 00:35:38.640
+hard way. It can cause a lot of damage.
+
+00:35:38.640 --> 00:35:41.119
+It can cause a lot of confusion in your
+
+00:35:41.119 --> 00:35:43.520
+production environment because it's not
+
+00:35:43.520 --> 00:35:47.119
+very easy to spot that you have a
+
+00:35:47.119 --> 00:35:49.040
+mandatory environment variable
+
+00:35:49.040 --> 00:35:51.839
+requirement but you were not able to
+
+00:35:51.839 --> 00:35:54.560
+provide it and now your production
+
+00:35:54.560 --> 00:35:57.200
+system is either breaking or behaving in
+
+00:35:57.200 --> 00:35:59.839
+a strange way because it does not have
+
+00:35:59.839 --> 00:36:02.160
+access to a particular environment
+
+00:36:02.160 --> 00:36:05.359
+variable. If you were to take one thing
+
+00:36:05.359 --> 00:36:07.040
+from this video, this is the most
+
+00:36:07.040 --> 00:36:09.599
+important part. Always validate your
+
+00:36:09.599 --> 00:36:11.200
+conflicts. Does not matter where they
+
+00:36:11.200 --> 00:36:14.960
+are coming from. on a smile. The

@@ -1,0 +1,6721 @@
+WEBVTT
+
+00:00:00.080 --> 00:00:02.560
+Every backend system that you will ever
+
+00:00:02.560 --> 00:00:05.759
+build all of them will have one common
+
+00:00:05.759 --> 00:00:08.800
+requirement which is it needs to be able
+
+00:00:08.800 --> 00:00:11.759
+to handle multiple things at once
+
+00:00:11.759 --> 00:00:15.440
+because if you have a web server an HTTP
+
+00:00:15.440 --> 00:00:17.920
+based web server which is what we mean
+
+00:00:17.920 --> 00:00:19.600
+in this context when we are saying a
+
+00:00:19.600 --> 00:00:21.680
+backend application if you have a web
+
+00:00:21.680 --> 00:00:24.320
+server which can only process one
+
+00:00:24.320 --> 00:00:26.560
+request which is coming from a web
+
+00:00:26.560 --> 00:00:29.840
+browser. If your server can only process
+
+00:00:29.840 --> 00:00:32.160
+one request like that coming from a user
+
+00:00:32.160 --> 00:00:34.800
+at a time then all the other say
+
+00:00:34.800 --> 00:00:36.640
+thousand users who are also trying to
+
+00:00:36.640 --> 00:00:38.640
+send their request they either have to
+
+00:00:38.640 --> 00:00:41.360
+wait or they will get an error that the
+
+00:00:41.360 --> 00:00:43.600
+server is busy processing one request.
+
+00:00:43.600 --> 00:00:46.079
+So you'll have to wait and that of
+
+00:00:46.079 --> 00:00:47.520
+course that is a very impossible
+
+00:00:47.520 --> 00:00:50.399
+situation and it will not work in a
+
+00:00:50.399 --> 00:00:52.960
+actual production application where we
+
+00:00:52.960 --> 00:00:54.879
+have thousands of users. So
+
+00:00:54.879 --> 00:00:57.600
+understanding how our servers and in
+
+00:00:57.600 --> 00:01:00.320
+turn how our operating system can do
+
+00:01:00.320 --> 00:01:03.199
+multiple things at once and all the
+
+00:01:03.199 --> 00:01:05.040
+different ways that different
+
+00:01:05.040 --> 00:01:06.799
+programming languages and different
+
+00:01:06.799 --> 00:01:09.840
+runtimes like NodeJS or Python or Rust
+
+00:01:09.840 --> 00:01:12.640
+or Go. The way they let you handle this
+
+00:01:12.640 --> 00:01:15.119
+or the way they let you express this
+
+00:01:15.119 --> 00:01:17.119
+requirement of yours to be able to
+
+00:01:17.119 --> 00:01:19.439
+handle multiple things that plays a very
+
+00:01:19.439 --> 00:01:22.400
+important role in forming your mental
+
+00:01:22.400 --> 00:01:23.759
+model while you're building your
+
+00:01:23.759 --> 00:01:26.000
+application. This particular video has
+
+00:01:26.000 --> 00:01:28.799
+nothing to do with any kind of technique
+
+00:01:28.799 --> 00:01:31.759
+or any kind of tips or any kind of
+
+00:01:31.759 --> 00:01:34.400
+concrete actionable items that you can
+
+00:01:34.400 --> 00:01:36.799
+just watch the video and go ahead and
+
+00:01:36.799 --> 00:01:39.360
+implement that. But this is important in
+
+00:01:39.360 --> 00:01:42.240
+the sense that you can form a mental
+
+00:01:42.240 --> 00:01:45.439
+model about how your back end process
+
+00:01:45.439 --> 00:01:48.000
+your requests, process all the requests
+
+00:01:48.000 --> 00:01:50.399
+that are coming from your client and how
+
+00:01:50.399 --> 00:01:52.880
+it can perform multiple tasks. Having
+
+00:01:52.880 --> 00:01:54.880
+that level of understanding will help
+
+00:01:54.880 --> 00:01:57.280
+you debug things. It will help you
+
+00:01:57.280 --> 00:01:59.119
+structure your application a little
+
+00:01:59.119 --> 00:02:01.520
+better and will help you forming the
+
+00:02:01.520 --> 00:02:03.759
+bigger architectural decisions down the
+
+00:02:03.759 --> 00:02:06.320
+length. Most of us when we are learning
+
+00:02:06.320 --> 00:02:08.879
+to create these backend systems, we
+
+00:02:08.879 --> 00:02:10.879
+learn from our respective programming
+
+00:02:10.879 --> 00:02:14.000
+languages APIs or its documentation that
+
+00:02:14.000 --> 00:02:16.959
+keywords like async and await. Using
+
+00:02:16.959 --> 00:02:20.080
+this will help us make things concurrent
+
+00:02:20.080 --> 00:02:22.959
+or will help us make things work
+
+00:02:22.959 --> 00:02:26.720
+together and using threads. They help us
+
+00:02:26.720 --> 00:02:30.000
+parallelize our executions. But we don't
+
+00:02:30.000 --> 00:02:32.319
+really understand what these keywords
+
+00:02:32.319 --> 00:02:34.959
+actually do behind the scenes. and how
+
+00:02:34.959 --> 00:02:37.519
+they actually help us on a mechanical
+
+00:02:37.519 --> 00:02:40.080
+level. We know that they help us and it
+
+00:02:40.080 --> 00:02:42.400
+works and we can go a long way without
+
+00:02:42.400 --> 00:02:44.640
+understanding how they work and the
+
+00:02:44.640 --> 00:02:48.000
+mechanics of it. But it's always good to
+
+00:02:48.000 --> 00:02:50.000
+understand how they work to get one step
+
+00:02:50.000 --> 00:02:52.000
+ahead in understanding your systems. So
+
+00:02:52.000 --> 00:02:54.959
+in this video what I want to do is I
+
+00:02:54.959 --> 00:02:57.680
+want to at least I will try to give a
+
+00:02:57.680 --> 00:03:00.800
+clear mental model of how things work
+
+00:03:00.800 --> 00:03:03.680
+from ground up starting from the root
+
+00:03:03.680 --> 00:03:06.400
+level to handling or interacting with
+
+00:03:06.400 --> 00:03:08.879
+your application code. Okay. So with
+
+00:03:08.879 --> 00:03:11.360
+that premise we can start. So one
+
+00:03:11.360 --> 00:03:13.680
+particular scenario that you can relate
+
+00:03:13.680 --> 00:03:16.560
+to or one particular scenario that you
+
+00:03:16.560 --> 00:03:18.560
+will face in your day-to-day life as a
+
+00:03:18.560 --> 00:03:20.159
+backend engineer is dealing with
+
+00:03:20.159 --> 00:03:22.080
+requests because of course that's where
+
+00:03:22.080 --> 00:03:24.480
+all of it starts. So let's start from
+
+00:03:24.480 --> 00:03:26.879
+there. We have a browser let's say a
+
+00:03:26.879 --> 00:03:28.959
+single client. We have a user and it is
+
+00:03:28.959 --> 00:03:31.840
+using Chrome to make a request to our
+
+00:03:31.840 --> 00:03:33.920
+server. This is our backend server and
+
+00:03:33.920 --> 00:03:36.239
+we have all this routing layer, service
+
+00:03:36.239 --> 00:03:38.319
+layer, handler layer, repository layer
+
+00:03:38.319 --> 00:03:40.879
+that you already know. But the gist is
+
+00:03:40.879 --> 00:03:44.000
+we receive a request from our client and
+
+00:03:44.000 --> 00:03:46.560
+we need to process it. And to process
+
+00:03:46.560 --> 00:03:49.200
+it, what do we mean? We need to make
+
+00:03:49.200 --> 00:03:51.760
+some kind of database interaction. This
+
+00:03:51.760 --> 00:03:54.080
+is our database. We need to make some
+
+00:03:54.080 --> 00:03:56.799
+kind of query, wait for the response
+
+00:03:56.799 --> 00:03:58.720
+while our database does its own
+
+00:03:58.720 --> 00:04:01.200
+execution, its own processing, and send
+
+00:04:01.200 --> 00:04:03.360
+the response back. That's what a typical
+
+00:04:03.360 --> 00:04:05.519
+API call looks like. Now, let's talk
+
+00:04:05.519 --> 00:04:08.000
+about this time. be sending a query to
+
+00:04:08.000 --> 00:04:10.159
+our database and the time when we are
+
+00:04:10.159 --> 00:04:12.400
+waiting for our database to process that
+
+00:04:12.400 --> 00:04:14.879
+request. Now talking about this
+
+00:04:14.879 --> 00:04:17.759
+particular time on a local network while
+
+00:04:17.759 --> 00:04:19.440
+you are running your server in a local
+
+00:04:19.440 --> 00:04:21.600
+host this processing time might take
+
+00:04:21.600 --> 00:04:23.600
+somewhere around 1 to 2 millconds
+
+00:04:23.600 --> 00:04:25.759
+assuming it's a very simple database
+
+00:04:25.759 --> 00:04:27.919
+query and going further with that logic
+
+00:04:27.919 --> 00:04:29.919
+let's say we have deployed it in
+
+00:04:29.919 --> 00:04:31.919
+production and our database is in a
+
+00:04:31.919 --> 00:04:34.080
+different availability zone so this same
+
+00:04:34.080 --> 00:04:37.440
+query might take somewhere around 20 to
+
+00:04:37.440 --> 00:04:40.800
+30 milliseconds and if our database is
+
+00:04:40.800 --> 00:04:43.520
+in a different region itself Then the
+
+00:04:43.520 --> 00:04:45.360
+same query might take somewhere around
+
+00:04:45.360 --> 00:04:48.400
+90 to 100 millconds if it's a very far
+
+00:04:48.400 --> 00:04:51.680
+region. And now my question is while the
+
+00:04:51.680 --> 00:04:54.560
+server is waiting this time basically
+
+00:04:54.560 --> 00:04:57.040
+either 2 millconds or 30 mconds or 100
+
+00:04:57.040 --> 00:04:59.919
+millconds during this time what is our
+
+00:04:59.919 --> 00:05:01.919
+server doing right that is the question
+
+00:05:01.919 --> 00:05:03.600
+that we are trying to answer in this
+
+00:05:03.600 --> 00:05:06.800
+video. Now going by our naive approach
+
+00:05:06.800 --> 00:05:09.919
+assuming that our server can handle only
+
+00:05:09.919 --> 00:05:11.919
+one request at a time which was the
+
+00:05:11.919 --> 00:05:13.680
+premise that we established at the start
+
+00:05:13.680 --> 00:05:16.320
+of this video. So if we go by that
+
+00:05:16.320 --> 00:05:18.880
+premise if our server is processing
+
+00:05:18.880 --> 00:05:21.280
+synchronously which means line by line
+
+00:05:21.280 --> 00:05:22.880
+execution without any kind of
+
+00:05:22.880 --> 00:05:25.280
+concurrency then during this 2
+
+00:05:25.280 --> 00:05:27.520
+milliseconds or 30 mconds or 100
+
+00:05:27.520 --> 00:05:30.240
+millconds our server is doing nothing.
+
+00:05:30.240 --> 00:05:33.280
+the CPU of our server is completely
+
+00:05:33.280 --> 00:05:35.360
+idle. That's what we say in technical
+
+00:05:35.360 --> 00:05:38.240
+terms while it is waiting for our
+
+00:05:38.240 --> 00:05:40.880
+databases network packets to arrive.
+
+00:05:40.880 --> 00:05:43.680
+Right? So let's let's try to quantify
+
+00:05:43.680 --> 00:05:46.000
+let's try to give some numbers to this
+
+00:05:46.000 --> 00:05:48.720
+amount of waste that we are causing by
+
+00:05:48.720 --> 00:05:52.000
+keeping our server CPU idle. So a modern
+
+00:05:52.000 --> 00:05:53.759
+CPU, the kind of CPUs that we have
+
+00:05:53.759 --> 00:05:55.440
+access to today, the kind of CPUs that
+
+00:05:55.440 --> 00:05:57.600
+we work with today, they can execute
+
+00:05:57.600 --> 00:06:00.720
+around roughly speaking 3 billion
+
+00:06:00.720 --> 00:06:04.319
+instructions per second, which means 3
+
+00:06:04.319 --> 00:06:07.759
+million instructions per millisecond. So
+
+00:06:07.759 --> 00:06:10.880
+we are saying that our server is waiting
+
+00:06:10.880 --> 00:06:13.600
+and sitting idle for 100 millisecond
+
+00:06:13.600 --> 00:06:16.080
+straight while it is waiting for the
+
+00:06:16.080 --> 00:06:18.080
+response from our database. It could
+
+00:06:18.080 --> 00:06:22.720
+have executed 300 million instructions.
+
+00:06:22.720 --> 00:06:25.440
+300 million instructions it could have
+
+00:06:25.440 --> 00:06:28.560
+executed but instead since we are only
+
+00:06:28.560 --> 00:06:30.560
+processing one request at a time how
+
+00:06:30.560 --> 00:06:33.199
+many instructions it ended up processing
+
+00:06:33.199 --> 00:06:36.000
+ended up executing zero. So this is the
+
+00:06:36.000 --> 00:06:39.039
+amount of waste that you'll cause by not
+
+00:06:39.039 --> 00:06:41.440
+making your program concurrent by not
+
+00:06:41.440 --> 00:06:44.080
+doing multiple things at once. Now let's
+
+00:06:44.080 --> 00:06:46.160
+try to quantify it even further. A
+
+00:06:46.160 --> 00:06:49.520
+typical mid to complex level API call it
+
+00:06:49.520 --> 00:06:52.319
+will involve three to five database
+
+00:06:52.319 --> 00:06:54.400
+queries. It might also call one to
+
+00:06:54.400 --> 00:06:57.360
+external services like sending emails or
+
+00:06:57.360 --> 00:07:00.080
+interacting with radius to get things
+
+00:07:00.080 --> 00:07:02.319
+from the cache or insert things into the
+
+00:07:02.319 --> 00:07:04.720
+cache. And each of these operation so in
+
+00:07:04.720 --> 00:07:06.400
+total let's say there are five
+
+00:07:06.400 --> 00:07:09.039
+operations involving external services
+
+00:07:09.039 --> 00:07:11.280
+whether it is database or email provider
+
+00:07:11.280 --> 00:07:14.080
+or radius. So in total the API call
+
+00:07:14.080 --> 00:07:16.720
+involved five different network
+
+00:07:16.720 --> 00:07:19.919
+operations and if we say on average if
+
+00:07:19.919 --> 00:07:22.800
+it spent 50 milliseconds waiting for
+
+00:07:22.800 --> 00:07:25.120
+each of the network's response then in
+
+00:07:25.120 --> 00:07:28.800
+total it spent around 250 milliseconds
+
+00:07:28.800 --> 00:07:31.520
+waiting for network's response basically
+
+00:07:31.520 --> 00:07:34.479
+or in other words we say waiting for IO
+
+00:07:34.479 --> 00:07:36.479
+input output all these operations
+
+00:07:36.479 --> 00:07:38.800
+whether we are dealing with network or
+
+00:07:38.800 --> 00:07:41.360
+we are dealing with files or we are
+
+00:07:41.360 --> 00:07:43.360
+dealing with standard input or standard
+
+00:07:43.360 --> 00:07:45.680
+output like input from keyboard or
+
+00:07:45.680 --> 00:07:47.759
+showing on display etc etc. So all these
+
+00:07:47.759 --> 00:07:50.160
+operations are categorized as input
+
+00:07:50.160 --> 00:07:52.639
+output operations. But this is only the
+
+00:07:52.639 --> 00:07:55.199
+time your server spent waiting for the
+
+00:07:55.199 --> 00:07:57.199
+responses of different different network
+
+00:07:57.199 --> 00:08:00.080
+calls. But your server also did some
+
+00:08:00.080 --> 00:08:02.639
+amount of CPU level processing, right?
+
+00:08:02.639 --> 00:08:05.360
+And that was only 10 milliseconds. It
+
+00:08:05.360 --> 00:08:08.879
+only used the CPU for 10 mconds. But for
+
+00:08:08.879 --> 00:08:11.440
+the rest of the 250 mconds, it just
+
+00:08:11.440 --> 00:08:13.919
+waited for the responses of different
+
+00:08:13.919 --> 00:08:15.680
+different network calls. Which means
+
+00:08:15.680 --> 00:08:18.560
+that your server your server's resources
+
+00:08:18.560 --> 00:08:20.800
+your server's hardware resources CPU and
+
+00:08:20.800 --> 00:08:24.560
+memory they were idle 95% of the time
+
+00:08:24.560 --> 00:08:26.960
+you were not using any of your
+
+00:08:26.960 --> 00:08:30.080
+computer's hardware 95% of the time and
+
+00:08:30.080 --> 00:08:33.360
+this is exactly the problem concurrency
+
+00:08:33.360 --> 00:08:36.240
+tries to solve while we are building our
+
+00:08:36.240 --> 00:08:38.800
+backend applications if you notice most
+
+00:08:38.800 --> 00:08:41.200
+of the times or more than half of the
+
+00:08:41.200 --> 00:08:44.399
+times our application our program it
+
+00:08:44.399 --> 00:08:47.360
+either waits for the database response
+
+00:08:47.360 --> 00:08:50.320
+or it waits for external API calls like
+
+00:08:50.320 --> 00:08:53.920
+email cache etc etc or it waits for file
+
+00:08:53.920 --> 00:08:56.160
+system right if it is dealing with
+
+00:08:56.160 --> 00:08:58.880
+temporary files or file uploading file
+
+00:08:58.880 --> 00:09:01.440
+downloading etc etc all these which we
+
+00:09:01.440 --> 00:09:04.880
+call as IO more than 70% of the time in
+
+00:09:04.880 --> 00:09:06.720
+a typical backend application is spent
+
+00:09:06.720 --> 00:09:10.000
+on IO and what is the use of concurrency
+
+00:09:10.000 --> 00:09:12.560
+using this mechanism called concurrency
+
+00:09:12.560 --> 00:09:14.640
+which means to oversimplify doing
+
+00:09:14.640 --> 00:09:17.120
+multiple things at once. So using this
+
+00:09:17.120 --> 00:09:19.680
+mechanism concurrency we are able to
+
+00:09:19.680 --> 00:09:23.360
+make use of our CPU or our memory to do
+
+00:09:23.360 --> 00:09:26.000
+additional things to do the other things
+
+00:09:26.000 --> 00:09:27.839
+while it is waiting for the network
+
+00:09:27.839 --> 00:09:30.959
+calls. So for the 70% of the time when
+
+00:09:30.959 --> 00:09:33.360
+it is waiting for the responses of the
+
+00:09:33.360 --> 00:09:36.560
+network calls we say that while we wait
+
+00:09:36.560 --> 00:09:38.640
+for these network calls you can use the
+
+00:09:38.640 --> 00:09:40.399
+CPU you can use the memory for other
+
+00:09:40.399 --> 00:09:42.240
+things. We'll talk about what are those
+
+00:09:42.240 --> 00:09:44.560
+other things but that's the problem
+
+00:09:44.560 --> 00:09:47.440
+concurrency tries to solve. We have one
+
+00:09:47.440 --> 00:09:49.920
+terminology out of the way. Now let's
+
+00:09:49.920 --> 00:09:51.760
+tackle the other one which is
+
+00:09:51.760 --> 00:09:54.080
+parallelism which is often confused with
+
+00:09:54.080 --> 00:09:56.880
+concurrency and for good reasons. So at
+
+00:09:56.880 --> 00:09:58.800
+one side we have parallelism and another
+
+00:09:58.800 --> 00:10:00.640
+side which is concurrency. What does
+
+00:10:00.640 --> 00:10:02.959
+parallelism mean? It is exactly what it
+
+00:10:02.959 --> 00:10:06.000
+sounds like. So we say that a program is
+
+00:10:06.000 --> 00:10:08.800
+parallel when it is able to execute
+
+00:10:08.800 --> 00:10:11.440
+multiple instructions. at the same time
+
+00:10:11.440 --> 00:10:14.240
+at the same moment which means that to
+
+00:10:14.240 --> 00:10:16.160
+achieve parallelism we need hardware
+
+00:10:16.160 --> 00:10:19.040
+level support. So if you say that your
+
+00:10:19.040 --> 00:10:21.279
+program is executing instructions
+
+00:10:21.279 --> 00:10:23.920
+parallelly it means it needs two CPU
+
+00:10:23.920 --> 00:10:26.480
+cores at least so that it can at the
+
+00:10:26.480 --> 00:10:28.560
+same moment execute two different
+
+00:10:28.560 --> 00:10:30.640
+instructions at the same time because
+
+00:10:30.640 --> 00:10:33.519
+one CPU core can only execute one
+
+00:10:33.519 --> 00:10:36.640
+instructions at one moment. That is the
+
+00:10:36.640 --> 00:10:38.320
+limitation that we have. It is not
+
+00:10:38.320 --> 00:10:40.160
+really a limitation and you will not
+
+00:10:40.160 --> 00:10:42.000
+really see it as a limitation once we
+
+00:10:42.000 --> 00:10:44.000
+are done with this video. But that's the
+
+00:10:44.000 --> 00:10:46.160
+constraint that we have which is your
+
+00:10:46.160 --> 00:10:48.959
+CPU one CPU can only execute one
+
+00:10:48.959 --> 00:10:51.440
+instruction at one moment of time. So to
+
+00:10:51.440 --> 00:10:53.279
+achieve parallelism you need hardware
+
+00:10:53.279 --> 00:10:54.800
+level support which means at least two
+
+00:10:54.800 --> 00:10:56.880
+cores of CPU to execute two different
+
+00:10:56.880 --> 00:10:58.560
+instructions at the same time. That's
+
+00:10:58.560 --> 00:11:00.560
+what we mean by parallelism. It is very
+
+00:11:00.560 --> 00:11:02.959
+intuitive to understand. Now concurrency
+
+00:11:02.959 --> 00:11:05.519
+is a little tricky. Concurrency also
+
+00:11:05.519 --> 00:11:07.920
+means that we are doing multiple things
+
+00:11:07.920 --> 00:11:11.360
+at once. But the difference is we can
+
+00:11:11.360 --> 00:11:14.399
+also achieve concurrency with only one
+
+00:11:14.399 --> 00:11:17.200
+core of CPU because concurrency is
+
+00:11:17.200 --> 00:11:19.680
+primarily about structuring our program.
+
+00:11:19.680 --> 00:11:22.240
+It is about creating our program in a
+
+00:11:22.240 --> 00:11:25.680
+way that we can start, pause, resume
+
+00:11:25.680 --> 00:11:28.000
+multiple instructions at any moment of
+
+00:11:28.000 --> 00:11:30.320
+time so that it feels like we are doing
+
+00:11:30.320 --> 00:11:32.399
+multiple things even though at one
+
+00:11:32.399 --> 00:11:34.959
+moment of time we are only using one CPU
+
+00:11:34.959 --> 00:11:37.200
+core to do or to execute one
+
+00:11:37.200 --> 00:11:39.920
+instructions at that moment. But since
+
+00:11:39.920 --> 00:11:42.079
+we have structured our program or our
+
+00:11:42.079 --> 00:11:44.000
+operating system or our programming
+
+00:11:44.000 --> 00:11:46.480
+language runtime enables us with its
+
+00:11:46.480 --> 00:11:48.720
+feature so that we can write our
+
+00:11:48.720 --> 00:11:50.640
+programs in a way so that one
+
+00:11:50.640 --> 00:11:53.120
+instruction can start here then it can
+
+00:11:53.120 --> 00:11:55.600
+go to some other thing while some other
+
+00:11:55.600 --> 00:11:57.519
+instruction is processing and then again
+
+00:11:57.519 --> 00:11:59.600
+this one comes back. So so this is all
+
+00:11:59.600 --> 00:12:01.279
+about structure that is the difference
+
+00:12:01.279 --> 00:12:03.600
+between parallelism and concurrency.
+
+00:12:03.600 --> 00:12:06.000
+We'll talk more about this and try to
+
+00:12:06.000 --> 00:12:08.480
+clear as much confusion as possible. But
+
+00:12:08.480 --> 00:12:11.120
+that is the most simplified definitions
+
+00:12:11.120 --> 00:12:13.839
+of parallelism and concurrency. So to
+
+00:12:13.839 --> 00:12:16.720
+express it in one way, parallelism is
+
+00:12:16.720 --> 00:12:19.839
+about doing multiple things at once
+
+00:12:19.839 --> 00:12:22.639
+while concurrency is about dealing with
+
+00:12:22.639 --> 00:12:24.240
+multiple things at once. Even though we
+
+00:12:24.240 --> 00:12:26.240
+are doing one thing at a time, but we're
+
+00:12:26.240 --> 00:12:28.399
+dealing with multiple things at once. If
+
+00:12:28.399 --> 00:12:31.680
+we want to visualize it. So let's say
+
+00:12:31.680 --> 00:12:35.519
+this is our timeline and these are our
+
+00:12:35.519 --> 00:12:38.320
+millisecond scales. This is 1. This is
+
+00:12:38.320 --> 00:12:43.680
+10. This is 20, 30, 40, 50 and 60. This
+
+00:12:43.680 --> 00:12:46.399
+is how time passes in one direction. Now
+
+00:12:46.399 --> 00:12:49.760
+we have two different requests. This is
+
+00:12:49.760 --> 00:12:53.360
+request A and this is request B which
+
+00:12:53.360 --> 00:12:55.279
+let's say arrived at the same time which
+
+00:12:55.279 --> 00:12:57.279
+we got these two requests at the same
+
+00:12:57.279 --> 00:12:59.760
+time. Now this is the timeline of
+
+00:12:59.760 --> 00:13:02.000
+request A and this is the timeline of
+
+00:13:02.000 --> 00:13:04.720
+request B. So the moment request A
+
+00:13:04.720 --> 00:13:06.800
+arrived in our server we started
+
+00:13:06.800 --> 00:13:09.440
+processing it. So we did let's say some
+
+00:13:09.440 --> 00:13:12.160
+validation here some routing logic some
+
+00:13:12.160 --> 00:13:14.639
+JSON D serialization etc etc. So all of
+
+00:13:14.639 --> 00:13:18.160
+this requires CPU work. So for the first
+
+00:13:18.160 --> 00:13:20.480
+5 milliseconds right let's say this is
+
+00:13:20.480 --> 00:13:23.120
+half this is 5 millconds. So up till
+
+00:13:23.120 --> 00:13:26.000
+here we used our CPU. So let's imagine
+
+00:13:26.000 --> 00:13:28.560
+for this example we have only one core
+
+00:13:28.560 --> 00:13:30.880
+of circuit. We used our CPU for the
+
+00:13:30.880 --> 00:13:33.360
+first 5 milliseconds and meanwhile
+
+00:13:33.360 --> 00:13:36.399
+request B was waiting and after this we
+
+00:13:36.399 --> 00:13:38.000
+wanted to make a database query. Of
+
+00:13:38.000 --> 00:13:40.000
+course most of the API calls we have to
+
+00:13:40.000 --> 00:13:41.279
+make some amount of database
+
+00:13:41.279 --> 00:13:43.360
+interaction. So after 5 seconds of
+
+00:13:43.360 --> 00:13:45.760
+processing we needed some response from
+
+00:13:45.760 --> 00:13:49.200
+our database. So till here to let's say
+
+00:13:49.200 --> 00:13:52.000
+we took around 40 mconds. This is the
+
+00:13:52.000 --> 00:13:53.920
+time that we are waiting for our
+
+00:13:53.920 --> 00:13:56.560
+databases response. Now after 5
+
+00:13:56.560 --> 00:13:58.320
+milliseconds, we don't need the CPU
+
+00:13:58.320 --> 00:14:01.040
+anymore. So the moment we leave the CPU
+
+00:14:01.040 --> 00:14:03.360
+or the moment we don't need the CPU
+
+00:14:03.360 --> 00:14:06.320
+anymore because we are waiting for an IO
+
+00:14:06.320 --> 00:14:08.800
+response a network response that's when
+
+00:14:08.800 --> 00:14:10.959
+our operating system scheduleuler or a
+
+00:14:10.959 --> 00:14:12.880
+programming language runtime whatever is
+
+00:14:12.880 --> 00:14:15.839
+handling thisuling it takes the request
+
+00:14:15.839 --> 00:14:18.880
+B and gives it the access to CPU so that
+
+00:14:18.880 --> 00:14:20.720
+it can start processing and it can start
+
+00:14:20.720 --> 00:14:23.120
+using the CPU. So from 5 millisecond
+
+00:14:23.120 --> 00:14:26.079
+point the request B got access to the
+
+00:14:26.079 --> 00:14:29.519
+CPU. So let's say it took around 15
+
+00:14:29.519 --> 00:14:32.000
+millisecond since it had a lot of
+
+00:14:32.000 --> 00:14:34.000
+processing some kind of validation some
+
+00:14:34.000 --> 00:14:36.880
+kind of a long recursion loop whatever.
+
+00:14:36.880 --> 00:14:41.279
+So it took around till 15 the CPU slice
+
+00:14:41.279 --> 00:14:44.079
+for 15 millconds it used the CPU and
+
+00:14:44.079 --> 00:14:46.560
+after 15 mconds again it also had to
+
+00:14:46.560 --> 00:14:48.880
+make some kind of database interaction
+
+00:14:48.880 --> 00:14:51.279
+then again it also started waiting for
+
+00:14:51.279 --> 00:14:55.519
+the IO. So it also waited till 50. This
+
+00:14:55.519 --> 00:14:57.920
+is the time it is waiting for the
+
+00:14:57.920 --> 00:15:00.480
+database to respond back. Now at 40
+
+00:15:00.480 --> 00:15:02.880
+milliseconds our database return the
+
+00:15:02.880 --> 00:15:05.360
+response for request A. But it's not
+
+00:15:05.360 --> 00:15:07.760
+like the moment our database responds
+
+00:15:07.760 --> 00:15:10.720
+back the CPU will be given instantly to
+
+00:15:10.720 --> 00:15:12.480
+request A. So there will be some kind of
+
+00:15:12.480 --> 00:15:14.079
+shoulduling logic or some kind of
+
+00:15:14.079 --> 00:15:16.720
+priority based logic. So up till here
+
+00:15:16.720 --> 00:15:18.639
+even though our database was not really
+
+00:15:18.639 --> 00:15:21.440
+processing but our request A did not get
+
+00:15:21.440 --> 00:15:24.800
+the CPU but at exactly 50 milliseconds
+
+00:15:24.800 --> 00:15:27.440
+point our request A gets the CPU back
+
+00:15:27.440 --> 00:15:29.600
+and now again it does some kind of
+
+00:15:29.600 --> 00:15:31.920
+processing using the CPU let's say it
+
+00:15:31.920 --> 00:15:34.560
+tries to filter out some values etc. Now
+
+00:15:34.560 --> 00:15:36.720
+it is done at this point. It just
+
+00:15:36.720 --> 00:15:38.800
+responds back to our client. And same
+
+00:15:38.800 --> 00:15:41.199
+way after request A is done with it.
+
+00:15:41.199 --> 00:15:43.279
+Meanwhile the request B the database
+
+00:15:43.279 --> 00:15:44.959
+response for request B is also returned
+
+00:15:44.959 --> 00:15:47.040
+and it also does some kind of processing
+
+00:15:47.040 --> 00:15:49.839
+and returns the respond back. Now the
+
+00:15:49.839 --> 00:15:51.920
+point that I want to bring your
+
+00:15:51.920 --> 00:15:54.959
+attention is while request A was given
+
+00:15:54.959 --> 00:15:58.000
+the access to CPU the request B was
+
+00:15:58.000 --> 00:16:00.959
+waiting. It did not get any kind of CPU
+
+00:16:00.959 --> 00:16:04.160
+access and only after request A was
+
+00:16:04.160 --> 00:16:06.720
+paused or at least it was suspended
+
+00:16:06.720 --> 00:16:08.560
+because it was waiting for IIO. It was
+
+00:16:08.560 --> 00:16:10.480
+waiting for a network's response after
+
+00:16:10.480 --> 00:16:13.120
+that request B was given access to CPU.
+
+00:16:13.120 --> 00:16:15.920
+Then only it started using the CPU for
+
+00:16:15.920 --> 00:16:17.920
+any kind of processing. That's the only
+
+00:16:17.920 --> 00:16:19.839
+point that I wanted to make. Even though
+
+00:16:19.839 --> 00:16:22.560
+we had one core, we still did not waste
+
+00:16:22.560 --> 00:16:24.800
+any amount of CPU. Of course, we have
+
+00:16:24.800 --> 00:16:27.600
+oversimplified it with two requests. But
+
+00:16:27.600 --> 00:16:30.000
+at a time, our server is not just
+
+00:16:30.000 --> 00:16:31.759
+dealing with requests. It's also trying
+
+00:16:31.759 --> 00:16:34.720
+to log messages to our standard output,
+
+00:16:34.720 --> 00:16:37.519
+which is also an IO process, right? It
+
+00:16:37.519 --> 00:16:39.920
+is also trying to send telemetry data,
+
+00:16:39.920 --> 00:16:42.160
+which means external API calls. It is
+
+00:16:42.160 --> 00:16:44.959
+also trying to run background jobs,
+
+00:16:44.959 --> 00:16:46.480
+hundreds of different things it tries to
+
+00:16:46.480 --> 00:16:49.519
+do. And you can imagine this CPU access
+
+00:16:49.519 --> 00:16:52.480
+being divided across all these demands
+
+00:16:52.480 --> 00:16:56.240
+for CPU. and the requests or any kind of
+
+00:16:56.240 --> 00:16:58.880
+task which requires any kind of network
+
+00:16:58.880 --> 00:17:00.800
+response or any kind of IO response they
+
+00:17:00.800 --> 00:17:03.040
+just wait while the CPU just jumps
+
+00:17:03.040 --> 00:17:05.120
+around does the processing work and the
+
+00:17:05.120 --> 00:17:07.360
+moment that particular task or that
+
+00:17:07.360 --> 00:17:09.120
+particular job or that particular
+
+00:17:09.120 --> 00:17:10.880
+process whatever you want to call it the
+
+00:17:10.880 --> 00:17:12.880
+moment it starts requiring some kind of
+
+00:17:12.880 --> 00:17:15.520
+IO response it jumps from that and goes
+
+00:17:15.520 --> 00:17:17.520
+to some other process so this is how
+
+00:17:17.520 --> 00:17:19.679
+concurrency works and this is how we
+
+00:17:19.679 --> 00:17:23.520
+don't waste our CPU cycles now Since we
+
+00:17:23.520 --> 00:17:26.400
+had only one core even though both of
+
+00:17:26.400 --> 00:17:28.079
+these requests for a client's
+
+00:17:28.079 --> 00:17:30.000
+perspective both of these requests are
+
+00:17:30.000 --> 00:17:32.240
+currently processing right they are both
+
+00:17:32.240 --> 00:17:35.360
+the request B has not ended yet it's not
+
+00:17:35.360 --> 00:17:37.600
+it has not thrown any kind of error for
+
+00:17:37.600 --> 00:17:39.919
+a client's perspective from a highle
+
+00:17:39.919 --> 00:17:42.400
+perspective both of them are currently
+
+00:17:42.400 --> 00:17:45.280
+in progress that's what we say but at
+
+00:17:45.280 --> 00:17:47.520
+this moment of time the moment you zoom
+
+00:17:47.520 --> 00:17:50.000
+in the moment you look at the time slice
+
+00:17:50.000 --> 00:17:53.200
+at one time window only one request is
+
+00:17:53.200 --> 00:17:55.039
+being processed by the CPU even though
+
+00:17:55.039 --> 00:17:57.200
+both of them are in progress even though
+
+00:17:57.200 --> 00:17:59.840
+we are doing multiple things but at a
+
+00:17:59.840 --> 00:18:02.320
+point of time we are only doing one. So
+
+00:18:02.320 --> 00:18:04.320
+this is exactly the definition of
+
+00:18:04.320 --> 00:18:07.200
+concurrency. But if we were to imagine
+
+00:18:07.200 --> 00:18:09.200
+how parallelism looks like as compared
+
+00:18:09.200 --> 00:18:11.280
+to concurrency, then this will change.
+
+00:18:11.280 --> 00:18:14.400
+Request Arived, it got CPU and request B
+
+00:18:14.400 --> 00:18:16.480
+arrived. And now that we have two cores,
+
+00:18:16.480 --> 00:18:18.160
+let's imagine for the sake of the
+
+00:18:18.160 --> 00:18:20.320
+parallelism example. The moment request
+
+00:18:20.320 --> 00:18:22.400
+B arrives, since we have another core
+
+00:18:22.400 --> 00:18:25.280
+available, the request B also gets a CPU
+
+00:18:25.280 --> 00:18:27.360
+slice and it also starts processing. So
+
+00:18:27.360 --> 00:18:29.919
+in case of parallelism also, both of the
+
+00:18:29.919 --> 00:18:32.320
+requests are currently in progress. But
+
+00:18:32.320 --> 00:18:34.559
+the difference is at this particular
+
+00:18:34.559 --> 00:18:36.799
+time window we are not doing just one
+
+00:18:36.799 --> 00:18:38.880
+thing. We are doing both of these things
+
+00:18:38.880 --> 00:18:41.200
+at the same time the same time window
+
+00:18:41.200 --> 00:18:43.840
+and that's what parallelism looks like.
+
+00:18:43.840 --> 00:18:45.520
+Now coming back to the practical
+
+00:18:45.520 --> 00:18:48.000
+question why does it matter? Why does it
+
+00:18:48.000 --> 00:18:51.280
+matter for us to understand this the the
+
+00:18:51.280 --> 00:18:54.640
+concept of IO and the concept of CPU?
+
+00:18:54.640 --> 00:18:56.960
+What is IO bound and what is CPU bound?
+
+00:18:56.960 --> 00:18:58.640
+Why do we need to understand this?
+
+00:18:58.640 --> 00:19:01.039
+Because as we have already said most of
+
+00:19:01.039 --> 00:19:03.360
+the things that happens in a requests
+
+00:19:03.360 --> 00:19:06.160
+life cycle in a typical API call are
+
+00:19:06.160 --> 00:19:08.320
+things that are IO bound. This means
+
+00:19:08.320 --> 00:19:10.880
+things that are waiting for some kind of
+
+00:19:10.880 --> 00:19:13.760
+external resources rather than doing
+
+00:19:13.760 --> 00:19:16.400
+actual computation. And the only time
+
+00:19:16.400 --> 00:19:18.880
+that we use the CPU is when we are doing
+
+00:19:18.880 --> 00:19:21.679
+actual computation when we are executing
+
+00:19:21.679 --> 00:19:24.000
+instructions in our CPU core. rest of
+
+00:19:24.000 --> 00:19:25.840
+the things things like interacting with
+
+00:19:25.840 --> 00:19:27.200
+the database interacting with file
+
+00:19:27.200 --> 00:19:28.880
+system interacting with logging standard
+
+00:19:28.880 --> 00:19:30.480
+input standard output everything
+
+00:19:30.480 --> 00:19:32.799
+requires IIO which means sending the
+
+00:19:32.799 --> 00:19:34.640
+request waiting for the response to come
+
+00:19:34.640 --> 00:19:37.440
+back so we call those kinds of things IO
+
+00:19:37.440 --> 00:19:39.280
+bound and when we are actually doing
+
+00:19:39.280 --> 00:19:41.120
+computation let's say you are validating
+
+00:19:41.120 --> 00:19:42.640
+so you are actually going through the
+
+00:19:42.640 --> 00:19:44.799
+JSON bytes you're checking the values
+
+00:19:44.799 --> 00:19:46.240
+you're comparing stuff you're adding
+
+00:19:46.240 --> 00:19:48.160
+stuff while you are doing that you're
+
+00:19:48.160 --> 00:19:50.000
+doing actual computation you're using
+
+00:19:50.000 --> 00:19:52.720
+CPU cycles we call that CPU bound so
+
+00:19:52.720 --> 00:19:54.400
+that is the difference between IObound
+
+00:19:54.400 --> 00:19:56.799
+and CPUbound and most of our backend
+
+00:19:56.799 --> 00:19:59.760
+applications they are IO bound for IO
+
+00:19:59.760 --> 00:20:01.840
+bound tasks one thing which is mandatory
+
+00:20:01.840 --> 00:20:04.320
+is concurrence otherwise as we have
+
+00:20:04.320 --> 00:20:06.480
+already said it it cannot function if it
+
+00:20:06.480 --> 00:20:08.080
+only process one request per second
+
+00:20:08.080 --> 00:20:10.480
+you're wasting 95% of your resources and
+
+00:20:10.480 --> 00:20:13.039
+that's just not reasonable because you
+
+00:20:13.039 --> 00:20:14.799
+want to handle as many requests
+
+00:20:14.799 --> 00:20:17.360
+simultaneously as possible and while
+
+00:20:17.360 --> 00:20:18.960
+you're doing that you want to keep the
+
+00:20:18.960 --> 00:20:21.440
+CPU busy with other requests actual
+
+00:20:21.440 --> 00:20:23.840
+computing so it does not matter whether
+
+00:20:23.840 --> 00:20:26.160
+you have one CPU core or eight. The
+
+00:20:26.160 --> 00:20:28.640
+bottleneck is always going to be IO when
+
+00:20:28.640 --> 00:20:30.000
+we are dealing with backend
+
+00:20:30.000 --> 00:20:32.320
+applications. But there are some kind of
+
+00:20:32.320 --> 00:20:35.039
+workloads which we call as CPUbound. The
+
+00:20:35.039 --> 00:20:36.640
+things that I already mentioned like
+
+00:20:36.640 --> 00:20:39.600
+validations or JSON dialing etc. They
+
+00:20:39.600 --> 00:20:42.720
+are CPUbound but they are not as heavily
+
+00:20:42.720 --> 00:20:44.559
+CPU bound. You will not notice it.
+
+00:20:44.559 --> 00:20:46.559
+They'll mostly be finished in one or 2
+
+00:20:46.559 --> 00:20:49.039
+milliseconds because our CPUs are that
+
+00:20:49.039 --> 00:20:51.600
+fast. But some of the heavy CPUbound
+
+00:20:51.600 --> 00:20:53.120
+operations are things like image
+
+00:20:53.120 --> 00:20:54.640
+processing because in image processing
+
+00:20:54.640 --> 00:20:56.960
+or graphics there are a lot of matrix
+
+00:20:56.960 --> 00:20:58.880
+multiplication and heavy computation
+
+00:20:58.880 --> 00:21:01.520
+tasks which use a lot of CPU cycles.
+
+00:21:01.520 --> 00:21:03.600
+Same way if you are dealing with
+
+00:21:03.600 --> 00:21:05.120
+encryption in our authentication
+
+00:21:05.120 --> 00:21:08.480
+middleware we are verifying a JWT token.
+
+00:21:08.480 --> 00:21:10.159
+So while we are doing that we are
+
+00:21:10.159 --> 00:21:12.000
+dealing with encryption and very
+
+00:21:12.000 --> 00:21:14.640
+low-level computation that also is
+
+00:21:14.640 --> 00:21:16.799
+CPUbound because it uses a lot of CPU
+
+00:21:16.799 --> 00:21:19.120
+cycles to process or to crunch numbers.
+
+00:21:19.120 --> 00:21:22.320
+So for CPUbound tasks what is more
+
+00:21:22.320 --> 00:21:25.039
+beneficial is parallelism because you
+
+00:21:25.039 --> 00:21:27.440
+want to use CPU you want to finish all
+
+00:21:27.440 --> 00:21:29.919
+these tasks you want to finish executing
+
+00:21:29.919 --> 00:21:31.679
+all these instructions as fast as
+
+00:21:31.679 --> 00:21:34.240
+possible and parallelism using multiple
+
+00:21:34.240 --> 00:21:36.960
+CPU cores to finish these executions is
+
+00:21:36.960 --> 00:21:38.880
+always faster as compared to concurrency
+
+00:21:38.880 --> 00:21:41.200
+where you only use CPU for one
+
+00:21:41.200 --> 00:21:43.440
+instruction at a time in your backend
+
+00:21:43.440 --> 00:21:45.520
+system of course you need both you need
+
+00:21:45.520 --> 00:21:48.320
+concurrency so that you can handle your
+
+00:21:48.320 --> 00:21:50.720
+IO bound workloads. You can deal with
+
+00:21:50.720 --> 00:21:52.400
+multiple database connections. You can
+
+00:21:52.400 --> 00:21:54.320
+deal with external API calls. You can
+
+00:21:54.320 --> 00:21:55.840
+deal with file system. You can do
+
+00:21:55.840 --> 00:21:57.600
+logging. You can deal with background
+
+00:21:57.600 --> 00:22:00.000
+jobs etc. All these different IO bound
+
+00:22:00.000 --> 00:22:02.159
+workloads. But you also need parallelism
+
+00:22:02.159 --> 00:22:04.320
+so that you can do all these heavy tasks
+
+00:22:04.320 --> 00:22:06.080
+or any kind of computation based
+
+00:22:06.080 --> 00:22:08.559
+operations as fast as possible. But one
+
+00:22:08.559 --> 00:22:10.320
+thing to remember is most of the back
+
+00:22:10.320 --> 00:22:13.280
+end applications are mostly IO bound.
+
+00:22:13.280 --> 00:22:15.600
+they are not CPUbound unless you are
+
+00:22:15.600 --> 00:22:18.400
+doing some niche work of video encoding
+
+00:22:18.400 --> 00:22:21.120
+or encryption etc etc. Now let's talk
+
+00:22:21.120 --> 00:22:23.840
+about how do computers actually do
+
+00:22:23.840 --> 00:22:25.919
+multiple different things at once. What
+
+00:22:25.919 --> 00:22:28.240
+are the technical elements that come
+
+00:22:28.240 --> 00:22:30.559
+into play to make this possible and
+
+00:22:30.559 --> 00:22:33.520
+fundamentally looking there are majorly
+
+00:22:33.520 --> 00:22:36.559
+only two ways. First is using threads
+
+00:22:36.559 --> 00:22:39.039
+and second event loops. So every
+
+00:22:39.039 --> 00:22:41.200
+concurrency feature that you encounter
+
+00:22:41.200 --> 00:22:43.679
+in any of your programming languages. So
+
+00:22:43.679 --> 00:22:46.000
+if you work with go then it is go
+
+00:22:46.000 --> 00:22:48.240
+routines or if you work with javascript
+
+00:22:48.240 --> 00:22:51.120
+or typescript or nodejs it is asyncate
+
+00:22:51.120 --> 00:22:53.440
+or if you work with java it's virtual
+
+00:22:53.440 --> 00:22:56.000
+threads. All of these concurrency
+
+00:22:56.000 --> 00:22:58.480
+primitives that we are aware of in all
+
+00:22:58.480 --> 00:23:00.159
+our programming languages that we work
+
+00:23:00.159 --> 00:23:02.159
+with on our day-to-day basis. All of
+
+00:23:02.159 --> 00:23:04.960
+them build on these two mechanisms
+
+00:23:04.960 --> 00:23:07.520
+mostly. It's not like they use threads
+
+00:23:07.520 --> 00:23:10.240
+directly but the primitives that have
+
+00:23:10.240 --> 00:23:13.039
+been built they are either built on top
+
+00:23:13.039 --> 00:23:15.039
+of threads or the concept of event
+
+00:23:15.039 --> 00:23:17.120
+loops. We'll talk about what these two
+
+00:23:17.120 --> 00:23:18.960
+mean. That's what it all boils down to.
+
+00:23:18.960 --> 00:23:21.679
+So let's talk about threads first. So to
+
+00:23:21.679 --> 00:23:25.039
+simplify thread can be considered as an
+
+00:23:25.039 --> 00:23:28.080
+independent piece of execution by your
+
+00:23:28.080 --> 00:23:29.760
+operating system. We are not talking in
+
+00:23:29.760 --> 00:23:31.600
+the context of programming languages
+
+00:23:31.600 --> 00:23:34.240
+yet. But thread is a feature that is
+
+00:23:34.240 --> 00:23:37.520
+given by your operating system to run a
+
+00:23:37.520 --> 00:23:39.600
+single and independent piece of
+
+00:23:39.600 --> 00:23:42.159
+execution in your CPU obviously. So when
+
+00:23:42.159 --> 00:23:44.960
+you create a thread or uh a piece of
+
+00:23:44.960 --> 00:23:47.679
+logic, a piece of program which will be
+
+00:23:47.679 --> 00:23:49.520
+run independently on top of your
+
+00:23:49.520 --> 00:23:51.919
+operating system, your operating system
+
+00:23:51.919 --> 00:23:54.960
+allocates or it creates or it assigns a
+
+00:23:54.960 --> 00:23:57.440
+couple of things. First is stack. And
+
+00:23:57.440 --> 00:23:59.280
+what do we use the stack for? For
+
+00:23:59.280 --> 00:24:01.440
+keeping track of our function calls. For
+
+00:24:01.440 --> 00:24:03.840
+example, if it starts with a main
+
+00:24:03.840 --> 00:24:06.000
+function, then main function called
+
+00:24:06.000 --> 00:24:09.039
+another function like get users, we'll
+
+00:24:09.039 --> 00:24:11.520
+keep pushing different function calls
+
+00:24:11.520 --> 00:24:13.760
+which was called after which in the
+
+00:24:13.760 --> 00:24:16.320
+order into the stack. Same way we also
+
+00:24:16.320 --> 00:24:18.480
+keep our local variables. If we have a
+
+00:24:18.480 --> 00:24:20.559
+function, let's say we have a main
+
+00:24:20.559 --> 00:24:24.159
+function and here we say let a equals to
+
+00:24:24.159 --> 00:24:27.360
+3, then this variable that we created,
+
+00:24:27.360 --> 00:24:29.360
+this variable that we assigned, the
+
+00:24:29.360 --> 00:24:32.080
+memory for this will be inside our stack
+
+00:24:32.080 --> 00:24:35.279
+and apart from stack OS also creates an
+
+00:24:35.279 --> 00:24:37.919
+instruction pointer and what is the use
+
+00:24:37.919 --> 00:24:40.080
+of instruction pointer to keep track of
+
+00:24:40.080 --> 00:24:43.520
+where exactly we are in our execution
+
+00:24:43.520 --> 00:24:45.520
+workflow in the code. So it keeps a
+
+00:24:45.520 --> 00:24:47.600
+pointer to that so that it can come back
+
+00:24:47.600 --> 00:24:49.760
+to it after the context switch. Now one
+
+00:24:49.760 --> 00:24:52.320
+critical property, one behavior of
+
+00:24:52.320 --> 00:24:54.480
+threads and it is an important property
+
+00:24:54.480 --> 00:24:56.960
+because this is where it differs from
+
+00:24:56.960 --> 00:24:59.360
+other models of concurrency like event
+
+00:24:59.360 --> 00:25:01.919
+loop and all which is the the the piece
+
+00:25:01.919 --> 00:25:04.240
+of logic also called as a scheduleuler
+
+00:25:04.240 --> 00:25:06.480
+which decides if we have multiple
+
+00:25:06.480 --> 00:25:10.400
+threads let's say 1 2 3 which thread
+
+00:25:10.400 --> 00:25:12.320
+stops which thread starts and which
+
+00:25:12.320 --> 00:25:14.880
+thread blocks resumes all these things
+
+00:25:14.880 --> 00:25:17.039
+is decided by a scheduleuler and the
+
+00:25:17.039 --> 00:25:18.799
+important property is this scheduleuler
+
+00:25:18.799 --> 00:25:20.799
+is controlled by our operating system.
+
+00:25:20.799 --> 00:25:22.640
+That is an important property because in
+
+00:25:22.640 --> 00:25:24.720
+the later part we'll discuss how a
+
+00:25:24.720 --> 00:25:26.960
+certain programming language runtimes
+
+00:25:26.960 --> 00:25:29.200
+they also have a scheduleuler on top of
+
+00:25:29.200 --> 00:25:31.279
+our operating system scheduleuler to
+
+00:25:31.279 --> 00:25:32.640
+make things more efficient to make
+
+00:25:32.640 --> 00:25:33.840
+things more lightweight. But
+
+00:25:33.840 --> 00:25:36.080
+traditionally speaking threads are
+
+00:25:36.080 --> 00:25:37.840
+scheduled using a scheduleuler which is
+
+00:25:37.840 --> 00:25:39.600
+controlled by our operating system. So
+
+00:25:39.600 --> 00:25:41.360
+what does the scheduleuler actually do?
+
+00:25:41.360 --> 00:25:44.159
+It gives each of the thread a time or a
+
+00:25:44.159 --> 00:25:47.039
+time slice for doing what? for some
+
+00:25:47.039 --> 00:25:49.600
+amount of processing using our CPU. So
+
+00:25:49.600 --> 00:25:52.320
+each thread is given a time slice for a
+
+00:25:52.320 --> 00:25:54.480
+particular amount of CPU processing
+
+00:25:54.480 --> 00:25:56.080
+capability and usually it's in
+
+00:25:56.080 --> 00:25:58.480
+milliseconds. It might be less also but
+
+00:25:58.480 --> 00:26:00.960
+we measure it in terms of milliseconds
+
+00:26:00.960 --> 00:26:03.360
+and let's say if it assigns somewhere
+
+00:26:03.360 --> 00:26:06.320
+like 2 millconds to each thread preigned
+
+00:26:06.320 --> 00:26:08.159
+then after 2 milliseconds the
+
+00:26:08.159 --> 00:26:10.240
+scheduleuler will go ahead and pause
+
+00:26:10.240 --> 00:26:12.400
+this particular thread. It will save the
+
+00:26:12.400 --> 00:26:14.559
+state of it like what was the last
+
+00:26:14.559 --> 00:26:16.000
+instruction that it was trying to
+
+00:26:16.000 --> 00:26:18.240
+execute. It will save that information
+
+00:26:18.240 --> 00:26:20.799
+and it will switch to another thread to
+
+00:26:20.799 --> 00:26:23.120
+start processing that and after another
+
+00:26:23.120 --> 00:26:25.440
+2 millconds it will switch to thread 3.
+
+00:26:25.440 --> 00:26:27.360
+So that's how the basic schedule
+
+00:26:27.360 --> 00:26:29.840
+shoulder algorithm works. We will not go
+
+00:26:29.840 --> 00:26:31.200
+into operating system should schedule
+
+00:26:31.200 --> 00:26:33.120
+shoulder algorithms and all. It's it's a
+
+00:26:33.120 --> 00:26:34.960
+huge topic. People have written books
+
+00:26:34.960 --> 00:26:37.279
+about it. If you are interested more to
+
+00:26:37.279 --> 00:26:39.840
+learn about threads and operating system
+
+00:26:39.840 --> 00:26:41.520
+shoulduling and everything then you can
+
+00:26:41.520 --> 00:26:43.440
+read a book. One of the most popular
+
+00:26:43.440 --> 00:26:47.120
+books is this one operating system three
+
+00:26:47.120 --> 00:26:49.360
+easy pieces. A very good book to give
+
+00:26:49.360 --> 00:26:50.960
+you that that intuition that
+
+00:26:50.960 --> 00:26:52.640
+understanding of how our operating
+
+00:26:52.640 --> 00:26:55.279
+systems actually work. Then you can make
+
+00:26:55.279 --> 00:26:57.200
+more sense of all these abstractions of
+
+00:26:57.200 --> 00:26:58.960
+our programming language concurrency.
+
+00:26:58.960 --> 00:27:01.039
+But anyway that's optional. That's your
+
+00:27:01.039 --> 00:27:03.200
+choice if you want to go down that path.
+
+00:27:03.200 --> 00:27:05.200
+And another thing is this type of
+
+00:27:05.200 --> 00:27:08.000
+shoulduling after a given time the
+
+00:27:08.000 --> 00:27:10.320
+shoulduler pausing a thread and starting
+
+00:27:10.320 --> 00:27:12.000
+the execution of another thread. This is
+
+00:27:12.000 --> 00:27:14.240
+called preemptive shoulduling because
+
+00:27:14.240 --> 00:27:18.159
+threads or executions are preempted or
+
+00:27:18.159 --> 00:27:20.640
+stopped before they're finished whether
+
+00:27:20.640 --> 00:27:22.480
+they like it or not. It's not in their
+
+00:27:22.480 --> 00:27:24.720
+control. So coming back to our IO
+
+00:27:24.720 --> 00:27:28.000
+problem when a thread let's say it it
+
+00:27:28.000 --> 00:27:30.159
+performs a blocking operation. What do
+
+00:27:30.159 --> 00:27:32.159
+we mean by blocking operation? which
+
+00:27:32.159 --> 00:27:34.080
+means any kind of operation any kind of
+
+00:27:34.080 --> 00:27:36.640
+activity where the CPU cannot do
+
+00:27:36.640 --> 00:27:39.520
+anything right the CPU is useless which
+
+00:27:39.520 --> 00:27:42.000
+is any kind of input output operation or
+
+00:27:42.000 --> 00:27:44.240
+any kind of operation which deals with
+
+00:27:44.240 --> 00:27:46.799
+devices for example we've already talked
+
+00:27:46.799 --> 00:27:49.600
+about things like logging or network
+
+00:27:49.600 --> 00:27:51.760
+calls which is basically dealing with
+
+00:27:51.760 --> 00:27:53.840
+your network card dealing with packets
+
+00:27:53.840 --> 00:27:57.360
+TCP HTTP and all these things same goes
+
+00:27:57.360 --> 00:28:00.000
+on database calls database call is also
+
+00:28:00.000 --> 00:28:02.399
+kind of a network call only But no it
+
+00:28:02.399 --> 00:28:04.559
+can be considered as a major category.
+
+00:28:04.559 --> 00:28:06.880
+So all these things we already know are
+
+00:28:06.880 --> 00:28:09.200
+blocking calls or IO calls where CPU is
+
+00:28:09.200 --> 00:28:11.279
+useless. CPU cannot do anything. CPU can
+
+00:28:11.279 --> 00:28:13.360
+only do raw processing, crunching
+
+00:28:13.360 --> 00:28:14.960
+numbers, crunching information, all
+
+00:28:14.960 --> 00:28:17.200
+these things. So whenever a thread
+
+00:28:17.200 --> 00:28:19.039
+encounters any kind of blocking
+
+00:28:19.039 --> 00:28:21.600
+operation, it goes ahead and it tells
+
+00:28:21.600 --> 00:28:23.120
+your operating system that I have
+
+00:28:23.120 --> 00:28:25.200
+encountered an a blocking operation, an
+
+00:28:25.200 --> 00:28:27.279
+IO operation. So I cannot really do
+
+00:28:27.279 --> 00:28:29.360
+anything until that completes. So what
+
+00:28:29.360 --> 00:28:32.000
+your operating system does it marks that
+
+00:28:32.000 --> 00:28:33.679
+particular thread let's say in this case
+
+00:28:33.679 --> 00:28:36.399
+it is thread number one so it marks that
+
+00:28:36.399 --> 00:28:39.440
+as blocked as in it cannot be processed
+
+00:28:39.440 --> 00:28:42.000
+by CPU at the moment and it switches to
+
+00:28:42.000 --> 00:28:44.080
+a different thread is thread number two
+
+00:28:44.080 --> 00:28:46.399
+and when the IO of thread number one
+
+00:28:46.399 --> 00:28:48.399
+completes let's say it was a database
+
+00:28:48.399 --> 00:28:50.960
+query if the database comes back with a
+
+00:28:50.960 --> 00:28:53.520
+response then this becomes runnable
+
+00:28:53.520 --> 00:28:55.919
+again it's not like it will instantly
+
+00:28:55.919 --> 00:28:57.679
+the moment we get the response it will
+
+00:28:57.679 --> 00:29:00.399
+again get the CPU processing capability
+
+00:29:00.399 --> 00:29:03.919
+but it will be put in a state some state
+
+00:29:03.919 --> 00:29:06.000
+so that the scheduleuler can pick it up
+
+00:29:06.000 --> 00:29:08.080
+again when it gets the opportunity
+
+00:29:08.080 --> 00:29:10.960
+another important property of threads
+
+00:29:10.960 --> 00:29:13.360
+which I should also mention is if we
+
+00:29:13.360 --> 00:29:15.520
+have two processes I don't think we
+
+00:29:15.520 --> 00:29:18.000
+talked about processes yet let's say we
+
+00:29:18.000 --> 00:29:20.960
+have process one and process two so
+
+00:29:20.960 --> 00:29:23.840
+every time you run your program it can
+
+00:29:23.840 --> 00:29:26.640
+only run as a process as a process of
+
+00:29:26.640 --> 00:29:28.960
+your operating system So if you have two
+
+00:29:28.960 --> 00:29:30.559
+process even though they are from the
+
+00:29:30.559 --> 00:29:32.559
+same program or the same code if you
+
+00:29:32.559 --> 00:29:35.440
+have two processes then the thread from
+
+00:29:35.440 --> 00:29:38.159
+process one is isolated from a thread
+
+00:29:38.159 --> 00:29:40.480
+from process two right it makes sense
+
+00:29:40.480 --> 00:29:42.640
+because of security reasons because of
+
+00:29:42.640 --> 00:29:44.320
+memory corruption reasons and they
+
+00:29:44.320 --> 00:29:46.559
+cannot see each other's memory. That is
+
+00:29:46.559 --> 00:29:49.200
+a very important point to remember. But
+
+00:29:49.200 --> 00:29:51.600
+if we have two threads let's say in
+
+00:29:51.600 --> 00:29:54.320
+process one these are the processes and
+
+00:29:54.320 --> 00:29:56.799
+these are threads let's say. But if we
+
+00:29:56.799 --> 00:29:59.760
+have a thread two for process one, then
+
+00:29:59.760 --> 00:30:02.480
+these people can share memory. All
+
+00:30:02.480 --> 00:30:04.640
+right. And what do we mean by memory in
+
+00:30:04.640 --> 00:30:07.679
+the first place? Memory like the heap or
+
+00:30:07.679 --> 00:30:10.559
+global variables in your program or
+
+00:30:10.559 --> 00:30:12.480
+anything that gets allocated
+
+00:30:12.480 --> 00:30:14.480
+dynamically. The interesting thing here
+
+00:30:14.480 --> 00:30:18.000
+is if thread one allocates let's say a
+
+00:30:18.000 --> 00:30:20.240
+an object or a strct if you're dealing
+
+00:30:20.240 --> 00:30:22.240
+with Go or an object if you are dealing
+
+00:30:22.240 --> 00:30:24.640
+with JavaScript. If thread one allocates
+
+00:30:24.640 --> 00:30:27.520
+an object or a strct in the heap or in
+
+00:30:27.520 --> 00:30:31.039
+memory then thread two can also access
+
+00:30:31.039 --> 00:30:34.000
+that particular object using a pointer
+
+00:30:34.000 --> 00:30:36.559
+using the address of that object. Okay.
+
+00:30:36.559 --> 00:30:38.399
+Another important feature of threads.
+
+00:30:38.399 --> 00:30:41.760
+Two threads can access the memory of
+
+00:30:41.760 --> 00:30:44.080
+each other as long as they are in the
+
+00:30:44.080 --> 00:30:46.320
+same process. This particular memory
+
+00:30:46.320 --> 00:30:48.480
+sharing this is very powerful because
+
+00:30:48.480 --> 00:30:50.159
+threads two different threads they can
+
+00:30:50.159 --> 00:30:52.799
+communicate by simply reading and
+
+00:30:52.799 --> 00:30:55.679
+writing to the same memory place or the
+
+00:30:55.679 --> 00:30:57.600
+same data structure or the same variable
+
+00:30:57.600 --> 00:30:59.279
+whatever data structure that we are
+
+00:30:59.279 --> 00:31:00.880
+talking about it can be a map it can be
+
+00:31:00.880 --> 00:31:02.960
+a particular variable global variable or
+
+00:31:02.960 --> 00:31:05.039
+any kind of storage. So the
+
+00:31:05.039 --> 00:31:07.919
+communication happens through shared
+
+00:31:07.919 --> 00:31:10.720
+memory and since all of this happens
+
+00:31:10.720 --> 00:31:13.440
+through pointers because they know the
+
+00:31:13.440 --> 00:31:15.840
+exact address of that particular
+
+00:31:15.840 --> 00:31:17.679
+variable that particular map in the
+
+00:31:17.679 --> 00:31:20.880
+memory there is no kind of copy no kind
+
+00:31:20.880 --> 00:31:24.159
+of serialization anything that's why the
+
+00:31:24.159 --> 00:31:26.880
+access the thread access is also pretty
+
+00:31:26.880 --> 00:31:30.000
+fast but this particular property of
+
+00:31:30.000 --> 00:31:32.480
+threads and the fact that threads
+
+00:31:32.480 --> 00:31:34.559
+communicate by sharing the memory This
+
+00:31:34.559 --> 00:31:36.480
+can become very dangerous and we'll
+
+00:31:36.480 --> 00:31:38.399
+discuss that part the dangerous part in
+
+00:31:38.399 --> 00:31:40.559
+the later part of this video. But the
+
+00:31:40.559 --> 00:31:43.039
+point here is if you have multiple CPU
+
+00:31:43.039 --> 00:31:46.159
+cores you have let's say two CPU cores
+
+00:31:46.159 --> 00:31:49.440
+then multiple threads thread 1 and
+
+00:31:49.440 --> 00:31:52.240
+thread 2 they can actually execute in
+
+00:31:52.240 --> 00:31:54.799
+parallel at the same time window. Let's
+
+00:31:54.799 --> 00:31:58.000
+say 0 to 50 millisecond. Both of these
+
+00:31:58.000 --> 00:32:00.720
+threads can run in two different CPU
+
+00:32:00.720 --> 00:32:02.480
+cores at the same time. We're not
+
+00:32:02.480 --> 00:32:03.760
+talking about concurrency. We are
+
+00:32:03.760 --> 00:32:05.519
+talking about parallelism now. Same way
+
+00:32:05.519 --> 00:32:08.240
+if you have four cores then four threads
+
+00:32:08.240 --> 00:32:10.159
+can run in parallel. And as you have
+
+00:32:10.159 --> 00:32:12.159
+already discussed using this kind of
+
+00:32:12.159 --> 00:32:14.960
+parallelism truly can speed up any kind
+
+00:32:14.960 --> 00:32:18.559
+of CPU bound work that your program is
+
+00:32:18.559 --> 00:32:20.640
+trying to perform. But one discussion
+
+00:32:20.640 --> 00:32:22.399
+that always happens when we are talking
+
+00:32:22.399 --> 00:32:25.360
+about thread is the cost or also called
+
+00:32:25.360 --> 00:32:28.159
+as an overhead of using threads. What
+
+00:32:28.159 --> 00:32:29.679
+kind of overheads that we're talking
+
+00:32:29.679 --> 00:32:31.840
+about? The first one is memory. As we
+
+00:32:31.840 --> 00:32:34.080
+have already discussed, each thread
+
+00:32:34.080 --> 00:32:36.240
+whenever our operating system creates a
+
+00:32:36.240 --> 00:32:38.399
+new thread, it's also creating a new
+
+00:32:38.399 --> 00:32:41.279
+stack for that thread for pushing
+
+00:32:41.279 --> 00:32:43.679
+function calls, variables and all these
+
+00:32:43.679 --> 00:32:46.880
+things. And this particular stack size
+
+00:32:46.880 --> 00:32:49.519
+on an operating system like Linux, it
+
+00:32:49.519 --> 00:32:52.880
+can be somewhere around 8 mgabytes. Even
+
+00:32:52.880 --> 00:32:54.880
+though most of the memory in this 8
+
+00:32:54.880 --> 00:32:57.600
+mgabytes is just virtual memory, the
+
+00:32:57.600 --> 00:33:00.559
+actual physical space is not assigned
+
+00:33:00.559 --> 00:33:03.440
+until it is needed. So that feature is
+
+00:33:03.440 --> 00:33:04.960
+there. That feature is provided by the
+
+00:33:04.960 --> 00:33:06.880
+operating system. But it still comes
+
+00:33:06.880 --> 00:33:09.679
+with some megabytes of memory the actual
+
+00:33:09.679 --> 00:33:11.440
+physical space. So even if you are
+
+00:33:11.440 --> 00:33:13.679
+talking about kilobytes of space for
+
+00:33:13.679 --> 00:33:15.279
+stack, let's say your programming
+
+00:33:15.279 --> 00:33:17.919
+language or your framework, it creates a
+
+00:33:17.919 --> 00:33:20.640
+new thread for each request it gets.
+
+00:33:20.640 --> 00:33:22.640
+Even though no kind of framework does
+
+00:33:22.640 --> 00:33:26.080
+that but assuming it deals with HTTP
+
+00:33:26.080 --> 00:33:28.480
+requests that way using a new thread so
+
+00:33:28.480 --> 00:33:30.720
+that they can work concurrently and
+
+00:33:30.720 --> 00:33:32.720
+sometimes they can also work parallelly.
+
+00:33:32.720 --> 00:33:35.840
+So if you get 10,000 requests during a
+
+00:33:35.840 --> 00:33:38.399
+traffic spike, which means 10,000
+
+00:33:38.399 --> 00:33:41.360
+threads, 10,000 native operating system
+
+00:33:41.360 --> 00:33:43.760
+threads and assuming each one has around
+
+00:33:43.760 --> 00:33:46.399
+like 500 KB or even 1 MB, we're talking
+
+00:33:46.399 --> 00:33:49.279
+about 10,000 and more than around 8 or 9
+
+00:33:49.279 --> 00:33:51.679
+GB of memory just to deal with HTTP
+
+00:33:51.679 --> 00:33:53.919
+requests. Your server also needs memory
+
+00:33:53.919 --> 00:33:55.679
+for a lot of different kinds of tasks,
+
+00:33:55.679 --> 00:33:57.279
+hundreds of different kinds of tasks.
+
+00:33:57.279 --> 00:33:59.200
+they will quickly run out of memory and
+
+00:33:59.200 --> 00:34:01.039
+your program is eventually going to
+
+00:34:01.039 --> 00:34:03.279
+crash or your server might also
+
+00:34:03.279 --> 00:34:05.120
+eventually going to crash. So this thing
+
+00:34:05.120 --> 00:34:07.679
+is already clear that thread is very
+
+00:34:07.679 --> 00:34:09.520
+memory heavy because of the requirement
+
+00:34:09.520 --> 00:34:12.079
+that each thread comes with a cost of
+
+00:34:12.079 --> 00:34:14.399
+creating a particular stack of some
+
+00:34:14.399 --> 00:34:17.200
+kilobytes or some megabytes. Second kind
+
+00:34:17.200 --> 00:34:19.760
+of overhead is the creation overhead. So
+
+00:34:19.760 --> 00:34:22.079
+every time we want to create a thread,
+
+00:34:22.079 --> 00:34:23.760
+every time our programming language or
+
+00:34:23.760 --> 00:34:25.760
+our framework wants to create a thread,
+
+00:34:25.760 --> 00:34:28.000
+it has to make a system call to our
+
+00:34:28.000 --> 00:34:30.560
+operating system kernel. And once the
+
+00:34:30.560 --> 00:34:33.119
+kernel receives this system call, it
+
+00:34:33.119 --> 00:34:35.040
+does a couple of things. things like
+
+00:34:35.040 --> 00:34:36.800
+setting up the stack as you already
+
+00:34:36.800 --> 00:34:38.879
+discussed, allocating different data
+
+00:34:38.879 --> 00:34:41.200
+structures that it needs to internally
+
+00:34:41.200 --> 00:34:43.359
+manage this particular thread, things
+
+00:34:43.359 --> 00:34:45.760
+like instruction pointers. Then at last
+
+00:34:45.760 --> 00:34:47.839
+adding it to the scheduleuler to
+
+00:34:47.839 --> 00:34:50.720
+schedule it, pause it and block it etc
+
+00:34:50.720 --> 00:34:52.480
+etc in different different phases. Now
+
+00:34:52.480 --> 00:34:54.639
+all these things can take somewhere from
+
+00:34:54.639 --> 00:34:57.359
+a few microconds to a few milliseconds.
+
+00:34:57.359 --> 00:34:59.440
+Now that's that does not sound like a
+
+00:34:59.440 --> 00:35:01.920
+lot of time in terms of human perception
+
+00:35:01.920 --> 00:35:03.839
+but when we are talking about function
+
+00:35:03.839 --> 00:35:05.599
+calls we are talking about running our
+
+00:35:05.599 --> 00:35:08.160
+programs this this is a major overhead
+
+00:35:08.160 --> 00:35:10.320
+this can be a major cause of latency
+
+00:35:10.320 --> 00:35:12.400
+that's about the creation overhead of
+
+00:35:12.400 --> 00:35:14.560
+threads. Then the last one which is the
+
+00:35:14.560 --> 00:35:17.599
+most important one and the major cause
+
+00:35:17.599 --> 00:35:19.599
+of latency most of the times is the
+
+00:35:19.599 --> 00:35:22.000
+context switch. So imagining we have
+
+00:35:22.000 --> 00:35:24.640
+three threads going on and we have a
+
+00:35:24.640 --> 00:35:26.720
+scheduleuler here. So every time our
+
+00:35:26.720 --> 00:35:28.800
+schedule shoulder wants to switch from
+
+00:35:28.800 --> 00:35:30.880
+thread one to thread two or thread two
+
+00:35:30.880 --> 00:35:32.640
+to thread three or thread two to thread
+
+00:35:32.640 --> 00:35:34.320
+one or thread three to thread two
+
+00:35:34.320 --> 00:35:36.320
+whatever any kind of switch from one
+
+00:35:36.320 --> 00:35:38.880
+thread to another. First thing it has to
+
+00:35:38.880 --> 00:35:42.800
+save the current threads CPU registers.
+
+00:35:42.800 --> 00:35:45.440
+Then it also has to update all kind of
+
+00:35:45.440 --> 00:35:48.320
+bookkeeping to keep track of the state.
+
+00:35:48.320 --> 00:35:51.839
+Then it has to select the next set that
+
+00:35:51.839 --> 00:35:54.240
+it wants to run. then fetch all the
+
+00:35:54.240 --> 00:35:56.160
+saved registers of that thread, the
+
+00:35:56.160 --> 00:35:58.640
+thread that it wants to run currently
+
+00:35:58.640 --> 00:36:00.320
+and the bookkeeping, the state
+
+00:36:00.320 --> 00:36:03.119
+management, all that. So restore and all
+
+00:36:03.119 --> 00:36:05.280
+these things can take somewhere around 1
+
+00:36:05.280 --> 00:36:08.320
+to 10 microconds in our modern hardware
+
+00:36:08.320 --> 00:36:11.520
+at least. So if we have four cores of
+
+00:36:11.520 --> 00:36:15.119
+CPUs and you have around 100 threads, so
+
+00:36:15.119 --> 00:36:17.200
+this scheduleuler, our operating system
+
+00:36:17.200 --> 00:36:18.880
+scheduleuler has to constantly juggle
+
+00:36:18.880 --> 00:36:20.720
+between them like and constantly switch
+
+00:36:20.720 --> 00:36:22.160
+between them. And we are talking about
+
+00:36:22.160 --> 00:36:24.640
+microsconds and milliseconds of context
+
+00:36:24.640 --> 00:36:27.040
+switching time for each switch depending
+
+00:36:27.040 --> 00:36:29.599
+on where is your data whether it is CPU
+
+00:36:29.599 --> 00:36:31.599
+cache or not. And if we are talking
+
+00:36:31.599 --> 00:36:34.160
+about thousand threads then this context
+
+00:36:34.160 --> 00:36:36.240
+switch time can go beyond milliseconds
+
+00:36:36.240 --> 00:36:38.079
+and milliseconds of time. And the
+
+00:36:38.079 --> 00:36:41.119
+context switch time is primarily very
+
+00:36:41.119 --> 00:36:43.040
+unproductive. We are not really doing
+
+00:36:43.040 --> 00:36:45.119
+anything. It's just a maintenance work.
+
+00:36:45.119 --> 00:36:47.200
+It's just work that needs to happen
+
+00:36:47.200 --> 00:36:49.599
+before the actual work happens, the
+
+00:36:49.599 --> 00:36:51.599
+actual processing happens. So all these
+
+00:36:51.599 --> 00:36:54.000
+milliseconds and milliseconds of CPU
+
+00:36:54.000 --> 00:36:55.599
+time that you are wasting on context
+
+00:36:55.599 --> 00:36:58.720
+switch can be spent on actual programs
+
+00:36:58.720 --> 00:37:01.119
+processing and making the program faster
+
+00:37:01.119 --> 00:37:03.760
+and this is one of those reasons threads
+
+00:37:03.760 --> 00:37:06.720
+per request at least this kind of model
+
+00:37:06.720 --> 00:37:09.680
+has always struggled in terms of high
+
+00:37:09.680 --> 00:37:11.280
+concurrency high concurrency
+
+00:37:11.280 --> 00:37:13.680
+requirements. Now the second method that
+
+00:37:13.680 --> 00:37:16.560
+our operating system has to do multiple
+
+00:37:16.560 --> 00:37:18.400
+things at once. The first one that we
+
+00:37:18.400 --> 00:37:20.480
+discussed was threading using threads to
+
+00:37:20.480 --> 00:37:22.320
+do multiple things at once. The second
+
+00:37:22.320 --> 00:37:24.800
+one is the event loop model. Now the
+
+00:37:24.800 --> 00:37:26.720
+number one difference that we can see in
+
+00:37:26.720 --> 00:37:29.119
+the event loop model at least is instead
+
+00:37:29.119 --> 00:37:31.200
+of having multiple threads to do
+
+00:37:31.200 --> 00:37:33.040
+multiple things at once. In the event
+
+00:37:33.040 --> 00:37:35.839
+loop model we usually have one thread
+
+00:37:35.839 --> 00:37:39.119
+and that one thread and using this
+
+00:37:39.119 --> 00:37:41.839
+mechanism of waiting and using callbacks
+
+00:37:41.839 --> 00:37:43.280
+and all these thing that we'll discuss.
+
+00:37:43.280 --> 00:37:45.280
+It does all these multiple things but it
+
+00:37:45.280 --> 00:37:48.000
+does not solely depend on the number of
+
+00:37:48.000 --> 00:37:50.480
+threads to do multiple things at once.
+
+00:37:50.480 --> 00:37:53.040
+So usually we have only one thread and
+
+00:37:53.040 --> 00:37:56.000
+the key differentiation here is the the
+
+00:37:56.000 --> 00:37:57.839
+number one thing that we have to keep in
+
+00:37:57.839 --> 00:38:01.119
+mind is we can never block the event
+
+00:38:01.119 --> 00:38:03.760
+loop and what do we mean by not blocking
+
+00:38:03.760 --> 00:38:06.000
+the event loop. So when a particular
+
+00:38:06.000 --> 00:38:08.240
+task let's say the request A it needs to
+
+00:38:08.240 --> 00:38:10.880
+do some kind of database query. So this
+
+00:38:10.880 --> 00:38:13.280
+request a instead of blocking and
+
+00:38:13.280 --> 00:38:15.359
+waiting for the response of the database
+
+00:38:15.359 --> 00:38:18.000
+it says that okay I want the result of
+
+00:38:18.000 --> 00:38:20.240
+this database it says that to the
+
+00:38:20.240 --> 00:38:22.240
+program to the event loop using the
+
+00:38:22.240 --> 00:38:24.079
+primitives of your language mostly it's
+
+00:38:24.079 --> 00:38:26.960
+using the async syntax it says that okay
+
+00:38:26.960 --> 00:38:29.119
+I want the result of this particular
+
+00:38:29.119 --> 00:38:31.440
+database query from this function and it
+
+00:38:31.440 --> 00:38:34.320
+says when we finally get the response
+
+00:38:34.320 --> 00:38:37.119
+back from our database then only resume
+
+00:38:37.119 --> 00:38:39.920
+my functionality until then I am handing
+
+00:38:39.920 --> 00:38:42.240
+of the control of CPU execution so that
+
+00:38:42.240 --> 00:38:44.480
+you can run other things. The moment it
+
+00:38:44.480 --> 00:38:47.040
+does that it is pushed into a queue. Now
+
+00:38:47.040 --> 00:38:49.040
+event loop has multiple cues and
+
+00:38:49.040 --> 00:38:51.280
+multiple algorithms priorities and all
+
+00:38:51.280 --> 00:38:52.480
+these things that is a completely
+
+00:38:52.480 --> 00:38:54.640
+different topic of discussion but you
+
+00:38:54.640 --> 00:38:56.720
+can imagine it as a simple queue. So the
+
+00:38:56.720 --> 00:38:59.280
+moment some kind of IO happens using the
+
+00:38:59.280 --> 00:39:02.640
+event loop mechanism the task hands over
+
+00:39:02.640 --> 00:39:04.320
+the control back to the event loop and
+
+00:39:04.320 --> 00:39:06.880
+it pauses until the IO is complete. So
+
+00:39:06.880 --> 00:39:09.599
+the event loop keeps track of all these
+
+00:39:09.599 --> 00:39:12.400
+tasks that are currently waiting for any
+
+00:39:12.400 --> 00:39:14.400
+kind of CPU processing but they are
+
+00:39:14.400 --> 00:39:16.240
+blocked because of some kind of IO
+
+00:39:16.240 --> 00:39:18.160
+operation. To support this functionality
+
+00:39:18.160 --> 00:39:19.760
+the programming languages cannot
+
+00:39:19.760 --> 00:39:21.920
+themselves implement this. The operating
+
+00:39:21.920 --> 00:39:25.359
+system has to support this. So in Linux
+
+00:39:25.359 --> 00:39:28.240
+we use something called eol provided by
+
+00:39:28.240 --> 00:39:30.720
+the Linux operating system. Same way for
+
+00:39:30.720 --> 00:39:32.480
+Mac OS operating system we use something
+
+00:39:32.480 --> 00:39:34.960
+like KQ. So all these things that are
+
+00:39:34.960 --> 00:39:37.599
+provided by our operating system they
+
+00:39:37.599 --> 00:39:39.839
+make event loop possible to to make
+
+00:39:39.839 --> 00:39:41.920
+concurrency easy basically and using
+
+00:39:41.920 --> 00:39:44.560
+these things the event loop can monitor
+
+00:39:44.560 --> 00:39:46.640
+all these thousand different connections
+
+00:39:46.640 --> 00:39:49.200
+at the same time in a loop. So every
+
+00:39:49.200 --> 00:39:51.520
+time the iteration of a loop runs it
+
+00:39:51.520 --> 00:39:54.320
+checks whether the IO operation is
+
+00:39:54.320 --> 00:39:56.000
+complete or not. If it is complete then
+
+00:39:56.000 --> 00:39:58.880
+it puts that task back into the queue
+
+00:39:58.880 --> 00:40:00.640
+depending on the priority of course and
+
+00:40:00.640 --> 00:40:02.720
+it resumes its functionality resumes by
+
+00:40:02.720 --> 00:40:05.200
+giving it more CPU processing time. So
+
+00:40:05.200 --> 00:40:08.320
+on every loop iteration check for IO
+
+00:40:08.320 --> 00:40:11.040
+operation completion then run call back
+
+00:40:11.040 --> 00:40:13.599
+then back to the loop. This is how the
+
+00:40:13.599 --> 00:40:15.040
+event loop works in a very
+
+00:40:15.040 --> 00:40:17.359
+oversimplified way. And because of this
+
+00:40:17.359 --> 00:40:19.359
+setup, because of this singlethreaded
+
+00:40:19.359 --> 00:40:22.320
+call back and loop based setup of our
+
+00:40:22.320 --> 00:40:24.800
+event loop architecture, we can have a
+
+00:40:24.800 --> 00:40:26.720
+lot of efficiency. When it comes to
+
+00:40:26.720 --> 00:40:29.119
+IObound problems, you have to remember
+
+00:40:29.119 --> 00:40:31.680
+that when it comes to CPUbound problem,
+
+00:40:31.680 --> 00:40:33.920
+the more the number of threads, the
+
+00:40:33.920 --> 00:40:36.320
+faster our program is going to execute.
+
+00:40:36.320 --> 00:40:38.560
+But when it comes to IO bound problems,
+
+00:40:38.560 --> 00:40:40.640
+it does not matter how many threads that
+
+00:40:40.640 --> 00:40:42.480
+you have. In fact, the more number of
+
+00:40:42.480 --> 00:40:44.560
+threads, the more amount of context
+
+00:40:44.560 --> 00:40:46.720
+switching it happens. and eventually
+
+00:40:46.720 --> 00:40:48.800
+your program becomes slower. So for
+
+00:40:48.800 --> 00:40:50.880
+concurrent workloads as we have already
+
+00:40:50.880 --> 00:40:53.520
+discussed and for IO bound workloads
+
+00:40:53.520 --> 00:40:56.240
+event loop works better. Event loop is
+
+00:40:56.240 --> 00:40:58.319
+more efficient as compared to the
+
+00:40:58.319 --> 00:41:00.000
+threading model. Threading based
+
+00:41:00.000 --> 00:41:01.839
+concurrency. No kind of context
+
+00:41:01.839 --> 00:41:03.760
+switching happens here because you only
+
+00:41:03.760 --> 00:41:05.839
+have single thread. There is no multiple
+
+00:41:05.839 --> 00:41:08.319
+megabytes and gigabytes of stack memory
+
+00:41:08.319 --> 00:41:10.480
+because you only have single thread. So
+
+00:41:10.480 --> 00:41:12.880
+a lot of problems related to memory and
+
+00:41:12.880 --> 00:41:14.640
+latency and context switching comes down
+
+00:41:14.640 --> 00:41:16.319
+because of the fact that we are only
+
+00:41:16.319 --> 00:41:18.480
+using single thread for performing our
+
+00:41:18.480 --> 00:41:20.160
+event loop. But what is the trade-off?
+
+00:41:20.160 --> 00:41:23.119
+The trade-off is you can never block the
+
+00:41:23.119 --> 00:41:25.440
+event loop. For example, if your code in
+
+00:41:25.440 --> 00:41:27.599
+your programming language, if you do
+
+00:41:27.599 --> 00:41:30.319
+something which is CPU intensive or
+
+00:41:30.319 --> 00:41:33.119
+CPUbound task which takes let's say 100
+
+00:41:33.119 --> 00:41:35.359
+milliseconds or more. So during this
+
+00:41:35.359 --> 00:41:38.240
+time your event loop completely stops.
+
+00:41:38.240 --> 00:41:41.119
+It cannot do anything. it just waits for
+
+00:41:41.119 --> 00:41:43.680
+that particular task to finish. That's
+
+00:41:43.680 --> 00:41:46.720
+why in an event loop based architecture
+
+00:41:46.720 --> 00:41:48.400
+in an event loop based concurrency
+
+00:41:48.400 --> 00:41:50.960
+handling mechanism our priority is
+
+00:41:50.960 --> 00:41:54.880
+always to not block our event loop ever.
+
+00:41:54.880 --> 00:41:57.440
+Anyway coming back. So our priority when
+
+00:41:57.440 --> 00:41:59.040
+we are dealing with event loop based
+
+00:41:59.040 --> 00:42:01.359
+architecture our callbacks whatever we
+
+00:42:01.359 --> 00:42:04.079
+execute after IO or the CPU processing
+
+00:42:04.079 --> 00:42:06.960
+part they have to be fast and usually
+
+00:42:06.960 --> 00:42:09.440
+talking realistically in a most of our
+
+00:42:09.440 --> 00:42:11.359
+backend applications in SAS backend
+
+00:42:11.359 --> 00:42:13.920
+applications. We do not really have any
+
+00:42:13.920 --> 00:42:15.920
+kind of task which takes like 100
+
+00:42:15.920 --> 00:42:18.240
+millconds and any kind of tasks which
+
+00:42:18.240 --> 00:42:21.359
+are this amount of CPU bound. mostly
+
+00:42:21.359 --> 00:42:23.920
+only if you are dealing with animations
+
+00:42:23.920 --> 00:42:27.359
+and images, video rendering or ML
+
+00:42:27.359 --> 00:42:29.520
+workloads all these things then only you
+
+00:42:29.520 --> 00:42:31.839
+take this much time but in a typical
+
+00:42:31.839 --> 00:42:34.640
+backend SAS workload the latency is
+
+00:42:34.640 --> 00:42:37.920
+always because of IObound stuff and this
+
+00:42:37.920 --> 00:42:40.000
+is the reason because of this limitation
+
+00:42:40.000 --> 00:42:42.319
+because of this constraint of event loop
+
+00:42:42.319 --> 00:42:44.560
+based architecture any language which
+
+00:42:44.560 --> 00:42:47.040
+uses event loop for example JavaScript
+
+00:42:47.040 --> 00:42:49.680
+they make use of these callbacks
+
+00:42:49.680 --> 00:42:50.640
+promises
+
+00:42:50.640 --> 00:42:53.200
+and async weight all these primitives
+
+00:42:53.200 --> 00:42:55.359
+all these primitives are basically
+
+00:42:55.359 --> 00:42:57.760
+syntactic sugars all these convenient
+
+00:42:57.760 --> 00:43:00.319
+functions so that you have the right
+
+00:43:00.319 --> 00:43:02.720
+mental model of how your program is
+
+00:43:02.720 --> 00:43:05.040
+going to work you do not write any kind
+
+00:43:05.040 --> 00:43:07.359
+of blocking operation so that you get in
+
+00:43:07.359 --> 00:43:09.440
+the way of your event loop so all these
+
+00:43:09.440 --> 00:43:11.200
+primitives that is provided to us by
+
+00:43:11.200 --> 00:43:13.200
+JavaScript and it can be the same for
+
+00:43:13.200 --> 00:43:15.839
+other programming languages also asynch
+
+00:43:15.839 --> 00:43:18.480
+primitives they they just help you to to
+
+00:43:18.480 --> 00:43:21.359
+to to give up your control at particular
+
+00:43:21.359 --> 00:43:24.000
+IO bound operations at particular points
+
+00:43:24.000 --> 00:43:25.920
+for example the moment you start a
+
+00:43:25.920 --> 00:43:28.160
+database query you write await right or
+
+00:43:28.160 --> 00:43:30.240
+the moment you make some kind of API
+
+00:43:30.240 --> 00:43:32.240
+call you write await and the moment you
+
+00:43:32.240 --> 00:43:34.000
+write await you're saying that okay I'm
+
+00:43:34.000 --> 00:43:37.200
+giving up control of my CPU slice or my
+
+00:43:37.200 --> 00:43:39.520
+processing so that when this particular
+
+00:43:39.520 --> 00:43:41.440
+network operation is complete I will be
+
+00:43:41.440 --> 00:43:44.160
+given back the CPU processing capability
+
+00:43:44.160 --> 00:43:45.680
+so that I can finish this particular
+
+00:43:45.680 --> 00:43:47.440
+function. So these are all syntactic
+
+00:43:47.440 --> 00:43:50.560
+sugars or syntactic convenient functions
+
+00:43:50.560 --> 00:43:52.960
+so that it is easy for you to deal with
+
+00:43:52.960 --> 00:43:55.520
+the event loop. Let's understand how in
+
+00:43:55.520 --> 00:43:57.440
+the context of a back end in the context
+
+00:43:57.440 --> 00:43:59.520
+of a backend dealing with different
+
+00:43:59.520 --> 00:44:02.079
+different requests at the same time and
+
+00:44:02.079 --> 00:44:03.599
+doing different IO operations like
+
+00:44:03.599 --> 00:44:05.839
+database operations works in different
+
+00:44:05.839 --> 00:44:07.599
+different concurrency models. how it
+
+00:44:07.599 --> 00:44:09.520
+works in a threading model, how it works
+
+00:44:09.520 --> 00:44:12.160
+in the event loop model and how it works
+
+00:44:12.160 --> 00:44:14.720
+with languages like Go which uses a
+
+00:44:14.720 --> 00:44:16.240
+different kind of setup which we'll
+
+00:44:16.240 --> 00:44:18.079
+discuss. So this is how it works with
+
+00:44:18.079 --> 00:44:20.160
+the first kind of setup which is the
+
+00:44:20.160 --> 00:44:23.040
+threading model. We use multiple threads
+
+00:44:23.040 --> 00:44:25.280
+to do multiple things at once. So
+
+00:44:25.280 --> 00:44:26.720
+imagine we are dealing with two
+
+00:44:26.720 --> 00:44:29.280
+requests. One is request A and one is
+
+00:44:29.280 --> 00:44:31.520
+request B. The first thing that happens
+
+00:44:31.520 --> 00:44:34.079
+is our back end receives a request which
+
+00:44:34.079 --> 00:44:36.160
+is request A. And the first thing that
+
+00:44:36.160 --> 00:44:38.240
+you do after receiving a request is we
+
+00:44:38.240 --> 00:44:41.040
+parse whatever the JSON body or whatever
+
+00:44:41.040 --> 00:44:43.359
+the query parameters that are being sent
+
+00:44:43.359 --> 00:44:45.040
+in that particular request and which is
+
+00:44:45.040 --> 00:44:47.599
+a CPU operation because it deals with
+
+00:44:47.599 --> 00:44:49.760
+parsing bytes and loading it to memory
+
+00:44:49.760 --> 00:44:51.839
+and all these things. Okay, so this is
+
+00:44:51.839 --> 00:44:53.680
+pretty much straightforward. Then what
+
+00:44:53.680 --> 00:44:55.359
+happens after we are done with all the
+
+00:44:55.359 --> 00:44:57.440
+parsing and all the validation etc etc
+
+00:44:57.440 --> 00:44:59.359
+we want to make a database call and this
+
+00:44:59.359 --> 00:45:00.960
+is what our query looks like. Select
+
+00:45:00.960 --> 00:45:03.119
+star from users. This particular handler
+
+00:45:03.119 --> 00:45:05.599
+deals with returning all the users from
+
+00:45:05.599 --> 00:45:07.680
+our database and sending it back to the
+
+00:45:07.680 --> 00:45:10.319
+client sending back to the front and for
+
+00:45:10.319 --> 00:45:12.000
+that we want to run this particular
+
+00:45:12.000 --> 00:45:14.000
+database query which is select star from
+
+00:45:14.000 --> 00:45:17.200
+users. Now to go a little deeper into
+
+00:45:17.200 --> 00:45:19.280
+how this particular query works in
+
+00:45:19.280 --> 00:45:22.079
+phases. In the first phase, we establish
+
+00:45:22.079 --> 00:45:24.400
+a TCP connection with the database or if
+
+00:45:24.400 --> 00:45:26.319
+we have a pool, we get a connection from
+
+00:45:26.319 --> 00:45:28.720
+the pool and use that connection to send
+
+00:45:28.720 --> 00:45:30.640
+some bytes. The information that you
+
+00:45:30.640 --> 00:45:32.240
+want to receive this particular query,
+
+00:45:32.240 --> 00:45:34.640
+we send it over to our database. We have
+
+00:45:34.640 --> 00:45:36.640
+a database which our back end talks to
+
+00:45:36.640 --> 00:45:38.400
+and we send this query to our database.
+
+00:45:38.400 --> 00:45:40.560
+Now after we send it, we have a socket
+
+00:45:40.560 --> 00:45:42.160
+using which we are communicating with
+
+00:45:42.160 --> 00:45:44.400
+our database and we use that socket for
+
+00:45:44.400 --> 00:45:46.400
+the read operation or basically we are
+
+00:45:46.400 --> 00:45:48.400
+waiting for any kind of response from
+
+00:45:48.400 --> 00:45:50.720
+our database using this function read on
+
+00:45:50.720 --> 00:45:53.119
+our database socket which is a blocking
+
+00:45:53.119 --> 00:45:55.440
+operation which is an IO operation the
+
+00:45:55.440 --> 00:45:56.720
+kind of operation that we've been
+
+00:45:56.720 --> 00:45:58.800
+discussing for so long any kind of
+
+00:45:58.800 --> 00:46:00.960
+operation which our CPU does not have
+
+00:46:00.960 --> 00:46:03.760
+any power over or it it it does not have
+
+00:46:03.760 --> 00:46:05.359
+the capacity to do anything in that
+
+00:46:05.359 --> 00:46:07.520
+situation because it mostly depends on
+
+00:46:07.520 --> 00:46:09.520
+external things. So in this case this is
+
+00:46:09.520 --> 00:46:11.599
+one of those function which is IObound.
+
+00:46:11.599 --> 00:46:14.319
+So we have to wait for the response from
+
+00:46:14.319 --> 00:46:16.560
+our database and the moment it happens
+
+00:46:16.560 --> 00:46:18.560
+as we have already discussed that the
+
+00:46:18.560 --> 00:46:21.200
+moment our thread blocks in a threading
+
+00:46:21.200 --> 00:46:22.880
+model based concurrency the moment our
+
+00:46:22.880 --> 00:46:25.119
+thread blocks the task tells our
+
+00:46:25.119 --> 00:46:27.680
+operating systemuler that since this
+
+00:46:27.680 --> 00:46:29.440
+thread one is blocked we have to switch
+
+00:46:29.440 --> 00:46:31.200
+to a different thread. Since we are
+
+00:46:31.200 --> 00:46:33.200
+trying to do multiple things at once the
+
+00:46:33.200 --> 00:46:35.359
+moment something blocks because of IO we
+
+00:46:35.359 --> 00:46:37.520
+have to switch to a different task. So
+
+00:46:37.520 --> 00:46:39.520
+while we are dealing with request A, our
+
+00:46:39.520 --> 00:46:41.760
+back end also receives request number B.
+
+00:46:41.760 --> 00:46:43.920
+So we switch to request B and we start
+
+00:46:43.920 --> 00:46:45.359
+executing that. And the same thing we
+
+00:46:45.359 --> 00:46:47.760
+do, we get the request, we do the
+
+00:46:47.760 --> 00:46:50.160
+routing, we do the body parsing, load it
+
+00:46:50.160 --> 00:46:51.920
+into the memory, load it into a strct or
+
+00:46:51.920 --> 00:46:53.440
+object or whatever your programming
+
+00:46:53.440 --> 00:46:55.599
+language provides and then we do the
+
+00:46:55.599 --> 00:46:57.440
+validation transformation whatever we
+
+00:46:57.440 --> 00:46:59.680
+want and then we want to do a database
+
+00:46:59.680 --> 00:47:01.359
+query. Now this time we want to fetch
+
+00:47:01.359 --> 00:47:03.440
+all the orders from our system and
+
+00:47:03.440 --> 00:47:05.359
+return it to our front end. So same
+
+00:47:05.359 --> 00:47:07.680
+thing we establish a connection to our
+
+00:47:07.680 --> 00:47:09.920
+database and we send this particular
+
+00:47:09.920 --> 00:47:11.839
+query in the form of bytes to our
+
+00:47:11.839 --> 00:47:14.960
+database in using a TCP connection. Then
+
+00:47:14.960 --> 00:47:17.359
+on the same connection socket we call
+
+00:47:17.359 --> 00:47:20.000
+read and we wait for the response. Then
+
+00:47:20.000 --> 00:47:22.000
+again this is an IO block operation.
+
+00:47:22.000 --> 00:47:23.760
+This is an IO bound operation and our
+
+00:47:23.760 --> 00:47:26.079
+CPU cannot do anything. So again this
+
+00:47:26.079 --> 00:47:28.319
+task tells the scheduleuler that we are
+
+00:47:28.319 --> 00:47:30.400
+blocked. So we have to switch to a
+
+00:47:30.400 --> 00:47:32.960
+different thread and then our OS
+
+00:47:32.960 --> 00:47:35.440
+scheduleuler checks that if we have a
+
+00:47:35.440 --> 00:47:37.119
+another thread which is thread number
+
+00:47:37.119 --> 00:47:39.839
+three. So in this case if you are
+
+00:47:39.839 --> 00:47:42.160
+creating a new thread per request or if
+
+00:47:42.160 --> 00:47:44.319
+you have a another thread available then
+
+00:47:44.319 --> 00:47:46.160
+it will switch to thread three and will
+
+00:47:46.160 --> 00:47:48.000
+do the same kind of thing again. If
+
+00:47:48.000 --> 00:47:49.920
+there are no threads then it will just
+
+00:47:49.920 --> 00:47:52.720
+wait and block everything until one of
+
+00:47:52.720 --> 00:47:54.720
+these IO operations are complete. One of
+
+00:47:54.720 --> 00:47:56.800
+these database responses are received
+
+00:47:56.800 --> 00:47:59.200
+back. The moment we receive some kind of
+
+00:47:59.200 --> 00:48:01.200
+network packets from our network card,
+
+00:48:01.200 --> 00:48:03.200
+then OS goes ahead. Our OS schedule
+
+00:48:03.200 --> 00:48:04.560
+should scheduleuler whichever is dealing
+
+00:48:04.560 --> 00:48:07.200
+with all this pausing resuming of task
+
+00:48:07.200 --> 00:48:09.520
+and threads. It goes ahead and wakes up
+
+00:48:09.520 --> 00:48:11.839
+thread one that okay uh we have received
+
+00:48:11.839 --> 00:48:13.440
+our response back. You can start
+
+00:48:13.440 --> 00:48:15.599
+executing the rest of the logic that you
+
+00:48:15.599 --> 00:48:17.599
+have which is a CPU operation. So at
+
+00:48:17.599 --> 00:48:19.920
+this point the database has returned the
+
+00:48:19.920 --> 00:48:23.200
+response. Now it continues the remaining
+
+00:48:23.200 --> 00:48:24.880
+of the functionality which is like
+
+00:48:24.880 --> 00:48:26.559
+process the query results. It receives
+
+00:48:26.559 --> 00:48:28.640
+some kind of bytes from the database. It
+
+00:48:28.640 --> 00:48:31.359
+takes that bytes and it reads it, parses
+
+00:48:31.359 --> 00:48:33.760
+it and loads it into some kind of memory
+
+00:48:33.760 --> 00:48:35.920
+which is a native data structure of that
+
+00:48:35.920 --> 00:48:37.440
+programming language. So if you're
+
+00:48:37.440 --> 00:48:39.119
+dealing with JavaScript, it might load
+
+00:48:39.119 --> 00:48:42.240
+it into objects or an array of objects.
+
+00:48:42.240 --> 00:48:44.000
+In Python, it might load it into a
+
+00:48:44.000 --> 00:48:46.000
+dictionary. In Go, it might load it into
+
+00:48:46.000 --> 00:48:48.160
+a strct. So that's what we do. Serialize
+
+00:48:48.160 --> 00:48:50.319
+it into our own data structure so that
+
+00:48:50.319 --> 00:48:52.319
+we can read it in the process phase.
+
+00:48:52.319 --> 00:48:55.040
+Then we take that our own data structure
+
+00:48:55.040 --> 00:48:57.440
+our own something like strruct object
+
+00:48:57.440 --> 00:48:59.040
+dictionary whatever we have whatever
+
+00:48:59.040 --> 00:49:00.640
+programming language that we have then
+
+00:49:00.640 --> 00:49:02.559
+we take that and we serialize it into a
+
+00:49:02.559 --> 00:49:05.200
+JSON since we have to send it over the
+
+00:49:05.200 --> 00:49:07.520
+network we have to make a network call
+
+00:49:07.520 --> 00:49:09.839
+an HTTP call we have to serialize into
+
+00:49:09.839 --> 00:49:11.680
+JSON assuming that's what you're using
+
+00:49:11.680 --> 00:49:13.599
+for your serialization standard after
+
+00:49:13.599 --> 00:49:15.760
+that we send the response back and this
+
+00:49:15.760 --> 00:49:17.760
+particular thread which was executing
+
+00:49:17.760 --> 00:49:20.400
+request A this goes back to the pool of
+
+00:49:20.400 --> 00:49:22.319
+threads that we have if If we try to
+
+00:49:22.319 --> 00:49:24.400
+imagine it as a code, let's say we are
+
+00:49:24.400 --> 00:49:26.000
+using Python as our programming
+
+00:49:26.000 --> 00:49:27.520
+language. Then this is what it would
+
+00:49:27.520 --> 00:49:29.040
+look like. We have a function which
+
+00:49:29.040 --> 00:49:31.040
+called handle request. It is the handler
+
+00:49:31.040 --> 00:49:32.559
+which deals with this particular
+
+00:49:32.559 --> 00:49:35.359
+endpoint. And here we make a database
+
+00:49:35.359 --> 00:49:37.839
+query. We want to fetch a single user
+
+00:49:37.839 --> 00:49:39.200
+from our database. So we are seeing
+
+00:49:39.200 --> 00:49:41.520
+select star from users where ID is this
+
+00:49:41.520 --> 00:49:43.520
+as a parameter. We are passing the ID of
+
+00:49:43.520 --> 00:49:45.520
+the user. And the moment we do this,
+
+00:49:45.520 --> 00:49:48.640
+this becomes a IO operation or a network
+
+00:49:48.640 --> 00:49:51.280
+call. So at this point our thread blocks
+
+00:49:51.280 --> 00:49:53.119
+right assuming that we are doing a
+
+00:49:53.119 --> 00:49:55.440
+threading based execution. It is not
+
+00:49:55.440 --> 00:49:57.359
+async aait based execution that which
+
+00:49:57.359 --> 00:49:59.200
+you might be more familiar with. So this
+
+00:49:59.200 --> 00:50:01.359
+is a threading model. So we don't use
+
+00:50:01.359 --> 00:50:03.520
+any kind of async aait or the event loop
+
+00:50:03.520 --> 00:50:05.599
+based architecture. So the moment we do
+
+00:50:05.599 --> 00:50:07.520
+it our thread blocks whichever thread
+
+00:50:07.520 --> 00:50:09.440
+was executing this particular function
+
+00:50:09.440 --> 00:50:11.520
+it blocks and switches over to another
+
+00:50:11.520 --> 00:50:14.160
+thread if that exists or it waits for
+
+00:50:14.160 --> 00:50:16.480
+the response back from our database. And
+
+00:50:16.480 --> 00:50:18.240
+the moment it gets the response back
+
+00:50:18.240 --> 00:50:20.079
+from our database gets the CPU
+
+00:50:20.079 --> 00:50:22.160
+processing time again and it starts
+
+00:50:22.160 --> 00:50:24.160
+executing and returns the response back
+
+00:50:24.160 --> 00:50:26.400
+to whatever the parent function is. So
+
+00:50:26.400 --> 00:50:28.720
+this blocking operation at this point if
+
+00:50:28.720 --> 00:50:30.800
+we take a look while we are reading the
+
+00:50:30.800 --> 00:50:33.520
+code as a human it looks like okay this
+
+00:50:33.520 --> 00:50:35.760
+executes and then this executes and
+
+00:50:35.760 --> 00:50:37.839
+since it all happens in microconds or
+
+00:50:37.839 --> 00:50:39.440
+milliseconds it looks like okay we are
+
+00:50:39.440 --> 00:50:41.119
+just going from line by line it's all
+
+00:50:41.119 --> 00:50:43.760
+sequential but the blocking operation is
+
+00:50:43.760 --> 00:50:46.400
+not visible to us. the the the the
+
+00:50:46.400 --> 00:50:48.079
+switch between different threads that is
+
+00:50:48.079 --> 00:50:50.240
+not visible to us but it is happening
+
+00:50:50.240 --> 00:50:52.000
+behind the scenes. So this is how a
+
+00:50:52.000 --> 00:50:54.720
+threading model based multiple request
+
+00:50:54.720 --> 00:50:57.680
+handling works. Now let's look at how an
+
+00:50:57.680 --> 00:50:59.520
+event loop based multiple request
+
+00:50:59.520 --> 00:51:01.280
+handling would look like. So first we
+
+00:51:01.280 --> 00:51:03.359
+have request a the similar kind of setup
+
+00:51:03.359 --> 00:51:06.160
+that we had with threading. There is not
+
+00:51:06.160 --> 00:51:09.119
+much of difference when it comes to the
+
+00:51:09.119 --> 00:51:11.440
+sequence of operation that happened or
+
+00:51:11.440 --> 00:51:14.240
+the result that we got using threading
+
+00:51:14.240 --> 00:51:16.400
+and kind of results that we'll get while
+
+00:51:16.400 --> 00:51:18.880
+using event loop. There is not much of a
+
+00:51:18.880 --> 00:51:21.280
+difference there but the difference lies
+
+00:51:21.280 --> 00:51:24.079
+in the pausing the blocking and the
+
+00:51:24.079 --> 00:51:26.800
+resuming of operations and how efficient
+
+00:51:26.800 --> 00:51:29.280
+it is. So first we get the request
+
+00:51:29.280 --> 00:51:31.920
+number a and as usually we will parse
+
+00:51:31.920 --> 00:51:33.599
+that particular request for any kind of
+
+00:51:33.599 --> 00:51:35.920
+body query parameter etc etc so that we
+
+00:51:35.920 --> 00:51:38.800
+understand what exactly the client wants
+
+00:51:38.800 --> 00:51:41.200
+from us. Then we start our database
+
+00:51:41.200 --> 00:51:43.680
+query. So same kind of setup we
+
+00:51:43.680 --> 00:51:45.920
+establish a connection with our database
+
+00:51:45.920 --> 00:51:47.680
+using TCP connection. We send all those
+
+00:51:47.680 --> 00:51:50.319
+bytes and we register a call back. Now
+
+00:51:50.319 --> 00:51:53.040
+this is how it it differentiates. We'll
+
+00:51:53.040 --> 00:51:55.040
+look at the code of how this looks like
+
+00:51:55.040 --> 00:51:57.280
+in a bit. But what we are saying in an
+
+00:51:57.280 --> 00:51:59.359
+event loop based architecture at the
+
+00:51:59.359 --> 00:52:02.160
+point of where we are giving up control
+
+00:52:02.160 --> 00:52:04.319
+back to our operating system saying that
+
+00:52:04.319 --> 00:52:07.599
+okay this operation is now waiting for
+
+00:52:07.599 --> 00:52:09.760
+an IO response that is the reason I'm
+
+00:52:09.760 --> 00:52:11.680
+giving up control so that you can
+
+00:52:11.680 --> 00:52:14.319
+execute more tasks while I am waiting
+
+00:52:14.319 --> 00:52:17.040
+for IO using a CPU processing and that
+
+00:52:17.040 --> 00:52:19.440
+it does by registering a call back. So
+
+00:52:19.440 --> 00:52:23.040
+it says so something like db.query query
+
+00:52:23.040 --> 00:52:25.839
+it runs this and it also passes a
+
+00:52:25.839 --> 00:52:28.400
+function a piece of logic and we call
+
+00:52:28.400 --> 00:52:31.520
+this a call back which means once the
+
+00:52:31.520 --> 00:52:34.640
+result of bitquery returns we want to
+
+00:52:34.640 --> 00:52:36.960
+run this piece of function that's why we
+
+00:52:36.960 --> 00:52:39.040
+are calling it as a call back okay
+
+00:52:39.040 --> 00:52:40.960
+that's how the event loop based
+
+00:52:40.960 --> 00:52:43.359
+architecture works it all works on top
+
+00:52:43.359 --> 00:52:45.760
+of call back sludge okay now the moment
+
+00:52:45.760 --> 00:52:48.160
+it does that it it returns and what do
+
+00:52:48.160 --> 00:52:50.079
+we mean by return it's not like we will
+
+00:52:50.079 --> 00:52:52.880
+return the response of that HTTP request
+
+00:52:52.880 --> 00:52:56.079
+no it basically switches to another task
+
+00:52:56.079 --> 00:52:59.119
+while we were parsing request A let's
+
+00:52:59.119 --> 00:53:01.359
+imagine request B also arrives so the
+
+00:53:01.359 --> 00:53:04.640
+moment request A pauses for IO the
+
+00:53:04.640 --> 00:53:07.119
+moment request A hands over the control
+
+00:53:07.119 --> 00:53:10.000
+of CPU processing because of the IO
+
+00:53:10.000 --> 00:53:12.640
+blocking we pick up request B as in the
+
+00:53:12.640 --> 00:53:14.880
+event loop picks up request B okay now
+
+00:53:14.880 --> 00:53:16.480
+it does the same thing it passes the
+
+00:53:16.480 --> 00:53:18.720
+HTTP request it makes a different
+
+00:53:18.720 --> 00:53:20.800
+database query with the TCP connection
+
+00:53:20.800 --> 00:53:23.359
+and It establishes or it registers a
+
+00:53:23.359 --> 00:53:25.119
+different call back a different piece of
+
+00:53:25.119 --> 00:53:27.280
+logic that it wants to run for request B
+
+00:53:27.280 --> 00:53:30.400
+and again it switches. Now while this is
+
+00:53:30.400 --> 00:53:33.119
+happening how does it check that whether
+
+00:53:33.119 --> 00:53:36.000
+the database response of request A is
+
+00:53:36.000 --> 00:53:37.920
+completed or not. That's why we call it
+
+00:53:37.920 --> 00:53:40.400
+as a loop. So you can imagine a loop is
+
+00:53:40.400 --> 00:53:42.480
+running. In each iteration it checks
+
+00:53:42.480 --> 00:53:45.119
+whether the IO of A is completed or not
+
+00:53:45.119 --> 00:53:47.280
+whether the IO of B is completed or not.
+
+00:53:47.280 --> 00:53:49.760
+So each iteration of that loop you can
+
+00:53:49.760 --> 00:53:52.160
+imagine it as a infinite loop and it
+
+00:53:52.160 --> 00:53:53.760
+keeps running the loop keeps running
+
+00:53:53.760 --> 00:53:55.520
+that's why we call it as an event loop
+
+00:53:55.520 --> 00:53:57.599
+and with each iteration it checks
+
+00:53:57.599 --> 00:53:59.839
+whether the IO operations are complete
+
+00:53:59.839 --> 00:54:01.839
+or not the ones for which we have
+
+00:54:01.839 --> 00:54:04.000
+registered our call backs for which we
+
+00:54:04.000 --> 00:54:05.920
+have a particular piece of function that
+
+00:54:05.920 --> 00:54:08.400
+we want to run when that particular IO
+
+00:54:08.400 --> 00:54:11.200
+response is back and how does it monitor
+
+00:54:11.200 --> 00:54:13.440
+this how does it wait for all these IO
+
+00:54:13.440 --> 00:54:15.200
+responses how does it know whether they
+
+00:54:15.200 --> 00:54:17.359
+are complete or not using OS OS level
+
+00:54:17.359 --> 00:54:19.119
+functions as we have already mentioned
+
+00:54:19.119 --> 00:54:22.079
+for Linux it's using eole for Mac OS
+
+00:54:22.079 --> 00:54:24.640
+it's using KQ and something for Windows
+
+00:54:24.640 --> 00:54:27.200
+right and using these it becomes very
+
+00:54:27.200 --> 00:54:29.359
+efficient to check for all these IO
+
+00:54:29.359 --> 00:54:32.000
+responses in each iteration so let's say
+
+00:54:32.000 --> 00:54:33.520
+after a couple of iterations of event
+
+00:54:33.520 --> 00:54:35.359
+loop while it is doing other things like
+
+00:54:35.359 --> 00:54:37.440
+logging things to a standard output or
+
+00:54:37.440 --> 00:54:39.599
+doing some kind of email sending etc etc
+
+00:54:39.599 --> 00:54:41.839
+in a couple of iterations it saw that
+
+00:54:41.839 --> 00:54:44.559
+the DB response of request B has been
+
+00:54:44.559 --> 00:54:47.599
+completed okay so what happens the eole
+
+00:54:47.599 --> 00:54:49.599
+connection monitoring it returns it
+
+00:54:49.599 --> 00:54:52.559
+returns and it says that socket B is now
+
+00:54:52.559 --> 00:54:54.800
+readable. So the database socket from
+
+00:54:54.800 --> 00:54:57.680
+which we were expecting bytes back some
+
+00:54:57.680 --> 00:54:59.119
+kind of response back now it is
+
+00:54:59.119 --> 00:55:01.760
+readable. So the moment we do that the
+
+00:55:01.760 --> 00:55:03.920
+call back that it had registered the
+
+00:55:03.920 --> 00:55:05.760
+piece of function that it had said that
+
+00:55:05.760 --> 00:55:08.559
+after the database query returns the
+
+00:55:08.559 --> 00:55:10.559
+response for request B we want to run
+
+00:55:10.559 --> 00:55:12.400
+this piece of logic the one that we had
+
+00:55:12.400 --> 00:55:14.559
+registered now it starts running that
+
+00:55:14.559 --> 00:55:17.599
+using event loop and it does all the
+
+00:55:17.599 --> 00:55:19.119
+different kind of processing loading
+
+00:55:19.119 --> 00:55:21.280
+data into the data structure as we did
+
+00:55:21.280 --> 00:55:23.359
+in our setting model and returns the
+
+00:55:23.359 --> 00:55:25.440
+result back to the client after doing
+
+00:55:25.440 --> 00:55:28.000
+the JSON serialization etc all the
+
+00:55:28.000 --> 00:55:30.160
+boiler plate stuff after that the
+
+00:55:30.160 --> 00:55:32.079
+database response for request A also
+
+00:55:32.079 --> 00:55:34.319
+comes back and we run the call back for
+
+00:55:34.319 --> 00:55:36.559
+request A and we send it back as a
+
+00:55:36.559 --> 00:55:38.880
+response back to our browser. Now, now
+
+00:55:38.880 --> 00:55:41.599
+it all looks kind of the same. The only
+
+00:55:41.599 --> 00:55:43.440
+difference is instead of pausing the
+
+00:55:43.440 --> 00:55:46.400
+thread and resuming the operation from
+
+00:55:46.400 --> 00:55:48.640
+the instruction that we're running at
+
+00:55:48.640 --> 00:55:50.400
+that particular point of time before
+
+00:55:50.400 --> 00:55:54.000
+pausing. The way we pause and unpause in
+
+00:55:54.000 --> 00:55:55.680
+an event loop based architecture is
+
+00:55:55.680 --> 00:55:57.839
+using callbacks. And when we use
+
+00:55:57.839 --> 00:55:59.920
+threading model use make use of
+
+00:55:59.920 --> 00:56:02.000
+operating systems native data structures
+
+00:56:02.000 --> 00:56:03.760
+operating system native instruction
+
+00:56:03.760 --> 00:56:05.839
+pointers all these heavy data structures
+
+00:56:05.839 --> 00:56:08.480
+to resume our operation. But in an event
+
+00:56:08.480 --> 00:56:10.960
+loop based architecture use callbacks to
+
+00:56:10.960 --> 00:56:13.440
+resume our operation back. Now if you
+
+00:56:13.440 --> 00:56:16.319
+try to see the code of how an event loop
+
+00:56:16.319 --> 00:56:18.480
+based concurrency looks like this is a
+
+00:56:18.480 --> 00:56:21.040
+JavaScript code where we are using event
+
+00:56:21.040 --> 00:56:23.920
+loop to perform concurrency or basically
+
+00:56:23.920 --> 00:56:25.760
+dealing with multiple requests at once.
+
+00:56:25.760 --> 00:56:28.960
+So this is what it looks like before ES6
+
+00:56:28.960 --> 00:56:31.440
+JavaScript version. This is how we used
+
+00:56:31.440 --> 00:56:34.079
+to do concurrency the upper part where
+
+00:56:34.079 --> 00:56:36.319
+we have a function we are receiving the
+
+00:56:36.319 --> 00:56:38.799
+request and the function to send
+
+00:56:38.799 --> 00:56:41.040
+response back some kind of abstraction
+
+00:56:41.040 --> 00:56:44.079
+over request of JSON. So we are calling
+
+00:56:44.079 --> 00:56:45.680
+this function which is our database
+
+00:56:45.680 --> 00:56:47.680
+driver which has the database connection
+
+00:56:47.680 --> 00:56:49.599
+this TCB connection handling logic. So
+
+00:56:49.599 --> 00:56:51.520
+this is our query select star from users
+
+00:56:51.520 --> 00:56:53.280
+and we want to fetch a particular user
+
+00:56:53.280 --> 00:56:54.799
+ID which we are receiving in our
+
+00:56:54.799 --> 00:56:56.880
+request. Now in the third parameter as
+
+00:56:56.880 --> 00:56:59.200
+you can see we are passing a function an
+
+00:56:59.200 --> 00:57:00.799
+anonymous function and we are saying
+
+00:57:00.799 --> 00:57:03.760
+that after this particular piece of
+
+00:57:03.760 --> 00:57:07.040
+logic runs this particular IO response
+
+00:57:07.040 --> 00:57:09.760
+is received right so after our event
+
+00:57:09.760 --> 00:57:11.839
+loop receives the response back from our
+
+00:57:11.839 --> 00:57:14.319
+database the result of that is going to
+
+00:57:14.319 --> 00:57:16.880
+be available in this function if there
+
+00:57:16.880 --> 00:57:18.799
+are some errors it will be in the first
+
+00:57:18.799 --> 00:57:21.040
+parameter and the result is going to be
+
+00:57:21.040 --> 00:57:23.119
+available in the second parameter and we
+
+00:57:23.119 --> 00:57:24.880
+can use that value in this particular
+
+00:57:24.880 --> 00:57:26.559
+particular call back. So this is what we
+
+00:57:26.559 --> 00:57:29.200
+mean by call back. A particular piece of
+
+00:57:29.200 --> 00:57:32.640
+logic that we provide beforehand to our
+
+00:57:32.640 --> 00:57:34.960
+event loop. So that the moment this
+
+00:57:34.960 --> 00:57:37.040
+particular piece of logic returns some
+
+00:57:37.040 --> 00:57:39.599
+response, we run this function. So once
+
+00:57:39.599 --> 00:57:41.760
+we get the user, we send it back to our
+
+00:57:41.760 --> 00:57:43.680
+client using this send response function
+
+00:57:43.680 --> 00:57:45.680
+using these parameters. Right? This is
+
+00:57:45.680 --> 00:57:48.000
+what it used to look like. Now with
+
+00:57:48.000 --> 00:57:50.079
+modern JavaScript after ES6, this is
+
+00:57:50.079 --> 00:57:52.319
+what it looks like using async commit.
+
+00:57:52.319 --> 00:57:54.720
+So we have the similar function and we
+
+00:57:54.720 --> 00:57:57.599
+run this database query and we pass the
+
+00:57:57.599 --> 00:57:59.599
+user id but there are no callbacks.
+
+00:57:59.599 --> 00:58:01.440
+Okay, we are just using two more
+
+00:58:01.440 --> 00:58:03.760
+keywords. One is async, the second one
+
+00:58:03.760 --> 00:58:07.040
+is await. This async await based syntax
+
+00:58:07.040 --> 00:58:09.599
+is just a syntactic sugar on top of
+
+00:58:09.599 --> 00:58:12.400
+callback. So I don't want to go too deep
+
+00:58:12.400 --> 00:58:14.960
+into the JavaScript ecosystem. But the
+
+00:58:14.960 --> 00:58:17.200
+the problem with this kind of setup the
+
+00:58:17.200 --> 00:58:19.599
+call back based setup the reason we came
+
+00:58:19.599 --> 00:58:21.760
+up with this async aait based syntax is
+
+00:58:21.760 --> 00:58:23.760
+let's imagine you want to do another
+
+00:58:23.760 --> 00:58:26.240
+database query and another API call
+
+00:58:26.240 --> 00:58:27.839
+after you get the response from this
+
+00:58:27.839 --> 00:58:29.839
+particular database. So in the call back
+
+00:58:29.839 --> 00:58:32.240
+you have to write another database query
+
+00:58:32.240 --> 00:58:34.000
+right select star from orders or
+
+00:58:34.000 --> 00:58:36.319
+whatever then for that again you have to
+
+00:58:36.319 --> 00:58:38.400
+pass a call back and if you have let's
+
+00:58:38.400 --> 00:58:40.559
+say five or six of these async
+
+00:58:40.559 --> 00:58:42.400
+operations six of these IO bound
+
+00:58:42.400 --> 00:58:44.720
+operations and for each of those you'll
+
+00:58:44.720 --> 00:58:46.880
+have to pass a call back so after a
+
+00:58:46.880 --> 00:58:48.559
+point it will start looking like this
+
+00:58:48.559 --> 00:58:50.799
+okay there are more and more nested
+
+00:58:50.799 --> 00:58:53.200
+functions inside each of these and that
+
+00:58:53.200 --> 00:58:55.119
+continued for a long time before we came
+
+00:58:55.119 --> 00:58:57.599
+up with this async. So previously we
+
+00:58:57.599 --> 00:58:59.119
+used to have these kinds of functions
+
+00:58:59.119 --> 00:59:01.440
+where we had a lot of these nested
+
+00:59:01.440 --> 00:59:04.240
+callbacks. So to prevent that to make it
+
+00:59:04.240 --> 00:59:06.079
+more readable they came up with this
+
+00:59:06.079 --> 00:59:08.559
+async await based syntax which is just a
+
+00:59:08.559 --> 00:59:11.680
+syntactic sugar and by that I mean the
+
+00:59:11.680 --> 00:59:14.079
+moment you write await whatever comes
+
+00:59:14.079 --> 00:59:16.079
+after that at least in the context of
+
+00:59:16.079 --> 00:59:17.760
+this function I don't mean in the
+
+00:59:17.760 --> 00:59:19.839
+context of the whole program for this
+
+00:59:19.839 --> 00:59:22.319
+function the moment you write await
+
+00:59:22.319 --> 00:59:24.960
+whatever comes after that until the
+
+00:59:24.960 --> 00:59:26.720
+completion of this function until the
+
+00:59:26.720 --> 00:59:28.640
+last line of the function that you can
+
+00:59:28.640 --> 00:59:31.040
+imagine is being passed as a call back
+
+00:59:31.040 --> 00:59:34.480
+to this IO blocking operation. So this
+
+00:59:34.480 --> 00:59:37.040
+is same as writing this but when we
+
+00:59:37.040 --> 00:59:39.680
+write like this we can do multiple IO
+
+00:59:39.680 --> 00:59:41.520
+blocking operation and we won't have any
+
+00:59:41.520 --> 00:59:43.760
+nested call backs. The idea is the same.
+
+00:59:43.760 --> 00:59:45.839
+The moment you write await you hand over
+
+00:59:45.839 --> 00:59:47.839
+your control to the event loop saying
+
+00:59:47.839 --> 00:59:50.319
+that until we get the response back from
+
+00:59:50.319 --> 00:59:52.960
+our database you can do other stuff and
+
+00:59:52.960 --> 00:59:54.720
+the moment you get a response back you
+
+00:59:54.720 --> 00:59:56.799
+can continue from this point. Okay. And
+
+00:59:56.799 --> 00:59:58.720
+your event loop handles all that using a
+
+00:59:58.720 --> 01:00:00.640
+single thread. There are no context
+
+01:00:00.640 --> 01:00:04.640
+switching and no expensive stack memory
+
+01:00:04.640 --> 01:00:06.960
+allocating by your operating system. So
+
+01:00:06.960 --> 01:00:08.720
+everything happens in a very efficient
+
+01:00:08.720 --> 01:00:11.520
+manner and a very lightweight manner.
+
+01:00:11.520 --> 01:00:13.920
+That's why event loop is considered more
+
+01:00:13.920 --> 01:00:17.200
+efficient than the threading model as
+
+01:00:17.200 --> 01:00:19.280
+long as we are talking about IO bound
+
+01:00:19.280 --> 01:00:20.720
+operations. We are not talking about
+
+01:00:20.720 --> 01:00:22.799
+CPUbound operations. For CPUbound
+
+01:00:22.799 --> 01:00:24.400
+operations, threading will always be
+
+01:00:24.400 --> 01:00:26.960
+faster than event loop. Next, let's take
+
+01:00:26.960 --> 01:00:29.359
+a look at another interesting
+
+01:00:29.359 --> 01:00:32.079
+concurrency model which is not exactly
+
+01:00:32.079 --> 01:00:35.440
+threading and not event loop. Also, it
+
+01:00:35.440 --> 01:00:38.640
+uses something else. We can consider it
+
+01:00:38.640 --> 01:00:41.680
+as a virtual thread. And we call it
+
+01:00:41.680 --> 01:00:44.400
+virtual thread and not thread because
+
+01:00:44.400 --> 01:00:47.599
+when we say thread, it is a an operation
+
+01:00:47.599 --> 01:00:50.079
+an entity which is managed natively by
+
+01:00:50.079 --> 01:00:52.160
+your operating system. It is not
+
+01:00:52.160 --> 01:00:54.160
+something that your programming language
+
+01:00:54.160 --> 01:00:56.319
+or your programming runtime handles. The
+
+01:00:56.319 --> 01:00:58.559
+facility is managed by your operating
+
+01:00:58.559 --> 01:01:00.480
+system which we already know is
+
+01:01:00.480 --> 01:01:02.559
+considered heavy because there is a lot
+
+01:01:02.559 --> 01:01:05.440
+of overhead related to memory creating
+
+01:01:05.440 --> 01:01:08.480
+and switching. So, Go uses a different
+
+01:01:08.480 --> 01:01:10.640
+approach which we consider as a virtual
+
+01:01:10.640 --> 01:01:13.680
+thread. But you will not see this term
+
+01:01:13.680 --> 01:01:15.680
+being used when you're working with Go
+
+01:01:15.680 --> 01:01:17.520
+or when you're reading documentation of
+
+01:01:17.520 --> 01:01:19.440
+Go or anywhere. They don't call it
+
+01:01:19.440 --> 01:01:21.520
+virtual thread. they call it a go
+
+01:01:21.520 --> 01:01:24.000
+routine. Okay. So the conceptually they
+
+01:01:24.000 --> 01:01:26.160
+can be considered as a virtual thread
+
+01:01:26.160 --> 01:01:28.880
+but they are called go routines and the
+
+01:01:28.880 --> 01:01:31.920
+moment you start a go program it it runs
+
+01:01:31.920 --> 01:01:34.319
+as a go routine and that go routine the
+
+01:01:34.319 --> 01:01:36.400
+main go routine can also create other go
+
+01:01:36.400 --> 01:01:38.079
+routines while it is running. Okay. So
+
+01:01:38.079 --> 01:01:40.240
+that's how the go programming language
+
+01:01:40.240 --> 01:01:43.119
+works. We'll not go too deep into go in
+
+01:01:43.119 --> 01:01:44.799
+this video. We'll just focus on the
+
+01:01:44.799 --> 01:01:47.680
+concurrency model of how go concurrency
+
+01:01:47.680 --> 01:01:50.559
+works. So one interesting thing with Go
+
+01:01:50.559 --> 01:01:53.359
+is as a backend language when you are
+
+01:01:53.359 --> 01:01:56.880
+using Go the standard library Go creates
+
+01:01:56.880 --> 01:01:58.880
+a new Go routine which is a virtual
+
+01:01:58.880 --> 01:02:02.000
+thread for each request and in the start
+
+01:02:02.000 --> 01:02:03.760
+of this video at least when we were
+
+01:02:03.760 --> 01:02:05.520
+talking about the threading model we
+
+01:02:05.520 --> 01:02:08.000
+discussed that create if you create a
+
+01:02:08.000 --> 01:02:10.079
+separate thread for each of the requests
+
+01:02:10.079 --> 01:02:12.000
+that you're receiving then you might run
+
+01:02:12.000 --> 01:02:14.319
+out of memory because each thread comes
+
+01:02:14.319 --> 01:02:16.960
+with some megabytes of overhead and
+
+01:02:16.960 --> 01:02:19.280
+eventually if to create like let's say
+
+01:02:19.280 --> 01:02:21.280
+10,000 threads or 20,000 threads
+
+01:02:21.280 --> 01:02:22.720
+eventually you'll run out of memory
+
+01:02:22.720 --> 01:02:24.880
+because threads are very expensive but
+
+01:02:24.880 --> 01:02:28.000
+if you take a look at go's code the
+
+01:02:28.000 --> 01:02:30.160
+standard libraries code the source code
+
+01:02:30.160 --> 01:02:32.240
+of the go programming language then
+
+01:02:32.240 --> 01:02:33.920
+there is this function which is the
+
+01:02:33.920 --> 01:02:35.839
+serve function this is the function
+
+01:02:35.839 --> 01:02:38.319
+which basically accepts all the incoming
+
+01:02:38.319 --> 01:02:40.640
+connections listens for new connections
+
+01:02:40.640 --> 01:02:44.160
+and it creates a new goin for each new
+
+01:02:44.160 --> 01:02:46.799
+HTTP request that it receives and it
+
+01:02:46.799 --> 01:02:48.160
+assigns a handle handler a particular
+
+01:02:48.160 --> 01:02:50.240
+handler that you had configured
+
+01:02:50.240 --> 01:02:52.079
+beforehand while writing code and it
+
+01:02:52.079 --> 01:02:54.160
+assigns that handler to deal with that
+
+01:02:54.160 --> 01:02:56.960
+request. So if you go to this line at
+
+01:02:56.960 --> 01:02:59.119
+the end you can see that it is creating
+
+01:02:59.119 --> 01:03:01.200
+a new go routine in go programming
+
+01:03:01.200 --> 01:03:03.200
+language you can use this keyword called
+
+01:03:03.200 --> 01:03:05.680
+go to create a new go routine or create
+
+01:03:05.680 --> 01:03:07.839
+a new virtual thread and whatever
+
+01:03:07.839 --> 01:03:09.920
+function that you pass after writing
+
+01:03:09.920 --> 01:03:12.480
+this keyword that will run as a new
+
+01:03:12.480 --> 01:03:15.119
+virtual thread or as a new go routine.
+
+01:03:15.119 --> 01:03:18.160
+So go programming language by default it
+
+01:03:18.160 --> 01:03:20.319
+creates a new go routine for each
+
+01:03:20.319 --> 01:03:22.400
+request it receives. We are talking in
+
+01:03:22.400 --> 01:03:24.720
+the context of back end now. So imagine
+
+01:03:24.720 --> 01:03:27.039
+this scenario we have two requests
+
+01:03:27.039 --> 01:03:30.720
+request A and B and first we receive
+
+01:03:30.720 --> 01:03:32.880
+request A it created a new go routine
+
+01:03:32.880 --> 01:03:35.359
+our programming language runtime and
+
+01:03:35.359 --> 01:03:38.160
+then we got request B it created another
+
+01:03:38.160 --> 01:03:40.960
+go routine. Okay now we do the same kind
+
+01:03:40.960 --> 01:03:43.440
+of stuff. We parse the request we do
+
+01:03:43.440 --> 01:03:45.680
+validation transformation. We load it
+
+01:03:45.680 --> 01:03:47.760
+into memory by d serializing into a
+
+01:03:47.760 --> 01:03:49.839
+strct and all those stuff. Then we get
+
+01:03:49.839 --> 01:03:52.160
+into the database stuff. Same we do the
+
+01:03:52.160 --> 01:03:55.119
+TCP connection stuff. We convert our SQL
+
+01:03:55.119 --> 01:03:56.960
+query into bytes. We send those bytes
+
+01:03:56.960 --> 01:03:59.520
+and wait for network. Now the moment
+
+01:03:59.520 --> 01:04:01.920
+that happens, we know that this is a IO
+
+01:04:01.920 --> 01:04:04.319
+block operation. Right? Same for go
+
+01:04:04.319 --> 01:04:06.559
+routine 2 also. We do all this stuff and
+
+01:04:06.559 --> 01:04:08.559
+the moment we run the database query,
+
+01:04:08.559 --> 01:04:10.720
+this is an IO block operation. The
+
+01:04:10.720 --> 01:04:13.280
+moment it happens the go runtime
+
+01:04:13.280 --> 01:04:15.280
+scheduleuler we'll talk about what this
+
+01:04:15.280 --> 01:04:17.839
+is we're not talking about OS shoulduler
+
+01:04:17.839 --> 01:04:20.000
+it's not anuler which is provided by our
+
+01:04:20.000 --> 01:04:23.039
+operating system it is go runtime's own
+
+01:04:23.039 --> 01:04:25.280
+scheduleuler it pauses this particular
+
+01:04:25.280 --> 01:04:28.480
+go routine the same way our osuler our
+
+01:04:28.480 --> 01:04:30.480
+operating system scheduleuler pauses a
+
+01:04:30.480 --> 01:04:32.720
+particular thread switches the context
+
+01:04:32.720 --> 01:04:34.720
+goes to the next thread and start
+
+01:04:34.720 --> 01:04:37.440
+executing the go runtime shoulduler does
+
+01:04:37.440 --> 01:04:39.520
+something similar but instead of dealing
+
+01:04:39.520 --> 01:04:41.839
+with actual ual operating system level
+
+01:04:41.839 --> 01:04:43.920
+threads. It deals with go routines which
+
+01:04:43.920 --> 01:04:46.000
+are kind of a virtual thread which only
+
+01:04:46.000 --> 01:04:48.400
+exist in the context of go runtime.
+
+01:04:48.400 --> 01:04:50.880
+Okay. Now same thing happens the moment
+
+01:04:50.880 --> 01:04:53.520
+some kind of IO operation starts and we
+
+01:04:53.520 --> 01:04:56.240
+start waiting for the response the go
+
+01:04:56.240 --> 01:04:58.240
+schedule shoulduler it pauses that
+
+01:04:58.240 --> 01:05:00.559
+function and it moves on to some other
+
+01:05:00.559 --> 01:05:02.559
+go routine right the go routine two
+
+01:05:02.559 --> 01:05:04.880
+maybe or go routin 3 if there are
+
+01:05:04.880 --> 01:05:07.440
+thousand go routines because for each
+
+01:05:07.440 --> 01:05:08.960
+request we are spinning up a new go
+
+01:05:08.960 --> 01:05:11.200
+routine we may be switching into any of
+
+01:05:11.200 --> 01:05:13.119
+those thousand go routines that does not
+
+01:05:13.119 --> 01:05:15.839
+matter okay now let's talk a little bit
+
+01:05:15.839 --> 01:05:18.480
+about the go runtime shoulduler how does
+
+01:05:18.480 --> 01:05:20.400
+it network. If you remember the
+
+01:05:20.400 --> 01:05:21.920
+threading model, which you should
+
+01:05:21.920 --> 01:05:23.839
+because we literally talked about it 10
+
+01:05:23.839 --> 01:05:26.400
+minutes back, it is exactly the same
+
+01:05:26.400 --> 01:05:28.319
+which happened on this layer, the
+
+01:05:28.319 --> 01:05:30.720
+operating system level threads which we
+
+01:05:30.720 --> 01:05:32.960
+only had a limited amount of for good
+
+01:05:32.960 --> 01:05:35.039
+reasons because threads are expensive.
+
+01:05:35.039 --> 01:05:36.480
+They come with a lot of overhead
+
+01:05:36.480 --> 01:05:38.559
+overhead like creating overhead,
+
+01:05:38.559 --> 01:05:41.039
+switching overhead and the memory
+
+01:05:41.039 --> 01:05:43.039
+overhead of maintaining all the stacks.
+
+01:05:43.039 --> 01:05:45.599
+So we already know this model of
+
+01:05:45.599 --> 01:05:48.799
+execution creating and using different
+
+01:05:48.799 --> 01:05:51.039
+operating system level threads to do
+
+01:05:51.039 --> 01:05:53.599
+multiple things and it usually relates
+
+01:05:53.599 --> 01:05:55.839
+to how many CPU cores that you have
+
+01:05:55.839 --> 01:05:58.559
+because in one CPU core only one thread
+
+01:05:58.559 --> 01:06:00.720
+can execute at a time. Okay, it is not
+
+01:06:00.720 --> 01:06:03.440
+necessary that the number of threads are
+
+01:06:03.440 --> 01:06:05.520
+directly related to the number of CPU
+
+01:06:05.520 --> 01:06:08.000
+cores that you have. So even if you have
+
+01:06:08.000 --> 01:06:09.920
+one CPU core, you can have four threads
+
+01:06:09.920 --> 01:06:12.319
+but at a time only one thread will be
+
+01:06:12.319 --> 01:06:14.400
+executing in your CPU. We already know
+
+01:06:14.400 --> 01:06:17.359
+this layer of execution how threads
+
+01:06:17.359 --> 01:06:19.440
+work, how the context switch happens,
+
+01:06:19.440 --> 01:06:21.839
+how threads are created, a new stack is
+
+01:06:21.839 --> 01:06:24.079
+allocated, the instruction pointer is
+
+01:06:24.079 --> 01:06:26.559
+created and the data structures are
+
+01:06:26.559 --> 01:06:28.319
+created to maintain the state of the
+
+01:06:28.319 --> 01:06:30.240
+thread and all these things. Right? This
+
+01:06:30.240 --> 01:06:32.799
+layer now comes another layer, the go
+
+01:06:32.799 --> 01:06:35.280
+routines layer or the go runtime
+
+01:06:35.280 --> 01:06:38.079
+scheduleuler. Now this is not related to
+
+01:06:38.079 --> 01:06:40.160
+our operating system. This is something
+
+01:06:40.160 --> 01:06:42.000
+which comes with the Go programming
+
+01:06:42.000 --> 01:06:44.240
+language. This is embedded. Now this is
+
+01:06:44.240 --> 01:06:47.280
+where the magic happens and this is why
+
+01:06:47.280 --> 01:06:50.240
+Go is such an efficient language when it
+
+01:06:50.240 --> 01:06:53.039
+comes to both CPU and IO. Even though it
+
+01:06:53.039 --> 01:06:54.960
+is not using an event loop based
+
+01:06:54.960 --> 01:06:56.880
+architecture but because of this Go
+
+01:06:56.880 --> 01:06:59.039
+runtime scheduleuler based architecture,
+
+01:06:59.039 --> 01:07:02.000
+it manages IO operations so efficiently.
+
+01:07:02.000 --> 01:07:03.760
+So this is how it works. For each
+
+01:07:03.760 --> 01:07:06.240
+operating system thread there is a flag
+
+01:07:06.240 --> 01:07:08.720
+that you can set while starting a go
+
+01:07:08.720 --> 01:07:12.480
+program which is go max which means how
+
+01:07:12.480 --> 01:07:14.240
+many threads that you want to create by
+
+01:07:14.240 --> 01:07:16.640
+default how many CPU cores you have that
+
+01:07:16.640 --> 01:07:18.559
+many threads are created right so let's
+
+01:07:18.559 --> 01:07:21.359
+imagine you have four CPU cores and four
+
+01:07:21.359 --> 01:07:23.760
+operating system threads are created now
+
+01:07:23.760 --> 01:07:26.000
+you're capped at four threads for your
+
+01:07:26.000 --> 01:07:28.240
+go program that's the first fact and
+
+01:07:28.240 --> 01:07:31.119
+these are those four threads m1 m2 m3
+
+01:07:31.119 --> 01:07:34.000
+and m4 now for each time you create a
+
+01:07:34.000 --> 01:07:36.720
+new go routine the go runtime shoulduler
+
+01:07:36.720 --> 01:07:39.119
+it assigns that particular go routine or
+
+01:07:39.119 --> 01:07:41.520
+it pushes that particular go routine
+
+01:07:41.520 --> 01:07:44.160
+into one of these cues. So each
+
+01:07:44.160 --> 01:07:46.319
+operating system thread you can imagine
+
+01:07:46.319 --> 01:07:49.039
+it as a queue and depending on some
+
+01:07:49.039 --> 01:07:52.400
+algorithm your go runtimeul it pushes go
+
+01:07:52.400 --> 01:07:54.559
+routines into these cues. So one
+
+01:07:54.559 --> 01:07:56.960
+operating system thread will be dealing
+
+01:07:56.960 --> 01:07:59.520
+with multiple go routines at once. So
+
+01:07:59.520 --> 01:08:01.440
+instead of dealing or instead of
+
+01:08:01.440 --> 01:08:03.599
+creating, pausing, switching all these
+
+01:08:03.599 --> 01:08:05.280
+things on operating system level
+
+01:08:05.280 --> 01:08:07.520
+threads, now you're dealing with go
+
+01:08:07.520 --> 01:08:09.119
+routines. You're still doing the
+
+01:08:09.119 --> 01:08:10.720
+resuming operation, the switching
+
+01:08:10.720 --> 01:08:12.559
+operation and the memory thing, all
+
+01:08:12.559 --> 01:08:14.960
+those things. But now it's much more
+
+01:08:14.960 --> 01:08:17.120
+lightweight because the go runtime is
+
+01:08:17.120 --> 01:08:19.359
+handling it. And when you actually
+
+01:08:19.359 --> 01:08:21.920
+switch from one go to other, it is
+
+01:08:21.920 --> 01:08:24.319
+usually just a pointer switch, which
+
+01:08:24.319 --> 01:08:26.080
+means you just take the pointer and you
+
+01:08:26.080 --> 01:08:28.080
+point it to something else. Okay? And
+
+01:08:28.080 --> 01:08:31.199
+that thing is pretty lightweight. So for
+
+01:08:31.199 --> 01:08:33.440
+that reason at a time we can spin up
+
+01:08:33.440 --> 01:08:35.199
+like thousands and millions of go
+
+01:08:35.199 --> 01:08:37.440
+routines depending of course you'll run
+
+01:08:37.440 --> 01:08:40.000
+out of memory at some point but compared
+
+01:08:40.000 --> 01:08:42.480
+to the number of threads that you can
+
+01:08:42.480 --> 01:08:44.319
+create the operating system level
+
+01:08:44.319 --> 01:08:47.199
+threads you can create 100 times more go
+
+01:08:47.199 --> 01:08:49.440
+routines because the mapping happens
+
+01:08:49.440 --> 01:08:52.000
+like this. So going back to our earlier
+
+01:08:52.000 --> 01:08:53.920
+example, let's say there are two
+
+01:08:53.920 --> 01:08:56.400
+requests, two HTTP requests and since we
+
+01:08:56.400 --> 01:08:58.560
+create a new go routine and this is the
+
+01:08:58.560 --> 01:09:01.440
+reason the go HTTP package creates a new
+
+01:09:01.440 --> 01:09:03.600
+go routine for each request because go
+
+01:09:03.600 --> 01:09:06.159
+routines are so lightweight that we do
+
+01:09:06.159 --> 01:09:08.560
+not care. We can afford to create a new
+
+01:09:08.560 --> 01:09:11.520
+go routine for each request. So if G1 is
+
+01:09:11.520 --> 01:09:13.440
+blocked for some kind of IO operation,
+
+01:09:13.440 --> 01:09:15.440
+for any kind of database operation, the
+
+01:09:15.440 --> 01:09:18.400
+M1 thread, the M1 OS level thread, now
+
+01:09:18.400 --> 01:09:20.719
+the execution of course happens on the
+
+01:09:20.719 --> 01:09:23.520
+OS level thread, which means at a single
+
+01:09:23.520 --> 01:09:26.319
+point of time, the OS level thread M1
+
+01:09:26.319 --> 01:09:28.159
+takes one of these go routines and it
+
+01:09:28.159 --> 01:09:30.799
+runs it. The moment G1 blocks, go routin
+
+01:09:30.799 --> 01:09:33.279
+one blocks, it pauses G1, which means
+
+01:09:33.279 --> 01:09:36.640
+the go runtime pauses G1 and M1 starts
+
+01:09:36.640 --> 01:09:38.799
+running G2 now. Okay. And if we take a
+
+01:09:38.799 --> 01:09:41.359
+look at the code of how a particular go
+
+01:09:41.359 --> 01:09:42.799
+handler would look like. This is what it
+
+01:09:42.799 --> 01:09:45.120
+looks like. We have a function here and
+
+01:09:45.120 --> 01:09:47.120
+it takes the request returns a response
+
+01:09:47.120 --> 01:09:48.799
+and this is the database query. We are
+
+01:09:48.799 --> 01:09:50.799
+running this function DB.query. This is
+
+01:09:50.799 --> 01:09:52.560
+our query. Select star from users where
+
+01:09:52.560 --> 01:09:53.920
+ID equal to this. We are passing the
+
+01:09:53.920 --> 01:09:55.920
+user ID in the second parameter. And the
+
+01:09:55.920 --> 01:09:58.080
+moment we do this this particular go
+
+01:09:58.080 --> 01:10:00.000
+routine whatever go routine that was
+
+01:10:00.000 --> 01:10:02.800
+executing this function it pauses and
+
+01:10:02.800 --> 01:10:04.640
+the go scheduleuler picks up another go
+
+01:10:04.640 --> 01:10:06.640
+routine. Maybe it's another request or
+
+01:10:06.640 --> 01:10:08.080
+maybe it's a logging operation or
+
+01:10:08.080 --> 01:10:10.400
+whatever and it starts executing that
+
+01:10:10.400 --> 01:10:13.600
+and when this response comes back this
+
+01:10:13.600 --> 01:10:15.679
+particular go routin which was paused
+
+01:10:15.679 --> 01:10:18.000
+because of this IO operation now it
+
+01:10:18.000 --> 01:10:20.080
+starts executing again and it sends a
+
+01:10:20.080 --> 01:10:22.560
+response back to the client. Now, okay.
+
+01:10:22.560 --> 01:10:24.480
+So, the distinction, the primary
+
+01:10:24.480 --> 01:10:26.960
+distinction here is the virtual thread
+
+01:10:26.960 --> 01:10:29.120
+method is kind of the same as the
+
+01:10:29.120 --> 01:10:32.320
+threading model, but we are dealing with
+
+01:10:32.320 --> 01:10:34.640
+another layer of abstraction. Instead of
+
+01:10:34.640 --> 01:10:36.960
+operating system leveler, we are using
+
+01:10:36.960 --> 01:10:38.719
+the go scheduleuler. Instead of
+
+01:10:38.719 --> 01:10:40.640
+operating system threads, we are using
+
+01:10:40.640 --> 01:10:42.800
+the virtual threads also called as go
+
+01:10:42.800 --> 01:10:44.719
+routines. And that is the reason it is
+
+01:10:44.719 --> 01:10:46.320
+so lightweight. Another thing that
+
+01:10:46.320 --> 01:10:48.480
+causes a lot of confusion at least in
+
+01:10:48.480 --> 01:10:50.320
+the event loop model is how does the
+
+01:10:50.320 --> 01:10:52.400
+async await keyword works because in
+
+01:10:52.400 --> 01:10:53.360
+different different programming
+
+01:10:53.360 --> 01:10:55.600
+languages like Python, JavaScript, Rust
+
+01:10:55.600 --> 01:10:57.679
+and all that. So let me talk a little
+
+01:10:57.679 --> 01:10:59.920
+bit about that. Consider this particular
+
+01:10:59.920 --> 01:11:01.679
+function. We have a function here which
+
+01:11:01.679 --> 01:11:04.800
+is fetch user data and the parameter is
+
+01:11:04.800 --> 01:11:07.360
+a user ID. We take that user ID. We run
+
+01:11:07.360 --> 01:11:09.040
+the first query, the database query
+
+01:11:09.040 --> 01:11:11.679
+which is to get the user DB.get user. We
+
+01:11:11.679 --> 01:11:13.920
+pass the user ID and we await that which
+
+01:11:13.920 --> 01:11:16.080
+means this is a blocking operation and
+
+01:11:16.080 --> 01:11:18.719
+by writing await in front of this
+
+01:11:18.719 --> 01:11:20.400
+function we are saying that we are
+
+01:11:20.400 --> 01:11:22.719
+giving up the processing to our event
+
+01:11:22.719 --> 01:11:25.600
+loop until this is completed and all
+
+01:11:25.600 --> 01:11:27.440
+this should be put into a call back
+
+01:11:27.440 --> 01:11:30.159
+function which will only run after we
+
+01:11:30.159 --> 01:11:31.760
+get the response back from this
+
+01:11:31.760 --> 01:11:33.760
+function. Okay. Now the moment we get
+
+01:11:33.760 --> 01:11:35.440
+the response back from this function
+
+01:11:35.440 --> 01:11:37.600
+this call back all the code after this
+
+01:11:37.600 --> 01:11:40.080
+line this starts executing again we have
+
+01:11:40.080 --> 01:11:43.199
+a database call here. So we hand over
+
+01:11:43.199 --> 01:11:45.600
+our control back to the event loop and
+
+01:11:45.600 --> 01:11:47.199
+we start waiting for the response of
+
+01:11:47.199 --> 01:11:49.199
+this and this will be put into a call
+
+01:11:49.199 --> 01:11:51.280
+back which will only get executed after
+
+01:11:51.280 --> 01:11:52.880
+we get the response back from this
+
+01:11:52.880 --> 01:11:54.560
+function and after we get the response
+
+01:11:54.560 --> 01:11:56.480
+back from this function we take the
+
+01:11:56.480 --> 01:11:58.719
+result and return it back. So this is
+
+01:11:58.719 --> 01:12:00.960
+what it means from all the discussions
+
+01:12:00.960 --> 01:12:03.120
+that we have done so far. To make it a
+
+01:12:03.120 --> 01:12:05.199
+little more technical how our
+
+01:12:05.199 --> 01:12:07.440
+programming language deals with it, you
+
+01:12:07.440 --> 01:12:10.640
+can imagine it as a state machine. So
+
+01:12:10.640 --> 01:12:12.880
+the same function we can convert it into
+
+01:12:12.880 --> 01:12:15.120
+this function. Now the signature is the
+
+01:12:15.120 --> 01:12:16.800
+same. We have a function the name is
+
+01:12:16.800 --> 01:12:18.719
+fetch user data and the parameter is a
+
+01:12:18.719 --> 01:12:21.440
+user ID. So we can imagine an async
+
+01:12:21.440 --> 01:12:23.920
+function as a state machine which
+
+01:12:23.920 --> 01:12:26.159
+interacts with the event loop. Let's say
+
+01:12:26.159 --> 01:12:28.560
+for user ID while running this function
+
+01:12:28.560 --> 01:12:31.679
+we passed user ID as 1 2 3 and we start
+
+01:12:31.679 --> 01:12:33.840
+executing. In the first step our state
+
+01:12:33.840 --> 01:12:36.400
+is zero. We are initializing a variable
+
+01:12:36.400 --> 01:12:38.960
+called state and while starting out it
+
+01:12:38.960 --> 01:12:40.640
+is zero. And we also have two more
+
+01:12:40.640 --> 01:12:43.600
+variables to store the users and also to
+
+01:12:43.600 --> 01:12:46.080
+store orders. Then we define another
+
+01:12:46.080 --> 01:12:48.239
+function inside this function and which
+
+01:12:48.239 --> 01:12:50.080
+we will keep returning again and again.
+
+01:12:50.080 --> 01:12:52.000
+And since in JavaScript functions are a
+
+01:12:52.000 --> 01:12:54.400
+first class citizens you can return
+
+01:12:54.400 --> 01:12:56.480
+functions from other functions. So we
+
+01:12:56.480 --> 01:12:58.400
+define this function which is called
+
+01:12:58.400 --> 01:13:01.040
+step and we return that after defining.
+
+01:13:01.040 --> 01:13:03.440
+Now when this function runs what happens
+
+01:13:03.440 --> 01:13:05.280
+we have a switch statement here and
+
+01:13:05.280 --> 01:13:08.000
+depending on which state we are in we
+
+01:13:08.000 --> 01:13:10.320
+run that particular state. Okay. So by
+
+01:13:10.320 --> 01:13:13.280
+default in the first execution run the
+
+01:13:13.280 --> 01:13:15.840
+value is zero. So in case zero the
+
+01:13:15.840 --> 01:13:18.880
+moment we enter the execution we make it
+
+01:13:18.880 --> 01:13:21.520
+as state one. Okay we increment the
+
+01:13:21.520 --> 01:13:23.760
+value of state to one. And this is where
+
+01:13:23.760 --> 01:13:26.640
+the IO blocking operation comes. We call
+
+01:13:26.640 --> 01:13:29.280
+this database function and we pass it
+
+01:13:29.280 --> 01:13:31.679
+the parameter. And in the then statement
+
+01:13:31.679 --> 01:13:33.280
+which is the call back part. We are
+
+01:13:33.280 --> 01:13:35.600
+assigning whatever results come back
+
+01:13:35.600 --> 01:13:37.520
+from the database query and we are
+
+01:13:37.520 --> 01:13:39.840
+assigning it to user since we are trying
+
+01:13:39.840 --> 01:13:41.679
+to fetch the user in the first place.
+
+01:13:41.679 --> 01:13:43.600
+And we go to the next step. And since
+
+01:13:43.600 --> 01:13:45.520
+this is a state machine kind of setup
+
+01:13:45.520 --> 01:13:47.280
+and the caller when it runs this
+
+01:13:47.280 --> 01:13:50.159
+function so during this state transition
+
+01:13:50.159 --> 01:13:52.480
+so in the first await the moment we
+
+01:13:52.480 --> 01:13:54.480
+write the first await keyword we are
+
+01:13:54.480 --> 01:13:56.880
+running this part the first state which
+
+01:13:56.880 --> 01:14:00.000
+is the state equals to zero and after
+
+01:14:00.000 --> 01:14:02.159
+this completes we hand over the
+
+01:14:02.159 --> 01:14:04.960
+transition part when this part completes
+
+01:14:04.960 --> 01:14:07.360
+and before this part starts the state
+
+01:14:07.360 --> 01:14:09.760
+machine execution one starts during this
+
+01:14:09.760 --> 01:14:11.920
+time our event loop is free is not
+
+01:14:11.920 --> 01:14:13.520
+executing this function function. Of
+
+01:14:13.520 --> 01:14:15.199
+course, it is executing other racing
+
+01:14:15.199 --> 01:14:17.040
+functions or other racing functions, but
+
+01:14:17.040 --> 01:14:19.040
+it is not executing this function. And
+
+01:14:19.040 --> 01:14:21.199
+after we get the result of database,
+
+01:14:21.199 --> 01:14:22.960
+after we get the user back, we
+
+01:14:22.960 --> 01:14:25.280
+transition into into state machine
+
+01:14:25.280 --> 01:14:28.159
+execution one. Then again, we do it the
+
+01:14:28.159 --> 01:14:30.480
+value two, we call this async function
+
+01:14:30.480 --> 01:14:33.280
+in the call back. We assign the result
+
+01:14:33.280 --> 01:14:36.080
+to orders variable and when we
+
+01:14:36.080 --> 01:14:38.719
+transition into the next state and after
+
+01:14:38.719 --> 01:14:40.719
+the event loop pauses and then the
+
+01:14:40.719 --> 01:14:43.840
+result of this returns and we go to the
+
+01:14:43.840 --> 01:14:46.719
+execution two and finally we return user
+
+01:14:46.719 --> 01:14:49.040
+and orders. So you can imagine this is
+
+01:14:49.040 --> 01:14:51.840
+kind of how your programming language
+
+01:14:51.840 --> 01:14:54.800
+runtime executing async functions as a
+
+01:14:54.800 --> 01:14:58.159
+state machine. It goes from one state to
+
+01:14:58.159 --> 01:15:00.560
+another every time we use an await
+
+01:15:00.560 --> 01:15:02.320
+keyword. If you understand the state
+
+01:15:02.320 --> 01:15:04.480
+machine kind of setup, a couple of
+
+01:15:04.480 --> 01:15:07.440
+things that become clear is one why can
+
+01:15:07.440 --> 01:15:10.800
+we only use await inside async
+
+01:15:10.800 --> 01:15:13.040
+functions. Why? Because this function
+
+01:15:13.040 --> 01:15:15.360
+the moment you write async in front of
+
+01:15:15.360 --> 01:15:17.520
+that function that has to be transformed
+
+01:15:17.520 --> 01:15:20.159
+into a state machine. That's why if a
+
+01:15:20.159 --> 01:15:22.400
+function is not marked as async you
+
+01:15:22.400 --> 01:15:24.239
+cannot use the await keyword. Both of
+
+01:15:24.239 --> 01:15:26.560
+them work together as a state machine.
+
+01:15:26.560 --> 01:15:29.440
+Second, why blocking the event loop is
+
+01:15:29.440 --> 01:15:32.480
+so bad? Because if you block the event
+
+01:15:32.480 --> 01:15:34.159
+loop, which means that state machine
+
+01:15:34.159 --> 01:15:36.320
+will never get to go to the next state,
+
+01:15:36.320 --> 01:15:38.400
+it cannot go from state zero to state
+
+01:15:38.400 --> 01:15:40.960
+one, from state one to state two. So
+
+01:15:40.960 --> 01:15:43.440
+it's important that we never block the
+
+01:15:43.440 --> 01:15:45.600
+event loop. Right? Of course, you don't
+
+01:15:45.600 --> 01:15:47.600
+have to internalize all these things.
+
+01:15:47.600 --> 01:15:49.199
+You don't have to understand deeply all
+
+01:15:49.199 --> 01:15:50.719
+these things. How your programming
+
+01:15:50.719 --> 01:15:52.560
+language runtime converts async
+
+01:15:52.560 --> 01:15:54.719
+functions into state machines. How all
+
+01:15:54.719 --> 01:15:56.480
+these concurrency primitives works
+
+01:15:56.480 --> 01:15:59.360
+behind the scenes. But it it it helps if
+
+01:15:59.360 --> 01:16:01.760
+you do understand it. And like any
+
+01:16:01.760 --> 01:16:04.960
+system concurrency also comes with its
+
+01:16:04.960 --> 01:16:07.760
+own set of problems. And most of the
+
+01:16:07.760 --> 01:16:09.360
+time all the different kinds of
+
+01:16:09.360 --> 01:16:10.880
+problems, different categories of
+
+01:16:10.880 --> 01:16:13.040
+problems that are caused due to
+
+01:16:13.040 --> 01:16:15.120
+concurrency is because of this single
+
+01:16:15.120 --> 01:16:18.800
+reason which is shared state or shared
+
+01:16:18.800 --> 01:16:20.880
+memory. To understand a few of these
+
+01:16:20.880 --> 01:16:22.960
+problems, let's take this very simple
+
+01:16:22.960 --> 01:16:25.760
+example which is a counter example. And
+
+01:16:25.760 --> 01:16:27.920
+what we are trying to do, we have two
+
+01:16:27.920 --> 01:16:30.400
+different threads and they are trying to
+
+01:16:30.400 --> 01:16:33.679
+update a variable which is this counter
+
+01:16:33.679 --> 01:16:35.520
+variable which starts with the value of
+
+01:16:35.520 --> 01:16:38.000
+zero and they try to update this
+
+01:16:38.000 --> 01:16:39.679
+variable at the same time or
+
+01:16:39.679 --> 01:16:42.000
+simultaneously in a concurrent way. Now
+
+01:16:42.000 --> 01:16:44.800
+to take a variable and increment its
+
+01:16:44.800 --> 01:16:48.000
+value with one a thread has to perform
+
+01:16:48.000 --> 01:16:50.080
+three different operations. First, it
+
+01:16:50.080 --> 01:16:52.560
+has to read the current value of the
+
+01:16:52.560 --> 01:16:55.040
+counter into a register into a CPU
+
+01:16:55.040 --> 01:16:57.040
+register. Before it can perform any kind
+
+01:16:57.040 --> 01:16:58.800
+of operation, it has to read the current
+
+01:16:58.800 --> 01:17:02.159
+value. Then once it has read the value
+
+01:17:02.159 --> 01:17:04.080
+of the counter into the register, it
+
+01:17:04.080 --> 01:17:07.199
+needs to add one. Now the value of that
+
+01:17:07.199 --> 01:17:09.920
+register becomes one. Once that is done,
+
+01:17:09.920 --> 01:17:12.239
+finally it can take the value of this
+
+01:17:12.239 --> 01:17:14.640
+register which is one and write it back
+
+01:17:14.640 --> 01:17:16.239
+to the counter variable which is this
+
+01:17:16.239 --> 01:17:20.000
+one. So to increment the value with one,
+
+01:17:20.000 --> 01:17:21.600
+it has to perform three different
+
+01:17:21.600 --> 01:17:24.159
+operations. Now imagine this kind of
+
+01:17:24.159 --> 01:17:27.120
+scenario where two different threads are
+
+01:17:27.120 --> 01:17:29.199
+trying to increment the value at the
+
+01:17:29.199 --> 01:17:31.280
+same time. And this is a timeline. So
+
+01:17:31.280 --> 01:17:35.120
+you can imagine it as millisecond 1, 2,
+
+01:17:35.120 --> 01:17:37.440
+3 or second 1, second 2, second or any
+
+01:17:37.440 --> 01:17:39.679
+kind of time unit as you want. So at
+
+01:17:39.679 --> 01:17:42.719
+millisecond 1, f a started first as a
+
+01:17:42.719 --> 01:17:45.280
+step one read the value of this counter
+
+01:17:45.280 --> 01:17:47.280
+variable into the memory which is the
+
+01:17:47.280 --> 01:17:49.600
+value of zero. And at the same time at
+
+01:17:49.600 --> 01:17:52.719
+millisecond 2 before thread A could even
+
+01:17:52.719 --> 01:17:55.760
+increment its value in its register
+
+01:17:55.760 --> 01:17:58.000
+thread B read the value of the counter
+
+01:17:58.000 --> 01:18:00.000
+variable into the memory which is the
+
+01:18:00.000 --> 01:18:02.719
+value of zero. And at millisecond 3
+
+01:18:02.719 --> 01:18:05.520
+thread A incremented its own resistors
+
+01:18:05.520 --> 01:18:08.480
+value one. And at millisecond 4, thread
+
+01:18:08.480 --> 01:18:10.640
+B did the same thing. It increased the
+
+01:18:10.640 --> 01:18:13.120
+it added one to the register value. Then
+
+01:18:13.120 --> 01:18:16.480
+finally at millisecond 5, thread A wrote
+
+01:18:16.480 --> 01:18:18.800
+the value of one into the counter
+
+01:18:18.800 --> 01:18:21.199
+variable. So now the value of counter
+
+01:18:21.199 --> 01:18:24.480
+variable is 1 at millisecond 5. Now at
+
+01:18:24.480 --> 01:18:27.840
+last at millisecond 6 the last operation
+
+01:18:27.840 --> 01:18:30.719
+that happens is thread B after it has
+
+01:18:30.719 --> 01:18:33.679
+increased the value of its own register
+
+01:18:33.679 --> 01:18:36.080
+it takes that value which is value one
+
+01:18:36.080 --> 01:18:38.320
+and it writes it back to the counter
+
+01:18:38.320 --> 01:18:41.360
+variable. So ideally since both of these
+
+01:18:41.360 --> 01:18:43.760
+threads are working on this single
+
+01:18:43.760 --> 01:18:45.760
+variable and they are trying to
+
+01:18:45.760 --> 01:18:48.480
+increment its value. Ideally after
+
+01:18:48.480 --> 01:18:50.560
+running all these operations we should
+
+01:18:50.560 --> 01:18:52.640
+expect the value of two for the counter
+
+01:18:52.640 --> 01:18:55.920
+variable. But because these two threads
+
+01:18:55.920 --> 01:18:58.719
+are interacting or trying to increment
+
+01:18:58.719 --> 01:19:01.760
+the value of a single shared variable
+
+01:19:01.760 --> 01:19:04.480
+and their operations are intertwined in
+
+01:19:04.480 --> 01:19:06.480
+different different milliseconds. we get
+
+01:19:06.480 --> 01:19:09.199
+the final value of one. And this problem
+
+01:19:09.199 --> 01:19:11.760
+is called a lost update problem which
+
+01:19:11.760 --> 01:19:14.320
+happens when two different threads try
+
+01:19:14.320 --> 01:19:17.760
+to operate or try to work on a single
+
+01:19:17.760 --> 01:19:20.000
+shared variable. And because of this the
+
+01:19:20.000 --> 01:19:22.480
+increment of one of the thread was
+
+01:19:22.480 --> 01:19:24.640
+completely lost. This is what we call as
+
+01:19:24.640 --> 01:19:26.960
+a race condition. And at this point you
+
+01:19:26.960 --> 01:19:29.760
+might say that if I use a programming
+
+01:19:29.760 --> 01:19:32.960
+language like JavaScript which has a
+
+01:19:32.960 --> 01:19:36.080
+single thread and I use async aait so I
+
+01:19:36.080 --> 01:19:38.239
+should not worry about the problem of
+
+01:19:38.239 --> 01:19:40.000
+race condition or any other problem
+
+01:19:40.000 --> 01:19:42.239
+which happens due to concurrency. Right.
+
+01:19:42.239 --> 01:19:46.159
+Unfortunately in async await based setup
+
+01:19:46.159 --> 01:19:48.239
+for example this code where what we are
+
+01:19:48.239 --> 01:19:50.159
+doing we have a variable which is the
+
+01:19:50.159 --> 01:19:52.640
+variable of balance and with the initial
+
+01:19:52.640 --> 01:19:54.800
+value of 100 and we have a function
+
+01:19:54.800 --> 01:19:56.960
+which called withdraw which takes the
+
+01:19:56.960 --> 01:19:59.520
+parameter of amount. First here what we
+
+01:19:59.520 --> 01:20:02.960
+check we check if the value of balance
+
+01:20:02.960 --> 01:20:05.840
+is greater than or equal to amount is
+
+01:20:05.840 --> 01:20:08.159
+the parameter that we are passed and
+
+01:20:08.159 --> 01:20:10.800
+balance is the global variable. If yes,
+
+01:20:10.800 --> 01:20:12.400
+then we call this function which is
+
+01:20:12.400 --> 01:20:14.480
+process withdrawal which maybe executes
+
+01:20:14.480 --> 01:20:16.000
+a database query. That's why we have to
+
+01:20:16.000 --> 01:20:18.000
+write await. This is an async function.
+
+01:20:18.000 --> 01:20:20.320
+And finally, after this is done, we take
+
+01:20:20.320 --> 01:20:23.679
+the global variable and we subtract the
+
+01:20:23.679 --> 01:20:26.239
+value amount from our balance because we
+
+01:20:26.239 --> 01:20:28.800
+withdrew that amount from our global
+
+01:20:28.800 --> 01:20:31.040
+balance. Okay, this is how it works. So
+
+01:20:31.040 --> 01:20:33.840
+imagine we called the withdraw function
+
+01:20:33.840 --> 01:20:36.320
+twice in some location in our program.
+
+01:20:36.320 --> 01:20:38.480
+And when we do that, we can imagine a
+
+01:20:38.480 --> 01:20:40.880
+situation like this. So we have our
+
+01:20:40.880 --> 01:20:42.719
+balance variable. So we are just trying
+
+01:20:42.719 --> 01:20:45.280
+to visualize whatever function that we
+
+01:20:45.280 --> 01:20:47.280
+just saw in our JavaScript using async
+
+01:20:47.280 --> 01:20:50.480
+of it. Okay. So this is the execution of
+
+01:20:50.480 --> 01:20:52.800
+the first withdraw function call and
+
+01:20:52.800 --> 01:20:54.239
+this is the execution of the second
+
+01:20:54.239 --> 01:20:56.320
+withdraw function call. We pass the
+
+01:20:56.320 --> 01:20:58.719
+amount 100 in both of these and now we
+
+01:20:58.719 --> 01:21:00.800
+can track how they execute. So in both
+
+01:21:00.800 --> 01:21:02.640
+of these instances let's say this
+
+01:21:02.640 --> 01:21:04.800
+started executing first since this is a
+
+01:21:04.800 --> 01:21:07.199
+concurrent setup this started executing
+
+01:21:07.199 --> 01:21:09.520
+first and the first thing that we do is
+
+01:21:09.520 --> 01:21:11.760
+we compare and what do we compare? We
+
+01:21:11.760 --> 01:21:14.320
+compare the amount with the balance to
+
+01:21:14.320 --> 01:21:17.199
+check if we have the balance to perform
+
+01:21:17.199 --> 01:21:19.280
+the withdraw then we allow it. So we
+
+01:21:19.280 --> 01:21:22.080
+checked if 100 is either greater or
+
+01:21:22.080 --> 01:21:24.000
+equal to 100 which is true because 100
+
+01:21:24.000 --> 01:21:26.080
+equals to 100 and we come inside and
+
+01:21:26.080 --> 01:21:28.080
+here we have to perform an async
+
+01:21:28.080 --> 01:21:31.040
+function and because of that we started
+
+01:21:31.040 --> 01:21:33.360
+executing this async function and the
+
+01:21:33.360 --> 01:21:35.360
+and the moment we do that we have to
+
+01:21:35.360 --> 01:21:37.440
+take the control and give it back to our
+
+01:21:37.440 --> 01:21:39.120
+event loop because that's how event loop
+
+01:21:39.120 --> 01:21:41.600
+based architecture works. Okay. And here
+
+01:21:41.600 --> 01:21:44.080
+at this point we give up control and the
+
+01:21:44.080 --> 01:21:46.000
+moment we give up control the second
+
+01:21:46.000 --> 01:21:47.760
+function started executing. We can
+
+01:21:47.760 --> 01:21:50.560
+imagine and here we again compared the
+
+01:21:50.560 --> 01:21:54.080
+value which is if 100 is greater than or
+
+01:21:54.080 --> 01:21:56.320
+equals to 100. So true and we came
+
+01:21:56.320 --> 01:21:58.719
+inside again we started with this async
+
+01:21:58.719 --> 01:22:00.639
+function and gave the control back and
+
+01:22:00.639 --> 01:22:03.040
+the moment we gave the control back we
+
+01:22:03.040 --> 01:22:04.960
+came back to this function because this
+
+01:22:04.960 --> 01:22:07.040
+is how concurrent setups work. Every
+
+01:22:07.040 --> 01:22:09.920
+time you call await, you give up control
+
+01:22:09.920 --> 01:22:13.280
+of your CPU so that your program can go
+
+01:22:13.280 --> 01:22:15.679
+and execute something else while you are
+
+01:22:15.679 --> 01:22:17.920
+waiting for your casing function to
+
+01:22:17.920 --> 01:22:20.080
+finish or your database call to finish.
+
+01:22:20.080 --> 01:22:22.080
+So when we come here, this was
+
+01:22:22.080 --> 01:22:24.639
+successful and we update the value of
+
+01:22:24.639 --> 01:22:27.040
+balance 100 minus 100 and the balance is
+
+01:22:27.040 --> 01:22:29.040
+now zero. After we are done with this,
+
+01:22:29.040 --> 01:22:31.040
+we come back to this. By this time, the
+
+01:22:31.040 --> 01:22:33.840
+database has responded back. Now at this
+
+01:22:33.840 --> 01:22:36.960
+line by the time we start executing this
+
+01:22:36.960 --> 01:22:40.000
+the value of balance is already zero and
+
+01:22:40.000 --> 01:22:42.480
+since this check that we made if we had
+
+01:22:42.480 --> 01:22:44.960
+done this check after the value of
+
+01:22:44.960 --> 01:22:47.440
+balance became zero this would not have
+
+01:22:47.440 --> 01:22:50.000
+been true we would not have entered into
+
+01:22:50.000 --> 01:22:52.320
+this function and since this check
+
+01:22:52.320 --> 01:22:54.880
+happened in between this execution now
+
+01:22:54.880 --> 01:22:57.040
+we are in this situation what happens by
+
+01:22:57.040 --> 01:22:59.120
+the time we start executing this line
+
+01:22:59.120 --> 01:23:01.679
+which is the balance deduction line here
+
+01:23:01.679 --> 01:23:03.360
+the value of balance balance is already
+
+01:23:03.360 --> 01:23:06.320
+zero because we ran this and now the
+
+01:23:06.320 --> 01:23:08.400
+value of balance is 0. So now what
+
+01:23:08.400 --> 01:23:10.960
+happens instead of 100 - 100 it becomes
+
+01:23:10.960 --> 01:23:13.679
+0 - 100. So the value of balance is now
+
+01:23:13.679 --> 01:23:16.560
+minus 100 which is an inappropriate
+
+01:23:16.560 --> 01:23:19.760
+value which is not a valid value for
+
+01:23:19.760 --> 01:23:22.880
+this function. So even if you use a
+
+01:23:22.880 --> 01:23:25.600
+single threaded async awaitbased setup
+
+01:23:25.600 --> 01:23:28.320
+you are still not free from race
+
+01:23:28.320 --> 01:23:30.080
+conditions because this kind of
+
+01:23:30.080 --> 01:23:32.639
+situations can also happen. So what is
+
+01:23:32.639 --> 01:23:34.719
+the solution? How do we prevent race
+
+01:23:34.719 --> 01:23:36.560
+conditions? This is again one of those
+
+01:23:36.560 --> 01:23:39.199
+topics which can go very deep and you
+
+01:23:39.199 --> 01:23:40.960
+can read more about different different
+
+01:23:40.960 --> 01:23:43.199
+race condition prevention mechanisms
+
+01:23:43.199 --> 01:23:44.960
+that we have available in the operating
+
+01:23:44.960 --> 01:23:46.800
+system book. But some of the most famous
+
+01:23:46.800 --> 01:23:49.440
+ones that I will just give a brief about
+
+01:23:49.440 --> 01:23:53.120
+is first locks or mutexes. So this is
+
+01:23:53.120 --> 01:23:55.360
+how it works. Imagining we are using
+
+01:23:55.360 --> 01:23:57.520
+Python as our programming language and
+
+01:23:57.520 --> 01:23:59.360
+we are using this library called
+
+01:23:59.360 --> 01:24:02.080
+threading to use the locking mechanism.
+
+01:24:02.080 --> 01:24:03.760
+So we have a function which is the
+
+01:24:03.760 --> 01:24:05.280
+increment function that we are just
+
+01:24:05.280 --> 01:24:07.920
+talking about and before we start
+
+01:24:07.920 --> 01:24:10.800
+executing or before we actually perform
+
+01:24:10.800 --> 01:24:13.120
+this operation the write operation what
+
+01:24:13.120 --> 01:24:15.600
+we do we acquire a lock which means that
+
+01:24:15.600 --> 01:24:18.320
+this particular statement whatever is
+
+01:24:18.320 --> 01:24:20.719
+inside this this is also called as
+
+01:24:20.719 --> 01:24:23.679
+mutual exclusion in technical language.
+
+01:24:23.679 --> 01:24:26.320
+So this area while we have this lock
+
+01:24:26.320 --> 01:24:28.719
+only one thread can enter into this
+
+01:24:28.719 --> 01:24:30.800
+area. The moment one thread acquires a
+
+01:24:30.800 --> 01:24:33.040
+lock and goes inside all the other
+
+01:24:33.040 --> 01:24:35.360
+threads which are called to execute the
+
+01:24:35.360 --> 01:24:37.280
+same function they have to wait to get
+
+01:24:37.280 --> 01:24:39.360
+the lock and they will only get the lock
+
+01:24:39.360 --> 01:24:41.199
+after this first function is done with
+
+01:24:41.199 --> 01:24:43.520
+it. So with this kind of setup we can
+
+01:24:43.520 --> 01:24:46.239
+avoid race condition to certain extent.
+
+01:24:46.239 --> 01:24:48.080
+There are also other techniques, other
+
+01:24:48.080 --> 01:24:50.719
+mechanisms using which we can avoid race
+
+01:24:50.719 --> 01:24:52.880
+conditions etc etc. Like in in Go
+
+01:24:52.880 --> 01:24:54.880
+programming language especially there is
+
+01:24:54.880 --> 01:24:57.440
+a primitive called channels where
+
+01:24:57.440 --> 01:25:00.080
+instead of depending on a particular
+
+01:25:00.080 --> 01:25:02.560
+global variable or depending on a shared
+
+01:25:02.560 --> 01:25:05.040
+variable where uh different go routines
+
+01:25:05.040 --> 01:25:06.639
+or different threads virtual threads
+
+01:25:06.639 --> 01:25:08.080
+whatever you want to call different
+
+01:25:08.080 --> 01:25:11.120
+independent executions can update that
+
+01:25:11.120 --> 01:25:13.520
+particular variable. what you do these
+
+01:25:13.520 --> 01:25:15.440
+different threads these different go
+
+01:25:15.440 --> 01:25:19.360
+routines they pass messages and only one
+
+01:25:19.360 --> 01:25:21.840
+particular go routine updates the value
+
+01:25:21.840 --> 01:25:23.760
+of that variable. So channels are
+
+01:25:23.760 --> 01:25:26.880
+another modern solution to the problem
+
+01:25:26.880 --> 01:25:29.520
+of race conditions. So over the time a
+
+01:25:29.520 --> 01:25:31.199
+lot of people have come up with a lot of
+
+01:25:31.199 --> 01:25:33.679
+solutions for all the different problems
+
+01:25:33.679 --> 01:25:36.159
+related to concurrency. But this video
+
+01:25:36.159 --> 01:25:39.199
+is not about the the technicalities of
+
+01:25:39.199 --> 01:25:40.880
+dealing with concurrency and the
+
+01:25:40.880 --> 01:25:43.440
+problems that come with it. Is mostly to
+
+01:25:43.440 --> 01:25:46.159
+wrap our head around one single concept
+
+01:25:46.159 --> 01:25:48.480
+which is what is IO bound and what is
+
+01:25:48.480 --> 01:25:51.040
+CPUbound. That's the only goal of this
+
+01:25:51.040 --> 01:25:52.800
+video. It does not matter whether you
+
+01:25:52.800 --> 01:25:54.719
+understand all these threads, logs,
+
+01:25:54.719 --> 01:25:57.120
+concurrency etc or not. As long as you
+
+01:25:57.120 --> 01:25:58.719
+understand the concept of IO bound and
+
+01:25:58.719 --> 01:26:00.400
+CPUbound, this video has been
+
+01:26:00.400 --> 01:26:03.040
+successful. Okay. Now let's summarize
+
+01:26:03.040 --> 01:26:05.199
+everything that we discussed in this
+
+01:26:05.199 --> 01:26:07.760
+video. For any kind of IO bound
+
+01:26:07.760 --> 01:26:10.000
+workloads which requires a high amount
+
+01:26:10.000 --> 01:26:12.159
+of concurrency things like web servers,
+
+01:26:12.159 --> 01:26:14.400
+API gateways, services that make a lot
+
+01:26:14.400 --> 01:26:16.080
+of API calls to other services, all
+
+01:26:16.080 --> 01:26:18.080
+these things. These kinds of primitives
+
+01:26:18.080 --> 01:26:20.239
+prove a lot more efficient as compared
+
+01:26:20.239 --> 01:26:22.480
+to the threading model which is like
+
+01:26:22.480 --> 01:26:25.280
+things like async aait or go routines
+
+01:26:25.280 --> 01:26:27.520
+which is the virtual threads for go
+
+01:26:27.520 --> 01:26:30.000
+runtime and also if you're using Java
+
+01:26:30.000 --> 01:26:32.159
+Java also has virtual threads in the
+
+01:26:32.159 --> 01:26:34.480
+modern versions of it. Same way for
+
+01:26:34.480 --> 01:26:37.280
+CPUbound workloads which means any kind
+
+01:26:37.280 --> 01:26:39.760
+of numbers processing or string
+
+01:26:39.760 --> 01:26:42.000
+manipulation, image manipulation, video
+
+01:26:42.000 --> 01:26:44.159
+manipulation, any kind of core
+
+01:26:44.159 --> 01:26:46.239
+processing, crunching numbers, crunching
+
+01:26:46.239 --> 01:26:48.560
+bytes into the memory, out of the memory
+
+01:26:48.560 --> 01:26:50.239
+or any kind of processing that you can
+
+01:26:50.239 --> 01:26:52.800
+imagine which happens in our CPU which
+
+01:26:52.800 --> 01:26:55.040
+is performed by the CPU that is called
+
+01:26:55.040 --> 01:26:58.480
+CPUbound workloads and in those cases
+
+01:26:58.480 --> 01:27:00.880
+threads with parallelism is more
+
+01:27:00.880 --> 01:27:02.880
+efficient as compared to our event loop
+
+01:27:02.880 --> 01:27:05.199
+based architecture. So all in all,
+
+01:27:05.199 --> 01:27:08.400
+concurrency lets your program stay
+
+01:27:08.400 --> 01:27:11.360
+productive to not waste CPU cycles while
+
+01:27:11.360 --> 01:27:14.480
+it is waiting for any kind of IO. IO in
+
+01:27:14.480 --> 01:27:17.040
+the sense any kind of work which is not
+
+01:27:17.040 --> 01:27:18.719
+handled by the CPU. It can be
+
+01:27:18.719 --> 01:27:21.280
+interacting with your network card to
+
+01:27:21.280 --> 01:27:23.840
+send and receive packets to interact
+
+01:27:23.840 --> 01:27:25.920
+with your input output standard input
+
+01:27:25.920 --> 01:27:28.400
+output or making any kind of external
+
+01:27:28.400 --> 01:27:30.320
+API calls dealing with databases. All
+
+01:27:30.320 --> 01:27:32.239
+these things these are called IO or
+
+01:27:32.239 --> 01:27:35.040
+input output and parallelism. It lets
+
+01:27:35.040 --> 01:27:38.320
+you use multiple CPU cores to do
+
+01:27:38.320 --> 01:27:41.040
+multiple things at the same moment of
+
+01:27:41.040 --> 01:27:43.760
+time. And most of the backend work that
+
+01:27:43.760 --> 01:27:46.239
+you will see it will lean heavier on the
+
+01:27:46.239 --> 01:27:48.560
+concurrency side not on the parallelism
+
+01:27:48.560 --> 01:27:51.199
+side. But again
+
+01:27:51.199 --> 01:27:53.199
+there are cases where you might need
+
+01:27:53.199 --> 01:27:55.600
+both or you might need parallelism more
+
+01:27:55.600 --> 01:27:57.679
+than you need concurrency. But as long
+
+01:27:57.679 --> 01:27:59.280
+as you understand the difference between
+
+01:27:59.280 --> 01:28:01.040
+them you should be able to make the
+
+01:28:01.040 --> 01:28:02.960
+right decision. You should be able to
+
+01:28:02.960 --> 01:28:07.199
+choose the right tools for your use

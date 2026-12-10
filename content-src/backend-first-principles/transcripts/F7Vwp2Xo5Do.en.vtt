@@ -1,0 +1,4645 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:07.000
+in this video we are going to talk about databases when you're dealing with backend systems interacting and handling
+
+00:00:07.000 --> 00:00:14.959
+databases is one of the most important and one of the most frequent operation that you're going to perform so
+
+00:00:15.000 --> 00:00:20.801
+understanding all the concepts surrounding it is crucial to be efficient in your job so let's start
+
+00:00:21.000 --> 00:00:27.000
+with the question why why do we need databases in the first place now at its
+
+00:00:27.000 --> 00:00:32.760
+core a database is simp simply a way to persist information across different
+
+00:00:33.000 --> 00:00:38.600
+different sessions to talk in a very high level and what that means is and
+
+00:00:39.000 --> 00:00:44.000
+persistence basically means storing data in a way so that it survives even after
+
+00:00:44.000 --> 00:00:49.479
+the program that created it has been stopped so for example think of your
+
+00:00:50.000 --> 00:00:56.761
+to-do list app right you add an entry and you can check off all the task that
+
+00:00:57.000 --> 00:01:04.000
+you have already finished etc etc like that's the basic functionality and expectation from a to-do app now when
+
+00:01:04.000 --> 00:01:09.960
+you do some operation when you create an item or you when check off an item and you close the app and when you open it
+
+00:01:10.000 --> 00:01:15.000
+again you find all the information the state of the data that you left it it's
+
+00:01:15.000 --> 00:01:21.000
+the same when you visit again when you come back to the app so that's what we
+
+00:01:21.000 --> 00:01:26.720
+mean when you say persistence the information has to be there in the same
+
+00:01:27.000 --> 00:01:34.000
+expected State even after a considerable amount of time has passed or across different
+
+00:01:34.000 --> 00:01:40.000
+different physical locations right that's what we mean by persistence if you did not have persistence every time
+
+00:01:40.000 --> 00:01:45.000
+you open that app You' have to create new to-do list items and You' lose all
+
+00:01:45.000 --> 00:01:50.000
+your progress whatever task you had created previously etc etc right
+
+00:01:50.000 --> 00:01:55.000
+persistence is a very important thing and we use it in our day-to-day lives a
+
+00:01:55.000 --> 00:02:04.841
+lot now what is a database when what do we mean when we say the word database the term
+
+00:02:05.000 --> 00:02:11.560
+database is surprisingly very very Broad in the simplest sense any kind of
+
+00:02:12.000 --> 00:02:17.000
+structured any kind of structured storage can be considered as a database
+
+00:02:17.000 --> 00:02:23.319
+for example you have a smartphone and in your phone you have a contact list right
+
+00:02:24.000 --> 00:02:30.000
+of different different people and that list can be considered as a database
+
+00:02:30.000 --> 00:02:37.879
+in the same way if you are a developer you must be familiar with the concept of local storage uh which is offered by
+
+00:02:38.000 --> 00:02:43.761
+every browser so we can check that out right now if we open this the developer
+
+00:02:44.000 --> 00:02:49.000
+tools and when we go application and we can check the local storage and it has
+
+00:02:49.000 --> 00:02:57.000
+some entries right since we are using this website called xcal draw the website has stored some entries in the
+
+00:02:57.000 --> 00:03:02.000
+format of key Value Store it also has a session storage also has a cookie
+
+00:03:02.000 --> 00:03:08.720
+storage etc etc right all these different different types of storage mechanisms they are also considered as a
+
+00:03:09.000 --> 00:03:14.879
+database and even if you take a simple text file where you just jot down notes
+
+00:03:15.000 --> 00:03:21.000
+and you can refer to those notes later on even that can be considered as a very
+
+00:03:21.000 --> 00:03:26.759
+very basic database so if you try to derive the patterns from all these
+
+00:03:27.000 --> 00:03:32.000
+examples database basically means is some kind of system some kind of
+
+00:03:32.000 --> 00:03:38.000
+persistent system which offers ways to create read update and delete data from
+
+00:03:38.000 --> 00:03:43.560
+it right that's a very basic and high level example of database which is not
+
+00:03:44.000 --> 00:03:51.000
+limited to what we mean when we say database in the context of backend systems database is a very generic term
+
+00:03:51.000 --> 00:03:56.000
+which means a persistence layer which provides operations of crud create read
+
+00:03:56.000 --> 00:04:02.000
+delete and update but when we say database in the context of backend
+
+00:04:02.000 --> 00:04:08.720
+systems in the context of servers right in typical developer context when we
+
+00:04:09.000 --> 00:04:16.000
+mention database there what we mean is disk based databases disk based right
+
+00:04:16.000 --> 00:04:21.560
+and by dis I mean hard disk it can be HDD ssds or whatever modern technology
+
+00:04:22.000 --> 00:04:29.720
+of storage we have available but why dis storage why dis based databases because
+
+00:04:30.000 --> 00:04:35.000
+disk storage whether it's a traditional hard drive or a modern solid state drive
+
+00:04:35.000 --> 00:04:41.919
+or also known as SSD is relatively cheap when compared to other means of storage
+
+00:04:42.000 --> 00:04:47.000
+for example when we consider Ram which is also considered as a main memory or
+
+00:04:47.000 --> 00:04:53.000
+the primary memory when we take into account our CPU unit right if you're from a computer science background you
+
+00:04:53.000 --> 00:04:59.240
+must have known that we have a CPU unit which can access the primary memory and
+
+00:05:00.000 --> 00:05:05.000
+it can also access the secondary memory which we also call as dis based memory
+
+00:05:05.000 --> 00:05:11.720
+right which uses either a hard drive or a SSD now Ram is very fast it's called
+
+00:05:12.000 --> 00:05:18.000
+main memory and it is very very fast as compared to the dis based alternative
+
+00:05:18.000 --> 00:05:27.000
+but the problem is Ram based storage it's relatively costly and we don't have
+
+00:05:27.000 --> 00:05:32.240
+as much Supply as you do when it comes to dis based so if you check the
+
+00:05:33.000 --> 00:05:39.000
+configuration of your system whether it is a Windows Bas Linux Mac does not matter if you check the configuration of
+
+00:05:39.000 --> 00:05:45.760
+your system most people have something like 8 GB Ram or 16 GB Ram or 32 GB Ram
+
+00:05:46.000 --> 00:05:52.920
+or if you are on the higher end of the consumer you must be having 64 or Max to
+
+00:05:53.000 --> 00:05:58.000
+Max 128 GB of RAM right but when it comes to hard disk when it comes to a
+
+00:05:58.000 --> 00:06:03.000
+second disc storage most people since hard discs are relatively cheap these
+
+00:06:03.000 --> 00:06:10.000
+days most people they have storage starting from 5 12 GB up to 2 TB right
+
+00:06:10.000 --> 00:06:16.881
+that's the average storage people have in their laptops in their systems right and you can see the pattern we when it
+
+00:06:17.000 --> 00:06:22.000
+comes to the storage space we have limited amount of ram we have limited
+
+00:06:22.000 --> 00:06:28.959
+amount of primary memory but we have a lot of space when it comes to displaced memory or secondary memory and trade off
+
+00:06:29.000 --> 00:06:35.481
+is RAM is very fast when it comes to data retrieval or data saving and disk
+
+00:06:36.000 --> 00:06:41.000
+based storage is relatively slow because of the way the data is stored and
+
+00:06:41.000 --> 00:06:46.479
+because of the way the data is fetched and that's the reason when we use
+
+00:06:47.000 --> 00:06:53.000
+caching mechanisms either in redis or in memory caches etc etc whenever we talk
+
+00:06:53.000 --> 00:06:59.720
+about caching we talk about storage in Ram or storage in primary memory
+
+00:07:00.000 --> 00:07:06.000
+because fetching data or saving data from primary memory from our cache is
+
+00:07:06.000 --> 00:07:12.000
+very very fast when it comes to fetching data from our databases which are disk based storages also known as secondary
+
+00:07:12.000 --> 00:07:17.560
+storage but when it comes to databases the thing that matters most is we need
+
+00:07:18.000 --> 00:07:25.000
+more space and we can do a fair amount of tradeoff when it comes to speed and
+
+00:07:25.000 --> 00:07:31.000
+that's the reason most databases at least when it comes to traditional databases like relational or non-
+
+00:07:31.000 --> 00:07:37.679
+relational databases they are based on disk based storage or secondary storage
+
+00:07:38.000 --> 00:07:43.000
+that's where they actually store the data and the format they store the data the way they store their data all the
+
+00:07:43.000 --> 00:07:48.440
+algorithm surrounding it etc etc that's a very technically deep area and we are
+
+00:07:49.000 --> 00:07:55.000
+not going to cover that in this video we just want to keep this relevant for a
+
+00:07:55.000 --> 00:08:02.560
+backend engineer right on the application Level the only thing you need to know is caching Technologies like redis Etc they
+
+00:08:03.000 --> 00:08:09.000
+store their data in primary memory or RAM and databases traditional databases
+
+00:08:09.000 --> 00:08:14.919
+like POG or mongod Debi which we'll cover next all these relational or non-
+
+00:08:15.000 --> 00:08:20.000
+relational databases they store their data in disk or secondary memory because
+
+00:08:20.000 --> 00:08:26.000
+disk based storages offer more capacity at less price but at the cost of less
+
+00:08:26.000 --> 00:08:32.840
+speed that it is clear we are talking about databases in the context of disk
+
+00:08:33.000 --> 00:08:40.000
+based storage and that too in the context of backend systems right now we
+
+00:08:40.000 --> 00:08:46.000
+come to a term which is known as dbms also known as database management system
+
+00:08:46.000 --> 00:08:52.720
+now what is a database management system just storing our data whatever data we
+
+00:08:53.000 --> 00:08:59.000
+have just storing it in some kind of dis based storage that is not enough of
+
+00:08:59.000 --> 00:09:06.000
+course we also need different different ways of retrieving that data or making changes to that data or deleting that
+
+00:09:06.000 --> 00:09:11.000
+data right all these different different operations that has to be done and that
+
+00:09:11.000 --> 00:09:19.000
+has to be done in a very efficient way since we are talking about hundreds and thousands of GBS of data right so we
+
+00:09:19.000 --> 00:09:25.480
+need these operations create read update and delete operations and that to in a very efficient manner and that's the
+
+00:09:26.000 --> 00:09:33.760
+reason we have softwares we have software systems called as dbms softwares and whose sole
+
+00:09:34.000 --> 00:09:40.000
+responsibility is to efficiently provide all these cud operations to this to the
+
+00:09:40.000 --> 00:09:45.000
+clients or to the users whoever is using it and storing that data of course they
+
+00:09:45.000 --> 00:09:51.000
+also have a lot of other responsibilities like security and scaling the database systems and load
+
+00:09:51.000 --> 00:09:57.719
+balancing etc etc right but on a very high level they have two responsibilities storing the data and
+
+00:09:58.000 --> 00:10:04.721
+providing different different operations to the client or the user primarily CED operations create read update and delete
+
+00:10:05.000 --> 00:10:13.000
+so in a way some of the responsibilities of dbms that we can point out is First
+
+00:10:13.000 --> 00:10:18.000
+Data organization they need to efficiently organize the data so that
+
+00:10:18.000 --> 00:10:25.800
+fetching updating and creating more data etc etc all these operations are efficient second access as I've already
+
+00:10:26.000 --> 00:10:31.000
+mentioned they have to provide methods to do c operations create read update
+
+00:10:31.000 --> 00:10:36.160
+and delete third Integrity now it's a technical term but what it basically
+
+00:10:37.000 --> 00:10:43.000
+means is the accuracy of the data the validity of the data we'll see what all
+
+00:10:43.000 --> 00:10:48.601
+these different different buzzwords mean when we actually go into examples so
+
+00:10:49.000 --> 00:10:54.000
+this just means the data is correct right whatever data that we are storing
+
+00:10:54.000 --> 00:10:59.000
+that data is valid that data is not corrupt so to give you a very high level
+
+00:10:59.000 --> 00:11:04.201
+example it's an e-commerce platform and we want to store all the order details
+
+00:11:05.000 --> 00:11:10.000
+of customers and each order will have some kind of payment information how
+
+00:11:10.000 --> 00:11:15.000
+much was the order etc etc right and in the database we are storing the payment
+
+00:11:15.000 --> 00:11:22.839
+amount as a number so it's the responsibility of our database management system or our dbms software
+
+00:11:23.000 --> 00:11:29.000
+to maintain the Integrity of the data so that no one can insert anything in that
+
+00:11:29.000 --> 00:11:35.641
+field if we have a payment field then for this field we want only number data
+
+00:11:36.000 --> 00:11:43.000
+Ty right we want some kind of numerical amount so someone if someone tries to
+
+00:11:43.000 --> 00:11:48.160
+store a string something like let's say something and if they try to insert it
+
+00:11:49.000 --> 00:11:55.000
+here that should fail the dbms software should not allow it because it's their
+
+00:11:55.000 --> 00:12:01.000
+responsibility to maintain the Integrity of the data the correctness of the data the validity of the data right it has a
+
+00:12:01.000 --> 00:12:06.761
+lot of meanings in a lot of contexts but this is what it means the data has to be
+
+00:12:07.000 --> 00:12:13.520
+accurate the data has to be consistent now fourth is security which basically means protecting the data from
+
+00:12:14.000 --> 00:12:21.000
+unauthorized access databases dbm softwares have different different users different different roles etc etc for
+
+00:12:21.000 --> 00:12:27.000
+the sake of protecting the access to data right so that's a very high level overview of what are the different
+
+00:12:27.000 --> 00:12:36.400
+responsibilities of database management system now here we have a question why do we need these dbms softwares why not
+
+00:12:37.000 --> 00:12:45.000
+use just simple text files or any kind of file and store all our data in text format inside it and when people were
+
+00:12:45.000 --> 00:12:51.880
+coming up with these concepts of databases or before people came up with these concepts of database management
+
+00:12:52.000 --> 00:12:57.960
+system this is how people started with they try to store all the data in text
+
+00:12:58.000 --> 00:13:05.000
+files right now the problem with storing your data in text files is there are a couple of problems first thing parsing
+
+00:13:05.000 --> 00:13:10.761
+so if we are going to store our data in a text file every time you wanted to
+
+00:13:11.000 --> 00:13:17.840
+find a specific data point let's say it's a customer database and you are storing all the details of your customer
+
+00:13:18.000 --> 00:13:23.719
+in your database inside that text file as plain text and every time you want to
+
+00:13:24.000 --> 00:13:29.000
+find a specific customer you'd have to write code application code it it can be
+
+00:13:29.000 --> 00:13:35.600
+any programming language python Java JavaScript go rust it can be any programming language you have to write
+
+00:13:36.000 --> 00:13:43.000
+code in that programming language in your application Level in your backend code to pass the text file split the
+
+00:13:43.000 --> 00:13:50.000
+lines so if we have a text file and we have different different lines you have to pass all the entries of this text
+
+00:13:50.000 --> 00:13:55.000
+file and we have to split these lines and we have to compare each field and
+
+00:13:55.000 --> 00:14:00.361
+this whole process is very slow if you're familiar with passing data from our file system in different different
+
+00:14:01.000 --> 00:14:09.000
+programming languages languages like rust are relatively faster when it comes to passing kind of uh operations but
+
+00:14:09.000 --> 00:14:14.000
+languages like JavaScript python are relatively slower as compared to rust
+
+00:14:14.000 --> 00:14:19.279
+right they are fast but compared to a highly performing language like rust
+
+00:14:20.000 --> 00:14:27.921
+they are relatively slow so if you're programming language is something like JavaScript or Ruby then you'll also face
+
+00:14:28.000 --> 00:14:35.920
+a huge performance hit right and also doing all this passsing thing is very error prone if
+
+00:14:36.000 --> 00:14:41.000
+something goes wrong you can corrupt your data you can provide wrong information to your customers etc etc
+
+00:14:41.000 --> 00:14:46.359
+like parsing itself is not an efficient solution because how slow the operation
+
+00:14:47.000 --> 00:14:52.000
+is and how error prone it is the second thing is there is no structure text
+
+00:14:52.000 --> 00:14:58.560
+files do not have a formal structure you cannot enforce that data has to be in
+
+00:14:59.000 --> 00:15:05.000
+this particular structure in this file right text files are very fluid you can
+
+00:15:05.000 --> 00:15:10.000
+store any amount of text in any format you just have to dump it there right
+
+00:15:10.000 --> 00:15:16.000
+there is no structure and that makes it very difficult to enforce consistency in
+
+00:15:16.000 --> 00:15:21.200
+data you cannot enforce something like this particular field will only have
+
+00:15:22.000 --> 00:15:27.000
+number you cannot enforce that rule right since it is all text file since it
+
+00:15:27.000 --> 00:15:32.000
+is all string it will take any kind of data and it will put it there right it
+
+00:15:32.000 --> 00:15:39.159
+cannot promise any kind of data consistency third thing concurrency by concurrency what we mean what happens if
+
+00:15:40.000 --> 00:15:45.000
+two people at the same time try to update the same taex value right whose
+
+00:15:45.000 --> 00:15:50.799
+update is going to be considered as legit and whose update is going to be
+
+00:15:51.000 --> 00:15:56.000
+going to get discarded obviously the last one who updated this text file only
+
+00:15:56.000 --> 00:16:01.480
+their update is going to persist because let's say we have a text file and we
+
+00:16:02.000 --> 00:16:09.000
+have an entry let's say amount right amount and we have something like 40 two
+
+00:16:09.000 --> 00:16:15.000
+people are trying to access it for the sake of modification they want to modify this field called amount so the first
+
+00:16:15.000 --> 00:16:21.041
+thing they will do obviously is read the file right they need to read the file before they make any changes they cannot
+
+00:16:22.000 --> 00:16:28.000
+just put some arbitary amount they want to increase the amount so one person wants to increase the amount by 20
+
+00:16:28.000 --> 00:16:34.960
+another person wants to to decrease the amount by 20 now what happens both of them read the data right both of them
+
+00:16:35.000 --> 00:16:41.000
+read the data at the same time they start their operation at the same time okay they both have the initial entry of
+
+00:16:41.000 --> 00:16:47.000
+40 so the first person they increase the amount so they do 60 and the second
+
+00:16:47.000 --> 00:16:52.000
+person they want to decrease the amount so they do it 20 and they save it now
+
+00:16:52.000 --> 00:16:57.399
+even though both of them started at the same time because it was a read operation when they save it of course
+
+00:16:58.000 --> 00:17:03.000
+there is going to be some kind of first comes first Ser kind of situation you
+
+00:17:03.000 --> 00:17:08.000
+cannot tell beforehand that this update is going to persist or this update is
+
+00:17:08.000 --> 00:17:16.000
+going to persist it all depends on what CPU cycle it is running and and thousand different parameters right so depending
+
+00:17:16.000 --> 00:17:22.000
+on the environment of the system at the end of this operation at the end of both
+
+00:17:22.000 --> 00:17:28.000
+of these operations the value it might be 60 or it might be 20 right there is
+
+00:17:28.000 --> 00:17:34.601
+no consistency here that's what you mean by concurrency when two different users
+
+00:17:35.000 --> 00:17:40.960
+try to do some kind of modification at the same time to the same data you need
+
+00:17:41.000 --> 00:17:48.000
+some kind of concurrency mechanisms inside that software inside that database software to efficiently to
+
+00:17:48.000 --> 00:17:53.000
+accurately manage the whole interactions to provide a consistent result right and
+
+00:17:53.000 --> 00:17:58.320
+a simple text file simply cannot do that so these are overall all the the
+
+00:17:59.000 --> 00:18:05.000
+challenges that people faced and if you try to do that today you'll also face
+
+00:18:05.000 --> 00:18:11.000
+the same challenges after some time after your data Grows Right and because of all these challenges because of all
+
+00:18:11.000 --> 00:18:17.680
+these limitations of Simply storing your database in a text file people came up
+
+00:18:18.000 --> 00:18:23.000
+with softwares like dbms and now that we are talking about dbms we have finally
+
+00:18:23.000 --> 00:18:28.721
+reached the stage where we can talk about different types of dbms software
+
+00:18:29.000 --> 00:18:35.680
+on a very high level we have two types the major two types one is relational
+
+00:18:36.000 --> 00:18:43.000
+and the other is the opposite non- relational relational database basically means a database system which organizes
+
+00:18:43.000 --> 00:18:50.640
+data in tables rows and columns okay and
+
+00:18:51.000 --> 00:18:58.000
+relationships between different different tables are defined using Concepts like foreign key Etc right so
+
+00:18:58.000 --> 00:19:05.640
+of the key features of relational databases data is structured and data is inserted into a
+
+00:19:06.000 --> 00:19:12.880
+database which have predefined predefined schema you cannot just
+
+00:19:13.000 --> 00:19:18.880
+arbitrarily insert or push any kind of data into your database that particular
+
+00:19:19.000 --> 00:19:24.000
+data should have a particular schema which basically means it should have a
+
+00:19:24.000 --> 00:19:30.921
+corresponding table and that table will have a very strict schema you have to
+
+00:19:31.000 --> 00:19:37.000
+beforehand Define All The Columns of a table and all the data types of those
+
+00:19:37.000 --> 00:19:44.000
+columns right everything has to be pred decided you cannot do anything on the
+
+00:19:44.000 --> 00:19:50.000
+flat it is a very strict system and because of that strict schema enforcing
+
+00:19:50.000 --> 00:19:56.240
+the advantage it offers is data Integrity which basically means at any
+
+00:19:57.000 --> 00:20:04.000
+point of time you can bet on the state of your data you know what is the data
+
+00:20:04.000 --> 00:20:10.000
+type of a particular column is what are the different relationships between different different tables and a lot of
+
+00:20:10.000 --> 00:20:17.639
+different things the data in your tables always have a consistent State they'll always have an accurate State similarly
+
+00:20:18.000 --> 00:20:23.000
+we have non- relational of and next in
+
+00:20:23.000 --> 00:20:28.000
+order to interact with this database we generally use the language SQL also
+
+00:20:28.000 --> 00:20:35.959
+known as structured query language in the same way we have non- relational databases so some examples of relational
+
+00:20:36.000 --> 00:20:42.000
+databases which you might have already heard MySQL postgress SQL Server etc etc
+
+00:20:42.000 --> 00:20:47.000
+right we have a lot of different different relational database types similarly we have non- relational you
+
+00:20:47.000 --> 00:20:53.000
+must have heard about mongod one of the most famous databases in the non-
+
+00:20:53.000 --> 00:21:01.601
+relational domain and the difference between these is while relational databases force you to have a consistent
+
+00:21:02.000 --> 00:21:09.879
+schema a very expected schema before you can put data inside your database right
+
+00:21:10.000 --> 00:21:15.000
+you have to have a predefined schema but non- relational databases do not enforce
+
+00:21:15.000 --> 00:21:23.440
+anything such as that right you can put any kind of data and two entries of a
+
+00:21:24.000 --> 00:21:30.000
+same table we don't use the term table in the non-relational domain but if you're doing a side by-side
+
+00:21:30.000 --> 00:21:35.841
+comparison then a table is called a collection in mongod right and inside a
+
+00:21:36.000 --> 00:21:42.000
+collection each entry in relational it is called rows and in non- relational or
+
+00:21:42.000 --> 00:21:48.841
+M it is called a document in relational domain each row will have the same kind
+
+00:21:49.000 --> 00:21:54.720
+of data the structure of the rows will always be the same right but in non-
+
+00:21:55.000 --> 00:22:02.799
+relational domain each document can follow different data structure okay that's the primary advantage but
+
+00:22:03.000 --> 00:22:10.000
+sometimes disadvantage when it comes to the no SQL domain the advantage is obviously it has a very flexible schema
+
+00:22:10.000 --> 00:22:16.480
+so if you're doing some kind of prototype you want to move fast you don't want to spend time figuring out
+
+00:22:17.000 --> 00:22:24.920
+your database schema enforcing the schema maintaining it etc etc then you can go with something like mongod and
+
+00:22:25.000 --> 00:22:30.679
+move very fast without thinking about your database schema you can you can push data on the Fly you can fetch any
+
+00:22:31.000 --> 00:22:37.000
+kind of data ET Etc right the flexibility can be an advantage in some scenarios so if you want to take an
+
+00:22:37.000 --> 00:22:44.720
+example let's say we have a CRM CRM also known as customer relationship management software and inside this what
+
+00:22:45.000 --> 00:22:52.600
+usually happens is it needs to maintain accurate and consistent data about customers data like contacts and all the
+
+00:22:53.000 --> 00:22:59.000
+sales opportunity details etc etc right and this data this critical data is more
+
+00:22:59.000 --> 00:23:05.960
+suited to be inside a relational system a relational database like postgress is a very good choice because it provides
+
+00:23:06.000 --> 00:23:12.800
+strong data integrity and allows for complex queries and analyze relationships between customers so a CRM
+
+00:23:13.000 --> 00:23:19.000
+system is a very good candidate when you are trying to decide between a relational database and a non-
+
+00:23:19.000 --> 00:23:25.000
+relational database in the same way if we want to find a use case for a non-
+
+00:23:25.000 --> 00:23:32.120
+relational database we can take an example like CMS also known as content management system so content Management
+
+00:23:33.000 --> 00:23:39.000
+systems are used to push content from a remote site to different different
+
+00:23:39.000 --> 00:23:45.961
+content distribution system for example let's say you have a blogging platform
+
+00:23:46.000 --> 00:23:53.000
+so every time you want to add a new article to your website you don't want to open your code base and write a new
+
+00:23:53.000 --> 00:23:58.120
+file and push it to GitHub and deploy it Etc ET right you can pull that data in
+
+00:23:59.000 --> 00:24:05.000
+your website dynamically from a Content management system it can be something like sanity Etc ET like we have a lot of
+
+00:24:05.000 --> 00:24:11.719
+cmss in the market so you can pull that data from a Content management system and you can render that data so every
+
+00:24:12.000 --> 00:24:20.000
+time you want to add a new article you just have to log into your CMS system and write that blog or article in the
+
+00:24:20.000 --> 00:24:25.000
+markdown format and save it and the next time someone refreshes your website the
+
+00:24:25.000 --> 00:24:31.000
+new article will be fetched so when you have a use case like this the content
+
+00:24:31.000 --> 00:24:36.201
+that scms needs to store that is not really structured so an article can have
+
+00:24:37.000 --> 00:24:44.000
+an image it can have a code blog it can have a YouTube embedding Etc ET like the
+
+00:24:44.000 --> 00:24:49.560
+content can be of a lot of types so a non- relational database something like
+
+00:24:50.000 --> 00:24:56.000
+the mongod makes a lot of sense when you don't know beforehand what are all the
+
+00:24:56.000 --> 00:25:02.800
+different types of data that are going to be stored here you just want to take everything and dump it here right so in
+
+00:25:03.000 --> 00:25:09.000
+these use cases mongod makes a lot of sense but even though databases like
+
+00:25:09.000 --> 00:25:14.921
+mongod they offer a lot of flexibility they can also present
+
+00:25:15.000 --> 00:25:21.000
+challenges in terms of data Integrity which is a very important concept when it comes to database systems and because
+
+00:25:21.000 --> 00:25:26.240
+they often lack the strong constraints and relationships of relational
+
+00:25:27.000 --> 00:25:32.000
+databases is EAS easier to introduce inconsistencies into the data since the
+
+00:25:32.000 --> 00:25:38.519
+schema of the data the Integrity of the data is not enforced at the database level you have to do it at the
+
+00:25:39.000 --> 00:25:46.000
+application Level which adds more complexity to your code and of course it is more error prone since application
+
+00:25:46.000 --> 00:25:51.000
+code is generally changed a lot and it's very easy to miss something right to
+
+00:25:51.000 --> 00:25:56.639
+introduce new bugs to your code base so now we have to make a choice right we
+
+00:25:57.000 --> 00:26:02.000
+are going to learn about databases and there are a lot of options in the market we have relational we have non-
+
+00:26:02.000 --> 00:26:07.919
+relational in inside relational we have MySQL we have postgress we have site and
+
+00:26:08.000 --> 00:26:15.000
+SQL Server a lot of different different products and all of them pretty much offer the same kind of features and all
+
+00:26:15.000 --> 00:26:22.000
+of them can scale when it comes to implementing in in your production systems so we have to make a choice here
+
+00:26:22.000 --> 00:26:28.800
+what database are we going to proceed with and when you have a situation like this going with postgress makes a lot of
+
+00:26:29.000 --> 00:26:36.639
+sense why a couple of reasons one it is open source and free right it is not a
+
+00:26:37.000 --> 00:26:42.760
+proprietary software it is completely open source you can go and look at the source code of the postgress even though
+
+00:26:43.000 --> 00:26:49.000
+you won't necessarily be doing that but still it is an open- Source software and
+
+00:26:49.000 --> 00:26:56.000
+a lot of companies prefer open source softwares so that they can host it they can deploy it in their own premises in
+
+00:26:56.000 --> 00:27:02.800
+their own servers etc etc right second the postgress dbms system it sticks to
+
+00:27:03.000 --> 00:27:09.000
+the SQL standard so you can take any SQL query and you can run it on a postra
+
+00:27:09.000 --> 00:27:14.000
+system and it will perform the same way it performs in a different database
+
+00:27:14.000 --> 00:27:19.000
+system like MySQL or SQL Server because the postgress database system sticks to
+
+00:27:19.000 --> 00:27:26.640
+the SQL standard so in the future if you want to migrate your database to a different system then you won't have to
+
+00:27:27.000 --> 00:27:33.000
+do a lot of work let's say you want to migrate to myql for some reason right so
+
+00:27:33.000 --> 00:27:39.000
+since postgress is SQL compli and you have written all your migration
+
+00:27:39.000 --> 00:27:45.559
+statements all your create update statements and fet statements in standard SQL format then you can just
+
+00:27:46.000 --> 00:27:53.000
+change your database and do some minor changes and you can easily switch from postgress to myql right that's one of
+
+00:27:53.000 --> 00:28:00.639
+the other reasons to go with postgress it is very easy to migrate to a different system if you need it three it
+
+00:28:01.000 --> 00:28:06.000
+is very extensible which means it offers a lot of features if you go to the
+
+00:28:06.000 --> 00:28:11.600
+postgress documentation it is around, 1400 pages long and it offers a lot of
+
+00:28:12.000 --> 00:28:18.601
+features pretty much covers every single use case a typical SAS might encounter
+
+00:28:19.000 --> 00:28:24.000
+right and it also has a very good extension based system so you can
+
+00:28:24.000 --> 00:28:30.000
+customize it depending on your own needs fourth it is known for its reliability
+
+00:28:30.000 --> 00:28:36.000
+and scalability and fifth I think this is the one thing that makes it easy to
+
+00:28:36.000 --> 00:28:43.000
+make the decision it has very good Json support now as we discussed just before
+
+00:28:43.000 --> 00:28:50.720
+this that one of the primary reasons to go with something like mongod a non- relational database is you can take any
+
+00:28:51.000 --> 00:28:56.640
+kind of data so when we say any kind of data we mostly mean Json any kind of
+
+00:28:57.000 --> 00:29:04.000
+Json because in Json you can Prett much store any kind of data right it can be number it can be string other Json that
+
+00:29:04.000 --> 00:29:10.000
+are embedded inside it arrays etc etc right so you can store any kind of Json
+
+00:29:10.000 --> 00:29:15.640
+as a document in a no SQL database in a mongod database in the same way since
+
+00:29:16.000 --> 00:29:21.000
+postgress offers a Json data type and it has very good indexing and query
+
+00:29:21.000 --> 00:29:26.400
+capabilities for Json Fields there is no other reason to go for a different
+
+00:29:27.000 --> 00:29:33.000
+database just for dynamic data right you can use postgress with Json fields for
+
+00:29:33.000 --> 00:29:39.441
+your needs of dynamic data as we saw in the previous examples of a Content management system if you have some kind
+
+00:29:40.000 --> 00:29:46.000
+of content that you're getting from the user and you want to save it in your database and you don't have a strict
+
+00:29:46.000 --> 00:29:51.840
+schema for that content you can go with a typical Json schema and dump whatever
+
+00:29:52.000 --> 00:29:57.000
+content that is coming from the user there and you when you want to render it you can fetch it from there and you
+
+00:29:57.000 --> 00:30:04.640
+render it right there is no need to switch to a non- relational database just for the needs of your Dynamic data
+
+00:30:05.000 --> 00:30:12.000
+right and because of all these features postgress is pretty much the number one choice when it comes to at least what I
+
+00:30:12.000 --> 00:30:19.760
+have seen a lot of startups and a lot of big companies also stick with postgress and postgress is usually their first
+
+00:30:20.000 --> 00:30:26.000
+choice and even though if you do your own research you'll find a lot of Articles where you'll see my SQL has a
+
+00:30:26.000 --> 00:30:33.561
+lot of performance benefits etc etc right but until you are serving millions of users and you want to optimize a very
+
+00:30:34.000 --> 00:30:40.000
+specific bottleneck of your application you don't really need to think about whether you should go with mycle or
+
+00:30:40.000 --> 00:30:45.000
+whether you should go with posg right since the rich set of features and the
+
+00:30:45.000 --> 00:30:50.000
+very good Json support of postgress postgress should be your first choice in
+
+00:30:50.000 --> 00:30:55.000
+pretty much all your projects and that's the reason in this video we are going to
+
+00:30:55.000 --> 00:31:00.640
+go with postgress whatever all we are going to learn about databases we will
+
+00:31:01.000 --> 00:31:07.000
+learn in the context of hress and with that I want to give a note here that
+
+00:31:07.000 --> 00:31:12.480
+there are already thousands of free resources available on YouTube elsewhere
+
+00:31:13.000 --> 00:31:18.000
+like Udi you have paid resources and you have hundreds of free resources that
+
+00:31:18.000 --> 00:31:24.920
+cover the basics of SQL and postgressql right SQL is when we say SQL it is the
+
+00:31:25.000 --> 00:31:30.000
+language that you use to query and postgress is the database system the
+
+00:31:30.000 --> 00:31:35.640
+software on which we execute our SQL queries right so there are a lot of
+
+00:31:36.000 --> 00:31:42.000
+courses pre courses available right in YouTube for both SQL and postgress right
+
+00:31:42.000 --> 00:31:49.400
+so instead of repeating the same thing instead of doing the all the create table select the basics of Order byy
+
+00:31:50.000 --> 00:31:55.000
+Group buy right all the basics of SQL and the basics of postgress again in
+
+00:31:55.000 --> 00:32:02.000
+this video we are going to save some time and we are only going to stick with some Concepts that are very relevant
+
+00:32:02.000 --> 00:32:08.880
+when it comes to backend systems and we are going to leave the basics so that you can learn it elsewhere so if you
+
+00:32:09.000 --> 00:32:15.799
+want you can pause this video right now and just search in YouTube SQL Basics
+
+00:32:16.000 --> 00:32:22.000
+you will get videos from 1 hour to 20 hours and same for postgress Basics so
+
+00:32:22.000 --> 00:32:27.000
+you can choose a video according to your own Comfort what amount of comprehensiveness
+
+00:32:27.000 --> 00:32:33.799
+that you need you can watch a video of 1 hour and come back to this video or you can spend a couple of days learning
+
+00:32:34.000 --> 00:32:40.000
+about SQL Basics and postgress Basics and come back to this video right so that is one of the prerequisite before
+
+00:32:40.000 --> 00:32:47.679
+you proceed to the next section so we're going to skip all the basics so that you can do your own research this is table
+
+00:32:48.000 --> 00:32:54.761
+plus it is a graphical software for interacting with your databases and it
+
+00:32:55.000 --> 00:33:00.000
+has a very modern UI fill and this is the software that I use on
+
+00:33:00.000 --> 00:33:05.480
+my day-to-day basis for all my database query operations and exploring Etc ET
+
+00:33:06.000 --> 00:33:12.000
+right so we'll be using this in this entire video to go through different different demos and to explore different
+
+00:33:12.000 --> 00:33:19.000
+different concepts now starting with what are all the different different data types that we have available in
+
+00:33:19.000 --> 00:33:25.440
+postgress I just want to bring this even though just before this I mentioned that we won't be covering the basics of
+
+00:33:26.000 --> 00:33:33.000
+postgress and basics of SQL this video but I feel this is an important piece of information that we have to cover before
+
+00:33:33.000 --> 00:33:41.000
+we proceed so that we don't have to repeat this again when we are actually talking about our backend system right
+
+00:33:41.000 --> 00:33:46.000
+now we won't be going very deep into each data type we'll just do a very high
+
+00:33:46.000 --> 00:33:53.240
+level introduction this is a create table query if you're already familiar with the SQL language then you'll
+
+00:33:54.000 --> 00:33:59.000
+recognize this this is how we create a table in any relational database whether
+
+00:33:59.000 --> 00:34:04.000
+it is POG gra myc etc etc right now we are creating a table whose name is data
+
+00:34:04.000 --> 00:34:10.920
+types demo and these are all the fields which basically means these are all the columns that are going to be in this
+
+00:34:11.000 --> 00:34:17.000
+table for each row right so starting with we have serial what does serial
+
+00:34:17.000 --> 00:34:23.398
+mean it is just an integer data type but each time we add a new entry into the
+
+00:34:24.000 --> 00:34:30.000
+table this will increment the value so by default let's say it starts with zero
+
+00:34:30.000 --> 00:34:36.400
+right the next time you insert a row and if you omit this ID field in your insert
+
+00:34:37.000 --> 00:34:45.000
+statement value of this column for that row is going to be one same way the next time you enter something it'll be 2 3 4
+
+00:34:45.000 --> 00:34:51.000
+right and usually we use serial or big serial so there is another version which
+
+00:34:51.000 --> 00:34:56.960
+basically has more capacity the maximum number that you can store in big
+
+00:34:57.000 --> 00:35:02.480
+serial is a lot higher when it comes to serial so usually when you're dealing
+
+00:35:03.000 --> 00:35:08.000
+with production systems we go with big serial when we want to make ID as our
+
+00:35:08.000 --> 00:35:13.560
+primary key so primary key is basically a unique field using which we can
+
+00:35:14.000 --> 00:35:19.000
+identify a particular row in a table right now serial is an integer which is
+
+00:35:19.000 --> 00:35:27.000
+going to be automatically incrementing with each entry in our table then we have small int we have big int and we
+
+00:35:27.000 --> 00:35:33.080
+have integer all these three are basically integers just that the capacity as I said the maximum number
+
+00:35:34.000 --> 00:35:40.000
+that you can store an integer so this is how the scale works we have integer
+
+00:35:40.000 --> 00:35:47.760
+Which is less than small end Which is less than big end so depending on your need you can either go with integer
+
+00:35:48.000 --> 00:35:55.960
+small end or big end same way we have decimal and numeric which are mostly considered identical you can use either
+
+00:35:56.000 --> 00:36:02.841
+of them they pretty much much behave the same way right and the purpose of this
+
+00:36:03.000 --> 00:36:10.000
+is what does this 10 and this two means is it basically says you can store a
+
+00:36:10.000 --> 00:36:16.000
+number you can store a number in this format right on the right side of the
+
+00:36:16.000 --> 00:36:21.840
+decimal point there will always be two numbers right that's what this two means
+
+00:36:22.000 --> 00:36:29.000
+on the right side of the decimal point there will always be two numbers and what do 10 means is across all these
+
+00:36:29.000 --> 00:36:34.000
+numbers in this complete number across all these numbers in this numerical
+
+00:36:34.000 --> 00:36:40.200
+repes representation the maximum amount you can store is 10 so you can store
+
+00:36:41.000 --> 00:36:48.000
+something like 1 2 3 4 5 6 7 8 dot 9 0
+
+00:36:48.000 --> 00:36:54.000
+right now if you count it we have 10 numbers we cannot store something like
+
+00:36:54.000 --> 00:37:01.000
+three here we cannot add something like this because the maximum we can store is 10 numbers across this whole numerical
+
+00:37:01.000 --> 00:37:06.399
+representation right and on the right side we have two numbers this is what
+
+00:37:07.000 --> 00:37:14.000
+this means and the question mostly people ask is what is the difference
+
+00:37:14.000 --> 00:37:21.000
+between decimal or numeric something like this as compared to something like real or double Precision or float right
+
+00:37:21.000 --> 00:37:27.880
+now the difference is a little complicated floating Point numbers they can be real double float whatever you
+
+00:37:28.000 --> 00:37:33.439
+call them they are represented in a very different manner as compared to the
+
+00:37:34.000 --> 00:37:40.000
+decimal counterparts which we have in decimal and numeric so the thumb rule
+
+00:37:40.000 --> 00:37:46.640
+that you should have is if accuracy is an important aspect for that field so
+
+00:37:47.000 --> 00:37:54.000
+let's say you are storing an information like price for a field like price accuracy is very important right because
+
+00:37:54.000 --> 00:38:00.000
+it is going to be involved in a lot of calculation and a lot of things can go wrong if you
+
+00:38:00.000 --> 00:38:06.359
+have different different representations of the same number in different different systems etc etc right the
+
+00:38:07.000 --> 00:38:13.960
+accuracy is very important when it comes to a field like price so in this case you should always go with decimal right
+
+00:38:14.000 --> 00:38:21.000
+you should always stick with either decimal or numeric but standard says you can go with decimal right so if accuracy
+
+00:38:21.000 --> 00:38:26.000
+is an important aspect then always go with decimal because floating Point
+
+00:38:26.000 --> 00:38:32.961
+representation can have different different values across different different systems because of the way they are stored
+
+00:38:33.000 --> 00:38:39.480
+because of the way they are processed they have a very different algorithm when it comes to rendering or at the
+
+00:38:40.000 --> 00:38:47.000
+same time let's say you have a field like size right and it is a size of a
+
+00:38:47.000 --> 00:38:52.560
+area it can be something like five 67.
+
+00:38:53.000 --> 00:38:58.000
+8987 something like this right some fractional number some floating Point
+
+00:38:58.000 --> 00:39:09.000
+number where accuracy let's say if 89 87 turns into 9 or 8 9 67 something like
+
+00:39:09.000 --> 00:39:14.000
+this very small discrepancies in the accuracy or the representation of the
+
+00:39:14.000 --> 00:39:19.560
+number does not impact a lot of difference in your systems when you have
+
+00:39:20.000 --> 00:39:25.000
+numbers like this you should go with floating points right now if you have a
+
+00:39:25.000 --> 00:39:30.841
+question like if decimals are always accurate then why shouldn't we always go
+
+00:39:31.000 --> 00:39:37.000
+with decimals and the reason is because decimals always have accurate representation of their value and
+
+00:39:37.000 --> 00:39:42.000
+because floating points don't have that kind of accuracy floating points are
+
+00:39:42.000 --> 00:39:48.000
+considered faster when it comes to storage when it comes to performing different different calculations etc etc
+
+00:39:48.000 --> 00:39:54.000
+right floating points are very fast that is the reason in a lot of scientific
+
+00:39:54.000 --> 00:40:00.320
+computation based domains roting points are preferred as compared to decimals or
+
+00:40:01.000 --> 00:40:06.000
+decimal representations so you should always evaluate what kind of value that you're
+
+00:40:06.000 --> 00:40:13.000
+going to store and if it is not something that is going to have a lot of impact if there are small discrepancies
+
+00:40:13.000 --> 00:40:20.000
+in the representation of the number then you should go with float because they are very fast to process and very
+
+00:40:20.000 --> 00:40:26.280
+preferable in these kinds of scenarios but if it is a value like price or
+
+00:40:27.000 --> 00:40:33.960
+something something very critical where accuracy matters a lot then always go with decimals right that covers pretty
+
+00:40:34.000 --> 00:40:42.000
+much all the floating Point data types then we have a very interesting category which are string categories and we have
+
+00:40:42.000 --> 00:40:48.000
+three types in that we have care V care and text now all these three data types
+
+00:40:48.000 --> 00:40:55.639
+store text that is the similarity between the three data types the difference is when we say car 10 and
+
+00:40:56.000 --> 00:41:01.441
+inside this field if he says store something like AB if you store something
+
+00:41:02.000 --> 00:41:08.000
+like this inside a data type which is declared as this and the length is
+
+00:41:08.000 --> 00:41:13.841
+defined as 10 then what the database system will do is it will pad extra
+
+00:41:14.000 --> 00:41:21.000
+eight spaces in that field before saving because we have defined the length is 10
+
+00:41:21.000 --> 00:41:27.000
+and it is a care data type right that is the property of character data type
+
+00:41:27.000 --> 00:41:33.360
+whatever length that you have defined does not matter the actual value that
+
+00:41:34.000 --> 00:41:39.000
+you're are trying to insert it will always try to store the same length if
+
+00:41:39.000 --> 00:41:44.399
+you don't provide the same length then it will just pad some empty spaces right
+
+00:41:45.000 --> 00:41:51.000
+inside whatever way it is represented it will add some empty spaces and it that's how it will store it and that is the
+
+00:41:51.000 --> 00:41:56.959
+reason people came up with another standard which is called Vare also known as variable character now the way it
+
+00:41:57.000 --> 00:42:05.000
+works is when we say the length is 255 what it means 255 is the maximum length
+
+00:42:05.000 --> 00:42:11.321
+that you can store in this field but if you store something like this AB then
+
+00:42:12.000 --> 00:42:20.000
+the length will be two right it won't add Extra Spaces just to make a for this 255 length if you store a smaller value
+
+00:42:20.000 --> 00:42:25.000
+then it will be two if you store something like a b c d then it'll be
+
+00:42:25.000 --> 00:42:30.000
+four etc etc right depending depending on what Valu are actually being inserted
+
+00:42:30.000 --> 00:42:37.360
+into the database it will adjust itself just that the maximum amount the maximum
+
+00:42:38.000 --> 00:42:45.840
+number that you can store is 255 you cannot exceed that if you do then you will get a database level error now the
+
+00:42:46.000 --> 00:42:52.000
+last thing is text which is a very modern alternative to Ware so imagine
+
+00:42:52.000 --> 00:42:57.000
+Vare without any length field basically any amount of text
+
+00:42:57.000 --> 00:43:03.640
+a text of any length that's what text means you don't enforce any length on
+
+00:43:04.000 --> 00:43:10.000
+this field you can store a text of any length usually it has some kind of upper
+
+00:43:10.000 --> 00:43:15.399
+limit like 250 MB or something something you can do your own research for that
+
+00:43:16.000 --> 00:43:22.000
+but yeah and when we say 250 MB of text it is very very very long text right
+
+00:43:22.000 --> 00:43:28.359
+usually we won't be needing that much but that's what it means now the question is when you want to store a
+
+00:43:29.000 --> 00:43:34.000
+string which one you should go with the first thing is never choose care right
+
+00:43:34.000 --> 00:43:39.680
+it it is a very old standard people used to do it way back so either go with
+
+00:43:40.000 --> 00:43:47.000
+varer or text you can use care if you know beforehand that the length is
+
+00:43:47.000 --> 00:43:52.839
+always going to be the same right it cannot be variable so let's say you are
+
+00:43:53.000 --> 00:44:01.000
+storing the codes of all the days of a week so the values can be M Mo or Tu or
+
+00:44:01.000 --> 00:44:07.000
+W Etc you get my point right if you have a requirement where you know that you
+
+00:44:07.000 --> 00:44:12.800
+have all these values and all of them have the same length then you can go
+
+00:44:13.000 --> 00:44:19.559
+with a data type like Car 2 and this way you won't be wasting a lot of space
+
+00:44:20.000 --> 00:44:26.000
+because of the variable length of different different entries of the data right only go with care if you have a
+
+00:44:26.000 --> 00:44:31.679
+use case like is but if it is a general text let's say name of a customer name
+
+00:44:32.000 --> 00:44:38.000
+of a product etc etc or a description Etc ET then either go with Vare or text
+
+00:44:38.000 --> 00:44:43.000
+now how do you choose Vare versus text what I believe personally is you should
+
+00:44:43.000 --> 00:44:51.159
+always go with text because if you go explore the documentation of Whois they
+
+00:44:52.000 --> 00:45:00.000
+themselves recommend that always use text which is the model alternative of Vare without length because most people
+
+00:45:00.000 --> 00:45:07.560
+what they confus with is if you use Vare with 255 this is going to perform better
+
+00:45:08.000 --> 00:45:13.760
+as compared to a field like text or you cannot index a field uh we'll cover
+
+00:45:14.000 --> 00:45:19.000
+index shortly but people believe you cannot index a field of type text there
+
+00:45:19.000 --> 00:45:26.000
+are a lot of misconceptions around this because other databases databases like MySQL SQL Server sqlite they have
+
+00:45:26.000 --> 00:45:34.000
+different different conventions the way they operate the way they function are very different from postgress and when
+
+00:45:34.000 --> 00:45:41.000
+people switch between different different databases they get confused or they are misguided so if you explore the
+
+00:45:41.000 --> 00:45:47.599
+official documentation of postgress they recommend that always go with text there is pretty much no performance difference
+
+00:45:48.000 --> 00:45:53.800
+between Vare or text and the second thing which is my personal opinion that
+
+00:45:54.000 --> 00:46:00.000
+using something like Vare 250 which is by the way a convention from
+
+00:46:00.000 --> 00:46:07.000
+myql that people from myql which was a very popular database and that has a
+
+00:46:07.000 --> 00:46:13.599
+Convention of using Vare 255 and that's the reason a lot of people still use this and
+
+00:46:14.000 --> 00:46:20.841
+255 is at least when it comes to postgress 255 has a meaning in the
+
+00:46:21.000 --> 00:46:26.000
+context of a mySQL database but when it comes to postgress people just use the
+
+00:46:26.000 --> 00:46:32.960
+number 255 as a random number right it has no meaning whatsoever in a postgress
+
+00:46:33.000 --> 00:46:38.800
+database and people just use it without thinking just because the way it has
+
+00:46:39.000 --> 00:46:46.480
+always been done and that's why I personally believe instead of going with a random number like 255 go with text
+
+00:46:47.000 --> 00:46:53.000
+and and the reason is let's say later on you want to increase the length for some
+
+00:46:53.000 --> 00:47:02.399
+use case let's say you are dealing with a field called description and you just set the length is 255 as V so later on
+
+00:47:03.000 --> 00:47:11.000
+you want to increase the length so to cater to that requirement you have to do a database level migration which affects
+
+00:47:11.000 --> 00:47:17.000
+a lot of data and a lot riskier of course migrations are performed on a day-to-day basis but still you should
+
+00:47:17.000 --> 00:47:22.000
+always avoid a database level migration if you can right and that's the reason
+
+00:47:22.000 --> 00:47:27.000
+using something like text and enforcing the length for whatever it is on your
+
+00:47:27.000 --> 00:47:34.920
+application Level and since we are not in the data engineering domain we are not in the data analyst domain people in
+
+00:47:35.000 --> 00:47:40.440
+those domains they usually deal with SQL directly right they have some kind of
+
+00:47:41.000 --> 00:47:46.000
+interface and they write SQL directly and they see the result of the SQL data
+
+00:47:46.000 --> 00:47:51.719
+directly etc etc right SQL is their first point of interaction but as backend Engineers when we are dealing
+
+00:47:52.000 --> 00:48:00.401
+with backend systems we usually interact with SQL databases through a driver right we have different
+
+00:48:01.000 --> 00:48:07.000
+different drivers depending on what programming language that we are talking about and that's how we interact with
+
+00:48:07.000 --> 00:48:14.000
+the database through a driver and we have a lot of application code when we are dealing with the data that's the
+
+00:48:14.000 --> 00:48:20.000
+reason we can enforce the length or whatever constraint it is on the
+
+00:48:20.000 --> 00:48:25.000
+application code so that our database migrations all the database system
+
+00:48:25.000 --> 00:48:32.440
+database statements are simpler to read and simpler to maintain so let's say someone new someone new comes over and
+
+00:48:33.000 --> 00:48:39.000
+they look at this they see vat 255 and they think that this has some meaning
+
+00:48:39.000 --> 00:48:45.240
+even though the person who just created it they just added it without thinking
+
+00:48:46.000 --> 00:48:52.000
+right it is just a random number for them but if someone new comes over they will think there is some meaning to this
+
+00:48:52.000 --> 00:48:58.000
+number or there is some meaning to this 10 number they will try to understand and where this is coming from and since
+
+00:48:58.000 --> 00:49:04.560
+there is no documentation they'll try to dig through the code Etc ET there's a lot of headache that comes with it
+
+00:49:05.000 --> 00:49:11.000
+because a number a number like this a number like this this represents that it
+
+00:49:11.000 --> 00:49:16.720
+has some kind of meaning even though it doesn't most of the times right so
+
+00:49:17.000 --> 00:49:23.000
+instead of this if you go with just text then it is a lot simpler to read a lot
+
+00:49:23.000 --> 00:49:29.560
+simpler to write these migration statements all the SQ statements because you won't have to think about these lens
+
+00:49:30.000 --> 00:49:35.000
+and all and if someone new comes over and they read it they just think that it is a text field it is a character field
+
+00:49:35.000 --> 00:49:41.681
+right there is no extra meaning to this so those are some of the concepts surrounding string Fields string data
+
+00:49:42.000 --> 00:49:49.000
+types in post moving on we have Boolean we can store true or false in this field
+
+00:49:49.000 --> 00:49:56.480
+we have date we can just store the date in this and we have time where we can store the time right in hour minute
+
+00:49:57.000 --> 00:50:02.000
+seconds format then we have time stamp for storing the information of date and
+
+00:50:02.000 --> 00:50:07.601
+time at the same time then we have time stamps with is extra Zed at the end
+
+00:50:08.000 --> 00:50:16.000
+which just means store the time zone information also in this so it will store time stamp and a time zone
+
+00:50:16.000 --> 00:50:21.879
+information then we have interval for storing like 10 days or one week etc etc
+
+00:50:22.000 --> 00:50:27.000
+right those kinds of datas then we have uu ID U ID is a very a popular choice
+
+00:50:27.000 --> 00:50:32.881
+when it comes to making table primary keys right because of their Ur flend and
+
+00:50:33.000 --> 00:50:39.760
+their unique nature so that's the reason posg offers a native uid type right inside the database then we have Json
+
+00:50:40.000 --> 00:50:46.000
+and Json b as I have mentioned before postgress offers native Json and we have
+
+00:50:46.000 --> 00:50:52.639
+an extra type which is called Json B also known as Json binary and the primary difference between Json and Json
+
+00:50:53.000 --> 00:51:00.520
+B is when we use a field called Json this will be stored as a plain text a
+
+00:51:01.000 --> 00:51:11.000
+plain text with the key value format that we usually see when we are reading Json but when we use this Json B this
+
+00:51:11.000 --> 00:51:16.000
+will be converted into a different format postgress will serialize it into
+
+00:51:16.000 --> 00:51:22.000
+its own native Json format for efficiency purpose so that it can perform better it can perform a lot of
+
+00:51:22.000 --> 00:51:27.440
+query capabilities etc etc right there something that is limited to postgress
+
+00:51:28.000 --> 00:51:35.000
+it is not an SQL standard and most of the times you should go with Json B because of the performance advantage
+
+00:51:35.000 --> 00:51:40.599
+that it offers then we have the aray types you can store an arrow of different different data types right
+
+00:51:41.000 --> 00:51:47.000
+store an arrow of integer you can store an AR of Json date time Etc whatever all the different different data types that
+
+00:51:47.000 --> 00:51:54.000
+we have then we have some other random data types like storing Network addresses Mac addresses and geometrical
+
+00:51:54.000 --> 00:51:59.920
+points XML etc etc that we don't really use on our data basis but if you do want
+
+00:52:00.000 --> 00:52:05.800
+to use it you can explore the official documentation and you'll find more information on that and this is how we
+
+00:52:06.000 --> 00:52:11.960
+insert data into our database we write insert into the table name and the Order
+
+00:52:12.000 --> 00:52:17.679
+of the all the fields that we want to insert the data in and then we provide
+
+00:52:18.000 --> 00:52:25.000
+all the values in the same order that we wrote Our fields in right and this is how we are inserting all the data this
+
+00:52:25.000 --> 00:52:30.680
+is an example example small integer this is an integer big integer as you can see
+
+00:52:31.000 --> 00:52:36.880
+it is a lot higher than a normal integer then we have decimal we have real double
+
+00:52:37.000 --> 00:52:44.520
+Precision which basically floating Point representations then we have character Vare and text and we have bullan we can
+
+00:52:45.000 --> 00:52:50.000
+either pass true or false here we have date we have time and hour minute
+
+00:52:50.000 --> 00:52:56.919
+seconds format we have time stamp where we have the date and the time we have time stamps you have date time and the
+
+00:52:57.000 --> 00:53:03.760
+time zone information then we have interval have uid this this is what a typical uid looks like we have Json Json
+
+00:53:04.000 --> 00:53:10.000
+B and while inserting even though Json and Json B looks the same but postgress
+
+00:53:10.000 --> 00:53:17.399
+serializes Json B into a different format for faster processing and faster retrial right then we have array then we
+
+00:53:18.000 --> 00:53:25.000
+have IP addresses Mac addresses geometrical points and XML etc etc right all the data types that we basically saw
+
+00:53:25.000 --> 00:53:31.000
+and that's pretty much all about about all the data types that we are going to deal with as backend engineers in a
+
+00:53:31.000 --> 00:53:37.000
+typical database system next up what we are going to do is we are going to
+
+00:53:37.000 --> 00:53:43.359
+design the database of a project management platform in the previous
+
+00:53:44.000 --> 00:53:51.000
+video we created the apis we designed we modeled the apis of a project management
+
+00:53:51.000 --> 00:53:56.000
+platform similarly to understand different concepts of databases and and
+
+00:53:56.000 --> 00:54:01.679
+different relevant Concepts not just theoretical concepts are very Advanced concept that we don't necessarily use on
+
+00:54:02.000 --> 00:54:09.000
+a day-to-day basis but very relevant Concepts in database systems especially in postgress we are going to design a
+
+00:54:09.000 --> 00:54:16.000
+database of a project management platform and we are also going to write queries for different different apis
+
+00:54:16.000 --> 00:54:21.399
+using the same databases now before we get into that just want to bring up one
+
+00:54:22.000 --> 00:54:29.000
+topic which are known as migrations in systems especially in production systems
+
+00:54:29.000 --> 00:54:36.000
+you don't necessarily just open a software like table plus and you just
+
+00:54:36.000 --> 00:54:41.480
+start writing queries right you cannot do that because if something goes wrong
+
+00:54:42.000 --> 00:54:47.000
+or even if something does not go wrong but there is no way to track what all
+
+00:54:47.000 --> 00:54:52.799
+changes that are applied to a particular databas over time or who applied it
+
+00:54:53.000 --> 00:54:59.000
+right there is no way to control the version or the control the state of the
+
+00:54:59.000 --> 00:55:06.000
+databases across different different times right and that is the reason most database systems follow something called
+
+00:55:06.000 --> 00:55:11.000
+as database migrations now database migrations are basically different
+
+00:55:11.000 --> 00:55:16.239
+different files let's say we have 1. SQL we have a folder which are called
+
+00:55:17.000 --> 00:55:22.000
+migrations inside the folder database right you have a folder structure like
+
+00:55:22.000 --> 00:55:28.401
+this you have DB folder inside that you have migrations and inside that you have different different files you have 1
+
+00:55:29.000 --> 00:55:36.000
+dsql you have 2. SQL you have 3 dsql etc etc right and in each file you have a
+
+00:55:36.000 --> 00:55:44.000
+couple of SQL statements normal SQL statements nothing fancy right you have create table or create index or drop
+
+00:55:44.000 --> 00:55:49.000
+table etc etc and with that you have a tool usually it's a command line tool we
+
+00:55:49.000 --> 00:55:57.801
+have a lot of command line tools for performing migrations and maintaining migrations for example Le we have dbate
+
+00:55:58.000 --> 00:56:04.000
+or we have go migrate right a lot of this famous tools now what this tool
+
+00:56:04.000 --> 00:56:10.200
+does it goes to this location DB migrations and goes through all these
+
+00:56:11.000 --> 00:56:17.000
+files in this sequential Manner and because of that we write the names of
+
+00:56:17.000 --> 00:56:22.000
+these files in a sequential manner either we perform some kind of numerical
+
+00:56:22.000 --> 00:56:28.960
+series 1 2 3 or we add dates uh timestamps and since time stamps follow
+
+00:56:29.000 --> 00:56:35.800
+a single uh flow that's the reason we get sequential files right okay now what
+
+00:56:36.000 --> 00:56:41.801
+this tool does it goes through all those files in that sequence and applies all
+
+00:56:42.000 --> 00:56:47.000
+the SQL statements basically executes all these SQL queries on that particular
+
+00:56:47.000 --> 00:56:55.000
+databases whatever database that you have configured in your environment it executes all this SQL statements on that
+
+00:56:55.000 --> 00:57:03.000
+data database inside migration also we have two kinds of migration we have up migrations and we have down migrations
+
+00:57:03.000 --> 00:57:09.000
+now some of the modern approaches of handling databases they don't really believe or they don't really Implement
+
+00:57:09.000 --> 00:57:15.240
+down migrations but this is the standard way of operating right you have up migrations up migrations are basically
+
+00:57:16.000 --> 00:57:22.000
+whatever change that you want to do you want to create a new table so you write create table etc etc you want to create
+
+00:57:22.000 --> 00:57:28.919
+a new type let's say you want to create a new enum type you write create type enom etc etc then you want to create
+
+00:57:29.000 --> 00:57:36.441
+some indexes whatever all the create statements you write one by one right with proper SQL syntax or postgress
+
+00:57:37.000 --> 00:57:44.000
+syntax then depending on the tool let's say a tool like dbate what it does it
+
+00:57:44.000 --> 00:57:49.000
+divides the same file the same SQL file let's say 1. SQL into two sections one
+
+00:57:49.000 --> 00:57:54.399
+section with a comment for up migrations and another section for down migrations
+
+00:57:55.000 --> 00:58:01.000
+now the purpose of down migration is whatever change you did in your up
+
+00:58:01.000 --> 00:58:08.921
+migrations whatever change you applied to the database in the down migration you have to revert all those changes so
+
+00:58:09.000 --> 00:58:14.000
+that the reason for having this feature called down migration is let's say you
+
+00:58:14.000 --> 00:58:21.399
+applied some migrations you applied some changes to your database systems and something goes wrong right or something
+
+00:58:22.000 --> 00:58:28.000
+breaks in your production system or anything can go wrong what what you want to do you want to roll back to previous
+
+00:58:28.000 --> 00:58:35.000
+version of the database without any changes right the state has to be the same for that to happen you have to have
+
+00:58:35.000 --> 00:58:42.479
+down migrations so that all the changes that you did in your up migration the down migrations can rever that so that
+
+00:58:43.000 --> 00:58:48.960
+you can go to a previous state you can roll back okay that's how a migration
+
+00:58:49.000 --> 00:58:56.000
+workflow works you have a tool and that tool usually creates a table called SK
+
+00:58:56.000 --> 00:59:02.000
+scha something like that in your database and using which it tracks that which is the current version of the
+
+00:59:02.000 --> 00:59:09.800
+database right let's say you have 1 SQL 2. SQL 3. SQL right then in your schema
+
+00:59:10.000 --> 00:59:16.879
+table you will have something like four right current schema is four because four is the latest changes that you have
+
+00:59:17.000 --> 00:59:23.000
+applied on your database when you come back and you want to add another file. 5. SQL before you apply that file before
+
+00:59:23.000 --> 00:59:29.000
+you up that migration your current data schema will still have four right that's
+
+00:59:29.000 --> 00:59:34.760
+how the tool works you have a migration tool which goes through all your SQL files applies all the SQL queries on
+
+00:59:35.000 --> 00:59:41.000
+your databases one by one if it is an up migration then it applies all the changes if it is a down migration it
+
+00:59:41.000 --> 00:59:46.000
+reverse all the changes for that version now the question is why do we need migrations there are a couple of reasons
+
+00:59:46.000 --> 00:59:51.800
+one reason as I've already mentioned you cannot just open a graphical tool and execute SQL statements because that's
+
+00:59:52.000 --> 00:59:57.000
+very hard to keep track of what are the all the changes that you made right
+
+00:59:57.000 --> 01:00:02.879
+unless you want to save it to a particular file and you want to commit to git etc etc and after all those
+
+01:00:03.000 --> 01:00:08.960
+things you will come up with your own migration system that's why we have this concept called migrations couple of
+
+01:00:09.000 --> 01:00:15.000
+advantages of using migration is one as I said keeping track of
+
+01:00:15.000 --> 01:00:22.000
+database changes keeping track of database changes over time right you have a file you have a lot of files in a
+
+01:00:22.000 --> 01:00:29.359
+particular folder which is committed to your version control system let's say it's git or git lab bit bucket whatever
+
+01:00:30.000 --> 01:00:36.000
+platform that you follow to Version Control your code usually your migration statements stay with your code and you
+
+01:00:36.000 --> 01:00:43.000
+commit it to get GitHub whatever platform you follow and over the time you keep adding new migration files to
+
+01:00:43.000 --> 01:00:48.000
+the same folder and that's how you keep track of all the changes that are
+
+01:00:48.000 --> 01:00:54.280
+happening to your database schema second is roll back as I already mentioned if something goes wrong you can roll back
+
+01:00:55.000 --> 01:01:02.000
+to a particular version so that's pretty much all there is to it migrations are a system using which you apply new changes
+
+01:01:02.000 --> 01:01:08.919
+on top of your databases you can add new tables you can modify tables you can create indexes you can create triggers
+
+01:01:09.000 --> 01:01:15.441
+etc etc right whatever change that you want to perform on a database you have
+
+01:01:16.000 --> 01:01:22.720
+to create a new migration for it because relational databases follow a particular
+
+01:01:23.000 --> 01:01:30.000
+strict schema you cannot just insert data randomly into the databases you have to follow a particular schema
+
+01:01:30.000 --> 01:01:36.000
+that's the reason we have this migration statements to make changes to the database over time using any command
+
+01:01:36.000 --> 01:01:42.760
+line tool now we will start modeling our database for our project management platform and for that we'll write
+
+01:01:43.000 --> 01:01:48.000
+migrations okay here I have my vs code open this is where we'll write all our
+
+01:01:48.000 --> 01:01:53.920
+SQL statements to model our database right so for the sake of migration we
+
+01:01:54.000 --> 01:01:59.120
+are going to use d mate it's a command line migration tool that helps applying
+
+01:02:00.000 --> 01:02:05.000
+all the changes to your database right and for that we have to provide the URL
+
+01:02:05.000 --> 01:02:13.000
+of our database to the tool and for that we have to create a new environment file. EnV and inside that we can create
+
+01:02:13.000 --> 01:02:19.921
+a variable called database URL and the tool will pick up the value of our
+
+01:02:20.000 --> 01:02:25.280
+postgress database URL from this location okay so to create our first
+
+01:02:26.000 --> 01:02:32.000
+migration dbate offers a command you can write dbate new create users St that
+
+01:02:32.000 --> 01:02:38.000
+sounds right so press enter it creates a new folder called DB inside that another
+
+01:02:38.000 --> 01:02:43.199
+folder called migrations and inside that a migration file so as I said it can
+
+01:02:44.000 --> 01:02:49.000
+follow a sequential number like 1 2 3 4 5 or time stamps whichever sequence that
+
+01:02:49.000 --> 01:02:54.000
+you want to prefer right in this case it's adding a time stamp then the name
+
+01:02:54.000 --> 01:03:01.000
+of our file which is created users table for now it's empty we'll add our migration statements here pretty soon so
+
+01:03:01.000 --> 01:03:06.520
+this is how as I mentioned this section is for writing out down migrations
+
+01:03:07.000 --> 01:03:13.000
+whatever SQL statements that we write after this comment are considered as
+
+01:03:13.000 --> 01:03:18.000
+down migrations and whatever SQL statements that we write before this
+
+01:03:18.000 --> 01:03:24.000
+down migration and after this up migration are considered as our up migrations right now to save some time
+
+01:03:24.000 --> 01:03:30.400
+I'll just paste all the SQL statements and then we can go through that one by one right I've pasted all the SQL
+
+01:03:31.000 --> 01:03:37.000
+queries that are needed to perform this migration the up migrations and create
+
+01:03:37.000 --> 01:03:42.439
+all the necessary tables so let's explore all the statements one by one to
+
+01:03:43.000 --> 01:03:48.000
+understand all the concepts surrounding it the first thing that you notice is we are
+
+01:03:48.000 --> 01:03:56.040
+creating some data types called as enums right now enums are basically all those
+
+01:03:57.000 --> 01:04:04.000
+values for which you have a predefined set of allowed values for example we
+
+01:04:04.000 --> 01:04:10.000
+have a field called status in the projects table and for that we only want
+
+01:04:10.000 --> 01:04:15.680
+to allow these three values the project status can either be active or completed
+
+01:04:16.000 --> 01:04:23.000
+or achieved active or completed or archived right in the same way for tasks
+
+01:04:23.000 --> 01:04:28.000
+in the task table the task status either can be pending in progress completed or
+
+01:04:28.000 --> 01:04:33.159
+cancelled same way for members they either can have the role owner admin or
+
+01:04:34.000 --> 01:04:40.000
+member the reason for using a data type called enum instead of just going with
+
+01:04:40.000 --> 01:04:46.561
+our standard text because first thing data Integrity data Integrity when we
+
+01:04:47.000 --> 01:04:53.000
+say in the context of databases we mean we leave the responsibility of checking
+
+01:04:53.000 --> 01:05:00.000
+the validity the checking the accuracy of the data to the database instead of our application code because we created
+
+01:05:00.000 --> 01:05:06.440
+types these enum types and we used these types let's say we created this type
+
+01:05:07.000 --> 01:05:13.000
+called project status and as you can see we used it here right in the status field that's the type of the status
+
+01:05:13.000 --> 01:05:18.480
+field is our custom inom type which is project status because we did this
+
+01:05:19.000 --> 01:05:24.000
+whenever we insert data or whenever we are trying to update data in the
+
+01:05:24.000 --> 01:05:29.879
+projects table and and in the field of status if we try to insert any random
+
+01:05:30.000 --> 01:05:37.000
+string or let's say we try to install we have active completed or archived we try
+
+01:05:37.000 --> 01:05:42.879
+to inster something something if we try to insert some random string like this
+
+01:05:43.000 --> 01:05:48.721
+we will get a database level error we don't have to check this in our application code we can leave that
+
+01:05:49.000 --> 01:05:56.000
+responsibility for the database we can check it in our application code that is just decreasing the scope of the error
+
+01:05:56.000 --> 01:06:02.000
+but still to make it more robust to make it more secure we can provide a set of
+
+01:06:02.000 --> 01:06:07.601
+allowed values and we can use that custom type for any field then whenever
+
+01:06:08.000 --> 01:06:16.000
+we insert some data whenever we update some data the database will check whether that data whatever value that we
+
+01:06:16.000 --> 01:06:22.000
+are providing for the Project's status whether it is one of these if it's not
+
+01:06:22.000 --> 01:06:28.399
+then we'll get a database level error okay the first thing is data Integrity the second thing is documentation and I
+
+01:06:29.000 --> 01:06:34.000
+think this part the second point is more important than the first point because
+
+01:06:34.000 --> 01:06:40.000
+the first point data Integrity this we can do in our application code right we
+
+01:06:40.000 --> 01:06:47.480
+since we are talking in the context of backends we have a programming language in our hand and we can validate whether
+
+01:06:48.000 --> 01:06:53.000
+whatever status that is coming from the user that is coming from the front end or whatever application code whether it
+
+01:06:53.000 --> 01:07:00.359
+is one of these strings or not completed or archived we can do that in our application code but another advantage
+
+01:07:01.000 --> 01:07:07.000
+of using enums in our migration statements is when you're going through your old migration statements for
+
+01:07:07.000 --> 01:07:13.000
+debugging something or let's say you are unboarding a new team member into your team and they are going through the
+
+01:07:13.000 --> 01:07:18.681
+database migration statements to understand what all changes that the project went through over the last
+
+01:07:19.000 --> 01:07:25.000
+couple of months or the last couple of years and they want to understand right what is the state of the database what
+
+01:07:25.000 --> 01:07:31.000
+are the past states of the database what changes happened over the time etc etc
+
+01:07:31.000 --> 01:07:37.000
+right and when they are doing that when they are going through all the database migration statements if they come across
+
+01:07:37.000 --> 01:07:42.800
+this table called projects and they see the field status and if it is of type
+
+01:07:43.000 --> 01:07:49.401
+text but in our application code we are only doing active completed archived now
+
+01:07:50.000 --> 01:07:55.000
+there is no way for them to find out this piece of information that you
+
+01:07:55.000 --> 01:08:00.000
+cannot put any arbitrary text into your status field it has to be either of
+
+01:08:00.000 --> 01:08:05.799
+these three right so to find out that piece of information they have to go through all the application code they
+
+01:08:06.000 --> 01:08:11.000
+have to see what what are all the places where this field is used and to track
+
+01:08:11.000 --> 01:08:17.000
+down all those use cases then they can boil it down to these three values which
+
+01:08:17.000 --> 01:08:23.918
+is a lot of headache right so using enum type provides some kind of documentation
+
+01:08:24.000 --> 01:08:30.761
+for you for your team members for your future team members so that at one glance you can tell what are all the
+
+01:08:31.000 --> 01:08:36.000
+allowed fields that can be in a particular field which makes everything
+
+01:08:36.000 --> 01:08:41.318
+very easy to understand right so that's all about enum fields we are creating
+
+01:08:42.000 --> 01:08:47.841
+three enum types and this is a syntax we write create type the name of the enum
+
+01:08:48.000 --> 01:08:55.000
+and we write as enum and inside the braces we provide all the allowed values we create three types three enum types
+
+01:08:55.000 --> 01:09:01.920
+and we are going to use this in our future tables now moving on we are creating a users table since it's a
+
+01:09:02.000 --> 01:09:08.000
+project management platform of course we'll have users right so that's the first table we are starting with we are
+
+01:09:08.000 --> 01:09:14.000
+creating a table called users and if you notice this each table has some default
+
+01:09:14.000 --> 01:09:19.398
+fields we have ID we have created it we have updated it same for user profiles
+
+01:09:20.000 --> 01:09:26.919
+you have ID created at updated at for projects we have ID created at updated so each table has this kind of metadata
+
+01:09:27.000 --> 01:09:36.000
+kind of field the ID is not really a metadata it is the primary key and by primary key I mean using this ID we can
+
+01:09:36.000 --> 01:09:42.000
+uniquely identify a particular Row in this table right let's say we want to
+
+01:09:42.000 --> 01:09:49.520
+find out or let's say in our backend API we have a requirement that we want the information of user okay since it's a uu
+
+01:09:50.000 --> 01:09:58.000
+ID let's generate a random uu ID and let's paste it and a comment here here
+
+01:09:58.000 --> 01:10:04.000
+okay now we have a requirement in our back end we have a API which takes the
+
+01:10:04.000 --> 01:10:09.720
+user ID in a dynamic parameter and we have to return the details of that user
+
+01:10:10.000 --> 01:10:15.000
+so this is the ID of that user and we have to find out the information of the
+
+01:10:15.000 --> 01:10:21.000
+user using this ID now if we don't make a particular field let's say the ID
+
+01:10:21.000 --> 01:10:26.000
+field primary key okay we don't assign the
+
+01:10:26.000 --> 01:10:33.800
+condition primary key to a particular field there's a couple of things that can happen this primary key property has
+
+01:10:34.000 --> 01:10:40.400
+some implicit properties those properties are if you write primary key for a particular field that field cannot
+
+01:10:41.000 --> 01:10:46.000
+be null not null and it also has a unique constraint so relational
+
+01:10:46.000 --> 01:10:53.160
+databases have this concept called constraints right you can apply a particular condition particular property
+
+01:10:54.000 --> 01:10:59.880
+to a field and that property or that condition will
+
+01:11:00.000 --> 01:11:06.000
+protect that field from going corrupt okay that's a very high level definition we'll see what that means when we
+
+01:11:06.000 --> 01:11:13.000
+encounter more examples so when we say primary key it means it implicitly has these two properties not null and unique
+
+01:11:13.000 --> 01:11:19.000
+though so this field cannot be null and this will always be unique if there is
+
+01:11:19.000 --> 01:11:25.040
+another entry with the same value gets inserted into this table we'll get a database level errors and because of
+
+01:11:26.000 --> 01:11:32.000
+this implicit properties and some other foreign key Behavior we use this
+
+01:11:32.000 --> 01:11:38.000
+property called primary key for our ID field so each table will have a field by
+
+01:11:38.000 --> 01:11:43.839
+convention called ID and we will assign the property primary Q to that which
+
+01:11:44.000 --> 01:11:49.000
+will help us fetch different different information of the user okay now what we
+
+01:11:49.000 --> 01:11:54.399
+are saying we have a field called ID it is of type uu ID and it will be a
+
+01:11:55.000 --> 01:12:02.000
+primary key for this table and by default if the ID is not provided when
+
+01:12:02.000 --> 01:12:07.639
+an insert statement is executed by default generate a random U ID okay this
+
+01:12:08.000 --> 01:12:13.000
+is what this means this is by default natively provided by postgress so if we
+
+01:12:13.000 --> 01:12:19.401
+don't provide the ID field which we generally don't we leave it to postgress the database system to generate a random
+
+01:12:20.000 --> 01:12:25.960
+ID for us and to assign it to that R next we have another field called email
+
+01:12:26.000 --> 01:12:32.000
+and it is of type text it is not null one thing to keep in mind is by default
+
+01:12:32.000 --> 01:12:38.000
+all the fields in a postgress table can have null values unless you explicitly
+
+01:12:38.000 --> 01:12:44.000
+specify that it cannot have null values More than 70% of your tables Fields
+
+01:12:44.000 --> 01:12:49.440
+should have the not null constraint right because this not null constraint
+
+01:12:50.000 --> 01:12:55.000
+enables the database to have a consistent state if you don't add this
+
+01:12:55.000 --> 01:13:03.000
+then the application can push null values into the table even though you don't do it uh intentionally because a
+
+01:13:03.000 --> 01:13:08.000
+lot of database interactions are also dealt with automated scripts so that
+
+01:13:08.000 --> 01:13:13.839
+script can have a bug and you'll end up with a lot of null values in your database which makes things very very
+
+01:13:14.000 --> 01:13:20.321
+difficult right so for a lot of reasons like that always try to stick to n Nal
+
+01:13:21.000 --> 01:13:28.000
+okay unless you have a reason for that field to be null okay that's the reason
+
+01:13:28.000 --> 01:13:35.000
+we are writing not null here we have a field called email it is of type text and it cannot be null and we have
+
+01:13:35.000 --> 01:13:40.000
+constraint called unique but this means is each door of this table will have a
+
+01:13:40.000 --> 01:13:47.000
+unique email the moment you try to push another row with the same email address that already exists in the table we will
+
+01:13:47.000 --> 01:13:52.880
+get a database level error that it violates the unique constraint okay and
+
+01:13:53.000 --> 01:13:59.319
+since email is something that we don't want to create two users with the same email we are applying this constraint
+
+01:14:00.000 --> 01:14:06.000
+called unique next we have a field called full name it is of type text again not null then we have password
+
+01:14:06.000 --> 01:14:11.440
+hash it is again of type text and not null since we don't directly store the
+
+01:14:12.000 --> 01:14:19.000
+plain text value of the password we hash the password and store it this it's called password hash just a name then we
+
+01:14:19.000 --> 01:14:24.599
+have two other fields create at and update at and the reason is we want want
+
+01:14:25.000 --> 01:14:31.000
+to know when this user was created okay when was the first time this user was created in our database that's the
+
+01:14:31.000 --> 01:14:39.681
+reason we maintain this field called created it and usually we don't manually insert it we are providing this default
+
+01:14:40.000 --> 01:14:46.000
+property and we are saying if created is not passed by default you can take the
+
+01:14:46.000 --> 01:14:51.599
+current time stamp and you can put it in that row okay and it is of type
+
+01:14:52.000 --> 01:14:58.000
+timestamp with time zone okay this is of type time stamp with time zone this will
+
+01:14:58.000 --> 01:15:04.000
+have the date the time and the time zone information same way updated it we create this field so that we can keep
+
+01:15:04.000 --> 01:15:10.360
+track of when was the last time we updated some field of this row okay and
+
+01:15:11.000 --> 01:15:19.800
+that can have some use cases for example if you have a table in your front end and you want to display all the users in
+
+01:15:20.000 --> 01:15:27.000
+the order of when was the last time their name was updated something like this right so in that case you can use
+
+01:15:27.000 --> 01:15:33.000
+this updated it property to sort by and that's all about users table some of the
+
+01:15:33.000 --> 01:15:39.000
+other things to notice here is all our tables have this plural form right we
+
+01:15:39.000 --> 01:15:45.600
+have users we have user profiles projects and that is a standard a lot of people also prefer the singular form
+
+01:15:46.000 --> 01:15:52.920
+user user profile project Etc ET it's a matter of what your team has decided and
+
+01:15:53.000 --> 01:15:58.000
+what your company has decided but the industry standard is to mostly stick
+
+01:15:58.000 --> 01:16:03.440
+with the plural form second thing all the table names and all the field names
+
+01:16:04.000 --> 01:16:10.760
+will be small case and snake case and by that I mean if it is a single word it
+
+01:16:11.000 --> 01:16:17.000
+will have small case of course as we have users ID email right all small case
+
+01:16:17.000 --> 01:16:23.480
+if it has multiple words let's say full name password hash created it update then we'll use snake case if you are
+
+01:16:24.000 --> 01:16:30.920
+coming from other progr programming languages or Etc you might have the instinct to go with uh camel case right
+
+01:16:31.000 --> 01:16:36.000
+you might want to write something like full name with n capital and you want to
+
+01:16:36.000 --> 01:16:43.000
+merge and get rid of the snake case but that is not a good idea because in postgress everything is case insensitive
+
+01:16:43.000 --> 01:16:49.000
+by Nature so even if you write camel case postgress will take it as so if you
+
+01:16:49.000 --> 01:16:55.921
+write something like this will name pogress will understand this will name
+
+01:16:56.000 --> 01:17:02.000
+unless you write it like this full name with quotes and when you're writing your
+
+01:17:02.000 --> 01:17:07.000
+application code using double Cod again and again can be very difficult and make
+
+01:17:07.000 --> 01:17:13.559
+the code very ugly that's the reason we always try to stick with small case we make everything small case and if you
+
+01:17:14.000 --> 01:17:21.000
+have multiple wordss we stick with snake case so that we can avoid using double codes to make postgress understand case
+
+01:17:21.000 --> 01:17:28.000
+sensitivity okay that's some of the things that you have to remember moving on we have another table called user
+
+01:17:28.000 --> 01:17:36.000
+profiles now if you check the commment it says one to one relationship with users now you might have a question like
+
+01:17:36.000 --> 01:17:41.800
+why are we creating a different table for storing information of the user right why don't we store all this
+
+01:17:42.000 --> 01:17:48.000
+information in the same table and the reason for that is you when you're designing a database you have to take
+
+01:17:48.000 --> 01:17:55.601
+into account some of the different different situations that you might modify your data in so if you think
+
+01:17:56.000 --> 01:18:04.000
+about a user the only times you are going to make changes to a users entry
+
+01:18:04.000 --> 01:18:10.000
+in the users table is when they are modifying their profile and their profile can have lot of other
+
+01:18:10.000 --> 01:18:16.800
+information for the sake of this example we have just limited it to their image URL their bio their phone number but
+
+01:18:17.000 --> 01:18:22.000
+user can have other fields also right they can have their social media
+
+01:18:22.000 --> 01:18:28.120
+accounts and they can have their websites and their projects etc etc a
+
+01:18:29.000 --> 01:18:34.000
+lot of different information a user profile can have and because of that we in the future we have to make a lot of
+
+01:18:34.000 --> 01:18:41.641
+migrations to the user table itself and we have to constantly modify the users
+
+01:18:42.000 --> 01:18:48.000
+row again and again and we don't necessarily have to do that if we
+
+01:18:48.000 --> 01:18:55.000
+abstract out the users profile information into a different table which can scale over time which can get bigger
+
+01:18:55.000 --> 01:19:01.279
+over time and which does not affect the primary users table directly these are
+
+01:19:02.000 --> 01:19:09.000
+some of the bu cases that we go with one to one relationship for storing users profile information for storing user
+
+01:19:09.000 --> 01:19:14.000
+preference for storing metadata etc etc right this is a common convention that
+
+01:19:14.000 --> 01:19:19.719
+you will see when it comes to modeling your database so we have a table called
+
+01:19:20.000 --> 01:19:27.000
+user profiles inside this we'll store the information of the user for this what we can do is we don't necessarily
+
+01:19:27.000 --> 01:19:35.000
+have to create another ID field because there is a one to one relationship with another table each entry of that table
+
+01:19:35.000 --> 01:19:40.720
+or each row of that table will only have one row in this table that's why it's
+
+01:19:41.000 --> 01:19:46.000
+called one to one relationship and because of that we can get rid of this
+
+01:19:46.000 --> 01:19:52.560
+ID and we can make the user ID which is the foreign key in this table as the
+
+01:19:53.000 --> 01:20:00.000
+primary key so we can write uu ID then instead of not null we can write primary
+
+01:20:00.000 --> 01:20:05.880
+key and we can also get rid of this unique thing now this user ID field is
+
+01:20:06.000 --> 01:20:13.679
+both the primary key and the foreign key in this table and we have some other fields for storing the image URL the bio
+
+01:20:14.000 --> 01:20:21.000
+the phone number and if you notice we are not writing notal here because these can be optional Fields a user can choose
+
+01:20:21.000 --> 01:20:28.360
+not to have a bio they can choose not to provide the phone number or to have a image customized image etc etc right
+
+01:20:29.000 --> 01:20:34.839
+that's the reason we are not writing not n in these fields okay moving on we then
+
+01:20:35.000 --> 01:20:40.000
+have another table called projects now the same thing happens here we have a
+
+01:20:40.000 --> 01:20:45.000
+primary key with ID and we are generating a default random ID each time
+
+01:20:45.000 --> 01:20:50.560
+we enter a new project into the database same way we have the name of the project
+
+01:20:51.000 --> 01:20:56.000
+which is not null and we have the description of the project which can be null we don't care much of the
+
+01:20:56.000 --> 01:21:04.000
+description but we have to have the name of the project that's why we are writing not null here same way we have a status
+
+01:21:04.000 --> 01:21:10.919
+field which is using our custom enum type is project status is not null and
+
+01:21:11.000 --> 01:21:17.361
+if you don't provide any value for this field by default it will be in the active State okay usually when we are
+
+01:21:18.000 --> 01:21:23.000
+going with enum types we provide a default value with one entries of that
+
+01:21:23.000 --> 01:21:29.960
+enum to make easier for us so that we don't have to explicitly push that value from our application code then we have
+
+01:21:30.000 --> 01:21:36.000
+an owner ID which is a foreign key and we write it like this it is a not n
+
+01:21:36.000 --> 01:21:43.520
+level field and says it references the users table and this is a constraint
+
+01:21:44.000 --> 01:21:50.000
+that on delete restrict and this is what it means this owner ID is the foreign
+
+01:21:50.000 --> 01:21:55.560
+key for stable and it references the user table and usually this is how we
+
+01:21:56.000 --> 01:22:02.000
+write users ID and because the ID field is the primary key in the users table we
+
+01:22:02.000 --> 01:22:08.000
+can omit this part and we can only say references users like we are doing here
+
+01:22:08.000 --> 01:22:16.399
+and it means owner ID references the ID field in the user table users table okay
+
+01:22:17.000 --> 01:22:24.000
+now the second part we are putting a condition here saying that on delete restrict this is also known as refer
+
+01:22:24.000 --> 01:22:31.800
+differential Integrity which basically means that we can protect the data across different tables using the
+
+01:22:32.000 --> 01:22:37.000
+relationship between those tables in this case what we are saying if someone
+
+01:22:37.000 --> 01:22:44.000
+deletes this particular user which user the user whose ID is in this table the
+
+01:22:44.000 --> 01:22:50.799
+project table as the owner ID so let's say we have a users table and we have
+
+01:22:51.000 --> 01:22:56.441
+projects table in ID field we have for the sake of this example let's say
+
+01:22:57.000 --> 01:23:03.000
+we have ID is one and in projects field we have another entry owner ID in this
+
+01:23:03.000 --> 01:23:08.800
+row owner ID is one so this user has created a project that's why in the
+
+01:23:09.000 --> 01:23:15.000
+projects table we have a row which has a field called owner ID and the value is
+
+01:23:15.000 --> 01:23:20.960
+one when we write on delete restrict what it means is if someone tries to
+
+01:23:21.000 --> 01:23:27.000
+delete this user this user whose ID is one the database system will check
+
+01:23:27.000 --> 01:23:33.080
+whether this user has some corresponding rows in projects field since it has what
+
+01:23:34.000 --> 01:23:40.000
+it will do is it will check what is the referential Integrity constraint what is the condition we are mentioning here
+
+01:23:40.000 --> 01:23:45.000
+since we are saying restrict it will fail that operation you cannot delete a
+
+01:23:45.000 --> 01:23:51.000
+user unless you delete the project first that's what it means using referential
+
+01:23:51.000 --> 01:23:57.520
+Integrity we can put some restrictions on some operations on some tables using
+
+01:23:58.000 --> 01:24:03.000
+the relationship between those tables and inside referential Integrity we have
+
+01:24:03.000 --> 01:24:09.960
+couple of constants one is on delete restrict second is on delete Cascade and
+
+01:24:10.000 --> 01:24:15.000
+what on delate Cascade means let's say if we had instead of on delate restrict
+
+01:24:15.000 --> 01:24:23.480
+we had on delate Cascade so when someone deletes a particular user the database system will check if there are entries
+
+01:24:24.000 --> 01:24:30.000
+in the projects table which has owner ID as one it will also delete those projects instead of restricting it will
+
+01:24:30.000 --> 01:24:36.000
+Cascade which means it will delete the user and all the associated projects from the projects table they also have
+
+01:24:36.000 --> 01:24:42.000
+another con condition called set null and set default which basically means if
+
+01:24:42.000 --> 01:24:48.160
+someone deletes a particular user then owner ID in case of set null will be set
+
+01:24:49.000 --> 01:24:55.000
+null but since we are saying not null here and if you try to set null then we'll get a database level error and
+
+01:24:55.000 --> 01:25:01.800
+this operation will not go through same way set default will try to set the default value if some default value is
+
+01:25:02.000 --> 01:25:08.000
+provided while creating the table these are pretty much all the referential Integrity constraints that we use on a
+
+01:25:08.000 --> 01:25:13.159
+day-to-day basis to protect our data from going corrupt to protect our data
+
+01:25:14.000 --> 01:25:21.000
+from going inaccurate right so this basically means we cannot delete a user as long as they have some Associated
+
+01:25:21.000 --> 01:25:28.000
+projects in the project table because of this statement on delete restrict and owner ID is a foreign key and similarly
+
+01:25:28.000 --> 01:25:34.961
+we have created it and updated it moving on we have tasks which another table and
+
+01:25:35.000 --> 01:25:40.000
+in the same way we have a primary key called ID and we have a foreign key here
+
+01:25:40.000 --> 01:25:47.640
+called project ID it is a type uu ID because the primary key of projects is
+
+01:25:48.000 --> 01:25:53.000
+ID and ID is of Type U ID and since we'll be storing the values of ID here
+
+01:25:53.000 --> 01:25:59.919
+this is is also U ID and we are saying not n which means there cannot exist a
+
+01:26:00.000 --> 01:26:06.000
+task without an Associated project ID that cannot be an orphan task that's what we are saying here it cannot be
+
+01:26:06.000 --> 01:26:11.561
+null then we have the foreign key constraint the referential Integrity thing you're saying it references
+
+01:26:12.000 --> 01:26:17.720
+projects and since we have AED the field it will check which is the primary key
+
+01:26:18.000 --> 01:26:24.000
+in Project table since ID is the primary key ID is the forign key here then we have the referential integrity
+
+01:26:24.000 --> 01:26:31.000
+constraint we are saying on delete Cascade now as I've already mentioned on delete Cascade means if we have a
+
+01:26:31.000 --> 01:26:39.000
+project with ID one and if we have a task with id2 and project ID 1 this is a
+
+01:26:39.000 --> 01:26:45.000
+projects row there is a task row and if we delete the projects row with ID one
+
+01:26:45.000 --> 01:26:51.000
+it will check that project one has Associated tasks in the task table so
+
+01:26:51.000 --> 01:26:56.480
+what it will do is since we are redit in on delete Cascade it will delete all the
+
+01:26:57.000 --> 01:27:02.000
+tasks which are associated with the project ID one because of referential
+
+01:27:02.000 --> 01:27:09.000
+Integrity this is a very useful Concept in relational databases then moving on we have the title field is of type text
+
+01:27:09.000 --> 01:27:15.000
+and not null and description which can be null and of type text then we have
+
+01:27:15.000 --> 01:27:20.000
+the priority which is an integer we can only store 1 2 3 4 etc
+
+01:27:20.000 --> 01:27:26.000
+etc and it cannot be null by default if we the application does not pass any
+
+01:27:26.000 --> 01:27:33.759
+values we are setting the value one then in the end we have a constraint of check in po or any relational systems we have
+
+01:27:34.000 --> 01:27:39.881
+different different constraints one we have already seen is unique so for that
+
+01:27:40.000 --> 01:27:46.000
+field in the whole table you can have only one value for a particular field
+
+01:27:46.000 --> 01:27:51.599
+and that value will be unique across the whole table then we have not null which
+
+01:27:52.000 --> 01:27:57.000
+enforces the condition that you cannot set null in this field similarly we have
+
+01:27:57.000 --> 01:28:04.440
+another constraint these are called constraints or conditions that we are putting on a particular field similarly
+
+01:28:05.000 --> 01:28:11.000
+we have check constant which basically using which we can put a particular
+
+01:28:11.000 --> 01:28:17.000
+condition on a field a custom condition and the operation the transaction will
+
+01:28:17.000 --> 01:28:25.440
+only go through as long as this condition is true that's what check means so if we see here you're saying
+
+01:28:26.000 --> 01:28:31.000
+when we are trying to insert the priority field if you do not pass anything set the default as one but if
+
+01:28:31.000 --> 01:28:37.000
+you do pass anything we are checking that the value should be either 1 to five that is the condition that we are
+
+01:28:37.000 --> 01:28:44.000
+putting here the value of priority should be 1 to 5 so that no one can insert some random value like 55 into
+
+01:28:44.000 --> 01:28:51.721
+the priority field we're only considering from value 1 to five moving on we have a field called status and
+
+01:28:52.000 --> 01:28:58.000
+this is a custom enum type and which we created at the start is of task status
+
+01:28:58.000 --> 01:29:04.720
+and it can have pending in progress completed cancelled so the status will have our custom type task status it
+
+01:29:05.000 --> 01:29:11.000
+cannot be null and by default the application if does not pass anything we are setting the value of pending here
+
+01:29:11.000 --> 01:29:17.000
+then we have a due date which is of type date we not considering time here or time zone we're just considering date
+
+01:29:17.000 --> 01:29:24.160
+here then we have assigned to we again have a foreign key condition so assign to is a foreign key which references
+
+01:29:25.000 --> 01:29:30.000
+users ID from the users table and the constraint the referential Integrity
+
+01:29:30.000 --> 01:29:35.440
+constraint that we are putting here is if the user of that ID is deleted and
+
+01:29:36.000 --> 01:29:41.000
+that users's ID is present in the assigned to field in the task table then
+
+01:29:41.000 --> 01:29:47.520
+for that row we are setting the value of assigned to as null that's what this means and similarly we have created it
+
+01:29:48.000 --> 01:29:53.000
+and updated it the nice thing about the foreign key constraint is because you
+
+01:29:53.000 --> 01:29:59.759
+have written that assigned to or in this case owner ID right since these are
+
+01:30:00.000 --> 01:30:06.000
+foreign keys and by default relational databases have this constraint called foreign key constraint because of that
+
+01:30:06.000 --> 01:30:11.120
+you cannot enter anything into the assigned to field if you try to enter
+
+01:30:12.000 --> 01:30:18.000
+some random string or some random uu ID it can be a valid uu ID but that U ID
+
+01:30:18.000 --> 01:30:23.359
+has to be present in the users table as a valid ID if that is not present then
+
+01:30:24.000 --> 01:30:29.000
+your insertion will fail okay that's what we mean by Foreign key constraint
+
+01:30:29.000 --> 01:30:35.000
+if you write references users this make sure that this U ID whatever uid that
+
+01:30:35.000 --> 01:30:41.639
+you are passing for this field this has a corresponding user entry in the users field another thing to notice here is
+
+01:30:42.000 --> 01:30:47.880
+this pattern is called one to many because we are writing project ID here
+
+01:30:48.000 --> 01:30:54.000
+which is a foreign key which references the ID field in the proess table which basically means that if we have a
+
+01:30:54.000 --> 01:31:00.400
+project with id1 that can have multiple tasks right multiple tasks in the task
+
+01:31:01.000 --> 01:31:08.000
+table which refers to this project using the field project ID in the task table
+
+01:31:08.000 --> 01:31:13.000
+right it can it will be one here and same way it will be one here it will be
+
+01:31:13.000 --> 01:31:18.000
+one here it will be one here right one project can have multiple tasks in the
+
+01:31:18.000 --> 01:31:24.000
+task table that's why it's called one to many relationship and this is how we implement it
+
+01:31:24.000 --> 01:31:30.641
+the first kind of relationship which is one to one relationship the way we Implement that is we take the primary
+
+01:31:31.000 --> 01:31:37.000
+key of the main table and we create another table and we make the primary
+
+01:31:37.000 --> 01:31:42.000
+key of the main table as the primary key of the second table also but instead of
+
+01:31:42.000 --> 01:31:47.760
+writing just ID we write the name of the table with ID so because we had the
+
+01:31:48.000 --> 01:31:56.000
+table called users for a one toone relationship with the user profiles table what we did we wrote ID and we
+
+01:31:56.000 --> 01:32:02.560
+used the users primary key from this table as a primary key in this table and instead of just writing ID we wrote it
+
+01:32:03.000 --> 01:32:09.960
+as user ID is the primary key in this table this is how we implemented one to one relationship and the way we
+
+01:32:10.000 --> 01:32:15.720
+Implement one to many relationship is we take the ID field and we create another
+
+01:32:16.000 --> 01:32:24.000
+table but we don't make that as a primary key we keep that as a foreign key only and we refer to that using the
+
+01:32:24.000 --> 01:32:30.160
+ID primary key right that's how we Implement one to many relationship in the next one we'll see how we Implement
+
+01:32:31.000 --> 01:32:36.000
+many to many relationship so moving on this is the last table it's called
+
+01:32:36.000 --> 01:32:43.000
+project members the reason we are creating this table is we want to keep track of what are all the projects that
+
+01:32:43.000 --> 01:32:48.520
+a user is part of at the same time we also want to keep keep track of what are
+
+01:32:49.000 --> 01:32:54.640
+all the users that are associated with the project so you can look at it both
+
+01:32:55.000 --> 01:33:02.000
+ways and when you have a condition like that when you have a condition when you take the same thing and you can look at
+
+01:33:02.000 --> 01:33:07.000
+it both ways and it makes sense that's how we know that it is a many to many
+
+01:33:07.000 --> 01:33:13.000
+relationship because if we have a user that user can be part of multiple
+
+01:33:13.000 --> 01:33:19.000
+projects at the same time right you can be part of multiple projects at the same time same way if we have a project that
+
+01:33:19.000 --> 01:33:25.319
+project can have multiple users at the same time right a project can not be limited to a single user same way user
+
+01:33:26.000 --> 01:33:31.000
+cannot be limited to a single project that's why projects and users have many
+
+01:33:31.000 --> 01:33:36.239
+to many relationship and we want to keep track of that relationship by creating a
+
+01:33:37.000 --> 01:33:43.000
+different table and usually we call this table as linking table and we implement
+
+01:33:43.000 --> 01:33:48.240
+this pattern when we are implementing many to many relationship okay by
+
+01:33:49.000 --> 01:33:55.000
+creating a different table for the sake of maintaining the relationship with between two tables that's why it's
+
+01:33:55.000 --> 01:34:02.000
+called a linking table and this is how we do it okay we have to make some changes to that instead of creating an
+
+01:34:02.000 --> 01:34:08.560
+ID here what we'll do we'll remove this we'll remove this row we'll take foreign
+
+01:34:09.000 --> 01:34:14.760
+keys from both the tables so what we'll do is we have project ID here and we
+
+01:34:15.000 --> 01:34:21.000
+have user ID here project ID is a reference to the ID field in the project table and we are seeing on delete
+
+01:34:21.000 --> 01:34:28.480
+Cascade as the referential integrity constraint same way user ID is a foreign key which references the users table and
+
+01:34:29.000 --> 01:34:34.000
+the referential Integrity constraint is the same thing on delete casket which basically means if the project is
+
+01:34:34.000 --> 01:34:40.000
+deleted delete all the entries in the project members table same way if the user is deleted delete on the ENT in the
+
+01:34:40.000 --> 01:34:48.000
+project members table okay and in the end what we'll do instead of writing unique we'll write primary key primary
+
+01:34:48.000 --> 01:34:53.000
+key and what this means is this is a composite primary key in the Technic
+
+01:34:53.000 --> 01:35:00.000
+terms so it is a combination of two fields which are foreign Keys referencing primary keys of two other
+
+01:35:00.000 --> 01:35:06.360
+tables and we take those two and we create the primary key so if a user is
+
+01:35:07.000 --> 01:35:13.000
+part of a project then that will have one entry in projects members table
+
+01:35:13.000 --> 01:35:20.440
+let's say you have users table and you have projects table okay and you have
+
+01:35:21.000 --> 01:35:26.000
+users 1 2 3 and projects 1 2 2 three and we want to maintain the relationship
+
+01:35:26.000 --> 01:35:32.360
+that let's say through some user Journey user one was added to project and we
+
+01:35:33.000 --> 01:35:39.919
+want to maintain this relationship in our projects members table what we can do we take project ID since it's a many
+
+01:35:40.000 --> 01:35:46.000
+to many relationship what we do we take the project ID which is two okay this is
+
+01:35:46.000 --> 01:35:52.560
+the project ID and you take the user ID which is one right take the user ID is
+
+01:35:53.000 --> 01:36:01.759
+one and this combined will have one entry in the project members relationship because user one being part
+
+01:36:02.000 --> 01:36:08.961
+of project two is a single event right that cannot be duplicated user one cannot be part of project two multiple
+
+01:36:09.000 --> 01:36:15.000
+times same way project 2 cannot have user one multiple times okay that's the
+
+01:36:15.000 --> 01:36:20.679
+reason what we did we took this combination project two and user one we
+
+01:36:21.000 --> 01:36:26.000
+took this we said that these two combined will be the primary key for
+
+01:36:26.000 --> 01:36:32.000
+this table because primary key implicitly enforces some constraints
+
+01:36:32.000 --> 01:36:38.719
+constraints like unique and not null so what we are saying this combination can
+
+01:36:39.000 --> 01:36:44.000
+only have one entry in this table which will be a unique entry and that cannot
+
+01:36:44.000 --> 01:36:52.000
+be null and because it is a primary key using this combination we can uniquely identify this Row in this table okay
+
+01:36:52.000 --> 01:36:57.799
+this is the CR of how we Implement many to many relationship in postgress or any
+
+01:36:58.000 --> 01:37:05.000
+relational database using a linking table which will have a composite primary key of the two tables that we
+
+01:37:05.000 --> 01:37:10.000
+are trying to link the rest of the things remain same we have created it and updated that and we have a role
+
+01:37:10.000 --> 01:37:15.520
+field which is again a custom enum so we are saying it is a member role which we
+
+01:37:16.000 --> 01:37:24.000
+have created if we go to the top you're saying member role it can be either owner admin or member Okay so
+
+01:37:24.000 --> 01:37:29.000
+if a user is part of a project in that project whatever characteristics that
+
+01:37:29.000 --> 01:37:34.000
+user will have or whatever project characteristics for that user it will
+
+01:37:34.000 --> 01:37:39.279
+have all those informations we can store in the project member St and because
+
+01:37:40.000 --> 01:37:45.000
+role is specific to the situation where a user is part of a project that's why
+
+01:37:45.000 --> 01:37:50.361
+we have we have kept the information of role in this table okay and by default
+
+01:37:51.000 --> 01:37:57.000
+we are setting the role member and that that's pretty much all our up migrations
+
+01:37:57.000 --> 01:38:03.000
+same way as I mentioned we have to mention our down migrations all the changes that we did we created a couple
+
+01:38:03.000 --> 01:38:09.640
+of types we created a couple of tables now in the down migrations what you have to do we have to revert that so that
+
+01:38:10.000 --> 01:38:15.800
+when we want to roll down to a particular version using these statements our database can do the roll
+
+01:38:16.000 --> 01:38:24.680
+back okay we have to explicitly say that these are the down migrations that the database tool the migration tool can use
+
+01:38:25.000 --> 01:38:30.000
+to roll back to a previous version okay and we are simply dropping all the
+
+01:38:30.000 --> 01:38:35.000
+tables and after dropping all the tables we are dropping all the types in the reverse order that we created them
+
+01:38:35.000 --> 01:38:40.400
+that's pretty much all the tables okay so let's go ahead and apply these
+
+01:38:41.000 --> 01:38:49.000
+migrations to our database so that we can see if it works or not and to apply it dbat has a command you can write DB M
+
+01:38:49.000 --> 01:38:54.000
+and you can write up okay and here applying this migration file and it says
+
+01:38:54.000 --> 01:39:01.600
+applied in this milliseconds and then we go here if we do a refresh and you can see you expand
+
+01:39:02.000 --> 01:39:07.000
+it a little bit these are all the tables that we just created you can go here and
+
+01:39:07.000 --> 01:39:13.880
+you can check the schema it has project ID user ID role C project all the schemas right since we have not inserted
+
+01:39:14.000 --> 01:39:20.000
+any databases yet all these entries are empty all these tables are empty and you
+
+01:39:20.000 --> 01:39:27.439
+can also see there is a special table called schema migrations and this one is created by dbit as I've already
+
+01:39:28.000 --> 01:39:33.000
+mentioned all these migrations tools they have to keep track of what is the
+
+01:39:33.000 --> 01:39:39.440
+current state of the database so that they can decide what migrations to apply
+
+01:39:40.000 --> 01:39:47.000
+right so after this after our first migration if you create a different file the database tool will check what is the
+
+01:39:47.000 --> 01:39:55.000
+current version and it will start applying the migrations from that point on instead of duplicating the Mig s and
+
+01:39:55.000 --> 01:40:00.520
+because if it tries to execute the same statements again it will get an error from postgress that this table already
+
+01:40:01.000 --> 01:40:06.000
+exists you cannot run the same statements again that's the reason the
+
+01:40:06.000 --> 01:40:12.760
+migration tool maintains a table call schema migration and in that it has a
+
+01:40:13.000 --> 01:40:19.000
+single field called version and it keeps tag of what is the current version of the migration that we have now that we
+
+01:40:19.000 --> 01:40:24.000
+have our tables ready we want to insert some data into it now in production
+
+01:40:24.000 --> 01:40:30.721
+environments when you actually deploy this back end you will have normal user flows right people will come to your
+
+01:40:31.000 --> 01:40:37.000
+platform they'll use the front end to sign up with forms and they'll create projects with different different forms
+
+01:40:37.000 --> 01:40:43.600
+you have this pre defined flows when the data will come into your database but
+
+01:40:44.000 --> 01:40:51.000
+when you're creating your backend when you're modeling your data for a backend engineer when you want to test all those
+
+01:40:51.000 --> 01:40:57.641
+changes then you want to see how the user interactions will look like basically for testing purposes in
+
+01:40:58.000 --> 01:41:03.000
+development environments you want to put some test data into your database so
+
+01:41:03.000 --> 01:41:08.000
+that you have something to test with before you deploy whatever changes that
+
+01:41:08.000 --> 01:41:16.000
+you made in the database for that purpose we have a concept called as seeding and seeding basically means you
+
+01:41:16.000 --> 01:41:21.080
+write some script usually you create another migration or you can put it in
+
+01:41:22.000 --> 01:41:29.000
+the same migration also but the best practices say you create different migration file for seeding data seing
+
+01:41:29.000 --> 01:41:34.000
+test data test data into your database and it's called sitting basically seting
+
+01:41:34.000 --> 01:41:40.239
+means putting some test data into your database for testing purposes in development environments so let's create
+
+01:41:41.000 --> 01:41:49.000
+another migration file with the command dbate new seat data SE data and when you
+
+01:41:49.000 --> 01:41:55.000
+press enter it creates another file called the time stamp stamp and the seat data because this time stamp is greater
+
+01:41:55.000 --> 01:42:02.840
+than the previous one these will be sequentially arranged and now this is end empty what I'll do is I'll again
+
+01:42:03.000 --> 01:42:09.000
+paste some SQL statements to save some time then we can go through what's happening there how we are inserting the
+
+01:42:09.000 --> 01:42:14.120
+data for seeding purposes these are all the SQL queries using which we are
+
+01:42:15.000 --> 01:42:21.960
+putting some test data into our database into our tables so there is nothing special here basic SQL queries if you
+
+01:42:22.000 --> 01:42:28.000
+have already explored the basics of SQL the basics of postgress they'll you understand it if you not then please do
+
+01:42:28.000 --> 01:42:35.000
+it it'll make understanding this video much easier so what we doing we are using a CT also called as common table
+
+01:42:35.000 --> 01:42:43.000
+expression to make it more readable so we are creating an intermediate table called inserted users and in that we are
+
+01:42:43.000 --> 01:42:50.920
+inserting some test data into the users table taking some sample emails some names some password hashes and we're
+
+01:42:51.000 --> 01:42:57.000
+inserting it and we returning two fields for this SQL query execution the IDS and
+
+01:42:57.000 --> 01:43:04.120
+the emails of the inserted users and we are taking that and this is an intermediate tib called inserted
+
+01:43:05.000 --> 01:43:11.000
+profiles what we are doing here is we're taking the inserted users table and
+
+01:43:11.000 --> 01:43:17.801
+using this from inserted users we are doing select select the ID of the user
+
+01:43:18.000 --> 01:43:26.000
+and we putting the image since the Avatar URL you have mentioned here we are putting some static image URL and
+
+01:43:26.000 --> 01:43:31.000
+for the bio we are doing a case wi so if email is something like this then put
+
+01:43:31.000 --> 01:43:38.600
+this bio if email is something like this then put this bio for this put this bio otherwise put some logic to put
+
+01:43:39.000 --> 01:43:47.000
+different different bios for different different users then for the phone field we are just inserting some random phone
+
+01:43:47.000 --> 01:43:53.000
+number then moving on same way we are inserting some project
+
+01:43:53.000 --> 01:44:00.761
+and etc etc using SQL queries just normal CD so let's go ahead and apply
+
+01:44:01.000 --> 01:44:08.000
+these migrations on our database so that we have some data to test with for applying the migrations we can do dmate
+
+01:44:08.000 --> 01:44:14.960
+up and we do it it applies seeds all the data into our database and we can go to
+
+01:44:15.000 --> 01:44:21.759
+our tool and we can open any table so as you can see projects has some entries
+
+01:44:22.000 --> 01:44:29.000
+you can click on a row projects project members users all the tables have some some
+
+01:44:29.000 --> 01:44:34.400
+entries and you can check the entries of the table for users we have this ID this
+
+01:44:35.000 --> 01:44:41.680
+email this full name password hash for the second user we have these entries when you go to user profiles we have
+
+01:44:42.000 --> 01:44:48.000
+this user ID after URL bio for the second user this is the BIOS third user
+
+01:44:48.000 --> 01:44:53.000
+this is the bio etc etc like same way we also have projects right so our CD is
+
+01:44:53.000 --> 01:45:00.560
+successful and we have some data so that we can start testing now now let's say
+
+01:45:01.000 --> 01:45:08.000
+we have created the tables we have done some seeding and now we want to build
+
+01:45:08.000 --> 01:45:14.839
+some apis for the first API that you want to build is you want to fetch the list of all users and you want to send
+
+01:45:15.000 --> 01:45:20.000
+it to the front end for that we can write a simple query and do select from
+
+01:45:20.000 --> 01:45:25.879
+users and we can execute this and we'll get all the entries right the all the
+
+01:45:26.000 --> 01:45:31.841
+users that exist in the users table now what you want to do is for each user we
+
+01:45:32.000 --> 01:45:39.000
+also want to send the profile information which is on a different table right we have the user profiles
+
+01:45:39.000 --> 01:45:46.000
+table so for each user we want to fetch the profile information from the user profiles table and you want to embed
+
+01:45:46.000 --> 01:45:51.560
+that into the user row and you want to send it to the front end in a single API
+
+01:45:52.000 --> 01:45:58.000
+call we use we don't want the user to make a different call for fetching the profile information that's why we are
+
+01:45:58.000 --> 01:46:05.481
+embedding the profile information before we send it so let's write the query for that usually when we write SQL queries
+
+01:46:06.000 --> 01:46:12.000
+always start from from section right instead of the select section so that you know exactly where you are drawing
+
+01:46:12.000 --> 01:46:21.000
+your data from so we write from users you and this is called an Alas and
+
+01:46:21.000 --> 01:46:26.000
+assigning an alas usually a one letter or two letter alas to a particular table
+
+01:46:26.000 --> 01:46:31.160
+name inside an SQL query makes it more convenient to refer to that table again
+
+01:46:32.000 --> 01:46:37.000
+and again in that query right that's why we use Al SS now from users table we
+
+01:46:37.000 --> 01:46:42.239
+want the information of the user next thing what we want is we want user's
+
+01:46:43.000 --> 01:46:48.881
+profile information which is in a different table okay and it is in the
+
+01:46:49.000 --> 01:46:55.000
+user profiles table now the thing that connects these two tables as you already
+
+01:46:55.000 --> 01:47:00.000
+know is the foreign key so each user profile entry each row in the user
+
+01:47:00.000 --> 01:47:06.199
+profiles table has a field called user ID which is a foreign key which refers
+
+01:47:07.000 --> 01:47:12.000
+to the primary key of the user table so what we can do we can use the join
+
+01:47:12.000 --> 01:47:17.000
+operation to join the users table with the user profiles table on a condition
+
+01:47:17.000 --> 01:47:23.000
+which is the user ID should be the same okay and to write that we can say left
+
+01:47:23.000 --> 01:47:28.560
+join and the reason we are using left join is because for some reason if the
+
+01:47:29.000 --> 01:47:34.640
+user profile in the user profiles table there is not an entry for a particular
+
+01:47:35.000 --> 01:47:40.000
+user okay it is possible in our in our backend system it is possible that the
+
+01:47:40.000 --> 01:47:46.000
+user has never edited their user profile that's why we have never created an entry for them in the user profiles
+
+01:47:46.000 --> 01:47:52.439
+table so in these situations if we go with inner join we will get an mty
+
+01:47:53.000 --> 01:47:59.000
+result because what inner join does each condition for a particular condition there should be an entry for both the
+
+01:47:59.000 --> 01:48:05.319
+tables okay since in this case we want the user information in any case right
+
+01:48:06.000 --> 01:48:12.000
+in any case does not matter whether they have the profile information in the user profiles table or not but we want the
+
+01:48:12.000 --> 01:48:18.880
+user information anyway that's the reason we are going with left joint so that even if there isn't an entry in the
+
+01:48:19.000 --> 01:48:26.319
+user profiles table we'll still get the value of the users information from the users table okay that's the logic behind
+
+01:48:27.000 --> 01:48:32.000
+going with left joint and most of the times we'll be using inner joints and
+
+01:48:32.000 --> 01:48:38.759
+left joints then we are writing SQ queries those are the mostly used joints you want to join with the user profiles
+
+01:48:39.000 --> 01:48:47.000
+table and we'll name it alas up and the condition for the joining is on the join
+
+01:48:47.000 --> 01:48:54.000
+condition is u. ID the ID field in the users table should be the same as the
+
+01:48:54.000 --> 01:49:00.799
+user ID field in the user profile table this is the condition okay this is the condition on which we are joining both
+
+01:49:01.000 --> 01:49:07.681
+these tables now we know where we are drawing our data from okay we have joined two tables we have an join table
+
+01:49:08.000 --> 01:49:13.000
+and now what we can do we can select in the select phase we'll see what are the
+
+01:49:13.000 --> 01:49:20.000
+data that we want to fetch now that we know where we are drawing our data from we'll see what data we are drawing from
+
+01:49:20.000 --> 01:49:25.960
+what we'll do we want to fetch everything from the user R so we'll say
+
+01:49:26.000 --> 01:49:35.000
+U do star comma we want to add another field in each row called profile okay so
+
+01:49:35.000 --> 01:49:43.199
+for that field what you want you want the corresponding Row from the user profiles table and you want to convert
+
+01:49:44.000 --> 01:49:50.000
+it into a Json and we want to embed it into a field in the user row called as
+
+01:49:50.000 --> 01:49:57.761
+profile okay for that what we can do we write 2 Json B which basically converts
+
+01:49:58.000 --> 01:50:03.839
+a particular row into a Json it is a inbu function provided by pogress and we
+
+01:50:04.000 --> 01:50:10.000
+can use that to convert it and we can write take up. STAR which means take the
+
+01:50:10.000 --> 01:50:17.680
+corresponding Row from the user profiles table convert it into a Json and name it as profile before returning okay we have
+
+01:50:18.000 --> 01:50:24.840
+our query now now let's try running it okay and when we run it let's see what
+
+01:50:25.000 --> 01:50:30.000
+the data looks like and this is what the data looks like we have all the fields
+
+01:50:30.000 --> 01:50:36.560
+from the users table we have ID email full name password hash created at updated that and we have an extra field
+
+01:50:37.000 --> 01:50:42.000
+called profile which is a Json and that has all the information from the user
+
+01:50:42.000 --> 01:50:48.440
+profiles table okay now using this query in a single API we can send the users
+
+01:50:49.000 --> 01:50:54.000
+data and the user profile data from a single database call okay using joints
+
+01:50:54.000 --> 01:51:02.560
+another thing to notice here is whatever data whenever we run a particular query in any relational data the data that we
+
+01:51:03.000 --> 01:51:08.000
+get returned is in a random format they don't follow any particular format so
+
+01:51:08.000 --> 01:51:13.439
+because of that whenever we run a select query whenever we are returning a list
+
+01:51:14.000 --> 01:51:19.000
+of data points into our front end we have to sort it by default using some
+
+01:51:19.000 --> 01:51:25.000
+column and usually what we do we sort it by the created it column because we want to
+
+01:51:25.000 --> 01:51:32.680
+return the data in the reverse order of when they were created so that the user can see all the latest users so for that
+
+01:51:33.000 --> 01:51:39.000
+what you can write order by U do created at you want to take the created at field
+
+01:51:39.000 --> 01:51:45.000
+from the users table and we want to sort by that and we want to sort by descending because we want the latest
+
+01:51:45.000 --> 01:51:51.000
+entries and when you do that and run it we get all the users in the reverse
+
+01:51:51.000 --> 01:51:58.600
+order of how or when they were created okay and this is what the query for an
+
+01:51:59.000 --> 01:52:06.000
+API of get all users looks like so if we have an AP something like this
+
+01:52:06.000 --> 01:52:13.799
+slv1 SL users if we have an endpoint which is a get endpoint our backend can
+
+01:52:14.000 --> 01:52:19.000
+use a query like this a database query like this to return all the data to the
+
+01:52:19.000 --> 01:52:24.721
+user of course there will be other processing that will happen this the serialization Der serialization depending on what language that you are
+
+01:52:25.000 --> 01:52:31.759
+using if you're using something like JavaScript or typescript or nodejs then the serialization overhead is not that
+
+01:52:32.000 --> 01:52:40.000
+much but if you're using something like go then it has to deserialize into its own struct then that struct will be sent
+
+01:52:40.000 --> 01:52:46.000
+by serializing into a Json format before it gets sent over the Internet to our
+
+01:52:46.000 --> 01:52:52.600
+front end right this is what a typical get all users endpoint looks like now let's see another end point which is
+
+01:52:53.000 --> 01:52:58.000
+something like slv1 SL users SL a
+
+01:52:58.000 --> 01:53:03.480
+particular user ID okay so we'll write it as user ID we'll get it as a dynamic
+
+01:53:04.000 --> 01:53:10.000
+parameter in our API and we can pass that user ID to our database query as a
+
+01:53:10.000 --> 01:53:15.719
+parameterized query we'll see what parameterized query means but if you don't understand this part please was
+
+01:53:16.000 --> 01:53:21.000
+the previous video where we have done a deep dive on API designing and what are
+
+01:53:21.000 --> 01:53:26.000
+Dynamic parameters how we design these API end points etc etc so let's jump on
+
+01:53:26.000 --> 01:53:31.000
+what this query will look like catching the information the profile information
+
+01:53:31.000 --> 01:53:40.279
+and the user information of a particular user given a user ID from our Dynamic parameter before we get into that let
+
+01:53:41.000 --> 01:53:47.000
+understand what is a parameterized queries parameterized
+
+01:53:47.000 --> 01:53:53.000
+query is basically a safety mechanism provided by databases which basically
+
+01:53:53.000 --> 01:53:59.279
+means before running a query you can provide a particular slot can provide a
+
+01:54:00.000 --> 01:54:07.000
+particular slot and you tell the database that this is your query and at
+
+01:54:07.000 --> 01:54:12.960
+this position there is an empty slot but before I execute this query I will
+
+01:54:13.000 --> 01:54:22.000
+provide the information in this slot now the catch is whatever information I provide here it will be a string you can
+
+01:54:22.000 --> 01:54:29.480
+cannot pass it you cannot pass it to render it as a database action call
+
+01:54:30.000 --> 01:54:36.000
+right it will just be a string so if someone passes something very dangerous
+
+01:54:36.000 --> 01:54:42.000
+like so we have a query and inside the slot if you pass like let's say delete
+
+01:54:42.000 --> 01:54:48.599
+from users a query which deletes everything deletes all the users in the database that will not be considered as
+
+01:54:49.000 --> 01:54:54.000
+a SQL query because the way parameterized query works is whatever
+
+01:54:54.000 --> 01:55:01.000
+you pass in this slot they are considered as a string okay they are escaped in the technical term and it is
+
+01:55:01.000 --> 01:55:08.000
+a safety mechanism to avoid situations avoid vulnerabilities like SQL injection
+
+01:55:08.000 --> 01:55:13.640
+where if you are constructing your query instead of using parameters you are
+
+01:55:14.000 --> 01:55:20.960
+constructing by concatenating Different Different Strings you constructing your SQL query instead of using parameters
+
+01:55:21.000 --> 01:55:26.000
+then you can be a victim to SQL injection okay so this is a very
+
+01:55:26.000 --> 01:55:33.880
+important concept you can do your own research to understand how SQ injection Works etc etc but to simplify everything
+
+01:55:34.000 --> 01:55:41.000
+whenever you have a dynamic value in this case we want to fetch the information of a single user using the
+
+01:55:41.000 --> 01:55:46.640
+ID of that user so the ID of the user is the dynamic value here so what we want
+
+01:55:47.000 --> 01:55:52.960
+to do we want to keep a particular slot in our query and we tell the database
+
+01:55:53.000 --> 01:55:59.920
+that when we run this query we are going to provide the ID of the user but for now it is just an empty slot and when we
+
+01:56:00.000 --> 01:56:07.000
+provide the ID it will it should just be considered as an user's ID just a simple string nothing else no more power should
+
+01:56:07.000 --> 01:56:13.480
+be given to this particular string okay that's the use of parameterized query it
+
+01:56:14.000 --> 01:56:19.000
+makes your query more secure to execute and most of the times whatever database
+
+01:56:19.000 --> 01:56:26.721
+driver whatever library that you are using whether in nodejs or go rust python whatever it is your database
+
+01:56:27.000 --> 01:56:33.000
+driver your OM they have capabilities to handle all these slots with parameters
+
+01:56:33.000 --> 01:56:38.000
+and etc etc since we are not getting into code or any specific programming
+
+01:56:38.000 --> 01:56:44.600
+language here we'll be looking at how parameters work in the SQL editor itself
+
+01:56:45.000 --> 01:56:51.000
+fortunately the this table plus the software that we are using to write our
+
+01:56:51.000 --> 01:56:58.000
+queries and to see our results etc etc they are providing an interface to provide parameters to our query so we
+
+01:56:58.000 --> 01:57:03.320
+can see how it works but in real world when you're actually building backend
+
+01:57:04.000 --> 01:57:11.000
+you'll handle parameters using your library using your driver whatever driver that you are using okay with that
+
+01:57:11.000 --> 01:57:17.159
+let's write our query to get the information of a single user for that we don't really need to change much we
+
+01:57:18.000 --> 01:57:25.000
+still want all the information of the user from the users table we still want all the information of the user from the profiles table using this Json
+
+01:57:25.000 --> 01:57:31.760
+conversion the only thing that will change is we want to filter by users's ID when a single users information now
+
+01:57:32.000 --> 01:57:39.000
+for that we want to add a where clause and write where users ID u. ID is equals
+
+01:57:39.000 --> 01:57:46.000
+to a parameter so this is where we are assigning a slot an empty slot we are telling that this is the name of the
+
+01:57:46.000 --> 01:57:52.000
+variable is called user ID and this is the whole query and we are saying that
+
+01:57:52.000 --> 01:57:57.000
+this is the query and this is an empty slot and when we run this query we'll
+
+01:57:57.000 --> 01:58:05.319
+provide you the value of this slot so that you can do your comparison and show us the results so let's run this and we
+
+01:58:06.000 --> 01:58:12.000
+are shown this dialogue so that we can pass the actual value of the user ID but
+
+01:58:12.000 --> 01:58:17.000
+as I said in your actual backend environment you'll be handling this in
+
+01:58:17.000 --> 01:58:23.000
+code in your particular driver or Library so for this let's let wrap this
+
+01:58:23.000 --> 01:58:30.800
+we have to wrap it in single codes right all the strings in SQL have to be
+
+01:58:31.000 --> 01:58:36.000
+wrapped in single code to be interpreted as strings that's why we are wrapping it
+
+01:58:36.000 --> 01:58:42.000
+in string and we are pasting The UU ID of the user okay this is the U ID I have
+
+01:58:42.000 --> 01:58:47.480
+pasted it here and then let's run this and when we run this we get the
+
+01:58:48.000 --> 01:58:53.000
+information of a single user and you can check this is the user ID we still
+
+01:58:53.000 --> 01:59:00.960
+getting all the information from the users table and we're still getting all the information from the profile table but in this case we are only getting the
+
+01:59:01.000 --> 01:59:07.960
+information of a single user using our parameters with the same query so this
+
+01:59:08.000 --> 01:59:19.599
+if you remember was for the endpoint V1 SL users SL colon user ID so ideally
+
+01:59:20.000 --> 01:59:27.000
+while routing when the front makes the API call with the appropriate U ID value
+
+01:59:27.000 --> 01:59:33.000
+this will be routed to your particular Handler the Handler will pass it to your service the service will pass it to a repository and it will pass the user ID
+
+01:59:33.000 --> 01:59:38.800
+the actual U ID you'll take the U ID and you pass it in the appropriate parameter
+
+01:59:39.000 --> 01:59:44.639
+using the slot thing that I mentioned and after you get this result you'll get
+
+01:59:45.000 --> 01:59:52.000
+the result like this and this will get serialized and transferred over to the friend end in Json format going back to
+
+01:59:52.000 --> 01:59:58.000
+the get all users API the get all users query what if we want to provide some
+
+01:59:58.000 --> 02:00:05.000
+Dynamic filters or some Dynamic sorts usually in apis like these where we
+
+02:00:05.000 --> 02:00:10.719
+fetch an array of entities like get all users get all projects get all task in
+
+02:00:11.000 --> 02:00:18.000
+the same API we also have to support some kind of dynamic sorting or some kind of dynamic filtering or both at the
+
+02:00:18.000 --> 02:00:23.681
+same time now the problem is without you using these queries without constructing
+
+02:00:24.000 --> 02:00:30.000
+these queries in a proper orm or using a programming language constructing the
+
+02:00:30.000 --> 02:00:37.281
+SQL query ourselves showing that part of the mechanism in a SQL editor is a little
+
+02:00:38.000 --> 02:00:44.000
+difficult but we can imagine how the query might get constructed in an actual
+
+02:00:44.000 --> 02:00:51.321
+programming language when we are actually writing our backend code and we can focus on just the SQL query part
+
+02:00:52.000 --> 02:00:58.000
+without focusing too much on how we are going to construct the query so if you want to go back to the earlier query
+
+02:00:58.000 --> 02:01:04.759
+which was get all users so when we remove the Weare clause and when we run
+
+02:01:05.000 --> 02:01:11.000
+this we're getting all the list of all the users just as we had before now we
+
+02:01:11.000 --> 02:01:16.000
+want to add some Dynamic sorts and some Dynamic filters now let's see what all
+
+02:01:16.000 --> 02:01:21.000
+fields we have in the users table we have ID email full name password hash
+
+02:01:21.000 --> 02:01:28.600
+let's say we want to add a filter condition and we want to filter by the name and our condition will be we will
+
+02:01:29.000 --> 02:01:35.920
+pass a first letter of the name and we want to return all those users who have
+
+02:01:36.000 --> 02:01:44.000
+the first letter add that particular letter whatever the front end is passing that is going to be our filter condition
+
+02:01:44.000 --> 02:01:51.719
+and for sort we want to take the sort order from the user and we want to take this field by which the user wants to
+
+02:01:52.000 --> 02:01:57.000
+sort the result okay and as I said it's a little difficult showing how the quer
+
+02:01:57.000 --> 02:02:02.000
+is going to be constructed because what happens in an actual backend is let's
+
+02:02:02.000 --> 02:02:07.799
+say this is our query this is our query payload and it's say p generated query
+
+02:02:08.000 --> 02:02:13.560
+right so user can send these all query parameters they can send a page query
+
+02:02:14.000 --> 02:02:19.000
+parameter if they don't send it by default we are going to set pages one
+
+02:02:19.000 --> 02:02:24.199
+same way they are going to send a limit parameter if they don't send it we set
+
+02:02:25.000 --> 02:02:31.000
+it as something like 10 or 20 whatever makes sense in your use case then we
+
+02:02:31.000 --> 02:02:37.920
+come to the filtering part so as I said for the filter we want to filter by the
+
+02:02:38.000 --> 02:02:45.600
+first letter of the name so let's say we take a query parameter called letter and
+
+02:02:46.000 --> 02:02:54.799
+if they don't pass it then in this case we don't set any default if they don't pass it then we set it as null or in an
+
+02:02:55.000 --> 02:03:00.000
+actual backend system we don't include this in our query itself okay when they
+
+02:03:00.000 --> 02:03:07.639
+constructing our query dynamically we check that if the user has passed this query parameter or not if they have pass
+
+02:03:08.000 --> 02:03:13.000
+we include it in the we Clause if they have not then we don't include it at all
+
+02:03:13.000 --> 02:03:19.479
+okay that's how we do it in an actual backing system same way we check the
+
+02:03:20.000 --> 02:03:26.000
+sort conditions now the first thing is we want to check let's say sort by you
+
+02:03:26.000 --> 02:03:31.000
+check if this query parameter is present or not if this is present then we
+
+02:03:31.000 --> 02:03:39.199
+consider that as a sorting parameter usually we don't allow the user to pass any field as sort parameters uh we give
+
+02:03:40.000 --> 02:03:48.000
+them some options that you can either pass let's say full name or by email or
+
+02:03:48.000 --> 02:03:55.000
+by created ad okay we give them some options some fields from the table that
+
+02:03:55.000 --> 02:04:00.359
+we allow user to pass and depending on that we give them the result and the
+
+02:04:01.000 --> 02:04:07.960
+last thing that we allow them is sort order what is the order that you want your results in whether it is ascending
+
+02:04:08.000 --> 02:04:13.000
+order or descending order now for these two Fields what we do we check if the
+
+02:04:13.000 --> 02:04:19.000
+user has passed a sord by parameter then we need consider that for the Sorting
+
+02:04:19.000 --> 02:04:24.719
+mechanism if they have not by default we take creat at as the default sorting
+
+02:04:25.000 --> 02:04:30.841
+parameter same way we check if they have passed sort order or not if they have we
+
+02:04:31.000 --> 02:04:37.000
+consider whether it is ascending or descending if they have not by default we take descending so if the user has
+
+02:04:37.000 --> 02:04:44.640
+not passed any of this what do we end up with we end up with these query parameters by default we set the pages
+
+02:04:45.000 --> 02:04:51.000
+one limit as 10 sld by created at and
+
+02:04:51.000 --> 02:04:56.960
+order by descending right by default we anyway give them results as per this but
+
+02:04:57.000 --> 02:05:04.000
+we also give them the option to customize how they want the results right now with that let's see how we can
+
+02:05:04.000 --> 02:05:11.401
+construct the query we have our filter which we are considering as the first letter of the name we have our sort and
+
+02:05:12.000 --> 02:05:19.000
+we allow them to sort by email or full name or create at and we also uh want to
+
+02:05:19.000 --> 02:05:25.000
+pigate this since it is a list of all users whenever we are creating list apis
+
+02:05:25.000 --> 02:05:30.640
+we should most of the time try to pigate it unless we have a particular reason we
+
+02:05:31.000 --> 02:05:38.559
+have a particular user interface where we don't want to Pigeon it but most of the time we should pigeon it okay now
+
+02:05:39.000 --> 02:05:44.000
+going back to our query we have this normal query now what we want to do we
+
+02:05:44.000 --> 02:05:49.000
+want to add some more capabilities to this so the first thing is we want to
+
+02:05:49.000 --> 02:05:55.681
+add the filter condition you want to give users the ability to filter by the
+
+02:05:56.000 --> 02:06:03.000
+first letter of the name of the user so what we can do we say where U do full
+
+02:06:03.000 --> 02:06:10.000
+name I like I like means the SQL operator like but it is case insensitive
+
+02:06:10.000 --> 02:06:18.799
+so it does not matter is upper case or lower case it will still try to match the pattern okay I like and inside this
+
+02:06:19.000 --> 02:06:24.000
+what we do we pass a parameterized query and the parameterized query will be say
+
+02:06:24.000 --> 02:06:31.000
+letter okay then we concatenate with let's say the percentage sign let's run
+
+02:06:31.000 --> 02:06:38.319
+this query and let's provide the letter G and let's run this and we are getting
+
+02:06:39.000 --> 02:06:45.000
+two results because these two users have the first letter of the name starting
+
+02:06:45.000 --> 02:06:52.839
+with J that's why we're getting these two results now let's try to run this with another letter let's say x for this
+
+02:06:53.000 --> 02:07:00.000
+we don't get any results because we don't have any users who have names starting with x same way if we try to
+
+02:07:00.000 --> 02:07:06.000
+run it with something like a we get the user Alice Brown right so the filter
+
+02:07:06.000 --> 02:07:11.881
+part is working as expected and for those uh who are not familiar with the
+
+02:07:12.000 --> 02:07:17.000
+basics of SQL what this we are doing is we are taking the parameterized query
+
+02:07:17.000 --> 02:07:22.641
+whatever is coming from the front end and we are concat erating that with this
+
+02:07:23.000 --> 02:07:28.799
+symbol this percentage symbol what this means is take the letter whatever the
+
+02:07:29.000 --> 02:07:35.000
+first letter is so if we pass J this is what happens J and the percentage symbol
+
+02:07:35.000 --> 02:07:41.000
+and this goes to the I like pattern matching so what we're saying give us
+
+02:07:41.000 --> 02:07:46.480
+all the names which is starting with the letter j but we don't care whatever
+
+02:07:47.000 --> 02:07:54.000
+comes after that okay that's the reason we are getting all the users who have the first letter with J okay now we have
+
+02:07:54.000 --> 02:07:59.000
+our filter condition implemented let's go ahead and Implement our sort
+
+02:07:59.000 --> 02:08:06.960
+conditions so as you can see we are adding the default sort condition created at descending here now what we
+
+02:08:07.000 --> 02:08:12.640
+want to do we want to make it Dynamic so we want to say order by this is a
+
+02:08:13.000 --> 02:08:19.761
+parameterized query we want to say Do by and as order we also want to make it a
+
+02:08:20.000 --> 02:08:25.000
+parameter they're saying sort order okay we have our sort conditions let's check
+
+02:08:25.000 --> 02:08:31.000
+this and we have three parameters to fill now so let's provide it as J and
+
+02:08:31.000 --> 02:08:36.000
+for the sort by in the back end we have to construct this parameter in a way
+
+02:08:36.000 --> 02:08:41.000
+that it matches the existing query since we are using Al SS in our existing query
+
+02:08:41.000 --> 02:08:46.600
+we have to provide the sort condition in the same way what we want to do we want
+
+02:08:47.000 --> 02:08:54.640
+to sort by the emails of the user so so the parameter we should pass is U do
+
+02:08:55.000 --> 02:09:00.000
+email right because we have to match the alas that is existing in this query same
+
+02:09:00.000 --> 02:09:06.000
+way sort order we want to say descending and let's run this and we are getting
+
+02:09:06.000 --> 02:09:13.000
+two results John do and Jan Smith and this is how it is sorted John comes
+
+02:09:13.000 --> 02:09:18.000
+first then comes Jan so let's try to run this again but this time make it
+
+02:09:18.000 --> 02:09:23.799
+ascending now Jane comes first and John gum second so our sort conditions are
+
+02:09:24.000 --> 02:09:30.361
+also working as expected now the last thing we also want to pigate this query
+
+02:09:31.000 --> 02:09:38.000
+since it is a list of all users we want to pigate this query now in the end we can write the user is trying to fetch
+
+02:09:38.000 --> 02:09:44.000
+page one we have page and limit for the concept of page if you want to fetch the
+
+02:09:44.000 --> 02:09:49.360
+first page in the query we have to add something like offset it and we want to
+
+02:09:50.000 --> 02:09:55.000
+take also a parameter for here so we write page page range you want page now
+
+02:09:55.000 --> 02:10:00.120
+the second thing is we also want to take the limit and for the limit we also take
+
+02:10:01.000 --> 02:10:06.000
+a limit parameter and now let's run this we have two more parameters for now we
+
+02:10:06.000 --> 02:10:14.639
+want page as zero now in the actual back end the user will pass pages from one to
+
+02:10:15.000 --> 02:10:20.000
+whatever the maximum amount and we are setting also the page number is one but
+
+02:10:20.000 --> 02:10:27.000
+since we we are talking about the actual database query here we have to pass the first page as zero right the offset
+
+02:10:27.000 --> 02:10:33.680
+starts from zero that's how we want to differentiate between the actual database query and whatever is set for
+
+02:10:34.000 --> 02:10:39.000
+the experience of the user the we want to start from the offset zero then the
+
+02:10:39.000 --> 02:10:44.481
+limit is one since we are only getting two results for this query we want to check if the pation is working as
+
+02:10:45.000 --> 02:10:51.000
+expected or not that's why we are setting the limit is one and when we are run this we getting Jan myth as the
+
+02:10:51.000 --> 02:10:58.360
+first result and when we try to run this again but this time we wanton page the second page in the backend concept it is
+
+02:10:59.000 --> 02:11:06.000
+the page two and in the database concept it is offset one and when we run this we getting job okay so the page ination
+
+02:11:06.000 --> 02:11:12.641
+concept is also working and as I mentioned these things will change a
+
+02:11:13.000 --> 02:11:19.000
+fair amount when you are actually writing the EXL query in your back end because you have to construct all these
+
+02:11:19.000 --> 02:11:25.960
+queries dynamically you using your programming language but to understand what happens at the database level this
+
+02:11:26.000 --> 02:11:32.000
+example is pretty much enough so far we have seen what the database query looks
+
+02:11:32.000 --> 02:11:39.000
+like for this API get all users and this API get a single user now let's proceed
+
+02:11:39.000 --> 02:11:46.000
+to creating a user which is post / aa/ users let's see what the query for this
+
+02:11:46.000 --> 02:11:53.520
+will look like now if you're already familiar with SQL basics this is a simple insert operation what we want to
+
+02:11:54.000 --> 02:12:01.799
+do is want to do an insert call insert into users you want to insert into users
+
+02:12:02.000 --> 02:12:07.000
+table and what are the columns that we are passing we are passing email and
+
+02:12:07.000 --> 02:12:13.000
+full name and the password hash which we'll create in our backend code but for
+
+02:12:13.000 --> 02:12:19.640
+the sake of this example we are just passing the password hash second we want to pass the actual values and let's use
+
+02:12:20.000 --> 02:12:28.000
+parameterized queries here for email then for name and then for
+
+02:12:28.000 --> 02:12:35.000
+password and this this camel case password hash and in the end we want to
+
+02:12:35.000 --> 02:12:41.799
+return what all users that were created using this query for that we can do
+
+02:12:42.000 --> 02:12:47.000
+returning Stu so return all the users all the rows that were created using
+
+02:12:47.000 --> 02:12:52.000
+this query so let's try to run this we have to pass all the parameters and in
+
+02:12:52.000 --> 02:13:00.921
+single codes since these are all strings right so for email we can do something like test at
+
+02:13:01.000 --> 02:13:08.000
+gmail.com and for the full name we can do test test and for the password any
+
+02:13:08.000 --> 02:13:14.480
+random stream right for the sake of this example then let's run this and we run
+
+02:13:15.000 --> 02:13:21.799
+it we are getting a single row as a result because we are doing returning star and we just created one user we are
+
+02:13:22.000 --> 02:13:28.000
+getting a single user entry a new user was created and we're getting all the information for that user and when we go
+
+02:13:28.000 --> 02:13:33.000
+to the users table we can see that a new user with test at gmail.com is created
+
+02:13:33.000 --> 02:13:38.000
+and is in the table okay okay and this
+
+02:13:38.000 --> 02:13:44.960
+is corresponding to the post / API SL users API since we are creating a user
+
+02:13:45.000 --> 02:13:55.160
+so we did a insert operation and created a user and return the response in this API next now let's get to update a user
+
+02:13:56.000 --> 02:14:02.000
+now going back let's go to our query editor minimize this now as I mentioned
+
+02:14:02.000 --> 02:14:07.000
+before in our actual backend code we will be constructing these SQL queries
+
+02:14:07.000 --> 02:14:14.000
+dynamically depending on what are the parameters that is passed from the user
+
+02:14:14.000 --> 02:14:19.920
+okay so for the for the update API what the API usually looks like is it is a
+
+02:14:20.000 --> 02:14:28.000
+patch API and we are giving the user to update certain properties of their profile okay
+
+02:14:28.000 --> 02:14:33.000
+we are trying to update the user profiles table and we are giving the
+
+02:14:33.000 --> 02:14:39.000
+user a form some kind of form in the UI to update their profile so they can update their bio they can update their
+
+02:14:39.000 --> 02:14:44.279
+phone number or they can update their image URL in the field Avatar URL for
+
+02:14:45.000 --> 02:14:51.921
+this we want to make the payload partial and by that I mean they can pass either
+
+02:14:52.000 --> 02:14:59.000
+all the three fields or they can pass a single field but depending on what are the fields they are passing we only have
+
+02:14:59.000 --> 02:15:04.680
+to update that field for all the other fields we don't touch that okay so in
+
+02:15:05.000 --> 02:15:10.000
+the programming language depending on what you're using we check what are the
+
+02:15:10.000 --> 02:15:15.000
+fields that the user has passed and from a set of allowed Fields so let's say we
+
+02:15:15.000 --> 02:15:20.400
+check if bio is present then take the latest entry what the user has passed
+
+02:15:21.000 --> 02:15:28.000
+the latest value of bio and update that in the database same way we check if the phone number is passed update it but
+
+02:15:28.000 --> 02:15:34.000
+Avatar URL is not passed then don't touch it keep it the same okay so with
+
+02:15:34.000 --> 02:15:39.000
+that understanding going back to our SQL query editor what query we can write is
+
+02:15:39.000 --> 02:15:47.000
+after going through our backend code we have seen that the user has only passed bio and phone number so this is what the
+
+02:15:47.000 --> 02:15:52.239
+query is going to look like after getting constructed okay we say update
+
+02:15:53.000 --> 02:15:58.000
+user profiles then set bio equals to this is
+
+02:15:58.000 --> 02:16:03.000
+going to a parameterized query bio equals to bio
+
+02:16:03.000 --> 02:16:09.440
+comma they have also passed phone number and phone equals to phone we're going to
+
+02:16:10.000 --> 02:16:16.921
+pass these values in our parameterized queries and we also have to pass for which user we want to update uh usually
+
+02:16:17.000 --> 02:16:22.000
+we'll take this as a dynamic parameter from the URL as as you can see here
+
+02:16:22.000 --> 02:16:30.000
+we're taking the ID of the user from the URL so that's what we will pass in our database right and we want to update the
+
+02:16:30.000 --> 02:16:35.439
+information the profile information of a single user right so we have to pass
+
+02:16:36.000 --> 02:16:41.000
+that in our parameterized query for that we can write where user ID which is a
+
+02:16:41.000 --> 02:16:47.280
+field in the user profiles table equals to a parameter called user ID and in the
+
+02:16:48.000 --> 02:16:55.000
+end we are saying whatever row that you have updated return the latest value of that row and then let's run this and for
+
+02:16:55.000 --> 02:17:02.321
+Bio we are seeing updated bio for phone number we passing a new phone number and we run this and when you check it you
+
+02:17:03.000 --> 02:17:09.000
+can see the bio is updated and the phone number is also updated this particular user and that's how an update user API
+
+02:17:09.000 --> 02:17:15.479
+will look like now I want to show something else if you notice here we
+
+02:17:16.000 --> 02:17:22.800
+have a field called updated at and the purpose of keeping this field in a table
+
+02:17:23.000 --> 02:17:28.000
+is every time a particular row is updated we also have to update this
+
+02:17:28.000 --> 02:17:33.321
+field corresponding to that row to the current time stamp the time stamp when
+
+02:17:34.000 --> 02:17:39.000
+the row was updated and if we check the field this is same as the created it
+
+02:17:39.000 --> 02:17:44.920
+this is the same as when the user was first created it is not updated since we
+
+02:17:45.000 --> 02:17:50.840
+just updated the value uh right now this should have the current time stamp which
+
+02:17:51.000 --> 02:17:56.000
+it is not now usually there are two ways of achieving this first is the manual
+
+02:17:56.000 --> 02:18:02.959
+way every time you are doing an update operation you can explicitly set the
+
+02:18:03.000 --> 02:18:09.000
+value of updated column to the current time Stam using your application code you can pass another parameterized query
+
+02:18:09.000 --> 02:18:15.399
+and you can say updated at equals to updated at okay you can do that or you
+
+02:18:16.000 --> 02:18:23.000
+can use another feature of databases called trigger and what triggers do is you can set a
+
+02:18:23.000 --> 02:18:28.400
+particular condition and when that condition is met you can perform some
+
+02:18:29.000 --> 02:18:35.000
+action that's the whole idea of using triggers at database levels so what we
+
+02:18:35.000 --> 02:18:42.000
+are trying to do here is we will set up a workflow using which what will say is
+
+02:18:42.000 --> 02:18:48.240
+every time we are updating a particular Row in any table we want to set the
+
+02:18:49.000 --> 02:18:54.920
+updated at field of that row to the latest time stamp using triggers okay we
+
+02:18:55.000 --> 02:19:02.000
+want to make that change so that we don't have to manually change the updated at field every time we update
+
+02:19:02.000 --> 02:19:09.000
+the information of a particular user okay for that we have to write another migration that is one change that we
+
+02:19:09.000 --> 02:19:14.000
+want to make the second thing that you should know about which is very
+
+02:19:14.000 --> 02:19:21.000
+important concept is indexes or indices what is database indexes is right this
+
+02:19:21.000 --> 02:19:28.000
+is a very important concept and it affects the performance of your queries a lot okay so we have to understand what
+
+02:19:28.000 --> 02:19:35.000
+is indexing and we have to implement it in our own database using a migration now let's understand what indexing is in
+
+02:19:35.000 --> 02:19:44.880
+the first place so going back to our earlier query so if we go to the history tab here and let's check what was
+
+02:19:45.000 --> 02:19:53.679
+earlier query so let's say this one okay and let me close this and on this this
+
+02:19:54.000 --> 02:20:00.721
+one right there is a select query for for the list of all users okay and if
+
+02:20:01.000 --> 02:20:08.000
+you notice here we are using some conditions here let's try to find out what are conditions that we are using
+
+02:20:08.000 --> 02:20:14.000
+the first thing that you notice is we are joining with another table and here
+
+02:20:14.000 --> 02:20:20.640
+we are saying the ID of the users table should be same as the user ID in the
+
+02:20:21.000 --> 02:20:26.000
+user profiles table this is the join condition here and it is an equality
+
+02:20:26.000 --> 02:20:32.880
+condition okay same way another thing that we are doing here is we are sorting
+
+02:20:33.000 --> 02:20:39.000
+by the email field in the users table and we are sorting in the order of ascending this second thing to notice
+
+02:20:39.000 --> 02:20:47.000
+and I'll explain why we are drawing attention to this part right now these are the two things now coming back to
+
+02:20:47.000 --> 02:20:53.400
+what are database indexes index is basically means by the normal definition
+
+02:20:54.000 --> 02:21:00.000
+if you are familiar with the index section of a book so we Google it let's
+
+02:21:00.000 --> 02:21:05.000
+say book index this is a typical index
+
+02:21:05.000 --> 02:21:11.960
+section of any book and what we see here is the writer of the book or whoever the
+
+02:21:12.000 --> 02:21:19.719
+publisher is they have created an index section where we they are saying you can find chapter one starting from page it
+
+02:21:20.000 --> 02:21:27.920
+and and chapter 2 starting from page 29 chapter 3 starting from page 35 etc etc right all the chapters are
+
+02:21:28.000 --> 02:21:33.881
+given here and the corresponding page number where you will find the starting of that chapter and because of this
+
+02:21:34.000 --> 02:21:40.960
+index section if someone wants to directly skip to chapter 4 they don't
+
+02:21:41.000 --> 02:21:47.000
+have to open the book and they don't have to go Page by page page by Page let's say the book has around so it says
+
+02:21:47.000 --> 02:21:52.559
+82 let's say the book has around 100 pages so to find the chapter
+
+02:21:53.000 --> 02:21:59.000
+4 the user does not have to go through 50 pages one by one in order to reach
+
+02:21:59.000 --> 02:22:04.280
+chapter 4 just to find the location of the chapter 4 they don't have to
+
+02:22:05.000 --> 02:22:12.000
+manually scheme through 50 pages just for the sake of finding the location of a certain page right they can directly
+
+02:22:12.000 --> 02:22:17.360
+refer to the index they can see that chapter 4 starts from page 54 and they
+
+02:22:18.000 --> 02:22:24.000
+can directly jump to page 54 right in the same way when we are talking about
+
+02:22:24.000 --> 02:22:29.680
+databases going back to our earlier tables this is the task table we have a
+
+02:22:30.000 --> 02:22:35.880
+bunch of tasks and every task has a single ID right and we can see all the
+
+02:22:36.000 --> 02:22:42.000
+results in this particular format because it is a software which fetches all the rows from our database and shows
+
+02:22:42.000 --> 02:22:47.400
+us in a sequential manner but when the database stores our data it is not in a
+
+02:22:48.000 --> 02:22:53.880
+sequential manner right every entry in a row might be somewhere else since in the
+
+02:22:54.000 --> 02:23:00.000
+earlier part of this video we have discussed that the databases that we are talking about relational or non
+
+02:23:00.000 --> 02:23:05.000
+relational these are disk based databases which means the database takes
+
+02:23:05.000 --> 02:23:11.679
+our data and stores it somewhere in the disk somewhere right it can be anywhere in a very efficient format it follows a
+
+02:23:12.000 --> 02:23:20.000
+lot of algorithms a lot of complex systems goes behind where to store which data etc etc but on a very high level on
+
+02:23:20.000 --> 02:23:25.000
+a very simple way of understanding we can assume that each row is stored
+
+02:23:25.000 --> 02:23:31.080
+somewhere in the disk right if we have a query where we want to find out the
+
+02:23:32.000 --> 02:23:37.000
+information of this particular task with this particular ID which we can pass in
+
+02:23:37.000 --> 02:23:43.000
+a parameterized query and you want to fet the information of this particular task what is the Brute Force without
+
+02:23:43.000 --> 02:23:50.440
+thinking about indexes what is the Brute Force way the database system has a bunch of tasks and it has has stored all
+
+02:23:51.000 --> 02:23:57.000
+the task in different different locations right in in a physical hard disk when it gets a query which says
+
+02:23:57.000 --> 02:24:04.920
+that we want the information of this particular task what it has to do it has to go through all the task one by one to
+
+02:24:05.000 --> 02:24:12.920
+find out if the ID matches this if the ID matches this if the ID matches this etc etc and finally when it reaches this
+
+02:24:13.000 --> 02:24:19.920
+ID okay it it has a match it can see that the ID that we have passed it
+
+02:24:20.000 --> 02:24:26.000
+accurately matches this particular ID and then what it does it Returns the
+
+02:24:26.000 --> 02:24:31.360
+information of this particular ID to us and we have our result now what happened
+
+02:24:32.000 --> 02:24:39.000
+is we sent a query the database did a sequential scan okay it went through all
+
+02:24:39.000 --> 02:24:46.000
+the tasks one by one in different different locations of the disk as I said the database system has a very
+
+02:24:46.000 --> 02:24:52.560
+complex way of storing the data in database right and it when it went to all those locations and it checked
+
+02:24:53.000 --> 02:25:01.000
+whether the ID matches this item whether the ID matches this item etc etc and until at the end it found a match and it
+
+02:25:01.000 --> 02:25:07.880
+returned the information which as you can already see is a very tedious and a very time-taking and a very inefficient
+
+02:25:08.000 --> 02:25:14.320
+solution okay now since we only have around six entries in this table it
+
+02:25:15.000 --> 02:25:21.000
+might not seem a lot uh it is a lot fast but imagine if we had add a, entries or
+
+02:25:21.000 --> 02:25:29.000
+a million entries or a billion entries in the table then going through all those items one by one and checking from
+
+02:25:29.000 --> 02:25:34.000
+different different locations of the disk can take a lot of time and can make
+
+02:25:34.000 --> 02:25:41.160
+the query very inefficient so for that purpose what the database offers is a
+
+02:25:42.000 --> 02:25:48.000
+feature called index what index does in the same way a book index gives us all
+
+02:25:48.000 --> 02:25:53.000
+the page numbers for a particular chapter if you want chapter 4 we can
+
+02:25:53.000 --> 02:25:58.800
+directly see that it starts from page 28 same way on a very high level not to go
+
+02:25:59.000 --> 02:26:05.799
+into the technical Deep dive of how indexes work how B tree Works etc etc which you can do your own research for
+
+02:26:06.000 --> 02:26:11.721
+but just for understanding the Practical purpose of index why we use indexes for
+
+02:26:12.000 --> 02:26:17.000
+each ID so we'll understand how index is actually implemented practically but for
+
+02:26:17.000 --> 02:26:23.440
+each ID so we can index a particular field of a particular table let's say if
+
+02:26:24.000 --> 02:26:29.960
+we index by ID so what an index contains is for each ID you have the location
+
+02:26:30.000 --> 02:26:36.000
+here okay for each ID like this okay for each ID from here for each ID it has an
+
+02:26:36.000 --> 02:26:43.960
+table for each ID it has the corresponding location of the row right where exactly
+
+02:26:44.000 --> 02:26:49.000
+in the disk in the hard disk the information of this particular task is
+
+02:26:49.000 --> 02:26:55.920
+stored so it has another table a lookup table where it stores the ID of the task and
+
+02:26:56.000 --> 02:27:02.320
+the location of the task same the ID of the second task location of the second task etc etc now that it has an index
+
+02:27:03.000 --> 02:27:08.000
+like this when it gets a query which says that we want the information of
+
+02:27:08.000 --> 02:27:14.840
+this particular task what it does instead of looking through all the items all the tasks in the disk from different
+
+02:27:15.000 --> 02:27:22.000
+different locations one by one what it does it refers to the index it tries to check whether this exists in the index
+
+02:27:22.000 --> 02:27:29.000
+or not so as you can see the index is a direct access it is not stored in different different parts of the disk it
+
+02:27:29.000 --> 02:27:34.000
+is stored at one place in sequentially so it does it is very fast to go through
+
+02:27:34.000 --> 02:27:40.000
+all the entries so it checks whether it matches the first one the second one the third one the fourth one the fifth one
+
+02:27:40.000 --> 02:27:46.640
+and it finally finds that this entry so it is somewhere here this one matches it
+
+02:27:47.000 --> 02:27:54.560
+so it directly finds this entry in a very short time and in the corresponding lookup value it finds the location where
+
+02:27:55.000 --> 02:28:01.000
+exactly the information for this task is stored in the hard disk and it gets the location goes to that location directly
+
+02:28:01.000 --> 02:28:07.160
+and returns whatever value is stored in that location directly to our user whoever made the database query in the
+
+02:28:08.000 --> 02:28:14.000
+first place now as you can see compared to the previous operation which was a sequential lookup going through
+
+02:28:14.000 --> 02:28:21.000
+different different locations across the hard disk and trying to find out whether the ID that we have passed matches the
+
+02:28:21.000 --> 02:28:27.560
+current ID or not etc etc and finally return the result as compared to this approach where we have a lookup table
+
+02:28:28.000 --> 02:28:33.000
+where we are storing the ID of each item and the location of that item okay and
+
+02:28:33.000 --> 02:28:38.520
+we are directly giving the result of that to the user and that is the purpose
+
+02:28:39.000 --> 02:28:46.000
+of index index is basically a lookup table you can imagine it as a lookup
+
+02:28:46.000 --> 02:28:51.000
+table which has information for a particular field and the location of the
+
+02:28:51.000 --> 02:28:57.680
+particular Row for that field now that is the first property of the index it has a lookup table and it can directly
+
+02:28:58.000 --> 02:29:03.839
+access whatever value that you have passed from this table and it can find the corresponding location of the entry
+
+02:29:04.000 --> 02:29:11.000
+it can return you the result the second property of the index is the order of the index it can be either ascending it
+
+02:29:11.000 --> 02:29:16.000
+can be descending so if you remember in the previous query where we are saying
+
+02:29:16.000 --> 02:29:21.960
+we want to return the list of all users sorted by descending order right now for
+
+02:29:22.000 --> 02:29:27.840
+that query to perform as efficiently as possible because we have a requirement
+
+02:29:28.000 --> 02:29:34.000
+like that what we can do first thing is we want to create an index on created at
+
+02:29:34.000 --> 02:29:41.000
+right we want to take the field instead of ID we are taking the index created at and we want to index that field so that
+
+02:29:41.000 --> 02:29:46.519
+when we execute that query the database can instantly find all the created at
+
+02:29:47.000 --> 02:29:52.000
+fields and the corresponding Row for the that created at field and it can return
+
+02:29:52.000 --> 02:29:58.000
+it the second thing is because the sort order is also in the picture we also
+
+02:29:58.000 --> 02:30:03.639
+have to decide in what order we want to index either ascending or descending or
+
+02:30:04.000 --> 02:30:10.961
+both of them okay we can create different different indices but it all depends on our requirement so as you can
+
+02:30:11.000 --> 02:30:16.000
+see by default we are returning the descending order of creat De so when
+
+02:30:16.000 --> 02:30:21.000
+creating the index we can say that we want to create an index on the field
+
+02:30:21.000 --> 02:30:26.680
+created at in the descending order so that when we execute that query which
+
+02:30:27.000 --> 02:30:33.560
+has order by created at and descending the index can quickly go through all the
+
+02:30:34.000 --> 02:30:39.000
+created at field that is already ordered in descending order and it can quickly
+
+02:30:39.000 --> 02:30:45.761
+return that result instead of if it had all the creat FI in ascending order then it will have to go through all of that
+
+02:30:46.000 --> 02:30:52.000
+and you have to rearrange and do a sort and then return right depend depending on our requirement we can customize the
+
+02:30:52.000 --> 02:30:58.640
+behavior of the indices okay that's a very high level introduction to indices so what you have to remember is every
+
+02:30:59.000 --> 02:31:05.000
+time you are using a wear clause or a join condition and depending on what is the frequency that you are doing that
+
+02:31:05.000 --> 02:31:11.519
+but is the frequency that you're doing the join condition or the we Clause you can decide to create an index on that
+
+02:31:12.000 --> 02:31:17.000
+condition so that the subsequent queries are faster because how the database does
+
+02:31:17.000 --> 02:31:22.719
+the lookup so the two two things that we saw one thing is we have to create
+
+02:31:23.000 --> 02:31:29.841
+trigger so that the updated at field is automatically updated every time we update a particular row of the user
+
+02:31:30.000 --> 02:31:36.920
+second is we have to create indexes so that the join conditions and the wear Clauses and the Sorting conditions are
+
+02:31:37.000 --> 02:31:43.000
+faster okay so let's go ahead and create a migration which covers all these I have gone ahead and created a new
+
+02:31:43.000 --> 02:31:48.000
+migration file using dbate and pasted all the uh index create statements and
+
+02:31:48.000 --> 02:31:54.560
+the trigger statement so let's go through and understand what's Happening Here what are we exactly doing here so
+
+02:31:55.000 --> 02:32:01.959
+in the first section you can see in the up migrations we are creating a bunch of indices the first one we are creating an
+
+02:32:02.000 --> 02:32:08.000
+index on the email field in the users table because we have let's imagine we
+
+02:32:08.000 --> 02:32:14.000
+have an API where we have to find a particular user by the email or we have
+
+02:32:14.000 --> 02:32:20.519
+a database query we where we are joining the users table with the task table
+
+02:32:21.000 --> 02:32:26.641
+depending on the email of the user right in the join condition we have the
+
+02:32:27.000 --> 02:32:33.000
+condition where we are matching the email because we have a requirement like that we decided that we want to index
+
+02:32:33.000 --> 02:32:40.000
+the email field of the users table so that in join conditions and in the wear Clause we can quickly find the
+
+02:32:40.000 --> 02:32:49.000
+corresponding user given a particular email using the index and that was the reasoning behind using email or index
+
+02:32:49.000 --> 02:32:56.600
+ing email from the users table so this is the syntax looks like this is a generic SQL syntax same way we are
+
+02:32:57.000 --> 02:33:02.759
+creating an index on the created field for the users table in descending order
+
+02:33:03.000 --> 02:33:10.000
+because if you remember the select query the get all users API where we are by
+
+02:33:10.000 --> 02:33:16.000
+default returning all the users sorted by the created field in descending order
+
+02:33:16.000 --> 02:33:24.000
+since we have an API like that and it is pretty free frequently called that's the reason we want to optimize the query
+
+02:33:24.000 --> 02:33:31.000
+execution of that particular database query by creating an index on the created at field in the descending order
+
+02:33:31.000 --> 02:33:36.920
+so that the database can do a fetch operation very fast as compared to FH
+
+02:33:37.000 --> 02:33:42.679
+operation without using indices okay same way for the task table we are
+
+02:33:43.000 --> 02:33:49.000
+creating an index on the project ID so if you remember going back to our first
+
+02:33:49.000 --> 02:33:54.360
+migration where we created the table we have the task table and we have project
+
+02:33:55.000 --> 02:34:01.000
+ID here okay and this is a foreign key so imagine we have an API where we are
+
+02:34:01.000 --> 02:34:08.000
+fetching all the tasks of a particular project right and for that APA we have
+
+02:34:08.000 --> 02:34:14.000
+to create a database query where we have to take the projects table and we have
+
+02:34:14.000 --> 02:34:19.000
+to join it we have to left join it with the task table depending on the it ID
+
+02:34:19.000 --> 02:34:25.880
+field of the project table and the project ID field in the task table that is going to be our join condition right
+
+02:34:26.000 --> 02:34:31.760
+these two has to match now as I said that whatever field is involved in your
+
+02:34:32.000 --> 02:34:38.879
+join conditions or in your wear Clause if you index that field that operation is going to be much faster now by
+
+02:34:39.000 --> 02:34:45.000
+default whatever field is the primary key of the table that is by default
+
+02:34:45.000 --> 02:34:51.000
+automatically indexed by your database right you don't have to manually do it so in the join condition two fields are
+
+02:34:51.000 --> 02:34:58.280
+involved the ID field and the project ID field from Project table and the task table so since ID field is the primary
+
+02:34:59.000 --> 02:35:05.000
+key in the projects table we don't have to think about this this is automatically indexed by the database
+
+02:35:05.000 --> 02:35:10.881
+but in the task table we have the field project ID is is a foreign key and this
+
+02:35:11.000 --> 02:35:16.880
+is involved in the join condition and since it is involved in the join condition we want to index it because it
+
+02:35:17.000 --> 02:35:23.000
+is not index by default since it is a foreign key it is not the primary key in this table so that is the reasoning
+
+02:35:23.000 --> 02:35:28.800
+behind indexing in this migration we are creating an index on the project ID
+
+02:35:29.000 --> 02:35:34.280
+field on the task table because we have a join condition where we want to fetch
+
+02:35:35.000 --> 02:35:41.000
+all the task of a particular project right for that we have to make a left join in the left join we we have a
+
+02:35:41.000 --> 02:35:47.960
+condition where we are matching by the project ID and that's the reason we want to make that operation little faster
+
+02:35:48.000 --> 02:35:53.000
+that's why we are indexing by project ID field in the task table same way in the
+
+02:35:53.000 --> 02:35:59.000
+task table we have an assigned to okay this is also a foreign key so imagine
+
+02:35:59.000 --> 02:36:05.880
+another API where we want to fetch all the task of a particular user so this
+
+02:36:06.000 --> 02:36:11.280
+assigned to is a foreign key which references the users table so this will
+
+02:36:12.000 --> 02:36:19.000
+have a corresponding entry in the user table with ID of that user right so to implement that a what we have to do we
+
+02:36:19.000 --> 02:36:25.000
+have to take the users table and we have to join it with the task table on the condition
+
+02:36:25.000 --> 02:36:31.000
+that assign to has to match users. ID right since ID is the primary key of the
+
+02:36:31.000 --> 02:36:36.000
+users table we don't have to think about that but in this table assign two is a
+
+02:36:36.000 --> 02:36:42.519
+foreign key right so we have to Index this field to make the join operation of
+
+02:36:43.000 --> 02:36:48.801
+joining users table with task table a little faster that's why we are creating
+
+02:36:49.000 --> 02:36:55.000
+an index on the assigned to field in the task table okay next we are creating an
+
+02:36:55.000 --> 02:37:00.000
+index on the created at field in descending order in the task field
+
+02:37:00.000 --> 02:37:05.000
+because the same reasoning if you want to return the list of all tasks to show
+
+02:37:05.000 --> 02:37:10.399
+it on our front end by default the API returns all the tasks sorted by the
+
+02:37:11.000 --> 02:37:17.721
+created at field in descending order because we want to return all the latest tasks and we can fetch all the latest
+
+02:37:18.000 --> 02:37:23.000
+task by sorting all the tasks in descending order and to fetch all the
+
+02:37:23.000 --> 02:37:29.641
+tasks in descending order to make that operation a little faster we are creating an index on the created it
+
+02:37:30.000 --> 02:37:36.000
+field in the task table in descending order right same way we are creating an index on the status field because in the
+
+02:37:36.000 --> 02:37:42.560
+get all tasks API let's say we have a filter condition in the filter condition what we are doing we want to fetch all
+
+02:37:43.000 --> 02:37:48.000
+tasks so if we go to task status we are creating an custom ENT type and we have
+
+02:37:48.000 --> 02:37:54.519
+four types of status pending in progress completed and cancelled now let's imagine in the get all tasks API we want
+
+02:37:55.000 --> 02:38:00.000
+to fetch all tasks which have the status pending okay we have a requirement like
+
+02:38:00.000 --> 02:38:05.960
+that and the front end the user can pass any Dynamic status right the pending
+
+02:38:06.000 --> 02:38:11.320
+progress completed whatever right and we want to quickly fetch all the tasks
+
+02:38:12.000 --> 02:38:17.000
+depending on what is the status of the task and because the status field was
+
+02:38:17.000 --> 02:38:23.000
+involved in a wear Clause what is the condition for creating an index or what is the thumb rule if that field is
+
+02:38:23.000 --> 02:38:28.800
+involved in join condition or in a wear clause or in a sort condition okay these
+
+02:38:29.000 --> 02:38:34.920
+three are your primary guidance on when you should consider creating an index
+
+02:38:35.000 --> 02:38:41.640
+for that field okay since status field is used in a Weare Clause we can
+
+02:38:42.000 --> 02:38:48.000
+consider creating index on the status field in the task table now another thing is you should not create an index
+
+02:38:48.000 --> 02:38:56.400
+right away whenever you have a condition that field is used in a we clause or a join condition or a s by you have to see
+
+02:38:57.000 --> 02:39:03.000
+and you have to evaluate how frequently that query is being called or if the
+
+02:39:03.000 --> 02:39:08.601
+performance trade-off is worth it or not since to maintain an index the database
+
+02:39:09.000 --> 02:39:17.000
+at all times has to take that field let's say you have the project ID field in the task table project ID and in the
+
+02:39:17.000 --> 02:39:25.000
+lookup we have all the locations of the task right we have all these entries to maintain this index to have the latest
+
+02:39:25.000 --> 02:39:30.000
+state of all the tasks in that index what the database has to do every time
+
+02:39:30.000 --> 02:39:36.440
+you do an insert task or every time you do an update task this index has to be
+
+02:39:37.000 --> 02:39:44.000
+accurately maintained and to maintain that every time you do an insert or update the database has to do some kind
+
+02:39:44.000 --> 02:39:49.000
+of operation to store the latest state of the task in the index
+
+02:39:49.000 --> 02:39:55.160
+table right and which adds some kind of overhead some kind of overhead even
+
+02:39:56.000 --> 02:40:02.000
+though it is not a lot and it depends what is the size of your database how many entries you have in your database
+
+02:40:02.000 --> 02:40:09.240
+index operations them CS can add some kind of overhead so as a backend
+
+02:40:10.000 --> 02:40:17.000
+engineer you have to evaluate these conditions that whether creating an index is worth it or not whether the
+
+02:40:17.000 --> 02:40:23.000
+overhead of maintaining an index IND is worth it or not and that depends on how frequently your database query is
+
+02:40:23.000 --> 02:40:29.200
+executed and what kind of user experience that you want to provide at a tri you have to consider a lot of
+
+02:40:30.000 --> 02:40:35.000
+parameters but on a very high level without thinking about all this micro
+
+02:40:35.000 --> 02:40:40.000
+optimizations you can take these three parameters that whether that field is involved in a join condition or a wear
+
+02:40:40.000 --> 02:40:46.000
+clause or a sort operation if it is and you see that that query is frequently
+
+02:40:46.000 --> 02:40:51.000
+called then you can go ahead and create an index on that and if you in the future you see that
+
+02:40:51.000 --> 02:40:57.000
+that query is not being frequently called then you can just go ahead and delete that Index right okay but as a
+
+02:40:57.000 --> 02:41:04.320
+start you can consider creating it and monitoring your performance etc etc same way we are creating an index for project
+
+02:41:05.000 --> 02:41:11.000
+I in Project members we are creating an index on user ID in Project members etc etc right the same logic the same kind
+
+02:41:11.000 --> 02:41:17.681
+of reasoning applies everywhere okay that's pretty much all about index now coming to the triggers part as I said we
+
+02:41:18.000 --> 02:41:25.960
+want to automate the operation of every time we update a particular Row in any table we also want to update the updated
+
+02:41:26.000 --> 02:41:31.000
+field of that row so that we don't have to do it manually from our application
+
+02:41:31.000 --> 02:41:38.960
+code for that what we are doing we are creating a function in postgress we have the ability to create custom functions
+
+02:41:39.000 --> 02:41:44.599
+and we are creating a function and we are naming it something and we are seeing it returns a trigger and we are
+
+02:41:45.000 --> 02:41:50.000
+starting a transaction okay and what we are saying is take the row and the
+
+02:41:50.000 --> 02:41:55.280
+updated field of that row and update it to the current time stamp and return the
+
+02:41:56.000 --> 02:42:03.000
+new row whatever with the new value of the updated field and now we have a custom function that is ready to use
+
+02:42:03.000 --> 02:42:09.000
+okay next what we are doing we are creating Triggers on different different tables right we are taking all the
+
+02:42:09.000 --> 02:42:14.000
+different different tables users user profiles project tasks and we are creating Triggers on each table what we
+
+02:42:14.000 --> 02:42:20.360
+doing we are naming the trigger something so that it is easier to drop the trigger later on in in our down
+
+02:42:21.000 --> 02:42:28.000
+migrations okay and what you are doing you're saying every time we are doing some kind of update operations on this
+
+02:42:28.000 --> 02:42:33.960
+table go to that row whatever row is updated in that operation and execute
+
+02:42:34.000 --> 02:42:40.000
+this function and what this function does it takes the updated field and sets it to the current time stamp okay and
+
+02:42:40.000 --> 02:42:46.880
+with that setup what happens every time we do an update operation this will automatically update the updated at
+
+02:42:47.000 --> 02:42:52.400
+field for that r okay now that's pretty much it we are creating triggers for all
+
+02:42:53.000 --> 02:43:00.000
+the tables and in the down migrations we are deleting all the triggers we're deleting the function and we're deleting
+
+02:43:00.000 --> 02:43:07.000
+all the indexes that we created then we can go ahead and execute these migrations for
+
+02:43:07.000 --> 02:43:13.880
+that we can do dbate up and this is applied now going back to our table plus
+
+02:43:14.000 --> 02:43:20.000
+let's do that update operation again right so we remove this this this was
+
+02:43:20.000 --> 02:43:28.000
+our earlier update operation right and let's execute this say updated bio 3
+
+02:43:28.000 --> 02:43:34.120
+okay and let's apply it and go to this Row And now when you see the updated at
+
+02:43:35.000 --> 02:43:40.000
+field you can see that this is the current time when I am recording this video and this is the current date and
+
+02:43:40.000 --> 02:43:47.559
+time the time stem accurately matches so our trigger accurately worked right we did some kind of oper update operation
+
+02:43:48.000 --> 02:43:53.000
+on this particular row and this field is automatically updated and that's the use
+
+02:43:53.000 --> 02:43:58.599
+of triggers now with that we have created database queries for all these
+
+02:43:59.000 --> 02:44:04.000
+apis okay now going through each of these apis and creating a database query
+
+02:44:04.000 --> 02:44:11.240
+is going to take a lot of time at least a few hours more and I don't want to make this video longer than what it
+
+02:44:12.000 --> 02:44:18.000
+already is so you can go ahead and with all the uh reasoning that I have
+
+02:44:18.000 --> 02:44:24.000
+explained here and all the SQL Basics and the postgress basics that you have already learned you can go ahead and
+
+02:44:24.000 --> 02:44:29.000
+create the database queries for all these apis right and you can see how the
+
+02:44:29.000 --> 02:44:35.920
+join conditions work how the indexes are coming into place how the triggers are working etc etc etc right and that's
+
+02:44:36.000 --> 02:44:43.681
+pretty much all you need to know and of course that's not all you need to know but that's pretty much 80% of what you
+
+02:44:44.000 --> 02:44:50.000
+are going to be doing as a backend engineer while you are dealing with databases okay you're going to take apis
+
+02:44:50.000 --> 02:44:56.479
+and you're going to analyze what all payload is coming from the user and you have to construct a dynamic query
+
+02:44:57.000 --> 02:45:05.000
+depending on that you have to use parameterized queries to securely pass whatever user value that you have and
+
+02:45:05.000 --> 02:45:10.920
+you have to execute that query and you have to return the data right that's a very high level work through of what
+
+02:45:11.000 --> 02:45:16.479
+you're going to be doing as a backend engineer when it comes to databases of
+
+02:45:17.000 --> 02:45:23.000
+course there are a lot of other things but this pretty much covers on a very high level the most of the things that
+
+02:45:23.000 --> 02:45:25.641
+you'll be doing

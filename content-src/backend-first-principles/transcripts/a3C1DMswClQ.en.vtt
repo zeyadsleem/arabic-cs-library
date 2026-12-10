@@ -1,0 +1,2212 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+backend is huge and if we start discussing every single component that could be part of it we will be stuck
+
+00:00:05.000 --> 00:00:10.000
+here for years so what we will do is we will only discuss those topics which are
+
+00:00:10.000 --> 00:00:17.400
+used in majority of the code bases let's say 90% of them with that in mind let's talk about HTTP protocol the medium
+
+00:00:18.000 --> 00:00:24.000
+through which our browsers talk to our servers either to send data or to receive data from it and as I said there
+
+00:00:24.000 --> 00:00:31.040
+are a lot of other ways and protocols which clients and servers use to communicate with each other and HTTP
+
+00:00:32.000 --> 00:00:39.000
+being one of the most used ones we will focus on that now there are two ideas which are at the heart of HTTP protocol
+
+00:00:39.000 --> 00:00:45.240
+the first one being tessness what does it mean tessness basically means it has
+
+00:00:46.000 --> 00:00:52.000
+no memory of past interactions so each HTTP request carries all the necessary
+
+00:00:52.000 --> 00:00:57.000
+information for the server to process it such as headers or URLs and methods
+
+00:00:57.000 --> 00:01:02.000
+which we will see in a bit and after the server responds it forgets about the request if a client makes another
+
+00:01:02.000 --> 00:01:07.199
+request the server treats it as a new and unrelated event and it also means
+
+00:01:08.000 --> 00:01:15.000
+self-contained requests since the server does not remember pass requests each request must include all the necessary
+
+00:01:15.000 --> 00:01:20.000
+data such as authentication tokens or session information to handle that
+
+00:01:20.000 --> 00:01:26.679
+specific interaction for example in the case of accessing a user profile the client has to provide credentials like
+
+00:01:27.000 --> 00:01:34.000
+cookies or tokens on every request for for the server to know which user is requesting the data so what are the
+
+00:01:34.000 --> 00:01:40.841
+benefits of that what are the benefits of this stateless model the obvious one being Simplicity stateless design
+
+00:01:41.000 --> 00:01:46.000
+simplifies server architecture because the server does not need to store session information which would
+
+00:01:46.000 --> 00:01:53.680
+otherwise require additional resources and complexity and it also means scalability stateless protocol makes it
+
+00:01:54.000 --> 00:02:00.800
+easy to distribute request across multiple servers because no single server need needs to keep track of a
+
+00:02:01.000 --> 00:02:07.760
+session and if the server crashes it does not affect the state of a client interaction as there is no session or
+
+00:02:08.000 --> 00:02:15.000
+memory of a request that needs to be restored and having said that because HTTP is stateless developers often
+
+00:02:15.000 --> 00:02:20.000
+Implement State management techniques like cookies or sessions or tokens to
+
+00:02:20.000 --> 00:02:25.161
+maintain continuity in interactions where needed like user logins or
+
+00:02:26.000 --> 00:02:31.000
+shopping cards and we'll explore those soon in this series and the second idea
+
+00:02:31.000 --> 00:02:36.000
+is client server model in a typical HTTP request flow there is a client and there
+
+00:02:36.000 --> 00:02:42.000
+is a server always the client typically is a web browser or an application which
+
+00:02:42.000 --> 00:02:49.000
+initiates the communication by sending a request to the server the client is responsible for for providing all
+
+00:02:49.000 --> 00:02:54.761
+information needed by the server such as the URL of the resource or the headers and
+
+00:02:55.000 --> 00:03:01.000
+everything and then there is a server which hosts resources like websites or
+
+00:03:01.000 --> 00:03:06.519
+apis or other content and waits for incoming requests from the clients when
+
+00:03:07.000 --> 00:03:13.000
+the server receives a request it processes it and sends back the appropriate response such as a web page
+
+00:03:13.000 --> 00:03:18.760
+or data or error message or a Json file or a text file or any other kind of
+
+00:03:19.000 --> 00:03:24.000
+content now the thing to remember here is HTTP protocol states that
+
+00:03:24.000 --> 00:03:29.680
+communication is always initiated by the client to get some kind of resp response
+
+00:03:30.000 --> 00:03:38.000
+by the server and throughout our discussion we can go ahead and safely assume that HTTP and https are
+
+00:03:38.000 --> 00:03:43.720
+interchangeable because https to oversimplify it just a more secure
+
+00:03:44.000 --> 00:03:51.000
+version of HTTP but the underlying principles are the same with more security features like encryption and
+
+00:03:51.000 --> 00:03:56.000
+security certificates or TLS stuff like that which boarders too much into the
+
+00:03:56.000 --> 00:04:01.000
+network engineering domain also to send some kind of request or receive some
+
+00:04:01.000 --> 00:04:06.600
+kind of response first the client and the server need to establish some kind
+
+00:04:07.000 --> 00:04:13.000
+of connection mechanism right otherwise how are they going to communicate what is the medium of the communication and
+
+00:04:13.000 --> 00:04:19.321
+for that sgtp uses TCP TCP which is a protocol which is a
+
+00:04:20.000 --> 00:04:25.960
+transmission protocol essentially HTTP does not require the underlying transport protocol to be connection
+
+00:04:26.000 --> 00:04:31.000
+based it only requires it to be reliable and not lose message messages at minimum
+
+00:04:31.000 --> 00:04:37.000
+presenting an error in such cases and among the two most common transport protocols on the internet which are TCP
+
+00:04:37.000 --> 00:04:42.000
+and UDP TCP is considered to be more reliable HTTP therefore relies on the
+
+00:04:42.000 --> 00:04:47.841
+TCP standard which is connection based now this is called an OSI model which is
+
+00:04:48.000 --> 00:04:55.000
+often referred when we are talking about sending and receiving data over a network right and we as backend
+
+00:04:55.000 --> 00:05:00.681
+Engineers often deal with this layer the top layer the layer 7even application
+
+00:05:01.000 --> 00:05:07.000
+layer and so a lot of discussions for example the recent one which we talked
+
+00:05:07.000 --> 00:05:12.961
+about the TCP handshake and establishing connections and TLS encryptions they
+
+00:05:13.000 --> 00:05:19.000
+often border into these layers so they are mostly network
+
+00:05:19.000 --> 00:05:24.000
+engineering concepts of course it's it's good to know about those but if we start
+
+00:05:24.000 --> 00:05:30.839
+exploring those it'll be a rabbit hole and we'll have to cover a lot of Concepts right so what we'll do is we'll
+
+00:05:31.000 --> 00:05:38.761
+focus on the application layer with a brief about you know what happens in the netor layer like as I said HTTP uses TCP
+
+00:05:39.000 --> 00:05:44.000
+and TCP uses something like a 3-way handshake which if you're curious about
+
+00:05:44.000 --> 00:05:51.241
+you can just look up and study more on that now throughout the years we had different versions of HTTP which kept
+
+00:05:52.000 --> 00:05:58.000
+redefining how clients and servers send and receive data right in sttp 1.0 each
+
+00:05:58.000 --> 00:06:04.921
+request opened a new connection this led to inefficiencies since a connection had to be established and closed for every
+
+00:06:05.000 --> 00:06:10.560
+request and response which slowed performance in HTTP 1.1 they introduced
+
+00:06:11.000 --> 00:06:16.919
+something called as persistent connections allowing multiple request and responses over the same connection
+
+00:06:17.000 --> 00:06:23.000
+over the same TCP connection that was established before sending the request which significantly improved performance
+
+00:06:23.000 --> 00:06:28.361
+it also added stuff like chunk transfer encoding and better caching mechanisms
+
+00:06:29.000 --> 00:06:34.000
+in SCP 2.0 they introduced multiplexing allowing multiple requests or responses
+
+00:06:34.000 --> 00:06:40.000
+over a single collection it uses something called binary framing instead of text and supports header compression
+
+00:06:40.000 --> 00:06:47.000
+with Edge pack or and server push allowing servers to send resources before the client requests them now in
+
+00:06:47.000 --> 00:06:53.480
+sttp 3.0 built on quick protocol a transport layer protocol over UDP right
+
+00:06:54.000 --> 00:07:01.000
+instead of TCP it is designed over UDP which improved performance with faster connection establishment reduce latency
+
+00:07:01.000 --> 00:07:08.000
+and better handling of packet loss it also continues to support multiplexing without head ofline blocking which is
+
+00:07:08.000 --> 00:07:15.161
+still an issue in HTTP 2.0 now again that's a rabbit hole if you get too much into the network stuff all we need to
+
+00:07:16.000 --> 00:07:21.000
+remember is that from all these discussions that client and servers
+
+00:07:21.000 --> 00:07:28.121
+established some kind of network connection and messages are sent and received that's all you need to remember
+
+00:07:29.000 --> 00:07:34.000
+for now now that we mentioned message let's look at what HTTP messages look
+
+00:07:34.000 --> 00:07:41.000
+like request messages or response messages a request message is basically the one that is sent by the client and a
+
+00:07:41.000 --> 00:07:47.000
+response message is the one that is received by the client from the server so this is what a request message looks
+
+00:07:47.000 --> 00:07:52.480
+like in HTTP and this is what a response message looks like I intentionally took
+
+00:07:53.000 --> 00:07:58.000
+more complex messages which had more parameters and so that we can cover
+
+00:07:58.000 --> 00:08:04.680
+different different components one by one so on a high level I'll just explain what is what in this right this part
+
+00:08:05.000 --> 00:08:11.000
+this is called a request method this is the resource URL the one we are requesting from the server this is the
+
+00:08:11.000 --> 00:08:20.440
+HTTP version which says we are using HTTP version 1.1 which is the currently the most used one this is the host right
+
+00:08:21.000 --> 00:08:26.000
+which is our domain the front ends domain and these
+
+00:08:26.000 --> 00:08:31.680
+are this all of these things these are called headers right we will talk about
+
+00:08:32.000 --> 00:08:39.000
+headers soon there will be a blank line here after all the headers to signify that the headers are over and body
+
+00:08:39.000 --> 00:08:44.880
+starts this is called a request body some information the client wants to
+
+00:08:45.000 --> 00:08:50.680
+send to a server right and in the response message again we have the HTTP
+
+00:08:51.000 --> 00:08:56.000
+version have the status code and the value of the status code which basically
+
+00:08:56.000 --> 00:09:02.000
+means the status code 200 means okay right and we have again some response
+
+00:09:02.000 --> 00:09:10.761
+headers after that there is a blank line and we have the response body so let's talk about HTTP headers
+
+00:09:11.000 --> 00:09:17.840
+first this is very important since it's the major part of the request here and the responses on a high level what we
+
+00:09:18.000 --> 00:09:25.000
+can see is headers are basically key value pairs key value pairs of different different parameters that is sent over
+
+00:09:25.000 --> 00:09:30.000
+request or received over a response that is the first definition and the next
+
+00:09:30.000 --> 00:09:35.719
+question is why do we need headers why not send the all these values in the you
+
+00:09:36.000 --> 00:09:41.000
+know the URL or we have this request body here why send why create a
+
+00:09:41.000 --> 00:09:48.120
+different section just for sending more information or more met data about the request or the response why create
+
+00:09:49.000 --> 00:09:56.000
+another level of abstraction and in order to understand that let's take a real life example we send Parcels right
+
+00:09:56.000 --> 00:10:01.880
+ciers and we receive them the address of about the phone number of the recipient
+
+00:10:02.000 --> 00:10:07.000
+and different details right the the state the the PIN code and all of these
+
+00:10:07.000 --> 00:10:14.000
+things do we keep it inside the package or do we write it on top and we write it
+
+00:10:14.000 --> 00:10:21.320
+on top why because the one who is taking the parcel from the sender and to the
+
+00:10:22.000 --> 00:10:29.000
+receiver they need to know different informations in order to successfully transmit the package
+
+00:10:29.000 --> 00:10:34.560
+through different modes of transmission and if we kept all those information
+
+00:10:35.000 --> 00:10:41.960
+inside the parcel they have to open that right and which does not make any sense
+
+00:10:42.000 --> 00:10:47.000
+but just for the sake of the example they have to open that and they have to see who is the recipient again and again
+
+00:10:47.000 --> 00:10:55.520
+so let's say another person wants to see the address so again they have to open that so keeping the metadata the address
+
+00:10:56.000 --> 00:11:01.600
+and the information of the recipient on top of the parel uh gives a quick way of
+
+00:11:02.000 --> 00:11:08.000
+checking different metadata about the package sdtp headers can be thought of something like that but they have more
+
+00:11:08.000 --> 00:11:13.000
+uses before we go into the use cases let's see what are some different kinds
+
+00:11:13.000 --> 00:11:19.640
+of headers that we see so as you can see there are a lot of different types of headers so can we categorize them can we
+
+00:11:20.000 --> 00:11:26.000
+categorize them and different types of headers so let's see the first category can be request headers which are sent by
+
+00:11:26.000 --> 00:11:32.000
+the client to the server to provide some kind of information about the request itself it could be user agent which
+
+00:11:32.000 --> 00:11:38.719
+identifies what kind of client is that it is a browser or it is a it is Postman
+
+00:11:39.000 --> 00:11:44.000
+or it is some kind of server or it's a mobile app we have authorization which
+
+00:11:44.000 --> 00:11:49.000
+sends different credentials like bar token to the server to identify the user
+
+00:11:49.000 --> 00:11:55.840
+you have accept headers which provides informations like what kind of content we are expecting whether it is a Json
+
+00:11:56.000 --> 00:12:01.319
+whether it is a text whether it is an HTML file so request headers help server
+
+00:12:02.000 --> 00:12:07.000
+understand the client's environment its preferences and its capabilities then we
+
+00:12:07.000 --> 00:12:14.719
+have General headers which are used in both request and responses which have some metadata about the message itself
+
+00:12:15.000 --> 00:12:20.000
+for example the date of the message and different caching mechanisms like no
+
+00:12:20.000 --> 00:12:26.000
+cache or max age and the connection information whether to keep it alive or
+
+00:12:26.000 --> 00:12:31.201
+to close it so General header have some kind of information about the request
+
+00:12:32.000 --> 00:12:37.000
+message or the response message then we have representation headers which primarily deal with the representation
+
+00:12:37.000 --> 00:12:43.560
+of the resource being transmitted whether it could be a request body or a response message the content type
+
+00:12:44.000 --> 00:12:51.961
+describes the media type of the request or the response it could be Json or it could be HTML the content length describ
+
+00:12:52.000 --> 00:13:00.000
+the size of the resource in bites the content encoding specifies any encoding like G or D flare then we have eag a
+
+00:13:00.000 --> 00:13:05.440
+unique identifier which is mostly used for caching so representation headers
+
+00:13:06.000 --> 00:13:12.000
+provides information about the body of the message or the response ensuring the clients and servers know how to
+
+00:13:12.000 --> 00:13:18.000
+interpret and process request or the response then we have security headers which are used to enhance the security
+
+00:13:18.000 --> 00:13:24.240
+of the request and response by controlling behaviors like content loading cookies and encryption hsts
+
+00:13:25.000 --> 00:13:30.961
+ensures that the client only communicates with the server over https preventing protocol downgrade attack
+
+00:13:31.000 --> 00:13:37.000
+content security policy restricts the sources from which content like JavaScript or css and images can be
+
+00:13:37.000 --> 00:13:42.480
+loaded helping prevent cross site scripting attacks x-frame options prevents the web page from being
+
+00:13:43.000 --> 00:13:49.000
+embedded in iframe mitigating clickjacking attack X content type options ensures that the browser does
+
+00:13:49.000 --> 00:13:55.000
+not try to guess the mime type of the content preventing MIM type sniffing attack that cookie with HTTP only or
+
+00:13:55.000 --> 00:14:02.000
+secure Flags secures cookies by making them inaccessible with JavaScript and ensuring they are sent over https so
+
+00:14:02.000 --> 00:14:08.720
+security headers helps protect the client and server from a variety of attacks by controlling how the browser
+
+00:14:09.000 --> 00:14:14.000
+behaves with resources and enforcing security policies now there are two
+
+00:14:14.000 --> 00:14:22.440
+ideas that we see here while talking about HTTP headers one is extensibility HTTP is highly extensible
+
+00:14:23.000 --> 00:14:29.000
+because headers can be easily added or customized without altering the underlying protocol
+
+00:14:29.000 --> 00:14:36.440
+right we only have to add some kind of metadata and the whole flow of the interaction changes depending on that
+
+00:14:37.000 --> 00:14:44.000
+now headers can be defined and used for various purposes making HTTP adaptable to new technologies and use cases for
+
+00:14:44.000 --> 00:14:49.000
+instance security enhancements as we just talked about headers like strict Transport Security and Force Security
+
+00:14:49.000 --> 00:14:56.560
+connections custom headers developers can create custom headers like X custom header for specific application for
+
+00:14:57.000 --> 00:15:04.000
+their own use cases content negotiation the accept and the accept language and accept encoding headers allows servers
+
+00:15:04.000 --> 00:15:09.000
+to serve different versions of the content depending on the client's preference so the next part is the idea
+
+00:15:09.000 --> 00:15:14.000
+of remote control sgtp headers act as kind of a remote control on the server
+
+00:15:14.000 --> 00:15:21.160
+side they allow the client to send instructions or preferences to the server influencing how the server
+
+00:15:22.000 --> 00:15:28.000
+responds or processes requests for example content Ty negotiations clients
+
+00:15:28.000 --> 00:15:33.000
+can request specific formats using accept header and the server can respond with the appropriate format if the
+
+00:15:33.000 --> 00:15:39.521
+client says I want the HTML format the server sends the HTML and if the client says they want Json then the server
+
+00:15:40.000 --> 00:15:45.520
+sends the Json format then caching and expiration control the server can use
+
+00:15:46.000 --> 00:15:51.000
+headers like cach control or expires to control how long a resource should be
+
+00:15:51.000 --> 00:15:56.000
+cached by the client then authentication the client can authenticate itself to
+
+00:15:56.000 --> 00:16:04.000
+the server through authorization header influencing Access Control decisions right so these provide more capabilities
+
+00:16:04.000 --> 00:16:09.320
+on top of our messages which are very useful in a lot of instances now we have
+
+00:16:10.000 --> 00:16:16.000
+some kind of idea about the headers in HTTP and we will explore them in more
+
+00:16:16.000 --> 00:16:22.000
+depth when we are going through the demos let's move on to the next component of a HTTP message right the
+
+00:16:22.000 --> 00:16:28.000
+HTTP method HTTP methods exist to represent different kinds of actions
+
+00:16:28.000 --> 00:16:35.000
+that a CL client like a browser or an API consumer can request on a server instead of every request doing the same
+
+00:16:35.000 --> 00:16:42.000
+thing methods Define the intent the keyword note here is the
+
+00:16:42.000 --> 00:16:48.680
+intent the intent of the interaction this gives clear semantic
+
+00:16:49.000 --> 00:16:54.760
+meaning to each type of action and it is pretty intuitive in that sense we use
+
+00:16:55.000 --> 00:17:02.000
+get request to fetch some kind of data from the server and it should not modify anything on the server use post to
+
+00:17:02.000 --> 00:17:08.000
+create some data in the server and post request have a body which makes sense because how else would you send the user
+
+00:17:08.000 --> 00:17:14.081
+data to the server then we have patch which is used to update some data
+
+00:17:15.000 --> 00:17:22.000
+for example you have a users profile page where they can update their name and this also has a request body to send
+
+00:17:22.000 --> 00:17:28.280
+the data to the server we also have put which is also used to update data but
+
+00:17:29.000 --> 00:17:36.000
+what sets it apart from patch is whatever data that comes in request body should completely replace the previous
+
+00:17:36.000 --> 00:17:43.000
+instance basically patch can be thought of as an append action or a selective replacement while put is a complete
+
+00:17:43.000 --> 00:17:50.560
+replacement even though a lot of times developers use put when they should be using patch and go against the semantics
+
+00:17:51.000 --> 00:17:56.000
+so the thumb rule is always use patch unless you have a specific use case for
+
+00:17:56.000 --> 00:18:01.000
+put then we have delete method and as the name suggests we use this to delete
+
+00:18:01.000 --> 00:18:06.641
+some kind of resource from the server and one prevalent idea that we have in
+
+00:18:07.000 --> 00:18:14.000
+the context of HTTP methods is the idea of EMP poent and nonm poent and what the
+
+00:18:14.000 --> 00:18:20.920
+idea of important means is these HTTP methods can be called multiple times and
+
+00:18:21.000 --> 00:18:26.000
+we can expect the same kind of result for example we generally consider the
+
+00:18:26.000 --> 00:18:31.000
+methods get or put or
+
+00:18:31.000 --> 00:18:36.440
+delete in the category of it poent methods because just think about it
+
+00:18:37.000 --> 00:18:43.000
+you're trying to fetch some data from the server right it does not matter how many times you fetch it the data should
+
+00:18:43.000 --> 00:18:48.920
+be same you should not be able to modify any kind of data in the server so get is
+
+00:18:49.000 --> 00:18:55.880
+obviously impotent and then we have put because put completely replaces the resource in the server so it does not
+
+00:18:56.000 --> 00:19:01.680
+matter how many times you replace an old with the new data it will the result
+
+00:19:02.000 --> 00:19:08.959
+will be the same right so that is also considered as important then we have delete you can only delete a resource
+
+00:19:09.000 --> 00:19:15.000
+from the server once because after that it is already deleted you cannot perform the action multiple times and expect
+
+00:19:15.000 --> 00:19:22.000
+different results right the result will always be the same the resource can only be deleted once and then we have the
+
+00:19:22.000 --> 00:19:29.721
+idea of nonmutant usually we consider post request to be non important because
+
+00:19:30.000 --> 00:19:37.000
+once you submit a request to create some data let's say uh a user can create a note using
+
+00:19:37.000 --> 00:19:42.681
+your app right they submitted a post request to create a new note and the
+
+00:19:43.000 --> 00:19:49.520
+first time they submit the request the request goes through the response is successful and a new note is created and
+
+00:19:50.000 --> 00:19:55.000
+when they do it a second time we create a new note right there are two different
+
+00:19:55.000 --> 00:20:00.000
+results for the same kind of request so that's why we consider post to be a
+
+00:20:00.000 --> 00:20:07.120
+non-idempotent method because it produces different results for the same kind of request after all the sgtp
+
+00:20:08.000 --> 00:20:15.000
+methods we have one other method which is called the options method and this has a very interesting use case which is
+
+00:20:15.000 --> 00:20:21.639
+used in the course flow right we discussed this before in brief the
+
+00:20:22.000 --> 00:20:28.000
+course flow which is part of the same origin policy which browsers have now
+
+00:20:28.000 --> 00:20:33.120
+options method this method you probably won't use directly as a developer but
+
+00:20:34.000 --> 00:20:40.000
+you will see them once in a while in your browser network tab in pre-flight requests so the options method is used
+
+00:20:40.000 --> 00:20:46.760
+to fetch the capabilities of the server for a cross origin request also known as
+
+00:20:47.000 --> 00:20:52.000
+course which is used because browsers have same origin policy which means by
+
+00:20:52.000 --> 00:20:57.920
+default browsers follow the same origin policy which restricts web pages from
+
+00:20:58.000 --> 00:21:03.000
+making requests to a domain different from theirs different from the one
+
+00:21:03.000 --> 00:21:08.160
+serving the web page and course is a security mechanism enforced by browsers
+
+00:21:09.000 --> 00:21:14.000
+to control how web applications interact with resources hosted on different
+
+00:21:14.000 --> 00:21:20.641
+domains which are cross origin and without course browsers block
+
+00:21:21.000 --> 00:21:28.839
+the request made from a web application running on one origin like example.com to a different origin like API another
+
+00:21:29.000 --> 00:21:35.000
+example.com for security reasons course allows servers to specify who can access
+
+00:21:35.000 --> 00:21:42.000
+their resources and how in a cross origin request there are primarily two types of flows one is a simple request
+
+00:21:42.000 --> 00:21:48.000
+flow and another one is a pre-f flighter request flow first let's look at the simple request imagine our client our
+
+00:21:48.000 --> 00:21:53.440
+frontend is at the Domain example.com and our server is at the Domain api.
+
+00:21:54.000 --> 00:22:00.000
+example.com and we make a get request which looks something like like this this is how the flow looks like the
+
+00:22:00.000 --> 00:22:07.000
+client sends a request the browser automatically adds the origin header to indicate the origin of the request the
+
+00:22:07.000 --> 00:22:12.601
+request uses a simple method which are usually get post or head and then it
+
+00:22:13.000 --> 00:22:19.000
+reaches the server the server checks for the origin header against it C policy if
+
+00:22:19.000 --> 00:22:25.840
+the origin is allowed the server includes the access control allow origin header in the
+
+00:22:26.000 --> 00:22:32.000
+response and it sends the response response the server responds with the resource and includes the necessary
+
+00:22:32.000 --> 00:22:37.920
+course headers for example Access Control allow origin header and this is what the response looks like it has the
+
+00:22:38.000 --> 00:22:44.399
+appropriate course header which the browser looks for while it passes the response it sees that our domain which
+
+00:22:45.000 --> 00:22:50.000
+is the example.com is different from the host domain which is the api. another
+
+00:22:50.000 --> 00:22:55.000
+domain.com and since these two are different the browser checks whether the
+
+00:22:55.000 --> 00:23:00.000
+server's response has this header or not whether it responds with this particular
+
+00:23:00.000 --> 00:23:05.360
+header Access Control allow origin if the server responds with the domain of
+
+00:23:06.000 --> 00:23:12.000
+the client example.com or it could also respond with star which means allow all
+
+00:23:12.000 --> 00:23:17.000
+Origins right if either of those two conditions are true then the browser
+
+00:23:17.000 --> 00:23:24.801
+lets the response go through to the client to whatever the JavaScript client requesting the resource and imagine
+
+00:23:25.000 --> 00:23:32.000
+imagine if the response looked like this the client sent the request the server got the request and assuming the server
+
+00:23:32.000 --> 00:23:37.000
+did not add the corresponding course headers or assuming the server did not
+
+00:23:37.000 --> 00:23:42.800
+allow this particular domain as the client then what the server does it
+
+00:23:43.000 --> 00:23:50.000
+excludes this particular header from the response so the response looks something like this and when the browser finally
+
+00:23:50.000 --> 00:23:57.439
+parses it it sees that it sees the absence of this header and what it does it blocks the this particular response
+
+00:23:58.000 --> 00:24:06.000
+from being passed you will get an error in our console and we will see the error in the network tab as a course error and
+
+00:24:06.000 --> 00:24:11.000
+this is how a simple request flow looks like next we have a pre-lighted request
+
+00:24:11.000 --> 00:24:16.800
+flow for a cross origin request and how does a browser distinguish between a
+
+00:24:17.000 --> 00:24:24.399
+simple request flow and a pre-lighted request flow so these are the three conditions the browser checks before it
+
+00:24:25.000 --> 00:24:30.000
+decides it has to do a PF flight request which basically means it has to do a
+
+00:24:30.000 --> 00:24:37.000
+request before the original request to inquire some stuff to inquire some capabilities and to let the server know
+
+00:24:37.000 --> 00:24:42.000
+about some capabilities right and when does a request qualify as a pre-lighted
+
+00:24:42.000 --> 00:24:47.961
+request one is the method is not get post or head example it is a put request
+
+00:24:48.000 --> 00:24:53.200
+or a delete request and it is a either or situation right it either of these
+
+00:24:54.000 --> 00:25:00.000
+conditions have to be true then it will be considered as a pre-lighted request so the first condition is obviously it
+
+00:25:00.000 --> 00:25:06.000
+has to be cross Surin request which means our domain and the server domain has to be different and the second
+
+00:25:06.000 --> 00:25:12.840
+condition is one of these three and after that it will be a c request and inside that it will be a pre-lighted
+
+00:25:13.000 --> 00:25:20.000
+request so the first condition is it has to be either a put request or a delete request or the request includes some
+
+00:25:20.000 --> 00:25:25.440
+nons simple headers nons simple headers are basically anything apart from our
+
+00:25:26.000 --> 00:25:33.000
+general headers or request headers so one example could be an authorization header or some custom headers right and
+
+00:25:33.000 --> 00:25:40.801
+the third one is or the request has a content type other than application form
+
+00:25:41.000 --> 00:25:48.000
+URL encoded or multiart or text plan these are called General content types
+
+00:25:48.000 --> 00:25:55.000
+or simple content types so if assuming our application our client request the
+
+00:25:55.000 --> 00:26:02.000
+data to be in Json in that case it will be considered as a pre-lighted request and if you are a
+
+00:26:02.000 --> 00:26:07.880
+frontend engineer or a backend engineer you know that mostly we deal with Json data right so most of our requests are
+
+00:26:08.000 --> 00:26:15.240
+considered as a pre-lighted requests these are the three conditions either of them have to be satisfied before we move
+
+00:26:16.000 --> 00:26:23.000
+on before the browser moves on to make a pre-flight request what does a pre-flight request looks like this is
+
+00:26:23.000 --> 00:26:28.000
+when we finally see the use of options method right a pre-flight request is
+
+00:26:28.000 --> 00:26:35.880
+made with an options method and pre- flight request looks something like this it has the method as options it has the
+
+00:26:36.000 --> 00:26:42.000
+appropriate resource URL and the HTTP version it has the host header which is
+
+00:26:42.000 --> 00:26:48.000
+the header of our API the origin the domain of the front end and this header
+
+00:26:48.000 --> 00:26:53.399
+Access Control request method so it is basically asking the server whether this
+
+00:26:54.000 --> 00:26:59.000
+method is supported for this URL or not so it is saying I am making a cross
+
+00:26:59.000 --> 00:27:05.921
+origin request and do you support this put method for this route right and it
+
+00:27:06.000 --> 00:27:12.000
+also asks whether you support this particular header or not if it is needed and the browser sends the options
+
+00:27:12.000 --> 00:27:17.000
+request to the server the request does not include actual data right this does
+
+00:27:17.000 --> 00:27:25.560
+not include any request body or anything it is just a general inquiry to the server about its capabilities and after
+
+00:27:26.000 --> 00:27:33.840
+that if the server is is properly handling course flow if the server supports cross origin requests it
+
+00:27:34.000 --> 00:27:39.000
+responds something like this and if the server does not handle cost request then
+
+00:27:39.000 --> 00:27:46.440
+it won't respond with this and the request will be automatically blocked by the browser and if it does handle it it
+
+00:27:47.000 --> 00:27:52.000
+requests with something like this what it says is this is the status code of the response which means there is no
+
+00:27:52.000 --> 00:27:58.719
+content this is just a general information we use 204 when there is no content then these are the four
+
+00:27:59.000 --> 00:28:07.321
+important headers it responds with the first one is the access control allow origin it says yes I allow the client's
+
+00:28:08.000 --> 00:28:13.000
+domain which is example.com as a cross origin as a valid cross origin request
+
+00:28:13.000 --> 00:28:18.360
+right it can either respond with this or it can respond with a star which
+
+00:28:19.000 --> 00:28:25.680
+basically means I allow all types of clients to make request to me this is the one valid condition it is browser
+
+00:28:26.000 --> 00:28:33.000
+checks it the next is we asked whether you allow put request for this resource or not so the server says yes I allow
+
+00:28:33.000 --> 00:28:38.000
+these two different kinds of methods it is the put method and delete method for
+
+00:28:38.000 --> 00:28:43.000
+this resource for this particular route right and the browser checks it off the
+
+00:28:43.000 --> 00:28:48.720
+next one is we asked whether you allow authorization header and the server says yes I allow authorization header and
+
+00:28:49.000 --> 00:28:54.000
+then it is also checked off and the last one is Access Control maxage what this
+
+00:28:54.000 --> 00:29:00.160
+means is the server says don't make make any more pre-flight request to me right
+
+00:29:01.000 --> 00:29:06.000
+it says these these configs whatever I responded with these will be the same
+
+00:29:06.000 --> 00:29:12.000
+for at least the next 24 hours so you don't have to keep making more pre-flight requests for every route
+
+00:29:12.000 --> 00:29:17.040
+before you send the original request so this saves some bandwidth for both our
+
+00:29:18.000 --> 00:29:24.000
+servers and clients so this is the pre-flight request that the browser makes and the server responds with the
+
+00:29:24.000 --> 00:29:30.000
+appropriate headers the browser checks off all these conditions and then the browser sends the final request which is
+
+00:29:30.000 --> 00:29:35.920
+the original request that the client wanted to make and the server responds according to the original request with
+
+00:29:36.000 --> 00:29:42.960
+whatever the operations are required this is how the typical course flow looks like and now that we understood
+
+00:29:43.000 --> 00:29:48.400
+the theory let let's look at a real demo okay now before we start let me make
+
+00:29:49.000 --> 00:29:57.000
+this clear that we won't be looking at any code because as I said we are learning from first principles and the
+
+00:29:57.000 --> 00:30:03.000
+rule for that is we try to understand the concepts first how the underlying mechanism Works
+
+00:30:03.000 --> 00:30:08.519
+before we dive into code before we understand the how but first we have to
+
+00:30:09.000 --> 00:30:14.000
+understand what for all these demos that we are going to do in this video and and
+
+00:30:14.000 --> 00:30:19.000
+all the other videos in this series we won't be looking at any code it does not
+
+00:30:19.000 --> 00:30:26.480
+matter what language the server is written in what framework it is written in I'll explain what I am changing in
+
+00:30:27.000 --> 00:30:33.000
+the server what I have done in the server for all it matters it can be implemented in any language that's that
+
+00:30:33.000 --> 00:30:38.000
+and this is a tool it's called burp suit
+
+00:30:38.000 --> 00:30:43.559
+and it is used by ethical hackers if you may it has a lot of features as you can
+
+00:30:44.000 --> 00:30:49.921
+see but primarily what we are going to use it for is HTTP intercepting or
+
+00:30:50.000 --> 00:30:56.000
+visualizing HTTP traffic and it offers a quite a nice set of features for that
+
+00:30:56.000 --> 00:31:01.920
+with that what I have here is I have a simple front end app again it could be
+
+00:31:02.000 --> 00:31:08.000
+in any language and what I want to show is one for our course flow one is the
+
+00:31:08.000 --> 00:31:14.000
+simple request and one is the pre-light request and how they look like in actual
+
+00:31:14.000 --> 00:31:19.801
+browser environment so let's fire the first simple
+
+00:31:20.000 --> 00:31:28.000
+request okay so we got this response that we are rendering here and let's inspect the request and response for now
+
+00:31:28.000 --> 00:31:34.079
+right if you go here this is what the request and response looks like right we
+
+00:31:35.000 --> 00:31:42.000
+already took a look at all these components right the method and the URL and all these headers and the response
+
+00:31:42.000 --> 00:31:47.000
+the status code and the response headers the response body so let's focus on the
+
+00:31:47.000 --> 00:31:53.840
+course here what is the first parameter for a request to be considered as a cross origin request by the browser the
+
+00:31:54.000 --> 00:32:04.000
+first thing is the origin so this is our local host file 173 and the host right this is our apis
+
+00:32:04.000 --> 00:32:09.720
+which is running on the port 3,000 of Local Host since the host and the origin
+
+00:32:10.000 --> 00:32:17.000
+are running on different ports in Local Host by the browser this is considered
+
+00:32:17.000 --> 00:32:23.960
+as a cross origin request and according to the same origin policy we can only make request from Local Host 5173 to
+
+00:32:24.000 --> 00:32:30.959
+Local Host 5173 right since we not it is considered as a cross origin request the
+
+00:32:31.000 --> 00:32:36.801
+headers to focus here is origin header let me minimize
+
+00:32:37.000 --> 00:32:42.721
+this so the the headers to focus here is the origin header which is our origin
+
+00:32:43.000 --> 00:32:49.000
+the front end origin and the host the domain or the port that you want to
+
+00:32:49.000 --> 00:32:56.480
+connect to which is the apis right for the request these are the two important headers now let's go to the response now
+
+00:32:57.000 --> 00:33:02.000
+the thing to f Focus here is this header right as I had explained the browser
+
+00:33:02.000 --> 00:33:07.000
+makes a cross origin request and when it gets the response it checks whether it
+
+00:33:07.000 --> 00:33:12.240
+has the access control allow origin header or not or whether it has the
+
+00:33:13.000 --> 00:33:19.000
+appropriate port or the domain so it has the front ends Port right the
+
+00:33:19.000 --> 00:33:25.000
+5173 or it could also have star so in that case the browser lets the response
+
+00:33:25.000 --> 00:33:31.000
+through and and it does not block it since according to the core sets this
+
+00:33:31.000 --> 00:33:36.000
+response is now expected right this response is now allowed and now that's
+
+00:33:36.000 --> 00:33:43.000
+why we are able to get the response and now we are able to render it in our front end right let's see what happens
+
+00:33:43.000 --> 00:33:50.641
+if you remove this header like this Access Control allow origin header from the server for a simple request let me
+
+00:33:51.000 --> 00:33:57.000
+just go and make this change okay I have went ahead and made the change in the server now it won't return the appri
+
+00:33:57.000 --> 00:34:03.401
+corer Access Control allow origin Let me refresh this and let's clear this history so
+
+00:34:04.000 --> 00:34:10.000
+that we can focus on the particular request now let's fire the same request again and before we do let's disable
+
+00:34:10.000 --> 00:34:16.000
+caching so that we can see what a new request looks like right so let me fire
+
+00:34:16.000 --> 00:34:22.000
+this the browser blocked this response right it says course error and why let's
+
+00:34:22.000 --> 00:34:28.401
+inspect this request and response so here if you see we have a cross origin
+
+00:34:29.000 --> 00:34:36.880
+request because our origin is 5173 and the host is 3001 and the server does not
+
+00:34:37.000 --> 00:34:44.000
+return an access control allow origin header right because we removed it and for that reason the browser has blocked
+
+00:34:44.000 --> 00:34:51.000
+the request because of course error so this is how the simple request flow looks like and now let's move on to our
+
+00:34:51.000 --> 00:34:57.000
+pre-lighted request right okay I have gone ahead and enabled the course again so that we can test the pre-flight
+
+00:34:57.000 --> 00:35:00.921
+request flow okay let me fire
+
+00:35:02.000 --> 00:35:07.960
+this all right as you can see here the first request that went through was the
+
+00:35:08.000 --> 00:35:13.000
+options request right the pre-flight request and then the original request
+
+00:35:13.000 --> 00:35:19.520
+went through let's look at them one by one how the whole flow looked like okay for the pre-flight request as we have
+
+00:35:20.000 --> 00:35:26.000
+already discussed the method was options and it is a cross origin request because
+
+00:35:26.000 --> 00:35:32.000
+the referrer and the origin are different ports right and for
+
+00:35:32.000 --> 00:35:37.520
+that what the server responded with it responded with status code 204 no
+
+00:35:38.000 --> 00:35:44.000
+content because it is just a general inquiry right pre-flight requests are General inquiries they don't have
+
+00:35:44.000 --> 00:35:49.000
+request bodies or response bodies and the server responded with Access Control
+
+00:35:49.000 --> 00:35:55.680
+allow origin with the front ends domain or Port right this makes the browser
+
+00:35:56.000 --> 00:36:03.000
+allow the response wants to go through that is the first condition and before that let's see why a pre-flight request
+
+00:36:03.000 --> 00:36:08.559
+was fired right why why this was not considered a simple request he investigate the original request what
+
+00:36:09.000 --> 00:36:14.000
+was the conditions it is not a simple method which is get post or head right
+
+00:36:14.000 --> 00:36:19.760
+that is that was one of the conditions so it is already satisfied but let's look at others it also has a
+
+00:36:20.000 --> 00:36:28.560
+authorization header that also counts it out of a simple request right that is the second one and the third one is the
+
+00:36:29.000 --> 00:36:34.000
+content type is application Json and it is sending a Json request body right all
+
+00:36:34.000 --> 00:36:40.000
+the three conditions are satisfied but even if one of them was satisfied it would have still fired a pre-flight
+
+00:36:40.000 --> 00:36:45.640
+request for this let's go back to our options pre-light request analysis the
+
+00:36:46.000 --> 00:36:51.000
+first one was it allowed the client's domain so that the browser lets the
+
+00:36:51.000 --> 00:36:56.919
+response to go through the second one Access Control allowed methods so
+
+00:36:57.000 --> 00:37:04.000
+the server says all these methods get post put delete these methods are allowed for the server it lets the
+
+00:37:04.000 --> 00:37:11.000
+client know the capabilities of the server the third thing is Access Control allowed headers it says these are the
+
+00:37:11.000 --> 00:37:18.760
+two headers which are not simple headers that are supported by the server which is the content type and authorization
+
+00:37:19.000 --> 00:37:24.679
+since the client asked for them if you look at this Access Control request
+
+00:37:25.000 --> 00:37:32.000
+method put the client is asking with the pre-flight request whether the put method is allowed or not and whether the
+
+00:37:32.000 --> 00:37:39.000
+these two headers authorization and content type these two headers are allowed or not so for that the server is
+
+00:37:39.000 --> 00:37:46.000
+responding with these headers it says get post put delete is allowed it also says content type and authorization is
+
+00:37:46.000 --> 00:37:53.000
+also allowed we have also set the max age for the access control to zero for testing purposes right because if you
+
+00:37:53.000 --> 00:37:58.560
+cach this for let's say 5 minutes then pre-flight request be fired that's why
+
+00:37:59.000 --> 00:38:05.000
+this is used for and the content length is zero because there is no content since the pre-flight request was
+
+00:38:05.000 --> 00:38:10.000
+successful it returned 204 it is a success status code the browser let the
+
+00:38:10.000 --> 00:38:15.000
+response go through and it fired the original request it is the put method
+
+00:38:15.000 --> 00:38:21.641
+and this is the original request it has put method the resource URL the origin
+
+00:38:22.000 --> 00:38:29.000
+and the authorization header the host the request body and it responded with a
+
+00:38:29.000 --> 00:38:35.881
+response body right and that's how the pre-flight request flow looks like so the simple request and the pre-flight
+
+00:38:36.000 --> 00:38:41.399
+request flow combined they make the whole course flow and this is all you
+
+00:38:42.000 --> 00:38:49.881
+have to understand how course Works behind the scenes and why these headers are important and how browsers react to
+
+00:38:50.000 --> 00:38:55.000
+them okay moving on the next component that I want to cover is response codes
+
+00:38:55.000 --> 00:39:02.080
+this part this 200 okay what are these and why are they needed HTTP response
+
+00:39:03.000 --> 00:39:08.000
+codes exist to communicate the result of a request in a standardized way know you
+
+00:39:08.000 --> 00:39:14.879
+can just look at the response code and see whether the request was successful or not or what is the state of the
+
+00:39:15.000 --> 00:39:22.000
+server without looking into the body or without judging from the response message that okay so if the request was
+
+00:39:22.000 --> 00:39:29.000
+successful then I would have expected this structure if the request was unsuccessful then I would have expected this structure if the server crashed
+
+00:39:29.000 --> 00:39:37.000
+then I would have expected a null object right we don't have to make those decisions we can judge by these status
+
+00:39:37.000 --> 00:39:44.040
+Cotes so they quickly inform the client whether the request was successful resulted in an error or requires further
+
+00:39:45.000 --> 00:39:51.000
+action they also help clients handle errors by providing specific codes to identify the problem for example
+
+00:39:51.000 --> 00:39:56.000
+unauthorized access will return 401 so now the clients can check whether it is
+
+00:39:56.000 --> 00:40:02.519
+40 one and it can log the user out saying you have to log in again right those kinds of actions they can be
+
+00:40:03.000 --> 00:40:08.000
+judged with response codes or imagine let's say it was a bad request error
+
+00:40:08.000 --> 00:40:13.000
+because of some invalid value through a form submission then the client can ask
+
+00:40:13.000 --> 00:40:18.000
+their user to make changes to their form submission and resubmit right depending
+
+00:40:18.000 --> 00:40:23.441
+on those status code which was like 400 also standardization HTTP response codes
+
+00:40:24.000 --> 00:40:29.000
+are standardized across all web services enabling consistency in how servers
+
+00:40:29.000 --> 00:40:35.520
+communicate with different clients regardless of the platform or language used it does not matter whether you are
+
+00:40:36.000 --> 00:40:41.959
+making a server in python or golang or rust or JavaScript or Ruby you have to
+
+00:40:42.000 --> 00:40:48.000
+follow this standard if the request was successful you have to return to 200 if the if you created something you have to
+
+00:40:48.000 --> 00:40:54.000
+return to1 these are the standards and you have to follow them now before HTTP status course clients would have to
+
+00:40:54.000 --> 00:41:00.201
+guess the outcome of a request based on the content of the response as I said leading to inconsistencies and
+
+00:41:01.000 --> 00:41:08.000
+inefficiencies HTTP status code solve this by providing a universal language that all clients and servers understand
+
+00:41:08.000 --> 00:41:14.000
+streamlining interactions and error handling on a high level response codes are three-digit numbers they could
+
+00:41:14.000 --> 00:41:21.000
+either start with 1 2 3 4 or five and depending on the starting digit we
+
+00:41:21.000 --> 00:41:27.000
+categorize them as different level of errors or different types of errors on a high level
+
+00:41:27.000 --> 00:41:32.240
+the digits starting with one are informational responses two are success
+
+00:41:33.000 --> 00:41:40.000
+responses three are redirection five are server errors four are client errors response codes starting with one this
+
+00:41:40.000 --> 00:41:46.000
+code is sent by the server to indicate that it has received the headers and the client can proceed to send the request
+
+00:41:46.000 --> 00:41:51.000
+body and when is it used commonly used in large uploads the client sends the
+
+00:41:51.000 --> 00:41:57.399
+headers first and if the server is okay with the request it sends a 100 Contin so the client can send and the rest of
+
+00:41:58.000 --> 00:42:03.000
+the body also there is which is which is used for switching protocols right we
+
+00:42:03.000 --> 00:42:09.000
+have a use case for that this indicates that the server is switching protocols as requested by the client such as
+
+00:42:09.000 --> 00:42:14.399
+upgrading from HTTP to websocket this is not the mostly used response codes that
+
+00:42:15.000 --> 00:42:22.000
+you will encounter on your day-to-day life so let's focus on these four which you'll see a lot of times especially 2 4
+
+00:42:22.000 --> 00:42:28.839
+and 5 200 series as you know are used for success responses and under that we
+
+00:42:29.000 --> 00:42:34.000
+have three mostly used ones one is 200 and
+
+00:42:34.000 --> 00:42:39.719
+2011 and 204 200 is the most common code it indicates that the request was
+
+00:42:40.000 --> 00:42:46.960
+successful and the server is returning the requested resource or performing the requested action for example successful
+
+00:42:47.000 --> 00:42:52.000
+get request where a resource is retrieved 2011 it indicates that the request has
+
+00:42:52.000 --> 00:42:59.000
+been fulfilled and resulted in a creation of a new resource for example post request or new form submissions
+
+00:42:59.000 --> 00:43:05.240
+that's where servers use this response to indicate that the a new resource has been
+
+00:43:06.000 --> 00:43:11.000
+created then we have 204 that we just saw in a course flow when we send
+
+00:43:11.000 --> 00:43:16.319
+options request a pre-flight request and the server responds with 204 saying that
+
+00:43:17.000 --> 00:43:22.000
+there is no content but these are the information in the form of headers this also indicates that the request was
+
+00:43:22.000 --> 00:43:28.480
+successful but there is no content we also sometimes use it for delete delete request right the client makes a delete
+
+00:43:29.000 --> 00:43:35.000
+request you delete the particular resource but the server says okay I've deleted it but there is no content to
+
+00:43:35.000 --> 00:43:43.000
+return right you can just assume that the request was successful then we have 300 and in 300 the mostly used ones are
+
+00:43:43.000 --> 00:43:51.000
+31 302 and 304 301 means moved
+
+00:43:51.000 --> 00:43:58.520
+permanently which means the requested resource has been permanently moved to a new UR URL and the future request should
+
+00:43:59.000 --> 00:44:05.000
+use this new URL for example let's say initially you had a route called
+
+00:44:05.000 --> 00:44:12.000
+user and eventually you decided to move that route to slash person so in order
+
+00:44:12.000 --> 00:44:17.921
+to maintain backwards compatibility so that old users or old applications that
+
+00:44:18.000 --> 00:44:23.920
+are still using this route don't break what you do is you add a 301 response
+
+00:44:24.000 --> 00:44:31.000
+for this routes and read direct then to the/ person route so it is a permanent
+
+00:44:31.000 --> 00:44:36.000
+redirect the next one is 302 which means temporary redirect the requested
+
+00:44:36.000 --> 00:44:42.000
+resource is temporarily located at a different URL but the client should continue to use the original URL for
+
+00:44:42.000 --> 00:44:48.920
+future request so when do we use this let's imagine you are running a campaign or something and for those couple of
+
+00:44:49.000 --> 00:44:54.480
+hours you want to redir redirect a particular route to a new route for
+
+00:44:55.000 --> 00:45:02.000
+catching new traffic or showing a different UI or something like that but you don't want to stick to that right
+
+00:45:02.000 --> 00:45:09.000
+you want to revert the changes so you want to say to the client that for for now I'm making a redirect but later on
+
+00:45:09.000 --> 00:45:15.681
+you should use the original route only and then we have 34 which says not modified it indicates
+
+00:45:16.000 --> 00:45:24.000
+that the resource has not been modified since the last time the client requested it and this we will see soon in a bit in
+
+00:45:24.000 --> 00:45:30.681
+a uh when we explore our caching demo and when do we use it this is mostly used in conjunction with conditional get
+
+00:45:31.000 --> 00:45:38.000
+request to allow efficient caching right when we are using e tax to let the client know that the uh response is not
+
+00:45:38.000 --> 00:45:43.800
+modified it should use the cached one only instead of downloading the new response so it just says that it is not
+
+00:45:44.000 --> 00:45:49.640
+modified so you should keep using your old response the cach response then we
+
+00:45:50.000 --> 00:45:55.000
+have the 400 series errors and as a backend engineer I think you will mostly
+
+00:45:55.000 --> 00:46:02.760
+deal with these errors because these are the client errors or errors that are triggered because of something some
+
+00:46:03.000 --> 00:46:10.000
+behavior from client so let's see what are the common ones the first one is
+
+00:46:10.000 --> 00:46:16.641
+400 and what this means is it says bad request and when does it Trigger or when
+
+00:46:17.000 --> 00:46:22.000
+should we fire it for example when the client sends invalid data or illogical
+
+00:46:22.000 --> 00:46:27.000
+data or something related to data right for example you are expecting a number
+
+00:46:27.000 --> 00:46:33.520
+and the client sends an array or a string right you are expecting an email but the client sends a phone number
+
+00:46:34.000 --> 00:46:40.000
+something like that it's a bad request that's what it says and you're letting the client know that there is something
+
+00:46:40.000 --> 00:46:45.280
+wrong with your request format so fix it and make a new request the next one is
+
+00:46:46.000 --> 00:46:51.000
+401 which is which means unauthorized when should you fire this when a request
+
+00:46:51.000 --> 00:46:57.480
+requires authentication but the client has either failed to provide valid credentials or is not authenticated at
+
+00:46:58.000 --> 00:47:04.560
+all so let's say you are expecting a JWT token and either if the JWT token has
+
+00:47:05.000 --> 00:47:11.000
+expired or if the client has not send the token in the first place so in those scenarios you want to say that you are
+
+00:47:11.000 --> 00:47:17.000
+unauthorized that's when you respond with this status code 401 next up we have
+
+00:47:17.000 --> 00:47:23.320
+403 and it says forbidden which means the server understood the request but it
+
+00:47:24.000 --> 00:47:29.000
+refuses to authorize and this can happen even if the client is authenticated for
+
+00:47:29.000 --> 00:47:34.680
+example when a user tries to access a resource they don't have permission to access so let's say you are user a and
+
+00:47:35.000 --> 00:47:42.000
+you are trying to delete a resource of user B so that's when the server says you don't have the necessary permissions
+
+00:47:42.000 --> 00:47:48.000
+to perform this action so you are forbidden 403 next up we have 404 and it
+
+00:47:48.000 --> 00:47:55.000
+means not found I think this is the most famous status code 404 this is fired when the client requests a resource that
+
+00:47:55.000 --> 00:48:01.201
+is unavailable either because the URL is incorrect or the resource has been deleted so in
+
+00:48:02.000 --> 00:48:07.000
+those cases the service is 404 it is not found then we have 405 which means
+
+00:48:07.000 --> 00:48:12.199
+method not allowed when does it get fired when an invalid HTTP method is use
+
+00:48:13.000 --> 00:48:18.000
+such as trying to put to a resource that only accepts get or post this often
+
+00:48:18.000 --> 00:48:24.480
+happens because of typos right we are working on front end and instead of doing a put request we do a patch
+
+00:48:25.000 --> 00:48:31.000
+request or instead of doing a post request we do a put request so in those scenarios server says 405 which means
+
+00:48:31.000 --> 00:48:37.880
+method not allowed then we have 409 which means conflict this has a
+
+00:48:38.000 --> 00:48:46.520
+number of use cases one of which we can imagine is let's say in your app you are allowing users to create folders right
+
+00:48:47.000 --> 00:48:52.000
+and the condition is the folder names has to be unique they cannot create two
+
+00:48:52.000 --> 00:48:57.921
+folders with the same name when they try to create a new folder when they submit a post request you check whether the
+
+00:48:58.000 --> 00:49:04.000
+folder is already existing or not if it is you can respond with this error 409
+
+00:49:04.000 --> 00:49:10.960
+conflict so the client will understand that a folder with that name already exists and it should try with a new
+
+00:49:11.000 --> 00:49:18.000
+folder name right it means conflict and at last we have 4 to9 which means too
+
+00:49:18.000 --> 00:49:23.000
+many requests and this is mostly used when we are trying to rate limit uh the
+
+00:49:23.000 --> 00:49:30.159
+client's request rate limit basically means if client tries to make too many requests in a particular interval let's
+
+00:49:31.000 --> 00:49:38.000
+say in your server you have configured it to allow at most 60 requests for a
+
+00:49:38.000 --> 00:49:46.000
+client in 1 second and if the client tries to exceed that you can respond with this response code which ISS 429
+
+00:49:46.000 --> 00:49:51.000
+too many requests okay let's move on to the 500 series and we have the most
+
+00:49:51.000 --> 00:49:57.159
+famous one which is the 500 which means internal server error this is often used
+
+00:49:58.000 --> 00:50:03.000
+for unexpected conditions in server something some process broke or some
+
+00:50:03.000 --> 00:50:10.760
+exceptions were raised which were not handled in the server so something unexpected happened at the server so
+
+00:50:11.000 --> 00:50:16.000
+instead of you know just returning a empty response or just breaking or
+
+00:50:16.000 --> 00:50:21.280
+hanging the request we respond with 500 internal server errors the client knows that something went wrong with the
+
+00:50:22.000 --> 00:50:27.000
+server then we have 501 which means not implemented for example example when the
+
+00:50:27.000 --> 00:50:32.000
+server does not support the requested HTTP method or functionality but it
+
+00:50:32.000 --> 00:50:37.000
+plans to edit soon so that's when we add a 501 which means currently it is not
+
+00:50:37.000 --> 00:50:42.000
+supported it might be in the future right so we are trying to get that
+
+00:50:42.000 --> 00:50:48.000
+intention through to the client so that it is not implemented yet then we have
+
+00:50:48.000 --> 00:50:54.280
+502 right it means bad gateway we usually see this in Proxes like NX it
+
+00:50:55.000 --> 00:51:01.000
+means when a server acts as a proxy like in a load balance system or reverse proxy and Upstream server returns an
+
+00:51:01.000 --> 00:51:07.199
+invalid response so that's when 52 is returned this is not something we uh
+
+00:51:08.000 --> 00:51:13.000
+return intentionally this is handled mostly by Proxes and load balancers then we have
+
+00:51:13.000 --> 00:51:20.320
+503s which means service unavailable when the service is down when the service is temporarily unable to handle
+
+00:51:21.000 --> 00:51:26.000
+the request such as during high traffic or when it is going maintenance so
+
+00:51:26.000 --> 00:51:32.800
+that's when you return 503 to let the client know that the service is unavailable right now and it should try
+
+00:51:33.000 --> 00:51:40.000
+again later at last we have 504 which means gway time out it is
+
+00:51:40.000 --> 00:51:45.879
+similar to 502 but this specifically means that the Upstream server failed to
+
+00:51:46.000 --> 00:51:53.000
+respond within timeout period let's say you have you're using enginex and enginex could not get a response from
+
+00:51:53.000 --> 00:52:00.000
+our original server which is running behind it so that's when ninx responds with 504 Gateway timeout that it did not
+
+00:52:00.000 --> 00:52:06.199
+receive any response from our original server that's why it says timeout okay that's all that's pretty much all the
+
+00:52:07.000 --> 00:52:13.000
+response codes you need to know to work with 95% of use cases now in order to
+
+00:52:13.000 --> 00:52:20.760
+solidify our understanding let's look at a quick demo where we look at some of these responses okay now again we have a
+
+00:52:21.000 --> 00:52:27.440
+friend end app for this demo where we are trying to emulate some of the response resp CES and there is a server
+
+00:52:28.000 --> 00:52:33.000
+running which will respond with different status codes right okay so
+
+00:52:33.000 --> 00:52:39.000
+what we'll do is let's just fire all of these requests then we will examine what the responses look
+
+00:52:39.000 --> 00:52:45.000
+like so let me go ahead and
+
+00:52:45.000 --> 00:52:52.601
+okay created this one one
+
+00:53:01.000 --> 00:53:07.560
+all right we have fired all these requests let's go through one by one so as you can see we have all these options
+
+00:53:08.000 --> 00:53:14.000
+request before each original request because because these are cross original requests the browser need to do
+
+00:53:14.000 --> 00:53:19.000
+pre-flight request to support those let's go through all the original requests one by one to see what are the
+
+00:53:19.000 --> 00:53:24.840
+responses looks like okay the first one was 200 okay as I said this is a
+
+00:53:25.000 --> 00:53:33.000
+successful respon which means request was successful right the status code is 200 and the next one
+
+00:53:33.000 --> 00:53:40.000
+is a post request which says 2011 which means created and This Server response
+
+00:53:40.000 --> 00:53:45.000
+even though it is a mock request and a mock response this is what usually it looks like the resource was created
+
+00:53:45.000 --> 00:53:52.201
+successfully and and the status code is 2011 then we have 401 bad request says
+
+00:53:53.000 --> 00:53:58.000
+bad request missing required data then we have have then we have 401
+
+00:53:58.000 --> 00:54:05.760
+which means unauthorized which which typically means either you have not included the token the JWT token or the
+
+00:54:06.000 --> 00:54:12.921
+cookie or whatever authentication mechanism you're using whether you are not you have not included that or even
+
+00:54:13.000 --> 00:54:19.000
+if you have it has expired or it is not valid anymore next we have forbidden
+
+00:54:19.000 --> 00:54:26.000
+which means you're trying to perform some action which are not authorized to do right that's why it says 40 through
+
+00:54:26.000 --> 00:54:31.720
+forbidden you do not have access next up we have 404 which means not found and
+
+00:54:32.000 --> 00:54:41.000
+the server says something like not found the requested resource could not be found next we have 409 conflict which is
+
+00:54:41.000 --> 00:54:47.000
+resource already exists so this could happen when as our previous example maybe you already have a folder and
+
+00:54:47.000 --> 00:54:52.679
+you're trying to create a folder with with the same name again so that's why the server says resource already exists
+
+00:54:53.000 --> 00:55:00.960
+right then we have internal server error which is 500 and the server just
+
+00:55:01.000 --> 00:55:07.560
+says internal server error without letting the client know too much of the information for security reasons then we
+
+00:55:08.000 --> 00:55:13.000
+have 503 service unavailable please try again later right that's pretty much
+
+00:55:13.000 --> 00:55:18.480
+covers most of the status Cotes that we have discussed and that we saw in this
+
+00:55:19.000 --> 00:55:24.000
+demo okay moving on let's explore another interesting concept HTTP caching
+
+00:55:24.000 --> 00:55:31.159
+what does http caching mean HTTP caching is a technique to store copies of responses for reuse reducing the need to
+
+00:55:32.000 --> 00:55:37.000
+repeated request to the server this improves load time reduces uh bandwidth
+
+00:55:37.000 --> 00:55:42.000
+and decreases server load right because the client does not need to download a lot of data and the server does not need
+
+00:55:42.000 --> 00:55:49.000
+to send a lot of data if the data is not changed this client can just reuse the old data right that's what caching means
+
+00:55:49.000 --> 00:55:55.479
+reusing the old data if the data is not changed in order to understand this let's just go through a demo instead of
+
+00:55:56.000 --> 00:56:03.000
+of going it theoretically how it looks like practically in a browser environment okay let's go to the request
+
+00:56:03.000 --> 00:56:08.520
+cycle and understand how caching works by following the trail let let me just
+
+00:56:09.000 --> 00:56:14.000
+do a refresh so when we first render the page we are doing a fetch operation so
+
+00:56:14.000 --> 00:56:19.000
+let's start from there okay we fired all these requests and what you want is the
+
+00:56:19.000 --> 00:56:25.961
+last one right because these are just uh JavaScript files and CSS and stuff okay
+
+00:56:26.000 --> 00:56:33.000
+okay what happened in the last request Let's see we did a get request to this
+
+00:56:33.000 --> 00:56:40.280
+endpoint API resource and there is nothing else in the request headers that we should focus on right now right let
+
+00:56:41.000 --> 00:56:48.000
+come let's come to the response what did the server respond with the first important thing is this one cache
+
+00:56:48.000 --> 00:56:54.681
+control what it says is you should maintain the cash for this resource for
+
+00:56:55.000 --> 00:57:01.000
+maximum 10 seconds right this is the first important header the next is e tag
+
+00:57:01.000 --> 00:57:06.639
+e tag is basically a hash so for the sake of this example we are using a
+
+00:57:07.000 --> 00:57:12.000
+random number but eags are usually hashes which are computed from a
+
+00:57:12.000 --> 00:57:17.000
+response for example the server might have taken this response hashed it and
+
+00:57:17.000 --> 00:57:23.639
+sent us that hash in the form of E tag right and we will see what is the use of that in the next request the next
+
+00:57:24.000 --> 00:57:31.000
+important header is last modified with this what the server is trying to say is this is the last time this request was
+
+00:57:31.000 --> 00:57:38.520
+modified and judging from this time and date we can decide whether we should use the old resource the cash resource or
+
+00:57:39.000 --> 00:57:46.719
+request for a new one these are the three important headers that we are going to use for caching okay so that is
+
+00:57:47.000 --> 00:57:52.000
+the initial request and in this request the server responded with a 200 along
+
+00:57:52.000 --> 00:57:58.520
+with the requested resource whatever that is we won't focus on that we are just seeing there is a response body all
+
+00:57:59.000 --> 00:58:04.000
+right what happens when we do a fetch operation for the same resource right
+
+00:58:04.000 --> 00:58:12.000
+let's do a fetch okay what happened here let's look
+
+00:58:12.000 --> 00:58:17.201
+at the response let's focus on the request first we are again doing a get
+
+00:58:18.000 --> 00:58:24.000
+request to this end point and now the headers to focus in the request is this
+
+00:58:24.000 --> 00:58:30.320
+these two headers if none match and if modified since what we are trying to say
+
+00:58:31.000 --> 00:58:37.000
+to the server is if the E tag the hashed version of the response object the E tag
+
+00:58:37.000 --> 00:58:44.000
+of the requested resource is not the same as this one which we have with us in the browser or if the request has
+
+00:58:44.000 --> 00:58:52.240
+been modified after this which means we have the outdated version right we are saying if the eag does not match or if
+
+00:58:53.000 --> 00:58:58.000
+the request has been modified after this then send us a new resource then send us
+
+00:58:58.000 --> 00:59:05.000
+the updated resource otherwise I will just use my cach version which I have with me in the browser cache and to that
+
+00:59:05.000 --> 00:59:11.800
+what server says is it responds with 304 not modified and we just talked about
+
+00:59:12.000 --> 00:59:17.000
+different response codes right and 304 meant the requested resource has not
+
+00:59:17.000 --> 00:59:24.000
+been modified ever since what the server did was it checked the if none match header which is which is the eag and it
+
+00:59:24.000 --> 00:59:30.000
+also checked the last modified and since the resource matched either the eag or
+
+00:59:30.000 --> 00:59:36.360
+the last modified it send the client a 304 response which means the requested
+
+00:59:37.000 --> 00:59:44.720
+resource has not been modified ever since from the last time you fetched it so you can use you can go ahead and use
+
+00:59:45.000 --> 00:59:54.000
+your cast version let's update the resource for now let's clear this and let's fire an update
+
+00:59:54.000 --> 00:59:59.841
+resource okay what what happened here let's explore the first request okay
+
+01:00:00.000 --> 01:00:05.000
+ideally we should have done a patch request or put request but for the sake
+
+01:00:05.000 --> 01:00:10.000
+of this example again we just fired a request a post request okay we updated
+
+01:00:10.000 --> 01:00:18.599
+the resource and the server responded with 200 okay and it also sent us a new e tag right 2943 and after that the
+
+01:00:19.000 --> 01:00:25.000
+client did a new get request in this as you can see the client sent the old dag
+
+01:00:25.000 --> 01:00:31.520
+which which was 3141 our cast version so client did a get request with the old
+
+01:00:32.000 --> 01:00:37.000
+eag and the last modified sense to the server and the server responded with 200
+
+01:00:37.000 --> 01:00:45.800
+instead of 304 because the resource has been modified after that right because we did a update resource request and the
+
+01:00:46.000 --> 01:00:53.480
+server responded with 2943 which is the updated e tag the last modified Etc and
+
+01:00:54.000 --> 01:00:58.680
+let's go ahead again do a fet
+
+01:00:59.000 --> 01:01:04.919
+request okay and what do we have here we are again using the eag that was just
+
+01:01:05.000 --> 01:01:11.240
+provided by the server in this request right this was 200 and the server
+
+01:01:12.000 --> 01:01:17.000
+provided as with a new e tag we are using that e tag and the last modified
+
+01:01:17.000 --> 01:01:23.000
+value and we are doing another get request so the server checked it again and since it is the latest version of
+
+01:01:23.000 --> 01:01:28.520
+the resource it again responded with 304 for not modified so this is how you
+
+01:01:29.000 --> 01:01:34.000
+handle caching using the HTTP protocol using different headers in server and
+
+01:01:34.000 --> 01:01:40.000
+client even though in a production setting it gets a lot complicated because the server has to manually
+
+01:01:40.000 --> 01:01:45.000
+Implement and manage all these e tags and if by mistake forgot to update an e
+
+01:01:45.000 --> 01:01:51.960
+tag right then the client will continue to use the cast version with the outdated resource which is not a good
+
+01:01:52.000 --> 01:01:57.639
+idea nowadays we have better Solutions for caching right for example react
+
+01:01:58.000 --> 01:02:06.000
+query which is a complete client side caching so the client has the complete power over when it wants to use a cach
+
+01:02:06.000 --> 01:02:11.720
+resource and when it wants to refetch right at what interval and all these
+
+01:02:12.000 --> 01:02:17.000
+powerful capabilities which is in my opinion a much better solution compared
+
+01:02:17.000 --> 01:02:23.000
+to the traditional HTTP based caching but it is good to know that we have this
+
+01:02:23.000 --> 01:02:28.560
+option if our use cases simple enough then we can go ahead and use HTTP based
+
+01:02:29.000 --> 01:02:34.760
+caching moving on another important topic that usually comes up in client
+
+01:02:35.000 --> 01:02:40.000
+server model in HTTP is content negotiation we already looked at some of
+
+01:02:40.000 --> 01:02:46.800
+these headers for example accept the content type application gson Etc so
+
+01:02:47.000 --> 01:02:54.559
+this is an important topic to understand how clients and servers exchange information about different types and
+
+01:02:55.000 --> 01:03:00.000
+and coding and representation of the content this is basically a mechanism
+
+01:03:00.000 --> 01:03:06.000
+using which client and server agree on the best format to exchange data the
+
+01:03:06.000 --> 01:03:12.040
+client can indicate its preferred format like Json or XML or HTML and the server
+
+01:03:13.000 --> 01:03:18.000
+will try to respond with a compatible format or if not available a fallback
+
+01:03:18.000 --> 01:03:25.000
+format that is the whole idea to look at a high level we have generally three types of content negotiation one is a
+
+01:03:25.000 --> 01:03:31.679
+med type which means the client specifies the desired format through the accept header which is application Json
+
+01:03:32.000 --> 01:03:37.000
+or XML then we have the language negotiation the client requests content
+
+01:03:37.000 --> 01:03:42.401
+in a specific language using the accept language header uh it could be English
+
+01:03:43.000 --> 01:03:48.800
+or Spanish then we have encoding negotiation right the client specifies
+
+01:03:49.000 --> 01:03:54.000
+which encoding it supports using the accept encoding header like gz or
+
+01:03:54.000 --> 01:04:00.000
+deflate and the server responds with that compression format we have a topic
+
+01:04:00.000 --> 01:04:06.440
+which is HTTP compression which is also part of this topic only so we will quickly see that also in the demo that's
+
+01:04:07.000 --> 01:04:13.000
+the whole idea and let's just jump into the demo to understand how it works and again there is a server running which
+
+01:04:13.000 --> 01:04:19.000
+will help us understand different types of content negotiation and this is a frontend client through which we will
+
+01:04:19.000 --> 01:04:25.520
+communicate with our server so let's just try out different types of requests and we'll see how the headers differ and
+
+01:04:26.000 --> 01:04:31.919
+how the responses differ depending on the types of headers the client is sending okay let's first just try the
+
+01:04:32.000 --> 01:04:38.000
+default one which is which is a language is English the format is Json and the
+
+01:04:38.000 --> 01:04:43.000
+preferred encoding is jip so let's do F FD source and this is what the request
+
+01:04:43.000 --> 01:04:49.119
+and response looks like okay so it was a get request to this
+
+01:04:50.000 --> 01:04:56.000
+endpoint and what we said is the language we are saying is English we are
+
+01:04:56.000 --> 01:05:03.000
+sending that information using the accept language header that we prefer the English language then what we are
+
+01:05:03.000 --> 01:05:08.399
+saying is the format is Json right we send that with accept application Json
+
+01:05:09.000 --> 01:05:15.000
+and there is the encoding header right that we are saying accept encoding the
+
+01:05:15.000 --> 01:05:21.000
+browser supports these kinds of encodings right JZ defl VR and zsd so we
+
+01:05:21.000 --> 01:05:26.800
+said we are expecting English and in Json format so this how this is how the
+
+01:05:27.000 --> 01:05:34.000
+server responded it it is sending us a Json and it is in English so let's trve one
+
+01:05:34.000 --> 01:05:41.681
+thing let's make it to Spanish and see how the response differs I made it Spanish and add did
+
+01:05:42.000 --> 01:05:48.920
+another fetch okay so let's see how this differs in this the only thing that changed was
+
+01:05:49.000 --> 01:05:55.000
+instead of accept language English in the header the client said accepted language is Spanish so depending on on
+
+01:05:55.000 --> 01:06:01.919
+that the server was able to update the response so instead of sending it in English since the client prefers Spanish
+
+01:06:02.000 --> 01:06:07.361
+the server responded with Spanish and what if we change the format from Json
+
+01:06:08.000 --> 01:06:14.000
+to XML and we do a Fetch and we look at this what change
+
+01:06:14.000 --> 01:06:20.359
+here we are saying we accepted format is XML and the accepted language is Spanish
+
+01:06:21.000 --> 01:06:26.921
+this is the XML format and the language is Spanish and on a high level this
+
+01:06:27.000 --> 01:06:33.000
+these are the benefits of using content negotiation based headers right the client can let the server know what are
+
+01:06:33.000 --> 01:06:38.879
+its preferences whether it is the data format or the language of the data and
+
+01:06:39.000 --> 01:06:44.561
+depending on that the server can decide to send according to that format it can
+
+01:06:45.000 --> 01:06:51.000
+make the life of the client Easier by sticking to the preferences those are the primarily two type of content
+
+01:06:51.000 --> 01:06:57.000
+negotiations while we are discussing content negotiation there is one interesting topic which falls under the
+
+01:06:57.000 --> 01:07:04.879
+same umbrella which is HTTP based compression it could be either gzip deflate or other formats right so let's
+
+01:07:05.000 --> 01:07:12.401
+look at why do we need compression and how does it work so now what I've done is I've gone ahead and replace the Json
+
+01:07:13.000 --> 01:07:20.359
+response with a very large file file of 11,000 entries now let's file the
+
+01:07:22.000 --> 01:07:27.639
+request okay this is the response response and the size is 3.8 M since
+
+01:07:28.000 --> 01:07:35.000
+it's a very large file and let's look how the response looks
+
+01:07:35.000 --> 01:07:42.520
+like this is what it looks like because we are compressing the file on the server side with gzip encoding right
+
+01:07:43.000 --> 01:07:49.000
+here it says content encoding is gzip because the client says it accepts
+
+01:07:49.000 --> 01:07:55.000
+encoding of gzip one of the encoding formats now why do we use it to show
+
+01:07:55.000 --> 01:08:00.360
+that let me just go and disable compression in the server side okay and
+
+01:08:01.000 --> 01:08:06.200
+now that I have disabled the compression let's fire the same request
+
+01:08:09.000 --> 01:08:15.000
+again and as you can see the significant increase in the size it's the same file
+
+01:08:15.000 --> 01:08:22.000
+right it's the same file with 11,000 entries and because we are using compression the file size was 3.8 MB and
+
+01:08:22.000 --> 01:08:28.200
+now that we have disabled it the file size becomes 26 M that's a huge increase
+
+01:08:29.000 --> 01:08:35.000
+in size and imagine every client having to download that file it it it caes a
+
+01:08:35.000 --> 01:08:40.000
+lot of based of bandwidth and that is why we need compression so that if the
+
+01:08:40.000 --> 01:08:45.401
+response size is very large we can compress it to a format and on the
+
+01:08:46.000 --> 01:08:51.000
+client side the browser can decompress it and it will get the same response and
+
+01:08:51.000 --> 01:08:57.479
+this is another important topic which we won't really work with it's good to know
+
+01:08:58.000 --> 01:09:04.000
+that it exists behind the scenes in the early days of HTTP specifically HTTP 1.0
+
+01:09:04.000 --> 01:09:11.000
+each request response cycle required a separate connection to the server now this created inefficiencies since
+
+01:09:11.000 --> 01:09:16.000
+establishing and closing TCP connections is resource intensive and slow to
+
+01:09:16.000 --> 01:09:23.241
+address this persistent connections were introduced in HTTP 1.1 now with persistent connections a single TCP
+
+01:09:24.000 --> 01:09:30.000
+connection can be reused for for multiple requests and responses avoiding the overhead of opening and closing a
+
+01:09:30.000 --> 01:09:36.000
+collection for every interaction and for achieving that they introduced this
+
+01:09:36.000 --> 01:09:41.761
+header called keep alive keep alive is the mechanism that enables persistent
+
+01:09:42.000 --> 01:09:49.400
+connections it allows the client and server to reuse the same connection for multiple request responses until one of
+
+01:09:50.000 --> 01:09:57.000
+them decides to close it so what are some key points to remember here in sttp 1.1 connections are persistent by
+
+01:09:57.000 --> 01:10:04.000
+default we won't have to do anything explicitly about them meaning they remain open for further requests unless
+
+01:10:04.000 --> 01:10:09.000
+explicitly closed and multiple SB request and responses can be sent over a
+
+01:10:09.000 --> 01:10:15.799
+single connection this reduces latency and saves resources as fewer connection need to be established now the second
+
+01:10:16.000 --> 01:10:21.000
+thing is the keep alive header while persistent connections are default in
+
+01:10:21.000 --> 01:10:28.640
+HTTP 1.1 the connection keep alive header is it's still sometimes used to explicitly ask the server to keep the
+
+01:10:29.000 --> 01:10:35.920
+connection open this header can also include option like how long the connection should remain open with a
+
+01:10:36.000 --> 01:10:43.000
+timeout or how many requests can be sent before the connection is closed with the max value now the third thing is when
+
+01:10:43.000 --> 01:10:48.000
+connection is set to close and when that is specified the connection is closed
+
+01:10:48.000 --> 01:10:56.000
+after the response is sent this is the behavior in HTTP 1.0 by default and it can still explicitly enforced in HTTP
+
+01:10:56.000 --> 01:11:02.560
+1.1 that is some amount of information you just have to understand but you usually won't be working with them the
+
+01:11:03.000 --> 01:11:08.000
+default values work fine one last topic that I want to cover is handling large
+
+01:11:08.000 --> 01:11:14.720
+request and responses how server takes in large request like Files video files
+
+01:11:15.000 --> 01:11:23.000
+image files audio files any kind of file which are very large compared to our typical Json and how client can receive
+
+01:11:23.000 --> 01:11:28.359
+large responses in the same way so let's just jump into the demo and see how it
+
+01:11:29.000 --> 01:11:35.000
+usually works now here we have two examples in one we will see how clients
+
+01:11:35.000 --> 01:11:40.000
+can send large request to the server and in the second one we'll see how servers
+
+01:11:40.000 --> 01:11:45.440
+can send large responses to the client first one is multiart request multiart
+
+01:11:46.000 --> 01:11:51.000
+is usually used for sending large files or any kind of files to the server from
+
+01:11:51.000 --> 01:11:58.480
+the client and the difference between our typical Json request body is in multiart request the file the data of
+
+01:11:59.000 --> 01:12:04.000
+the file the binary data is transferred to the server in Parts in different
+
+01:12:04.000 --> 01:12:12.401
+parts that's why it is called multiart request so let's see how it looks like I have selected a picture and let's click
+
+01:12:13.000 --> 01:12:18.000
+on upload file now let's look at the response of
+
+01:12:18.000 --> 01:12:23.000
+this here is what the request looks like it is a post request and we are
+
+01:12:23.000 --> 01:12:30.000
+specifying a Content length and our content type is multiart form data and
+
+01:12:30.000 --> 01:12:36.640
+this is the important part the boundary and why we need this is since our binary
+
+01:12:37.000 --> 01:12:42.880
+data the binary data of the file is transferred in parts we want to specify
+
+01:12:43.000 --> 01:12:48.000
+what is going to be the delimit what will separate the parts right we need
+
+01:12:48.000 --> 01:12:53.000
+some kind of code that will separate the parts so we are saying this will be our
+
+01:12:53.000 --> 01:12:57.199
+delimiter and if we do a search
+
+01:12:59.000 --> 01:13:04.000
+here we have the delimeter at the start of the binary data and the next
+
+01:13:04.000 --> 01:13:11.520
+occurrence is at the end of it when the all the binary data ends in the request body
+
+01:13:12.000 --> 01:13:19.000
+right that is the use of the boundary parameter and that is how we transfer a large file to the server and the server
+
+01:13:19.000 --> 01:13:24.000
+can read the file responds with the some details of the file in order to say that
+
+01:13:24.000 --> 01:13:31.319
+the upload was successful the idea is whenever we want to transfer large files to the server we should use multiart
+
+01:13:32.000 --> 01:13:37.000
+requests okay now the second thing is receiving large responses from the
+
+01:13:37.000 --> 01:13:43.480
+server for this demo I have used a large text file in the server side and we want
+
+01:13:44.000 --> 01:13:49.720
+to stream the data to the client side in chunks that's what we want to do so
+
+01:13:50.000 --> 01:13:55.000
+let's start the so let's start the request and see how it looks like
+
+01:13:55.000 --> 01:14:02.159
+click on stream data so as you can see this is the first
+
+01:14:03.000 --> 01:14:07.361
+chunk okay so if you go
+
+01:14:09.000 --> 01:14:15.000
+here you can see that we are receiving chunks continuously from the server in different different requests so the
+
+01:14:15.000 --> 01:14:21.960
+request is pretty much a normal request it is a get request let's look at the response what the response looks like
+
+01:14:22.000 --> 01:14:28.480
+these are the three important things that we have to to consider one is content type it is saying that it is not
+
+01:14:29.000 --> 01:14:36.000
+a text content right it is a text event stream which says it will stream the data to the client through different
+
+01:14:36.000 --> 01:14:42.000
+events and the second one is the connection keep alive it says keep the connection alive until all the data is
+
+01:14:42.000 --> 01:14:48.440
+sent and if is here we are still receiving the chunks and we can keep scrolling and scrolling and until the
+
+01:14:49.000 --> 01:14:56.000
+file is completely transferred the server will keep sending the data in chunks and how does it work because of
+
+01:14:56.000 --> 01:15:02.520
+these headers the content type text event stream and the connection keep live right and the client keeps
+
+01:15:03.000 --> 01:15:10.000
+appending all the data that it is receiving from the server and constructing this whole text file and
+
+01:15:10.000 --> 01:15:16.000
+that is how we transfer a large file from a server to the client using chunk
+
+01:15:16.000 --> 01:15:22.799
+transfer or text event stream and the last thing before we end this lesson I just want to give a brief idea about
+
+01:15:23.000 --> 01:15:28.000
+what these terms mean SSL or TLS or https even though we don't explicitly
+
+01:15:28.000 --> 01:15:33.880
+work with them it's good to know what are these SSL was the original protocol
+
+01:15:34.000 --> 01:15:39.000
+for securing Communications between client like a web browser and server it
+
+01:15:39.000 --> 01:15:45.400
+encrypts data so that the sensitive information like passwords or credit card numbers cannot be intercepted by
+
+01:15:46.000 --> 01:15:54.000
+attackers right it was the original encryption mechanism between clients and server now currently SSL is outdated due
+
+01:15:54.000 --> 01:16:00.000
+to some some security vulnerabilities and has been replaced by TLS so this is
+
+01:16:00.000 --> 01:16:06.279
+the modern version of the encryption that client and servers use for data transmission TLS is a modern and more
+
+01:16:07.000 --> 01:16:12.000
+secure version of SSL it encrypts data in transit ensuring that any data sent
+
+01:16:12.000 --> 01:16:18.560
+between the client and server is protected from interception and tampering how it works is TLS uses
+
+01:16:19.000 --> 01:16:25.480
+certificates to authenticate the server and establish an encrypted connection preventing Eve dropping and data bries
+
+01:16:26.000 --> 01:16:34.000
+TLS is continuously updated with newer versions offering better security the current recommended version is TLS 1.
+
+01:16:34.000 --> 01:16:40.879
+and what is https then https is basically HTTP but more secutive
+
+01:16:41.000 --> 01:16:47.920
+features which is which are provided by SSL or TLS initially it was SSL and now
+
+01:16:48.000 --> 01:16:56.000
+it is TLS the underlying mechanism is TLS and https is the one which uses TLS
+
+01:16:56.000 --> 01:17:02.000
+how it works is when you visit a website using https TLS encrypts the communication
+
+01:17:02.000 --> 01:17:08.440
+between your browser and the server this protects sensitive data like login credentials from being intercepted by
+
+01:17:09.000 --> 01:17:16.000
+the attackers and that much information is more than enough on this topic that's all you need to know about TLS and sdps
+
+01:17:16.000 --> 01:17:21.800
+to work on application Level great we talked about a lot of stuff I hope
+
+01:17:22.000 --> 01:17:27.680
+you're able to digest that and I hope you rewatch some of the sections so that
+
+01:17:28.000 --> 01:17:33.000
+you are able to internalize all of them and overally this is all you need to
+
+01:17:33.000 --> 01:17:38.760
+know about HTTP at least of course there are more stuff to read if you want on
+
+01:17:39.000 --> 01:17:45.000
+HTTP or TLS or PCP protocol different different components of HTTP but in
+
+01:17:45.000 --> 01:17:50.761
+order to work on backend systems if you understand this much if you internalize
+
+01:17:51.000 --> 01:17:57.000
+this much and you can visualize the whole flow of all the the components that we talked about today then you're
+
+01:17:57.000 --> 01:18:02.881
+good to go you'll be able to understand all you need to understand and you'll be able to debug most of the stuff now that
+
+01:18:03.000 --> 01:18:09.000
+you understand how the system works behind the scenes and what are the components that come into play in
+
+01:18:09.000 --> 01:18:13.760
+different different flows that's all about http

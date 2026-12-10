@@ -1,0 +1,3334 @@
+WEBVTT
+
+00:00:00.251 --> 00:00:07.635
+So far in this playlist, I have taken a lot of decisions and prescribed a lot of ways
+
+00:00:08.335 --> 00:00:12.017
+of how a backend or an application should be built.
+
+00:00:12.917 --> 00:00:16.039
+And I have never really stopped to defend them.
+
+00:00:16.639 --> 00:00:23.303
+For example, why configuration goes in environment variables, why the server binds a
+
+00:00:23.363 --> 00:00:23.763
+port.
+
+00:00:24.423 --> 00:00:32.987
+why logs go to the standard output why processes have to be stateless and why when you
+
+00:00:33.067 --> 00:00:40.070
+kill a process nothing should be lost a lot of these decisions in a lot of videos so
+
+00:00:40.110 --> 00:00:46.188
+today now that we are approaching the end of the playlist I want to show where a lot
+
+00:00:46.248 --> 00:00:48.429
+of those decisions are coming from.
+
+00:00:49.290 --> 00:00:54.152
+And a one line answer to that is it's called a 12 factor app.
+
+00:00:54.712 --> 00:01:01.916
+It's basically 12 rules that was written in sometime 2011 by the people who are running
+
+00:01:02.316 --> 00:01:05.658
+one of the first cloud platforms, which is Heroku.
+
+00:01:06.258 --> 00:01:13.324
+To summarize it in two sentences, a 12-factor app is a contract between your application,
+
+00:01:13.364 --> 00:01:16.706
+your backend and the platform that runs your application.
+
+00:01:17.467 --> 00:01:23.992
+It states what must be true about your app so that any machine, any platform and any
+
+00:01:24.293 --> 00:01:29.837
+new teammate of yours can run it, they can scale it and they can update it without any
+
+00:01:29.937 --> 00:01:30.798
+kind of surprises.
+
+00:01:31.458 --> 00:01:39.324
+Every platform that you will ever deploy to today, They assume, they expect that you
+
+00:01:39.384 --> 00:01:41.866
+follow all these rules directly or indirectly.
+
+00:01:42.567 --> 00:01:44.488
+For example, it all started with Heroku.
+
+00:01:45.129 --> 00:01:47.930
+They started expecting, assuming it first.
+
+00:01:48.611 --> 00:01:48.831
+Why?
+
+00:01:48.831 --> 00:01:49.672
+Because they wrote it.
+
+00:01:49.932 --> 00:01:53.715
+They wrote the original 12-factor app document.
+
+00:01:54.495 --> 00:01:56.237
+Then Docker also assumes it.
+
+00:01:56.837 --> 00:01:58.739
+Kubernetes also assumes it.
+
+00:01:59.319 --> 00:02:06.506
+Render, Railway, Fly, Cloud Run, App Runner, Vercel, Netlify, does not matter what cloud
+
+00:02:06.546 --> 00:02:07.787
+platform that you're using today.
+
+00:02:08.487 --> 00:02:13.312
+They all, in some parts, they assume that you follow these rules.
+
+00:02:14.152 --> 00:02:19.557
+And some of these rules have become so common as a standard practice of our development
+
+00:02:19.597 --> 00:02:19.997
+that...
+
+00:02:20.618 --> 00:02:26.164
+People don't really refer to the original source like tell factor app when they are following
+
+00:02:26.184 --> 00:02:26.884
+these practices.
+
+00:02:27.145 --> 00:02:30.768
+They just know that these are the rules that you are supposed to follow.
+
+00:02:30.808 --> 00:02:33.130
+This is part of your development, which is a good thing.
+
+00:02:33.791 --> 00:02:39.176
+It's a good thing because it has become such a standard that you don't need to remember
+
+00:02:39.457 --> 00:02:40.718
+that it is a rule.
+
+00:02:40.838 --> 00:02:42.139
+It's just how things work.
+
+00:02:42.880 --> 00:02:47.842
+so for example when a platform says that we inject configuration through the environment
+
+00:02:48.262 --> 00:02:53.405
+or when they say write your logs to the standard output so that we can collect them all
+
+00:02:53.425 --> 00:02:58.928
+of these things that is coming from these thread rules or the source document if you
+
+00:02:59.048 --> 00:03:05.074
+follow these rules these 12 factors then every one of those platforms operating in every
+
+00:03:05.134 --> 00:03:10.701
+one of those platforms becomes very easy because instead of fighting with them for all
+
+00:03:10.721 --> 00:03:15.726
+these standards you are already sticking to the standards which they expect in the first
+
+00:03:15.766 --> 00:03:25.172
+place this video is partly a history lesson but it is also a map of the contract that
+
+00:03:25.392 --> 00:03:30.955
+you are already following but we are just giving it a name giving it a concrete presence
+
+00:03:31.656 --> 00:03:37.699
+so that you have a better mental model of thinking about the whole architecture so before
+
+00:03:37.719 --> 00:03:43.923
+we start we need to define the scope as usual this document this 12 factors app document
+
+00:03:44.703 --> 00:03:47.686
+This is about apps that run as a service.
+
+00:03:47.886 --> 00:03:55.053
+For example, web apps, APIs or anything deployed somewhere that can be reached over a
+
+00:03:55.153 --> 00:03:56.294
+network by the internet.
+
+00:03:57.255 --> 00:03:58.776
+And it can be in any language.
+
+00:03:59.457 --> 00:04:04.061
+It can use any database or any kind of queue.
+
+00:04:04.602 --> 00:04:05.282
+It does not matter.
+
+00:04:05.963 --> 00:04:08.944
+Things like desktop software or mobile apps.
+
+00:04:09.644 --> 00:04:15.526
+Those are out of scope for this video because this is primarily about backend which are
+
+00:04:15.566 --> 00:04:16.487
+primarily services.
+
+00:04:17.207 --> 00:04:19.388
+The list of the 12 factors.
+
+00:04:20.108 --> 00:04:25.890
+They are mostly about the interface between the application and the platform it is running
+
+00:04:25.970 --> 00:04:26.370
+on.
+
+00:04:26.850 --> 00:04:32.172
+They are not a list of everything that is good in your software.
+
+00:04:32.773 --> 00:04:40.216
+For example, principles like DRY, which means do not repeat yourself or KISS, which means
+
+00:04:40.376 --> 00:04:43.037
+keep it stupid and simple, something like that.
+
+00:04:43.857 --> 00:04:45.418
+They are not the factors.
+
+00:04:46.158 --> 00:04:53.521
+Similarly, we will not make this video about Kubernetes operations or microservice architecture.
+
+00:04:53.702 --> 00:04:54.162
+None of that.
+
+00:04:54.945 --> 00:05:00.088
+we will stay focused on the topic itself, which is understanding 12 factors themselves,
+
+00:05:00.769 --> 00:05:03.751
+without going too deep into any of the branches of that.
+
+00:05:04.617 --> 00:05:09.122
+Now coming back to who exactly wrote this document and why you should take them seriously.
+
+00:05:09.722 --> 00:05:17.571
+This document was written in 2011 when Heroku, one of the first and most famous cloud
+
+00:05:17.591 --> 00:05:20.293
+deployment platform as a service platforms.
+
+00:05:20.954 --> 00:05:23.377
+They were around three years old at that point.
+
+00:05:24.558 --> 00:05:26.059
+By the way, platform as a service.
+
+00:05:26.760 --> 00:05:33.664
+means that you give the platform your code and they take care of the rest, which means
+
+00:05:33.764 --> 00:05:40.347
+taking that code and building that code, preparing your environment, your configuration,
+
+00:05:40.907 --> 00:05:47.191
+your connections to your database, your networking needs, everything, until your application
+
+00:05:47.251 --> 00:05:48.231
+is live on the internet.
+
+00:05:48.291 --> 00:05:51.133
+It is reachable by anyone who types the domain name.
+
+00:05:51.813 --> 00:05:54.856
+That is what a platform as a service does for you.
+
+00:05:55.556 --> 00:06:00.980
+And since they were in that business, in the cloud platform business, they were in a
+
+00:06:01.120 --> 00:06:07.745
+very good situation or in a very good place to notice all these patterns and document
+
+00:06:07.765 --> 00:06:12.149
+them so that the rest of the industry can also benefit from the same patterns.
+
+00:06:12.809 --> 00:06:20.495
+The Heroku team, they probably have watched hundreds and thousands of apps and code bases
+
+00:06:20.555 --> 00:06:27.420
+getting deployed, scaled, breaking in production and getting corrupted across a lot of
+
+00:06:27.460 --> 00:06:29.102
+languages and a lot of frameworks.
+
+00:06:29.822 --> 00:06:38.111
+That is exactly the kind of visibility that they got, which enabled them to write such
+
+00:06:38.171 --> 00:06:43.897
+an impactful standard, such an impactful document that we are still talking about after
+
+00:06:44.257 --> 00:06:44.818
+all these years.
+
+00:06:45.679 --> 00:06:53.748
+So Adam Wiggins, one of the Heroku's co-founders, he wrote all those patterns as 12 factors
+
+00:06:54.169 --> 00:06:58.134
+and published them at 12factor.net in 2011.
+
+00:06:58.795 --> 00:07:05.503
+now to understand why this document needs to exist or needed to exist at that time you
+
+00:07:05.563 --> 00:07:12.209
+have to remember what deploying an application, deploying any kind of service was like
+
+00:07:12.369 --> 00:07:13.169
+at that time.
+
+00:07:13.790 --> 00:07:17.253
+Some of you were probably around that time.
+
+00:07:17.873 --> 00:07:23.017
+Most of us, including me, we were not developers at that time.
+
+00:07:23.358 --> 00:07:25.960
+So we can only read from people's experiences.
+
+00:07:26.800 --> 00:07:29.322
+So this is what it looked like.
+
+00:07:29.863 --> 00:07:35.612
+Anyone who wanted to deploy their app over the internet, This is what they had to go
+
+00:07:35.653 --> 00:07:36.053
+through.
+
+00:07:36.375 --> 00:07:38.222
+They had to rent a server.
+
+00:07:39.042 --> 00:07:42.923
+Or even worse, they had a physical machine in their offices.
+
+00:07:43.083 --> 00:07:50.905
+Because even though AWS existed back then, it was not as common as of a standard that
+
+00:07:51.025 --> 00:07:51.545
+it is today.
+
+00:07:52.085 --> 00:07:54.226
+Cloud was not as of a standard.
+
+00:07:54.706 --> 00:07:58.307
+People still operated from their local servers.
+
+00:07:59.067 --> 00:08:03.688
+Servers that were actually physically present in their premises.
+
+00:08:04.468 --> 00:08:10.951
+So they either rented a server through some vService, whatever was popular during that
+
+00:08:10.991 --> 00:08:14.892
+time, which did not have all these features that we have today.
+
+00:08:15.713 --> 00:08:19.134
+Or they had a physical machine somewhere in their premises.
+
+00:08:19.914 --> 00:08:25.636
+Then someone would install the operating system by hand, something like Ubuntu or whatever
+
+00:08:25.676 --> 00:08:29.178
+Linux operating system they wanted to host their server in.
+
+00:08:30.038 --> 00:08:36.022
+then they would have to install the language runtime by hand because whatever language
+
+00:08:36.062 --> 00:08:42.986
+they have written their service in whether it is java or go or python the operating system
+
+00:08:43.246 --> 00:08:48.809
+would have to have that runtime to run the service Then the database has to be installed
+
+00:08:49.570 --> 00:08:51.171
+and some other supporting libraries.
+
+00:08:51.911 --> 00:08:59.697
+Then the application itself would have to be copied into the machine, sometimes using
+
+00:08:59.837 --> 00:09:06.201
+FTP, which is called File Transfer Protocol, which is very famous for any kind of development
+
+00:09:06.241 --> 00:09:07.442
+work during that time.
+
+00:09:08.043 --> 00:09:13.867
+Then people would edit some kind of config file on the server itself manually.
+
+00:09:14.547 --> 00:09:19.528
+using a protocol like ssh every server that was built like this people would call these
+
+00:09:20.309 --> 00:09:28.531
+as snowflake why because all of them were unique they were hand built and they were impossible
+
+00:09:28.611 --> 00:09:35.713
+to reproduce because all of that was done manually step by step by some engineer so if
+
+00:09:35.933 --> 00:09:41.935
+some other engineer tries to reproduce the same steps even through a documented manual
+
+00:09:42.515 --> 00:09:46.337
+there is a very high chance that something will go wrong or something will go different
+
+00:09:46.557 --> 00:09:50.959
+in any of those steps if you are trying to execute all those operations by hand.
+
+00:09:51.739 --> 00:09:57.902
+And even after doing all this, if the machine dies for some reason, then you will have
+
+00:09:57.982 --> 00:10:03.745
+to again start from scratch, either from memory or if you have documented it, then the
+
+00:10:04.165 --> 00:10:04.565
+manual.
+
+00:10:05.126 --> 00:10:11.269
+Similarly, if someone hired a new developer into their team, then just getting started
+
+00:10:11.309 --> 00:10:16.592
+with the code base with the running app with an instance of the app running on their
+
+00:10:16.632 --> 00:10:22.735
+laptop it used to take days and even after that the instance that was running in their
+
+00:10:22.755 --> 00:10:28.558
+laptop that did not match what was running in production and that is where this famous
+
+00:10:28.958 --> 00:10:36.142
+phrase called it works on my machine got popular and people used to schedule their time
+
+00:10:36.442 --> 00:10:42.647
+for any kind of deployment work by freezing any other work that any of the team members
+
+00:10:42.667 --> 00:10:43.067
+were doing.
+
+00:10:43.889 --> 00:10:50.195
+And this document, the 12 factors document, it has a name for things like this, for an
+
+00:10:50.295 --> 00:10:53.098
+app that is built and operated like this.
+
+00:10:53.318 --> 00:10:55.320
+It is called software erosion.
+
+00:10:55.961 --> 00:11:02.604
+Erosion basically means that the app eventually and slowly it stops working even though
+
+00:11:02.904 --> 00:11:04.564
+no one else changed any code.
+
+00:11:05.184 --> 00:11:11.687
+Why for example imagine scenarios like the operating system gets patched with a new release
+
+00:11:12.407 --> 00:11:16.969
+after you update your Linux distribution whatever you are using.
+
+00:11:17.549 --> 00:11:23.612
+or maybe the same server is hosting two different apps and the other app updated a library
+
+00:11:24.232 --> 00:11:31.615
+which started affecting or breaking the second app or if the person who installed or
+
+00:11:31.695 --> 00:11:37.898
+maintained all these complex infrastructure they leave the company and they did not really
+
+00:11:38.419 --> 00:11:44.961
+document every single step or every single change that they did on the app and on the
+
+00:11:45.001 --> 00:11:47.883
+infrastructure which is very much possible.
+
+00:11:48.123 --> 00:11:52.305
+It is impossible to track down every single change that you're making, especially if
+
+00:11:52.325 --> 00:11:53.685
+you're making it manually.
+
+00:11:54.506 --> 00:12:01.809
+So all in all, these 12 factors are your defenses so that your software, your application,
+
+00:12:01.969 --> 00:12:04.370
+your infrastructure is not exposed to erosion.
+
+00:12:05.110 --> 00:12:08.712
+One note before we start with the 12 factors in the whole video is...
+
+00:12:09.492 --> 00:12:16.978
+for 13 years this document was frozen in the footer you can see that it says last updated
+
+00:12:16.998 --> 00:12:24.804
+2017 and that update itself was also very small and while the document was frozen a lot
+
+00:12:24.844 --> 00:12:30.068
+of changes happened in the developer ecosystem a lot of technologies were introduced
+
+00:12:30.308 --> 00:12:36.352
+and got popular things like containers kubernetes serverless and managed cloud infrastructure
+
+00:12:36.392 --> 00:12:44.302
+everywhere So in November 2024, Heroku, which today is owned by Salesforce, they open
+
+00:12:44.323 --> 00:12:45.184
+sourced this document.
+
+00:12:45.925 --> 00:12:52.373
+They moved this document into a public repo under a neutral organization and they wrote
+
+00:12:52.494 --> 00:12:53.555
+a governance document.
+
+00:12:54.556 --> 00:13:00.478
+and they invited maintainers from other companies including from aws and google cloud
+
+00:13:01.078 --> 00:13:07.660
+so that the whole community can revise it and improve it and bring it to today's standards
+
+00:13:08.260 --> 00:13:14.041
+this is wish from heroku on stage at cubecon november 2024 announcing the same thing
+
+00:13:14.201 --> 00:13:19.123
+the 12 factor app is now an open source project and the community is invited to revise
+
+00:13:19.163 --> 00:13:25.206
+it And that revision is happening right now in public on a branch called Next.
+
+00:13:25.866 --> 00:13:32.489
+It still keeps all the 12 names and all the 12 one-line motos, but it rewrites every
+
+00:13:32.569 --> 00:13:40.393
+factor into a numbered list of principles and separating the timeless principles from
+
+00:13:40.734 --> 00:13:46.897
+the 2011 era and the modern principles, which is more applicable to today's applications.
+
+00:13:47.657 --> 00:13:52.979
+As of today, the day I am recording this, the live site still shows the classic 2011
+
+00:13:53.019 --> 00:13:58.901
+text and the rewrite is still unmerged and still a working draft.
+
+00:13:59.702 --> 00:14:02.443
+So that's why for every factor.
+
+00:14:03.123 --> 00:14:08.464
+I will talk about the original 2011 text first because that's where it all started.
+
+00:14:09.105 --> 00:14:14.066
+And then we will also see what the community's rewrite is changing about it.
+
+00:14:14.686 --> 00:14:20.547
+What is more relevant in the modern times so that we get the history and also the modernized
+
+00:14:20.687 --> 00:14:22.428
+version of the same principles.
+
+00:14:23.264 --> 00:14:25.885
+So what is the plan for this whole video?
+
+00:14:26.605 --> 00:14:30.165
+We walk through all the factors, all the 12 factors one by one.
+
+00:14:30.725 --> 00:14:37.707
+And for each one, we'll see what it says in plain words, what exact problem that it was
+
+00:14:37.747 --> 00:14:43.688
+trying to fix, and where have we already seen this pattern in this playlist.
+
+00:14:44.648 --> 00:14:48.509
+And after that, what exactly the rewrite changes in that.
+
+00:14:49.049 --> 00:14:55.878
+We will also see what are the factors that aged well, that are still relevant and what
+
+00:14:55.999 --> 00:15:01.766
+aged badly, which means that it does not apply to a lot of things today.
+
+00:15:02.728 --> 00:15:03.589
+So with that.
+
+00:15:04.530 --> 00:15:11.733
+the factor one which is one code base tracked in revision control and many deploys there
+
+00:15:11.773 --> 00:15:17.916
+are two parts here first one code base tracked in revision control which is the one that
+
+00:15:17.956 --> 00:15:24.159
+is very obvious today Because we cannot imagine our development workflow without a tool
+
+00:15:24.199 --> 00:15:30.302
+like Git and GitHub, Bitbucket, GitLab, whatever that you're using as a service.
+
+00:15:30.582 --> 00:15:37.085
+But Git is the tool that pretty much all of us depend on every single day, every single
+
+00:15:37.125 --> 00:15:38.206
+hour of every single day.
+
+00:15:39.006 --> 00:15:41.467
+But it was important to write it down.
+
+00:15:41.507 --> 00:15:43.108
+It was important to document it.
+
+00:15:43.801 --> 00:15:50.164
+in 2011 so you have to think about the situation about the scenarios during those times
+
+00:15:50.945 --> 00:15:56.448
+because a lot of the production servers that were written during those times they still
+
+00:15:56.908 --> 00:16:04.632
+were just a folder on someone's computer or a zip file with a name like final v2 really
+
+00:16:04.712 --> 00:16:11.315
+final zip So it was important to make this a rule so that people would treat it as a
+
+00:16:11.375 --> 00:16:16.717
+standard and not keep their code in a folder and zip their teammates through email.
+
+00:16:17.317 --> 00:16:21.179
+The second one is the not so obvious idea, which is called many deploys.
+
+00:16:21.879 --> 00:16:27.421
+A deploy, that is the terminology here, basically means one running instance of your
+
+00:16:27.461 --> 00:16:28.562
+application, of your service.
+
+00:16:29.242 --> 00:16:30.303
+Production is a deploy.
+
+00:16:30.763 --> 00:16:31.804
+Staging is a deploy.
+
+00:16:32.345 --> 00:16:38.410
+And similarly, these days we also have some advanced workflows like a separate exclusive
+
+00:16:38.450 --> 00:16:40.111
+deploy per a PR.
+
+00:16:40.552 --> 00:16:44.836
+But primarily speaking, a lot of teams still follow production and staging.
+
+00:16:45.476 --> 00:16:48.237
+But the idea is same code base, different deploys.
+
+00:16:49.017 --> 00:16:51.639
+And what exactly makes them different?
+
+00:16:52.439 --> 00:16:53.279
+It's not the code.
+
+00:16:53.379 --> 00:16:54.140
+It's never the code.
+
+00:16:54.820 --> 00:17:01.062
+Even though there are scenarios where the production is running an older commit as compared
+
+00:17:01.082 --> 00:17:06.785
+to the staging, which is already running the latest version of the code, that can happen.
+
+00:17:07.765 --> 00:17:12.267
+But the point here is all the commits are in the same repository.
+
+00:17:12.847 --> 00:17:14.368
+They are not separate code bases.
+
+00:17:15.148 --> 00:17:20.452
+but something here has to differ between production and staging it cannot be code so
+
+00:17:20.592 --> 00:17:25.915
+what exactly is it that has to be different because in your production it talks to a
+
+00:17:26.096 --> 00:17:32.800
+real database while in local development we start local containers of docker postgres
+
+00:17:33.441 --> 00:17:39.523
+so that our backend can talk to that And the code that we are running in our local and
+
+00:17:39.763 --> 00:17:42.544
+the code that is running in production, they are still the same.
+
+00:17:43.324 --> 00:17:46.485
+So the thing that makes them different is config.
+
+00:17:47.065 --> 00:17:51.346
+That's the part that makes every deploy different.
+
+00:17:52.186 --> 00:17:55.967
+So code is one thing which is shared by every single deploy.
+
+00:17:56.487 --> 00:18:00.008
+But config is the one that is unique to each deploy.
+
+00:18:00.548 --> 00:18:04.669
+Let's say your applications repository is at commit number 100.
+
+00:18:06.249 --> 00:18:12.513
+and let's say your production instance that is currently live on internet that is running
+
+00:18:12.573 --> 00:18:18.257
+the commit 97 because we deployed let's say last friday which was three days ago similarly
+
+00:18:18.277 --> 00:18:24.921
+the staging instance which is only accessible to your internal team that is running the
+
+00:18:25.021 --> 00:18:30.364
+commit number 99 why because we are still testing the code that is going to get released
+
+00:18:30.404 --> 00:18:34.212
+tomorrow But your laptop runs the commit 100.
+
+00:18:34.932 --> 00:18:37.615
+Plus the two commits that you have not pushed yet.
+
+00:18:38.395 --> 00:18:41.578
+So four different deploys but one codebase.
+
+00:18:42.339 --> 00:18:44.461
+Now what happens on the deployment day?
+
+00:18:44.981 --> 00:18:46.163
+Staging moves to 100.
+
+00:18:46.403 --> 00:18:47.824
+Then production moves to 100.
+
+00:18:48.645 --> 00:18:54.430
+Nothing about the deploys themselves changed except which commit of the same repository
+
+00:18:54.931 --> 00:18:56.772
+each one is running at one point.
+
+00:18:57.633 --> 00:19:05.360
+So the takeaway here is if you cannot describe your environment as a commit, as the same
+
+00:19:05.420 --> 00:19:11.685
+code base at these commits, then the pattern is going wrong somewhere and you are going
+
+00:19:11.745 --> 00:19:13.587
+to face issues in the future.
+
+00:19:14.127 --> 00:19:17.130
+The factor also talks about two boundaries.
+
+00:19:17.770 --> 00:19:23.694
+which are if your system is multiple code bases that is not considered an application
+
+00:19:23.934 --> 00:19:29.878
+that is a distributed system made of different applications and each one of those applications
+
+00:19:30.639 --> 00:19:38.144
+should follow the 12 factors on their own similarly if two applications share the same
+
+00:19:38.224 --> 00:19:45.451
+code not in the sense from the same source by code sharing but by copy paste then that
+
+00:19:45.491 --> 00:19:51.858
+is also a violation because shared code should get refactored into some kind of library
+
+00:19:52.299 --> 00:19:58.426
+and it should be used through a dependency manager which is a point from factor 2 but
+
+00:19:58.626 --> 00:20:02.510
+worth a mention here So where does it stand in 2026?
+
+00:20:03.251 --> 00:20:10.356
+The one place where it gets argued a lot is monorepos, which is a very popular architecture
+
+00:20:10.396 --> 00:20:16.722
+these days because many companies, they keep a lot of apps in one repositories.
+
+00:20:17.462 --> 00:20:25.446
+and a lot of people interpret this factor as monorepos being an anti-pattern which i
+
+00:20:25.487 --> 00:20:30.649
+do not agree because if you look at the definition again which says a code base is a
+
+00:20:30.709 --> 00:20:38.045
+repo repository or any set of repositories which shares a root commit And the way to
+
+00:20:38.085 --> 00:20:41.026
+test it is one to one between the code base and the app.
+
+00:20:41.666 --> 00:20:48.527
+So as far as this factor is concerned about, if a monorepo builds five different apps,
+
+00:20:49.267 --> 00:20:54.969
+then it is the same as five different code bases which happen to live in the same repository.
+
+00:20:55.029 --> 00:20:57.969
+But each one of them have their own 12 factors.
+
+00:20:58.609 --> 00:21:05.871
+What it actually restricts, what it actually considers as a bad pattern is same app existing
+
+00:21:06.031 --> 00:21:06.751
+in two places.
+
+00:21:07.591 --> 00:21:08.631
+Not the other way around.
+
+00:21:09.312 --> 00:21:12.433
+Which means the copy-paste sharing of code.
+
+00:21:12.833 --> 00:21:14.093
+That is the anti-pattern here.
+
+00:21:14.693 --> 00:21:15.914
+Then comes factor 2.
+
+00:21:16.554 --> 00:21:19.495
+Explicitly declare and isolate dependencies.
+
+00:21:20.115 --> 00:21:21.116
+Two important words there.
+
+00:21:21.416 --> 00:21:22.736
+Declare and isolate.
+
+00:21:23.336 --> 00:21:30.419
+Declaration means that somewhere in your repository there is a file which lists completely
+
+00:21:30.659 --> 00:21:34.440
+and accurately every library that your app depends on.
+
+00:21:34.600 --> 00:21:36.201
+That your app needs to run.
+
+00:21:37.001 --> 00:21:44.452
+your environment and we already know these files not from a rule but by how we work so
+
+00:21:44.532 --> 00:21:52.003
+if you work in node.js then the file is package.json if you work with go the file is
+
+00:21:52.023 --> 00:21:59.407
+go.mod If you work with Python, then it can be something like requirements.txt or pyproject.depending
+
+00:21:59.547 --> 00:22:01.407
+on which tool you are using.
+
+00:22:02.067 --> 00:22:04.568
+If you are in Ruby, then it can be a gem file.
+
+00:22:05.188 --> 00:22:06.629
+What problem does it solve?
+
+00:22:07.349 --> 00:22:15.952
+If you don't have this file, which we also call as a manifest file, then let's say talking
+
+00:22:15.972 --> 00:22:20.373
+about your local environment, if you get a new laptop or a new teammate joins your team,
+
+00:22:21.293 --> 00:22:27.116
+and if they want to set up your whole application if they want to run it then they have
+
+00:22:27.156 --> 00:22:32.099
+to dig through the whole code base they have to read every single import statement and
+
+00:22:32.139 --> 00:22:38.743
+they have to guess which versions it should run and the versions themselves have clashings
+
+00:22:38.843 --> 00:22:46.687
+between them a lot of issues can easily become a two to three days of constant setup
+
+00:22:46.828 --> 00:22:52.631
+operation But if you have this file, if you have this manifest file, which lists all
+
+00:22:52.651 --> 00:22:58.535
+the dependencies with the right versions, the pinned versions, then setting up the whole
+
+00:22:58.615 --> 00:23:04.679
+machine to start your instance is just one command, which automatically pulls, downloads
+
+00:23:04.799 --> 00:23:08.021
+all the packages, installs it and gets your app running.
+
+00:23:08.640 --> 00:23:15.890
+in the 2011 version it mentions the popular manifest files of those times which is gem
+
+00:23:15.950 --> 00:23:22.259
+file because ruby on rails was very popular during that time so a gem file with bundle
+
+00:23:22.279 --> 00:23:27.942
+install And these days the idea has become even stronger because we not only have these
+
+00:23:27.982 --> 00:23:32.385
+manifest files, which are package.json, go.mod, etc.
+
+00:23:32.425 --> 00:23:38.108
+We also have log files to exactly pin the versions, not just have a range of versions.
+
+00:23:38.889 --> 00:23:43.572
+So we have package.log.json, go.sumfile and so on.
+
+00:23:44.232 --> 00:23:44.532
+Why?
+
+00:23:44.532 --> 00:23:44.932
+Because...
+
+00:23:45.593 --> 00:23:54.439
+The manifest file, something like package.json or go.mod, it does not say precisely which
+
+00:23:55.079 --> 00:23:56.540
+version of the package it wants.
+
+00:23:56.740 --> 00:24:00.443
+It says it roughly needs a list of these packages.
+
+00:24:01.383 --> 00:24:06.066
+But if you have a log file, then it pins the exact version of every library.
+
+00:24:07.207 --> 00:24:09.608
+And every libraries, libraries.
+
+00:24:10.289 --> 00:24:16.212
+Which means the libraries, your libraries also depend on to run themselves.
+
+00:24:16.912 --> 00:24:22.795
+So even if you run your application, which has a manifest file and a log file, after
+
+00:24:22.855 --> 00:24:26.677
+months or years, it is still going to pull and run the same versions.
+
+00:24:27.437 --> 00:24:30.479
+Now comes the second part of that phrase, which is isolation.
+
+00:24:31.139 --> 00:24:32.540
+Let's say we are talking about Python here.
+
+00:24:33.320 --> 00:24:36.482
+And we have a popular library called requests in Python.
+
+00:24:37.042 --> 00:24:39.283
+for making HTTP related operations.
+
+00:24:39.863 --> 00:24:45.825
+Your manifest says, your requirement.dxt says that it needs the requests library version
+
+00:24:45.845 --> 00:24:46.245
+2.
+
+00:24:46.685 --> 00:24:53.067
+But your app runs against the systems install python where some other tool has already
+
+00:24:53.167 --> 00:24:55.168
+installed requests version 1.
+
+00:24:56.148 --> 00:25:01.650
+And when you try to import it, the import statement finds the systems copy first.
+
+00:25:02.506 --> 00:25:08.329
+So even though you had the manifest, you still did not achieve your expected result.
+
+00:25:08.569 --> 00:25:12.771
+Your app still ran something else than what you expected.
+
+00:25:13.552 --> 00:25:19.395
+So basically, declaration and isolation themselves still break.
+
+00:25:19.995 --> 00:25:25.059
+If you just declare but do not isolate, you cannot expect it to work everywhere.
+
+00:25:25.179 --> 00:25:29.442
+Similarly, if you just isolate but there is no declaration, then you are going to spend
+
+00:25:29.482 --> 00:25:35.006
+your days and weeks trying to reproduce the same version, which you might or might not
+
+00:25:35.067 --> 00:25:35.467
+achieve.
+
+00:25:35.867 --> 00:25:41.191
+Declaration is something that is still very natural because it is part of our workflow.
+
+00:25:41.251 --> 00:25:43.353
+Without it, we cannot start working.
+
+00:25:43.993 --> 00:25:45.315
+or function in our day to day.
+
+00:25:45.675 --> 00:25:51.320
+But isolation is something that is very easy to forget which states that nothing should
+
+00:25:51.420 --> 00:25:58.346
+leak from the machine because declaring just your dependencies is pretty useless if your
+
+00:25:58.426 --> 00:26:04.272
+application ignores it and just uses whatever is installed and available in your system.
+
+00:26:04.988 --> 00:26:12.153
+For example, in the 2011 text, they mentioned for Ruby, it should be bundle exec and
+
+00:26:12.193 --> 00:26:16.197
+for Python, it should be virtualenv so that you achieve isolation.
+
+00:26:17.077 --> 00:26:20.480
+And they only see your declared dependencies.
+
+00:26:21.100 --> 00:26:25.464
+Similarly, they also talk about vendoring tools, which means let's say you have an app
+
+00:26:25.904 --> 00:26:29.366
+that resizes images, a backend app or service.
+
+00:26:30.187 --> 00:26:37.170
+And it uses shell commands to use whatever image magic binary version that your system
+
+00:26:37.210 --> 00:26:40.832
+has, which is a very popular binary to resize images.
+
+00:26:41.720 --> 00:26:49.546
+and on your laptop which is let's say a mac os and you used homebrew to install your
+
+00:26:49.606 --> 00:26:56.152
+packages so homebrew installed image magic version 7 where the main binary is called
+
+00:26:56.352 --> 00:27:02.136
+magic but on the ubuntu server apt installed image magic version 6.
+
+00:27:02.997 --> 00:27:08.619
+where the binary is called convert which has a different set of defaults so the same
+
+00:27:08.719 --> 00:27:15.421
+set of code the same snippet of code it uses shell command on both the machines but they
+
+00:27:15.501 --> 00:27:22.883
+both do different operations because they are two separate programs since version 6 and
+
+00:27:22.923 --> 00:27:28.505
+version 7 since they are major versions they will have a lot of breaking changes a lot
+
+00:27:28.545 --> 00:27:35.766
+of different behaviors Now comes the modern rewriting which is one of the biggest turn
+
+00:27:35.826 --> 00:27:39.267
+of behavior when it comes to the tech ecosystem which is containers.
+
+00:27:39.867 --> 00:27:47.529
+So containers completely change the power and scope of this factor because if you take
+
+00:27:47.569 --> 00:27:53.710
+a docker image then it not just freezes your libraries but it also freezes your operating
+
+00:27:53.730 --> 00:27:54.130
+system.
+
+00:27:55.055 --> 00:28:02.203
+and your system tools and the runtime itself so that is the peak of declaration and isolation
+
+00:28:02.383 --> 00:28:08.669
+that you can ever achieve this is why people say that docker practically solved this
+
+00:28:08.729 --> 00:28:15.496
+factor now comes factor 3 which says that store config in the environment One of the
+
+00:28:15.656 --> 00:28:19.739
+most quoted and most argued topic in the ecosystem.
+
+00:28:20.400 --> 00:28:23.742
+But first, what exactly counts as config?
+
+00:28:24.402 --> 00:28:30.867
+Config is basically everything that is likely, which we have already discussed when we
+
+00:28:30.887 --> 00:28:31.967
+were talking about deploys.
+
+00:28:32.808 --> 00:28:38.312
+So config is something which is likely to be different between different deploys.
+
+00:28:39.012 --> 00:28:44.756
+For example, if we talk about the database connection, the database URL, then when it
+
+00:28:44.836 --> 00:28:51.440
+is running in your laptop, it is connected to your local host, to a database which is
+
+00:28:51.460 --> 00:28:53.461
+running in a container inside Docker.
+
+00:28:54.041 --> 00:28:59.925
+But in production, it is connected to, let's say, Amazon RDS through some kind of internal
+
+00:28:59.965 --> 00:29:01.546
+connection, VPC and all that stuff.
+
+00:29:01.826 --> 00:29:06.069
+But the point is the URL itself is different in both these environments.
+
+00:29:06.649 --> 00:29:11.730
+Similarly, if you use an email provider, then in development you might use something
+
+00:29:11.790 --> 00:29:18.072
+like a sandbox API so that the emails go from some kind of test email.
+
+00:29:18.632 --> 00:29:24.293
+If we look at object storage, if you are using S3, then in local you might use a locally
+
+00:29:24.333 --> 00:29:29.474
+running Minio instance, while in production you would use an actual AWS S3 instance.
+
+00:29:30.135 --> 00:29:36.056
+For Redis, same, in local you would use a container, in production an actual Redis instance.
+
+00:29:36.816 --> 00:29:39.878
+So in all of this, the only thing that is changing is the config.
+
+00:29:40.519 --> 00:29:44.802
+Now comes the question, why keep these parts outside of your code?
+
+00:29:45.623 --> 00:29:50.806
+And how do you actually decide whether these parts should be part of your code base,
+
+00:29:50.946 --> 00:29:54.589
+should be part of your logic, or it should be in your config?
+
+00:29:55.169 --> 00:29:59.633
+And if you go through the document, the factors document, they give a very interesting
+
+00:29:59.673 --> 00:30:02.355
+test, very useful test, which says...
+
+00:30:02.955 --> 00:30:07.861
+Can you open source your code base, your production code base, your internal code base
+
+00:30:08.482 --> 00:30:14.328
+of your company right now at this moment without compromising a single credential?
+
+00:30:15.009 --> 00:30:16.951
+It's not asking, will you do it?
+
+00:30:17.152 --> 00:30:18.593
+It's asking, can you do it?
+
+00:30:19.014 --> 00:30:21.997
+Given a challenge, even for a minute, let's say.
+
+00:30:22.738 --> 00:30:27.880
+So you can take that question and you can apply it on your code base and see what is
+
+00:30:27.900 --> 00:30:28.340
+the answer.
+
+00:30:29.000 --> 00:30:35.863
+If the answer is no, then some kind of config is sitting inside your code, which it should
+
+00:30:35.923 --> 00:30:36.343
+not be.
+
+00:30:36.964 --> 00:30:41.866
+Okay, now that part is decided that config should live outside the code.
+
+00:30:42.746 --> 00:30:44.166
+But where exactly outside?
+
+00:30:45.027 --> 00:30:47.648
+And the factor says that environment variables.
+
+00:30:48.428 --> 00:30:54.851
+and it gives a few reasons first because environment variables are very easy to change
+
+00:30:55.111 --> 00:31:03.074
+between different deploys without you touching a file second they cannot be checked into
+
+00:31:03.434 --> 00:31:09.240
+the repository code itself by accident which is exactly how credentials get leaked every
+
+00:31:09.260 --> 00:31:09.801
+single day.
+
+00:31:10.562 --> 00:31:16.048
+And on top of that environment variables are a standard that is part of the operating
+
+00:31:16.068 --> 00:31:16.809
+system itself.
+
+00:31:17.530 --> 00:31:24.237
+They are not something which is affected by any programming language or any framework.
+
+00:31:25.058 --> 00:31:31.181
+so the same mechanism that you have for environment variables it will work for a go program
+
+00:31:31.501 --> 00:31:37.323
+a node.js program or a rust program a python program or even a very simple bash script
+
+00:31:38.104 --> 00:31:44.787
+as compared to the alternatives that were existing in those times for example java had
+
+00:31:45.507 --> 00:31:52.590
+these things called properties files ruby on rails had config slash database dot yml
+
+00:31:53.130 --> 00:32:00.213
+every framework they had their own format and pretty much all of them at some point or
+
+00:32:00.273 --> 00:32:05.735
+another they used to get committed into the source control and credentials used to get
+
+00:32:05.775 --> 00:32:13.677
+leaked If we look at our own code base, one of the code bases that we wrote for one of
+
+00:32:13.717 --> 00:32:17.278
+the videos in this channel, which is called Tasker, which is a task management app.
+
+00:32:17.958 --> 00:32:23.079
+If you look inside the config package, it declares the whole configuration, the whole
+
+00:32:23.139 --> 00:32:25.339
+configuration as one Go struct.
+
+00:32:26.040 --> 00:32:32.241
+The server block, the database block, authentication, Redis, the email integration, AWS,
+
+00:32:32.421 --> 00:32:35.582
+observability, cron, a block for each one of them.
+
+00:32:36.202 --> 00:32:43.411
+So in total there are like 38 config values and all of them are loaded from the environment
+
+00:32:43.431 --> 00:32:43.831
+variable.
+
+00:32:44.252 --> 00:32:46.254
+And we also have a prefix called Tasker.
+
+00:32:46.920 --> 00:32:51.241
+Tasker server port, Tasker database host and so on.
+
+00:32:51.261 --> 00:32:57.562
+And in the Git tree also, it will show that the configs themselves, they got changed
+
+00:32:58.123 --> 00:33:01.944
+a lot of times while the application was getting developed.
+
+00:33:02.564 --> 00:33:06.245
+When we were adding new integrations or new timeouts, new hosts.
+
+00:33:06.985 --> 00:33:11.966
+But the code that reads all these values, that barely changed.
+
+00:33:12.626 --> 00:33:19.329
+That is exactly what the factor expects, which is, config should keep changing across
+
+00:33:19.469 --> 00:33:25.935
+different deployments across time but the code should not things which have two different
+
+00:33:25.995 --> 00:33:32.620
+rates of change they should not live in one place in the 2011 version of the document
+
+00:33:32.820 --> 00:33:38.643
+it Warns that you should not group configs into named environments.
+
+00:33:39.323 --> 00:33:45.065
+For example, config slash environment slash staging dot rb, then production dot rb and
+
+00:33:45.105 --> 00:33:45.505
+so on.
+
+00:33:46.045 --> 00:33:49.246
+For development, test, staging, production, etc.
+
+00:33:50.166 --> 00:33:56.250
+why because it does not scale when you keep adding more and more environments for example
+
+00:33:56.270 --> 00:34:02.874
+let's say someone needs a new deployment that is almost like staging but they need to
+
+00:34:02.954 --> 00:34:08.097
+point at a different database let's say for a pr branch and because of that every time
+
+00:34:08.157 --> 00:34:13.880
+someone adds a new deployment a new environment you keep adding more and more code as
+
+00:34:13.920 --> 00:34:20.644
+compared to what the factor says that the config should be individual and granular and
+
+00:34:20.764 --> 00:34:25.947
+each one should be an independent environment variable and it should never correlate
+
+00:34:26.207 --> 00:34:31.990
+with the mode names and you should always compose a new deployment by setting the values
+
+00:34:32.110 --> 00:34:37.893
+not by choosing what mode it is running in and in the rewrite also in the modern version
+
+00:34:37.933 --> 00:34:43.656
+also it says that environment variables are granular controls and they should never be
+
+00:34:43.716 --> 00:34:49.139
+grouped together as environments now comes the controversial part here for environment
+
+00:34:49.159 --> 00:34:55.004
+variables which is environment variables are a very good use case or a very good medium
+
+00:34:55.504 --> 00:35:01.068
+when we are talking about something like a database host name but what about the password
+
+00:35:01.829 --> 00:35:08.814
+are environment variables still a very good candidate for a high security credential
+
+00:35:08.854 --> 00:35:17.379
+like a database password So in 2017, Diogo Monica, who used to run security stuff at
+
+00:35:17.459 --> 00:35:23.322
+Docker, wrote a very famous article in that it says that you should not use environment
+
+00:35:23.342 --> 00:35:24.542
+variables for password.
+
+00:35:25.203 --> 00:35:25.603
+Why?
+
+00:35:25.663 --> 00:35:28.645
+Because the environment leaks eventually.
+
+00:35:29.325 --> 00:35:35.908
+For example, if your app starts new child processes inside that, then each one of them
+
+00:35:36.249 --> 00:35:38.210
+will inherit the whole environment.
+
+00:35:39.030 --> 00:35:45.274
+So if you trigger some kind of shell command, then all your secrets will go there, will
+
+00:35:45.514 --> 00:35:46.254
+get leaked there.
+
+00:35:47.015 --> 00:35:54.759
+In tools like crash reporters or debug pages, they have this pattern where they print
+
+00:35:54.799 --> 00:35:55.600
+the whole environment.
+
+00:35:56.400 --> 00:36:02.584
+since it is a debugging environment on top of that if you are using linux the environment
+
+00:36:02.884 --> 00:36:08.888
+of a particular process is completely readable depending the person has the right access
+
+00:36:09.489 --> 00:36:16.313
+at proc slash pid and there are various tools that also log it so the right pattern here
+
+00:36:16.493 --> 00:36:22.056
+when it comes to secure credentials is there should be a separate secret manager service
+
+00:36:22.897 --> 00:36:28.900
+and your app reads all those sensitive credentials from the secret manager when it is
+
+00:36:28.920 --> 00:36:35.023
+starting up when it is booting and it keeps all of that in memory not in a separate place
+
+00:36:35.123 --> 00:36:42.468
+in the operating system so where do we stand here the core advice of the factor which
+
+00:36:42.568 --> 00:36:48.833
+is the config should strictly be separated from the code that itself is non-negotiable
+
+00:36:49.513 --> 00:36:55.438
+it was non-negotiable then and it is still non-negotiable and the prescribed mechanism
+
+00:36:55.458 --> 00:37:00.301
+which is environment variables that is the right default Especially for everything that
+
+00:37:00.361 --> 00:37:04.242
+is not a secret, that is not a high security credential.
+
+00:37:04.882 --> 00:37:09.044
+But if you are dealing with secrets, if you are dealing with credentials, that should
+
+00:37:09.124 --> 00:37:11.425
+not be the default all the time.
+
+00:37:12.045 --> 00:37:18.828
+Of course, if you are working solo or if you are working in a very small team, then any
+
+00:37:18.868 --> 00:37:26.351
+kind of environment variables that are injected by your platform's secret feature, that
+
+00:37:26.411 --> 00:37:26.991
+can be fine.
+
+00:37:27.611 --> 00:37:33.435
+I mean, that is obviously better than keeping the credentials committed in the repository.
+
+00:37:34.196 --> 00:37:39.940
+But as you grow the product, as you grow your company, as more people join your company,
+
+00:37:40.580 --> 00:37:45.104
+the no-brainer path is always a secret manager for all your credentials.
+
+00:37:45.904 --> 00:37:50.668
+Something like Vault or if you are using AWS, something like Parameter Store.
+
+00:37:51.188 --> 00:37:55.891
+During the starting phase of your application, you will fetch all those credentials.
+
+00:37:56.932 --> 00:38:02.600
+and you will store it in memory and periodically you will rotate those credentials and
+
+00:38:02.640 --> 00:38:07.907
+you will also audit them and all those best practices when it comes to security factor
+
+00:38:07.967 --> 00:38:14.015
+four treat backing services as attached resources What is a backing service?
+
+00:38:14.815 --> 00:38:21.918
+Backing service is anything that your application consumes over the network for doing
+
+00:38:22.058 --> 00:38:22.959
+any kind of operation.
+
+00:38:23.659 --> 00:38:30.422
+If we look at our day-to-day tech stack, then our database, something like a Postgres
+
+00:38:30.462 --> 00:38:32.363
+service, that is a backing service.
+
+00:38:33.203 --> 00:38:40.408
+similarly your redis instance or your queue your background service or your smtp service
+
+00:38:40.448 --> 00:38:47.152
+that sends your emails or your object storage service something like s3 which you use
+
+00:38:47.192 --> 00:38:54.097
+to store your files or any third-party api like a payment provider so if your app talks
+
+00:38:54.137 --> 00:38:59.862
+to it over the network through some protocol then it is called a backing service Now,
+
+00:39:00.002 --> 00:39:00.642
+what is the rule?
+
+00:39:01.163 --> 00:39:06.745
+Your code base should not make any distinction between a backing service that you run
+
+00:39:07.505 --> 00:39:11.927
+and a backing service that is run by someone else, some other company.
+
+00:39:12.527 --> 00:39:19.010
+To your app, all of them should be treated as an attached resource, which is reachable
+
+00:39:19.030 --> 00:39:20.151
+through a resource handle.
+
+00:39:20.711 --> 00:39:21.711
+What is a resource handle?
+
+00:39:22.052 --> 00:39:27.234
+A resource handle is basically the URL plus the credentials.
+
+00:39:28.172 --> 00:39:33.754
+And in the previous factor, we have already discussed that this thing should live in
+
+00:39:33.774 --> 00:39:35.515
+your config, not in your code.
+
+00:39:36.275 --> 00:39:42.177
+So simply speaking, what this rule is saying that it does not matter whether you are
+
+00:39:42.798 --> 00:39:48.580
+running your database inside a container, your Redis instance inside your local container
+
+00:39:49.340 --> 00:39:53.002
+or AWS, your Postgres inside a local container or AWS RDS.
+
+00:39:53.982 --> 00:39:58.766
+You should not give any special treatment in your code to handle that.
+
+00:39:59.486 --> 00:40:01.548
+The code should be the same.
+
+00:40:01.568 --> 00:40:07.072
+It does not matter what service that you're using and which environment that you're using.
+
+00:40:07.813 --> 00:40:12.236
+The only thing that should change is the resource handle itself.
+
+00:40:12.296 --> 00:40:17.700
+Resource handle means the URL to connect to that resource plus whatever credentials that
+
+00:40:17.920 --> 00:40:18.361
+come with it.
+
+00:40:19.301 --> 00:40:26.265
+And to test this pattern inside the codebase in the 2011 text of the 12 factors document,
+
+00:40:26.445 --> 00:40:31.588
+they give you this test where they say that, which I already mentioned, you should be
+
+00:40:31.668 --> 00:40:38.792
+able to switch your local Postgres URL by any of the managed service.
+
+00:40:38.812 --> 00:40:45.515
+Let's say something like Neon or PlanetScale or Superbase, anything or even Amazon RDS
+
+00:40:46.116 --> 00:40:47.777
+without changing a single line of code.
+
+00:40:48.437 --> 00:40:52.499
+The only thing that should change is the resource handle in your config, not your code.
+
+00:40:53.139 --> 00:40:57.622
+If that is true, then your application sticks to this factor.
+
+00:40:58.382 --> 00:41:02.704
+So what exactly does this resource handle that we keep talking about looks like?
+
+00:41:03.445 --> 00:41:09.728
+If we take a Postgres resource handle, this is what it looks like, which has five parts.
+
+00:41:10.408 --> 00:41:17.974
+First, the scheme which says Postgres to imply that it speaks the Postgres wire protocol.
+
+00:41:18.574 --> 00:41:21.277
+Then comes the credentials, user and password.
+
+00:41:21.897 --> 00:41:26.721
+Then the host, then the port, which the default port is 5432.
+
+00:41:27.441 --> 00:41:28.682
+Then comes the database name.
+
+00:41:29.503 --> 00:41:36.526
+so this one string it has everything our application needs to attach this resource or
+
+00:41:36.907 --> 00:41:43.710
+to talk to this resource to communicate with this resource in 2011 this factor was considered
+
+00:41:43.750 --> 00:41:50.733
+very eccentric when these heroku people said that the database is somebody else's computer
+
+00:41:50.933 --> 00:41:58.355
+and your app just communicates to it using a url which is true even during those times
+
+00:41:58.595 --> 00:42:06.258
+but that was not the standard the standard was still that for most people the server
+
+00:42:06.578 --> 00:42:12.619
+and the database both of them were running in the same machine so this idea that your
+
+00:42:12.639 --> 00:42:18.661
+database lives somewhere else than your server this was not something people could relate
+
+00:42:18.701 --> 00:42:25.682
+to fast forward to a decade and a half this is one of the most common patterns that we
+
+00:42:25.742 --> 00:42:31.944
+see in every single code base in fact your server and database running in the same server
+
+00:42:32.004 --> 00:42:38.046
+instance is considered a anti-pattern when it comes to scaling It does not matter what
+
+00:42:38.166 --> 00:42:45.569
+database that you use, whether RDS or Neon, PlanetScale or even other services like for
+
+00:42:45.749 --> 00:42:51.532
+Redis also we use managed red instance, for object storage we use S3, for emails instead
+
+00:42:51.572 --> 00:42:55.514
+of custom SMTP service used managed services like Resend.
+
+00:42:56.174 --> 00:42:58.375
+So this factor aged very well.
+
+00:42:58.936 --> 00:43:04.999
+In fact, this was kind of a prediction compared to how the world was running during those
+
+00:43:05.039 --> 00:43:05.439
+times.
+
+00:43:06.099 --> 00:43:13.207
+then factor five strictly separate build and run stages to understand this we have to
+
+00:43:13.288 --> 00:43:19.775
+talk a little bit about cicd pipelines what typically happens in a pipeline roughly speaking
+
+00:43:20.276 --> 00:43:26.941
+there is stage one which is called build in this stage the pipeline the runner the program
+
+00:43:26.961 --> 00:43:32.043
+that is trying to build your application trying to deploy your application it takes your
+
+00:43:32.203 --> 00:43:39.266
+code by doing some kind of git pull or some transfer operation at a particular commit
+
+00:43:40.007 --> 00:43:46.029
+since that is how deployments work these days it does not happen through ftp or file
+
+00:43:46.049 --> 00:43:50.912
+transfer through ssh or anything everything happens through source control which means
+
+00:43:51.632 --> 00:43:55.478
+Commits are the primary drivers of any deployment or build.
+
+00:43:56.259 --> 00:44:01.708
+So for a specific commit, we pull the code for that commit.
+
+00:44:02.249 --> 00:44:06.415
+We fetch all the dependencies from the manifest file, which we mentioned in factor 2.
+
+00:44:07.196 --> 00:44:11.579
+Then comes the compiling phase if it is a compiled language.
+
+00:44:12.299 --> 00:44:16.682
+Then we produce one executable bundle or executable binary.
+
+00:44:17.343 --> 00:44:20.765
+In the document, if you see this binary, this bundle is called a build.
+
+00:44:21.585 --> 00:44:26.669
+So if it is a compiled language like something like Go, then it is a single binary.
+
+00:44:27.189 --> 00:44:31.932
+But if it is a interpreted language, something like a Node.js app, then it is the whole
+
+00:44:32.072 --> 00:44:35.394
+app plus its node modules, which it needs to run.
+
+00:44:36.715 --> 00:44:42.317
+so in the container world in the docker world this is an image and the key property here
+
+00:44:42.397 --> 00:44:49.460
+is a build should only contain the code and its dependencies it should not contain the
+
+00:44:49.680 --> 00:44:55.923
+configuration the config that we talked about then comes stage two which is release which
+
+00:44:56.183 --> 00:45:01.325
+takes the build the binary the bundle which got produced in the previous stage in stage
+
+00:45:01.465 --> 00:45:08.208
+one then it combines that with the deployments config depending on which deployment it
+
+00:45:08.308 --> 00:45:15.132
+is whether it is staging or production or test or a particular pr preview whatever deployment
+
+00:45:15.172 --> 00:45:21.856
+it is for that deployments config and the result that we get from these two is what we
+
+00:45:21.896 --> 00:45:30.324
+call a release so an exact build plus the exact config that is ready to run so a build
+
+00:45:30.484 --> 00:45:35.089
+combined with our production config is our production release same build combined with
+
+00:45:35.149 --> 00:45:40.906
+a staging config is our staging release Then the last stage, which is the run phase.
+
+00:45:41.546 --> 00:45:42.147
+What does it do?
+
+00:45:42.787 --> 00:45:49.932
+It takes the previous result, which is the build, the binary, plus the config, and it
+
+00:45:50.012 --> 00:45:53.094
+starts, it launches a process from that release.
+
+00:45:53.754 --> 00:45:58.437
+That's a whole rough mapping of what a CICD pipeline does.
+
+00:45:59.198 --> 00:46:02.460
+But why exactly does this factor exist?
+
+00:46:02.700 --> 00:46:06.363
+Why are we being so strict about separating these stages?
+
+00:46:07.023 --> 00:46:08.504
+There are primarily two benefits.
+
+00:46:08.784 --> 00:46:17.268
+The first, since a release is just a build plus a different config, the builds themselves
+
+00:46:17.368 --> 00:46:23.330
+are immutable, which means if you want to do any kind of rollbacks, then that costs you
+
+00:46:23.370 --> 00:46:25.291
+nothing and it is instant.
+
+00:46:25.891 --> 00:46:32.174
+The document also says that the releases, they should be an append only ledger, which
+
+00:46:32.234 --> 00:46:33.855
+means they should not be modified.
+
+00:46:33.915 --> 00:46:35.276
+They should not be updated.
+
+00:46:36.116 --> 00:46:42.498
+They should only get appended every time and every release should have an ID, a timestamp
+
+00:46:42.998 --> 00:46:48.919
+or some kind of incrementing number and a release should not be changed once it is created.
+
+00:46:49.559 --> 00:46:55.901
+If you want to imagine a scenario, let's say in the afternoon for your code base, you
+
+00:46:56.141 --> 00:47:03.503
+build at commit 97 with the current config and you push a release, which is release number
+
+00:47:03.523 --> 00:47:04.283
+100.
+
+00:47:05.383 --> 00:47:10.385
+Then after two hours, someone rotates the database password for some reason.
+
+00:47:11.025 --> 00:47:12.046
+So the config changed.
+
+00:47:12.786 --> 00:47:19.529
+Then that becomes a new release, which is 101, which has the same build for the code
+
+00:47:19.589 --> 00:47:21.390
+itself, but the config is new.
+
+00:47:22.090 --> 00:47:27.155
+similarly after two hours again you deploy some new code you make some new changes or
+
+00:47:27.215 --> 00:47:34.501
+you merge some new prs then you push release number 102 which changes your build itself
+
+00:47:35.242 --> 00:47:42.128
+not the config but once you push that release which is 102 You see in your dashboard
+
+00:47:42.208 --> 00:47:49.371
+that there are a lot of 405 errors in your dashboard and some of your users are complaining
+
+00:47:49.391 --> 00:47:50.631
+in your Slack channel.
+
+00:47:51.232 --> 00:47:56.394
+So instead of trying to debug in your production what exactly is going wrong while your
+
+00:47:56.434 --> 00:48:01.636
+customers are screaming in your Slack channel, what you do, you rerun the release for
+
+00:48:01.656 --> 00:48:02.056
+101.
+
+00:48:03.417 --> 00:48:08.939
+the release which was working fine before you pushed your new code and since we said
+
+00:48:08.979 --> 00:48:14.660
+that builds themselves are immutable that release only takes a few seconds to go live
+
+00:48:15.500 --> 00:48:21.862
+once your production is back to stable you take the bad build the bad release And you
+
+00:48:21.882 --> 00:48:24.222
+try to debug by taking your own time.
+
+00:48:24.423 --> 00:48:26.503
+Does not matter how long it takes.
+
+00:48:27.343 --> 00:48:33.664
+And the only thing that made this possible, this whole workflow of fixing a production
+
+00:48:33.704 --> 00:48:39.285
+instant in just a few seconds is because of the property of an ideal build, which is
+
+00:48:39.485 --> 00:48:40.405
+being immutable.
+
+00:48:40.985 --> 00:48:47.927
+The release 101 still means the same thing it meant when it was released two hours before.
+
+00:48:48.367 --> 00:48:53.187
+The meaning of that release, the effect, the consequences of that release never changes
+
+00:48:53.308 --> 00:48:58.949
+because it is immutable the same build and the same config every platform that we know
+
+00:48:59.009 --> 00:49:04.910
+these days which uses the same patterns whether it is heroku releases docker image tags
+
+00:49:05.190 --> 00:49:13.152
+or a kubernetes rollout all of them now the second benefit if code only enters the pipeline
+
+00:49:13.212 --> 00:49:19.115
+at the build stage It means that no one, even if they try, can edit the code on production
+
+00:49:19.135 --> 00:49:24.499
+server because there is no path from the running machine back into the build.
+
+00:49:25.300 --> 00:49:30.804
+As compared to the snowflake server world that we're talking about in the start of this
+
+00:49:30.824 --> 00:49:37.109
+video, logging into the server using SSH and doing a hot patch and reloading your server,
+
+00:49:37.189 --> 00:49:39.191
+that practice was very common.
+
+00:49:39.911 --> 00:49:46.460
+And that is exactly what used to cause the production environment and the code repository
+
+00:49:46.520 --> 00:49:49.985
+itself having two different states eventually.
+
+00:49:50.666 --> 00:49:54.931
+So strict separation of the bills makes that situation impossible to happen.
+
+00:49:55.652 --> 00:50:03.019
+In the modern rewrite, it only adds one change to this factor, to the original 2011 factor,
+
+00:50:03.099 --> 00:50:07.262
+which is immutable, which was implied in the 2011 version.
+
+00:50:08.023 --> 00:50:10.065
+But now it is part of the principle.
+
+00:50:10.105 --> 00:50:10.785
+It is mandatory.
+
+00:50:11.406 --> 00:50:15.670
+So each release should be a unique and immutable snapshot.
+
+00:50:16.250 --> 00:50:24.916
+factor six execute the app as one or more stateless processes which means your app should
+
+00:50:25.016 --> 00:50:31.219
+run as different different processes who do not remember anything between two different
+
+00:50:31.239 --> 00:50:37.404
+requests which is the statelessness property which we have been discussing in pretty
+
+00:50:37.444 --> 00:50:44.290
+much every other video since the start of this playlist the statelessness property of
+
+00:50:44.490 --> 00:50:52.356
+our backend of our service is something that helps us scale in the document it says share
+
+00:50:52.456 --> 00:50:58.080
+nothing between these two processes which means do not share memory or disk also Whatever
+
+00:50:58.400 --> 00:51:05.602
+that needs to get persisted, it should go in a stateful backing service, which from the
+
+00:51:05.722 --> 00:51:09.663
+factor four, we have already discussed that it should be an attached resource.
+
+00:51:10.463 --> 00:51:17.165
+And you should always treat your service with the expectation that any request at any
+
+00:51:17.245 --> 00:51:24.666
+point can be served by any of the processes and any of the processes can disappear at
+
+00:51:24.786 --> 00:51:25.226
+any moment.
+
+00:51:25.246 --> 00:51:27.367
+They can be destroyed at any moment.
+
+00:51:28.207 --> 00:51:30.969
+So is the process allowed to hold anything?
+
+00:51:31.510 --> 00:51:32.910
+Are there any exceptions?
+
+00:51:33.391 --> 00:51:40.695
+So the document says memory and local disk are fine as a cache for one transaction.
+
+00:51:41.376 --> 00:51:47.019
+Similarly, if you want to download a file, process it and you want to write the result
+
+00:51:47.039 --> 00:51:47.860
+to the database.
+
+00:51:48.750 --> 00:51:55.533
+then the temporary file that you used to store it while you are processing the file,
+
+00:51:56.133 --> 00:51:56.734
+that is fine.
+
+00:51:57.374 --> 00:51:57.614
+Why?
+
+00:51:57.614 --> 00:52:02.456
+Because after that transaction, nothing else expects that to be there.
+
+00:52:03.236 --> 00:52:04.317
+It is just one time.
+
+00:52:04.857 --> 00:52:08.799
+And since it is in a temporary directory, that is anyway going to disappear.
+
+00:52:09.439 --> 00:52:15.582
+At any moment, in any situation, if you expect that a future request or a future process
+
+00:52:16.362 --> 00:52:22.644
+is going to depend on the presence of the file then that is where it becomes problematic
+
+00:52:23.304 --> 00:52:28.925
+otherwise it's fine the document also mentions a very famous issue which is called sticky
+
+00:52:28.965 --> 00:52:34.766
+sessions sticky session basically means that the load balancer that is in front of your
+
+00:52:34.806 --> 00:52:42.648
+api service it remembers which instance a user should land on every time based on their
+
+00:52:42.688 --> 00:52:48.632
+past activity and it makes sure that the user is repeatedly routed to the same instance
+
+00:52:49.293 --> 00:52:54.160
+every time so that whatever in process state that you are depending on it keeps working
+
+00:52:54.320 --> 00:53:00.448
+it does not break so what kind of scenarios let's say your application stores the logged
+
+00:53:00.468 --> 00:53:08.485
+in user session in process memory so it works perfectly in one instance then if you have
+
+00:53:08.525 --> 00:53:13.967
+watched the scaling video after that let's say you scale your instance to three different
+
+00:53:14.007 --> 00:53:20.329
+instances to handle your load and you place all of them behind a load balancer and a
+
+00:53:20.709 --> 00:53:26.392
+user logs in to instance number one in the next request they get routed to instance number
+
+00:53:26.432 --> 00:53:31.595
+two and since instance number two has never heard of this user since you are storing
+
+00:53:31.635 --> 00:53:36.358
+the session in process memory it throws some kind of error and the user is instantly
+
+00:53:36.418 --> 00:53:44.223
+logged out randomly so the the loophole the workaround people came up with to get around
+
+00:53:44.823 --> 00:53:49.986
+of this issue is making the load balancer remember which user goes to which instance
+
+00:53:50.387 --> 00:53:56.515
+based on their past requests and they make sure they get routed to that every time that
+
+00:53:56.555 --> 00:54:02.998
+is what we call a sticky session and this document it as you can expect is pretty against
+
+00:54:03.058 --> 00:54:07.721
+it it states that sticky session is a violation and they should never be used no matter
+
+00:54:07.761 --> 00:54:13.744
+what the situation is why because the property of being sticky the property of sticking
+
+00:54:13.844 --> 00:54:18.467
+to one instance at the load balance level it completely defeats the whole purpose of
+
+00:54:18.607 --> 00:54:23.651
+having three instances in the first place why if you kill one instance or one of the
+
+00:54:23.691 --> 00:54:28.595
+instances get killed because of some traffic load or because of some corruption then
+
+00:54:28.856 --> 00:54:35.622
+all the users instantly get logged out or in the next response and if to handle your
+
+00:54:35.662 --> 00:54:41.928
+traffic load you add another instance then that does not get any existing users people
+
+00:54:41.988 --> 00:54:47.392
+have to start over again they have to start from login flow again So what is the fix
+
+00:54:47.432 --> 00:54:47.832
+for this?
+
+00:54:48.393 --> 00:54:55.415
+Session data is a type of state and we already know every state goes into a backing service.
+
+00:54:56.135 --> 00:55:00.996
+Which means you should put your session behind something like Redis or Postgres or your
+
+00:55:01.016 --> 00:55:01.437
+database.
+
+00:55:01.757 --> 00:55:05.978
+Whatever makes you comfortable and based on your latency requirements.
+
+00:55:06.698 --> 00:55:13.580
+Now if you remember the real-time video where we talked about the process having state
+
+00:55:14.301 --> 00:55:15.721
+when we discussed WebSockets.
+
+00:55:16.211 --> 00:55:22.355
+Now, a web socket is a state which stays in the process memories, which exactly breaks
+
+00:55:22.395 --> 00:55:26.438
+this property of the statelessness and this factor that we are currently discussing.
+
+00:55:27.118 --> 00:55:32.041
+And in that video, we discussed that the instance that is holding the socket in that
+
+00:55:32.162 --> 00:55:37.165
+process memory, that is the only instance in the world that the user who is connected
+
+00:55:37.225 --> 00:55:38.406
+through web socket can talk to.
+
+00:55:39.246 --> 00:55:44.848
+and to get around that problem what we did we made use of a publish and subscribe system
+
+00:55:44.988 --> 00:55:50.649
+so that after every event we publish it and any other instance that the user is connected
+
+00:55:50.689 --> 00:55:56.751
+to they can subscribe to it and register to the changes so where does that land us if
+
+00:55:56.811 --> 00:56:01.472
+we are talking about real-time systems if we are talking about web sockets then the statelessness
+
+00:56:01.612 --> 00:56:08.615
+property is kind of a violation there so in those situations in my opinion the factor
+
+00:56:08.635 --> 00:56:14.402
+this factor that we are discussing about of being stateless this is a default you apply
+
+00:56:14.442 --> 00:56:19.749
+it everywhere but you are allowed to break it when the feature that we are talking about
+
+00:56:19.829 --> 00:56:26.036
+in this case real time or web sockets that feature itself is the state then i guess we
+
+00:56:26.076 --> 00:56:29.178
+are allowed to break it So what is the thumb rule here?
+
+00:56:29.939 --> 00:56:35.560
+If you cannot kill any process or any instance at any moment without a user losing their
+
+00:56:35.600 --> 00:56:38.721
+data, then you have a state where it does not belong.
+
+00:56:39.061 --> 00:56:40.941
+That is the thumb rule for this factor.
+
+00:56:41.481 --> 00:56:43.422
+Okay, so far, where do we stand?
+
+00:56:44.162 --> 00:56:49.103
+The 12-factor app is a contract between your application and the platform that runs it.
+
+00:56:49.923 --> 00:56:54.107
+and what are the things we have learned so far what are the capabilities that we've achieved
+
+00:56:54.147 --> 00:57:02.114
+so far your code stays in one repository all its dependencies all its needs need to be
+
+00:57:02.154 --> 00:57:07.899
+declared beforehand and they need to be isolated All the differences should live in the
+
+00:57:07.959 --> 00:57:08.439
+environment.
+
+00:57:09.240 --> 00:57:14.444
+All its neighbors, all its backing services, they should be attached through handles.
+
+00:57:15.125 --> 00:57:20.710
+The way to take it to production is through build, then release, then run.
+
+00:57:21.610 --> 00:57:27.715
+And the ideal way to run it is as a disposable and forgetful process.
+
+00:57:28.476 --> 00:57:34.361
+six factors and you can already see the kind of capabilities the kind of freedom our
+
+00:57:34.902 --> 00:57:42.468
+service has already acquired now let's get to the last six factor seven export services
+
+00:57:42.568 --> 00:57:50.691
+via port binding now this will sound way too obvious for you but again we have to look
+
+00:57:50.731 --> 00:57:57.813
+at the historical angle in 2011 a lot of people were working on php it was like the react
+
+00:57:58.033 --> 00:58:06.582
+during those times so the php app itself did not run what actually ran was apache And
+
+00:58:06.822 --> 00:58:10.906
+the PHP app was a module which was loaded inside Apache.
+
+00:58:11.406 --> 00:58:15.489
+Similarly, a Java app did not run itself.
+
+00:58:16.170 --> 00:58:18.512
+A server called Tomcat used to run.
+
+00:58:19.213 --> 00:58:26.615
+and the java app was a file which is put inside the tomcats folder so the pattern was
+
+00:58:26.855 --> 00:58:32.177
+the web server apache tomcat these were the famous web servers they were the programs
+
+00:58:32.557 --> 00:58:39.759
+and our applications they were just a guest inside the running program which meant that
+
+00:58:39.799 --> 00:58:45.901
+the web servers version and its configuration was part of our applications runtime environment
+
+00:58:46.605 --> 00:58:48.366
+which is part of the physical server.
+
+00:58:49.047 --> 00:58:51.949
+So we are back to the erosion area again.
+
+00:58:52.569 --> 00:58:58.234
+That is exactly what this factor is trying to prevent, which says your app should be
+
+00:58:58.294 --> 00:59:03.637
+completely self-contained, which means it should bring its own HTTP server as a library.
+
+00:59:04.478 --> 00:59:06.019
+And how should it bring it?
+
+00:59:06.419 --> 00:59:10.322
+From the factor 2's dependency manifest that we discussed.
+
+00:59:11.102 --> 00:59:18.407
+And it should export itself as a service by binding to your port and listening for connections
+
+00:59:18.467 --> 00:59:18.888
+from there.
+
+00:59:19.608 --> 00:59:27.915
+But if you notice how services work these days in 2026, that is the most obvious pattern.
+
+00:59:28.475 --> 00:59:32.778
+Every backend app, every service that we run, it binds itself to a port.
+
+00:59:33.439 --> 00:59:36.321
+For example, in Go, one of the common ports are 8080.
+
+00:59:37.442 --> 00:59:43.186
+For Node.js also we use something like 4000 or whatever port that is free.
+
+00:59:43.686 --> 00:59:47.369
+Similarly databases also bind themselves to a default port as a service.
+
+00:59:48.109 --> 00:59:54.453
+So during development you just directly access your service through localhost colon 8080.
+
+00:59:55.354 --> 00:59:58.676
+And in production there is usually a routing layer.
+
+00:59:59.157 --> 01:00:05.061
+You have your reverse proxy which forwards the public hostname to whatever port your
+
+01:00:05.181 --> 01:00:07.102
+process is binding itself to.
+
+01:00:07.682 --> 01:00:13.764
+And one of the convenient consequences that we achieve with this pattern is if you export
+
+01:00:14.444 --> 01:00:21.686
+your service just by binding it to a port, then any app can become a backing service
+
+01:00:22.107 --> 01:00:22.947
+for any other app.
+
+01:00:23.447 --> 01:00:26.388
+That is exactly how we run and scale our services these days.
+
+01:00:26.968 --> 01:00:33.510
+Our database binds itself to some port, our cache binds itself to some port, our emailing
+
+01:00:33.550 --> 01:00:37.151
+service binds itself to some port, everything in localhost.
+
+01:00:37.952 --> 01:00:42.653
+And the moment we go to production, we just replace those URLs, those handles with production
+
+01:00:42.733 --> 01:00:48.395
+URLs, which binds those services to someone else's port in someone else's computer in
+
+01:00:48.415 --> 01:00:48.815
+the cloud.
+
+01:00:49.515 --> 01:00:52.038
+But the same logic, the same pattern throughout.
+
+01:00:52.938 --> 01:00:54.199
+So what aged here?
+
+01:00:54.900 --> 01:00:56.521
+One of those things is serverless.
+
+01:00:57.122 --> 01:01:02.607
+Because a lambda function, if you are aware of lambda functions in AWS, they do not bind
+
+01:01:02.647 --> 01:01:03.667
+themselves to a port.
+
+01:01:04.368 --> 01:01:10.429
+the platform the running platform calls a function that you export through code in 2011
+
+01:01:11.170 --> 01:01:18.611
+the services binding themselves to a port and running 24 7 that was predicted as a pattern
+
+01:01:18.971 --> 01:01:24.093
+that will persist throughout but of course that did not happen that is one of the patterns
+
+01:01:24.213 --> 01:01:30.194
+one of the most used patterns but these days we also have other patterns we have a completely
+
+01:01:30.254 --> 01:01:35.019
+different category of running service which is called serverless architecture where there
+
+01:01:35.080 --> 01:01:38.279
+is no concept of a long-running port-bound server.
+
+01:01:39.007 --> 01:01:46.308
+So that is why in the rewrite of this factor, if you see, they have kept the port binding
+
+01:01:46.328 --> 01:01:52.390
+thing as a headline, but they have also tried to include serverless architecture by mentioning
+
+01:01:52.450 --> 01:01:57.771
+that the app should be self-contained and it should export its service through a declared
+
+01:01:57.831 --> 01:02:03.312
+interface so that the same principle applies to both a long running port bound server
+
+01:02:03.432 --> 01:02:08.373
+and also serverless infrastructure, which is just an exported function run by the platform.
+
+01:02:09.153 --> 01:02:12.895
+Now factor eight, scale out via the process model.
+
+01:02:13.496 --> 01:02:20.260
+Going back to the 2011 times, how did apps exactly scale?
+
+01:02:20.520 --> 01:02:26.023
+Which means what changes people needed to make on the apps so that they could take more
+
+01:02:26.263 --> 01:02:30.926
+traffic load, more user load at any point if some kind of traffic spike happened.
+
+01:02:31.578 --> 01:02:36.585
+And every runtime, every language had its own scaling mechanism.
+
+01:02:36.726 --> 01:02:43.395
+For example, if you looked at Java, the way it scaled was it was a huge process in itself.
+
+01:02:43.976 --> 01:02:45.879
+The JVM, the Java runtime itself.
+
+01:02:46.660 --> 01:02:52.585
+and during the startup it used to take a huge block of memory huge block of ram and then
+
+01:02:52.685 --> 01:02:59.390
+it used to multiplex inside itself inside its own runtime with threads that's how it
+
+01:02:59.490 --> 01:03:05.824
+used to scale php was the opposite of that the Apache server on top of which PHP used
+
+01:03:05.864 --> 01:03:11.286
+to run, it used to spin small, small child process on demand.
+
+01:03:11.947 --> 01:03:13.047
+That's how it used to scale.
+
+01:03:13.747 --> 01:03:20.810
+So the factor says that you should keep the process as a first class citizen and you
+
+01:03:20.850 --> 01:03:26.472
+design your services, you design your backends in a way that they can be scaled as different,
+
+01:03:26.492 --> 01:03:27.313
+different processes.
+
+01:03:28.093 --> 01:03:31.536
+from the scratch instead of doing it on demand.
+
+01:03:32.236 --> 01:03:38.701
+And the whole architecture was inspired from our UNIX, the Linux operating system course,
+
+01:03:39.382 --> 01:03:41.603
+service model or service daemons.
+
+01:03:42.444 --> 01:03:48.208
+And it prescribes different kinds of process types because different kinds of work should
+
+01:03:48.248 --> 01:03:49.709
+get different types of process.
+
+01:03:49.810 --> 01:03:55.654
+For example, if you are dealing with HTTP requests, then that should be categorized as
+
+01:03:55.734 --> 01:03:56.495
+a web process.
+
+01:03:57.155 --> 01:04:02.737
+Similarly, if we are talking about heavy background jobs, for example, video encoding,
+
+01:04:03.277 --> 01:04:09.799
+image resizing and all these things, then those kinds of jobs should go to worker process.
+
+01:04:10.519 --> 01:04:17.121
+Similarly, if you have a scheduler, let's say a email should be sent to every one of
+
+01:04:17.161 --> 01:04:21.522
+your users at 12 in the night, which is scheduler logic.
+
+01:04:21.882 --> 01:04:24.883
+So that should get its own process type.
+
+01:04:25.569 --> 01:04:30.872
+Then once you have different, different process for different, different kinds of jobs,
+
+01:04:31.532 --> 01:04:34.053
+they should scale independently of each other.
+
+01:04:34.773 --> 01:04:35.173
+How?
+
+01:04:35.234 --> 01:04:36.614
+By running their own copies.
+
+01:04:37.214 --> 01:04:42.437
+Let's say each of your process, they take 500 MB of RAM, roughly speaking.
+
+01:04:43.162 --> 01:04:49.951
+and let's say your product it is a food delivery product then when it is lunch time obviously
+
+01:04:50.031 --> 01:04:55.378
+people will order more as compared to let's say sometime around 10 o'clock or 11 o'clock
+
+01:04:56.147 --> 01:05:02.989
+So during lunchtime, your traffic, your user load needs 10 web processes to deal with
+
+01:05:03.069 --> 01:05:03.869
+all the requests.
+
+01:05:04.189 --> 01:05:11.710
+But your queue only needs two processes because the worker jobs, that is not as heavy
+
+01:05:11.971 --> 01:05:15.151
+during lunchtime as compared to the number of requests that you are getting.
+
+01:05:15.991 --> 01:05:21.373
+But if those two different kinds of jobs were part of one process, they were part of
+
+01:05:21.533 --> 01:05:22.673
+one big process.
+
+01:05:23.513 --> 01:05:28.115
+then if you wanted to scale your web process during lunch time to deal with all these
+
+01:05:28.135 --> 01:05:34.278
+requests which you anyway have to it means that you scale your big process into 10 different
+
+01:05:34.318 --> 01:05:42.124
+copies which means the workers also got scaled to 10 copies So your 5GB of web process,
+
+01:05:42.665 --> 01:05:46.049
+because each one takes 500 MB, they are doing their work.
+
+01:05:46.389 --> 01:05:47.571
+They are appropriately scaled.
+
+01:05:47.972 --> 01:05:53.058
+But the 5GB extra of the worker process that got scaled because they were part of the
+
+01:05:53.098 --> 01:05:55.982
+web process, they are not really doing any kind of work.
+
+01:05:56.683 --> 01:06:03.204
+So when you split those, when you run them as their own process, during lunchtime, you
+
+01:06:03.264 --> 01:06:08.005
+can scale your web process to 10 while keeping the workers to 2.
+
+01:06:08.725 --> 01:06:14.667
+So now instead of 10 GB, you're only using 6 GB of your server's resources.
+
+01:06:15.467 --> 01:06:21.628
+Then when it's night time, usually during the night, we run all our queues, all our workers.
+
+01:06:22.448 --> 01:06:28.630
+So the number of requests which the web process deals with that gets reduced a little
+
+01:06:28.830 --> 01:06:32.271
+because during night not a lot of people order food.
+
+01:06:33.051 --> 01:06:40.754
+So during that time you keep the web process to let's say 5 and you scale your workers
+
+01:06:40.814 --> 01:06:44.035
+to 20 because you have a lot of background jobs to run.
+
+01:06:44.795 --> 01:06:51.839
+So this process of setting the type and count of process Let's say the web equals to
+
+01:06:51.879 --> 01:06:54.162
+3 and the worker equals 2.
+
+01:06:54.843 --> 01:07:00.750
+This whole process, this whole architecture, this whole mechanism is called the process
+
+01:07:00.811 --> 01:07:05.116
+formation, which is something that we still use in our vocabulary.
+
+01:07:05.677 --> 01:07:13.523
+If you check any proc file, and any kubernetes deployment spec there we write replicas
+
+01:07:13.743 --> 01:07:19.787
+colon 3 that is what we call as a process formation and we write it in yaml these days
+
+01:07:20.548 --> 01:07:27.572
+some notes here which is the process model the process they do not really forbid you
+
+01:07:27.812 --> 01:07:32.754
+from using threads if you are inside your process if you are inside one process then
+
+01:07:32.794 --> 01:07:38.217
+you're free to do any kind of multiplexing you want to you can use threads in the jvm
+
+01:07:38.277 --> 01:07:43.419
+you can use goroutines in your go app you can use event loop in your node app but the
+
+01:07:43.619 --> 01:07:49.141
+point is whenever we are talking about scaling the unit of the scale should be the process
+
+01:07:49.962 --> 01:07:56.568
+not the threads or the go routines or the event loop why because one machine can only
+
+01:07:56.628 --> 01:08:03.114
+grow so far before you run out of your limit of vertical scaling so if you have this
+
+01:08:03.234 --> 01:08:10.341
+model which says share nothing then that can be scaled across multiple machines without
+
+01:08:10.501 --> 01:08:14.644
+thinking twice The second note is a 12 factor app.
+
+01:08:15.144 --> 01:08:21.288
+If you're saying our application is 12 factor and it should be, then it itself should
+
+01:08:21.328 --> 01:08:22.269
+never demonize.
+
+01:08:22.449 --> 01:08:25.551
+It should never write to a PID file.
+
+01:08:26.251 --> 01:08:26.551
+Why?
+
+01:08:26.551 --> 01:08:32.955
+Because the managing the process, since it is the process itself, it should not be involved
+
+01:08:33.055 --> 01:08:33.876
+in any kind of...
+
+01:08:34.296 --> 01:08:41.298
+process management job or any kind of process lifecycle workflow managing the process
+
+01:08:41.358 --> 01:08:46.820
+lifetime that is the platform's job if you are running on top of operating system directly
+
+01:08:47.180 --> 01:08:51.362
+then that is the operating systems job if you are running in kubernetes then it is kubernetes
+
+01:08:51.402 --> 01:08:58.069
+job or your process manager's job your app just runs in the foreground and it does its
+
+01:08:58.150 --> 01:09:05.939
+work and you let the platform do its own job of running you as a process so what aged
+
+01:09:05.979 --> 01:09:11.686
+here which is the orchestrators these days pretty much the whole internet It does not
+
+01:09:11.726 --> 01:09:13.807
+matter what cloud platform that you are using.
+
+01:09:14.507 --> 01:09:19.850
+Most of them run on top of Kubernetes or Kubernetes or any other kind of orchestrators.
+
+01:09:19.910 --> 01:09:24.972
+Not necessarily Kubernetes, but the logic of orchestrators, the mechanism of orchestrators,
+
+01:09:25.672 --> 01:09:30.254
+where you just declare a formation and the platform which is running it, it maintains
+
+01:09:30.314 --> 01:09:30.714
+it.
+
+01:09:31.054 --> 01:09:35.616
+It kills containers, it starts containers, it restarts, it reboots, all those lifecycle
+
+01:09:35.636 --> 01:09:35.936
+things.
+
+01:09:35.936 --> 01:09:39.258
+You do not really think about any of these.
+
+01:09:40.038 --> 01:09:48.126
+so it's not that the factor got outdated it's just it got adopted so deeply so hard that
+
+01:09:48.426 --> 01:09:53.852
+we do not really need to think about this unless of course you are deploying your application
+
+01:09:53.872 --> 01:09:59.988
+directly on top of a operating system using systemd in that case it still applies Maximize
+
+01:10:00.028 --> 01:10:07.234
+robustness with fast startup and graceful shutdown, which demands that your process should
+
+01:10:07.274 --> 01:10:12.938
+be disposable, which means they should be built in a way that they can be started or
+
+01:10:13.018 --> 01:10:14.620
+stopped at a moment's notice.
+
+01:10:15.400 --> 01:10:22.607
+and nothing bad nothing destructive should happen in both the cases and in video 19 i
+
+01:10:22.767 --> 01:10:28.132
+think we talked a lot about graceful shutdown the whole life cycle of that so i will
+
+01:10:28.272 --> 01:10:33.396
+move fast here and if you want to cover the depth you can refer to that video but why
+
+01:10:33.456 --> 01:10:39.963
+are we talking about the property of disposability if you look at who actually starts
+
+01:10:40.143 --> 01:10:45.148
+and stops your process these days if you are trying to scale if you are trying to horizontally
+
+01:10:45.168 --> 01:10:52.556
+scale it means new process gets started any moment or if you are doing any kind of deployment
+
+01:10:52.736 --> 01:10:57.602
+then old process they get killed and new process started from the new container image
+
+01:10:58.102 --> 01:11:03.266
+they replace the old ones So the platform which is running the orchestrator, whatever
+
+01:11:03.306 --> 01:11:09.550
+it is, that moves process, it deletes, it restarts, it starts between different machines
+
+01:11:10.111 --> 01:11:10.811
+whenever it likes.
+
+01:11:11.592 --> 01:11:18.056
+So if let's say you deploy your application five times a week across 10 different instances,
+
+01:11:18.496 --> 01:11:23.440
+that means 50 times your process has stopped, 50 times new ones have started.
+
+01:11:24.140 --> 01:11:30.282
+Before we even talk about scaling itself, just the deployment part, if you deploy every
+
+01:11:30.322 --> 01:11:34.363
+day, that itself is causing 50 times of stopping and starting.
+
+01:11:35.023 --> 01:11:39.184
+So a process dying is not an unnatural thing anymore.
+
+01:11:39.765 --> 01:11:42.305
+It is part of our development lifecycle.
+
+01:11:42.365 --> 01:11:44.026
+It is part of our release lifecycle.
+
+01:11:44.666 --> 01:11:47.447
+It is not what we consider as an incident anymore.
+
+01:11:47.967 --> 01:11:51.787
+That is the justification for why they should be disposable.
+
+01:11:52.287 --> 01:11:54.908
+Why the killing itself should be fast.
+
+01:11:55.668 --> 01:12:02.789
+Similarly, if the startup is slow, if your program takes a long time to start, then every
+
+01:12:03.229 --> 01:12:07.190
+one of those 100 events that we talked about, they themselves are slow.
+
+01:12:07.890 --> 01:12:15.016
+So if it takes 60 seconds to boot your process, to start your process, Then when your
+
+01:12:15.056 --> 01:12:20.940
+orchestrator is doing a rolling deploy of let's say 10 instances, then it takes 10 minutes.
+
+01:12:21.601 --> 01:12:26.645
+And if you have an auto scaler, it will become one minute late for any kind of traffic
+
+01:12:26.685 --> 01:12:27.085
+spike.
+
+01:12:27.726 --> 01:12:31.389
+If they only take two seconds, then it is almost negligible.
+
+01:12:32.149 --> 01:12:38.113
+so the factor also demands that your startup your boot time should only be a few seconds
+
+01:12:38.753 --> 01:12:43.636
+similarly when we are talking about shutdown especially graceful shutdown that is where
+
+01:12:43.896 --> 01:12:49.219
+it is coming from if your shutdown does not really think about how it is shutting down
+
+01:12:49.720 --> 01:12:55.283
+if it is not graceful if it is careless in how it is shutting down then all the in-flight
+
+01:12:55.323 --> 01:13:00.966
+requests all the things that is currently doing before it shuts down let's say it is
+
+01:13:01.006 --> 01:13:05.549
+doing some kind of background processing at that point when the shutdown request comes
+
+01:13:06.129 --> 01:13:13.373
+it is processing five different http requests if it does not finish processing all the
+
+01:13:13.413 --> 01:13:19.017
+requests and if it does not follow a particular life cycle of finishing the existing
+
+01:13:19.097 --> 01:13:26.101
+work then stopping to take any new work and then stopping the process and all these things
+
+01:13:26.141 --> 01:13:31.247
+that we discuss in the graceful shutdown part then all the in-flight requests they suddenly
+
+01:13:31.287 --> 01:13:37.382
+get errors when you do any kind of deployment so as we discussed in the graceful shutdown
+
+01:13:37.402 --> 01:13:44.007
+video whenever we receive the storm signal the web process the process which is responsible
+
+01:13:44.127 --> 01:13:50.893
+for processing all the requests it stops accepting new requests and it finishes whatever
+
+01:13:50.953 --> 01:13:56.137
+request it's already processing then it exits there is a life cycle it has to follow
+
+01:13:56.597 --> 01:14:02.802
+so that the existing users they certainly do not get errors That's exactly what our Go
+
+01:14:02.942 --> 01:14:05.303
+app does on a server shutdown.
+
+01:14:06.024 --> 01:14:10.126
+Similarly, what does a graceful shutdown mean for a worker process?
+
+01:14:10.706 --> 01:14:18.770
+Naturally, the graceful part is it should be able to return the current job back to the
+
+01:14:18.790 --> 01:14:19.190
+queue.
+
+01:14:19.651 --> 01:14:24.354
+Instead of discarding it, it should return back to the queue because it is time to shut
+
+01:14:24.374 --> 01:14:24.774
+down.
+
+01:14:25.454 --> 01:14:31.678
+And when we say that it should be able to return it back to the queue, we are also assuming
+
+01:14:31.718 --> 01:14:37.701
+a property which will make the next turn possible, which is called a re-entrancy property.
+
+01:14:38.281 --> 01:14:40.603
+What that means is the job...
+
+01:14:41.203 --> 01:14:46.007
+which was currently running and because of the shutdown, it had to return back to the
+
+01:14:46.047 --> 01:14:46.447
+queue.
+
+01:14:46.887 --> 01:14:51.531
+When it leaves the processing, it should not leave any dirty state.
+
+01:14:51.831 --> 01:14:57.275
+It should not do any operation, which when performed again will cause issues.
+
+01:14:58.176 --> 01:15:00.618
+And how do you get this re-entrancy property?
+
+01:15:01.318 --> 01:15:07.722
+by either wrapping the whole processing inside a transaction or you can make the operation
+
+01:15:07.762 --> 01:15:12.825
+itself as idempotent which means it does not matter how many times you run a particular
+
+01:15:12.885 --> 01:15:18.668
+code snippet it will always produce the same result So if by mistake it was processed
+
+01:15:18.728 --> 01:15:20.530
+twice, then it is still safe.
+
+01:15:20.650 --> 01:15:23.532
+It does not do any kind of operation twice.
+
+01:15:23.732 --> 01:15:26.814
+It is able to detect that and it is able to skip that.
+
+01:15:27.355 --> 01:15:28.836
+That is what we call as idempotent.
+
+01:15:29.556 --> 01:15:34.961
+Then we get to the part where it says that it should also be robust against sudden death.
+
+01:15:35.541 --> 01:15:35.881
+Why?
+
+01:15:35.881 --> 01:15:41.726
+Because SIGTERM, our application getting the SIGTERM signal from our platform, from our
+
+01:15:41.786 --> 01:15:44.428
+runtime, from our orchestrator, that is a polite case.
+
+01:15:45.108 --> 01:15:49.032
+That is the case that we are prepared to handle where we get around 30 seconds or so,
+
+01:15:49.352 --> 01:15:53.717
+so that we can clean up, wrap up whatever that we are doing and we can exit gracefully.
+
+01:15:54.397 --> 01:15:56.139
+That is why it's called graceful exit.
+
+01:15:56.639 --> 01:16:01.284
+We are given a time so that you can wrap up whatever you are doing and then you exit.
+
+01:16:02.225 --> 01:16:05.788
+But what happens when some kind of hardware failure happens?
+
+01:16:06.469 --> 01:16:11.795
+Let's say your process tries to acquire way too much of a memory and the container gets
+
+01:16:12.436 --> 01:16:14.598
+killed because of the out of memory error.
+
+01:16:15.079 --> 01:16:17.462
+It does not really send a warning in that situation.
+
+01:16:18.022 --> 01:16:21.747
+It just suddenly kills your container and in turn kills your process.
+
+01:16:22.487 --> 01:16:25.891
+So we need to design in a way that any process...
+
+01:16:26.692 --> 01:16:33.235
+can be shut down mid instruction anytime so the document also points at this particular
+
+01:16:33.255 --> 01:16:38.817
+design which is called a crash only design which says that if you are able to survive
+
+01:16:38.857 --> 01:16:45.080
+crashes then you do not really need a graceful shutdown path at all because the crash
+
+01:16:45.220 --> 01:16:48.201
+path itself is the shutdown path Factor 10.
+
+01:16:48.401 --> 01:16:52.202
+Keep development, staging and production as similar as possible.
+
+01:16:53.002 --> 01:16:57.583
+And in the industry, we call it as dev slash broad parity.
+
+01:16:58.243 --> 01:17:02.104
+Parity just means sameness, how similar they are.
+
+01:17:02.664 --> 01:17:08.426
+In the document, it mentions that in between development and production, there are three
+
+01:17:08.446 --> 01:17:08.986
+major gaps.
+
+01:17:09.666 --> 01:17:15.369
+First one is the time gap, which means that if you are writing some code today, then
+
+01:17:15.549 --> 01:17:18.691
+it reaches production maybe on Friday or maybe next week.
+
+01:17:19.471 --> 01:17:22.793
+And when we actually do that deployment, it's not just your code.
+
+01:17:23.073 --> 01:17:25.875
+A lot of code gets merged at the same time.
+
+01:17:26.495 --> 01:17:29.377
+So the time gap also brings a lot of changes at once.
+
+01:17:30.077 --> 01:17:36.683
+Then the personal gap, which means that The person who writes the code is not always
+
+01:17:37.163 --> 01:17:39.946
+necessarily the same person who deploys the code.
+
+01:17:40.347 --> 01:17:46.534
+And same way, it's not the person who sees the error, who is the operations person.
+
+01:17:47.195 --> 01:17:48.957
+And then the tools gap.
+
+01:17:49.477 --> 01:17:55.219
+during development we either use something like a macbook or a windows machine which
+
+01:17:55.919 --> 01:18:02.601
+is running its own completely different stack whether docker containers or native installations
+
+01:18:02.881 --> 01:18:08.103
+on mac os or windows as compared to what we are learning in our production which is a
+
+01:18:08.203 --> 01:18:13.905
+linux machine which is connected to external servers external backing services So the
+
+01:18:14.106 --> 01:18:16.228
+whole architecture is completely different.
+
+01:18:17.089 --> 01:18:21.135
+And a lot of times that difference causes a lot of bugs.
+
+01:18:21.876 --> 01:18:28.844
+So the document has this table which shows traditional app versus the 12-factor app.
+
+01:18:29.505 --> 01:18:35.547
+So instead of deploying every week or every two weeks, you deploy every few hours.
+
+01:18:36.268 --> 01:18:41.189
+Similarly, instead of different people writing the code and different people deploying
+
+01:18:41.209 --> 01:18:45.671
+the code versus the same people who write the code, they are the ones who deploy the
+
+01:18:45.711 --> 01:18:45.931
+code.
+
+01:18:45.931 --> 01:18:49.472
+So they are the ones who will look at the log lines whenever some error happens.
+
+01:18:50.173 --> 01:18:55.955
+Similarly, instead of having different environments in local, in production, in staging,
+
+01:18:56.535 --> 01:18:59.996
+You try to keep the environments as same as possible.
+
+01:19:00.696 --> 01:19:06.718
+So if you shrink all the gaps one by one, the process of continuous deployment becomes
+
+01:19:06.858 --> 01:19:07.659
+extremely smooth.
+
+01:19:08.199 --> 01:19:13.060
+The other gaps are something that are already close to a lot of extent these days.
+
+01:19:13.440 --> 01:19:16.481
+But the tools gap, that is something that still exists.
+
+01:19:16.581 --> 01:19:20.603
+For example, whenever we do some kind of database operation.
+
+01:19:21.463 --> 01:19:27.213
+during development there is this practice where people use a lightweight database instead
+
+01:19:27.253 --> 01:19:31.991
+of a full postgres let's say something like sqlite Why and how?
+
+01:19:32.551 --> 01:19:34.332
+Because we have these ORMs.
+
+01:19:34.952 --> 01:19:38.534
+If you are in Node.js, you have ORMs like Drizzle, Prisma.
+
+01:19:38.594 --> 01:19:42.156
+If you are in Go, you have ORMs like Gorm.
+
+01:19:42.797 --> 01:19:46.018
+If you are in Python, you have SQL Alchemy.
+
+01:19:46.359 --> 01:19:53.002
+So all these ORMs, they enable you this feature that you do not really need to worry
+
+01:19:53.042 --> 01:19:53.803
+about the database.
+
+01:19:54.443 --> 01:19:59.104
+unless it's a very specific niche case where you are writing raw SQL queries and using
+
+01:19:59.144 --> 01:20:01.384
+the ORM as just a database driver.
+
+01:20:01.904 --> 01:20:08.626
+But most of the times, the database gets completely abstracted and you use the ORM's
+
+01:20:08.866 --> 01:20:13.866
+own standards, the ORM's own practices, its own patterns to write the code, to write
+
+01:20:13.886 --> 01:20:14.607
+the database code.
+
+01:20:15.087 --> 01:20:19.507
+And the ORM takes care of what database that you are connecting to behind the scenes.
+
+01:20:19.867 --> 01:20:22.468
+It can be Postgres, it can be SQLite, it can be MySQL.
+
+01:20:23.121 --> 01:20:26.604
+So the ORMs make it very convenient to use this pattern.
+
+01:20:27.184 --> 01:20:33.590
+But there are of course a lot of issues when you are using SQLite in your development
+
+01:20:34.010 --> 01:20:36.272
+and Postgres in your production.
+
+01:20:36.992 --> 01:20:46.180
+For example, in Postgres, the like operator is case sensitive and I like operator is
+
+01:20:46.220 --> 01:20:48.142
+the case insensitive version.
+
+01:20:48.842 --> 01:20:55.624
+But in SQLite, like is case insensitive by default for ASCII characters.
+
+01:20:56.384 --> 01:21:01.766
+So if you have implemented some kind of search feature in your local using your SQLite
+
+01:21:01.786 --> 01:21:07.368
+database through your ORM and you push that to production, that is going to break someday
+
+01:21:07.808 --> 01:21:11.989
+because of the assumption that you have made and you are not aware of the assumptions
+
+01:21:12.649 --> 01:21:13.970
+or you are not aware of this.
+
+01:21:14.690 --> 01:21:20.938
+distinction between the like operators in the both databases And the dangerous part here
+
+01:21:21.018 --> 01:21:25.862
+is you do not really get any error or any kind of warning or any kind of logs.
+
+01:21:26.382 --> 01:21:28.464
+It just completely changes the behavior.
+
+01:21:29.185 --> 01:21:35.950
+So the advice here from the document is the backing services, either the database or
+
+01:21:36.090 --> 01:21:40.834
+the cache or the queue, whatever backing services that you're using, it should be the
+
+01:21:40.894 --> 01:21:44.797
+same in local environment, in staging environment and in production environment.
+
+01:21:45.638 --> 01:21:50.242
+And especially in these times, that is not really an excuse because it just takes one
+
+01:21:50.302 --> 01:21:55.025
+command to start a container in your local and start communicating with it.
+
+01:21:55.846 --> 01:22:03.352
+It is not as much of a hassle as it used to be during 2011 when this factor was created.
+
+01:22:04.061 --> 01:22:08.624
+But in 2026, it is not as clean also.
+
+01:22:09.244 --> 01:22:16.289
+I mean, of course, we started with Docker and for some period of time, the local environment
+
+01:22:16.449 --> 01:22:20.852
+and the production environment used to be the same because of the whole Docker and Docker
+
+01:22:20.892 --> 01:22:25.115
+Compose ecosystem and us using the same container in both the environments.
+
+01:22:25.895 --> 01:22:29.298
+But eventually, we started moving to managed services.
+
+01:22:30.038 --> 01:22:37.385
+For example, in production, if you use DynamoDB, AWS DynamoDB, then there is no way to
+
+01:22:37.485 --> 01:22:38.946
+run DynamoDB in your local.
+
+01:22:39.047 --> 01:22:45.933
+Of course, there are emulations and similar implementations which try to emulate as many
+
+01:22:45.993 --> 01:22:48.555
+behaviors as possible for DynamoDB.
+
+01:22:49.016 --> 01:22:52.880
+For example, the popular platform called LocalStack.
+
+01:22:53.580 --> 01:23:00.988
+it it enables you to use a lot of aws services in your local but it is not the same implementation
+
+01:23:01.449 --> 01:23:07.615
+because aws is dynamitive it is proprietary and whatever you learn about the behavior
+
+01:23:07.735 --> 01:23:14.382
+is from the documented ones so you cannot really replicate the exact technology in your
+
+01:23:14.422 --> 01:23:21.248
+local So that does create some gap and there is no straightforward advice here that you
+
+01:23:21.268 --> 01:23:26.052
+should not go for managed services and you should try to keep the environment same in
+
+01:23:26.112 --> 01:23:26.872
+local production.
+
+01:23:27.553 --> 01:23:33.718
+You cannot say that because managed services, they do offer a lot of advantages, a lot
+
+01:23:33.778 --> 01:23:39.202
+of convenience when it comes to scaling your services, when it comes to keeping your
+
+01:23:39.282 --> 01:23:42.325
+costs down by not running your own infrastructure.
+
+01:23:43.090 --> 01:23:51.558
+So the nuanced takeaway from this is if the benefit of using a managed service with the
+
+01:23:51.598 --> 01:23:57.303
+trade-off of having two distinct environments in your local versus in production, if
+
+01:23:57.343 --> 01:24:03.529
+the benefits are huge, if the benefits are large, then you should definitely go for that.
+
+01:24:04.130 --> 01:24:05.070
+Factor 11.
+
+01:24:05.591 --> 01:24:07.272
+Treat logs as event streams.
+
+01:24:07.993 --> 01:24:13.279
+one of the first things that come to our mind whenever we are talking about logs because
+
+01:24:14.080 --> 01:24:21.267
+of the way logs were treated historically is a log file but in this factor the document
+
+01:24:21.288 --> 01:24:27.654
+says that the file was never really the log the file is just one of the output formats
+
+01:24:28.355 --> 01:24:35.822
+the log itself is a stream of events which are ordered by time and they will keep flowing
+
+01:24:35.862 --> 01:24:40.106
+the events will keep flowing the log events will keep flowing as long as your application
+
+01:24:40.146 --> 01:24:44.890
+runs and there is no beginning to that and there is no end to that it is directly related
+
+01:24:44.990 --> 01:24:52.076
+to your application running So once you start treating logs as just a stream, instead
+
+01:24:52.136 --> 01:24:59.342
+of imagining them as an output format, either standard output or a file or some kind
+
+01:24:59.382 --> 01:25:01.543
+of log drain, which is an external service.
+
+01:25:01.944 --> 01:25:06.908
+If you just think about them as a stream, then you'll get the intuition of this factor,
+
+01:25:06.928 --> 01:25:15.014
+which says that your 12-factor app should not get involved in the routing or storing
+
+01:25:15.094 --> 01:25:15.735
+of that stream.
+
+01:25:16.335 --> 01:25:18.478
+You just have to make sure that there is a log stream.
+
+01:25:19.139 --> 01:25:25.087
+It should not worry about log file paths or rotating the log files.
+
+01:25:25.926 --> 01:25:32.648
+or anything like that which goes outside of the scope of treating logs as a stream so
+
+01:25:32.928 --> 01:25:39.430
+what it prescribes your application writes every single event every single log event
+
+01:25:40.171 --> 01:25:45.672
+to your standard output which means if you are running your application in your terminal
+
+01:25:46.112 --> 01:25:50.374
+whatever output that you see right after running your application that is what we call
+
+01:25:50.434 --> 01:25:55.636
+as standard output so that's what it prescribes that always publish your logs, always
+
+01:25:55.656 --> 01:25:58.698
+stream your logs without keeping any kind of buffer.
+
+01:25:58.918 --> 01:26:01.240
+It should be unbuffered to the standard output.
+
+01:26:01.921 --> 01:26:08.246
+And the execution environment, the execution platform, the orchestrator, whatever platform
+
+01:26:08.286 --> 01:26:13.810
+that you are running on top of, it is that platform's responsibility to capture that
+
+01:26:13.870 --> 01:26:18.173
+stream and then decide where it goes, whether it goes to a file or whether it goes to
+
+01:26:18.213 --> 01:26:22.597
+a backing service, which is a log drain for further analysis or storing.
+
+01:26:23.257 --> 01:26:24.958
+It's that platform's job.
+
+01:26:25.539 --> 01:26:26.759
+And why do we have this division?
+
+01:26:26.799 --> 01:26:27.820
+Why do we have this factor?
+
+01:26:28.080 --> 01:26:28.801
+There are two reasons.
+
+01:26:29.041 --> 01:26:35.405
+First, you do not need to worry about your logging needs while deploying your application
+
+01:26:35.685 --> 01:26:38.728
+because it is not the responsibility of your application anymore.
+
+01:26:39.108 --> 01:26:45.212
+So no code gets changed every time you decide to deploy your application in a different
+
+01:26:45.252 --> 01:26:45.732
+environment.
+
+01:26:46.333 --> 01:26:47.774
+It is the job of your config now.
+
+01:26:48.434 --> 01:26:54.881
+So in 2011, when this factor was prescribed, all the standard output log used to go to
+
+01:26:54.921 --> 01:26:56.022
+something like syslog.
+
+01:26:56.823 --> 01:27:02.909
+And these days, in production, all our standard output logs go to something like Loki
+
+01:27:03.630 --> 01:27:07.173
+or Datadog, depending on your architecture.
+
+01:27:07.894 --> 01:27:14.678
+but the pattern is still the same second a stream is something that you can compose with
+
+01:27:14.738 --> 01:27:20.422
+other parts but you cannot do the same thing for files what that means is if we talk
+
+01:27:20.442 --> 01:27:25.024
+about three different environments on your laptop when you are running your application
+
+01:27:25.725 --> 01:27:31.388
+your log stream since you are pushing it to standard output you see all your logs in
+
+01:27:31.408 --> 01:27:36.732
+your terminal and you are able to read it live Similarly, if you are in a container,
+
+01:27:37.432 --> 01:27:43.577
+then the runtime will be able to capture those logs, those stream, and it will be able
+
+01:27:43.657 --> 01:27:49.742
+to stamp those logs by which process exactly is that log coming from.
+
+01:27:50.523 --> 01:27:56.988
+And then it gives that back to the collector, whichever collector process is trying to
+
+01:27:57.108 --> 01:28:00.531
+store that log, trying to analyze that log or whatever.
+
+01:28:01.111 --> 01:28:05.774
+Similarly, in your production environment, the platform the orchestrator or whatever
+
+01:28:05.814 --> 01:28:13.238
+cloud platform it takes all the streams of all your instances then it merges them into
+
+01:28:13.558 --> 01:28:18.880
+one log stream which is ordered by time so you do not have to make the distinction of
+
+01:28:19.561 --> 01:28:25.323
+which log is coming from which instance you just have to worry about the time of when
+
+01:28:25.623 --> 01:28:33.091
+each event happened The whole overhead of worrying about understanding your logs, analyzing
+
+01:28:33.131 --> 01:28:37.776
+your logs, searching in your logs, when there are multiple instances, that is completely
+
+01:28:37.816 --> 01:28:39.118
+gone because of this architecture.
+
+01:28:39.758 --> 01:28:46.286
+So by just pushing your logs into standard output, you can compose different architectures
+
+01:28:46.786 --> 01:28:47.667
+from the same pattern.
+
+01:28:48.308 --> 01:28:49.329
+depending on the environment.
+
+01:28:50.169 --> 01:28:54.631
+But these days, of course, we have much more advanced architectures when it comes to
+
+01:28:54.651 --> 01:28:54.971
+logs.
+
+01:28:54.971 --> 01:29:00.434
+We have this whole field of study or field of technology called observability, which
+
+01:29:00.834 --> 01:29:04.136
+consists of logs, metrics and traces.
+
+01:29:04.936 --> 01:29:11.341
+But in the original 2011 text, it only mentions logs because the other two, the metrics
+
+01:29:11.461 --> 01:29:15.405
+and traces, that was not something that was practiced during those times.
+
+01:29:16.085 --> 01:29:22.090
+So you have to take the practice of metrics, traces and all these new things as an addition
+
+01:29:22.250 --> 01:29:26.534
+instead of thinking that the factor itself is limiting you.
+
+01:29:27.214 --> 01:29:28.314
+And now factor 12.
+
+01:29:28.794 --> 01:29:32.755
+Run admin and management tasks as one-off processes.
+
+01:29:33.415 --> 01:29:34.496
+What is a one-off process?
+
+01:29:35.076 --> 01:29:38.697
+It basically means a task that you only run once.
+
+01:29:39.657 --> 01:29:44.658
+And it is run next to your application's long running process.
+
+01:29:45.278 --> 01:29:46.118
+And then it exits.
+
+01:29:46.819 --> 01:29:48.119
+So let's imagine a scenario.
+
+01:29:48.459 --> 01:29:54.840
+You have a backend, an HTTP backend, which takes as usual HTTP requests and processes
+
+01:29:55.361 --> 01:29:56.561
+and gives back responses.
+
+01:29:57.281 --> 01:30:00.783
+Apart from doing that, it also needs to do other stuff.
+
+01:30:01.483 --> 01:30:07.826
+For example, it needs to run a database migration or maybe it needs to run some kind
+
+01:30:07.866 --> 01:30:10.747
+of script to fix some kind of data in your production.
+
+01:30:11.467 --> 01:30:18.050
+So these kinds of things which run exactly once and they need to run side by side to
+
+01:30:18.090 --> 01:30:19.391
+your running application.
+
+01:30:20.151 --> 01:30:26.794
+So this factor talks about where exactly we should run these one of process, one of tasks.
+
+01:30:27.615 --> 01:30:33.698
+And it says that a one of process, a one of admin process, it should run in an identical
+
+01:30:33.778 --> 01:30:37.000
+environment to your original application's regular process.
+
+01:30:37.720 --> 01:30:42.302
+It should have the same code base and it should exist in the same commit so that the
+
+01:30:42.322 --> 01:30:43.603
+deployment can take both.
+
+01:30:44.263 --> 01:30:46.845
+And it should also work with the same config.
+
+01:30:47.545 --> 01:30:52.009
+and the same dependency isolation model that applies to our original application and
+
+01:30:52.049 --> 01:30:58.654
+why are we being so strict about this one-off script one-off process because in the old
+
+01:30:58.694 --> 01:31:06.121
+ways when people wanted to fix a particular record they used to do an ssh into the running
+
+01:31:06.141 --> 01:31:11.986
+server and they used to run a query either update query or a delete query or some query
+
+01:31:12.746 --> 01:31:19.816
+and there was no process of any kind of code review or the process review no record no
+
+01:31:19.876 --> 01:31:25.063
+logs of what exactly did you do in production which causes a lot of drift between your
+
+01:31:25.163 --> 01:31:31.271
+production environment and what exists in your code what is documented One of the most
+
+01:31:31.311 --> 01:31:37.714
+famous examples which follows this factor is our database migrations which ships with
+
+01:31:37.794 --> 01:31:44.737
+our same code and it runs as a one-off process before our application starts and it ends
+
+01:31:44.757 --> 01:31:45.157
+there.
+
+01:31:45.577 --> 01:31:52.141
+to show some of these 12 factors in practice this is our task app that we built in one
+
+01:31:52.181 --> 01:31:59.384
+of our videos and this is the backend of that which is running in a linux machine a hawks
+
+01:31:59.585 --> 01:32:06.057
+that we are ssh-ing into and it is driven by a proc file which is just a file that was
+
+01:32:06.697 --> 01:32:11.720
+invented by heroku to declare different process types the different process types that
+
+01:32:11.740 --> 01:32:18.924
+we talked about web process worker process then scheduling process and so on so one process
+
+01:32:18.944 --> 01:32:24.927
+type which is web then a process manager called overmind which starts the whole formation
+
+01:32:26.048 --> 01:32:32.495
+and if you look at the booting process there is this schema check then the background
+
+01:32:32.515 --> 01:32:39.521
+job server and then the server binds itself to the port it was assigned to everything
+
+01:32:39.562 --> 01:32:45.407
+that we talked about in the factors in that exact order then it also has its own log
+
+01:32:45.427 --> 01:32:51.856
+stream which is going to standard output Now, in the second pane, I am running a one-off
+
+01:32:52.036 --> 01:32:58.807
+admin process, which is for auto-archiving, which runs from the same code, the same config,
+
+01:32:58.907 --> 01:32:59.808
+and the same environment.
+
+01:33:00.009 --> 01:33:00.930
+And then it exits.
+
+01:33:01.932 --> 01:33:03.695
+And in the end, we press Ctrl-C.
+
+01:33:04.356 --> 01:33:09.904
+And if you look at the shutdown, the connection pool closes, the job server waits for
+
+01:33:10.005 --> 01:33:14.412
+all its workers to finish their jobs, and the process reports a clean exit.
+
+01:33:14.912 --> 01:33:17.196
+This is the factor 8, 9, and 12.

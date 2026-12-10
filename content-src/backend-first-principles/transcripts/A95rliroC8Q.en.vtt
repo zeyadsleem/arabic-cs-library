@@ -1,0 +1,6568 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:03.600
+and finally my favorite topic which is
+
+00:00:03.600 --> 00:00:06.120
+authentication and authorization and
+
+00:00:06.120 --> 00:00:08.240
+this is probably one of those areas
+
+00:00:08.240 --> 00:00:10.800
+which we encounter every day I'm pretty
+
+00:00:10.800 --> 00:00:13.880
+sure all of us have used authentication
+
+00:00:13.880 --> 00:00:16.039
+screens before you have we have logged
+
+00:00:16.039 --> 00:00:17.640
+into different platforms you have signed
+
+00:00:17.640 --> 00:00:19.480
+up into different platforms those are
+
+00:00:19.480 --> 00:00:21.000
+basically called the authentication
+
+00:00:21.000 --> 00:00:24.400
+flows and to summarize everything in two
+
+00:00:24.400 --> 00:00:27.000
+sentences uh authentication can be
+
+00:00:27.000 --> 00:00:30.279
+explained as something a mechanism to
+
+00:00:30.279 --> 00:00:34.200
+assign an identity to a subject to say
+
+00:00:34.200 --> 00:00:36.879
+in the technical terms and basically to
+
+00:00:36.879 --> 00:00:39.160
+answer the question of who are you
+
+00:00:39.160 --> 00:00:42.039
+authentication basically means who are
+
+00:00:42.039 --> 00:00:44.440
+you in a given context in a given
+
+00:00:44.440 --> 00:00:48.280
+context the context can be a platform a
+
+00:00:48.280 --> 00:00:51.480
+operating system uh or your phone
+
+00:00:51.480 --> 00:00:53.680
+anything this the answer to this
+
+00:00:53.680 --> 00:00:55.879
+question the process of finding the
+
+00:00:55.879 --> 00:00:58.239
+answer to the this question is called
+
+00:00:58.239 --> 00:01:00.199
+authentication in the same way the
+
+00:01:00.199 --> 00:01:02.640
+answer to this question which is what
+
+00:01:02.640 --> 00:01:05.239
+can you do in that context in that
+
+00:01:05.239 --> 00:01:07.320
+platform in that operating system all
+
+00:01:07.320 --> 00:01:10.400
+your capabilities all your permissions
+
+00:01:10.400 --> 00:01:12.920
+to say in the technical jargon those
+
+00:01:12.920 --> 00:01:15.840
+things the process of finding the answer
+
+00:01:15.840 --> 00:01:19.320
+of the question what can you do in a
+
+00:01:19.320 --> 00:01:22.280
+particular context that process is
+
+00:01:22.280 --> 00:01:25.200
+called authorization those are the two
+
+00:01:25.200 --> 00:01:29.439
+sentence summaries of the whole topic
+
+00:01:29.439 --> 00:01:31.200
+and this is what we are going to talk
+
+00:01:31.200 --> 00:01:34.360
+about in this video and we'll dive into
+
+00:01:34.360 --> 00:01:36.200
+different aspects uh different
+
+00:01:36.200 --> 00:01:37.960
+components of authentication and
+
+00:01:37.960 --> 00:01:41.079
+authorization basically have a general
+
+00:01:41.079 --> 00:01:43.040
+high level and Technical understanding
+
+00:01:43.040 --> 00:01:46.000
+of how it works what is the importance
+
+00:01:46.000 --> 00:01:47.759
+what are the different things that make
+
+00:01:47.759 --> 00:01:50.040
+up and build the whole authentication
+
+00:01:50.040 --> 00:01:51.960
+and authorization flows and everything
+
+00:01:51.960 --> 00:01:54.240
+surrounding it now before we dive in
+
+00:01:54.240 --> 00:01:56.880
+let's have some historical context of
+
+00:01:56.880 --> 00:01:59.240
+authentication so first we're going to
+
+00:01:59.240 --> 00:02:00.479
+start with
+
+00:02:00.479 --> 00:02:03.439
+authentication right and for
+
+00:02:03.439 --> 00:02:05.360
+authentication let's have some
+
+00:02:05.360 --> 00:02:07.799
+historical context of what was the use
+
+00:02:07.799 --> 00:02:11.520
+of it how did we reach here and how did
+
+00:02:11.520 --> 00:02:14.040
+we reach to the modern methods of
+
+00:02:14.040 --> 00:02:16.400
+authentication so the story start
+
+00:02:16.400 --> 00:02:19.720
+somewhere in pre-industrial societies
+
+00:02:19.720 --> 00:02:23.440
+and here authentication was pretty
+
+00:02:23.440 --> 00:02:27.280
+intrinsic uh by that I mean it was
+
+00:02:27.280 --> 00:02:30.920
+implied so an identity of a person or a
+
+00:02:30.920 --> 00:02:35.120
+subject was the same as the subject's
+
+00:02:35.120 --> 00:02:37.400
+recognition and what that means is
+
+00:02:37.400 --> 00:02:39.800
+someone someone who is already respected
+
+00:02:39.800 --> 00:02:42.519
+in the community let's say a village
+
+00:02:42.519 --> 00:02:46.959
+Elder could vouch for a person and Deals
+
+00:02:46.959 --> 00:02:49.280
+whatever deals were made uh during those
+
+00:02:49.280 --> 00:02:51.720
+times were sealed with a handshake uh an
+
+00:02:51.720 --> 00:02:54.080
+act of symbolizing Mutual recognition
+
+00:02:54.080 --> 00:02:56.599
+and agreement even though it was pretty
+
+00:02:56.599 --> 00:02:59.400
+Elementary this method leveraged a form
+
+00:02:59.400 --> 00:03:01.720
+of auth authentication based on human
+
+00:03:01.720 --> 00:03:05.120
+contextual trust it was based on humans
+
+00:03:05.120 --> 00:03:07.840
+right it was based on trust and that's
+
+00:03:07.840 --> 00:03:10.840
+how people started the initial methods
+
+00:03:10.840 --> 00:03:11.799
+of
+
+00:03:11.799 --> 00:03:14.760
+authentication but as populations grew
+
+00:03:14.760 --> 00:03:17.879
+interactions extended Beyond uh familiar
+
+00:03:17.879 --> 00:03:21.440
+circles uh like Beyond this soci Beyond
+
+00:03:21.440 --> 00:03:24.040
+this Village implicit trust mechanisms
+
+00:03:24.040 --> 00:03:26.280
+fail to scale this cannot scale right
+
+00:03:26.280 --> 00:03:28.640
+because this person who is this whoever
+
+00:03:28.640 --> 00:03:30.640
+this is in the community the Elder
+
+00:03:30.640 --> 00:03:33.519
+Village Elder that guy is not trusted in
+
+00:03:33.519 --> 00:03:35.319
+all the communities in all over the
+
+00:03:35.319 --> 00:03:36.959
+society in different different countries
+
+00:03:36.959 --> 00:03:39.400
+or continents right this method cannot
+
+00:03:39.400 --> 00:03:42.560
+scale so this marked the beginning of
+
+00:03:42.560 --> 00:03:45.480
+his search for explicit authentication
+
+00:03:45.480 --> 00:03:48.599
+explicit o initially we said this was
+
+00:03:48.599 --> 00:03:51.680
+implicit o which is based on trust
+
+00:03:51.680 --> 00:03:54.239
+people needed proofs of identity that
+
+00:03:54.239 --> 00:03:57.799
+could function independently of personal
+
+00:03:57.799 --> 00:04:00.879
+acquaintance independently of any person
+
+00:04:00.879 --> 00:04:05.599
+and that led to that led to seals and
+
+00:04:05.599 --> 00:04:09.720
+cryptographic era so by the medieval
+
+00:04:09.720 --> 00:04:13.599
+period Society needed this is society
+
+00:04:13.599 --> 00:04:15.319
+Society needed a system that scaled
+
+00:04:15.319 --> 00:04:17.000
+Beyond personal recognition which we
+
+00:04:17.000 --> 00:04:19.160
+talked about earlier just based on
+
+00:04:19.160 --> 00:04:22.360
+people of trusted reputation who can
+
+00:04:22.360 --> 00:04:24.280
+vouch for other people or other subjects
+
+00:04:24.280 --> 00:04:26.600
+or other deals so Society needed a
+
+00:04:26.600 --> 00:04:29.440
+system which is which can scale beyond
+
+00:04:29.440 --> 00:04:32.440
+that and during those times people came
+
+00:04:32.440 --> 00:04:34.759
+up with this system which is called a
+
+00:04:34.759 --> 00:04:38.039
+seal it was Wax Seal people who have
+
+00:04:38.039 --> 00:04:40.880
+watched different movies or series of uh
+
+00:04:40.880 --> 00:04:43.000
+historical times you must have come
+
+00:04:43.000 --> 00:04:46.160
+across this this is like some seal and
+
+00:04:46.160 --> 00:04:48.639
+this was know attached to different
+
+00:04:48.639 --> 00:04:51.160
+letters or different agreements as a
+
+00:04:51.160 --> 00:04:53.680
+some form of authentication or you know
+
+00:04:53.680 --> 00:04:56.360
+some form of agreement and it was one
+
+00:04:56.360 --> 00:04:59.680
+form of early cryptographic mechanism a
+
+00:04:59.680 --> 00:05:02.360
+seal uh which was of a unique pattern
+
+00:05:02.360 --> 00:05:05.680
+and this is put on documents uh which
+
+00:05:05.680 --> 00:05:07.680
+acted as signatures today we have
+
+00:05:07.680 --> 00:05:09.880
+signature digital signatures and uh
+
+00:05:09.880 --> 00:05:11.919
+handwriting based signatures this was
+
+00:05:11.919 --> 00:05:13.240
+one kind of signature during the
+
+00:05:13.240 --> 00:05:15.759
+medieval period and these seals function
+
+00:05:15.759 --> 00:05:18.160
+as the first widely adopted
+
+00:05:18.160 --> 00:05:20.800
+authentication tokens you can say these
+
+00:05:20.800 --> 00:05:23.759
+were one kind of authentication tokens
+
+00:05:23.759 --> 00:05:27.280
+during those times and they were kind of
+
+00:05:27.280 --> 00:05:29.840
+a physical representations of identity
+
+00:05:29.840 --> 00:05:32.000
+that relied on possession something you
+
+00:05:32.000 --> 00:05:34.400
+have if you have this seal you have this
+
+00:05:34.400 --> 00:05:36.919
+in your possession then you are said to
+
+00:05:36.919 --> 00:05:39.240
+be authenticated and you can verify
+
+00:05:39.240 --> 00:05:41.400
+yourself using those seals seals had
+
+00:05:41.400 --> 00:05:43.639
+their vulnerabilities they were prone to
+
+00:05:43.639 --> 00:05:45.960
+forgery uh marking the first recorded
+
+00:05:45.960 --> 00:05:48.080
+instan of authentication bypass attacks
+
+00:05:48.080 --> 00:05:50.120
+so we have in the modern times different
+
+00:05:50.120 --> 00:05:52.520
+types of authentication attacks one of
+
+00:05:52.520 --> 00:05:55.560
+those kinds is a bypass attack a bypass
+
+00:05:55.560 --> 00:05:57.280
+attack basically means skipping the
+
+00:05:57.280 --> 00:05:59.759
+authentication with malicious intents
+
+00:05:59.759 --> 00:06:02.039
+forging these kinds of seals for
+
+00:06:02.039 --> 00:06:05.400
+malicious intents was one kind of bypass
+
+00:06:05.400 --> 00:06:08.120
+attacks during the medieval period and
+
+00:06:08.120 --> 00:06:10.080
+this led to the evolution of more
+
+00:06:10.080 --> 00:06:12.680
+sophisticated mechanisms uh including
+
+00:06:12.680 --> 00:06:16.039
+things like uh water marks and encrypted
+
+00:06:16.039 --> 00:06:18.919
+codes right used in different trade
+
+00:06:18.919 --> 00:06:21.039
+documentation setting a foundation for
+
+00:06:21.039 --> 00:06:23.199
+cryptographic thinking people started
+
+00:06:23.199 --> 00:06:26.199
+thinking more about codes how codes can
+
+00:06:26.199 --> 00:06:29.080
+evolve to prevent different kinds of
+
+00:06:29.080 --> 00:06:31.759
+attacks and forgeries and frauds and
+
+00:06:31.759 --> 00:06:36.240
+that led to the next era which was past
+
+00:06:36.240 --> 00:06:40.280
+phrases and shared secrets so we can say
+
+00:06:40.280 --> 00:06:42.360
+during the times of
+
+00:06:42.360 --> 00:06:45.039
+Industrial Revolution during the of
+
+00:06:45.039 --> 00:06:48.360
+Industrial Revolution a lot of progress
+
+00:06:48.360 --> 00:06:51.520
+happened in terms of machines right in
+
+00:06:51.520 --> 00:06:53.160
+terms of machines a lot of progress
+
+00:06:53.160 --> 00:06:55.240
+happened and the whole world started to
+
+00:06:55.240 --> 00:06:58.120
+change and at the same time at the same
+
+00:06:58.120 --> 00:07:00.160
+time communication
+
+00:07:00.160 --> 00:07:03.039
+systems also started to get upgrades
+
+00:07:03.039 --> 00:07:05.199
+Communications systems also started to
+
+00:07:05.199 --> 00:07:07.319
+progress they started to evolve into
+
+00:07:07.319 --> 00:07:09.960
+more secure and more advanced form of
+
+00:07:09.960 --> 00:07:12.800
+communications and during those times is
+
+00:07:12.800 --> 00:07:15.280
+technology called telegraph was
+
+00:07:15.280 --> 00:07:18.240
+introduced and Telegraph became a
+
+00:07:18.240 --> 00:07:21.000
+critical infrastructure and with it came
+
+00:07:21.000 --> 00:07:24.039
+the need for secure message validation
+
+00:07:24.039 --> 00:07:27.319
+and operators whoever was operating
+
+00:07:27.319 --> 00:07:30.360
+these telegraphs they used pre-agreed
+
+00:07:30.360 --> 00:07:33.199
+pass phrases you can say you can call it
+
+00:07:33.199 --> 00:07:36.120
+also password but there are some form of
+
+00:07:36.120 --> 00:07:39.400
+pass phrases and that was an early form
+
+00:07:39.400 --> 00:07:43.160
+of shared secrets and these pass phases
+
+00:07:43.160 --> 00:07:45.720
+were the same as static passwords like
+
+00:07:45.720 --> 00:07:49.280
+they are not dynamic they decided on one
+
+00:07:49.280 --> 00:07:51.560
+static string one static password and
+
+00:07:51.560 --> 00:07:55.479
+they used it as a pass among them and
+
+00:07:55.479 --> 00:07:58.599
+that relied on the principle of we can
+
+00:07:58.599 --> 00:08:00.000
+say
+
+00:08:00.000 --> 00:08:03.840
+something you know earlier the principle
+
+00:08:03.840 --> 00:08:07.199
+was something you possessed something
+
+00:08:07.199 --> 00:08:10.560
+you possessed which was a wax seal a
+
+00:08:10.560 --> 00:08:12.919
+some kind of token that you possessed
+
+00:08:12.919 --> 00:08:15.240
+that you can show to verify yourself and
+
+00:08:15.240 --> 00:08:18.039
+that got evolved into something you know
+
+00:08:18.039 --> 00:08:20.039
+which is which is much better in terms
+
+00:08:20.039 --> 00:08:22.560
+of security and that was one step into
+
+00:08:22.560 --> 00:08:24.840
+the evolution of which in the modern
+
+00:08:24.840 --> 00:08:27.199
+times you know as password that time it
+
+00:08:27.199 --> 00:08:30.039
+was called P phrases and that that the
+
+00:08:30.039 --> 00:08:31.280
+principle whole principle of
+
+00:08:31.280 --> 00:08:32.640
+authentication changed into something
+
+00:08:32.640 --> 00:08:35.240
+you know which is inside your brain or
+
+00:08:35.240 --> 00:08:37.320
+in some form of communication either
+
+00:08:37.320 --> 00:08:40.479
+written or verbal and after that we can
+
+00:08:40.479 --> 00:08:43.240
+say we can skip all that to the modern
+
+00:08:43.240 --> 00:08:45.560
+times of computation computation
+
+00:08:45.560 --> 00:08:47.680
+computational architecture and all the
+
+00:08:47.680 --> 00:08:49.800
+modern authentication that we know of
+
+00:08:49.800 --> 00:08:52.160
+and the first form of computation which
+
+00:08:52.160 --> 00:08:55.080
+you already know is main frames main
+
+00:08:55.080 --> 00:08:58.800
+frames in the somewhere in mid 20th
+
+00:08:58.800 --> 00:09:01.000
+century and and authentication entered
+
+00:09:01.000 --> 00:09:04.640
+its first digital phase so in there is a
+
+00:09:04.640 --> 00:09:06.160
+story called in
+
+00:09:06.160 --> 00:09:10.040
+1961 researchers at mit's project Mac
+
+00:09:10.040 --> 00:09:12.000
+they were working with something called
+
+00:09:12.000 --> 00:09:14.399
+compatible time sharing systems also
+
+00:09:14.399 --> 00:09:17.079
+known as ctss and they introduced the
+
+00:09:17.079 --> 00:09:19.200
+concept of passwords for multi-user
+
+00:09:19.200 --> 00:09:21.839
+systems basically they were trying to
+
+00:09:21.839 --> 00:09:24.279
+come up with some kind of system which
+
+00:09:24.279 --> 00:09:27.480
+will allow multiple users to use a
+
+00:09:27.480 --> 00:09:31.079
+computer without Shar sharing the data
+
+00:09:31.079 --> 00:09:33.360
+without sharing a users data between
+
+00:09:33.360 --> 00:09:36.240
+each other between each other and what
+
+00:09:36.240 --> 00:09:38.880
+they did was they stored password in PL
+
+00:09:38.880 --> 00:09:42.320
+text which was in itself a very critical
+
+00:09:42.320 --> 00:09:45.160
+vulnerability and that came into view
+
+00:09:45.160 --> 00:09:48.000
+when one of them printed the password
+
+00:09:48.000 --> 00:09:50.480
+file in plain text because you can it
+
+00:09:50.480 --> 00:09:52.120
+was a plain text file you can print the
+
+00:09:52.120 --> 00:09:54.920
+password and that was the time when that
+
+00:09:54.920 --> 00:09:57.680
+vulnerability came into place and people
+
+00:09:57.680 --> 00:10:00.880
+got aware of that and this incident the
+
+00:10:00.880 --> 00:10:02.600
+printing of the password file this
+
+00:10:02.600 --> 00:10:05.079
+incident marked the Genesis of secure
+
+00:10:05.079 --> 00:10:07.560
+password storage mechanisms right now we
+
+00:10:07.560 --> 00:10:09.120
+have this philosophy that password
+
+00:10:09.120 --> 00:10:12.000
+should not be stored in plain text and
+
+00:10:12.000 --> 00:10:13.959
+this incident of someone printing the
+
+00:10:13.959 --> 00:10:16.640
+password file in a printer that was the
+
+00:10:16.640 --> 00:10:19.000
+initial idea that motivated people to
+
+00:10:19.000 --> 00:10:22.480
+the philosophy of storing passwords
+
+00:10:22.480 --> 00:10:25.680
+securely and that led to different
+
+00:10:25.680 --> 00:10:29.079
+Innovations like hashing that you use uh
+
+00:10:29.079 --> 00:10:31.360
+pretty pretty frequently today to store
+
+00:10:31.360 --> 00:10:34.279
+passwords in our databases and different
+
+00:10:34.279 --> 00:10:36.360
+cryptographic algorithms which
+
+00:10:36.360 --> 00:10:38.880
+transformed passwords into irreversible
+
+00:10:38.880 --> 00:10:41.440
+fixed length representations so hashing
+
+00:10:41.440 --> 00:10:44.560
+is basically cryptographically so you
+
+00:10:44.560 --> 00:10:47.040
+can say there is some kind of algorithm
+
+00:10:47.040 --> 00:10:49.160
+it does some kind of computation you
+
+00:10:49.160 --> 00:10:52.920
+provide it a plain text uh string provid
+
+00:10:52.920 --> 00:10:57.160
+it and in turn it returns you a hashed
+
+00:10:57.160 --> 00:11:00.160
+string a hash string basically means it
+
+00:11:00.160 --> 00:11:03.200
+has a computational algorithm it will
+
+00:11:03.200 --> 00:11:05.920
+transform that string the plain text
+
+00:11:05.920 --> 00:11:09.040
+into a fixed length the length won't
+
+00:11:09.040 --> 00:11:11.720
+change it does not matter you provided a
+
+00:11:11.720 --> 00:11:14.360
+three character string or a 100
+
+00:11:14.360 --> 00:11:16.360
+character string the length of the hash
+
+00:11:16.360 --> 00:11:17.920
+will stay the same depending on the
+
+00:11:17.920 --> 00:11:20.399
+hashing algorithm and it will provide
+
+00:11:20.399 --> 00:11:22.959
+you the same result for the same string
+
+00:11:22.959 --> 00:11:24.959
+every time that was the promise of the
+
+00:11:24.959 --> 00:11:27.279
+hashing algorithm so these kinds of
+
+00:11:27.279 --> 00:11:29.760
+algorithms started to emerge during in
+
+00:11:29.760 --> 00:11:34.160
+this era and authentication began to
+
+00:11:34.160 --> 00:11:35.680
+align with the principles of
+
+00:11:35.680 --> 00:11:37.480
+confidentiality integrity and
+
+00:11:37.480 --> 00:11:39.600
+availability the core tenets of
+
+00:11:39.600 --> 00:11:42.880
+information security and then in the
+
+00:11:42.880 --> 00:11:46.079
+1970s an explosion in in cryptographic
+
+00:11:46.079 --> 00:11:48.279
+research driven by the work of great
+
+00:11:48.279 --> 00:11:50.600
+people like Whitfield Dey and Martin
+
+00:11:50.600 --> 00:11:52.880
+Helman the people who have come up with
+
+00:11:52.880 --> 00:11:55.440
+cryptographic algorithms their invention
+
+00:11:55.440 --> 00:11:58.519
+of the Diffy Helman key exchange
+
+00:11:58.519 --> 00:12:01.079
+introduced the concept of asymmetric
+
+00:12:01.079 --> 00:12:04.200
+asymmetric cryptography enabling two
+
+00:12:04.200 --> 00:12:06.760
+parties to establish a shared secret
+
+00:12:06.760 --> 00:12:09.880
+over a untrusted medium that was the
+
+00:12:09.880 --> 00:12:12.279
+first time asymmetric cryptographic
+
+00:12:12.279 --> 00:12:14.399
+technique asymmetric cryptography became
+
+00:12:14.399 --> 00:12:16.639
+the backbone of modern authentication
+
+00:12:16.639 --> 00:12:19.000
+protocols all the protocols that we have
+
+00:12:19.000 --> 00:12:21.800
+now those are all based on asymmetric
+
+00:12:21.800 --> 00:12:25.440
+key cryptography and you they are also
+
+00:12:25.440 --> 00:12:28.120
+called pki public Kee infrastructure
+
+00:12:28.120 --> 00:12:30.480
+systems and this era also gave the rise
+
+00:12:30.480 --> 00:12:33.720
+to protocols like karos which introduced
+
+00:12:33.720 --> 00:12:36.279
+ticket based authentication and karos
+
+00:12:36.279 --> 00:12:38.720
+relied on trusted third parties to issue
+
+00:12:38.720 --> 00:12:40.800
+tickets that verified both the user and
+
+00:12:40.800 --> 00:12:43.680
+service identity which is a precursor to
+
+00:12:43.680 --> 00:12:45.519
+token based authentication system that
+
+00:12:45.519 --> 00:12:48.279
+we have now and we will shortly look at
+
+00:12:48.279 --> 00:12:50.199
+those token based authentication methods
+
+00:12:50.199 --> 00:12:53.160
+right now we are just exploring how all
+
+00:12:53.160 --> 00:12:54.720
+the dots connect together how the
+
+00:12:54.720 --> 00:12:57.440
+historical context led to what we have
+
+00:12:57.440 --> 00:13:00.360
+today led to what we use used today all
+
+00:13:00.360 --> 00:13:02.760
+the different algorithms mechanisms
+
+00:13:02.760 --> 00:13:05.160
+methods and standard practices moving on
+
+00:13:05.160 --> 00:13:08.720
+if we go forward during around
+
+00:13:08.720 --> 00:13:11.680
+1990s when the internet was growing a
+
+00:13:11.680 --> 00:13:15.279
+need for scalable scalable
+
+00:13:15.279 --> 00:13:17.639
+authentication methods was also Rising
+
+00:13:17.639 --> 00:13:21.120
+simple username and password based
+
+00:13:21.120 --> 00:13:24.079
+systems were not enough and they were
+
+00:13:24.079 --> 00:13:26.800
+not strong enough against brute force
+
+00:13:26.800 --> 00:13:29.120
+and dictionary attacks that are new
+
+00:13:29.120 --> 00:13:32.079
+newly coming during those times and that
+
+00:13:32.079 --> 00:13:35.560
+led to something called that we have MFA
+
+00:13:35.560 --> 00:13:37.959
+which is multiactor
+
+00:13:37.959 --> 00:13:41.040
+authentication so MFA came with the idea
+
+00:13:41.040 --> 00:13:44.320
+of a combination of different principles
+
+00:13:44.320 --> 00:13:46.639
+it combined let's say three things one
+
+00:13:46.639 --> 00:13:49.959
+thing is something you know with
+
+00:13:49.959 --> 00:13:54.240
+something you have with something you
+
+00:13:54.240 --> 00:13:57.240
+are basically something you know can be
+
+00:13:57.240 --> 00:14:00.759
+passwords or passwords or pins something
+
+00:14:00.759 --> 00:14:04.800
+you have can be cards smart cards or OTB
+
+00:14:04.800 --> 00:14:08.519
+generators right and something you are
+
+00:14:08.519 --> 00:14:11.320
+that is your personal identification it
+
+00:14:11.320 --> 00:14:14.279
+can be biometric data biometric data
+
+00:14:14.279 --> 00:14:18.120
+like fingerprints or retina scans right
+
+00:14:18.120 --> 00:14:21.120
+and MF came with this revolution of
+
+00:14:21.120 --> 00:14:23.079
+combining different principles different
+
+00:14:23.079 --> 00:14:25.920
+level layers of principles that provide
+
+00:14:25.920 --> 00:14:29.240
+a combined security to all kinds of
+
+00:14:29.240 --> 00:14:31.800
+authentication applications and because
+
+00:14:31.800 --> 00:14:34.160
+of that biometric authentication emerged
+
+00:14:34.160 --> 00:14:35.880
+as a groundbreaking development
+
+00:14:35.880 --> 00:14:37.440
+leveraging pattern recognition
+
+00:14:37.440 --> 00:14:40.440
+algorithms and statistical models to
+
+00:14:40.440 --> 00:14:43.360
+identify users based on unique physical
+
+00:14:43.360 --> 00:14:46.199
+traits however biometric systems
+
+00:14:46.199 --> 00:14:48.440
+introduce challenges of false positives
+
+00:14:48.440 --> 00:14:52.360
+negatives and uh template security so
+
+00:14:52.360 --> 00:14:54.199
+that is also not enough biometric
+
+00:14:54.199 --> 00:14:56.480
+security was not the on step solution
+
+00:14:56.480 --> 00:14:59.680
+for all the problems that were emerging
+
+00:14:59.680 --> 00:15:01.839
+during those times and after that you
+
+00:15:01.839 --> 00:15:04.720
+can say we are finally into the modern
+
+00:15:04.720 --> 00:15:07.240
+times modern times we can which we can
+
+00:15:07.240 --> 00:15:11.240
+Call 21st century the time that we live
+
+00:15:11.240 --> 00:15:14.160
+today and in the 21st century the rise
+
+00:15:14.160 --> 00:15:17.360
+of things like cloud computing and
+
+00:15:17.360 --> 00:15:20.079
+mobile devices and API based
+
+00:15:20.079 --> 00:15:23.120
+architectures they demanded Advanced
+
+00:15:23.120 --> 00:15:25.839
+authentication Frameworks none of the
+
+00:15:25.839 --> 00:15:27.839
+above authentication methods or
+
+00:15:27.839 --> 00:15:30.240
+Frameworks or principles were enough so
+
+00:15:30.240 --> 00:15:32.440
+we needed more advanced more technically
+
+00:15:32.440 --> 00:15:35.079
+robust implementations of authentication
+
+00:15:35.079 --> 00:15:37.800
+and during and because of those Demands
+
+00:15:37.800 --> 00:15:40.360
+a lot of different authentication
+
+00:15:40.360 --> 00:15:43.360
+components or authentication techniques
+
+00:15:43.360 --> 00:15:46.680
+emerged and among those we can say some
+
+00:15:46.680 --> 00:15:52.120
+of the important things are o o o 2
+
+00:15:52.120 --> 00:15:54.160
+these are the ones that we still use
+
+00:15:54.160 --> 00:15:56.000
+today and these are the most popular
+
+00:15:56.000 --> 00:15:57.959
+ones these are I'm just talking about
+
+00:15:57.959 --> 00:15:59.759
+the different comp components of
+
+00:15:59.759 --> 00:16:01.079
+authentication that we are going to
+
+00:16:01.079 --> 00:16:04.199
+discuss soon another thing is
+
+00:16:04.199 --> 00:16:08.680
+jwt's then we have zero trust
+
+00:16:08.680 --> 00:16:12.519
+architecture we also have for
+
+00:16:12.519 --> 00:16:15.360
+passwordless passwordless authentication
+
+00:16:15.360 --> 00:16:17.319
+system like uh web authentication
+
+00:16:17.319 --> 00:16:19.800
+eliminate passwords entirely relying on
+
+00:16:19.800 --> 00:16:21.839
+public key and private key stored in
+
+00:16:21.839 --> 00:16:25.160
+Hardware devices we'll discuss O2 n JWT
+
+00:16:25.160 --> 00:16:29.000
+shortly and then this and this is the
+
+00:16:29.000 --> 00:16:31.160
+time that we live now and this is what
+
+00:16:31.160 --> 00:16:34.040
+the future looks like as of now during
+
+00:16:34.040 --> 00:16:36.440
+the time I record this video we have a
+
+00:16:36.440 --> 00:16:39.680
+couple of candidates for the future of
+
+00:16:39.680 --> 00:16:41.360
+authentication world we have
+
+00:16:41.360 --> 00:16:43.920
+decentralized identity decentralized
+
+00:16:43.920 --> 00:16:46.399
+identity that that is created using
+
+00:16:46.399 --> 00:16:48.560
+popular Technologies like blockchain
+
+00:16:48.560 --> 00:16:51.920
+they they offer a they offer a lot of
+
+00:16:51.920 --> 00:16:53.600
+features robust features for
+
+00:16:53.600 --> 00:16:55.480
+authentication people are still they are
+
+00:16:55.480 --> 00:16:57.199
+still in early stages now and people are
+
+00:16:57.199 --> 00:16:59.519
+still experimenting they
+
+00:16:59.519 --> 00:17:02.040
+are promising and a potential candidate
+
+00:17:02.040 --> 00:17:04.039
+for future of authentication then the
+
+00:17:04.039 --> 00:17:06.760
+second is behavioral
+
+00:17:06.760 --> 00:17:09.880
+Biometrics we have this concept called
+
+00:17:09.880 --> 00:17:13.480
+post Quantum cryptography so post
+
+00:17:13.480 --> 00:17:15.439
+Quantum cryptography is basically the
+
+00:17:15.439 --> 00:17:18.559
+idea that once quantum computers start
+
+00:17:18.559 --> 00:17:21.079
+getting used heavily they are going to
+
+00:17:21.079 --> 00:17:23.319
+break all the cryptographic algorithms
+
+00:17:23.319 --> 00:17:26.160
+that we have now that provide the sense
+
+00:17:26.160 --> 00:17:28.960
+of security that we have that our data
+
+00:17:28.960 --> 00:17:31.640
+our passwords our sensitive data is
+
+00:17:31.640 --> 00:17:33.880
+secure because of these algorithms we
+
+00:17:33.880 --> 00:17:36.679
+have RSA and um different different
+
+00:17:36.679 --> 00:17:38.240
+types of public key private key
+
+00:17:38.240 --> 00:17:40.200
+algorithms that are very difficult to
+
+00:17:40.200 --> 00:17:43.600
+break with the hardware with the
+
+00:17:43.600 --> 00:17:46.400
+computation capability of systems that
+
+00:17:46.400 --> 00:17:49.160
+we possess today so once quantum
+
+00:17:49.160 --> 00:17:52.760
+computers get uh used heavily uh once
+
+00:17:52.760 --> 00:17:54.640
+they get common enough all these
+
+00:17:54.640 --> 00:17:56.360
+algorithms cryptographic algorithms they
+
+00:17:56.360 --> 00:17:58.200
+are going to break because quantum
+
+00:17:58.200 --> 00:18:01.400
+computers are very very very fast in
+
+00:18:01.400 --> 00:18:03.840
+terms of what you have today and these
+
+00:18:03.840 --> 00:18:05.760
+algorithms are not made for that this
+
+00:18:05.760 --> 00:18:07.760
+concept called post Quantum uh
+
+00:18:07.760 --> 00:18:10.080
+cryptography is basically cryptographic
+
+00:18:10.080 --> 00:18:11.880
+techniques that are even secure for
+
+00:18:11.880 --> 00:18:14.799
+quantum computers we already have some
+
+00:18:14.799 --> 00:18:16.840
+algorithms as of my knowledge and you
+
+00:18:16.840 --> 00:18:19.480
+can read up on that all in all this is
+
+00:18:19.480 --> 00:18:22.440
+pretty much all the historical context
+
+00:18:22.440 --> 00:18:24.440
+that we have of authentication in our
+
+00:18:24.440 --> 00:18:27.919
+knowledge with that let's move on to the
+
+00:18:27.919 --> 00:18:30.159
+technical part the interesting part that
+
+00:18:30.159 --> 00:18:32.200
+you as a backend engineer should have
+
+00:18:32.200 --> 00:18:34.120
+the knowledge of before I jump into
+
+00:18:34.120 --> 00:18:37.039
+authentication I want to introduce three
+
+00:18:37.039 --> 00:18:39.880
+components that we are going to discuss
+
+00:18:39.880 --> 00:18:42.720
+again and again uh in this whole video
+
+00:18:42.720 --> 00:18:45.000
+so I feel it's better to introduce them
+
+00:18:45.000 --> 00:18:47.039
+right now before we start anything so
+
+00:18:47.039 --> 00:18:49.080
+that you have some kind of context or
+
+00:18:49.080 --> 00:18:50.880
+some kind of familiarity when you hear
+
+00:18:50.880 --> 00:18:53.000
+them and these three are very important
+
+00:18:53.000 --> 00:18:54.480
+in all the authentication on
+
+00:18:54.480 --> 00:18:56.280
+authorization flows though they are
+
+00:18:56.280 --> 00:18:59.280
+sessions J WTS
+
+00:18:59.280 --> 00:19:01.919
+cookies and we'll discuss what are they
+
+00:19:01.919 --> 00:19:04.520
+let's start with sessions when the web
+
+00:19:04.520 --> 00:19:07.720
+started when the whole internet game
+
+00:19:07.720 --> 00:19:09.840
+started
+
+00:19:09.840 --> 00:19:13.520
+HTTP protocol that we have that we use
+
+00:19:13.520 --> 00:19:15.480
+for our client server communication if
+
+00:19:15.480 --> 00:19:17.600
+you have watched my HTTP video then
+
+00:19:17.600 --> 00:19:19.360
+you'll understand what I'm talking about
+
+00:19:19.360 --> 00:19:23.120
+HTTP emerged as the backbone of all the
+
+00:19:23.120 --> 00:19:25.600
+commun communications between client and
+
+00:19:25.600 --> 00:19:31.200
+servers and by Design by Design sttp was
+
+00:19:31.200 --> 00:19:34.520
+stateless stateless stateless which
+
+00:19:34.520 --> 00:19:37.360
+basically means HTTP treated every
+
+00:19:37.360 --> 00:19:40.320
+request as an isolated interaction so it
+
+00:19:40.320 --> 00:19:42.760
+did not remember what was what was your
+
+00:19:42.760 --> 00:19:45.320
+previous request every request had
+
+00:19:45.320 --> 00:19:47.559
+enough and all the information that the
+
+00:19:47.559 --> 00:19:49.440
+server needed to perform the business
+
+00:19:49.440 --> 00:19:51.440
+logic that's what it basically means for
+
+00:19:51.440 --> 00:19:54.640
+a stateless protocol it has it had or it
+
+00:19:54.640 --> 00:19:58.159
+has no memory of any past exchanges and
+
+00:19:58.159 --> 00:20:01.120
+this was enough and this was ideal even
+
+00:20:01.120 --> 00:20:04.039
+for the earlier web the web that we
+
+00:20:04.039 --> 00:20:06.320
+started with which mostly consisted of
+
+00:20:06.320 --> 00:20:10.039
+static Pages static images and data that
+
+00:20:10.039 --> 00:20:12.640
+people mostly read about just you look
+
+00:20:12.640 --> 00:20:14.360
+at a website you read something and you
+
+00:20:14.360 --> 00:20:18.280
+move on rable data static data that we
+
+00:20:18.280 --> 00:20:21.880
+can call and people did not need
+
+00:20:21.880 --> 00:20:24.120
+continuity people did not need memory
+
+00:20:24.120 --> 00:20:26.960
+between different requests that was not
+
+00:20:26.960 --> 00:20:29.559
+a need when it was designed
+
+00:20:29.559 --> 00:20:33.080
+however however when we evolved as the
+
+00:20:33.080 --> 00:20:36.400
+web transitioned into Dynamic content
+
+00:20:36.400 --> 00:20:39.400
+and it happened very soon and when it
+
+00:20:39.400 --> 00:20:41.320
+evolved into Dynamic content the
+
+00:20:41.320 --> 00:20:44.360
+statelessness statelessness of HTTP
+
+00:20:44.360 --> 00:20:47.440
+became a bottleneck how because we had
+
+00:20:47.440 --> 00:20:49.480
+different types of websites a highly
+
+00:20:49.480 --> 00:20:51.360
+interactive websites websites like
+
+00:20:51.360 --> 00:20:53.799
+e-commerce sites which need to remember
+
+00:20:53.799 --> 00:20:56.840
+what are the items in your cart that is
+
+00:20:56.840 --> 00:20:58.799
+one example of the interaction or How
+
+00:20:58.799 --> 00:21:01.120
+could a user remain logged in while
+
+00:21:01.120 --> 00:21:03.440
+navigating between different pages that
+
+00:21:03.440 --> 00:21:06.679
+was another uh need and these questions
+
+00:21:06.679 --> 00:21:08.960
+marked the beginning of stateful
+
+00:21:08.960 --> 00:21:11.799
+interactions in the web stateful
+
+00:21:11.799 --> 00:21:13.840
+interactions it was the need for
+
+00:21:13.840 --> 00:21:15.799
+stateful interactions otherwise modern
+
+00:21:15.799 --> 00:21:19.279
+websites modern needs of Technology was
+
+00:21:19.279 --> 00:21:21.960
+not uh met that's why we needed the web
+
+00:21:21.960 --> 00:21:26.120
+to be stateful which HTTP was not and
+
+00:21:26.120 --> 00:21:29.520
+that's why the concept of session came
+
+00:21:29.520 --> 00:21:32.960
+into play a session basically provided a
+
+00:21:32.960 --> 00:21:35.880
+way to establish temporary server side
+
+00:21:35.880 --> 00:21:39.760
+context for each user and it has some
+
+00:21:39.760 --> 00:21:41.960
+kind of memory about the user that the
+
+00:21:41.960 --> 00:21:45.200
+server can have to remember the user
+
+00:21:45.200 --> 00:21:47.320
+when the user makes a request next time
+
+00:21:47.320 --> 00:21:50.320
+so how did it work first part was
+
+00:21:50.320 --> 00:21:53.200
+session creation when a user logged in
+
+00:21:53.200 --> 00:21:56.720
+the server created a unique session ID
+
+00:21:56.720 --> 00:21:59.279
+and it stored it along alongside the
+
+00:21:59.279 --> 00:22:01.200
+relevant user data whatever the users's
+
+00:22:01.200 --> 00:22:03.320
+role name whatever the data the server
+
+00:22:03.320 --> 00:22:05.440
+needed uh to do different kinds of
+
+00:22:05.440 --> 00:22:08.200
+operation again and again it stored it
+
+00:22:08.200 --> 00:22:10.919
+with the session ID whatever the cart
+
+00:22:10.919 --> 00:22:12.720
+items of the user is all those
+
+00:22:12.720 --> 00:22:14.559
+information that the server needed
+
+00:22:14.559 --> 00:22:17.480
+repeatedly it stored it in a persistent
+
+00:22:17.480 --> 00:22:20.240
+store it can be a database or it can be
+
+00:22:20.240 --> 00:22:23.400
+a redis store which is a inmemory uh
+
+00:22:23.400 --> 00:22:25.279
+persistent store compared to database
+
+00:22:25.279 --> 00:22:27.880
+which is a file based persistent store
+
+00:22:27.880 --> 00:22:30.360
+so the server stored the session ID with
+
+00:22:30.360 --> 00:22:34.400
+all the user data the cart items or
+
+00:22:34.400 --> 00:22:36.600
+whether the user is authenticated or not
+
+00:22:36.600 --> 00:22:38.360
+all these different kinds of information
+
+00:22:38.360 --> 00:22:39.960
+with the session ID is stored in some
+
+00:22:39.960 --> 00:22:42.559
+kind of persistent store and the second
+
+00:22:42.559 --> 00:22:43.360
+phase
+
+00:22:43.360 --> 00:22:47.799
+is the session ID this key unique key
+
+00:22:47.799 --> 00:22:49.960
+was sent to the client which is a
+
+00:22:49.960 --> 00:22:51.960
+browser the server is somewhere in the
+
+00:22:51.960 --> 00:22:55.000
+remote it's it is somewhere in the cloud
+
+00:22:55.000 --> 00:22:57.120
+and the session ID is sent to the user
+
+00:22:57.120 --> 00:23:00.279
+which on a browser as a cookie we will
+
+00:23:00.279 --> 00:23:02.760
+see what a cookie is but it is sent to
+
+00:23:02.760 --> 00:23:05.360
+the user as a cookie and all the
+
+00:23:05.360 --> 00:23:07.919
+requests and all the requests that the
+
+00:23:07.919 --> 00:23:10.120
+client made after that after the session
+
+00:23:10.120 --> 00:23:13.279
+being created included that cookie with
+
+00:23:13.279 --> 00:23:16.480
+those requests so that the cookie can
+
+00:23:16.480 --> 00:23:18.640
+have the session ID and using this
+
+00:23:18.640 --> 00:23:21.159
+session ID server can fetch this
+
+00:23:21.159 --> 00:23:23.200
+information all the cart items users
+
+00:23:23.200 --> 00:23:25.279
+data from this persistent store it can
+
+00:23:25.279 --> 00:23:27.840
+be redes or itav so basically this
+
+00:23:27.840 --> 00:23:31.159
+session IDE enable the web to have some
+
+00:23:31.159 --> 00:23:33.240
+kind of memory enable the servers to
+
+00:23:33.240 --> 00:23:35.760
+have some kind of memory for the sake of
+
+00:23:35.760 --> 00:23:38.720
+the user for the sake of the client and
+
+00:23:38.720 --> 00:23:41.720
+in the third phase you can say these
+
+00:23:41.720 --> 00:23:44.679
+sessions were short lift which means
+
+00:23:44.679 --> 00:23:47.840
+they had an expired date so let's say if
+
+00:23:47.840 --> 00:23:50.520
+the session's expired date is 15 minutes
+
+00:23:50.520 --> 00:23:53.039
+so after 15 minutes the user sends this
+
+00:23:53.039 --> 00:23:54.799
+session ID to the server and they are
+
+00:23:54.799 --> 00:23:56.640
+expired so the server creates another
+
+00:23:56.640 --> 00:23:58.799
+session and sends the session ID stores
+
+00:23:58.799 --> 00:24:00.400
+the user data in the persistance store
+
+00:24:00.400 --> 00:24:03.400
+and that's how it works again and again
+
+00:24:03.400 --> 00:24:05.640
+that's how this whole session thing
+
+00:24:05.640 --> 00:24:09.679
+works and initially initially sessions
+
+00:24:09.679 --> 00:24:12.919
+started with file based sessions those
+
+00:24:12.919 --> 00:24:15.400
+were the early session implementations
+
+00:24:15.400 --> 00:24:18.000
+and that stored data in files on the
+
+00:24:18.000 --> 00:24:20.799
+server even though they were simple that
+
+00:24:20.799 --> 00:24:22.960
+approach suffered from scality issues as
+
+00:24:22.960 --> 00:24:26.440
+the number of users grew and server
+
+00:24:26.440 --> 00:24:29.440
+started to implements implement database
+
+00:24:29.440 --> 00:24:31.760
+packed sessions to handle large user
+
+00:24:31.760 --> 00:24:34.799
+bases and to make the server scalable
+
+00:24:34.799 --> 00:24:36.720
+sessions data moved to databases which
+
+00:24:36.720 --> 00:24:38.799
+provided faster lookups and persistent
+
+00:24:38.799 --> 00:24:41.320
+storage across server restarts that data
+
+00:24:41.320 --> 00:24:43.120
+stored in the databases and even though
+
+00:24:43.120 --> 00:24:45.799
+the server restarted the session became
+
+00:24:45.799 --> 00:24:47.960
+available the session stayed available
+
+00:24:47.960 --> 00:24:52.120
+to the server and eventually we remove
+
+00:24:52.120 --> 00:24:56.080
+we move to distributed architectures and
+
+00:24:56.080 --> 00:24:59.279
+during this era the session storage the
+
+00:24:59.279 --> 00:25:01.200
+persistent Store where the servers
+
+00:25:01.200 --> 00:25:02.840
+stored the sessions and the users
+
+00:25:02.840 --> 00:25:05.240
+information move to distributed storage
+
+00:25:05.240 --> 00:25:07.720
+distributed storage like that we have
+
+00:25:07.720 --> 00:25:10.480
+redis which is a inmemory store inmemory
+
+00:25:10.480 --> 00:25:12.799
+store basically means storing data in
+
+00:25:12.799 --> 00:25:15.720
+Ram compared to hard disk that's a on
+
+00:25:15.720 --> 00:25:19.120
+line explanation or mcast which is also
+
+00:25:19.120 --> 00:25:21.200
+another in memory store and servers
+
+00:25:21.200 --> 00:25:23.720
+started to use these these were
+
+00:25:23.720 --> 00:25:25.600
+comparatively faster as compared to DB
+
+00:25:25.600 --> 00:25:27.200
+lookups because they were in memory
+
+00:25:27.200 --> 00:25:30.679
+stores so that's how of the uh storage
+
+00:25:30.679 --> 00:25:32.840
+evolution of sessions happened and we
+
+00:25:32.840 --> 00:25:35.919
+still use sessions even today for the
+
+00:25:35.919 --> 00:25:38.320
+same purpose to provide some kind of
+
+00:25:38.320 --> 00:25:41.520
+memory to our servers moving on then we
+
+00:25:41.520 --> 00:25:46.559
+have is jws and this is a very popular
+
+00:25:46.559 --> 00:25:48.679
+technology in the current times these
+
+00:25:48.679 --> 00:25:51.200
+are very popular and we will see why
+
+00:25:51.200 --> 00:25:53.720
+they become popular what are the
+
+00:25:53.720 --> 00:25:55.960
+advantages that they offered as compared
+
+00:25:55.960 --> 00:25:58.600
+to our traditional session based uh
+
+00:25:58.600 --> 00:26:00.480
+authentication approach what are the
+
+00:26:00.480 --> 00:26:03.080
+additional benefits of using jts that
+
+00:26:03.080 --> 00:26:06.200
+cause their popularity so continuing our
+
+00:26:06.200 --> 00:26:09.399
+earlier session discussion by the mid
+
+00:26:09.399 --> 00:26:12.880
+2000s by the mid 2000s web applications
+
+00:26:12.880 --> 00:26:17.360
+grown into globally distributed systems
+
+00:26:17.360 --> 00:26:20.520
+and stateful systems stateful systems
+
+00:26:20.520 --> 00:26:22.600
+even though they were effective they
+
+00:26:22.600 --> 00:26:27.240
+caused a bottle link because first thing
+
+00:26:27.240 --> 00:26:29.960
+memory maintaining session data for
+
+00:26:29.960 --> 00:26:33.120
+millions of users became costly so we
+
+00:26:33.120 --> 00:26:34.760
+right now we are talking about what led
+
+00:26:34.760 --> 00:26:37.399
+to the emergence of gilies so first
+
+00:26:37.399 --> 00:26:40.240
+thing is retaining session data for
+
+00:26:40.240 --> 00:26:41.919
+thousands and millions and billions of
+
+00:26:41.919 --> 00:26:44.320
+users became a large overhead for a lot
+
+00:26:44.320 --> 00:26:48.679
+of servers second thing is
+
+00:26:48.679 --> 00:26:50.679
+replication what this means is in
+
+00:26:50.679 --> 00:26:53.080
+distributed architectures synchronizing
+
+00:26:53.080 --> 00:26:56.080
+session data across servers or regions
+
+00:26:56.080 --> 00:26:58.640
+one server could be in one part of the
+
+00:26:58.640 --> 00:27:00.399
+World another server could be in the
+
+00:27:00.399 --> 00:27:01.799
+opposite part of the world so
+
+00:27:01.799 --> 00:27:04.799
+synchronizing the user data across these
+
+00:27:04.799 --> 00:27:07.399
+servers from different regions introduce
+
+00:27:07.399 --> 00:27:09.559
+latency so the authentication flow
+
+00:27:09.559 --> 00:27:12.279
+introduced latency which is basically
+
+00:27:12.279 --> 00:27:14.919
+means delays in authenticating the user
+
+00:27:14.919 --> 00:27:17.480
+and consistency challenges because of
+
+00:27:17.480 --> 00:27:21.039
+the synchronizing need and that led to
+
+00:27:21.039 --> 00:27:22.760
+the birth of
+
+00:27:22.760 --> 00:27:24.480
+gwts
+
+00:27:24.480 --> 00:27:28.240
+JWT because developers sought a solution
+
+00:27:28.240 --> 00:27:30.360
+that could offload state from the server
+
+00:27:30.360 --> 00:27:33.679
+while maintaining security and integrity
+
+00:27:33.679 --> 00:27:37.240
+that's what people came up with jws jws
+
+00:27:37.240 --> 00:27:39.840
+which were formalized in the
+
+00:27:39.840 --> 00:27:43.679
+2015 were a stateless mechanism
+
+00:27:43.679 --> 00:27:46.559
+stateless this is the word to focus on
+
+00:27:46.559 --> 00:27:49.200
+stateless there is stateless mechanism
+
+00:27:49.200 --> 00:27:51.960
+for transferring claims we'll see what
+
+00:27:51.960 --> 00:27:54.720
+claims are shortly transferring claims
+
+00:27:54.720 --> 00:27:57.080
+in a stateless manner between different
+
+00:27:57.080 --> 00:27:59.360
+parties let's say two systems
+
+00:27:59.360 --> 00:28:02.000
+transfering claims in a stateless manner
+
+00:28:02.000 --> 00:28:05.159
+between two parties or two systems and
+
+00:28:05.159 --> 00:28:07.640
+the key Innovation here was
+
+00:28:07.640 --> 00:28:11.279
+selfcontained JWT s
+
+00:28:11.279 --> 00:28:14.799
+selfcontained tokens JWT tokens contain
+
+00:28:14.799 --> 00:28:17.600
+user data stuff like user ID their role
+
+00:28:17.600 --> 00:28:20.279
+and the cryptographic signatures in one
+
+00:28:20.279 --> 00:28:23.559
+token which are base 64 encoded if we go
+
+00:28:23.559 --> 00:28:28.440
+to the website called JWT doio
+
+00:28:28.440 --> 00:28:30.799
+we can take a look at what a JT looks
+
+00:28:30.799 --> 00:28:33.279
+like okay so this is what a JWT looks
+
+00:28:33.279 --> 00:28:36.279
+like this is the whole base 64 encoded
+
+00:28:36.279 --> 00:28:41.480
+JWT string and JWT has three parts so to
+
+00:28:41.480 --> 00:28:43.600
+get a high level idea we can look at the
+
+00:28:43.600 --> 00:28:46.760
+parts which are first part is the header
+
+00:28:46.760 --> 00:28:49.960
+the header basically specifies metadata
+
+00:28:49.960 --> 00:28:53.399
+metadata such as the signing algorithm
+
+00:28:53.399 --> 00:28:57.399
+which can help uh the server to get some
+
+00:28:57.399 --> 00:28:58.919
+information on what was the signing
+
+00:28:58.919 --> 00:29:01.399
+algorithm that is used while the J was
+
+00:29:01.399 --> 00:29:03.919
+being created so the first part the
+
+00:29:03.919 --> 00:29:06.200
+header basically contains metadata about
+
+00:29:06.200 --> 00:29:08.480
+the JWT itself stuff like the signing
+
+00:29:08.480 --> 00:29:11.159
+algorithm and the second part which is
+
+00:29:11.159 --> 00:29:14.080
+the payload data the data of the user
+
+00:29:14.080 --> 00:29:16.799
+the data that we store in the JWT the
+
+00:29:16.799 --> 00:29:19.679
+data that we actually need this also has
+
+00:29:19.679 --> 00:29:21.679
+some kind of format that we typically
+
+00:29:21.679 --> 00:29:26.080
+follow so the first thing is Sub sub is
+
+00:29:26.080 --> 00:29:28.799
+the field where we usually store the
+
+00:29:28.799 --> 00:29:31.080
+users ID we store the user ID and the
+
+00:29:31.080 --> 00:29:34.159
+user ID can be in any context it can be
+
+00:29:34.159 --> 00:29:37.080
+user ID uh from your database it can be
+
+00:29:37.080 --> 00:29:39.640
+user ID from an au provider it can be
+
+00:29:39.640 --> 00:29:42.200
+any user ID from any context this is
+
+00:29:42.200 --> 00:29:44.919
+just a storage mechanism right you store
+
+00:29:44.919 --> 00:29:47.399
+the user ID of the user in the sub field
+
+00:29:47.399 --> 00:29:50.200
+in the IAT field this stores when the
+
+00:29:50.200 --> 00:29:53.840
+JWT was issued that is the information
+
+00:29:53.840 --> 00:29:56.440
+the I field stores which means basically
+
+00:29:56.440 --> 00:29:58.519
+means issued at that's the full form of
+
+00:29:58.519 --> 00:30:01.000
+IAT and then we have optional Fields you
+
+00:30:01.000 --> 00:30:03.440
+can store the name of the user and the
+
+00:30:03.440 --> 00:30:05.159
+role of the user whether the user is an
+
+00:30:05.159 --> 00:30:08.519
+admin is a member or it is a role of
+
+00:30:08.519 --> 00:30:10.919
+editor or a viewer or writer whatever
+
+00:30:10.919 --> 00:30:12.880
+the role is you can store information
+
+00:30:12.880 --> 00:30:14.159
+like like that different kinds of
+
+00:30:14.159 --> 00:30:16.559
+information in different kinds of fields
+
+00:30:16.559 --> 00:30:19.279
+inside the payload this is the part
+
+00:30:19.279 --> 00:30:21.279
+where you can store information and the
+
+00:30:21.279 --> 00:30:24.440
+last part is the signature of the JWT to
+
+00:30:24.440 --> 00:30:26.600
+verify that whether you are the one who
+
+00:30:26.600 --> 00:30:28.519
+issued it whether this data has been
+
+00:30:28.519 --> 00:30:31.000
+tampered or not right and you can do
+
+00:30:31.000 --> 00:30:33.440
+that with a secret key that you can
+
+00:30:33.440 --> 00:30:36.120
+generate and keepy for yourself only you
+
+00:30:36.120 --> 00:30:37.960
+have an access to it if someone makes
+
+00:30:37.960 --> 00:30:41.640
+any change to the JWT and you verify
+
+00:30:41.640 --> 00:30:43.519
+that JWT with your secret key then the
+
+00:30:43.519 --> 00:30:45.600
+validation will fail because someone
+
+00:30:45.600 --> 00:30:48.640
+made some changes to the JWT and it is
+
+00:30:48.640 --> 00:30:51.159
+not tamper proof anymore and now you
+
+00:30:51.159 --> 00:30:54.519
+know that so that is not a JWT valid JWT
+
+00:30:54.519 --> 00:30:57.559
+anymore that's how you can verify users
+
+00:30:57.559 --> 00:31:00.080
+data in in a stateless manner now you
+
+00:31:00.080 --> 00:31:01.880
+don't have to store the session
+
+00:31:01.880 --> 00:31:03.880
+information anymore whole session
+
+00:31:03.880 --> 00:31:06.080
+verification mechanism just became
+
+00:31:06.080 --> 00:31:08.039
+stateless it it happens with every
+
+00:31:08.039 --> 00:31:10.279
+request it is very lightweight and saves
+
+00:31:10.279 --> 00:31:12.600
+a lot of storage cost so these are the
+
+00:31:12.600 --> 00:31:16.159
+advantages that jws offered that made a
+
+00:31:16.159 --> 00:31:17.559
+lot of things in the authentication
+
+00:31:17.559 --> 00:31:19.919
+workflows very simple the first thing
+
+00:31:19.919 --> 00:31:20.799
+was
+
+00:31:20.799 --> 00:31:24.000
+statelessness which basically enabled no
+
+00:31:24.000 --> 00:31:27.080
+server side storage costs second thing
+
+00:31:27.080 --> 00:31:28.919
+was scalability
+
+00:31:28.919 --> 00:31:31.720
+scalability scalability basically means
+
+00:31:31.720 --> 00:31:33.399
+a lot of servers these days use the
+
+00:31:33.399 --> 00:31:35.039
+microservice architecture and
+
+00:31:35.039 --> 00:31:38.159
+distributed architecture and which means
+
+00:31:38.159 --> 00:31:40.919
+a cookie issued from one server cannot
+
+00:31:40.919 --> 00:31:43.639
+be used for a server which is in another
+
+00:31:43.639 --> 00:31:45.799
+domain as a in a microservice
+
+00:31:45.799 --> 00:31:49.000
+architecture so using technology such as
+
+00:31:49.000 --> 00:31:52.679
+JWT enabled a client to send the JWT to
+
+00:31:52.679 --> 00:31:54.200
+different different servers and all the
+
+00:31:54.200 --> 00:31:57.080
+servers will have the secret key of the
+
+00:31:57.080 --> 00:32:00.960
+JWT using which they can decode the jwd
+
+00:32:00.960 --> 00:32:04.480
+and verify the users's identity for now
+
+00:32:04.480 --> 00:32:06.880
+a lot of servers a server can be scaled
+
+00:32:06.880 --> 00:32:09.760
+to a lot of instances and they won't
+
+00:32:09.760 --> 00:32:12.360
+have to worry about user authentication
+
+00:32:12.360 --> 00:32:14.399
+anymore all the servers can do the user
+
+00:32:14.399 --> 00:32:16.840
+authentication at the same time using a
+
+00:32:16.840 --> 00:32:19.519
+shared secret key and that was one of
+
+00:32:19.519 --> 00:32:22.519
+the major benefits of gwts which and the
+
+00:32:22.519 --> 00:32:25.000
+third thing is the portability and
+
+00:32:25.000 --> 00:32:27.000
+because because of the lightweight
+
+00:32:27.000 --> 00:32:28.519
+nature because of the URL friendly
+
+00:32:28.519 --> 00:32:30.919
+nature because of the base 64 encoding
+
+00:32:30.919 --> 00:32:33.919
+string format jwt's could be passed
+
+00:32:33.919 --> 00:32:36.159
+between different systems they could be
+
+00:32:36.159 --> 00:32:37.760
+stored in local storage even though you
+
+00:32:37.760 --> 00:32:39.320
+should not do that they should they
+
+00:32:39.320 --> 00:32:42.080
+could be stored in cookies and a lot of
+
+00:32:42.080 --> 00:32:45.000
+different Limited Space storage systems
+
+00:32:45.000 --> 00:32:46.799
+they're very portable you can send them
+
+00:32:46.799 --> 00:32:49.159
+in url values and a lot of other
+
+00:32:49.159 --> 00:32:51.519
+advantages that JWT is offered in terms
+
+00:32:51.519 --> 00:32:54.760
+of portability and on top of that they
+
+00:32:54.760 --> 00:32:57.240
+also introduced some challenges One
+
+00:32:57.240 --> 00:33:01.320
+Challenge was token the the of token
+
+00:33:01.320 --> 00:33:04.880
+since JWT was stateless it was stateless
+
+00:33:04.880 --> 00:33:07.720
+there was no stored mechanism that the
+
+00:33:07.720 --> 00:33:10.679
+server used to uh validate the user's
+
+00:33:10.679 --> 00:33:14.120
+identity if someone has access to your
+
+00:33:14.120 --> 00:33:17.360
+JWT now they can impersonate as you they
+
+00:33:17.360 --> 00:33:21.320
+can use your JWT to perform actions on
+
+00:33:21.320 --> 00:33:23.320
+behalf of you that is the one
+
+00:33:23.320 --> 00:33:26.480
+disadvantage of gwts and there is no
+
+00:33:26.480 --> 00:33:29.679
+mechanism from the side to invalidate
+
+00:33:29.679 --> 00:33:33.120
+that token until it expired manually
+
+00:33:33.120 --> 00:33:37.519
+unless unless the server changed its
+
+00:33:37.519 --> 00:33:40.919
+secret the secret using which the server
+
+00:33:40.919 --> 00:33:44.159
+verified all the users now the problem
+
+00:33:44.159 --> 00:33:46.080
+with that is if the server changes the
+
+00:33:46.080 --> 00:33:49.159
+secret to invalidate one token now all
+
+00:33:49.159 --> 00:33:52.200
+the users of that platform of that
+
+00:33:52.200 --> 00:33:55.039
+system will have to login again and get
+
+00:33:55.039 --> 00:33:57.320
+new jws just because the server wanted
+
+00:33:57.320 --> 00:34:00.519
+to in validate token of one user that
+
+00:34:00.519 --> 00:34:03.120
+was one thing second thing was
+
+00:34:03.120 --> 00:34:05.519
+revocation so for some reason if the
+
+00:34:05.519 --> 00:34:08.280
+server wanted to to revoke some users
+
+00:34:08.280 --> 00:34:11.159
+access or some users uh access to the
+
+00:34:11.159 --> 00:34:13.399
+platform or access uh in different
+
+00:34:13.399 --> 00:34:15.679
+systems the server could not do that
+
+00:34:15.679 --> 00:34:19.159
+because jws since they are stateless you
+
+00:34:19.159 --> 00:34:22.639
+have no way to track the status of a JWT
+
+00:34:22.639 --> 00:34:24.839
+token until they are expired you cannot
+
+00:34:24.839 --> 00:34:26.919
+really do anything so these are the two
+
+00:34:26.919 --> 00:34:30.159
+major dis advantages that came up
+
+00:34:30.159 --> 00:34:33.440
+because of jts because of the use of jws
+
+00:34:33.440 --> 00:34:36.440
+even though these days we found some
+
+00:34:36.440 --> 00:34:38.320
+kind of solution for that for example
+
+00:34:38.320 --> 00:34:40.520
+for the first thing and the second thing
+
+00:34:40.520 --> 00:34:43.320
+together we use a hybrid approach of
+
+00:34:43.320 --> 00:34:46.599
+using gwts so using a hybrid approach
+
+00:34:46.599 --> 00:34:49.079
+again raises some questions first I'll
+
+00:34:49.079 --> 00:34:51.440
+tell you what a hybrid approach is which
+
+00:34:51.440 --> 00:34:53.760
+he came up with to beat the above two
+
+00:34:53.760 --> 00:34:57.280
+advantages so this is how it works the
+
+00:34:57.280 --> 00:35:00.160
+user logs in and the server sends it a
+
+00:35:00.160 --> 00:35:03.240
+token a JWT token which the user stores
+
+00:35:03.240 --> 00:35:05.920
+in its system okay and with every
+
+00:35:05.920 --> 00:35:07.640
+subsequent request to the server the
+
+00:35:07.640 --> 00:35:09.839
+user sends a JWT in either a
+
+00:35:09.839 --> 00:35:12.720
+authorization header or in any other
+
+00:35:12.720 --> 00:35:15.400
+form or a quicky or anything okay and
+
+00:35:15.400 --> 00:35:17.680
+that's how the server gets the JWT it
+
+00:35:17.680 --> 00:35:21.160
+verifies the JWT with its secret key and
+
+00:35:21.160 --> 00:35:23.960
+make sure the user has proper uh access
+
+00:35:23.960 --> 00:35:26.560
+or it can identify the user that's how
+
+00:35:26.560 --> 00:35:28.240
+it works in a JW
+
+00:35:28.240 --> 00:35:31.520
+based workflow so in the hybrid approach
+
+00:35:31.520 --> 00:35:34.160
+what we do is we combine statelessness
+
+00:35:34.160 --> 00:35:37.240
+with statefulness what that means is in
+
+00:35:37.240 --> 00:35:40.400
+a jwd typical workflow we don't make an
+
+00:35:40.400 --> 00:35:44.000
+additional lookup in our storage the
+
+00:35:44.000 --> 00:35:46.160
+storage could be a database lookup or a
+
+00:35:46.160 --> 00:35:49.200
+inmemory lookup like redis or mcash we
+
+00:35:49.200 --> 00:35:52.839
+don't do that we verify the JWT with a
+
+00:35:52.839 --> 00:35:55.200
+secret key and we find out who the user
+
+00:35:55.200 --> 00:35:57.040
+is using the user ID that is stored
+
+00:35:57.040 --> 00:36:00.280
+inside the J WT that's it we don't do
+
+00:36:00.280 --> 00:36:03.359
+any additional storage lookup now in the
+
+00:36:03.359 --> 00:36:05.800
+hybrid approach what happens after you
+
+00:36:05.800 --> 00:36:09.520
+verify the gwts after you uh have the
+
+00:36:09.520 --> 00:36:12.560
+verification step passed you maintain a
+
+00:36:12.560 --> 00:36:15.560
+blacklist of gwts in your persistance
+
+00:36:15.560 --> 00:36:17.760
+storage again it could be a database
+
+00:36:17.760 --> 00:36:20.079
+call or a inmemory call for redis or
+
+00:36:20.079 --> 00:36:23.880
+mcast and using that you can temporarily
+
+00:36:23.880 --> 00:36:26.599
+block some users revoke access for some
+
+00:36:26.599 --> 00:36:30.079
+users uh in case of some users account
+
+00:36:30.079 --> 00:36:33.160
+being hacked or some user doing some
+
+00:36:33.160 --> 00:36:36.119
+malicious activity you can temporarily
+
+00:36:36.119 --> 00:36:39.640
+block their access using a blacklist now
+
+00:36:39.640 --> 00:36:42.079
+the question it raises is the whole
+
+00:36:42.079 --> 00:36:45.000
+point of using JWT was the statelessness
+
+00:36:45.000 --> 00:36:47.119
+and if you are doing a persistent
+
+00:36:47.119 --> 00:36:49.599
+storage lookup for checking the validity
+
+00:36:49.599 --> 00:36:52.480
+of the jwd why not do the statefulness
+
+00:36:52.480 --> 00:36:55.280
+why not do the stateful approach in the
+
+00:36:55.280 --> 00:36:57.599
+first place which can provide this
+
+00:36:57.599 --> 00:37:00.560
+advantage and it is considered more
+
+00:37:00.560 --> 00:37:03.400
+secure so these are the kinds of
+
+00:37:03.400 --> 00:37:06.280
+questions that we frequently see uh in
+
+00:37:06.280 --> 00:37:08.480
+the industry typically the advice is
+
+00:37:08.480 --> 00:37:10.560
+don't think about all these different
+
+00:37:10.560 --> 00:37:12.599
+authentication strategies and all go
+
+00:37:12.599 --> 00:37:15.800
+with a Au provider we have a lot of
+
+00:37:15.800 --> 00:37:17.440
+different different types of
+
+00:37:17.440 --> 00:37:19.599
+authentication providers we have ozero
+
+00:37:19.599 --> 00:37:22.160
+we have the modern Alternatives like
+
+00:37:22.160 --> 00:37:24.280
+Clerk and all that's their headache
+
+00:37:24.280 --> 00:37:25.839
+that's their headache to worry about
+
+00:37:25.839 --> 00:37:28.359
+what technologies what components of
+
+00:37:28.359 --> 00:37:30.000
+authentication to use which is more
+
+00:37:30.000 --> 00:37:32.160
+secure which is a more secure way which
+
+00:37:32.160 --> 00:37:33.960
+are more secure techniques and
+
+00:37:33.960 --> 00:37:35.599
+everything the starting from the
+
+00:37:35.599 --> 00:37:38.240
+algorithm to Hash to salt all the
+
+00:37:38.240 --> 00:37:39.560
+different parts all the different
+
+00:37:39.560 --> 00:37:41.760
+headaches of authentication which which
+
+00:37:41.760 --> 00:37:44.480
+creates a secure authentication system
+
+00:37:44.480 --> 00:37:45.960
+that's their headache it's very
+
+00:37:45.960 --> 00:37:48.160
+important if you are building a medium
+
+00:37:48.160 --> 00:37:52.319
+to a largly complex system it's a good
+
+00:37:52.319 --> 00:37:55.280
+idea to go with an external o provider
+
+00:37:55.280 --> 00:37:56.800
+even though it's it's a good idea if
+
+00:37:56.800 --> 00:37:58.680
+you're learning backend engineering to
+
+00:37:58.680 --> 00:38:00.800
+implement your own o understand how the
+
+00:38:00.800 --> 00:38:03.480
+different parts work and understand the
+
+00:38:03.480 --> 00:38:06.160
+tradeoffs understand the advantages and
+
+00:38:06.160 --> 00:38:09.400
+disadvantages everything after that in a
+
+00:38:09.400 --> 00:38:12.079
+production system go with au provider go
+
+00:38:12.079 --> 00:38:14.200
+with an O provider unless you're very
+
+00:38:14.200 --> 00:38:16.240
+confident about your authentication
+
+00:38:16.240 --> 00:38:18.520
+workflows okay that is my two sents
+
+00:38:18.520 --> 00:38:20.800
+about what you should do with all this
+
+00:38:20.800 --> 00:38:22.480
+confusion about what is right what is
+
+00:38:22.480 --> 00:38:24.400
+not and all and the third thing that we
+
+00:38:24.400 --> 00:38:26.920
+have is Cookie and we have already
+
+00:38:26.920 --> 00:38:29.200
+discussed and talked about using cookies
+
+00:38:29.200 --> 00:38:31.839
+in in the earlier two examples for
+
+00:38:31.839 --> 00:38:33.400
+example in the session based
+
+00:38:33.400 --> 00:38:35.720
+authentication uh first I'll explain
+
+00:38:35.720 --> 00:38:37.920
+what a cookie is Cookie is basically
+
+00:38:37.920 --> 00:38:41.319
+some way of storing a piece of
+
+00:38:41.319 --> 00:38:44.119
+information it can be any string any
+
+00:38:44.119 --> 00:38:46.480
+value it is one way of storing this
+
+00:38:46.480 --> 00:38:48.880
+information in a user's browser from the
+
+00:38:48.880 --> 00:38:51.160
+server side that is the important part
+
+00:38:51.160 --> 00:38:55.000
+using cookies using cookies servers now
+
+00:38:55.000 --> 00:38:58.160
+can store some information in client
+
+00:38:58.160 --> 00:39:00.520
+browsers from this side so this is a
+
+00:39:00.520 --> 00:39:02.400
+very nice features uh offered by
+
+00:39:02.400 --> 00:39:05.400
+browsers so using the HTTP request
+
+00:39:05.400 --> 00:39:08.119
+workflow a servers can store some kind
+
+00:39:08.119 --> 00:39:10.920
+of information in the users browser
+
+00:39:10.920 --> 00:39:13.599
+given given certain conditions
+
+00:39:13.599 --> 00:39:16.119
+conditions that that cookie is only
+
+00:39:16.119 --> 00:39:18.160
+accessible to that server a server
+
+00:39:18.160 --> 00:39:21.560
+cannot see other servers cookies so that
+
+00:39:21.560 --> 00:39:22.960
+is a nice feature that is a nice
+
+00:39:22.960 --> 00:39:25.440
+security feature offered by the browsers
+
+00:39:25.440 --> 00:39:27.480
+so using this whole mechanism cookies
+
+00:39:27.480 --> 00:39:31.280
+and all a cookie set by one server in a
+
+00:39:31.280 --> 00:39:34.599
+client's browser will be sent in all the
+
+00:39:34.599 --> 00:39:37.040
+subsequent request to that server so
+
+00:39:37.040 --> 00:39:40.079
+this whole Workplay of cookies the
+
+00:39:40.079 --> 00:39:41.599
+server storing the cookie in the users
+
+00:39:41.599 --> 00:39:43.839
+browser and the cookie being sent to the
+
+00:39:43.839 --> 00:39:45.960
+server with every subsequent request
+
+00:39:45.960 --> 00:39:47.920
+from the users browser this whole
+
+00:39:47.920 --> 00:39:51.359
+Workplay enables that during the
+
+00:39:51.359 --> 00:39:54.079
+authentication workflow so let's come
+
+00:39:54.079 --> 00:39:55.880
+here during the authentication workflow
+
+00:39:55.880 --> 00:39:59.319
+first a user a client authenticates with
+
+00:39:59.319 --> 00:40:02.280
+username and password to the server to
+
+00:40:02.280 --> 00:40:04.240
+the server and if the authentication is
+
+00:40:04.240 --> 00:40:07.240
+successful the server sets a cookie we
+
+00:40:07.240 --> 00:40:09.599
+can say a cookie with the authorization
+
+00:40:09.599 --> 00:40:12.200
+token this looks something like V A JWT
+
+00:40:12.200 --> 00:40:14.720
+token or a session ID it can be whatever
+
+00:40:14.720 --> 00:40:16.880
+depends on the implementation it stores
+
+00:40:16.880 --> 00:40:19.800
+it in the client's cookies and in
+
+00:40:19.800 --> 00:40:22.359
+subsequent request the client's browser
+
+00:40:22.359 --> 00:40:24.640
+it can be Chrome Firefox Papa whatever
+
+00:40:24.640 --> 00:40:27.359
+it is tends this information this cookie
+
+00:40:27.359 --> 00:40:30.720
+key to the server so that the server can
+
+00:40:30.720 --> 00:40:33.400
+validate authenticity of the token and
+
+00:40:33.400 --> 00:40:36.119
+it can authorize it can it can identify
+
+00:40:36.119 --> 00:40:38.040
+the user and it can authorize the user
+
+00:40:38.040 --> 00:40:40.960
+and do all the uh workflows that comes
+
+00:40:40.960 --> 00:40:43.119
+after the authentication so cookie is a
+
+00:40:43.119 --> 00:40:45.160
+very nice way to automate the process of
+
+00:40:45.160 --> 00:40:46.880
+server uh sending the token to the
+
+00:40:46.880 --> 00:40:49.319
+client and the client sending the token
+
+00:40:49.319 --> 00:40:50.839
+back to the server with every subsequent
+
+00:40:50.839 --> 00:40:53.520
+request all of this can be done from the
+
+00:40:53.520 --> 00:40:55.359
+server side using the mechanism called
+
+00:40:55.359 --> 00:40:57.319
+cookies because the server has access
+
+00:40:57.319 --> 00:40:59.440
+access to client cookies that is stored
+
+00:40:59.440 --> 00:41:01.280
+in the browser from the server side that
+
+00:41:01.280 --> 00:41:03.800
+is the part to focus on and that was
+
+00:41:03.800 --> 00:41:06.920
+about three major components of modern
+
+00:41:06.920 --> 00:41:10.160
+authentication now let's move on to
+
+00:41:10.160 --> 00:41:13.040
+different types of authentication types
+
+00:41:13.040 --> 00:41:15.800
+we pretty much already have discussed
+
+00:41:15.800 --> 00:41:17.000
+what are the two major types of
+
+00:41:17.000 --> 00:41:19.960
+authentication but here we can keep that
+
+00:41:19.960 --> 00:41:22.319
+as a topic at hand and discuss them at a
+
+00:41:22.319 --> 00:41:24.319
+very high level the first part
+
+00:41:24.319 --> 00:41:27.599
+is stateful authentication and the
+
+00:41:27.599 --> 00:41:30.720
+second is stateless we have also other
+
+00:41:30.720 --> 00:41:34.079
+methods of authentication we have API
+
+00:41:34.079 --> 00:41:38.400
+key based authentication we also have o
+
+00:41:38.400 --> 00:41:42.119
+2.0 based authentication and these are
+
+00:41:42.119 --> 00:41:44.720
+pretty much all the major types of
+
+00:41:44.720 --> 00:41:46.839
+authentication that I can think of that
+
+00:41:46.839 --> 00:41:49.400
+we use as backend engineers in our
+
+00:41:49.400 --> 00:41:51.599
+day-to-day lives okay let's dive into
+
+00:41:51.599 --> 00:41:53.720
+each of these types and see how they
+
+00:41:53.720 --> 00:41:56.440
+work and what are the advantages
+
+00:41:56.440 --> 00:41:57.880
+disadvantages
+
+00:41:57.880 --> 00:42:01.200
+and when should you use which one and
+
+00:42:01.200 --> 00:42:03.760
+everything about them pretty much okay
+
+00:42:03.760 --> 00:42:05.960
+let's get into stateful authentication
+
+00:42:05.960 --> 00:42:10.839
+first one is a stateful okay all in all
+
+00:42:10.839 --> 00:42:12.800
+this is what stateful authentication
+
+00:42:12.800 --> 00:42:16.119
+typically looks like okay we have client
+
+00:42:16.119 --> 00:42:19.599
+here it is a browser let's say it is a
+
+00:42:19.599 --> 00:42:21.760
+browser it's a chrome we have the client
+
+00:42:21.760 --> 00:42:25.839
+here client and we have the server here
+
+00:42:25.839 --> 00:42:27.839
+okay first step
+
+00:42:27.839 --> 00:42:31.119
+during authentication the client sends
+
+00:42:31.119 --> 00:42:33.720
+username and password to the server
+
+00:42:33.720 --> 00:42:35.599
+username or password or email or
+
+00:42:35.599 --> 00:42:36.880
+password whatever the authentication
+
+00:42:36.880 --> 00:42:39.119
+mechanism is to the server the server
+
+00:42:39.119 --> 00:42:42.520
+checks the validity and the correctness
+
+00:42:42.520 --> 00:42:44.440
+of the password and the username on the
+
+00:42:44.440 --> 00:42:46.920
+email and all if they are correct if the
+
+00:42:46.920 --> 00:42:49.319
+user is eligible to authenticate into
+
+00:42:49.319 --> 00:42:52.480
+the platform the server generates a
+
+00:42:52.480 --> 00:42:54.640
+session ID we have talked about sessions
+
+00:42:54.640 --> 00:42:56.839
+already and this workflow also already
+
+00:42:56.839 --> 00:42:59.400
+but let's just discuss it again a
+
+00:42:59.400 --> 00:43:02.000
+session ID and the users data whatever
+
+00:43:02.000 --> 00:43:05.800
+it is and bundle s user data bundles
+
+00:43:05.800 --> 00:43:08.480
+them and stores in redis it can be a
+
+00:43:08.480 --> 00:43:10.760
+database also but mostly platforms use
+
+00:43:10.760 --> 00:43:13.359
+redis because of the fast read time Fast
+
+00:43:13.359 --> 00:43:15.760
+Access time of the redis as compared to
+
+00:43:15.760 --> 00:43:17.839
+our traditional databases okay and it
+
+00:43:17.839 --> 00:43:20.359
+stores in the redis and it sends the
+
+00:43:20.359 --> 00:43:23.599
+session ID back to the client back to
+
+00:43:23.599 --> 00:43:27.119
+the client in a cookie in a cookie
+
+00:43:27.119 --> 00:43:30.040
+stores it inside a cookie a HTTP only
+
+00:43:30.040 --> 00:43:32.880
+cookie which means JavaScript cannot
+
+00:43:32.880 --> 00:43:34.599
+access the cookie JavaScript cannot
+
+00:43:34.599 --> 00:43:37.720
+access the value of the session ID and
+
+00:43:37.720 --> 00:43:39.720
+the server sends the session ID to the
+
+00:43:39.720 --> 00:43:43.160
+client back in a cookie and because of
+
+00:43:43.160 --> 00:43:44.760
+the nature of the cookie because of the
+
+00:43:44.760 --> 00:43:46.960
+nature of the subsequent request
+
+00:43:46.960 --> 00:43:49.400
+attachment quality of the cookie what
+
+00:43:49.400 --> 00:43:52.000
+happens is all the request that happen
+
+00:43:52.000 --> 00:43:56.800
+after that one will have this cookie
+
+00:43:56.800 --> 00:43:59.359
+where where the session ID is present
+
+00:43:59.359 --> 00:44:01.880
+and the server will get this cookie the
+
+00:44:01.880 --> 00:44:03.800
+server will take that session ID and it
+
+00:44:03.800 --> 00:44:06.880
+will check the existence of that session
+
+00:44:06.880 --> 00:44:09.599
+ID in redis the expiry of that and the
+
+00:44:09.599 --> 00:44:12.079
+user data and everything and it can
+
+00:44:12.079 --> 00:44:13.920
+identify the user it can authorize the
+
+00:44:13.920 --> 00:44:16.079
+user or whatever it wants to do and the
+
+00:44:16.079 --> 00:44:18.640
+user can has the ability to call the API
+
+00:44:18.640 --> 00:44:20.319
+that's how the typical stateful
+
+00:44:20.319 --> 00:44:24.400
+authentication workflow works and the
+
+00:44:24.400 --> 00:44:27.400
+session ID can be any cryptographic
+
+00:44:27.400 --> 00:44:30.040
+random string it can be JWT token
+
+00:44:30.040 --> 00:44:31.119
+whatever it depends on the
+
+00:44:31.119 --> 00:44:33.280
+implementation and that's all about
+
+00:44:33.280 --> 00:44:35.960
+stateful authentication moving on to
+
+00:44:35.960 --> 00:44:38.480
+stateless authentication that's
+
+00:44:38.480 --> 00:44:40.760
+stateless and this is how stateless
+
+00:44:40.760 --> 00:44:42.760
+authentication works we have a client
+
+00:44:42.760 --> 00:44:46.280
+again we it's a browser and we have a
+
+00:44:46.280 --> 00:44:48.960
+server the user sends the username or
+
+00:44:48.960 --> 00:44:51.079
+password the email and password and
+
+00:44:51.079 --> 00:44:53.000
+password in the first request while the
+
+00:44:53.000 --> 00:44:55.440
+user is trying to login the server
+
+00:44:55.440 --> 00:44:58.400
+checks the authenticity of the username
+
+00:44:58.400 --> 00:45:00.559
+and password and if they are correct if
+
+00:45:00.559 --> 00:45:04.079
+they are correct the server generates a
+
+00:45:04.079 --> 00:45:08.520
+signed JWT token sign JWT token with a
+
+00:45:08.520 --> 00:45:11.520
+secret key the server has its own secret
+
+00:45:11.520 --> 00:45:14.680
+key using which it can sign gwts and it
+
+00:45:14.680 --> 00:45:17.640
+can verify gwts this is very important
+
+00:45:17.640 --> 00:45:19.880
+it has to be stored somewhere securely
+
+00:45:19.880 --> 00:45:23.040
+so that it can sign or verify jws and
+
+00:45:23.040 --> 00:45:26.079
+the server creates a new JW token which
+
+00:45:26.079 --> 00:45:29.160
+has the users information things like
+
+00:45:29.160 --> 00:45:33.000
+user ID user role Etc and it sends the
+
+00:45:33.000 --> 00:45:37.119
+JWT back to the client okay then in all
+
+00:45:37.119 --> 00:45:40.720
+the next requests if the client wants to
+
+00:45:40.720 --> 00:45:43.280
+identify itself it wants to authorize
+
+00:45:43.280 --> 00:45:45.599
+itself what it can do is it can send the
+
+00:45:45.599 --> 00:45:49.440
+JWT back in a header you can send in any
+
+00:45:49.440 --> 00:45:52.359
+way but the standard is you can send in
+
+00:45:52.359 --> 00:45:53.800
+a header called
+
+00:45:53.800 --> 00:45:57.720
+authorization and you paste the jwd here
+
+00:45:57.720 --> 00:46:00.000
+and you send it to the server the server
+
+00:46:00.000 --> 00:46:02.760
+extracts this token and it tries to
+
+00:46:02.760 --> 00:46:06.200
+verify it using the secret key that it
+
+00:46:06.200 --> 00:46:09.400
+has and it verifies it and then it can
+
+00:46:09.400 --> 00:46:12.480
+find out the user's ID and if the
+
+00:46:12.480 --> 00:46:13.760
+verification is successful the
+
+00:46:13.760 --> 00:46:15.480
+authentication is successful and the
+
+00:46:15.480 --> 00:46:17.880
+user can uh have a successful API
+
+00:46:17.880 --> 00:46:20.520
+response otherwise the Ser will throw an
+
+00:46:20.520 --> 00:46:22.640
+error called unauthorized or forbidden
+
+00:46:22.640 --> 00:46:24.960
+or whatever the convention is and that's
+
+00:46:24.960 --> 00:46:27.440
+how a stateless Authentication works
+
+00:46:27.440 --> 00:46:29.480
+because because it's called stateless
+
+00:46:29.480 --> 00:46:31.800
+because in a stateful authentication we
+
+00:46:31.800 --> 00:46:33.920
+need to look up a persistent store it
+
+00:46:33.920 --> 00:46:37.280
+can be a database or it can be red and
+
+00:46:37.280 --> 00:46:39.400
+in a stateless authentication whatever
+
+00:46:39.400 --> 00:46:41.559
+information that we need about the user
+
+00:46:41.559 --> 00:46:45.040
+is stored in the token itself in the JWT
+
+00:46:45.040 --> 00:46:48.680
+token itself which is a signed token
+
+00:46:48.680 --> 00:46:51.400
+which is a signed token and to verify
+
+00:46:51.400 --> 00:46:53.240
+the authenticity of the token we have a
+
+00:46:53.240 --> 00:46:56.400
+secret key so it's a self sustainable
+
+00:46:56.400 --> 00:46:58.559
+self containing token which has the
+
+00:46:58.559 --> 00:47:00.800
+users information that's why it's called
+
+00:47:00.800 --> 00:47:03.960
+a stateless token or a stateless method
+
+00:47:03.960 --> 00:47:07.040
+of authentication now when should you
+
+00:47:07.040 --> 00:47:09.520
+choose which one so to answer that you
+
+00:47:09.520 --> 00:47:11.760
+have to understand the pros and cons of
+
+00:47:11.760 --> 00:47:14.000
+both the different uh kinds of
+
+00:47:14.000 --> 00:47:17.200
+authentication mechanisms in a stateful
+
+00:47:17.200 --> 00:47:20.559
+authentication system the pros are you
+
+00:47:20.559 --> 00:47:22.400
+have the pros
+
+00:47:22.400 --> 00:47:25.599
+are first you have centralized control
+
+00:47:25.599 --> 00:47:27.160
+you have centralized control control
+
+00:47:27.160 --> 00:47:29.400
+over all the sessions you have real time
+
+00:47:29.400 --> 00:47:31.440
+information of all the active sessions
+
+00:47:31.440 --> 00:47:33.800
+of your users right because you have a
+
+00:47:33.800 --> 00:47:36.440
+persistent store to verify to get that
+
+00:47:36.440 --> 00:47:38.480
+kind of information and using that you
+
+00:47:38.480 --> 00:47:40.680
+can easily revoke access of a user you
+
+00:47:40.680 --> 00:47:43.280
+can revoke a session you can log out a
+
+00:47:43.280 --> 00:47:44.800
+user because you have the session you
+
+00:47:44.800 --> 00:47:47.160
+have the control in your hands and it is
+
+00:47:47.160 --> 00:47:49.119
+well suited for applications with modern
+
+00:47:49.119 --> 00:47:51.599
+traffic and strict session requirements
+
+00:47:51.599 --> 00:47:54.520
+and in my opinion most applications
+
+00:47:54.520 --> 00:47:56.559
+should go with a stateful authentication
+
+00:47:56.559 --> 00:47:59.040
+because because of the secure nature and
+
+00:47:59.040 --> 00:48:01.280
+the convenience of revoking tokens and
+
+00:48:01.280 --> 00:48:03.119
+revoking access of users and having
+
+00:48:03.119 --> 00:48:04.640
+real-time information about all the
+
+00:48:04.640 --> 00:48:07.559
+users access and the challenges of a
+
+00:48:07.559 --> 00:48:09.920
+stateful authentication is of course uh
+
+00:48:09.920 --> 00:48:14.079
+The Limited scalability issues and the
+
+00:48:14.079 --> 00:48:16.079
+higher operational complexity with
+
+00:48:16.079 --> 00:48:17.640
+distributed systems when you have
+
+00:48:17.640 --> 00:48:19.680
+multiple servers in multiple regions and
+
+00:48:19.680 --> 00:48:22.480
+all you have latency issues and all so
+
+00:48:22.480 --> 00:48:24.839
+those are some of the challenges of
+
+00:48:24.839 --> 00:48:27.480
+State full authentication in large
+
+00:48:27.480 --> 00:48:30.480
+systems in the same way a stateless
+
+00:48:30.480 --> 00:48:33.520
+authentication has Pros the cons of
+
+00:48:33.520 --> 00:48:35.280
+stateful authentication are the pros of
+
+00:48:35.280 --> 00:48:38.240
+stateless authentication the pros like
+
+00:48:38.240 --> 00:48:41.319
+scalability and no session store
+
+00:48:41.319 --> 00:48:43.599
+dependency and it's ideal for
+
+00:48:43.599 --> 00:48:45.480
+distributed architectures and mobile
+
+00:48:45.480 --> 00:48:47.359
+friendly applications where cookies are
+
+00:48:47.359 --> 00:48:50.839
+not a thing and all those cons of
+
+00:48:50.839 --> 00:48:53.520
+stateful authentication are the pros of
+
+00:48:53.520 --> 00:48:55.680
+stateless authentication but the cons
+
+00:48:55.680 --> 00:48:59.839
+are here is token revocation is complex
+
+00:48:59.839 --> 00:49:03.200
+and that is one major issue that once
+
+00:49:03.200 --> 00:49:06.160
+you issue a jwd token until it expires
+
+00:49:06.160 --> 00:49:08.960
+you have no way of uh revoking access of
+
+00:49:08.960 --> 00:49:12.079
+that user um and it could be due to
+
+00:49:12.079 --> 00:49:14.640
+various reasons because the user account
+
+00:49:14.640 --> 00:49:16.799
+might get compromised and the user
+
+00:49:16.799 --> 00:49:18.359
+contacted you using your support
+
+00:49:18.359 --> 00:49:20.760
+channels that the user wants to revoke
+
+00:49:20.760 --> 00:49:24.160
+that session the user wants to uh stop
+
+00:49:24.160 --> 00:49:27.680
+access to their account so so you don't
+
+00:49:27.680 --> 00:49:30.240
+have any way of doing that apart from
+
+00:49:30.240 --> 00:49:32.160
+changing your secret key of the JWT
+
+00:49:32.160 --> 00:49:34.000
+which will make all the users of your
+
+00:49:34.000 --> 00:49:37.280
+platform to log out which is a serious
+
+00:49:37.280 --> 00:49:40.400
+inconvenience so what can you do in this
+
+00:49:40.400 --> 00:49:44.240
+Cas is you can device a devise a hybrid
+
+00:49:44.240 --> 00:49:48.160
+approach where the main web app the main
+
+00:49:48.160 --> 00:49:51.200
+web app which runs in a browser you can
+
+00:49:51.200 --> 00:49:53.680
+choose stateful authentication for those
+
+00:49:53.680 --> 00:49:56.160
+clients you can have a hybrid approach
+
+00:49:56.160 --> 00:49:58.839
+where you authenticate your browsers
+
+00:49:58.839 --> 00:50:01.880
+your web apps using a stateful nature
+
+00:50:01.880 --> 00:50:04.839
+and the servers uh and the clients that
+
+00:50:04.839 --> 00:50:09.000
+use your apis in mobile apps where uh
+
+00:50:09.000 --> 00:50:11.040
+mobile apps or third party Integrations
+
+00:50:11.040 --> 00:50:13.359
+between different servers they can adopt
+
+00:50:13.359 --> 00:50:15.839
+a stat stateless authentication for
+
+00:50:15.839 --> 00:50:19.280
+scalability and simplicity so you can
+
+00:50:19.280 --> 00:50:21.960
+have a hybrid approach like this to beat
+
+00:50:21.960 --> 00:50:24.640
+the cons of both the authentication
+
+00:50:24.640 --> 00:50:26.880
+methods and now the third type of
+
+00:50:26.880 --> 00:50:28.359
+authentication method that we can
+
+00:50:28.359 --> 00:50:31.119
+discuss is API key based API key based
+
+00:50:31.119 --> 00:50:34.040
+authentication K us to a completely
+
+00:50:34.040 --> 00:50:36.720
+different set of use cases as compared
+
+00:50:36.720 --> 00:50:38.599
+to the stateful and stateless
+
+00:50:38.599 --> 00:50:41.240
+authentication so the primary reason
+
+00:50:41.240 --> 00:50:43.319
+people came up with API key based
+
+00:50:43.319 --> 00:50:45.200
+authentication and before we get into
+
+00:50:45.200 --> 00:50:47.599
+that let me explain how it works so this
+
+00:50:47.599 --> 00:50:50.400
+is how it works uh you go to a platform
+
+00:50:50.400 --> 00:50:52.480
+and you have access to the platform and
+
+00:50:52.480 --> 00:50:56.359
+you in the UI what you do is you go and
+
+00:50:56.359 --> 00:50:59.200
+click on generate an API keyy okay you
+
+00:50:59.200 --> 00:51:01.359
+can generate an API key uh then you will
+
+00:51:01.359 --> 00:51:04.200
+get an cryptographically random string
+
+00:51:04.200 --> 00:51:06.760
+uh cryptographically safe random string
+
+00:51:06.760 --> 00:51:09.839
+some some some string and you can use
+
+00:51:09.839 --> 00:51:13.079
+that string to gain access to the server
+
+00:51:13.079 --> 00:51:17.160
+which caters to this UI okay this server
+
+00:51:17.160 --> 00:51:19.880
+which is responsible for this UI now you
+
+00:51:19.880 --> 00:51:22.680
+can directly gain access to this server
+
+00:51:22.680 --> 00:51:26.040
+using this API key this is primarily why
+
+00:51:26.040 --> 00:51:28.760
+people with the concept of API keys so
+
+00:51:28.760 --> 00:51:31.000
+to give you one example everyone is
+
+00:51:31.000 --> 00:51:33.319
+familiar with the interface of chat gbt
+
+00:51:33.319 --> 00:51:36.440
+right so in chat gbt you can open and
+
+00:51:36.440 --> 00:51:38.440
+you can type something in the search bar
+
+00:51:38.440 --> 00:51:40.440
+and you'll get an response you'll get a
+
+00:51:40.440 --> 00:51:42.880
+response that is the UI okay that is the
+
+00:51:42.880 --> 00:51:47.240
+UI that we interact with but to cater to
+
+00:51:47.240 --> 00:51:49.760
+that UI there is somewhere in in the
+
+00:51:49.760 --> 00:51:51.720
+cloud not one server there are a lot of
+
+00:51:51.720 --> 00:51:54.040
+servers those are the servers that are
+
+00:51:54.040 --> 00:51:57.160
+responsible to send the response
+
+00:51:57.160 --> 00:51:59.559
+back to the client and the client
+
+00:51:59.559 --> 00:52:03.200
+renders that text in your UI in a very
+
+00:52:03.200 --> 00:52:05.240
+nice userfriendly way so that you can
+
+00:52:05.240 --> 00:52:08.079
+read and you get what you are looking
+
+00:52:08.079 --> 00:52:09.920
+for that's how the typical interaction
+
+00:52:09.920 --> 00:52:13.040
+works but open AI the company that
+
+00:52:13.040 --> 00:52:17.160
+created chat GPT they also have feature
+
+00:52:17.160 --> 00:52:21.480
+called API keys keys and why do people
+
+00:52:21.480 --> 00:52:25.040
+use that so that people who don't want
+
+00:52:25.040 --> 00:52:27.960
+to use chat gbt people who have
+
+00:52:27.960 --> 00:52:30.680
+different use cases of the the model the
+
+00:52:30.680 --> 00:52:34.480
+llm model uh that powers chat gbd it can
+
+00:52:34.480 --> 00:52:38.720
+be any model GPT 4 GPT 3.5 and all they
+
+00:52:38.720 --> 00:52:42.160
+want programmatic access to the server
+
+00:52:42.160 --> 00:52:45.000
+they want to let's say they might want
+
+00:52:45.000 --> 00:52:47.520
+to create a different UI for their use
+
+00:52:47.520 --> 00:52:50.119
+case and they want the servers response
+
+00:52:50.119 --> 00:52:52.520
+the chity server response in that UI how
+
+00:52:52.520 --> 00:52:55.319
+can they do that or they want the
+
+00:52:55.319 --> 00:52:58.119
+service response the response of jat gbt
+
+00:52:58.119 --> 00:53:00.160
+programmatically in their server they
+
+00:53:00.160 --> 00:53:02.000
+don't want their UI they are building
+
+00:53:02.000 --> 00:53:05.000
+some server they want the response of
+
+00:53:05.000 --> 00:53:08.200
+open AI uh chat GB and different models
+
+00:53:08.200 --> 00:53:11.720
+in the server programmatically okay not
+
+00:53:11.720 --> 00:53:14.359
+in terms of UI they need access in terms
+
+00:53:14.359 --> 00:53:17.359
+of programs for these kinds of use cases
+
+00:53:17.359 --> 00:53:20.079
+to provide access to your server not
+
+00:53:20.079 --> 00:53:22.480
+your UI not your platform to provide
+
+00:53:22.480 --> 00:53:24.839
+access to your server to a different set
+
+00:53:24.839 --> 00:53:29.400
+of users in a confined manner in a
+
+00:53:29.400 --> 00:53:31.640
+permission based manner in a expiry
+
+00:53:31.640 --> 00:53:34.160
+based manner to provide that kind of
+
+00:53:34.160 --> 00:53:37.400
+access people have come up with API keys
+
+00:53:37.400 --> 00:53:40.680
+so that I can use this key whatever key
+
+00:53:40.680 --> 00:53:43.160
+that has been generated with some set of
+
+00:53:43.160 --> 00:53:45.480
+permissions some set of expiry dates I
+
+00:53:45.480 --> 00:53:48.160
+can use this key and I can attach this
+
+00:53:48.160 --> 00:53:51.200
+key in some way in headers or depending
+
+00:53:51.200 --> 00:53:53.440
+on the server's implementation I can
+
+00:53:53.440 --> 00:53:56.160
+send this key back to the charity server
+
+00:53:56.160 --> 00:53:57.400
+whatever ever the server that has
+
+00:53:57.400 --> 00:53:59.799
+provided me with this key and I can do
+
+00:53:59.799 --> 00:54:01.480
+all the operations that the servers
+
+00:54:01.480 --> 00:54:03.960
+native platform can do I can also do
+
+00:54:03.960 --> 00:54:06.680
+using the apis okay I can get the access
+
+00:54:06.680 --> 00:54:09.680
+to the server using the API key that's
+
+00:54:09.680 --> 00:54:12.599
+the primary use case of API keys and
+
+00:54:12.599 --> 00:54:14.319
+people have come up with it for
+
+00:54:14.319 --> 00:54:15.960
+different different advantages first
+
+00:54:15.960 --> 00:54:18.400
+thing is uh they are easy to generate
+
+00:54:18.400 --> 00:54:20.559
+easy to generate you just go to the UI
+
+00:54:20.559 --> 00:54:23.000
+you click on generate and that's it you
+
+00:54:23.000 --> 00:54:25.599
+get an API key and you can use that API
+
+00:54:25.599 --> 00:54:28.760
+key to grammatically access the server
+
+00:54:28.760 --> 00:54:31.160
+second thing they are ideal for machine
+
+00:54:31.160 --> 00:54:33.440
+to machine communication what machine to
+
+00:54:33.440 --> 00:54:36.359
+machine communication means is what we
+
+00:54:36.359 --> 00:54:38.520
+generally see or what we generally use
+
+00:54:38.520 --> 00:54:40.240
+is client to machine communication what
+
+00:54:40.240 --> 00:54:41.319
+you can say client to server
+
+00:54:41.319 --> 00:54:43.599
+communication here we have a UI we
+
+00:54:43.599 --> 00:54:45.240
+interact with our Mouse we interact with
+
+00:54:45.240 --> 00:54:48.200
+our keyboard we interact visually with
+
+00:54:48.200 --> 00:54:51.079
+the server right with the UI and the UI
+
+00:54:51.079 --> 00:54:53.240
+sends programmatic requests to the
+
+00:54:53.240 --> 00:54:55.000
+server and the server does the business
+
+00:54:55.000 --> 00:54:56.839
+logic and sends a response back and the
+
+00:54:56.839 --> 00:55:00.319
+user renders those information renders
+
+00:55:00.319 --> 00:55:02.359
+those responses so that we can
+
+00:55:02.359 --> 00:55:04.160
+understand and we can again uh interact
+
+00:55:04.160 --> 00:55:05.839
+with it that's how the interaction works
+
+00:55:05.839 --> 00:55:08.440
+it's visual interaction it's client uh
+
+00:55:08.440 --> 00:55:10.599
+it's it's human interaction there is
+
+00:55:10.599 --> 00:55:12.000
+another kind of interaction which is
+
+00:55:12.000 --> 00:55:13.880
+called machine to machine interaction
+
+00:55:13.880 --> 00:55:15.799
+machine to machine interaction so let's
+
+00:55:15.799 --> 00:55:19.480
+say I have a server okay I have a server
+
+00:55:19.480 --> 00:55:23.280
+which to which I have a UI here for my
+
+00:55:23.280 --> 00:55:25.039
+platform and this is the server for my
+
+00:55:25.039 --> 00:55:26.920
+platform and this server
+
+00:55:26.920 --> 00:55:29.720
+wants to use the chat gpts capabilities
+
+00:55:29.720 --> 00:55:33.599
+so let's say in my UI the user types
+
+00:55:33.599 --> 00:55:36.240
+something some string and the US send a
+
+00:55:36.240 --> 00:55:38.240
+request to my server and says summarize
+
+00:55:38.240 --> 00:55:41.079
+this for me summarize this paragraph for
+
+00:55:41.079 --> 00:55:43.880
+me what I want to do I want to use the
+
+00:55:43.880 --> 00:55:46.760
+existing capabilities of chat GPD server
+
+00:55:46.760 --> 00:55:49.839
+so that I can summarize that paragraph
+
+00:55:49.839 --> 00:55:52.599
+and send it back to the user now this is
+
+00:55:52.599 --> 00:55:54.520
+called a machine to machine
+
+00:55:54.520 --> 00:55:57.160
+communication because my server visual
+
+00:55:57.160 --> 00:55:58.760
+machine there is no UI here there is no
+
+00:55:58.760 --> 00:56:00.160
+human interaction here everything is
+
+00:56:00.160 --> 00:56:01.640
+done programmatically I have written
+
+00:56:01.640 --> 00:56:03.119
+code here in whatever programming
+
+00:56:03.119 --> 00:56:05.359
+languages and that's how the server is
+
+00:56:05.359 --> 00:56:08.960
+running so This Server uses the API key
+
+00:56:08.960 --> 00:56:11.359
+that I have generated using chat gbt's
+
+00:56:11.359 --> 00:56:14.559
+platform uh interface my server using
+
+00:56:14.559 --> 00:56:16.559
+this API key to make a request to the
+
+00:56:16.559 --> 00:56:20.240
+chat JD server and it identifies uh my
+
+00:56:20.240 --> 00:56:23.240
+identity it it authorizes myself the my
+
+00:56:23.240 --> 00:56:26.079
+identity whatever plan I have whatever
+
+00:56:26.079 --> 00:56:26.839
+uh
+
+00:56:26.839 --> 00:56:28.920
+quot I have remaining whatever access I
+
+00:56:28.920 --> 00:56:31.559
+have using this API all this information
+
+00:56:31.559 --> 00:56:33.640
+is maintained in the server site chat GT
+
+00:56:33.640 --> 00:56:35.720
+server and they can identify they can
+
+00:56:35.720 --> 00:56:37.960
+find out that those information using
+
+00:56:37.960 --> 00:56:42.200
+the API key okay and I can use this key
+
+00:56:42.200 --> 00:56:44.440
+and I can get response from the chaty
+
+00:56:44.440 --> 00:56:46.400
+server and I can send the response back
+
+00:56:46.400 --> 00:56:49.599
+to my UI so this is how a machine to
+
+00:56:49.599 --> 00:56:51.319
+machine interaction looks like I can use
+
+00:56:51.319 --> 00:56:53.079
+my server to make request to other
+
+00:56:53.079 --> 00:56:55.920
+servers and get that response so it is
+
+00:56:55.920 --> 00:56:58.240
+different from like visual interaction
+
+00:56:58.240 --> 00:57:00.760
+or human interaction or uh UI to machine
+
+00:57:00.760 --> 00:57:03.559
+interaction API keys are ideal for these
+
+00:57:03.559 --> 00:57:05.799
+kinds of interactions because if because
+
+00:57:05.799 --> 00:57:08.240
+if you imagine in a typical in our
+
+00:57:08.240 --> 00:57:10.200
+stateful or stateless uh based
+
+00:57:10.200 --> 00:57:13.000
+authentication methods we need visual
+
+00:57:13.000 --> 00:57:15.960
+triggers we need human triggers because
+
+00:57:15.960 --> 00:57:18.359
+there is a login form where we manually
+
+00:57:18.359 --> 00:57:20.280
+have to type it out the username and
+
+00:57:20.280 --> 00:57:22.000
+password after to send this request
+
+00:57:22.000 --> 00:57:23.760
+there is uh some server validation
+
+00:57:23.760 --> 00:57:25.920
+happens and the server sends back a GWT
+
+00:57:25.920 --> 00:57:27.799
+token and you have to save that suar and
+
+00:57:27.799 --> 00:57:29.440
+all these complex interactions require
+
+00:57:29.440 --> 00:57:31.960
+some kind of human interference and
+
+00:57:31.960 --> 00:57:34.240
+that's why they are called client to
+
+00:57:34.240 --> 00:57:36.240
+servey interaction and in the machine to
+
+00:57:36.240 --> 00:57:38.319
+machine interaction the a simple
+
+00:57:38.319 --> 00:57:40.359
+workflow is you provide the machine a
+
+00:57:40.359 --> 00:57:43.119
+secret key it saves that in whatever
+
+00:57:43.119 --> 00:57:44.880
+environment variable or some kind of
+
+00:57:44.880 --> 00:57:47.319
+Secure Storage and it sends that in all
+
+00:57:47.319 --> 00:57:49.520
+the requests to identify itself instead
+
+00:57:49.520 --> 00:57:51.680
+of doing all the username password token
+
+00:57:51.680 --> 00:57:54.480
+and all those workflows and API keys are
+
+00:57:54.480 --> 00:57:57.039
+ideal for those kinds of interactions
+
+00:57:57.039 --> 00:57:59.480
+for programmatic interactions or machine
+
+00:57:59.480 --> 00:58:01.960
+to machine interactions now let's get
+
+00:58:01.960 --> 00:58:04.839
+into our last major type of
+
+00:58:04.839 --> 00:58:08.720
+authentication which is O 2.0 or open ID
+
+00:58:08.720 --> 00:58:13.000
+connect whatever it is called okay why
+
+00:58:13.000 --> 00:58:15.200
+do we need this why did we come up with
+
+00:58:15.200 --> 00:58:17.240
+it and everything surrounding it up
+
+00:58:17.240 --> 00:58:19.960
+until now up until now we have discussed
+
+00:58:19.960 --> 00:58:21.760
+different types of authentic State pull
+
+00:58:21.760 --> 00:58:24.760
+and stateless and API keys and all we
+
+00:58:24.760 --> 00:58:27.039
+have a very simple setup right right we
+
+00:58:27.039 --> 00:58:29.760
+create an account with uh username and
+
+00:58:29.760 --> 00:58:31.920
+password and every time you have to
+
+00:58:31.920 --> 00:58:33.640
+provide that authenticate yourself and
+
+00:58:33.640 --> 00:58:35.640
+you get a token and you return all and
+
+00:58:35.640 --> 00:58:38.480
+that's how the whole workflow works and
+
+00:58:38.480 --> 00:58:41.319
+the more platforms you visit the more
+
+00:58:41.319 --> 00:58:44.400
+sites you visit in your computer in your
+
+00:58:44.400 --> 00:58:47.039
+system the more credentials you create
+
+00:58:47.039 --> 00:58:48.760
+the more credentials you have to
+
+00:58:48.760 --> 00:58:50.760
+remember or the more credentials you
+
+00:58:50.760 --> 00:58:52.559
+have to maintain if you use a password
+
+00:58:52.559 --> 00:58:55.319
+manager this approach became a little
+
+00:58:55.319 --> 00:58:57.920
+problematic why first thing is security
+
+00:58:57.920 --> 00:59:01.280
+risk reusing password was very common uh
+
+00:59:01.280 --> 00:59:04.720
+during the initial era now I hope people
+
+00:59:04.720 --> 00:59:06.960
+have become more aware of this and they
+
+00:59:06.960 --> 00:59:09.599
+use uh automatic password generators and
+
+00:59:09.599 --> 00:59:11.000
+password managers to maintain their
+
+00:59:11.000 --> 00:59:13.160
+passwords but during the initial
+
+00:59:13.160 --> 00:59:15.400
+internet era reusing passwords like 1 2
+
+00:59:15.400 --> 00:59:18.400
+3 4 5 or the string password was very
+
+00:59:18.400 --> 00:59:21.640
+common and a single breach compromised a
+
+00:59:21.640 --> 00:59:24.039
+lot of accounts the first thing with
+
+00:59:24.039 --> 00:59:26.400
+this password based approach was Secure
+
+00:59:26.400 --> 00:59:28.599
+risks reusing the same kind of passwords
+
+00:59:28.599 --> 00:59:31.440
+in multiple platforms or multiple
+
+00:59:31.440 --> 00:59:34.720
+websites the second thing is
+
+00:59:34.720 --> 00:59:37.440
+fatigue all this huge number of accounts
+
+00:59:37.440 --> 00:59:40.119
+to manage was very overwhelming for a
+
+00:59:40.119 --> 00:59:43.559
+single user and that gave rise to what
+
+00:59:43.559 --> 00:59:45.920
+we call it's a very important Concept in
+
+00:59:45.920 --> 00:59:51.119
+oath is called delegation Del sorry
+
+00:59:51.119 --> 00:59:54.960
+delegation what delegation means is we
+
+00:59:54.960 --> 00:59:58.880
+quickly came to a class of problem a
+
+00:59:58.880 --> 01:00:01.280
+problem for example
+
+01:00:01.280 --> 01:00:04.200
+websites one website started needing
+
+01:00:04.200 --> 01:00:08.000
+access to other websites resources for
+
+01:00:08.000 --> 01:00:12.559
+example a travel app a travel app like
+
+01:00:12.559 --> 01:00:15.319
+uh a hotel booking or a train booking
+
+01:00:15.319 --> 01:00:19.440
+app it needed access to access to Gmail
+
+01:00:19.440 --> 01:00:23.400
+your Gmail account to scan your flight
+
+01:00:23.400 --> 01:00:26.000
+tickets to programmatically scan your
+
+01:00:26.000 --> 01:00:28.480
+flight tickets that is one example of
+
+01:00:28.480 --> 01:00:30.400
+one platform one website needing access
+
+01:00:30.400 --> 01:00:32.880
+to resource of other platform the same
+
+01:00:32.880 --> 01:00:35.839
+way a social media app it can be
+
+01:00:35.839 --> 01:00:38.480
+anything Facebook or Twitter or anything
+
+01:00:38.480 --> 01:00:41.559
+there social media app that wants to
+
+01:00:41.559 --> 01:00:45.119
+import contacts contacts from other
+
+01:00:45.119 --> 01:00:47.760
+platform it it can be another social
+
+01:00:47.760 --> 01:00:50.720
+media platform or it can be your Google
+
+01:00:50.720 --> 01:00:53.079
+contacts anything right it wants to
+
+01:00:53.079 --> 01:00:57.039
+import Resource One platform wants to
+
+01:00:57.039 --> 01:01:00.079
+import resource from another platform
+
+01:01:00.079 --> 01:01:02.359
+programmatically see now you see the
+
+01:01:02.359 --> 01:01:05.480
+pattern this was a problem that this was
+
+01:01:05.480 --> 01:01:08.599
+a use case that we started to see uh
+
+01:01:08.599 --> 01:01:12.799
+which eventually uh gave rise to W so
+
+01:01:12.799 --> 01:01:15.440
+initially what happened was the initial
+
+01:01:15.440 --> 01:01:17.319
+solution that people came up with this
+
+01:01:17.319 --> 01:01:20.599
+issue of how one platform or one website
+
+01:01:20.599 --> 01:01:23.400
+can get get access to resources of
+
+01:01:23.400 --> 01:01:25.559
+another platform this is how you just
+
+01:01:25.559 --> 01:01:28.559
+use users came up with the solution they
+
+01:01:28.559 --> 01:01:31.280
+what they did was they shared passwords
+
+01:01:31.280 --> 01:01:33.680
+they started sharing passwords and this
+
+01:01:33.680 --> 01:01:37.160
+was disastrous this led to so many
+
+01:01:37.160 --> 01:01:40.319
+disasters because sharing a password
+
+01:01:40.319 --> 01:01:43.760
+meant giving full access giving access
+
+01:01:43.760 --> 01:01:46.559
+to everything in your account everything
+
+01:01:46.559 --> 01:01:49.359
+in your system and there is no way to
+
+01:01:49.359 --> 01:01:52.079
+limit permissions and the second thing
+
+01:01:52.079 --> 01:01:56.920
+was it was impossible to re roke access
+
+01:01:56.920 --> 01:01:58.799
+it is impossible to revoke access
+
+01:01:58.799 --> 01:02:00.680
+without changing your password
+
+01:02:00.680 --> 01:02:03.599
+everywhere since users used passwords
+
+01:02:03.599 --> 01:02:06.359
+same passwords everywhere and providing
+
+01:02:06.359 --> 01:02:08.720
+your password to one platform so that
+
+01:02:08.720 --> 01:02:11.400
+that platform can access the resource of
+
+01:02:11.400 --> 01:02:14.440
+another platform meant if you wanted to
+
+01:02:14.440 --> 01:02:16.760
+revoke the access permanently from your
+
+01:02:16.760 --> 01:02:18.680
+side you have to change your password
+
+01:02:18.680 --> 01:02:20.520
+not just in this side you have to change
+
+01:02:20.520 --> 01:02:22.640
+your password from all sides because now
+
+01:02:22.640 --> 01:02:25.240
+one platform has access to your password
+
+01:02:25.240 --> 01:02:27.720
+and it can do anything it wants which is
+
+01:02:27.720 --> 01:02:31.440
+a huge security issue that came up with
+
+01:02:31.440 --> 01:02:33.680
+this solution of sharing passwords for
+
+01:02:33.680 --> 01:02:35.920
+giving platforms access to resources of
+
+01:02:35.920 --> 01:02:37.680
+another platform okay that was the
+
+01:02:37.680 --> 01:02:39.839
+solution people came up with initially
+
+01:02:39.839 --> 01:02:43.200
+right now we have a problem that we
+
+01:02:43.200 --> 01:02:46.880
+called delegation problem a delegation
+
+01:02:46.880 --> 01:02:49.559
+problem which basically means providing
+
+01:02:49.559 --> 01:02:52.039
+access of one platform to another
+
+01:02:52.039 --> 01:02:54.400
+platform providing resources of one
+
+01:02:54.400 --> 01:02:55.880
+platform to another platform
+
+01:02:55.880 --> 01:02:59.039
+programmatically by a user and that was
+
+01:02:59.039 --> 01:03:04.960
+the time in 2007 the birth of O happened
+
+01:03:04.960 --> 01:03:08.240
+which basically meant open
+
+01:03:08.240 --> 01:03:11.319
+authorization and it was not just a
+
+01:03:11.319 --> 01:03:13.839
+protocol it was a very revolutionary
+
+01:03:13.839 --> 01:03:16.559
+idea it it it it made so many things
+
+01:03:16.559 --> 01:03:18.599
+easier so many things easier in our
+
+01:03:18.599 --> 01:03:22.240
+programming world that we have now so
+
+01:03:22.240 --> 01:03:25.240
+historically what happened was a couple
+
+01:03:25.240 --> 01:03:26.480
+of engineer
+
+01:03:26.480 --> 01:03:28.240
+a couple of Engineers from companies
+
+01:03:28.240 --> 01:03:31.880
+like Google or Twitter started working
+
+01:03:31.880 --> 01:03:35.720
+on standardizing a way so that users can
+
+01:03:35.720 --> 01:03:37.960
+access user can share access from one
+
+01:03:37.960 --> 01:03:39.400
+platform to another platform which is
+
+01:03:39.400 --> 01:03:41.960
+the delegation problem and what they did
+
+01:03:41.960 --> 01:03:45.000
+was they were trying to find a way to do
+
+01:03:45.000 --> 01:03:48.000
+that without sharing passwords which was
+
+01:03:48.000 --> 01:03:51.839
+a huge security risk so they came up
+
+01:03:51.839 --> 01:03:54.720
+with a technique of sharing
+
+01:03:54.720 --> 01:03:58.400
+tokens sharing tokens to share access
+
+01:03:58.400 --> 01:04:01.200
+the idea was this token has specific
+
+01:04:01.200 --> 01:04:03.599
+permission so a password has all the
+
+01:04:03.599 --> 01:04:06.119
+access to your user account while a
+
+01:04:06.119 --> 01:04:09.319
+token has specific access to a specific
+
+01:04:09.319 --> 01:04:12.039
+part of your account for example if you
+
+01:04:12.039 --> 01:04:15.200
+share your Google password with me I can
+
+01:04:15.200 --> 01:04:18.599
+I can I have access to everything I can
+
+01:04:18.599 --> 01:04:21.000
+view your Google photos I can see your
+
+01:04:21.000 --> 01:04:23.000
+Google Maps history and I can look at
+
+01:04:23.000 --> 01:04:25.720
+all your contacts and I can um see your
+
+01:04:25.720 --> 01:04:27.440
+your calendar I can add to your calendar
+
+01:04:27.440 --> 01:04:28.920
+I can remove everything I delete
+
+01:04:28.920 --> 01:04:31.039
+everything I can do everything I I can I
+
+01:04:31.039 --> 01:04:33.960
+want using that password but let's say
+
+01:04:33.960 --> 01:04:37.119
+if you share a token and that token only
+
+01:04:37.119 --> 01:04:41.359
+has capability to read my contacts okay
+
+01:04:41.359 --> 01:04:43.520
+not delete my contacts not add to my
+
+01:04:43.520 --> 01:04:46.799
+cont Del my contacts now I have
+
+01:04:46.799 --> 01:04:49.720
+permission for a specific part of a
+
+01:04:49.720 --> 01:04:52.559
+specific platform that you access that
+
+01:04:52.559 --> 01:04:54.640
+you have that I can access now I can
+
+01:04:54.640 --> 01:04:56.760
+read your Google cont tax so that was
+
+01:04:56.760 --> 01:04:59.480
+the idea that they came up with sharing
+
+01:04:59.480 --> 01:05:02.400
+tokens instead of passwords so there are
+
+01:05:02.400 --> 01:05:04.520
+different components uh of the technique
+
+01:05:04.520 --> 01:05:06.559
+that they came up with first was the
+
+01:05:06.559 --> 01:05:10.760
+resource owner the second was the client
+
+01:05:10.760 --> 01:05:15.000
+third was resource server and the fourth
+
+01:05:15.000 --> 01:05:19.400
+was authorization server and first thing
+
+01:05:19.400 --> 01:05:21.799
+who is the resource owner the user who
+
+01:05:21.799 --> 01:05:24.839
+owns the data so in this case let's say
+
+01:05:24.839 --> 01:05:27.680
+it's you you are the resource owner who
+
+01:05:27.680 --> 01:05:30.680
+is the client the app that is requesting
+
+01:05:30.680 --> 01:05:34.279
+access for example we have a uh social
+
+01:05:34.279 --> 01:05:36.400
+media app let's say it's Facebook and it
+
+01:05:36.400 --> 01:05:39.119
+is requesting access for your contacts
+
+01:05:39.119 --> 01:05:41.680
+from your Google account so in this case
+
+01:05:41.680 --> 01:05:44.480
+client is your client in this case is
+
+01:05:44.480 --> 01:05:46.839
+Facebook who is the resource server in
+
+01:05:46.839 --> 01:05:49.160
+this case it is your Google account
+
+01:05:49.160 --> 01:05:51.599
+which is the Google server the resource
+
+01:05:51.599 --> 01:05:54.359
+server is the authorization server this
+
+01:05:54.359 --> 01:05:57.520
+is the server who issues the token the
+
+01:05:57.520 --> 01:06:00.200
+token for authenticating the user this
+
+01:06:00.200 --> 01:06:02.480
+is the token that is issued by the
+
+01:06:02.480 --> 01:06:03.839
+authorization server after
+
+01:06:03.839 --> 01:06:05.920
+authenticating the user so this is how
+
+01:06:05.920 --> 01:06:10.200
+the typical flow of O 1.0 look like so
+
+01:06:10.200 --> 01:06:13.400
+we are still talking about wor 1.0 we
+
+01:06:13.400 --> 01:06:15.559
+will we are yet to reach the wor 2.0
+
+01:06:15.559 --> 01:06:17.720
+which came after this for a couple of
+
+01:06:17.720 --> 01:06:20.160
+reasons that we'll discuss this is what
+
+01:06:20.160 --> 01:06:23.920
+the what 1.0f flow looked like first the
+
+01:06:23.920 --> 01:06:26.799
+client redirects the user redirects the
+
+01:06:26.799 --> 01:06:29.680
+user to the authorization server OD
+
+01:06:29.680 --> 01:06:31.839
+server okay redirects the client to the
+
+01:06:31.839 --> 01:06:34.279
+OD server the client the client who is
+
+01:06:34.279 --> 01:06:37.160
+the client in this case it is Facebook
+
+01:06:37.160 --> 01:06:39.160
+Facebook redirected you to the
+
+01:06:39.160 --> 01:06:41.279
+authorization server now what happens
+
+01:06:41.279 --> 01:06:43.960
+next the user authenticates and grants
+
+01:06:43.960 --> 01:06:46.799
+permission you click on yes I allow and
+
+01:06:46.799 --> 01:06:48.839
+these are the permissions that I want to
+
+01:06:48.839 --> 01:06:52.119
+give this server and you do that after
+
+01:06:52.119 --> 01:06:54.839
+that is successful in the third step the
+
+01:06:54.839 --> 01:06:57.720
+authorization server the server that you
+
+01:06:57.720 --> 01:06:59.279
+authenticated that you give all the
+
+01:06:59.279 --> 01:07:01.039
+permissions to that authorization
+
+01:07:01.039 --> 01:07:04.920
+servers sends token to the client client
+
+01:07:04.920 --> 01:07:06.720
+who is this client in this case it is
+
+01:07:06.720 --> 01:07:09.359
+Facebook it sends the token to Facebook
+
+01:07:09.359 --> 01:07:12.599
+now the client uses the token whatever
+
+01:07:12.599 --> 01:07:15.039
+token it got from the authorization
+
+01:07:15.039 --> 01:07:17.520
+server it uses the token to access the
+
+01:07:17.520 --> 01:07:19.240
+resources what is the resource in this
+
+01:07:19.240 --> 01:07:21.559
+case your context which is in your
+
+01:07:21.559 --> 01:07:24.599
+Google server so that's how Facebook a
+
+01:07:24.599 --> 01:07:27.160
+client get access to another platform
+
+01:07:27.160 --> 01:07:29.279
+which is Google in this case another
+
+01:07:29.279 --> 01:07:31.000
+platform's resource which are contacts
+
+01:07:31.000 --> 01:07:33.200
+in this case programmatically without
+
+01:07:33.200 --> 01:07:35.720
+you sharing the password with specific
+
+01:07:35.720 --> 01:07:39.079
+set of permissions so oath 1.0 solved
+
+01:07:39.079 --> 01:07:41.720
+this problem in a very beautiful way
+
+01:07:41.720 --> 01:07:44.000
+which eradicated the problem of sharing
+
+01:07:44.000 --> 01:07:47.319
+the password to share access but then
+
+01:07:47.319 --> 01:07:51.680
+the oath 1.0 protocol evolved and we
+
+01:07:51.680 --> 01:07:55.680
+ended up with oo 2.0
+
+01:07:55.680 --> 01:07:59.960
+which came around 2010 or so oath 1.0
+
+01:07:59.960 --> 01:08:03.039
+was pretty revolutionary it was pretty
+
+01:08:03.039 --> 01:08:06.079
+useful but it had some limitations one
+
+01:08:06.079 --> 01:08:09.480
+of this was it was one of it was it was
+
+01:08:09.480 --> 01:08:12.720
+very complex for developers to implement
+
+01:08:12.720 --> 01:08:14.799
+the whole flow was pretty complicated
+
+01:08:14.799 --> 01:08:17.640
+for developers at that time second it
+
+01:08:17.640 --> 01:08:20.400
+used cryptographic signature it used
+
+01:08:20.400 --> 01:08:22.679
+cryptographic signatures which was very
+
+01:08:22.679 --> 01:08:24.799
+error prone so these are the two
+
+01:08:24.799 --> 01:08:27.159
+limitations technical limitations that
+
+01:08:27.159 --> 01:08:31.719
+what o 2.0 did was first thing it
+
+01:08:31.719 --> 01:08:35.799
+introduced beer tokens which is much
+
+01:08:35.799 --> 01:08:39.000
+much much more simpler in the whole o
+
+01:08:39.000 --> 01:08:41.920
+workflow it is more vulnerable but it
+
+01:08:41.920 --> 01:08:45.759
+made implementations more simple second
+
+01:08:45.759 --> 01:08:48.120
+it allowed developers it allowed
+
+01:08:48.120 --> 01:08:50.839
+developers to choose flows based on the
+
+01:08:50.839 --> 01:08:54.279
+app type depending on whether the your
+
+01:08:54.279 --> 01:08:57.679
+app is a mobile or it is a server side
+
+01:08:57.679 --> 01:09:00.560
+app or it is a device only app or like
+
+01:09:00.560 --> 01:09:03.400
+for example device code app for example
+
+01:09:03.400 --> 01:09:05.560
+Smart TV depending on different
+
+01:09:05.560 --> 01:09:07.239
+different use case depending on your
+
+01:09:07.239 --> 01:09:08.799
+device that you are using these
+
+01:09:08.799 --> 01:09:11.679
+techniques on it it provided different
+
+01:09:11.679 --> 01:09:15.319
+flows a couple of flows that you might
+
+01:09:15.319 --> 01:09:19.400
+uh hear is au code flow authorization
+
+01:09:19.400 --> 01:09:22.199
+code flow for server side apps server
+
+01:09:22.199 --> 01:09:24.920
+side apps second implicit flow implicit
+
+01:09:24.920 --> 01:09:28.520
+flow for browser based apps which is now
+
+01:09:28.520 --> 01:09:31.400
+discouraged due to security risks third
+
+01:09:31.400 --> 01:09:34.839
+client credentials flow for machine to
+
+01:09:34.839 --> 01:09:36.560
+machine communication machine to machine
+
+01:09:36.560 --> 01:09:38.600
+communication like communication between
+
+01:09:38.600 --> 01:09:41.640
+two servers without any involvement of
+
+01:09:41.640 --> 01:09:43.839
+user or browsers or any human
+
+01:09:43.839 --> 01:09:46.839
+interactions and fourth is device code
+
+01:09:46.839 --> 01:09:49.679
+flow device code flow is used in in
+
+01:09:49.679 --> 01:09:51.719
+devices where we have limited input
+
+01:09:51.719 --> 01:09:54.279
+where we don't have uh inputs like
+
+01:09:54.279 --> 01:09:57.000
+keyboards and Mouse and all for example
+
+01:09:57.000 --> 01:10:00.560
+one of a major example is smart TV smart
+
+01:10:00.560 --> 01:10:03.480
+TV authentication uses a flow called
+
+01:10:03.480 --> 01:10:06.440
+device code flow okay and o 2.0 came
+
+01:10:06.440 --> 01:10:08.520
+with all these features it came with bar
+
+01:10:08.520 --> 01:10:10.280
+token and it came with all these
+
+01:10:10.280 --> 01:10:11.880
+different types of flows for different
+
+01:10:11.880 --> 01:10:14.239
+types of devices depending on where you
+
+01:10:14.239 --> 01:10:17.120
+are implementing your authentication but
+
+01:10:17.120 --> 01:10:19.560
+one thing that I missed to say here was
+
+01:10:19.560 --> 01:10:23.280
+O was great for authorization was great
+
+01:10:23.280 --> 01:10:27.280
+for authorization but but it did not
+
+01:10:27.280 --> 01:10:30.400
+solve the issue of authentication so if
+
+01:10:30.400 --> 01:10:32.280
+you remember authentication is providing
+
+01:10:32.280 --> 01:10:34.840
+an identity saying who you are and
+
+01:10:34.840 --> 01:10:37.600
+authorization is saying what can you do
+
+01:10:37.600 --> 01:10:39.040
+what all permissions do you have what
+
+01:10:39.040 --> 01:10:40.760
+all capabilities do you have in the
+
+01:10:40.760 --> 01:10:43.120
+platform and authentication is who are
+
+01:10:43.120 --> 01:10:44.560
+you in the platform what is your
+
+01:10:44.560 --> 01:10:46.760
+identity what is your name what is your
+
+01:10:46.760 --> 01:10:48.840
+ID and all and authorization is what is
+
+01:10:48.840 --> 01:10:51.840
+your permission okay so o solved the
+
+01:10:51.840 --> 01:10:54.400
+issue of authorization using delegation
+
+01:10:54.400 --> 01:10:56.000
+but it did not solve the issue of
+
+01:10:56.000 --> 01:10:59.719
+authentication so that's when in
+
+01:10:59.719 --> 01:11:04.159
+2014 or so people came up with open ID
+
+01:11:04.159 --> 01:11:08.080
+connect or simply called oidc which was
+
+01:11:08.080 --> 01:11:11.840
+built on top of O 2.0's security
+
+01:11:11.840 --> 01:11:14.159
+mechanisms to fill the gap of
+
+01:11:14.159 --> 01:11:15.640
+authentication in the whole
+
+01:11:15.640 --> 01:11:19.360
+authorization workflow so this is how it
+
+01:11:19.360 --> 01:11:23.040
+works what oidc did on top of oath was
+
+01:11:23.040 --> 01:11:28.040
+open ID connect extended o 2.0 by
+
+01:11:28.040 --> 01:11:30.800
+introducing what you call it ID token we
+
+01:11:30.800 --> 01:11:33.480
+did not have that in O 2.0 and the ID
+
+01:11:33.480 --> 01:11:36.320
+token was typically a JWT we have
+
+01:11:36.320 --> 01:11:38.320
+already discussed JWT for the reasons
+
+01:11:38.320 --> 01:11:40.280
+for reasons like this because we will
+
+01:11:40.280 --> 01:11:42.840
+keep coming across JWT is in multiple
+
+01:11:42.840 --> 01:11:44.040
+areas of authentication and
+
+01:11:44.040 --> 01:11:45.600
+authorization that's why we discussed
+
+01:11:45.600 --> 01:11:47.600
+about jws in the initial part of the
+
+01:11:47.600 --> 01:11:50.719
+video so what open ID connect did was it
+
+01:11:50.719 --> 01:11:53.400
+introduced a concept called ID token in
+
+01:11:53.400 --> 01:11:55.800
+the O 2.0 workflow
+
+01:11:55.800 --> 01:11:59.520
+an ID token was nothing but a JWT which
+
+01:11:59.520 --> 01:12:02.120
+had information like user ID when they
+
+01:12:02.120 --> 01:12:04.840
+logged in which happened because of the
+
+01:12:04.840 --> 01:12:06.840
+field issued at and the issuing
+
+01:12:06.840 --> 01:12:10.000
+authority who issued the token who was
+
+01:12:10.000 --> 01:12:12.199
+the authority who was the platform that
+
+01:12:12.199 --> 01:12:14.520
+issued the token to this user and all
+
+01:12:14.520 --> 01:12:17.040
+this information that was in the
+
+01:12:17.040 --> 01:12:19.719
+JWT the JWT also had information like
+
+01:12:19.719 --> 01:12:21.920
+the user's name and the users email and
+
+01:12:21.920 --> 01:12:25.199
+all the information that the needing
+
+01:12:25.199 --> 01:12:27.840
+party once from the other platform and
+
+01:12:27.840 --> 01:12:30.520
+because of open ID connect now you can
+
+01:12:30.520 --> 01:12:33.040
+go to any platform and major pretty much
+
+01:12:33.040 --> 01:12:35.760
+all the platforms have this feature now
+
+01:12:35.760 --> 01:12:37.560
+you can do sign in with Google sign in
+
+01:12:37.560 --> 01:12:40.159
+with Facebook sign in with Discord and
+
+01:12:40.159 --> 01:12:43.880
+those features use open ID connect
+
+01:12:43.880 --> 01:12:46.960
+behind the scenes to take your identity
+
+01:12:46.960 --> 01:12:48.560
+from let's say you do sign in with
+
+01:12:48.560 --> 01:12:51.120
+Google so what happens is it takes your
+
+01:12:51.120 --> 01:12:54.280
+identity your email and your Google
+
+01:12:54.280 --> 01:12:55.960
+image your Google profile picture your
+
+01:12:55.960 --> 01:12:57.400
+name and all whatever the profile
+
+01:12:57.400 --> 01:13:00.520
+information it asks for it takes your
+
+01:13:00.520 --> 01:13:04.199
+identity from Google and it stores in
+
+01:13:04.199 --> 01:13:07.120
+their database or it just uses that to
+
+01:13:07.120 --> 01:13:09.880
+identify you to authenticate you using
+
+01:13:09.880 --> 01:13:11.639
+Google without having its own
+
+01:13:11.639 --> 01:13:14.840
+authentication mechanisms so that's the
+
+01:13:14.840 --> 01:13:17.360
+use of open ID connect it introduced a
+
+01:13:17.360 --> 01:13:21.840
+layer of identification on top of O 2.0
+
+01:13:21.840 --> 01:13:24.199
+so this is how a typical open ID connect
+
+01:13:24.199 --> 01:13:26.199
+based workflow works works first thing
+
+01:13:26.199 --> 01:13:29.320
+the client in this case so let's say you
+
+01:13:29.320 --> 01:13:31.600
+went to a platform you went to a
+
+01:13:31.600 --> 01:13:35.000
+platform for note taking the client and
+
+01:13:35.000 --> 01:13:37.760
+you click on sign in with Google so this
+
+01:13:37.760 --> 01:13:40.920
+client the not taking app it redirects
+
+01:13:40.920 --> 01:13:43.159
+you to the authorization server we
+
+01:13:43.159 --> 01:13:44.880
+discussed about authorization server
+
+01:13:44.880 --> 01:13:47.440
+just before it redirects you to the
+
+01:13:47.440 --> 01:13:50.679
+authorization server the user logs in
+
+01:13:50.679 --> 01:13:53.280
+into the Google account since they did
+
+01:13:53.280 --> 01:13:55.920
+sign in with Google they log Lo in using
+
+01:13:55.920 --> 01:13:57.400
+the Google account from the Google's
+
+01:13:57.400 --> 01:13:59.080
+authorization server not from the
+
+01:13:59.080 --> 01:14:01.159
+client's server they do it from the
+
+01:14:01.159 --> 01:14:03.120
+Google's authorization server they login
+
+01:14:03.120 --> 01:14:05.800
+they provide whatever permissions that
+
+01:14:05.800 --> 01:14:07.800
+was asked by the client for example
+
+01:14:07.800 --> 01:14:10.400
+reading the users email or the name or
+
+01:14:10.400 --> 01:14:12.480
+the profile picture whatever you grant
+
+01:14:12.480 --> 01:14:14.639
+those permissions and the authorization
+
+01:14:14.639 --> 01:14:18.120
+server sends two things a authorization
+
+01:14:18.120 --> 01:14:22.600
+code an authorization code and an ID
+
+01:14:22.600 --> 01:14:25.080
+token back to the client to the not
+
+01:14:25.080 --> 01:14:27.159
+taking platform then what the client
+
+01:14:27.159 --> 01:14:30.320
+does in the second step it uses the code
+
+01:14:30.320 --> 01:14:32.120
+and an ID token is optional at this
+
+01:14:32.120 --> 01:14:35.000
+stage in some workflows and when the
+
+01:14:35.000 --> 01:14:37.199
+client uses the Au code the
+
+01:14:37.199 --> 01:14:39.960
+authorization code in the Second Step It
+
+01:14:39.960 --> 01:14:42.560
+exchanges the authorization code with
+
+01:14:42.560 --> 01:14:45.040
+the server with the with the resource
+
+01:14:45.040 --> 01:14:48.320
+server for a access token for a access
+
+01:14:48.320 --> 01:14:51.400
+token on behalf of the user and an ID
+
+01:14:51.400 --> 01:14:53.719
+token if did not get the ID token in the
+
+01:14:53.719 --> 01:14:55.440
+first s it gets an ID token toen in the
+
+01:14:55.440 --> 01:14:57.920
+second step and the ID token will have
+
+01:14:57.920 --> 01:15:00.639
+jws and inside the JWT it will have the
+
+01:15:00.639 --> 01:15:03.239
+users's ID users name different values
+
+01:15:03.239 --> 01:15:05.440
+of the user and the access token using
+
+01:15:05.440 --> 01:15:08.719
+the access token the not taking server
+
+01:15:08.719 --> 01:15:10.760
+the client can do different different
+
+01:15:10.760 --> 01:15:14.000
+operations on behalf of the user in the
+
+01:15:14.000 --> 01:15:17.239
+resource server so now let's say the not
+
+01:15:17.239 --> 01:15:19.920
+taking server asked for Google keeps
+
+01:15:19.920 --> 01:15:22.000
+access okay all the notes that you have
+
+01:15:22.000 --> 01:15:24.639
+in your Google keep it ask for that
+
+01:15:24.639 --> 01:15:26.800
+access during the authorization workflow
+
+01:15:26.800 --> 01:15:29.560
+so and you granted that access now when
+
+01:15:29.560 --> 01:15:32.000
+everything is done it uses the Au code
+
+01:15:32.000 --> 01:15:34.679
+to get this access token now the note
+
+01:15:34.679 --> 01:15:36.880
+taking server can store this token this
+
+01:15:36.880 --> 01:15:39.159
+access token and it can get all your
+
+01:15:39.159 --> 01:15:41.760
+notes from Google server using this
+
+01:15:41.760 --> 01:15:45.239
+access token on behalf of you now that's
+
+01:15:45.239 --> 01:15:48.320
+the use of open ID connect now the
+
+01:15:48.320 --> 01:15:50.480
+client platform the not taking platform
+
+01:15:50.480 --> 01:15:55.000
+can authenticate on behalf of you it can
+
+01:15:55.000 --> 01:15:57.880
+pose as you it can appear as you to the
+
+01:15:57.880 --> 01:16:00.199
+Google server and it can ask for stuff
+
+01:16:00.199 --> 01:16:02.840
+whatever the stuff it asked permission
+
+01:16:02.840 --> 01:16:06.199
+from you not any uh kind of stuff only
+
+01:16:06.199 --> 01:16:08.280
+the stuff it has permission for in this
+
+01:16:08.280 --> 01:16:10.480
+case all the notes from your Google keep
+
+01:16:10.480 --> 01:16:12.719
+okay that's how the whole workflow works
+
+01:16:12.719 --> 01:16:16.199
+so you can imagine or 2.0 and open ID
+
+01:16:16.199 --> 01:16:20.000
+connect together as security guards or
+
+01:16:20.000 --> 01:16:22.639
+key makers of the digital age of the
+
+01:16:22.639 --> 01:16:26.360
+digital Modern Age they ensure that no
+
+01:16:26.360 --> 01:16:30.000
+one not a user or a platform gets more
+
+01:16:30.000 --> 01:16:33.560
+access than they need or then they have
+
+01:16:33.560 --> 01:16:35.440
+asked for in the first place from the
+
+01:16:35.440 --> 01:16:38.320
+user so they only get access to those
+
+01:16:38.320 --> 01:16:40.320
+resources that they have access for that
+
+01:16:40.320 --> 01:16:43.199
+they have permission for and protocols
+
+01:16:43.199 --> 01:16:45.719
+like o 2.0 and open ID connect make sure
+
+01:16:45.719 --> 01:16:49.440
+that it happens it stays like that and
+
+01:16:49.440 --> 01:16:51.280
+together these two revolutionary
+
+01:16:51.280 --> 01:16:53.000
+technologies have transformed the
+
+01:16:53.000 --> 01:16:55.560
+internet from a password sharing
+
+01:16:55.560 --> 01:16:58.560
+chaos into a secure into a secure modern
+
+01:16:58.560 --> 01:17:01.080
+interconnected system and because of
+
+01:17:01.080 --> 01:17:03.120
+these two technologies we have so many
+
+01:17:03.120 --> 01:17:06.440
+new features in so many platforms that
+
+01:17:06.440 --> 01:17:08.840
+we can integrate one system into another
+
+01:17:08.840 --> 01:17:11.159
+we can do different types of uh resource
+
+01:17:11.159 --> 01:17:13.320
+sharing we can type do different types
+
+01:17:13.320 --> 01:17:15.719
+of permission sharing and all those
+
+01:17:15.719 --> 01:17:17.880
+different things that can happen because
+
+01:17:17.880 --> 01:17:20.360
+of O 2.0 and open ID connect now the
+
+01:17:20.360 --> 01:17:23.159
+question is when should you use which
+
+01:17:23.159 --> 01:17:24.920
+type of authentication now that we
+
+01:17:24.920 --> 01:17:26.639
+discussed the four major types of
+
+01:17:26.639 --> 01:17:28.440
+authentication that we use uh in the
+
+01:17:28.440 --> 01:17:31.280
+modern age that you should be aware of
+
+01:17:31.280 --> 01:17:33.960
+as a backend engineer which technique
+
+01:17:33.960 --> 01:17:35.639
+which type of authentication that you
+
+01:17:35.639 --> 01:17:39.520
+use in which kind of situation so this
+
+01:17:39.520 --> 01:17:42.560
+can help you decide on that so these are
+
+01:17:42.560 --> 01:17:44.960
+some of the thumb rules stateful
+
+01:17:44.960 --> 01:17:47.520
+authentication using a session ID or a
+
+01:17:47.520 --> 01:17:49.840
+GW taken and a persistent storage you
+
+01:17:49.840 --> 01:17:52.239
+use stateful authentication for
+
+01:17:52.239 --> 01:17:54.040
+typically all your web app based
+
+01:17:54.040 --> 01:17:56.280
+authentication work workflows uh which
+
+01:17:56.280 --> 01:17:59.040
+comprise of pretty much a large portion
+
+01:17:59.040 --> 01:18:02.440
+of our SAS based models right that's a
+
+01:18:02.440 --> 01:18:04.840
+stateful authentication is ideal for
+
+01:18:04.840 --> 01:18:07.760
+that kind of scenario where user
+
+01:18:07.760 --> 01:18:09.679
+specific session data is stored on the
+
+01:18:09.679 --> 01:18:12.400
+server okay State stateless
+
+01:18:12.400 --> 01:18:15.320
+authentication is ideal for apis or
+
+01:18:15.320 --> 01:18:17.920
+scalable systems which have distributed
+
+01:18:17.920 --> 01:18:20.320
+servers all over the world and where
+
+01:18:20.320 --> 01:18:23.360
+tokens carry users info or users data we
+
+01:18:23.360 --> 01:18:25.320
+have o authentications
+
+01:18:25.320 --> 01:18:26.719
+this is ideal for third party
+
+01:18:26.719 --> 01:18:30.120
+Integrations and providing login via
+
+01:18:30.120 --> 01:18:32.400
+external providers like Google Facebook
+
+01:18:32.400 --> 01:18:34.520
+Discord and all we have API key based
+
+01:18:34.520 --> 01:18:36.520
+authentication which is ideal for server
+
+01:18:36.520 --> 01:18:38.120
+to server or machine to machine
+
+01:18:38.120 --> 01:18:41.440
+communication or a let's say single
+
+01:18:41.440 --> 01:18:44.360
+purpose client access to apis so that's
+
+01:18:44.360 --> 01:18:46.000
+pretty much all the four kinds of
+
+01:18:46.000 --> 01:18:48.800
+authentication and a simple thumb rule
+
+01:18:48.800 --> 01:18:51.760
+to decide you on when to use what in my
+
+01:18:51.760 --> 01:18:54.360
+experience you will use stateful
+
+01:18:54.360 --> 01:18:56.639
+authentic and stateless authentication
+
+01:18:56.639 --> 01:18:58.880
+most of your times when you're building
+
+01:18:58.880 --> 01:19:01.719
+your apis okay and with that we have
+
+01:19:01.719 --> 01:19:03.600
+pretty much talked about everything that
+
+01:19:03.600 --> 01:19:05.679
+you need to know as a backend engineer
+
+01:19:05.679 --> 01:19:08.320
+about authentication that you need to
+
+01:19:08.320 --> 01:19:10.760
+understand about authentication and now
+
+01:19:10.760 --> 01:19:13.480
+we can move on to authorization this is
+
+01:19:13.480 --> 01:19:16.840
+not as vast as authentication but just
+
+01:19:16.840 --> 01:19:19.400
+you can still get an high level idea of
+
+01:19:19.400 --> 01:19:21.639
+what it is about as I have already
+
+01:19:21.639 --> 01:19:24.719
+mentioned the the on line explanation of
+
+01:19:24.719 --> 01:19:27.080
+of authorization is authentication is
+
+01:19:27.080 --> 01:19:30.000
+basically the who which means who the
+
+01:19:30.000 --> 01:19:32.840
+identity of the user and authorization
+
+01:19:32.840 --> 01:19:35.960
+is the permissions of the user what a
+
+01:19:35.960 --> 01:19:38.639
+user can do and authentication is who
+
+01:19:38.639 --> 01:19:41.199
+the user is in the platform those are
+
+01:19:41.199 --> 01:19:43.480
+the two questions that can help you
+
+01:19:43.480 --> 01:19:44.600
+understand the difference between
+
+01:19:44.600 --> 01:19:46.600
+authentication and authorization now
+
+01:19:46.600 --> 01:19:48.719
+moving on to authorization what was the
+
+01:19:48.719 --> 01:19:51.199
+need of it why did people come up with
+
+01:19:51.199 --> 01:19:53.000
+this concept called authorization
+
+01:19:53.000 --> 01:19:56.679
+circling back to our example let's say
+
+01:19:56.679 --> 01:19:59.440
+we have a user that logged into our
+
+01:19:59.440 --> 01:20:01.800
+system we have a server
+
+01:20:01.800 --> 01:20:05.159
+and let's say it's a not taking platform
+
+01:20:05.159 --> 01:20:07.280
+it's a not taking platform and the user
+
+01:20:07.280 --> 01:20:09.000
+logged into our platform or logged into
+
+01:20:09.000 --> 01:20:11.120
+our server using the appropriate
+
+01:20:11.120 --> 01:20:14.639
+credentials so it provided the email or
+
+01:20:14.639 --> 01:20:16.320
+password or whatever the credentials
+
+01:20:16.320 --> 01:20:18.960
+need are and it authenticated itself
+
+01:20:18.960 --> 01:20:21.120
+into the platform now it can create
+
+01:20:21.120 --> 01:20:23.040
+notes it can delete notes it can update
+
+01:20:23.040 --> 01:20:25.040
+notes whatever the typical function it
+
+01:20:25.040 --> 01:20:27.440
+of a not teing platform is that's one
+
+01:20:27.440 --> 01:20:30.840
+part second part comes is you as the
+
+01:20:30.840 --> 01:20:33.000
+creator of this platform is a creator of
+
+01:20:33.000 --> 01:20:36.760
+this platform you need to your platform
+
+01:20:36.760 --> 01:20:38.880
+has an ability or let's say a delete
+
+01:20:38.880 --> 01:20:41.199
+feature and the delete feature actually
+
+01:20:41.199 --> 01:20:43.639
+does not delete the note permanently it
+
+01:20:43.639 --> 01:20:46.840
+stores the note in kind of a recycle bin
+
+01:20:46.840 --> 01:20:50.159
+or a trash can so the user has the
+
+01:20:50.159 --> 01:20:53.040
+ability they can either delete it
+
+01:20:53.040 --> 01:20:55.320
+permanently or it will will get
+
+01:20:55.320 --> 01:20:57.840
+automatically deleted after 30 days
+
+01:20:57.840 --> 01:21:00.280
+after 30 days let's say all these notes
+
+01:21:00.280 --> 01:21:02.760
+move into another Zone they get deleted
+
+01:21:02.760 --> 01:21:05.239
+for the user but it don't get
+
+01:21:05.239 --> 01:21:07.600
+permanently deleted from the database
+
+01:21:07.600 --> 01:21:10.639
+they move into another Zone let's call
+
+01:21:10.639 --> 01:21:13.760
+this dead zone it all the nodes after 30
+
+01:21:13.760 --> 01:21:16.360
+days they move into this Zone called
+
+01:21:16.360 --> 01:21:19.040
+Dead Zone okay and now the requirement
+
+01:21:19.040 --> 01:21:21.960
+is you as a creator of the note taking
+
+01:21:21.960 --> 01:21:25.360
+platform you want to is these notes
+
+01:21:25.360 --> 01:21:27.639
+programmatically using another UI called
+
+01:21:27.639 --> 01:21:29.600
+admin UI so you are the administrator
+
+01:21:29.600 --> 01:21:31.639
+you're the Creator UI or another UI
+
+01:21:31.639 --> 01:21:33.560
+called Creator UI you as an
+
+01:21:33.560 --> 01:21:35.600
+administrator of this platform or a
+
+01:21:35.600 --> 01:21:39.120
+creator of this platform want to have
+
+01:21:39.120 --> 01:21:42.120
+some permission some capability which
+
+01:21:42.120 --> 01:21:44.920
+are not granted to all the users of this
+
+01:21:44.920 --> 01:21:47.080
+platform which are not granted to every
+
+01:21:47.080 --> 01:21:49.960
+user you want special permissions for
+
+01:21:49.960 --> 01:21:51.600
+this platform and you want to create
+
+01:21:51.600 --> 01:21:54.639
+another UI for yourself in for this case
+
+01:21:54.639 --> 01:21:56.840
+one solution for that is one solution
+
+01:21:56.840 --> 01:22:00.480
+for that is you can let's say come up
+
+01:22:00.480 --> 01:22:03.120
+with a random string and you can send
+
+01:22:03.120 --> 01:22:06.840
+the string with each API and using that
+
+01:22:06.840 --> 01:22:10.440
+you can say that okay so uh the server
+
+01:22:10.440 --> 01:22:12.360
+will identify that this is coming from
+
+01:22:12.360 --> 01:22:14.280
+the Creator give the access to those
+
+01:22:14.280 --> 01:22:16.360
+capabilities which are not accessible to
+
+01:22:16.360 --> 01:22:18.440
+all the users now the problem with that
+
+01:22:18.440 --> 01:22:21.880
+is this is this has security flaws since
+
+01:22:21.880 --> 01:22:23.920
+you are sending this special string this
+
+01:22:23.920 --> 01:22:26.960
+is this god mode string in your apis if
+
+01:22:26.960 --> 01:22:30.120
+someone intercepts this string they get
+
+01:22:30.120 --> 01:22:32.520
+hold of the string they can do a lot of
+
+01:22:32.520 --> 01:22:34.760
+uh disastrous thing to your platform
+
+01:22:34.760 --> 01:22:37.600
+they can entirely clean the DB they can
+
+01:22:37.600 --> 01:22:39.400
+mess with other users data they can do a
+
+01:22:39.400 --> 01:22:42.239
+lot of Stu there is a huge security risk
+
+01:22:42.239 --> 01:22:44.239
+with this approach that is the first
+
+01:22:44.239 --> 01:22:47.120
+part the second part is what if you want
+
+01:22:47.120 --> 01:22:49.480
+to give the same level of access the
+
+01:22:49.480 --> 01:22:51.600
+same level of special access to other
+
+01:22:51.600 --> 01:22:53.920
+users other users let's say to your
+
+01:22:53.920 --> 01:22:56.360
+friends are people who regularly
+
+01:22:56.360 --> 01:22:58.600
+maintain the platform you want to give
+
+01:22:58.600 --> 01:23:01.280
+them these special permissions so now
+
+01:23:01.280 --> 01:23:04.760
+you have to either give that string to
+
+01:23:04.760 --> 01:23:08.280
+them or you will create more strings and
+
+01:23:08.280 --> 01:23:10.159
+add the support in your server to allow
+
+01:23:10.159 --> 01:23:11.920
+for those strings for the special
+
+01:23:11.920 --> 01:23:14.400
+permissions now as you can see the
+
+01:23:14.400 --> 01:23:16.719
+system just got more complicated than it
+
+01:23:16.719 --> 01:23:18.600
+was before and it is very difficult to
+
+01:23:18.600 --> 01:23:21.480
+manage the access now and it is more
+
+01:23:21.480 --> 01:23:24.880
+prone to security flaws use cases like
+
+01:23:24.880 --> 01:23:26.840
+this use cases like this I have
+
+01:23:26.840 --> 01:23:29.280
+oversimplified the use case but all in
+
+01:23:29.280 --> 01:23:31.760
+all what you can see is
+
+01:23:31.760 --> 01:23:34.480
+providing specific
+
+01:23:34.480 --> 01:23:36.920
+permissions providing specific
+
+01:23:36.920 --> 01:23:40.800
+permissions to specific users on a
+
+01:23:40.800 --> 01:23:44.159
+platform is basically called
+
+01:23:44.159 --> 01:23:46.320
+authorization what authorization means
+
+01:23:46.320 --> 01:23:49.679
+is not all users in the platform have
+
+01:23:49.679 --> 01:23:52.800
+the same level of access not all users
+
+01:23:52.800 --> 01:23:56.080
+can do the can do the same thing some
+
+01:23:56.080 --> 01:23:58.679
+users have different capabilities some
+
+01:23:58.679 --> 01:24:00.679
+users have more capabilities some users
+
+01:24:00.679 --> 01:24:02.560
+have less capabilities some users have
+
+01:24:02.560 --> 01:24:04.600
+completely different set of capabilities
+
+01:24:04.600 --> 01:24:06.840
+than the other users and if you're
+
+01:24:06.840 --> 01:24:08.840
+building a multi-tenant architecture
+
+01:24:08.840 --> 01:24:11.199
+let's say you are providing users to
+
+01:24:11.199 --> 01:24:13.199
+create organizations and in that
+
+01:24:13.199 --> 01:24:16.840
+organization you want users the admin to
+
+01:24:16.840 --> 01:24:18.679
+provide different permissions to
+
+01:24:18.679 --> 01:24:21.000
+different kinds of members so you want
+
+01:24:21.000 --> 01:24:23.560
+to provide you want to provide the admin
+
+01:24:23.560 --> 01:24:26.000
+the capability so that the admin can
+
+01:24:26.000 --> 01:24:28.360
+assign read or write permission to some
+
+01:24:28.360 --> 01:24:30.560
+users and only read permissions to some
+
+01:24:30.560 --> 01:24:33.120
+users so because of the need of these
+
+01:24:33.120 --> 01:24:36.040
+kinds of scenarios people came up with
+
+01:24:36.040 --> 01:24:38.400
+authorization techniques and one of the
+
+01:24:38.400 --> 01:24:42.320
+most famous ones that we use still in
+
+01:24:42.320 --> 01:24:44.480
+the modern age that you as a backend
+
+01:24:44.480 --> 01:24:46.800
+engineer should be familiar with is
+
+01:24:46.800 --> 01:24:50.360
+arback which stands for role based
+
+01:24:50.360 --> 01:24:52.719
+Access Control okay and it's called role
+
+01:24:52.719 --> 01:24:54.440
+based access control because this this
+
+01:24:54.440 --> 01:24:56.639
+is how it typically Works in a typical
+
+01:24:56.639 --> 01:24:59.040
+platform we have different roles one can
+
+01:24:59.040 --> 01:25:01.560
+be a user role it can be an admin role
+
+01:25:01.560 --> 01:25:03.280
+it can be a moderator role we have
+
+01:25:03.280 --> 01:25:05.719
+different roles and different roles are
+
+01:25:05.719 --> 01:25:07.719
+assigned different set of permissions
+
+01:25:07.719 --> 01:25:11.040
+let's say a user role is only assigned
+
+01:25:11.040 --> 01:25:13.800
+read permission admin role is assigned
+
+01:25:13.800 --> 01:25:17.440
+read and write permission same way a
+
+01:25:17.440 --> 01:25:20.600
+moderator role is only assigned read and
+
+01:25:20.600 --> 01:25:23.360
+write permission depending on the role
+
+01:25:23.360 --> 01:25:24.880
+and you can create create your own
+
+01:25:24.880 --> 01:25:27.080
+custom roles with own with its own set
+
+01:25:27.080 --> 01:25:29.000
+of permissions on different different
+
+01:25:29.000 --> 01:25:32.040
+kinds of resources let's say a notes
+
+01:25:32.040 --> 01:25:35.520
+users have read write and delete but on
+
+01:25:35.520 --> 01:25:37.800
+a different resource let's say accessing
+
+01:25:37.800 --> 01:25:41.080
+The Dead Zone notes that permission is
+
+01:25:41.080 --> 01:25:44.719
+only provided to admin you can go as
+
+01:25:44.719 --> 01:25:47.199
+granular as you want using different
+
+01:25:47.199 --> 01:25:49.360
+roles and permissions and that's all
+
+01:25:49.360 --> 01:25:51.440
+there is to it in our back and
+
+01:25:51.440 --> 01:25:53.239
+authorization so this is how a typical
+
+01:25:53.239 --> 01:25:56.719
+workflow works so in a platform a user
+
+01:25:56.719 --> 01:25:59.600
+registers or a user signs up and the
+
+01:25:59.600 --> 01:26:02.360
+server assigns it a role let's say it
+
+01:26:02.360 --> 01:26:05.280
+assigns it a user role or depending on
+
+01:26:05.280 --> 01:26:08.280
+the use case it assigns it a admin role
+
+01:26:08.280 --> 01:26:10.520
+and in the subsequent request once the
+
+01:26:10.520 --> 01:26:12.840
+user sends its token or it could be
+
+01:26:12.840 --> 01:26:15.080
+session ID using stateful session ID
+
+01:26:15.080 --> 01:26:17.920
+using stateful authentications or a JWT
+
+01:26:17.920 --> 01:26:19.920
+using stateless authentication whatever
+
+01:26:19.920 --> 01:26:21.639
+the means of authentication it is it
+
+01:26:21.639 --> 01:26:24.719
+sends its identification
+
+01:26:24.719 --> 01:26:27.360
+and the server can deduce what is the
+
+01:26:27.360 --> 01:26:30.440
+role of the user using that token or it
+
+01:26:30.440 --> 01:26:32.639
+can do a database lookup and see what
+
+01:26:32.639 --> 01:26:35.400
+the assigned role of that user is
+
+01:26:35.400 --> 01:26:37.800
+whether the role is user or the role is
+
+01:26:37.800 --> 01:26:40.600
+admin and depending on the role of that
+
+01:26:40.600 --> 01:26:43.000
+user that is deduced early in the
+
+01:26:43.000 --> 01:26:45.960
+request cycle and it is passed on to the
+
+01:26:45.960 --> 01:26:48.280
+next set of middlewares uh we'll talk
+
+01:26:48.280 --> 01:26:49.920
+about middleware and how the middleware
+
+01:26:49.920 --> 01:26:52.840
+chain works in the in a future video but
+
+01:26:52.840 --> 01:26:54.639
+imagine in the first entry point the
+
+01:26:54.639 --> 01:26:57.960
+server checks your uh your identity and
+
+01:26:57.960 --> 01:27:00.760
+checks your role and it attaches that
+
+01:27:00.760 --> 01:27:03.239
+information so that the next set of code
+
+01:27:03.239 --> 01:27:05.880
+the next set of logic that next set of
+
+01:27:05.880 --> 01:27:08.239
+logic can have access to this
+
+01:27:08.239 --> 01:27:09.880
+information so that they can decide
+
+01:27:09.880 --> 01:27:13.239
+whether whether a user has access to the
+
+01:27:13.239 --> 01:27:16.080
+dead zone notes and the user will have
+
+01:27:16.080 --> 01:27:18.280
+access to the dead zone notes if the
+
+01:27:18.280 --> 01:27:21.400
+role is admin and if the user role is uh
+
+01:27:21.400 --> 01:27:25.040
+user if the role is user then the API
+
+01:27:25.040 --> 01:27:26.719
+will fail and it will the server will
+
+01:27:26.719 --> 01:27:28.920
+send an error called forbidden with
+
+01:27:28.920 --> 01:27:31.800
+status 403 which means you don't have
+
+01:27:31.800 --> 01:27:34.320
+enough permission to perform this task
+
+01:27:34.320 --> 01:27:36.719
+or access this resource that's the whole
+
+01:27:36.719 --> 01:27:39.719
+idea of arback role based access control
+
+01:27:39.719 --> 01:27:41.480
+and that's pretty much all you need to
+
+01:27:41.480 --> 01:27:44.000
+know about authorization and our back
+
+01:27:44.000 --> 01:27:45.880
+since we are talking about
+
+01:27:45.880 --> 01:27:48.760
+authentication authorization and it's in
+
+01:27:48.760 --> 01:27:51.360
+the context of back and Inus two things
+
+01:27:51.360 --> 01:27:53.920
+that I want people to know these two
+
+01:27:53.920 --> 01:27:54.719
+things
+
+01:27:54.719 --> 01:27:57.159
+is sending appropriate error messages in
+
+01:27:57.159 --> 01:27:59.320
+the authentication workflow and some
+
+01:27:59.320 --> 01:28:01.480
+info about timing attacks so the first
+
+01:28:01.480 --> 01:28:03.600
+thing error messages during the course
+
+01:28:03.600 --> 01:28:05.520
+of authentication there will be
+
+01:28:05.520 --> 01:28:08.360
+instances when you have to send messages
+
+01:28:08.360 --> 01:28:11.040
+to the client the user logs in with a
+
+01:28:11.040 --> 01:28:13.040
+certain email and you could not find
+
+01:28:13.040 --> 01:28:15.199
+that email in your database and you send
+
+01:28:15.199 --> 01:28:17.119
+a very helpful message called user not
+
+01:28:17.119 --> 01:28:20.440
+found or let's say the email was found
+
+01:28:20.440 --> 01:28:22.800
+but the password was incorrect so you
+
+01:28:22.800 --> 01:28:24.520
+sent a friendly message called incorrect
+
+01:28:24.520 --> 01:28:27.639
+password the same way the user tried
+
+01:28:27.639 --> 01:28:29.679
+invalid credentials
+
+01:28:29.679 --> 01:28:32.800
+for sometimes for invalid credential for
+
+01:28:32.800 --> 01:28:34.239
+a few times and you send a message
+
+01:28:34.239 --> 01:28:36.280
+account locked due to too many failed
+
+01:28:36.280 --> 01:28:38.760
+attempts and while these messages are
+
+01:28:38.760 --> 01:28:42.639
+helpful for legitimate users they also
+
+01:28:42.639 --> 01:28:45.960
+provide attackers with clues for example
+
+01:28:45.960 --> 01:28:48.320
+if the error indicates user not found
+
+01:28:48.320 --> 01:28:50.480
+the attacker learns that the username
+
+01:28:50.480 --> 01:28:53.560
+does not exist and if they're trying to
+
+01:28:53.560 --> 01:28:56.400
+breach users some users account they
+
+01:28:56.400 --> 01:28:58.320
+will move on to the next user they will
+
+01:28:58.320 --> 01:29:00.480
+try with a different email and they will
+
+01:29:00.480 --> 01:29:02.760
+keep moving on to the next users if they
+
+01:29:02.760 --> 01:29:05.639
+have a certain list of users they that
+
+01:29:05.639 --> 01:29:08.840
+they want to breach the same way if you
+
+01:29:08.840 --> 01:29:11.119
+send a message called incorrect password
+
+01:29:11.119 --> 01:29:13.360
+now the attacker knows that the username
+
+01:29:13.360 --> 01:29:15.560
+was correct and now they only have to
+
+01:29:15.560 --> 01:29:18.520
+breach the password so they will try a
+
+01:29:18.520 --> 01:29:21.159
+list of brute passwords using brute
+
+01:29:21.159 --> 01:29:23.520
+forcing or dictionary attacks and they
+
+01:29:23.520 --> 01:29:26.639
+will there attack surface will increase
+
+01:29:26.639 --> 01:29:28.480
+because they had some kind of
+
+01:29:28.480 --> 01:29:30.639
+confirmation from you as a server as a
+
+01:29:30.639 --> 01:29:32.560
+backend engineer you should be aware
+
+01:29:32.560 --> 01:29:35.360
+that never send specific messages when
+
+01:29:35.360 --> 01:29:37.760
+it is about authentication right never
+
+01:29:37.760 --> 01:29:40.119
+send friendly messages like these always
+
+01:29:40.119 --> 01:29:43.000
+keep any message related to
+
+01:29:43.000 --> 01:29:46.280
+authentication generic so you can do you
+
+01:29:46.280 --> 01:29:49.600
+can save authentication failed you can
+
+01:29:49.600 --> 01:29:51.800
+do authentication failed for all the
+
+01:29:51.800 --> 01:29:54.119
+three cases does not matter what happens
+
+01:29:54.119 --> 01:29:57.000
+what kind of uh authentication failure
+
+01:29:57.000 --> 01:29:59.239
+happens always send a generic message to
+
+01:29:59.239 --> 01:30:02.040
+the client so that the attacker is
+
+01:30:02.040 --> 01:30:04.840
+always uh confused if if it's an
+
+01:30:04.840 --> 01:30:08.199
+attacker it's confused that what is the
+
+01:30:08.199 --> 01:30:10.880
+next set of actions it they should take
+
+01:30:10.880 --> 01:30:12.960
+to breach the system that's one
+
+01:30:12.960 --> 01:30:14.520
+important thing you have to remember
+
+01:30:14.520 --> 01:30:17.119
+always send generic error messages
+
+01:30:17.119 --> 01:30:19.239
+during your authentication workflow
+
+01:30:19.239 --> 01:30:21.440
+during your authentication life cycle do
+
+01:30:21.440 --> 01:30:23.960
+not send friendly client friendly or
+
+01:30:23.960 --> 01:30:25.840
+user friendly error messages
+
+01:30:25.840 --> 01:30:28.040
+particularly in this workflow you can
+
+01:30:28.040 --> 01:30:30.639
+send user friendly error messages during
+
+01:30:30.639 --> 01:30:32.560
+other workflows like validations or
+
+01:30:32.560 --> 01:30:34.760
+other apis in the security World there
+
+01:30:34.760 --> 01:30:37.199
+is another kind of attack even though it
+
+01:30:37.199 --> 01:30:41.280
+is rare it is called a timing attack and
+
+01:30:41.280 --> 01:30:44.239
+how it works is in a typical
+
+01:30:44.239 --> 01:30:46.760
+authentication workflow when the user
+
+01:30:46.760 --> 01:30:50.840
+submits their credential the email and
+
+01:30:50.840 --> 01:30:53.800
+the password first the server verifies
+
+01:30:53.800 --> 01:30:56.480
+the the username or the email or the
+
+01:30:56.480 --> 01:30:58.920
+username whatever it is provided for the
+
+01:30:58.920 --> 01:31:01.400
+first field it verifies it if it tries
+
+01:31:01.400 --> 01:31:03.840
+to find if it exists if the user exists
+
+01:31:03.840 --> 01:31:07.040
+in the platform then the next step is if
+
+01:31:07.040 --> 01:31:08.960
+they are handling it they check if the
+
+01:31:08.960 --> 01:31:10.880
+account is locked or if the account is
+
+01:31:10.880 --> 01:31:13.480
+suspended for a few time because of a
+
+01:31:13.480 --> 01:31:16.400
+couple of invalid credentials that the
+
+01:31:16.400 --> 01:31:20.440
+user has tried with in the near past so
+
+01:31:20.440 --> 01:31:23.119
+servers have this mechanism where they
+
+01:31:23.119 --> 01:31:25.360
+lock a a particular user account for
+
+01:31:25.360 --> 01:31:28.320
+some time for 2 minutes or 4 minutes or
+
+01:31:28.320 --> 01:31:32.320
+a day if they try too many invalid
+
+01:31:32.320 --> 01:31:34.520
+authentication attempts so the second
+
+01:31:34.520 --> 01:31:37.840
+step is first step is find user second
+
+01:31:37.840 --> 01:31:40.960
+step is check if they are locked okay if
+
+01:31:40.960 --> 01:31:43.040
+they are not locked third step is
+
+01:31:43.040 --> 01:31:45.400
+comparing the password the provided
+
+01:31:45.400 --> 01:31:50.040
+password with the stored hash the stored
+
+01:31:50.040 --> 01:31:52.920
+hash that the server has stored in the
+
+01:31:52.920 --> 01:31:55.840
+database because passwords are not
+
+01:31:55.840 --> 01:31:57.840
+stored in plain text when you sign up
+
+01:31:57.840 --> 01:32:00.320
+into a platform your password is taken
+
+01:32:00.320 --> 01:32:02.800
+they're hashed into a particular
+
+01:32:02.800 --> 01:32:05.600
+cryptographically safe string then they
+
+01:32:05.600 --> 01:32:07.280
+are stored in the database and there is
+
+01:32:07.280 --> 01:32:09.480
+no way to get the plain text value of
+
+01:32:09.480 --> 01:32:11.840
+that password even for the server right
+
+01:32:11.840 --> 01:32:14.600
+the server can only encrypt that
+
+01:32:14.600 --> 01:32:17.639
+password in into a particular string and
+
+01:32:17.639 --> 01:32:19.639
+then it can store that password so that
+
+01:32:19.639 --> 01:32:21.719
+so that the next time you provide your
+
+01:32:21.719 --> 01:32:25.040
+password it can compare it can hash that
+
+01:32:25.040 --> 01:32:26.880
+password it can encrypt that password
+
+01:32:26.880 --> 01:32:30.719
+into the same form it can fetch the
+
+01:32:30.719 --> 01:32:32.639
+previously stored password from the
+
+01:32:32.639 --> 01:32:34.920
+database and then it can compare those
+
+01:32:34.920 --> 01:32:38.360
+two that's the way servers check if the
+
+01:32:38.360 --> 01:32:40.280
+password is correct or not that's the
+
+01:32:40.280 --> 01:32:42.480
+typical workflow of checking if the user
+
+01:32:42.480 --> 01:32:45.080
+has provided correct password or not
+
+01:32:45.080 --> 01:32:46.960
+they take the provided password they
+
+01:32:46.960 --> 01:32:49.440
+hash it using the same algorithms using
+
+01:32:49.440 --> 01:32:52.119
+the same key and they check that version
+
+01:32:52.119 --> 01:32:53.840
+with the stored hashed version in the
+
+01:32:53.840 --> 01:32:55.520
+the database and they check if they are
+
+01:32:55.520 --> 01:32:57.360
+same or not they're not same then the
+
+01:32:57.360 --> 01:32:59.440
+password is incorrect okay that is the
+
+01:32:59.440 --> 01:33:01.560
+third step check password and now the
+
+01:33:01.560 --> 01:33:04.800
+problem here is if the username is
+
+01:33:04.800 --> 01:33:07.239
+invalid if the username is invalid in
+
+01:33:07.239 --> 01:33:09.600
+the first step the system will terminate
+
+01:33:09.600 --> 01:33:11.719
+there only and you will get uh some
+
+01:33:11.719 --> 01:33:14.719
+response that user not found and that
+
+01:33:14.719 --> 01:33:17.520
+will have a faster response time as
+
+01:33:17.520 --> 01:33:20.199
+compared to the system failing at the
+
+01:33:20.199 --> 01:33:22.960
+third step at the third step where
+
+01:33:22.960 --> 01:33:25.719
+username is is valid but the password is
+
+01:33:25.719 --> 01:33:28.360
+incorrect In this case the response will
+
+01:33:28.360 --> 01:33:30.719
+have some kind of delay because it
+
+01:33:30.719 --> 01:33:33.239
+failed in the third step and the system
+
+01:33:33.239 --> 01:33:35.520
+will take a little longer due to the
+
+01:33:35.520 --> 01:33:37.920
+additional step of hashing the password
+
+01:33:37.920 --> 01:33:40.159
+hashing the password takes a little
+
+01:33:40.159 --> 01:33:42.679
+longer than doing the other operations
+
+01:33:42.679 --> 01:33:46.000
+that's why if the username is invalid
+
+01:33:46.000 --> 01:33:48.000
+the system will have a faster response
+
+01:33:48.000 --> 01:33:50.199
+if the password is invalid system will
+
+01:33:50.199 --> 01:33:53.400
+have a little delay in the response and
+
+01:33:53.400 --> 01:33:55.719
+use using that parameter that delay
+
+01:33:55.719 --> 01:33:57.840
+whatever 200 milliseconds or whatever
+
+01:33:57.840 --> 01:34:01.119
+the delay is attackers can can find out
+
+01:34:01.119 --> 01:34:04.639
+whether that username was correct or not
+
+01:34:04.639 --> 01:34:07.600
+or at what step the server failed to
+
+01:34:07.600 --> 01:34:09.440
+authenticate and they can find if the
+
+01:34:09.440 --> 01:34:11.400
+usern name was invalid or the password
+
+01:34:11.400 --> 01:34:14.719
+was invalid and they can use this
+
+01:34:14.719 --> 01:34:16.520
+strategy and they can use this
+
+01:34:16.520 --> 01:34:20.199
+information to further strategize their
+
+01:34:20.199 --> 01:34:23.040
+attack plan they can decide whether to
+
+01:34:23.040 --> 01:34:25.760
+Target on the username or to Target on
+
+01:34:25.760 --> 01:34:28.080
+the password based on brute force or
+
+01:34:28.080 --> 01:34:29.719
+dictionary attacks and all so what you
+
+01:34:29.719 --> 01:34:32.679
+can do is as a backend engineer to
+
+01:34:32.679 --> 01:34:35.080
+defend against these kinds of timing
+
+01:34:35.080 --> 01:34:37.159
+attacks you can you have to make sure
+
+01:34:37.159 --> 01:34:39.199
+that authentication systems must
+
+01:34:39.199 --> 01:34:41.400
+introduce measures to equalize the
+
+01:34:41.400 --> 01:34:44.480
+response times one method you can use is
+
+01:34:44.480 --> 01:34:47.119
+constant time operations there are some
+
+01:34:47.119 --> 01:34:49.480
+cryptographically secure constant time
+
+01:34:49.480 --> 01:34:51.719
+comparison functions for password hashes
+
+01:34:51.719 --> 01:34:53.920
+these functions ensure that execution
+
+01:34:53.920 --> 01:34:57.360
+time does not vary based on the input
+
+01:34:57.360 --> 01:34:59.760
+similarity that is one method you can
+
+01:34:59.760 --> 01:35:02.199
+use the second method that you can use
+
+01:35:02.199 --> 01:35:06.040
+this you can simulate a response delay
+
+01:35:06.040 --> 01:35:07.760
+uh using whatever programming language
+
+01:35:07.760 --> 01:35:09.600
+that you're using if you're using node
+
+01:35:09.600 --> 01:35:11.719
+just you can do set timeout or if you're
+
+01:35:11.719 --> 01:35:14.080
+using goang you can do time do sleep so
+
+01:35:14.080 --> 01:35:17.880
+you can do a simulation so that even in
+
+01:35:17.880 --> 01:35:20.560
+case of username not matching the system
+
+01:35:20.560 --> 01:35:23.000
+does not send a response immediately it
+
+01:35:23.000 --> 01:35:25.119
+simulates some kind of response like 200
+
+01:35:25.119 --> 01:35:27.040
+milliseconds of delay and then send a
+
+01:35:27.040 --> 01:35:29.960
+response so that the attackers cannot
+
+01:35:29.960 --> 01:35:31.840
+measure the timing differences between a
+
+01:35:31.840 --> 01:35:34.080
+username failing and a password failing
+
+01:35:34.080 --> 01:35:36.440
+because you are simulating a fake delay
+
+01:35:36.440 --> 01:35:39.199
+but these are the two major kinds of
+
+01:35:39.199 --> 01:35:41.000
+security related information that you
+
+01:35:41.000 --> 01:35:42.719
+should have in mind while you are
+
+01:35:42.719 --> 01:35:44.119
+implementing authentication and
+
+01:35:44.119 --> 01:35:47.400
+authorization and with that that's all
+
+01:35:47.400 --> 01:35:49.920
+about authentication and authorization
+
+01:35:49.920 --> 01:35:51.400
+that you should know as a backend
+
+01:35:51.400 --> 01:35:53.840
+engineer and in the next video we will
+
+01:35:53.840 --> 01:35:55.199
+move on to validations and
+
+01:35:55.199 --> 01:35:58.080
+transformations

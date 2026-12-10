@@ -1,0 +1,2752 @@
+WEBVTT
+
+00:00:00.120 --> 00:00:02.720
+validations and transformation this
+
+00:00:02.720 --> 00:00:06.080
+video is just about keeping a set of
+
+00:00:06.080 --> 00:00:10.160
+things a set of rules or guidelines in
+
+00:00:10.160 --> 00:00:13.160
+mind while you are designing your apis
+
+00:00:13.160 --> 00:00:15.000
+these are mostly related to data
+
+00:00:15.000 --> 00:00:17.520
+integrity and security that's where
+
+00:00:17.520 --> 00:00:19.359
+validations and Transformations come
+
+00:00:19.359 --> 00:00:22.640
+into play so let's understand where
+
+00:00:22.640 --> 00:00:25.279
+exactly do we use it this we have
+
+00:00:25.279 --> 00:00:27.880
+already discussed in a typical backend
+
+00:00:27.880 --> 00:00:29.560
+architecture we have different different
+
+00:00:29.560 --> 00:00:33.960
+layers of execution so the bottom layer
+
+00:00:33.960 --> 00:00:37.559
+is mostly called the repository layer
+
+00:00:37.559 --> 00:00:39.360
+which mostly deals with database
+
+00:00:39.360 --> 00:00:41.760
+connections and database uh query
+
+00:00:41.760 --> 00:00:44.320
+executions and insertions deletions and
+
+00:00:44.320 --> 00:00:47.199
+everything uh related to data it could
+
+00:00:47.199 --> 00:00:50.879
+be a traditional relational database or
+
+00:00:50.879 --> 00:00:53.280
+it could be redis or any other kind of
+
+00:00:53.280 --> 00:00:55.920
+database a some kind of persistent
+
+00:00:55.920 --> 00:00:59.079
+storage and above that we have our
+
+00:00:59.079 --> 00:01:01.600
+service layer service layer and this
+
+00:01:01.600 --> 00:01:04.600
+layer typically deals with executing
+
+00:01:04.600 --> 00:01:06.760
+your business logic different different
+
+00:01:06.760 --> 00:01:09.360
+things that you might do in a typical
+
+00:01:09.360 --> 00:01:13.560
+API execution right so it could be
+
+00:01:13.560 --> 00:01:17.240
+calling one or two repository methods
+
+00:01:17.240 --> 00:01:20.320
+and sending a notification to different
+
+00:01:20.320 --> 00:01:22.759
+different devices and sending an email
+
+00:01:22.759 --> 00:01:28.920
+to users and storing data and making a
+
+00:01:28.920 --> 00:01:32.799
+web hook call etc etc service basically
+
+00:01:32.799 --> 00:01:34.840
+defines all the functionality that an
+
+00:01:34.840 --> 00:01:37.439
+API call usually has a typical service
+
+00:01:37.439 --> 00:01:40.720
+method calls one or more methods from
+
+00:01:40.720 --> 00:01:44.159
+repository layer to interact with the
+
+00:01:44.159 --> 00:01:48.240
+databases above that we have our we have
+
+00:01:48.240 --> 00:01:52.119
+controller layers okay and in this layer
+
+00:01:52.119 --> 00:01:54.799
+uh it calls whatever the method that is
+
+00:01:54.799 --> 00:01:56.759
+defined in the service layer which
+
+00:01:56.759 --> 00:01:59.360
+executes all the business logic it calls
+
+00:01:59.360 --> 00:02:02.640
+the itory methods uh and it sends email
+
+00:02:02.640 --> 00:02:04.840
+notifications whatever everything that
+
+00:02:04.840 --> 00:02:07.640
+an API is expected to do and all the
+
+00:02:07.640 --> 00:02:10.399
+data that the API is expected to return
+
+00:02:10.399 --> 00:02:13.520
+so all of that responsibility falls upon
+
+00:02:13.520 --> 00:02:16.440
+the service layer and the controller
+
+00:02:16.440 --> 00:02:19.519
+layer calls the service layer whatever
+
+00:02:19.519 --> 00:02:21.400
+method that is associated with that
+
+00:02:21.400 --> 00:02:25.160
+particular API it calls that method and
+
+00:02:25.160 --> 00:02:27.480
+whatever data is returned from that
+
+00:02:27.480 --> 00:02:31.120
+service method is returned to the user
+
+00:02:31.120 --> 00:02:34.319
+in that HTTP connection the reason we
+
+00:02:34.319 --> 00:02:36.519
+separate out controller layer and the
+
+00:02:36.519 --> 00:02:39.159
+service layer is because we want to keep
+
+00:02:39.159 --> 00:02:42.280
+the HTTP related stuff in a different
+
+00:02:42.280 --> 00:02:46.159
+layer HTTP related stuff as in uh what
+
+00:02:46.159 --> 00:02:49.120
+error code to return or what uh success
+
+00:02:49.120 --> 00:02:51.959
+code to return to the client and what
+
+00:02:51.959 --> 00:02:55.159
+what format the data is expected to be
+
+00:02:55.159 --> 00:02:57.879
+returned in that API and what are the
+
+00:02:57.879 --> 00:03:00.120
+validations that we need to do that
+
+00:03:00.120 --> 00:03:03.239
+we'll see soon and all this data related
+
+00:03:03.239 --> 00:03:06.440
+stuff and all the HTTP logic related
+
+00:03:06.440 --> 00:03:09.360
+stuff we want to separate out into a
+
+00:03:09.360 --> 00:03:11.120
+different layer that's why we keep the
+
+00:03:11.120 --> 00:03:14.120
+controller layer it deals with all the
+
+00:03:14.120 --> 00:03:16.720
+data that comes from clients and all the
+
+00:03:16.720 --> 00:03:21.000
+data that goes out to the client and
+
+00:03:21.000 --> 00:03:22.720
+internally it calls the service layer
+
+00:03:22.720 --> 00:03:25.200
+and service layer internally might call
+
+00:03:25.200 --> 00:03:26.959
+the repository layer and it might not
+
+00:03:26.959 --> 00:03:28.959
+depending on the requirements and that's
+
+00:03:28.959 --> 00:03:33.000
+how a typical API call looks like it it
+
+00:03:33.000 --> 00:03:34.840
+reaches the controller layer and
+
+00:03:34.840 --> 00:03:36.400
+controller layer interacts with the
+
+00:03:36.400 --> 00:03:38.400
+service layer service layer interact
+
+00:03:38.400 --> 00:03:41.400
+with the repository layer and whatever
+
+00:03:41.400 --> 00:03:43.280
+data is returned from the service layer
+
+00:03:43.280 --> 00:03:46.120
+is returned to the user whoever is
+
+00:03:46.120 --> 00:03:48.360
+making the API call this is a very
+
+00:03:48.360 --> 00:03:50.760
+simplified execution call now where
+
+00:03:50.760 --> 00:03:53.439
+exactly do we have validations and
+
+00:03:53.439 --> 00:03:56.799
+transformation ideally validations and
+
+00:03:56.799 --> 00:03:59.439
+Transformations happen somewhere here at
+
+00:03:59.439 --> 00:04:03.560
+this point point the the point where the
+
+00:04:03.560 --> 00:04:07.599
+data that is sent by the client it is
+
+00:04:07.599 --> 00:04:11.879
+typically a Json payload and the point
+
+00:04:11.879 --> 00:04:15.280
+where the data reaches the server which
+
+00:04:15.280 --> 00:04:18.959
+is the control erer it first it goes to
+
+00:04:18.959 --> 00:04:21.680
+the route matching algorithm whatever
+
+00:04:21.680 --> 00:04:25.320
+route is matched it calls the respective
+
+00:04:25.320 --> 00:04:28.400
+controller method of that route whatever
+
+00:04:28.400 --> 00:04:30.400
+controller method is assigned to to that
+
+00:04:30.400 --> 00:04:33.520
+route matching pattern now after the
+
+00:04:33.520 --> 00:04:36.280
+route is matched and before we start
+
+00:04:36.280 --> 00:04:38.520
+executing whatever business logic we
+
+00:04:38.520 --> 00:04:41.039
+have in the controller layer the first
+
+00:04:41.039 --> 00:04:43.720
+step that we do is the validations and
+
+00:04:43.720 --> 00:04:46.199
+Transformations at this point at exactly
+
+00:04:46.199 --> 00:04:49.039
+this point before any significant logic
+
+00:04:49.039 --> 00:04:52.280
+is run or executed in the controller
+
+00:04:52.280 --> 00:04:54.800
+layer before calling the service methods
+
+00:04:54.800 --> 00:04:56.960
+or before executing the business logic
+
+00:04:56.960 --> 00:04:58.680
+this is where we do validations and
+
+00:04:58.680 --> 00:05:02.320
+transformations what is the idea behind
+
+00:05:02.320 --> 00:05:04.240
+validations and transformation why are
+
+00:05:04.240 --> 00:05:06.919
+we talking about it so imagine this is
+
+00:05:06.919 --> 00:05:09.919
+our server and we have different
+
+00:05:09.919 --> 00:05:12.360
+different clients all over the world
+
+00:05:12.360 --> 00:05:15.240
+different different users and all of
+
+00:05:15.240 --> 00:05:18.759
+them make API calls they make HTTP
+
+00:05:18.759 --> 00:05:21.319
+connections and they make API calls to
+
+00:05:21.319 --> 00:05:24.400
+the server now the idea behind
+
+00:05:24.400 --> 00:05:26.639
+validations and transformation is
+
+00:05:26.639 --> 00:05:30.080
+whatever data whatever Json payload
+
+00:05:30.080 --> 00:05:32.400
+these clients are sending whatever query
+
+00:05:32.400 --> 00:05:34.759
+parameters whatever query parameters
+
+00:05:34.759 --> 00:05:36.440
+these clients are sending or whatever
+
+00:05:36.440 --> 00:05:39.560
+path parameters also any kind of data it
+
+00:05:39.560 --> 00:05:41.319
+can be Json payload it can be query
+
+00:05:41.319 --> 00:05:43.240
+parameters it can be path parameters it
+
+00:05:43.240 --> 00:05:45.600
+can be headers whatever all these kinds
+
+00:05:45.600 --> 00:05:49.560
+of data before they enter into our
+
+00:05:49.560 --> 00:05:52.919
+server the first entry point which uh as
+
+00:05:52.919 --> 00:05:55.919
+you know after the route is matched and
+
+00:05:55.919 --> 00:05:58.880
+it calls the associated controller
+
+00:05:58.880 --> 00:06:00.840
+method before before that happens we
+
+00:06:00.840 --> 00:06:04.440
+want to make sure all this data the Json
+
+00:06:04.440 --> 00:06:06.199
+the query parameters the path parameters
+
+00:06:06.199 --> 00:06:09.759
+all these data are in the expected
+
+00:06:09.759 --> 00:06:12.199
+format they are in the expected format
+
+00:06:12.199 --> 00:06:13.960
+which means we want to make sure that
+
+00:06:13.960 --> 00:06:16.880
+whatever data this particular API needs
+
+00:06:16.880 --> 00:06:19.680
+the user is sending that data in the
+
+00:06:19.680 --> 00:06:23.720
+exact format that the API expects in
+
+00:06:23.720 --> 00:06:25.560
+which means let's say it's a Json
+
+00:06:25.560 --> 00:06:29.199
+payload and we want a field called name
+
+00:06:29.199 --> 00:06:32.280
+we want to field call named and we have
+
+00:06:32.280 --> 00:06:35.560
+this requirement for this API we are
+
+00:06:35.560 --> 00:06:37.560
+expecting one Json payload in the
+
+00:06:37.560 --> 00:06:40.280
+request body and inside the Json we are
+
+00:06:40.280 --> 00:06:42.880
+expecting a field called name which is a
+
+00:06:42.880 --> 00:06:45.840
+string and there could be other
+
+00:06:45.840 --> 00:06:48.759
+restrictions also we want a string whose
+
+00:06:48.759 --> 00:06:52.360
+length is between five characters to 100
+
+00:06:52.360 --> 00:06:55.039
+characters and it we can be as specific
+
+00:06:55.039 --> 00:06:59.080
+as possible but that's the basic idea
+
+00:06:59.080 --> 00:07:01.199
+now if if we have an API that has a
+
+00:07:01.199 --> 00:07:03.440
+requirement like this we want to make
+
+00:07:03.440 --> 00:07:05.840
+sure that when the data reaches and
+
+00:07:05.840 --> 00:07:08.199
+before we start executing before we go
+
+00:07:08.199 --> 00:07:10.720
+into the service layer before we start
+
+00:07:10.720 --> 00:07:12.680
+calling the database methods we before
+
+00:07:12.680 --> 00:07:15.160
+we do anything significant we want to
+
+00:07:15.160 --> 00:07:17.759
+make sure that the structure of the data
+
+00:07:17.759 --> 00:07:22.280
+is in the exact format that we expect so
+
+00:07:22.280 --> 00:07:24.639
+when the Json reaches at this entry
+
+00:07:24.639 --> 00:07:27.000
+point we execute our validation and
+
+00:07:27.000 --> 00:07:29.199
+transformation pipeline so which is
+
+00:07:29.199 --> 00:07:30.639
+basically basically a middleware
+
+00:07:30.639 --> 00:07:32.960
+function or some kind of utility
+
+00:07:32.960 --> 00:07:35.840
+function that we use that we reuse in
+
+00:07:35.840 --> 00:07:39.199
+every API and we provided a a particular
+
+00:07:39.199 --> 00:07:42.400
+schema that we want to validate against
+
+00:07:42.400 --> 00:07:44.720
+which makes sure it goes through all the
+
+00:07:44.720 --> 00:07:47.000
+fields of that Json so we are saying we
+
+00:07:47.000 --> 00:07:50.000
+are expecting field call name so it
+
+00:07:50.000 --> 00:07:51.720
+checks whether there is a field call
+
+00:07:51.720 --> 00:07:54.039
+name in that Json payload then it sends
+
+00:07:54.039 --> 00:07:56.599
+an error right away to the client that
+
+00:07:56.599 --> 00:07:58.560
+the name field is required which is not
+
+00:07:58.560 --> 00:08:01.440
+provided in the Json payload in the same
+
+00:08:01.440 --> 00:08:04.680
+way if the name field is present then it
+
+00:08:04.680 --> 00:08:06.919
+goes one level deep it checks the value
+
+00:08:06.919 --> 00:08:08.599
+of the name it checks whether the name
+
+00:08:08.599 --> 00:08:10.520
+field is a string or not whether we are
+
+00:08:10.520 --> 00:08:13.720
+sending an array uh in the name field
+
+00:08:13.720 --> 00:08:16.599
+when the AP is expecting a string then
+
+00:08:16.599 --> 00:08:19.400
+it checks the type of the data if the
+
+00:08:19.400 --> 00:08:22.240
+data is string or not if it is string
+
+00:08:22.240 --> 00:08:24.080
+then it continues if it is not a string
+
+00:08:24.080 --> 00:08:25.840
+then it sends an error message to the
+
+00:08:25.840 --> 00:08:28.080
+client that they're expecting a string
+
+00:08:28.080 --> 00:08:29.680
+but you are sending an error you are
+
+00:08:29.680 --> 00:08:32.039
+sending a bullion whatever the data the
+
+00:08:32.039 --> 00:08:35.159
+client is sending out then if that value
+
+00:08:35.159 --> 00:08:38.240
+of that name field is string then it
+
+00:08:38.240 --> 00:08:40.240
+goes inside it checks the length of the
+
+00:08:40.240 --> 00:08:43.560
+field uh the length of the value so our
+
+00:08:43.560 --> 00:08:45.600
+requirement our the Restriction that we
+
+00:08:45.600 --> 00:08:48.600
+have put on this field is the length
+
+00:08:48.600 --> 00:08:51.040
+should be five characters to 100
+
+00:08:51.040 --> 00:08:53.800
+characters and if the condition does not
+
+00:08:53.800 --> 00:08:56.399
+satisfy if the client is sending a huge
+
+00:08:56.399 --> 00:08:59.480
+field if it is sending a whole paragraph
+
+00:08:59.480 --> 00:09:01.320
+then we immediately send an error that
+
+00:09:01.320 --> 00:09:04.200
+the length is too long similarly if the
+
+00:09:04.200 --> 00:09:06.240
+client is sending a two character string
+
+00:09:06.240 --> 00:09:10.079
+then we also send an error that the
+
+00:09:10.079 --> 00:09:12.920
+expected length is not matched whatever
+
+00:09:12.920 --> 00:09:15.160
+the customized error message is now the
+
+00:09:15.160 --> 00:09:17.839
+whole idea is with this example we just
+
+00:09:17.839 --> 00:09:21.760
+made sure that this payload this data
+
+00:09:21.760 --> 00:09:25.040
+structure that this API needs to do
+
+00:09:25.040 --> 00:09:27.440
+whatever uh database operation it needs
+
+00:09:27.440 --> 00:09:29.959
+to do to execute what whatever business
+
+00:09:29.959 --> 00:09:33.160
+logic it uh needs to execute we just
+
+00:09:33.160 --> 00:09:35.720
+made sure that the data is at least in
+
+00:09:35.720 --> 00:09:38.440
+the expected format and the reason we do
+
+00:09:38.440 --> 00:09:41.279
+it at the entry point is because we
+
+00:09:41.279 --> 00:09:44.360
+don't have any unexpected state or our
+
+00:09:44.360 --> 00:09:47.519
+system does not break under unexpected
+
+00:09:47.519 --> 00:09:51.160
+circumstances and by unexpected I mean
+
+00:09:51.160 --> 00:09:52.800
+let's imagine we did not have this
+
+00:09:52.800 --> 00:09:56.320
+validation Pipeline and the client sent
+
+00:09:56.320 --> 00:09:58.760
+this payload we the client sent this
+
+00:09:58.760 --> 00:10:00.160
+Json
+
+00:10:00.160 --> 00:10:03.880
+with name as value zero instead of a
+
+00:10:03.880 --> 00:10:06.640
+string it send the value name as zero
+
+00:10:06.640 --> 00:10:10.040
+now what happened as in our previous
+
+00:10:10.040 --> 00:10:12.800
+demo as you know here we are doing
+
+00:10:12.800 --> 00:10:15.079
+validations let's say we did not do
+
+00:10:15.079 --> 00:10:17.519
+validations here so the data reached
+
+00:10:17.519 --> 00:10:22.240
+here the Json with this value name as
+
+00:10:22.240 --> 00:10:24.519
+zero the data reached here in the
+
+00:10:24.519 --> 00:10:26.560
+controller layer and since we are not
+
+00:10:26.560 --> 00:10:28.480
+doing validations the controller layer
+
+00:10:28.480 --> 00:10:31.040
+in turn call a service layer and It
+
+00:10:31.040 --> 00:10:33.360
+executes Whatever the business logic is
+
+00:10:33.360 --> 00:10:34.880
+and the service layer in turn calls a
+
+00:10:34.880 --> 00:10:37.920
+repository method we are uh creating a
+
+00:10:37.920 --> 00:10:40.000
+new document we are creating a new row
+
+00:10:40.000 --> 00:10:43.079
+in the database for some kind of entity
+
+00:10:43.079 --> 00:10:45.360
+let's say it's a book name so we are
+
+00:10:45.360 --> 00:10:47.200
+expecting the name of the book and
+
+00:10:47.200 --> 00:10:49.240
+depending on that we are creating a new
+
+00:10:49.240 --> 00:10:52.760
+row in the database now because we did
+
+00:10:52.760 --> 00:10:54.839
+not do validation at the entry point of
+
+00:10:54.839 --> 00:10:57.800
+our server now what happens is the data
+
+00:10:57.800 --> 00:11:00.560
+reaches here up to the repository method
+
+00:11:00.560 --> 00:11:02.760
+and the repository method executes the
+
+00:11:02.760 --> 00:11:05.480
+database query it's some kind of insert
+
+00:11:05.480 --> 00:11:09.440
+query and it inserts this name into the
+
+00:11:09.440 --> 00:11:11.600
+new books table because we are creating
+
+00:11:11.600 --> 00:11:14.639
+a new book with the name that the user
+
+00:11:14.639 --> 00:11:17.680
+has provided with now usually in
+
+00:11:17.680 --> 00:11:20.440
+relational databases we have data type
+
+00:11:20.440 --> 00:11:23.320
+constraints when we are creating a table
+
+00:11:23.320 --> 00:11:26.600
+we usually tell the database what the
+
+00:11:26.600 --> 00:11:28.720
+type of the data is going to be for that
+
+00:11:28.720 --> 00:11:32.320
+field now when creating the books table
+
+00:11:32.320 --> 00:11:35.279
+we must have done something like this we
+
+00:11:35.279 --> 00:11:37.800
+created a column and the name of the
+
+00:11:37.800 --> 00:11:40.120
+column is name it's a bit confusing but
+
+00:11:40.120 --> 00:11:41.800
+for the sake of this example the name of
+
+00:11:41.800 --> 00:11:44.240
+the column is the string name and the
+
+00:11:44.240 --> 00:11:46.440
+data type for this is let's imagine it's
+
+00:11:46.440 --> 00:11:50.680
+a postgress uh database we can say the
+
+00:11:50.680 --> 00:11:54.200
+data type is text and it is not null
+
+00:11:54.200 --> 00:11:56.360
+okay and since this is the database
+
+00:11:56.360 --> 00:11:58.880
+level constraint for the data type which
+
+00:11:58.880 --> 00:12:01.760
+is a expecting a string in the postgress
+
+00:12:01.760 --> 00:12:05.040
+nomenclature it is expecting a text data
+
+00:12:05.040 --> 00:12:08.720
+type now since we are inserting a number
+
+00:12:08.720 --> 00:12:11.360
+data type since the client provided us
+
+00:12:11.360 --> 00:12:14.920
+with a number value we executed this
+
+00:12:14.920 --> 00:12:18.560
+insertion operation with the value zero
+
+00:12:18.560 --> 00:12:21.800
+now what happens the database call fails
+
+00:12:21.800 --> 00:12:24.959
+of course postgress uh validates all the
+
+00:12:24.959 --> 00:12:27.440
+data types before doing any kind of
+
+00:12:27.440 --> 00:12:30.120
+operation and the database called fails
+
+00:12:30.120 --> 00:12:32.120
+depending on the error handling
+
+00:12:32.120 --> 00:12:34.720
+situation of the server the client will
+
+00:12:34.720 --> 00:12:38.160
+get a 500 which means internal server
+
+00:12:38.160 --> 00:12:40.720
+error which basically says something
+
+00:12:40.720 --> 00:12:42.560
+went wrong in the server something
+
+00:12:42.560 --> 00:12:45.160
+unexpected happened in the server now
+
+00:12:45.160 --> 00:12:48.560
+that is a very poor user experience to
+
+00:12:48.560 --> 00:12:52.320
+have in a basic form API now this is why
+
+00:12:52.320 --> 00:12:55.519
+we want to make sure whatever data that
+
+00:12:55.519 --> 00:12:58.120
+the API needs that the service method
+
+00:12:58.120 --> 00:13:01.279
+needs we want to make sure at the entry
+
+00:13:01.279 --> 00:13:04.240
+point that it is of the exact same
+
+00:13:04.240 --> 00:13:07.760
+structure of the exact same restrictions
+
+00:13:07.760 --> 00:13:11.120
+that our business logic needs before we
+
+00:13:11.120 --> 00:13:14.040
+do anything significant with it so that
+
+00:13:14.040 --> 00:13:16.040
+if the data does not satisfy those
+
+00:13:16.040 --> 00:13:19.279
+constraints we can send an error code of
+
+00:13:19.279 --> 00:13:22.800
+400 which means bad request by the
+
+00:13:22.800 --> 00:13:24.800
+client we can say the data that you have
+
+00:13:24.800 --> 00:13:28.560
+sent does not satisfy our constraint so
+
+00:13:28.560 --> 00:13:30.079
+you have to read try with the
+
+00:13:30.079 --> 00:13:31.959
+appropriate data formats that is the
+
+00:13:31.959 --> 00:13:35.440
+need of validations to show a simple
+
+00:13:35.440 --> 00:13:39.519
+example of how validations look like we
+
+00:13:39.519 --> 00:13:43.199
+have a server running in this address in
+
+00:13:43.199 --> 00:13:46.839
+Local Host and we are making an API call
+
+00:13:46.839 --> 00:13:50.639
+this is insomnia we can use this tool to
+
+00:13:50.639 --> 00:13:54.279
+make API requests and we are making a
+
+00:13:54.279 --> 00:13:58.800
+post request to this endpoint / API /
+
+00:13:58.800 --> 00:14:03.560
+valid SL syntactic and in the body we
+
+00:14:03.560 --> 00:14:06.759
+are sending a empty Json payload now if
+
+00:14:06.759 --> 00:14:11.120
+we execute this we get this error which
+
+00:14:11.120 --> 00:14:14.680
+are a set of values in an array it says
+
+00:14:14.680 --> 00:14:17.600
+it the API is expecting three Fields one
+
+00:14:17.600 --> 00:14:21.160
+email one phone and one date and all of
+
+00:14:21.160 --> 00:14:22.560
+them are required and since we are
+
+00:14:22.560 --> 00:14:25.920
+sending an empty Json payload the API is
+
+00:14:25.920 --> 00:14:27.880
+throwing as an error right away that
+
+00:14:27.880 --> 00:14:29.440
+these three fields are required and you
+
+00:14:29.440 --> 00:14:33.320
+are not providing them now if let's go
+
+00:14:33.320 --> 00:14:36.839
+ahead and provide these fields so we
+
+00:14:36.839 --> 00:14:40.920
+write email let's provide some random
+
+00:14:40.920 --> 00:14:44.880
+string for the email part and then we
+
+00:14:44.880 --> 00:14:48.680
+have phone the phone also let's do some
+
+00:14:48.680 --> 00:14:52.920
+number random number and then we have a
+
+00:14:52.920 --> 00:14:55.920
+date the date let's provide a date let's
+
+00:14:55.920 --> 00:15:00.120
+say a date 2025
+
+00:15:01.040 --> 00:15:02.639
+11
+
+00:15:02.639 --> 00:15:08.000
+5 01 11 and if we execute this we get
+
+00:15:08.000 --> 00:15:12.279
+two errors that the email is invalid
+
+00:15:12.279 --> 00:15:15.360
+invalid email format and in the phone
+
+00:15:15.360 --> 00:15:17.720
+field it's saying it's expecting a
+
+00:15:17.720 --> 00:15:20.639
+string but it received a number okay so
+
+00:15:20.639 --> 00:15:22.519
+let's go ahead and satisfy these
+
+00:15:22.519 --> 00:15:24.399
+constraints for the email structure we
+
+00:15:24.399 --> 00:15:26.440
+can just do
+
+00:15:26.440 --> 00:15:29.000
+test.com let's go ahead and now the
+
+00:15:29.000 --> 00:15:31.560
+email field is satisfied it just says
+
+00:15:31.560 --> 00:15:34.279
+for the phone now for the phone let's
+
+00:15:34.279 --> 00:15:38.759
+make this string and if we run this the
+
+00:15:38.759 --> 00:15:40.800
+success code is 200 now there are
+
+00:15:40.800 --> 00:15:44.040
+different types of validations and these
+
+00:15:44.040 --> 00:15:46.920
+are not strictly the types there could
+
+00:15:46.920 --> 00:15:48.880
+be of course more number of types
+
+00:15:48.880 --> 00:15:51.560
+depending on the requirement but
+
+00:15:51.560 --> 00:15:53.920
+overally these are the three types that
+
+00:15:53.920 --> 00:15:56.000
+you will encounter most of the times the
+
+00:15:56.000 --> 00:15:58.959
+first one is syntactic what is syntactic
+
+00:15:58.959 --> 00:16:02.519
+IC validation in here we have
+
+00:16:02.519 --> 00:16:05.000
+validations like validating whether a
+
+00:16:05.000 --> 00:16:07.560
+provided string is an email or not which
+
+00:16:07.560 --> 00:16:11.240
+means the validation algorithm whatever
+
+00:16:11.240 --> 00:16:12.880
+depending on the whatever language you
+
+00:16:12.880 --> 00:16:14.560
+using whatever library that you are
+
+00:16:14.560 --> 00:16:16.839
+using that validation logic that
+
+00:16:16.839 --> 00:16:19.759
+validation algorithm will check whether
+
+00:16:19.759 --> 00:16:23.079
+the provided string satisfies this
+
+00:16:23.079 --> 00:16:25.720
+particular structure emails have this
+
+00:16:25.720 --> 00:16:28.240
+particular structure that there is this
+
+00:16:28.240 --> 00:16:29.519
+initial value
+
+00:16:29.519 --> 00:16:32.279
+let's say this called First and there is
+
+00:16:32.279 --> 00:16:35.000
+this character special character which
+
+00:16:35.000 --> 00:16:38.399
+is at the rate and there is a domain
+
+00:16:38.399 --> 00:16:41.360
+which typically follows some name
+
+00:16:41.360 --> 00:16:44.440
+followed by some top level domain which
+
+00:16:44.440 --> 00:16:49.519
+can be Orco doin anything there are like
+
+00:16:49.519 --> 00:16:50.880
+thousands of different types of domain
+
+00:16:50.880 --> 00:16:53.519
+name the email follows a typical
+
+00:16:53.519 --> 00:16:56.000
+structure like this so This validation
+
+00:16:56.000 --> 00:16:57.519
+algorithm will check whether this
+
+00:16:57.519 --> 00:16:59.240
+provider string for follows this
+
+00:16:59.240 --> 00:17:01.800
+structure or not if it doesn't it throws
+
+00:17:01.800 --> 00:17:04.480
+an error similarly validating phone
+
+00:17:04.480 --> 00:17:06.600
+numbers also follow into syntactic
+
+00:17:06.600 --> 00:17:08.360
+validation because that also has to
+
+00:17:08.360 --> 00:17:12.079
+follow a particular structure it can be
+
+00:17:12.079 --> 00:17:15.640
+the country code followed by a 10
+
+00:17:15.640 --> 00:17:20.039
+digigit number and it can be any country
+
+00:17:20.039 --> 00:17:22.079
+codes a list of country codes all over
+
+00:17:22.079 --> 00:17:24.360
+the world and depending on the country
+
+00:17:24.360 --> 00:17:27.160
+code how many digits follow the country
+
+00:17:27.160 --> 00:17:29.679
+code those types of valid they fall
+
+00:17:29.679 --> 00:17:31.520
+under syntactic validation in the same
+
+00:17:31.520 --> 00:17:35.080
+way we have let's say dates dates also
+
+00:17:35.080 --> 00:17:37.840
+have a particular structure and they
+
+00:17:37.840 --> 00:17:39.760
+also fall under syntactic validation
+
+00:17:39.760 --> 00:17:43.120
+whether a provided string falls into
+
+00:17:43.120 --> 00:17:44.720
+this structure whatever structure that
+
+00:17:44.720 --> 00:17:47.600
+AP is expecting let's say it expects in
+
+00:17:47.600 --> 00:17:52.600
+this format the year then month then day
+
+00:17:52.600 --> 00:17:54.360
+so whether this string follows this
+
+00:17:54.360 --> 00:17:56.320
+structure or not these are the some
+
+00:17:56.320 --> 00:17:58.559
+examples of syntactic validation then we
+
+00:17:58.559 --> 00:18:00.960
+have semantic validation semantic
+
+00:18:00.960 --> 00:18:03.080
+validation basically means whether the
+
+00:18:03.080 --> 00:18:05.679
+provider data makes sense or not for
+
+00:18:05.679 --> 00:18:09.320
+example let's say we have a form for
+
+00:18:09.320 --> 00:18:13.760
+data birth in the front end and the user
+
+00:18:13.760 --> 00:18:17.000
+can provide it the data worth and the
+
+00:18:17.000 --> 00:18:19.400
+back end will save that in database
+
+00:18:19.400 --> 00:18:22.080
+through the API call now we want to make
+
+00:18:22.080 --> 00:18:24.320
+sure that whatever data that user
+
+00:18:24.320 --> 00:18:27.760
+provides whatever date the user provides
+
+00:18:27.760 --> 00:18:30.080
+it makes sense in a semantic way which
+
+00:18:30.080 --> 00:18:33.400
+means user cannot provide a date which
+
+00:18:33.400 --> 00:18:35.960
+is in the future let's say today's date
+
+00:18:35.960 --> 00:18:37.600
+is
+
+00:18:37.600 --> 00:18:39.320
+111
+
+00:18:39.320 --> 00:18:43.000
+2025 and if the user provides a date is
+
+00:18:43.000 --> 00:18:43.880
+like
+
+00:18:43.880 --> 00:18:45.440
+1301
+
+00:18:45.440 --> 00:18:47.679
+2025 which does not make sense right
+
+00:18:47.679 --> 00:18:50.640
+your date of birth cannot be in future
+
+00:18:50.640 --> 00:18:54.240
+so validating these kinds of patterns in
+
+00:18:54.240 --> 00:18:57.000
+data falls under semantic validation we
+
+00:18:57.000 --> 00:18:59.720
+want to make sure that the data
+
+00:18:59.720 --> 00:19:01.600
+whatever the data is provided by the
+
+00:19:01.600 --> 00:19:04.559
+user makes sense in a semantic way in
+
+00:19:04.559 --> 00:19:07.840
+the same way if we have a field called
+
+00:19:07.840 --> 00:19:12.440
+age which takes the age of the user and
+
+00:19:12.440 --> 00:19:15.679
+if the user provides an age let's say
+
+00:19:15.679 --> 00:19:19.280
+called 365 so our validation pipeline
+
+00:19:19.280 --> 00:19:22.760
+should reject this because an age 365
+
+00:19:22.760 --> 00:19:26.039
+does not make sense at least not yet it
+
+00:19:26.039 --> 00:19:28.960
+might in the future but as of now this a
+
+00:19:28.960 --> 00:19:32.159
+does not make sense in a semantic way so
+
+00:19:32.159 --> 00:19:33.679
+these kinds of validations follow under
+
+00:19:33.679 --> 00:19:36.039
+semantic validation now the third type
+
+00:19:36.039 --> 00:19:39.360
+is type validation type validation is
+
+00:19:39.360 --> 00:19:42.200
+our basic validation of validating
+
+00:19:42.200 --> 00:19:45.080
+whether the data type match or not so
+
+00:19:45.080 --> 00:19:47.200
+whether the particular field is a string
+
+00:19:47.200 --> 00:19:51.000
+or not whether it is a number or it is a
+
+00:19:51.000 --> 00:19:55.880
+bullion or it is an array or a custom
+
+00:19:55.880 --> 00:19:59.320
+Json payload and that Json can have
+
+00:19:59.320 --> 00:20:01.159
+other primary data types like string
+
+00:20:01.159 --> 00:20:04.640
+number bullion array etc etc so these
+
+00:20:04.640 --> 00:20:06.960
+kinds of validations are called type
+
+00:20:06.960 --> 00:20:09.200
+validation so overall these are the
+
+00:20:09.200 --> 00:20:10.960
+different different kinds of validation
+
+00:20:10.960 --> 00:20:13.320
+that you will encounter uh while you are
+
+00:20:13.320 --> 00:20:16.600
+designing apis and as I said these are
+
+00:20:16.600 --> 00:20:19.320
+not things that you should that you need
+
+00:20:19.320 --> 00:20:22.280
+to understand or you need to remember
+
+00:20:22.280 --> 00:20:24.919
+these are the things that you just have
+
+00:20:24.919 --> 00:20:26.440
+to keep in your mind while you're
+
+00:20:26.440 --> 00:20:28.840
+designing your apis like how strict you
+
+00:20:28.840 --> 00:20:31.520
+want to be with your data
+
+00:20:31.520 --> 00:20:34.679
+and how strict you want to be with your
+
+00:20:34.679 --> 00:20:37.159
+validation Pipeline and how specific you
+
+00:20:37.159 --> 00:20:39.080
+want to be and since the title of the
+
+00:20:39.080 --> 00:20:40.559
+video also contains the term
+
+00:20:40.559 --> 00:20:42.640
+transformation let's talk about
+
+00:20:42.640 --> 00:20:46.200
+transformation now as I said before
+
+00:20:46.200 --> 00:20:49.720
+reaching before reaching our controller
+
+00:20:49.720 --> 00:20:53.720
+layer whatever data that is coming from
+
+00:20:53.720 --> 00:20:56.799
+the user needs to go through this
+
+00:20:56.799 --> 00:21:01.039
+pipeline is called the validation and
+
+00:21:01.039 --> 00:21:04.559
+transformation pipeline now validation
+
+00:21:04.559 --> 00:21:07.280
+we have already understood which
+
+00:21:07.280 --> 00:21:10.200
+basically means uh confirming whatever
+
+00:21:10.200 --> 00:21:13.159
+data that the a is expecting the user
+
+00:21:13.159 --> 00:21:15.799
+data satisfies that structure and
+
+00:21:15.799 --> 00:21:17.559
+validations can be as specific as
+
+00:21:17.559 --> 00:21:19.240
+possible and as lose as possible
+
+00:21:19.240 --> 00:21:21.440
+depending on the requirement now that is
+
+00:21:21.440 --> 00:21:24.720
+validation now transformation means we
+
+00:21:24.720 --> 00:21:28.000
+want to execute some operations on the
+
+00:21:28.000 --> 00:21:30.159
+data that is provided by the user
+
+00:21:30.159 --> 00:21:31.880
+depending on the success or failure of
+
+00:21:31.880 --> 00:21:34.559
+the validation pipeline or any other
+
+00:21:34.559 --> 00:21:38.400
+default executions now that is a little
+
+00:21:38.400 --> 00:21:40.600
+complicated to get our heads around so
+
+00:21:40.600 --> 00:21:43.600
+let's see an example so in a typical
+
+00:21:43.600 --> 00:21:46.880
+pated API we send different different
+
+00:21:46.880 --> 00:21:49.559
+query parameters in the API in the query
+
+00:21:49.559 --> 00:21:52.320
+string so we have this API the end point
+
+00:21:52.320 --> 00:21:56.240
+is let's say slash bookmarks is slash
+
+00:21:56.240 --> 00:21:59.559
+bookmarks and we want to send parameters
+
+00:21:59.559 --> 00:22:04.440
+these ones page as two and limit as
+
+00:22:04.440 --> 00:22:07.039
+let's say 20 these are called query
+
+00:22:07.039 --> 00:22:10.159
+parameters and since in the start of the
+
+00:22:10.159 --> 00:22:14.799
+video we talked about we should validate
+
+00:22:14.799 --> 00:22:17.320
+everything that is coming from the
+
+00:22:17.320 --> 00:22:19.640
+client before it reaches our service
+
+00:22:19.640 --> 00:22:22.279
+layer before we execute any significant
+
+00:22:22.279 --> 00:22:25.039
+logic now we have to validate our query
+
+00:22:25.039 --> 00:22:27.840
+parameters so this is how we can Define
+
+00:22:27.840 --> 00:22:31.679
+our validation logic we want to say that
+
+00:22:31.679 --> 00:22:34.760
+page is a field uh which will be coming
+
+00:22:34.760 --> 00:22:37.679
+in the query parameter which is a number
+
+00:22:37.679 --> 00:22:39.679
+which is a number which should be
+
+00:22:39.679 --> 00:22:42.360
+greater than zero and smaller than
+
+00:22:42.360 --> 00:22:43.960
+depending on your requirement let's say
+
+00:22:43.960 --> 00:22:46.279
+for in this case it can be should be
+
+00:22:46.279 --> 00:22:49.600
+smaller than 500 same way limit limit
+
+00:22:49.600 --> 00:22:53.400
+can should be uh greater than zero and
+
+00:22:53.400 --> 00:22:57.039
+it should be smaller than say 10,000 at
+
+00:22:57.039 --> 00:22:59.799
+a time only 10,000 data can be returned
+
+00:22:59.799 --> 00:23:01.720
+from the server these are our
+
+00:23:01.720 --> 00:23:04.440
+requirements now coming back we are
+
+00:23:04.440 --> 00:23:07.400
+saying page is a number which has to
+
+00:23:07.400 --> 00:23:09.480
+satisfy this constraint same way limit
+
+00:23:09.480 --> 00:23:11.159
+is a number which has to satisfy this
+
+00:23:11.159 --> 00:23:15.080
+constant but we already know that page
+
+00:23:15.080 --> 00:23:17.679
+and limit are query parameters and all
+
+00:23:17.679 --> 00:23:20.440
+the query parameters are strings by
+
+00:23:20.440 --> 00:23:23.400
+default when they reach our server from
+
+00:23:23.400 --> 00:23:27.039
+the users browser or from any client
+
+00:23:27.039 --> 00:23:29.640
+they are strings back by default because
+
+00:23:29.640 --> 00:23:32.120
+query parameter all the values in the
+
+00:23:32.120 --> 00:23:35.039
+query parameters are strings they don't
+
+00:23:35.039 --> 00:23:38.039
+have any other data type by default they
+
+00:23:38.039 --> 00:23:40.039
+can satisfy the structure of any other
+
+00:23:40.039 --> 00:23:43.840
+data type but their value will always be
+
+00:23:43.840 --> 00:23:46.120
+string when they reach our server in
+
+00:23:46.120 --> 00:23:49.080
+this case what happens this is how we
+
+00:23:49.080 --> 00:23:52.600
+receive our data receive page as the
+
+00:23:52.600 --> 00:23:57.600
+string to and limit as the string 20
+
+00:23:57.600 --> 00:24:00.559
+from this now because of our validation
+
+00:24:00.559 --> 00:24:03.200
+requirements this fails this fails
+
+00:24:03.200 --> 00:24:05.679
+because we are seeing we are expecting a
+
+00:24:05.679 --> 00:24:07.799
+number the first requirement is it
+
+00:24:07.799 --> 00:24:10.799
+should be number then we check the value
+
+00:24:10.799 --> 00:24:12.240
+whether it is greater than zero whether
+
+00:24:12.240 --> 00:24:14.799
+it is smaller than 500 etc etc but it
+
+00:24:14.799 --> 00:24:16.640
+fails on the first requirement because
+
+00:24:16.640 --> 00:24:19.400
+it is a string and the API fails and the
+
+00:24:19.400 --> 00:24:22.159
+user will get an error that page should
+
+00:24:22.159 --> 00:24:25.240
+be a string uh page should be a number
+
+00:24:25.240 --> 00:24:27.240
+but we are receiving a string something
+
+00:24:27.240 --> 00:24:28.760
+like that depending on your error
+
+00:24:28.760 --> 00:24:32.559
+message syntax now in this case there
+
+00:24:32.559 --> 00:24:35.480
+was no error from the client because it
+
+00:24:35.480 --> 00:24:37.799
+is a query parameter of course all the
+
+00:24:37.799 --> 00:24:40.320
+fields all the values of the fields will
+
+00:24:40.320 --> 00:24:43.960
+be in string format by default it is the
+
+00:24:43.960 --> 00:24:48.159
+server responsibility to transform this
+
+00:24:48.159 --> 00:24:53.000
+data into a into our expected type you
+
+00:24:53.000 --> 00:24:54.880
+can also say it is the service
+
+00:24:54.880 --> 00:24:57.640
+responsibility to cast the data type
+
+00:24:57.640 --> 00:25:00.720
+cast basically means forcing one data
+
+00:25:00.720 --> 00:25:04.279
+type to get converted into another data
+
+00:25:04.279 --> 00:25:07.480
+type so in this example we we have to
+
+00:25:07.480 --> 00:25:11.360
+cast a string data type into a number
+
+00:25:11.360 --> 00:25:14.159
+and then we can execute our validation
+
+00:25:14.159 --> 00:25:17.399
+requirements so this phase is called a
+
+00:25:17.399 --> 00:25:20.559
+transformation because the data that we
+
+00:25:20.559 --> 00:25:23.919
+are getting from the client has to go
+
+00:25:23.919 --> 00:25:26.360
+through some kind of changes before we
+
+00:25:26.360 --> 00:25:28.600
+can execute our validations it can be
+
+00:25:28.600 --> 00:25:31.360
+other way also after validation we can
+
+00:25:31.360 --> 00:25:33.039
+execute some operations to transform
+
+00:25:33.039 --> 00:25:35.600
+that data into a structure which is
+
+00:25:35.600 --> 00:25:38.799
+expected by the server okay so this
+
+00:25:38.799 --> 00:25:41.840
+process of converting data into a
+
+00:25:41.840 --> 00:25:43.640
+desirable format is called
+
+00:25:43.640 --> 00:25:46.679
+transformation and usually we pair
+
+00:25:46.679 --> 00:25:48.559
+validations and transformation in a
+
+00:25:48.559 --> 00:25:51.000
+single pipeline so that the data layer
+
+00:25:51.000 --> 00:25:54.080
+the input data layer all the logic in
+
+00:25:54.080 --> 00:25:56.320
+the input data layer stays in the same
+
+00:25:56.320 --> 00:25:59.399
+place and we don't have to look in
+
+00:25:59.399 --> 00:26:02.080
+different different places to find out
+
+00:26:02.080 --> 00:26:04.799
+what all the requirements are and what
+
+00:26:04.799 --> 00:26:07.480
+are the operations that we are executing
+
+00:26:07.480 --> 00:26:09.919
+on the data before doing any business
+
+00:26:09.919 --> 00:26:12.000
+logic all the requirements of our
+
+00:26:12.000 --> 00:26:13.799
+validations and all the operations that
+
+00:26:13.799 --> 00:26:16.039
+we are doing through transformation
+
+00:26:16.039 --> 00:26:18.360
+stays in one place which is called the
+
+00:26:18.360 --> 00:26:20.559
+validation and transformation pipeline
+
+00:26:20.559 --> 00:26:24.720
+now let's look at a few apis to get the
+
+00:26:24.720 --> 00:26:26.760
+idea of different different flavors of
+
+00:26:26.760 --> 00:26:29.240
+validations and transformation that we
+
+00:26:29.240 --> 00:26:31.559
+just talked about we have already seen
+
+00:26:31.559 --> 00:26:34.480
+the syntactic validation in the demo
+
+00:26:34.480 --> 00:26:37.720
+that we saw earlier in this video we
+
+00:26:37.720 --> 00:26:39.279
+executed this API with different
+
+00:26:39.279 --> 00:26:41.520
+different values and we got errors and
+
+00:26:41.520 --> 00:26:44.399
+we kept fixing those errors and we got a
+
+00:26:44.399 --> 00:26:47.399
+successful response of 200 basically we
+
+00:26:47.399 --> 00:26:51.600
+had to provide a string which satisfies
+
+00:26:51.600 --> 00:26:54.520
+an email structure we had to provide a
+
+00:26:54.520 --> 00:26:56.520
+phone number and we had to provide a
+
+00:26:56.520 --> 00:26:59.440
+date which has this this structure a
+
+00:26:59.440 --> 00:27:02.320
+valid date structure and after that the
+
+00:27:02.320 --> 00:27:04.640
+API was successful and this is an
+
+00:27:04.640 --> 00:27:06.440
+example of syntactic validation because
+
+00:27:06.440 --> 00:27:09.039
+we had to stick to particular structures
+
+00:27:09.039 --> 00:27:12.440
+of data it was email phone and date in
+
+00:27:12.440 --> 00:27:14.760
+this case it can be different different
+
+00:27:14.760 --> 00:27:16.600
+other kinds of data in the same way
+
+00:27:16.600 --> 00:27:19.720
+let's see what is semantic validations
+
+00:27:19.720 --> 00:27:23.000
+so let's execute this so we are getting
+
+00:27:23.000 --> 00:27:25.080
+this validation error and validations
+
+00:27:25.080 --> 00:27:28.880
+also have this uh advantage that even if
+
+00:27:28.880 --> 00:27:32.039
+the client hits this API without any
+
+00:27:32.039 --> 00:27:34.679
+value they can get some kind of
+
+00:27:34.679 --> 00:27:36.720
+documentation with the errors that these
+
+00:27:36.720 --> 00:27:39.159
+are the fields that are expected in this
+
+00:27:39.159 --> 00:27:42.360
+API which the client is not providing so
+
+00:27:42.360 --> 00:27:44.399
+that is a very nice way of figuring it
+
+00:27:44.399 --> 00:27:47.039
+out if the API documentation is not
+
+00:27:47.039 --> 00:27:49.720
+available in the false place the error
+
+00:27:49.720 --> 00:27:52.000
+messages the validations error messages
+
+00:27:52.000 --> 00:27:54.679
+are a very nice way to figure out what
+
+00:27:54.679 --> 00:27:57.600
+are the expected fields and what are the
+
+00:27:57.600 --> 00:28:00.360
+expected values in those fields that the
+
+00:28:00.360 --> 00:28:03.760
+API is demanding from you okay in this
+
+00:28:03.760 --> 00:28:06.480
+case we sent an empty payload and we got
+
+00:28:06.480 --> 00:28:09.279
+these errors so the API is expecting two
+
+00:28:09.279 --> 00:28:12.399
+Fields one as date of birth which says
+
+00:28:12.399 --> 00:28:15.919
+is required and the second one is age it
+
+00:28:15.919 --> 00:28:21.919
+says expected number is none okay now
+
+00:28:21.919 --> 00:28:25.120
+let's provide these values to this API
+
+00:28:25.120 --> 00:28:29.960
+so the first field is date of worth and
+
+00:28:29.960 --> 00:28:34.519
+for this let's provide a date
+
+00:28:34.519 --> 00:28:39.200
+1995 the month is June and some random
+
+00:28:39.200 --> 00:28:42.039
+date is 12 let's execute this and the
+
+00:28:42.039 --> 00:28:45.200
+date of birth was satisfied and now it
+
+00:28:45.200 --> 00:28:47.880
+says age is required so let's also
+
+00:28:47.880 --> 00:28:52.080
+provide an age age is let's say 43 and
+
+00:28:52.080 --> 00:28:54.960
+when we send this the API is successful
+
+00:28:54.960 --> 00:28:58.360
+and we are getting the same value that
+
+00:28:58.360 --> 00:29:01.440
+we have sent now since this demo is
+
+00:29:01.440 --> 00:29:03.559
+about semantic validation let's change
+
+00:29:03.559 --> 00:29:06.320
+these values instead of
+
+00:29:06.320 --> 00:29:10.200
+1995 let's make it the year
+
+00:29:10.200 --> 00:29:13.799
+2026 as the date of birth and send this
+
+00:29:13.799 --> 00:29:16.840
+now we get this error that date of birth
+
+00:29:16.840 --> 00:29:20.279
+cannot be in the future this is what uh
+
+00:29:20.279 --> 00:29:22.720
+we had talked about earlier the semantic
+
+00:29:22.720 --> 00:29:26.039
+validation checks that whether the value
+
+00:29:26.039 --> 00:29:28.760
+of a field makes sense or not in a
+
+00:29:28.760 --> 00:29:31.279
+semantic way since the date of birth of
+
+00:29:31.279 --> 00:29:33.399
+a person cannot be in the future we are
+
+00:29:33.399 --> 00:29:36.320
+throwing this error for this field that
+
+00:29:36.320 --> 00:29:39.000
+date of birth cannot be in the future in
+
+00:29:39.000 --> 00:29:42.960
+the same way let's revert this and let's
+
+00:29:42.960 --> 00:29:46.360
+make the age 430 instead instead of 43
+
+00:29:46.360 --> 00:29:49.799
+let's make it 430 and then we get this
+
+00:29:49.799 --> 00:29:52.000
+that number must be less than or equal
+
+00:29:52.000 --> 00:29:55.960
+to 120 logical age for a person at this
+
+00:29:55.960 --> 00:30:00.360
+times is from 1 to to 120 even though a
+
+00:30:00.360 --> 00:30:03.440
+oneyear old uh won't be hitting our APA
+
+00:30:03.440 --> 00:30:06.159
+but still they're accepting ages from 1
+
+00:30:06.159 --> 00:30:08.320
+to1 that's why it's called semantic
+
+00:30:08.320 --> 00:30:11.240
+validation we are checking whether the
+
+00:30:11.240 --> 00:30:12.799
+values provided in different different
+
+00:30:12.799 --> 00:30:15.039
+fields make sense in a semantic way or
+
+00:30:15.039 --> 00:30:18.360
+not okay in this one let's hit this this
+
+00:30:18.360 --> 00:30:21.240
+API is expecting three Fields one
+
+00:30:21.240 --> 00:30:23.880
+password another is password
+
+00:30:23.880 --> 00:30:26.039
+confirmation and the third one is
+
+00:30:26.039 --> 00:30:29.519
+married or not okay now let's provide
+
+00:30:29.519 --> 00:30:33.760
+these values password system called
+
+00:30:33.760 --> 00:30:37.960
+random and passord
+
+00:30:37.960 --> 00:30:43.519
+information another string and for merit
+
+00:30:43.519 --> 00:30:47.600
+mared say false and this let's hit this
+
+00:30:47.600 --> 00:30:50.720
+now this is another kind of validation
+
+00:30:50.720 --> 00:30:55.080
+check that we usually do so in most of
+
+00:30:55.080 --> 00:30:58.080
+the platforms we have a password fi and
+
+00:30:58.080 --> 00:31:00.600
+a confirm password field just for
+
+00:31:00.600 --> 00:31:03.080
+security regions and to check the
+
+00:31:03.080 --> 00:31:06.200
+Integrity of the data whether the user
+
+00:31:06.200 --> 00:31:10.080
+uh has provided valid data or not so the
+
+00:31:10.080 --> 00:31:13.080
+requirement is always that the password
+
+00:31:13.080 --> 00:31:15.519
+confirmation value should always match
+
+00:31:15.519 --> 00:31:19.200
+the password value right and since we
+
+00:31:19.200 --> 00:31:21.159
+are sending different different strings
+
+00:31:21.159 --> 00:31:23.480
+in these two Fields that's why the API
+
+00:31:23.480 --> 00:31:25.320
+is returning the error that passwords
+
+00:31:25.320 --> 00:31:27.960
+don't match for this field password
+
+00:31:27.960 --> 00:31:30.559
+confirmation for the password field it
+
+00:31:30.559 --> 00:31:33.039
+is returning an error that string must
+
+00:31:33.039 --> 00:31:34.600
+contain at least eight characters that
+
+00:31:34.600 --> 00:31:36.519
+is the requirement of the password now
+
+00:31:36.519 --> 00:31:39.679
+let's fix this to satisfy the
+
+00:31:39.679 --> 00:31:42.919
+constraints we have six characters let's
+
+00:31:42.919 --> 00:31:46.840
+add one more and let's copy this and
+
+00:31:46.840 --> 00:31:49.120
+paste this here so that these two Fields
+
+00:31:49.120 --> 00:31:53.440
+match and when we run this now it is
+
+00:31:53.440 --> 00:31:56.159
+true the IP is successful now what
+
+00:31:56.159 --> 00:31:59.840
+happens if we do m as true run this we
+
+00:31:59.840 --> 00:32:02.200
+get another error that the API is
+
+00:32:02.200 --> 00:32:04.639
+expecting another field called partner
+
+00:32:04.639 --> 00:32:07.399
+if the field married is true it says
+
+00:32:07.399 --> 00:32:09.399
+partner name is required when married is
+
+00:32:09.399 --> 00:32:12.679
+true so if we provide the value is true
+
+00:32:12.679 --> 00:32:14.639
+we also have to provide a name in the
+
+00:32:14.639 --> 00:32:17.360
+field partner because the user saying it
+
+00:32:17.360 --> 00:32:19.760
+is married let's provide another field
+
+00:32:19.760 --> 00:32:24.279
+just called partner and some let run
+
+00:32:24.279 --> 00:32:28.159
+this and we get a successful response
+
+00:32:28.159 --> 00:32:30.200
+with all the fields that we have
+
+00:32:30.200 --> 00:32:33.440
+provided and in this particular example
+
+00:32:33.440 --> 00:32:35.600
+it is called complex because uh
+
+00:32:35.600 --> 00:32:37.720
+depending on the requirements of the
+
+00:32:37.720 --> 00:32:40.760
+service layer we can Define our
+
+00:32:40.760 --> 00:32:43.159
+validation constraints in the first one
+
+00:32:43.159 --> 00:32:45.279
+we are saying that two Fields should
+
+00:32:45.279 --> 00:32:48.080
+have the same value that's what this
+
+00:32:48.080 --> 00:32:51.200
+constraint was about in the second one
+
+00:32:51.200 --> 00:32:53.559
+we are seeing the partner field is
+
+00:32:53.559 --> 00:32:56.600
+optional when married is false but if
+
+00:32:56.600 --> 00:32:58.399
+the married field is true
+
+00:32:58.399 --> 00:33:00.080
+the user also have to provide another
+
+00:33:00.080 --> 00:33:01.880
+field called partner with the name of
+
+00:33:01.880 --> 00:33:05.159
+the partner so we can also do these
+
+00:33:05.159 --> 00:33:08.480
+complex pipelines inside our validation
+
+00:33:08.480 --> 00:33:11.240
+pipeline when dealing with users data
+
+00:33:11.240 --> 00:33:13.880
+okay now moving on to our transformation
+
+00:33:13.880 --> 00:33:17.760
+example let's run this and it says email
+
+00:33:17.760 --> 00:33:21.000
+phone date it requires three Fields so
+
+00:33:21.000 --> 00:33:23.480
+let's provide three Fields let's just
+
+00:33:23.480 --> 00:33:28.200
+copy this one from our earlier demo and
+
+00:33:28.200 --> 00:33:31.760
+and write it here let me send this okay
+
+00:33:31.760 --> 00:33:33.159
+and in order to see how the
+
+00:33:33.159 --> 00:33:35.840
+transformation Works in this particular
+
+00:33:35.840 --> 00:33:39.679
+API let's make this email change the
+
+00:33:39.679 --> 00:33:42.480
+cases of this email let's
+
+00:33:42.480 --> 00:33:46.799
+see a and in the and then when we run
+
+00:33:46.799 --> 00:33:49.720
+this we are getting this value now what
+
+00:33:49.720 --> 00:33:52.000
+I want to show here is the user is
+
+00:33:52.000 --> 00:33:54.720
+sending data in an unexpected format in
+
+00:33:54.720 --> 00:33:58.080
+a particular structure the structure is
+
+00:33:58.080 --> 00:34:01.559
+of an email but inside that it has lower
+
+00:34:01.559 --> 00:34:04.200
+case and it has upper case and in the
+
+00:34:04.200 --> 00:34:06.559
+phone number also it is it does not
+
+00:34:06.559 --> 00:34:09.399
+provide the character plus before the
+
+00:34:09.399 --> 00:34:11.760
+phone number and and the date it
+
+00:34:11.760 --> 00:34:13.919
+provides this particular date structure
+
+00:34:13.919 --> 00:34:16.879
+and when we send this to server the
+
+00:34:16.879 --> 00:34:18.879
+server does some transformation it
+
+00:34:18.879 --> 00:34:20.480
+changes the data according to the
+
+00:34:20.480 --> 00:34:24.000
+requirements of the service layer and
+
+00:34:24.000 --> 00:34:27.760
+because of that even though we sent the
+
+00:34:27.760 --> 00:34:28.960
+value of the email with different
+
+00:34:28.960 --> 00:34:30.480
+different cases lower case and upper
+
+00:34:30.480 --> 00:34:33.599
+case when we got the value back it was
+
+00:34:33.599 --> 00:34:35.639
+in all lower case because the server in
+
+00:34:35.639 --> 00:34:37.960
+the validation pipeline it transformed
+
+00:34:37.960 --> 00:34:40.480
+the value into lower case before doing
+
+00:34:40.480 --> 00:34:42.919
+any kind of executions on the data now
+
+00:34:42.919 --> 00:34:44.919
+that's the reason we got this email
+
+00:34:44.919 --> 00:34:46.960
+which is in all lower case in the same
+
+00:34:46.960 --> 00:34:49.679
+way for the phone field whatever value
+
+00:34:49.679 --> 00:34:53.119
+we sent in this field it added this
+
+00:34:53.119 --> 00:34:55.800
+character plus before the value and it
+
+00:34:55.800 --> 00:34:58.119
+sent it back to us same with the field
+
+00:34:58.119 --> 00:35:00.560
+it calculated in a different format and
+
+00:35:00.560 --> 00:35:03.480
+send it back this is some example of
+
+00:35:03.480 --> 00:35:06.040
+transformation uh after the client send
+
+00:35:06.040 --> 00:35:08.839
+some data in the payload the server can
+
+00:35:08.839 --> 00:35:10.599
+do some kind of operations on the data
+
+00:35:10.599 --> 00:35:13.359
+to transform it into a different format
+
+00:35:13.359 --> 00:35:16.680
+for the convenience of the service layer
+
+00:35:16.680 --> 00:35:18.520
+or for the requirements of the service
+
+00:35:18.520 --> 00:35:20.560
+layer before performing any kind of
+
+00:35:20.560 --> 00:35:23.240
+executions on it in the same way let's
+
+00:35:23.240 --> 00:35:26.160
+run the example of type validations and
+
+00:35:26.160 --> 00:35:28.440
+when you run this we get
+
+00:35:28.440 --> 00:35:31.880
+we the IPA is expecting four Fields one
+
+00:35:31.880 --> 00:35:33.640
+is string field one is number field one
+
+00:35:33.640 --> 00:35:36.000
+is arror field and one is Will so let's
+
+00:35:36.000 --> 00:35:39.960
+first provide all these uh values then
+
+00:35:39.960 --> 00:35:42.599
+we'll see what are the validation errors
+
+00:35:42.599 --> 00:35:45.839
+first one let's say string field string
+
+00:35:45.839 --> 00:35:49.680
+field and the string is something and
+
+00:35:49.680 --> 00:35:53.400
+let's just copy this and paste it this
+
+00:35:53.400 --> 00:35:56.520
+is a number field and this is an array
+
+00:35:56.520 --> 00:36:00.000
+field and this is a bullan field and
+
+00:36:00.000 --> 00:36:03.480
+let's hit this API now this error is
+
+00:36:03.480 --> 00:36:05.640
+gone now the number field is saying
+
+00:36:05.640 --> 00:36:07.800
+expected number received string the
+
+00:36:07.800 --> 00:36:09.880
+array field is saying expected array
+
+00:36:09.880 --> 00:36:11.280
+received string same for the bullan
+
+00:36:11.280 --> 00:36:12.880
+field now this is an example of type
+
+00:36:12.880 --> 00:36:15.520
+validation that's why because we're
+
+00:36:15.520 --> 00:36:17.839
+showing a demo of how the server can
+
+00:36:17.839 --> 00:36:19.839
+enforce different different data types
+
+00:36:19.839 --> 00:36:22.720
+from the client so in order to fix these
+
+00:36:22.720 --> 00:36:26.839
+errors we make this some valid number
+
+00:36:26.839 --> 00:36:29.040
+let's say 10 and when you hit this that
+
+00:36:29.040 --> 00:36:31.520
+is gone we have an array and bullan
+
+00:36:31.520 --> 00:36:34.800
+errors this we can send an error we can
+
+00:36:34.800 --> 00:36:39.359
+send an array with value one and two and
+
+00:36:39.359 --> 00:36:42.960
+for the Boolean field we can send false
+
+00:36:42.960 --> 00:36:46.160
+and now when we run this we are getting
+
+00:36:46.160 --> 00:36:49.200
+more errors which says inside the array
+
+00:36:49.200 --> 00:36:52.280
+field the element zero it is expected to
+
+00:36:52.280 --> 00:36:55.000
+be a string but we are sending numbers
+
+00:36:55.000 --> 00:36:57.640
+now to fix this let's make this strings
+
+00:36:57.640 --> 00:37:00.440
+string now when we run this we are
+
+00:37:00.440 --> 00:37:02.920
+getting all the values that we had
+
+00:37:02.920 --> 00:37:05.319
+provided the string field has string
+
+00:37:05.319 --> 00:37:07.079
+value the number field has number value
+
+00:37:07.079 --> 00:37:10.480
+the array field has array value but for
+
+00:37:10.480 --> 00:37:12.839
+each element of the array we can also
+
+00:37:12.839 --> 00:37:15.560
+enforce different validation constants
+
+00:37:15.560 --> 00:37:17.280
+which in this case was each element
+
+00:37:17.280 --> 00:37:19.400
+should be of type string and in the last
+
+00:37:19.400 --> 00:37:21.960
+one it is a bullan type okay either true
+
+00:37:21.960 --> 00:37:24.920
+or false and the last thing that I want
+
+00:37:24.920 --> 00:37:28.560
+to bring into attention is this concept
+
+00:37:28.560 --> 00:37:30.560
+sometimes there are confusions and
+
+00:37:30.560 --> 00:37:33.640
+people sometimes do this mistake of
+
+00:37:33.640 --> 00:37:36.920
+replacing front end validation with
+
+00:37:36.920 --> 00:37:39.480
+backend validation okay this mistake
+
+00:37:39.480 --> 00:37:42.839
+happens because usually in a typical
+
+00:37:42.839 --> 00:37:46.319
+platform we have forms and inside forms
+
+00:37:46.319 --> 00:37:48.560
+we do some kind of validation for
+
+00:37:48.560 --> 00:37:51.560
+example let's say we have this form we
+
+00:37:51.560 --> 00:37:53.599
+have this form and there is a field
+
+00:37:53.599 --> 00:37:56.200
+called name and it's an input box and
+
+00:37:56.200 --> 00:37:58.200
+the user has to type some name
+
+00:37:58.200 --> 00:38:03.200
+and if it's valid if the name satisfies
+
+00:38:03.200 --> 00:38:06.200
+whatever requirements that we have
+
+00:38:06.200 --> 00:38:08.480
+either the minimum or maximum number of
+
+00:38:08.480 --> 00:38:10.359
+characters or the data type matching
+
+00:38:10.359 --> 00:38:13.680
+whatever else it is if it is successful
+
+00:38:13.680 --> 00:38:16.240
+then when the user clicks on the submit
+
+00:38:16.240 --> 00:38:20.160
+button we call the AP if the validation
+
+00:38:20.160 --> 00:38:22.760
+is not successful we show some errors in
+
+00:38:22.760 --> 00:38:25.160
+the form itself that this data type is
+
+00:38:25.160 --> 00:38:28.000
+does not satisfy our constraints and
+
+00:38:28.000 --> 00:38:30.000
+when it does satisfy the constraints we
+
+00:38:30.000 --> 00:38:32.520
+call the AP and the back end does
+
+00:38:32.520 --> 00:38:36.160
+whatever stuff that it needs to do right
+
+00:38:36.160 --> 00:38:39.880
+now the thing to keep in mind is for all
+
+00:38:39.880 --> 00:38:43.599
+interactions for all apis we need both
+
+00:38:43.599 --> 00:38:45.480
+the front end validation and the server
+
+00:38:45.480 --> 00:38:47.480
+side validation our backend validation
+
+00:38:47.480 --> 00:38:50.800
+because front end validation the reason
+
+00:38:50.800 --> 00:38:53.920
+we use frontend validation is for ux
+
+00:38:53.920 --> 00:38:56.200
+which means user experience frontend
+
+00:38:56.200 --> 00:38:59.560
+validation is not for security or data
+
+00:38:59.560 --> 00:39:02.400
+Integrity it is for user experience we
+
+00:39:02.400 --> 00:39:05.200
+want to give some immediate feedback to
+
+00:39:05.200 --> 00:39:07.119
+the user that something is wrong with
+
+00:39:07.119 --> 00:39:09.720
+the data and the data that we are
+
+00:39:09.720 --> 00:39:11.839
+expecting does not match the data that
+
+00:39:11.839 --> 00:39:15.800
+you have provided it is not about
+
+00:39:15.800 --> 00:39:20.079
+security backend validation which we do
+
+00:39:20.079 --> 00:39:25.680
+that is for security and data integrity
+
+00:39:25.680 --> 00:39:27.680
+that's the reason it does not matter
+
+00:39:27.680 --> 00:39:30.359
+what kind of validations your front end
+
+00:39:30.359 --> 00:39:32.920
+does whether it does or whether it
+
+00:39:32.920 --> 00:39:36.640
+doesn't because a typical server can
+
+00:39:36.640 --> 00:39:38.359
+have different different clients it can
+
+00:39:38.359 --> 00:39:41.079
+have a uh very convenient web app which
+
+00:39:41.079 --> 00:39:42.480
+can do different different types of
+
+00:39:42.480 --> 00:39:45.760
+validation but as we saw it can also
+
+00:39:45.760 --> 00:39:48.599
+have a API client based interface for
+
+00:39:48.599 --> 00:39:50.240
+example something like Postman or
+
+00:39:50.240 --> 00:39:52.560
+something like insomnia right there
+
+00:39:52.560 --> 00:39:54.760
+there is no concept of validation right
+
+00:39:54.760 --> 00:39:56.480
+because we are directly interacting with
+
+00:39:56.480 --> 00:39:59.960
+our apis there is no front-end interface
+
+00:39:59.960 --> 00:40:02.760
+that acts as a proxy to our API which
+
+00:40:02.760 --> 00:40:05.440
+acts as a user interface right in that
+
+00:40:05.440 --> 00:40:07.240
+case there is no front- end validation
+
+00:40:07.240 --> 00:40:10.200
+at all so if the backend depends on the
+
+00:40:10.200 --> 00:40:13.119
+front end validation for security
+
+00:40:13.119 --> 00:40:15.200
+purpose or for the data Integrity
+
+00:40:15.200 --> 00:40:18.400
+purpose our server will break when the
+
+00:40:18.400 --> 00:40:21.400
+client changes that's why this is a very
+
+00:40:21.400 --> 00:40:23.640
+important concept when we are talking
+
+00:40:23.640 --> 00:40:25.400
+about validation and transformation it
+
+00:40:25.400 --> 00:40:28.119
+does not matter what the client is when
+
+00:40:28.119 --> 00:40:30.599
+you're designing your apis you have to
+
+00:40:30.599 --> 00:40:34.000
+be as strict and as specific as possible
+
+00:40:34.000 --> 00:40:37.040
+in your server side validation logic
+
+00:40:37.040 --> 00:40:39.680
+without thinking of what the client
+
+00:40:39.680 --> 00:40:41.640
+validation will look like because as I
+
+00:40:41.640 --> 00:40:43.640
+said client validation is for the user
+
+00:40:43.640 --> 00:40:46.280
+experience but server validation is for
+
+00:40:46.280 --> 00:40:48.960
+security and data Integrity now for all
+
+00:40:48.960 --> 00:40:51.720
+the API examples that we saw earlier in
+
+00:40:51.720 --> 00:40:54.640
+the API client insomnia we also have a
+
+00:40:54.640 --> 00:40:56.560
+we also have a complimentary front end
+
+00:40:56.560 --> 00:40:59.280
+interface to deal with those apis for
+
+00:40:59.280 --> 00:41:00.640
+all the different different types
+
+00:41:00.640 --> 00:41:02.880
+syntactic semantic type uh
+
+00:41:02.880 --> 00:41:05.800
+transformation and complex now let's see
+
+00:41:05.800 --> 00:41:08.040
+how front end and backend validations
+
+00:41:08.040 --> 00:41:10.560
+work together now inside this let's
+
+00:41:10.560 --> 00:41:15.960
+provide some email let's say some email
+
+00:41:15.960 --> 00:41:18.240
+let's provide wrong values first then we
+
+00:41:18.240 --> 00:41:21.359
+can see whether it works or not the
+
+00:41:21.359 --> 00:41:23.839
+phone number also let's provide some 1 2
+
+00:41:23.839 --> 00:41:27.119
+3 4 5 and date we already have a date
+
+00:41:27.119 --> 00:41:30.560
+set Lector so we can choose any date now
+
+00:41:30.560 --> 00:41:33.560
+let's do submit in this case we did not
+
+00:41:33.560 --> 00:41:36.200
+make any API calls yet because the front
+
+00:41:36.200 --> 00:41:38.200
+end detected that there is something
+
+00:41:38.200 --> 00:41:40.160
+wrong with this field and it is a front
+
+00:41:40.160 --> 00:41:42.040
+end side validation it is the client
+
+00:41:42.040 --> 00:41:44.480
+side validation now to satisfy this we
+
+00:41:44.480 --> 00:41:47.800
+have to make this a proper email we can
+
+00:41:47.800 --> 00:41:50.119
+WR this
+
+00:41:50.119 --> 00:41:53.400
+gmail.com and then when we do submit we
+
+00:41:53.400 --> 00:41:55.800
+do a proper API call and when we see the
+
+00:41:55.800 --> 00:41:58.560
+payload it is sending the this and in
+
+00:41:58.560 --> 00:42:00.440
+the preview it is getting this and it is
+
+00:42:00.440 --> 00:42:03.520
+a getting a 200 response is a success
+
+00:42:03.520 --> 00:42:05.839
+response this is how client side
+
+00:42:05.839 --> 00:42:08.240
+validation and server side validation
+
+00:42:08.240 --> 00:42:10.760
+work together the client side validation
+
+00:42:10.760 --> 00:42:13.440
+provides a proper user experience
+
+00:42:13.440 --> 00:42:15.480
+provides immediate feedback to the
+
+00:42:15.480 --> 00:42:18.960
+client to the user and the server side
+
+00:42:18.960 --> 00:42:21.040
+validation performs different different
+
+00:42:21.040 --> 00:42:23.319
+Security checks and it is a mandatory
+
+00:42:23.319 --> 00:42:26.040
+validation which has the purpose of
+
+00:42:26.040 --> 00:42:28.680
+security and data Integrity but the
+
+00:42:28.680 --> 00:42:30.240
+front endend validation has the purpose
+
+00:42:30.240 --> 00:42:32.160
+of user experience and providing
+
+00:42:32.160 --> 00:42:34.200
+immediate feedbacks now that's pretty
+
+00:42:34.200 --> 00:42:35.680
+much all there is to talk about
+
+00:42:35.680 --> 00:42:37.880
+validations and transformation it's not
+
+00:42:37.880 --> 00:42:41.359
+a very complex topic or a very large
+
+00:42:41.359 --> 00:42:44.400
+topic just a set of rules and guidelines
+
+00:42:44.400 --> 00:42:46.440
+to follow when you are designing your
+
+00:42:46.440 --> 00:42:48.920
+apas

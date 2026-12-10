@@ -1,0 +1,7489 @@
+WEBVTT
+
+00:00:00.080 --> 00:00:03.760
+Scaling and performance, two very widely
+
+00:00:03.760 --> 00:00:07.279
+used buzzwords and at the same time
+
+00:00:07.279 --> 00:00:10.000
+equally important concepts when we are
+
+00:00:10.000 --> 00:00:12.960
+talking about systems, backends and
+
+00:00:12.960 --> 00:00:16.080
+infrastructure and this is also a topic
+
+00:00:16.080 --> 00:00:19.439
+which expands into a lot of territories
+
+00:00:19.439 --> 00:00:21.920
+and a lot of domains. uh scaling and
+
+00:00:21.920 --> 00:00:24.560
+performance has a very different
+
+00:00:24.560 --> 00:00:27.119
+definition when we are talking about
+
+00:00:27.119 --> 00:00:30.080
+browser systems or front ends and it has
+
+00:00:30.080 --> 00:00:32.800
+a very different meaning when we are
+
+00:00:32.800 --> 00:00:35.040
+discussing about infrastructure. uh but
+
+00:00:35.040 --> 00:00:38.079
+in this video of course we are going to
+
+00:00:38.079 --> 00:00:42.399
+cope it down to the concepts and the
+
+00:00:42.399 --> 00:00:45.200
+things that are relevant in the context
+
+00:00:45.200 --> 00:00:48.239
+of backend engineering and we will start
+
+00:00:48.239 --> 00:00:51.360
+from the very beginning from the primary
+
+00:00:51.360 --> 00:00:54.640
+question of what even we mean when we
+
+00:00:54.640 --> 00:00:56.960
+talk about performance and we will build
+
+00:00:56.960 --> 00:01:00.079
+up from there layer by layer and we'll
+
+00:01:00.079 --> 00:01:03.039
+develop an intuition for how systems
+
+00:01:03.039 --> 00:01:06.080
+behave for how systems behave under load
+
+00:01:06.080 --> 00:01:09.439
+where bottlenecks actually hide and how
+
+00:01:09.439 --> 00:01:12.000
+to think clearly when everything seems
+
+00:01:12.000 --> 00:01:14.080
+to be falling apart when your system is
+
+00:01:14.080 --> 00:01:16.960
+actually under load and I'm hoping by
+
+00:01:16.960 --> 00:01:20.320
+the end of this video you will not just
+
+00:01:20.320 --> 00:01:24.240
+learn about a few techniques about a few
+
+00:01:24.240 --> 00:01:26.880
+scaling techniques you will understand
+
+00:01:26.880 --> 00:01:30.159
+how to think about scaling and
+
+00:01:30.159 --> 00:01:32.720
+performance in a way does not matter
+
+00:01:32.720 --> 00:01:34.960
+whether we are talking out backends or
+
+00:01:34.960 --> 00:01:37.600
+any other systems otherwise but your
+
+00:01:37.600 --> 00:01:40.159
+knowledge should be applicable
+
+00:01:40.159 --> 00:01:42.640
+universally in any system that you will
+
+00:01:42.640 --> 00:01:45.920
+encounter in your future. So with that
+
+00:01:45.920 --> 00:01:48.159
+let's start our discussion about
+
+00:01:48.159 --> 00:01:52.399
+performance performance. So let's ask a
+
+00:01:52.399 --> 00:01:55.200
+question first. What do we actually mean
+
+00:01:55.200 --> 00:01:58.799
+when we say a system is fast? And by
+
+00:01:58.799 --> 00:02:02.159
+talking in the context of our modern
+
+00:02:02.159 --> 00:02:05.200
+systems, modern websites or modern web
+
+00:02:05.200 --> 00:02:08.239
+apps, we can consider a system to be
+
+00:02:08.239 --> 00:02:11.520
+fast. When let's say we have a website
+
+00:02:11.520 --> 00:02:15.040
+or our web app and a user comes to our
+
+00:02:15.040 --> 00:02:17.520
+web app and they do some kind of
+
+00:02:17.520 --> 00:02:19.680
+interactivity. Let's say they click a
+
+00:02:19.680 --> 00:02:22.800
+button on our web app and the moment
+
+00:02:22.800 --> 00:02:26.400
+they click a button a series of events
+
+00:02:26.400 --> 00:02:29.360
+start executing the browser that they
+
+00:02:29.360 --> 00:02:31.120
+are interacting with let's say in this
+
+00:02:31.120 --> 00:02:33.680
+case it is a Chrome browser the browser
+
+00:02:33.680 --> 00:02:36.640
+sends a request across the internet to
+
+00:02:36.640 --> 00:02:39.599
+our server the server which caters to
+
+00:02:39.599 --> 00:02:41.200
+this particular front end or this
+
+00:02:41.200 --> 00:02:43.840
+particular web app and our server
+
+00:02:43.840 --> 00:02:47.280
+receives that request let's say is our
+
+00:02:47.280 --> 00:02:49.519
+server And this is somewhere here,
+
+00:02:49.519 --> 00:02:52.160
+right? This request comes to our server
+
+00:02:52.160 --> 00:02:55.040
+and our server receives this particular
+
+00:02:55.040 --> 00:02:58.480
+request. It processes it and maybe if
+
+00:02:58.480 --> 00:03:01.280
+needed, it most likely interacts with
+
+00:03:01.280 --> 00:03:04.239
+our database, right? To either store
+
+00:03:04.239 --> 00:03:05.840
+some information or fetch some
+
+00:03:05.840 --> 00:03:08.000
+information about the user or something
+
+00:03:08.000 --> 00:03:10.400
+that the user needs any kind of
+
+00:03:10.400 --> 00:03:12.800
+interaction with the database. And if
+
+00:03:12.800 --> 00:03:14.959
+needed, it might also call some other
+
+00:03:14.959 --> 00:03:17.440
+API. Let's say it needs to send an
+
+00:03:17.440 --> 00:03:20.879
+email. So it needs to call the API of a
+
+00:03:20.879 --> 00:03:23.120
+service called recent. Send an email to
+
+00:03:23.120 --> 00:03:25.680
+a user and after doing all this has to
+
+00:03:25.680 --> 00:03:28.239
+eventually send a response. Let's scroll
+
+00:03:28.239 --> 00:03:30.720
+down a little bit. After doing all this
+
+00:03:30.720 --> 00:03:32.959
+has to send a response and typically
+
+00:03:32.959 --> 00:03:36.000
+it's a JSON response and that response
+
+00:03:36.000 --> 00:03:39.280
+again travels back over the internet for
+
+00:03:39.280 --> 00:03:41.599
+the internet and back to your browser.
+
+00:03:41.599 --> 00:03:44.720
+Then your browser takes that JSON
+
+00:03:44.720 --> 00:03:47.760
+response and by doing some kind of JSON
+
+00:03:47.760 --> 00:03:49.519
+parsing or any kind of JavaScript
+
+00:03:49.519 --> 00:03:51.920
+processing it shows it on the screen.
+
+00:03:51.920 --> 00:03:54.239
+Let's say it renders a couple of cards.
+
+00:03:54.239 --> 00:03:57.040
+Now there is some amount of time passed
+
+00:03:57.040 --> 00:04:00.319
+between the user clicking the button and
+
+00:04:00.319 --> 00:04:02.640
+the cards finally showing up on the
+
+00:04:02.640 --> 00:04:05.280
+screen. this whole interaction and the
+
+00:04:05.280 --> 00:04:08.879
+total time that it took for the user to
+
+00:04:08.879 --> 00:04:11.519
+click the button to finally the
+
+00:04:11.519 --> 00:04:13.920
+rendering of elements on the screen.
+
+00:04:13.920 --> 00:04:16.560
+This whole thing that we can call as
+
+00:04:16.560 --> 00:04:19.519
+latency, right? There's an first concept
+
+00:04:19.519 --> 00:04:21.840
+that we are going to introduce and
+
+00:04:21.840 --> 00:04:25.840
+latency is one of the most fundamental
+
+00:04:25.840 --> 00:04:28.240
+concept when we are talking about
+
+00:04:28.240 --> 00:04:29.759
+performance and when we are talking
+
+00:04:29.759 --> 00:04:32.000
+about performance metrics metric in the
+
+00:04:32.000 --> 00:04:34.320
+sense how to measure performance there
+
+00:04:34.320 --> 00:04:36.400
+should be some kind of measurable unit
+
+00:04:36.400 --> 00:04:39.199
+where we can define performance
+
+00:04:39.199 --> 00:04:41.759
+mathematically or in some kind of
+
+00:04:41.759 --> 00:04:44.080
+numbers instead of just talking about
+
+00:04:44.080 --> 00:04:46.720
+figurative stuff like fast and all. So
+
+00:04:46.720 --> 00:04:48.639
+latency is an important concept to
+
+00:04:48.639 --> 00:04:51.919
+measure our performance and latency is
+
+00:04:51.919 --> 00:04:55.680
+actually the the the the phenomenon that
+
+00:04:55.680 --> 00:04:58.960
+users feel in a sense when someone says
+
+00:04:58.960 --> 00:05:01.280
+that your application is slow. They are
+
+00:05:01.280 --> 00:05:03.680
+talking about latency just so you know
+
+00:05:03.680 --> 00:05:06.400
+and it does not matter whether they know
+
+00:05:06.400 --> 00:05:08.639
+the word latency or not but they are
+
+00:05:08.639 --> 00:05:10.560
+talking about latency when someone says
+
+00:05:10.560 --> 00:05:13.919
+your app is fast or app is slow. But the
+
+00:05:13.919 --> 00:05:17.039
+next thing that we should understand is
+
+00:05:17.039 --> 00:05:20.080
+latency is not a single number. It is
+
+00:05:20.080 --> 00:05:22.000
+not as straightforward as saying
+
+00:05:22.000 --> 00:05:24.400
+something like 500 milliseconds. It is
+
+00:05:24.400 --> 00:05:28.080
+not as simple as that. The latency it
+
+00:05:28.080 --> 00:05:30.560
+varies from request to request. One
+
+00:05:30.560 --> 00:05:33.840
+request might complete in let's say 50
+
+00:05:33.840 --> 00:05:36.639
+seconds or no not 50 seconds 50
+
+00:05:36.639 --> 00:05:38.960
+milliseconds. Another request might take
+
+00:05:38.960 --> 00:05:40.479
+let's say something around 200
+
+00:05:40.479 --> 00:05:42.800
+millconds. And why is there a difference
+
+00:05:42.800 --> 00:05:44.960
+between the two? Because when we are
+
+00:05:44.960 --> 00:05:46.720
+talking about real world, real world in
+
+00:05:46.720 --> 00:05:49.199
+the sense when requests traveling
+
+00:05:49.199 --> 00:05:51.600
+through internet, nothing is as
+
+00:05:51.600 --> 00:05:54.080
+predictable as they are when you are
+
+00:05:54.080 --> 00:05:55.919
+talking on whiteboards where everything
+
+00:05:55.919 --> 00:05:57.440
+is measurable, where everything is
+
+00:05:57.440 --> 00:05:59.520
+predictable. It's never as simple as
+
+00:05:59.520 --> 00:06:02.240
+that. Maybe for this particular request,
+
+00:06:02.240 --> 00:06:04.319
+it was able to hit some kind of cache
+
+00:06:04.319 --> 00:06:06.880
+either some kind of CDN. CDN we'll talk
+
+00:06:06.880 --> 00:06:09.280
+about what are CDNs or some kind of
+
+00:06:09.280 --> 00:06:11.840
+in-memory cache like radius right it was
+
+00:06:11.840 --> 00:06:15.360
+able to get a hit which means the result
+
+00:06:15.360 --> 00:06:17.919
+of this particular request was already
+
+00:06:17.919 --> 00:06:20.800
+present in a storage in some kind of
+
+00:06:20.800 --> 00:06:24.000
+persistent storage which is much faster
+
+00:06:24.000 --> 00:06:26.400
+than trying to fetch the result from a
+
+00:06:26.400 --> 00:06:29.120
+traditional storage like database and a
+
+00:06:29.120 --> 00:06:31.520
+storage which is much farther from the
+
+00:06:31.520 --> 00:06:34.000
+user's location and this one had to
+
+00:06:34.000 --> 00:06:36.000
+travel all the way back to our server
+
+00:06:36.000 --> 00:06:38.560
+and it had to do a database query.
+
+00:06:38.560 --> 00:06:40.960
+That's why it took around 200 millconds.
+
+00:06:40.960 --> 00:06:43.199
+Or maybe this is not the case. The cache
+
+00:06:43.199 --> 00:06:45.680
+is not the case. This request maybe the
+
+00:06:45.680 --> 00:06:47.840
+reason was this request, the one which
+
+00:06:47.840 --> 00:06:50.479
+took 50 mconds, it was able to get to
+
+00:06:50.479 --> 00:06:52.720
+our server when our server was idle.
+
+00:06:52.720 --> 00:06:55.039
+When our server was not really doing
+
+00:06:55.039 --> 00:06:57.280
+anything and when this request hit our
+
+00:06:57.280 --> 00:06:59.599
+server, it was already concurrently
+
+00:06:59.599 --> 00:07:02.800
+processing like 50 other requests at the
+
+00:07:02.800 --> 00:07:05.199
+same time. That's why this request took
+
+00:07:05.199 --> 00:07:07.520
+200 millconds, right? It can be any of
+
+00:07:07.520 --> 00:07:09.680
+these reasons since we are talking about
+
+00:07:09.680 --> 00:07:12.960
+real world traffic. So if we try to do
+
+00:07:12.960 --> 00:07:16.080
+something, let's say if we try to take
+
+00:07:16.080 --> 00:07:18.639
+the average latency of all these
+
+00:07:18.639 --> 00:07:21.360
+requests, let's say in this example, the
+
+00:07:21.360 --> 00:07:23.919
+first one was 50 and the second one was
+
+00:07:23.919 --> 00:07:25.919
+200 and the average would be something
+
+00:07:25.919 --> 00:07:29.520
+like 125 milliseconds. If you think
+
+00:07:29.520 --> 00:07:31.680
+about it, does this particular number,
+
+00:07:31.680 --> 00:07:33.680
+the average latency of the requests
+
+00:07:33.680 --> 00:07:36.639
+which is going to our server, does this
+
+00:07:36.639 --> 00:07:39.440
+number say anything meaningful to you?
+
+00:07:39.440 --> 00:07:43.280
+Now, averages are a very useful number,
+
+00:07:43.280 --> 00:07:46.400
+a very useful statistics, when we are
+
+00:07:46.400 --> 00:07:49.360
+talking about understanding systems in
+
+00:07:49.360 --> 00:07:52.160
+other context. But when we are talking
+
+00:07:52.160 --> 00:07:54.319
+about performance in particular,
+
+00:07:54.319 --> 00:07:58.240
+averages can be very misleading and they
+
+00:07:58.240 --> 00:08:00.879
+are in my opinion pretty much useless
+
+00:08:00.879 --> 00:08:02.479
+when we are talking about performance
+
+00:08:02.479 --> 00:08:05.520
+because the variations are very
+
+00:08:05.520 --> 00:08:08.319
+important in this particular context. So
+
+00:08:08.319 --> 00:08:12.000
+average is not that useful in expressing
+
+00:08:12.000 --> 00:08:14.879
+the variations of the request latencies.
+
+00:08:14.879 --> 00:08:17.599
+So let's consider a scenario. Let's say
+
+00:08:17.599 --> 00:08:20.080
+you measured over a thousand requests
+
+00:08:20.080 --> 00:08:23.199
+and the average latency that you got out
+
+00:08:23.199 --> 00:08:25.680
+of them was around 100 milliseconds.
+
+00:08:25.680 --> 00:08:28.560
+Okay. But in this particular number in
+
+00:08:28.560 --> 00:08:30.319
+100 milliseconds that the average
+
+00:08:30.319 --> 00:08:32.719
+latency number that you are able to
+
+00:08:32.719 --> 00:08:35.200
+calculate there is a very misleading
+
+00:08:35.200 --> 00:08:38.800
+outlier here because 99% of the request
+
+00:08:38.800 --> 00:08:40.800
+they were able to complete under 50
+
+00:08:40.800 --> 00:08:44.399
+mconds while the other 1% it took around
+
+00:08:44.399 --> 00:08:49.360
+5 seconds. And this 1% this percentage
+
+00:08:49.360 --> 00:08:52.800
+of users they describe they represent
+
+00:08:52.800 --> 00:08:55.200
+real users in your system that are
+
+00:08:55.200 --> 00:08:57.440
+having terrible user experience in your
+
+00:08:57.440 --> 00:09:00.880
+web app. If you take the same math and
+
+00:09:00.880 --> 00:09:03.519
+scale it up what happens? Let's say your
+
+00:09:03.519 --> 00:09:07.360
+back end was able to serve 1 million
+
+00:09:07.360 --> 00:09:10.160
+requests per day. Per day. Out of those
+
+00:09:10.160 --> 00:09:13.360
+1 million requests, 10,000
+
+00:09:13.360 --> 00:09:16.399
+10,000 requests, they had to wait for 5
+
+00:09:16.399 --> 00:09:18.880
+seconds. Which means that after clicking
+
+00:09:18.880 --> 00:09:21.760
+the button or after landing on your
+
+00:09:21.760 --> 00:09:24.800
+screen, the user had to wait 5 seconds
+
+00:09:24.800 --> 00:09:27.360
+or they had to see the loader for 5
+
+00:09:27.360 --> 00:09:29.440
+seconds before any kind of data showed
+
+00:09:29.440 --> 00:09:31.279
+up on their screen. Now, if you take
+
+00:09:31.279 --> 00:09:33.519
+this math and calculate the average, the
+
+00:09:33.519 --> 00:09:35.120
+average will tell you that your system
+
+00:09:35.120 --> 00:09:37.920
+is performing very good. you have a few
+
+00:09:37.920 --> 00:09:40.480
+hundred milliseconds of latency but you
+
+00:09:40.480 --> 00:09:42.640
+will never understand the frustration.
+
+00:09:42.640 --> 00:09:45.760
+You'll never get to realize your systems
+
+00:09:45.760 --> 00:09:49.040
+limits when it comes to the 1% of users
+
+00:09:49.040 --> 00:09:52.560
+who are having a very big a very
+
+00:09:52.560 --> 00:09:54.720
+alarming amount of latency in their
+
+00:09:54.720 --> 00:09:57.920
+systems. And this is the exact reason
+
+00:09:57.920 --> 00:10:00.880
+when we are talking about performance
+
+00:10:00.880 --> 00:10:03.600
+instead of talking about averages what
+
+00:10:03.600 --> 00:10:06.160
+we actually talk about is percentiles.
+
+00:10:06.160 --> 00:10:08.160
+And this is something that I have
+
+00:10:08.160 --> 00:10:10.800
+mentioned in my previous videos which is
+
+00:10:10.800 --> 00:10:13.680
+before understanding the mechanics the
+
+00:10:13.680 --> 00:10:15.360
+hidden mechanics of a system before
+
+00:10:15.360 --> 00:10:18.560
+understanding how a particular concept
+
+00:10:18.560 --> 00:10:21.279
+works how to build that and everything
+
+00:10:21.279 --> 00:10:24.480
+you have to understand the lingo of it
+
+00:10:24.480 --> 00:10:27.440
+or the jarens of it so that you
+
+00:10:27.440 --> 00:10:29.839
+understand different opinions in that
+
+00:10:29.839 --> 00:10:32.079
+ecosystem different opinions that are
+
+00:10:32.079 --> 00:10:34.399
+spread across a spectrum. uh that is the
+
+00:10:34.399 --> 00:10:36.640
+same reason since we are talking about
+
+00:10:36.640 --> 00:10:38.560
+performance you have to understand all
+
+00:10:38.560 --> 00:10:40.720
+the lingo all the jarens that are used
+
+00:10:40.720 --> 00:10:43.040
+when people are talking about measuring
+
+00:10:43.040 --> 00:10:44.720
+performance when they are talking about
+
+00:10:44.720 --> 00:10:48.000
+scaling and that's why percentile is a
+
+00:10:48.000 --> 00:10:50.880
+very important terminology here so now
+
+00:10:50.880 --> 00:10:53.839
+talking about percentile the 50th
+
+00:10:53.839 --> 00:10:57.600
+percentile or also known as P50 when
+
+00:10:57.600 --> 00:11:00.560
+people say the term P50 what they mean
+
+00:11:00.560 --> 00:11:04.880
+is if your P50 latency is something like
+
+00:11:04.880 --> 00:11:08.160
+400 milliseconds. It means that 50% of
+
+00:11:08.160 --> 00:11:10.880
+your users experience 400 milliseconds
+
+00:11:10.880 --> 00:11:15.120
+of latency. Same way the 90th percentile
+
+00:11:15.120 --> 00:11:18.880
+also called as P90. It means that 10%
+
+00:11:18.880 --> 00:11:22.800
+let's say if your P90 is around 900
+
+00:11:22.800 --> 00:11:25.839
+millconds. It says that 10% of your
+
+00:11:25.839 --> 00:11:28.480
+users experience 900 milliseconds of
+
+00:11:28.480 --> 00:11:30.800
+latency. The same way another important
+
+00:11:30.800 --> 00:11:34.560
+term is P99. Let's say if your P99 is 2
+
+00:11:34.560 --> 00:11:38.000
+seconds, it means that 1% of your users
+
+00:11:38.000 --> 00:11:40.560
+experience the latency of 2 seconds. In
+
+00:11:40.560 --> 00:11:43.360
+other words also when we say P99
+
+00:11:43.360 --> 00:11:47.680
+latency, it means 99% of your users get
+
+00:11:47.680 --> 00:11:50.320
+a latency which is less than 2 seconds.
+
+00:11:50.320 --> 00:11:52.320
+Which means it is for them the system is
+
+00:11:52.320 --> 00:11:55.200
+faster as compared to the other 1% of
+
+00:11:55.200 --> 00:11:57.440
+the users. But of course as compared to
+
+00:11:57.440 --> 00:11:59.920
+that definition it is much more
+
+00:11:59.920 --> 00:12:03.040
+intuitive to think in terms of if we are
+
+00:12:03.040 --> 00:12:05.600
+talking about P99 latency it means that
+
+00:12:05.600 --> 00:12:08.320
+if you minus that number from 100 which
+
+00:12:08.320 --> 00:12:12.079
+is 1%. So 1% of your users experience 2
+
+00:12:12.079 --> 00:12:14.880
+seconds of latency. Same way for P90 if
+
+00:12:14.880 --> 00:12:17.680
+you minus 90 from 100 which is 10. So
+
+00:12:17.680 --> 00:12:19.839
+10% of your users experience 900
+
+00:12:19.839 --> 00:12:21.839
+millconds of latency. These three
+
+00:12:21.839 --> 00:12:23.680
+numbers are very important. Every time
+
+00:12:23.680 --> 00:12:26.399
+you are discussing latency, every time
+
+00:12:26.399 --> 00:12:27.760
+you are discussing performance,
+
+00:12:27.760 --> 00:12:29.920
+optimization, scaling, all these things,
+
+00:12:29.920 --> 00:12:32.480
+these numbers will keep coming up P50,
+
+00:12:32.480 --> 00:12:36.320
+P90 and P99. So if we represent this as
+
+00:12:36.320 --> 00:12:39.279
+a graph something like this, right? It's
+
+00:12:39.279 --> 00:12:42.399
+not a very good drawing, but let's say
+
+00:12:42.399 --> 00:12:45.680
+this is your P9,
+
+00:12:45.680 --> 00:12:48.639
+this is somewhere around P90, this is
+
+00:12:48.639 --> 00:12:52.480
+somewhere around P50 and so on. So this
+
+00:12:52.480 --> 00:12:55.600
+experience the maximum amount of latency
+
+00:12:55.600 --> 00:12:57.600
+this a little bit less and this a little
+
+00:12:57.600 --> 00:13:00.800
+bit le and other users experience a very
+
+00:13:00.800 --> 00:13:03.600
+less amount of latency. So in practice
+
+00:13:03.600 --> 00:13:05.920
+mostly backend engineers they focus
+
+00:13:05.920 --> 00:13:12.079
+heavily on P99 and P95 latencies and the
+
+00:13:12.079 --> 00:13:15.200
+reason for that is not just caring about
+
+00:13:15.200 --> 00:13:17.279
+unhappy users. That is of course the
+
+00:13:17.279 --> 00:13:20.639
+case. But the requests that end up here,
+
+00:13:20.639 --> 00:13:23.279
+the requests that end up having the
+
+00:13:23.279 --> 00:13:26.079
+maximum amount of latency, that's where
+
+00:13:26.079 --> 00:13:29.600
+our most complex business logic is or
+
+00:13:29.600 --> 00:13:31.920
+that's where our most complex database
+
+00:13:31.920 --> 00:13:33.920
+queries are and that's where our most
+
+00:13:33.920 --> 00:13:36.480
+complex service synchronization logic
+
+00:13:36.480 --> 00:13:38.959
+is. For example, calling external
+
+00:13:38.959 --> 00:13:41.279
+services, calling services, sending
+
+00:13:41.279 --> 00:13:43.600
+emails, waiting for web hook calls,
+
+00:13:43.600 --> 00:13:45.680
+etc., etc. So all these complex
+
+00:13:45.680 --> 00:13:48.560
+operations are most probably happening
+
+00:13:48.560 --> 00:13:52.000
+in the workflows of these latency charts
+
+00:13:52.000 --> 00:13:55.360
+is P99 and P95. And [snorts] because of
+
+00:13:55.360 --> 00:13:58.880
+that the users experiencing the P99 or
+
+00:13:58.880 --> 00:14:03.440
+P95 latencies, they mostly represent our
+
+00:14:03.440 --> 00:14:05.279
+most valuable customers. The customers
+
+00:14:05.279 --> 00:14:07.760
+that are paying us a lot and the
+
+00:14:07.760 --> 00:14:10.000
+customers whose workflows should matter
+
+00:14:10.000 --> 00:14:12.560
+us more. For example, a user who is
+
+00:14:12.560 --> 00:14:15.760
+making a payment, a user who is making a
+
+00:14:15.760 --> 00:14:18.240
+purchase on your platform, that will
+
+00:14:18.240 --> 00:14:20.639
+generate more complex database queries
+
+00:14:20.639 --> 00:14:22.399
+that will generate more complex business
+
+00:14:22.399 --> 00:14:24.880
+logic as compared to a user who just
+
+00:14:24.880 --> 00:14:26.480
+browsing through your platform. That is
+
+00:14:26.480 --> 00:14:30.079
+why caring about P99 and P95 latency is
+
+00:14:30.079 --> 00:14:33.440
+important. Okay. Now, that's all about
+
+00:14:33.440 --> 00:14:36.079
+latency that you should be aware of. We
+
+00:14:36.079 --> 00:14:38.560
+still not have learned anything new,
+
+00:14:38.560 --> 00:14:40.560
+learned any new scaling technique or
+
+00:14:40.560 --> 00:14:42.320
+anything but eventually you'll be more
+
+00:14:42.320 --> 00:14:44.399
+and more comfortable with the language
+
+00:14:44.399 --> 00:14:46.720
+of performance with the all the
+
+00:14:46.720 --> 00:14:48.800
+technical jargon of performance and
+
+00:14:48.800 --> 00:14:51.519
+scaling. Another metric that we often
+
+00:14:51.519 --> 00:14:53.920
+talk about when we talk about scaling is
+
+00:14:53.920 --> 00:14:57.440
+throughput. Now latency tells us how
+
+00:14:57.440 --> 00:15:01.519
+long an individual request takes from
+
+00:15:01.519 --> 00:15:04.079
+origin to getting the response. But
+
+00:15:04.079 --> 00:15:06.959
+throughput tells us how many requests
+
+00:15:06.959 --> 00:15:09.440
+our system can handle in a given time
+
+00:15:09.440 --> 00:15:12.160
+period. And this is typically measured
+
+00:15:12.160 --> 00:15:14.720
+with something like requests per second
+
+00:15:14.720 --> 00:15:17.360
+or requests per minute, right? The
+
+00:15:17.360 --> 00:15:19.680
+throughput of our system. That's what we
+
+00:15:19.680 --> 00:15:21.920
+call it. And the reason this is an
+
+00:15:21.920 --> 00:15:24.000
+important metric and the reason that we
+
+00:15:24.000 --> 00:15:25.839
+are talking about this is for your
+
+00:15:25.839 --> 00:15:29.440
+system you can have a very impressive
+
+00:15:29.440 --> 00:15:32.079
+amount of latency. For example, when
+
+00:15:32.079 --> 00:15:35.120
+handling 10 requests per second, your
+
+00:15:35.120 --> 00:15:37.360
+latency might be very less, something
+
+00:15:37.360 --> 00:15:40.000
+like 150 mconds or something. But the
+
+00:15:40.000 --> 00:15:42.959
+moment the request numbers per second go
+
+00:15:42.959 --> 00:15:45.760
+up, something like,000 requests per
+
+00:15:45.760 --> 00:15:47.839
+second, your latency suddenly increases
+
+00:15:47.839 --> 00:15:50.720
+to 2 seconds from 150 milliseconds to 2
+
+00:15:50.720 --> 00:15:52.560
+seconds. Right? And that is the reason
+
+00:15:52.560 --> 00:15:55.199
+understanding throughput with latency is
+
+00:15:55.199 --> 00:15:58.000
+also as important. It helps you answer
+
+00:15:58.000 --> 00:16:00.399
+very practical very real world
+
+00:16:00.399 --> 00:16:03.040
+questions. questions like can our system
+
+00:16:03.040 --> 00:16:05.759
+let's say your system is a e-commerce
+
+00:16:05.759 --> 00:16:08.720
+platform or you handle some kind of
+
+00:16:08.720 --> 00:16:11.120
+learning management system or you sell
+
+00:16:11.120 --> 00:16:13.680
+courses whatever system that you have
+
+00:16:13.680 --> 00:16:15.920
+and you want to answer the question that
+
+00:16:15.920 --> 00:16:19.440
+can our system handle the traffic the
+
+00:16:19.440 --> 00:16:22.480
+traffic search or the traffic spike of
+
+00:16:22.480 --> 00:16:25.040
+black Friday which happens very certain
+
+00:16:25.040 --> 00:16:27.600
+right one big day just your traffic
+
+00:16:27.600 --> 00:16:29.759
+spikes to hundreds thousands and
+
+00:16:29.759 --> 00:16:32.000
+millions of requests So understanding
+
+00:16:32.000 --> 00:16:34.160
+throughput with latency is very
+
+00:16:34.160 --> 00:16:35.600
+important so that you can answer
+
+00:16:35.600 --> 00:16:38.639
+questions like can our system handle the
+
+00:16:38.639 --> 00:16:41.199
+black Friday rush. Similarly if our
+
+00:16:41.199 --> 00:16:43.600
+systems can survive the load if we
+
+00:16:43.600 --> 00:16:46.880
+suddenly started a email campaign we
+
+00:16:46.880 --> 00:16:50.320
+started an email campaign or if we got
+
+00:16:50.320 --> 00:16:53.600
+featured in a podcast or we got featured
+
+00:16:53.600 --> 00:16:56.959
+in a very popular website or a blog. How
+
+00:16:56.959 --> 00:16:59.199
+many concurrent users can we support?
+
+00:16:59.199 --> 00:17:01.040
+How many requests per second can we
+
+00:17:01.040 --> 00:17:04.400
+support before we'll start needing more
+
+00:17:04.400 --> 00:17:07.919
+resources? All the answers of all these
+
+00:17:07.919 --> 00:17:10.319
+questions can be answered only when you
+
+00:17:10.319 --> 00:17:12.880
+understand throughput with latency. So
+
+00:17:12.880 --> 00:17:15.600
+one thing is obviously clear latency and
+
+00:17:15.600 --> 00:17:17.760
+throughput are connected to each other
+
+00:17:17.760 --> 00:17:21.600
+but not in a way that makes intuitive
+
+00:17:21.600 --> 00:17:24.559
+sense to us because as throughput
+
+00:17:24.559 --> 00:17:27.600
+increases as the amount of throughput
+
+00:17:27.600 --> 00:17:30.320
+increases the amount of latency also
+
+00:17:30.320 --> 00:17:32.480
+starts increasing. It starts happening
+
+00:17:32.480 --> 00:17:35.120
+very slowly at first but after a point
+
+00:17:35.120 --> 00:17:37.360
+it starts increasing dramatically like
+
+00:17:37.360 --> 00:17:40.000
+this right and this particular
+
+00:17:40.000 --> 00:17:42.240
+relationship between throughput and
+
+00:17:42.240 --> 00:17:44.400
+latency. This is a very interesting
+
+00:17:44.400 --> 00:17:47.520
+concept in performance engineering and
+
+00:17:47.520 --> 00:17:50.000
+of course we'll talk about this more in
+
+00:17:50.000 --> 00:17:52.160
+the next sections of this video. Now let
+
+00:17:52.160 --> 00:17:54.720
+us jump into more intuitive concepts
+
+00:17:54.720 --> 00:17:58.000
+about performance and scaling. So let's
+
+00:17:58.000 --> 00:18:01.039
+talk about a ice cream shop. Right?
+
+00:18:01.039 --> 00:18:04.160
+There is an ice cream shop and there is
+
+00:18:04.160 --> 00:18:07.360
+someone at the shop wearing a cap and
+
+00:18:07.360 --> 00:18:10.960
+he's giving out ice creams. Right? So it
+
+00:18:10.960 --> 00:18:14.240
+is a Sunday evening and you go to this
+
+00:18:14.240 --> 00:18:16.799
+particular ice cream shop and when you
+
+00:18:16.799 --> 00:18:18.880
+walk into the shop the shop is
+
+00:18:18.880 --> 00:18:21.440
+completely empty and you go to the
+
+00:18:21.440 --> 00:18:23.760
+counter, you ask for an ice cream, you
+
+00:18:23.760 --> 00:18:25.600
+pay the bill and you instantly get an
+
+00:18:25.600 --> 00:18:27.679
+ice cream. this ice cream gets
+
+00:18:27.679 --> 00:18:29.760
+transferred to you and since you got the
+
+00:18:29.760 --> 00:18:31.760
+ice cream you are very happy very happy.
+
+00:18:31.760 --> 00:18:34.000
+Anyway, the point of this example was
+
+00:18:34.000 --> 00:18:36.320
+you made a request and since there was
+
+00:18:36.320 --> 00:18:39.280
+no one at the shop, your request was
+
+00:18:39.280 --> 00:18:42.240
+responded instantly. So this is the
+
+00:18:42.240 --> 00:18:44.960
+situation of low utilization with low
+
+00:18:44.960 --> 00:18:46.880
+latency. Low utilization because the
+
+00:18:46.880 --> 00:18:49.679
+shop was empty. The worker, the owner,
+
+00:18:49.679 --> 00:18:52.080
+whoever was giving out the ice cream,
+
+00:18:52.080 --> 00:18:54.799
+they were not really working very hard.
+
+00:18:54.799 --> 00:18:57.440
+So low utilization of resources and also
+
+00:18:57.440 --> 00:19:00.480
+low latency because you got your request
+
+00:19:00.480 --> 00:19:03.039
+served instantly. So this situation was
+
+00:19:03.039 --> 00:19:06.080
+very low latency. Now let's imagine it
+
+00:19:06.080 --> 00:19:09.520
+is Tuesday lunchtime and you go into the
+
+00:19:09.520 --> 00:19:13.039
+same shop. There is the worker hat
+
+00:19:13.039 --> 00:19:16.160
+giving out ice creams. But this time you
+
+00:19:16.160 --> 00:19:18.400
+are not alone here. This time there is a
+
+00:19:18.400 --> 00:19:20.320
+huge rush. Since it is a weekday,
+
+00:19:20.320 --> 00:19:21.840
+everyone wants to have an ice cream.
+
+00:19:21.840 --> 00:19:23.360
+There is a huge rush and you are
+
+00:19:23.360 --> 00:19:25.440
+somewhere in the line. This one in the
+
+00:19:25.440 --> 00:19:27.520
+blue with a grumpy face. This is you. By
+
+00:19:27.520 --> 00:19:29.200
+the way, you are standing here and
+
+00:19:29.200 --> 00:19:31.760
+you're waiting for your request. So in
+
+00:19:31.760 --> 00:19:34.240
+this particular case, even if this
+
+00:19:34.240 --> 00:19:37.200
+worker, this ice cream shop worker, even
+
+00:19:37.200 --> 00:19:40.880
+if he works exactly at the same speed,
+
+00:19:40.880 --> 00:19:44.000
+preparing each ice cream in the same 2
+
+00:19:44.000 --> 00:19:46.559
+minutes as before. For each ice cream,
+
+00:19:46.559 --> 00:19:48.960
+it takes around 2 minutes to prepare. It
+
+00:19:48.960 --> 00:19:50.880
+takes a long time for you because you
+
+00:19:50.880 --> 00:19:53.280
+are waiting for others to get their ice
+
+00:19:53.280 --> 00:19:56.880
+creams first. Now the concept that I
+
+00:19:56.880 --> 00:20:00.080
+want to that I want you to pay attention
+
+00:20:00.080 --> 00:20:03.679
+to is the workers execution rate. The
+
+00:20:03.679 --> 00:20:06.240
+workers work rate has not reduced at
+
+00:20:06.240 --> 00:20:08.240
+all. Previously they used to take 2
+
+00:20:08.240 --> 00:20:11.039
+minutes to make a single ice cream and
+
+00:20:11.039 --> 00:20:13.120
+right now they are also working at the
+
+00:20:13.120 --> 00:20:15.360
+same pace at the same rate. But for you
+
+00:20:15.360 --> 00:20:17.679
+the perceived weight time the actual
+
+00:20:17.679 --> 00:20:20.640
+wait time has increased significantly
+
+00:20:20.640 --> 00:20:22.559
+because you have to wait for the others
+
+00:20:22.559 --> 00:20:24.400
+to get their ice creams. Now talking
+
+00:20:24.400 --> 00:20:26.080
+about actual relevant stuff talking
+
+00:20:26.080 --> 00:20:28.320
+about backend engineering your backend
+
+00:20:28.320 --> 00:20:32.320
+systems your servers they act in the
+
+00:20:32.320 --> 00:20:35.679
+exact same way when the utilization of
+
+00:20:35.679 --> 00:20:37.840
+the resources of CPU memory whatever
+
+00:20:37.840 --> 00:20:40.559
+when the utilization is low the request
+
+00:20:40.559 --> 00:20:42.880
+comes and the response is sent back
+
+00:20:42.880 --> 00:20:45.840
+almost immediately. The CPU grabs each
+
+00:20:45.840 --> 00:20:48.640
+request, processes it, and returns the
+
+00:20:48.640 --> 00:20:51.679
+response instantly. But as more number
+
+00:20:51.679 --> 00:20:55.039
+of requests come, each request waits for
+
+00:20:55.039 --> 00:20:57.200
+the request that is ahead of it to
+
+00:20:57.200 --> 00:20:59.760
+complete until it gets its chance. And
+
+00:20:59.760 --> 00:21:02.400
+they all start forming a queue- like
+
+00:21:02.400 --> 00:21:04.799
+structure. So the higher the
+
+00:21:04.799 --> 00:21:07.679
+utilization, the higher the utilization,
+
+00:21:07.679 --> 00:21:11.600
+the longer the queue and also the longer
+
+00:21:11.600 --> 00:21:14.400
+the wait time, the longer the each
+
+00:21:14.400 --> 00:21:17.039
+request waits. Okay. Now talking about
+
+00:21:17.039 --> 00:21:20.320
+all of this, the metric that I wanted to
+
+00:21:20.320 --> 00:21:23.039
+come to was this one which is
+
+00:21:23.039 --> 00:21:25.200
+utilization.
+
+00:21:25.200 --> 00:21:28.000
+Utilization which in formal definition
+
+00:21:28.000 --> 00:21:30.799
+in formal technical definition is the
+
+00:21:30.799 --> 00:21:34.000
+percentage of your system the percentage
+
+00:21:34.000 --> 00:21:36.320
+of your systems capacity that is
+
+00:21:36.320 --> 00:21:38.799
+currently at use that is currently
+
+00:21:38.799 --> 00:21:42.640
+running actively. So at 0% utilization
+
+00:21:42.640 --> 00:21:45.039
+you'll say that your system is idle. It
+
+00:21:45.039 --> 00:21:47.280
+is not doing anything. It is not making
+
+00:21:47.280 --> 00:21:50.640
+use of any of its resources. And at 100%
+
+00:21:50.640 --> 00:21:53.600
+of utilization, your system is maxed out
+
+00:21:53.600 --> 00:21:56.159
+of course and it cannot do anything else
+
+00:21:56.159 --> 00:21:58.960
+and it is at the brink of collapse. Now
+
+00:21:58.960 --> 00:22:02.000
+an interesting relationship that I
+
+00:22:02.000 --> 00:22:04.640
+wanted to show here is the relationship
+
+00:22:04.640 --> 00:22:07.840
+between utilization and latency. Let's
+
+00:22:07.840 --> 00:22:11.520
+say this is the utilization in our
+
+00:22:11.520 --> 00:22:15.600
+x-axis and this is latency. Now the
+
+00:22:15.600 --> 00:22:18.880
+counterintuitive relationship here is as
+
+00:22:18.880 --> 00:22:21.600
+our utilization increases. This is the
+
+00:22:21.600 --> 00:22:24.640
+relationship that we intuitively expect
+
+00:22:24.640 --> 00:22:26.559
+from our system. The more utilization
+
+00:22:26.559 --> 00:22:28.640
+that we have, the more latency will
+
+00:22:28.640 --> 00:22:31.280
+experience a linear growth. But what
+
+00:22:31.280 --> 00:22:34.400
+happens at 100% utilization of our
+
+00:22:34.400 --> 00:22:37.200
+system? It does not stay linear anymore.
+
+00:22:37.200 --> 00:22:40.320
+The more we are growing towards 100%
+
+00:22:40.320 --> 00:22:43.200
+utilization starting from let's say 1 to
+
+00:22:43.200 --> 00:22:45.280
+100 this is how the curve starts look
+
+00:22:45.280 --> 00:22:47.919
+like it starts growing exponentially
+
+00:22:47.919 --> 00:22:49.919
+instead of growing like this it starts
+
+00:22:49.919 --> 00:22:52.720
+growing like this right this is a very
+
+00:22:52.720 --> 00:22:55.200
+counterintuitive relationship between
+
+00:22:55.200 --> 00:22:57.919
+latency and utilization and also very
+
+00:22:57.919 --> 00:23:01.120
+important to wrap our head around the
+
+00:23:01.120 --> 00:23:04.000
+concept of performance and scaling. This
+
+00:23:04.000 --> 00:23:05.200
+is something that you should keep in
+
+00:23:05.200 --> 00:23:07.200
+mind. We'll come back to this or we'll
+
+00:23:07.200 --> 00:23:10.400
+connect our concepts to this eventually.
+
+00:23:10.400 --> 00:23:13.760
+So again taking about a very irrelevant
+
+00:23:13.760 --> 00:23:16.799
+example or analogy here to make it more
+
+00:23:16.799 --> 00:23:18.960
+digestible. Let's say we have our
+
+00:23:18.960 --> 00:23:21.200
+highway right? Let's say this is our
+
+00:23:21.200 --> 00:23:23.600
+highway national highway. When we say
+
+00:23:23.600 --> 00:23:27.679
+that our highway is at 50% capacity. So
+
+00:23:27.679 --> 00:23:30.720
+let's say these are the cars. Let's I'll
+
+00:23:30.720 --> 00:23:33.360
+make it as blue. These are our cars.
+
+00:23:33.360 --> 00:23:36.240
+Okay. We can say that this is at 50%
+
+00:23:36.240 --> 00:23:38.480
+capacity. There is enough space for each
+
+00:23:38.480 --> 00:23:41.360
+car to overtake other cars and you know
+
+00:23:41.360 --> 00:23:45.360
+go on its way. So around at 50% capacity
+
+00:23:45.360 --> 00:23:48.240
+the traffic flows pretty smoothly in our
+
+00:23:48.240 --> 00:23:50.480
+highway. The cars they can maintain
+
+00:23:50.480 --> 00:23:52.400
+speed and everyone reaches their
+
+00:23:52.400 --> 00:23:54.240
+destination in time in a very
+
+00:23:54.240 --> 00:23:57.280
+predictable time. Now at 80% capacity
+
+00:23:57.280 --> 00:23:59.440
+let's say we add more cars here or more
+
+00:23:59.440 --> 00:24:02.080
+cars more. Now what happens? you will
+
+00:24:02.080 --> 00:24:04.320
+start noticing some slowdowns, right?
+
+00:24:04.320 --> 00:24:06.559
+Because the overtaking is not as
+
+00:24:06.559 --> 00:24:08.960
+straightforward, at least not without
+
+00:24:08.960 --> 00:24:10.880
+compromising your safety. Again, we
+
+00:24:10.880 --> 00:24:14.159
+don't safety here. But the problem is
+
+00:24:14.159 --> 00:24:16.880
+you cannot change your lanes as often
+
+00:24:16.880 --> 00:24:19.039
+now because there are way too many cars
+
+00:24:19.039 --> 00:24:21.520
+here and you have to think twice before
+
+00:24:21.520 --> 00:24:23.120
+you change your lanes and you have to
+
+00:24:23.120 --> 00:24:25.279
+strategize how to go from here to here
+
+00:24:25.279 --> 00:24:27.200
+and all these different aspects that
+
+00:24:27.200 --> 00:24:29.679
+come into play. Now let's say we raise
+
+00:24:29.679 --> 00:24:32.720
+it to 90%. We add more cars here. Now
+
+00:24:32.720 --> 00:24:35.840
+what happens? This traffic now becomes
+
+00:24:35.840 --> 00:24:38.159
+very unpredictable. Sometimes it will
+
+00:24:38.159 --> 00:24:40.799
+flow when the cars are perfectly aligned
+
+00:24:40.799 --> 00:24:44.000
+with all the gaps. So each one can make
+
+00:24:44.000 --> 00:24:47.200
+perfect turns and they can through. But
+
+00:24:47.200 --> 00:24:49.919
+sometimes when we have very impatient
+
+00:24:49.919 --> 00:24:51.760
+people on the road, the traffic will
+
+00:24:51.760 --> 00:24:53.440
+jam, right? Because everyone wants to
+
+00:24:53.440 --> 00:24:55.520
+pass through. No one wants to give way
+
+00:24:55.520 --> 00:24:57.760
+to anyone. Now it has become very
+
+00:24:57.760 --> 00:25:00.000
+predictable depending on the mood of the
+
+00:25:00.000 --> 00:25:03.120
+people depending on a very unpredictable
+
+00:25:03.120 --> 00:25:06.240
+out of control phenomenon of nature. Our
+
+00:25:06.240 --> 00:25:08.400
+traffic can either pass through or it
+
+00:25:08.400 --> 00:25:10.400
+can jam. Every time someone breaks,
+
+00:25:10.400 --> 00:25:12.400
+every time someone changes lane, every
+
+00:25:12.400 --> 00:25:15.200
+time someone starts merging, you'll see
+
+00:25:15.200 --> 00:25:18.799
+a ripple effect when everyone behind
+
+00:25:18.799 --> 00:25:21.840
+that car will start honking and they
+
+00:25:21.840 --> 00:25:24.400
+cannot move anymore. Anyway, at 100%
+
+00:25:24.400 --> 00:25:26.559
+capacity, let's say you have cars at
+
+00:25:26.559 --> 00:25:29.520
+every spot now. There is no space to
+
+00:25:29.520 --> 00:25:31.919
+move anymore. Now, at this point, no one
+
+00:25:31.919 --> 00:25:34.960
+can move. Your whole pathway is blocked.
+
+00:25:34.960 --> 00:25:37.120
+No one can move on our highway anymore.
+
+00:25:37.120 --> 00:25:40.640
+So, that is a very irrelevant but very
+
+00:25:40.640 --> 00:25:43.360
+intuitive understanding of utilization
+
+00:25:43.360 --> 00:25:46.159
+and latency that we can think about to
+
+00:25:46.159 --> 00:25:48.320
+make sense of our systems. Of course,
+
+00:25:48.320 --> 00:25:50.080
+when we are talking about these abstract
+
+00:25:50.080 --> 00:25:52.880
+analogies of highways, restaurants and
+
+00:25:52.880 --> 00:25:56.000
+cafes, these very simplified examples,
+
+00:25:56.000 --> 00:25:57.919
+it all makes sense. But the moment you
+
+00:25:57.919 --> 00:26:00.240
+start putting all those concepts into
+
+00:26:00.240 --> 00:26:02.640
+the context of computing, it starts
+
+00:26:02.640 --> 00:26:05.120
+becoming a little unintuitive. Anyway,
+
+00:26:05.120 --> 00:26:07.360
+you can do a onetoone mapping in this
+
+00:26:07.360 --> 00:26:09.440
+case for the relationship between
+
+00:26:09.440 --> 00:26:12.000
+utilization and latency. Now the whole
+
+00:26:12.000 --> 00:26:13.919
+point of this analogy, the whole point
+
+00:26:13.919 --> 00:26:16.240
+of the graph showing utilization and the
+
+00:26:16.240 --> 00:26:18.320
+latency and the exponential growth
+
+00:26:18.320 --> 00:26:20.400
+relationship between them. The point of
+
+00:26:20.400 --> 00:26:23.600
+all of this is the realization that you
+
+00:26:23.600 --> 00:26:26.559
+have to come to at some point in your
+
+00:26:26.559 --> 00:26:28.559
+back end engineering career is you
+
+00:26:28.559 --> 00:26:31.279
+cannot run your systems at 100%
+
+00:26:31.279 --> 00:26:34.640
+utilization and also expect them to
+
+00:26:34.640 --> 00:26:37.440
+perform well or at least perform in any
+
+00:26:37.440 --> 00:26:40.320
+kind of capacity. you need some amount
+
+00:26:40.320 --> 00:26:43.520
+of headroom, some amount of capacity
+
+00:26:43.520 --> 00:26:46.799
+that is able to absorb the traffic or in
+
+00:26:46.799 --> 00:26:48.720
+this case that is able to absorb the
+
+00:26:48.720 --> 00:26:51.760
+request traffic. So usually in the wild
+
+00:26:51.760 --> 00:26:53.760
+or in real world production systems
+
+00:26:53.760 --> 00:26:57.279
+you'll see that most systems run at 60
+
+00:26:57.279 --> 00:27:01.520
+to 80% utilization and reserving the 20%
+
+00:27:01.520 --> 00:27:04.159
+for a buffer in case there are any
+
+00:27:04.159 --> 00:27:06.559
+amount of traffic spikes. Another reason
+
+00:27:06.559 --> 00:27:09.120
+to keep this buffer or keep this
+
+00:27:09.120 --> 00:27:12.240
+headroom is because the property of
+
+00:27:12.240 --> 00:27:15.520
+traffic is not very linear. It is not
+
+00:27:15.520 --> 00:27:17.919
+like a metronome. Every second you'll
+
+00:27:17.919 --> 00:27:20.480
+get this number of fixed amount of
+
+00:27:20.480 --> 00:27:22.400
+requests. That never happens. The
+
+00:27:22.400 --> 00:27:25.120
+varying nature of traffic is they come
+
+00:27:25.120 --> 00:27:27.279
+in bursts. Right? This is also a term
+
+00:27:27.279 --> 00:27:29.120
+you'll hear a lot when you're talking
+
+00:27:29.120 --> 00:27:31.120
+about performance and scaling. Traffic
+
+00:27:31.120 --> 00:27:33.520
+always comes in bursts. Which means that
+
+00:27:33.520 --> 00:27:36.320
+at 1 minute a lot of requests will start
+
+00:27:36.320 --> 00:27:38.480
+showing up in your server and another
+
+00:27:38.480 --> 00:27:40.640
+minute there are zero requests. Then
+
+00:27:40.640 --> 00:27:42.799
+after half an hour you'll get a thousand
+
+00:27:42.799 --> 00:27:45.440
+other requests. So this is how the real
+
+00:27:45.440 --> 00:27:48.720
+world traffic works at scale. So even if
+
+00:27:48.720 --> 00:27:51.679
+your average traffic that is well below
+
+00:27:51.679 --> 00:27:54.720
+the capacity which is like 50% or even
+
+00:27:54.720 --> 00:27:57.919
+40%, these bursts when they happen they
+
+00:27:57.919 --> 00:28:00.799
+can instantly do the spike and you can
+
+00:28:00.799 --> 00:28:04.080
+easily go above 100%. And if you don't
+
+00:28:04.080 --> 00:28:05.919
+have that additional buffer that
+
+00:28:05.919 --> 00:28:07.600
+additional headroom for all these
+
+00:28:07.600 --> 00:28:09.440
+traffic spikes your system will
+
+00:28:09.440 --> 00:28:11.520
+obviously crash. So that is the reason
+
+00:28:11.520 --> 00:28:12.960
+uh understanding utilization
+
+00:28:12.960 --> 00:28:14.320
+understanding the exponential
+
+00:28:14.320 --> 00:28:17.039
+relationship of latency with utilization
+
+00:28:17.039 --> 00:28:19.120
+and the realization that you should
+
+00:28:19.120 --> 00:28:21.440
+never and you can never run your systems
+
+00:28:21.440 --> 00:28:23.760
+at 100% utilization. There should always
+
+00:28:23.760 --> 00:28:25.679
+be some amount of headroom. There should
+
+00:28:25.679 --> 00:28:28.000
+always be some amount of buffer for your
+
+00:28:28.000 --> 00:28:30.960
+systems resources. Right? That is the
+
+00:28:30.960 --> 00:28:33.200
+whole point of all this discussion at
+
+00:28:33.200 --> 00:28:35.039
+least the first part of our discussion.
+
+00:28:35.039 --> 00:28:36.960
+We have not even started with our
+
+00:28:36.960 --> 00:28:39.120
+scaling and performance talks. I'm just
+
+00:28:39.120 --> 00:28:41.520
+intuitively building the mental models
+
+00:28:41.520 --> 00:28:43.919
+so that you can connect the dots on your
+
+00:28:43.919 --> 00:28:46.399
+own instead of just mugging up all these
+
+00:28:46.399 --> 00:28:48.159
+vertical scaling, horizontal scaling,
+
+00:28:48.159 --> 00:28:49.840
+all these concepts that people just
+
+00:28:49.840 --> 00:28:51.279
+throw at you whenever they are talking
+
+00:28:51.279 --> 00:28:53.600
+about system design and performance.
+
+00:28:53.600 --> 00:28:57.039
+Okay. Next, when you say your system is
+
+00:28:57.039 --> 00:29:00.320
+slow, it means that something specific
+
+00:29:00.320 --> 00:29:02.640
+in your system is causing the slowness.
+
+00:29:02.640 --> 00:29:04.320
+Right? That's what we mean when you say
+
+00:29:04.320 --> 00:29:07.360
+our system is slow. and finding that
+
+00:29:07.360 --> 00:29:09.600
+particular something whichever is
+
+00:29:09.600 --> 00:29:13.520
+causing this slowness that is called as
+
+00:29:13.520 --> 00:29:16.880
+identifying the bottleneck. Bottleneck.
+
+00:29:16.880 --> 00:29:19.440
+Let me a couple of circles here. This is
+
+00:29:19.440 --> 00:29:21.440
+another important terminology another
+
+00:29:21.440 --> 00:29:24.559
+jargon that you have to remember or at
+
+00:29:24.559 --> 00:29:27.120
+least should be able to identify when it
+
+00:29:27.120 --> 00:29:29.279
+shows up again. All right. Of course
+
+00:29:29.279 --> 00:29:32.720
+this sounds obvious but in practice when
+
+00:29:32.720 --> 00:29:35.440
+we are working with backend engineering
+
+00:29:35.440 --> 00:29:38.240
+we often skip this particular step which
+
+00:29:38.240 --> 00:29:41.120
+is finding that specific part of our
+
+00:29:41.120 --> 00:29:43.200
+system which is causing the delay which
+
+00:29:43.200 --> 00:29:45.120
+is causing the slowness also called as
+
+00:29:45.120 --> 00:29:48.000
+bottleneck and we start just jumping
+
+00:29:48.000 --> 00:29:50.720
+into solutions. We start jumping into
+
+00:29:50.720 --> 00:29:53.279
+all the standard by the book practices
+
+00:29:53.279 --> 00:29:55.200
+which are supposed to be implemented
+
+00:29:55.200 --> 00:29:57.600
+whenever we encounter slowness in our
+
+00:29:57.600 --> 00:29:59.679
+system. Whenever we encounter a system
+
+00:29:59.679 --> 00:30:02.159
+lagging, we do things like uh we just go
+
+00:30:02.159 --> 00:30:05.200
+ahead and add caching because we just
+
+00:30:05.200 --> 00:30:08.080
+know from all the different resources
+
+00:30:08.080 --> 00:30:11.679
+that every time you encounter any amount
+
+00:30:11.679 --> 00:30:14.080
+of latency, every time you encounter
+
+00:30:14.080 --> 00:30:16.000
+some kind of bottleneck, just go ahead
+
+00:30:16.000 --> 00:30:18.080
+and add caching. That is the solution to
+
+00:30:18.080 --> 00:30:20.240
+pretty much all kind of latency related
+
+00:30:20.240 --> 00:30:22.799
+problems that we have always heard and
+
+00:30:22.799 --> 00:30:25.679
+always learned. Or if our database seems
+
+00:30:25.679 --> 00:30:28.240
+to be the problem, we what we do, we
+
+00:30:28.240 --> 00:30:30.640
+let's say we are running Postgress
+
+00:30:30.640 --> 00:30:32.960
+version 16, let's upgrade it to
+
+00:30:32.960 --> 00:30:35.440
+Postgress version 18. Let's just upgrade
+
+00:30:35.440 --> 00:30:37.520
+stuff. Let's just upgrade our packages.
+
+00:30:37.520 --> 00:30:41.039
+Or if our server is seeming like it is
+
+00:30:41.039 --> 00:30:42.960
+the bottleneck, then let's add more
+
+00:30:42.960 --> 00:30:45.360
+servers. Right? In other words, we also
+
+00:30:45.360 --> 00:30:47.600
+call it as horizontal scaling. And
+
+00:30:47.600 --> 00:30:50.480
+sometimes we do get lucky. Sometimes all
+
+00:30:50.480 --> 00:30:53.200
+this stuff, all these buy the book
+
+00:30:53.200 --> 00:30:55.679
+solutions, they often help. But more
+
+00:30:55.679 --> 00:30:58.880
+often we spend days or weeks
+
+00:30:58.880 --> 00:31:01.039
+implementing solution to a problem that
+
+00:31:01.039 --> 00:31:03.279
+we do not actually have. While the
+
+00:31:03.279 --> 00:31:05.679
+actual bottleneck the actual specific
+
+00:31:05.679 --> 00:31:08.159
+part of our system that completely
+
+00:31:08.159 --> 00:31:10.640
+remains ignored and even after
+
+00:31:10.640 --> 00:31:12.480
+implementing our solution our system
+
+00:31:12.480 --> 00:31:15.120
+still remains slow because the reason
+
+00:31:15.120 --> 00:31:17.760
+the system was slow there still out
+
+00:31:17.760 --> 00:31:19.760
+there and still causing the slowness to
+
+00:31:19.760 --> 00:31:22.159
+put this in perspective let's say we
+
+00:31:22.159 --> 00:31:25.919
+have an API which is / products and it
+
+00:31:25.919 --> 00:31:28.720
+is something let's say a patch call
+
+00:31:28.720 --> 00:31:32.000
+which is we are calling this API with a
+
+00:31:32.000 --> 00:31:35.600
+product ID path parameter and there's a
+
+00:31:35.600 --> 00:31:39.120
+patch call to update a specific product
+
+00:31:39.120 --> 00:31:41.440
+with some amount of information from our
+
+00:31:41.440 --> 00:31:44.159
+front end. So let's say we have this API
+
+00:31:44.159 --> 00:31:47.120
+and we note that this particular API is
+
+00:31:47.120 --> 00:31:49.600
+appearing to be a little slow and the
+
+00:31:49.600 --> 00:31:52.000
+first thing that comes to our mind and
+
+00:31:52.000 --> 00:31:54.960
+in fact my mind is most likely the
+
+00:31:54.960 --> 00:31:57.679
+database is the problem right because
+
+00:31:57.679 --> 00:32:00.080
+well the database is always the problem
+
+00:32:00.080 --> 00:32:02.640
+and what we do we go ahead and add
+
+00:32:02.640 --> 00:32:05.519
+caching let's say we just add radius to
+
+00:32:05.519 --> 00:32:08.399
+our stack and we add a caching function
+
+00:32:08.399 --> 00:32:12.320
+in front of this API to speed up of was
+
+00:32:12.320 --> 00:32:14.640
+now that I think about it caching an
+
+00:32:14.640 --> 00:32:16.559
+update function does not make any sense.
+
+00:32:16.559 --> 00:32:18.640
+So let's say this was not a patch call.
+
+00:32:18.640 --> 00:32:20.159
+This was a get call, right? We are
+
+00:32:20.159 --> 00:32:22.320
+fetching the details of a product. And
+
+00:32:22.320 --> 00:32:25.120
+to make this API appear a little faster,
+
+00:32:25.120 --> 00:32:27.679
+we go ahead and implement caching in our
+
+00:32:27.679 --> 00:32:30.159
+service and add it in front of this API.
+
+00:32:30.159 --> 00:32:32.640
+And we spend one week implementing
+
+00:32:32.640 --> 00:32:35.600
+caching a system and adding it in front
+
+00:32:35.600 --> 00:32:38.799
+of our database. And we go ahead and
+
+00:32:38.799 --> 00:32:40.880
+deploy this change to our production
+
+00:32:40.880 --> 00:32:42.960
+servers. And we observe and what we
+
+00:32:42.960 --> 00:32:45.279
+observe the API is still slow. After
+
+00:32:45.279 --> 00:32:47.840
+doing all this, after spending a week on
+
+00:32:47.840 --> 00:32:49.519
+finding the solution and implementing
+
+00:32:49.519 --> 00:32:52.080
+this solution, our API still appears to
+
+00:32:52.080 --> 00:32:55.200
+be slow. So this time we think that
+
+00:32:55.200 --> 00:32:57.760
+okay, let's get a little deep into the
+
+00:32:57.760 --> 00:32:59.760
+problem. Instead of just assuming our
+
+00:32:59.760 --> 00:33:01.760
+database was the problem, let's add
+
+00:33:01.760 --> 00:33:04.720
+actual logs in our code. So we go ahead
+
+00:33:04.720 --> 00:33:08.000
+and add timing measurements in our code.
+
+00:33:08.000 --> 00:33:10.000
+When does the request arrive in our
+
+00:33:10.000 --> 00:33:12.320
+system? When do we actually call the
+
+00:33:12.320 --> 00:33:14.159
+database query? When do we call the
+
+00:33:14.159 --> 00:33:16.960
+caching? etc etc etc. We add very
+
+00:33:16.960 --> 00:33:19.440
+granular timing functions across our
+
+00:33:19.440 --> 00:33:21.840
+codebase at least for this function. And
+
+00:33:21.840 --> 00:33:24.399
+what do we discover? We discover that
+
+00:33:24.399 --> 00:33:27.200
+this particular database query it only
+
+00:33:27.200 --> 00:33:30.320
+takes around 10 milliseconds. And this
+
+00:33:30.320 --> 00:33:34.159
+newly added radius cache. This takes 5
+
+00:33:34.159 --> 00:33:36.960
+millconds. But what we additionally
+
+00:33:36.960 --> 00:33:40.240
+discover is a logging function. a
+
+00:33:40.240 --> 00:33:43.519
+logging function in our particular API
+
+00:33:43.519 --> 00:33:45.679
+in our particular service function. The
+
+00:33:45.679 --> 00:33:47.440
+function that we are measuring the
+
+00:33:47.440 --> 00:33:50.000
+timing of this logging function writes
+
+00:33:50.000 --> 00:33:53.279
+to a remote logging service something
+
+00:33:53.279 --> 00:33:55.360
+like elastic search or whatever logging
+
+00:33:55.360 --> 00:33:57.600
+service that we use which is not really
+
+00:33:57.600 --> 00:34:00.320
+a problem. We often have to make use of
+
+00:34:00.320 --> 00:34:02.320
+a remote logging service. But the
+
+00:34:02.320 --> 00:34:04.720
+problem was this was happening
+
+00:34:04.720 --> 00:34:07.760
+synchronously growously which means that
+
+00:34:07.760 --> 00:34:10.720
+instead of doing it concurrently or
+
+00:34:10.720 --> 00:34:12.800
+parallelly whatever you want to call in
+
+00:34:12.800 --> 00:34:15.119
+the next video of this playlist we are
+
+00:34:15.119 --> 00:34:17.119
+going to very extensively cover
+
+00:34:17.119 --> 00:34:19.440
+concurrency and parallelism. So I'll not
+
+00:34:19.440 --> 00:34:21.359
+get too deep into the technicalities of
+
+00:34:21.359 --> 00:34:23.280
+the difference between the two. But we
+
+00:34:23.280 --> 00:34:25.440
+can just on a very high level on a very
+
+00:34:25.440 --> 00:34:27.359
+oversimplified level assume that instead
+
+00:34:27.359 --> 00:34:29.760
+of doing it in a parallel way. What we
+
+00:34:29.760 --> 00:34:33.280
+do we block this request. We make this
+
+00:34:33.280 --> 00:34:36.240
+API call or whatever request or whatever
+
+00:34:36.240 --> 00:34:38.960
+transmission format that we have to log
+
+00:34:38.960 --> 00:34:41.200
+this in our remote logging service. Then
+
+00:34:41.200 --> 00:34:43.679
+we resume our service. Then we resume
+
+00:34:43.679 --> 00:34:46.079
+our API. And this whole thing takes
+
+00:34:46.079 --> 00:34:50.000
+around 500 milliseconds. And in the end
+
+00:34:50.000 --> 00:34:52.399
+what we realized the database was never
+
+00:34:52.399 --> 00:34:55.200
+a problem because without actually
+
+00:34:55.200 --> 00:34:57.680
+measuring what is causing the problem we
+
+00:34:57.680 --> 00:35:00.000
+just went by the books and implemented
+
+00:35:00.000 --> 00:35:02.720
+caching because every time we are having
+
+00:35:02.720 --> 00:35:05.280
+problems with any kind of latency. We
+
+00:35:05.280 --> 00:35:07.280
+have learned this that just go ahead and
+
+00:35:07.280 --> 00:35:09.920
+add caching. That's why we were not able
+
+00:35:09.920 --> 00:35:12.560
+to catch the real issue the catch the
+
+00:35:12.560 --> 00:35:14.079
+actual culprit which was causing the
+
+00:35:14.079 --> 00:35:16.320
+latency which was our logging service.
+
+00:35:16.320 --> 00:35:18.400
+And in fact it was the synchronous
+
+00:35:18.400 --> 00:35:21.200
+nature of our logging service which was
+
+00:35:21.200 --> 00:35:23.280
+causing the actual latency. In the same
+
+00:35:23.280 --> 00:35:26.240
+way there are a lot of cases when all
+
+00:35:26.240 --> 00:35:30.079
+these unintuitive components of our
+
+00:35:30.079 --> 00:35:32.160
+whole API workflow which is causing the
+
+00:35:32.160 --> 00:35:34.880
+actual latency. But mostly we just blame
+
+00:35:34.880 --> 00:35:37.520
+our database. We just blame our indexing
+
+00:35:37.520 --> 00:35:39.280
+strategy. We just blame our caching
+
+00:35:39.280 --> 00:35:41.760
+strategy. whatever uh the very obvious
+
+00:35:41.760 --> 00:35:44.079
+ones instead of actually measuring each
+
+00:35:44.079 --> 00:35:46.160
+part each component of our whole
+
+00:35:46.160 --> 00:35:48.320
+workflow and finding out the root cause
+
+00:35:48.320 --> 00:35:50.240
+that is the reason often when we
+
+00:35:50.240 --> 00:35:52.079
+encounter some kind of latency in our
+
+00:35:52.079 --> 00:35:55.280
+API we'll start investigating first into
+
+00:35:55.280 --> 00:35:57.440
+our database query even though the
+
+00:35:57.440 --> 00:36:00.720
+actual culprit might be something like a
+
+00:36:00.720 --> 00:36:02.880
+JSON serialization step or an XML
+
+00:36:02.880 --> 00:36:05.760
+serialization step or maybe the whole
+
+00:36:05.760 --> 00:36:07.839
+workflow of the API is fast the code is
+
+00:36:07.839 --> 00:36:10.400
+fast but the latency Laty is caused
+
+00:36:10.400 --> 00:36:13.599
+because the response payload is huge and
+
+00:36:13.599 --> 00:36:15.760
+the network transmission here is
+
+00:36:15.760 --> 00:36:17.760
+actually causing the latency. So the
+
+00:36:17.760 --> 00:36:20.560
+lesson in this part of the discussion is
+
+00:36:20.560 --> 00:36:23.599
+without measuring you should never guess
+
+00:36:23.599 --> 00:36:25.680
+which component which part of your
+
+00:36:25.680 --> 00:36:27.599
+workflow is actually causing the latency
+
+00:36:27.599 --> 00:36:29.119
+which is actually adding your
+
+00:36:29.119 --> 00:36:31.760
+milliseconds number. So every time you
+
+00:36:31.760 --> 00:36:34.000
+are talking about performance, never
+
+00:36:34.000 --> 00:36:36.400
+guess, always measure, right?
+
+00:36:36.400 --> 00:36:39.200
+Measurement is very important whenever
+
+00:36:39.200 --> 00:36:40.960
+we are talking about performance and
+
+00:36:40.960 --> 00:36:43.280
+scaling and optimization. And since we
+
+00:36:43.280 --> 00:36:45.599
+are talking about measuring stuff,
+
+00:36:45.599 --> 00:36:47.920
+another important concept that comes
+
+00:36:47.920 --> 00:36:49.920
+here is profiling. You might have
+
+00:36:49.920 --> 00:36:52.480
+already heard this which falls under a
+
+00:36:52.480 --> 00:36:54.960
+little advanced category. But this is
+
+00:36:54.960 --> 00:36:57.119
+something that you should also know of.
+
+00:36:57.119 --> 00:36:59.520
+This is also uh something that you have
+
+00:36:59.520 --> 00:37:01.680
+access to and that should be in your
+
+00:37:01.680 --> 00:37:04.079
+arsenal whenever you are trying to debug
+
+00:37:04.079 --> 00:37:06.720
+performance related stuff. So profiling
+
+00:37:06.720 --> 00:37:09.920
+to explain it, it is the practice of
+
+00:37:09.920 --> 00:37:13.119
+measuring where your application where
+
+00:37:13.119 --> 00:37:16.000
+your system actually spends its time. So
+
+00:37:16.000 --> 00:37:18.400
+these profilers they attach to your
+
+00:37:18.400 --> 00:37:21.200
+running application and during runtime
+
+00:37:21.200 --> 00:37:23.599
+during actual processing actual request
+
+00:37:23.599 --> 00:37:26.400
+serving and what they do they start
+
+00:37:26.400 --> 00:37:28.880
+recording a sample of that request
+
+00:37:28.880 --> 00:37:31.680
+response data and monitoring exactly
+
+00:37:31.680 --> 00:37:33.760
+what happens at every corner of your
+
+00:37:33.760 --> 00:37:35.760
+system. Things like which functions are
+
+00:37:35.760 --> 00:37:37.680
+executing when they started executing
+
+00:37:37.680 --> 00:37:40.160
+when they gave a response and recording
+
+00:37:40.160 --> 00:37:42.640
+all these different numbers from end to
+
+00:37:42.640 --> 00:37:46.000
+end. Now the output of a profiler can be
+
+00:37:46.000 --> 00:37:47.839
+very overwhelming because there are
+
+00:37:47.839 --> 00:37:49.680
+thousands of functions and each
+
+00:37:49.680 --> 00:37:53.040
+accounting for some fraction of total
+
+00:37:53.040 --> 00:37:56.960
+time etc etc. So we have a tool called
+
+00:37:56.960 --> 00:37:59.680
+flame graph a flame graph which makes
+
+00:37:59.680 --> 00:38:02.320
+this whole output of the profiler a
+
+00:38:02.320 --> 00:38:04.720
+little more digestible. So flame graphs
+
+00:38:04.720 --> 00:38:07.040
+what they do they show you the call
+
+00:38:07.040 --> 00:38:09.359
+stack over time. Call stack is basically
+
+00:38:09.359 --> 00:38:11.200
+the function execution. So all the
+
+00:38:11.200 --> 00:38:13.359
+variables that went to it the output etc
+
+00:38:13.359 --> 00:38:16.480
+etc. So functions that take more time
+
+00:38:16.480 --> 00:38:19.680
+they appear a little wider in the graph
+
+00:38:19.680 --> 00:38:21.839
+so that you can pay a little more
+
+00:38:21.839 --> 00:38:23.920
+attention to those functions and
+
+00:38:23.920 --> 00:38:25.760
+functions that are called by other
+
+00:38:25.760 --> 00:38:28.160
+functions they appear stacked on top.
+
+00:38:28.160 --> 00:38:30.240
+Right? Another thing that you can take a
+
+00:38:30.240 --> 00:38:32.800
+look at. So if you take a visual look
+
+00:38:32.800 --> 00:38:34.800
+without reading into the output of the
+
+00:38:34.800 --> 00:38:37.920
+profiler, you can make a guess about
+
+00:38:37.920 --> 00:38:41.119
+where your application spends most time
+
+00:38:41.119 --> 00:38:43.520
+on. But the first time you take a look
+
+00:38:43.520 --> 00:38:46.480
+at your profiler output, you'll be
+
+00:38:46.480 --> 00:38:50.079
+surprised because the bottleneck in most
+
+00:38:50.079 --> 00:38:52.560
+real world applications, the bottleneck
+
+00:38:52.560 --> 00:38:55.599
+is never where you expect. You will
+
+00:38:55.599 --> 00:38:57.760
+assume that your bottleneck is your
+
+00:38:57.760 --> 00:38:59.760
+complex business logic, right? The
+
+00:38:59.760 --> 00:39:02.560
+CPUbound task is often the business
+
+00:39:02.560 --> 00:39:04.320
+logic. But the actual time that your
+
+00:39:04.320 --> 00:39:05.920
+application is spending on is
+
+00:39:05.920 --> 00:39:08.320
+serializing the JSON. While you're
+
+00:39:08.320 --> 00:39:10.720
+expecting your application to be
+
+00:39:10.720 --> 00:39:13.280
+spending most time on database queries,
+
+00:39:13.280 --> 00:39:16.079
+the actual culprit was you calling an
+
+00:39:16.079 --> 00:39:18.800
+external API call in a loop, right? All
+
+00:39:18.800 --> 00:39:20.960
+these things start showing up when you
+
+00:39:20.960 --> 00:39:22.960
+start measuring your application end to
+
+00:39:22.960 --> 00:39:25.760
+end. But the profiler is in my
+
+00:39:25.760 --> 00:39:28.480
+experience not very good at IO bound
+
+00:39:28.480 --> 00:39:30.800
+task. IOB bound tasks are basically all
+
+00:39:30.800 --> 00:39:33.359
+these things which is database queries,
+
+00:39:33.359 --> 00:39:36.480
+file handling, serialization or making
+
+00:39:36.480 --> 00:39:38.800
+external API calls. All these different
+
+00:39:38.800 --> 00:39:41.040
+kinds of tasks are called IObound tasks
+
+00:39:41.040 --> 00:39:43.119
+which deals with input output and
+
+00:39:43.119 --> 00:39:45.920
+waiting for the results of input output.
+
+00:39:45.920 --> 00:39:49.040
+But the profilers are actually more
+
+00:39:49.040 --> 00:39:52.160
+useful at measuring CPUbound tasks where
+
+00:39:52.160 --> 00:39:54.400
+your application is actually using CPU
+
+00:39:54.400 --> 00:39:56.960
+cycles where it is actually performing
+
+00:39:56.960 --> 00:39:59.440
+some kind of computation. But most of
+
+00:39:59.440 --> 00:40:02.240
+the time our backend applications uh
+
+00:40:02.240 --> 00:40:03.920
+when we are talking about performance
+
+00:40:03.920 --> 00:40:06.880
+problems are IO bound. It is always some
+
+00:40:06.880 --> 00:40:08.720
+kind of input output problem whether it
+
+00:40:08.720 --> 00:40:10.560
+is at the database level or external
+
+00:40:10.560 --> 00:40:13.839
+service or or cues whatever mostly those
+
+00:40:13.839 --> 00:40:15.599
+are the culprits whenever we are talking
+
+00:40:15.599 --> 00:40:17.839
+about performance stuff unless you deal
+
+00:40:17.839 --> 00:40:20.480
+with things like image processing or
+
+00:40:20.480 --> 00:40:22.480
+machine learning related calculations
+
+00:40:22.480 --> 00:40:24.560
+and all where there are metrics
+
+00:40:24.560 --> 00:40:27.359
+manipulations and etc etc mostly in a
+
+00:40:27.359 --> 00:40:30.160
+typical SAS applications it's always the
+
+00:40:30.160 --> 00:40:32.320
+IO bound task that cause performance
+
+00:40:32.320 --> 00:40:35.520
+related problems and CPU profilers they
+
+00:40:35.520 --> 00:40:38.079
+are not very good at catching all these
+
+00:40:38.079 --> 00:40:41.200
+IO bound task or at least measuring them
+
+00:40:41.200 --> 00:40:43.119
+and that is the reason we have another
+
+00:40:43.119 --> 00:40:45.599
+tool at our disposal which is called
+
+00:40:45.599 --> 00:40:48.640
+distributed tracing and this falls under
+
+00:40:48.640 --> 00:40:50.960
+the category of observability. Now
+
+00:40:50.960 --> 00:40:54.000
+tracing what it means is it let's say a
+
+00:40:54.000 --> 00:40:56.079
+request came into your system. So
+
+00:40:56.079 --> 00:40:58.800
+following that particular request as it
+
+00:40:58.800 --> 00:41:01.920
+flows through your system and it records
+
+00:41:01.920 --> 00:41:04.480
+at what time it entered this particular
+
+00:41:04.480 --> 00:41:06.240
+component at what time it started the
+
+00:41:06.240 --> 00:41:08.400
+database query at what time it started
+
+00:41:08.400 --> 00:41:10.240
+executing this particular function at
+
+00:41:10.240 --> 00:41:12.079
+what time it left the function what time
+
+00:41:12.079 --> 00:41:14.000
+it started making this particular
+
+00:41:14.000 --> 00:41:16.480
+external API call all these things it
+
+00:41:16.480 --> 00:41:19.359
+starts measuring. So after you have
+
+00:41:19.359 --> 00:41:21.599
+spent setting up distributed tracing in
+
+00:41:21.599 --> 00:41:23.599
+your API in your application, you will
+
+00:41:23.599 --> 00:41:26.640
+see things like your particular request
+
+00:41:26.640 --> 00:41:29.839
+which which was this one products/
+
+00:41:29.839 --> 00:41:32.400
+product ID let's say in this case five.
+
+00:41:32.400 --> 00:41:36.160
+This spent only two milliseconds in your
+
+00:41:36.160 --> 00:41:38.400
+actual business code in your API logic
+
+00:41:38.400 --> 00:41:42.240
+but it spent around 800 milliseconds at
+
+00:41:42.240 --> 00:41:44.880
+your database query level. And now that
+
+00:41:44.880 --> 00:41:47.040
+you have this particular data, you can
+
+00:41:47.040 --> 00:41:49.920
+focus on your database query right. But
+
+00:41:49.920 --> 00:41:52.880
+having these numbers at what level at
+
+00:41:52.880 --> 00:41:56.319
+what component and at what element we
+
+00:41:56.319 --> 00:41:58.800
+are spending the most time on to find
+
+00:41:58.800 --> 00:42:00.560
+out this we have to implement a
+
+00:42:00.560 --> 00:42:02.960
+distributed tracing in our application.
+
+00:42:02.960 --> 00:42:05.440
+This is a very useful tool for measuring
+
+00:42:05.440 --> 00:42:08.000
+different kinds of latencies in our API
+
+00:42:08.000 --> 00:42:11.440
+very quickly. where it's due. Databases
+
+00:42:11.440 --> 00:42:14.560
+are typically uh the bottlenecks in most
+
+00:42:14.560 --> 00:42:16.480
+of the backend applications at least
+
+00:42:16.480 --> 00:42:18.880
+when we are trying to optimize our
+
+00:42:18.880 --> 00:42:21.520
+performance. Databases are one of the
+
+00:42:21.520 --> 00:42:24.000
+first things that we take a look at and
+
+00:42:24.000 --> 00:42:26.480
+there are good reasons for this because
+
+00:42:26.480 --> 00:42:29.200
+databases typically they do the hard
+
+00:42:29.200 --> 00:42:32.560
+work. They store the data whatever data
+
+00:42:32.560 --> 00:42:35.440
+that we have they store it on disk
+
+00:42:35.440 --> 00:42:37.920
+durably to persist that data so that
+
+00:42:37.920 --> 00:42:40.160
+every time we boot our system that data
+
+00:42:40.160 --> 00:42:42.240
+is available to us and same for
+
+00:42:42.240 --> 00:42:44.480
+insertion updation deletion and
+
+00:42:44.480 --> 00:42:46.560
+everything by also making sure there are
+
+00:42:46.560 --> 00:42:50.160
+no crashes and there are no failures.
+
+00:42:50.160 --> 00:42:52.400
+They also give us the guarantee of
+
+00:42:52.400 --> 00:42:54.960
+consistency by handling things like
+
+00:42:54.960 --> 00:42:57.599
+concurrent reads, concurrent writes,
+
+00:42:57.599 --> 00:43:00.720
+locking a lot of advanced concepts and a
+
+00:43:00.720 --> 00:43:03.040
+lot of advanced uh research go into
+
+00:43:03.040 --> 00:43:05.280
+databases every day and they also
+
+00:43:05.280 --> 00:43:08.079
+execute complex queries across millions
+
+00:43:08.079 --> 00:43:10.240
+and billions of rows and all of this
+
+00:43:10.240 --> 00:43:13.280
+does take some time. So we cannot really
+
+00:43:13.280 --> 00:43:16.319
+blame databases directly for all our
+
+00:43:16.319 --> 00:43:18.240
+performance problems. There are some
+
+00:43:18.240 --> 00:43:21.280
+common uh lowhanging fruits when it
+
+00:43:21.280 --> 00:43:24.000
+comes to the typical performance related
+
+00:43:24.000 --> 00:43:26.560
+problem that we face related to our
+
+00:43:26.560 --> 00:43:29.280
+databases. The first one which is a very
+
+00:43:29.280 --> 00:43:32.960
+notorious problem which is n +1 query
+
+00:43:32.960 --> 00:43:35.599
+problem. So in order to understand this,
+
+00:43:35.599 --> 00:43:38.319
+let's say you are a front-end engineer
+
+00:43:38.319 --> 00:43:40.880
+and you are on the client side working
+
+00:43:40.880 --> 00:43:43.760
+on a react app and you are working on a
+
+00:43:43.760 --> 00:43:47.440
+blog application and in order to show a
+
+00:43:47.440 --> 00:43:51.119
+list of 20 blogs around 20 blogs in the
+
+00:43:51.119 --> 00:43:54.560
+homepage you have to make a API call but
+
+00:43:54.560 --> 00:43:58.160
+for each of those posts or each of those
+
+00:43:58.160 --> 00:44:01.040
+blogs you also need to show the author's
+
+00:44:01.040 --> 00:44:04.000
+name here and the author's name is not
+
+00:44:04.000 --> 00:44:07.359
+available in the uh in the list API
+
+00:44:07.359 --> 00:44:09.839
+where we are getting the list of all
+
+00:44:09.839 --> 00:44:13.359
+these blogs details in there we do not
+
+00:44:13.359 --> 00:44:16.480
+get the details for the author of a
+
+00:44:16.480 --> 00:44:19.119
+particular post of a particular blog for
+
+00:44:19.119 --> 00:44:22.000
+that what you do you make the first API
+
+00:44:22.000 --> 00:44:25.280
+call where you fetch the whole list and
+
+00:44:25.280 --> 00:44:28.800
+then in a loop for each of those blog
+
+00:44:28.800 --> 00:44:32.079
+posts let's say items here you make
+
+00:44:32.079 --> 00:44:35.119
+another API to fetch the author. So for
+
+00:44:35.119 --> 00:44:40.400
+20 blogs you make 20 API calls here 20
+
+00:44:40.400 --> 00:44:43.520
+author API calls and total how many API
+
+00:44:43.520 --> 00:44:47.680
+calls you did which was 21 API calls for
+
+00:44:47.680 --> 00:44:50.000
+showing this single page. Now this
+
+00:44:50.000 --> 00:44:52.560
+pattern of fetching data, this pattern
+
+00:44:52.560 --> 00:44:56.880
+of accessing data is called n +1 query
+
+00:44:56.880 --> 00:45:00.000
+because you do the first query the first
+
+00:45:00.000 --> 00:45:03.440
+query to get n items and then you do n
+
+00:45:03.440 --> 00:45:06.000
+queries to fetch details about those n
+
+00:45:06.000 --> 00:45:08.720
+it single piece of detail. Now imagine
+
+00:45:08.720 --> 00:45:13.200
+for 20 you had to make around 21 API
+
+00:45:13.200 --> 00:45:16.640
+calls. For 100 similarly you'll have to
+
+00:45:16.640 --> 00:45:20.640
+make 10 and1 API calls. For 1,000 you'll
+
+00:45:20.640 --> 00:45:23.359
+have to make, 101 API calls. On the
+
+00:45:23.359 --> 00:45:25.760
+y-axis if you see the number of API
+
+00:45:25.760 --> 00:45:27.839
+calls that you need to make and on the
+
+00:45:27.839 --> 00:45:30.800
+x-axis you see the number of items that
+
+00:45:30.800 --> 00:45:33.680
+you need to show then it grows linearly
+
+00:45:33.680 --> 00:45:35.920
+with the number of items. So what is the
+
+00:45:35.920 --> 00:45:37.760
+problem here? Now of course there is an
+
+00:45:37.760 --> 00:45:40.240
+obvious problem the the number of items
+
+00:45:40.240 --> 00:45:42.240
+that you need to show and the number of
+
+00:45:42.240 --> 00:45:44.079
+network calls that we need to make
+
+00:45:44.079 --> 00:45:45.920
+should not be related in a linear
+
+00:45:45.920 --> 00:45:50.079
+relationship. So any engineer can u feel
+
+00:45:50.079 --> 00:45:51.760
+that there is something wrong here. We
+
+00:45:51.760 --> 00:45:54.400
+should not be making thousand requests
+
+00:45:54.400 --> 00:45:57.520
+for showing thousand items. But even if
+
+00:45:57.520 --> 00:46:00.000
+we ignore the obvious problem, the
+
+00:46:00.000 --> 00:46:02.960
+second problem is each database query
+
+00:46:02.960 --> 00:46:05.520
+has some amount of overhead because
+
+00:46:05.520 --> 00:46:08.160
+there is a network involved which is
+
+00:46:08.160 --> 00:46:10.640
+used to transmit the request and
+
+00:46:10.640 --> 00:46:12.800
+response across starting from your
+
+00:46:12.800 --> 00:46:15.599
+application server to your database
+
+00:46:15.599 --> 00:46:17.839
+server back and forth. And for this
+
+00:46:17.839 --> 00:46:20.160
+request transmission before this happens
+
+00:46:20.160 --> 00:46:22.640
+there is also a TCP connection layer or
+
+00:46:22.640 --> 00:46:25.760
+if you use connection pooling then u
+
+00:46:25.760 --> 00:46:28.400
+will not have to do that. But assuming
+
+00:46:28.400 --> 00:46:30.000
+uh you are getting a new connection for
+
+00:46:30.000 --> 00:46:32.800
+this then there is also a TCP connection
+
+00:46:32.800 --> 00:46:35.040
+um setup layer. There is the TCP
+
+00:46:35.040 --> 00:46:37.599
+connection setup overhead. Even after
+
+00:46:37.599 --> 00:46:40.240
+the request the query reaches your
+
+00:46:40.240 --> 00:46:44.400
+database the database also has to parse
+
+00:46:44.400 --> 00:46:47.839
+the query. it has to plan its execution.
+
+00:46:47.839 --> 00:46:50.880
+It has to actually execute the query and
+
+00:46:50.880 --> 00:46:52.720
+then it has to return the results back
+
+00:46:52.720 --> 00:46:54.960
+to your application. So even if let's
+
+00:46:54.960 --> 00:46:58.240
+say one query only takes 5 milliseconds
+
+00:46:58.240 --> 00:47:01.599
+which is extremely fast but for showing
+
+00:47:01.599 --> 00:47:04.000
+a,000 items and you're making thousand
+
+00:47:04.000 --> 00:47:06.400
+requests which means a,000 queries which
+
+00:47:06.400 --> 00:47:10.400
+will end up taking 5,000 millconds or 5
+
+00:47:10.400 --> 00:47:14.160
+seconds. So for 5 seconds your users
+
+00:47:14.160 --> 00:47:16.319
+users who are using your blog
+
+00:47:16.319 --> 00:47:18.880
+application they are seeing a loader for
+
+00:47:18.880 --> 00:47:21.200
+5 seconds straight is not a very good
+
+00:47:21.200 --> 00:47:23.200
+user experience at least by the
+
+00:47:23.200 --> 00:47:25.839
+standards of 2025. Now what is the
+
+00:47:25.839 --> 00:47:27.520
+solution here? The solution is pretty
+
+00:47:27.520 --> 00:47:30.000
+obvious. We don't uh even have to go
+
+00:47:30.000 --> 00:47:31.680
+into the mechanics of it which is
+
+00:47:31.680 --> 00:47:34.640
+fetching data in bulk. Right? Instead of
+
+00:47:34.640 --> 00:47:37.680
+making thousand API calls for thousand
+
+00:47:37.680 --> 00:47:40.640
+items, we should be able to fetch all
+
+00:47:40.640 --> 00:47:42.400
+those thousand items in a single
+
+00:47:42.400 --> 00:47:44.960
+request. So in our case instead of
+
+00:47:44.960 --> 00:47:48.400
+making uh a thousand or a 100 API calls
+
+00:47:48.400 --> 00:47:50.640
+a 100 different requests for fetching
+
+00:47:50.640 --> 00:47:53.440
+the author details you collect all the
+
+00:47:53.440 --> 00:47:56.800
+author ids in a single array or a single
+
+00:47:56.800 --> 00:47:58.480
+list whatever data structure that you
+
+00:47:58.480 --> 00:48:01.040
+use in your programming language and you
+
+00:48:01.040 --> 00:48:03.280
+fetch all of those in a single request
+
+00:48:03.280 --> 00:48:06.240
+in a single query. So now it will be one
+
+00:48:06.240 --> 00:48:09.359
+query to fetch all the posts and another
+
+00:48:09.359 --> 00:48:12.240
+query to fetch all the authors of those
+
+00:48:12.240 --> 00:48:14.400
+posts. Two queries in total. It does not
+
+00:48:14.400 --> 00:48:17.119
+matter whether you have to show 20 blog
+
+00:48:17.119 --> 00:48:19.280
+post or you have to show 100 blog post
+
+00:48:19.280 --> 00:48:21.599
+or you have to show thousand blog post.
+
+00:48:21.599 --> 00:48:24.480
+You'll always need to make only two API
+
+00:48:24.480 --> 00:48:26.960
+calls. If you don't see it in the
+
+00:48:26.960 --> 00:48:29.440
+perspective of front end, if you see in
+
+00:48:29.440 --> 00:48:31.839
+the perspective of your server, so far
+
+00:48:31.839 --> 00:48:33.839
+we've been talking in the context of
+
+00:48:33.839 --> 00:48:36.960
+your front end or your react app making
+
+00:48:36.960 --> 00:48:39.599
+an API call to your server to fetch the
+
+00:48:39.599 --> 00:48:41.200
+post to fetch the author information
+
+00:48:41.200 --> 00:48:43.440
+etc. Even if you forget about this part
+
+00:48:43.440 --> 00:48:46.240
+because server does not really store the
+
+00:48:46.240 --> 00:48:48.880
+data in any way. The server uses the
+
+00:48:48.880 --> 00:48:51.119
+database to store its data. So every
+
+00:48:51.119 --> 00:48:53.280
+time you are fetching a list of posts,
+
+00:48:53.280 --> 00:48:54.960
+the server is actually fetching those
+
+00:48:54.960 --> 00:48:56.960
+list of posts from the database. In same
+
+00:48:56.960 --> 00:48:58.319
+way, every time you are fetching the
+
+00:48:58.319 --> 00:49:00.000
+author's information, the server is
+
+00:49:00.000 --> 00:49:02.720
+fetching it from the database. The N +1
+
+00:49:02.720 --> 00:49:04.960
+query problem is actually at our server
+
+00:49:04.960 --> 00:49:07.040
+level, not at our front end level. So
+
+00:49:07.040 --> 00:49:09.839
+traditionally one of the problems with
+
+00:49:09.839 --> 00:49:13.280
+using OMS was people used to write uh
+
+00:49:13.280 --> 00:49:15.920
+code like this. So in the so let's say
+
+00:49:15.920 --> 00:49:20.240
+we have a uh function here fetch posts
+
+00:49:20.240 --> 00:49:23.280
+and in this function what people uh used
+
+00:49:23.280 --> 00:49:27.520
+to do was db dot select posts right
+
+00:49:27.520 --> 00:49:30.640
+where user id is etc etc and fetch a
+
+00:49:30.640 --> 00:49:33.200
+list of all the posts right this is an
+
+00:49:33.200 --> 00:49:36.559
+array of posts then in a for loop for
+
+00:49:36.559 --> 00:49:41.680
+post in posts fetch or select author
+
+00:49:41.680 --> 00:49:45.359
+from users where user id equals to
+
+00:49:45.359 --> 00:49:47.440
+author ID something like this. So in a
+
+00:49:47.440 --> 00:49:50.160
+for loop they used to run and fetch the
+
+00:49:50.160 --> 00:49:52.079
+information of all the others. Now this
+
+00:49:52.079 --> 00:49:54.559
+was traditionally called the n +1 query
+
+00:49:54.559 --> 00:49:56.559
+problem because when we are talking in
+
+00:49:56.559 --> 00:49:59.119
+the context of database your server your
+
+00:49:59.119 --> 00:50:01.040
+back end is actually the front end for
+
+00:50:01.040 --> 00:50:03.440
+your database and the n plus1 query
+
+00:50:03.440 --> 00:50:05.520
+problem traditionally happened at our
+
+00:50:05.520 --> 00:50:07.440
+server level not at our front end level.
+
+00:50:07.440 --> 00:50:10.240
+the front end uh example was just to uh
+
+00:50:10.240 --> 00:50:12.240
+make it more intuitive. But this is
+
+00:50:12.240 --> 00:50:14.800
+where the actual problem was. But in a
+
+00:50:14.800 --> 00:50:17.920
+lot of modern OMS, for example, if you
+
+00:50:17.920 --> 00:50:20.480
+take a look at Django, you can use
+
+00:50:20.480 --> 00:50:23.520
+things like select related for fetching
+
+00:50:23.520 --> 00:50:26.720
+all the data related to your foreign key
+
+00:50:26.720 --> 00:50:28.880
+relationships or you can also do
+
+00:50:28.880 --> 00:50:31.680
+prefetch related for doing things like
+
+00:50:31.680 --> 00:50:34.400
+many relationship. Same way if you are
+
+00:50:34.400 --> 00:50:37.440
+using Ruby in Rails then it has
+
+00:50:37.440 --> 00:50:39.920
+something like includes and if you're
+
+00:50:39.920 --> 00:50:42.640
+using a TypeScript type OM then it has
+
+00:50:42.640 --> 00:50:45.520
+things like left join and select right
+
+00:50:45.520 --> 00:50:47.760
+in pretty much every OM does not matter
+
+00:50:47.760 --> 00:50:50.160
+you are using Prisma drizzle all of
+
+00:50:50.160 --> 00:50:53.280
+these warms have primitives to bulk
+
+00:50:53.280 --> 00:50:57.599
+fetch or to fetch data using joins right
+
+00:50:57.599 --> 00:50:59.920
+if you are using SQL queries raw SQL
+
+00:50:59.920 --> 00:51:02.400
+queries of course the solution is to use
+
+00:51:02.400 --> 00:51:04.480
+join joints, left joints or inner joints
+
+00:51:04.480 --> 00:51:07.040
+or whatever. But if you're purely
+
+00:51:07.040 --> 00:51:09.920
+expressing your data fetching logic in
+
+00:51:09.920 --> 00:51:12.480
+terms of your OM then there are
+
+00:51:12.480 --> 00:51:14.960
+primitives available in your OM's uh
+
+00:51:14.960 --> 00:51:17.359
+level to fetch all the related data
+
+00:51:17.359 --> 00:51:19.760
+using foreign keys. And the solution was
+
+00:51:19.760 --> 00:51:22.160
+this. Instead of fetching whatever data
+
+00:51:22.160 --> 00:51:25.040
+that you need in a loop using your OM,
+
+00:51:25.040 --> 00:51:28.240
+you should instruct your OM to fetch or
+
+00:51:28.240 --> 00:51:30.400
+prefetch all the data that you need in
+
+00:51:30.400 --> 00:51:32.160
+bulk before you run the query, right?
+
+00:51:32.160 --> 00:51:34.240
+Which is much more efficient which only
+
+00:51:34.240 --> 00:51:36.880
+runs around two queries or a single SQL
+
+00:51:36.880 --> 00:51:40.319
+query instead of doing a,000 queries or
+
+00:51:40.319 --> 00:51:43.920
+thousand items. Now the problem of N +1
+
+00:51:43.920 --> 00:51:47.200
+query was very apparent using OMS is
+
+00:51:47.200 --> 00:51:50.319
+because OMS give you this this way of
+
+00:51:50.319 --> 00:51:53.119
+accessing data using your programming
+
+00:51:53.119 --> 00:51:55.839
+languages types and constructs. So
+
+00:51:55.839 --> 00:51:59.119
+something like this which is like posts
+
+00:51:59.119 --> 00:52:04.640
+equals to await db dot select dot posts
+
+00:52:04.640 --> 00:52:07.359
+where etc etc. Now after running this
+
+00:52:07.359 --> 00:52:09.440
+statement you have an array of posts.
+
+00:52:09.440 --> 00:52:12.079
+Now by intuition you'll do something
+
+00:52:12.079 --> 00:52:16.160
+like for post in post await fetch author
+
+00:52:16.160 --> 00:52:18.480
+information etc. Now it looks like
+
+00:52:18.480 --> 00:52:20.640
+normal code to you. It looks like uh
+
+00:52:20.640 --> 00:52:23.760
+your typescript code but since you are
+
+00:52:23.760 --> 00:52:26.800
+using an OM and the OM has its own way
+
+00:52:26.800 --> 00:52:29.680
+of fetching data which in turn uses raw
+
+00:52:29.680 --> 00:52:32.000
+SQL queries behind the scenes but since
+
+00:52:32.000 --> 00:52:34.079
+it looks very familiar a programming
+
+00:52:34.079 --> 00:52:36.559
+language constructs we don't think about
+
+00:52:36.559 --> 00:52:39.520
+how exactly the OM executes all these
+
+00:52:39.520 --> 00:52:41.520
+statements behind the scenes that's why
+
+00:52:41.520 --> 00:52:44.880
+in modern OM there is an option to u
+
+00:52:44.880 --> 00:52:48.000
+print the actual SQL queries that it is
+
+00:52:48.000 --> 00:52:49.920
+running behind the scenes. So that while
+
+00:52:49.920 --> 00:52:52.559
+development you can debug whether this
+
+00:52:52.559 --> 00:52:54.960
+is the SQL query pattern that you
+
+00:52:54.960 --> 00:52:56.880
+actually want to execute or do you want
+
+00:52:56.880 --> 00:52:58.559
+to make any modification or do you want
+
+00:52:58.559 --> 00:53:01.920
+to write your own raw SQLs. So anyway
+
+00:53:01.920 --> 00:53:05.119
+the problem of n +1 query is something
+
+00:53:05.119 --> 00:53:08.800
+to be aware of and something uh to look
+
+00:53:08.800 --> 00:53:11.440
+out for whenever you are using OMS and
+
+00:53:11.440 --> 00:53:14.480
+databases. Always try to use joins and
+
+00:53:14.480 --> 00:53:17.200
+your OM's bulk fetch constructs to avoid
+
+00:53:17.200 --> 00:53:19.839
+the N plus problem. Now moving on the
+
+00:53:19.839 --> 00:53:22.800
+second and the most relevant concept
+
+00:53:22.800 --> 00:53:24.720
+when it comes to database and
+
+00:53:24.720 --> 00:53:27.760
+performance is indexes. Indexes every
+
+00:53:27.760 --> 00:53:30.079
+single engineer knows this. The most
+
+00:53:30.079 --> 00:53:32.640
+common source of database performance
+
+00:53:32.640 --> 00:53:35.599
+problems involves indexes or to be more
+
+00:53:35.599 --> 00:53:39.200
+specific the lack of indexes the absence
+
+00:53:39.200 --> 00:53:42.160
+of indexes. So uh people who are
+
+00:53:42.160 --> 00:53:43.839
+familiar with indexes there is nothing
+
+00:53:43.839 --> 00:53:45.839
+much to explain there. You have to
+
+00:53:45.839 --> 00:53:48.640
+understand your uh data access patterns
+
+00:53:48.640 --> 00:53:50.960
+through your application observability
+
+00:53:50.960 --> 00:53:53.119
+framework and then accordingly you have
+
+00:53:53.119 --> 00:53:55.200
+to add indexes to different different
+
+00:53:55.200 --> 00:53:57.920
+tables so that the uh access is a little
+
+00:53:57.920 --> 00:54:00.640
+faster. But uh just to give a brief
+
+00:54:00.640 --> 00:54:03.599
+about what exactly are indexes whenever
+
+00:54:03.599 --> 00:54:06.240
+we talk about databases and indexes and
+
+00:54:06.240 --> 00:54:08.240
+the explanation for it. This is a very
+
+00:54:08.240 --> 00:54:10.800
+common uh example that people come up
+
+00:54:10.800 --> 00:54:13.440
+with which is the example of a library.
+
+00:54:13.440 --> 00:54:17.119
+So imagine a library which has around a
+
+00:54:17.119 --> 00:54:19.040
+million books in different different
+
+00:54:19.040 --> 00:54:20.559
+shells, different different sections,
+
+00:54:20.559 --> 00:54:21.839
+different different brooms, different
+
+00:54:21.839 --> 00:54:23.839
+different floors. But there is no
+
+00:54:23.839 --> 00:54:26.400
+catalog. There is no way to track down
+
+00:54:26.400 --> 00:54:28.640
+which kind of books lives in which
+
+00:54:28.640 --> 00:54:30.960
+floor, which section and which shelf. So
+
+00:54:30.960 --> 00:54:34.559
+if a new customer comes or a new excited
+
+00:54:34.559 --> 00:54:36.640
+reader comes to your library and they
+
+00:54:36.640 --> 00:54:40.160
+ask for a book by a specific author,
+
+00:54:40.160 --> 00:54:41.920
+right? Someone comes to your library and
+
+00:54:41.920 --> 00:54:45.119
+says they want to explore all the books
+
+00:54:45.119 --> 00:54:48.160
+of the author John Green. Now since you
+
+00:54:48.160 --> 00:54:51.040
+as a librarian do not maintain any kind
+
+00:54:51.040 --> 00:54:54.000
+of catalog whatsoever, you only have one
+
+00:54:54.000 --> 00:54:56.240
+choice. Walk through the entire library
+
+00:54:56.240 --> 00:54:58.880
+examining every single book and uh
+
+00:54:58.880 --> 00:55:01.200
+collecting all of that and giving the
+
+00:55:01.200 --> 00:55:03.760
+user a box which contains all the books
+
+00:55:03.760 --> 00:55:06.880
+of geometry. And of course there is a
+
+00:55:06.880 --> 00:55:09.760
+problem with that one. It takes a long
+
+00:55:09.760 --> 00:55:12.640
+time probably uh 3 days until you're
+
+00:55:12.640 --> 00:55:15.520
+done. And the second is if the user
+
+00:55:15.520 --> 00:55:18.079
+comes the second time asking for the
+
+00:55:18.079 --> 00:55:20.160
+same request asking for all the books of
+
+00:55:20.160 --> 00:55:22.480
+John Green or a second user comes asking
+
+00:55:22.480 --> 00:55:24.559
+for the same request again your 3-day
+
+00:55:24.559 --> 00:55:26.319
+adventure starts you start collecting
+
+00:55:26.319 --> 00:55:28.880
+all the books of John Green again since
+
+00:55:28.880 --> 00:55:31.200
+uh after the user reads them or after
+
+00:55:31.200 --> 00:55:33.680
+the user is done with all the books you
+
+00:55:33.680 --> 00:55:36.079
+put it back in random order in the
+
+00:55:36.079 --> 00:55:38.800
+shelves again. Anyway, so now that you
+
+00:55:38.800 --> 00:55:40.880
+have some kind of a very irrelevant
+
+00:55:40.880 --> 00:55:44.000
+intuition there, what we are trying to
+
+00:55:44.000 --> 00:55:46.800
+explain with this library example is the
+
+00:55:46.800 --> 00:55:49.760
+the activity of going through your whole
+
+00:55:49.760 --> 00:55:52.559
+library, examining each book to make
+
+00:55:52.559 --> 00:55:54.319
+sure that this is the book that you
+
+00:55:54.319 --> 00:55:56.880
+want. This whole process is called a
+
+00:55:56.880 --> 00:56:00.240
+sequential scan also called as full
+
+00:56:00.240 --> 00:56:03.520
+table scan which means exactly what it
+
+00:56:03.520 --> 00:56:05.920
+sounds like going through each row of a
+
+00:56:05.920 --> 00:56:08.160
+table to find out if this is the row
+
+00:56:08.160 --> 00:56:10.160
+that you want if this is the row that
+
+00:56:10.160 --> 00:56:12.240
+you want and collecting them one by one
+
+00:56:12.240 --> 00:56:14.640
+and returning the results to the user.
+
+00:56:14.640 --> 00:56:16.559
+Of course since we are talking about
+
+00:56:16.559 --> 00:56:19.920
+computing and databases it does not take
+
+00:56:19.920 --> 00:56:21.920
+3 days to get the results. It usually
+
+00:56:21.920 --> 00:56:23.760
+takes somewhere between 1,000
+
+00:56:23.760 --> 00:56:25.839
+milliseconds or 2 seconds if it is a
+
+00:56:25.839 --> 00:56:28.640
+very large table. But still from the
+
+00:56:28.640 --> 00:56:32.240
+standards of our modern uh performance,
+
+00:56:32.240 --> 00:56:34.319
+this is still slow. So what what is the
+
+00:56:34.319 --> 00:56:36.480
+solution here? Going back to our library
+
+00:56:36.480 --> 00:56:39.359
+example, if we as librarians, we
+
+00:56:39.359 --> 00:56:42.720
+maintain a catalog. A catalog which is
+
+00:56:42.720 --> 00:56:45.200
+organized by the author's name. Let's
+
+00:56:45.200 --> 00:56:47.839
+say there are all the authors in the
+
+00:56:47.839 --> 00:56:50.720
+alphabet A, B, C, N, and with the J. We
+
+00:56:50.720 --> 00:56:53.280
+have John Green and with that we also
+
+00:56:53.280 --> 00:56:55.680
+store the locations of all the books of
+
+00:56:55.680 --> 00:56:58.319
+John Green and where are they exactly
+
+00:56:58.319 --> 00:57:00.400
+stored in our library and once we have
+
+00:57:00.400 --> 00:57:02.880
+that information we directly go to all
+
+00:57:02.880 --> 00:57:05.119
+the places all the shelves all the
+
+00:57:05.119 --> 00:57:07.119
+sections in our library and fetch all
+
+00:57:07.119 --> 00:57:08.960
+the books and return it to our user
+
+00:57:08.960 --> 00:57:11.200
+which takes around 2 to 3 minutes
+
+00:57:11.200 --> 00:57:14.000
+depending on how big your library is. So
+
+00:57:14.000 --> 00:57:17.200
+mapping it back to our database context
+
+00:57:17.200 --> 00:57:19.440
+this is what an index is. It is
+
+00:57:19.440 --> 00:57:21.920
+typically a data structure and usually
+
+00:57:21.920 --> 00:57:24.319
+it is a B tree index. There are other
+
+00:57:24.319 --> 00:57:26.640
+types of indexes called hash index and
+
+00:57:26.640 --> 00:57:28.880
+all but for this particular use case
+
+00:57:28.880 --> 00:57:31.599
+that we talked about we use the database
+
+00:57:31.599 --> 00:57:33.920
+uses a B tree index a B tree data
+
+00:57:33.920 --> 00:57:36.480
+structure and what is the property of
+
+00:57:36.480 --> 00:57:38.559
+this particular data structure. It
+
+00:57:38.559 --> 00:57:43.520
+maintains a sorted copy a sorted copy of
+
+00:57:43.520 --> 00:57:46.079
+all the values of a column. Let's say uh
+
+00:57:46.079 --> 00:57:50.079
+B indexed our posts table with the value
+
+00:57:50.079 --> 00:57:52.400
+of author id. So starting from here like
+
+00:57:52.400 --> 00:57:54.960
+1 2 3 4 and all. It will maintain this
+
+00:57:54.960 --> 00:57:58.000
+list and the pointer to all the books.
+
+00:57:58.000 --> 00:58:00.559
+Since author ID is a foreign key there.
+
+00:58:00.559 --> 00:58:02.400
+So when you search by a particular
+
+00:58:02.400 --> 00:58:04.160
+column let's say we want all the books
+
+00:58:04.160 --> 00:58:06.799
+of author three. Then using this pointer
+
+00:58:06.799 --> 00:58:08.720
+relationship, we can instantly get
+
+00:58:08.720 --> 00:58:10.559
+access to all the books of that
+
+00:58:10.559 --> 00:58:12.319
+particular author. Instead of your
+
+00:58:12.319 --> 00:58:15.280
+database having to scan each and every
+
+00:58:15.280 --> 00:58:18.160
+single row, it knows exactly which rows
+
+00:58:18.160 --> 00:58:20.720
+it needs to fetch before. So of course
+
+00:58:20.720 --> 00:58:23.680
+as compared to the full table scan or
+
+00:58:23.680 --> 00:58:25.520
+the sequential scan, this is a much
+
+00:58:25.520 --> 00:58:27.680
+faster operation. So the operation
+
+00:58:27.680 --> 00:58:29.520
+depending on how many rows that you had
+
+00:58:29.520 --> 00:58:31.920
+in the first place. For a million rows,
+
+00:58:31.920 --> 00:58:35.119
+it takes around 4 seconds to find all
+
+00:58:35.119 --> 00:58:38.079
+the books for that author. Then with an
+
+00:58:38.079 --> 00:58:40.400
+index in place, it will take somewhere
+
+00:58:40.400 --> 00:58:43.200
+like 40 milliseconds or 100 millcond
+
+00:58:43.200 --> 00:58:45.760
+under 100 millconds, which is a huge
+
+00:58:45.760 --> 00:58:48.480
+performance improvement. But with index,
+
+00:58:48.480 --> 00:58:51.599
+there is another important fact that you
+
+00:58:51.599 --> 00:58:54.640
+have to keep in mind, which is indexes
+
+00:58:54.640 --> 00:58:57.599
+are not free. They are not a one-stop
+
+00:58:57.599 --> 00:58:59.520
+solution to all your database
+
+00:58:59.520 --> 00:59:01.920
+performance problems because indexes
+
+00:59:01.920 --> 00:59:05.119
+have their own cost. The cost is cost.
+
+00:59:05.119 --> 00:59:08.000
+First, each index it takes some amount
+
+00:59:08.000 --> 00:59:10.960
+of space. Of course, if it wants to
+
+00:59:10.960 --> 00:59:13.839
+store this sorted list with all the
+
+00:59:13.839 --> 00:59:15.680
+pointers and all the information to
+
+00:59:15.680 --> 00:59:18.319
+fetch all the rows etc etc. Then it has
+
+00:59:18.319 --> 00:59:21.680
+to store that information somewhere. And
+
+00:59:21.680 --> 00:59:24.400
+depending on how large your table is,
+
+00:59:24.400 --> 00:59:26.640
+how many rows that your table has the
+
+00:59:26.640 --> 00:59:30.319
+indexes the size of the indexed data
+
+00:59:30.319 --> 00:59:33.119
+will also grow. So that is the cost
+
+00:59:33.119 --> 00:59:35.359
+factor. The second one is the more
+
+00:59:35.359 --> 00:59:38.720
+problematic one is that every index in
+
+00:59:38.720 --> 00:59:41.200
+our indexed data, our indexed collection
+
+00:59:41.200 --> 00:59:44.000
+here, it also has to be updated every
+
+00:59:44.000 --> 00:59:47.680
+time you do an insert or update or a
+
+00:59:47.680 --> 00:59:49.839
+delete row operation on your primary
+
+00:59:49.839 --> 00:59:52.240
+table. the table of whose column you
+
+00:59:52.240 --> 00:59:53.920
+have indexed. Every time you do an
+
+00:59:53.920 --> 00:59:55.599
+insert, update or delete operation on
+
+00:59:55.599 --> 00:59:57.680
+that table, your indexed data structure
+
+00:59:57.680 --> 01:00:00.240
+also has to be updated. Since it has to
+
+01:00:00.240 --> 01:00:02.400
+be in sync with all these operations so
+
+01:00:02.400 --> 01:00:05.200
+that when you run a select query, it can
+
+01:00:05.200 --> 01:00:08.000
+appropriately fetch the data without
+
+01:00:08.000 --> 01:00:10.160
+being out of sync with the current state
+
+01:00:10.160 --> 01:00:13.040
+of your table. So this is the second and
+
+01:00:13.040 --> 01:00:15.599
+more problematic factor of using
+
+01:00:15.599 --> 01:00:19.280
+indexes. So if to improve your
+
+01:00:19.280 --> 01:00:21.040
+performance what you did for every
+
+01:00:21.040 --> 01:00:23.760
+column of your table you went ahead and
+
+01:00:23.760 --> 01:00:26.400
+created an index for that and every time
+
+01:00:26.400 --> 01:00:28.319
+you do an insert update or delete
+
+01:00:28.319 --> 01:00:31.200
+operation on that table all the indexed
+
+01:00:31.200 --> 01:00:33.119
+data structure has to be updated and
+
+01:00:33.119 --> 01:00:35.520
+you'll see huge latency numbers all your
+
+01:00:35.520 --> 01:00:37.839
+right operations especially they will
+
+01:00:37.839 --> 01:00:40.000
+slow down significantly because every
+
+01:00:40.000 --> 01:00:41.520
+time they do a right operation they have
+
+01:00:41.520 --> 01:00:44.000
+to update all these index data
+
+01:00:44.000 --> 01:00:46.559
+structures one by one. So uh to find the
+
+01:00:46.559 --> 01:00:48.640
+solution for this as I had already
+
+01:00:48.640 --> 01:00:50.640
+explained in the database video instead
+
+01:00:50.640 --> 01:00:54.079
+of defining the indexes of course uh at
+
+01:00:54.079 --> 01:00:56.720
+the start of your migration when you're
+
+01:00:56.720 --> 01:00:58.880
+creating new tables you can go ahead and
+
+01:00:58.880 --> 01:01:01.680
+add one or two indexes for fields that
+
+01:01:01.680 --> 01:01:03.920
+you know that are going to be part of
+
+01:01:03.920 --> 01:01:06.240
+the query because by default the ID
+
+01:01:06.240 --> 01:01:09.920
+field the primary key of a table is
+
+01:01:09.920 --> 01:01:11.680
+already indexed by the database at least
+
+01:01:11.680 --> 01:01:14.240
+that is the case for posgress so you do
+
+01:01:14.240 --> 01:01:16.480
+not have to explicitly index the ID
+
+01:01:16.480 --> 01:01:19.040
+field. You search by ID then it is going
+
+01:01:19.040 --> 01:01:21.440
+to use the index to find that particular
+
+01:01:21.440 --> 01:01:23.520
+row. But if it is any other column,
+
+01:01:23.520 --> 01:01:25.839
+let's say we are talking about our books
+
+01:01:25.839 --> 01:01:28.319
+table, then the ID column of the books
+
+01:01:28.319 --> 01:01:30.480
+table is already indexed. But you have
+
+01:01:30.480 --> 01:01:33.440
+to manually index the author ID field,
+
+01:01:33.440 --> 01:01:36.319
+the authority column. And since we know
+
+01:01:36.319 --> 01:01:39.520
+that the author ID is such a useful
+
+01:01:39.520 --> 01:01:42.720
+column to search books by, we can go
+
+01:01:42.720 --> 01:01:45.119
+ahead and add an index for author ID
+
+01:01:45.119 --> 01:01:47.440
+while we are defining our table only uh
+
+01:01:47.440 --> 01:01:49.599
+before we even write our APIs because it
+
+01:01:49.599 --> 01:01:52.240
+is such a common use case searching all
+
+01:01:52.240 --> 01:01:55.119
+the books of an author. But some of the
+
+01:01:55.119 --> 01:01:58.480
+nonobvious use cases where we are not
+
+01:01:58.480 --> 01:02:00.799
+really sure whether a particular column
+
+01:02:00.799 --> 01:02:03.760
+is going to be part of many queries or
+
+01:02:03.760 --> 01:02:05.760
+is going to be part of many joins
+
+01:02:05.760 --> 01:02:09.359
+because in joins also uh indexes are
+
+01:02:09.359 --> 01:02:11.680
+used. So if we are not very confident,
+
+01:02:11.680 --> 01:02:13.839
+we are not very sure about that then we
+
+01:02:13.839 --> 01:02:16.000
+should wait. We should actually uh
+
+01:02:16.000 --> 01:02:18.559
+monitor our app. We should take a look
+
+01:02:18.559 --> 01:02:21.599
+at our logs at our traces and after we
+
+01:02:21.599 --> 01:02:23.280
+know for sure after we have the data
+
+01:02:23.280 --> 01:02:25.599
+that these particular API endpoints are
+
+01:02:25.599 --> 01:02:28.400
+being hit most frequently and using
+
+01:02:28.400 --> 01:02:31.119
+distributed tracing we find out that
+
+01:02:31.119 --> 01:02:33.520
+this particular database query is having
+
+01:02:33.520 --> 01:02:36.000
+this amount of latency because of the
+
+01:02:36.000 --> 01:02:40.480
+absence of uh an index on the ISBN
+
+01:02:40.480 --> 01:02:42.319
+number field that is the reason we have
+
+01:02:42.319 --> 01:02:44.640
+to index the ISBN number field ISBN
+
+01:02:44.640 --> 01:02:47.119
+number column. So this is how in a real
+
+01:02:47.119 --> 01:02:49.839
+production system we decide which
+
+01:02:49.839 --> 01:02:52.640
+columns exactly we should index unless
+
+01:02:52.640 --> 01:02:54.480
+they are very obvious like the authority
+
+01:02:54.480 --> 01:02:58.160
+columns because indexes have a huge
+
+01:02:58.160 --> 01:03:00.799
+overhead you should be very cautious and
+
+01:03:00.799 --> 01:03:02.799
+not be very generous when you are
+
+01:03:02.799 --> 01:03:04.559
+defining different indexes on your
+
+01:03:04.559 --> 01:03:07.280
+table. Two other things that also come
+
+01:03:07.280 --> 01:03:09.760
+here since we are talking about indexes
+
+01:03:09.760 --> 01:03:14.960
+is uh composite index and also covering
+
+01:03:14.960 --> 01:03:17.359
+index. It is important to understand the
+
+01:03:17.359 --> 01:03:19.119
+difference between these two whenever we
+
+01:03:19.119 --> 01:03:20.640
+are talking about database indexes. So
+
+01:03:20.640 --> 01:03:23.359
+I'll just mention it in brief. Composite
+
+01:03:23.359 --> 01:03:26.319
+index basically uh means that it covers
+
+01:03:26.319 --> 01:03:29.280
+multiple columns column one column two.
+
+01:03:29.280 --> 01:03:32.400
+So for example, if you frequently query
+
+01:03:32.400 --> 01:03:36.799
+by both user ID and the column created
+
+01:03:36.799 --> 01:03:40.880
+at created at then a composite index on
+
+01:03:40.880 --> 01:03:43.440
+a structure like this user ID, comma
+
+01:03:43.440 --> 01:03:47.760
+created at this will help you optimize
+
+01:03:47.760 --> 01:03:50.079
+that particular query better than
+
+01:03:50.079 --> 01:03:52.000
+creating indexes on these two
+
+01:03:52.000 --> 01:03:54.640
+separately. Of course the order of
+
+01:03:54.640 --> 01:03:57.039
+creating this index also matters. The
+
+01:03:57.039 --> 01:03:59.200
+user ID comes first then comes the
+
+01:03:59.200 --> 01:04:02.319
+created at. Because when you create a
+
+01:04:02.319 --> 01:04:04.559
+composite index like this with the order
+
+01:04:04.559 --> 01:04:07.280
+of user ID and created at, it anyway
+
+01:04:07.280 --> 01:04:10.319
+helps you with a query where both user
+
+01:04:10.319 --> 01:04:14.000
+ID and created at is used. But even if
+
+01:04:14.000 --> 01:04:16.559
+both are not used, if even if you are
+
+01:04:16.559 --> 01:04:18.960
+only querying by user ID, this index
+
+01:04:18.960 --> 01:04:21.200
+still applies because this is the order
+
+01:04:21.200 --> 01:04:23.280
+that you have applied it. But if you
+
+01:04:23.280 --> 01:04:25.760
+only query by created at this index will
+
+01:04:25.760 --> 01:04:27.920
+not be applied. So the ordering of
+
+01:04:27.920 --> 01:04:31.359
+defining or creating this index matters.
+
+01:04:31.359 --> 01:04:33.760
+So that's about composite index. Now
+
+01:04:33.760 --> 01:04:36.319
+what is covering index? Let's say we
+
+01:04:36.319 --> 01:04:39.920
+have a table called uh departments
+
+01:04:39.920 --> 01:04:43.200
+departments and our uh internal sales
+
+01:04:43.200 --> 01:04:46.240
+team frequently adds departments or
+
+01:04:46.240 --> 01:04:47.920
+updates department deletes department
+
+01:04:47.920 --> 01:04:49.440
+etc depending on the client
+
+01:04:49.440 --> 01:04:52.160
+requirements. Now the department's table
+
+01:04:52.160 --> 01:04:55.119
+has let's say a 100 different columns
+
+01:04:55.119 --> 01:04:58.480
+but the only column that we need is the
+
+01:04:58.480 --> 01:05:01.440
+name of the department which we show uh
+
+01:05:01.440 --> 01:05:03.359
+in our front end in our client app in
+
+01:05:03.359 --> 01:05:05.200
+our web app and also the ID of the
+
+01:05:05.200 --> 01:05:07.760
+department. Since we only need these two
+
+01:05:07.760 --> 01:05:10.160
+columns what we can do we can use a
+
+01:05:10.160 --> 01:05:12.960
+covering index to index the name column.
+
+01:05:12.960 --> 01:05:15.119
+And what happens when you use the
+
+01:05:15.119 --> 01:05:17.440
+covering index is whenever you make a
+
+01:05:17.440 --> 01:05:19.839
+query which only involves the name of
+
+01:05:19.839 --> 01:05:23.119
+the department the database can serve
+
+01:05:23.119 --> 01:05:25.760
+all the data that we need from the index
+
+01:05:25.760 --> 01:05:27.599
+does not have to go back to the actual
+
+01:05:27.599 --> 01:05:29.680
+table contents and fetch the data. All
+
+01:05:29.680 --> 01:05:32.000
+the data will be available in the index
+
+01:05:32.000 --> 01:05:34.079
+only and we can serve that from there.
+
+01:05:34.079 --> 01:05:35.839
+Same way you can add multiple columns
+
+01:05:35.839 --> 01:05:38.000
+but of course storing more data in the
+
+01:05:38.000 --> 01:05:39.920
+index makes the size of the index even
+
+01:05:39.920 --> 01:05:42.400
+bigger. You have to carefully analyze if
+
+01:05:42.400 --> 01:05:44.240
+this is worth it or not. But the
+
+01:05:44.240 --> 01:05:47.039
+question that you can ask in the end is
+
+01:05:47.039 --> 01:05:49.039
+how do you know how do you actually know
+
+01:05:49.039 --> 01:05:51.039
+uh which field to index at your database
+
+01:05:51.039 --> 01:05:52.720
+level. Let's say using distributed
+
+01:05:52.720 --> 01:05:54.559
+tracing you found out that this
+
+01:05:54.559 --> 01:05:58.640
+particular query select dash from dash
+
+01:05:58.640 --> 01:06:00.799
+join this these tables and with the
+
+01:06:00.799 --> 01:06:03.119
+group I having whatever your complex
+
+01:06:03.119 --> 01:06:05.119
+query this is this complex query. How do
+
+01:06:05.119 --> 01:06:08.079
+you exactly know uh which column in all
+
+01:06:08.079 --> 01:06:10.000
+this that you have to index? This is
+
+01:06:10.000 --> 01:06:12.640
+very simple. A lot of databases offer
+
+01:06:12.640 --> 01:06:15.359
+this very useful tool which is called
+
+01:06:15.359 --> 01:06:18.640
+analyze or explain analyze. Whenever you
+
+01:06:18.640 --> 01:06:20.480
+are running your query, if you add
+
+01:06:20.480 --> 01:06:22.720
+explain analyze before the start of this
+
+01:06:22.720 --> 01:06:24.960
+query, what happens? The database shows
+
+01:06:24.960 --> 01:06:28.559
+you how exactly the database was able to
+
+01:06:28.559 --> 01:06:31.520
+fetch all the data from uh which table
+
+01:06:31.520 --> 01:06:34.799
+it started, what table it joined with,
+
+01:06:34.799 --> 01:06:37.599
+what index it exactly used for fetching
+
+01:06:37.599 --> 01:06:39.440
+that particular piece of data and you'll
+
+01:06:39.440 --> 01:06:42.079
+find all the internal details of how the
+
+01:06:42.079 --> 01:06:45.520
+whole query plan was executed from start
+
+01:06:45.520 --> 01:06:48.880
+to end. And you can just take a look at
+
+01:06:48.880 --> 01:06:52.160
+that query plan and you can find out uh
+
+01:06:52.160 --> 01:06:54.720
+what are the columns for which we are
+
+01:06:54.720 --> 01:06:57.359
+doing a sequential scan or a full table
+
+01:06:57.359 --> 01:06:59.359
+scan. there are no indexes being used
+
+01:06:59.359 --> 01:07:03.119
+and uh you can guess that if the rows of
+
+01:07:03.119 --> 01:07:06.000
+this table are in thousands or millions
+
+01:07:06.000 --> 01:07:07.920
+then this might be the cause of latency
+
+01:07:07.920 --> 01:07:10.000
+and you can add an index here and even
+
+01:07:10.000 --> 01:07:12.240
+after adding an index you can run the
+
+01:07:12.240 --> 01:07:14.319
+same excellent analyze query the second
+
+01:07:14.319 --> 01:07:16.400
+time and you can check whether our
+
+01:07:16.400 --> 01:07:18.799
+database is able to use this particular
+
+01:07:18.799 --> 01:07:22.240
+index or not if it is able to use that
+
+01:07:22.240 --> 01:07:24.000
+particular index. So instead of showing
+
+01:07:24.000 --> 01:07:26.240
+full table scan or instead of showing
+
+01:07:26.240 --> 01:07:28.079
+sequential scan it will show you index
+
+01:07:28.079 --> 01:07:30.880
+scan and your query should naturally
+
+01:07:30.880 --> 01:07:34.000
+feel much faster. So by using this
+
+01:07:34.000 --> 01:07:35.760
+measuring techniques using distributed
+
+01:07:35.760 --> 01:07:37.920
+tracing to find out the exact database
+
+01:07:37.920 --> 01:07:40.720
+query and then using explain analyze to
+
+01:07:40.720 --> 01:07:43.280
+find the exact columns you can find out
+
+01:07:43.280 --> 01:07:46.000
+the key of your performance problems in
+
+01:07:46.000 --> 01:07:48.799
+your database. That's all about indexes
+
+01:07:48.799 --> 01:07:51.520
+when we talk about databases. Next
+
+01:07:51.520 --> 01:07:54.960
+overhead that comes is the cost of
+
+01:07:54.960 --> 01:07:57.039
+connections. One of the realizations
+
+01:07:57.039 --> 01:07:59.440
+that you'll have once you start scaling
+
+01:07:59.440 --> 01:08:01.920
+your back end is the realization that
+
+01:08:01.920 --> 01:08:04.559
+your database connections they are not
+
+01:08:04.559 --> 01:08:07.680
+as cheap as you thought because when we
+
+01:08:07.680 --> 01:08:09.760
+are working in local they are so cheap
+
+01:08:09.760 --> 01:08:13.039
+that we never even have to think about
+
+01:08:13.039 --> 01:08:15.359
+database connections or their relations
+
+01:08:15.359 --> 01:08:17.727
+to uh performance overhead. But
+
+01:08:17.727 --> 01:08:19.040
+[clears throat] when you start scaling
+
+01:08:19.040 --> 01:08:21.679
+you'll see that database connections
+
+01:08:21.679 --> 01:08:24.719
+they can get very expensive at scale. So
+
+01:08:24.719 --> 01:08:26.640
+in order to understand that let's talk a
+
+01:08:26.640 --> 01:08:28.799
+little bit about database connections.
+
+01:08:28.799 --> 01:08:31.839
+Let's say we have our server here. So
+
+01:08:31.839 --> 01:08:36.799
+our server and this is our database.
+
+01:08:36.799 --> 01:08:38.560
+What exactly happens when your
+
+01:08:38.560 --> 01:08:40.880
+application or your backend connects to
+
+01:08:40.880 --> 01:08:42.480
+your database? How does this whole
+
+01:08:42.480 --> 01:08:45.520
+connection work? To explain it simply,
+
+01:08:45.520 --> 01:08:48.159
+it establishes what we call as a TCP
+
+01:08:48.159 --> 01:08:50.560
+connection. Now TCP connection itself is
+
+01:08:50.560 --> 01:08:53.520
+a uh three-way handshake process. You
+
+01:08:53.520 --> 01:08:55.359
+send a SIM, there is an act, there is a
+
+01:08:55.359 --> 01:08:57.679
+SIN or whatever which goes into the
+
+01:08:57.679 --> 01:08:59.520
+network engineering domain. But just so
+
+01:08:59.520 --> 01:09:02.560
+you know, we establish what we call as a
+
+01:09:02.560 --> 01:09:05.520
+TCP connection and we uh use three-way
+
+01:09:05.520 --> 01:09:08.319
+handshake for that TCP connection. After
+
+01:09:08.319 --> 01:09:10.960
+it has established this TCP connection,
+
+01:09:10.960 --> 01:09:13.520
+it performs any kind of authentication
+
+01:09:13.520 --> 01:09:16.080
+if there are any necessary then it
+
+01:09:16.080 --> 01:09:18.719
+negotiates the encryption algorithms
+
+01:09:18.719 --> 01:09:20.799
+like private key, public key and all
+
+01:09:20.799 --> 01:09:24.000
+that infrastructure. Then it sets up a
+
+01:09:24.000 --> 01:09:26.880
+session state for the data access. Then
+
+01:09:26.880 --> 01:09:29.520
+the database actually allocates some
+
+01:09:29.520 --> 01:09:32.000
+amount of memory for this connection.
+
+01:09:32.000 --> 01:09:34.880
+Some megabytes or MBs for starting out.
+
+01:09:34.880 --> 01:09:38.159
+So this is all the things that happen
+
+01:09:38.159 --> 01:09:41.279
+each time your server establishes a new
+
+01:09:41.279 --> 01:09:43.839
+connection with your database. All these
+
+01:09:43.839 --> 01:09:46.239
+things happen one by one and of course
+
+01:09:46.239 --> 01:09:48.880
+all these things take time and
+
+01:09:48.880 --> 01:09:51.359
+resources. So the point that we are
+
+01:09:51.359 --> 01:09:53.520
+trying to make here is if your
+
+01:09:53.520 --> 01:09:56.159
+application if your back end establishes
+
+01:09:56.159 --> 01:09:58.560
+a new connection for every single
+
+01:09:58.560 --> 01:10:01.360
+database operation and instantly closes
+
+01:10:01.360 --> 01:10:04.000
+it once it is done with that particular
+
+01:10:04.000 --> 01:10:07.199
+single operation then this whole cost of
+
+01:10:07.199 --> 01:10:09.520
+setting up a database connection you'll
+
+01:10:09.520 --> 01:10:11.920
+keep paying it repeatedly again and
+
+01:10:11.920 --> 01:10:15.360
+again and here you are going to pay with
+
+01:10:15.360 --> 01:10:18.480
+the cost of latency latency of setting
+
+01:10:18.480 --> 01:10:20.719
+up a connection every time you get a new
+
+01:10:20.719 --> 01:10:22.719
+HTTP request, every time you have to
+
+01:10:22.719 --> 01:10:24.480
+make a new database query. The second
+
+01:10:24.480 --> 01:10:27.840
+thing is the databases limit because the
+
+01:10:27.840 --> 01:10:31.120
+database also has a limit for number of
+
+01:10:31.120 --> 01:10:33.120
+connections that you can establish with
+
+01:10:33.120 --> 01:10:36.640
+it. A typical Postgress database has a
+
+01:10:36.640 --> 01:10:39.679
+limit on let's say a fewund connections
+
+01:10:39.679 --> 01:10:43.360
+500 or 600 depending on how large of a
+
+01:10:43.360 --> 01:10:45.760
+memory how large of a CPU that you have
+
+01:10:45.760 --> 01:10:47.840
+configured for the database. But talking
+
+01:10:47.840 --> 01:10:50.480
+in general you have let's say around 500
+
+01:10:50.480 --> 01:10:54.480
+or 400 to 500 connections of limit. So
+
+01:10:54.480 --> 01:10:56.960
+if your application has a traffic spike
+
+01:10:56.960 --> 01:10:59.440
+or if it's a busy day some kind of sale
+
+01:10:59.440 --> 01:11:01.520
+happening then your back end can easily
+
+01:11:01.520 --> 01:11:03.520
+exhaust all the database connections
+
+01:11:03.520 --> 01:11:05.920
+since it is going to uh deal with all
+
+01:11:05.920 --> 01:11:07.440
+these different HTTP requests
+
+01:11:07.440 --> 01:11:09.760
+concurrently dealing with 500 or
+
+01:11:09.760 --> 01:11:12.320
+thousands or u 10 thousands of requests
+
+01:11:12.320 --> 01:11:14.880
+in a second or minute it will easily
+
+01:11:14.880 --> 01:11:16.960
+exhaust your databases connection limit
+
+01:11:16.960 --> 01:11:19.360
+and your database will crash. So in
+
+01:11:19.360 --> 01:11:21.920
+order to prevent this particular problem
+
+01:11:21.920 --> 01:11:24.880
+of exhausting the connection limit and
+
+01:11:24.880 --> 01:11:26.719
+the first one is the paying the cost
+
+01:11:26.719 --> 01:11:29.199
+factor every time we want to make a new
+
+01:11:29.199 --> 01:11:31.199
+database query creating a new database
+
+01:11:31.199 --> 01:11:34.000
+connection. To avoid those two issues
+
+01:11:34.000 --> 01:11:36.560
+what people have come up with is the
+
+01:11:36.560 --> 01:11:39.520
+concept of connection pooling. A very
+
+01:11:39.520 --> 01:11:41.120
+important concept when we are talking
+
+01:11:41.120 --> 01:11:44.080
+about performance and scaling. Now
+
+01:11:44.080 --> 01:11:46.159
+connection pooling solves both of these
+
+01:11:46.159 --> 01:11:48.080
+problems. the problem of having to
+
+01:11:48.080 --> 01:11:49.440
+establish a new connection with our
+
+01:11:49.440 --> 01:11:51.520
+database every time we want to uh make a
+
+01:11:51.520 --> 01:11:54.560
+new database and the second thing is the
+
+01:11:54.560 --> 01:11:57.679
+the danger the potential of exhausting
+
+01:11:57.679 --> 01:12:00.080
+our database connection limit and how
+
+01:12:00.080 --> 01:12:02.000
+does it help us. So instead of
+
+01:12:02.000 --> 01:12:04.080
+establishing a new connection with our
+
+01:12:04.080 --> 01:12:06.000
+database every time we want to make a
+
+01:12:06.000 --> 01:12:08.719
+new query what we do we interact with a
+
+01:12:08.719 --> 01:12:10.960
+middleman which we call as the database
+
+01:12:10.960 --> 01:12:13.360
+pool. This is our server. This is our
+
+01:12:13.360 --> 01:12:16.159
+database. And instead of uh directly
+
+01:12:16.159 --> 01:12:17.679
+interacting with our database, we
+
+01:12:17.679 --> 01:12:20.000
+interact with the pool. And what does
+
+01:12:20.000 --> 01:12:22.640
+this pool do? These connection pools,
+
+01:12:22.640 --> 01:12:25.520
+they in turn send our request to the
+
+01:12:25.520 --> 01:12:28.000
+database in a more optimized because
+
+01:12:28.000 --> 01:12:31.360
+what a pool does, it maintains a set of
+
+01:12:31.360 --> 01:12:33.760
+connections. Instead of repeatedly
+
+01:12:33.760 --> 01:12:35.600
+opening a new connection and closing it,
+
+01:12:35.600 --> 01:12:38.239
+it maintains a set of open connections,
+
+01:12:38.239 --> 01:12:40.239
+set of idle connections or whatever we
+
+01:12:40.239 --> 01:12:42.400
+call in the terminology of pools.
+
+01:12:42.400 --> 01:12:45.040
+Basically a set of connections it has
+
+01:12:45.040 --> 01:12:47.840
+readym made for us. So when our server
+
+01:12:47.840 --> 01:12:49.760
+when our back end needs to interact with
+
+01:12:49.760 --> 01:12:52.719
+our database what we do our server asks
+
+01:12:52.719 --> 01:12:56.400
+for a connection asks to borrow a single
+
+01:12:56.400 --> 01:12:59.040
+connection from our pool and it takes
+
+01:12:59.040 --> 01:13:00.480
+that connection and using that
+
+01:13:00.480 --> 01:13:02.719
+connection it makes the database query
+
+01:13:02.719 --> 01:13:05.120
+which is the result after it is done it
+
+01:13:05.120 --> 01:13:07.120
+gives the connection back to the pool.
+
+01:13:07.120 --> 01:13:09.520
+So after that instead of closing the
+
+01:13:09.520 --> 01:13:10.960
+connection after we are done with our
+
+01:13:10.960 --> 01:13:13.520
+query the pool keeps the connection open
+
+01:13:13.520 --> 01:13:15.840
+depending on your configuration uh it
+
+01:13:15.840 --> 01:13:18.480
+depends uh how long the pool will keep
+
+01:13:18.480 --> 01:13:20.640
+the connection open but it will keep the
+
+01:13:20.640 --> 01:13:22.320
+connection open for some time that you
+
+01:13:22.320 --> 01:13:25.040
+can assume so that the next time we want
+
+01:13:25.040 --> 01:13:27.360
+to make a new database query it will
+
+01:13:27.360 --> 01:13:28.960
+reuse the same connection instead of
+
+01:13:28.960 --> 01:13:30.480
+creating a new connection to our
+
+01:13:30.480 --> 01:13:32.000
+database. By using this pool
+
+01:13:32.000 --> 01:13:33.840
+architecture we got rid of those two
+
+01:13:33.840 --> 01:13:36.400
+problems. Even when we are talking about
+
+01:13:36.400 --> 01:13:38.960
+uh database pooling, there are two types
+
+01:13:38.960 --> 01:13:41.920
+of pooling patterns. One is using
+
+01:13:41.920 --> 01:13:44.400
+internal what is say and the second one
+
+01:13:44.400 --> 01:13:46.960
+is external pooling. Internal pooling
+
+01:13:46.960 --> 01:13:50.320
+just means uh usually these days all the
+
+01:13:50.320 --> 01:13:52.560
+modern database drivers. They provide
+
+01:13:52.560 --> 01:13:55.600
+pooling at your applications level. they
+
+01:13:55.600 --> 01:13:58.239
+the database driver itself maintains a
+
+01:13:58.239 --> 01:14:00.239
+pool of connections and you interact
+
+01:14:00.239 --> 01:14:02.880
+with that pool to uh make database
+
+01:14:02.880 --> 01:14:04.719
+queries and give it back and all. It is
+
+01:14:04.719 --> 01:14:06.960
+called internal because it is specific
+
+01:14:06.960 --> 01:14:10.640
+to your server and since in our modern
+
+01:14:10.640 --> 01:14:13.040
+uh web application structure we don't
+
+01:14:13.040 --> 01:14:14.719
+have a single server when we want to
+
+01:14:14.719 --> 01:14:16.960
+scale we add multiple servers. So for
+
+01:14:16.960 --> 01:14:19.600
+each of these servers since we are using
+
+01:14:19.600 --> 01:14:22.159
+internal pooling they will have a pool
+
+01:14:22.159 --> 01:14:24.159
+of connections. Now the problem with
+
+01:14:24.159 --> 01:14:27.520
+this is the way we configure our uh
+
+01:14:27.520 --> 01:14:29.520
+scaling the scaling of our server. This
+
+01:14:29.520 --> 01:14:31.040
+is called horizontal scaling. When you
+
+01:14:31.040 --> 01:14:34.000
+add more instances of our server when
+
+01:14:34.000 --> 01:14:37.040
+our traffic spikes, right? So the one
+
+01:14:37.040 --> 01:14:38.960
+scenario one problematic scenario here
+
+01:14:38.960 --> 01:14:41.760
+is let's say our traffic spikes at this
+
+01:14:41.760 --> 01:14:46.000
+point and uh our Kubernetes autoscaling
+
+01:14:46.000 --> 01:14:48.239
+infrastructure what it did it added two
+
+01:14:48.239 --> 01:14:51.440
+more instances. So each server maintains
+
+01:14:51.440 --> 01:14:55.360
+a pool of let's say uh 150 connections
+
+01:14:55.360 --> 01:14:58.239
+at a time and since we added three
+
+01:14:58.239 --> 01:15:01.920
+instances that is 150 150 150 which is
+
+01:15:01.920 --> 01:15:04.400
+around 450 connection atoms that you can
+
+01:15:04.400 --> 01:15:07.199
+assume or the 450 is the maximum amount
+
+01:15:07.199 --> 01:15:09.600
+of connection that we will be able to
+
+01:15:09.600 --> 01:15:12.560
+push to. Now the problem is our database
+
+01:15:12.560 --> 01:15:16.000
+can only handle 300 connections and now
+
+01:15:16.000 --> 01:15:19.760
+the moment the traffic spikes again and
+
+01:15:19.760 --> 01:15:22.719
+we push to let's say 400 connections
+
+01:15:22.719 --> 01:15:25.120
+between all these three instances of our
+
+01:15:25.120 --> 01:15:27.280
+back end of our server our database is
+
+01:15:27.280 --> 01:15:29.520
+going to crash because we exhausted the
+
+01:15:29.520 --> 01:15:31.679
+pool limit and that is the reason we
+
+01:15:31.679 --> 01:15:34.960
+have external poolers. So for Postgress
+
+01:15:34.960 --> 01:15:37.199
+a very popular external pooler is called
+
+01:15:37.199 --> 01:15:41.360
+PG bouncer. Take a look at PG bouncer. G
+
+01:15:41.360 --> 01:15:43.360
+bouncer a very lightweight connection
+
+01:15:43.360 --> 01:15:46.159
+pooler for posgress. It is also open
+
+01:15:46.159 --> 01:15:48.320
+source. You can take a look at this. But
+
+01:15:48.320 --> 01:15:51.280
+the whole idea of PG bouncer is let's
+
+01:15:51.280 --> 01:15:53.280
+say we explore the same scenario again.
+
+01:15:53.280 --> 01:15:55.199
+We have a traffic spike and our
+
+01:15:55.199 --> 01:15:57.360
+Kubernetes autoscaler added two more
+
+01:15:57.360 --> 01:16:00.159
+instances of servers. But this time
+
+01:16:00.159 --> 01:16:02.560
+instead of each server having its own
+
+01:16:02.560 --> 01:16:04.560
+internal pool of connections, what
+
+01:16:04.560 --> 01:16:07.280
+happens? We configure an external PG
+
+01:16:07.280 --> 01:16:10.000
+bouncer pooler which maintains a pool of
+
+01:16:10.000 --> 01:16:14.159
+let's say 250 or 300 connections and all
+
+01:16:14.159 --> 01:16:16.800
+the instances of our server they
+
+01:16:16.800 --> 01:16:18.880
+interact with this pooler. Since this is
+
+01:16:18.880 --> 01:16:20.640
+an external pooler, all of them have
+
+01:16:20.640 --> 01:16:22.400
+access to this using some kind of
+
+01:16:22.400 --> 01:16:25.040
+networking. And this in turn deals with
+
+01:16:25.040 --> 01:16:27.520
+our database. And now we will not be
+
+01:16:27.520 --> 01:16:29.360
+exhausting our database limit because
+
+01:16:29.360 --> 01:16:31.920
+since this single pool interacts with
+
+01:16:31.920 --> 01:16:34.080
+all the instances of our server, there
+
+01:16:34.080 --> 01:16:36.239
+will never be a scenario where we will
+
+01:16:36.239 --> 01:16:38.640
+exhaust our connection pool without
+
+01:16:38.640 --> 01:16:40.560
+realizing because a spike in our
+
+01:16:40.560 --> 01:16:41.920
+traffic. So that is the difference
+
+01:16:41.920 --> 01:16:43.920
+between internal pooling and external
+
+01:16:43.920 --> 01:16:46.560
+pooling. When we are scaling, when we go
+
+01:16:46.560 --> 01:16:48.880
+to production, we usually prefer
+
+01:16:48.880 --> 01:16:50.640
+configuring an external pooler,
+
+01:16:50.640 --> 01:16:52.560
+something like PG bouncer as compared to
+
+01:16:52.560 --> 01:16:54.960
+internal pooling, especially if we are
+
+01:16:54.960 --> 01:16:58.480
+aware of our uh traffic spike patterns
+
+01:16:58.480 --> 01:17:01.600
+and with that we have covered some of
+
+01:17:01.600 --> 01:17:04.080
+the important performance related
+
+01:17:04.080 --> 01:17:05.920
+concerns when we are talking about
+
+01:17:05.920 --> 01:17:08.159
+databases. The first one was N plus1
+
+01:17:08.159 --> 01:17:11.520
+query problem. The second one was the
+
+01:17:11.520 --> 01:17:13.840
+indexing strategy, what to do, what not
+
+01:17:13.840 --> 01:17:15.520
+to do. And the third one was the
+
+01:17:15.520 --> 01:17:18.480
+overhead of creating, establishing and
+
+01:17:18.480 --> 01:17:20.159
+destroying connections again and again
+
+01:17:20.159 --> 01:17:22.800
+and the importance of using pooling for
+
+01:17:22.800 --> 01:17:25.520
+performance. So by this point you have
+
+01:17:25.520 --> 01:17:28.480
+already optimized your queries, you have
+
+01:17:28.480 --> 01:17:31.440
+added all the appropriate indexes and
+
+01:17:31.440 --> 01:17:34.000
+you have configured your connection
+
+01:17:34.000 --> 01:17:37.440
+pool. But still your database is the
+
+01:17:37.440 --> 01:17:40.080
+bottleneck. Still you are seeing latency
+
+01:17:40.080 --> 01:17:42.400
+at your database level. Now at this
+
+01:17:42.400 --> 01:17:45.199
+point the obvious next step should be
+
+01:17:45.199 --> 01:17:48.080
+caching. Of course we have discussed a
+
+01:17:48.080 --> 01:17:50.880
+lot about caching in the caching video
+
+01:17:50.880 --> 01:17:53.360
+in this playlist. So we are not going to
+
+01:17:53.360 --> 01:17:56.560
+go too deep into the mechanics of
+
+01:17:56.560 --> 01:17:58.960
+caching. But we'll still have to discuss
+
+01:17:58.960 --> 01:18:01.120
+caching since we are talking about
+
+01:18:01.120 --> 01:18:04.320
+performance and scaling. We cannot do
+
+01:18:04.320 --> 01:18:06.560
+that without mentioning caching since
+
+01:18:06.560 --> 01:18:09.360
+that is such an integral part of our
+
+01:18:09.360 --> 01:18:11.920
+performance or our systems performance.
+
+01:18:11.920 --> 01:18:14.320
+The idea of caching is beautifully
+
+01:18:14.320 --> 01:18:17.679
+simple which is store the results of any
+
+01:18:17.679 --> 01:18:20.080
+expensive operation. Let's say in our
+
+01:18:20.080 --> 01:18:22.800
+case the expensive operation is the
+
+01:18:22.800 --> 01:18:25.120
+database layer. So whatever expensive
+
+01:18:25.120 --> 01:18:27.040
+operation whatever complex queries that
+
+01:18:27.040 --> 01:18:29.440
+we are running here we take the result
+
+01:18:29.440 --> 01:18:32.960
+of this and we store it in radius or any
+
+01:18:32.960 --> 01:18:34.960
+kind of caching solution that you use.
+
+01:18:34.960 --> 01:18:37.120
+So the next time a request comes instead
+
+01:18:37.120 --> 01:18:38.960
+of going through all these complex
+
+01:18:38.960 --> 01:18:42.159
+queries we do a detour here and we check
+
+01:18:42.159 --> 01:18:44.800
+if our caching layer already has the
+
+01:18:44.800 --> 01:18:47.440
+result of this particular complex query
+
+01:18:47.440 --> 01:18:49.920
+or not. If it has then we directly
+
+01:18:49.920 --> 01:18:51.840
+return that response instead of going
+
+01:18:51.840 --> 01:18:54.159
+through this path which let's say takes
+
+01:18:54.159 --> 01:18:56.800
+around 500 milliseconds or let's say 800
+
+01:18:56.800 --> 01:18:59.600
+millconds. But if we return the same
+
+01:18:59.600 --> 01:19:01.920
+response from our caching layer it takes
+
+01:19:01.920 --> 01:19:05.280
+around 50 mconds. So with just one move
+
+01:19:05.280 --> 01:19:08.159
+we were able to reduce the perceived
+
+01:19:08.159 --> 01:19:12.000
+latency from 800 mconds to 50 mconds.
+
+01:19:12.000 --> 01:19:15.280
+That's the part about caching that all
+
+01:19:15.280 --> 01:19:17.600
+of us all the engineers know this the
+
+01:19:17.600 --> 01:19:20.640
+very obvious use case of caching. But
+
+01:19:20.640 --> 01:19:23.760
+while we are discussing about caching,
+
+01:19:23.760 --> 01:19:27.440
+one of the most common disadvantages of
+
+01:19:27.440 --> 01:19:29.440
+using caching or one of the most
+
+01:19:29.440 --> 01:19:31.600
+problematic situation while using
+
+01:19:31.600 --> 01:19:34.080
+caching is cache invalidation. There is
+
+01:19:34.080 --> 01:19:36.719
+a famous code around here which is there
+
+01:19:36.719 --> 01:19:38.960
+are only two difficult problems in
+
+01:19:38.960 --> 01:19:41.360
+programming. One is naming things,
+
+01:19:41.360 --> 01:19:42.880
+naming your variables, naming your
+
+01:19:42.880 --> 01:19:45.280
+functions, naming your classes. And the
+
+01:19:45.280 --> 01:19:47.679
+second one is cache invalidation. And
+
+01:19:47.679 --> 01:19:50.640
+that is not an exaggeration. If you have
+
+01:19:50.640 --> 01:19:53.440
+personally implemented multi-layer
+
+01:19:53.440 --> 01:19:55.199
+caching in your system, cache
+
+01:19:55.199 --> 01:19:58.000
+invalidation is a very difficult problem
+
+01:19:58.000 --> 01:20:00.640
+because of the fact that it touches upon
+
+01:20:00.640 --> 01:20:02.320
+so many layers starting from your
+
+01:20:02.320 --> 01:20:05.760
+servers to CDNs, your client's browsers
+
+01:20:05.760 --> 01:20:08.000
+and whatever comes between that things
+
+01:20:08.000 --> 01:20:10.800
+like reverse proxy and all these things
+
+01:20:10.800 --> 01:20:13.760
+when the actual data for example in our
+
+01:20:13.760 --> 01:20:17.280
+case when the result of this particular
+
+01:20:17.280 --> 01:20:19.440
+complex query which we were running
+
+01:20:19.440 --> 01:20:22.080
+through SQL on top of our database. This
+
+01:20:22.080 --> 01:20:23.679
+data, this underlying data actually
+
+01:20:23.679 --> 01:20:26.800
+changes. We cannot serve the same old
+
+01:20:26.800 --> 01:20:29.199
+cached data anymore. We have to
+
+01:20:29.199 --> 01:20:31.840
+invalidate that cache somehow and
+
+01:20:31.840 --> 01:20:35.199
+keeping this cache data in sync with our
+
+01:20:35.199 --> 01:20:36.719
+original data which lives in our
+
+01:20:36.719 --> 01:20:38.960
+database. That is the difficult problem
+
+01:20:38.960 --> 01:20:40.960
+that we are talking about. So in order
+
+01:20:40.960 --> 01:20:44.159
+to deal with cache invalidation, we have
+
+01:20:44.159 --> 01:20:46.080
+primarily two techniques that we
+
+01:20:46.080 --> 01:20:47.920
+regularly use. The first one is
+
+01:20:47.920 --> 01:20:50.960
+timebased expiration and the second one
+
+01:20:50.960 --> 01:20:53.920
+is event based invalidation. First one
+
+01:20:53.920 --> 01:20:55.440
+is time based invalidation and second
+
+01:20:55.440 --> 01:20:57.600
+one is event based invalidation. Time
+
+01:20:57.600 --> 01:20:59.440
+based invalidation is pretty
+
+01:20:59.440 --> 01:21:02.320
+straightforward. We decide beforehand
+
+01:21:02.320 --> 01:21:05.920
+that we want to keep this cache valid
+
+01:21:05.920 --> 01:21:08.480
+for this amount of time. Let's say for 5
+
+01:21:08.480 --> 01:21:11.280
+minutes or 10 minutes. After this amount
+
+01:21:11.280 --> 01:21:14.080
+of time, this cache should expire and
+
+01:21:14.080 --> 01:21:16.400
+the next time a new request comes, we
+
+01:21:16.400 --> 01:21:18.320
+should consult with the original source
+
+01:21:18.320 --> 01:21:20.400
+of data instead of taking the cash data.
+
+01:21:20.400 --> 01:21:22.159
+That's what we mean by time based
+
+01:21:22.159 --> 01:21:24.640
+invalidation. But of course the problem
+
+01:21:24.640 --> 01:21:27.199
+here with time based invalidation is
+
+01:21:27.199 --> 01:21:30.000
+figuring out the optimal amount of time
+
+01:21:30.000 --> 01:21:32.159
+for our expiration for our automatic
+
+01:21:32.159 --> 01:21:34.880
+expiration which depends on our users
+
+01:21:34.880 --> 01:21:38.000
+access patterns the frequency with which
+
+01:21:38.000 --> 01:21:40.960
+our API is hit and that again differs
+
+01:21:40.960 --> 01:21:42.960
+from endpoint to endpoint and from
+
+01:21:42.960 --> 01:21:45.040
+service to service. So we have to take
+
+01:21:45.040 --> 01:21:46.960
+into account a lot of these things
+
+01:21:46.960 --> 01:21:49.360
+before deciding on the optimal amount of
+
+01:21:49.360 --> 01:21:52.080
+time for automatic cache invalidation.
+
+01:21:52.080 --> 01:21:54.239
+The second technique that we have is
+
+01:21:54.239 --> 01:21:57.520
+event based invalidation. This one is
+
+01:21:57.520 --> 01:21:59.679
+much more simpler. This basically means
+
+01:21:59.679 --> 01:22:02.800
+that every time we make a change to our
+
+01:22:02.800 --> 01:22:05.280
+original data, for example, let's say we
+
+01:22:05.280 --> 01:22:08.560
+were caching the result of a user's
+
+01:22:08.560 --> 01:22:11.440
+profile. So every time an update
+
+01:22:11.440 --> 01:22:14.080
+operation happens on top of this user's
+
+01:22:14.080 --> 01:22:16.080
+profile every time the user updates
+
+01:22:16.080 --> 01:22:18.719
+their name their email or any kind of
+
+01:22:18.719 --> 01:22:21.679
+preference in that same endpoint in that
+
+01:22:21.679 --> 01:22:24.320
+same handler code after updating the
+
+01:22:24.320 --> 01:22:27.120
+user's data in our database we go ahead
+
+01:22:27.120 --> 01:22:30.239
+and we invalidate this cache or we just
+
+01:22:30.239 --> 01:22:32.400
+delete this cache. So the next time we
+
+01:22:32.400 --> 01:22:35.120
+hit the get endpoint for getting our
+
+01:22:35.120 --> 01:22:37.840
+user profile, we'll check if there is a
+
+01:22:37.840 --> 01:22:40.320
+cache entry for this user's profile. And
+
+01:22:40.320 --> 01:22:42.400
+since we have already deleted this cache
+
+01:22:42.400 --> 01:22:43.920
+entry since there was an update
+
+01:22:43.920 --> 01:22:46.239
+operation on top of user's profile, we
+
+01:22:46.239 --> 01:22:48.320
+do not find a cached entry. And because
+
+01:22:48.320 --> 01:22:50.560
+of that, we consult our original source
+
+01:22:50.560 --> 01:22:52.239
+which is a database and we fetch the
+
+01:22:52.239 --> 01:22:54.320
+user's details from the database and
+
+01:22:54.320 --> 01:22:56.560
+return it in the response. And this way
+
+01:22:56.560 --> 01:22:59.679
+we do not have to guess. We do not have
+
+01:22:59.679 --> 01:23:01.920
+to predict the optimal amount of time
+
+01:23:01.920 --> 01:23:04.880
+for automatic invalidation and we know
+
+01:23:04.880 --> 01:23:07.040
+exactly at what point we need to
+
+01:23:07.040 --> 01:23:09.520
+invalidate the cache. But another small
+
+01:23:09.520 --> 01:23:12.239
+problem with this is at your at code
+
+01:23:12.239 --> 01:23:15.520
+level at every instance where you are
+
+01:23:15.520 --> 01:23:18.000
+updating your user's profile data you
+
+01:23:18.000 --> 01:23:20.719
+have to remember to also invalidate your
+
+01:23:20.719 --> 01:23:22.560
+cache since there is no automatic
+
+01:23:22.560 --> 01:23:25.920
+expiry. If you forget even one instance
+
+01:23:25.920 --> 01:23:28.560
+where you are not invalidating the cache
+
+01:23:28.560 --> 01:23:30.719
+then there is a risk of showing stale
+
+01:23:30.719 --> 01:23:33.040
+data to your user. So both of these
+
+01:23:33.040 --> 01:23:35.840
+methods have their pros and cons. That's
+
+01:23:35.840 --> 01:23:38.800
+about the problem of cache invalidation.
+
+01:23:38.800 --> 01:23:41.600
+Now talking about caching where does
+
+01:23:41.600 --> 01:23:44.000
+your cache actually live? What is the
+
+01:23:44.000 --> 01:23:45.840
+location of your cache? Now here there
+
+01:23:45.840 --> 01:23:48.719
+are two options. The first one is called
+
+01:23:48.719 --> 01:23:51.760
+local caching and the second one is
+
+01:23:51.760 --> 01:23:53.920
+distributed caching. Local caching
+
+01:23:53.920 --> 01:23:56.639
+basically means that instead of storing
+
+01:23:56.639 --> 01:24:00.080
+your cache in any external service, you
+
+01:24:00.080 --> 01:24:02.000
+create a data structure, something like
+
+01:24:02.000 --> 01:24:05.280
+a dictionary or a map and you cache
+
+01:24:05.280 --> 01:24:07.280
+whatever values that you want to cache
+
+01:24:07.280 --> 01:24:09.280
+inside that map and you keep that in
+
+01:24:09.280 --> 01:24:11.280
+your own server's memory. But the
+
+01:24:11.280 --> 01:24:13.600
+problem with that is if you have 10
+
+01:24:13.600 --> 01:24:15.920
+instances of your server, each server
+
+01:24:15.920 --> 01:24:18.639
+will hold a map which will maintain its
+
+01:24:18.639 --> 01:24:21.600
+own local cache. Now there are 10
+
+01:24:21.600 --> 01:24:24.159
+different server instances and for each
+
+01:24:24.159 --> 01:24:27.280
+server there is a copy of it own local
+
+01:24:27.280 --> 01:24:30.080
+cache. Now you have the problem of cache
+
+01:24:30.080 --> 01:24:32.400
+inconsistency between all these 10
+
+01:24:32.400 --> 01:24:34.560
+servers. When we say distributed
+
+01:24:34.560 --> 01:24:37.120
+caching, what do we mean by using an
+
+01:24:37.120 --> 01:24:39.600
+external service something like radius
+
+01:24:39.600 --> 01:24:42.159
+or memcached whatever external service
+
+01:24:42.159 --> 01:24:44.639
+that you typically use? There is also
+
+01:24:44.639 --> 01:24:47.120
+the modern option which is called Valky.
+
+01:24:47.120 --> 01:24:49.920
+The advantage of using a distributed
+
+01:24:49.920 --> 01:24:52.560
+caching service or an external caching
+
+01:24:52.560 --> 01:24:55.040
+services. Now even if you have 10
+
+01:24:55.040 --> 01:24:57.360
+instances of your server, all of them
+
+01:24:57.360 --> 01:24:59.920
+are communicating with the same caching
+
+01:24:59.920 --> 01:25:02.880
+server, right? So you don't have the
+
+01:25:02.880 --> 01:25:05.440
+problem of cache inconsistency anymore.
+
+01:25:05.440 --> 01:25:09.520
+But the con here is getting the value of
+
+01:25:09.520 --> 01:25:12.239
+cache now requires a network round. The
+
+01:25:12.239 --> 01:25:14.880
+distance between this and this can cause
+
+01:25:14.880 --> 01:25:17.120
+some amount of latency here. When it is
+
+01:25:17.120 --> 01:25:19.199
+in memory caching, it is almost instant.
+
+01:25:19.199 --> 01:25:21.760
+We are talking about 2 to 3 milliseconds
+
+01:25:21.760 --> 01:25:24.880
+of latency depending on how large your
+
+01:25:24.880 --> 01:25:26.560
+payload is and what kind of
+
+01:25:26.560 --> 01:25:28.560
+serialization that you use. But when
+
+01:25:28.560 --> 01:25:31.040
+there is a network roundtrip involved,
+
+01:25:31.040 --> 01:25:33.120
+even if it is an internal network, we
+
+01:25:33.120 --> 01:25:35.120
+are still talking about 50 mconds of
+
+01:25:35.120 --> 01:25:37.840
+latency at least. So what many systems
+
+01:25:37.840 --> 01:25:40.800
+use, they use what we call as tiered
+
+01:25:40.800 --> 01:25:44.080
+caching, a small local cache for the
+
+01:25:44.080 --> 01:25:46.400
+hottest data. And by hottest data we
+
+01:25:46.400 --> 01:25:48.719
+mean the data that is of course this
+
+01:25:48.719 --> 01:25:51.280
+will differ depending on what kind of
+
+01:25:51.280 --> 01:25:53.199
+caching algorithm that you're using
+
+01:25:53.199 --> 01:25:55.520
+whether you are taking into account the
+
+01:25:55.520 --> 01:25:58.159
+last used value or the most frequently
+
+01:25:58.159 --> 01:26:00.800
+used value as a but the hottest data is
+
+01:26:00.800 --> 01:26:03.360
+in the sense the data that is in demand
+
+01:26:03.360 --> 01:26:06.400
+the most that is kept in the local cache
+
+01:26:06.400 --> 01:26:09.840
+and as an upstream server to that we
+
+01:26:09.840 --> 01:26:11.679
+have our distributed cache something
+
+01:26:11.679 --> 01:26:14.639
+like radius. So when some function, some
+
+01:26:14.639 --> 01:26:16.800
+request needs some kind of data, it
+
+01:26:16.800 --> 01:26:19.199
+first goes to the local cache, checks if
+
+01:26:19.199 --> 01:26:21.520
+the local cache has it or not, and then
+
+01:26:21.520 --> 01:26:23.600
+it goes to the global cache or the
+
+01:26:23.600 --> 01:26:26.080
+external cache. And depending on the
+
+01:26:26.080 --> 01:26:28.400
+request configuration, depending on our
+
+01:26:28.400 --> 01:26:30.800
+algorithms configuration, after it
+
+01:26:30.800 --> 01:26:33.760
+fetches the cached item from our global
+
+01:26:33.760 --> 01:26:36.239
+cache, it can decide whether to store
+
+01:26:36.239 --> 01:26:38.560
+that value in our local cache or not
+
+01:26:38.560 --> 01:26:41.280
+depending on how hot that data is.
+
+01:26:41.280 --> 01:26:43.360
+Another important thing when talking
+
+01:26:43.360 --> 01:26:46.239
+about caching is the caching patterns.
+
+01:26:46.239 --> 01:26:48.239
+Primarily we use three kinds of
+
+01:26:48.239 --> 01:26:51.120
+patterns. Cash aside, right through then
+
+01:26:51.120 --> 01:26:53.920
+right behind. Caching pattern basically
+
+01:26:53.920 --> 01:26:56.880
+means that at what point do we actually
+
+01:26:56.880 --> 01:26:59.280
+go ahead and cache the data? How do we
+
+01:26:59.280 --> 01:27:02.239
+decide which pattern that we should use?
+
+01:27:02.239 --> 01:27:04.400
+And to answer that question over the
+
+01:27:04.400 --> 01:27:06.400
+time people have come up with different
+
+01:27:06.400 --> 01:27:08.480
+different techniques and depending on
+
+01:27:08.480 --> 01:27:11.360
+what kind of access pattern that your
+
+01:27:11.360 --> 01:27:13.280
+application has, what kind of access
+
+01:27:13.280 --> 01:27:15.520
+pattern that your users have and what
+
+01:27:15.520 --> 01:27:17.679
+kind of access pattern that that
+
+01:27:17.679 --> 01:27:20.159
+particular endpoint has, you will end up
+
+01:27:20.159 --> 01:27:23.040
+using either of these three or more
+
+01:27:23.040 --> 01:27:24.960
+caching patterns. Now the first one
+
+01:27:24.960 --> 01:27:27.920
+which is the cash aside pattern. This is
+
+01:27:27.920 --> 01:27:30.560
+the mostly used pattern. This is the
+
+01:27:30.560 --> 01:27:32.639
+pattern that we implement even if we
+
+01:27:32.639 --> 01:27:34.880
+don't know that this is the name of that
+
+01:27:34.880 --> 01:27:36.400
+pattern which is the cash aside pattern
+
+01:27:36.400 --> 01:27:38.560
+which basically means that let's say we
+
+01:27:38.560 --> 01:27:40.960
+have our database here there is a
+
+01:27:40.960 --> 01:27:43.760
+complex query that need to run for our
+
+01:27:43.760 --> 01:27:47.600
+endpoint which is / users/ user ids in
+
+01:27:47.600 --> 01:27:49.679
+this case two. So the request comes
+
+01:27:49.679 --> 01:27:52.000
+first it checks our caching layer let's
+
+01:27:52.000 --> 01:27:55.280
+say this is our caching layer. First, it
+
+01:27:55.280 --> 01:27:58.320
+checks if the result of this user's
+
+01:27:58.320 --> 01:28:01.360
+profile is inside our cache or not. If
+
+01:28:01.360 --> 01:28:03.840
+it is found inside the cache, then it is
+
+01:28:03.840 --> 01:28:05.920
+returned as a response immediately. If
+
+01:28:05.920 --> 01:28:08.320
+it does not find it in the cache, then
+
+01:28:08.320 --> 01:28:10.560
+it consults our database. It runs this
+
+01:28:10.560 --> 01:28:12.960
+complex query, finds the result, saves
+
+01:28:12.960 --> 01:28:15.440
+it in the cache, and then finally
+
+01:28:15.440 --> 01:28:17.440
+returns the response. Similarly, when
+
+01:28:17.440 --> 01:28:19.666
+some kind of update operation happens
+
+01:28:19.666 --> 01:28:21.920
+[clears throat] on this user, our
+
+01:28:21.920 --> 01:28:24.560
+application code explicitly goes ahead
+
+01:28:24.560 --> 01:28:27.040
+and deletes that particular cache entry
+
+01:28:27.040 --> 01:28:29.440
+or invalidates that particular cache
+
+01:28:29.440 --> 01:28:31.440
+entry so that the next time a new
+
+01:28:31.440 --> 01:28:34.400
+request comes for the get endpoint of
+
+01:28:34.400 --> 01:28:36.320
+our users, it does not find a cache
+
+01:28:36.320 --> 01:28:38.320
+entry so that it goes to the database
+
+01:28:38.320 --> 01:28:40.880
+and finds fresh data so that we never
+
+01:28:40.880 --> 01:28:44.080
+end up serving stale data to our users.
+
+01:28:44.080 --> 01:28:46.239
+This whole pattern is called the cache
+
+01:28:46.239 --> 01:28:48.560
+aside pattern or the lazy loading
+
+01:28:48.560 --> 01:28:51.520
+pattern is the mostly used pattern in
+
+01:28:51.520 --> 01:28:53.440
+backend engineering and also the most
+
+01:28:53.440 --> 01:28:56.000
+intuitive pattern. Same when we say
+
+01:28:56.000 --> 01:28:58.639
+write to it means that instead of
+
+01:28:58.639 --> 01:29:01.040
+invalidating or deleting the entry in
+
+01:29:01.040 --> 01:29:03.280
+our cache every time a user's
+
+01:29:03.280 --> 01:29:05.120
+information is updated in our database
+
+01:29:05.120 --> 01:29:06.880
+what happens every time a write
+
+01:29:06.880 --> 01:29:09.840
+operation is completed on our database
+
+01:29:09.840 --> 01:29:12.320
+what we do instead of just updating the
+
+01:29:12.320 --> 01:29:14.560
+database and invalidating our cache this
+
+01:29:14.560 --> 01:29:17.040
+pattern updates both the cache and the
+
+01:29:17.040 --> 01:29:19.360
+database at the same time. So instead of
+
+01:29:19.360 --> 01:29:21.440
+invalidating it just updates the cache
+
+01:29:21.440 --> 01:29:23.760
+entry and that's why we call it write
+
+01:29:23.760 --> 01:29:26.480
+through cache. The advantage of this is
+
+01:29:26.480 --> 01:29:28.960
+obviously there is never a cache miss.
+
+01:29:28.960 --> 01:29:31.760
+We are always going to find a cache
+
+01:29:31.760 --> 01:29:34.560
+entry for our users profile details. But
+
+01:29:34.560 --> 01:29:37.040
+the disadvantage for this is our write
+
+01:29:37.040 --> 01:29:39.840
+operation takes a few milliseconds more
+
+01:29:39.840 --> 01:29:42.080
+because we need to write to our database
+
+01:29:42.080 --> 01:29:44.639
+and to our caching layer at the same
+
+01:29:44.639 --> 01:29:46.639
+time before we can return a successful
+
+01:29:46.639 --> 01:29:49.760
+response. And finally we have write
+
+01:29:49.760 --> 01:29:52.400
+behind. This takes a clever approach
+
+01:29:52.400 --> 01:29:54.560
+since in the earlier approach there was
+
+01:29:54.560 --> 01:29:56.800
+the problem of latency because we had to
+
+01:29:56.800 --> 01:29:59.199
+write both to our database layer and our
+
+01:29:59.199 --> 01:30:00.880
+caching layer before we returned a
+
+01:30:00.880 --> 01:30:03.440
+successful response. What happens in the
+
+01:30:03.440 --> 01:30:05.520
+write behind pattern is whenever there
+
+01:30:05.520 --> 01:30:07.199
+is an update operation in this case
+
+01:30:07.199 --> 01:30:09.199
+let's say we are updating the name of
+
+01:30:09.199 --> 01:30:11.679
+the user. So instead of updating both
+
+01:30:11.679 --> 01:30:13.679
+the database and our caching layer, what
+
+01:30:13.679 --> 01:30:15.679
+we do? We update our caching layer.
+
+01:30:15.679 --> 01:30:17.920
+Since updating any kind of operation on
+
+01:30:17.920 --> 01:30:20.719
+our caching layer is extremely fast, we
+
+01:30:20.719 --> 01:30:23.040
+finish this operation and return a
+
+01:30:23.040 --> 01:30:25.440
+successful response and asynchronously
+
+01:30:25.440 --> 01:30:27.920
+update the value in our database. Now
+
+01:30:27.920 --> 01:30:30.800
+with this pattern, we can mitigate the
+
+01:30:30.800 --> 01:30:33.199
+risk of latency of updating both the
+
+01:30:33.199 --> 01:30:35.280
+database and the caching layer. But the
+
+01:30:35.280 --> 01:30:37.280
+problem with this is if for some reason
+
+01:30:37.280 --> 01:30:40.080
+our database operation fails. Now our
+
+01:30:40.080 --> 01:30:42.320
+caching layer and our database layer are
+
+01:30:42.320 --> 01:30:44.880
+in inconsistent state. So those are a
+
+01:30:44.880 --> 01:30:47.520
+few caching patterns that you should be
+
+01:30:47.520 --> 01:30:50.080
+aware of while thinking about scaling
+
+01:30:50.080 --> 01:30:53.760
+and performance. One last topic that we
+
+01:30:53.760 --> 01:30:56.239
+should cover under the caching section
+
+01:30:56.239 --> 01:30:59.840
+is the number which we call as cash hit
+
+01:30:59.840 --> 01:31:02.560
+rate. This particular metric basically
+
+01:31:02.560 --> 01:31:05.760
+says that what percentage of your
+
+01:31:05.760 --> 01:31:09.280
+requests are successfully able to get
+
+01:31:09.280 --> 01:31:11.199
+the information that they want from our
+
+01:31:11.199 --> 01:31:13.760
+caching layer and how many of them are
+
+01:31:13.760 --> 01:31:15.600
+not able to get that information and
+
+01:31:15.600 --> 01:31:17.360
+they have to consult the original
+
+01:31:17.360 --> 01:31:20.880
+source. If you say you have 90% cache it
+
+01:31:20.880 --> 01:31:24.080
+rate, it means that 90% of your requests
+
+01:31:24.080 --> 01:31:27.280
+are able to successfully get a response
+
+01:31:27.280 --> 01:31:29.760
+from the caching layer and only 10% of
+
+01:31:29.760 --> 01:31:32.800
+the requests have to get to the original
+
+01:31:32.800 --> 01:31:34.880
+source which is our database since they
+
+01:31:34.880 --> 01:31:37.120
+did not find the response that they were
+
+01:31:37.120 --> 01:31:39.120
+looking for from the caching layer. Of
+
+01:31:39.120 --> 01:31:41.920
+course, 90% is a very good cach rate for
+
+01:31:41.920 --> 01:31:44.480
+a system. If you have very low cash
+
+01:31:44.480 --> 01:31:46.960
+rate, if you have cash rate of something
+
+01:31:46.960 --> 01:31:49.760
+like 20%. It means that even though you
+
+01:31:49.760 --> 01:31:51.760
+have implemented a caching layer, but
+
+01:31:51.760 --> 01:31:54.560
+your caching algorithm or your caching
+
+01:31:54.560 --> 01:31:56.400
+pattern, there is an issue somewhere
+
+01:31:56.400 --> 01:31:58.800
+that you need to find and fix. So what
+
+01:31:58.800 --> 01:32:00.960
+are the factors that actually affect our
+
+01:32:00.960 --> 01:32:03.679
+cached ratio? Some of the important ones
+
+01:32:03.679 --> 01:32:07.360
+are first is your TTL, the automatic
+
+01:32:07.360 --> 01:32:10.239
+expiry property that we set on our cash
+
+01:32:10.239 --> 01:32:13.760
+entries. If you have a very large TTL
+
+01:32:13.760 --> 01:32:15.920
+then that will in turn affect your cash
+
+01:32:15.920 --> 01:32:20.000
+at leio because since a lot of items are
+
+01:32:20.000 --> 01:32:22.080
+living in your cash for a long time
+
+01:32:22.080 --> 01:32:24.719
+there is a good chance that they will
+
+01:32:24.719 --> 01:32:26.880
+get a hit sometime in the future. But
+
+01:32:26.880 --> 01:32:29.440
+with a large TTL there is also the risk
+
+01:32:29.440 --> 01:32:31.920
+of stailness. If you set a very large
+
+01:32:31.920 --> 01:32:34.080
+TTL let's say something like 7 days then
+
+01:32:34.080 --> 01:32:36.080
+that completely defeats the purpose of
+
+01:32:36.080 --> 01:32:38.320
+setting a TTL in the first place. Now
+
+01:32:38.320 --> 01:32:40.400
+you have to actively fight the problem
+
+01:32:40.400 --> 01:32:42.880
+of stailness. The second factor for your
+
+01:32:42.880 --> 01:32:46.239
+cache it rate is the cache size. This
+
+01:32:46.239 --> 01:32:48.639
+matters because the larger your memory
+
+01:32:48.639 --> 01:32:51.760
+is the larger your caches size is the
+
+01:32:51.760 --> 01:32:53.840
+more amount of data that it can hold and
+
+01:32:53.840 --> 01:32:56.400
+the more amount of hit that it can take
+
+01:32:56.400 --> 01:32:59.040
+right it is pretty obvious. Third is
+
+01:32:59.040 --> 01:33:02.320
+your data access patterns. If you don't
+
+01:33:02.320 --> 01:33:04.719
+understand which endpoints of your
+
+01:33:04.719 --> 01:33:06.480
+application of your back end are
+
+01:33:06.480 --> 01:33:09.440
+frequently accessed and at what time
+
+01:33:09.440 --> 01:33:11.360
+these endpoints are frequently accessed
+
+01:33:11.360 --> 01:33:14.159
+basically if you don't understand your
+
+01:33:14.159 --> 01:33:17.040
+users behavior then your caching
+
+01:33:17.040 --> 01:33:18.719
+algorithm your caching patterns your
+
+01:33:18.719 --> 01:33:21.120
+caching strategy is not going to work
+
+01:33:21.120 --> 01:33:23.600
+and you will not see a very good cash
+
+01:33:23.600 --> 01:33:26.159
+hit ratio something like 80% or 70%.
+
+01:33:26.159 --> 01:33:28.159
+Since you don't understand your users
+
+01:33:28.159 --> 01:33:31.040
+and the cash hit ratio directly depends
+
+01:33:31.040 --> 01:33:33.280
+on how deeply you understand the
+
+01:33:33.280 --> 01:33:35.280
+behavior of your platform at least the
+
+01:33:35.280 --> 01:33:37.600
+behavior of your users or their access
+
+01:33:37.600 --> 01:33:40.000
+patterns. So that is another factor that
+
+01:33:40.000 --> 01:33:42.639
+affects your cachid ratio and that's all
+
+01:33:42.639 --> 01:33:45.760
+about caching. Now moving on, let's talk
+
+01:33:45.760 --> 01:33:48.480
+a little bit about scaling directly
+
+01:33:48.480 --> 01:33:50.800
+instead of all the factors that affect
+
+01:33:50.800 --> 01:33:52.880
+scaling. Let's talk directly about
+
+01:33:52.880 --> 01:33:55.840
+scaling a little bit. Since this is a
+
+01:33:55.840 --> 01:33:58.400
+video about scaling and performance
+
+01:33:58.400 --> 01:34:01.600
+literally we have to talk about the the
+
+01:34:01.600 --> 01:34:04.719
+obvious parts the standard textbook
+
+01:34:04.719 --> 01:34:07.199
+answers of scaling which is vertical
+
+01:34:07.199 --> 01:34:09.600
+scaling and horizontal scaling. Now to
+
+01:34:09.600 --> 01:34:12.320
+reach there the primary question that
+
+01:34:12.320 --> 01:34:16.159
+leads us there is your application runs
+
+01:34:16.159 --> 01:34:19.520
+on top of servers and as your traffic
+
+01:34:19.520 --> 01:34:22.560
+grows as your user base grows those
+
+01:34:22.560 --> 01:34:25.040
+servers and the resources that these
+
+01:34:25.040 --> 01:34:27.040
+servers have they start becoming
+
+01:34:27.040 --> 01:34:29.600
+insufficient and over the time you'll
+
+01:34:29.600 --> 01:34:32.239
+need more and more and more capacity. So
+
+01:34:32.239 --> 01:34:34.159
+how do you actually get it? To answer
+
+01:34:34.159 --> 01:34:36.000
+this particular question, how do you get
+
+01:34:36.000 --> 01:34:38.080
+more and more capacity? That's where we
+
+01:34:38.080 --> 01:34:40.480
+have come up with these two broad
+
+01:34:40.480 --> 01:34:43.120
+categories of scaling. So there are two
+
+01:34:43.120 --> 01:34:45.440
+fundamental approaches of scaling. The
+
+01:34:45.440 --> 01:34:48.320
+first one is vertical scaling. Second
+
+01:34:48.320 --> 01:34:51.840
+one is horizontal scaling. Now vertical
+
+01:34:51.840 --> 01:34:55.600
+scaling, this is also called as scaling
+
+01:34:55.600 --> 01:34:59.199
+up. So you can imagine it as scaling up
+
+01:34:59.199 --> 01:35:01.360
+in the sense increasing the height of
+
+01:35:01.360 --> 01:35:03.360
+your server or making your server more
+
+01:35:03.360 --> 01:35:05.280
+and more powerful. So that is one
+
+01:35:05.280 --> 01:35:07.920
+intuitive way of imagining vertical
+
+01:35:07.920 --> 01:35:09.920
+scaling which basically means that you
+
+01:35:09.920 --> 01:35:12.480
+take your old server and in order to
+
+01:35:12.480 --> 01:35:14.639
+make that a little more powerful you
+
+01:35:14.639 --> 01:35:16.880
+replace that with a bigger server with a
+
+01:35:16.880 --> 01:35:18.719
+little more powerful server literally.
+
+01:35:18.719 --> 01:35:21.120
+And how do you do that? using a couple
+
+01:35:21.120 --> 01:35:23.840
+of obvious hardware upgrades. First,
+
+01:35:23.840 --> 01:35:26.239
+CPU. You can go ahead and add more and
+
+01:35:26.239 --> 01:35:30.560
+more cores 2 4 8 etc. Second, memory,
+
+01:35:30.560 --> 01:35:33.199
+which means your random access memory
+
+01:35:33.199 --> 01:35:35.199
+and your primary memory, whatever you
+
+01:35:35.199 --> 01:35:38.239
+call it, the fastest kind of memory. You
+
+01:35:38.239 --> 01:35:40.480
+go ahead and add more and more memory to
+
+01:35:40.480 --> 01:35:42.719
+it. So, initially, if it was 2 GB, you
+
+01:35:42.719 --> 01:35:45.679
+make it 4 GB, then 8 GB, then 16, then
+
+01:35:45.679 --> 01:35:48.480
+28, 32, whatever your server's needs
+
+01:35:48.480 --> 01:35:50.960
+are. Third, you can also scale it up by
+
+01:35:50.960 --> 01:35:54.239
+storage. If previously you had 30 GB of
+
+01:35:54.239 --> 01:35:57.520
+storage, you make it 300 GB, then 1 DB
+
+01:35:57.520 --> 01:36:00.320
+and so on. Fourth is the network card.
+
+01:36:00.320 --> 01:36:02.080
+Of course, in storage, you can also go
+
+01:36:02.080 --> 01:36:05.760
+ahead with SSDs, NVM SSDs, etc., which
+
+01:36:05.760 --> 01:36:08.400
+offer a much faster access time with
+
+01:36:08.400 --> 01:36:10.719
+modern technologies. And lastly, the
+
+01:36:10.719 --> 01:36:13.199
+network card, the modern network cards
+
+01:36:13.199 --> 01:36:16.480
+which offer 10 Gbps and all which will
+
+01:36:16.480 --> 01:36:19.360
+offer you more capability to handle
+
+01:36:19.360 --> 01:36:22.560
+internet traffic. Now the beauty of
+
+01:36:22.560 --> 01:36:25.280
+vertical scaling or just adding more and
+
+01:36:25.280 --> 01:36:27.760
+more power to your server is its
+
+01:36:27.760 --> 01:36:30.880
+simplicity and the intuitiveness. Your
+
+01:36:30.880 --> 01:36:32.960
+architecture, your systems architecture,
+
+01:36:32.960 --> 01:36:35.520
+your your backends architecture, it does
+
+01:36:35.520 --> 01:36:37.840
+not change at all. You don't have to
+
+01:36:37.840 --> 01:36:40.080
+think about statelessness and all this
+
+01:36:40.080 --> 01:36:42.159
+different code level stuff. Just go
+
+01:36:42.159 --> 01:36:44.080
+ahead and upgrade your machine. As
+
+01:36:44.080 --> 01:36:45.840
+simple as that. Your code does not
+
+01:36:45.840 --> 01:36:49.360
+change. And a server with twice as many
+
+01:36:49.360 --> 01:36:51.920
+CPUs as compared to before can handle
+
+01:36:51.920 --> 01:36:54.080
+roughly twice as many requests. Right?
+
+01:36:54.080 --> 01:36:56.400
+That's just simple math. Same for the
+
+01:36:56.400 --> 01:36:58.960
+memory. A server with twice as much RAM
+
+01:36:58.960 --> 01:37:02.159
+can cache in local twice as much data.
+
+01:37:02.159 --> 01:37:03.760
+Right? everything you can just go ahead
+
+01:37:03.760 --> 01:37:06.480
+and multiply with two. Your capacity is
+
+01:37:06.480 --> 01:37:08.560
+literally multiplied by two depending on
+
+01:37:08.560 --> 01:37:10.560
+how you are upgrading. If you are if you
+
+01:37:10.560 --> 01:37:13.920
+had 16 GB of RAM and you made it 32GB,
+
+01:37:13.920 --> 01:37:16.960
+now we can say your caching capacity has
+
+01:37:16.960 --> 01:37:19.199
+been increased the multiple of two. And
+
+01:37:19.199 --> 01:37:22.560
+for this simplicity and the
+
+01:37:22.560 --> 01:37:25.360
+intuitiveness for a lot of applications,
+
+01:37:25.360 --> 01:37:27.440
+vertical scaling makes a lot of sense.
+
+01:37:27.440 --> 01:37:29.760
+And even if you take a look at it
+
+01:37:29.760 --> 01:37:32.800
+economically, a server with twice as
+
+01:37:32.800 --> 01:37:35.760
+much power typically costs less than two
+
+01:37:35.760 --> 01:37:39.040
+servers of half of its size. And on top
+
+01:37:39.040 --> 01:37:42.000
+of that, you also avoid the operational
+
+01:37:42.000 --> 01:37:44.639
+overhead of managing multiple machines
+
+01:37:44.639 --> 01:37:47.199
+with things like security, backup and
+
+01:37:47.199 --> 01:37:49.440
+maintenance, configuring load balancers
+
+01:37:49.440 --> 01:37:51.280
+and handling distributed state. There is
+
+01:37:51.280 --> 01:37:53.920
+a lot of complexity when we are going to
+
+01:37:53.920 --> 01:37:55.920
+talk about horizontal scaling or adding
+
+01:37:55.920 --> 01:37:58.080
+more instances to your server. Now the
+
+01:37:58.080 --> 01:38:00.880
+question is if vertical scaling is so
+
+01:38:00.880 --> 01:38:04.159
+simple and it is so intuitive why is not
+
+01:38:04.159 --> 01:38:05.760
+every company doing this? Why is not
+
+01:38:05.760 --> 01:38:08.560
+every single engineer is doing it? And
+
+01:38:08.560 --> 01:38:11.440
+the answer to that is vertical scaling
+
+01:38:11.440 --> 01:38:14.560
+has hard limits. What kind of limits?
+
+01:38:14.560 --> 01:38:18.159
+limits because no matter how much money
+
+01:38:18.159 --> 01:38:20.480
+that you spend there is always going to
+
+01:38:20.480 --> 01:38:23.840
+be a ceiling on how powerful a machine
+
+01:38:23.840 --> 01:38:26.880
+can be and that ceiling is at the
+
+01:38:26.880 --> 01:38:29.119
+hardware level because cloud providers
+
+01:38:29.119 --> 01:38:32.480
+even if you take a look at GCP or
+
+01:38:32.480 --> 01:38:34.560
+digital ocean whatever that you're using
+
+01:38:34.560 --> 01:38:37.119
+they do offer very large instances
+
+01:38:37.119 --> 01:38:40.159
+depending on your use case but at some
+
+01:38:40.159 --> 01:38:42.719
+point you are going to reach the biggest
+
+01:38:42.719 --> 01:38:45.040
+machine that they offer with let's say
+
+01:38:45.040 --> 01:38:47.520
+32 cores or whatever the biggest machine
+
+01:38:47.520 --> 01:38:49.679
+of Aless is and what do you do after
+
+01:38:49.679 --> 01:38:52.960
+that if you need more capacity if you're
+
+01:38:52.960 --> 01:38:54.639
+getting more user traffic if you're
+
+01:38:54.639 --> 01:38:56.800
+getting more requirements to scale even
+
+01:38:56.800 --> 01:38:59.040
+after that what do you do you cannot
+
+01:38:59.040 --> 01:39:01.520
+scale vertically any further there is a
+
+01:39:01.520 --> 01:39:03.760
+hard limit and you have already hit that
+
+01:39:03.760 --> 01:39:06.320
+limit the second thing the first thing
+
+01:39:06.320 --> 01:39:08.880
+is the hard limit the second thing is
+
+01:39:08.880 --> 01:39:12.560
+the single point of failure which means
+
+01:39:12.560 --> 01:39:16.480
+that if one very powerful server with 32
+
+01:39:16.480 --> 01:39:20.960
+cores with 96 GB of RAM you have a very
+
+01:39:20.960 --> 01:39:23.440
+powerful a beast of a machine but if
+
+01:39:23.440 --> 01:39:25.840
+your server crashes for some reason
+
+01:39:25.840 --> 01:39:28.159
+maybe it is a a dependency related issue
+
+01:39:28.159 --> 01:39:30.560
+or some kind of issue servers crash
+
+01:39:30.560 --> 01:39:32.880
+every day for a lot of reasons so let's
+
+01:39:32.880 --> 01:39:35.199
+say this vertical server that you have
+
+01:39:35.199 --> 01:39:37.679
+which is very powerful in itself but it
+
+01:39:37.679 --> 01:39:40.560
+crashes for some reason and for that
+
+01:39:40.560 --> 01:39:42.719
+whole window let's say your application
+
+01:39:42.719 --> 01:39:45.760
+crashed for 2 hours when you are not
+
+01:39:45.760 --> 01:39:48.639
+available. For those 2 hours, your
+
+01:39:48.639 --> 01:39:50.880
+application, your platform is completely
+
+01:39:50.880 --> 01:39:52.800
+unavailable. Your service is completely
+
+01:39:52.800 --> 01:39:55.760
+unavailable. Of course, you can mitigate
+
+01:39:55.760 --> 01:39:58.480
+this particular risk of unavailability
+
+01:39:58.480 --> 01:40:00.960
+with things like standby servers or
+
+01:40:00.960 --> 01:40:03.760
+automatic failovers. But still the fact
+
+01:40:03.760 --> 01:40:06.880
+remains that one single server does not
+
+01:40:06.880 --> 01:40:09.280
+matter how powerful, it creates this
+
+01:40:09.280 --> 01:40:11.679
+risk of single point of failure. And the
+
+01:40:11.679 --> 01:40:15.119
+last thing is no geoic
+
+01:40:15.119 --> 01:40:16.880
+distribution which means that even
+
+01:40:16.880 --> 01:40:19.679
+though your server has 32 cores 96 GB of
+
+01:40:19.679 --> 01:40:22.400
+RAM but let's say your server resides in
+
+01:40:22.400 --> 01:40:26.320
+USA and 40% of your user base is in
+
+01:40:26.320 --> 01:40:29.679
+India what happens then 40% of your user
+
+01:40:29.679 --> 01:40:32.560
+base they experience increased amount of
+
+01:40:32.560 --> 01:40:35.199
+latency as compared to the 60% of your
+
+01:40:35.199 --> 01:40:37.360
+user base. Even though this is one of
+
+01:40:37.360 --> 01:40:39.520
+the major chunks of your user base,
+
+01:40:39.520 --> 01:40:41.760
+since you have a single server which is
+
+01:40:41.760 --> 01:40:43.760
+a vertical server, even though a very
+
+01:40:43.760 --> 01:40:46.159
+powerful server, you cannot do anything
+
+01:40:46.159 --> 01:40:49.520
+to decrease this latency that your users
+
+01:40:49.520 --> 01:40:51.760
+regularly experience. Because of all
+
+01:40:51.760 --> 01:40:53.360
+these things, even though vertical
+
+01:40:53.360 --> 01:40:55.440
+scaling makes a lot of sense, vertical
+
+01:40:55.440 --> 01:40:57.760
+scaling is very intuitive and it is very
+
+01:40:57.760 --> 01:41:00.159
+simple. does not require any kind of
+
+01:41:00.159 --> 01:41:02.000
+programming complexity, core level
+
+01:41:02.000 --> 01:41:04.480
+complexity or management maintenance
+
+01:41:04.480 --> 01:41:06.639
+level complexity. There are major
+
+01:41:06.639 --> 01:41:09.040
+disadvantages here. That's why the
+
+01:41:09.040 --> 01:41:12.400
+majority of the tech community or
+
+01:41:12.400 --> 01:41:15.119
+companies have moved towards the other
+
+01:41:15.119 --> 01:41:18.000
+solution of scaling which is horizontal
+
+01:41:18.000 --> 01:41:20.480
+scaling which takes the completely
+
+01:41:20.480 --> 01:41:22.480
+different approach. Instead of taking
+
+01:41:22.480 --> 01:41:24.639
+one machine and adding more and more and
+
+01:41:24.639 --> 01:41:27.119
+more powerful to that machine, making it
+
+01:41:27.119 --> 01:41:29.360
+scale vertically, what horizontal
+
+01:41:29.360 --> 01:41:31.280
+scaling does, instead of instead of
+
+01:41:31.280 --> 01:41:33.520
+adding more and more powerful servers by
+
+01:41:33.520 --> 01:41:35.679
+replacing the existing servers, we just
+
+01:41:35.679 --> 01:41:39.520
+add more instances, more counts of that
+
+01:41:39.520 --> 01:41:41.679
+same server horizontally, which means
+
+01:41:41.679 --> 01:41:44.560
+all these servers work together to cater
+
+01:41:44.560 --> 01:41:47.040
+to our growing user traffic. Instead of
+
+01:41:47.040 --> 01:41:49.600
+one powerful machine serving all your
+
+01:41:49.600 --> 01:41:53.119
+user base, you have multiple mediumsized
+
+01:41:53.119 --> 01:41:55.119
+medium powerful machine serving your
+
+01:41:55.119 --> 01:41:57.440
+whole user base. There are also some
+
+01:41:57.440 --> 01:41:59.920
+very clear theoretical advantages here.
+
+01:41:59.920 --> 01:42:01.679
+And I say theoretical for a reason.
+
+01:42:01.679 --> 01:42:03.280
+We'll come back to this. One of the
+
+01:42:03.280 --> 01:42:05.360
+theoretical advantage, the mathematical
+
+01:42:05.360 --> 01:42:08.560
+advantage is if one server can take,000
+
+01:42:08.560 --> 01:42:11.119
+requests per second, then if you have
+
+01:42:11.119 --> 01:42:12.880
+five servers, then you have the
+
+01:42:12.880 --> 01:42:15.440
+capability to take 5,000 requests per
+
+01:42:15.440 --> 01:42:17.360
+second. one of the clear wins, one of
+
+01:42:17.360 --> 01:42:19.360
+the clear advantages of horizontal
+
+01:42:19.360 --> 01:42:22.400
+scaling. Same way if suddenly you have a
+
+01:42:22.400 --> 01:42:24.719
+big campaign coming, then the only thing
+
+01:42:24.719 --> 01:42:26.880
+that you have to do is add more number
+
+01:42:26.880 --> 01:42:29.040
+of servers or more number of instances.
+
+01:42:29.040 --> 01:42:31.040
+If you need more, just keep adding, keep
+
+01:42:31.040 --> 01:42:33.119
+adding, keep adding. You can just keep
+
+01:42:33.119 --> 01:42:35.360
+scaling horizontally as much as
+
+01:42:35.360 --> 01:42:37.920
+possible. You never ever hit a hard
+
+01:42:37.920 --> 01:42:40.560
+limit because there is no limit on how
+
+01:42:40.560 --> 01:42:43.600
+many servers that you can configure to
+
+01:42:43.600 --> 01:42:46.560
+work together to serve your user base or
+
+01:42:46.560 --> 01:42:49.119
+your user traffic. The other advantage
+
+01:42:49.119 --> 01:42:52.239
+is the redundancy which means that if
+
+01:42:52.239 --> 01:42:55.119
+one of your server fails then it has no
+
+01:42:55.119 --> 01:42:57.360
+effect on your user traffic. Your
+
+01:42:57.360 --> 01:42:59.520
+services do not stop because whatever
+
+01:42:59.520 --> 01:43:01.600
+user traffic that you have at that
+
+01:43:01.600 --> 01:43:04.000
+moment they get equally distributed
+
+01:43:04.000 --> 01:43:05.920
+among all the other service all the
+
+01:43:05.920 --> 01:43:08.000
+other instances that are available. Even
+
+01:43:08.000 --> 01:43:10.560
+though one of your instance go down
+
+01:43:10.560 --> 01:43:13.040
+there are other instances to take its
+
+01:43:13.040 --> 01:43:15.760
+place to serve to your traffic. Third
+
+01:43:15.760 --> 01:43:17.440
+thing which was one of the major
+
+01:43:17.440 --> 01:43:20.400
+disadvantage of vertical scaling was
+
+01:43:20.400 --> 01:43:23.760
+again geographic distribution. Since you
+
+01:43:23.760 --> 01:43:26.239
+are just adding more and more servers to
+
+01:43:26.239 --> 01:43:28.239
+your stack horizontally, what you can
+
+01:43:28.239 --> 01:43:30.719
+do, you can add all these instances from
+
+01:43:30.719 --> 01:43:32.719
+different different geographic locations
+
+01:43:32.719 --> 01:43:35.440
+and they can together form a network and
+
+01:43:35.440 --> 01:43:38.080
+using some technology something like a
+
+01:43:38.080 --> 01:43:40.159
+load balancer which we'll talk about in
+
+01:43:40.159 --> 01:43:42.320
+a little bit which will take a request
+
+01:43:42.320 --> 01:43:45.119
+and depending on the user's location it
+
+01:43:45.119 --> 01:43:47.119
+will pass that request to the nearest
+
+01:43:47.119 --> 01:43:50.400
+server. And because of this setup, you
+
+01:43:50.400 --> 01:43:53.760
+can have minimum amount of latency in
+
+01:43:53.760 --> 01:43:55.840
+serving your users. That is another
+
+01:43:55.840 --> 01:43:58.400
+clear win for horizontal scaling. Now
+
+01:43:58.400 --> 01:44:01.280
+coming to the disadvantages. Of course,
+
+01:44:01.280 --> 01:44:04.000
+there cannot be only pros and pros of
+
+01:44:04.000 --> 01:44:05.600
+horizontal scaling. If that was the
+
+01:44:05.600 --> 01:44:08.000
+case, then we wouldn't have even
+
+01:44:08.000 --> 01:44:10.719
+mentioned the existence of vertical
+
+01:44:10.719 --> 01:44:12.639
+scaling, right? Everyone would have just
+
+01:44:12.639 --> 01:44:14.560
+gone and implemented horizontal scaling.
+
+01:44:14.560 --> 01:44:17.199
+Now the disadvantages of horizontal
+
+01:44:17.199 --> 01:44:20.560
+scaling lies in its complexity. The same
+
+01:44:20.560 --> 01:44:22.800
+complexity that vertical scaling
+
+01:44:22.800 --> 01:44:25.440
+completely avoids. One of the primary
+
+01:44:25.440 --> 01:44:27.440
+question the one of the first questions
+
+01:44:27.440 --> 01:44:29.920
+that you have the moment you start
+
+01:44:29.920 --> 01:44:32.080
+adding one more instance of your server
+
+01:44:32.080 --> 01:44:33.840
+or two more instant or 10 more instance
+
+01:44:33.840 --> 01:44:36.880
+is how do you distribute the requests
+
+01:44:36.880 --> 01:44:38.960
+among all your servers. What you need?
+
+01:44:38.960 --> 01:44:42.320
+You need some kind of a load balancer.
+
+01:44:42.320 --> 01:44:45.280
+Now that is introduction of a completely
+
+01:44:45.280 --> 01:44:47.840
+new component, a completely new element
+
+01:44:47.840 --> 01:44:49.679
+in your stack, in your network stack, in
+
+01:44:49.679 --> 01:44:51.679
+your infrastructure stack. And the
+
+01:44:51.679 --> 01:44:54.400
+addition of a new element means that
+
+01:44:54.400 --> 01:44:56.560
+addition of more complexity in your
+
+01:44:56.560 --> 01:44:58.719
+infrastructure. So by using a load
+
+01:44:58.719 --> 01:45:00.960
+balancer, you can distribute the traffic
+
+01:45:00.960 --> 01:45:02.960
+among all your servers. Now that you
+
+01:45:02.960 --> 01:45:04.880
+have a load balancer, you also need to
+
+01:45:04.880 --> 01:45:07.440
+choose what kind of load balancing
+
+01:45:07.440 --> 01:45:10.080
+algorithm that you want to go with,
+
+01:45:10.080 --> 01:45:11.760
+right? Another decision that you have to
+
+01:45:11.760 --> 01:45:13.280
+make, another choice that you have to
+
+01:45:13.280 --> 01:45:15.679
+make. Then the next question is how do
+
+01:45:15.679 --> 01:45:18.080
+you keep all your servers in sync? For
+
+01:45:18.080 --> 01:45:21.199
+example, if the user updates, the user
+
+01:45:21.199 --> 01:45:24.400
+goes ahead and updates its name in
+
+01:45:24.400 --> 01:45:27.440
+server one, then how does the server two
+
+01:45:27.440 --> 01:45:30.239
+know that there was an update for the
+
+01:45:30.239 --> 01:45:32.719
+user in server one? Next question is
+
+01:45:32.719 --> 01:45:34.880
+what happens when the network the
+
+01:45:34.880 --> 01:45:36.960
+network that keeps all these servers
+
+01:45:36.960 --> 01:45:39.199
+connected that enables all these servers
+
+01:45:39.199 --> 01:45:41.600
+to communicate with each other. What
+
+01:45:41.600 --> 01:45:43.920
+happens when this network fails? How do
+
+01:45:43.920 --> 01:45:45.760
+these servers communicate with each
+
+01:45:45.760 --> 01:45:48.239
+other? And in turn, what if they start
+
+01:45:48.239 --> 01:45:50.639
+making conflicting decisions? Since this
+
+01:45:50.639 --> 01:45:52.800
+communication medium failed, they will
+
+01:45:52.800 --> 01:45:54.719
+start making decisions which might be
+
+01:45:54.719 --> 01:45:56.960
+redundant with the other server or it
+
+01:45:56.960 --> 01:45:58.480
+might be conflicting with the other
+
+01:45:58.480 --> 01:46:01.520
+server. or what happens when you have
+
+01:46:01.520 --> 01:46:03.600
+let's say three server instances and one
+
+01:46:03.600 --> 01:46:06.239
+of the server instances dies. How do you
+
+01:46:06.239 --> 01:46:08.800
+know that this particular server is not
+
+01:46:08.800 --> 01:46:11.360
+available anymore and how do you pick
+
+01:46:11.360 --> 01:46:13.520
+that particular incident and how do you
+
+01:46:13.520 --> 01:46:15.679
+decide at what point we need to route
+
+01:46:15.679 --> 01:46:18.239
+the request to these two servers and
+
+01:46:18.239 --> 01:46:20.480
+stop routing the request to this server
+
+01:46:20.480 --> 01:46:22.800
+and how do you decide at what point we
+
+01:46:22.800 --> 01:46:24.880
+need to start routing the request back
+
+01:46:24.880 --> 01:46:27.280
+to this server the moment it starts
+
+01:46:27.280 --> 01:46:29.199
+coming online. That is another question
+
+01:46:29.199 --> 01:46:31.280
+that you might ask. Of course, all these
+
+01:46:31.280 --> 01:46:33.520
+questions that I mentioned here, all of
+
+01:46:33.520 --> 01:46:35.600
+them have answers. We have already
+
+01:46:35.600 --> 01:46:37.760
+figured out the answers to all these
+
+01:46:37.760 --> 01:46:40.239
+questions. But all these answers are
+
+01:46:40.239 --> 01:46:43.600
+complex and they involve some amount of
+
+01:46:43.600 --> 01:46:46.480
+tradeoff because we are talking about
+
+01:46:46.480 --> 01:46:48.159
+distributed computing here. We are
+
+01:46:48.159 --> 01:46:50.719
+talking about distributed systems and
+
+01:46:50.719 --> 01:46:53.920
+distributed systems they do not really
+
+01:46:53.920 --> 01:46:56.480
+get rid of problems for us. they just
+
+01:46:56.480 --> 01:46:59.040
+transform one set of problem to a
+
+01:46:59.040 --> 01:47:00.880
+completely different set of problems by
+
+01:47:00.880 --> 01:47:03.119
+making a certain amount of trade-off and
+
+01:47:03.119 --> 01:47:06.159
+sometimes these new set of problems are
+
+01:47:06.159 --> 01:47:09.040
+more favorable to us as compared to the
+
+01:47:09.040 --> 01:47:11.199
+original set of problems and that's why
+
+01:47:11.199 --> 01:47:13.199
+original set of problems and sometimes
+
+01:47:13.199 --> 01:47:15.840
+the original set of problems are more
+
+01:47:15.840 --> 01:47:18.239
+solvable as compared to the new set of
+
+01:47:18.239 --> 01:47:21.840
+problems and using this comparison of
+
+01:47:21.840 --> 01:47:24.000
+which set of problems that you want to
+
+01:47:24.000 --> 01:47:26.320
+deal with which set of questions that
+
+01:47:26.320 --> 01:47:29.280
+you want to answer.

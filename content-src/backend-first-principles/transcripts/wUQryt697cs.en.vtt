@@ -1,0 +1,3268 @@
+WEBVTT
+
+00:00:00.080 --> 00:00:02.000
+At this point, you have built a fairly
+
+00:00:02.000 --> 00:00:04.319
+complete back end authentication,
+
+00:00:04.319 --> 00:00:05.920
+database handler, services,
+
+00:00:05.920 --> 00:00:08.880
+repositories, caching, background jobs,
+
+00:00:08.880 --> 00:00:11.599
+and in the last two videos also object
+
+00:00:11.599 --> 00:00:15.120
+storage. And through all of it, every
+
+00:00:15.120 --> 00:00:17.920
+single thing our back end has ever done
+
+00:00:17.920 --> 00:00:21.199
+has followed exactly one shape, which is
+
+00:00:21.199 --> 00:00:23.840
+the browser asks a question and the
+
+00:00:23.840 --> 00:00:26.560
+server answers it. Now, let's talk about
+
+00:00:26.560 --> 00:00:29.519
+another requirement. Since we are
+
+00:00:29.519 --> 00:00:32.800
+building from a product angle and it's a
+
+00:00:32.800 --> 00:00:35.760
+fairly ordinary one. We have a task
+
+00:00:35.760 --> 00:00:37.520
+management application. Let's say you
+
+00:00:37.520 --> 00:00:41.280
+build that and two people are looking at
+
+00:00:41.280 --> 00:00:44.879
+the same board and one of them drags a
+
+00:00:44.879 --> 00:00:49.440
+task from to-do to in progress and the
+
+00:00:49.440 --> 00:00:51.360
+other person sitting somewhere else in
+
+00:00:51.360 --> 00:00:55.280
+the world should see the task move live.
+
+00:00:55.280 --> 00:00:58.320
+not on the page refresh, not on
+
+00:00:58.320 --> 00:01:02.559
+navigation but live. And the moment you
+
+00:01:02.559 --> 00:01:05.439
+start thinking about how to implement
+
+00:01:05.439 --> 00:01:08.320
+this feature, I mean without having the
+
+00:01:08.320 --> 00:01:10.240
+knowledge of how to implement this the
+
+00:01:10.240 --> 00:01:12.000
+right way, all the tools that are
+
+00:01:12.000 --> 00:01:14.880
+available to us, all the technologies,
+
+00:01:14.880 --> 00:01:18.159
+but if you just think about it without
+
+00:01:18.159 --> 00:01:20.960
+any prior knowledge, then one limitation
+
+00:01:20.960 --> 00:01:24.479
+that you'll quickly realize is this one.
+
+00:01:24.479 --> 00:01:27.840
+So far whatever we have been doing it's
+
+00:01:27.840 --> 00:01:30.159
+always have been the case that the
+
+00:01:30.159 --> 00:01:32.640
+client initiates the conversation. The
+
+00:01:32.640 --> 00:01:35.280
+client starts the communication. The
+
+00:01:35.280 --> 00:01:38.720
+server cannot start the communication.
+
+00:01:38.720 --> 00:01:43.759
+It has no mechanism to speak first. It
+
+00:01:43.759 --> 00:01:46.399
+can only reply to something the browser
+
+00:01:46.399 --> 00:01:50.079
+has already asked for or it can hold a
+
+00:01:50.079 --> 00:01:53.360
+communication for a long time but the
+
+00:01:53.360 --> 00:01:56.079
+starting itself it cannot do and I said
+
+00:01:56.079 --> 00:02:00.079
+this in video five in the H video that
+
+00:02:00.079 --> 00:02:02.079
+every time the client initiates and the
+
+00:02:02.079 --> 00:02:05.680
+server responds that is the model. So at
+
+00:02:05.680 --> 00:02:08.720
+any point if the server has some news
+
+00:02:08.720 --> 00:02:11.440
+some information which the browser has
+
+00:02:11.440 --> 00:02:14.400
+not explicitly asked for then there is
+
+00:02:14.400 --> 00:02:17.680
+no way to let the information travel
+
+00:02:17.680 --> 00:02:20.080
+from server to our browser or our
+
+00:02:20.080 --> 00:02:22.800
+client. So as usual let's do the same
+
+00:02:22.800 --> 00:02:25.040
+exercise. What is the most intuitive way
+
+00:02:25.040 --> 00:02:27.760
+to go about the solution? So if the
+
+00:02:27.760 --> 00:02:31.360
+server cannot tell us when something has
+
+00:02:31.360 --> 00:02:35.440
+changed or some new information then the
+
+00:02:35.440 --> 00:02:39.680
+only way to implement that is through
+
+00:02:39.680 --> 00:02:43.120
+the client and how which is constantly
+
+00:02:43.120 --> 00:02:46.720
+asking for some information in a loop.
+
+00:02:46.720 --> 00:02:50.400
+So every 3 seconds or so the browser the
+
+00:02:50.400 --> 00:02:52.959
+client asks the server has anything
+
+00:02:52.959 --> 00:02:55.760
+changed on this particular module or
+
+00:02:55.760 --> 00:02:57.599
+let's say in this case the example was
+
+00:02:57.599 --> 00:02:59.680
+of this board this task management
+
+00:02:59.680 --> 00:03:01.680
+board. So every 3 seconds the browser
+
+00:03:01.680 --> 00:03:03.200
+will ask the server has something
+
+00:03:03.200 --> 00:03:05.519
+changed in this board this particular
+
+00:03:05.519 --> 00:03:08.159
+board that I'm looking at with the ID
+
+00:03:08.159 --> 00:03:12.000
+412 or something in the last 3 seconds
+
+00:03:12.000 --> 00:03:15.200
+and depending on the data volume most of
+
+00:03:15.200 --> 00:03:16.879
+the time the answer will be no
+
+00:03:16.879 --> 00:03:19.360
+occasionally in this case when the user
+
+00:03:19.360 --> 00:03:21.840
+has actually moved a task from one board
+
+00:03:21.840 --> 00:03:24.400
+to another then the answer will be yes
+
+00:03:24.400 --> 00:03:26.319
+something has changed then the server
+
+00:03:26.319 --> 00:03:30.000
+will send either the particular change
+
+00:03:30.000 --> 00:03:32.159
+that has happened or it will just say
+
+00:03:32.159 --> 00:03:34.000
+that okay some change has happened
+
+00:03:34.000 --> 00:03:37.280
+please refetch the whole board data and
+
+00:03:37.280 --> 00:03:39.760
+rerender the whole screen. Here we have
+
+00:03:39.760 --> 00:03:43.120
+a polling demo where we have two
+
+00:03:43.120 --> 00:03:46.400
+browsers side by side and both of them
+
+00:03:46.400 --> 00:03:48.319
+are doing the polling operation that I
+
+00:03:48.319 --> 00:03:50.400
+mentioned. they are pulling every 3
+
+00:03:50.400 --> 00:03:53.120
+seconds and as you can see from these
+
+00:03:53.120 --> 00:03:56.239
+two counters the request counter and the
+
+00:03:56.239 --> 00:03:59.200
+change counter which most of the time
+
+00:03:59.200 --> 00:04:03.200
+stays same except when let's say AAS
+
+00:04:03.200 --> 00:04:06.319
+browser it moved one task and the moment
+
+00:04:06.319 --> 00:04:09.599
+it does in the next counter of Leo's
+
+00:04:09.599 --> 00:04:12.319
+browser the unchanged counter does not
+
+00:04:12.319 --> 00:04:14.319
+increase it stays the same because some
+
+00:04:14.319 --> 00:04:17.199
+change happened so that request did not
+
+00:04:17.199 --> 00:04:20.400
+go to waste But other times every 3
+
+00:04:20.400 --> 00:04:23.199
+seconds the poll that is happening most
+
+00:04:23.199 --> 00:04:25.280
+of the times the request counter and the
+
+00:04:25.280 --> 00:04:27.759
+unchanged counter both go up which means
+
+00:04:27.759 --> 00:04:30.479
+that you are wasting most of your
+
+00:04:30.479 --> 00:04:33.759
+requests where no change has happened.
+
+00:04:33.759 --> 00:04:35.759
+And this whole polling setup works
+
+00:04:35.759 --> 00:04:39.280
+pinging your server every 3 seconds to
+
+00:04:39.280 --> 00:04:43.360
+ask for information. the solution works
+
+00:04:43.360 --> 00:04:45.120
+and if you have some kind of internal
+
+00:04:45.120 --> 00:04:47.120
+tooling with a few users then pulling
+
+00:04:47.120 --> 00:04:49.199
+every few seconds makes sense and is a
+
+00:04:49.199 --> 00:04:52.320
+perfectly reasonable decision for that
+
+00:04:52.320 --> 00:04:54.880
+architecture. But here since we are
+
+00:04:54.880 --> 00:04:57.680
+talking about a userfacing product front
+
+00:04:57.680 --> 00:05:00.479
+and we want to do the right solution
+
+00:05:00.479 --> 00:05:02.880
+with scales that is why we are not going
+
+00:05:02.880 --> 00:05:05.600
+to stop here. we will keep pushing the
+
+00:05:05.600 --> 00:05:08.720
+boundary of what is going to break at
+
+00:05:08.720 --> 00:05:10.720
+what level and what is the right thing
+
+00:05:10.720 --> 00:05:14.479
+to do. So the first problem that you see
+
+00:05:14.479 --> 00:05:18.320
+here that you can feel is the delay. If
+
+00:05:18.320 --> 00:05:21.680
+you poll every 3 seconds, then on
+
+00:05:21.680 --> 00:05:24.240
+average a change, whatever change
+
+00:05:24.240 --> 00:05:26.639
+happened, whether a task moved from one
+
+00:05:26.639 --> 00:05:28.880
+board to another or a task got updated
+
+00:05:28.880 --> 00:05:30.960
+or deleted, something happened, then
+
+00:05:30.960 --> 00:05:33.520
+that change waits at least 1 and a half
+
+00:05:33.520 --> 00:05:36.639
+seconds on average before the other user
+
+00:05:36.639 --> 00:05:39.360
+or any other user sees it live on their
+
+00:05:39.360 --> 00:05:42.400
+screen. Pure arithmetic. So the average
+
+00:05:42.400 --> 00:05:45.280
+delay is always going to be half of your
+
+00:05:45.280 --> 00:05:47.039
+interval, whatever interval that you're
+
+00:05:47.039 --> 00:05:49.520
+choosing. In this case it is 3 seconds.
+
+00:05:49.520 --> 00:05:52.800
+So the average delay will be around 1.5
+
+00:05:52.800 --> 00:05:55.440
+seconds. So what is the solution to
+
+00:05:55.440 --> 00:05:58.800
+that? Pull faster. Do not keep a delay
+
+00:05:58.800 --> 00:06:02.160
+which is visible to the user. Make it 1
+
+00:06:02.160 --> 00:06:05.919
+second. So let's see what is going to
+
+00:06:05.919 --> 00:06:08.400
+break when we make the polling interval
+
+00:06:08.400 --> 00:06:12.160
+to 1 second. Let's say your product is
+
+00:06:12.160 --> 00:06:14.479
+doing reasonably well in the market and
+
+00:06:14.479 --> 00:06:17.680
+you have around 10,000 people with the
+
+00:06:17.680 --> 00:06:20.800
+board open at one point. So 10,000
+
+00:06:20.800 --> 00:06:23.680
+browsers open at once. Each one is
+
+00:06:23.680 --> 00:06:26.639
+asking or each one is sending a request
+
+00:06:26.639 --> 00:06:29.759
+to your server every 3 seconds. That is
+
+00:06:29.759 --> 00:06:32.639
+3,33
+
+00:06:32.639 --> 00:06:35.199
+requests every second reaching your back
+
+00:06:35.199 --> 00:06:38.639
+end forever. And each one of those
+
+00:06:38.639 --> 00:06:41.280
+requests they are proper HTTP request
+
+00:06:41.280 --> 00:06:43.680
+which means they go through your load
+
+00:06:43.680 --> 00:06:45.440
+balancer then through your
+
+00:06:45.440 --> 00:06:48.080
+authentication middleware. So in your
+
+00:06:48.080 --> 00:06:49.520
+authentication middleware you are also
+
+00:06:49.520 --> 00:06:52.479
+validating the token and then it goes
+
+00:06:52.479 --> 00:06:54.639
+through your logging middleware. So
+
+00:06:54.639 --> 00:06:56.479
+you're also writing a log line to
+
+00:06:56.479 --> 00:06:58.160
+somewhere. Then it goes to into a
+
+00:06:58.160 --> 00:07:01.599
+service layer which does queries to the
+
+00:07:01.599 --> 00:07:04.240
+database and then in the end through
+
+00:07:04.240 --> 00:07:07.840
+serialization comes back as a output as
+
+00:07:07.840 --> 00:07:10.880
+a JSON which means 3,000 database
+
+00:07:10.880 --> 00:07:13.199
+queries per second and pretty much all
+
+00:07:13.199 --> 00:07:15.520
+of them return the same answer which is
+
+00:07:15.520 --> 00:07:18.240
+nothing has changed every time at least
+
+00:07:18.240 --> 00:07:20.720
+most of the time which means that if you
+
+00:07:20.720 --> 00:07:22.960
+drop the interval to reduce the
+
+00:07:22.960 --> 00:07:25.840
+userfacing delay to make the whole
+
+00:07:25.840 --> 00:07:29.440
+interface is snappier. That in turn
+
+00:07:29.440 --> 00:07:33.280
+makes that 10,000 requests per second.
+
+00:07:33.280 --> 00:07:34.960
+Which means you made the whole user
+
+00:07:34.960 --> 00:07:38.160
+experience three times better. But the
+
+00:07:38.160 --> 00:07:40.960
+cost, the compute or whatever resource
+
+00:07:40.960 --> 00:07:43.759
+that you are paying for it, it is now
+
+00:07:43.759 --> 00:07:46.639
+your bill that you're going to pay to
+
+00:07:46.639 --> 00:07:48.479
+your cloud infrastructure at the end of
+
+00:07:48.479 --> 00:07:50.720
+the month. That is now three times more
+
+00:07:50.720 --> 00:07:52.880
+or three times worse. Now the cost of
+
+00:07:52.880 --> 00:07:56.000
+polling scales with the number of users.
+
+00:07:56.000 --> 00:07:57.759
+It does not scale with the number of
+
+00:07:57.759 --> 00:08:01.039
+events. What does that mean? Let's say
+
+00:08:01.039 --> 00:08:03.840
+there is a board where nothing happens
+
+00:08:03.840 --> 00:08:06.240
+all day. No event is happening on that
+
+00:08:06.240 --> 00:08:09.520
+board. But still the the amount of
+
+00:08:09.520 --> 00:08:12.319
+resource that board is costing you,
+
+00:08:12.319 --> 00:08:14.080
+where nothing is happening, no event is
+
+00:08:14.080 --> 00:08:15.919
+happening, no change is happening. It is
+
+00:08:15.919 --> 00:08:19.840
+the same as a board where some event
+
+00:08:19.840 --> 00:08:22.400
+some change is happening every second
+
+00:08:22.400 --> 00:08:24.160
+which means that you're not actually
+
+00:08:24.160 --> 00:08:26.240
+paying with your resources for the
+
+00:08:26.240 --> 00:08:29.680
+actual change. You are paying for the
+
+00:08:29.680 --> 00:08:32.640
+whole communication for the requests
+
+00:08:32.640 --> 00:08:35.279
+itself which obviously feels wrong
+
+00:08:35.279 --> 00:08:38.719
+because the the thing that is bringing
+
+00:08:38.719 --> 00:08:41.200
+us value is the events itself the
+
+00:08:41.200 --> 00:08:43.839
+changes itself not the requests itself.
+
+00:08:43.839 --> 00:08:45.920
+They are just a medium and a very wrong
+
+00:08:45.920 --> 00:08:49.200
+medium in this case. Also, if your users
+
+00:08:49.200 --> 00:08:52.160
+are on a mobile phone, then every single
+
+00:08:52.160 --> 00:08:56.000
+poll that happens through a phone, it
+
+00:08:56.000 --> 00:08:58.000
+wakes something called as the radio,
+
+00:08:58.000 --> 00:09:00.000
+which is one of the most expensive thing
+
+00:09:00.000 --> 00:09:02.959
+a phone does. So because of this your
+
+00:09:02.959 --> 00:09:06.160
+polling loop your users battery and
+
+00:09:06.160 --> 00:09:08.959
+their data is both draining at a faster
+
+00:09:08.959 --> 00:09:12.640
+pace than usual for no changes at all on
+
+00:09:12.640 --> 00:09:14.880
+the board that they are looking at. So
+
+00:09:14.880 --> 00:09:16.800
+far we have realized what is the right
+
+00:09:16.800 --> 00:09:18.720
+solution for this shift which is the
+
+00:09:18.720 --> 00:09:20.720
+server should speak first which will
+
+00:09:20.720 --> 00:09:23.279
+eliminate all these problems that we are
+
+00:09:23.279 --> 00:09:26.000
+seeing here. And the second one is we
+
+00:09:26.000 --> 00:09:29.200
+should only pay with our resources for
+
+00:09:29.200 --> 00:09:32.160
+the actual changes for the actual events
+
+00:09:32.160 --> 00:09:35.600
+and not per the user the number of
+
+00:09:35.600 --> 00:09:37.680
+browsers or the number of requests.
+
+00:09:37.680 --> 00:09:40.399
+Those are just our mediums. They are not
+
+00:09:40.399 --> 00:09:43.120
+what is bringing us value. So that is
+
+00:09:43.120 --> 00:09:45.839
+why the rest of this video is going to
+
+00:09:45.839 --> 00:09:48.320
+be about that. How to achieve that
+
+00:09:48.320 --> 00:09:51.279
+result, what it looks like on the
+
+00:09:51.279 --> 00:09:54.240
+network level itself, how much does it
+
+00:09:54.240 --> 00:09:58.240
+cost on resources and any other topics
+
+00:09:58.240 --> 00:10:02.240
+around. The first idea people had was
+
+00:10:02.240 --> 00:10:05.040
+very simple which is if the server can
+
+00:10:05.040 --> 00:10:08.399
+only answer a question which was what
+
+00:10:08.399 --> 00:10:10.880
+our primary limitation with the HTTP
+
+00:10:10.880 --> 00:10:12.880
+protocol was which is a client has to
+
+00:10:12.880 --> 00:10:14.560
+initiate the communication and server
+
+00:10:14.560 --> 00:10:17.600
+can only reply back. So since that is
+
+00:10:17.600 --> 00:10:21.279
+our constraint then the solution people
+
+00:10:21.279 --> 00:10:23.760
+came up to solve this whole real-time
+
+00:10:23.760 --> 00:10:27.360
+thing is ask a question and let the
+
+00:10:27.360 --> 00:10:30.240
+server take its time before answering.
+
+00:10:30.240 --> 00:10:32.640
+That's the whole shape of the very
+
+00:10:32.640 --> 00:10:35.200
+simple initial solution and in technical
+
+00:10:35.200 --> 00:10:37.680
+term we call it as long polling where
+
+00:10:37.680 --> 00:10:39.839
+what happens the browser sends a request
+
+00:10:39.839 --> 00:10:42.160
+and the server does not reply
+
+00:10:42.160 --> 00:10:45.120
+immediately. It holds that request open
+
+00:10:45.120 --> 00:10:47.839
+the request open by not sending a
+
+00:10:47.839 --> 00:10:50.720
+response back immediately sometimes for
+
+00:10:50.720 --> 00:10:53.839
+a minute just waiting. The moment
+
+00:10:53.839 --> 00:10:55.920
+something happens, some kind of change
+
+00:10:55.920 --> 00:10:59.839
+happens, it writes the response for that
+
+00:10:59.839 --> 00:11:02.320
+change with some information and sends
+
+00:11:02.320 --> 00:11:03.920
+the response back and that request
+
+00:11:03.920 --> 00:11:06.640
+closes. The browser gets that
+
+00:11:06.640 --> 00:11:09.360
+immediately and then it starts another
+
+00:11:09.360 --> 00:11:12.720
+request, another cycle of long polling.
+
+00:11:12.720 --> 00:11:14.399
+And if you see it is actually written
+
+00:11:14.399 --> 00:11:17.760
+down in RFC 6202
+
+00:11:17.760 --> 00:11:20.320
+along with all the things that is wrong
+
+00:11:20.320 --> 00:11:23.920
+with the solution. But to summarize the
+
+00:11:23.920 --> 00:11:27.279
+the the reason this solution is wrong is
+
+00:11:27.279 --> 00:11:30.240
+the gap that happens there after the
+
+00:11:30.240 --> 00:11:33.279
+server answers the browser has to
+
+00:11:33.279 --> 00:11:35.680
+process the whole response then open a
+
+00:11:35.680 --> 00:11:38.320
+fresh request to the server and during
+
+00:11:38.320 --> 00:11:41.120
+that whole window the server has no
+
+00:11:41.120 --> 00:11:43.519
+connection to you and according to this
+
+00:11:43.519 --> 00:11:46.800
+RFC the average latency is about one
+
+00:11:46.800 --> 00:11:49.839
+network transit but if you look at the
+
+00:11:49.839 --> 00:11:51.839
+worst case scenario it is more than
+
+00:11:51.839 --> 00:11:55.760
+three because of that gap thing. So the
+
+00:11:55.760 --> 00:11:59.600
+long polling solution it works and for a
+
+00:11:59.600 --> 00:12:02.399
+lot of years people used it to solve the
+
+00:12:02.399 --> 00:12:05.600
+real-time problem but eventually we had
+
+00:12:05.600 --> 00:12:08.720
+to move on from it to the next idea and
+
+00:12:08.720 --> 00:12:10.959
+what that next idea is this is a little
+
+00:12:10.959 --> 00:12:14.079
+cleverer than the previous one which is
+
+00:12:14.079 --> 00:12:16.320
+this whole thing happens we are doing
+
+00:12:16.320 --> 00:12:18.240
+this long polling but what if the
+
+00:12:18.240 --> 00:12:22.160
+response just never ends right clients
+
+00:12:22.160 --> 00:12:24.160
+starts a request the browser starts a
+
+00:12:24.160 --> 00:12:25.120
+request
+
+00:12:25.120 --> 00:12:28.480
+and waits. That's it. Whenever something
+
+00:12:28.480 --> 00:12:30.880
+happens, the server keeps sending it,
+
+00:12:30.880 --> 00:12:33.920
+but it does not close that request. It
+
+00:12:33.920 --> 00:12:36.880
+just holds that request open and keeps
+
+00:12:36.880 --> 00:12:39.200
+sending data through that medium. That
+
+00:12:39.200 --> 00:12:41.440
+is exactly what we call as server send
+
+00:12:41.440 --> 00:12:46.240
+events. The browser makes a very normal
+
+00:12:46.240 --> 00:12:49.760
+ordinary looking HTTP get request. The
+
+00:12:49.760 --> 00:12:53.040
+server replies with the status 200 with
+
+00:12:53.040 --> 00:12:55.440
+an extra header of content type which
+
+00:12:55.440 --> 00:13:00.720
+has text /event dashream. Then it simply
+
+00:13:00.720 --> 00:13:04.000
+just does not close that connection that
+
+00:13:04.000 --> 00:13:06.800
+the client has opened. Every time it
+
+00:13:06.800 --> 00:13:09.360
+wants to send some information, it just
+
+00:13:09.360 --> 00:13:11.600
+writes a little bit of text in the same
+
+00:13:11.600 --> 00:13:13.920
+connection, sends it back to the client,
+
+00:13:13.920 --> 00:13:16.639
+and that connection is kept open
+
+00:13:16.639 --> 00:13:19.680
+forever. And by forever we mean as long
+
+00:13:19.680 --> 00:13:21.920
+as the browser is still there, the tab
+
+00:13:21.920 --> 00:13:23.680
+is still there. The moment the tab
+
+00:13:23.680 --> 00:13:25.519
+closes or the browser closes or some
+
+00:13:25.519 --> 00:13:27.360
+network connection happens from the
+
+00:13:27.360 --> 00:13:28.959
+client side, then of course the request
+
+00:13:28.959 --> 00:13:30.720
+will be closed. And depending on the
+
+00:13:30.720 --> 00:13:33.680
+retry mechanism or reload mechanism on
+
+00:13:33.680 --> 00:13:35.519
+the client side, the request will be
+
+00:13:35.519 --> 00:13:39.279
+opened again. But if the client is open,
+
+00:13:39.279 --> 00:13:41.760
+if the client is working, if our
+
+00:13:41.760 --> 00:13:44.399
+platform is open on the browser side,
+
+00:13:44.399 --> 00:13:46.399
+then there will always be a connection
+
+00:13:46.399 --> 00:13:49.200
+to the server for this whole
+
+00:13:49.200 --> 00:13:51.440
+communication thing. That is the whole
+
+00:13:51.440 --> 00:13:53.680
+idea. And the interesting part is it is
+
+00:13:53.680 --> 00:13:56.880
+not a different protocol. It is still on
+
+00:13:56.880 --> 00:14:00.000
+top of HTTP. It still uses the HTTP
+
+00:14:00.000 --> 00:14:02.639
+header and the response body for all
+
+00:14:02.639 --> 00:14:05.279
+kinds of communication. And here as you
+
+00:14:05.279 --> 00:14:08.399
+can see we are starting a s request
+
+00:14:08.399 --> 00:14:11.440
+since we are using call to act as a
+
+00:14:11.440 --> 00:14:13.600
+client and communicating with this
+
+00:14:13.600 --> 00:14:16.240
+server that is running on our local and
+
+00:14:16.240 --> 00:14:18.240
+we are starting an http request and we
+
+00:14:18.240 --> 00:14:20.480
+are predeclaring that uh we are
+
+00:14:20.480 --> 00:14:23.440
+accepting the text event stream data
+
+00:14:23.440 --> 00:14:26.079
+then the moment we start with the / ai/
+
+00:14:26.079 --> 00:14:28.560
+event where whatever endpoint the server
+
+00:14:28.560 --> 00:14:31.760
+is listening to start this connection
+
+00:14:31.760 --> 00:14:33.920
+then we start getting all these events.
+
+00:14:33.920 --> 00:14:36.320
+that you can see each event here has an
+
+00:14:36.320 --> 00:14:39.440
+ID has the event name itself which is
+
+00:14:39.440 --> 00:14:42.320
+like task move task deleted task created
+
+00:14:42.320 --> 00:14:45.760
+etc and then the data itself so that the
+
+00:14:45.760 --> 00:14:48.639
+client the front end can take that data
+
+00:14:48.639 --> 00:14:51.360
+and directly render it on the screen by
+
+00:14:51.360 --> 00:14:53.600
+inserting a new card or something and
+
+00:14:53.600 --> 00:14:56.399
+the reason we are adding this ID here so
+
+00:14:56.399 --> 00:14:59.120
+that if at some point the connection got
+
+00:14:59.120 --> 00:15:01.760
+closed or something or the tab was
+
+00:15:01.760 --> 00:15:04.000
+refreshed or closed something happened
+
+00:15:04.000 --> 00:15:06.399
+then the client can save this last ID
+
+00:15:06.399 --> 00:15:08.800
+and it can send it back to the server
+
+00:15:08.800 --> 00:15:10.880
+that okay this is the ID of the last
+
+00:15:10.880 --> 00:15:13.120
+event that I received so send me all the
+
+00:15:13.120 --> 00:15:16.240
+events since then instantly so that it
+
+00:15:16.240 --> 00:15:19.040
+can render all the changes on the screen
+
+00:15:19.040 --> 00:15:21.760
+there won't be any delay while it tries
+
+00:15:21.760 --> 00:15:24.160
+to catch up to the server there is also
+
+00:15:24.160 --> 00:15:27.120
+one more field called retry and that is
+
+00:15:27.120 --> 00:15:28.880
+used by the server so that it can tell
+
+00:15:28.880 --> 00:15:31.839
+the browser how long to wait before
+
+00:15:31.839 --> 00:15:34.480
+doing the whole reconnection thing and
+
+00:15:34.480 --> 00:15:36.399
+this is the whole specification of the
+
+00:15:36.399 --> 00:15:39.600
+format of server send events just four
+
+00:15:39.600 --> 00:15:42.079
+fields that we are seeing here now
+
+00:15:42.079 --> 00:15:44.959
+because the server send events this
+
+00:15:44.959 --> 00:15:47.760
+whole protocol is in the edge standard
+
+00:15:47.760 --> 00:15:50.560
+the browser itself implements the
+
+00:15:50.560 --> 00:15:52.639
+reconnection for you if the connection
+
+00:15:52.639 --> 00:15:55.360
+drops the browser waits and reconnects
+
+00:15:55.360 --> 00:15:57.759
+on its own you don't really have to
+
+00:15:57.759 --> 00:16:01.360
+write an extra code for that and when it
+
+00:16:01.360 --> 00:16:03.839
+reconnects it sends a header called last
+
+00:16:03.839 --> 00:16:06.320
+event ID that I just mentioned which
+
+00:16:06.320 --> 00:16:08.720
+carries the ID of the last event it
+
+00:16:08.720 --> 00:16:11.040
+received. The browser itself your code
+
+00:16:11.040 --> 00:16:13.360
+does not have to do that. Now people who
+
+00:16:13.360 --> 00:16:15.680
+are familiar with all the options that
+
+00:16:15.680 --> 00:16:18.000
+are available for realtime systems which
+
+00:16:18.000 --> 00:16:20.560
+is the most famous one that is
+
+00:16:20.560 --> 00:16:22.800
+websockets because of that some people
+
+00:16:22.800 --> 00:16:25.440
+think that server send events is like an
+
+00:16:25.440 --> 00:16:28.480
+inferior version or some kind of toy
+
+00:16:28.480 --> 00:16:30.639
+implementation in front of the actual
+
+00:16:30.639 --> 00:16:33.120
+architecture which is websockets which
+
+00:16:33.120 --> 00:16:35.759
+is not true. If you look at Uber's push
+
+00:16:35.759 --> 00:16:38.800
+platform which tells a driver about a
+
+00:16:38.800 --> 00:16:42.399
+trip that itself was built on server
+
+00:16:42.399 --> 00:16:45.519
+sent events. Similarly, if you look at
+
+00:16:45.519 --> 00:16:48.160
+LinkedIn's instant messaging feature
+
+00:16:48.160 --> 00:16:50.240
+which also has these typing indicators
+
+00:16:50.240 --> 00:16:53.680
+and read receipts, they also used server
+
+00:16:53.680 --> 00:16:56.000
+sent events. And the reason is since it
+
+00:16:56.000 --> 00:16:58.880
+is all they did not have to think about
+
+00:16:58.880 --> 00:17:00.240
+compatibility between different
+
+00:17:00.240 --> 00:17:03.199
+different devices and environments. It
+
+00:17:03.199 --> 00:17:05.679
+just worked everywhere. And in this era
+
+00:17:05.679 --> 00:17:08.400
+of agentic coding, all of us pretty much
+
+00:17:08.400 --> 00:17:10.959
+use different different kinds of CLI
+
+00:17:10.959 --> 00:17:13.679
+tools for interacting with our agents.
+
+00:17:13.679 --> 00:17:16.160
+And every single large language model,
+
+00:17:16.160 --> 00:17:19.600
+LLM model that we use, its API streams
+
+00:17:19.600 --> 00:17:23.280
+all its tokens to your client either to
+
+00:17:23.280 --> 00:17:26.240
+your CLI, to your browser, whatever
+
+00:17:26.240 --> 00:17:28.799
+using server sent events. So when you're
+
+00:17:28.799 --> 00:17:32.559
+watching that uh text being streamed one
+
+00:17:32.559 --> 00:17:35.039
+token at a time, one word at a time,
+
+00:17:35.039 --> 00:17:37.360
+that is exactly that data field that we
+
+00:17:37.360 --> 00:17:39.919
+just saw in the demo that is being
+
+00:17:39.919 --> 00:17:45.039
+rendered. So service and events is not a
+
+00:17:45.039 --> 00:17:47.679
+inferior implementation. It has its
+
+00:17:47.679 --> 00:17:52.320
+uses. just have to see where exactly
+
+00:17:52.320 --> 00:17:54.720
+server send events fits in your
+
+00:17:54.720 --> 00:17:57.039
+architecture and where do you need
+
+00:17:57.039 --> 00:17:58.960
+something more powerful which we'll
+
+00:17:58.960 --> 00:18:03.520
+cover soon. So server send events gives
+
+00:18:03.520 --> 00:18:05.760
+us the whole server speaking first
+
+00:18:05.760 --> 00:18:08.640
+capability over plain HTTP and on top of
+
+00:18:08.640 --> 00:18:11.520
+that we also have browsers uh natively
+
+00:18:11.520 --> 00:18:14.799
+supporting reconnection and resuming any
+
+00:18:14.799 --> 00:18:18.160
+connection related errors. So what is
+
+00:18:18.160 --> 00:18:20.799
+the limitation here? Why are we still
+
+00:18:20.799 --> 00:18:23.120
+trying to look for a better solution?
+
+00:18:23.120 --> 00:18:25.440
+Which is the name itself? If you look at
+
+00:18:25.440 --> 00:18:28.080
+the name server send events, what that
+
+00:18:28.080 --> 00:18:31.280
+means is it is one direction only. The
+
+00:18:31.280 --> 00:18:34.320
+server can talk all day like constantly.
+
+00:18:34.320 --> 00:18:36.000
+It can keep sending all the information
+
+00:18:36.000 --> 00:18:39.679
+it wants to browser to our client. But
+
+00:18:39.679 --> 00:18:42.240
+if the browser wants to communicate
+
+00:18:42.240 --> 00:18:45.120
+something to the server using the same
+
+00:18:45.120 --> 00:18:47.600
+connection or using the same real-time
+
+00:18:47.600 --> 00:18:51.200
+connection, it cannot. For example, in a
+
+00:18:51.200 --> 00:18:53.600
+task management app, if the user drags a
+
+00:18:53.600 --> 00:18:56.960
+task and it wants to let the server know
+
+00:18:56.960 --> 00:18:58.559
+about this information, that is going to
+
+00:18:58.559 --> 00:19:01.280
+be a separate post request that cannot
+
+00:19:01.280 --> 00:19:04.080
+share the same connection. And for a lot
+
+00:19:04.080 --> 00:19:06.880
+of features, for a lot of products, that
+
+00:19:06.880 --> 00:19:10.160
+is a completely fine architecture. But
+
+00:19:10.160 --> 00:19:11.600
+in this case, since we are trying to
+
+00:19:11.600 --> 00:19:13.760
+learn about all the options and what is
+
+00:19:13.760 --> 00:19:16.880
+the best option for our this feature,
+
+00:19:16.880 --> 00:19:19.520
+which is the live board feature, we want
+
+00:19:19.520 --> 00:19:22.320
+both directions on one connection. And
+
+00:19:22.320 --> 00:19:25.760
+that is why let's look at the technology
+
+00:19:25.760 --> 00:19:28.480
+that offers us that exact feature, which
+
+00:19:28.480 --> 00:19:30.880
+is two-way communication on the same
+
+00:19:30.880 --> 00:19:35.120
+connection. So here we are using a tool
+
+00:19:35.120 --> 00:19:39.200
+called websocket to experiment with our
+
+00:19:39.200 --> 00:19:41.520
+whole websocket architecture using a
+
+00:19:41.520 --> 00:19:45.200
+server which is running on the port 7821
+
+00:19:45.200 --> 00:19:48.000
+and it is exposing the whole websocket
+
+00:19:48.000 --> 00:19:51.520
+connection feature on the /echo endpoint
+
+00:19:51.520 --> 00:19:53.760
+and using this tool we are trying to
+
+00:19:53.760 --> 00:19:55.280
+initiate a connection to the same
+
+00:19:55.280 --> 00:19:58.320
+endpoint. The moment we start, we see a
+
+00:19:58.320 --> 00:20:00.960
+couple of info logs here which says a
+
+00:20:00.960 --> 00:20:03.840
+few things and then it says connected to
+
+00:20:03.840 --> 00:20:07.120
+this particular server at port 7821
+
+00:20:07.120 --> 00:20:10.559
+through TCP. Right? Then if you focus on
+
+00:20:10.559 --> 00:20:13.280
+the line which says connected to
+
+00:20:13.280 --> 00:20:16.400
+websocket and the response headers that
+
+00:20:16.400 --> 00:20:19.840
+we received is upgrade websocket
+
+00:20:19.840 --> 00:20:22.160
+connection upgrade and there is a header
+
+00:20:22.160 --> 00:20:24.720
+called sec websocket accept. We'll come
+
+00:20:24.720 --> 00:20:27.600
+back to what that is. Once that is done,
+
+00:20:27.600 --> 00:20:30.000
+this whole thing is called the websocket
+
+00:20:30.000 --> 00:20:33.360
+handshake. Once this is established, now
+
+00:20:33.360 --> 00:20:35.360
+we can start communicating with the
+
+00:20:35.360 --> 00:20:37.600
+server. Here we are seeing that a okay a
+
+00:20:37.600 --> 00:20:40.080
+task moved on board 412 and the server
+
+00:20:40.080 --> 00:20:42.720
+instantly replies what we sent to the
+
+00:20:42.720 --> 00:20:45.200
+server and then in the next line the
+
+00:20:45.200 --> 00:20:47.760
+server also sends some information back
+
+00:20:47.760 --> 00:20:49.840
+which we are rendering here. Then we
+
+00:20:49.840 --> 00:20:52.480
+send some information back and so on and
+
+00:20:52.480 --> 00:20:54.960
+so forth. the two-way connection works
+
+00:20:54.960 --> 00:20:57.760
+in the whole websocket architecture. So
+
+00:20:57.760 --> 00:20:59.600
+the thing to focus here some of the
+
+00:20:59.600 --> 00:21:01.520
+interesting things is websocket
+
+00:21:01.520 --> 00:21:04.480
+connection itself it does not start as a
+
+00:21:04.480 --> 00:21:07.919
+websocket. It starts as a normal HTTP
+
+00:21:07.919 --> 00:21:11.440
+get request and that is pretty powerful
+
+00:21:11.440 --> 00:21:14.960
+because it travels through everything
+
+00:21:14.960 --> 00:21:17.200
+that already understands HTTP which
+
+00:21:17.200 --> 00:21:18.799
+means every single device that we can
+
+00:21:18.799 --> 00:21:21.200
+imagine pretty much all of them speak
+
+00:21:21.200 --> 00:21:24.799
+HTTP by default. So the browser sends a
+
+00:21:24.799 --> 00:21:28.080
+get request with a header saying upgrade
+
+00:21:28.080 --> 00:21:31.840
+websocket and a header called sec
+
+00:21:31.840 --> 00:21:35.600
+websocket key with a 16 random bytes
+
+00:21:35.600 --> 00:21:39.039
+with base 64 encoded. Then the server
+
+00:21:39.039 --> 00:21:42.880
+takes that key. It adds a fixed string
+
+00:21:42.880 --> 00:21:46.799
+to the end of that. Takes the S1 hash of
+
+00:21:46.799 --> 00:21:50.640
+the whole result. Then it B 64 encodes
+
+00:21:50.640 --> 00:21:53.600
+that and sends it back in a header
+
+00:21:53.600 --> 00:21:56.720
+called SEC websocket accept along with
+
+00:21:56.720 --> 00:22:00.640
+the whole status code 101 which means
+
+00:22:00.640 --> 00:22:03.440
+switching protocols from HTTP to
+
+00:22:03.440 --> 00:22:06.240
+websocket and the fixed string that I
+
+00:22:06.240 --> 00:22:08.720
+mentioned that is a constant and it is
+
+00:22:08.720 --> 00:22:11.360
+written in the specification and it
+
+00:22:11.360 --> 00:22:13.840
+sounds like it is for security but it is
+
+00:22:13.840 --> 00:22:17.200
+not because anyone can compute it. Whole
+
+00:22:17.200 --> 00:22:21.280
+job of this key is to prove that the
+
+00:22:21.280 --> 00:22:24.240
+thing that is answering it understood
+
+00:22:24.240 --> 00:22:26.960
+that you asked for a websocket
+
+00:22:26.960 --> 00:22:29.120
+and it is not just a cache that is
+
+00:22:29.120 --> 00:22:33.360
+replaying an old 200 response. So once
+
+00:22:33.360 --> 00:22:36.480
+that exchange is done the part is over
+
+00:22:36.480 --> 00:22:39.760
+the connection still stays open but it
+
+00:22:39.760 --> 00:22:42.159
+is not HTTP anymore. Everything changes.
+
+00:22:42.159 --> 00:22:44.640
+No headers, no methods, no status codes.
+
+00:22:44.640 --> 00:22:49.039
+It is now a completely new birectional
+
+00:22:49.039 --> 00:22:52.960
+stream of data and both sides can write
+
+00:22:52.960 --> 00:22:57.200
+whenever they want. And this birectional
+
+00:22:57.200 --> 00:22:59.440
+stream of data it is also called
+
+00:22:59.440 --> 00:23:02.960
+birectional stream of frames. What is a
+
+00:23:02.960 --> 00:23:06.799
+frame? The RFC says it is a bit diagram
+
+00:23:06.799 --> 00:23:11.919
+where the first bit is FIN or FIN which
+
+00:23:11.919 --> 00:23:14.799
+says that it is the last piece of a
+
+00:23:14.799 --> 00:23:18.400
+message. Then comes three reserved bits.
+
+00:23:18.400 --> 00:23:21.760
+After that four bits of op code which
+
+00:23:21.760 --> 00:23:24.960
+says what kind of frame it is. One means
+
+00:23:24.960 --> 00:23:28.080
+text, two means binary, 8 means close
+
+00:23:28.080 --> 00:23:31.840
+and nine means ping, 10 means pong and
+
+00:23:31.840 --> 00:23:34.640
+zero means this is just a continuation
+
+00:23:34.640 --> 00:23:37.760
+of the previous message. Then one bit
+
+00:23:37.760 --> 00:23:41.440
+called mask. After that seven bits of
+
+00:23:41.440 --> 00:23:44.559
+payload length, which is a very
+
+00:23:44.559 --> 00:23:47.120
+efficient design. If your payload is
+
+00:23:47.120 --> 00:23:51.039
+under 126 bytes, the length is just that
+
+00:23:51.039 --> 00:23:53.760
+number and the whole header just cost
+
+00:23:53.760 --> 00:23:56.799
+you two bytes. If it is bigger, you
+
+00:23:56.799 --> 00:24:01.600
+write 126 there and the real length in
+
+00:24:01.600 --> 00:24:05.280
+two more bytes. But if it is like huge,
+
+00:24:05.280 --> 00:24:10.000
+you write 127 followed by 8 bytes. So a
+
+00:24:10.000 --> 00:24:12.000
+small message just has a two byte
+
+00:24:12.000 --> 00:24:15.039
+header. Compared to our earlier long
+
+00:24:15.039 --> 00:24:18.000
+polling approach where every polling
+
+00:24:18.000 --> 00:24:20.640
+request had hundreds of bytes of
+
+00:24:20.640 --> 00:24:23.120
+headers, we can already see the kind of
+
+00:24:23.120 --> 00:24:25.600
+resource saving that is happening here.
+
+00:24:25.600 --> 00:24:27.840
+Now let's talk about that masked bit.
+
+00:24:27.840 --> 00:24:30.000
+Every single frame the browser sends to
+
+00:24:30.000 --> 00:24:33.120
+the server is what we call as masked.
+
+00:24:33.120 --> 00:24:35.760
+And what that masked means is each bite
+
+00:24:35.760 --> 00:24:39.919
+of the payload is x odd with one bite of
+
+00:24:39.919 --> 00:24:42.799
+a four byte key. And it cycles through
+
+00:24:42.799 --> 00:24:47.360
+the key as you go. And this key is sent
+
+00:24:47.360 --> 00:24:49.919
+in every single frame four bytes in
+
+00:24:49.919 --> 00:24:52.480
+front of the payload. And it is sent in
+
+00:24:52.480 --> 00:24:54.799
+clear text. It is not an encryption.
+
+00:24:54.799 --> 00:24:58.640
+Anyone reading the whole network can
+
+00:24:58.640 --> 00:25:01.279
+read it with just one line of code. So
+
+00:25:01.279 --> 00:25:03.600
+why does it exist in the first place?
+
+00:25:03.600 --> 00:25:06.480
+The reason is while the protocol was
+
+00:25:06.480 --> 00:25:09.919
+being written, someone ran an experiment
+
+00:25:09.919 --> 00:25:13.760
+against real caching proxies that were
+
+00:25:13.760 --> 00:25:16.720
+deployed over the internet and then
+
+00:25:16.720 --> 00:25:19.520
+poisoned them. What that means is the
+
+00:25:19.520 --> 00:25:22.640
+whole attack looks something like a a
+
+00:25:22.640 --> 00:25:25.279
+malicious page would open a connection
+
+00:25:25.279 --> 00:25:28.559
+to a server that the attacker controls
+
+00:25:28.559 --> 00:25:31.440
+then does something that looks like an
+
+00:25:31.440 --> 00:25:35.600
+HTTP upgrade and then sends bytes in
+
+00:25:35.600 --> 00:25:39.360
+that connection which are carefully
+
+00:25:39.360 --> 00:25:42.720
+written to look like a fresh get request
+
+00:25:42.720 --> 00:25:45.200
+for some kind of popular file. let's say
+
+00:25:45.200 --> 00:25:47.840
+some kind of tracking script like Google
+
+00:25:47.840 --> 00:25:49.840
+Analytics or something like that which
+
+00:25:49.840 --> 00:25:53.440
+thousands of sites load then a proxy is
+
+00:25:53.440 --> 00:25:55.600
+in the middle which does not really
+
+00:25:55.600 --> 00:25:58.480
+understand this whole protocol. It sees
+
+00:25:58.480 --> 00:26:02.159
+that is just a request and a response
+
+00:26:02.159 --> 00:26:04.960
+and it caches that response and the
+
+00:26:04.960 --> 00:26:07.440
+moment it does that everyone behind that
+
+00:26:07.440 --> 00:26:11.200
+proxy gets the attacker's file when they
+
+00:26:11.200 --> 00:26:13.520
+ask for the real one. That's the whole
+
+00:26:13.520 --> 00:26:16.880
+framing of this attack. And to counter
+
+00:26:16.880 --> 00:26:19.360
+that, what they came up was this
+
+00:26:19.360 --> 00:26:22.559
+masking. So if the browser exors
+
+00:26:22.559 --> 00:26:25.679
+everything with a fresh random key which
+
+00:26:25.679 --> 00:26:29.039
+the pages JavaScript cannot predict,
+
+00:26:29.039 --> 00:26:30.880
+then the attacker cannot choose the
+
+00:26:30.880 --> 00:26:33.679
+bytes that appear on the network. They
+
+00:26:33.679 --> 00:26:35.440
+can choose what they send, but they
+
+00:26:35.440 --> 00:26:37.360
+cannot choose what it looks like after
+
+00:26:37.360 --> 00:26:40.080
+the masking. And because of that they
+
+00:26:40.080 --> 00:26:43.600
+cannot do the fake HTTP request in the
+
+00:26:43.600 --> 00:26:46.400
+stream. And this is why the key should
+
+00:26:46.400 --> 00:26:50.000
+be and must be random. And as per the
+
+00:26:50.000 --> 00:26:53.039
+specification it says the FG for each
+
+00:26:53.039 --> 00:26:56.640
+frame. So masking in this case is not
+
+00:26:56.640 --> 00:27:00.880
+there to protect your data but it is to
+
+00:27:00.880 --> 00:27:02.640
+protect the whole arrangement between
+
+00:27:02.640 --> 00:27:04.720
+you and your user the whole
+
+00:27:04.720 --> 00:27:07.520
+communication. Now let's talk about two
+
+00:27:07.520 --> 00:27:09.600
+more frame types because they are
+
+00:27:09.600 --> 00:27:13.440
+important. Op code 9 which we said is
+
+00:27:13.440 --> 00:27:16.559
+for ping and op code 10 which is for
+
+00:27:16.559 --> 00:27:19.440
+pong. Any of the sides either client or
+
+00:27:19.440 --> 00:27:22.640
+the server they can send a ping and the
+
+00:27:22.640 --> 00:27:25.679
+other one must send a pong back which
+
+00:27:25.679 --> 00:27:28.159
+means just a response back. That is what
+
+00:27:28.159 --> 00:27:31.360
+we call as a heartbeat. And we need this
+
+00:27:31.360 --> 00:27:34.480
+whole thing. Why? Because of TCP. If a
+
+00:27:34.480 --> 00:27:37.600
+connection dies or gets interrupted
+
+00:27:37.600 --> 00:27:39.840
+because either the user walked into a
+
+00:27:39.840 --> 00:27:42.799
+lift or their phone switched from Wi-Fi
+
+00:27:42.799 --> 00:27:45.279
+to mobile data. If something like that
+
+00:27:45.279 --> 00:27:47.760
+happens, then you do not really get
+
+00:27:47.760 --> 00:27:50.159
+anything. They do not send you anything.
+
+00:27:50.159 --> 00:27:52.080
+There is no error. There is no close,
+
+00:27:52.080 --> 00:27:54.480
+nothing like that. and your server is
+
+00:27:54.480 --> 00:27:57.760
+just there holding a socket and it it
+
+00:27:57.760 --> 00:28:00.080
+believes that the client is still there
+
+00:28:00.080 --> 00:28:02.399
+and it will keep holding on to it for a
+
+00:28:02.399 --> 00:28:04.720
+very long time because from the server's
+
+00:28:04.720 --> 00:28:06.159
+point of view from the sockets's point
+
+00:28:06.159 --> 00:28:08.480
+of view an idle connection and a dead
+
+00:28:08.480 --> 00:28:10.320
+connection looks exactly the same
+
+00:28:10.320 --> 00:28:12.720
+because nothing is happening there. So
+
+00:28:12.720 --> 00:28:15.679
+the only way to tell them apart is to
+
+00:28:15.679 --> 00:28:17.840
+send something and see if something
+
+00:28:17.840 --> 00:28:20.720
+comes back to see if the other side is
+
+00:28:20.720 --> 00:28:23.919
+still there or not. And that is exactly
+
+00:28:23.919 --> 00:28:26.799
+why we have this ping and pong setup. In
+
+00:28:26.799 --> 00:28:29.360
+actual websocket based setups, we have
+
+00:28:29.360 --> 00:28:33.200
+these constraint where if some side
+
+00:28:33.200 --> 00:28:35.360
+sends a ping and the other side does not
+
+00:28:35.360 --> 00:28:37.760
+send a pong within 30 seconds, the
+
+00:28:37.760 --> 00:28:40.159
+connection is considered as dead and the
+
+00:28:40.159 --> 00:28:42.720
+other side can close it and it can free
+
+00:28:42.720 --> 00:28:45.360
+whatever resource it was holding. Right?
+
+00:28:45.360 --> 00:28:48.640
+So now we have persistent connections.
+
+00:28:48.640 --> 00:28:51.840
+Both directions can talk. Now, now the
+
+00:28:51.840 --> 00:28:53.919
+question is how many of these
+
+00:28:53.919 --> 00:28:56.240
+connections a particular machine can
+
+00:28:56.240 --> 00:28:59.919
+hold. So this is a plain uh Linux
+
+00:28:59.919 --> 00:29:05.919
+machine. It has 16 cores of CPU and 61
+
+00:29:05.919 --> 00:29:08.880
+GB of free memory. And this is a
+
+00:29:08.880 --> 00:29:11.279
+websocket server written with a few
+
+00:29:11.279 --> 00:29:14.320
+lines of go which does nothing apart
+
+00:29:14.320 --> 00:29:17.039
+from accept connections and hold on to
+
+00:29:17.039 --> 00:29:19.600
+them. There is no application logic
+
+00:29:19.600 --> 00:29:21.600
+because what we want to measure is how
+
+00:29:21.600 --> 00:29:23.919
+many connection we can hold. So let's
+
+00:29:23.919 --> 00:29:27.840
+check what are our limits exactly. If
+
+00:29:27.840 --> 00:29:31.600
+you know about file descriptors in Unix
+
+00:29:31.600 --> 00:29:34.960
+machines like Linux, Mac etc. Everything
+
+00:29:34.960 --> 00:29:38.000
+is a file which means a socket a network
+
+00:29:38.000 --> 00:29:41.120
+socket itself is a file and to interact
+
+00:29:41.120 --> 00:29:43.760
+with that you have a file descriptor. So
+
+00:29:43.760 --> 00:29:46.880
+every connection is a file as far as the
+
+00:29:46.880 --> 00:29:48.640
+kernel is concerned. There is some
+
+00:29:48.640 --> 00:29:51.760
+abstractions on top of it. So the number
+
+00:29:51.760 --> 00:29:54.559
+of connections you can hold is directly
+
+00:29:54.559 --> 00:29:58.240
+related to the number of files you can
+
+00:29:58.240 --> 00:30:01.360
+have open in your operating system. So
+
+00:30:01.360 --> 00:30:05.120
+if we run this command called ulimit- n
+
+00:30:05.120 --> 00:30:08.559
+it says that 1,024
+
+00:30:08.559 --> 00:30:11.919
+that's how many files you can keep open.
+
+00:30:11.919 --> 00:30:14.960
+I'm starting this server which has this
+
+00:30:14.960 --> 00:30:18.240
+limit configured and then we'll open
+
+00:30:18.240 --> 00:30:21.200
+2,00 connections at it and we will see
+
+00:30:21.200 --> 00:30:24.240
+where does it exactly stop and it stops
+
+00:30:24.240 --> 00:30:27.279
+at 1,17
+
+00:30:27.279 --> 00:30:29.679
+which is exactly right because we have
+
+00:30:29.679 --> 00:30:31.679
+things like a bunch of standard input
+
+00:30:31.679 --> 00:30:34.080
+standard output standard error the
+
+00:30:34.080 --> 00:30:36.880
+listening socket itself and the eole
+
+00:30:36.880 --> 00:30:40.240
+instance that the runtime is using to
+
+00:30:40.240 --> 00:30:41.760
+watch all of
+
+00:30:41.760 --> 00:30:44.000
+And there are like a seven file
+
+00:30:44.000 --> 00:30:46.880
+descriptors of overhead. And after all
+
+00:30:46.880 --> 00:30:50.559
+that we have 1,7 connections. Now let's
+
+00:30:50.559 --> 00:30:53.520
+look at what the client saw. It did not
+
+00:30:53.520 --> 00:30:56.320
+get connection refused. No kind of error
+
+00:30:56.320 --> 00:31:00.000
+at all. It just got a timeout and it was
+
+00:31:00.000 --> 00:31:03.200
+just waiting there for a handshake for a
+
+00:31:03.200 --> 00:31:06.080
+reconnection. But if you look at the
+
+00:31:06.080 --> 00:31:08.640
+server, it shows the exact reason which
+
+00:31:08.640 --> 00:31:12.000
+is too many files open and it keeps
+
+00:31:12.000 --> 00:31:15.120
+showing that reason with some kind of
+
+00:31:15.120 --> 00:31:18.000
+exponential backoff. So the server is
+
+00:31:18.000 --> 00:31:20.880
+not down, it is up and it is very much
+
+00:31:20.880 --> 00:31:23.279
+healthy. It is still answering any kind
+
+00:31:23.279 --> 00:31:25.840
+of health check APIs we have configured
+
+00:31:25.840 --> 00:31:29.360
+but it is refusing to accept any new
+
+00:31:29.360 --> 00:31:32.000
+connections. We said that the limit is
+
+00:31:32.000 --> 00:31:33.840
+1,024.
+
+00:31:33.840 --> 00:31:36.799
+Now let's see something else. It is the
+
+00:31:36.799 --> 00:31:39.679
+same shell and it is the same Linux
+
+00:31:39.679 --> 00:31:42.320
+machine that we saw earlier. And if we
+
+00:31:42.320 --> 00:31:45.120
+ask the go program what is the file
+
+00:31:45.120 --> 00:31:48.240
+descriptor limit is then it says
+
+00:31:48.240 --> 00:31:51.240
+1,4,575.
+
+00:31:52.159 --> 00:31:54.880
+And if we ask Python in the same shell,
+
+00:31:54.880 --> 00:31:57.679
+it says,24.
+
+00:31:57.679 --> 00:32:00.480
+Why? because the Go runtime itself
+
+00:32:00.480 --> 00:32:03.200
+raises its own limit when it is starting
+
+00:32:03.200 --> 00:32:05.919
+up. Here if you open the standard
+
+00:32:05.919 --> 00:32:08.559
+library of Go here the comment explains
+
+00:32:08.559 --> 00:32:11.919
+the same thing that some systems set an
+
+00:32:11.919 --> 00:32:15.039
+artificially low soft limit for
+
+00:32:15.039 --> 00:32:18.720
+compatibility with code that uses select
+
+00:32:18.720 --> 00:32:21.120
+which has a hard-coded maximum file
+
+00:32:21.120 --> 00:32:25.120
+descriptor because of the size of FD set
+
+00:32:25.120 --> 00:32:27.840
+but Go does not use select. So the go
+
+00:32:27.840 --> 00:32:29.760
+team decided that the runtime should
+
+00:32:29.760 --> 00:32:33.120
+just raise the limit for itself and let
+
+00:32:33.120 --> 00:32:36.080
+the old software as it is. And if you
+
+00:32:36.080 --> 00:32:39.519
+look at this line, it sets the new limit
+
+00:32:39.519 --> 00:32:42.480
+to the maximum minus one intentionally
+
+00:32:42.480 --> 00:32:45.120
+so that it can detect somebody else
+
+00:32:45.120 --> 00:32:47.600
+changing the limit later. That is why
+
+00:32:47.600 --> 00:32:52.760
+the number we saw was 1,48,575
+
+00:32:53.440 --> 00:32:55.760
+not 576.
+
+00:32:55.760 --> 00:32:58.799
+So the famous quote that we hear which
+
+00:32:58.799 --> 00:33:00.640
+is you will hit a thousand file
+
+00:33:00.640 --> 00:33:04.640
+descriptors problem that exists but it
+
+00:33:04.640 --> 00:33:07.279
+is language dependent. If you are
+
+00:33:07.279 --> 00:33:10.960
+writing node or python or java then you
+
+00:33:10.960 --> 00:33:12.799
+will face that issue but if you are
+
+00:33:12.799 --> 00:33:15.600
+writing go then you have much more
+
+00:33:15.600 --> 00:33:18.799
+flexibility here. Now that we have
+
+00:33:18.799 --> 00:33:21.679
+removed that limitation, let's say we
+
+00:33:21.679 --> 00:33:24.080
+are using go and we have no limitation
+
+00:33:24.080 --> 00:33:27.840
+on the file description. So now we have
+
+00:33:27.840 --> 00:33:30.480
+1 million descriptors. Let's see from
+
+00:33:30.480 --> 00:33:32.960
+this point how far we can go. If you try
+
+00:33:32.960 --> 00:33:37.760
+again, it stops at 28,190.
+
+00:33:37.760 --> 00:33:39.919
+Then it is dead. But this time with a
+
+00:33:39.919 --> 00:33:41.519
+completely different error which is
+
+00:33:41.519 --> 00:33:44.720
+cannot assign requested address. So to
+
+00:33:44.720 --> 00:33:47.279
+investigate this, let's ask the kernel
+
+00:33:47.279 --> 00:33:49.519
+itself which port numbers it is allowed
+
+00:33:49.519 --> 00:33:52.159
+to use when it makes an outgoing
+
+00:33:52.159 --> 00:33:56.960
+connection. And it says 32,768
+
+00:33:56.960 --> 00:34:00.320
+up to 60,999.
+
+00:34:00.320 --> 00:34:03.120
+If you subtract and add one that is
+
+00:34:03.120 --> 00:34:06.120
+28,232
+
+00:34:06.480 --> 00:34:11.879
+available ports. So we got 28,190
+
+00:34:12.079 --> 00:34:15.679
+and we have to subtract 42 because this
+
+00:34:15.679 --> 00:34:19.599
+is a shared machine and 42 of those
+
+00:34:19.599 --> 00:34:22.480
+ports are already in use by some other
+
+00:34:22.480 --> 00:34:25.679
+services. But the point is that the
+
+00:34:25.679 --> 00:34:27.919
+whole limitation here is something that
+
+00:34:27.919 --> 00:34:31.119
+you can calculate beforehand before you
+
+00:34:31.119 --> 00:34:33.679
+face this error. And this time we did
+
+00:34:33.679 --> 00:34:36.960
+not run out of memory and we did not run
+
+00:34:36.960 --> 00:34:40.320
+out of file descriptors but we ran out
+
+00:34:40.320 --> 00:34:43.359
+of port numbers where on the server not
+
+00:34:43.359 --> 00:34:46.399
+on the client. A lot of people believe
+
+00:34:46.399 --> 00:34:51.200
+that a server can only hold 65,000
+
+00:34:51.200 --> 00:34:53.280
+connections because there are only
+
+00:34:53.280 --> 00:34:57.280
+65,000 ports. That is not true because a
+
+00:34:57.280 --> 00:34:59.599
+T connection is not identified by a
+
+00:34:59.599 --> 00:35:02.480
+port. It is identified by four things.
+
+00:35:02.480 --> 00:35:05.359
+The source address, the source port, the
+
+00:35:05.359 --> 00:35:07.119
+destination address and the destination
+
+00:35:07.119 --> 00:35:09.440
+port. And every connection just has to
+
+00:35:09.440 --> 00:35:12.000
+be unique across all four. Our server
+
+00:35:12.000 --> 00:35:15.040
+has one address and one port. And that
+
+00:35:15.040 --> 00:35:18.400
+never changes. So every connection to it
+
+00:35:18.400 --> 00:35:20.480
+must be different in the other two
+
+00:35:20.480 --> 00:35:24.000
+places. Our client also had one address
+
+00:35:24.000 --> 00:35:26.160
+which means that there is exactly one
+
+00:35:26.160 --> 00:35:29.119
+thing which needs to be different across
+
+00:35:29.119 --> 00:35:31.760
+every connection which is our own source
+
+00:35:31.760 --> 00:35:35.839
+port which was we just checked 28,000 of
+
+00:35:35.839 --> 00:35:39.760
+them and that is the limit which belongs
+
+00:35:39.760 --> 00:35:43.359
+to the client which also means that the
+
+00:35:43.359 --> 00:35:46.240
+fix for this is not getting a bigger
+
+00:35:46.240 --> 00:35:48.960
+server. So what we can try here, let's
+
+00:35:48.960 --> 00:35:51.839
+give the client three addresses to dial
+
+00:35:51.839 --> 00:35:55.040
+out from instead of one. And we will ask
+
+00:35:55.040 --> 00:35:59.839
+for 25,000 on each one. So 75,000 total
+
+00:35:59.839 --> 00:36:02.960
+connections. And we have zero failures.
+
+00:36:02.960 --> 00:36:07.839
+The server is holding 75,000
+
+00:36:07.839 --> 00:36:10.960
+and 9 file descriptors, which is our
+
+00:36:10.960 --> 00:36:15.440
+75,000 sockets and the same as before.
+
+00:36:15.440 --> 00:36:17.200
+And this is exactly why when you are
+
+00:36:17.200 --> 00:36:18.720
+trying to do load testing in your
+
+00:36:18.720 --> 00:36:21.040
+production, you'll need different
+
+00:36:21.040 --> 00:36:24.240
+machines and several of them to get to
+
+00:36:24.240 --> 00:36:26.960
+the number to get to the load that you
+
+00:36:26.960 --> 00:36:29.280
+can handle. So now that we can actually
+
+00:36:29.280 --> 00:36:32.079
+generate the load, we have seen how what
+
+00:36:32.079 --> 00:36:34.560
+is the limitation now which is the
+
+00:36:34.560 --> 00:36:39.599
+memory. Our server was at around 7 and
+
+00:36:39.599 --> 00:36:43.280
+half MB of memory doing nothing with
+
+00:36:43.280 --> 00:36:46.480
+75,000 connections that are currently
+
+00:36:46.480 --> 00:36:49.839
+open. It was at 722
+
+00:36:49.839 --> 00:36:52.240
+MB. If you subtract and divide, each
+
+00:36:52.240 --> 00:36:57.400
+connection costs about 9,750
+
+00:36:58.160 --> 00:37:02.880
+bytes. And that is our servers processes
+
+00:37:02.880 --> 00:37:06.880
+heap, its own heap per connection. It is
+
+00:37:06.880 --> 00:37:10.240
+not the total cost to the machine
+
+00:37:10.240 --> 00:37:11.839
+because the kernel has its own
+
+00:37:11.839 --> 00:37:14.800
+structures for every socket and that
+
+00:37:14.800 --> 00:37:17.200
+does not appear in the processes
+
+00:37:17.200 --> 00:37:20.320
+resident memory. And I tried to measure
+
+00:37:20.320 --> 00:37:23.520
+it three times because that's how you
+
+00:37:23.520 --> 00:37:27.200
+can reach at a definite number. It came
+
+00:37:27.200 --> 00:37:31.520
+out as first 9,51
+
+00:37:31.520 --> 00:37:34.520
+9752
+
+00:37:34.880 --> 00:37:37.119
+9,881
+
+00:37:37.119 --> 00:37:40.720
+bytes. So if you multiply out 1 million
+
+00:37:40.720 --> 00:37:44.640
+connections is going to be a bit under
+
+00:37:44.640 --> 00:37:47.839
+10 GB of heap before the kernel takes
+
+00:37:47.839 --> 00:37:53.040
+its own share. So on a 61 GB of box that
+
+00:37:53.040 --> 00:37:56.320
+is pretty much easily achievable. So all
+
+00:37:56.320 --> 00:37:57.920
+in all what we learn from this whole
+
+00:37:57.920 --> 00:38:02.079
+thing is a million idle connections is
+
+00:38:02.079 --> 00:38:04.560
+pretty much boils down to your RAM your
+
+00:38:04.560 --> 00:38:08.320
+memory and also most of that 9 kilobytes
+
+00:38:08.320 --> 00:38:11.760
+that we saw is not the socket. It is
+
+00:38:11.760 --> 00:38:14.800
+going to be the go routine that we
+
+00:38:14.800 --> 00:38:18.240
+spawned to watch it monitor it and the
+
+00:38:18.240 --> 00:38:21.440
+buffers we gave it. And that is why
+
+00:38:21.440 --> 00:38:24.560
+people trying very large numbers. They
+
+00:38:24.560 --> 00:38:26.880
+don't use go routines per connection.
+
+00:38:26.880 --> 00:38:28.320
+Instead, they watch every socket from
+
+00:38:28.320 --> 00:38:31.200
+one place using e- pole. Now we learned
+
+00:38:31.200 --> 00:38:33.599
+that one machine can hold a lot of
+
+00:38:33.599 --> 00:38:36.480
+connection depending on how much the RAM
+
+00:38:36.480 --> 00:38:40.560
+is. But the issue is you will not have
+
+00:38:40.560 --> 00:38:42.640
+one machine in your production. You will
+
+00:38:42.640 --> 00:38:44.640
+have multiple of them because of the
+
+00:38:44.640 --> 00:38:47.359
+whole autoscaling and all architecture.
+
+00:38:47.359 --> 00:38:49.920
+And when there are multiple machines and
+
+00:38:49.920 --> 00:38:52.640
+when you also consider deployments where
+
+00:38:52.640 --> 00:38:55.359
+a container state dies and a new
+
+00:38:55.359 --> 00:38:57.119
+container comes up in all these
+
+00:38:57.119 --> 00:38:59.839
+scenarios you also have to think about
+
+00:38:59.839 --> 00:39:02.640
+dropping every single one of your users
+
+00:39:02.640 --> 00:39:06.800
+connection and picking them up again and
+
+00:39:06.800 --> 00:39:08.880
+what happens when a machine dies and a
+
+00:39:08.880 --> 00:39:11.280
+container dies suddenly all these
+
+00:39:11.280 --> 00:39:14.560
+scenarios. So to understand that this is
+
+00:39:14.560 --> 00:39:17.680
+the same board with two instances of our
+
+00:39:17.680 --> 00:39:20.000
+server behind a load balancer. Now
+
+00:39:20.000 --> 00:39:23.359
+browser A connects and the load balancer
+
+00:39:23.359 --> 00:39:26.480
+sends it to instance one. Next browser B
+
+00:39:26.480 --> 00:39:29.920
+connects and that gets sent to instance
+
+00:39:29.920 --> 00:39:32.480
+two. Both are healthy. Both have a live
+
+00:39:32.480 --> 00:39:35.200
+web soocket. Now I move a task in
+
+00:39:35.200 --> 00:39:38.640
+browser A and nothing happens in browser
+
+00:39:38.640 --> 00:39:41.839
+B. Why? Because if you think about it,
+
+00:39:41.839 --> 00:39:44.079
+where does that connection live?
+
+00:39:44.079 --> 00:39:47.040
+Instance one has a socket in its memory,
+
+00:39:47.040 --> 00:39:50.000
+a go routine and a note somewhere that
+
+00:39:50.000 --> 00:39:52.880
+this particular socket is involved with
+
+00:39:52.880 --> 00:39:56.560
+board 412. Now instance 2 has never
+
+00:39:56.560 --> 00:39:59.839
+heard about browser A and it cannot
+
+00:39:59.839 --> 00:40:03.359
+because there are two separate process
+
+00:40:03.359 --> 00:40:06.480
+and probably in two different countries.
+
+00:40:06.480 --> 00:40:09.040
+We spent pretty much our whole playlist
+
+00:40:09.040 --> 00:40:12.240
+making our backend stateless so that any
+
+00:40:12.240 --> 00:40:16.320
+instance can serve any request. But now
+
+00:40:16.320 --> 00:40:18.400
+in this video we're saying that a
+
+00:40:18.400 --> 00:40:21.760
+persistent connection is a state and it
+
+00:40:21.760 --> 00:40:25.680
+lives in one specific process memory and
+
+00:40:25.680 --> 00:40:27.680
+it cannot be moved and it cannot be
+
+00:40:27.680 --> 00:40:31.280
+shared. So the moment you accept a web
+
+00:40:31.280 --> 00:40:33.200
+soocket that instance is the only
+
+00:40:33.200 --> 00:40:34.960
+instance in the world that can talk to
+
+00:40:34.960 --> 00:40:38.320
+the user. So what do we do now? This is
+
+00:40:38.320 --> 00:40:40.480
+a very big contradiction to what we have
+
+00:40:40.480 --> 00:40:42.560
+been building so far. Some people
+
+00:40:42.560 --> 00:40:44.720
+suggest this solution called as sticky
+
+00:40:44.720 --> 00:40:48.000
+session. What a sticky session is a
+
+00:40:48.000 --> 00:40:50.720
+sticky session tells the load balancer
+
+00:40:50.720 --> 00:40:53.599
+to keep sending the client the same
+
+00:40:53.599 --> 00:40:57.200
+client back to the same instance and it
+
+00:40:57.200 --> 00:40:58.640
+should do the same behavior for
+
+00:40:58.640 --> 00:41:02.000
+reconnection. Also with sticky sessions,
+
+00:41:02.000 --> 00:41:04.800
+browser A keeps connecting to instance
+
+00:41:04.800 --> 00:41:07.599
+one, but that does not really solve the
+
+00:41:07.599 --> 00:41:10.800
+problem which is browser B is still on
+
+00:41:10.800 --> 00:41:14.319
+instance 2 and it still does not have
+
+00:41:14.319 --> 00:41:17.680
+any idea about browser A. So sticky
+
+00:41:17.680 --> 00:41:19.359
+sessions is not the right solution here.
+
+00:41:19.359 --> 00:41:21.920
+It is a completely different problem
+
+00:41:21.920 --> 00:41:24.800
+that trying to solve. Our problem here
+
+00:41:24.800 --> 00:41:27.440
+is two clients at the same time. the
+
+00:41:27.440 --> 00:41:29.440
+instances themselves have to talk to
+
+00:41:29.440 --> 00:41:33.520
+each other. So the solution that most of
+
+00:41:33.520 --> 00:41:37.280
+us arrive at is going to be pubsub or
+
+00:41:37.280 --> 00:41:41.119
+publish and subscribe which is when
+
+00:41:41.119 --> 00:41:44.400
+something happens on board 412 the
+
+00:41:44.400 --> 00:41:47.119
+instance that receives it instead of
+
+00:41:47.119 --> 00:41:49.920
+trying to deliver it what it does is it
+
+00:41:49.920 --> 00:41:53.760
+publishes to a topic and something some
+
+00:41:53.760 --> 00:41:57.200
+tool in the middle radius or nats or
+
+00:41:57.200 --> 00:42:00.560
+kafka any of these popsup tools
+
+00:42:00.560 --> 00:42:04.319
+They hand that event to every subscribed
+
+00:42:04.319 --> 00:42:07.359
+instance for that topic and each one of
+
+00:42:07.359 --> 00:42:11.119
+them then looks at their own connections
+
+00:42:11.119 --> 00:42:13.599
+and they find the one watching for that
+
+00:42:13.599 --> 00:42:16.480
+board and they write the frame. So the
+
+00:42:16.480 --> 00:42:18.880
+instance that receives the change and
+
+00:42:18.880 --> 00:42:22.079
+the instance that delivers now they can
+
+00:42:22.079 --> 00:42:24.560
+be on different machines. That is the
+
+00:42:24.560 --> 00:42:26.400
+whole architecture of making the
+
+00:42:26.400 --> 00:42:29.920
+instances talk for realtime events. We
+
+00:42:29.920 --> 00:42:32.240
+again have two browsers again have two
+
+00:42:32.240 --> 00:42:34.960
+instances but there is one difference
+
+00:42:34.960 --> 00:42:38.800
+where here this user moves a task. AA
+
+00:42:38.800 --> 00:42:42.000
+moves a task but this time Leo sees it
+
+00:42:42.000 --> 00:42:45.440
+instantly because of the whole event
+
+00:42:45.440 --> 00:42:47.760
+publish and subscribe architecture.
+
+00:42:47.760 --> 00:42:50.240
+There is a one note here which is if
+
+00:42:50.240 --> 00:42:53.200
+you're using radius so its whole popsup
+
+00:42:53.200 --> 00:42:55.280
+model the publish and subscribe model is
+
+00:42:55.280 --> 00:42:57.520
+what we call as fire and forget. So
+
+00:42:57.520 --> 00:42:59.839
+because of that if an instance is not
+
+00:42:59.839 --> 00:43:02.560
+connected at the exact moment that you
+
+00:43:02.560 --> 00:43:05.599
+publish that message is gone forever.
+
+00:43:05.599 --> 00:43:07.359
+There is no way to cue it. There is no
+
+00:43:07.359 --> 00:43:10.160
+way to delay it or retry anything just
+
+00:43:10.160 --> 00:43:13.599
+gone. So think about this scenario where
+
+00:43:13.599 --> 00:43:16.400
+uh a deployment happens and an instance
+
+00:43:16.400 --> 00:43:18.880
+goes down the container goes down and
+
+00:43:18.880 --> 00:43:21.839
+it's replacement container goes up and
+
+00:43:21.839 --> 00:43:25.040
+in the seconds that in in the seconds
+
+00:43:25.040 --> 00:43:27.040
+between them between all this happens
+
+00:43:27.040 --> 00:43:29.040
+the one instance going down and another
+
+00:43:29.040 --> 00:43:31.920
+coming up every message that is
+
+00:43:31.920 --> 00:43:35.040
+published for the users that the
+
+00:43:35.040 --> 00:43:37.280
+particular instance was serving those
+
+00:43:37.280 --> 00:43:40.319
+messages are gone completely. So the
+
+00:43:40.319 --> 00:43:43.280
+other boards that were depending on the
+
+00:43:43.280 --> 00:43:45.680
+updates for those events the only time
+
+00:43:45.680 --> 00:43:47.839
+they see those events is when they do a
+
+00:43:47.839 --> 00:43:50.240
+refresh again. So this is a
+
+00:43:50.240 --> 00:43:53.200
+architectural decision which is if you
+
+00:43:53.200 --> 00:43:56.480
+are using radius pubsub for this you
+
+00:43:56.480 --> 00:43:58.560
+have to be aware of the limitation that
+
+00:43:58.560 --> 00:44:02.400
+radius offers you a model of delivering
+
+00:44:02.400 --> 00:44:05.200
+at most once. So if you need the
+
+00:44:05.200 --> 00:44:07.920
+alternative model which is at least once
+
+00:44:07.920 --> 00:44:10.560
+then you need something else which
+
+00:44:10.560 --> 00:44:13.440
+stores your messages and also sends
+
+00:44:13.440 --> 00:44:15.599
+acknowledgements for them which means
+
+00:44:15.599 --> 00:44:18.640
+something like ready streams or Kafka or
+
+00:44:18.640 --> 00:44:21.359
+Q something like that instead of radius
+
+00:44:21.359 --> 00:44:24.640
+popsup which brings us to the question
+
+00:44:24.640 --> 00:44:27.680
+which is what happens to a message that
+
+00:44:27.680 --> 00:44:29.680
+was published when a user was not
+
+00:44:29.680 --> 00:44:32.560
+connected because that is a very common
+
+00:44:32.560 --> 00:44:35.680
+scenario connections might drop, a phone
+
+00:44:35.680 --> 00:44:37.680
+changes its network from Wi-Fi to mobile
+
+00:44:37.680 --> 00:44:40.640
+data, or maybe the laptop's lid is
+
+00:44:40.640 --> 00:44:44.000
+closed by someone, or the load balancer
+
+00:44:44.000 --> 00:44:48.800
+hits its idle timeout. So in a real
+
+00:44:48.800 --> 00:44:50.560
+production grade realtime system, you
+
+00:44:50.560 --> 00:44:52.720
+have to take into account all of these
+
+00:44:52.720 --> 00:44:55.599
+things and you have to think about what
+
+00:44:55.599 --> 00:44:59.040
+is your catching up strategy. Not just
+
+00:44:59.040 --> 00:45:01.119
+delivering strategy but catching up in
+
+00:45:01.119 --> 00:45:03.119
+case some kind of connection error
+
+00:45:03.119 --> 00:45:05.599
+happens, connection failure happens. And
+
+00:45:05.599 --> 00:45:07.920
+the shape of the solution is something
+
+00:45:07.920 --> 00:45:10.000
+that we have already seen in the server
+
+00:45:10.000 --> 00:45:13.200
+send events which is name all your
+
+00:45:13.200 --> 00:45:16.240
+messages or ID all your messages and
+
+00:45:16.240 --> 00:45:17.920
+make the client who is communicating
+
+00:45:17.920 --> 00:45:20.640
+with you tell you the last ID or the
+
+00:45:20.640 --> 00:45:23.359
+last number it actually received and
+
+00:45:23.359 --> 00:45:25.680
+send everything after that. In case of
+
+00:45:25.680 --> 00:45:27.920
+any kind of connection error, a platform
+
+00:45:27.920 --> 00:45:31.200
+like Uber, they do exactly this. A
+
+00:45:31.200 --> 00:45:34.240
+client connects and it says I am at
+
+00:45:34.240 --> 00:45:36.720
+sequence zero and then the service
+
+00:45:36.720 --> 00:45:39.119
+starts sending the messages with
+
+00:45:39.119 --> 00:45:41.839
+increasing sequence numbers. If at any
+
+00:45:41.839 --> 00:45:43.920
+point the connection breaks, the client
+
+00:45:43.920 --> 00:45:47.280
+reconnects and says I was able to get up
+
+00:45:47.280 --> 00:45:50.720
+to sequence number two. So the server
+
+00:45:50.720 --> 00:45:54.960
+takes that and then it starts from three
+
+00:45:54.960 --> 00:45:57.200
+because that's where the client was
+
+00:45:57.200 --> 00:45:59.440
+errored out. This is exactly what we saw
+
+00:45:59.440 --> 00:46:01.520
+with the server send events using the
+
+00:46:01.520 --> 00:46:03.920
+header last event ID. Now the last thing
+
+00:46:03.920 --> 00:46:06.800
+that I want to cover is what we call as
+
+00:46:06.800 --> 00:46:10.880
+fan out. We just saw above that to solve
+
+00:46:10.880 --> 00:46:13.760
+the problem of multiple instances you do
+
+00:46:13.760 --> 00:46:17.040
+the whole publish and subscribe model.
+
+00:46:17.040 --> 00:46:20.960
+But if we consider that if 30,000 people
+
+00:46:20.960 --> 00:46:23.920
+are watching the same board then one
+
+00:46:23.920 --> 00:46:27.839
+person moving one task means that your
+
+00:46:27.839 --> 00:46:31.520
+server has to perform 30,000 rightes.
+
+00:46:31.520 --> 00:46:34.160
+The actual work that your server has to
+
+00:46:34.160 --> 00:46:36.720
+perform is the number of events
+
+00:46:36.720 --> 00:46:39.440
+multiplied by the number of subscribers.
+
+00:46:39.440 --> 00:46:43.119
+Discord had wrote about this once
+
+00:46:43.119 --> 00:46:45.119
+because they had scenarios where they
+
+00:46:45.119 --> 00:46:47.680
+had communities with 30,000 people
+
+00:46:47.680 --> 00:46:51.200
+online at once and they measured that
+
+00:46:51.200 --> 00:46:54.079
+publishing a single event to one of
+
+00:46:54.079 --> 00:46:56.720
+those took somewhere between 900
+
+00:46:56.720 --> 00:47:00.560
+milliseconds to up to 2.1 seconds for
+
+00:47:00.560 --> 00:47:04.000
+one message for a platform like Discord.
+
+00:47:04.000 --> 00:47:06.560
+core architecture is about messaging.
+
+00:47:06.560 --> 00:47:09.359
+And the solution they found for this
+
+00:47:09.359 --> 00:47:13.440
+problem was instead of doing the fan out
+
+00:47:13.440 --> 00:47:16.960
+in one place, spread out, spread the
+
+00:47:16.960 --> 00:47:20.160
+whole work across different machines who
+
+00:47:20.160 --> 00:47:23.040
+actually owns the recipients. Let's also
+
+00:47:23.040 --> 00:47:25.440
+pay attention to the mechanism of
+
+00:47:25.440 --> 00:47:28.400
+reconnect. So think about an instance
+
+00:47:28.400 --> 00:47:31.599
+which is holding 50,000 connections and
+
+00:47:31.599 --> 00:47:35.440
+if that instant dies all the connections
+
+00:47:35.440 --> 00:47:37.520
+that it is holding all the clients they
+
+00:47:37.520 --> 00:47:39.440
+all start reconnecting at the same
+
+00:47:39.440 --> 00:47:42.240
+moment and the moment they connect all
+
+00:47:42.240 --> 00:47:44.880
+of them want their initial state which
+
+00:47:44.880 --> 00:47:47.920
+boards which tasks who is online which
+
+00:47:47.920 --> 00:47:51.200
+means 50,000 expensive requests in 1
+
+00:47:51.200 --> 00:47:53.839
+second and this is the scenario that was
+
+00:47:53.839 --> 00:47:56.880
+written by Slack and the Fix for this
+
+00:47:56.880 --> 00:48:01.280
+was to make the connecting part cheap by
+
+00:48:01.280 --> 00:48:03.280
+keeping a cache at the edge of the
+
+00:48:03.280 --> 00:48:05.599
+network which holds the information of
+
+00:48:05.599 --> 00:48:08.880
+what a client needs to start so that
+
+00:48:08.880 --> 00:48:11.520
+whenever a reconnection load happens, a
+
+00:48:11.520 --> 00:48:13.760
+reconnection storm happens, it does not
+
+00:48:13.760 --> 00:48:15.520
+reach the origin. It does not reach the
+
+00:48:15.520 --> 00:48:18.640
+core. Okay. Now to summarize everything,
+
+00:48:18.640 --> 00:48:22.559
+we started with a server that could only
+
+00:48:22.559 --> 00:48:26.720
+reply to questions to a connection which
+
+00:48:26.720 --> 00:48:29.920
+was started from the browser. And to
+
+00:48:29.920 --> 00:48:32.720
+beat that, we started with polling which
+
+00:48:32.720 --> 00:48:37.760
+worked. But the price it cost was the
+
+00:48:37.760 --> 00:48:39.920
+number of people watching instead of the
+
+00:48:39.920 --> 00:48:42.000
+number of things happening, number of
+
+00:48:42.000 --> 00:48:44.079
+changes happening or events happening.
+
+00:48:44.079 --> 00:48:46.000
+Then the alternative that we considered
+
+00:48:46.000 --> 00:48:49.040
+was long polling which holds a request
+
+00:48:49.040 --> 00:48:51.520
+open which again had some of these
+
+00:48:51.520 --> 00:48:54.800
+problems because of the gap between the
+
+00:48:54.800 --> 00:48:56.800
+client receiving the response processing
+
+00:48:56.800 --> 00:48:59.200
+it and starting another request. It lost
+
+00:48:59.200 --> 00:49:02.559
+some changes. So to counter that we came
+
+00:49:02.559 --> 00:49:05.280
+up with a different variation of the
+
+00:49:05.280 --> 00:49:07.040
+long polling which is server send
+
+00:49:07.040 --> 00:49:09.200
+events. So instead of closing the
+
+00:49:09.200 --> 00:49:11.599
+request after sending the response back,
+
+00:49:11.599 --> 00:49:14.880
+the server keeps the connection open.
+
+00:49:14.880 --> 00:49:17.599
+But the limitation then we faced was the
+
+00:49:17.599 --> 00:49:19.599
+client the browser itself could not send
+
+00:49:19.599 --> 00:49:22.400
+any messages back to the server and to
+
+00:49:22.400 --> 00:49:25.119
+counter that we came up with websockets
+
+00:49:25.119 --> 00:49:28.640
+which starts as a h request then it
+
+00:49:28.640 --> 00:49:31.359
+upgrades to a websocket protocol with
+
+00:49:31.359 --> 00:49:33.599
+things like uh bite headers and masking
+
+00:49:33.599 --> 00:49:37.359
+which protects proxies. we try to
+
+00:49:37.359 --> 00:49:39.680
+measure on a machine. The first
+
+00:49:39.680 --> 00:49:41.520
+limitation that we faced was the file
+
+00:49:41.520 --> 00:49:44.640
+descriptors which is because in Unix
+
+00:49:44.640 --> 00:49:46.400
+everything is a file because of that the
+
+00:49:46.400 --> 00:49:48.640
+socket is also a file and we saw that
+
+00:49:48.640 --> 00:49:50.240
+different programming languages have
+
+00:49:50.240 --> 00:49:53.280
+different limits and if you are using go
+
+00:49:53.280 --> 00:49:56.319
+then you can go up to 1 million. Then
+
+00:49:56.319 --> 00:49:58.960
+the next limitation that we faced was a
+
+00:49:58.960 --> 00:50:00.800
+client's port range not servers
+
+00:50:00.800 --> 00:50:03.040
+limitation the client's limitation and
+
+00:50:03.040 --> 00:50:05.760
+to counter that we configured so that
+
+00:50:05.760 --> 00:50:07.920
+the client dials out from different
+
+00:50:07.920 --> 00:50:10.240
+different ports instead of a single port
+
+00:50:10.240 --> 00:50:14.240
+and in the end the limitation or the the
+
+00:50:14.240 --> 00:50:16.720
+ceiling that we faced was the memory
+
+00:50:16.720 --> 00:50:20.160
+which was around 9.6 six kilobytes of
+
+00:50:20.160 --> 00:50:23.920
+heap per connection. And then we saw the
+
+00:50:23.920 --> 00:50:26.079
+problem of persistent connection
+
+00:50:26.079 --> 00:50:28.480
+handling scenarios where our server is
+
+00:50:28.480 --> 00:50:30.559
+divided into multiple instances for
+
+00:50:30.559 --> 00:50:33.520
+different reasons like scaling and then
+
+00:50:33.520 --> 00:50:35.839
+containers restarting and all these
+
+00:50:35.839 --> 00:50:38.000
+things. And to counter that the
+
+00:50:38.000 --> 00:50:40.480
+architecture that we came up with is
+
+00:50:40.480 --> 00:50:43.200
+popsup publish and subscribe. That's
+
+00:50:43.200 --> 00:50:46.160
+pretty much a brief about realtime
+
+00:50:46.160 --> 00:50:48.800
+systems and how clients and servers
+
+00:50:48.800 --> 00:50:50.240
+handle it using different different
+
+00:50:50.240 --> 00:50:52.559
+strategies. Now there is also a lot of
+
+00:50:52.559 --> 00:50:55.280
+things that we did not cover things like
+
+00:50:55.280 --> 00:50:58.400
+presence system to see which users are
+
+00:50:58.400 --> 00:51:01.200
+currently online in our platform and
+
+00:51:01.200 --> 00:51:04.079
+also collaborative editing where two
+
+00:51:04.079 --> 00:51:07.440
+people can change the same thing at the
+
+00:51:07.440 --> 00:51:11.440
+same time and someone has to win. If you
+
+00:51:11.440 --> 00:51:13.599
+have used platforms like notion or
+
+00:51:13.599 --> 00:51:16.640
+Google docs, they show live cursors of
+
+00:51:16.640 --> 00:51:19.440
+two people editing the same text at the
+
+00:51:19.440 --> 00:51:23.680
+same time. All of those can push the
+
+00:51:23.680 --> 00:51:26.079
+limits and the capabilities of realtime
+
+00:51:26.079 --> 00:51:30.559
+systems to a 10 hours of lecture because
+
+00:51:30.559 --> 00:51:34.000
+each one of them open a door into
+
+00:51:34.000 --> 00:51:36.480
+multiple technologies. Like if you are
+
+00:51:36.480 --> 00:51:38.400
+talking about the collaborative editing
+
+00:51:38.400 --> 00:51:40.400
+space then you have to understand
+
+00:51:40.400 --> 00:51:42.960
+algorithms like CRDT how they work over
+
+00:51:42.960 --> 00:51:45.119
+the wire and all those stuff. But
+
+00:51:45.119 --> 00:51:47.200
+everything that we talked about in this
+
+00:51:47.200 --> 00:51:50.160
+video is the foundation on top of which
+
+00:51:50.160 --> 00:51:51.920
+we can keep adding more and more
+
+00:51:51.920 --> 00:51:54.800
+capabilities.

@@ -1,0 +1,2782 @@
+WEBVTT
+
+00:00:00.160 --> 00:00:02.720
+Logging, monitoring and observability.
+
+00:00:02.720 --> 00:00:05.759
+This is a huge topic and each portion
+
+00:00:05.759 --> 00:00:08.400
+itself. If we talk about logging or if
+
+00:00:08.400 --> 00:00:10.800
+we talk about monitoring and if we talk
+
+00:00:10.800 --> 00:00:14.559
+about observability, they themselves are
+
+00:00:14.559 --> 00:00:16.640
+deserving enough to get their own
+
+00:00:16.640 --> 00:00:18.480
+discussion, get their own video. But
+
+00:00:18.480 --> 00:00:20.880
+this is also one of those topics where
+
+00:00:20.880 --> 00:00:23.680
+not everything is predecided. Uh there
+
+00:00:23.680 --> 00:00:26.400
+are no rules. It's more of a spectrum.
+
+00:00:26.400 --> 00:00:28.160
+These are obviously practices logging,
+
+00:00:28.160 --> 00:00:30.480
+monitoring and observability. I will get
+
+00:00:30.480 --> 00:00:32.640
+to why do we need this and what are
+
+00:00:32.640 --> 00:00:34.640
+these exactly but these are practices
+
+00:00:34.640 --> 00:00:37.760
+which most companies most individuals
+
+00:00:37.760 --> 00:00:41.040
+startups they implement in a spectrum.
+
+00:00:41.040 --> 00:00:45.280
+We can never say that our product our
+
+00:00:45.280 --> 00:00:48.079
+company follows all the good logging
+
+00:00:48.079 --> 00:00:50.079
+monitoring and observability practices.
+
+00:00:50.079 --> 00:00:52.800
+There is no such thing as that. So given
+
+00:00:52.800 --> 00:00:54.879
+that we just wanted to put that
+
+00:00:54.879 --> 00:00:56.800
+information out there so that we don't
+
+00:00:56.800 --> 00:00:59.520
+uh feel intimidated uh later on when we
+
+00:00:59.520 --> 00:01:00.879
+see all these different different
+
+00:01:00.879 --> 00:01:04.879
+keywords practices products and tools
+
+00:01:04.879 --> 00:01:07.840
+that get used all over the industry. Now
+
+00:01:07.840 --> 00:01:10.720
+what is what are these terms? What is
+
+00:01:10.720 --> 00:01:12.479
+logging? What is monitoring and what is
+
+00:01:12.479 --> 00:01:14.400
+observability? uh as I said this since
+
+00:01:14.400 --> 00:01:16.240
+this is a huge topic I don't want to
+
+00:01:16.240 --> 00:01:19.119
+spend hours discussing these uh even
+
+00:01:19.119 --> 00:01:21.920
+though we can spend hours uh these
+
+00:01:21.920 --> 00:01:24.320
+topics are huge but we'll keep this to
+
+00:01:24.320 --> 00:01:26.080
+limited since uh these are more of a
+
+00:01:26.080 --> 00:01:29.040
+practices than theory I'll also show
+
+00:01:29.040 --> 00:01:32.159
+more code in this video even though from
+
+00:01:32.159 --> 00:01:34.320
+the start of this series I have kept
+
+00:01:34.320 --> 00:01:36.320
+this as a rule that we won't look at
+
+00:01:36.320 --> 00:01:39.040
+code but this is one of those videos
+
+00:01:39.040 --> 00:01:41.439
+where if you don't look at code this
+
+00:01:41.439 --> 00:01:43.840
+does not really make any sense All these
+
+00:01:43.840 --> 00:01:46.000
+practices they are pretty closely
+
+00:01:46.000 --> 00:01:48.560
+related to code, how we implement them,
+
+00:01:48.560 --> 00:01:50.479
+how we follow these practices. That's
+
+00:01:50.479 --> 00:01:52.880
+why we'll look at code how these work in
+
+00:01:52.880 --> 00:01:55.439
+a real application. Now coming back to
+
+00:01:55.439 --> 00:01:58.159
+why do we need this? Now since we know
+
+00:01:58.159 --> 00:02:01.520
+that uh these days in modern uh internet
+
+00:02:01.520 --> 00:02:03.520
+all our backend applications, all our
+
+00:02:03.520 --> 00:02:06.640
+fullstack applications they run in a
+
+00:02:06.640 --> 00:02:09.119
+distributed environment and they run in
+
+00:02:09.119 --> 00:02:10.879
+different different servers. They run in
+
+00:02:10.879 --> 00:02:13.280
+different different regions and our
+
+00:02:13.280 --> 00:02:15.680
+users are spread across the whole world.
+
+00:02:15.680 --> 00:02:17.920
+Given these scenarios, we need
+
+00:02:17.920 --> 00:02:20.720
+practices, we need tools and we need
+
+00:02:20.720 --> 00:02:23.520
+methodologies so that we can keep track
+
+00:02:23.520 --> 00:02:26.319
+of what's happening in all our services,
+
+00:02:26.319 --> 00:02:29.040
+in all our infrastructure tools and
+
+00:02:29.040 --> 00:02:31.520
+everything. And what do I mean by keep
+
+00:02:31.520 --> 00:02:33.599
+track? There are a couple of uh
+
+00:02:33.599 --> 00:02:35.680
+parameters we can keep track of. There
+
+00:02:35.680 --> 00:02:38.080
+are a lot of parameters but we can boil
+
+00:02:38.080 --> 00:02:40.400
+them down to some of the important ones.
+
+00:02:40.400 --> 00:02:43.920
+Now logging basically means we record
+
+00:02:43.920 --> 00:02:47.760
+record. So it's kind of a record all the
+
+00:02:47.760 --> 00:02:50.239
+events that are happening in our
+
+00:02:50.239 --> 00:02:53.680
+application. Again these practices login
+
+00:02:53.680 --> 00:02:55.760
+monitoring and observability these also
+
+00:02:55.760 --> 00:02:58.239
+apply for front-end applications your
+
+00:02:58.239 --> 00:03:01.120
+web applications but we will keep the
+
+00:03:01.120 --> 00:03:02.400
+discussion limited to backend
+
+00:03:02.400 --> 00:03:04.640
+applications. As I was saying, logging
+
+00:03:04.640 --> 00:03:07.599
+is basically recording all the important
+
+00:03:07.599 --> 00:03:10.560
+events, all the suspicious events, all
+
+00:03:10.560 --> 00:03:13.599
+the security related events. Pretty much
+
+00:03:13.599 --> 00:03:16.319
+every important event that happens in
+
+00:03:16.319 --> 00:03:17.680
+our application, in our back end
+
+00:03:17.680 --> 00:03:20.239
+application, we want to record that
+
+00:03:20.239 --> 00:03:23.120
+event with some metadata. Metadata
+
+00:03:23.120 --> 00:03:25.840
+basically means what was the user ID
+
+00:03:25.840 --> 00:03:28.159
+which triggered this particular request
+
+00:03:28.159 --> 00:03:30.640
+and what was the latency of this request
+
+00:03:30.640 --> 00:03:33.120
+and what particular method what
+
+00:03:33.120 --> 00:03:34.959
+particular function was triggered for
+
+00:03:34.959 --> 00:03:36.720
+this request and all these different
+
+00:03:36.720 --> 00:03:39.280
+different media that will come in handy
+
+00:03:39.280 --> 00:03:41.040
+when we are actually trying to
+
+00:03:41.040 --> 00:03:43.519
+understand our system. So the first
+
+00:03:43.519 --> 00:03:47.519
+thing the first component of this whole
+
+00:03:47.519 --> 00:03:49.360
+methodology is logging which is
+
+00:03:49.360 --> 00:03:51.680
+basically recording all the events from
+
+00:03:51.680 --> 00:03:54.959
+the whole life cycle of requests and our
+
+00:03:54.959 --> 00:03:56.640
+application execution. The second thing
+
+00:03:56.640 --> 00:03:59.200
+is monitoring. Monitoring basically is
+
+00:03:59.200 --> 00:04:02.159
+exactly the same as the way it sounds.
+
+00:04:02.159 --> 00:04:05.439
+We want some way of keeping track. We
+
+00:04:05.439 --> 00:04:07.920
+cannot simplify it more than that. We
+
+00:04:07.920 --> 00:04:10.879
+want to monitor the state of all our
+
+00:04:10.879 --> 00:04:12.560
+applications, our backend application
+
+00:04:12.560 --> 00:04:14.959
+and different components of our backend
+
+00:04:14.959 --> 00:04:17.359
+application. The server's CPU, the
+
+00:04:17.359 --> 00:04:20.239
+server's uh memory, how many requests
+
+00:04:20.239 --> 00:04:22.639
+the server is processing per second at
+
+00:04:22.639 --> 00:04:25.680
+this particular time and what is the
+
+00:04:25.680 --> 00:04:28.080
+state of our database connections, how
+
+00:04:28.080 --> 00:04:29.759
+many database connections are open
+
+00:04:29.759 --> 00:04:31.600
+because we are using database pooling
+
+00:04:31.600 --> 00:04:34.160
+etc. Monitoring basically means having
+
+00:04:34.160 --> 00:04:36.880
+realtime data about our system. Not
+
+00:04:36.880 --> 00:04:39.440
+exactly real time but a few minutes
+
+00:04:39.440 --> 00:04:41.520
+differing because one thing about
+
+00:04:41.520 --> 00:04:43.280
+logging monitoring and observability all
+
+00:04:43.280 --> 00:04:46.240
+these practices these data even though
+
+00:04:46.240 --> 00:04:49.040
+there are tools where we can monitor in
+
+00:04:49.040 --> 00:04:51.520
+real time with a few milliseconds few
+
+00:04:51.520 --> 00:04:54.320
+seconds deferring but usually without
+
+00:04:54.320 --> 00:04:56.000
+traditional tools without traditional
+
+00:04:56.000 --> 00:04:57.919
+practices there is some kind of delay
+
+00:04:57.919 --> 00:05:00.000
+because uh we don't want to overwhelm
+
+00:05:00.000 --> 00:05:01.600
+our whole logging monitoring and
+
+00:05:01.600 --> 00:05:04.320
+observability systems with constant data
+
+00:05:04.320 --> 00:05:06.160
+with every millisecond with every
+
+00:05:06.160 --> 00:05:07.840
+second. So there is some kind of delay
+
+00:05:07.840 --> 00:05:10.320
+around 10 second or 15 seconds.
+
+00:05:10.320 --> 00:05:12.880
+Monitoring basically means that having
+
+00:05:12.880 --> 00:05:16.560
+real time data real time we mean 10 15
+
+00:05:16.560 --> 00:05:19.280
+seconds of delay. Having realtime data
+
+00:05:19.280 --> 00:05:22.000
+about the state of our system that's all
+
+00:05:22.000 --> 00:05:24.479
+about monitoring and the next is
+
+00:05:24.479 --> 00:05:28.080
+observability. Now observability is in
+
+00:05:28.080 --> 00:05:31.360
+itself includes a lot of other practices
+
+00:05:31.360 --> 00:05:34.560
+and if you go by uh theoretical terms
+
+00:05:34.560 --> 00:05:38.240
+observability has uh three pillars. We
+
+00:05:38.240 --> 00:05:40.800
+like to call them as pillars because a
+
+00:05:40.800 --> 00:05:44.000
+system a backend system is can only be
+
+00:05:44.000 --> 00:05:46.960
+called observable if all these three
+
+00:05:46.960 --> 00:05:49.919
+practices if all these three components
+
+00:05:49.919 --> 00:05:52.800
+are in place. So those are one is
+
+00:05:52.800 --> 00:05:56.720
+basically logs. second metrics and third
+
+00:05:56.720 --> 00:06:00.960
+is traces. Now logs we already know logs
+
+00:06:00.960 --> 00:06:03.600
+are basically record of all the
+
+00:06:03.600 --> 00:06:06.639
+important event that is happening across
+
+00:06:06.639 --> 00:06:08.880
+our uh request life cycle our
+
+00:06:08.880 --> 00:06:12.160
+application startup application ending
+
+00:06:12.160 --> 00:06:15.520
+the whole phase metrics metrics is
+
+00:06:15.520 --> 00:06:18.240
+something which closely relates to
+
+00:06:18.240 --> 00:06:20.960
+monitoring I'll come back to this part a
+
+00:06:20.960 --> 00:06:24.560
+little later and same way traces traces
+
+00:06:24.560 --> 00:06:27.680
+you can imagine traces as transactions a
+
+00:06:27.680 --> 00:06:30.080
+trace basically means that we want some
+
+00:06:30.080 --> 00:06:33.600
+way of tracking at what point a request
+
+00:06:33.600 --> 00:06:35.759
+originated from one system. It can be a
+
+00:06:35.759 --> 00:06:37.919
+front- end system. It can be a load
+
+00:06:37.919 --> 00:06:40.639
+balancer or it can be starting from your
+
+00:06:40.639 --> 00:06:43.840
+backend application. From that point on,
+
+00:06:43.840 --> 00:06:46.160
+what are all the components? Uh let's
+
+00:06:46.160 --> 00:06:48.000
+say if you have a handler layer, you
+
+00:06:48.000 --> 00:06:50.720
+have a service layer, you have a
+
+00:06:50.720 --> 00:06:52.880
+validation layer, you have a repository
+
+00:06:52.880 --> 00:06:55.520
+layer and then the database layer. Using
+
+00:06:55.520 --> 00:06:58.560
+traces we can track uh when a request
+
+00:06:58.560 --> 00:07:01.759
+originated where it originated from and
+
+00:07:01.759 --> 00:07:04.960
+we can track all these components that
+
+00:07:04.960 --> 00:07:07.680
+it touched through while our backend
+
+00:07:07.680 --> 00:07:09.840
+application is was executing this
+
+00:07:09.840 --> 00:07:12.240
+particular request. A trace is basically
+
+00:07:12.240 --> 00:07:14.400
+a transaction including all the
+
+00:07:14.400 --> 00:07:17.599
+different components that it involves.
+
+00:07:17.599 --> 00:07:20.000
+Basically we'll come back to more formal
+
+00:07:20.000 --> 00:07:22.880
+definitions and more explanations a
+
+00:07:22.880 --> 00:07:25.360
+little later on but just for the
+
+00:07:25.360 --> 00:07:28.160
+starting part I gave a very high level
+
+00:07:28.160 --> 00:07:30.400
+introduction to logging monitoring and
+
+00:07:30.400 --> 00:07:32.560
+observability on a very high level now
+
+00:07:32.560 --> 00:07:35.360
+this whole practice of observability is
+
+00:07:35.360 --> 00:07:38.160
+uh pretty modern a few years it's only
+
+00:07:38.160 --> 00:07:40.560
+been a few years using a traditional
+
+00:07:40.560 --> 00:07:43.280
+monitoring let's say decade back the
+
+00:07:43.280 --> 00:07:47.039
+primary form of preventing errors or
+
+00:07:47.039 --> 00:07:49.280
+catching errors or any kind of error
+
+00:07:49.280 --> 00:07:51.599
+handling on an infrastructure level was
+
+00:07:51.599 --> 00:07:54.160
+mostly dependent on monitoring
+
+00:07:54.160 --> 00:07:56.800
+practices. But the problem with that is
+
+00:07:56.800 --> 00:07:59.840
+monitoring only tells you uh that there
+
+00:07:59.840 --> 00:08:01.759
+is a problem. We have different
+
+00:08:01.759 --> 00:08:03.440
+different tools. We have different
+
+00:08:03.440 --> 00:08:06.000
+different workflows to set up alerts
+
+00:08:06.000 --> 00:08:07.919
+using graphana. We'll come back to what
+
+00:08:07.919 --> 00:08:10.080
+are the tools we have available in our
+
+00:08:10.080 --> 00:08:13.120
+arsenal. But using all these tools,
+
+00:08:13.120 --> 00:08:14.400
+using all these monitoring
+
+00:08:14.400 --> 00:08:17.280
+methodologies, we can know we'll know
+
+00:08:17.280 --> 00:08:19.599
+that there are issues in our application
+
+00:08:19.599 --> 00:08:22.240
+and we'll get alerts and everything. But
+
+00:08:22.240 --> 00:08:24.720
+that's pretty much it. Uh we cannot
+
+00:08:24.720 --> 00:08:26.879
+really do anything about it. We'll just
+
+00:08:26.879 --> 00:08:28.400
+get informed that there is something
+
+00:08:28.400 --> 00:08:30.000
+wrong with your application. And with
+
+00:08:30.000 --> 00:08:32.159
+this whole new movement of
+
+00:08:32.159 --> 00:08:34.240
+observability, it will inform you that
+
+00:08:34.240 --> 00:08:35.440
+there is something wrong with your
+
+00:08:35.440 --> 00:08:37.279
+application. But it will also tell you
+
+00:08:37.279 --> 00:08:39.200
+exactly what is wrong with your
+
+00:08:39.200 --> 00:08:41.680
+application given that you have followed
+
+00:08:41.680 --> 00:08:43.279
+all the observability practices. You
+
+00:08:43.279 --> 00:08:44.640
+have implemented logs, you have
+
+00:08:44.640 --> 00:08:46.000
+implemented metrics and you have
+
+00:08:46.000 --> 00:08:48.160
+implemented traces. But that is the
+
+00:08:48.160 --> 00:08:50.560
+oneline definition and explanation of
+
+00:08:50.560 --> 00:08:53.440
+observability. Now let's uh drill down
+
+00:08:53.440 --> 00:08:55.360
+on different different components. The
+
+00:08:55.360 --> 00:08:57.040
+logging, monitoring and observability
+
+00:08:57.040 --> 00:08:59.760
+part. So the first one was logging and
+
+00:08:59.760 --> 00:09:02.800
+as I said logging is the practice of
+
+00:09:02.800 --> 00:09:04.959
+recording all the important events in
+
+00:09:04.959 --> 00:09:06.959
+our whole application life cycle.
+
+00:09:06.959 --> 00:09:10.000
+Examples like let's say a user logs in
+
+00:09:10.000 --> 00:09:13.920
+or we execute a database query or
+
+00:09:13.920 --> 00:09:16.720
+something fails and we log that error
+
+00:09:16.720 --> 00:09:18.880
+with time stamp with the user ID with
+
+00:09:18.880 --> 00:09:20.399
+the database query and everything all
+
+00:09:20.399 --> 00:09:22.560
+the context that we need to debug that
+
+00:09:22.560 --> 00:09:25.600
+error. You can think of logs as kind of
+
+00:09:25.600 --> 00:09:29.680
+a journal or a diary your backend
+
+00:09:29.680 --> 00:09:32.720
+application maintains so that when the
+
+00:09:32.720 --> 00:09:35.279
+time comes we will know what happened
+
+00:09:35.279 --> 00:09:37.440
+when happened and exactly why it
+
+00:09:37.440 --> 00:09:40.800
+similarly monitoring monitoring as I
+
+00:09:40.800 --> 00:09:43.760
+said it's uh getting real time data
+
+00:09:43.760 --> 00:09:46.480
+getting basically continuously checking
+
+00:09:46.480 --> 00:09:49.360
+the health and the performance of your
+
+00:09:49.360 --> 00:09:52.800
+system and tracking the patterns over
+
+00:09:52.800 --> 00:09:56.399
+time and giving an aggregation data that
+
+00:09:56.399 --> 00:09:59.040
+uh these this was the performance this
+
+00:09:59.040 --> 00:10:00.959
+was the behavior of your application
+
+00:10:00.959 --> 00:10:03.440
+over time including the current time
+
+00:10:03.440 --> 00:10:05.600
+right that is all about monitoring and
+
+00:10:05.600 --> 00:10:07.920
+the third one is observability we can
+
+00:10:07.920 --> 00:10:12.160
+call uh a system as observable if we can
+
+00:10:12.160 --> 00:10:14.160
+determine the internal state of the
+
+00:10:14.160 --> 00:10:15.920
+application by looking at different
+
+00:10:15.920 --> 00:10:17.920
+different parameters by looking at the
+
+00:10:17.920 --> 00:10:21.040
+external outputs that's when we call
+
+00:10:21.040 --> 00:10:24.720
+that a system is observable. Now, how do
+
+00:10:24.720 --> 00:10:27.120
+all these three things work together?
+
+00:10:27.120 --> 00:10:29.839
+They work together because each of them
+
+00:10:29.839 --> 00:10:34.000
+produce one concrete parameter that is
+
+00:10:34.000 --> 00:10:36.160
+useful when we are debugging our system,
+
+00:10:36.160 --> 00:10:38.240
+when we want to understand our system.
+
+00:10:38.240 --> 00:10:40.720
+For example, using logs, we will know
+
+00:10:40.720 --> 00:10:43.519
+that what happened, what exactly
+
+00:10:43.519 --> 00:10:46.320
+happened. Using monitoring, we'll know
+
+00:10:46.320 --> 00:10:49.120
+about metrics. We'll talk more about
+
+00:10:49.120 --> 00:10:52.399
+what exactly this term metrics mean. But
+
+00:10:52.399 --> 00:10:56.399
+using metrics we'll know about patterns
+
+00:10:56.399 --> 00:10:58.959
+and trends. Now the third one using
+
+00:10:58.959 --> 00:11:02.320
+observability we'll find traces. Traces
+
+00:11:02.320 --> 00:11:04.800
+is linked with observability. Traces as
+
+00:11:04.800 --> 00:11:07.040
+I said they are transactions and using
+
+00:11:07.040 --> 00:11:10.160
+these we can find out the interaction of
+
+00:11:10.160 --> 00:11:12.959
+different components component
+
+00:11:12.959 --> 00:11:16.160
+interactions. So this is uh if you have
+
+00:11:16.160 --> 00:11:18.079
+already worked in a production system
+
+00:11:18.079 --> 00:11:20.880
+which implements proper logging
+
+00:11:20.880 --> 00:11:22.720
+monitoring and observability this is how
+
+00:11:22.720 --> 00:11:25.120
+it works. Let's say we have uh set up
+
+00:11:25.120 --> 00:11:27.839
+some alert parameters that if our error
+
+00:11:27.839 --> 00:11:31.120
+rate goes beyond 80%. Something like
+
+00:11:31.120 --> 00:11:35.360
+this then we'll get an message in Slack
+
+00:11:35.360 --> 00:11:37.760
+that something is wrong with your API
+
+00:11:37.760 --> 00:11:40.720
+service. You should look into that. And
+
+00:11:40.720 --> 00:11:43.519
+from there we'll go to metrics. In
+
+00:11:43.519 --> 00:11:45.839
+metrics we'll see that metric is
+
+00:11:45.839 --> 00:11:48.240
+basically different different parameters
+
+00:11:48.240 --> 00:11:50.320
+different different realtime parameters
+
+00:11:50.320 --> 00:11:53.040
+and historical parameters that we can
+
+00:11:53.040 --> 00:11:54.880
+track about our system. Some of the
+
+00:11:54.880 --> 00:11:58.000
+examples are how many requests we have
+
+00:11:58.000 --> 00:12:01.120
+processed. How many requests have failed
+
+00:12:01.120 --> 00:12:04.560
+and failed basically means any request
+
+00:12:04.560 --> 00:12:08.880
+which gave the status code is more than
+
+00:12:08.880 --> 00:12:11.440
+200. We can consider that as failed
+
+00:12:11.440 --> 00:12:14.160
+request. Similarly, if let's say your
+
+00:12:14.160 --> 00:12:16.959
+application deals with to-do list, then
+
+00:12:16.959 --> 00:12:19.279
+how many to-dos we have created and how
+
+00:12:19.279 --> 00:12:22.079
+many of them failed. All these things,
+
+00:12:22.079 --> 00:12:25.120
+all these concrete numbers, when you're
+
+00:12:25.120 --> 00:12:27.519
+talking about numbers over either
+
+00:12:27.519 --> 00:12:29.680
+historical data or the current numbers
+
+00:12:29.680 --> 00:12:32.079
+in the last 30 minutes, in the last 1
+
+00:12:32.079 --> 00:12:33.839
+hour, these things are called metrics
+
+00:12:33.839 --> 00:12:36.000
+and we can preddecide these when we are
+
+00:12:36.000 --> 00:12:38.079
+configuring our whole logging monitoring
+
+00:12:38.079 --> 00:12:40.560
+and observable system. We can configure
+
+00:12:40.560 --> 00:12:42.240
+these things that these are the metrics
+
+00:12:42.240 --> 00:12:44.720
+that we care about both in our code and
+
+00:12:44.720 --> 00:12:46.240
+in our logging monitoring and
+
+00:12:46.240 --> 00:12:48.320
+observability whatever tool that we are
+
+00:12:48.320 --> 00:12:51.040
+using. So if you get an alert because
+
+00:12:51.040 --> 00:12:55.200
+your error rate just went above 80%. We
+
+00:12:55.200 --> 00:12:57.600
+get an error in slack using some kind of
+
+00:12:57.600 --> 00:13:00.000
+web hook then from there you'll look at
+
+00:13:00.000 --> 00:13:01.680
+the metrics and in the metrics you'll
+
+00:13:01.680 --> 00:13:05.040
+see that you are getting more errors is
+
+00:13:05.040 --> 00:13:07.839
+your error rate is more than 80%. From
+
+00:13:07.839 --> 00:13:11.040
+there you will jump into usually in
+
+00:13:11.040 --> 00:13:13.120
+systems uh whatever system that you are
+
+00:13:13.120 --> 00:13:15.440
+using either we have open source tools
+
+00:13:15.440 --> 00:13:18.959
+like graphana prometheus and jagger for
+
+00:13:18.959 --> 00:13:23.040
+traces and same way we have other tools
+
+00:13:23.040 --> 00:13:25.200
+like new relic which is something that
+
+00:13:25.200 --> 00:13:27.920
+we will see in this video which is kind
+
+00:13:27.920 --> 00:13:30.000
+of a one-stop solution if you don't want
+
+00:13:30.000 --> 00:13:32.560
+to go to the opensource route
+
+00:13:32.560 --> 00:13:34.000
+configuring all the opensource
+
+00:13:34.000 --> 00:13:36.480
+applications etc. So you if you're using
+
+00:13:36.480 --> 00:13:38.000
+something like Grafana which is an open
+
+00:13:38.000 --> 00:13:41.200
+source tool or New Relic dashboard is a
+
+00:13:41.200 --> 00:13:43.920
+proprietary software from the metrics we
+
+00:13:43.920 --> 00:13:46.240
+can immediately find the logs let's say
+
+00:13:46.240 --> 00:13:48.399
+it says from the metric it says that
+
+00:13:48.399 --> 00:13:51.040
+your error rate is more than 80%. And it
+
+00:13:51.040 --> 00:13:52.880
+will also show you that these are the
+
+00:13:52.880 --> 00:13:54.959
+logs related to that metric. Basically
+
+00:13:54.959 --> 00:13:57.519
+all the failed logs and from the logs
+
+00:13:57.519 --> 00:13:59.760
+you can directly jump into traces. Let's
+
+00:13:59.760 --> 00:14:02.320
+say you saw a log where it says 500
+
+00:14:02.320 --> 00:14:04.800
+something and when you click on this
+
+00:14:04.800 --> 00:14:06.959
+it'll also show you traces. Basically
+
+00:14:06.959 --> 00:14:09.519
+for this log the request started at this
+
+00:14:09.519 --> 00:14:11.839
+function and then it traveled to this
+
+00:14:11.839 --> 00:14:13.120
+function then it traveled to this
+
+00:14:13.120 --> 00:14:15.440
+function and it failed at this
+
+00:14:15.440 --> 00:14:17.760
+particular point. And using this whole
+
+00:14:17.760 --> 00:14:20.560
+workflow you can find out exactly where
+
+00:14:20.560 --> 00:14:23.199
+things went wrong and you can instantly
+
+00:14:23.199 --> 00:14:25.920
+debug it. And that is the whole benefit
+
+00:14:25.920 --> 00:14:28.240
+of implementing this whole logging,
+
+00:14:28.240 --> 00:14:30.399
+monitoring and observability in your
+
+00:14:30.399 --> 00:14:33.120
+backend systems. Next up, we'll talk a
+
+00:14:33.120 --> 00:14:35.279
+little more about different different
+
+00:14:35.279 --> 00:14:37.600
+concepts in logging concepts in
+
+00:14:37.600 --> 00:14:38.959
+monitoring and different concepts in
+
+00:14:38.959 --> 00:14:41.760
+observability. But before that, let me
+
+00:14:41.760 --> 00:14:44.240
+tell you a little bit about the sponsor
+
+00:14:44.240 --> 00:14:47.519
+of this video is Seala. Seala is a
+
+00:14:47.519 --> 00:14:50.320
+platform as a service provider. If you
+
+00:14:50.320 --> 00:14:52.800
+have used services like Netlifi, Versel,
+
+00:14:52.800 --> 00:14:55.760
+Heroku, then there's an alternative to
+
+00:14:55.760 --> 00:14:58.880
+that. In Savala, you can deploy full
+
+00:14:58.880 --> 00:15:00.880
+stack applications and you can also
+
+00:15:00.880 --> 00:15:02.880
+deploy your databases. You can also
+
+00:15:02.880 --> 00:15:05.440
+deploy custom applications. Let's say we
+
+00:15:05.440 --> 00:15:07.279
+were talking about observability a while
+
+00:15:07.279 --> 00:15:10.160
+back. So if you want to deploy Graphfana
+
+00:15:10.160 --> 00:15:13.279
+or Prometheus and Jagger and open
+
+00:15:13.279 --> 00:15:16.079
+telemetry collectors then you can deploy
+
+00:15:16.079 --> 00:15:18.800
+all those applications by dockerizing
+
+00:15:18.800 --> 00:15:21.600
+them and you can connect all these
+
+00:15:21.600 --> 00:15:23.839
+applications to your back end using
+
+00:15:23.839 --> 00:15:26.399
+their internal network if you deploy
+
+00:15:26.399 --> 00:15:28.480
+them in the same region. After deploying
+
+00:15:28.480 --> 00:15:30.880
+the first time, you can connect your
+
+00:15:30.880 --> 00:15:33.519
+GitHub repository and the next time you
+
+00:15:33.519 --> 00:15:35.839
+push something to whatever your main
+
+00:15:35.839 --> 00:15:39.120
+branch is, it gets autodeployed using a
+
+00:15:39.120 --> 00:15:42.240
+GitHub bot. Savala uses Kubernetes under
+
+00:15:42.240 --> 00:15:45.360
+the hood uh using GCP with their premium
+
+00:15:45.360 --> 00:15:48.320
+network tier to completely abstract away
+
+00:15:48.320 --> 00:15:50.399
+all the complexity that you have to deal
+
+00:15:50.399 --> 00:15:52.800
+with if you had to do all these
+
+00:15:52.800 --> 00:15:55.440
+deployments manually using AWS or any
+
+00:15:55.440 --> 00:15:57.759
+kind of cloud providers. You never have
+
+00:15:57.759 --> 00:16:00.560
+to touch any kind of YAML files or
+
+00:16:00.560 --> 00:16:02.480
+manage any kind of containers. The
+
+00:16:02.480 --> 00:16:04.639
+platform supports three kind of build
+
+00:16:04.639 --> 00:16:07.600
+options. We have Nyx packs which by
+
+00:16:07.600 --> 00:16:10.560
+default supports more than 20 languages
+
+00:16:10.560 --> 00:16:13.279
+with better resource efficiency than
+
+00:16:13.279 --> 00:16:15.120
+traditional build packs. It also
+
+00:16:15.120 --> 00:16:17.839
+supports build packs for compatibility
+
+00:16:17.839 --> 00:16:20.480
+with Heroku. If your infrastructure is
+
+00:16:20.480 --> 00:16:22.399
+already in Heroku, then it also supports
+
+00:16:22.399 --> 00:16:25.199
+build packs so that your migration is as
+
+00:16:25.199 --> 00:16:26.959
+smooth as possible. And if you want to
+
+00:16:26.959 --> 00:16:28.800
+go the custom way, it also supports
+
+00:16:28.800 --> 00:16:30.639
+deploying your applications to docker
+
+00:16:30.639 --> 00:16:32.639
+file and giving yourself the complete
+
+00:16:32.639 --> 00:16:34.399
+control about how you want to configure
+
+00:16:34.399 --> 00:16:35.680
+and how you want to deploy your
+
+00:16:35.680 --> 00:16:38.399
+applications. It also provides this very
+
+00:16:38.399 --> 00:16:40.639
+useful feature if you are working in a
+
+00:16:40.639 --> 00:16:43.279
+team which is preview deployments. If
+
+00:16:43.279 --> 00:16:45.279
+you have used versel before, they also
+
+00:16:45.279 --> 00:16:48.160
+offer the similar kind of feature. And
+
+00:16:48.160 --> 00:16:50.000
+preview deployments basically means if
+
+00:16:50.000 --> 00:16:52.399
+someone one of the team members raise a
+
+00:16:52.399 --> 00:16:55.120
+PR then you will instantly get a domain
+
+00:16:55.120 --> 00:16:56.959
+and you can click on the domain and you
+
+00:16:56.959 --> 00:16:59.759
+can actually use your application with
+
+00:16:59.759 --> 00:17:02.480
+the all the changes from the new PR and
+
+00:17:02.480 --> 00:17:04.559
+then you can decide whether to merge the
+
+00:17:04.559 --> 00:17:07.679
+PR or to request for more changes and
+
+00:17:07.679 --> 00:17:10.480
+this comes in very handy if you are
+
+00:17:10.480 --> 00:17:12.480
+working in a team and also if you are a
+
+00:17:12.480 --> 00:17:15.600
+oneperson team you can quickly become
+
+00:17:15.600 --> 00:17:18.319
+more productive with this kind workflow.
+
+00:17:18.319 --> 00:17:20.480
+All your applications run on Google's
+
+00:17:20.480 --> 00:17:22.720
+infrastructure with Cloudflare's edge
+
+00:17:22.720 --> 00:17:26.319
+network. Your static assets get cached
+
+00:17:26.319 --> 00:17:29.919
+across 260 plus points of presence using
+
+00:17:29.919 --> 00:17:32.240
+the Cloudflare's edge network. The
+
+00:17:32.240 --> 00:17:34.480
+internal communication between services
+
+00:17:34.480 --> 00:17:39.280
+are free and the bandwidth costs is 33%
+
+00:17:39.280 --> 00:17:43.760
+less than Versel at just 0.10
+
+00:17:43.760 --> 00:17:47.360
+per GB. So if that sounds interesting to
+
+00:17:47.360 --> 00:17:49.840
+you, if that sounds more cost effective
+
+00:17:49.840 --> 00:17:52.880
+to you, then you can get started with
+
+00:17:52.880 --> 00:17:55.840
+Savala by signing up with the below link
+
+00:17:55.840 --> 00:17:57.760
+you'll find in the description and
+
+00:17:57.760 --> 00:18:01.520
+you'll get $50 worth of credit free to
+
+00:18:01.520 --> 00:18:04.080
+try it out and decide for yourself if it
+
+00:18:04.080 --> 00:18:06.480
+makes sense or not. You'll stop spending
+
+00:18:06.480 --> 00:18:08.559
+hours fighting deployment and you'll
+
+00:18:08.559 --> 00:18:11.280
+actually start shipping features. Now
+
+00:18:11.280 --> 00:18:14.400
+coming back to our discussion logging.
+
+00:18:14.400 --> 00:18:17.200
+Let's talk a little bit about logging.
+
+00:18:17.200 --> 00:18:18.559
+What are the things that you have to
+
+00:18:18.559 --> 00:18:21.039
+keep in mind? Again this is very
+
+00:18:21.039 --> 00:18:23.679
+informal talk. We are not going to go
+
+00:18:23.679 --> 00:18:25.600
+with the definitions and all the
+
+00:18:25.600 --> 00:18:27.679
+different tools and components that you
+
+00:18:27.679 --> 00:18:29.120
+have to know about. I'll keep it
+
+00:18:29.120 --> 00:18:31.760
+practical. Whatever you have to know to
+
+00:18:31.760 --> 00:18:34.799
+get started and to get to far enough so
+
+00:18:34.799 --> 00:18:36.480
+that you can figure things out for
+
+00:18:36.480 --> 00:18:38.480
+yourself. And the first thing when we
+
+00:18:38.480 --> 00:18:40.640
+are talking about logging is levels.
+
+00:18:40.640 --> 00:18:42.320
+Logging levels this is something that
+
+00:18:42.320 --> 00:18:45.039
+you will see a lot in production systems
+
+00:18:45.039 --> 00:18:47.200
+when we are logging a particular event
+
+00:18:47.200 --> 00:18:50.320
+usually if uh your library supports that
+
+00:18:50.320 --> 00:18:53.039
+which it should then we assign a
+
+00:18:53.039 --> 00:18:55.840
+particular level to that log and these
+
+00:18:55.840 --> 00:18:58.160
+levels are usually let's say something
+
+00:18:58.160 --> 00:19:02.400
+like debug or info or warn let's say
+
+00:19:02.400 --> 00:19:05.440
+error or fat. These are the most common
+
+00:19:05.440 --> 00:19:08.160
+ones. At debug, we use the log level
+
+00:19:08.160 --> 00:19:11.360
+debug when we are in development and we
+
+00:19:11.360 --> 00:19:13.760
+are trying to basically debug something.
+
+00:19:13.760 --> 00:19:15.919
+We are trying to troubleshoot something
+
+00:19:15.919 --> 00:19:18.480
+and we need as much details about the
+
+00:19:18.480 --> 00:19:20.080
+behavior of the systems as possible.
+
+00:19:20.080 --> 00:19:22.880
+These debug logs can be a bit
+
+00:19:22.880 --> 00:19:25.360
+overwhelming. So that's why we only care
+
+00:19:25.360 --> 00:19:28.080
+about debug logs uh in development. We
+
+00:19:28.080 --> 00:19:30.400
+usually disable it in production. Then
+
+00:19:30.400 --> 00:19:32.640
+comes the info logs. Uh these are
+
+00:19:32.640 --> 00:19:34.640
+general application operations. The
+
+00:19:34.640 --> 00:19:36.320
+business events let's say you have a
+
+00:19:36.320 --> 00:19:39.039
+to-do application then if a to-do gets
+
+00:19:39.039 --> 00:19:43.280
+created then we use log.info to log that
+
+00:19:43.280 --> 00:19:46.320
+event general information or successful
+
+00:19:46.320 --> 00:19:48.080
+operations any kind of successful
+
+00:19:48.080 --> 00:19:50.240
+operation we can use the info level.
+
+00:19:50.240 --> 00:19:53.520
+Same way warning uh these are events uh
+
+00:19:53.520 --> 00:19:56.400
+which are in between info and error.
+
+00:19:56.400 --> 00:19:59.120
+This is not a successful operation and
+
+00:19:59.120 --> 00:20:01.679
+this is also not critical enough that we
+
+00:20:01.679 --> 00:20:05.039
+want to add it as an error. For example,
+
+00:20:05.039 --> 00:20:08.400
+if for a user the authentication fails
+
+00:20:08.400 --> 00:20:11.520
+then we just log that event as a warning
+
+00:20:11.520 --> 00:20:14.000
+that this user has typed a wrong
+
+00:20:14.000 --> 00:20:16.720
+password but this is not an error. This
+
+00:20:16.720 --> 00:20:19.840
+is not our fault. Right? So in those
+
+00:20:19.840 --> 00:20:21.840
+cases we can use the warn level. Same
+
+00:20:21.840 --> 00:20:23.679
+way for errors. Any kind of errors you
+
+00:20:23.679 --> 00:20:26.240
+can imagine the validation errors or if
+
+00:20:26.240 --> 00:20:28.400
+your database query fails all kinds of
+
+00:20:28.400 --> 00:20:30.159
+errors we log it as errors. This is the
+
+00:20:30.159 --> 00:20:31.919
+most common one. One of the reasons we
+
+00:20:31.919 --> 00:20:33.840
+use logging in the first place. Then
+
+00:20:33.840 --> 00:20:37.679
+comes the fatal. The fatal is uh pretty
+
+00:20:37.679 --> 00:20:40.960
+serious. Once you log something with the
+
+00:20:40.960 --> 00:20:43.039
+level fatal, your application mostly
+
+00:20:43.039 --> 00:20:45.919
+stops and it restarts depending on your
+
+00:20:45.919 --> 00:20:48.159
+infrastructure configurations. But fatal
+
+00:20:48.159 --> 00:20:49.919
+basically means that this is a very
+
+00:20:49.919 --> 00:20:52.799
+serious bug, a very serious issue and
+
+00:20:52.799 --> 00:20:54.720
+your application is shutting down. And
+
+00:20:54.720 --> 00:20:56.799
+that's all about levels. And we'll go
+
+00:20:56.799 --> 00:20:59.600
+through the code to get more intuition
+
+00:20:59.600 --> 00:21:01.919
+about log levels and everything. But
+
+00:21:01.919 --> 00:21:03.840
+let's just get through the theory part
+
+00:21:03.840 --> 00:21:06.640
+first and we'll see what it looks like.
+
+00:21:06.640 --> 00:21:10.080
+Then comes structured versus
+
+00:21:10.080 --> 00:21:14.400
+unstructured logs. We usually log in two
+
+00:21:14.400 --> 00:21:16.880
+different kinds of ways. The first kind
+
+00:21:16.880 --> 00:21:20.159
+is console logs. When you are in your
+
+00:21:20.159 --> 00:21:21.840
+development environment, when you are
+
+00:21:21.840 --> 00:21:23.440
+running your back end in your local,
+
+00:21:23.440 --> 00:21:26.880
+then we want to log whatever logs that
+
+00:21:26.880 --> 00:21:29.600
+we are recording throughout our
+
+00:21:29.600 --> 00:21:32.240
+application running. We want to log
+
+00:21:32.240 --> 00:21:34.559
+those in our console. Wherever you are
+
+00:21:34.559 --> 00:21:36.720
+running in your VS code console, in your
+
+00:21:36.720 --> 00:21:38.320
+terminal, whatever console, we want to
+
+00:21:38.320 --> 00:21:40.799
+log them. And we want to log them in a
+
+00:21:40.799 --> 00:21:43.360
+readable way in a more attractive way
+
+00:21:43.360 --> 00:21:46.159
+because it's easier to understand. It's
+
+00:21:46.159 --> 00:21:48.799
+easier to spot issues and it's easier to
+
+00:21:48.799 --> 00:21:51.280
+fix them. So during development we want
+
+00:21:51.280 --> 00:21:52.960
+to keep the logs readable. We want to
+
+00:21:52.960 --> 00:21:55.120
+keep the logs attractive with colors and
+
+00:21:55.120 --> 00:21:57.919
+all. And we want to make it human
+
+00:21:57.919 --> 00:22:00.159
+readable in the sense it should be plain
+
+00:22:00.159 --> 00:22:02.640
+text. The same way structural logging.
+
+00:22:02.640 --> 00:22:04.799
+Structural logging basically means JSON
+
+00:22:04.799 --> 00:22:07.360
+is the most popular format for
+
+00:22:07.360 --> 00:22:09.120
+structural logging. Instead of printing
+
+00:22:09.120 --> 00:22:11.679
+human readable text what we do we print
+
+00:22:11.679 --> 00:22:14.480
+the error in JSON format and it will
+
+00:22:14.480 --> 00:22:16.320
+have all the parameters that what is the
+
+00:22:16.320 --> 00:22:18.799
+status of the error what is the message
+
+00:22:18.799 --> 00:22:20.799
+of the error and all these things but if
+
+00:22:20.799 --> 00:22:22.880
+we do this in development environment uh
+
+00:22:22.880 --> 00:22:27.200
+it's hard to read and it's easy to miss
+
+00:22:27.200 --> 00:22:30.080
+issues miss errors in our system that's
+
+00:22:30.080 --> 00:22:33.600
+why we use JSON logging or structured
+
+00:22:33.600 --> 00:22:35.840
+logging in our production systems
+
+00:22:35.840 --> 00:22:39.039
+because in our production system. All
+
+00:22:39.039 --> 00:22:42.400
+these logs are either depending on your
+
+00:22:42.400 --> 00:22:45.520
+configuration are either getting parsed
+
+00:22:45.520 --> 00:22:47.919
+through some kind of log management
+
+00:22:47.919 --> 00:22:50.400
+application. Let's say we have ELK stack
+
+00:22:50.400 --> 00:22:52.720
+or if you are using the open-source
+
+00:22:52.720 --> 00:22:55.760
+tools like Loki, Promptale, Graphana,
+
+00:22:55.760 --> 00:22:58.000
+the whole graphana stack. All these logs
+
+00:22:58.000 --> 00:23:00.799
+are getting parsed. If they are in text
+
+00:23:00.799 --> 00:23:02.880
+format, then all these tools they'll
+
+00:23:02.880 --> 00:23:04.799
+have a hard time parsing it and they'll
+
+00:23:04.799 --> 00:23:06.320
+face a lot of errors. which is not
+
+00:23:06.320 --> 00:23:09.840
+efficient enough to parse a line of text
+
+00:23:09.840 --> 00:23:12.960
+and extract valuable parameters like the
+
+00:23:12.960 --> 00:23:14.799
+user ID, the request ID and things like
+
+00:23:14.799 --> 00:23:17.679
+that. That's why in production system we
+
+00:23:17.679 --> 00:23:20.000
+log in JSON format so that it's easy to
+
+00:23:20.000 --> 00:23:22.320
+parse and it's easy to extract all the
+
+00:23:22.320 --> 00:23:24.320
+valuable information. That's all about
+
+00:23:24.320 --> 00:23:26.159
+structured and unstructured logging. In
+
+00:23:26.159 --> 00:23:28.000
+development we use unstructured logging
+
+00:23:28.000 --> 00:23:30.480
+to make it userfriendly to make it easy
+
+00:23:30.480 --> 00:23:32.080
+to spot errors in development
+
+00:23:32.080 --> 00:23:35.039
+environment. In production, we log in
+
+00:23:35.039 --> 00:23:38.559
+JSON format so that it's easier for our
+
+00:23:38.559 --> 00:23:40.799
+tools, the log management tools to parse
+
+00:23:40.799 --> 00:23:42.640
+our logs and give us the valuable
+
+00:23:42.640 --> 00:23:44.799
+insights. Since we are mostly talking
+
+00:23:44.799 --> 00:23:47.280
+about practices, I think it is better to
+
+00:23:47.280 --> 00:23:49.360
+to show how they actually work instead
+
+00:23:49.360 --> 00:23:52.000
+of just talking in theory. Even though
+
+00:23:52.000 --> 00:23:54.400
+that's the whole point of this series,
+
+00:23:54.400 --> 00:23:56.559
+we'll make an exception for this video
+
+00:23:56.559 --> 00:23:59.679
+so that we have an easier understanding
+
+00:23:59.679 --> 00:24:01.679
+about this all complicated logging,
+
+00:24:01.679 --> 00:24:03.600
+monitoring and observability. This is
+
+00:24:03.600 --> 00:24:06.640
+the code of a to-do application and the
+
+00:24:06.640 --> 00:24:09.280
+back end is written in Go and this
+
+00:24:09.280 --> 00:24:12.159
+application tries to follow all the
+
+00:24:12.159 --> 00:24:14.159
+practices the logging monitoring and
+
+00:24:14.159 --> 00:24:16.799
+observability and we are using a tool
+
+00:24:16.799 --> 00:24:20.000
+called New Relic. If we look up new
+
+00:24:20.000 --> 00:24:23.200
+relic, this is a complete solution for
+
+00:24:23.200 --> 00:24:25.440
+logging, monitoring and observability
+
+00:24:25.440 --> 00:24:28.000
+needs of different different systems. We
+
+00:24:28.000 --> 00:24:31.600
+also have tools called graphana which is
+
+00:24:31.600 --> 00:24:33.520
+actually the front end part the
+
+00:24:33.520 --> 00:24:36.240
+dashboard part and the back end is
+
+00:24:36.240 --> 00:24:38.799
+usually dealt with Prometheus which
+
+00:24:38.799 --> 00:24:40.720
+actually builds all these metrics and
+
+00:24:40.720 --> 00:24:44.320
+all. These are the tools that's used in
+
+00:24:44.320 --> 00:24:47.120
+most of the enterprises. the graphana
+
+00:24:47.120 --> 00:24:49.440
+stack that we like to call with
+
+00:24:49.440 --> 00:24:52.559
+Prometheus, Graphfana, Promptale and
+
+00:24:52.559 --> 00:24:56.320
+Jagger for traces. But if you want a
+
+00:24:56.320 --> 00:24:59.520
+simple integration, a simple workflow,
+
+00:24:59.520 --> 00:25:01.760
+then something like New Relic makes more
+
+00:25:01.760 --> 00:25:04.400
+sense. If you don't have the team size,
+
+00:25:04.400 --> 00:25:06.400
+if you don't have the resources to
+
+00:25:06.400 --> 00:25:08.400
+maintain all these different open-source
+
+00:25:08.400 --> 00:25:10.960
+tools, then you can definitely go for
+
+00:25:10.960 --> 00:25:12.480
+something like New Relic. And that's
+
+00:25:12.480 --> 00:25:14.720
+exactly what I have done in for this
+
+00:25:14.720 --> 00:25:16.880
+application. Configuring all these
+
+00:25:16.880 --> 00:25:19.360
+logging, monitoring and observability is
+
+00:25:19.360 --> 00:25:21.200
+pretty complicated. If you don't have
+
+00:25:21.200 --> 00:25:22.799
+the experience, if you don't have the
+
+00:25:22.799 --> 00:25:26.240
+time for it, then going with a
+
+00:25:26.240 --> 00:25:28.400
+proprietary solution makes more sense.
+
+00:25:28.400 --> 00:25:31.120
+So with that context, let me show how we
+
+00:25:31.120 --> 00:25:32.640
+have implemented logging monitoring and
+
+00:25:32.640 --> 00:25:34.480
+observability in this system. How they
+
+00:25:34.480 --> 00:25:37.360
+actually work and with this we'll
+
+00:25:37.360 --> 00:25:39.520
+understand how different different parts
+
+00:25:39.520 --> 00:25:41.200
+of logging monitoring and observability
+
+00:25:41.200 --> 00:25:45.360
+work. So the first part if we see so
+
+00:25:45.360 --> 00:25:47.840
+another thing is uh please don't try to
+
+00:25:47.840 --> 00:25:50.480
+understand the code don't try to uh
+
+00:25:50.480 --> 00:25:52.640
+memorize the code and don't get
+
+00:25:52.640 --> 00:25:54.480
+overwhelmed the whole point of this
+
+00:25:54.480 --> 00:25:57.520
+video is just to show how the operations
+
+00:25:57.520 --> 00:25:59.360
+work how the practices work in the
+
+00:25:59.360 --> 00:26:00.799
+logging monitoring and observability
+
+00:26:00.799 --> 00:26:03.919
+topic not the code but we are just using
+
+00:26:03.919 --> 00:26:06.799
+the code. This is the file which creates
+
+00:26:06.799 --> 00:26:09.279
+a new logger before our application
+
+00:26:09.279 --> 00:26:12.000
+starts and it has a couple of
+
+00:26:12.000 --> 00:26:14.320
+configurations. The first thing that I
+
+00:26:14.320 --> 00:26:16.159
+want to show because we just talked
+
+00:26:16.159 --> 00:26:18.559
+about is different different levels of
+
+00:26:18.559 --> 00:26:20.480
+logging. We have a function called get
+
+00:26:20.480 --> 00:26:23.760
+log level which basically checks if we
+
+00:26:23.760 --> 00:26:26.960
+are in development mode which means that
+
+00:26:26.960 --> 00:26:29.279
+we are running in our local or if we are
+
+00:26:29.279 --> 00:26:31.360
+in production mode which means that we
+
+00:26:31.360 --> 00:26:32.880
+have deployed our application it's
+
+00:26:32.880 --> 00:26:35.039
+running in our infrastructure depending
+
+00:26:35.039 --> 00:26:38.480
+on that it either returns an info level
+
+00:26:38.480 --> 00:26:42.000
+or a debug level because in local we
+
+00:26:42.000 --> 00:26:44.559
+want more logs for debugging purpose and
+
+00:26:44.559 --> 00:26:46.960
+in production we want just the
+
+00:26:46.960 --> 00:26:49.600
+information related logs And using this
+
+00:26:49.600 --> 00:26:51.200
+function we can filter out we can
+
+00:26:51.200 --> 00:26:53.840
+configure that. The second thing is the
+
+00:26:53.840 --> 00:26:55.919
+structured versus unstructured logging
+
+00:26:55.919 --> 00:26:58.880
+thing. By default we have set the
+
+00:26:58.880 --> 00:27:01.520
+logging format as console because it is
+
+00:27:01.520 --> 00:27:04.080
+a development environment. But let's say
+
+00:27:04.080 --> 00:27:07.200
+we change it to JSON. And here instead
+
+00:27:07.200 --> 00:27:11.039
+of local we make it to now if we start
+
+00:27:11.039 --> 00:27:13.760
+the server task. As you can see that we
+
+00:27:13.760 --> 00:27:17.120
+are getting all the logs in JSON format
+
+00:27:17.120 --> 00:27:20.000
+and it's great for production
+
+00:27:20.000 --> 00:27:22.559
+environments but it's not very readable.
+
+00:27:22.559 --> 00:27:25.919
+If we go ahead and change it back to the
+
+00:27:25.919 --> 00:27:29.440
+development setup from env. This is what
+
+00:27:29.440 --> 00:27:32.320
+the development blogs look like as this
+
+00:27:32.320 --> 00:27:34.799
+is definitely more readable in our local
+
+00:27:34.799 --> 00:27:37.360
+environment. We can clearly see that the
+
+00:27:37.360 --> 00:27:39.360
+first log is about connecting to
+
+00:27:39.360 --> 00:27:41.600
+database. The second one started the
+
+00:27:41.600 --> 00:27:43.840
+background job server and the third one
+
+00:27:43.840 --> 00:27:46.880
+is starting the server right as compared
+
+00:27:46.880 --> 00:27:49.760
+to the earlier uh JSON format which is
+
+00:27:49.760 --> 00:27:51.760
+not very easy to understand but it's
+
+00:27:51.760 --> 00:27:54.000
+definitely easy to parse for other
+
+00:27:54.000 --> 00:27:56.559
+tools. Now the second thing that we
+
+00:27:56.559 --> 00:27:59.919
+talked about was monitoring and for that
+
+00:27:59.919 --> 00:28:02.480
+to work what we have done if we go to
+
+00:28:02.480 --> 00:28:05.039
+the router we have set up this
+
+00:28:05.039 --> 00:28:07.919
+middleware called uh Newelic middleware.
+
+00:28:07.919 --> 00:28:10.880
+If we go inside that is basically
+
+00:28:10.880 --> 00:28:13.039
+initializing a new middleware with
+
+00:28:13.039 --> 00:28:15.440
+wrapping our whole app. What happens
+
+00:28:15.440 --> 00:28:17.760
+exactly with this middleware is if we
+
+00:28:17.760 --> 00:28:20.320
+look at the source code every time a new
+
+00:28:20.320 --> 00:28:23.360
+request comes it does something the it
+
+00:28:23.360 --> 00:28:26.320
+instruments the whole request. Now if
+
+00:28:26.320 --> 00:28:28.399
+you are talking about observability two
+
+00:28:28.399 --> 00:28:32.080
+terms you'll hear very frequently. One
+
+00:28:32.080 --> 00:28:34.159
+is instrumentation. The second one is
+
+00:28:34.159 --> 00:28:36.559
+open telemetry. Instrumentation is
+
+00:28:36.559 --> 00:28:39.520
+basically the practice of actually
+
+00:28:39.520 --> 00:28:42.159
+measuring different different attributes
+
+00:28:42.159 --> 00:28:44.399
+of your function which is closely
+
+00:28:44.399 --> 00:28:46.240
+related to when we call a system
+
+00:28:46.240 --> 00:28:48.080
+observable. The second thing is open
+
+00:28:48.080 --> 00:28:51.200
+telemetry. Open telemetry is a standard.
+
+00:28:51.200 --> 00:28:54.000
+It is a recent addition and it provides
+
+00:28:54.000 --> 00:28:59.120
+a whole ecosystem of tools and SDKs and
+
+00:28:59.120 --> 00:29:02.240
+best practices and resources so that you
+
+00:29:02.240 --> 00:29:04.960
+can properly instrument your
+
+00:29:04.960 --> 00:29:06.799
+application. It does not matter what
+
+00:29:06.799 --> 00:29:08.640
+language that you're using whether it is
+
+00:29:08.640 --> 00:29:11.600
+NodeJS or Golang, Python does not
+
+00:29:11.600 --> 00:29:14.799
+matter. The community has built enough
+
+00:29:14.799 --> 00:29:17.679
+APIs, SDKs and tools for all the
+
+00:29:17.679 --> 00:29:19.760
+languages, all the major languages and
+
+00:29:19.760 --> 00:29:22.640
+it is an open standard even though we
+
+00:29:22.640 --> 00:29:25.919
+are using a proprietary tool like uh New
+
+00:29:25.919 --> 00:29:28.480
+Relic. We can definitely integrate an
+
+00:29:28.480 --> 00:29:30.480
+open telemetry collector so that we can
+
+00:29:30.480 --> 00:29:32.480
+have more control about how we are
+
+00:29:32.480 --> 00:29:34.960
+instrumenting our requests, how we are
+
+00:29:34.960 --> 00:29:36.960
+instrumenting our components. That is a
+
+00:29:36.960 --> 00:29:40.799
+side note. If we take a look at one
+
+00:29:40.799 --> 00:29:43.039
+function which is called create to-do.
+
+00:29:43.039 --> 00:29:46.000
+It is a service which creates a new
+
+00:29:46.000 --> 00:29:49.679
+to-do. And if you try to track down what
+
+00:29:49.679 --> 00:29:51.840
+exactly are we doing with the whole
+
+00:29:51.840 --> 00:29:53.919
+logging monitoring and observability
+
+00:29:53.919 --> 00:29:56.960
+workflow in the first statement after
+
+00:29:56.960 --> 00:29:59.760
+the function starts executing we are
+
+00:29:59.760 --> 00:30:02.480
+taking out the transaction which we have
+
+00:30:02.480 --> 00:30:06.320
+put inside a context. We have a
+
+00:30:06.320 --> 00:30:08.880
+middleware which is called enhanced
+
+00:30:08.880 --> 00:30:13.120
+tracing. And when this middleware is
+
+00:30:13.120 --> 00:30:16.559
+first triggered during the life cycle of
+
+00:30:16.559 --> 00:30:18.320
+a request, this is the first point of
+
+00:30:18.320 --> 00:30:20.480
+contact. Here we create a new
+
+00:30:20.480 --> 00:30:22.799
+transaction using we create a new
+
+00:30:22.799 --> 00:30:26.000
+transaction using the new relic method
+
+00:30:26.000 --> 00:30:28.399
+and we add some of the parameters like
+
+00:30:28.399 --> 00:30:30.960
+the service name which we take from our
+
+00:30:30.960 --> 00:30:33.520
+configuration. Then the environment
+
+00:30:33.520 --> 00:30:35.760
+whether it is local or production the IP
+
+00:30:35.760 --> 00:30:38.720
+address and the user agent the request
+
+00:30:38.720 --> 00:30:41.760
+ID we fetch the request ID and the user
+
+00:30:41.760 --> 00:30:45.840
+ID the user email tenant ID etc. All the
+
+00:30:45.840 --> 00:30:48.320
+information that we need during our
+
+00:30:48.320 --> 00:30:51.279
+logs, our traces, we add it inside this
+
+00:30:51.279 --> 00:30:54.240
+transaction and then what we do, we add
+
+00:30:54.240 --> 00:30:56.640
+this particular transaction into our
+
+00:30:56.640 --> 00:30:58.960
+context. So that when the request
+
+00:30:58.960 --> 00:31:01.679
+reaches the service method which is this
+
+00:31:01.679 --> 00:31:04.080
+method, we already have a transaction
+
+00:31:04.080 --> 00:31:07.120
+which we have saved inside our context.
+
+00:31:07.120 --> 00:31:09.360
+We can use that transaction to proceed
+
+00:31:09.360 --> 00:31:11.520
+further. What happens with this workflow
+
+00:31:11.520 --> 00:31:16.320
+is a single request will have a trace
+
+00:31:16.320 --> 00:31:18.240
+which will start from that middleware
+
+00:31:18.240 --> 00:31:20.159
+where we are creating the transaction
+
+00:31:20.159 --> 00:31:22.640
+then it will reach the validation layer
+
+00:31:22.640 --> 00:31:24.720
+then it will reach the service layer and
+
+00:31:24.720 --> 00:31:27.039
+all of this will be a single instance of
+
+00:31:27.039 --> 00:31:30.159
+a trace and that's how we'll be able to
+
+00:31:30.159 --> 00:31:33.039
+debug our issues. So in the first
+
+00:31:33.039 --> 00:31:34.960
+statement we try to take out the
+
+00:31:34.960 --> 00:31:37.360
+transaction from our context and this
+
+00:31:37.360 --> 00:31:39.279
+statement basically means that when this
+
+00:31:39.279 --> 00:31:41.279
+function returns we want to end this
+
+00:31:41.279 --> 00:31:43.919
+transaction for this particular segment
+
+00:31:43.919 --> 00:31:46.480
+which is the to-do create service. Then
+
+00:31:46.480 --> 00:31:48.880
+since we service layer we want to add
+
+00:31:48.880 --> 00:31:51.200
+two more attributes to this particular
+
+00:31:51.200 --> 00:31:55.279
+transaction. The user ID and the title
+
+00:31:55.279 --> 00:31:57.679
+of the to-do that the user has requested
+
+00:31:57.679 --> 00:32:00.640
+for. Then comes our login. As we have
+
+00:32:00.640 --> 00:32:02.640
+discussed before, we want to log every
+
+00:32:02.640 --> 00:32:04.880
+single important event in our
+
+00:32:04.880 --> 00:32:08.080
+application. That's why at this point we
+
+00:32:08.080 --> 00:32:10.720
+are logging that we are performing an
+
+00:32:10.720 --> 00:32:12.720
+operation which is called create to-do.
+
+00:32:12.720 --> 00:32:15.440
+This is the title of that to-do and we
+
+00:32:15.440 --> 00:32:17.360
+want to log this particular event. Same
+
+00:32:17.360 --> 00:32:20.320
+way if a priority is passed in the
+
+00:32:20.320 --> 00:32:22.559
+payload, the request payload that the
+
+00:32:22.559 --> 00:32:25.600
+user has sent, we are adding this
+
+00:32:25.600 --> 00:32:28.080
+attribute also to that transaction. It
+
+00:32:28.080 --> 00:32:30.080
+is available in the trace and we are
+
+00:32:30.080 --> 00:32:32.880
+also logging that. Then we are logging a
+
+00:32:32.880 --> 00:32:35.519
+message which is of info level that we
+
+00:32:35.519 --> 00:32:38.080
+are initiating the process of creating a
+
+00:32:38.080 --> 00:32:40.399
+new to-do and here we are doing some
+
+00:32:40.399 --> 00:32:42.240
+kind of validation with the children and
+
+00:32:42.240 --> 00:32:44.799
+parent relation. Same way here at this
+
+00:32:44.799 --> 00:32:46.960
+point we execute the database operation
+
+00:32:46.960 --> 00:32:50.960
+which creates the to-do and if we face
+
+00:32:50.960 --> 00:32:53.840
+any kind of error at this point we are
+
+00:32:53.840 --> 00:32:56.000
+logging that error again with the level
+
+00:32:56.000 --> 00:32:59.279
+of error we are adding this error to our
+
+00:32:59.279 --> 00:33:01.919
+trace using this particular transaction
+
+00:33:01.919 --> 00:33:03.919
+and we are also adding the attribute
+
+00:33:03.919 --> 00:33:06.799
+that this operation create so that we
+
+00:33:06.799 --> 00:33:09.679
+can know that for this operation the
+
+00:33:09.679 --> 00:33:12.480
+result is an error but if it is
+
+00:33:12.480 --> 00:33:15.200
+successful ful then we are adding that
+
+00:33:15.200 --> 00:33:18.000
+the operation is create and we have
+
+00:33:18.000 --> 00:33:20.480
+created a to-do with this particular ID.
+
+00:33:20.480 --> 00:33:23.840
+We are also adding a log with the level
+
+00:33:23.840 --> 00:33:27.519
+debug. We are printing logs with the
+
+00:33:27.519 --> 00:33:30.880
+debug level that a to-do was created
+
+00:33:30.880 --> 00:33:32.880
+successfully with this particular ID.
+
+00:33:32.880 --> 00:33:34.559
+This will not be visible in our
+
+00:33:34.559 --> 00:33:36.640
+production systems or our production
+
+00:33:36.640 --> 00:33:41.600
+log. And finally we are logging another
+
+00:33:41.600 --> 00:33:44.000
+important event which is a business
+
+00:33:44.000 --> 00:33:47.279
+event log for the operation to-do is
+
+00:33:47.279 --> 00:33:50.320
+created and all the associated metadata
+
+00:33:50.320 --> 00:33:52.640
+with it. The ID of the to-do with the
+
+00:33:52.640 --> 00:33:55.039
+title, the category ID and the priority.
+
+00:33:55.039 --> 00:33:57.919
+And this is how a workflow looks like
+
+00:33:57.919 --> 00:34:00.880
+with all the logging and observability.
+
+00:34:00.880 --> 00:34:03.039
+And we'll see the monitoring part just a
+
+00:34:03.039 --> 00:34:06.480
+bit in our New Relic dashboard. So going
+
+00:34:06.480 --> 00:34:09.440
+back let me change it back to JSON so
+
+00:34:09.440 --> 00:34:12.560
+that these logs are visible in our New
+
+00:34:12.560 --> 00:34:16.960
+Relic dashboard and I have made the log
+
+00:34:16.960 --> 00:34:20.800
+as JSON and change the value to
+
+00:34:20.800 --> 00:34:23.280
+production for the server. Uh this is
+
+00:34:23.280 --> 00:34:26.240
+the dashboard of New Relic and if we
+
+00:34:26.240 --> 00:34:29.440
+click on our application these are some
+
+00:34:29.440 --> 00:34:33.200
+of the data error rates that transaction
+
+00:34:33.200 --> 00:34:35.919
+time etc etc. Since there was no
+
+00:34:35.919 --> 00:34:38.240
+activity in the last 30 minutes, there
+
+00:34:38.240 --> 00:34:41.760
+was no data to display here. But let's
+
+00:34:41.760 --> 00:34:45.520
+trigger some requests here. Say for get
+
+00:34:45.520 --> 00:34:48.159
+all to-dos. This is the open API
+
+00:34:48.159 --> 00:34:50.639
+interface where we can test our APIs.
+
+00:34:50.639 --> 00:34:54.079
+And if we let if we fire this API a
+
+00:34:54.079 --> 00:34:55.599
+couple of times since we have not
+
+00:34:55.599 --> 00:34:58.000
+provided any token, we are getting an
+
+00:34:58.000 --> 00:35:00.560
+error of unauthorized. But we want to
+
+00:35:00.560 --> 00:35:03.119
+check if this error gets logged in our
+
+00:35:03.119 --> 00:35:05.119
+dashboard. trigger this a couple of
+
+00:35:05.119 --> 00:35:09.200
+times. Then going back, go to errors in
+
+00:35:09.200 --> 00:35:12.240
+our dashboard. Let's do a refresh here
+
+00:35:12.240 --> 00:35:16.240
+and going to the HTTP error type. Now
+
+00:35:16.240 --> 00:35:19.040
+here we can see that uh we have got a
+
+00:35:19.040 --> 00:35:22.079
+couple of unauthorized errors and these
+
+00:35:22.079 --> 00:35:24.480
+are the related logs as we have
+
+00:35:24.480 --> 00:35:26.480
+discussed before in our whole logging,
+
+00:35:26.480 --> 00:35:28.320
+monitoring and observability setup. All
+
+00:35:28.320 --> 00:35:31.280
+these things work together so that we
+
+00:35:31.280 --> 00:35:33.200
+have a complete understanding of our
+
+00:35:33.200 --> 00:35:35.920
+system so that we can debug better. So
+
+00:35:35.920 --> 00:35:38.320
+coming from our metrics, these things
+
+00:35:38.320 --> 00:35:41.760
+are called metrics. If we go here, if we
+
+00:35:41.760 --> 00:35:44.480
+go to the summary part, these are called
+
+00:35:44.480 --> 00:35:47.040
+the metrics. What is the average
+
+00:35:47.040 --> 00:35:49.280
+transaction time, the throughput, the
+
+00:35:49.280 --> 00:35:51.040
+errors, these are the metrics, actual
+
+00:35:51.040 --> 00:35:54.000
+numbers that we can see so that we can
+
+00:35:54.000 --> 00:35:57.280
+quantify the state of our system. And
+
+00:35:57.280 --> 00:35:59.839
+from the metrics, let's say from error,
+
+00:35:59.839 --> 00:36:02.960
+it's around 80% average. From the
+
+00:36:02.960 --> 00:36:05.839
+errors, we can find the logs. And if we
+
+00:36:05.839 --> 00:36:08.480
+click on this log, the unauthorized
+
+00:36:08.480 --> 00:36:10.800
+part, we can see all the information
+
+00:36:10.800 --> 00:36:13.359
+that was associated with this log. This
+
+00:36:13.359 --> 00:36:16.320
+is the name of our application. There's
+
+00:36:16.320 --> 00:36:18.720
+the environment that was running on.
+
+00:36:18.720 --> 00:36:20.240
+This is the error code who is
+
+00:36:20.240 --> 00:36:23.920
+unauthorized, the host name, the IP, the
+
+00:36:23.920 --> 00:36:26.800
+level of the error, the message, what is
+
+00:36:26.800 --> 00:36:29.680
+the method, the get method, what is the
+
+00:36:29.680 --> 00:36:32.000
+API route that we are trying to fetch,
+
+00:36:32.000 --> 00:36:35.680
+which is the /todos part and the span
+
+00:36:35.680 --> 00:36:38.079
+ID, the timestamp and everything related
+
+00:36:38.079 --> 00:36:42.160
+to this log. This part is called a log.
+
+00:36:42.160 --> 00:36:44.960
+And this is also connected to a trace.
+
+00:36:44.960 --> 00:36:47.520
+As I said, we have three pillars. One is
+
+00:36:47.520 --> 00:36:50.320
+logging, second is metrics and the third
+
+00:36:50.320 --> 00:36:53.280
+one is traces. Now if we click on this,
+
+00:36:53.280 --> 00:36:56.720
+this is the whole trace that we can look
+
+00:36:56.720 --> 00:36:59.119
+more into and get more information from
+
+00:36:59.119 --> 00:37:01.280
+here. Similarly, if we want to take a
+
+00:37:01.280 --> 00:37:03.359
+look at our transactions in
+
+00:37:03.359 --> 00:37:06.720
+transactions, we have in code uh at this
+
+00:37:06.720 --> 00:37:08.160
+part we are talking about transaction
+
+00:37:08.160 --> 00:37:10.400
+and we are adding more attributes.
+
+00:37:10.400 --> 00:37:12.720
+transaction and the whole path of the
+
+00:37:12.720 --> 00:37:14.320
+transaction that was getting tracked
+
+00:37:14.320 --> 00:37:16.800
+here and we can track and we can see the
+
+00:37:16.800 --> 00:37:19.200
+results of all those transaction from
+
+00:37:19.200 --> 00:37:22.480
+this dashboard. So if we click on this
+
+00:37:22.480 --> 00:37:25.440
+/todos we can get all these different
+
+00:37:25.440 --> 00:37:28.480
+data for this particular transaction
+
+00:37:28.480 --> 00:37:30.320
+different error rate the different
+
+00:37:30.320 --> 00:37:32.480
+response time and all these different
+
+00:37:32.480 --> 00:37:35.359
+data. Similarly, if we click on the go
+
+00:37:35.359 --> 00:37:38.000
+runtime, we can get more information
+
+00:37:38.000 --> 00:37:41.280
+about the system where our application
+
+00:37:41.280 --> 00:37:43.520
+backend application is actually running.
+
+00:37:43.520 --> 00:37:46.160
+This is the garbage collection time, the
+
+00:37:46.160 --> 00:37:48.720
+memory uses which is just 3 MB, the
+
+00:37:48.720 --> 00:37:51.520
+throughput and the average response time
+
+00:37:51.520 --> 00:37:54.079
+and all these different things. So, this
+
+00:37:54.079 --> 00:37:57.200
+is what I wanted to show in this video.
+
+00:37:57.200 --> 00:37:59.760
+The whole discussion about logging,
+
+00:37:59.760 --> 00:38:02.480
+monitoring and observability. This is
+
+00:38:02.480 --> 00:38:05.520
+just a practice and we implement these
+
+00:38:05.520 --> 00:38:08.000
+practices in a spectrum. We cannot say
+
+00:38:08.000 --> 00:38:10.079
+that a system is completely observable.
+
+00:38:10.079 --> 00:38:13.040
+It is logging and monitoring the 100% of
+
+00:38:13.040 --> 00:38:16.240
+the parameters. But we implement this in
+
+00:38:16.240 --> 00:38:18.880
+a spectrum and we have different
+
+00:38:18.880 --> 00:38:21.920
+different tools to record and measure
+
+00:38:21.920 --> 00:38:23.839
+them. If we are going with the open
+
+00:38:23.839 --> 00:38:26.480
+source route, we have Graphana, we have
+
+00:38:26.480 --> 00:38:29.520
+Loki, we have Prometheus, Jagger for the
+
+00:38:29.520 --> 00:38:31.760
+traces. And if we are going with a
+
+00:38:31.760 --> 00:38:34.400
+proprietary software so that our whole
+
+00:38:34.400 --> 00:38:36.880
+setup is a little more simplified then
+
+00:38:36.880 --> 00:38:39.839
+we have services like Newelic data dog
+
+00:38:39.839 --> 00:38:42.160
+etc etc. And using these services
+
+00:38:42.160 --> 00:38:44.320
+whether it is opensource or it is
+
+00:38:44.320 --> 00:38:46.320
+proprietary we can get all these
+
+00:38:46.320 --> 00:38:48.400
+different information about the state of
+
+00:38:48.400 --> 00:38:51.599
+our service the state of our application
+
+00:38:51.599 --> 00:38:53.520
+the state of our infrastructure
+
+00:38:53.520 --> 00:38:55.359
+different interaction of different
+
+00:38:55.359 --> 00:38:57.680
+different components and everything we
+
+00:38:57.680 --> 00:38:59.680
+can imagine. Of course, we have to
+
+00:38:59.680 --> 00:39:02.240
+actually implement that as we saw in our
+
+00:39:02.240 --> 00:39:04.880
+code to have that result in the first
+
+00:39:04.880 --> 00:39:07.359
+place. But assuming that we have done
+
+00:39:07.359 --> 00:39:09.760
+everything from our part in the code
+
+00:39:09.760 --> 00:39:11.520
+side, we'll have a complete
+
+00:39:11.520 --> 00:39:14.000
+understanding, a complete dashboard view
+
+00:39:14.000 --> 00:39:15.760
+in whatever software that we are using,
+
+00:39:15.760 --> 00:39:18.240
+it does not matter. But this whole
+
+00:39:18.240 --> 00:39:20.560
+workflow of logging, monitoring and
+
+00:39:20.560 --> 00:39:22.960
+observability is a collective effort.
+
+00:39:22.960 --> 00:39:26.160
+You as a developer have to do it on code
+
+00:39:26.160 --> 00:39:28.960
+level and the infrastructure people the
+
+00:39:28.960 --> 00:39:31.520
+devops people they also have to have the
+
+00:39:31.520 --> 00:39:33.359
+correct setup so that they can collect
+
+00:39:33.359 --> 00:39:35.760
+they can monitor all these metrics and
+
+00:39:35.760 --> 00:39:37.440
+they can collect all these logs and
+
+00:39:37.440 --> 00:39:40.480
+traces. So that's all there is to talk
+
+00:39:40.480 --> 00:39:41.839
+about logging monitoring and
+
+00:39:41.839 --> 00:39:44.000
+observability. There is not particularly
+
+00:39:44.000 --> 00:39:46.400
+skill that you have to learn but you
+
+00:39:46.400 --> 00:39:48.960
+have to keep in mind that this is a very
+
+00:39:48.960 --> 00:39:52.560
+important part of any production

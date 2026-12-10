@@ -1,0 +1,156 @@
+{
+  "title": "Backend from First Principles",
+  "author": "Sriniously",
+  "playlist": "https://www.youtube.com/playlist?list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1",
+  "channel": "https://www.youtube.com/@Sriniously",
+  "videos": [
+    {
+      "id": "0Rwb4Xmlcwc",
+      "order": 1,
+      "chapter": "roadmap",
+      "titleEn": "Roadmap for backend from first principles",
+      "titleAr": "خريطة الطريق إلى هندسة الخلفية",
+      "docs": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+        "https://12factor.net",
+        "https://spec.openapis.org"
+      ],
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "The map of backend engineering",
+          "start": 0,
+          "end": 433,
+          "code": false
+        },
+        {
+          "slug": "request-lifecycle",
+          "titleEn": "The life of a request",
+          "start": 433,
+          "end": 1064,
+          "code": false
+        },
+        {
+          "slug": "running-in-production",
+          "titleEn": "Running it in production",
+          "start": 1064,
+          "end": 1884,
+          "code": false
+        }
+      ],
+      "duration": 1884
+    },
+    {
+      "id": "3qFjZbFRSAU",
+      "order": 2,
+      "chapter": "path",
+      "titleEn": "Walk the path of a true backend engineer",
+      "titleAr": "طريق مهندس الخلفية الحقيقي",
+      "docs": [],
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Expectations, story, implementation, production",
+          "start": 0,
+          "end": 233,
+          "code": false
+        }
+      ],
+      "duration": 233
+    },
+    {
+      "id": "6Ss4dJD9Kzg",
+      "order": 3,
+      "chapter": "what-is-backend",
+      "titleEn": "What is a Backend, how do they work and why do we need them?",
+      "titleAr": "ما الخلفية وكيف تعمل ولماذا نحتاجها",
+      "docs": [
+        "https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Client-Server_overview"
+      ],
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "What a backend is and how it works",
+          "start": 0,
+          "end": 450,
+          "code": false
+        },
+        {
+          "slug": "why-frontends-need-one",
+          "titleEn": "Why frontends cannot hold backend logic",
+          "start": 450,
+          "end": 1141,
+          "code": false
+        }
+      ],
+      "duration": 1141
+    },
+    {
+      "id": "6fqZs5Z3k9A",
+      "order": 4,
+      "chapter": "benefits",
+      "titleEn": "Benefits of learning backend engineering from first principles",
+      "titleAr": "لماذا نتعلّم هندسة الخلفية من المبادئ الأولى",
+      "docs": [],
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "First principles, language fatigue and tools",
+          "start": 0,
+          "end": 610,
+          "code": false
+        }
+      ],
+      "duration": 610
+    },
+    {
+      "id": "a3C1DMswClQ",
+      "order": 5,
+      "chapter": "http",
+      "titleEn": "Understanding HTTP for backend engineers, where it all starts",
+      "titleAr": "فهم HTTP: من هنا تبدأ هندسة الخلفية",
+      "docs": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP",
+        "https://www.rfc-editor.org/rfc/rfc9110.html"
+      ],
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "What HTTP is, its evolution, and its messages",
+          "start": 0,
+          "end": 549,
+          "code": true
+        },
+        {
+          "slug": "headers-and-methods",
+          "titleEn": "Headers, methods and idempotency",
+          "start": 549,
+          "end": 1207,
+          "code": true
+        },
+        {
+          "slug": "cors",
+          "titleEn": "OPTIONS and the CORS workflow",
+          "start": 1207,
+          "end": 2331,
+          "code": true
+        },
+        {
+          "slug": "status-codes",
+          "titleEn": "Response status codes",
+          "start": 2331,
+          "end": 3320,
+          "code": true
+        },
+        {
+          "slug": "caching-and-the-wire",
+          "titleEn": "Caching, negotiation, compression and connections",
+          "start": 3320,
+          "end": 4693,
+          "code": true
+        }
+      ],
+      "duration": 4693
+    }
+  ]
+}
