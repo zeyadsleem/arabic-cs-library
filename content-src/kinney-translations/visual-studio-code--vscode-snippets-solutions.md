@@ -4,7 +4,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 
 في ما يلي بعض الحلول الممكنة [لهذه التمارين حول إنشاء المقاطع في Visual Studio Code](https://stevekinney.com/courses/visual-studio-code/vscode-snippet-exercises).
 
-## دالة أساسية
+## Basic Function (دالة أساسية بسيطة)
 
 ```json
 {
@@ -16,7 +16,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## دالة سهمية
+## Arrow Function (دالة سهمية مختصرة)
 
 ```json
 {
@@ -28,7 +28,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## دالة غير متزامنة
+## Async Function (دالة غير متزامنة)
 
 ```json
 {
@@ -44,7 +44,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## صنف أساسي
+## Basic Class (صنف أساسي بسيط)
 
 ```json
 {
@@ -56,7 +56,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## تابع الصنف
+## Class Method (تابع داخل الصنف)
 
 ```json
 {
@@ -68,7 +68,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## خاصية خاصة
+## Private Property (خاصية خاصة بالصنف)
 
 ```json
 {
@@ -80,7 +80,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## استيراد أساسي
+## Basic Import (استيراد أساسي بسيط)
 
 ```json
 {
@@ -92,7 +92,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## استيراد الكل
+## Import All (استيراد كل الصادرات)
 
 ```json
 {
@@ -104,7 +104,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## اسم نوع بديل
+## Type Alias (اسم نوع بديل)
 
 ```json
 {
@@ -116,7 +116,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## Promise
+## Promise (كائن الوعد)
 
 ```json
 {
@@ -128,7 +128,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## طلب `Workspace` أساسي
+## Basic `Workspace` Request (طلب `Workspace` أساسي)
 
 ```json
 {
@@ -151,7 +151,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## استيراد التصدير الافتراضي
+## Import Default Export (استيراد التصدير الافتراضي للملف)
 
 ```json
 {
@@ -163,7 +163,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## مسار Express أساسي
+## Basic Express Route (مسار أساسي في Express)
 
 ```json
 {
@@ -180,7 +180,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## مكوّن React أساسي
+## Basic React Component (مكوّن أساسي في React)
 
 ```json
 {
@@ -206,7 +206,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## مقطع ترويسة الملف
+## File Header Snippet (مقطع ترويسة الملف)
 
 ```json
 {
@@ -223,7 +223,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## التحويل إلى أحرف كبيرة
+## Transform to Uppercase (التحويل إلى أحرف كبيرة)
 
 ```json
 {
@@ -238,7 +238,7 @@ title: "حلول تمارين مقاطع الشيفرة في Visual Studio Code"
 }
 ```
 
-## الإحاطة بـ `try…catch`
+## Surround with `try…catch` (الإحاطة بـ `try…catch`)
 
 ```json
 {

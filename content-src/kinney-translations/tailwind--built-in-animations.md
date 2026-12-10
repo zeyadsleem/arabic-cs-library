@@ -2,45 +2,45 @@
 title: "الحركات المدمجة"
 ---
 
-تضيف تحويلات CSS (الدوران، والتحجيم، والإمالة، والإزاحة) حضورًا بصريًا لواجهات المستخدم. ويوفّر Tailwind CSS أصنافًا مساعِدة لهذه الخصائص، فتسمح لك بتطبيقها مباشرةً داخل HTML.
+تضيف تحويلات CSS (الدوران، والتحجيم، والإمالة، والإزاحة) حضورًا بصريًا لواجهات المستخدم. ويوفّر Tailwind CSS **utilities (أصنافًا مساعدة)** لهذه الخصائص، فتسمح لك بتطبيقها مباشرةً داخل HTML.
 
-## خصائص التحويل الأساسية
+## Core Transform Properties (خصائص التحويل الأساسية)
 
 فهم خصائص CSS هذه هو مفتاح استخدام التحويلات:
 
-### الخاصية `transform`
+### The `transform` Property (الخاصية `transform`)
 
-تطبّق هذه الخاصية دوال التحويل (مثل `rotate()`، `scale()`). وتضبطها أصناف Tailwind، وغالبًا باستخدام متغيّرات CSS لدمج عدة تأثيرات.
+تطبّق هذه الخاصية دوال التحويل (مثل `rotate()`، `scale()`). وتضبطها utilities الـ Tailwind، وغالبًا باستخدام متغيّرات CSS لدمج عدة تأثيرات.
 
-### الخاصية `transform-origin`
+### The `transform-origin` Property (الخاصية `transform-origin`)
 
-تنشأ التحويلات من مركز العنصر افتراضيًا. وتغيّر `transform-origin` هذه النقطة. ويوفّر Tailwind أصنافًا مساعِدة للتحكّم فيها.
+تنشأ التحويلات من مركز العنصر افتراضيًا. وتغيّر `transform-origin` هذه النقطة. ويوفّر Tailwind utilities للتحكّم فيها.
 
-### الخاصية `transform-style`
+### The `transform-style` Property (الخاصية `transform-style`)
 
-في التحويلات ثلاثية الأبعاد، تحدّد `transform-style` على عنصر أب ما إذا كانت العناصر الفرعية في فضاء ثلاثي الأبعاد (`preserve-3d`) أم مسطّحة (`flat`). ويوفّر Tailwind أصنافًا مساعِدة لذلك.
+في التحويلات ثلاثية الأبعاد، تحدّد `transform-style` على عنصر أب ما إذا كانت العناصر الفرعية في فضاء ثلاثي الأبعاد (`preserve-3d`) أم مسطّحة (`flat`). ويوفّر Tailwind utilities لذلك.
 
-### الخاصية `perspective`
+### The `perspective` Property (الخاصية `perspective`)
 
 للتأثيرات ثلاثية الأبعاد، تضبط `perspective` على عنصر أب منظورًا لعناصره الفرعية، فتؤثّر في العمق المُدرَك. ويملك Tailwind أصنافًا مساعِدة لذلك.
 
-### الخاصية `perspective-origin`
+### The `perspective-origin` Property (الخاصية `perspective-origin`)
 
-تضبط `perspective-origin` نقطة التلاشي لتأثير `perspective`، وتكون في الوسط افتراضيًا. وتضبطها أصناف Tailwind المساعِدة.
+تضبط `perspective-origin` نقطة التلاشي لتأثير `perspective`، وتكون في الوسط افتراضيًا. وتضبطها utilities الـ Tailwind.
 
-## أصناف Tailwind المساعِدة للتحويل
+## Tailwind’s Transform Utilities (أصناف Tailwind المساعِدة للتحويل)
 
-يوفّر Tailwind أصنافًا مساعِدة لمختلف عمليات التحويل، تُدمج كثيرًا باستخدام متغيّرات CSS.
+يوفّر Tailwind utilities لمختلف عمليات التحويل، تُدمج كثيرًا باستخدام متغيّرات CSS.
 
-### تفعيل التحويلات
+### Enabling Transforms (تفعيل التحويلات)
 
-تطبيق أي صنف تحويل (مثل `translate-x-*`، `rotate-*`) يضبط تلقائيًا متغيّرات CSS الضرورية والخاصية `transform`.
+تطبيق أي utility تحويل (مثل `translate-x-*`، `rotate-*`) يضبط تلقائيًا متغيّرات CSS الضرورية والخاصية `transform`.
 
-### إزاحة العناصر
+### Translating Elements (إزاحة العناصر)
 
 الإزاحة تنقل عنصرًا على محور ما.
 
-#### الإزاحة ثنائية الأبعاد
+#### 2D Translation (الإزاحة ثنائية الأبعاد)
 
 - `translate-x-<number>`: حركة أفقية.
 - `translate-y-<number>`: حركة رأسية.
@@ -48,19 +48,19 @@ title: "الحركات المدمجة"
 
 استخدم قيم مقياس المسافات (مثل `translate-4`)، أو نسبًا مئوية (مثل `translate-1/2`)، أو قيمًا سالبة (مثل `-translate-x-2`)، أو قيمًا مخصّصة (`translate-x-[10px]`).
 
-#### الإزاحة ثلاثية الأبعاد
+#### 3D Translation (الإزاحة ثلاثية الأبعاد)
 
 - `translate-z-<number>`: تتحرّك على محور Z. وتحتاج عادةً إلى `transform-3d` على العنصر الأب.
 
-### تدوير العناصر
+### Rotating Elements (تدوير العناصر)
 
 الدوران يُدير عنصرًا.
 
-#### الدوران ثنائي الأبعاد
+#### 2D Rotation (الدوران ثنائي الأبعاد)
 
 - `rotate-<number>`: يدوّر في المستوى ثنائي الأبعاد (بالدرجات). والقيم السالبة تدوّر عكس عقارب الساعة (مثل `-rotate-45`). والقيم المخصّصة: `rotate-[10deg]`.
 
-#### الدوران ثلاثي الأبعاد
+#### 3D Rotation (الدوران ثلاثي الأبعاد)
 
 - `rotate-x-<number>`: يدور حول محور X.
 - `rotate-y-<number>`: يدور حول محور Y.
@@ -68,11 +68,11 @@ title: "الحركات المدمجة"
 
 اجمعها لدورات ثلاثية الأبعاد معقّدة. والقيم المخصّصة: `rotate-x-[20deg]`.
 
-### تحجيم العناصر
+### Scaling Elements (تحجيم العناصر)
 
 التحجيم يغيّر حجم العنصر.
 
-#### التحجيم ثنائي الأبعاد
+#### 2D Scaling (التحجيم ثنائي الأبعاد)
 
 - `scale-x-<number>`: يحجّم أفقيًا.
 - `scale-y-<number>`: يحجّم رأسيًا.
@@ -80,11 +80,11 @@ title: "الحركات المدمجة"
 
 القيم نسب مئوية (مثل `scale-75` لـ 75%). والقيم السالبة تعكس (مثل `-scale-x-100`). والقيم المخصّصة: `scale-[1.5]`.
 
-#### التحجيم ثلاثي الأبعاد
+#### 3D Scaling (التحجيم ثلاثي الأبعاد)
 
 - `scale-z-<number>`: يحجّم على محور Z.
 
-### إمال العناصر
+### Skewing Elements (إمال العناصر)
 
 الإمالة تُميل عنصرًا.
 
@@ -94,17 +94,17 @@ title: "الحركات المدمجة"
 
 القيم درجات (مثل `skew-6`). والقيم السالبة: `-skew-y-3`. والقيم المخصّصة: `skew-x-[10deg]`.
 
-## ضبط نقطة أصل التحويل
+## Setting the Transform Origin (ضبط نقطة أصل التحويل)
 
-غيّر نقطة الأصل الافتراضية في الوسط باستخدام أصناف `origin-*`:
+غيّر نقطة الأصل الافتراضية في الوسط باستخدام utilities الـ `origin-*`:
 
 - `origin-center`، `origin-top`، `origin-top-right`، `origin-right`، `origin-bottom-right`، `origin-bottom`، `origin-bottom-left`، `origin-left`، `origin-top-left`.
 
 القيم المخصّصة: `origin-[25%_75%]`.
 
-## العمل مع التحويلات ثلاثية الأبعاد
+## Working with 3D Transforms (العمل مع التحويلات ثلاثية الأبعاد)
 
-يدعم Tailwind التحويلات ثلاثية الأبعاد عبر أصناف `transform-style` و`perspective` و`perspective-origin`، إضافةً إلى دوال التحويل ثلاثية الأبعاد.
+يدعم Tailwind التحويلات ثلاثية الأبعاد عبر utilities `transform-style` و`perspective` و`perspective-origin`، إضافةً إلى دوال التحويل ثلاثية الأبعاد.
 
 - `transform-3d`: يضبط `transform-style: preserve-3d;` على الأب من أجل العناصر الفرعية ثلاثية الأبعاد.
 - `transform-flat`: يضبط `transform-style: flat;`.
@@ -112,31 +112,31 @@ title: "الحركات المدمجة"
 - `perspective-origin-<position>`: يضبط `perspective-origin` (مثل `perspective-origin-top`، أو قيمة مخصّصة).
 - `translate-z-<number>`، `rotate-x-<number>`، `rotate-y-<number>`، `rotate-z-<number>`، `scale-z-<number>`: تحويلات ثلاثية الأبعاد بعينها.
 
-## دمج التحويلات
+## Combining Transforms (دمج التحويلات)
 
-اجمع أصناف التحويل بسهولة (مثل `translate-x-4 rotate-45 scale-110`). ويستخدم Tailwind متغيّرات CSS (`--tw-translate-x`، `--tw-rotate`) بحيث تُطبَّق عدة تحويلات في الوقت نفسه.
+اجمع utilities التحويل بسهولة (مثل `translate-x-4 rotate-45 scale-110`). ويستخدم Tailwind متغيّرات CSS (`--tw-translate-x`، `--tw-rotate`) بحيث تُطبَّق عدة تحويلات في الوقت نفسه.
 
-## التحويلات الشرطية
+## Conditional Transforms (التحويلات الشرطية)
 
 طَبِّق التحويلات بشكل شرطي عبر المُبدّلات.
 
-### مُبدّلات الاستجابة
+### Responsive Variants (مُبدّلات الاستجابة)
 
 استخدم بادئات الاستجابة (`md:`، `lg:`) أو مُبدّلات استعلامات الحاوية (`@md:`) للتحويلات الخاصة بنقاط توقّف بعينها (مثل `md:rotate-90`).
 
-### مُبدّلات الحالة
+### State Variants (مُبدّلات الحالة)
 
 استخدم مُبدّلات الحالة (`hover:`، `focus:`، `group-hover:`) للتحويلات المبنية على التفاعل (مثل `hover:scale-110`).
 
-### مُبدّلات أخرى
+### Other Variants (مُبدّلات أخرى)
 
 طَبِّق التحويلات بحسب الوضع الداكن (`dark:`)، أو تفضيل الحركة (`motion-reduce:`)، أو سمات البيانات (`data-[state=active]:`).
 
-## تخصيص التحويلات
+## Customizing Transforms (تخصيص التحويلات)
 
-خصّص أصناف التحويل في Tailwind 4 باستخدام التوجيه `@theme` داخل CSS.
+خصّص utilities التحويل في Tailwind 4 باستخدام التوجيه `@theme` داخل CSS.
 
-### تخصيص قيم السمة
+### Customizing Theme Values (تخصيص قيم السمة)
 
 عرّف قيمًا مخصّصة للدوران والتحجيم وغيرها في `@theme`.
 
@@ -149,14 +149,14 @@ title: "الحركات المدمجة"
 }
 ```
 
-يتيح هذا أصنافًا مثل `perspective-custom` و`origin-fancy`.
+يتيح هذا utilities مثل `perspective-custom` و`origin-fancy`.
 استخدم `@theme inline` للقيم التي تشير إلى متغيّرات أخرى.
 
-### استخدام القيم التعسّفية
+### Using Arbitrary Values (استخدام القيم التعسّفية)
 
 للقيم أحادية الاستخدام، استخدم الأقواس المربّعة: `rotate-[30deg]`، `scale-[1.7]`، `translate-y-[50px]`، `perspective-[100px]`، `origin-[25%_75%]`. وفي Tailwind 4، أشِر إلى متغيّرات CSS مثل `w-(--sidebar-width)`.
 
-### استخدام متغيّرات السمة في CSS المخصّص
+### Using Theme Variables in Custom CSS (استخدام متغيّرات السمة في CSS المخصّص)
 
 تُتاح قيم السمة المخصّصة كمتغيّرات CSS (مثل `--perspective-custom`) لاستخدامها في CSS الخاص بك.
 
@@ -166,7 +166,7 @@ title: "الحركات المدمجة"
 }
 ```
 
-## تحسين الأداء
+## Performance Optimization (تحسين الأداء)
 
 أداء تحويلات CSS جيد عادةً. أمّا في المشكلات المحدّدة:
 
@@ -175,8 +175,8 @@ title: "الحركات المدمجة"
 
 استخدم هذه بحذر. ويمكن لـ`will-change-transform` أن يلتفت انتباه المتصفحات إلى التغييرات القادمة.
 
-## إزالة التحويلات
+## Removing Transforms (إزالة التحويلات)
 
 استخدم `transform-none` لإزالة التحويلات، وهو أمر مفيد للتغييرات الاستجابة.
 
-وإتقانك لأصناف Tailwind المساعِدة للتحويل يتيح لك تأثيرات بصرية ديناميكية مباشرةً داخل HTML.
+وإتقانك لـ utilities Tailwind المساعدة للتحويل يتيح لك تأثيرات بصرية ديناميكية مباشرةً داخل HTML.

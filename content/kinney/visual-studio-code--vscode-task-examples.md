@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/vscode-task-examples"
 ---
 
-## مهام لمشروع Vite
+## Tasks for a Vite Project (مهام لمشروع Vite)
 
 في المثال أدناه، لدينا مهام منفصلة لفحص الشيفرة والاختبار والبناء وتشغيل تطبيق Vite.
 
@@ -48,7 +48,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-task-examples
 }
 ```
 
-### إضافة خادم خلفي
+### Adding a Backend Server (إضافة خادم خلفي)
 
 فلنفترض الآن أننا أردنا *أيضًا* تشغيل واجهة API الخلفية. فيمكننا إضافة بعض المهام الإضافية.
 
@@ -76,9 +76,9 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-task-examples
 }
 ```
 
-## أمثلة أخرى
+## Some Other Examples (أمثلة أخرى)
 
-### ترجمة TypeScript ثم تشغيل اختبارات الوحدة
+### Compiling TypeScript, Then Running Unit Tests (ترجمة TypeScript ثم تشغيل اختبارات الوحدة)
 
 ```json
 {
@@ -105,7 +105,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-task-examples
 - يضمن `dependsOn` اكتمال `Compile TypeScript` قبل `Run Tests`.
 - ضُبط `problemMatcher` على `$tsc`، ما يتيح لـ Visual Studio Code إبراز أخطاء TS في المحرّر.
 
-### بناء Docker ودفعه
+### Docker Build and Push (بناء Docker ودفعه)
 
 افترض أن لديك ملف Dockerfile وتريد البناء والدفع إلى سجل حاويات في خطوة واحدة:
 
@@ -133,7 +133,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/vscode-task-examples
 - لا توجد مطابِقات مشكلات مهمة هنا، لكن المهام تمنحك مع ذلك حلًا مريحًا بنقرة واحدة.
 - ونربط المهام بـ `dependsOn`.
 
-## استخدام المتغيّرات والمدخلات
+## Using Variables and Inputs (استخدام المتغيّرات والمدخلات)
 
 يدعم Visual Studio Code [استبدال المتغيّرات](https://code.visualstudio.com/docs/editor/variables-reference) ومدخلات المستخدم. ولنسمح للمستخدم بإدخال بيئة مخصّصة، مثل `production` أو `staging`:
 

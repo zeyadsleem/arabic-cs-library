@@ -33,14 +33,14 @@ source: "https://stevekinney.com/courses/testing/organizing-and-annotating-tests
     ✓ should not multiply two numbers incorrectly
 ```
 
-### فوائد استخدام `describe`
+### Benefits of Using `describe` (فوائد استخدام `describe`)
 
-- **قراءة أفضل**: التجميع المنطقي يسهّل فهم ما يُختبر.
-- **تهيئة وتنظيف مشتركان**: استخدم خُطّافات مثل `beforeEach` و`afterEach` داخل كتلة `describe` للتهيئة المشتركة.
-- **تنفيذ انتقائي**: شغّل مجموعات اختبارات كاملة أو تجاوزها أثناء التطوير.
-- **تنظيم هرمي**: اعكس بنية تطبيقك في اختباراتك.
+- **better readability (قراءة أفضل)**: التجميع المنطقي يسهّل فهم ما يُختبر.
+- **shared setup and cleanup (تهيئة وتنظيف مشتركان)**: استخدم خُطّافات مثل `beforeEach` و`afterEach` داخل كتلة `describe` للتهيئة المشتركة.
+- **selective execution (تنفيذ انتقائي)**: شغّل مجموعات اختبارات كاملة أو تجاوزها أثناء التطوير.
+- **hierarchical organization (تنظيم هرمي)**: اعكس بنية تطبيقك في اختباراتك.
 
-## الخُطّافات
+## Hooks (الخُطّافات)
 
 يتيح لك استخدام `describe` تمرير اسم إلى مجموعتك، وهذا مفيد عندما تُنقّح الأخطاء. كما يمنحك الوصول إلى بعض الخُطّافات المفيدة:
 
@@ -51,7 +51,7 @@ source: "https://stevekinney.com/courses/testing/organizing-and-annotating-tests
 
 سنتناول هذا أكثر قليلًا عندما نصل إلى [التهيئة والتنظيف باستخدام الخُطّافات](https://stevekinney.com/courses/testing/setting-up-and-tearing-down-with-hooks).
 
-## التعليقات التوضيحية
+## Annotations (التعليقات التوضيحية)
 
 هذه مشابهة تمامًا لما رأيناه مع اختباراتنا الفردية.
 
@@ -67,9 +67,9 @@ source: "https://stevekinney.com/courses/testing/organizing-and-annotating-tests
 
 يُغطى هذا أيضًا قليلًا في [ترشيح الاختبارات](https://stevekinney.com/courses/testing/filtering-tests).
 
-### أفضل الممارسات {#best-practices}
+### Best Practices (أفضل الممارسات) {#best-practices}
 
-#### جمّع الاختبارات حسب الوظيفة
+#### Group Tests by Functionality (جمّع الاختبارات حسب الوظيفة)
 
 نظّم الاختبارات حول وظائف أو ميزات محددة.
 
@@ -85,7 +85,7 @@ describe('Math Utilities', () => {
 });
 ```
 
-#### استخدم كتل `describe` المتداخلة للبنى المعقّدة
+#### Use Nested `describe` Blocks for Complex Structures (استخدم كتل `describe` المتداخلة للبنى المعقّدة)
 
 بالنسبة للوحدات المعقّدة، يمكن للتداخل أن يعكس بنية التطبيق.
 
@@ -109,7 +109,7 @@ describe('User Module', () => {
 });
 ```
 
-#### اكتب أسماء واضحة ووصفية
+#### Write Clear and Descriptive Names (اكتب أسماء واضحة ووصفية)
 
 ينبغي أن تنصّ الأسماء بوضوح على ما يُختبر.
 
@@ -123,7 +123,7 @@ describe('Array', () => {
 });
 ```
 
-#### استخدم الخُطّافات داخل كتل `describe`
+#### Utilize Hooks Within `describe` Blocks (استخدم الخُطّافات داخل كتل `describe`)
 
 استخدم `beforeEach` و`afterEach` و`beforeAll` و`afterAll` لإدارة التهيئة والتنظيف الخاصين بمجموعة اختبارات معيّنة.
 
@@ -147,7 +147,7 @@ describe('Database Tests', () => {
 });
 ```
 
-#### أبقِ الاختبارات مركّزة ومستقلة
+#### Keep Tests Focused and Independent (أبقِ الاختبارات مركّزة ومستقلة)
 
 ينبغي أن يركّز كل اختبار على جانب واحد، وأن تكون الاختبارات داخل كتلة `describe` مترابطة لكن مستقلة.
 
@@ -163,7 +163,7 @@ describe('String Manipulation', () => {
 });
 ```
 
-#### تجنّب التداخل المفرط
+#### Avoid Excessive Nesting (تجنّب التداخل المفرط)
 
 التداخل المفرط قد يجعل الاختبارات صعبة القراءة. أبقِ البنية مسطّحة قدر الإمكان مع الحفاظ على الوضوح. لا تندفع بعيدًا.
 
@@ -187,7 +187,7 @@ describe('Component B - Function C', () => {
 });
 ```
 
-#### استخدم `describe` للسياق المشترك
+#### Use `describe` for Shared Context (استخدم `describe` للسياق المشترك)
 
 جمّع الاختبارات التي تشترك في التهيئة نفسها أو السياق نفسه.
 
@@ -207,7 +207,7 @@ describe('When user is authenticated', () => {
 });
 ```
 
-#### استخدم `describe.only` و`describe.skip` أثناء التطوير
+#### Employ `describe.only` and `describe.skip` During Development (استخدم `describe.only` و`describe.skip` أثناء التطوير)
 
 ركّز على مجموعات اختبارات محددة دون تشغيل مجموعة الاختبارات بأكملها.
 
@@ -226,7 +226,7 @@ describe.skip('Deprecated Functionality Tests', () => {
 
 تذكّر إزالة `.only` و`.skip` قبل إنهاء شيفرتك لضمان تنفيذ كل الاختبارات.
 
-#### وثّق حالات الاختبار المعقّدة
+#### Document Complex Test Cases (وثّق حالات الاختبار المعقّدة)
 
 أضف تعليقات لشرح الاختبارات أو الإعدادات غير الواضحة داخل كتل `describe`.
 
@@ -239,7 +239,7 @@ describe('Edge Cases for Date Parsing', () => {
 });
 ```
 
-### الخلاصات الأساسية
+### Key Takeaways (الخلاصات الأساسية)
 
 - **التجميع المنطقي**: استخدم `describe` لتجميع الاختبارات المترابطة، مما يعزّز الوضوح.
 - **تهيئة مشتركة**: استخدم الخُطّافات داخل كتل `describe` للتهيئة والتنظيف الخاصين بمجموعة معيّنة.

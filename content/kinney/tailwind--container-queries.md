@@ -4,18 +4,18 @@ lang: ar
 source: "https://stevekinney.com/courses/tailwind/container-queries"
 ---
 
-تتيح لك استعلامات الحاويات تنسيق العناصر بحسب حجم العنصر الأم لا بحسب إطار العرض. وهي مثالية للمكوّنات القابلة لإعادة الاستخدام.
+تتيح لك **container queries (استعلامات الحاويات)** تنسيق العناصر بحسب حجم العنصر الأم لا بحسب إطار العرض. وهي مثالية للـ **components (المكوّنات)** القابلة لإعادة الاستخدام.
 
-## استعلامات الحاوية مقابل استعلامات إطار العرض
+## Container Vs Viewport Queries (استعلامات الحاوية مقابل استعلامات إطار العرض)
 
 | النوع | معيار القياس | حالة الاستخدام |
 | --- | --- | --- |
-| إطار العرض (`md:`) | نافذة المتصفح | تخطيطات الصفحات |
-| الحاوية (`@md:`) | العنصر الأم | المكوّنات |
+| viewport (`md:`) | نافذة المتصفح | layouts الصفحات |
+| container (`@md:`) | العنصر الأم | components |
 
-## الاستخدام الأساسي {#basic-usage}
+## Basic Usage (الاستخدام الأساسي) {#basic-usage}
 
-ضع علامة على العنصر الأم كحاوية، ونسّق أبناءه بحسب حجمها:
+ضع علامة على العنصر الأم كـ container، ونسّق أبناءه بحسب حجمها:
 
 ```html
 <div class="@container">
@@ -25,9 +25,9 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 </div>
 ```
 
-## نقاط توقف الحاويات
+## Container Breakpoints (نقاط توقف الحاويات)
 
-الأحجام الافتراضية تطابق نقاط توقف إطار العرض:
+الأحجام الافتراضية تطابق viewport breakpoints:
 
 - `@sm`: حاوية بعرض 640px
 - `@md`: حاوية بعرض 768px
@@ -35,9 +35,9 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 - `@xl`: حاوية بعرض 1280px
 - `@2xl`: حاوية بعرض 1536px
 
-## أنماط شائعة
+## Common Patterns (أنماط شائعة)
 
-### مكوّن البطاقة
+### Card Component (مكوّن البطاقة)
 
 ```html
 <div class="@container">
@@ -50,7 +50,7 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 </div>
 ```
 
-### تخطيط الشريط الجانبي
+### Sidebar Layout (تخطيط الشريط الجانبي)
 
 ```html
 <aside class="@container">
@@ -60,9 +60,9 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 </aside>
 ```
 
-## الحاويات المسمّاة
+## Named Containers (الحاويات المسمّاة)
 
-استهدف حاويات محدّدة في التخطيطات المتداخلة:
+استهدف containers محدّدة في الـ layouts المتداخلة:
 
 ```html
 <!-- Main content area -->
@@ -81,9 +81,9 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 </main>
 ```
 
-## نطاقات استعلامات الحاوية
+## Container Query Ranges (نطاقات استعلامات الحاوية)
 
-### الحد الأقصى للعرض
+### Maximum Width (الحد الأقصى للعرض)
 
 ```html
 <div class="@container">
@@ -91,7 +91,7 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 </div>
 ```
 
-### نطاقات محدّدة
+### Specific Ranges (نطاقات محدّدة)
 
 ```html
 <div class="@container">
@@ -99,7 +99,7 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 </div>
 ```
 
-## أحجام حاويات عشوائية
+## Arbitrary Container Sizes (أحجام حاويات عشوائية)
 
 ```html
 <div class="@container">
@@ -111,7 +111,7 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 </div>
 ```
 
-## أنواع الحاويات
+## Container Types (أنواع الحاويات)
 
 تحكّم في البُعد الذي يُستعلم عنه:
 
@@ -123,7 +123,7 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 <div class="@container/size">...</div>
 ```
 
-## وحدات الحاوية
+## Container Units (وحدات الحاوية)
 
 اضبط أحجام العناصر نسبةً إلى الحاوية:
 
@@ -146,7 +146,7 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 - `cqmin` — 1% من أصغر بُعد في الحاوية
 - `cqmax` — 1% من أكبر بُعد في الحاوية
 
-## تخصيص أحجام الحاويات
+## Customizing Container Sizes (تخصيص أحجام الحاويات)
 
 ```css
 @import 'tailwindcss';
@@ -161,7 +161,7 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 }
 ```
 
-## مثال من العالم الحقيقي
+## Real-World Example (مثال من العالم الحقيقي)
 
 بطاقة منتج تعمل في كل مكان:
 
@@ -185,10 +185,10 @@ source: "https://stevekinney.com/courses/tailwind/container-queries"
 </div>
 ```
 
-## أفضل الممارسات {#best-practices}
+## Best Practices (أفضل الممارسات) {#best-practices}
 
-1. **استخدمها للمكوّنات** — لا لتخطيطات الصفحات
+1. **استخدمها للـ components** — لا لـ layouts الصفحات
 2. **سمِّ الحاويات المتداخلة** — تجنّب الالتباس
-3. **اختبر عند مقاسات مختلفة** — تظهر المكوّنات في سياقات كثيرة
+3. **اختبر عند مقاسات مختلفة** — تظهر الـ components في سياقات كثيرة
 4. **فكّر في الأداء** — كل حاوية تضيف عبئًا
 5. **ضع بديلًا للمتصفحات القديمة** — استعلامات الحاويات تحتاج متصفحات حديثة

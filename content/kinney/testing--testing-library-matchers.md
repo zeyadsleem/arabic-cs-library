@@ -4,11 +4,11 @@ lang: ar
 source: "https://stevekinney.com/courses/testing/testing-library-matchers"
 ---
 
-تضمّن Testing Library أيضًا بعض المُطابِقات المفيدة لإصدار توقّعات على عناصر DOM. وكإضافة ممتعة، سنستخدم React أيضًا—فقط لنُظهر لك كم الفرق ضئيل عندما يتعلّق الأمر باختبار واجهتك في DOM.
+تضمّن Testing Library أيضًا بعض **matchers (المُطابِقات)** المفيدة لإصدار توقّعات على عناصر DOM. وكإضافة ممتعة، سنستخدم React أيضًا—فقط لنُظهر لك كم الفرق ضئيل عندما يتعلّق الأمر باختبار واجهتك في DOM.
 
 لننتقل إلى `examples/accident-counter`.
 
-## تهيئة مُطابِقات Testing Library
+## Setting Up Testing Library’s Matchers (تهيئة مُطابِقات Testing Library)
 
 في `examples/accident-counter/src/counter.test.jsx`، يمكننا توسيع التوابع التي يوفّرها `expect` بجلب `@testing-library/jest-dom/vitest`.
 
@@ -51,9 +51,9 @@ import '@testing-library/jest-dom/vitest';
 
 يمكنك القراءة أكثر عن `@testing-library/jest-dom` [هنا](https://github.com/testing-library/jest-dom).
 
-## تصيير العدّاد
+## Rendering the Counter (تصيير العدّاد)
 
-نريد تصيير مكوّن `Counter` قبل كل اختبار. وهذا سيعيده إلى حالته الأصلية.
+نريد **render (تصيير)** مكوّن `Counter` قبل كل اختبار. وهذا سيعيده إلى حالته الأصلية.
 
 ```javascript
 describe('Counter', () => {
@@ -63,7 +63,7 @@ describe('Counter', () => {
 });
 ```
 
-## اختبار العدّاد
+## Testing the Counter (اختبار العدّاد)
 
 الآن، لنكتب اختبارًا سريعًا لنرى ما إذا كان يُصيَّر كما هو متوقّع.
 
@@ -88,7 +88,7 @@ it('disables the "Decrement" and "Reset" buttons when the count is 0', () => {
 });
 ```
 
-## دورك
+## Your Turn (دورك)
 
 > **تمرين**
 
