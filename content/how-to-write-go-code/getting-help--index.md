@@ -1,5 +1,5 @@
 ---
-title: الحصول على المساعدة
+title: "Getting help (الحصول على المساعدة)"
 lang: ar
 ---
 
