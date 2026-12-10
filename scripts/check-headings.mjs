@@ -130,6 +130,15 @@ function sourceHeadings(course, relPath) {
   return null;
 }
 
+function firstScript(text) {
+  const plain = text.replace(/`[^`]*`/g, ' ').replace(/[*_>\[\]()#]/g, ' ');
+  for (const char of plain) {
+    if (/[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/.test(char)) return 'ar';
+    if (/[A-Za-z\u00C0-\u024F]/.test(char)) return 'la';
+  }
+  return 'none';
+}
+
 function levelSplit(violations) {
   const split = { h1: 0, deeper: 0 };
   for (const violation of violations) {
@@ -151,8 +160,8 @@ function checkCourse(course) {
     const { headings: found, body } = scan(file);
     headings += found.length;
     for (const heading of found) {
-      if (LATIN.test(heading.text)) continue;
-      if (!ARABIC.test(heading.text)) continue;
+      const first = firstScript(heading.text);
+      if (first !== 'ar') continue;
       violations.push({
         kind: 'no-latin',
         level: heading.level,
