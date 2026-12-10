@@ -93,7 +93,7 @@ source: "https://stevekinney.com/courses/tailwind/spacing-and-dividing-utilities
 
 ## Comparing the two (المقارنة والتباين)
 
-### كل من space *و* divide
+### Both Space *and* Divide (المسافة والفواصل معًا)
 
 - تدير التباعد بين العناصر التابعة
 - تدعم المتغيّرات المتجاوبة
