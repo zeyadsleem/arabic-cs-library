@@ -1157,6 +1157,216 @@
           "code": false
         }
       ]
+    },
+    {
+      "id": "2_fcv3-XfN4",
+      "order": 28,
+      "chapter": "twelve-factor",
+      "titleEn": "The Twelve-Factor App",
+      "titleAr": "منهجية التطبيقات ذات الاثني عشر عاملاً",
+      "docs": [
+        "https://12factor.net/",
+        "https://12factor.net/config"
+      ],
+      "duration": 5594,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "The contract your backend already signed",
+          "start": 0,
+          "end": 900,
+          "code": false
+        },
+        {
+          "slug": "codebase-and-dependencies",
+          "titleEn": "One codebase, declared dependencies",
+          "start": 900,
+          "end": 1900,
+          "code": true
+        },
+        {
+          "slug": "config-and-backing-services",
+          "titleEn": "Config in the environment, services attached",
+          "start": 1900,
+          "end": 2900,
+          "code": true
+        },
+        {
+          "slug": "build-release-run",
+          "titleEn": "Build, release, run",
+          "start": 2900,
+          "end": 3900,
+          "code": true
+        },
+        {
+          "slug": "concurrency-and-disposability",
+          "titleEn": "Processes, scaling and crash-only",
+          "start": 3900,
+          "end": 4800,
+          "code": false
+        },
+        {
+          "slug": "logs-and-admin",
+          "titleEn": "Logs as a stream, admin as one-off",
+          "start": 4800,
+          "end": 5594,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "CwKsU84jIWs",
+      "order": 29,
+      "chapter": "openapi",
+      "titleEn": "OpenAPI: The universal contract between clients and servers",
+      "titleAr": "عقد يفتح للجميع: توصيف الواجهة بين العملاء والخوادم",
+      "docs": [
+        "https://spec.openapis.org/oas/latest.html",
+        "https://swagger.io/specification/"
+      ],
+      "duration": 2629,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Two sides drifting apart",
+          "start": 0,
+          "end": 650,
+          "code": false
+        },
+        {
+          "slug": "schema-basics",
+          "titleEn": "Describing paths, schemas and required fields",
+          "start": 650,
+          "end": 1250,
+          "code": true
+        },
+        {
+          "slug": "code-first-vs-design-first",
+          "titleEn": "Generated clients, both directions",
+          "start": 1250,
+          "end": 1900,
+          "code": true
+        },
+        {
+          "slug": "versioning-and-evolution",
+          "titleEn": "Versions and breaking changes",
+          "start": 1900,
+          "end": 2300,
+          "code": false
+        },
+        {
+          "slug": "contract-in-ci",
+          "titleEn": "The contract as a build check",
+          "start": 2300,
+          "end": 2629,
+          "code": true
+        }
+      ]
+    },
+    {
+      "id": "eWM0CVReP04",
+      "order": 30,
+      "chapter": "webhooks",
+      "titleEn": "Webhooks: how the server calls you",
+      "titleAr": "الويب هوكس: حين ينادي الخادم خادمك",
+      "docs": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/POST",
+        "https://www.rfc-editor.org/rfc/rfc2104"
+      ],
+      "duration": 3363,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "When polling is not the answer",
+          "start": 0,
+          "end": 700,
+          "code": false
+        },
+        {
+          "slug": "delivery-and-verification",
+          "titleEn": "Delivery, headers and signatures",
+          "start": 700,
+          "end": 1400,
+          "code": true
+        },
+        {
+          "slug": "idempotency-and-replay",
+          "titleEn": "Delivery ids, duplicates and replay",
+          "start": 1400,
+          "end": 2100,
+          "code": true
+        },
+        {
+          "slug": "queueing-and-failures",
+          "titleEn": "Answer fast, work later",
+          "start": 2100,
+          "end": 2800,
+          "code": true
+        },
+        {
+          "slug": "operating-webhooks",
+          "titleEn": "Latency, retries and observability",
+          "start": 2800,
+          "end": 3363,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "_E8X5RIJfQ4",
+      "order": 31,
+      "chapter": "devops",
+      "titleEn": "DevOps for backend engineers",
+      "titleAr": "ديف أوبس لمهندسي الخلفية",
+      "docs": [
+        "https://docs.github.com/en/actions",
+        "https://docs.docker.com/get-started/"
+      ],
+      "duration": 6502,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "From code to a running system",
+          "start": 0,
+          "end": 800,
+          "code": false
+        },
+        {
+          "slug": "continuous-integration",
+          "titleEn": "The pipeline in the repository",
+          "start": 800,
+          "end": 1800,
+          "code": true
+        },
+        {
+          "slug": "containers-and-images",
+          "titleEn": "Images, daemons and layers",
+          "start": 1800,
+          "end": 2900,
+          "code": true
+        },
+        {
+          "slug": "orchestration",
+          "titleEn": "Scheduling, ingress and load balancing",
+          "start": 2900,
+          "end": 4100,
+          "code": false
+        },
+        {
+          "slug": "deployment-strategies",
+          "titleEn": "Zero downtime and rollback",
+          "start": 4100,
+          "end": 5200,
+          "code": false
+        },
+        {
+          "slug": "infrastructure-and-backups",
+          "titleEn": "Machine setup, install scripts and backups",
+          "start": 5200,
+          "end": 6502,
+          "code": true
+        }
+      ]
     }
   ]
 }
