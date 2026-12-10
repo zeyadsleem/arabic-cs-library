@@ -14,7 +14,7 @@ source: https://devopsroadmap.io/growth/devops
 
 ---
 
-## مصادر مفيدة
+## Useful Resources (مصادر مفيدة)
 
 - [Awesome DevOps](https://awesome-devops.xyz/): قائمة منتقاة بمنصّات وأدوات وممارسات وموارد DevOps الرائعة.
 - [DevOps Guide](https://github.com/Tikam02/DevOps-Guide): جميع الإعدادات من التطوير إلى الإنتاج مع ملاحظات أساسية لتصحيح الأخطاء بفعالية.

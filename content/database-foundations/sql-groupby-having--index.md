@@ -6,7 +6,7 @@ source: https://df.webontwerp.ucll.be/EN/SQL_groupby_having/
 
 > الالتباس جزء من البرمجة. &mdash;Felienne Hermans، The Programmer's Brain
 
-## تجميع الصفوف
+## Grouping rows (تجميع الصفوف)
 
 في [فصل استيراد ملف CSV](/book/database-foundations/sql-csv/index) تعرّفت لأول مرة على تجميع الصفوف. وكثيرًا ما يتضمن ذلك سؤالًا يحتوي الكلمتين "لكل". مثال: "أدخل *لكل محاضر* عدد المقررات التي يكون هذا المحاضر منسّقًا لها". "يرجى تقديم **العدد الإجمالي للنقاط لجميع المقررات التي تُدرَّس الآن أو دُرِّست سابقًا بتلك اللغة". حسنًا، هذه الجملة الأخيرة لا تحتوي الكلمتين "لكل"، لكن يمكنك إعادة صياغتها هكذا: "قدّم *لكل لغة* العدد الإجمالي لنقاط جميع المقررات التي تُدرَّس أو دُرِّست بتلك اللغة."."
 
@@ -22,7 +22,7 @@ source: https://df.webontwerp.ucll.be/EN/SQL_groupby_having/
 
 ليس استعلامًا صعبًا إلى هذا الحد، أليس كذلك؟
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT coordinator, code, name, semester
@@ -60,9 +60,9 @@ GROUP BY coordinator;
 
 ولا يجوز لك النظر داخل الصندوق وتقديم سوى معلومات ملخّصة معينة في `SELECT`، مثل عدد الصفوف، ومجموع جميع الصفوف بالنسبة إلى عمود معين. *ونسمي دوال الملخّص هذه "دوال التجميع" ونتحدث عن "تجميع" البيانات*. وفي القسم التالي سننظر في عدة من هذه الدوال.
 
-## دوال التجميع
+## Aggregation functions (دوال التجميع)
 
-### عدّ عدد الصفوف
+### Counting the number of rows (عدّ عدد الصفوف)
 
 السؤال الذي لا نزال نحاول الإجابة عنه هو "لكل محاضر، يرجى تقديم عدد المقررات التي يكون هذا المحاضر (أو كان) منسّقًا لها.". وأنت تعرف الآن في هذه الجملة أن جزء "لكل محاضر" يعني أنه عليك تجميع الصفوف التي لها القيمة نفسها للمنسّق. *ويتم عدّ عدد الصفوف الموجودة في صندوق واحد* بالدالة `COUNT()` ([التوثيق](https://www.postgresql.org/docs/current/functions-aggregate.html)). وإذا أردت عدّ الصفوف كاملة، فاستخدم `COUNT(*)`.
 
@@ -75,7 +75,7 @@ GROUP BY coordinator
 ORDER BY coordinator;
 ```
 
-### مجموع بيانات معينة في مجموعة
+### Sum of certain data in a group (مجموع بيانات معينة في مجموعة)
 
 دالة التجميع الثانية هي `SUM()`. *وتستخدمها لجمع القيم في عمود معين*. تنبيه: نرى بانتظام طلابًا يخلطون بين `COUNT()` و`SUM()`! أنجز الآن التمرين التالي.
 
@@ -83,7 +83,7 @@ ORDER BY coordinator;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-groupby-having-1-sumSP.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT coordinator, SUM(credits) AS "total number of credits"
@@ -92,7 +92,7 @@ GROUP BY coordinator
 ORDER BY 2 DESC;
 ```
 
-### الحد الأدنى والحد الأعلى والمتوسط
+### Minimum, maximum and average (الحد الأدنى والحد الأعلى والمتوسط)
 
 ودوال التجميع الثلاث الأخيرة هي `MIN()` و`MAX()` و`AVG()`، على التوالي للحد الأدنى والحد الأعلى أو المتوسط الحسابي *للقيم في عمود معين*. أنجز التمارين التالية.
 
@@ -100,7 +100,7 @@ ORDER BY 2 DESC;
 
 ![مجمّع حسب الفصل الدراسي](https://df.webontwerp.ucll.be/images/database-foundations/sql-groupby-having-2-groupavgsemester.webp)
 
-#### الحل
+#### Solution (الحل)
 
 لن تحتوي كل مهمة على الكلمتين "لكل". فاللغة فيها بدائل كثيرة لطلب الشيء نفسه. لذا هنا سيتعيّن عليك التجميع حسب الفصل الدراسي وسيتعيّن عليك استخدام دالة التجميع `AVG()`. ومن الواضح أنك لا تستطيع استرجاع معلومات من مقررات فردية (مثل الاسم) لأنها "معلومات داخل الصندوق". والاستعلام التالي حل ممكن:
 
@@ -113,7 +113,7 @@ ORDER BY 1;
 
 أصعب قليلًا... اسرد حسب اللغة عدد المقررات ذات 4 نقاط على الأقل المدرَّسة بتلك اللغة. ولا يلزمك الترتيب.
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT language, COUNT(*) AS number
@@ -122,7 +122,7 @@ WHERE credits >= 4
 GROUP BY language;
 ```
 
-## التجميع حسب تعبير
+## Grouping on an expression (التجميع حسب تعبير)
 
 تجمع عادةً حسب عمود معين، لكن من الممكن أيضًا التجميع حسب "عمود محسوب" (تعبير). ولكل مقرر تاريخ بداية. ومن تاريخ البداية هذا يمكنك استخراج السنة بسهولة بواسطة [`EXTRACT`](https://df.webontwerp.ucll.be/NL/SQL_select/index.html#Extract-%E2%80%A6-from). وكمثال، نقدّم الاستعلام الذي يجيب عن السؤال التالي: "اسرد لكل سنة عدد المقررات التي دخلت المنهج في تلك السنة.".
 
@@ -133,7 +133,7 @@ GROUP BY EXTRACT(year FROM start_date)
 ORDER BY 1;
 ```
 
-## التجميع حسب عدة أعمدة
+## Grouping on multiple columns (التجميع حسب عدة أعمدة)
 
 يجمع الاستعلام التالي حسب عمودين: الفصل الدراسي والنقاط:
 
@@ -154,7 +154,7 @@ ORDER BY 1, 2;
 
 أما المكوّن `HAVING` فلا يُنفَّذ إلا بعد إنشاء "الصناديق" عند التجميع. *ويقرر هذا الشرط أي الصناديق يجوز أن تبقى وأيّها سيختفي من النتيجة*.
 
-## تمارين
+## Exercises (تمارين)
 
 أنجز الآن التمارين التالية.
 
@@ -164,7 +164,7 @@ ORDER BY 1, 2;
 
 ![تجميع على فصول دراسية فردية](https://df.webontwerp.ucll.be/images/database-foundations/sql-groupby-having-4-grouponevensem.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT semester, SUM(credits) AS "total number of credits", COUNT(*) AS "number of courses"
@@ -176,7 +176,7 @@ ORDER BY 2 DESC;
 
 كم عدد المنسّقين المختلفين في كل فصل دراسي؟
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT SEMESTER, COUNT(DISTINCT(coordinator)) AS number_of_different_coordinators
@@ -186,7 +186,7 @@ GROUP BY semester;
 
 أعطِ جميع الفصول الدراسية التي فيها مقرران "لاحقان" أو أكثر (مقررات تنتهي بـ '2') في كل فصل.
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT semester, COUNT(name) AS number_of_follow_up_courses
@@ -206,6 +206,6 @@ GROUP BY semester
 HAVING COUNT(name) >= 2;
 ```
 
-## تمارين SQLzoo
+## Exercises SQLzoo (تمارين SQLzoo)
 
 أنجز [سلسلة التمارين 5 على دوال التجميع](https://sqlzoo.net/wiki/SUM_and_COUNT) (جدول 'world').

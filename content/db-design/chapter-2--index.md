@@ -1,9 +1,9 @@
 ---
-title: "المفاهيم الأساسية"
+title: "Fundamental Concepts (المفاهيم الأساسية)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-2-fundamental-concepts/
 ---
-## المصطلحات الأساسية
+## Key Terms (المصطلحات الأساسية)
 
 - **عناصر البيانات (data elements):** حقائق تمثّل معلومات من العالم الحقيقي
 
@@ -14,9 +14,9 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-2-fundamental-concepts/
 - **الجدول (table):** تركيب من الحقول
 
 
-## ما هي قاعدة البيانات (database)؟
+## What Is a Database? (ما هي قاعدة البيانات؟)
 
-## تمارين
+## Exercises (تمارين)
 
 1. ما نظام إدارة قواعد البيانات (DBMS)؟
 2. ما خصائص نظام إدارة قواعد البيانات؟
@@ -27,7 +27,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-2-fundamental-concepts/
 
 ![مخطط يوضّح استخدام نظام إدارة قواعد البيانات العلائقية في المؤسسات](/images/db-design/chapter-2-0-RDBMS_300x2091.webp)
 
-## خصائص قاعدة البيانات
+## Database Properties (خصائص قاعدة البيانات)
 
 للقاعدة البيانات الخصائص التالية:
 
@@ -43,7 +43,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-2-fundamental-concepts/
 
 في الشكل 2.2، جددت ميني ماوس عضوية العائلة مع Science World. ويعيش جميع من يحملون رقم العضوية 100755 في 8932 Rodent Lane. أما الأعضاء الأفراد فهم: Mickey Mouse، وMinnie Mouse، وMighty Mouse، وDoor Mouse، وTom Mouse، وKing Rat، وMan Mouse، وMoose Mouse.
 
-## نظام إدارة قواعد البيانات (DBMS)
+## Database Management System (نظام إدارة قواعد البيانات)
 
 نظام إدارة قواعد البيانات (DBMS) هو مجموعة من البرامج تتيح للمستخدمين إنشاء قواعد البيانات وصيانتها والتحكم في جميع أشكال الوصول إليها. والهدف الأساسي لـ DBMS هو توفير بيئة مريحة وفعّالة في الوقت نفسه للمستخدمين لاسترجاع المعلومات وتخزينها.
 
@@ -63,7 +63,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-2-fundamental-concepts/
 - ما هي خصائص نظام إدارة قواعد البيانات (DBMS)؟
 - قدّم ثلاثة أمثلة على قاعدة بيانات من العالم الحقيقي (مثل: تحتوي المكتبة على قاعدة بيانات من الكتب).
 
-## نسب العمل
+## Attribution (نسب العمل)
 
 هذا الفصل من كتاب Database Design (بما في ذلك الصور، ما لم يُنص على خلاف ذلك) هو نسخة مشتقة من [Database System Concepts](http://cnx.org/contents/b57b8760-6898-469d-a0f7-06e0537f6817@1) من تأليف Nguyen Kim Anh، بترخيص [Creative Commons Attribution License 3.0 license](http://creativecommons.org/licenses/by/3.0/)
 

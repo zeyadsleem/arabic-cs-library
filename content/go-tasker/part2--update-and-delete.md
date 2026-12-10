@@ -4,7 +4,7 @@ lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=2390s"
 ---
 
-## التعديل الجزئي
+## Partial update (التعديل الجزئي)
 
 هذه النقطة `PATCH` لا `PUT`: لا يُستبدل المورد كلّه، بل تُحدَّث الحقول التي أرسلها العميل وحدها. والحِمل هنا `UpdateTodoPayload` بكل حقوله مؤشّرات (`*string`, `*int`) حتى يُفرَّق بين «لم يُرسل» و«أُرسل فارغًا».
 
@@ -25,7 +25,7 @@ func (r *TodoRepository) UpdateTodo(ctx context.Context, userID string, payload 
 
 `stmt` نصّ ابتدائي، و`args` يحمل ما نعرفه سلفًا، و`setClauses` تُجمع فيها جمل `SET`. النتيجة تُبنى في النهاية لا في البداية.
 
-## كل حقل يُضاف إن وُجد
+## Every field added if present (كل حقل يُضاف إن وُجد)
 
 ```go
 	if payload.Title != nil {
@@ -56,7 +56,7 @@ func (r *TodoRepository) UpdateTodo(ctx context.Context, userID string, payload 
 
 وبعد جمع الجمل، إن كانت فارغة تُعاد رسالة خطأ: نداء `PATCH` بلا حقول خطأ في الطلب نفسه، والصمت هنا يعني استجابة نجاح كاذبة.
 
-## الحذف
+## Deletion (الحذف)
 
 ```go
 func (r *TodoRepository) DeleteTodo(ctx context.Context, userID string, todoID uuid.UUID) error {
@@ -90,7 +90,7 @@ func (r *TodoRepository) DeleteTodo(ctx context.Context, userID string, todoID u
 
 ولاحظ شرط `user_id` في `WHERE`. بدونه يستطيع أي مستخدم حذف مهمة غيره إن عرف المعرّف.
 
-## المراجع
+## References (المراجع)
 
 - [فيديو الفصل: التعديل والحذف](https://www.youtube.com/watch?v=KVEth4MlMLM&t=2390s)
 - [مستودع الدورة على GitHub](https://github.com/sriniously/tasker/tree/main)

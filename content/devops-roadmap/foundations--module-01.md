@@ -1,12 +1,12 @@
 ---
-title: "مرحبًا بك في عالم DevOps"
+title: "Module 1: Welcome to the DevOps World (مرحبًا بك في عالم DevOps)"
 lang: ar
 source: https://devopsroadmap.io/foundations/module-01
 ---
 
-# مرحبًا بك في عالم DevOps
+# Module 1: Welcome to the DevOps World (مرحبًا بك في عالم DevOps)
 
-## نظرة عامة على الوحدة {#module-overview}
+## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - مقدمة عن نموذج DevOps ومجالات التركيز.
 - العلاقة بين DevOps وDevSecOps وأجايل في ضوء دورة حياة تطوير البرمجيات (SDLC).
@@ -16,7 +16,7 @@ source: https://devopsroadmap.io/foundations/module-01
 إنتاج البرمجيات (50%)، منهجية DevOps (50%)
 :::
 
-## 1.1 تمهيد - ما DevOps ولماذا؟ {#11-foreword---what-and-why-devops}
+## 1.1 Foreword - What and Why DevOps? (تمهيد - ما DevOps ولماذا؟) {#11-foreword---what-and-why-devops}
 
 شكل توضيحي: ركائز منهجية DevOps.
 
@@ -24,11 +24,11 @@ source: https://devopsroadmap.io/foundations/module-01
 
 وخلاصة القول، إنّ تبنّي DevOps يعزّز التعاون بين الفرق، ويحسّن حلقات التغذية الراجعة، ويضمن سرعة الوصول إلى السوق، ويحسّن الجودة، ويزيد الموثوقية والاستقرار، ويرفع كفاءة التكلفة، والأهم من ذلك كله، يوفّق بين الأهداف التقنية وأهداف العمل.
 
-### الجمهور {#11-audience}
+### Audience (الجمهور) {#11-audience}
 
 **الجمهور المستهدف:** جميع الأدوار (بما فيها أدوار DevOps والبرمجيات وغيرها)
 
-### ما تحتاج إلى معرفته {#11-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#11-what-you-need-to-know}
 
 - في العصر الحجري، كانت دورة حياة تطوير البرمجيات خطّية. وهذا يعني باختصار أنّ المطوّرين كانوا يكتبون الشيفرة ثم يرسلونها إلى مسؤولي النظام لتشغيلها.
 - وعادةً لا تعمل الشيفرة كما هو متوقّع، فتبدأ حلقة من `رمي الشيفرة من فوق سياج مختلف`، ويتبادل فريقي التطوير والعمليات اللوم.
@@ -40,21 +40,21 @@ source: https://devopsroadmap.io/foundations/module-01
 قد تبدو بعض المواضيع في هذه الوحدة جديدة أو نظرية، لكن لا تقلق! واصل القراءة والتعلّم عن تلك المواضيع، وستراها مطبَّقة عمليًّا في خارطة الطريق هذه.
 :::
 
-### المصادر {#11-resources}
+### Resources (المصادر) {#11-resources}
 
 - [ما هو DevOps؟ - GitLab](https://about.gitlab.com/topics/devops/): نقطة بداية جيدة للحصول على نظرة عامة على الجوانب التقنية لـ DevOps.
 - [تقرير حالة DevOps 2023](https://services.google.com/fh/files/misc/2023_final_report_sodr.pdf): تقرير مفصّل عن DevOps في 2023 من DevOps Research and Assessment (DORA) يغطّي جوانب كثيرة من DevOps في العالم الواقعي، مثل أداء المنظمة وأداء الفريق ورفاه الموظفين. لا تحتاج حقًّا إلى قراءة التقرير كاملًا كمهندس DevOps مبتدئ، لكن من الجيد فهم كل جوانب DevOps! فالأمر ليس تقنية فحسب!
 - [DevOps ليس ثقافة فحسب، بل هو أيضًا دور - Ahmed AbouZaid](https://tech.aabouzaid.com/2020/05/devops-is-not-just-a-culture-and-it-is-also-a-role.html): مقال يشرح لماذا أصبحت عبارة "DevOps ثقافة وليس دورًا" في الواقع كليشيهًا لا يصمد أمام الواقع.
 
-## 1.2 إنتاج البرمجيات - دورة حياة تطوير البرمجيات {#12-software-production---software-development-life-cycle}
+## 1.2 Software Production - Software Development Life Cycle (إنتاج البرمجيات - دورة حياة تطوير البرمجيات) {#12-software-production---software-development-life-cycle}
 
 دورة حياة تطوير البرمجيات (SDLC) هي عملية أو مجموعة أطوار توجّه تطوير البرمجيات. وهي تغطّي العملية كاملةً لصناعة البرمجيات، بما يشمل التخطيط والتصميم والتطوير والاختبار والنشر وصيانة أنظمة البرمجيات.
 
-### الجمهور {#12-audience}
+### Audience (الجمهور) {#12-audience}
 
 **الجمهور المستهدف:** جميع الأدوار (بما فيها أدوار DevOps والبرمجيات وغيرها)
 
-### ما تحتاج إلى معرفته {#12-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#12-what-you-need-to-know}
 
 - توجد عوامل ودوافع كثيرة لإنتاج البرمجيات، لكن أكثرها شيوعًا هو "المثلث الحديدي" (Iron Triangle) أو "القيد الثلاثي" (Triple Constraint)، وهي `الوقت` و`النطاق` و`التكلفة`. وتلعب هذه دورًا رئيسيًّا في إدارة مشاريع البرمجيات.
 - توجد نماذج مختلفة لدورة حياة تطوير البرمجيات (SDLC)، مثل الشلّال (Waterfall) وأجايل (Agile) والحلزوني (Spiral) والنماذج التكرارية. ويعمل كل منها بطريقة مختلفة لتحقيق أهداف المشروع. فمثلًا، كان نموذج الشلّال شائعًا في الماضي، وهو يتّبع تسلسلًا خطّيًّا. أما اليوم فأجايل أكثر شيوعًا، وهو يركّز على التطوير التكراري والتراكمي مع التركيز على التعاون والمرونة.
@@ -62,18 +62,18 @@ source: https://devopsroadmap.io/foundations/module-01
 - وكمهندس DevOps، تحتاج إلى فهم الأنواع المختلفة لدورات حياة تطوير البرمجيات (SDLC) حتى تكون قادرًا على تحسين العملية وتطويرها من البداية المبكّرة (استباقيًّا لا تفاعليًّا).
 - وباختصار، تحتاج إلى معرفة أساسية بإدارة مشاريع البرمجيات، وخصوصًا إدارة المنتجات/المشاريع البرمجية بأسلوب أجايل.
 
-### المصادر {#12-resources}
+### Resources (المصادر) {#12-resources}
 
 - [دورة حياة تطوير البرمجيات (SDLC) - The Product Manager](https://theproductmanager.com/topics/software-development-life-cycle/): مصدر ممتاز يغطّي الأطوار الرئيسية والنماذج الشائعة لدورة حياة تطوير البرمجيات.
 - [مقدمة في إدارة المنتجات البرمجية - Coursera](https://www.coursera.org/learn/introduction-to-software-product-management?specialization=product-management): دورة تغطّي أساسيات إنتاج البرمجيات.
 
-## 1.3 إنتاج البرمجيات - تطوير البرمجيات الرشيق {#13-software-production---agile-software-development}
+## 1.3 Software Production - Agile Software Development (إنتاج البرمجيات - تطوير البرمجيات الرشيق) {#13-software-production---agile-software-development}
 
-### الجمهور {#13-audience}
+### Audience (الجمهور) {#13-audience}
 
 **الجمهور المستهدف:** جميع الأدوار (بما فيها أدوار DevOps والبرمجيات وغيرها)
 
-### ما تحتاج إلى معرفته {#13-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#13-what-you-need-to-know}
 
 - تُعدّ منهجيات أجايل من أكثر الممارسات شيوعًا في إنتاج البرمجيات الحديث. ويمكن اعتبارها الوضع الافتراضي، لكن تذكّر أنه لا يوجد حلّ سحري!
 - كما ذُكر في القسم السابق، فإنّ أجايل في جوهره `تكراري`. وهذا يعني أنه يعمل على أطوار تدريجيًّا لتحقيق الأهداف بدلًا من الأسلوب الخطّي (تمامًا مثل خارطة الطريق هذه!).
@@ -83,20 +83,20 @@ source: https://devopsroadmap.io/foundations/module-01
   - **الإزاحة إلى اليسار (Shift-Left):** تشير إلى الكشف المبكّر عن المشكلات والوقاية منها. وتُجرى الاختبارات في أقرب وقت ممكن في دورة حياة تطوير البرمجيات (SDLC). وتُنفَّذ أنواع الأنشطة المختلفة (مثل اختبار الوحدات والتكامل ومن البداية إلى النهاية) وفحوص الجودة قبل الانتقال إلى الإنتاج (الإصدار أو النشر)، بطريقة "مستمرة".
   - **الإزاحة إلى اليمين (Shift-Right):** تشير إلى الأنشطة المتأخّرة في دورة حياة تطوير البرمجيات (SDLC) بعد الانتقال إلى الإنتاج (الإصدار أو النشر). وتُنفَّذ خلال هذا الطور أنشطة مثل اختبار A/B وفحوص الأمان وقت التشغيل، وهي ذات قيمة أكبر في نهاية المسار.
 
-### المصادر {#13-resources}
+### Resources (المصادر) {#13-resources}
 
 - [ما هي إدارة المنتجات بأسلوب أجايل - The Product Manager](https://theproductmanager.com/topics/agile-product-management/)
 - [عمليات البرمجيات والممارسات الرشيقة - Coursera](https://www.coursera.org/learn/software-processes-and-agile-practices?specialization=product-management): دورة مدّتها 8 ساعات تغطّي أساسيات تطوير البرمجيات بأسلوب أجايل وممارسات الإدارة.
 - [هل لا يزال بيان أجايل قائمًا؟ - Atlassian](https://www.atlassian.com/agile/manifesto): يغطّي هذا المقال كيف تطوّر أجايل بمرور الوقت والتغيّرات التي حدثت منذ صدور بيان أجايل (المنشور أصلًا في فبراير 2001).
 - [الإزاحة إلى اليسار مقابل الإزاحة إلى اليمين: متى تستخدم أيًّا منهما؟ - BrowserStack](https://www.browserstack.com/guide/shift-left-vs-shift-right)
 
-## 1.4 إنتاج البرمجيات - إدارة التغيير والمثلث الذهبي {#14-software-production---change-management-and-golden-triangle}
+## 1.4 Software Production - Change Management and Golden Triangle (إنتاج البرمجيات - إدارة التغيير والمثلث الذهبي) {#14-software-production---change-management-and-golden-triangle}
 
-### الجمهور {#14-audience}
+### Audience (الجمهور) {#14-audience}
 
 **الجمهور المستهدف:** جميع الأدوار (بما فيها أدوار DevOps والبرمجيات وغيرها)
 
-### ما تحتاج إلى معرفته {#14-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#14-what-you-need-to-know}
 
 شكل توضيحي: المثلث الذهبي.
 
@@ -107,19 +107,19 @@ source: https://devopsroadmap.io/foundations/module-01
 - يساعدك تبنّي عقلية المنتج الأدنى القابل للتطبيق (MVP)، وهي إحدى منهجيات أجايل الجوهرية، على إدارة مخاطر التغيير وتخفيفها.
 - لذا، فإنّ دورك كمهندس DevOps يربط بين مجالين جوهريين في إنتاج البرمجيات (التطوير والعمليات)، ويتطلّب منك امتلاك بعض المعرفة بإدارة التغيير.
 
-### المصادر {#14-resources}
+### Resources (المصادر) {#14-resources}
 
 - [كل ما تحتاج إلى معرفته عن إطار الأشخاص والعمليات والتقنية - Smartsheet](https://www.smartsheet.com/content/people-process-technology): نظرة عامة جيدة جدًّا عن كيفية ملامسة أي تغيير للعناصر الرئيسية في المنظمة.
 - [10 نصائح لإدارة تغيير فعّالة في أجايل - TechTarget](https://www.techtarget.com/searchsoftwarequality/tip/Six-tips-for-successful-change-management-in-an-Agile-environment): بعض المواضيع الجوهرية التي ينبغي تغطيتها عند إجراء تغيير.
 - [DevOps ومنحنى J وإدارة التغيير - Ahmed AbouZaid](https://tech.aabouzaid.com/2019/05/devops-and-change-management-agile.html): مقال يوضّح أهمية إدارة التغيير في عالم DevOps.
 
-## 1.5 منهجية DevOps - الركائز الجوهرية لـ DevOps وDevSecOps {#15-devops-methodology---devops-and-devsecops-core-pillars}
+## 1.5 DevOps Methodology - DevOps and DevSecOps Core Pillars (منهجية DevOps - الركائز الجوهرية لـ DevOps وDevSecOps) {#15-devops-methodology---devops-and-devsecops-core-pillars}
 
-### الجمهور {#15-audience}
+### Audience (الجمهور) {#15-audience}
 
 **الجمهور المستهدف:** جميع الأدوار (بما فيها أدوار DevOps والبرمجيات وغيرها)
 
-### ما تحتاج إلى معرفته {#15-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#15-what-you-need-to-know}
 
 - DevOps منهجية هدفها الأسمى تحسين إنتاج البرمجيات.
 - ولأنّ DevOps منهجية، فلها في الواقع تطبيقات كثيرة، لذا فكّر دائمًا في DevOps كالشاورما/الدونر/الجيروس! فهو يأتي بأنواع وأشكال مختلفة كثيرة!
@@ -138,19 +138,19 @@ source: https://devopsroadmap.io/foundations/module-01
 - ومع ذلك، فإنّ DevOps لا يقتصر على التطوير والعمليات؛ بل يضمّ ضمْنًا بينهما كل الأجزاء الأخرى من إنتاج البرمجيات مثل الأمان والاختبار وضمان الجودة والبيانات (علم/هندسة)، إلخ. وإلا فسيصبح شيئًا مثل `DevSecQADataMLOps` (بل يمكنك إضافة أي شيء هنا فعلًا).
 - لذا، سنتعامل في خارطة الطريق هذه مع DevOps على أنه DevSecOps؛ فالأمان مضمّن افتراضيًّا.
 
-### المصادر {#15-resources}
+### Resources (المصادر) {#15-resources}
 
 - [ما هو DevOps؟ - GitLab](https://about.gitlab.com/topics/devops/): يغطّي هذا المقال جوانب DevOps مثل المبادئ والأطوار والفوائد.
 - [DevOps ليس ثقافة فحسب، بل هو أيضًا دور - Ahmed AbouZaid](https://tech.aabouzaid.com/2020/05/devops-is-not-just-a-culture-and-it-is-also-a-role.html): مقال يشرح لماذا أصبحت عبارة "DevOps ثقافة وليس دورًا" في الواقع كليشيهًا لا يصمد أمام الواقع.
 - [عن مؤسسة أمن المصادر المفتوحة - OpenSSF](https://openssf.org/about/): مكان جيد لتبدأ القراءة عن الأمان بالتصميم (security by design) والأمان افتراضيًّا (security by default) وللتعلّم أكثر عن OpenSSF.
 
-## 1.6 منهجية DevOps - DevOps والسحابة ومهندس المنصات وSRE {#16-devops-methodology---devops-cloud-platform-engineer-and-sre}
+## 1.6 DevOps Methodology - DevOps, Cloud, Platform Engineer, and SRE (منهجية DevOps - DevOps والسحابة ومهندس المنصات وSRE) {#16-devops-methodology---devops-cloud-platform-engineer-and-sre}
 
-### الجمهور {#16-audience}
+### Audience (الجمهور) {#16-audience}
 
 **الجمهور المستهدف:** جميع الأدوار (بما فيها أدوار DevOps والبرمجيات وغيرها)
 
-### ما تحتاج إلى معرفته {#16-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#16-what-you-need-to-know}
 
 - ربما ليس مسمّى "مهندس DevOps" أدقّ مسمّى في صناعة البرمجيات، لأنّه قد يعني أشياء كثيرة.
 - أدّت التطبيقات والطوبولوجيات المختلفة لـ DevOps إلى معايير مختلفة لمهندس DevOps، تتفاوت بين الشركات والقطاعات.
@@ -164,19 +164,19 @@ source: https://devopsroadmap.io/foundations/module-01
 - في سوق اليوم، تستخدم شركات كثيرة الأدوار والمسمّيات بالتبادل! فلا تعتمد كثيرًا على التسمية بل على الوظيفة الفعلية.
 - تركّز خارطة الطريق هذه على مهندس DevOps النموذجي، ومع ذلك فإنها تتشارك **90% على الأقل** من المهارات المطلوبة مع الأدوار الأخرى.
 
-### المصادر {#16-resources}
+### Resources (المصادر) {#16-resources}
 
 - [طوبولوجيات DevOps - أنواع DevOps وأنواعه المضادة](https://web.devopstopologies.com/)
 - [كتاب موثوقية الموقع العملي - كيف يرتبط SRE بـ DevOps - Google](https://sre.google/workbook/how-sre-relates/): كتاب رائع عمومًا، ويغطّي فصله الأول العلاقة بين SRE وDevOps.
 - [ما هي هندسة المنصات؟ - Platform Engineering](https://platformengineering.org/blog/what-is-platform-engineering): يناقش هذا المقال فكرة هندسة المنصات وكيف تطوّرت من DevOps.
 
-## 1.7 منهجية DevOps - مهندس DevOps ذو المهارات على شكل T {#17-devops-methodology---t-shaped-skills-devops-engineer}
+## 1.7 DevOps Methodology - T-Shaped Skills DevOps Engineer (منهجية DevOps - مهندس DevOps ذو المهارات على شكل T) {#17-devops-methodology---t-shaped-skills-devops-engineer}
 
-### الجمهور {#17-audience}
+### Audience (الجمهور) {#17-audience}
 
 **الجمهور المستهدف:** جميع الأدوار (بما فيها أدوار DevOps والبرمجيات وغيرها)
 
-### ما تحتاج إلى معرفته {#17-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#17-what-you-need-to-know}
 
 - تشير `المهارات على شكل T` (T-shaped skills) إلى الجمع بين مهارات واسعة وعميقة في مجال محدّد. فالشريط الأفقي في حرف "T" يمثّل نطاقًا واسعًا من المعرفة والمهارات العامة عبر تخصّصات أو مجالات مختلفة، أما الساق الرأسية في حرف "T" فتمثّل خبرة عميقة في مجال محدّد. وهو ببساطة مزيج بين أن تكون `متخصّصًا` و`عامًّا` (generalist) في الوقت نفسه!
 - سيساعدك ذلك على العمل في شركات ذات أنماط DevOps مختلفة. وستستطيع الانتقال بسهولة بين مجالات مختلفة في طيف DevOps. ولا يقتصر الأمر على ذلك، بل سيساعدك أيضًا على التعامل مع التحديات الجديدة بفعالية. وفي الواقع، كان أفضل مهندسي DevOps الذين قابلتهم يمتلكون مهارات على شكل T.
@@ -184,18 +184,18 @@ source: https://devopsroadmap.io/foundations/module-01
 - في الواقع، مع تقدّمك في مسيرتك المهنية، من الأفضل تطوير مزيد من التخصّص (أي مزيد من السيقان الرأسية)، وبعد بضع سنوات في المجال ينبغي أن تكون خطوتك التالية مهارات `على شكل π` (Pi-Shaped) (ابحث أيضًا عن المهارات `على شكل M` و`على شكل V` وحتى `على شكل مفتاح` (Key-Shaped)، لكن تلك حكاية ليوم آخر).
 - وخلاصةً، ينبغي أن تستهدف التعرّض لمجالات مختلفة من ممارسات وتقنيات DevOps دون التعمّق كثيرًا في كل واحد منها. لكن عليك التعمّق في بعضها (وفقًا للسوق أو المنظمات التي تستهدفها). ولهذا السبب، ينبغي ألّا تكون خارطة طريقك خطّية بل تتبّع مقاربة أسلوب MVP!
 
-### المصادر {#17-resources}
+### Resources (المصادر) {#17-resources}
 
 - [لماذا يُرغَب في المحترفين ذوي المهارات على شكل T – DevOps Agile Skills Association](https://www.devopsagileskills.org/blog/why-t-shaped-professionals-are-desirable/): مقال يغطّي فوائد أن تكون مهندس DevOps ذا مهارات على شكل T.
 - [3 طرق تكون فيها المهارات على شكل T مهمّة في فرق DevOps - EXIN](https://www.exin.com/article/devops-the-next-generation-3-ways-t-shaped-skills-are-important-in-devops-teams/): يناقش هذا المقال ما هو المحترف ذو المهارات على شكل T، ولماذا يهمّ ذلك، و3 مجالات تكون فيها المهارات على شكل T بالغة الأهمية.
 - [ملفّات المهارات على شكل T والعامل البشري - McKinsey & Company](https://www.mckinsey.com/capabilities/operations/our-insights/operations-blog/ops-40-the-human-factor-a-class-size-of-1): يغطّي هذا المقال تجريد مفهوم المهارات على شكل T وكيف يؤثّر في المنظمات.
 
-## الاختبار {#quiz}
+## Quiz (الاختبار) {#quiz}
 
-## التطبيق العملي {#hands-on}
+## Hands-on (التطبيق العملي) {#hands-on}
 
 اتبع التعليمات في [المرحلة 1 من مشروع HiveBox](/book/devops-roadmap/projects/hivebox#phase-1).
 
-## أسئلة المقابلات {#interview-questions}
+## Interview Questions (أسئلة المقابلات) {#interview-questions}
 
 راجع أسئلة المقابلات المتعلّقة بـ [الوحدة 1](/book/devops-roadmap/interview/common-questions#module-1).

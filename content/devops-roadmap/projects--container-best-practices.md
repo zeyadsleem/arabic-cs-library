@@ -1,22 +1,22 @@
 ---
-title: "مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker"
+title: "Use-Case Project: Apply Docker Containers Best Practices (مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker)"
 lang: ar
 source: https://devopsroadmap.io/projects/container-best-practices
 ---
 
-# مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker
+# Use-Case Project: Apply Docker Containers Best Practices (مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker)
 
-## الحالة
+## Situation (الحالة)
 
 لديك [تطبيق JavaScript نموذجي](https://github.com/docker/getting-started-app)، وهو مدير قوائم مهام بسيط يعمل على Node.js، ومع ذلك لا حاجة إلى خبرة حقيقية في JavaScript. سنشغّله فقط.
 
-## المهمة
+## Task (المهمة)
 
 - أنشئ `Dockerfile` لتغليف المشروع في حاوية.
 - طبّق أفضل ممارسات حاويات Docker للعمل بفعالية وفق أبرز قواعد «أفعل» و«لا تفعل».
 - أنشئ خط أنابيب CI لأتمتة فحوص أفضل الممارسات.
 
-## المتطلّبات
+## Requirements (المتطلّبات)
 
 تأكّد من تطبيق أفضل الممارسات التالية.
 
@@ -46,7 +46,7 @@ source: https://devopsroadmap.io/projects/container-best-practices
   - أنشئ صورة موحّدة عبر البيئات
   - استخدم ENTRYPOINT مع CMD
 
-## إضافات
+## Extras (إضافات)
 
 البناء:
 
@@ -66,14 +66,14 @@ docker run -p 3000:3000 docker-sample-app:v1
 http://localhost:3000
 ```
 
-## المصادر
+## Resources (المصادر)
 
 - [الحاويات - أساسيات Docker](#27-containers---docker-fundamentals)
 - [الحاويات - أفضل ممارسات Docker](#35-containers---docker-best-practices)
 - [التكامل المستمر - أساسيات GitHub Actions](#37-continuous-integration---github-actions-essentials)
 - [التكامل المستمر - خطوط الأنابيب وبوابات الجودة](#38-continuous-integration---pipelines-and-quality-gates)
 
-## المرجع
+## Reference (المرجع)
 
 ::: {.tip}
 

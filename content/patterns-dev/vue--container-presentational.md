@@ -1,5 +1,5 @@
 ---
-title: نمط الحاوية/العرضية
+title: "Container/Presentational Pattern (نمط الحاوية/العرضية)"
 lang: ar
 source: https://www.patterns.dev/vue/container-presentational/
 ---
@@ -25,7 +25,7 @@ source: https://www.patterns.dev/vue/container-presentational/
 
 يتعلّم جلب صور الكلاب بـ**منطق التطبيق (application logic)**، بينما يقتصر عرض الصور على **العرض (view)** فقط.
 
-## المكوّن العرضي (Presentational Component)
+## Presentational Component (المكوّن العرضي)
 
 يتلقّى المكوّن العرضي بياناته عبر الخصائص (`props`). وتتمثّل وظيفته الأساسية ببساطة في **عرض البيانات التي يتلقّاها** بالطريقة التي نريدها، بما في ذلك الأنماط (styles)، *دون تعديل* تلك البيانات.
 
@@ -39,13 +39,14 @@ source: https://www.patterns.dev/vue/container-presentational/
 <script setup>
 import { defineProps } from "vue";
 const { dogs } = defineProps(["dogs"]);
-</script>```
+</script>
+```
 
 يمكن اعتبار مكوّن `DogImages` مكوّنًا عرضيًا. والمكوّنات العرضية عادةً عديمة الحالة (stateless): فهي لا تحتوي على حالتها الخاصة، إلا إذا احتاجت إلى حالة لأغراض الواجهة. والبيانات التي تتلقّاها لا يغيّرها المكوّنات العرضية نفسها.
 
 وتتلقّى المكوّنات العرضية بياناتها من **المكوّنات الحاوية (container components)**.
 
-## المكوّنات الحاوية (Container Components)
+## Container Components (المكوّنات الحاوية)
 
 الوظيفة الأساسية للمكوّنات الحاوية هي **تمرير البيانات (pass data)** إلى المكوّنات العرضية التي تحتوي عليها. أما المكوّنات الحاوية نفسها فعادةً لا تعرض أيّ مكوّنات أخرى سوى المكوّنات العرضية التي تهتمّ ببياناتها. ولأنها لا تعرض أيّ شيء بنفسها، فإنها عادةً لا تحتوي على أيّ أنماط (styling) أيضًا.
 
@@ -67,7 +68,8 @@ const response = await fetch(
 const { message } = await response.json();
 dogs.value = message;
 });
-</script>```
+</script>
+```
 
 يجمع هذان المكوّنان معًا بين جعل معالجة منطق التطبيق مفصولة عن العرض ممكنة.
 
@@ -99,7 +101,7 @@ onMounted(async () => {
 
 [فتح CodeSandbox](https://codesandbox.io/embed/container-presentational-1-p7xssh)
 
-## دوال التركيب (Composables)
+## Composables (دوال التركيب)
 
 > اقرأ أيضًا دليل [دوال التركيب (Composables)](/book/patterns-dev/vue/composables) لتتعمّق في فهم دوال التركيب.
 
@@ -119,7 +121,8 @@ const { message } = await response.json();
 dogs.value = message;
 });
 return { dogs };
-}```
+}
+```
 
 باستخدام هذا الخطّاف، لم نعد بحاجة إلى مكوّن الحاوية `DogImagesContainer` المغلِّف لجلب البيانات وإرسالها إلى المكوّن العرضي `DogImages`. وبدلًا من ذلك، يمكننا استخدام هذا الخطّاف مباشرةً داخل مكوّننا العرضي `DogImages`!
 
@@ -131,7 +134,8 @@ return { dogs };
 import useDogImages from "../composables/useDogImages";
 /* eslint-disable-next-line no-unused-vars */
 const { dogs } = useDogImages();
-</script>```
+</script>
+```
 
 باستخدام الخطّاف `useDogImages()`، فإننا ما زلنا نفصل منطق التطبيق عن العرض. فنحن نكتفي باستخدام البيانات المُعادة من الخطّاف `useDogImages`، دون تعديل تلك البيانات داخل مكوّن `DogImages`.
 
@@ -159,6 +163,6 @@ return { dogs };
 
 تجعل دوال التركيب فصل المنطق عن العرض داخل المكوّن سهلًا، تمامًا كما يفعل نمط الحاوية/العرضية. وهي توفر علينا الطبقة الإضافية التي كانت ضرورية لتغليف المكوّن العرضي داخل المكوّن الحاوية.
 
-## مصادر مفيدة
+## Helpful Resources (مصادر مفيدة)
 
 - [دوال التركيب في Vue | Patterns.dev](/book/patterns-dev/vue/composables)

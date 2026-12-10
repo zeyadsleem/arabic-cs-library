@@ -18,7 +18,7 @@ source: https://df.webontwerp.ucll.be/EN/SQL_innerjoin/
 
 والآن اعمل على المثال التالي بتجربة شيفرة جميع الخطوات في مخططك الخاص. ولا تنسَ تحديد اسم مخططك لكل جدول، أو اضبط `search_path` بشكل صحيح. وفي أمثلة الشيفرة أدناه اخترنا الحل الأخير.
 
-### الضرب الديكارتي لعدة جداول
+### Cartesian product of multiple tables (الضرب الديكارتي لعدة جداول)
 
 يحتوي جدول المحاضرين على 18 صفًا، ويمكنك التحقق من ذلك بسهولة بـ `COUNT(*)`:
 
@@ -29,7 +29,7 @@ FROM lecturer;
 
 كم صفًا يحتوي جدول "course"؟
 
-#### الحل
+#### Solution (الحل)
 
 يحتوي هذا الجدول على 21 صفًا.
 
@@ -40,13 +40,13 @@ SELECT *
 FROM lecturer, course;
 ```
 
-#### الحل
+#### Solution (الحل)
 
 بتحديد جدولين في المكوّن `FROM` (مفصولين بفاصلة) *يرتبط كل صف من جدول "lecturer" بكل صف من الجدول الثاني "course"*. فكل صف من صفوف المحاضرين الثمانية عشر يُدمج مع كل مقرر من المقررات الحادي والعشرين. ويعطي ذلك إجمالًا 18 × 21 = 378 صفًا في الناتج. وستحتاج إلى شريط التمرير الأفقي في حقل الناتج، لأن هذه الصفوف ستكون طويلة إلى حد ما إذ توجد جميع أعمدة الجدولين معًا في الناتج.
 
 وهذا الناتج — مجموعة يظهر فيها كل صف من الجدول الأول مع كل صف من الجدول الثاني — يُسمّى *الضرب الديكارتي (cartesian product)*. وسرد جدولين بعد كلمة `FROM` دمج *ضمني*. وسنطلب لاحقًا استخدام الدمج *الصريح* دائمًا، لكننا سنفعل ذلك بهذه الطريقة الآن.
 
-### تحديد الأعمدة في الضرب الديكارتي
+### Selecting columns in the cartesian product (تحديد الأعمدة في الضرب الديكارتي)
 
 أنت تعرف أن المكوّن `FROM` *يُنفَّذ دائمًا أولًا*. وفي هذه الحالة، يحمّل الضرب الديكارتي للجدولين في ذاكرة العمل. ويأتي `SELECT` لاحقًا. فيحدد أعمدة معينة.
 
@@ -73,7 +73,7 @@ LINE 3: SELECT code, coordinator, lecturer_id, email, start_date
 
 ما الذي يسير خطأ؟ ثم عدّل `SELECT` بحيث ترى start_date أيضًا.
 
-#### الحل
+#### Solution (الحل)
 
 يخبرك خادم قاعدة البيانات أن العمود المطلوب "start_date" غامض. ففي الواقع هناك عمودان "start_date". ويمكنك إزالة هذا الغموض بوضع اسم الجدول قبل اسم العمود، أي شيء على غرار `SELECT table_name.column°name`. *وإذا لم يوجد غموض، فاسم العمود يكفي بالطبع!*
 
@@ -84,7 +84,7 @@ SELECT code, coordinator, lecturer_id, email, course.start_date
 FROM lecturer, course;
 ```
 
-### اسم مستعار لأسماء الجداول
+### Alias for table names (اسم مستعار لأسماء الجداول)
 
 ستلاحظ أنك تضطر بانتظام إلى تحديد العمود بكتابة اسم الجدول قبله. وهذا قدر لا بأس به من الكتابة. والخيار الأقصر هو استخدام *اسم مستعار*. فأنت تستبدل مؤقتًا اسم الجدول بشيء أقصر (غالبًا حرف واحد أو بضعة أحرف). قارن النسخ التالية للاستعلام نفسه. أولًا النسخة الطويلة:
 
@@ -114,7 +114,7 @@ SELECT code, course.name, coordinator, lecturer_id, L.last_name, email
 FROM lecturer L, course O;
 ```
 
-#### الحل
+#### Solution (الحل)
 
 ستساعدك رسالة الخطأ أكثر:
 
@@ -129,7 +129,7 @@ Character: 50
 
 وبشكل محدد، يعني هذا أنك *بمجرد أن تعرّف اسمًا مستعارًا لاسم جدول، تصبح ملزمًا باستخدام ذلك الاسم المستعار*. فعندئذ يُستبدل اسم الجدول مؤقتًا بالاسم المستعار!
 
-### شرط الدمج
+### Join condition (شرط الدمج)
 
 بسبب الدمج الضمني في المكوّن `FROM`، أنشأت *الضرب الديكارتي*: تركيب كل صف من جدول مع كل صف من الجدول الثاني. أي إجمالًا 378 صفًا. ويجب الآن حصر تلك القائمة الطويلة في الصفوف "ذات المعنى". ويتم حذف الصفوف أو الإبقاء عليها بـ `WHERE`. وتُسمّى جملة `WHERE` هذه "شرط الدمج".
 
@@ -147,7 +147,7 @@ WHERE coordinator = lecturer_id; -- join condition
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-innerjoin-1-join_vb2.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT O.name AS coursename, credits, L.first_name || ' ' || L.last_name AS coordinator,
@@ -195,7 +195,7 @@ ORDER BY 2 ASC, 4 DESC;
 
 وسنعود إلى ذلك لاحقًا في التمارين. فالتدوين بـ `ON` صالح للاستخدام دائمًا، أما `USING` ففي حالات معينة فقط.
 
-## دمج جدول مع نفسه
+## Joining a table with itself (دمج جدول مع نفسه)
 
 في عملية `JOIN` تدمج جدولين (أو أكثر). ويمكنك أيضًا استخدام *الجدول نفسه مرتين*. ويصبح استخدام الأسماء المستعارة إلزاميًا في هذه الحالة. جرّب التمرين التالي مستعينًا بالنصائح.
 
@@ -208,7 +208,7 @@ ORDER BY 2 ASC, 4 DESC;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-innerjoin-2-join_vb3.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT L1.first_name || ' ' || L1.last_name AS captain,
@@ -220,7 +220,7 @@ FROM lecturer L1 INNER JOIN lecturer L2 on L1.lecturer_id != L2.lecturer_id;
 
 لا نزال نريد قائمة بالفرق الممكنة من المحاضرين، لكن بشرط إضافي هو أن يسكن عضوا الفريق في البلدية نفسها. ولن تستطيع الآن إنشاء سوى 6 فرق ممكنة. واعرض البلدية أيضًا.
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT L1.first_name || ' ' || L1.last_name AS "captain",
@@ -229,13 +229,13 @@ FROM lecturer L1 INNER JOIN lecturer L2 on
   L1.lecturer_id != L2.lecturer_id AND L1.municipality = L2.municipality;
 ```
 
-## تمارين
+## Exercises (تمارين)
 
 أي المقررات الموجودة حاليًا في البرنامج منسّقها يسكن في بلدية يبدأ رمزها البريدي بـ '3'. اكتب استعلام SQL الذي يولّد الشكل أدناه. ولا يلزم الترتيب.
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-innerjoin-3-join_vb5.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT code, O.name, lecturer_id, first_name, L.last_name, municipality
@@ -247,7 +247,7 @@ WHERE municipality LIKE '3%' AND O.end_date IS NULL;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-innerjoin-4-join_vb4.webp)
 
-#### الحل
+#### Solution (الحل)
 
 يمكنك دمج جدول "lecturer" مع نفسه. ولاحظ الشرط الخاص في شرط الدمج. وإذا أردت أن ترى ما يحدث بشكل أفضل، فاطلب `SELECT *` حتى تفحص الصف *كاملًا*. ويختبر `WHERE` من هو الأصغر. وأنت أصغر إذا كان تاريخ ميلادك أكبر.
 
@@ -262,7 +262,7 @@ ORDER BY 3 DESC;
 
 ![](https://df.webontwerp.ucll.be/images/database-foundations/sql-innerjoin-5-join_vb6.webp)
 
-#### الحل
+#### Solution (الحل)
 
 ```sql
 SELECT O1.code, O1.name || ' (' || O1.credits ||')' AS course1,
@@ -274,9 +274,9 @@ WHERE O1.credits + O2.credits = 8 AND
   O1.code < O2.code; -- trick to filter out the duplicates
 ```
 
-## تمارين SQLzoo
+## Exercises SQLzoo (تمارين SQLzoo)
 
-### المخطط 'Euro2012'
+### Schema ‘Euro2012’ (المخطط 'Euro2012')
 
 تستخدم سلسلة تمارين مثيرة للاهتمام على SQLzoo بيانات من [بطولة أوروبا لكرة القدم 2012](https://en.wikipedia.org/wiki/UEFA_Euro_2012). والنموذج المنطقي على موقع SQLzoo المصاحب لهذا التمرين له تدوين مختلف قليلًا. لذا أعدنا إنشاءه وفق اصطلاحاتنا:
 
@@ -291,7 +291,7 @@ WHERE O1.credits + O2.credits = 8 AND
 
 وبخصوص تعدديات العلاقة بين جدولي "goal" و"etam": يمكن للفريق أن يسجّل 0 أو أكثر من الأهداف في البطولة (الدائرة الحمراء)، وينتمي هدف معين دائمًا إلى فريق واحد (المعيّن الأزرق).
 
-### تمارين على INNER JOIN
+### Exercises on INNER JOIN (تمارين على INNER JOIN)
 
 ملاحظة على هذه المجموعة من التمارين: على موقع SQLzoo يستخدمون `JOIN` دون كلمة `INNER` في كل مرة. ونفضّل نحن الاسم الكامل، لذا اكتب `INNER JOIN` دائمًا على الأرجح.
 

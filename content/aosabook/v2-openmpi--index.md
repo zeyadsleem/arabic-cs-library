@@ -232,7 +232,7 @@ struct mca_btl_tcp_component_t {
 
 فمثلًا، في إطار BTL، تقابل الوحدة عادةً جهاز شبكة واحد. فإذا كانت عملية MPI تعمل على خادم Linux لديه ثلاثة أجهزة Ethernet «نشطة»، فإن مكوّن TCP BTL سيولّد ثلاث وحدات TCP BTL؛ واحدة مقابلة لكل جهاز Ethernet في Linux. ثم تتولى كل وحدة بالكامل جميع عمليات الإرسال والاستقبال من وإلى جهاز Ethernet الخاص بها.
 
-**Putting it all together (الجمع بين كل ذلك).**
+**Tying it all together (الجمع بين كل ذلك).**
 
 يعرض [الشكل 15.3](#fig.openmpi.component.nesting) تداخل البنى في مكوّن TCP BTL، وكيف يولّد وحدةً لكل واحد من أجهزة Ethernet الثلاثة.
 

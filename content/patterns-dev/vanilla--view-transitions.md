@@ -1,11 +1,11 @@
 ---
-title: تحريك انتقال العرض (view transition)
+title: "Animating View Transitions (تحريك انتقال العرض)"
 lang: ar
 source: https://www.patterns.dev/vanilla/view-transitions/
 ---
 **ملاحظة:** واجهة View Transitions API لتطبيقات الصفحة الواحدة متاحة في Chrome 111+.
 
-## مقدمة إلى انتقال العرض
+## Introduction to View Transitions (مقدمة إلى انتقال العرض)
 
 تقدّم [View Transitions API](https://developer.chrome.com/docs/web-platform/view-transitions/) طريقة بسيطة لانتقال أي تغيير بصري في DOM من حالة إلى الحالة التالية. وقد يشمل ذلك تغييرات صغيرة مثل إظهار محتوى أو إخفائه، أو تغييرات أوسع مثل الانتقال من صفحة إلى أخرى. وفيما يلي [عرض توضيحي](https://astro-movies.pages.dev/) لـ View Transitions API في تطبيق SPA (تطبيق صفحة واحدة) [src](https://github.com/Charca/astro-movies):
 
@@ -23,7 +23,8 @@ const details = event.target.closest("details");
 document.startViewTransition(() => details.toggleAttribute("open"));
 }
 });
-}```
+}
+```
 
 يأخذ `document.startViewTransition` لقطة شاشة من DOM الحالي قبل استدعاء `callback`. وفي مثالنا، لا يفعل `callback` سوى تبديل السمة `open`. وبعد الاكتمال، يستطيع المتصفح الانتقال بين لقطة الشاشة الأولية والإصدار الجديد.
 
@@ -33,7 +34,8 @@ document.startViewTransition(() => details.toggleAttribute("open"));
 ::view-transition-old(root),
 ::view-transition-new(root) {
 animation-duration: 2s;
-}```
+}
+```
 
 يمكن أيضًا لانتقالات العرض تحريك تغييرات متعددة بحركات أكثر تقدمًا تتجاوز التلاشي المتبادل الافتراضي. ومنح عناصر محددة اسم CSS خاصًا بـ`view-transition-name`، مع `containment` بقيمة `layout` أو `paint`، يمنح المطوّرين تحكمًا دقيقًا في كيفية انتقال العناصر، بما في ذلك عرضها وارتفاعها وموضعها. ويمكن لهذه الانتقالات المتقدمة أن تساعد فعليًا في توضيح التدفق من صفحة إلى أخرى.
 
@@ -57,7 +59,8 @@ view-transition-name: photo-location-time;
 figcaption dl {
 contain: layout;
 view-transition-name: photo-meta;
-}```
+}
+```
 
 يولّد ذلك *مجموعات انتقال* لكل منطقة، وهي مثل لقطات الشاشة الجديدة والقديمة التي ذُكرت سابقًا، لكنها تغطي جزءًا من الصفحة بدل المستند بأكمله. ومثلما يمكن استهداف عناصر انتقال المستند كاملًا باستخدام `::view-transition-old(root)` و`::view-transition-new(root)`، يمكن استهداف مجموعات الانتقال هذه باستخدام `::view-transition-old(NAME)` و`::view-transition-new(NAME)`. لاحظ أن نص التفاصيل غير موجود في صفحة شبكة الصور، لذلك عند الانتقال من الشبكة إلى صفحة الصورة، سيوجد فقط `::view-transition-new(NAME)`، *ولا يوجد* `::view-transition-old(NAME)`، والعكس عند الانتقال بالاتجاه الآخر. يمكننا استهداف هذه الحالات باستخدام الصنف الزائف `:only-child` وتخصيص الحركة. وبالنسبة إلى مجموعة `photo-heading`:
 
@@ -69,11 +72,12 @@ animation: 300ms ease 50ms both fade-in, 300ms ease 50ms both slide-up;
 /* Exit */
 ::view-transition-old(photo-heading):only-child {
 animation: 200ms ease 150ms both fade-out, 200ms ease 150ms both slide-down;
-}```
+}
+```
 
 هذه أساسيات الواجهة. يغطي [مقال Jake Archibald الرائع عن انتقال العرض](https://developer.chrome.com/docs/web-platform/view-transitions) التفاصيل جيدًا. للآن، لنرَ كيف يمكننا تنفيذ انتقالات تنقل الصفحات كاملة.
 
-## التنقل بين الصفحات
+## Page Navigations (التنقل بين الصفحات)
 
 يبدو التنقل المعتاد بين الصفحات كالتالي:
 
@@ -89,7 +93,7 @@ animation: 200ms ease 150ms both fade-out, 200ms ease 150ms both slide-down;
 
 ولحسن الحظ، إذا أعدنا وعدًا من `callback` تحديث DOM، فستنتظر واجهة انتقال العرض حلّه قبل تنفيذ الحركة. يمكننا استخدام هذه الميزة لمعالجة مشكلات التوقيت المذكورة أعلاه.
 
-### مثال مكون React
+### React Component Example (مثال مكون React)
 
 لمعالجة المشكلات السابقة، سننشئ مكون صنف من React، لأن شرح التدفق أسهل منه مقارنة بمكون دالة. سنستخدم طرق دورة الحياة التالية للتحكم في العرض:
 
@@ -125,7 +129,8 @@ componentDidUpdate() {
 // that the DOM has been updated
 this.#rendered();
 }
-}```
+}
+```
 
 **ملاحظة:** كان [Next.js App Router](https://beta.nextjs.org/docs/app-directory-roadmap) في نسخة تجريبية وقت كتابة هذا المقال، وقد تتغير أفضل الممارسات المحيطة به وبمجلد pages.
 
@@ -136,7 +141,8 @@ this.#rendered();
 const nextConfig = {
 reactStrictMode: false,
 };
-module.exports = nextConfig;```
+module.exports = nextConfig;
+```
 
 بعد ذلك، في `pages/_app.js`، سنغلّف `Component` بمكونات `ViewTransition` و`StrictMode`، ونبدأ برؤية انتقالات متحركة:
 
@@ -153,13 +159,14 @@ return (
 </StrictMode>
 </ViewTransition>
 );
-}```
+}
+```
 
 شاهد [عرض Next.js التوضيحي](https://frolicking-dusk-29be0a.netlify.app/)، و[عرض Next.js المباشر](https://photography-view-transitions-nextjs.vercel.app/)، و[مصدره](https://github.com/domchristie/photography-view-transitions-nextjs).
 
 **ملاحظة**: تنصح وثائق React بعدم استخدام `shouldComponentUpdate` و`forceUpdate`، وتذكر أنهما ينبغي ألا يُستخدما إلا لتحسينات الأداء (performance)، وأن استدعاء `shouldComponentUpdate` غير مضمون. وبما أن حركات الصفحات تحسين إضافي، وأن هذا المكون سيعمل حتى لو لم يُستدعَ `shouldComponentUpdate`، فأنا مقبول مع هذا التحفظ.
 
-### نهج بديل من دون انتقالات العرض
+### An Alternative Approach without View Transitions (نهج بديل من دون انتقالات العرض)
 
 من عيوب View Transitions API اللازمة لانتقالات الصفحات أنها تحتاج إلى HTML الصفحة الجديدة قبل بدء الحركة. وقد يستغرق هذا وقتًا ويترك المستخدم بلا أي تغذية راجعة بعد نقره على رابط. وقد تملأ مؤشرات التحميل الفجوة، لكن يمكننا كسب بعض الوقت بتحريك العناصر خارج الشاشة فور نقر المستخدم على الرابط، ثم تحريك HTML الجديد إلى الداخل عند وصوله. وهذا مشابه لطريقة انتقال iOS القياسية، إذ تنزلق على الشاشة الفورية أثناء تحميل الشاشة التالية.
 
@@ -174,7 +181,7 @@ return (
 
 لتنفيذ ذلك، سنحتاج إلى الارتباط بأحداث التوجيه، وسيعتمد ذلك على الإطار أو المكتبة التي تستخدمها. على وجه الخصوص، سنحتاج إلى إشعارنا عندما ينتقل المستخدم. ومع Next.js، يمكننا استخدام [حدث الموجّه `routeChangeStart`](https://nextjs.org/docs/api-reference/next/router#routerevents) لبدء حركات الخروج، لكن لنرَ كيف يمكننا تحقيق ذلك *من دون* Next.js أو React أو HTML معروض بالكامل على العميل (client).
 
-### تحريك تطبيقات الصفحات المتعددة المعروضة من الخادم باستخدام Turbo وTurn
+### Animating Server-side Rendered Multi-page Applications with Turbo and Turn (تحريك تطبيقات الصفحات المتعددة المعروضة من الخادم باستخدام Turbo وTurn)
 
 **ملاحظة:** هناك خطط لتعمل View Transition API مع التنقل متعدد الصفحات، أي من دون JavaScript. لكن قد تبقى واجهة JavaScript ضرورية للانتقالات الأكثر تقدمًا.
 
@@ -210,7 +217,8 @@ opacity: 0;
 100% {
 opacity: 1;
 }
-}```
+}
+```
 
 استورد مكتبة `Turn` إلى JavaScript في تطبيقك، ثم استدعِ `Turn.start()`.
 
@@ -223,7 +231,7 @@ opacity: 1;
 
 كما يدعم Turn انتقالات العرض تجريبيًا، ويُفعّل بضبط `Turn.config.experimental.viewTransitions = true`. وسيستخدم انتقالات العرض حيث كانت مدعومة، ويعود إلى نهج حركة CSS. (استكشاف كيفية تفعيل النهج حالةً بحالة عمل جارٍ :)
 
-## الخلاصة
+## Summary (الخلاصة)
 
 يمكن أن تكون انتقالات الصفحات وسيلة فعالة للإبلاغ عن التغييرات من صفحة إلى أخرى. ويمكن لواجهة View Transitions API المدمجة الجديدة تنفيذ انتقالات معقدة عند تزويدها بالحالتين القديمة والجديدة. ومن خلال الارتباط بأحداث الإطار، يمكننا إبلاغ الواجهة بتغييرات الحالة هذه. وبالنسبة إلى تنقل الصفحات، من المثالي أن تحدث الانتقالات بعد انتهاء الطلب لتجنب بقاء DOM في حالة خاملة.
 

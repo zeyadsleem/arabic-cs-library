@@ -1,5 +1,5 @@
 ---
-title: أنماط حزمة React
+title: "React Stack Patterns (أنماط حزمة React)"
 lang: ar
 source: https://www.patterns.dev/react/react-2026/
 ---
@@ -9,7 +9,7 @@ source: https://www.patterns.dev/react/react-2026/
 
 **الجمهور المستهدف:** كُتب هذا الدليل لمطوّري React من المستوى المتوسط إلى المتقدم الذين يعرفون الأساسيات ويريدون اتخاذ خيارات مدروسة للحزمة في عام 2025. سنحافظ على نبرة متوازنة، ونشرح توصياتنا الأفضل تقديرًا مع روابط إلى الوثائق والأدلة ذات الصلة. وفي نهاية الدليل، ينبغي أن تكون لديك صورة واضحة عن مشهد React الحديث وكيف تتنقل فيه.
 
-## الإرشادات الرسمية وأفضل الممارسات المتغيرة
+## Official Guidance and Evolving Best Practices (الإرشادات الرسمية وأفضل الممارسات المتغيرة)
 
 حدّث فريق React الأساسي إرشاداته بما يتوافق مع اتجاهات المجتمع. تُركز وثائق React الجديدة على *«عدم إعادة اختراع العجلة»* عند بدء مشروع. استخدمنا **Create React App** لبدء تطبيقات React أحادية الصفحة بسرعة، لكنه واجه صعوبة في التوسع لتلبية احتياجات الإنتاج، مثل عدم وجود توجيه مدمج أو SSR[5](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#:~:text=Deprecating%20Create%20React%20App)[6](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#:~:text=Most%20production%20apps%20need%20solutions,data%20fetching%2C%20and%20code%20splitting). وبعد إيقاف دعم CRA، يُوجَّه المطورون إلى **أطر العمل كاملة المزايا** أو إلى تجميع حزمهم الخاصة باستخدام أدوات أخف[1](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#:~:text=Today%2C%20we%E2%80%99re%20deprecating%20Create%20React,like%20Vite%2C%20Parcel%2C%20or%20RSBuild)[7](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#how-to-migrate-to-a-framework#:~:text=,framework). والقاعدة التي يقدّمها فريق React الأساسي هي: **إذا كان تطبيقك يحتاج إلى توجيه، فستستفيد من إطار عمل**[8](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#how-to-migrate-to-a-framework#:~:text=Show%20Details). تدمج أطر العمل الحديثة التوجيه بعمق مع جلب البيانات (data fetching) وتقسيم الشيفرة وغيرها، حتى لا تضطر إلى كتابة إطار عمل مصغّر بنفسك[9](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#how-to-migrate-to-a-framework#:~:text=would%20probably%20benefit%20from%20a,framework). ويقارن React ذلك بأنظمة أخرى؛ فكما أن Svelte لديه SvelteKit وVue لديه Nuxt، أصبحت React الآن **«توصي باستخدام إطار عمل»** لمعظم التطبيقات[9](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#how-to-migrate-to-a-framework#:~:text=would%20probably%20benefit%20from%20a,framework).
 
@@ -17,7 +17,7 @@ source: https://www.patterns.dev/react/react-2026/
 
 ومع ذلك، لا يحتاج كل مشروع إلى إطار عمل ثقيل الوزن. يقرّ فريق React بوجود *حالات تميل فيها إلى البساطة*: عناصر واجهة صغيرة، أو إضافة React إلى موقع قائم، أو التعلم عبر البناء من الصفر[8](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#how-to-migrate-to-a-framework#:~:text=Show%20Details)[13](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#how-to-migrate-to-a-framework#:~:text=However%2C%20you%20can%20always%20build,like%20Vite%2C%20Parcel%2C%20or%20Rsbuild). وإذا اخترت المسار المخصص، فما زال بإمكانك اتباع أدلة React المحدثة «البناء من الصفر» باستخدام أدوات حديثة مثل Vite أو **RSBuild**، وسنتناولها بالتفصيل قريبًا[1](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#:~:text=Today%2C%20we%E2%80%99re%20deprecating%20Create%20React,like%20Vite%2C%20Parcel%2C%20or%20RSBuild)[4](https://react.dev/blog/2025/02/14/sunsetting-create-react-app#:~:text=If%20your%20app%20has%20unusual,using%20Vite%2C%20Parcel%2C%20or%20Rsbuild). وفي الأقسام التالية، سنناقش أولًا أدوات البناء، وهي أساس أي تطبيق React، ثم ندرس أطر العمل مقابل الحزم المخصصة، ونتعمق في التوجيه والمكتبات الخاصة بالحالة والبيانات.
 
-## أدوات البناء في عام 2025: Vite وTurbopack وما بعدهما
+## Build Tools in 2025: Vite, Turbopack, and Beyond (أدوات البناء في عام 2025: Vite وTurbopack وما بعدهما)
 
 **سلسلة أدوات البناء** هي ما يحوّل شيفرة React (JSX وCSS وغيرها) إلى شيء يعمل في المتصفح. وفي عام 2025، تحسّنت تجربة المطوّر كثيرًا، بصورة رئيسية بفضل **خوادم التطوير والحازمات (bundlers) الأسرع وأكثر سلاسة** التي ظهرت لتحل محل **Webpack** القديم. وفيما يلي نظرة على المشهد:
 
@@ -28,7 +28,7 @@ source: https://www.patterns.dev/react/react-2026/
 
 باختصار، **اختيارنا في معظم الحالات هو Vite**؛ فهو سريع البدء، وسريع التشغيل، ومدعوم جيدًا. استخدم Vite إذا كنت تبني تطبيق React بسيطًا أو حزمة مخصصة. وإذا اخترت إطار عمل مثل Next.js، فسترث أداة البناء الخاصة به (Webpack أو Turbopack)، وهذا أمر جيد أيضًا لأن فريق إطار العمل يضبطها لك. ولاحظ فقط أن Next.js نفسه يدعم الآن استخدام Vite أثناء التطوير في بعض الحالات (فـRemix، على سبيل المثال، يمكن أن يعمل عبر خادم Vite للتطوير[23](https://blog.isquaredsoftware.com/2025/06/react-community-2025/#:~:text=It%27s%20also%20worth%20noting%20that,their%20SSR%20and%20SSG%20support)). ويوضح النظام البيئي بوضوح تفضيله لأدوات البناء الأسرع في المستقبل.
 
-## أطر العمل ونقاط الانطلاق
+## Frameworks and Starting Points (أطر العمل ونقاط الانطلاق)
 
 اختيار **نقطة انطلاق** لمشروع React في عام 2025 يعني غالبًا اختيار **إطار عمل**. ويجمع إطار العمل بين الموجّه والحازم والمصرّف، وغالبًا بيئة تشغيل على الخادم، لتوفير تجربة تطوير متكاملة. وفيما يلي الخيارات الرئيسية:
 
@@ -43,7 +43,7 @@ Next.js متعدد الاستخدامات: يمكنك نشره بلا خادم،
 
 **نصيحتنا ذات الرأي:** في معظم تطبيقات الويب عام 2025، يكون **Next.js هو الخيار الافتراضي**؛ فهو مستقر وقوي، ومن المرجح أن يفي باحتياجاتك. وإذا لم يناسبك Next (ربما لأنك لا تحب توجيه الملفات أو تحتاج إلى حل أكثر تخصيصًا)، ففكّر في Remix أو حزمة مخصصة قائمة على Vite. استخدم **أطر العمل لأي شيء عام أو واسع النطاق**، واستخدم **Vite + المكتبات لـSPAs الأصغر أو الداخلية أو المخصصة بدرجة عالية**. وفيما يلي، نتعمق في أحد الأجزاء الأساسية في أطر العمل وSPAs معًا: طبقة **التوجيه**.
 
-## حلول التوجيه: React Router مقابل TanStack Router (وموجّهات أطر العمل)
+## Routing Solutions: React Router vs. TanStack Router (and Framework Routers) (حلول التوجيه: React Router مقابل TanStack Router وموجّهات أطر العمل)
 
 كل تطبيق React يتجاوز حدود البساطة سيحتاج إلى التوجيه، أي القدرة على الانتقال بين العروض. وفي عام 2025، نشهد **نهضة في التوجيه** مع دخول لاعبين جدد إلى المجال وتقديم أطر العمل لتجريداتهم الخاصة. لنفككك ذلك:
 
@@ -82,7 +82,8 @@ const routeTree = rootRoute.addChildren([indexRoute]);
 const router = createRouter({ routeTree });
 export default function App() {
 return <RouterProvider router={router} />;  // provide the router to the app
-}```
+}
+```
 
 في المقتطف أعلاه، أنشأنا برمجيًا موجّهًا بمسار فهرس واحد. ويبرز هذا *نهجًا مركزًا على الشيفرة* لدى TanStack Router (يمكنك أيضًا استخدام الملفات كما ذُكر). وهو مكتوب بأنواع بالكامل؛ فإذا حاولت إضافة رابط إلى `/nonexistent`، فسيشتكي TypeScript. وبالمقارنة، قد يعرّف React Router المسارات عبر JSX، مثل `} />`، وهذا مقبول لكنه لا يوفر فحصًا للأنواع وقت الترجمة لمسارات الصفحة.
 
@@ -90,7 +91,7 @@ return <RouterProvider router={router} />;  // provide the router to the app
 
 **الخلاصة:** لمعظم المطورين، إذا احتجت موجّهًا خارج إطار عمل، فامنح **TanStack Router** دراسة جادة لميزاته الحديثة. وإذا التزمت بـ**React Router**، فاستخدم واجهات البيانات الحديثة لتقريب سلوك أطر العمل (حمّل البيانات في loaders، واستخدم `` لحالات الانتظار). وإذا كنت في Next/Remix، فاستفد بالكامل من التوجيه المدمج؛ فعرّف مساراتك ودع إطار العمل يحسّن التحميل والانتقالات نيابةً عنك.
 
-## إدارة الحالة ومكتبات جلب البيانات
+## State Management and Data Fetching Libraries (إدارة الحالة ومكتبات جلب البيانات)
 
 إلى جانب التوجيه، يحتاج أي تطبيق غير بسيط إلى إدارة الحالة، سواء **حالة العميل** (حالة الواجهة وحقول النماذج وغيرها) أو **حالة الخادم** (البيانات القادمة من واجهات API). وفي عام 2025، استقرّ نظام React البيئي على بعض الأنماط والمكتبات لهذه الأمور، مبتعدًا عن ممارسات أقدم.
 
@@ -110,7 +111,8 @@ const { data: todos, error, isLoading } = useQuery(['todos'], fetchTodos);
 if (isLoading) return <div>Loading...</div>;
 if (error) return <div>Error: {error.message}</div>;
 return <ul>{todos.map(t => <li key={t.id}>{t.title}</li>)}</ul>;
-}```
+}
+```
 
 يضبط هذا المقتطف البسيط استعلامًا لجلب البيانات من الدالة `fetchTodos` ويخزن النتيجة تحت المفتاح `['todos']`. ويتولى React Query التحديث في الخلفية والتخزين المؤقت (فإذا انتقلت بعيدًا وعُدت، فيستطيع استخدام البيانات المخزنة)، ويوفر حالتي `isLoading` و`error` المريحتين. وهو مكسب إنتاجي كبير ويمنع أخطاء مثل نسيان معالجة التحميل أو إعادة الجلب. وهناك بدائل: **SWR** (من Vercel) مكتبة خطافات شائعة أخرى لجلب البيانات بهدف مماثل، و**Apollo Client** إذا كنت تستخدم GraphQL (Apollo أثقل لكنه يوفر ذاكرة مؤقتة مُطبَّعة لاستعلامات GraphQL). وحتى Redux Toolkit يوفر **RTK Query**، وهو مشابه في الروح لـReact Query لكنه مدمج في Redux (فإذا كنت تستخدم Redux، فقد تستخدمه لجلب البيانات لتجنب مكتبة إضافية).
 
@@ -145,7 +147,7 @@ return <ul>{todos.map(t => <li key={t.id}>{t.title}</li>)}</ul>;
 
 *(لمزيد من القراءة حول أنماط التطوير بمساعدة الذكاء الاصطناعي، راجع مقالة a16z حول أنماط المطوّرين الناشئة[54](https://a16z.com/nine-emerging-developer-patterns-for-the-ai-era/#:~:text=Now%2C%20that%20dynamic%20is%20shifting,intent%20and%20their%20chosen%20stack)[68](https://a16z.com/nine-emerging-developer-patterns-for-the-ai-era/#:~:text=composable%2C%20stack,both%20get%20working%20scaffolds%20instantly)، ولتنفيذ الذكاء الاصطناعي في واجهات React، راجع دليل Patterns.dev «أنماط واجهات الذكاء الاصطناعي»[62](https://www.patterns.dev/react/ai-ui-patterns/#:~:text=Building%20AI,for%20building%20polished%20chat%20UIs)[63](https://www.patterns.dev/react/ai-ui-patterns/#:~:text=AI,and%20stream%20responses%20in%20real).)*
 
-## الخاتمة
+## Conclusion (الخاتمة)
 
 يقدّم React في عام 2026 وفرة من الخيارات، وقد تكون مثيرة ومرهقة في الوقت نفسه. وقد استعرض هذا الدليل ذات الرأي القرارات الرئيسية التي ستواجهها:
 
