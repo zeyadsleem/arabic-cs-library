@@ -145,6 +145,18 @@ leads, the gate passes, and the Arabic is now a fragment that says less than the
 page it titles, which is worse than the Arabic-first heading it replaced. A
 shorter Arabic is not a style choice; it is a lost sentence.
 
+### The Arabic goes in whole, chrome included
+
+This supersedes the earlier rule that Arabic structural chrome comes off the
+gloss. That rule stripped a leading label before pairing, so
+`الفصل 1: اللغة الأساسية` was published as `The Core Language (اللغة الأساسية)`.
+The reason it gave - that the pair repeats itself - does not hold: the English
+is the source's own heading, which carries no chapter label, so nothing repeats.
+What the stripping actually did was drop "Chapter 1" from the page, and a reader
+who lands mid-page loses the only place it appears. The Arabic is now written
+exactly as it was, label and all. If a pair reads awkwardly that way, awkward
+and complete beats tidy and lossy.
+
 ## Build rules that constrain a bilingual heading
 
 Three build rules in `scripts/lib/translation-rules.mjs` can refuse a page
@@ -190,6 +202,27 @@ Courses with a validity check that can flip a page: `kinney`, `mooc`,
 rest publish whatever the translation says, so a heading conversion there cannot
 flip a page silently, but nothing checks their Arabic either: read the pages you
 change.
+
+## Pairing a heading with its source
+
+Two ways to pair, and both fail quietly when they are not constrained.
+
+**By anchor attribute** - reading a heading's `{#id}` and looking the same id up
+in the source. It has to be scoped to the page's own chapter directory. A
+near-miss on dive-into-systems: the pass looked the anchor up across the whole
+course, and because the chapters share anchor names, the x86-64 page silently
+took IA32's headings - the first match won. It was caught on a spot check before
+committing.
+
+**By position** - pairing the n-th heading of a page with the n-th heading of
+its source. This is safe only when the page's heading count equals its source's,
+which is the check that has made the scripted passes in this repo safe so far.
+
+Whichever method is used, run it first over one page whose headings are visibly
+different from its neighbour's, and read the result. A wrong pair is the worst
+outcome this work can produce, worse than an unconverted heading, because it is
+invisible to the gate: the heading is English-first and correctly formed, and it
+says the wrong thing.
 
 ## The glossary
 
