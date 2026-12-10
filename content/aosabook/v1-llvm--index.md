@@ -325,14 +325,6 @@ define i32 @test() {
 
 ## Footnotes (الحواشي)
 
-1. `http://llvm.org`
-2. `http://clang.llvm.org`
-3. `http://en.wikipedia.org/wiki/List_of_JVM_languages`
-4. **backronym (لاحقة تكرارية)** صارت الآن تقف على عبارة "GNU Compiler Collection".
-5. ويقابل ذلك مجموعات تعليمات ثنائية العناوين مثل X86، والتي تُحدِّث سجل مُدخَل إتلافيًّا، أو آلات أحادية العنوان تأخذ معاملًا صريحًا واحدًا وتعمل على **accumulator (مرّاكِم)** أو على قمة المكدّس في آلات المكدّس.
-6. للاطلاع على جميع التفاصيل، انظر *دليل كتابة مرحلة LLVM* (Writing an LLVM Pass manual) في `http://llvm.org/docs/WritingAnLLVMPass.html`.
-7. `http://llvm.org/docs/Bugpoint.html`
-8. كثيرًا ما أقول إنّه لا يُعدّ أي نظام فرعي في LLVM جيّدًا حقًّا إلى أن تُعاد كتابته مرّة واحدة على الأقلّ.
 
 [^1]: `http://llvm.org`
 [^2]: `http://clang.llvm.org`
