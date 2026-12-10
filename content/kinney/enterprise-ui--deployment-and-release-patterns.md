@@ -267,7 +267,7 @@ Deploy v2.3.1 → 0% of users see it (feature flag off)
 
 ---
 
-### استراتيجيات الإطلاق
+### Release strategies (استراتيجيات الإطلاق)
 
 > تعرّض متدرّج لتحديد نطاق التأثير.
 
@@ -286,7 +286,7 @@ Deploy v2.3.1 → 0% of users see it (feature flag off)
 
 ---
 
-### بيئات المعاينة
+### Preview environments (بيئات المعاينة)
 
 > كل طلب سحب يحصل على بيئته المنشورة الخاصة.
 

@@ -109,7 +109,7 @@ export const load: PageServerLoad = async ({ params }) => {
 
 وتذكر [توثيقات](https://svelte.dev/docs/kit/load) SvelteKit تحفّظين: التدفق يتطلب JavaScript في المتصفح، ولا يمكن تغيير ترويسات الاستجابة ورموز الحالة بعد بدء التدفق.
 
-### الطفرات
+### Mutations (الطفرات)
 
 لدى SvelteKit [إجراءات نماذج](https://svelte.dev/docs/kit/form-actions) — دوال على server تتولى إرسال النماذج مع تعزيز تدريجي مدمج.
 
@@ -169,7 +169,7 @@ const posts = await getCollection('blog', ({ data }) => !data.draft);
 
 أما البيانات غير المحتوائية، فتستخدم `fetch` أو تستعلم قاعدة بيانات مباشرةً في المقدمة. ولا يوجد تجريد دالة `load` — فالمقدمة *هي* شفرة server.
 
-### الطفرات
+### Mutations (الطفرات)
 
 إجراءات Astro، [المستقرة منذ Astro 4.15](https://docs.astro.build/en/guides/actions/)، دوال خادم آمنة أنواعيًا تعرّفها في `src/actions/index.ts`:
 
@@ -237,7 +237,7 @@ export default component$(() => {
 
 تُضمَّن البيانات في HTML كحالة مُسلسَلة، فيحصل عليها component فورًا عند الاستئناف — بلا جلب أثناء hydration، وبلا مؤشر تحميل لبيانات كانت لدى server أصلًا.
 
-### الطفرات
+### Mutations (الطفرات)
 
 [`routeAction$`](https://qwik.dev/docs/action/) يتولى الطفرات — دوال على server تُستثار بإرسال النماذج، مع تحقق مدمج بـZod:
 
@@ -300,7 +300,7 @@ bootstrapApplication(App, {
 
 لا يملك Angular دالة `load` يوفّرها الإطار كما في SvelteKit ولا `routeLoader$` كما في Qwik. فتحميل البيانات يحدث عبر الخدمات ومحلّلات المسارات — أنماط حقن التبعيات المعيارية في Angular. لكن الإطار يوفّر آلية `TransferState` لتفادي الطلبات المكررة أثناء hydration: فـ`HttpClient` يخزّن استجابات GET وHEAD المؤداة أثناء rendering على server ويستخدمها في المتصفح تلقائيًا، فلا يعيد المتصفح جلب بيانات كان server قد جلبها. وتصف [توثيقات الترطيب](https://angular.dev/guide/hydration) ذلك بذاكرة نقل HTTP المؤقتة — وهي مفعّلة افتراضيًا عند استخدام `provideClientHydration()`.
 
-### الطفرات
+### Mutations (الطفرات)
 
 لا يملك Angular أساسًا مدمجًا لإجراءات النماذج أو دوال server. فالطفرات تمر عبر خدمات تنادي نقاط نهاية HTTP — النمط نفسه الذي استخدمه Angular منذ البداية. وهذا صريح لكنه يعني تحسينًا تلقائيًا أقل وبلا تعزيز تدريجي افتراضيًا. وإذا أردت نموذجًا يعمل بلا JavaScript، فأنت تبنيه بنفسك.
 
