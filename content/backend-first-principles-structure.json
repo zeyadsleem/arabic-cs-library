@@ -909,6 +909,45 @@
           "order": 4
         }
       ]
+    },
+    {
+      "key": "devops",
+      "title": "DevOps for backend engineers",
+      "titleAr": "ديف أوبس لمهندسي الخلفية",
+      "order": 30,
+      "sourceUrl": "https://www.youtube.com/watch?v=_E8X5RIJfQ4",
+      "sections": [
+        {
+          "slug": "index",
+          "title": "من الكود إلى نظام يعمل",
+          "order": 0
+        },
+        {
+          "slug": "continuous-integration",
+          "title": "خط الأنابيب داخل المستودع",
+          "order": 1
+        },
+        {
+          "slug": "containers-and-images",
+          "title": "الصور والطبقات وعملية الـ daemon",
+          "order": 2
+        },
+        {
+          "slug": "orchestration",
+          "title": "الجدولة والدخول وتوزيع الحمل",
+          "order": 3
+        },
+        {
+          "slug": "deployment-strategies",
+          "title": "بلا توقّف ومع تراجع",
+          "order": 4
+        },
+        {
+          "slug": "infrastructure-and-backups",
+          "title": "الآلات والنسخ الاحتياطي وحالة النظام",
+          "order": 5
+        }
+      ]
     }
   ]
 }
