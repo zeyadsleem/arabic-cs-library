@@ -228,7 +228,7 @@ def main(argv=None):
         "has_audio": has_audio,
         "gates": {
             "render": qc.gate_render(probes),
-            "media": qc.gate_media(video_path, total, total if has_audio else None),
+            "media": qc.gate_media(video_path, total, total if has_audio else None, segments=len(built)),
             "audio": qc.gate_audio(video_path) if has_audio else [],
             "cuts": qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1),
             "poster": qc.gate_poster(poster_path),

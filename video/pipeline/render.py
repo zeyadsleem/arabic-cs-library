@@ -61,7 +61,10 @@ window.addEventListener('load', async () => {
       });
     }
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ fonts, overflow }));
+  // An entity that reaches the screen as text means the escaping and the bidi
+  // isolation fought: the card reads "&gt;" where a symbol belongs.
+  const leaks = ((document.body.innerText || '').match(/&(gt|lt|amp|quot|#\d+);/g) || []).slice(0, 4);
+  document.body.setAttribute('data-probe', JSON.stringify({ fonts, overflow, leaks }));
 });
 </script>
 """
