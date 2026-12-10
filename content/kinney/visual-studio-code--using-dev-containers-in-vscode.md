@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/visual-studio-code/using-dev-containers-in-vscode"
 ---
 
-بعد أن فهمنا «لماذا»، لننتقل إلى الجانب العملي ونتعلّم «كيف» نُهيّئ حاويات التطوير (Dev Containers) في Visual Studio Code.
+بعد أن فهمنا «لماذا»، لننتقل إلى الجانب العملي ونتعلّم «كيف» نُهيّئ **Dev Containers (حاويات التطوير)** في Visual Studio Code.
 
 ## Installation and Prerequisites (التثبيت والمتطلّبات المسبقة)
 
