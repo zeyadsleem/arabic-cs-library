@@ -145,12 +145,44 @@ if (positional[0]) {
   console.log(`Full report: ${positional[0]}`);
 }
 
+// A code fence that shows a literal escape where indentation or a character
+// belongs (a \\t at the start of a line, or a \\u003c left over from double
+// encoding) renders as visible text in the reader. Escapes inside string
+// literals and LaTeX commands are legitimate, so only leading escapes count.
+report.escapeArtifacts = [];
+const walkMarkdown = (dir) =>
+  fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) return walkMarkdown(full);
+    return entry.name.endsWith('.md') ? [full] : [];
+  });
+for (const file of walkMarkdown(path.join(root, 'content'))) {
+  const text = fs.readFileSync(file, 'utf8');
+  const book = path.relative(path.join(root, 'content'), file).split(path.sep)[0];
+  for (const fence of text.matchAll(/```[^\n]*\n([\s\S]*?)```/g)) {
+    let lineNumber = 0;
+    for (const line of fence[1].split('\n')) {
+      lineNumber += 1;
+      if (/^(?:\\[tn])+/.test(line) || line.includes('\\u003c') || line.includes('\\u003e')) {
+        report.escapeArtifacts.push({
+          book,
+          file: path.relative(root, file),
+          line: lineNumber,
+          sample: line.slice(0, 60),
+        });
+      }
+    }
+  }
+}
+console.log(`Code fences with literal escape text: ${report.escapeArtifacts.length}`);
+
 if (check) {
   const failures = [];
   if (report.missingImages.length) failures.push(`${report.missingImages.length} missing image references`);
   if (report.invalidImages.length) failures.push(`${report.invalidImages.length} invalid image references`);
   if (report.mismatchedImages.length) failures.push(`${report.mismatchedImages.length} images whose format does not match their extension`);
   if (report.images.remote) failures.push(`${report.images.remote} images still loaded from a remote host`);
+  if (report.escapeArtifacts.length) failures.push(`${report.escapeArtifacts.length} code fences showing literal \\t or \\u003c text`);
   for (const [id, book] of Object.entries(report.books)) {
     if (book.mathErrors) failures.push(`${id}: ${book.mathErrors} unrendered formulas`);
     for (const kind of new Set(book.issues.map((issue) => issue.kind))) {
