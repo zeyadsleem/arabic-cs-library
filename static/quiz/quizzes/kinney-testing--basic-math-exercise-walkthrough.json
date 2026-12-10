@@ -1,0 +1,23 @@
+{
+  "id": "kinney/testing/basic-math-exercise-walkthrough",
+  "title": "جولة عملية: تمرين الرياضيات الأساسية",
+  "version": 1,
+  "questions": [
+    {
+      "id": "bmw-what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما هذه الصفحة؟",
+      "options": [
+        "جولة عملية لتمرين نهاية القسم",
+        "شرح نظري",
+        "فهرس",
+        "ملخص"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إليك جولة عملية لتمرين نهاية القسم الخاص بـ [تنفيذ بعض الاختبارات الأساسية]»"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "kinney/tailwind/utility-first",
+  "title": "CSS القائم على الأدوات المساعدة (Utility-First)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "uf-preflight",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم إطار إزالة أنماط المتصفح المدمجة؟",
+      "options": [
+        "Preflight",
+        "Normalize",
+        "Reset",
+        "Basecoat"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«بعد أن يزيل Tailwind معظم أنماط المتصفح المدمجة في إطار ما يسمّى [Preflight]»"
+    },
+    {
+      "id": "uf-next",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا نبدأ الإضافة؟",
+      "options": [
+        "بأصناف الأدوات المساعدة",
+        "بملف CSS مخصص",
+        "بمكوّن جديد",
+        "بملحق"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«يمكننا أن نبدأ بإضافة القليل إليه باستخدام **utility classes (أصناف الأدوات المساعدة)**.»"
+    }
+  ]
+}

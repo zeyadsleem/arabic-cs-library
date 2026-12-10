@@ -1,0 +1,39 @@
+{
+  "id": "kinney/testing/asymmetric-matchers",
+  "title": "المطابقات غير المتماثلة (asymmetric matchers)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "am-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين جاءت تسمية المطابقات غير المتماثلة؟",
+      "options": [
+        "من توثيق Jest لها",
+        "من توثيق Vitest",
+        "من ورقة بحثية",
+        "من اسم المؤلف"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«لماذا تُسمى **asymmetric matchers (المطابقات غير المتماثلة)**؟ لا أعرف. لكن هذه تسمية [توثيق Jest لها]»"
+    },
+    {
+      "id": "am-churchill",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المقولة التي تُستشهد بها؟",
+      "options": [
+        "الكمال عدو التقدم",
+        "الوقت من ذهب",
+        "البساطة أفضل",
+        "التكرار يعلّم"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«قال وينستون تشرشل إن «الكمال عدو التقدم». وهذا صحيح إلى حد ما في اختباراتنا.»"
+    }
+  ]
+}

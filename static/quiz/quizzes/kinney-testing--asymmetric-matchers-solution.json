@@ -1,0 +1,23 @@
+{
+  "id": "kinney/testing/asymmetric-matchers-solution",
+  "title": "الحل",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ams-approach",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المقاربة المستخدمة في الحل؟",
+      "options": [
+        "المطابقات غير المتماثلة",
+        "اللقطات",
+        "المحاكاة الكاملة",
+        "اختبارات Playwright"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«إليك طريقة واحدة لتنفيذ اختبارات لصنف `Character` لدينا»"
+    }
+  ]
+}
