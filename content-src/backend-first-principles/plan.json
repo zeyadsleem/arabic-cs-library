@@ -835,6 +835,328 @@
           "code": false
         }
       ]
+    },
+    {
+      "id": "sOhAopEwjH4",
+      "order": 22,
+      "chapter": "scaling-part-2",
+      "titleEn": "Backend Scaling and Performance Engineering: Part 2",
+      "titleAr": "توسيع الخلفية وهندسة الأداء: الجزء الثاني",
+      "docs": [
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching",
+        "https://aws.amazon.com/builders-library/"
+      ],
+      "duration": 8288,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Statelessness: the property that makes horizontal scaling work",
+          "start": 0,
+          "end": 1000,
+          "code": false
+        },
+        {
+          "slug": "load-balancing",
+          "titleEn": "Load balancer algorithms and health checks",
+          "start": 1000,
+          "end": 1700,
+          "code": true
+        },
+        {
+          "slug": "database-scaling",
+          "titleEn": "Read replicas, replication lag and sharding",
+          "start": 1700,
+          "end": 2940,
+          "code": true
+        },
+        {
+          "slug": "latency-and-cdn",
+          "titleEn": "Latency, CDN and edge computing",
+          "start": 2940,
+          "end": 4440,
+          "code": false
+        },
+        {
+          "slug": "async-and-services",
+          "titleEn": "Background jobs, queues and service boundaries",
+          "start": 4440,
+          "end": 6270,
+          "code": true
+        },
+        {
+          "slug": "autoscaling-and-serverless",
+          "titleEn": "Autoscaling, serverless and where to start",
+          "start": 6270,
+          "end": 8288,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "bs9MEYRTA30",
+      "order": 23,
+      "chapter": "concurrency",
+      "titleEn": "Concurrency & Parallelism: IO Bound vs CPU Bound",
+      "titleAr": "التزامن والتوازي: العمل المحظور بالمدخلات والمخرجات مقابل المحظور بالمعالج",
+      "docs": [
+        "https://nodejs.org/en/learn/asynchronous-work/event-loop-timelines",
+        "https://go.dev/tour/concurrency/1"
+      ],
+      "duration": 5282,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Concurrency versus parallelism, IO bound versus CPU bound",
+          "start": 0,
+          "end": 1200,
+          "code": false
+        },
+        {
+          "slug": "threads",
+          "titleEn": "Threads: how the OS schedules them and what they cost",
+          "start": 1200,
+          "end": 2250,
+          "code": true
+        },
+        {
+          "slug": "event-loops",
+          "titleEn": "Event loops and callbacks",
+          "start": 2250,
+          "end": 3450,
+          "code": true
+        },
+        {
+          "slug": "green-threads",
+          "titleEn": "Green threads and the Go runtime scheduler",
+          "start": 3450,
+          "end": 4350,
+          "code": true
+        },
+        {
+          "slug": "async-await",
+          "titleEn": "async/await as a state machine",
+          "start": 4350,
+          "end": 4800,
+          "code": true
+        },
+        {
+          "slug": "race-conditions",
+          "titleEn": "Race conditions survive a single thread",
+          "start": 4800,
+          "end": 5282,
+          "code": true
+        }
+      ]
+    },
+    {
+      "id": "Ie0TjKI9cDI",
+      "order": 24,
+      "chapter": "object-storage",
+      "titleEn": "Object Storage: Everything You Need to Know, Part 1",
+      "titleAr": "تخزين الكائنات: ما تحتاج معرفته، الجزء الأول",
+      "docs": [
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS"
+      ],
+      "duration": 5365,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Why a local disk cannot hold your uploads",
+          "start": 0,
+          "end": 1290,
+          "code": false
+        },
+        {
+          "slug": "storage-types",
+          "titleEn": "Block, file and object storage",
+          "start": 1290,
+          "end": 2100,
+          "code": false
+        },
+        {
+          "slug": "keys-and-prefixes",
+          "titleEn": "Keys, prefixes and a flat namespace",
+          "start": 2100,
+          "end": 2900,
+          "code": true
+        },
+        {
+          "slug": "consistency-and-durability",
+          "titleEn": "Durability, erasure coding and strong consistency",
+          "start": 2900,
+          "end": 3800,
+          "code": false
+        },
+        {
+          "slug": "conditional-writes",
+          "titleEn": "Conditional writes and silent overwrites",
+          "start": 3800,
+          "end": 4230,
+          "code": true
+        },
+        {
+          "slug": "presigned-uploads",
+          "titleEn": "Pre-signed URLs and direct uploads",
+          "start": 4230,
+          "end": 5365,
+          "code": true
+        }
+      ]
+    },
+    {
+      "id": "iWrVCxexUWY",
+      "order": 25,
+      "chapter": "object-storage-part-2",
+      "titleEn": "Object Storage: Everything You Need to Know, Part 2",
+      "titleAr": "تخزين الكائنات: ما تحتاج معرفته، الجزء الثاني",
+      "docs": [
+        "https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Range_requests"
+      ],
+      "duration": 2975,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Multipart uploads: why one PUT is not enough",
+          "start": 0,
+          "end": 900,
+          "code": true
+        },
+        {
+          "slug": "browser-uploads",
+          "titleEn": "Uploading straight from the browser",
+          "start": 900,
+          "end": 1650,
+          "code": true
+        },
+        {
+          "slug": "downloads-and-cdn",
+          "titleEn": "Downloads, CDN and signed URLs",
+          "start": 1650,
+          "end": 2400,
+          "code": true
+        },
+        {
+          "slug": "ranges-and-streaming",
+          "titleEn": "Range requests, resumable downloads and video",
+          "start": 2400,
+          "end": 2700,
+          "code": true
+        },
+        {
+          "slug": "cost-and-recap",
+          "titleEn": "Cost, durability and the recap",
+          "start": 2700,
+          "end": 2975,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "wUQryt697cs",
+      "order": 26,
+      "chapter": "real-time",
+      "titleEn": "Real-Time Backends",
+      "titleAr": "الخلفية في الزمن الحقيقي",
+      "docs": [
+        "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+        "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events"
+      ],
+      "duration": 3111,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "Polling, then long polling",
+          "start": 0,
+          "end": 780,
+          "code": false
+        },
+        {
+          "slug": "server-sent-events",
+          "titleEn": "Server-sent events",
+          "start": 780,
+          "end": 1050,
+          "code": true
+        },
+        {
+          "slug": "websocket-handshake",
+          "titleEn": "WebSocket: an HTTP upgrade",
+          "start": 1050,
+          "end": 1500,
+          "code": true
+        },
+        {
+          "slug": "connection-limits",
+          "titleEn": "Frames, ping/pong and the limits of one machine",
+          "start": 1500,
+          "end": 2400,
+          "code": true
+        },
+        {
+          "slug": "fanout-and-reconnect",
+          "titleEn": "Pub/sub fan-out, reconnection and shared state",
+          "start": 2400,
+          "end": 3111,
+          "code": false
+        }
+      ]
+    },
+    {
+      "id": "HgVrfHX92y4",
+      "order": 27,
+      "chapter": "testing",
+      "titleEn": "Testing for Backend Engineers: mocks, TDD and coverage",
+      "titleAr": "الاختبار لمهندسي الخلفية: البدائل والتطوير المدفوع بالاختبار والتغطية",
+      "docs": [
+        "https://go.dev/doc/tutorial/add-a-test",
+        "https://martinfowler.com/articles/mocksArentStubs.html"
+      ],
+      "duration": 5070,
+      "lessons": [
+        {
+          "slug": "index",
+          "titleEn": "The point of a test: catching regressions",
+          "start": 0,
+          "end": 900,
+          "code": true
+        },
+        {
+          "slug": "unit-and-integration",
+          "titleEn": "Unit, integration and end to end",
+          "start": 900,
+          "end": 1800,
+          "code": true
+        },
+        {
+          "slug": "fakes-and-mocks",
+          "titleEn": "Stubs, fakes and mocks",
+          "start": 1800,
+          "end": 2520,
+          "code": true
+        },
+        {
+          "slug": "injection-db-and-time",
+          "titleEn": "Dependency injection, the database and time",
+          "start": 2520,
+          "end": 3300,
+          "code": true
+        },
+        {
+          "slug": "tdd",
+          "titleEn": "Test-driven development: what it is good for",
+          "start": 3300,
+          "end": 4200,
+          "code": true
+        },
+        {
+          "slug": "coverage-and-mutation",
+          "titleEn": "Coverage, mutation testing and complexity",
+          "start": 4200,
+          "end": 5070,
+          "code": false
+        }
+      ]
     }
   ]
 }
