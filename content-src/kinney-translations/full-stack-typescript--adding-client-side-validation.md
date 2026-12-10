@@ -18,7 +18,7 @@ import {
 const API_URL = 'http://localhost:4001';
 ```
 
-## التحقق من مهامنا
+## Validating our tasks (التحقق من مهامنا)
 
 لنتأكد من أن استجابتنا هي ما نعتقد أنها كذلك.
 
@@ -40,7 +40,7 @@ export const fetchTasks = async (showCompleted: boolean): Promise<Task[]> => {
 };
 ```
 
-## جلب مهمة
+## Fetching a task (جلب مهمة)
 
 سنتحقق من مهمة واحدة.
 
@@ -57,9 +57,9 @@ export const getTask = async (id: string): Promise<Task> => {
 };
 ```
 
-## إنشاء مهمة
+## Creating a task (إنشاء مهمة)
 
-بالنسبة إلى طلبات `POST`، سنرغب في التحقق من الجسم.
+بالنسبة إلى طلبات `POST`، سنرغب في **validation (التحقق)** من الجسم.
 
 ```typescript
 export const createTask = async (task: NewTask): Promise<void> => {
@@ -81,7 +81,7 @@ export const createTask = async (task: NewTask): Promise<void> => {
 };
 ```
 
-لنتحقق من الجسم الخاص بتحديث المهمة أيضًا.
+لنتحقق من الجسم الخاص بتحديث **task (المهمة)** أيضًا.
 
 ```typescript
 export const updateTask = async (id: string, task: UpdateTask): Promise<void> => {
@@ -103,7 +103,7 @@ export const updateTask = async (id: string, task: UpdateTask): Promise<void> =>
 };
 ```
 
-## حذف مهمة
+## Deleting a task (حذف مهمة)
 
 لا يوجد في الواقع شيء نفعله هنا.
 

@@ -6,19 +6,19 @@ title: "إنشاء مكوّن صندوق توضيحي (Callout)"
 
 ![مكوّن الصندوق التوضيحي مكتملًا](/images/kinney/bc3a717a1a862f17.webp)
 
-## ألوان السطح والحدود
+## Surface and border colors (ألوان السطح والحدود)
 
 سنبدأ بإطار أساسي، لكننا نريد أن نمنحه متغيّرَي الخلفية والحدود اللذين أعددناهما في قسم [الألوان الدلالية](https://stevekinney.com/courses/figma/semantic-colors).
 
 ![أساسيات صندوق توضيحي في Figma بمتغيّرات ألواننا الدلالية](/images/kinney/7359e1e0561d4e5a.webp)
 
-## نصف قطر الحدود
+## Border radius (نصف قطر الحدود)
 
 بعد ذلك، سنُرفق [متغيّر نصف قطر الحدود](https://stevekinney.com/courses/figma/number-variable-tokens).
 
 ![استخدام متغيّر Figma لنصف قطر الحدود](/images/kinney/bcacf3c9a8d02002.webp)
 
-## استخدام التخطيط التلقائي
+## Using auto layout (استخدام التخطيط التلقائي)
 
 سننتهي على الأرجح بتخطيطين تلقائيين.
 
@@ -27,7 +27,7 @@ title: "إنشاء مكوّن صندوق توضيحي (Callout)"
 
 الضغط على **Shift-A** على المكوّن سيحوّله إلى إطار تخطيط تلقائي.
 
-ومن هنا سنستخدم [متغيّرات التباعد](https://stevekinney.com/courses/figma/number-variable-tokens) لضبط الحشو والفجوة في التخطيط التلقائي.
+ومن هنا سنستخدم [متغيّرات التباعد](https://stevekinney.com/courses/figma/number-variable-tokens) لضبط الحشو والفجوة في **auto layout (التخطيط التلقائي)**.
 
 ![استخدام متغيّر لضبط الهامش الداخلي والفراغ في تخطيط تلقائي](/images/kinney/b1dc54b98c93c51c.webp)
 
@@ -39,15 +39,15 @@ title: "إنشاء مكوّن صندوق توضيحي (Callout)"
 
 أصبحنا جاهزين للمضي واختيار **Create a component**.
 
-## إعداد الخصائص
+## Setting up properties (إعداد الخصائص)
 
 سنريد إظهار بعض خصائص مكوّننا لجعل العمل معه أسهل.
 
-لنُظهر الخصائص المتداخلة من **Icon**. انقر على **+** بجوار **Properties** واختر **Expose properties from Nested Instances**.
+لنُظهر **properties (الخصائص)** المتداخلة من **Icon**. انقر على **+** بجوار **Properties** واختر **Expose properties from Nested Instances**.
 
 ![إظهار الخصائص من النسخ المتداخلة](/images/kinney/4bbcd7334879a1b6.webp)
 
-## إخفاء المتن وإظهاره
+## Hiding and showing the body (إخفاء المتن وإظهاره)
 
 قد لا نريد دائمًا إظهار المتن. وفي هذه الحالة يمكننا ربطه بـ [خاصية مكوّن](https://stevekinney.com/courses/figma/component-properties) منطقية لإنشاء مفتاح تشغيل وإيقاف.
 
@@ -59,9 +59,9 @@ title: "إنشاء مكوّن صندوق توضيحي (Callout)"
 
 ![إنشاء خاصية منطقية لمتن الصندوق التوضيحي](/images/kinney/f15bd086986992d5.webp)
 
-## إضافة الأنماط البديلة
+## Adding variants (إضافة الأنماط البديلة)
 
-نريد الآن إضافة الأنماط البديلة التالية:
+نريد الآن إضافة **variants (الأنماط البديلة)** التالية:
 
 - Primary
 - Secondary
@@ -70,11 +70,11 @@ title: "إنشاء مكوّن صندوق توضيحي (Callout)"
 - Warning
 - Danger
 
-يمكنك إنشاء [أنماط بديلة](https://stevekinney.com/courses/figma/variants) تعدّل فيها الألوان وفق [الألوان الدلالية](https://stevekinney.com/courses/figma/semantic-colors) التي أعددناها سابقًا. ويمكنك أيضًا المضي قدمًا وضبط أيقونة افتراضية لكل نمط — ويمكن تجاوز ذلك بالخصائص المتداخلة التي أعددناها سابقًا.
+يمكنك إنشاء [أنماط بديلة](https://stevekinney.com/courses/figma/variants) تعدّل فيها الألوان وفق [الألوان الدلالية](https://stevekinney.com/courses/figma/semantic-colors) التي أعددناها سابقًا. ويمكنك أيضًا المضي قدمًا وضبط أيقونة افتراضية لكل نمط — ويمكن تجاوز ذلك بـ properties المتداخلة التي أعددناها سابقًا.
 
 ![خصائص مكوّن الصندوق التوضيحي](/images/kinney/57fa10ef8b4d5cd6.webp)
 
-## إضافات
+## Additions (إضافات)
 
 مراعاةً للوقت سنمضي قدمًا، لكن إن حدّثتك نفسك — أو إن حدّثتني أنا لاحقًا. يمكنك أن تأخذ مكوّنك وتطبّق ما يلي:
 

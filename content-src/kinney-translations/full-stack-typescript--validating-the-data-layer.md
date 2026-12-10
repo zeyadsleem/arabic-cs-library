@@ -52,4 +52,4 @@ class TaskClient {
 }
 ```
 
-## إضافة نموذج المهمة إلى طبقة API
+## Adding the task model to the API layer (إضافة نموذج المهمة إلى طبقة API)
