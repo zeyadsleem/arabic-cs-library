@@ -346,6 +346,12 @@
       "firstSection": "2.1"
     },
     {
+      "en": "crash consistency",
+      "ar": "الاتساق بعد الانهيار",
+      "firstPage": "file-journaling--index",
+      "firstSection": "42"
+    },
+    {
       "en": "critical section",
       "ar": "القسم الحرج",
       "firstPage": "threads-intro--index",
@@ -368,6 +374,12 @@
       "ar": "كتلة بيانات",
       "firstPage": "file-implementation--index",
       "firstSection": "40.2"
+    },
+    {
+      "en": "data journaling",
+      "ar": "تسجيل البيانات",
+      "firstPage": "file-journaling--index",
+      "firstSection": "42.3"
     },
     {
       "en": "data structures",
@@ -560,6 +572,12 @@
       "ar": "نظام الملفات",
       "firstPage": "intro--index",
       "firstSection": "2.4"
+    },
+    {
+      "en": "file system checker (fsck)",
+      "ar": "مدقّق نظام الملفات",
+      "firstPage": "file-journaling--index",
+      "firstSection": "42.2"
     },
     {
       "en": "file systems",
@@ -866,6 +884,12 @@
       "ar": "المقابلة إلى الذاكرة",
       "firstPage": "vm-complete--index",
       "firstSection": "23.2"
+    },
+    {
+      "en": "metadata journaling",
+      "ar": "تسجيل البيانات الوصفية",
+      "firstPage": "file-journaling--index",
+      "firstSection": "42.3"
     },
     {
       "en": "metric",
@@ -2007,6 +2031,12 @@
       "ar": "الملاءمة الأسوأ",
       "firstPage": "vm-freespace--index",
       "firstSection": "17.3"
+    },
+    {
+      "en": "write-ahead logging",
+      "ar": "التسجيل المسبق للكتابة",
+      "firstPage": "file-journaling--index",
+      "firstSection": "42.3"
     }
   ]
 }
