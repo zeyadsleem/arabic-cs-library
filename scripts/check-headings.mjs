@@ -39,7 +39,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const args0 = process.argv.slice(2);
+// --root lets the prepush comparison read a base commit checked out elsewhere.
+const rootArg = args0.indexOf('--root');
+const root = rootArg !== -1 ? path.resolve(args0[rootArg + 1]) : path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentRoot = path.join(root, 'content');
 const sourceRoot = path.join(root, 'content-src');
 
@@ -51,7 +54,7 @@ const HEADING = /^(#{1,6})[ \t]+(.+?)[ \t]*$/;
 // mit-6100l alone carries hundreds of Python comments that way.
 const FENCE = /^[ \t]*(`{3,}|~{3,})/;
 
-const args = process.argv.slice(2);
+const args = process.argv.slice(2).filter((a, i, all) => a !== '--root' && all[i - 1] !== '--root');
 const json = args.includes('--json');
 const verbose = args.includes('--verbose');
 const bilingualOnly = args.includes('--bilingual-only');

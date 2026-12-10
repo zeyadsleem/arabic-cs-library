@@ -132,6 +132,43 @@ enforces with `git diff --exit-code`. If the tree is dirty, the branch that land
 committed stale artifacts: regenerate and commit the result in the next pull request
 rather than leaving `main` broken for everyone else.
 
+## A conversion must not flip a page to English
+
+Converting a heading to `English (عربي)` adds Latin to the page. Some courses
+publish a page as Arabic only when it passes a validity check, and the check
+counts Arabic letters against Latin ones outside code. A heading that is mostly
+a Latin product name with a short Arabic gloss can therefore push a page under
+that threshold, and the page is then published in English: the reader loses the
+Arabic page entirely, which is worse than an Arabic-first heading.
+
+The rule: **the Arabic side gets fuller, never the English side shorter.** A
+heading like
+
+```markdown
+### Lighthouse CI Integration (تكامل Lighthouse CI)
+```
+
+is mostly Latin because the product name is, and the Arabic gloss is too thin to
+carry the page. Give the Arabic side the words a reader needs:
+
+```markdown
+### Lighthouse CI Integration (تكامل Lighthouse CI مع خط النشر)
+```
+
+and never shorten the English to make the ratio pass.
+
+This is a failed conversion, not a style choice, and no heading count shows it:
+the gate reads headings, the build reads ratios, and the two never meet. So the
+course's own validity check runs in `scripts/prepush.sh` for every course the
+push touches, and a page that flips to English fails the push.
+
+Courses with a validity check that can flip a page: `kinney`, `mooc`,
+`tanstack-router`, `tanstack-form` (all through
+`validatePageTranslation` in `scripts/lib/translation-rules.mjs`). The rest
+publish whatever the translation says, so a heading conversion there cannot flip
+a page silently, but nothing checks their Arabic either: read the pages you
+change.
+
 ## The glossary
 
 Every course has a glossary page, and it is a deliverable, not a by-product: the pages that settle a term are not finished until the pair is in the course's glossary file. Every term you settle goes into `content/<course>/glossary.json`, in the shape defined in [glossary-format.md](glossary-format.md), which `scripts/build-content.mjs` turns into `src/lib/generated/glossaries.json` and the site renders at `/book/<course>/glossary/`. For a generated course the file has to be emitted by that course's builder from a source file outside the generated directory, the way `scripts/build-kinney.mjs` writes `content/kinney/glossary.json` from `content-src/kinney-glossary.json`. Write it in the same pull request as the pages that settled the terms. Do not keep pairs in a PR body, in memory, or in a file of your own invention, and do not edit `src/lib/generated/glossaries.json` (generated).
