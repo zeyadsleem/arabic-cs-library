@@ -76,6 +76,12 @@
       "firstSection": "4.4"
     },
     {
+      "en": "buffer",
+      "ar": "مخزن مؤقّت",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "5.6"
+    },
+    {
       "en": "child",
       "ar": "الابن",
       "firstPage": "cpu-api--index",
@@ -92,6 +98,12 @@
       "ar": "التزامن",
       "firstPage": "preface--index",
       "firstSection": "preface"
+    },
+    {
+      "en": "context switch",
+      "ar": "تبديل السياق",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.3"
     },
     {
       "en": "context switches",
@@ -154,6 +166,12 @@
       "firstSection": "2.4"
     },
     {
+      "en": "direct execution",
+      "ar": "التنفيذ المباشر",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.1"
+    },
+    {
       "en": "disk",
       "ar": "القرص",
       "firstPage": "intro--index",
@@ -182,6 +200,12 @@
       "ar": "نقطة الدخول",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.3"
+    },
+    {
+      "en": "exception",
+      "ar": "الاستثناء",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.2"
     },
     {
       "en": "executable",
@@ -268,6 +292,18 @@
       "firstSection": "5"
     },
     {
+      "en": "interrupt",
+      "ar": "مقاطعة",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "interrupt handler",
+      "ar": "معالج المقاطعة",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.3"
+    },
+    {
       "en": "interrupts",
       "ar": "المقاطعات",
       "firstPage": "intro--index",
@@ -304,6 +340,12 @@
       "firstSection": "2.6"
     },
     {
+      "en": "kernel stack",
+      "ar": "مكدّس النواة",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.2"
+    },
+    {
       "en": "lazily",
       "ar": "بكسل",
       "firstPage": "cpu-intro--index",
@@ -314,6 +356,12 @@
       "ar": "مكتبات",
       "firstPage": "intro--index",
       "firstSection": "2.6"
+    },
+    {
+      "en": "limited direct execution",
+      "ar": "التنفيذ المباشر المحدود",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.1"
     },
     {
       "en": "loading",
@@ -344,6 +392,12 @@
       "ar": "متعدّدة الخيوط",
       "firstPage": "intro--index",
       "firstSection": "2.3"
+    },
+    {
+      "en": "multiprocessors",
+      "ar": "المعالجات المتعدّدة",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.4"
     },
     {
       "en": "multiprogramming",
@@ -460,6 +514,18 @@
       "firstSection": "2.1"
     },
     {
+      "en": "privileged mode",
+      "ar": "نمط امتياز",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "privileged operation",
+      "ar": "عملية امتياز",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.2"
+    },
+    {
       "en": "process",
       "ar": "العملية",
       "firstPage": "preface--index",
@@ -488,6 +554,12 @@
       "ar": "حالات",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.4"
+    },
+    {
+      "en": "process structure",
+      "ar": "بنية العملية",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.3"
     },
     {
       "en": "program",
@@ -566,6 +638,12 @@
       "ar": "عناوين العودة",
       "firstPage": "cpu-intro--index",
       "firstSection": "4.1"
+    },
+    {
+      "en": "return-from-trap",
+      "ar": "العودة من الفخّ",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.2"
     },
     {
       "en": "root",
@@ -694,6 +772,18 @@
       "firstSection": "4"
     },
     {
+      "en": "timer device",
+      "ar": "جهاز المؤقّت",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "timer interrupt",
+      "ar": "مقاطعة المؤقّت",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.3"
+    },
+    {
       "en": "tips",
       "ar": "نصائح",
       "firstPage": "preface--index",
@@ -710,6 +800,18 @@
       "ar": "معالج فخّ",
       "firstPage": "intro--index",
       "firstSection": "2.6"
+    },
+    {
+      "en": "trap instruction",
+      "ar": "تعليمة الفخّ",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "trap table",
+      "ar": "جدول الفخاخ",
+      "firstPage": "cpu-mechanisms--index",
+      "firstSection": "6.2"
     },
     {
       "en": "user",
