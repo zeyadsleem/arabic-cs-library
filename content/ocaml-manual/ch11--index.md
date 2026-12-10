@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 11 The OCaml language (لغة OCaml)
+# 11 The OCaml language (الفصل 11: لغة OCaml)
 
 ### Foreword (تصدير)
 

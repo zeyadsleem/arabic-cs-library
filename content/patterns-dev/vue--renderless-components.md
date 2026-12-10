@@ -1,5 +1,5 @@
 ---
-title: المكوّنات بلا عرض
+title: "Renderless components (المكوّنات بلا عرض)"
 lang: ar
 source: https://www.patterns.dev/vue/renderless-components/
 ---
@@ -7,7 +7,7 @@ source: https://www.patterns.dev/vue/renderless-components/
 
 تُعدّ المكوّنات بلا عرض مفيدة بشكل خاص عندما نحتاج إلى إنشاء منطق قابل لإعادة الاستخدام يمكن تطبيقه على تطبيقات واجهة مستخدم مختلفة. فمن خلال استخراج المنطق في مكوّن بلا عرض، يمكننا إعادة استخدامه بسهولة في سياقات مختلفة دون تكرار الشيفرة. وإذا كنت لا تزال مشتبكًا في هذه المرحلة، فلا تقلق! لنتعمّق أكثر في هذا المفهوم من خلال مثال.
 
-## تبديل، تبديل، تبديل
+## Toggle, toggle, toggle (تبديل، تبديل، تبديل)
 
 تخيّل أن لديك عنصر واجهة تبديل (toggle) يحتاج إلى الاستخدام في أجزاء مختلفة من تطبيقك، لكن قد تكون لكل نسخة تمثيل بصري مختلف. فبعض مفاتيح التبديل قد تُعرض كأزرار، بينما قد تكون أخرى مربّعات اختيار أو مفاتيح تحويل.
 
@@ -34,7 +34,8 @@ return {
 checkbox,
 toggleCheckbox,
 };
-}```
+}
+```
 
 **مكوّن تبديل**:
 
@@ -50,11 +51,12 @@ toggleCheckbox,
 <script setup>
 import { useCheckboxToggle } from "./composables/useCheckboxToggle";
 const { checkbox, toggleCheckbox } = useCheckboxToggle();
-</script>```
+</script>
+```
 
 ورغم أن ما سبق يعمل جيّدًا جدًا لحالة الاستخدام لدينا، فإن Vue يقدّم لنا نمطًا آخر يوضّح كيف يمكننا إعادة استخدام منطق ذي حالة مع إبقائه منفصلًا عن العرض.
 
-## المكوّنات بلا عرض
+## Renderless components (المكوّنات بلا عرض)
 
 الفكرة الأساسية وراء المكوّنات بلا عرض هي إنشاء مكوّن لا يعرض أي HTML أو عناصر واجهة مستخدم بنفسه، بل يعرض حالته الداخلية وطرقه إلى المكوّن الأصل. ثم يتولّى المكوّن الأصل مهمة عرض واجهة المستخدم المناسبة بناءً على البيانات والسلوك المُتاح من المكوّن بلا عرض.
 
@@ -71,7 +73,8 @@ const checkbox = ref(false);
 const toggleCheckbox = () => {
 checkbox.value = !checkbox.value;
 };
-</script>```
+</script>
+```
 
 وفي قسم `` من المكوّن، سنستخدم عنصر `` الخاص لنقرّر أن هذا هو المكان الذي سيوضع فيه محتوى القالب الذي يوفّره المكوّن الأصل.
 
@@ -85,7 +88,8 @@ const checkbox = ref(false);
 const toggleCheckbox = () => {
 checkbox.value = !checkbox.value;
 };
-</script>```
+</script>
+```
 
 سنحتاج إلى إتاحة الخصائص `checkbox` و`toggleCheckbox()` في المكوّن الأصل عندما نصرّح بالقالب الذي نريد عرضه في المكوّن الفرعي. ولتحقيق ذلك، يمكننا تمرير هاتين الخاصيتين إلى مخرج `` تمامًا كما نمرّر الخصائص إلى مكوّن.
 
@@ -99,7 +103,8 @@ const checkbox = ref(false);
 const toggleCheckbox = () => {
 checkbox.value = !checkbox.value;
 };
-</script>```
+</script>
+```
 
 في المكوّن الأصل، يمكننا الآن الإشارة إلى السمتين `checkbox` و`toggleCheckbox()` بينما نقرّر كيف نريد أن يُعرض المكوّن الفرعي.
 
@@ -110,7 +115,8 @@ checkbox.value = !checkbox.value;
 ```javascript
 <script setup>
 import ToggleComponent from "./components/ToggleComponent";
-</script>```
+</script>
+```
 
 الآن يمكننا محاولة عرض `` وأي ما نضعه داخل العناصر الفرعية للمكوّن سيكون هو محتوى فتحة القالب المُعرَض.
 
@@ -123,7 +129,8 @@ import ToggleComponent from "./components/ToggleComponent";
 </template>
 <script setup>
 import ToggleComponent from "./components/ToggleComponent";
-</script>```
+</script>
+```
 
 وحين نعرض محتوى فتحة المكوّن، سنحتاج إلى الوصول إلى الخصائص الموجودة في نطاق المكوّن الفرعي (`checkbox` و`toggleCheckbox()`). ولأننا مرّرنا هاتين السمتين إلى مخرج الفتحة (``) في وقت سابق، يمكننا استخدام التوجيه `v-slot` لاستلام خصائص الفتحة هذه.
 
@@ -136,7 +143,8 @@ import ToggleComponent from "./components/ToggleComponent";
 </template>
 <script setup>
 import ToggleComponent from "./components/ToggleComponent";
-</script>```
+</script>
+```
 
 بعد أن صارت خصائص الفتحة ذات الصلة متاحة لنا، يمكننا الآن عرض عنصر التبديل الأول. وسيكون هذا العنصر مفتاح تحويل (switch) ينتقل من الحالة الخاملة إلى الحالة النشطة اعتمادًا على قيمة الخاصية `checkbox`.
 
@@ -153,7 +161,8 @@ import ToggleComponent from "./components/ToggleComponent";
 </template>
 <script setup>
 import ToggleComponent from "./components/ToggleComponent";
-</script>```
+</script>
+```
 
 عند حفظ تغييراتنا، سيُعرض لنا مفتاح التحويل في تطبيقنا.
 
@@ -183,7 +192,8 @@ Toggle | <span>{{ checkbox ? "Yes 😀" : "No 😔" }}</span>
 </template>
 <script setup>
 import ToggleComponent from "./components/ToggleComponent";
-</script>```
+</script>
+```
 
 وأخيرًا، سيكون عنصر التبديل الثالث زرَّي تبويب، وعند النقر على أيٍّ منهما تتبدّل الحالة النشطة للزرّين معًا.
 
@@ -226,7 +236,8 @@ Off
 </template>
 <script setup>
 import ToggleComponent from "./components/ToggleComponent";
-</script>```
+</script>
+```
 
 بعد حفظ هذه التغييرات، سيُعرض لنا عناصر التبديل الثلاثة التي تبدو مختلفة لكنها تشترك في المنطق الأساسي نفسه.
 
@@ -251,7 +262,7 @@ const toggleCheckbox = () => {
 
 [Open CodeSandbox](https://codesandbox.io/embed/renderless-components-1-99h8zq)
 
-## الدوال المركّبة في مقابل المكوّنات بلا عرض
+## Composables vs. renderless components (الدوال المركّبة في مقابل المكوّنات بلا عرض)
 
 الدوال المركّبة (composables) والمكوّنات بلا عرض هما نمطان في Vue يقدّمان منهجيتين مختلفتين لتغليف المنطق وإعادة استخدامه.
 
@@ -259,7 +270,7 @@ const toggleCheckbox = () => {
 
 يوصي [توثيق Vue](https://vuejs.org/guide/reusability/composables.html#vs-renderless-components) باستخدام الدوال المركّبة كلما أمكن ذلك، لأن نمط المكوّن بلا عرض قد يترتّب عليه أحيانًا عبء أداء بسبب عدد نسخ المكوّنات الإضافية التي يتم إنشاؤها. لكن المكوّنات بلا عرض قد تكون مفيدة أحيانًا في المواقف التي نحتاج فيها إلى تحكّم دقيق في العرض و/أو نحتاج إلى إعادة استخدام كلٍّ من المنطق والتخطيط البصري.
 
-## مصادر مفيدة
+## Helpful Resources (مصادر مفيدة)
 
 - [الفتحات | توثيق Vue](https://vuejs.org/guide/components/slots.html#slots)
 - [المكوّنات بلا عرض | توثيق Vue](https://vuejs.org/guide/components/slots.html#scoped-slots)

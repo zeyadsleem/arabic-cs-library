@@ -1,10 +1,10 @@
 ---
-title: "الصفوف المكتفية بالكومة (HOT)"
+title: "Heap Only Tuple (HOT) (الصفوف المكتفية بالكومة (HOT))"
 lang: ar
 source: https://www.interdb.jp/pg/pgsql07/index.html
 ---
 
-# 7.1. الصفوف المكتفية بالكومة (Heap Only Tuple, HOT)
+# 7.1. Heap Only Tuple (HOT) (الصفوف المكتفية بالكومة)
 
 نفّذ PostgreSQL 8.3 (عام 2008) تقنية الصفوف المكتفية بالكومة (HOT) لاستخدام صفحات الفهرس والجدول معاً بفعالية عندما يُخزَّن الصف المحدَّث في الصفحة نفسها التي يوجد فيها الصف القديم. كما تقلّل HOT الحاجة إلى معالجة VACUUM.
 
@@ -12,7 +12,7 @@ source: https://www.interdb.jp/pg/pgsql07/index.html
 
 يصف القسم 7.1.1 كيف يحدّث PostgreSQL صفاً بدون HOT لتوضيح المشكلات التي تحلّها HOT. ثم يصف القسم 7.1.2 كيفية عمل HOT.
 
-## 7.1.1. تحديث صف بدون HOT
+## 7.1.1. Update a Row Without HOT (تحديث صف بدون HOT)
 
 افترض أن الجدول ’tbl’ له عمودان: ‘id’ (المفتاح الأساسي) و‘data’.
 
@@ -31,7 +31,7 @@ Indexes:
 
 ![](/images/postgres-internals/pgsql07-fig-7-01.webp)
 
-#### الشكل 7.1. تحديث صف بدون HOT
+#### Figure 7.1. Update a row without HOT (الشكل 7.1. تحديث صف بدون HOT)
 
 لنتأمّل كيف يُحدَّث الصف الأخير بدون HOT.
 
@@ -43,13 +43,13 @@ testdb=# UPDATE tbl SET data = 'B' WHERE id = 1000;
 
 يستهلك إدراج صفوف الفهرس مساحة صفحات الفهرس. علاوةً على ذلك، فإن كلفة إدراج صفوف الفهرس وتفريغها مرتفعة. وتقلّل HOT من تأثير هذه المشكلات.
 
-## 7.1.2. كيف تعمل HOT
+## 7.1.2. How HOT Performs (كيف تعمل HOT)
 
 عند تحديث صف باستخدام HOT، لا يُدرج PostgreSQL صف فهرس جديداً إذا كان الصف المحدَّث مخزَّناً في صفحة الجدول نفسها التي يوجد فيها الصف القديم. وبدلاً من ذلك، يضبط بتّة HEAP_HOT_UPDATED في الحقل t_informask2 الخاص بالصف القديم وبتّة HEAP_ONLY_TUPLE في الصف الجديد. انظر الشكلين 7.2 و7.3.
 
 ![](/images/postgres-internals/pgsql07-fig-7-02.webp)
 
-#### الشكل 7.2. تحديث صف باستخدام HOT
+#### Figure 7.2. Update a row with HOT (الشكل 7.2. تحديث صف باستخدام HOT)
 
 فمثلاً، في هذه الحالة، يُوسَم Tuple_1 بـ HEAP_HOT_UPDATED ويُوسَم Tuple_2 بـ HEAP_ONLY_TUPLE.
 
@@ -57,13 +57,13 @@ testdb=# UPDATE tbl SET data = 'B' WHERE id = 1000;
 
 ![](/images/postgres-internals/pgsql07-fig-7-03.webp)
 
-#### الشكل 7.3. بتّتا HEAP_HOT_UPDATED وHEAP_ONLY_TUPLE
+#### Figure 7.3. HEAP_HOT_UPDATED and HEAP_ONLY_TUPLE bits (الشكل 7.3. بتّتا HEAP_HOT_UPDATED وHEAP_ONLY_TUPLE)
 
 فيما يلي وصف لكيفية وصول PostgreSQL إلى الصفوف المحدَّثة عبر مسح فهرس مباشرةً بعد تحديث HOT. انظر الشكل 7.4(أ).
 
 ![](/images/postgres-internals/pgsql07-fig-7-04.webp)
 
-#### الشكل 7.4. تشذيب مؤشرات الأسطر
+#### Figure 7.4. Pruning of the line pointers (الشكل 7.4. تشذيب مؤشرات الأسطر)
 
 - (1) إيجاد صف الفهرس الذي يشير إلى الصف الهدف.
 - (2) الوصول إلى مؤشر السطر [1] الذي يشير إليه صف الفهرس.
@@ -87,13 +87,13 @@ testdb=# UPDATE tbl SET data = 'B' WHERE id = 1000;
 
 ![](/images/postgres-internals/pgsql07-fig-7-05.webp)
 
-#### الشكل 7.5. إزالة تشظّي الصفوف الميتة
+#### Figure 7.5. Defragmentation of the dead tuples (الشكل 7.5. إزالة تشظّي الصفوف الميتة)
 
 كلفة إزالة التشظّي أقل من كلفة معالجة VACUUM العادية لأنها لا تتضمن إزالة صفوف الفهرس.
 
 وبذلك تقلّل HOT استهلاك الصفحات في الفهارس والجداول معاً. كما تقلّل عدد الصفوف التي يجب على VACUUM معالجتها. ونتيجة لذلك، تحسّن HOT الأداء بتقليل عمليات إدراج صفوف الفهرس والحاجة إلى معالجة VACUUM.
 
-## 7.1.3. الحالات التي لا تتوفر فيها HOT
+## 7.1.3. The Cases in which HOT is not available (الحالات التي لا تتوفر فيها HOT)
 
 لفهم HOT بوضوح، تُعرض فيما يلي حالتان لا يمكن فيهما استخدام HOT:
 
@@ -102,9 +102,9 @@ testdb=# UPDATE tbl SET data = 'B' WHERE id = 1000;
 
 ![](/images/postgres-internals/pgsql07-fig-7-06.webp)
 
-#### الشكل 7.6. الحالات التي لا تتوفر فيها HOT.
+#### Fig. 7.6. The Cases in which HOT is not available. (الشكل 7.6. الحالات التي لا تتوفر فيها HOT.)
 
-# 7.2. المسح بالفهرس فقط (Index-Only Scans)
+# 7.2. Index-Only Scans (المسح بالفهرس فقط)
 
 يقلّل المسح بالفهرس فقط (index-only scans) (ويُسمى غالباً الوصول بالفهرس فقط) كلفة الإدخال/الإخراج باستخدام مفتاح الفهرس مباشرةً دون الوصول إلى صفحات الجدول. ويحدث ذلك عندما يشمل مفتاح الفهرس جميع المدخلات المستهدفة في أمر SELECT. وتوفّر هذه التقنية جميع أنظمة RDBMS التجارية تقريباً، مثل DB2 وOracle. وقد قدّم PostgreSQL هذا الخيار في الإصدار 9.2 (عام 2012).
 
@@ -156,4 +156,4 @@ testdb=# SELECT id, name FROM tbl WHERE id BETWEEN 18 and 19;
 
 ![](/images/postgres-internals/pgsql07-fig-7-07.webp)
 
-#### الشكل 7.7. كيف يعمل المسح بالفهرس فقط
+#### Figure 7.7. How Index-Only Scans performs (الشكل 7.7. كيف يعمل المسح بالفهرس فقط)

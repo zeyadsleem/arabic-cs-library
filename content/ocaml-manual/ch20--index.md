@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 20 The debugger (ocamldebug) (المنقّح)
+# 20 The debugger (ocamldebug) (الفصل 20: المنقّح (ocamldebug))
 
 يصف هذا الفصل منقّح إعادة التشغيل على مستوى المصدر في OCaml، وهو `ocamldebug`.
 

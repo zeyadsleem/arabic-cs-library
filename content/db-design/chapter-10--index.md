@@ -1,9 +1,9 @@
 ---
-title: "النمذجة باستخدام نموذج الكيانات والعلاقات"
+title: "ER Modelling (النمذجة باستخدام نموذج الكيانات والعلاقات)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-10-er-modelling/
 ---
-## المصطلحات الأساسية
+## Key Terms (المصطلحات الأساسية)
 
 - **شذوذ الحذف (deletion anomaly):** يحدث عندما تحذف سجلًا قد يحتوي سمات لا ينبغي حذفها
 
@@ -18,7 +18,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-10-er-modelling/
 
 تتمحور إحدى أهم النظريات المطوَّرة لنموذج الكيانات والعلاقات (entity relational model) حول مفهوم الاعتمادية الوظيفية (functional dependency, FD). والهدف من دراسة هذا المفهوم هو تعميق فهمك للعلاقات بين البيانات، واكتساب القدر الكافي من الصرامة المنطقية لمساعدتك في التصميم العملي لقواعد البيانات.
 
-## تمارين
+## Exercises (تمارين)
 
 1. طبّع الشكل 10.9.
    ![الشكل 10.9. جدول السؤال 1، بقلم A. Watt.](/images/db-design/chapter-10-8-Ch10_Exercises_Fig10_1_e1409190793977.webp)
@@ -38,7 +38,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-10-er-modelling/
 - النظرية الأساسية وتعريف الاعتمادية الوظيفية
 - منهجية تحسين تصاميم المخططات، وتُعرف أيضًا بـ: التطبيع (normalization)
 
-## التصميم العلائقي والتكرار
+## Relational Design and Redundancy (التصميم العلائقي والتكرار)
 
 بصفة عامة، يجب أن يلتقط التصميم الجيد لقاعدة بيانات علائقية جميع الخصائص والارتباطات الضرورية. وينبغي أن يتحقق ذلك بأقل قدر ممكن من المعلومات المخزَّنة ودون وجود بيانات مكرَّرة.
 
@@ -48,19 +48,19 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-10-er-modelling/
 
 ![صورة توضيحية من الكتاب: Bank-Accounts-1-300x197](/images/db-design/chapter-10-0-Bank_Accounts_1_300x197.webp)
 
-## شواهد الإدراج
+## Insertion Anomaly (شواهد الإدراج)
 
 يحدث شاهد الإدراج (insertion anomaly) عندما تُدرِج معلومات غير متسقة في جدول. وعندما نُدرِج سجلًا جديدًا، مثل الحساب رقم A-306 في الشكل 10.2، نحتاج إلى التحقق من أن بيانات الفرع متسقة مع الصفوف الموجودة.
 
 ![صورة توضيحية من الكتاب: Insertion-Anomaly-Banking-Accounts-300x222](/images/db-design/chapter-10-1-Insertion_Anomaly_Banking_Accounts_300x222.webp)
 
-## شواهد التحديث
+## Update Anomaly (شواهد التحديث)
 
 إذا غيّر أحد الفروع عنوانه، مثل فرع Round Hill في الشكل 10.3، نحتاج إلى تحديث جميع الصفوف التي تشير إلى ذلك الفرع. وتُسمَّى التغييرات الخاطئة للمعلومات الموجودة شواهد تحديث (update anomaly).
 
 ![صورة توضيحية من الكتاب: Update-Anomaly-Bank-Accounts-300x198](/images/db-design/chapter-10-2-Update_Anomaly_Bank_Accounts_300x198.webp)
 
-## شواهد الحذف
+## Deletion Anomaly (شواهد الحذف)
 
 يحدث شاهد الحذف (deletion anomaly) عندما تحذف سجلًا قد يحتوي على خصائص لا ينبغي حذفها. فمثلًا، إذا أزلنا معلومات عن آخر حساب في أحد الفروع، مثل الحساب A-101 في فرع Downtown في الشكل 10.4، فإن جميع معلومات الفرع تختفي.
 
@@ -74,7 +74,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-10-er-modelling/
 
 سواء اتّباع هذا الممارسة يضمن أنه عند إضافة معلومات الفرع أو تحديثها لن يؤثر ذلك إلا في سجل واحد. لذلك، عند إضافة معلومات العميل أو حذفها، لن تتغير معلومات الفرع عرضًا أو تُسجَّل بشكل خاطئ.
 
-### مثال: جدول مشاريع الموظفين وشواهده
+### Example: employee project table and anomalies (مثال: جدول مشاريع الموظفين وشواهده)
 
 يعرض الشكل 10.6 مثالًا على جدول مشاريع الموظفين. ومن هذا الجدول يمكننا أن نفترض ما يلي:
 
@@ -95,11 +95,11 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-10-er-modelling/
 
 ![صورة توضيحية من الكتاب: Ch-10-Project-to-Emp-ERD-300x114](/images/db-design/chapter-10-6-Ch_10_Project_to_Emp_ERD_300x114.webp)
 
-## كيف تتجنّب الشواهد
+## How to Avoid Anomalies (كيف تتجنّب الشواهد)
 
 أفضل طريقة لإنشاء جداول خالية من الشواهد هي التأكد من أن الجداول مُطبَّعة (normalized)، ويتم ذلك بفهم الاعتماديات الوظيفية. فكل اعتمادية وظيفية تضمن انتماء جميع خصائص الجدول إليه. وبعبارة أخرى، فإنها تُزيل التكرار والشواهد.
 
-### مثال: فصل جدولي المشاريع والموظفين
+### Example: separate Project and Employee tables (مثال: فصل جدولي المشاريع والموظفين)
 
 ![صورة توضيحية من الكتاب: Ch-10-Project-and-Emp-tables-300x89](/images/db-design/chapter-10-7-Ch_10_Project_and_Emp_tables_300x89.webp)
 
@@ -126,7 +126,7 @@ source: https://opentextbc.ca/dbdesign01/chapter/chapter-10-er-modelling/
 
 انظر أيضًا الملحق B: تمارين ERD نموذجية
 
-## الإسناد
+## Attribution (الإسناد)
 
 هذا الفصل من كتاب تصميم قواعد البيانات (database design)، بما في ذلك الصور ما لم يُنصّ على خلاف ذلك، هو نسخة مشتقة من [نظرية التصميم العلائقي (Relational Design Theory)](http://cnx.org/contents/e5ac0441-0e54-4895-9112-fb3a4ee9bce1@1) لـ Nguyen Kim Anh بترخيص [رخصة المشاع الإبداعي: نسب المصنف 3.0](http://creativecommons.org/licenses/by/3.0/)
 

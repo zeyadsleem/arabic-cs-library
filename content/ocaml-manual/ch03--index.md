@@ -4,7 +4,7 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# 3 Objects in OCaml (الكائنات في OCaml)
+# 3 Objects in OCaml (الفصل 3: الكائنات في OCaml)
 
 *كتب هذا الفصل جيروم فوويون وديدييه ريمي وجاك غاريغ*
 

@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 18 وحلّه: جمع الدوائر وتمثيلها النصي"
 ---
 
-# التمرين القصير للمحاضرة 18 (Finger Exercises Lecture 18)
+# Finger Exercises Lecture 18 (التمرين القصير للمحاضرة 18)
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-18-more-python-class-methods/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex18_sol.pdf).
 
@@ -14,13 +14,13 @@ title: "تمرين المحاضرة 18 وحلّه: جمع الدوائر وتم�
 
 كانت الأسئلة أدناه مستحقة يوم الاثنين 14 نوفمبر 2022، الساعة 03:00:00 مساءً.
 
-## 1) السؤال 1 من 1
+## 1) Question 1 of 1 (السؤال 1 من 1)
 
-اكتب **Class (الصنف)** وفق المواصفات أدناه:
+اكتب **class (الصنف)** وفق المواصفات أدناه:
 
 - `__init__`: يهيّئ `self` بنصف القطر `radius`.
 - `get_radius`: يُرجع نصف قطر `self`.
-- `__add__`: المعامل `c` **Object (كائن)** من الصنف `Circle`؛ يُرجع كائن `Circle` جديدًا نصف قطره هو مجموع نصفي قطر `self` و`c`.
+- `__add__`: المعامل `c` **object (كائن)** من الصنف `Circle`؛ يُرجع كائن `Circle` جديدًا نصف قطره هو مجموع نصفي قطر `self` و`c`.
 - `__str__`: **String representation (التمثيل النصي)** للدائرة هو نصف قطرها.
 
 ```python
@@ -52,7 +52,7 @@ class Circle():
 
 لديك عدد غير محدود من محاولات التسليم المتبقية.
 
-## إليك الحل الذي كتبناه
+## **Here is the solution we wrote (إليك الحل الذي كتبناه)**
 
 ```python
 class Circle():
@@ -66,6 +66,6 @@ class Circle():
         return str(self.r)
 ```
 
-## إشعار المصدر الختامي
+## **Closing source notice (إشعار المصدر الختامي)**
 
 MIT OpenCourseWare — <https://ocw.mit.edu>. مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022. لمعلومات الاستشهاد بهذه المواد وشروط الاستخدام: <https://ocw.mit.edu/terms>.

@@ -4,7 +4,7 @@ title: "مصرّف React 19 (React Compiler)"
 
 يمثّل مصرّف React (React Compiler) أكبر تحوّل في تحسين أداء React منذ الخُطّافات. فبدلًا من رشّ `useMemo` و`useCallback` و`React.memo` في أنحاء مستودعك كأنها غبار الأداء السحري، يحلّل المصرّف شيفرتك وقت البناء ويطبّق التحسينات تلقائيًا في المواضع التي تهمّ فعلًا. فالأمر ليس جعل React أسرع — بل جعل تحسين React تلقائيًا.
 
-لكن إليك الحقيقة: المصرّف ليس سحرًا. إنه أداة تحليل ساكن متطوّرة تفهم قواعد React وأنماطها. لا يستطيع تحسين شيفرة تنتهك تلك القواعد، ولن ينقذك من مشكلات معمارية جوهرية. يعرض عليك هذا الدليل بالتفصيل كيفية عمل المصرّف، وكيف تهيّئ مستودعك له، وما يستطيع فعله وما لا يستطيع، وكيف تقيس ما إذا كان يساعد تطبيقك تحديدًا فعلًا.
+لكن إليك الحقيقة: **the compiler (المصرّف)** ليس سحرًا. إنه أداة **static analysis (تحليل ساكن)** متطوّرة تفهم **React rules (قواعد React)** وأنماطها. لا يستطيع تحسين شيفرة تنتهك تلك القواعد، ولن ينقذك من مشكلات معمارية جوهرية. يعرض عليك هذا الدليل بالتفصيل كيفية عمل المصرّف، وكيف تهيّئ مستودعك له، وما يستطيع فعله وما لا يستطيع، وكيف تقيس ما إذا كان يساعد تطبيقك تحديدًا فعلًا.
 
 > **لا يزال مصرّف React في مرحلة ما قبل الإصدار.**
 >
@@ -35,7 +35,7 @@ title: "مصرّف React 19 (React Compiler)"
 >   - أنت تعتمد على حفظ النتائج لضمان صحّة السلوك (اعتمادات تأثيرات يجب أن تبقى مستقرة مرجعيًا، ومنطق شرطي مبني على فحوص المراجع). نظّف ذلك أولًا أو استثنِ الملفات المشكلة.
 >   - أنت تستخدم مكتبات أو أنماطًا تصفها قواعد الفحص بأنها غير متوافقة. أبقِ تلك المسارات بلا تصريف.
 
-## كيف يعمل مصرّف React فعليًا
+## How the compiler works (كيف يعمل مصرّف React فعليًا)
 
 يعمل المصرّف وقت البناء، فيحوّل شيفرة React لديك قبل أن تصل إلى المتصفح أصلًا:
 
@@ -93,7 +93,7 @@ function ProductCard({ product, onAddToCart }: ProductCardProps) {
 }
 ```
 
-### شجرة قرارات المصرّف
+### The compiler decision tree (شجرة قرارات المصرّف)
 
 يستخدم المصرّف استدلالات متطوّرة لتحديد ما ينبغي تحسينه:
 
@@ -125,11 +125,11 @@ interface CompilerDecisionCriteria {
 }
 ```
 
-## التحضير قبل الترحيل
+## Preparing before migration (التحضير قبل الترحيل)
 
 قبل تفعيل المصرّف، يحتاج مستودعك إلى الالتزام الصارم بقواعد React:
 
-### الخطوة 1: فعّل الوضع الصارم في كل مكان
+### Step 1: enable strict mode everywhere (الخطوة 1: فعّل الوضع الصارم في كل مكان)
 
 ```typescript
 // The compiler requires Strict Mode for safety checks
@@ -150,7 +150,7 @@ function App() {
 // - Unsafe practices the compiler can't optimize
 ```
 
-### الخطوة 2: دقّق في تحسيناتك الحالية
+### Step 2: audit existing optimizations (الخطوة 2: دقّق في تحسيناتك الحالية)
 
 ```typescript
 // Script to analyze existing manual optimizations
@@ -277,7 +277,7 @@ walkDir(srcDir);
 auditor.generateReport();
 ```
 
-### الخطوة 3: أصلح انتهاكات قواعد React
+### Step 3: fix rule violations (الخطوة 3: أصلح انتهاكات قواعد React)
 
 ```typescript
 // Common violations that break compiler optimization
@@ -335,11 +335,11 @@ function ProperHooks({ isSpecial }: { isSpecial: boolean }) {
 }
 ```
 
-## تفعيل مصرّف React
+## Enabling the compiler (تفعيل مصرّف React)
 
 ملاحظة: يركّز هذا الدليل على إعداد Vite. أما Webpack وغيره من المُجمِّعات فخارج النطاق حاليًا.
 
-### التثبيت والإعداد
+### Install and configure (التثبيت والإعداد)
 
 ```bash
 # Install the compiler
@@ -370,7 +370,7 @@ export default defineConfig({
 });
 ```
 
-### استراتيجية الترحيل التدريجي
+### Gradual migration strategy (استراتيجية الترحيل التدريجي)
 
 ابدأ بالوضع الاختياري (opt-in) ثم توسّع تدريجيًا:
 
@@ -410,9 +410,9 @@ export function Component3() {
 }
 ```
 
-## قياس أثر المصرّف
+## Measuring the impact (قياس أثر المصرّف)
 
-### المقاييس قبل التفعيل وبعده
+### Before and after metrics (المقاييس قبل التفعيل وبعده)
 
 ```typescript
 // Create a performance baseline before enabling compiler
@@ -489,7 +489,7 @@ function MeasuredComponent() {
 }
 ```
 
-### مقارنة مقاييس المستخدمين الحقيقيين
+### Comparing real user metrics (مقارنة مقاييس المستخدمين الحقيقيين)
 
 ```typescript
 // Track real user metrics before and after compiler
@@ -548,11 +548,11 @@ const metrics = new RealUserMetrics(process.env.REACT_APP_COMPILER_ENABLED === '
 metrics.trackCoreWebVitals();
 ```
 
-## متى لا يستطيع المصرّف المساعدة
+## When the compiler cannot help (متى لا يستطيع المصرّف المساعدة)
 
 فهم حدود المصرّف أمر بالغ الأهمية:
 
-### أنماط الشيفرة الديناميكية
+### Dynamic code patterns (أنماط الشيفرة الديناميكية)
 
 ```typescript
 // ❌ Compiler can't optimize dynamic property access
@@ -578,7 +578,7 @@ function ExplicitComponent({ data }: Props) {
 }
 ```
 
-### الاعتمادات الخارجية
+### External dependencies (الاعتمادات الخارجية)
 
 ```typescript
 // ❌ Compiler can't optimize external library calls
@@ -608,7 +608,7 @@ function OptimizableComponent() {
 }
 ```
 
-### منطق الحالة المعقّد
+### Complex state logic (منطق الحالة المعقّد)
 
 ```typescript
 // ❌ Compiler struggles with complex reducer logic
@@ -652,9 +652,9 @@ function SimplerStateComponent() {
 }
 ```
 
-## أنماط الترحيل وأفضل الممارسات
+## Migration patterns and practices (أنماط الترحيل وأفضل الممارسات)
 
-### النمط 1: إزالة حفظ النتائج الزائد
+### Pattern 1: drop redundant memoization (النمط 1: إزالة حفظ النتائج الزائد)
 
 ```typescript
 // Before compiler: Manually optimized
@@ -705,7 +705,7 @@ function AfterCompiler({ items, filter }: Props) {
 }
 ```
 
-### النمط 2: الإبقاء على التحسينات اليدوية الاستراتيجية
+### Pattern 2: keep strategic manual optimizations (النمط 2: الإبقاء على التحسينات اليدوية الاستراتيجية)
 
 ```typescript
 // Some optimizations should stay even with the compiler
@@ -738,7 +738,7 @@ function StrategicOptimization({ data }: { data: LargeDataset }) {
 }
 ```
 
-### النمط 3: تصميم مكوّنات صديقة للمصرّف
+### Pattern 3: compiler-friendly components (النمط 3: تصميم مكوّنات صديقة للمصرّف)
 
 ```typescript
 // Design components to maximize compiler optimization
@@ -772,7 +772,7 @@ function CompilerHostile({ data }: Props) {
 }
 ```
 
-## تصحيح مشكلات المصرّف
+## Debugging compiler issues (تصحيح مشكلات المصرّف)
 
 عندما لا تسير الأمور كما هو متوقّع:
 
@@ -809,7 +809,7 @@ function HintedComponent({ complexProp }: Props) {
 }
 ```
 
-## لوحة مقارنة الأداء
+## A performance comparison dashboard (لوحة مقارنة الأداء)
 
 ابنِ لوحة معلومات لتتبّع فعالية المصرّف:
 
@@ -903,7 +903,7 @@ function CompilerDashboard() {
 }
 ```
 
-## قائمة تدقيق الترحيل
+## Migration checklist (قائمة تدقيق الترحيل)
 
 قبل إعلان اكتمال ترحيلك:
 
@@ -939,7 +939,7 @@ interface MigrationChecklist {
 }
 ```
 
-## إرشادات تبنّي لن تلدغك
+## Adoption guidelines that hold up (إرشادات تبنّي لن تلدغك)
 
 ابدأ بدليل «التبنّي التدريجي» الرسمي: فعّل إضافة Babel، وقيّد التصريف بمجلد أو راية ميزة (feature flag)، واتّكئ على التوجيهات. فضّل وضع الاستنتاج الافتراضي؛ واستثنِ المواضع الساخنة صراحةً بتوجيه بينما تصلح روائح الشيفرة. ([React](https://react.dev/learn/react-compiler/installation))
 
@@ -956,7 +956,7 @@ function HotPathPanel() {
 
 يمكنني توليد قائمة تدقيق قصيرة «فعّل ← قيّد ← قِس ← وسّع» مفصّلة على مقوّماتك التقنية (Next + Vite + Tailwind + TS) متى شئت.
 
-## الخلاصة
+## Conclusion (الخلاصة)
 
 مصرّف React أداة قوية يمكنها تبسيط مستودعك تبسيطًا جذريًا مع الحفاظ على الأداء أو تحسينه. ومفتاح التبنّي الناجح هو فهم ما يستطيع فعله وما لا يستطيع، وتهيئة مستودعك تهيئة صحيحة، وقياس الأثر الفعلي في تطبيقك تحديدًا.
 

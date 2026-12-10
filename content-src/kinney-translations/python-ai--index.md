@@ -6,7 +6,7 @@ title: "أساسيات الذكاء الاصطناعي بلغة Python"
 
 يستكشف الجزء الخاص بتوليد الصور في هذه الدفاتر قدرات Stable Diffusion. سنبدأ بتقديم توليد الصور من النصوص، حيث ينشئ النموذج صورًا من أوصاف نصية. ثم تنتقل الدفاتر إلى تحويلات الصور إلى صور (image-to-image transformations)، وهي تقنية تستخدم صورة موجودة كنقطة بداية أو مصدر إلهام لتوليد مشاهد بصرية جديدة. ويُختتم القسم باستكشاف DreamBooth، وهي تقنية تخصيص لضبط نموذج لتوليد الصور من النصوص ببضع صور مرجعية فقط. وهذا يتيح توليد موضوع معيّن في سياقات وأنماط متنوّعة.
 
-# الدفاتر
+# Notebooks (الدفاتر)
 
 - [أساسيات خطوط الأنابيب](https://colab.research.google.com/drive/1OnAQGIBrbkbJYC3h-Vf3mUwru9K3usSt?usp=sharing)
 - [الترميز](https://colab.research.google.com/drive/15cChgqEWrWTtWApWRBSQBqFpmWDe2ZR7?usp=sharing)

@@ -3,7 +3,7 @@
     {
       "key": "primer-on-latency-and-bandwidth",
       "title": "Primer on Latency and Bandwidth",
-      "titleAr": "مقدمة في زمن الانتقال وعرض النطاق",
+      "titleAr": "Primer on Latency and Bandwidth (مقدمة في زمن الانتقال وعرض النطاق)",
       "sections": [
         {
           "slug": "index",
@@ -15,7 +15,7 @@
     {
       "key": "building-blocks-of-tcp",
       "title": "Building Blocks of TCP",
-      "titleAr": "الوحدات الأساسية لـ TCP",
+      "titleAr": "Building Blocks of TCP (الوحدات الأساسية لـ TCP)",
       "sections": [
         {
           "slug": "index",
@@ -27,7 +27,7 @@
     {
       "key": "building-blocks-of-udp",
       "title": "Building Blocks of UDP",
-      "titleAr": "الوحدات الأساسية لـ UDP",
+      "titleAr": "Building Blocks of UDP (الوحدات الأساسية لـ UDP)",
       "sections": [
         {
           "slug": "index",
@@ -39,7 +39,7 @@
     {
       "key": "transport-layer-security-tls",
       "title": "Transport Layer Security (TLS)",
-      "titleAr": "أمان طبقة النقل (TLS)",
+      "titleAr": "Transport Layer Security (TLS) (أمان طبقة النقل (TLS))",
       "sections": [
         {
           "slug": "index",
@@ -51,7 +51,7 @@
     {
       "key": "introduction-to-wireless-networks",
       "title": "Introduction to Wireless Networks",
-      "titleAr": "مقدمة في الشبكات اللاسلكية",
+      "titleAr": "Introduction to Wireless Networks (مقدمة في الشبكات اللاسلكية)",
       "sections": [
         {
           "slug": "index",
@@ -63,7 +63,7 @@
     {
       "key": "wifi",
       "title": "WiFi",
-      "titleAr": "شبكات WiFi",
+      "titleAr": "WiFi (شبكات WiFi)",
       "sections": [
         {
           "slug": "index",
@@ -75,7 +75,7 @@
     {
       "key": "mobile-networks",
       "title": "Mobile Networks",
-      "titleAr": "شبكات المحمول",
+      "titleAr": "Mobile Networks (شبكات المحمول)",
       "sections": [
         {
           "slug": "index",
@@ -87,7 +87,7 @@
     {
       "key": "optimizing-for-mobile-networks",
       "title": "Optimizing for Mobile Networks",
-      "titleAr": "التحسين لشبكات المحمول",
+      "titleAr": "Optimizing for Mobile Networks (التحسين لشبكات المحمول)",
       "sections": [
         {
           "slug": "index",
@@ -99,7 +99,7 @@
     {
       "key": "brief-history-of-http",
       "title": "Brief History of HTTP",
-      "titleAr": "نبذة تاريخية عن HTTP",
+      "titleAr": "Brief History of HTTP (نبذة تاريخية عن HTTP)",
       "sections": [
         {
           "slug": "index",
@@ -111,7 +111,7 @@
     {
       "key": "primer-on-web-performance",
       "title": "Primer on Web Performance",
-      "titleAr": "مقدمة في أداء الويب",
+      "titleAr": "Primer on Web Performance (مقدمة في أداء الويب)",
       "sections": [
         {
           "slug": "index",
@@ -147,7 +147,7 @@
     {
       "key": "optimizing-application-delivery",
       "title": "Optimizing Application Delivery",
-      "titleAr": "تحسين تسليم التطبيقات",
+      "titleAr": "Optimizing Application Delivery (تحسين تسليم التطبيقات)",
       "sections": [
         {
           "slug": "index",
@@ -159,7 +159,7 @@
     {
       "key": "primer-on-browser-networking",
       "title": "Primer on Browser Networking",
-      "titleAr": "مقدمة في شبكات المتصفح",
+      "titleAr": "Primer on Browser Networking (مقدمة في شبكات المتصفح)",
       "sections": [
         {
           "slug": "index",
@@ -183,7 +183,7 @@
     {
       "key": "server-sent-events-sse",
       "title": "Server-Sent Events (SSE)",
-      "titleAr": "الأحداث المرسلة من الخادم (SSE)",
+      "titleAr": "Server-Sent Events (SSE) (الأحداث المرسلة من الخادم (SSE))",
       "sections": [
         {
           "slug": "index",

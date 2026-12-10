@@ -1,5 +1,5 @@
 ---
-title: المكوّنات الديناميكية
+title: "Dynamic Components (المكوّنات الديناميكية)"
 lang: ar
 source: https://www.patterns.dev/vue/dynamic-components/
 ---
@@ -13,7 +13,8 @@ source: https://www.patterns.dev/vue/dynamic-components/
 <!-- Feed -->
 <template><div class="tab">Feed component</div></template>
 <!-- History -->
-<template><div class="tab">History component</div></template>```
+<template><div class="tab">History component</div></template>
+```
 
 هدفنا هو بناء واجهة تعرض قائمة من علامات التبويب (tabs) يمكن النقر عليها. وبحسب علامة التبويب التي يتم النقر عليها، نريد عرض مكوّن معيّن ديناميكيًا.
 
@@ -35,7 +36,8 @@ Home,
 Feed,
 History,
 };
-</script>```
+</script>
+```
 
 لاحظ أن كائن `tabs` لدينا يُشير إلى تعريفات المكوّنات الفعلية وليس إلى أسماء المكوّنات فقط.
 
@@ -65,7 +67,8 @@ Home,
 Feed,
 History,
 };
-</script>```
+</script>
+```
 
 مع هذه التغييرات، ستظهر لنا ثلاثة أزرار تبويب في الوقت الحالي.
 
@@ -100,7 +103,8 @@ Home,
 Feed,
 History,
 };
-</script>```
+</script>
+```
 
 مع وضع العنصر الديناميكي `` في قالبنا، سنلاحظ أن المكوّنات الفرعية يتم الآن فكّ تركيبها وتركيبها ديناميكيًا بحسب علامة التبويب التي تمّ اختيارها.
 
@@ -138,7 +142,7 @@ const tabs = {
 
 [فتح CodeSandbox](https://codesandbox.io/embed/dynamic-components-1-7qlvhk)
 
-## الحفاظ على الحالة (state)
+## Preserving state (الحفاظ على الحالة)
 
 قد يكون الحفاظ على الحالة اعتبارًا مهمًا ينبغي الإبقاء عليه في الاعتبار عند استخدام المكوّنات الديناميكية. وبالافتراضي، عند فكّ تركيب المكوّن تُفقد حالته. لكن Vue توفّر طريقة للحفاظ على حالة المكوّنات الديناميكية باستخدام مكوّن ``.
 
@@ -155,7 +159,8 @@ const tabs = {
 </template>
 <script setup>
 // ...
-</script>```
+</script>
+```
 
 مع تغليف مكوّن `` للعنصر ``، ستُحفظ حالة المكوّنات الديناميكية عند فكّ تركيبها. وهذا يعني أن أيّ بيانات أو حالة للمكوّن ستبقى محفوظة، وسيحتفظ المكوّن بحالته السابقة عند تركيبه مرة أخرى.
 
@@ -177,7 +182,8 @@ const counter = ref(0);
 const incrementCounter = () => {
 counter.value++;
 };
-</script>```
+</script>
+```
 
 مع هذه التغييرات، سنلاحظ أن حالة العدّاد لكل مكوّن فرعي تبقى محفوظة حتى مع تبديلنا الديناميكي بين المكوّنات.
 
@@ -221,7 +227,7 @@ const tabs = {
 
 [فتح CodeSandbox](https://codesandbox.io/embed/dynamic-components-2-7q9q4r)
 
-## مصادر مفيدة
+## Helpful Resources (مصادر مفيدة)
 
 - [المكوّنات الديناميكية | توثيق Vue](https://vuejs.org/guide/essentials/component-basics.html#dynamic-components)
 - [KeepAlive | توثيق Vue](https://vuejs.org/guide/built-ins/keep-alive.html)

@@ -1,5 +1,5 @@
 ---
-title: الاستيراد عند التفاعل (Import On Interaction)
+title: "Import On Interaction (الاستيراد عند التفاعل)"
 lang: ar
 source: https://www.patterns.dev/vanilla/import-on-interaction/
 ---
@@ -30,7 +30,7 @@ source: https://www.patterns.dev/vanilla/import-on-interaction/
 
 مكان آخر يمكن أن يناسبه الاستيراد عند التفاعل جيدًا هو تحميل عناصر الطرف الثالث.
 
-## تحميل واجهة الطرف الثالث «المزيّفة» باستخدام facade
+## “Fake” loading third-party UI with a facade (تحميل واجهة الطرف الثالث «المزيّفة» باستخدام facade)
 
 قد تستورد سكربتًا من طرف ثالث وتكون لديك تحكم أقل في ما تعرضه أو في وقت تحميله للشيفرة. أحد خيارات تنفيذ التحميل عند التفاعل مباشرًا هو استخدام [facade](https://github.com/patrickhulce/third-party-web/blob/10ec0f8f30bbbb73e2de5640cb652a07dd4d7d11/facades.md). الـfacade هو «معاينة» أو «عنصر نائب» بسيط لمكوّن أكثر كلفة، حيث تحاكي التجربة الأساسية، مثل صورة أو لقطة شاشة. هذا هو المصطلح الذي كنا نستخدمه لهذه الفكرة في فريق Lighthouse.
 
@@ -38,7 +38,7 @@ source: https://www.patterns.dev/vanilla/import-on-interaction/
 
 > تضاف موارد الأطراف الخارجية غالبًا إلى الصفحات دون مراعاة كاملة لكيفية اندماجها في التحميل العام للموقع. يمكن للسكربتات المحمّلة بشكل متزامن من الطرف الثالث أن تحجب محلّل المتصفح وتؤخر الترطيب (hydration). إذا أمكن، ينبغي تحميل سكربتات 3P باستخدام `async` أو `defer` (أو نهج أخرى) لضمان عدم حرمان سكربتات 1P من نطاق الشبكة. ما لم تكن حرجة، يمكن أن تكون مرشحة جيدة للتحويل إلى تحميل متأخر مؤجل باستخدام أنماط مثل الاستيراد عند التفاعل.
 
-## تضمينات مشغل الفيديو
+## Video Player Embeds (تضمينات مشغل الفيديو)
 
 مثال جيد على «facade» هو [YouTube Lite Embed](https://github.com/paulirish/lite-youtube-embed) من Paul Irish. يوفر هذا Custom Element الذي يأخذ معرّف فيديو YouTube ويعرض صورة مصغرة وزر تشغيل بسيطين. يؤدي النقر على العنصر إلى تحميل ديناميكي لشيفرة تضمين YouTube الكاملة، ما يعني أن المستخدمين الذين لا ينقرون على التشغيل لن يدفعوا تكلفة جلبها ومعالجتها.
 
@@ -48,13 +48,13 @@ source: https://www.patterns.dev/vanilla/import-on-interaction/
 
 ![موقع Android.com يُحمّل شيفرة الفيديوهات عند ضغط المستخدم على صورة الفيديو المصغّرة](/images/patterns-dev/vanilla-import-on-interaction-2-image3_zykzg7_c_scale_w_1280.webp)
 
-## المصادقة (Authentication)
+## Authentication (المصادقة)
 
 قد تحتاج التطبيقات إلى دعم المصادقة مع خدمة عبر JavaScript SDK من جانب العميل. وقد تكون هذه المكتبات كبيرة أحيانًا ذات تكاليف تنفيذ JavaScript ثقيلة، وقد لا ترغب في تحميلها مسبقًا إذا لم يكن المستخدم سوف يسجل الدخول. بدلاً من ذلك، استورد مكتبات المصادقة ديناميكيًا عندما ينقر المستخدم على زر «تسجيل الدخول»، مع إبقاء الخيط الرئيسي أكثر توفرًا أثناء التحميل الأولي.
 
 ![نسخة من زر تسجيل الدخول في Google بـHTML وCSS فقط، تُحمّل حزمة SDK الكاملة عند التفاعل](/images/patterns-dev/vanilla-import-on-interaction-3-image4_qeskzi_c_scale_w_1280.webp)
 
-## عناصر الدردشة (Chat widgets)
+## Chat widgets (عناصر الدردشة)
 
 حسّن تطبيق Calibre [أداء الدردشة الحية المستندة إلى Intercom بنسبة 30%](https://calibreapp.com/blog/fast-live-chat) عبر استخدام نهج facade مشابه. نفذوا زر دردشة حية «مزيّفًا» سريع التحميل باستخدام CSS وHTML فقط، وكان النقر عليه يحمّل حزم Intercom الخاصة بهم.
 
@@ -64,7 +64,7 @@ source: https://www.patterns.dev/vanilla/import-on-interaction/
 
 ![تقريب بـHTML وCSS لأداة مساعدة العملاء](/images/patterns-dev/vanilla-import-on-interaction-5-image6_wtsthu_c_scale_w_1280.webp)
 
-## أخرى
+## Others (أخرى)
 
 استخدم [Ne-digital](https://medium.com/ne-digital/how-to-reduce-next-js-bundle-size-68f7ac70c375) مكتبة React للتمرير المتحرك إلى أعلى الصفحة عندما ينقر المستخدم على زر «التمرير إلى الأعلى». بدلاً من تحميل تبعية `react-scroll` بشكل عاجل، حمّلوها عند التفاعل مع الزر، مما يوفر نحو 7KB:
 
@@ -74,11 +74,12 @@ import('react-scroll').then(scroll => {
 scroll.animateScroll.scrollToTop({
 })
 })
-}```
+}
+```
 
 ![تحميل الموارد عند التفاعل، مع أدوات المطوّر تُظهر جلب المورد](/images/patterns-dev/vanilla-import-on-interaction-6-animation.gif)
 
-## كيف نستورد عند التفاعل؟
+## How do you import-on-interaction? (كيف نستورد عند التفاعل؟)
 
 ### JavaScript خام
 
@@ -94,7 +95,8 @@ import("lodash.sortby")
 .catch((err) => {
 console.log(err);
 });
-});```
+});
+```
 
 قبل الاستيراد الديناميكي، أو في حالات الاستخدام التي لا يناسبها جيدًا، كان خيار آخر حقن السكربتات ديناميكيًا في الصفحة باستخدام محمّل سكربتات قائم على Promise (انظر [هنا التطبيق الكامل](https://glitch.com/edit/#!/tree-fluffy-stop?path=script.js%3A1%3A0) الذي يوضح facade لتسجيل الدخول):
 
@@ -107,7 +109,8 @@ loader
 .then(({ length }) => {
 console.log(`${length} scripts loaded!`);
 });
-});```
+});
+```
 
 ## React
 
@@ -126,7 +129,8 @@ return (
 {emojiPickerOpen && <EmojiPicker />}
 </div>
 );
-};```
+};
+```
 
 ![مكوّنات مختلفة تُحمَّل كلٌّ منها على حدة](/images/patterns-dev/vanilla-import-on-interaction-7-image8_pft4f0_c_scale_w_1280.webp)
 
@@ -152,7 +156,8 @@ return (
 )}
 </div>
 );
-};```
+};
+```
 
 يمكننا توسيع هذه الفكرة لاستيراد شيفرة مكوّن Emoji Picker فقط عندما ينقر المستخدم على أيقونة Emoji في ``، بدلاً من استيرادها بشكل عاجل عندما يحمّل التطبيق أولًا:
 
@@ -182,7 +187,8 @@ return (
 </div>
 </ErrorBoundary>
 );
-};```
+};
+```
 
 ![تحميل مكوّن الإيموجي كسولاً عند التفاعل](/images/patterns-dev/vanilla-import-on-interaction-8-image9_h0g6sw_c_scale_w_1280.webp)
 
@@ -208,11 +214,12 @@ components: {
 Emojipicker: () => import("./Emojipicker"),
 },
 };
-</script>```
+</script>
+```
 
 ينبغي أن يكون نمط الاستيراد عند التفاعل ممكنًا مع معظم الأطر والمكتبات التي تدعم التحميل الديناميكي للمكوّنات، بما في ذلك [Angular](https://johnpapa.net/angular-9-lazy-loading-components/).
 
-## الاستيراد عند التفاعل مع شيفرة الطرف الأول كجزء من التحميل التدرّجي
+## Import-on-interaction for first-party code as part of progressive loading (الاستيراد عند التفاعل مع شيفرة الطرف الأول كجزء من التحميل التدرّجي)
 
 التحميل عند التفاعل جزء رئيسي أيضًا من طريقة Google في التعامل مع التحميل التدرّجي في تطبيقات كبيرة مثل Flights وPhotos. لتوضيح ذلك، لننظر إلى مثال سابق قدّمه Shubhie Panicker.
 
@@ -232,7 +239,7 @@ Emojipicker: () => import("./Emojipicker"),
 
 عد إلى مثال البحث في Google Hotels، وإذا تكبيرنا واجهة المستخدم قليلًا، يمكننا أن نرى أن شيفرة المكوّن «المزيد من عوامل التصفية» تُنزَّل عندما ينقر المستخدم على «المزيد من عوامل التصفية» للعثور على الفندق المناسب تمامًا.
 
-### يُنزَّل أولًا الحد الأدنى فقط من الشيفرة، وبعد ذلك يحدد تفاعل المستخدم توقيت إرسال بقية الشيفرة.
+### Only very minimal code is downloaded initially and beyond this, user interaction dictates which code is sent down when. (يُنزَّل أولًا الحد الأدنى فقط من الشيفرة، وبعد ذلك يحدد تفاعل المستخدم توقيت إرسال بقية الشيفرة.)
 
 لنقرب من هذا سيناريو التحميل.
 
@@ -246,7 +253,7 @@ Emojipicker: () => import("./Emojipicker"),
 
 ![تحميل متأخر يكون مدفوعاً بالتفاعل](/images/patterns-dev/vanilla-import-on-interaction-13-image14.webp)
 
-### كيف نتجنب فقدان النقرات المبكرة؟
+### How do we avoid losing early clicks? (كيف نتجنب فقدان النقرات المبكرة؟)
 
 في حزمة الأطر التي تستخدمها فرق Google هذه، يمكننا تتبّع النقرات مبكرًا لأن الجزء الأول من HTML يتضمن مكتبة أحداث صغيرة ([JSAction](https://github.com/google/jsaction)) تتتبع كل النقرات قبل أن يتم تشغيل إطار العمل. تُستخدم الأحداث لأمرين:
 
@@ -261,7 +268,7 @@ Emojipicker: () => import("./Emojipicker"),
 
 ![مكتبة أحداث صغيرة مضمّنة في HTML الأولي](/images/patterns-dev/vanilla-import-on-interaction-14-image15.webp)
 
-### ماذا عن البيانات؟
+### What about data? (ماذا عن البيانات؟)
 
 تتضمن البيانات الأولية المستخدمة لعرض الصفحة في HTML الخاص بالاستجابة الأولية من الخادم، ويتم بثها. أما البيانات التي يتم تحميلها متأخرًا فتُنزَّل بناءً على تفاعلات المستخدم لأننا نعرف المكوّن الذي تنتمي إليه.
 
@@ -273,7 +280,7 @@ Emojipicker: () => import("./Emojipicker"),
 
 للاطلاع على شرح تفصيلي للمثال أعلاه، راجع [الارتقاء بمنصة الويب مع مجتمع JavaScript](https://www.youtube.com/watch?v=-xZHWK-vHbQ).
 
-## المقايضات
+## Trade-offs (المقايضات)
 
 يمكن أن يؤدي نقل العمل المكلف إلى ما يقترب من تفاعل المستخدم إلى تحسين سرعة التحميل الأولي للصفحات، لكن هذه التقنية ليست خالية من المقايضات.
 
@@ -287,7 +294,7 @@ Emojipicker: () => import("./Emojipicker"),
 
 من المقايضات الأخرى للـfacades نقص الوظائف قبل تفاعل المستخدم. على سبيل المثال، لن يستطيع مشغل فيديو مضمّن تشغيل الوسائط تلقائيًا. إذا كانت هذه الوظيفة أساسية، فيمكنك التفكير في نهج بديلة لتحميل الموارد، مثل التحميل الكسول لإطارات `iframes` من الطرف الثالث عندما يمررها المستخدم إلى إطار العرض بدلًا من تأجيل التحميل حتى التفاعل.
 
-## استبدال التضمينات التفاعلية بنسخة ساكنة
+## Replacing interactive embeds with a static variant (استبدال التضمينات التفاعلية بنسخة ساكنة)
 
 ناقشنا نمط الاستيراد عند التفاعل والتحميل التدرّجي، لكن ماذا عن جعل التضمينات ساكنة بالكامل في حالة الاستخدام هذه؟
 
@@ -301,7 +308,7 @@ Emojipicker: () => import("./Emojipicker"),
 
 على الرغم من أن الاستبدالات الساكنة قد تكون مفيدة للأداء، إلا أنها غالبًا تتطلب عملًا مخصصًا، لذا ضع ذلك في اعتبارك عند تقييم خياراتك.
 
-## الخاتمة
+## Conclusions (الخاتمة)
 
 غالبًا ما يؤثر JavaScript من الطرف الأول في جاهزية التفاعل للصفحات الحديثة على الويب، لكن يمكن غالبًا تأخيره على الشبكة خلف شيفرة غير حرجة من مصادر الطرف الأول أو الثالث تشغل الخيط الرئيسي.
 

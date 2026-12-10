@@ -6,7 +6,7 @@ lang: ar
 title: "تمرين المحاضرة 15 وحلّه: القوة بالاستدعاء الذاتي"
 ---
 
-# المحاضرة 15: **finger exercises (تمرين الإصبع)**
+# Finger Exercises Lecture 15 (التمرين القصير للمحاضرة 15 (Finger Exercises Lecture 15))
 
 المصادر: [السؤال في صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-15-recursion/)، و[ملف الحل الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex15_sol.pdf).
 
@@ -14,13 +14,13 @@ title: "تمرين المحاضرة 15 وحلّه: القوة بالاستدعا
 
 كانت الأسئلة أدناه مستحقة يوم الأربعاء 2 نوفمبر 2022، الساعة 03:00:00 مساءً.
 
-## 1) السؤال 1 من 1
+## 1) Question 1 of 1 (السؤال 1 من 1)
 
 نفّذ الدالة التي تستوفي المواصفات التالية:
 
-- `base`: **Integer (عدد صحيح)** أو **Float (عدد ذو فاصلة عائمة)**.
+- `base`: **Integer (عدد صحيح)** أو **float (عدد ذو فاصلة عائمة)**.
 - `exp`: عدد صحيح أكبر من أو يساوي صفرًا.
-- تُرجع `base` مرفوعًا إلى القوة `exp` باستخدام **Recursion (الاستدعاء الذاتي)**.
+- تُرجع `base` مرفوعًا إلى القوة `exp` باستخدام **recursion (الاستدعاء الذاتي)**.
 - تلميح: **Base case (الحالة الأساسية)** عندما `exp = 0`. وإلا، في **Recursive case (الحالة العودية)**، تُرجع حاصل ضرب `base` في `base` مرفوعًا إلى القوة `exp-1`.
 
 ```python
@@ -49,7 +49,7 @@ print(recur_power(2,5)  # prints 32
 
 لديك عدد غير محدود من محاولات التسليم المتبقية.
 
-## إليك الحل الذي كتبناه
+## **Here is the solution we wrote (إليك الحل الذي كتبناه)**
 
 ```python
 def recur_power(base, exp):
@@ -58,6 +58,6 @@ def recur_power(base, exp):
     return base * recur_power(base, exp - 1)
 ```
 
-## إشعار المصدر الختامي
+## **Closing source notice (إشعار المصدر الختامي)**
 
 MIT OpenCourseWare — <https://ocw.mit.edu>. مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022. لمعلومات الاستشهاد بهذه المواد وشروط الاستخدام: <https://ocw.mit.edu/terms>.

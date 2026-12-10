@@ -1,5 +1,5 @@
 ---
-title: "استعلامات SQL بسيطة"
+title: "Simple SQL Queries (استعلامات SQL بسيطة)"
 lang: ar
 source: https://pgexercises.com/questions/basic/
 ---
@@ -8,7 +8,7 @@ source: https://pgexercises.com/questions/basic/
 
 إن واجهت صعوبة في هذه الأسئلة، فأنصح بشدة بكتاب [Learning SQL](http://shop.oreilly.com/product/9780596007270.do) لـ Alan Beaulieu، فهو كتاب موجز وجيد الكتابة في الموضوع. وإن كنت مهتمًا بأساسيات نظم قواعد البيانات (لا بمجرد كيفية استخدامها)، فابحث أيضًا في كتاب An Introduction to Database Systems لـ C.J. Date.
 
-## 1. استرجاع كل شيء من جدول
+## 1. Retrieve everything from a table (استرجاع كل شيء من جدول)
 
 **السؤال**
 
@@ -38,7 +38,7 @@ select * from cd.facilities;
 
 **تلميح:** يمكن استخدام select * لاسترجاع كل الأعمدة من جدول.
 
-## 2. استرجاع أعمدة محددة من جدول
+## 2. Retrieve specific columns from a table (استرجاع أعمدة محددة من جدول)
 
 **السؤال**
 
@@ -72,7 +72,7 @@ select name, membercost from cd.facilities;
 
 **تلميح:** تتيح لك عبارة select تحديد أسماء الأعمدة التي تريد استرجاعها.
 
-## 3. التحكم في الصفوف المسترجعة
+## 3. Control which rows are retrieved (التحكم في الصفوف المسترجعة)
 
 **السؤال**
 
@@ -98,7 +98,7 @@ select * from cd.facilities where membercost > 0;
 
 **تلميح:** تتيح لك عبارة WHERE تصفية الصفوف التي تريد استرجاعها.
 
-## 4. التحكم في الصفوف المسترجعة — الجزء 2
+## 4. Control which rows are retrieved - part 2 (التحكم في الصفوف المسترجعة — الجزء 2)
 
 **السؤال**
 
@@ -129,7 +129,7 @@ select facid, name, membercost, monthlymaintenance
 
 **تلميح:** تتيح لك عبارة WHERE تصفية الصفوف التي تريد استرجاعها.
 
-## 5. عمليات بحث نصية أساسية
+## 5. Basic string searches (عمليات بحث نصية أساسية)
 
 **السؤال**
 
@@ -158,7 +158,7 @@ select *
 
 **تلميح:** جرّب البحث عن مُعامل LIKE في SQL.
 
-## 6. المطابقة مع قيم محتملة متعددة
+## 6. Matching against multiple possible values (المطابقة مع قيم محتملة متعددة)
 
 **السؤال**
 
@@ -195,7 +195,7 @@ select *
 
 **تلميح:** جرّب البحث عن مُعامل IN في SQL.
 
-## 7. تصنيف النتائج في فئات
+## 7. Classify results into buckets (تصنيف النتائج في فئات)
 
 **السؤال**
 
@@ -231,7 +231,7 @@ select name,
 
 **تلميح:** جرّب البحث عن عبارة CASE في SQL.
 
-## 8. التعامل مع التواريخ
+## 8. Working with dates (التعامل مع التواريخ)
 
 **السؤال**
 
@@ -264,7 +264,7 @@ select memid, surname, firstname, joindate
 
 **تلميح:** ابحث عن صيغة الطابع الزمني (timestamp) في SQL، وتذكّر أنك تستطيع مقارنة التواريخ كثيرًا كما تقارن قيمًا صحيحة.
 
-## 9. إزالة التكرار وترتيب النتائج
+## 9. Removing duplicates, and ordering results (إزالة التكرار وترتيب النتائج)
 
 **السؤال**
 
@@ -298,7 +298,7 @@ limit 10;
 
 **تلميح:** ابحث عن كلمات SQL المفتاحية DISTINCT وORDER BY وLIMIT.
 
-## 10. دمج نتائج استعلامات متعددة
+## 10. Combining results from multiple queries (دمج نتائج استعلامات متعددة)
 
 **السؤال**
 
@@ -357,7 +357,7 @@ select name
 
 **تلميح:** ابحث عن كلمة SQL المفتاحية UNION
 
-## 11. تجميع بسيط
+## 11. Simple aggregation (تجميع بسيط)
 
 **السؤال**
 
@@ -382,7 +382,7 @@ select max(joindate) as latest
 
 **تلميح:** ابحث عن الدالة التجميعية MAX في SQL
 
-## 12. مزيد من التجميع
+## 12. More aggregation (مزيد من التجميع)
 
 **السؤال**
 

@@ -8,7 +8,7 @@ title: "تلميحات الأولوية وتحميل الموارد"
 
 لنتعمّق في كيفية تحميل المتصفحات الحديثة للموارد، وكيف يمكنك التحكّم في تلك العملية لتقديم تطبيقات React فائقة السرعة.
 
-## فهم تحميل المتصفح للموارد
+## How browsers load resources (فهم تحميل المتصفح للموارد)
 
 قبل أن نحسّن، لنفهم كيف يحدّد المتصفح أولويات الموارد:
 
@@ -29,7 +29,7 @@ interface BrowserPrioritySystem {
 // 5. Execute/render as resources arrive
 ```
 
-## تلميحات الأولوية عبر fetchpriority
+## Priority hints with fetchpriority (تلميحات الأولوية عبر fetchpriority)
 
 تتيح لك خاصية `fetchpriority` تجاوز الأولويات الافتراضية للمتصفح:
 
@@ -69,7 +69,7 @@ const OptimizedHero: React.FC = () => {
 };
 ```
 
-### إدارة الأولويات ديناميكيًا
+### Dynamic priority management (إدارة الأولويات ديناميكيًا)
 
 اضبط الأولويات بناءً على سلوك المستخدم:
 
@@ -110,7 +110,7 @@ const AdaptiveImage: React.FC<{ src: string; critical?: boolean }> = ({
 };
 ```
 
-## التحميل المسبق للموارد الحرجة
+## Preloading critical resources (التحميل المسبق للموارد الحرجة)
 
 أخبر المتصفح بالموارد الحرجة قبل أن يكتشفها تلقائيًا. وللاطلاع على واجهات التحميل المسبق الجديدة للموارد في React 19 (`preload` و`preinit` و`prefetchDNS`)، راجع [resource-preloading-apis.md](https://stevekinney.com/courses/react-performance/resource-preloading-apis).
 
@@ -154,7 +154,7 @@ const ResourcePreloader: React.FC = () => {
 };
 ```
 
-### تحميل مسبق ذكي وفق المسارات
+### Route-aware preloading (تحميل مسبق ذكي وفق المسارات)
 
 حمّل الموارد مسبقًا للتنقّل التالي المحتمل:
 
@@ -193,7 +193,7 @@ const useRoutePreloader = () => {
 };
 ```
 
-## الجلب المسبق لـ DNS والاتصال المسبق
+## DNS and connection prefetching (الجلب المسبق لـ DNS والاتصال المسبق)
 
 أنشئ الاتصالات مبكرًا لتقليل زمن الاستجابة:
 
@@ -224,7 +224,7 @@ const ConnectionOptimizer: React.FC = () => {
 };
 ```
 
-### إدارة ذكية للاتصالات
+### Smart connection management (إدارة ذكية للاتصالات)
 
 لا تسبق الاتصال إلا بالنطاقات التي ستستخدمها فعلًا:
 
@@ -279,7 +279,7 @@ const useConnectionManager = () => {
 };
 ```
 
-## الجلب المسبق للتنقّل المستقبلي
+## Prefetching future navigation (الجلب المسبق للتنقّل المستقبلي)
 
 حمّل الموارد للتنقّل المستقبلي المحتمل:
 
@@ -325,7 +325,7 @@ const SmartLink: React.FC<{ href: string }> = ({ href, children }) => {
 };
 ```
 
-### الجلب المسبق عبر Intersection Observer
+### Prefetching on visibility (الجلب المسبق عبر Intersection Observer)
 
 اجلب الموارد مسبقًا حين تصبح الروابط مرئية:
 
@@ -375,7 +375,7 @@ const usePrefetchOnVisible = (enabled: boolean = true) => {
 };
 ```
 
-## التصيير المسبق لتنقّل فوري
+## Prerendering for instant navigation (التصيير المسبق لتنقّل فوري)
 
 صيّر صفحات كاملة مسبقًا لتنقّل فوري:
 
@@ -422,7 +422,7 @@ const usePrerenderPrediction = () => {
 };
 ```
 
-## التحميل المسبق للوحدات مع تقسيم الشيفرة
+## Module preloading with splitting (التحميل المسبق للوحدات مع تقسيم الشيفرة)
 
 حسّن الحزم المقسّمة بالاعتماد على modulepreload:
 
@@ -470,7 +470,7 @@ const webpackConfig = {
 };
 ```
 
-## التكامل مع Resource Timing API
+## Resource Timing API (التكامل مع Resource Timing API)
 
 راقب أثر تلميحات الموارد لديك:
 
@@ -529,7 +529,7 @@ class ResourceTimingMonitor {
 }
 ```
 
-## استراتيجية التحميل التكيّفي
+## An adaptive loading strategy (استراتيجية التحميل التكيّفي)
 
 اضبط استراتيجية التحميل بناءً على الجهاز والشبكة:
 
@@ -617,7 +617,7 @@ const AdaptiveResourceLoader: React.FC = () => {
 };
 ```
 
-## قائمة أفضل الممارسات
+## Best practices checklist (قائمة أفضل الممارسات)
 
 ✅ **استخدم fetchpriority بحكمة:**
 

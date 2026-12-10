@@ -1,5 +1,5 @@
 ---
-title: الاستيراد عند الظهور (Import On Visibility)
+title: "Import On Visibility (الاستيراد عند الظهور)"
 lang: ar
 source: https://www.patterns.dev/vanilla/import-on-visibility/
 ---

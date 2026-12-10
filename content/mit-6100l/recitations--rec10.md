@@ -8,7 +8,7 @@ title: "الجلسة التطبيقية 10: كفاءة البرامج والتع
 
 # **Recitation 10 (الجلسة التطبيقية 10)**
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 المادة الأصلية: ****Ana Bell (آنا بيل)****، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.
 
@@ -20,7 +20,7 @@ title: "الجلسة التطبيقية 10: كفاءة البرامج والتع
 
 **ملاحظة المترجم:** المصدر ملف PDF. في الملف الأصلي مخطّط «Big-O Complexity Chart» لم يُضمَّنا لأنّ الصفحة نصّية، ووُصف محتواهما في موضعيهما. وعوّضت علامات التنصيص المنحنية « “ ” » و« ‘ ’ » وشرطة الطرح « – » بعلامات ASCII حتى تعمل الشيفرة كما كُتبت.
 
-## المحاضرة المرتبطة
+## Related lecture (المحاضرة المرتبطة)
 
 تُرافق هذه الجلسة التطبيقية [المحاضرة 23: أمثلة **Complexity Classes Examples (أصناف التعقيد)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-23-complexity-classes-examples/). ويعرض ملخّصها مراجعةً لكتابة **Writing Efficient Programs (البرامج الكفؤة)** **Complexity (والتعقيد)** **Order of Growth (ورتبة النموّ)**.
 
@@ -31,14 +31,14 @@ title: "الجلسة التطبيقية 10: كفاءة البرامج والتع
 - مسابقة MQ10 يوم الاثنين 12/5.
 - مجموعة المسائل PSET 5 مستحقّة الأربعاء 12/7 الساعة 9 مساءً.
 
-## مراجعة المحاضرة: كتابة البرامج الكفؤة والتعقيد
+## **Lecture recap: writing efficient programs and complexity** (مراجعة المحاضرة: كتابة البرامج الكفؤة والتعقيد)
 
 ### **Writing Efficient Programs (كتابة البرامج الكفؤة)**
 
 - حتى الآن تكلّمنا غالبًا **correctness (عن السلامة)**، لكنّنا نحتاج أيضًا إلى التفكير **efficiency (في الكفاءة)** عند كتابة البرامج.
 - حين نتكلّم عن تحسين الكفاءة، فإنّنا نعني عادةً كتابة البرنامج بطريقة مختلفة بحيث يُنفَّذ أسرع.
 
-### بعض طرق تقييم كفاءة البرامج
+### Some ways to evaluate program efficiency (بعض طرق تقييم كفاءة البرامج)
 
 **1. **timer (بمؤقّت)** وباستعمال وحدة `time`**
 
@@ -118,7 +118,7 @@ print(dt) # print time to run program
 | $O(n^2)$ و$O(n^3)$ إلخ… | **Polynomial (متعدّد الحدود)** | حلقتا `for` متداخلتان |
 | $O(2^n)$ و$O(3^n)$ إلخ… | **exponential (أُسّي)** | محاولة تخمين كلمة مرور من $n$ حرفًا |
 
-### تعقيد دوال بايثون وكائناتها ([Complexity of Python methods/objects](https://wiki.python.org/moin/TimeComplexity))
+### Complexity of Python methods/objects (تعقيد دوال بايثون وكائناتها ([Complexity of Python methods/objects](https://wiki.python.org/moin/TimeComplexity)))
 
 - عمليات ذات **Constant-time operations (زمن ثابت)**:
   - إسناد متغيّر (`x = 1`).

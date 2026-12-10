@@ -6,9 +6,9 @@ lang: ar
 title: "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء"
 ---
 
-# List comprehensions, functions as objects, testing, debugging (قوائم الفهم والدوال ككائنات والاختبار وتصحيح الأخطاء)
+# List comprehensions, functions as objects, testing, debugging (المحاضرة 12: قوائم الفهم (List Comprehensions)، والدوال ككائنات (Functions as Objects)، والاختبار (Testing)، وتصحيح الأخطاء)
 
-## المصادر والنسبة والترخيص
+## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:
 
@@ -23,7 +23,7 @@ title: "المحاضرة 12: قوائم الفهم، والدوال ككائنا
 
 **منهج الترجمة:** عنوان واحد وترجمة عربية لكل شريحة من شرائح الملف الأصلي (47 شريحة)، بما في ذلك الشرائح التي تُبنى فيها الشيفرة خطوةً خطوة. أُبقيت الشيفرة كما هي بالإنجليزية دون تغيير؛ والنصوص التي كانت سطرًا سطرًا (trace) تُنقل إلى جداول قيم. الأشكال (diagrams) والمخططات لم تُضمَّن ولم يُخمَّن مضمونها.
 
-## الشريحة 1: عنوان المحاضرة
+## Slide 1: **list comprehension, functions as objects, testing and debugging** (الشريحة 1: عنوان المحاضرة)
 
 - LIST COMPREHENSION, FUNCTIONS AS OBJECTS, TESTING, DEBUGGING
 - (download slides and .py files to follow along)
@@ -31,10 +31,10 @@ title: "المحاضرة 12: قوائم الفهم، والدوال ككائنا
 
 أي: «قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء»، مع تنويه بأن الشرائح وملفات `.py` متاحة للتنزيل لمتابعة الدرس عمليًا.
 
-## الشريحة 2: section title — **list comprehensions (قوائم الفهم)**
+## Slide 2: **section title: list comprehensions** (الشريحة 2: عنوان القسم — قوائم الفهم)
 شريحة عنوان للقسم الأول من المحاضرة.
 
-## الشريحة 3: **list comprehensions (قوائم الفهم)**
+## Slide 3: **list comprehensions** (الشريحة 3: قوائم الفهم)
 - **applying a function (تطبيق دالة)** على كل عنصر في **sequence (تتابع)**، ثم إنشاء قائمة جديدة بهذه القيم، هو مفهوم شائع.
 - مثال:
 
@@ -55,7 +55,7 @@ def f(L):
 [expression for elem in iterable if test]
 ```
 
-## الشريحة 4: list comprehensions — forma مختصرة بلا شرط
+## Slide 4: **list comprehensions: the short form with no condition (صيغة مختصرة بلا شرط)**
 
 نفس المثال السابق:
 
@@ -73,7 +73,7 @@ def f(L):
 Lnew = [e**2 for e in L]
 ```
 
-## الشريحة 5: list comprehensions — إضافة الاختبار
+## Slide 5: **list comprehensions: adding the test** (الشريحة 5: قوائم الفهم — إضافة الاختبار)
 
 الصيغة الموسَّعة: إنشاء قائمة جديدة بتطبيق دالة على كل عنصر في كائن قابل للتكرار آخر **يحقّق اختبارًا**:
 
@@ -86,7 +86,7 @@ def f(L):
     return Lnew
 ```
 
-## الشريحة 6: list comprehensions — صيغة الاختبار داخل الأقواس
+## Slide 6: **list comprehensions: the test inside the brackets** (الشريحة 6: قوائم الفهم — صيغة الاختبار داخل الأقواس)
 
 لاحظ أن الاختبار انتقل إلى **داخل الأقواس المربّعة**، في نهاية التعبير:
 
@@ -94,14 +94,14 @@ def f(L):
 Lnew = [e**2 for e in L if e%2==0]
 ```
 
-## الشريحة 7: list comprehensions — تذكير الصيغة
+## Slide 7: **list comprehensions: the form again** (الشريحة 7: قوائم الفهم — تذكير الصيغة)
 
 تظهر صيغة الاختصار مرة أخرى إلى جانب الطريقتين الطويلتين (بشرط وبدون شرط):
 
 - `Lnew = [e**2 for e in L]`
 - `Lnew = [e**2 for e in L if e%2==0]`
 
-## الشريحة 8: list comprehensions — المعنى المكافئ كدالة
+## Slide 8: **list comprehensions: the equivalent as a function** (الشريحة 8: قوائم الفهم — المعنى المكافئ كدالة)
 
 هذه الشريحة تعطي **المعنى المكافئ** لقائمة الفهم: أي أنها تعادل استدعاء هذه الدالة، حيث `expression` هي دالة تحسب ذلك التعبير:
 
@@ -127,7 +127,7 @@ def f(expr, old_list, test = lambda x: True):
 # → [[1,1], [3,9]]
 ```
 
-## الشريحة 9: **you try it (جربها بنفسك!)**
+## Slide 9: **you try it** (الشريحة 9: جربها بنفسك!)
 - ما القيمة التي يُعيدها هذا التعبير؟
 
 ```python
@@ -139,10 +139,10 @@ def f(expr, old_list, test = lambda x: True):
   2. الخطوة 2: أي مجموعة جزئية من القيم يستبعدها الشرط؟
   3. الخطوة 3: طبّق الدالة على تلك القيم.
 
-## الشريحة 10: section title — **functions: default parameters (الدوال: المعاملات الافتراضية)**
+## Slide 10: **section title: functions, default parameters** (الشريحة 10: عنوان القسم — الدوال: المعاملات الافتراضية)
 شريحة عنوان للقسم التالي.
 
-## الشريحة 11: **square root with bisection (الجذر التربيعي بالبحث بالتنصيف)**
+## Slide 11: **square root with bisection** (الشريحة 11: الجذر التربيعي بالبحث بالتنصيف)
 نعود إلى دالة الجذر التربيعي بالبحث بالتنصيف التي كتبناها في محاضرات سابقة:
 
 ```python
@@ -162,7 +162,7 @@ def bisection_root(x):
 print(bisection_root(123))
 ```
 
-## الشريحة 12: **another parameter (معامل آخر)**
+## Slide 12: **another parameter** (الشريحة 12: معامل آخر)
 - الدافع: نريد **a more accurate answer (إجابة أدق)**.
 
 ```python
@@ -177,7 +177,7 @@ def bisection_root(x)
   - استخدام `epsilon` خارج الدالة (**global variables (المتغيّرات العامة)** سيّئة).
   - إضافة `epsilon` **argument (كوسيط)** للدالة.
 
-## الشريحة 13: **epsilon as a parameter (epsilon كمعامل)**
+## Slide 13: **epsilon as a parameter** (الشريحة 13: epsilon كمعامل)
 نُضيف `epsilon` إلى قائمة المعاملات:
 
 ```python
@@ -196,7 +196,7 @@ def bisection_root(x, epsilon):
 print(bisection_root(123, 0.01))
 ```
 
-## الشريحة 14: **keyword parameters (المعاملات المسمّاة)** و**default values (القيم الافتراضية)**
+## Slide 14: **keyword parameters and default values** (الشريحة 14: المعاملات المسمّاة (KEYWORD PARAMETERS) والقيم الافتراضية)
 
 ```python
 def bisection_root(x, epsilon)
@@ -210,7 +210,7 @@ def bisection_root(x, epsilon)
 
 الحل: استخدم **keyword parameter (معاملًا مسمّى)** ويُعرف أيضًا بـ**default parameter (المعامل الافتراضي)**.
 
-## الشريحة 15: **epsilon as a keyword parameter (epsilon كمعامل مسمّى)**
+## Slide 15: **epsilon as a keyword parameter** (الشريحة 15: epsilon كمعامل مسمّى)
 ```python
 def bisection_root(x, epsilon=0.01):
     low = 0
@@ -229,7 +229,7 @@ print(bisection_root(123))
 print(bisection_root(123, 0.5))
 ```
 
-## الشريحة 16: **rules for keyword parameters (قواعد المعاملات المسمّاة)**
+## Slide 16: **rules for keyword parameters** (الشريحة 16: قواعد المعاملات المسمّاة)
 - في تعريف الدالة:
   - يجب أن تأتي المعاملات الافتراضية في النهاية: **default parameters must go at the end**.
 
@@ -252,10 +252,10 @@ bisection_root_new(0.001, 123)          # لا خطأ نحوي، لكنه خاط
 
 في الاستدعاء الثاني غير الصحيح، القيمة `0.001` تذهب إلى المعامل `x` لأنها تُعطى **positionally (بالموضع)**، و`123` تذهب إلى `epsilon`، وهو عكس المقصود تمامًا.
 
-## الشريحة 17: section title — **functions returning functions (الدوال التي تُعيد دوالًا)**
+## Slide 17: **section title: functions returning functions** (الشريحة 17: عنوان القسم — الدوال التي تُعيد دوالًا)
 شريحة عنوان للقسم التالي.
 
-## الشريحة 18: **objects in a program (الكائنات داخل البرنامج)**
+## Slide 18: **objects in a program** (الشريحة 18: الكائنات داخل البرنامج)
 تُظهر الشريحة أن في البرنامج أشياء من أنواع مختلفة: **function object (كائن دالة)** باسم `is_even`، و**int object (كائن عدد صحيح)** بقيمة `2` مرتبط بالاسم `r`، وكائن عدد عشري (float object) بقيمة `3.14285714` مرتبط بالاسم `pi`، وقيمتان منطقيّتان (boolean) `False` و`True` مرتبطتان بالاسمين `a` و`b`، وكائن دالة آخر مرتبط بالاسم `my_func`.
 
 والشيفرة التي تُنتج ذلك:
@@ -271,7 +271,7 @@ a = is_even(3)
 b = my_func(4)
 ```
 
-## الشريحة 19: **functions can return functions (الدوال يمكن أن تُعيد دوالًا)**
+## Slide 19: **functions can return functions** (الشريحة 19: الدوال يمكن أن تُعيد دوالًا)
 ```python
 def make_prod(a):
     def g(b):
@@ -290,7 +290,7 @@ print(val)
 
 انتبه إلى الشيفرة `make_prod(2)(3)`: نستدعي `make_prod` أولًا فتحصل على **كائن دالة**، ثم نستدعي هذا الكائن فورًا بالمعامل `3`.
 
-## الشريحة 20: **scope details for way 1 (تفاصيل النطاق للطريقة الأولى)**
+## Slide 20: **scope details for way 1** (الشريحة 20: تفاصيل النطاق للطريقة الأولى)
 ```python
 def make_prod(a):
     def g(b):
@@ -301,17 +301,17 @@ val = make_prod(2)(3)
 print(val)
 ```
 
-## الشريحة 21: scope details for way 1 — النطاق العام
+## Slide 21: **scope details for way 1: the global scope** (الشريحة 21: تفاصيل النطاق للطريقة الأولى — النطاق العام)
 
 الشريحة نفسها، ومعها الرسم الأول: **global scope (النطاق العام)** يحتوي على الكائن `make_prod`، ويحتوي أيضًا على **some code (بعض الشيفرة)** هي `val = make_prod(2)(3)` و`print(val)`.
 
-**ملاحظة المترجم:** الرسم في الشريحة يوضّح عملية استدعاء الدالة و**stack frame (إطار النطاق)** الذي تنشئه؛ النص المستخرَج من الملف لا يحفظ مواضع الأسهم، فوصفنا الشريحة وصفًا لا شكلًا.
+**ملاحظة المترجم:** الرسم في الشريحة يوضّح عملية استدعاء الدالة و**stack frame (إطار المكدّس)** الذي تنشئه؛ النص المستخرَج من الملف لا يحفظ مواضع الأسهم، فوصفنا الشريحة وصفًا لا شكلًا.
 
-## الشريحة 22: scope details for way 1 — نطاق make_prod
+## Slide 22: **scope details for way 1: `make_prod` scope** (الشريحة 22: تفاصيل النطاق للطريقة الأولى — نطاق make_prod)
 
 تظهر في الرسم **make_prod scope (نطاق make_prod)** إلى جانب النطاق العام، وهو الإطار الذي أُنشئ عند تنفيذ `make_prod(2)`.
 
-## الشريحة 23: scope details for way 1 — g مرتبطة داخل نطاق make_prod
+## Slide 23: **scope details for way 1: `g` bound inside `make_prod` scope** (الشريحة 23: تفاصيل النطاق للطريقة الأولى — g مرتبطة داخل نطاق make_prod)
 
 الشريحة نفسها بتفصيل أكثر، وتنصّ على ما يلي:
 
@@ -319,22 +319,22 @@ print(val)
 - ولأن `g` مرتبطة في هذا الإطار، فلا يمكن الوصول إليها بالتقييم داخل الإطار العام.
 - يمكن الوصول إلى `g` فقط **داخل الاستدعاء لـ `make_prod`**، وكل استدعاء يُنشئ نسخة داخلية جديدة من `g`.
 
-## الشريحة 24: scope details for way 1 — استدعاء make_prod(2) يُعيد دالة مجهولة
+## Slide 24: **scope details for way 1: calling `make_prod` ** (الشريحة 24: تفاصيل النطاق للطريقة الأولى — استدعاء make_prod(2) يُعيد دالة مجهولة)
 
 نصّ الشريحة: تقييم `make_prod(2)` قد أعاد **anonymous procedure (procedure مجهولة)**، أي مؤشّرًا إلى شيفرة `g`.
 
-## الشريحة 25: scope details for way 1 — المؤشّر إلى شيفرة g
+## Slide 25: **scope details for way 1: the pointer to `g`'s code** (الشريحة 25: تفاصيل النطاق للطريقة الأولى — المؤشّر إلى شيفرة g)
 
 نصّ الشريحة: «يعيد مؤشّرًا إلى شيفرة `g`» **returns pointer to g code**.
 
-## الشريحة 26: scope details for way 1 — نطاق g
+## Slide 26: **scope details for way 1: `g` scope** (الشريحة 26: تفاصيل النطاق للطريقة الأولى — نطاق g)
 
 الشريحة نفسها، ومعها **g scope (نطاق g)** الذي تظهر فيه `b` بقيمة `3`. وتوجد في الشريحة ملاحظتان مهمّتان:
 
 - كيف تحصل `g` على قيمة `a`؟
 - يستطيع **interpreter (المُفسِّر)** أن يصعد في **hierarchy of frames (تسلسل الإطارات)** ليرى قيمتَي `b` و`a` معًا.
 
-## الشريحة 27: **scope details for way 2 (تفاصيل النطاق للطريقة الثانية)**
+## Slide 27: **scope details for way 2** (الشريحة 27: تفاصيل النطاق للطريقة الثانية)
 نفس الدالة، لكن الاستدعاء مكتوب على خطوتين منفصلتين:
 
 ```python
@@ -350,14 +350,14 @@ print(val)
 
 الفرق الجوهري: في الشريحة `val` صارت الآن تشير إلى نتيجة الاستدعاء الثاني (`doubler(3)`) لا إلى نتيجة الاستدعاء المتسلسل.
 
-## الشريحة 28: scope details for way 2 — بعد `doubler = make_prod(2)`
+## Slide 28: **scope details for way 2: after `doubler = make_prod` ** (الشريحة 28: تفاصيل النطاق للطريقة الثانية — بعد `doubler = make_prod(2)`)
 
 الشريحة نفسها، ومعها الرسم الذي فيه:
 
 - **global scope (النطاق العام)**: فيه `make_prod` و«بعض الشيفرة» واسم `doubler`.
 - **make_prod scope (نطاق make_prod)**: فيه `a` بقيمة `2` وشيفرة `g`.
 
-## الشريحة 29: scope details for way 2 — النطاق العام كاملًا
+## Slide 29: **scope details for way 2: the full global scope** (الشريحة 29: تفاصيل النطاق للطريقة الثانية — النطاق العام كاملًا)
 
 الشريحة نفسها مع توضيح شيفرة النطاق العام كاملة:
 
@@ -367,13 +367,13 @@ val = doubler(3)
 print(val)
 ```
 
-## الشريحة 30: scope details for way 2 — نطاق doubler
+## Slide 30: **scope details for way 2: `doubler` scope** (الشريحة 30: تفاصيل النطاق للطريقة الثانية — نطاق doubler)
 
 الشريحة نفسها، ومعها **doubler scope (نطاق doubler)** الذي تظهر فيه `b` بقيمة `3`، ويظهر فيه أيضًا `val`، ونصّها: «يعيد قيمة» (Returns value).
 
 **ملاحظة المترجم:** الرسم هنا يُظهر أن نطاق الاستدعاء الثاني هو **`doubler`** لا `g`: أي أن الإطار الذي أنشئه `doubler(3)` يحمل اسم الكائن الدالة الذي استُدعي، وهذا ما يفسّر لماذا لا يظهر اسم `g` في الرسم. أما الوصول إلى `a` فيبقى بالتصعيد في تسلسل الإطارات كما في الشريحة 26.
 
-## الشريحة 31: **why bother returning functions? (لماذا نُعيد الدوال أصلًا؟)**
+## Slide 31: **why bother returning functions?** (الشريحة 31: لماذا نُعيد الدوال أصلًا؟)
 - يمكن إعادة كتابة الشيفرة دون إعادة كائنات دوال.
 - **good software design (تصميم برمجيات جيد)**.
 - تبنّي أفكار **decomposition (التفكيك)** **abstraction (والتجريد)**.
@@ -382,10 +382,10 @@ print(val)
   - مثال على **control flow (تدفّق التحكم)**.
   - وسيلة لتحقيق تنفيذ جزئي واستخدام النتيجة في مكان آخر **قبل** إتمام التقييم الكامل.
 
-## الشريحة 32: section title — **testing and debugging (الاختبار وتصحيح الأخطاء)**
+## Slide 32: **section title: testing and debugging** (الشريحة 32: عنوان القسم — الاختبار وتصحيح الأخطاء)
 شريحة عنوان للقسم الأخير.
 
-## الشريحة 33: **three pillars (ثلاثة أعمدة)**: البرمجة الدفاعية، الاختبار/التحقّق، تصحيح الأخطاء
+## Slide 33: **three pillars: defensive programming** (الشريحة 33: ثلاثة أعمدة: البرمجة الدفاعية، الاختبار/التحقّق، تصحيح الأخطاء)
 
 العمود الأول — **defensive programming (البرمجة الدفاعية)**:
 - اكتب **specifications (مواصفات)** للدوال.
@@ -402,7 +402,7 @@ print(val)
 - «لماذا لا يعمل؟»
 - «كيف أصلح برنامجي؟»
 
-## الشريحة 34: **set yourself up for easy testing and debugging (هيّئ نفسك لتسهيل الاختبار وتصحيح الأخطاء)**
+## Slide 34: **set yourself up for easy testing and debugging** (الشريحة 34: هيّئ نفسك لتسهيل الاختبار وتصحيح الأخطاء)
 - ابدأ من الأول: صمّم الشيفرة لتسهّل هذه المرحلة.
 - قسّم البرنامج إلى **modules (وحدات)** يمكن اختبارها وتصحيحها كلٌّ على حدة.
 - وثّق **constraints (القيود)** على الوحدات:
@@ -410,7 +410,7 @@ print(val)
   - ما المخرج الذي تتوقعه؟
 - وثّق **assumptions (الافتراضات)** الكامنة وراء تصميم الشيفرة.
 
-## الشريحة 35: **when are you ready to test? (متى تكون جاهزًا للاختبار؟)**
+## Slide 35: **when are you ready to test?** (الشريحة 35: متى تكون جاهزًا للاختبار؟)
 - تأكّد أن الشيفرة تعمل:
   - أزل **syntax errors (أخطاء الصياغة)**.
   - أزل **static semantic errors (أخطاء المعنى الساكنة)**.
@@ -419,7 +419,7 @@ print(val)
   - مجموعة مدخلات.
   - لكل مدخل، المخرج المتوقّع.
 
-## الشريحة 36: **classes of tests (أصناف الاختبارات)**
+## Slide 36: **classes of tests** (الشريحة 36: أصناف الاختبارات)
 - **unit testing (اختبار الوحدات)**:
   - تحقّق من كل قطعة في البرنامج.
   - اختبار كل دالة على حدة.
@@ -430,7 +430,7 @@ print(val)
   - هل يعمل البرنامج ككل؟
   - عادةً ما نُسرع إلى.package هذا النوع.
 
-## الشريحة 37: **testing approaches (أساليب الاختبار)**
+## Slide 37: **testing approaches** (الشريحة 37: أساليب الاختبار)
 - الحدس بشأن الحدود الطبيعية للمشكلة:
 
 ```python
@@ -448,7 +448,7 @@ def is_bigger(x, y):
 - **glass box testing (الاختبار الصندوق الزجاجي)**:
   - استكشف المسارات عبر الشيفرة.
 
-## الشريحة 38: **black box testing (الاختبار الصندوق الأسود)**
+## Slide 38: **black box testing** (الشريحة 38: الاختبار الصندوق الأسود)
 ```python
 def sqrt(x, eps):
     """ Assumes x, eps floats, x >= 0, eps > 0
@@ -462,7 +462,7 @@ def sqrt(x, eps):
   - ابنِ حالات اختبار في تقسيمات المكان الطبيعية المختلفة.
   - راعِ أيضًا **boundary conditions (حالات الحدّ)**: قوائم فارغة، قائمة بعنصر واحد، أعداد كبيرة، أعداد صغيرة.
 
-## الشريحة 39: black box testing — جدول الحالات
+## Slide 39: **black box testing: the case table** (الشريحة 39: الاختبار الصندوق الأسود — جدول الحالات)
 
 | الحالة | x | eps |
 |---|---|---|
@@ -478,7 +478,7 @@ def sqrt(x, eps):
 
 **ملاحظة المترجم:** أُعيد ترتيب صفوف الجدول لتطابق تسلسل «الحالة» و«x» و«eps»؛ فالنص المستخرَج فصل الأعمدة الثلاثة عن بعضها، وجاء العمود `x` بعد العمود `eps` فيبتل الترتيب.
 
-## الشريحة 40: **glass box testing (الاختبار الصندوق الزجاجي)**
+## Slide 40: **glass box testing** (الشريحة 40: الاختبار الصندوق الزجاجي)
 - استخدم الشيفرة نفسها لتوجيه تصميم حالات الاختبار.
 - يُسمّى **path-complete (كامل المسارات)** إذا اختُبر كل مسار محتمل عبر الشيفرة مرة واحدة على الأقل.
 - ما بعض عيوب هذا النوع من الاختبار؟
@@ -489,7 +489,7 @@ def sqrt(x, eps):
   - حلقات `for`.
   - حلقات `while`.
 
-## الشريحة 41: glass box testing — اختبار كامل المسارات قد يفوّت خطأً
+## Slide 41: **glass box testing: testing every path may fail** (الشريحة 41: الاختبار الصندوق الزجاجي — اختبار كامل المسارات قد يفوّت خطأً)
 
 ```python
 def abs(x):
@@ -506,7 +506,7 @@ def abs(x):
 - لكن `abs(-1)` يُعيد خطأً `-1` بدل `1`.
 - لذلك يجب أن تختبر **boundary cases (حالات الحدّ)** رغم ذلك.
 
-## الشريحة 42: **debugging (تصحيح الأخطاء)**
+## Slide 42: **debugging** (الشريحة 42: تصحيح الأخطاء)
 - بمجرّد أن تكتشف أن شيفرتك لا تعمل بشكل صحيح، تريد أن:
   - **isolate the bug(s) (تعزل الأخطاء)**.
   - **eradicate the bug(s) (تقضي على الأخطاء)**.
@@ -519,7 +519,7 @@ def abs(x):
   - تعليمة `print`.
   - استخدم عقلك، وكن منهجيًا في مطاردتك للخطأ.
 
-## الشريحة 43: **error messages – easy (رسائل الأخطاء — السهلة)**
+## Slide 43: **error messages – easy** (الشريحة 43: رسائل الأخطاء — السهلة)
 - **trying to access beyond the limits of a list (محاولة الوصول إلى ما وراء حدود قائمة)**:
 
 ```python
@@ -564,14 +564,14 @@ print(a)
 
 **ملاحظة المترجم:** الشيفرة أعلاه ناقصة القوس بالعمد، وهذا هو مثال الخطأ الذي تعرضه الشريحة نفسها، فلم أُكمله.
 
-## الشريحة 44: **logic errors - hard (الأخطاء المنطقية — الصعبة)**
+## Slide 44: **logic errors – hard** (الشريحة 44: الأخطاء المنطقية — الصعبة)
 - **think before writing new code (فكّر قبل أن تكتب شيفرة جديدة)**.
 - **draw pictures, take a break (ارسم صورًا، وخذ استراحة)**.
 - اشرح الشيفرة:
   - لشخص آخر.
   - أو لـ**a rubber ducky (بطة مطاطية)**.
 
-## الشريحة 45: **debugging steps (خطوات تصحيح الأخطاء)**
+## Slide 45: **debugging steps** (الشريحة 45: خطوات تصحيح الأخطاء)
 - ادرس شيفرة البرنامج:
   - لا تسأل: ما الخطأ؟
   - اسأل: كيف وصلت إلى هذه النتيجة غير المتوقّعة؟
@@ -582,7 +582,7 @@ print(a)
   - نفّذ **repeatable experiments (تجارب قابلة للتكرار)**.
   - اختر أبسط مدخل للاختبار به.
 
-## الشريحة 46: **print statements (تعليمة print)**
+## Slide 46: **print statements** (الشريحة 46: تعليمة print)
 - طريقة جيدة لاختبار الفرضية.
 - متى نطبع؟
   - عند دخول الدالة.
@@ -592,7 +592,7 @@ print(a)
   - ضع `print` في منتصف الشيفرة.
   - قرّر أين قد يكون الخطأ بحسب القيم.
 
-## الشريحة 47: MIT OpenCourseWare
+## Slide 47: **MIT OpenCourseWare** (الشريحة 47: MIT OpenCourseWare)
 
 شريحة الختام: شعار MIT OpenCourseWare مع الروابط الرسمية:
 

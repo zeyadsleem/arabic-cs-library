@@ -1,5 +1,5 @@
 ---
-title: نمط مزوّد البيانات
+title: "Data Provider Pattern (نمط مزوّد البيانات)"
 lang: ar
 source: https://www.patterns.dev/vue/data-provider/
 ---
@@ -7,7 +7,7 @@ source: https://www.patterns.dev/vue/data-provider/
 
 كما تتيح لنا المكوّنات بلا عرض الاستفادة من نمط مفيد آخر يُعرف بـ**نمط مزوّد البيانات (data provider pattern)**.
 
-## نمط مزوّد البيانات (Data Provider Pattern)
+## Data Provider Pattern (نمط مزوّد البيانات)
 
 نمط مزوّد البيانات هو نمط تصميم (design pattern) يكمّل نمط المكوّنات بلا عرض في Vue، إذ يركّز على توفير البيانات وقدرات إدارة الحالة للمكوّنات *دون preoccupation بكيفية عرض البيانات أو إظهارها*.
 
@@ -26,7 +26,8 @@ source: https://www.patterns.dev/vue/data-provider/
 "setup": "How good are you at Power Point?",
 "punchline": "I Excel at it.",
 "id": 129
-}```
+}
+```
 
 سننشئ أولًا مكوّن مزوّد للبيانات اسمه `DataProvider` يتولّى مسؤولية جلب النكتة من الواجهة البرمجية. وفي قسم `` من المكوّن، سنستورد الدالتين `ref()` و`reactive()` من مكتبة Vue، ونسنِد قيمة عنوان نقطة النهاية إلى ثابت، ونضبط خصائص `data` و`loading` التفاعليّتين لالتقاط البيانات وحالة التحميل لطلب الواجهة البرمجية.
 
@@ -39,7 +40,8 @@ setup: null,
 punchline: null,
 });
 const loading = ref(false);
-</script>```
+</script>
+```
 
 سننشئ بعد ذلك دالة غير متزامنة (async) اسمها `fetchJoke()` مسؤولة عن جلب نكتة من نقطة نهاية الواجهة البرمجية المحدّدة. وستقوم الدالة بما يلي:
 
@@ -69,7 +71,8 @@ data.punchline = responseData.punchline;
 loading.value = false;
 };
 fetchJoke();
-</script>```
+</script>
+```
 
 لاحظ أننا نستدعي الدالة `fetchJoke()` في نهاية قسم ``؟ هذا يضمن جلب النكتة فور عرض مكوّن `DataProvider`.
 
@@ -96,7 +99,8 @@ data.punchline = responseData.punchline;
 loading.value = false;
 };
 fetchJoke();
-</script>```
+</script>
+```
 
 مع اكتمال مكوّن مزوّد البيانات بلا عرض، يمكننا الآن استخدامه في تطبيقنا. وفي مكوّن التطبيق الأب، سنستورد مكوّن `DataProvider` ونضعه داخل القالب.
 
@@ -108,7 +112,8 @@ fetchJoke();
 </template>
 <script setup>
 import DataProvider from "./components/DataProvider.vue";
-</script>```
+</script>
+```
 
 بمجرد عرض مكوّن ``، فإننا نُجري طلبًا إلى نقطة النهاية لجلب نكتة، ويمكننا الوصول إلى قيمتَي `data` و`loading` الخاصتين بالطلب بفضل التوجيه `v-slot`.
 
@@ -126,7 +131,8 @@ import DataProvider from "./components/DataProvider.vue";
 </template>
 <script setup>
 import DataProvider from "./components/DataProvider.vue";
-</script>```
+</script>
+```
 
 عند حفظ تغييراتنا، ستظهر لنا رسالة تحميل قصيرة يتبعها نكتة عشوائية.
 
@@ -155,7 +161,8 @@ import DataProvider from "./components/DataProvider.vue";
 </template>
 <script setup>
 import DataProvider from "./components/DataProvider.vue";
-</script>```
+</script>
+```
 
 في واجهة المستخدم التي عرضناها للتو، نضع الآن ردّ النكتة الطريف داخل عنصر كشف (disclosure element) بفضل عنصري HTML `` و``.
 
@@ -198,7 +205,7 @@ fetchJoke();
 
 [فتح CodeSandbox](https://codesandbox.io/embed/data-provider-1-5s36xn)
 
-## هل يمكننا استخدام دوال التركيب (Composables) بدلًا من ذلك؟
+## Could we instead use Composables? (هل يمكننا استخدام دوال التركيب بدلًا من ذلك؟)
 
 نعم! بدلًا من استخدام نمط مزوّد البيانات، يمكننا ببساطة الاستفادة من دوال التركيب (composables) لاستخراج منطق الجلب إلى دالة قابلة لإعادة الاستخدام.
 
@@ -221,7 +228,8 @@ loading.value = false;
 };
 fetchJoke();
 return { data, loading };
-}```
+}
+```
 
 في نسخ المكوّنات لدينا، يمكننا عندها استيراد دالة التركيب واستخدامها للحصول على بيانات `data` وحالة `loading` لطلب معيّن.
 
@@ -236,7 +244,8 @@ return { data, loading };
 <script setup>
 import { useGetJoke } from "./composables/useGetJoke";
 const { data, loading } = useGetJoke();
-</script>```
+</script>
+```
 
 سيتصرّف تطبيقنا الآن تمامًا كما كان قبله مع مثال مزوّد البيانات الخاص بنا.
 
@@ -260,12 +269,12 @@ const { data, loading } = useGetJoke();
 
 [فتح CodeSandbox](https://codesandbox.io/embed/data-provider-2-s3r847)
 
-يساعد نمط مزوّد البيانات على فصل منطق المكوّن عن عرضه،eby جعل المكوّن الأب يتولّى عرض واجهة المستخدم المناسبة بناءً على البيانات والسلوك المُتاحَين من المكوّن بلا عرض. لكن مع القدرة على إنشاء دوال تركيب قابلة لإعادة الاستخدام في Vue 3، يمكن استخدام دوال التركيب بالمثل في أغلب الحالات التي يمكن أن يُستخدم فيها نمط مزوّد البيانات.
+يساعد نمط مزوّد البيانات على فصل منطق المكوّن عن عرضه، وبذلك جعل المكوّن الأب يتولّى عرض واجهة المستخدم المناسبة بناءً على البيانات والسلوك المُتاحَين من المكوّن بلا عرض. لكن مع القدرة على إنشاء دوال تركيب قابلة لإعادة الاستخدام في Vue 3، يمكن استخدام دوال التركيب بالمثل في أغلب الحالات التي يمكن أن يُستخدم فيها نمط مزوّد البيانات.
 
 وعند المفاضلة بين استخدام نمط مزوّد البيانات أو استخدام دوال التركيب بدلًا منه، نوصي باستخدام دوال التركيب كلما أمكن، لأن ذلك يتجنّب الحاجة إلى عرض نسخة من المكوّن في كل مرة يجب فيها جلب البيانات (وهذا قد يسبب [عبء أداء (performance overhead)](https://vuejs.org/guide/reusability/composables.html#vs-renderless-components)).
 
 إضافةً إلى ذلك، إذا كنت تستخدم أداة إدارة حالة مثل [Pinia](https://pinia.vuejs.org/) لإدارة كيفية توفير البيانات للمكوّنات، فمن المرجّح أن تكون طلبات الواجهة البرمجية لديك موجودة في [actions()](https://pinia.vuejs.org/core-concepts/actions.html#actions) الخاصة بمخزنك (store). ومع وجود نمط إدارة الحالة هذا بالفعل، تصبح الحاجة إلى استخدام نمط مكوّن مزوّد البيانات أقل أهمية.
 
-## مصادر مفيدة
+## Helpful Resources (مصادر مفيدة)
 
 - [المكوّنات بلا عرض | توثيق Vue](https://vuejs.org/guide/components/slots.html#scoped-slots)

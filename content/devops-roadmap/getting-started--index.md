@@ -1,12 +1,12 @@
 ---
-title: "البدء"
+title: "Getting Started (البدء)"
 lang: ar
 source: https://devopsroadmap.io/getting-started
 ---
 
-# البدء
+# Getting Started (البدء)
 
-## قبل أن تبدأ {#before-you-start}
+## Before you start (قبل أن تبدأ) {#before-you-start}
 
 إليك قائمة تحقّق ما قبل البدء:
 
@@ -14,15 +14,15 @@ source: https://devopsroadmap.io/getting-started
 - [انضمّ إلى المجتمع](https://newsletter.devopsroadmap.io/subscribe) للاستفادة من أنشطة مجتمع المشروع، ومنها الإرشاد ونشر الوظائف والاجتماعات عبر الإنترنت وورش العمل ونصائح وحيل المسيرة المهنية وغيرها.
 - [انضمّ إلى مجموعة Telegram](https://t.me/DevOpsHive/985) للتواصل التفاعلي.
 
-## الأسئلة الشائعة {#frequently-asked-questions}
+## Frequently Asked Questions (الأسئلة الشائعة) {#frequently-asked-questions}
 
 احرص على قراءة [صفحة الأسئلة الشائعة](/book/devops-roadmap/general/faq)، فهي تتضمّن معلومات قيّمة كثيرة تحتاجها قبل أن تبدأ (**حقًّا، افعل ذلك!**).
 
-## خطّة التعلّم {#learning-plan}
+## Learning Plan (خطّة التعلّم) {#learning-plan}
 
 تشجّعك خارطة الطريق هذه على التعلّم بالطريقة الأنسب لك. كما تقدّم لك [خطّة تعلّم عامّة](/book/devops-roadmap/general/learning-plan) قد تساعدك على التقدّم في خارطة الطريق (غير أنّ الخطّة قد تختلف [بحسب خلفيتك](/book/devops-roadmap/general/faq#من-الجمهور-المستهدف-لخارطة-الطريق-هذه)).
 
-## كيف تستخدم خارطة الطريق هذه؟ {#how-to-use-this-roadmap}
+## How to use this roadmap? (كيف تستخدم خارطة الطريق هذه؟) {#how-to-use-this-roadmap}
 
 خارطة الطريق هذه `متعدّدة الأنماط` (polymorphic)، أي أنها مصمّمة لتعمل بأوضاع مختلفة بحسب السرعة التي تريد أن تتقدّم بها.
 
@@ -61,7 +61,7 @@ source: https://devopsroadmap.io/getting-started
 
 ومن مزايا الإرشاد أنك ستحصل على إمكانية الوصول إلى لوحة خارطة الطريق، حيث يمكنك الاستفادة من منهجيات Agile مثل Epics وKanban لتنفيذ الخطّة. وسيدمج ذلك سيناريوهات من العالم الحقيقي وأفضل الممارسات التي ستستخدمها في وظيفة حقيقية عند العمل في بيئة Agile.
 
-## فهرس خارطة الطريق {#roadmap-index}
+## Roadmap Index (فهرس خارطة الطريق) {#roadmap-index}
 
 زُر [مشروع HiveBox](/book/devops-roadmap/projects/hivebox) إذا كنت مهتمًّا بالمشروع التطبيقي لـ DevOps **فقط**. تابع إذا كنت تريد خارطة الطريق كاملة.
 

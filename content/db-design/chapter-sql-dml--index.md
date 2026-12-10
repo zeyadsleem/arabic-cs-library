@@ -1,5 +1,5 @@
 ---
-title: "معالجة البيانات في SQL"
+title: "SQL Data Manipulation Language (معالجة البيانات في SQL)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/chapter/chapter-sql-dml/
 ---
@@ -54,7 +54,7 @@ FROM Sales
 WHERE qty >= 20 and qty  <= 50
 ```
 
-# عبارة SELECT
+# SELECT Statement (عبارة SELECT)
 
 ```sql
 SELECT StorID, qty, TitleID
@@ -235,7 +235,7 @@ FROM Books
 GROUP BY type
 ```
 
-## عبارة SELECT مع معيار WHERE
+## SELECT statement with WHERE criteria (عبارة SELECT مع معيار WHERE)
 
 ```sql
 SELECT ‘Total Sales’ = SUM(qty), ‘Average Sales’ = AVG(qty), stor_id
@@ -425,7 +425,7 @@ SELECT AVG (price) AS ‘Average Title Price’
 FROM Books
 ```
 
-## استخدام المحارف البديلة (wildcards) في جملة LIKE
+## Using wildcards in the LIKE clause (استخدام المحارف البديلة في جملة LIKE)
 
 ```sql
 SELECT COUNT(PubID) AS ‘Number of Publishers’
@@ -517,7 +517,7 @@ SELECT DATEDIFF(day, HireDate, ‘Nov 30 1995’)
 FROM Employees
 ```
 
-## عبارة SELECT مع جملة ORDER BY (ترتيب حسب)
+## SELECT statement with ORDER BY clause (عبارة SELECT مع جملة ORDER BY ترتيب حسب)
 
 ```sql
 SELECT Price, (price * 1.1) AS ‘New Price’, title
@@ -589,7 +589,7 @@ RIGHT OUTER JOIN authors ON titleauthor.au_id = authors.au_id
 ORDERY BY au_lname
 ```
 
-## عبارة SELECT مع جملة GROUP BY (تجميع حسب)
+## SELECT statement with GROUP BY clause (عبارة SELECT مع جملة GROUP BY تجميع حسب)
 
 ```sql
 SELECT titleauthor.title_id, authors.au_lname, authors.au_fname
@@ -625,7 +625,7 @@ FROM Authors CROSS JOIN Publishers
 
 وفيما يلي مثال يستخدم العبارة أعلاه.
 
-## المصطلحات الأساسية
+## Key Terms (المصطلحات الأساسية)
 
 - **الدالة التجميعية (aggregate function):** تُعيد قيمًا تلخيصية
 
@@ -670,7 +670,7 @@ FROM Authors CROSS JOIN Publishers
 
 SELECT type AS ‘Type’, MIN(price) AS ‘Minimum Price’ FROM Books WHERE royalty > 10 GROUP BY type
 
-## تمارين
+## Exercises (تمارين)
 
 1. استخدم في الأسئلة 1 إلى 18 قاعدة البيانات النموذجية PUBS التي أنشأتها Microsoft. ولتنزيل النص البرمجي اللازم لتوليد هذه قاعدة البيانات، انتقل إلى الموقع التالي: http://www.microsoft.com/en-ca/download/details.aspx?id=23654.
 2. اعرض قائمة بتواريخ النشر والعناوين (الكتب) التي نُشرت في 2011.
@@ -743,7 +743,7 @@ Show publisher names that do not have any type of book.  Display publisher name 
 
 SELECT type AS ‘Type’, MIN(price) AS ‘Minimum Price’ FROM Books WHERE price is not null GROUP BY type
 
-### استخدام COUNT مع GROUP BY
+### Using COUNT with GROUP BY (استخدام COUNT مع GROUP BY)
 
 يمكننا استخدام COUNT لمعرفة عدد العناصر الموجودة في حاوية. لكن إذا أردنا عد عناصر مختلفة في مجموعات منفصلة، مثل كرات ملونة بألوان مختلفة، فسنستخدم الدالة COUNT مع الأمر GROUP BY.
 
@@ -751,7 +751,7 @@ SELECT type AS ‘Type’, MIN(price) AS ‘Minimum Price’ FROM Books WHERE pr
 
 SELECT COUNT(*) FROM Books GROUP BY type
 
-### استخدام AVG وSUM مع GROUP BY
+### Using AVG and SUM with GROUP BY (استخدام AVG وSUM مع GROUP BY)
 
 يمكننا استخدام الدالة AVG للحصول على متوسط أي مجموعة، وSUM للحصول على المجموع.
 
@@ -767,7 +767,7 @@ SELECT SUM(qty) FROM Books GROUP BY type
 
 SELECT ‘Total Sales’ = SUM(qty), ‘Average Sales’ = AVG(qty), stor_id FROM Sales GROUP BY StorID ORDER BY ‘Total Sales’
 
-## تقييد الصفوف باستخدام HAVING
+## Restricting rows with HAVING (تقييد الصفوف باستخدام HAVING)
 
 يمكن استخدام جملة HAVING لتقييد الصفوف. وهي مشابهة لشرط WHERE، غير أن HAVING يمكن أن تتضمّن الدالة التجميعية (aggregate function)، بينما لا يستطيع WHERE ذلك.
 
@@ -775,7 +775,7 @@ SELECT ‘Total Sales’ = SUM(qty), ‘Average Sales’ = AVG(qty), stor_id FRO
 
 SELECT au_fname AS ‘Author”s First Name’, province as ‘Province’ FROM Authors GROUP BY au_fname, province HAVING province <> ‘BC’
 
-## عبارة INSERT
+## INSERT statement (عبارة INSERT)
 
 تضيف عبارة INSERT صفوفًا إلى جدول. وإضافة إلى ذلك:
 
@@ -815,7 +815,7 @@ INSERT INTO Publishers (PubID, PubName, city, province) VALUES (‘9900’, ‘A
 
 INSERT INTO jobs VALUES (‘DBA’, 100, 175)
 
-### إدراج قيم محدَّدة في عمود IDENTITY
+### Inserting specific values into an IDENTITY column (إدراج قيم محدَّدة في عمود IDENTITY)
 
 لا يمكن افتراضيًا إدراج البيانات مباشرة في عمود IDENTITY؛ لكن إذا حُذف صف بالخطأ، أو إذا كانت هناك فجوات في قيم عمود IDENTITY، فيمكنك إدراج صف مع تحديد قيمة عمود IDENTITY.
 
@@ -825,7 +825,7 @@ INSERT INTO jobs VALUES (‘DBA’, 100, 175)
 
 SET IDENTITY_INSERT jobs ON INSERT INTO jobs (job_id, job_desc, min_lvl, max_lvl) VALUES (19, ’DBA2’, 100, 175) SET IDENTITY_INSERT jobs OFF
 
-### إدراج الصفوف بعبارة SELECT
+### Inserting rows with a SELECT statement (إدراج الصفوف بعبارة SELECT)
 
 نحتاج أحيانًا إلى إنشاء جدول مؤقت صغير من جدول كبير. ولهذا، يمكننا إدراج صفوف بعبارة SELECT. وعند استخدام هذا الأمر، لا يوجد تحقق من التفرّد. ونتيجة لذلك، قد توجد صفوف كثيرة لها القيمة pub_id نفسها في المثال أدناه.
 
@@ -841,7 +841,7 @@ INSERT tmpPublishers (pub_id, pub_name) SELECT PubID, PubName FROM Publishers
 
 INSERT tmpPublishers (PubID, PubName, city, province, country) SELECT PubID, PubName, city, province, ‘Canada’ FROM Publishers
 
-## عبارة UPDATE
+## UPDATE statement (عبارة UPDATE)
 
 تغيّر عبارة UPDATE البيانات في الصفوف القائمة، سواء بإضافة بيانات جديدة أو بتعديل بيانات قائمة.
 
@@ -853,13 +853,13 @@ UPDATE Publishers SET country = ‘Canada’
 
 UPDATE roysched SET royalty = royalty + (royalty * .10) WHERE royalty BETWEEN 10 and 20
 
-### تضمين استعلامات فرعية (subqueries) في عبارة UPDATE
+### Including subqueries in an UPDATE statement (تضمين استعلامات فرعية في عبارة UPDATE)
 
 يُرقّى الموظفون من جدول Employees الذين وظّفهم الناشر عام 2010 إلى أعلى مستوى وظيفي لنوع وظيفتهم. وهذا هو ما ستبدو عليه عبارة UPDATE.
 
 UPDATE Employees SET job_lvl = (SELECT max_lvl FROM jobs WHERE employee.job_id = jobs.job_id) WHERE DATEPART(year, employee.hire_date) = 2010
 
-## عبارة DELETE
+## DELETE statement (عبارة DELETE)
 
 تزيل عبارة DELETE الصفوف من مجموعة سجلات. وتُسمّي DELETE الجدول أو العرض الذي يحوي الصفوف التي ستُحذف، ولا يمكن سرد أكثر من جدول أو صف واحد في الوقت نفسه. وWHERE هي عبارة WHERE اعتيادية تحدّ من الحذف إلى السجلات المحدَّدة.
 
@@ -886,7 +886,7 @@ DELETE FROM Sales WHERE stor_id = ‘6380’
 
 DELETE FROM Sales WHERE title_id IN (SELECT title_id FROM Books WHERE type = ‘mod_cook’)
 
-# الدوال المدمجة (built-in functions)
+# Built-in Functions (الدوال المدمجة)
 
 توجد في SQL Server دوال مدمجة (built-in functions) كثيرة، مثل:
 
@@ -900,7 +900,7 @@ DELETE FROM Sales WHERE title_id IN (SELECT title_id FROM Books WHERE type = ‘
 
 فيما يلي أوصاف تفصيلية وأمثلة للدوال الأربع الأولى.
 
-## الدوال التجميعية (aggregate functions)
+## Aggregate functions (الدوال التجميعية)
 
 تنفّذ الدوال التجميعية حسابًا على مجموعة من القيم وتُعيد قيمة واحدة، أي قيمة ملخَّصة. ويسرد الجدول 16.4 هذه الدوال.
 
@@ -945,7 +945,7 @@ SELECT MIN (price) FROM Books
 
 SELECT SUM(discount) AS ‘Total Discounts’ FROM Discounts
 
-## دالة التحويل (conversion function)
+## Conversion function (دالة التحويل)
 
 تحوّل دالة التحويل نوع بيانات إلى نوع آخر.
 
@@ -957,7 +957,7 @@ SELECT CONVERT(int, 10.6496) SELECT title_id, price FROM Books WHERE CONVERT(cha
 
 SELECT title_id, CONVERT(char(4), ytd_sales) as ‘Sales’ FROM Books WHERE type LIKE ‘%cook’
 
-## دالة التاريخ (date function)
+## Date function (دالة التاريخ)
 
 تُنتج دالة التاريخ تاريخًا بإضافة فاصل زمني (interval) إلى تاريخ محدَّد. والنتيجة هي قيمة datetime تساوي التاريخ زائد عدد أجزاء التاريخ. وإذا كانت معامل التاريخ من نوع smalldatetime، فستكون النتيجة أيضًا من نوع smalldatetime.
 
@@ -991,13 +991,13 @@ SELECT DATEDIFF(day, HireDate, ‘Nov 30 1995’) FROM Employees
 
 الجدول 16.5. اختصارات أجزاء التاريخ وقيمها.
 
-## الدوال الرياضية (mathematical functions)
+## Mathematical functions (الدوال الرياضية)
 
 تنفّذ الدوال الرياضية عمليات على البيانات الرقمية. ويعرض المثال التالي السعر الحالي لكل كتاب باعته الناشر، وكيف سيكون السعر لو زادت جميع الأسعار بنسبة 10%.
 
 SELECT Price, (price * 1.1) AS ‘New Price’, title FROM Books SELECT ‘Square Root’ = SQRT(81) SELECT ‘Rounded‘ = ROUND(4567.9876,2) SELECT FLOOR (123.45)
 
-# ضمّ الجداول (joining tables)
+# Joining Tables (ضمّ الجداول)
 
 ضمّ جدولين أو أكثر هو عملية مقارنة البيانات في الأعمدة المحدَّدة واستخدام نتائج المقارنة لتكوين جدول جديد من الصفوف المؤهلة. وعبارة الضمّ (join):
 
@@ -1007,7 +1007,7 @@ SELECT Price, (price * 1.1) AS ‘New Price’, title FROM Books SELECT ‘Squar
 
 وعلى رغم أن المقارنة تكون عادةً بالتساوي – أي بقيم متطابقة تماماً – فإنه يمكن أيضاً تحديد أنواع أخرى من عمليات الضمّ. وفيما يلي وصف لجميع عمليات الضمّ المختلفة، مثل الضمّ الخارجي الأيسر (left outer join) والأيمن (right outer join) والمتقاطع (cross join).
 
-## الضمّ الداخلي (inner join)
+## Inner join (الضمّ الداخلي)
 
 يربط الضمّ الداخلي جدولين على عمود لهما نوع البيانات نفسه. ولا تُعاد إلا الصفوف التي تتطابق فيها قيم العمودين؛ أما الصفوف غير المتطابقة فتُهمَل.
 
@@ -1019,7 +1019,7 @@ SELECT jobs.job_id, job_desc FROM jobs INNER JOIN Employees ON employee.job_id =
 
 SELECT authors.au_fname, authors.au_lname, books.royalty, title FROM authorsINNER JOIN titleauthor ON authors.au_id=titleauthor.au_id INNER JOIN books ON titleauthor.title_id=books.title_id GROUP BY authors.au_lname, authors.au_fname, title, title.royalty ORDER BY authors.au_lname
 
-## الضمّ الخارجي الأيسر (left outer join)
+## Left outer join (الضمّ الخارجي الأيسر)
 
 يحدد الضمّ الخارجي الأيسر أن جميع الصفوف الخارجية اليسرى ستُعاد. وتُدرَج في مجموعة النتائج جميع الصفوف من الجدول الأيسر التي لم تستوفِ الشرط المحدَّد، وتضبط أعمدة الإخراج من الجدول الآخر على NULL.
 
@@ -1031,7 +1031,7 @@ SELECT publishers.pub_name, books.title FROM Publishers LEFT OUTER JOIN Books On
 
 SELECT publishers.pub_name, books.title FROM Publishers, Books WHERE publishers.pub_id *= books.pub_id
 
-## الضمّ الخارجي الأيمن (right outer join)
+## Right outer join (الضمّ الخارجي الأيمن)
 
 يشمل الضمّ الخارجي الأيمن في مجموعة نتائجه جميع الصفوف من الجدول الأيمن التي لم تستوفِ الشرط المحدّد. وتضبط أعمدة الإخراج المقابلة للجدول الآخر على NULL.
 
@@ -1043,7 +1043,7 @@ SELECT titleauthor.title_id, authors.au_lname, authors.au_fname FROM titleauthor
 
 SELECT titleauthor.title_id, authors.au_lname, authors.au_fname FROM titleauthor, authors WHERE titleauthor.au_id =* authors.au_id ORDERY BY au_lname
 
-## الضمّ الخارجي الكامل (full outer join)
+## Full outer join (الضمّ الخارجي الكامل)
 
 يحدد الضمّ الخارجي الكامل أنه إذا لم يطابق صف من أي من الجدولين معايير الاختيار، فإن الصف يُدرَج في مجموعة النتائج، وتضبط أعمدة الإخراج فيه المقابلة للجدول الآخر على NULL.
 
@@ -1051,7 +1051,7 @@ SELECT titleauthor.title_id, authors.au_lname, authors.au_fname FROM titleauthor
 
 SELECT books.title, publishers.pub_name, publishers.province FROM Publishers FULL OUTER JOIN Books ON books.pub_id = publishers.pub_id WHERE (publishers.province <> “BC” and publishers.province <> “ON”) ORDER BY books.title_id
 
-## الضمّ المتقاطع (cross join)
+## Cross join (الضمّ المتقاطع)
 
 الضمّ المتقاطع هو حاصل ضرب يجمع جدولين. وتعيد هذه العملية الضمّ نفس الصفوف التي لو لم تُحدَّد جملة WHERE. فمثلًا:
 

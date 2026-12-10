@@ -1,10 +1,10 @@
 ---
-title: "ملاحظات الإصدار"
+title: "Release Notes (ملاحظات الإصدار)"
 lang: ar
 source: https://www.poritz.net/jonathan/share/owoc/
 ---
 
-# ملاحظات الإصدار
+# Release Notes (ملاحظات الإصدار)
 
 **Jonathan A. Poritz**
 

@@ -1,12 +1,12 @@
 ---
-title: "التحوّل - إتمام البنية"
+title: "Module 5: Transform - Finishing the Structure (التحوّل - إتمام البنية)"
 lang: ar
 source: https://devopsroadmap.io/foundations/module-05
 ---
 
-# التحوّل - إتمام البنية
+# Module 5: Transform - Finishing the Structure (التحوّل - إتمام البنية)
 
-## نظرة عامة على الوحدة {#module-overview}
+## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - صقل الأهداف والمتطلّبات.
 - دمج الشيفرة مع الأنظمة الخارجية وكتابة اختبارات التكامل.
@@ -18,13 +18,13 @@ source: https://devopsroadmap.io/foundations/module-05
 التخطيط (12.5%)، البرمجة (25%)، البنية التحتية (25%)، الحاويات (12.5%)، الرصد (12.5%)، التسليم المستمر (CD) (12.5%)
 :::
 
-## 5.1 التخطيط - صقل الأهداف والمتطلّبات {#51-planning---refine-the-goals-and-requirements}
+## 5.1 Planning - Refine the Goals and Requirements (التخطيط - صقل الأهداف والمتطلّبات) {#51-planning---refine-the-goals-and-requirements}
 
-### الجمهور {#51-audience}
+### Audience (الجمهور) {#51-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#51-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#51-what-you-need-to-know}
 
 - في هذه المرحلة، ينبغي أن يكون لديك [مشروع عامل](/book/devops-roadmap/projects/hivebox). قد لا يكون مثاليًّا لكنه جيّد بما يكفي كبداية. والآن حان وقت بدء صقله.
 - أوّلًا وقبل كل شيء، تحتاج إلى الموازنة مع أهداف العمل. هل ما زال المشروع ذا صلة؟ وهل غيّر العمل اتجاهه بما يستلزم تغييرات على الجانب التقني؟ ضمان توافق الأهداف والمتطلّبات مع العمل يعني فهم سياق العمل ومتطلّبات السوق وكيف يمكنك، كمهندس DevOps، أن تحقّق قيمة للشركة.
@@ -33,18 +33,18 @@ source: https://devopsroadmap.io/foundations/module-05
 - من الآن فصاعدًا، تحتاج إلى البدء في بناء حلقات تغذية راجعة مستمرة. وقد تكون بسيطة البنية، مثل اجتماعات دورية مع فرق مختلفة. وسنغطّي هذا الموضوع بالتفصيل في الوحدة التالية.
 - بشكل عام، ينبغي اعتبار التخطيط هدفًا متحرّكًا. وينبغي تكرار الأهداف دائمًا لضمان تلبيتها للمتطلّبات.
 
-### المصادر {#51-resources}
+### Resources (المصادر) {#51-resources}
 
 - [دليل صقل قائمة المهام المتراكمة: كيف ومتى ونصائح للنجاح - Atlassian](https://www.atlassian.com/agile/scrum/backlog-refinement)
 - [5 استراتيجيات لصقل قائمة مهام المنتج المتراكمة - Scrum.org](https://www.scrum.org/resources/blog/5-strategies-product-backlog-refinement)
 
-## 5.2 البرمجة - العمل مع الأنظمة الخارجية {#52-code---working-with-external-systems}
+## 5.2 Code - Working with External Systems (البرمجة - العمل مع الأنظمة الخارجية) {#52-code---working-with-external-systems}
 
-### الجمهور {#52-audience}
+### Audience (الجمهور) {#52-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#52-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#52-what-you-need-to-know}
 
 - بصفتك مهندس DevOps، ستعمل مع أنظمة خارجية أو تدمجها باستخدام شيفرة أو أدوات. وقد تكون هذه الأنظمة الخارجية واجهات برمجية خارجية (third-party APIs) أو قواعد بيانات أو خدمات سحابية أو خدمات مصغّرة (microservices).
 - ستستخدم في الغالب واجهات REST API للتفاعل مع هذه الخدمات، لكن هناك طرقًا كثيرة للتواصل مع تلك الأنظمة وفقًا لكل حالة استخدام.
@@ -56,18 +56,18 @@ source: https://devopsroadmap.io/foundations/module-05
   - استخدم دائمًا اتصالًا آمنًا مع الأنظمة الخارجية حتى لو كانت حالة الاستخدام بسيطة.
   - ليس كل اتصال بحاجة إلى أن يكون متزامنًا؛ يمكنك استخدام تواصل غير متزامن (async) عبر طوابير الرسائل (message queues) للتعامل مع التأخّر والزمن المستغرق تحت الضغط.
 
-### المصادر {#52-resources}
+### Resources (المصادر) {#52-resources}
 
 - [تكامل الأنظمة: الأنواع والمقاربات وخطوات التنفيذ - AltexSoft](https://www.altexsoft.com/blog/system-integration/)
 - [تكامل الأنظمة مقابل تطوير البرمجيات - Budibase](https://budibase.com/blog/app-building/system-integration-vs-software-development/)
 
-## 5.3 البرمجة - كتابة اختبارات التكامل {#53-code---writing-integration-tests}
+## 5.3 Code - Writing Integration Tests (البرمجة - كتابة اختبارات التكامل) {#53-code---writing-integration-tests}
 
-### الجمهور {#53-audience}
+### Audience (الجمهور) {#53-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#53-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#53-what-you-need-to-know}
 
 - المستوى الثاني من الاختبارات هو `اختبار التكامل` (Integration Test). ودوره الأساسي هو ضمان أن تعمل مكوّنات أو وحدات نظامك المختلفة جيدًا معًا. ولكي تحصل على اختبار تكامل جيّد، عليك تذكّر بضع نقاط.
 - كالمعتاد، ابدأ باختبارات أساسية، ثم وسّع سيناريوهات الاختبار تدريجيًّا.
@@ -81,18 +81,18 @@ source: https://devopsroadmap.io/foundations/module-05
 - تذكّر الخدمات الخارجية (واجهات خارجية) عند كتابة اختبارات التكامل. استخدم بيئات تجريبية (sandbox) أو اختبارية تقدّمها هذه الخدمات، أو حاكِها ببدائل API (API stubs) (راجع القسم السابق عن [العمل مع الأنظمة الخارجية](#52-code---working-with-external-systems)).
 - افتراضيًّا، ينبغي أن تُدمج الاختبارات مع خطوط أنابيب CI/CD وتُشغَّل تلقائيًّا بعد كل التزام أو قبل الدمج. لكن فكّر أيضًا في توفير طريقة سهلة لتشغيلها محليًّا.
 
-### المصادر {#53-resources}
+### Resources (المصادر) {#53-resources}
 
 - [ما هو اختبار التكامل - BrowserStack](https://www.browserstack.com/guide/integration-testing)
 - [الدليل الكامل لاختبار التكامل - HubSpot](https://blog.hubspot.com/marketing/integration-testing)
 
-## 5.4 البنية التحتية - البنية التحتية كشيفرة وإدارة الإعدادات {#54-infrastructure---infrastructure-as-code-and-configuration-management}
+## 5.4 Infrastructure - Infrastructure as Code and Configuration Management (البنية التحتية - البنية التحتية كشيفرة وإدارة الإعدادات) {#54-infrastructure---infrastructure-as-code-and-configuration-management}
 
-### الجمهور {#54-audience}
+### Audience (الجمهور) {#54-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#54-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#54-what-you-need-to-know}
 
 - بصفتك مهندس DevOps، ستسمع (وتستخدم) مصطلح "البنية التحتية كشيفرة" (Infrastructure as Code - IaC) كثيرًا. ولهذا سبب وجيه، إذ يُعتبر أحد جوهر DevOps. وستسمع أيضًا عن أدوات مثل [Terraform](https://www.terraform.io/) و[Crossplane](https://www.crossplane.io/) و[Pulumi](https://www.pulumi.com/).
 - بعبارات بسيطة، تتيح لك البنية التحتية كشيفرة إدارة موارد البنية التحتية (الخوادم والشبكات والتخزين) وتوفيرها باستخدام مقاربة شبيهة بالشيفرة، تتّخذ أشكالًا مختلفة.
@@ -106,18 +106,18 @@ source: https://devopsroadmap.io/foundations/module-05
 - في كل الحالات، لا يُوصى باستخدام سكربتات أمرية (imperative) بأي لغة (Bash أو Python وغيرها)؛ فهذه ليست البنية التحتية كشيفرة المثالية وستؤذيك بشدّة مستقبلًا عندما تحاول أتمتة البنية التحتية كشيفرة عبر GitOps (سيُغطّى ذلك في الوحدات التالية).
 - أخيرًا، في عصر الحاويات الحالي، أصبحت أدوات إدارة الإعدادات مثل Ansible وSaltStack تُستخدم أقلّ وأقلّ لصالح منظومة الحاويات. ولن نغطّيها في خارطة الطريق هذه؛ تعلّم إحداها عند حاجتك إليها (يُوصى بشدّة بـ Ansible).
 
-### المصادر {#54-resources}
+### Resources (المصادر) {#54-resources}
 
 - [ما هي البنية التحتية كشيفرة؟ - IaC مشروحة - AWS](https://aws.amazon.com/what-is/iac/)
 - [ما هي البنية التحتية كشيفرة مع Terraform؟ | HashiCorp](https://developer.hashicorp.com/terraform/tutorials/aws-get-started/infrastructure-as-code)
 
-## 5.5 البنية التحتية - أساسيات Terraform {#55-infrastructure---terraform-essentials}
+## 5.5 Infrastructure - Terraform Essentials (البنية التحتية - أساسيات Terraform) {#55-infrastructure---terraform-essentials}
 
-### الجمهور {#55-audience}
+### Audience (الجمهور) {#55-audience}
 
 **الجمهور المستهدف:** أدوار DevOps
 
-### ما تحتاج إلى معرفته {#55-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#55-what-you-need-to-know}
 
 - Terraform من اللاعبين الرئيسيين في سوق البنية التحتية كشيفرة. ويمكن القول إنه أكثر أدوات IaC شيوعًا مع دعم السحابات المتعدّدة (multi-cloud).
 - يُعرف Terraform بما يلي:
@@ -132,19 +132,19 @@ source: https://devopsroadmap.io/foundations/module-05
 - تذكّر تطبيق أفضل ممارسات Terraform وفرضها في خطوط أنابيب CI، مثل التحقّق من صحة شيفرة Terraform وتنسيقها وفحصها وتأمينها.
 - Terraform موضوع كبير، لكن هذه نقطة البداية. وكالمعتاد، ابدأ صغيرًا وتوسّع.
 
-### المصادر {#55-resources}
+### Resources (المصادر) {#55-resources}
 
 - [درس Terraform – البدء مع Terraform - Spacelift](https://spacelift.io/blog/terraform-tutorial)
 - [درس Terraform للمبتدئين مع مختبرات: دليل كامل خطوة بخطوة! - KodeKloud](https://www.youtube.com/watch?v=YcJ9IeukJL8)
 - [تحقّق من صحة ونسّق وافحص وأمّن واختبر بنية Terraform التحتية كشيفرة - Ahmed AbouZaid](https://tech.aabouzaid.com/2020/04/validate-format-lint-and-test-terraform-iac-ci.html)
 
-## 5.6 الحاويات - إدارة إعدادات Kubernetes {#56-containers---kubernetes-configuration-management}
+## 5.6 Containers - Kubernetes Configuration Management (الحاويات - إدارة إعدادات Kubernetes) {#56-containers---kubernetes-configuration-management}
 
-### الجمهور {#56-audience}
+### Audience (الجمهور) {#56-audience}
 
 **الجمهور المستهدف:** أدوار DevOps
 
-### ما تحتاج إلى معرفته {#56-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#56-what-you-need-to-know}
 
 - مع نموّ منظومة الحاويات، أصبح Kubernetes هو المنصّة الجديدة. ومن ثمّ، متى أصبح لديك عنقود Kubernetes يعمل، ينبغي أن تفعل كل شيء بالطريقة التي يريدها Kubernetes.
 - هناك أدوات كثيرة لإدارة إعدادات Kubernetes، لكن أشهرها:
@@ -154,20 +154,20 @@ source: https://devopsroadmap.io/foundations/module-05
 - ستستخدم على الأرجح أكثر من أداة لإدارة إعدادات Kubernetes.
 - تذكّر دائمًا أنّ إعدادات Kubernetes ما زالت بنية تحتية كشيفرة، وينبغي أن تتّبع الممارسات نفسها المذكورة في الأقسام السابقة، مثل استخدام مقاربة تصريحية وإبقاء الأتمتة في الحسبان دائمًا، حتى لو لم تستخدم أي أتمتة بعد.
 
-### المصادر {#56-resources}
+### Resources (المصادر) {#56-resources}
 
 - [إدارة إعدادات التطبيقات في Kubernetes - Giant Swarm](https://www.giantswarm.io/blog/application-configuration-management-in-kubernetes/)
 - [إدارة موارد Kubernetes عبر Kustomize - INNOQ](https://www.innoq.com/en/blog/2022/04/kustomize-introduction/)
 - [مقدمة إلى Helm - وثائق Helm](https://helm.sh/docs/intro/)
 - [3 طرق لتخصيص مخططات Helm الجاهزة عبر Kustomize - Ahmed AbouZaid](https://tech.aabouzaid.com/2020/09/3-ways-to-customize-off-the-shelf-helm-charts-with-kustomize-kubernetes.html)
 
-## 5.7 الرصد - أنظمة تجميع السجلات {#57-observability---log-aggregation-systems}
+## 5.7 Observability - Log Aggregation Systems (الرصد - أنظمة تجميع السجلات) {#57-observability---log-aggregation-systems}
 
-### الجمهور {#57-audience}
+### Audience (الجمهور) {#57-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#57-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#57-what-you-need-to-know}
 
 - التسجيل هو الركيزة الثانية للرصد (`السجلات` و`المقاييس` و`التتبّعات`). وكما ذُكر آنفًا، كلّ واحدة تعمل بشكل مختلف وتخدم غرضًا مختلفًا.
 - مع تزايد تعقيد البنية التحتية الحديثة، صار من الضروري وجود نظام تسجيل مركزي لمراقبة الأنظمة قيد التشغيل وتحليلها.
@@ -185,19 +185,19 @@ source: https://devopsroadmap.io/foundations/module-05
   - التقط السجلات ذات الصلة فقط؛ وإلا فستنتهي بمستنقع سجلات. وهذا سيقلّل التكاليف ويجعل البحث في السجلات أكثر كفاءة.
 - هناك حلول تسجيل كثيرة في السوق، لكن إن كان لديك الخيار، فالتزم بخدمة تسجيل مزوّد السحابة أو [Grafana Loki](https://grafana.com/oss/loki/).
 
-### المصادر {#57-resources}
+### Resources (المصادر) {#57-resources}
 
 - [ركائز الرصد الثلاث - Sematext](https://sematext.com/glossary/three-pillars-of-observability/)
 - [تجميع السجلات: كل ما تحتاج إلى معرفته لتجميع بيانات السجلات - Splunk](https://www.splunk.com/en_us/blog/learn/log-aggregation.html)
 - [ما هي أنواع البيانات غير المنظّمة والمنظّمة وشبه المنظّمة؟ - Matillion](https://www.matillion.com/blog/what-are-unstructured-structured-and-semi-structured-data-types)
 
-## 5.8 التسليم المستمر - أفضل ممارسات CD {#58-continuous-delivery---cd-best-practices}
+## 5.8 Continuous Delivery - CD Best Practices (التسليم المستمر - أفضل ممارسات CD) {#58-continuous-delivery---cd-best-practices}
 
-### الجمهور {#58-audience}
+### Audience (الجمهور) {#58-audience}
 
 **الجمهور المستهدف:** أدوار DevOps وأدوار البرمجيات
 
-### ما تحتاج إلى معرفته {#58-what-you-need-to-know}
+### What you need to know (ما تحتاج إلى معرفته) {#58-what-you-need-to-know}
 
 - كما ذُكر سابقًا، قد يشير `CD` إلى أمرين مختلفين: `التسليم المستمر` (Continuous Delivery) و`النشر المستمر` (Continuous Deployment). وهما يُستخدمان عادةً بالتبادل، لكنهما في الواقع مرحلتان متميّزتان.
 - نغطّي هنا `التسليم` فقط (سيُغطّى النشر المستمر في الوحدة التالية)، حيث تُجهَّز تغييرات الشيفرة تلقائيًّا للنشر إلى بيئات متعدّدة، وخاصة الإنتاج إن كانت خدمة أو العلن إن كانت حزمة (artifact).
@@ -211,17 +211,17 @@ source: https://devopsroadmap.io/foundations/module-05
 - تذكّر دائمًا أنّ التسليم المستمر يتعلّق بالتعلّم المستمر وتحسين سرعة وجودة وموثوقية عملية تسليم برمجياتك.
 - عادةً، ستستخدم حلّ التكامل المستمر نفسه للتسليم المستمر، فالتزم بـ GitHub Actions لذلك (لكن للنشر المستمر سيُستخدم حلّ آخر في الوحدة التالية).
 
-### المصادر {#58-resources}
+### Resources (المصادر) {#58-resources}
 
 - [كيف تواكب أفضل ممارسات CI/CD - أفضل ممارسات التسليم المستمر - GitLab](https://about.gitlab.com/blog/2022/02/03/how-to-keep-up-with-ci-cd-best-practices/#continuous-delivery-best-practices)
 - [ما هو التسليم المستمر؟ الأدوات وأفضل الممارسات - XenonStack](https://www.xenonstack.com/insights/what-is-continuous-delivery)
 
-## اختبار {#quiz}
+## Quiz (اختبار) {#quiz}
 
-## التطبيق العملي {#hands-on}
+## Hands-on (التطبيق العملي) {#hands-on}
 
 اتّبع التعليمات في [المرحلة 5 من مشروع HiveBox](/book/devops-roadmap/projects/hivebox#phase-5).
 
-## أسئلة المقابلات {#interview-questions}
+## Interview Questions (أسئلة المقابلات) {#interview-questions}
 
 راجع أسئلة المقابلة المتعلّقة بـ [الوحدة 5](/book/devops-roadmap/interview/common-questions#module-5).

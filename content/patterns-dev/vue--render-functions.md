@@ -1,5 +1,5 @@
 ---
-title: دوال العرض
+title: "Render functions (دوال العرض)"
 lang: ar
 source: https://www.patterns.dev/vue/render-functions/
 ---
@@ -11,7 +11,7 @@ source: https://www.patterns.dev/vue/render-functions/
 
 باستخدام دوال العرض، فإننا نتخطّى خطوة الترجمة التي يقوم بها Vue لترجمة قوالبنا، ونتمكّن من بناء قوالب مكوّناتنا بمساعدة JavaScript البرمجية.
 
-## لكن لماذا؟
+## But why? (لكن لماذا؟)
 
 تدخل دوال العرض إلى الصورة عندما نحتاج إلى مستوى أعلى من التخصيص والمرونة ليسهل تحقيقه بصيغة القوالب المعيارية. قد يبدو هذا غير بديهي في البداية، ولا سيما بالنظر إلى تركيز Vue على بساطة نظام القوالب وقابليته للقراءة. باختصار، قد تفضّل استخدام دوال العرض:
 
@@ -21,7 +21,7 @@ source: https://www.patterns.dev/vue/render-functions/
 
 خارج هذه الحالات الفريدة، ينبغي أن تبقى صيغة قوالب Vue هي الطريقة المفضّلة لبناء ترميز المكوّنات. لكن في المواقف الفريدة، قد يكون من المهمّ فهم كيفية عمل دوال العرض. لذا سنغوص في هذا المقال في دوال العرض ونستكشف كيفية استخدامها لبناء مكوّن أساسي.
 
-## دوال العرض
+## Render functions (دوال العرض)
 
 لنفترض لدينا المكوّن التالي الذي يحتوي على عنصر `` يضمّ عنصر `` بداخله. ويعرض المحتوى النصّي للعنصر `` ببساطة قيمة الخاصية `message`.
 
@@ -33,7 +33,8 @@ source: https://www.patterns.dev/vue/render-functions/
 </template>
 <script setup>
 const { message } = defineProps(["message"]);
-</script>```
+</script>
+```
 
 سنعيد إنشاء ترميز المكوّن خطوةً بخطوة بمساعدة دالة العرض — أي الدالة `h()`.
 
@@ -41,7 +42,8 @@ const { message } = defineProps(["message"]);
 <script setup>
 import { h } from "vue";
 const { message } = defineProps(["message"]);
-</script>```
+</script>
+```
 
 `h` اختصار لكلمة **hyperscript**، وهي مصطلح يُستخدم كثيرًا في تطبيقات الـ DOM الافتراضي للإشارة إلى صيغة JavaScript التي تُنتج HTML. وبعبارة مبسّطة، الدالة `h()` هي دالة العرض التي تتيح لنا إنشاء التمثيل «الافتراضي» لعقد الـ DOM التي يستخدمها Vue لتتبّعها ثمّ عرضها على الصفحة.
 
@@ -60,7 +62,8 @@ const { message } = defineProps(["message"]);
 const render = () => {
 return h("div");
 };
-</script>```
+</script>
+```
 
 سنهتمّ بتطبيق صنف CSS ذا الاسم `.render-card` على عنصر `` الأصل. ولتحقيق ذلك، سنصرّح في الوسيط الثاني من الدالة `h()` بأن كائن البيانات يحتوي على خاصية `class` قيمتها سلسلة نصّية هي `'render-card'`:
 
@@ -73,7 +76,8 @@ return h("div", {
 class: "render-card",
 });
 };
-</script>```
+</script>
+```
 
 > ورغم أننا لن نفعل الكثير في هذا المثال، هناك طرق عديدة ومختلفة لتعريف السمات باستخدام كائن البيانات في الوسيط الثاني. إذا كنت مهتمًا، فبالتأكّد من الاطّلاع على [توثيق Vue](https://vuejs.org/guide/extras/render-function.html#creating-vnodes) للحصول على ملخّص جيّد.
 
@@ -94,7 +98,8 @@ class: "render-card",
 [h("header")]
 );
 };
-</script>```
+</script>
+```
 
 العنصر الفرعي `header` ينبغي أن يكون له أصناف خاصة به، لذا سنمرّر كائن سمات في الدالة `h()` المتداخلة تصريحًا بالأصناف التي ينبغي أن يحملها عنصر `header`:
 
@@ -115,7 +120,8 @@ class: "card-header card-header-title",
 ]
 );
 };
-</script>```
+</script>
+```
 
 العنصر الفرعي `header` ينبغي ألّا يحتوي على أي عناصر فرعية خاصة به، وأن يعرض ببساطة قيمة الخاصية `message`. ولكي يعرض عنصر `header` الخاصية `message` كمحتوى فرعي له، سنصرّح بقيمة `message` في الوسيط الثالث من الدالة `h()` المتداخلة.
 
@@ -140,7 +146,8 @@ message
 ]
 );
 };
-</script>```
+</script>
+```
 
 وهذا كل شيء! آخر ما تبقى لنا فعله هو وضع عنصر العقدة الافتراضية `render` الذي أنشأناه في قسم القالب داخل المكوّن.
 
@@ -170,7 +177,8 @@ message
 ]
 );
 };
-</script>```
+</script>
+```
 
 يمكنك الآن المضي قدمًا وعرض المكوّن أعلاه في نسخة `App.vue` الأصل وتمرير قيمة `"Hello World!"` إلى الخاصية `message`.
 
@@ -180,7 +188,8 @@ message
 </template>
 <script setup>
 import RenderComponent from "./components/RenderComponent.vue";
-</script>```
+</script>
+```
 
 عند حفظ هذه التغييرات، سيُعرض لنا في واجهة المستخدم `“Hello World!”` ما يخبرنا أننا قد عرضنا المكوّن الفرعي على النحو المناسب.
 
@@ -224,7 +233,7 @@ const render = () => {
 
 [Open CodeSandbox](https://codesandbox.io/embed/render-functions-1-r27yxv)
 
-## دوال العرض وJSX
+## Render functions and JSX (دوال العرض وJSX)
 
 كان سبب رئيسي يجعل التطبيق الذي أنجزناه أعلاه يبدو نوعًا ما مؤلمًا هو أننا كتبنا دالة العرض باستخدام JavaScript أصلية خام. وللمساعدة في جعل كتابة دوال العرض أسهل بكثير، يمنحنا Vue القدرة على كتابة دوال العرض باستخدام JSX بمساعدة [إضافة Babel](https://github.com/vuejs/babel-plugin-jsx) مناسبة!
 
@@ -243,7 +252,8 @@ const render = (
 <header class="card-header card-header-title">{message}</header>
 </div>
 );
-</script>```
+</script>
+```
 
 مع JSX، لا تبدو دالة العرض صعبة البتّة! ومن المهمّ أن ندرك أن JSX هو أداة تطوير تحتاج دائمًا إلى أن تُترجم (transpile) بمساعدة حزمة Babel (مثل [babel-plugin-jsx](https://github.com/vuejs/babel-plugin-jsx)) إلى JavaScript قياسية. ويمتلك كلٌّ من [create-vue](https://github.com/vuejs/create-vue) و[Vue CLI](https://cli.vuejs.org/) خيارات لتوليد مشاريع ذات دعم JSX مُهيّأ مسبقًا.
 
@@ -263,7 +273,7 @@ const render = <div class="render-card"><header class="card-header card-header-t
 
 [Open CodeSandbox](https://codesandbox.io/embed/render-functions-2-347w23)
 
-## المكوّنات الوظيفية
+## Functional components (المكوّنات الوظيفية)
 
 المكوّنات الوظيفية (functional components)، وهي نوع من دوال العرض، توفّر طريقة لتعريف المكوّنات **باستخدام دوال عادية**. والمكوّنات الوظيفية هي نوع مميّز من المكوّنات يفتقر إلى حالة داخلية. وهي تشبه الدوال الخالصة (pure functions)، إذ تقبل الخصائص (props) كمدخلات وتُنتج عقدًا افتراضية كمخرجات.
 
@@ -273,7 +283,8 @@ const render = <div class="render-card"><header class="card-header card-header-t
 function RenderComponent(props, { slots, emit, attrs }) {
 // ...
 }
-export default RenderComponent;```
+export default RenderComponent;
+```
 
 يمكنك استخدام الدالة `h()` لإنشاء قالب مكوّننا كما رأينا سابقًا.
 
@@ -296,7 +307,8 @@ props.message
 ]
 );
 }
-export default RenderComponent;```
+export default RenderComponent;
+```
 
 بالإضافة إلى ذلك، يمكننا أيضًا استخدام JSX لعرض قالب المكوّن بطريقة أسهل في القراءة.
 
@@ -308,7 +320,8 @@ return (
 </div>
 );
 }
-export default RenderComponent;```
+export default RenderComponent;
+```
 
 مع هذا الإعداد للمكوّن الوظيفي، سيعرض مكوّننا نفس العبارة “Hello World!” في واجهة المستخدم.
 
@@ -328,13 +341,13 @@ function RenderComponent(props) {
 
 [Open CodeSandbox](https://codesandbox.io/embed/render-functions-3-cvvf2m)
 
-## الخلاصة
+## Wrap Up (الخلاصة)
 
 تقدّم دوال العرض طريقة قوية لبناء ترميز مكوّنات Vue برمجيًا باستخدام JavaScript. وهي تتيح لنا إنشاء تمثيلات افتراضية لعقد الـ DOM التي يستخدمها Vue لتتبّعها وعرضها على الصفحة.
 
 وبينما توفّر دوال العرض مرونة وتخصيصًا، فإنها قد تكون أعقد مقارنةً باستخدام القوالب القياسية. إذا شعرت أنك لم تفهم المعلومات الواردة في هذا المقال فهمًا كاملًا — **فهذا أمر طبيعي تمامًا**. يوصي Vue بأن نستخدم القوالب القياسية كلما أمكننا ذلك، لأن دوال العرض أصعب في الفهم والتنفيذ داخل التطبيق. لكن دوال العرض قد تكون مفيدة في السيناريوهات الفريدة التي تحتاج فيها إلى قوة ومرونة أكبر في تخصيص ترميز المكوّنات.
 
-## مصادر مفيدة
+## Helpful resources (مصادر مفيدة)
 
 - [دوال العرض وJSX | توثيق Vue](https://vuejs.org/guide/extras/render-function.html)
 - [آلية العرض | توثيق Vue](https://vuejs.org/guide/extras/rendering-mechanism.html)

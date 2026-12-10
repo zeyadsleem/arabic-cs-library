@@ -6,9 +6,9 @@ source: "https://stevekinney.com/courses/react-performance/image-optimization-ad
 
 يتجاوز تحسين الصور المتقدّم الصور المتجاوبة الأساسية والتحميل الكسول. يغطي هذا الدليل التكامل مع CDN، والتحسين وقت البناء، ومراقبة الأداء، وخطوط التحسين المؤتمتة التي تضمن أداء صورك على النحو الأمثل عند التوسّع في بيئات الإنتاج.
 
-## التكامل مع CDN وتحسينه
+## CDN integration (التكامل مع CDN وتحسينه)
 
-### مساعد تهيئة CDN
+### A CDN configuration helper (مساعد تهيئة CDN)
 
 ```typescript
 // utils/cdn.ts
@@ -177,7 +177,7 @@ function useCDNImage() {
 }
 ```
 
-### استراتيجية تخزين مؤقت ذكية في CDN
+### A smart CDN cache strategy (استراتيجية تخزين مؤقت ذكية في CDN)
 
 ```typescript
 // CDN cache optimization
@@ -249,9 +249,9 @@ export default {
 };
 ```
 
-## أنماط أداء تحميل الصور
+## Image loading patterns (أنماط أداء تحميل الصور)
 
-### استراتيجية التحميل حسب الأولوية
+### Priority-based loading (استراتيجية التحميل حسب الأولوية)
 
 ```typescript
 // Priority-based image loading
@@ -341,7 +341,7 @@ function usePriorityImageLoading() {
 }
 ```
 
-### التحميل التكيّفي بناءً على الشبكة
+### Network-aware loading (التحميل التكيّفي بناءً على الشبكة)
 
 ```typescript
 // Network-aware image loading
@@ -406,9 +406,9 @@ function useNetworkAwareImages() {
 }
 ```
 
-## تحسين الصور وقت البناء
+## Build-time image optimization (تحسين الصور وقت البناء)
 
-### تحسين الصور في Webpack
+### Images in Webpack (تحسين الصور في Webpack)
 
 ```typescript
 // webpack.config.js
@@ -471,7 +471,7 @@ module.exports = {
 };
 ```
 
-### تهيئة مكوّن الصور في Next.js
+### The Next.js image component (تهيئة مكوّن الصور في Next.js)
 
 ```typescript
 // next.config.js
@@ -532,7 +532,7 @@ export function OptimizedImage({
 }
 ```
 
-## مراقبة الأداء والمقاييس
+## Monitoring and metrics (مراقبة الأداء والمقاييس)
 
 ```typescript
 // Image performance monitoring

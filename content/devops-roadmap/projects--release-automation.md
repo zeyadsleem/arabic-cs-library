@@ -1,10 +1,10 @@
 ---
-title: "مشروع حالة استخدام: أتمتة إصدار المخارج"
+title: "Use-Case Project: Artifact Release Automation (مشروع حالة استخدام: أتمتة إصدار المخارج)"
 lang: ar
 source: https://devopsroadmap.io/projects/release-automation
 ---
 
-# مشروع حالة استخدام: أتمتة إصدار المخارج
+# Use-Case Project: Artifact Release Automation (مشروع حالة استخدام: أتمتة إصدار المخارج)
 
 يُعلَن لاحقًا
 

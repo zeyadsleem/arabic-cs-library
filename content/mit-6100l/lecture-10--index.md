@@ -9,7 +9,7 @@ lang: ar
 
 **list operations (عمليات القوائم)**، و**mutability (قابلية التغيير)**: الـ **mutation (التغيير)**، والـ **aliasing (الاسم المستعار)**، وأمثلة دقيقة مع **iteration (تكرارات)** على قائمة L.
 
-## مواد المحاضرة
+## Lecture materials (مواد المحاضرة)
 
 - [صفحة المحاضرة على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-10-lists-mutability/) — المحاضرة مسجّلة بالكامل على موقع MIT، ومعها النص الإنجليزي (Transcript) للمحاضرة.
 - [ملاحظات المحاضرة (PDF) على MIT OpenCourseWare](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_lec10_pdf/)

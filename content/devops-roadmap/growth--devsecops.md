@@ -8,7 +8,7 @@ source: https://devopsroadmap.io/growth/devsecops
 
 ## 1. DevOps مقابل DevSecOps
 
-### ما الذي تحتاج إلى معرفته
+### What you need to know (ما الذي تحتاج إلى معرفته)
 
 **صومعة «الأمان» (Security Silo)**
 
@@ -35,9 +35,9 @@ source: https://devopsroadmap.io/growth/devsecops
 
 ولهذا كانت الحاجة إلى «DevSecOps» للتركيز على تجاوز التحدّيات أعلاه وإدراج «الأمان» ضمن أدوات «DevOps» وعملياته. وبعبارة أخرى، هدف «DevSecOps» هو دمج «الأمان» في جميع مراحل دورة حياة تطوير البرمجيات (SDLC) دون المساس بالسرعة والكفاءة (وهما الهدفان الرئيسان لـ DevOps).
 
-## 2. التعريف: تحديد التهديدات
+## 2. Defining: Identifying the Threats (التعريف: تحديد التهديدات)
 
-### ما الذي تحتاج إلى معرفته
+### What you need to know (ما الذي تحتاج إلى معرفته)
 
 - لكي نتمكّن من التحقّق من أنّ تطبيقًا ما «آمن»، نحتاج أولًا إلى تعريف ما يعنيه «آمن» بالنسبة لهذا التطبيق. وهذا أحد أصعب تحدّيات «الأمان»، إذ لا يمكننا القول إنّ شيئًا ما «آمن» دون توضيح ممّا هو «آمن».
 
@@ -64,22 +64,22 @@ source: https://devopsroadmap.io/growth/devsecops
     >
     > **التخفيف**: نُنفّذ المصادقة على جميع الطلبات عبر ترويسة `Authorization`، ونتحقّق من أنّ المستخدم المُصادَق عليه يملك صلاحية الوصول إلى المورد الذي تُستخدم الواجهة من أجله.
 
-### مصادر
+### Resources (مصادر)
 
 - [نمذجة التهديدات: التصميم من أجل الأمان بقلم Adam Shostack](https://www.amazon.com/Threat-Modeling-Designing-Adam-Shostack/dp/1118809998)
 - [دورة تدريبية في نمذجة التهديدات - Practical DevSecOps](https://www.practical-devsecops.com/certified-threat-modeling-professional/)
 - [دليل نمذجة التهديدات](https://medium.com/@mohamed.osama.aboelkheir/list/threat-modeling-handbook-309a70ec273f)
 - [قالب نموذج التهديد](https://www.notion.com/templates/threat-model)
 
-## 3. التحقّق: عمليات وأدوات DevSecOps
+## 3. Verifying: DevSecOps Processes and Tools (التحقّق: عمليات وأدوات DevSecOps)
 
-### ما الذي تحتاج إلى معرفته
+### What you need to know (ما الذي تحتاج إلى معرفته)
 
 - حالما تُحدَّد التهديدات الرئيسة وضوابط الأمان المقابلة لها، يمكننا التحقّق من «الأمان» بإضافة اختبارات وأدوات و/أو عمليات إلى خط أنابيب DevOps لدينا، أو كمهام مجدولة منفصلة للتحقّق المستمر من ضوابط الأمان هذه لضمان تنفيذها بشكل صحيح وأنّ الشيفرة الجديدة أو تغييرات الإعداد لن تكسرها مستقبلًا.
 وبعبارة أخرى، ينبغي أن تكون إحدى مخرجات «نموذج التهديد» خطّة اختبار مستمر تغطّي تخفيفات التهديدات عالية الأثر أو تلك التي يُرجَّح كثيرًا أن تكسرها تغييرات الشيفرة أو الإعداد المستقبلية.
 - توجد فئات مختلفة من الأدوات يمكننا الاختيار منها لإنشاء خطّة الاختبار هذه، بحسب التخفيفات التي نريد تغطيتها.
 
-#### 3.1 اختبارات الوحدة والتكامل
+#### 3.1 Unit and Integration Tests (اختبارات الوحدة والتكامل)
 
 - تُعدّ اختبارات الوحدة والتكامل أداة مفيدة جدًّا لاختبار بعض أهمّ فئات التخفيفات وأكثرها تكرارًا، مثل المصادقة والتخويل والحماية من CSRF وغيرها من التخفيفات المتعلّقة بمنطق الأعمال. ويعود ذلك أساسًا إلى أنّ معظم أدوات الأمان (مثل SAST و DAST) غالبًا ما تُفوّت هذه الفئة من المشكلات، كما ذُكر سابقًا.
 - على سبيل المثال، كاختبار تكامل، اختبار المصادقة لتطبيق Django.
@@ -183,7 +183,7 @@ source: https://devopsroadmap.io/growth/devsecops
 لاحظ أنّه ليس بالضرورة أن تستخدم جميع أنواع أدوات الفحص الأمني، مثل SAST و DAST و IAST. ابدأ بأهمّ التخفيفات في نموذج التهديد لديك واختر الأداة التي تمنحك أفضل تغطية. وإن لم تكن متأكّدًا، فغالبًا ما يكون البدء بـ SAST هو المسار الأسهل.
 :::
 
-#### 3.5 فحص الأسرار
+#### 3.5 Secret Scanning (فحص الأسرار)
 
 ثمة تهديد مهم آخر هو بيانات الاعتماد/الأسرار المُضمَّنة مباشرةً في شيفرتك (hard-coded)، ما قد يكشف هذه البيانات وأيّ بيانات تملك صلاحية الوصول إليها. وهذا خطير بشكل خاص في المستودعات مفتوحة المصدر. ومن ثمّ، يُنصح باستخدام أداة تفحص مستودعاتك بحثًا عن الأسرار.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) أداة مفتوحة المصدر يمكن استخدامها لفحص الأسرار، وهناك أيضًا بعض الحلول المدفوعة، مثل [GitGuardian](https://www.gitguardian.com/) و[Semgrep Secrets](http://semgrep.dev/products/semgrep-secrets/).
@@ -195,20 +195,20 @@ source: https://devopsroadmap.io/growth/devsecops
 - ولهذا يمكننا استخدام أدوات مثل [Dependabot](https://github.com/dependabot) أو [Snyk](https://snyk.io/product/open-source-security-management/)، لكن بما أنّ معظم أدوات SCA تولّد عددًا هائلًا من التنبيهات، يُنصح باستكشاف أدوات تُجري «تحليل قابلية الوصول» (Reachability Analysis) مثل [Coana](https://www.coana.tech/) (استحوذت عليها حديثًا [Socket.dev](https://socket.dev/)) أو [Endor Labs](https://www.endorlabs.com/).
 - تحليل قابلية الوصول هو التحليل المؤتمت للشيفرة وتبعياتها لتحديد ما إذا كانت الأجزاء المعرّضة للثغرة من الشيفرة (مثل الدالة المعرّضة للثغرة) في الحزمة ذات الثغرة المعروفة يمكن الوصول إليها من شيفرة التطبيق. وهذا يتيح لنا استبعاد 70-90٪ من التنبيهات، لأنّه في حالات كثيرة لا تكون الثغرة في التبعية قابلة للوصول. ولمزيد من التفاصيل حول «تحليل قابلية الوصول»، يمكنك الاطّلاع على هذا [المنشور](https://medium.com/appsec-untangled/how-reachability-analysis-can-help-with-open-source-vulnerabilities-mess-coana-as-an-example-54c55ba74cde).
 
-#### 3.7 فحص ثغرات الحاويات
+#### 3.7 Container Vulnerability Scanning (فحص ثغرات الحاويات)
 
 - ثمة طبقة أخرى تحتاج أيضًا إلى تأمين، وهي صور الحاويات المستخدمة، إذ إنّه على غرار حزم المصادر المفتوحة، قد تؤثّر ثغرات حزم صور الحاويات (مثل حزم deb أو apk) في أمان التطبيق.
 - ومن التدابير الوقائية استخدام صور حاويات بلا توزيعة (distroless) لا تحتوي على حزم غير ضرورية، ويُرقَّع عليها دوريًّا لتقليل الحزم ذات الثغرات، مثل [Chainguard Images](https://www.chainguard.dev/containers).
 - وإلى جانب ذلك، توجد أدوات يمكن استخدامها لفحص صور حاوياتك بحثًا عن الثغرات، مثل [Trivy](https://github.com/aquasecurity/trivy) و[Grype](https://github.com/anchore/grype) أو [Docker Scout](https://docs.docker.com/scout/).
 - يُنصح باستخدام أدوات الفحص هذه كجزء من خط أنابيب بناء صورة الحاوية، وكذلك كمهمة مجدولة لتغطية الثغرات المكتشفة حديثًا.
 
-#### 3.8 فحص إعداد السحابة
+#### 3.8 Cloud Configuration Scanning (فحص إعداد السحابة)
 
 - وعلى نحو مشابه، إن كنت تنشر تطبيقك على مزوّد سحابي (مثل AWS أو GCP أو Azure)، فقد يؤثّر سوء ضبط الخدمات السحابية في أمان تطبيقك (مثل جعل حاوية S3 تحتوي على بيانات حسّاسة عامة، ما قد يكشف هذه البيانات الحسّاسة).
 
 - ومن ثمّ، يُنصح بفحص إعداد خدمتك السحابية دوريًّا بحثًا عن أخطاء الضبط، ولهذا يمكنك استخدام أدوات مثل [checkov](https://github.com/bridgecrewio/checkov) و[cloudsploit](https://github.com/aquasecurity/cloudsploit) أو [Scout Suite](https://github.com/nccgroup/ScoutSuite)
 
-#### 3.9 فحص إعداد SCM و CI/CD
+#### 3.9 SCM and CI/CD Configuration Scanning (فحص إعداد SCM و CI/CD)
 
 - ثمة طبقة أخرى قد تدخل الثغرات، وهي أدوات إدارة شيفرة المصدر (SCM) (مثل GitHub) أو أدوات CI/CD (مثل GitHub Actions أو CircleCI). مثل:
     * غياب حماية الفروع (branch protection) قد يتيح لمهاجم إضافة شيفرة خبيثة إلى مستودعك.
@@ -226,7 +226,7 @@ source: https://devopsroadmap.io/growth/devsecops
 
 شكل توضيحي: مواءمة أدوات وعمليات DevSecOps مع طبقات التطبيق المختلفة.
 
-### مصادر
+### Resources (مصادر)
 
 - [دورة Certified DevSecOps Professional (CDP)](https://www.practical-devsecops.com/certified-devsecops-professional/): دورة شهادة DevSecOps عملية تعتمد أساسًا على المختبرات.
 - [استخدام نمذجة التهديدات لإنشاء خطّة DevSecOps](https://www.youtube.com/watch?v=XvraqRRjHjQ&t=900s): محاضرة حول استخدام نمذجة التهديدات لإنشاء خطّة DevSecOps.

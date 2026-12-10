@@ -4,7 +4,7 @@ lang: ar
 source: "https://stevekinney.com/courses/full-stack-typescript/type-safe-middleware-with-express"
 ---
 
-### سلاسل وسيط آمنة الأنواع
+### Type-safe middleware chains (سلاسل وسيط آمنة الأنواع)
 
 قد يكون تحديد أنواع وسيط Express تحديدًا صحيحًا أمرًا صعبًا، خصوصًا عندما يضيف الوسيط خصائص إلى الطلب:
 

@@ -1,5 +1,5 @@
 ---
-title: "الملحق D: مختبر SQL مع الحلول"
+title: "SQL Lab with Solution (الملحق D: مختبر SQL مع الحلول)"
 lang: ar
 source: https://opentextbc.ca/dbdesign01/back-matter/appendix-d-sql-lab-with-solution/
 ---
@@ -15,7 +15,7 @@ Use Orders
 Go
 ```
 
-# الجزء الأول – DDL
+# Part 1 – DDL (الجزء الأول – DDL)
 
 ```sql
 Use Orders
@@ -172,7 +172,7 @@ Constraint valid_ShipDate CHECK (ShippedDate > OrderDate)
 );
 ```
 
-# الجزء الثاني – أنشئ عبارات SQL التالية
+# Part 2 – Create the Following SQL Statements (الجزء الثاني – أنشئ عبارات SQL التالية)
 
 ```sql
 CREATE TABLE [dbo].[tblOrderDetails] (
@@ -404,7 +404,7 @@ SELECT ProductName, Name FROM tblProducts JOIN tblSupplier on tblProducts.Suppli
 
 SELECT EnglishName, ProductName, QuantityPerUnit FROM tblProducts WHERE QuantityPerUnit like ‘%box%’ ORDER BY EnglishName
 
-# الجزء الثالث – الإدراج والتحديث والحذف والفهارس
+# Part 3 – Insert, Update, Delete, Indexes (الجزء الثالث – الإدراج والتحديث والحذف والفهارس)
 
 1. أنشئ جدول الموظفين (Employee). وينبغي أن يكون المفتاح الأساسي (primary key) هو EmployeeID (ترقيم تلقائي). وأضف الحقول التالية: LastName وFirstName وAddress وCity وProvince وPostalcode وPhone وSalary. واعرض عبارة CREATE TABLE وعبارات INSERT الخاصة بالخمسة موظفين. واربط جدول الموظفين بالجدول tblOrders. واعرض السكربت اللازم لإنشاء الجدول وضبط القيود (constraints) وإضافة الموظفين.
 

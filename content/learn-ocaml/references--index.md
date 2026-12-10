@@ -1,9 +1,9 @@
 ---
-title: "المراجع"
+title: "Bibliography (المراجع)"
 lang: ar
 ---
 
-## المراجع
+## Bibliography (المراجع)
 
 [1]   Stephen Adams. Functional pearls: Efficient sets – a balancing
  act. *Journal of Functional Programming*, 3(4):553–561, October 1993.

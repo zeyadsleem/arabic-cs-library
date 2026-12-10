@@ -1,5 +1,5 @@
 ---
-title: الاستيراد الديناميكي (Dynamic Import)
+title: "Dynamic Import (الاستيراد الديناميكي)"
 lang: ar
 source: https://www.patterns.dev/vanilla/dynamic-import/
 ---
@@ -15,7 +15,8 @@ source: https://www.patterns.dev/vanilla/dynamic-import/
 Asset                             Size         Chunks            Chunk Names
 emoji-picker.bundle.js           1.48 KiB      1    [emitted]    emoji-picker
 main.bundle.js                   1.33 MiB      main [emitted]    main
-vendors~emoji-picker.bundle.js   171 KiB       2    [emitted]    vendors~emoji-picker```
+vendors~emoji-picker.bundle.js   171 KiB       2    [emitted]    vendors~emoji-picker
+```
 
 في حين كانت حزمة التحميل الأولية في السابق بحجم `1.5MiB`، تمكنا من تقليلها إلى `1.33 MiB` بفضل تعليق استيراد `EmojiPicker`!
 
@@ -64,7 +65,7 @@ export default ChatInput;
 
 باستيراد المكوّن `EmojiPicker` ديناميكيًا، تمكنا من تقليل حجم حزمة التحميل الأولية من `1.5MiB` إلى `1.33 MiB`! ورغم أن المستخدم قد يظل مضطرًا إلى الانتظار قليلًا حتى يتم تحميل `EmojiPicker` بالكامل، فقد حسّنا تجربة المستخدم من خلال ضمان عرض التطبيق وتفاعله بينما ينتظر المستخدم تحميل المكوّن.
 
-## المكوّنات القابلة للتحميل
+## Loadable Components (المكوّنات القابلة للتحميل)
 
 لا يدعم التصيير على جانب الخادم (server-side rendering) خاصية React Suspense (بعد). البديل الجيد لـ React Suspense هو مكتبة [`loadable-components`](https://loadable-components.com/docs/getting-started/)، التي يمكن استخدامها في تطبيقات SSR.
 
