@@ -6,13 +6,13 @@ lang: ar
 title: "المحاضرة ٧: التمارين القصيرة وحلولها"
 ---
 
-# Finger exercises, lecture 7 (التمارين القصيرة وحلولها)
+# Finger exercises, lecture 7 (المحاضرة ٧: التمارين القصيرة وحلولها)
 
 المصدران: [مطالب التمارين في صفحة المحاضرة الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-7-decomposition-abstraction-functions/)، و[حلول التمارين الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex07_sol.pdf) ([صفحة المورد](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex07_sol_pdf/)).
 
 تُترك الشيفرة والتعليقات الإنجليزية كما في المصدر، وتُترجم المواصفات خارج كتل الشيفرة. النص الموجود أصلًا مثل `# Your code here` هو جزء من مطلب التمرين، وليس موضعًا ناقصًا في الترجمة.
 
-## **Source page 1: question 1 of 2 (صفحة المصدر ١)**
+## **Source page 1: question 1 of 2** (صفحة المصدر ١ — السؤال ١ من ٢)
 
 **finger exercises, lecture 7 (تمارين المحاضرة ٧ القصيرة).** موعد تسليم الأسئلة أدناه، كما ورد في المصدر التاريخي: الاثنين ٣ أكتوبر ٢٠٢٢، الساعة 03:00:00 مساءً.
 
@@ -50,7 +50,7 @@ def eval_quadratic(a,b,c,x):
     return a*x*x + b*x + c
 ```
 
-## **Source page 2: question 2 of 2 (صفحة المصدر ٢)**
+## **Source page 2: question 2 of 2** (صفحة المصدر ٢ — السؤال ٢ من ٢)
 
 نفّذ الدالة التي تحقق المواصفات أدناه:
 
@@ -93,7 +93,7 @@ def two_quadratics(a1, b1, c1, x1, a2, b2, c2, x2):
     print(eval_quadratic(a1, b1, c1, x1) + eval_quadratic(a2, b2, c2, x2))
 ```
 
-## **Source page 3: publication data (صفحة المصدر ٣)**
+## **Source page 3: publication data** (صفحة المصدر ٣ — بيانات النشر)
 
 MIT OpenCourseWare — https://ocw.mit.edu
 

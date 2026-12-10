@@ -22,7 +22,7 @@ source: https://security.systemsapproach.org/systems.html
 
 ولاحظ القياسَ بإمكانية تغيير المفاتيح من دون تغيير الخوارزمية؛ فإذا اتضح أنّ إحدى خوارزمياتك التشفيرية معيبة، لكان رائعًا ألّا تحتاج هندستك الأمنية بالكامل إلى إعادة تصميمٍ فورية.
 
-## 7.1 الخصوصية الجيّدة جدًّا {#pretty-good-privacy}
+## 7.1 Pretty Good Privacy (الخصوصية الجيّدة جدًّا) {#pretty-good-privacy}
 
 الخصوصية الجيّدة جدًّا (Pretty Good Privacy, PGP) مقاربةٌ لتوفير المصادقة (authentication) والسرّية وسلامة البيانات وعدم الإنكار في الرسائل البريدية.
 
@@ -88,7 +88,7 @@ source: https://security.systemsapproach.org/systems.html
 
 فلا يمكن الاختيار الصحيح بين الهجمات التي يجب الدفاع عنها (مثل البريد المزوّر) وتلك التي يمكن تجاهلها (مثل البريد المؤجَّل أو المُعاد إرساله) إلّا بمعرفةٍ كاملة بكيفية عمل التطبيق.
 
-## 7.2 الصدفة الآمنة {#secure-shell}
+## 7.2 Secure Shell (الصدفة الآمنة) {#secure-shell}
 
 يوفّر بروتوكول الصدفة الآمنة (Secure Shell, SSH) خدمة دخولٍ عن بُعد، محِلًّا محلّ Telnet الأقلّ أمانًا الذي استُخدم في الأيام الأولى للإنترنت.
 
@@ -218,7 +218,7 @@ source: https://security.systemsapproach.org/systems.html
 
 وعليًا، أيضًا تحجب جدران حماية الشركات غالبًا المنفذ 22 (منفذ SSH المعروف)، ممّا يحدّ من الحالات التي يعمل فيها SSH كنفقٍ شبيه بـ VPN.
 
-## 7.3 أمن IP {#ip-security}
+## 7.3 IP Security (أمن IP) {#ip-security}
 
 تُعدّ واحدةٌ من أبكر المحاولات لدمج الأمن في الإنترنت تقع في طبقة IP.
 
@@ -332,7 +332,7 @@ source: https://security.systemsapproach.org/systems.html
 
 لكنّ في شبكات VPN أكثر من آليّات الأنفاق فحسب، كما سنناقش تاليًا.
 
-## 7.4 الشبكات الخاصة الافتراضية {#virtual-private-networks}
+## 7.4 Virtual Private Networks (الشبكات الخاصة الافتراضية) {#virtual-private-networks}
 
 يمكن بناء شبكةٍ خاصة افتراضية (VPN) باستخدام مجموعةٍ واسعة ومتنوّعة من التقنيات المختلفة، لكنّ أيّ VPN تتطلّب إنشاء اتصال بين مجموعةٍ من نقاط النهاية.
 ويجب أن توفّر الاتصالات هذه قدرًا من الخصوصية للجهات (principals) التي تتواصل بين نقاط النهاية تلك.
@@ -441,7 +441,7 @@ J. Donenfeld. [WireGuard: Next Generation Kernel Network Tunnel](https://www.nds
 
 وأصبحت هذه المقاربة، المعروفة بـSD-WAN، إحدى التطبيقات التجارية الناجحة لـSDN.
 
-### 7.4.1 شبكات WAN المعرَّفة بالبرمجيات {#software-defined-wans}
+### 7.4.1 Software-Defined WANs (شبكات WAN المعرَّفة بالبرمجيات) {#software-defined-wans}
 
 وتجهيز شبكة VPN باستخدام MPLS، وإن كان أقلّ تعقيدًا من معظم الخيارات الأسبق، لا يزال يتطلّب قدرًا لا بأس به من التهيئة المحلّية لكلٍّ من موجّه حافة العميل (Customer Edge, CE) الموجود في كلّ موقع عميل، وموجّه حافة المزوّد (Provider Edge, PE) الذي سيُوصَل به ذلك الموقع.
 
@@ -479,7 +479,7 @@ J. Donenfeld. [WireGuard: Next Generation Kernel Network Tunnel](https://www.nds
 
 وفي SD-WAN، يتحقّق التحكّم المركزي في سياسة الأمن، مع بقاء طائرة البيانات موزّعةً بالكامل — أي أنّ المواقع البعيدة تستطيع الاتّصال بالخدمات السحابية مباشرةً دون إعادة جلب.
 
-### 7.4.2 شبكات VPN المتشابكة {#mesh-vpns}
+### 7.4.2 Mesh VPNs (شبكات VPN المتشابكة) {#mesh-vpns}
 
 وثمّة مقاربة أخرى لشبكات VPN تجمع بعض خصائص شبكات VPN للوصول عن بُعد وشبكات VPN من موقعٍ إلى موقع، تُسمّى شبكات VPN المتشابكة (Mesh VPNs).
 
@@ -513,7 +513,7 @@ J. Donenfeld. [WireGuard: Next Generation Kernel Network Tunnel](https://www.nds
 
 A. Pennarun. [How Tailscale Works](https://tailscale.com/blog/how-tailscale-works). Tailscale blog, 2020.
 
-## 7.5 مصادقة الويب ومفاتيح المرور {#web-authentication-and-passkeys}
+## 7.5 Web Authentication and Passkeys (مصادقة الويب ومفاتيح المرور) {#web-authentication-and-passkeys}
 
 ومع أنّ التشفير بالمفتاح العام مفهومٌ جيّدًا منذ عقود، ويشكّل أساس مصادقة مواقع الويب باستخدام أمن طبقة النقل، فإنّ تبنّيه لمصادقة المستخدمين النهائيين أثبت عمومًا أنه تحدٍّ.
 
@@ -635,7 +635,7 @@ A. Pennarun. [How Tailscale Works](https://tailscale.com/blog/how-tailscale-work
 
 ويأمل أولئك الذين قادوا تطويرها أن تبدأ في الحلول محلّ كلمة السرّ المنتشرة في كلّ مكان لمصادقة المستخدمين.
 
-## 7.6 أمن الشبكات اللاسلكية {#wireless-security}
+## 7.6 Wireless Security (أمن الشبكات اللاسلكية) {#wireless-security}
 
 الوصلات اللاسلكية معرَّضةٌ بشكلٍ خاص للتهديدات الأمنية بسبب انعدام أيّ أمنٍ مادي على الوسط.
 
@@ -729,7 +729,7 @@ CCMP اختصار لـ«بروتوكول وضع العدّاد (CTR) مع CBC-MA
 
 ثمّ يُشفَّر MAC بعد ذلك مع النص الصريح لمنع هجمات عيد الميلاد (birthday attacks)، التي تعتمد على إيجاد رسائل مختلفة لها المُوثِّق نفسه.
 
-### 7.6.2 شبكة الهاتف الخلوي المتنقّل {#mobile-cellular-network}
+### 7.6.2 Mobile Cellular Network (شبكة الهاتف الخلوي المتنقّل) {#mobile-cellular-network}
 
 أمّا التقنية الأخرى الواسعة الاستخدام في الشبكات اللاسلكية فهي شبكة الهاتف الخلوي المتنقّل، المعروفة اليوم في كلّ مكانٍ باسم 5G.
 
