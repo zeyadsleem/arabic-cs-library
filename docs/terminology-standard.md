@@ -17,6 +17,16 @@ Read this page before touching any course. It is written so that two people (or 
 
    This is library-wide and it has no exceptions: a heading is always `English (عربي)` with the English term first, never Arabic alone. The same holds for video titles and running heads, because they are headings a reader sees rather than prose. `ostep` already conforms. SICP did not, and the gap showed up on a rendered video before anyone caught it in the source.
 
+**Rule 2 is for generated pages, where the library wrote the prose.** On an
+authored Arabic page the pass is the first-appearance gloss and nothing else: the
+Arabic stays exactly as the author wrote it, later mentions included. Swapping a
+later mention for the English term on an authored page forces الـ onto nouns whose
+case and definiteness come from the sentence around them, and across a course of
+tens of thousands of lines that is where a mechanical pass destroys the writing
+instead of translating it. `ocaml-cs3110` is the case that made this clear: its
+pages are authored Arabic prose, and a pass that replaces later mentions ends up
+rewriting sentences the author wrote correctly.
+
 ## How الـ attaches
 
 Arabic marks definiteness with the article. Attach it to the English word with a tatweel, no space:
