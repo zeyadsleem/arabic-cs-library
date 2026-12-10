@@ -76,6 +76,10 @@ If you find another generated course, add it to this list in the same pull reque
 
 Every agent commits **only its own course's** `src/lib/generated/sections/*.json`. Do not commit `src/lib/generated/manifest.json`: it is global, every course touches it, and committing it makes agents collide and overwrite each other's entries. Leave it modified in your working tree and uncommitted. Same for any other file under `src/lib/generated/` that is not your course's own section JSON.
 
+## The glossary
+
+Every term you settle goes into the course's one glossary file, `content/<course>/glossary.json`, in the shape defined in [glossary-format.md](glossary-format.md). Write it in the same pull request as the pages that settled the terms. Do not keep pairs in a PR body, in memory, or in a file of your own invention, and do not edit `src/lib/generated/glossaries.json` (generated). Each course's glossary renders at `/book/<course>/glossary/`.
+
 ## The process
 
 1. Pick one page: `content/<book>/<chapter>--<slug>.md`.
