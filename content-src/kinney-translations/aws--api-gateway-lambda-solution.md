@@ -108,7 +108,7 @@ cd dist && zip -r ../function.zip . && cd ..
 
 المتوقع: يُنشأ `dist/handler.js` بلا أخطاء. ويحتوي `function.zip` على المخرجات المُصرّفة.
 
-## Deploy the Lambda Function (نشر دالة Lambda إلى AWS)
+## Deploy the Lambda Function (نشر دالة Lambda)
 
 ### Update Existing Function (تحديث دالة موجودة)
 
@@ -201,7 +201,7 @@ cat response.json
 
 سيكون `id` قيمة UUID مختلفة في كل استدعاء.
 
-## Create the HTTP API (إنشاء واجهة HTTP API)
+## Create the HTTP API (إنشاء HTTP API)
 
 ```bash
 aws apigatewayv2 create-api \
@@ -322,7 +322,7 @@ aws apigatewayv2 get-routes \
 
 ![تعرض صفحة Routes في API Gateway المسار ANY / المُنشأ لواجهة my-frontend-api من نوع HTTP API.](/images/kinney/6bf5325c96478758.webp)
 
-## Grant Permission (منح إذن الاستدعاء)
+## Grant Permission (منح الإذن)
 
 ```bash
 aws lambda add-permission \
@@ -380,7 +380,7 @@ curl -X POST \
 >
 > إذا أعاد `curl` الرسالة `{"message":"Internal Server Error"}`، فإن إذن Lambda مفقود. شغّل أمر `add-permission` أعلاه. وإذا أعادت الواجهة البرمجية `{"message":"Not Found"}`، فلم تُنشأ المسارات بشكل صحيح — تحقّق من `get-routes`.
 
-## Configure CORS (تهيئة إعدادات CORS)
+## Configure CORS (تهيئة CORS)
 
 ```bash
 aws apigatewayv2 update-api \
