@@ -101,6 +101,18 @@ CI decides this, not preference. `.github/workflows/ci.yml` runs the `content` s
 
 The last step before every push is one command: `bash scripts/prepush.sh`. It runs `pnpm install --frozen-lockfile`, then the full content build (`npm run content`), then stages everything under `src/lib/generated` and under `content`, then prints exactly what it staged and stops without committing. Read that list, commit it with your own message, and push.
 
+A generated course is committed as four things together, or not at all: the
+translation source under `content-src/` (or the course's translation catalogue),
+the built pages under `content/`, the generated artifacts under
+`src/lib/generated`, and the term or heading map where the course has one. The
+ostep agent lost a build on each of its two Go-course pull requests because the
+push carried the built pages and not the translations they come from: CI ran the
+course's own builder, rebuilt those pages from unconverted sources, and the
+artifact check failed on a commit that looked complete locally. `prepush.sh`
+therefore stages `content-src` along with the rest, and names the generated
+courses in the staged diff so a push that carries a generated course's pages
+without its sources says so before CI does.
+
 The frozen install is the reason the script exists, not an incidental line in it. A stale `node_modules` regenerates other courses differently from the way CI's clean install does, so the diff it produces is not a real content change. A push carrying one fails CI's `git diff --exit-code` and takes every other course's deploy down with it. `--frozen-lockfile` makes the local dependency tree match the lockfile, so what you generate is what CI generates.
 
 ### A pull request with no CI run
