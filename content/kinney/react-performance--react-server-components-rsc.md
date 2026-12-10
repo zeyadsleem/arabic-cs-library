@@ -25,7 +25,7 @@ source: "https://stevekinney.com/courses/react-performance/react-server-componen
 
 لنبدأ بمثال عملي. تخيّل أنك تبني صفحة منتج تحتاج إلى جلب بيانات من قاعدة بياناتك وعرض سلة تسوّق تفاعلية.
 
-### The classic approach (كل شيء على جهة العميل)
+### The classic approach (الأسلوب التقليدي (كل شيء على جهة العميل))
 
 ```typescript
 // ❌ Everything runs on the client

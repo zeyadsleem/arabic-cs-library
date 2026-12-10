@@ -387,11 +387,11 @@ function EventDelegationExample() {
 }
 ````
 
-## Patterns and practices (أفضل الممارسات)
+## Patterns and practices (الأنماط الشائعة وأفضل الممارسات)
 
 إليك بعض الأنماط التي ستستخدمها بانتظام عند نمطجة أحداث React:
 
-### Extracting reusable handlers (إعادة الاستخدام)
+### Extracting reusable handlers (استخراج معالِج الأحداث لإعادة الاستخدام)
 
 ```typescript
 // ✅ Extract handlers into custom hooks or separate functions
@@ -424,7 +424,7 @@ function MyForm() {
 }
 ```
 
-### Inline handlers for simple cases (داخل السطر)
+### Inline handlers for simple cases (نمطج معالِج الأحداث داخل السطر عند البساطة)
 
 ```typescript
 function SimpleComponent() {
@@ -444,7 +444,7 @@ function SimpleComponent() {
 }
 ```
 
-### Safe async handling (العمليات غير المتزامنة)
+### Safe async handling (التعامل الآمن مع العمليات غير المتزامنة)
 
 ```typescript
 import { FormEvent } from 'react';
@@ -488,7 +488,7 @@ async function submitFormData(data: FormData): Promise<void> {
 }
 ```
 
-## Composition events (أحداث التركيب)
+## Composition events (أحداث التركيب (Composition): دعم الإدخال الدولي)
 
 بالنسبة إلى التطبيقات التي تحتاج إلى دعم المستخدمين الدوليين، تكون أحداث التركيب (composition events) حيوية للتعامل الصحيح مع إدخال النص، ولا سيما للغات التي تستخدم محرّكات الإدخال المنهجي (IMEs):
 
@@ -542,7 +542,7 @@ function InternationalInput() {
 >
 > تحقّق دائمًا من حالة `isComposing` قبل معالجة تغيّرات الإدخال في التطبيقات الدولية تفاديًا للتداخل مع طرق إدخال IME.
 
-## Drag and drop events (السحب والإفلات)
+## Drag and drop events (أحداث السحب والإفلات: رفع الملفات ببساطة)
 
 أحداث السحب والإفلات مثالية لإنشاء واجهات رفع ملفات بديهية:
 
@@ -618,11 +618,11 @@ function FileDropZone() {
 }
 ```
 
-## Real use cases (حالات الاستخدام)
+## Real use cases (حالات استخدام من العالم الحقيقي™)
 
 لننظر إلى بعض السيناريوهات العملية التي تنقذ فيها نمطجة الأحداث الصحيحة الموقف:
 
-### A debounced search component (مكوّن بحث)
+### A debounced search component (بناء مكوّن بحث بإدخال مؤجَّل)
 
 ```typescript
 import { ChangeEvent, KeyboardEvent } from 'react';
@@ -676,7 +676,7 @@ function SearchInput({ onSearch, placeholder = 'Search...', debounceMs = 300 }: 
 }
 ```
 
-### A modal that handles Escape (النافذة المنبثقة)
+### A modal that handles Escape (نافذة منبثقة مع معالجة صحيحة لمفتاح Escape)
 
 ```typescript
 import { KeyboardEvent, MouseEvent } from 'react';
@@ -742,7 +742,7 @@ function Modal({ isOpen, onClose, children }: ModalProps) {
 }
 ```
 
-## Event type reference (مرجع الأنواع)
+## Event type reference (مرجع أنواع الأحداث)
 
 إليك مرجعًا سريعًا لأشهر أنواع أحداث React:
 
@@ -757,7 +757,7 @@ function Modal({ isOpen, onClose, children }: ModalProps) {
 | `DragEvent<T>` | عمليات السحب والإفلات | أي عنصر |
 | `SyntheticEvent<T>` | بديل عام | أي عنصر |
 
-## Diagnosing common issues (تشخيص المشكلات)
+## Diagnosing common issues (تشخيص المشكلات الشائعة)
 
 ### «الخاصية غير موجودة على النوع EventTarget»
 
@@ -776,7 +776,7 @@ function goodHandler(event: MouseEvent<HTMLInputElement>) {
 }
 ```
 
-### Handler type mismatches (عدم التطابق)
+### Handler type mismatches (عدم تطابق أنواع معالِج الأحداث)
 
 ```typescript
 // ❌ Wrong element type

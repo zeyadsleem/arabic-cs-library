@@ -397,7 +397,7 @@ npm run fix-all
 
 ## Real-world configs (أمثلة إعدادات من العالم الحقيقي)
 
-### The strict config (المؤسسات والفرق الكبيرة)
+### The strict config (الإعداد الصارم (المؤسسات والفرق الكبيرة))
 
 ```javascript
 rules: {
@@ -420,7 +420,7 @@ rules: {
 }
 ```
 
-### The balanced config (أغلب المشاريع)
+### The balanced config (الإعداد المتوازن (أغلب المشاريع))
 
 ```javascript
 rules: {
@@ -435,7 +435,7 @@ rules: {
 }
 ```
 
-### The minimal config (النماذج الأولية والمشاريع الصغيرة)
+### The minimal config (الإعداد الأدنى (النماذج الأولية والمشاريع الصغيرة))
 
 ```javascript
 rules: {

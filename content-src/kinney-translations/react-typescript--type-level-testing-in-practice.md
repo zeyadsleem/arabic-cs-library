@@ -57,7 +57,7 @@ const LoggedInput = withLogging(Input);
 expectTypeOf<Parameters<typeof LoggedInput>[0]>().toEqualTypeOf<InputProps>();
 ```
 
-## Setting up `tsd` (بديل)
+## Setting up `tsd` (إعداد `tsd` (بديل))
 
 ```json
 // package.json

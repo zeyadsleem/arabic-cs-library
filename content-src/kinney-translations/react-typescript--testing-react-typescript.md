@@ -21,7 +21,7 @@ title: "اختبار React مع TypeScript"
 
 ## Test environment setup (تهيئة بيئة الاختبار)
 
-### Option 1: Vitest (مُستحسن للمشاريع الجديدة)
+### Option 1: Vitest (الخيار 1: Vitest (مُستحسن للمشاريع الجديدة))
 
 إذا كنت تبدأ من الصفر أو يمكنك الانتقال بسهولة، فإنّ [Vitest](https://vitest.dev/) يوفّر دعمًا ممتازًا لـ TypeScript من دون أيّ إعداد إضافي، ويتوافق بسلاسة مع إعدادات React المبنية على Vite.
 
@@ -46,7 +46,7 @@ export default defineConfig({
 });
 ```
 
-### Option 2: Jest (للمشاريع القائمة)
+### Option 2: Jest (الخيار 2: Jest (للمشاريع القائمة))
 
 بالنسبة إلى المشاريع التي تستخدم Jest أصلًا، ستحتاج إلى القليل من الإعداد الإضافي حتى يعمل TypeScript بسلاسة.
 

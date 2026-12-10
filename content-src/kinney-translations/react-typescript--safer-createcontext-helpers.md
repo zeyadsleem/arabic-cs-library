@@ -298,7 +298,7 @@ function TodoFilters() {
 }
 ```
 
-## Runtime validation with Zod (وقت التشغيل)
+## Runtime validation with Zod (التحقّق وقت التشغيل باستخدام Zod)
 
 لمزيد من الأمان، يمكنك الجمع بين هذا النمط والتحقّق وقت التشغيل:
 
@@ -355,9 +355,9 @@ const [useValidatedUser, ValidatedUserProvider] = createValidatedContext('User',
 >
 > التحقّق وقت التشغيل يضيف عبئًا، لذا استخدمه بحكمة. فهو ممتاز أثناء التطوير وللسياقات التي تستقبل بيانات من مصادر خارجية، لكن قد ترغب في تعطيله في بناءات الإنتاج.
 
-## Real use cases (حالات الاستخدام)
+## Real use cases (حالات الاستخدام الواقعية™)
 
-### A theme context (سياق السمة)
+### A theme context (سياق السمة مع كشف تفضيل النظام)
 
 ```typescript
 interface ThemeContextType {
@@ -405,7 +405,7 @@ function ThemeToggle() {
 }
 ```
 
-### A cart with optimistic updates (سلة التسوّق)
+### A cart with optimistic updates (سلة التسوّق مع تحديثات متفائلة)
 
 ```typescript
 interface CartItem {
@@ -448,7 +448,7 @@ function AddToCartButton({ product }: { product: Product }) {
 }
 ```
 
-## Testing safe contexts (اختبار السياقات)
+## Testing safe contexts (اختبار سياقاتك الآمنة)
 
 يصبح الاختبار أنظف بكثير حين لا تتعامل مع قيم سياق غير معرّفة:
 
@@ -501,7 +501,7 @@ test('throws helpful error when used outside provider', () => {
 
 تضيف هذه الدوال المساعدة عبئًا ضئيلًا، لكن إليك بعض النصائح للحصول على أفضل أداء:
 
-### Memoizing the provider value (التخزين المؤقت)
+### Memoizing the provider value (التخزين المؤقت لقيمة المزوّد)
 
 ```typescript
 export function OptimizedUserProvider({ children }: { children: ReactNode }) {
@@ -527,7 +527,7 @@ export function OptimizedUserProvider({ children }: { children: ReactNode }) {
 }
 ```
 
-### Stable callbacks (ثبات الدوال)
+### Stable callbacks (ثبات دوال الاستدعاء)
 
 ```typescript
 export function StableCallbackProvider({ children }: { children: ReactNode }) {

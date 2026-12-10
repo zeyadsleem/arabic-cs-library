@@ -204,7 +204,7 @@ function ContactForm() {
 
 توفّر React لك طريقتين للتعامل مع حقول النماذج، ولكل منهما مكانها:
 
-### Controlled inputs (الأكثر شيوعًا)
+### Controlled inputs (المكوّنات المُتحكَّم بها (الأكثر شيوعًا))
 
 ```typescript
 function ControlledForm() {
@@ -216,7 +216,7 @@ function ControlledForm() {
 
 **الإيجابيات**: تحكّم كامل من React، وتحقّق سهل، وحالة يمكن التنبؤ بها **السلبيات**: إعادة تصيير عند كل ضغطة مفتاح، وطول أكبر للنماذج البسيطة
 
-### Uncontrolled inputs (أحيانًا أفضل)
+### Uncontrolled inputs (المكوّنات غير المُتحكَّم بها (أحيانًا أفضل))
 
 ```typescript
 import { useRef, FormEvent } from 'react';

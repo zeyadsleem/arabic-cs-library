@@ -492,7 +492,7 @@ function Input({ onChange, ...props }: InputProps) {
 }
 ```
 
-## Built-in helper types (أنواع المساعدات)
+## Built-in helper types (أنواع المساعدات المدمجة في React)
 
 يوفّر React عدة أنواع مساعِدة تزيل التكرار وتجعّل خصائص مكوّناتك أكثر تعبيرًا. وتتعامل هذه المساعدات مع أنماط شائعة يمرّ بها كل مطوّر React، من إضافة خاصية العناصر الفرعية إلى إدارة المراجع (refs).
 
@@ -585,7 +585,7 @@ const StatusBadge: LeafComponent<{ status: 'online' | 'offline' }> = ({ status }
 };
 ```
 
-### RefAttributes (مراجع آمنة)
+### RefAttributes (RefAttributes: مراجع آمنة من ناحية الأنواع)
 
 حين تحتاج إلى إتاحة المراجع من مكوّناتك، توفّر `RefAttributes` الكتابة الصحيحة:
 
@@ -653,7 +653,7 @@ const FancyInput = forwardRef<HTMLInputElement, FancyInputProps>(
 );
 ```
 
-### Combining helper types (الدمج)
+### Combining helper types (دمج أنواع المساعدين: أنماط من العالم الحقيقي)
 
 تتألق أنواع المساعدين عند دمجها لإنشاء أنماط خصائص تعبيرية وقابلة لإعادة الاستخدام:
 
@@ -704,7 +704,7 @@ function Layout({ sidebar, header, children }: PropsWithChildren<LayoutProps>) {
 }
 ```
 
-### Helpers versus manual types (المقارنة)
+### Helpers versus manual types (أنواع المساعدين مقابل التعريفات اليدوية)
 
 متى ينبغي أن تستخدم هذه المساعدات بدلًا من تعريف الخصائص يدويًا؟
 
@@ -739,7 +739,7 @@ interface VideoPlayerProps {
 >
 > هذه الأنواع المساعدة تتعلق بالوضوح والاتساق. فهي تجعل شيفرتك أكثر قابلية للقراءة عبر التعبير الصريح عن النية — فالمكوّن إما أن يتوقّع عناصر فرعية أو لا يتوقّعها، وإما أن يمرّر المراجع أو لا يمرّرها. استخدمها لجعل واجهات مكوّناتك أكثر قابلية للتنبّؤ.
 
-## Documenting props with JSDoc (توثيق الخصائص)
+## Documenting props with JSDoc (توثيق الخصائص عبر JSDoc)
 
 أنواع TypeScript هي توثيق بحد ذاتها، لكنك أحيانًا تحتاج إلى سياق أكثر:
 
@@ -779,7 +779,7 @@ interface ChartProps {
 }
 ```
 
-## Good patterns and anti-patterns (الأنماط)
+## Good patterns and anti-patterns (الأنماط الشائعة والأنماط المضادة)
 
 ### Good patterns (الأنماط الجيدة للخصائص)
 
@@ -806,7 +806,7 @@ interface FormFieldProps {
 }
 ```
 
-### Anti-patterns to avoid (الأنماط المضادة للخصائص)
+### Anti-patterns to avoid (❌ الأنماط المضادة التي ينبغي تجنّبها)
 
 ```typescript
 // Don't use 'any' for props

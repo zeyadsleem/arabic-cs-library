@@ -396,7 +396,7 @@ declare namespace ReactCompiler {
 
 ## A gradual migration strategy (استراتيجية الانتقال التدريجي)
 
-### Phase 1: leaf components (خطر منخفض)
+### Phase 1: leaf components (المرحلة 1: المكوّنات الطرفية (خطر منخفض))
 
 ابدأ بالمكوّنات الطرفية البسيطة التي لا اعتمادات معقّدة لها:
 
@@ -439,7 +439,7 @@ function ProductCard({ product }: ProductCardProps) {
 }
 ```
 
-### Phase 2: container components (خطر متوسط)
+### Phase 2: container components (المرحلة 2: مكوّنات الحاويات (خطر متوسط))
 
 بعد التأكد من أن المصرّف يعمل مع المكوّنات الطرفية، انتقل إلى مكوّنات الحاويات:
 
@@ -481,7 +481,7 @@ function UserList({ users, onUserSelect }: UserListProps) {
 }
 ```
 
-### Phase 3: complex components (خطر أعلى)
+### Phase 3: complex components (المرحلة 3: المكوّنات المعقّدة (خطر أعلى))
 
 وأخيرًا، انقل المكوّنات المعقّدة التي تتضمّن التأثيرات والمراجع وأنماطًا متقدّمة:
 

@@ -638,7 +638,7 @@ const boolChild: ReactChild = true;        // ❌ Booleans not included
 >
 > صار `ReactChild` مهملًا (deprecated) في أنواع React الأحدث. ينبغي أن تستخدم `ReactNode` أو أن تكون أكثر تحديدًا باستخدام `ReactElement | string | number` بدلًا منه.
 
-### ReactFragment: arrays and keyed children (المصفوفات)
+### ReactFragment: arrays and keyed children (ReactFragment: المصفوفات والعناصر الفرعية ذات المفاتيح)
 
 يمثّل `ReactFragment` قدرة React على تصيير عدة عناصر فرعية دون عنصر التفاف:
 
@@ -695,7 +695,7 @@ const fragment1: ReactFragment = ['Array', 'of', 'items'];
 const fragment2: ReactFragment = new Set([1, 2, 3]); // Any iterable works
 ```
 
-### ReactPortal: rendering outside the tree (خارج الشجرة)
+### ReactPortal: rendering outside the tree (ReactPortal: التصيير خارج الشجرة)
 
 `ReactPortal` هو النوع الذي تعيده `ReactDOM.createPortal`، ويتيح لك تصيير العناصر الفرعية داخل شجرة DOM مختلفة:
 
@@ -735,7 +735,7 @@ function PortalManager({ portals }: { portals: ReactPortal[] }) {
 }
 ```
 
-### The full ReactNode union (الاتحاد الكامل)
+### The full ReactNode union (فهم نوع ReactNode الاتحادي الكامل)
 
 الآن يمكنك أن ترى كيف يُبنى `ReactNode` من هذه القطع:
 
@@ -767,7 +767,7 @@ function FlexibleComponent({ content }: { content: ReactNode }) {
 <FlexibleComponent content={true && <div>Conditional</div>} />
 ```
 
-### When to use these specific types (هذه الأنواع)
+### When to use these specific types (متى تستخدم هذه الأنواع المحددة)
 
 بينما ستستخدم `ReactNode` في 95% من الوقت، فإن معرفة هذه الأنواع المحددة تساعد في سيناريوهات بعينها:
 
@@ -804,11 +804,11 @@ function TextDisplay({ content }: TextDisplayProps) {
 >
 > عمليًا، التزم بـ `ReactNode` ما لم يكن لديك سبب محدد لتكون أكثر تقييدًا. فهذه الأنواع المحددة مفيدة أساسًا لمؤلفي المكتبات أو حين تبني مكوّنات شديدة التخصص.
 
-## Real-world guidance (إرشادات واقعية)
+## Real-world guidance (إرشادات من العالم الحقيقي)
 
 إليك كيفية الاختيار بين هذه الأنواع في السيناريوهات الشائعة:
 
-### Children props: usually ReactNode (في أغلب الحالات)
+### Children props: usually ReactNode (خصائص العناصر الفرعية: ReactNode في أغلب الحالات)
 
 ```typescript
 // ✅ Good: Flexible children prop
@@ -822,7 +822,7 @@ interface Props {
 }
 ```
 
-### Render functions: ReactNode (عادةً)
+### Render functions: ReactNode (دوال التصيير: ReactNode عادةً)
 
 ```typescript
 interface Props {
@@ -847,7 +847,7 @@ function Layout({ renderHeader, renderFooter }: Props) {
 />;
 ```
 
-### Element props: ReactElement for processing (عند المعالجة)
+### Element props: ReactElement for processing (خصائص العناصر: ReactElement حين تحتاج إلى المعالجة)
 
 ```typescript
 interface Props {
@@ -872,7 +872,7 @@ function Dropdown({ trigger, icon }: Props) {
 }
 ```
 
-### Return types: let TypeScript infer (دع الاستنتاج)
+### Return types: let TypeScript infer (أنواع عائدات المكوّنات: دع TypeScript يستنتج)
 
 ```typescript
 // ✅ Let TypeScript infer JSX.Element
@@ -892,9 +892,9 @@ function ConditionalButton({ show }: { show: boolean }): ReactNode {
 }
 ```
 
-## Common mistakes and fixes (أخطاء شائعة)
+## Common mistakes and fixes (الأخطاء الشائعة والحلول)
 
-### Mistake 1: ReactElement for children (الخطأ الأول)
+### Mistake 1: ReactElement for children (الخطأ 1: استخدام ReactElement للعناصر الفرعية)
 
 ```typescript
 // ❌ This breaks with strings, numbers, arrays
@@ -908,7 +908,7 @@ interface Props {
 }
 ```
 
-### Mistake 2: forgetting conditionals (الخطأ الثاني)
+### Mistake 2: forgetting conditionals (الخطأ 2: نسيان التصيير الشرطي)
 
 ```typescript
 // ❌ This can return null, but JSX.Element doesn't allow it
@@ -924,7 +924,7 @@ function ConditionalComponent({ show }: { show: boolean }): ReactNode {
 }
 ```
 
-### Mistake 3: over-typing render props (الخطأ الثالث)
+### Mistake 3: over-typing render props (الخطأ 3: تقييد دوال التصيير أكثر من اللازم)
 
 ```typescript
 // ❌ Too restrictive—breaks with conditional rendering
@@ -938,7 +938,7 @@ interface Props {
 }
 ```
 
-## A children typing decision tree (شجرة قرار)
+## A children typing decision tree (شجرة قرار لكتابة أنواع العناصر الفرعية)
 
 إليك دليلك المعتمد لكتابة أنواع العناصر الفرعية والخصائص المرتبطة بها:
 

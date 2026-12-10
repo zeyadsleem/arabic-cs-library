@@ -829,7 +829,7 @@ const iconLoaders: Record<IconName, () => Promise<any>> = {
 };
 ```
 
-## Platform-specific types (الويب مقابل React Native)
+## Platform-specific types (أنواع خاصة بكل منصة (الويب مقابل React Native))
 
 ```typescript
 // index.d.ts

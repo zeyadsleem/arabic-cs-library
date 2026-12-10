@@ -290,7 +290,7 @@ const { data, error } = useUser('123');
 - فضّل إعادة بيانات مُنمَّطة من دوال الجلب (fetchers) والاستنتاج عبر `ReturnType` أو مُساعد صغير اسمه `InferPromise`.
 - حدّد معامل نوع الخطأ (error type parameter) afin تتّسق معالجة `error` في واجهة المستخدم.
 
-## Advanced query patterns (أنماط متقدمة)
+## Advanced query patterns (أنماط الاستعلام المتقدمة)
 
 ## Dependent queries (استعلامات الاعتمادية)
 
@@ -383,7 +383,7 @@ function InfinitePostList() {
 }
 ```
 
-## Cache management (الذاكرة المؤقتة)
+## Cache management (إدارة الذاكرة المؤقتة والإبطال)
 
 إحدى أقوى قدرات React Query هي الإدارة الذكية للذاكرة المؤقتة. ومع tRPC تحصل على أدوات مُنمَّطة لإدارة الذاكرة المؤقتة:
 
@@ -422,7 +422,7 @@ function useUserActions(userId: string) {
 }
 ```
 
-## Prefetching (الجلب المسبق)
+## Prefetching (التحسين عبر الجلب المسبق)
 
 يمكنك جلب البيانات مسبقًا قبل أن تلزم — وهو أمر ممتاز لحالات التمرير المؤشر (hover states) أو التنقّل المتوقّع:
 
@@ -463,7 +463,7 @@ export async function getStaticProps() {
 }
 ```
 
-## Error handling strategies (معالجة الأخطاء)
+## Error handling strategies (استراتيجيات معالجة الأخطاء)
 
 يتكامل tRPC مع معالجة الأخطاء في React Query، لكن يمكنك تخصيص سلوك الأخطاء:
 
@@ -611,7 +611,7 @@ function PostFeed() {
 }
 ```
 
-## Real architecture patterns (البنية المعمارية)
+## Real architecture patterns (أنماط البنية المعمارية في العالم الحقيقي)
 
 ### Organizing queries (تنظيم الاستعلامات)
 
@@ -646,7 +646,7 @@ const { data: user } = trpc.users.getUser.useQuery({ id: '1' });
 const createPost = trpc.posts.createPost.useMutation();
 ```
 
-### Hooks for business logic (خُطّافات مخصّصة)
+### Hooks for business logic (خُطّافات مخصّصة لمنطق العمل)
 
 غلّف أنماط الاستعلامات المعقّدة في خُطّافات مخصّصة:
 
@@ -668,9 +668,9 @@ function useUserWithPosts(userId: string) {
 }
 ```
 
-## Common mistakes (أخطاء شائعة)
+## Common mistakes (الأخطاء الشائعة والحلول)
 
-### Confusing cache keys (مفاتيح الذاكرة)
+### Confusing cache keys (الالتباس في مفاتيح الذاكرة المؤقتة)
 
 تذكّر أن tRPC يولّد مفاتيح الذاكرة المؤقتة بناءً على أسماء الإجراءات (procedure names) ومدخلاتها:
 
@@ -703,7 +703,7 @@ const updateUser = trpc.updateUser.useMutation({
 });
 ```
 
-### Memory leaks in subscriptions (تسرّب الذاكرة)
+### Memory leaks in subscriptions (تسرّب الذاكرة مع الاشتراكات)
 
 نظّف الاشتراكات دائمًا:
 

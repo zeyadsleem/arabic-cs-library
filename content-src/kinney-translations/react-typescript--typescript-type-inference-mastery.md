@@ -47,7 +47,7 @@ const doubled = items.map((x) => x * 2); // number[]
 const names = users.map((u) => u.name); // string[]
 ```
 
-### Function return types (في بعض الأحيان)
+### Function return types (أنواع إرجاع الدوال (في بعض الأحيان))
 
 ```typescript
 // Return type is inferred from implementation

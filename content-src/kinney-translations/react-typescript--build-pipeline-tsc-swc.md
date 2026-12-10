@@ -146,7 +146,7 @@ export default defineConfig({
 });
 ```
 
-### SWC config (اختياري)
+### SWC config (ضبط SWC (اختياري))
 
 إن أردت استخدام SWC مباشرةً في البناء، فأنشئ ملف `.swcrc`:
 
