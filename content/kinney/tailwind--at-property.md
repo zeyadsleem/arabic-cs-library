@@ -44,7 +44,7 @@ source: "https://stevekinney.com/courses/tailwind/at-property"
 
 ## Key Distinctions (فروق جوهرية)
 
-### `@theme` (أنت تستخدم هذا)
+### `@theme` (You use this) (أنت تستخدم هذا)
 
 عرّف **design tokens (رموز التصميم)** التي تولّد utilities:
 
@@ -55,7 +55,7 @@ source: "https://stevekinney.com/courses/tailwind/at-property"
 }
 ```
 
-### `@property` (Tailwind يستخدم هذا)
+### `@property` (Tailwind uses this) (Tailwind يستخدم هذا)
 
 تنفيذ داخلي للإطار يتيح ميزات CSS الحديثة.
 

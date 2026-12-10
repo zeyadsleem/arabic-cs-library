@@ -18,7 +18,7 @@ source: "https://stevekinney.com/courses/tailwind/screen-reader-support"
 
 تقدّم المتصفحات محيطات افتراضية للعناصر التي تحوز على التركيز، لكنك غالبًا ما تحتاج إلى تنسيق مخصّص. توفّر Tailwind utilities مثل `outline-2` و`outline-blue-500` لضبط سماكة المحيط ولونه. طبّقها باستخدام صيغة `focus:`.
 
-### `outline-hidden` مقابل `outline-none`
+### `outline-hidden` vs `outline-none` (`outline-hidden` مقابل `outline-none`)
 
 إذا أخفتَ محيط المتصفح الافتراضي، فطبّق تنسيق تركيزك الخاص لأغراض الوصولية. تُخفي أداة `outline-hidden` المحيط الافتراضي مع الحفاظ عليه في وضع الألوان القسرية. أمّا أداة `outline-none` فتضبط `outline-style: none` صراحةً، فتزيل المحيط تمامًا.
 

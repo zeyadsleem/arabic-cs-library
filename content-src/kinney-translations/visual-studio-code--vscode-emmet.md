@@ -51,7 +51,7 @@ title: "اختصارات Emmet"
 
 > **إذا لم تكن متأكدًا من الاختصار الذي تستخدمه، فاكتب جزءًا من المقتطف واضغط `Ctrl+Space` (أو `Cmd+Space` على macOS) لترى اقتراحات Emmet.**
 
-## Emmet في JSX/TSX
+## Emmet in JSX/TSX (Emmet في JSX/TSX)
 
 يستطيع Emmet أيضًا أن يرفع إنتاجيتك في ملفات React. ولتضمن عمله بشكل صحيح في ملفات `.jsx` أو `.tsx`، اضبط إعدادات Visual Studio Code ليُعامل Emmet هذه الملفات كملفات HTML. ومن الأساليب الشائعة إضافة الإعداد التالي في `settings.json`:
 

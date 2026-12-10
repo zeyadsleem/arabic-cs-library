@@ -114,7 +114,7 @@ describe('toEqual', () => {
 });
 ```
 
-## toEqual مقابل toStrictEqual
+## toEqual vs. toStrictEqual (toEqual مقابل toStrictEqual)
 
 `toStrictEqual` أكثر… صرامة بقليل.
 

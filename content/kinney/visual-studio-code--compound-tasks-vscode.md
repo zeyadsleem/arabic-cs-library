@@ -37,7 +37,7 @@ source: "https://stevekinney.com/courses/visual-studio-code/compound-tasks-vscod
 
 عند تنسيق مهام متعددة، تحتاج إلى التحكّم في المهام التي تُشغَّل (`dependsOn`) وفي طريقة تشغيلها بالنسبة إلى بعضها (`dependsOrder`). وتقبل خاصية `dependsOrder` ثلاث قيم، لكل منها سلوك مختلف:
 
-### `sequence` (الافتراضي)
+### `sequence` (Default) (الافتراضي)
 
 تعمل المهام تسلسليًا بالترتيب المذكور تمامًا في مصفوفة `dependsOn`. ويجب أن تكتمل كل مهمة قبل أن تبدأ التالية.
 

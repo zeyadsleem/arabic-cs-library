@@ -66,7 +66,7 @@ export const Button = ({ className, size = 'md', disabled = false, ...props }: B
 };
 ```
 
-## `clsx` و`tailwind-merge`
+## `clsx` and `tailwind-merge` (`clsx` و`tailwind-merge`)
 
 بدون هذه التركيبة، قد تكتب شيئًا كالتالي:
 

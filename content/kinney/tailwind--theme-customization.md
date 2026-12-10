@@ -45,7 +45,7 @@ source: "https://stevekinney.com/courses/tailwind/theme-customization"
 
 لنتصفّح الفضاءات الرئيسية ونبنِ نظام تصميم مخصّصًا خطوة بخطوة:
 
-#### Colors (الألوان)
+#### Colors (`--color-*`) (الألوان)
 
 الألوان هي أساس معظم أنظمة التصميم. وإليك كيفية بناء لوحة ألوان شاملة:
 
@@ -77,7 +77,7 @@ source: "https://stevekinney.com/courses/tailwind/theme-customization"
 - `bg-success`، `text-success`، `border-success`
 - `bg-surface`، `text-surface`، `border-surface`
 
-#### Typography (التنضيب)
+#### Typography (`--font-*`, `--text-*`, `--font-weight-*`) (الطباعة)
 
 تتطلّب أنظمة التنضيب تنسيقًا بين عائلات الخطوط وأحجامها وأوزانها:
 
@@ -109,7 +109,7 @@ source: "https://stevekinney.com/courses/tailwind/theme-customization"
 }
 ```
 
-#### Spacing (المسافات)
+#### Spacing (`--spacing-*`) (المسافات)
 
 المسافات المتّسقة أمر بالغ الأهمية للتسلسل البصري:
 
