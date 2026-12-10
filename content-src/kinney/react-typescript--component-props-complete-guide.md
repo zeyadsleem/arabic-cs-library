@@ -343,7 +343,7 @@ function Button(props: ButtonProps) {
 
 Generics make components truly reusable while maintaining type safety:
 
-````typescript
+```typescript
 interface SelectProps<T> {
   options: T[];
   value?: T;
@@ -352,6 +352,7 @@ interface SelectProps<T> {
   getValue: (option: T) => string | number;
   placeholder?: string;
 }
+```
 
 ## Generic TextField with Typed onChange
 
@@ -447,7 +448,7 @@ onChange={setColor}
 getLabel={(c) => c}
 getValue={(c) => c}
 />
-````
+```
 
 ## Extending HTML Element Props
 

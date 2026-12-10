@@ -210,12 +210,13 @@ export function createStateActionContext<State, Actions>(displayName: string) {
 
 Here’s how you’d use it with a todo list:
 
-````typescript
+```typescript
 interface TodoState {
   todos: Todo[];
   filter: 'all' | 'active' | 'completed';
   isLoading: boolean;
 }
+```
 
 ## Example: Non‑Nullable ThemeContext
 
@@ -246,7 +247,7 @@ export function ThemeToggle() {
     </button>
   );
 }
-````
+```
 
 ```typescript
 interface TodoActions {

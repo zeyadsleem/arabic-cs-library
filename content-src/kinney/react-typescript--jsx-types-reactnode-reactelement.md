@@ -574,7 +574,7 @@ function processElement(element: ReactElement<{ className?: string }>) {
 
 Here’s a pattern that shows the practical differences:
 
-````typescript
+```typescript
 interface LayoutProps {
   // ReactNode: Just render as-is
   header: ReactNode;
@@ -615,6 +615,7 @@ function Layout({ header, footer, sidebar, navigation, children }: LayoutProps) 
     </div>
   );
 }
+```
 
 ## The Building Blocks: ReactChild, ReactFragment, and ReactPortal
 
@@ -637,7 +638,7 @@ const elementChild: ReactChild = <div>Content</div>;
 const nullChild: ReactChild = null;        // ❌ Not included
 const arrayChild: ReactChild = [1, 2, 3];  // ❌ Arrays not included
 const boolChild: ReactChild = true;        // ❌ Booleans not included
-````
+```
 
 > **Note**
 >

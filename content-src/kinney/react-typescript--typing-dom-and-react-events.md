@@ -250,7 +250,7 @@ function FormElementExamples() {
 
 Sometimes you want to write reusable event handlers that work with multiple element types. TypeScript generics make this possible:
 
-````typescript
+```typescript
 import { ChangeEvent } from 'react';
 
 // ✅ Generic handler that works with any form element
@@ -272,6 +272,7 @@ function createFormHandler<T extends HTMLElement>(
     callback(name, value);
   };
 }
+```
 
 ## Typed Event Helpers and Overloads
 
@@ -390,7 +391,7 @@ function EventDelegationExample() {
     </ul>
   );
 }
-````
+```
 
 ## Common Patterns and Best Practices
 

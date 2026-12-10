@@ -340,7 +340,7 @@ function Button(props: ButtonProps) {
 
 تجعل الأنواع العامة المكوّنات قابلة لإعادة الاستخدام حقًا مع الحفاظ على أمان الأنواع:
 
-````typescript
+```typescript
 interface SelectProps<T> {
   options: T[];
   value?: T;
@@ -349,10 +349,11 @@ interface SelectProps<T> {
   getValue: (option: T) => string | number;
   placeholder?: string;
 }
+```
 
-## Generic TextField with Typed onChange
+## Generic TextField with Typed onChange (حقل TextField عام مع onChange مكتوب النوع)
 
-Create a `TextField` that accepts `value`/`defaultValue` generically and narrows `onChange` to the right event based on the underlying element.
+أنشئ حقل `TextField` يقبل `value`/`defaultValue` بشكل عام، ويضيّق `onChange` إلى الحدث الصحيح بحسب العنصر الأساسي.
 
 ```tsx
 type TextFieldAs = 'input' | 'textarea';
@@ -444,7 +445,7 @@ onChange={setColor}
 getLabel={(c) => c}
 getValue={(c) => c}
 />
-````
+```
 
 ## توسيع خصائص عناصر HTML
 

@@ -196,7 +196,7 @@ function UserCard({ user }: { user: { id: string; name: string; email: string } 
 
 تعمل طفرات tRPC بسلاسة تامّة مع أنماط التحديث المتفائلة في React Query:
 
-````typescript
+```typescript
 function CreateUserForm() {
   const utils = trpc.useUtils();
 
@@ -250,10 +250,11 @@ function CreateUserForm() {
     </form>
   );
 }
+```
 
-## Vanilla React Query: Typed Patterns
+## Vanilla React Query: Typed Patterns (أنماط React Query المكتوبة النوع)
 
-Even without tRPC, you can get strong typing with plain React Query by typing your fetchers, query keys, and error types.
+حتى بدون tRPC، يمكنك الحصول على أنواع قوية باستخدام React Query وحدها، عبر تحديد أنواع دوال الجلب ومفاتيح الاستعلام وأنواع الأخطاء.
 
 ```ts
 import { useQuery, UseQueryResult } from '@tanstack/react-query';
@@ -284,7 +285,7 @@ function useUser(id: string): UseQueryResult<UserData, Error> {
 
 // Usage
 const { data, error } = useUser('123');
-````
+```
 
 - استخدم `as const` في مفاتيح الاستعلامات (query keys) لتبقيها حرفية ومستقرة.
 - فضّل إعادة بيانات مُنمَّطة من دوال الجلب (fetchers) والاستنتاج عبر `ReturnType` أو مُساعد صغير اسمه `InferPromise`.

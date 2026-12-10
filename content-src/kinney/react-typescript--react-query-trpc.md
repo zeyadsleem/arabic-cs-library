@@ -201,7 +201,7 @@ Notice how there’s no manual typing needed—tRPC inferred the return types fr
 
 tRPC mutations work seamlessly with React Query’s optimistic update patterns:
 
-````typescript
+```typescript
 function CreateUserForm() {
   const utils = trpc.useUtils();
 
@@ -255,6 +255,7 @@ function CreateUserForm() {
     </form>
   );
 }
+```
 
 ## Vanilla React Query: Typed Patterns
 
@@ -289,7 +290,7 @@ function useUser(id: string): UseQueryResult<UserData, Error> {
 
 // Usage
 const { data, error } = useUser('123');
-````
+```
 
 - Use `as const` on query keys to keep them literal and stable.
 - Prefer returning typed data from fetchers and inferring with `ReturnType` or a small `InferPromise` helper.

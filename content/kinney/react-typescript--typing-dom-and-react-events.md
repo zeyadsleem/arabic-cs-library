@@ -247,7 +247,7 @@ function FormElementExamples() {
 
 أحيانًا تريد كتابة معالِج أحداث قابل لإعادة الاستخدام يعمل مع عدة أنواع من العناصر. المعاملات العامة (generics) في TypeScript تجعل ذلك ممكنًا:
 
-````typescript
+```typescript
 import { ChangeEvent } from 'react';
 
 // ✅ Generic handler that works with any form element
@@ -269,10 +269,11 @@ function createFormHandler<T extends HTMLElement>(
     callback(name, value);
   };
 }
+```
 
-## Typed Event Helpers and Overloads
+## Typed Event Helpers and Overloads (معالجات الأحداث المكتوبة والتحميل الزائد)
 
-Sometimes you want ergonomic handlers that accept either raw events or pre-extracted values. You can model this with function overloads while keeping call sites clean.
+أحيانًا تريد معالجات مريحة تقبل إما الأحداث الخام أو القيم المستخرجة مسبقًا. يمكنك نمذجة ذلك عبر تحميل الدوال الزائد مع إبقاء مواضع الاستدعاء نظيفة.
 
 ```tsx
 // Overload to accept either the event or the extracted value
@@ -314,7 +315,7 @@ function onArrow(handler: (key: ArrowKey, e: React.KeyboardEvent) => void) {
 <div onKeyDown={onArrow((key) => console.log('pressed', key))} />
 ```
 
-These helpers keep component code concise while preserving strong typing for both ergonomic and low-level cases.
+تُبقي هذه المساعدات شيفرة المكوّن موجزة مع الحفاظ على أنواع قوية في الحالتين: الحالة المريحة والحالة منخفضة المستوى.
 
 ```tsx
 function GenericForm() {
@@ -335,9 +336,9 @@ return (
 }
 ```
 
-## Custom Event Handlers and Event Delegation
+## Custom Event Handlers and Event Delegation (معالجات الأحداث المخصّصة وتفويض الأحداث)
 
-Sometimes you need to create custom event handlers or implement event delegation patterns. Here's how to do it with proper typing:
+أحيانًا تحتاج إلى إنشاء معالجات أحداث مخصّصة أو تطبيق أنماط تفويض الأحداث. وإليك كيف تفعل ذلك مع الأنواع الصحيحة:
 
 ```ts
 import { MouseEvent, useRef } from 'react';
@@ -387,7 +388,7 @@ function EventDelegationExample() {
     </ul>
   );
 }
-````
+```
 
 ## الأنماط الشائعة وأفضل الممارسات
 

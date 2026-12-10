@@ -207,16 +207,17 @@ export function createStateActionContext<State, Actions>(displayName: string) {
 
 إليك كيف تستخدمه مع قائمة مهام:
 
-````typescript
+```typescript
 interface TodoState {
   todos: Todo[];
   filter: 'all' | 'active' | 'completed';
   isLoading: boolean;
 }
+```
 
-## Example: Non‑Nullable ThemeContext
+## Example: Non‑Nullable ThemeContext (مثال: ThemeContext غير قابل للعدم)
 
-A concrete example with a `ThemeContext` that can’t be used outside its provider.
+مثال ملموس مع `ThemeContext` لا يمكن استخدامه خارج مزوّده.
 
 ```tsx
 type Theme = 'light' | 'dark';
@@ -243,7 +244,7 @@ export function ThemeToggle() {
     </button>
   );
 }
-````
+```
 
 ```typescript
 interface TodoActions {

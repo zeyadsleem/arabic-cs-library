@@ -230,7 +230,7 @@ function Collapsible({ title, children, defaultOpen = false }: CollapsibleProps)
 
 حين تحتاج إلى معالجة العناصر الفرعية أو فحصها، يوفّر React عدة دوال مساعدة. إليك كيفية استخدامها مع كتابة أنواع TypeScript صحيحة:
 
-### React.Children.map
+### React.Children.map (الدالة Children.map)
 
 حين تحتاج إلى تحويل كل عنصر فرعي:
 
@@ -259,7 +259,7 @@ function AddClassToChildren({ children }: WrapperProps) {
 }
 ```
 
-### React.Children.count
+### React.Children.count (الدالة Children.count)
 
 يعدّ العناصر الفرعية القابلة للتصيير (يتجاهل `null` و`undefined` والقيم المنطقية):
 
@@ -283,7 +283,7 @@ function List({ children, showCount }: ListProps) {
 }
 ```
 
-### React.Children.only
+### React.Children.only (الدالة Children.only)
 
 حين تحتاج إلى عنصر فرعي واحد بالضبط:
 
@@ -569,7 +569,7 @@ function processElement(element: ReactElement<{ className?: string }>) {
 
 إليك نمطًا يوضّح الفروق العملية:
 
-````typescript
+```typescript
 interface LayoutProps {
   // ReactNode: Just render as-is
   header: ReactNode;
@@ -610,14 +610,15 @@ function Layout({ header, footer, sidebar, navigation, children }: LayoutProps) 
     </div>
   );
 }
+```
 
-## The Building Blocks: ReactChild, ReactFragment, and ReactPortal
+## The Building Blocks: ReactChild, ReactFragment, and ReactPortal (اللبنات الأساسية: ReactChild وReactFragment وReactPortal)
 
-While `ReactNode` is the umbrella type for everything React can render, it's actually composed of several more specific types. Understanding these building blocks helps you write more precise types when needed and debug type errors more effectively.
+بينما `ReactNode` هو النوع الجامع لكل ما يستطيع React عرضه، فهو في الواقع مركّب من عدة أنواع أكثر تحديدًا. وفهم هذه اللبنات يساعدك على كتابة أنواع أدقّ عند الحاجة، وعلى تتبّع أخطاء الأنواع بفعالية أكبر.
 
-### ReactChild: The Simple Renderable
+### ReactChild: The Simple Renderable (الطفل البسيط القابل للعرض)
 
-`ReactChild` represents the simplest things React can render—individual primitive values or elements:
+يمثّل `ReactChild` أبسط ما يستطيع React عرضه: القيم الأولية المفردة أو العناصر.
 
 ```tsx
 // ReactChild is a union of the basic renderable units
@@ -632,7 +633,7 @@ const elementChild: ReactChild = <div>Content</div>;
 const nullChild: ReactChild = null;        // ❌ Not included
 const arrayChild: ReactChild = [1, 2, 3];  // ❌ Arrays not included
 const boolChild: ReactChild = true;        // ❌ Booleans not included
-````
+```
 
 > **ملاحظة**
 >
