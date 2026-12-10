@@ -191,6 +191,12 @@
         "firstSection": "54.6"
       },
       {
+        "en": "block group",
+        "ar": "مجموعة الكتل",
+        "firstPage": "lab-projects-xv6--index",
+        "firstSection": "H.9"
+      },
+      {
         "en": "blocked",
         "ar": "محجوبة",
         "firstPage": "cpu-intro--index",
@@ -515,6 +521,12 @@
         "firstSection": "F.7"
       },
       {
+        "en": "defragmentation",
+        "ar": "إزالة التجزئة",
+        "firstPage": "lab-projects-systems--index",
+        "firstSection": "G.7"
+      },
+      {
         "en": "device driver",
         "ar": "سائق جهاز",
         "firstPage": "intro--index",
@@ -659,6 +671,12 @@
         "firstSection": "7.2"
       },
       {
+        "en": "fast file system",
+        "ar": "نظام الملفات السريع",
+        "firstPage": "lab-projects-xv6--index",
+        "firstSection": "H.9"
+      },
+      {
         "en": "fast file system (FFS)",
         "ar": "نظام الملفات السريع",
         "firstPage": "file-ffs--index",
@@ -705,6 +723,12 @@
         "ar": "نظام الملفات",
         "firstPage": "intro--index",
         "firstSection": "2.4"
+      },
+      {
+        "en": "file system checker",
+        "ar": "مدقق نظام الملفات",
+        "firstPage": "lab-projects-systems--index",
+        "firstSection": "G.6"
       },
       {
         "en": "file system checker (fsck)",
@@ -1119,6 +1143,12 @@
         "ar": "الذاكرة",
         "firstPage": "intro--index",
         "firstSection": "2"
+      },
+      {
+        "en": "memory allocation",
+        "ar": "تخصيص الذاكرة",
+        "firstPage": "lab-projects-systems--index",
+        "firstSection": "G.3"
       },
       {
         "en": "memory leak",
@@ -2140,6 +2170,12 @@
         "ar": "كتلة تحكم بالخيط",
         "firstPage": "threads-intro--index",
         "firstSection": "26"
+      },
+      {
+        "en": "thread pool",
+        "ar": "مجموعة الخيوط",
+        "firstPage": "lab-projects-systems--index",
+        "firstSection": "G.5"
       },
       {
         "en": "thread safe",
