@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            if (prefs && prefs.font === 'naskh') {
+              document.documentElement.dataset.readingFont = 'naskh';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link href="../../../../_app/immutable/entry/start.C106A9vR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B2uxmA6V.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/nkzdEruF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B1w1HElr.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.3ZCeRUe-.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DJ1rMadR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6V6y1M9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DtKf6YZM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CTqHUvNS.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DI3w3fXd.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="اختبار إنشاء المهمة — الجزء الرابع: الاختبارات التكاملية والنشر والمراقبة"/><!----><title>اختبار إنشاء المهمة | تطبيق إدارة مهام جاهز للإنتاج بلغة Go</title>
+		<link href="../../../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/go-tasker">تطبيق إدارة مهام جاهز للإنتاج بلغة Go</a> <span class="reader-bar__chapter">› الجزء الرابع: الاختبارات التكاملية والنشر والمراقبة</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 4 من 4">4 / 4</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/go-tasker/part4/frontend-api-contract-benefits">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/go-tasker/part4/remaining-repository-tests">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>الجزء الأول: قاعدة البيانات والنماذج وكائنات النقل</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part1/index">نظرة عامة على المشروع</a></li><li><a href="../../../../book/go-tasker/part1/cloning-the-boilerplate">نسخ المشروع الأساسي (Boilerplate)</a></li><li><a href="../../../../book/go-tasker/part1/project-renaming">إعادة تسمية المشروع وتهيئته</a></li><li><a href="../../../../book/go-tasker/part1/environment-configuration">إعداد متغيّرات البيئة</a></li><li><a href="../../../../book/go-tasker/part1/observability-and-email">المراقبة والبريد الإلكتروني</a></li><li><a href="../../../../book/go-tasker/part1/object-storage-setup">تهيئة تخزين الملفات (S3)</a></li><li><a href="../../../../book/go-tasker/part1/database-configuration">إعداد قاعدة البيانات</a></li><li><a href="../../../../book/go-tasker/part1/api-testing-and-docs">اختبار الواجهة وتوثيقها</a></li><li><a href="../../../../book/go-tasker/part1/database-schema-design">تصميم مخطط قاعدة البيانات</a></li><li><a href="../../../../book/go-tasker/part1/data-models">بناء النماذج (Models)</a></li><li><a href="../../../../book/go-tasker/part1/dto-and-validation">كائنات النقل والتحقّق (DTOs)</a></li><!--]--></ul><h3>الجزء الثاني: المستودعات والخدمات والمعالجات وعقد OpenAPI</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part2/index">نظرة عامة على الجزء الثاني</a></li><li><a href="../../../../book/go-tasker/part2/repository-pattern">نمط المستودع: الطبقات والمسؤوليات</a></li><li><a href="../../../../book/go-tasker/part2/create-todo">إنشاء مهمة: من الخدمة إلى الاستعلام</a></li><li><a href="../../../../book/go-tasker/part2/sql-query">كتابة الاستعلام وإرجاع الصفّ</a></li><li><a href="../../../../book/go-tasker/part2/finalizing-create-todo">إتمام الإنشاء وربط المرفقات</a></li><li><a href="../../../../book/go-tasker/part2/get-todo-by-id">جلب مهمة واحدة بمعرّفها</a></li><li><a href="../../../../book/go-tasker/part2/complex-query-logic">استعلام مركّب للمهمة المكتملة</a></li><li><a href="../../../../book/go-tasker/part2/paginated-list">قائمة مُصفَّحة بالصفحات</a></li><li><a href="../../../../book/go-tasker/part2/update-and-delete">التعديل والحذف</a></li><li><a href="../../../../book/go-tasker/part2/stats-and-category-repository">الإحصاءات ومستودع التصنيفات</a></li><li><a href="../../../../book/go-tasker/part2/comment-and-category-logic">التعليقات ومنطق التصنيفات</a></li><li><a href="../../../../book/go-tasker/part2/service-layer">طبقة الخدمة ومنطق العمل</a></li><li><a href="../../../../book/go-tasker/part2/handlers-and-routes">المعالجات (Handlers)</a></li><li><a href="../../../../book/go-tasker/part2/schema-and-api-testing">المسارات، عقد OpenAPI واختبار الواجهة</a></li><!--]--></ul><h3>الجزء الثالث: المرفقات وقوالب البريد والطابور والمهام المجدولة</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part3/index">نظرة عامة على الجزء الثالث</a></li><li><a href="../../../../book/go-tasker/part3/s3-presigned-urls">عميل S3 والروابط الموقّعة مسبقًا</a></li><li><a href="../../../../book/go-tasker/part3/attachment-repository">مستودع المرفقات وخدمتها</a></li><li><a href="../../../../book/go-tasker/part3/attachment-endpoints">نقاط الرفع والتنزيل والحذف</a></li><li><a href="../../../../book/go-tasker/part3/email-templates">قوالب البريد بـ React Email</a></li><li><a href="../../../../book/go-tasker/part3/reminder-email-job">مهمة بريد التذكير</a></li><li><a href="../../../../book/go-tasker/part3/job-queue-and-workers">طابور المهام والعمّال</a></li><li><a href="../../../../book/go-tasker/part3/cron-module-setup">تهيئة وحدة العمليات المجدولة</a></li><li><a href="../../../../book/go-tasker/part3/notification-jobs">مهام التذكير والتنبيه بالمتأخرات</a></li><li><a href="../../../../book/go-tasker/part3/cron-entrypoint">سطر الأوامر وسجلّ المهام</a></li><li><a href="../../../../book/go-tasker/part3/end-to-end-run">تشغيل شامل عبر اختبارات الواجهة</a></li><!--]--></ul><h3 class="active-chapter">الجزء الرابع: الاختبارات التكاملية والنشر والمراقبة</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part4/index">نظرة عامة على الجزء الرابع</a></li><li><a href="../../../../book/go-tasker/part4/overview-and-testing-setup">الاختبارات التكاملية: الإعداد</a></li><li><a href="../../../../book/go-tasker/part4/frontend-server-launch">تشغيل الواجهة الأمامية</a></li><li><a href="../../../../book/go-tasker/part4/frontend-feature-demonstration">استعراض الميزات في الواجهة</a></li><li><a href="../../../../book/go-tasker/part4/frontend-api-contract-benefits">عقد الواجهة كما يراه العميل</a></li><li><a href="../../../../book/go-tasker/part4/repository-integration-tests" class="active">اختبار إنشاء المهمة</a></li><li><a href="../../../../book/go-tasker/part4/remaining-repository-tests">اختبار بقية دوال المستودع</a></li><li><a href="../../../../book/go-tasker/part4/deployment-preparation">التهيئة للنشر</a></li><li><a href="../../../../book/go-tasker/part4/backend-production-settings">إعدادات الإنتاج في الخلفية</a></li><li><a href="../../../../book/go-tasker/part4/deploying-on-sevalla">النشر على المنصّة</a></li><li><a href="../../../../book/go-tasker/part4/verifying-the-deployment">التحقّق من النشر</a></li><li><a href="../../../../book/go-tasker/part4/post-deployment-validation">التحقّق بعد النشر بالمهام الحقيقية</a></li><li><a href="../../../../book/go-tasker/part4/cron-jobs-in-production">المهامّ المجدولة في الإنتاج</a></li><li><a href="../../../../book/go-tasker/part4/observability-and-final-review">المراقبة ومراجعة المشروع</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>اختبار إنشاء المهمة</h1> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li><a href="#حالة-كاملة-داخل-الاختبار">حالة كاملة داخل الاختبار</a></li><li><a href="#لماذا-trun">لماذا t.Run؟</a></li><li><a href="#المراجع">المراجع</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><p><img src="/arabic-cs-library/images/go-tasker/part4--repository-integration-tests--test-setup.png" alt="محرّر الشيفرة وفيه ملف اختبار المستودع، ودالة SetupTest التي تهيّئ خادم اختبار وترجع دالة تنظيف"></p>
+<h2 id="حالة-كاملة-داخل-الاختبار">حالة كاملة داخل الاختبار</h2>
+<pre><code class="language-go">	t.Run(<span class="hljs-string">&quot;create todo successfully&quot;</span>, <span class="hljs-function"><span class="hljs-keyword">func</span><span class="hljs-params">(t *testing.T)</span></span> {
+		userID := uuid.New().String()
+		dueDate := time.Now().Add(<span class="hljs-number">24</span> * time.Hour)
+		payload := &amp;todo.CreateTodoPayload{
+			Title:       <span class="hljs-string">&quot;Test Todo&quot;</span>,
+			Description: testing_pkg.Ptr(<span class="hljs-string">&quot;Test todo description&quot;</span>),
+			Priority:    testing_pkg.Ptr(todo.PriorityHigh),
+			DueDate:     &amp;dueDate,
+		}
+
+		result, err := todoRepo.CreateTodo(ctx, userID, payload)
+		require.NoError(t, err)
+		require.NotNil(t, result)
+
+		assert.NotEqual(t, uuid.Nil, result.ID)
+		assert.Equal(t, userID, result.UserID)
+		assert.Equal(t, payload.Title, result.Title)
+		assert.Equal(t, payload.Description, result.Description)
+		assert.Equal(t, *payload.Priority, result.Priority)
+		assert.Equal(t, payload.DueDate.Unix(), result.DueDate.Unix())
+		assert.Equal(t, todo.StatusDraft, result.Status)
+		assert.Nil(t, result.CompletedAt)
+		testing_pkg.AssertTimestampsValid(t, result)
+	})
+</code></pre>
+<p>هذه أول حالة في الملف، وهي أفضل مثال على شكل الاختبار الجيد:</p>
+<p><strong>الترتيب</strong> <code>Arrange, Act, Assert</code>: معرّف مستخدم، وحِمل كامل، ثم نداء واحد، ثم تحقّقات.</p>
+<p><strong><code>require.NoError</code> أولًا</strong>، لأنّ الاستمرار بعد فشل الإنشاء يعني التحقّق من <code>nil</code>، وهو فشل ثانٍ يُخفي الأول.</p>
+<p><strong>التحقّقات تفصيلية</strong>: المعرّف ليس صفرًا، والمستخدم هو المستخدم، والعنوان كما أُرسل، والحالة الافتراضية <code>draft</code>، و<code>CompletedAt</code> فارغ. ولو كتبت <code>assert.NotNil(t, result)</code> فقط، لمرّ الاختبار على صفّ ناقص النصف.</p>
+<p><strong><code>testing_pkg.AssertTimestampsValid</code></strong> دالة مساعدة تتحقّق من أنّ <code>created_at</code> و<code>updated_at</code> مضبوطان. هذا النوع من التحقّق يُنسى عادةً، ووجود دالة واحدة له يعني أن يُطبّق في كل اختبار بنفس المعيار.</p>
+<h2 id="لماذا-trun">لماذا <code>t.Run</code>؟</h2>
+<p>كل حالة داخل <code>t.Run</code> تظهر باسمها في التقرير. حين يفشل اختبار واحد من عشرة، يخبرك الاسم أيّها بلا عدّ أسطر. وهذا ما يجعل مجموعة اختبارات كبيرة قابلة للقراءة.</p>
+<h2 id="المراجع">المراجع</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=wdoIff5GjFc&amp;t=626s">فيديو الفصل: اختبار إنشاء المهمة</a></li>
+<li><a href="https://github.com/sriniously/tasker/tree/main">مستودع الدورة على GitHub</a></li>
+<li><a href="https://go.dev/doc/tutorial/database-access">توثيق Go: الوصول إلى قواعد البيانات</a></li>
+</ul>
+<hr>
+<blockquote>
+<p>هذا الدرس شرحٌ عربيٌّ مُعَدّ عن فصل «Todo repository integration tests» من دورة إدارة المهام بلغة Go؛ والشيفرة فيه من مستودع الدورة، والترجمة غير رسمية وحقوق العمل الأصلي محفوظة لصاحبه ولقناته.</p>
+</blockquote>
+<!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/go-tasker/part4/frontend-api-contract-benefits"><span class="prev-next__label">السابق</span> <span class="prev-next__title">عقد الواجهة كما يراه العميل</span></a><!--]--> <!--[0--><a href="../../../../book/go-tasker/part4/remaining-repository-tests"><span class="prev-next__label">التالي</span> <span class="prev-next__title">اختبار بقية دوال المستودع</span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_b57xdp = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.C106A9vR.js"),
+						import("../../../../_app/immutable/entry/app.B1w1HElr.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>

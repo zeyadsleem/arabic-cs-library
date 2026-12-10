@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme');
+          if (theme === 'dark') {
+            document.documentElement.dataset.theme = 'dark';
+          }
+          var prefsRaw = localStorage.getItem('arabic-cs-library:reader-prefs');
+          if (prefsRaw) {
+            var prefs = JSON.parse(prefsRaw);
+            if (prefs && prefs.font === 'naskh') {
+              document.documentElement.dataset.readingFont = 'naskh';
+            }
+            if (prefs && (prefs.size === 'sm' || prefs.size === 'lg')) {
+              document.documentElement.dataset.readingSize = prefs.size;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <link href="../../../../_app/immutable/entry/start.C106A9vR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B2uxmA6V.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CYLJdQW4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/nkzdEruF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.B1w1HElr.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CyxXKpMX.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CigW3mZn.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BAUNM8kO.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B7naE1YM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.3ZCeRUe-.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BoLdsylw.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DJ1rMadR.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Dd9y_nmo.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B08B5jt4.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C6V6y1M9.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DtKf6YZM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.CTqHUvNS.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DI3w3fXd.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CAzqfqDz.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BV72drrK.js" rel="modulepreload">
+		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="استعراض الميزات في الواجهة — الجزء الرابع: الاختبارات التكاملية والنشر والمراقبة"/><!----><title>استعراض الميزات في الواجهة | تطبيق إدارة مهام جاهز للإنتاج بلغة Go</title>
+		<link href="../../../../_app/immutable/assets/0.BeJlN9jA.css" rel="stylesheet">
+		<link href="../../../../_app/immutable/assets/5.BQWGu24R.css" rel="stylesheet">
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip-link" href="#main">الانتقال إلى المحتوى</a> <header class="press-header"><div class="press-header__rule"></div> <div class="container press-header__inner"><a class="press-mark" href="../../../../"><span class="press-mark__name">المكتبة العربية</span> <span class="press-mark__desk">لعلوم الحاسوب</span></a> <form class="header-search" method="get" action="../../../../search" role="search"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"></circle><path d="M15 15l5 5"></path></svg> <input type="search" name="q" placeholder="ابحث في الكتب والأقسام…" value="" aria-label="البحث في المكتبة"/></form> <nav class="press-nav" aria-label="التنقل"><!--[--><a href="../../../../">المكتبة</a><a href="../../../../path">خارطة التعلّم</a><a href="../../../../english">مدرسة الإنجليزية</a><a href="../../../../about">عن المكتبة</a><!--]--> <a href="../../../../search">البحث</a></nav> <button class="press-nav theme-toggle" aria-label="تبديل السمة" title="تبديل السمة"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><!--]--></button> <button class="press-nav press-menu-toggle" aria-label="فتح القائمة" aria-expanded="false"><!--[-1--><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"></path></svg><!--]--></button></div></header> <main id="main"><!--[--><div class="reader-bar"><div class="container reader-bar__inner"><a class="reader-bar__book" href="../../../../book/go-tasker">تطبيق إدارة مهام جاهز للإنتاج بلغة Go</a> <span class="reader-bar__chapter">› الجزء الرابع: الاختبارات التكاملية والنشر والمراقبة</span> <button class="reader-tool contents-toggle svelte-1s55fxa" aria-expanded="false" aria-controls="tour-reader-toc">فهرس الكتاب</button> <span class="reader-bar__spacer"></span> <span class="reader-tool" aria-label="الفصل 4 من 4">4 / 4</span> <button class="reader-tool"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z"></path></svg> احفظ</button> <!--[0--><a class="reader-tool" href="../../../../book/go-tasker/part4/frontend-server-launch">السابق</a><!--]--> <!--[0--><a class="reader-tool" href="../../../../book/go-tasker/part4/frontend-api-contract-benefits">التالي</a><!--]--></div> <div class="reader-progress" style="--progress:0"></div></div> <div class="container reader-layout svelte-1s55fxa"><aside id="tour-reader-toc" class="reader-aside svelte-1s55fxa" aria-label="فهرس الكتاب"><button class="reader-tool contents-close svelte-1s55fxa">إغلاق الفهرس</button> <p class="reader-aside__title">فهرس الكتاب</p> <!--[--><h3>الجزء الأول: قاعدة البيانات والنماذج وكائنات النقل</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part1/index">نظرة عامة على المشروع</a></li><li><a href="../../../../book/go-tasker/part1/cloning-the-boilerplate">نسخ المشروع الأساسي (Boilerplate)</a></li><li><a href="../../../../book/go-tasker/part1/project-renaming">إعادة تسمية المشروع وتهيئته</a></li><li><a href="../../../../book/go-tasker/part1/environment-configuration">إعداد متغيّرات البيئة</a></li><li><a href="../../../../book/go-tasker/part1/observability-and-email">المراقبة والبريد الإلكتروني</a></li><li><a href="../../../../book/go-tasker/part1/object-storage-setup">تهيئة تخزين الملفات (S3)</a></li><li><a href="../../../../book/go-tasker/part1/database-configuration">إعداد قاعدة البيانات</a></li><li><a href="../../../../book/go-tasker/part1/api-testing-and-docs">اختبار الواجهة وتوثيقها</a></li><li><a href="../../../../book/go-tasker/part1/database-schema-design">تصميم مخطط قاعدة البيانات</a></li><li><a href="../../../../book/go-tasker/part1/data-models">بناء النماذج (Models)</a></li><li><a href="../../../../book/go-tasker/part1/dto-and-validation">كائنات النقل والتحقّق (DTOs)</a></li><!--]--></ul><h3>الجزء الثاني: المستودعات والخدمات والمعالجات وعقد OpenAPI</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part2/index">نظرة عامة على الجزء الثاني</a></li><li><a href="../../../../book/go-tasker/part2/repository-pattern">نمط المستودع: الطبقات والمسؤوليات</a></li><li><a href="../../../../book/go-tasker/part2/create-todo">إنشاء مهمة: من الخدمة إلى الاستعلام</a></li><li><a href="../../../../book/go-tasker/part2/sql-query">كتابة الاستعلام وإرجاع الصفّ</a></li><li><a href="../../../../book/go-tasker/part2/finalizing-create-todo">إتمام الإنشاء وربط المرفقات</a></li><li><a href="../../../../book/go-tasker/part2/get-todo-by-id">جلب مهمة واحدة بمعرّفها</a></li><li><a href="../../../../book/go-tasker/part2/complex-query-logic">استعلام مركّب للمهمة المكتملة</a></li><li><a href="../../../../book/go-tasker/part2/paginated-list">قائمة مُصفَّحة بالصفحات</a></li><li><a href="../../../../book/go-tasker/part2/update-and-delete">التعديل والحذف</a></li><li><a href="../../../../book/go-tasker/part2/stats-and-category-repository">الإحصاءات ومستودع التصنيفات</a></li><li><a href="../../../../book/go-tasker/part2/comment-and-category-logic">التعليقات ومنطق التصنيفات</a></li><li><a href="../../../../book/go-tasker/part2/service-layer">طبقة الخدمة ومنطق العمل</a></li><li><a href="../../../../book/go-tasker/part2/handlers-and-routes">المعالجات (Handlers)</a></li><li><a href="../../../../book/go-tasker/part2/schema-and-api-testing">المسارات، عقد OpenAPI واختبار الواجهة</a></li><!--]--></ul><h3>الجزء الثالث: المرفقات وقوالب البريد والطابور والمهام المجدولة</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part3/index">نظرة عامة على الجزء الثالث</a></li><li><a href="../../../../book/go-tasker/part3/s3-presigned-urls">عميل S3 والروابط الموقّعة مسبقًا</a></li><li><a href="../../../../book/go-tasker/part3/attachment-repository">مستودع المرفقات وخدمتها</a></li><li><a href="../../../../book/go-tasker/part3/attachment-endpoints">نقاط الرفع والتنزيل والحذف</a></li><li><a href="../../../../book/go-tasker/part3/email-templates">قوالب البريد بـ React Email</a></li><li><a href="../../../../book/go-tasker/part3/reminder-email-job">مهمة بريد التذكير</a></li><li><a href="../../../../book/go-tasker/part3/job-queue-and-workers">طابور المهام والعمّال</a></li><li><a href="../../../../book/go-tasker/part3/cron-module-setup">تهيئة وحدة العمليات المجدولة</a></li><li><a href="../../../../book/go-tasker/part3/notification-jobs">مهام التذكير والتنبيه بالمتأخرات</a></li><li><a href="../../../../book/go-tasker/part3/cron-entrypoint">سطر الأوامر وسجلّ المهام</a></li><li><a href="../../../../book/go-tasker/part3/end-to-end-run">تشغيل شامل عبر اختبارات الواجهة</a></li><!--]--></ul><h3 class="active-chapter">الجزء الرابع: الاختبارات التكاملية والنشر والمراقبة</h3> <ul><!--[--><li><a href="../../../../book/go-tasker/part4/index">نظرة عامة على الجزء الرابع</a></li><li><a href="../../../../book/go-tasker/part4/overview-and-testing-setup">الاختبارات التكاملية: الإعداد</a></li><li><a href="../../../../book/go-tasker/part4/frontend-server-launch">تشغيل الواجهة الأمامية</a></li><li><a href="../../../../book/go-tasker/part4/frontend-feature-demonstration" class="active">استعراض الميزات في الواجهة</a></li><li><a href="../../../../book/go-tasker/part4/frontend-api-contract-benefits">عقد الواجهة كما يراه العميل</a></li><li><a href="../../../../book/go-tasker/part4/repository-integration-tests">اختبار إنشاء المهمة</a></li><li><a href="../../../../book/go-tasker/part4/remaining-repository-tests">اختبار بقية دوال المستودع</a></li><li><a href="../../../../book/go-tasker/part4/deployment-preparation">التهيئة للنشر</a></li><li><a href="../../../../book/go-tasker/part4/backend-production-settings">إعدادات الإنتاج في الخلفية</a></li><li><a href="../../../../book/go-tasker/part4/deploying-on-sevalla">النشر على المنصّة</a></li><li><a href="../../../../book/go-tasker/part4/verifying-the-deployment">التحقّق من النشر</a></li><li><a href="../../../../book/go-tasker/part4/post-deployment-validation">التحقّق بعد النشر بالمهام الحقيقية</a></li><li><a href="../../../../book/go-tasker/part4/cron-jobs-in-production">المهامّ المجدولة في الإنتاج</a></li><li><a href="../../../../book/go-tasker/part4/observability-and-final-review">المراقبة ومراجعة المشروع</a></li><!--]--></ul><!--]--></aside> <article class="reader-sheet svelte-1s55fxa"><h1>استعراض الميزات في الواجهة</h1> <!--[0--><nav class="toc-inline" aria-label="في هذا القسم"><p>في هذا القسم</p> <ul><!--[--><li><a href="#من-الواجهة-لا-من-scalar">من الواجهة لا من Scalar</a></li><li><a href="#المرفقات-في-الواجهة">المرفقات في الواجهة</a></li><li><a href="#ما-يختبر-عمليا">ما يُختبر عمليًا</a></li><li><a href="#المراجع">المراجع</a></li><!--]--></ul></nav><!--]--> <!--[-1--><div class="reader-content"><!----><h2 id="من-الواجهة-لا-من-scalar">من الواجهة لا من Scalar</h2>
+<p>كل ما بُني حتى الآن اختُبر في Scalar بنداءات مباشرة. الآن يُختبر كما يفعل المستخدم: تسجيل دخول بـ Google عبر Clerk، ثم لوحة إحصاءات تعرض عدد المهام المنشأة والنشطة والمتأخرة والمكتملة، ثم صفحة المهام.</p>
+<p>وما يستحقّ التوقّف أن كل الأرقام في اللوحة تأتي من استعلام الإحصاءات الذي كتبناه في المستودع، وكل صفّ في القائمة من استعلام القائمة المصفّحة. الواجهة لا تحسب شيئًا بنفسها.</p>
+<h2 id="المرفقات-في-الواجهة">المرفقات في الواجهة</h2>
+<p>هذا هو المكوّن الذي يعرض مرفقات مهمة:</p>
+<pre><code class="language-tsx"><span class="hljs-keyword">export</span> <span class="hljs-keyword">function</span> <span class="hljs-title function_">TodoAttachments</span>(<span class="hljs-params">{
+  todoId,
+  attachments,
+  disabled = <span class="hljs-literal">false</span>,
+}: <span class="hljs-title class_">TodoAttachmentsProps</span></span>) {
+  <span class="hljs-keyword">const</span> deleteAttachment = <span class="hljs-title function_">useDeleteTodoAttachment</span>();
+  <span class="hljs-keyword">const</span> getPresignedUrl = <span class="hljs-title function_">useGetTodoAttachmentPresignedUrl</span>();
+
+  <span class="hljs-keyword">const</span> <span class="hljs-title function_">handleDownload</span> = <span class="hljs-keyword">async</span> (<span class="hljs-params">
+    <span class="hljs-attr">attachment</span>: <span class="hljs-title class_">TGetTodoByIdResponse</span>[<span class="hljs-string">&quot;attachments&quot;</span>][<span class="hljs-built_in">number</span>],
+  </span>) =&gt; {
+    <span class="hljs-keyword">try</span> {
+      <span class="hljs-keyword">const</span> result = <span class="hljs-keyword">await</span> getPresignedUrl.<span class="hljs-title function_">mutateAsync</span>({
+        todoId,
+        <span class="hljs-attr">attachmentId</span>: attachment.<span class="hljs-property">id</span>,
+      });
+
+      <span class="hljs-comment">// Open the presigned URL in a new tab to trigger download</span>
+      <span class="hljs-variable language_">window</span>.<span class="hljs-title function_">open</span>(result.<span class="hljs-property">url</span>, <span class="hljs-string">&quot;_blank&quot;</span>);
+    } <span class="hljs-keyword">catch</span> (error) {
+      <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">&quot;Failed to download attachment:&quot;</span>, error);
+    }
+  };
+
+  <span class="hljs-keyword">const</span> <span class="hljs-title function_">handleDelete</span> = <span class="hljs-keyword">async</span> (<span class="hljs-params"><span class="hljs-attr">attachmentId</span>: <span class="hljs-built_in">string</span>, <span class="hljs-attr">attachmentName</span>: <span class="hljs-built_in">string</span></span>) =&gt; {
+    <span class="hljs-keyword">if</span> (!<span class="hljs-title function_">confirm</span>(<span class="hljs-string">`Are you sure you want to delete &quot;<span class="hljs-subst">${attachmentName}</span>&quot;?`</span>)) {
+      <span class="hljs-keyword">return</span>;
+    }
+
+    <span class="hljs-keyword">try</span> {
+      <span class="hljs-keyword">await</span> deleteAttachment.<span class="hljs-title function_">mutateAsync</span>({
+        todoId,
+        attachmentId,
+      });
+      toast.<span class="hljs-title function_">success</span>(<span class="hljs-string">&quot;Attachment deleted successfully&quot;</span>);
+    } <span class="hljs-keyword">catch</span> (error) {
+      <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">&quot;Failed to delete attachment:&quot;</span>, error);
+    }
+  };
+
+  <span class="hljs-keyword">if</span> (attachments.<span class="hljs-property">length</span> === <span class="hljs-number">0</span>) {
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">null</span>;
+  }
+
+  <span class="hljs-keyword">return</span> (
+    <span class="language-xml"><span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;space-y-2&quot;</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">h4</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;text-sm font-medium&quot;</span>&gt;</span>
+        Current Attachments ({attachments.length})
+      <span class="hljs-tag">&lt;/<span class="hljs-name">h4</span>&gt;</span>
+      <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;space-y-2 max-h-48 overflow-y-auto&quot;</span>&gt;</span>
+        {attachments.map((attachment) =&gt; (
+          <span class="hljs-tag">&lt;<span class="hljs-name">div</span>
+            <span class="hljs-attr">key</span>=<span class="hljs-string">{attachment.id}</span>
+            <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;flex items-center justify-between p-3 bg-muted/50 rounded-lg hover:bg-muted transition-colors&quot;</span>
+          &gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;flex items-center gap-3 min-w-0 flex-1&quot;</span>&gt;</span>
+              <span class="hljs-tag">&lt;<span class="hljs-name">FileText</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;h-5 w-5 text-muted-foreground flex-shrink-0&quot;</span> /&gt;</span>
+              <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;min-w-0 flex-1&quot;</span>&gt;</span>
+                <span class="hljs-tag">&lt;<span class="hljs-name">p</span>
+                  <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;text-sm font-medium truncate&quot;</span>
+                  <span class="hljs-attr">title</span>=<span class="hljs-string">{attachment.name}</span>
+                &gt;</span>
+                  {attachment.name}
+                <span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+                <span class="hljs-tag">&lt;<span class="hljs-name">p</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;text-xs text-muted-foreground&quot;</span>&gt;</span>
+                  {attachment.fileSize
+                    ? formatFileSize(attachment.fileSize)
+                    : &quot;Unknown size&quot;}
+                  {attachment.mimeType &amp;&amp;
+                    ` • ${attachment.mimeType.split(&quot;/&quot;)[1].toUpperCase()}`}
+                <span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+              <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+            <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">div</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;flex items-center gap-1&quot;</span>&gt;</span>
+              <span class="hljs-tag">&lt;<span class="hljs-name">Button</span>
+                <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;button&quot;</span>
+                <span class="hljs-attr">variant</span>=<span class="hljs-string">&quot;ghost&quot;</span>
+                <span class="hljs-attr">size</span>=<span class="hljs-string">&quot;sm&quot;</span>
+                <span class="hljs-attr">onClick</span>=<span class="hljs-string">{()</span> =&gt;</span> handleDownload(attachment)}
+                disabled={disabled || getPresignedUrl.isPending}
+                title=&quot;Download attachment&quot;
+              &gt;
+                <span class="hljs-tag">&lt;<span class="hljs-name">Download</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;h-4 w-4&quot;</span> /&gt;</span>
+              <span class="hljs-tag">&lt;/<span class="hljs-name">Button</span>&gt;</span>
+              <span class="hljs-tag">&lt;<span class="hljs-name">Button</span>
+                <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;button&quot;</span>
+                <span class="hljs-attr">variant</span>=<span class="hljs-string">&quot;ghost&quot;</span>
+                <span class="hljs-attr">size</span>=<span class="hljs-string">&quot;sm&quot;</span>
+                <span class="hljs-attr">onClick</span>=<span class="hljs-string">{()</span> =&gt;</span> handleDelete(attachment.id, attachment.name)}
+                disabled={disabled || deleteAttachment.isPending}
+                className=&quot;text-destructive hover:text-destructive&quot;
+                title=&quot;Delete attachment&quot;
+              &gt;
+                <span class="hljs-tag">&lt;<span class="hljs-name">Trash2</span> <span class="hljs-attr">className</span>=<span class="hljs-string">&quot;h-4 w-4&quot;</span> /&gt;</span>
+              <span class="hljs-tag">&lt;/<span class="hljs-name">Button</span>&gt;</span>
+            <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+          <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+        ))}
+      <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></span>
+  );
+}
+</code></pre>
+<p>اقرأ التنزيل: <code>getPresignedUrl.mutateAsync(...)</code> تطلب الرابط من الخادم، ثم <code>window.open(result.url, &quot;_blank&quot;)</code> تفتحه في تبويب جديد.</p>
+<p>هذا هو معنى الرابط الموقّع في الطرف الآخر من المشروع: المتصفّح لا يطلب الملف من خادمنا أبدًا، بل من التخزين مباشرةً بالرابط الموقّع. ولو كان التنزيل يمرّ عبر الخادم، لكان كل تنزيل يستهلك ذاكرة وعرض نطاق عندنا.</p>
+<p>ولاحظ <code>useDeleteTodoAttachment</code> و<code>useGetTodoAttachmentPresignedUrl</code>: كل عملية نقطة من العقد، مغلّفة في خطّاف واحد. المكوّن لا يعرف عناوين ولا رؤوسًا.</p>
+<h2 id="ما-يختبر-عمليا">ما يُختبر عمليًا</h2>
+<p>المهمة تُنشأ من النموذج بمرفق، ثم يُنزّل المرفق ويُفتح، ثم يُحرَّر التعليق ويُحذف، ثم يُجرَّب البحث والترشيح بالحالة والأولوية. كل ذلك عبر الواجهة، وكل ذلك يعمل على الخادم نفسه الذي اختبرناه في Scalar.</p>
+<h2 id="المراجع">المراجع</h2>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=wdoIff5GjFc&amp;t=111s">فيديو الفصل: استعراض الميزات في الواجهة</a></li>
+<li><a href="https://github.com/sriniously/tasker/tree/main">مستودع الدورة على GitHub</a></li>
+<li><a href="https://go.dev/doc/">توثيق Go الرسمي</a></li>
+</ul>
+<hr>
+<blockquote>
+<p>هذا الدرس شرحٌ عربيٌّ مُعَدّ عن فصل «Frontend feature demonstration» من دورة إدارة المهام بلغة Go؛ والشيفرة فيه من مستودع الدورة، والترجمة غير رسمية وحقوق العمل الأصلي محفوظة لصاحبه ولقناته.</p>
+</blockquote>
+<!----> <!--[-1--><!--]--></div><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/go-tasker/part4/frontend-server-launch"><span class="prev-next__label">السابق</span> <span class="prev-next__title">تشغيل الواجهة الأمامية</span></a><!--]--> <!--[0--><a href="../../../../book/go-tasker/part4/frontend-api-contract-benefits"><span class="prev-next__label">التالي</span> <span class="prev-next__title">عقد الواجهة كما يراه العميل</span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
+        صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../english">مدرسة الإنجليزية</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_b57xdp = {
+						base: new URL("../../../..", location).pathname.slice(0, -1),
+						assets: "/arabic-cs-library"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("../../../../_app/immutable/entry/start.C106A9vR.js"),
+						import("../../../../_app/immutable/entry/app.B1w1HElr.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 5],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+  </body>
+</html>
