@@ -1,5 +1,5 @@
 ---
-title: تقسيم الحزمة (Bundle Splitting)
+title: "Bundle Splitting (تقسيم الحزمة)"
 lang: ar
 source: https://www.patterns.dev/vanilla/bundle-splitting/
 ---
