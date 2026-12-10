@@ -4,9 +4,9 @@ lang: ar
 source: "https://stevekinney.com/courses/ai-development/test-driven-development-with-claude"
 ---
 
-يكون [Claude Code](https://code.claude.com/docs/en/overview) في أقوى حالاته عندما يكون تعريف الإنجاز قابلًا للتنفيذ. ويمنح التطوير الموجَّه بالاختبارات الوكيل حلقة محكمة: أعِد إنتاج العلّة، واجعل الاختبار ينجح، ثم أعد الهيكلة فقط عند الحاجة.
+يكون [Claude Code](https://code.claude.com/docs/en/overview) في أقوى حالاته عندما يكون **definition of done (تعريف الإنجاز)** قابلًا للتنفيذ. ويمنح **test-driven development (التطوير الموجَّه بالاختبارات)** الـ agent **tight loop (حلقة محكمة)**: أعِد إنتاج العلّة، واجعل الـ test ينجح، ثم أعد الهيكلة فقط عند الحاجة.
 
-## طلب جيد للتطوير الموجَّه بالاختبارات
+## A good TDD prompt (طلب جيد للتطوير الموجَّه بالاختبارات)
 
 ```
 Bug:
@@ -24,21 +24,21 @@ If either command fails for an unrelated reason, stop and report the failure
 instead of editing unrelated files.
 ```
 
-يمنح هذا الطلب Claude سلوكًا لإعادة إنتاجه، وحدًّا للنطاق، وخط نهاية.
+يمنح هذا الـ prompt Claude **behavior (سلوكًا)** لإعادة إنتاجه، و**scope boundary (حدًّا للنطاق)**، و**finish line (خط نهاية)**.
 
-## راقب الاختبار الأول
+## Watch the first test (راقب الاختبار الأول)
 
-لا تدع الوكيل يكتب اختبارًا ينجح بالفعل. اطلب منه الإبلاغ عن التحقّق الفاشل قبل التنفيذ:
+لا تدع الـ agent يكتب **test (اختبارًا)** ينجح بالفعل. اطلب منه الإبلاغ عن **failing assertion (التحقّق الفاشل)** قبل التنفيذ:
 
 ```
 After writing the regression test, run it and show the failing assertion before
 changing production code.
 ```
 
-تلك الجملة الواحدة تمنع كثيرًا من التغطية الزائفة.
+تلك الجملة الواحدة تمنع كثيرًا من **fake coverage (التغطية الزائفة)**.
 
-## أبقِ إعادة الهيكلة منفصلة
+## Keep refactors separate (أبقِ إعادة الهيكلة منفصلة)
 
-بعد نجاح الاختبار، اسأل هل إعادة الهيكلة ضرورية. كثير من الإصلاحات أفضل أن تبقى صغيرة. وإذا كان التنفيذ واضحًا والاختبارات تنجح، فتوقّف.
+بعد نجاح الـ test، اسأل هل **refactor (إعادة الهيكلة)** ضرورية. كثير من **fixes (الإصلاحات)** أفضل أن تبقى صغيرة. وإذا كان الـ implementation واضحًا والـ tests تنجح، فتوقّف.
 
-وعندما تكون إعادة الهيكلة مبرَّرة، شغّل أمر التحقق نفسه بعدها. فالاختبار الأخضر قبل إعادة الهيكلة لا يثبت أن إعادة الهيكلة آمنة.
+وعندما تكون إعادة الهيكلة **justified (مبرَّرة)**، شغّل **verification command (أمر التحقق)** نفسه بعدها. فـ**green test (الاختبار الأخضر)** قبل إعادة الهيكلة لا يثبت أن إعادة الهيكلة آمنة.

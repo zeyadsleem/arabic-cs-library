@@ -4,35 +4,35 @@ lang: ar
 source: "https://stevekinney.com/courses/ai-development/claude-code-compaction"
 ---
 
-عندما تطول جلسة [Claude Code](https://code.claude.com/docs/en/overview) إلى حدّ لا يتذكّر فيه أحد أي قرار كان مهمًا، يبدأ الضغط يبدو جاذبًا. فهو يلخّص الجلسة كي يستمر العمل بسياق أقل. وهذا يساعد، لكنه يبقى ضغطًا. وقد تضيع التفاصيل.
+عندما تطول جلسة [Claude Code](https://code.claude.com/docs/en/overview) إلى حدّ لا يتذكّر فيه أحد أي **decision (قرار)** كان مهمًا، يبدأ الـ **compaction (الضغط)** يبدو جاذبًا. فهو يلخّص الـ session كي يستمر العمل بـ**less context (سياق أقل)**. وهذا يساعد، لكنه يبقى **compression (ضغطًا)**. وقد تضيع التفاصيل.
 
-## ما يجب الحفاظ عليه قبل الضغط
+## What to preserve before compacting (ما يجب الحفاظ عليه قبل الضغط)
 
-قبل أن تُضغط مهمة طويلة، تأكد من أن الحالة المهمة موجودة في نظام الملفات:
+قبل أن تُضغط **long task (مهمة طويلة)**، تأكد من أن **important state (الحالة المهمة)** موجودة في **filesystem (نظام الملفات)**:
 
-- الخطة مكتوبة في ملف أو منعكسة في الاختبارات.
-- فرق الفرع متماسك.
-- أوامر التحقق معروفة.
-- العوائق موثّقة مع مخرَج الأوامر.
-- القرارات مسجّلة في `CLAUDE.md` أو القواعد أو المهارات أو توثيق المشروع حين تحتاج إلى البقاء.
+- الـ **plan (الخطة)** مكتوبة في ملف أو منعكسة في الـ tests.
+- **branch diff (فرق الفرع)** متماسك.
+- **verification commands (أوامر التحقق)** معروفة.
+- **blockers (العوائق)** موثّقة مع **command output (مخرَج الأوامر)**.
+- الـ **decisions** مسجّلة في `CLAUDE.md` أو الـ rules أو الـ skills أو **project documentation (توثيق المشروع)** حين تحتاج إلى البقاء.
 
-وإذا احتاجت جلسة مستقبلية إلى تذكّر قرار دقيق، فضع ذلك القرار في ملف قبل الضغط.
+وإذا احتاجت **future session (جلسة مستقبلية)** إلى تذكّر **subtle decision (قرار دقيق)**، فضع ذلك القرار في ملف قبل الـ compaction.
 
-## الضغط اليدوي
+## Manual compaction (الضغط اليدوي)
 
-استخدم الضغط عندما تظل الجلسة على الهدف نفسه لكن السياق يصير مشوّشًا. وبعد الضغط، اطلب من Claude أن يعيد بيان:
+استخدم الـ compaction عندما تظل الـ session على الهدف نفسه لكن الـ context يصير **noisy (مشوّشًا)**. وبعد الـ compaction، اطلب من Claude أن **restate (يعيد بيان)**:
 
 ```
 Restate the goal, files changed, remaining tasks, and verification commands.
 Do not edit files.
 ```
 
-وقارن تلك الإجابة بـ `git diff` وخطة المهمة قبل المتابعة.
+وقارن تلك الإجابة بـ `git diff` و**task plan (خطة المهمة)** قبل المتابعة.
 
-## الخطّافات حول الضغط
+## Hooks around compaction (الخطّافات حول الضغط)
 
-يكشف Claude Code أحداث خطّافات حول الضغط. استخدمها باعتدال للتدقيق أو الحفاظ على الحالة، لا لإخفاء حالة مشروع حساسة في أتمتة غير مرئية.
+يكشف Claude Code **hook events (أحداث خطّافات)** حول الـ compaction. استخدمها **sparingly (باعتدال)** لـ**auditing (التدقيق)** أو الحفاظ على الحالة، لا لإخفاء **critical project state (حالة مشروع حساسة)** في **invisible automation (أتمتة غير مرئية)**.
 
-## السياق الكبير ليس بديلًا
+## Large context is not a replacement (السياق الكبير ليس بديلًا)
 
-قد تقلّل أسماء النماذج ذات السياق الكبير مثل [`sonnet[1m]`](https://code.claude.com/docs/en/model-config) و[`opus[1m]`](https://code.claude.com/docs/en/model-config) الحاجة إلى الضغط، لكنها لا تلغي الحاجة إلى حالة مهمة نظيفة. فمليون رمز من محادثة غير واضحة يبقى غير واضح.
+قد تقلّل **large-context model aliases (أسماء النماذج ذات السياق الكبير)** مثل [`sonnet[1m]`](https://code.claude.com/docs/en/model-config) و[`opus[1m]`](https://code.claude.com/docs/en/model-config) الحاجة إلى الـ compaction، لكنها لا تلغي الحاجة إلى **clean task state (حالة مهمة نظيفة)**. فـ**a million tokens (مليون رمز)** من **unclear conversation (محادثة غير واضحة)** يبقى غير واضح.

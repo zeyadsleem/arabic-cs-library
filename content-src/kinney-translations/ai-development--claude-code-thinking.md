@@ -2,11 +2,11 @@
 title: "تشجيع التفكير"
 ---
 
-الهدف ليس أن «يفكّر [Claude Code](https://code.claude.com/docs/en/overview) أعمق» بشكل مجرّد. الهدف أن يُظهر الاستدلال الذي يؤثر في الإجراء التالي.
+الهدف ليس أن «يفكّر [Claude Code](https://code.claude.com/docs/en/overview) أعمق» بشكل مجرّد. الهدف أن يُظهر **reasoning (الاستدلال)** الذي يؤثر في **next action (الإجراء التالي)**.
 
-## استخدم وضع الخطة للقرارات الحقيقية
+## Use plan mode for real decisions (استخدم وضع الخطة للقرارات الحقيقية)
 
-عندما يكون للمهمة عدة تصاميم معقولة، ابدأ في وضع الخطة:
+عندما يكون للمهمة عدة **plausible designs (تصاميم معقولة)**، ابدأ في **plan mode (وضع الخطة)**:
 
 ```
 Plan the smallest change that adds account-level rate limits.
@@ -14,37 +14,37 @@ Compare middleware and service-layer implementations. Name the files each path
 would touch. Do not edit files.
 ```
 
-يدفع هذا الطلب القرار إلى العلن قبل بدء التعديلات.
+يدفع هذا الـ prompt الـ decision إلى العلن قبل بدء التعديلات.
 
-## استخدم ضوابط الجهد
+## Use effort controls (استخدم ضوابط الجهد)
 
-يدعم Claude Code ضوابط الجهد مثل `/effort`. ارفع الجهد عندما تكون للمهمة كلفة استدلال عالية: المعمارية، أو الأمان، أو تخطيط الترحيل، أو المراجعة. واخفض الجهد للتعديلات الروتينية حيث تكون الكمون أهم من التحليل العميق.
+يدعم Claude Code **effort controls (ضوابط الجهد)** مثل `/effort`. ارفع الـ **effort (الجهد)** عندما تكون للمهمة **high reasoning cost (كلفة استدلال عالية)**: **architecture (المعمارية)**، أو **security (الأمان)**، أو **migration planning (تخطيط الترحيل)**، أو **review (المراجعة)**. واخفض الـ effort لـ**routine edits (التعديلات الروتينية)** حيث تكون **latency (الكمون)** أهم من **deep analysis (التحليل العميق)**.
 
-الجهد ليس بديلًا عن السياق. فالنموذج عالي الجهد مع الملفات الخاطئة سيحلّ المشكلة الخاطئة رغم ذلك.
+الـ effort ليس بديلًا عن الـ context. فـ**high-effort model (النموذج عالي الجهد)** مع الملفات الخاطئة سيحلّ **wrong problem (المشكلة الخاطئة)** رغم ذلك.
 
-## استخدم تخطيط Opus عن قصد
+## Use Opus planning deliberately (استخدم تخطيط Opus عن قصد)
 
-يستخدم الاسم المستعار `opusplan` نموذج Opus للتخطيط و Sonnet للتنفيذ. وهو إعداد افتراضي مفيد للتغييرات الأكبر لأنه يصرف الاستدلال المكلف حيث يهمّ أكثر.
+يستخدم **alias (الاسم المستعار)** `opusplan` نموذج Opus لـ**planning (التخطيط)** و Sonnet لـ**implementation (التنفيذ)**. وهو **useful default (إعداد افتراضي مفيد)** لـ**larger changes (التغييرات الأكبر)** لأنه يصرف الـ **expensive reasoning (الاستدلال المكلف)** حيث يهمّ أكثر.
 
-راجع الخطة قبل التنفيذ:
+راجع الـ plan قبل الـ implementation:
 
 ```
 Use opusplan. Produce the plan first and wait for approval before editing.
 ```
 
-## اطرح أسئلة مقايضة أفضل
+## Ask better tradeoff questions (اطرح أسئلة مقايضة أفضل)
 
-ضعيف:
+**Weak (ضعيف)**:
 
 ```
 Think carefully and make this better.
 ```
 
-أفضل:
+**Better (أفضل)**:
 
 ```
 List the two smallest implementation paths, the failure modes of each, and the
 verification command that would prove the chosen path works.
 ```
 
-الطلب الثاني يمنح التفكير مهمة.
+الـ prompt الثاني يمنح **thinking (التفكير)** **job (مهمة)**.
