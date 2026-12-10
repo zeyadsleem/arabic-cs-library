@@ -196,6 +196,12 @@
       "firstSection": "5.6"
     },
     {
+      "en": "buffer cache",
+      "ar": "مخزن التخزين المؤقت",
+      "firstPage": "file-implementation--index",
+      "firstSection": "40.7"
+    },
+    {
       "en": "buffer overflow",
       "ar": "تجاوز المخزن المؤقت",
       "firstPage": "vm-complete--index",
@@ -352,6 +358,12 @@
       "firstSection": "2.2"
     },
     {
+      "en": "data block",
+      "ar": "كتلة بيانات",
+      "firstPage": "file-implementation--index",
+      "firstSection": "40.2"
+    },
+    {
       "en": "data structures",
       "ar": "بناه البيانية",
       "firstPage": "intro--index",
@@ -476,6 +488,12 @@
       "ar": "رمز عودة",
       "firstPage": "cpu-api--index",
       "firstSection": "5.1"
+    },
+    {
+      "en": "extent",
+      "ar": "مقطع",
+      "firstPage": "file-implementation--index",
+      "firstSection": "40.3"
     },
     {
       "en": "external fragmentation",
@@ -620,6 +638,12 @@
       "ar": "عقدة الفهرس",
       "firstPage": "file-intro--index",
       "firstSection": "39.4"
+    },
+    {
+      "en": "inode bitmap",
+      "ar": "خريطة بتات العقد",
+      "firstPage": "file-implementation--index",
+      "firstSection": "40.2"
     },
     {
       "en": "instruction pointer",
@@ -849,6 +873,12 @@
       "firstPage": "cpu-sched--index",
       "firstSection": "7.10",
       "note": "cpu-sched first rendered it قائمة التغذية الراجعة متعددة المستويات; the mlfq chapter wording قائمة الانتظار متعددة المستويات is settled and now appears on both pages"
+    },
+    {
+      "en": "multi-level index",
+      "ar": "فهرس متعدّد المستويات",
+      "firstPage": "file-implementation--index",
+      "firstSection": "40.3"
     },
     {
       "en": "multi-level page table",
@@ -1617,6 +1647,12 @@
       "ar": "التخطيط",
       "firstPage": "file-raid--index",
       "firstSection": "38.4"
+    },
+    {
+      "en": "superblock",
+      "ar": "الكتلة العليا",
+      "firstPage": "file-implementation--index",
+      "firstSection": "40.2"
     },
     {
       "en": "superuser",
