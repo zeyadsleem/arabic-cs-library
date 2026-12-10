@@ -53,6 +53,29 @@ Every exception goes in the pull request description as a list, so the owner see
 - **Do not touch inflected forms.** الإجراء / الإجراءات / إجراءات are the definite form and the plural, not inconsistencies. Leave them.
 - **Do not rewrite meaning.** This is a labelling pass. If a sentence is wrong, say so in the PR; do not fix it silently inside a terminology change.
 
+## Before you edit a page: is it authored or generated?
+
+Some courses' `content/<course>/` directories are **generated**, not authored. A generator owns the directory and deletes it on every run, so a page you edit there is gone the next time anyone builds that course. Editing `content/kinney/*.md` by hand, for example, loses the work: `scripts/build-kinney.mjs` writes it from `content-src/kinney-translations/<key>.md` and `rm -rf`s the output directory first.
+
+Check first, then edit the source of truth:
+
+```bash
+ls scripts/build-<course>.mjs      # a generator exists for this course
+grep -n "rmSync(" scripts/build-<course>.mjs
+```
+
+Known generated courses, as of this writing (each has `scripts/build-<course>.mjs` writing `content/<course>/` and wiping it):
+
+`backend-first-principles`, `better-auth`, `go-production`, `hono`, `kinney`, `mooc`, `tanstack`
+
+For those, the Arabic page you convert is the one under `content-src/` (for kinney: `content-src/kinney-translations/<key>.md`), then run the course's generator and commit what it produces. SICP is authored: `content/sicp/*.md` is edited directly, and `node scripts/build-content.mjs` regenerates the section JSON from it.
+
+If you find another generated course, add it to this list in the same pull request that taught you.
+
+## Committing generated files without colliding
+
+Every agent commits **only its own course's** `src/lib/generated/sections/*.json`. Do not commit `src/lib/generated/manifest.json`: it is global, every course touches it, and committing it makes agents collide and overwrite each other's entries. Leave it modified in your working tree and uncommitted. Same for any other file under `src/lib/generated/` that is not your course's own section JSON.
+
 ## The process
 
 1. Pick one page: `content/<book>/<chapter>--<slug>.md`.
