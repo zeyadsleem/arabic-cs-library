@@ -1,0 +1,1030 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.000
+In this series, we are building a production grade task management application. And in the last video, we finished setting up our task attachments
+
+00:00:08.000 --> 00:00:14.000
+module where we could upload files and download files using an object storage.
+
+00:00:14.000 --> 00:00:22.000
+And in this video, which is the last video in this series, we are going to write some tests and they're going to be
+
+00:00:22.000 --> 00:00:29.000
+integration tests, which means we will be setting up Docker containers for our repository layer. And we are going to
+
+00:00:29.000 --> 00:00:37.000
+test all our repository methods that we have defined. And for that I am going to write all the tests for to-do
+
+00:00:37.000 --> 00:00:44.000
+repository. And I'll leave the rest of the repository for comment and the category repository up to you. So you
+
+00:00:44.000 --> 00:00:53.000
+can take a look at the pattern that we are following in the to-do repository tests and you can write your own tests by following that. After that we'll go
+
+00:00:53.000 --> 00:00:59.000
+ahead and deploy our application using seala using the database offering the
+
+00:00:59.000 --> 00:01:09.000
+radius and chron processes and object storage everything that we have set up so far and one more thing is I have gone
+
+00:01:09.000 --> 00:01:15.000
+ahead and set up a front-end application for our tasker back end so that we can
+
+00:01:15.000 --> 00:01:22.000
+take a look at how the whole client interaction would work even though we'll not be following how to build the front
+
+00:01:22.000 --> 00:01:31.000
+end step by step which you can take a look at the codebase and figure it out yourself since it's a backend focused project. Let me just start the dev
+
+00:01:31.000 --> 00:01:39.000
+server and we can take a look at how the front end looks like so far. Right. Once we run bundde dev it starts all servers
+
+00:01:39.000 --> 00:01:47.000
+the email server the open API contract server and the zord server and finally our front-end server which is running on
+
+00:01:47.000 --> 00:01:54.000
+vit and react app. So when we go to 8,000, this is what the landing page
+
+00:01:54.000 --> 00:02:04.000
+looks like and is fine. We also have a theme switcher if you want to do dark mode, light mode, etc. Let's just go
+
+00:02:04.000 --> 00:02:16.000
+dark mode. And if we click on sign in, we can sign in with Google. After signing in, we'll be in the dashboard where we can see all our different different task counts. What's this 150?
+
+00:02:16.000 --> 00:02:24.000
+Here I have total two tasks. Zero are active, zero overdue, one completed. We go to to-do section and these are the
+
+00:02:24.000 --> 00:02:33.000
+tasks that we created in scalar interface using APIs directly not from the front end. So it does not really have much of a data. Let's see if we can
+
+00:02:33.000 --> 00:02:44.000
+create a task from here. Task three description let's say this is high category. We don't have any category so we can add that later. Due date is 13.
+
+00:02:44.000 --> 00:02:51.000
+Let's see if our file uploads are working or not. Pen and create task. And this task is created successfully.
+
+00:02:51.000 --> 00:02:58.000
+Priority, due date and attachment section is showing up fine. And if you go to edit, we can even click on the
+
+00:02:58.000 --> 00:03:05.000
+download button and we can access our document from here. So our attachment module is working fine. And category
+
+00:03:05.000 --> 00:03:12.000
+still not there. We can create a category and come back. Status. We can let's say put this inactive. Update
+
+00:03:12.000 --> 00:03:20.000
+task. And if you go to dashboard now we can see that one task is currently in active status. Then let's say if we can
+
+00:03:20.000 --> 00:03:27.000
+test our comment feature. So comments so far zero comments. This is add a comment
+
+00:03:27.000 --> 00:03:34.000
+and this comment is added. We can go ahead and edit the comment. I repaired and we can also delete the comment.
+
+00:03:34.000 --> 00:03:43.000
+Great. The comment functionality is also working. Let's see if we can test our search and sort. So if I type two that
+
+00:03:43.000 --> 00:03:50.000
+shows a task two which means fine and if we filter by high priority task or medium priority task that's also working
+
+00:03:50.000 --> 00:03:59.000
+fine for sorting let's say we want to sort by title task one task two task three that's also fine and we can clear
+
+00:03:59.000 --> 00:04:05.000
+this up next up these are our tabs let's say let's create a category and test
+
+00:04:05.000 --> 00:04:12.000
+that out categories description some category And color let's keep as purple.
+
+00:04:12.000 --> 00:04:17.000
+Create category. So this is created. We can even edit the created category.
+
+00:04:17.000 --> 00:04:27.000
+That's fine. We go to to-dos now. And let's say we want to assign food category to task three here. And select food and update. And it shows up here.
+
+00:04:27.000 --> 00:04:31.000
+Great. Uh which means pretty much all our functionalities are working fine.
+
+00:04:31.000 --> 00:04:39.000
+And another thing that I wanted to show is which I mentioned in the boiler plate video and also in the video where we
+
+00:04:39.000 --> 00:04:47.000
+were defining these contracts which is the benefits of writing contracts in this way in our front end in our client basically. Let's see how that works. We
+
+00:04:47.000 --> 00:04:54.000
+go into apps then front end. This is what the front- end code base looks like. There's a simple react app. We are
+
+00:04:54.000 --> 00:05:02.000
+using beat and react router. And if we go inside API and inside API we have a file called index.ts. And in this file
+
+00:05:02.000 --> 00:05:11.000
+we have a custom hook called use API client. And what it does it uses this function called init client which is
+
+00:05:11.000 --> 00:05:19.000
+coming from ts rest. And using this function we can pass our API contract which is coming from our open API package. Since we are using a monorreo
+
+00:05:19.000 --> 00:05:27.000
+setup. This is the benefit of that we can import different different packages to our apps or into different different packages. We are importing our whole
+
+00:05:27.000 --> 00:05:36.000
+contract which is this contract which contains all the other contracts like health, to-do, comment, category etc. We can import that and first what we are
+
+00:05:36.000 --> 00:05:43.000
+doing we have a hook called use API client. We are retrieving our token using this get token function which is
+
+00:05:43.000 --> 00:05:52.000
+provided to us by clerk. Clerk has a lot of useful functionality when it comes to a react app. So we are using this custom
+
+00:05:52.000 --> 00:05:59.000
+hook called use o which provides us a function called get token using which we can retrieve our current token and
+
+00:05:59.000 --> 00:06:06.000
+inside this init client function. The first parameter is API contract. Of course, the whole uh TS rest base
+
+00:06:06.000 --> 00:06:14.000
+contract that we are passing. In the second parameter, we can pass a few configs. For example, the base URL, the
+
+00:06:14.000 --> 00:06:22.000
+base headers. The base URL is empty here because that is coming from our contract. We don't have to pass anything here. Same way base headers by default
+
+00:06:22.000 --> 00:06:29.000
+it is application JSON. Since most of our API data is going to be dealt with JSON. Then we have a third entry which
+
+00:06:29.000 --> 00:06:38.000
+is API. Inside this also what we're doing we are retrieving a token and we have a function called make request which basically does an axio request by
+
+00:06:38.000 --> 00:06:46.000
+passing all the configs from our contract for example the method the URL which is coming from dstructured
+
+00:06:46.000 --> 00:06:53.000
+arguments is path method headers and body and after we have all of these we make the request and whatever data that
+
+00:06:53.000 --> 00:07:01.000
+we get we return it to whoever is calling this function. Now after we have this set up, let's see how we are using
+
+00:07:01.000 --> 00:07:08.000
+this. We go inside hooks. Let's say use to-dos query. Let's get rid of this since we are not using it. And also I
+
+00:07:08.000 --> 00:07:17.000
+guess this one and this one, right? Let me show you how we are using it. We have a function. Let's say we want to take a
+
+00:07:17.000 --> 00:07:24.000
+look at this function. If we want to call the API of getting all to-dos, basically the pagenated response of
+
+00:07:24.000 --> 00:07:32.000
+getting all to-dos. This is how we can use react query to even add more features on top of our DS restbased
+
+00:07:32.000 --> 00:07:40.000
+setup. So we have a custom hook here which is called use get all to-dos which takes a query query parameter which is
+
+00:07:40.000 --> 00:07:48.000
+coming from the caller whichever react component is using this hook. It can pass an optional object called query and the type for that query is derived
+
+00:07:48.000 --> 00:07:53.000
+directly from the contract. So if we click here this is the type of this query. This is coming from T requests.
+
+00:07:53.000 --> 00:08:01.000
+Now what is T request? If you go here, we have a utility type called server infer request which is coming from our
+
+00:08:01.000 --> 00:08:10.000
+DS rest package. And inside that when we pass our API contract, it gives us the types of all our requests, all our
+
+00:08:10.000 --> 00:08:16.000
+requests from all our APIs. And all of that is saved in one single type which is called T requests. Then we use this T
+
+00:08:16.000 --> 00:08:26.000
+requests here. And if we want to derive what is the type of the query parameters of our get todos API then this is how we
+
+00:08:26.000 --> 00:08:34.000
+can do that. Inside t request we pass to-do then get todos and then query. If you hover over this we have the type
+
+00:08:34.000 --> 00:08:42.000
+which we defined in our open API contract. Okay. Now going back this is the type of this. Here we are initializing our API client which we
+
+00:08:42.000 --> 00:08:51.000
+defined in the index file. And finally this is our react query hook. The query key we have defined elsewhere is just a string called all to-dos. And we are
+
+00:08:51.000 --> 00:09:00.000
+passing query for caching purposes. And this is our function. The query function which is actually going to run. And if we click on this is what it looks like.
+
+00:09:00.000 --> 00:09:08.000
+It uses this API client that is passed to this function. And inside this it's accessing the to-do object inside that
+
+00:09:08.000 --> 00:09:16.000
+get to-dos and then it's passing the query. If the response is 200, it is returning rest.body body otherwise this
+
+00:09:16.000 --> 00:09:25.000
+throwing whatever error is coming from here and if you hover over rest dot body it's the type that we had defined in our response schema and this is what I was
+
+00:09:25.000 --> 00:09:34.000
+talking about let's say from API you want to check what all endpoints are available then when you type dot these are all the endpoints that we can access
+
+00:09:34.000 --> 00:09:42.000
+from this singular API object the frame so from here we can enter to-do then again we have access to all our API
+
+00:09:42.000 --> 00:09:49.000
+endpoints that we had defined And in our open API package here we can pass get to-dos then the query object. And this
+
+00:09:49.000 --> 00:09:57.000
+is the benefit of setting up our open API contract. This way we have multiple benefits. The first one is of course the
+
+00:09:57.000 --> 00:10:05.000
+automatic open API.json generation using which we have a very clean interface using scalar to test our APIs before we
+
+00:10:05.000 --> 00:10:14.000
+even have our front end. Second when we have our front end we can use the same contract. It's a onetime effort. We can use the same contract to get this very
+
+00:10:14.000 --> 00:10:19.000
+nice types safe experience throughout our front- end application. Great. And that's pretty much all about front end.
+
+00:10:19.000 --> 00:10:26.000
+We are not going to discuss more on that. So let's get on to writing our integration tests for to-dos module. For
+
+00:10:26.000 --> 00:10:34.000
+that, let's go to our back end internal repository. Here inside repository folder, we'll create a new file called
+
+00:10:34.000 --> 00:10:44.000
+todo test.co. Okay. And this is where we'll write all our tests for our to-do repository. package will be repository test and this is the first test suite.
+
+00:10:44.000 --> 00:10:53.000
+Let's see what we are doing here. We have a function here called test to-do repository create to-do which means the first
+
+00:10:53.000 --> 00:11:00.000
+endpoint the first method that we want to test is the create to-do method and inside that we'll have multiple test
+
+00:11:00.000 --> 00:11:08.000
+cases for testing different different scenarios and edge cases. So for starting out we are calling this function called setup test and if you
+
+00:11:08.000 --> 00:11:16.000
+click on this we'll be here in the boiler plate series we had added this testing boiler plate which we can use
+
+00:11:16.000 --> 00:11:24.000
+throughout integration test to abstract out some common functionalities inside setup test we have a couple of logic
+
+00:11:24.000 --> 00:11:33.000
+pieces here by default it gets this testing t which we are passing here then it returns a test database instance a
+
+00:11:33.000 --> 00:11:40.000
+server instance and a function. First we are calling this T.Helper. Then we are creating a new logger using zero log.
+
+00:11:40.000 --> 00:11:48.000
+Next up we are creating a new test database. And if you go inside this we are using this package called test containers. Test containers they provide
+
+00:11:48.000 --> 00:11:56.000
+very good primitives for using different different databases for creating test containers for your integration tests.
+
+00:11:56.000 --> 00:12:02.000
+So inside setup DB, if you check, you're basically creating a new database user,
+
+00:12:02.000 --> 00:12:11.000
+a test password, and a new config for our database container. It's going to be Postgress version 15 and all the
+
+00:12:11.000 --> 00:12:18.000
+environment variables that should go with it. After that, it also has a cleaner functionality here. So that's what this function does. Basically, it
+
+00:12:18.000 --> 00:12:25.000
+prepares our test database. Now, coming back, we are also creating a test server. If you go inside this function,
+
+00:12:25.000 --> 00:12:33.000
+this basically takes our logger and database instance and creates a new server instance and returns that. Okay,
+
+00:12:33.000 --> 00:12:40.000
+going back. This is a couple of cleanup steps that we are doing to clear all our containers and close all our server
+
+00:12:40.000 --> 00:12:47.000
+instances etc etc. Now finally we are returning our database, our server and our cleanup function. Now that's the use
+
+00:12:47.000 --> 00:12:56.000
+of the first line. Then in defer we are calling cleanup so that when this function returns we are by default calling this cleanup function. Then we
+
+00:12:56.000 --> 00:13:04.000
+are creating a new context and we are creating a new instance of our to-do repository. Since that is the repository that we want to test in this function.
+
+00:13:04.000 --> 00:13:08.000
+Now after we have all the setup done finally we start writing our test case.
+
+00:13:08.000 --> 00:13:17.000
+Now this is pretty basic but there are some of the syntax uses that you have to understand. If you have used testify
+
+00:13:17.000 --> 00:13:26.000
+before then these tests are pretty basic otherwise you can read up on this testify package how to write assert statements etc etc. So we are basically
+
+00:13:26.000 --> 00:13:34.000
+testing different different edge cases and different different scenarios. I'll explain one or two test cases then for the other ones you can take a look and
+
+00:13:34.000 --> 00:13:48.000
+understand how they are working. First we are creating a new user ID using this UUID package and we are creating a new due date. Then we are creating a new payload for our to-do repository input.
+
+00:13:48.000 --> 00:13:55.000
+Inside the payload, we are passing some test title, some description, and some priority. And we are passing the due date. And finally, after we have our
+
+00:13:55.000 --> 00:14:03.000
+payload ready, we're calling this create to-do function of our to-do repository, we are passing the context that we created here. Then we are also passing
+
+00:14:03.000 --> 00:14:12.000
+the user ID. Then also the payload that we created here. And then we retrieve the result. Here we are asserting two things. First, there should be no error,
+
+00:14:12.000 --> 00:14:21.000
+which means that this error should be nil and this result should not be nil since that is our expectation from this create to-do function. We are creating a
+
+00:14:21.000 --> 00:14:28.000
+to-do and we're expecting the created to-do strct in return which means the error should be nil and the result should be the expected strruct is the
+
+00:14:28.000 --> 00:14:36.000
+to-do.do our to-do strct. Then we are also testing a couple of other things which is the ID of the newly created
+
+00:14:36.000 --> 00:14:44.000
+to-do should not be nil. Then the user ID should be same as the user ID that we passed and the title should be same as
+
+00:14:44.000 --> 00:14:52.000
+the one we passed. Same for description, priority, due date and our status. Also testing that the completed at field
+
+00:14:52.000 --> 00:15:00.000
+should be nil since when the task is newly created by default the completed at field is nil. After that only we can update the status to completed at. And
+
+00:15:00.000 --> 00:15:08.000
+finally we have this function which is assert timestamps valid. And if we check here which is basically testing if this
+
+00:15:08.000 --> 00:15:16.000
+created at and updated at time stamps are valid or not. Right. And that is our first test case which is creating a
+
+00:15:16.000 --> 00:15:22.000
+to-do successfully. If we can create a to-do successfully using our create to-do method of our repository.
+
+00:15:22.000 --> 00:15:30.000
+Similarly, we testing the same method which is create to-do but a different angle of that, a different scenario of that which is whether we can create a
+
+00:15:30.000 --> 00:15:39.000
+to-do with minimum required fields. And what are the minimum required fields is just title. So inside the create to-do function, we are passing our context,
+
+00:15:39.000 --> 00:15:47.000
+our user ID and our payload which only contains our title. After that we are checking the error should be nil and the result should not be nil. Then we are
+
+00:15:47.000 --> 00:15:54.000
+checking the title should match the title that we passed. The description should be nil and the priority by
+
+00:15:54.000 --> 00:16:02.000
+default should be medium and the due date should also be nil. Okay, that's the second test case. The third one whether we can successfully create the
+
+00:16:02.000 --> 00:16:10.000
+to-do with metadata or not. Here we're creating some metadata then creating our payload with some title and the created
+
+00:16:10.000 --> 00:16:17.000
+metadata and then we are checking whether is the error is null or not the result is present or not and the stuff
+
+00:16:17.000 --> 00:16:24.000
+about metadata. Then finally we have a test case here which checks if the context that you pass to our create
+
+00:16:24.000 --> 00:16:33.000
+to-do function. If we cancel that context whether it is stopping the operation or not. So for that what we're doing we are creating a new context with
+
+00:16:33.000 --> 00:16:40.000
+cancel and we are immediately calling the cancel function which means this context is already cancelled. Then we are creating a new user ID creating a
+
+00:16:40.000 --> 00:16:44.000
+payload with just title and calling our create to-do function of our repository.
+
+00:16:44.000 --> 00:16:53.000
+Then we're checking the error should not be nil and the result should be nil because we have passed a cancel context
+
+00:16:53.000 --> 00:17:02.000
+and this method should not run successfully. And with that we have successfully tested our create to-do method with different different test
+
+00:17:02.000 --> 00:17:10.000
+cases. And if you want to run this first thing we have to do is we have to go inside our back end and let's clear
+
+00:17:10.000 --> 00:17:19.000
+this. And you also have to make sure that your docker instance is running. I am using optack for my docker desktop
+
+00:17:19.000 --> 00:17:26.000
+management but you can also use docker desktop. Important part is your docker engine should be running. Since this is
+
+00:17:26.000 --> 00:17:34.000
+active let's go ahead and try to run our tests. For that we can type go test-en b
+
+00:17:34.000 --> 00:17:45.000
+and which means it will go into every single folder inside our back end and if it encounters any tests there then it will try to run it. So let's hit enter.
+
+00:17:45.000 --> 00:17:53.000
+Let's wait and test results are here and here you can see that all the four test cases that we defined are passing
+
+00:17:53.000 --> 00:17:58.000
+successfully which means our create to-do function is working as expected.
+
+00:17:58.000 --> 00:18:05.000
+This is how we write tests. So now I'll go ahead and paste all the other test cases for all the other methods here.
+
+00:18:05.000 --> 00:18:14.000
+And these are all the other test cases that we have. The second function that we want to test is get to-do by ID. We are setting up some things here. Then
+
+00:18:14.000 --> 00:18:22.000
+starts our test cases. First we are fetching whether we can get a to-do by ID successfully. We can first we are
+
+00:18:22.000 --> 00:18:27.000
+doing a basic test case whether this function is working as expected or not.
+
+00:18:27.000 --> 00:18:36.000
+And for that to work, first we need to create a to-do so that we can fetch it successfully. We have a utility function here which is create test to-do which
+
+00:18:36.000 --> 00:18:44.000
+creates a payload and some due date and it calls this function which is create to-do and that will in turn create a
+
+00:18:44.000 --> 00:18:53.000
+to-do which we can use for our get to-do testing. And going back once the to-do is created we are calling this get todo by ID. We're passing this test to id.
+
+00:18:53.000 --> 00:19:01.000
+And then we are checking the error should be nil. the result should not be nil and a couple of other checks. Same way we are trying to fetch a
+
+00:19:01.000 --> 00:19:09.000
+non-existent to-do and here an error should be there and the result should be nil. Similarly, we are trying to fetch a to-do with wrong user ID. Here also we
+
+00:19:09.000 --> 00:19:14.000
+are expecting an error and then finally we are trying with a cancel context.
+
+00:19:14.000 --> 00:19:23.000
+Same way other methods also we are proceeding the same way which you can explore on your own. I won't be going too much into detail for that. And the
+
+00:19:23.000 --> 00:19:31.000
+same way you can also go ahead and create two more test files for category and comment. But for now since I have added tests for all the methods in the
+
+00:19:31.000 --> 00:19:39.000
+to-do repository. Let me run the test command once again and make sure all the tests are passing or not. And after a while we can see that all the tests are
+
+00:19:39.000 --> 00:19:48.000
+pretty much passing. Is the last one is for delete to-do and this is for update to-do and these are for get to-dos. All
+
+00:19:48.000 --> 00:19:57.000
+our tests are passing. So with that we can move on to deployment. Let me first add this to git and push this so that we
+
+00:19:57.000 --> 00:20:04.000
+don't break anything later on. Video over. Great. Now we can start with our
+
+00:20:04.000 --> 00:20:12.000
+deployment. So let's go to seala dashboard. We are going to use seala for deploying our backend front end database
+
+00:20:12.000 --> 00:20:18.000
+radius our chron processes and our object storage. Pretty much our whole infrastructure is going to be on seala.
+
+00:20:18.000 --> 00:20:25.000
+But before that we have to do a few things. The first one is when we deploy our both front end and back end to
+
+00:20:25.000 --> 00:20:34.000
+Savala. They have a set of default configs and since we are using a monor repo our build path our commands
+
+00:20:34.000 --> 00:20:42.000
+everything will be a little bit different. That's why we are providing our own config which is going to get picked up when our applications are
+
+00:20:42.000 --> 00:20:49.000
+getting deployed. For that we need a couple of things. First at the root of our project we need to create a file
+
+00:20:49.000 --> 00:20:57.000
+called nyxpax.comtoml because uh suala uses nixpacks behind the scenes for the default deployment we
+
+00:20:57.000 --> 00:21:05.000
+need to create a override file called nixpacktoml and here we can define a couple of things the first we are saying we need
+
+00:21:05.000 --> 00:21:13.000
+nodejs version 22 and we need bun as our package manager. Next up working directory is / app. This is something
+
+00:21:13.000 --> 00:21:22.000
+that comes with relation to docker. Then these are the commands that we want to run before we start our app. Our front-end app which is first is the bun
+
+00:21:22.000 --> 00:21:30.000
+install using our lock file. And then we want to build these two packages first which is our open API package and our
+
+00:21:30.000 --> 00:21:37.000
+zord package because our front end depends on these two for all the API calls and contracts and schemas. That's
+
+00:21:37.000 --> 00:21:45.000
+why we need to build these first and finally we cd into the front end directory and we run build command so
+
+00:21:45.000 --> 00:21:54.000
+that our front end app which is using wheat with react it gets built and finally we are using our start command
+
+00:21:54.000 --> 00:22:02.000
+to start our front-end server. We are also setting an environment variable which is called production is not important. Now this is for our front
+
+00:22:02.000 --> 00:22:11.000
+end. Similarly, we also need another file with the same name called nixpacks.toml inside our backend folder which is related to deploying our
+
+00:22:11.000 --> 00:22:19.000
+backend application both our API back end and our chron processes. For this we are saying we need go the go runtime.
+
+00:22:19.000 --> 00:22:26.000
+Then we want to run this command first which is go download to download all our packages which is listed inside go which
+
+00:22:26.000 --> 00:22:35.000
+are all of these. Then finally we want to build two applications. Post is our API back end which is /d/tasker
+
+00:22:35.000 --> 00:22:43.000
+which is here and another is our chrome back end which is going to get triggered by a separate process is going to be
+
+00:22:43.000 --> 00:22:50.000
+completely different from our backend process and that is to trigger our chron jobs and finally we want to start our
+
+00:22:50.000 --> 00:22:58.000
+backend service using tasker. Once we build our application since the folder name is tasker this is what the name of
+
+00:22:58.000 --> 00:23:07.000
+the executable will be which is tasker and here we are providing some configs with these two our front end and back end will be able to get deployed
+
+00:23:07.000 --> 00:23:14.000
+successfully. Then one more change that we need to do which we did not cover in the previous videos are inside internal
+
+00:23:14.000 --> 00:23:21.000
+if we go to config after I deployed my back end in seala I noticed a behavior which is when we are loading our configs
+
+00:23:21.000 --> 00:23:29.000
+into our strcts at this step which we have inside our load config function when we call this k.load load which is
+
+00:23:29.000 --> 00:23:38.000
+using our package conf. At this step, instead of getting key value pairs, seala returns us for each prefix. If it
+
+00:23:38.000 --> 00:23:45.000
+is a common prefix, then it returns a map of all those variables. For example, if we go to our env, we have different
+
+00:23:45.000 --> 00:23:52.000
+different prefixes, right? For example, this one all the configs related to database, we are prefixing with
+
+00:23:52.000 --> 00:23:59.000
+database. For this, instead of returning separate variables like database host or database.port, port database dot user
+
+00:23:59.000 --> 00:24:06.000
+which we get in our local right that is not the behavior that happens in production when we deploy our app to ser
+
+00:24:06.000 --> 00:24:14.000
+and that is the reason we are adding a little bit of special handling because it returns us a map a stringified map of
+
+00:24:14.000 --> 00:24:23.000
+all the variables for a certain prefix and that is why we have added an extra step here which goes through that map
+
+00:24:23.000 --> 00:24:30.000
+and it passes each variable and finally after it stores all the variables inside this envir. We loop through all of them
+
+00:24:30.000 --> 00:24:39.000
+and we manually set those variables inside our conf instance. That is an extra thing that we need to add here. So you can take a look at this file which
+
+00:24:39.000 --> 00:24:46.000
+is config.go. This is just looping through the map and since it is a string version of map it is not an actual map.
+
+00:24:46.000 --> 00:24:54.000
+A map in the form of a go data structure. We have to parse it as a string and take out all the values from
+
+00:24:54.000 --> 00:25:02.000
+it. And that map can also have nested maps because in if you go to observability go inside observability
+
+00:25:02.000 --> 00:25:11.000
+config we also have nested config which is logging new relic and health checks that's why inside our maps we'll also get nested maps for that also we are
+
+00:25:11.000 --> 00:25:18.000
+handling it here by looping through all of them and finally collecting them inside envirs and loading them here.
+
+00:25:18.000 --> 00:25:26.000
+That's a couple of extra steps that I have added in this file that you can take a look. And finally for our radius
+
+00:25:26.000 --> 00:25:34.000
+instance in local if you see we have not provided a password for our radius instance. We are just providing host
+
+00:25:34.000 --> 00:25:43.000
+name and port but when we create a radius instance in seala by default it comes with a password that's why we have
+
+00:25:43.000 --> 00:25:52.000
+to take into account the password of the database. That's why I have added another variable which is tasker radius password and we are loading it inside
+
+00:25:52.000 --> 00:25:59.000
+this strct which is radius config and wherever we initialize our radius client with the address we also have to pass
+
+00:25:59.000 --> 00:26:07.000
+the password in local of course it will be an empty string which is not a problem but when we deploy our app to prod the password will be provided and
+
+00:26:07.000 --> 00:26:16.000
+it can take from that and those are pretty much all the changes that I had to do for deploying our application successfully. So with that preparation
+
+00:26:16.000 --> 00:26:23.000
+we can go ahead and start our deployment process. So let's go ahead and create front-end app first. Let's click on
+
+00:26:23.000 --> 00:26:30.000
+create an app. And here uh we'll choose git repository since we have our code in git. For now I'm going with public
+
+00:26:30.000 --> 00:26:33.000
+repository since this is just for the demo.
+
+00:26:33.000 --> 00:26:42.000
+when you deploy if your application is private then you can select private repository and you can give your permission and you can deploy your app
+
+00:26:42.000 --> 00:26:49.000
+so that the next time you push something to your repo your apps are automatically deployed but for now I'll be going with
+
+00:26:49.000 --> 00:26:58.000
+public repository the repository URL will be tasker github.com tasker paste it here the branch we'll keep as main
+
+00:26:58.000 --> 00:27:06.000
+application name we can call as task Tasker front or tasker web and location
+
+00:27:06.000 --> 00:27:14.000
+we'll choose Mumbai but depending on where you are you can choose the location and then resource I'll go with the cheapest one and let's click on
+
+00:27:14.000 --> 00:27:24.000
+create after our front-end application is created one thing we have to change is the environment variables so let's
+
+00:27:24.000 --> 00:27:33.000
+click on add environment variables we'll see import env projects personal tasker apps front end And I'll select my
+
+00:27:33.000 --> 00:27:42.000
+env.lo. And here publishable key is fine. And API URL this we have to change but we don't have our back end created
+
+00:27:42.000 --> 00:27:47.000
+yet. So we'll have to come back to it later. Then this should be production.
+
+00:27:47.000 --> 00:27:51.000
+One thing you have to keep in mind is you should not leave double quotes here.
+
+00:27:51.000 --> 00:27:58.000
+So make sure you remove those. And let's click on save. After this let's create our backend first. Then we'll come back
+
+00:27:58.000 --> 00:28:08.000
+and provide our back end URL inside a front- end environment variable. First let's copy our front end URL that we can provide it in our backend course config
+
+00:28:08.000 --> 00:28:15.000
+to allow this origin. We click copy and go to our dashboard again. Applications and add application. Similarly, I'll
+
+00:28:15.000 --> 00:28:27.000
+select public repository. Then our GitHub repo branch is main name is Tasker API. Location is again Mumbai for me and resource is the cheapest one.
+
+00:28:27.000 --> 00:28:35.000
+Let's click on create. After this is created, one thing we have to change is go to settings and then build and from
+
+00:28:35.000 --> 00:28:44.000
+update build settings. The path we have to change to / apps/backend because that's where our back end lives
+
+00:28:44.000 --> 00:28:51.000
+and that is where we have created our nixpextoml file. Let's click on update and finally
+
+00:28:51.000 --> 00:28:58.000
+let's go to environment variables and click on add environment variable and we'll click import and we'll import
+
+00:28:58.000 --> 00:29:06.000
+whatever environment variable that we had in our local then we can edit the values and select the env file and these
+
+00:29:06.000 --> 00:29:14.000
+are all the variables let's just go through all of them and let's see what all we have to change env let's make this production port
+
+00:29:14.000 --> 00:29:22.000
+808008008008008008008008008008000 is fine read timeout right timeout idle timeout is fine allowed origins. We have to paste whatever that we copied from front end
+
+00:29:22.000 --> 00:29:30.000
+URL here of the slash and database host for this. This is our local. So we'll have to actually create a database and
+
+00:29:30.000 --> 00:29:38.000
+provide that here. So let me create the database in a new tab. Let's go to databases and create a database.
+
+00:29:38.000 --> 00:29:46.000
+Postgress will be our database. Version 17 is fine. Database name we'll make as tasker. Database user password is fine.
+
+00:29:46.000 --> 00:29:52.000
+And then the name of this instance will be task Eg location again Mumbai.
+
+00:29:52.000 --> 00:29:59.000
+Resource again the cheapest one will work. Let's click on create. And after this is successfully created we'll get
+
+00:29:59.000 --> 00:30:10.000
+all these configs and we can paste that here. So first let's copy the host and paste it inside database host. Next up port is 5432. That is the default port.
+
+00:30:10.000 --> 00:30:15.000
+That is fine. Database is tasker. That is also fine. Then we'll copy the user.
+
+00:30:15.000 --> 00:30:20.000
+This will be the user and the password and we'll paste the password here.
+
+00:30:20.000 --> 00:30:28.000
+Database name is tasker is fine. SSL mode we can keep as disabled. Open connection idle connection max light time max idle time these are fine. clerk
+
+00:30:28.000 --> 00:30:35.000
+or secret key that's also fine. But one thing you can keep in mind is if you go to your clerk dashboard when you are
+
+00:30:35.000 --> 00:30:44.000
+actually going to production when you're deploying your app uh and you're expecting real user traffic you have to actually go here and create a production
+
+00:30:44.000 --> 00:30:54.000
+instance using clerk and you have to provide those keys whatever keys that you get here you go to API keys you have to provide those keys which will say PK
+
+00:30:54.000 --> 00:31:02.000
+live and here also the secret key will also say live but here we are still using our dev secret key and our dev
+
+00:31:02.000 --> 00:31:11.000
+publishable key because when you go to production you'll actually have to provide your domains etc to clerk and since we are not creating our own
+
+00:31:11.000 --> 00:31:20.000
+domains here we are just using whatever default domains all assigns us we'll be using our dev environment for our cler but when you are going to prod you can
+
+00:31:20.000 --> 00:31:28.000
+replace that with your broad keys all right recent API key is fine we can keep whatever we have here radius we'll now
+
+00:31:28.000 --> 00:31:35.000
+have to create a radius instance. Let's go to our seellar dashboard. Databases and add database. We'll select radius
+
+00:31:35.000 --> 00:31:43.000
+version 17 is fine. Database name, let's make this tasker. Database password. The default one is fine. Name of the
+
+00:31:43.000 --> 00:31:51.000
+instance will be location, I'll select Mumbai. And by default, the cheapest one is fine. Then click on create. And now
+
+00:31:51.000 --> 00:32:00.000
+we'll need three things. Host and the port and password. So first let's copy the host. And in the radius address, you
+
+00:32:00.000 --> 00:32:07.000
+can keep the port. The port is the default port which is fine. But in the first part before the colon, we can
+
+00:32:07.000 --> 00:32:16.000
+paste our host. And then let's also copy the password of radius and paste that here. Then this part is fine because at
+
+00:32:16.000 --> 00:32:23.000
+the start of the series we created an object storage instance in seal. If we go here the dashboard, if you go to
+
+00:32:23.000 --> 00:32:31.000
+object storage, we already have a object storage a bucket named tasker. So we can keep that that is fine. If you want you
+
+00:32:31.000 --> 00:32:42.000
+can keep another bucket for your pod instance but that depends on you. And that will take care of access key ID, secret access key, upload bucket and endpoint URL. These are all fine.
+
+00:32:42.000 --> 00:32:49.000
+Service name, this is for our observability config. Service name is tasker. It's fine. Environment we'll
+
+00:32:49.000 --> 00:32:56.000
+make as production. Logging level this should be info and logging format now should be JSON since we are going to
+
+00:32:56.000 --> 00:33:00.000
+prod license key we can keep the same one. Log forwarding is enabled.
+
+00:33:00.000 --> 00:33:07.000
+Distributed tracing is enabled. Debug logging is false and health checks is enabled and we are checking database and
+
+00:33:07.000 --> 00:33:13.000
+radius. Okay with that everything looks pretty good. Let's click on save here.
+
+00:33:13.000 --> 00:33:21.000
+Right now let's come to overview. With this we can start our deployment for our back end now. So let's click on deploy
+
+00:33:21.000 --> 00:33:30.000
+now and deploy application and let's copy our backend URL so that we can provide it as our front-end environment variable because that front end needs to
+
+00:33:30.000 --> 00:33:36.000
+communicate to front end. But before that we have to add our connection to our database and our radius instance
+
+00:33:36.000 --> 00:33:43.000
+because seala internally uses Kubernetes and other form of networking behind the scenes. Since we are using internal
+
+00:33:43.000 --> 00:33:51.000
+networking so that our API service and our database and radius can talk to each other that's why we have to manually add
+
+00:33:51.000 --> 00:33:58.000
+the connection here. Let's select PG first add connection and similarly let's also add our radius instance and with
+
+00:33:58.000 --> 00:34:06.000
+that we have connected a database instance and our radius instance to our API service and with this only our API
+
+00:34:06.000 --> 00:34:14.000
+service will be able to talk to our databases because if you go here and if you go to your connection details we
+
+00:34:14.000 --> 00:34:22.000
+have disabled our external connection which means that even if someone over the internet has access to all of these they still cannot not connect to our
+
+00:34:22.000 --> 00:34:32.000
+database. They still cannot access our radius instance because this is an internal connection. So all our database back end and radius instance they are
+
+00:34:32.000 --> 00:34:40.000
+connected internally through docker and kubernetes networking which is not exposed to the outside network the internet. That is one benefit of
+
+00:34:40.000 --> 00:34:49.000
+deploying like this. Great. Our backend deployment is in progress. Meanwhile, we can go and start our front-end deployment and go to web here. And let's
+
+00:34:49.000 --> 00:34:57.000
+add our backend environment variable here. Edit variable is the one we copied. Let's remove the slash. And
+
+00:34:57.000 --> 00:35:01.000
+let's click on save. And going to overview. Let's click on deploy now.
+
+00:35:01.000 --> 00:35:08.000
+Deploy application. And here we don't need to add our connection to our back end. And the reason is our front end
+
+00:35:08.000 --> 00:35:15.000
+will be connecting to our back end over the internet through HTTP. and we are using authentication mechanism like
+
+00:35:15.000 --> 00:35:23.000
+clerk etc etc. So we don't really need to restrict our connection to back end internally. So both our front end and
+
+00:35:23.000 --> 00:35:31.000
+backend services are currently being deployed. So you go to applications you can see that our back end is already
+
+00:35:31.000 --> 00:35:39.000
+deployed. You go to deployments and click on this. You can take a look at the logs. You can see that docker image is pushed successfully. deploying web
+
+00:35:39.000 --> 00:35:46.000
+process config is validated and we can see our application logs here which is
+
+00:35:46.000 --> 00:35:54.000
+not too much but we can actually take a look at our actual logs in our New Relic dashboard since we are forwarding all
+
+00:35:54.000 --> 00:36:01.000
+our production logs to New Relic instance so that we can manage all our logs our traces our metrics everything
+
+00:36:01.000 --> 00:36:11.000
+centrally in one place and to quickly verify that our backend service is deployed and is running we can paste the URL that we got here and click on enter.
+
+00:36:11.000 --> 00:36:19.000
+You can see that we are getting this response which says that our route not found which is actually coming from our back end. But once our front end is
+
+00:36:19.000 --> 00:36:28.000
+deployed we'll be able to test if both front end and back end is working fine or not. Let's see what is the status of front end deploying web app. So let's
+
+00:36:28.000 --> 00:36:35.000
+wait a while until this gets deployed and then we can get started with testing. And after 3 minutes 20 seconds,
+
+00:36:35.000 --> 00:36:43.000
+our front end is also deployed to. So we can actually click on this link and make sure it is running. And we have our page
+
+00:36:43.000 --> 00:36:52.000
+here is our landing page. So let's see if we are able to sign in or not. Let's click on sign in. I'll continue with Google my account. Let's continue. And
+
+00:36:52.000 --> 00:36:59.000
+we are able to see dashboard. So let's see if everything is working fine or not. Everything is empty for now because
+
+00:36:59.000 --> 00:37:08.000
+we don't really have any data. Let's first create a new category. Name it as travel description, some description.
+
+00:37:08.000 --> 00:37:15.000
+Click some random color and click on create character. And the category is created successfully. Who to do then and
+
+00:37:15.000 --> 00:37:24.000
+create a new task let's call it task one. Description priority let's keep as low. Category will be travel and due
+
+00:37:24.000 --> 00:37:32.000
+date something like 13th August. And let's also test whether we are able to upload our files or not. Let
+
+00:37:32.000 --> 00:37:40.000
+me select some PDF which is this. And click on create task. And the task is created here. The priority is low. The
+
+00:37:40.000 --> 00:37:48.000
+category is travel is the due date. And it says that it has one attachment. And if we click on edit and if we click on
+
+00:37:48.000 --> 00:37:55.000
+the download icon here, we can actually access the file because we have set up our presended URL flow, right? And we
+
+00:37:55.000 --> 00:38:03.000
+can also edit our task. Can make the description updated. Right? That's also fine. Let's create a new task. Task two
+
+00:38:03.000 --> 00:38:13.000
+description. Description. For this, let's create the priority as high category. Let's leave it as empty. And let's select the due date. No files. And
+
+00:38:13.000 --> 00:38:21.000
+after this, we can let's say complete the task two. And this is completed. It shows the strike mark. And if we go to
+
+00:38:21.000 --> 00:38:30.000
+our dashboard now, we can see that we have totally two tasks and one of them is completed. Zero active, zero overdue
+
+00:38:30.000 --> 00:38:36.000
+and these are all the categories that we have. All right. So with that I think all our functionality is working fine.
+
+00:38:36.000 --> 00:38:45.000
+We can also test our comment flow. Go to comments and let's say random comment and the comment is added. Second
+
+00:38:45.000 --> 00:38:52.000
+comment. The comments are also working fine. And if we want to take a look at the data, we can go here, go to our
+
+00:38:52.000 --> 00:38:59.000
+dashboard, go to databases and select tasker pg. And if we click on studio, we
+
+00:38:59.000 --> 00:39:06.000
+can actually explore tables that are created and all the data inside them. If we select to-do categories, we can see
+
+00:39:06.000 --> 00:39:15.000
+that we have one category and the name is travel. Right? So inside civil dashboard you can also access your
+
+00:39:15.000 --> 00:39:22.000
+databases. You can modify things, you can add things and update things etc etc. Now let's do one thing. Let's also
+
+00:39:22.000 --> 00:39:31.000
+test our chrome flow. So for that we have to go to our tasker API application and let's click on create chron. The
+
+00:39:31.000 --> 00:39:39.000
+name will be weekly reports. We want to set the first ground job which is weekly reports and the start command will be
+
+00:39:39.000 --> 00:39:46.000
+when we were deploying our backend application. We built both of our executables. If you go here and go to
+
+00:39:46.000 --> 00:39:53.000
+nxpax.comtoml inside our back end we built both our API service the executable for that and
+
+00:39:53.000 --> 00:40:01.000
+also the executable for our chron service. And after it is built we'll have an executable called chron. And we
+
+00:40:01.000 --> 00:40:07.000
+can directly call that and pass whatever arguments that we want to pass. So the start command will be something like
+
+00:40:07.000 --> 00:40:14.000
+chron. And we want to trigger the weekly reports job weekly reports. And for the
+
+00:40:14.000 --> 00:40:25.000
+interval we want to send a job every week. For that we can provide this expression which shows us that the next chrona will run at August 17th, 2025.
+
+00:40:25.000 --> 00:40:34.000
+And the instance size we can keep as hobby. And let's click on create. And with that, our first chron job is
+
+00:40:34.000 --> 00:40:42.000
+created. So for this to work, let's go ahead and deploy the changes. And if we come to overview now, we can see that we
+
+00:40:42.000 --> 00:40:50.000
+have added this chron. And now if we go to processes and click on run now because we cannot really wait for it to
+
+00:40:50.000 --> 00:40:58.000
+get triggered automatically. We can test if this is working fine by triggering it manually. So let's click on run now. And we can see that this crown job trigger
+
+00:40:58.000 --> 00:41:06.000
+was successful. Let me check if I got the email or not. And here if I click on this, I got this weekly report email and
+
+00:41:06.000 --> 00:41:14.000
+it says one task is completed, one is active and zero overdue. Great. So our chron job is also working fine. And the
+
+00:41:14.000 --> 00:41:23.000
+one last thing that I want to show is New Relic dashboard. Let me go to New Relic so that we can take a look at how all the metrics are looking, how all the
+
+00:41:23.000 --> 00:41:31.000
+logs are looking etc. Now as I said once we deploy our app in prod we'll find our
+
+00:41:31.000 --> 00:41:36.000
+service name here which is tasker and other metrics that we are recording.
+
+00:41:36.000 --> 00:41:44.000
+Let's click on our service which will redirect us to this APM and services dashboard. And here we'll have access to
+
+00:41:44.000 --> 00:41:52.000
+a lot of things starting from our transactions. What are the API points we are hitting errors and throughput and
+
+00:41:52.000 --> 00:41:59.000
+different different logs. So if you want to take a look at our logs, we can come to logs part here and let's close this
+
+00:41:59.000 --> 00:42:08.000
+and here we have all our logs and the recent one if you see which is the successfully sent weekly report email and if you click on a log you'll find
+
+00:42:08.000 --> 00:42:15.000
+all the details of that here there's a user ID is the type is weekly reports the time stamp and different different
+
+00:42:15.000 --> 00:42:24.000
+information here similarly you can explore all our logs so far we have 154 and if you want to take a look at your
+
+00:42:24.000 --> 00:42:32.000
+transactions. Here if we click on categories. This is the overall data about this API endpoint which is get all
+
+00:42:32.000 --> 00:42:40.000
+categories. This is the average response time is 300 milliseconds. The median response time and this is the error
+
+00:42:40.000 --> 00:42:44.000
+rate. So far we have not faced any errors. That's why the error rate is 0%.
+
+00:42:44.000 --> 00:42:51.000
+And it also shows a couple of graphs here. And if you want to take a look at a particular transaction, if you want to
+
+00:42:51.000 --> 00:43:02.000
+take a look at the trace of it, you can click on something and it will show you the whole trace which is for this particular transaction. We have three different logs which will show here.
+
+00:43:02.000 --> 00:43:10.000
+First is our handler layer which is handling request. Then comes the request completed successfully which is the handler layer and the API details here.
+
+00:43:10.000 --> 00:43:19.000
+And we can also take a look at the database queries for this particular transaction which database query ran and information about that how much time it
+
+00:43:19.000 --> 00:43:27.000
+took and whether there were any errors etc etc and what was the actual query and this was the actual query that we
+
+00:43:27.000 --> 00:43:36.000
+ran for getting all our categories which is select star from todo categories that user ID is this order by name ascending and limit is this offset is this.
+
+00:43:36.000 --> 00:43:43.000
+Similarly, if you click on databases, you can also get a lot of information about how your database is performing
+
+00:43:43.000 --> 00:43:52.000
+since we are also instrumenting our database with our PGX and New Relic integration. If we click on let's say
+
+00:43:52.000 --> 00:43:59.000
+to-do select then you can see that average query time for to-do select query is 1 milliseconds and there's a
+
+00:43:59.000 --> 00:44:08.000
+throughput total time consumption for different different APIs and a lot of different details. So if you want to understand any system in our whole back
+
+00:44:08.000 --> 00:44:15.000
+end, if you want to debug something, if you want to analyze something, we have our whole data here, our logs, our
+
+00:44:15.000 --> 00:44:24.000
+traces, all our metrics and we can also set up alerts here so that if our database uses or some error rate goes
+
+00:44:24.000 --> 00:44:31.000
+more than 95% or more than 80% then we can send ourselves slack messages or discord messages and a lot of other
+
+00:44:31.000 --> 00:44:37.000
+things and that is the benefit of integrating observer probability early in your application. You have all these
+
+00:44:37.000 --> 00:44:45.000
+different kinds of data and I think with that we have successfully deployed our application. We have deployed our back
+
+00:44:45.000 --> 00:44:49.000
+end, our front end, our Postgrid database, our reddish database, our object storage and our Quran process. everything in Salah.
