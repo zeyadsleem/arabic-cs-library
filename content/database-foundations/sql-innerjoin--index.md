@@ -1,5 +1,5 @@
 ---
-title: "Combining tables with INNER JOIN (دمج الجداول بواسطة INNER JOIN)"
+title: "Combining tables with INNER JOIN (ربط الجداول بواسطة INNER JOIN)"
 lang: ar
 source: https://df.webontwerp.ucll.be/EN/SQL_innerjoin/
 ---
