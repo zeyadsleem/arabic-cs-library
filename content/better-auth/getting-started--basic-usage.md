@@ -1,5 +1,5 @@
 ---
-title: "الاستخدام الأساسي"
+title: "Basic Usage (الاستخدام الأساسي)"
 lang: ar
 chapter: getting-started
 slug: basic-usage
@@ -7,7 +7,7 @@ order: 5
 source: https://better-auth.com/docs/basic-usage
 ---
 
-# الاستخدام الأساسي (/docs/basic-usage)
+# Basic Usage (/docs/basic-usage) (الاستخدام الأساسي)
 
 البدء مع Better Auth
 
@@ -18,7 +18,7 @@ source: https://better-auth.com/docs/basic-usage
 
 لكن يمكن أيضًا توسيعه بسهولة باستخدام الإضافات، مثل: [username](https://better-auth.com/docs/plugins/username)، و[magic link](https://better-auth.com/docs/plugins/magic-link)، و[passkey](https://better-auth.com/docs/plugins/passkey)، و[email-otp](https://better-auth.com/docs/plugins/email-otp)، وغيرها.
 
-## البريد الإلكتروني وكلمة المرور
+## Email & Password (البريد الإلكتروني وكلمة المرور)
 
 لتفعيل المصادقة بالبريد الإلكتروني وكلمة المرور:
 
@@ -32,7 +32,7 @@ export const auth = betterAuth({
 })
 ```
 
-### التسجيل (Sign Up)
+### Sign Up (التسجيل)
 
 لتسجيل مستخدم جديد، عليك استدعاء طريقة العميل `signUp.email` مع معلومات المستخدم.
 
@@ -72,7 +72,7 @@ export const auth = betterAuth({
 })
 ```
 
-### تسجيل الدخول (Sign In)
+### Sign In (تسجيل الدخول)
 
 لتسجيل دخول مستخدم، يمكنك استخدام الدالة `signIn.email` التي يوفّرها العميل.
 
@@ -104,7 +104,7 @@ const { data, error } = await authClient.signIn.email({
 استدعِ دائمًا طرق العميل من جهة العميل. لا تستدعِها من الخادم.
 :::
 
-### المصادقة من جهة الخادم
+### Server-Side Authentication (المصادقة من جهة الخادم)
 
 لمصادقة مستخدم على الخادم، يمكنك استخدام طرق `auth.api`.
 
@@ -124,7 +124,7 @@ const response = await auth.api.signInEmail({
 إذا تعذّر على الخادم إرجاع كائن استجابة (response object)، فستحتاج إلى تحليل الكوكيز (cookies) وضبطها يدويًا. لكن بالنسبة لأطر العمل مثل Next.js نوفّر [إضافة](https://better-auth.com/docs/integrations/next#server-action-cookies) للتعامل مع ذلك تلقائيًا
 :::
 
-## الدخول عبر الشبكات الاجتماعية
+## Social Sign-On (الدخول عبر الشبكات الاجتماعية)
 
 يدعم Better Auth عدة مزوّدي دخول اجتماعي، من بينهم Google وGitHub وApple وDiscord وغيرهم. لاستخدام مزوّد اجتماعي، عليك تهيئة المزوّدين الذين تحتاجهم في الخيار `socialProviders` على كائن `auth` الخاص بك.
 
@@ -141,7 +141,7 @@ export const auth = betterAuth({
 })
 ```
 
-### تسجيل الدخول عبر مزوّدي الدخول الاجتماعي
+### Sign in with social providers (تسجيل الدخول عبر مزوّدي الدخول الاجتماعي)
 
 لتسجيل الدخول باستخدام مزوّد اجتماعي عليك استدعاء `signIn.social`. وهو يستقبل كائنًا يحمل الخصائص التالية:
 
@@ -177,7 +177,7 @@ await authClient.signIn.social({
 
 يمكنك أيضًا المصادقة باستخدام `idToken` أو `accessToken` من المزوّد الاجتماعي بدلًا من إعادة توجيه المستخدم إلى موقع المزوّد. راجع توثيق مزوّدي الدخول الاجتماعي لمزيد من التفاصيل.
 
-## تسجيل الخروج
+## Signout (تسجيل الخروج)
 
 لتسجيل خروج مستخدم، يمكنك استخدام الدالة `signOut` التي يوفّرها العميل.
 
@@ -197,13 +197,13 @@ await authClient.signOut({
 });
 ```
 
-## الجلسة
+## Session (الجلسة)
 
 بمجرد تسجيل دخول المستخدم، سترغب في الوصول إلى جلسة المستخدم. يتيح لك Better Auth الوصول بسهولة إلى بيانات الجلسة من جهتي الخادم والعميل.
 
-### جهة العميل
+### Client Side (جهة العميل)
 
-#### استخدام الجلسة
+#### Use Session (استخدام الجلسة)
 
 يوفّر Better Auth خطاف `useSession` للوصول بسهولة إلى بيانات الجلسة من جهة العميل. وقد صُمّم هذا الخطاف باستخدام nanostore ويدعم كل إطار عمل مدعوم والعميل العادي (vanilla client)، مما يضمن انعكاس أي تغييرات على الجلسة (مثل تسجيل الخروج) فورًا في واجهة المستخدم لديك.
 
@@ -274,7 +274,7 @@ export default function Home() {
 }
 ```
 
-#### الحصول على الجلسة
+#### Get Session (الحصول على الجلسة)
 
 إذا كنت تفضّل عدم استخدام الخطاف، يمكنك استخدام الطريقة `getSession` التي يوفّرها العميل.
 
@@ -286,7 +286,7 @@ const { data: session, error } = await authClient.getSession()
 
 يمكنك أيضًا استخدامه مع مكتبات جلب البيانات من جهة العميل مثل [TanStack Query](https://tanstack.com/query/latest).
 
-### جهة الخادم
+### Server Side (جهة الخادم)
 
 يوفّر الخادم كائن `session` يمكنك استخدامه للوصول إلى بيانات الجلسة. وهو يتطلّب تمرير كائن ترويسات الطلب (request headers) إلى الطريقة `getSession`.
 
@@ -378,13 +378,13 @@ export const APIRoute = createAPIFileRoute("/api/$")({
 لمزيد من التفاصيل راجع توثيق [session-management](https://better-auth.com/docs/concepts/session-management).
 :::
 
-## استخدام الإضافات
+## Using Plugins (استخدام الإضافات)
 
 من الميزات الفريدة في Better Auth منظومة الإضافات. فهي تتيح لك إضافة وظائف مصادقة معقّدة ببضعة أسطر قليلة من الشيفرة.
 
 فيما يلي مثال على كيفية إضافة المصادقة الثنائية باستخدام إضافة العاملين (two factor plugin).
 
-### تهيئة الخادم
+### Server Configuration (تهيئة الخادم)
 
 لإضافة إضافة (plugin)، عليك استيرادها وتمريرها إلى الخيار `plugins` في نسخة auth. على سبيل المثال، لإضافة المصادقة الثنائية يمكنك استخدام الشيفرة التالية:
 
@@ -402,7 +402,7 @@ export const auth = betterAuth({
 
 الآن ستصبح المسارات والطرق المتعلقة بالعاملين متاحة على الخادم.
 
-### ترحيل قاعدة البيانات
+### Migrate Database (ترحيل قاعدة البيانات)
 
 بعد إضافة الإضافة، ستحتاج إلى إضافة الجداول المطلوبة إلى قاعدة بياناتك. يمكنك فعل ذلك بتشغيل الأمر `migrate`، أو باستخدام الأمر `generate` لإنشاء المخطط (schema) والتعامل مع الترحيل يدويًا.
 
@@ -422,7 +422,7 @@ npx auth migrate
 إذا كنت تفضّل إضافة المخطط يدويًا، يمكنك الاطّلاع على المخطط المطلوب في توثيق [إضافة العاملين](https://better-auth.com/docs/plugins/2fa#schema).
 :::
 
-### تهيئة العميل
+### Client Configuration (تهيئة العميل)
 
 بعد الانتهاء من الخادم، نحتاج إلى إضافة الإضافة إلى العميل. وللقيام بذلك، عليك استيراد الإضافة وتمريرها إلى الخيار `plugins` في عميل المصادقة. على سبيل المثال، لإضافة المصادقة الثنائية يمكنك استخدام الشيفرة التالية:
 
