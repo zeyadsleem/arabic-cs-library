@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا يترجم Tailwind إلى أصناف موجزة؟",
       "options": [
-        "ملفات JavaScript",
+        "خصائص Flexbox مثل `flex-basis` و`flex-grow` في الشبكة",
         "ميزات CSS الأصلية مثل `grid-template-columns`",
-        "ملفات الأنواع",
-        "الاختبارات"
+        "قواعد `@container` التي تحسب عرض الحاوية قبل التصيير",
+        "خصائص `float` القديمة التي تلتفّ حول العناصر"
       ],
       "answer": [
         "1"
@@ -26,9 +26,9 @@
       "prompt": "أي أصناف تنشئ عددًا ثابتًا من الأعمدة المتساوية؟",
       "options": [
         "`grid-cols-1` إلى `grid-cols-12`",
-        "`grid-rows-1`",
-        "`col-span-2`",
-        "`gap-4`"
+        "`col-span-1` إلى `col-span-12` التي تمتدّ عبر الأعمدة",
+        "`grid-rows-1` إلى `grid-rows-12` التي تحدّد عدد الصفوف",
+        "`grid-flow-1` إلى `grid-flow-12` التي تحدّد اتجاه التدفّق"
       ],
       "answer": [
         "0"
