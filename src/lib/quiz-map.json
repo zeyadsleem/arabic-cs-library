@@ -2442,6 +2442,22 @@
     "/book/networks-systems-approach/foreword-1e/index/": "quizzes/networks-systems-approach-foreword-1e--index.json",
     "/book/networks-systems-approach/preface/index/": "quizzes/networks-systems-approach-preface--index.json",
     "/book/algorithms-unplugged/ch03_fast_sorting/index/": "quizzes/algorithms-unplugged-ch03_fast_sorting--index.json",
-    "/book/algorithms-unplugged/ch04_parallel_sorting/index/": "quizzes/algorithms-unplugged-ch04_parallel_sorting--index.json"
+    "/book/algorithms-unplugged/ch04_parallel_sorting/index/": "quizzes/algorithms-unplugged-ch04_parallel_sorting--index.json",
+    "/book/frontend-architecture/foundations/course-overview/": "quizzes/frontend-architecture-foundations--course-overview.json",
+    "/book/frontend-architecture/foundations/index/": "quizzes/frontend-architecture-foundations--index.json",
+    "/book/frontend-architecture/foundations/software-design-vs-architecture/": "quizzes/frontend-architecture-foundations--software-design-vs-architecture.json",
+    "/book/frontend-architecture/foundations/the-frontend-architect-role/": "quizzes/frontend-architecture-foundations--the-frontend-architect-role.json",
+    "/book/frontend-architecture/foundations/what-is-frontend-architecture/": "quizzes/frontend-architecture-foundations--what-is-frontend-architecture.json",
+    "/book/frontend-architecture/foundations/what-is-software-architecture/": "quizzes/frontend-architecture-foundations--what-is-software-architecture.json",
+    "/book/frontend-architecture/understanding/architectural-decisions/": "quizzes/frontend-architecture-understanding--architectural-decisions.json",
+    "/book/frontend-architecture/understanding/architectural-drivers/": "quizzes/frontend-architecture-understanding--architectural-drivers.json",
+    "/book/frontend-architecture/understanding/architectural-requirements/": "quizzes/frontend-architecture-understanding--architectural-requirements.json",
+    "/book/frontend-architecture/understanding/exercise-1-container-diagram/": "quizzes/frontend-architecture-understanding--exercise-1-container-diagram.json",
+    "/book/frontend-architecture/understanding/exercise-1-solution/": "quizzes/frontend-architecture-understanding--exercise-1-solution.json",
+    "/book/frontend-architecture/understanding/exercise-2-architectural-requirements/": "quizzes/frontend-architecture-understanding--exercise-2-architectural-requirements.json",
+    "/book/frontend-architecture/understanding/exercise-2-solution/": "quizzes/frontend-architecture-understanding--exercise-2-solution.json",
+    "/book/frontend-architecture/understanding/index/": "quizzes/frontend-architecture-understanding--index.json",
+    "/book/frontend-architecture/understanding/project-introduction/": "quizzes/frontend-architecture-understanding--project-introduction.json",
+    "/book/frontend-architecture/understanding/the-c4-model/": "quizzes/frontend-architecture-understanding--the-c4-model.json"
   }
 }
