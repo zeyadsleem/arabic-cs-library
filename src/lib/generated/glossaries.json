@@ -4262,7 +4262,7 @@
       },
       {
         "en": "meta-schema",
-        "ar": "مخطّط فوقيًّا",
+        "ar": "بنية فوقية",
         "firstPage": "v1-vistrails--index",
         "firstSection": "23.3.3"
       },
@@ -6014,7 +6014,7 @@
       },
       {
         "en": "schema-less",
-        "ar": "بلا مخطط",
+        "ar": "بلا بنية",
         "firstPage": "v2-yesod--index",
         "firstSection": "Cross-Database Syntax"
       },
