@@ -2989,7 +2989,7 @@
       },
       {
         "en": "getter",
-        "ar": "توابع القراءة",
+        "ar": "طرق القراءة",
         "firstPage": "v2-puppet--index",
         "firstSection": "Resource Abstraction Layer"
       },
@@ -4207,7 +4207,7 @@
       },
       {
         "en": "methods",
-        "ar": "دوالّ",
+        "ar": "طرق",
         "firstPage": "v1-violet--index",
         "firstSection": "22.1"
       },
