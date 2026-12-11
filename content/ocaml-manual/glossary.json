@@ -23,7 +23,7 @@
     },
     {
       "en": "ambiguities",
-      "ar": "الالتباسات",
+      "ar": "التباسات",
       "firstPage": "ch11--index",
       "firstSection": "11.1"
     },
@@ -247,13 +247,13 @@
     },
     {
       "en": "explicit overriding",
-      "ar": "الإلغاء الصريح",
+      "ar": "إلغاء صريح",
       "firstPage": "ch11--index",
       "firstSection": "11.9.2"
     },
     {
       "en": "fibers",
-      "ar": "الألياف",
+      "ar": "ألياف",
       "firstPage": "ch12--index",
       "firstSection": "12.24.5"
     },
