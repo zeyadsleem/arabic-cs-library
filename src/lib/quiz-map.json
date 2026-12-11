@@ -595,6 +595,7 @@
     "/book/go-production/go/tracing-jobs-email/": "quizzes/go-production-go--tracing-jobs-email.json",
     "/book/go-production/go/variables/": "quizzes/go-production-go--variables.json",
     "/book/go-production/go/why-go/": "quizzes/go-production-go--why-go.json",
+    "/book/go-production/go/index/": "quizzes/go-production-go--index.json",
     "/book/go-style/best-practices-1/index/": "quizzes/go-style-best-practices-1--index.json",
     "/book/go-style/best-practices-2/index/": "quizzes/go-style-best-practices-2--index.json",
     "/book/go-style/decisions-1/index/": "quizzes/go-style-decisions-1--index.json",
