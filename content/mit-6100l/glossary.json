@@ -979,10 +979,10 @@
     },
     {
       "en": "float",
-      "ar": "عدد عشري",
+      "ar": "عدد ذو فاصلة عائمة",
       "firstPage": "lecture-12--transcript",
       "firstSection": "lecture 12 · transcript",
-      "note": "pages wrote «الأعداد العشرية»; replaced with this row's rendering"
+      "note": "follows the floats row; the construct takes ذو"
     },
     {
       "en": "floating point",
