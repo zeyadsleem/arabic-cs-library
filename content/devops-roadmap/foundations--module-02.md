@@ -93,7 +93,7 @@ source: https://devopsroadmap.io/foundations/module-02
 - لـ Linux عائلتان رئيسيتان: Debian/Ubuntu وRed Hat/CentOS، ومن الأفضل الالتزام بإحداهما في البداية.
 - ابدأ باستخدام توزيعة Linux سهلة الاستخدام مثل [Ubuntu](https://ubuntu.com/) على حاسوبك المحمول/المكتبي.
 - فرغم أنه لا يزال ممكنًا للمستخدم إنجاز الكثير باستخدام الواجهة الرسومية (UI)، فإنّ `الطرفية صديقتك`!
-- كنقطة بداية، تحتاج على الأقل إلى معرفة `بنية الأدلّة` (Directory Structure) و`الأذونات` (Permissions) و`عمليات سطر الأوامر` (Command Line Operations).
+- كنقطة بداية، تحتاج على الأقل إلى معرفة `directory structure` (بنية الأدلّة) و`permissions` (الأذونات) و`command line operations` (عمليات سطر الأوامر).
 
 ### Resources (المصادر) {#24-resources}
 
