@@ -10,15 +10,25 @@
  * scrolls, so the fade never lies about the content.
  *
  * The action goes on a container and picks up every table inside it, plus any
- * element marked `data-scroll-edge` (the home filter bar, the glossary table).
- * Content injected with {@html} is picked up again through a MutationObserver,
- * and a ResizeObserver re-checks when fonts or images change a column's width.
+ * element marked `data-scroll-edge` (the home filter bar, the glossary table),
+ * and every formula (a long one scrolls inside its own box). Content injected
+ * with {@html} is picked up again through a MutationObserver, and a
+ * ResizeObserver re-checks when fonts or images change a column's width.
+ *
+ * A couple of pixels of difference is rounding, not content: `minOverflow` keeps
+ * the fade off boxes that do not really hide anything.
  *
  * @param {HTMLElement} node
- * @param {{ selector?: string }} [options]
+ * @param {{ selector?: string, minOverflow?: number }} [options]
  */
 export function scrollEdges(node, options = {}) {
-  const selector = options.selector ?? 'table, [data-scroll-edge]';
+  // A display formula scrolls inside its own box; the .katex inside it is
+  // stretched to the full width and does not scroll, so only the wrapper is
+  // watched. Masking the inner copy would hide the end of the formula.
+  const selector =
+    options.selector ??
+    'table, [data-scroll-edge], .katex-display, .katex:not(.katex-display .katex)';
+  let minOverflow = options.minOverflow ?? 2;
   /** @type {Map<HTMLElement, () => void>} */
   const handlers = new Map();
 
@@ -26,10 +36,13 @@ export function scrollEdges(node, options = {}) {
     const max = element.scrollWidth - element.clientWidth;
     const rtl = getComputedStyle(element).direction === 'rtl';
     const offset = rtl ? -element.scrollLeft : element.scrollLeft;
-    element.classList.toggle('scroll-edge--more-start', max > 1 && offset > 1);
+    element.classList.toggle(
+      'scroll-edge--more-start',
+      max > minOverflow && offset > 1
+    );
     element.classList.toggle(
       'scroll-edge--more-end',
-      max > 1 && offset < max - 1
+      max > minOverflow && offset < max - 1
     );
   };
 
@@ -65,7 +78,14 @@ export function scrollEdges(node, options = {}) {
 
   return {
     update(next = {}) {
-      if ((next.selector ?? 'table, [data-scroll-edge]') === selector) return;
+      minOverflow = next.minOverflow ?? minOverflow;
+      if (
+        (next.selector ??
+          'table, [data-scroll-edge], .katex-display, .katex:not(.katex-display .katex)') === selector
+      ) {
+        for (const element of handlers.keys()) sync(element);
+        return;
+      }
       for (const [element, handler] of handlers) {
         element.removeEventListener('scroll', handler);
         resize.unobserve(element);
