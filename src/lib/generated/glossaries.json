@@ -25713,6 +25713,13 @@
         "firstSection": "12.1"
       },
       {
+        "en": "argument",
+        "ar": "وسيط",
+        "firstPage": "ch04-math-data-types--sec-functions",
+        "firstSection": "4.1",
+        "note": "math sense: argument and parameter are both وسيط here and coefficient is معامل, so the library CS defaults (parameter = معامل, argument = وسائط) are reversed in this course"
+      },
+      {
         "en": "associativity",
         "ar": "تجميع",
         "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",

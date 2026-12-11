@@ -4,6 +4,90 @@
   "updated": "2026-12-11",
   "terms": [
     {
+      "en": "AND-clause",
+      "ar": "عبارة عطف",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "Bijection Rule",
+      "ar": "قاعدة التقابل",
+      "firstPage": "ch15-cardinality-rules--sec-counting-one-thing-by-counting-another",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "Binet's formula",
+      "ar": "صيغة بينيه",
+      "firstPage": "ch16-generating-functions--sec-solving-linear-recurrences",
+      "firstSection": "16.4"
+    },
+    {
+      "en": "Boolean variables",
+      "ar": "متغيّرات بوليانية",
+      "firstPage": "ch03-logical-formulas--sec-propositions-from-propositions",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "De Morgan's Laws",
+      "ar": "قوانين دي مورغان",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "Five-Card Draw",
+      "ar": "سحب بخمس أوراق",
+      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
+      "firstSection": "15.7"
+    },
+    {
+      "en": "Four-of-a-Kind",
+      "ar": "أربع من نوع واحد",
+      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
+      "firstSection": "15.7"
+    },
+    {
+      "en": "Full House",
+      "ar": "بيت كامل",
+      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
+      "firstSection": "15.7"
+    },
+    {
+      "en": "Handshaking Lemma",
+      "ar": "لمّة مصافحة",
+      "firstPage": "ch12-simple-graphs--sec-sexual-demographics-in-america",
+      "firstSection": "12.2"
+    },
+    {
+      "en": "Invariant Principle",
+      "ar": "مبدأ الثبات",
+      "firstPage": "ch05-induction--index",
+      "firstSection": "5"
+    },
+    {
+      "en": "OR-clause",
+      "ar": "عبارة الفصل",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "Perturbation Method",
+      "ar": "طريقة الإزعاج",
+      "firstPage": "ch14-sums-asymptotics--sec-the-value-of-an-annuity",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "Two Pairs",
+      "ar": "زوجان",
+      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
+      "firstSection": "15.7"
+    },
+    {
+      "en": "Well Ordering Principle",
+      "ar": "مبدأ الترتيب الجيد",
+      "firstPage": "ch02-well-ordering--index",
+      "firstSection": "2"
+    },
+    {
       "en": "adjacency matrix",
       "ar": "مصفوفة التجاور",
       "firstPage": "ch10-directed-graphs--sec-adjacency-matrices",
@@ -20,12 +104,6 @@
       "ar": "ملتبس",
       "firstPage": "ch07-recursive-data-types--sec-strings-of-matched-brackets",
       "firstSection": "7.2"
-    },
-    {
-      "en": "AND-clause",
-      "ar": "عبارة عطف",
-      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
-      "firstSection": "3.4"
     },
     {
       "en": "annuity",
@@ -58,6 +136,13 @@
       "firstSection": "12.1"
     },
     {
+      "en": "argument",
+      "ar": "وسيط",
+      "firstPage": "ch04-math-data-types--sec-functions",
+      "firstSection": "4.1",
+      "note": "math sense: argument and parameter are both وسيط here and coefficient is معامل, so the library CS defaults (parameter = معامل, argument = وسائط) are reversed in this course"
+    },
+    {
       "en": "associativity",
       "ar": "تجميع",
       "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
@@ -76,22 +161,10 @@
       "firstSection": "1.3"
     },
     {
-      "en": "Bijection Rule",
-      "ar": "قاعدة التقابل",
-      "firstPage": "ch15-cardinality-rules--sec-counting-one-thing-by-counting-another",
-      "firstSection": "15.1"
-    },
-    {
       "en": "binary relations",
       "ar": "علاقات ثنائية",
       "firstPage": "ch04-math-data-types--sec-binary-relations",
       "firstSection": "4.4"
-    },
-    {
-      "en": "Binet's formula",
-      "ar": "صيغة بينيه",
-      "firstPage": "ch16-generating-functions--sec-solving-linear-recurrences",
-      "firstSection": "16.4"
     },
     {
       "en": "bipartite graphs",
@@ -104,12 +177,6 @@
       "ar": "كتل",
       "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
       "firstSection": "10.5"
-    },
-    {
-      "en": "Boolean variables",
-      "ar": "متغيّرات بوليانية",
-      "firstPage": "ch03-logical-formulas--sec-propositions-from-propositions",
-      "firstSection": "3.1"
     },
     {
       "en": "bottleneck",
@@ -286,12 +353,6 @@
       "firstSection": "10.2"
     },
     {
-      "en": "De Morgan's Laws",
-      "ar": "قوانين دي مورغان",
-      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
-      "firstSection": "3.4"
-    },
-    {
       "en": "degree-constrained",
       "ar": "مقيّد الدرجات",
       "firstPage": "ch12-simple-graphs--sec-bipartite-graphs-and-matchings",
@@ -406,28 +467,10 @@
       "firstSection": "3.6"
     },
     {
-      "en": "Five-Card Draw",
-      "ar": "سحب بخمس أوراق",
-      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
-      "firstSection": "15.7"
-    },
-    {
       "en": "forest",
       "ar": "غابة",
       "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
       "firstSection": "12.11"
-    },
-    {
-      "en": "Four-of-a-Kind",
-      "ar": "أربع من نوع واحد",
-      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
-      "firstSection": "15.7"
-    },
-    {
-      "en": "Full House",
-      "ar": "بيت كامل",
-      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
-      "firstSection": "15.7"
     },
     {
       "en": "fully balanced",
@@ -446,12 +489,6 @@
       "ar": "حافة رمادية",
       "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
       "firstSection": "12.11"
-    },
-    {
-      "en": "Handshaking Lemma",
-      "ar": "لمّة مصافحة",
-      "firstPage": "ch12-simple-graphs--sec-sexual-demographics-in-america",
-      "firstSection": "12.2"
     },
     {
       "en": "harmonic number",
@@ -500,12 +537,6 @@
       "ar": "تركيبة خطية صحيحة",
       "firstPage": "ch09-number-theory--sec-divisibility",
       "firstSection": "9.1"
-    },
-    {
-      "en": "Invariant Principle",
-      "ar": "مبدأ الثبات",
-      "firstPage": "ch05-induction--index",
-      "firstSection": "5"
     },
     {
       "en": "irreflexivity",
@@ -640,12 +671,6 @@
       "firstSection": "9.1"
     },
     {
-      "en": "OR-clause",
-      "ar": "عبارة الفصل",
-      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
-      "firstSection": "3.4"
-    },
-    {
       "en": "out-degree",
       "ar": "درجة الخروج",
       "firstPage": "ch10-directed-graphs--sec-vertex-degrees",
@@ -692,12 +717,6 @@
       "ar": "تبديلة",
       "firstPage": "ch15-cardinality-rules--sec-the-generalized-product-rule",
       "firstSection": "15.3"
-    },
-    {
-      "en": "Perturbation Method",
-      "ar": "طريقة الإزعاج",
-      "firstPage": "ch14-sums-asymptotics--sec-the-value-of-an-annuity",
-      "firstSection": "14.1"
     },
     {
       "en": "planar",
@@ -898,12 +917,6 @@
       "firstSection": "12.11"
     },
     {
-      "en": "Two Pairs",
-      "ar": "زوجان",
-      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
-      "firstSection": "15.7"
-    },
-    {
       "en": "universal quantification",
       "ar": "تكميم كلي",
       "firstPage": "ch03-logical-formulas--sec-predicate-formulas",
@@ -950,12 +963,6 @@
       "ar": "متناقصة على نحو غير صارم",
       "firstPage": "ch09-number-theory--sec-fundamental-theorem-of-arithmetic",
       "firstSection": "9.4"
-    },
-    {
-      "en": "Well Ordering Principle",
-      "ar": "مبدأ الترتيب الجيد",
-      "firstPage": "ch02-well-ordering--index",
-      "firstSection": "2"
     },
     {
       "en": "zero",
