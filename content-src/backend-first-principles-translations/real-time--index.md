@@ -1,5 +1,5 @@
 ---
-title: "التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر"
+title: "Polling, then long polling (التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر)"
 ---
 
 ## The problem everyone who built a dashboard knows (المشكلة التي يعرفها كل من بنى لوحة تحكّم)

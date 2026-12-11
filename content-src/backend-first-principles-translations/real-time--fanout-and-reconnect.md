@@ -1,5 +1,5 @@
 ---
-title: "التوزيع وإعادة الاتصال"
+title: "Pub/sub fan-out, reconnection and shared state (التوزيع وإعادة الاتصال)"
 ---
 
 ## Publish and subscribe (نشر واشتراك)

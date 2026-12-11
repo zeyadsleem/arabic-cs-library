@@ -1,5 +1,5 @@
 ---
-title: "الجدولة والدخول وتوزيع الحمل"
+title: "Scheduling, ingress and load balancing (الجدولة والدخول وتوزيع الحمل)"
 lang: ar
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=2900s"
 ---

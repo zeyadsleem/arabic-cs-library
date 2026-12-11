@@ -1,5 +1,5 @@
 ---
-title: "حالة السباق لا تختفي بخيط واحد"
+title: "Race conditions survive a single thread (حالة السباق لا تختفي بخيط واحد)"
 lang: ar
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=4800s"
 ---

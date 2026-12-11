@@ -1,5 +1,5 @@
 ---
-title: "الترقيم والترتيب والتصفية"
+title: "Pagination, sorting, filtering and custom actions (الترقيم والترتيب والتصفية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=RG6q57DwV8Y&t=4600s"
 ---

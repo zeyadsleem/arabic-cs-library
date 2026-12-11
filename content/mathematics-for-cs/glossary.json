@@ -1,0 +1,967 @@
+{
+  "course": "mathematics-for-cs",
+  "source": "Mathematics for Computer Science (MIT 6.042, spring 2018)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "adjacency matrix",
+      "ar": "مصفوفة التجاور",
+      "firstPage": "ch10-directed-graphs--sec-adjacency-matrices",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "alphabet",
+      "ar": "أبجدية",
+      "firstPage": "ch07-recursive-data-types--sec-recursive-definitions-and-structural-induction",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "ambiguous",
+      "ar": "ملتبس",
+      "firstPage": "ch07-recursive-data-types--sec-strings-of-matched-brackets",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "AND-clause",
+      "ar": "عبارة عطف",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "annuity",
+      "ar": "قسط سنوي",
+      "firstPage": "ch14-sums-asymptotics--index",
+      "firstSection": "14"
+    },
+    {
+      "en": "antecedents",
+      "ar": "مقدمات",
+      "firstPage": "ch01-what-is-a-proof--sec-our-axioms",
+      "firstSection": "1.4"
+    },
+    {
+      "en": "antichain",
+      "ar": "سلسلة مضادة",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "antisymmetry",
+      "ar": "ضادية التماثل",
+      "firstPage": "ch10-directed-graphs--sec-partial-orders",
+      "firstSection": "10.6"
+    },
+    {
+      "en": "arcs",
+      "ar": "أقواس",
+      "firstPage": "ch12-simple-graphs--sec-vertex-adjacency-and-degrees",
+      "firstSection": "12.1"
+    },
+    {
+      "en": "associativity",
+      "ar": "تجميع",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "asymmetry",
+      "ar": "عدم التماثل",
+      "firstPage": "ch10-directed-graphs--sec-partial-orders",
+      "firstSection": "10.6"
+    },
+    {
+      "en": "axioms",
+      "ar": "مسلّمات",
+      "firstPage": "ch01-what-is-a-proof--sec-axiomatic-method",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "Bijection Rule",
+      "ar": "قاعدة التقابل",
+      "firstPage": "ch15-cardinality-rules--sec-counting-one-thing-by-counting-another",
+      "firstSection": "15.1"
+    },
+    {
+      "en": "binary relations",
+      "ar": "علاقات ثنائية",
+      "firstPage": "ch04-math-data-types--sec-binary-relations",
+      "firstSection": "4.4"
+    },
+    {
+      "en": "Binet's formula",
+      "ar": "صيغة بينيه",
+      "firstPage": "ch16-generating-functions--sec-solving-linear-recurrences",
+      "firstSection": "16.4"
+    },
+    {
+      "en": "bipartite graphs",
+      "ar": "رسوم ثنائية تجزئة",
+      "firstPage": "ch12-simple-graphs--sec-bipartite-graphs-and-matchings",
+      "firstSection": "12.5"
+    },
+    {
+      "en": "blocks",
+      "ar": "كتل",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "Boolean variables",
+      "ar": "متغيّرات بوليانية",
+      "firstPage": "ch03-logical-formulas--sec-propositions-from-propositions",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "bottleneck",
+      "ar": "عنق زجاجة",
+      "firstPage": "ch12-simple-graphs--sec-bipartite-graphs-and-matchings",
+      "firstSection": "12.5"
+    },
+    {
+      "en": "bridge",
+      "ar": "جسر",
+      "firstPage": "ch13-planar-graphs--sec-definitions-of-planar-graphs",
+      "firstSection": "13.2"
+    },
+    {
+      "en": "butterfly",
+      "ar": "فراشة",
+      "firstPage": "ch11-communication-networks--sec-network-designs",
+      "firstSection": "11.3"
+    },
+    {
+      "en": "canonical DNF",
+      "ar": "صورة فصلية قانونية",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "cardinality",
+      "ar": "عدديتها",
+      "firstPage": "ch04-math-data-types--sec-finite-cardinality",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "chain",
+      "ar": "سلسلة",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "characters",
+      "ar": "محارف",
+      "firstPage": "ch07-recursive-data-types--sec-recursive-definitions-and-structural-induction",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "chromatic number",
+      "ar": "عدد لوني",
+      "firstPage": "ch12-simple-graphs--sec-coloring",
+      "firstSection": "12.6"
+    },
+    {
+      "en": "closed forms",
+      "ar": "صيغ مغلقة",
+      "firstPage": "ch14-sums-asymptotics--index",
+      "firstSection": "14"
+    },
+    {
+      "en": "closed walk",
+      "ar": "مشي مغلق",
+      "firstPage": "ch12-simple-graphs--sec-walks-in-simple-graphs",
+      "firstSection": "12.7"
+    },
+    {
+      "en": "codomain",
+      "ar": "مجال مقابل",
+      "firstPage": "ch04-math-data-types--sec-functions",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "commutative ring",
+      "ar": "حلقة إبدالية",
+      "firstPage": "ch09-number-theory--sec-the-ring-zn",
+      "firstSection": "9.7.1"
+    },
+    {
+      "en": "commutativity",
+      "ar": "تبديل",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "comparable",
+      "ar": "قابلين للمقارنة",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "complete graph",
+      "ar": "كامل",
+      "firstPage": "ch12-simple-graphs--sec-some-common-graphs",
+      "firstSection": "12.3"
+    },
+    {
+      "en": "concatenation",
+      "ar": "وصل",
+      "firstPage": "ch07-recursive-data-types--sec-recursive-definitions-and-structural-induction",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "conclusion",
+      "ar": "نتيجة",
+      "firstPage": "ch01-what-is-a-proof--sec-our-axioms",
+      "firstSection": "1.4"
+    },
+    {
+      "en": "conjunctive normal form",
+      "ar": "صورة عطفية عادية",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "connected components",
+      "ar": "مركباته متصلة",
+      "firstPage": "ch12-simple-graphs--sec-connectivity",
+      "firstSection": "12.8"
+    },
+    {
+      "en": "continuous faces",
+      "ar": "أوجه متصلة",
+      "firstPage": "ch13-planar-graphs--sec-definitions-of-planar-graphs",
+      "firstSection": "13.2"
+    },
+    {
+      "en": "contradiction",
+      "ar": "تناقض",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "contrapositive",
+      "ar": "عكس النقيض",
+      "firstPage": "ch03-logical-formulas--sec-equivalence-and-validity",
+      "firstSection": "3.3"
+    },
+    {
+      "en": "converse",
+      "ar": "عكس",
+      "firstPage": "ch03-logical-formulas--sec-equivalence-and-validity",
+      "firstSection": "3.3"
+    },
+    {
+      "en": "convolution",
+      "ar": "التفاف",
+      "firstPage": "ch16-generating-functions--sec-counting-with-generating-functions",
+      "firstSection": "16.2"
+    },
+    {
+      "en": "corollary",
+      "ar": "نتيجة",
+      "firstPage": "ch01-what-is-a-proof--sec-axiomatic-method",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "counter-model",
+      "ar": "نموذج مبطل",
+      "firstPage": "ch03-logical-formulas--sec-predicate-formulas",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "critical path",
+      "ar": "مسار حرج",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "cut edge",
+      "ar": "حافة القطع",
+      "firstPage": "ch12-simple-graphs--sec-k-connected-graphs",
+      "firstSection": "12.10"
+    },
+    {
+      "en": "cycle",
+      "ar": "دورة",
+      "firstPage": "ch10-directed-graphs--sec-walks-and-paths",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "De Morgan's Laws",
+      "ar": "قوانين دي مورغان",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "degree-constrained",
+      "ar": "مقيّد الدرجات",
+      "firstPage": "ch12-simple-graphs--sec-bipartite-graphs-and-matchings",
+      "firstSection": "12.5"
+    },
+    {
+      "en": "different-path-pair",
+      "ar": "زوج مختلف المسارين",
+      "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
+      "firstSection": "12.11"
+    },
+    {
+      "en": "directed acyclic graph",
+      "ar": "مخطط موجه لادوري",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "discrete faces",
+      "ar": "أوجه متقطعة",
+      "firstPage": "ch13-planar-graphs--sec-definitions-of-planar-graphs",
+      "firstSection": "13.2"
+    },
+    {
+      "en": "disjunctive normal form",
+      "ar": "صورة فصلية عادية",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "distributivity",
+      "ar": "توزيع",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "domain",
+      "ar": "مجال",
+      "firstPage": "ch04-math-data-types--sec-functions",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "domain of discourse",
+      "ar": "مجال الخطاب",
+      "firstPage": "ch03-logical-formulas--sec-predicate-formulas",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "dongle",
+      "ar": "دونجل",
+      "firstPage": "ch13-planar-graphs--sec-definitions-of-planar-graphs",
+      "firstSection": "13.2"
+    },
+    {
+      "en": "double negation",
+      "ar": "نفي مزدوج",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "drawing",
+      "ar": "رسم",
+      "firstPage": "ch13-planar-graphs--sec-definitions-of-planar-graphs",
+      "firstSection": "13.2"
+    },
+    {
+      "en": "ellipsis",
+      "ar": "قطع",
+      "firstPage": "ch02-well-ordering--sec-template-for-wop-proofs",
+      "firstSection": "2.2"
+    },
+    {
+      "en": "empty graph",
+      "ar": "فارغ",
+      "firstPage": "ch12-simple-graphs--sec-some-common-graphs",
+      "firstSection": "12.3"
+    },
+    {
+      "en": "equivalence class",
+      "ar": "صنف التكافؤ",
+      "firstPage": "ch10-directed-graphs--sec-equivalence-relations",
+      "firstSection": "10.10"
+    },
+    {
+      "en": "equivalence relation",
+      "ar": "علاقة تكافؤ",
+      "firstPage": "ch10-directed-graphs--sec-equivalence-relations",
+      "firstSection": "10.10"
+    },
+    {
+      "en": "equivalence relations",
+      "ar": "علاقات تكافؤ",
+      "firstPage": "ch09-number-theory--sec-modular-arithmetic",
+      "firstSection": "9.6"
+    },
+    {
+      "en": "equivalent",
+      "ar": "متكافئة",
+      "firstPage": "ch03-logical-formulas--sec-propositional-logic-in-programs",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "event",
+      "ar": "حادثة",
+      "firstPage": "ch17-events-probability--sec-the-four-step-method",
+      "firstSection": "17.2"
+    },
+    {
+      "en": "existential quantification",
+      "ar": "تكميم وجودي",
+      "firstPage": "ch03-logical-formulas--sec-predicate-formulas",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "Five-Card Draw",
+      "ar": "سحب بخمس أوراق",
+      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
+      "firstSection": "15.7"
+    },
+    {
+      "en": "forest",
+      "ar": "غابة",
+      "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
+      "firstSection": "12.11"
+    },
+    {
+      "en": "Four-of-a-Kind",
+      "ar": "أربع من نوع واحد",
+      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
+      "firstSection": "15.7"
+    },
+    {
+      "en": "Full House",
+      "ar": "بيت كامل",
+      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
+      "firstSection": "15.7"
+    },
+    {
+      "en": "fully balanced",
+      "ar": "متوازنة تمام",
+      "firstPage": "ch07-recursive-data-types--sec-depth-versus-size",
+      "firstSection": "7.6.4"
+    },
+    {
+      "en": "function",
+      "ar": "دالة",
+      "firstPage": "ch04-math-data-types--sec-functions",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "gray edge",
+      "ar": "حافة رمادية",
+      "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
+      "firstSection": "12.11"
+    },
+    {
+      "en": "Handshaking Lemma",
+      "ar": "لمّة مصافحة",
+      "firstPage": "ch12-simple-graphs--sec-sexual-demographics-in-america",
+      "firstSection": "12.2"
+    },
+    {
+      "en": "harmonic number",
+      "ar": "عدد توافقي",
+      "firstPage": "ch14-sums-asymptotics--sec-hanging-out-over-the-edge",
+      "firstSection": "14.4"
+    },
+    {
+      "en": "idempotence",
+      "ar": "تكرار ذاتي",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "identity",
+      "ar": "عنصر محايد",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "implications",
+      "ar": "استلزامات",
+      "firstPage": "ch01-what-is-a-proof--sec-proving-implication",
+      "firstSection": "1.5"
+    },
+    {
+      "en": "in-degree",
+      "ar": "درجة الدخول",
+      "firstPage": "ch10-directed-graphs--sec-vertex-degrees",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "incident",
+      "ar": "ملامسة",
+      "firstPage": "ch12-simple-graphs--sec-vertex-adjacency-and-degrees",
+      "firstSection": "12.1"
+    },
+    {
+      "en": "infix notation",
+      "ar": "ترميز داخلي",
+      "firstPage": "ch04-math-data-types--sec-binary-relations",
+      "firstSection": "4.4"
+    },
+    {
+      "en": "integer linear combination",
+      "ar": "تركيبة خطية صحيحة",
+      "firstPage": "ch09-number-theory--sec-divisibility",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "Invariant Principle",
+      "ar": "مبدأ اللاتغير",
+      "firstPage": "ch05-induction--index",
+      "firstSection": "5"
+    },
+    {
+      "en": "irreflexivity",
+      "ar": "عدم انعكاسية",
+      "firstPage": "ch10-directed-graphs--sec-partial-orders",
+      "firstSection": "10.6"
+    },
+    {
+      "en": "isolated vertex",
+      "ar": "رأس معزول",
+      "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
+      "firstSection": "12.11"
+    },
+    {
+      "en": "known-plaintext attack",
+      "ar": "هجوم النص الصريح المعروف",
+      "firstPage": "ch09-number-theory--sec-breaking-turings-code-version-2",
+      "firstSection": "9.9.4"
+    },
+    {
+      "en": "latency",
+      "ar": "كمونه",
+      "firstPage": "ch11-communication-networks--sec-routing-measures",
+      "firstSection": "11.2"
+    },
+    {
+      "en": "leaf",
+      "ar": "ورقة",
+      "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
+      "firstSection": "12.11"
+    },
+    {
+      "en": "line graph",
+      "ar": "رسم خطي",
+      "firstPage": "ch12-simple-graphs--sec-some-common-graphs",
+      "firstSection": "12.3"
+    },
+    {
+      "en": "linear orders",
+      "ar": "ترتيبات خطية",
+      "firstPage": "ch10-directed-graphs--sec-linear-orders",
+      "firstSection": "10.8"
+    },
+    {
+      "en": "lines",
+      "ar": "خطوط",
+      "firstPage": "ch12-simple-graphs--sec-vertex-adjacency-and-degrees",
+      "firstSection": "12.1"
+    },
+    {
+      "en": "literal",
+      "ar": "حرف",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "matched",
+      "ar": "سلسلة متوافقة",
+      "firstPage": "ch07-recursive-data-types--sec-strings-of-matched-brackets",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "matching",
+      "ar": "مطابقة",
+      "firstPage": "ch12-simple-graphs--sec-bipartite-graphs-and-matchings",
+      "firstSection": "12.5"
+    },
+    {
+      "en": "minimal",
+      "ar": "عنصر أدنى",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "minimum",
+      "ar": "أصغر عنصر",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "minimum-weight spanning tree",
+      "ar": "شجرة ممتدة ذات الوزن الأدنى",
+      "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
+      "firstSection": "12.11"
+    },
+    {
+      "en": "minor",
+      "ar": "رسم ثانوي",
+      "firstPage": "ch13-planar-graphs--sec-another-characterization",
+      "firstSection": "13.8"
+    },
+    {
+      "en": "modus ponens",
+      "ar": "إثبات المقدم",
+      "firstPage": "ch01-what-is-a-proof--sec-our-axioms",
+      "firstSection": "1.4"
+    },
+    {
+      "en": "multigraphs",
+      "ar": "مخططات متعددة",
+      "firstPage": "ch12-simple-graphs--sec-vertex-adjacency-and-degrees",
+      "firstSection": "12.1"
+    },
+    {
+      "en": "multinomial coefficient",
+      "ar": "معامل المتعدد الحدود",
+      "firstPage": "ch15-cardinality-rules--sec-sequences-with-repetitions",
+      "firstSection": "15.6"
+    },
+    {
+      "en": "multiplicative inverse",
+      "ar": "نظير ضربي",
+      "firstPage": "ch09-number-theory--sec-multiplicative-inverses-and-cancelling",
+      "firstSection": "9.9"
+    },
+    {
+      "en": "networks",
+      "ar": "شبكات",
+      "firstPage": "ch12-simple-graphs--sec-vertex-adjacency-and-degrees",
+      "firstSection": "12.1"
+    },
+    {
+      "en": "nonconstructive proof",
+      "ar": "برهان غير إنشائي",
+      "firstPage": "ch15-cardinality-rules--sec-the-pigeonhole-principle",
+      "firstSection": "15.8"
+    },
+    {
+      "en": "norm",
+      "ar": "قاعدة",
+      "firstPage": "ch09-number-theory--sec-divisibility",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "OR-clause",
+      "ar": "عبارة الفصل",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "out-degree",
+      "ar": "درجة الخروج",
+      "firstPage": "ch10-directed-graphs--sec-vertex-degrees",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "outcome",
+      "ar": "مخرج",
+      "firstPage": "ch17-events-probability--sec-the-four-step-method",
+      "firstSection": "17.2"
+    },
+    {
+      "en": "packet",
+      "ar": "رزمة",
+      "firstPage": "ch11-communication-networks--sec-routing",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "parallel schedule",
+      "ar": "جدول متوازي",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "partial functions",
+      "ar": "دوال جزئية",
+      "firstPage": "ch04-math-data-types--sec-functions",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "partition",
+      "ar": "تجزيء",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "path",
+      "ar": "مسار",
+      "firstPage": "ch10-directed-graphs--sec-walks-and-paths",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "permutation",
+      "ar": "تبديلة",
+      "firstPage": "ch15-cardinality-rules--sec-the-generalized-product-rule",
+      "firstSection": "15.3"
+    },
+    {
+      "en": "Perturbation Method",
+      "ar": "طريقة الإزعاج",
+      "firstPage": "ch14-sums-asymptotics--sec-the-value-of-an-annuity",
+      "firstSection": "14.1"
+    },
+    {
+      "en": "planar",
+      "ar": "مستو",
+      "firstPage": "ch13-planar-graphs--sec-definitions-of-planar-graphs",
+      "firstSection": "13.2"
+    },
+    {
+      "en": "planar embedding",
+      "ar": "تضمين مستوي",
+      "firstPage": "ch13-planar-graphs--sec-definitions-of-planar-graphs",
+      "firstSection": "13.2"
+    },
+    {
+      "en": "play",
+      "ar": "لعب",
+      "firstPage": "ch07-recursive-data-types--sec-games-as-a-recursive-data-type",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "polyhedron",
+      "ar": "مجسم",
+      "firstPage": "ch13-planar-graphs--sec-classifying-polyhedra",
+      "firstSection": "13.7"
+    },
+    {
+      "en": "power set",
+      "ar": "مجموعة القوى",
+      "firstPage": "ch04-math-data-types--sec-sets",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "preserved invariant",
+      "ar": "ثابت محفوظ",
+      "firstPage": "ch06-state-machines--index",
+      "firstSection": "6"
+    },
+    {
+      "en": "propositional variables",
+      "ar": "متغيّرات مقولية",
+      "firstPage": "ch03-logical-formulas--sec-propositions-from-propositions",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "quadrapus",
+      "ar": "كوادرابوس",
+      "firstPage": "ch13-planar-graphs--index",
+      "firstSection": "13"
+    },
+    {
+      "en": "quotient",
+      "ar": "خارج قسمة",
+      "firstPage": "ch09-number-theory--sec-divisibility",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "recognizable",
+      "ar": "قابلة للتعرف",
+      "firstPage": "ch08-infinite-sets--sec-the-halting-problem",
+      "firstSection": "8.2"
+    },
+    {
+      "en": "reflexivity",
+      "ar": "انعكاسية",
+      "firstPage": "ch10-directed-graphs--sec-partial-orders",
+      "firstSection": "10.6"
+    },
+    {
+      "en": "regular",
+      "ar": "منتظم",
+      "firstPage": "ch12-simple-graphs--sec-bipartite-graphs-and-matchings",
+      "firstSection": "12.5"
+    },
+    {
+      "en": "relatively prime",
+      "ar": "أوّلية نسبيًّا",
+      "firstPage": "ch09-number-theory--sec-multiplicative-inverses-and-cancelling",
+      "firstSection": "9.9"
+    },
+    {
+      "en": "sample space",
+      "ar": "فضاء عينة",
+      "firstPage": "ch17-events-probability--sec-the-four-step-method",
+      "firstSection": "17.2"
+    },
+    {
+      "en": "satisfiable",
+      "ar": "صيغة قابلة للإرضاء",
+      "firstPage": "ch03-logical-formulas--sec-equivalence-and-validity",
+      "firstSection": "3.3"
+    },
+    {
+      "en": "self-loops",
+      "ar": "حلقات ذاتية",
+      "firstPage": "ch10-directed-graphs--sec-walks-and-paths",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "sequence",
+      "ar": "متتالية",
+      "firstPage": "ch04-math-data-types--sec-sequences",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "set builder notation",
+      "ar": "ترميز باني المجموعات",
+      "firstPage": "ch04-math-data-types--sec-sets",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "sound",
+      "ar": "سليمة",
+      "firstPage": "ch01-what-is-a-proof--sec-our-axioms",
+      "firstSection": "1.4"
+    },
+    {
+      "en": "spanning subgraph",
+      "ar": "رسم جزئي ممتد",
+      "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
+      "firstSection": "12.11"
+    },
+    {
+      "en": "spanning tree",
+      "ar": "شجرة ممتدة",
+      "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
+      "firstSection": "12.11"
+    },
+    {
+      "en": "strategy",
+      "ar": "استراتيجية",
+      "firstPage": "ch07-recursive-data-types--sec-game-strategies",
+      "firstSection": "7.5.1"
+    },
+    {
+      "en": "strict partial order",
+      "ar": "ترتيب جزئي صارم",
+      "firstPage": "ch10-directed-graphs--sec-partial-orders",
+      "firstSection": "10.6"
+    },
+    {
+      "en": "subgraph",
+      "ar": "رسم جزئي",
+      "firstPage": "ch12-simple-graphs--sec-walks-in-simple-graphs",
+      "firstSection": "12.7"
+    },
+    {
+      "en": "switches",
+      "ar": "مبدّلات",
+      "firstPage": "ch11-communication-networks--sec-routing",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "symmetric",
+      "ar": "متماثلة",
+      "firstPage": "ch10-directed-graphs--sec-equivalence-relations",
+      "firstSection": "10.10"
+    },
+    {
+      "en": "terminals",
+      "ar": "أطراف",
+      "firstPage": "ch11-communication-networks--sec-routing",
+      "firstSection": "11.1"
+    },
+    {
+      "en": "theorem",
+      "ar": "مبرهنة",
+      "firstPage": "ch01-what-is-a-proof--sec-axiomatic-method",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "topological sort",
+      "ar": "ترتيب طوبولوجي",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "topological sorting",
+      "ar": "فرز طوبولوجي",
+      "firstPage": "ch10-directed-graphs--sec-dags-and-scheduling",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "total function",
+      "ar": "دالة كلية",
+      "firstPage": "ch04-math-data-types--sec-functions",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "transitivity",
+      "ar": "تعدي",
+      "firstPage": "ch10-directed-graphs--sec-partial-orders",
+      "firstSection": "10.6"
+    },
+    {
+      "en": "tree",
+      "ar": "شجرة",
+      "firstPage": "ch12-simple-graphs--sec-forests-and-trees",
+      "firstSection": "12.11"
+    },
+    {
+      "en": "Two Pairs",
+      "ar": "زوجان",
+      "firstPage": "ch15-cardinality-rules--sec-counting-practice-poker-hands",
+      "firstSection": "15.7"
+    },
+    {
+      "en": "universal quantification",
+      "ar": "تكميم كلي",
+      "firstPage": "ch03-logical-formulas--sec-predicate-formulas",
+      "firstSection": "3.6"
+    },
+    {
+      "en": "valid",
+      "ar": "صيغة صالحة",
+      "firstPage": "ch03-logical-formulas--sec-equivalence-and-validity",
+      "firstSection": "3.3"
+    },
+    {
+      "en": "valid coloring",
+      "ar": "تلوين صحيح",
+      "firstPage": "ch12-simple-graphs--sec-coloring",
+      "firstSection": "12.6"
+    },
+    {
+      "en": "validity",
+      "ar": "صدق",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    },
+    {
+      "en": "walk",
+      "ar": "مشي",
+      "firstPage": "ch10-directed-graphs--sec-walks-and-paths",
+      "firstSection": "10.2"
+    },
+    {
+      "en": "walk relation",
+      "ar": "علاقة مشي",
+      "firstPage": "ch10-directed-graphs--sec-walk-relations",
+      "firstSection": "10.4"
+    },
+    {
+      "en": "weak partial orders",
+      "ar": "ترتيبات جزئية ضعيفة",
+      "firstPage": "ch10-directed-graphs--sec-partial-orders",
+      "firstSection": "10.6"
+    },
+    {
+      "en": "weakly decreasing",
+      "ar": "متناقصة على نحو غير صارم",
+      "firstPage": "ch09-number-theory--sec-fundamental-theorem-of-arithmetic",
+      "firstSection": "9.4"
+    },
+    {
+      "en": "Well Ordering Principle",
+      "ar": "مبدأ الترتيب الجيد",
+      "firstPage": "ch02-well-ordering--index",
+      "firstSection": "2"
+    },
+    {
+      "en": "zero",
+      "ar": "صفر",
+      "firstPage": "ch03-logical-formulas--sec-algebra-of-propositions",
+      "firstSection": "3.4"
+    }
+  ]
+}

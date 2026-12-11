@@ -1,5 +1,5 @@
 ---
-title: "التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر"
+title: "Polling, then long polling (التحديث في الوقت الحقيقي: لماذا لا يكفي السؤال المتكرّر)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=0s"
 ---

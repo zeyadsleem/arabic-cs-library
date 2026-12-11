@@ -1,5 +1,5 @@
 ---
-title: "الأسرار وتشفيرها وتدويرها"
+title: "Secrets, encryption and rotation (الأسرار وتشفيرها وتدويرها)"
 ---
 
 ## The same value differs by environment (القيمة نفسها تختلف بحسب البيئة)

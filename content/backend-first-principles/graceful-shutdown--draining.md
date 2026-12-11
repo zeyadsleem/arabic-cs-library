@@ -1,5 +1,5 @@
 ---
-title: "أوقف الاستقبال أولًا ثم صرّف ما في الطريق"
+title: "Stop accepting, then drain what is in flight (أوقف الاستقبال أولًا ثم صرّف ما في الطريق)"
 lang: ar
 source: "https://www.youtube.com/watch?v=6rfBgphiCWM&t=1200s"
 ---

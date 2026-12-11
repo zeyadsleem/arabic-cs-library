@@ -1,5 +1,5 @@
 ---
-title: "مخزن المفتاح والقيمة وحدّ الطلبات"
+title: "A key-value store and rate limiting (مخزن المفتاح والقيمة وحدّ الطلبات)"
 ---
 
 ## Four descriptions in one name (أربعة أوصاف في اسم واحد)

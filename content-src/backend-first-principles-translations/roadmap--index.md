@@ -1,5 +1,5 @@
 ---
-title: "خريطة هندسة الخلفية"
+title: "The map of backend engineering (خريطة هندسة الخلفية)"
 ---
 
 ## What backend engineering is, and is not (ما هندسة الخلفية، وما ليست؟)

@@ -1,5 +1,5 @@
 ---
-title: "الحجم المناسب: التوسيع التلقائي والدوال"
+title: "Autoscaling, serverless and where to start (الحجم المناسب: التوسيع التلقائي والدوال)"
 lang: ar
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=6270s"
 ---

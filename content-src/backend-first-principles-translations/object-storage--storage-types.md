@@ -1,5 +1,5 @@
 ---
-title: "ثلاثة أنواع من التخزين"
+title: "Block, file and object storage (ثلاثة أنواع من التخزين)"
 ---
 
 ## Block storage: a primitive interface (التخزين الكتلي: واجهة بدائية)

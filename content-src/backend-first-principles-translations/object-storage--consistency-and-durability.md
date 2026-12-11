@@ -1,5 +1,5 @@
 ---
-title: "المتانة والاتساق"
+title: "Durability, erasure coding and strong consistency (المتانة والاتساق)"
 ---
 
 ## The durability promise (وعد المتانة)

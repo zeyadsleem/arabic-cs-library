@@ -1,5 +1,5 @@
 ---
-title: "نسخ المسار والتخلّص التدريجي، والمسار الجامع"
+title: "Route versioning and deprecation (نسخ المسار والتخلّص التدريجي، والمسار الجامع)"
 lang: ar
 source: "https://www.youtube.com/watch?v=SubuU1iOC2s&t=1139s"
 ---

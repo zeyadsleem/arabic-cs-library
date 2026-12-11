@@ -1,5 +1,5 @@
 ---
-title: "وصف المسارات والـ schemas والحقول المطلوبة"
+title: "Describing paths, schemas and required fields (وصف المسارات والـ schemas والحقول المطلوبة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=650s"
 ---

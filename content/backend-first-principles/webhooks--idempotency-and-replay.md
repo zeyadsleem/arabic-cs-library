@@ -1,5 +1,5 @@
 ---
-title: "معرّفات التسليم والتكرار وإعادة الإرسال"
+title: "Delivery ids, duplicates and replay (معرّفات التسليم والتكرار وإعادة الإرسال)"
 lang: ar
 source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=1400s"
 ---

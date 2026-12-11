@@ -1,5 +1,5 @@
 ---
-title: "الرفع المباشر برابط موقّع"
+title: "Pre-signed URLs and direct uploads (الرفع المباشر برابط موقّع)"
 ---
 
 ## Why the upload does not pass through your server (لماذا لا يمرّ الرفع بخادمك)

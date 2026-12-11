@@ -1,5 +1,5 @@
 ---
-title: "الصور والطبقات وعملية الـ daemon"
+title: "Images, daemons and layers (الصور والطبقات وعملية الـ daemon)"
 ---
 
 ## Why we ship the environment with the code (لماذا نشحن البيئة مع الكود)

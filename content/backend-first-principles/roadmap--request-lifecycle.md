@@ -1,5 +1,5 @@
 ---
-title: "رحلة الطلب داخل الخادم"
+title: "The life of a request (رحلة الطلب داخل الخادم)"
 lang: ar
 source: "https://www.youtube.com/watch?v=0Rwb4Xmlcwc&t=433s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الفهرس المقلوب عمليًا: البناء والقياس"
+title: "An inverted index in practice (الفهرس المقلوب عمليًا: البناء والقياس)"
 lang: ar
 source: "https://www.youtube.com/watch?v=7_sovzAhRSM&t=1320s"
 ---

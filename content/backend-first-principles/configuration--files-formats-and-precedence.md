@@ -1,5 +1,5 @@
 ---
-title: "الملفات وصيغها وأي قيمة تفوز عند التعارض"
+title: "Files, formats and which value wins (الملفات وصيغها وأي قيمة تفوز عند التعارض)"
 lang: ar
 source: "https://www.youtube.com/watch?v=GR9NtirPXyc&t=1260s"
 ---

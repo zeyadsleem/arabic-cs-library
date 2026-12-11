@@ -1,5 +1,5 @@
 ---
-title: "الصور والطبقات وعملية الـ daemon"
+title: "Images, daemons and layers (الصور والطبقات وعملية الـ daemon)"
 lang: ar
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=1800s"
 ---

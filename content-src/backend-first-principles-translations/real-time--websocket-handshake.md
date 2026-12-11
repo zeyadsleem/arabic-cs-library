@@ -1,5 +1,5 @@
 ---
-title: "قناة ذات اتجاهين: مصافحة الويب سوكيت"
+title: "WebSocket: an HTTP upgrade (قناة ذات اتجاهين: مصافحة الويب سوكيت)"
 ---
 
 ## The start is an ordinary request (البداية طلب عادي)

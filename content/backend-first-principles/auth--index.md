@@ -1,5 +1,5 @@
 ---
-title: "لماذا وُجدت المصادقة: من الأختام إلى كلمات المرور"
+title: "Why authentication exists, from seals to passwords (لماذا وُجدت المصادقة: من الأختام إلى كلمات المرور)"
 lang: ar
 source: "https://www.youtube.com/watch?v=A95rliroC8Q&t=0s"
 ---

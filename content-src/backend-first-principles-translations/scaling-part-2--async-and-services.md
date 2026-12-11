@@ -1,5 +1,5 @@
 ---
-title: "ما لا يحتاج أن ينتظر"
+title: "Background jobs, queues and service boundaries (ما لا يحتاج أن ينتظر)"
 ---
 
 ## The work the user does not need (العمل الذي لا يخصّ المستخدم)

@@ -1,5 +1,5 @@
 ---
-title: "تخزين كلمات المرور: التجزئة وكلفتها"
+title: "Storing passwords: hashing and cost (تخزين كلمات المرور: التجزئة وكلفتها)"
 ---
 
 ## The first decision: hand the door to someone else (أول قرار: أن تُسلّم الباب لغيرك)

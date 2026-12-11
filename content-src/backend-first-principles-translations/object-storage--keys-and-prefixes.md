@@ -1,5 +1,5 @@
 ---
-title: "مفاتيح لا مجلدات"
+title: "Keys, prefixes and a flat namespace (مفاتيح لا مجلدات)"
 ---
 
 ## What the system actually stores (ما يخزّنه النظام فعلًا)

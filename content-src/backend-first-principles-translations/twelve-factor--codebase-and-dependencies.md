@@ -1,5 +1,5 @@
 ---
-title: "codebase واحدة، وdependencies مُعلنة ومعزولة"
+title: "One codebase, declared dependencies (codebase واحدة، وdependencies مُعلنة ومعزولة)"
 ---
 
 ## One codebase tracked in revision control, many deploys (codebase واحدة ونشرات كثيرة)

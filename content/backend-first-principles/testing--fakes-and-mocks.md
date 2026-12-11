@@ -1,5 +1,5 @@
 ---
-title: "البدائل الخمسة والتحقّق من الحالة"
+title: "Stubs, fakes and mocks (البدائل الخمسة والتحقّق من الحالة)"
 lang: ar
 source: "https://www.youtube.com/watch?v=HgVrfHX92y4&t=1800s"
 ---

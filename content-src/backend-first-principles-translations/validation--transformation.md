@@ -1,5 +1,5 @@
 ---
-title: "التحويل: من نصّ الطلب إلى نوع العمل"
+title: "Transforming the data before the service (التحويل: من نصّ الطلب إلى نوع العمل)"
 ---
 
 ## Query parameters are always text (معاملات الاستعلام نصوص دائمًا)
