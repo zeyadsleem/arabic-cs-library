@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "كيف ينبغي للسكربتات أن تسأل Git عن المسار بدلًا من افتراض أن `.git` مجلد؟",
       "options": [
-        "بقراءة `.git/config`",
-        "بـ `git status`",
+        "بقراءة `.git/config` واشتقاق المسار",
+        "بـ `git status` وقراءة أول سطر",
         "بـ `git rev-parse --show-toplevel` أو `--git-common-dir`",
-        "بـ `pwd`"
+        "بـ `pwd` والاعتماد على دليل التشغيل الحالي دائمًا"
       ],
       "answer": [
         "2"

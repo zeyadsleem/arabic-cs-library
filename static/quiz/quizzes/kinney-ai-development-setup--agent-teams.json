@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "كيف تُفعّل فرق الوكلاء؟",
       "options": [
-        "بتثبيت حزمة إضافية",
-        "بتعديل `package.json`",
-        "بأمر `claude teams`",
+        "بتثبيت حزمة إضافية عبر مدير الحزم",
+        "بتعديل `package.json` وإضافة سكربت",
+        "بأمر `claude teams` من سطر الأوامر مباشرة",
         "بضبط `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1`"
       ],
       "answer": [
