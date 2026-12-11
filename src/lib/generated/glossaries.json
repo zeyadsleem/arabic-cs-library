@@ -50615,6 +50615,12 @@
         "firstSection": "2.2.2. Shared Memory Area"
       },
       {
+        "en": "commit",
+        "ar": "الالتزام",
+        "firstPage": "pgsql05--index",
+        "firstSection": "5.4. Commit Log (clog)"
+      },
+      {
         "en": "CTE",
         "ar": "تعبير جدول شائع",
         "firstPage": "pgsql03--index",
@@ -50754,7 +50760,7 @@
       },
       {
         "en": "first-committer-win",
-        "ar": "أول مودع يفوز",
+        "ar": "أول ملتزم يفوز",
         "firstPage": "pgsql05--index",
         "firstSection": "5.9.2.3. Conflict Detection and First-Committer-Win"
       },
