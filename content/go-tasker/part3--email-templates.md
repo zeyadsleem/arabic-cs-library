@@ -1,5 +1,5 @@
 ---
-title: "قوالب البريد بـ React Email"
+title: "Email templates with React Email (قوالب البريد بـ React Email)"
 lang: ar
 source: "https://www.youtube.com/watch?v=ANSO2Y9szJI&t=1620s"
 ---

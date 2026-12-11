@@ -1,5 +1,5 @@
 ---
-title: "استعراض الميزات في الواجهة"
+title: "Frontend feature demonstration (استعراض الميزات في الواجهة)"
 ---
 
 ## From the interface, not from Scalar (من الواجهة لا من Scalar)

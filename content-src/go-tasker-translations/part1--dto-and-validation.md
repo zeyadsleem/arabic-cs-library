@@ -1,5 +1,5 @@
 ---
-title: "كائنات النقل والتحقّق (DTOs)"
+title: "DTO and validation (كائنات النقل والتحقّق (DTOs))"
 ---
 
 ## Why start with the contract before the logic? (لماذا نبدأ بالعقد قبل المنطق؟)

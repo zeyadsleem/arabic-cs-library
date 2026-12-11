@@ -1,5 +1,5 @@
 ---
-title: "عميل S3 والروابط الموقّعة مسبقًا"
+title: "S3 client and pre-signed URLs (عميل S3 والروابط الموقّعة مسبقًا)"
 ---
 
 ## Why a signed link? (لماذا رابط موقّع؟)

@@ -1,5 +1,5 @@
 ---
-title: "جلب مهمة واحدة بمعرّفها"
+title: "Get todo by id (جلب مهمة واحدة بمعرّفها)"
 lang: ar
 source: "https://www.youtube.com/watch?v=KVEth4MlMLM&t=1007s"
 ---

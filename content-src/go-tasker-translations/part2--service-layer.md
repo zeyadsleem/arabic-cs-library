@@ -1,5 +1,5 @@
 ---
-title: "طبقة الخدمة ومنطق العمل"
+title: "Service layer (طبقة الخدمة ومنطق العمل)"
 ---
 
 ## What the service adds (ما تضيفه الخدمة؟)

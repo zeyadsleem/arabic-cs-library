@@ -1,5 +1,5 @@
 ---
-title: "المهامّ المجدولة في الإنتاج"
+title: "Cron jobs in production (المهامّ المجدولة في الإنتاج)"
 lang: ar
 source: "https://www.youtube.com/watch?v=wdoIff5GjFc&t=2363s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "المسارات، عقد OpenAPI واختبار الواجهة"
+title: "Schema and API testing (المسارات، عقد OpenAPI واختبار الواجهة)"
 ---
 
 ## Why `/v1`? (لماذا `/v1`؟)

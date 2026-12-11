@@ -1,5 +1,5 @@
 ---
-title: "الاختبارات التكاملية: الإعداد"
+title: "Overview and testing setup (الاختبارات التكاملية: الإعداد)"
 ---
 
 ## What we test, and why (ما نختبره ولماذا)

@@ -1,5 +1,5 @@
 ---
-title: "بناء النماذج (Models)"
+title: "Data model creation (بناء النماذج (Models))"
 lang: ar
 source: "https://www.youtube.com/watch?v=dfcyJQEckYU&t=2553s"
 ---

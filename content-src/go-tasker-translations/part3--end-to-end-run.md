@@ -1,5 +1,5 @@
 ---
-title: "تشغيل شامل عبر اختبارات الواجهة"
+title: "End-to-end run with the API tests (تشغيل شامل عبر اختبارات الواجهة)"
 ---
 
 ## What do we check? (ماذا نتحقّق منه؟)
