@@ -2165,7 +2165,7 @@
     },
     {
       "en": "environment variable",
-      "ar": "متغيّر البيئة",
+      "ar": "متغيّر بيئة",
       "firstPage": "aws--setting-up-the-aws-cli"
     },
     {
@@ -2257,7 +2257,7 @@
     },
     {
       "en": "event history",
-      "ar": "سجل الأحداث",
+      "ar": "سجل أحداث",
       "firstPage": "aws--creating-and-securing-an-aws-account"
     },
     {
@@ -4229,7 +4229,7 @@
     },
     {
       "en": "origin",
-      "ar": "الأصل",
+      "ar": "أصل",
       "firstPage": "aws--what-is-a-cdn"
     },
     {
@@ -4310,7 +4310,7 @@
     },
     {
       "en": "panels",
-      "ar": "الألواح",
+      "ar": "لوحات",
       "firstPage": "self-testing-ai-agents--reading-a-trace",
       "firstSection": "self-testing-ai-agents"
     },
