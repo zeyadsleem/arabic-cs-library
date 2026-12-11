@@ -223,7 +223,7 @@ add    $0x2,%eax
 
 تشكّل الـ instructions الثلاث المعروضة في [الجدول 1](#Basic) أيضًا اللبنات الأساسية للـ instructions التي تحافظ على تنظيم مكدّس الـ program (أي **مكدّس الاستدعاء**). وتذكّر أن السجلين `%rbp` و`%rsp` يشيران إلى مؤشّر *الـ frame* ومؤشّر *المكدّس* على الترتيب، ويحتفظ بهما المترجم لإدارة مكدّس الاستدعاء. وتذكّر من مناقشتنا السابقة لـ[memory الـ program](https://diveintosystems.org/book/C2-C_depth/scope_memory.html#_parts_of_program_memory_and_scope) أن مكدّس الاستدعاء يخزّن عادةً الـ variables المحلية والـ operands ويساعد الـ program على تتبع تنفيذه (انظر [الشكل 1](#ProgramMemory)). وفي أنظمة x86-64، ينمو مكدّس الـ execution نحو الـ addresses *الأدنى*. وكما في جميع بنى data المكدّس، تحدث العمليات عند "قمة" المكدّس.
 
-![أجزاء فضاء عنونة الـ program.](https://diveintosystems.org/images/dive-into-systems/c7-x86-64-0-memparts.webp) الشكل 1. أجزاء فضاء عنونة الـ program
+![أجزاء فضاء عنونة الـ program.](https://diveintosystems.org/images/dive-into-systems/c7-x86-64-0-memparts.webp){#ProgramMemory} الشكل 1. أجزاء فضاء عنونة الـ program
 
 توفّر بنية x86-64 تعليمتين ([الجدول 2](#Stack)) لتبسيط إدارة مكدّس الاستدعاء.
 
