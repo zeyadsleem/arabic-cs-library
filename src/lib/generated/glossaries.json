@@ -10670,6 +10670,709 @@
       }
     ]
   },
+  "db-performance-at-scale": {
+    "course": "db-performance-at-scale",
+    "source": "Database Performance at Scale",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "abstraction layers",
+        "ar": "طبقات التجريد",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "achieving balance",
+        "ar": "تحقيق توازن",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "acid transactions",
+        "ar": "معاملات ACID",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "administration",
+        "ar": "الإدارة",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "allocation",
+        "ar": "تخصيص",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "appending writes",
+        "ar": "كتابة بالإضافة",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "application complexity",
+        "ar": "تعقيد تطبيق",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "application kpis",
+        "ar": "مؤشّرات أداء التطبيق",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "backend",
+        "ar": "واجهة الخلفية",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "backups",
+        "ar": "نسخ الاحتياطي",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "benchmarking",
+        "ar": "القياس مرجعي",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "benchmarking admin operations",
+        "ar": "قياس المرجعي للعمليات إدارية",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "best practices",
+        "ar": "أفضل الممارسات",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "branch speculation",
+        "ar": "تنبؤ بالتفرّع",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "built-in aggregates",
+        "ar": "تجميعات المدمجة",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cautionary tale",
+        "ar": "حكاية تحذيرية",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "column-oriented databases",
+        "ar": "قواعد البيانات الموجّهة بالأعمدة",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "compaction",
+        "ar": "ضغط",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "compactions",
+        "ar": "عمليات الدمج",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "comparing different databases",
+        "ar": "مقارنة قواعد بيانات مختلفة",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "components",
+        "ar": "مكوّنات",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "concurrency",
+        "ar": "تزامن",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "connected technologies",
+        "ar": "تقنيات متصلة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "consensus algorithms",
+        "ar": "خوارزميات الإجماع",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "consistency expectations",
+        "ar": "توقعات اتساق",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "containerization and kubernetes",
+        "ar": "حاويات وKubernetes",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "contextual awareness",
+        "ar": "وعي بالسياق",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "cpu",
+        "ar": "معالج",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "current load",
+        "ar": "حمل حالي",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "data models",
+        "ar": "نماذج البيانات",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "database cluster kpis",
+        "ar": "مؤشّرات عنقود قاعدة البيانات",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "dataset size",
+        "ar": "حجم مجموعة البيانات",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "delete-heavy workloads",
+        "ar": "أعباء العمل كثيفة حذف",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "demand fluctuations",
+        "ar": "تقلّبات الطلب",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "determinism",
+        "ar": "حتمية",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "disk setup",
+        "ar": "إعداد الأقراص",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "disk size",
+        "ar": "حجم القرص",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "disk types",
+        "ar": "أنواع الأقراص",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "edge computing",
+        "ar": "حوسبة طرفية",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "error categories",
+        "ar": "فئات الأخطاء",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "examples",
+        "ar": "أمثلة",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "execution stages",
+        "ar": "مراحل التنفيذ",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "external caches",
+        "ar": "ذاكرات المؤقتة خارجية",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "first loss",
+        "ar": "أول خسارة",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "first spike",
+        "ar": "أول ارتفاع مفاجئ",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "frontend",
+        "ar": "واجهة الأمامية",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "futures-promises",
+        "ar": "مستقبلات والوعود",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "gc",
+        "ar": "توقّفات جامع القمامة",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "geographic distribution",
+        "ar": "توزيع جغرافي",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "getting data closer",
+        "ar": "تقريب بيانات",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "hash",
+        "ar": "تجزئة القائمة على التلبيد",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "high-availability expectations",
+        "ar": "توقعات التوافر عالي",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "idempotence",
+        "ar": "خاصية العدم",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "impacts",
+        "ar": "آثار",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "implications for databases",
+        "ar": "تبعات على قواعد البيانات",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "infrastructure/hardware kpis",
+        "ar": "مؤشّرات البنية التحتية والعتاد",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "interactive workloads",
+        "ar": "أحمال العمل تفاعلية",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "introduction",
+        "ar": "مقدّمة الكتاب",
+        "firstPage": "introduction--index",
+        "firstSection": ""
+      },
+      {
+        "en": "irq binding",
+        "ar": "ربط مقاطعات",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "item size",
+        "ar": "حجم العنصر",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "item type",
+        "ar": "نوع العنصر",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "latency",
+        "ar": "زمن وصول",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "latency expectations",
+        "ar": "توقعات زمن استجابة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "learning more",
+        "ar": "تعلّم أكثر",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "lfu",
+        "ar": "أقل استخداما تكرارا",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "load balancing",
+        "ar": "موازنة حمل",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "memory",
+        "ar": "ذاكرة",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "memory (ram)",
+        "ar": "ذاكرة",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "mixed workloads",
+        "ar": "أعباء العمل مختلطة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "modern hardware",
+        "ar": "عتاد الحديث",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "modern software",
+        "ar": "برمجيات الحديثة",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "monitoring",
+        "ar": "مراقبة",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "monitoring options",
+        "ar": "خيارات مراقبة",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "network",
+        "ar": "شبكة",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "networking",
+        "ar": "شبكات",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "optimization",
+        "ar": "تحسين",
+        "firstPage": "ch11--index",
+        "firstSection": ""
+      },
+      {
+        "en": "optimizing collections",
+        "ar": "تحسين مجموعات",
+        "firstPage": "ch04--index",
+        "firstSection": ""
+      },
+      {
+        "en": "paging",
+        "ar": "ترقيم صفحي",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "performance",
+        "ar": "أداء",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "preparing for growth",
+        "ar": "استعداد للنمو",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "query locality",
+        "ar": "محلية استعلامات",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "rack configuration",
+        "ar": "تهيئة الرفوف",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "read-heavy workloads",
+        "ar": "أعباء العمل كثيفة قراءة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "record storage approach",
+        "ar": "نهج تخزين السجلات",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "replication",
+        "ar": "نسخ المتماثل",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "replication strategy",
+        "ar": "استراتيجية نسخ",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "request caching",
+        "ar": "تخزين الاستعلامات مؤقتا",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "retiring",
+        "ar": "تقاعد",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "retries",
+        "ar": "إعادة المحاولة",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "retry policies",
+        "ar": "سياسات إعادة محاولة",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "row-oriented databases",
+        "ar": "قواعد البيانات الموجّهة بالصفوف",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "runtime",
+        "ar": "زمن التشغيل",
+        "firstPage": "ch06--index",
+        "firstSection": ""
+      },
+      {
+        "en": "scanning the tree",
+        "ar": "مسح شجرة",
+        "firstPage": "ch04--index",
+        "firstSection": ""
+      },
+      {
+        "en": "serverless deployment models",
+        "ar": "نماذج النشر بلا خادم",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "setting realistic expectations",
+        "ar": "وضع توقعات واقعية",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "sharding",
+        "ar": "تجزئة",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "sharding and replication",
+        "ar": "تجزئة والنسخ متماثل",
+        "firstPage": "appendix-a--index",
+        "firstSection": ""
+      },
+      {
+        "en": "spike strikes again",
+        "ar": "ضربة تقع مرة أخرى",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "storage",
+        "ar": "تخزين",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "summary",
+        "ar": "خلاصة",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "testing disaster recovery",
+        "ar": "اختبار استعادة كوارث",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "thread scheduling",
+        "ar": "جدولة خيوط",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "three industry-specific examples",
+        "ar": "ثلاثة أمثلة خاصّة بصناعات",
+        "firstPage": "ch10--index",
+        "firstSection": ""
+      },
+      {
+        "en": "throughput expectations",
+        "ar": "توقعات القدرة الإنتاجية",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      },
+      {
+        "en": "throughput vs goodput",
+        "ar": "إنتاجية مقابل الإنتاجية المفيدة",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "tiered storage",
+        "ar": "تخزين متدرّج",
+        "firstPage": "ch07--index",
+        "firstSection": ""
+      },
+      {
+        "en": "timeouts",
+        "ar": "مهلات الزمنية",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "topology and metadata",
+        "ar": "طوبولوجيا والبيانات وصفية",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "topology considerations",
+        "ar": "اعتبارات طوبولوجيا",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "traditional read/write",
+        "ar": "قراءة/الكتابة تقليدية",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "tuning",
+        "ar": "ضبط",
+        "firstPage": "ch01--index",
+        "firstSection": ""
+      },
+      {
+        "en": "understanding the tradeoffs",
+        "ar": "فهم مقايضات",
+        "firstPage": "ch03--index",
+        "firstSection": ""
+      },
+      {
+        "en": "workload isolation",
+        "ar": "عزل أحمال العمل",
+        "firstPage": "ch08--index",
+        "firstSection": ""
+      },
+      {
+        "en": "workload types",
+        "ar": "أنواع أحمال العمل",
+        "firstPage": "ch05--index",
+        "firstSection": ""
+      },
+      {
+        "en": "workloads",
+        "ar": "أحمال العمل",
+        "firstPage": "ch09--index",
+        "firstSection": ""
+      },
+      {
+        "en": "write-heavy workloads",
+        "ar": "أعباء العمل كثيفة كتابة",
+        "firstPage": "ch02--index",
+        "firstSection": ""
+      }
+    ]
+  },
   "dive-into-systems": {
     "course": "dive-into-systems",
     "source": "content/dive-into-systems",
