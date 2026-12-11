@@ -120,9 +120,9 @@ source: https://craftinginterpreters.com/
 
 ^code stmt-class
 
-### Expression statement (جملة تعبير)
+### Expression statement (جملة تعبيرية)
 
-جملة التعبير مُقدَّمة في "[البيانات
+الجملة التعبيرية مُقدَّمة في "[البيانات
 والحالة](/book/crafting-interpreters/statements-and-state/index#statements-الجمل)".
 
 ^code stmt-expression
