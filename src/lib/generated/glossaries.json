@@ -4922,7 +4922,7 @@
       },
       {
         "en": "packets",
-        "ar": "حِزَم",
+        "ar": "حزم البيانات",
         "firstPage": "v1-hdfs--index",
         "firstSection": "8.3.1"
       },
@@ -5318,7 +5318,7 @@
       },
       {
         "en": "protocol wizard",
-        "ar": "معالج البروتوكول",
+        "ar": "مرشد البروتوكول",
         "firstPage": "v1-jitsi--index",
         "firstSection": "10.4.2"
       },
@@ -5657,6 +5657,12 @@
         "ar": "مُخصِّص السجلات",
         "firstPage": "v2-pypy--index",
         "firstSection": "19.5"
+      },
+      {
+        "en": "registry",
+        "ar": "مُسجِّل",
+        "firstPage": "v2-sqlalchemy--index",
+        "firstSection": "20.8. The Session"
       },
       {
         "en": "regression test",
@@ -7097,6 +7103,12 @@
         "ar": "إعادة الترميز",
         "firstPage": "v1-asterisk--index",
         "firstSection": "1.2.4"
+      },
+      {
+        "en": "transforms",
+        "ar": "تحويلات هندسية",
+        "firstPage": "v2-matplotlib--index",
+        "firstSection": "11.4. Transforms"
       },
       {
         "en": "translation path",
