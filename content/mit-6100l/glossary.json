@@ -3482,9 +3482,10 @@
     },
     {
       "en": "input",
-      "ar": "مدخل",
+      "ar": "المدخل",
       "firstPage": "lecture-01--notes",
-      "firstSection": "lecture 01 · notes"
+      "firstSection": "lecture 01 · notes",
+      "note": "two sites and the row say المدخل; the one الإدخال site is the minority"
     },
     {
       "en": "input and output",
