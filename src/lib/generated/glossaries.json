@@ -3283,7 +3283,7 @@
       },
       {
         "en": "I/O",
-        "ar": "إدخال والإخراج",
+        "ar": "الإدخال/الإخراج",
         "firstPage": "v1-graphite--index",
         "firstSection": "The Architecture of Open Source Applications"
       },
@@ -3604,12 +3604,6 @@
         "ar": "فهرس معكوس",
         "firstPage": "v2-distsys--index",
         "firstSection": "Indexes"
-      },
-      {
-        "en": "IO",
-        "ar": "إدخال/الإخراج",
-        "firstPage": "v1-vtk--index",
-        "firstSection": "24.2.1"
       },
       {
         "en": "IPC",
@@ -6960,12 +6954,6 @@
         "firstSection": "6.10"
       },
       {
-        "en": "trade-offs",
-        "ar": "مفاضلات",
-        "firstPage": "v2-distsys--index",
-        "firstSection": "1.1"
-      },
-      {
         "en": "tradeoffs",
         "ar": "مقايضات",
         "firstPage": "v1-asterisk--index",
@@ -7342,12 +7330,6 @@
         "ar": "نصّ الويكي",
         "firstPage": "v2-mediawiki--index",
         "firstSection": "Content Processing: MediaWiki Markup Language and Parser"
-      },
-      {
-        "en": "wild-card",
-        "ar": "بديل",
-        "firstPage": "v1-riak--index",
-        "firstSection": "15.1"
       },
       {
         "en": "wildcard",
