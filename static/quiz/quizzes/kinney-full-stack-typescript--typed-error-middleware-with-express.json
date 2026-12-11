@@ -17,7 +17,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«class ValidationError extends Error implements AppError {\n  statusCode = 400;»"
+      "explanation": "«class ValidationError extends Error implements AppError»"
     },
     {
       "id": "tem-notfound",
@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«class NotFoundError extends Error implements AppError {\n  statusCode = 404;»"
+      "explanation": "«class NotFoundError extends Error implements AppError»"
     }
   ]
 }

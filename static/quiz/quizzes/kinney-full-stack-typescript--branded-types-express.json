@@ -33,7 +33,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "«const userId = createUserId('123');\n  const user = getUserById(userId);»"
+      "explanation": "«const userId = createUserId('123'); const user = getUserById(userId);»"
     }
   ]
 }

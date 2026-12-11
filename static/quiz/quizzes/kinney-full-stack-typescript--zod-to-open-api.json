@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«import { extendZodWithOpenApi, generateSchema } from '@anatine/zod-openapi';\nimport { OpenAPIObject } from 'openapi3-ts/oas31';\nimport { z } from 'zod';\nimport * as schemas from './your-schemas'; // Import your Zod schemas\n\nextendZodWithOpenApi(z);»"
+      "explanation": "«* as schemas from './your-schemas'; // Import your Zod»"
     }
   ]
 }

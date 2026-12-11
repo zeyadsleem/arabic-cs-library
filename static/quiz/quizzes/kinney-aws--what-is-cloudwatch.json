@@ -33,7 +33,7 @@
       "answer": [
         "1"
       ],
-      "explanation": "«cloudwatch list-metrics \\\n  --namespace AWS/Lambda»"
+      "explanation": "«cloudwatch list-metrics \\ --namespace AWS/Lambda»"
     }
   ]
 }

@@ -33,7 +33,7 @@
       "answer": [
         "2"
       ],
-      "explanation": "«device = 0 if torch.cuda.is_available() else -1\npipeline = pipeline(\"text-generation\", model=\"gpt2\", device=device»"
+      "explanation": "«device = 0 if torch.cuda.is_available() else»"
     }
   ]
 }

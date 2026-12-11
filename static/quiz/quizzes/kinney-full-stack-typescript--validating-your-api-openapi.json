@@ -33,7 +33,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«OpenApiValidator.middleware({\n    apiSpec: './openapi.json',»"
+      "explanation": "«OpenApiValidator.middleware({ apiSpec: './openapi.json',»"
     }
   ]
 }
