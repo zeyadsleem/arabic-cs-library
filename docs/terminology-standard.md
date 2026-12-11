@@ -451,6 +451,17 @@ is distinct in plain writing, which is the only test that matters. A term that
 needs vocalisation to be read correctly is the wrong term; the answer is a
 different word, never a harakat pass.
 
+**Settled: graph is رسم بياني.** Every course that names the mathematical object
+in its glossary says رسم بياني: `discrete-math`, `introtcs`, `hello-algo`,
+`algorithms-unplugged`, `learn-ocaml`, `kinney`. None of them enters it as مخطط,
+which those courses keep for a diagram or a chart, and `aosabook` says رسم بياني
+for `scene graph` and `product graph` and رسوم بيانية for `flow graphs`. `mcs` was
+the one course saying رسم alone, in its own headings and its glossary, and a pass
+moved it onto رسم بياني to match the library. مخطط is not wrong for a chart: it is
+the other sense of the same English word, settled apart in
+[term-variants.md](term-variants.md) under Senses that split, and a pass that finds
+مخطط on a page has to ask whether the sentence is about a graph or about a plot.
+
 The accepted residual ambiguity is that parameter reads المعامل and an operand in
 running prose can read المعاملين where the sentence has just named its operator
 ("if both المعاملين are integers"). That is accepted knowingly: the operator is
