@@ -1,0 +1,266 @@
+{
+  "course": "open-data-structures",
+  "source": "Open Data Structures (Pat Morin)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "addition",
+      "ar": "إضافة",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.1 The Need for Efficiency"
+    },
+    {
+      "en": "argument",
+      "ar": "وسائط",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.2",
+      "note": "exception to the library ruling parameter = معامل: the pages already use معامل for operator (المعامل $\\ddiv$, معامل XOR, معاملات), so a parameter row would give operator and parameter one word. The English here says arguments (what types of arguments each operation accepts), so argument stays وسائط, singular وسيط."
+    },
+    {
+      "en": "array",
+      "ar": "مصفوفة",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.1 The Need for Efficiency"
+    },
+    {
+      "en": "balance",
+      "ar": "توازن",
+      "firstPage": "6_Binary_Trees--index",
+      "firstSection": "6.2 BinarySearchTree: شجرة بحث ثنائية غير م"
+    },
+    {
+      "en": "bit",
+      "ar": "بت",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.1.0.0.4 The solution:"
+    },
+    {
+      "en": "block store",
+      "ar": "مخزن الكتل",
+      "firstPage": "14_External_Memory_Searchin--index",
+      "firstSection": "14.1 The Block Store"
+    },
+    {
+      "en": "breadth-first search",
+      "ar": "بحث بالعرض أوّلًا",
+      "firstPage": "12_Graphs--index",
+      "firstSection": "12.3.1 Breadth-First Search"
+    },
+    {
+      "en": "byte",
+      "ar": "بايت",
+      "firstPage": "12_Graphs--index",
+      "firstSection": "12.1 AdjacencyMatrix: تمثيل الرسم البياني بمصفوفة"
+    },
+    {
+      "en": "code",
+      "ar": "شيفرة",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.1.0.0.4 The solution:"
+    },
+    {
+      "en": "collision",
+      "ar": "تصادم",
+      "firstPage": "5_Hash_Tables--index",
+      "firstSection": "5.1 ChainedHashTable: التجزئة بالتسلسل"
+    },
+    {
+      "en": "comparison-based sorting",
+      "ar": "ترتيب مبني على المقارنات",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.1 Comparison-Based Sorting"
+    },
+    {
+      "en": "complexity",
+      "ar": "تعقيد",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.2 Interfaces"
+    },
+    {
+      "en": "counting sort",
+      "ar": "ترتيب عدّي",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.2.1 Counting Sort"
+    },
+    {
+      "en": "delete",
+      "ar": "حذف",
+      "firstPage": "2_Array_Based_Lists--index",
+      "firstSection": ""
+    },
+    {
+      "en": "depth-first search",
+      "ar": "بحث بالعمق أوّلًا",
+      "firstPage": "12_Graphs--index",
+      "firstSection": "12.3.2 Depth-First Search"
+    },
+    {
+      "en": "edge",
+      "ar": "ضلع",
+      "firstPage": "12_Graphs--index",
+      "firstSection": ""
+    },
+    {
+      "en": "footnotes",
+      "ar": "حواشي",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "Footnotes"
+    },
+    {
+      "en": "graph traversal",
+      "ar": "اجتياز الرسوم البيانية",
+      "firstPage": "12_Graphs--index",
+      "firstSection": "12.3 Graph Traversal"
+    },
+    {
+      "en": "hash function",
+      "ar": "دالة تجزئة",
+      "firstPage": "5_Hash_Tables--index",
+      "firstSection": "5.1 ChainedHashTable: التجزئة بالتسلسل"
+    },
+    {
+      "en": "hash table",
+      "ar": "جدول تجزئة",
+      "firstPage": "3_Linked_Lists--index",
+      "firstSection": "3.2.1 Adding and Removing"
+    },
+    {
+      "en": "heap",
+      "ar": "كومة",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.2 Interfaces"
+    },
+    {
+      "en": "heap sort",
+      "ar": "ترتيب بالكومة",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": ""
+    },
+    {
+      "en": "implementation",
+      "ar": "تنفيذ",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.1 The Need for Efficiency"
+    },
+    {
+      "en": "insert",
+      "ar": "إدراج",
+      "firstPage": "2_Array_Based_Lists--index",
+      "firstSection": "2.6 ‏RootishArrayStack: مكدّس مصفوفات موفِّر للمساحة"
+    },
+    {
+      "en": "interface",
+      "ar": "واجهة",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.2 Interfaces"
+    },
+    {
+      "en": "invariant",
+      "ar": "ثابت",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.2 Interfaces"
+    },
+    {
+      "en": "leaf",
+      "ar": "ورقة",
+      "firstPage": "6_Binary_Trees--index",
+      "firstSection": ""
+    },
+    {
+      "en": "list",
+      "ar": "قائمة",
+      "firstPage": "1_Introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "merge sort",
+      "ar": "ترتيب بالدمج",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.1 Comparison-Based Sorting"
+    },
+    {
+      "en": "node",
+      "ar": "عقدة",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.3 Mathematical Background"
+    },
+    {
+      "en": "pointer",
+      "ar": "مؤشّر",
+      "firstPage": "4_Skiplists--index",
+      "firstSection": "4.4 Analysis of Skiplists"
+    },
+    {
+      "en": "queue",
+      "ar": "طابور",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.2 Interfaces"
+    },
+    {
+      "en": "quicksort",
+      "ar": "ترتيب سريع",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.1.2 Quicksort"
+    },
+    {
+      "en": "radix sort",
+      "ar": "ترتيب جذري",
+      "firstPage": "11_Sorting_Algorithms--index",
+      "firstSection": "11.2.2 Radix-Sort"
+    },
+    {
+      "en": "removal",
+      "ar": "حذف",
+      "firstPage": "2_Array_Based_Lists--index",
+      "firstSection": ""
+    },
+    {
+      "en": "return value",
+      "ar": "قيمة الإرجاع",
+      "firstPage": "3_Linked_Lists--index",
+      "firstSection": "Discussion and Exercises"
+    },
+    {
+      "en": "root",
+      "ar": "جذر",
+      "firstPage": "2_Array_Based_Lists--index",
+      "firstSection": "2.6 ‏RootishArrayStack: مكدّس مصفوفات موفِّر للمساحة"
+    },
+    {
+      "en": "search",
+      "ar": "بحث",
+      "firstPage": "1_Introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "searching",
+      "ar": "بحث",
+      "firstPage": "1_Introduction--index",
+      "firstSection": ""
+    },
+    {
+      "en": "sorting",
+      "ar": "ترتيب",
+      "firstPage": "1_Introduction--index",
+      "firstSection": "1.2 Interfaces"
+    },
+    {
+      "en": "stack",
+      "ar": "مكدّس",
+      "firstPage": "2_Array_Based_Lists--index",
+      "firstSection": "2.1 ‏ArrayStack: عمليات"
+    },
+    {
+      "en": "tree",
+      "ar": "شجرة",
+      "firstPage": "4_Skiplists--index",
+      "firstSection": "4.5 Discussion and Exercises"
+    },
+    {
+      "en": "vertex",
+      "ar": "رأس",
+      "firstPage": "2_Array_Based_Lists--index",
+      "firstSection": "2.3 ‏ArrayQueue: طابور قائم على مصفوفة"
+    }
+  ]
+}
