@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch18/index",
+  "title": "18 Dependency generator (ocamldep) (مولّد التبعيات (ocamldep))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/ocaml-manual/ch18/index//ocamldep-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل ocamldep؟",
+      "options": [
+        "يستخرج تبعيات الوحدات ويخرجها بصيغة تناسب make",
+        "يترجم ملفات المصدر إلى شيفرة أصلية",
+        "يربط ملفات cmo في ملف تنفيذي واحد",
+        "يولّد توثيق الوحدات من التعليقات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تبعيات لـmake: «ويبحث فيها عن الإشارات إلى وحدات ترجمة خارجية، ثم يُخرج أسطر التبعيات في صيغة تناسب أداة make»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch18/index//include-option",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يفعل الخيار -I؟",
+      "options": [
+        "يتجاهل ملفات المصدر في الدليل الحالي",
+        "يضيف دليلًا إلى قائمة البحث عن ملفات المصدر",
+        "يخرج أسماء الملفات المطلقة في الأخطاء",
+        "يقرأ وسائط إضافية من ملف"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "دليل بحث: «إضافة الدليل المحدَّد إلى قائمة الأدلة التي يُبحث فيها عن ملفات المصدر»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch18/index//typical-usage",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الاستعمال النمطي لـ ocamldep؟",
+      "options": [
+        "تمرير ملفات cmo وتوجيه الخرج إلى المترجم",
+        "تمرير ملفات cmi فقط إلى محرّر الروابط",
+        "تمرير ملفات المصدر وتوجيه الخرج إلى ملف depend",
+        "تمرير ملف Makefile وتوجيه الخرج إلى الصدفة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الاستعمال النمطي: «ocamldep options *.mli *.ml > .depend»"
+    },
+    {
+      "id": "/book/ocaml-manual/ch18/index//missing-source",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يحدث إن لم يوجد مصدر الوحدة في أدلة البحث؟",
+      "options": [
+        "يتوقف ocamldep برسالة خطأ قاتلة",
+        "تُولَّد تبعية على أول ملف في الدليل الحالي",
+        "يُضاف الدليل الحالي إلى قائمة البحث تلقائيًّا",
+        "تُفترض وحدة من المكتبة القياسية فلا تُولَّد تبعيات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "افتراض المكتبة القياسية: «وإلّا افتُرض أن Bar وحدة من المكتبة القياسية، فلا تُولَّد أي تبعيات»"
+    }
+  ]
+}
