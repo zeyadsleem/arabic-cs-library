@@ -1,0 +1,55 @@
+{
+  "id": "how-to-write-go-code/getting-help/index",
+  "title": "Getting help (الحصول على المساعدة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/how-to-write-go-code/getting-help/index//instant-help",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُطلب المساعدة الفورية بحسب الصفحة؟",
+      "options": [
+        "متتبّع مشكلات Go الرسمي",
+        "خادم Slack الذي يديره المجتمع",
+        "صفحة التوثيق الرسمية للغة",
+        "القائمة البريدية الرسمية Go Nuts"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المساعدة الفورية تكون في خادم Slack المجتمعي، والدعوة إليه تُطلب من الصفحة نفسها."
+    },
+    {
+      "id": "/book/how-to-write-go-code/getting-help/index//discussion-list",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما القناة التي تصفها الصفحة بأنها الرسمية للنقاش؟",
+      "options": [
+        "قناة الدعم في Discord",
+        "قائمة Go Nuts",
+        "خادم Slack المجتمعي",
+        "متتبّع مشكلات Go"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "النقاش الرسمي حول اللغة له قائمة بريدية باسم Go Nuts، أما Slack فللمساعدة الفورية."
+    },
+    {
+      "id": "/book/how-to-write-go-code/getting-help/index//report-bugs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تُبلَّغ الأخطاء بحسب الصفحة؟",
+      "options": [
+        "عبر قائمة Go Nuts",
+        "عبر متتبّع مشكلات Go",
+        "عبر خادم Slack المجتمعي",
+        "عبر صفحة التوثيق الرسمية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "لكل غرض قناته: المساعدة الفورية في Slack، والنقاش في القائمة، والإبلاغ عن الأخطاء في المتتبّع."
+    }
+  ]
+}

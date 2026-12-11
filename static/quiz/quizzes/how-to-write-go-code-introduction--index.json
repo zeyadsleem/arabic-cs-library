@@ -1,0 +1,39 @@
+{
+  "id": "how-to-write-go-code/introduction/index",
+  "title": "Introduction (مقدمة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/how-to-write-go-code/introduction/index//go-tool-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما دور أداة go كما تصفها المقدمة؟",
+      "options": [
+        "الطريقة المعيارية لجلب الوحدات",
+        "خادم لتشغيل الحزم على الشبكة",
+        "محرر نصوص مدمج لكتابة حزم Go",
+        "أداة لترجمة الشيفرة إلى لغات أخرى"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الأداة هي الطريق المعياري للتعامل مع الوحدات والحزم: جلبها وبناؤها وتثبيتها، لا تحرير الشيفرة ولا ترجمتها إلى لغة أخرى."
+    },
+    {
+      "id": "/book/how-to-write-go-code/introduction/index//package-container",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "داخل أي شيء تُطوَّر الحزمة في هذا المستند؟",
+      "options": [
+        "داخل وحدة (module) واحدة",
+        "داخل حزمة رئيسية بلا وحدة",
+        "داخل مساحة عمل بلا حزم",
+        "داخل مستودع لا يحتاج وحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "المستند يوضّح «تطوير حزمة Go بسيطة داخل وحدة (module)»، فالوحدة هي الإطار الذي تُبنى فيه."
+    }
+  ]
+}
