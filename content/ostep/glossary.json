@@ -65,7 +65,7 @@
     },
     {
       "en": "I/O",
-      "ar": "إدخال وإخراج",
+      "ar": "الإدخال/الإخراج",
       "firstPage": "intro--index",
       "firstSection": "2.4"
     },
@@ -107,7 +107,7 @@
     },
     {
       "en": "TLB",
-      "ar": "TLB",
+      "ar": "مخزن الترجمة الجانبي",
       "firstPage": "dialogue-vm--index",
       "firstSection": "12"
     },
@@ -1536,7 +1536,7 @@
     },
     {
       "en": "physical address",
-      "ar": "عنوان فيزيائي",
+      "ar": "عنوان مادي",
       "firstPage": "dialogue-vm--index",
       "firstSection": "12"
     },
