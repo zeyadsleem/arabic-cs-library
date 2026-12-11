@@ -1,6 +1,8 @@
 {
   "title": "المكتبة العربية لعلوم الحاسوب",
+  "titleEn": "The Arabic Library for Computer Science",
   "subtitle": "ترجمات عربية مفتوحة لكتب ومصادر علوم الحاسوب",
+  "subtitleEn": "Open Arabic translations of computer science books and sources",
   "books": [
     {
       "id": "hello-algo",

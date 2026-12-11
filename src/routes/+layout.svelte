@@ -13,10 +13,10 @@
   let term = $state('');
 
   const navItems = [
-    { href: withBasePath('/'), label: 'المكتبة' },
-    { href: withBasePath('/path'), label: 'خارطة التعلّم' },
-    { href: withBasePath('/english'), label: 'مدرسة الإنجليزية' },
-    { href: withBasePath('/about'), label: 'عن المكتبة' },
+    { href: withBasePath('/'), label: 'Library (المكتبة)' },
+    { href: withBasePath('/path'), label: 'Learning path (خارطة التعلّم)' },
+    { href: withBasePath('/english'), label: 'English school (مدرسة الإنجليزية)' },
+    { href: withBasePath('/about'), label: 'About (عن المكتبة)' },
   ];
 
   let theme = $state('light');
@@ -53,21 +53,21 @@
 </script>
 
 <svelte:head>
-  <title>{library.library} — مكتبة عربية لعلوم الحاسوب</title>
+  <title>{library.libraryEn || library.library} — Arabic Library for Computer Science (مكتبة عربية لعلوم الحاسوب)</title>
   <meta
     name="description"
-    content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."
+    content="Complete Arabic translations of computer science books: algorithms, data structures, systems, networks, databases and programming languages, readable in the browser (ترجمات عربية كاملة لكتب علوم الحاسوب)."
   />
 </svelte:head>
 
-<a class="skip-link" href="#main">الانتقال إلى المحتوى</a>
+<a class="skip-link" href="#main">Skip to content (الانتقال إلى المحتوى)</a>
 
 <header class="press-header">
   <div class="press-header__rule"></div>
   <div class="container press-header__inner">
     <a class="press-mark" href={withBasePath('/')}>
-      <span class="press-mark__name">المكتبة العربية</span>
-      <span class="press-mark__desk">لعلوم الحاسوب</span>
+      <span class="press-mark__name">The Arabic Library (المكتبة العربية)</span>
+      <span class="press-mark__desk">for Computer Science (لعلوم الحاسوب)</span>
     </a>
 
     <form
@@ -84,13 +84,14 @@
       <input
         type="search"
         name="q"
-        placeholder="ابحث في الكتب والأقسام…"
+        dir="ltr"
+        placeholder="Search books and sections…"
         bind:value={term}
-        aria-label="البحث في المكتبة"
+        aria-label="Search the library (البحث في المكتبة)"
       />
     </form>
 
-    <nav class="press-nav" class:press-nav--open={menuOpen} aria-label="التنقل">
+    <nav class="press-nav" class:press-nav--open={menuOpen} aria-label="Navigation (التنقل)">
       {#each navItems as item}
         <a
           href={item.href}
@@ -100,15 +101,15 @@
       {/each}
       <a
         href={withBasePath('/search')}
-        class:active={currentPath === withBasePath('/search')}>البحث</a
+        class:active={currentPath === withBasePath('/search')}>Search (البحث)</a
       >
     </nav>
 
     <button
       class="press-nav theme-toggle"
       onclick={toggleTheme}
-      aria-label="تبديل السمة"
-      title="تبديل السمة"
+      aria-label="Toggle theme (تبديل السمة)"
+      title="Toggle theme (تبديل السمة)"
     >
       {#if theme === 'dark'}
         <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
@@ -126,7 +127,7 @@
 
     <button
       class="press-nav press-menu-toggle"
-      aria-label={menuOpen ? 'إغلاق القائمة' : 'فتح القائمة'}
+      aria-label={menuOpen ? 'Close menu (إغلاق القائمة)' : 'Open menu (فتح القائمة)'}
       aria-expanded={menuOpen}
       onclick={() => (menuOpen = !menuOpen)}
     >
@@ -150,21 +151,23 @@
 <footer class="press-footer">
   <div class="container press-footer__inner">
     <div>
-      <p>
-        {library.library} — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
-        الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
-        صفحته.
+      <p dir="ltr">
+        {library.libraryEn || library.library} — an unofficial, non-commercial Arabic
+        translation project (مشروع ترجمة عربية غير رسمي وغير تجاري). All intellectual
+        rights belong to the original authors, and every book keeps the licence
+        stated on its own page.
       </p>
-      <p>
-        المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.
+      <p dir="ltr">
+        The original content is available at the sites and repositories listed on
+        each book page (المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب).
       </p>
     </div>
-    <nav class="press-footer__links" aria-label="روابط التذييل">
-      <a href={withBasePath('/')}>الكتب</a>
-      <a href={withBasePath('/path')}>خارطة التعلّم</a>
-      <a href={withBasePath('/english')}>مدرسة الإنجليزية</a>
-      <a href={withBasePath('/search')}>البحث</a>
-      <a href={withBasePath('/about')}>عن المكتبة</a>
+    <nav class="press-footer__links" aria-label="Footer links (روابط التذييل)">
+      <a href={withBasePath('/')}>Books (الكتب)</a>
+      <a href={withBasePath('/path')}>Learning path (خارطة التعلّم)</a>
+      <a href={withBasePath('/english')}>English school (مدرسة الإنجليزية)</a>
+      <a href={withBasePath('/search')}>Search (البحث)</a>
+      <a href={withBasePath('/about')}>About (عن المكتبة)</a>
     </nav>
   </div>
 </footer>

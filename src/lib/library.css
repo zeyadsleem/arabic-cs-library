@@ -139,9 +139,9 @@ html[dir='ltr'] .press-header__rule {
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  flex: 1 1 14rem;
-  min-width: 0;
-  max-width: 20rem;
+  flex: 1 1 18rem;
+  min-width: 16rem;
+  max-width: 24rem;
   order: 2;
   margin-inline-start: auto;
   padding: var(--space-1) var(--space-3);
@@ -152,6 +152,14 @@ html[dir='ltr'] .press-header__rule {
   transition:
     border-color var(--dur-fast) var(--ease),
     box-shadow var(--dur-fast) var(--ease);
+}
+
+/* Below this width the header cannot hold a full-width search pill beside the
+   nav without pushing past the viewport, so the pill gives up its floor. */
+@media (max-width: 1099px) {
+  .header-search {
+    min-width: 0;
+  }
 }
 
 .header-search:hover {
@@ -236,6 +244,28 @@ html[dir='ltr'] .press-header__rule {
   color: var(--ink-2);
   font-size: var(--text-l);
   line-height: 1.7;
+}
+
+/* The Arabic name and summary sit under the English heading, smaller, so the
+   page leads in English without losing the name the library goes by. */
+/* The glossary heading carries both names, and at phone width the pair does
+   not fit on one line at the display size. */
+.glossary__title {
+  padding-inline: var(--space-4);
+  font-size: clamp(1.6rem, 5vw, 2.5rem);
+}
+
+.intro__title-ar {
+  max-width: 30ch;
+  margin: var(--space-2) 0 0;
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.intro__lead--ar {
+  margin-top: var(--space-2);
+  font-size: var(--text-m);
 }
 
 .intro__stats {

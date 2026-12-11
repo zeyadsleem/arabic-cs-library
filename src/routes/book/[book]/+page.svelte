@@ -2,6 +2,7 @@
   import { books, bookPath, sectionPath } from '$lib/content.js';
   import { readPosition } from '$lib/reading.js';
   import VideoPlayer from '$lib/VideoPlayer.svelte';
+  import { statusLabel } from '$lib/status.js';
 
   let { data } = $props();
   const { book } = $derived(data);
@@ -56,14 +57,6 @@
     lastRead = position && position.book === book.id ? position : null;
   });
 
-  const statusLabel = (value) =>
-    ({
-      translated: 'مترجم بالكامل',
-      'in-progress': 'قيد الإنجاز',
-      planned: 'قيد الترجمة',
-      blocked: 'غير قابل للترجمة',
-      reference: 'مرجع للقراءة',
-    })[value] || value;
 </script>
 
 <svelte:head>
@@ -93,36 +86,36 @@
 
       <div class="book-facts">
         <div>
-          <span class="book-fact__label">الحالة</span>
+          <span class="book-fact__label">Status (الحالة)</span>
           <span class="book-fact__value">{book.statusText || statusLabel(book.status)}</span>
         </div>
         {#if book.pages}
           <div>
-            <span class="book-fact__label">الصفحات</span>
+            <span class="book-fact__label">Pages (الصفحات)</span>
             <span class="book-fact__value">{book.pages}</span>
           </div>
         {/if}
         {#if sectionCount}
           <div>
-            <span class="book-fact__label">الأقسام</span>
+            <span class="book-fact__label">Sections (الأقسام)</span>
             <span class="book-fact__value">{sectionCount}</span>
           </div>
         {/if}
         {#if stage}
           <div>
-            <span class="book-fact__label">من خارطة التعلّم</span>
+            <span class="book-fact__label">From the learning path (من خارطة التعلّم)</span>
             <span class="book-fact__value">{stage.title}</span>
           </div>
         {/if}
         {#if book.license}
           <div>
-            <span class="book-fact__label">الترخيص</span>
+            <span class="book-fact__label">Licence (الترخيص)</span>
             <span class="book-fact__value">{book.license}</span>
           </div>
         {/if}
         {#if book.languages?.length}
           <div>
-            <span class="book-fact__label">لغات الشيفرة</span>
+            <span class="book-fact__label">Code languages (لغات الشيفرة)</span>
             <span class="book-fact__value">{book.languages.join(' + ')}</span>
           </div>
         {/if}
@@ -130,7 +123,7 @@
 
       {#if prerequisites.length}
         <p class="book-head__author">
-          يُقرأ بعد: {prerequisites.map((item) => item.title).join('، ')}
+          Read after (يُقرأ بعد): {prerequisites.map((item) => item.title).join(', ')}
         </p>
       {/if}
 
@@ -138,7 +131,7 @@
         {#if firstSection && (book.status === 'translated' || book.status === 'in-progress')}
           {#if lastRead?.path}
             <a class="button" href={lastRead.path}>
-              تابع من حيث توقّفت — <bdi>{lastRead.title}</bdi>
+              Continue where you left off (تابع من حيث توقّفت) — <bdi>{lastRead.title}</bdi>
             </a>
             <a
               class="button button--quiet"
@@ -148,7 +141,7 @@
                 firstSection.slug
               )}
             >
-              ابدأ من الأول
+              Start from the beginning (ابدأ من الأول)
             </a>
           {:else}
             <a
@@ -159,7 +152,7 @@
                 firstSection.slug
               )}
             >
-              ابدأ القراءة
+              Start reading (ابدأ القراءة)
             </a>
           {/if}
         {/if}
@@ -170,7 +163,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            الموقع المستقل
+            Standalone site (الموقع المستقل)
           </a>
         {/if}
         {#if book.sourceUrl}
@@ -180,7 +173,7 @@
             target="_blank"
             rel="noopener noreferrer"
           >
-            المصدر الأصلي
+            Original source (المصدر الأصلي)
           </a>
         {/if}
       </div>
@@ -195,7 +188,7 @@
 
       {#if replacement}
         <p class="sheet-note">
-          البديل المتاح للترجمة:
+          Alternative available for translation (البديل المتاح للترجمة):
           <a href={bookPath(replacement.id)}>{replacement.title}</a>
         </p>
       {/if}
@@ -235,7 +228,7 @@
     <aside class="book-aside">
       {#if related.length}
         <section class="aside-card">
-          <h2>من المرحلة نفسها</h2>
+          <h2>From the same stage (من المرحلة نفسها)</h2>
           <ul>
             {#each related as item}
               <li><a href={bookPath(item.id)}>{item.title}</a></li>
@@ -245,27 +238,27 @@
       {/if}
       {#if prerequisites.length || replacement}
         <section class="aside-card">
-          <h2>المسار</h2>
+          <h2>Path (المسار)</h2>
           <ul>
             {#each prerequisites as item}
               <li>
-                قبله: <a href={bookPath(item.id)}>{item.title}</a>
+                Before it (قبله): <a href={bookPath(item.id)}>{item.title}</a>
               </li>
             {/each}
             {#if replacement}
               <li>
-                بديل: <a href={bookPath(replacement.id)}>{replacement.title}</a>
+                Replacement (بديل): <a href={bookPath(replacement.id)}>{replacement.title}</a>
               </li>
             {/if}
           </ul>
         </section>
       {/if}
       <section class="aside-card">
-        <h2>الإسناد</h2>
+        <h2>Attribution (الإسناد)</h2>
         <ul>
           <li>{book.author}</li>
           {#if book.license}<li>{book.license}</li>{/if}
-          <li>ترجمة عربية غير رسمية وغير تجارية.</li>
+          <li dir="ltr">An unofficial, non-commercial Arabic translation (ترجمة عربية غير رسمية وغير تجارية).</li>
         </ul>
       </section>
     </aside>

@@ -3,19 +3,19 @@
 </script>
 
 <svelte:head>
-  <title>الصفحة غير موجودة | المكتبة العربية</title>
+  <title>Page not found (الصفحة غير موجودة) | The Arabic Library</title>
 </svelte:head>
 
 <div class="container page">
-  <h1>لم نجد هذه الصفحة</h1>
-  <p class="page__lead">
-    الرابط الذي فتحته لا يقابل صفحةً في المكتبة. قد يكون الفصل قد نُقل، أو الرابط
-    قديماً.
+  <h1>Page not found (لم نجد هذه الصفحة)</h1>
+  <p class="page__lead" dir="ltr">
+    The link you opened does not match a page in the library (الرابط الذي فتحته لا يقابل صفحةً في المكتبة). The chapter may have moved, or the link
+    may be old (قديماً).
   </p>
   <div class="press-actions">
-    <a class="button" href={withBasePath('/')}>تصفّح الرف</a>
+    <a class="button" href={withBasePath('/')}>Browse the shelf (تصفّح الرف)</a>
     <a class="button button--quiet" href={withBasePath('/search')}>
-      ابحث عن الفصل
+      Search for the chapter (ابحث عن الفصل)
     </a>
   </div>
 </div>

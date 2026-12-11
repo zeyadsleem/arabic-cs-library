@@ -10,7 +10,7 @@ export async function load({ params }) {
   const book = getBook(params.book);
   const glossary = getGlossary(params.book);
   if (!book || !glossary) {
-    throw error(404, 'لا يوجد معجم لهذا الكتاب');
+    throw error(404, 'No glossary for this book (لا يوجد معجم لهذا الكتاب)');
   }
   const terms = glossary.terms.map((term) => {
     const [chapterKey, slug] = String(term.firstPage || '').split('--');

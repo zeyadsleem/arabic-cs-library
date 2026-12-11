@@ -55,13 +55,13 @@
 </script>
 
 <svelte:head>
-  <title>البحث في المكتبة | المكتبة العربية</title>
+  <title>Search the library (البحث في المكتبة) | The Arabic Library</title>
 </svelte:head>
 
 <div class="container search-hero">
-  <h1>البحث في الكتب</h1>
-  <p class="page__lead">
-    ابحث في {searchIndex.sections.length} قسماً داخل كل الكتب المترجمة.
+  <h1>Search the books (البحث في الكتب)</h1>
+  <p class="page__lead" dir="ltr">
+    Search {searchIndex.sections.length} sections across every translated book (ابحث في الأقسام داخل كل الكتب المترجمة).
   </p>
 </div>
 
@@ -73,17 +73,18 @@
     </svg>
     <input
       type="search"
-      placeholder="اكتب كلمة أو عبارة…"
+      dir="ltr"
+      placeholder="Type a word or phrase… (اكتب كلمة أو عبارة…)"
       bind:value={query}
-      aria-label="البحث في المكتبة"
+      aria-label="Search the library (البحث في المكتبة)"
     />
   </form>
 
   {#if query.length >= 2}
-    <p class="search-count">
+    <p class="search-count" dir="ltr">
       {results.length > 0
-        ? `أقرب ${results.length} نتيجة`
-        : 'لا توجد نتائج مطابقة — جرّب كلمةً أقصر أو مرادفاً آخر.'}
+        ? `Closest ${results.length} results (أقرب النتائج)`
+        : 'No matching results — try a shorter word or another synonym (لا توجد نتائج مطابقة).'}
     </p>
 
     <div class="search-results">
@@ -105,10 +106,10 @@
       {/each}
     </div>
   {:else if query.length === 1}
-    <p class="search-count">اكتب حرفين على الأقل للبحث.</p>
+    <p class="search-count">Type at least two characters to search (اكتب حرفين على الأقل للبحث).</p>
   {:else}
-    <p class="search-count">
-      جرّب: «شجرة»، «التعقيد»، «الفهارس»، «الالتزام»، «TLS».
+    <p class="search-count" dir="ltr">
+      Try: "tree", "complexity", "indexes", "consistency", "TLS" (جرّب: «شجرة»، «التعقيد»، «الفهارس»، «الالتزام»، «TLS»).
     </p>
   {/if}
 </div>
