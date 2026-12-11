@@ -16,7 +16,7 @@ The ISA defines the assembly language (تعريف لغة التجميع)
 
 Registers hold data (السجلات تحمل البيانات)
 
-تعرّف كل ISA مجموعة من **registers (السجلات)** الأساسية التي يستخدمها **CPU (المعالج)** للعمل على الـ **data (البيانات)**. بعض الـ registers **general purpose (عامة الغرض)** ويمكنها حمل أي نوع من الـ data، بينما بعضها الآخر **special purpose (خاصة الغرض)** ويحتفظ به الـ compiler عادةً لاستخدامات محددة (مثل **stack pointer (مؤشر المكدّس)**، و**base pointer (مؤشر القاعدة)**). وبينما يمكن القراءة من الـ general purpose registers والكتابة فيها، فإن بعض الـ special purpose registers للقراءة فقط (مثل **instruction pointer (مؤشر التعليمة)**).
+تعرّف كل ISA مجموعة من **registers (السجلات)** الأساسية التي يستخدمها **CPU (وحدة المعالجة المركزية)** للعمل على الـ **data (البيانات)**. بعض الـ registers **general purpose (عامة الغرض)** ويمكنها حمل أي نوع من الـ data، بينما بعضها الآخر **special purpose (خاصة الغرض)** ويحتفظ به الـ compiler عادةً لاستخدامات محددة (مثل **stack pointer (مؤشر المكدّس)**، و**base pointer (مؤشر القاعدة)**). وبينما يمكن القراءة من الـ general purpose registers والكتابة فيها، فإن بعض الـ special purpose registers للقراءة فقط (مثل **instruction pointer (مؤشّر التعليمات)**).
 
 Instructions specify what the CPU can do (التعليمات تحدد ما يمكن للمعالج فعله)
 
