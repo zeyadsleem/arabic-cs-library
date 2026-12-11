@@ -218,7 +218,16 @@ function isNegationPair(a, b) {
   return differs === 1;
 }
 
+// One term written short: int / integer, deploy / deployment, code / codebase.
+function isPrefixPair(a, b) {
+  const [short, long] = a.length <= b.length ? [a, b] : [b, a];
+  if (short.length < 3) return false;
+  if (!long.startsWith(short)) return false;
+  return true;
+}
+
 function isExpansion(a, b) {
+  if (isPrefixPair(a, b)) return true;
   const wordsA = a.split(' ').filter(Boolean);
   const wordsB = b.split(' ').filter(Boolean);
   // One word inside the other's words, in order, and the rest is a modifier.
@@ -270,6 +279,7 @@ function resolvePages(course) {
 
 // ------------------------------------------------------------------ extraction
 
+const BOLD_GLOSS_TEST = /\*\*[^*\n]{1,120}?\s*\(\s*[^()\n]{1,120}?\s*\)/
 const BOLD_GLOSS = /\*\*\s*([^*\n]{1,120}?)\s*\(\s*([^()\n]{1,120}?)\s*\)[.,؛]?\s*\*\*/g;
 const ITALIC_GLOSSES = [/(?<![*\w])\*([^*\n]{1,120}?)\*/g, /(?<![_\w])_([^_\n]{1,120}?)_(?!_)/g];
 const HEADING = /^(#{1,6})\s+(.+?)\s*$/;
@@ -344,6 +354,31 @@ function extractSites(files, withHeadings) {
     }
   }
   return sites;
+}
+
+
+// Reads one line of a page, for the prose pass. Returns null when the file or the
+// line is gone, so a stale example cannot invent a hit.
+function readPage(file) {
+  try {
+    return fs.readFileSync(path.join(root, file), 'utf8').split('\n');
+  } catch {
+    return null;
+  }
+}
+
+// Does this line name the term in English? Whole words, case-insensitive, and
+// every word of the term has to be there: "hash functions" is named by a line
+// that says hash functions, not by one that says hash table.
+function lineNamesTerm(line, english) {
+  const words = english
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]+/g, ' ')
+    .split(' ')
+    .filter((word) => word.length > 1);
+  if (!words.length) return false;
+  const haystack = ` ${line.toLowerCase().replace(/[^a-z0-9 ]+/g, ' ')} `;
+  return words.every((word) => haystack.includes(` ${word}`));
 }
 
 // ------------------------------------------------------------------- analysis
@@ -471,6 +506,45 @@ function analyse(courses) {
     if (record.class === 'page') collisions.push(record);
     else notes.push(record);
   }
+
+  // Second pass over the same-book notes: the two senses can meet in a page's
+  // prose without both being glossed as the same string. aosabook's nosql page
+  // glosses sharding as التجزئة and, twelve lines later, writes
+  // hash functions (دوالّ التجزئة) - the name is inside a compound, so the gloss
+  // map never matched, and a reader met the same word for two things anyway.
+  // For each same-book name, look for the Arabic string on a page that glosses
+  // one term while the line names the other term in English.
+  for (const record of notes) {
+    if (record.class !== 'course') continue;
+    const hits = [];
+    for (const term of record.terms) {
+      const others = record.terms.filter((other) => other.en !== term.en);
+      const pages = [...new Set(term.examples.map((where) => where.split(':')[0]))];
+      const needle = withoutHarakat(term.ar);
+      for (const file of pages) {
+        const lines = readPage(file);
+        if (!lines) continue;
+        for (let i = 0; i < lines.length; i += 1) {
+          if (!withoutHarakat(lines[i]).includes(needle)) continue;
+          // Only a line that glosses something counts: the case worth reporting
+          // is the other sense given the same Arabic name, not a sentence that
+          // happens to use both words. hash functions (دوالّ التجزئة) on the page
+          // that glosses sharding as التجزئة is that case.
+          if (!BOLD_GLOSS_TEST.test(lines[i])) continue;
+          BOLD_GLOSS.lastIndex = 0;
+          for (const other of others) {
+            if (!lineNamesTerm(lines[i], other.en)) continue;
+            hits.push({ file, line: i + 1, term: term.en, other: other.en });
+          }
+        }
+      }
+    }
+    if (hits.length) {
+      record.prose_hits = hits;
+      record.class = 'prose';
+    }
+  }
+  const proseCollisions = notes.filter((record) => record.class === 'prose');
 
   const byWeight = (a, b) => b.samePage.length - a.samePage.length || b.sites - a.sites || a.key.localeCompare(b.key, 'ar');
   collisions.sort(byWeight);
