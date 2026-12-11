@@ -58,7 +58,7 @@ source: https://introtcs.org/
 ملكة إنجلترا، لتتسلّى إلى العرش وتفلت أخيرًا من الاعتقال المنزلي الذي كانت تخضع له طوال الثمانية عشر سنة الماضية.
 وكجزء من هذه المؤامرة المعقّدة، أرسلت رسالةً مشفّرة إلى السير أنتوني بابينغتون.
 
-![/images/introtcs/lec_19_cryptography-1.webp](/images/introtcs/original-encrypted_letter.webp){#maryscottletterfig .margin  }
+![مقتطف من مراسلة مشفّرة بين الملكة ماري والسير بابينغتون](/images/introtcs/original-encrypted_letter.webp){#maryscottletterfig .margin  }
 
 
 استعملت ماري ما يُعرف بـ_شيفرة الاستبدال_ (_substitution cipher_) حيث يُحوَّل كل حرف إلى رمز غامض مختلف (انظر [maryscottletterfig](#maryscottletterfig){.ref}).
@@ -73,7 +73,7 @@ source: https://introtcs.org/
 (وكما الحال في أمور كثيرة، فإنّ هذه المسألة موضوعُ رسمٍ كاريكاتوري في XKCD، انظر [XKCDnavajofig](#XKCDnavajofig){.ref}.)
 
 
-![/images/introtcs/lec_19_cryptography-2.webp](/images/introtcs/original-code_talkers.webp){#XKCDnavajofig .margin  }
+![رسم كاريكاتيري من XKCD عن الأمان الزائف الذي يظنّه المرء من استعمال رموز غير مألوفة](/images/introtcs/original-code_talkers.webp){#XKCDnavajofig .margin  }
 
 
 
@@ -89,7 +89,7 @@ source: https://introtcs.org/
 الترددات (أترى لماذا؟).
 استعمل قادّة الكونفدرالية شيفرة فيجينير بانتظام أثناء الحرب الأهلية، وكانت رسائلهم تُحلَّل خوارزميًّا بشكلٍ روتيني من قِبل ضباط الاتحاد.
 
-![/images/introtcs/lec_19_cryptography-3.webp](/images/introtcs/original-confederate_cipher_disk.webp){#tmplabelfig1 .margin}
+![قرص تشفير استُخدم في الحرب الأهلية الأمريكية لتطبيق شيفرة فيجنير](/images/introtcs/original-confederate_cipher_disk.webp){#tmplabelfig1 .margin}
 
 ![تشفيرٌ كونفدرالي للرسالة: «الجنرال بمبرتون: لا ترجّع نصرًا من هذا الجانب من النهر. أبلغ الجنرال جونستون، إن أمكن، متى تستطيع الهجوم على النقطة نفسها في خطوط العدو. أخبرني أيضًا وسأسعى إلى تشتيت الانتباه. لقد أرسلت بعض الطواقم. أرفق إليك رسالةً من الجنرال جونستون».](/images/introtcs/original-confederate_message.webp ){#tmplabelfig2 .margin}
 
@@ -104,7 +104,7 @@ source: https://introtcs.org/
 على سبيل المثال، تبيّن أنّ انتهاء رسائلهم بعبارة «Heil Hitler» كان مفيدًا إلى حدٍّ كبير.
 
 
-![/images/introtcs/lec_19_cryptography-5.webp](/images/introtcs/original-enigma.webp){#enigmafig .margin  }
+![آلة إنجما: المفتاح هو إعدادات الدوّارات والأسلاك الداخلية، وتتغيّر الحالة الداخلية مع كل حرف، فينتج عن الحرف نفسه حرف مشفّر مختلف في كل مرة](/images/introtcs/original-enigma.webp){#enigmafig .margin  }
 
 وهنا حكايةٌ طريفة: كانت آلة إنجما لا تُسقط أي حرفٍ على نفسه أبدًا.
 في مارس 1941، تسلّمت ميفيس بيتي، وهي محلّلة شفرات في بليتشلي بارك، رسالةً طويلة جدًّا حاولت فكّ تشفيرها.
@@ -145,7 +145,7 @@ $$
 
 سنكتب غالبًا المُدخل الأوّل (أي المفتاح) للتشفير وفكّ التشفير كـ«رأسية سفلى»، ولذلك يمكننا كتابة [eqvalidenc](#eqvalidenc){.eqref} أيضًا على الصورة  $D_k(E_k(x))=x$.
 
-![/images/introtcs/lec_19_cryptography-6.webp](/images/introtcs/original-encryptionvalid.webp){#validencryption .margin}
+![نظام تشفير بمفتاح خاص: خوارزمية تشفير وخوارزمية فكّ، وصلاحيته أن فكّ تشفير النص المشفّر يعيد النص الأصلي](/images/introtcs/original-encryptionvalid.webp){#validencryption .margin}
 
 ::: {.solvedexercise title="طوال النص المشفّر والنص الصريح" #lengthsciphertextplaintext}
 أثبتوا أنّه لكلّ مخطّط تشفير صالح $(E,D)$ بالدالتّين $L,C$، إنّ $C(n) \geq L(n)$ لكلّ $n$.
@@ -250,7 +250,7 @@ $x \mapsto E_k(x)$ يجب أن يكون واحدًا إلى واحد. ومن ث�
 
 
 :::
-![/images/introtcs/lec_19_cryptography-7.webp](/images/introtcs/original-perfectsecrecy.webp){#perfectsecfig .margin  }
+![تمثيل نظام التشفير برسم: رؤوس للنصوص الأصلية والنصوص المشفّرة، وحوافّ موسومة بالمفاتيح، ومنه تُقرأ شروط السرّية التامة](/images/introtcs/original-perfectsecrecy.webp){#perfectsecfig .margin  }
 
 ### Example: Perfect secrecy in the battlefield (مثال: السرّية التامّة في ساحة المعركة)
 
@@ -291,7 +291,7 @@ $$
 وربّما تظنّ أنّ تحقيق مخطّط تشفير يحقّق شرطًا قويًّا كهذا مستحيل، أو على الأقلّ معقّد إلى حدٍّ كبير.
 غير أنّه اتّضح لنا في الحقيقة أنّنا نستطيع الحصول على مخطّط تشفيرٍ سرّي تمامًا بسهولةٍ نسبية.
 
-![/images/introtcs/lec_19_cryptography-8.webp](/images/introtcs/original-onetimepadtwobits.webp){#onetimepadtwofig .margin  }
+![نظام تشفير بسرّية تامة لرسائل ومفاتيح من بتين: رؤوس النصوص الأصلية زرقاء والمشفّرة حمراء، ودرجة كل رأس أربع لأن المفاتيح أربعة](/images/introtcs/original-onetimepadtwobits.webp){#onetimepadtwofig .margin  }
 
 وتصوّرُ لمخطّطٍ كهذا لرسائل بطول بتّتين في [onetimepadtwofig](#onetimepadtwofig){.ref}.
 
@@ -320,7 +320,7 @@ $$
 :::
 
 
-![/images/introtcs/lec_19_cryptography-9.webp](/images/introtcs/original-onetimepad.webp){#onetimepadfig .margin  }
+![لوح المرة الواحدة: تشفير النص الأصلي بمفتاح من الطول نفسه بعملية XOR بتّية](/images/introtcs/original-onetimepad.webp){#onetimepadfig .margin  }
 
 
 > ### { .pause }
@@ -359,10 +359,10 @@ $$
 ومنهم جوليوس روزنبرغ وهاري غولد وكلاوس فوكس وألجر هيس وهاري دكستر وايت وآخرون كثيرون.
 
 
-![/images/introtcs/lec_19_cryptography-10.webp](/images/introtcs/original-genevenona.webp){#genegrabeelfig .margin  }
+![جين غرابيل، التي أسّست برنامج التنصّت الأمريكي على الاتصالات الروسية عام 1943](/images/introtcs/original-genevenona.webp){#genegrabeelfig .margin  }
 
 
-![/images/introtcs/lec_19_cryptography-11.webp](/images/introtcs/original-longkeygraph.webp){#longkeygraphfig .margin  }
+![رسم ثنائي التقسيم لنظام تشفير عدد مفاتيحه أقل من عدد النصوص الأصلية: يقتضي شرط الصلاحية وجود نصّين لهما الجوار نفسه، فيلتبس النصّان المشفّران](/images/introtcs/original-longkeygraph.webp){#longkeygraphfig .margin  }
 
 وللأسف يتبيّن أنّ هذه المفاتيح الطويلة _ضرورية_ للسرّية التامّة:
 
@@ -449,7 +449,7 @@ $$
 اتّضح أنّه إذا وُجدت مولّداتُ شبه عشوائية على النحو الذي تنصّ عليه حدسُ PRG الأمثل، فإنّ هناك مخطّط تشفيرٍ سريٍّ حسابيًّا بمفاتيح أقصر بكثير من النص الصريح.
 والبِناء أدناه معروف بـ[الشفرة التيابعية](https://en.wikipedia.org/wiki/Stream_cipher) (_stream cipher_)، وإن كان ربّما الاسم الأدقّ هو «الوسادة لمرة واحدة منزوعة العشوائية».
 
-![/images/introtcs/lec_19_cryptography-12.webp](/images/introtcs/original-derandonetimepad.webp){#derandonetimepadfig .margin  }
+![شيفرة تدفّق: مولّد شبه عشوائي يوسّع مفتاحًا قصيرًا إلى سلسلة طويلة، ثم يُشفَّر النص بطرحها عليه بعملية XOR](/images/introtcs/original-derandonetimepad.webp){#derandonetimepadfig .margin  }
 
 ويُستعمل على نطاقٍ واسع في العمليّة بمفاتيح بطول عشرات أو مئات البتّات، تحمي تيرابايتاتٍ كثيرة أو حتى بيتابايتات من الاتصال.
 
@@ -644,7 +644,7 @@ $\tfrac{1}{2^n} \cdot \tfrac{2^{2n}}{2^{L(n)}} = 2^{n-L(n)}$.
 ومن هذه النقطة فصاعدًا بدأت سيلتُ من التقدّم في التشفير لم تهدأ حتى يومنا هذا.
 
 
-![/images/introtcs/lec_19_cryptography-13.webp](/images/introtcs/original-rsadhmg.webp){#diffiehellmanmerklegillfig .margin  }
+![صور لميركل وهلمان وديغي مؤسّسي التشفير بالمفتاح العام وتبادل المفاتيح، ولمير ورايفست وأدلمان مكتشفي دالة RSA](/images/introtcs/original-rsadhmg.webp){#diffiehellmanmerklegillfig .margin  }
 
 
 ### Defining public key encryption (تعريف التشفير بالمفتاح العام)
@@ -659,7 +659,7 @@ $\tfrac{1}{2^n} \cdot \tfrac{2^{2n}}{2^{L(n)}} = 2^{n-L(n)}$.
 * _خوارزمية التشفير_ (_encryption algorithm_)، التي نرمّز لها بـ$E$، تأخذ مفتاح التشفير $e$ ونصًّا صريحًا $x$، وتُخرج النص المشفّر $y=E_e(x)$.
 
 
-![/images/introtcs/lec_19_cryptography-14.webp](/images/introtcs/original-publickeyenc.webp){#publickeyencfig .margin  }
+![التشفير بالمفتاح العام: أليس تولّد زوج مفاتيح، تنشر المفتاح العام وتحتفظ بالخاص، فيشفّر لها أيُّ أحد بالمفتاح المنشور ولا يفكّ التشفير إلا صاحب المفتاح الخاص](/images/introtcs/original-publickeyenc.webp){#publickeyencfig .margin  }
 
 * _خوارزمية فكّ التشفير_ (_decryption algorithm_)، التي نرمّز لها بـ$D$، تأخذ مفتاح فكّ التشفير $d$ ونصًّا مشفّرًا $y$، وتُخرج النص الصريح $x=D_d(y)$.
 ونُضيف الآن إلى هذا تعريفًا رسميًا:
