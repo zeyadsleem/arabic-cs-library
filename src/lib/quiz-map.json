@@ -2531,6 +2531,11 @@
     "/book/algorithms-unplugged/ch39_knapsack/index/": "quizzes/algorithms-unplugged-ch39_knapsack--index.json",
     "/book/frontend-architecture/designing/breaking-things-down/": "quizzes/frontend-architecture-designing--breaking-things-down.json",
     "/book/frontend-architecture/designing/the-design-document/": "quizzes/frontend-architecture-designing--the-design-document.json",
-    "/book/frontend-architecture/designing/useful-diagrams/": "quizzes/frontend-architecture-designing--useful-diagrams.json"
+    "/book/frontend-architecture/designing/useful-diagrams/": "quizzes/frontend-architecture-designing--useful-diagrams.json",
+    "/book/algorithms-unplugged/backmatter/index/": "quizzes/algorithms-unplugged-backmatter--index.json",
+    "/book/algorithms-unplugged/ch40_travelling_salesman/index/": "quizzes/algorithms-unplugged-ch40_travelling_salesman--index.json",
+    "/book/algorithms-unplugged/ch41_simulated_annealing/index/": "quizzes/algorithms-unplugged-ch41_simulated_annealing--index.json",
+    "/book/algorithms-unplugged/part3/index/": "quizzes/algorithms-unplugged-part3--index.json",
+    "/book/algorithms-unplugged/part4/index/": "quizzes/algorithms-unplugged-part4--index.json"
   }
 }
