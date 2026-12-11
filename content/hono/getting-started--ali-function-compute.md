@@ -103,7 +103,7 @@ resources:
       timeout: 300
 ```
 
-تعديل `scripts` القسم في `package.json`:
+تعديل `scripts` في `package.json`:
 
 ```json
 {

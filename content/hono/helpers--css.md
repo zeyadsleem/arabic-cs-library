@@ -119,7 +119,7 @@ return c.render(
 )
 ```
 
-أو يمكنك كتابة CSS في `<Style />` مكوّن بـ `css` حرفي.
+أو يمكنك كتابة CSS في مكوّن `<Style />` باستخدام `css` الحرفي.
 
 ```tsx
 export const renderer = jsxRenderer(({ children, title }) => {

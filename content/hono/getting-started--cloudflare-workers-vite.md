@@ -191,7 +191,7 @@ bun run deploy
 }
 ```
 
-لتوليد الأنواع لارتباطاتك (Bindings)، شغّل `cf-typegen` script:
+لتوليد الأنواع لارتباطاتك (Bindings)، شغّل الأمر `cf-typegen` كالتالي:
 
 
 ```sh [npm]
@@ -228,7 +228,7 @@ app.get('/', (c) => {
 ## من جهة العميل
 
 `vite-ssr-components` يتيح لك تحميل سكربتات جانب العميل عبر Vite.
-أضف `Script` مكوّن يشير إلى نقطة دخول عميلك، وتتولى Vite عملية التجميع (bundling) لكل من بيئتي التطوير والإنتاج:
+أضف مكوّن `Script` يشير إلى نقطة دخول عميلك، وتتولى Vite عملية التجميع (bundling) لكل من بيئتي التطوير والإنتاج:
 
 ```tsx
 import { jsxRenderer } from 'hono/jsx-renderer'

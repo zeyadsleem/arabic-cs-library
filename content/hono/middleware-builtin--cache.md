@@ -69,7 +69,7 @@ app.get(
 
 ### <Badge type="info" text="optional" /> `cacheControl`: `string`
 
-سلسلة من التوجيهات لـ `Cache-Control` الترويسة. راجع [وثائق MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control) لمزيد من المعلومات. عند عدم توفير هذا الخيار، لا `Cache-Control` تُضاف الترويسة إلى الطلبات.
+سلسلة من التوجيهات للترويسة `Cache-Control` ثم راجع [وثائق MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control) لمزيد من المعلومات. عند عدم توفير هذا الخيار، لا تُضاف ترويسة `Cache-Control` إلى الطلبات.
 
 ### <Badge type="info" text="optional" /> vary: `string` | `string[]`
 

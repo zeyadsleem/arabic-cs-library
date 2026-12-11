@@ -67,7 +67,7 @@ bun i
 
 ## 2. مرحبًا بالعالم
 
-إذا كنت تستخدم App Router، فحرّر `app/api/[[...route]]/route.ts`. راجع [طرق HTTP المدعومة](https://nextjs.org/docs/app/building-your-application/routing/route-handlers#supported-http-methods) القسم لمزيد من الخيارات.
+إذا كنت تستخدم App Router، فحرّر `app/api/[[...route]]/route.ts`. راجع القسم [طرق HTTP المدعومة](https://nextjs.org/docs/app/building-your-application/routing/route-handlers#supported-http-methods) لمزيد من الخيارات.
 
 ```ts
 import { Hono } from 'hono'

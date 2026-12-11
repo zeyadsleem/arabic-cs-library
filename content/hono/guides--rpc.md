@@ -280,7 +280,7 @@ export const routes = new Hono().get(
 )
 ```
 
-بدلاً من ذلك، يمكنك استخدام توسيع الوحدة (module augmentation) لتوسيع `NotFoundResponse` الواجهة. هذا يسمح `c.notFound()` لإرجاع استجابة مُنمّطة (typed):
+بدلاً من ذلك، يمكنك استخدام توسيع الوحدة (module augmentation) لتوسيع الواجهة `NotFoundResponse` ثم يسمح `c.notFound()` لإرجاع استجابة مُنمّطة (typed):
 
 ```ts
 // server.ts
@@ -471,7 +471,7 @@ const res = await client.api.posts.$post(
 abortController.abort()
 ```
 
-A `RequestInit` الكائن المُعرَّف بواسطة `init` يحظى بأعلى أولوية. يمكن استخدامه لتجاوز الأشياء المحددة بواسطة خيارات أخرى مثل `body | method | headers`.
+A `RequestInit` المُعرَّف بواسطة `init` يحظى بأعلى أولوية. يمكن استخدامه لتجاوز الأشياء المحددة بواسطة خيارات أخرى مثل `body | method | headers`.
 
 ## `$url()`
 
