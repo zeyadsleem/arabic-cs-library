@@ -10771,8 +10771,8 @@
       {
         "en": "relationship",
         "ar": "علاقة",
-        "firstPage": "model-vraag-naar-data--index",
-        "firstSection": "Logical data model (نموذج البيانات المنطقي)"
+        "firstPage": "model-conceptueel--index",
+        "firstSection": "1"
       },
       {
         "en": "row",
@@ -10801,7 +10801,7 @@
       },
       {
         "en": "string",
-        "ar": "سلسلة نصية",
+        "ar": "سلسلة",
         "firstPage": "sql-csv--index",
         "firstSection": "Create schema and table via pgAdmin (إنشاء المخطط والجدول عبر pgAdmin)",
         "note": "the page qualifies the word itself: سلسلة من محرفين"
