@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/methods/p6",
+  "title": "التوابع والوصول غير المباشر عبر المؤشرات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما الذي يجب أن تستقبله الدوال ذات الوسيط المؤشري؟",
+      "options": [
+        "مؤشرًا",
+        "قيمة من النوع نفسه",
+        "نسخة من البنية",
+        "واجهة فارغة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الدوال ذات الوسيط المؤشري يجب أن تستقبل مؤشرًا، فـ ScaleFunc(v, 5) خطأ تصريف."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ استدعاء يصحّ لـ ScaleFunc مع v من النوع Vertex؟",
+      "options": [
+        "ScaleFunc(v.X, 5)",
+        "ScaleFunc(&v, 5)",
+        "ScaleFunc(v, 5)",
+        "ScaleFunc(*v, 5)"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الاستدعاء الصحيح يمرّر المؤشر، أي ScaleFunc(&v, 5)."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تستقبل التوابع ذات المستقبِلات المؤشرية عند الاستدعاء؟",
+      "options": [
+        "مؤشرًا فقط في كل الحالات",
+        "قيمة فقط دون أيّ مؤشر",
+        "قيمة أو مؤشرًا",
+        "واجهة فارغة في كل نداء"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تستقبل التوابع ذات المستقبِلات المؤشرية إما قيمة أو مؤشرًا بوصفه المستقبِل عند استدعائها."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أيّ استدعاء يصحّ للتابع Scale على v؟",
+      "options": [
+        "Scale(5, v)",
+        "ScaleFunc(v, 5)",
+        "v.Scale(&5)",
+        "v.Scale(5)"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "التابع ذو المستقبِل المؤشري يُستدعى v.Scale(5) ويصحّ أيضًا عبر p.Scale(5) حين يكون p مؤشرًا."
+    }
+  ]
+}
