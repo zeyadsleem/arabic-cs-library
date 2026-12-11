@@ -1,0 +1,67 @@
+{
+  "course": "500-lines",
+  "source": "500 Lines or Less (aosabook.org/en/500L)",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "boilerplate",
+      "ar": "شيفرة قالبية",
+      "firstPage": "dagoba--index",
+      "firstSection": ""
+    },
+    {
+      "en": "buffer",
+      "ar": "مخزن مؤقت",
+      "firstPage": "ci--index",
+      "firstSection": ""
+    },
+    {
+      "en": "callbacks",
+      "ar": "دوال استدعاء",
+      "firstPage": "blockcode--index",
+      "firstSection": ""
+    },
+    {
+      "en": "cluster",
+      "ar": "مجموعة خوادم",
+      "firstPage": "cluster--index",
+      "firstSection": ""
+    },
+    {
+      "en": "constant time",
+      "ar": "زمن ثابت",
+      "firstPage": "dagoba--index",
+      "firstSection": ""
+    },
+    {
+      "en": "CORS",
+      "ar": "موارد مصادر",
+      "firstPage": "same-origin-policy--index",
+      "firstSection": ""
+    },
+    {
+      "en": "database",
+      "ar": "قاعدة بيانات",
+      "firstPage": "functionalDB--index",
+      "firstSection": ""
+    },
+    {
+      "en": "IDE",
+      "ar": "بيئة تطوير متكاملة",
+      "firstPage": "blockcode--index",
+      "firstSection": ""
+    },
+    {
+      "en": "permutation",
+      "ar": "هيئة تبادل",
+      "firstPage": "flow-shop--index",
+      "firstSection": ""
+    },
+    {
+      "en": "spaghetti",
+      "ar": "شيفرة متشابكة",
+      "firstPage": "crawler--index",
+      "firstSection": ""
+    }
+  ]
+}
