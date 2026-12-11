@@ -1,6 +1,6 @@
 {
   "id": "crypto-101/public-key-encryption/index",
-  "title": "التشفير بالمفتاح العام",
+  "title": "Public-key encryption (التشفير بالمفتاح العام)",
   "version": 1,
   "questions": [
     {

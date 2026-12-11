@@ -1,5 +1,5 @@
 ---
-title: "الرسائل التي لا تُخزَّن"
+title: "Off-The-Record Messaging (OTR) (الرسائل التي لا تُخزَّن)"
 lang: ar
 source: https://www.crypto101.io/
 ---

@@ -1,5 +1,5 @@
 ---
-title: "الأو الحصري (XOR)"
+title: "Exclusive or (الأو الحصري (XOR))"
 lang: ar
 source: https://www.crypto101.io/
 ---

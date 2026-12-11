@@ -1,5 +1,5 @@
 ---
-title: "المسرد"
+title: "Glossary (المسرد)"
 lang: ar
 source: https://www.crypto101.io/
 ---

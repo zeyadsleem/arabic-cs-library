@@ -1,5 +1,5 @@
 ---
-title: "أنظمة تشفير متكاملة"
+title: "Complete cryptosystems (أنظمة تشفير متكاملة)"
 lang: ar
 source: https://www.crypto101.io/
 ---

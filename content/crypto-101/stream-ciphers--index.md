@@ -1,5 +1,5 @@
 ---
-title: "شيفرات التيار"
+title: "Stream ciphers (شيفرات التيار)"
 lang: ar
 source: https://www.crypto101.io/
 ---

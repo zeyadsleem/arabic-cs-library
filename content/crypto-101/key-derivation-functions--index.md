@@ -1,5 +1,5 @@
 ---
-title: "دوال اشتقاق المفاتيح"
+title: "Key derivation functions (دوال اشتقاق المفاتيح)"
 lang: ar
 source: https://www.crypto101.io/
 ---

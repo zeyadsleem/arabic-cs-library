@@ -1,5 +1,5 @@
 ---
-title: "دوال التجزئة"
+title: "Hash functions (دوال التجزئة)"
 lang: ar
 source: https://www.crypto101.io/
 ---
