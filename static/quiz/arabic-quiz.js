@@ -73,12 +73,22 @@
       return '\u0000B' + (blocks.length - 1) + '\u0000';
     });
     var out = esc(src)
+      // A Latin term inside Arabic prose carries its parentheses as one unit:
+      // the line breaks before "(keyed permutation)" or after it, never between
+      // the parenthesis and its word.
+      .replace(/\(([^()<>]{1,80})\)/g, function (m, inner) {
+        if (!/[A-Za-z]/.test(inner) || /[\u0600-\u06FF]/.test(inner)) return m;
+        return '<span class="aq-unit" dir="ltr">' + m + '</span>';
+      })
       .replace(/`([^`]+)`/g, '<code dir="ltr">$1</code>')
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1<em>$2</em>')
       .replace(/\n{2,}/g, '</p><p>')
       .replace(/\n/g, '<br>');
     out = '<p>' + out + '</p>';
+    // A guillemet belongs to the clause it quotes, so it never starts or ends a
+    // line on its own: a word joiner on its inner side stops the break.
+    out = out.replace(/\u00ab/g, '\u00ab\u2060').replace(/\u00bb/g, '\u2060\u00bb');
     return out.replace(/\u0000B(\d+)\u0000/g, function (_m, i) {
       return blocks[Number(i)];
     });
