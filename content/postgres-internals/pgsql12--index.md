@@ -1402,7 +1402,7 @@ $ pg_recvlogical -d testdb --slot=myslot --start -f -  -o proto_version=1  -o pu
 ... snip ...
 ```
 
-ولأغراض التنقيح أو البحث، تُعدّ إضافة [test_decoding](https://www.postgresql.org/docs/current/test-decoding.html) بديلًا مناسبًا، إذ تفكّ ترميز WAL إلى تنسيق مقروء للبشر.
+ولأغراض تصحيح الأخطاء أو البحث، تُعدّ إضافة [test_decoding](https://www.postgresql.org/docs/current/test-decoding.html) بديلًا مناسبًا، إذ تفكّ ترميز WAL إلى تنسيق مقروء للبشر.
 
 ```bash
 $ # Create a slot using the test_decoding plugin
