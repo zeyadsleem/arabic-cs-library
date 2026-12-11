@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-14
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 14: القواميس"
+title: "النص الكامل للمحاضرة 14: القواميس (Full transcript of lecture 14: Dictionaries)"
 ---
 
 # Full transcript of lecture 14: Dictionaries (النص الكامل للمحاضرة 14: القواميس)

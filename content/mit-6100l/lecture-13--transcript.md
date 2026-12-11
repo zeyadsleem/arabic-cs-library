@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: lecture-13
 slug: transcript
 lang: ar
-title: "النص الكامل للمحاضرة 13: الاستثناءات والتوكيدات"
+title: "النص الكامل للمحاضرة 13: الاستثناءات والتوكيدات (Full transcript of lecture 13: Exceptions and Assertions)"
 ---
 
 # Full transcript of lecture 13: Exceptions, Assertions (النص الكامل للمحاضرة 13: الاستثناءات والتوكيدات)
