@@ -24,7 +24,7 @@ title: "Decoders and Text Generation (المفكّكات وتوليد النص)"
 
 الفرق الجوهري بين نماذج توليد النص (**decoders، المفكّكات**) ونماذج فهم النص (**encoders، المشفّرات**) هو طريقة رؤيتها للمدخل:
 
-**The encoder (المشفّر، مثل BERT)** يستخدم **bidirectional attention (انتباهًا ثنائي الاتجاه)**. فعند تحليل «sat» في «the cat sat on the mat»، يرى كلًا من «the cat» (قبلها) و«on the mat» (بعدها). مثالي لفهم السياق الكامل.
+**The encoder (المشفّر، مثل BERT)** يستخدم **bidirectional attention (الأقنعة ثنائية الاتجاه)**. فعند تحليل «sat» في «the cat sat on the mat»، يرى كلًا من «the cat» (قبلها) و«on the mat» (بعدها). مثالي لفهم السياق الكامل.
 
 **The decoder (المفكّك، مثل GPT)** يستخدم الـ causal attention. فعند توليد «sat»، لا يرى إلا «the cat» التي سبقتها. ولا يستطيع رؤية المستقبل لأن تلك الكلمات لم توجد بعد.
 
@@ -85,7 +85,7 @@ print(f"Vocabulary size: {tokenizer.vocab_size}")
 
 **Autoregressive generation (التوليد الانحداري التلقائي)** مصطلح فخم لفكرة بسيطة: تنبؤ النموذج التالي يعتمد على تنبؤاته السابقة. وتتبع عملية التوليد حلقة خطوة بخطوة:
 
-1. ابدأ بـ**prompt (مطالبة)**
+1. ابدأ بـ**prompt (التوجيه)**
 2. يتنبأ النموذج بـ**probabilities for the next token (احتمالات الرمز التالي)**
 3. تختار الـ decoding strategy token واحدًا من **probability distribution (التوزيع الاحتمالي)**
 4. يُضاف الرمز المختار إلى متتالية المدخل
@@ -306,9 +306,9 @@ beam_output = model.generate(
 
 **Caching (التخزين المؤقت)**: استخدم **KV cache** لتجنّب إعادة حساب الانتباه للرموز السابقة في التوليدات الطويلة. فعّله بـ`model.config.use_cache = True`.
 
-**Batching (الدفعات)**: جمّع الـ prompts المتقاربة في الطول لتعظيم الإنتاجية وتقليل هدر الحشو.
+**Batching (التجميع)**: جمّع الـ prompts المتقاربة في الطول لتعظيم الإنتاجية وتقليل هدر الحشو.
 
-**Mixed precision (الدقة المختلطة)**: استخدم fp16/bf16 لاستدلال أسرع على وحدات GPU الحديثة:
+**Mixed precision (الدقة المختلطة، fp16/bf16)**: استخدم fp16/bf16 لاستدلال أسرع على وحدات GPU الحديثة:
 
 ```python
 model = model.half()  # Convert to fp16

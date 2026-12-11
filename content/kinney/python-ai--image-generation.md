@@ -10,7 +10,7 @@ source: "https://stevekinney.com/courses/python-ai/image-generation"
 > - يوازن **classifier-free guidance (التوجيه بلا مصنّف)** بين الالتزام بالـ **prompts (الأوامر)** والواقعية (اضبط **CFG**)
 > - تقايض الـ **schedulers (المجدولات)** بين السرعة والتفاصيل؛ وعدد الخطوات يتفاعل مع اختيار المجدول
 > - استخدم **valid latent resolutions (دقّات كامنة صالحة، مضاعفات)**، وصُغ **positive/negative prompts (أوامر إيجابية/سلبية)**، واضبط الـ **seeds (البذور)**
-> - حسّن الذاكرة: **efficient attention (انتباه فعّال)**، والـ **slicing (التقطيع)**، وصيغة channels-last، والـ **mixed precision (دقة مختلطة)**
+> - حسّن الذاكرة: **efficient attention (انتباه فعّال)**، والـ **slicing (التقطيع)**، وصيغة channels-last، والـ **mixed precision (الدقة المختلطة، fp16/bf16)**
 
 ## Overview (نظرة عامة)
 
@@ -78,7 +78,7 @@ image
 
 يتكوّن Stable Diffusion من أربعة مكوّنات رئيسية تعمل معًا:
 
-**Text Encoder (المُرمِّز النصي)** وهو CLIP، ويحوّل أمرك إلى **embeddings (تمثيلات متجهية)** تشترط عمل مزيل التشويش. وهو يفهم المعنى الدلالي لكلماتك.
+**Text Encoder (مُرمِّز نصي)** وهو CLIP، ويحوّل أمرك إلى **embeddings (تضمينات)** تشترط عمل مزيل التشويش. وهو يفهم المعنى الدلالي لكلماتك.
 
 **The UNet denoiser (مزيل التشويش UNet)** هو النحّات الذي يتوقّع الضوضاء ويزيلها مرارًا عند كل **diffusion step (خطوة انتشار)**. وهو شبكة عصبية مُدرَّبة على تحويل الضوضاء العشوائية تدريجيًا إلى صور ذات معنى بناءً على التوجيه النصي.
 
@@ -128,7 +128,7 @@ generator = torch.Generator(device).manual_seed(1337)
 # Different seed = different image
 ```
 
-مرّر هذا الـ generator إلى الـ **pipeline (الأنبوب)** للحصول على نتائج متطابقة عبر التشغيلات. واحذف البذرة أو غيّرها للحصول على تنوّع.
+مرّر هذا الـ generator إلى الـ **pipeline (خط الأنابيب)** للحصول على نتائج متطابقة عبر التشغيلات. واحذف البذرة أو غيّرها للحصول على تنوّع.
 
 ## Prompt engineering (هندسة الأوامر)
 
@@ -431,7 +431,7 @@ merged_model = merge_models(
 ## Further reading (قراءات إضافية)
 
 - **Latent diffusion models (نماذج الانتشار الكامن)** (Rombach وآخرون، 2022): [https://arxiv.org/abs/2112.10752](https://arxiv.org/abs/2112.10752)
-- **Classifier-free guidance (التوجيه بلا مصنّف، Ho وSalimans، 2021)**: [https://arxiv.org/abs/2207.12598](https://arxiv.org/abs/2207.12598)
+- **Classifier-free guidance (التوجيه بلا مصنّف)**: [https://arxiv.org/abs/2207.12598](https://arxiv.org/abs/2207.12598)
 - Stable Diffusion XL: [https://arxiv.org/abs/2307.01952](https://arxiv.org/abs/2307.01952)
 - Diffusers — توليد الصور من النص: [https://huggingface.co/docs/diffusers/main/en/using-diffusers/conditional_image_generation](https://huggingface.co/docs/diffusers/main/en/using-diffusers/conditional_image_generation)
 - Diffusers — المجدولات: [https://huggingface.co/docs/diffusers/main/en/using-diffusers/schedulers](https://huggingface.co/docs/diffusers/main/en/using-diffusers/schedulers)

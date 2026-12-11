@@ -7,7 +7,7 @@ title: "Quick Checklists — Pipelines, Attention, Generation (قوائم تحق
 - اختر الـ task و**model ID (معرّف النموذج)**؛ وثبّت **revision (إصدارًا)** لأجل **reproducibility (قابلية إعادة الإنتاج)**.
 - انقل الحساب إلى GPU إن توفّر؛ وفكّر في 8-bit/4-bit عند حدود الذاكرة.
 - **Batch inputs (تجميع المدخلات)** وفعّل **fast tokenizers (المُرمِّزات السريعة)**.
-- اضبط **truncation (الاقتصاص)** و**padding (الحشو)** و**max length (الطول الأقصى)** بما يلائم المهمة.
+- اضبط **truncation (البتر)** و**padding (الحشو)** و**max length (الطول الأقصى)** بما يلائم المهمة.
 - سجّل اسم النموذج والـ revision والـ **seeds (البذور)** و**decoding parameters (معاملات فك الترميز)** لأغراض التدقيق.
 
 ## Attention sanity checks (فحوص سلامة الانتباه)
@@ -20,6 +20,6 @@ title: "Quick Checklists — Pipelines, Attention, Generation (قوائم تحق
 ## Text generation defaults (الإعدادات الافتراضية لتوليد النص)
 
 - **Deterministic baseline (خط أساس حتمي)**: greedy أو **low-temperature beam (beam منخفض الحرارة)** (2–4 **beams (شُعب)**).
-- إبداع متوازن: top-p من 0.9 إلى 0.95، و**temperature (درجة الحرارة)** من 0.7 إلى 0.9.
+- إبداع متوازن: top-p من 0.9 إلى 0.95، و**temperature (الحرارة)** من 0.7 إلى 0.9.
 - تقليل الـ loops: **repetition penalty (عقوبة تكرار)** صغيرة أو no-repeat n-gram من 2 إلى 3.
 - استخدم **stop sequences (متتاليات إيقاف)** و**max tokens (عدد رموز أقصى)** مناسبين للمهمة.
