@@ -234,9 +234,9 @@ add    $0x2,%eax
 <tr><th>الـ instruction</th><th>الترجمة</th></tr>
 </thead>
 <tbody>
-<tr><td><code>push S</code></td><td><pre><code>sub $0x8, %rsp
+<tr><td><code>push S</code></td><td><p>تدفع نسخة من S إلى قمة المكدّس. مكافئ لـ:</p><pre><code>sub $0x8, %rsp
 mov S, (%rsp)</code></pre></td></tr>
-<tr><td><code>pop D</code></td><td><pre><code>mov (%rsp), D
+<tr><td><code>pop D</code></td><td><p>تسحب العنصر الأعلى من المكدّس وتضعه في الموقع D. مكافئ لـ:</p><pre><code>mov (%rsp), D
 add $0x8, %rsp</code></pre></td></tr>
 </tbody>
 </table>
@@ -1165,11 +1165,11 @@ int sumUp(int n){
 <tr><th>الـ instruction</th><th>الترجمة</th></tr>
 </thead>
 <tbody>
-<tr><td><code>leaveq</code></td><td><pre><code>mov %rbp, %rsp
+<tr><td><code>leaveq</code></td><td><p>يهيّئ المكدّس لمغادرة الدالة. مكافئ لـ:</p><pre><code>mov %rbp, %rsp
 pop %rbp</code></pre></td></tr>
-<tr><td><code>callq addr &lt;fname&gt;</code></td><td><pre><code>push %rip
+<tr><td><code>callq addr &lt;fname&gt;</code></td><td><p>تنقل الـ frame النشط إلى الدالة المستدعاة. مكافئ لـ:</p><pre><code>push %rip
 mov addr, %rip</code></pre></td></tr>
-<tr><td><code>retq</code></td><td><pre><code>pop %rip</code></pre></td></tr>
+<tr><td><code>retq</code></td><td><p>تعيد الـ frame النشط إلى الدالة المستدعِية. مكافئ لـ:</p><pre><code>pop %rip</code></pre></td></tr>
 </tbody>
 </table>
 

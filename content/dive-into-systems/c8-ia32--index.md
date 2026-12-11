@@ -220,9 +220,9 @@ add    $0x2,%eax
 <tr><th>الـ instruction</th><th>الترجمة</th></tr>
 </thead>
 <tbody>
-<tr><td><code>push S</code></td><td><pre><code>sub $4, %esp
+<tr><td><code>push S</code></td><td><p>تدفع نسخة من <code>S</code> إلى قمة المكدّس. مكافئ لـ:</p><pre><code>sub $4, %esp
 mov S, (%esp)</code></pre></td></tr>
-<tr><td><code>pop D</code></td><td><pre><code>mov (%esp), D
+<tr><td><code>pop D</code></td><td><p>تسحب العنصر الأعلى من المكدّس وتضعه في الموقع <code>D</code>. مكافئ لـ:</p><pre><code>mov (%esp), D
 add $4, %esp</code></pre></td></tr>
 </tbody>
 </table>
@@ -696,7 +696,7 @@ int getSmallest(int x, int y) {
 
 <table id="StandardGotoIf32">
 <thead>
-<tr><th>C if-statement</th><th>Compiler’s equivalent goto form</th></tr>
+<tr><th>عبارة C <code>if</code></th><th>صيغة <code>goto</code> المكافئة لدى المصرّف</th></tr>
 </thead>
 <tbody>
 <tr><td><pre><code>if (condition) {
@@ -1113,11 +1113,11 @@ int sumUp(int n){
 <tr><th>الـ instruction</th><th>الترجمة</th></tr>
 </thead>
 <tbody>
-<tr><td><code>leave</code></td><td><pre><code>mov %ebp, %esp
+<tr><td><code>leave</code></td><td><p>يهيّئ المكدّس لمغادرة الدالة. مكافئ لـ:</p><pre><code>mov %ebp, %esp
 pop %ebp</code></pre></td></tr>
-<tr><td><code>call addr &lt;fname&gt;</code></td><td><pre><code>push %eip
+<tr><td><code>call addr &lt;fname&gt;</code></td><td><p>تنقل الـ frame النشط إلى الدالة المستدعاة. مكافئ لـ:</p><pre><code>push %eip
 mov addr, %eip</code></pre></td></tr>
-<tr><td><code>ret</code></td><td><pre><code>pop %eip</code></pre></td></tr>
+<tr><td><code>ret</code></td><td><p>تعيد الـ frame النشط إلى الدالة المستدعِية. مكافئ لـ:</p><pre><code>pop %eip</code></pre></td></tr>
 </tbody>
 </table>
 
