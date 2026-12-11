@@ -59,7 +59,7 @@ source: https://introtcs.org/
 أي إنّ الدالة المنطقية $F$ تنتمي إلى $\mathbf{NP}$ إذا كان $F$ من الشكل الذي، على مدخل سلسلة $x$، تكون $F(x)=1$ إذا وفقط إذا وُجدت سلسلة «حلّ» $w$ بحيث يحقّق الزوج $(x,w)$ شرطًا يمكن التحقّق منه في وقت متعدد الحدود.
 وبصياغة رسمية، يُعرَّف $\mathbf{NP}$ على النحو التالي:
 
-![/images/introtcs/lec_13_Cook_Levin-1.webp](/images/introtcs/original-NPdefinitionfig.webp){#NPdeffigfig .margin  }
+![الصنف NP يقابل المسائل التي يمكن التحقّق من حلولها بكفاءة: دالة تُخرج 1 إذا وُجد حلّ بطول كثير الحدود يمكن لخوارزمية تحقّق منه بزمن كثير الحدود](/images/introtcs/original-NPdefinitionfig.webp){#NPdeffigfig .margin  }
 
 ::: {.definition title="NP" #NP-def}
 نقول إنّ $F:\{0,1\}^* \rightarrow \{0,1\}$ تنتمي إلى $\mathbf{NP}$ إذا وُجد عدد صحيح $a>0$ ودالة $V:\{0,1\}^* \rightarrow \{0,1\}$ بحيث $V\in \mathbf{P}$ ولكلّ $x\in \{0,1\}^n$،
@@ -283,7 +283,7 @@ $$\mathbf{P} \subseteq \mathbf{NP} \subseteq \mathbf{EXP}\;.$$
 والبتّ في ما إذا كان $\mathbf{P}=\mathbf{NP}$ أم لا معروف بـ [مسألة $\mathbf{P}$ مقابل $\mathbf{NP}$](https://en.wikipedia.org/wiki/P_versus_NP_problem).
 وقد [قُدِّمت](http://www.claymath.org/millennium-problems/p-vs-np-problem) جائزة بمليون دولار لحلّ هذه المسألة، وكُتب عنها [كتاب شعبي](https://www.amazon.com/dp/B00BKZYGUY)، ويخرج كلّ عام بحثٌ جديد يدّعي برهان $\mathbf{P}=\mathbf{NP}$ أو $\mathbf{P}\neq\mathbf{NP}$، ليبتلعه الفحص النقدي في النهاية.
 
-![/images/introtcs/lec_13_Cook_Levin-2.webp](/images/introtcs/original-PNPscenarios.webp){#PNPscenariosfig .margin  }
+![العالم لو كان P≠NP والعالم لو كان P=NP: في الأول تكون المسائل الكاملة في NP منفصلة عن P، وتوجد مسائل بينهما بحسب مبرهنة لادنر](/images/introtcs/original-PNPscenarios.webp){#PNPscenariosfig .margin  }
 
 ومن أغرب الغموضات في الحساب أنّ الناس لاحظوا «قانونًا تجريبيًّا للصفر والواحد» أو «ثنائية» معيّنة في التعقيد الحاسوبي للمسائل الطبيعيّة، بالمعنى أنّ كثيرًا من المسائل الطبيعيّة إمّا تنتمي إلى $\mathbf{P}$ (وكثيرًا ما في $TIME(O(n))$ أو $TIME(O(n^2))$)، وإمّا أنّها $NP$-صعبة.
 وهذا مرتبطٌ بالواقعة أنّه بالنسبة لمعظم المسائل الطبيعيّة، أفضل خوارزمية معروفة هي إمّا أُسّية أو متعدّدة الحدود، مع وجود أمثلة ليست قليلة يكون فيها أفضل زمن تشغيل بعض التعقيد الوسيط الغريب مثل $2^{2^{\sqrt{\log n}}}$.
@@ -292,7 +292,7 @@ $$\mathbf{P} \subseteq \mathbf{NP} \subseteq \mathbf{EXP}\;.$$
 
 
 
-![/images/introtcs/lec_13_Cook_Levin-3.webp](/images/introtcs/original-PNPmap.webp){#complexitymapfig .margin  }
+![رسم تقريبي لحالة المسائل في الزمن الأُسّي: الألوان الأغمق زمن تشغيل أطول، والدائرة في الوسط هي مسائل P، ومن حولها NP والمسائل الكاملة فيها](/images/introtcs/original-PNPmap.webp){#complexitymapfig .margin  }
 
 
 
@@ -428,7 +428,7 @@ $$
 
 
 
-![/images/introtcs/lec_13_Cook_Levin-4.webp](/images/introtcs/original-nandsatto3nandreduction.webp){#nandsattothreenandfig  }
+![شيفرة بايثون تختزل مسألة NANDSAT إلى صيغة 3NAND: برنامج xor5 بخمسة متغيّرات و16 سطرًا يصير صيغة بـ24 متغيّرًا و20 بندًا](/images/introtcs/original-nandsatto3nandreduction.webp){#nandsattothreenandfig  }
 
 
 ::: {.proof #proof-threenand-thm data-ref="threenand-thm"}
@@ -503,7 +503,7 @@ $$
 :::
 
 
-![/images/introtcs/lec_13_Cook_Levin-5.webp](/images/introtcs/original-indsetfromnandsat.webp){#indsetfromnandsatfig   }
+![مسألة مجموعة مستقلة ناتجة عن سلسلة الاختزالات من NANDSAT إلى 3NAND ثم 3SAT ثم ISAT، بدءًا من برنامج xor5](/images/introtcs/original-indsetfromnandsat.webp){#indsetfromnandsatfig   }
 
 
 
@@ -518,7 +518,7 @@ $$
 
 
 
-![/images/introtcs/lec_13_Cook_Levin-6.webp](/images/introtcs/original-inclusion_npc.webp){#npcinclusionfig }
+![نظنّ أنّ P≠NP وأنّ كل المسائل الكاملة في NP خارج P، لكن لا يمكن أن تكون بعضها في P وبعضها خارجها: إمّا تكون كلها في P أو لا تكون أيّ منها](/images/introtcs/original-inclusion_npc.webp){#npcinclusionfig }
 
 > ### { .recap }
 * كثير من المسائل التي لا نعرف لها خوارزميات تعمل في وقت متعدد الحدود هي $NP$-كاملة، وهذا يعني أنّ إيجاد خوارزمية تعمل في وقت متعدد الحدود لأحدها سيستلزم خوارزمية من هذا النوع _لكلّ_ها.
