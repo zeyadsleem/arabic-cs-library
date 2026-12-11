@@ -57,10 +57,10 @@
       "difficulty": 1,
       "prompt": "أي محرر تستخدمه الدورة؟",
       "options": [
-        "محرر Emacs",
-        "محرر Vim",
-        "محرر PyCharm",
-        "Visual Studio Code"
+        "محرر Emacs المعروف بمفاتيح اختصاره",
+        "محرر Vim الذي يعمل داخل الطرفية",
+        "محرر PyCharm المتخصص في بايثون",
+        "محرر Visual Studio Code"
       ],
       "answer": [
         "3"
