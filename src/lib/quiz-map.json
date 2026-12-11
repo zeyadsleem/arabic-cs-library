@@ -323,6 +323,8 @@
     "/book/db-design/chapter-5/index/": "quizzes/db-design-chapter-5--index.json",
     "/book/db-design/chapter-6/index/": "quizzes/db-design-chapter-6--index.json",
     "/book/db-design/chapter-7/index/": "quizzes/db-design-chapter-7--index.json",
+    "/book/db-design/chapter-8/index/": "quizzes/db-design-chapter-8--index.json",
+    "/book/db-design/chapter-9/index/": "quizzes/db-design-chapter-9--index.json",
     "/book/discrete-math/ch_counting/index/": "quizzes/discrete-math-ch_counting--index.json",
     "/book/discrete-math/ch_counting/seccomb-proofs/": "quizzes/discrete-math-ch_counting--seccomb-proofs.json",
     "/book/discrete-math/ch_counting/seccount-conc/": "quizzes/discrete-math-ch_counting--seccount-conc.json",
