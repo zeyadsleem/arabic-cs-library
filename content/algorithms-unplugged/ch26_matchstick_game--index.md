@@ -1,10 +1,10 @@
 ---
-title: "استراتيجيات الفوز في لعبة أعواد الثقاب"
+title: "Winning Strategies for a Matchstick Game (استراتيجيات الفوز في لعبة أعواد الثقاب)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 26: استراتيجيات الفوز في لعبة أعواد الثقاب
+# Chapter 26: Winning Strategies for a Matchstick Game (الفصل 26: استراتيجيات الفوز في لعبة أعواد الثقاب)
 
 **Jochen Könemann**
 

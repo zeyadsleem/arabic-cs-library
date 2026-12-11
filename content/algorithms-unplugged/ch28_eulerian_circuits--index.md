@@ -1,10 +1,10 @@
 ---
-title: "الدورات الأويلرية"
+title: "Eulerian Circuits (الدورات الأويلرية)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 28: الدورات الأويلرية
+# Chapter 28: Eulerian Circuits (الفصل 28: الدورات الأويلرية)
 
 **Michael Behrisch وAmin Coja-Oghlan وPeter Liske**
 

@@ -1,10 +1,10 @@
 ---
-title: "التدفقات العظمى — نحو الملعب في ساعة الذروة"
+title: "Maximum Flows – Towards the Stadium During Rush Hour (التدفقات العظمى — نحو الملعب في ساعة الذروة)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 34: التدفقات العظمى — نحو الملعب في ساعة الذروة
+# Chapter 34: Maximum Flows – Towards the Stadium During Rush Hour (الفصل 34: التدفقات العظمى — نحو الملعب في ساعة الذروة)
 
 **Robert Görke, Steffen Mecke, and Dorothea Wagner**
 

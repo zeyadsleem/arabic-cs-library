@@ -1,10 +1,10 @@
 ---
-title: "مسألة حقيبة الظهر"
+title: "The Knapsack Problem (مسألة حقيبة الظهر)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 39: مسألة حقيبة الظهر
+# Chapter 39: The Knapsack Problem (الفصل 39: مسألة حقيبة الظهر)
 
 **Rene Beier and Berthold Vöcking**
 

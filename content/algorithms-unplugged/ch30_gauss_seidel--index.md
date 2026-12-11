@@ -1,10 +1,10 @@
 ---
-title: "طريقة Gauß–Seidel التكرارية لحل المسائل الفيزيائية"
+title: "Gauß–Seidel Iterative Method for the Computation of Physical Problems (طريقة Gauß–Seidel التكرارية لحل المسائل الفيزيائية)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 30: طريقة Gauß–Seidel التكرارية لحل المسائل الفيزيائية
+# Chapter 30: Gauß–Seidel Iterative Method for the Computation of Physical Problems (الفصل 30: طريقة Gauß–Seidel التكرارية لحل المسائل الفيزيائية)
 
 **Christoph Freundl and Ulrich Rüde**
 

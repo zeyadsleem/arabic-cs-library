@@ -1,10 +1,10 @@
 ---
-title: "أشجار الامتداد الدنيا (أحيانًا يثمر الجشع . . .)"
+title: "Minimum Spanning Trees – Sometimes Greed Pays Off (أشجار الامتداد الدنيا (أحيانًا يثمر الجشع . . .))"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 33: أشجار الامتداد الدنيا (أحيانًا يثمر الجشع . . .)
+# Chapter 33: Minimum Spanning Trees – Sometimes Greed Pays Off (الفصل 33: أشجار الامتداد الدنيا (أحيانًا يثمر الجشع . . .))
 
 **Katharina Skutella and Martin Skutella**
 

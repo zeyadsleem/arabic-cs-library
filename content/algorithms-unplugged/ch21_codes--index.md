@@ -1,10 +1,10 @@
 ---
-title: "الشيفرات — حماية البيانات من الأخطاء والفقد"
+title: "Codes – Protecting Data Against Errors and Loss (الشيفرات — حماية البيانات من الأخطاء والفقد)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 21: الشيفرات — حماية البيانات من الأخطاء والفقد
+# Chapter 21: Codes – Protecting Data Against Errors and Loss (الفصل 21: الشيفرات — حماية البيانات من الأخطاء والفقد)
 
 **Michael Mitzenmacher**
 

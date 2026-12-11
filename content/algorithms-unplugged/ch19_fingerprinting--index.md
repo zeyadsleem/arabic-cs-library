@@ -1,10 +1,10 @@
 ---
-title: "البصمات"
+title: "Fingerprinting (البصمات)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 19: البصمات
+# Chapter 19: Fingerprinting (الفصل 19: البصمات)
 
 **Martin Dietzfelbinger**
 

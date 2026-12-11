@@ -1,10 +1,10 @@
 ---
-title: "الخوارزميات الفورية — ما قيمة معرفة المستقبل؟"
+title: "Online Algorithms – What Is It Worth to Know the Future? (الخوارزميات الفورية — ما قيمة معرفة المستقبل؟)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 37: الخوارزميات الفورية — ما قيمة معرفة المستقبل؟
+# Chapter 37: Online Algorithms – What Is It Worth to Know the Future? (الفصل 37: الخوارزميات الفورية — ما قيمة معرفة المستقبل؟)
 
 **Susanne Albers and Swen Schmelzer**
 

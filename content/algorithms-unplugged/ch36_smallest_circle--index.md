@@ -1,10 +1,10 @@
 ---
-title: "أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟"
+title: "The Smallest Enclosing Circle – A Contribution to Democracy from Switzerland? (أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 36: أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟
+# Chapter 36: The Smallest Enclosing Circle – A Contribution to Democracy from Switzerland? (الفصل 36: أصغر دائرة محيطة — مساهمة من سويسرا في الديمقراطية؟)
 
 **Emo Welzl**
 

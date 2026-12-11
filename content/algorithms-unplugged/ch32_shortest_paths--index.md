@@ -1,10 +1,10 @@
 ---
-title: "أقصر المسارات"
+title: "Shortest Paths (أقصر المسارات)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 32: أقصر المسارات
+# Chapter 32: Shortest Paths (الفصل 32: أقصر المسارات)
 
 **Peter Sanders and Johannes Singler**
 

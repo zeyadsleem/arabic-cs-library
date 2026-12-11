@@ -1,10 +1,10 @@
 ---
-title: "جدولة الدوريات والبطولات الرياضية"
+title: "Scheduling of Tournaments or Sports Leagues (جدولة الدوريات والبطولات الرياضية)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 27: جدولة الدوريات والبطولات الرياضية
+# Chapter 27: Scheduling of Tournaments or Sports Leagues (الفصل 27: جدولة الدوريات والبطولات الرياضية)
 
 **Sigrid Knust**
 

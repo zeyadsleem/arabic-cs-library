@@ -1,10 +1,10 @@
 ---
-title: "الأعداد العشوائية — كيف نصنع العشوائية في الحواسيب؟"
+title: "Random Numbers – How Can We Create Randomness in Computers? (الأعداد العشوائية — كيف نصنع العشوائية في الحواسيب؟)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 25: الأعداد العشوائية — كيف نصنع العشوائية في الحواسيب؟
+# Chapter 25: Random Numbers – How Can We Create Randomness in Computers? (الفصل 25: الأعداد العشوائية — كيف نصنع العشوائية في الحواسيب؟)
 
 **Bruno Müller-Clostermann and Tim Jonischkat**
 

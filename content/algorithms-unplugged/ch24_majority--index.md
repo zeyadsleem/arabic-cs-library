@@ -1,10 +1,10 @@
 ---
-title: "الأغلبية — من يُنتخب ممثلًا للصف؟"
+title: "Majority – Who Gets Elected Class Rep? (الأغلبية — من يُنتخب ممثلًا للصف؟)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 24: الأغلبية — من يُنتخب ممثلًا للصف؟
+# Chapter 24: Majority – Who Gets Elected Class Rep? (الفصل 24: الأغلبية — من يُنتخب ممثلًا للصف؟)
 
 **Thomas Erlebach**
 

@@ -1,10 +1,10 @@
 ---
-title: "التعبئة في الصناديق أو «كيف أُدخل أشيائي إلى الصناديق؟»"
+title: "Bin Packing – How Do I Get My Stuff into the Boxes (التعبئة في الصناديق أو «كيف أُدخل أشيائي إلى الصناديق؟»)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 38: التعبئة في الصناديق أو «كيف أُدخل أشيائي إلى الصناديق؟»
+# Chapter 38: Bin Packing – How Do I Get My Stuff into the Boxes (الفصل 38: التعبئة في الصناديق أو «كيف أُدخل أشيائي إلى الصناديق؟»)
 
 **Joachim Gehweiler and Friedhelm Meyer auf der Heide**
 

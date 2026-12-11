@@ -1,10 +1,10 @@
 ---
-title: "دوائر عالية السرعة"
+title: "High-Speed Circles (دوائر عالية السرعة)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 29: دوائر عالية السرعة
+# Chapter 29: High-Speed Circles (الفصل 29: دوائر عالية السرعة)
 
 **Dominik Sibbing and Leif Kobbelt**
 

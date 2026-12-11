@@ -1,10 +1,10 @@
 ---
-title: "وسيط الزواج"
+title: "Marriage Broker (وسيط الزواج)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 35: وسيط الزواج
+# Chapter 35: Marriage Broker (الفصل 35: وسيط الزواج)
 
 **Volker Claus, Volker Diekert, and Holger Petersen**
 

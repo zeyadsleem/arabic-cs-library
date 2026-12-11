@@ -1,10 +1,10 @@
 ---
-title: "مسألة البائع المتجول"
+title: "The Travelling Salesman Problem (مسألة البائع المتجول)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 40: مسألة البائع المتجول
+# Chapter 40: The Travelling Salesman Problem (الفصل 40: مسألة البائع المتجول)
 
 **Stefan Näher**
 

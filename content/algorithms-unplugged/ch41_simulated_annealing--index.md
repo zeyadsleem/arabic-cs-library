@@ -1,10 +1,10 @@
 ---
-title: "التلدين المحاكى"
+title: "Simulated Annealing (التلدين المحاكى)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 41: التلدين المحاكى
+# Chapter 41: Simulated Annealing (الفصل 41: التلدين المحاكى)
 
 **Peter Rossmanith**
 
