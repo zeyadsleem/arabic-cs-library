@@ -1,0 +1,71 @@
+{
+  "id": "go-tour/moretypes/p27",
+  "title": "تهانينا!",
+  "version": 1,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا أُنجز في هذه الصفحة؟",
+      "options": [
+        "أنهيت وحدة methods",
+        "ثبّتت الجولة محليًّا",
+        "أنهيت درس moretypes",
+        "أنهيت الجولة كلها"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الصفحة تقول إنك أنهيت هذا الدرس، أي درس moretypes."
+    },
+    {
+      "id": "q2",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الخياران اللذان تذكرهما الصفحة؟",
+      "options": [
+        "إعادة الدرس من أوله أو حذفه",
+        "تثبيت الجولة أو إلغاء تثبيتها",
+        "فتح ساحة التجارب أو إغلاقها",
+        "قائمة الوحدات أو الدرس التالي"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يمكنك العودة إلى قائمة الوحدات لتعرف ما ستتعلّمه بعد ذلك، أو المتابعة إلى الدرس التالي."
+    },
+    {
+      "id": "q3",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أيّ وحدة تنتهي بهذه الصفحة؟",
+      "options": [
+        "moretypes",
+        "basics في كل الحالات",
+        "methods في الدرس التالي",
+        "generics في الوحدة السابقة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "هذه آخر صفحة في وحدة moretypes، وتأتي بعد تمرين إغلاق فيبوناتشي."
+    },
+    {
+      "id": "q4",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الوحدة التالية بعد moretypes؟",
+      "options": [
+        "flowcontrol",
+        "methods",
+        "welcome",
+        "concurrency"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "ترتيب الوحدات بعد moretypes هو methods، ثم generics، ثم concurrency."
+    }
+  ]
+}
