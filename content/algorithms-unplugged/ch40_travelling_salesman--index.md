@@ -1,10 +1,10 @@
 ---
-title: "مسألة البائع المتجول"
+title: "The Travelling Salesman Problem (مسألة البائع المتجول)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 40: مسألة البائع المتجول
+# Chapter 40: The Travelling Salesman Problem (الفصل 40: مسألة البائع المتجول)
 
 **Stefan Näher**
 
@@ -179,7 +179,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 - وفي أسوأ الحالات يبقى حلّ مسألة البائع المتجول صعبًا ويتطلّب عددًا أُسّيًّا من خطوات الحساب.
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 1. Wikipedia: Travelling Salesman Problem
    http://en.wikipedia.org/wiki/Travelling_Salesman_Problem

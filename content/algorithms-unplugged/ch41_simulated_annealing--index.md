@@ -1,10 +1,10 @@
 ---
-title: "التلدين المحاكى"
+title: "Simulated Annealing (التلدين المحاكى)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 41: التلدين المحاكى
+# Chapter 41: Simulated Annealing (الفصل 41: التلدين المحاكى)
 
 **Peter Rossmanith**
 
@@ -108,7 +108,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 الشكل 41.5. أوراق التمارين تخرج من آلة الطباعة. والحوافّ غير متحاذية. ويرجّها مرجّح الورق، فنحصل في النهاية على كومة ورق متحاذية تمامًا
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 قُدّم التلدين المحاكى في هذا الفصل بصورة مبسّطة. ومع أنك تستطيع أن تحقّق نتائج جيدة باستخدام الطريقة كما عُرضت، فهناك تفاصيل كثيرة يؤدي مراعاتها إلى نتائج أفضل بكثير. ومدخل التلدين المحاكى في ويكيبيديا نقطة بداية جيدة للتعلّم أكثر (http://en.wikipedia.org/wiki/Simulated_annealing). وكتب التلدين المحاكى المدرسية متخصّصة غالبًا أكثر مما يناسب القارئ العادي. وللتعلّم أكثر يمكنك الرجوع إلى كتاب يضمّ، إلى جانب التلدين المحاكى، طرقًا أخرى مثيرة للاهتمام لحلّ المسائل الصعبة: Juraj Hromkovič. Algorithmics for Hard Problems (Introduction to Combinatorial Optimization, Randomization, Approximation, and Heuristics). Springer, Heidelberg, 2nd edition, 2002.
 

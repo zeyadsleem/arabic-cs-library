@@ -1,10 +1,10 @@
 ---
-title: "الدورات الأويلرية"
+title: "Eulerian Circuits (الدورات الأويلرية)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 28: الدورات الأويلرية
+# Chapter 28: Eulerian Circuits (الفصل 28: الدورات الأويلرية)
 
 **Michael Behrisch وAmin Coja-Oghlan وPeter Liske**
 
@@ -121,7 +121,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 وهكذا، فإن التعامل مع الدورات الأويلرية لا يتيح فقط جولة دائرية عبر الأضلاع والعُقد، بل يقود أيضًا من حاملٍ لطيف (بابا نويل) إلى آخر (ساعي البريد).
 
-## قراءات إضافية
+## Further Reading (قراءات إضافية)
 
 1. http://en.wikipedia.org/wiki/Seven_Bridges_of_Koenigsberg
    يشرح هذا المقال من ويكيبيديا كل شيء عن نقطة انطلاق هذه المسألة بوصفها مسألة «سياحية» طرحها Euler قبل أكثر من 270 عامًا.

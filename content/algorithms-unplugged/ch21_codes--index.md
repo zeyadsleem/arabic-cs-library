@@ -1,10 +1,10 @@
 ---
-title: "الشيفرات — حماية البيانات من الأخطاء والفقد"
+title: "Codes – Protecting Data Against Errors and Loss (الشيفرات — حماية البيانات من الأخطاء والفقد)"
 lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# الفصل 21: الشيفرات — حماية البيانات من الأخطاء والفقد
+# Chapter 21: Codes – Protecting Data Against Errors and Loss (الفصل 21: الشيفرات — حماية البيانات من الأخطاء والفقد)
 
 **Michael Mitzenmacher**
 
@@ -236,6 +236,6 @@ XOR هنا وXOR هناك، ويختفي عنق الزجاجة! والسحر أ�
 2. كتاب Information Theory, Inference, and Learning Algorithms، لـDavid MacKay، Cambridge University Press، 2003. وتتوفر نسخة منه أيضًا على الإنترنت على http://www.inference.phy.cam.ac.uk/mackay/itila/book.html
 3. كتاب Modern Coding Theory لـTom Richardson وRüdiger Urbanke، صادر عن Cambridge University Press عام 2008.
 
-## شكر وتقدير
+## Acknowledgements (شكر وتقدير)
 
 يتلقّى المؤلف دعمًا من منحة مقدَّمة من مؤسسة العلوم الوطنية الأمريكية (NSF) رقم CCF-0915922.
