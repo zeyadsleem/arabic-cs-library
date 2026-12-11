@@ -40365,9 +40365,10 @@
       },
       {
         "en": "output",
-        "ar": "مخرج",
+        "ar": "المخرج",
         "firstPage": "lecture-01--notes",
-        "firstSection": "lecture 01 · notes"
+        "firstSection": "lecture 01 · notes",
+        "note": "two sites and the row say المخرج; the one الإخراج site is the minority"
       },
       {
         "en": "outputs",
