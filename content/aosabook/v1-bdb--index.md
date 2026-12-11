@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v1/bdb.html
 ---
 
-المعمارية المصادر المفتوحة (المجلد الأول)Berkeley DB
-
-# The Architecture of Open Source Applications (Volume 1) Berkeley DB (هندسة تطبيقات البرمجيات مفتوحة المصدر (المجلد الأول) Berkeley DB)
-
 Margo Seltzer و Keith Bostic
 
 إذا استمتعتُ بهذه الكتب، فقد تستمتع أيضًا بـ [Software Design by Example in Python](https://third-bit.com/sdxpy/) و [Software Design by Example in JavaScript](https://third-bit.com/sdxjs/).

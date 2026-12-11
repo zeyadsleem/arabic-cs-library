@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/puppet.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2)Puppet
-
-# The Architecture of Open Source Applications (Volume 2) Puppet (معمارية تطبيقات المصادر المفتوحة (المجلد 2) Puppet)
-
 Luke Kanies
 
 إن استمتعت بهذه الكتب، فربما يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

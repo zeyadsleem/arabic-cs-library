@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/ironlang.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)بيئة تشغيل اللغات الديناميكية ولغات Iron
-
-# The Architecture of Open Source Applications (Volume 2) The Dynamic Language Runtime and the Iron Languages (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) بيئة تشغيل اللغات الديناميكية ولغات Iron)
-
 Jeff Hardy
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في بايثون (Software Design by Example in Python)](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في جافاسكربت (Software Design by Example in JavaScript)](https://third-bit.com/sdxjs/).

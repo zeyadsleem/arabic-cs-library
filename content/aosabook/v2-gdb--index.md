@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/gdb.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)GDB
-
-# The Architecture of Open Source Applications (Volume 2) GDB (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) GDB)
-
 Stan Shebs
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

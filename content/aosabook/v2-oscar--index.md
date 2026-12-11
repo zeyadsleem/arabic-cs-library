@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/oscar.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)OSCAR
-
-# The Architecture of Open Source Applications (Volume 2) OSCAR (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) OSCAR)
-
 جينيفر روتان
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

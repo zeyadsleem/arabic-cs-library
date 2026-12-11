@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/ffreleng.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)هندسة إصدارات Firefox
-
-# The Architecture of Open Source Applications (Volume 2) Firefox Release Engineering (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) هندسة إصدارات Firefox)
-
 Chris AtLee و Lukas Blakk و John O'Duinn و Armen Zambrano Gasparian
 
 إذا استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

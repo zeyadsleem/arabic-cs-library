@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v1/socialcalc.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)SocialCalc
-
-# The Architecture of Open Source Applications (Volume 1) SocialCalc (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) SocialCalc)
-
 Audrey Tang
 
 إذا استمتعتُ بهذه الكتب، فقد تستمتع أيضًا بـ [Software Design by Example in Python](https://third-bit.com/sdxpy/) و [Software Design by Example in JavaScript](https://third-bit.com/sdxjs/).

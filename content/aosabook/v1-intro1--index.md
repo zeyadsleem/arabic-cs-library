@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v1/intro1.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)مقدمة
-
-# The Architecture of Open Source Applications (Volume 1) Introduction (معمارية تطبيقات المصادر المفتوحة، المجلد الأول: مقدمة)
-
 Amy Brown وGreg Wilson
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في بايثون (Software Design by Example in Python)](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في جافاسكربت (Software Design by Example in JavaScript)](https://third-bit.com/sdxjs/).

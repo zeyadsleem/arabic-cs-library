@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/matplotlib.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)matplotlib
-
-# The Architecture of Open Source Applications (Volume 2) matplotlib (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) matplotlib)
-
 John Hunter و Michael Droettboom
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

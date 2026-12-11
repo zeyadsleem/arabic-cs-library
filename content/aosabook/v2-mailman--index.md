@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/mailman.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)GNU Mailman
-
-# The Architecture of Open Source Applications (Volume 2) GNU Mailman (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) GNU Mailman)
-
 Barry Warsaw
 
 إذا استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

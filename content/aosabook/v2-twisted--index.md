@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/twisted.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2)Twisted
-
-# The Architecture of Open Source Applications (Volume 2) Twisted (معمارية تطبيقات المصادر المفتوحة (المجلد 2) Twisted)
-
 Jessica McKellar
 
 إذا استمتعت بهذه الكتب، فربما يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

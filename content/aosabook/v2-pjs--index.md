@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/pjs.html
 ---
 
-بنية تطبيقات البرمجيات مفتوحة المصدر (المجلد الثاني)Processing.js
-
-# The Architecture of Open Source Applications (Volume 2) Processing.js (بنية تطبيقات البرمجيات مفتوحة المصدر (المجلد الثاني) Processing.js)
-
 Mike Kamermans
 
 إن كنت تستمتع بهذه الكتب، فقد يعجبك أيضًا [Software Design by Example in Python](https://third-bit.com/sdxpy/) و[Software Design by Example in JavaScript](https://third-bit.com/sdxjs/).

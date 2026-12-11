@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/zeromq.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)ZeroMQ
-
-# The Architecture of Open Source Applications (Volume 2) ZeroMQ (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) ZeroMQ)
-
 Martin Süstrik
 
 إن كنت تستمتع بهذه الكتب، فقد يعجبك أيضًا [تصميم البرمجيات بالأمثلة في Python](https://third-bit.com/sdxpy/) و[تصميم البرمجيات بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

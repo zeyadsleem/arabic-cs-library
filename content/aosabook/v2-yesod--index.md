@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/yesod.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2)Yesod
-
-# The Architecture of Open Source Applications (Volume 2) Yesod (معمارية تطبيقات المصادر المفتوحة (المجلد 2) Yesod)
-
 مايكل سنويمان
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في بايثون (Software Design by Example in Python)](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في جافاسكربت (Software Design by Example in JavaScript)](https://third-bit.com/sdxjs/).

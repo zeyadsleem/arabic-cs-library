@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/gpsd.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الثاني)GPSD
-
-# The Architecture of Open Source Applications (Volume 2) GPSD (معمارية تطبيقات المصادر المفتوحة (المجلد الثاني) GPSD)
-
 Eric Raymond
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

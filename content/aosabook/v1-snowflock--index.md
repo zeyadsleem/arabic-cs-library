@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v1/snowflock.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)SnowFlock
-
-# The Architecture of Open Source Applications (Volume 1) SnowFlock (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) SnowFlock)
-
 Roy Bryant و Andrés Lagar-Cavilla
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في بايثون (Software Design by Example in Python)](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في جافاسكربت (Software Design by Example in JavaScript)](https://third-bit.com/sdxjs/).

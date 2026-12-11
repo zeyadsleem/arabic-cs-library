@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v1/telepathy.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Telepathy
-
-# The Architecture of Open Source Applications (Volume 1) Telepathy (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Telepathy)
-
 Danielle Madeley
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [Software Design by Example in Python](https://third-bit.com/sdxpy/) و[Software Design by Example in JavaScript](https://third-bit.com/sdxjs/).

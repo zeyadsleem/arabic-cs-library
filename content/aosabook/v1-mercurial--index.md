@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v1/mercurial.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)Mercurial
-
-# The Architecture of Open Source Applications (Volume 1) Mercurial (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) Mercurial)
-
 Dirkjan Ochtman
 
 إذا استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

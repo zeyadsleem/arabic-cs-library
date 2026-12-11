@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v1/vistrails.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد الأول)VisTrails
-
-# The Architecture of Open Source Applications (Volume 1) VisTrails (معمارية تطبيقات المصادر المفتوحة (المجلد الأول) VisTrails)
-
 Juliana Freire وDavid Koop وEmanuele Santos وCarlos Scheidegger وClaudio Silva وHuy T. Vo
 
 إذا استمتعت بهذه الكتب، فقد يعجبك أيضًا [التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).

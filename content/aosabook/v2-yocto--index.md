@@ -4,10 +4,6 @@ lang: ar
 source: https://aosabook.org/en/v2/yocto.html
 ---
 
-معمارية تطبيقات المصادر المفتوحة (المجلد 2)Yocto Project
-
-# The Architecture of Open Source Applications (Volume 2) The Yocto Project (معمارية تطبيقات المصادر المفتوحة (المجلد 2) Yocto Project)
-
 Elizabeth Flanagan
 
 إذا استمتعت بهذه الكتب، فقد تستمتع أيضًا بـ[التصميم البرمجي بالأمثلة في Python](https://third-bit.com/sdxpy/) و[التصميم البرمجي بالأمثلة في JavaScript](https://third-bit.com/sdxjs/).
