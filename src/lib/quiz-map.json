@@ -2667,6 +2667,12 @@
     "/book/patterns-dev/vanilla/bundle-splitting/": "quizzes/patterns-dev-vanilla--bundle-splitting.json",
     "/book/patterns-dev/vanilla/preload/": "quizzes/patterns-dev-vanilla--preload.json",
     "/book/patterns-dev/vanilla/prpl/": "quizzes/patterns-dev-vanilla--prpl.json",
-    "/book/patterns-dev/vanilla/tree-shaking/": "quizzes/patterns-dev-vanilla--tree-shaking.json"
+    "/book/patterns-dev/vanilla/tree-shaking/": "quizzes/patterns-dev-vanilla--tree-shaking.json",
+    "/book/ocaml-manual/ch32/index/": "quizzes/ocaml-manual-ch32--index.json",
+    "/book/ocaml-manual/ch33/index/": "quizzes/ocaml-manual-ch33--index.json",
+    "/book/ocaml-manual/ch34/index/": "quizzes/ocaml-manual-ch34--index.json",
+    "/book/ocaml-manual/ch35/index/": "quizzes/ocaml-manual-ch35--index.json",
+    "/book/ocaml-manual/ch36/index/": "quizzes/ocaml-manual-ch36--index.json",
+    "/book/ocaml-manual/ch37/index/": "quizzes/ocaml-manual-ch37--index.json"
   }
 }

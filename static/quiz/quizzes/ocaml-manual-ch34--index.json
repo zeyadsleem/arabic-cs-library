@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch34/index",
+  "title": "34 The runtime_events library (مكتبة runtime_events)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا توفّر مكتبة runtime_events؟",
+      "options": [
+        "أدوات لتحليل وسائط سطر الأوامر",
+        "واجهة لقراءة التتبّع والمقاييس",
+        "دوال للتعابير النمطية على السلاسل",
+        "طبقة تحميل دينامي للملحقات"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«توفّر مكتبة runtime_events واجهة برمجية لاستهلاك معلومات تتبّع زمن التشغيل ومقاييسه»"
+    },
+    {
+      "id": "compile",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الخيار اللازم عند ترجمة الوحدات المستعملة للمكتبة؟",
+      "options": [
+        "-I +unix دون غيره",
+        "-I +str مع str.cma",
+        "-I +runtime_events",
+        "-ppx مع compiler-libs"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«ويجب أيضًا ترجمة وحدات الترجمة التي تستعمل مكتبة runtime_events بالخيار -I +runtime_events»"
+    },
+    {
+      "id": "unix-dep",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مكتبة أخرى تُربط معها عند البناء؟",
+      "options": [
+        "مكتبة unix",
+        "مكتبة str",
+        "مكتبة threads",
+        "مكتبة dynlink"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«ocamlc -I +runtime_events other options unix.cma runtime_events.cma other files»"
+    },
+    {
+      "id": "module",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما اسم وحدة المكتبة؟",
+      "options": [
+        "Runtime_core",
+        "Events_runtime",
+        "Tracing_runtime",
+        "Runtime_events"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«الوحدة Runtime_events: نظام التتبّع»"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "ocaml-manual/ch37/index",
+  "title": "37 Recently removed or moved libraries (Graphics, Bigarray, Num, LablTk) (المكتبات المُزالة أو المنقولة حديثًا (Graphics وBigarray وNum وLablTk))",
+  "version": 1,
+  "questions": [
+    {
+      "id": "graphics",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تُوزَّع مكتبة graphics منذ 4.09؟",
+      "options": [
+        "كحزمة خارجية عبر opam",
+        "داخل المكتبة القياسية مباشرة",
+        "مع المترجم دون حاجة إلى تثبيت",
+        "كجزء من حزمة compiler-libs"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«منذ OCaml 4.09، تُوزَّع مكتبة graphics على هيئة حزمة خارجية»"
+    },
+    {
+      "id": "bigarray",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا حدث لمكتبة bigarray؟",
+      "options": [
+        "حُذفت من التوزيعة نهائياً",
+        "نُقلت إلى حزمة خارجية على opam",
+        "أُدمجت في المكتبة القياسية",
+        "أصبحت جزءاً من مكتبة unix"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«بدءًا من OCaml 4.07، أُدمجت مكتبة bigarray في المكتبة القياسية لـ OCaml»"
+    },
+    {
+      "id": "which",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي مكتبة من هذه الأربع تُوثَّق الآن في المكتبة القياسية؟",
+      "options": [
+        "Graphics",
+        "Bigarray",
+        "Num",
+        "LablTk"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«ومكتبة أصبحت الآن جزءًا من المكتبة القياسية لـ OCaml وتُوثَّق فيها (Bigarray)»"
+    },
+    {
+      "id": "install",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تثبّت graphics إن كنت تستعمل opam؟",
+      "options": [
+        "بإعادة بناء المترجم من المصدر",
+        "بتفعيل خيار في ملف الإعداد",
+        "بإضافة المكتبة إلى Stdlib يدوياً",
+        "بالأمر opam install graphics"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«وإذا كنت تستعمل مدير الحزم opam، فينبغي أن تثبّت حزمة graphics المقابلة: opam install graphics»"
+    }
+  ]
+}
