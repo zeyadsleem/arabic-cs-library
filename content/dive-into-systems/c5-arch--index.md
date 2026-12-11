@@ -399,7 +399,7 @@ CARRY OUT:  A AND B                       # 1 when both A and B are 1
 
 #### RS Latch (مزلاج RS) {#_rs_latch}
 
-المزلاج (latch) دائرة رقمية تخزّن (أو تتذكر) قيمة من بتّة واحدة. ومن الأمثلة **مزلاج إعادة الضبط والضبط** (reset-set latch أو RS latch). وله مدخلان S وR ومخرج واحد Q، وهو أيضاً القيمة المخزّنة في المزلاج. وقد يُخرج مزلاج RS إضافةً إلى ذلك NOT(Q)، أي نفي القيمة المخزّنة. ويعرض [الشكل 1](#Figrslatch) دائرة مزلاج RS لـ storage بتّة واحدة.
+المزلاج (latch) دائرة رقمية تخزّن (أو تتذكر) قيمة من بتّة واحدة. ومن الأمثلة **reset-set latch (مزلاج إعادة الضبط والضبط)** أو RS latch. وله مدخلان S وR ومخرج واحد Q، وهو أيضاً القيمة المخزّنة في المزلاج. وقد يُخرج مزلاج RS إضافةً إلى ذلك NOT(Q)، أي نفي القيمة المخزّنة. ويعرض [الشكل 1](#Figrslatch) دائرة مزلاج RS لـ storage بتّة واحدة.
 
 ![مزلاج RS لـ storage بتّة واحدة](https://diveintosystems.org/images/dive-into-systems/c5-arch-0-rslatch.webp){#Figrslatch} الشكل 1. تخزّن دائرة مزلاج RS قيمة من بتّة واحدة.
 
@@ -582,11 +582,11 @@ if( (x + 8) != 0 ) {
 
 تذكّر أن [تخطيط خطوط الأنابيب](https://diveintosystems.org/book/C5-Arch/pipelining.html#_pipelining_making_the_cpu_faster) يحسّن أداء الـ processor بتداخل تنفيذ instructions متعددة. وقد وصفنا في [مناقشتنا السابقة](https://diveintosystems.org/book/C5-Arch/pipelining.html#_pipelining_making_the_cpu_faster) عن تخطيط خطوط الأنابيب خط أنابيب بسيطاً من أربع مراحل بالمراحل الأساسية: الجلب (F) والفك (D) والتنفيذ (E) والكتابة الخلفية (W). وفي مناقشتنا التالية، ننظر أيضاً في مرحلة خامسة هي الـ memory (M) التي تمثّل وصولاً إلى memory الـ data. وبالتالي يتألف خط الأنابيب الخماسي لدينا من المراحل التالية:
 
-- **الجلب (F):** قراءة instruction من الـ memory (يشير إليها عدّاد البرنامج).
-- **الفك (D):** قراءة registers المصدر وضبط منطق التحكم.
-- **التنفيذ (E):** تنفيذ الـ instruction.
+- **fetch (الجلب) (F):** قراءة instruction من الـ memory (يشير إليها عدّاد البرنامج).
+- **decode (الفك) (D):** قراءة registers المصدر وضبط منطق التحكم.
+- **execute (التنفيذ) (E):** تنفيذ الـ instruction.
 - **الـ memory (M):** القراءة من memory الـ data أو الكتابة فيها.
-- **الكتابة الخلفية (W):** storage نتيجة في سجل وجهة.
+- **write back (الكتابة الخلفية) (W):** storage نتيجة في سجل وجهة.
 
 تذكّر أن المصرّف يحوّل أسطر الـ code إلى سلسلة من instructions code الآلة لينفّذها الـ processor. وassembly language صورة مقروءة بشرياً من code الآلة. ويعرض المقتطف التالي سلسلة من instructions لغة تجميع مختلقة:
 
