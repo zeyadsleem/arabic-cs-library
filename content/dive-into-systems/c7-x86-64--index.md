@@ -2375,7 +2375,7 @@ $ echo $?
 ### References (المراجع)
 
 1. Mohit Kumar. [ثغرة حرجة في Skype تتيح للقراصنة execution code خبيثة عن بُعد](https://thehackernews.com/2017/06/skype-crash-bug.html). 2017.
-2. Tamir Zahavi-Brunner. [CVE-2017-13253: تجاوز المخزن المؤقت في خدمات Android DRM متعددة](https://blog.zimperium.com/cve-2017-13253-buffer-overflow-multiple-android-drm-services/). 2018.
+2. Tamir Zahavi-Brunner. [CVE-<span dir="ltr">2017-13253</span>: تجاوز المخزن المؤقت في خدمات Android DRM متعددة](https://blog.zimperium.com/cve-2017-13253-buffer-overflow-multiple-android-drm-services/). 2018.
 3. Tom Spring. [Google ترقّع خطأ متصفح 'بالغ الخطورة'](https://threatpost.com/google-patches-high-severity-browser-bug/128661/). 2017.
 4. Christopher Kelty. [دودة موريس](https://limn.it/articles/the-morris-worm/) Limn Magazine، العدد 1: Systemic Risk. 2011.
 5. David Auerbach. [حروب الدردشة: Microsoft ضد AOL](https://nplusonemag.com/issue-19/essays/chat-wars/) NplusOne Magazine، العدد 19. ربيع 2014.

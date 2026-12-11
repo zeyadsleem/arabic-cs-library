@@ -1166,7 +1166,7 @@ $$ \begin{align*} \text{'table IO cost'} = \text{max_IO_cost} + \text{indexCorre
 
 $$ \begin{align*} \text{max_IO_cost} = N_{\text{page}} \times \text{random_page_cost} \end{align*} $$
 
-وباستخدام $N_{\text{page}} = 45$ من المعادلة (3-2):
+وباستخدام $N_{\text{page}} = 45$ من المعادلة (<span dir="ltr">3-2</span>):
 
 $$ \begin{align} \text{max_IO_cost} = 45 \times 4.0 = 180.0 \tag{3-10} \end{align} $$
 
@@ -1180,9 +1180,9 @@ $$ \begin{align} \text{min_IO_cost} = 1 \times 4.0 + (\mathrm{ceil}(0.024 \times
 
 تُناقَش $\text{indexCorrelation}$ بالتفصيل في التالي. وفي هذا المثال، الارتباط هو:
 
-$$ \begin{align} \text{indexCorrelation} = 1.0 \tag{3-12} \end{align} $$
+$$ \begin{align} \text{indexCorrelation} = 1.0 \tag{<span dir="ltr">3-12</span>} \end{align} $$
 
-وبناءً على ذلك، وفقًا للمعادلات (3-10) و(3-11) و(3-12):
+وبناءً على ذلك، وفقًا للمعادلات (<span dir="ltr">3-10</span>) و(<span dir="ltr">3-11</span>) و(3-12):
 
 $$ \begin{align} \text{'table IO cost'} = 180.0 + 1.0^2 \times (5.0 - 180.0) = 5.0 \tag{3-13} \end{align} $$
 
@@ -1274,7 +1274,7 @@ testdb=# SELECT * FROM tbl_corr WHERE col_rand BETWEEN 2 AND 4;
 
 ### 3.2.2.3. Total Cost (الكلفة الإجمالية)
 
-بناءً على المعادلتين (3-5) و(3-14)، تُحسَب الكلفة الإجمالية كما يلي:
+بناءً على المعادلتين (<span dir="ltr">3-5</span>) و(<span dir="ltr">3-14</span>)، تُحسَب الكلفة الإجمالية كما يلي:
 
 $$ \begin{align} \text{'total cost'} = 0.285 + 13.2 = 13.485 \tag{3-15} \end{align} $$
 
@@ -1334,7 +1334,7 @@ $$ \begin{align*} \text{'start-up cost'} = C + \text{comparison_cost} \times N_{
 
 حيث:
 
-- $C$ هي الكلفة الإجمالية للعملية السابقة (في هذه الحالة، مسح الفهرس). ووفقًا للمعادلة (3-15)، فهي $13.485$.
+- $C$ هي الكلفة الإجمالية للعملية السابقة (في هذه الحالة، مسح الفهرس). ووفقًا للمعادلة (<span dir="ltr">3-15</span>)، فهي $13.485$.
 - $N_{\text{sort}}$ هو عدد الصفوف الواجب فرزها، وهو $240$.
 - $\text{comparison_cost}$ تُعرَّف بأنها $2 \times \text{cpu_operator_cost}$.
 
@@ -3262,7 +3262,7 @@ testdb=# SELECT var_pop(x) FROM d;
 
 #### 3.4.2.2.1. One-Pass Variance Calculation (Versions 11 or earlier) (حساب التباين بمرور واحد (الإصدارات 11 أو أقدم))
 
-يتطلب التنفيذ الساذج لصيغة التباين (3-18) مرورين على البيانات: الأول لحساب المتوسط والثاني لحساب مجموع مربعات الفروق.
+يتطلب التنفيذ الساذج لصيغة التباين (<span dir="ltr">3-18</span>) مرورين على البيانات: الأول لحساب المتوسط والثاني لحساب مجموع مربعات الفروق.
 
 ولتحسين ذلك، يمكن اختصار الحساب إلى مرور واحد باستخدام الصيغة التالية:
 

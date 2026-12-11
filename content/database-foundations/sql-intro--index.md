@@ -50,7 +50,7 @@ source: https://df.webontwerp.ucll.be/EN/SQL_intro/
 
 وبالمثل، يُحدَّد كل محاضر تحديدًا فريدًا برمز يتكوّن من "u" متبوعة بسبعة أرقام، مثل "u0012047" (المعروف أيضًا بـ Jan Van Hee). لذا فإن `char(8)` هو نوع البيانات البديهي لذلك.
 
-ولتخزين لغة المقرر، يصلح نوع البيانات هذا أيضًا. ففي الواقع، يمكن تمثيل أي لغة برموز ISO 639-1 ([https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)). الهولندية ("nl") والإنجليزية ("en") والفرنسية ("fr")... وبالتالي فإن `char(2)` خيار جيد.
+ولتخزين لغة المقرر، يصلح نوع البيانات هذا أيضًا. ففي الواقع، يمكن تمثيل أي لغة برموز ISO <span dir="ltr">639-1</span> ([https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)). الهولندية ("nl") والإنجليزية ("en") والفرنسية ("fr")... وبالتالي فإن `char(2)` خيار جيد.
 
 ### varchar()
 

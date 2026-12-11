@@ -131,7 +131,7 @@ source: "https://stevekinney.com/courses/full-stack-typescript/validating-zod-sc
 
 - يجب أن يكون نصًا
 - يجب أن يبدأ بـ `#`
-- ثم أن يحتوي 3 أو 6 أرقام سداسية عشرية صالحة (0-9، A-F)
+- ثم أن يحتوي 3 أو 6 أرقام سداسية عشرية صالحة (<span dir="ltr">0-9</span>، A-F)
 
 1. إذا فشل، أظهر خطأً: «Invalid hex color.»
 2. اختبر بنصوص صالحة/غير صالحة («#FFFFFF»، «#abc»، «#1234567»، «123456»).

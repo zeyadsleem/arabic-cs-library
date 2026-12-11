@@ -85,8 +85,8 @@ source: https://diveintosystems.org/book/C11-MemHierarchy/index.html
 | الجهاز | السعة | زمن الـ access التقريبي | نوع RAM |
 | --- | --- | --- | --- |
 | السجل | 4 - 8 bytes | < 1 نانوثانية | SRAM |
-| processor cache | 1 - 32 megabytes | 5 نانوثانية | SRAM |
-| main memory | 4 - 64 gigabytes | 100 نانوثانية | DRAM |
+| processor cache | <span dir="ltr">1 - 32</span> megabytes | 5 نانوثانية | SRAM |
+| main memory | <span dir="ltr">4 - 64</span> gigabytes | 100 نانوثانية | DRAM |
 
 {#TabPrimaryStorage}
 

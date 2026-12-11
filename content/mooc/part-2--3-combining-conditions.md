@@ -166,7 +166,7 @@ You're not a nephew of any character I know of.
 النقاط   | الدرجة
 :--:|:----:
 < 0 |  مستحيل!
-0-49 | راسب
+<span dir="ltr">0-49</span> | راسب
 50-59 | 1
 60-69 | 2
 70-79 | 3

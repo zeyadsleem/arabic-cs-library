@@ -2764,7 +2764,7 @@ Exception java.lang.ArrayStoreException
 
 ### 10.7.2. Further Reading (قراءات إضافية) {#further-reading}
 
-- *Types and Programming Languages* بقلم Benjamin C. Pierce، الفصول 1-14، 22.
+- *Types and Programming Languages* بقلم Benjamin C. Pierce، الفصول <span dir="ltr">1-14</span>، 22.
 - *Modern Compiler Implementation* (بلغة Java أو ML) بقلم Andrew W. Appel، الفصول 1-5.
 - *Automata and Computability* بقلم Dexter C. Kozen، الفصول 1-27.
 - يتضمن *Real World OCaml* [فصلًا عن واجهة OCaml الأمامية](https://dev.realworldocaml.org/compiler-frontend.html).

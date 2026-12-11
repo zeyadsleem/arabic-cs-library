@@ -978,16 +978,16 @@ SELECT DATEDIFF(day, HireDate, ‘Nov 30 1995’) FROM Employees
 | جزء التاريخ | الاختصار | القيم |
 | --- | --- | --- |
 | السنة | yy | <span dir="ltr">1753-9999</span> |
-| ربع السنة | qq | 1-4 |
-| الشهر | mm | 1-12 |
-| يوم من السنة | dy | 1-366 |
-| اليوم | dd | 1-31 |
-| الأسبوع | wk | 1-53 |
-| يوم الأسبوع | dw | 1-7 (Sun.-Sat.) |
-| الساعة | hh | 0-23 |
-| الدقيقة | mi | 0-59 |
-| الثانية | ss | 0-59 |
-| جزء الألف من الثانية | ms | 0-999 |
+| ربع السنة | qq | <span dir="ltr">1-4</span> |
+| الشهر | mm | <span dir="ltr">1-12</span> |
+| يوم من السنة | dy | <span dir="ltr">1-366</span> |
+| اليوم | dd | <span dir="ltr">1-31</span> |
+| الأسبوع | wk | <span dir="ltr">1-53</span> |
+| يوم الأسبوع | dw | <span dir="ltr">1-7</span> (Sun.-Sat.) |
+| الساعة | hh | <span dir="ltr">0-23</span> |
+| الدقيقة | mi | <span dir="ltr">0-59</span> |
+| الثانية | ss | <span dir="ltr">0-59</span> |
+| جزء الألف من الثانية | ms | <span dir="ltr">0-999</span> |
 
 الجدول 16.5. اختصارات أجزاء التاريخ وقيمها.
 

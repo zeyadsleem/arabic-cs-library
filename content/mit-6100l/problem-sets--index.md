@@ -111,7 +111,7 @@ lang: ar
 
 إرسال. لديك عدد غير محدود من التسليمات المتبقية.
 
-### Microquizzes are in the last 20-45 minutes of specific lectures outlined in the calendar. What happens if you cannot make it to a microquiz? (تُعقد الاختبارات المصغرة في آخر <span dir="ltr"><span dir="ltr">20–45</span></span> دقيقة من محاضرات محددة في الجدول. ماذا يحدث إذا لم تستطع حضور اختبار مصغر؟)
+### Microquizzes are in the last <span dir="ltr">20-45</span> minutes of specific lectures outlined in the calendar. What happens if you cannot make it to a microquiz? (تُعقد الاختبارات المصغرة في آخر <span dir="ltr"><span dir="ltr">20–45</span></span> دقيقة من محاضرات محددة في الجدول. ماذا يحدث إذا لم تستطع حضور اختبار مصغر؟)
 
 - تراسل `S^3` بالبريد وتنشر في المنتدى لترتيب اختبار بديل **conflict microquiz (لتعارض الموعد)**.
 - لا تُعقد اختبارات بديلة، لكن تُستبعد أدنى درجة اختبار.

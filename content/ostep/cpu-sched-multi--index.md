@@ -225,7 +225,7 @@ CPU 1   B  D  B  D  D  D  D  D  A  D  A  D  ...
 
 > [SHW11] «A Primer on Memory Consistency and Cache Coherence» لـ Daniel J. Sorin وMark D. Hill وDavid A. Wood. Synthesis Lectures in Computer Architecture. Morgan and Claypool Publishers، مايو 2011. نظرة عامة مرجعية على تماسك الذاكرة والتخزين المؤقت متعدد المعالجات. قراءة لازمة لمن يحب أن يعرف أكثر مما ينبغي عن موضوع معيّن.
 
-> [SA96] «Earliest Eligible Virtual Deadline First: A Flexible and Accurate Mechanism for Proportional Share Resource Allocation» لـ Ion Stoica وHussein Abdel-Wahab. تقرير تقني TR-95-22، جامعة Old Dominion، 1996. تقرير تقني عن فكرة الجدولة الرائعة هذه، من Ion Stoica، وهو الآن أستاذ في جامعة كاليفورنيا في بركلي وخبير عالمي في الشبكات والأنظمة الموزّعة وأشياء أخرى كثيرة.
+> [SA96] «Earliest Eligible Virtual Deadline First: A Flexible and Accurate Mechanism for Proportional Share Resource Allocation» لـ Ion Stoica وHussein Abdel-Wahab. تقرير تقني TR-<span dir="ltr">95-22</span>، جامعة Old Dominion، 1996. تقرير تقني عن فكرة الجدولة الرائعة هذه، من Ion Stoica، وهو الآن أستاذ في جامعة كاليفورنيا في بركلي وخبير عالمي في الشبكات والأنظمة الموزّعة وأشياء أخرى كثيرة.
 
 > [TTG95] «Evaluating the Performance of Cache-Affinity Scheduling in Shared-Memory Multiprocessors» لـ Josep Torrellas وAndrew Tucker وAnoop Gupta. Journal of Parallel and Distributed Computing، المجلد 24:2، فبراير 1995. ليست هذه أول ورقة في الموضوع، لكنها تحوي إحالات إلى أعمال أسبق، وهي أكثر قابلية للقراءة والعمل من بعض أوراق التحليل الأسبق القائمة على نظرية الطوابير.
 

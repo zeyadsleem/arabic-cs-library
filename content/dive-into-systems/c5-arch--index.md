@@ -483,7 +483,7 @@ if( (x + 8) != 0 ) {
 
 ### 5.5.2. The Register File (5.5.2. ملف السجلات) {#_the_register_file}
 
-في أعلى التسلسل الهرمي للـ memory، تخزّن مجموعة الـ registers العامة في الـ processor قيماً مؤقتة. وتوفّر الـ processors عدداً صغيراً جداً من الـ registers، عادةً 8-32 (فمثلاً، توفّر معمارية IA32 ثمانية، وMIPS ستة عشر، وARM ثلاثة عشر). وكثيراً ما تحصل الـ instructions على قيم معاملاتها من الـ registers العامة أو تخزّن نتائجها فيها. فمثلاً، قد تُرمَّز instruction ADD كـ*«أضف القيمة من السجل 1 إلى القيمة من السجل 2 وخزّن النتيجة في السجل 3»*.
+في أعلى التسلسل الهرمي للـ memory، تخزّن مجموعة الـ registers العامة في الـ processor قيماً مؤقتة. وتوفّر الـ processors عدداً صغيراً جداً من الـ registers، عادةً <span dir="ltr">8-32</span> (فمثلاً، توفّر معمارية IA32 ثمانية، وMIPS ستة عشر، وARM ثلاثة عشر). وكثيراً ما تحصل الـ instructions على قيم معاملاتها من الـ registers العامة أو تخزّن نتائجها فيها. فمثلاً، قد تُرمَّز instruction ADD كـ*«أضف القيمة من السجل 1 إلى القيمة من السجل 2 وخزّن النتيجة في السجل 3»*.
 
 تُنظَّم مجموعة الـ registers العامة في الـ processor في دائرة **register file (ملف السجلات)**. ويتألف ملف الـ registers من مجموعة [دوائر registers](https://diveintosystems.org/book/C5-Arch/storagecircs.html#_cpu_register) لـ storage قيم الـ data وبعض [دوائر التحكم](https://diveintosystems.org/book/C5-Arch/controlcircs.html#_control_circuits) للتحكم في القراءات والكتابات في سجلاته. وللدائرة عادةً خط إدخال data واحد للقيمة المطلوب كتابتها في أحد سجلاته، وخطا إخراج data لقراءة قيمتين من سجلاته في وقت واحد.
 

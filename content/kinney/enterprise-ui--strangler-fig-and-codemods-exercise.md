@@ -203,7 +203,7 @@ export function LegacyApp() {
 
 - انتقل إلى [http://localhost:5173/legacy/analytics](http://localhost:5173/legacy/analytics) — ينبغي أن يعيد التوجيه إلى `/` (لوحة التحليلات الحديثة)
 - انتقل إلى [http://localhost:5173/legacy/settings](http://localhost:5173/legacy/settings) — فتُحمَّل صفحة الإعدادات القديمة عادةً
-- انتقل إلى [http://localhost:5173/](http://localhost:5173/) — فتُصيَّر لوحة التحليلات الحديثة بكل معمارية التمارين 2-8
+- انتقل إلى [http://localhost:5173/](http://localhost:5173/) — فتُصيَّر لوحة التحليلات الحديثة بكل معمارية التمارين <span dir="ltr">2-8</span>
 
 > **migration عملية مسار واحد في كل مرة**
 >

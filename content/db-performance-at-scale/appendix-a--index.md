@@ -211,4 +211,4 @@ Raft مثال على خوارزمية إجماع لها قائد. وقد اخْ�
 
 [*Database Internals: A Deep Dive Into How Distributed Data Systems Work*](https://www.oreilly.com/library/view/database-internals/9781492040330/)، لـAlex Petrov (الفصل 1)
 
-[*NoSQL Distilled: A Brief Guide to the Emerging World of Polyglot Persistence*](https://martinfowler.com/books/nosql.html)، لـPramod J. Sadalage وMartin Fowler (الفصول 8-11)
+[*NoSQL Distilled: A Brief Guide to the Emerging World of Polyglot Persistence*](https://martinfowler.com/books/nosql.html)، لـPramod J. Sadalage وMartin Fowler (الفصول <span dir="ltr">8-11</span>)

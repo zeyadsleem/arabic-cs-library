@@ -290,7 +290,7 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy
 
 > [NT94] «Kerberos: An Authentication Service for Computer Networks» لـ B. Clifford Neu-
 >
-> man وTheodore Ts'o. IEEE Communications، 32(9):33-38، سبتمبر 1994. Kerberos خدمة مصادقة
+> man وTheodore Ts'o. IEEE Communications، 32(9):<span dir="ltr">33-38</span>، سبتمبر 1994. Kerberos خدمة مصادقة
 >
 > مبكرة وشديدة التأثير. وربما ينبغي لنا أن نكتب فصلًا في كتاب عنها في وقت ما...
 
