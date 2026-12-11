@@ -1,0 +1,1621 @@
+{
+  "course": "hpbn",
+  "source": "content/hpbn",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "% of Battery Consumption to Transfer 0.2% of Total Bytes",
+      "ar": "% من استهلاك البطارية لنقل 0.2% من إجمالي البايتات",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "A Brief History of Worldwide Spectrum Allocation and Regulation",
+      "ar": "نبذة تاريخية عن تخصيص الطيف والتنظيم في العالم",
+      "firstPage": "introduction-to-wireless-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Account for RRC State Transitions",
+      "ar": "مراعاة انتقالات حالات RRC",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Acquiring Audio and Video with getUserMedia",
+      "ar": "التقاط الصوت والفيديو عبر getUserMedia",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Adapt to Variable Bandwidth",
+      "ar": "التكيّف مع النطاق المتغيّر",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Adapt to Variable Latency",
+      "ar": "التكيّف مع زمن الاستجابة المتغيّر",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Adapting SRTP and SRTCP for WebRTC",
+      "ar": "تكييف SRTP وSRTCP مع WebRTC",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Adaptive Bitrate Streaming",
+      "ar": "البث بمعدل بت متكيّف",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Analyzing HTTP/2 Frame Data Flow",
+      "ar": "تحليل تدفق بيانات إطارات HTTP/2",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Analyzing Real User Measurement Data",
+      "ar": "تحليل بيانات قياس المستخدمين الحقيقيين",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Analyzing the Resource Waterfall",
+      "ar": "تحليل شلال الموارد",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Anatomy of a Modern Web Application",
+      "ar": "تشريح تطبيق ويب حديث",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Anticipate Network Latency Overhead",
+      "ar": "توقّع حِمل تأخير الشبكة",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Application APIs and Protocols",
+      "ar": "واجهات برمجة التطبيقات والبروتوكولات للتطبيق",
+      "firstPage": "primer-on-browser-networking--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Apply Protocol and Application Best Practices",
+      "ar": "تطبيق أفضل ممارسات البروتوكولات والتطبيقات",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Audio and Video Engines",
+      "ar": "محرّكا الصوت والفيديو",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Audio, Video, and Data Streaming",
+      "ar": "بثّ الصوت والفيديو والبيانات",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Automating Performance Optimization via Server Push",
+      "ar": "أتمتة تحسين الأداء عبر الدفع من الخادم",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Backhaul Capacity and Latency",
+      "ar": "سعة الشبكة الواردة وزمن الاستجابة",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Bandwidth",
+      "ar": "النطاق الترددي",
+      "firstPage": "introduction-to-wireless-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Bandwidth at the Network Edge",
+      "ar": "عرض النطاق عند حافة الشبكة",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Bandwidth in Core Networks",
+      "ar": "عرض النطاق في الشبكات الأساسية",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Bandwidth-Delay Product",
+      "ar": "حاصل الضرب بين عرض النطاق والتأخير",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Bandwidth-Delay Product in High-Speed LANs",
+      "ar": "حاصل الضرب بين عرض النطاق والتأخير في شبكات LAN عالية السرعة",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Benefits of Keepalive Connections",
+      "ar": "فوائد اتصالات البقاء الحيّ",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Binary Framing Layer",
+      "ar": "طبقة التأطير الثنائية",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Brief History of SPDY and HTTP/2",
+      "ar": "نبذة تاريخية مختصرة عن SPDY وHTTP/2",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Brief History of the G’s",
+      "ar": "نبذة تاريخية عن أجيال G",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Brief History of XHR",
+      "ar": "نبذة تاريخية عن XHR",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Brief Introduction to Binary Framing",
+      "ar": "مقدمة موجزة إلى التأطير الثنائي",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Brief Introduction to RTCPeerConnection API",
+      "ar": "مقدّمة موجزة إلى واجهة RTCPeerConnection API",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Browser Optimization",
+      "ar": "تحسين المتصفح",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Browser Request Prioritization and HTTP/2",
+      "ar": "أولوية طلبات المتصفح وHTTP/2",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Bufferbloat in Your Local Router",
+      "ar": "انتفاخ المخازن في الموجّه المحلي",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Building and Evaluating a Prefetch Model",
+      "ar": "بناء نموذج للسبق وتقييمه",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Building for the Multigeneration Future",
+      "ar": "البناء لمستقبل متعدد الأجيال",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Burst Your Data and Return to Idle",
+      "ar": "دفع بياناتك دفعةً واحدة ثم العودة إلى الخمول",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Cache Resources on the Client",
+      "ar": "تخزين الموارد مؤقتًا على العميل",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Calculating Image Memory Requirements",
+      "ar": "حساب متطلبات الذاكرة للصور",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Calculating the Energy Cost of Background Updates",
+      "ar": "حساب تكلفة الطاقة للتحديثات في الخلفية",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Certificate Revocation",
+      "ar": "إبطال الشهادات",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Certificate Transparency",
+      "ar": "شفافية الشهادات",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Chain of Trust and Certificate Authorities",
+      "ar": "سلسلة الثقة وسلطات الشهادات",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Challenges with \"Naked SCTP\"",
+      "ar": "التحديات المرتبطة بـ «SCTP المجرّدة»",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Channel capacity is the maximum information rate",
+      "ar": "سعة القناة هي أقصى معدل معلومات",
+      "firstPage": "introduction-to-wireless-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Compress Transferred Data",
+      "ar": "ضغط البيانات المنقولة",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Concatenation and Spriting",
+      "ar": "الدمج والتقطيع",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Configure OCSP Stapling",
+      "ar": "ضبط تثبيت OCSP",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Configure Session Caching and Stateless Resumption",
+      "ar": "ضبط تخزين الجلسات المؤقت والاستئناف عديم الحالة",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Configuring Message Order and Reliability",
+      "ar": "ضبط ترتيب الرسائل وموثوقيتها",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Congestion Avoidance",
+      "ar": "تجنُّب الازدحام",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Congestion Avoidance and Control",
+      "ar": "تجنُّب الازدحام والتحكُّم فيه",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Connection Management and Optimization",
+      "ar": "إدارة الاتصالات والتحسين",
+      "firstPage": "primer-on-browser-networking--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Connection Reuse on the Client and Server",
+      "ar": "إعادة استخدام الاتصال في العميل والخادم",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Connection-State Timeouts",
+      "ar": "مهلات حالة الاتصال",
+      "firstPage": "building-blocks-of-udp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "CSS and JavaScript Bundle Size vs. Execution Performance",
+      "ar": "حجم حزمة CSS و JavaScript مقابل أداء التنفيذ",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Custom Application Protocols",
+      "ar": "بروتوكولات التطبيق المخصّصة",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Data Efficiency and Compression",
+      "ar": "كفاءة البيانات والضغط",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "DataChannel",
+      "ar": "قناة البيانات",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "DataChannel vs. WebSocket APIs",
+      "ar": "واجهة DataChannel مقابل واجهة WebSocket",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Deciphering the Radio Specification on a Mobile Device",
+      "ar": "فك ترميز المواصفات اللاسلكية على جهاز محمول",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Decoding Binary Data with JavaScript",
+      "ar": "فكّ ترميز البيانات الثنائية باستخدام JavaScript",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Decouple User Interactions from Network Communication",
+      "ar": "فصل تفاعلات المستخدم عن الاتصال بالشبكة",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Decreasing Transatlantic Latency with Hibernia Express",
+      "ar": "تقليل زمن الانتقال عبر الأطلسي مع Hibernia Express",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Delivering 3× Performance Improvement for iTunes Users",
+      "ar": "تحقيق تحسّن في الأداء بنسبة 3× لمستخدمي iTunes",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Delivering application data with SCTP",
+      "ar": "تسليم بيانات التطبيقات عبر SCTP",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Delivering Higher Bandwidth and Lower Latencies",
+      "ar": "تقديم عرض نطاق أعلى وزمن انتقال أقل",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Delivering Media and Application Data",
+      "ar": "تسليم بيانات الوسائط وبيانات التطبيقات",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Delivering Media with SRTP and SRTCP",
+      "ar": "تسليم الوسائط عبر SRTP وSRTCP",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Deploying TLS False Start",
+      "ar": "نشر البدء المبكر لـ TLS",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Deploying WebSocket Infrastructure",
+      "ar": "نشر البنية التحتية لـ WebSocket",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Design and Technical Goals",
+      "ar": "التصميم والأهداف التقنية",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Design for Variable Network Interface Availability",
+      "ar": "التصميم بحيث يراعي تغيّر توافر واجهة الشبكة",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Device Features and Capabilities",
+      "ar": "ميزات الجهاز وقدراته",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Domain Sharding",
+      "ar": "تقسيم النطاقات",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Downloading Data with XHR",
+      "ar": "تنزيل البيانات عبر XHR",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Eliminate Domain Sharding",
+      "ar": "إلغاء تقسيم النطاقات",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Eliminate Periodic and Inefficient Data Transfers",
+      "ar": "إلغاء نقل البيانات الدوري وغير الكفؤ",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Eliminate Roundtrips with Server Push",
+      "ar": "إلغاء رحلات الذهاب والإياب عبر الدفع من الخادم",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Eliminate Unnecessary Application Keepalives",
+      "ar": "إلغاء رسائل الإبقاء على قيد الحياة غير الضرورية من التطبيقات",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Eliminate Unnecessary Request Bytes",
+      "ar": "إزالة بايتات الطلب غير الضرورية",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Emulating EventSource with Custom JavaScript",
+      "ar": "محاكاة EventSource عبر JavaScript مخصص",
+      "firstPage": "server-sent-events-sse--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Emulating WebSocket",
+      "ar": "محاكاة WebSocket",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Enable 1-RTT TLS Handshakes",
+      "ar": "تمكين مصافحات TLS بمدة رحلة واحدة",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Enable TLS False Start",
+      "ar": "تفعيل البدء المبكر لـ TLS",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Encryption, Authentication, and Integrity",
+      "ar": "التشفير والمصادقة والسلامة",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "End-to-End Carrier Architecture",
+      "ar": "بنية الناقل من الطرف إلى الطرف",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Establishing a Peer-to-Peer Connection",
+      "ar": "إنشاء اتصال من نظير إلى نظير",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Event Stream Protocol",
+      "ar": "بروتوكول تدفق الأحداث",
+      "firstPage": "server-sent-events-sse--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Evergreen Performance Best Practices",
+      "ar": "ممارسات الأداء الدائمة",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Evolution of 3G Technologies",
+      "ar": "تطور تقنيات الجيل الثالث",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Evolution of 3GPP technologies",
+      "ar": "تطور تقنيات 3GPP",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Evolution of 3GPP2 technologies",
+      "ar": "تطور تقنيات 3GPP2",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Exhausting Client and Server Resources",
+      "ar": "استنزاف موارد العميل والخادم",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Facebook Chat via XHR Long-Polling",
+      "ar": "محادثة Facebook عبر الاستطلاع الطويل باستخدام XHR",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "First Data Services with 2G",
+      "ar": "أول خدمات البيانات مع 2G",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Fixed vs. Variable Length Fields and HTTP/2",
+      "ar": "الحقول ذات الطول الثابت مقابل الحقول ذات الطول المتغير وHTTP/2",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Flow Control",
+      "ar": "التحكُّم في التدفُّق",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "From Ethernet to a Wireless LAN",
+      "ar": "من إيثرنت إلى شبكة محلية لاسلكية",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "G, 4G, and WiFi Power Requirements",
+      "ar": "متطلبات الطاقة في 3G و4G وWiFi",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "GPP and 3GPP2 Partnerships",
+      "ar": "شراكات 3GPP و3GPP2",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Head-of-Line Blocking",
+      "ar": "حجب رأس السطر",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Header Compression",
+      "ar": "ضغط الترويسات",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "History and Relationship of NPN and ALPN",
+      "ar": "تاريخ NPN وALPN وعلاقتهما",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "HSTS Preload List",
+      "ar": "قائمة التحميل المسبق لـ HSTS",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "HTTP Pipelining",
+      "ar": "الأنابيب عبر HTTP",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "HTTP Upgrade Negotiation",
+      "ar": "التفاوض على الترقية عبر HTTP",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Hypertext, Web Pages, and Web Applications",
+      "ar": "النص التشعبي وصفحات الويب وتطبيقات الويب",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Identity and Authentication",
+      "ar": "الهوية والمصادقة",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "IMT-Advanced 4G Requirements",
+      "ar": "متطلبات IMT-Advanced للجيل الرابع",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Inbound Data Flow",
+      "ar": "تدفق البيانات الواردة",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Increasing TCP’s Initial Congestion Window",
+      "ar": "زيادة نافذة الازدحام الابتدائية لـ TCP",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Inefficiency of Periodic Transfers",
+      "ar": "عدم كفاءة النقل الدوري",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Infrastructure and Capacity Planning",
+      "ar": "البنية التحتية وتخطيط السعة",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Initiating a New Stream",
+      "ar": "بدء تدفق جديد",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Initiating a Request",
+      "ar": "إطلاق الطلب",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Initiating a WebRTC connection",
+      "ar": "بدء اتصال WebRTC",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Initiating a WebRTC Session with SimpleWebRTC",
+      "ar": "بدء جلسة WebRTC باستخدام SimpleWebRTC",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Inspecting WebRTC Connection Status with Google Chrome",
+      "ar": "فحص حالة اتصال WebRTC باستخدام Google Chrome",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Intertwined History of TCP and IP Protocols",
+      "ar": "تاريخ متشابك لبروتوكولي TCP وIP",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Introduction",
+      "ar": "المقدمة",
+      "firstPage": "brief-history-of-http--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Last-Mile Latency",
+      "ar": "زمن الانتقال في \"الميل الأخير\"",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "latency",
+      "ar": "زمن الانتقال",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": "1.2"
+    },
+    {
+      "en": "Latency and Jitter in Mobile Networks",
+      "ar": "زمن الاستجابة والتذبذب في الشبكات المحمولة",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Latency as a Performance Bottleneck",
+      "ar": "زمن الانتقال بوصفه عنق زجاجة للأداء",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Leverage Early Termination",
+      "ar": "الاستفادة من الإنهاء المبكر",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Leverage Unmetered Bandwidth",
+      "ar": "الاستفادة من النطاق غير المقيَّد",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Leveraging Browser and Intermediary Caches",
+      "ar": "الاستفادة من ذاكرات المتصفح والأجهزة الوسيطة المؤقتة",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Long-Polling with XHR",
+      "ar": "الاستطلاع الطويل عبر XHR",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "LTE RRC State Machine",
+      "ar": "آلة حالات RRC في LTE",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Measuring and Controlling Protocol Overhead",
+      "ar": "قياس التحكّم في الحمل الزائد للبروتوكول",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Measuring and Optimizing WiFi Performance",
+      "ar": "قياس أداء WiFi وتحسينه",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Measuring Energy Use with AT&T Application Resource Optimizer",
+      "ar": "قياس استهلاك الطاقة بأداة AT&T لتحسين موارد التطبيقات",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Measuring Latency with Traceroute",
+      "ar": "قياس زمن الانتقال باستخدام Traceroute",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Measuring Real-World Wireless Performance",
+      "ar": "قياس أداء الشبكات اللاسلكية في العالم الحقيقي",
+      "firstPage": "introduction-to-wireless-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Measuring Your WiFi First-Hop Latency",
+      "ar": "قياس زمن استجابة القفزة الأولى عبر WiFi",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Message Overhead",
+      "ar": "الحمل الزائد للرسائل",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Minimize Concatenation and Image Spriting",
+      "ar": "تقليل الدمج وتقطيع الصور",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Modeling and Managing Wireless Network Capacity",
+      "ar": "نمذجة سعة الشبكة اللاسلكية وإدارتها",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Modeling Performance of XHR Polling",
+      "ar": "نمذجة أداء الاستطلاع عبر XHR",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Modulation",
+      "ar": "التضمين",
+      "firstPage": "introduction-to-wireless-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Monitoring Download and Upload Progress",
+      "ar": "مراقبة تقدّم التنزيل والرفع",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Multiparty Architectures",
+      "ar": "البنى متعددة الأطراف",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Nagle and Efficient Server Push",
+      "ar": "نَغل والدفع الفعّال من الخادم",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "NAT Traversal",
+      "ar": "عبور NAT",
+      "firstPage": "building-blocks-of-udp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Network Security and Sandboxing",
+      "ar": "أمان الشبكة والعزل",
+      "firstPage": "primer-on-browser-networking--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Null Protocol Services",
+      "ar": "خدمات البروتوكول الفارغ",
+      "firstPage": "building-blocks-of-udp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "OCSP Stapling",
+      "ar": "تثبيت OCSP",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Offload to WiFi Networks",
+      "ar": "تفريغ الأحمال إلى شبكات WiFi",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "One Connection Per Origin",
+      "ar": "اتصال واحد لكل مصدر",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimize Connection Reuse",
+      "ar": "تحسين إعادة استخدام الاتصالات",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimize the Certificate Chain",
+      "ar": "تحسين سلسلة الشهادات",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimize TLS Record Size",
+      "ar": "تحسين حجم سجل TLS",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing for HTTP/1.x",
+      "ar": "تحسين الأداء لـ HTTP/1.x",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing for HTTP/2",
+      "ar": "تحسين الأداء لـ HTTP/2",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing for TCP",
+      "ar": "تحسين الأداء لـ TCP",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing for TLS",
+      "ar": "تحسين أداء TLS",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing for UDP",
+      "ar": "التحسين لـ UDP",
+      "firstPage": "building-blocks-of-udp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing for WiFi Networks",
+      "ar": "التحسين لشبكات WiFi",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing Gmail Performance",
+      "ar": "تحسين أداء Gmail",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing Physical and Transport Layers",
+      "ar": "تحسين الطبقات المادية وطبقة النقل",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing Resource Loading in the Browser",
+      "ar": "تحسين تحميل الموارد في المتصفح",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Optimizing Response Delivery with Request Prioritization",
+      "ar": "تحسين تسليم الاستجابات عبر أولوية الطلبات",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Out-of-Band Channel Negotiation",
+      "ar": "التفاوض خارج النطاق على القنوات",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Packet Flow in a Mobile Network",
+      "ar": "تدفق الحزم في شبكة محمولة",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Packet Loss in WiFi Networks",
+      "ar": "فقدان الحزم في شبكات WiFi",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Packet Loss Is OK",
+      "ar": "فقدان الحزم أمرٌ مقبول",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Packet Loss, High-RTT Links, and HTTP/2 Performance",
+      "ar": "فقدان الحزم والروابط ذات RTT العالي وأداء HTTP/2",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Parallelize Request and Response Processing",
+      "ar": "توازي معالجة الطلبات والاستجابات",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Partially Reliable Delivery and Message Size",
+      "ar": "التسليم الموثوق جزئيًا وحجم الرسالة",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Peer-to-Peer Optimization as a Service",
+      "ar": "تحسين الاتصال من نظير إلى نظير كخدمة",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Performance Checklist",
+      "ar": "قائمة تحقُّق الأداء",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Performance Fundamentals of Wireless Networks",
+      "ar": "الأداء الأساسي للشبكات اللاسلكية",
+      "firstPage": "introduction-to-wireless-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Performance of Public vs. Symmetric Key Cryptography",
+      "ar": "أداء التشفير بالمفتاح العام مقابل التشفير بالمفتاح المتماثل",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Performance Pillars: Computing, Rendering, Networking",
+      "ar": "ركائز الأداء: الحوسبة والتجسيد والشبكات",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Physical Layer vs. Application Layer Connectivity",
+      "ar": "اتصالية الطبقة الفيزيائية مقابل طبقة التطبيق",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Polling with XHR",
+      "ar": "الاستطلاع عبر XHR",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Preserve Battery Power",
+      "ar": "الحفاظ على طاقة البطارية",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "processing delay",
+      "ar": "زمن المعالجة",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": "1.2"
+    },
+    {
+      "en": "Propagation and Queuing Latency",
+      "ar": "زمن انتشار البيانات وزمن طابور الانتظار",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "propagation delay",
+      "ar": "زمن الانتشار",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": "1.2"
+    },
+    {
+      "en": "Proportional Rate Reduction for TCP",
+      "ar": "التخفيض التناسبي للمعدِّل في TCP",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Proprietary APIs and Extensions for XHR Streaming",
+      "ar": "واجهات برمجة تطبيقات خاصة وإضافات لبثّ XHR",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Protocol Extensions",
+      "ar": "امتدادات البروتوكول",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Proxies, Intermediaries, and WebSockets",
+      "ar": "الوسطاء والأجهزة الوسيطة و WebSockets",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Proxies, Intermediaries, TLS, and New Protocols on the Web",
+      "ar": "الوسطاء والوسائط البينية وTLS والبروتوكولات الجديدة على الويب",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Putting It All Together",
+      "ar": "تجميع كل القطع معًا",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "queuing delay",
+      "ar": "زمن الانتظار في الطابور",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": "1.2"
+    },
+    {
+      "en": "Real-Time Network Transports",
+      "ar": "نواقل الشبكة الفورية",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Real-Time Notifications and Delivery",
+      "ar": "الإشعارات الفورية وتسليمها",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Real-World 3G, 4G, and WiFi Performance",
+      "ar": "الأداء الفعلي في 3G و4G وWiFi",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Receiving Text and Binary Data",
+      "ar": "استقبال البيانات النصية والثنائية",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Reduce Computational Costs",
+      "ar": "تقليل التكاليف الحسابية",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Request and Response Multiplexing",
+      "ar": "مضاعفة الطلبات والاستجابات",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Request and Response Streaming",
+      "ar": "بثّ الطلبات والاستجابات",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Reserved Private Network Ranges",
+      "ar": "نطاقات الشبكات الخاصة المحجوزة",
+      "firstPage": "building-blocks-of-udp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Resource and Client State Caching",
+      "ar": "التخزين المؤقت للموارد وحالة العميل",
+      "firstPage": "primer-on-browser-networking--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Resource Inlining",
+      "ar": "تضمين الموارد",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Responding to a WebRTC connection",
+      "ar": "الاستجابة لاتصال WebRTC",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Secure Communication with DTLS",
+      "ar": "الاتصال الآمن عبر DTLS",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Security and Performance of HPACK",
+      "ar": "أمان وأداء HPACK",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Selecting a Signaling Service",
+      "ar": "اختيار خدمة إشارات",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Sending Application Data",
+      "ar": "إرسال بيانات التطبيق",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Sending Text and Binary Data",
+      "ar": "إرسال البيانات النصية والثنائية",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Server Push",
+      "ar": "الدفع من الخادم",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Server-Initiated Streams via PUSH_PROMISE",
+      "ar": "التدفقات التي يبدأها الخادم عبر PUSH_PROMISE",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Session Identifiers",
+      "ar": "معرّفات الجلسة",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Session Tickets",
+      "ar": "تذاكر الجلسة",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Setup and Negotiation",
+      "ar": "الإعداد والتفاوض",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Signal Power",
+      "ar": "قوة الإشارة",
+      "firstPage": "introduction-to-wireless-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Signaling and Session Negotiation",
+      "ar": "الإشارات وتفاوض الجلسة",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Simplified and Unified Architecture of the LTE Core Network",
+      "ar": "بنية الشبكة الأساسية لـ LTE: مبسّطة وموحّدة",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Slow-Start",
+      "ar": "البداية البطيئة",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Slow-Start Restart",
+      "ar": "إعادة تشغيل البداية البطيئة",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Speculative Networking Optimization in Google Chrome",
+      "ar": "التحسين التخميني في Google Chrome",
+      "firstPage": "primer-on-browser-networking--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Speed Is a Feature",
+      "ar": "السرعة ميزة",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Speed of Light and Propagation Latency",
+      "ar": "سرعة الضوء وزمن انتشار الإشارة",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Speed, Performance, and Human Perception",
+      "ar": "السرعة والأداء والإدراك البشري",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "SSE Streaming over TLS",
+      "ar": "بثّ SSE فوق TLS",
+      "firstPage": "server-sent-events-sse--index",
+      "firstSection": ""
+    },
+    {
+      "en": "SSE Use Cases and Performance",
+      "ar": "حالات استخدام SSE والأداء",
+      "firstPage": "server-sent-events-sse--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Standard under construction",
+      "ar": "معيار قيد الإنشاء",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Standards and Development of WebRTC",
+      "ar": "معايير WebRTC وتطويرها",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Stream Prioritization",
+      "ar": "أولوية التدفقات",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Streaming Applications on Mobile Networks",
+      "ar": "تطبيقات البث على شبكات المحمول",
+      "firstPage": "optimizing-for-mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Streaming Data with XHR",
+      "ar": "بثّ البيانات عبر XHR",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Streams, Messages, and Frames",
+      "ar": "التدفقات والرسائل والإطارات",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Subprotocol Negotiation",
+      "ar": "التفاوض على البروتوكول الفرعي",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Synthetic and Real-User Performance Measurement",
+      "ar": "القياس الاصطناعي وقياس المستخدمين الحقيقيين",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "TCP Fast Open",
+      "ar": "الفتح السريع لـ TCP",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "TCP Timeouts and NATs",
+      "ar": "مهلات TCP وNAT",
+      "firstPage": "building-blocks-of-udp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Test HTTP/2 Server Quality",
+      "ar": "اختبار جودة خادم HTTP/2",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Testing and Verification",
+      "ar": "الاختبار والتحقق",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "The Many Components of Latency",
+      "ar": "المكوّنات المتعددة لزمن الانتقال",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "The Perfect Storm: Internet Boom of the Early 1990s",
+      "ar": "العاصفة المثالية: انفجار الإنترنت في أوائل التسعينيات",
+      "firstPage": "brief-history-of-http--index",
+      "firstSection": ""
+    },
+    {
+      "en": "The Pros and Cons of Binary Protocols",
+      "ar": "إيجابيات وسلبيات البروتوكولات الثنائية",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Three-Way Handshake",
+      "ar": "المصافحة الثلاثية",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Time to reach the cwnd size of size N",
+      "ar": "الزمن اللازم للوصول إلى حجم نافذة الازدحام N",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "TLS Handshake",
+      "ar": "مصافحة TLS",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "TLS optimizations at Google",
+      "ar": "تحسينات TLS لدى Google",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "TLS Record Protocol",
+      "ar": "بروتوكول سجل TLS",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "TLS Session Resumption",
+      "ar": "استئناف جلسة TLS",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Tracking ICE Gathering and Connectivity Status",
+      "ar": "تتبّع جمع مرشّحات ICE وحالة الاتصال",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Translating Web Performance to Dollars and Cents",
+      "ar": "ترجمة أداء الويب إلى نقود وسنتات",
+      "firstPage": "primer-on-web-performance--index",
+      "firstSection": ""
+    },
+    {
+      "en": "transmission delay",
+      "ar": "زمن الإرسال",
+      "firstPage": "primer-on-latency-and-bandwidth--index",
+      "firstSection": "1.2"
+    },
+    {
+      "en": "Tuning Application Behavior",
+      "ar": "ضبط سلوك التطبيق",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Tuning Server Configuration",
+      "ar": "ضبط إعدادات الخادم",
+      "firstPage": "building-blocks-of-tcp--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Types of Wireless Networks",
+      "ar": "أنواع الشبكات اللاسلكية",
+      "firstPage": "introduction-to-wireless-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Ubiquitous Connectivity",
+      "ar": "الاتصال في كل مكان",
+      "firstPage": "introduction-to-wireless-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Uncached Origin Fetch",
+      "ar": "الجلب غير المخزَّن من خادم الأصل",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Update Site Content to HTTPS",
+      "ar": "تحديث محتوى الموقع إلى HTTPS",
+      "firstPage": "transport-layer-security-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Upgrading to HTTP/2",
+      "ar": "الترقية إلى HTTP/2",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Uploading Data with XHR",
+      "ar": "رفع البيانات عبر XHR",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    },
+    {
+      "en": "User Equipment Category",
+      "ar": "فئة معدات المستخدم",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "User-Plane One-way Latency",
+      "ar": "زمن الانتقال في اتجاه واحد على مستوى المستخدم",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Using HTTP Pipelining Outside the Browser",
+      "ar": "استخدام الأنابيب عبر HTTP خارج المتصفح",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Using Multiple TCP Connections",
+      "ar": "استخدام اتصالات TCP المتعددة",
+      "firstPage": "http1x--index",
+      "firstSection": ""
+    },
+    {
+      "en": "UTF-8 Encoding and Binary Transfers with SSE",
+      "ar": "ترميز UTF-8 ونقل البيانات الثنائية مع SSE",
+      "firstPage": "server-sent-events-sse--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Web Caching on Smartphones: Ideal vs. Reality",
+      "ar": "التخزين المؤقت على الويب في الهواتف الذكية: المثالي مقابل الواقع",
+      "firstPage": "optimizing-application-delivery--index",
+      "firstSection": ""
+    },
+    {
+      "en": "WebRTC Use Cases and Performance",
+      "ar": "حالات استخدام WebRTC وأداؤها",
+      "firstPage": "webrtc--index",
+      "firstSection": ""
+    },
+    {
+      "en": "WebSocket API",
+      "ar": "واجهة WebSocket API",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "WebSocket Multiplexing and Compression in the Wild",
+      "ar": "تعدُّد إشارات WebSocket والضغط في العالم الحقيقي",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "WebSocket Multiplexing and Head-of-Line Blocking",
+      "ar": "تعدُّد الإشارات لـ WebSocket وحجب رأس السطر",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "WebSocket Protocol",
+      "ar": "بروتوكول WebSocket",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "WebSocket Use Cases and Performance",
+      "ar": "حالات استخدام WebSocket والأداء",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "What Are \"Assigned Radio Resources\"?",
+      "ar": "ما المقصود بـ «الموارد اللاسلكية المخصَّصة»؟",
+      "firstPage": "mobile-networks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Why not HTTP/1.2?",
+      "ar": "لماذا ليس HTTP/1.2؟",
+      "firstPage": "http2--index",
+      "firstSection": ""
+    },
+    {
+      "en": "WiFi Standards and Features",
+      "ar": "معايير WiFi وميزاتها",
+      "firstPage": "wifi--index",
+      "firstSection": ""
+    },
+    {
+      "en": "WS and WSS URL Schemes",
+      "ar": "مخططات عنوان URL لـ WS و WSS",
+      "firstPage": "websocket--index",
+      "firstSection": ""
+    },
+    {
+      "en": "XHR Use Cases and Performance",
+      "ar": "حالات استخدام XHR والأداء",
+      "firstPage": "xmlhttprequest--index",
+      "firstSection": ""
+    }
+  ]
+}
