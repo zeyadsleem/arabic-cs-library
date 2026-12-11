@@ -118,7 +118,7 @@ print(dt) # print time to run program
 | $O(n^2)$ و$O(n^3)$ إلخ… | **Polynomial (متعدّد الحدود)** | حلقتا `for` متداخلتان |
 | $O(2^n)$ و$O(3^n)$ إلخ… | **exponential (أُسّي)** | محاولة تخمين كلمة مرور من $n$ حرفًا |
 
-### Complexity of Python methods/objects (تعقيد دوال بايثون وكائناتها ([Complexity of Python methods/objects](https://wiki.python.org/moin/TimeComplexity)))
+### Complexity of Python methods/objects (تعقيد طرائق بايثون وكائناتها ([Complexity of Python methods/objects](https://wiki.python.org/moin/TimeComplexity)))
 
 - عمليات ذات **constant-time operations (عمليات بزمن ثابت)**:
   - إسناد متغيّر (`x = 1`).

@@ -12,5 +12,12 @@
     "kind": "clipped-arabic",
     "text": "Slide 9: **Functions support modularity, continued** (الشريحة 9: الدوال تدعم التنميط، تابع)",
     "reason": "Recorded correction: the heading said التقسيم إلى وحدات, same reason as slide 8."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-04--notes.md",
+    "kind": "clipped-arabic",
+    "text": "Slide 31: **Guess-and-check with word problems** (الشريحة 31: التخمين والاختبار مع مسائل كلامية)",
+    "reason": "Recorded correction: the slide title said مسائل الكلمات, a literal calque, while the glossary row and the prose on the same page say مسألة كلامية. The Arabic changed on purpose."
   }
 ]

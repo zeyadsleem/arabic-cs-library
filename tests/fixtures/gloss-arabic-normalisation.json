@@ -1,0 +1,205 @@
+[
+  {
+    "en": "adversarial attack",
+    "headword": "هجوم عدائي",
+    "pageForm": "هجمات عدائية",
+    "page": "recitations--rec9",
+    "fold": "plural"
+  },
+  {
+    "en": "amortized cost",
+    "headword": "كلفة مُطفَّرة",
+    "pageForm": "التكلفة المطفرة",
+    "page": "lecture-23--notes",
+    "fold": "article"
+  },
+  {
+    "en": "associated operation",
+    "headword": "عملية مرتبطة",
+    "pageForm": "عمليات مرتبطة بها",
+    "page": "lecture-10--notes",
+    "fold": "plural+clitic"
+  },
+  {
+    "en": "boundary case",
+    "headword": "حالة الحد",
+    "pageForm": "حالات الحد",
+    "page": "lecture-12--notes",
+    "fold": "plural"
+  },
+  {
+    "en": "cone",
+    "headword": "مخروط",
+    "pageForm": "المخاريط",
+    "page": "problem-sets--ps5",
+    "fold": "broken-plural"
+  },
+  {
+    "en": "constant-time operation",
+    "headword": "عملية بزمن ثابت",
+    "pageForm": "عمليات بزمن ثابت",
+    "page": "recitations--rec10",
+    "fold": "plural"
+  },
+  {
+    "en": "default argument",
+    "headword": "وسيط افتراضي",
+    "pageForm": "الوسائط الافتراضية",
+    "page": "lecture-12--index",
+    "fold": "broken-plural+article"
+  },
+  {
+    "en": "edge case",
+    "headword": "حالة حدية",
+    "pageForm": "حالات حدية",
+    "page": "recitations--rec6",
+    "fold": "plural"
+  },
+  {
+    "en": "indexed sequence",
+    "headword": "تسلسل مفهرس",
+    "pageForm": "تسلسلات مفهرسة",
+    "page": "lecture-09--notes",
+    "fold": "plural"
+  },
+  {
+    "en": "indirection",
+    "headword": "وصول غير مباشر",
+    "pageForm": "الوصول غير المباشر",
+    "page": "lecture-23--index",
+    "fold": "article"
+  },
+  {
+    "en": "invariant",
+    "headword": "شرط ثابت",
+    "pageForm": "ثوابت",
+    "page": "lecture-13--notes",
+    "fold": "broken-plural"
+  },
+  {
+    "en": "keyword argument",
+    "headword": "وسيط مسمّى",
+    "pageForm": "الوسائط المسماة",
+    "page": "lecture-12--index",
+    "fold": "broken-plural+article"
+  },
+  {
+    "en": "list operation",
+    "headword": "عملية على القوائم",
+    "pageForm": "عمليات على القوائم",
+    "page": "lecture-10--index",
+    "fold": "plural+particle"
+  },
+  {
+    "en": "max heap",
+    "headword": "كومة عظمى",
+    "pageForm": "الأكوام العظمى",
+    "page": "problem-sets--ps4",
+    "fold": "broken-plural+article"
+  },
+  {
+    "en": "min heap",
+    "headword": "كومة صغرى",
+    "pageForm": "الأكوام الصغرى",
+    "page": "problem-sets--ps4",
+    "fold": "broken-plural+article"
+  },
+  {
+    "en": "modular program",
+    "headword": "برنامج معياري",
+    "pageForm": "البرامج المعيارية",
+    "page": "lecture-01--notes",
+    "fold": "plural+article"
+  },
+  {
+    "en": "nested loop",
+    "headword": "حلقة متداخلة",
+    "pageForm": "حلقات متداخلة",
+    "page": "lecture-23--notes",
+    "fold": "plural"
+  },
+  {
+    "en": "non-scalar object",
+    "headword": "كائن غير قياسي",
+    "pageForm": "الكائنات غير القياسية",
+    "page": "recitations--index",
+    "fold": "elided-noun"
+  },
+  {
+    "en": "optimization problem",
+    "headword": "مسألة تحسين",
+    "pageForm": "مسائل التحسين",
+    "page": "lecture-26--notes",
+    "fold": "broken-plural+article"
+  },
+  {
+    "en": "photoreceptive cell",
+    "headword": "خلية مستقبلة للضوء",
+    "pageForm": "الخلايا المستقبلة للضوء",
+    "page": "problem-sets--ps5",
+    "fold": "elided-noun"
+  },
+  {
+    "en": "plaintext",
+    "headword": "نص صريح",
+    "pageForm": "النص الصريح",
+    "page": "problem-sets--ps4",
+    "fold": "article"
+  },
+  {
+    "en": "primitive construct",
+    "headword": "بنية بدائية",
+    "pageForm": "البنى البدائية",
+    "page": "lecture-01--notes",
+    "fold": "broken-plural+article"
+  },
+  {
+    "en": "primitive instruction",
+    "headword": "تعليمة بدائية",
+    "pageForm": "التعليمات البدائية",
+    "page": "lecture-01--notes",
+    "fold": "plural+article"
+  },
+  {
+    "en": "recursive function",
+    "headword": "دالة ذاتية",
+    "pageForm": "دوال ذاتية",
+    "page": "lecture-23--notes",
+    "fold": "plural"
+  },
+  {
+    "en": "rod",
+    "headword": "عصية",
+    "pageForm": "العصيات",
+    "page": "problem-sets--ps5",
+    "fold": "broken-plural+article"
+  },
+  {
+    "en": "scalar object",
+    "headword": "كائن قياسي",
+    "pageForm": "الكائنات القياسية",
+    "page": "recitations--index",
+    "fold": "plural+article"
+  },
+  {
+    "en": "scalar type",
+    "headword": "نوع قياسي",
+    "pageForm": "الأنواع القياسية",
+    "page": "lecture-09--notes",
+    "fold": "plural+article"
+  },
+  {
+    "en": "subplot",
+    "headword": "رسم فرعي",
+    "pageForm": "الرسوم الفرعية",
+    "page": "lecture-25--notes",
+    "fold": "plural+article"
+  },
+  {
+    "en": "word problem",
+    "headword": "مسألة كلامية",
+    "pageForm": "مسائل كلامية",
+    "page": "lecture-04--notes",
+    "fold": "plural"
+  }
+]
