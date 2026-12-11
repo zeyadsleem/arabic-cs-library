@@ -242,7 +242,7 @@ int adder2(int a) {
 
 ![الحالة 4 لمكدّس النداء](https://diveintosystems.org/images/dive-into-systems/c9-arm64-4-ex1_4.webp)
 
-بعد ذلك تُنفَّذ الـ instruction `ldr w0, [sp, #12]`. تذكّر أن الـ instruction `ldr` *تحمّل* value من الـ memory إلى register. وبexecution هذه الـ instruction، يستبدل المعالج الـ value في الـ register `w0` بالـ value الموجودة عند address المكدّس `sp` + 12. ومع أن هذه العملية قد تبدو بلا معنى (فالقيمة 0x28 تُستبدل بـ 0x28 في النهاية)، فإنها تبرز عُرفًا يخزّن فيه المصرّف عادةً مُعامِلات الـ function على مكدّس النداء لاستخدامها لاحقًا، ثم يعيد تحميلها إلى الـ registers عند الحاجة. ومرة أخرى، لا تتأثر الـ value المخزَّنة في الـ register `sp` بعملية `str`. وبالنسبة إلى الـ program، فإن «قمة» المكدّس لا تزال 0xe40. وبمجرد execution الـ instruction `ldr`، يتقدم `pc` إلى الـ address 0x730.
+بعد ذلك تُنفَّذ الـ instruction `ldr w0, [sp, #12]`. تذكّر أن الـ instruction `ldr` *تحمّل* value من الـ memory إلى register. وبـ execution هذه الـ instruction، يستبدل المعالج الـ value في الـ register `w0` بالـ value الموجودة عند address المكدّس `sp` + 12. ومع أن هذه العملية قد تبدو بلا معنى (فالقيمة 0x28 تُستبدل بـ 0x28 في النهاية)، فإنها تبرز عُرفًا يخزّن فيه المصرّف عادةً مُعامِلات الـ function على مكدّس النداء لاستخدامها لاحقًا، ثم يعيد تحميلها إلى الـ registers عند الحاجة. ومرة أخرى، لا تتأثر الـ value المخزَّنة في الـ register `sp` بعملية `str`. وبالنسبة إلى الـ program، فإن «قمة» المكدّس لا تزال 0xe40. وبمجرد execution الـ instruction `ldr`، يتقدم `pc` إلى الـ address 0x730.
 
 ![الحالة 5 لمكدّس النداء](https://diveintosystems.org/images/dive-into-systems/c9-arm64-5-ex1_5.webp)
 
