@@ -15660,7 +15660,7 @@
       },
       {
         "en": "positional parameters",
-        "ar": "المعاملات الموضعية",
+        "ar": "معاملات الاستعلام الموضعية",
         "firstPage": "part2--sql-query",
         "firstSection": "The query"
       },
