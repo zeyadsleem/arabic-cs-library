@@ -1929,7 +1929,7 @@
       },
       {
         "en": "annotations",
-        "ar": "تعليقات توضيحية",
+        "ar": "سجل التغييرات",
         "firstPage": "v1-mercurial--index",
         "firstSection": "12.2.1"
       },
@@ -21142,7 +21142,7 @@
       },
       {
         "en": "full-stack",
-        "ar": "متكامل",
+        "ar": "كامل المكدس",
         "firstPage": "getting-started--index",
         "firstSection": "حالات الاستخدام"
       },
@@ -47201,7 +47201,7 @@
       },
       {
         "en": "extent",
-        "ar": "امتداد",
+        "ar": "مقطع",
         "firstPage": "file-implementation--index",
         "firstSection": "40.3"
       },
@@ -48024,7 +48024,7 @@
       },
       {
         "en": "physical address",
-        "ar": "عنوان مادي",
+        "ar": "عنوان فيزيائي",
         "firstPage": "dialogue-vm--index",
         "firstSection": "12"
       },
@@ -48816,7 +48816,7 @@
       },
       {
         "en": "TLB",
-        "ar": "مخزن الترجمة المؤقت",
+        "ar": "مخزن الترجمة الجانبي",
         "firstPage": "dialogue-vm--index",
         "firstSection": "12"
       },
@@ -48840,7 +48840,7 @@
       },
       {
         "en": "translation-lookaside buffer (TLB)",
-        "ar": "مخزن الترجمة المؤقت",
+        "ar": "مخزن الترجمة الجانبي",
         "firstPage": "vm-tlbs--index",
         "firstSection": "19"
       },

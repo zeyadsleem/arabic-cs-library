@@ -101,7 +101,7 @@
     },
     {
       "en": "TLB",
-      "ar": "مخزن الترجمة المؤقت",
+      "ar": "مخزن الترجمة الجانبي",
       "firstPage": "dialogue-vm--index",
       "firstSection": "12"
     },
@@ -2304,7 +2304,7 @@
     },
     {
       "en": "translation-lookaside buffer (TLB)",
-      "ar": "مخزن الترجمة المؤقت",
+      "ar": "مخزن الترجمة الجانبي",
       "firstPage": "vm-tlbs--index",
       "firstSection": "19"
     },
