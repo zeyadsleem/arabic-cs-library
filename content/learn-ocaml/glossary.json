@@ -4,10 +4,245 @@
   "updated": "2026-12-11",
   "terms": [
     {
+      "en": "Floyd-Warshall",
+      "ar": "فلويد-وارشال",
+      "firstPage": "graphs--index",
+      "firstSection": "Adjacency Matrices"
+    },
+    {
+      "en": "abstract types",
+      "ar": "أنواع المجرَّدة",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.11"
+    },
+    {
+      "en": "acknowledgements",
+      "ar": "شكر وتقدير",
+      "firstPage": "preface--index",
+      "firstSection": ""
+    },
+    {
+      "en": "additional information",
+      "ar": "معلومات إضافية",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "adjacency dictionaries",
+      "ar": "قواميس تجاور",
+      "firstPage": "graphs--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "adjacency dictionary",
+      "ar": "قاموس تجاور",
+      "firstPage": "graphs--index",
+      "firstSection": "7.3"
+    },
+    {
+      "en": "adjacency lists",
+      "ar": "قوائم تجاور",
+      "firstPage": "graphs--index",
+      "firstSection": "7.2"
+    },
+    {
+      "en": "adjacency matrices",
+      "ar": "مصفوفات تجاور",
+      "firstPage": "graphs--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "algebraic types",
+      "ar": "أنواع جَبْرية",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.12"
+    },
+    {
+      "en": "aliasing",
+      "ar": "اسم مستعار",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.5"
+    },
+    {
+      "en": "amortized",
+      "ar": "مطفأة",
+      "firstPage": "queues--index",
+      "firstSection": "6.4"
+    },
+    {
+      "en": "amortized complexity",
+      "ar": "تعقيد مطفأ",
+      "firstPage": "arrays--index",
+      "firstSection": "4.1",
+      "note": "pages also write: تعقيد المُطفَّأ"
+    },
+    {
+      "en": "anonymous functions",
+      "ar": "دوال مجهولة",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.6"
+    },
+    {
+      "en": "application",
+      "ar": "تطبيق",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "application: text editor",
+      "ar": "تطبيق: محرر نصوص",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "arcs",
+      "ar": "أقواس",
+      "firstPage": "graphs--index",
+      "firstSection": "7"
+    },
+    {
+      "en": "arrays",
+      "ar": "مصفوفات",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.5"
+    },
+    {
+      "en": "automatic memory management",
+      "ar": "إدارة التلقائية للذاكرة",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "avl trees",
+      "ar": "أشجار AVL",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.6"
+    },
+    {
       "en": "backtracking",
       "ar": "التتبّع الخلفي",
       "firstPage": "first-steps--index",
       "firstSection": "2.14 Solving the N-Queens Problem"
+    },
+    {
+      "en": "balancing",
+      "ar": "موازنة",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.2"
+    },
+    {
+      "en": "basic operations",
+      "ar": "عمليات أساسية",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "begin-end block",
+      "ar": "كتلة begin-end",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.5"
+    },
+    {
+      "en": "bellman-ford algorithm",
+      "ar": "خوارزمية بلمان-فورد",
+      "firstPage": "graph-algorithms--index",
+      "firstSection": "13.3"
+    },
+    {
+      "en": "big o notation",
+      "ar": "ترميز O الكبير",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.3"
+    },
+    {
+      "en": "binary search trees",
+      "ar": "أشجار البحث ثنائية",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.6"
+    },
+    {
+      "en": "binary trees",
+      "ar": "أشجار ثنائية",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.13"
+    },
+    {
+      "en": "bit vectors",
+      "ar": "متجهات البتية",
+      "firstPage": "arrays--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "book’s companion website",
+      "ar": "موقع المرافق للكتاب",
+      "firstPage": "preface--index",
+      "firstSection": ""
+    },
+    {
+      "en": "breadth-first search",
+      "ar": "بحث بالعرض أولا",
+      "firstPage": "graph-algorithms--index",
+      "firstSection": "13.5"
+    },
+    {
+      "en": "breakout without bricks",
+      "ar": "بريك أوت دون الطوب",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.3"
+    },
+    {
+      "en": "call stack",
+      "ar": "مكدس الاستدعاءات",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.8"
+    },
+    {
+      "en": "command line",
+      "ar": "سطر الأوامر",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "comparison",
+      "ar": "مقارنة",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.4"
+    },
+    {
+      "en": "comparison of sets",
+      "ar": "مقارنة المجموعات",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.2"
+    },
+    {
+      "en": "comparison operators",
+      "ar": "معامِلات المقارنة",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "compilation",
+      "ar": "ترجمة",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.3"
+    },
+    {
+      "en": "complexity",
+      "ar": "تعقيد",
+      "firstPage": "arrays--index",
+      "firstSection": "4.1"
+    },
+    {
+      "en": "complexity analysis",
+      "ar": "تحليل تعقيد",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.3"
+    },
+    {
+      "en": "concatenation",
+      "ar": "دمج",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
     },
     {
       "en": "constructor",
@@ -16,10 +251,208 @@
       "firstSection": "Exceptions"
     },
     {
-      "en": "Floyd-Warshall",
-      "ar": "فلويد-وارشال",
+      "en": "constructors with records",
+      "ar": "بواني مع السجلّات",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.13"
+    },
+    {
+      "en": "copying a file",
+      "ar": "نسخ ملف",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.15"
+    },
+    {
+      "en": "creation",
+      "ar": "إنشاء",
+      "firstPage": "arrays--index",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "cursor",
+      "ar": "مؤشّر",
+      "firstPage": "zippers--index",
+      "firstSection": "9.3"
+    },
+    {
+      "en": "cursors",
+      "ar": "مؤشّرات",
+      "firstPage": "zippers--index",
+      "firstSection": "9.4"
+    },
+    {
+      "en": "cursors on lists",
+      "ar": "مؤشّرات على القوائم",
+      "firstPage": "zippers--index",
+      "firstSection": "9.3"
+    },
+    {
+      "en": "cursors on trees",
+      "ar": "مؤشّرات على الأشجار",
+      "firstPage": "zippers--index",
+      "firstSection": "9.3"
+    },
+    {
+      "en": "cycle",
+      "ar": "حلقة",
       "firstPage": "graphs--index",
-      "firstSection": "Adjacency Matrices"
+      "firstSection": "7"
+    },
+    {
+      "en": "declaration",
+      "ar": "تعريف",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "dense",
+      "ar": "كثيفة",
+      "firstPage": "graphs--index",
+      "firstSection": "7.1"
+    },
+    {
+      "en": "depth-first search",
+      "ar": "بحث بالعمق أولا",
+      "firstPage": "graph-algorithms--index",
+      "firstSection": "13.5"
+    },
+    {
+      "en": "dictionaries",
+      "ar": "قواميس",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "dictionary",
+      "ar": "قاموس",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.2"
+    },
+    {
+      "en": "dijkstra’s algorithm",
+      "ar": "خوارزمية ديكسترا",
+      "firstPage": "graph-algorithms--index",
+      "firstSection": "13.3"
+    },
+    {
+      "en": "divide and conquer",
+      "ar": "تقسيم وتغلّب",
+      "firstPage": "sorting--index",
+      "firstSection": "12.2"
+    },
+    {
+      "en": "division",
+      "ar": "قسمة",
+      "firstPage": "arithmetic--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "drawing a cardioid",
+      "ar": "رسم قلب",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.15"
+    },
+    {
+      "en": "drawing a curve",
+      "ar": "رسم منحنى",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.15"
+    },
+    {
+      "en": "edges",
+      "ar": "أضلاع",
+      "firstPage": "graphs--index",
+      "firstSection": "7"
+    },
+    {
+      "en": "euclid’s algorithm",
+      "ar": "خوارزمية الإقليدية",
+      "firstPage": "arithmetic--index",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "evaluation on arrays",
+      "ar": "تقييم على المصفوفات",
+      "firstPage": "sorting--index",
+      "firstSection": "12.6"
+    },
+    {
+      "en": "evaluation on lists",
+      "ar": "تقييم على القوائم",
+      "firstPage": "sorting--index",
+      "firstSection": "12.6"
+    },
+    {
+      "en": "evaluation order",
+      "ar": "ترتيب التقييم",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.6"
+    },
+    {
+      "en": "evaluation protocol",
+      "ar": "بروتوكول التقييم",
+      "firstPage": "sorting--index",
+      "firstSection": "12.6"
+    },
+    {
+      "en": "exception",
+      "ar": "استثناء",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "exceptions",
+      "ar": "استثناءات",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.7"
+    },
+    {
+      "en": "exclusive or",
+      "ar": "فصل حصري",
+      "firstPage": "arrays--index",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "extended euclidean algorithm",
+      "ar": "خوارزمية الإقليدية موسّعة",
+      "firstPage": "arithmetic--index",
+      "firstSection": "10.1"
+    },
+    {
+      "en": "extracting an element",
+      "ar": "استخراج عنصر",
+      "firstPage": "queues--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "for",
+      "ar": "حلقة for",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "for loop",
+      "ar": "حلقة for",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.2"
+    },
+    {
+      "en": "fun of programming",
+      "ar": "متعة برمجة",
+      "firstPage": "queues--index",
+      "firstSection": "6.4"
+    },
+    {
+      "en": "function",
+      "ar": "دالة",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "function declarations",
+      "ar": "إعلانات الدوال",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.4"
     },
     {
       "en": "functor",
@@ -35,10 +468,70 @@
       "firstSection": "Automatic Memory Management"
     },
     {
+      "en": "genericity",
+      "ar": "عمومية",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
+    },
+    {
       "en": "hash table",
       "ar": "جدول تجزئة",
       "firstPage": "sets-and-dictionaries--index",
       "firstSection": "5.3 Hash Tables"
+    },
+    {
+      "en": "hash tables",
+      "ar": "جداول التجزئة",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.6"
+    },
+    {
+      "en": "hash-consing",
+      "ar": "تجزئة",
+      "firstPage": "dynamic-programming--index",
+      "firstSection": "11.5"
+    },
+    {
+      "en": "heap",
+      "ar": "كومة",
+      "firstPage": "queues--index",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "heap structures",
+      "ar": "بنى الأكوام",
+      "firstPage": "queues--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "heapsort",
+      "ar": "ترتيب بالكومة",
+      "firstPage": "queues--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "if-then",
+      "ar": "إذا-فإن",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "if-then-else",
+      "ar": "إذا-فإن-وإلا",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "imperative",
+      "ar": "أمرية",
+      "firstPage": "queues--index",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "indegree",
+      "ar": "درجة الدخول",
+      "firstPage": "graphs--index",
+      "firstSection": "7"
     },
     {
       "en": "infix",
@@ -47,10 +540,148 @@
       "firstSection": "Ropes"
     },
     {
+      "en": "input/output",
+      "ar": "إدخال/الإخراج",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "input/output channels",
+      "ar": "قنوات الإدخال/الإخراج",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.7"
+    },
+    {
+      "en": "inserting an element",
+      "ar": "إدراج عنصر",
+      "firstPage": "queues--index",
+      "firstSection": "6.1"
+    },
+    {
+      "en": "insertion and removal",
+      "ar": "إدراج والإزالة",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.2"
+    },
+    {
+      "en": "interfaces",
+      "ar": "واجهات",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.10"
+    },
+    {
+      "en": "interfaces and persistence",
+      "ar": "واجهات والدوام",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.14"
+    },
+    {
+      "en": "invariants",
+      "ar": "لوازم",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.13"
+    },
+    {
+      "en": "labeled graph",
+      "ar": "رسم بياني موسوم",
+      "firstPage": "graphs--index",
+      "firstSection": "7"
+    },
+    {
+      "en": "library graphics",
+      "ar": "مكتبة رسوميات",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.3"
+    },
+    {
+      "en": "linked lists",
+      "ar": "قوائم مترابطة",
+      "firstPage": "queues--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "list traversals",
+      "ar": "اجتياز القوائم",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.8"
+    },
+    {
+      "en": "lists",
+      "ar": "قوائم",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.8"
+    },
+    {
       "en": "logical and",
       "ar": "العطف المنطقي",
       "firstPage": "arrays--index",
       "firstSection": "Reading"
+    },
+    {
+      "en": "logical or",
+      "ar": "فصل منطقي",
+      "firstPage": "arrays--index",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "logo turtle",
+      "ar": "سلحفاة لوجو",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "mandelbrot set",
+      "ar": "مجموعة ماندلبروت",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.15"
+    },
+    {
+      "en": "marshalling",
+      "ar": "ترميز",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.7"
+    },
+    {
+      "en": "matrices",
+      "ar": "مصفوفات",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.5"
+    },
+    {
+      "en": "matrix calculus",
+      "ar": "حساب المصفوفات",
+      "firstPage": "arithmetic--index",
+      "firstSection": "10.5"
+    },
+    {
+      "en": "measuring execution time",
+      "ar": "قياس زمن تنفيذ",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.3"
+    },
+    {
+      "en": "merge sort",
+      "ar": "ترتيب بالدمج",
+      "firstPage": "sorting--index",
+      "firstSection": "12.3"
+    },
+    {
+      "en": "minimum spanning tree",
+      "ar": "شجرة الممتدة الدنيا",
+      "firstPage": "graph-algorithms--index",
+      "firstSection": "13.5"
+    },
+    {
+      "en": "modification operations",
+      "ar": "عمليات التعديل",
+      "firstPage": "zippers--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "modular arithmetic",
+      "ar": "حسابيات نمطية",
+      "firstPage": "arithmetic--index",
+      "firstSection": "10.5"
     },
     {
       "en": "module",
@@ -60,16 +691,299 @@
       "note": "module is الوحدة النمطية on every page; وحدة alone is unit, so the two are never confused"
     },
     {
+      "en": "module hashtbl",
+      "ar": "وحدة Hashtbl",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.3"
+    },
+    {
+      "en": "modules",
+      "ar": "وحدات النمطية",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.10"
+    },
+    {
+      "en": "multi-set",
+      "ar": "مجموعة المتعددة",
+      "firstPage": "graphs--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "multiple edges",
+      "ar": "أضلاع المتعددة",
+      "firstPage": "graphs--index",
+      "firstSection": "7.5"
+    },
+    {
+      "en": "multiplication",
+      "ar": "ضرب",
+      "firstPage": "arithmetic--index",
+      "firstSection": "10.3"
+    },
+    {
+      "en": "n-ary trees",
+      "ar": "أشجار المتعددة فروع",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.13"
+    },
+    {
+      "en": "navigation operations",
+      "ar": "عمليات التنقّل",
+      "firstPage": "zippers--index",
+      "firstSection": "9.1"
+    },
+    {
+      "en": "negation",
+      "ar": "نفي",
+      "firstPage": "arrays--index",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "notation",
+      "ar": "ترميز",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "online environments",
+      "ar": "بيئات عبر الإنترنت",
+      "firstPage": "working-environment--index",
+      "firstSection": "1.3"
+    },
+    {
+      "en": "other generic functions",
+      "ar": "دوال عامة أخرى",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "outdegree",
+      "ar": "درجة الخروج",
+      "firstPage": "graphs--index",
+      "firstSection": "7"
+    },
+    {
+      "en": "pairs of lists",
+      "ar": "أزواج القوائم",
+      "firstPage": "queues--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "path",
+      "ar": "مسار",
+      "firstPage": "graphs--index",
+      "firstSection": "7"
+    },
+    {
+      "en": "patricia trees",
+      "ar": "أشجار باتريشيا",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.6"
+    },
+    {
+      "en": "pattern matching",
+      "ar": "مطابقة أنماط",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.8"
+    },
+    {
+      "en": "persistent",
+      "ar": "دائمة",
+      "firstPage": "queues--index",
+      "firstSection": "6.2"
+    },
+    {
+      "en": "persistent array",
+      "ar": "مصفوفة دائمة",
+      "firstPage": "arrays--index",
+      "firstSection": "4.4"
+    },
+    {
+      "en": "persistent arrays",
+      "ar": "مصفوفات دائمة",
+      "firstPage": "arrays--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "persistent graphs",
+      "ar": "رسوم البيانية مستدامة",
+      "firstPage": "graphs--index",
+      "firstSection": "7.3"
+    },
+    {
+      "en": "pivot",
+      "ar": "محور",
+      "firstPage": "sorting--index",
+      "firstSection": "12.2"
+    },
+    {
       "en": "polymorphic",
       "ar": "متعدّد الأشكال",
       "firstPage": "first-steps--index",
       "firstSection": "Polymorphism"
     },
     {
+      "en": "polymorphism",
+      "ar": "تعدد الأشكال",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.9"
+    },
+    {
+      "en": "posteriori",
+      "ar": "بعديًّا",
+      "firstPage": "arrays--index",
+      "firstSection": "4.2",
+      "note": "pages also write: بعدية"
+    },
+    {
+      "en": "prefix trees",
+      "ar": "أشجار البادئة",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.6"
+    },
+    {
+      "en": "priori",
+      "ar": "مبدئيًّا",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "priority queue",
+      "ar": "طابور أولوية",
+      "firstPage": "queues--index",
+      "firstSection": "6"
+    },
+    {
+      "en": "priority queues",
+      "ar": "طوابير أولوية",
+      "firstPage": "queues--index",
+      "firstSection": "6.3"
+    },
+    {
+      "en": "private types",
+      "ar": "أنواع الخاصة",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.11"
+    },
+    {
+      "en": "quadtrees",
+      "ar": "أشجار رباعية",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.15"
+    },
+    {
+      "en": "queues",
+      "ar": "طوابير",
+      "firstPage": "queues--index",
+      "firstSection": "6"
+    },
+    {
+      "en": "quicksort",
+      "ar": "ترتيب السريع",
+      "firstPage": "sorting--index",
+      "firstSection": "12.7"
+    },
+    {
+      "en": "reading",
+      "ar": "قراءة",
+      "firstPage": "arrays--index",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "rebalancing",
+      "ar": "إعادة موازنة",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "records",
+      "ar": "سجلات",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.6"
+    },
+    {
+      "en": "remark",
+      "ar": "ملاحظة",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "removing an element",
+      "ar": "إزالة عنصر",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.1"
+    },
+    {
+      "en": "representation of functions",
+      "ar": "تمثيل الدوال",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "resizeable arrays",
+      "ar": "مصفوفات القابلة لتغيير حجم",
+      "firstPage": "arrays--index",
+      "firstSection": "4.5"
+    },
+    {
+      "en": "rope",
+      "ar": "حبل",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "self-balancing",
+      "ar": "ذاتية موازنة",
+      "firstPage": "queues--index",
+      "firstSection": "6.4"
+    },
+    {
+      "en": "self-balancing heaps",
+      "ar": "أكوام ذاتية موازنة",
+      "firstPage": "queues--index",
+      "firstSection": "6.5"
+    },
+    {
+      "en": "sequence",
+      "ar": "تتابع",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "set-theoretic operations",
+      "ar": "عمليات المتعلقة بالمجموعات",
+      "firstPage": "arrays--index",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "sharing",
+      "ar": "مشاركة",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.13"
+    },
+    {
+      "en": "shortest paths",
+      "ar": "مسارات الأقصر",
+      "firstPage": "graph-algorithms--index",
+      "firstSection": "13.5"
+    },
+    {
+      "en": "sieve of eratosthenes",
+      "ar": "غربال إراتوستينس",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.1"
+    },
+    {
       "en": "signature",
       "ar": "توقيعة",
       "firstPage": "first-steps--index",
       "firstSection": "2.11 Logo Turtle"
+    },
+    {
+      "en": "smallest element",
+      "ar": "أصغر عنصر",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.1"
     },
     {
       "en": "sorting",
@@ -84,16 +998,52 @@
       "firstSection": "Right-to-Left and Left-to-Right Iterators on Lists"
     },
     {
+      "en": "subrope extraction",
+      "ar": "استخراج حبل فرعي",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "tail calls",
+      "ar": "استدعاءات الذيلية",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.8"
+    },
+    {
       "en": "tail-recursive",
       "ar": "عودية ذيلية",
       "firstPage": "first-steps--index",
       "firstSection": "Tail Calls"
     },
     {
+      "en": "title page",
+      "ar": "صفحة العنوان",
+      "firstPage": "frontmatter--index",
+      "firstSection": ""
+    },
+    {
+      "en": "type bool",
+      "ar": "نوع bool",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.1"
+    },
+    {
+      "en": "type float",
+      "ar": "نوع float",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.2"
+    },
+    {
       "en": "type-checking",
       "ar": "التحقق من الأنواع",
       "firstPage": "first-steps--index",
       "firstSection": "Type-Checking"
+    },
+    {
+      "en": "union",
+      "ar": "اتحاد",
+      "firstPage": "sets-and-dictionaries--index",
+      "firstSection": "5.5"
     },
     {
       "en": "unit",
@@ -103,10 +1053,65 @@
       "note": "the type is written `unit` in code; وحدة is the word kept for it in prose, and module takes the qualifier نمطية"
     },
     {
+      "en": "update operations",
+      "ar": "عمليات التحديث",
+      "firstPage": "arrays--index",
+      "firstSection": "4.3"
+    },
+    {
+      "en": "value representation",
+      "ar": "تمثيل القيم",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.2"
+    },
+    {
+      "en": "vertices",
+      "ar": "رؤوس",
+      "firstPage": "graphs--index",
+      "firstSection": "7"
+    },
+    {
       "en": "well-typed",
       "ar": "سليم النوع",
       "firstPage": "working-environment--index",
       "firstSection": "1.2 A First OCaml Program"
+    },
+    {
+      "en": "while",
+      "ar": "حلقة while",
+      "firstPage": "ocaml-concepts--index",
+      "firstSection": "3.1"
+    },
+    {
+      "en": "while loop",
+      "ar": "حلقة while",
+      "firstPage": "first-steps--index",
+      "firstSection": "2.5"
+    },
+    {
+      "en": "writing",
+      "ar": "كتابة",
+      "firstPage": "arrays--index",
+      "firstSection": "4.2"
+    },
+    {
+      "en": "zipper",
+      "ar": "سحّاب",
+      "firstPage": "zippers--index",
+      "firstSection": "9",
+      "note": "pages also write: سحّابا"
+    },
+    {
+      "en": "zippers on lists",
+      "ar": "سحّابات على القوائم",
+      "firstPage": "zippers--index",
+      "firstSection": "9.4"
+    },
+    {
+      "en": "zippers on trees",
+      "ar": "سحّابات على الأشجار",
+      "firstPage": "zippers--index",
+      "firstSection": "9.4"
     }
   ]
 }
