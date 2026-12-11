@@ -6,9 +6,10 @@ import MarkdownIt from 'markdown-it';
 import footnotes from 'markdown-it-footnote';
 import hljs from 'highlight.js';
 import { installContentMath } from './lib/content-math.mjs';
-import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, demoteBodyHeadings, stripLeadingFrontmatterBlock, keepLatinParentheticals } from './lib/content-markup.mjs';
+import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, demoteBodyHeadings, stripLeadingFrontmatterBlock, stripTitleAnchors, keepLatinParentheticals } from './lib/content-markup.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
+import { FIGURE_BOOKS, installFigures } from './lib/content-figures.mjs';
 import { assignCaptionIdsInBook } from './lib/caption-ids.mjs';
 import { assignNumberedIdsInBook } from './lib/numbered-ids.mjs';
 import { resolveBasePath } from './lib/base-path.mjs';
@@ -284,6 +285,8 @@ const run = () => {
   fs.rmSync(generatedDir, { recursive: true, force: true });
   fs.mkdirSync(path.join(generatedDir, 'sections'), { recursive: true });
 
+  const figures = installFigures(markdown);
+
   const searchIndex = [];
   const flatSections = [];
   const chaptersByBook = new Map();
@@ -347,7 +350,7 @@ const run = () => {
     for (const chapter of structure.chapters) {
       const chapterEntry = {
         key: chapter.key,
-        title: chapter.titleAr || chapter.title,
+        title: stripTitleAnchors(chapter.titleAr || chapter.title),
         sections: [],
       };
 
@@ -368,6 +371,9 @@ const run = () => {
         const raw = fs.readFileSync(file, 'utf8');
         const { data, content: rawContent } = matter(raw);
         const content = convertCallouts(normalizeSourceMarkup(rawContent));
+        // The title is what the reader prints above the body, so an anchor
+        // marker the source wrote into it (`{#chaprepres}`) stays out of it.
+        const title = stripTitleAnchors(data.title || section.title);
         if (data.lang && data.lang !== 'ar') {
           // A book still in progress publishes only the pages already
           // translated; the remaining source pages stay out of the build so
@@ -379,7 +385,10 @@ const run = () => {
           untranslated.push(`${book.id}/${chapter.key}--${slug} (lang: ${data.lang})`);
         }
         currentSection = `${book.id}/${chapter.key}--${slug}`;
-        let html = markdown.render(content);
+        let html = markdown.render(content, { book: book.id });
+        if (FIGURE_BOOKS.has(book.id)) {
+          html = dropRepeatedLeadingTitle(html, title);
+        }
         html = addHeadingIds(html);
         html = isolateBilingualHeadings(html);
         html = keepLatinParentheticals(html);
@@ -387,7 +396,7 @@ const run = () => {
         html = dedupeIds(html);
         html = withBasePath(html);
 
-        emitSection(book, chapterEntry, slug, data.title || section.title, html);
+        emitSection(book, chapterEntry, slug, title, html);
         count += 1;
       }
 
@@ -420,8 +429,7 @@ const run = () => {
     process.exit(1);
   }
 
-  const tour = library.books.find((book) => book.id === 'go-tour' && book.status === 'translated');
-  if (tour) {
+  const tour = library.books.find((book) => book.id === 'go-tour' && book.status === 'translated');  if (tour) {
     const lessons = JSON.parse(fs.readFileSync(path.join(root, 'src/lib/tour/lessons.json'), 'utf8'));
     const chapters = lessons.map((lesson) => {
       const chapter = { key: lesson.id, title: lesson.title, sections: [] };
@@ -447,6 +455,18 @@ const run = () => {
     const chapters = chaptersByBook.get(book.id);
     return chapters ? { ...book, chapters } : book;
   });
+  if (figures.figures) {
+    console.log(
+      `Figures: ${figures.figures} wrapped, ${figures.captions} with a caption, ` +
+        `${figures.uncaptioned.length} still without one`
+    );
+    if (figures.uncaptioned.length) {
+      fs.writeFileSync(
+        path.join(generatedDir, 'figures-without-captions.json'),
+        JSON.stringify(figures.uncaptioned.sort(), null, 1) + '\n'
+      );
+    }
+  }
   resolveBookReferences(path.join(generatedDir, 'sections'), 'introtcs', basePath);
   for (const book of books) {
     const repointed = linkAcrossSections(path.join(generatedDir, 'sections'), book.id, basePath);

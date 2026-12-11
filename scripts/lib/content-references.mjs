@@ -52,7 +52,7 @@ export function resolveBookReferences(directory, book, base) {
       const heading = element.closest('h1, h2, h3, h4, h5, h6');
       if (heading) {
         label = plainText(heading);
-      } else if (element.tagName === 'IMG') label = 'الشكل التوضيحي';
+      } else if (element.tagName === 'IMG' || element.tagName === 'FIGURE') label = 'الشكل التوضيحي';
       else if (element.classList.contains('callout')) {
         const title = element.querySelector('strong');
         label = title ? plainText(title) : null;

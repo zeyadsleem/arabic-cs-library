@@ -45,11 +45,13 @@ for (const book of books) {
     const source = path.join(sourceDir, file.replace('--index.md', '.md'));
     if (!fs.existsSync(source)) continue;
 
+    // One entry per link in the source, empty destinations included: filtering
+    // the empties out shifted every later destination by one, and a link the
+    // source left empty was repaired with the target of the next link — which
+    // is how a prose cross-reference came to point at a figure's image file.
     const sourceDestinations = [
       ...fs.readFileSync(source, 'utf8').matchAll(linkPattern),
-    ]
-      .map((match) => resolve(match[1]))
-      .filter(Boolean);
+    ].map((match) => resolve(match[1]));
 
     const target = path.join(contentDir, file);
     const raw = fs.readFileSync(target, 'utf8');
