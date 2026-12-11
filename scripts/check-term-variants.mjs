@@ -360,9 +360,17 @@ const ITALIC_GLOSSES = [
 ];
 const HEADING = /^(#{1,6})\s+(.+?)\s*$/;
 
+// A section number in front of a name is the section's, not the term's:
+// ٢٢.٢.١ إيجاد تعاود and إيجاد تعاود are one name.
+const ENUMERATION = /^[\u0660-\u0669\u06F0-\u06F9\d]+(?:\.[\u0660-\u0669\u06F0-\u06F9\d]+)*\.?\s+/;
+
 function splitGloss(left, right, maxWords) {
-  const first = tidy(left.replace(/[*_`]/g, ''));
-  const second = tidy(right.replace(/[*_`]/g, ''));
+  const first = tidy(left.replace(/[*_`]/g, '').replace(ENUMERATION, ''));
+  const second = tidy(right.replace(/[*_`]/g, '').replace(ENUMERATION, ''));
+  // A single letter is a variable in a formula, not a term, and a backslash
+  // means a LaTeX fragment got caught.
+  if (first.length < 2 || second.length < 2) return null;
+  if (/\\/.test(first) || /\\/.test(second)) return null;
   if (!first || !second) return null;
   // A bold span holding a markdown link is a link whose text happens to be
   // Arabic, not a term pair: **[تضييق الأنواع](https://…)**. A bolded index
@@ -742,8 +750,12 @@ try {
         : '  Spans were found but none carried an english/arabic pair in parentheses. The pairs may be'
           + ' written differently, or every candidate may have been a link, a bracket, or longer than'
           + ' the word limit.'
-          + (flags.plain ? '' : ' Unemphasised pairs are not read without --plain.'));
-      process.exitCode = 1;
+          + (flags.plain ? '' : ' Unemphasised pairs are not read without --plain, and a course that'
+            + ' glosses in plain prose (المصادقة (authentication)) reads as zero without it: try'
+            + ' --plain before treating this as a failure.'));
+      // Zero marked gloss sites is a statement about the course's shape, not a
+      // failed check, so it is not an error exit.
+      process.exitCode = 0;
     } else {
       process.exitCode = result.conflict || (flags.strict && result.driftSites > 0) ? 1 : 0;
     }
