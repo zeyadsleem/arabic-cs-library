@@ -1,5 +1,5 @@
 ---
-title: "الموجِّهات"
+title: "الموجّهات"
 book: hono
 chapter: concepts
 slug: routers
@@ -8,13 +8,13 @@ source: https://hono.dev/docs/concepts/routers
 lang: ar
 ---
 
-تُعدّ الموجِّهات (routers) أهم ميزات Hono.
+تُعدّ الموجّهات (routers) أهم ميزات Hono.
 
 يمتلك Hono خمسة موجّهات.
 
 ## RegExpRouter
 
-**RegExpRouter** هو أسرع موجِّه (router) في عالم JavaScript.
+**RegExpRouter** هو أسرع موجّه (router) في عالم JavaScript.
 
 على الرغم من أن هذا يُسمى "RegExp"، إلا أنه ليس تنفيذًا شبيهًا بـ Express يستخدم [`path-to-regexp`](https://github.com/pillarjs/path-to-regexp).
 إنها تستخدم حلقات خطية.
@@ -33,7 +33,7 @@ lang: ar
 
 ## TrieRouter
 
-**TrieRouter** هو الموجِّه (router) الذي يستخدم خوارزمية شجرة Trie.
+**TrieRouter** هو الموجّه (router) الذي يستخدم خوارزمية شجرة Trie.
 مثل RegExpRouter، فإنه لا يستخدم حلقات خطية.
 
 ![](/images/hono/router-tree.jpg)
@@ -43,7 +43,7 @@ lang: ar
 
 ## SmartRouter
 
-**SmartRouter** مفيد عندما تستخدم عدة موجهات (routers). يختار أفضل موجه عن طريق الاستدلال من الموجهات المسجلة.
+**SmartRouter** مفيد عندما تستخدم عدة موجّهات (routers). يختار أفضل موجّه عن طريق الاستدلال من الموجّهات المسجلة.
 يستخدم Hono SmartRouter وRegExpRouter وTrieRouter افتراضياً:
 
 ```ts
@@ -84,7 +84,7 @@ summary for GET /user/lookup/username/hey
 
 ## PatternRouter
 
-**PatternRouter** هو أصغر موجِّه (router) بين موجِّهات Hono.
+**PatternRouter** هو أصغر موجّه (router) بين موجّهات Hono.
 
 بينما Hono مضغوط بالفعل، إذا كنت بحاجة إلى جعله أصغر حتى لبيئة ذات موارد محدودة، استخدم PatternRouter.
 

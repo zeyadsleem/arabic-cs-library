@@ -136,7 +136,7 @@ Total Upload: 11.47 KiB / gzip: 4.34 KiB
 
 **لدى Hono عدة موجّهات**.
 
-**RegExpRouter** هو أسرع موجه (router) في عالم JavaScript. يطابق المسار باستخدام Regex كبير واحد يُنشأ قبل التوزيع (dispatch). مع **SmartRouter**، يدعم جميع أنماط المسارات.
+**RegExpRouter** هو أسرع موجّه (router) في عالم JavaScript. يطابق المسار باستخدام Regex كبير واحد يُنشأ قبل التوزيع (dispatch). مع **SmartRouter**، يدعم جميع أنماط المسارات.
 
 **LinearRouter** يسجل المسارات بسرعة كبيرة، لذا فهو مناسب لبيئة تهيئ التطبيقات في كل مرة. **PatternRouter** ببساطة يضيف النمط ويطابقه، مما يجعله صغيرًا.
 

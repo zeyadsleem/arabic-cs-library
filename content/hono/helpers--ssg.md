@@ -303,7 +303,7 @@ app.get('/old', (c) => c.redirect('/new'))
 
 ### أنواع الخطافات
 
-يمكن للإضافات استخدام الخطّافات (hooks) التالية لتخصيص `toSSG` process:
+يمكن للإضافات استخدام الخطافات (hooks) التالية لتخصيص `toSSG` process:
 
 ```ts
 export type BeforeRequestHook = (req: Request) => Request | false

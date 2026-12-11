@@ -171,7 +171,7 @@ type ResponseType200 = InferResponseType<
 
 ## استجابة عامة
 
-لا يستنتج عميل RPC الخاص بـ Hono أنواع الاستجابات تلقائيًا من معالجات الأخطاء العامة مثل `app.onError()` أو برمجية وسيطة عامة. يمكنك استخدام `ApplyGlobalResponse` أداة مساعدة للأنواع (type helper) لدمج أنواع استجابات الأخطاء العامة في جميع المسارات (routes).
+لا يستنتج عميل RPC الخاص بـ Hono أنواع الاستجابات تلقائيًا من معالجات الأخطاء العامة مثل `app.onError()` أو وسيطة عامة. يمكنك استخدام `ApplyGlobalResponse` أداة مساعدة للأنواع (type helper) لدمج أنواع استجابات الأخطاء العامة في جميع المسارات (routes).
 
 ```ts
 import type { ApplyGlobalResponse } from 'hono/client'
