@@ -1,5 +1,5 @@
 ---
-title: "تنسيق أمر الطباعة"
+title: "Print Statement Formatting (تنسيق أمر الطباعة)"
 ---
 
 > **أهداف التعلّم**

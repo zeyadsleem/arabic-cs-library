@@ -1,5 +1,5 @@
 ---
-title: "إنشاء وحداتك الخاصة"
+title: "Creating Modules (إنشاء وحداتك الخاصة)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-7/5-creating-modules"
 ---

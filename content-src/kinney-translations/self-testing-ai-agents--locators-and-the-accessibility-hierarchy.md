@@ -146,7 +146,7 @@ const analyticsFrame = page.getByTitle('Quarterly dashboard').contentFrame();
 await analyticsFrame.getByRole('button', { name: 'Refresh' }).click();
 ```
 
-تشير [وثائق FrameLocator](https://playwright.dev/docs/api/class-framelocator) إلى هذه الصرامة لسبب ما: إن طابق أكثر من إطار، فإن Playwright يرمي خطأ. هذا جيد. فهو أفضل من النقر داخل أي لوحة معلومات تصادف أنها رُسمت أولًا.
+تشير [وثائق FrameLocator](https://playwright.dev/docs/api/class-framelocator) إلى هذه الصرامة لسبب ما: إن طابق أكثر من إطار، فإن Playwright يرمي خطأ. هذا جيد. فهو أفضل من النقر داخل أي لوحة تحكم تصادف أنها رُسمت أولًا.
 
 ## When `data-testid` is fine (متى يكون `data-testid` مقبولًا)
 

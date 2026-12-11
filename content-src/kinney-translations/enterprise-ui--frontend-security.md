@@ -187,7 +187,7 @@ install:
 
 ### Automated auditing in CI (التدقيق الآلي في CI)
 
-ينبغي أن يكون تدقيق الاعتمادات بوابة حاجبة في [خط أنابيب CI/CD](https://stevekinney.com/courses/enterprise-ui/github-actions) لديك، لا لوحة معلومات يفتحها أحدهم شهريًا:
+ينبغي أن يكون تدقيق الاعتمادات بوابة حاجبة في [خط أنابيب CI/CD](https://stevekinney.com/courses/enterprise-ui/github-actions) لديك، لا لوحة تحكم يفتحها أحدهم شهريًا:
 
 ```yaml
 # Multi-layered dependency security gate

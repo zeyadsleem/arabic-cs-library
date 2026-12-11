@@ -1,5 +1,5 @@
 ---
-title: "Building a Dashboard (بناء لوحة معلومات)"
+title: "Building a Dashboard (بناء لوحة تحكم)"
 ---
 
 لنبدأ ببنية HTML الأساسية الخاصة بلوحة تحليلات بسيطة.
@@ -521,4 +521,4 @@ title: "Building a Dashboard (بناء لوحة معلومات)"
 جرّب بناء هذه الصيغ:
 
 1. **تخطيط مقال مدوّنة**: أنشئ تخطيطًا من ثلاث مناطق مع ترويسة ومحتوى المقال الرئيسي وشريط جانبي لجدول المحتويات باستخدام grid template areas مثل `"header header" "article toc"`
-2. **لوحة معلومات ديناميكية**: وسّع لوحة المعلومات هذه للتعامل مع منطقة «notifications» يمكن تشغيلها وإيقافها بتغيير grid template areas بين حالتي `"header header header"` و`"header header notifications"`
+2. **لوحة تحكم ديناميكية**: وسّع لوحة المعلومات هذه للتعامل مع منطقة «notifications» يمكن تشغيلها وإيقافها بتغيير grid template areas بين حالتي `"header header header"` و`"header header notifications"`

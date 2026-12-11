@@ -4,7 +4,7 @@ lang: ar
 source: https://use-the-index-luke.com/sql/explain-plan/postgresql/filter-predicates
 ---
 
-تستخدم قاعدة بيانات PostgreSQL ثلاث طرق مختلفة لتطبيق جمل `where` (المُسندات):
+تستخدم قاعدة بيانات PostgreSQL ثلاث طرق مختلفة لتطبيق بنود `where` (المُسندات):
 
 مُسند وصول («Index Cond»)
 

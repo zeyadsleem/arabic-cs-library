@@ -225,17 +225,113 @@ export function decodeHtmlEntities(text) {
 const headingText = (html) =>
   decodeHtmlEntities(html.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
 
+/** A chapter page often opens with "Chapter 1: Binary Search (الفصل 1: البحث الثنائي)"
+ * under the title "Binary Search (البحث الثنائي)": the same heading with the
+ * chapter label said twice. */
+const HEADING_LABEL =
+  /^(?:chapter|part|lecture|lesson|section|unit|appendix)\s+(?:\d+|[A-Z])\s*[:.\-\u2013\u2014]\s*|^(?:الفصل|الجزء|المحاضرة|الدرس|القسم|الوحدة|الملحق)\s*[\d\u0660-\u0669]+\s*[:.\-\u2013\u2014]\s*|^[A-Z]\s*:\s*/i;
+
+/** The doc path some imported headings carry after their title, e.g.
+ * "CLI (/docs/concepts/cli)", says nothing the title does not. */
+const withoutSourcePath = (text) => text.replace(/\(\s*(?:https?:\/\/|\/)[^()]*\)/g, '');
+
+/** Leftover source markup: a `{#label}` attribute group that reached a title,
+ * and the space such a removal leaves before a closing parenthesis. */
+const withoutMarkupNoise = (text) =>
+  text
+    .replace(/\{[^{}]*\}/g, ' ')
+    .replace(/\(\s+/g, '(')
+    .replace(/\s+\)/g, ')')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+/** Drop a chapter or part label from the start of the heading and from the
+ * start of each parenthetical, then collapse the space it leaves. */
+const withoutLabels = (text) =>
+  text
+    .split('(')
+    .map((part) => part.replace(HEADING_LABEL, ''))
+    .join('(')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+/** A section number in front of a heading ("3 Counting", "12.10 k-connected
+ * Graphs") is the chapter's numbering, not part of what the heading says. */
+const withoutNumbering = (text) => text.replace(/^\d+(?:\.\d+)*[.)]?\s+/, '');
+
+const HEADING_BOUNDARY = /^\s*[):;,.\-\u2013\u2014\u00bb\u00ab"'\u2026\]\uff08(\[]/;
+
+/** Whether a body heading says the same thing as the page title: the same text,
+ * or the title with a label in front of it, or one of the two cut short at a
+ * boundary ("Recitation 10 (الجلسة التطبيقية 10)" under the longer title it
+ * opens). "500 سطر أو أقل" under the title "مقدّمة" is neither, and stays. */
+export function sameHeading(a, b) {
+  const clean = (text) =>
+    withoutNumbering(withoutLabels(withoutSourcePath(withoutMarkupNoise(text))))
+      .toLowerCase()
+      // A hyphen and a space are the same word break for this comparison:
+      // "Polynomial-time reductions" and "Polynomial time reductions".
+      .replace(/[\-\u2010-\u2015]+/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  const left = clean(a);
+  const right = clean(b);
+  if (!left || !right) return false;
+  if (left === right) return true;
+  const [short, long] = left.length <= right.length ? [left, right] : [right, left];
+  if (!long.startsWith(short)) return false;
+  return HEADING_BOUNDARY.test(long.slice(short.length));
+}
+
 /** The reader prints the page title above the body, so a body that opens with an
  * <h1> repeating that title shows the title twice. Drop the body's opening
- * heading only when it says the same thing as the title: a first heading that
+ * heading only when it says the same thing as the title; a first heading that
  * says something else is the page's own content and stays.
  * @param {string} html @param {string} title @returns {string}
  */
 export function dropRepeatedLeadingTitle(html, title) {
   const match = html.match(/^\s*<h1[^>]*>([\s\S]*?)<\/h1>/);
   if (!match || !title) return html;
-  if (headingText(match[1]) !== headingText(title)) return html;
-  return html.slice(match[0].length).replace(/^\s+/, '');
+  if (!sameHeading(headingText(match[1]), headingText(title))) return html;
+  // The heading can carry the anchor a `{#label}` in the source names, and
+  // prose elsewhere links to it. The title it repeats is still on the page, so
+  // the anchor stays even though the heading goes.
+  const anchors = [...match[0].matchAll(/\sid="([^"]+)"/g)]
+    .map(([, id]) => `<span class="content-anchor" id="${id}"></span>`)
+    .join('');
+  return anchors + html.slice(match[0].length).replace(/^\s+/, '');
+}
+
+/** Some imported pages kept a second frontmatter block at the top of the body
+ * (`---\ntitle: ...\ntitleTemplate: ':title'\n---`). gray-matter strips only the
+ * first, so the second reached markdown-it, where the closing `---` made a setext
+ * heading out of the lines above it: the page grew a giant heading reading
+ * "title: Hono - ...". Drop a leading block that is only `key: value` lines.
+ * @param {string} source @returns {string}
+ */
+export function stripLeadingFrontmatterBlock(source) {
+  let text = source;
+  for (;;) {
+    const match = text.match(/^\s*---[ \t]*\n([\s\S]*?)\n---[ \t]*(?:\n|$)/);
+    if (!match) return text;
+    const lines = match[1].split('\n').filter((line) => line.trim());
+    if (!lines.length) return text;
+    const isFrontmatter = lines.every((line) => /^[A-Za-z_][\w-]*\s*:/.test(line.trim()));
+    if (!isFrontmatter) return text;
+    text = text.slice(match[0].length);
+  }
+}
+
+/** An h1 in a page body is the page title, and the reader already prints that
+ * from the frontmatter. Imported pages that open every section with `#` (or
+ * repeat the book's own title line) must not mint a second page title, so any
+ * h1 left after the repeated-title pass becomes a section heading.
+ * @param {string} html @returns {string}
+ */
+export function demoteBodyHeadings(html) {
+  return html
+    .replace(/<h1(\s[^>]*)?>/g, (match, attrs = '') => `<h2${attrs}>`)
+    .replace(/<\/h1>/g, '</h2>');
 }
 
 /** A bilingual heading reads English first on an Arabic page. The heading is

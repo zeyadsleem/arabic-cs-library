@@ -1,5 +1,5 @@
 ---
-title: "Db2 (LUW) Example Scripts for “The Where Clause” (سكربتات أمثلة Db2 (LUW) لـ«جملة WHERE»)"
+title: "Db2 (LUW) Example Scripts for “The Where Clause” (سكربتات أمثلة Db2 (LUW) لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/db2/where-clause
 ---
@@ -10,7 +10,7 @@ source: https://use-the-index-luke.com/sql/example-schema/db2/where-clause
 
 ينشئ السكربت التالي جدول `EMPLOYEES` بألف مدخل.
 
-والسكربت مخصص للتشغيل من سطر أوامر `db2`. ويستخدم الفاصلة المنقوطة (;) فاصلاً عادياً للعبارات، لكنه يستخدم فاصلتين منقوطتين (;;) لإنهاء شيفرة PL/SQL.
+والسكربت مخصص للتشغيل من سطر أوامر `db2`. ويستخدم الفاصلة المنقوطة (;) فاصلاً عادياً للجمل، لكنه يستخدم فاصلتين منقوطتين (;;) لإنهاء شيفرة PL/SQL.
 
 ```sql
 CREATE TABLE employees (

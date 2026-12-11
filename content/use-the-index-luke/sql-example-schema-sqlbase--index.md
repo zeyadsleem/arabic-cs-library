@@ -8,5 +8,5 @@ source: https://use-the-index-luke.com/sql/example-schema/sqlbase
 
 ## Contents (المحتويات)
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-sqlbase-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-sqlbase-where-clause/index)*
 2. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-sqlbase-join/index)*

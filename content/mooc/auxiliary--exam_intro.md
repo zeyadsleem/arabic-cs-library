@@ -1,5 +1,5 @@
 ---
-title: "اختبار مقدمة في البرمجة 05.09."
+title: "Exam Intro (اختبار مقدمة في البرمجة 05.09.)"
 lang: ar
 source: "https://programming-26.mooc.fi/exam-intro"
 ---

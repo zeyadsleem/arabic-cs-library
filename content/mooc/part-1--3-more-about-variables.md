@@ -1,5 +1,5 @@
 ---
-title: "المزيد عن المتغيّرات"
+title: "More About Variables (المزيد عن المتغيّرات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-1/3-more-about-variables"
 ---

@@ -12,6 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
   BOOK_ID,
+  CHAPTER,
   lessons,
   readTranslation,
   translationsDirectory,
@@ -45,8 +46,13 @@ const main = () => {
       continue;
     }
 
+    // The chapter's first lesson is the chapter's index page. `build-content.mjs`
+    // publishes the first section of a chapter as `<chapter>--index.md`, so a
+    // first lesson written under its own slug was read by nothing and the page
+    // never reached the site.
+    const pageKey = lesson.order === 0 ? `${CHAPTER}--index` : lesson.key;
     fs.writeFileSync(
-      path.join(outputDirectory, `${lesson.key}.md`),
+      path.join(outputDirectory, `${pageKey}.md`),
       `---\ntitle: ${JSON.stringify(translation.title)}\nlang: ar\nsource: ${JSON.stringify(
         `https://www.youtube.com/watch?v=${lesson.video.videoId}&t=${lesson.start}s`
       )}\n---\n\n${translation.body.trim()}\n`

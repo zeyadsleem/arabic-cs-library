@@ -132,8 +132,8 @@
     {
       "en": "base class",
       "ar": "صنف أساس",
-      "firstPage": "strings--index",
-      "firstSection": "Strings"
+      "firstPage": "the-lox-language--index",
+      "firstSection": "The Lox Language"
     },
     {
       "en": "base pointer",
@@ -330,8 +330,8 @@
     {
       "en": "call frames",
       "ar": "إطارات استدعاء",
-      "firstPage": "closures--index",
-      "firstSection": "Closures"
+      "firstPage": "calls-and-functions--index",
+      "firstSection": "Calls and Functions"
     },
     {
       "en": "call stack",

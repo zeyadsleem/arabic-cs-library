@@ -1,5 +1,5 @@
 ---
-title: "دمج الشروط"
+title: "Combining Conditions (دمج الشروط)"
 ---
 
 > **أهداف التعلّم**

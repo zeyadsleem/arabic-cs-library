@@ -61,7 +61,7 @@ source: "https://stevekinney.com/courses/figma/creating-a-callout-component"
 
 ![إنشاء خاصية منطقية لمتن الصندوق التوضيحي](/images/kinney/f15bd086986992d5.webp)
 
-## Adding variants (إضافة الأنماط البديلة)
+## Adding variants (إضافة المُبدّلات)
 
 نريد الآن إضافة **variants (المُبدّلات)** التالية:
 
@@ -72,7 +72,7 @@ source: "https://stevekinney.com/courses/figma/creating-a-callout-component"
 - Warning
 - Danger
 
-يمكنك إنشاء [أنماط بديلة](https://stevekinney.com/courses/figma/variants) تعدّل فيها الألوان وفق [الألوان الدلالية](https://stevekinney.com/courses/figma/semantic-colors) التي أعددناها سابقًا. ويمكنك أيضًا المضي قدمًا وضبط أيقونة افتراضية لكل نمط — ويمكن تجاوز ذلك بـ properties المتداخلة التي أعددناها سابقًا.
+يمكنك إنشاء [مُبدّلات](https://stevekinney.com/courses/figma/variants) تعدّل فيها الألوان وفق [الألوان الدلالية](https://stevekinney.com/courses/figma/semantic-colors) التي أعددناها سابقًا. ويمكنك أيضًا المضي قدمًا وضبط أيقونة افتراضية لكل نمط — ويمكن تجاوز ذلك بـ properties المتداخلة التي أعددناها سابقًا.
 
 ![خصائص مكوّن الصندوق التوضيحي](/images/kinney/57fa10ef8b4d5cd6.webp)
 

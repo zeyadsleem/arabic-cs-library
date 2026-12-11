@@ -1,17 +1,17 @@
 ---
-title: "الجزء 4"
+title: "Part 4 (الجزء 4)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-4"
 ---
 
 **صفحات هذا القسم:**
 
-- [محرر Visual Studio Code ومفسر Python وأداة التنقيح المدمجة](/book/mooc/part-4/1-vscode)
-- [المزيد من الدوال](/book/mooc/part-4/2-more-functions)
-- [القوائم](/book/mooc/part-4/3-lists)
-- [التكرار المحدَّد](/book/mooc/part-4/4-definite-iteration)
-- [تنسيق أمر الطباعة](/book/mooc/part-4/5-print-statement-formatting)
-- [المزيد من السلاسل النصية والقوائم](/book/mooc/part-4/6-strings-and-lists)
+- [محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة](/book/mooc/part-4/1-vscode)
+- [More Functions (المزيد من الدوال)](/book/mooc/part-4/2-more-functions)
+- [Lists (القوائم)](/book/mooc/part-4/3-lists)
+- [Definite Iteration (التكرار المحدَّد)](/book/mooc/part-4/4-definite-iteration)
+- [Print Statement Formatting (تنسيق أمر الطباعة)](/book/mooc/part-4/5-print-statement-formatting)
+- [Strings and Lists (المزيد من السلاسل النصية والقوائم)](/book/mooc/part-4/6-strings-and-lists)
 
 **تمارين هذا القسم:**
 

@@ -63,9 +63,9 @@ title: "Creating a Button Component (إنشاء مكوّن زرّ)"
 
 ![مكوّن الزرّ الأساسي لدينا](/images/kinney/05d72bba334e67b5.webp)
 
-## Creating variants (إنشاء الأنماط البديلة)
+## Creating variants (إنشاء المُبدّلات)
 
-سأنشئ مكوّنًا ثم أعطيه ثلاثة أنماط بديلة للحالة. وسأسمّي الطبقات كما يلي:
+سأنشئ مكوّنًا ثم أعطيه ثلاثة مُبدّلات للحالة. وسأسمّي الطبقات كما يلي:
 
 - **Primary Button/State=Default**
 - **Primary Button/State=Hover**

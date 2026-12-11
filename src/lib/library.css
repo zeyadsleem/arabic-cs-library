@@ -270,7 +270,7 @@ html[dir='ltr'] .press-header__rule {
 }
 
 .stat span {
-  font-size: var(--text-xs);
+  font-size: var(--text-s);
   color: var(--ink-3);
 }
 
@@ -1285,6 +1285,14 @@ html[dir='ltr'] .press-header__rule {
   min-width: 0;
 }
 
+/* Each entry takes its direction from its own first strong character, so an
+   English heading signature is a left-to-right paragraph of its own: it wraps
+   in reading order and starts where an English line starts, instead of being
+   laid out and aligned by the card's right-to-left direction. */
+.toc-inline li[dir='auto'] {
+  text-align: start;
+}
+
 .toc-inline a {
   display: block;
   padding-block: var(--space-1);
@@ -1903,6 +1911,44 @@ html[dir='ltr'] .press-header__rule {
   }
 }
 
+/* ==========================================================================
+   Scroll edges
+   A sideways scroller that clips silently looks broken: the reader sees a word
+   cut in half and no sign there is more. scroll-edges.js puts these classes on
+   the element when the real overflow says there is something behind that edge,
+   so the fade only appears when it is true and flips as the reader scrolls.
+   ========================================================================== */
+
+html[dir='rtl'] .scroll-edge--more-start,
+html[dir='ltr'] .scroll-edge--more-end {
+  -webkit-mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
+  mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
+}
+
+html[dir='rtl'] .scroll-edge--more-end,
+html[dir='ltr'] .scroll-edge--more-start {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
+  mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
+}
+
+html[dir='rtl'] .scroll-edge--more-start.scroll-edge--more-end,
+html[dir='ltr'] .scroll-edge--more-start.scroll-edge--more-end {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 2.5rem,
+    #000 calc(100% - 2.5rem),
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 2.5rem,
+    #000 calc(100% - 2.5rem),
+    transparent 100%
+  );
+}
+
 @media (max-width: 48rem) {
   :root {
     --header-h: 3.5rem;
@@ -1962,44 +2008,6 @@ html[dir='ltr'] .press-header__rule {
 
   .catalogue__bar::-webkit-scrollbar {
     display: none;
-  }
-
-  html[dir='rtl'] .catalogue__bar--more-start {
-    -webkit-mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
-    mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
-  }
-
-  html[dir='rtl'] .catalogue__bar--more-end {
-    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
-    mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
-  }
-
-  html[dir='ltr'] .catalogue__bar--more-start {
-    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
-    mask-image: linear-gradient(to right, transparent 0, #000 2.5rem);
-  }
-
-  html[dir='ltr'] .catalogue__bar--more-end {
-    -webkit-mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
-    mask-image: linear-gradient(to left, transparent 0, #000 2.5rem);
-  }
-
-  html[dir='rtl'] .catalogue__bar--more-start.catalogue__bar--more-end,
-  html[dir='ltr'] .catalogue__bar--more-start.catalogue__bar--more-end {
-    -webkit-mask-image: linear-gradient(
-      to right,
-      transparent 0,
-      #000 2.5rem,
-      #000 calc(100% - 2.5rem),
-      transparent 100%
-    );
-    mask-image: linear-gradient(
-      to right,
-      transparent 0,
-      #000 2.5rem,
-      #000 calc(100% - 2.5rem),
-      transparent 100%
-    );
   }
 
   .chip,

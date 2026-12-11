@@ -142,7 +142,7 @@ EXPLAIN
          Index Cond: (sale_date = (now() - '1 day'::interval day))
 ```
 
-ويكشف حذف جملة `NULLS LAST` من الفهرس أمراً مثيراً للاهتمام:
+ويكشف حذف بند `NULLS LAST` من الفهرس أمراً مثيراً للاهتمام:
 
 ```sql
   DROP INDEX sales_dt_pr;
@@ -166,7 +166,7 @@ EXPLAIN
          Index Cond: (sale_date = (now() - '1 day'::interval day))
 ```
 
-يُقرأ الفهرس بالاتجاه المعاكس رغم أن جملة SQL لا تتطلب ذلك. ويبدو أن PostgreSQL يستخدم `GROUP BY PRODUCT_ID` داخلياً لجلب النتيجة المرتَّبة مسبقاً. وتضيف الحالة التالية جملة `order by` بالترتيب المعاكس.
+يُقرأ الفهرس بالاتجاه المعاكس رغم أن جملة SQL لا تتطلب ذلك. ويبدو أن PostgreSQL يستخدم `GROUP BY PRODUCT_ID` داخلياً لجلب النتيجة المرتَّبة مسبقاً. وتضيف الحالة التالية بند `order by` بالترتيب المعاكس.
 
 ```
 EXPLAIN
@@ -186,7 +186,7 @@ EXPLAIN
          Index Cond: (sale_date = (now() - '1 day'::interval day))
 ```
 
-إذن، يبدو أن `order by` الضمنية غير مثبتة في الشيفرة. ويبيّن اختبارنا التالي أن PostgreSQL يستطيع فعلاً استخدام مثل هذا الفهرس، لكن فقط إذا طلبت جملة `order by` صريحة الترتيب نفسه:
+إذن، يبدو أن `order by` الضمنية غير مثبتة في الشيفرة. ويبيّن اختبارنا التالي أن PostgreSQL يستطيع فعلاً استخدام مثل هذا الفهرس، لكن فقط إذا طلب بند `order by` صريح الترتيب نفسه:
 
 ```sql
   DROP INDEX sales_dt_pr;
@@ -211,7 +211,7 @@ EXPLAIN
          Index Cond: (sale_date = (now() - '1 day'::interval day))
 ```
 
-وهو ينفّذ `group by` متدفقة حتى عندما يكون الفهرس معرَّفاً بـ`NULLS LAST`، إذا كانت جملة `order by` ترتّب بالطريقة نفسها صراحةً. وإلا فإنه يستخدم جملة `order by` داخلية تتجاهل تحديد `NULLS` في الفهرس.
+وهو ينفّذ `group by` متدفقة حتى عندما يكون الفهرس معرَّفاً بـ`NULLS LAST`، إذا كان بند `order by` يرتّب بالطريقة نفسها صراحةً. وإلا فإنه يستخدم بند `order by` داخلي يتجاهل تحديد `NULLS` في الفهرس.
 
 ويكشف اختبار إضافي أن المشكلة موجودة في فهارس `ASC` مع `NULLS FIRST`:
 
@@ -238,7 +238,7 @@ EXPLAIN
          Index Cond: (sale_date = (now() - '1 day'::interval day))
 ```
 
-لكن بحذف جملة `order by`:
+لكن بحذف بند `order by`:
 
 ```
 EXPLAIN

@@ -298,7 +298,7 @@ SELECT me.employee_id, me.subsidiary_id, me.last_name
  ORDER BY sales.employee_id, sales.subsidiary_id
 ```
 
-لاحظ جملة `order by` — فالتطبيق لم يطلبها. ويجب على قاعدة البيانات فرز مجموعة النتائج وفقها، وقد يستغرق ذلك وقتاً.
+لاحظ بند `order by` — فالتطبيق لم يطلبها. ويجب على قاعدة البيانات فرز مجموعة النتائج وفقها، وقد يستغرق ذلك وقتاً.
 
 PHP
 
@@ -356,7 +356,7 @@ Predicate Information
       STOP (Q2.EMPLOYEE_ID = Q3.EMPLOYEE_ID)
 ```
 
-أُزيل `UPPER` من جملة `where` للحصول على النتيجة المتوقعة.
+أُزيل `UPPER` من بند `where` للحصول على النتيجة المتوقعة.
 
 Oracle
 

@@ -1,5 +1,5 @@
 ---
-title: "دليل بيانات الترويسة الأمامية"
+title: "Frontmatter Guide (دليل بيانات الترويسة الأمامية)"
 ---
 
 ### Kaikki mahdolliset frontmatter-fieldit: (جميع حقول بيانات الترويسة الأمامية الممكنة:)

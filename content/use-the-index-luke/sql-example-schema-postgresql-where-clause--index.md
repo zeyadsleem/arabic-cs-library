@@ -1,5 +1,5 @@
 ---
-title: "PostgreSQL Example Scripts for “The Where Clause” (سكربتات أمثلة PostgreSQL لـ«جملة WHERE»)"
+title: "PostgreSQL Example Scripts for “The Where Clause” (سكربتات أمثلة PostgreSQL لـ«بند WHERE»)"
 lang: ar
 source: https://use-the-index-luke.com/sql/example-schema/postgresql/where-clause
 ---

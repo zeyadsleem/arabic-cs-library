@@ -1,15 +1,15 @@
 ---
-title: "الجزء 11"
+title: "Part 11 (الجزء 11)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-11"
 ---
 
 **صفحات هذا القسم:**
 
-- [إدراكات القوائم](/book/mooc/part-11/1-list-comprehensions)
-- [المزيد من الإدراكات](/book/mooc/part-11/2-more-comprehensions)
-- [التعاود](/book/mooc/part-11/3-recursion)
-- [المزيد من أمثلة التعاود](/book/mooc/part-11/4-more-recursion-examples)
+- [List Comprehensions (إدراكات القوائم)](/book/mooc/part-11/1-list-comprehensions)
+- [More Comprehensions (المزيد من الإدراكات)](/book/mooc/part-11/2-more-comprehensions)
+- [Recursion (التعاود)](/book/mooc/part-11/3-recursion)
+- [More Recursion Examples (المزيد من أمثلة التعاود)](/book/mooc/part-11/4-more-recursion-examples)
 
 **تمارين هذا القسم:**
 

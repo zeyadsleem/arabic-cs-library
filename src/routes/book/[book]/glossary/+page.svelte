@@ -1,4 +1,6 @@
 <script>
+  import { scrollEdges } from '$lib/scroll-edges.js';
+
   let { data } = $props();
   const { book, glossary } = data;
 </script>
@@ -7,10 +9,10 @@
   <title>معجم {book.title}</title>
 </svelte:head>
 
-<div class="container glossary-page">
+<div class="container glossary-page" use:scrollEdges>
   <article class="glossary">
     <h1>Glossary / معجم</h1>
-    <div class="glossary__scroll">
+    <div class="glossary__scroll" data-scroll-edge>
       <table>
         <thead>
           <tr>

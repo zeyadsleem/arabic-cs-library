@@ -72,12 +72,22 @@
       blocks.push('<pre class="aq-code" dir="ltr" data-lang="' + esc(lang) + '"><code>' + esc(code.replace(/\n$/, '')) + '</code></pre>');
       return '\u0000B' + (blocks.length - 1) + '\u0000';
     });
+    // Inline code goes in first, behind a placeholder, so the emphasis rules
+    // below cannot reach inside it: an option that carries a real token such as
+    // `(*` or `*)` must not turn into italics on the way to the page.
+    var codes = [];
     var out = esc(src)
-      .replace(/`([^`]+)`/g, '<code dir="ltr">$1</code>')
+      .replace(/`([^`]+)`/g, function (_m, code) {
+        codes.push(code);
+        return '\u0000C' + (codes.length - 1) + '\u0000';
+      })
       .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
       .replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1<em>$2</em>')
       .replace(/\n{2,}/g, '</p><p>')
-      .replace(/\n/g, '<br>');
+      .replace(/\n/g, '<br>')
+      .replace(/\u0000C(\d+)\u0000/g, function (_m, i) {
+        return '<code dir="ltr">' + codes[Number(i)] + '</code>';
+      });
     out = '<p>' + out + '</p>';
     return out.replace(/\u0000B(\d+)\u0000/g, function (_m, i) {
       return blocks[Number(i)];

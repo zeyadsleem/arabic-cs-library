@@ -10,7 +10,7 @@ source: https://use-the-index-luke.com/sql/example-schema/postgresql/partial-res
 
 ## Querying Top-N Rows (الاستعلام عن صفوف Top-N)
 
-أولاً، باستخدام فهرس لجملة `where` فقط:
+أولاً، باستخدام فهرس لبند `where` فقط:
 
 ```sql
 DROP INDEX scale_fast;
@@ -27,7 +27,7 @@ SELECT *
        AS (sec INT, seconds INTERVAL, cnt_rows INT);
 ```
 
-ثم باستخدام Top-N متدفق مع فهرس يغطي جملة `order by`:
+ثم باستخدام Top-N متدفق مع فهرس يغطي بند `order by`:
 
 ```sql
 CREATE INDEX scale_fast ON scale_data (SECTION, ID2, ID1);
@@ -144,4 +144,4 @@ Subquery Scan on tmp  (cost=606750.08..649178.30 rows=6061)
        -> Seq Scan on sales  (cost=0.00..55417.35 rows=1212235)
 ```
 
-تقرأ قاعدة البيانات الجدول بأكمله (`Seq Scan`) وترتّبه (`Sort`). ولا توجد عملية `Limit` تدل على إدراك الغرض من العبارة.
+تقرأ قاعدة البيانات الجدول بأكمله (`Seq Scan`) وترتّبه (`Sort`). ولا توجد عملية `Limit` تدل على إدراك الغرض من الجملة.

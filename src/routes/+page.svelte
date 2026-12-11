@@ -2,6 +2,8 @@
   import { books, bookPath, library } from '$lib/content.js';
   import { withBasePath } from '$lib/html.js';
   import { readPosition } from '$lib/reading.js';
+  import { scrollEdges } from '$lib/scroll-edges.js';
+  import { countedNoun } from '$lib/arabic-count.js';
 
   const cloth = {
     foundations: '#31405a',
@@ -38,31 +40,6 @@
   let sort = $state('stage');
   let view = $state('grid');
   let lastRead = $state(null);
-  let bar = $state(null);
-  let barEdges = $state({ start: false, end: false });
-
-  // The filter bar scrolls sideways on phones. The fade on each edge is driven
-  // by the real overflow, so it only shows on the side that still has controls
-  // behind it, in either text direction.
-  const syncBarEdges = () => {
-    if (!bar) return;
-    const max = bar.scrollWidth - bar.clientWidth;
-    if (max <= 1) {
-      barEdges = { start: false, end: false };
-      return;
-    }
-    const rtl = getComputedStyle(bar).direction === 'rtl';
-    const offset = rtl ? -bar.scrollLeft : bar.scrollLeft;
-    barEdges = { start: offset > 1, end: offset < max - 1 };
-  };
-
-  $effect(() => {
-    void visible.length;
-    if (!bar) return;
-    syncBarEdges();
-    window.addEventListener('resize', syncBarEdges);
-    return () => window.removeEventListener('resize', syncBarEdges);
-  });
 
   $effect(() => {
     lastRead = readPosition();
@@ -98,6 +75,80 @@
       blocked: 'badge--blocked',
       reference: 'badge--reference',
     })[book.status] || 'badge--planned';
+
+  // The counts on this page change as the library grows, so the noun after each
+  // number is chosen from the number itself. "كتاباً" is right for 60 and wrong
+  // for 0, 1 and 2.
+  const completeBooks = $derived(
+    countedNoun(translated.length, {
+      zero: 'كتاب مكتمل',
+      one: 'كتاب واحد مكتمل',
+      two: 'كتابان مكتملان',
+      few: 'كتب مكتملة',
+      many: 'كتاباً مكتملاً',
+      hundred: 'كتاب مكتمل',
+    })
+  );
+  const inProgressBooks = $derived(
+    countedNoun(inProgress.length, {
+      zero: 'كتاب قيد الإنجاز',
+      one: 'كتاب واحد قيد الإنجاز',
+      two: 'كتابان قيد الإنجاز',
+      few: 'كتب قيد الإنجاز',
+      many: 'كتاباً قيد الإنجاز',
+      hundred: 'كتاب قيد الإنجاز',
+    })
+  );
+  const pageLabel = (pages) =>
+    countedNoun(pages, {
+      zero: 'صفحة',
+      one: 'صفحة واحدة',
+      two: 'صفحتان',
+      few: 'صفحات',
+      many: 'صفحة',
+      hundred: 'صفحة',
+    });
+
+  const pageCount = $derived(
+    countedNoun(totalPages, {
+      zero: 'صفحة مترجمة',
+      one: 'صفحة مترجمة واحدة',
+      two: 'صفحتان مترجمتان',
+      few: 'صفحات مترجمة',
+      many: 'صفحة مترجمة',
+      hundred: 'صفحة مترجمة',
+    })
+  );
+  const sectionCount = $derived(
+    countedNoun(library.sections.length, {
+      zero: 'قسم للقراءة',
+      one: 'قسم واحد للقراءة',
+      two: 'قسمان للقراءة',
+      few: 'أقسام للقراءة',
+      many: 'قسماً للقراءة',
+      hundred: 'قسم للقراءة',
+    })
+  );
+  const queuedSources = $derived(
+    countedNoun(queued.length, {
+      zero: 'مصدر في الطابور',
+      one: 'مصدر واحد في الطابور',
+      two: 'مصدران في الطابور',
+      few: 'مصادر في الطابور',
+      many: 'مصدراً في الطابور',
+      hundred: 'مصدر في الطابور',
+    })
+  );
+  const visibleBooks = $derived(
+    countedNoun(visible.length, {
+      zero: 'لا كتاب',
+      one: 'كتاب واحد',
+      two: 'كتابان',
+      few: 'كتب',
+      many: 'كتاباً',
+      hundred: 'كتاب',
+    })
+  );
 </script>
 
 <svelte:head>
@@ -113,22 +164,22 @@
     </p>
     <div class="intro__stats">
       <span class="stat"
-        ><b>{translated.length}</b><span>كتاباً مكتملاً</span></span
+        ><b>{translated.length}</b><span>{completeBooks}</span></span
       >
       {#if inProgress.length}
         <span class="stat"
-          ><b>{inProgress.length}</b><span>كتاباً قيد الإنجاز</span></span
+          ><b>{inProgress.length}</b><span>{inProgressBooks}</span></span
         >
       {/if}
       <span class="stat"
         ><b>{totalPages.toLocaleString('en-US')}</b
-        ><span>صفحة مترجمة</span></span
+        ><span>{pageCount}</span></span
       >
       <span class="stat"
-        ><b>{library.sections.length}</b><span>قسماً للقراءة</span></span
+        ><b>{library.sections.length}</b><span>{sectionCount}</span></span
       >
       <span class="stat"
-        ><b>{queued.length}</b><span>مصدراً في الطابور</span></span
+        ><b>{queued.length}</b><span>{queuedSources}</span></span
       >
     </div>
 
@@ -145,13 +196,7 @@
 </section>
 
 <div class="container catalogue">
-  <div
-    class="catalogue__bar"
-    class:catalogue__bar--more-start={barEdges.start}
-    class:catalogue__bar--more-end={barEdges.end}
-    bind:this={bar}
-    onscroll={syncBarEdges}
-  >
+  <div class="catalogue__bar" data-scroll-edge use:scrollEdges>
     <button
       class="chip"
       class:chip--on={filter === 'all'}
@@ -180,7 +225,7 @@
       aria-label="تبديل طريقة العرض"
       >{view === 'grid' ? 'عرض قائمة' : 'عرض شبكة'}</button
     >
-    <span class="catalogue__count">{visible.length} كتاباً</span>
+    <span class="catalogue__count">{visible.length} {visibleBooks}</span>
   </div>
 
   {#if view === 'grid'}
@@ -197,7 +242,7 @@
             <p class="book-card__author">{book.author}</p>
             <p class="book-card__description">{book.description}</p>
             <span class="book-card__foot">
-              {#if book.pages}<span>{book.pages} صفحة</span>{/if}
+              {#if book.pages}<span>{book.pages} {pageLabel(book.pages)}</span>{/if}
               <span class="badge {statusClass(book)}">{statusLabel(book)}</span>
               <span class="book-card__cta">
                 {readable(book) ? 'اقرأ ←' : 'التفاصيل ←'}
@@ -219,7 +264,7 @@
             <span class="book-list-row__title">{book.title}</span>
             <span class="book-list-row__author">{book.author}</span>
             <span class="book-list-row__meta"
-              >{book.pages ? `${book.pages} صفحة` : '—'}</span
+              >{book.pages ? `${book.pages} ${pageLabel(book.pages)}` : '—'}</span
             >
             <span class="badge {statusClass(book)}">{statusLabel(book)}</span>
           </a>

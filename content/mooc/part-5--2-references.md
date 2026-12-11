@@ -1,5 +1,5 @@
 ---
-title: "المراجع"
+title: "References (المراجع)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-5/2-references"
 ---

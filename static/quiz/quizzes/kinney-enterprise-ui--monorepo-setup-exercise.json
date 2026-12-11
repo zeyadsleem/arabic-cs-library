@@ -17,7 +17,7 @@
       "answer": [
         "3"
       ],
-      "explanation": "«تضم **workspace (مساحة العمل)** أربع حزم (`analytics` و`users` و`ui` و`shared`) وتطبيق لوحة معلومات، لكن لا يوجد تنسيق للبناء.»"
+      "explanation": "«تضم **workspace (مساحة العمل)** أربع حزم (`analytics` و`users` و`ui` و`shared`) وتطبيق لوحة تحكم، لكن لا يوجد تنسيق للبناء.»"
     },
     {
       "id": "mre-rec",

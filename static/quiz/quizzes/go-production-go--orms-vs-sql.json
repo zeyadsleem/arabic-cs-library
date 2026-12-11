@@ -1,6 +1,6 @@
 {
   "id": "go-production/go/orms-vs-sql",
-  "title": "ORM أم SQL مباشر",
+  "title": "ORMs vs raw SQL (ORM أم SQL مباشر)",
   "version": 1,
   "questions": [
     {

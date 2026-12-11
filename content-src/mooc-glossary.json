@@ -4,72 +4,6 @@
   "updated": "2026-12-11",
   "terms": [
     {
-      "en": "Boolean",
-      "ar": "منطقية",
-      "firstPage": "part-1--5-conditional-statements",
-      "firstSection": "part 1 · 5 conditional statements"
-    },
-    {
-      "en": "Boolean expression",
-      "ar": "تعبير منطقي",
-      "firstPage": "part-1--5-conditional-statements",
-      "firstSection": "part 1 · 5 conditional statements"
-    },
-    {
-      "en": "Boolean value",
-      "ar": "قيمة منطقية",
-      "firstPage": "part-1--5-conditional-statements",
-      "firstSection": "part 1 · 5 conditional statements"
-    },
-    {
-      "en": "Fibonacci",
-      "ar": "فيبوناتشي",
-      "firstPage": "part-11--3-recursion",
-      "firstSection": "part 11 · 3 recursion"
-    },
-    {
-      "en": "Global frame",
-      "ar": "إطار عام",
-      "firstPage": "part-5--2-references",
-      "firstSection": "part 5 · 2 references"
-    },
-    {
-      "en": "ID",
-      "ar": "معرّف المتغيّر",
-      "firstPage": "part-5--2-references",
-      "firstSection": "part 5 · 2 references"
-    },
-    {
-      "en": "Latitude",
-      "ar": "خط العرض",
-      "firstPage": "part-6--1-reading-files",
-      "firstSection": "part 6 · 1 reading files"
-    },
-    {
-      "en": "Longitude",
-      "ar": "خط الطول",
-      "firstPage": "part-6--1-reading-files",
-      "firstSection": "part 6 · 1 reading files"
-    },
-    {
-      "en": "PIC",
-      "ar": "رموز الهوية الشخصية الفنلندية",
-      "firstPage": "part-7--3-times-and-dates",
-      "firstSection": "part 7 · 3 times and dates"
-    },
-    {
-      "en": "Sokoban",
-      "ar": "سوكوبان",
-      "firstPage": "part-14--1-game-project",
-      "firstSection": "part 14 · 1 game project"
-    },
-    {
-      "en": "Spell checker",
-      "ar": "مدقّق الإملاء",
-      "firstPage": "part-7--4-data-processing",
-      "firstSection": "part 7 · 4 data processing"
-    },
-    {
       "en": "actual",
       "ar": "فعلي",
       "firstPage": "part-4--2-more-functions",
@@ -116,6 +50,24 @@
       "ar": "منطقي",
       "firstPage": "auxiliary--frontmatter-guide",
       "firstSection": "frontmatter guide"
+    },
+    {
+      "en": "Boolean",
+      "ar": "منطقية",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "Boolean expression",
+      "ar": "تعبير منطقي",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
+    },
+    {
+      "en": "Boolean value",
+      "ar": "قيمة منطقية",
+      "firstPage": "part-1--5-conditional-statements",
+      "firstSection": "part 1 · 5 conditional statements"
     },
     {
       "en": "bug",
@@ -173,7 +125,7 @@
     },
     {
       "en": "debugging",
-      "ar": "تنقيح الأخطاء",
+      "ar": "تصحيح الأخطاء",
       "firstPage": "part-2--1-programming_terminology",
       "firstSection": "part 2 · 1 programming terminology",
       "note": "also اكتشاف الأخطاء on part-6--3-errors"
@@ -227,6 +179,12 @@
       "firstSection": "part 11 · 1 list comprehensions"
     },
     {
+      "en": "Fibonacci",
+      "ar": "فيبوناتشي",
+      "firstPage": "part-11--3-recursion",
+      "firstSection": "part 11 · 3 recursion"
+    },
+    {
       "en": "file handle",
       "ar": "مقبض الملف",
       "firstPage": "part-6--1-reading-files",
@@ -270,13 +228,13 @@
     },
     {
       "en": "getter",
-      "ar": "توابع جلب",
+      "ar": "جلب",
       "firstPage": "part-10--2-access-modifiers",
       "firstSection": "part 10 · 2 access modifiers"
     },
     {
       "en": "getter and setter",
-      "ar": "توابع الجلب والوضع",
+      "ar": "طرق الجلب والوضع",
       "firstPage": "part-10--1-class-hierarchies",
       "firstSection": "part 10 · 1 class hierarchies"
     },
@@ -292,6 +250,12 @@
       "firstPage": "part-4--6-strings-and-lists",
       "firstSection": "part 4 · 6 strings and lists",
       "note": "also العالمي on part-6--4-scope-of-variables"
+    },
+    {
+      "en": "Global frame",
+      "ar": "إطار عام",
+      "firstPage": "part-5--2-references",
+      "firstSection": "part 5 · 2 references"
     },
     {
       "en": "hard-code",
@@ -328,6 +292,12 @@
       "ar": "مخطّط تكرار",
       "firstPage": "part-5--3-dictionary",
       "firstSection": "part 5 · 3 dictionary"
+    },
+    {
+      "en": "ID",
+      "ar": "معرّف المتغيّر",
+      "firstPage": "part-5--2-references",
+      "firstSection": "part 5 · 2 references"
     },
     {
       "en": "immutable",
@@ -385,7 +355,7 @@
     },
     {
       "en": "iteration",
-      "ar": "تغيّرات التكرار",
+      "ar": "التكرار",
       "firstPage": "part-3--1-loops-with-conditions",
       "firstSection": "part 3 · 1 loops with conditions"
     },
@@ -406,6 +376,12 @@
       "ar": "وسيط مسمّى",
       "firstPage": "part-4--5-print-statement-formatting",
       "firstSection": "part 4 · 5 print statement formatting"
+    },
+    {
+      "en": "Latitude",
+      "ar": "خط العرض",
+      "firstPage": "part-6--1-reading-files",
+      "firstSection": "part 6 · 1 reading files"
     },
     {
       "en": "library",
@@ -432,6 +408,12 @@
       "firstSection": "part 6 · 4 scope of variables"
     },
     {
+      "en": "Longitude",
+      "ar": "خط الطول",
+      "firstPage": "part-6--1-reading-files",
+      "firstSection": "part 6 · 1 reading files"
+    },
+    {
       "en": "median",
       "ar": "وسيط",
       "firstPage": "part-4--3-lists",
@@ -445,7 +427,7 @@
     },
     {
       "en": "methods",
-      "ar": "تابعات",
+      "ar": "طرق",
       "firstPage": "part-8--1-objects-and-methods",
       "firstSection": "part 8 · 1 objects and methods"
     },
@@ -540,6 +522,12 @@
       "firstSection": "part 6 · 1 reading files"
     },
     {
+      "en": "PIC",
+      "ar": "رموز الهوية الشخصية الفنلندية",
+      "firstPage": "part-7--3-times-and-dates",
+      "firstSection": "part 7 · 3 times and dates"
+    },
+    {
       "en": "private",
       "ar": "خاصة",
       "firstPage": "part-10--2-access-modifiers",
@@ -622,6 +610,18 @@
       "ar": "مبدأ المسؤولية الواحدة",
       "firstPage": "part-10--4-application-development",
       "firstSection": "part 10 · 4 application development"
+    },
+    {
+      "en": "Sokoban",
+      "ar": "سوكوبان",
+      "firstPage": "part-14--1-game-project",
+      "firstSection": "part 14 · 1 game project"
+    },
+    {
+      "en": "Spell checker",
+      "ar": "مدقّق الإملاء",
+      "firstPage": "part-7--4-data-processing",
+      "firstSection": "part 7 · 4 data processing"
     },
     {
       "en": "sprite",

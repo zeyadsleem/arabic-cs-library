@@ -8,14 +8,14 @@ source: https://use-the-index-luke.com/sql/example-schema
 
 ## Contents (المحتويات)
 
-1. *[Db2 (LUW)](/book/use-the-index-luke/sql-example-schema-db2/index)[جملة `where`](/book/use-the-index-luke/sql-example-schema-db2-where-clause/index)*
+1. *[Db2 (LUW)](/book/use-the-index-luke/sql-example-schema-db2/index)[بند `where`](/book/use-the-index-luke/sql-example-schema-db2-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-db2-performance-testing-scalability/index)*
 3. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-db2-join/index)*
 4. *[اختبار الثلاث دقائق](https://use-the-index-luke.com/sql/example-schema/db2/3-minute-quiz)*
 
 *[MySQL](/book/use-the-index-luke/sql-example-schema-mysql/index)*
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-mysql-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-mysql-where-clause/index)*
 2. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-mysql-join/index)*
 3. *[تجميع البيانات](/book/use-the-index-luke/sql-example-schema-mysql-clustering-data/index)*
 4. *[الفرز والتجميع](/book/use-the-index-luke/sql-example-schema-mysql-sorting-grouping/index)*
@@ -24,7 +24,7 @@ source: https://use-the-index-luke.com/sql/example-schema
 
 *[Oracle](/book/use-the-index-luke/sql-example-schema-oracle/index)*
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-oracle-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-oracle-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-oracle-performance-testing-scalability/index)*
 3. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-oracle-join/index)*
 4. *[تجميع البيانات](/book/use-the-index-luke/sql-example-schema-oracle-clustering-data/index)*
@@ -35,7 +35,7 @@ source: https://use-the-index-luke.com/sql/example-schema
 
 *[PostgreSQL](/book/use-the-index-luke/sql-example-schema-postgresql/index)*
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-postgresql-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-postgresql-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-postgresql-performance-testing-scalability/index)*
 3. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-postgresql-join/index)*
 4. *[الفرز والتجميع](/book/use-the-index-luke/sql-example-schema-postgresql-sorting-grouping/index)*
@@ -45,7 +45,7 @@ source: https://use-the-index-luke.com/sql/example-schema
 
 *[SQL Server](/book/use-the-index-luke/sql-example-schema-sql-server/index)*
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-sql-server-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-sql-server-where-clause/index)*
 2. *[الاختبار وقابلية التوسع](/book/use-the-index-luke/sql-example-schema-sql-server-performance-testing-scalability/index)*
 3. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-sql-server-join/index)*
 4. *[تجميع البيانات](/book/use-the-index-luke/sql-example-schema-sql-server-clustering-data/index)*
@@ -56,11 +56,11 @@ source: https://use-the-index-luke.com/sql/example-schema
 
 *[SQLite](/book/use-the-index-luke/sql-example-schema-sqlite/index)*
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-sqlite-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-sqlite-where-clause/index)*
 2. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-sqlite-join/index)*
 3. *[اختبار الثلاث دقائق](https://use-the-index-luke.com/sql/example-schema/sqlite/3-minute-quiz)*
 
 *[Gupta SQLBase](/book/use-the-index-luke/sql-example-schema-sqlbase/index)*
 
-1. *[جملة `where`](/book/use-the-index-luke/sql-example-schema-sqlbase-where-clause/index)*
+1. *[بند `where`](/book/use-the-index-luke/sql-example-schema-sqlbase-where-clause/index)*
 2. *[عملية الربط](/book/use-the-index-luke/sql-example-schema-sqlbase-join/index)*
