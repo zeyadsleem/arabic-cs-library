@@ -2673,6 +2673,14 @@
     "/book/ocaml-manual/ch34/index/": "quizzes/ocaml-manual-ch34--index.json",
     "/book/ocaml-manual/ch35/index/": "quizzes/ocaml-manual-ch35--index.json",
     "/book/ocaml-manual/ch36/index/": "quizzes/ocaml-manual-ch36--index.json",
-    "/book/ocaml-manual/ch37/index/": "quizzes/ocaml-manual-ch37--index.json"
+    "/book/ocaml-manual/ch37/index/": "quizzes/ocaml-manual-ch37--index.json",
+    "/book/patterns-dev/vanilla/compression/": "quizzes/patterns-dev-vanilla--compression.json",
+    "/book/patterns-dev/vanilla/route-based/": "quizzes/patterns-dev-vanilla--route-based.json",
+    "/book/patterns-dev/vanilla/third-party/": "quizzes/patterns-dev-vanilla--third-party.json",
+    "/book/patterns-dev/vanilla/virtual-lists/": "quizzes/patterns-dev-vanilla--virtual-lists.json",
+    "/book/patterns-dev/react/compound-pattern/": "quizzes/patterns-dev-react--compound-pattern.json",
+    "/book/patterns-dev/react/hoc-pattern/": "quizzes/patterns-dev-react--hoc-pattern.json",
+    "/book/patterns-dev/react/index/": "quizzes/patterns-dev-react--index.json",
+    "/book/patterns-dev/react/render-props-pattern/": "quizzes/patterns-dev-react--render-props-pattern.json"
   }
 }
