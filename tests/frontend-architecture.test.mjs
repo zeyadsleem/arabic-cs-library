@@ -39,7 +39,16 @@ for(const lesson of source){
    if(node.nodeType===3&&/[a-zA-Z]{2}/.test(node.textContent)){
     const text=node.textContent.trim();const hash=createHash('sha256').update(text).digest('hex');
     assert.ok(translations[hash]?.trim(),`Untranslated text: ${text.slice(0,80)}`);
-    assert.ok(translated.textContent.includes(translations[hash]),`Translation missing from rendered page: ${text.slice(0,80)}`);count++;
+    // The builder renders a **gloss** as a strong tag, so the text a reader sees is
+    // the translation with its emphasis markers resolved, not the stored source.
+    const rendered=translations[hash].replace(/\*\*([^*]+)\*\*/g,'$1');
+    assert.ok(translated.textContent.includes(rendered),`Translation missing from rendered page: ${text.slice(0,80)}`);
+    // A gloss has to reach the reader as markup, not as literal asterisks.
+    const strongs=translated.querySelectorAll('strong').map(node=>node.textContent);
+    for(const gloss of translations[hash].matchAll(/\*\*([^*]+)\*\*/g)){
+     assert.ok(strongs.includes(gloss[1]),`Gloss not rendered as a strong tag: ${gloss[1].slice(0,60)}`);
+    }
+    count++;
    }
    for(const child of node.childNodes||[])visit(child);
   }
