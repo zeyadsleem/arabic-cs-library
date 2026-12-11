@@ -2591,6 +2591,22 @@
     "/book/go-tasker/part2/sql-query/": "quizzes/go-tasker-part2--sql-query.json",
     "/book/go-tasker/part2/create-todo/": "quizzes/go-tasker-part2--create-todo.json",
     "/book/go-tasker/part2/finalizing-create-todo/": "quizzes/go-tasker-part2--finalizing-create-todo.json",
-    "/book/go-tasker/part2/get-todo-by-id/": "quizzes/go-tasker-part2--get-todo-by-id.json"
+    "/book/go-tasker/part2/get-todo-by-id/": "quizzes/go-tasker-part2--get-todo-by-id.json",
+    "/book/effective-go/introduction/index/": "quizzes/effective-go-introduction--index.json",
+    "/book/effective-go/commentary/index/": "quizzes/effective-go-commentary--index.json",
+    "/book/effective-go/names/index/": "quizzes/effective-go-names--index.json",
+    "/book/effective-go/formatting/index/": "quizzes/effective-go-formatting--index.json",
+    "/book/effective-go/semicolons/index/": "quizzes/effective-go-semicolons--index.json",
+    "/book/effective-go/methods/index/": "quizzes/effective-go-methods--index.json",
+    "/book/effective-go/web-server/index/": "quizzes/effective-go-web-server--index.json",
+    "/book/effective-go/initialization/index/": "quizzes/effective-go-initialization--index.json",
+    "/book/effective-go/embedding/index/": "quizzes/effective-go-embedding--index.json",
+    "/book/effective-go/functions/index/": "quizzes/effective-go-functions--index.json",
+    "/book/effective-go/the-blank-identifier/index/": "quizzes/effective-go-the-blank-identifier--index.json",
+    "/book/effective-go/control-structures/index/": "quizzes/effective-go-control-structures--index.json",
+    "/book/effective-go/errors/index/": "quizzes/effective-go-errors--index.json",
+    "/book/effective-go/interfaces-and-types/index/": "quizzes/effective-go-interfaces-and-types--index.json",
+    "/book/effective-go/concurrency/index/": "quizzes/effective-go-concurrency--index.json",
+    "/book/effective-go/data/index/": "quizzes/effective-go-data--index.json"
   }
 }
