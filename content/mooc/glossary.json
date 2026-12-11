@@ -125,7 +125,7 @@
     },
     {
       "en": "debugging",
-      "ar": "تنقيح الأخطاء",
+      "ar": "تصحيح الأخطاء",
       "firstPage": "part-2--1-programming_terminology",
       "firstSection": "part 2 · 1 programming terminology"
     },
@@ -227,7 +227,7 @@
     },
     {
       "en": "getter",
-      "ar": "توابع جلب",
+      "ar": "جلب",
       "firstPage": "part-10--2-access-modifiers",
       "firstSection": "part 10 · 2 access modifiers"
     },
@@ -353,7 +353,7 @@
     },
     {
       "en": "iteration",
-      "ar": "تغيّرات التكرار",
+      "ar": "التكرار",
       "firstPage": "part-3--1-loops-with-conditions",
       "firstSection": "part 3 · 1 loops with conditions"
     },

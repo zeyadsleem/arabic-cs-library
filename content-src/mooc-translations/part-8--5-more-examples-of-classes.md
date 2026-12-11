@@ -307,7 +307,7 @@ The balance is 1.4 euros
 
 وإذا لم يكن على البطاقة مال كافٍ للدفع مقابل الغداء، فينبغي ألّا يُطرح ثمن الغداء من الرصيد.
 
-### Depositing money on the card (إيداع المال على البطاقة)
+### Depositing money on the card (إيداع المال في البطاقة)
 
 نفّذ التابع `deposit_money` في صنفك `LunchCard`.
 
