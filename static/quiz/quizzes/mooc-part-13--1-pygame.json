@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-13/1-pygame",
+  "title": "مكتبة pygame",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-13/1-pygame//pygame-purpose",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "لماذا تُستخدم مكتبة pygame؟",
+      "options": [
+        "لمعالجة العناصر الرسومية والأحداث في الألعاب",
+        "لقراءة ملفات CSV وكتابتها",
+        "للاتصال بقواعد البيانات",
+        "لتحليل التواريخ والأوقات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "مكتبة للألعاب: «إنها library (مكتبة) في Python مخصّصة لبرمجة الألعاب»"
+    },
+    {
+      "id": "/book/mooc/part-13/1-pygame//install-cmd",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي أمر تُثبَّت pygame؟",
+      "options": [
+        "python3 install pygame",
+        "pip3 install pygame",
+        "pygame install pip3",
+        "pip3 import pygame"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "أمر التثبيت: «افتح سطر الأوامر، واكتب pip3 install pygame ثم اضغط enter»"
+    },
+    {
+      "id": "/book/mooc/part-13/1-pygame//path-requirement",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ما الشرط اللازم في تثبيت بايثون كي تعمل pygame؟",
+      "options": [
+        "أن تكون نسخة بايثون 3.7 أو أحدث",
+        "أن يُثبَّت pip3 في مجلد منفصل",
+        "أن يكون تثبيت بايثون مضبوطًا في متغيّر المسار",
+        "أن تُثبَّت المكتبة قبل مفسّر بايثون"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "متغيّر المسار: «يتطلّب تثبيت pygame والوصول إليها أن يكون تثبيت Python مضبوطًا في متغيّر path (المسار) وفق التعليمات هنا»"
+    },
+    {
+      "id": "/book/mooc/part-13/1-pygame//admin-fallback",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تفعل إذا فشل التثبيت في ويندوز؟",
+      "options": [
+        "تعيد تثبيت ويندوز من جديد",
+        "تحذف مكتبة pygame ثم تعيد المحاولة",
+        "تستخدم python بدلًا من pip3",
+        "تشغّل تطبيق الطرفية كمسؤول"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "صلاحيات المسؤول: «فإذا لم ينجح ما سبق، يمكنك محاولة تشغيل تطبيق الطرفية كمسؤول»"
+    }
+  ]
+}

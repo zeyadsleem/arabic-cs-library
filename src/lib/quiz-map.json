@@ -1717,6 +1717,7 @@
     "/book/mooc/part-12/2-generators/": "quizzes/mooc-part-12--2-generators.json",
     "/book/mooc/part-12/3-functional-programming/": "quizzes/mooc-part-12--3-functional-programming.json",
     "/book/mooc/part-12/4-regular-expressions/": "quizzes/mooc-part-12--4-regular-expressions.json",
+    "/book/mooc/part-13/1-pygame/": "quizzes/mooc-part-13--1-pygame.json",
     "/book/mooc/part-2/1-programming_terminology/": "quizzes/mooc-part-2--1-programming_terminology.json",
     "/book/mooc/part-2/2-else-elif/": "quizzes/mooc-part-2--2-else-elif.json",
     "/book/mooc/part-2/3-combining-conditions/": "quizzes/mooc-part-2--3-combining-conditions.json",
