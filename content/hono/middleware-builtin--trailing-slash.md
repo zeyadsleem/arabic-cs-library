@@ -1,5 +1,5 @@
 ---
-title: "وسيط الشرطة المائلة اللاحقة"
+title: "وسيط الشرطة المائلة الزائدة"
 book: hono
 chapter: middleware-builtin
 slug: trailing-slash
@@ -10,7 +10,7 @@ lang: ar
 
 يعالج هذا الوسيط (middleware) الشرطة المائلة الزائدة (Trailing Slash) في عنوان URL عند طلب GET.
 
-`appendTrailingSlash` يعيد توجيه عنوان URL الذي أضاف إليه الشرطة المائلة اللاحقة (Trailing Slash) إذا لم يتم العثور على المحتوى. أيضًا، `trimTrailingSlash` سيزيل الشرطة المائلة الزائدة (Trailing Slash).
+`appendTrailingSlash` يعيد توجيه عنوان URL الذي أضاف إليه الشرطة المائلة الزائدة (Trailing Slash) إذا لم يتم العثور على المحتوى. أيضًا، `trimTrailingSlash` سيزيل الشرطة المائلة الزائدة (Trailing Slash).
 
 ## Import
 

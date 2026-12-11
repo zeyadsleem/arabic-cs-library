@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/trailing-slash",
-  "title": "وسيط الشرطة المائلة اللاحقة",
+  "title": "وسيط الشرطة المائلة الزائدة",
   "version": 1,
   "questions": [
     {

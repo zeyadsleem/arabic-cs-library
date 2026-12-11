@@ -1,5 +1,5 @@
 ---
-title: "وسيط الرؤوس الآمنة"
+title: "وسيط الترويسات الآمنة"
 book: hono
 chapter: middleware-builtin
 slug: secure-headers

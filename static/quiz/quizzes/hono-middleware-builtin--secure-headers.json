@@ -1,6 +1,6 @@
 {
   "id": "hono/middleware-builtin/secure-headers",
-  "title": "وسيط الرؤوس الآمنة",
+  "title": "وسيط الترويسات الآمنة",
   "version": 1,
   "questions": [
     {
