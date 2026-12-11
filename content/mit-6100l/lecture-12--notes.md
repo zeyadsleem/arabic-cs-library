@@ -319,7 +319,7 @@ print(val)
 - ولأن `g` مرتبطة في هذا الإطار، فلا يمكن الوصول إليها بالتقييم داخل الإطار العام.
 - يمكن الوصول إلى `g` فقط **داخل الاستدعاء لـ `make_prod`**، وكل استدعاء يُنشئ نسخة داخلية جديدة من `g`.
 
-## Slide 24: **scope details for way 1: calling `make_prod` ** (الشريحة 24: تفاصيل النطاق للطريقة الأولى — استدعاء make_prod(2) يُعيد دالة مجهولة)
+## Slide 24: **scope details for way 1: calling `make_prod`** (الشريحة 24: تفاصيل النطاق للطريقة الأولى — استدعاء make_prod(2) يُعيد دالة مجهولة)
 
 نصّ الشريحة: تقييم `make_prod(2)` قد أعاد **anonymous procedure (procedure مجهولة)**، أي مؤشّرًا إلى شيفرة `g`.
 
@@ -350,7 +350,7 @@ print(val)
 
 الفرق الجوهري: في الشريحة `val` صارت الآن تشير إلى نتيجة الاستدعاء الثاني (`doubler(3)`) لا إلى نتيجة الاستدعاء المتسلسل.
 
-## Slide 28: **scope details for way 2: after `doubler = make_prod` ** (الشريحة 28: تفاصيل النطاق للطريقة الثانية — بعد `doubler = make_prod(2)`)
+## Slide 28: **scope details for way 2: after `doubler = make_prod`** (الشريحة 28: تفاصيل النطاق للطريقة الثانية — بعد `doubler = make_prod(2)`)
 
 الشريحة نفسها، ومعها الرسم الذي فيه:
 

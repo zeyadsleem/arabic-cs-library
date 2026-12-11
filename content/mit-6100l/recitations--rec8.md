@@ -3,7 +3,7 @@ book: mit-6100l
 chapter: recitations
 slug: rec8
 lang: ar
-title: "الجلسة التطبيقية 8: **Recursion (الاستدعاء الذاتي)**"
+title: "الجلسة التطبيقية 8: Recursion (الاستدعاء الذاتي)"
 ---
 
 # **Recitation 8 (الجلسة التطبيقية 8)**

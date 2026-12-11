@@ -69,7 +69,7 @@ class Animal(object):
 myanimal = Animal(3)
 ```
 
-## Slide 6: **getters****setters** (الشريحة 6: دوال الجلب (Getters) ودوال التعيين)
+## Slide 6: **getters and setters** (الشريحة 6: دوال الجلب (Getters) ودوال التعيين)
 
 ```python
 class Animal(object):
@@ -109,7 +109,7 @@ class Animal(object):
 
 - يجب استخدام دوال الجلب ودوال التعيين خارج الصنف للوصول إلى سمات البيانات
 
-## Slide 8: **instance****dot notation** (الشريحة 8: النسخة (instance) وصيغة النقطة (مراجعة))
+## Slide 8: **instance and dot notation** (الشريحة 8: النسخة (instance) وصيغة النقطة (مراجعة))
 
 - **instantiation (إنشاء نسخة)** يُنشئ نسخة من كائن:
 
@@ -308,7 +308,7 @@ for i in animals:
 - `Cat` — ابن `Animal`
 - `Rabbit` — ابن `Animal`
 
-## Slide 19: **inheritance: **parent class**** (الشريحة 19: الوراثة: صنف الأب)
+## Slide 19: **inheritance:** parent class (الشريحة 19: الوراثة: صنف الأب)
 
 ```python
 class Animal(object):
@@ -332,7 +332,7 @@ class Animal(object):
         return "animal:"+str(self.name)+":"+str(self.age)
 ```
 
-## Slide 20: **child class**`Cat` (الشريحة 20: الصنف الابن `Cat`)
+## Slide 20: **child class** `Cat` (الشريحة 20: الصنف الابن `Cat`)
 
 > **ملاحظة المترجم:** نص هذه الشريحة المستخرَج هو العنوان فقط: "SUBCLASS CAT". الكود المعروض على الشريحة (تعريف `class Cat(Animal)` مع `speak` و`__str__`) يظهر كاملًا على الشريحة التالية، وكُتب هنا إحالةً إليها.
 
@@ -457,7 +457,7 @@ class Student(Person):
 
 > **ملاحظة المترجم:** نص هذه الشريحة المستخرَج هو العنوان فقط: "SUBCLASS RABBIT". التعريف الكامل يظهر على الشريحة التالية.
 
-## Slide 30: **class variables**`Rabbit` (الشريحة 30: متغيّرات الصنف (Class Variables) والصنف الابن `Rabbit`)
+## Slide 30: **class variables** `Rabbit` (الشريحة 30: متغيّرات الصنف (Class Variables) والصنف الابن `Rabbit`)
 
 - **class variables (متغيّرات الصنف)** وقيمها مشتركة بين كل نسخ الصنف
 
@@ -573,7 +573,7 @@ r3 = Rabbit(10)
 | `r3` — Parent2 | `None` |
 | `r3` — Rid | `3` |
 
-## Slide 34: **getters**`Rabbit` (الشريحة 34: دوال الجلب في `Rabbit`)
+## Slide 34: **getters** `Rabbit` (الشريحة 34: دوال الجلب في `Rabbit`)
 
 ```python
 class Rabbit(Animal):
