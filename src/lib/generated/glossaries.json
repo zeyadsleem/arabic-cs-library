@@ -18384,6 +18384,109 @@
       }
     ]
   },
+  "network-security": {
+    "course": "network-security",
+    "source": "Network Security (security.systemsapproach.org)",
+    "updated": "2026-12-11",
+    "terms": [
+      {
+        "en": "authentication",
+        "ar": "مصادقة",
+        "firstPage": "authentication--index",
+        "firstSection": "5.1"
+      },
+      {
+        "en": "defense in depth",
+        "ar": "متعدد طبقات",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "DNS",
+        "ar": "أسماء نطاقات",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "firewalls",
+        "ar": "جدران حماية",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "least privilege",
+        "ar": "أقل امتياز",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "malware",
+        "ar": "برمجيات خبيثة",
+        "firstPage": "firewall--index",
+        "firstSection": "9.1"
+      },
+      {
+        "en": "nonce",
+        "ar": "قيمة غيرية",
+        "firstPage": "tls--index",
+        "firstSection": "6.1"
+      },
+      {
+        "en": "open design",
+        "ar": "تصميم مفتوح",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "Passkeys",
+        "ar": "مفاتيح مرور",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "routers",
+        "ar": "موجهات",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "secret-key cipher",
+        "ar": "مفاتيح سرية",
+        "firstPage": "crypto--index",
+        "firstSection": "3.1"
+      },
+      {
+        "en": "session key",
+        "ar": "مفتاح جلسة",
+        "firstPage": "systems--index",
+        "firstSection": "7.1"
+      },
+      {
+        "en": "systems approach",
+        "ar": "المنهج المنظومي",
+        "firstPage": "foreword--index",
+        "firstSection": ""
+      },
+      {
+        "en": "TLS",
+        "ar": "طبقة نقل",
+        "firstPage": "infra--index",
+        "firstSection": "8.1"
+      },
+      {
+        "en": "upstream",
+        "ar": "اتجاه أعلى",
+        "firstPage": "infra--index",
+        "firstSection": "8.1"
+      },
+      {
+        "en": "VPN",
+        "ar": "خاصة افتراضية",
+        "firstPage": "systems--index",
+        "firstSection": "7.1"
+      }
+    ]
+  },
   "ostep": {
     "course": "ostep",
     "source": "Operating Systems: Three Easy Pieces",
