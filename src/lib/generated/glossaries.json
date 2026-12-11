@@ -40646,9 +40646,10 @@
       },
       {
         "en": "problem solving",
-        "ar": "حل المشكلات",
+        "ar": "حل المسائل",
         "firstPage": "course--index",
-        "firstSection": "course index"
+        "firstSection": "course index",
+        "note": "the pages use حل المسائل 2x; مسألة is this course's word for a problem"
       },
       {
         "en": "procedural attribute",

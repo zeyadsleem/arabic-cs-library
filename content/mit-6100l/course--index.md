@@ -17,7 +17,7 @@ lang: ar
 | لغة المصدر | **English (الإنجليزية)** |
 | لغة هذه الترجمة | **Arabic (العربية)** |
 | لغة البرمجة | Python 3 |
-| الموضوعات | **computer science (علوم الحاسوب)**، **programming (البرمجة)**، Python، **computational thinking (التفكير الحاسوبي)** و**problem solving (حل المشكلات)** |
+| الموضوعات | **computer science (علوم الحاسوب)**، **programming (البرمجة)**، Python، **computational thinking (التفكير الحاسوبي)** و**problem solving (حل المسائل)** |
 | الترخيص | المشاع الإبداعي: النَّسب، غير تجاري، المشاركة بالمثل 4.0 (CC BY-NC-SA 4.0)، للمواد التي يملكها MIT، مع استثناء مواد الأطراف الثالثة |
 | المصدر | [صفحة المقرر الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/) |
 
