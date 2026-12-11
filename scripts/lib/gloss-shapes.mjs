@@ -57,42 +57,65 @@ export function normalizeArabic(text) {
 
 export const AR_PREFIXES = ['وال', 'فال', 'بال', 'كال', 'لل', 'ال'];
 
-export function arabicWordKey(word) {
-  let w = word;
-  // The article can be written twice: الالتباسات is ال + التباسات. And because
-  // the hamza is folded to a bare alif first, الألياف reads as الالياف, so one
-  // strip leaves الياف against a bare ياف and the two names never meet. Strip
-  // until the word stops changing, at most twice, so the doubled form and the
-  // bare headword land on the same key.
-  for (let pass = 0; pass < 2; pass += 1) {
-    const before = w;
-    for (const prefix of AR_PREFIXES) {
-      // The bare article is stripped down to two letters, because الصف is a
-      // three-letter word; the longer clitics need three left behind.
-      const floor = prefix === 'ال' ? 2 : 3;
-      if (w.length - prefix.length >= floor && w.startsWith(prefix)) {
-        w = w.slice(prefix.length);
-        break;
-      }
+// The four normalisation rules, in the order they have to run. Each one was a
+// false report or a hidden defect in the field, and each has a test in
+// tests/term-variants-normalisation.test.mjs.
+
+// 1. Diacritics and tatweel come off before anything is split into words.
+//    Splitting on "not an Arabic letter" turns مُعامَل into three tokens, and a
+//    term that then matches nothing reads as a missing term rather than a bug.
+export function arabicTokens(text) {
+  return normalizeArabic(text).split(' ').filter(Boolean);
+}
+
+// 2. Only ال is stripped, never a single-letter prefix. Stripping ل ب ك و ف to
+//    handle attached prepositions turns لغة into غة and كتاب into تاب.
+//    AR_PREFIXES holds no single letter, and the clitics it does hold carry the
+//    article (وال، بال، كال), so what is left is still a whole word.
+const PREFIX_FLOOR = { 'ال': 2 };
+
+function stripArabicPrefix(word) {
+  for (const prefix of AR_PREFIXES) {
+    const floor = PREFIX_FLOOR[prefix] ?? 3;
+    if (word.length - prefix.length >= floor && word.startsWith(prefix)) {
+      return word.slice(prefix.length);
     }
-    if (w === before) break;
   }
+  return word;
+}
+
+export function arabicWordKey(word) {
+  // 3. The article is stripped while the word still has the spelling the page
+  //    gave it, before hamza folding turns الألياف into الالياف and the article
+  //    stops looking like an article. The doubled article (الالتباسات) needs a
+  //    second pass, and the strip runs again after folding because folding can
+  //    uncover one (أ + ل).
+  let w = String(word).trim();
+  for (let pass = 0; pass < 2; pass += 1) {
+    const stripped = stripArabicPrefix(w);
+    if (stripped === w) break;
+    w = stripped;
+  }
+  // Nothing is stripped after this point. Once the hamza is folded, the first
+  // alef of a word like ألياف reads as ا and a second strip would eat it,
+  // leaving ياف against a bare لياف: the two names would never meet. Rule 3
+  // exists to stop exactly that, so the strip above is the only one.
+  w = normalizeArabic(w).replace(/\s+/g, '');
+  // 4. A case ending and a tanween are the same word: مشغّلاً against مشغّل,
+  //    آثاراً against آثار. normalizeArabic already dropped the tanween and the
+  //    alif that belongs to it; the trailing alif of the accusative is dropped
+  //    here, on both sides, because both sides go through this function.
+  if (w.length > 3 && w.endsWith('ا')) w = w.slice(0, -1);
   // Sound plurals: the feminine -ات (سجلات / سجل) and the masculine -ون / -ين
   // (متغيّرون / متغيّر). Broken plurals (أدوات / أداة, وكلاء / وكيل) are a
   // different word and are not folded; the docs say so.
   if (w.length - 2 >= 3 && w.endsWith('ات')) w = w.slice(0, -2);
   else if (w.length - 2 >= 3 && (w.endsWith('ون') || w.endsWith('ين'))) w = w.slice(0, -2);
-  // A trailing alif is a case ending (أصولاً), not part of the name.
-  if (w.length > 3 && w.endsWith('ا')) w = w.slice(0, -1);
   return w;
 }
 
 export function arabicKey(text) {
-  return normalizeArabic(text)
-    .split(' ')
-    .filter(Boolean)
-    .map(arabicWordKey)
-    .join(' ');
+  return arabicTokens(text).map(arabicWordKey).join(' ');
 }
 
 // Pronouns are folded only against a name that already exists for the same
@@ -155,6 +178,100 @@ export function foldPronoun(key, known) {
     if (known.has(candidate)) return candidate;
   }
   return key;
+}
+
+// ------------------------------------------------- senses that split
+
+// One English word can carry two senses the library has settled separately, and
+// then two Arabic names are not a variant, they are two terms. The table of
+// record is docs/term-variants.md, and this reads it rather than keeping a
+// second copy in code: the doc is where a reviewer looks, so the doc is what the
+// checker obeys.
+//
+// Table shape, one row per sense:
+//   | English | Arabic | Sense | How to tell |
+export function loadSenseSplits(root) {
+  const file = path.join(root, 'docs', 'term-variants.md');
+  if (!fs.existsSync(file)) return [];
+  const lines = fs.readFileSync(file, 'utf8').split('\n');
+  const start = lines.findIndex((line) => /^##\s+senses that split/i.test(line));
+  if (start < 0) return [];
+  const byTerm = new Map();
+  for (let i = start + 1; i < lines.length; i += 1) {
+    const line = lines[i];
+    if (/^##\s/.test(line)) break;
+    if (!line.trim().startsWith('|')) continue;
+    const cells = line.split('|').slice(1, -1).map((cell) => cell.trim());
+    if (cells.length < 3) continue;
+    if (/^:?-+:?$/.test(cells[0]) || /^english$/i.test(cells[0])) continue;
+    const [en, ar, sense, how] = cells;
+    if (!en || !ar) continue;
+    const key = matchKey(en);
+    if (!byTerm.has(key)) byTerm.set(key, { en, senses: [] });
+    byTerm.get(key).senses.push({ ar, sense: sense || '', how: how || '', key: arabicKey(ar) });
+  }
+  return [...byTerm.values()].map((split) => ({
+    ...split,
+    keys: new Set(split.senses.map((sense) => sense.key)),
+  }));
+}
+
+// ---------------------------------------------------- damaged tokens
+
+// A rename must be token-level with explicit affix handling, never a substring
+// replace. Arabic attaches the article, the conjunction and the pronoun to the
+// same token and has no word boundary a regex can rely on, so a replace inside a
+// word leaves a token that is not a word: الطريقةة came out of swapping تابع
+// inside التابعة and passed every gate the library had.
+//
+// The test is the corpus itself. A token that appears exactly once in the whole
+// course, and is one letter away from a word the course uses again and again, is
+// a broken swap or a typo, and there is no other way to find it.
+
+const AR_TOKEN = /[\u0600-\u06FF\u0750-\u077F]+/g;
+
+export function countArabicTokens(texts) {
+  const counts = new Map();
+  for (const text of texts) {
+    for (const token of String(text).match(AR_TOKEN) || []) {
+      const key = token.replace(DIACRITICS, '');
+      if (!key) continue;
+      counts.set(key, (counts.get(key) || 0) + 1);
+    }
+  }
+  return counts;
+}
+
+// The repairs worth trying: one letter too many, a doubled letter at the end, a
+// taa marbuta written twice, a taa marbuta where the article's haa belongs. Each
+// candidate has to be a word the corpus already uses.
+export function repairCandidates(token) {
+  const out = new Set();
+  if (token.length > 3) out.add(token.slice(0, -1));
+  out.add(token.replace(/(.)\1$/, '$1'));
+  out.add(token.replace(/ةة$/, 'ة'));
+  out.add(token.replace(/هة$/, 'ة'));
+  if (token.endsWith('ة')) out.add(token.slice(0, -1));
+  out.delete(token);
+  return [...out].filter((candidate) => candidate.length >= 3);
+}
+
+export function suspectTokens(text, counts, { rare = 1, common = 3 } = {}) {
+  const suspects = [];
+  const seen = new Set();
+  for (const token of String(text).match(AR_TOKEN) || []) {
+    const key = token.replace(DIACRITICS, '');
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    if ((counts.get(key) || 0) > rare) continue;
+    for (const candidate of repairCandidates(key)) {
+      if ((counts.get(candidate) || 0) >= common) {
+        suspects.push({ token: key, repair: candidate, repairCount: counts.get(candidate) });
+        break;
+      }
+    }
+  }
+  return suspects;
 }
 
 export const KEEP_PLURAL = new Set([

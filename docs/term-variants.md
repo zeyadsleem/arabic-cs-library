@@ -64,10 +64,29 @@ The plural is folded in two places only, and this is the one asymmetry worth kno
 - A page's term is looked up in the glossary with the plural folded, so a page that glosses `instances` is still measured against the entry `instance`. This is what catches a page whose English term is plural or possessive while its entry is not.
 - The page-variant count keeps the number. `variant` and `variants` are two terms there, because a course may legitimately name them differently, and the glossary's own duplicate check keeps a leading `A` for the same reason: the DNS `A record` is not `record`.
 
+## Senses that split
+
+One English word can carry two senses the library settles separately, and then
+two Arabic names are not two names for one term. This table is the record: the
+checker reads it, so a pair listed here is reported under SENSES THAT SPLIT
+instead of as a variant, and it stops failing the run.
+
+One row per sense. `First mention` is the form a page writes the first time the
+sense appears on that page.
+
+| English | Arabic | Sense | First mention | How to tell |
+| --- | --- | --- | --- | --- |
+| acknowledgment | شكر وتقدير | a section of a book | شكر وتقدير | the heading of the back matter, and the prose around it is about the book rather than about data |
+| acknowledgment | إقرار | a packet or a write acknowledgment | إقرار بالاستلام | the sentence is about receiving data or about a write being acknowledged |
+
+A term belongs here only when both senses are settled and a reviewer can tell
+them apart from the page. A word the library has not decided on stays a variant
+and stays red: this table is a decision, not a way to silence one.
+
 ## What it deliberately does not count
 
 - **Broken plurals.** `أدوات` / `أداة` and `وكلاء` / `وكيل` are different words to the matcher. Only the sound plurals fold.
-- **Senses.** One English word with two genuinely different meanings (`wildcard` as a certificate and as a pattern) reads as one term with two names. The tool cannot tell those apart, and the reviewer's answer is often "both are right".
+- **Senses the table does not list.** One English word with two genuinely different meanings (`wildcard` as a certificate and as a pattern) reads as one term with two names. A pair the library has settled goes in Senses that split, above, and is reported apart; everything else is a variant, because the tool cannot tell two meanings apart and the reviewer's answer is often "both are right".
 - **A file name, a link, or a bracketed index entry.** A candidate has to be a pair in parentheses on both sides, and neither half may be a bracket, a markdown link, a file name or longer than the word limit. A bolded image alt text and a bolded index link are the two that showed up in the field.
 - **Order.** A gloss written Arabic-first is counted, but its order is not reported as a defect. Fixing gloss order is a separate pass.
 - **Terms missing from the glossary.** They are listed as a gap under NOT IN THE GLOSSARY, never as a conflict: a course that has not settled a term yet has not contradicted itself.

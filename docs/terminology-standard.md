@@ -81,6 +81,16 @@ Not `**instruction set architecture (معمارية مجموعة التعليم�
 ## Do nots
 
 - **No unreviewed mechanical replacement.** A scripted first pass is allowed when all three of these hold: the script is guarded (it matches a known, narrow pattern rather than guessing), the whole diff is read line by line against `content-src/` before the push, and the pull request body says the pass was script-assisted. What stays forbidden is a find-and-replace nobody read, or a map applied to pages without reading them. A library-wide heading pass is the case this permits: it pairs each Arabic heading with its English source by position, which is alignment against the source, not a lexicon map. A script that did the bulk of a page earns extra suspicion, not less: on one course a scripted pass was wrong on about one changed line in ten (a matrix rendered as an array, a lost plural, an Arabic possessive suffix glued onto an English word), which is why the diff still has to be read.
+- **No substring replace, ever.** A rename is token-level with explicit affix
+  handling, because Arabic attaches the article, the conjunction and the pronoun
+  to the same token and has no word boundary a regex can rely on. A replace that
+  runs inside a word leaves something that is not a word: swapping تابع for طريقة
+  inside التابعة produced الطريقةة in kinney, and every gate the library had
+  passed it, because the gloss checker reads pairs and the heading checker reads
+  headings and neither reads a token. `node scripts/check-token-damage.mjs
+  <course> --changed` is the detector: a token that appears once in the course and
+  is one letter away from a word the course uses many times is a broken swap or a
+  typo. Run it after every rename pass, before the push.
 - **No lexicon-driven map.** A dictionary of Arabic→English pairs applied across pages produces confidently wrong labels: the translation already renders the same term with different words on different pages (`operand` appears as العوامل and معامل on the same page), and twelve of forty candidate pairs never co-occur on the same page as their English source term.
 - **Do not edit the original sources.** `content-src/` is the untouched English source. Read it; never write to it.
 - **Do not touch inflected forms.** الإجراء / الإجراءات / إجراءات are the definite form and the plural, not inconsistencies. Leave them.
