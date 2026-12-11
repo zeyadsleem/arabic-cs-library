@@ -1,0 +1,71 @@
+{
+  "id": "mooc/part-9/6-more-examples-with-classes",
+  "title": "مزيد من الأمثلة على الأصناف",
+  "version": 1,
+  "questions": [
+    {
+      "id": "/book/mooc/part-9/6-more-examples-with-classes//origo-classmethod",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يُرجع التابع origo؟",
+      "options": [
+        "كائن Point جديد عند النقطة (0, 0)",
+        "قيمة x الحالية للنقطة الأصلية",
+        "كائن Line طوله صفر",
+        "نقطة منسوخة من نقطة موجودة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "نقطة الأصل: «This class method returns a new Point at origo (0, 0)»"
+    },
+    {
+      "id": "/book/mooc/part-9/6-more-examples-with-classes//mirror-axes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على أي محور يمكن عكس النقطة في mirrored؟",
+      "options": [
+        "على محور x وحده لا غير",
+        "على المحورين معًا أو على أحدهما",
+        "على محور y وحده لا غير",
+        "على المحورين معًا فقط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "محور أو محوران: «The original Point can be mirrored on either or both of the x and y axes»"
+    },
+    {
+      "id": "/book/mooc/part-9/6-more-examples-with-classes//line-length",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يحسب التابع length طول المقطع؟",
+      "options": [
+        "بطرح إحداثي x من إحداثي y",
+        "بجمع الإحداثيات الأربع ثم القسمة",
+        "بنظرية فيثاغورس على إحداثيات الطرفين",
+        "بضرب المسافة الأفقية في الرأسية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "فيثاغورس: «This method uses the Pythagorean theorem to calculate the length of the line segment»"
+    },
+    {
+      "id": "/book/mooc/part-9/6-more-examples-with-classes//public-attrs",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "لماذا خصائص Point عامة؟",
+      "options": [
+        "لأن الأصناف لا تقبل خصائص خاصة",
+        "لأن الخصائص العامة أسرع في التنفيذ",
+        "لأن التابعين origo وmirrored يحتاجانها",
+        "لأن أي قيمة مقبولة للإحداثيين"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "كل قيمة مقبولة: «These attributes are public because any value is acceptable for x and y»"
+    }
+  ]
+}
