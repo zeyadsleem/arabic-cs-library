@@ -9,7 +9,7 @@ source: "https://programming-26.mooc.fi/part-8"
 - [Objects and Methods (الكائنات والطرق)](/book/mooc/part-8/1-objects-and-methods)
 - [Classes and Objects (الأصناف والكائنات)](/book/mooc/part-8/2-classes-and-objects)
 - [Defining Classes (تعريف الأصناف)](/book/mooc/part-8/3-defining-classes)
-- [Defining Methods (تعريف التوابع)](/book/mooc/part-8/4-defining-methods)
+- [Defining Methods (تعريف الطرق)](/book/mooc/part-8/4-defining-methods)
 - [More Examples of Classes (المزيد من أمثلة الأصناف)](/book/mooc/part-8/5-more-examples-of-classes)
 
 **تمارين هذا القسم:**
