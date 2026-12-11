@@ -20889,7 +20889,7 @@
       },
       {
         "en": "automatic batching",
-        "ar": "تجميع التلقائي",
+        "ar": "تجميع تلقائي",
         "firstPage": "react--client-side-rendering",
         "firstSection": "How React 18+ changed the picture"
       },
@@ -20961,7 +20961,7 @@
       },
       {
         "en": "discriminated union",
-        "ar": "اتحاد المميز",
+        "ar": "اتحاد مميّز",
         "firstPage": "vanilla--factory-pattern",
         "firstSection": "Type-safe factories in TypeScript"
       },
@@ -21015,7 +21015,7 @@
       },
       {
         "en": "partial prerendering",
-        "ar": "عرض الجزئي المسبق",
+        "ar": "عرض جزئي مسبق",
         "firstPage": "react--streaming-ssr",
         "firstSection": "When streaming SSR is the right call"
       },
@@ -21027,7 +21027,7 @@
       },
       {
         "en": "progressive hydration",
-        "ar": "ترطيب التدريجي",
+        "ar": "ترطيب تدريجي",
         "firstPage": "react--streaming-ssr",
         "firstSection": "When streaming SSR is the right call"
       },
