@@ -14,9 +14,9 @@ source: https://google.github.io/styleguide/go/decisions
 
 انتقلت الأقسام التالية من قرارات الأسلوب إلى جزء آخر من الدليل:
 
-- **أسماء الحروف المختلطة (MixedCaps)**: راجع [guide#mixed-caps](/book/go-style/guide/index)
-- **التنسيق (Formatting)**: راجع [guide#formatting](/book/go-style/guide/index)
-- **طول السطر (Line Length)**: راجع [guide#line-length](/book/go-style/guide/index)
+- **MixedCaps (أسماء الحروف المختلطة)**: راجع [guide#mixed-caps](/book/go-style/guide/index)
+- **Formatting (التنسيق)**: راجع [guide#formatting](/book/go-style/guide/index)
+- **Line Length (طول السطر)**: راجع [guide#line-length](/book/go-style/guide/index)
 
 ## Naming (التسمية) {#naming}
 
