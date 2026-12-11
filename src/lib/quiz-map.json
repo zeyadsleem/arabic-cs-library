@@ -228,6 +228,7 @@
     "/book/crypto-101/hash-functions/index/": "quizzes/crypto-101-hash-functions--index.json",
     "/book/crypto-101/key-derivation-functions/index/": "quizzes/crypto-101-key-derivation-functions--index.json",
     "/book/crypto-101/key-exchange/index/": "quizzes/crypto-101-key-exchange--index.json",
+    "/book/crypto-101/message-authentication-codes/index/": "quizzes/crypto-101-message-authentication-codes--index.json",
     "/book/crypto-101/off-the-record-messaging/index/": "quizzes/crypto-101-off-the-record-messaging--index.json",
     "/book/crypto-101/openpgp-and-gpg/index/": "quizzes/crypto-101-openpgp-and-gpg--index.json",
     "/book/crypto-101/public-key-encryption/index/": "quizzes/crypto-101-public-key-encryption--index.json",
