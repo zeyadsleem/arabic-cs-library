@@ -1,0 +1,1225 @@
+{
+  "course": "crypto-101",
+  "source": "Crypto 101",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "Abelian group",
+      "ar": "زمرة أبدية",
+      "firstPage": "appendices--index",
+      "firstSection": "Elliptic curves"
+    },
+    {
+      "en": "about this book",
+      "ar": "عن هذا الكتاب",
+      "firstPage": "foreword--index",
+      "firstSection": ""
+    },
+    {
+      "en": "abstract diffie-hellman",
+      "ar": "ديفي-هيلمان المجرّد",
+      "firstPage": "key-exchange--index",
+      "firstSection": ""
+    },
+    {
+      "en": "acknowledgments",
+      "ar": "شكر وتقدير",
+      "firstPage": "foreword--index",
+      "firstSection": ""
+    },
+    {
+      "en": "addition and subtraction",
+      "ar": "جمع والطرح",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "AddRoundKey",
+      "ar": "إضافة مفتاح الجولة",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "A closer look at Rijndael"
+    },
+    {
+      "en": "Advanced Encryption Standard",
+      "ar": "معيار التشفير المتقدّم",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "AES"
+    },
+    {
+      "en": "advanced sections",
+      "ar": "أقسام متقدّمة",
+      "firstPage": "foreword--index",
+      "firstSection": ""
+    },
+    {
+      "en": "aes cache timing",
+      "ar": "توقيت ذاكرة AES مؤقّتة",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "affine transformation",
+      "ar": "تحويل تآلُفيّ",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "A closer look at Rijndael"
+    },
+    {
+      "en": "AKE",
+      "ar": "تبادل المفاتيح المصادَق عليه",
+      "firstPage": "off-the-record-messaging--index",
+      "firstSection": "Key exchange"
+    },
+    {
+      "en": "appendices",
+      "ar": "ملاحق",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "asymptotic",
+      "ar": "تعقيد مقارب",
+      "firstPage": "key-exchange--index",
+      "firstSection": "Diffie-Hellman with elliptic curves"
+    },
+    {
+      "en": "attacks",
+      "ar": "هجمات",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "attacks on sha-2",
+      "ar": "هجمات على SHA-2",
+      "firstPage": "hash-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "authenticate-and-encrypt",
+      "ar": "صادِق وشفِّر معًا",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "authenticate-then-encrypt",
+      "ar": "صادِق ثمّ شفِّر",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "authenticated encryption modes",
+      "ar": "أوضاع التشفير مصادَق",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "authenticated key exchange",
+      "ar": "تبادل المفاتيح الموثَّق",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "authenticating alice",
+      "ar": "توثيق Alice",
+      "firstPage": "off-the-record-messaging--index",
+      "firstSection": ""
+    },
+    {
+      "en": "authentication",
+      "ar": "مصادقة",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "background",
+      "ar": "خلفية",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "base color",
+      "ar": "لون أساسي",
+      "firstPage": "key-exchange--index",
+      "firstSection": "Abstract Diffie-Hellman"
+    },
+    {
+      "en": "bias",
+      "ar": "انحياز",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "Attacks"
+    },
+    {
+      "en": "binary exponentiation",
+      "ar": "أُسّ ثنائيّ",
+      "firstPage": "appendices--index",
+      "firstSection": "Exponentiation by squaring"
+    },
+    {
+      "en": "binary operator",
+      "ar": "معامِل ثنائي",
+      "firstPage": "exclusive-or--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "block cipher",
+      "ar": "شيفرة كتل",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "block ciphers",
+      "ar": "شيفرات الكتل",
+      "firstPage": "block-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Boolean",
+      "ar": "منطقي",
+      "firstPage": "exclusive-or--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "breaking prefix-mac",
+      "ar": "كسر بادئة-MAC",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "breaking rsa",
+      "ar": "كسر RSA",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": ""
+    },
+    {
+      "en": "building blocks",
+      "ar": "لبنات أساسية",
+      "firstPage": "building-blocks--index",
+      "firstSection": ""
+    },
+    {
+      "en": "cbc mode",
+      "ar": "وضع CBC",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "cbc padding attacks",
+      "ar": "هجمات حشو CBC",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "certificate authorities",
+      "ar": "جهات إصدار الشهادات",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "certificate pinning",
+      "ar": "تثبيت شهادات",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "cipher block chaining",
+      "ar": "سَلْسَلة كتل الشيفرة",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "ciphertext",
+      "ar": "نصّ مشفَّر",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "client certificates",
+      "ar": "شهادات عملاء",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "collision attack",
+      "ar": "هجوم تصادم",
+      "firstPage": "hash-functions--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "collisions",
+      "ar": "تصادمات",
+      "firstPage": "hash-functions--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "commit message",
+      "ar": "رسالة الالتزام",
+      "firstPage": "off-the-record-messaging--index",
+      "firstSection": ""
+    },
+    {
+      "en": "complete cryptosystems",
+      "ar": "أنظمة تشفير متكاملة",
+      "firstPage": "complete-cryptosystems--index",
+      "firstSection": ""
+    },
+    {
+      "en": "conclusion",
+      "ar": "خلاصة",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "constant time",
+      "ar": "زمن ثابت",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "Decrypting subsequent bytes"
+    },
+    {
+      "en": "content distribution network",
+      "ar": "شبكة توزيع المحتوى",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "counter mode",
+      "ar": "وضع العدّاد",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "CTR mode"
+    },
+    {
+      "en": "crib-dragging",
+      "ar": "جرّ حثّات",
+      "firstPage": "exclusive-or--index",
+      "firstSection": ""
+    },
+    {
+      "en": "cross-site request forgery",
+      "ar": "انتحال الطلب عبر المواقع",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "cryptographer",
+      "ar": "خبير في التشفير",
+      "firstPage": "foreword--index",
+      "firstSection": "About this book"
+    },
+    {
+      "en": "cryptographic hash functions",
+      "ar": "دوالّ تجزئة تشفيرية",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": "OAEP"
+    },
+    {
+      "en": "cryptographic security",
+      "ar": "أمن تشفيريّ",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "cryptography",
+      "ar": "تشفير",
+      "firstPage": "foreword--index",
+      "firstSection": "About this book"
+    },
+    {
+      "en": "cryptosystems",
+      "ar": "أنظمة تشفير",
+      "firstPage": "foreword--index",
+      "firstSection": "About this book"
+    },
+    {
+      "en": "ctr mode",
+      "ar": "وضع CTR",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "cycles",
+      "ar": "دورات المعالج",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "DES و3DES"
+    },
+    {
+      "en": "Data Encryption Standard",
+      "ar": "معيار تشفير البيانات",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "data exchange",
+      "ar": "تبادل البيانات",
+      "firstPage": "off-the-record-messaging--index",
+      "firstSection": ""
+    },
+    {
+      "en": "decrypting one byte",
+      "ar": "فكّ تشفير بايت واحد",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "decrypting subsequent bytes",
+      "ar": "فكّ تشفير البايتات تالية",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "deriving the ladder",
+      "ar": "اشتقاق سلّم",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "description",
+      "ar": "وصف",
+      "firstPage": "block-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "deterministic",
+      "ar": "حتميّ",
+      "firstPage": "exclusive-or--index",
+      "firstSection": "Not using truly random data"
+    },
+    {
+      "en": "development",
+      "ar": "تطوير",
+      "firstPage": "foreword--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Diffie-Hellman",
+      "ar": "ديفي-هيلمان",
+      "firstPage": "key-exchange--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "diffusion",
+      "ar": "انتشار",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "A closer look at Rijndael"
+    },
+    {
+      "en": "Digital Signature Algorithm, DSA",
+      "ar": "خوارزمية التوقيع الرقمي",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": "DSA"
+    },
+    {
+      "en": "discrete logarithm",
+      "ar": "لوغاريتم المتقطّع",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "downgrade attacks",
+      "ar": "هجمات تخفيض المستوى",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "eavesdropper",
+      "ar": "مستقِعة",
+      "firstPage": "exclusive-or--index",
+      "firstSection": "One-time pads"
+    },
+    {
+      "en": "Electronic Codebook",
+      "ar": "كتاب الشيفرات الإلكتروني",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "elliptic curve cryptography",
+      "ar": "تشفير بالمنحنيات إهليلجية",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": ""
+    },
+    {
+      "en": "elliptic curves",
+      "ar": "منحنيات إهليلجية",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "encryption and decryption",
+      "ar": "تشفير وفكّ التشفير",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": ""
+    },
+    {
+      "en": "encryption oracle",
+      "ar": "آلة إجابة تشفيرية",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "encryption oracle attack",
+      "ar": "هجوم آلة الإجابة التشفيرية",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "exclusive or",
+      "ar": "أو حصري",
+      "firstPage": "exclusive-or--index",
+      "firstSection": ""
+    },
+    {
+      "en": "exponential",
+      "ar": "أُسّي",
+      "firstPage": "key-exchange--index",
+      "firstSection": "Diffie-Hellman with elliptic curves"
+    },
+    {
+      "en": "exponentiation",
+      "ar": "أُسّ",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "exponentiation by squaring",
+      "ar": "أُسّ بالتربيع",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "extended euclidean algorithm",
+      "ar": "خوارزمية أوكليد مُمتدّة",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "freestart collisions",
+      "ar": "تصادمات بدء حرّة",
+      "firstPage": "hash-functions--index",
+      "firstSection": "SHA-1"
+    },
+    {
+      "en": "Galois Counter Mode",
+      "ar": "وضع عدّاد غالوا",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "Galois field",
+      "ar": "حقل غالوا",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "A closer look at Rijndael"
+    },
+    {
+      "en": "gcm mode",
+      "ar": "وضع GCM",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "glossary",
+      "ar": "مسرد",
+      "firstPage": "glossary--index",
+      "firstSection": ""
+    },
+    {
+      "en": "handshakes",
+      "ar": "مصافحات",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "hash function",
+      "ar": "دالة تجزئة",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "hash functions",
+      "ar": "دوالّ التجزئة",
+      "firstPage": "hash-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "hash tables",
+      "ar": "جداول التجزئة",
+      "firstPage": "hash-functions--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "hash trees",
+      "ar": "شجرات التجزئة",
+      "firstPage": "hash-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "hexadecimal digit",
+      "ar": "رقم ست عشري",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "implementation pitfalls",
+      "ar": "مزالق التنفيذ",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": ""
+    },
+    {
+      "en": "initialization function",
+      "ar": "دالة التهيئة",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "initialization vector",
+      "ar": "متجه التهيئة",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "CTR mode"
+    },
+    {
+      "en": "introduction",
+      "ar": "مقدّمة",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "IV",
+      "ar": "متجه تهيئة",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "CBC mode"
+    },
+    {
+      "en": "KDF",
+      "ar": "دالة اشتقاق المفاتيح",
+      "firstPage": "key-derivation-functions--index",
+      "firstSection": "HKDF"
+    },
+    {
+      "en": "key agreement",
+      "ar": "اتّفاق المفاتيح",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": "Why not use public-key encryption for everything?"
+    },
+    {
+      "en": "key derivation function",
+      "ar": "دالة اشتقاق المفاتيح",
+      "firstPage": "key-derivation-functions--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "key derivation functions",
+      "ar": "دوال اشتقاق مفاتيح",
+      "firstPage": "key-derivation-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "key exchange",
+      "ar": "تبادل المفاتيح",
+      "firstPage": "key-exchange--index",
+      "firstSection": ""
+    },
+    {
+      "en": "key generation",
+      "ar": "توليد مفاتيح",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": ""
+    },
+    {
+      "en": "key message",
+      "ar": "رسالة مفتاح",
+      "firstPage": "off-the-record-messaging--index",
+      "firstSection": ""
+    },
+    {
+      "en": "key scheduling algorithm",
+      "ar": "خوارزمية جدولة مفاتيح",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "keyspace",
+      "ar": "فضاء المفاتيح",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "keystream",
+      "ar": "تدفّق المفاتيح",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "Native stream ciphers"
+    },
+    {
+      "en": "length extension attacks",
+      "ar": "هجمات تمديد الطول",
+      "firstPage": "hash-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "MAC",
+      "ar": "رمز مصادقة الرسالة",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "man-in-the-middle",
+      "ar": "وسيط في المنتصف",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "message authentication code",
+      "ar": "رمز مصادقة الرسالة",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "message authentication codes",
+      "ar": "رموز مصادقة الرسائل",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "MixColumns",
+      "ar": "مزج الأعمدة",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "A closer look at Rijndael"
+    },
+    {
+      "en": "mode of operation",
+      "ar": "طريقة التشغيل",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "modular addition",
+      "ar": "جمع نمطي",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "An in-depth look at RC4"
+    },
+    {
+      "en": "modular arithmetic",
+      "ar": "الحساب المعياريّ",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "modular inverse",
+      "ar": "معكوس معياري",
+      "firstPage": "appendices--index",
+      "firstSection": "Division and modular inverses"
+    },
+    {
+      "en": "modulus",
+      "ar": "مقياس",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": "Why not use public-key encryption for everything?"
+    },
+    {
+      "en": "Montgomery ladder",
+      "ar": "سلّم مونتغومري",
+      "firstPage": "appendices--index",
+      "firstSection": "Montgomery ladder exponentiation"
+    },
+    {
+      "en": "montgomery ladder exponentiation",
+      "ar": "أُسّ عبر سلّم مونتغومري",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "multiplication",
+      "ar": "ضرب",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "multiplicative inverse",
+      "ar": "مقلوب ضربيّ",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "A closer look at Rijndael"
+    },
+    {
+      "en": "multiplicative order",
+      "ar": "رتبة ضربّية",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "native stream ciphers",
+      "ar": "شيفرات التيار أصلية",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "nonce",
+      "ar": "قيمة عشوائية وحيدة",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": "The trouble with :math:`k`"
+    },
+    {
+      "en": "nyquist noise",
+      "ar": "ضجيج نايكوست",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "ocb mode",
+      "ar": "وضع OCB",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "off-the-record",
+      "ar": "خارج السجلّ",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "off-the-record messaging",
+      "ar": "مراسلة خارج السجلّ",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "offset codebook",
+      "ar": "كتاب الشيفرات بالإزاحة",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "one-time pad",
+      "ar": "وسادة المرّة الواحدة",
+      "firstPage": "exclusive-or--index",
+      "firstSection": "One-time pads"
+    },
+    {
+      "en": "one-time pads",
+      "ar": "وسادات المرّة الواحدة",
+      "firstPage": "exclusive-or--index",
+      "firstSection": ""
+    },
+    {
+      "en": "oracle",
+      "ar": "آلة إجابة",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "padding",
+      "ar": "حشو",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "parameter generation",
+      "ar": "توليد المعاملات",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": ""
+    },
+    {
+      "en": "parity check",
+      "ar": "فحص التكافؤ",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "DES و3DES"
+    },
+    {
+      "en": "password storage",
+      "ar": "تخزين كلمات المرور",
+      "firstPage": "hash-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "password strength",
+      "ar": "قوّة كلمات المرور",
+      "firstPage": "key-derivation-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "perfect forward secrecy",
+      "ar": "سرّية الأماميّة تامّة",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "pkcs#5/pkcs#7 padding",
+      "ar": "حشو PKCS#5/PKCS#7",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "plaintext",
+      "ar": "نصّ صريح",
+      "firstPage": "exclusive-or--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "polynomial",
+      "ar": "متعدّد حدود",
+      "firstPage": "key-exchange--index",
+      "firstSection": "Diffie-Hellman with elliptic curves"
+    },
+    {
+      "en": "power measurement attacks",
+      "ar": "هجمات قياس القدرة",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "pre-master secret",
+      "ar": "سرّ أوّلي",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": "Perfect forward secrecy"
+    },
+    {
+      "en": "prime",
+      "ar": "عدد أوّلي",
+      "firstPage": "key-exchange--index",
+      "firstSection": "Diffie-Hellman with discrete logarithms"
+    },
+    {
+      "en": "prime numbers",
+      "ar": "أعداد الأولية",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "primitive",
+      "ar": "بناء تشفيري",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": "Remaining problem: unauthenticated encryption"
+    },
+    {
+      "en": "primitives",
+      "ar": "لبنات",
+      "firstPage": "building-blocks--index",
+      "firstSection": "Building blocks"
+    },
+    {
+      "en": "pseudorandom function",
+      "ar": "دالة شبه عشوائية",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": "HMAC"
+    },
+    {
+      "en": "pseudorandom generator",
+      "ar": "مولّد شبه العشوائي",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "pseudorandom number generator",
+      "ar": "مولّد أرقام شبه عشوائية",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "pseudorandom permutation",
+      "ar": "تبديل شبه عشوائي",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "public-key algorithm",
+      "ar": "خوارزمية المفتاح العام",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "public-key encryption",
+      "ar": "تشفير بالمفتاح العام",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": ""
+    },
+    {
+      "en": "radioactive decay",
+      "ar": "اضمحلال إشعاعي",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "rainbow tables",
+      "ar": "جداول قوس قزح",
+      "firstPage": "hash-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "random number generators",
+      "ar": "مولّدات الأعداد العشوائية",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "reduced-round",
+      "ar": "مخفَّضة الجولات",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "AES"
+    },
+    {
+      "en": "related-key attacks",
+      "ar": "هجمات على مفاتيح ذات صلة",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "AES"
+    },
+    {
+      "en": "remaining issues",
+      "ar": "مشكلات متبقّية",
+      "firstPage": "hash-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "remaining problems",
+      "ar": "مشكلات متبقّية",
+      "firstPage": "block-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "repudiable authenticators",
+      "ar": "مصادقات القابلة للإنكار",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": ""
+    },
+    {
+      "en": "reveal signature message",
+      "ar": "رسالة كشف توقيع",
+      "firstPage": "off-the-record-messaging--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Rivest Shamir Adleman",
+      "ar": "ريفست-شامير-أدلمان",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "round function",
+      "ar": "دالة جولة",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "AES"
+    },
+    {
+      "en": "rounds",
+      "ar": "جولات",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "Salsa20"
+    },
+    {
+      "en": "rsa-based signatures",
+      "ar": "توقيعات المعتمدة على RSA",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": ""
+    },
+    {
+      "en": "S-box",
+      "ar": "صندوق استبدال",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "A closer look at Rijndael"
+    },
+    {
+      "en": "salt",
+      "ar": "ملح",
+      "firstPage": "key-derivation-functions--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "salts",
+      "ar": "أملاح",
+      "firstPage": "hash-functions--index",
+      "firstSection": ""
+    },
+    {
+      "en": "secret-key encryption",
+      "ar": "تشفير بالمفتاح السرّي",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "secure configurations",
+      "ar": "إعدادات الآمنة",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "secure macs",
+      "ar": "رموز MAC الآمنة",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "self-signed certificates",
+      "ar": "شهادات الموقّعة ذاتيًا",
+      "firstPage": "ssl-and-tls--index",
+      "firstSection": ""
+    },
+    {
+      "en": "ShiftRows",
+      "ar": "إزاحة الصفوف",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "A closer look at Rijndael"
+    },
+    {
+      "en": "shot noise",
+      "ar": "ضجيج اللقطات",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "side-channel attacks",
+      "ar": "هجمات القنوات الجانبية",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "signature",
+      "ar": "توقيع",
+      "firstPage": "public-key-encryption--index",
+      "firstSection": "Remaining problem: unauthenticated encryption"
+    },
+    {
+      "en": "signature algorithm",
+      "ar": "خوارزمية التوقيع",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "signature algorithms",
+      "ar": "خوارزميات التوقيع",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": ""
+    },
+    {
+      "en": "signature message",
+      "ar": "رسالة التوقيع",
+      "firstPage": "off-the-record-messaging--index",
+      "firstSection": ""
+    },
+    {
+      "en": "signing a message",
+      "ar": "توقيع رسالة",
+      "firstPage": "signature-algorithms--index",
+      "firstSection": ""
+    },
+    {
+      "en": "snake oil",
+      "ar": "زيت ثعابين",
+      "firstPage": "exclusive-or--index",
+      "firstSection": "Attacks on “one-time pads”"
+    },
+    {
+      "en": "social engineering",
+      "ar": "هندسة اجتماعية",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "Attacks on CBC mode with predictable IVs"
+    },
+    {
+      "en": "socialist millionaire protocol",
+      "ar": "بروتوكول المليونير الاشتراكي",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "sponge functions",
+      "ar": "دوالّ الإسفنجة",
+      "firstPage": "hash-functions--index",
+      "firstSection": "Keccak وSHA-3"
+    },
+    {
+      "en": "state array",
+      "ar": "مصفوفة حالة",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "An in-depth look at RC4"
+    },
+    {
+      "en": "state regeneration function",
+      "ar": "دالة إعادة توليد الحالة",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "stream cipher",
+      "ar": "شيفرة تيار",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "Description"
+    },
+    {
+      "en": "stream ciphers",
+      "ar": "شيفرات التيار",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": ""
+    },
+    {
+      "en": "SubBytes",
+      "ar": "استبدال البتّات",
+      "firstPage": "block-ciphers--index",
+      "firstSection": "A closer look at Rijndael"
+    },
+    {
+      "en": "substitution-permutation network",
+      "ar": "شبكة الاستبدال والتبديل",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "synchronous",
+      "ar": "متزامن",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "Native stream ciphers"
+    },
+    {
+      "en": "synchronous stream cipher",
+      "ar": "شيفرة تيار متزامنة",
+      "firstPage": "exclusive-or--index",
+      "firstSection": "Not using truly random data"
+    },
+    {
+      "en": "tag",
+      "ar": "وسم",
+      "firstPage": "glossary--index",
+      "firstSection": "Glossary"
+    },
+    {
+      "en": "tempering function",
+      "ar": "دالة تقويم",
+      "firstPage": "random-number-generators--index",
+      "firstSection": ""
+    },
+    {
+      "en": "timing attack",
+      "ar": "هجوم توقيت",
+      "firstPage": "stream-ciphers--index",
+      "firstSection": "Decrypting subsequent bytes"
+    },
+    {
+      "en": "timing attacks",
+      "ar": "هجمات توقيت",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "using euler's theorem",
+      "ar": "استعمال مبرهنة أويلر",
+      "firstPage": "appendices--index",
+      "firstSection": ""
+    },
+    {
+      "en": "variants",
+      "ar": "تنويعات",
+      "firstPage": "message-authentication-codes--index",
+      "firstSection": ""
+    },
+    {
+      "en": "Web of Trust",
+      "ar": "شبكة الثقة",
+      "firstPage": "openpgp-and-gpg--index",
+      "firstSection": "The web of trust"
+    },
+    {
+      "en": "web of trust",
+      "ar": "شبكة الثقة",
+      "firstPage": "openpgp-and-gpg--index",
+      "firstSection": ""
+    },
+    {
+      "en": "XOR",
+      "ar": "أو حصري",
+      "firstPage": "building-blocks--index",
+      "firstSection": "Building blocks"
+    }
+  ]
+}

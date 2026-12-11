@@ -1,0 +1,578 @@
+{
+  "course": "backend-first-principles",
+  "source": "Backend from First Principles",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "admin tasks",
+      "ar": "مهام الإدارة",
+      "firstPage": "twelve-factor--logs-and-admin",
+      "firstSection": "One-off processes"
+    },
+    {
+      "en": "alerting",
+      "ar": "تنبيه",
+      "firstPage": "devops--infrastructure-and-backups",
+      "firstSection": "devops"
+    },
+    {
+      "en": "append-only ledger",
+      "ar": "سجلّ تراكمي",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "The first benefit: an instant rollback"
+    },
+    {
+      "en": "application",
+      "ar": "تطبيق",
+      "firstPage": "auth--oauth",
+      "firstSection": "auth"
+    },
+    {
+      "en": "application layer",
+      "ar": "طبقة التطبيق",
+      "firstPage": "http--index",
+      "firstSection": "The application layer"
+    },
+    {
+      "en": "asynchronous",
+      "ar": "غير متزامن",
+      "firstPage": "concurrency--async-await",
+      "firstSection": "concurrency"
+    },
+    {
+      "en": "authentication",
+      "ar": "مصادقة",
+      "firstPage": "auth--index",
+      "firstSection": "auth"
+    },
+    {
+      "en": "authorization",
+      "ar": "تفويض",
+      "firstPage": "auth--oauth",
+      "firstSection": "auth"
+    },
+    {
+      "en": "backend",
+      "ar": "واجهة خلفية",
+      "firstPage": "benefits--index",
+      "firstSection": "benefits",
+      "note": "matches الواجهة الأمامية in the frontend course"
+    },
+    {
+      "en": "backing service",
+      "ar": "خدمة مساندة",
+      "firstPage": "twelve-factor--config-and-backing-services",
+      "firstSection": "Attached resources"
+    },
+    {
+      "en": "build",
+      "ar": "بناء",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "Three stages with explicit boundaries"
+    },
+    {
+      "en": "cache",
+      "ar": "ذاكرة مؤقتة",
+      "firstPage": "caching--index",
+      "firstSection": "caching"
+    },
+    {
+      "en": "caching",
+      "ar": "تخزين مؤقت",
+      "firstPage": "benefits--index",
+      "firstSection": "benefits"
+    },
+    {
+      "en": "cdn",
+      "ar": "شبكة توصيل المحتوى",
+      "firstPage": "caching--index",
+      "firstSection": "caching"
+    },
+    {
+      "en": "client",
+      "ar": "عميل",
+      "firstPage": "auth--oauth",
+      "firstSection": "auth"
+    },
+    {
+      "en": "compression",
+      "ar": "ضغط",
+      "firstPage": "auth--stateful-and-stateless",
+      "firstSection": "auth"
+    },
+    {
+      "en": "concurrency",
+      "ar": "تزامن",
+      "firstPage": "auth--sessions-and-jwt",
+      "firstSection": "auth"
+    },
+    {
+      "en": "config",
+      "ar": "تهيئة",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    },
+    {
+      "en": "configuration",
+      "ar": "إعدادات",
+      "firstPage": "configuration--files-formats-and-precedence",
+      "firstSection": "configuration"
+    },
+    {
+      "en": "connection",
+      "ar": "اتصال",
+      "firstPage": "benefits--index",
+      "firstSection": "benefits"
+    },
+    {
+      "en": "container",
+      "ar": "حاويات",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "What a container solved"
+    },
+    {
+      "en": "content negotiation",
+      "ar": "تفاوض المحتوى",
+      "firstPage": "http--caching-and-the-wire",
+      "firstSection": "Content negotiation"
+    },
+    {
+      "en": "contract",
+      "ar": "عقد",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    },
+    {
+      "en": "cookie",
+      "ar": "ملفات الارتباط",
+      "firstPage": "auth--stateful-and-stateless",
+      "firstSection": "auth"
+    },
+    {
+      "en": "database",
+      "ar": "قاعدة بيانات",
+      "firstPage": "configuration--files-formats-and-precedence",
+      "firstSection": "configuration"
+    },
+    {
+      "en": "dependencies",
+      "ar": "تبعيات",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Declare, isolate dependencies"
+    },
+    {
+      "en": "deploy",
+      "ar": "نشرة",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "One codebase tracked in revision control, many deploys"
+    },
+    {
+      "en": "deployment",
+      "ar": "نشر",
+      "firstPage": "configuration--files-formats-and-precedence",
+      "firstSection": "configuration"
+    },
+    {
+      "en": "encryption",
+      "ar": "تشفير",
+      "firstPage": "auth--index",
+      "firstSection": "auth"
+    },
+    {
+      "en": "error",
+      "ar": "خطأ",
+      "firstPage": "benefits--index",
+      "firstSection": "benefits"
+    },
+    {
+      "en": "ETag",
+      "ar": "بصمة",
+      "firstPage": "http--caching-and-the-wire",
+      "firstSection": "What caching is"
+    },
+    {
+      "en": "event loop",
+      "ar": "حلقة الأحداث",
+      "firstPage": "concurrency--async-await",
+      "firstSection": "concurrency"
+    },
+    {
+      "en": "exception",
+      "ar": "استثناء",
+      "firstPage": "http--status-codes",
+      "firstSection": "http"
+    },
+    {
+      "en": "fingerprint",
+      "ar": "بصمة",
+      "firstPage": "devops--containers-and-images",
+      "firstSection": "devops",
+      "note": "the content fingerprint; the hash sense is التجزئة"
+    },
+    {
+      "en": "handle",
+      "ar": "مقبض",
+      "firstPage": "twelve-factor--config-and-backing-services",
+      "firstSection": "Attached resources"
+    },
+    {
+      "en": "hash",
+      "ar": "تجزئة",
+      "firstPage": "auth--index",
+      "firstSection": "auth",
+      "note": "fingerprint keeps البصمة"
+    },
+    {
+      "en": "header",
+      "ar": "ترويسة",
+      "firstPage": "caching--key-value-and-rate-limiting",
+      "firstSection": "caching"
+    },
+    {
+      "en": "hot patch",
+      "ar": "ترقيع ساخن",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "The second benefit: no path from production to code"
+    },
+    {
+      "en": "immutable",
+      "ar": "غير قابلة للتغيير",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "The first benefit: an instant rollback"
+    },
+    {
+      "en": "index",
+      "ar": "فهرس",
+      "firstPage": "caching--index",
+      "firstSection": "caching"
+    },
+    {
+      "en": "instance",
+      "ar": "نسخة",
+      "firstPage": "auth--sessions-and-jwt",
+      "firstSection": "auth",
+      "note": "also means a copy of a file; the context separates them"
+    },
+    {
+      "en": "isolation",
+      "ar": "عزل",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Isolate dependencies"
+    },
+    {
+      "en": "load balancer",
+      "ar": "موازن الحمل",
+      "firstPage": "devops--infrastructure-and-backups",
+      "firstSection": "devops"
+    },
+    {
+      "en": "lockfile",
+      "ar": "ملف القفل",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Declare, isolate dependencies"
+    },
+    {
+      "en": "log",
+      "ar": "سجل",
+      "firstPage": "benefits--index",
+      "firstSection": "benefits"
+    },
+    {
+      "en": "logs",
+      "ar": "سجلّات",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    },
+    {
+      "en": "manifest",
+      "ar": "ملف يسرد التبعيات",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Declare, isolate dependencies"
+    },
+    {
+      "en": "metrics",
+      "ar": "مقاييس",
+      "firstPage": "error-handling--preventing-and-detecting",
+      "firstSection": "error-handling"
+    },
+    {
+      "en": "middleware",
+      "ar": "برمجية وسيطة",
+      "firstPage": "caching--key-value-and-rate-limiting",
+      "firstSection": "caching"
+    },
+    {
+      "en": "migration",
+      "ar": "ترحيل",
+      "firstPage": "databases--indexes-and-performance",
+      "firstSection": "databases"
+    },
+    {
+      "en": "mock",
+      "ar": "موك",
+      "firstPage": "testing--fakes-and-mocks",
+      "firstSection": "testing"
+    },
+    {
+      "en": "monitoring",
+      "ar": "مراقبة",
+      "firstPage": "error-handling--preventing-and-detecting",
+      "firstSection": "error-handling"
+    },
+    {
+      "en": "monorepo",
+      "ar": "مستودع واحد لعدة تطبيقات",
+      "firstPage": "twelve-factor--codebase-and-dependencies",
+      "firstSection": "Two explicit limits"
+    },
+    {
+      "en": "observability",
+      "ar": "رصد",
+      "firstPage": "devops--index",
+      "firstSection": "devops",
+      "note": "monitoring is المراقبة"
+    },
+    {
+      "en": "parallelism",
+      "ar": "توازي",
+      "firstPage": "concurrency--index",
+      "firstSection": "concurrency"
+    },
+    {
+      "en": "payload",
+      "ar": "حمولة",
+      "firstPage": "auth--sessions-and-jwt",
+      "firstSection": "auth"
+    },
+    {
+      "en": "permission",
+      "ar": "صلاحية",
+      "firstPage": "caching--invalidation-and-tradeoffs",
+      "firstSection": "caching"
+    },
+    {
+      "en": "polling",
+      "ar": "استقصاء",
+      "firstPage": "webhooks--index",
+      "firstSection": "webhooks"
+    },
+    {
+      "en": "preflight",
+      "ar": "طلب ما قبل التنفيذ",
+      "firstPage": "http--cors",
+      "firstSection": "The same-origin policy"
+    },
+    {
+      "en": "process",
+      "ar": "عملية",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    },
+    {
+      "en": "process formation",
+      "ar": "تشكيلة العمليات",
+      "firstPage": "twelve-factor--concurrency-and-disposability",
+      "firstSection": "Scale out"
+    },
+    {
+      "en": "query",
+      "ar": "استعلام",
+      "firstPage": "caching--key-value-and-rate-limiting",
+      "firstSection": "caching"
+    },
+    {
+      "en": "queue",
+      "ar": "طابور",
+      "firstPage": "concurrency--green-threads",
+      "firstSection": "concurrency"
+    },
+    {
+      "en": "rate limit",
+      "ar": "حدّ الطلبات",
+      "firstPage": "caching--key-value-and-rate-limiting",
+      "firstSection": "caching"
+    },
+    {
+      "en": "release",
+      "ar": "إطلاق",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "Three stages with explicit boundaries"
+    },
+    {
+      "en": "request",
+      "ar": "طلب",
+      "firstPage": "auth--oauth",
+      "firstSection": "auth"
+    },
+    {
+      "en": "resource",
+      "ar": "مورد",
+      "firstPage": "auth--oauth",
+      "firstSection": "auth"
+    },
+    {
+      "en": "response",
+      "ar": "رد",
+      "firstPage": "auth--oauth",
+      "firstSection": "auth"
+    },
+    {
+      "en": "retry",
+      "ar": "إعادة المحاولة",
+      "firstPage": "object-storage-part-2--browser-uploads",
+      "firstSection": "object-storage-part-2"
+    },
+    {
+      "en": "reverse proxy",
+      "ar": "وكيل عكسي",
+      "firstPage": "what-is-backend--index",
+      "firstSection": "The seven leaps"
+    },
+    {
+      "en": "route",
+      "ar": "مسار",
+      "firstPage": "benefits--index",
+      "firstSection": "benefits"
+    },
+    {
+      "en": "run",
+      "ar": "تشغيل",
+      "firstPage": "twelve-factor--build-release-run",
+      "firstSection": "Three stages with explicit boundaries"
+    },
+    {
+      "en": "same-origin policy",
+      "ar": "سياسة الأصل الواحد",
+      "firstPage": "http--cors",
+      "firstSection": "The same-origin policy"
+    },
+    {
+      "en": "scaling",
+      "ar": "توسّع",
+      "firstPage": "auth--index",
+      "firstSection": "auth",
+      "note": "the course pairs it as التوسّع الأفقي والعمودي"
+    },
+    {
+      "en": "secret",
+      "ar": "سرّ",
+      "firstPage": "auth--sessions-and-jwt",
+      "firstSection": "auth"
+    },
+    {
+      "en": "secrets",
+      "ar": "أسرار",
+      "firstPage": "twelve-factor--config-and-backing-services",
+      "firstSection": "The exception: secrets"
+    },
+    {
+      "en": "security group",
+      "ar": "مجموعة أمان",
+      "firstPage": "what-is-backend--index",
+      "firstSection": "The seven leaps"
+    },
+    {
+      "en": "server",
+      "ar": "خادم",
+      "firstPage": "auth--oauth",
+      "firstSection": "auth"
+    },
+    {
+      "en": "session",
+      "ar": "جلسة",
+      "firstPage": "auth--sessions-and-jwt",
+      "firstSection": "auth"
+    },
+    {
+      "en": "sharding",
+      "ar": "تقسيم",
+      "firstPage": "layers--index",
+      "firstSection": "layers"
+    },
+    {
+      "en": "snowflake server",
+      "ar": "خادم ندفة ثلج",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "The problem it was written for"
+    },
+    {
+      "en": "software erosion",
+      "ar": "انجراف البرمجيات",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "The problem it was written for"
+    },
+    {
+      "en": "state",
+      "ar": "حالة",
+      "firstPage": "auth--oauth",
+      "firstSection": "auth"
+    },
+    {
+      "en": "status code",
+      "ar": "رمز الحالة",
+      "firstPage": "http--status-codes",
+      "firstSection": "Why we need a status code"
+    },
+    {
+      "en": "stdout",
+      "ar": "مخرج قياسي",
+      "firstPage": "twelve-factor--logs-and-admin",
+      "firstSection": "The file was only an output format"
+    },
+    {
+      "en": "stream",
+      "ar": "تيّار",
+      "firstPage": "twelve-factor--logs-and-admin",
+      "firstSection": "The file was only an output format"
+    },
+    {
+      "en": "test",
+      "ar": "اختبار",
+      "firstPage": "configuration--files-formats-and-precedence",
+      "firstSection": "configuration"
+    },
+    {
+      "en": "thread",
+      "ar": "خيط",
+      "firstPage": "caching--index",
+      "firstSection": "caching"
+    },
+    {
+      "en": "throughput",
+      "ar": "إنتاجية",
+      "firstPage": "benefits--index",
+      "firstSection": "benefits",
+      "note": "production keeps الإنتاج"
+    },
+    {
+      "en": "timeout",
+      "ar": "مهلة",
+      "firstPage": "caching--invalidation-and-tradeoffs",
+      "firstSection": "caching"
+    },
+    {
+      "en": "token",
+      "ar": "رمز",
+      "firstPage": "auth--index",
+      "firstSection": "auth"
+    },
+    {
+      "en": "transaction",
+      "ar": "معاملة",
+      "firstPage": "concurrency--race-conditions",
+      "firstSection": "concurrency"
+    },
+    {
+      "en": "twelve-factor app",
+      "ar": "تطبيق ذو الاثني عشر عاملاً",
+      "firstPage": "twelve-factor--index",
+      "firstSection": "Why we go back to the source now"
+    },
+    {
+      "en": "websocket",
+      "ar": "WebSocket",
+      "firstPage": "http--status-codes",
+      "firstSection": "http"
+    }
+  ]
+}
