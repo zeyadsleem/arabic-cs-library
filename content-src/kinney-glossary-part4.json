@@ -125,7 +125,7 @@
     },
     {
       "en": "budgets",
-      "ar": "الميزانيات",
+      "ar": "الموازنات",
       "firstPage": "self-testing-ai-agents--performance-budgets-as-a-feedback-loop",
       "firstSection": "self-testing-ai-agents"
     },
@@ -167,7 +167,7 @@
     },
     {
       "en": "cookies",
-      "ar": "الكوكيز",
+      "ar": "ملفات تعريف الارتباط",
       "firstPage": "self-testing-ai-agents--playwright-codegen",
       "firstSection": "self-testing-ai-agents"
     },
@@ -215,7 +215,7 @@
     },
     {
       "en": "end-to-end",
-      "ar": "طرف إلى طرف",
+      "ar": "من طرف إلى طرف",
       "firstPage": "self-testing-ai-agents--the-waiting-story",
       "firstSection": "self-testing-ai-agents"
     },
@@ -365,7 +365,7 @@
     },
     {
       "en": "locator",
-      "ar": "المحدِّد",
+      "ar": "محدِّد الموقع",
       "firstPage": "self-testing-ai-agents--lab-locator-challenges",
       "firstSection": "self-testing-ai-agents"
     },
@@ -749,7 +749,7 @@
     },
     {
       "en": "viewport",
-      "ar": "منفذ العرض",
+      "ar": "إطار العرض",
       "firstPage": "self-testing-ai-agents--playwright-codegen",
       "firstSection": "self-testing-ai-agents"
     },

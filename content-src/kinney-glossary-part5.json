@@ -65,7 +65,7 @@
     },
     {
       "en": "assertion",
-      "ar": "التحقّق",
+      "ar": "التأكيد",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
@@ -185,7 +185,7 @@
     },
     {
       "en": "callbacks",
-      "ar": "بردود النداء",
+      "ar": "دوال الاستدعاء المرتد",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
@@ -341,7 +341,7 @@
     },
     {
       "en": "dashboard",
-      "ar": "لوحة معلومات",
+      "ar": "لوحة تحكّم",
       "firstPage": "tailwind--building-a-dashboard",
       "firstSection": "tailwind"
     },
@@ -779,7 +779,7 @@
     },
     {
       "en": "mocking",
-      "ar": "المضاهاة",
+      "ar": "المحاكاة",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
@@ -875,7 +875,7 @@
     },
     {
       "en": "panels",
-      "ar": "اللوحات",
+      "ar": "الألواح",
       "firstPage": "visual-studio-code--vscode-editor-layout",
       "firstSection": "visual-studio-code"
     },
@@ -893,7 +893,7 @@
     },
     {
       "en": "plugin",
-      "ar": "مُلحق",
+      "ar": "إضافة",
       "firstPage": "tailwind--tailwind-plugins",
       "firstSection": "tailwind"
     },
@@ -1061,7 +1061,7 @@
     },
     {
       "en": "runtime",
-      "ar": "زمن تشغيل",
+      "ar": "وقت التشغيل",
       "firstPage": "testing--testing-the-dom",
       "firstSection": "testing"
     },
@@ -1253,7 +1253,7 @@
     },
     {
       "en": "test suite",
-      "ar": "مجموعة اختباراتنا",
+      "ar": "مجموعة الاختبارات",
       "firstPage": "testing--the-basics",
       "firstSection": "testing"
     },
@@ -1307,7 +1307,7 @@
     },
     {
       "en": "truncation",
-      "ar": "اقتطاعه",
+      "ar": "البتر",
       "firstPage": "tailwind--truncation-and-wrapping",
       "firstSection": "tailwind"
     },
@@ -1385,13 +1385,13 @@
     },
     {
       "en": "variant",
-      "ar": "مُبدّل",
+      "ar": "النمط البديل",
       "firstPage": "tailwind--starting-style",
       "firstSection": "tailwind"
     },
     {
       "en": "variants",
-      "ar": "صيغ",
+      "ar": "الأنماط البديلة",
       "firstPage": "tailwind--inert-utility",
       "firstSection": "tailwind"
     },
