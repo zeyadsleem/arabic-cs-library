@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**sort (الترتيب)**: **bogo sort (الترتيب العشوائي)**، و**bubble sort (الترتيب الفقاعي)**، و**selection sort (الترتيب بالاختيار)**، و**merge sort (الترتيب بالدمج)**.
+**sort (الترتيب)**: **bogo sort (ترتيب بوغو)**، و**bubble sort (الترتيب الفقاعي)**، و**selection sort (الترتيب بالاختيار)**، و**merge sort (الترتيب بالدمج)**.
 
 ## Lecture materials (مواد المحاضرة)
 

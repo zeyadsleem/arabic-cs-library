@@ -430,7 +430,7 @@ print('Square root of ' + str(k) + ' is about ' + str(guess))
 
 - توليد التخمينات:
   - **exhaustive enumeration (التعداد الشامل)**.
-  - **approximation algorithm (خوارزمية التقريب)**.
+  - **approximation algorithm (خوارزمية تقريبية)**.
   - bisection search.
   - Newton-Raphson (لإيجاد الجذور).
 

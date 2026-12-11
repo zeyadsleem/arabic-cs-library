@@ -27,7 +27,7 @@ title: "Lecture 15: Recursion (شرائح المحاضرة 15: الاستدعا�
 
 ## Slide 3: **multiplication** (الشريحة 3 — الضرب)
 
-- ينفّذ **operator (المعامل)** `*` ذلك لنا.
+- ينفّذ **operator (المشغّل)** `*` ذلك لنا.
 - أنشئ **function (دالة)**:
 
 ```python

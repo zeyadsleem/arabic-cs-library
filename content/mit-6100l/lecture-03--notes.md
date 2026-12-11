@@ -167,7 +167,7 @@ while <condition>:
     ...
 ```
 
-- يُقيَّم `<condition>` إلى **boolean (قيمة منطقية)**.
+- يُقيَّم `<condition>` إلى **boolean (منطقي)**.
 - إذا كان `<condition>` يساوي `True`، نفّذ جميع الخطوات داخل كتلة شيفرة `while`.
 - افحص `<condition>` مرة أخرى.
 - كرر حتى يصبح `<condition>` مساويًا لـ `False`.
@@ -254,7 +254,7 @@ while True:
 ## Slide 15: **You try it!** (الشريحة 15: جرّب بنفسك!)
 
 - وسّع هذه الشيفرة لتعرض وجهًا حزينًا عندما يدخل المستخدم حلقة `while` أكثر من مرتين.
-- تلميح: استخدم متغيرًا بوصفه **counter (عدّادًا)**.
+- تلميح: استخدم متغيرًا بوصفه **counter (عدّاد)**.
 
 ```python
 where = input("Go left or right? ")
@@ -276,7 +276,7 @@ while n < 5:
 
 التعليقات التوضيحية في الشريحة:
 
-- اضبط الـ **loop variable (متغير الحلقة)** خارج الـ while loop: `n = 0`.
+- اضبط الـ **loop variable (متغيّر الحلقة)** خارج الـ while loop: `n = 0`.
 - اختبر الـ loop variable في الشرط: `n < 5`.
 - زِد الـ loop variable داخل الـ while loop: `n = n+1`.
 - `n = n+1` مكافئة لـ `n += 1`.

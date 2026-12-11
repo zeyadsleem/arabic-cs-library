@@ -22,7 +22,7 @@ title: "Recitation 2 (الجلسة التطبيقية 2: النصوص، والت
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 3: **Iteration (التكرار)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-3-iteration/). ويعرض ملخّصها مراجعةً لما في المحاضرتين 2 و3: **Strings (النصوص)** والإدخال/الإخراج (Input/Output) **Branching (والتفريع)**، ثم **Looping Mechanisms (آليات التكرار)**.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 3: **Iteration (التكرار)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-3-iteration/). ويعرض ملخّصها مراجعةً لما في المحاضرتين 2 و3: **Strings (النصوص)** والإدخال/الإخراج (Input/Output) و**Branching (تفرّع)**، ثم **Looping Mechanisms (آليات التكرار)**.
 
 ## Reminders (تذكيرات)
 
@@ -61,7 +61,7 @@ my_new_string = my_string + ' ' + my_string
 ### Input (الإدخال)
 
 - انتهينا من الأمر `input`.
-- أيّ شيء يدخله المستخدم يُقرأ ككائن **string object (سلسلة نصية)**!
+- أيّ شيء يدخله المستخدم يُقرأ ككائن **string object (كائن السلسلة النصية)**!
 
 ```python
 x = input("Enter a string:  ")  # what the user inputs is assigned to x as a string
@@ -87,7 +87,7 @@ print(x)
 print(("x = ", x)
 ```
 
-- عبارات `print` مفيدة جدًّا في **debugging (تنقيح)**! وخصوصًا لرؤية ما يحدث داخل الحلقات.
+- عبارات `print` مفيدة جدًّا في **debugging (تصحيح الأخطاء)**! وخصوصًا لرؤية ما يحدث داخل الحلقات.
 
 ### Branching (التفريع)
 

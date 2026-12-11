@@ -57,7 +57,7 @@ def is_even( i ):
 - بايثون تُرجِع القيمة `None` إذا لم يُعطَ أي `return`.
 - تمثّل `None` **absence of a value (غياب القيمة)**.
 - إذا استدعيتَها في **shell (صدفة)** فلا يُطبع شيء.
-- لا يُولِّد ذلك **static semantic error (خطأً دلاليًّا ساكنًا)**.
+- لا يُولِّد ذلك **static semantic error (خطأ دلالي ساكن)**.
 
 ## Slide 4: **Adding `return None` explicitly** (الشريحة 4: إضافة `return None` صراحةً)
 
@@ -96,7 +96,7 @@ print(mult(4,5))
 | يمكن استعماله خارج الدوال. | لا معنى له إلا داخل دالة. |
 | يمكن تنفيذ عبارات `print` كثيرة داخل الدالة. | يُنفَّذ واحد فقط من `return` داخل الدالة. |
 | يمكن تنفيذ الشيفرة داخل الدالة بعد عبارة `print`. | الشيفرة داخل الدالة بعد عبارة `return` لا تُنفَّذ. |
-| له قيمة مرتبطة به، تُخرَج إلى الـ **console (وحدة التحكم)**. | له قيمة مرتبطة به، تُسلَّم إلى **calling function (الدالة المستدعِيَة)**. |
+| له قيمة مرتبطة به، تُخرَج إلى الـ **console (الطرفية)**. | له قيمة مرتبطة به، تُسلَّم إلى **calling function (الدالة المستدعِيَة)**. |
 | تعبير `print` نفسه يُرجِع القيمة `None`. | — |
 
 ## Slide 7: **You try it! Fix the function** (الشريحة 7: جرّب بنفسك! — أصلح الدالة)
@@ -116,7 +116,7 @@ def is_triangular(n):
     print(False)
 ```
 
-## Slide 8: **Functions support modularity** (الشريحة 8: الدوال تدعم التعدُّد الوحداتي)
+## Slide 8: **Functions support modularity** (الشريحة 8: الدوال تدعم التنميط)
 
 إليك **bisection square root method (طريقة الجذر التربيعي بالتنصيف)** بوصفها دالة:
 
@@ -138,7 +138,7 @@ def bisection_root(x):
     return ans
 ```
 
-## Slide 9: **Functions support modularity, continued** (الشريحة 9: الدوال تدعم التقسيم إلى وحدات، تابع)
+## Slide 9: **Functions support modularity, continued** (الشريحة 9: الدوال تدعم التنميط، تابع)
 
 ملاحظات الشريحة مربوطة بأسطر الشيفرة في الشريحة السابقة:
 
@@ -522,7 +522,7 @@ print(calc(add, 2, 3))
 
 ## Slide 42: **You try it!** (الشريحة 42: جرّب بنفسك!)
 
-نفّذ **similar trace (تتبّعًا مشابهًا)** لاستدعاء الدالة:
+نفّذ **similar trace (تتبّع مشابه)** لاستدعاء الدالة:
 
 ```python
 def calc(op, x, y):

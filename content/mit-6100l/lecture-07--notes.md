@@ -189,7 +189,7 @@ def is_even( i ):
 ## Slide 16: **How to think about writing a function, continued** (الشريحة 16: كيف تفكّر في كتابة دالة)
 
 - هل تستطيع أن تجعل الشيفرة أنظف؟
-  - `i%2` **boolean (قيمة منطقية)** تُقيَّم إلى `True`/`False` أصلًا.
+  - `i%2` **boolean (منطقي)** تُقيَّم إلى `True`/`False` أصلًا.
 
 ```python
 def is_even( i ):
@@ -672,7 +672,7 @@ def sum_odd(a, b):
 
 ## Slide 49: **Python Tutor** (الشريحة 49: Python Tutor)
 
-- أيضًا أداة ممتازة لـ**debugging (تنقيح الأخطاء)**.
+- أيضًا أداة ممتازة لـ**debugging (تصحيح الأخطاء)**.
 
 ## Slide 50: **Big idea** (الشريحة 50: الفكرة الكبرى)
 

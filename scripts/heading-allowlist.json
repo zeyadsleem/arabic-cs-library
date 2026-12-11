@@ -1,0 +1,16 @@
+[
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-08--notes.md",
+    "kind": "clipped-arabic",
+    "text": "Slide 8: **Functions support modularity** (الشريحة 8: الدوال تدعم التنميط)",
+    "reason": "Recorded correction: the heading said التعدُّد الوحداتي while the course's settled term and its prose are التنميط. The Arabic changed on purpose, and the reason is in the commit message that made it."
+  },
+  {
+    "course": "mit-6100l",
+    "page": "content/mit-6100l/lecture-08--notes.md",
+    "kind": "clipped-arabic",
+    "text": "Slide 9: **Functions support modularity, continued** (الشريحة 9: الدوال تدعم التنميط، تابع)",
+    "reason": "Recorded correction: the heading said التقسيم إلى وحدات, same reason as slide 8."
+  }
+]

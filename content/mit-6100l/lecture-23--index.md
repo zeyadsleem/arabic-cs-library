@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**string and list examples (أمثلة على النصوص والقوائم)**، و**analyzing complexity (تحليل التعقيد)**، و**search (البحث)**: **indirection (التوجيه غير المباشر)**، و**linear search (البحث الخطّي)**، و**bisection search (البحث بالتنصيف)**.
+**string and list examples (أمثلة على النصوص والقوائم)**، و**analyzing complexity (تحليل التعقيد)**، و**search (البحث)**: **indirection (الوصول غير المباشر)**، و**linear search (البحث الخطّي)**، و**bisection search (البحث بالتنصيف)**.
 
 ## Lecture materials (مواد المحاضرة)
 
