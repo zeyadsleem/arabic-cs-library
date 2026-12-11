@@ -1,5 +1,5 @@
 ---
-title: "Generics (الأجناس (Generics))"
+title: "Generics (الأجناس)"
 ---
 
 ## The problem generics came to solve (المشكلة التي جاءت الأجناس لحلّها)
