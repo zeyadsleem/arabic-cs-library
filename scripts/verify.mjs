@@ -119,12 +119,13 @@ const STEPS = [
   },
   {
     name: 'foreign tokens',
-    // Report only, by the checker's own design: it separates damage a push
-    // caused (fatal, against the baseline) from damage that was already there
-    // (a report line). Run over the whole library there is no push to blame, so
-    // its count is advisory here and never turns the suite red.
-    command: ['node', ['scripts/check-foreign-tokens.mjs', '--all', '--summary']],
-    report: [/Foreign tokens/],
+    // A gate against a checked-in baseline. Every Latin token the library
+    // already carries is listed in scripts/foreign-token-baseline.json with the
+    // reason it is allowed, and anything else fails: a leaked English word in an
+    // Arabic sentence is repaired, and only a legitimate name, unit or code
+    // identifier is added to the baseline.
+    command: ['node', ['scripts/check-foreign-tokens.mjs', '--all', '--summary', '--gate']],
+    report: [/Latin words in Arabic prose/],
   },
 ];
 
@@ -236,7 +237,7 @@ if (uncheckedResults.length) {
 
 if (reports.length) {
   console.log('');
-  console.log('REPORT (advisory, never fatal):');
+  console.log('REPORT (counts a step prints for context; its exit code is the verdict):');
   for (const item of reports) for (const line of item.report) console.log(`  ${item.name}: ${line.slice(0, 240)}`);
 }
 

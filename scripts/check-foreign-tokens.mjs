@@ -542,14 +542,14 @@ function pagesOf(course) {
 const baselinePath = path.join(root, 'scripts/foreign-token-baseline.json');
 
 function loadBaseline() {
-  if (!fs.existsSync(baselinePath)) return { pages: {}, total: 0 };
+  if (!fs.existsSync(baselinePath)) return { pages: {}, total: 0, accepted: [] };
   const raw = JSON.parse(fs.readFileSync(baselinePath, 'utf8'));
   const pages = raw.pages || {};
   let total = 0;
   for (const tokens of Object.values(pages)) {
     for (const count of Object.values(tokens)) total += count;
   }
-  return { pages, total };
+  return { pages, total, accepted: raw.accepted || [], free: raw.free || {} };
 }
 
 function shapeOf(label) {
@@ -690,6 +690,8 @@ if (flags.staged) {
     for (const key of pageKeys(entry.page)) excused.add(`${key}\u0000${entry.token}`);
   }
   const baseline = loadBaseline();
+  const accepted = new Set((baseline.accepted ?? []).map((entry) => String(entry.token).toLowerCase()));
+  const newFree = [];
   const newWelds = [];
   const knownWelds = [];
   const reportHits = [];
@@ -699,7 +701,12 @@ if (flags.staged) {
     const seen = new Map();
     for (const hit of result.hits) {
       if (hit.kind !== 'welded') {
-        reportHits.push(hit);
+        // A Latin word standing alone in Arabic prose is allowed only when the
+        // baseline names it, with a reason: a proper name, an acronym, a unit or
+        // a code identifier. Anything else is a leaked English word, which is
+        // the defect class this gate exists for.
+        if (accepted.has(String(hit.token).toLowerCase())) reportHits.push(hit);
+        else newFree.push(hit);
         continue;
       }
       if (pageKeys(hit.page).some((key) => excused.has(`${key}\u0000${hit.token}`))) continue;
@@ -712,8 +719,9 @@ if (flags.staged) {
   }
 
   console.log(
-    `Foreign tokens on ${pages.length} staged page(s): ${newWelds.length} new welded, ${knownWelds.length} already in the baseline, ` +
-      `${reportHits.length} reported (free-standing words and wedged function words are a report line, not a gate). Baseline total: ${baseline.total}.`
+    `Foreign tokens on ${pages.length} page(s): ${newWelds.length} new welded, ${knownWelds.length} welded already in the baseline, ` +
+      `${newFree.length} unaccepted Latin word(s) standing in Arabic prose, ${reportHits.length} accepted by the baseline. ` +
+      `Baseline: ${accepted.size} accepted token(s), ${baseline.total} welded boundar(ies).`
   );
 
   if (knownWelds.length) {
@@ -809,9 +817,11 @@ if (flags.writeBaseline) {
     baselinePath,
     JSON.stringify(
       {
-        note: 'Welded boundaries that already existed when the gate was introduced. This file may only shrink: the gate fails anything not listed here, and regenerating it refuses to add a page, a boundary or a count. An addition needs a written reason in the pull request that adds it.',
+        note: existing.note,
         total,
         pages: ordered,
+        accepted: existing.accepted ?? [],
+        free: existing.free ?? {},
       },
       null,
       2
@@ -821,19 +831,63 @@ if (flags.writeBaseline) {
   process.exit(0);
 }
 
+// The gate's verdict, computed once. A welded boundary is judged against the
+// per-page baseline; a Latin word standing alone in Arabic prose is judged
+// against the accepted list, where every entry carries the reason it is allowed.
+const acceptedTokens = new Set((loadBaseline().accepted ?? []).map((entry) => String(entry.token).toLowerCase()));
+const freeBaseline = loadBaseline().free ?? {};
+const unaccepted = [];
+{
+  const counts = new Map();
+  for (const hit of all) {
+    if (hit.kind === 'welded') continue;
+    const token = String(hit.token);
+    if (acceptedTokens.has(token.toLowerCase())) continue;
+    const key = `${hit.page}\u0000${token}`;
+    const allowed = (freeBaseline[hit.page] || {})[token] || 0;
+    const seen = counts.get(key) || 0;
+    counts.set(key, seen + 1);
+    if (seen >= allowed) unaccepted.push(hit);
+  }
+}
+const weldedOverBaseline = [];
+{
+  const counts = new Map();
+  for (const hit of all) {
+    if (hit.kind !== 'welded') continue;
+    const key = `${hit.page}\u0000${hit.token}`;
+    const allowed = (loadBaseline().pages[hit.page] || {})[hit.token] || 0;
+    const seen = counts.get(key) || 0;
+    counts.set(key, seen + 1);
+    if (seen >= allowed) weldedOverBaseline.push(hit);
+  }
+}
+const gateFails = weldedOverBaseline.length + unaccepted.length;
+
 if (flags.json) {
-  console.log(JSON.stringify({ total: all.length, courses: byCourse, skippedPages, hits: all }, null, 2));
-  process.exit(flags.gate && all.length ? 1 : 0);
+  console.log(JSON.stringify({ total: all.length, unaccepted: unaccepted.length, courses: byCourse, skippedPages, hits: all }, null, 2));
+  process.exit(flags.gate && gateFails ? 1 : 0);
 }
 
 if (flags.summary) {
   const welded = all.filter((hit) => hit.kind === 'welded').length;
   const wedged = all.filter((hit) => hit.kind === 'function-word').length;
+  const acceptedCount = all.filter((hit) => hit.kind !== 'welded' && acceptedTokens.has(String(hit.token).toLowerCase())).length;
   console.log(
-    `Latin words in Arabic prose that do not belong there: ${all.length} (${welded} welded, ${wedged} wedged function words, ` +
-      `${all.length - welded - wedged} free-standing; baseline ${loadBaseline().total}; report only)`
+    `Latin words in Arabic prose: ${all.length} hit(s), ${unaccepted.length} unaccepted, ${weldedOverBaseline.length} welded over the baseline, ` +
+      `${acceptedCount} allowed by ${acceptedTokens.size} accepted token(s)` +
+      (flags.gate ? (gateFails ? '; gate: FAIL' : '; gate: pass') : '; report only, pass --gate to fail on anything new')
   );
-  process.exit(flags.gate && all.length ? 1 : 0);
+  if (unaccepted.length) {
+    const byToken = new Map();
+    for (const hit of unaccepted) byToken.set(hit.token, (byToken.get(hit.token) || 0) + 1);
+    const top = [...byToken.entries()].sort((x, y) => y[1] - x[1]).slice(0, flags.limit);
+    console.log('Unaccepted, most frequent first: ' + top.map(([token, n]) => `${token} x${n}`).join(', '));
+    for (const hit of unaccepted.slice(0, Math.min(flags.limit, 10))) {
+      console.log(`  ${hit.page}:${hit.line}  ${hit.token}  ${hit.excerpt}`);
+    }
+  }
+  process.exit(flags.gate && gateFails ? 1 : 0);
 }
 
 const welded = all.filter((hit) => hit.kind === 'welded').length;
@@ -859,4 +913,18 @@ if (byCourse.length) {
     console.log(`  ${hit.page}:${hit.line}  ${hit.glued ? 'glued' : 'word'}  ${hit.token}  ${hit.excerpt}`);
   }
 }
-process.exit(flags.gate && all.length ? 1 : 0);
+
+if (flags.gate && gateFails) {
+  console.log('');
+  console.log(`Gate: FAIL. ${gateFails} token(s) are not in scripts/foreign-token-baseline.json.`);
+  console.log('Repair the text. If the token is a legitimate name, unit or code identifier, add it');
+  console.log('to the baseline with the reason it is allowed; a leaked English word in an Arabic');
+  console.log('sentence is repaired, not listed.');
+  for (const hit of unaccepted.slice(0, flags.limit)) {
+    console.log(`  ${hit.page}:${hit.line}  word  ${hit.token}  ${hit.excerpt}`);
+  }
+  for (const hit of weldedOverBaseline.slice(0, flags.limit)) {
+    console.log(`  ${hit.page}:${hit.line}  welded  ${hit.token}  ${hit.excerpt}`);
+  }
+}
+process.exit(flags.gate && gateFails ? 1 : 0);

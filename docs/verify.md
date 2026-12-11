@@ -28,7 +28,7 @@ stops early instead of after nine minutes of scanning.
 | anchors | `check-anchors.mjs --summary` | a dead in-page anchor; needs the build |
 | joins | `check-joins.mjs --all` | joined words across an inline element |
 | routes | `check-routes.mjs --summary` | a route that renders an empty shell, a section file no route reaches, a dead course landing page, or a nav entry with no route behind it |
-| foreign tokens | `check-foreign-tokens.mjs --all --summary` | Latin welded into Arabic prose |
+| foreign tokens | `check-foreign-tokens.mjs --all --summary --gate` | a Latin word in Arabic prose that is not in the checked-in baseline |
 
 A step whose script is not in the tree is reported as UNCHECKED, never as a
 pass, and the run keeps going: a class of verification nobody is running is
@@ -56,8 +56,31 @@ Three sections, and only the first is fatal by default:
   `--strict-unchecked`, which makes it exit 2. The default is deliberate: half
   the library has no English source in the repository, and a suite that is
   permanently red teaches everyone to ignore it.
-- **REPORT** - advisory counts from a checker that is report-only by design,
-  such as the foreign-token census. Never fatal.
+- **REPORT** - counts a step prints for context. The number is visible without
+  being the verdict; the step's exit code is.
+
+## The foreign-token baseline
+
+`check-foreign-tokens.mjs --gate` fails on any Latin token in Arabic prose that
+`scripts/foreign-token-baseline.json` does not account for. The file has three
+parts:
+
+- `accepted` - tokens allowed anywhere, each with a category and the reason it
+  is allowed: proper names (`Cairo`, `Linux`), units (`GB`, `ms`), acronyms
+  (`CPU`), and code identifiers (`stdin`, `strcpy`).
+- `free` - tokens allowed only on the page named, with a count. This is
+  pre-existing standalone English in a page that the source itself mixes
+  heavily; it does not travel to another page.
+- `pages` - welded boundaries that already existed, per page and token. The gate
+  may only shrink this section: `--write-baseline` refuses to add a boundary.
+
+A new token in a translation is repaired, not listed. Add to the baseline only
+when the token is a name, a unit or a code identifier, and say why:
+
+```bash
+node scripts/check-foreign-tokens.mjs --all --summary --gate   # what fails
+node scripts/check-foreign-tokens.mjs --all --write-baseline   # shrink only
+```
 
 ## In CI
 
