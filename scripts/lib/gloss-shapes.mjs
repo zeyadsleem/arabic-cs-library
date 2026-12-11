@@ -247,7 +247,39 @@ export function glossaryRowMatch(headword, pageText) {
   if (inOrder) return 'tokens';
   const skeletons = new Set(pageTokens.map(arabicSkeleton).filter((s) => s.length >= 2));
   if (tokens.every((token) => skeletons.has(arabicSkeleton(token)))) return 'skeleton';
+  // Fold 5, the loosest and therefore the last: the page writes a shorter form of
+  // the same term. A page that prints ثوابت for شرط ثابت has dropped the head noun
+  // and kept the word that carries the meaning; a page that prints البرامج for
+  // برنامج معياري has pluralised and shortened it. Every word the page does print
+  // has to belong to the headword, within one letter of its consonants.
+  const headSkeletons = tokens.map(arabicSkeleton);
+  const covered = pageTokens.every((pageToken) => {
+    const pageSkeleton = arabicSkeleton(pageToken);
+    if (pageSkeleton.length < 2) return false;
+    return headSkeletons.some((head) => head.length >= 2 && withinOneEdit(head, pageSkeleton));
+  });
+  if (covered) return 'covered';
   return null;
+}
+
+// One insertion, deletion or substitution apart. Arabic plurals insert and drop a
+// letter inside the word (برنامج / برامج), so the consonant skeletons of one term
+// can differ by exactly one.
+function withinOneEdit(a, b) {
+  if (a === b) return true;
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0;
+  let j = 0;
+  let edits = 0;
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) { i += 1; j += 1; continue; }
+    edits += 1;
+    if (edits > 1) return false;
+    if (a.length > b.length) i += 1;
+    else if (b.length > a.length) j += 1;
+    else { i += 1; j += 1; }
+  }
+  return edits + (a.length - i) + (b.length - j) <= 1;
 }
 
 // ------------------------------------------------- senses that split
