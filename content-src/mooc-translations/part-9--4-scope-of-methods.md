@@ -1,5 +1,5 @@
 ---
-title: "Scope of Methods (نطاق التوابع)"
+title: "Scope of Methods (نطاق الطرق)"
 ---
 
 > **أهداف التعلّم**

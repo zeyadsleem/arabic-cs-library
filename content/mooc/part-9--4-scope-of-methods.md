@@ -1,5 +1,5 @@
 ---
-title: "Scope of Methods (نطاق التوابع)"
+title: "Scope of Methods (نطاق الطرق)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-9/4-scope-of-methods"
 ---

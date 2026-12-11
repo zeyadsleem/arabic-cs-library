@@ -6,7 +6,7 @@ source: "https://programming-26.mooc.fi/part-8"
 
 **صفحات هذا القسم:**
 
-- [Objects and Methods (الكائنات والتابعات)](/book/mooc/part-8/1-objects-and-methods)
+- [Objects and Methods (الكائنات والطرق)](/book/mooc/part-8/1-objects-and-methods)
 - [Classes and Objects (الأصناف والكائنات)](/book/mooc/part-8/2-classes-and-objects)
 - [Defining Classes (تعريف الأصناف)](/book/mooc/part-8/3-defining-classes)
 - [Defining Methods (تعريف التوابع)](/book/mooc/part-8/4-defining-methods)
