@@ -102,7 +102,7 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 ولنفعل الآن شيئًا أذكى. سننظر في خوارزمية لضرب عددين من n خانة تحتاج إلى عمليات أساسية أقل بكثير. وهي تحمل اسم عالم الرياضيات الروسي Anatolii Alexeevitch Karatsuba، الذي ابتكر فكرتها الأساسية (نُشرت عام 1962 مع Yu. Ofman²). وسنصف الطريقة أولًا للأعداد ذات الخانة الواحدة أو الخانتين أو الأربع خانات، ثم للأعداد من أي طول.
 
-² A. Karatsuba، Yu. Ofman: «Multiplication of multidigit numbers on automata» (بالروسية)، Doklady Akad. Nauk SSSR 145 (1962)، ص. 293–294؛ الترجمة الإنجليزية في Soviet Physics Doklady 7 (1963)، ص. 595–596. ويصف Karatsuba طريقة فعّالة لحساب مربع a² لعدد طويل a. ويُردّ ضرب العددين a وb إلى التربيع بالصيغة a × b = ¼((a + b)² − (a − b)²).
+² A. Karatsuba، Yu. Ofman: «Multiplication of multidigit numbers on automata» (بالروسية)، Doklady Akad. Nauk SSSR 145 (1962)، ص. <span dir="ltr"><span dir="ltr">293–294</span></span>؛ الترجمة الإنجليزية في Soviet Physics Doklady 7 (1963)، ص. 595–596. ويصف Karatsuba طريقة فعّالة لحساب مربع a² لعدد طويل a. ويُردّ ضرب العددين a وb إلى التربيع بالصيغة a × b = ¼((a + b)² − (a − b)²).
 
 أبسط حالة هي بطبيعة الحال ضرب عددين يتكوّن كل منهما من خانة واحدة (n = 1). ويحتاج ضربهما إلى عملية أساسية واحدة، هي عملية ضرب واحدة للأرقام، تعطينا النتيجة فورًا.
 
@@ -264,7 +264,7 @@ a × b = p × r × 10ⁿ + (p × r + q × s − (q − p) × (s − r)) × 10^(n
 
 ## Further Reading (قراءات إضافية)
 
-1. A.A. Karatsuba: The complexity of computations. Proceedings of the Steklov Institute of Mathematics, Vol. 211, 1995, pp. 169–183، متاح على http://www.ccas.ru/personal/karatsuba/divcen.pdf
+1. A.A. Karatsuba: The complexity of computations. Proceedings of the Steklov Institute of Mathematics, Vol. 211, 1995, pp. <span dir="ltr"><span dir="ltr">169–183</span></span>، متاح على http://www.ccas.ru/personal/karatsuba/divcen.pdf
    يروي A.A. Karatsuba تاريخ اختراعه ويصفه بكلماته هو.
 2. A.K. Dewdney: The (New) Turing Omnibus. Computer Science Press, Freeman, 2nd edition, 1993؛ إعادة طبع (غلاف ورقي) 2001.
    تتضمن هذه الرحلات الست والستين في علوم الحاسوب زيارة إلى خوارزميات الضرب عند Karatsuba (للأعداد الطويلة) وStrassen (فكرة مشابهة للمصفوفات).

@@ -217,15 +217,15 @@ pthread_cond_signal(pthread_cond_t *c);
 
 > [D68] «Cooperating sequential processes» لـ Edsger W. Dijkstra. 1968. متاح على الإنترنت هنا: http://www.cs.utexas.edu/users/EWD/ewd01xx/EWD123.PDF. عمل كلاسيكي آخر لدايكسترا؛ وقراءة أعماله المبكرة عن التزامن ستعلّمك كثيرًا مما تحتاج إلى معرفته.
 
-> [D72] «Information Streams Sharing a Finite Buffer» لـ E.W. Dijkstra. Information Processing Letters 1: 179–180، 1972. http://www.cs.utexas.edu/users/EWD/ewd03xx/EWD329.PDF الورقة الشهيرة التي قدّمت مشكلة المنتج/المستهلك.
+> [D72] «Information Streams Sharing a Finite Buffer» لـ E.W. Dijkstra. Information Processing Letters 1: <span dir="ltr"><span dir="ltr">179–180</span></span>، 1972. http://www.cs.utexas.edu/users/EWD/ewd03xx/EWD329.PDF الورقة الشهيرة التي قدّمت مشكلة المنتج/المستهلك.
 
 > [D01] «My recollections of operating system design» لـ E.W. Dijkstra. أبريل 2001. متاح: http://www.cs.utexas.edu/users/EWD/ewd13xx/EWD1303.PDF. قراءة ساحرة لمن يهمّه كيف جاء روّاد مجالنا بمفاهيم بالغة الأساسية، منها أفكار مثل «الانقطاعات» بل و«المكدّس»!
 
-> [H74] «Monitors: An Operating System Structuring Concept» لـ C.A.R. Hoare. Communications of the ACM، 17:10، الصفحات 549–557، أكتوبر 1974. أنجز هوير قدرًا معتبرًا من العمل النظري في التزامن. غير أنه لا يزال أشهر على الأرجح بعمله على الترتيب السريع (Quicksort)، وهو أروع خوارزمية ترتيب في العالم، على الأقل بحسب هذين المؤلفين.
+> [H74] «Monitors: An Operating System Structuring Concept» لـ C.A.R. Hoare. Communications of the ACM، 17:10، الصفحات <span dir="ltr"><span dir="ltr">549–557</span></span>، أكتوبر 1974. أنجز هوير قدرًا معتبرًا من العمل النظري في التزامن. غير أنه لا يزال أشهر على الأرجح بعمله على الترتيب السريع (Quicksort)، وهو أروع خوارزمية ترتيب في العالم، على الأقل بحسب هذين المؤلفين.
 
 > [L11] «Pthread cond signal Man Page» لمؤلف غامض. مارس 2011. متاح على الإنترنت: http://linux.die.net/man/3/pthread_cond_signal. تعرض صفحة دليل لينكس مثالًا بسيطًا لطيفًا على سبب استيقاظ خيط استيقاظًا كاذبًا، بسبب حالات تسابق داخل شيفرة الإشارة والإيقاظ.
 
-> [LR80] «Experience with Processes and Monitors in Mesa» لـ B.W. Lampson وD.R. Redell. Communications of the ACM. 23:2، الصفحات 105–117، فبراير 1980. ورقة كلاسيكية عن كيفية تنفيذ الإشارة والمتغيّرات الشرطية فعلًا في نظام حقيقي، وقد أدّت إلى تسمية معنى الاستيقاظ بـ«دلالات Mesa»؛ أما الدلالات الأقدم، التي طوّرها توني هوير [H74]، فصارت تُعرف بعدها بـ«دلالات Hoare»، وهو اسم مؤسف بعض الشيء.
+> [LR80] «Experience with Processes and Monitors in Mesa» لـ B.W. Lampson وD.R. Redell. Communications of the ACM. 23:2، الصفحات <span dir="ltr"><span dir="ltr">105–117</span></span>، فبراير 1980. ورقة كلاسيكية عن كيفية تنفيذ الإشارة والمتغيّرات الشرطية فعلًا في نظام حقيقي، وقد أدّت إلى تسمية معنى الاستيقاظ بـ«دلالات Mesa»؛ أما الدلالات الأقدم، التي طوّرها توني هوير [H74]، فصارت تُعرف بعدها بـ«دلالات Hoare»، وهو اسم مؤسف بعض الشيء.
 
 > [O49] «1984» لـ George Orwell. Secker and Warburg، 1949. ثقيل اليد قليلًا، لكنه بطبيعة الحال قراءة لا بد منها. ومع ذلك، فقد أفسدنا عليك النهاية نوعًا ما باقتباس الجملة الأخيرة. آسفون! وإن كانت الحكومة تقرأ هذا، فلنقل فحسب إننا نرى أن الحكومة «مضاعفة الطيبة». أتسمع ذلك، يا رفاقنا في وكالة الأمن القومي؟
 

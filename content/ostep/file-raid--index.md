@@ -334,7 +334,7 @@ C0   C1   C2   C3          P
 
 > [SG86] «Disk Striping» لـ K. Salem وH. Garcia-Molina. المؤتمر الدولي لهندسة البيانات، IEEE، 1986. ونعم، عمل مبكّر آخر في مصفوفة RAID. ثمة كثير من هذه الأعمال، وقد ظهرت من مخابئها حين نُشرت ورقة RAID في SIGMOD.
 
-> [S84] «Byzantine Generals in Action: Implementing Fail-Stop Processors» لـ F.B. Schneider. ACM Transactions on Computer Systems، 2(2):145–154، مايو 1984. وأخيرًا، ورقة ليست عن RAID! هذه الورقة في الحقيقة عن كيفية فشل الأنظمة، وكيف نجعل شيئًا يتصرّف تصرّفًا توقّفيًا عند العطل.
+> [S84] «Byzantine Generals in Action: Implementing Fail-Stop Processors» لـ F.B. Schneider. ACM Transactions on Computer Systems، 2(2):<span dir="ltr"><span dir="ltr">145–154</span></span>، مايو 1984. وأخيرًا، ورقة ليست عن RAID! هذه الورقة في الحقيقة عن كيفية فشل الأنظمة، وكيف نجعل شيئًا يتصرّف تصرّفًا توقّفيًا عند العطل.
 
 ## Homework (Simulation) (الواجب: محاكاة)
 

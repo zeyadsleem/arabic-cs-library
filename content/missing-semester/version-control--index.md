@@ -239,7 +239,7 @@ def load_reference(name_or_id):
 
 # Resources (موارد)
 
-- [Pro Git](https://git-scm.com/book/en/v2) **قراءةٌ موصى بها بشدة**. قراءة الفصول 1–5 ستعلمك معظم ما تحتاجه لاستخدام Git بكفاءة، الآن بعد أن فهمت نموذج البيانات. الفصول اللاحقة تحتوي على مادةٍ متقدمةٍ مثيرة للاهتمام.
+- [Pro Git](https://git-scm.com/book/en/v2) **قراءةٌ موصى بها بشدة**. قراءة الفصول <span dir="ltr"><span dir="ltr">1–5</span></span> ستعلمك معظم ما تحتاجه لاستخدام Git بكفاءة، الآن بعد أن فهمت نموذج البيانات. الفصول اللاحقة تحتوي على مادةٍ متقدمةٍ مثيرة للاهتمام.
 - [Oh Shit, Git!?!](https://ohshitgit.com/) دليلٌ قصيرٌ عن كيفية التعافي من بعض أخطاء Git الشائعة.
 - [Git for Computer Scientists](https://eagain.net/articles/git-for-computer-scientists/) شرحٌ قصيرٌ لنموذج بيانات Git، برمزٍ زائفٍ أقل ورسومٍ بيانيةٍ أكثر فخامةً من هذه الملاحظات.
 - [Git from the Bottom Up](https://jwiegley.github.io/git-from-the-bottom-up/) شرحٌ مفصّلٌ لتفاصيل تنفيذ Git بما يتجاوز نموذج البيانات فقط، للمهتمين.

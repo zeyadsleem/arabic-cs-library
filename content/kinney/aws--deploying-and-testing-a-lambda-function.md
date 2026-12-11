@@ -342,7 +342,7 @@ console.log(JSON.parse(body));
 
 **zip يحتوي الدليل بدلًا من المحتويات.** إذا شغّلت `zip -r function.zip dist/`، فسيحتوي zip على مجلد `dist/`، وستبحث Lambda عن `dist/handler.handler` بدلًا من `handler.handler`. انتقل دائمًا بـ `cd` إلى الدليل وغلّف المحتويات.
 
-**الدور لم ينتشر.** إذا فشل `create-function` برسالة «The role defined for the function cannot be assumed by Lambda»، فانتظر 10–15 ثانية وحاول مرة أخرى. فانتشار دور IAM **eventually consistent (متسق في النهاية)**.
+**الدور لم ينتشر.** إذا فشل `create-function` برسالة «The role defined for the function cannot be assumed by Lambda»، فانتظر <span dir="ltr">10–15</span> ثانية وحاول مرة أخرى. فانتشار دور IAM **eventually consistent (متسق في النهاية)**.
 
 دالتك منشورة ويمكنك استدعاؤها مباشرة. لكن الاستدعاء المباشر ليس طريقة استدعاء واجهة أمامية لواجهة API. فأنت تحتاج إلى نقطة نهاية HTTP. وقبل أن تصل إلى قسم API Gateway، ثمة موضوعان آخران عن Lambda يجب تغطيتهما: **environment variables (متغيّرات البيئة)**، للإعدادات التي لا ينبغي تضمينها مباشرة، و**cold starts (البدايات الباردة)**، وهي خاصية الأداء الأهم لزمن استجابة API.
 

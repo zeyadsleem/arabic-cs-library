@@ -194,7 +194,7 @@ source: "https://stevekinney.com/courses/aws/creating-a-cloudfront-distribution"
 - **`TargetOriginId`**: يجب أن يطابق `Id` لأحد أصولك.
 - **`ViewerProtocolPolicy`**: تعني `"redirect-to-https"` أن أي طلب HTTP يحصل على إعادة توجيه 301 إلى HTTPS. وهذا ما تريده لأي موقع إنتاجي.
 - **`CachePolicyId`**: بدلًا من تحديد مدة الصلاحية والقيم الممرّرة يدويًا، تشير إلى **cache policy (سياسة الذاكرة المؤقتة)** مُدارة. والمعرّف `658327ea-f89d-4fab-a63d-7e88639e58f6` هو سياسة **CachingOptimized** في AWS، التي تضبط **default TTL (مدة صلاحية افتراضية)** قدرها 86,400 ثانية (24 ساعة)، وحدًّا أقصى 31,536,000 ثانية (365 يومًا)، وحدًّا أدنى ثانية واحدة.
-- **`Compress`**: عندما تكون `true`، تضغط CloudFront الملفات تلقائيًا باستخدام gzip أو Brotli قبل إرسالها إلى المتصفح. وتفحص CloudFront ترويسة `Accept-Encoding` وتختار Brotli عندما يعلن المتصفح دعمه (وكل متصفح حديث يفعل)، وإلا فترجع إلى gzip. وتحصل Brotli على حمولات أصغر بنحو 15–20% من gzip في المحتوى النصي. تحسين أداء مجاني في الحالتين.
+- **`Compress`**: عندما تكون `true`، تضغط CloudFront الملفات تلقائيًا باستخدام gzip أو Brotli قبل إرسالها إلى المتصفح. وتفحص CloudFront ترويسة `Accept-Encoding` وتختار Brotli عندما يعلن المتصفح دعمه (وكل متصفح حديث يفعل)، وإلا فترجع إلى gzip. وتحصل Brotli على حمولات أصغر بنحو <span dir="ltr">15–20</span>% من gzip في المحتوى النصي. تحسين أداء مجاني في الحالتين.
 
 ### ViewerCertificate
 

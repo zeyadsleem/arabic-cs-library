@@ -194,8 +194,8 @@ A          empty
 2. الفصل 3 (خوارزميات الترتيب السريعة)
    ويمكن استعمال خوارزميات الترتيب السريعة لإعادة ترتيب قائمة من المرشّحين بسرعة إلى ترتيب متصاعد.
 3. يمكن العثور على مزيد من المعلومات عن خوارزمية الأغلبية وامتداداتها في المقالات الأصلية المنشورة في المجلات ومؤتمرات. فقد قُدِّمت خوارزمية الأغلبية المحسّنة، وكذلك البرهان القائل بأن كل خوارزمية للأغلبية تحتاج إلى 3N/2 − 2 مقارنة على الأقلّ في بعض المداخل، في المقال التالي:
-   M.J. Fischer, S.L. Salzberg: Finding a majority among N votes. Journal of Algorithms 3(4):375–379, 1982.
+   M.J. Fischer, S.L. Salzberg: Finding a majority among N votes. Journal of Algorithms 3(4):<span dir="ltr"><span dir="ltr">375–379</span></span>, 1982.
    وتُناقش امتدادات خوارزمية الأغلبية إلى مسألة تحديد العناصر المتكرّرة في تدفّق بيانات في المقال التالي:
-   J. Misra, D. Gries: Finding repeated elements. Science of Computer Programming 2:143–152, 1982.
+   J. Misra, D. Gries: Finding repeated elements. Science of Computer Programming 2:<span dir="ltr"><span dir="ltr">143–152</span></span>, 1982.
    وتُناقش تحسينات أخرى لخوارزمية تحديد العناصر المتكرّرة بقصد تحليل تدفّقات الحزم على الإنترنت في هذا المقال:
    E.D. Demaine, A. López-Ortiz, I. Munro: Frequency estimation of Internet packet streams with limited space. Proceedings of the 10th Annual Symposium on Algorithms (ESA 2002), LNCS 2461, Springer, 2002, pp. 348–360.

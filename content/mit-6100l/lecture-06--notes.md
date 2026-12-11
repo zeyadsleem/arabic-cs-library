@@ -449,7 +449,7 @@ print('Square root of ' + str(k) + ' is about ' + str(guess))
 
 - Newton-Raphson طريقة ذكية لإيجاد جذور كثير الحدود.
 
-## Slides 37–41: **Introduction to the next lecture: decomposition and abstraction** (الشرائح 37–42: مقدّمة إلى المحاضرة التالية (التفكيك والتجريد))
+## Slides 37–41: **Introduction to the next lecture: decomposition and abstraction** (الشرائح <span dir="ltr"><span dir="ltr">37–42</span></span>: مقدّمة إلى المحاضرة التالية (التفكيك والتجريد))
 
 **ملاحظة المترجم:** الشرائح من 37 إلى 42 في ملف PDF هي في الحقيقة مقدّمة للمحاضرة 7 (التفكيك والتجريد)، وقد أدرجها MIT في نهاية ملف المحاضرة 6. نُقلت هنا بترتيبها كما في الملف.
 

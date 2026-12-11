@@ -286,7 +286,7 @@ int right(int p) { return (p + 1) % 5; }
 
 > [CHP71] «Concurrent Control with Readers and Writers» لـ P.J. Courtois وF. Heymans وD.L. Parnas. Communications of the ACM، 14:10، أكتوبر 1971. تقديم مشكلة القارئ والكاتب، وحلّ بسيط لها. ثم قدّم عمل لاحق حلولًا أعقد، تُخطّى هنا لأنها، حسنًا، معقّدة جدًا.
 
-> [D59] «A Note on Two Problems in Connexion with Graphs» لـ E. W. Dijkstra. Numerische Mathematik 1، 269–271، 1959. متاح: http://www-m3.ma.tum.de/twiki/pub/MN0506/WebHome/dijkstra.pdf. هل تصدّق أن الناس عملوا على الخوارزميات في 1959؟ لا نصدّق. فحتى قبل أن تصير الحواسيب ممتعة في الاستخدام، كان لهؤلاء الناس إحساس بأنهم سيغيّرون العالم...
+> [D59] «A Note on Two Problems in Connexion with Graphs» لـ E. W. Dijkstra. Numerische Mathematik 1، <span dir="ltr"><span dir="ltr">269–271</span></span>، 1959. متاح: http://www-m3.ma.tum.de/twiki/pub/MN0506/WebHome/dijkstra.pdf. هل تصدّق أن الناس عملوا على الخوارزميات في 1959؟ لا نصدّق. فحتى قبل أن تصير الحواسيب ممتعة في الاستخدام، كان لهؤلاء الناس إحساس بأنهم سيغيّرون العالم...
 
 > [D68a] «Go-to Statement Considered Harmful» لـ E.W. Dijkstra. CACM، المجلد 11(3)، مارس 1968. http://www.cs.utexas.edu/users/EWD/ewd02xx/EWD215.PDF. يُنظر إليه أحيانًا كبداية مجال هندسة البرمجيات.
 

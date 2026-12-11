@@ -114,7 +114,7 @@ tsc -p tsconfig.json --generateTrace .trace --incremental false
 
 ### Keep an eye on the native compiler (راقب المصرّف الأصلي)
 
-تنقل Microsoft TypeScript إلى Go (مشروع Corsa، الذي سيُطلق باسم TypeScript 7.0). فالتنفيذ الأصلي يلغي عبء آلة JavaScript الافتراضية ويستخدم توازي الذاكرة المشتركة، فيقدم أزمنة ترجمة أسرع بمقدار 8–10 أضعاف ويقلص استخدام الذاكرة إلى النصف تقريبًا. وهو متاح الآن كمعاينة عبر `@typescript/native-preview`. وعندما يستقر، سيغيّر حسابات الأداء للجميع.
+تنقل Microsoft TypeScript إلى Go (مشروع Corsa، الذي سيُطلق باسم TypeScript 7.0). فالتنفيذ الأصلي يلغي عبء آلة JavaScript الافتراضية ويستخدم توازي الذاكرة المشتركة، فيقدم أزمنة ترجمة أسرع بمقدار <span dir="ltr">8–10</span> أضعاف ويقلص استخدام الذاكرة إلى النصف تقريبًا. وهو متاح الآن كمعاينة عبر `@typescript/native-preview`. وعندما يستقر، سيغيّر حسابات الأداء للجميع.
 
 ### Upgrade first, panic second (حدّث أولًا، وارتبك لاحقًا)
 
@@ -345,7 +345,7 @@ tsc -p tsconfig.json --generateTrace .trace --incremental false
 - كل حزمة: `composite: true` و`declaration: true` و`incremental: true`.
 - تُحل الاستيرادات عبر مخرجات التعريفات لا code الكاملة.
 - يمنحك `declarationMap` «الانتقال إلى التعريف» عبر المشاريع.
-- نطاق 5–20 مشروعًا هو النقطة المثلى التجريبية.
+- نطاق <span dir="ltr">5–20</span> مشروعًا هو النقطة المثلى التجريبية.
 
 ---
 

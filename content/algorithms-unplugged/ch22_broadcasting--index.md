@@ -135,9 +135,9 @@ source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 
 1. http://en.wikipedia.org/wiki/Broadcasting_(computing)
    يقدّم هذا المقال من ويكيبيديا مقدمة عن البث وعن الاستراتيجيات المعيارية المستخدمة في هذا المجال.
-2. C. Diot, W. Dabbous, and J. Crowcroft: Multipoint Communication: A Survey of Protocols, Functions and Mechanisms. IEEE Journal on Selected Areas in Communications 15(3), pp. 277–290, 1997.
-   K. Obraczka: Multicast Transport Protocols: A Survey and Taxonomy. IEEE Communications Magazine 36(1), pp. 94–102, 1998.
-   M. Hosseini, D.T. Ahmed, S. Shirmohammadi, and N.D. Georganas: A Survey of Application-Layer Multicast Protocols. IEEE Communications Surveys & Tutorials 9(3), pp. 58–74, 2007.
+2. C. Diot, W. Dabbous, and J. Crowcroft: Multipoint Communication: A Survey of Protocols, Functions and Mechanisms. IEEE Journal on Selected Areas in Communications 15(3), pp. <span dir="ltr"><span dir="ltr">277–290</span></span>, 1997.
+   K. Obraczka: Multicast Transport Protocols: A Survey and Taxonomy. IEEE Communications Magazine 36(1), pp. <span dir="ltr"><span dir="ltr">94–102</span></span>, 1998.
+   M. Hosseini, D.T. Ahmed, S. Shirmohammadi, and N.D. Georganas: A Survey of Application-Layer Multicast Protocols. IEEE Communications Surveys & Tutorials 9(3), pp. <span dir="ltr"><span dir="ltr">58–74</span></span>, 2007.
    تُوصى هذه المقالات بوصفها مقدمة إلى الأدبيات العلمية في مجال البث.
-3. R. Karp, S. Shenker, C. Schindelhauer, and B. Vöcking: Randomized Rumor Spreading. In: IEEE Symposium on Foundations of Computer Science (FOCS), pp. 565–574, 2000.
+3. R. Karp, S. Shenker, C. Schindelhauer, and B. Vöcking: Randomized Rumor Spreading. In: IEEE Symposium on Foundations of Computer Science (FOCS), pp. <span dir="ltr"><span dir="ltr">565–574</span></span>, 2000.
    يتضمن هذا المقال طرق بث متقدمة أكثر فاعلية، لكنها أيضًا أكثر تعقيدًا من الاستراتيجيات المعروضة هنا. وهو يُوصى به لكل من يهمّه التعرّف على أحدث النتائج في هذا المجال ولا يخاف من الصيغ الرياضية.
