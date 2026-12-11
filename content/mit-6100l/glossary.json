@@ -4,6 +4,54 @@
   "updated": "2026-12-11",
   "terms": [
     {
+      "en": "Cartesian grid",
+      "ar": "إحداثيات كارتزية",
+      "firstPage": "lecture-25--notes",
+      "firstSection": "lecture 25 · slide 5"
+    },
+    {
+      "en": "Fibonacci",
+      "ar": "فيبوناتشي",
+      "firstPage": "lecture-16--index",
+      "firstSection": "lecture 16 · overview"
+    },
+    {
+      "en": "Fibonacci numbers",
+      "ar": "أعداد فيبوناتشي",
+      "firstPage": "lecture-16--notes",
+      "firstSection": "lecture 16 · slide 2"
+    },
+    {
+      "en": "Ishihara tests",
+      "ar": "اختبارات إيشيهارا",
+      "firstPage": "problem-sets--ps5",
+      "firstSection": "problem set 5"
+    },
+    {
+      "en": "Jaccard index",
+      "ar": "مؤشر جاكار",
+      "firstPage": "problem-sets--ps3",
+      "firstSection": "problem set 3"
+    },
+    {
+      "en": "Newton-Raphson",
+      "ar": "نيوتن–رافسون",
+      "firstPage": "lecture-06--index",
+      "firstSection": "lecture 6 · overview"
+    },
+    {
+      "en": "Python interpreter",
+      "ar": "مفسّر بايثون",
+      "firstPage": "lecture-08--notes",
+      "firstSection": "lecture 8 · slide 16"
+    },
+    {
+      "en": "Towers of Hanoi",
+      "ar": "برج هانوي",
+      "firstPage": "lecture-16--index",
+      "firstSection": "lecture 16 · overview"
+    },
+    {
       "en": "absence of a value",
       "ar": "غياب القيمة",
       "firstPage": "lecture-08--notes",
@@ -344,12 +392,6 @@
       "ar": "دالة مستدعية",
       "firstPage": "lecture-08--notes",
       "firstSection": "lecture 8 · slide 6"
-    },
-    {
-      "en": "Cartesian grid",
-      "ar": "إحداثيات كارتزية",
-      "firstPage": "lecture-25--notes",
-      "firstSection": "lecture 25 · slide 5"
     },
     {
       "en": "case sensitive",
@@ -868,18 +910,6 @@
       "firstSection": "lecture 13 · transcript"
     },
     {
-      "en": "Fibonacci",
-      "ar": "فيبوناتشي",
-      "firstPage": "lecture-16--index",
-      "firstSection": "lecture 16 · overview"
-    },
-    {
-      "en": "Fibonacci numbers",
-      "ar": "أعداد فيبوناتشي",
-      "firstPage": "lecture-16--notes",
-      "firstSection": "lecture 16 · slide 2"
-    },
-    {
       "en": "file system",
       "ar": "نظام الملفات",
       "firstPage": "lecture-13--transcript",
@@ -1330,12 +1360,6 @@
       "firstSection": "lecture 12 · transcript"
     },
     {
-      "en": "Ishihara tests",
-      "ar": "اختبارات إيشيهارا",
-      "firstPage": "problem-sets--ps5",
-      "firstSection": "problem set 5"
-    },
-    {
       "en": "iterable",
       "ar": "كائن قابل للتكرار",
       "firstPage": "lecture-12--notes",
@@ -1364,12 +1388,6 @@
       "ar": "مكرّر",
       "firstPage": "lecture-12--transcript",
       "firstSection": "lecture 12 · transcript"
-    },
-    {
-      "en": "Jaccard index",
-      "ar": "مؤشر جاكار",
-      "firstPage": "problem-sets--ps3",
-      "firstSection": "problem set 3"
     },
     {
       "en": "key",
@@ -1642,12 +1660,6 @@
       "firstSection": "lecture 8 · slide 15"
     },
     {
-      "en": "Newton-Raphson",
-      "ar": "نيوتن–رافسون",
-      "firstPage": "lecture-06--index",
-      "firstSection": "lecture 6 · overview"
-    },
-    {
       "en": "node",
       "ar": "عقدة",
       "firstPage": "problem-sets--ps4",
@@ -1898,12 +1910,6 @@
       "ar": "شبه الشيفرة",
       "firstPage": "lecture-01--notes",
       "firstSection": "lecture 1 · slide"
-    },
-    {
-      "en": "Python interpreter",
-      "ar": "مفسّر بايثون",
-      "firstPage": "lecture-08--notes",
-      "firstSection": "lecture 8 · slide 16"
     },
     {
       "en": "quadratic",
@@ -2379,12 +2385,6 @@
       "ar": "قياس زمن البرامج",
       "firstPage": "lecture-21--index",
       "firstSection": "lecture 21 · overview"
-    },
-    {
-      "en": "Towers of Hanoi",
-      "ar": "برج هانوي",
-      "firstPage": "lecture-16--index",
-      "firstSection": "lecture 16 · overview"
     },
     {
       "en": "tradeoff",
