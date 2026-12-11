@@ -210,7 +210,7 @@ if (first) if (second) whenTrue(); else whenFalse();
 
 ولأن بنود else اختيارية، ولأنه لا يوجد فاصل صريح يحدّد نهاية جملة `if`، فإن
 القواعد اللغوية تكون ملتبسة عند تداخل `if` بهذه الطريقة. وهذه المشكلة النحوية
-الكلاسيكية تُسمّى مشكلة **[dangling else (الـ else المعلَّق)**][dangling else].
+الكلاسيكية تُسمّى مشكلة [**dangling else (الـ else المعلَّق)**][dangling else].
 
 [dangling else]: https://en.wikipedia.org/wiki/Dangling_else
 
