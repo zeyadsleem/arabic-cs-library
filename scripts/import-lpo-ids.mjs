@@ -51,10 +51,20 @@ const readAnchors = () => {
       else if (exercise) anchors.push({ id: match[1], kind: 'exercise', label: exercise[1] });
     }
   }
+  // A section heading carries its own id in the book (`euclids-algorithm`), and
+  // the import replaced it with a slug of the Arabic heading text. The section
+  // number in the titlemark is what identifies the heading on the Arabic page.
+  for (const name of fs.readdirSync(unpackDir).filter((file) => file.endsWith('.html'))) {
+    const html = fs.readFileSync(path.join(unpackDir, name), 'utf8');
+    for (const match of html.matchAll(/<h[2-4] class='(?:chapter|section|subsection)Head' id='([^']+)'><span class='titlemark'>([\d.]+)\s*<\/span>/g)) {
+      if (/^\d+(\.\d+)+$/.test(match[2])) anchors.push({ id: match[1], kind: 'heading', label: match[2] });
+    }
+  }
+
   // An exercise is linked through its own `rN` anchor; the bare-number anchor
   // in front of the exercise block marks the block, and nothing links to it.
   // Keeping it would take the paragraph the exercise anchor needs.
-  return anchors.filter((anchor) => /r\d+$/.test(anchor.id));
+  return anchors.filter((anchor) => anchor.kind === 'heading' || /r\d+$/.test(anchor.id));
 };
 
 const anchors = readAnchors();
@@ -69,7 +79,9 @@ for (const anchor of anchors) {
   const label = escape(anchor.label);
   const pattern = anchor.kind === 'exercise'
     ? new RegExp(`^\\*\\*${label}\\*\\*`, 'm')
-    : new RegExp(`^(\\|\\s*\\|\\s*\\(${label}\\)\\s*\\|\\n\\|[-\\s|]+\\|)$`, 'm');
+    : anchor.kind === 'heading'
+      ? new RegExp(`^(#{2,4} ${label}\\s[^\\n]*)$`, 'm')
+      : new RegExp(`^(\\|\\s*\\|\\s*\\(${label}\\)\\s*\\|\\n\\|[-\\s|]+\\|)$`, 'm');
   const hits = [];
   for (const [file, markdown] of pages) {
     if (markdown.includes(`{#${anchor.id}}`)) { hits.length = 0; hits.push({ file, done: true }); break; }
@@ -85,7 +97,9 @@ for (const anchor of anchors) {
   const markdown = pages.get(file);
   pages.set(file, anchor.kind === 'exercise'
     ? markdown.replace(pattern, `{#${anchor.id}} **${anchor.label}**`)
-    : markdown.replace(pattern, `$1\n\n{#${anchor.id}}`));
+    : anchor.kind === 'heading'
+      ? markdown.replace(pattern, `$1 {#${anchor.id}}`)
+      : markdown.replace(pattern, `$1\n\n{#${anchor.id}}`));
 }
 
 for (const [file, markdown] of pages) {
