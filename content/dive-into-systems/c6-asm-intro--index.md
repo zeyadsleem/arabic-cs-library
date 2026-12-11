@@ -1,5 +1,5 @@
 ---
-title: "6. تحت السطح: الغوص في لغة التجميع"
+title: "6. Under the C: Dive into Assembly (تحت السطح: الغوص في لغة التجميع)"
 lang: ar
 source: https://diveintosystems.org/book/C6-asm_intro/index.html
 ---

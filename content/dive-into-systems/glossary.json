@@ -1,2083 +1,2125 @@
 {
- "course": "dive-into-systems",
- "source": "content/dive-into-systems",
- "updated": "2026-12-10",
- "terms": [
-  {
-   "en": "access",
-   "ar": "الوصول",
-   "firstPage": "c11-memhierarchy--index",
-   "firstSection": "11. التخزين وهرم الذاكرة"
-  },
-  {
-   "en": "access control lists, ACLs",
-   "ar": "قوائم التحكم في الوصول",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "chmod"
-  },
-  {
-   "en": "address",
-   "ar": "العنوان",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The von Neumann Machine in Action: Executing a Program (5.2.6. آلة فون نيومان أثناء العمل: تنفيذ برنامج)"
-  },
-  {
-   "en": "address operator",
-   "ar": "معامل العنوان",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
-  },
-  {
-   "en": "address space",
-   "ar": "فضاء العناوين",
-   "firstPage": "c2-depth--index",
-   "firstSection": "2. غوص أعمق في البرمجة بلغة C"
-  },
-  {
-   "en": "ALU",
-   "ar": "وحدة الحساب والمنطق",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The Processing Unit (5.2.2. وحدة المعالجة)"
-  },
-  {
-   "en": "arithmetic right shift",
-   "ar": "الإزاحة اليمنى الحسابية",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Bit Shifting (4.6.5. إزاحة البتّات)"
-  },
-  {
-   "en": "array",
-   "ar": "المصفوفة",
-   "firstPage": "c1-intro--index",
-   "firstSection": "The Stack (1.4.1. المكدّس)"
-  },
-  {
-   "en": "ASICs",
-   "ar": "دوائر متكاملة خاصة بالتطبيقات",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
-  },
-  {
-   "en": "assembly",
-   "ar": "لغة التجميع",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
-  },
-  {
-   "en": "assembly language",
-   "ar": "التجميع",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "6. تحت السطح: الغوص في لغة التجميع"
-  },
-  {
-   "en": "assignments",
-   "ar": "إسنادات",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
-  },
-  {
-   "en": "atomic",
-   "ar": "ذرية",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "barrier",
-   "ar": "الحاجز",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "base address",
-   "ar": "عنوان الأساس",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Arrays and Functions (1.5.3. المصفوفات والدوال)"
-  },
-  {
-   "en": "base pointer",
-   "ar": "مؤشر القاعدة",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "binary",
-   "ar": "ثنائية",
-   "firstPage": "c4-binary--index",
-   "firstSection": "4. الثنائي وتمثيل البيانات"
-  },
-  {
-   "en": "binary machine code",
-   "ar": "شيفرة آلة ثنائية",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
-  },
-  {
-   "en": "bit",
-   "ar": "بتّة",
-   "firstPage": "c4-binary--index",
-   "firstSection": "4. الثنائي وتمثيل البيانات"
-  },
-  {
-   "en": "bitwise operators",
-   "ar": "المعاملات البتّية",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Overflow Consequences (4.5.4. عواقب التجاوز)"
-  },
-  {
-   "en": "block",
-   "ar": "الكتلة",
-   "firstPage": "c11-memhierarchy--index",
-   "firstSection": "Locality Examples in Code (11.3.1. أمثلة على المحلية في الشيفرة)"
-  },
-  {
-   "en": "Blocked",
-   "ar": "محجوبة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Process State (13.2.2. حالة العملية)"
-  },
-  {
-   "en": "blocking",
-   "ar": "حاجب",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "MPI Scalar Multiplication (15.2.5. الضرب القياسي بـMPI)"
-  },
-  {
-   "en": "blocks",
-   "ar": "كتل",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "CUDA"
-  },
-  {
-   "en": "boot sequence",
-   "ar": "تسلسلات الإقلاع",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
-  },
-  {
-   "en": "booting",
-   "ar": "الإقلاع",
-   "firstPage": "c13-os--index",
-   "firstSection": "OS Booting (13.1.1. إقلاع نظام التشغيل)"
-  },
-  {
-   "en": "boss/worker model",
-   "ar": "نموذج الرئيس/العامل",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
-  },
-  {
-   "en": "bound",
-   "ar": "ربط",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
-  },
-  {
-   "en": "branch predictor",
-   "ar": "متنبّئ التفرّع",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Pipelining Hazards: Control Hazards (5.8.2. مخاطر خطوط الأنابيب: مخاطر التحكم)"
-  },
-  {
-   "en": "breakpoints",
-   "ar": "نقاط توقّف",
-   "firstPage": "c3-debug--index",
-   "firstSection": "3. أدوات تنقيح C"
-  },
-  {
-   "en": "buffer overflows",
-   "ar": "فيض المكدّس",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "bus",
-   "ar": "الناقل",
-   "firstPage": "c5-arch--index",
-   "firstSection": "References (5.1.4. المراجع)"
-  },
-  {
-   "en": "by value",
-   "ar": "بالقيمة",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Loops in C (1.3.2. الحلقات في C)"
-  },
-  {
-   "en": "byte",
-   "ar": "البايت",
-   "firstPage": "c4-binary--index",
-   "firstSection": "4. الثنائي وتمثيل البيانات"
-  },
-  {
-   "en": "byte offset",
-   "ar": "إزاحة البايت",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "cache",
-   "ar": "الذاكرة المؤقتة",
-   "firstPage": "c11-memhierarchy--index",
-   "firstSection": "11. التخزين وهرم الذاكرة"
-  },
-  {
-   "en": "call stack",
-   "ar": "مكدّس الاستدعاء",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
-  },
-  {
-   "en": "carry",
-   "ar": "يُحمَل",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Decimal Numbers (4.1.1. الأعداد العشرية)"
-  },
-  {
-   "en": "carry in",
-   "ar": "حملاً داخلاً",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
-  },
-  {
-   "en": "carry out",
-   "ar": "الحمل الخارج",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
-  },
-  {
-   "en": "central processing unit",
-   "ar": "وحدة المعالجة المركزية، CPU",
-   "firstPage": "c5-arch--index",
-   "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
-  },
-  {
-   "en": "character",
-   "ar": "المحرف",
-   "firstPage": "c4-binary--index",
-   "firstSection": "4. الثنائي وتمثيل البيانات"
-  },
-  {
-   "en": "child",
-   "ar": "الابن",
-   "firstPage": "c13-os--index",
-   "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
-  },
-  {
-   "en": "CISC",
-   "ar": "حاسوب مجموعة التعليمات المعقّدة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
-  },
-  {
-   "en": "client/server model",
-   "ar": "نموذج العميل/الخادم",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
-  },
-  {
-   "en": "clock edge",
-   "ar": "حافة الساعة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Clock-Driven Execution (5.6.1. التنفيذ بقيادة الساعة)"
-  },
-  {
-   "en": "cloud",
-   "ar": "السحابة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "MPI Resources (موارد MPI)"
-  },
-  {
-   "en": "code",
-   "ar": "الشيفرة",
-   "firstPage": "c1-intro--index",
-   "firstSection": "1. بلغة C، بلغة C، بلغة C الجميلة"
-  },
-  {
-   "en": "code optimization",
-   "ar": "تحسين الشيفرة",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "12. تحسين الشيفرة"
-  },
-  {
-   "en": "command",
-   "ar": "الأمر",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "17. الملحق 2: استخدام Unix"
-  },
-  {
-   "en": "command line arguments",
-   "ar": "وسائط سطر أوامر",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "17. الملحق 2: استخدام Unix"
-  },
-  {
-   "en": "command line options",
-   "ar": "خيارات سطر أوامر",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "17. الملحق 2: استخدام Unix"
-  },
-  {
-   "en": "command or escape mode",
-   "ar": "نمط الأوامر أو الهروب",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "The Vim Editor (17.4.1. محرر Vim)"
-  },
-  {
-   "en": "compiler",
-   "ar": "المصرّف",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
-  },
-  {
-   "en": "compilers",
-   "ar": "المصرّفات",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "10. خلاصات أساسية في لغة التجميع"
-  },
-  {
-   "en": "complement",
-   "ar": "متمّمها",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
-  },
-  {
-   "en": "computer architecture",
-   "ar": "معمارية الحاسوب",
-   "firstPage": "c5-arch--index",
-   "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
-  },
-  {
-   "en": "computer hardware",
-   "ar": "عتاد الحاسوب",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
-  },
-  {
-   "en": "computer system",
-   "ar": "نظام الحاسوب",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
-  },
-  {
-   "en": "concurrently",
-   "ar": "بالتزامن",
-   "firstPage": "c13-os--index",
-   "firstSection": "Multiprogramming and Context Switching (13.2.1. تعدد البرامج وتبديل السياق)"
-  },
-  {
-   "en": "condition code flags",
-   "ar": "رايات رمز الحالة",
-   "firstPage": "c7-x86-64--index",
-   "firstSection": "Conditional Comparison Instructions (تعليمات المقارنة الشرطية)"
-  },
-  {
-   "en": "condition codes",
-   "ar": "رموز الحالة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The ALU (5.5.1. وحدة الحساب والمنطق)"
-  },
-  {
-   "en": "constant",
-   "ar": "الثابت",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
-  },
-  {
-   "en": "constant folding",
-   "ar": "طيّ الثوابت",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
-  },
-  {
-   "en": "constant propagation",
-   "ar": "انتشار الثوابت",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
-  },
-  {
-   "en": "context",
-   "ar": "سياق",
-   "firstPage": "c13-os--index",
-   "firstSection": "References (13.1.3. المراجع)"
-  },
-  {
-   "en": "context switching",
-   "ar": "تبديل السياق",
-   "firstPage": "c13-os--index",
-   "firstSection": "Multiprogramming and Context Switching (13.2.1. تعدد البرامج وتبديل السياق)"
-  },
-  {
-   "en": "control hazard",
-   "ar": "مخاطر التحكم",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Pipelining Hazards: Control Hazards (5.8.2. مخاطر خطوط الأنابيب: مخاطر التحكم)"
-  },
-  {
-   "en": "control path",
-   "ar": "مسار التحكم",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The CPU (5.5.3. المعالج)"
-  },
-  {
-   "en": "core",
-   "ar": "النواة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "CUDA"
-  },
-  {
-   "en": "CPI",
-   "ar": "الدورات لكل تعليمة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Clock-Driven Execution (5.6.1. التنفيذ بقيادة الساعة)"
-  },
-  {
-   "en": "CPU",
-   "ar": "وحدة المعالجة المركزية",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
-  },
-  {
-   "en": "CPU registers",
-   "ar": "سجلات وحدة المعالجة المركزية",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
-  },
-  {
-   "en": "CPU time",
-   "ar": "زمن المعالج",
-   "firstPage": "c13-os--index",
-   "firstSection": "Process State (13.2.2. حالة العملية)"
-  },
-  {
-   "en": "critical path",
-   "ar": "المسار الحرج",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "critical section",
-   "ar": "القسم الحرج",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "data",
-   "ar": "البيانات",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Variables and C Numeric Types (1.1.2. المتغيّرات وأنواع C العددية)"
-  },
-  {
-   "en": "data hazard",
-   "ar": "مخاطر البيانات",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Pipelining Consideration: Data Hazards (5.8.1. اعتبار في تخطيط خطوط الأنابيب: مخاطر البيانات)"
-  },
-  {
-   "en": "data path",
-   "ar": "مسار البيانات",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The CPU (5.5.3. المعالج)"
-  },
-  {
-   "en": "data race",
-   "ar": "حالة سباق البيانات",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "dead code",
-   "ar": "الشيفرة الميتة",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
-  },
-  {
-   "en": "dead code elimination",
-   "ar": "إزالة الشيفرة الميتة",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
-  },
-  {
-   "en": "deadlock",
-   "ar": "التجمّد",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "debugger",
-   "ar": "المنقّح",
-   "firstPage": "c3-debug--index",
-   "firstSection": "3. أدوات تنقيح C"
-  },
-  {
-   "en": "debugging",
-   "ar": "التنقيح",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
-  },
-  {
-   "en": "decimal number system",
-   "ar": "نظام الأعداد العشرية",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Decimal Numbers (4.1.1. الأعداد العشرية)"
-  },
-  {
-   "en": "decoder",
-   "ar": "المفكّك",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "demultiplexer, DMUX",
-   "ar": "مفكّك التضميم",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "dereference operator",
-   "ar": "معامل إلغاء الإشارة",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
-  },
-  {
-   "en": "dirty bit",
-   "ar": "بت قذارة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
-  },
-  {
-   "en": "disjunction",
-   "ar": "فصلاً",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "disk",
-   "ar": "القرص",
-   "firstPage": "c11-memhierarchy--index",
-   "firstSection": "11. التخزين وهرم الذاكرة"
-  },
-  {
-   "en": "distributed memory system",
-   "ar": "نظام الذاكرة الموزّعة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "References (15.1.6. المراجع)"
-  },
-  {
-   "en": "domain-specific architectures, DSAs",
-   "ar": "معماريات خاصة بالمجال",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
-  },
-  {
-   "en": "DRAM",
-   "ar": "memory ذات الـ access العشوائي الديناميكية",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "dual inline memory modules",
-   "ar": "وحدات ذاكرة مزدوجة الصف، DIMM",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
-  },
-  {
-   "en": "dynamic linking",
-   "ar": "الربط الديناميكي",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
-  },
-  {
-   "en": "dynamic memory allocation",
-   "ar": "التخصيص الديناميكي للذاكرة",
-   "firstPage": "c2-depth--index",
-   "firstSection": "2. غوص أعمق في البرمجة بلغة C"
-  },
-  {
-   "en": "edge",
-   "ar": "الحافة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
-  },
-  {
-   "en": "edge environments",
-   "ar": "بيئات الحافة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
-  },
-  {
-   "en": "embedded systems",
-   "ar": "الأنظمة المدمجة",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "10. خلاصات أساسية في لغة التجميع"
-  },
-  {
-   "en": "encoding",
-   "ar": "الترميز",
-   "firstPage": "c4-binary--index",
-   "firstSection": "4. الثنائي وتمثيل البيانات"
-  },
-  {
-   "en": "enumerated type",
-   "ar": "النوع المعدود",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
-  },
-  {
-   "en": "error",
-   "ar": "الخطأ",
-   "firstPage": "c3-debug--index",
-   "firstSection": "Example GDB Sessions (جلستا GDB مثاليتان)"
-  },
-  {
-   "en": "execution",
-   "ar": "التنفيذ",
-   "firstPage": "c3-debug--index",
-   "firstSection": "Example GDB Sessions (جلستا GDB مثاليتان)"
-  },
-  {
-   "en": "execution stack",
-   "ar": "مكدّس التنفيذ",
-   "firstPage": "c1-intro--index",
-   "firstSection": "The Stack (1.4.1. المكدّس)"
-  },
-  {
-   "en": "Exited",
-   "ar": "منتهية",
-   "firstPage": "c13-os--index",
-   "firstSection": "Process State (13.2.2. حالة العملية)"
-  },
-  {
-   "en": "expression",
-   "ar": "التعبير",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
-  },
-  {
-   "en": "extents",
-   "ar": "امتدادات",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Dynamically Allocated Arrays and Strings (2.4.3. المصفوفات والسلاسل النصية المخصَّصة ديناميكياً)"
-  },
-  {
-   "en": "false sharing",
-   "ar": "المشاركة الزائفة",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
-  },
-  {
-   "en": "fault tolerant",
-   "ar": "متينة في وجه الأخطاء",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "MapReduce"
-  },
-  {
-   "en": "fetch-decode-execute-store",
-   "ar": "جلب-فك-تنفيذ-تخزين",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The von Neumann Machine in Action: Executing a Program (5.2.6. آلة فون نيومان أثناء العمل: تنفيذ برنامج)"
-  },
-  {
-   "en": "file",
-   "ar": "الملف",
-   "firstPage": "c2-depth--index",
-   "firstSection": "File Input/Output (2.8.2. إدخال/إخراج الملفات)"
-  },
-  {
-   "en": "floating-point",
-   "ar": "تمثيل الفاصلة العائمة",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Floating-Point Representation (4.8.2. تمثيل الفاصلة العائمة)"
-  },
-  {
-   "en": "flushed",
-   "ar": "تفريغها",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Pipelining Hazards: Control Hazards (5.8.2. مخاطر خطوط الأنابيب: مخاطر التحكم)"
-  },
-  {
-   "en": "Flynn's taxonomy",
-   "ar": "تصنيف فلين",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
-  },
-  {
-   "en": "FPGAs",
-   "ar": "مصفوفات البوابات القابلة للبرمجة ميدانيًا",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
-  },
-  {
-   "en": "fragmented",
-   "ar": "مفتّتة",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Dynamically Allocated Arrays and Strings (2.4.3. المصفوفات والسلاسل النصية المخصَّصة ديناميكياً)"
-  },
-  {
-   "en": "frame",
-   "ar": "الإطار",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "frame number",
-   "ar": "رقم الإطار",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "frame pointer",
-   "ar": "مؤشّر الإطار",
-   "firstPage": "c7-x86-64--index",
-   "firstSection": "Registers (7.1.1. السجلات)"
-  },
-  {
-   "en": "frames",
-   "ar": "الإطارات",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "free list",
-   "ar": "قائمة حرة",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Dynamically Allocated Arrays and Strings (2.4.3. المصفوفات والسلاسل النصية المخصَّصة ديناميكياً)"
-  },
-  {
-   "en": "function",
-   "ar": "الدالة",
-   "firstPage": "c1-intro--index",
-   "firstSection": "1. بلغة C، بلغة C، بلغة C الجميلة"
-  },
-  {
-   "en": "function call",
-   "ar": "استدعاء الدالة",
-   "firstPage": "c16-appendix-1--index",
-   "firstSection": "Loops in C (16.3.2. الحلقات في C)"
-  },
-  {
-   "en": "function inlining",
-   "ar": "تضمين الدوال",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Function inlining (تضمين الدوال)"
-  },
-  {
-   "en": "gated D latch",
-   "ar": "مزلاج D المسوَّر",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "General Purpose GPU, GPGPU",
-   "ar": "GPU عامة الغرض",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "GPGPU Computing (15.1.3. حوسبة GPGPU)"
-  },
-  {
-   "en": "global variable",
-   "ar": "متغيّر عام",
-   "firstPage": "c2-depth--index",
-   "firstSection": "2. غوص أعمق في البرمجة بلغة C"
-  },
-  {
-   "en": "GNU C Compiler",
-   "ar": "مصرّف GNU للغة C، GCC",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "Linux, C, and the GNU compiler (لينكس ولغة C ومصرّف GNU)"
-  },
-  {
-   "en": "GPUs",
-   "ar": "وحدات معالجة الرسوميات",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
-  },
-  {
-   "en": "grid",
-   "ar": "شبكة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "CUDA"
-  },
-  {
-   "en": "hardware multithreading",
-   "ar": "تعدد الخيوط في العتاد",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Multicore and Hardware Multithreading (5.9.2. تعدد الأنوية وتعدد الخيوط في العتاد)"
-  },
-  {
-   "en": "heterogeneous computing",
-   "ar": "الحوسبة غير المتجانسة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
-  },
-  {
-   "en": "hexadecimal",
-   "ar": "النظام الست عشري",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Hexadecimal (4.1.3. النظام الست عشري)"
-  },
-  {
-   "en": "high-end data analysis, HDA",
-   "ar": "تحليل البيانات الراقية",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "MPI Resources (موارد MPI)"
-  },
-  {
-   "en": "high-performance computing, HPC",
-   "ar": "الحوسبة عالية الأداء",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "MPI Resources (موارد MPI)"
-  },
-  {
-   "en": "hot spots",
-   "ar": "نقاط السخونة",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "References (المراجع)"
-  },
-  {
-   "en": "hypervisor",
-   "ar": "المراقب الفائق",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
-  },
-  {
-   "en": "I/O ports",
-   "ar": "منافذ الإدخال/الإخراج",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
-  },
-  {
-   "en": "ILP",
-   "ar": "التوازي على مستوى التعليمة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "References (المراجع)"
-  },
-  {
-   "en": "index",
-   "ar": "الفهرس",
-   "firstPage": "c11-memhierarchy--index",
-   "firstSection": "Direct-Mapped Caches (11.4.1. الذاكرات المؤقتة المُخطَّطة مباشرة)"
-  },
-  {
-   "en": "indexing",
-   "ar": "الفهرسة",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Introduction to Arrays (1.5.1. مقدمة إلى المصفوفات)"
-  },
-  {
-   "en": "inlining",
-   "ar": "التضمين",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Loop-invariant code motion (نقل شيفرة ثابت الحلقة)"
-  },
-  {
-   "en": "insert mode",
-   "ar": "نمط الإدراج",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "The Vim Editor (17.4.1. محرر Vim)"
-  },
-  {
-   "en": "instruction",
-   "ar": "التعليمة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The Control Unit (5.2.3. وحدة التحكم)"
-  },
-  {
-   "en": "instruction pointer",
-   "ar": "مؤشّر التعليمات",
-   "firstPage": "c7-x86-64--index",
-   "firstSection": "Registers (7.1.1. السجلات)"
-  },
-  {
-   "en": "instruction set architecture",
-   "ar": "معمارية مجموعة التعليمات، ISA",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "instructions",
-   "ar": "التعليمات",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "0. مقدّمة"
-  },
-  {
-   "en": "integer overflow",
-   "ar": "تجاوز العدد الصحيح",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Storage Limitations (4.1.4. حدود التخزين)"
-  },
-  {
-   "en": "interleaved multithreading",
-   "ar": "تعدد الخيوط المتشابك",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Multicore and Hardware Multithreading (5.9.2. تعدد الأنوية وتعدد الخيوط في العتاد)"
-  },
-  {
-   "en": "Internet of Things, IoT",
-   "ar": "إنترنت الأشياء",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
-  },
-  {
-   "en": "interrupt-driven systems",
-   "ar": "أنظمة مدفوعة بالمقاطعات",
-   "firstPage": "c13-os--index",
-   "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
-  },
-  {
-   "en": "interrupts",
-   "ar": "المقاطعات",
-   "firstPage": "c13-os--index",
-   "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
-  },
-  {
-   "en": "IPC",
-   "ar": "التعليمات لكل دورة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "References (المراجع)"
-  },
-  {
-   "en": "ISA",
-   "ar": "معمارية مجموعة التعليمات",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "join",
-   "ar": "الضم",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Creating and Joining Threads (14.2.1. إنشاء الخيوط وضمّها)"
-  },
-  {
-   "en": "kernel",
-   "ar": "نواة",
-   "firstPage": "c13-os--index",
-   "firstSection": "The Kernel (النواة)"
-  },
-  {
-   "en": "kernel function",
-   "ar": "دالة النواة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "CUDA"
-  },
-  {
-   "en": "kernel mode",
-   "ar": "وضع النواة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
-  },
-  {
-   "en": "kernel release",
-   "ar": "إصدار النواة",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "Linux, C, and the GNU compiler (لينكس ولغة C ومصرّف GNU)"
-  },
-  {
-   "en": "kernel version",
-   "ar": "نسخة النواة",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "Linux, C, and the GNU compiler (لينكس ولغة C ومصرّف GNU)"
-  },
-  {
-   "en": "length specifiers",
-   "ar": "محدِّدات الطول",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "library",
-   "ar": "المكتبة",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
-  },
-  {
-   "en": "line",
-   "ar": "السطر",
-   "firstPage": "c11-memhierarchy--index",
-   "firstSection": "Direct-Mapped Caches (11.4.1. الذاكرات المؤقتة المُخطَّطة مباشرة)"
-  },
-  {
-   "en": "linked list",
-   "ar": "القائمة المترابطة",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Self-Referential Structs (2.7.5. البنى ذاتية الإشارة)"
-  },
-  {
-   "en": "load balancing",
-   "ar": "موازنة حمل",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Revisiting Scalar Multiplication (14.2.4. إعادة النظر في الضرب القياسي)"
-  },
-  {
-   "en": "load effective address",
-   "ar": "تحميل العنوان الفعّال",
-   "firstPage": "c7-x86-64--index",
-   "firstSection": "The Load Effective Address Instruction (7.3.3. تعليمة تحميل العنوان الفعّال)"
-  },
-  {
-   "en": "loadable kernel modules",
-   "ar": "وحدات نواة قابلة للتحميل",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
-  },
-  {
-   "en": "local variables",
-   "ar": "المتغيرات المحلية",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "locality",
-   "ar": "المحلية",
-   "firstPage": "c11-memhierarchy--index",
-   "firstSection": "11. التخزين وهرم الذاكرة"
-  },
-  {
-   "en": "logic gates",
-   "ar": "البوابات المنطقية",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The von Neumann Machine in Action: Executing a Program (5.2.6. آلة فون نيومان أثناء العمل: تنفيذ برنامج)"
-  },
-  {
-   "en": "logical right shift",
-   "ar": "الإزاحة اليمنى المنطقية",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Bit Shifting (4.6.5. إزاحة البتّات)"
-  },
-  {
-   "en": "loop",
-   "ar": "الحلقة",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Loops in C (1.3.2. الحلقات في C)"
-  },
-  {
-   "en": "loop fission",
-   "ar": "تفكيك الحلقات",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Other compiler optimizations for improving locality: fission and fusion (تحسينات أخرى للمصرّف لتحسين المحلية: التفكيك والدمج)"
-  },
-  {
-   "en": "loop fusion",
-   "ar": "دمج الحلقات",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Other compiler optimizations for improving locality: fission and fusion (تحسينات أخرى للمصرّف لتحسين المحلية: التفكيك والدمج)"
-  },
-  {
-   "en": "loop interchange",
-   "ar": "تبديل الحلقات",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Loop interchange (تبديل الحلقات)"
-  },
-  {
-   "en": "loop unrolling",
-   "ar": "فتح الحلقات",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Loop unrolling (فتح الحلقات)"
-  },
-  {
-   "en": "loop-invariant code motion",
-   "ar": "نقل شيفرة ثابت الحلقة",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Loop-invariant code motion (نقل شيفرة ثابت الحلقة)"
-  },
-  {
-   "en": "loops",
-   "ar": "الحلقات",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
-  },
-  {
-   "en": "lvalue",
-   "ar": "القيمة اليسارية",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Accessing Field Values (1.6.3. الوصول إلى قيم الحقول)"
-  },
-  {
-   "en": "lvalues",
-   "ar": "قيم يسارية",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Accessing Field Values (1.6.3. الوصول إلى قيم الحقول)"
-  },
-  {
-   "en": "machine code",
-   "ar": "شيفرة الآلة",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "6. تحت السطح: الغوص في لغة التجميع"
-  },
-  {
-   "en": "macro expansion",
-   "ar": "توسيع الماكرو",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
-  },
-  {
-   "en": "main memory",
-   "ar": "الذاكرة الرئيسية",
-   "firstPage": "c5-arch--index",
-   "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
-  },
-  {
-   "en": "manycore",
-   "ar": "متعددة الأنوية بكثافة",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "14. استغلال الذاكرة المشتركة في عصر تعدد الأنوية"
-  },
-  {
-   "en": "matrices",
-   "ar": "المصفوفات الرياضية",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "mechanisms",
-   "ar": "آليات",
-   "firstPage": "c13-os--index",
-   "firstSection": "The Kernel (النواة)"
-  },
-  {
-   "en": "memory",
-   "ar": "الذاكرة",
-   "firstPage": "c1-intro--index",
-   "firstSection": "scanf"
-  },
-  {
-   "en": "memory aliasing",
-   "ar": "تراكب أسماء الذاكرة",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "What compilers can't always do: the benefits of learning code optimization (ما لا تستطيع المصرّفات فعله دائمًا: فوائد تعلّم تحسين الشيفرة)"
-  },
-  {
-   "en": "Memory Hierarchy",
-   "ar": "التسلسل الهرمي للذاكرة",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
-  },
-  {
-   "en": "memory leak",
-   "ar": "تسريب الذاكرة",
-   "firstPage": "c3-debug--index",
-   "firstSection": "Common GDB Commands (أوامر GDB الشائعة)"
-  },
-  {
-   "en": "memory leaks",
-   "ar": "تسربات الذاكرة",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Memory profiling with Massif (تنميط الذاكرة باستخدام Massif)"
-  },
-  {
-   "en": "memory locality",
-   "ar": "الـ locality في الـ memory",
-   "firstPage": "c11-memhierarchy--index",
-   "firstSection": "11. التخزين وهرم الذاكرة"
-  },
-  {
-   "en": "message passing",
-   "ar": "تمرير الرسائل",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
-  },
-  {
-   "en": "Message Passing Interface, MPI",
-   "ar": "واجهة تمرير الرسائل",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Message Passing Interface (MPI) (15.2.3. واجهة تمرير الرسائل (MPI))"
-  },
-  {
-   "en": "microarchitecture",
-   "ar": "المعمارية الدقيقة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
-  },
-  {
-   "en": "microcontroller",
-   "ar": "المتحكّم الدقيق",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
-  },
-  {
-   "en": "microcontrollers",
-   "ar": "المتحكمات الدقيقة",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
-  },
-  {
-   "en": "modular arithmetic",
-   "ar": "حساباً معيارياً",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Odometer Analogy (4.5.1. تشبيه عدّاد المسافات)"
-  },
-  {
-   "en": "Moore’s Law",
-   "ar": "قانون مور",
-   "firstPage": "c5-arch--index",
-   "firstSection": "References (المراجع)"
-  },
-  {
-   "en": "most significant bit",
-   "ar": "البتّة الأكثر أهمية",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Converting from Decimal (4.2.3. التحويل من العشري)"
-  },
-  {
-   "en": "multiplexer, MUX",
-   "ar": "مضمِّم الإشارة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "multiprogramming",
-   "ar": "تعدد البرامج",
-   "firstPage": "c13-os--index",
-   "firstSection": "13. نظام التشغيل"
-  },
-  {
-   "en": "mutex",
-   "ar": "قفل التبادل المتبادل",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "null character",
-   "ar": "المحرف الفارغ",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Introduction to Strings and the C String Library (1.5.4. مقدمة إلى السلاسل النصية ومكتبة سلاسل C)"
-  },
-  {
-   "en": "null pointer",
-   "ar": "المؤشّر الفارغ",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
-  },
-  {
-   "en": "null-terminated",
-   "ar": "منتهية بمحرف فارغ",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Introduction to Strings and the C String Library (1.5.4. مقدمة إلى السلاسل النصية ومكتبة سلاسل C)"
-  },
-  {
-   "en": "offset",
-   "ar": "الإزاحة",
-   "firstPage": "c7-x86-64--index",
-   "firstSection": "Bit Shifting Instructions (7.3.1. تعليمات إزاحة البتات)"
-  },
-  {
-   "en": "offsets",
-   "ar": "إزاحات",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Accessing Field Values (1.6.3. الوصول إلى قيم الحقول)"
-  },
-  {
-   "en": "opcode",
-   "ar": "رمز التشغيل",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The ALU (5.5.1. وحدة الحساب والمنطق)"
-  },
-  {
-   "en": "operand",
-   "ar": "المعامل",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The ALU (5.5.1. وحدة الحساب والمنطق)"
-  },
-  {
-   "en": "operand forwarding",
-   "ar": "تمرير المعاملات",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Pipelining Consideration: Data Hazards (5.8.1. اعتبار في تخطيط خطوط الأنابيب: مخاطر البيانات)"
-  },
-  {
-   "en": "operands",
-   "ar": "معاملات",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
-  },
-  {
-   "en": "operating system",
-   "ar": "نظام التشغيل، OS",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
-  },
-  {
-   "en": "operation code",
-   "ar": "رمز عملية، opcode",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "optimization flags",
-   "ar": "أعلام التحسين",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "12. تحسين الشيفرة"
-  },
-  {
-   "en": "optimization levels",
-   "ar": "مستويات تحسين",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "12. تحسين الشيفرة"
-  },
-  {
-   "en": "optimizing compiler",
-   "ar": "المصرّف المُحسِّن",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "12. تحسين الشيفرة"
-  },
-  {
-   "en": "out-of-order",
-   "ar": "معالج خارج الترتيب",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Instruction-Level Parallelism (5.9.1. التوازي على مستوى التعليمة)"
-  },
-  {
-   "en": "overflowed",
-   "ar": "يتجاوز",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
-  },
-  {
-   "en": "page",
-   "ar": "الصفحة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "page fault",
-   "ar": "إخفاق صفحة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "page number",
-   "ar": "رقم الصفحة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "page replacement policy",
-   "ar": "سياسة استبدال صفحات",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
-  },
-  {
-   "en": "page table",
-   "ar": "جدول صفحات",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "paged virtual memory",
-   "ar": "الذاكرة الافتراضية المرقَّمة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "pages",
-   "ar": "الصفحات",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "parallelism",
-   "ar": "التوازي",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "15. نظرة إلى الأمام: أنظمة التوازي الأخرى ونماذج البرمجة المتوازية"
-  },
-  {
-   "en": "parameters",
-   "ar": "الوسائط",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Loops in C (1.3.2. الحلقات في C)"
-  },
-  {
-   "en": "parent",
-   "ar": "الأب",
-   "firstPage": "c13-os--index",
-   "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
-  },
-  {
-   "en": "pass by pointer",
-   "ar": "وسائط «التمرير بالمؤشّر»",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
-  },
-  {
-   "en": "passed by value",
-   "ar": "بالقيمة",
-   "firstPage": "c16-appendix-1--index",
-   "firstSection": "Loops in C (16.3.2. الحلقات في C)"
-  },
-  {
-   "en": "pathname",
-   "ar": "اسم مسار",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "Unix File System (17.1.1. نظام ملفات Unix)"
-  },
-  {
-   "en": "peer-to-peer",
-   "ar": "النظير إلى النظير",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
-  },
-  {
-   "en": "physical addresses",
-   "ar": "العناوين الفيزيائية",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Addresses (13.3.1. عناوين الذاكرة)"
-  },
-  {
-   "en": "pipe",
-   "ar": "الأنبوب",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
-  },
-  {
-   "en": "pipeline model",
-   "ar": "نموذج خط الأنابيب",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
-  },
-  {
-   "en": "pipeline stall",
-   "ar": "عثرة خط الأنابيب",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Footnotes (5.6.3. الحواشي)"
-  },
-  {
-   "en": "pointer variable",
-   "ar": "متغيّر المؤشّر",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Pointer Variables (2.2.1. متغيّرات المؤشّرات)"
-  },
-  {
-   "en": "pointers",
-   "ar": "المؤشّرات",
-   "firstPage": "c2-depth--index",
-   "firstSection": "2. غوص أعمق في البرمجة بلغة C"
-  },
-  {
-   "en": "policies",
-   "ar": "سياسات",
-   "firstPage": "c13-os--index",
-   "firstSection": "The Kernel (النواة)"
-  },
-  {
-   "en": "portable",
-   "ar": "قابلة للنقل",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Message Passing Interface (MPI) (15.2.3. واجهة تمرير الرسائل (MPI))"
-  },
-  {
-   "en": "position independent code",
-   "ar": "شيفرة مستقلة عن الموقع",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
-  },
-  {
-   "en": "POSIX thread library",
-   "ar": "مكتبة الخيوط POSIX، Pthreads",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
-  },
-  {
-   "en": "power wall",
-   "ar": "جدار الطاقة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Clock-Driven Execution (5.6.1. التنفيذ بقيادة الساعة)"
-  },
-  {
-   "en": "pragmas",
-   "ar": "توجيهات",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Fixing Issues of Thread Safety (14.6.1. إصلاح مشكلات أمان الخيوط)"
-  },
-  {
-   "en": "predicate loop",
-   "ar": "حلقة محمول",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "premature optimization",
-   "ar": "التحسين المبكر",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "References (المراجع)"
-  },
-  {
-   "en": "preprocessor directives",
-   "ar": "توجيهات المعالج الأولي",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Standard and File I/O Functions in `stdio.h` (2.8.4. دوال الإدخال/الإخراج القياسية وللملفات في `stdio.h`)"
-  },
-  {
-   "en": "process",
-   "ar": "العملية",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "process control struct",
-   "ar": "بنية تحكم عملية",
-   "firstPage": "c13-os--index",
-   "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
-  },
-  {
-   "en": "process id",
-   "ar": "معرّف عمليتها",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "Running in the foreground and background (17.9.1. التشغيل في المقدمة والخلفية)"
-  },
-  {
-   "en": "process state",
-   "ar": "حالة العملية",
-   "firstPage": "c13-os--index",
-   "firstSection": "Process State (13.2.2. حالة العملية)"
-  },
-  {
-   "en": "processor",
-   "ar": "المعالج",
-   "firstPage": "c5-arch--index",
-   "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
-  },
-  {
-   "en": "program",
-   "ar": "البرنامج",
-   "firstPage": "c1-intro--index",
-   "firstSection": "1. بلغة C، بلغة C، بلغة C الجميلة"
-  },
-  {
-   "en": "program counter, PC",
-   "ar": "عدّاد البرنامج",
-   "firstPage": "c7-x86-64--index",
-   "firstSection": "Registers (7.1.1. السجلات)"
-  },
-  {
-   "en": "propagation delay",
-   "ar": "تأخير الانتشار",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Clock-Driven Execution (5.6.1. التنفيذ بقيادة الساعة)"
-  },
-  {
-   "en": "protocol",
-   "ar": "بروتوكول",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Communication Protocols (15.2.2. بروتوكولات الاتصال)"
-  },
-  {
-   "en": "prototype",
-   "ar": "النموذج الأولي",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Loops in C (1.3.2. الحلقات في C)"
-  },
-  {
-   "en": "race condition",
-   "ar": "حالة السباق",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "RAM",
-   "ar": "ذاكرة الوصول العشوائي",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
-  },
-  {
-   "en": "rank",
-   "ar": "الرتبة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "Message Passing Interface (MPI) (15.2.3. واجهة تمرير الرسائل (MPI))"
-  },
-  {
-   "en": "re-entrant",
-   "ar": "قابلة لإعادة الدخول",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Fixing False Sharing (14.5.3. إصلاح المشاركة الزائفة)"
-  },
-  {
-   "en": "read-modify-write",
-   "ar": "نمط القراءة-التعديل-الكتابة",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "Ready",
-   "ar": "جاهزة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Process State (13.2.2. حالة العملية)"
-  },
-  {
-   "en": "register",
-   "ar": "السجل",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The Processing Unit (5.2.2. وحدة المعالجة)"
-  },
-  {
-   "en": "register file",
-   "ar": "ملف السجلات",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The Register File (5.5.2. ملف السجلات)"
-  },
-  {
-   "en": "registers",
-   "ar": "السجلات",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "resource contention",
-   "ar": "تنازع الموارد",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Expediting Process Execution with Threads (14.1.2. تعجيل تنفيذ العمليات بالخيوط)"
-  },
-  {
-   "en": "return",
-   "ar": "تعيد",
-   "firstPage": "c16-appendix-1--index",
-   "firstSection": "Loops in C (16.3.2. الحلقات في C)"
-  },
-  {
-   "en": "reverse engineering",
-   "ar": "الهندسة العكسية",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
-  },
-  {
-   "en": "ripple carry adder",
-   "ar": "جامع الحمل المتموّج",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "RISC",
-   "ar": "حاسوب مجموعة التعليمات المختزلة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "5. ما عرفه فون نيومان: معمارية الحاسوب"
-  },
-  {
-   "en": "row-major order",
-   "ar": "بترتيب الصفوف",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Two-Dimensional Arrays (2.5.2. المصفوفات ثنائية الأبعاد)"
-  },
-  {
-   "en": "Running",
-   "ar": "عاملة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Process State (13.2.2. حالة العملية)"
-  },
-  {
-   "en": "scalable",
-   "ar": "قابل للتوسع",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "scope",
-   "ar": "نطاق",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Variables and C Numeric Types (1.1.2. المتغيّرات وأنواع C العددية)"
-  },
-  {
-   "en": "secondary storage devices",
-   "ar": "أجهزة التخزين الثانوية",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
-  },
-  {
-   "en": "Select, S",
-   "ar": "التحديد",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "sensors",
-   "ar": "المستشعرات",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
-  },
-  {
-   "en": "shared memory",
-   "ar": "الذاكرة المشتركة",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
-  },
-  {
-   "en": "shared-nothing architecture",
-   "ar": "معمارية لا شيء مشترك",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "References (15.1.6. المراجع)"
-  },
-  {
-   "en": "shell",
-   "ar": "برنامج صدفة",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "17. الملحق 2: استخدام Unix"
-  },
-  {
-   "en": "shell script",
-   "ar": "سكربت الصدفة",
-   "firstPage": "c17-appendix-2--index",
-   "firstSection": "References (17.14.2. المراجع)"
-  },
-  {
-   "en": "short-circuit",
-   "ar": "قصير الدائرة",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Boolean Values in C (1.3.1. القيم المنطقية في C)"
-  },
-  {
-   "en": "side effects",
-   "ar": "آثارًا جانبية",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Loop-invariant code motion (نقل شيفرة ثابت الحلقة)"
-  },
-  {
-   "en": "Sieve of Eratosthenes",
-   "ar": "غربال إراتوستينس",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Memory profiling with Massif (تنميط الذاكرة باستخدام Massif)"
-  },
-  {
-   "en": "sign extension",
-   "ar": "امتداد الإشارة",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
-  },
-  {
-   "en": "signal",
-   "ar": "إشارة",
-   "firstPage": "c13-os--index",
-   "firstSection": "exit وwait"
-  },
-  {
-   "en": "signed magnitude",
-   "ar": "المقدار المؤشّر",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Signed Magnitude (4.3.1. المقدار المؤشّر)"
-  },
-  {
-   "en": "single instruction/multiple thread, SIMT",
-   "ar": "التعليمة الواحدة/الخيوط المتعددة",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "GPU architecture overview (15.1.2. نظرة عامة على معمارية GPU)"
-  },
-  {
-   "en": "single-board computer",
-   "ar": "الحاسوب أحادي اللوحة، SBC",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
-  },
-  {
-   "en": "SMT",
-   "ar": "تعدد الخيوط المتزامن",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Multicore and Hardware Multithreading (5.9.2. تعدد الأنوية وتعدد الخيوط في العتاد)"
-  },
-  {
-   "en": "snoopy cache",
-   "ar": "الذاكرة المؤقتة المتجسّسة",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Caches on Multicore Systems (14.5.1. الذاكرات المؤقتة في الأنظمة متعددة الأنوية)"
-  },
-  {
-   "en": "socket",
-   "ar": "المقبس",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
-  },
-  {
-   "en": "special purpose",
-   "ar": "خاصة الغرض",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "spurious wakeups",
-   "ar": "الاستيقاظات الكاذبة",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "SRAM",
-   "ar": "memory ذات الـ access العشوائي الساكنة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Other Logic Gates (5.3.2. بوابات منطقية أخرى)"
-  },
-  {
-   "en": "SSA",
-   "ar": "الإسناد الأحادي الساكن",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "Memory profiling with Massif (تنميط الذاكرة باستخدام Massif)"
-  },
-  {
-   "en": "stack",
-   "ar": "المكدّس",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "What you will learn in the coming chapters (ما ستتعلمه في الفصول القادمة)"
-  },
-  {
-   "en": "stack frame",
-   "ar": "إطار المكدّس",
-   "firstPage": "c10-asm-takeaways--index",
-   "firstSection": "Common features (سمات مشتركة)"
-  },
-  {
-   "en": "stack frames",
-   "ar": "إطارات المكدّس",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
-  },
-  {
-   "en": "stack pointer",
-   "ar": "مؤشّر المكدّس",
-   "firstPage": "c7-x86-64--index",
-   "firstSection": "Registers (7.1.1. السجلات)"
-  },
-  {
-   "en": "statements",
-   "ar": "عبارات",
-   "firstPage": "c12-codeopt--index",
-   "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
-  },
-  {
-   "en": "storage",
-   "ar": "التخزين",
-   "firstPage": "c5-arch--index",
-   "firstSection": "The Control Unit (5.2.3. وحدة التحكم)"
-  },
-  {
-   "en": "stream",
-   "ar": "التدفق",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
-  },
-  {
-   "en": "strong scaling",
-   "ar": "التوسع القوي",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "struct",
-   "ar": "البنية",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Review of the C struct Type (2.7.1. مراجعة نوع البنية struct في C)"
-  },
-  {
-   "en": "structs",
-   "ar": "البنى",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Introduction to Strings and the C String Library (1.5.4. مقدمة إلى السلاسل النصية ومكتبة سلاسل C)"
-  },
-  {
-   "en": "supercomputer",
-   "ar": "الحاسوب الفائق",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "References (15.1.6. المراجع)"
-  },
-  {
-   "en": "superlinear speedup",
-   "ar": "التسريع فوق الخطي",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "superscalar",
-   "ar": "المعالج فائق التوسع",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Instruction-Level Parallelism (5.9.1. التوازي على مستوى التعليمة)"
-  },
-  {
-   "en": "symbolic label",
-   "ar": "وسم رمزي",
-   "firstPage": "c7-x86-64--index",
-   "firstSection": "The Jump Instructions (تعليمات القفز)"
-  },
-  {
-   "en": "system call",
-   "ar": "نداء نظام",
-   "firstPage": "c13-os--index",
-   "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
-  },
-  {
-   "en": "system call interface",
-   "ar": "واجهة نداءات النظام",
-   "firstPage": "c13-os--index",
-   "firstSection": "The Kernel (النواة)"
-  },
-  {
-   "en": "system-on-a-chip",
-   "ar": "نظام على شريحة، SoC",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
-  },
-  {
-   "en": "tag",
-   "ar": "الوسم",
-   "firstPage": "c11-memhierarchy--index",
-   "firstSection": "Direct-Mapped Caches (11.4.1. الذاكرات المؤقتة المُخطَّطة مباشرة)"
-  },
-  {
-   "en": "thrashing",
-   "ar": "الخبط",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
-  },
-  {
-   "en": "thread safe",
-   "ar": "آمنة للخيوط",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Fixing False Sharing (14.5.3. إصلاح المشاركة الزائفة)"
-  },
-  {
-   "en": "thread synchronization",
-   "ar": "تزامن الخيوط",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Improving Scalar Multiplication: Multiple Arguments (14.2.5. تحسين الضرب القياسي: وسائط متعددة)"
-  },
-  {
-   "en": "threads",
-   "ar": "الخيوط",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Expediting Process Execution with Threads (14.1.2. تعجيل تنفيذ العمليات بالخيوط)"
-  },
-  {
-   "en": "timesharing",
-   "ar": "المشاركة الزمنية",
-   "firstPage": "c13-os--index",
-   "firstSection": "Multiprogramming and Context Switching (13.2.1. تعدد البرامج وتبديل السياق)"
-  },
-  {
-   "en": "token",
-   "ar": "الرمز",
-   "firstPage": "c2-depth--index",
-   "firstSection": "Libraries for Manipulating C Strings and Characters (2.6.3. مكتبات التلاعب بسلاسل C والمحارف)"
-  },
-  {
-   "en": "traps",
-   "ar": "المصائد",
-   "firstPage": "c13-os--index",
-   "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
-  },
-  {
-   "en": "truncates",
-   "ar": "يقتطعها",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
-  },
-  {
-   "en": "truth table",
-   "ar": "جدول الحقيقة",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Basic Logic Gates (5.3.1. البوابات المنطقية الأساسية)"
-  },
-  {
-   "en": "two's complement",
-   "ar": "المتمّم الثنائي",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
-  },
-  {
-   "en": "type",
-   "ar": "نوعها",
-   "firstPage": "c1-intro--index",
-   "firstSection": "Variables and C Numeric Types (1.1.2. المتغيّرات وأنواع C العددية)"
-  },
-  {
-   "en": "unsigned",
-   "ar": "غير المؤشّرة",
-   "firstPage": "c4-binary--index",
-   "firstSection": "4. الثنائي وتمثيل البيانات"
-  },
-  {
-   "en": "user mode",
-   "ar": "وضع المستخدم",
-   "firstPage": "c13-os--index",
-   "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
-  },
-  {
-   "en": "valid bit",
-   "ar": "بت الصلاحية",
-   "firstPage": "c13-os--index",
-   "firstSection": "Paging (13.3.3. الترقيم)"
-  },
-  {
-   "en": "value",
-   "ar": "القيمة",
-   "firstPage": "c1-intro--index",
-   "firstSection": "1. بلغة C، بلغة C، بلغة C الجميلة"
-  },
-  {
-   "en": "variable",
-   "ar": "متغير",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
-  },
-  {
-   "en": "vector processor",
-   "ar": "معالج المتجهات",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Instruction-Level Parallelism (5.9.1. التوازي على مستوى التعليمة)"
-  },
-  {
-   "en": "virtual addresses",
-   "ar": "العناوين الافتراضية",
-   "firstPage": "c13-os--index",
-   "firstSection": "Memory Addresses (13.3.1. عناوين الذاكرة)"
-  },
-  {
-   "en": "VLIW",
-   "ar": "كلمة التعليمات الطويلة جداً",
-   "firstPage": "c5-arch--index",
-   "firstSection": "Instruction-Level Parallelism (5.9.1. التوازي على مستوى التعليمة)"
-  },
-  {
-   "en": "vulnerabilities",
-   "ar": "الثغرات",
-   "firstPage": "c6-asm-intro--index",
-   "firstSection": "The benefits of learning assembly (فوائد تعلّم لغة التجميع)"
-  },
-  {
-   "en": "wall time",
-   "ar": "الزمن الحائطي",
-   "firstPage": "c13-os--index",
-   "firstSection": "Process State (13.2.2. حالة العملية)"
-  },
-  {
-   "en": "wall-clock time",
-   "ar": "الزمن الحائطي",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "The Impact of Multicore Systems on Process Execution (14.1.1. أثر الأنظمة متعددة الأنوية في تنفيذ العمليات)"
-  },
-  {
-   "en": "warning",
-   "ar": "التحذير",
-   "firstPage": "c0-introduction--index",
-   "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
-  },
-  {
-   "en": "warps",
-   "ar": "الحُزم",
-   "firstPage": "c15-parallel--index",
-   "firstSection": "GPU architecture overview (15.1.2. نظرة عامة على معمارية GPU)"
-  },
-  {
-   "en": "weak scaling",
-   "ar": "التوسع الضعيف",
-   "firstPage": "c14-sharedmemory--index",
-   "firstSection": "Data Races (حالات سباق البيانات)"
-  },
-  {
-   "en": "word",
-   "ar": "الكلمة",
-   "firstPage": "c4-binary--index",
-   "firstSection": "4. الثنائي وتمثيل البيانات"
-  },
-  {
-   "en": "zero extension",
-   "ar": "امتداد الصفر",
-   "firstPage": "c4-binary--index",
-   "firstSection": "Two’s Complement (4.3.2. المتمّم الثنائي)"
-  },
-  {
-   "en": "zombie",
-   "ar": "زومبي",
-   "firstPage": "c13-os--index",
-   "firstSection": "exit وwait"
-  }
- ]
+  "course": "dive-into-systems",
+  "source": "content/dive-into-systems",
+  "updated": "2026-12-11",
+  "terms": [
+    {
+      "en": "assembly",
+      "ar": "لغة التجميع",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
+    },
+    {
+      "en": "binary machine code",
+      "ar": "شيفرة آلة ثنائية",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
+    },
+    {
+      "en": "compiler",
+      "ar": "المصرّف",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
+    },
+    {
+      "en": "computer hardware",
+      "ar": "عتاد الحاسوب",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+    },
+    {
+      "en": "computer system",
+      "ar": "نظام الحاسوب",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+    },
+    {
+      "en": "CPU",
+      "ar": "وحدة المعالجة المركزية",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+    },
+    {
+      "en": "debugging",
+      "ar": "التنقيح",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
+    },
+    {
+      "en": "dual inline memory modules",
+      "ar": "وحدات ذاكرة مزدوجة الصف، DIMM",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
+    },
+    {
+      "en": "GNU C Compiler",
+      "ar": "مصرّف GNU للغة C، GCC",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "Linux, C, and the GNU compiler (لينكس ولغة C ومصرّف GNU)"
+    },
+    {
+      "en": "I/O ports",
+      "ar": "منافذ الإدخال/الإخراج",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+    },
+    {
+      "en": "instructions",
+      "ar": "التعليمات",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "0. مقدّمة"
+    },
+    {
+      "en": "kernel release",
+      "ar": "إصدار النواة",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "Linux, C, and the GNU compiler (لينكس ولغة C ومصرّف GNU)"
+    },
+    {
+      "en": "kernel version",
+      "ar": "نسخة النواة",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "Linux, C, and the GNU compiler (لينكس ولغة C ومصرّف GNU)"
+    },
+    {
+      "en": "Memory Hierarchy",
+      "ar": "التسلسل الهرمي للذاكرة",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
+    },
+    {
+      "en": "microcontroller",
+      "ar": "المتحكّم الدقيق",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+    },
+    {
+      "en": "operating system",
+      "ar": "نظام التشغيل، OS",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+    },
+    {
+      "en": "POSIX thread library",
+      "ar": "مكتبة الخيوط POSIX، Pthreads",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What you will learn in this book (ما الذي ستتعلمه في هذا الكتاب)"
+    },
+    {
+      "en": "RAM",
+      "ar": "ذاكرة الوصول العشوائي",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+    },
+    {
+      "en": "secondary storage devices",
+      "ar": "أجهزة التخزين الثانوية",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What is a computer system? (ما هو نظام الحاسوب؟)"
+    },
+    {
+      "en": "single-board computer",
+      "ar": "الحاسوب أحادي اللوحة، SBC",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
+    },
+    {
+      "en": "system-on-a-chip",
+      "ar": "نظام على شريحة، SoC",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "What do modern computer systems look like? (كيف تبدو أنظمة الحاسوب الحديثة؟)"
+    },
+    {
+      "en": "warning",
+      "ar": "التحذير",
+      "firstPage": "c0-introduction--index",
+      "firstSection": "Other types of notation and callouts (أنواع أخرى من الترميز والتنبيهات)"
+    },
+    {
+      "en": "program",
+      "ar": "برنامج",
+      "firstPage": "c1-intro--index",
+      "firstSection": ""
+    },
+    {
+      "en": "code",
+      "ar": "شيفرة",
+      "firstPage": "c1-intro--index",
+      "firstSection": ""
+    },
+    {
+      "en": "function",
+      "ar": "دالة",
+      "firstPage": "c1-intro--index",
+      "firstSection": "call the main function:"
+    },
+    {
+      "en": "value",
+      "ar": "قيمة",
+      "firstPage": "c1-intro--index",
+      "firstSection": "call the main function:"
+    },
+    {
+      "en": "compiler",
+      "ar": "مصرّف",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.1.1"
+    },
+    {
+      "en": "data",
+      "ar": "بيانات",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.1.2"
+    },
+    {
+      "en": "scope",
+      "ar": "نطاق",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.1.2"
+    },
+    {
+      "en": "type",
+      "ar": "نوعها",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.1.2"
+    },
+    {
+      "en": "memory",
+      "ar": "ذاكرة",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.2.2"
+    },
+    {
+      "en": "short-circuit",
+      "ar": "قصير الدائرة",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.3.1"
+    },
+    {
+      "en": "loop",
+      "ar": "حلقة",
+      "firstPage": "c1-intro--index",
+      "firstSection": "call the main function:"
+    },
+    {
+      "en": "parameters",
+      "ar": "وسائط",
+      "firstPage": "c1-intro--index",
+      "firstSection": "call the main function:"
+    },
+    {
+      "en": "prototype",
+      "ar": "نموذج أولي",
+      "firstPage": "c1-intro--index",
+      "firstSection": "call the main function:"
+    },
+    {
+      "en": "by value",
+      "ar": "بالقيمة",
+      "firstPage": "c1-intro--index",
+      "firstSection": "call the main function:"
+    },
+    {
+      "en": "execution stack",
+      "ar": "مكدّس التنفيذ",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.4.1"
+    },
+    {
+      "en": "array",
+      "ar": "مصفوفة",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.4.1"
+    },
+    {
+      "en": "indexing",
+      "ar": "فهرسة",
+      "firstPage": "c1-intro--index",
+      "firstSection": "call the main function:"
+    },
+    {
+      "en": "base address",
+      "ar": "عنوان الأساس",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.5.3"
+    },
+    {
+      "en": "null character",
+      "ar": "محرف الفارغ",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.5.4"
+    },
+    {
+      "en": "null-terminated",
+      "ar": "منتهية بمحرف فارغ",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.5.4"
+    },
+    {
+      "en": "structs",
+      "ar": "بنى",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.5.4"
+    },
+    {
+      "en": "offsets",
+      "ar": "إزاحات",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.6.3"
+    },
+    {
+      "en": "lvalues",
+      "ar": "قيم يسارية",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.6.3"
+    },
+    {
+      "en": "lvalue",
+      "ar": "قيمة يسارية",
+      "firstPage": "c1-intro--index",
+      "firstSection": "1.6.3"
+    },
+    {
+      "en": "pointers",
+      "ar": "مؤشّرات",
+      "firstPage": "c2-depth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "dynamic memory allocation",
+      "ar": "تخصيص ديناميكي للذاكرة",
+      "firstPage": "c2-depth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "global variable",
+      "ar": "متغيّر عام",
+      "firstPage": "c2-depth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "address space",
+      "ar": "فضاء العناوين",
+      "firstPage": "c2-depth--index",
+      "firstSection": ""
+    },
+    {
+      "en": "pointer variable",
+      "ar": "متغيّر المؤشّر",
+      "firstPage": "c2-depth--index",
+      "firstSection": "2.2.1"
+    },
+    {
+      "en": "pass by pointer",
+      "ar": "وسائط التمرير بالمؤشّر",
+      "firstPage": "c2-depth--index",
+      "firstSection": "2.2.1"
+    },
+    {
+      "en": "address operator",
+      "ar": "معامل العنوان",
+      "firstPage": "c2-depth--index",
+      "firstSection": "Rules for Using Pointer Variables"
+    },
+    {
+      "en": "null pointer",
+      "ar": "مؤشّر الفارغ",
+      "firstPage": "c2-depth--index",
+      "firstSection": "Rules for Using Pointer Variables"
+    },
+    {
+      "en": "dereference operator",
+      "ar": "معامل إلغاء الإشارة",
+      "firstPage": "c2-depth--index",
+      "firstSection": "Rules for Using Pointer Variables"
+    },
+    {
+      "en": "free list",
+      "ar": "قائمة حرة",
+      "firstPage": "c2-depth--index",
+      "firstSection": "2.4.3"
+    },
+    {
+      "en": "extents",
+      "ar": "امتدادات",
+      "firstPage": "c2-depth--index",
+      "firstSection": "2.4.3"
+    },
+    {
+      "en": "fragmented",
+      "ar": "مفتّتة",
+      "firstPage": "c2-depth--index",
+      "firstSection": "2.4.3"
+    },
+    {
+      "en": "row-major order",
+      "ar": "بترتيب الصفوف",
+      "firstPage": "c2-depth--index",
+      "firstSection": "Two-Dimensional Array Memory Layout"
+    },
+    {
+      "en": "token",
+      "ar": "رمز",
+      "firstPage": "c2-depth--index",
+      "firstSection": "strtok وstrtok_r {#_strtok_strtok_r}"
+    },
+    {
+      "en": "struct",
+      "ar": "بنية",
+      "firstPage": "c2-depth--index",
+      "firstSection": "2.7.1"
+    },
+    {
+      "en": "linked list",
+      "ar": "قائمة المترابطة",
+      "firstPage": "c2-depth--index",
+      "firstSection": "2.7.5"
+    },
+    {
+      "en": "file",
+      "ar": "ملف",
+      "firstPage": "c2-depth--index",
+      "firstSection": "2.8.2"
+    },
+    {
+      "en": "constant",
+      "ar": "ثابت",
+      "firstPage": "c2-depth--index",
+      "firstSection": "C Constants"
+    },
+    {
+      "en": "enumerated type",
+      "ar": "نوع المعدود",
+      "firstPage": "c2-depth--index",
+      "firstSection": "Enumerated Types"
+    },
+    {
+      "en": "library",
+      "ar": "مكتبة",
+      "firstPage": "c2-depth--index",
+      "firstSection": "typedef {#_typedef}"
+    },
+    {
+      "en": "preprocessor directives",
+      "ar": "توجيهات المعالج الأولي",
+      "firstPage": "c2-depth--index",
+      "firstSection": "Compilation Steps"
+    },
+    {
+      "en": "bound",
+      "ar": "ربط",
+      "firstPage": "c2-depth--index",
+      "firstSection": "disassemble functions in a.out with objdump:"
+    },
+    {
+      "en": "dynamic linking",
+      "ar": "ربط ديناميكي",
+      "firstPage": "c2-depth--index",
+      "firstSection": "disassemble functions in a.out with objdump:"
+    },
+    {
+      "en": "position independent code",
+      "ar": "شيفرة مستقلة عن الموقع",
+      "firstPage": "c2-depth--index",
+      "firstSection": "Library Details by Example"
+    },
+    {
+      "en": "debugger",
+      "ar": "منقّح",
+      "firstPage": "c3-debug--index",
+      "firstSection": ""
+    },
+    {
+      "en": "breakpoints",
+      "ar": "نقاط توقّف",
+      "firstPage": "c3-debug--index",
+      "firstSection": ""
+    },
+    {
+      "en": "execution",
+      "ar": "تنفيذ",
+      "firstPage": "c3-debug--index",
+      "firstSection": "3.1.2"
+    },
+    {
+      "en": "error",
+      "ar": "خطأ",
+      "firstPage": "c3-debug--index",
+      "firstSection": "Example Using GDB to Debug a Program"
+    },
+    {
+      "en": "memory leak",
+      "ar": "تسريب الذاكرة",
+      "firstPage": "c3-debug--index",
+      "firstSection": "Commands for Examining and Evaluating Program State and Expressions"
+    },
+    {
+      "en": "binary",
+      "ar": "ثنائية",
+      "firstPage": "c4-binary--index",
+      "firstSection": ""
+    },
+    {
+      "en": "bit",
+      "ar": "بتّة",
+      "firstPage": "c4-binary--index",
+      "firstSection": ""
+    },
+    {
+      "en": "byte",
+      "ar": "بايت",
+      "firstPage": "c4-binary--index",
+      "firstSection": ""
+    },
+    {
+      "en": "word",
+      "ar": "كلمة",
+      "firstPage": "c4-binary--index",
+      "firstSection": ""
+    },
+    {
+      "en": "encoding",
+      "ar": "ترميز",
+      "firstPage": "c4-binary--index",
+      "firstSection": ""
+    },
+    {
+      "en": "character",
+      "ar": "محرف",
+      "firstPage": "c4-binary--index",
+      "firstSection": ""
+    },
+    {
+      "en": "unsigned",
+      "ar": "غير المؤشّرة",
+      "firstPage": "c4-binary--index",
+      "firstSection": ""
+    },
+    {
+      "en": "decimal number system",
+      "ar": "نظام الأعداد العشرية",
+      "firstPage": "c4-binary--index",
+      "firstSection": "4.1.1"
+    },
+    {
+      "en": "carry",
+      "ar": "يُحمَل",
+      "firstPage": "c4-binary--index",
+      "firstSection": "4.1.1"
+    },
+    {
+      "en": "hexadecimal",
+      "ar": "نظام الست عشري",
+      "firstPage": "c4-binary--index",
+      "firstSection": "4.1.3"
+    },
+    {
+      "en": "integer overflow",
+      "ar": "تجاوز العدد الصحيح",
+      "firstPage": "c4-binary--index",
+      "firstSection": "4.1.4"
+    },
+    {
+      "en": "most significant bit",
+      "ar": "بتّة الأكثر أهمية",
+      "firstPage": "c4-binary--index",
+      "firstSection": "Decimal to Binary: Repeated Division"
+    },
+    {
+      "en": "signed magnitude",
+      "ar": "مقدار المؤشّر",
+      "firstPage": "c4-binary--index",
+      "firstSection": "4.3.1"
+    },
+    {
+      "en": "two's complement",
+      "ar": "متمّم ثنائي",
+      "firstPage": "c4-binary--index",
+      "firstSection": "4.3.2"
+    },
+    {
+      "en": "complement",
+      "ar": "متمّمها",
+      "firstPage": "c4-binary--index",
+      "firstSection": "Negation"
+    },
+    {
+      "en": "sign extension",
+      "ar": "امتداد الإشارة",
+      "firstPage": "c4-binary--index",
+      "firstSection": "Sign Extension"
+    },
+    {
+      "en": "zero extension",
+      "ar": "امتداد الصفر",
+      "firstPage": "c4-binary--index",
+      "firstSection": "Sign Extension"
+    },
+    {
+      "en": "carry out",
+      "ar": "حمل الخارج",
+      "firstPage": "c4-binary--index",
+      "firstSection": "Sign Extension"
+    },
+    {
+      "en": "truncates",
+      "ar": "يقتطعها",
+      "firstPage": "c4-binary--index",
+      "firstSection": "Sign Extension"
+    },
+    {
+      "en": "carry in",
+      "ar": "حملا داخلا",
+      "firstPage": "c4-binary--index",
+      "firstSection": "Sign Extension"
+    },
+    {
+      "en": "overflowed",
+      "ar": "يتجاوز",
+      "firstPage": "c4-binary--index",
+      "firstSection": ""
+    },
+    {
+      "en": "modular arithmetic",
+      "ar": "حسابا معياريا",
+      "firstPage": "c4-binary--index",
+      "firstSection": "4.5.1"
+    },
+    {
+      "en": "bitwise operators",
+      "ar": "معاملات بتّية",
+      "firstPage": "c4-binary--index",
+      "firstSection": "4.5.4"
+    },
+    {
+      "en": "logical right shift",
+      "ar": "إزاحة اليمنى المنطقية",
+      "firstPage": "c4-binary--index",
+      "firstSection": "Shifting Right"
+    },
+    {
+      "en": "arithmetic right shift",
+      "ar": "إزاحة اليمنى الحسابية",
+      "firstPage": "c4-binary--index",
+      "firstSection": "Shifting Right"
+    },
+    {
+      "en": "floating-point",
+      "ar": "تمثيل الفاصلة العائمة",
+      "firstPage": "c4-binary--index",
+      "firstSection": "4.8.2"
+    },
+    {
+      "en": "computer architecture",
+      "ar": "معمارية الحاسوب",
+      "firstPage": "c5-arch--index",
+      "firstSection": ""
+    },
+    {
+      "en": "processor",
+      "ar": "معالج",
+      "firstPage": "c5-arch--index",
+      "firstSection": ""
+    },
+    {
+      "en": "central processing unit",
+      "ar": "وحدة المعالجة المركزية، CPU",
+      "firstPage": "c5-arch--index",
+      "firstSection": ""
+    },
+    {
+      "en": "microarchitecture",
+      "ar": "معمارية دقيقة",
+      "firstPage": "c5-arch--index",
+      "firstSection": ""
+    },
+    {
+      "en": "RISC",
+      "ar": "حاسوب مجموعة التعليمات المختزلة",
+      "firstPage": "c5-arch--index",
+      "firstSection": ""
+    },
+    {
+      "en": "CISC",
+      "ar": "حاسوب مجموعة التعليمات المعقّدة",
+      "firstPage": "c5-arch--index",
+      "firstSection": ""
+    },
+    {
+      "en": "main memory",
+      "ar": "ذاكرة رئيسية",
+      "firstPage": "c5-arch--index",
+      "firstSection": ""
+    },
+    {
+      "en": "bus",
+      "ar": "ناقل",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.1.4"
+    },
+    {
+      "en": "ALU",
+      "ar": "وحدة الحساب والمنطق",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.2.2"
+    },
+    {
+      "en": "register",
+      "ar": "سجل",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.2.2"
+    },
+    {
+      "en": "storage",
+      "ar": "تخزين",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.2.3"
+    },
+    {
+      "en": "PC",
+      "ar": "عدّاد البرنامج",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.2.3"
+    },
+    {
+      "en": "instruction",
+      "ar": "تعليمة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.2.3"
+    },
+    {
+      "en": "IR",
+      "ar": "سجل التعليمات",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.2.3"
+    },
+    {
+      "en": "fetch-decode-execute-store",
+      "ar": "جلب-فك-تنفيذ-تخزين",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.2.6"
+    },
+    {
+      "en": "address",
+      "ar": "عنوان",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.2.6"
+    },
+    {
+      "en": "logic gates",
+      "ar": "بوابات منطقية",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.2.6"
+    },
+    {
+      "en": "truth table",
+      "ar": "جدول الحقيقة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.3.1"
+    },
+    {
+      "en": "ISA",
+      "ar": "معمارية مجموعة التعليمات",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.3.2"
+    },
+    {
+      "en": "disjunction",
+      "ar": "فصلا",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.3.2"
+    },
+    {
+      "en": "ripple carry adder",
+      "ar": "جامع الحمل المتموّج",
+      "firstPage": "c5-arch--index",
+      "firstSection": "Arithmetic Circuits"
+    },
+    {
+      "en": "multiplexer, MUX",
+      "ar": "مضمِّم الإشارة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "Arithmetic Circuits"
+    },
+    {
+      "en": "Select, S",
+      "ar": "تحديد",
+      "firstPage": "c5-arch--index",
+      "firstSection": "Arithmetic Circuits"
+    },
+    {
+      "en": "demultiplexer, DMUX",
+      "ar": "مفكّك التضميم",
+      "firstPage": "c5-arch--index",
+      "firstSection": "Arithmetic Circuits"
+    },
+    {
+      "en": "decoder",
+      "ar": "مفكّك",
+      "firstPage": "c5-arch--index",
+      "firstSection": "Arithmetic Circuits"
+    },
+    {
+      "en": "SRAM",
+      "ar": "memory ذات الـ access العشوائي الساكنة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "Arithmetic Circuits"
+    },
+    {
+      "en": "DRAM",
+      "ar": "memory ذات الـ access العشوائي الديناميكية",
+      "firstPage": "c5-arch--index",
+      "firstSection": "Arithmetic Circuits"
+    },
+    {
+      "en": "gated D latch",
+      "ar": "مزلاج D المسوَّر",
+      "firstPage": "c5-arch--index",
+      "firstSection": "Gated D Latch"
+    },
+    {
+      "en": "CPU",
+      "ar": "وحدة المعالجة المركزية",
+      "firstPage": "c5-arch--index",
+      "firstSection": "CPU Register"
+    },
+    {
+      "en": "opcode",
+      "ar": "رمز التشغيل",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.5.1"
+    },
+    {
+      "en": "condition codes",
+      "ar": "رموز الحالة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.5.1"
+    },
+    {
+      "en": "operand",
+      "ar": "معامل",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.5.1"
+    },
+    {
+      "en": "register file",
+      "ar": "ملف السجلات",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.5.2"
+    },
+    {
+      "en": "data path",
+      "ar": "مسار البيانات",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.5.3"
+    },
+    {
+      "en": "control path",
+      "ar": "مسار التحكم",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.5.3"
+    },
+    {
+      "en": "power wall",
+      "ar": "جدار الطاقة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.6.1"
+    },
+    {
+      "en": "clock edge",
+      "ar": "حافة الساعة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "The Clock Circuit"
+    },
+    {
+      "en": "propagation delay",
+      "ar": "تأخير الانتشار",
+      "firstPage": "c5-arch--index",
+      "firstSection": "The Clock Circuit"
+    },
+    {
+      "en": "CPI",
+      "ar": "دورات لكل تعليمة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "The Clock Circuit"
+    },
+    {
+      "en": "pipeline stall",
+      "ar": "عثرة خط الأنابيب",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.6.3"
+    },
+    {
+      "en": "data hazard",
+      "ar": "مخاطر البيانات",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.8.1"
+    },
+    {
+      "en": "operand forwarding",
+      "ar": "تمرير المعاملات",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.8.1"
+    },
+    {
+      "en": "control hazard",
+      "ar": "مخاطر التحكم",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.8.2"
+    },
+    {
+      "en": "flushed",
+      "ar": "تفريغها",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.8.2"
+    },
+    {
+      "en": "branch predictor",
+      "ar": "متنبّئ التفرّع",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.8.2"
+    },
+    {
+      "en": "ILP",
+      "ar": "توازي على مستوى التعليمة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "References"
+    },
+    {
+      "en": "IPC",
+      "ar": "تعليمات لكل دورة",
+      "firstPage": "c5-arch--index",
+      "firstSection": "References"
+    },
+    {
+      "en": "Moore’s Law",
+      "ar": "قانون مور",
+      "firstPage": "c5-arch--index",
+      "firstSection": "References"
+    },
+    {
+      "en": "vector processor",
+      "ar": "معالج المتجهات",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.9.1"
+    },
+    {
+      "en": "superscalar",
+      "ar": "معالج فائق التوسع",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.9.1"
+    },
+    {
+      "en": "out-of-order",
+      "ar": "معالج خارج الترتيب",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.9.1"
+    },
+    {
+      "en": "VLIW",
+      "ar": "كلمة التعليمات الطويلة جدا",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.9.1"
+    },
+    {
+      "en": "hardware multithreading",
+      "ar": "تعدد الخيوط في العتاد",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.9.2"
+    },
+    {
+      "en": "thread",
+      "ar": "خيط",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.9.2"
+    },
+    {
+      "en": "interleaved multithreading",
+      "ar": "تعدد الخيوط المتشابك",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.9.2"
+    },
+    {
+      "en": "SMT",
+      "ar": "تعدد الخيوط المتزامن",
+      "firstPage": "c5-arch--index",
+      "firstSection": "5.9.2"
+    },
+    {
+      "en": "assembly language",
+      "ar": "تجميع",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": ""
+    },
+    {
+      "en": "instructions",
+      "ar": "تعليمات",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": ""
+    },
+    {
+      "en": "machine code",
+      "ar": "شيفرة الآلة",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": ""
+    },
+    {
+      "en": "variable",
+      "ar": "متغير",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "1"
+    },
+    {
+      "en": "stack frames",
+      "ar": "إطارات المكدّس",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "1"
+    },
+    {
+      "en": "sensors",
+      "ar": "مستشعرات",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "2"
+    },
+    {
+      "en": "microcontrollers",
+      "ar": "متحكمات دقيقة",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "2"
+    },
+    {
+      "en": "vulnerabilities",
+      "ar": "ثغرات",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "3"
+    },
+    {
+      "en": "reverse engineering",
+      "ar": "هندسة عكسية",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "3"
+    },
+    {
+      "en": "boot sequence",
+      "ar": "تسلسلات الإقلاع",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "4"
+    },
+    {
+      "en": "CPU registers",
+      "ar": "سجلات وحدة المعالجة المركزية",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "What you will learn in the coming chapters"
+    },
+    {
+      "en": "operands",
+      "ar": "معاملات",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "What you will learn in the coming chapters"
+    },
+    {
+      "en": "loops",
+      "ar": "حلقات",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "What you will learn in the coming chapters"
+    },
+    {
+      "en": "stack",
+      "ar": "مكدّس",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "What you will learn in the coming chapters"
+    },
+    {
+      "en": "call stack",
+      "ar": "مكدّس الاستدعاء",
+      "firstPage": "c6-asm-intro--index",
+      "firstSection": "What you will learn in the coming chapters"
+    },
+    {
+      "en": "stack pointer",
+      "ar": "مؤشّر المكدّس",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.1.1"
+    },
+    {
+      "en": "frame pointer",
+      "ar": "مؤشّر الإطار",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.1.1"
+    },
+    {
+      "en": "instruction pointer",
+      "ar": "مؤشّر التعليمات",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.1.1"
+    },
+    {
+      "en": "program counter, PC",
+      "ar": "عدّاد البرنامج",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.1.1"
+    },
+    {
+      "en": "offset",
+      "ar": "إزاحة",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.3.1"
+    },
+    {
+      "en": "load effective address",
+      "ar": "تحميل العنوان الفعّال",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.3.3"
+    },
+    {
+      "en": "condition code flags",
+      "ar": "رايات رمز الحالة",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "Conditional Comparison Instructions"
+    },
+    {
+      "en": "symbolic label",
+      "ar": "وسم رمزي",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "Direct jump instructions"
+    },
+    {
+      "en": "الجدول 1. النسخة التكرارية",
+      "ar": "sumDown) والنسخة العودية (sumr",
+      "firstPage": "c7-x86-64--index",
+      "firstSection": "7.5.3"
+    },
+    {
+      "en": "base pointer",
+      "ar": "مؤشر القاعدة",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "buffer overflows",
+      "ar": "فيض المكدّس",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "compilers",
+      "ar": "المصرّفات",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "10. خلاصات أساسية في لغة التجميع"
+    },
+    {
+      "en": "embedded systems",
+      "ar": "الأنظمة المدمجة",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "10. خلاصات أساسية في لغة التجميع"
+    },
+    {
+      "en": "instruction set architecture",
+      "ar": "معمارية مجموعة التعليمات، ISA",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "length specifiers",
+      "ar": "محدِّدات الطول",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "local variables",
+      "ar": "المتغيرات المحلية",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "matrices",
+      "ar": "المصفوفات الرياضية",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "operation code",
+      "ar": "رمز عملية، opcode",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "process",
+      "ar": "العملية",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "registers",
+      "ar": "السجلات",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "special purpose",
+      "ar": "خاصة الغرض",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "stack frame",
+      "ar": "إطار المكدّس",
+      "firstPage": "c10-asm-takeaways--index",
+      "firstSection": "Common features (سمات مشتركة)"
+    },
+    {
+      "en": "access",
+      "ar": "الوصول",
+      "firstPage": "c11-memhierarchy--index",
+      "firstSection": "11. التخزين وهرم الذاكرة"
+    },
+    {
+      "en": "block",
+      "ar": "الكتلة",
+      "firstPage": "c11-memhierarchy--index",
+      "firstSection": "Locality Examples in Code (11.3.1. أمثلة على المحلية في الشيفرة)"
+    },
+    {
+      "en": "cache",
+      "ar": "الذاكرة المؤقتة",
+      "firstPage": "c11-memhierarchy--index",
+      "firstSection": "11. التخزين وهرم الذاكرة"
+    },
+    {
+      "en": "disk",
+      "ar": "القرص",
+      "firstPage": "c11-memhierarchy--index",
+      "firstSection": "11. التخزين وهرم الذاكرة"
+    },
+    {
+      "en": "index",
+      "ar": "الفهرس",
+      "firstPage": "c11-memhierarchy--index",
+      "firstSection": "Direct-Mapped Caches (11.4.1. الذاكرات المؤقتة المُخطَّطة مباشرة)"
+    },
+    {
+      "en": "line",
+      "ar": "السطر",
+      "firstPage": "c11-memhierarchy--index",
+      "firstSection": "Direct-Mapped Caches (11.4.1. الذاكرات المؤقتة المُخطَّطة مباشرة)"
+    },
+    {
+      "en": "locality",
+      "ar": "المحلية",
+      "firstPage": "c11-memhierarchy--index",
+      "firstSection": "11. التخزين وهرم الذاكرة"
+    },
+    {
+      "en": "memory locality",
+      "ar": "الـ locality في الـ memory",
+      "firstPage": "c11-memhierarchy--index",
+      "firstSection": "11. التخزين وهرم الذاكرة"
+    },
+    {
+      "en": "tag",
+      "ar": "الوسم",
+      "firstPage": "c11-memhierarchy--index",
+      "firstSection": "Direct-Mapped Caches (11.4.1. الذاكرات المؤقتة المُخطَّطة مباشرة)"
+    },
+    {
+      "en": "assignments",
+      "ar": "إسنادات",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
+    },
+    {
+      "en": "code optimization",
+      "ar": "تحسين الشيفرة",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "12. تحسين الشيفرة"
+    },
+    {
+      "en": "constant folding",
+      "ar": "طيّ الثوابت",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
+    },
+    {
+      "en": "constant propagation",
+      "ar": "انتشار الثوابت",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
+    },
+    {
+      "en": "dead code",
+      "ar": "الشيفرة الميتة",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
+    },
+    {
+      "en": "dead code elimination",
+      "ar": "إزالة الشيفرة الميتة",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
+    },
+    {
+      "en": "expression",
+      "ar": "التعبير",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
+    },
+    {
+      "en": "function inlining",
+      "ar": "تضمين الدوال",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Function inlining (تضمين الدوال)"
+    },
+    {
+      "en": "hot spots",
+      "ar": "نقاط السخونة",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "References (المراجع)"
+    },
+    {
+      "en": "inlining",
+      "ar": "التضمين",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Loop-invariant code motion (نقل شيفرة ثابت الحلقة)"
+    },
+    {
+      "en": "loop fission",
+      "ar": "تفكيك الحلقات",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Other compiler optimizations for improving locality: fission and fusion (تحسينات أخرى للمصرّف لتحسين المحلية: التفكيك والدمج)"
+    },
+    {
+      "en": "loop fusion",
+      "ar": "دمج الحلقات",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Other compiler optimizations for improving locality: fission and fusion (تحسينات أخرى للمصرّف لتحسين المحلية: التفكيك والدمج)"
+    },
+    {
+      "en": "loop interchange",
+      "ar": "تبديل الحلقات",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Loop interchange (تبديل الحلقات)"
+    },
+    {
+      "en": "loop unrolling",
+      "ar": "فتح الحلقات",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Loop unrolling (فتح الحلقات)"
+    },
+    {
+      "en": "loop-invariant code motion",
+      "ar": "نقل شيفرة ثابت الحلقة",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Loop-invariant code motion (نقل شيفرة ثابت الحلقة)"
+    },
+    {
+      "en": "macro expansion",
+      "ar": "توسيع الماكرو",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
+    },
+    {
+      "en": "memory aliasing",
+      "ar": "تراكب أسماء الذاكرة",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "What compilers can't always do: the benefits of learning code optimization (ما لا تستطيع المصرّفات فعله دائمًا: فوائد تعلّم تحسين الشيفرة)"
+    },
+    {
+      "en": "memory leaks",
+      "ar": "تسربات الذاكرة",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Memory profiling with Massif (تنميط الذاكرة باستخدام Massif)"
+    },
+    {
+      "en": "optimization flags",
+      "ar": "أعلام التحسين",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "12. تحسين الشيفرة"
+    },
+    {
+      "en": "optimization levels",
+      "ar": "مستويات تحسين",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "12. تحسين الشيفرة"
+    },
+    {
+      "en": "optimizing compiler",
+      "ar": "المصرّف المُحسِّن",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "12. تحسين الشيفرة"
+    },
+    {
+      "en": "premature optimization",
+      "ar": "التحسين المبكر",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "References (المراجع)"
+    },
+    {
+      "en": "side effects",
+      "ar": "آثارًا جانبية",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Loop-invariant code motion (نقل شيفرة ثابت الحلقة)"
+    },
+    {
+      "en": "Sieve of Eratosthenes",
+      "ar": "غربال إراتوستينس",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Memory profiling with Massif (تنميط الذاكرة باستخدام Massif)"
+    },
+    {
+      "en": "SSA",
+      "ar": "الإسناد الأحادي الساكن",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "Memory profiling with Massif (تنميط الذاكرة باستخدام Massif)"
+    },
+    {
+      "en": "statements",
+      "ar": "عبارات",
+      "firstPage": "c12-codeopt--index",
+      "firstSection": "What compilers actually do (ما تفعله المصرّفات بالفعل)"
+    },
+    {
+      "en": "Blocked",
+      "ar": "محجوبة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Process State (13.2.2. حالة العملية)"
+    },
+    {
+      "en": "booting",
+      "ar": "الإقلاع",
+      "firstPage": "c13-os--index",
+      "firstSection": "OS Booting (13.1.1. إقلاع نظام التشغيل)"
+    },
+    {
+      "en": "byte offset",
+      "ar": "إزاحة البايت",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "child",
+      "ar": "الابن",
+      "firstPage": "c13-os--index",
+      "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
+    },
+    {
+      "en": "concurrently",
+      "ar": "بالتزامن",
+      "firstPage": "c13-os--index",
+      "firstSection": "Multiprogramming and Context Switching (13.2.1. تعدد البرامج وتبديل السياق)"
+    },
+    {
+      "en": "context",
+      "ar": "سياق",
+      "firstPage": "c13-os--index",
+      "firstSection": "References (13.1.3. المراجع)"
+    },
+    {
+      "en": "context switching",
+      "ar": "تبديل السياق",
+      "firstPage": "c13-os--index",
+      "firstSection": "Multiprogramming and Context Switching (13.2.1. تعدد البرامج وتبديل السياق)"
+    },
+    {
+      "en": "CPU time",
+      "ar": "زمن المعالج",
+      "firstPage": "c13-os--index",
+      "firstSection": "Process State (13.2.2. حالة العملية)"
+    },
+    {
+      "en": "dirty bit",
+      "ar": "بت قذارة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+    },
+    {
+      "en": "Exited",
+      "ar": "منتهية",
+      "firstPage": "c13-os--index",
+      "firstSection": "Process State (13.2.2. حالة العملية)"
+    },
+    {
+      "en": "frame",
+      "ar": "الإطار",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "frame number",
+      "ar": "رقم الإطار",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "frames",
+      "ar": "الإطارات",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "hypervisor",
+      "ar": "المراقب الفائق",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+    },
+    {
+      "en": "interrupt-driven systems",
+      "ar": "أنظمة مدفوعة بالمقاطعات",
+      "firstPage": "c13-os--index",
+      "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
+    },
+    {
+      "en": "interrupts",
+      "ar": "المقاطعات",
+      "firstPage": "c13-os--index",
+      "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
+    },
+    {
+      "en": "kernel",
+      "ar": "نواة",
+      "firstPage": "c13-os--index",
+      "firstSection": "The Kernel (النواة)"
+    },
+    {
+      "en": "kernel mode",
+      "ar": "وضع النواة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
+    },
+    {
+      "en": "loadable kernel modules",
+      "ar": "وحدات نواة قابلة للتحميل",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+    },
+    {
+      "en": "mechanisms",
+      "ar": "آليات",
+      "firstPage": "c13-os--index",
+      "firstSection": "The Kernel (النواة)"
+    },
+    {
+      "en": "message passing",
+      "ar": "تمرير الرسائل",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+    },
+    {
+      "en": "multiprogramming",
+      "ar": "تعدد البرامج",
+      "firstPage": "c13-os--index",
+      "firstSection": "13. نظام التشغيل"
+    },
+    {
+      "en": "page",
+      "ar": "الصفحة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "page fault",
+      "ar": "إخفاق صفحة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "page number",
+      "ar": "رقم الصفحة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "page replacement policy",
+      "ar": "سياسة استبدال صفحات",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+    },
+    {
+      "en": "page table",
+      "ar": "جدول صفحات",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "paged virtual memory",
+      "ar": "الذاكرة الافتراضية المرقَّمة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "pages",
+      "ar": "الصفحات",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "parent",
+      "ar": "الأب",
+      "firstPage": "c13-os--index",
+      "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
+    },
+    {
+      "en": "physical addresses",
+      "ar": "العناوين الفيزيائية",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Addresses (13.3.1. عناوين الذاكرة)"
+    },
+    {
+      "en": "pipe",
+      "ar": "الأنبوب",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+    },
+    {
+      "en": "policies",
+      "ar": "سياسات",
+      "firstPage": "c13-os--index",
+      "firstSection": "The Kernel (النواة)"
+    },
+    {
+      "en": "process control struct",
+      "ar": "بنية تحكم عملية",
+      "firstPage": "c13-os--index",
+      "firstSection": "Creating (and Destroying) Processes (13.2.3. إنشاء الـ processes (وتدميرها))"
+    },
+    {
+      "en": "process state",
+      "ar": "حالة العملية",
+      "firstPage": "c13-os--index",
+      "firstSection": "Process State (13.2.2. حالة العملية)"
+    },
+    {
+      "en": "Ready",
+      "ar": "جاهزة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Process State (13.2.2. حالة العملية)"
+    },
+    {
+      "en": "Running",
+      "ar": "عاملة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Process State (13.2.2. حالة العملية)"
+    },
+    {
+      "en": "shared memory",
+      "ar": "الذاكرة المشتركة",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+    },
+    {
+      "en": "signal",
+      "ar": "إشارة",
+      "firstPage": "c13-os--index",
+      "firstSection": "exit وwait"
+    },
+    {
+      "en": "socket",
+      "ar": "المقبس",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Efficiency (13.3.4. كفاءة الذاكرة)"
+    },
+    {
+      "en": "system call",
+      "ar": "نداء نظام",
+      "firstPage": "c13-os--index",
+      "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
+    },
+    {
+      "en": "system call interface",
+      "ar": "واجهة نداءات النظام",
+      "firstPage": "c13-os--index",
+      "firstSection": "The Kernel (النواة)"
+    },
+    {
+      "en": "timesharing",
+      "ar": "المشاركة الزمنية",
+      "firstPage": "c13-os--index",
+      "firstSection": "Multiprogramming and Context Switching (13.2.1. تعدد البرامج وتبديل السياق)"
+    },
+    {
+      "en": "traps",
+      "ar": "المصائد",
+      "firstPage": "c13-os--index",
+      "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
+    },
+    {
+      "en": "user mode",
+      "ar": "وضع المستخدم",
+      "firstPage": "c13-os--index",
+      "firstSection": "Getting the OS to Do Something: Interrupts and Traps (13.1.2. جعل نظام التشغيل يفعل شيئًا: المقاطعات والمصائد)"
+    },
+    {
+      "en": "valid bit",
+      "ar": "بت الصلاحية",
+      "firstPage": "c13-os--index",
+      "firstSection": "Paging (13.3.3. الترقيم)"
+    },
+    {
+      "en": "virtual addresses",
+      "ar": "العناوين الافتراضية",
+      "firstPage": "c13-os--index",
+      "firstSection": "Memory Addresses (13.3.1. عناوين الذاكرة)"
+    },
+    {
+      "en": "wall time",
+      "ar": "الزمن الحائطي",
+      "firstPage": "c13-os--index",
+      "firstSection": "Process State (13.2.2. حالة العملية)"
+    },
+    {
+      "en": "zombie",
+      "ar": "زومبي",
+      "firstPage": "c13-os--index",
+      "firstSection": "exit وwait"
+    },
+    {
+      "en": "atomic",
+      "ar": "ذرية",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "barrier",
+      "ar": "الحاجز",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "critical path",
+      "ar": "المسار الحرج",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "critical section",
+      "ar": "القسم الحرج",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "data race",
+      "ar": "حالة سباق البيانات",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "deadlock",
+      "ar": "التجمّد",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "false sharing",
+      "ar": "المشاركة الزائفة",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
+    },
+    {
+      "en": "join",
+      "ar": "الضم",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Creating and Joining Threads (14.2.1. إنشاء الخيوط وضمّها)"
+    },
+    {
+      "en": "load balancing",
+      "ar": "موازنة حمل",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Revisiting Scalar Multiplication (14.2.4. إعادة النظر في الضرب القياسي)"
+    },
+    {
+      "en": "manycore",
+      "ar": "متعددة الأنوية بكثافة",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "14. استغلال الذاكرة المشتركة في عصر تعدد الأنوية"
+    },
+    {
+      "en": "mutex",
+      "ar": "قفل التبادل المتبادل",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "pragmas",
+      "ar": "توجيهات",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Fixing Issues of Thread Safety (14.6.1. إصلاح مشكلات أمان الخيوط)"
+    },
+    {
+      "en": "predicate loop",
+      "ar": "حلقة محمول",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "race condition",
+      "ar": "حالة السباق",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "re-entrant",
+      "ar": "قابلة لإعادة الدخول",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Fixing False Sharing (14.5.3. إصلاح المشاركة الزائفة)"
+    },
+    {
+      "en": "read-modify-write",
+      "ar": "نمط القراءة-التعديل-الكتابة",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "resource contention",
+      "ar": "تنازع الموارد",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Expediting Process Execution with Threads (14.1.2. تعجيل تنفيذ العمليات بالخيوط)"
+    },
+    {
+      "en": "scalable",
+      "ar": "قابل للتوسع",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "snoopy cache",
+      "ar": "الذاكرة المؤقتة المتجسّسة",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Caches on Multicore Systems (14.5.1. الذاكرات المؤقتة في الأنظمة متعددة الأنوية)"
+    },
+    {
+      "en": "spurious wakeups",
+      "ar": "الاستيقاظات الكاذبة",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "strong scaling",
+      "ar": "التوسع القوي",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "superlinear speedup",
+      "ar": "التسريع فوق الخطي",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "thrashing",
+      "ar": "الخبط",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "False Sharing (14.5.2. المشاركة الزائفة)"
+    },
+    {
+      "en": "thread safe",
+      "ar": "آمنة للخيوط",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Fixing False Sharing (14.5.3. إصلاح المشاركة الزائفة)"
+    },
+    {
+      "en": "thread synchronization",
+      "ar": "تزامن الخيوط",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Improving Scalar Multiplication: Multiple Arguments (14.2.5. تحسين الضرب القياسي: وسائط متعددة)"
+    },
+    {
+      "en": "threads",
+      "ar": "الخيوط",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Expediting Process Execution with Threads (14.1.2. تعجيل تنفيذ العمليات بالخيوط)"
+    },
+    {
+      "en": "wall-clock time",
+      "ar": "الزمن الحائطي",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "The Impact of Multicore Systems on Process Execution (14.1.1. أثر الأنظمة متعددة الأنوية في تنفيذ العمليات)"
+    },
+    {
+      "en": "weak scaling",
+      "ar": "التوسع الضعيف",
+      "firstPage": "c14-sharedmemory--index",
+      "firstSection": "Data Races (حالات سباق البيانات)"
+    },
+    {
+      "en": "ASICs",
+      "ar": "دوائر متكاملة خاصة بالتطبيقات",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
+    },
+    {
+      "en": "blocking",
+      "ar": "حاجب",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "MPI Scalar Multiplication (15.2.5. الضرب القياسي بـMPI)"
+    },
+    {
+      "en": "blocks",
+      "ar": "كتل",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "CUDA"
+    },
+    {
+      "en": "boss/worker model",
+      "ar": "نموذج الرئيس/العامل",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
+    },
+    {
+      "en": "client/server model",
+      "ar": "نموذج العميل/الخادم",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
+    },
+    {
+      "en": "cloud",
+      "ar": "السحابة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "MPI Resources (موارد MPI)"
+    },
+    {
+      "en": "core",
+      "ar": "النواة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "CUDA"
+    },
+    {
+      "en": "distributed memory system",
+      "ar": "نظام الذاكرة الموزّعة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "References (15.1.6. المراجع)"
+    },
+    {
+      "en": "domain-specific architectures, DSAs",
+      "ar": "معماريات خاصة بالمجال",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
+    },
+    {
+      "en": "edge",
+      "ar": "الحافة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
+    },
+    {
+      "en": "edge environments",
+      "ar": "بيئات الحافة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
+    },
+    {
+      "en": "fault tolerant",
+      "ar": "متينة في وجه الأخطاء",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "MapReduce"
+    },
+    {
+      "en": "Flynn's taxonomy",
+      "ar": "تصنيف فلين",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
+    },
+    {
+      "en": "FPGAs",
+      "ar": "مصفوفات البوابات القابلة للبرمجة ميدانيًا",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
+    },
+    {
+      "en": "General Purpose GPU, GPGPU",
+      "ar": "GPU عامة الغرض",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "GPGPU Computing (15.1.3. حوسبة GPGPU)"
+    },
+    {
+      "en": "GPUs",
+      "ar": "وحدات معالجة الرسوميات",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
+    },
+    {
+      "en": "grid",
+      "ar": "شبكة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "CUDA"
+    },
+    {
+      "en": "heterogeneous computing",
+      "ar": "الحوسبة غير المتجانسة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
+    },
+    {
+      "en": "high-end data analysis, HDA",
+      "ar": "تحليل البيانات الراقية",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "MPI Resources (موارد MPI)"
+    },
+    {
+      "en": "high-performance computing, HPC",
+      "ar": "الحوسبة عالية الأداء",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "MPI Resources (موارد MPI)"
+    },
+    {
+      "en": "Internet of Things, IoT",
+      "ar": "إنترنت الأشياء",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Looking Toward the Future: Opportunities and Challenges (15.3.3. النظر نحو المستقبل: الفرص والتحديات)"
+    },
+    {
+      "en": "kernel function",
+      "ar": "دالة النواة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "CUDA"
+    },
+    {
+      "en": "Message Passing Interface, MPI",
+      "ar": "واجهة تمرير الرسائل",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Message Passing Interface (MPI) (15.2.3. واجهة تمرير الرسائل (MPI))"
+    },
+    {
+      "en": "parallelism",
+      "ar": "التوازي",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "15. نظرة إلى الأمام: أنظمة التوازي الأخرى ونماذج البرمجة المتوازية"
+    },
+    {
+      "en": "peer-to-peer",
+      "ar": "النظير إلى النظير",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
+    },
+    {
+      "en": "pipeline model",
+      "ar": "نموذج خط الأنابيب",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Parallel and Distributed Processing Models (15.2.1. نماذج المعالجة المتوازية والموزّعة)"
+    },
+    {
+      "en": "portable",
+      "ar": "قابلة للنقل",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Message Passing Interface (MPI) (15.2.3. واجهة تمرير الرسائل (MPI))"
+    },
+    {
+      "en": "protocol",
+      "ar": "بروتوكول",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Communication Protocols (15.2.2. بروتوكولات الاتصال)"
+    },
+    {
+      "en": "rank",
+      "ar": "الرتبة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "Message Passing Interface (MPI) (15.2.3. واجهة تمرير الرسائل (MPI))"
+    },
+    {
+      "en": "shared-nothing architecture",
+      "ar": "معمارية لا شيء مشترك",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "References (15.1.6. المراجع)"
+    },
+    {
+      "en": "single instruction/multiple thread, SIMT",
+      "ar": "التعليمة الواحدة/الخيوط المتعددة",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "GPU architecture overview (15.1.2. نظرة عامة على معمارية GPU)"
+    },
+    {
+      "en": "stream",
+      "ar": "التدفق",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "A Whole New World: Flynn’s Taxonomy of Architecture (عالم جديد بالكامل: تصنيف فلين للمعماريات)"
+    },
+    {
+      "en": "supercomputer",
+      "ar": "الحاسوب الفائق",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "References (15.1.6. المراجع)"
+    },
+    {
+      "en": "warps",
+      "ar": "الحُزم",
+      "firstPage": "c15-parallel--index",
+      "firstSection": "GPU architecture overview (15.1.2. نظرة عامة على معمارية GPU)"
+    },
+    {
+      "en": "function call",
+      "ar": "استدعاء الدالة",
+      "firstPage": "c16-appendix-1--index",
+      "firstSection": "Loops in C (16.3.2. الحلقات في C)"
+    },
+    {
+      "en": "passed by value",
+      "ar": "بالقيمة",
+      "firstPage": "c16-appendix-1--index",
+      "firstSection": "Loops in C (16.3.2. الحلقات في C)"
+    },
+    {
+      "en": "return",
+      "ar": "تعيد",
+      "firstPage": "c16-appendix-1--index",
+      "firstSection": "Loops in C (16.3.2. الحلقات في C)"
+    },
+    {
+      "en": "access control lists, ACLs",
+      "ar": "قوائم التحكم في الوصول",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "chmod"
+    },
+    {
+      "en": "command",
+      "ar": "الأمر",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "17. الملحق 2: استخدام Unix"
+    },
+    {
+      "en": "command line arguments",
+      "ar": "وسائط سطر أوامر",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "17. الملحق 2: استخدام Unix"
+    },
+    {
+      "en": "command line options",
+      "ar": "خيارات سطر أوامر",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "17. الملحق 2: استخدام Unix"
+    },
+    {
+      "en": "command or escape mode",
+      "ar": "نمط الأوامر أو الهروب",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "The Vim Editor (17.4.1. محرر Vim)"
+    },
+    {
+      "en": "insert mode",
+      "ar": "نمط الإدراج",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "The Vim Editor (17.4.1. محرر Vim)"
+    },
+    {
+      "en": "pathname",
+      "ar": "اسم مسار",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "Unix File System (17.1.1. نظام ملفات Unix)"
+    },
+    {
+      "en": "process id",
+      "ar": "معرّف عمليتها",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "Running in the foreground and background (17.9.1. التشغيل في المقدمة والخلفية)"
+    },
+    {
+      "en": "shell",
+      "ar": "برنامج صدفة",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "17. الملحق 2: استخدام Unix"
+    },
+    {
+      "en": "shell script",
+      "ar": "سكربت الصدفة",
+      "firstPage": "c17-appendix-2--index",
+      "firstSection": "References (17.14.2. المراجع)"
+    }
+  ]
 }
