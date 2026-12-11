@@ -53,7 +53,7 @@ source: https://introtcs.org/
 
 
 
-![/images/introtcs/lec_12_NP-1.webp](/images/introtcs/original-reductionsoverview.webp){#reductionsoverviewfig}
+![مخطّط عام للفصل: اختزال 3SAT إلى QUADEQ وLONGESTPATH وISET وMAXCUT، فإذا تعذّر حلّ 3SAT بزمن كثير الحدود تعذّر حلّها كلها](/images/introtcs/original-reductionsoverview.webp){#reductionsoverviewfig}
 
 سنرى في هذا الفصل أنّه لكل واحدة من مسائل إيجاد أطول مسار في رسم بياني، وحلّ المعادلات التربيعية، وإيجاد أكبر قطع، فإنّ وجود خوارزمية زمن متعدد الحدود لهذه المسألة يعني وجود خوارزمية زمن متعدد الحدود لمسألة 3SAT أيضًا.
 بعبارة أخرى، سنقوم بـ_اختزال_ (_reduce_) مهمّة حلّ 3SAT إلى كل واحدة من المهمّات أعلاه.
@@ -98,7 +98,7 @@ F(x) = G(R(x)) \;. \label{eq:reduction}
 $$
 نقول إنّ لـ $F$ و $G$ _تعقيدًا متكافئًا_ (_equivalent complexity_) إذا كان $F \leq_p G$ و $G \leq_p F$.
 
-![/images/introtcs/lec_12_NP-2.webp](/images/introtcs/original-reductiondescription.webp){#reductionsfig .margin  }
+![إذا كان F يُختزل إلى G، أمكن تحويل خوارزمية كثيرة الحدود تحسب G إلى خوارزمية كثيرة الحدود تحسب F: نحوّل المدخل بالاختزال ثم نحسب الناتج](/images/introtcs/original-reductiondescription.webp){#reductionsfig .margin  }
 
 
 التمرين التالي يبرّر حدسنا بأنّ $F \leq_p G$ تعني أنّ «$F$ لا أصعب من $G$».
@@ -420,7 +420,7 @@ return $y_0,\ldots,y_{n-1},T$
 
 
 
-![/images/introtcs/lec_12_NP-4.webp](/images/introtcs/original-example3sat2iset.webp){#example3sat2isetfig .margin }
+![مثال على اختزال 3SAT إلى مجموعة مستقلة: كل بند من الصيغة يقابله مثلّث من ثلاثة رؤوس موسومة بقيم المتغيّرات، وتُضاف حوافّ التعارض بين القيم المتنافية](/images/introtcs/original-example3sat2iset.webp){#example3sat2isetfig .margin }
 
 
 
@@ -503,7 +503,7 @@ __القسم الثاني: السلامة.__ اتجاه «السلامة» هو 
 :::
 
 
-![/images/introtcs/lec_12_NP-5.webp](/images/introtcs/original-3sat2ISreduction.webp){#threesattoisfig   }
+![اختزال 3SAT إلى مجموعة مستقلة، وإلى جانبه شيفرة بايثون تنفّذه وناتج نموذجي، حيث تقابل القيم المُرضية مجموعة مستقلة](/images/introtcs/original-3sat2ISreduction.webp){#threesattoisfig   }
 
 
 ## Some exercises and anatomy of a reduction. (بعض التمارين وتشريح اختزال)
@@ -520,7 +520,7 @@ _غطاء الرؤوس_ (_vertex cover_) في رسم بياني $G=(V,E)$ هو �
 برهن أنّ $3SAT \leq_p VC$.
 :::
 
-![/images/introtcs/lec_12_NP-6.webp](/images/introtcs/original-vertex_cover.webp){#smallvertexcoverfig .margin }
+![غطاء الرؤوس في رسم بياني: مجموعة رؤوس تلمس كل الحوافّ، وفي هذا الرسم ذي الرؤوس السبعة تشكّل الرؤوس الثلاثة الملوّنة غطاءً](/images/introtcs/original-vertex_cover.webp){#smallvertexcoverfig .margin }
 
 
 ::: {.solution data-ref="vertexcoverex"}
@@ -562,7 +562,7 @@ _المجموعة المسيطرة_ (_dominating set_) في رسم بياني $G
 برهن أنّ $ISET \leq_p DS$.
 :::
 
-![/images/introtcs/lec_12_NP-7.webp](/images/introtcs/original-dominatingvc.webp){#dominatingvertexcover .margin }
+![رسمان للرسم نفسه: رؤوس حمراء تشكّل غطاءً للرؤوس ليس مجموعة سائدة، ورؤوس زرقاء تشكّل مجموعة سائدة ليست غطاءً للرؤوس](/images/introtcs/original-dominatingvc.webp){#dominatingvertexcover .margin }
 
 ::: {.solution data-ref="dominatingsetex"}
 بما أنّنا نعرف أنّ $ISET \leq_p VC$، فإنّ استعمال التعدّدية يكفي أن نُظهر أنّ $VC \leq_p DS$.
@@ -642,7 +642,7 @@ $w_{u,v}$.
 (أي أنّ لـ $3SAT$ خوارزمية زمن متعدد الحدود).
 ومن الجهة المعاكسة (contra positive)، إذا لم يكن لـ $3SAT$ خوارزمية زمن متعدد الحدود فإنّ المجموعة المسيطرة أيضًا ليس لها كذلك.
 
-![/images/introtcs/lec_12_NP-8.webp](/images/introtcs/original-vctodsreduction.webp){#vctodsreductionfig}
+![تنفيذ بلغة بايثون لاختزال مسألة غطاء الرؤوس إلى مسألة المجموعة السائدة، مع رسم مدخل نموذجي والرسم الناتج عنه](/images/introtcs/original-vctodsreduction.webp){#vctodsreductionfig}
 
 
 ### Anatomy of a reduction (تشريح الاختزال)
@@ -650,7 +650,7 @@ $w_{u,v}$.
 
 
 
-![/images/introtcs/lec_12_NP-9.webp](/images/introtcs/original-reductionanatomy.webp){#reductionanatomyfig}
+![أجزاء الاختزال الأربعة موضّحة على اختزال غطاء الرؤوس إلى المجموعة السائدة: وصف الخوارزمية والكفاءة والتمام والسلامة](/images/introtcs/original-reductionanatomy.webp){#reductionanatomyfig}
 
 يعطي اختزال [dominatingsetex](#dominatingsetex){.ref} تصويرًا جيّدًا لتشريح الاختزال.
 ويتألّف الاختزال من أربعة أجزاء:
@@ -725,11 +725,11 @@ __ملاحظة:__ لا يزال هذا القسم فوضويًّا بعض الش
 > ### {.theorem title="صعوبة أطول مسار" #longpaththm}
 $$3SAT \leq_p LONGPATH$$
 
-![/images/introtcs/lec_12_NP-10.webp](/images/introtcs/original-3sat_longest_path_red_without_path.webp){#longpathfig .margin  }
+![تحويل صيغة 3SAT إلى رسم بياني: الجزء الأسود يقابل المتغيّرات والجزء الأزرق يقابل البنود، والمسار الطويل بما يكفي يحدّد إرضاءً للصيغة](/images/introtcs/original-3sat_longest_path_red_without_path.webp){#longpathfig .margin  }
 
 
 
-![/images/introtcs/lec_12_NP-11.webp](/images/introtcs/original-3sat_to_longest_path_reduction.webp){#longpathfigtwo .margin  }
+![الرسم نفسه وعليه أطول مسار محدَّد، بالأخضر جزء المتغيّرات وبالوردي جزء البنود](/images/introtcs/original-3sat_to_longest_path_reduction.webp){#longpathfigtwo .margin  }
 
 
 > ### {.proofidea data-ref="longpaththm"}
@@ -789,7 +789,7 @@ def TSAT2LONGPATH(φ):
 ولكن إذا فعلنا ذلك، فإنّ الطريقة الوحيدة لبلوغ $t$ هي أن تكون المسارات التي أخذناها قد قابلت إسنادًا مُشبِعًا، إذ إنّنا وإلّا سنكون أمام بند $j$ واحد لا نستطيع بلوغ $t_j$ منه $s_j$ دون استعمال رأس استعملناه من قبل.
 :::
 
-![/images/introtcs/lec_12_NP-12.webp](/images/introtcs/original-3sat2longpath.webp){#threesattwolongpathfig .margin }
+![ناتج اختزال 3SAT إلى مسألة أطول مسار مطبَّقًا على صيغة من ثلاثة بنود](/images/introtcs/original-3sat2longpath.webp){#threesattwolongpathfig .margin }
 
 ### Summary of relations (ملخّص العلاقات)
 
@@ -797,7 +797,7 @@ def TSAT2LONGPATH(φ):
 وسنبيّن في [cooklevinchap](#cooklevinchap){.ref} الاتجاه المعاكس («إذا كان $3SAT \in \mathbf{P}$ فإنّ $F\in \mathbf{P}$») لهذه الدوال، مما يتيح لنا أن نستنتج أنّ لها _تعقيدًا متكافئًا_ (_equivalent complexity_) مع $3SAT$.
 
 
-![/images/introtcs/lec_12_NP-13.webp](/images/introtcs/original-reduction_inc_diagram.webp){#reductiondiagramfig }
+![مخطّط الاختزال: 3SAT يُختزل إلى MAXCUT، فلا يمكن أن تكون MAXCUT في P بينما 3SAT ليست فيها](/images/introtcs/original-reduction_inc_diagram.webp){#reductiondiagramfig }
 
 
 
