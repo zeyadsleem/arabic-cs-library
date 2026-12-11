@@ -2506,6 +2506,10 @@
     "/book/algorithms-unplugged/ch28_eulerian_circuits/index/": "quizzes/algorithms-unplugged-ch28_eulerian_circuits--index.json",
     "/book/algorithms-unplugged/ch29_high_speed_circles/index/": "quizzes/algorithms-unplugged-ch29_high_speed_circles--index.json",
     "/book/algorithms-unplugged/ch30_gauss_seidel/index/": "quizzes/algorithms-unplugged-ch30_gauss_seidel--index.json",
-    "/book/algorithms-unplugged/ch31_dynamic_programming/index/": "quizzes/algorithms-unplugged-ch31_dynamic_programming--index.json"
+    "/book/algorithms-unplugged/ch31_dynamic_programming/index/": "quizzes/algorithms-unplugged-ch31_dynamic_programming--index.json",
+    "/book/algorithms-unplugged/ch32_shortest_paths/index/": "quizzes/algorithms-unplugged-ch32_shortest_paths--index.json",
+    "/book/algorithms-unplugged/ch33_minimum_spanning_trees/index/": "quizzes/algorithms-unplugged-ch33_minimum_spanning_trees--index.json",
+    "/book/algorithms-unplugged/ch34_maximum_flows/index/": "quizzes/algorithms-unplugged-ch34_maximum_flows--index.json",
+    "/book/algorithms-unplugged/ch35_marriage_broker/index/": "quizzes/algorithms-unplugged-ch35_marriage_broker--index.json"
   }
 }
