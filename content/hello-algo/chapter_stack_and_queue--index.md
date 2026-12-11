@@ -1,5 +1,5 @@
 ---
-title: "المكدسات والطوابير"
+title: "Stacks and Queues (المكدسات والطوابير)"
 book: hello-algo
 chapter: chapter_stack_and_queue
 slug: index

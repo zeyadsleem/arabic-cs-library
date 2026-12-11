@@ -32,7 +32,7 @@ lang: ar
 
 ```py
 def insertion_sort(nums: list[int]):
-    """الترتيب بالإدراج"""
+    """ترتيب الإدراج"""
     # الحلقة الخارجية: النطاق المرتب هو [0, i-1]
     for i in range(1, len(nums)):
         base = nums[i]
